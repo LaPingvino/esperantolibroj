@@ -644,9 +644,7 @@ La estonta patro donas tenajlon kaj fariĝas vere maltrankvila, kiam la kapo de 
 
 Per tremantaj manoj la kamparano donas la ŝraŭbilon, kaj
 
-la kuracisto refermas la pordon. ŝvitante, la kamparano aŭdas la ĝemadon de sia edzino en la dormoĉambro. La akuŝi-
-
-gisto subite eniras la kuirejon kaj diras:
+la kuracisto refermas la pordon. ŝvitante, la kamparano aŭdas la ĝemadon de sia edzino en la dormoĉambro. La akuŝigisto subite eniras la kuirejon kaj diras:
 
 —Nur per ĉizilo kaj martelo mi sukcesos…
 
@@ -1713,10 +1711,7 @@ malgaja. Amiko demandas lin:
 
 —Kio okazis al vi?
 
-—Ha! al mi okazis malagrablaĵo. Hieraŭ mia bela sekretariino, kiun mi jam de longe amindumas sensukcese, diris al mi: ”Hodiaŭ estas via naskiĝotago, sinjoro direktoro. ĉu vi ne akceptus veni en mian loĝejon? Mi intencas fari al vi surpri-50
-
-
-zon”. Kompreneble mi jesis kaj venis vespere al la rendevuo.
+—Ha! al mi okazis malagrablaĵo. Hieraŭ mia bela sekretariino, kiun mi jam de longe amindumas sensukcese, diris al mi: ”Hodiaŭ estas via naskiĝotago, sinjoro direktoro. ĉu vi ne akceptus veni en mian loĝejon? Mi intencas fari al vi surprizon”. Kompreneble mi jesis kaj venis vespere al la rendevuo.
 
 Mia sekretariino prenis miajn florojn kaj diris: ”Sidiĝu por momento en mia saloneto kaj trinku glason da brando. Mi
 
@@ -2024,9 +2019,7 @@ Baniko invitas Krukon:
 
 Eĉ bagatelo povas servi al celo
 
-Mona˛ino alpaŝas putinon deĵorantan sur trotuaro de malbonfama kvartalo kaj timeme demandas ŝin, kiom ŝi enspe-
-
-zas pokliente. Aŭdinte mirigan sumon, ŝi rekuras al sia mo-nakejo, kie atendas la abatino.
+Mona˛ino alpaŝas putinon deĵorantan sur trotuaro de malbonfama kvartalo kaj timeme demandas ŝin, kiom ŝi enspezas pokliente. Aŭdinte mirigan sumon, ŝi rekuras al sia mo-nakejo, kie atendas la abatino.
 
 —Ha! patrina moŝto, ni estis vere stultaj! De nun ni ne kontentiĝu per po unu tabuleto da ĉokolado de la mona˛ineja
 
@@ -3664,9 +3657,7 @@ sterniĝas sur mia teraso. Posttagmeze mi denove naĝas en la maro, antaŭ ol gr
 
 Vespere li rakontas al sia edzino:
 
-—Hodiaŭ mi renkontis Antonon. ĉu vi memoras pri Antono? Li estas nun tiel riĉa, ke li kaj lia edzino Tereza ŝanĝis la nomojn. Laŭdire oni agas tiel en la mondumo. Nun li nomi-
-
-ĝas Toni kaj ŝi — Teraso.
+—Hodiaŭ mi renkontis Antonon. ĉu vi memoras pri Antono? Li estas nun tiel riĉa, ke li kaj lia edzino Tereza ŝanĝis la nomojn. Laŭdire oni agas tiel en la mondumo. Nun li nomiĝas Toni kaj ŝi — Teraso.
 
 
 La filo de Kruko soldatiĝis. Lia patrino skribas al li, ke ŝi deziras ricevi foton de li. Kaj ŝi aldiras: ”Sendu do foton ankaŭ al via avino”.
@@ -4548,10 +4539,7 @@ surstrate.
 
 —Nu, sinjorino, ĉu la medikamento helpis?
 
-—Ha! sinjoro doktoro, ĉar mia edzo havas malbonan kutimon legi gazeton ĉetable, mi metis al li, nerimarkite, kvar tablojdojn en la supon. Poste li formetis la gazeton kaj rigardis min per frandemaj okuloj. Poste li diris al mi: ”Ne restu do kontraŭ mi. Venu sidiĝi apud mi”. Kaj poste, ha! sinjoro dok-127
-
-
-toro, li renversis min sur la tablon kaj li min… Ho! sinjoro doktoro, mi ruĝiĝas rememorante pri tio.
+—Ha! sinjoro doktoro, ĉar mia edzo havas malbonan kutimon legi gazeton ĉetable, mi metis al li, nerimarkite, kvar tablojdojn en la supon. Poste li formetis la gazeton kaj rigardis min per frandemaj okuloj. Poste li diris al mi: ”Ne restu do kontraŭ mi. Venu sidiĝi apud mi”. Kaj poste, ha! sinjoro doktoro, li renversis min sur la tablon kaj li min… Ho! sinjoro doktoro, mi ruĝiĝas rememorante pri tio.
 
 —Tamen vi ja deziris tion, sinjorino.
 
@@ -4582,9 +4570,7 @@ Elingita glavo
 
 Knabo rigardas aŭtomobiliston, kiu ŝvitante ŝanĝas radon de sia veturilo. Li tedas lin per siaj stultaj rimarkoj:
 
-—Mia paĉjo havas du aŭtojn, kaj ĉe ĉiu li havas du vicradojn. Ha! inteligenta estas mia paĉjo. Por esti sekura, mia pa-
-
-ĉjo havas ankaŭ du krikojn. Kaj mia paĉjo havas du…
+—Mia paĉjo havas du aŭtojn, kaj ĉe ĉiu li havas du vicradojn. Ha! inteligenta estas mia paĉjo. Por esti sekura, mia paĉjo havas ankaŭ du krikojn. Kaj mia paĉjo havas du…
 
 La tedata aŭtomobilisto, kiu ĵus finis sian riparon kaj urinas en angulo, turnas sin al la knabo kaj kolere krias:
 
@@ -5283,9 +5269,7 @@ tute proksime, mi eligis teruran krion: ˘˛˛ąaa!
 
 —Ve, mi fekaĉis en mian pantalonon.
 
-La ĉeestantaron konsternas tia triviala esprimmaniero, nekutima en la mondumo. La sinjorinoj krietas: ŝoke! La sinjoroj maĉas siajn lipharojn. La grafino provas ripari la bedaŭ-
-
-rindan incidenton:
+La ĉeestantaron konsternas tia triviala esprimmaniero, nekutima en la mondumo. La sinjorinoj krietas: ŝoke! La sinjoroj maĉas siajn lipharojn. La grafino provas ripari la bedaŭrindan incidenton:
 
 —Estas facile kompreneble, ke en tia situacio, kiam oni troviĝas antaŭ la faŭko de tigro, la organismo reagas…
 
@@ -5911,9 +5895,7 @@ Junaj kaj maljunaj kuniklinoj estas pretaj helpi la lernanton.
 
 Ili vicigas sin, kaj baldaŭ oni aŭdas:
 
-—Bonan tagon, sinjorino — Dankon, sinjorino — Bonan tagon, sinjorino — Dankon, sinjorino — Bonan tagon, sinjori-no — Dankon, sinjorino — Bonan tagon, sinjorino… Ho! par-
-
-donu, paĉjo!
+—Bonan tagon, sinjorino — Dankon, sinjorino — Bonan tagon, sinjorino — Dankon, sinjorino — Bonan tagon, sinjori-no — Dankon, sinjorino — Bonan tagon, sinjorino… Ho! pardonu, paĉjo!
 
 
 Sinjorino Baniko ricevas de amanto ĉinĉilpeltan mantelon.

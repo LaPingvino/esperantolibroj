@@ -31,17 +31,13 @@ longe forestantaj, malproksime loĝantaj parencoj, kiuj jam de
 
 longe fremdiĝis unu al la alia kaj malgraŭ tio havas simpation, kiuj precize montras la saman originon, kie ili naskiĝis)
 
-simpatioj, kies efikoj etendiĝas malproksimen trans niaj komprensentoj. Kaj kiom ni scias, antaŭsignoj estas eble la sim-
-
-patioj ekzistantaj inter la naturo kaj la homoj.
+simpatioj, kies efikoj etendiĝas malproksimen trans niaj komprensentoj. Kaj kiom ni scias, antaŭsignoj estas eble la simpatioj ekzistantaj inter la naturo kaj la homoj.
 
 Kiam mi estis ankoraŭ apenaŭ sesjara knabino, mi aŭdis
 
 iun vesperon, ke Bessie Leaven diras al Martha Abbot, ke ŝi
 
-sonĝis pri infaneto, kaj ke tio estas certa antaŭsigno de mizero kaj malfeliĉo por ni mem aŭ por la parencoj. Tiu inter-
-
-parolo verŝajne ne estus fiksinta sin tiel forte en mia memoro, se ne tuj poste okazus io, kio konservis ĝin tie por ĉiam.
+sonĝis pri infaneto, kaj ke tio estas certa antaŭsigno de mizero kaj malfeliĉo por ni mem aŭ por la parencoj. Tiu interparolo verŝajne ne estus fiksinta sin tiel forte en mia memoro, se ne tuj poste okazus io, kio konservis ĝin tie por ĉiam.
 
 La sekvantan tagon Bessie estis vokita al la mortlito de sia plej
 
@@ -68,9 +64,7 @@ en sep sekvaj noktoj, tuj kiam mi fermis la okulojn por dormi.
 
 Tiu ĉiama revenado de unu sola aperaĵo estis al mi tre malagrabla — tiu stranga revenado de la sama bildo malkvietigis
 
-min, kaj igis min nervema, kiam proksimiĝis la tempo de enlitiĝo kaj kun ĝi la vizio. Estis la akompano de tiu infan-fanto-
-
-mo, kiu vekis min en tiu luna nokto, kiam mi aŭdis la krion.
+min, kaj igis min nervema, kiam proksimiĝis la tempo de enlitiĝo kaj kun ĝi la vizio. Estis la akompano de tiu infan-fantomo, kiu vekis min en tiu luna nokto, kiam mi aŭdis la krion.
 
 Kaj en la posttagmezo de la sekvanta tago venis al mi servistino kun komisio, ke en la ĉambro de Fairfax estas iu, kiu
 
@@ -140,9 +134,7 @@ patrino eligis lin el ĝi, sed apenaŭ li estis libera, li tuj reiris al
 
 siaj kunuloj kaj malvirtaĵoj. Lia kapo neniam estis forta, tion
 
-vi scias, kaj la friponoj, inter kiuj li vivis, trompis lin kaj priŝtelis en neaŭdita maniero. Antaŭ tri semajnoj li venis en Ga-
-
-teshead kaj postulis, ke la sinjorino cedu al li la tutan bienon.
+vi scias, kaj la friponoj, inter kiuj li vivis, trompis lin kaj priŝtelis en neaŭdita maniero. Antaŭ tri semajnoj li venis en Gateshead kaj postulis, ke la sinjorino cedu al li la tutan bienon.
 
 ŝi rifuzis, ĉar pro lia diboĉado kaj ekstravagancoj ŝiaj posedaĵoj jam de longe malpligrandiĝis. Li do reiris Londonon kaj
 
@@ -631,9 +623,7 @@ reportis al mi miajn ĉapelon kaj ŝalojn kaj kondukate de ŝi, mi
 
 eliris la dometon por direkti min al la sinjora loĝejo. Ankaŭ
 
-akompanate de ŝi mi antaŭ ĉirkaŭ naŭ jaroj laŭiris la piedvojon, kiun mi nun laŭiris. En malluma, nebula, sovaĝa ma-
-
-teno de januaro mi estis forlasinta la malamikan loĝejon kaj
+akompanate de ŝi mi antaŭ ĉirkaŭ naŭ jaroj laŭiris la piedvojon, kiun mi nun laŭiris. En malluma, nebula, sovaĝa mateno de januaro mi estis forlasinta la malamikan loĝejon kaj
 
 tion mi faris kun senespero kaj ĉagrenplena koro — kun sentoj de ekzilito kaj malbenito — por serĉi malvarman havenon
 
@@ -688,13 +678,9 @@ tiu, kiun mi povis memori, tiu gracilonga, blonda dekunujara
 
 knabino.
 
-ĉi tiu estis plenkreska fraŭlino en sia plena florado, blanka kaj delikata kiel vakso, kun regulaj vizaĝtrajtoj, bluaj oku-
+ĉi tiu estis plenkreska fraŭlino en sia plena florado, blanka kaj delikata kiel vakso, kun regulaj vizaĝtrajtoj, bluaj okuloj kaj buklaj flavaj haroj. Ankaŭ ŝi portis nigran veston; la
 
-loj kaj buklaj flavaj haroj. Ankaŭ ŝi portis nigran veston; la
-
-formo de tiu vesto tamen estis tiel diversa de tiu de ŝia fratino — tiel pli laŭmoda kaj gracia — ke ĝi aspektis same moder-
-
-na kiel la alia aspektis puritana.
+formo de tiu vesto tamen estis tiel diversa de tiu de ŝia fratino — tiel pli laŭmoda kaj gracia — ke ĝi aspektis same moderna kiel la alia aspektis puritana.
 
 Ambaŭ fratinoj havis unu vizaĝtrajton simila al tiu de la
 
@@ -708,9 +694,7 @@ iom pli molaj, tamen ili akrigis la alie tiel petorŝercan, ĉarman
 
 vizaĝon.
 
-Kiam mi iris al la du fratinoj, ili leviĝis por diri al mi bonvenon, kaj ambaŭ alparolis min kiel fraŭlinon Eyre. La salu-
-
-to de Eliza estis elparolata en mallonga, abrupta maniero, kaj
+Kiam mi iris al la du fratinoj, ili leviĝis por diri al mi bonvenon, kaj ambaŭ alparolis min kiel fraŭlinon Eyre. La saluto de Eliza estis elparolata en mallonga, abrupta maniero, kaj
 
 dume ŝia vizaĝo eĉ ne montris rideton. Post la reciproka saluto ŝi residiĝis, direktis siajn rigardojn sur la fajrejon kaj ŝajnis
 
@@ -741,9 +725,7 @@ Mokrideto, ĉu kaŝita ĉu malkaŝita ne plu faris sur min la
 
 impreson, kiun alie ĝi kutimis fari. Tiel sidante tie inter miaj
 
-kuzinoj, mi estis mirigita pri la indiferenteco, kiun al mi kaŭzis la kompleta malatento de unu kaj la duone sarkasma ĝen-
-
-tileco de la alia. Eliza ne estis kapabla humiligi min, Georgiana ne povis ĝeni mian trankvilecon.
+kuzinoj, mi estis mirigita pri la indiferenteco, kiun al mi kaŭzis la kompleta malatento de unu kaj la duone sarkasma ĝentileco de la alia. Eliza ne estis kapabla humiligi min, Georgiana ne povis ĝeni mian trankvilecon.
 
 Mi vere havis aliajn aferojn por pripensi. Dum la lastaj monatoj min regis sentoj, kiuj estis tiom pli potencaj ol kiuj ajn
 
@@ -856,9 +838,7 @@ La konata vizaĝo estis tie: malhela, severa, senkompata kiel
 
 kapablis moligi — tiuj okuloj, kiuj antaŭe fulme sendis al mi
 
-nur malamon kaj koleron kaj minacojn! Kiel vekiĝis la memoro al la angoro kaj al la mizero de mia juneco, kiam mi revi-
-
-dis tiujn akrajn vizaĝtrajtojn! Tamen mi kliniĝis super ŝi kaj
+nur malamon kaj koleron kaj minacojn! Kiel vekiĝis la memoro al la angoro kaj al la mizero de mia juneco, kiam mi revidis tiujn akrajn vizaĝtrajtojn! Tamen mi kliniĝis super ŝi kaj
 
 kisis ŝin.
 
@@ -871,9 +851,7 @@ kisis ŝin.
 Iam mi ĵuris, ke neniam plu mi nomos ŝin onklino. Sed
 
 
-rompon de tiu ĵuro mi ne rigardis kiel pekon en tiu momento. Miaj fingroj ĉirkaŭprenis la manon, kiu kuŝis sur la lito-
-
-kovrilo: se ŝi estus preminta mian, mi sentus varman kaj
+rompon de tiu ĵuro mi ne rigardis kiel pekon en tiu momento. Miaj fingroj ĉirkaŭprenis la manon, kiu kuŝis sur la litokovrilo: se ŝi estus preminta mian, mi sentus varman kaj
 
 koran ĝojon. Sed nesentemaj karakteroj ne facile moliĝas, kaj
 
@@ -962,9 +940,7 @@ mortinta! Ho kiel arde mi nun deziras, ke vere ŝi mortus!”
 
 ”Stranga deziro, sinjorino Reed! Kial do vi tiel ŝin malamas?”
 
-”ĉiam mi malamis ŝian patrinon, ĉar ŝi estis la sola fratino de mia edzo kaj li amis ŝin kun grandega amo. Li kon-
-
-traŭstaris, ke la familio forrifuzu ŝin, kiam ŝi faris tian abomenan mezaliancon. Kaj kiam venis la sciigo pri ŝia morto, li
+”ĉiam mi malamis ŝian patrinon, ĉar ŝi estis la sola fratino de mia edzo kaj li amis ŝin kun grandega amo. Li kontraŭstaris, ke la familio forrifuzu ŝin, kiam ŝi faris tian abomenan mezaliancon. Kaj kiam venis la sciigo pri ŝia morto, li
 
 ploris kiel malsaĝulo. Li nepre volis, ke la infano estu transportata al li, kvankam mi petegis lin, ke li enpensionigu ĝin
 
@@ -1068,16 +1044,12 @@ sovaĝaj rozoj elrigardas el nesto de akcentoro.
 
 Iun matenon mi komencis skizi vizaĝon, sed ne sciis kian.
 
-Mi prenis molan, nigran penikon, igis ĝin pinta kaj komencis diligente labori. Baldaŭ sur la papero staris larĝa, elstaran-
-
-ta frunto, la linioj de la vizaĝo estis akraj kaj angulformaj. La
+Mi prenis molan, nigran penikon, igis ĝin pinta kaj komencis diligente labori. Baldaŭ sur la papero staris larĝa, elstaranta frunto, la linioj de la vizaĝo estis akraj kaj angulformaj. La
 
 
 konturoj faris al mi plezuron kaj miaj fingroj vigle moviĝis
 
-por aldoni la ceterajn trajtojn. Akre konturiĝantaj, horizontalaj brovoj devis esti metataj sub tiu frunto; poste sekvis bel-
-
-forma nazo kun rekta dorso kaj larĝaj nazaloj, kaj granda sed
+por aldoni la ceterajn trajtojn. Akre konturiĝantaj, horizontalaj brovoj devis esti metataj sub tiu frunto; poste sekvis belforma nazo kun rekta dorso kaj larĝaj nazaloj, kaj granda sed
 
 moviĝebla buŝo; dika mentono kun sulko en la mezo; poste
 
@@ -1117,9 +1089,7 @@ Georgiana venis por rigardi la portreton. La aliaj desegnaĵoj
 
 multe plaĉis al ŝi, sed la portreton ŝi nomis ”malbelega viro”.
 
-Ambaŭ ŝajnis miri pro mia lerteco. Mi proponis ankaŭ desegni ilian portreton kaj ĉiu pozis tiucele. Poste Georgiana alpor-
-
-tis al mi sian albumon. Mi promesis al ŝi akvarelon kaj per tio
+Ambaŭ ŝajnis miri pro mia lerteco. Mi proponis ankaŭ desegni ilian portreton kaj ĉiu pozis tiucele. Poste Georgiana alportis al mi sian albumon. Mi promesis al ŝi akvarelon kaj per tio
 
 ŝi fariĝis bonhumora. ŝi proponis al mi promenadon en la
 
@@ -1154,9 +1124,7 @@ kvin minutojn en la ĉambro de sia malsana patrino, krom tio
 
 ŝi ne atentis ŝin.
 
-Eliza parolis malmulte; ŝajne ŝi ne havis la tempon interparoli kun mi. Neniam mi vidis pli laboreman personon. Mal-
-
-graŭ tio estus malfacile diri, kion fakte ŝi faris, aŭ pli bone
+Eliza parolis malmulte; ŝajne ŝi ne havis la tempon interparoli kun mi. Neniam mi vidis pli laboreman personon. Malgraŭ tio estus malfacile diri, kion fakte ŝi faris, aŭ pli bone
 
 dirite, kio estis la rezulto de ŝia laboremo. ŝi havis vekhorloĝon, kiu ĉiumatene vekis ŝin tre frue. Mi ne scias pri kio ŝi
 
@@ -1198,9 +1166,7 @@ havaĵo estu asekurita, kaj post la morto de sia patrino — ĉar
 
 estis tute neverŝajne, ke iam ĉi tiu resaniĝu, aŭ ke la nuna
 
-stato povu longe daŭri, ŝi tre kviete rimarkis — ŝi volus efektivigi jam antaŭ longe formitan intencon: nome serĉi rifu-
-
-ĝejon tie, kie akurataj kutimoj malebligos ĉiamajn ĝenadojn,
+stato povu longe daŭri, ŝi tre kviete rimarkis — ŝi volus efektivigi jam antaŭ longe formitan intencon: nome serĉi rifuĝejon tie, kie akurataj kutimoj malebligos ĉiamajn ĝenadojn,
 
 kaj starigos potencan intermuron inter ŝi kaj la malpia mondo.
 
@@ -1229,9 +1195,7 @@ aŭ du monatojn, ĝis ĉio estos pasinta.”
 
 Mi ne demandis, kion ŝi celas per ”ĝis ĉio estos pasinta”,
 
-sed mi konjektis, ke ŝi celis la proksiman morton de sia patrino kaj la sekvontan malĝojigan enterigon. Eliza ne pli aten-
-
-tis la malfervoron kaj la plendojn de sia fratino, ol kvazaŭ tiu
+sed mi konjektis, ke ŝi celis la proksiman morton de sia patrino kaj la sekvontan malĝojigan enterigon. Eliza ne pli atentis la malfervoron kaj la plendojn de sia fratino, ol kvazaŭ tiu
 
 grumblanta, plendanta, mallaborema kreitaĵo tute ne estus
 
@@ -1253,9 +1217,7 @@ via malforteco al la forteco de aliuloj. Kaj trovante neniun, kiu
 
 bonvolas zorgi pri tia dika, senutila, malforta estaĵo, tiam vi
 
-plendas, ke vi estas malzorgata kaj malbone traktata! Vi postulas, ke la vivo donu al vi ĉiaman ŝanĝon kaj ĉiaman eksci-
-
-tadon, alie vi nomas la mondon malliberejo. Vi volas esti
+plendas, ke vi estas malzorgata kaj malbone traktata! Vi postulas, ke la vivo donu al vi ĉiaman ŝanĝon kaj ĉiaman ekscitadon, alie vi nomas la mondon malliberejo. Vi volas esti
 
 admirata kaj flatata, vi volas, ke oni amindumu vin — vi postulas muzikon, dancadon kaj societon — alie vi konsumiĝas
 
@@ -1296,9 +1258,7 @@ Ne imagu, ke iam mi lasos ligi min al vi eĉ de la plej malforta pretendo nur ti
 
 mi diras al vi: se la tuta homaro — escepte de ni ambaŭ —
 
-subite estus eksterminata de sur la tero kaj nur ni ambaŭ starus sur ĝi, tiam mi lasus vin sola sur la malnova tero kaj tran-
-
-sirus tute sola sur la novan.”
+subite estus eksterminata de sur la tero kaj nur ni ambaŭ starus sur ĝi, tiam mi lasus vin sola sur la malnova tero kaj transirus tute sola sur la novan.”
 
 ŝi eksilentis.
 
@@ -1368,9 +1328,7 @@ senmove kaj ŝajne en letargio; ŝia pala vizaĝo dronis en la
 kuseno; en la fajrujo la fajro estis estingiĝonta.
 
 
-Mi enmetis novajn karbojn, ordigis la liton kaj mia rigardo dum momento fiksiĝis sur la kuŝantino, kiu ne povis rigar-
-
-di min, kaj poste iris al la fenestro.
+Mi enmetis novajn karbojn, ordigis la liton kaj mia rigardo dum momento fiksiĝis sur la kuŝantino, kiu ne povis rigardi min, kaj poste iris al la fenestro.
 
 La pluvo bruege vipis la vitrojn; la vento fajfegis ĉirkaŭ la
 
@@ -1471,9 +1429,7 @@ vizaĝo aliiĝis; ŝi ŝajnis senti internan movon — eble la antaŭsignojn de 
 
 ”Nu, mi devas tion transiĝi. — La eterneco kuŝas antaŭ mi.
 
-Estas tial pli bone diri tion al ŝi. — Donu al mi mian tualetokesteton, malfermu ĝin kaj elprenu la leteron, kiun vi tie tro-
-
-vos.”
+Estas tial pli bone diri tion al ŝi. — Donu al mi mian tualetokesteton, malfermu ĝin kaj elprenu la leteron, kiun vi tie trovos.”
 
 
 Mi faris, kion ŝi ordonis al mi.
@@ -1508,9 +1464,7 @@ i estis datumita tri jarojn pli frue.
 
 malrapide.
 
-”ĉar mi tro multe kaj tro profunde malamis vin por kunhelpi en via financa prospero. Mi ne povis forgesi vian kon-
-
-duton al mi, Jane; mi ne povis forgesi la koleron, kun kiu vi
+”ĉar mi tro multe kaj tro profunde malamis vin por kunhelpi en via financa prospero. Mi ne povis forgesi vian konduton al mi, Jane; mi ne povis forgesi la koleron, kun kiu vi
 
 iam vin turnis al mi; kaj la manieron, en kiu vi diris al mi, ke
 
@@ -1544,9 +1498,7 @@ samtempe levos vin al feliĉo kaj prospero. Mi skribis al li. Mi
 
 skribis, ke mi bedaŭras kaŭzi al li ĉagrenon, sed ke Jane Eyre
 
-mortis pro tifo en Lowood. Vi nun agu, kiel al vi plaĉas; skribu al li kaj kontraŭdiru mian sciigon — malkovru mian men-
-
-sogon tiel baldaŭ kiel vi volos. Mi pensas, ke vi naskiĝis por
+mortis pro tifo en Lowood. Vi nun agu, kiel al vi plaĉas; skribu al li kaj kontraŭdiru mian sciigon — malkovru mian mensogon tiel baldaŭ kiel vi volos. Mi pensas, ke vi naskiĝis por
 
 esti mia turmento; mia lasta horo estas turmentata de la
 
@@ -1587,9 +1539,7 @@ mian rigardon.
 
 por ke ankaŭ Li pardonu vin — kaj estu paca.”
 
-Kompatinda, turmentita virino! Nun estis por ŝi tro malfrue. Nun ŝi ne povis plu streĉi sian volon por aliigi sian ani-
-
-mon. Dum sia vivo ŝi estis nur malaminta min — ankaŭ mortante ŝi devis malami min ankoraŭ.
+Kompatinda, turmentita virino! Nun estis por ŝi tro malfrue. Nun ŝi ne povis plu streĉi sian volon por aliigi sian animon. Dum sia vivo ŝi estis nur malaminta min — ankaŭ mortante ŝi devis malami min ankoraŭ.
 
 La flegistino eniris kaj ŝin sekvis Bessie.
 
@@ -1597,9 +1547,7 @@ Mi restis ankoraŭ duonan horon, esperante signon de amikeco kaj pardono; sed es
 
 pli fordronis en senkonscio kaj ne plu rekonsciiĝis. Je la dek
 
-unua horo en tiu nokto ŝi mortis. Mi ne estis tie por povi fermi ŝiajn okulojn; ankaŭ ŝiaj filinoj ne restis apud ŝi. La sek-
-
-vantan matenon venis la flegistino kajBessie por sciigi al ni,
+unua horo en tiu nokto ŝi mortis. Mi ne estis tie por povi fermi ŝiajn okulojn; ankaŭ ŝiaj filinoj ne restis apud ŝi. La sekvantan matenon venis la flegistino kajBessie por sciigi al ni,
 
 ke ĉio pasis. Oni jam kuŝigis ŝin sur la paradan liton. Eliza kaj
 
@@ -1611,15 +1559,11 @@ laŭta spasma plorado dirante, ke ŝi ne havas la kuraĝon iri al
 
 nun rigida, malvarma kaj senmova. La malvarmaj palpebroj
 
-kovris la akrajn, senkompatajn okulojn; la frunto kaj la rigidaj trajtoj montris ankoraŭ la markon de ŝia nefleksebla, sen-
-
-kompata animo. Tiu kadavro havis ion strangan, ion solenan
+kovris la akrajn, senkompatajn okulojn; la frunto kaj la rigidaj trajtoj montris ankoraŭ la markon de ŝia nefleksebla, senkompata animo. Tiu kadavro havis ion strangan, ion solenan
 
 por mi. Tremetante kaj malĝojante mi rigardis ĝin: ĝi inspiris al mi nenion kompatan, nenion esper-naskantan aŭ ion,
 
-kio povus agordi ripozon; sed nur korŝirantan, timigan ĉagrenon pro ŝia mizero — ne pro io, kion mi perdis — kaj mallu-
-
-ma, senlarma teruro pro la morto en tia formo.
+kio povus agordi ripozon; sed nur korŝirantan, timigan ĉagrenon pro ŝia mizero — ne pro io, kion mi perdis — kaj malluma, senlarma teruro pro la morto en tia formo.
 
 Eliza kviete rigardis malsupren al sia patrino. Post kelkaj
 
@@ -1652,9 +1596,7 @@ simpation pri sia malĝojo, nek helpon pri siaj premego kaj
 
 subteno en siaj vojaĝpreparoj. Tial mi suferis kiel eble plej
 
-multe ŝiajn malgrandanimajn ĝemadojn kaj egoistajn plendadojn, dum mi kudris kaj laboris por ŝi kaj enpakis ŝiajn to-
-
-laĵojn kaj vestojn. Vere estas, ke ŝi iris tien kaj reen farante
+multe ŝiajn malgrandanimajn ĝemadojn kaj egoistajn plendadojn, dum mi kudris kaj laboris por ŝi kaj enpakis ŝiajn tolaĵojn kaj vestojn. Vere estas, ke ŝi iris tien kaj reen farante
 
 tute nenion dum mi laboris, kaj tre ofte mi pensis: ”Nu,
 
@@ -1677,9 +1619,7 @@ Fine venis la momento de la forvojaĝo de Georgiana, sed
 tiam Eliza petis min resti ankoraŭ unu semajnon. Kiel mi
 
 
-diris: ŝiaj planoj okupis ĉiujn ŝiajn tempon kaj atenton. ŝi intencis vojaĝi al iu nekonata lando kaj la tutan tagon ŝi pasi-
-
-gis en sia ĉambro. La pordo estis ŝlosita interne, kaj ŝi okupiĝis enpakante kofrojn, malplenigante tirkestojn, kaj en tiu
+diris: ŝiaj planoj okupis ĉiujn ŝiajn tempon kaj atenton. ŝi intencis vojaĝi al iu nekonata lando kaj la tutan tagon ŝi pasigis en sia ĉambro. La pordo estis ŝlosita interne, kaj ŝi okupiĝis enpakante kofrojn, malplenigante tirkestojn, kaj en tiu
 
 laboro neniu ĝenu ŝin. De mi ŝi deziris, ke mi prizorgu la
 
@@ -1715,9 +1655,7 @@ Kiam ni disiris, ŝi diris: ”Fartu bone, kuzino Jane Eyre; mi
 
 deziras al vi ĉion bonan, vi havas prudenton.”
 
-Mi respondis: ”Ankaŭ vi ne estas senprudenta, kuzino Eliza; sed la prudento, kiun vi posedas, eble estos intermurigi-
-
-ta en franca mona˛inejo antaŭ ol pasos unu jaro. Sed tio ja
+Mi respondis: ”Ankaŭ vi ne estas senprudenta, kuzino Eliza; sed la prudento, kiun vi posedas, eble estos intermurigita en franca mona˛inejo antaŭ ol pasos unu jaro. Sed tio ja
 
 tute ne interesas min, kaj estos al mi indiferenta, se nur tio
 
@@ -1744,13 +1682,9 @@ aŭ longa tempo de foresto, tion mi ne sciis. Mi ja neniam
 
 spertis tian senton. Sed bone mi sciis, kion mi kiel infano sentis, kiam mi revenis en Gateshead post longa promenado —:
 
-tiam mi estis insultriproĉata, ĉar mi aspektis malĝoja kaj preskaŭ frostiĝinta, kaj poste mi spertis, kion signifas en Lo-
+tiam mi estis insultriproĉata, ĉar mi aspektis malĝoja kaj preskaŭ frostiĝinta, kaj poste mi spertis, kion signifas en Lowood, kiam mi revenis hejmen post longa irado el la preĝejo
 
-wood, kiam mi revenis hejmen post longa irado el la preĝejo
-
-—: tiam mi aspiris bonan riĉan manĝaĵon kaj varman kamenofajron, sed ricevis neniun el ambaŭ. Neniu el tiuj rehej-
-
-miĝoj estis tre agrabla aŭ dezirinda; neniu magneto altiris
+—: tiam mi aspiris bonan riĉan manĝaĵon kaj varman kamenofajron, sed ricevis neniun el ambaŭ. Neniu el tiuj rehejmiĝoj estis tre agrabla aŭ dezirinda; neniu magneto altiris
 
 min al certa loko kaj pligrandigis la fortecon kaj allogadon laŭ
 
@@ -1821,9 +1755,7 @@ Nun sekvis la demando: ”Kien mi tiam iru?” La tutan nokton mi sonĝis pri fr
 
 vidigis al mi, kiel ŝi fermis al mi ĉiujn pordojn de Thornfield
 
-kaj fingre montris al mi alian vojon; sinjoro Rochester kviete ĉeestis kun krucitaj brakoj kaj lasis ŝin agi; ŝajnis, ke li sar-
-
-kasme ridas pri ŝi kaj pri mi.
+kaj fingre montris al mi alian vojon; sinjoro Rochester kviete ĉeestis kun krucitaj brakoj kaj lasis ŝin agi; ŝajnis, ke li sarkasme ridas pri ŝi kaj pri mi.
 
 
 Mi ne antaŭsciigis al sinjorino Fairfax pri la tago de mia
@@ -1891,9 +1823,7 @@ min — kaj mi iris pluen.
 
 Ankaŭ sur la herbejoj de Thornfield la laboristoj vigle
 
-kolektis fojnon, aŭ reale la falĉistoj ĵus finis sian tagan laboron kaj iris hejmen kun falĉiloj, rastiloj kaj fojnoforkegoj pen-
-
-dantaj sur la ŝultroj; tia estis la horo de mia reveno. Nur unu
+kolektis fojnon, aŭ reale la falĉistoj ĵus finis sian tagan laboron kaj iris hejmen kun falĉiloj, rastiloj kaj fojnoforkegoj pendantaj sur la ŝultroj; tia estis la horo de mia reveno. Nur unu
 
 aŭ du kampojn mi estis traironta kaj la landvojon — kaj mi
 
@@ -1964,9 +1894,7 @@ krepusko! Se mi kuraĝus, mi vokus al ŝi por vidi, ĉu ŝi estas
 
 ombro aŭ io vere ekzistanta — ho elfo! sed same bone mi
 
-povus klopodi kapti bluan ignis fatuus sur la marĉo. Ho forkurintino! forkurintino!” li parolis plue, silentinte kelkan tem-
-
-pon. ”Tiel forresti de mi tutan monaton, kaj mi povas ĵuri pri
+povus klopodi kapti bluan ignis fatuus sur la marĉo. Ho forkurintino! forkurintino!” li parolis plue, silentinte kelkan tempon. ”Tiel forresti de mi tutan monaton, kaj mi povas ĵuri pri
 
 tio, ke ŝi tute min forgesis!”
 
@@ -2095,9 +2023,7 @@ prete a croquer sa petite maman anglaise1 . — Kaj tiam min
 1 estas manĝonta sian etan anglan patrinon
 
 
-kaptis la deziro, ke ankaŭ post sia edziĝo li lasu nin kviete kunigitaj kaj sub sia protektado kaj ke li ne tute ekzilu nin eks-
-
-ter la sunbrilo de sia apudesto.
+kaptis la deziro, ke ankaŭ post sia edziĝo li lasu nin kviete kunigitaj kaj sub sia protektado kaj ke li ne tute ekzilu nin ekster la sunbrilo de sia apudesto.
 
 Dek du tagoj de duba kvieteco pasis post mia reveno de
 
@@ -2113,9 +2039,7 @@ tamen estis respondinta nur per evitanta vorto kaj per unu el
 
 siaj strangaj rigardoj, kaj ŝi sciis nenion pli ol antaŭe.
 
-Tre mirigis min tamen, ke okazis neniu vojaĝo tien kaj reen, nek vizitoj al Ingramparko. Estis vere, tiu bieno kuŝis du-
-
-dek mejlojn malproksime, sur la limo de alia graflando, sed
+Tre mirigis min tamen, ke okazis neniu vojaĝo tien kaj reen, nek vizitoj al Ingramparko. Estis vere, tiu bieno kuŝis dudek mejlojn malproksime, sur la limo de alia graflando, sed
 
 kio estas tiu distanco por fajra amanto? Por tia lerta kaj senlaca rajdanto, kia estis sinjoro Rochester, tia vojo estis ja nur
 
@@ -2195,9 +2119,7 @@ la fenestra pordo de la biblioteka ĉambro estas malfermita
 
 proksimume je manlarĝo, kaj mi sciis, ke de tie oni povas
 
-bone observi min. Tial mi malsupreniris en la fruktarbo-ĝardenon. En la tuta parko ne estis loketo, kiu povis esti kompa-
-
-rata kun ĝi pri kvieteco kaj paradiza belegeco; ĉi tie kreskis la
+bone observi min. Tial mi malsupreniris en la fruktarbo-ĝardenon. En la tuta parko ne estis loketo, kiu povis esti komparata kun ĝi pri kvieteco kaj paradiza belegeco; ĉi tie kreskis la
 
 ombroriĉaj arboj, la odorantaj floroj; tre alta muro ĝin apartigis de la mastrumada korto je unu flanko, je la alia flanko
 
@@ -2205,9 +2127,7 @@ fagaleo ventoŝirmis la vastan herbejon kuŝantan post ĝi. Je la
 
 fino estis ruiniĝanta plektobarilo, la sola dispartigilo inter la
 
-solecaj grenkampoj; al tiu plektobarilo kondukis kurba piedvojeto, laŭ kies bordoj kreskis laŭroarboj etendiĝantaj ĝis gi-
-
-ganta kaŝtanujo, ĉirkaŭ kies trunko estis metita oportuna
+solecaj grenkampoj; al tiu plektobarilo kondukis kurba piedvojeto, laŭ kies bordoj kreskis laŭroarboj etendiĝantaj ĝis giganta kaŝtanujo, ĉirkaŭ kies trunko estis metita oportuna
 
 benko. Tie nevidate oni povis promeni. La roso falis; estiĝis
 
@@ -2244,17 +2164,13 @@ mi restos staranta senmove.
 
 Sed ne — la vespera kvieteco estas same bonfaranta al li
 
-kiel al mi, kaj ĉi tiu antikva ĝardeno efikas al li la saman gravitadon; kaj li paŝetas pli malproksimen. Jen li levas la bran-
-
-ĉon de grosarbetaĵo por gustumi la ĉarman frukton; ili estas
+kiel al mi, kaj ĉi tiu antikva ĝardeno efikas al li la saman gravitadon; kaj li paŝetas pli malproksimen. Jen li levas la branĉon de grosarbetaĵo por gustumi la ĉarman frukton; ili estas
 
 grandaj kiel prunoj kaj peze pendas teren. Li deŝiras maturan
 
 ĉerizon de la spaliro; ree li sin klinas super grupo da floroj, ĉu
 
-por enspiri ĝian odoron, ĉu por admiri la roserojn sur la kalikoj. — Granda tineo murmurante preterflugas min; ĝi sidi-
-
-ĝas sur planton je la piedoj de sinjoro Rochester; li vidas ĝin
+por enspiri ĝian odoron, ĉu por admiri la roserojn sur la kalikoj. — Granda tineo murmurante preterflugas min; ĝi sidiĝas sur planton je la piedoj de sinjoro Rochester; li vidas ĝin
 
 kaj kliniĝas pli profunden por atente observi ĝin.
 
@@ -2307,9 +2223,7 @@ fruktoĝardeno je ĉi tiu horo, sed pretekston mi ne trovis por
 
 povi foriri de li.
 
-Per hezitantaj paŝoj mi sekvis lin, mi cerbumis pri la rimedo tiri min el la afero, sed li mem estis tiel kvieta kaj gravmie-
-
-na, ke mi hontis pro mia konfuziĝo. La malpraveco — se mi
+Per hezitantaj paŝoj mi sekvis lin, mi cerbumis pri la rimedo tiri min el la afero, sed li mem estis tiel kvieta kaj gravmiena, ke mi hontis pro mia konfuziĝo. La malpraveco — se mi
 
 povus paroli pri nuna aŭ estonta malpraveco — ŝajnis esti nur
 
@@ -2317,9 +2231,7 @@ povus paroli pri nuna aŭ estonta malpraveco — ŝajnis esti nur
 
 ”Jane,” li ree parolis, kiam ni suriris la laŭbo-plantitan
 
-vojon kaj malrapide nin direktis al la ruiniĝanta plektobarilo kaj al la kaŝtanarbo, ”Jane, Thornfield estas belega resta-
-
-dejo en la somero, ĉu ne?
+vojon kaj malrapide nin direktis al la ruiniĝanta plektobarilo kaj al la kaŝtanarbo, ”Jane, Thornfield estas belega restadejo en la somero, ĉu ne?
 
 ”Jes, sinjoro.
 
@@ -2551,9 +2463,7 @@ perforte venki, ĝi volis sin montri, ĝi volis vivi, leviĝi, regi; jes
 
 Thornfield — mi ĝin amas, ĉar mi vivis ĉi tie plenan, feliĉegan
 
-vivon almenaŭ dum mallonga tempo. ĉi tie oni ne piedpremis min. ĉi tie mi ne ŝtoniĝis, oni ne enŝlosis min kun stul-
-
-taj animoj, oni ne metis min ekster ĉion, kio estas brila, alta
+vivon almenaŭ dum mallonga tempo. ĉi tie oni ne piedpremis min. ĉi tie mi ne ŝtoniĝis, oni ne enŝlosis min kun stultaj animoj, oni ne metis min ekster ĉion, kio estas brila, alta
 
 kaj plenforta. Mi povis vizaĝon kontraŭ vizaĝo paroli kun tio,
 
@@ -2561,9 +2471,7 @@ kion mi honoras; kun fortega, grandanima, malproksimen
 
 rigardanta karaktero. Mi konatiĝis kun vi, sinjoro Rochester,
 
-kaj teruro kaj angoro min kaptas, ĉar por ĉiam mi estos fortirata de vi. Mi vidas la necesecon de mia forvojaĝo kaj ĝi fan-
-
-tome min rigardas kiel la neceseco de la morto.”
+kaj teruro kaj angoro min kaptas, ĉar por ĉiam mi estos fortirata de vi. Mi vidas la necesecon de mia forvojaĝo kaj ĝi fantome min rigardas kiel la neceseco de la morto.”
 
 ”Kie do vi vidas tiun necesecon?” subite li demandis al mi.
 
@@ -2661,9 +2569,7 @@ duono kaj plej bona akompanantino.”
 
 ”Jane, silentu kelkajn momentojn; vi estas tro ekscitita. Ankaŭ mi klopodos kvietiĝi.”
 
-Ventopuŝo trairis la laŭro-aleon kaj murmuris tra la branĉojn de la kaŝtanujo. i iris pluen — pli kaj pli pluen ĝis ĝi for-
-
-mortis en la malproksimo. La kantado de la najtingalo estis
+Ventopuŝo trairis la laŭro-aleon kaj murmuris tra la branĉojn de la kaŝtanujo. i iris pluen — pli kaj pli pluen ĝis ĝi formortis en la malproksimo. La kantado de la najtingalo estis
 
 nun la sola sono aŭdata, kaj dum mi aŭskultis ĝin, miaj larmoj ekfluis. Sinjoro Rochester sidis senmove kaj amike kaj
 
@@ -2875,9 +2781,7 @@ okazintaĵon ĝenege terura, ke ŝi klarigus al si malbone, kion
 
 ŝi ĵus vidis. Tiu timo baldaŭ foriĝis, ĉar mia ĝojego forpelis
 
-ĉiun alian senton; kaj kvankam la vento fajfegis kaj la fulmotondro bruegis, kaj la fulmoj ĉiam denove heligis mian ĉam-
-
-bron, kaj la pluvego kiel akvofalo falis el la ĉielo, mi ne sentis plu timon kaj eĉ malmultan respektimponon. Sinjoro Ro-
+ĉiun alian senton; kaj kvankam la vento fajfegis kaj la fulmotondro bruegis, kaj la fulmoj ĉiam denove heligis mian ĉambron, kaj la pluvego kiel akvofalo falis el la ĉielo, mi ne sentis plu timon kaj eĉ malmultan respektimponon. Sinjoro Ro-
 
 chester venis tri fojojn al mia ĉambro dum la ventego por
 
@@ -2937,9 +2841,7 @@ Almozulino kun sia knabeto — ambaŭ palaj, mizeraj kaj
 
 ili renkonte kaj donis al ili la monon, kiun mi havis en mia
 
-monujo; pli ol kvar ŝilingojn; ĉiuj homoj ĉu bonaj ĉu malbonaj, devis partopreni mian feliĉegon. La korvo gratadis, la bir-
-
-detoj kantis, sed nenio estis tiel ĝoja kaj belsona kiel la
+monujo; pli ol kvar ŝilingojn; ĉiuj homoj ĉu bonaj ĉu malbonaj, devis partopreni mian feliĉegon. La korvo gratadis, la birdetoj kantis, sed nenio estis tiel ĝoja kaj belsona kiel la
 
 muziko de mia propra koro.
 
@@ -3022,9 +2924,7 @@ Mi ja ne naskiĝis por pli bona sorto ol miaj proksimuloj. Estus
 
 fea rakonto nura sonĝo, se tia sorto okazus al mi.”
 
-”Sed mi realigos tiun sonĝon. Ankoraŭ hodiaŭ mi komencos la efektivigon. Hodiaŭ matene mi skribis al mia bankie-
-
-ro en Londono, ke li sendu al mi certajn juvelojn, kiujn li konservas por mi — heredaĵojn de la sinjorinoj de Thornfield. Mi
+”Sed mi realigos tiun sonĝon. Ankoraŭ hodiaŭ mi komencos la efektivigon. Hodiaŭ matene mi skribis al mia bankiero en Londono, ke li sendu al mi certajn juvelojn, kiujn li konservas por mi — heredaĵojn de la sinjorinoj de Thornfield. Mi
 
 esperas, ke post du aŭ tri tagoj mi povu ŝuti ilin sur viajn
 
@@ -3059,9 +2959,7 @@ krom via simpla, kvakersimila guvernistino.”
 
 delikata kaj elfsimila.”
 
-”Malgranda kaj sensignita, vi volas diri. Ho, sinjoro, vi sonĝas, aŭ vi volas moki min. Pro la boneco de Dio, ne estu iro-
-
-nia!”
+”Malgranda kaj sensignita, vi volas diri. Ho, sinjoro, vi sonĝas, aŭ vi volas moki min. Pro la boneco de Dio, ne estu ironia!”
 
 ”Mi ankoraŭ sukcesos en tio, ke la mondo akceptos vin kiel
 
@@ -3083,9 +2981,7 @@ plu via iama Jane Eyre, sed simio en arlekena vestaĵo — pigo
 
 en pruntitaj plumoj. Vere, sinjoro Rochester, pli mi amus vidi
 
-vin en teatra kostumo, ol min mem en la robo de korteganino. Kaj mi ne diras, ke vi estas bela, sinjoro, kvankam mi sen-
-
-lime vin amas: multe tro kore kaj vere por flati vin. Tial ankaŭ
+vin en teatra kostumo, ol min mem en la robo de korteganino. Kaj mi ne diras, ke vi estas bela, sinjoro, kvankam mi senlime vin amas: multe tro kore kaj vere por flati vin. Tial ankaŭ
 
 vi ne flatu min.”
 
@@ -3199,15 +3095,11 @@ ol iu ajn triumfo, kiun mi povus venki. Kial vi ridetas, Jane?
 
 Kion do signifas tiu neklarigebla, nebela ŝangiĝo de via vizaĝesprimo?”
 
-”Mi pensis, sinjoro (pardonu al mi tiun ideon, kiu estis senvola) mi pensis pri Herkuleso kaj Samson kaj al iliaj ĉarmu-
-
-linoj —”
+”Mi pensis, sinjoro (pardonu al mi tiun ideon, kiu estis senvola) mi pensis pri Herkuleso kaj Samson kaj al iliaj ĉarmulinoj —”
 
 ”Vere, mia eta elfo —”
 
-”Eksilentu, sinjoro! Vi ne parolas tre saĝe en ĉi tiu momento; ne multe pli saĝe ol agis tiuj du viroj. Sed, se ili estus edzi-
-
-ĝintaj, ili sendube per sia severeco kiel edzoj, estus kompensintaj sian malsaĝecon kiel svatiĝantoj, — kaj mi timas, ke vi
+”Eksilentu, sinjoro! Vi ne parolas tre saĝe en ĉi tiu momento; ne multe pli saĝe ol agis tiuj du viroj. Sed, se ili estus edziĝintaj, ili sendube per sia severeco kiel edzoj, estus kompensintaj sian malsaĝecon kiel svatiĝantoj, — kaj mi timas, ke vi
 
 agus tutsame. Mi dezirus jam nun scii, kion vi respondos al
 
@@ -3221,13 +3113,9 @@ vi petus ion al mi —”
 
 ”Certe, sinjoro, mi petos ion, mi havas peton farotan.”
 
-”Parolu! Sed se vi rigardos supren kaj ridas al mi per tia esprimo, tiam mi ĵuras plenumi vian peton antaŭ ol mi ĝ-
+”Parolu! Sed se vi rigardos supren kaj ridas al mi per tia esprimo, tiam mi ĵuras plenumi vian peton antaŭ ol mi ĝnos, kaj tio faros el mi malsaĝulon.”
 
-nos, kaj tio faros el mi malsaĝulon.”
-
-”Tute ne, sinjoro. Mi petas nur la jenon: ne venigu la juvelojn, kaj ne kronu min per rozoj; vi ja povus same bone bor-
-
-deri per veraj oraj strioj tiun simplan poŝtukon, kiun vi tenas
+”Tute ne, sinjoro. Mi petas nur la jenon: ne venigu la juvelojn, kaj ne kronu min per rozoj; vi ja povus same bone borderi per veraj oraj strioj tiun simplan poŝtukon, kiun vi tenas
 
 en la mano.”
 
@@ -3270,9 +3158,7 @@ pro la amo de Dio, ne metu sur vin neporteblan ŝarĝon! Ne
 
 aspiru venenon — ne fariĝu vera Evo en miaj manoj!”
 
-”Kial ne, sinjoro? Vi ja ĵus diris al mi, ke vi amas esti venkata kaj kiel volonte vi lasas vnvinki. ĉu vi ankaŭ ne opi-
-
-nias, ke mi devas uzi tiun konfeson kaj ke mi devas komenci
+”Kial ne, sinjoro? Vi ja ĵus diris al mi, ke vi amas esti venkata kaj kiel volonte vi lasas vnvinki. ĉu vi ankaŭ ne opinias, ke mi devas uzi tiun konfeson kaj ke mi devas komenci
 
 per flatado kaj petado —, eĉ se necese per plorado — nur por
 
@@ -3298,10 +3184,7 @@ de mi la penson kuniĝi kun koboldeto aŭ salamandro, Sed,
 
 kara etulino, kion do vi volus peti? — Rapide diru!”
 
-”Jen, nun vi estas vere malpli ol ĝentila. Sed tiu malĝentileco estas al mi pli agrabla ol flataĵo. Pli volonte mi estas etu-
-
-
-lino ol anĝelo. Jen kion mi volus demandi: Kial do vi tiel penis
+”Jen, nun vi estas vere malpli ol ĝentila. Sed tiu malĝentileco estas al mi pli agrabla ol flataĵo. Pli volonte mi estas etulino ol anĝelo. Jen kion mi volus demandi: Kial do vi tiel penis
 
 kredigi al mi, ke vi intencis edziĝi kun fraŭlino Ingram?”
 
@@ -3329,13 +3212,9 @@ agis.”
 
 petas, sinjoro — — fraŭlino Ingram?”
 
-”Nu, do; aŭskultu; laŭŝajne mi amindumis fraŭlinon Ingram, dezirante, ke vi enamiĝu same freneze je mi, kiel mi en-
+”Nu, do; aŭskultu; laŭŝajne mi amindumis fraŭlinon Ingram, dezirante, ke vi enamiĝu same freneze je mi, kiel mi enamiĝis je vi; kaj mi sciis, ke ĵaluzo estos mia plej forta samligano, kiun mi povus alvoki por helpi min!”
 
-amiĝis je vi; kaj mi sciis, ke ĵaluzo estos mia plej forta samligano, kiun mi povus alvoki por helpi min!”
-
-”Bonege! — Nun vi estas malgranda — ne multe pli granda ol la supro de mia malgranda fingro. Estas hontinda mal-
-
-justaĵo tiel agi. ĉu vi tiam tute ne pensis pri la sentoj de fraŭlino Ingram, sinjoro?”
+”Bonege! — Nun vi estas malgranda — ne multe pli granda ol la supro de mia malgranda fingro. Estas hontinda maljustaĵo tiel agi. ĉu vi tiam tute ne pensis pri la sentoj de fraŭlino Ingram, sinjoro?”
 
 ”ŝiaj sentoj koncentriĝas nur en unu punkto, nome en ŝia
 
@@ -3372,9 +3251,7 @@ doloron, kiun mi mem sentis antaŭ nelonge?”
 
 ”Tion vi povos, mia malgranda knabineto. Sur la tuta tero
 
-troviĝas neniu alia, krom vi, kiu sentas por mi la saman puran amon, ĉar la kredo al via amo, Jane, estas la saniga, bon-
-
-faranta balzamo, kiun mi bezonas por mia animo.”
+troviĝas neniu alia, krom vi, kiu sentas por mi la saman puran amon, ĉar la kredo al via amo, Jane, estas la saniga, bonfaranta balzamo, kiun mi bezonas por mia animo.”
 
 Mi premis miajn lipojn sur lian manon, kiu ripozis sur mia
 
@@ -3566,9 +3443,7 @@ tiom da loko estas en la nova veturilo. Ho, mademoiselle, petu lin por mi, ke li
 
 ”Tion mi petos, Adèle,” kaj ĝoja, ĉar mi povis foriri de mia
 
-malgaja admonistino, mi kun la knabino foriris de ŝi. La veturilo staris preta, la veturigisto ĵus haltis antaŭ la ĉefa porta-
-
-lo; mia sinjoro kaj ordonanto iris tien kaj reen antaŭ la domo,
+malgaja admonistino, mi kun la knabino foriris de ŝi. La veturilo staris preta, la veturigisto ĵus haltis antaŭ la ĉefa portalo; mia sinjoro kaj ordonanto iris tien kaj reen antaŭ la domo,
 
 Piloto malpacience sekvis lin de proksime.
 
@@ -3584,9 +3459,7 @@ pli bone.”
 
 Li parolis en tre ordona tono; liaj rigardoj mirigis min. Mi
 
-estis ankoraŭ sub la malvarma influo de la avertoj de sinjorino Fairfax; pensante pri la dubo, kiun ŝi eldiris, min ree ata-
-
-kis kvazaŭ tremfrosto. Miaj esperoj estis premitaj pro sento
+estis ankoraŭ sub la malvarma influo de la avertoj de sinjorino Fairfax; pensante pri la dubo, kiun ŝi eldiris, min ree atakis kvazaŭ tremfrosto. Miaj esperoj estis premitaj pro sento
 
 de necerteco kaj senbazeco. La konscio de mia povo super li
 
@@ -3690,9 +3563,7 @@ al la luno; ĉar estas nur aero; kaj vi ne povas flugi, nek mademoiselle.”
 
 ”Adèle, rigardu tiun kamparon.”
 
-Ni estis nun ekster la pordego de Thornfield kaj la veturilo senskue laŭiris la ebenan landvojon al Millcote. Pro la ura-
-
-gano ne estis polvo sur la vojo; la malaltaj kreskaĵ-bariloj
+Ni estis nun ekster la pordego de Thornfield kaj la veturilo senskue laŭiris la ebenan landvojon al Millcote. Pro la uragano ne estis polvo sur la vojo; la malaltaj kreskaĵ-bariloj
 
 ambaŭflanke de la vojo brilis verde pro la freŝa pluvego.
 
@@ -3731,13 +3602,9 @@ izolita loko — ekzemple al la luno — kaj ĝi fingre montris
 
 tien, kie la luno nun ruĝe brilas trans la altaĵo — kaj rakontis al mi pri la alabastraj kavernoj kaj arĝentaj valoj, kie ni
 
-povus vivi. Mi diris, ke volonte mi irus kun ĝi, sed mi memorigis la etan estaĵon, kiel ĵus vi faris, ke mi ne posedas flugi-
+povus vivi. Mi diris, ke volonte mi irus kun ĝi, sed mi memorigis la etan estaĵon, kiel ĵus vi faris, ke mi ne posedas flugilojn por flugi.”
 
-lojn por flugi.”
-
-’Ho,’ respondis la elfo, ’tio ne malhelpas! Jen vi havas talismanon, kiu forigos ĉiujn barilojn,’ kaj ĝi levis antaŭ miaj oku-
-
-loj helan, oran ringon.
+’Ho,’ respondis la elfo, ’tio ne malhelpas! Jen vi havas talismanon, kiu forigos ĉiujn barilojn,’ kaj ĝi levis antaŭ miaj okuloj helan, oran ringon.
 
 ’ŝovu ĝin ĉirkaŭ la kvaran fingron de mia maldekstra mano
 
@@ -3759,9 +3626,7 @@ luno —?”
 
 ”Mademoiselle estas ja elfo,” li diris misterplene flustrante. Tiam mi diris al ŝi, ke ĉio tio estas nur babilaĵo, kiun ŝi ne
 
-atentu; kaj ŝi siaflanke montris riĉan kvanton da veraj francaj skeptikaĵoj, dum ŝi nomis sinjoron Rochester vera men-
-
-sogulo ”un vrai menteur” dirante al li, ke ŝi ne atentos liajn
+atentu; kaj ŝi siaflanke montris riĉan kvanton da veraj francaj skeptikaĵoj, dum ŝi nomis sinjoron Rochester vera mensogulo ”un vrai menteur” dirante al li, ke ŝi ne atentos liajn
 
 feorakontojn, kaj ke ”du reste il n’y avait pas de fees, et quand
 
@@ -3786,9 +3651,7 @@ silkaĵo kaj belega roza atlaso. Ree mi flustris al li, ke li same
 
 bone povus aĉeti por mi oran veston kaj arĝentan ĉapelon,
 
-ĉar neniam mi havus la kuraĝon porti la vestojn, kiujn li elektis. Li estis obstina kiel ŝtono kaj post senfina peno mi sukce-
-
-sis decidigi lin, ke li ŝanĝis ilntraŭ hele perlogriza robo
+ĉar neniam mi havus la kuraĝon porti la vestojn, kiujn li elektis. Li estis obstina kiel ŝtono kaj post senfina peno mi sukcesis decidigi lin, ke li ŝanĝis ilntraŭ hele perlogriza robo
 
 el silko.
 
@@ -3835,9 +3698,7 @@ riĉaĵon.”
 
 Post tiu penso, laŭ kiu mi agis ankoraŭ la saman tagon, mi
 
-denove ricevis kuraĝon rigardi mian ordonanton kaj amanton en la okulojn, kiuj daŭre serĉis miajn, kvankam mi fortur-
-
-nis miajn vizaĝon kaj okulojn. Li ridetis, kaj al mi lia rideto
+denove ricevis kuraĝon rigardi mian ordonanton kaj amanton en la okulojn, kiuj daŭre serĉis miajn, kvankam mi forturnis miajn vizaĝon kaj okulojn. Li ridetis, kaj al mi lia rideto
 
 estis simila al tiu, per kiu sultano kutimas feliĉigi la sklavinon,
 
@@ -3849,9 +3710,7 @@ mi; ĝi estis ankoraŭ ruĝa pro mia pasia premo.
 
 Mi diris: ”Vi ne bezonas tiom min rigardi; se vi ankoraŭ
 
-foje faras tion, mi ĝis la fino portos nenion krom miaj malnovaj vestoj de Lowood. Mi edzinigos min en ĉi tiu siringkolo-
-
-ra vesteto el katuno kaj el la perlogrizaj silkaĵoj vi povos farigi
+foje faras tion, mi ĝis la fino portos nenion krom miaj malnovaj vestoj de Lowood. Mi edzinigos min en ĉi tiu siringkolora vesteto el katuno kaj el la perlogrizaj silkaĵoj vi povos farigi
 
 por vi noktoveston, kaj el la nigra atlaso senfinan aron da
 
@@ -3886,9 +3745,7 @@ bareloj da karno kaj provizo da nigraj okuloj?”
 
 al la loĝantinoj de haremoj. Oni akceptus min tie kaj mi instigus al ribelado. Kaj vi, trivosta paŝao, baldaŭ starus antaŭ
 
-ni kiel katenita malliberulo; kaj mi ne konsentus al senkatenigo antaŭ ol vi estus subskribinta liberalan leĝon, kian des-
-
-poto ankoraŭ neniam donis.”
+ni kiel katenita malliberulo; kaj mi ne konsentus al senkatenigo antaŭ ol vi estus subskribinta liberalan leĝon, kian despoto ankoraŭ neniam donis.”
 
 ”Mi submetus min al vi senkondiĉe, mia eta Jane.”
 
@@ -3908,9 +3765,7 @@ tiu antaŭ la altaro. Vi postulos ankoraŭ tute specialajn kondiĉojn; tion mi j
 
 line Varens? pri la diamantoj kaj la kaŝmiraj ŝaloj, kiujn vi
 
-donacis al ŝi. Mi ne volas esti via angla Céline Varens. Mi daŭrigos esti la guvernistino de Adèle, per tio mi perlaboras enlo-
-
-ĝadon kaj salajron, kaj krom tio ankoraŭ tridek sterlingajn
+donacis al ŝi. Mi ne volas esti via angla Céline Varens. Mi daŭrigos esti la guvernistino de Adèle, per tio mi perlaboras enloĝadon kaj salajron, kaj krom tio ankoraŭ tridek sterlingajn
 
 funtojn. Per tiu mono mi aĉetos miajn vestojn, kaj vi donos al
 
@@ -3994,9 +3849,7 @@ okupadon por li; ĉar mi certe decidis ne pasigi kun li la vesperon tête-à-tet
 
 sciis, ke li amis kanti; bonaj kantistoj ordinare amas tion. Mi
 
-mem ne povis kanti kaj laŭ lia severa opinio mi eĉ ne posedis muzikan talenton. Sed estis al mi ĝojego aŭdi bonan kan-
-
-tadon. Apenaŭ krepuskiĝis kaj venis la horo de la romantiko
+mem ne povis kanti kaj laŭ lia severa opinio mi eĉ ne posedis muzikan talenton. Sed estis al mi ĝojego aŭdi bonan kantadon. Apenaŭ krepuskiĝis kaj venis la horo de la romantiko
 
 kaj apenaŭ ĝi etendis sian bluan kaj orstelan standardon
 
@@ -4132,9 +3985,7 @@ Kun tiu tiel komencita sistemo mi daŭrigis la tutan provotempon kaj eĉ kun la 
 
 ĉiuokaze en tiu maniero mi daŭre tenis lin en kolereta
 
-humoro; sed ĉion konsiderante, mi tamen rimarkis, ke li eksterordinare bone sin amuzis, kaj ke ŝafa submetiĝo kaj turto-
-
-simila sentimentaleco, kiuj nur pligrandigus lian despotismon, estus malpli konvenintaj liajn prudenton, racion kaj
+humoro; sed ĉion konsiderante, mi tamen rimarkis, ke li eksterordinare bone sin amuzis, kaj ke ŝafa submetiĝo kaj turtosimila sentimentaleco, kiuj nur pligrandigus lian despotismon, estus malpli konvenintaj liajn prudenton, racion kaj
 
 precipe lian tutan estetikan senton.
 
@@ -4239,9 +4090,7 @@ Mi iros eksteren por rigardi kia estas la vetero.” Ne sole la
 
 trorapidaj preparoj nervigis min, sed ankaŭ la atendo de
 
-grandaj ŝanĝoj — la nova vivo, kiu morgaŭ komenciĝos. Sendube tiuj du cirkonstancoj kunlaboris por fari min senripo-
-
-ze ekscitita kaj sendube ĉio kune pelis min en la mallumiĝantan parkon je ĉi tiu malfrua horo; sed tria kaŭzo pli influis
+grandaj ŝanĝoj — la nova vivo, kiu morgaŭ komenciĝos. Sendube tiuj du cirkonstancoj kunlaboris por fari min senripoze ekscitita kaj sendube ĉio kune pelis min en la mallumiĝantan parkon je ĉi tiu malfrua horo; sed tria kaŭzo pli influis
 
 mian animon ol la du aliaj.
 
@@ -4349,9 +4198,7 @@ en la provizo- ĉambron. Post tio mi direktis min al la biblioteka ĉambro por c
 
 vidi belan hejmecan kamenofajron post sia rehejmiĝo. La fajro jam longe estis bruligita kaj gaje brulis. Mi ŝovis brakseĝon
 
-apud la kamenon, kaj rulis tablon antaŭ ĝin; la fenestrokurtenojn mi tiris malsupren kaj ordonis, ke oni enportu la bru-
-
-ligotajn kandelojn. Farinte tiujn aranĝojn, mi ne povis kviete sidiĝi, eĉ mi ne povis resti hejme. Jen la malgranda franca
+apud la kamenon, kaj rulis tablon antaŭ ĝin; la fenestrokurtenojn mi tiris malsupren kaj ordonis, ke oni enportu la bruligotajn kandelojn. Farinte tiujn aranĝojn, mi ne povis kviete sidiĝi, eĉ mi ne povis resti hejme. Jen la malgranda franca
 
 kamenhorloĝo de la ĉambro kaj la malnova horloĝo en la
 
@@ -4417,9 +4264,7 @@ svingis ĝin alte super la kapo. Mi kuris renkonte al li.
 
 ”Jen rigardu!” li kriis, klinante sin malsupren kaj etendante
 
-al mi la manon,” vi ne povas vivi sen mi, tio ja estas tre klara. Metu la piedon sur la pinton de mia boto, donu al mi am-
-
-baŭ manojn kaj saltu sur la ĉevalon.”
+al mi la manon,” vi ne povas vivi sen mi, tio ja estas tre klara. Metu la piedon sur la pinton de mia boto, donu al mi ambaŭ manojn kaj saltu sur la ĉevalon.”
 
 Mi obeis. La ĝojo tremetigis min, mi salte surĉevaliĝis. Li
 
@@ -4442,9 +4287,7 @@ vento!”
 
 ”Vere —pluvo kaj vento! Jes, vi estas malseka kiel virineto
 
-de maro; volvu vin en mia mantelo; sed vi tremetas, mi kredas; viaj vangoj kaj manoj estas brule varmaj. Ree mi deman-
-
-das: ĉu io okazis?”
+de maro; volvu vin en mia mantelo; sed vi tremetas, mi kredas; viaj vangoj kaj manoj estas brule varmaj. Ree mi demandas: ĉu io okazis?”
 
 ”ĉio nun pasis. Mi estas ree nek timanta nek malfeliĉa!”
 
@@ -4462,9 +4305,7 @@ havos la kuraĝon fari tion; ankoraŭ ne estas certa mia venko.
 
 angilo kaj dorna kiel eglanterio? Nenie mi povis meti mian
 
-manon, kaj ne esti pikata, kaj nun estas al mi, kvazaŭ mi tenas erarvagintan ŝafidon en la brakoj. Vi foriris de via ŝafa-
-
-ro por serĉi vian paŝtiston, ĉu ne, Jane?”
+manon, kaj ne esti pikata, kaj nun estas al mi, kvazaŭ mi tenas erarvagintan ŝafidon en la brakoj. Vi foriris de via ŝafaro por serĉi vian paŝtiston, ĉu ne, Jane?”
 
 ”Mi sopiris je vi. Sed pro tio ne fariĝu tro kuraĝa. Jen ni
 
@@ -4548,9 +4389,7 @@ post nia reveno el la preĝejo ni foriros de Thornfield.”
 
 ”Tre bone, sinjoro.”
 
-”Kun kia eksterordinare stranga rideto vi diris tiujn vortojn: ’tre bone, sinjoro’. Kia ardanta ruĝo kovras viajn van-
-
-gojn! Kaj kiel brilegas viaj okuloj! Vi do sentas vin bone?”
+”Kun kia eksterordinare stranga rideto vi diris tiujn vortojn: ’tre bone, sinjoro’. Kia ardanta ruĝo kovras viajn vangojn! Kaj kiel brilegas viaj okuloj! Vi do sentas vin bone?”
 
 ”Mi kredas, ke jes.”
 
@@ -4716,9 +4555,7 @@ kaj peti vin halti — sed miaj movoj estis paralizitaj kaj mia
 
 voĉo ne estis aŭdita, dum vi — tion mi sentis pli kaj pli malproksimiĝis.”
 
-”Kaj tiuj sonĝoj premas ankoraŭ vian animon, Jane, kvankam mi estas apud vi? Ho malgranda, nervema etulino! For-
-
-gesu vian imagan malĝojon, kaj pensu nur al via vera feliĉo!
+”Kaj tiuj sonĝoj premas ankoraŭ vian animon, Jane, kvankam mi estas apud vi? Ho malgranda, nervema etulino! Forgesu vian imagan malĝojon, kaj pensu nur al via vera feliĉo!
 
 Vi diras, ke vi amas min, Jane, jes — tion mi neniam forgesos;
 
@@ -4802,9 +4639,7 @@ sin premis al mia kolo, kaj preskaŭ premsufokis min. Fine mi
 
 atingis la mursupron. Mi vidis vin en la malproksimo kiel
 
-punkteton sur la vojo, kiu fariĝis ĉiam pli malgranda. La vento tiel forte blovis, ke mi ne povis stari. Mi sidiĝis sur la mal-
-
-larĝa rando; mi klopodis kvietigi la plorantan infanon en miaj
+punkteton sur la vojo, kiu fariĝis ĉiam pli malgranda. La vento tiel forte blovis, ke mi ne povis stari. Mi sidiĝis sur la mallarĝa rando; mi klopodis kvietigi la plorantan infanon en miaj
 
 brakoj. Jen vi laŭiris la angulon de la landvojo; mi klinis min
 
@@ -4828,17 +4663,13 @@ estis pendiginta mian edziĝoveston kaj mian vualon antaŭ ol
 
 mi enlitiĝis, kaj kiun tiam mi estis ferminta, estis nun malfermita. Bruo venis de tie. Mi demandis: Sophie , kion vi faras
 
-tie? Neniu respondis, sed figuro eliris el la kabineto; ĝi kaptis la lumon, levis ĝin kaj atente rigardis la vestojn pendan-
-
-taj sur la vesto-kroĉiloj.
+tie? Neniu respondis, sed figuro eliris el la kabineto; ĝi kaptis la lumon, levis ĝin kaj atente rigardis la vestojn pendantaj sur la vesto-kroĉiloj.
 
 ”Sophie ! Sophie !” ree mi kriis — kaj ankoraŭ la figuro ne
 
 eligis sonon. Mi estis leviĝinta en la lito kaj kliniĝis antaŭen;
 
-unue min regis miro, poste konstemo — kaj fine la sango glaciiĝis en miaj vejnoj. Ne estis Sophie, nek Leah, nek sinjori-
-
-no Fairfax — ne, ĝi ne estis — ne, pri tio mi estus certa kaj
+unue min regis miro, poste konstemo — kaj fine la sango glaciiĝis en miaj vejnoj. Ne estis Sophie, nek Leah, nek sinjorino Fairfax — ne, ĝi ne estis — ne, pri tio mi estus certa kaj
 
 tamen, ĝi eĉ ne estis tiu stranga persono, Grace Poole.”
 
@@ -4979,9 +4810,7 @@ Li rapide spiris kaj tiel forte premis min al si, ke mi komencis tusi.
 
 Post silento de kelkaj minutoj li subite parolis plue:
 
-”Nun mi klarigos ĉion al vi, Jane. Estis duone sonĝo, duone vero; mi ne dubas plu pri tio, ke virino estis en via sank-
-
-tejo: kaj tiu virino estis — Grace Poole. Vi nomas ŝin stranga
+”Nun mi klarigos ĉion al vi, Jane. Estis duone sonĝo, duone vero; mi ne dubas plu pri tio, ke virino estis en via sanktejo: kaj tiu virino estis — Grace Poole. Vi nomas ŝin stranga
 
 persono; post ĉio, kion vi scias, vi estas prava, ke vi tiel nomas
 
@@ -5021,9 +4850,7 @@ estis kvietigita. Mi certigis tion al li kun rideto. Kaj ĉar la noktomeza horo 
 
 nokton vi devos dividi ĝin kun ŝi, Jane. Ne estas mirige, ke
 
-okazintaĵo, kiun vi rakontis al mi, igis vin nerva kaj mi dezirus, ke vi ne dormu sola. Promesu al mi, ke vi iros al la infan-
-
-ĉambro.”
+okazintaĵo, kiun vi rakontis al mi, igis vin nerva kaj mi dezirus, ke vi ne dormu sola. Promesu al mi, ke vi iros al la infanĉambro.”
 
 ”Mi tre ĝojas povi fari tion, sinjoro.”
 
@@ -5068,9 +4895,7 @@ malĝojoj, sed ankaŭ ne pri ĝojo kaj feliĉa amo; ĉar mi dormis
 
 eĉ ne unu momenton. Mi tenis la malgrandan Adèle en la
 
-brakoj kaj gardis la feliĉan dormon de la infaneco — tiel kvietan, tiel senpasian, tiel senkulpan — kaj tiel mi atendis la pro-
-
-ksimiĝantan tagon. La vivo pulsis forte en miaj vejnoj, kaj
+brakoj kaj gardis la feliĉan dormon de la infaneco — tiel kvietan, tiel senpasian, tiel senkulpan — kaj tiel mi atendis la proksimiĝantan tagon. La vivo pulsis forte en miaj vejnoj, kaj
 
 kiam leviĝis la suno, ankaŭ mi mem leviĝis. Mi memoras, kiel
 
@@ -5091,17 +4916,13 @@ adorata personigo de mia estonteco.
 
 ĉapitro XXVI.
 
-Je la sepa horo Sophie venis por vesti min; daŭris longe antaŭ ol ŝi plenumis tiun taskon; tiel longe, ke sinjoro Ro-
-
-chester, kiu, kiel mi supozis, senpacienciĝis pro tiu longdaŭra
+Je la sepa horo Sophie venis por vesti min; daŭris longe antaŭ ol ŝi plenumis tiun taskon; tiel longe, ke sinjoro Rochester, kiu, kiel mi supozis, senpacienciĝis pro tiu longdaŭra
 
 laboro, sendis iun supren por demandi, kial mi ankoraŭ ne
 
 venis. ŝi ĵus kunligis mian vualon (fine mi estis devigata preni
 
-mian simplan tulan) per multekosta pinglo. Kiel eble plej baldaŭ mi tuj poste liberigis min el ŝiaj manoj kaj rapidis mal-
-
-supren.
+mian simplan tulan) per multekosta pinglo. Kiel eble plej baldaŭ mi tuj poste liberigis min el ŝiaj manoj kaj rapidis malsupren.
 
 ”Haltu!” kriis ŝi france. ”Rigardu vin do en la spegulo: vi eĉ
 
@@ -5146,9 +4967,7 @@ Wood, kaj la pedelo estas jam tie. Poste rapidu reen por sciigi
 
 al mi tion.”
 
-Kiel jam scias mia leganto, la preĝejo staris tuj apud la parka pordego. La servisto tial revenis post malmultaj momen-
-
-toj.
+Kiel jam scias mia leganto, la preĝejo staris tuj apud la parka pordego. La servisto tial revenis post malmultaj momentoj.
 
 ”Sinjoro Wood estas jam en la sakristio kaj almetas la surplison.”
 
@@ -5191,9 +5010,7 @@ Mi ne scias, ĉu la tago estis bela, klara aŭ ventege pluva;
 
 irante laŭlonge de la larĝa vojo, mi rigardis nek ĉielon nek
 
-teron; miaj okuloj sekvis mian koron, kaj ambaŭ estis ĉe sinjoro Rochester. Mi volis vidi ion nevideblan, al kio li ŝajne fik-
-
-sis siajn sovaĝajn rigardojn. Mi volis koni ĉiujn liajn pensojn,
+teron; miaj okuloj sekvis mian koron, kaj ambaŭ estis ĉe sinjoro Rochester. Mi volis vidi ion nevideblan, al kio li ŝajne fiksis siajn sovaĝajn rigardojn. Mi volis koni ĉiujn liajn pensojn,
 
 kontraŭ kiuj li luktis kaj batalis.
 
@@ -5213,9 +5030,7 @@ musko kovritaj tombŝtonoj. Mi rimarkis ilin, kiam ili je nia
 
 proksimiĝado ĉirkaŭiris la preĝejon, kaj mi ne dubis unu momenton pri tio, ke ili iros tra la flankoalo en la preĝejon por
 
-ĉeesti la geedziĝan ceremonion. Sinjoro Rochester ne rimarkis ilin, grave li rigardis mian vizaĝon, el kiu en tiu momen-
-
-to forfluis la sango; ĉar mi sentis, ke malvarma angora ŝvito
+ĉeesti la geedziĝan ceremonion. Sinjoro Rochester ne rimarkis ilin, grave li rigardis mian vizaĝon, el kiu en tiu momento forfluis la sango; ĉar mi sentis, ke malvarma angora ŝvito
 
 kovris miajn frunton kaj vangojn kaj ke miaj lipoj estas glaci-malvarmaj. Kiam mi ree min regis, kio baldaŭ okazis, li iris
 
@@ -5232,9 +5047,7 @@ la malproksima angulo moviĝis du ombroj. Miaj supozoj estis
 
 veraj: la fremduloj estis antaŭ ni enirintaj la preĝejon kaj nun
 
-ili staris apud la tomboarkaĵo de la Rochesteroj. Ili estis turnintaj al ni la dorson kaj rigardis tra la kradaĵo al la malno-
-
-va marmorŝtono, de la tempo nigre kolorigita, kie genuanta
+ili staris apud la tomboarkaĵo de la Rochesteroj. Ili estis turnintaj al ni la dorson kaj rigardis tra la kradaĵo al la malnova marmorŝtono, de la tempo nigre kolorigita, kie genuanta
 
 anĝelo gardis la terajn restaĵojn de Damer de Rochester,
 
@@ -5389,9 +5202,7 @@ domini (sekvis jaro, kiu datumis ĉirkaŭ dekkvin jaroj pli frue)
 
 Edward Fairfax Rochester de Thornfield Hall, en la graflando —, kaj de Ferndean-Manor en — shire, Anglujo edziĝis
 
-kun mia fratino Bertha Antoinette Mason, filino de Jonas Mason, negocisto, kaj lia edzino Antoinette, kreolino, en la pre-
-
-ĝejo de ĉiuj Sanktuloj en Spanish Town, Jamajko. La protokolo pri tiu geedziĝo estas notita en la libroj de la nomita pre-
+kun mia fratino Bertha Antoinette Mason, filino de Jonas Mason, negocisto, kaj lia edzino Antoinette, kreolino, en la preĝejo de ĉiuj Sanktuloj en Spanish Town, Jamajko. La protokolo pri tiu geedziĝo estas notita en la libroj de la nomita pre-
 
 ĝejo — kopio troviĝas nuntempe en miaj manoj.
 
@@ -5717,9 +5528,7 @@ sin. Nun sinjoro Rochester sin turnis al la ĉeestantoj. Li rigardis ilin kun ri
 
 povas atendi de mia edzino — jen la karesoj, kiuj devus konsoli min! — Kaj estas ĉi tiu, kiun mi sopiris posedi, (li metis
 
-sian manon sur mian ŝultron) ĉi tiu juna knabino, kiu tiel serioze kaj kviete staras apud la faŭko de la infero kaj kiu tran-
-
-kvile rigardas kun mi la saltetojn de demono. Mi sopiras ŝin
+sian manon sur mian ŝultron) ĉi tiu juna knabino, kiu tiel serioze kaj kviete staras apud la faŭko de la infero kaj kiu trankvile rigardas kun mi la saltetojn de demono. Mi sopiras ŝin
 
 — nur kvazaŭ ŝanĝon post tiu pikanta raguo. Wood kaj
 
@@ -5890,9 +5699,7 @@ Tiam mi rigardis mian amon: tiun senton, kiu apartenis al
 
 mia sinjoro —, kiun li estis vekinta; ĝi vivis en mia koro kiel
 
-malsana infano en malvarma, malmola lulilo; angoro kaj malsano kaptis ĝin; ĝi ne povis plu serĉi la brakon de sinjoro Ro-
-
-chester — sur liabrusto ĝi ne povis plu trovi vivovarmon. Ho,
+malsana infano en malvarma, malmola lulilo; angoro kaj malsano kaptis ĝin; ĝi ne povis plu serĉi la brakon de sinjoro Rochester — sur liabrusto ĝi ne povis plu trovi vivovarmon. Ho,
 
 
 neniam plu ĝi povos peti lian protekton, ĉar la fido forflugis
@@ -5911,9 +5718,7 @@ kien. — Tamen mi estis certa pri tio, ke li kiel eble plej rapide
 
 foririgas min el Thornfield. ŝajnis, al mi, ke li neniam sentis
 
-por mi veran amon. ĉio estis nur nekonstanta pasio, kies kontentigo estis malsukcesigita; li ne bezonos min plu! Mi eĉ ti-
-
-mis renkonti lin: li ja malamos mian alrigardon. Ho! kiel blindaj do antaŭe estis miaj okuloj! Kiel kompatinde malforta mia
+por mi veran amon. ĉio estis nur nekonstanta pasio, kies kontentigo estis malsukcesigita; li ne bezonos min plu! Mi eĉ timis renkonti lin: li ja malamos mian alrigardon. Ho! kiel blindaj do antaŭe estis miaj okuloj! Kiel kompatinde malforta mia
 
 sinteno!
 
@@ -5927,9 +5732,7 @@ kvazaŭ mi kuŝas en la sekiĝinta kuŝujo de granda rivero: mi
 
 aŭdis kvazaŭ bruantan torentegon, kiu malsupren rapidis de
 
-malproksimaj glacimontoj, mi sentis, ke la torento estas proksimiĝonta — sed mi ne havis la kuraĝon leviĝi, nek por for-
-
-kuri. Senforta mi kuŝis tie; mi aspiris nur la morton! Nur unu
+malproksimaj glacimontoj, mi sentis, ke la torento estas proksimiĝonta — sed mi ne havis la kuraĝon leviĝi, nek por forkuri. Senforta mi kuŝis tie; mi aspiris nur la morton! Nur unu
 
 sola penso sin trudis al mi: la penso al Dio. Kaj ĝi vekis en mi
 
@@ -5970,9 +5773,7 @@ faros?”
 
 Sed la respondo, kiun donis mia animo al mi: ”Tuj forlasu
 
-Thornfield” — sekvis tiel rapide, tiel terure rapide, ke mi ŝtopis miajn orelojn. Mi diris, ke mi ne povas nun aŭdi tiajn vor-
-
-tojn. ”La plej malgranda parto de miaj suferoj estas, ke mi ne
+Thornfield” — sekvis tiel rapide, tiel terure rapide, ke mi ŝtopis miajn orelojn. Mi diris, ke mi ne povas nun aŭdi tiajn vortojn. ”La plej malgranda parto de miaj suferoj estas, ke mi ne
 
 estas la edzino de Edward Rochester,” mi certigis. ”Terure
 
@@ -6025,13 +5826,9 @@ le ankoraŭ ne estis frapinta la pordon kaj ankaŭ sinjorino
 
 Fairfax ne vizitis min.
 
-”Amiko ĉiam forlasas tiujn, kiujn forlasis la feliĉo,” mi murmuris, kiam mi fortiris la riglilon kaj eliris. Mi faletis pro mal-
+”Amiko ĉiam forlasas tiujn, kiujn forlasis la feliĉo,” mi murmuris, kiam mi fortiris la riglilon kaj eliris. Mi faletis pro malhelpaĵo, mia kapo sentis ankoraŭ la turniĝadon, mia rigardo
 
-helpaĵo, mia kapo sentis ankoraŭ la turniĝadon, mia rigardo
-
-estis malklara kaj miaj korpo-membroj malfortaj. Nur malrapide mi povis rekonsciiĝi. Tiam mi falis, sed ne teren, eten-
-
-dita brako kaptis min; mi rigardis supren — sinjoro Rochester apogis min! En brakseĝo li estis gardinta antaŭ la sojlo de
+estis malklara kaj miaj korpo-membroj malfortaj. Nur malrapide mi povis rekonsciiĝi. Tiam mi falis, sed ne teren, etendita brako kaptis min; mi rigardis supren — sinjoro Rochester apogis min! En brakseĝo li estis gardinta antaŭ la sojlo de
 
 mia ĉambro.
 
@@ -6049,10 +5846,7 @@ akrajn riproĉojn. Vi estas pasia: mi atendis ian scenon. Mi
 
 estis preparita al varmega plorfluado: sed mi nur volis, ke vi
 
-verŝus ĝin sur mian bruston. Nun kompata tapiŝo aŭ via malseka poŝtuko ensorbis ĝin. Sed ne; mi eraras! Vi tute ne plo-
-
-
-ris! Mi vidas palajn vangojn kaj lacajn okulojn — sed neniun
+verŝus ĝin sur mian bruston. Nun kompata tapiŝo aŭ via malseka poŝtuko ensorbis ĝin. Sed ne; mi eraras! Vi tute ne ploris! Mi vidas palajn vangojn kaj lacajn okulojn — sed neniun
 
 postsignon de larmoj. Tial mi supozas, ke via koro ploris sangon?”
 
@@ -6082,9 +5876,7 @@ liaj okuloj mi vidis tian profundan penton, tian veran kompaton mi aŭdis en lia
 
 Sed ne per vortoj, — nur en la plej profunda loko de mia koro.
 
-”Vi scias Jane, ke mi ne estas mizerulo kaj fripono?” li demandis malĝoje post kelkaj momentoj. Li miris pro mia sen-
-
-interrompa silentado, pro mia okulŝajna kvieto. Ili pli multe
+”Vi scias Jane, ke mi ne estas mizerulo kaj fripono?” li demandis malĝoje post kelkaj momentoj. Li miris pro mia seninterrompa silentado, pro mia okulŝajna kvieto. Ili pli multe
 
 devenis de mia malforteco ol de mia volo.
 
@@ -6117,9 +5909,7 @@ reveni miajn fortojn; poste mi manĝis iom, kion li portis al mi
 
 Mi pensis: ”Se mi povus nun eliri el ĉi tiu vivo ne suferante
 
-tro grandan doloron, tiam mi estus feliĉa, tiam mi ne bezonus tiel peni disŝiri mian koron, forkurante de sinjoro Ro-
-
-chester. Sed mi devas forkuri de li. Ho jes, mi devas. Sed mi
+tro grandan doloron, tiam mi estus feliĉa, tiam mi ne bezonus tiel peni disŝiri mian koron, forkurante de sinjoro Rochester. Sed mi devas forkuri de li. Ho jes, mi devas. Sed mi
 
 ne volas forlasi lin — mi ne povas forlasi lin.”
 
@@ -6188,9 +5978,7 @@ malfirma voĉo admonis min interrompi la frazon.
 
 ”Ne laŭ la senco de viaj vortoj, sed en miaj vi intencas
 
-neniigi min. Vi ja diris, ke mi estas edziĝinta viro — la edziĝintan viron vi volas eviti, vi volas iri el lia vojo — vi ĵus rifu-
-
-zis kisi min. Vi intencas fremdiĝi antaŭ mi; vivi en ĉi tiu domo
+neniigi min. Vi ja diris, ke mi estas edziĝinta viro — la edziĝintan viron vi volas eviti, vi volas iri el lia vojo — vi ĵus rifuzis kisi min. Vi intencas fremdiĝi antaŭ mi; vivi en ĉi tiu domo
 
 nur kiel la guvernistino de Adèle. Kaj se mi diros al vi amikan
 
@@ -6239,9 +6027,7 @@ posedas malnovan domon (Ferndean Manor), kiu estas ankoraŭ pli kaŝita kaj pli 
 
 ankoraŭ pli bone. Sed skrupuloj pro la malsaniga loko, kuŝanta en la mezo de densa arbaro, timigis mian konsciencon
 
-preni tiajn aranĝojn. Verŝajne la mucidaj muroj baldaŭ senigus min de la terura ŝarĝo; sed ĉiu krimulo havas sian specia-
-
-lan krimon! Mia krimo ne emas peran mortigon, eĉ ne kontraŭ tiu estaĵo, kiun mi tiel senlime malamas.”
+preni tiajn aranĝojn. Verŝajne la mucidaj muroj baldaŭ senigus min de la terura ŝarĝo; sed ĉiu krimulo havas sian specialan krimon! Mia krimo ne emas peran mortigon, eĉ ne kontraŭ tiu estaĵo, kiun mi tiel senlime malamas.”
 
 ”Kaŝi por vi la proksimecon de tiu frenezulino tamen estis
 
@@ -6255,9 +6041,7 @@ fenestrojn mi plenigos per brikoj; al sinjorino Poole mi ĉiujare donos ducent s
 
 edzino, kiel vi nomas tiun abomenan virinaĉon. Por mono
 
-Grace faras multon, kaj havos ĉe si sian filon, la kampgardiston de Grimsby-hejmo, por ke li loĝu kun ŝi kaj estu apu-
-
-de por protekti ŝin, kiam mian edzinon kaptos ŝiaj paroksismoj
+Grace faras multon, kaj havos ĉe si sian filon, la kampgardiston de Grimsby-hejmo, por ke li loĝu kun ŝi kaj estu apude por protekti ŝin, kiam mian edzinon kaptos ŝiaj paroksismoj
 
 kaj ŝia malbona spirita instigos ŝin forbruligi nokte la homojn
 
@@ -6316,9 +6100,7 @@ vizitantoj — eĉ kontraŭ falsaĵo kaj kalumniado.”
 
 ”ŝi estos al vi bona akompanino.”
 
-”Kion per tio vi intencas diri, Jane? Mi ja diris, ke mi sendos Adèle al edukejo; pro kio mi bezonus infanon kiel akom-
-
-paninon? Kaj eĉ ne mia propra infano ŝi estas, sed infano de
+”Kion per tio vi intencas diri, Jane? Mi ja diris, ke mi sendos Adèle al edukejo; pro kio mi bezonus infanon kiel akompaninon? Kaj eĉ ne mia propra infano ŝi estas, sed infano de
 
 franca dancistino. Kial do vi ŝarĝus min per ŝi? Ankoraŭ unu
 
@@ -6346,10 +6128,7 @@ najlita sur la loko. Li longe kaj fikse rigardis min. Mi deturnis
 
 de li miajn okulojn kaj direktis ilin al la fajro, klopodante konservi kvietan sintenadon.
 
-”Jen la hoko en la karaktero de Jane,” li fine diris; li parolis pli kviete ol mi povus atendi laŭ liaj rigardoj. ”La silko-
-
-
-bobeno ĝis ĉi tie turniĝis senbrue kaj sen malhelpo; sed mi
+”Jen la hoko en la karaktero de Jane,” li fine diris; li parolis pli kviete ol mi povus atendi laŭ liaj rigardoj. ”La silkobobeno ĝis ĉi tie turniĝis senbrue kaj sen malhelpo; sed mi
 
 jam sciis, ke venos la nodo. Jen ĝi estas. Kaj nun venos ĉagreno, senespero kaj senfina mizero! Je Dio! Mi sentas la deziron
 
@@ -6369,9 +6148,7 @@ perforton.”
 
 Lia voĉo estis raŭka. Lia esprimo estis de viro, kiu tuj disrompos nesufereblan katenon kaj kiu estis ĵetonta sin en
 
-sovaĝan senbridecon. Mi komprenis tion tuj, kaj se lia kolero pligrandiĝus ankoraŭ je unu atomo, mi ne estas plu kapa-
-
-bla reteni lin. Tiu tuja momento — ĝi estis nur unu sekundo
+sovaĝan senbridecon. Mi komprenis tion tuj, kaj se lia kolero pligrandiĝus ankoraŭ je unu atomo, mi ne estas plu kapabla reteni lin. Tiu tuja momento — ĝi estis nur unu sekundo
 
 — estis ĉio, kio apartenis al mi, nur nun mi povus reteni kaj
 
@@ -6434,9 +6211,7 @@ Tiuj paroloj tratranĉis mian koron. Sed kion mi povus?
 
 Eble mi devus diri aŭ fari tute nenion, sed mia konscienco
 
-riproĉis min, ke mi vundis lian senton, kaj mi ne povis kontraŭstari la deziron eligi la sanigan balzamon sur lian vundi-
-
-tan koron.
+riproĉis min, ke mi vundis lian senton, kaj mi ne povis kontraŭstari la deziron eligi la sanigan balzamon sur lian vunditan koron.
 
 ”Mi amas vin,” mi diris, ”pli ol iam. Sed mi ne povas plu
 
@@ -6576,9 +6351,7 @@ Jamajko por edzinigi la jam por mi elektitan fianĉinon. Mia
 
 patro diris nenion pri ŝia posedaĵo, sed li diris al mi, ke fraŭlino Mason pro siaj beleco kaj fiereco estas la fanfarono de
 
-tuta Spanish Town. Tio ne estis mensogo. Mi trovis ŝin belulino — laŭ la stilo de Blanche Ingram: svelta, malhela, maje-
-
-sta. ŝiaj parencoj deziris nian geedziĝon, ĉar mi estis de bona
+tuta Spanish Town. Tio ne estis mensogo. Mi trovis ŝin belulino — laŭ la stilo de Blanche Ingram: svelta, malhela, majesta. ŝiaj parencoj deziris nian geedziĝon, ĉar mi estis de bona
 
 familio; kaj ankaŭ ŝi opiniis tiel. ŝi estis prezentita al mi en
 
@@ -6666,9 +6439,7 @@ mian ĉagrenon kaj subpremis la profundan antipation, kiun
 
 mi sentis.
 
-Jane, mi ne volas turmenti vin per abomenaj detaloj. Kelkaj fortaj vortoj esprimos, kion mi havas por diri. Kun tiu vi-
-
-rino mi vivis kvar jarojn, kaj antaŭ la paso de tiu tempo ŝi
+Jane, mi ne volas turmenti vin per abomenaj detaloj. Kelkaj fortaj vortoj esprimos, kion mi havas por diri. Kun tiu virino mi vivis kvar jarojn, kaj antaŭ la paso de tiu tempo ŝi
 
 lacigis mian paciencon. ŝia karaktero maturiĝis kaj disvolviĝis
 
@@ -6723,9 +6494,7 @@ rapide vian koron, kaj kiu tremigas vian manon en mia. Via
 
 kompato, mia karulino, estas la suferanta patrino de la amo.
 
-ia doloro eĉ estas la naskdoloro de la dia pasio. Mi akceptas ĝin, Jane; tiu idino, la amo, venu — miaj brakoj estas eten-
-
-ditaj por ricevi ŝin.”
+ia doloro eĉ estas la naskdoloro de la dia pasio. Mi akceptas ĝin, Jane; tiu idino, la amo, venu — miaj brakoj estas etenditaj por ricevi ŝin.”
 
 ”Rakontu plue sinjoro! Kion vi faris, kiam vi eksciis, ke ŝi
 
@@ -6761,9 +6530,7 @@ estis enŝlosita — tio okazis en varmega nokto en Okcidenta
 
 Hindio; unu el tiuj noktoj, kiuj ofte antaŭiras la ventegojn en
 
-tiu regiono. ĉar estis al mi neeble resti enlite, mi estis leviĝinta kaj malferminta la fenestron. La aero ŝajnis esti sulfur-
-
-vaporoj — nenie estis troveblaj refreŝigo aŭ malvarmigo.
+tiu regiono. ĉar estis al mi neeble resti enlite, mi estis leviĝinta kaj malferminta la fenestron. La aero ŝajnis esti sulfurvaporoj — nenie estis troveblaj refreŝigo aŭ malvarmigo.
 
 Moskitoj arope enflugis kaj svarmis zumante ĉirkaŭe. La
 
@@ -6777,9 +6544,7 @@ kanonkuglo — ĝi ĵetis sian lastan sangruĝan rigardon sur la
 
 teron, kiu tremis sub la bruado de la ventego. Tiu bildo kaj la
 
-atmosfero influis min fizike, kaj en miaj oreloj sonis la furiozaj kriadoj, kiujn seninterrompe eligis la frenezulino. ŝi ble-
-
-kekkriis mian nomon en demona malamo, aldonante terurajn
+atmosfero influis min fizike, kaj en miaj oreloj sonis la furiozaj kriadoj, kiujn seninterrompe eligis la frenezulino. ŝi blekekkriis mian nomon en demona malamo, aldonante terurajn
 
 insultojn! La degenerinta virino eligis vortojn pli malpurajn
 
@@ -6799,9 +6564,7 @@ al Dio!”
 
 Dirante tion mi genuiĝis kaj malfermis kofron, en kiu kuŝis
 
-du sargitaj pistoloj. Mi intencis pafmortigi min. Nur unu momenton mi havis tiun intencon; ĉar pro tio, ke mi ne estis fre-
-
-neza, tiu krizo de la ekstrema, vera senespero, kiu naskis la
+du sargitaj pistoloj. Mi intencis pafmortigi min. Nur unu momenton mi havis tiun intencon; ĉar pro tio, ke mi ne estis freneza, tiu krizo de la ekstrema, vera senespero, kiu naskis la
 
 deziron kaj la intencon pri memmortigo, pasis en unu sekundo.
 
@@ -6820,9 +6583,7 @@ komenciĝis — mi pensis jene, Jane — kaj nun aŭskultu min,
 
 montris al mi la rektan irotan vojon.
 
-La dolĉa vento de Eŭropo flustre blovis ankoraŭ en la freŝigita foliaro; mia koro, kiu estis velkinta longan tempon, ŝve-
-
-lis pro tiuj tonoj, freŝa, viva sango denove batigis ĝin — mia
+La dolĉa vento de Eŭropo flustre blovis ankoraŭ en la freŝigita foliaro; mia koro, kiu estis velkinta longan tempon, ŝvelis pro tiuj tonoj, freŝa, viva sango denove batigis ĝin — mia
 
 tuta estaĵo aspiris renaskiĝon — mia animo soifis pro freŝa
 
@@ -6854,9 +6615,7 @@ longe malbone uzis vian paciencon — malpurigis vian nomon
 
 virino ne estas via edzino; vi ne estas ŝia edzo. Faru vian
 
-eblon, ke ŝi estu flegata kaj gardata kiel tion postulas ŝia cirkonstanco, — kaj vi faris ĉion, kion Dio kaj homa devo postu-
-
-las de vi. Enterigu ŝian identecon, vian geedziĝon en la forgesemon. Nenio devigas vnfidi al kiu ajn tiun lastan.
+eblon, ke ŝi estu flegata kaj gardata kiel tion postulas ŝia cirkonstanco, — kaj vi faris ĉion, kion Dio kaj homa devo postulas de vi. Enterigu ŝian identecon, vian geedziĝon en la forgesemon. Nenio devigas vnfidi al kiu ajn tiun lastan.
 
 
 Donu al ŝi komforton kaj sendanĝerecon; ĉirkaŭu ŝian degeneradon per vualo de mistero — kaj forlasu ŝin.’
@@ -6891,9 +6650,7 @@ besto — la ĉelo de demono. Multan penon mi havis trovi por
 
 ŝi flegistinon, ĉar estis necese elekti tian, je kies fideleco mi
 
-povus kalkuli; ĉar en siaj frenezatakoj ŝi perfidus mian sekreton; krome ŝi kelkfoje dum multaj tagoj havas klarajn mo-
-
-mentojn, kiujn ŝi pasigas eligante pri mi la plej grandajn
+povus kalkuli; ĉar en siaj frenezatakoj ŝi perfidus mian sekreton; krome ŝi kelkfoje dum multaj tagoj havas klarajn momentojn, kiujn ŝi pasigas eligante pri mi la plej grandajn
 
 insultofendojn. Fine mi dungis Grace Poole el la frenezulejo
 
@@ -6987,9 +6744,7 @@ Kiujn sekvojn havis tiu faro?”
 
 petis, ŝin, edziniĝi kun mi — sed kion ŝi respondis — tion
 
-instruos la estonteco! Dek jarojn mi ĉien vagadis, jen mi vivis en ĉefurbo, jen en alia; kelkfoje ankaŭ en Sankta Peters-
-
-burgo, sed pli ofte en Parizo; okaze en Romo, Napolo kaj Florenco. Posedante abundon da mono kaj krom tio malnovan
+instruos la estonteco! Dek jarojn mi ĉien vagadis, jen mi vivis en ĉefurbo, jen en alia; kelkfoje ankaŭ en Sankta Petersburgo, sed pli ofte en Parizo; okaze en Romo, Napolo kaj Florenco. Posedante abundon da mono kaj krom tio malnovan
 
 nomon, kiu efikis kiel ”Sezamo malfermiĝu!” mi povis elekti
 
@@ -7134,9 +6889,7 @@ persisteco kaj en parolo kaj rigardo sin kaŝis pripenso! Mi
 
 devis akcepti helpon de ĝia mano. Kaj ĝi helpis al mi!
 
-Kiam mi estis apoginta min al la malforta ŝultro, min ekregis io nova — nekonata sento atakis min — alia sango flu-
-
-is tra miaj vejnoj. Estis bone, ke mi eksciis, ke tiu elfo reiros
+Kiam mi estis apoginta min al la malforta ŝultro, min ekregis io nova — nekonata sento atakis min — alia sango fluis tra miaj vejnoj. Estis bone, ke mi eksciis, ke tiu elfo reiros
 
 al mi — ke ĝi apartenas al mia hejmo — alie mi ne estus tolerinta, ke ĝi foriru de mi, ke ĝi kviete kaj rapide malaperu
 
@@ -7144,9 +6897,7 @@ post tiu dika plektobarilo.
 
 Tiun vesperon mi aŭdis vin enveni en mian domon, Jane;
 
-kvankam vi verŝajne ne sciis, ke mi pensis al vi kaj vin atendis. En la sekvinta tago mi ekzamene rigardis vin — eĉ ne-
-
-vidate — kiam vi dum duona horo ludis kun Adèle en la galerio. Mi memoras tion ankoraŭ, la tago estis neĝa, kaj vi ne
+kvankam vi verŝajne ne sciis, ke mi pensis al vi kaj vin atendis. En la sekvinta tago mi ekzamene rigardis vin — eĉ nevidate — kiam vi dum duona horo ludis kun Adèle en la galerio. Mi memoras tion ankoraŭ, la tago estis neĝa, kaj vi ne
 
 povis iri eksteren. Mi estis en mia ĉambro, la pordo estis duone malfermita, mi povis aŭdi kaj vidi vin. Adèle okupis vian
 
@@ -7158,10 +6909,7 @@ amuzis ŝin kaj interparolis kun ŝi. Kiam fine ŝi foriris, vi tuj
 
 dronis en pensoj, en profundaj meditadoj; malrapide vi iris
 
-tien kaj reen en la galerio. Tie kaj aliloke vi elrigardis eksteren tra fenestro al la seninterrompe falanta neĝo; vi aŭskul-
-
-
-tis la muĝantan venton kaj denove vi iris tien kaj reen en profunda meditado.
+tien kaj reen en la galerio. Tie kaj aliloke vi elrigardis eksteren tra fenestro al la seninterrompe falanta neĝo; vi aŭskultis la muĝantan venton kaj denove vi iris tien kaj reen en profunda meditado.
 
 Mi kredas, ke tiuj viglaj meditadoj ne estis malĝojaj, tiam
 
@@ -7175,15 +6923,11 @@ sinjorino Fairfax, parolanta en la halo, vekis vin el la revado,
 
 kaj kiel strange vi tiam ridis pri vi mem, Jane! Multa senco
 
-estis en via rideto; ĝi estis tre delikata kaj ŝajnis moki vian spiritforeston. i ŝajnis diri: ’miaj belegaj vizioj estas tre mirin-
-
-daj, sed mi ne forgesu, ke ili estas tute malrealaj, sed mi tre
+estis en via rideto; ĝi estis tre delikata kaj ŝajnis moki vian spiritforeston. i ŝajnis diri: ’miaj belegaj vizioj estas tre mirindaj, sed mi ne forgesu, ke ili estas tute malrealaj, sed mi tre
 
 bone scias, ke tie ekstere kuŝas antaŭ miaj piedoj kruta vojo,
 
-kiun mi devas trairi, kaj ke ĉirkaŭ mi kunbuliĝas nigraj fulmotondraj nuboj, kiujn mi devas kontraŭstari. Tiam vi iris mal-
-
-supren kaj petis al sinjorino Fairfax, ke ŝi donu al vi okupon,
+kiun mi devas trairi, kaj ke ĉirkaŭ mi kunbuliĝas nigraj fulmotondraj nuboj, kiujn mi devas kontraŭstari. Tiam vi iris malsupren kaj petis al sinjorino Fairfax, ke ŝi donu al vi okupon,
 
 nome por reguligi la kontojn pri la mastrumado aŭ ion similan. ĉu mi ne pravas? Tiam mi koleris vin, ĉar vi evitis miajn
 
@@ -7199,16 +6943,11 @@ kiel nun. Mi paroligis vin — kaj ne daŭris longe, kiam mi trovis, ke en vi es
 
 manieroj estis pro la normo limigitaj kaj ĝenitaj; viaj mienoj
 
-kaj agmaniero estis ofte plenaj de malkonfido, sed nepre delikatigitaj el naturo, kvankam absolute nekutimiĝintaj al socie-
-
-
-to. Mi sentis, kiel vi timis igi vin malfavore okulfrapanta; sed
+kaj agmaniero estis ofte plenaj de malkonfido, sed nepre delikatigitaj el naturo, kvankam absolute nekutimiĝintaj al societo. Mi sentis, kiel vi timis igi vin malfavore okulfrapanta; sed
 
 kiam oni alparolis vin, tiam vi levis klaran, kuraĝeman okulon al la vizaĝo de via kunparolanto, en ĉiu el viaj rigardoj
 
-estis forto kai penetremo; kiam oni faris al vi malfacilajn demandojn, vi trovis ĉiam klarajn, trafajn respondojn. Tre bal-
-
-daŭ vi ŝajnis kutimiĝi al mi — Jane mi kredas, ke vi sentis, ke
+estis forto kai penetremo; kiam oni faris al vi malfacilajn demandojn, vi trovis ĉiam klarajn, trafajn respondojn. Tre baldaŭ vi ŝajnis kutimiĝi al mi — Jane mi kredas, ke vi sentis, ke
 
 ekzistas simpatio inter vi kaj via kolerema, severa sinjoro; ĉar
 
@@ -7297,9 +7036,7 @@ klara.”
 
 Mi sentis tremeton, kiam mi aŭdis tiun malsaĝan klarigon.
 
-”Vi vidas, kiel nun staras la afero,” li parolis plue. ”Pasiginte mian junecon kaj miajn jarojn de vireco en nedirebla mi-
-
-zero kaj duone en malĝoja soleco, mi por la unua fojo trovis,
+”Vi vidas, kiel nun staras la afero,” li parolis plue. ”Pasiginte mian junecon kaj miajn jarojn de vireco en nedirebla mizero kaj duone en malĝoja soleco, mi por la unua fojo trovis,
 
 kion mi vere povas ami — nome vin. Vi estas mia simpatio,
 
@@ -7440,9 +7177,7 @@ konduto! ĉu estas pli bone malesperigi homon ol peki kontraŭ homa leĝo — du
 
 peko? ĉar vi havas nek parencojn nek konatojn, vi ne bezonos timi ofendi ilin per nia kunvivado.”
 
-Tio estis vera. Kaj dum li parolis, miaj konscienco kaj prudento perfidis min kaj kulpigis min pro krimo, ĉar — mi kon-
-
-traŭstaris lin. Ili parolis preskaŭ tiel laŭte, kiel la sento, kaj ĉi
+Tio estis vera. Kaj dum li parolis, miaj konscienco kaj prudento perfidis min kaj kulpigis min pro krimo, ĉar — mi kontraŭstaris lin. Ili parolis preskaŭ tiel laŭte, kiel la sento, kaj ĉi
 
 tiu kriis: ”Ho cedu do! Pensu pri liaj suferoj, pri la danĝero,
 
@@ -7505,13 +7240,9 @@ per ĝi la senton de la fina sendanĝereco. La animo feliĉe
 
 havas tradukiston — ofte senkonscian, tamen ĉiam fidelan
 
-tradukiston — la okulon! Miaj okuloj leviĝis al liaj, kaj rigardante lian sovaĝe ekscititan vizaĝon, mi senkonscie eligis pro-
+tradukiston — la okulon! Miaj okuloj leviĝis al liaj, kaj rigardante lian sovaĝe ekscititan vizaĝon, mi senkonscie eligis profundan ĝemon. Lia ĉirkaŭpreno doloris min kaj miaj troŝarĝitaj fortoj estis eluzitaj.
 
-fundan ĝemon. Lia ĉirkaŭpreno doloris min kaj miaj troŝarĝitaj fortoj estis eluzitaj.
-
-”Neniam,” li diris, grincigante la dentojn, ”neniam ekzistis estaĵo, kiu samtempe estis tiel delikata kaj tiel malflekse-
-
-bla, tiel malvenkebla. En miaj manoj ŝi estas nur malforta
+”Neniam,” li diris, grincigante la dentojn, ”neniam ekzistis estaĵo, kiu samtempe estis tiel delikata kaj tiel malfleksebla, tiel malvenkebla. En miaj manoj ŝi estas nur malforta
 
 
 kano!” Li skuis min per ĉiuj siaj fortoj. ”Mi povus rompi ŝin
@@ -7622,15 +7353,11 @@ Mi antaŭe ne kredis, ke tiun nokton mi dormos; sed kompatema dormo kaptis miajn
 
 La dormo portis min reen al mia infaneco. Mi sonĝis, ke mi
 
-kuŝas en la ruĝa ĉambro en Gateshead; la nokto estis malluma kaj stranga timo premis mian animon. La luno, senfortig-
-
-inte min, ludis rolon en mia sonĝo kaj ŝajnis supren rampi sur
+kuŝas en la ruĝa ĉambro en Gateshead; la nokto estis malluma kaj stranga timo premis mian animon. La luno, senfortiginte min, ludis rolon en mia sonĝo kaj ŝajnis supren rampi sur
 
 la muro kaj fine restis staranta en la mezo de la malluma plafono daŭre tremetante. Mi levis la kapon por rigardi ĝin; la
 
-plafono ŝanĝiĝis al nuboj altaj kaj malhelaj. La krepusko similis tian, kian la luno ĵetas sur la nebulojn, kiujn ĝi estas disŝi-
-
-ronta. Mi vidis kiel ĝi leviĝas — mi rigardis ĝin kun stranga
+plafono ŝanĝiĝis al nuboj altaj kaj malhelaj. La krepusko similis tian, kian la luno ĵetas sur la nebulojn, kiujn ĝi estas disŝironta. Mi vidis kiel ĝi leviĝas — mi rigardis ĝin kun stranga
 
 atendo, kvazaŭ la juĝo elparolonta mian sorton estus skribita sur ĝia disko. Poste ĝi, disrompante la nubojn, aperis kiel
 
@@ -7638,9 +7365,7 @@ neniam antaŭe: unue mano ŝoviĝis tra la mallumaĵo kaj puŝis
 
 ĝin flanken. Poste aperis sur la lazuro — ne la luno — sed
 
-blanka homa figuro, kiu klinis malsupren sian radiantan frunton. Fikse ĝi rigardis min. i parolis al mia animo, el neme-
-
-zurebla malproksimo venis la sonoj, sed tamen ili estis tiel
+blanka homa figuro, kiu klinis malsupren sian radiantan frunton. Fikse ĝi rigardis min. i parolis al mia animo, el nemezurebla malproksimo venis la sonoj, sed tamen ili estis tiel
 
 proksimaj. Al mia koro ĝi flustris:
 
@@ -7722,9 +7447,7 @@ Malĝoje mi iris malsupren. Mi sciis, kion mi devos fari kaj
 
 tion mi faris mekanike. En la kuirejo mi serĉis la ŝlosilon de
 
-la flankpordo; krome mi prenis boteleton kun oleo kaj plumon por oleoŝmiri la seruron. Mi trinkis iom da akvo kaj pre-
-
-nis panpecon; eble mia vojo estos longa kaj miaj fortoj, de
+la flankpordo; krome mi prenis boteleton kun oleo kaj plumon por oleoŝmiri la seruron. Mi trinkis iom da akvo kaj prenis panpecon; eble mia vojo estos longa kaj miaj fortoj, de
 
 kiuj mi postulis tiom multe en la lasta tempo, eble forlasos
 
@@ -7768,9 +7491,7 @@ naturon. Viro, kiu laŭiras belan vojon al eŝafodo, ne pensas
 
 al la floroj, kreskantaj sur la deklivoj de la longfosaĵoj, sed al
 
-la bloko kaj hakilo; al la disigo de korpo kaj animo, al la oscedanta tombo, lin atendanta — kaj mi pensis al la malĝoja for-
-
-kuro kaj al la senhejma migrado, kaj kun disŝirita koro mi
+la bloko kaj hakilo; al la disigo de korpo kaj animo, al la oscedanta tombo, lin atendanta — kaj mi pensis al la malĝoja forkuro kaj al la senhejma migrado, kaj kun disŝirita koro mi
 
 pensis al tio, kion mi lasis post mi! Mi ne povis agi alie. Nun
 
@@ -7814,9 +7535,7 @@ larmojn, kiam mi tiel daŭrigis mian solecan vojon. Mi iris
 
 rapide, rapide kiel febromalsanulo. Malforteco, venanta de
 
-interne kaj tute reganta min, ĵetis min teren. Kelkajn minutojn mi kuŝis tie premante mian vizaĝon en la malsekan her-
-
-bon. Mi timis — pli multe mi deziris, resti tie kuŝanta por
+interne kaj tute reganta min, ĵetis min teren. Kelkajn minutojn mi kuŝis tie premante mian vizaĝon en la malsekan herbon. Mi timis — pli multe mi deziris, resti tie kuŝanta por
 
 morti. Sed baldaŭ mi releviĝis kaj rampis pluen sur manoj kaj
 
@@ -7876,9 +7595,7 @@ kolono, metita sur loko, kie kvar vojoj kruciĝas; tre alta, por
 
 ke ĝi estu videbla en la malproksimo kaj en la mallumo — kiel
 
-mi supozis. El ĝia supro disetendiĝas kvar brakoj; laŭ la surskribo, la plej proksima urbo, al kiu unu el tiuj brakoj eten-
-
-diĝas, situas je dekmejla distanco; la aliaj je ankoraŭ pli ol
+mi supozis. El ĝia supro disetendiĝas kvar brakoj; laŭ la surskribo, la plej proksima urbo, al kiu unu el tiuj brakoj etendiĝas, situas je dekmejla distanco; la aliaj je ankoraŭ pli ol
 
 dudek mejla. Pro la bone konataj nomoj de tiuj urboj, mi sciis
 
@@ -7894,9 +7611,7 @@ vidas nek piedirantojn nek rajdantojn sur ĉi tiuj vojoj, ili etendiĝas norden,
 
 solecaj; ĉiuj estas metitaj trans la marĉon kaj la eriko sovaĝe
 
-kaj abunde kreskas ĝis iliaj bordoj. Kaj tamen eble piediranto okaze preteriros; sed mi ne deziras renkonti fremdajn oku-
-
-lojn; oni kun miro demandus, kion mi devas fari ĉi tie, apoganta mntraŭ la vojmontrilo, videble sen celo — perdi-
+kaj abunde kreskas ĝis iliaj bordoj. Kaj tamen eble piediranto okaze preteriros; sed mi ne deziras renkonti fremdajn okulojn; oni kun miro demandus, kion mi devas fari ĉi tie, apoganta mntraŭ la vojmontrilo, videble sen celo — perdi-
 
 ta! Eble oni demandus al mi, kaj mi kapablus respondi nur
 
@@ -7924,17 +7639,13 @@ rifo protektis mian kapon. Kaj supre de ĉio tio sin etendis la
 
 Pasis kelka tempo antaŭ ol mi trovis min sendanĝera ĉi tie.
 
-Mi sentis neklaran timon, ke sovaĝaj brutaroj estas en la proksimo, aŭ ke ĉasisto aŭ ŝtelĉasisto malkovros min. Kiam vent-
-
-puŝego sin movis trans la ebenaĵon, mi kun teruro rigardis
+Mi sentis neklaran timon, ke sovaĝaj brutaroj estas en la proksimo, aŭ ke ĉasisto aŭ ŝtelĉasisto malkovros min. Kiam ventpuŝego sin movis trans la ebenaĵon, mi kun teruro rigardis
 
 supren kredante, ke ĝi estas la sovaĝa kuro de virbovo; kiam
 
 vanelo fajfis, mi kredis aŭdi homajn voĉojn. Sed vidinte, ke
 
-miaj timoj estas senmotivaj, kaj sentante, ke la profunda silento reganta ĉe noktiĝo, kvietigis min — tiam min regis kon-
-
-fido.
+miaj timoj estas senmotivaj, kaj sentante, ke la profunda silento reganta ĉe noktiĝo, kvietigis min — tiam min regis konfido.
 
 Ankoraŭ mi ne estis pripensinta. Mi nur estis aŭskultinta,
 
@@ -7965,9 +7676,7 @@ Ekrosiĝis sed feliĉe nur malmulte kaj eĉ ne venteto blovis. La
 
 naturo ŝajnis esti al mi bonvola kaj amika. Mi sentis, ke ĝi
 
-amas min, ĉar mi estis forpelitino; kaj mi kun infana molkoreco alkroĉis min al ĝi, ĉar mi povis atendi de la homoj nur mal-
-
-konfidon, malakcepton kaj ofendojn. ĉi tiun nokton mi volis
+amas min, ĉar mi estis forpelitino; kaj mi kun infana molkoreco alkroĉis min al ĝi, ĉar mi povis atendi de la homoj nur malkonfidon, malakcepton kaj ofendojn. ĉi tiun nokton mi volis
 
 esti ĝia gastino — mi ja estis ĝia infano. La patrino naturo ja
 
@@ -7989,18 +7698,14 @@ en ĝi, miaj piedoj malaperis sub la kreskaĵo; ambaŭflanke ĝi
 
 tiel alte leviĝis, ke ĝi preskaŭ kuniĝis super mi tiel, ke la nokta
 
-aero tute ne ĝenis min. Mi sternis la ŝalon sur min kiel kovrilon; malalta muska altaĵeto estis mia kapkuseno. Tiel pro-
-
-tektite, mi ne sentis malvarmon en la komenco de la nokto.
+aero tute ne ĝenis min. Mi sternis la ŝalon sur min kiel kovrilon; malalta muska altaĵeto estis mia kapkuseno. Tiel protektite, mi ne sentis malvarmon en la komenco de la nokto.
 
 Mia nokta ripozo eble estus kvieta, se mia turmentita koro
 
 
 ne estus interrompinta ĝin. i plendis pro siaj sangantaj vundoj, pro sia interna doloro, pro siaj disŝiritaj flankoj. i tremis
 
-pro sinjoro Rochester kaj lia sorto; ĝi priplendis lin kun profunda kompato; ĝi sopiris al li kun senfina dezirego, kaj, sen-
-
-helpe kiel birdo, kies flugiloj estas rompitaj, ĝi batis per siaj
+pro sinjoro Rochester kaj lia sorto; ĝi priplendis lin kun profunda kompato; ĝi sopiris al li kun senfina dezirego, kaj, senhelpe kiel birdo, kies flugiloj estas rompitaj, ĝi batis per siaj
 
 vunditaj flugiloj, vane klopodante flugi al li.
 
@@ -8059,9 +7764,7 @@ rifuĝejon. Sed mi estis homa estaĵo kaj havis la bezonojn de
 
 homa estaĵo. Mi ne povis resti tie, kie mi trovis nenion por
 
-kontentigi min. Mi ekstaris kaj rigardis malsupren al la kuŝejo, kie mi pasigis la nokton. Ne sentante esperon je la eston-
-
-teco, mi havis nur unu deziron: ke mia Kreinto trovu bone
+kontentigi min. Mi ekstaris kaj rigardis malsupren al la kuŝejo, kie mi pasigis la nokton. Ne sentante esperon je la estonteco, mi havis nur unu deziron: ke mia Kreinto trovu bone
 
 repostuli mian animon dum mia dormo en la pasinta nokto;
 
@@ -8126,9 +7829,7 @@ akceptos unu el tiuj objektoj; verŝajne ili malakceptos — sed
 
 mi devis klopodi.
 
-Mi eniris la butikon. En ĝi estis virino. Vidante bone vestitan personon, kiu aspektis kiel sinjorino, ŝi kondutis tre ĝen-
-
-tile. ŝi demandis per kio ŝi povos servi al mi. Min ekregis
+Mi eniris la butikon. En ĝi estis virino. Vidante bone vestitan personon, kiu aspektis kiel sinjorino, ŝi kondutis tre ĝentile. ŝi demandis per kio ŝi povos servi al mi. Min ekregis
 
 granda honto. Mia lango ne povis balbuti la preparitan peton.
 
@@ -8151,9 +7852,7 @@ aŭ tiuspeca metiistino.
 
 Jes, du aŭ tri. uste tiom, kiuj povis trovi tie laboron.
 
-Mi pripensis. Mi atingis la ekstremon. Mi nun staris vizaĝon kontraŭ vizaĝo antaŭ la mizero. Mi ne havis plu helpri-
-
-medojn! neniun amikon! neniun monon! Io tamen devos esti
+Mi pripensis. Mi atingis la ekstremon. Mi nun staris vizaĝon kontraŭ vizaĝo antaŭ la mizero. Mi ne havis plu helprimedojn! neniun amikon! neniun monon! Io tamen devos esti
 
 farata. Sed kio!? Mi devis turni min al iu ajn! Sed al kiu?
 
@@ -8210,9 +7909,7 @@ tio mi proksimiĝis kaj frapis. Pure vestita, juna virino kun
 
 mildaj vizaĝtrajtoj malfermis al mi la pordon. Per voĉo, kiu
 
-konjektigis senesperan koron kaj malsanan korpon — mallaŭta, balbutanta voĉo — mi demandis, ĉu oni bezonas ser-
-
-vistinon.
+konjektigis senesperan koron kaj malsanan korpon — mallaŭta, balbutanta voĉo — mi demandis, ĉu oni bezonas servistinon.
 
 ”Ne,” ŝi diris, ”ni ne havas servistinon.”
 
@@ -8261,9 +7958,7 @@ Intertempe la posttagmezo iris al sia fino dum mi kiel erarvagadanta, perdita ka
 
 Irante trans kampon, mi vidis antaŭ mi preĝejoturon: mi
 
-rapidis tien. Apud tombejo, meze de ĝardeno staris malgranda sed bele konstruita domo, kiun mi tuj rigardis kiel la pas-
-
-tran loĝejon. Min trafis la penso, ke fremduloj, venantaj en
+rapidis tien. Apud tombejo, meze de ĝardeno staris malgranda sed bele konstruita domo, kiun mi tuj rigardis kiel la pastran loĝejon. Min trafis la penso, ke fremduloj, venantaj en
 
 iun vilaĝon, kie ili serĉas laboron, sed neniun enloĝanton
 
@@ -8344,9 +8039,7 @@ La moralaj degradigo kune kun la fizika sufero formas tro
 
 malĝojigan rememoron por volonte paroli pri ili. Mi mallaŭdis neniun el tiuj, kiuj rifuzis al mi. Mi sentis, ke mi povas nur
 
-atendi rifuzon kaj ke tio ne estis aliigebla. Ordinara ĉifonvestita almozulo estas ofte objekto de malfido; bonevestita almo-
-
-zulo estas ĉiam kaj sub ĉiuj cirkonstancoj io malfidinda.
+atendi rifuzon kaj ke tio ne estis aliigebla. Ordinara ĉifonvestita almozulo estas ofte objekto de malfido; bonevestita almozulo estas ĉiam kaj sub ĉiuj cirkonstancoj io malfidinda.
 
 
 ĉiuokaze mi petis nur laboron; sed kies afero tio estis, doni
@@ -8420,9 +8113,7 @@ soleca rajdvojo, kiun mi sekvis jam pli longe ol unu horon.
 
 ”Miaj fortoj min nun tute forlasas,” mi diris monologe. ”Mi
 
-sentas, ke mi ne povos iri pluen. ĉu mi estos ree senhejmulino ĉi tiun nokton? ĉu mi devos meti mian kapon sur la mal-
-
-varman, malsekan teron dum la pluvo rivere fluas malsupren? Mi timis, ke tio estos neevitebla, ĉar kiu akceptos min en
+sentas, ke mi ne povos iri pluen. ĉu mi estos ree senhejmulino ĉi tiun nokton? ĉu mi devos meti mian kapon sur la malvarman, malsekan teron dum la pluvo rivere fluas malsupren? Mi timis, ke tio estos neevitebla, ĉar kiu akceptos min en
 
 sian hejmon? Sed estus terure, kun ĉi tiu sento de malsato, de
 
@@ -8453,9 +8144,7 @@ aŭ apud movoplena vojo,” mi pensis. ”Kaj pli bone, multe pli
 
 bone estas, ke kornikoj kaj korvoj — se korvoj vivas en ĉi tiuj
 
-regionoj —ŝiras la karnon de miaj ostoj, ol ke ili estos metataj en ĉerkon de malriĉulejo kaj forputros en malriĉuleja tom-
-
-bo.
+regionoj —ŝiras la karnon de miaj ostoj, ol ke ili estos metataj en ĉerkon de malriĉulejo kaj forputros en malriĉuleja tombo.
 
 Mi tial direktis min al la montetoj. Mi atingis ilin. Restis al
 
@@ -8502,9 +8191,7 @@ Mi falis sur la lokon, kie mi staris kaj premis la vizaĝon al
 
 la tero. Momenton mi kuŝis senmove. La nokta vento blovis
 
-sur min kaj la monteton kaj formortis ĝemante en la perspektivon. Senhalte la pluvo falis kaj malsekigis min ĝis mia kor-
-
-po. Se mi nur povus rigidiĝi en la amika, kompatema malvarmo de la morto — tiam ĝi estus bonvena al mi kaj mi ne sen-
+sur min kaj la monteton kaj formortis ĝemante en la perspektivon. Senhalte la pluvo falis kaj malsekigis min ĝis mia korpo. Se mi nur povus rigidiĝi en la amika, kompatema malvarmo de la morto — tiam ĝi estus bonvena al mi kaj mi ne sen-
 
 tus ĝin; sed mia vivo-varma korpo frostotreme kuntiriĝis sub
 
@@ -8551,9 +8238,7 @@ hokoj, kiam mi tuŝis ĝin. ĉe ĉiu flanko staris nigra arbetaĵo —
 ilekso aŭ taksuso.
 
 
-Kiam mi trairis la pordegon kaj preteriris la arbetaĵon, leviĝis antaŭ miaj rigardoj la silueto de domo. i estis nigra, mal-
-
-alta kaj sufiĉe longa; sed la savanta lumo lumis plu nenie. ĉio
+Kiam mi trairis la pordegon kaj preteriris la arbetaĵon, leviĝis antaŭ miaj rigardoj la silueto de domo. i estis nigra, malalta kaj sufiĉe longa; sed la savanta lumo lumis plu nenie. ĉio
 
 dronis en mallumo. ĉu la loĝantoj jam enlitiĝis? Mi timis, ke
 
@@ -8565,9 +8250,7 @@ la tero; ĝi ŝajnis ankoraŭ pli malgranda pro la branĉoj de
 
 hedero aŭ ia alia grimpa kreskaĵo, kies folioj kovris preskaŭ
 
-la tutan parton de la domo, en kiu troviĝis ĉi tiu fenestrokavaĵo. La malfermaĵo estis tiel kovrita de verdaĵo kaj tiel mal-
-
-larĝa, ke fenestrokurtenoj aŭ kovriloj estus tute superfluaj; kaj
+la tutan parton de la domo, en kiu troviĝis ĉi tiu fenestrokavaĵo. La malfermaĵo estis tiel kovrita de verdaĵo kaj tiel mallarĝa, ke fenestrokurtenoj aŭ kovriloj estus tute superfluaj; kaj
 
 min klinante kaj ŝovinte flanken la verdaĵon, ni povis ĉion
 
@@ -8593,9 +8276,7 @@ rozkolora paco kaj agrabla varmo. Du junaj, ĉarmaj virinaj
 
 estaĵoj — ĉiuokaze sinjorinoj aŭ fraŭlinoj — sidis, unu en lulseĝo, alia sur malalta benketo; ambaŭ estis funebre vestitaj
 
-per krepo kaj bombazino; tiuj malhelaj vestaĵoj des pli multe montris iliajn delikatajn nukojn kaj belajn vizaĝojn; gran-
-
-da, maljuna perdrikhundo estis metinta sian kapon sur la genuojn de unu el la knabinoj; sur la genuoj de la alia kuŝis
+per krepo kaj bombazino; tiuj malhelaj vestaĵoj des pli multe montris iliajn delikatajn nukojn kaj belajn vizaĝojn; granda, maljuna perdrikhundo estis metinta sian kapon sur la genuojn de unu el la knabinoj; sur la genuoj de la alia kuŝis
 
 nigra katino.
 
@@ -8637,18 +8318,14 @@ rakontas sonĝon el kiu li kun teruro vekiĝas, jam aŭdu”. Kaj
 
 mallaŭtvoĉe ŝi legis ion, pri kio mi komprenis eĉ ne unu solan
 
-vorton; ĉar ŝi legis en al mi fremda lingvo — nek en la franca nek en la latina. Mi ne povis diri, ĉu ŝi legis greke aŭ ger-
-
-mane.
+vorton; ĉar ŝi legis en al mi fremda lingvo — nek en la franca nek en la latina. Mi ne povis diri, ĉu ŝi legis greke aŭ germane.
 
 ”Tio estas forta,” ŝi diris, leginte ĝis la fino, ”tio plaĉas al
 
 mi.”
 
 
-La alia knabino, kiu estis levinta la kapon por aŭskulti la legadon, ripetis dum ŝi incitis la fajron, unu el la frazoj ĵus le-
-
-gintaj. En postaj tagoj mi konatiĝis kun la lingvo kaj la libro;
+La alia knabino, kiu estis levinta la kapon por aŭskulti la legadon, ripetis dum ŝi incitis la fajron, unu el la frazoj ĵus legintaj. En postaj tagoj mi konatiĝis kun la lingvo kaj la libro;
 
 tial mi volas nun citi tiun frazon, kvankam ĝi, kiam mi ĝin
 
@@ -8682,9 +8359,7 @@ povas paroli unu kun alia; se unu el vi tien vojaĝus — ĉu vi
 
 kredas, ke vi povus kompreni ilin?”
 
-”Eble ni komprenus iomete de tio, kion la tieaj homoj parolas, sed ne ĉion — ĉar ni ne estas tiel instruitaj kiel vi kre-
-
-das, Hanna. Ni ne parolas germane, kaj ni ne scias legi ĝin sen
+”Eble ni komprenus iomete de tio, kion la tieaj homoj parolas, sed ne ĉion — ĉar ni ne estas tiel instruitaj kiel vi kredas, Hanna. Ni ne parolas germane, kaj ni ne scias legi ĝin sen
 
 helpo de vortaro.”
 
@@ -8774,9 +8449,7 @@ sian patron.
 
 Mi trovis ilin tiel similaj unu al alia, ke mi ne povis kompreni kiel la maljuna servistino (ĉar nun mi rigardis ŝin tia)
 
-povas trovi diferencon inter ili. Ambaŭ havis delikatan vizaĝkoloron kaj estis gracilongaj. Iliaj vizaĝoj montris inteligen-
-
-ton kaj distingiĝon. La haroj de unu el ambaŭ estis iom pli
+povas trovi diferencon inter ili. Ambaŭ havis delikatan vizaĝkoloron kaj estis gracilongaj. Iliaj vizaĝoj montris inteligenton kaj distingiĝon. La haroj de unu el ambaŭ estis iom pli
 
 malhelaj kaj ili estis aranĝintaj la harojn malsame. La hele
 
@@ -8800,9 +8473,7 @@ vekis mian intereson, ke mi preskaŭ forgesis pri mia senespera stato. Subite mi
 
 ŝajnis al mi pli senkonsola, pli terura ol antaŭe. Kaj kiel neeble
 
-ŝajnis al mi inspiri al la loĝantoj de ĉi tiu domo iun kompaton rilate al mi, kredigi al ili la veron pri miaj mizero kaj sufe-
-
-roj por permesi al mi mallongan ripozon en sia hejmo!
+ŝajnis al mi inspiri al la loĝantoj de ĉi tiu domo iun kompaton rilate al mi, kredigi al ili la veron pri miaj mizero kaj suferoj por permesi al mi mallongan ripozon en sia hejmo!
 
 Irinte al la pordo kaj frapinte, mi sentis, ke la lasta penso
 
@@ -8870,9 +8541,7 @@ vi ne farus tian bruon. Iru for!
 
 ”Sensencaĵo! Tiaj vaguloj ne mortas. Mi timas nur, ke vi
 
-havas malbonajn intencojn. Kial do vi ĉirkaŭvagas tiel malfrue antaŭ la domoj de aliaj homoj? Se eble vi havas kunhel-
-
-panton — rompŝteliston aŭ iun tian, tiam diru al li, ke ni ne
+havas malbonajn intencojn. Kial do vi ĉirkaŭvagas tiel malfrue antaŭ la domoj de aliaj homoj? Se eble vi havas kunhelpanton — rompŝteliston aŭ iun tian, tiam diru al li, ke ni ne
 
 estas solaj hejme; ni havas ĉi tie viron kaj hundon kaj pafilon.”
 
@@ -8888,9 +8557,7 @@ sento de vera malespero disŝiris mian koron. Miaj fortoj estis elĉerpitaj; mi 
 
 lasta horo, kiu proksimiĝis kun siaj teruroj! Ho, tiu forlasiteco — tiu forpelado de miaj kunhomoj! Ne nur la firman
 
-ankron de hejmo, sed ankaŭ tutan mian animforton mi perdis, sed nur por unu momento. Sed mi penis reakiri tiun las-
-
-tan.
+ankron de hejmo, sed ankaŭ tutan mian animforton mi perdis, sed nur por unu momento. Sed mi penis reakiri tiun lastan.
 
 ”Mi povas nur ankoraŭ morti,” mi diris, ”kaj mi kredas je
 
@@ -8907,9 +8574,7 @@ estas kondamnitaj trovi malrapidan aŭ antaŭtempan morton,
 
 kiel estus via, se vi pereus ĉi tie pro manko.”
 
-”Kio aŭ kiu parolas?” mi demandis kun teruro, aŭdante tiujn neatenditajn vortojn; ĉar mi ne estis plu kapabla ĉerpi es-
-
-peron je helpo el iu ajn cirkonstanco. Figuro estis proksima
+”Kio aŭ kiu parolas?” mi demandis kun teruro, aŭdante tiujn neatenditajn vortojn; ĉar mi ne estis plu kapabla ĉerpi esperon je helpo el iu ajn cirkonstanco. Figuro estis proksima
 
 — kiu figuro, tion mi ne povis distingi pro la nigra nokto kaj
 
@@ -9035,9 +8700,7 @@ ekzilita de la tuta mondo. Mi havis la kuraĝon formeti de mi
 
 la rolon de almozulino, kaj repreni miajn naturajn manierojn
 
-kaj karakteron. Mi komencis rekoni min mem. Kaj kiam sinjoro St. John deziris de mi sciigojn — kiujn mi pro malforte-
-
-co ankoraŭ ne povis doni — mi diris post mallonga paŭzo:
+kaj karakteron. Mi komencis rekoni min mem. Kaj kiam sinjoro St. John deziris de mi sciigojn — kiujn mi pro malforteco ankoraŭ ne povis doni — mi diris post mallonga paŭzo:
 
 ”Sinjoro, mi ne estas kapabla sciigi al vi hodiaŭ vespere
 
@@ -9186,9 +8849,7 @@ dirite, St. John — mia koro sentas inklinon al la kompatinda,
 
 eta suferantino. Mi dezirus, ke ni daŭre povus esti al ŝi utilaj.”
 
-”Tio estas apenaŭ supozebla,” estis la respondo. ”Montriĝos, ke ŝi estas juna knabino, kiu havis disputon kun siaj ge-
-
-mastroj kaj kiujn poste ŝi senpripense forlasis. Eble sukcesos
+”Tio estas apenaŭ supozebla,” estis la respondo. ”Montriĝos, ke ŝi estas juna knabino, kiu havis disputon kun siaj gemastroj kaj kiujn poste ŝi senpripense forlasis. Eble sukcesos
 
 
 al ni, rekonduki ŝin al ili, se ŝi ne estas tro obstina; sed sur ŝia
@@ -9235,9 +8896,7 @@ kotmakuloj estis forigitaj, la faldoj, kiujn ĝi ricevis pro la pluvo, estis gla
 
 estis puraj kaj igitaj uzeblaj. ĉiuj objektoj por purigi min kaj
 
-kombilo kun broso estis en la ĉambreto. Post tre longa tempo, dum kiu mi devis ripozi ĉiujn kvin minutojn, mi fine suk-
-
-cesis vesti min. Miaj vestoj pendis larĝe ĉirkaŭ mi, ĉar mi estis
+kombilo kun broso estis en la ĉambreto. Post tre longa tempo, dum kiu mi devis ripozi ĉiujn kvin minutojn, mi fine sukcesis vesti min. Miaj vestoj pendis larĝe ĉirkaŭ mi, ĉar mi estis
 
 tre maldikiĝinta; sed tiun mankon mi kovris per mia ŝalo, kaj
 
@@ -9256,9 +8915,7 @@ i estis plena de la odoro de nove bakita pano kaj granda
 
 hela fajro varmigis ĝin. Hanna estis bakanta. Multaj scias, ke
 
-estas plej malfacile elradiki antipation el tiuj koroj, kies grundo neniam fariĝis fruktodona per edukado; tie kreskas la anti-
-
-patio kaj enradikiĝas kiel la herbaĉo inter la ŝtonoj. Komence Hanna estis al mi malvarma kaj rigida; post nelonge ŝi
+estas plej malfacile elradiki antipation el tiuj koroj, kies grundo neniam fariĝis fruktodona per edukado; tie kreskas la antipatio kaj enradikiĝas kiel la herbaĉo inter la ŝtonoj. Komence Hanna estis al mi malvarma kaj rigida; post nelonge ŝi
 
 iomete varmiĝis kaj malrigidiĝis, kaj vidante min eniri pura
 
@@ -9458,9 +9115,7 @@ kaj ŝi pretigis la paston por la tortoj, ŝi daŭrigis rakonti al mi
 
 ĉiurilate ĝentlemano, kaj devenanta de unu el la plej antikvaj
 
-epokoj. De post la fondo de Marsh End, ĝi apartenis al la Rivers-familio, kaj laŭ ŝia certigo ĝi estis pli ol ducentjara; kvan-
-
-kam ĝi aspektas malgranda kaj modesta, ĝi neniel povus esti
+epokoj. De post la fondo de Marsh End, ĝi apartenis al la Rivers-familio, kaj laŭ ŝia certigo ĝi estis pli ol ducentjara; kvankam ĝi aspektas malgranda kaj modesta, ĝi neniel povus esti
 
 komparata kun la granda sinjora domo de sinjoro Oliver en
 
@@ -9482,9 +9137,7 @@ estis tute alia. ŝi sin okupis per legado kaj multe studis, kaj la
 
 ”infanoj” estas similaj al ŝi. Ili ne havas siajn egalulojn en la
 
-ĉirkaŭaĵo; de post la tago, kiam ili povis paroli, ili jam komencis studi kaj ĉiam ili sin okupis pri io speciala. — Kiam sin-
-
-joro St. John fariĝis junulo, li vizitis la universitaton por estiĝi
+ĉirkaŭaĵo; de post la tago, kiam ili povis paroli, ili jam komencis studi kaj ĉiam ili sin okupis pri io speciala. — Kiam sinjoro St. John fariĝis junulo, li vizitis la universitaton por estiĝi
 
 pastro, kaj la knabinoj, tuj post kiam ili forlasis la lernejon,
 
@@ -9498,9 +9151,7 @@ postlasi al ili sufiĉan monon, ili volis zorgi pri si mem. De post
 
 longa tempo ili estis nun en la malnova hejmo, kaj nun la
 
-morto de ilia patro estis revokinta ilin tien por kelkaj semajnoj, sed ili amis Marsh End kaj Morton kaj ĉiujn ĉi tiujn mon-
-
-tetojn kaj valojn, marĉejon kaj erikejojn tre kore. Ili jam pasigis kelkan tempon en Londono kaj en aliaj grandaj urboj, sed
+morto de ilia patro estis revokinta ilin tien por kelkaj semajnoj, sed ili amis Marsh End kaj Morton kaj ĉiujn ĉi tiujn montetojn kaj valojn, marĉejon kaj erikejojn tre kore. Ili jam pasigis kelkan tempon en Londono kaj en aliaj grandaj urboj, sed
 
 ĉiam ili diris, ke nenio estas pli preferinda ol la gepatra hejmo, krom tio ili tiel amis unu la alian, neniam interdisputis
 
@@ -9519,9 +9170,7 @@ trinki teon.”
 
 Jam antaŭ la paso de duonhoro ili reeniris la kuirejon.
 
-Kiam sinjoro St. John min vidis, li riverencis al mi kaj iris pluen; la du fraŭlinoj restis. Maria per malmultaj vortoj kaj ami-
-
-ke esprimis sian ĝojon, ke mi sufiĉe resaniĝis por veni malsupren. Diana skuis la kapon. dum ŝi kaptis mian manon.
+Kiam sinjoro St. John min vidis, li riverencis al mi kaj iris pluen; la du fraŭlinoj restis. Maria per malmultaj vortoj kaj amike esprimis sian ĝojon, ke mi sufiĉe resaniĝis por veni malsupren. Diana skuis la kapon. dum ŝi kaptis mian manon.
 
 ”Vi devus atendi mian permeson por leviĝi,” ŝi diris. ”Vi
 
@@ -9535,9 +9184,7 @@ nur kun ravo. ŝia tuta vizaĝo estis plena de ĉarmo. La
 
 vizaĝtrajtoj de Maria estis same inteligentaj, — same belaj;
 
-sed la esprimo estis pli retenema, kaj ŝiaj agmanieroj, kvankam kvietaj, tamen multe pli silentemaj. Diana agis kaj paro-
-
-lis kun certa aŭtoritat-konscio; videble ŝi estis persistema.
+sed la esprimo estis pli retenema, kaj ŝiaj agmanieroj, kvankam kvietaj, tamen multe pli silentemaj. Diana agis kaj parolis kun certa aŭtoritat-konscio; videble ŝi estis persistema.
 
 Mia karaktero estis tia, ke volonte mi cedis al volo kiel la ŝia,
 
@@ -9602,9 +9249,7 @@ Ne estis malfacile ekzameni la eksteraĵon de sinjoro St.
 
 John; li sidis kviete kaj senmove same kiel unu el la portretoj
 
-sur la vando. Liaj okuloj estis fiksitaj sur la linioj, kiujn li legis kaj liaj lipoj estis kvazaŭ sigelitaj. Oni ne povus ekzamen-
-
-rigardi pli oportune, se li estus statuo anstataŭ viro. Li estis
+sur la vando. Liaj okuloj estis fiksitaj sur la linioj, kiujn li legis kaj liaj lipoj estis kvazaŭ sigelitaj. Oni ne povus ekzamenrigardi pli oportune, se li estus statuo anstataŭ viro. Li estis
 
 juna, inter la dudekoka kaj la trideka jaro kaj svelta; lia vizaĝo
 
@@ -9646,9 +9291,7 @@ Mi volonte akceptis ĝin, ĉar mia apetito tute revenis al mi.
 
 Sinjoro Rivers fermis sian libron, alproksimiĝis al la tablo kaj
 
-fiksis siajn bluajn, bildosimilajn okulojn sur min dum li sidiĝis. En liaj rigardoj nun kuŝis senceremonia decidemo, ekza-
-
-menanta firmeco, kiuj pruvis al mi, ke intenco kaj ne indiferento ĝis nun tenis lin malproksime de la fremdulino.
+fiksis siajn bluajn, bildosimilajn okulojn sur min dum li sidiĝis. En liaj rigardoj nun kuŝis senceremonia decidemo, ekzamenanta firmeco, kiuj pruvis al mi, ke intenco kaj ne indiferento ĝis nun tenis lin malproksime de la fremdulino.
 
 ”Vi estas tre malsata,” li diris.
 
@@ -9679,9 +9322,7 @@ rigardoj ne montriĝas manko de fido, sed nur scivolemo. Mi
 
 celas nur la fraŭlinojn, ĉar la okuloj de St. John, kvankam
 
-ekstreme helaj en vorta signifo, estis en figura senco malfacile esploreblaj. Pli multe li ŝajnis uzi ilin kiel ilojn por dive-
-
-ni la pensojn de aliuloj, ol kiel rimedon por perfidi siajn proprajn. Kaj ĉi tiu kombinado de reteno kaj akravido pli multe
+ekstreme helaj en vorta signifo, estis en figura senco malfacile esploreblaj. Pli multe li ŝajnis uzi ilin kiel ilojn por diveni la pensojn de aliuloj, ol kiel rimedon por perfidi siajn proprajn. Kaj ĉi tiu kombinado de reteno kaj akravido pli multe
 
 estis kapabla konfuzi ol vigligi.
 
@@ -9722,9 +9363,7 @@ kaŭzis, faligis el miaj okuloj amarajn larmojn.
 
 ”Kie vi vivis en la lasta tempo?” li poste demandis.
 
-”Vi estas tro scivola kaj demandas tro multe, St. John,” flustris Maria; sed li sin klinis trans la tablon kaj per dua pene-
-
-tranta rigardo postulis respondon.
+”Vi estas tro scivola kaj demandas tro multe, St. John,” flustris Maria; sed li sin klinis trans la tablon kaj per dua penetranta rigardo postulis respondon.
 
 ”La loko kie, kaj la nomo de tiu, kun kiu mi vivis, estas mia
 
@@ -9746,18 +9385,14 @@ plenumi, kaj kies salajro donos al mi la rimedojn plej necesajn
 
 por vivi.”
 
-”Mi ne scias, ĉu mi estas vera filantropo; sed mi estas inklina helpi al vi realigi viajn honestajn intencojn per ĉiuj for-
-
-toj, kiujn mi havas. Diru do al mi, kian laboron vi kutimis fari
+”Mi ne scias, ĉu mi estas vera filantropo; sed mi estas inklina helpi al vi realigi viajn honestajn intencojn per ĉiuj fortoj, kiujn mi havas. Diru do al mi, kian laboron vi kutimis fari
 
 kaj kion vi kapablas plenumi.”
 
 Mi nun estis trinkinta mian teon. i tre multe refreŝigis
 
 
-min, eĉ tiel kvazaŭ giganto estus trinkinta vinon. i plifortigis miajn ekscititajn nervojn kaj ebligis al mi, forte kaj ener-
-
-gie respondi ĉi tiun penetrantan junan juĝiston.
+min, eĉ tiel kvazaŭ giganto estus trinkinta vinon. i plifortigis miajn ekscititajn nervojn kaj ebligis al mi, forte kaj energie respondi ĉi tiun penetrantan junan juĝiston.
 
 ”Sinjoro Rivers,” mi diris, turnante min al li kaj rigardante lin malkaŝe kaj sentime, kiel li faris tion rilate al mi,” vi kaj
 
@@ -9803,17 +9438,13 @@ Mia vivo estas senmakula. Neniu mallaŭdo trafas min, mia
 
 Malfeliĉa mi estas kaj restos ankoraŭ longe, ĉar la katastrofo, kiu forpelis min el la domo, kie mi trovis paradizon, estas
 
-stranga kaj terura. Mi intencis nur du aferojn, kiam mi forkuris: rapidecon kaj silenton; por certigi ilin al mi, mi devis post-
-
-lasi ĉion, kion mi posedis escepte de pakaĵeto, kiun mi pro
+stranga kaj terura. Mi intencis nur du aferojn, kiam mi forkuris: rapidecon kaj silenton; por certigi ilin al mi, mi devis postlasi ĉion, kion mi posedis escepte de pakaĵeto, kiun mi pro
 
 mia trorapideco kaj anima angoro forgesis preni kun mi el la
 
 veturilo, per kiu mi vojaĝis al Whitcross. Tiel kaj senigita de
 
-ĉiuj rimedoj mi venis en ĉi tiun regionon. Du noktojn mi dormis eksterdome sub la ĉielo de Dio kaj du tagojn mi ĉirkaŭva-
-
-gis, ne transirante la sojlon de homa loĝejo. Nur du fojojn
+ĉiuj rimedoj mi venis en ĉi tiun regionon. Du noktojn mi dormis eksterdome sub la ĉielo de Dio kaj du tagojn mi ĉirkaŭvagis, ne transirante la sojlon de homa loĝejo. Nur du fojojn
 
 dum tiu tempo iom da nutraĵo venis trans miajn lipojn; kaj
 
@@ -9904,9 +9535,7 @@ al kiu ŝi estos kapabla,” respondis Diana por mi; ”kaj vi scias, St. John, 
 
 helpon de krudulo, kia vi estas.”
 
-”Mi volas estiĝi kudristino, mi volas estiĝi simpla laboristino, eĉ infanvartistino, se nenio alia estos trovebla,” mi re-
-
-spondis.
+”Mi volas estiĝi kudristino, mi volas estiĝi simpla laboristino, eĉ infanvartistino, se nenio alia estos trovebla,” mi respondis.
 
 ”Bone ” diris sinjoro St. John tre malvarmtone. ”Se vi
 
@@ -9951,9 +9580,7 @@ la ventegoj venantaj de la montaro — mi trovis ĉarma la ĝardenon plena de il
 
 povis flori. Plename ili estis sindonaj al la ruĝa floranta eriko,
 
-en kies mezo kuŝis la loĝejo — al la profunda valo tra kiu kondukis la ŝtonhava vojo, preter ilian pordon, kaj kiu unue ser-
-
-pentiris inter montetoj kovritaj de filiko kaj poste inter la plej
+en kies mezo kuŝis la loĝejo — al la profunda valo tra kiu kondukis la ŝtonhava vojo, preter ilian pordon, kaj kiu unue serpentiris inter montetoj kovritaj de filiko kaj poste inter la plej
 
 sovaĝaj paŝtejoj, kiuj limigas vastan erikejon aŭ grizan marĉejon kun ĝiaj ŝafoj kaj malgrandaj ŝafidoj. Ili sin donis kun
 
@@ -9966,9 +9593,7 @@ partopreni. Mi spertis la katenantan ĉarmon de la regiono. Mi
 
 plene sentis la sanktecon de ĝia soleco; miaj okuloj sin amuzis
 
-pro la konturoj de la montoj kaj valoj — pro la sovaĝaj koloroj per kiuj la musko kaj la erikej-rozoj kaj la flororiĉaj paŝ-
-
-tejoj kaj belegaj feliko-herbejo kaj granitaj rokrifoj plibeligis
+pro la konturoj de la montoj kaj valoj — pro la sovaĝaj koloroj per kiuj la musko kaj la erikej-rozoj kaj la flororiĉaj paŝtejoj kaj belegaj feliko-herbejo kaj granitaj rokrifoj plibeligis
 
 la montetojn kaj la ebenaĵojn. ĉiuj tiuj detaloj estis al mi, kio
 
@@ -10000,9 +9625,7 @@ harmoniis plene en ĉio.
 
 Sed en nia trio estis unu kiu ĉefis. Nome Diana. Fizike ŝi
 
-treege superis min, ŝi estis bela, ŝi krome estis forta. ŝia vivemo posedis abundon da energio kaj tian kapablon pri persis-
-
-temo, ke mi miregis pri ili, krom tio ŝi superis mian komprenpovon. Kiam komenciĝis la vespero, mi kapablis paroli kelkan
+treege superis min, ŝi estis bela, ŝi krome estis forta. ŝia vivemo posedis abundon da energio kaj tian kapablon pri persistemo, ke mi miregis pri ili, krom tio ŝi superis mian komprenpovon. Kiam komenciĝis la vespero, mi kapablis paroli kelkan
 
 tempon, sed kiam pasis la unua fluo de mia parolo kaj mia
 
@@ -10039,9 +9662,7 @@ okupita de vizitoj ĉe malsanuloj kaj malriĉuloj de lia dise
 
 kuŝanta komunumo.
 
-Nek ventego nek malbona vetero ŝajnis ĝeni lin en tiuj pastraj ekskursoj. Tuj kiam estis pasintaj la horoj de liaj ĉiuma-
-
-tenaj studadoj, li kutimis — malgraŭ ĉia vetero — preni sian
+Nek ventego nek malbona vetero ŝajnis ĝeni lin en tiuj pastraj ekskursoj. Tuj kiam estis pasintaj la horoj de liaj ĉiumatenaj studadoj, li kutimis — malgraŭ ĉia vetero — preni sian
 
 ĉapelon, kaj sekvata de Karlo, la maljuna hundo de la iama
 
@@ -10094,9 +9715,7 @@ sian hejmon. Sed la parolo per kiu li esprimis tian senton
 
 sonis pli multe kiel akra funebro ol decis al la enhavo de lia
 
-esprimo. Ankaŭ ĉiam ŝajnis al mi, kvazaŭ li vagas tra la erikejo kaj la marĉejo, ne pro iliaj kvietigantaj, konsolantaj silen-
-
-to kaj soleco tie sperteblaj.
+esprimo. Ankaŭ ĉiam ŝajnis al mi, kvazaŭ li vagas tra la erikejo kaj la marĉejo, ne pro iliaj kvietigantaj, konsolantaj silento kaj soleco tie sperteblaj.
 
 ĉar li estis tre malkomunikema, pasis longa tempo antaŭ
 
@@ -10114,9 +9733,7 @@ efikis je mi.
 
 pri parolado, tono kaj voĉo — sed profunde sentata tamen
 
-severe limigita fervoro baldaŭ montriĝis el ĉiuj liaj klare parolataj vortoj kaj influis lian nerveman paroladon. Tiel ĝi fari-
-
-ĝis potenca! La koro estis movata, la animo estis uzurpata de
+severe limigita fervoro baldaŭ montriĝis el ĉiuj liaj klare parolataj vortoj kaj influis lian nerveman paroladon. Tiel ĝi fariĝis potenca! La koro estis movata, la animo estis uzurpata de
 
 la forteco de la pastro — sed la aŭskultantoj ne estis kvietigataj. La tuton trairis stranga amareco, manko de konsolanta
 
@@ -10126,9 +9743,7 @@ al ili sonis kiel verdikto. Kiam li finis, min ekregis nepriskribebla malĝojo, 
 
 refreŝiĝinta pro lia prediko; ĉar ŝajnis al mi — mi ne scias, ĉu
 
-aliaj aŭskultantoj spertis tion saman, — kvazaŭ la elokventeco, kiun mi aŭskultis, devenas de profundo, kie regas la mal-
-
-ĝoja surfundaĵo de la seniluziiĝo, kie furiozas turmentplenaj
+aliaj aŭskultantoj spertis tion saman, — kvazaŭ la elokventeco, kiun mi aŭskultis, devenas de profundo, kie regas la malĝoja surfundaĵo de la seniluziiĝo, kie furiozas turmentplenaj
 
 impulsoj de malkvietigitaj aspiroj kaj senfinaj penadoj. Mi
 
@@ -10216,9 +9831,7 @@ rigardo, kiun mi direktis al li, klarigis al li pli klare miajn pensojn ol vorto
 
 al vi, ke mia propono tute ne estas io dezirinda aŭ profitodona. Antaŭ ol mi klarigos tion plue, memoru, mi petas, mian
 
-diron, ke mia helpo estas kvazaŭ helpo de blindulo al lamulo. Mi estas malriĉa, ĉar mi estas certiĝinta, ke mia tuta hava-
-
-ĵo, post kiam mi pagis la ŝuldojn de mia patro, konsistos nur
+diron, ke mia helpo estas kvazaŭ helpo de blindulo al lamulo. Mi estas malriĉa, ĉar mi estas certiĝinta, ke mia tuta havaĵo, post kiam mi pagis la ŝuldojn de mia patro, konsistos nur
 
 en ĉi tiu domaĉo, en la vico de tiuj senvaloraj abioj post ĝi kaj
 
@@ -10249,9 +9862,7 @@ kiu aperis neniu koloro kaj kun ardanta rigardo. Li daŭrigis:
 
 ”Kaj estante nur malriĉa kaj nekonata, mi povas oferi al vi
 
-nur nebrilan kaj malbone pagotan oficon. Vi povas eĉ rigardi ĝin kiel ion malestimatan. ĉar mi vidas nun, ke viaj manie-
-
-roj estas civilizitaj, kiel la mondo nomas tion. Via gusto kliniĝas al la idealo kaj via societo konsistis el bone edukitaj
+nur nebrilan kaj malbone pagotan oficon. Vi povas eĉ rigardi ĝin kiel ion malestimatan. ĉar mi vidas nun, ke viaj manieroj estas civilizitaj, kiel la mondo nomas tion. Via gusto kliniĝas al la idealo kaj via societo konsistis el bone edukitaj
 
 homoj — sed laŭ mia opinio senhonorigas neniu servo, kiu
 
@@ -10285,9 +9896,7 @@ almenaŭ kelkan tempon; tamen ne por ĉiam, same kiel mi ne
 
 povus plenumi por ĉiam la kvietan kaj tro limigitan oficon de
 
-angla vilaĝa pastro; ĉar en via karaktero estas io, kio kontraŭbatalas la trankvilon same kiel en mia, kvankam ĝi estas ali-
-
-speca.”
+angla vilaĝa pastro; ĉar en via karaktero estas io, kio kontraŭbatalas la trankvilon same kiel en mia, kvankam ĝi estas alispeca.”
 
 ”Klarigu tion,” mi insistis, kiam ree li eksilentis.
 
@@ -10318,9 +9927,7 @@ posedanto de kudril-fabrikejo, de altforno kaj de ferfandejo
 
 en la valo. La fraŭlino prizorgas la edukadon kaj la vestojn de
 
-orfinoj el la malriĉula laborejo, kondiĉe ke ŝi helpu la instruistinon en la mastrumada laboro kaj en la purigado de la ler-
-
-nejo kaj ĉambroj. ĉu vi volas esti tiu instruistino?”
+orfinoj el la malriĉula laborejo, kondiĉe ke ŝi helpu la instruistinon en la mastrumada laboro kaj en la purigado de la lernejo kaj ĉambroj. ĉu vi volas esti tiu instruistino?”
 
 Li faris la demandon abrupte. ŝajne li atendis ekscititan aŭ
 
@@ -10334,9 +9941,7 @@ En vero, ĝi estis modesta — sed ĝi estis certa kaj precipe mi
 
 bezonis loĝejon; la ofico estis malfacila kaj streĉiga — sed
 
-kompare kun la sorto de guvernistino ĉe riĉuloj, ĝi estis sendependa. Kaj la timo antaŭ dependeco de fremduloj turmen-
-
-tegis mian animon kiel ardanta feraĵo. i ne estis malnobla —
+kompare kun la sorto de guvernistino ĉe riĉuloj, ĝi estis sendependa. Kaj la timo antaŭ dependeco de fremduloj turmentegis mian animon kiel ardanta feraĵo. i ne estis malnobla —
 
 ne malinda — ne spirite humiliganta — mi do tuj decidis.
 
@@ -10408,9 +10013,7 @@ scias, ke mi estas tia. Sed kiel vi malkovris tion?”
 
 tiun vorton kaj ofendiĝus. Mi nur celis diri, ke homa simpatio kaj la amo de koro al koro, havas grandan potencon je vi.
 
-Mi estas certa, ke ne longe kontentigos vin pasigi vian liberan tempon en soleco kaj dediĉi viajn laborhorojn al mono-
-
-tona laboro, al kiu mankas ĉiu ĉarmo — same kiel mi ne povus esti kontenta,” li aldonis emfaze,” vivi ĉi tie meze de mar-
+Mi estas certa, ke ne longe kontentigos vin pasigi vian liberan tempon en soleco kaj dediĉi viajn laborhorojn al monotona laboro, al kiu mankas ĉiu ĉarmo — same kiel mi ne povus esti kontenta,” li aldonis emfaze,” vivi ĉi tie meze de mar-
 
 ĉejo, ĉirkaŭita de montoj; mia karaktero, kiun Dio donis al mi,
 
@@ -10532,9 +10135,7 @@ disiĝis. Laŭ lia konsilo nia patro riskis la plej grandan parton
 
 de sia havaĵo en spekulado, kiu ruinigis lin. Reciprokaj riproĉoj inter ili estis la rezulto; ili kolere disiĝis kaj neniam
 
-repaciĝis. Mia onklo poste spekuladis en pli feliĉaj entreprenoj; ŝajnas, ke li gajnis posedaĵon da dudek mil sterlingaj fun-
-
-toj. Li neniam edziĝis kaj ne havis parencojn krom ni kaj unu
+repaciĝis. Mia onklo poste spekuladis en pli feliĉaj entreprenoj; ŝajnas, ke li gajnis posedaĵon da dudek mil sterlingaj funtoj. Li neniam edziĝis kaj ne havis parencojn krom ni kaj unu
 
 alia persono, kiu al li tute ne estas pli parenca ol ni. Mia patro
 
@@ -10561,9 +10162,7 @@ per ĝi.”
 
 Post tiu klarigo ni silentis pri tiu temo kaj neniu, nek sinjoro Rivers nek liaj fratinoj parolis plu pri ĝi.
 
-La morgaŭan tagon mi transloĝiĝis de Marsh End al Morton. Unu tagon poste Diana kaj Maria vojaĝis al la malprok-
-
-sima B—. Unu semajnon poste sinjoro Rivers kaj Hannah iris
+La morgaŭan tagon mi transloĝiĝis de Marsh End al Morton. Unu tagon poste Diana kaj Maria vojaĝis al la malproksima B—. Unu semajnon poste sinjoro Rivers kaj Hannah iris
 
 al la pastrejo — — kaj la malnova domo kuŝis forlasita.
 
@@ -10608,9 +10207,7 @@ supereco, kleriĝo, inteligenteco, animbono eble same bone
 
 kaŝiĝas en iliaj koroj kiel en tiuj de la plej alte-naskiĝintoj.
 
-Estos mia devo disvolvi tiujn ĝermojn; sendube ĉi tiu konscience elektita ofico donos al mi kontentigon kaj ĝuon. Mul-
-
-tan ĝojon mi ne atendas de la vivo, kuŝanta antaŭ mi; sed mi
+Estos mia devo disvolvi tiujn ĝermojn; sendube ĉi tiu konscience elektita ofico donos al mi kontentigon kaj ĝuon. Multan ĝojon mi ne atendas de la vivo, kuŝanta antaŭ mi; sed mi
 
 sukcesos treni mian ekzistadon de unu tago al alia, kiam mi
 
@@ -10656,23 +10253,17 @@ estus aminta min, ho, tre certe, li estus adorinta min! Li estis
 
 aminta min — neniu homo iam amos min kiel li min amis.
 
-Neniam plu mi spertos la dolĉan honoradon, montritan ordinare al beleco, juneco — ĉar antaŭ nenies okuloj mi ree ape-
-
-ros naturdotita de tiuj ĉarmoj. Li amis min — li estis flera pro
+Neniam plu mi spertos la dolĉan honoradon, montritan ordinare al beleco, juneco — ĉar antaŭ nenies okuloj mi ree aperos naturdotita de tiuj ĉarmoj. Li amis min — li estis flera pro
 
 mi — tion faros plu neniu viro!
 
 Sed kien vagas miaj pensoj kaj kion mi diras? Antaŭ ĉio —
 
-kion mi sentas? ĉu estas pli bone, demandas mi, esti la sklavino en la paradizo de malsaĝulo en ia suda lando — esti kap-
-
-tita de la febro de la feliĉego — kaj tuj poste droni en la plej
+kion mi sentas? ĉu estas pli bone, demandas mi, esti la sklavino en la paradizo de malsaĝulo en ia suda lando — esti kaptita de la febro de la feliĉego — kaj tuj poste droni en la plej
 
 amaraj larmoj, kiujn verŝigos honto kaj konsciencriproĉoj —
 
-aŭ esti libera kaj honesta en freŝa monthava regiono plenumante la oficon de lerneja instruistino en saniga loko de Anglu-
-
-jo?
+aŭ esti libera kaj honesta en freŝa monthava regiono plenumante la oficon de lerneja instruistino en saniga loko de Anglujo?
 
 Jes. Nun mi sentas, ke mi prave agis, tenante min severe al
 
@@ -10725,9 +10316,7 @@ povis iri el mia malgranda ĝardeno en la antaŭ ĝi kuŝantan
 
 paŝtejon, igis min ree supren rigardi. Hundo — la aĝa Karlo,
 
-la ĉashundo de sinjoro Rivers, mi rekonis ĝin ĉe la unua rigardo — puŝis per la nazo la pordegon, kaj sinjoro St. John apo-
-
-gis sin al ĝi per la falditaj brakoj. Li sulkigis la frunton kaj
+la ĉashundo de sinjoro Rivers, mi rekonis ĝin ĉe la unua rigardo — puŝis per la nazo la pordegon, kaj sinjoro St. John apogis sin al ĝi per la falditaj brakoj. Li sulkigis la frunton kaj
 
 grave, malbonhumore li rigardis min.
 
@@ -10739,9 +10328,7 @@ penikojn kaj paperon.”
 
 Mi iris al li por ricevi ilin; ĝi estis al mi bonvena donaco.
 
-Irante al li, li ekzamenis mian vizaĝon, ŝajne li faris tion severe kaj malmilde; sendube ĝi monfris ankoraŭ tre klarajn pos-
-
-tesignojn de ĵus verŝitaj larmoj.
+Irante al li, li ekzamenis mian vizaĝon, ŝajne li faris tion severe kaj malmilde; sendube ĝi monfris ankoraŭ tre klarajn postesignojn de ĵus verŝitaj larmoj.
 
 ”ĉu vi trovis la laboron de via unua tago pli malfacila ol vi
 
@@ -10827,9 +10414,7 @@ mizera, kredante, ke mi faris eraron, dedicinte min al eklezia
 
 profesio; ĝiaj unuformaj devoj tedis min ĝismorte. Mi pasie
 
-aspiris la laborplenan vivon de la mondo — mi aspiris la ekscitajn penadojn de literatura kariero — la profesion de arti-
-
-sto, de aŭtoro, de oratoro; ĉion alian, sed ne tiun de pastro;
+aspiris la laborplenan vivon de la mondo — mi aspiris la ekscitajn penadojn de literatura kariero — la profesion de artisto, de aŭtoro, de oratoro; ĉion alian, sed ne tiun de pastro;
 
 jes, sub la surpliso de subpastro batis la koro de politikulo, de
 
@@ -10837,17 +10422,13 @@ soldato; mi aspiris famon; mi amis la famon, eĉ deziregis
 
 povon. Mi pripensis. Mia vivo estis tiel mizera, ke nepre
 
-ŝanĝiĝo devis akazi, alie mi mortus. Post longa tempo de mallumo kaj batalo la helpo kaj la liberiĝo venis. Mia tro limigi-
-
-ta ekzistado subite plivastiĝis je ebeno sen limoj — miaj kapabloj ekaŭdis vokon de la ĉielo, ke mi streĉu ĉiujn miajn
+ŝanĝiĝo devis akazi, alie mi mortus. Post longa tempo de mallumo kaj batalo la helpo kaj la liberiĝo venis. Mia tro limigita ekzistado subite plivastiĝis je ebeno sen limoj — miaj kapabloj ekaŭdis vokon de la ĉielo, ke mi streĉu ĉiujn miajn
 
 fortojn, la flugiloj de miaj kapabloj sin etendu, por ke mi leviĝu super la vidvasto. Dio estis elektinta por mi mision, kies
 
 plenumado bezonis la taŭgecon kaj la forton, la elokventecon
 
-kaj la kuraĝon, la plej bonajn proprecojn de soldato, diplomato kaj oratoro: ĉar ĉiuj ĉi tiuj ecoj koncentriĝas en bona misi-
-
-isto.
+kaj la kuraĝon, la plej bonajn proprecojn de soldato, diplomato kaj oratoro: ĉar ĉiuj ĉi tiuj ecoj koncentriĝas en bona misiisto.
 
 ”Mi decidis fariĝi misiisto. De tiu tempo mia animstato
 
@@ -10910,9 +10491,7 @@ ree leviĝis kaj flankenŝovis longan vualon, ŝi montris florantan vizaĝon per
 
 forta esprimo, sed mi ne reprenos ĝin, ankaŭ mi ne pravigos
 
-ĝin. La vizaĝtrajtoj estis tiel dolĉaj kaj mildaj, kiel la moderigita klimato iam skulptis ilin. La koloroj tiel rozoruĝaj kaj li-
-
-lioblankaj, kiel iam ili brilis sub ĉi tiu nuboplena ĉielo, en ĉi
+ĝin. La vizaĝtrajtoj estis tiel dolĉaj kaj mildaj, kiel la moderigita klimato iam skulptis ilin. La koloroj tiel rozoruĝaj kaj lilioblankaj, kiel iam ili brilis sub ĉi tiu nuboplena ĉielo, en ĉi
 
 tiuj malseketaj ventoj, en ĉi tiu okazo pravigas la signifon:
 
@@ -10924,9 +10503,7 @@ vidis nur sur pentraĵoj belegaj, ili estis grandaj kaj malhelaj
 
 kaj la rigardo estis malkaŝa; la longaj, dikaj okulharoj, kiuj
 
-aldonis al la belaj okuloj tian mildan ĉarmon, la kvazaŭ pentritaj brovoj, kiuj igis la okulojn tiel klaraj kaj brilaj, la blan-
-
-ka pura frunto, kiu plibeligis la esprimon de la vizaĝo kaj kiu
+aldonis al la belaj okuloj tian mildan ĉarmon, la kvazaŭ pentritaj brovoj, kiuj igis la okulojn tiel klaraj kaj brilaj, la blanka pura frunto, kiu plibeligis la esprimon de la vizaĝo kaj kiu
 
 tiel pligrandigis ĝian kvieton, la vangoj, ovalaj, freŝaj kaj molaj, la lipoj same freŝaj, ruĝaj, sanaspektaj kaj milde formitaj,
 
@@ -11036,15 +10613,11 @@ lia buŝo aspektis tre kunpremita, kaj la malsupra parto de lia
 
 vizaĝo estis tre gravmiena, kiam la ridanta knabino sciigis al
 
-li tion. Poste li levis la okulojn kaj fikse rigardis ŝin. Tiu rigardo estis penetranta, neamika kaj tre signifodona. ŝi respon-
-
-dis per dua ridado, kaj la ridado bonege harmoniis kun ŝiaj
+li tion. Poste li levis la okulojn kaj fikse rigardis ŝin. Tiu rigardo estis penetranta, neamika kaj tre signifodona. ŝi respondis per dua ridado, kaj la ridado bonege harmoniis kun ŝiaj
 
 juneco, rozoj, kavetaĵo kaj ardantaj okuloj.
 
-Kiam li staris tie tiel senparola kaj grava, ŝi denove komencis karesi Karlon. ”La kompatinda Karlo amas min,” ŝi di-
-
-ris. ”i ne estas severa kaj fremda al siaj amikoj, kaj se ĝi povus paroli, ĝi ne silentadus.”
+Kiam li staris tie tiel senparola kaj grava, ŝi denove komencis karesi Karlon. ”La kompatinda Karlo amas min,” ŝi diris. ”i ne estas severa kaj fremda al siaj amikoj, kaj se ĝi povus paroli, ĝi ne silentadus.”
 
 Kiam ŝi karesis la kapon de la hundo, kaj sin klinis kun
 
@@ -11121,9 +10694,7 @@ tiun demandon, ĉar lia vizaĝo estis pala kiel ŝia vestaĵo.
 ”Tute bone,” certigis li kaj kun mansaluto li malproksimiĝis de la pordego. ŝi iris en la direkto al unu flanko, li al la alia.
 
 
-ŝi turnis sin dufoje por postrigardi lin, kiam ŝi kiel feino malsupreniris la kamparon al la valo; li eĉ ne unu fojon rerigar-
-
-dis, kiam li per longaj, firmaj paŝoj sin direktis al la pastrohejmo.
+ŝi turnis sin dufoje por postrigardi lin, kiam ŝi kiel feino malsupreniris la kamparon al la valo; li eĉ ne unu fojon rerigardis, kiam li per longaj, firmaj paŝoj sin direktis al la pastrohejmo.
 
 ĉi tiu vidaĵo de sufero kaj ofero de aliulo deturnis miajn
 
@@ -11162,9 +10733,7 @@ ili pli ol unu ekzemplon de natura, denaska ĝentilo kaj eĉ de
 
 memestimo. Tiuj bonegaj kapabloj naskis miajn miron kaj
 
-koran simpation. Kaj tiuj knabinoj baldaŭ laboris kun plezuro, ili ne malpuriĝis kaj regule studis siajn taskojn; ili adapti-
-
-ĝis al kvietaj kaj ordaj manieroj. En kelkaj okazoj la rapideco de iliaj progresoj estis eĉ miriga kaj pri tio mi sentis hone-
+koran simpation. Kaj tiuj knabinoj baldaŭ laboris kun plezuro, ili ne malpuriĝis kaj regule studis siajn taskojn; ili adaptiĝis al kvietaj kaj ordaj manieroj. En kelkaj okazoj la rapideco de iliaj progresoj estis eĉ miriga kaj pri tio mi sentis hone-
 
 stan, feliĉan fieron; krome mi baldaŭ spertis personan bonvolon al kelkaj el la plej bonaj knabinoj, kaj reciproke ili amis
 
@@ -11207,9 +10776,7 @@ senton ”sidi en sunbrilo, kvieta, dolĉa sunbrilo”; puraj, kvietigantaj sent
 
 tiu periodo de mia vivo mia koro ŝvelis multe pli ofte pro
 
-dankemo, ol ĝi estus malĝojinta; kaj tamen, mia kara leganto, se mi devas diri ĉion al vi, meze de tiu kvieta, utila ekzis-
-
-to — post kiam mi senbrue kaj kontente estis pasiginta la
+dankemo, ol ĝi estus malĝojinta; kaj tamen, mia kara leganto, se mi devas diri ĉion al vi, meze de tiu kvieta, utila ekzisto — post kiam mi senbrue kaj kontente estis pasiginta la
 
 tagon en honesta klopodo inter miaj lernantinoj, kaj la vesperon per desegnado kaj legado — mi nokte ofte havis
 
@@ -11236,17 +10803,13 @@ vivon ĉe lia flanko. Kaj poste mi vekiĝis. Tiam mi memoris,
 
 kie mi estas kaj kia estas mia situacio. Mi leviĝis tremante. Kaj
 
-la kvieta, malluma nokto vidis la tremadojn de mia senespero, aŭdis la plendojn de la pasio. La sekvintan matenon pre-
-
-cize je la naŭa horo mi ree estis en mia lernejo por instrui kaj
+la kvieta, malluma nokto vidis la tremadojn de mia senespero, aŭdis la plendojn de la pasio. La sekvintan matenon precize je la naŭa horo mi ree estis en mia lernejo por instrui kaj
 
 tiam mi estis kvieta, preparita por la gravaj devoj de la tago.
 
 Rosamond plenumis sian promeson viziti min. ŝia vizito
 
-en la lernejo ordinare okazis en la tempo de ŝia matenrajdado. ŝi kutimis rajdi ĝis la pordo de la lernejo kaj post ŝi sek-
-
-vis livree vestita servisto ankaŭ surĉevale. Apenaŭ oni povas
+en la lernejo ordinare okazis en la tempo de ŝia matenrajdado. ŝi kutimis rajdi ĝis la pordo de la lernejo kaj post ŝi sekvis livree vestita servisto ankaŭ surĉevale. Apenaŭ oni povas
 
 imagi pli amindan estaĵon ol ŝia aperaĵo en tiu malhele ruĝa
 
@@ -11266,9 +10829,7 @@ instinkto sciigis al li ŝian eniron, eĉ kiam li ne vidis ŝin per la
 
 okuloj. Kiam li rigardis en la kontraŭa direkto de la pordo, tra
 
-kiu ŝi eniris, liajn vangojn kovris hela ruĝo, kaj liaj trajtoj sanĝiĝis nepriskribeble, kvankam li faris sian eblon por kontraŭ-
-
-batali tiun ŝanĝon.
+kiu ŝi eniris, liajn vangojn kovris hela ruĝo, kaj liaj trajtoj sanĝiĝis nepriskribeble, kvankam li faris sian eblon por kontraŭbatali tiun ŝanĝon.
 
 Kompreneble ŝi konsciis pri sia povo kaj li ne kaŝis tion al
 
@@ -11324,9 +10885,7 @@ estis dorlotinta sed ne tute malboniginta ŝin. ŝi estis trorapidema sed bonhum
 sufiĉe inteligenta; gaja, vivoplena kaj senpensema; koncize
 
 
-dirite, ŝi estis ĉarma eĉ en la okuloj de indiferenta observantino, kia mi estis; sed ŝi ne estis tre interesa aŭ speciale impo-
-
-na. ŝia karaktero tro diferencis de tiuj de la du fratinoj de St.
+dirite, ŝi estis ĉarma eĉ en la okuloj de indiferenta observantino, kia mi estis; sed ŝi ne estis tre interesa aŭ speciale impona. ŝia karaktero tro diferencis de tiuj de la du fratinoj de St.
 
 John. Tamen mi ne amis ŝin pli malmulte ol mian lernantinon
 
@@ -11338,9 +10897,7 @@ posedanta la samajn kvalitojn. Subita kaprico ŝati min estis
 
 reginta ŝin. ŝi diris, ke mi similas al sinjoro Rivers (sed, tiel ŝi
 
-parolis plue, tute ne tiel bela, kvankam mi estas ankaŭ malgranda beleta persono; sed li estas anĝelo). Tamen laŭ ŝia opi-
-
-nio mi estis bona, saĝa, decidema kaj karakterenergia kiel li.
+parolis plue, tute ne tiel bela, kvankam mi estas ankaŭ malgranda beleta persono; sed li estas anĝelo). Tamen laŭ ŝia opinio mi estis bona, saĝa, decidema kaj karakterenergia kiel li.
 
 Laŭ ŝia opinio mi estis lusus naturae, fenomena vilaĝinstruistino; ŝi estis certa pri tio, ke mia vivohistorio, se oni konus
 
@@ -11377,9 +10934,7 @@ estis vestita per malhele bruna robo el silko; ŝiaj brakoj kaj
 
 nuko estis nudaj; ŝia sola ornamaĵo estis la kaŝtan-brunaj harplektaĵoj, kiuj pendis libere kaj nature gracie trans ŝiaj ŝultroj.
 
-Mi prenis folion de bela kartono kaj zorge desegnis la konturojn. Mi ĝojis desegni ŝin per koloroj, kaj ĉar jam krepus-
-
-kiĝis, mi petis ŝin reveni ankoraŭ fojon por pozi antaŭ mi.
+Mi prenis folion de bela kartono kaj zorge desegnis la konturojn. Mi ĝojis desegni ŝin per koloroj, kaj ĉar jam krepuskiĝis, mi petis ŝin reveni ankoraŭ fojon por pozi antaŭ mi.
 
 Al sia patro ŝi rakontis pri mi tiajn mirindaĵojn, ke sinjoro
 
@@ -11389,15 +10944,11 @@ grizhara viro kun masivaj vizaĝesprimoj kaj jam mezaĝa. ĉe
 
 lia flanko la aminda filino aspektis kiel belega floro apud prujne griza turo. Li ŝajnis silentema, eble ankaŭ fiera viro; sed
 
-al mi li estis bona kaj amika. La skizo de la portreto de Rosamond tre plaĉis al li; li diris, ke mi faru el ĝi pretan portre-
-
-ton. Ankaŭ li deziris, ke la sekvontan tagon mi venu en Vale
+al mi li estis bona kaj amika. La skizo de la portreto de Rosamond tre plaĉis al li; li diris, ke mi faru el ĝi pretan portreton. Ankaŭ li deziris, ke la sekvontan tagon mi venu en Vale
 
 Hall por pasigi tie la vesperon.
 
-Mi iris tien. i estis vasta, bela konstruaĵo, kiu plene montris la riĉecon de la posedanto. Dum la tuta tempo de mia vizi-
-
-to Rosamond estis plena de ĝojo kaj amindeco. ŝia patro estis
+Mi iris tien. i estis vasta, bela konstruaĵo, kiu plene montris la riĉecon de la posedanto. Dum la tuta tempo de mia vizito Rosamond estis plena de ĝojo kaj amindeco. ŝia patro estis
 
 amika kaj kiam post la tetrinkado li komencis interparoli kun
 
@@ -11419,18 +10970,13 @@ iri al eminenta familio ie en la lando. Sinjoro Oliver parolis pri
 
 sinjoro Rivers kaj pri ties tuta familio kun la plej granda
 
-estimo. Li diris, ke ĝi estas la plej malnova en la tuta ĉirkaŭaĵo, ke la praavoj de la familio estis tre riĉaj, ke tuta Mor-
-
-
-ton antaŭe apartenis al ĝi kaj ke li opinias, ke la sola restinto de tiu familio nur povis kaj decis aspiri la manon de filino
+estimo. Li diris, ke ĝi estas la plej malnova en la tuta ĉirkaŭaĵo, ke la praavoj de la familio estis tre riĉaj, ke tuta Morton antaŭe apartenis al ĝi kaj ke li opinias, ke la sola restinto de tiu familio nur povis kaj decis aspiri la manon de filino
 
 de la plej eminenta familio. Estas bedaŭrinde, li diris plue, ke
 
 tiel bela kaj talenthava juna viro havas la intencon fariĝi misiisto; ĉar tio estas forfuŝi riĉan, valorplenan vivon. ŝajnis do,
 
-ke la patro ne kontraŭstarus la edziĝon de St. John kun Rosamond. Sinjoro Oliver do rigardis la bonan devenon, la mal-
-
-novan nomon kaj la pian oficon de la juna pastro kiel sufiĉan
+ke la patro ne kontraŭstarus la edziĝon de St. John kun Rosamond. Sinjoro Oliver do rigardis la bonan devenon, la malnovan nomon kaj la pian oficon de la juna pastro kiel sufiĉan
 
 kompenson por la manko de kapitalo.
 
@@ -11803,9 +11349,7 @@ kontentigi min kun la interrilato de fortaj, diskretaj, sentemaj
 
 karakteroj ne nur de viroj, sed ankaŭ de virinoj, antaŭ ol mi
 
-transiris la eksteraĵojn de la konvencia sinretenemo kaj la sojlon de la fido, kaj antaŭ ol mi konkeris lokon en la pli profun-
-
-da kerno de ilia koro.
+transiris la eksteraĵojn de la konvencia sinretenemo kaj la sojlon de la fido, kaj antaŭ ol mi konkeris lokon en la pli profunda kerno de ilia koro.
 
 ”Vi estas originala,” li diris, ”kaj tute ne timema. Io kuraga
 
@@ -11833,9 +11377,7 @@ Mi ridetis nekredeme.
 
 mi estas tute je via dispono. Senigite de la sangmakulita vesto,
 
-per kiu la kristaneco kovras la homajn malfortecojn kaj mankojn, mi estas nur rigida, malvarma, ambicia viro. El ĉiuj sen-
-
-toj, nur la Amo, kiun la naturo metis en nian koron, daŭre
+per kiu la kristaneco kovras la homajn malfortecojn kaj mankojn, mi estas nur rigida, malvarma, ambicia viro. El ĉiuj sentoj, nur la Amo, kiun la naturo metis en nian koron, daŭre
 
 regas min. Ne la sento, sed la prudento estas mia gvidanto.
 
@@ -11870,9 +11412,7 @@ Jam en mia juneco mi dediĉis min al la religio kaj ĝi plinobligis miajn denask
 
 la natura amo ĝi faris la grandan ombroriĉan arbon de amo
 
-al la homoj. El la sovaĝa, eltenpova radiko de homa honesteco ĝi maturigis la veran senton de la dia justeco. El la ambi-
-
-cio, akirigi al mi povon kaj famon, ĝi formis la ambicion disvastigi la regnon de mia Sinjoro kaj konkeri venkon por la
+al la homoj. El la sovaĝa, eltenpova radiko de homa honesteco ĝi maturigis la veran senton de la dia justeco. El la ambicio, akirigi al mi povon kaj famon, ĝi formis la ambicion disvastigi la regnon de mia Sinjoro kaj konkeri venkon por la
 
 standardo de la kruco. Tiom multe la religio faris por mi. La
 
@@ -11901,9 +11441,7 @@ vidis sur tiu folio da papero.
 
 Sed lia rigardo vidis ion. Li tiris ĝin al si; li atente rigardis
 
-la randon kaj direktis al mi siajn okulojn kun esprimo stranga, nedireble stranga kaj al mi tute nekomprenebla. Liaj oku-
-
-loj ŝajnis trabori mian korpon, mian vizaĝon, miajn vestojn;
+la randon kaj direktis al mi siajn okulojn kun esprimo stranga, nedireble stranga kaj al mi tute nekomprenebla. Liaj okuloj ŝajnis trabori mian korpon, mian vizaĝon, miajn vestojn;
 
 ili trafis min rapide kiel fulmo. Liaj lipoj malfermiĝis kvazaŭ
 
@@ -11944,9 +11482,7 @@ plena de neĝo kaj preskaŭ netrairebla. Mi estis ferminta la
 
 fenestrokovrilojn, metinta maton antaŭ la pordon por malhelpi la neĝon penetri en la ĉambron, ordiginta la fajron kaj
 
-sidinte preskaŭ tutan horon antaŭ la kameno kaj aŭskultinte dume la muĝadon de la ventego, mi bruligis kandelon, pre-
-
-nis ”Marmion” el la librobreto kaj komencis legi.
+sidinte preskaŭ tutan horon antaŭ la kameno kaj aŭskultinte dume la muĝadon de la ventego, mi bruligis kandelon, prenis ”Marmion” el la librobreto kaj komencis legi.
 
 Baldaŭ mi ne aŭdis plu la ventegon pro la muziko de la
 
@@ -11999,9 +11535,7 @@ kiu oni rakontis la duonon de historio kaj malpacience mi
 
 atendas nun la finon.”
 
-Li sidiĝis. Mi memoris lian strangan konduton de la pasinta tago kaj vere timis, ke lia prudento estis tuŝita de malsane-
-
-to. Tamen se li estus iom freneziĝinta, lia frenezo estis tre
+Li sidiĝis. Mi memoris lian strangan konduton de la pasinta tago kaj vere timis, ke lia prudento estis tuŝita de malsaneto. Tamen se li estus iom freneziĝinta, lia frenezo estis tre
 
 silenta kaj sendanĝera por aliuloj. Neniam antaŭe lia bela kaj
 
@@ -12160,9 +11694,7 @@ la domo de boonklino, nomita — sinjorino Reed de Gateshead (Mi nun rememoras l
 
 ian bruon? Mi supozas, ke tio estas rato, kiu iras laŭlonge de
 
-la tegmentotrabetoj en la apuda lernejoĉambro; ĝi estis garbejo, antaŭ ol mi igis ĝin rekonstrui, kaj ratoj ĉiam vizitas gar-
-
-bejojn.
+la tegmentotrabetoj en la apuda lernejoĉambro; ĝi estis garbejo, antaŭ ol mi igis ĝin rekonstrui, kaj ratoj ĉiam vizitas garbejojn.
 
 Sed mi rakontu plue. Tiu sinjorino tenis ĉe si dum dek jaroj
 
@@ -12176,9 +11708,7 @@ kariero tie estis tre honorinda; el lernantino ŝi estiĝis instruistino, kiel v
 
 similas al tiu de la orfino — poste ŝi forlasis la instituton por
 
-fariĝi guvernistino, ankaŭ tiurilate viaj historioj estas analogiaj. ŝi prenis sur sin la edukadon de zorgatino de certa sin-
-
-joro Rochester.”
+fariĝi guvernistino, ankaŭ tiurilate viaj historioj estas analogiaj. ŝi prenis sur sin la edukadon de zorgatino de certa sinjoro Rochester.”
 
 ”Sinjoro Rivers!” mi interrompis lin.
 
@@ -12204,9 +11734,7 @@ sed oni trovis neniun postsignon. Malgraŭ tio fariĝis necesege
 
 trovi ŝin. Oni metis anoncojn en ĉiuj gazetoj; mi mem ricevis
 
-leteron de certa sinjoro Briggs, advokato, ĝi enhavis la specialaĵojn, pri kiuj mi ĵus parolis. ĉu tio ne estas stranga histo-
-
-rio?”
+leteron de certa sinjoro Briggs, advokato, ĝi enhavis la specialaĵojn, pri kiuj mi ĵus parolis. ĉu tio ne estas stranga historio?”
 
 ”Rakontu al mi nur ĉi tion,” diris mi, ”ĉar sciante pri tio tiel
 
@@ -12214,9 +11742,7 @@ multe, vi sendube povas ankaŭ diri — kio estiĝis el sinjoro
 
 Rochester? Kiel li fartas kaj kie li estas? ĉu li bone fartas?”
 
-”Pri sinjoro Rochester mem mi scias nenion. La letero rakontas pri li nenion, krom la trompa kaj kontraŭleĝa klopo-
-
-do, kiun mi jam menciis. Estus pli bone demandi al mi la
+”Pri sinjoro Rochester mem mi scias nenion. La letero rakontas pri li nenion, krom la trompa kaj kontraŭleĝa klopodo, kiun mi jam menciis. Estus pli bone demandi al mi la
 
 nomon de la guvernistino, ĉar la nunaj cirkonstancoj postulas ŝian ĉeeston.
 
@@ -12273,9 +11799,7 @@ legis per ˛ina kaj de mi mem skribitan nomon: ”Jane
 
 Eyre” — verŝajne mi estis skribinta ĝin en momento de spiritforesto.
 
-”Briggs skribis al mi pri certa Jane Eyre,” li diris, ”la gazetoj ankaŭ nomis certan Jane Eyre — mi konis certan Jane El-
-
-liot. — Mi devas konfesi, ke mi suspektis ion, sed nur hieraŭ
+”Briggs skribis al mi pri certa Jane Eyre,” li diris, ”la gazetoj ankaŭ nomis certan Jane Eyre — mi konis certan Jane Elliot. — Mi devas konfesi, ke mi suspektis ion, sed nur hieraŭ
 
 en la posttagmezo tiu suspekto fariĝis pruvo. ĉu vi konfesas,
 
@@ -12315,9 +11839,7 @@ Tiel subite ĉio per unu fojo aliiĝis! Estas bela afero, kara
 
 leganto, esti levata de malriĉeco al riĉeco en unu momento —
 
-tre bela afero, sed ĉiuokaze ne afero, kiun oni povas tuj kompreni kaj ĝui. Krom tio estas en la vivo okazoj, kiuj estas mul-
-
-te pli skuantaj aŭ ravaj: nome io firma, io vera sen io ideala;
+tre bela afero, sed ĉiuokaze ne afero, kiun oni povas tuj kompreni kaj ĝui. Krom tio estas en la vivo okazoj, kiuj estas multe pli skuantaj aŭ ravaj: nome io firma, io vera sen io ideala;
 
 ĉio, kio rilatas tion estas firma kaj taŭga kaj la efiko estas
 
@@ -12326,9 +11848,7 @@ ankaŭ tia. Oni ne kriegas kaj saltadas! oni ne krias brave!
 
 kiam oni subite ekscias, ke oni ricevis havaĵon. Oni komencas pripensi la respondecon kaj la manieron, en kiu plej bone
 
-oni prizorgos sian havaĵon, sur la bazo de la kontentiĝo sin levas gravaj zorgoj, — kaj ni alcentrigas la pensojn kaj cerbu-
-
-mas kun solena graveco pri la ricevita beno.
+oni prizorgos sian havaĵon, sur la bazo de la kontentiĝo sin levas gravaj zorgoj, — kaj ni alcentrigas la pensojn kaj cerbumas kun solena graveco pri la ricevita beno.
 
 Krom tio la vortoj heredaĵo kaj morto kun enterigo ĉiam
 
@@ -12507,9 +12027,7 @@ ligis unuj al aliaj, adaptiĝis iuj al aliaj, ordiĝis laŭ vico kaj eroj;
 
 la ĉeno, kiu ĝis nun kuŝis antaŭ mi kiel senforma amaso, estis
 
-tute distirata — ĉiu ero estis kompleta, la kunigo estis disrompita. Instinkte mi sciis, kiel statis la afero, antaŭ ol estis paro-
-
-lita ankoraŭ unu vorto; sed mi ne povas postuli, ke mia leganto posedu la saman instinktan antaŭsentkpablon, tial mi
+tute distirata — ĉiu ero estis kompleta, la kunigo estis disrompita. Instinkte mi sciis, kiel statis la afero, antaŭ ol estis parolita ankoraŭ unu vorto; sed mi ne povas postuli, ke mia leganto posedu la saman instinktan antaŭsentkpablon, tial mi
 
 devas ripeti lian deklaron.
 
@@ -12617,9 +12135,7 @@ pro afero, kiu estas sensignifa.”
 
 havas fratinojn kaj malmulte atentas havi kuzinon; sed mi
 
-havis neniun, kaj nun subite tri parencoj — aŭ nur du, se estas al vi indiferente esti alkalkulata — plenkreske aperas an-
-
-taŭ mi. Ho, mi ankoraŭ fojon diras, ke mi estas tiel feliĉa!”
+havis neniun, kaj nun subite tri parencoj — aŭ nur du, se estas al vi indiferente esti alkalkulata — plenkreske aperas antaŭ mi. Ho, mi ankoraŭ fojon diras, ke mi estas tiel feliĉa!”
 
 Rapide mi trairis la ĉambron, sed haltis. La pensoj, kiuj
 
@@ -12639,9 +12155,7 @@ ili povus ankaŭ ĝui kaj partopreni miajn sendependecon kaj
 
 superfluon. Ni estis ja parencoj. Dudek mil funtoj, dividitaj en
 
-egalajn partojn, estus por ĉiu kvinmil — pli ol sufiĉe; la justeco devus plenumiĝi, — nia feliĉo estu certigata. Nun la riĉe-
-
-co ne plu premis min teren, nun ĝi ne estis plu mona heredaĵo — sed heredaĵo de vivo, espero kaj ĝuo!
+egalajn partojn, estus por ĉiu kvinmil — pli ol sufiĉe; la justeco devus plenumiĝi, — nia feliĉo estu certigata. Nun la riĉeco ne plu premis min teren, nun ĝi ne estis plu mona heredaĵo — sed heredaĵo de vivo, espero kaj ĝuo!
 
 Mi ne povas diri, kiel mi aspektis, dum tiuj pensoj ekregis
 
@@ -12764,9 +12278,7 @@ fratinoj — eĉ sen kondiĉoj pri la oferoj viaflanke.”
 
 estus riĉa! Superŝutita per oro, kiun mi ne perlaboris kaj kiun
 
-mi ne meritas: Kaj vi estus malriĉaj: malriĉaj! Jen belega egaleco kaj frateco! Jen vera unuiĝo, kora amo kaj sendepende-
-
-co!”
+mi ne meritas: Kaj vi estus malriĉaj: malriĉaj! Jen belega egaleco kaj frateco! Jen vera unuiĝo, kora amo kaj sendependeco!”
 
 ”Sed Jane, via sopiro al familiaj ligiloj kaj hejma feliĉo
 
@@ -12827,9 +12339,7 @@ Mi ne bezonas rakonti en ĉiuj detaloj la plurajn batalojn
 
 kontraŭ multaj argumentoj, antaŭ ol mi fine tiel estis aranĝinta la heredaĵ-aferon, kiel mi deziris. Mia tasko estis tre
 
-malfacila; sed ĉar mi estis firme decidinta kaj ĉar miaj parencoj fine komprenis, ke mi vere intencis efektivigi egalan divi-
-
-don de la heredaĵo — kaj ĉar fine en siaj koroj ili rekonis la
+malfacila; sed ĉar mi estis firme decidinta kaj ĉar miaj parencoj fine komprenis, ke mi vere intencis efektivigi egalan dividon de la heredaĵo — kaj ĉar fine en siaj koroj ili rekonis la
 
 justecon de tiu intenco, kaj krome klare konsciis, ke ili mem
 
@@ -12868,9 +12378,7 @@ horon en la lernejo.
 
 Sinjoro Rivers venis por fermi la pordon, post kiam la sesdek knabinoj linie preterpasis min. Mi staris kun la ŝlosilo en
 
-la mano kaj rediris ankoraŭ kelkajn specialajn adiaŭajn vortojn al seso el miaj plej bonaj lernantinoj; ĉi tiuj estis tiaj dec-
-
-kondutaj, estimindaj, modestaj kaj bone instruitaj junaj estaĵoj, kiajn eble nenie oni povus trovi en britaj farmovilaĝoj. Kaj
+la mano kaj rediris ankoraŭ kelkajn specialajn adiaŭajn vortojn al seso el miaj plej bonaj lernantinoj; ĉi tiuj estis tiaj deckondutaj, estimindaj, modestaj kaj bone instruitaj junaj estaĵoj, kiajn eble nenie oni povus trovi en britaj farmovilaĝoj. Kaj
 
 tio estas serioza certigo; ĉar vidinte multajn ”paysannes”1 kaj
 
@@ -12929,9 +12437,7 @@ plej bela ordo.”
 
 Bone, Hannah akompanos vin.”
 
-”Tial diru al ŝi, ke ŝi morgaŭ estu preta. Jen akceptu la ŝlosilon de la lerneja ĉambro. Morgaŭ frue mi donos al vi la ŝlo-
-
-silon de mia dometo.”
+”Tial diru al ŝi, ke ŝi morgaŭ estu preta. Jen akceptu la ŝlosilon de la lerneja ĉambro. Morgaŭ frue mi donos al vi la ŝlosilon de mia dometo.”
 
 Li akceptis ĝin.
 
@@ -12994,9 +12500,7 @@ Mirigite mi rigardis lin.
 
 ”St. John,” mi diris fine, ”estas preskaŭ malpie tiel paroli!
 
-Mi intencis esti feliĉa kaj kontenta kiel reĝino, kaj jen vi klopodas veki en mi denove la senripozecon de antaŭe! Kiace-
-
-le?”
+Mi intencis esti feliĉa kaj kontenta kiel reĝino, kaj jen vi klopodas veki en mi denove la senripozecon de antaŭe! Kiacele?”
 
 ”Kun la celo inciti vin apliki la talentojn, kiujn Dio donacis
 
@@ -13018,9 +12522,7 @@ same kiel Hannah. ŝi estis ravita vidante, kiel afabla mi povas
 
 esti, eĉ meze de la malordo en purigata domo. Kiam ĉio estis preta, mi trovis Moor House tre hejmeca.
 
-La grava ĵaŭdo fine proksimiĝis. Ni atendis Marian kaj Dianan je krepuskiĝo kaj jam antaŭ tiu tempo ni bruligis la faj-
-
-ron supre kaj malsupre en la domo. La kuirejo aspektis tre
+La grava ĵaŭdo fine proksimiĝis. Ni atendis Marian kaj Dianan je krepuskiĝo kaj jam antaŭ tiu tempo ni bruligis la fajron supre kaj malsupre en la domo. La kuirejo aspektis tre
 
 ordigita. Hannah kaj mi estis jam vestitaj kaj ĉio preta.
 
@@ -13033,9 +12535,7 @@ Alproksimiĝante al la forno li demandis, ĉu mi bone sukcesis pri la servistina
 
 trairi kun mi la domon por vidi la rezulton de mia laboro.
 
-Kun peno mi decidigis lin fari tion. Li ĵetis nur rapidan rigardon en la ĉambrojn, kiujn mi malfermis al li kaj irinte de sup-
-
-ren malsupren, li diris, ke sendube mi havis multan penon
+Kun peno mi decidigis lin fari tion. Li ĵetis nur rapidan rigardon en la ĉambrojn, kiujn mi malfermis al li kaj irinte de supren malsupren, li diris, ke sendube mi havis multan penon
 
 arangi ĉion en tiel mallonga tempo, sed ne per unu vorto li
 
@@ -13043,9 +12543,7 @@ sciigis, ke la plibonigo plaĉas al li.
 
 Tiu silentado iom malpliigis mian ĝojon, tion mi devas
 
-konfesi … Mi pensis, ke la ŝango en la domo vekus ĉe li malnovajn rememorojn, kaj tion mi demandis iom senkuraĝi-
-
-ĝinte.
+konfesi … Mi pensis, ke la ŝango en la domo vekus ĉe li malnovajn rememorojn, kaj tion mi demandis iom senkuraĝiĝinte.
 
 ”Ho ne, tute ne;” li kontraŭe estis rimarkinta, ke mi respektis ĉiun rememoron. Li eĉ timis, ke mi dediĉis al tio pli
 
@@ -13061,9 +12559,7 @@ retirinte sin al sia kutima loko ĉe la fenestro, li eklegis.
 
 Nu, mia kara leganta, tio ne plaĉis al mi. St. John estis bona
 
-viro; sed nun mi spertis, ke li diris la veron pri si mem, dirante, ke li estas maldolĉa kaj malvarma. La humaneco kaj la ĉar-
-
-mo de la vivo ne tuŝis lin, ne altiris lin. Vere, li vivis nur por
+viro; sed nun mi spertis, ke li diris la veron pri si mem, dirante, ke li estas maldolĉa kaj malvarma. La humaneco kaj la ĉarmo de la vivo ne tuŝis lin, ne altiris lin. Vere, li vivis nur por
 
 celi tion, kio estas bona kaj granda, sed li ne konis ripozon,
 
@@ -13107,9 +12603,7 @@ povas bone elmontriĝi. En bataladoj kaj danĝero, kie kuraĝo
 
 estas bezonata kaj energio estas ekzercata kaj kie la forto
 
-povas esti hardita — tie li parolos kaj agos kiel ĉefo, kiel kondukisto! Apud ĉi tiu kameno tamen ĝojema infano venkoba-
-
-tus lin. Li prave elektis la oficon de misiisto — nun mi tion
+povas esti hardita — tie li parolos kaj agos kiel ĉefo, kiel kondukisto! Apud ĉi tiu kameno tamen ĝojema infano venkobatus lin. Li prave elektis la oficon de misiisto — nun mi tion
 
 komprenas!”
 
@@ -13121,10 +12615,7 @@ Karlo ĝoje ekbojis. Mi kuris eksteren. Estis jam mallume, sed
 
 klare mi aŭdis la rulbruon de la radoj. Hannah rapide bruligis
 
-lanternon. La veturilo haltis antaŭ la kradpordego. La veturigisto malfermis la veturilpordeton; unua eliris bone kona-
-
-
-ta figuro, poste la dua. Sammomente mia vizaĝo estis sub iliaj
+lanternon. La veturilo haltis antaŭ la kradpordego. La veturigisto malfermis la veturilpordeton; unua eliris bone konata figuro, poste la dua. Sammomente mia vizaĝo estis sub iliaj
 
 ĉapeloj, unue mi kontaktiĝis je la palaj vangoj de Maria, poste
 
@@ -13140,9 +12631,7 @@ Ili preskaŭ malsaniĝis pro la longa vojaĝo en la veturilo kaj
 
 pro la malbona vojo de Whitcross; iliaj membroj preskaŭ rigidiĝis pro la malvarmega nokta aero; sed iom post iom iliaj
 
-vizaĝoj malrigidiĝis antaŭ la ĝoje flagranta fajro de la kameno. Dum la veturigisto kaj Hannah enportis la kofrojn, la fra-
-
-tinoj informiĝis pri St. John. Sammomente li eliris la familian ĉambron. Ambaŭ fratinoj ĉirkaŭbrakis lin. Al ĉiu li donis
+vizaĝoj malrigidiĝis antaŭ la ĝoje flagranta fajro de la kameno. Dum la veturigisto kaj Hannah enportis la kofrojn, la fratinoj informiĝis pri St. John. Sammomente li eliris la familian ĉambron. Ambaŭ fratinoj ĉirkaŭbrakis lin. Al ĉiu li donis
 
 kvietan kison, diris kelkajn vortojn de bonveno, lasis paroli al
 
@@ -13183,9 +12672,7 @@ grado de feliĉego estis atingita, ĉirkaŭ unu horon post la
 
 tetrinkado, ni subite aŭdis, ke iu frapas al la pordo. Hannah
 
-eniris kun la sciigo, ke malriĉa knabo venis en ĉi tiu nekutima horo por peti sinjoron Rivers tuj iri al lia malsana patri-
-
-no, kiu estis mortonta.
+eniris kun la sciigo, ke malriĉa knabo venis en ĉi tiu nekutima horo por peti sinjoron Rivers tuj iri al lia malsana patrino, kiu estis mortonta.
 
 ”Kie ŝi loĝas, Hannah?
 
@@ -13207,13 +12694,9 @@ iris sen grumbloj, sen kontraŭstaro. Estis nun la naŭa horo,
 
 li sekve ne revenos antaŭ noktomezo. Revenante li estis malsata kaj ĝismorte laca; sed li aspektis pli feliĉa kaj pli kontenta
 
-ol antaŭe. Li estis plenuminta devon, li estis kontraŭbatalinta grandan penon kaj elprovinta siajn energion kaj abnega-
+ol antaŭe. Li estis plenuminta devon, li estis kontraŭbatalinta grandan penon kaj elprovinta siajn energion kaj abnegacion — sufiĉe, li estis pli kontenta pri si mem.
 
-cion — sufiĉe, li estis pli kontenta pri si mem.
-
-Mi timis, ke la tuta sekvonta semajno provos lian paciencon. Estis la semajno de kristnasko; neniu el ni komencis spe-
-
-cialan laboron, sed ni pasigis la tempon en ĝojo kaj hejma
+Mi timis, ke la tuta sekvonta semajno provos lian paciencon. Estis la semajno de kristnasko; neniu el ni komencis specialan laboron, sed ni pasigis la tempon en ĝojo kaj hejma
 
 senzorgeco. La aero de la marĉo, la libereco de propra hejmo,
 
@@ -13269,9 +12752,7 @@ Liaj fratinoj rigardis sin reciproke, poste min; ni ĉiuj rigardis lin. Li estis
 
 ”Nur du monatojn. En oktobro ili konatiĝis unu kun la alia
 
-dum balo en S… ĉiu prokrasto estas nenecesa, ĉar neniu malhelpo sin prezentas, kaj la geedziĝo ŝajnas esti dezirinda ĉiu-
-
-rilate. Ili geedziĝos tuj kiam la kastelo R, kiun sinjoro Frederic
+dum balo en S… ĉiu prokrasto estas nenecesa, ĉar neniu malhelpo sin prezentas, kaj la geedziĝo ŝajnas esti dezirinda ĉiurilate. Ili geedziĝos tuj kiam la kastelo R, kiun sinjoro Frederic
 
 cedos al ili, estos preta por ilia akcepto.”
 
@@ -13351,9 +12832,7 @@ super ia mistika scienco; mi kredas, ke ĝi estis orienta lingvo,
 
 kies studo ŝajnis al li necesa por la plenumo de liaj planoj.
 
-Kiam li, tiel droninta en siaj studoj, sidis ĉe la kutima fenestro, li ŝajnis esti tre kvieta; sed liaj bluaj okuloj havis propre-
-
-can kutimon leviĝi de la fremda gramatiko; ili tiam ŝvebis
+Kiam li, tiel droninta en siaj studoj, sidis ĉe la kutima fenestro, li ŝajnis esti tre kvieta; sed liaj bluaj okuloj havis proprecan kutimon leviĝi de la fremda gramatiko; ili tiam ŝvebis
 
 super ni, siaj samstudantinoj, kaj ofte restis super ni kelkan
 
@@ -13371,9 +12850,7 @@ mia ĉiusemajna vizito al la lernejo de Morton, kvankam ĝi
 
 neĝis, pluvis aŭ ventegis, kaj kiam liaj fratinoj petegis min
 
-resti hejme, ke li ĉiam kaj neŝanĝeble mokis ilian antaŭzorgemon kaj instigis min sen indulgo kontraŭstari la elemen-
-
-tojn.
+resti hejme, ke li ĉiam kaj neŝanĝeble mokis ilian antaŭzorgemon kaj instigis min sen indulgo kontraŭstari la elementojn.
 
 ”Jane ne estas la senenergiulino, kiun vi volas fari ŝin,” li
 
@@ -13384,9 +12861,7 @@ korpostato estas ne nur sana, sed ankaŭ elasta kaj eltenas la
 
 ŝanĝojn de klimato pli bone ol multaj fortikuloj.”
 
-Kaj kiam mi poste revenis hejmen, ofte tre laca kaj turmentita de la vento aŭ malbona vetero, tiam mi ne kuraĝis plen-
-
-di, vidante, ke li ekkolerus pro mia plendado. Fortikeco ĉiam
+Kaj kiam mi poste revenis hejmen, ofte tre laca kaj turmentita de la vento aŭ malbona vetero, tiam mi ne kuraĝis plendi, vidante, ke li ekkolerus pro mia plendado. Fortikeco ĉiam
 
 plaĉis al li; la malo ĉagrenis lin.
 
@@ -13489,9 +12964,7 @@ pritraktas ŝin kiel tian; vi ankaŭ ŝin kisu!”
 
 malagrable konfuzita. Kaj dum mi sentis tion, St. John klinis
 
-la kapon, lia greka vizaĝo estis tuŝonta mian, liaj okuloj serĉis miajn — li kisis min. Reale ne ekzistas marmoraj aŭ gla-
-
-ciaj kisoj, alie mi dirus, ke la kareso de mia spirita nevo apartenus al unu el tiuj specoj, sed eble ekzistas eksperimentkisoj
+la kapon, lia greka vizaĝo estis tuŝonta mian, liaj okuloj serĉis miajn — li kisis min. Reale ne ekzistas marmoraj aŭ glaciaj kisoj, alie mi dirus, ke la kareso de mia spirita nevo apartenus al unu el tiuj specoj, sed eble ekzistas eksperimentkisoj
 
 — kaj lia estis eksperimentkiso. Doninte ĝin al mi li rigardis
 
@@ -13554,15 +13027,11 @@ testamento, mi estis demandinta, ĉu eble li scias ion pri la
 
 sanstato kaj la restadejo de sinjoro Rochester; sed kiel St.
 
-John jam konjektis, Briggs sciis nenion pri ĉio, rilatanta sinjoron Rochester. Poste mi skribis al sinjorino Fairfax petegan-
-
-te ŝin informi min pri tio. Kun certeco mi atendis atingi per
+John jam konjektis, Briggs sciis nenion pri ĉio, rilatanta sinjoron Rochester. Poste mi skribis al sinjorino Fairfax petegante ŝin informi min pri tio. Kun certeco mi atendis atingi per
 
 tio mian celon; mi estis konvinkita ricevi tujan respondon. Mi
 
-tial estis mirigita, kiam en la daŭro de du semajnoj neniu sciigo venis, sed post paso de du monatoj, en kiuj la poŝtisto ĉiu-
-
-tage venis, ne portante al mi eĉ unu leteron, min ekregis
+tial estis mirigita, kiam en la daŭro de du semajnoj neniu sciigo venis, sed post paso de du monatoj, en kiuj la poŝtisto ĉiutage venis, ne portante al mi eĉ unu leteron, min ekregis
 
 morta angoro.
 
@@ -13649,9 +13118,7 @@ pupitron kaj diris:
 
 ”Mi vokos Dianan kaj Marian.”
 
-”Ne. ĉi tiun matenon mi bezonas nur unu akompanantinon, kaj tio estu vi. Vestu vin, eliru tra la kuireja pordo, eni-
-
-ru la vojon al Marsh Glen*, post malmultaj momentoj mi estos apud vi.”
+”Ne. ĉi tiun matenon mi bezonas nur unu akompanantinon, kaj tio estu vi. Vestu vin, eliru tra la kuireja pordo, eniru la vojon al Marsh Glen*, post malmultaj momentoj mi estos apud vi.”
 
 Kompromison mi ne konis. Neniam en mia vivo, kiam mi
 
@@ -13737,9 +13204,7 @@ servisto de ne erarema Sinjoro. Mi ne eniras la vivon sub
 
 homa gvidado, ne sub gvidado, kiu estas submetita al erarplenaj leĝoj kaj al erarema perforto de miaj malfortaj kunhomoj,
 
-— mia Reĝo, mia Leĝdonanto, mia Gvidanto estas la ĉiupotenca, la Perfekta! Al mi ŝajnas tiel strange, ke ne ĉiuj, kiuj ĉir-
-
-kaŭas min, mortas pro la dezirego ariĝi sub la sama standardo — por plenumi la saman laboron.”
+— mia Reĝo, mia Leĝdonanto, mia Gvidanto estas la ĉiupotenca, la Perfekta! Al mi ŝajnas tiel strange, ke ne ĉiuj, kiuj ĉirkaŭas min, mortas pro la dezirego ariĝi sub la sama standardo — por plenumi la saman laboron.”
 
 ”Ne ĉiuj havas vian forton, kaj estus malsaĝe, se la malfortuloj volus iri kun la fortuloj.”
 
@@ -13820,9 +13285,7 @@ ke li provizis sin per multa pacienco, kiu sufiĉos ĝis la fino —
 
 tamen ke li decidis, ke tiu fino estos lia venko.
 
-”Humileco, Jane, estas la fundamento de ĉiuj kristanaj virtoj,” li diris, ”vi pravas dirante, ke vi ne taŭgas por tiu labo-
-
-ro. Kiu en vero taŭgas por ĝi? Aŭ kiu, estante vere vokita, kredis sin inda je tio? Ekzemple, mi mem estas nur polvo kaj cin-
+”Humileco, Jane, estas la fundamento de ĉiuj kristanaj virtoj,” li diris, ”vi pravas dirante, ke vi ne taŭgas por tiu laboro. Kiu en vero taŭgas por ĝi? Aŭ kiu, estante vere vokita, kredis sin inda je tio? Ekzemple, mi mem estas nur polvo kaj cin-
 
 dro. Kun la apostolo Paŭlo mi nomas min la plej granda el
 
@@ -13890,9 +13353,7 @@ decida servemo, per kiu vi dividis vian riĉecon en kvar partojn, tenante por vi
 
 al la postulo de tute abstrakta juĝdecido, mi ekkonis animon,
 
-en kiu ardis la fajro de dankemo kaj de oferemo. En la cedemo, laŭ kiu vi forlasis studadon, kiu interesis vin, kaj komen-
-
-cis alian, nur ĉar ĝi interesis min; en la nelacigebla diligenteco, per kiu vi ĝis nun persistas en tio — en la firma, neŝance-
+en kiu ardis la fajro de dankemo kaj de oferemo. En la cedemo, laŭ kiu vi forlasis studadon, kiu interesis vin, kaj komencis alian, nur ĉar ĝi interesis min; en la nelacigebla diligenteco, per kiu vi ĝis nun persistas en tio — en la firma, neŝance-
 
 lebla energio kaj egala humoro, per kiu vi venkis la malfacilaĵojn de tiu studado — en ĉio tio mi ekkonis la perfektecon
 
@@ -14026,16 +13487,12 @@ fiksitaj sur mi. Li salte leviĝis kaj alproksimiĝis al mi.
 
 ”is nun vi estis mia adoptita frato — mi via adoptita fratino. Ni daŭrigu esti tiaj. Estas pli bone, se ni ne geedziĝos.”
 
-Li kapneis. ”En tiu okazo la adoptita gefrateco ne respondus sian celon. La afera estus alia, se vi estus mia vera frati-
-
-no: tiam mi irus kun vi kaj ne serĉus edzinon. En la nunaj
+Li kapneis. ”En tiu okazo la adoptita gefrateco ne respondus sian celon. La afera estus alia, se vi estus mia vera fratino: tiam mi irus kun vi kaj ne serĉus edzinon. En la nunaj
 
 
 cirkonstancoj nia unuiĝo devas esti sanktigita kaj sigelita de
 
-la edziĝo, alie ĝi tute ne ekzistus. Praktikaj malhelpaĵoj kontraŭas ĉiun alian planon. ĉu vi ne komprenas tion, Jane? Pri-
-
-pensu nur momenton — via prudento kondukos vin.”
+la edziĝo, alie ĝi tute ne ekzistus. Praktikaj malhelpaĵoj kontraŭas ĉiun alian planon. ĉu vi ne komprenas tion, Jane? Pripensu nur momenton — via prudento kondukos vin.”
 
 Mi pripensis. Malgraŭ tio mia prudento diris al mi nenion,
 
@@ -14245,9 +13702,7 @@ sovaĝejoj, kelkfoje inter sovaĝaj gentoj — kaj ne esti geedziĝintaj?”
 
 kaj ekleziulo kiel vi mem.”
 
-”Oni scias, ke vi ne estas mia fratino; nenien mi povas konduki vin kiel fratinon; estus ligi insultan malfidon al niaj kal-
-
-kanoj, se mi klopodus tion. Kaj cetere — se vi havas la fortan
+”Oni scias, ke vi ne estas mia fratino; nenien mi povas konduki vin kiel fratinon; estus ligi insultan malfidon al niaj kalkanoj, se mi klopodus tion. Kaj cetere — se vi havas la fortan
 
 prudenton de viro, vi tamen havas ankaŭ la koron de virino
 
@@ -14320,9 +13775,7 @@ havas multajn amikojn, kiujn mi volas adiaŭi. ĉirkaŭ dek kvar
 
 tagojn mi estos for de ĉi tie; dum tiu tempo pripensu mian
 
-proponon; kaj ne forgesu: se vi malakceptos, tiam vi malkonfesas ne min, sed Dion. Mi estas nur la ilo, per kiu li prezen-
-
-tas al vi noblan karieron, sed nur kiel mia edzino vi povos
+proponon; kaj ne forgesu: se vi malakceptos, tiam vi malkonfesas ne min, sed Dion. Mi estas nur la ilo, per kiu li prezentas al vi noblan karieron, sed nur kiel mia edzino vi povos
 
 akcepti ĝin. Se vi rifuzas estiĝi mia edzino, tiam vi preparas
 
@@ -14344,10 +13797,7 @@ aŭdi ilin elparolitaj. Reirante hejmen ĉe lia flanko, mi legis en
 
 lia ŝtona kvieteco, en lia glacia silentado ĉion, kion li sentis
 
-kontraŭ mi: la seniluziigon de malvarma, nefleksebla prudento, kiu estis malkovrinta sentojn kaj opiniojn en alia pru-
-
-
-dento, kun kiuj li ne kapablis simpatii. Resume, kiel viro li
+kontraŭ mi: la seniluziigon de malvarma, nefleksebla prudento, kiu estis malkovrinta sentojn kaj opiniojn en alia prudento, kun kiuj li ne kapablis simpatii. Resume, kiel viro li
 
 estis dezirinta devigi min al obeemo; kaj nur kiel fervora kristano li suferis mian obstinecon tiel pacience kaj donis al mi
 
@@ -14389,9 +13839,7 @@ povis atendi feliĉan reamikiĝon — nek kuraĝigan rideton, nek
 
 grandaniman vorton, sed la kristano estis ankoraŭ ĉiam
 
-trankvila kaj pacienca; kaj kiam mi demandis al li, ĉu li pardonis min, li diris, ke ne estas lia kutimo konservi la memo-
-
-ron al ofendo, ke li havas nenion por pardoni, ĉar li ne estas
+trankvila kaj pacienca; kaj kiam mi demandis al li, ĉu li pardonis min, li diris, ke ne estas lia kutimo konservi la memoron al ofendo, ke li havas nenion por pardoni, ĉar li ne estas
 
 ofendita.
 
@@ -14407,9 +13855,7 @@ La sekvintan tagon li tamen ne forvojaĝis al Cambridge,
 
 kvankam li antaŭe diris tion. Li prokrastis la vojaĝon
 
-tutan semajnon kaj dum tiu tempo li sentigis al mi, kian grandan punon bona tamen severa, konsciencema sed nekurbe-
-
-bla viro povas meti sur estaĵon, kiu ofendis lin. Sen ago de
+tutan semajnon kaj dum tiu tempo li sentigis al mi, kian grandan punon bona tamen severa, konsciencema sed nekurbebla viro povas meti sur estaĵon, kiu ofendis lin. Sen ago de
 
 malamikeco, sen vorto de riproĉo al li sukcesis daŭre sentigi
 
@@ -14482,9 +13928,7 @@ Al siaj fratinoj tamen li estis pli kora ol kutime; kvazaŭ li
 
 timis, ke nura malvarmo ankoraŭ ne povis konvinki min, kiel
 
-plene mi estis ekzilita, li volis al tio aldoni la povon de la kontrasto. Kaj tion li faris ne el malico, pri tio mi estis konvinki-
-
-ta, sed el principo.
+plene mi estis ekzilita, li volis al tio aldoni la povon de la kontrasto. Kaj tion li faris ne el malico, pri tio mi estis konvinkita, sed el principo.
 
 Je malleviĝo de la suno en la vespero antaŭ lia forvojaĝo mi
 
@@ -14582,9 +14026,7 @@ preskaŭ malamas min. Se mi edziniĝus kun vi, tiam vi mortigus min. Vi jam nun 
 
 Liaj vangoj kaj lipoj paliĝis — morte paliĝis.
 
-”ĉu mi mortigus vin? — mi jam nun mortigas vin? Viaj esprimoj estas tiaj, kiaj ili neniam devus esti dirataj: akraj, malvar-
-
-maj, malveraj. Vi pruvas, ke vi estas en malfeliĉa spirita kaj
+”ĉu mi mortigus vin? — mi jam nun mortigas vin? Viaj esprimoj estas tiaj, kiaj ili neniam devus esti dirataj: akraj, malvarmaj, malveraj. Vi pruvas, ke vi estas en malfeliĉa spirita kaj
 
 anima stato; vi meritas severan riproĉon, vi estus nepardonebla, se la devo de la homo ne ordonus pardoni sian fraton, eĉ
 
@@ -14619,21 +14061,15 @@ vere, tion mi ne intencis.”
 
 Li amare ridetis — kun granda decidemo li retiris sian
 
-manon el mia. ”Kaj nun vi reprenas vian promeson, mi konjektas, kaj tute ne iros al Hindujo?” li diris post longa silen-
-
-tado.
+manon el mia. ”Kaj nun vi reprenas vian promeson, mi konjektas, kaj tute ne iros al Hindujo?” li diris post longa silentado.
 
 ”Jes, mi iros, sed nur kiel via kunlaborantino.”
 
 Nun sekvis longa paŭzo. Mi ne povas diri kiel malfacila
 
-dume estis la batalo, kiu furiozis en li. Sed en liaj okuloj brilis strangaj radioj kaj strangaj ombroj flugis trans lian viza-
+dume estis la batalo, kiu furiozis en li. Sed en liaj okuloj brilis strangaj radioj kaj strangaj ombroj flugis trans lian vizaĝon. Fine li ree parolis.
 
-ĝon. Fine li ree parolis.
-
-”Mi jam unu fojon pruvis al vi la absurdecon de la propono, ke knabino de via aĝo povus akompani needziĝintan vi-
-
-ron de mia aĝo. Mi pruvis ĝin en tiaj esprimoj, pri kiuj mi
+”Mi jam unu fojon pruvis al vi la absurdecon de la propono, ke knabino de via aĝo povus akompani needziĝintan viron de mia aĝo. Mi pruvis ĝin en tiaj esprimoj, pri kiuj mi
 
 povus supozi, ke ili malhelpis vin iam reveni al la plano. Ke
 
@@ -14662,9 +14098,7 @@ Ree li morte paliĝis. Sed kiel antaŭe li regis sian pasion perfekte. Li respon
 
 sufiĉus al mi. ŝajnas tial, ke vi ne povos iri kun mi; tamen se
 
-vi estas honeste sincera pri via propono, mi parolos kun misiisto dum mia restado en la urbo, kies edzino bezonas kunla-
-
-borantinon. Via propra monposedaĵo faros vin sendependa
+vi estas honeste sincera pri via propono, mi parolos kun misiisto dum mia restado en la urbo, kies edzino bezonas kunlaborantinon. Via propra monposedaĵo faros vin sendependa
 
 de la helpo de la misia asocio; en tiu maniero vi liberigos vin
 
@@ -14850,9 +14284,7 @@ kiel tian!”
 
 denove certigis min, ke li ne por si mem, sed por sia ofico
 
-deziras kunulinon. Li diris al mi, ke mi naskiĝis por la laboro — ne por la amo! Kaj sendube tio estas vera. Sed, miaopi-
-
-nie mi ankaŭ ne naskiĝis por edziĝo, se mi ne estas naskita
+deziras kunulinon. Li diris al mi, ke mi naskiĝis por la laboro — ne por la amo! Kaj sendube tio estas vera. Sed, miaopinie mi ankaŭ ne naskiĝis por edziĝo, se mi ne estas naskita
 
 por amo. Tial ĉu ne estus strange, Diana, esti por la tuta vivo
 
@@ -14867,9 +14299,7 @@ nur fratinan inklinon, mi tamen tre bone povas imagi al mi
 
 la eblecon, ke estante devigita estiĝi lia edzino, mi post kelka tempo sentus por li neeviteblan strangan, dolorplenan
 
-specon de amo. ĉar li havas altajn talentojn kaj en liaj rigardo; karaktero, interparolado estas ofte trajto de heroa gran-
-
-deco. En tiu okazo mia sorto fariĝus neeldireble terura. Li ne
+specon de amo. ĉar li havas altajn talentojn kaj en liaj rigardo; karaktero, interparolado estas ofte trajto de heroa grandeco. En tiu okazo mia sorto fariĝus neeldireble terura. Li ne
 
 postulus, ke mi amu lin, kaj se mi montrus al li amon, tiam li
 
@@ -14905,9 +14335,7 @@ estonteco instruos al mi, ke mi eraris pri ambaŭ punktoj. Li
 
 parolis al mi en la kutima maniero; sed nur tiel, kiel li faris en
 
-la lasta tempo: li estis ĝene ĝentila. Sendube li estis peteginta la helpon de la sankta spirito por kontraŭbatali la kolere-
-
-ton, kiun mi vekis en li kaj nun mi kredis, ke li pardonis al mi
+la lasta tempo: li estis ĝene ĝentila. Sendube li estis peteginta la helpon de la sankta spirito por kontraŭbatali la kolereton, kiun mi vekis en li kaj nun mi kredis, ke li pardonis al mi
 
 ankoraŭ fojon.
 
@@ -14917,13 +14345,9 @@ dudekunuan ĉapitron de la Apokalipso. ĉiam estis bonfare
 
 aŭskulti lin, kiam la paroloj de la biblio venis de liaj lipoj,
 
-neniam lia voĉo sonis tiel dolĉe kaj klare — neniam liaj agmanieroj en sia simpleco tiel profunde impresis, ol kiam li anon-
+neniam lia voĉo sonis tiel dolĉe kaj klare — neniam liaj agmanieroj en sia simpleco tiel profunde impresis, ol kiam li anoncis la antaŭdirojn de Dio; kaj hodiaŭ vespere lia voĉo akceptis ankoraŭ pli solenan tonon — liaj movoj kaj gestoj akcep-
 
-cis la antaŭdirojn de Dio; kaj hodiaŭ vespere lia voĉo akceptis ankoraŭ pli solenan tonon — liaj movoj kaj gestoj akcep-
-
-tis pli profundan signifon, kiam li tiel sidis meze de siaj samhejmanoj, dum la maja luno lumis tra la flanken ŝovitaj fene-
-
-straj kurtenoj kaj igis la kandelan lumon preskaŭ superflua;
+tis pli profundan signifon, kiam li tiel sidis meze de siaj samhejmanoj, dum la maja luno lumis tra la flanken ŝovitaj fenestraj kurtenoj kaj igis la kandelan lumon preskaŭ superflua;
 
 kiam li sidis tie klinita super la granda biblio kaj priskribis el
 
@@ -14975,9 +14399,7 @@ mallarĝa sed rekta vojo per la tentoj de la mondo kaj de la
 
 karno. Li petis, li petegis, li postulis la donacon de brulego, de
 
-fulmo, por ĵetegi ilin en la korojn de la aŭskultantoj. La sincereco estas ĉiam profunde solena: kiam komence mi aŭskul-
-
-tis la preĝon, mi miris pri lia sincereco; poste, kiam li daŭrigis, li ekscitis min, kaj fine li plenigis min per teruro. Li sen-
+fulmo, por ĵetegi ilin en la korojn de la aŭskultantoj. La sincereco estas ĉiam profunde solena: kiam komence mi aŭskultis la preĝon, mi miris pri lia sincereco; poste, kiam li daŭrigis, li ekscitis min, kaj fine li plenigis min per teruro. Li sen-
 
 tis la grandecon kaj la valoron de sia intenco tiel sincere; ĉiu,
 
@@ -15052,15 +14474,11 @@ antaŭe mi estus cedinta, ĝi estus eraro kontraŭ la moralo; se
 
 mi nun cedus, tiam estus eraro kontraŭ la sana prudento. Tiel
 
-mi pensas ankoraŭ nun, rerigardante al tiu krizo per la mediumo de la tempo. Sed tiutempe mi ne konsciis mian malsaĝ-
-
-emon.
+mi pensas ankoraŭ nun, rerigardante al tiu krizo per la mediumo de la tempo. Sed tiutempe mi ne konsciis mian malsaĝemon.
 
 Senmove mi staris tie sub la tuŝo de mia hierofanto1. Mi
 
-forgesis pri ĉiuj rifuzoj — mia timo estis venkita — mia luktado paralizita. La neeblo — mia unuiĝo kun St. John — rapi-
-
-de iĝis eblo. Per unu bato ĉio ŝanĝiĝis. La religio vokis —
+forgesis pri ĉiuj rifuzoj — mia timo estis venkita — mia luktado paralizita. La neeblo — mia unuiĝo kun St. John — rapide iĝis eblo. Per unu bato ĉio ŝanĝiĝis. La religio vokis —
 
 anĝeloj mangestis. — Dio ordonis — la vivo malŝvelis kiel
 
@@ -15126,9 +14544,7 @@ kiu paralizis miajn kapon kaj piedojn. La sento ne estis kiel
 
 elektra frapo, sed same forta kaj stranga kaj timiga, ĝi efikis
 
-sur miajn sentojn kvazaŭ ties eksteraj kapabloj kaj senripozeco ĝis nun estis nur kiel ia glaciiĝo, el kiu ili nun estis veka-
-
-taj. Mi aŭskultis plena de atendo, la okuloj kaj oreloj estis
+sur miajn sentojn kvazaŭ ties eksteraj kapabloj kaj senripozeco ĝis nun estis nur kiel ia glaciiĝo, el kiu ili nun estis vekataj. Mi aŭskultis plena de atendo, la okuloj kaj oreloj estis
 
 streĉitaj, dum ĉiu nervo en mi tremis.
 
@@ -15170,10 +14586,7 @@ la pinoj. Nenio krom soleca, dezerta marĉejo kaj noktomeza
 
 silento.
 
-”For la superstiĉon!” mi ordonis, kiam tiu malluma fantomo leviĝis apud la nigra taksusarbo. ”ĉi tio ne estas via trom-
-
-
-po, nek via sorĉarto — ĉi tio estas la laboro de la naturo. i
+”For la superstiĉon!” mi ordonis, kiam tiu malluma fantomo leviĝis apud la nigra taksusarbo. ”ĉi tio ne estas via trompo, nek via sorĉarto — ĉi tio estas la laboro de la naturo. i
 
 estis vekata kaj plenumis — ne miraklon — sed sian plej
 
@@ -15243,9 +14656,7 @@ Estis la unua de junio; sed la mateno estis malvarma kaj
 nuba, la pluvo forte batis sur mian fenestron. Mi aŭdis la pordon malfermiĝi kaj St. John eliris. Rigardante tra la fenestro,
 
 
-mi vidis, kiel li iris tra la pluvo. Li iris la vojon trans la nebulan marĉejon en la direkto al Whitcross — tie li trafos la poŝt-
-
-veturilon.
+mi vidis, kiel li iris tra la pluvo. Li iris la vojon trans la nebulan marĉejon en la direkto al Whitcross — tie li trafos la poŝtveturilon.
 
 Mi pensis: ”Post malmultaj horoj mi iros la saman vojon
 
@@ -15330,9 +14741,7 @@ Estis la tria horo posttagmeze, kiam mi forlasis Moor House kaj baldaŭ post la 
 
 Whitcross, atendante la alvenon de la poŝtveturilo, kiu kondukos min al la malproksima Thornfield. Pro la silento sur la
 
-solecaj vojoj kaj dezertaj montetoj mi aŭdis jam en la malproksimo la rulbruon de ĝiaj radoj. i estis tiu sama veturi-
-
-lo, el kiu mi malsupreniris sur la sama loko en somervespero — senespera, soleca, vivolaca! i haltis, kiam mi manges-
+solecaj vojoj kaj dezertaj montetoj mi aŭdis jam en la malproksimo la rulbruon de ĝiaj radoj. i estis tiu sama veturilo, el kiu mi malsupreniris sur la sama loko en somervespero — senespera, soleca, vivolaca! i haltis, kiam mi manges-
 
 tis. Mi eniris ĝin — ne estante devigata pagi mian tutan posedaĵon, kiel la antaŭan fojon. Trovante min denove sur la vojo
 
@@ -15359,9 +14768,7 @@ vojaĝo!
 
 trans la kamparon.”
 
-”Mia vojaĝo nun finiĝis,” mi pensis. Mi eliris el la poŝtveturilo, transdonis mian pakaĵon al la servisto, por ke li ĝin pri-
-
-zorgu ĝis mia reveno; mi pagis la veturigiston, donis trinkmonon al li kaj ekiris. La unuaj radioj de la leviĝanta suno falis
+”Mia vojaĝo nun finiĝis,” mi pensis. Mi eliris el la poŝtveturilo, transdonis mian pakaĵon al la servisto, por ke li ĝin prizorgu ĝis mia reveno; mi pagis la veturigiston, donis trinkmonon al li kaj ekiris. La unuaj radioj de la leviĝanta suno falis
 
 sur la elpendaĵon de la gastejo, kaj mi legis la oritajn literojn
 
@@ -15424,9 +14831,7 @@ la konstruaĵoj de la mastrumado. La domo mem kuŝis nevidata post la kornikejo.
 
 la majestaj kreneloj tuj faras grandan impreson al la okuloj,
 
-kaj kie mi povos vidi la fenestron de mia sinjoro. Eble li staras apud ĝi — li kutimas frue leviĝi. Eble li estas en la frukto-
-
-ĝardeno, aŭ sur la teraso de la domo. Se mi nur povus vidi lin!
+kaj kie mi povos vidi la fenestron de mia sinjoro. Eble li staras apud ĝi — li kutimas frue leviĝi. Eble li estas en la fruktoĝardeno, aŭ sur la teraso de la domo. Se mi nur povus vidi lin!
 
 Nur unu momenton! Se vere tio estus — ĉu mi povus esti tiel
 
@@ -15435,9 +14840,7 @@ freneza postkuri lin? Tion mi ne povas diri — mi ne estas plu
 mastro de mi mem. Kaj se mi tion farus — kio poste? Dio lin
 
 
-benu! — Kio poste? Al kiu mi maljuste agus, se mi ĝuus ankoraŭ unu fojon la feliĉegon, kiun lia rigardo fluigos en mi-
-
-ajn vejnojn? — Mi estas freneza! Mi deliras! Eble en ĉi tiu
+benu! — Kio poste? Al kiu mi maljuste agus, se mi ĝuus ankoraŭ unu fojon la feliĉegon, kiun lia rigardo fluigos en miajn vejnojn? — Mi estas freneza! Mi deliras! Eble en ĉi tiu
 
 momento li vidas la leviĝon de la sunon super la Pireneoj, aŭ
 
@@ -15445,9 +14848,7 @@ super la suda maro.”
 
 Mi estis irinta laŭlonge de la malalta muro de la fruktoĝardeno, — nun mi turnis min ĉirkaŭ la angulo; tie estis la
 
-pordego, tra kiu oni inter du ŝtonaj kolonoj kun grandaj ŝtonaj bulegoj iris sur la paŝtejon. Post unu el la kolonoj mi pov-
-
-us senĝene rigardi la tutan antaŭaĵon de la sinjora domo. Tre
+pordego, tra kiu oni inter du ŝtonaj kolonoj kun grandaj ŝtonaj bulegoj iris sur la paŝtejon. Post unu el la kolonoj mi povus senĝene rigardi la tutan antaŭaĵon de la sinjora domo. Tre
 
 singarde mi etendis la kapon por certigi al mi, ĉu la kurtenoj
 
@@ -15467,15 +14868,11 @@ iris de malantaŭ la kolono, rapidis trans la herbejon. Subite
 
 mi ree haltis tuj antaŭ la antaŭa flanko de la domo kaj kuraĝe,
 
-longe mi rigardis en tiu direkto. ”Kian ŝajnan timon en la komenco!” eble diris la alte ŝvebantaj korvoj kaj ”kian senti-
-
-memon ŝi subite montras!”
+longe mi rigardis en tiu direkto. ”Kian ŝajnan timon en la komenco!” eble diris la alte ŝvebantaj korvoj kaj ”kian sentimemon ŝi subite montras!”
 
 ”Aŭskultu la klarigon, mia leganto!”
 
-Amanto trovas sian amatinon, kiu endormiĝis sur muskokovrita benko; li deziras ĵeti unu solan rigardon sur ŝian viza-
-
-ĝon sen veki ŝin. Senbrue li ŝteliras trans la herbon kaj timas
+Amanto trovas sian amatinon, kiu endormiĝis sur muskokovrita benko; li deziras ĵeti unu solan rigardon sur ŝian vizaĝon sen veki ŝin. Senbrue li ŝteliras trans la herbon kaj timas
 
 fari bruon; li haltas — kredante, ke ŝi sin movas. Li ne volas
 
@@ -15486,9 +14883,7 @@ kapo; li levas ĝin, sin klinas pli profunden; nun liaj okuloj jam
 
 antaŭe ĝuas la vizion de la belaĵo — la varman, florantan,
 
-amindan, ripozantan belaĵon. Kiel rapida estis lia unua rigardo! Sed kiel streĉita ĝi estas nun! Kiel li timas! Kiel li nun subi-
-
-te kaj pasie ĉirkaŭbrakas la tutan figuron, kiun antaŭ mallonga momento li ne kuraĝis tuŝi per unu fingro! Kiel laŭte li
+amindan, ripozantan belaĵon. Kiel rapida estis lia unua rigardo! Sed kiel streĉita ĝi estas nun! Kiel li timas! Kiel li nun subite kaj pasie ĉirkaŭbrakas la tutan figuron, kiun antaŭ mallonga momento li ne kuraĝis tuŝi per unu fingro! Kiel laŭte li
 
 krias nomon, kiel li ellasis la figuron kaj ĝin fikse kaj sovaĝe
 
@@ -15602,9 +14997,7 @@ Mi reekspiris. Mia sango ree komencis flui. Tiuj vortoj ja
 
 certigis al mi, ke sinjoro Edward — mia sinjoro Rochester
 
-(Dio lin benu kie ajn li estas) vivas ankoraŭ. Revivigantaj vortoj! Estis al mi, kvazaŭ mi povus aŭdi ĉion, kio estis sekvon-
-
-ta — kiel ajn terura tio estus. Mi rekvietiĝis, li ne kuŝis en la
+(Dio lin benu kie ajn li estas) vivas ankoraŭ. Revivigantaj vortoj! Estis al mi, kvazaŭ mi povus aŭdi ĉion, kio estis sekvonta — kiel ajn terura tio estus. Mi rekvietiĝis, li ne kuŝis en la
 
 tombo! Nun mi povus elporti eĉ la sciigon, ke li estas ĉe la
 
@@ -15649,9 +15042,7 @@ iu sinjorino — freneza sinjorino estis kaŝita en la domo?”
 
 homoj eĉ ne sciis ion definitivan pri ŝia ekzisto. Neniu vidis
 
-ŝin; nur la famo rondiris, ke ie en la sinjora domo iu estas kaŝita, sed malfacile estis supozi, kiu kaj kiel. Oni diris, ke sinj-
-
-oro Edward kunkondukis ŝin el fremda lando, kaj multaj kredis, ke ŝi antaŭe estis lia amatino. Sed antaŭ unu jaro okazis
+ŝin; nur la famo rondiris, ke ie en la sinjora domo iu estas kaŝita, sed malfacile estis supozi, kiu kaj kiel. Oni diris, ke sinjoro Edward kunkondukis ŝin el fremda lando, kaj multaj kredis, ke ŝi antaŭe estis lia amatino. Sed antaŭ unu jaro okazis
 
 io stranga — tre stranga.”
 
@@ -15659,9 +15050,7 @@ Mi timis nun aŭdi mian propran historion, tial mi klopodis reen konduki lin al 
 
 ”Kaj tiu sinjorino?”
 
-”Tiu sinjorino estis, kiel poste montriĝis, la edzino de sinjoro Rochester! Tiu malkovro okazis en la plej stranga manie-
-
-ro. En la sinjora domo estis fraŭlino, la guvernistino, kaj sinjoro Rochester …”
+”Tiu sinjorino estis, kiel poste montriĝis, la edzino de sinjoro Rochester! Tiu malkovro okazis en la plej stranga maniero. En la sinjora domo estis fraŭlino, la guvernistino, kaj sinjoro Rochester …”
 
 ”Sed rilate al la brulo!” mi interrompis lin.
 
@@ -15671,9 +15060,7 @@ enamiĝis al ŝi. La servistoj diris, ke ili en sia tuta vivo neniam
 
 vidis tiel enamiĝintan homon, kiel li estis. Konstante li estis
 
-apud ŝi. Ili kvazaŭ spionis lin — vi ja scias, sinjorino, ke servistoj amas fari tion — kaj li amis ŝin pli ol iun ajn en la mon-
-
-do. Krom li, neniu trovis ŝin bela. ŝi estis eta sensignifa estaĵo,
+apud ŝi. Ili kvazaŭ spionis lin — vi ja scias, sinjorino, ke servistoj amas fari tion — kaj li amis ŝin pli ol iun ajn en la mondo. Krom li, neniu trovis ŝin bela. ŝi estis eta sensignifa estaĵo,
 
 ili diris, kaj preskaŭ infano. Mi mem neniam vidis ŝin, sed
 
@@ -15694,9 +15081,7 @@ historion pri la brulado. ĉu oni supozas do, ke tiu frenezulino — sinjorino �
 
 ”Vi ĝuste trafis, sinjorino; estas tre certe, ke ŝi kaj neniu alia
 
-bruligis la domon. ŝi havis kun si gardistinon, nome sinjorinon Poole, laŭ sia speco tre taŭga, lerta virino kaj tute fidin-
-
-da; sed ŝi havis mankon — mankon, kiun havas preskaŭ ĉiuj
+bruligis la domon. ŝi havis kun si gardistinon, nome sinjorinon Poole, laŭ sia speco tre taŭga, lerta virino kaj tute fidinda; sed ŝi havis mankon — mankon, kiun havas preskaŭ ĉiuj
 
 maljunaj flegistinoj, ŝi kutimis tro ofte trinki kelkan brandon
 
@@ -15716,9 +15101,7 @@ forbruligis sian edzon en lia lito; sed mi ne scias, ĉu tio vere
 
 okazis. Sed en tiu vespero ŝi unue bruligis la kurtenojn de la
 
-ĉambro, kuŝanta plej proksime de ŝia; poste ŝi ŝteliris malsupren al la dua etaĝo, eniris en la ĉambron, kiu antaŭe aparte-
-
-nis al la guvernistino — (estis kvazaŭ ŝi suspektis la rilaton
+ĉambro, kuŝanta plej proksime de ŝia; poste ŝi ŝteliris malsupren al la dua etaĝo, eniris en la ĉambron, kiu antaŭe apartenis al la guvernistino — (estis kvazaŭ ŝi suspektis la rilaton
 
 inter ŝia edzo kaj la knabino, kaj tial malamis ŝin) — kaj bruligis tie la liton. Feliĉe neniu dormis tie. La guvernistino estis
 
@@ -15916,9 +15299,7 @@ promesitan sumon kaj reirigis lin per sia veturileto.
 
 Eĉ starante tre proksime de la domo, oni ne povis vidi ĝin,
 
-tiel dense ĝi estis ĉirkaŭita de la malhelaj arboj. Fera pordego inter du kolonoj el granito montris al mi, kie mi devas en-
-
-iri, kaj trairinte la pordegon mi ree trovis min sub la densaj
+tiel dense ĝi estis ĉirkaŭita de la malhelaj arboj. Fera pordego inter du kolonoj el granito montris al mi, kie mi devas eniri, kaj trairinte la pordegon mi ree trovis min sub la densaj
 
 suproj de longa vico de arboj. Inter la altaj musko-kovritaj
 
@@ -15926,10 +15307,7 @@ arbotrunkoj kaj arbetaĵo sin etendis la de herbo plenkreskita vojo. Mi laŭiris
 
 etendiĝis pli kaj pli antaŭen kaj nenie mi vidis domon aŭ parkon.
 
-Mi kredis, ke mi iris en malĝustan direkton. La mallumeco de la vespero kaj de la arbaro fariĝis pli kaj pli malpene-
-
-
-trebla. Mi rigardis ĉirkaŭe por serĉi alian vojon, sed nenie ĝi
+Mi kredis, ke mi iris en malĝustan direkton. La mallumeco de la vespero kaj de la arbaro fariĝis pli kaj pli malpenetrebla. Mi rigardis ĉirkaŭe por serĉi alian vojon, sed nenie ĝi
 
 estis. Nenio krom sovaĝa arbetaĵo, kandelrektaj arboj kaj
 
@@ -15937,9 +15315,7 @@ densa somerfoliaro.
 
 Mi iris pluen. Fine la vojeto plilarĝiĝis, la arboj staris malpli
 
-dense; nun mi vidis latbarilon, poste domon preskaŭ ne distingeblan de la arboj pro la pligrandiĝanta mallumo, tiel mal-
-
-sekaj kaj muskokovritaj estis ĝiaj muroj.
+dense; nun mi vidis latbarilon, poste domon preskaŭ ne distingeblan de la arboj pro la pligrandiĝanta mallumo, tiel malsekaj kaj muskokovritaj estis ĝiaj muroj.
 
 Irinte tra la pordego, fermita nur de kl, mi staris meze
 
@@ -15965,9 +15341,7 @@ faris la solan brueton, kiu frapis mian orelon, kaj mi demandis min:
 
 Jes, ĉi tie loĝis iu, ĉar mi aŭdis ion. La mallarĝa pordo malfermiĝis kaj figuro estis elironta la konstruaĵon.
 
-La pordo malrapide malfermiĝis, figuro eliris en la mallumon, viro sen ĉapelo, li etendis la manon kvazaŭ por sen-
-
-ti, ĉu pluvas. Malgraŭ la mallumo mi rekonis lin — li estis mia
+La pordo malrapide malfermiĝis, figuro eliris en la mallumon, viro sen ĉapelo, li etendis la manon kvazaŭ por senti, ĉu pluvas. Malgraŭ la mallumo mi rekonis lin — li estis mia
 
 mastro, Edward Fairfax Rochester, — neniu alia.
 
@@ -16108,9 +15482,7 @@ La ĉambro aspektis mallume; malbone prizorgita fajro
 
 fumaĵis en la kameno, kaj klinita super ĝi kun la kapo apogita
 
-sur la alta kamen-kornico, staris la blinda loĝanto de la ĉambro. La aĝa hundo Piloto kuŝis ĉe lia flanko; ŝajnis ke ĝi sin-
-
-garde eliris el lia vojo timante esti puŝata per la piedoj. Kiam
+sur la alta kamen-kornico, staris la blinda loĝanto de la ĉambro. La aĝa hundo Piloto kuŝis ĉe lia flanko; ŝajnis ke ĝi singarde eliris el lia vojo timante esti puŝata per la piedoj. Kiam
 
 mi eniris, Piloto starigis la orelojn; tiam ĝi krietante salte leviĝis kaj rapidis al mi, preskaŭ puŝante la pleton el mia mano.
 
@@ -16347,9 +15719,7 @@ esti plenumata, alie ĝi plenumos teruran venĝon kontraŭ sia
 
 ”Jes, sed per tio vi celas ion, kion mi tute ne celas. Eble vi
 
-intencas per tio konstante esti apud mi por flegi min kiel bonkora eta flegistino (ĉar vi havas sindonan koron kaj noblani-
-
-man spiriton, kiuj instigas vin montri sinoferojn al tiuj, kiujn
+intencas per tio konstante esti apud mi por flegi min kiel bonkora eta flegistino (ĉar vi havas sindonan koron kaj noblaniman spiriton, kiuj instigas vin montri sinoferojn al tiuj, kiujn
 
 vi kompatas), kaj sendube tio devas sufiĉi por mi. Mi supozas, ke mi devas havi por vi nur patrajn sentojn, ĉu ne? Nun
 
@@ -16383,9 +15753,7 @@ dum mi per la mano glatigis liajn malordiĝintajn harojn, ”ĉar
 
 mi vidas, ke iom post iom vi ŝanĝiĝas je leono aŭ io simila.
 
-Tute certe vi portas en vi ion pri la ”faux air” de Nebukadnezar; viaj haroj memorigas min pri la plumoj de aglo; mi anko-
-
-raŭ ne rimarkis, ĉu viaj ungoj sanĝiĝis en birdo-ungegojn.”
+Tute certe vi portas en vi ion pri la ”faux air” de Nebukadnezar; viaj haroj memorigas min pri la plumoj de aglo; mi ankoraŭ ne rimarkis, ĉu viaj ungoj sanĝiĝis en birdo-ungegojn.”
 
 ”Je ĉi tiu brako mi havas nek manon nek ungojn,” li diris,
 
@@ -16395,9 +15763,7 @@ tirante la kripligitan brakon el la brustopoŝo kaj montrante
 
 mia eta Jane?,
 
-”Malĝoja vidaĵo! Kaj estas ankaŭ malĝoje rigardi viajn okulojn kaj la bruldifekton sur via frunto; kaj kio estas plej mal-
-
-bona, oni estus inklina tro multe vin ami pro ĉiu tiu mizero
+”Malĝoja vidaĵo! Kaj estas ankaŭ malĝoje rigardi viajn okulojn kaj la bruldifekton sur via frunto; kaj kio estas plej malbona, oni estus inklina tro multe vin ami pro ĉiu tiu mizero
 
 kaj trodorloti vin.”
 
@@ -16455,9 +15821,7 @@ frunto. Liaj trajtoj estiĝis pli mildaj, pli molaj, pli feliĉkonsciaj.
 
 Post la vespermanĝo li faris al mi multajn demandojn: kie
 
-mi antaŭe estis kaj faris kaj kiel mi sukcesis trovi lin. Mi respondis tamen nur parte, ĉar estis jam tro malfrue por pripa-
-
-roli specialajn detalojn. Krome mi ne deziris tuŝi delikatajn,
+mi antaŭe estis kaj faris kaj kiel mi sukcesis trovi lin. Mi respondis tamen nur parte, ĉar estis jam tro malfrue por priparoli specialajn detalojn. Krome mi ne deziris tuŝi delikatajn,
 
 vibrantajn kordojn, nek malfermi novan fonton de ekscito en
 
@@ -16557,9 +15921,7 @@ mia apudesto.”
 
 ”ĉe kiuj vi do estis, Jane?”
 
-”Hodiaŭ vespere vi ne sukcesos rakontigi tion al vi, sinjoro; vi devas atendi ĝis morgaŭ; vi scias, ke estos speco de cer-
-
-teco por vi, ke mi ree aperos morgaŭ matene je matenmanĝo,
+”Hodiaŭ vespere vi ne sukcesos rakontigi tion al vi, sinjoro; vi devas atendi ĝis morgaŭ; vi scias, ke estos speco de certeco por vi, ke mi ree aperos morgaŭ matene je matenmanĝo,
 
 se mi rakontos mian historion nur duone hodiaŭ vespere. Sed
 
@@ -16720,9 +16082,7 @@ senamika por vagi en la mondo. Li diris, ke li estas certa pri
 
 tio, ke mi suferis multe pli multe ol mi nun al li konfesis.
 
-”Nu, kiaj ajn estu miaj sufero kaj manko, ili tamen ne daŭris longe,” mi respondis kaj daŭrigis rakonti, kiel oni akcep-
-
-tis min en Moor House, kiel mi ricevis la oficon de instruistino en vilaĝa lernejo kaj tiel plu. Rakontante sinsekve plue mi
+”Nu, kiaj ajn estu miaj sufero kaj manko, ili tamen ne daŭris longe,” mi respondis kaj daŭrigis rakonti, kiel oni akceptis min en Moor House, kiel mi ricevis la oficon de instruistino en vilaĝa lernejo kaj tiel plu. Rakontante sinsekve plue mi
 
 poste klarigis kiel mi akiris mian havaĵon kaj kiel mi eksciis,
 
@@ -16966,9 +16326,7 @@ momento mi kredis, ke mia eta Jane apartenas nur al mi! Eĉ
 
 post kiam ŝi forkuris de mi, mi kredis ankoraŭ, ke ŝi min
 
-amas, — tio estis la sola atomo de dolĉeco en mia amara vivokaliko. Kiel longe ajn ni estis disigitaj — kiom ajn da varme-
-
-gaj larmoj mi verŝis pro nia disiĝo — mi tamen neniam kredis, ke ŝi amus iun alian, dum mi tiel kore malĝojis pro ŝi! Sed
+amas, — tio estis la sola atomo de dolĉeco en mia amara vivokaliko. Kiel longe ajn ni estis disigitaj — kiom ajn da varmegaj larmoj mi verŝis pro nia disiĝo — mi tamen neniam kredis, ke ŝi amus iun alian, dum mi tiel kore malĝojis pro ŝi! Sed
 
 kio utilas al mi mia malĝojo! Jane, forlasu min! Iru for kaj
 
@@ -17043,9 +16401,7 @@ murmuris.
 
 Mi karesis lin por kvietigi lin. Mi sciis, al kio li pensis;
 
-volonte mi volus paroli por li, sed mi ne kuraĝis. Kiam li turnis la kapon iom flanken, mi vidis flui larmon el sub liaj fer-
-
-mitaj palpebroj kaj ruliĝi trans liajn bruniĝintajn vangojn.
+volonte mi volus paroli por li, sed mi ne kuraĝis. Kiam li turnis la kapon iom flanken, mi vidis flui larmon el sub liaj fermitaj palpebroj kaj ruliĝi trans liajn bruniĝintajn vangojn.
 
 Mia koro laŭte kaj forte batis. Post longa silentado li rimarkis: ”Nun mi ne estas io pli ol la maljuna nuksarbo trafita de
 
@@ -17128,9 +16484,7 @@ tiel feliĉa, kiel iam mi povus esti en ĉi tiu mondo.”
 
 ”ĉar vi estas feliĉa, kiam vi faras oferon.”
 
-”Oferon! Kian oferon mi do faras? Malsategon por manĝaĵo! atendon por kontenteco. Ke estas al mi permesate ĉir-
-
-kaŭbraki, kion mi ŝatas — premi miajn lipojn sur tion, kion
+”Oferon! Kian oferon mi do faras? Malsategon por manĝaĵo! atendon por kontenteco. Ke estas al mi permesate ĉirkaŭbraki, kion mi ŝatas — premi miajn lipojn sur tion, kion
 
 mi amas — ripozi ĉe tiu, kiun mi fidas: ĉu tio estas fari oferon?
 
@@ -17143,9 +16497,7 @@ mankojn?”
 
 ”Por mi tio ne estas kripleco, nek mankoj, povi esti utila al
 
-vi; mi amas vin pli kore ol en la tempo de via fiera sendependeco, kiam vi malŝatis ĉiun rolon esceptinte tiun de donacan-
-
-to kaj protektanto.”
+vi; mi amas vin pli kore ol en la tempo de via fiera sendependeco, kiam vi malŝatis ĉiun rolon esceptinte tiun de donacanto kaj protektanto.”
 
 ”is nun mi sentis malamon, kiam oni helpis al mi, kaj
 
@@ -17328,9 +16680,7 @@ Leganto! estis en lundovespero — je noktomezo — kiam
 
 ankaŭ mi aŭdis la misterplenan voĉon; estis tiuj vortoj, per
 
-kiuj mi estis respondinta ĝin. Mi aŭskultis la rakonton de sinjoro Rochester, sed miaflanke mi ne donis klarigon. La koin-
-
-cido ŝajnis al mi tro neklarigebla kaj tro terurplena por paroli
+kiuj mi estis respondinta ĝin. Mi aŭskultis la rakonton de sinjoro Rochester, sed miaflanke mi ne donis klarigon. La koincido ŝajnis al mi tro neklarigebla kaj tro terurplena por paroli
 
 pri ĝi. Se iel mi rakontus pri ĝi, tiam mia rakonto nepre estus
 
@@ -17392,9 +16742,7 @@ La mastrumistino kaj ŝia edzo apartenis al tiaj decaj kaj
 
 flegmaj homoj, al kiuj oni ĉiumomente kun certeco povas
 
-sciigi rimarkindan, eksterordinaran okazintaĵon, ne bezonante timi, ke unue akra krio rompos al vi la timpanan membra-
-
-non, kaj ke poste oni dronos en rivero da vortoriĉaj miregoj.
+sciigi rimarkindan, eksterordinaran okazintaĵon, ne bezonante timi, ke unue akra krio rompos al vi la timpanan membranon, kaj ke poste oni dronos en rivero da vortoriĉaj miregoj.
 
 Maria rigardis supren al mi, tio estas vera; la kulerego, el kiu
 
@@ -17425,17 +16773,13 @@ Edward” (John estis malnova servisto, kaj jam konis sian sinjoron, kiam ĉi ti
 
 li ofte nomis lin je lia baptonomo, kaj tio estis pardonata al
 
-li) — ”mi sciis, kion faros sinjoro Edward kaj estis konvinkita, ke li ne longe atendos. Nu, kiom mi povas juĝi, li agis pra-
-
-ve. Mi deziras al vi multan ĝojon, fraŭlino!”
+li) — ”mi sciis, kion faros sinjoro Edward kaj estis konvinkita, ke li ne longe atendos. Nu, kiom mi povas juĝi, li agis prave. Mi deziras al vi multan ĝojon, fraŭlino!”
 
 Tion dirante, li respekte tuŝis siajn fruntharojn.
 
 ”Mi vin dankas, John. Sinjoro Rochester donacis al mi ĉi
 
-tion por vi kaj por via edzino,” kaj mi enmanigis al li bankbileton kvinfuntan. Ne atendante pluajn ruĝiĝojn kaj danke-
-
-sprimojn, mi eliris el la kuirejo. Mallongan tempon poste
+tion por vi kaj por via edzino,” kaj mi enmanigis al li bankbileton kvinfuntan. Ne atendante pluajn ruĝiĝojn kaj dankesprimojn, mi eliris el la kuirejo. Mallongan tempon poste
 
 irante laŭlonge de la pordo de tiu sanktejo, mi subaŭskultis
 
@@ -17455,9 +16799,7 @@ Mi skribis tuj al Cambridge kaj al Moor House, por sciigi
 
 al miaj geparencoj, kion mi faris. Mi ankaŭ klare deklaris, kial
 
-mi agis tiel. Diana kaj Maria senrezerve aprobis mian konduton kaj Diana skribis al ni, ke ŝi konsentos al ni nur la tem-
-
-pon, feliĉe pasigi la postedziĝan monaton kaj ke poste ŝi
+mi agis tiel. Diana kaj Maria senrezerve aprobis mian konduton kaj Diana skribis al ni, ke ŝi konsentos al ni nur la tempon, feliĉe pasigi la postedziĝan monaton kaj ke poste ŝi
 
 intencis nin viziti.
 
@@ -17476,9 +16818,7 @@ ses monatojn poste li tamen skribis al mi tute ne tuŝante la
 
 nomon de sinjoro Rochester, nek mian edziniĝon. Lia letero
 
-estis tre kvietstila, serioza sed amika. Post tiu tempo li korespondis kun mi regule, sed ne ofte. Li esperas, ke mi estu feli-
-
-ĉa, ke mi ne estu unu el tiuj, kiuj forgesas pri sia Dio en la
+estis tre kvietstila, serioza sed amika. Post tiu tempo li korespondis kun mi regule, sed ne ofte. Li esperas, ke mi estu feliĉa, ke mi ne estu unu el tiuj, kiuj forgesas pri sia Dio en la
 
 monda vivo, kaj donas sian koron nur al surteraj aferoj.
 
@@ -17620,9 +16960,7 @@ foje konfesis, ke la ĉiopotenca Dio montris sian gracon meze
 
 de la puno.
 
-Edward Rochester kaj mi estas do feliĉaj, kaj des pli multe, ĉar ĉiuj, kiujn ni amas, ankaŭ estas feliĉaj. Diana kaj Ma-
-
-ria Rivers estas ambaŭ edziniĝintaj; alterne unu el ambaŭ ĉiujare venas viziti nin, kaj ankaŭ ni vizitas ilin. La edzo de Diana
+Edward Rochester kaj mi estas do feliĉaj, kaj des pli multe, ĉar ĉiuj, kiujn ni amas, ankaŭ estas feliĉaj. Diana kaj Maria Rivers estas ambaŭ edziniĝintaj; alterne unu el ambaŭ ĉiujare venas viziti nin, kaj ankaŭ ni vizitas ilin. La edzo de Diana
 
 
 estas kapitano de militŝipo, kuraĝa oficiro kaj bona viro. La
@@ -17631,9 +16969,7 @@ edzo de Maria estas ekleziulo, universitata amiko de ŝia frato; liaj principoj 
 
 aminda edzino. Ne nur la kapitano Fitzjames sed ankaŭ sinjoro Wharton amas siajn edzinojn kaj estas amataj de ili.
 
-Rilate al St. John Rivers, li forlasis Anglujon kaj iris al Hindujo. Li suriris la vojon, kiun li estis elektinta por si kaj an-
-
-koraŭ nun li laŭiras ĝin. Pli senlaca, pli decidita pioniro
+Rilate al St. John Rivers, li forlasis Anglujon kaj iris al Hindujo. Li suriris la vojon, kiun li estis elektinta por si kaj ankoraŭ nun li laŭiras ĝin. Pli senlaca, pli decidita pioniro
 
 neniam laboris inter ŝtonegoj kaj danĝeroj. Firme, fidele kaj
 

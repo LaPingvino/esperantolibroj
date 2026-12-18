@@ -27,9 +27,7 @@ La ĉielo nin gardu de la sekretoj, kiujn la vento plena je odoro de mortintaĵo
 
 l’batalo, ofte la steloj malgaje ĝin observadis, ofte la ventoj de ĉiu flanko de l’mondo preterblovadis super ĝi, antaŭ ol la postesignoj de tiu batalo malaperis.
 
-La signoj restis ankoraŭ longan tempon, sed nur en bagateloj, ĉar la naturo, staranta tre alte super la malbonaj pasi-oj de la homo, baldaŭ ree ricevis sian gajecon kaj ridetadis super la kulpa kampo de l’batalo tiel same, kiel antaŭe, kiam la kampo estis ankoraŭ senkulpa. La alaŭdoj kantadis alte super ĝi; la ombroj de la flugantaj nuboj kuradis ludante super la herbejoj kaj arbaroj, super la tegmentoj kaj turoj de la urbo borderita de arboj, rapidante al la brilanta malproksimaĵo, kie la tero kaj ĉielo kuniĝas kaj la vespera ĉielruĝo es-tingiĝas. Greno estis semata kaj elkreskadis kaj estis rikolta-ta; la rivereto, kiu antaŭe estis ruĝe kolorigita, turnadis radon de muelejo; viroj fajfadis post la plugilo; ŝafoj kaj bovoj pa-
-
-ŝtiĝadis sur la herbejo; knaboj kriadis sur la kampoj por for-timigi la birdojn; fumo sin levadis el la kamentuboj; dimanĉaj sonoriloj gaje sonoradis; maljunaj homoj vivadis kaj mor-tadis; la modestaj kreitaĵoj de la kampo kaj la simplaj floroj de l’arbaro floradis kaj velkadis en la kutima tempo sur la sanga kampo, kie multaj miloj da homoj antaŭe falis en la granda batalo.
+La signoj restis ankoraŭ longan tempon, sed nur en bagateloj, ĉar la naturo, staranta tre alte super la malbonaj pasi-oj de la homo, baldaŭ ree ricevis sian gajecon kaj ridetadis super la kulpa kampo de l’batalo tiel same, kiel antaŭe, kiam la kampo estis ankoraŭ senkulpa. La alaŭdoj kantadis alte super ĝi; la ombroj de la flugantaj nuboj kuradis ludante super la herbejoj kaj arbaroj, super la tegmentoj kaj turoj de la urbo borderita de arboj, rapidante al la brilanta malproksimaĵo, kie la tero kaj ĉielo kuniĝas kaj la vespera ĉielruĝo es-tingiĝas. Greno estis semata kaj elkreskadis kaj estis rikolta-ta; la rivereto, kiu antaŭe estis ruĝe kolorigita, turnadis radon de muelejo; viroj fajfadis post la plugilo; ŝafoj kaj bovoj paŝtiĝadis sur la herbejo; knaboj kriadis sur la kampoj por for-timigi la birdojn; fumo sin levadis el la kamentuboj; dimanĉaj sonoriloj gaje sonoradis; maljunaj homoj vivadis kaj mor-tadis; la modestaj kreitaĵoj de la kampo kaj la simplaj floroj de l’arbaro floradis kaj velkadis en la kutima tempo sur la sanga kampo, kie multaj miloj da homoj antaŭe falis en la granda batalo.
 
 Sed en la komenco oni vidadis en la semitaĵo pli mallumajn lokojn, kiujn la homoj rigardadis kun sento de teruro. Jaro post jaro ili revenadis; kaj oni sciis, ke sur tiuj ĉi fruktaj lokoj homoj kaj ĉevaloj kuŝis enterigitaj en senorda amaso kaj bonigis la teron. La kampisto, kiu tie plugadis, timadis la grandajn vermojn, kiuj loĝis tie ĉi en la tero; kaj la garboj, kiujn oni tie rikoltis, en la daŭro de multaj jaroj estis nomataj la garboj batalaj kaj metataj aparte, kaj neniam garbo batala ĉe
 
@@ -228,9 +226,7 @@ diris sinjoro Snitchey kun profunda saluto.
 
 — ĉiuj sciigistoj de nenio bona sur la granda maro de l’vivo.
 
-Mi ĝojas, ke vi ne estas la unuaj, kiujn mi vidas hodiaŭ matene: mi prenus ĝin por malbona antaŭsigno. Sed Grace es-
-
-tis la unua — mia kara, bona Grace — tial mi eltenos kontraŭ vi ĉiuj!”
+Mi ĝojas, ke vi ne estas la unuaj, kiujn mi vidas hodiaŭ matene: mi prenus ĝin por malbona antaŭsigno. Sed Grace estis la unua — mia kara, bona Grace — tial mi eltenos kontraŭ vi ĉiuj!”
 
 ”Permesu, sinjoro, mi estis la unua,” diris Clemency Newcome. ”Vi scias, ŝi promenadis tie ĉi en la ĝardeno de la komenco de l’mateno. Mi estis interne en la domo.”
 
@@ -320,9 +316,7 @@ La doktoro ridis kaj rigardis Alfred’on.
 
 ”Ni supozu, ke la milito estas malsaĝaĵo,” diris Snitchey.
 
-”En tio ĉi ni konsentas. Ekzemple tie ĉi ni vidas ĉarmegan lokon,” — li montris per la forko en la ĉirkaŭaĵon — ”kiu an-taŭ longa tempo estis kovrita de amasoj da soldatoj — ĉiu aparte kulpa je rompo de la paco de l’lando — kaj dezertigi-ta per fajro kaj glavo. Ha, ha, ha! La sola penso, ke homo memvole elmetas sin al morto per fajro kaj glavo! Tio ĉi estas malsaĝa, tute ridinda! Oni devas levi la ŝultrojn pro la homoj, kiam oni pensas pri tio ĉi! Sed ni prenu tiun ĉi ĉarman lokon kiel ĝi estas nun. Ni prezentu al ni la leĝajn rilatojn, kiuj naskiĝas de la tera propraĵo; la heredigadon kaj donacadon de la tera propraĵo, la prodonadon kaj reelaĉetadon de la propraĵo; farmadon tempan, farmadon liberan, farmadon here-
-
-dan; ni prezentu al ni,” diris sinjoro Snitchey kun tia entuziasmo, ke li ŝmacis per la lipoj, ”ni prezentu al ni la kompliki-tajn leĝojn, kiuj rilatas je la rajto de posedado kaj la pruvado de tiu ĉi rajto, kun ĉiuj reciproke kontraŭparolaj precedencoj kaj aktoj parlamentaj apartenantaj al tio ĉi; la nekalkuleblan multon da komplikitaj kaj senfinaj kancelariaj juĝaj procesoj, al kiuj tiu ĉi bela loko donas la kaŭzon: — kaj konfesu, doktoro Jeddler, ke tio ĉi estas unu oazo en la mondo! Mi esperas,” diris sinjoro Snitchey kun rigardo sur sian kompanianon, ”ke mi parolas en la nomo de la firmo, sinjoro Craggs?”
+”En tio ĉi ni konsentas. Ekzemple tie ĉi ni vidas ĉarmegan lokon,” — li montris per la forko en la ĉirkaŭaĵon — ”kiu an-taŭ longa tempo estis kovrita de amasoj da soldatoj — ĉiu aparte kulpa je rompo de la paco de l’lando — kaj dezertigi-ta per fajro kaj glavo. Ha, ha, ha! La sola penso, ke homo memvole elmetas sin al morto per fajro kaj glavo! Tio ĉi estas malsaĝa, tute ridinda! Oni devas levi la ŝultrojn pro la homoj, kiam oni pensas pri tio ĉi! Sed ni prenu tiun ĉi ĉarman lokon kiel ĝi estas nun. Ni prezentu al ni la leĝajn rilatojn, kiuj naskiĝas de la tera propraĵo; la heredigadon kaj donacadon de la tera propraĵo, la prodonadon kaj reelaĉetadon de la propraĵo; farmadon tempan, farmadon liberan, farmadon heredan; ni prezentu al ni,” diris sinjoro Snitchey kun tia entuziasmo, ke li ŝmacis per la lipoj, ”ni prezentu al ni la kompliki-tajn leĝojn, kiuj rilatas je la rajto de posedado kaj la pruvado de tiu ĉi rajto, kun ĉiuj reciproke kontraŭparolaj precedencoj kaj aktoj parlamentaj apartenantaj al tio ĉi; la nekalkuleblan multon da komplikitaj kaj senfinaj kancelariaj juĝaj procesoj, al kiuj tiu ĉi bela loko donas la kaŭzon: — kaj konfesu, doktoro Jeddler, ke tio ĉi estas unu oazo en la mondo! Mi esperas,” diris sinjoro Snitchey kun rigardo sur sian kompanianon, ”ke mi parolas en la nomo de la firmo, sinjoro Craggs?”
 
 ĉar sinjoro Craggs jesis, sinjoro Snitchey, kies apetiton la parolado akrigis, rimarkis, ke li estas preta akcepti ankoraŭ unu pecon da viando kaj tason da teo.
 
@@ -431,9 +425,7 @@ Snitchey kaj Craggs kore ridis. ”Tio ĉi estas bela!” diris Snitchey. ”Ne 
 
 kapon. ”Mi ne estas advokato.”
 
-”Mi timas, ke se vi estus advokato,” diris sinjoro Snitchey, rapide sin turnante al la doktoro, kiel volante antaŭe fari ion kontraŭ la impreso, kiun tiu ĉi respondo eble povus elvoki, ”vi trovus, ke tio ĉi estas la regulo de vivado de la plej multaj de viaj klientoj. En tio ĉi ili estas tre seriozaj — kiel ajn malsaĝa tiu ĉi mondo entute estas — kaj metas poste la kulpon sur nin. Ni, juristoj, efektive estas ne multe pli ol speguloj, sinjoro Alfred; sed pleje konsiliĝas kun ni koleremaj kaj malpacemaj homoj, kiuj elrigardas ne tute bone; kaj estas efektive maljusto nin insulti, se ni montras al la homoj malafablajn viza-
-
-ĝojn. Mi pensas,” diris sinjoro Snitchey, ”mi samtempe esprimas ankaŭ la opinion de nia sinjoro Craggs?”
+”Mi timas, ke se vi estus advokato,” diris sinjoro Snitchey, rapide sin turnante al la doktoro, kiel volante antaŭe fari ion kontraŭ la impreso, kiun tiu ĉi respondo eble povus elvoki, ”vi trovus, ke tio ĉi estas la regulo de vivado de la plej multaj de viaj klientoj. En tio ĉi ili estas tre seriozaj — kiel ajn malsaĝa tiu ĉi mondo entute estas — kaj metas poste la kulpon sur nin. Ni, juristoj, efektive estas ne multe pli ol speguloj, sinjoro Alfred; sed pleje konsiliĝas kun ni koleremaj kaj malpacemaj homoj, kiuj elrigardas ne tute bone; kaj estas efektive maljusto nin insulti, se ni montras al la homoj malafablajn vizaĝojn. Mi pensas,” diris sinjoro Snitchey, ”mi samtempe esprimas ankaŭ la opinion de nia sinjoro Craggs?”
 
 ”Sendube,” diris Craggs.
 
@@ -497,9 +489,7 @@ anĝelo. Kaj kun gaja, feliĉa trankvileco tiu ĉi vizaĝo rigardadis ŝin kaj �
 
 Li altiris la pli junan fratinon al sia brusto. Kiam li ŝin ree ellasis, ŝi denove alvolviĝis al Grace kaj denove ekrigardis al ŝi en la trankvilajn okulojn kun tiu sama rigardo plena je miksitaj sentoj.
 
-”Adiaŭ, Alfred!” diris la doktoro. ”Paroli pri serioza korespondado aŭ serioza aldoniteco kaj ŝuldateco kaj tiel plu en tiu ĉi — ha, ha, ha! vi scias, kion mi volas diri — pri tio ĉi paroli estus kompreneble malsaĝeco. Mi povas nur diri, ke se vi kaj Marion restos ĉe tiu ĉi sama malsaĝa stato de l’animo, mi kontraŭ vi kiel bofilo, kiam la tempo venos, nenion kontraŭ-
-
-parolos.”
+”Adiaŭ, Alfred!” diris la doktoro. ”Paroli pri serioza korespondado aŭ serioza aldoniteco kaj ŝuldateco kaj tiel plu en tiu ĉi — ha, ha, ha! vi scias, kion mi volas diri — pri tio ĉi paroli estus kompreneble malsaĝeco. Mi povas nur diri, ke se vi kaj Marion restos ĉe tiu ĉi sama malsaĝa stato de l’animo, mi kontraŭ vi kiel bofilo, kiam la tempo venos, nenion kontraŭparolos.”
 
 ”Sur la ponto!” ekkriis Britain.
 
@@ -545,10 +535,7 @@ kuntiradus la brovojn en serioza meditado super komplikitaj punktoj de leĝoj. L
 
 Snitchey kaj Craggs ambaŭ estis edzigitaj. Snitchey kaj
 
-Craggs estis la plej bonaj amikoj en la mondo kaj havis reciproke efektivan konfidon; sed, kiel ofte okazas en la vivo, sinjorino Snitchey el principo rigardadis sinjoron Craggs kun okuloj suspektemaj, kaj tion ĉi saman rilate la sinjoron Snitchey faradis sinjorino Craggs. ”Kun via Snitchey,” iafoje diradis la laste dirita sinjorino al sinjoro Craggs, ”mi tute ne scias, kion vi volas kun via Snitchey. Vi fidas tro multe vian Snitchey, mi diras, kaj mi nur volus, ke vi neniam en alia maniero konvinkiĝu je tio ĉi.” Reciproke sinjorino Snitchey ripetadis al sia edzo, ke se li iam de iu estos kondukita sur malĝustan vojon, ĝi estos per tiu ĉi homo, kaj ke se iu havas mal-34
-
-
-vereman okulon, ĝi estas Craggs. Malgraŭ tio ĉi ili tamen entute estis tre bonaj amikoj; kaj inter sinjorino Snitchey kaj sinjorino Craggs estis malvasta ligo defenda kaj ataka kontraŭ la oficejo, kiu en iliaj okuloj estis ĉambro de suspektaĵoj kaj komuna malamiko plena je danĝeraj kaj misteraj ma˛inacioj.
+Craggs estis la plej bonaj amikoj en la mondo kaj havis reciproke efektivan konfidon; sed, kiel ofte okazas en la vivo, sinjorino Snitchey el principo rigardadis sinjoron Craggs kun okuloj suspektemaj, kaj tion ĉi saman rilate la sinjoron Snitchey faradis sinjorino Craggs. ”Kun via Snitchey,” iafoje diradis la laste dirita sinjorino al sinjoro Craggs, ”mi tute ne scias, kion vi volas kun via Snitchey. Vi fidas tro multe vian Snitchey, mi diras, kaj mi nur volus, ke vi neniam en alia maniero konvinkiĝu je tio ĉi.” Reciproke sinjorino Snitchey ripetadis al sia edzo, ke se li iam de iu estos kondukita sur malĝustan vojon, ĝi estos per tiu ĉi homo, kaj ke se iu havas malvereman okulon, ĝi estas Craggs. Malgraŭ tio ĉi ili tamen entute estis tre bonaj amikoj; kaj inter sinjorino Snitchey kaj sinjorino Craggs estis malvasta ligo defenda kaj ataka kontraŭ la oficejo, kiu en iliaj okuloj estis ĉambro de suspektaĵoj kaj komuna malamiko plena je danĝeraj kaj misteraj ma˛inacioj.
 
 Kaj tamen de tiu ĉi oficejo Snitchey kaj Craggs ricevadis sian mielon. Tie ĉi ili staradis iafoje en belaj vesperoj apud la fenestro de sia ĉambro de interparoloj, kiu eliradis sur la malnovan kampon de batalo, kaj miradis (sed ordinare nur kiam la ĵurintaj juĝantoj sidadis, la amasaj okupoj faradis ilin sen-timentalaj) la malsaĝecon de la homoj, kiuj ne povas ĉiam vivi inter si en paco kaj sian disputon trankvile fini en juĝejo. Tie ĉi tagoj, semajnoj, monatoj kaj jaroj pasadis super ili, kaj sole ilia juĝa kalendaro, la iom post iom pli malgrandiĝanta nombro de la kupraj najloj en la ledaj seĝoj kaj la kreskanta amaso de la paperoj sur la tablo atestadis tion ĉi. Tie ĉi preskaŭ tri jaroj pasintaj de la tago de l’matenmanĝo en la ĝardeno, mal-multigis la najlojn kaj multigis la amasojn da papero, kiam ili en unu vespero sidis kune en negoca interparolado.
 
@@ -877,10 +864,7 @@ ridis Grace, ĉiam ankoraŭ diligente laborante. ”Kia punkto ĝi estis, patro?
 
 ”Kiel, vi ĝin plu ne memoras?” demandis la doktoro.
 
-”Mi pensas, ke mi ĝin ankoraŭ iom memoras,” ŝi respondis, ”sed nur apenaŭ. Estas tro longe de tiu tempo.” Kaj kud-50
-
-
-rante ŝi kantetis la rekanton de unu malnova kanto, kiun la doktoro amis.
+”Mi pensas, ke mi ĝin ankoraŭ iom memoras,” ŝi respondis, ”sed nur apenaŭ. Estas tro longe de tiu tempo.” Kaj kudrante ŝi kantetis la rekanton de unu malnova kanto, kiun la doktoro amis.
 
 ”Alfred baldaŭ havos efektivan edzinon,” ŝi diris, donante al la interparolo alian direkton; ”kaj tio ĉi estos bela tempo por ni ĉiuj. Mia trijara ofico estos baldaŭ finita, Marion. Vi faris ĝin al mi tre facila. Mi diros al Alfred, kiam mi metos vin ree al lia brusto, ke vi lin la tutan tempon kore amis kaj ke li eĉ ne unufoje bezonis mian subtenon. ĉu mi povas ĝin al li diri, mia kara?”
 
@@ -1721,9 +1705,7 @@ Clemency nur ĝemis kaj balancis la kapon. ”Nur paciencon
 
 ”Tion ĝi certe ne, alie ĝi sinjoron Craggs, benita memoro, farus denove viva,” respondis la advokato. ”Sed konsolon ĝi povas alporti. Paciencon ĝis morgaŭ!”
 
-Clemency skuis la donitan al ŝi manon kaj promesis trankviliĝi; kaj Britain, kiu, vidante sian malĝojigitan edzinon (estis kvazaŭ la negoco mallevis la kapon), tute perdis la kura-
-
-ĝon, diris, ke tiel estas bone; kaj sinjoro Snitchey kaj Michael
+Clemency skuis la donitan al ŝi manon kaj promesis trankviliĝi; kaj Britain, kiu, vidante sian malĝojigitan edzinon (estis kvazaŭ la negoco mallevis la kapon), tute perdis la kuraĝon, diris, ke tiel estas bone; kaj sinjoro Snitchey kaj Michael
 
 
 Warden iris supren kaj tie supre baldaŭ estis profundigitaj en tiel singarde kondukatan interparoladon, ke per la krakado de la teleroj kaj pladoj, la muĝado de la patoj, la skuiĝado de la kaseroloj, la monotona bruado de la rostponarda rado kaj per la aliaj preparadoj en la kuirejo al ilia tagmanĝo ne tra-penetris eĉ unu vorteto.

@@ -2007,9 +2007,7 @@ nkoraŬDORO
 
 -teo kaj
 
-ŝiaj akompan-
-
-antoj marŝis tra la densa arbaro. La vojo ankoraŭ estis
+ŝiaj akompanantoj marŝis tra la densa arbaro. La vojo ankoraŭ estis
 
 pavimita per flavaj brikoj, sed ili estis multe kovritaj de
 
@@ -2320,9 +2318,7 @@ mi
 
 nepre
 
-denove plorus, kaj plo-
-
-rado rustigas
+denove plorus, kaj plorado rustigas
 
 miajn
 
@@ -2551,9 +2547,7 @@ saltoj malfaciligis lian spiradon, kaj li anhelis kiel granda
 hundo tro longe kurinta.
 
 
-Ili trovis la arbaron tre densa ĉi-
-
-flanke, kaj ĝi aspektis senluma kaj mor-
+Ili trovis la arbaron tre densa ĉiflanke, kaj ĝi aspektis senluma kaj mor-
 
 na. Kiam la Leono estis ripozinta ili
 
@@ -2732,9 +2726,7 @@ al la alia flanko.
 
 Do la Lignohakisto prenis sian hakilon kaj komencis haki malgrandajn arbojn por fari floson, kaj dum li
 
-okupadis sin per tio, la Birdotimigilo trovis sur la riverbordo arbon plenan de belaj fruktoj. Tio plaĉis al Doro-
-
-teo, kiu estis manĝinta nur nuksojn dum tiu tago, kaj ŝi
+okupadis sin per tio, la Birdotimigilo trovis sur la riverbordo arbon plenan de belaj fruktoj. Tio plaĉis al Doroteo, kiu estis manĝinta nur nuksojn dum tiu tago, kaj ŝi
 
 ĝissate manĝis la maturajn fruktojn.
 
@@ -3548,9 +3540,7 @@ Do, ĉar la Leono estis tute refreŝigita, kaj tute bone
 
 fartis denove, ili ĉiuj komencis marŝi, kaj multe ĝuis la
 
-iradon tra la mola, freŝa herbaro; kaj post nelonge ili atingis la vojon el flavaj brikoj kaj retur-
-
-nis sin por marŝi cele la Smeraldan
+iradon tra la mola, freŝa herbaro; kaj post nelonge ili atingis la vojon el flavaj brikoj kaj returnis sin por marŝi cele la Smeraldan
 
 Urbon kie loĝas la granda Oz.
 
@@ -3693,9 +3683,7 @@ kelkaj diras ke li aspektas kiel kato. Al aliaj li aspektas
 
 bela feino, aŭ elfo, aŭ kia ajn li deziras.
 
-Sed kiu estas la vera Oz, kiam li surprenas sian propran formon, neniu viv-
-
-anto scias.”
+Sed kiu estas la vera Oz, kiam li surprenas sian propran formon, neniu vivanto scias.”
 
 “Tre strange,” diris
 
@@ -3937,9 +3925,7 @@ KUN OKULOJ PROTEKĉ tataj per la verdaj okulvitroj
 
 Doroteo kaj ŝiaj amikoj estis
 
-unue iomete blindigitaj de la brilego de la mirinda Urbo. Laŭ-
-
-longe de la stratoj estis belaj domoj konstruitaj el verda marmoro
+unue iomete blindigitaj de la brilego de la mirinda Urbo. Laŭlonge de la stratoj estis belaj domoj konstruitaj el verda marmoro
 
 kaj ĉie ornamatitaj per brilantaj smeraldoj. Ili marŝis sur
 
@@ -5055,9 +5041,7 @@ kaj ŝiajn amikojn.
 
 Do la Fia Sorĉistino prenis la Oran
 
-Ĉapon el sia ŝranko kaj metis ĝin sur sian kapkapon. Post tio, starante per nur la mal-
-
-dekstra piedo ŝi diris, malrapide,
+Ĉapon el sia ŝranko kaj metis ĝin sur sian kapkapon. Post tio, starante per nur la maldekstra piedo ŝi diris, malrapide,
 
 “Ep-pe, pep-pe, kak-ke!”
 
@@ -6345,9 +6329,7 @@ marŝis al la granda
 
 iam
 
-pordego de la Smeralda Urbo kaj sonigis la sonorilon. Post plurobla sonig-
-
-ado ĝin malfermis la sama Pordogardisto
+pordego de la Smeralda Urbo kaj sonigis la sonorilon. Post plurobla sonigado ĝin malfermis la sama Pordogardisto
 
 kiun ili antaŭe renkontis.
 
@@ -6893,9 +6875,7 @@ tute fablan
 
 ne
 
-popoestis dam-
-
-lon, m
+popoestis damlon, m
 
 aĝita. i ordonis
 
@@ -7445,9 +7425,7 @@ el stano, lutante ĝin nete kie ĝi estis eltondita.
 
 ĉiun ajn homon. Mi bedaŭras ke mi devis fliki vian bruston, sed vere tio estis necesa.”
 
-“Ne ĝenas min la fliko,” fervore diris la feliĉa Hakisto. “Mi dankegas vin, kaj mi neniam forgesos vian kom-
-
-plezon.”
+“Ne ĝenas min la fliko,” fervore diris la feliĉa Hakisto. “Mi dankegas vin, kaj mi neniam forgesos vian komplezon.”
 
 “Ne menciinde,” respondis Oz.
 
@@ -7662,9 +7640,7 @@ kiam Oz tondis striojn de silko ĝustaforme
 
 la knabino zorge kunkudris ilin. Unue estis
 
-strio el pala verda silko, sekvis strio el malpala verda kaj post tio strio el smeralda ver-
-
-da; ĉar Oz decidis fari la balonon laŭ
+strio el pala verda silko, sekvis strio el malpala verda kaj post tio strio el smeralda verda; ĉar Oz decidis fari la balonon laŭ
 
 diversaj nuancoj de la koloro ĉirkaŭ
 
@@ -7970,9 +7946,7 @@ tiom terure ŝvelis ke Doroteo timis ke ĝi krevos.
 
 li diris, “kaj petu ke li konsilu nin.”
 
-Do la Soldato estis alvokita kaj eniris la Trono-
-
-ĉambron timeme, ĉar dum Oz
+Do la Soldato estis alvokita kaj eniris la Tronoĉambron timeme, ĉar dum Oz
 
 vivis li neniam ricevis permeson trairi la pordon.
 
@@ -8798,9 +8772,7 @@ minacas,”
 
 respondis la tigro,
 
-“feroca malamiko kiu lastatem-
-
-pe venis en ĉi
+“feroca malamiko kiu lastatempe venis en ĉi
 
 tiun arbaron. Ĝi
 
@@ -8822,9 +8794,7 @@ de
 
 arbotrunko.
 
-Ĝi havas ok tiajn longajn kru-
-
-rojn, kaj dum la
+Ĝi havas ok tiajn longajn krurojn, kaj dum la
 
 
 monstro rampas tra la arbaro li kaptas beston per kruro

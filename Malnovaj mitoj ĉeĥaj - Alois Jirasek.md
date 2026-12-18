@@ -66,10 +66,7 @@ iamaj loĝantoj fremdlingvaj. La grundo
 
 preskaŭ tute ripozis
 
-ne tuŝita per hokplugilo. ĉio estis pli de-
-
-
-zerta, sovaĝa, ebenaĵo, plataĵo kaj valoj.
+ne tuŝita per hokplugilo. ĉio estis pli dezerta, sovaĝa, ebenaĵo, plataĵo kaj valoj.
 
 Grandegaj praarbaroj nigris sur limmontoj kaj desur deklivoj de tiuj montoj ili etendiĝis larĝstrie mejlojn en profundon
 
@@ -77,9 +74,7 @@ de la lando. Ankaŭ tie, interne, etendiĝis specoj da malnovaj,
 
 malhelaj arbraregoj, inter kiaj lumis pli helverde riĉe kreskantaj herbareoj kun flirtanta, densa, alta herbo. Estis sufiĉe da
 
-marĉoj kun elfundiĝanta tero sur plataĵoj kaj en arbaroj, sufiĉe da perfidaj marĉejoj vivigataj per kriado de la akvobirda-
-
-ro, sufiĉe da silentaj, nigraj, kvazaŭ ensorĉiataj torfejoj, en
+marĉoj kun elfundiĝanta tero sur plataĵoj kaj en arbaroj, sufiĉe da perfidaj marĉejoj vivigataj per kriado de la akvobirdaro, sufiĉe da silentaj, nigraj, kvazaŭ ensorĉiataj torfejoj, en
 
 kiuj respeguliĝis maljunaj grandtrunkaj arboj kun barboza,
 
@@ -185,10 +180,7 @@ Tiel ili iris unue tra regionoj de parencaj gentoj, ĝis ili trans-paŝis limojn
 
 Ankaŭ tie ili trovis kolonietojn, kies loĝantoj parolis kiel ili, kaj plue ankoraŭ en regionoj apud Elba rivero.
 
-Sed kiam ili transiris la duan riveron, estis la regiono pli dezerta kaj da kolonietoj ili trovis nur sporade. Ili estis malprok-7
-
-
-sime de si, kaj iliaj loĝantoj fremdlingvaj, per feloj vestitaj, nenombraj, sed aŭdacaj kaj kuraĝaj, kun armilo en la mano
+Sed kiam ili transiris la duan riveron, estis la regiono pli dezerta kaj da kolonietoj ili trovis nur sporade. Ili estis malproksime de si, kaj iliaj loĝantoj fremdlingvaj, per feloj vestitaj, nenombraj, sed aŭdacaj kaj kuraĝaj, kun armilo en la mano
 
 baris al ili vojon. ĉe˛ kaj Le˛ kaj ilia popolo pereigis ilin, kaj detruinte iliajn malriĉajn loĝejojn en kabanoj kaj en elfositaj
 
@@ -214,18 +206,14 @@ Kiam li ascendis la monton, estis mateno; kaj jen, vastega
 
 regiono etendiĝis antaŭ li ĝis vidneatingebla malproksimo,
 
-ĝis la bluetaj montoj ebena kaj libera, arbaro kaj vepro, herboebenaĵo kaj herbejoj. Tra ĝis vivabunda verdo brilis la rive-
-
-roj kiel fandita arĝento.
+ĝis la bluetaj montoj ebena kaj libera, arbaro kaj vepro, herboebenaĵo kaj herbejoj. Tra ĝis vivabunda verdo brilis la riveroj kiel fandita arĝento.
 
 Kaj ekĝojis prapatro ĉe˛ pro la ĉarma regiono kaj poste
 
 
 enpensiĝis super ĝi, kion dioj donos, kiel fartos ĉi tie lia gento kaj la estontaj generacioj —
 
-Descendinte poste, li anoncis, kion li vidis. La sekvintan tagon ekiris pluraj ĉirkaŭ la monton, por ekkoni la tutan ĉir-
-
-kaŭaĵon. Kion ili vidis, plaĉis al ili, la akvoj fiŝplenaj, la tero fekunda, aspekto de la regiono, kaj ili anoncis, ke ĝi taŭgas
+Descendinte poste, li anoncis, kion li vidis. La sekvintan tagon ekiris pluraj ĉirkaŭ la monton, por ekkoni la tutan ĉirkaŭaĵon. Kion ili vidis, plaĉis al ili, la akvoj fiŝplenaj, la tero fekunda, aspekto de la regiono, kaj ili anoncis, ke ĝi taŭgas
 
 por la restadlokoj.
 
@@ -237,9 +225,7 @@ kunvoki ĉiujn gentanojn. Ascendinte iom kun ili sur lokon, de
 
 kie estis videbla la regiono, li ekparolis jene al ili:
 
-”Jam ne plu vi plendos, ĉar ni trovis regionon, kie ni restos kaj ekloĝos. Vidu, jen la lando, kiun vi serĉis. Ofte mi pa-
-
-rolis al vi pri ĝi kaj promesis, ke mi enkondukos vin en ĝin.
+”Jam ne plu vi plendos, ĉar ni trovis regionon, kie ni restos kaj ekloĝos. Vidu, jen la lando, kiun vi serĉis. Ofte mi parolis al vi pri ĝi kaj promesis, ke mi enkondukos vin en ĝin.
 
 Jen la promesita lando, de bestoj kaj birdoj plena, abundante de mielo. En ĉio vi havos abundon, kaj tio estos por ni bona
 
@@ -319,15 +305,11 @@ mastrumado, ŝpinis, faris tolon kaj drapon, kudris vestojn kaj
 
 robojn, vestaĵojn por geviroj, subvestaĵojn, pantalonojn, mantelojn, mantelojn subkudritajn de pelto kaj peltmantelojn.
 
-Viroj paŝtis gregojn, defendis ilntraŭ rabobestoj, laboris sur kampoj, ĉasis en arbaro sovaĝajn bestojn kaj pereiga-
-
-dis ilin per kurĉasado, el embuskejo, per sagoj, lancoj, maŝkaptiloj kaj kavoj, en kiujn ili logis plej ofte lupojn, la plej malbonajn pereigantojn de gregoj.
+Viroj paŝtis gregojn, defendis ilntraŭ rabobestoj, laboris sur kampoj, ĉasis en arbaro sovaĝajn bestojn kaj pereigadis ilin per kurĉasado, el embuskejo, per sagoj, lancoj, maŝkaptiloj kaj kavoj, en kiujn ili logis plej ofte lupojn, la plej malbonajn pereigantojn de gregoj.
 
 Vive kaj vigle estis en la vilaĝoj kaj ekstere. El paŝtejoj aŭdiĝis sono de fajfilo aŭ delonga paŝtista tubo, en kampoj, sur
 
-herbejoj kaj fruktĝardenoj sonadis kantoj de la junaj gentanoj. Nur en la tagmeza tempo neniu ekstere ekkantis, en tem-
-
-po de profunda silento, kiam aperadis tagfeinoj kaj ŝvebis en
+herbejoj kaj fruktĝardenoj sonadis kantoj de la junaj gentanoj. Nur en la tagmeza tempo neniu ekstere ekkantis, en tempo de profunda silento, kiam aperadis tagfeinoj kaj ŝvebis en
 
 blanka robo kiel hela ombro inter kampoj al homaj restadejoj
 
@@ -346,9 +328,7 @@ profundejojn, kie en ombro de maljunaj arboj kaj arbustaro
 
 embuskis nikso, ŝanĝante sian aspekton, kaj kie logis en pereon palaj najadoj en verdeta robo.
 
-Sed plej multe ili timis Perunon, tondroreganton, lian fulmon, la disenditon”, kaj aliajn potencajn demonojn, kiuj mal-
-
-fortigadis la homan korpon, ĝian ostaron kaj la racion malklerigadis. Ilin ili petis, al putoj donacojn alportadis, nigrajn kokinojn aŭ kolombojn, oferojn mortigadis, ĉefe por Veleso,
+Sed plej multe ili timis Perunon, tondroreganton, lian fulmon, la disenditon”, kaj aliajn potencajn demonojn, kiuj malfortigadis la homan korpon, ĝian ostaron kaj la racion malklerigadis. Ilin ili petis, al putoj donacojn alportadis, nigrajn kokinojn aŭ kolombojn, oferojn mortigadis, ĉefe por Veleso,
 
 por ke li protektu iliajn gregojn antaŭ pesto kaj benu ilin.
 
@@ -362,9 +342,7 @@ brutaron gardis kaj manĝigadis, sed dormon de gentanoj ĝi
 
 nokte ĝenis. Kaj dum kuŝadis sub forno aŭ sojlo hejma serpento, maljuna mastro, feliĉo kaj beno ne foriris.
 
-Kiam faladis dum aŭtuno la foliaro kaj densaj nebuloj kuŝiĝadis sur regionon, kiam la tero frostiĝis kaj la neĝo superŝu-
-
-tis la tutan regionon, tiam amasiĝadis familioj en ampleksaj
+Kiam faladis dum aŭtuno la foliaro kaj densaj nebuloj kuŝiĝadis sur regionon, kiam la tero frostiĝis kaj la neĝo superŝutis la tutan regionon, tiam amasiĝadis familioj en ampleksaj
 
 ĉambroj kun ĉarpentitaj fostoj, fermitaj ŝutroj.
 
@@ -385,9 +363,7 @@ sovaĝaj plenbarbaj viroj, kiuj mem nevidataj kondukas trans
 
 vagradikon al arbaraj dezertejoj kaj marĉejoj, ke pluraj ĉasistoj tiel miskondukitaj neniam plu revenis el arbarego.
 
-Kaj maljunulo de blanka hararo kaj barbo mense trakuradis forajn landpartojn de la origina patrio, rememoradis ba-
-
-taletojn kaj batalojn de la unuaj tempoj, fortstaturajn heroojn, potencan vojevodon, kiu leviĝis, kiam pasis la noktome-
+Kaj maljunulo de blanka hararo kaj barbo mense trakuradis forajn landpartojn de la origina patrio, rememoradis bataletojn kaj batalojn de la unuaj tempoj, fortstaturajn heroojn, potencan vojevodon, kiu leviĝis, kiam pasis la noktome-
 
 zo, antaŭ batalo, kaj forrajdis de la armeo kaj komencis hurli
 
@@ -395,9 +371,7 @@ kiel lupo, kaj lupo aŭdigis sin per hurlado kaj pluraj lupoj
 
 komencis hurli.
 
-Kaj plu estis parolo pri strangaj aperaĵoj kaj vizioj dum nigraj noktoj, sur marĉejoj, sur vastaj kampoj kaj en arbara so-
-
-vaĝejo, pri bruldraketoj fajre ŝvebantaj tra malhela nokto, pri
+Kaj plu estis parolo pri strangaj aperaĵoj kaj vizioj dum nigraj noktoj, sur marĉejoj, sur vastaj kampoj kaj en arbara sovaĝejo, pri bruldraketoj fajre ŝvebantaj tra malhela nokto, pri
 
 mava Sorĉulino gardanta la vivan kaj mortan akvojn, pri
 
@@ -436,9 +410,7 @@ profetan kaj sanigan, kaj protektis kiel artemizio, patrino de
 
 ĉiaj drogplantoj, antaŭ demonoj kaj malbonaj spiritoj, ĝuste
 
-en tiu mistera nokto potencegaj, kaj antaŭ sorĉistinoj svarmantaj sur arbarmontetoj kaj en obskuraj kavernoj. En duon-
-
-lumon de la nokto lumis desur altaĵoj kaj montetoj grandaj
+en tiu mistera nokto potencegaj, kaj antaŭ sorĉistinoj svarmantaj sur arbarmontetoj kaj en obskuraj kavernoj. En duonlumon de la nokto lumis desur altaĵoj kaj montetoj grandaj
 
 fajroj. Ilia brilo flagris malproksimen, kaj malproksimen de ili sonis kantoj de florornamitaj junulinoj kaj junuloj gajdancan-taj ĉirkaŭ ili kaj adorantaj potencon de la dia suno, ĝian forton, kiu donas vivon kaj amon, sunon de la vivo.
 
@@ -486,9 +458,7 @@ ekloĝos. La trian tagon post nia foriro ascendu sur Æíp, antaŭ
 
 ol la matena stelo aperos. En tiu momento mi faros en arbaro grandan fajron, kaj kie vi ekvidos brilon de fajro kaj fumon, sciu pri mia tiea restado.”
 
-Kiam la diritan tagon antaŭ la sunleviĝo ili surpaŝis la supron de Æíp kaj ĉirkaŭrigardis, ili ekvidis inter oriento kaj nor-do en nebula distanco ruĝan inundon, trapenetranta tra den-
-
-sa duonlumo, kovranta la ĉielon. Kiam tagiĝis, ili vidis en tiu
+Kiam la diritan tagon antaŭ la sunleviĝo ili surpaŝis la supron de Æíp kaj ĉirkaŭrigardis, ili ekvidis inter oriento kaj nor-do en nebula distanco ruĝan inundon, trapenetranta tra densa duonlumo, kovranta la ĉielon. Kiam tagiĝis, ili vidis en tiu
 
 direkto nigrajn nubojn sub la serena ĉielo, nome fumon de
 
@@ -527,9 +497,7 @@ Sur lian kapon kun blankaj longaj haroj kaj longa blanka barbo ili surmetis mult
 
 Tiel vestitan ili sidigis antaŭ vesperiĝo sur altan ŝtiparon,
 
-sur lignojn kovritajn supre per broditaj roboj, en bosko obskura pro oldaj larĝbranĉaj tilioj kaj kverkoj, proksime al voj-
-
-forko por ripozo de la animo. Poste ili alportis medon, fruktojn kaj aromajn plantojn kaj almetis ilin al li. Ankaŭ ili alportis panbulon, viandon kaj pafarkon kaj metis antaŭ lin, kaj
+sur lignojn kovritajn supre per broditaj roboj, en bosko obskura pro oldaj larĝbranĉaj tilioj kaj kverkoj, proksime al vojforko por ripozo de la animo. Poste ili alportis medon, fruktojn kaj aromajn plantojn kaj almetis ilin al li. Ankaŭ ili alportis panbulon, viandon kaj pafarkon kaj metis antaŭ lin, kaj
 
 
 alportis liajn armilojn, lancon, glavon, batilon kaj nigran ŝildon kaj ĉion metis al lia flanko. Kiam poste ili mortigis kokon
@@ -562,9 +530,7 @@ kaj armilon de la mortinto, en tombon, kaj sur la tombon ili
 
 surŝutis monumenton, altan, rondan tumulon.* Kiam poste ili
 
-estis revenantaj de la enterigo el la obskura bosko en la tempo krepuska, ili kolektis ŝtonojn kaj branĉetojn kaj ankaŭ fo-
-
-liojn desur la tero kaj ĵetadis ilin malantaŭen trans la kapon,
+estis revenantaj de la enterigo el la obskura bosko en la tempo krepuska, ili kolektis ŝtonojn kaj branĉetojn kaj ankaŭ foliojn desur la tero kaj ĵetadis ilin malantaŭen trans la kapon,
 
 kaj neniu dume rerigardis.
 
@@ -689,16 +655,12 @@ Tiel diris poste ankaŭ Krok kaj ĉiuj familiarestroj, kiam ili
 
 tien alrajdis sur rapidaj ĉevaloj por priserĉi la lokon kaj la regionon. Kaj ili konstruis tie fortikaĵon, ĉarpentistan verkon el potencaj fostoj de malnovaj kverkoj kaj piceoj, konstruaĵon
 
-kun vastaj haloj kaj potencaj kolonoj kaj kun silentaj kameretoj, ampleksan fortikaĵon kun kortoj kaj spaco por parla-
-
-mentoj kaj popolmitingoj, ĝi estus ĉi tie kunveninta por oferi
+kun vastaj haloj kaj potencaj kolonoj kaj kun silentaj kameretoj, ampleksan fortikaĵon kun kortoj kaj spaco por parlamentoj kaj popolmitingoj, ĝi estus ĉi tie kunveninta por oferi
 
 
 al la dioj aŭ por surtronigi vojevodon aŭ por aŭskulti lian juĝon kaj volon.
 
-Kie ne estis kruta roko, ili elfosis profundajn kavojn por defendo de la kastelo kaj ŝutis remparon, altigitajn per ĉarpen-
-
-tita bastiono kaj fostokonstruaĵoj. Per tiuj ili ankaŭ fortikigis potencan enirejon kun peza pordego, por kiu trabo estis riglilo.
+Kie ne estis kruta roko, ili elfosis profundajn kavojn por defendo de la kastelo kaj ŝutis remparon, altigitajn per ĉarpentita bastiono kaj fostokonstruaĵoj. Per tiuj ili ankaŭ fortikigis potencan enirejon kun peza pordego, por kiu trabo estis riglilo.
 
 Flanke de la kastelo fontis en bosko sub maljunaj fagoj riĉa
 
@@ -726,9 +688,7 @@ daŭris, dum Krok administris la landon, kaj tio estis pli ol
 
 dudek tri jarojn.
 
-Kiam poste li foriris al prauloj, funebris pri li la tuta popolo. Liajn cindron kaj armilon ili metis en tombon apud tumu-
-
-lo de ĉe˛. El la familio de la saĝa juĝisto restis tri filinoj: Kazi, Teta kaj Libuŝa. Dum sia infanaĝo ili vivis en Budeâ, kie ili
+Kiam poste li foriris al prauloj, funebris pri li la tuta popolo. Liajn cindron kaj armilon ili metis en tombon apud tumulo de ĉe˛. El la familio de la saĝa juĝisto restis tri filinoj: Kazi, Teta kaj Libuŝa. Dum sia infanaĝo ili vivis en Budeâ, kie ili
 
 lernis la saĝon kune kun aliaj knabinoj kaj junuloj de sia gento kaj kun tiuj, kiuj venadis tien de aliaj gentoj, kiel Pĝemysl el gento de Stadicidoj.
 
@@ -759,9 +719,7 @@ ilia honoro, instruis homojn adori ilin kaj diversajn oferojn
 
 fari.
 
-ŝi mem ofte ascendis monton Pohled super Tetín al sunsubira flanko Kaj tie ŝi preĝis kaj ofte bruloferis al morna ido-lo starigita sur roko sub maljunaj kverkoj dum la tago kaj tris-
-
-ta krepusko. —
+ŝi mem ofte ascendis monton Pohled super Tetín al sunsubira flanko Kaj tie ŝi preĝis kaj ofte bruloferis al morna ido-lo starigita sur roko sub maljunaj kverkoj dum la tago kaj trista krepusko. —
 
 Sed kun la plej granda sindono ĉiuj rigardis al Libuŝa,
 
@@ -796,9 +754,7 @@ konkorde, ke la regado restu en familio de Krok, al ĝia plej
 
 juna, Libuŝa.
 
-La malnova bosko eksonis ĝoja kriado de ĉiuj kaj ilia vokado atingis ĝis rivero en sombrajn arbarojn. Jubilante ili kon-
-
-dukis for de Jezerka la junan princinon, florkronitan, pro
+La malnova bosko eksonis ĝoja kriado de ĉiuj kaj ilia vokado atingis ĝis rivero en sombrajn arbarojn. Jubilante ili kondukis for de Jezerka la junan princinon, florkronitan, pro
 
 emocio ruĝiĝantan, al sankta Vyôehrad. ĉe la flanko paŝis.
 
@@ -851,9 +807,7 @@ lante, seriozpaŝe, kun la iom klinita kapo, enpensa, aŭ ŝi staris, kun la ĉa
 
 silenta brileto de steloj aŭ de la luno.
 
-ĉi tien ŝi foje alkondukis fratinon Kazi, kiu alrajdis sur rapidpaŝa ĉevalo el Kazi-Kastelo por ŝin viziti. La ĝardeno, ga-
-
-zono kaj vojetoj kuŝis jam en ombro, nur arbosuproj, murego
+ĉi tien ŝi foje alkondukis fratinon Kazi, kiu alrajdis sur rapidpaŝa ĉevalo el Kazi-Kastelo por ŝin viziti. La ĝardeno, gazono kaj vojetoj kuŝis jam en ombro, nur arbosuproj, murego
 
 el potenca trabaro kaj altaj trabokonstruaĵoj fone ĉirkaŭe, de
 
@@ -861,13 +815,9 @@ pluvoj kaj glacipluvoj malheliĝintaj, estis inunde surverŝataj
 
 de la lastaj radioj. La suno jam subiris en la sombrajn arbarojn inunditajn de blueta vaporo sur altaĵoj post Vultavo. En
 
-trankvilon kaj silenton de ĉi tiu momento eksonis ĉe pordego subita muĝado. i e˛is ĝis la ĝardeno de la princino, kla-
+trankvilon kaj silenton de ĉi tiu momento eksonis ĉe pordego subita muĝado. i e˛is ĝis la ĝardeno de la princino, klariĝis kaj potenciĝis. La kriado el la viraj gorĝoj proksimiĝis
 
-riĝis kaj potenciĝis. La kriado el la viraj gorĝoj proksimiĝis
-
-kiel impeta tempesto. El miksaĵo de fortaj malproksimen sonantaj voĉoj intensiĝis jubilo, kaj tiam iu ektrumpetis per kor-
-
-no. Signo de venko brusonis el la korno kaj portiĝis tra la vasta kastelo kun ĝoja kriado.
+kiel impeta tempesto. El miksaĵo de fortaj malproksimen sonantaj voĉoj intensiĝis jubilo, kaj tiam iu ektrumpetis per korno. Signo de venko brusonis el la korno kaj portiĝis tra la vasta kastelo kun ĝoja kriado.
 
 
 La fratinoj interrompitaj en la parolo ekhaltis, aŭskultis. Tiumomente alhastis kastelestro tute ekscitita kaj petis ilin, ke
@@ -937,9 +887,7 @@ tiu vireco, lia forto, braveco, sed tamen ŝia koro emociiĝis pro timo kaj ŝia
 
 ĝin ambaŭmane kaj atendis.
 
-La maljuna, forta ulego” momenton kuŝis sur la tero dissternite kvazaŭ en sveno. Sed jen ĝia ventro ekmovis sin, kre-
-
-sto de longaj haregoj surdorse hirtiĝis kiel kolhararo, okulblanko en ĝia nigra kapo ekfulmis. Abrupte ĝi saltleviĝis de
+La maljuna, forta ulego” momenton kuŝis sur la tero dissternite kvazaŭ en sveno. Sed jen ĝia ventro ekmovis sin, kresto de longaj haregoj surdorse hirtiĝis kiel kolhararo, okulblanko en ĝia nigra kapo ekfulmis. Abrupte ĝi saltleviĝis de
 
 la tero kaj sage kuregis rigardante nek dekstren nek maldekstren, kun dismalfermita faŭko, en kiu blankis akraj kaninoj,
 
@@ -982,10 +930,7 @@ la fortan ĉasiston kaj kun ĉiuj avide aŭskultis, kion Bivoj rakontis:
 
 ĉi tie kaŭzis, kaj ke ĉiuj ĝin timis. Tra valo ĉirkaŭ la Moneda
 
-Monto jam neniu volis iri. Tie ĝi restadis, solece, tie ĝi kuŝadis, tie ĝi ĉiun kontraŭis, tie ĝi disŝiris tiom da homoj kaj ĉevaloj kaj hundojn sennombrajn. Mi elspionis, kie ĝi enkuŝeji-
-
-
-ĝas, kaj malhelan marĉon sub maljunaj fagoj. En tiu ĝi vadis
+Monto jam neniu volis iri. Tie ĝi restadis, solece, tie ĝi kuŝadis, tie ĝi ĉiun kontraŭis, tie ĝi disŝiris tiom da homoj kaj ĉevaloj kaj hundojn sennombrajn. Mi elspionis, kie ĝi enkuŝejiĝas, kaj malhelan marĉon sub maljunaj fagoj. En tiu ĝi vadis
 
 tagmeze kaj kuŝetendiĝadis. Poste, kiam kuloj ĝin ege turmentis, ĝi gratfrotis sin je fagotrunkoj kaj eliradis por furaĝo en kampojn aŭdace kaj certe. Homon ĝi ne evitis, neniun,
 
@@ -1053,9 +998,7 @@ fenestroj de malfermitaj ŝutroj lumo de la somera longa krepusko. En ĝi aperis
 
 pordo el la duonlumo post la kolonoj. Junulino el ŝia sekvantaro portis post ili ion sur tanita felo; kiam poste laŭ ordono
 
-de Libuŝa ŝi dispakis ligaĵon sur la tablo, ekbrilis tie bela vira zono. i estis larĝa, per ruĝaj rimenetoj orname brodita, arĝenta, per etaj najloj tute garnita, kvazaŭ forĝita, kun bron-
-
-zaj konveksaĵoj kaj brilanta ĉeneto. Tiu tintis kontraŭ la superba forĝaĵo, ĉiam kiam nur oni movis la zonon.
+de Libuŝa ŝi dispakis ligaĵon sur la tablo, ekbrilis tie bela vira zono. i estis larĝa, per ruĝaj rimenetoj orname brodita, arĝenta, per etaj najloj tute garnita, kvazaŭ forĝita, kun bronzaj konveksaĵoj kaj brilanta ĉeneto. Tiu tintis kontraŭ la superba forĝaĵo, ĉiam kiam nur oni movis la zonon.
 
 La juna princino donis ĝin al Bivoj, ke li prenu ĝin rekompence, ke ĝi estas el trezoro de ŝia patro, ke fratino Kazi mem
 
@@ -1138,9 +1081,7 @@ densbarba, morna kiel nubo, abruptis lian parolon. Akre kaj
 
 kurte postulis kaj volis, ke okazu laŭ lia volo, kaj ne atentis, ke estiĝus maljustaĵo al lia najbaro.
 
-Kiam Libuŝa aŭskultis tiun kaj la alian kaj pripensis la konflikton, kiam poste ŝi anoncis al la ĉefa familiarestro sian decidon kaj kiam la maljunuloj, prikonsiderinte inter si la konflik-
-
-ton kaj la verdikton, konsentis, anoncis la princino, kion ŝi
+Kiam Libuŝa aŭskultis tiun kaj la alian kaj pripensis la konflikton, kiam poste ŝi anoncis al la ĉefa familiarestro sian decidon kaj kiam la maljunuloj, prikonsiderinte inter si la konflikton kaj la verdikton, konsentis, anoncis la princino, kion ŝi
 
 trovis prava: ke al la pli june okazas maljustaĵo, ke liaj estas la agroj kaj kamplimoj.
 
@@ -1162,9 +1103,7 @@ parolo salivis sian mentonon. Honto al ni! Kie, en kiu ajn gento, kie aliloke re
 
 ĉiuj ĉirkaŭe konsterniĝis pro tia sovaĝa parolo. Hontoruĝo
 
-kovris la vangojn de la princino kaj ŝian koron emociis la mava honorofendo kaj aflikto pro tia maldankemo. Sed la mal-
-
-honoranton ŝi pardonis. Al li ŝi ne respondis. La oldulojn, la
+kovris la vangojn de la princino kaj ŝian koron emociis la mava honorofendo kaj aflikto pro tia maldankemo. Sed la malhonoranton ŝi pardonis. Al li ŝi ne respondis. La oldulojn, la
 
 homamason fiksis ŝia ekscitita rigardo, kaj kiam neniu kriadmonis la senbridulon, kiam neniu aŭdigis sin, ŝi ekparolis al
 
@@ -1185,17 +1124,13 @@ elektos, tiun mi havos kiel edzon.”
 
 Tiel parolinte ŝi foriris el la korto en la kastelon kaj sendis
 
-tuj rajdkurierojn al Kazi-kastelo kaj Teta-kastelo por siaj fratinoj. Poste ŝi mem foriris en ĉarman ĝardenon en la plej mal-
-
-antaŭan angulon, malhelan pro densa vepro kaj branĉriĉaj
+tuj rajdkurierojn al Kazi-kastelo kaj Teta-kastelo por siaj fratinoj. Poste ŝi mem foriris en ĉarman ĝardenon en la plej malantaŭan angulon, malhelan pro densa vepro kaj branĉriĉaj
 
 tilioj al sankta loko, kien neniu darfis enpaŝi escepte ŝin kaj
 
 ŝiajn fratinojn.
 
-Tie en ombro de tilioj staris sur lignaj kolonoj tegmenteto el plataj ŝtonoj, verdaj de sedo kaj musko. Sub ĉi tiu teg-
-
-mento tralumetis per senintensa brilo arĝenta kapo kun ora
+Tie en ombro de tilioj staris sur lignaj kolonoj tegmenteto el plataj ŝtonoj, verdaj de sedo kaj musko. Sub ĉi tiu tegmento tralumetis per senintensa brilo arĝenta kapo kun ora
 
 barbo de ligna idolo, staranta sur ŝtonego krude ĉirkaŭhakita. Tiun idolon oni nomis dio kaj donis al ĝi nomon Peruno.
 
@@ -1219,14 +1154,9 @@ enirejo kaj atendis.
 
 Kion Libuŝa al la fratinoj diris aŭ konfesis, pri kio ĉiuj tri
 
-per profeta spirito pridonacitaj traktia ĉe Perun-idolo, pri kio ili konsiliĝis, eksciis neniu. La somera nokto estis jam finiĝanta, la ĉielo paliĝis kaj post la kastelo, post ĝiaj trabo-konstruaĵoj, bastionoj kaj arboj trabrilis strio da plumbviola ma-
+per profeta spirito pridonacitaj traktia ĉe Perun-idolo, pri kio ili konsiliĝis, eksciis neniu. La somera nokto estis jam finiĝanta, la ĉielo paliĝis kaj post la kastelo, post ĝiaj trabo-konstruaĵoj, bastionoj kaj arboj trabrilis strio da plumbviola mateniĝo.
 
-teniĝo.
-
-En tiu momento, kiam blovis jam malvarmo de la komenciĝanta tagiĝo, la filinoj de Krok estis revenantaj el la ĝarde-
-
-
-no. Meze de siaj fratinoj vualitaj, Libuŝa kun la blankega
+En tiu momento, kiam blovis jam malvarmo de la komenciĝanta tagiĝo, la filinoj de Krok estis revenantaj el la ĝardeno. Meze de siaj fratinoj vualitaj, Libuŝa kun la blankega
 
 diademo ĉirkaŭ la frunto, pli trankvila, kun rigardo antaŭ sin
 
@@ -1237,9 +1167,7 @@ kolonoj de korbelo, ankoraŭ tute en ombroj de la matena krepusko.
 
 Tuj post la mateniĝo elsendis Libuŝa senditojn por kunvenigi ĝeneralan parlamenton, por ke kunvenu la tuta nacio.
 
-Kiam estis post la ĉefa rikolto kaj venis la destinita tago, alveturis kaj kunvenis multe da viroj el ĉiuj gentoj, familiares-
-
-troj kaj multaj gentanoj, maljunaj, junaj, surĉevale, piede, en
+Kiam estis post la ĉefa rikolto kaj venis la destinita tago, alveturis kaj kunvenis multe da viroj el ĉiuj gentoj, familiarestroj kaj multaj gentanoj, maljunaj, junaj, surĉevale, piede, en
 
 ĉapoj, jupoj kaj manteloj; sed ankaŭ armitaj, en kaskoj, kun
 
@@ -1259,9 +1187,7 @@ En pluraj domoj de la ampleksa subkastela domaro, kie oni
 
 faradis ornamitajn selojn, bridojn, piedingojn kaj spronojn,
 
-armilojn kaj ŝildojn, ĉerande kaj transverse forĝitajn per nigra fero, aŭ per punce brilanta kupro, ne estis sufiĉe da rifu-
-
-ĝejoj por la alvenintaj gastoj. Iliaj ĉevaloj staris alligitaj apud
+armilojn kaj ŝildojn, ĉerande kaj transverse forĝitajn per nigra fero, aŭ per punce brilanta kupro, ne estis sufiĉe da rifuĝejoj por la alvenintaj gastoj. Iliaj ĉevaloj staris alligitaj apud
 
 
 bariloj aŭ sub ŝirmo de arboj. Brue estis en la subkastela domaro, brue sur bordo de rivero. Konatoj kaj parencoj gaje sin
@@ -1270,13 +1196,9 @@ bonvenigis, pri agroj kaj ĉaso, armiloj kaj bataletoj parolis,
 
 sed plej multe pri la konflikto inter la du vladikoj, pri la verdikto de Libuŝa kaj kio nun estos, kaj kiun elekti kiel vojevodon.
 
-Kiam proksimiĝis tempo de la parlamento, kiam desur bastionoj kaj fostodomoj oni laŭte trumpetis, amasvenis la vi-
+Kiam proksimiĝis tempo de la parlamento, kiam desur bastionoj kaj fostodomoj oni laŭte trumpetis, amasvenis la viroj supren al Vyôehrad en granda fluo, kiu por tempeto haltis antaŭ la ĉefa pordego inter du fostokonstruejoj. Tie ĉiu
 
-roj supren al Vyôehrad en granda fluo, kiu por tempeto haltis antaŭ la ĉefa pordego inter du fostokonstruejoj. Tie ĉiu
-
-levis la kapon kaj miregante rigardis la grandegan apran kapon sur la trabo alnajlitan. Ili montris ĝin al si, kaj nomon de Bivoj eldiris tie ĉiu kun laŭdo kaj admiro. Kaj plue la fluo ruli-
-
-ĝis, tra alta pordego, ĝis ĝi haltis sur vasta korto antaŭ la prin-cina trono. Apud ĝi estis du honoraj seĝoj, unu dekstre, la alia maldekstre; sur tiujn sidigis sin Kazi kaj Teta ĉe flanko de
+levis la kapon kaj miregante rigardis la grandegan apran kapon sur la trabo alnajlitan. Ili montris ĝin al si, kaj nomon de Bivoj eldiris tie ĉiu kun laŭdo kaj admiro. Kaj plue la fluo ruliĝis, tra alta pordego, ĝis ĝi haltis sur vasta korto antaŭ la prin-cina trono. Apud ĝi estis du honoraj seĝoj, unu dekstre, la alia maldekstre; sur tiujn sidigis sin Kazi kaj Teta ĉe flanko de
 
 Libuŝa.
 
@@ -1342,15 +1264,11 @@ gentoj, kiuj estis prezentontaj al la viro en Stadice, pri kio
 
 decidiĝis la popolo kaj la princino, ekparolis Libuŝa al ili:
 
-”La vojon vi ne serĉos, nek demandos. Mia ĉevalo kondukos vin; ne hezitu rajdi post ĝin. Tiu alkondukos vin kaj rek-
-
-ondukos tra la ĝusta vojo. Antaŭ kiu homo ĝi haltos kaj ekhenos, li estas tiu, pri kiu mi parolis. Nur tiam vi ekkredos al mi, kiam vi ekvidos vian vojevodon manĝi sur fera tablo.”
+”La vojon vi ne serĉos, nek demandos. Mia ĉevalo kondukos vin; ne hezitu rajdi post ĝin. Tiu alkondukos vin kaj rekondukos tra la ĝusta vojo. Antaŭ kiu homo ĝi haltos kaj ekhenos, li estas tiu, pri kiu mi parolis. Nur tiam vi ekkredos al mi, kiam vi ekvidos vian vojevodon manĝi sur fera tablo.”
 
 Kiam Libuŝa mangestis, estis elkondukita ŝia rajdĉevalo. La
 
-blanka ĉevalo havis larĝan kolon, desur kiu dense pendis longa kolhararo. i havis ornamitan selon, sub la selo vilan te-
-
-gumenton, kaj larĝaj brustrimenoj brilis per bronzaj diskoj
+blanka ĉevalo havis larĝan kolon, desur kiu dense pendis longa kolhararo. i havis ornamitan selon, sub la selo vilan tegumenton, kaj larĝaj brustrimenoj brilis per bronzaj diskoj
 
 kaj konveksaĵoj.
 
@@ -1397,15 +1315,11 @@ jungitajn mikskolorajn bovojn. Unu el ili havis la kapon blankan, la alia estis 
 
 la postajn krurojn ĝi havis kiel neĝon. Ili rajdis al la plugisto tra larĝa kamplimo kaj kiam ili alproksimiĝis al li, haltis la
 
-ĉevalo de la princino, poste subite ĝi kalcitris, baŭmis, henante pro ĝojo. Kaj poste denove ĝi ekstaris sur la antaŭaj kru-
-
-roj, mallevis la kapon antaŭ la juna plugisto, kiu fiksis la plugilon kaj haltigis la bovojn.
+ĉevalo de la princino, poste subite ĝi kalcitris, baŭmis, henante pro ĝojo. Kaj poste denove ĝi ekstaris sur la antaŭaj kruroj, mallevis la kapon antaŭ la juna plugisto, kiu fiksis la plugilon kaj haltigis la bovojn.
 
 La vladikoj prenis desur la blankĉevalo la princan robon:
 
-longan jupon, borderitan de rara pelto, multekostan kaj belegan mantelon kaj kovrilojn, alpaŝis al Pĝemysl, kaj profun-
-
-de kliniĝante, salutis lin.
+longan jupon, borderitan de rara pelto, multekostan kaj belegan mantelon kaj kovrilojn, alpaŝis al Pĝemysl, kaj profunde kliniĝante, salutis lin.
 
 ”Viro feliĉega, princo al ni de dioj destinita, estu salutata
 
@@ -1474,18 +1388,14 @@ Poste la senditoj demandis lin, kial ne sur la kamplimo, sed
 
 sur la fero li manĝas.
 
-”Tial mi manĝas sur la fera tablo,” rediris la elektita princo, por ke vi sciu, ke mia gento fere regos. Sed la feron esti-
-
-mu! Per ĝi en tempo de paco la agrojn plugu, en tempo malbona gardu vin per ĝi kontraŭ malamiko! Dum ĉe˛oj havos
+”Tial mi manĝas sur la fera tablo,” rediris la elektita princo, por ke vi sciu, ke mia gento fere regos. Sed la feron estimu! Per ĝi en tempo de paco la agrojn plugu, en tempo malbona gardu vin per ĝi kontraŭ malamiko! Dum ĉe˛oj havos
 
 tian tablon, ili venkos siajn malamikojn. Kiam fremduloj forprenos de ili tiun tablon, ĉe˛oj perdos sian liberon!”
 
 
 Tion dirinte, li leviĝis kaj iris kun la senditoj en la vilaĝon
 
-adiaŭi sian genton nun tiom honoritan kaj superigitan. Vestita en la princan robon kun briletanta zono, ŝuita per prin-
-
-caj ŝuoj, li eksidis sur la blankĉevalon, kiu sub li denove gaje ekhenis. Kiam dumvoje la vladikoj demandis Pĝemyslon, kial
+adiaŭi sian genton nun tiom honoritan kaj superigitan. Vestita en la princan robon kun briletanta zono, ŝuita per princaj ŝuoj, li eksidis sur la blankĉevalon, kiu sub li denove gaje ekhenis. Kiam dumvoje la vladikoj demandis Pĝemyslon, kial
 
 li kunprenis la bastosakon kaj ŝuojn el la tilia basto, li respondis:
 
@@ -1534,9 +1444,7 @@ dumtage; solenis ĝin longe nokte dum fajrolumo kaj peĉtorĉoj.
 
 Kaj kiam la fajroj estingiĝis kaj super la arbaroj ruĝiĝis jam
 
-la matena aŭroro, ankoraŭ Vyôehrad sonis, ankoraŭ la subkastela domaro sonis per brua gajo kaj la matena vento por-
-
-tis ĝian e˛on trans la riveron al la sombraj arbaroj dronantaj
+la matena aŭroro, ankoraŭ Vyôehrad sonis, ankoraŭ la subkastela domaro sonis per brua gajo kaj la matena vento portis ĝian e˛on trans la riveron al la sombraj arbaroj dronantaj
 
 en la blanketa nebulo.
 
@@ -1590,13 +1498,9 @@ sankta loko sub maljunaj arboj, kie brilis la arĝenta kapo de
 
 morna Peruno. Tie printempe, dum somero ili sidadis solaj en
 
-seriozaj paroloj. Ankaŭ en krepuska sankta bosko super Jezerka ofte ili restadis, tie, kie Libuŝa dum la senedzeco resta-
+seriozaj paroloj. Ankaŭ en krepuska sankta bosko super Jezerka ofte ili restadis, tie, kie Libuŝa dum la senedzeco restadis kun siaj junulinoj, kie ŝi banadis sin, kie ŝiaj knabinoj ŝian belan hararon diskombadis kaj ravajn kantojn kantadis.
 
-dis kun siaj junulinoj, kie ŝi banadis sin, kie ŝiaj knabinoj ŝian belan hararon diskombadis kaj ravajn kantojn kantadis.
-
-Nun tie kun la edzo ŝi pensis pri ordo kaj rajto. Tiam Pĝemysl ordonis plurajn leĝojn, per kiuj li disciplinigis la mal-
-
-moderan popolon kaj per kiuj poste direktiĝis liaj posteuloj
+Nun tie kun la edzo ŝi pensis pri ordo kaj rajto. Tiam Pĝemysl ordonis plurajn leĝojn, per kiuj li disciplinigis la malmoderan popolon kaj per kiuj poste direktiĝis liaj posteuloj
 
 * Lupa Pordego, monteto post Sankta Apolonio. Vasta altaĵo sur la dekstra bordo”, parto de la nuntempa Nova Urbo.
 
@@ -1621,13 +1525,9 @@ super valo sur vasta altaĵo de la dekstra bordo.
 
 ”Kia dezertejo estis ĉi tie. Arbaro kaj arbaro, kiel tie!” kaj
 
-li mansvingis al okcidento, al arbarriĉaj montetoj trans la rivero, brilantaj en la suno. El la brilanta surfaco leviĝis insu-
+li mansvingis al okcidento, al arbarriĉaj montetoj trans la rivero, brilantaj en la suno. El la brilanta surfaco leviĝis insuloj sovaĝe plektokreskitaj, amasego da arboj kaj densa arbetaĵaro. Birdoj svarme rondflugis super ili kaj el la nigraj om-
 
-loj sovaĝe plektokreskitaj, amasego da arboj kaj densa arbetaĵaro. Birdoj svarme rondflugis super ili kaj el la nigraj om-
-
-broj sub la arboj ĉe bordo, kie desur trunkoj kaj arbedoj balancis sovaĝa lupolo, bruis tra kanejo kaosa kriĉado de l’ak-
-
-vobirdaro.
+broj sub la arboj ĉe bordo, kie desur trunkoj kaj arbedoj balancis sovaĝa lupolo, bruis tra kanejo kaosa kriĉado de l’akvobirdaro.
 
 ĉiuj sur la roko de Vyôehrad alfiksis la okulojn tien, kien la
 
@@ -1689,18 +1589,14 @@ kaj trovinte tie viron ĉe la laboro, kiel Libuŝa vidis kaj diris,
 
 komencis surloke konstrui kastelon. Ili konstruis, fnstruis, fortike ĝin ĉirkaŭbaris, plej multe kontraŭ okcidento al
 
-Strahov-arbaro, ĉar de tie la kastelo estis plej alirebla. Profundan fosaĵon kaj altan remparon ili tie faris, sur la rempa-
-
-ro ĉarpent-bastionon, en ĝi kaj super pordego altajn fostofortikaĵojn. En iliajn murojn ili enbatis lignajn kejlojn kaj poste per argilo miksita kun pajlo ilin stukis. Tiel la fostokonstruaĵojn ili konglomeris, por ke ili estu pli sekuraj kontraŭ fajro kaj kontraŭ bruligaj pafaĵoj.
+Strahov-arbaro, ĉar de tie la kastelo estis plej alirebla. Profundan fosaĵon kaj altan remparon ili tie faris, sur la remparo ĉarpent-bastionon, en ĝi kaj super pordego altajn fostofortikaĵojn. En iliajn murojn ili enbatis lignajn kejlojn kaj poste per argilo miksita kun pajlo ilin stukis. Tiel la fostokonstruaĵojn ili konglomeris, por ke ili estu pli sekuraj kontraŭ fajro kaj kontraŭ bruligaj pafaĵoj.
 
 Kaj la kastelo nomata Prago estis tre fortika kaj regis krom
 
 Vyôehrad al la tuta ĉeą lando.
 
 
-Okazis, ke al Vyôehrad venis vladikoj de kelkaj gentoj kaj pluraj familiestroj, famaj inter ĉiuj gentoj kaj ekparolis al Pĝe-
-
-mysl:
+Okazis, ke al Vyôehrad venis vladikoj de kelkaj gentoj kaj pluraj familiestroj, famaj inter ĉiuj gentoj kaj ekparolis al Pĝemysl:
 
 ”Princo, da ĉio ni havas sufiĉe kaj abunde, da gregoj kaj
 
@@ -1850,10 +1746,7 @@ poste triste ekparolis per voĉo pro aflikto obtuza:
 
 En ili vilaĝoj, kasteloj, grandaj konstruaĵoj; kaj ĉio pereas, ho, pereas! —
 
-Kaj en la lumo de la brulegoj sanga batalo — sangaj bataloj. Kaj bataloj! Palegaj korpoj, plenaj de vundoj, sangoj. Fra-
-
-
-ton mortigas, kaj fremduloj tretas ilian nukon! Mi vidas ĉies
+Kaj en la lumo de la brulegoj sanga batalo — sangaj bataloj. Kaj bataloj! Palegaj korpoj, plenaj de vundoj, sangoj. Fraton mortigas, kaj fremduloj tretas ilian nukon! Mi vidas ĉies
 
 mizeron, humiligon, pezan punon.”
 
@@ -1922,9 +1815,7 @@ kunvenintaj sur la vasta korto, princino majesta por ĉiuj, kun
 
 sankta kvieto sur la palaj vangoj; ŝia vido rigardis jam al eter-no.
 
-Al ĉiuj ŝi anoncis, ke ŝia sorto pleniĝas, ke ŝi vidas ilin ĉi tie lastfoje, lastfoje parolas al ili. Poste ĉiujn ŝi petis, ke ili konservu fidelecon al Pĝemysl, ilia princo, kaj al ŝia filo konfidon kaj obeon. ĉiu ĉirkaŭe emocie aŭskultis kaj tristo kaptis ĉiu-jn kaj poste ankaŭ larmoj malklarigis vidon al plenbarbaj viroj, kiam Libuŝa petis sian edzon, ke ĉiam li havu por ili in-
-
-dulgon kaj kiam poste aletendinte la manojn ĉiujn ŝi benis.
+Al ĉiuj ŝi anoncis, ke ŝia sorto pleniĝas, ke ŝi vidas ilin ĉi tie lastfoje, lastfoje parolas al ili. Poste ĉiujn ŝi petis, ke ili konservu fidelecon al Pĝemysl, ilia princo, kaj al ŝia filo konfidon kaj obeon. ĉiu ĉirkaŭe emocie aŭskultis kaj tristo kaptis ĉiu-jn kaj poste ankaŭ larmoj malklarigis vidon al plenbarbaj viroj, kiam Libuŝa petis sian edzon, ke ĉiam li havu por ili indulgon kaj kiam poste aletendinte la manojn ĉiujn ŝi benis.
 
 Reveninte en sian kameron, ŝi kuŝiĝis sur la tero, ĉies patrino, kaj mortis. Kaj ploris pro ŝi edzo ŝia kaj la filo, ploris la junulinoj kaj ĉiuj homoj kun granda ploro, kaj ili portis kaj
 
@@ -1933,9 +1824,7 @@ forbruligis ŝian korpon, kaj la cindron enterigis, farinte super ŝia tombo gra
 Kie estas elfosita la tombo, neniu certe scias. La maljunaj
 
 
-diras, ke en ŝia kasteleto en Libuôín kaj ankaŭ ekzistas malnova mito, ke en kastelo de Libice, ne malproksime al mist-
-
-era arbarmonteto, plena de raraj vegetaloj kaj drogherboj.
+diras, ke en ŝia kasteleto en Libuôín kaj ankaŭ ekzistas malnova mito, ke en kastelo de Libice, ne malproksime al mistera arbarmonteto, plena de raraj vegetaloj kaj drogherboj.
 
 
 Trezoro de Libuŝa ankaŭ post ŝia morto restis en la roka kaŝejo tiel, kiel ŝi montris ĝin al sia edzo. Pĝemysl ne tuŝis ĝin,
@@ -1983,9 +1872,7 @@ LA JUNULINA MILITO
 
 Kiam Libuŝa foriris transmonden, rimarkis junulinoj el ŝia
 
-sekvantaro, ke ne plu ili ĝuas tian respekton, kian ili havis dum vivo de sia mastrino. Tion peze ili toleris, amare re-
-
-memoradis tempojn, kiam ilia princino solsola regis al la lando kaj ĉiuj viroj, kaj ilian koleron incitis, kiam unu el viroj
+sekvantaro, ke ne plu ili ĝuas tian respekton, kian ili havis dum vivo de sia mastrino. Tion peze ili toleris, amare rememoradis tempojn, kiam ilia princino solsola regis al la lando kaj ĉiuj viroj, kaj ilian koleron incitis, kiam unu el viroj
 
 moke diris al ili:
 
@@ -1993,9 +1880,7 @@ moke diris al ili:
 
 is la kaŝata kolero ekflagris kiel akuta flamo. Pro sopiro
 
-regi kaj venĝi ekkaptis la junulinoj glavon kaj pafarkon, kaj ne konsiderante la fortojn, komencis senkompatan batalon kontraŭ ĉiuj viroj. ĉion gvidis Vlasta, iam la plej ĉefa en la sekvantaro de Libuŝa. Tiu la unua defiis al batalo, la unua ekpre-
-
-nis armilon, ĉiujn kunigis kaj igis konstrui fortikan burgon.
+regi kaj venĝi ekkaptis la junulinoj glavon kaj pafarkon, kaj ne konsiderante la fortojn, komencis senkompatan batalon kontraŭ ĉiuj viroj. ĉion gvidis Vlasta, iam la plej ĉefa en la sekvantaro de Libuŝa. Tiu la unua defiis al batalo, la unua ekprenis armilon, ĉiujn kunigis kaj igis konstrui fortikan burgon.
 
 Tiun burgon ili konstruis al si kiel rifuĝejon trans rivero
 
@@ -2047,9 +1932,7 @@ observu ilian signon. Per tiu vizio mi avertas vin, aŭdu mian
 parolon kaj ne konsideru ĝin leĝere!”
 
 
-Dume la junulinoj en Dêvín preparadis sin por batalo kontraŭ viroj. Voĉon de la sango ili sufokis kaj senkore, senkom-
-
-pate anoncis al fratoj kaj patroj:
+Dume la junulinoj en Dêvín preparadis sin por batalo kontraŭ viroj. Voĉon de la sango ili sufokis kaj senkore, senkompate anoncis al fratoj kaj patroj:
 
 ”Jam nenio ni estas por vi kaj ne estos. ĉiu zorgu pri si
 
@@ -2096,9 +1979,7 @@ batalon, kaj frunte de ĉiuj, tuj post Vlasta: Mlada, Svatava,
 
 Hodka, Radka kaj Âastava.
 
-Sagoj de la batalantinoj superŝutis la virojn kiel subita neĝblovado. Kaj jam ili ne emis moki. Sangante, ili faladis ne spo-
-
-rade, sed en tutaj vicoj, kaj antaŭ ol ili rekonsciiĝis, enpuaŝiĝis inter ilin la batalantinoj sur ĉevaloj kaj pikis ilin kaj glavis ilian kunfuzan amason.
+Sagoj de la batalantinoj superŝutis la virojn kiel subita neĝblovado. Kaj jam ili ne emis moki. Sangante, ili faladis ne sporade, sed en tutaj vicoj, kaj antaŭ ol ili rekonsciiĝis, enpuaŝiĝis inter ilin la batalantinoj sur ĉevaloj kaj pikis ilin kaj glavis ilian kunfuzan amason.
 
 La batalo ne daŭris longe. Tricent sangantaj viroj falis teren. La ceteraj komencis fuĝi. Nemalproksima densa, nigra
 
@@ -2172,9 +2053,7 @@ vokado.
 
 Ctirad haltis, kaj ĉiuj aŭskultis kun mirego. La lamentado
 
-sonis de negranda distanco post roko; poste subite ĝi silentiĝis. Tiumomente leviĝis super Ctirad korvo kaj ĉirkaŭflu-
-
-gante super li, ekgrakis per sia raŭka voĉo. Nek vladiko, nek
+sonis de negranda distanco post roko; poste subite ĝi silentiĝis. Tiumomente leviĝis super Ctirad korvo kaj ĉirkaŭflugante super li, ekgrakis per sia raŭka voĉo. Nek vladiko, nek
 
 iu alia el lia sekvantaro, rimarkis la nigran birdon, la avertan signon. Ili ekiris post la homan voĉon. Kiam ili ĉirkaŭrajdis la rokon, pretervole ili haltigis ĉevalojn. Miriga estis, kion ili
 
@@ -2186,9 +2065,7 @@ ruĝis jam frukto, verdis senarbejo en plenlumo, plena de airo
 
 kaj de ruĝa salikario. Maljuna kverko staris ĉe rando de la
 
-roko kaj sub la kverko kuŝis junulino firme alligita per ŝnuro al trunko. ŝi silentiĝis lacega de vokado, aflikto, kaj la kapon ŝi havis klinitan. Haroj duone malbuklitaj falis al ŝiaj ŝu-
-
-ltroj, trans kiuj pendis sur rimeno ĉaskorno. Sed kiam hufosono tuŝis ŝian aŭdon, ŝi levis la kapon kaj denove vokis, pe-
+roko kaj sub la kverko kuŝis junulino firme alligita per ŝnuro al trunko. ŝi silentiĝis lacega de vokado, aflikto, kaj la kapon ŝi havis klinitan. Haroj duone malbuklitaj falis al ŝiaj ŝultroj, trans kiuj pendis sur rimeno ĉaskorno. Sed kiam hufosono tuŝis ŝian aŭdon, ŝi levis la kapon kaj denove vokis, pe-
 
 tegante la virojn, ke ili malligu ŝin, liberigu kaj ŝmpatu.
 
@@ -2219,17 +2096,11 @@ liberiginte ŝin, ne lasu ŝin ĉi tie, prenu ŝin al la patro, antaŭ ol denove
 
 Ctirad, eksidinte apud ŝin, konsolis ŝin, ke li faros tiel, kaj
 
-prezentis al ŝi la botelon, por ke ŝi fortiĝu post timo kaj sufero. ŝi trinkis kaj ankaŭ lin igis trinki. Dume liaj kunuloj de-
+prezentis al ŝi la botelon, por ke ŝi fortiĝu post timo kaj sufero. ŝi trinkis kaj ankaŭ lin igis trinki. Dume liaj kunuloj deĉevaliĝis, alligis la ĉevalojn iom flanke, kaj mem kuŝiĝis apud
 
-ĉevaliĝis, alligis la ĉevalojn iom flanke, kaj mem kuŝiĝis apud
+ilin en ombro, por refreŝiĝi. Estis tagmeza tempo. Trapenetra bonodoro de pinioj kaj de timianetoj kaj de floroj el senarbejo blovis kun varmega spiro de tremetanta aero. Nenio
 
-ilin en ombro, por refreŝiĝi. Estis tagmeza tempo. Trapenetra bonodoro de pinioj kaj de timianetoj kaj de floroj el sen-
-
-arbejo blovis kun varmega spiro de tremetanta aero. Nenio
-
-moviĝis, apenaŭ nur papilio preterpasis la priradiatan senarbejon. Palpebroj de la gentanaj viroj fermiĝemis kaj ili dorme-
-
-mis.
+moviĝis, apenaŭ nur papilio preterpasis la priradiatan senarbejon. Palpebroj de la gentanaj viroj fermiĝemis kaj ili dormemis.
 
 Sed ilia vladiko vigle aŭskultis parolon de la rava Ôárka, al
 
@@ -2274,9 +2145,7 @@ lin tiel turmentmortigis.
 
 Tiu sciigo disflugis tra la tuta ĉirkaŭaĵo, tra ĉiuj regionoj.
 
-Kaj de ĉiuj flankoj rapidis viroj plenarmitaj al Vyôehrad, indignitaj, furiozantaj pro la junulina kolero, kaj petis Pĝemys-
-
-lon, ke li gvidu ilin, ke ili devas venĝi, ke jam en ĉio ili obeos lin. Sed multaj eĉ ne ĝisatendis liajn ordonojn, kaj mem are
+Kaj de ĉiuj flankoj rapidis viroj plenarmitaj al Vyôehrad, indignitaj, furiozantaj pro la junulina kolero, kaj petis Pĝemyslon, ke li gvidu ilin, ke ili devas venĝi, ke jam en ĉio ili obeos lin. Sed multaj eĉ ne ĝisatendis liajn ordonojn, kaj mem are
 
 
 galopis al Dêvín kaj mortigadis junulinojn survoje. Multajn
@@ -2319,9 +2188,7 @@ Samtempe kun ili trapuŝiĝis tien ankaŭ la viroj, samtempe kun ili sur ponton 
 
 ĉio perdita kaj fino de la virina forto kaj kuraĝo! Jam glavojn
 
-ili forĵetadis, jam denove virinece ploris, jam denove ili ekkonadis fratojn kaj parencojn, antaŭ ili genuiĝis, kun manplek-
-
-titaj manoj malĝojege kaj kaĵole petis…
+ili forĵetadis, jam denove virinece ploris, jam denove ili ekkonadis fratojn kaj parencojn, antaŭ ili genuiĝis, kun manplektitaj manoj malĝojege kaj kaĵole petis…
 
 Sed la viroj venĝis Ctiradon kaj ĉiujn falintajn aŭ per ruzo
 
@@ -2365,9 +2232,7 @@ Dum regado de Kĝesomysl oni zorgis multe pli pri montoj
 
 ol pri plugado kaj gregoj. Multegaj ekiris por serĉi metalojn
 
-en profundoj de la tero; ankaŭ en riveretoj el sablo oni flulavis oron, kiun ĉie sufiĉe oni trovadis. ĉefe en nordo de la lan-
-
-do. La vojevodo mem pleje atentis profetaĵojn de sia prapatrino. Multajn ministojn li sendis al montoj Jílová kaj Bĝezová, kiuj pli ol ĉiuj aliaj donadis multe da arĝento.
+en profundoj de la tero; ankaŭ en riveretoj el sablo oni flulavis oron, kiun ĉie sufiĉe oni trovadis. ĉefe en nordo de la lando. La vojevodo mem pleje atentis profetaĵojn de sia prapatrino. Multajn ministojn li sendis al montoj Jílová kaj Bĝezová, kiuj pli ol ĉiuj aliaj donadis multe da arĝento.
 
 De ĉiuj flankoj lavangis tien homoj por ekspluati ercojn;
 
@@ -2385,9 +2250,7 @@ familiarestroj peze toleris tion, malfaciligadis tion kaj plendis, ke la minejoj
 
 apartiĝas gentanoj de la gentoj kaj pereas la malnova ordo kaj
 
-disciplino. Pluraj foriris eĉ al la vojevodo en Vyôehrad; frunte de ili Horymír, vladiko el Neumêtely. Kaj ili petis Kĝeso-
-
-myslon, admonis lin, ke li pli ŝatu la panon ol arĝenton, ke li
+disciplino. Pluraj foriris eĉ al la vojevodo en Vyôehrad; frunte de ili Horymír, vladiko el Neumêtely. Kaj ili petis Kĝesomyslon, admonis lin, ke li pli ŝatu la panon ol arĝenton, ke li
 
 prefere igu dispeli la ministan popolon. Sed la princo, brilblindigita de la rara metalo, neglektis iliajn parolojn kaj la
 
@@ -2413,9 +2276,7 @@ kaj novaloj, kiuj nigris dum la rapida vesperiĝo.
 
 Estis nokto, kiam ili ekvidis Neumêtely, pajlotegmentojn
 
-de kabanoj nigrantaj inter arboj, altajn stakojn apud garbejoj kaj vilaĝan kasteleton en ronda remparo. Tiam ili obtuzi-
-
-gis paŝojn, kaj eksilentinte, ŝoviĝis kiel ruza, insida rabobesto al baraĵo. Sed pli frue, antaŭ ili, enkuris tien bona homo por
+de kabanoj nigrantaj inter arboj, altajn stakojn apud garbejoj kaj vilaĝan kasteleton en ronda remparo. Tiam ili obtuzigis paŝojn, kaj eksilentinte, ŝoviĝis kiel ruza, insida rabobesto al baraĵo. Sed pli frue, antaŭ ili, enkuris tien bona homo por
 
 anonci, kio okazas kaj estas preparata. Apenaŭ li vekis la vladikon, kaj jam ekbruegis el la mallumo sovaĝa kriado. Por
 
@@ -2435,9 +2296,7 @@ kapablis sekvi Ôemíkon, kiu galopante per saltegoj, malaperis en mallumo de la
 
 nigra erikejo, haltigis ĝin la bonega rajdanto.
 
-Ili saviĝis. Sed kiam la vladiko rerigardis, ekregis llero kaj bedaŭro. Li vidis brulegon; lia vilaĝo brulis. Ruĝa in-
-
-undo etendiĝis sur la sombra firmamento, ruĝis pli kaj pli kaj
+Ili saviĝis. Sed kiam la vladiko rerigardis, ekregis llero kaj bedaŭro. Li vidis brulegon; lia vilaĝo brulis. Ruĝa inundo etendiĝis sur la sombra firmamento, ruĝis pli kaj pli kaj
 
 vastiĝis torente.
 
@@ -2480,9 +2339,7 @@ ili Horymír sur sia fidela Ôemík.
 
 Apud minejoj Bĝezová neniu antaŭvidis ion malbonan. La
 
-ministoj tute certe opiniis, ke fuĝinta Horymír vagas tra la regiono, kaj ke estante senhelpa, nenion jam kuraĝos. Konten-
-
-taj, trankvile ili kuŝiĝis, eĉ ne zorgante pri la gardado. Nur
+ministoj tute certe opiniis, ke fuĝinta Horymír vagas tra la regiono, kaj ke estante senhelpa, nenion jam kuraĝos. Kontentaj, trankvile ili kuŝiĝis, eĉ ne zorgante pri la gardado. Nur
 
 malfrue nokte vekis ilin sufoka fumego kaj subita, blindiga
 
@@ -2551,9 +2408,7 @@ Kiam estis destinite tiel, ekparolis Horymír al la princo:
 
 ”Estimata princo, viaverdikte mi estas kondamnita; kaj ĉar
 
-mi ne povas resti vivanta, nur tion mi petas, ĝuigu al mi, antaŭ ol mi mortos, ke mi eksidu sur mia kara ĉevalo kaj mal-
-
-longan tempeton rajdu sur ĝi. Poste faru kun mi, kion ajn ci
+mi ne povas resti vivanta, nur tion mi petas, ĝuigu al mi, antaŭ ol mi mortos, ke mi eksidu sur mia kara ĉevalo kaj mallongan tempeton rajdu sur ĝi. Poste faru kun mi, kion ajn ci
 
 volas!”
 
@@ -2567,9 +2422,7 @@ al ĝi mallaŭte kaj Ôemík ekheninte, ĝoje stampis per la antaŭa
 
 piedo, ĝis pavimŝtonoj sonegis.
 
-Poste ĉiuj, la princo kun la plejaĝuloj kaj vladikoj sur elstaraĵo, kaj ministoj, gardistoj kaj la popolo malsupre sur la kor-
-
-to, ekmiris, kiam el la stalo ekimpetis en la spacon Ôemík,
+Poste ĉiuj, la princo kun la plejaĝuloj kaj vladikoj sur elstaraĵo, kaj ministoj, gardistoj kaj la popolo malsupre sur la korto, ekmiris, kiam el la stalo ekimpetis en la spacon Ôemík,
 
 kiun Horymír ĉe la buŝo kondukis. La blankĉevalo estis nigre
 
@@ -2604,9 +2457,7 @@ La blankĉevalo kun la rajdanto fulme pasis la ĉarpentaĵon,
 
 traflagris la aeron kiel birdo, la kolhararo sur la ĉevalo kaj la hararo de la rajdanto ekflagris, kaj jam fulmorapide, subite ili subiris, malaperis. —
 
-En la kastelo oni ekkriis pro mirego kaj konsterno. ĉiuj rapidegis sur la remparon rigardi, kien falegis la malespera raj-
-
-danto, kie frakasita, de sango inundita kuŝas ankaŭ lia Ôemík.
+En la kastelo oni ekkriis pro mirego kaj konsterno. ĉiuj rapidegis sur la remparon rigardi, kien falegis la malespera rajdanto, kie frakasita, de sango inundita kuŝas ankaŭ lia Ôemík.
 
 Oni rigardis desur la bastionoj kaj fostokonstruaĵoj kaj miregis, rigidis denove kaj pli, kaj kriis pro kolerego kaj ĝojo, laŭ tio, kie staris la ministoj aŭ kamparaj nobeloj, kaj montris al
 
@@ -2709,9 +2560,7 @@ morna Æivnáâ krutis super Vultavo.
 
 Kaj ili sieĝis Levë Hradec, de kiu poste ili volis ekataki eĉ
 
-la Pragan kastelon, kaj permesis al neniu el la kasteleto foriri, nek enlasi iun nutraĵo. En la kastelo estiĝis granda malsa-
-
-to, kiam la sieĝado tro daŭris. Jam ĉiujn brutojn ili buĉis kaj
+la Pragan kastelon, kaj permesis al neniu el la kasteleto foriri, nek enlasi iun nutraĵo. En la kastelo estiĝis granda malsato, kiam la sieĝado tro daŭris. Jam ĉiujn brutojn ili buĉis kaj
 
 rara estis manpleno da faruno kaj bona ĉiu osto.
 
@@ -2719,10 +2568,7 @@ Sopire ili rigardis desur remparoj kaj bastionoj kaj la okulojn senĉese turnis 
 
 Hradec trans Únêtice apud Lysolaj, trans vilaĝon de Holeŝidoj al plataĵo Letñany kaj al la Praga kastelo; tie la princo plej ŝate restadis. Sopire ili atendis lian armeon, kiu liberigus ilin.
 
-Sed vane. Helpo el la Praga kastelo ne venis, la granda vojo” restis malplena kaj forlasita. En Levë Hradec ili jam male-
-
-
-speris kaj pro malsato svenaj, kavvangaj kaj kun malsanece
+Sed vane. Helpo el la Praga kastelo ne venis, la granda vojo” restis malplena kaj forlasita. En Levë Hradec ili jam malesperis kaj pro malsato svenaj, kavvangaj kaj kun malsanece
 
 brilaj okuloj ili metis armilon teren kaj diradis:
 
@@ -2740,9 +2586,7 @@ certa informo, ke Lemuzanoj, Litomêĝicanoj kaj kun ili Dêĉanoj marŝas helpi
 
 kaj al flanko.
 
-Vlastislav ekfuriozis kaj per peza ĵuro devoligis sin: Li ne ricevu helpon de Peruno, li estu dum sia tuta estonta vivo skla-
-
-vo, se li indulgos Dêĉanojn, Lemuzanojn kaj Litomêĝicanojn.
+Vlastislav ekfuriozis kaj per peza ĵuro devoligis sin: Li ne ricevu helpon de Peruno, li estu dum sia tuta estonta vivo sklavo, se li indulgos Dêĉanojn, Lemuzanojn kaj Litomêĝicanojn.
 
 Kaj ke la ĉeąn genton li humiligos, ke li pendigos sian ŝildon
 
@@ -2807,9 +2651,7 @@ prepariĝu por milito.
 
 Frunte de eskorto sur viglaj ĉevaloj rajdis sendito. Li rajdis,
 
-havante glavon ĉe la flanko, kaj la duan, de la vojevodo, feran, en leda ingo antaŭ si pint-alsupre; lia kunulo, ĉe lia flan-ko, portis ĉe la talio rimenon el basto torditan. Kvazaŭ ven-
-
-to rajdegis la sendito kaj la eskarto de la armitaj viroj, tra ebenaĵo kaj valo, arbaro kaj kampo (estis printempa tempo, kiam
+havante glavon ĉe la flanko, kaj la duan, de la vojevodo, feran, en leda ingo antaŭ si pint-alsupre; lia kunulo, ĉe lia flan-ko, portis ĉe la talio rimenon el basto torditan. Kvazaŭ vento rajdegis la sendito kaj la eskarto de la armitaj viroj, tra ebenaĵo kaj valo, arbaro kaj kampo (estis printempa tempo, kiam
 
 greno spikiĝas), el vilaĝo en vilaĝon, de gento al gento, dum
 
@@ -2868,15 +2710,11 @@ de la printempa suno. Tra tie kun la milita glavo ili ĉirkaŭrajdis, kaj ĉirka
 
 duan departementon, dekstre kaj maldekstre de torento
 
-Brocnice. Kiam ĉi tiujn regionojn ili bruvekis, ili turniĝis suden al Oharka, tien, kie antaŭ ili sur horizonto etendiĝis blue-
-
-ta remparo de Ercmontaro. Tie ili trarajdis la trian departementon, ĉe regiono de rivero Úzká, sur la dekstra, sur la mal-
+Brocnice. Kiam ĉi tiujn regionojn ili bruvekis, ili turniĝis suden al Oharka, tien, kie antaŭ ili sur horizonto etendiĝis blueta remparo de Ercmontaro. Tie ili trarajdis la trian departementon, ĉe regiono de rivero Úzká, sur la dekstra, sur la mal-
 
 dekstra bordoj kunvenigadis virojn, laŭ la glavo mezuris, noĉojn kalkulis.
 
-De tie ili rapidis en la kvaran departementon al la sunsubira flanko, al regionoj apud fluo de rivero Hutná. Kaj ekbru-
-
-is la milita sonado laŭ ĉi tiu rivero ankaŭ en la malvastan valon de Oharka, tondris tra ĝia profunda valo inter la deklivoj,
+De tie ili rapidis en la kvaran departementon al la sunsubira flanko, al regionoj apud fluo de rivero Hutná. Kaj ekbruis la milita sonado laŭ ĉi tiu rivero ankaŭ en la malvastan valon de Oharka, tondris tra ĝia profunda valo inter la deklivoj,
 
 en rokoj, kie muĝis, bruegis kaskadoj.
 
@@ -2906,9 +2744,7 @@ en profundaj arbaroj.
 
 En la plej malantaŭa Chlumâansko-regiono situis inter montetoj post vasta torfejo, plena de karekso kaj ruĝete bruna
 
-musko, proksime al longa arbaro, inter tilioj kaj aceroj malgranda vilaĝeto kun nigriĝintaj bariloj kaj malhelaj fostomu-
-
-roj. Sur tegmento-pajlaĵo elkreskadis jam verda musko, sempervivo kaj herbaĉo.
+musko, proksime al longa arbaro, inter tilioj kaj aceroj malgranda vilaĝeto kun nigriĝintaj bariloj kaj malhelaj fostomuroj. Sur tegmento-pajlaĵo elkreskadis jam verda musko, sempervivo kaj herbaĉo.
 
 Nemultnombra gento de Òalanoj restadis tie jam delonge.
 
@@ -2985,9 +2821,7 @@ Kiam ŝi ekvidis la duonfilon, ĵetis strangan drogon en fajron, kaj sorĉante p
 
 solaj demonoj!”
 
-Apenaŭ ŝi findiris kaj jam la valo komencis pleniĝi de blanketa vaporo. i kuŝiĝis surfunde, ŝvebis spirale alten, sur de-
-
-klivon, super la valon, en arbosuprojn laŭte susurantajn, kaj
+Apenaŭ ŝi findiris kaj jam la valo komencis pleniĝi de blanketa vaporo. i kuŝiĝis surfunde, ŝvebis spirale alten, sur deklivon, super la valon, en arbosuprojn laŭte susurantajn, kaj
 
 kiam Strabo alpaŝis al la fajro, blanka nebulo vualis la tutan
 
@@ -3014,17 +2848,13 @@ En la batalon vi rajdos, sed de tie ne plu vi forrajdos. Luĉanoj estas donitaj 
 Aŭdu: kiam komenciĝos la batalo, rezistu al tiu, kiu la unua
 
 
-ĉin ekatakos. Piku lin per lanco, sed la vivon ne detruu, ambaŭ orelojn fortranĉu de li, kaŝu ilin, kaj surĉevaliĝinte, tu-
-
-rniĝu dorsen. Krakadon kaj batalbruegon malantaŭ ci ne
+ĉin ekatakos. Piku lin per lanco, sed la vivon ne detruu, ambaŭ orelojn fortranĉu de li, kaŝu ilin, kaj surĉevaliĝinte, turniĝu dorsen. Krakadon kaj batalbruegon malantaŭ ci ne
 
 atentu, ne rerigardu kaj nur rapidu fuĝi. Tiel ci sola saviĝos.”—
 
 Ruĝo sur la ĉielo estingiĝis, la vasta marĉejo nigris kaj la
 
-nanaj alnoj altiĝis el ĝi kiel nigraj ombroj. Nur sekputra ligno de senŝela saliko sur bordo fumis per silenta, mistera bri-
-
-leto.
+nanaj alnoj altiĝis el ĝi kiel nigraj ombroj. Nur sekputra ligno de senŝela saliko sur bordo fumis per silenta, mistera brileto.
 
 Strabo preteriris hejmen el la valo. Enpense, maltrankvila
 
@@ -3046,9 +2876,7 @@ Timo falis sur la Pragan princon, kiam li ekaŭdis, kio okazas
 
 en Luĉana lando, ke Vlastislav tie arigas armeon. Neklan timis kaj ne rekuraĝiĝis, eĉ kiam estis anoncite al li, ke ĉiuj familiaroj, en ĉiuj gentoj oni estas incititaj pro orgojlo de Luĉanoj, ke la tuta lando leviĝis kaj pretigas sin por batalo.
 
-Jam tintegis armiloj en la kastelo kaj ĉirkaŭ plataĵo de Letñany. De ĉie aŭdiĝis henado de militaj ĉevaloj kaj bruo de mi-
-
-litistoj kaj kantoj. Sed princo Neklan kaŭris en la kastelo en
+Jam tintegis armiloj en la kastelo kaj ĉirkaŭ plataĵo de Letñany. De ĉie aŭdiĝis henado de militaj ĉevaloj kaj bruo de militistoj kaj kantoj. Sed princo Neklan kaŭris en la kastelo en
 
 la plej malproksima kamero, ĉion timante. Li ne povis rekolekti fortojn, li ne kredis, ke li povus venki Vlastislavon. Vane persvadis lin la amikoj. Li pretekstis malsanon, ke demonoj
 
@@ -3103,9 +2931,7 @@ Municanoj kaj familiaro de maljuna Têpta.
 
 Kaj la militistaro marŝis tra granda vojo al Lysolaje kaj plue
 
-trans Kozíñĝbety, malhelaj rokoj, kaj lasinte dekstre Levë Hradec, ĝi rapide iris kontraŭ Luĉanojn por haltigi iliajn opres-
-
-adon kaj detruadon. Sed kiam ili atingis Tursko’n, vastegan
+trans Kozíñĝbety, malhelaj rokoj, kaj lasinte dekstre Levë Hradec, ĝi rapide iris kontraŭ Luĉanojn por haltigi iliajn opresadon kaj detruadon. Sed kiam ili atingis Tursko’n, vastegan
 
 plataĵon, ĉestmir ilin haltigis, ĉar li sciiĝis, ke Luĉanoj proksimiĝas. ustatempe li okupis negrandan altaĵon, de kie oni
 
@@ -3134,9 +2960,7 @@ vokis: ”Kie cia kapo falos, ankaŭ niajn kapojn ni metos!”
 
 ”Luĉanojn ni pereigos!”
 
-Intertempe alruliĝis al Tursko armeo de Luĉanoj, kavalerio, infanterio, ĉiuj bone armitaj, kun ŝildoj firme striitaj, multaj en kirasoj aŭ almenaŭ ledaj jakoj apreturitaj per malmo-
-
-la materio, ĉiu popolo batalema, ĉefe gento de Trnovanoj kaj
+Intertempe alruliĝis al Tursko armeo de Luĉanoj, kavalerio, infanterio, ĉiuj bone armitaj, kun ŝildoj firme striitaj, multaj en kirasoj aŭ almenaŭ ledaj jakoj apreturitaj per malmola materio, ĉiu popolo batalema, ĉefe gento de Trnovanoj kaj
 
 Òluticanoj kaj Radonicanoj, ankaŭ Uhoŝtanoj, Chrabercanoj
 
@@ -3146,9 +2970,7 @@ Chlumĉanoj en lankovriloj kaj peltoj, en vilaj ĉapoj kun krudaj lancoj kaj pez
 
 per alligiloj, luphundojn, ŝafhundojn kaj krudajn hundegojn.
 
-Aliaj portis sur la mano rabobirdojn, falkojn, falkojn laniariajn, buteojn. Tiel ili batalviciĝis sur la vastega plataĵo vizaĝ-
-
-alsude kontraŭ ĉe˛oj, kiuj per maldekstra alo de sia batallinio okupis altaĵon kontraŭ okcidento kaj per la dekstra ili
+Aliaj portis sur la mano rabobirdojn, falkojn, falkojn laniariajn, buteojn. Tiel ili batalviciĝis sur la vastega plataĵo vizaĝalsude kontraŭ ĉe˛oj, kiuj per maldekstra alo de sia batallinio okupis altaĵon kontraŭ okcidento kaj per la dekstra ili
 
 apogis sin je arbarriĉaj montetoj super vilaĝo ˘ejnov.
 
@@ -3164,9 +2986,7 @@ Frunte de ĉiuj rajdis orgojla Vlastislav en metala kasko, en
 
 maŝkiraso, havante nudan glavon en la mano. Ekvidinte Praganojn, ke ili ne fuĝas, sed staras, li haltigis sian armeon kaj starante en piedingoj li alparolis ĝin per voĉo malproksimen
 
-aŭdebla: Vidu ilin, la timulojn malkuraĝajn! Al altaĵoj ili teniĝas. Sed tiuj ne utilos al ili, ĉar ili estas malfortaj, pli malfortaj ol ni, kaj mensmalfortaj. Vidu, kiel ili timas nin! En la ebenaĵo ili ne kontraŭstariĝis al ni, tion ili timas. Tuj ili komencos fuĝi, kiam vi ekatakos ilin. Ataku ilin kuregante, impe-
-
-te, por ke ili estu frakasitaj sub viaj piedoj kiel greno de hajlado. Kaj la hundojn liberlasu, ili lektrinku ilian sangon, kaj la birdaron ellasu por timigo, dispelu ilin kiel kolombojn!”
+aŭdebla: Vidu ilin, la timulojn malkuraĝajn! Al altaĵoj ili teniĝas. Sed tiuj ne utilos al ili, ĉar ili estas malfortaj, pli malfortaj ol ni, kaj mensmalfortaj. Vidu, kiel ili timas nin! En la ebenaĵo ili ne kontraŭstariĝis al ni, tion ili timas. Tuj ili komencos fuĝi, kiam vi ekatakos ilin. Ataku ilin kuregante, impete, por ke ili estu frakasitaj sub viaj piedoj kiel greno de hajlado. Kaj la hundojn liberlasu, ili lektrinku ilian sangon, kaj la birdaron ellasu por timigo, dispelu ilin kiel kolombojn!”
 
 Sage ekkuregis gregoj da hundoj el la alligiloj, ekkuregis
 
@@ -3250,9 +3070,7 @@ murdaj lancoj meze de kruela interbatiĝo.
 
 Okazis, kiel li antaŭ la batalo diris. Lia kapo falis, sed batalantoj koleregaj pro la perdo kuregis pli sovaĝe antaŭen kaj
 
-batis, neniun indulgis, ĝis ili ekstermis la lastan Luĉanon. Rabobirdoj disflugis, furiozaj hundoj estis mortigitaj aŭ ili dis-
-
-kuris, sed Luĉanoj ĉiuj restis sur la sanga batalkampo, ankaŭ
+batis, neniun indulgis, ĝis ili ekstermis la lastan Luĉanon. Rabobirdoj disflugis, furiozaj hundoj estis mortigitaj aŭ ili diskuris, sed Luĉanoj ĉiuj restis sur la sanga batalkampo, ankaŭ
 
 
 la vojevodo, escepte Strabon, kiel la vicpatrino en la valo profetis.
@@ -3282,9 +3100,7 @@ Sur rapida, misaspekta ĉevalo galopis Strabo el la sanga batalo. Pinto de lia l
 
 li pikis tuj komence de la batalo la unuan el ĉe˛oj, kiu lin
 
-ekatakis. Kaj Strabo ne plu partoprenis la batalon. Fortranĉinte de la falinto la orelojn li denove surĉevaliĝis kaj ne atentan-te la bruegon, kriadon kaj kornadon li rajdis for, kvazaŭ de-
-
-monoj lin persekutus.
+ekatakis. Kaj Strabo ne plu partoprenis la batalon. Fortranĉinte de la falinto la orelojn li denove surĉevaliĝis kaj ne atentan-te la bruegon, kriadon kaj kornadon li rajdis for, kvazaŭ demonoj lin persekutus.
 
 
 Tiel li galopis ĝis vespero; nokte, apenaŭ li ĝuigis ripozon
@@ -3301,15 +3117,11 @@ la malnovaj tilioj, post kiuj jam tralumetis hela strio de la sunleviĝo. Kiam S
 
 ”En fatala momento vi alvenis.”
 
-Li desaltis desur la ĉevalo kaj rapidegis en la ĉambron, ankoraŭ malhela pro la matena krepusko. Sur lito apud fenes-
-
-tro kuŝis io sub blanka tuko, laŭ konturoj ragida, morta korpo. Kaj la fenestro estis malfermita por libera vojo de la ani-
+Li desaltis desur la ĉevalo kaj rapidegis en la ĉambron, ankoraŭ malhela pro la matena krepusko. Sur lito apud fenestro kuŝis io sub blanka tuko, laŭ konturoj ragida, morta korpo. Kaj la fenestro estis malfermita por libera vojo de la ani-
 
 mo. Alpaŝinte la liton Strabo ektiris la tukon. En la pala strio de la tagiĝo, tremanta tra la malfermita fenestreto, li ekvidis
 
-palegan vizaĝon de sia juna edzino. La okuloj fermitaj, la hararo displektita kaj sur la brusto — koaguliĝinta sango, pro-
-
-funda vundo!
+palegan vizaĝon de sia juna edzino. La okuloj fermitaj, la hararo displektita kaj sur la brusto — koaguliĝinta sango, profunda vundo!
 
 Li ne kredis la proprajn okulojn; tiam la vicpatrino ekstaris post li kiel fantomo en blanka robo, senmove per grizaj
 
@@ -3374,9 +3186,7 @@ greno forbrulis en flamolago kaj vento vastigis fumon kaj kun
 
 ĝi akreodoran fetoron malproksimen tra la regiono.
 
-Kaj ne ekzistis defendo. La fortaj restis sur Tursko. La malamiko rapide avancis kaj okupis departementon post depar-
-
-temento. Kaj ĉie oni petis pri kompato, lamente petis kaj kapitulacis antaŭ la Praga princo. Tiu ĉie ruinigis kastelojn kaj
+Kaj ne ekzistis defendo. La fortaj restis sur Tursko. La malamiko rapide avancis kaj okupis departementon post departemento. Kaj ĉie oni petis pri kompato, lamente petis kaj kapitulacis antaŭ la Praga princo. Tiu ĉie ruinigis kastelojn kaj
 
 igis forbruligi, unue kastelon de Vlastislav, poste alian firman restadejon de Vlastislav super Ohárka en Luky. Sed filon de
 
@@ -3394,9 +3204,7 @@ la patro, ĉarme fiksrigardis lin liaj klaraj okuloj kaj li riverencis, kiel oni
 
 Kaj Neklan ekkompatis lin, pro liaj aĝo, sorto kaj bela aspekto. Eĉ ne hareton sur la kapo li pereigis kaj ne kunprenis
 
-lin en kaptitecon. En la patrio li lasis lin, en Luĉana departemento kaj igis al li konstrui tie kastelon, por ke la fileto de la vojevodo havu dignan rezidejon. Draguŝ estis nomo de la kastelo. Sed firma ĝi ne estis, ĉar Neklan intence igis ĝn-
-
-strui sur loko alirebla, malavantaĝa, por ke ĝi ne fariĝu apogo por Luĉanoj, se eble iam ili konspirus kaj volus ekrezisti.
+lin en kaptitecon. En la patrio li lasis lin, en Luĉana departemento kaj igis al li konstrui tie kastelon, por ke la fileto de la vojevodo havu dignan rezidejon. Draguŝ estis nomo de la kastelo. Sed firma ĝi ne estis, ĉar Neklan intence igis ĝnstrui sur loko alirebla, malavantaĝa, por ke ĝi ne fariĝu apogo por Luĉanoj, se eble iam ili konspirus kaj volus ekrezisti.
 
 Poste Neklan revenis en ĉe˛ion kaj glore, kun multa predo eniris la Pragan kastelon. Tie li oferis abundajn oferaĵojn,
 
@@ -3410,9 +3218,7 @@ fremda deveno, Serbo, nomata Durynk, al kiu Vlastislav tre
 
 konfidis.
 
-Ankaŭ Neklan kredis al li kaj konfidis al li denove Zdislavon kaj kastelon Draguŝ. Pasis somero, pasis aŭtuno, komen-
-
-ciĝis vintro. La unua post la batalo sur Tursko, la unua post
+Ankaŭ Neklan kredis al li kaj konfidis al li denove Zdislavon kaj kastelon Draguŝ. Pasis somero, pasis aŭtuno, komenciĝis vintro. La unua post la batalo sur Tursko, la unua post
 
 morto de Vlastislav. La tagoj kurtiĝis kaj pli kaj pli morniĝis.
 
@@ -3445,9 +3251,7 @@ Tiel flustris al li demono, tiel la sanga ideo turmentis lin
 senĉese kaj li ne povis ĝin forpeli. i revenadis denove kaj ree, kaj plej multe, kiam li restadis solece. Sed ankaŭ, kiam dum
 
 
-la vintraj vesperiĝoj li sidis kune kun Zbislav ĉe flagranta kameno, subite ekatakas lin la mava pensado. La knabo mire-
-
-gis, kio okazas, ke Durynk tiom enpensiĝis aŭ alie rigardas lin
+la vintraj vesperiĝoj li sidis kune kun Zbislav ĉe flagranta kameno, subite ekatakas lin la mava pensado. La knabo miregis, kio okazas, ke Durynk tiom enpensiĝis aŭ alie rigardas lin
 
 liaj verdetaj okuloj el sub vilaj brovoj.
 
@@ -3498,9 +3302,7 @@ fiŝojn. Kaj kiam li kliniĝis, kiam pli malsupren li klinis sian
 
 buklan kapeton, frapis la hakilo lian sveltan nukon.
 
-La sango verŝiĝis sur la pura glacio kaj blankega neĝo. Durynk forĵetis la hakilon, ektiris el pendsako ĉe zono akran tran-
-
-ĉilon kaj finfaris la fiagon. Poste li hastis for, de tie. En la alnoj, en la arbaroj komenciĝis jam malheliĝi, post trunkoj flagris sur horizonto ruĝa strio post la finiĝinta tago. En tiu tem-po de trista krepuskiĝo oni trovis knaban korpon sen la kapo.
+La sango verŝiĝis sur la pura glacio kaj blankega neĝo. Durynk forĵetis la hakilon, ektiris el pendsako ĉe zono akran tranĉilon kaj finfaris la fiagon. Poste li hastis for, de tie. En la alnoj, en la arbaroj komenciĝis jam malheliĝi, post trunkoj flagris sur horizonto ruĝa strio post la finiĝinta tago. En tiu tem-po de trista krepuskiĝo oni trovis knaban korpon sen la kapo.
 
 Laŭ la ĉapeto, falinta flanken, laŭ la pelteto oni ekkonis, ke ĝi estas la korpo de la princa filo. Ili konsterniĝis, timiĝis kaj
 
@@ -3539,9 +3341,7 @@ blanka tolo la forhakitan kapon de la knabo, ore buklitan; ankoraŭ ĝi estis kv
 
 ĝin sur tablon antaŭ la princon kaj le˛ojn kaj ekvokis, montrante la kapon:
 
-”Jen, venĝonto de la patrosango, kiu foje pereigus vin, kuŝas venkita, sen via sango! Tiu, kredu, kiam li adoltiĝus, mul-
-
-taj el vi kaj el la viaj havus sangan kapon.”
+”Jen, venĝonto de la patrosango, kiu foje pereigus vin, kuŝas venkita, sen via sango! Tiu, kredu, kiam li adoltiĝus, multaj el vi kaj el la viaj havus sangan kapon.”
 
 Konsterniĝis la princo, forturnas la vizaĝon, konsterniĝis la
 
@@ -3638,9 +3438,7 @@ Ekkantu al la Eternulo novan kanton, kantu al la Eternulo, heroldu inter nacioj 
 
 Kaj jen, el limarbaro apud landa trapasejo, tra kiu oni iradis en Moravion trans Litomyôl-kastelo kaj Hrutov-kasteleto,
 
-tra vojo el Trstenice eliris pastroj de la unusola Dio, episkopo Metodo kaj kun li liaj kunfratoj kaj disĉiploj. Tiu jam an-
-
-taŭe kun sia frato Cirilo, viro sankta, traplugis per vorto-soko koronovalon de paganoj en moravia lando kaj en la slovaka
+tra vojo el Trstenice eliris pastroj de la unusola Dio, episkopo Metodo kaj kun li liaj kunfratoj kaj disĉiploj. Tiu jam antaŭe kun sia frato Cirilo, viro sankta, traplugis per vorto-soko koronovalon de paganoj en moravia lando kaj en la slovaka
 
 kaj semadis tritikon de la sankta instruo kaj de bonaj agoj.
 
@@ -3687,9 +3485,7 @@ Hradec.
 
 La sankta brilo trapenetris densan, limarbaron kaj lumante
 
-tra la tuta lando, penetradis en sombron de la paganaj, misteraj boskoj. Kaj tiuj pereadis. Venadis homoj de la nova kre-
-
-do, faligadis ilin, renversadis idolojn en ili, hakfaligadis sanktajn arbojn en kampoj kaj valoj kaj per fajro bruligadis.
+tra la tuta lando, penetradis en sombron de la paganaj, misteraj boskoj. Kaj tiuj pereadis. Venadis homoj de la nova kredo, faligadis ilin, renversadis idolojn en ili, hakfaligadis sanktajn arbojn en kampoj kaj valoj kaj per fajro bruligadis.
 
 Ili pereigadis ilin kaj ordonadis, ke nenie oni levu novnaskitajn infanojn super brulantan fajron kaj ne oferu al fajraj
 
@@ -3709,9 +3505,7 @@ Kaj faligita estis idolo de Peruno sur Vyôehrad, ĉesis estimo al terura Morana
 
 estis faligita kaj renversataj kaj detruataj estis pluraj idoloj.
 
-Malaperadis arbaraj dioj, akvaj, ventaj kaj obskuraj, funebris pro ili multaj, kiuj ne volis rezigni je ili per bapto. Plej multe magoj, aŭguristoj kaj sorĉistinoj. Kaj ili fuĝis pluen inter arbarojn, en kaŝitajn valojn, sub montojn. Tien ili alpor-
-
-tis statuojn de antaŭuloj kaj idolojn, tie ili adoradis ilin, oferojn prezentadis kaj malbenadis la novan Dion.
+Malaperadis arbaraj dioj, akvaj, ventaj kaj obskuraj, funebris pro ili multaj, kiuj ne volis rezigni je ili per bapto. Plej multe magoj, aŭguristoj kaj sorĉistinoj. Kaj ili fuĝis pluen inter arbarojn, en kaŝitajn valojn, sub montojn. Tien ili alportis statuojn de antaŭuloj kaj idolojn, tie ili adoradis ilin, oferojn prezentadis kaj malbenadis la novan Dion.
 
 Sed tiu estis forta.
 
@@ -3738,9 +3532,7 @@ aŭdu ilin. Aŭdu, kio okazis ekde tiuj tempoj, kion komencis
 
 Aŭdu pri princoj kaj reĝoj de la Moravia kaj ĉeą landoj,
 
-pri herooj de nia gento, pri la popolo, aŭdu ankaŭ pri la patrina rezidejo, ora panjo Prago. Sciu, kion kronikisto notis por memoro via kaj de la estontaj, kaj tion, kio transiradis de generacio al generacio en la vivanta libro, en memoro de la po-
-
-polo.
+pri herooj de nia gento, pri la popolo, aŭdu ankaŭ pri la patrina rezidejo, ora panjo Prago. Sciu, kion kronikisto notis por memoro via kaj de la estontaj, kaj tion, kio transiradis de generacio al generacio en la vivanta libro, en memoro de la popolo.
 
 Aj, ni komencu la praajn mitojn.
 
@@ -3749,17 +3541,13 @@ PRI REO SVATOPLUK
 
 La popolo en la katedralo de Velehrad post prediko
 
-finkantis; la lastaj sonoj de pia kantiko finsonis, ĉies okuloj turniĝis al altaro. Komenciĝis momento por la sankta me-
-
-so, kiun estis celebronta ĉefepiskopo Metodo mem. Kaj glore celebris; estis ja granda festotago, konsekrita tago de la
+finkantis; la lastaj sonoj de pia kantiko finsonis, ĉies okuloj turniĝis al altaro. Komenciĝis momento por la sankta meso, kiun estis celebronta ĉefepiskopo Metodo mem. Kaj glore celebris; estis ja granda festotago, konsekrita tago de la
 
 sanktaj apostoloj Petro kaj Paŭlo.
 
 Jam falgris kandelaj sur altaro, jam tempeton ili brulis, sed
 
-Metodo ne venis. En la preĝejo oni atendis kaj mallaŭte preĝis. Tempo post tempo estis pasanta. La suno jam alten as-
-
-cendis, jam la unuaj ĝiaj radioj atingis fenestrojn de la kupolo, jam ili ĵetiĝis malsupren orflue en la navon. ĉio subite sereniĝis, muroj, bildoj de sanktuloj sur ora fono, kapoj de la kredantoj, de la virinoj kaj de la plenbarbaj viroj kaj maljunuloj, kaj blondaj harplektoj de knabinoj kaj infanoj.
+Metodo ne venis. En la preĝejo oni atendis kaj mallaŭte preĝis. Tempo post tempo estis pasanta. La suno jam alten ascendis, jam la unuaj ĝiaj radioj atingis fenestrojn de la kupolo, jam ili ĵetiĝis malsupren orflue en la navon. ĉio subite sereniĝis, muroj, bildoj de sanktuloj sur ora fono, kapoj de la kredantoj, de la virinoj kaj de la plenbarbaj viroj kaj maljunuloj, kaj blondaj harplektoj de knabinoj kaj infanoj.
 
 En tiu hela inundo laciĝis ruĝetaj flamoj de kandeloj, jam
 
@@ -3785,17 +3573,13 @@ Poste tuj ili silentiĝis, kiam subite aperis la majesta Metodo. Komenciĝis jam
 plu prokrasti ne eblis. Kun la cefepiskopo aliris al la altaro
 
 
-pastroj, diakonoj, ĉiuj en riĉaj alboj. Kaj la arkiepiskopo komencis la diservon; diakonoj kaj pastroj asistis, incenson bru-
-
-ligis, kantojn ekkantis kaj kantis.
+pastroj, diakonoj, ĉiuj en riĉaj alboj. Kaj la arkiepiskopo komencis la diservon; diakonoj kaj pastroj asistis, incenson bruligis, kantojn ekkantis kaj kantis.
 
 Kaj la popolo, genuante aŭ starante, havante plektitajn manojn, rigardis la altaran belecon en plenlumo de kandeloj, en
 
 kiuj ankaŭ rebrilis la pastraj alboj, kaj skulptaĵoj kaj bildoj, aŭskultis la preĝojn kaj la pastran kantadon, kiel ĝi sonas sub
 
-la volbo ˛ore kaj diverse. Kaj ĉiuj komprenis la Sanktan Skribon, preĝojn, kantojn, ĉiun vorton kaj absorbitaj de arda, ko-
-
-ra pieco kvazaŭ en ekstazo levis siajn mensojn al Dio. La reĝon ili forgesis.
+la volbo ˛ore kaj diverse. Kaj ĉiuj komprenis la Sanktan Skribon, preĝojn, kantojn, ĉiun vorton kaj absorbitaj de arda, kora pieco kvazaŭ en ekstazo levis siajn mensojn al Dio. La reĝon ili forgesis.
 
 Jen penetris en la preĝejon e˛o de sovaĝa, obtuza muĝado,
 
@@ -3807,9 +3591,7 @@ sovaĝa kriado, trumpetado de kornoj, bojado de hundoj kaj
 
 henado de ĉevaloj. Jam antaŭ la preĝejo la bruego ekmuĝis,
 
-jam sur la sojlo, jam sub la volbo ĝi tondras, jam invadas farintoj de ĉi tiu tempesto tra la navo, rekte al la altaro. Frun-
-
-te de ĉiuj reĝo Svatopluk, kun ĉapo sur la kapo kaj glavo en
+jam sur la sojlo, jam sub la volbo ĝi tondras, jam invadas farintoj de ĉi tiu tempesto tra la navo, rekte al la altaro. Frunte de ĉiuj reĝo Svatopluk, kun ĉapo sur la kapo kaj glavo en
 
 la mano, post li la ĉasista kunularo kun hundoj.
 
@@ -3849,9 +3631,7 @@ maldanke forgesis, kion ĉi tiu sankta viro faris por la moravia lando, ke li al
 
 Sed Svatopluk ne restis sen puno; vortoj de Metodo plenumiĝis. Feliĉo forlasis la potencan reĝon, kiu restis malbenita;
 
-de pluraj flankoj oni milite marŝis kontraŭ lin kaj lian popolon: hungaroj, poloj, germanoj kaj ankaŭ ĉe˛oj ribelis, ne vo-
-
-lante esti liaj subuloj. ĉiuj fie rabadis kaj ruinigadis la moravian landon.
+de pluraj flankoj oni milite marŝis kontraŭ lin kaj lian popolon: hungaroj, poloj, germanoj kaj ankaŭ ĉe˛oj ribelis, ne volante esti liaj subuloj. ĉiuj fie rabadis kaj ruinigadis la moravian landon.
 
 
 La reĝo streĉis ĉiujn fortojn por perdefendi sntraŭ
@@ -3872,9 +3652,7 @@ Lia menso morniĝadis, kiam li aŭdis, kiom da malamikaj
 
 detruoj pliiĝas, ke la lando pli kaj pli pereas, kiam lamentado de la subuloj jam de ĉiuj flankoj vastiĝis kaj kunpremadis
 
-lian koron. Tial veniginte le˛ojn kaj landbienulojn, siajn konsilantojn, demandis ĉiujn, kion li faru. Sed kontraŭ la dia pla-
-
-go ili sciis doni al li nenian konsilon.
+lian koron. Tial veniginte le˛ojn kaj landbienulojn, siajn konsilantojn, demandis ĉiujn, kion li faru. Sed kontraŭ la dia plago ili sciis doni al li nenian konsilon.
 
 Tiam, kiam la konsilantaro, kiun li kunvenigis en sia militbivako, vespere disiris, li foriris sola, morna kaj malĝoja en
 
@@ -3946,9 +3724,7 @@ Kaj ili ĉiuj elektis la mastron de Chropin unuanime, sen
 
 konfliktoj kaj kvereloj, kaj ilia elekto estis laŭdata en la tuta lando kaj oni ĝojis pro la nova reĝo.
 
-Tiu, por ekkoni ĉiujn partojn de sia moravia regno, traveturadis la tutan landon; ĉie oni bonvenigis lin kun multa ju-
-
-bilado kaj granda omaĝo, ĉu li veturis tra nordaj regionoj, kie
+Tiu, por ekkoni ĉiujn partojn de sia moravia regno, traveturadis la tutan landon; ĉie oni bonvenigis lin kun multa jubilado kaj granda omaĝo, ĉu li veturis tra nordaj regionoj, kie
 
 la vito maturiĝis, ĉu tra la benita Haná-regiono, ĉu suden kaj
 
@@ -3979,21 +3755,15 @@ multekostajn turnirojn kaj ĉiam longe festenis kaj trinkis kaj
 
 trinkis.
 
-Kiam la laboruloj antaŭ vesperiĝo estis revenantaj el kampoj, bruegis gajo en Chropin-kastelo; tintis pokaloj, kordoj kaj kantoj dum lumado de torĉoj kaj kandeloj. Kaj kiam la popolo, dorminta post la klopodega laboro, frumatene denove es-
-
-tis iranta al kampoj, en la kastelo ankoraŭ regis bruo.
+Kiam la laboruloj antaŭ vesperiĝo estis revenantaj el kampoj, bruegis gajo en Chropin-kastelo; tintis pokaloj, kordoj kaj kantoj dum lumado de torĉoj kaj kandeloj. Kaj kiam la popolo, dorminta post la klopodega laboro, frumatene denove estis iranta al kampoj, en la kastelo ankoraŭ regis bruo.
 
 Kaj serioze ili rigardis al la nobela restadejo, zorgoplene
 
-parolante, kia administrado ĝi estas kaj kiajn sekvojn ĝi havos. Kaj ĉiam ili rememoradis la favorkoran sinjorinon reĝ-
-
-edzinon. Plenkore ili bedaŭris ŝin kaj rakontis al si, kiom ŝi
+parolante, kia administrado ĝi estas kaj kiajn sekvojn ĝi havos. Kaj ĉiam ili rememoradis la favorkoran sinjorinon reĝedzinon. Plenkore ili bedaŭris ŝin kaj rakontis al si, kiom ŝi
 
 suferas, kiel tiu bona sinjorino ĉion ĉi peze travivas kaj kiel ŝi evitas la vanajn amuzadojn festenojn, kiujn ŝi abomenas.
 
-La popolo ne vane zorgis. Al la reĝo plu sufiĉis nek lia propra, nek la reĝa posedaĵoj por tia mastrumado. Tial li komen-
-
-cis superimpostadi, ĉiam denove kaj denove, ĉiam pli kaj pli
+La popolo ne vane zorgis. Al la reĝo plu sufiĉis nek lia propra, nek la reĝa posedaĵoj por tia mastrumado. Tial li komencis superimpostadi, ĉiam denove kaj denove, ĉiam pli kaj pli
 
 multe, kaj taskis impostistojn, ke neniun ili indulgu, eĉ subpremadu, kiam la subuloj ne volus pagi.
 
@@ -4092,9 +3862,7 @@ jugo. Sed vi iru kaj pentu!”
 
 Mense konsternita la reĝo revenis al sia kastelo. Li ekkonis
 
-sian kulpon, la konscienco lin turmentis kaj sopiro pri la edzino kaj la infano lin torturis. Kiel nubego li iradis tra Chro-
-
-pin-kastelo; la homojn li evitadis, serĉis solejon, ĝis foje denove li invitis korteganojn, gastojn kaj diboĉis. Sed la gaja
+sian kulpon, la konscienco lin turmentis kaj sopiro pri la edzino kaj la infano lin torturis. Kiel nubego li iradis tra Chropin-kastelo; la homojn li evitadis, serĉis solejon, ĝis foje denove li invitis korteganojn, gastojn kaj diboĉis. Sed la gaja
 
 rumoro de la fremdaj ne ĝojigis lin. Subite li forlasadis la fes-tenan tablon, forlasadis la gastojn kaj senkviete vagis tra haloj, kortoj, kaj foje malesperante, li saltis en senfundan kastelan puton.
 
@@ -4108,9 +3876,7 @@ atendi reĝon Hordeeton. En kastelo de Chropin oni havis por
 
 li konstante sternitan tablon kaj preparitajn ĉambrojn, kvazaŭ li estus ĉiumomente venonta.
 
-Oni atendis reĝon Hordeeton, atendis kaj serĉis lin, Chropinanoj, el urbo Pĝerov, Òalkovanoj kaj aliaj tra Pĝerov-regi-
-
-ono. ĉiujare oni amasiĝis en urboj kaj vilaĝoj kaj are marŝis
+Oni atendis reĝon Hordeeton, atendis kaj serĉis lin, Chropinanoj, el urbo Pĝerov, Òalkovanoj kaj aliaj tra Pĝerov-regiono. ĉiujare oni amasiĝis en urboj kaj vilaĝoj kaj are marŝis
 
 armite tra regiono, vilaĝoj, kampoj kaj arbaro, serĉi la petatan, sopire atendatan reĝon Hordeeton, esperon pri la pli
 
@@ -4119,17 +3885,13 @@ bona estonteco. Kaj kiam estis pli kaj pli malbone, kiam la
 
 servutuloj de pli postaj epokoj ĝemis en la servutado, ili konsoladis sin per reĝo Hordeeto, per profetaĵo pri la pli bona
 
-estonteco. Kaj kiam sub imperiestro Jozefo la servutuloj estis konsiderinde senŝarĝigitaj, oni komencis ĉie en vilaĝoj kre-
-
-di, ke venis la promesita reĝo Hordeeto, ke komenciĝas la
+estonteco. Kaj kiam sub imperiestro Jozefo la servutuloj estis konsiderinde senŝarĝigitaj, oni komencis ĉie en vilaĝoj kredi, ke venis la promesita reĝo Hordeeto, ke komenciĝas la
 
 sopirata tempo, kiam la servuto estos plene nuligita kaj plena libereco donita al ĉiuj. Tial ankaŭ la popolo ne kredis,
 
 kiam venis informo, ke imperiestro Jozefo mortis.
 
-Ke li vivas, tia konv enradikiĝis en la homoj, nur li kaŝas sin antaŭ nobeloj, kiuj ne favoris senŝarĝigon de la kam-
-
-pistaro, la imperiestro restadas alivestite inter la popolo kaj
+Ke li vivas, tia konv enradikiĝis en la homoj, nur li kaŝas sin antaŭ nobeloj, kiuj ne favoris senŝarĝigon de la kampistaro, la imperiestro restadas alivestite inter la popolo kaj
 
 vizitadas vilaĝojn. Kaj oni nomis lin denove Hordeeto.
 
@@ -4139,9 +3901,7 @@ Sed al la grandsinjoraro li ne plaĉis. Nobeloj timis lin kaj
 
 antaŭvidis, ke en lia nomo vizitadas la vilaĝojn malkontentuloj, kiuj incitas la popolon kaj ribeligas. Tial ili persekutis lin; en forpasinta tempo oni serĉis la misteran reĝon en ĉiuj komunumoj de bienego, nome nokte, ĉie samtempe.
 
-ĉiu, kiu estis en grandsinjoraj servoj, ĉasistoj, arbargardistoj, ĉasistaj aspirantoj, skribistoj el kancelarioj, pordistoj, mu-skedistoj, ĉiuj disiris armitaj tra vilaĝoj kaj trarigardis de do-mo al domo. Vilaĝestro kaj skabenoj devis esti al ili helpopre-
-
-taj. Kaj trarigardinte ĉion en ĉiu konstruaĵo, en ĉambro, kameroj, kelo, subtegmento kaj trairinte tiel la tutan vilaĝon, ili haltis en gastejo por fortigi sin je kostoj de la sinjoraro.
+ĉiu, kiu estis en grandsinjoraj servoj, ĉasistoj, arbargardistoj, ĉasistaj aspirantoj, skribistoj el kancelarioj, pordistoj, mu-skedistoj, ĉiuj disiris armitaj tra vilaĝoj kaj trarigardis de do-mo al domo. Vilaĝestro kaj skabenoj devis esti al ili helpopretaj. Kaj trarigardinte ĉion en ĉiu konstruaĵo, en ĉambro, kameroj, kelo, subtegmento kaj trairinte tiel la tutan vilaĝon, ili haltis en gastejo por fortigi sin je kostoj de la sinjoraro.
 
 Sed tiun, kiun ili persekutis, Hordeeton, neniam ili trafis.
 
@@ -4152,9 +3912,7 @@ konsolis sin, ke la servutado ĉesos, ke ĉiuj bone fartos. En ĉiu vilaĝo li h
 
 kunestadi, nome ĉiam nokte, kiam servistaro jam dormis. Li
 
-venis neatendite (estis mezaĝa kaj sufiĉe altkreska) en mantelo el blueta drapo, kun ĉapo surkape, en longa jako, havan-
-
-te bluetajn krurujojn en botoj. Kaj tiuj ĉiam spegule brilis, eĉ se pluvis aŭ pluvegis. Kaj li mem dum la pluvo estis seka, sur
+venis neatendite (estis mezaĝa kaj sufiĉe altkreska) en mantelo el blueta drapo, kun ĉapo surkape, en longa jako, havante bluetajn krurujojn en botoj. Kaj tiuj ĉiam spegule brilis, eĉ se pluvis aŭ pluvegis. Kaj li mem dum la pluvo estis seka, sur
 
 la mantelo, sur la ĉapo eĉ ne pluvero. Tiel ŝirmis lin la mantelo, ke li ne tramalsekiĝis kaj ankaŭ li bezonis nek dormi, nek manĝi, nek trinki, kaj neniu lin vidis, eble nur tiu, kiu vidu lin, se li volis.
 
@@ -4178,9 +3936,7 @@ malsekaĵo, koto, misvojo, trankvila kaj certa, ne timante siajn
 
 persekutantojn. Ne unufoje li renkontis ilin, kiam ili estis
 
-irantaj kun armilo lin kapti kaj kateni. Kaj li iris preter ili plu sian vojon, reĝo Hordeeto, vivanta konsolo de ĉiuj subprematoj, enkorpiĝinta espero kaj kredo de ĉiuj fidelaj pri la pli bo-na estonteco de la moravia patrio, espero kaj kredo, kiu supervivis tempestojn de la epokoj, kiuj neniam igos sin sufo-
-
-ki, sekretigi, kaj espereble ne senrevigos!
+irantaj kun armilo lin kapti kaj kateni. Kaj li iris preter ili plu sian vojon, reĝo Hordeeto, vivanta konsolo de ĉiuj subprematoj, enkorpiĝinta espero kaj kredo de ĉiuj fidelaj pri la pli bo-na estonteco de la moravia patrio, espero kaj kredo, kiu supervivis tempestojn de la epokoj, kiuj neniam igos sin sufoki, sekretigi, kaj espereble ne senrevigos!
 
 
 STANDARDO DE SANKTA VENCESLAO
@@ -4191,9 +3947,7 @@ Nome depost naskiĝo de Di-filo, post mil, post cent,
 
 post dudek kvin jaroj, kiam en monato junio post festotago
 
-de Sankta Spirito falis neĝo en la ĉeą lando kaj kruele ekfrostis, tiel ke en multaj lokoj arboj pereis kaj en montaroj riveretoj frostiĝis, kaj ne maldike, sed dikglacie. Kaj afero an-
-
-koraŭ pli stranga: kiam estiĝis efektiva vintro, kiam ĉio estis
+de Sankta Spirito falis neĝo en la ĉeą lando kaj kruele ekfrostis, tiel ke en multaj lokoj arboj pereis kaj en montaroj riveretoj frostiĝis, kaj ne maldike, sed dikglacie. Kaj afero ankoraŭ pli stranga: kiam estiĝis efektiva vintro, kiam ĉio estis
 
 neĝblovita, someraj ŝtormoj teruris homojn. ĉio ĉi en la sama
 
@@ -4209,9 +3963,7 @@ malalte kaj peze, plena de neĝo super la vintra pejzaĝo, kaj
 
 jam denove ĝi brilis de blindigaj fulmoj; tio okazis la sekvan
 
-tagon post la Nova jaro, ĝuste dum la tagiĝo. La ĉielo apertiĝadis kaj plumboviolaj fulmoj zigzagis unuj tuj post la ali-
-
-aj, ĝis brilblindiĝo.
+tagon post la Nova jaro, ĝuste dum la tagiĝo. La ĉielo apertiĝadis kaj plumboviolaj fulmoj zigzagis unuj tuj post la aliaj, ĝis brilblindiĝo.
 
 La homoj krucumis sin, pri sinistraj signoj, pri milito parolis, ke certe malbone estos. Kial ne estus, kiam en la princa
 
@@ -4234,9 +3986,7 @@ princojn, ke li promesas ĉion al ili, kion nur ili dezirus, nur ke tiuj fremdul
 
 atendis, ke tiel okazos, sciante, ke germanojn oni ne bezonas
 
-longe inviti, ke ili marŝegos en Bohemion por mono kaj servutulaj promesoj de Otakaro, kaj ankaŭ por riĉigi sin per pre-
-
-do. ĉiuj ekindignis aŭdinte, ke imperiestro Lotar per orgojla
+longe inviti, ke ili marŝegos en Bohemion por mono kaj servutulaj promesoj de Otakaro, kaj ankaŭ por riĉigi sin per predo. ĉiuj ekindignis aŭdinte, ke imperiestro Lotar per orgojla
 
 parolo venigis Sobêslavon antaŭ tribunalon, ke li respondu,
 
@@ -4273,9 +4023,7 @@ Klodsko-kastelo, norde ĝis la arbar-remparo de montaro Karkonoŝo kaj plu al Ò
 
 la tuta ĉeą lando kaj en Moravio komenciĝis febra humoro,
 
-milita aktiveco, urĝaj kaj hastaj preparoj. Neniu atentis frostojn kaj tion, ke neĝblovado blovkovris vojojn. La malami-
-
-ko prepariĝis invadi en la landon, necesis ĝin defendi. Kaj la
+milita aktiveco, urĝaj kaj hastaj preparoj. Neniu atentis frostojn kaj tion, ke neĝblovado blovkovris vojojn. La malamiko prepariĝis invadi en la landon, necesis ĝin defendi. Kaj la
 
 princo vokis al batalo, kara princo Sobêslav! Jam li militiris el Moravio, kie li ekposedis heredparton de Otakaro, kaj ĉie
 
@@ -4299,9 +4047,7 @@ desur muroj, glavojn, lancojn, batilojn, pafarkojn kaj sagujojn
 
 kaj ŝildojn, pli riĉaj kaskojn, kun nazŝirmilo, maŝkirasojn kaj
 
-ledajn jupojn surkudritaj per briletantaj lameloj, kaj rapidegis ĉiu al sia departementa kastelo sub standardojn de depar-
-
-temento. Kaj alvenis aroj el ĉiuj departementoj, el malproksimaj, proksimaj, alvenis al Prago, surĉevale, piede, en maŝki-
+ledajn jupojn surkudritaj per briletantaj lameloj, kaj rapidegis ĉiu al sia departementa kastelo sub standardojn de departemento. Kaj alvenis aroj el ĉiuj departementoj, el malproksimaj, proksimaj, alvenis al Prago, surĉevale, piede, en maŝki-
 
 rasoj kaj kaskoj kaj peltoj, manteloj subkudritaj per pelto, en
 
@@ -4312,9 +4058,7 @@ de la ĉeą popolo, ordonis princo Sobêslav al pastroj, ke ili
 preparu lancon de sankta Venceslao, kiu estis konservata en
 
 
-sanktvita preĝejo, ke ili postmorĝaŭ, kiam la armeo formarŝos, kunprenu ĝin al batalkampo kiel patronecon kaj protek-
-
-ton kontraŭ la malamikoj. Sed kiam matene tagiĝis, kiam pastroj kaj departementestroj, etnobeloj, popolo amasvenadis
+sanktvita preĝejo, ke ili postmorĝaŭ, kiam la armeo formarŝos, kunprenu ĝin al batalkampo kiel patronecon kaj protekton kontraŭ la malamikoj. Sed kiam matene tagiĝis, kiam pastroj kaj departementestroj, etnobeloj, popolo amasvenadis
 
 en kastelan preĝejon, kie estis celebrota sankta meso, antaŭ
 
@@ -4326,9 +4070,7 @@ li subite venigis. Pastro Vít estis viro brava, viro ardanta por sia nacio, pia
 
 ”Aŭdu,” li diris, ”kion mi ĉi-nokte sonĝis. Mi sonĝis, ke al
 
-mia lito alpaŝis sankta Adalberto kaj ordonis al mi, ke mi kunprenu en la militon standardon de lia patro, ke tiu standar-
-
-do estas kaŝita en preĝejo de Vrbâany. i estis stranga vizio,
+mia lito alpaŝis sankta Adalberto kaj ordonis al mi, ke mi kunprenu en la militon standardon de lia patro, ke tiu standardo estas kaŝita en preĝejo de Vrbâany. i estis stranga vizio,
 
 kaj mi volas obei ĝin. Sed jam ne eblas prokrasti, ĉiuj atendas
 
@@ -4354,15 +4096,11 @@ praga kastelo. Du kortegaj etnobeloj kaj kelkaj armitoj rajdis
 
 kun li; per rapidaj ĉevaloj ili galopis al Âeskë Brod, de tie plu, preter Chotouñ, naskiĝvilaĝo de sankta Prokopio, kiu restis
 
-maldekstre, kaj plu ili rajdis al vilaĝo Vrbâany. Tiu iam apartenis al granda bienego de potenca Slavník. Antaŭ ol mal-
-
-heliĝis la vintra tago, ili enrajdis en kvietan, neĝokovritan
+maldekstre, kaj plu ili rajdis al vilaĝo Vrbâany. Tiu iam apartenis al granda bienego de potenca Slavník. Antaŭ ol malheliĝis la vintra tago, ili enrajdis en kvietan, neĝokovritan
 
 vilaĝon.
 
-Super ĝi sur malkruta altajo altiĝis al ruĝetanta ĉielo ronda preĝejo, ĉirkaŭbarita per alta remparo kaj muro. Turo an-
-
-taŭe altiĝis por defendi solan pordegon en la bastiono. Tien
+Super ĝi sur malkruta altajo altiĝis al ruĝetanta ĉielo ronda preĝejo, ĉirkaŭbarita per alta remparo kaj muro. Turo antaŭe altiĝis por defendi solan pordegon en la bastiono. Tien
 
 paroęstro kondukis la princajn senditojn serĉi kaŝejon kun
 
@@ -4397,9 +4135,7 @@ postsignoj, spuroj post hufoferoj kaj en la suno briletantaj
 
 strioj post pezaj sledoj.
 
-Sur ĉi tiu vojo ili galopis senembarase senĉese norden. Antaŭ ili ŝvebis nubo de blanketa vaporo, kiun elpuŝadis galo-
-
-pantaj ĉevaloj el la larĝiĝintaj nazotruoj. Frostis, la vangoj
+Sur ĉi tiu vojo ili galopis senembarase senĉese norden. Antaŭ ili ŝvebis nubo de blanketa vaporo, kiun elpuŝadis galopantaj ĉevaloj el la larĝiĝintaj nazotruoj. Frostis, la vangoj
 
 ruĝis, kaj de arĝenta prujno brilis lipharoj kaj barboj de la
 
@@ -4438,17 +4174,13 @@ Kun granda potenco proksimiĝis diversa germana popolo,
 
 da Saksoj kaj Duringoj plej multe, Flandroj, Frisoj kaj granda aro da Brabantanoj, ankaŭ Rejnanoj kaj el ŝvabio kaj el la
 
-bavara lando. Senfina fluo de ĉiuj nigris survoje inter neĝkovritaj altaĵoj, rampis kiel grandega serpento supren, mal-
-
-supren kaj denove supren. Pene, peze. Estis malireble por
+bavara lando. Senfina fluo de ĉiuj nigris survoje inter neĝkovritaj altaĵoj, rampis kiel grandega serpento supren, malsupren kaj denove supren. Pene, peze. Estis malireble por
 
 ĉevaloj kaj homoj. Ili vadis tra neĝo, estis falantaj en neĝamasojn, glitis, faladis. Frostis, kaj ili ŝvitegis, el la ĉevaloj vaporis. Peza armilaro duoble pezis sur montaraj padoj.
 
 Ne unu kavaliro, demetinte sian kirason, iris piede apud
 
-sia ĉevalo. Kaj infanterianoj, senfortiĝadis, haltadis. Sed kavaliro, rajdanta en la unuaj vicoj en maŝkiraso, kuraĝa mar-
-
-grafo Albre˛to, nomata Urso, kaj apud li sinjoro brunvizaĝa
+sia ĉevalo. Kaj infanterianoj, senfortiĝadis, haltadis. Sed kavaliro, rajdanta en la unuaj vicoj en maŝkiraso, kuraĝa margrafo Albre˛to, nomata Urso, kaj apud li sinjoro brunvizaĝa
 
 kaj nigrahara, plenarmita, mem Otakaro la Nigra, gestis kaj
 
@@ -4462,9 +4194,7 @@ armeo en plena batalordo. Super aroj flirtis flagoj en la brila
 
 frosta aero kaj super ilin plej alten standardo de sankta Venceslao, standardo de la tuta armeo. Kapelano Vít ĝin tenis,
 
-surhavante kirason kaj kaskon; kun li ĉirkaŭ la standardo staris almenaŭ cent ĉeąj nobeloj kun elingitaj glavoj, kaj pre-
-
-postoj, kapelanoj, ĉiuj atentema gardistaro de la sankta signo.
+surhavante kirason kaj kaskon; kun li ĉirkaŭ la standardo staris almenaŭ cent ĉeąj nobeloj kun elingitaj glavoj, kaj prepostoj, kapelanoj, ĉiuj atentema gardistaro de la sankta signo.
 
 
 Okuloj de ĉies ĉe˛oj rigardis antaŭen, kie kontraŭ ili staris grandega malamika batalordo. ian finon ili ne vidatingis,
@@ -4679,9 +4409,7 @@ super amasoj da kaskoj, super standardoj da aroj, aperis subite granda birdo, ŝ
 
 aglo, pli blanka ol neĝo, kaj ĝia kapo brilis per oro, ankaŭ ĝia gorĝo, kaj heleco estis ĉirkaŭ ĝi.
 
-i ŝvebis super la ĉeą armeo, kaj ĝuste super la standardo de sankta Venceslao. Super ĝi ĝi flugis, kie ajn ĝi en la tu-
-
-multo kaj kirliĝado aperis kaj flirtis, portata de la plej supera burgrafo.
+i ŝvebis super la ĉeą armeo, kaj ĝuste super la standardo de sankta Venceslao. Super ĝi ĝi flugis, kie ajn ĝi en la tumulto kaj kirliĝado aperis kaj flirtis, portata de la plej supera burgrafo.
 
 Kaj la blankega, brila birdo, jen, komenciĝis kreski kaj kreskis, ĝiaj flugiloj vastiĝis pli kaj pli, ĝis ili etendiĝis super la tuta fera batalordo. El sub ĝiaj grandegaj flugiloj falis ombro sur
 
@@ -4699,9 +4427,7 @@ Poste subite ĝi estingiĝis, la blankega aglo malaperis en la
 
 aero kaj la ardanta suno denove brilis sur la tutan armeon.
 
-Tio estis en la vespra horo, kiam tra la Moravia Kampo tondris jubila kriado de la ĉeą armeo, kiam en polvonuboj hun-
-
-garoj estis fuĝantaj en sovaĝa kurego, en konfuzego reen al
+Tio estis en la vespra horo, kiam tra la Moravia Kampo tondris jubila kriado de la ĉeą armeo, kiam en polvonuboj hungaroj estis fuĝantaj en sovaĝa kurego, en konfuzego reen al
 
 la rivero, kumanoj-naĝistoj, tataroj, madjaroj kaj tuta ilia armeo, kiam en freneza timo ili ĉiuj estis saltantaj en Moravon,
 
@@ -4739,9 +4465,7 @@ en hela brilo la sanktajn heredantojn: unue sanktan Venceslaon en brilanta kiras
 
 glavon en ora glavingo kun perloj, kaj en la dekstra mano li
 
-portis sian standardon. Kaj post li sankta Adalberto en episkopa robo, poste sankta Prokopio abato, tiu havis abatan ba-
-
-stonon en la mano, kaj fine paŝis kvin martiroj* en monaą
+portis sian standardon. Kaj post li sankta Adalberto en episkopa robo, poste sankta Prokopio abato, tiu havis abatan bastonon en la mano, kaj fine paŝis kvin martiroj* en monaą
 
 robo.
 
@@ -4776,9 +4500,7 @@ La standardo de sankta Venceslao malaperis dum maltrankvilegoj, trafantaj nian p
 
 malaperis kaj en kiu tempo. Nur onidiro konsolas, ke ĝi ne
 
-estis detruita per malpia mano, ke ĝi ne estis predo de fremduloj, sed, ke ĝi estas en la patrio kaj denove tie, kie ĝi estadis kaj de kie ĝi estis prenita en tempo de terura danĝero aŭ-
-
-spicie kaj por kuraĝigo de la ĉeą armeo: en la ĉirkaŭmurigita
+estis detruita per malpia mano, ke ĝi ne estis predo de fremduloj, sed, ke ĝi estas en la patrio kaj denove tie, kie ĝi estadis kaj de kie ĝi estis prenita en tempo de terura danĝero aŭspicie kaj por kuraĝigo de la ĉeą armeo: en la ĉirkaŭmurigita
 
 preĝejeto en Vrbâany.
 
@@ -4822,9 +4544,7 @@ sola, en tristo kaj malĝojo. Sed Bruncvik sincere ŝnsolis,
 ke ŝi ne estos forlasita, ke li diris al ŝia patro, ke li restu ĉi tie kun ŝi kaj lin anstataŭu en la regado. Kaj depreninte sian ringon, li diris:
 
 
-”Jen mi konfidas al vi mian ringon kaj vian mi prenas desur via fingro. Kredu al neniu, eĉ se vi aŭdos kion ajn, ne kre-
-
-du, nur kiam vi mem ekvidos ĉi tiun ringon. Se vi ne vidos ĝin
+”Jen mi konfidas al vi mian ringon kaj vian mi prenas desur via fingro. Kredu al neniu, eĉ se vi aŭdos kion ajn, ne kredu, nur kiam vi mem ekvidos ĉi tiun ringon. Se vi ne vidos ĝin
 
 post sep jaroj, sciu, ke mi ne vivas plu.” Kiam poste ŝia patro
 
@@ -4868,10 +4588,7 @@ homojn, ĉu bestojn, ŝipojn, ĉion, kio estas kvindek mejlojn
 
 ĉirkaŭ ĝi, ĝi nerezisteble altiras al si, fakte albordigas, kaj kiu venas sur ĝin, tiu sur la Sukcena Monto devas resti kaj neniam, neniam plu forlasos ĝin.
 
-Tial la navigantoj tiom timis kaj lamentis, vidante, kien pelas ilin la vento. Vane ili preĝis, vane ili votis, por ke la ven-137
-
-
-to returniĝu. i ne returniĝis, sed pelis ilin plu, kaj kiam ili estis jam kvindek mejlojn antaŭ la monto, la ŝipo flugis rekte, direkte al la Sukcena Monto, flugis en ĝia flava brilo, kiu
+Tial la navigantoj tiom timis kaj lamentis, vidante, kien pelas ilin la vento. Vane ili preĝis, vane ili votis, por ke la vento returniĝu. i ne returniĝis, sed pelis ilin plu, kaj kiam ili estis jam kvindek mejlojn antaŭ la monto, la ŝipo flugis rekte, direkte al la Sukcena Monto, flugis en ĝia flava brilo, kiu
 
 leviĝis alten en la mallumo kaj verŝiĝis malproksimen sur la
 
@@ -4923,9 +4640,7 @@ unu post la alia.
 
 Jam nur Bruncvik kaj unu maljuna kavaliro, nomata Balad,
 
-restis el ĉiuj sub la Sukcena Monto. Tiu maljuna kavaliro, sidante kune kun Bruncvik kaj rigardante la vastan maron, ek-
-
-parolis subite al la juna princo:
+restis el ĉiuj sub la Sukcena Monto. Tiu maljuna kavaliro, sidante kune kun Bruncvik kaj rigardante la vastan maron, ekparolis subite al la juna princo:
 
 ”Kara sinjoro! Se via edzino, se viaj nobeloj scius pri via
 
@@ -4972,9 +4687,7 @@ kuŝis iliaj ombroj sur la sabla bordo, kie sub la suno blankis
 
 ostoj de pereintoj.
 
-Nur unusola vivulo tie estis: la maljuna, fidela kavaliro Balad, turmentata de malsato, senforta, sidis sur la sablo, apo-
-
-gante sin je ruinoj de la ŝipo kun formortinta ŝipanaro, kaj
+Nur unusola vivulo tie estis: la maljuna, fidela kavaliro Balad, turmentata de malsato, senforta, sidis sur la sablo, apogante sin je ruinoj de la ŝipo kun formortinta ŝipanaro, kaj
 
 per malklaraj okuloj triste rigardis alten, post la grandegan
 
@@ -5027,9 +4740,7 @@ Tiel decidiĝinte kaj elinginte la glavon, li ekatakis la verdetan metale brilan
 
 ripozi.
 
-Tiel Bruncvik restis sola en la batalo. Li batalis virece, hakoj de lia glavo nur ŝutiĝis sur la monstron; sed la drako es-
-
-tis nevenkebla. Bruncvik jam estis laca, ne plu li atakis, nur
+Tiel Bruncvik restis sola en la batalo. Li batalis virece, hakoj de lia glavo nur ŝutiĝis sur la monstron; sed la drako estis nevenkebla. Bruncvik jam estis laca, ne plu li atakis, nur
 
 defendis sin, kiam la leono, ripozinte, ege eksaltis kaj fulme
 
@@ -5043,17 +4754,13 @@ Li kolektis glanojn kaj fagofruktojn kaj grimpis sur altan
 
 kverkon. Tie li eksidis sur fortegaj branĉoj, kaŝis sin en densa foliaro de la malnova arbo kaj atendis, ĝis la leono foriros.
 
-Li atendis kaj atendis, tempeton, duontagon kaj la leono senĉese sidis sub la arbo kaj rigardis supren en la densan arbo-
-
-supron. Noktiĝis. Bruncvik dormetis dum ĝi sur la kverko.
+Li atendis kaj atendis, tempeton, duontagon kaj la leono senĉese sidis sub la arbo kaj rigardis supren en la densan arbosupron. Noktiĝis. Bruncvik dormetis dum ĝi sur la kverko.
 
 Kiam matene vekis lin malvarmo, kiam li malfermis la okulojn, la unua estis, rigardi la leonon. Kaj la leono ankoraŭ estis sub la kverko. i sidis tie kiel fidela hundo, kaj sidpasigis tiel ankaŭ la duan tagon, malĝoje rigardante al la arbosupro; sidpasigis ankaŭ la duan nokton kaj la lokon ne forlasis.
 
 Sed la trian tagon, kiam Bruncvik ne descendis desur la
 
-kverko, ekroris la ĉagrenita leono tiom forte, ke la kverko ektremis, kaj Bruncvik, pro inundo de la potenca sono konster-
-
-nita, ĉesis teniĝi sur la branĉo kaj falis teren. Tiel li kuŝis ege lezita kaj eĉ ne stariĝi li povis. Li estis malforta kaj havis nenion por manĝi; sed li ne restis sen helpo. La leono, forkurinta de li, post nelonge revenis, portante ĉasakiritan kapreoli-
+kverko, ekroris la ĉagrenita leono tiom forte, ke la kverko ektremis, kaj Bruncvik, pro inundo de la potenca sono konsternita, ĉesis teniĝi sur la branĉo kaj falis teren. Tiel li kuŝis ege lezita kaj eĉ ne stariĝi li povis. Li estis malforta kaj havis nenion por manĝi; sed li ne restis sen helpo. La leono, forkurinta de li, post nelonge revenis, portante ĉasakiritan kapreoli-
 
 non kaj tiun ĝi metis al la piedoj de Bruncvik.
 
@@ -5071,9 +4778,7 @@ malproksime ian kastelon. Li ekĝojis, ke denove li vidas homan restadejon, ĉar
 
 kaj li rapidis rekte al la maro, petante Disinjoron, ke li lasu lin tien alveni.
 
-Dek kvin tagoj pasis, antaŭ ol li trapenetris dezertajn montarojn kaj atingis la marbordon. Kaj tiu estis dezerta, sablo-
-
-za kaj ŝtonplena. Bruncvik, pelata de espero kaj sopiro pri la
+Dek kvin tagoj pasis, antaŭ ol li trapenetris dezertajn montarojn kaj atingis la marbordon. Kaj tiu estis dezerta, sabloza kaj ŝtonplena. Bruncvik, pelata de espero kaj sopiro pri la
 
 kastelo, tuj komencis perglave haki arbetojn kaj vergojn kaj
 
@@ -5175,9 +4880,7 @@ plej diversaj brilantaj serpentoj, saŭroj, serpentpupoj kaj strangaj aliaj mons
 
 Bruncvik tuj ŝate ekbatalis kontraŭ ili, fortigita per ringo,
 
-kiun la junulino donis al li kaj per kiu li akiris forton de dudek viroj, kaj krome fortigita pro sopiro liberigi la povran ju-
-
-nulinon. Kaj ankaŭ la leono ege helpis al li. i vipis la monstrojn per vosto, frakasis ilin per piedegoj, ŝiris ilin per dentoj, disspecigadis ilin, kaj tiel la tuta ŝuŝanta, siblanta fikreitaĵa-ro estis pereigita per ĝia forto kaj glavo de Bruncvik. Jam la
+kiun la junulino donis al li kaj per kiu li akiris forton de dudek viroj, kaj krome fortigita pro sopiro liberigi la povran junulinon. Kaj ankaŭ la leono ege helpis al li. i vipis la monstrojn per vosto, frakasis ilin per piedegoj, ŝiris ilin per dentoj, disspecigadis ilin, kaj tiel la tuta ŝuŝanta, siblanta fikreitaĵa-ro estis pereigita per ĝia forto kaj glavo de Bruncvik. Jam la
 
 juna kavaliro estis venkinto; jen terura bruego, kiel tondrado,
 
@@ -5189,9 +4892,7 @@ Nun komenciĝis sufero por Bruncvik. Li defendis sin, batalis, hakis la drakon, 
 
 sangis. Kiom da vundoj li ricevis, kiomfoje teren li estis faligita. Sed ĉiam la leono lin anstataŭis. Kaj kiam la leono laciĝis, rekolektiĝis Bruncvik kaj denove ekbatalis. La batalo daŭris
 
-de vesproj, la tutan nokton kaj la sekvan matenon, ĝis la tagmezo. Nur tiam falis Bazilisko, strĉeis la membrojn kaj mor-
-
-taĉis. La leono laŭtege ekroris, sed Bruncvik, vundoplena,
+de vesproj, la tutan nokton kaj la sekvan matenon, ĝis la tagmezo. Nur tiam falis Bazilisko, strĉeis la membrojn kaj mortaĉis. La leono laŭtege ekroris, sed Bruncvik, vundoplena,
 
 kuŝis sur la tero kvazaŭ senviva.
 
@@ -5226,9 +4927,7 @@ perdiĝis nostalgiaj ĝemoj de la juna kavaliro. Ofte ankaŭ soliĝinte li vagis
 
 Foje vagante tiel enpense li venis en kelspacon, kiun ĝis tiu
 
-tempo neniam li vidis. En la kelspaco sur ŝtona tablo li ekvidis malnovan glavon sen tenilo. Senvole li ĝin elingis kaj ri-
-
-gardante ĝin, li ekkonis, ke ĝi estas el elita ŝtalo, ege akra. Kaj
+tempo neniam li vidis. En la kelspaco sur ŝtona tablo li ekvidis malnovan glavon sen tenilo. Senvole li ĝin elingis kaj rigardante ĝin, li ekkonis, ke ĝi estas el elita ŝtalo, ege akra. Kaj
 
 ĝi ekplaĉis al li tiom, ke li deprenis la tenilon de sia glavo kaj surmetis ĝin sur la malnovan kaj tiun poste li enigis en la gla-vingon de sia glavo. Kaj poste la sian sen la tenilo li metis sur la ŝtonan tablon kaj foriris.
 
@@ -5292,9 +4991,7 @@ Kaj kun la vento blovis de la insulo ĉarmaj sonoj. Dolĉa
 
 ludo aŭdiĝis tie, ankaŭ gajaj fanfaroj kaj tamburado. Poste
 
-dolĉa kantado de viraj kaj virinaj voĉoj portiĝis al li per sorĉaj e˛oj super la ondoj tra la brilanta aero. Kaj Bruncvik ekso-
-
-piris pri homoj, kaj la koro kaj la dolĉa sono de la muziko tiris lin al la insulo.
+dolĉa kantado de viraj kaj virinaj voĉoj portiĝis al li per sorĉaj e˛oj super la ondoj tra la brilanta aero. Kaj Bruncvik eksopiris pri homoj, kaj la koro kaj la dolĉa sono de la muziko tiris lin al la insulo.
 
 Kiam li tie albordiĝis, li ekvidis grandan gajon, multajn homojn, sur ĉevaloj, piedirantojn, ĉiujn en riĉa robo, en veluro,
 
@@ -5400,9 +5097,7 @@ glavon. Mi promesas al vi, ke mi kondukos vin en vian patrion, nur ne murdu plu!
 
 Nur kiam li laŭ postulo de Bruncvik solenege promesis, ke
 
-ĉion li plenumos, ke kun ĉio, kion li havas ankaŭ kun la leono, sekure lin transportos en la ĉeąn landon, Bruncvik enin-
-
-gis la glavon. Kaj okazis, kiel Astriolo promesis. Estis ĵaŭdo,
+ĉion li plenumos, ke kun ĉio, kion li havas ankaŭ kun la leono, sekure lin transportos en la ĉeąn landon, Bruncvik eningis la glavon. Kaj okazis, kiel Astriolo promesis. Estis ĵaŭdo,
 
 ĵus krepuskiĝis, kiam li atingigis Bruncvikon sur limo de sia
 
@@ -5498,10 +5193,7 @@ nia patrio estos plej deprimita, almarŝos de Blaník sanktvenceslaaj kavaliroj 
 
 ĉeą lando ilin gvidos.
 
-Kaj kiam li rajdos sur Karol-ponto, stumblos lia blanka ĉevalo kaj per hufo elteriĝos la glavon de Bruncvik. Tiun sank-
-
-
-ta Venceslao ekkaptos kaj en furioza batalo eksvingos per ĝi
+Kaj kiam li rajdos sur Karol-ponto, stumblos lia blanka ĉevalo kaj per hufo elteriĝos la glavon de Bruncvik. Tiun sankta Venceslao ekkaptos kaj en furioza batalo eksvingos per ĝi
 
 super la kapo kaj ekkrios:
 
@@ -5536,9 +5228,7 @@ malhelan kaj sen ornamoj, nek strieto sur ĝi —”
 
 La abato por momento enpensiĝis, poste li leviĝis, kaj elirinte el sia ĉelo, li iris tra longa koridoro de la konvento malsupren trans la ŝtuparon al promenejo, ĉirkaŭanta kvietan
 
-”paradizan korton.” Tiu ĵus estis heliĝanta per fluo de sunradioj, kiuj komencis tien surfali. Ankaŭ en la promenejon pe-
-
-netris ilia ora brilo, pentrante sur pavimeroj kaj sur muro
+”paradizan korton.” Tiu ĵus estis heliĝanta per fluo de sunradioj, kiuj komencis tien surfali. Ankaŭ en la promenejon penetris ilia ora brilo, pentrante sur pavimeroj kaj sur muro
 
 ombrojn de la romanika kolonaro. Varmego de la aŭgusta
 
@@ -5555,9 +5245,7 @@ plenan lumon, kie tra la briletanta aera klare reliefiĝis la ĉir-kaŭaj konstr
 
 La abato direktis al portalo plena de superbaj ŝtonzonoj,
 
-riĉe ornamitaj per skulptado de petaloj, folioj kaj kurioza bestaro. Jen el pordo, tra kiu el la preĝejo blovis agrabla malvar-mo, estis eliranta tiu fremda sinjoro. Ankoraŭ li estis nudka-
-
-pa; brunvizaĝa li estis, nigrahara, altan frunton, larĝvizaĝa kaj iris iom malrekte. Kiam la abato ekrigardis liajn grandajn,
+riĉe ornamitaj per skulptado de petaloj, folioj kaj kurioza bestaro. Jen el pordo, tra kiu el la preĝejo blovis agrabla malvar-mo, estis eliranta tiu fremda sinjoro. Ankoraŭ li estis nudkapa; brunvizaĝa li estis, nigrahara, altan frunton, larĝvizaĝa kaj iris iom malrekte. Kiam la abato ekrigardis liajn grandajn,
 
 malhelajn okulojn, kiam la fremdulo ekparolis, tuj li ekkonis,
 
@@ -5610,9 +5298,7 @@ konvento. La abato volonte tiel faris kaj enkondukis la gaston
 
 tra koridoro ĝuste en la preĝejon. i estis alta, volba, trinava, inter si apartigita de rondformaj kolonoj, portantaj potencajn
 
-duonrondajn arkojn. Tra la tuta ampleksa spaco kun nemultaj fenestroj portiĝis nebulo de mistera duonlumo, en kiu ne-
-
-distingebliĝis multaj surmuraj pentraĵoj.
+duonrondajn arkojn. Tra la tuta ampleksa spaco kun nemultaj fenestroj portiĝis nebulo de mistera duonlumo, en kiu nedistingebliĝis multaj surmuraj pentraĵoj.
 
 ĉiuj ekgenuis antaŭ la ĉefa altaro; kiam poste la fremda
 
@@ -5642,9 +5328,7 @@ Kaj la imperiestro diris:
 
 ”Karaj patroj, ĉi tie sur dia loko mi anoncas al vi, kial mi
 
-venis. Mi aŭdis, ke en ĉi tiu monaęjo vi havas grandan trezoron. Se vere estas tiel, mi esperas, ke vi ne sekretigos ĝin an-
-
-taŭ mi. Kaj mi promesas al vi, ke nenion mi volas de ĝi preni, nek mi mem, nek pere de iu alia. Nur mi ŝatus ekvidi la
+venis. Mi aŭdis, ke en ĉi tiu monaęjo vi havas grandan trezoron. Se vere estas tiel, mi esperas, ke vi ne sekretigos ĝin antaŭ mi. Kaj mi promesas al vi, ke nenion mi volas de ĝi preni, nek mi mem, nek pere de iu alia. Nur mi ŝatus ekvidi la
 
 trezoron, nenion alian.”
 
@@ -5883,9 +5567,7 @@ abato.
 
 La sinjoro el Bergov pafiĝis el la refektorio, kaj tuj poste
 
-eniris tien kvar solduloj ĝiskole armitaj. Al tiuj sinjoro Mêsteckë transdonis la maljunan abaton. Tra la novembra nok-
-
-to eksonis sonorilo sonoriganta alarmon. Iu el la mona˛oj
+eniris tien kvar solduloj ĝiskole armitaj. Al tiuj sinjoro Mêsteckë transdonis la maljunan abaton. Tra la novembra nokto eksonis sonorilo sonoriganta alarmon. Iu el la mona˛oj
 
 
 alkuris al ĝi kaj sonorigis, farante alarmon. Sed apenaŭ nur li
@@ -5922,10 +5604,7 @@ Damaĝoj en la tuta monaęjo estis grandaj, sed la grandega subtera trezoro esti
 Post kvin jaroj sinjoro Mêsteckë el Opoâno, kiu pro sia krimo
 
 
-kun sia kunulo dum tumultoj kaj kaosoj tiam ĝeneralaj, eskapis la merititan punon, alvenis denove en la klostron de Opa-
-
-
-tovice, sed jam ne kiel rabisto, sed kiel ĝia defendanto. Li alkondukis tien garnizonon, egan aron da solduloj de imperies-
+kun sia kunulo dum tumultoj kaj kaosoj tiam ĝeneralaj, eskapis la merititan punon, alvenis denove en la klostron de Opatovice, sed jam ne kiel rabisto, sed kiel ĝia defendanto. Li alkondukis tien garnizonon, egan aron da solduloj de imperies-
 
 tro Sigmundo, en kies servojn li disponigis sntraŭ siaj
 
@@ -5953,9 +5632,7 @@ kaj kun Gradecianoj, kiuj ege venĝis al Opatovicanoj por la
 
 du malvenkoj kaj por multaj malvenkoj. La malnova, belkonstruita monaęjo estis forbruligita.
 
-Forbrulis konvento kaj ĉiaj konstruaĵoj: en herboza ebenaĵo apud Elbo, super kies verdaĵo kaj amasego da floroj bri-
-
-ladis orizitaj krucoj de la klostraj turoj kaj de la superba preĝejo, nigris ruinoj, frakasitaj promenejoj ĉirkaŭ la ”paradiza
+Forbrulis konvento kaj ĉiaj konstruaĵoj: en herboza ebenaĵo apud Elbo, super kies verdaĵo kaj amasego da floroj briladis orizitaj krucoj de la klostraj turoj kaj de la superba preĝejo, nigris ruinoj, frakasitaj promenejoj ĉirkaŭ la ”paradiza
 
 korto” sovaĝe prikreskita, kaj morta silento regis tie, kie iam
 
@@ -5999,9 +5676,7 @@ Tieuloj genuadis kaj preĝis kvazaŭ antaŭ la altaro; ne unu el
 
 ili ekaŭdis en tiu momento pian kantadon, kiu obtuze, kvazaŭ elfore, preter la tilio portiĝis kaj blovis plue, al la rivero, kie ĝi malfortiĝis kaj silentiĝis. —
 
-Sed ankaŭ dum la hela tago la mistera loko plenigis homojn de mirego, ĉefe ”sinjoron mastron” el la muelejo, junu-
-
-laron kaj muelhelpantojn. Foje du la regado de reĝo faksimiliano, patro de Rudolfo la Dua, ekhaltis radoj de la muelejo
+Sed ankaŭ dum la hela tago la mistera loko plenigis homojn de mirego, ĉefe ”sinjoron mastron” el la muelejo, junularon kaj muelhelpantojn. Foje du la regado de reĝo faksimiliano, patro de Rudolfo la Dua, ekhaltis radoj de la muelejo
 
 de Opatovice de si mem subite, akurate tagmeze.
 
@@ -6040,9 +5715,7 @@ Ferdinando venigis ilin tien, por ke ili trovu la subakviĝintan
 
 trezoron.
 
-Neniu malhelpis ilin, kaj tiel, kiam ili preparis sin, ili subakvigis sin en Elbo, sur tiu loko, kie eblis vidi la klostrajn ru-inojn. Tie unue ili volis esplori terenon kaj reston de la kon-
-
-struaĵoj. Sed longe ili ne eltenis tie. Du el ili tuj elnaĝis al la surfaco. Du restis tie iom pli longe. La kunuloj atendis ilin,
+Neniu malhelpis ilin, kaj tiel, kiam ili preparis sin, ili subakvigis sin en Elbo, sur tiu loko, kie eblis vidi la klostrajn ru-inojn. Tie unue ili volis esplori terenon kaj reston de la konstruaĵoj. Sed longe ili ne eltenis tie. Du el ili tuj elnaĝis al la surfaco. Du restis tie iom pli longe. La kunuloj atendis ilin,
 
 sed ne ĝisatendis ilin. Tiuj du ne plu revenis. Eble forportis
 
@@ -6071,9 +5744,7 @@ Svatopluk Âech.
 
 **I**
 
-Karolo la Kvara foje invitis al si al la praga kastelo arkiepiskopon Erneston el Pardubice, la plej superan kancelieron, burgrafon de la ĉe˛ia reĝolando kaj aliajn eminentajn ĉeąjn no-
-
-belojn kaj korteganojn, ankaŭ plurajn magistrojn renomajn
+Karolo la Kvara foje invitis al si al la praga kastelo arkiepiskopon Erneston el Pardubice, la plej superan kancelieron, burgrafon de la ĉe˛ia reĝolando kaj aliajn eminentajn ĉeąjn nobelojn kaj korteganojn, ankaŭ plurajn magistrojn renomajn
 
 pri scienco, inter ili ankaŭ sian astronomon. Li sidis kun ili en superba halo, kies ligna plafono estis ornamita per skulptaĵoj,
 
@@ -6104,9 +5775,7 @@ ili rigardis ĝian prilumatan spacon, la ĉefepiskopan palacon
 
 apud la rivero, kie brilis la orizita tegmento de ĝia defenda
 
-turo, trans kadukan ponton, la riveron brilantan kiel disverŝita arĝento, plue la ceteran Pragon, Judan kaj Malnovan Ur-
-
-bon, enfermitan per muregoj kaj bastionoj, super kiuj al la
+turo, trans kadukan ponton, la riveron brilantan kiel disverŝita arĝento, plue la ceteran Pragon, Judan kaj Malnovan Urbon, enfermitan per muregoj kaj bastionoj, super kiuj al la
 
 nokta ĉielo altiĝis turoj kaj kirkoj. Tie mallumis stratoj, domarkadoj, tie ĉio dronis en la lumo kaj ombroj kaj profunda
 
@@ -6114,9 +5783,7 @@ malhelo.
 
 Sed iom post Malnova Urbo, iom plue tra malkruta altaĵo,
 
-tra vasta spaco, kie blankis preĝejo de sankta Lazaro, kie libere kaj ne en amaso da domoj staris preĝejo de sankta Pet-
-
-ro sur Zderaz-Monteto, kie dormetis vilaĝo Opatovice kaj kie
+tra vasta spaco, kie blankis preĝejo de sankta Lazaro, kie libere kaj ne en amaso da domoj staris preĝejo de sankta Petro sur Zderaz-Monteto, kie dormetis vilaĝo Opatovice kaj kie
 
 pli supre en la pala brileto altiĝis kirko de sankta Stefano en
 
@@ -6177,9 +5844,7 @@ Urbo — pereos pro terura inundo. ĉio estos detruita, ĉio, kaj
 
 tiel, ke eĉ ne ŝtono sur ŝtono restos.”
 
-ĉiuj ĉirkaŭe ektimis kaj ekrigardis la reĝon, kiu staris embarase evidente afliktita. ubite li turniĝis al la urbo, mans-
-
-vingis tiudirekten kaj vokis:
+ĉiuj ĉirkaŭe ektimis kaj ekrigardis la reĝon, kiu staris embarase evidente afliktita. ubite li turniĝis al la urbo, mansvingis tiudirekten kaj vokis:
 
 ”Kaj ne pereos Prago! i restos, estos! Eĉ se ankaŭ Negranda Urbo kaj Malnova Urbo foje pereus, estos ĉi tie alia. Tie mi
 
@@ -6189,9 +5854,7 @@ Li montris post Malnovan Urbon, supren tra vasta altaĵo,
 
 al kampoj kaj fruktĝardenoj, al vilaĝoj Rybnik kaj Opatovice.
 
-ĉiuj senŝarĝiĝis, ĉies vangoj sereniĝis naj la saĝa arkiepiskopo esprimis tion, kion la ĉeąj kaj nobeloj korteganoj tiumo-
-
-mente sentis kaj el la tuta koro deziris al sia reĝo:
+ĉiuj senŝarĝiĝis, ĉies vangoj sereniĝis naj la saĝa arkiepiskopo esprimis tion, kion la ĉeąj kaj nobeloj korteganoj tiumomente sentis kaj el la tuta koro deziris al sia reĝo:
 
 ”Dio benu vian majeston.”
 
@@ -6207,9 +5870,7 @@ kaj pridemandadis lin, interparolis, pridonacis, ĝojante, ke la
 
 verko sukcese progresas.
 
-Nur unufoje li ekkoleris, nome, kiam reveninte el la germana regno, tuj li venis rigardi Novan Urbon kaj trovis, ke me-
-
-zuristoj alfaris dum lia neĉeesto novan straton. i kondukis
+Nur unufoje li ekkoleris, nome, kiam reveninte el la germana regno, tuj li venis rigardi Novan Urbon kaj trovis, ke mezuristoj alfaris dum lia neĉeesto novan straton. i kondukis
 
 al preĝejo de sankta Henriko, kaj jam domoj estis konstruataj en ĝi.
 
@@ -6232,9 +5893,7 @@ Tiel kreskis Nova Urbo; konstruaĵoj kreskis kiel fungoj post
 
 pluvo. Sed ne konstruis nur novaj urbanoj, konstruis ankaŭ
 
-la ĉeą regnestro mem. Kaj tiu plej multekoste: klostrojn, preĝejojn kun turoj. Tiel li fondis ankaŭ preĝejon de sankta Je-
-
-ronimo kaj apud ĝi monaęjon de benediktanoj sur Skalky,
+la ĉeą regnestro mem. Kaj tiu plej multekoste: klostrojn, preĝejojn kun turoj. Tiel li fondis ankaŭ preĝejon de sankta Jeronimo kaj apud ĝi monaęjon de benediktanoj sur Skalky,
 
 surloke, kie antaŭ jarcentoj verdis bosko de diino Morana.
 
@@ -6274,9 +5933,7 @@ nome sur la plej alta loko de Nova Urbo, kontraŭ Vyôehrad
 
 malmulte ekmiris, kiel bele, sed ankaŭ aŭdace ĉio estis elpensita.
 
-Li miris, miris ankaŭ ekspertoj, spertaj, elprovitaj konstruistoj, kaj asertis, ke ilia juna kunulo ne efektivigos tiun pre-
-
-ĝejon, ke li ne finfaros la grandegan arkaĵon, kiel li ĝin projektis. Sed la reĝo tamen konfidis la verkon al la juna artisto, kaj tiu, sopirante realigi konstruaĵon, kiun ĝis tiu tempo Prago ne vidis, kun elano, plena de entuziasmo eklaboris.
+Li miris, miris ankaŭ ekspertoj, spertaj, elprovitaj konstruistoj, kaj asertis, ke ilia juna kunulo ne efektivigos tiun preĝejon, ke li ne finfaros la grandegan arkaĵon, kiel li ĝin projektis. Sed la reĝo tamen konfidis la verkon al la juna artisto, kaj tiu, sopirante realigi konstruaĵon, kiun ĝis tiu tempo Prago ne vidis, kun elano, plena de entuziasmo eklaboris.
 
 Li konstruis kaj konstruis kaj la preĝejo okedre starigita videble kreskis. Jam la muroj altiĝis, en ili estis jam duoblaj kaj trioblaj fenestroj belege rondarkaj, jam staris portalo riĉstria, per multaj folioj, statuetoj kaj krucita bukedo ornamita, jam
 
@@ -6290,17 +5947,13 @@ ne estis videbla pro aro da traboj, fostoj kaj multo da tabuloj, kaj jam ekspert
 
 daŭrigos, la tuta aŭdaca kupolo malstreĉiĝos, krevos, kaj tutcerte ruiniĝos.
 
-La paroloj efikis. Fido de la juna majstro ekŝancelis en fundamento. Li komencis timi kaj vipero de dubo kaj malkonfi-
-
-do komencis lin turmenti. Jam li ne rapidis al la konstruejo
+La paroloj efikis. Fido de la juna majstro ekŝancelis en fundamento. Li komencis timi kaj vipero de dubo kaj malkonfido komencis lin turmenti. Jam li ne rapidis al la konstruejo
 
 kun tia certeco kaj ĝojo kiel iam. Kaj hejme, en solejo, li havis nek ripozon nek trankvilon. Li kalkulis, desegnis, ĉu la
 
 volbo eltenos, meditis, konsideris tage-nokte.
 
-Zorgo, maltrankvilo forpelis dormon de li. Longe ĝisnokte Ii sidadis en sia laborejo, kaj kuŝiĝinte ankoraŭ li konside-
-
-ris, aŭ rememorigadis al si parolojn de kolegoj konstruistoj,
+Zorgo, maltrankvilo forpelis dormon de li. Longe ĝisnokte Ii sidadis en sia laborejo, kaj kuŝiĝinte ankoraŭ li konsideris, aŭ rememorigadis al si parolojn de kolegoj konstruistoj,
 
 de la junaj kaj maljunaj, iliajn riproĉojn, iliajn antaŭtimojn,
 
@@ -6316,17 +5969,13 @@ tia nokto li elkuris eksteren kaj hastis supren al Nova Urbo.
 
 Tie en malhelo nigris lia verko, ankoraŭ ne fnstruita
 
-kirko kaj en la trabaro. Bruo de marteloj nun ne sonis, la konstruaĵo estis silenta, forlasita. Nur ĝia kreanto ĝin ĉirkaŭira-
-
-dis, rigardante ĝin, direktante la vidon supren, tien, kie komencis altiĝi la volbo. Poste li traŝoviĝis internen, en la estontan kirkan spacon, kie estis sonontaj kantikoj kaj preĝoj.
+kirko kaj en la trabaro. Bruo de marteloj nun ne sonis, la konstruaĵo estis silenta, forlasita. Nur ĝia kreanto ĝin ĉirkaŭiradis, rigardante ĝin, direktante la vidon supren, tien, kie komencis altiĝi la volbo. Poste li traŝoviĝis internen, en la estontan kirkan spacon, kie estis sonontaj kantikoj kaj preĝoj.
 
 Tra la fenestroj ankoraŭ ne vitritaj rigardis ĉi tien stelriĉa
 
 ĉielo kaj verŝiĝis luno de la luno. En tiu duonbrilo ĉirkaŭrigardis la morna, malkvietega artisto tra la spaco, sed tuj li fiksis sian rigardon supren al la arkaĵo, kiu vastiĝis kaj nigris en la trabaro.
 
-Sed la konstruisto ĝin vidis tiumomente jam preta, aŭdace transarkita, ĝian nervuron formanta grandan okpintan ste-
-
-lon kaj en ĝi du malpli grandajn, vidis arkaĵon ornamitan kolore, per oro, vidis jam la kirkon en plena sunlumo, brilanta
+Sed la konstruisto ĝin vidis tiumomente jam preta, aŭdace transarkita, ĝian nervuron formanta grandan okpintan stelon kaj en ĝi du malpli grandajn, vidis arkaĵon ornamitan kolore, per oro, vidis jam la kirkon en plena sunlumo, brilanta
 
 
 per pompo. Kaj eniradis reĝoj kaj korteganoj, la popolo, kaj
@@ -6353,9 +6002,7 @@ estu videbla la fama verko. Sed neniu el la masonistoj, nek el
 
 la laboristoj volis la trabaron malkonstrui. ĉiu timis, ke la
 
-volbo falos, tuj kiam oni ekmovos la trabaron. Vane instigadis la juna konstruisto siajn homojn, vane li promesis rekom-
-
-pencon al ili. Poste li mem volis tion fari, sed pli aĝaj kunuloj ne permesis kaj ne allasis lin al la trabaro.
+volbo falos, tuj kiam oni ekmovos la trabaron. Vane instigadis la juna konstruisto siajn homojn, vane li promesis rekompencon al ili. Poste li mem volis tion fari, sed pli aĝaj kunuloj ne permesis kaj ne allasis lin al la trabaro.
 
 ”Mi bruligos ĝin do!” li decidiĝis, kiel la diablo mem flustris al li.
 
@@ -6363,9 +6010,7 @@ Densaj homamasoj staris ĉirkaŭ la nova konstruaĵo kaj avide atendis, kio okaz
 
 ekscitite elirantan el la kirko. Apenaŭ li elpaŝis kaj kvazaŭ
 
-ektondris; grandega bruego, kvazaŭ la kirko ruiniĝas, tremigis la aeron. La homoj konsternite ekkriis kaj en kaoso kom-
-
-encis turni sin, fuĝi kaj krii, ke la trabaro falis.
+ektondris; grandega bruego, kvazaŭ la kirko ruiniĝas, tremigis la aeron. La homoj konsternite ekkriis kaj en kaoso komencis turni sin, fuĝi kaj krii, ke la trabaro falis.
 
 Neniu tiumomente rememoris la konstruiston. Tiu pro la
 
@@ -6431,9 +6076,7 @@ estis ŝanĝiĝanta, kaj bataloj apartigadis kaj incitadis popolon
 
 de la sama sango, de la sama lingvo. Nur ĝi restis kara al ĉiuj
 
-dum la jarcentoj, dum la tumultoj kaj en tempoj de humiligo kaj sveno ĝi eltenis, dura kaj forta, memoranto de pli bo-
-
-naj tempoj kaj de gloro, el kiu ĝi devenis, kaj kiu estis konsolo, fortigo de la malfortaj. El ĉiuj pontoj Karol-ponto estas la plej firma, tiel oni rakontas, ĉar dum ĝia konstruado estis
+dum la jarcentoj, dum la tumultoj kaj en tempoj de humiligo kaj sveno ĝi eltenis, dura kaj forta, memoranto de pli bonaj tempoj kaj de gloro, el kiu ĝi devenis, kaj kiu estis konsolo, fortigo de la malfortaj. El ĉiuj pontoj Karol-ponto estas la plej firma, tiel oni rakontas, ĉar dum ĝia konstruado estis
 
 
 miksita kalko kun ovoj. Da ili necesis sennombraj sesdekoj
@@ -6444,9 +6087,7 @@ amasego da masonaĵo.
 
 En Prago oni ne havigis tiom da ovoj, en ĉirkaŭaĵo ankaŭ
 
-ne estis tiom da ovoj, kiuj necesis. Tial Karolo la IV-a ordonis al ĉiuj urboj en la ĉeą reĝolando, ke ĉiu urbo sendu cer-
-
-tan nombron da ovo-sesdekoj por konstruado de la Praga
+ne estis tiom da ovoj, kiuj necesis. Tial Karolo la IV-a ordonis al ĉiuj urboj en la ĉeą reĝolando, ke ĉiu urbo sendu certan nombron da ovo-sesdekoj por konstruado de la Praga
 
 ponto. Ili sendadis, veturilo post veturilo alvenadis, de ĉiuj
 
@@ -6506,9 +6147,7 @@ mizero kaj ordonis, ke la sekvan tagon sur tiu sama loko kaj
 
 en la sama horo denove ili kunvenu. Kiam tiel okazis, li igis
 
-konduki ilin per siaj homoj sur altaĵon Petĝín, kaj mem alrajdinte al ili, ordonis ke tiuj rompu ŝtonon, tiuj fosu fundamen-
-
-tojn, la aliaj konstruu la muron de Vultavo trans Petĝín ĝis
+konduki ilin per siaj homoj sur altaĵon Petĝín, kaj mem alrajdinte al ili, ordonis ke tiuj rompu ŝtonon, tiuj fosu fundamentojn, la aliaj konstruu la muron de Vultavo trans Petĝín ĝis
 
 monaęjo Strahov.
 
@@ -6580,9 +6219,7 @@ Tiun minejon, kiu alportis al li feliĉon, li nomis pro dankemo vualo. En Prago 
 
 konstruigis al si pompan domon, unu el la plej grandaj kaj
 
-belaj el la tuta Prago. Tri pordegoj kondukis al ĝia korto vestiblojn li havis en teretaĝo, supre turetojn kaj belajn skulpti-
-
-tajn balkonaĵojn. Rotlev tie loĝis en ĉambroj kaj kameroj riĉe
+belaj el la tuta Prago. Tri pordegoj kondukis al ĝia korto vestiblojn li havis en teretaĝo, supre turetojn kaj belajn skulptitajn balkonaĵojn. Rotlev tie loĝis en ĉambroj kaj kameroj riĉe
 
 establitaj, ĝis poste ilin ĉiujn kaj ampleksajn halojn li cedis al Karola Kolegio. El la ora mino devenis tiu pompa domo, poste ĝi mem iĝis mino, el kiu oni ekspluatis oron de instruiteco kaj klereco dum multaj generacioj enlandaj kaj fremdaj.
 
@@ -6625,9 +6262,7 @@ Sono de ĉaskornoj ne ekbruis tra ilia silento, hundogregoj
 
 ne bojis kaj voĉoj de ĉasistoj bruis nek tra valoj nek tra bunte kolorita deklivo. Maljuna kverko en la arbaro, preter kiu
 
-oni iradas al sankta Johano sub Roko, staris forlasita. Ne venadis la bona reĝo Karolo la IV-a, por ripozi sub ĝia branĉlar-
-
-ĝa arbokrono sur eliĝintaj muskokovritaj radikoj, kiel li faris
+oni iradas al sankta Johano sub Roko, staris forlasita. Ne venadis la bona reĝo Karolo la IV-a, por ripozi sub ĝia branĉlarĝa arbokrono sur eliĝintaj muskokovritaj radikoj, kiel li faris
 
 ĉiujare.
 
@@ -6743,9 +6378,7 @@ estis jungitaj al la veturilo. ĉirkaŭe jam atendis sur ĉevaloj
 belvestita sekvantaro de la reĝo kaj la arlekeno sur mikskolora ĉevalino. Nur ĵito mankis, kvankam estis al li ordonite
 
 
-esti ankaŭ en la akompanantaro. La reĝo estis jam alvenanta, sed ĵito nenie. La reĝo eksidante demandis pri li kaj aŭdin-
-
-te, ke li ne estas tie, tre morniĝis.
+esti ankaŭ en la akompanantaro. La reĝo estis jam alvenanta, sed ĵito nenie. La reĝo eksidante demandis pri li kaj aŭdinte, ke li ne estas tie, tre morniĝis.
 
 Jen aŭdiĝis el la apuda korto kikerikado, ega kikerikado,
 
@@ -6757,9 +6390,7 @@ de jungitaj nigraj kokoj. La unua paro la plej malgranda, la
 
 dua pli granda, la tria la plej granda. Nigra plumaro metale
 
-brilis, ruĝaj krestoj fajris. ĉiu koko havis ĉe la beko rimeneton kaj ĉiuj rimenetoj konverĝis en la mano de ĵito. La ĵong-
-
-listo staris sur la ĉaro kaj direktis la strangan jungitaron.
+brilis, ruĝaj krestoj fajris. ĉiu koko havis ĉe la beko rimeneton kaj ĉiuj rimenetoj konverĝis en la mano de ĵito. La ĵonglisto staris sur la ĉaro kaj direktis la strangan jungitaron.
 
 La reĝo ridis kaj diris, ke ĵito havas je unu jungitaro pli ol
 
@@ -6777,10 +6408,7 @@ memoru!”
 
 Sed la bakisto ne memoris, neglektis, kaj elpelis la aĉetitajn
 
-porkojn al vadejo. Kiam ili enkuris la riveron, tuj ili subakviĝis, kaj anstataŭ ili elnaĝis supren tridek pajlofaskoj. La baki-188
-
-
-sto atendis la porkojn, ĝis ili elmergiĝos; sed ili ne elmergiĝis, kaj la pajlofaskoj el aĉa pajlo drivis pluen kaj pluen. La avara bakisto kuris sur la bordo tien kaj reen, kriis kaj insultis, tuj la porkojn vokis, tuj al la pajlofaskoj montris, ke ili fornaĝos, ke oni kaptu ilin, ke ili fornaĝos.
+porkojn al vadejo. Kiam ili enkuris la riveron, tuj ili subakviĝis, kaj anstataŭ ili elnaĝis supren tridek pajlofaskoj. La bakisto atendis la porkojn, ĝis ili elmergiĝos; sed ili ne elmergiĝis, kaj la pajlofaskoj el aĉa pajlo drivis pluen kaj pluen. La avara bakisto kuris sur la bordo tien kaj reen, kriis kaj insultis, tuj la porkojn vokis, tuj al la pajlofaskoj montris, ke ili fornaĝos, ke oni kaptu ilin, ke ili fornaĝos.
 
 Kaj ili fornaĝis. La bakisto furioza pro perdo de tiom da
 
@@ -6808,9 +6436,7 @@ restis? La lezo estis evidenta, la gastejestro kaj la gastoj atestis, ke la baki
 
 la elŝiritan kruron, reĝustigis ĝin per unufojo, tiel ke sen lambastono, vigle, per firma elasta paŝo li estid eliranta kiel venkinto el la juĝejo. Kaj la avara bakisto ankoraŭ rikoltis multe
 
-da moko. ĉie oni rakontis moke pri li, kiel li sukcesis. Eĉ sentenco el tio estiĝis: Vi gajnos same kiel bakisto Miąl je por-
-
-koj.”
+da moko. ĉie oni rakontis moke pri li, kiel li sukcesis. Eĉ sentenco el tio estiĝis: Vi gajnos same kiel bakisto Miąl je porkoj.”
 
 
 Nelonge poste havis ĵito kelkajn ĉagrenajn tagojn. Al reĝo
@@ -6953,9 +6579,7 @@ tial jam li estis ege trista.
 
 Dum ŝvitiga somero, ĉirkaŭ festotago de sankta Bartolomeo, li sendis sian gardiston al Praganoj, postulante, ke oni
 
-permesu al li iri en banejon, kiu estis plej proksima al la urbodomo. Sinjoroj magistratanoj longe konsiliĝis, ĝis fine ta-
-
-men ili faris laŭ volo de la reĝo. Tiel reĝo Venceslao denove
+permesu al li iri en banejon, kiu estis plej proksima al la urbodomo. Sinjoroj magistratanoj longe konsiliĝis, ĝis fine tamen ili faris laŭ volo de la reĝo. Tiel reĝo Venceslao denove
 
 iĝis libera, eĉ se nur por mallonge, kaj ne kiel reĝo, sed kiel
 
@@ -6983,9 +6607,7 @@ Petĝín, post ĝi pli malproksime sur supro brilegis orizitaj tegmentoj sur tur
 
 serena ĉielo, ĉio tiel belega en inundo de la dia suno.
 
-Kaj la reĝo eksopiris la liberecon pli ol en la prizono. Nemalproksime apud la pordo sub maljuna saliko ripozis boa-
-
-to, kviete, senmove kaj remilo kuŝis en ĝi. Jen eniris sur la
+Kaj la reĝo eksopiris la liberecon pli ol en la prizono. Nemalproksime apud la pordo sub maljuna saliko ripozis boato, kviete, senmove kaj remilo kuŝis en ĝi. Jen eniris sur la
 
 balkoneton virino, servanta en la banejo. Apenaŭ la reĝo ekvidis ŝin, jam li gestis al ŝi kaj rapide demandis ŝin, ĉu ŝi sci-as remi. Kiam ŝi jesis, li diris al ŝi.
 
@@ -6995,25 +6617,17 @@ cin, ci ne bedaŭros. Sed rapide, antaŭ ol tiuj en la kamero
 
 eliros el la bano.”
 
-Li descendis ŝtupareton desur la balkoneto, la banservistino post lin; la reĝo en la boaton, ŝi post lin, kaj rapide dis-liginte la boaton, ŝi forpuŝis de la bordo kaj remis transver-
-
-se al la kontraŭa bordo. ŝi remis impete, tutforte kaj lerte;
+Li descendis ŝtupareton desur la balkoneto, la banservistino post lin; la reĝo en la boaton, ŝi post lin, kaj rapide dis-liginte la boaton, ŝi forpuŝis de la bordo kaj remis transverse al la kontraŭa bordo. ŝi remis impete, tutforte kaj lerte;
 
 antaŭ ol la gardistoj eliris el la kamero, albordiĝis la boato en malhela ombro sub branĉoriĉaj arboj. Ili saltis sur la bordon
 
-kaj jam plu ili kuris en ombro de la arboj kaj arbedoj, laŭ veproj sur la bordo, senĉese supren kontraŭ la fluo, ĝis ili trovi-
+kaj jam plu ili kuris en ombro de la arboj kaj arbedoj, laŭ veproj sur la bordo, senĉese supren kontraŭ la fluo, ĝis ili troviĝis proksime apud vilaĝo ˘u˛le.
 
-ĝis proksime apud vilaĝo ˘u˛le.
-
-Tie sur bordo ili trovis malplenan boaton, en kiu tuj ili eksidis, kaj Zuzana, tiel nomiĝis la banservistino, remis deno-
-
-ve al la kontraŭa bordo. Kaj feliĉe ili atingis ĝin. La reĝo estis savita. Ili eniris arbarojn kaj la arbaro kaj krepusko ilin
+Tie sur bordo ili trovis malplenan boaton, en kiu tuj ili eksidis, kaj Zuzana, tiel nomiĝis la banservistino, remis denove al la kontraŭa bordo. Kaj feliĉe ili atingis ĝin. La reĝo estis savita. Ili eniris arbarojn kaj la arbaro kaj krepusko ilin
 
 ŝirmis; ili ne misvojis, kvankam jam vesperiĝis, ĉar reĝo Venceslao bonege konis la tutan regionon, kie ofte li ĉasis. Antaŭ
 
-ol pasis du horoj, ili staris sur rando de arbaro apud Kunratice ĉe rivereto sub monteto, sur kiu altiĝis la reĝa Nova Kas-
-
-telo. Oni lumis tie kaj brilo de la lumoj perdiĝis en la mallumo. En tiu kastelo havis la reĝo garnizonon fidele sindonan.
+ol pasis du horoj, ili staris sur rando de arbaro apud Kunratice ĉe rivereto sub monteto, sur kiu altiĝis la reĝa Nova Kastelo. Oni lumis tie kaj brilo de la lumoj perdiĝis en la mallumo. En tiu kastelo havis la reĝo garnizonon fidele sindonan.
 
 Kastelestro tute ne volis kredi al gardistoj, anoncintaj al li, ke antaŭ la pordego staras lia majesto, la reĝo mem. Kiam la
 
@@ -7048,13 +6662,9 @@ al ŝi pro la pruvita fideleco, ke ŝi liberigis lin el la malliberejo.
 
 Krome li donis al ĉiuj banservistoj kaj ilia metio tre favoran dokumenton, ĉar per tiu dokumento li egalrajtigis ilin
 
-kun ĉiuj aliaj metiistoj. Krome li permesis al ili uzadi embleme bluan zonon nodligitan en ora kampo, meze de kiu ata-
+kun ĉiuj aliaj metiistoj. Krome li permesis al ili uzadi embleme bluan zonon nodligitan en ora kampo, meze de kiu ataras alciono.
 
-ras alciono.
-
-Ekde tiu tempo ĝis la nuntenpo la bandomo apud ŝtonponto nomiĝas ”reĝa.” La bravan Zuzanan rememorigas bil-
-
-do sur volbo de ponta malnovurba turo, prezentanta la banservistinon en blanka subvesto, tenanta en la maldekstra
+Ekde tiu tempo ĝis la nuntenpo la bandomo apud ŝtonponto nomiĝas ”reĝa.” La bravan Zuzanan rememorigas bildo sur volbo de ponta malnovurba turo, prezentanta la banservistinon en blanka subvesto, tenanta en la maldekstra
 
 mano pendigitan sitelon, en la dekstra verdan betulan faskon.
 
@@ -7093,9 +6703,7 @@ alpaŝis al la fenestro, kiel la reĝo mansignis.
 
 atendas, kio okazos kun mi — ”
 
-La maljuna magistro momenton silentis, poste levis la dekstran manon kaj montrinte eksteren, kie super la ne fn-
-
-struita preĝeja konstruaĵo nigre altiĝis ĝia turo al la nokta
+La maljuna magistro momenton silentis, poste levis la dekstran manon kaj montrinte eksteren, kie super la ne fnstruita preĝeja konstruaĵo nigre altiĝis ĝia turo al la nokta
 
 ĉielo, diris:
 
@@ -7128,9 +6736,7 @@ Ankoraŭ tiumomente li venigis ĉefon de la konstruado, ne
 
 atentante lian miregon, aflikton kaj petojn, ordonis al li, ke
 
-oni malkonstruu la sanktvitan turon, tuj, matene oni eklaboru. La reĝo mem, tuj ĉe la tagiĝo seligis sian ĉevalon kaj for-
-
-rajdis kun kelkaj korteganoj el Hradĉany al Nova Kastelo
+oni malkonstruu la sanktvitan turon, tuj, matene oni eklaboru. La reĝo mem, tuj ĉe la tagiĝo seligis sian ĉevalon kaj forrajdis kun kelkaj korteganoj el Hradĉany al Nova Kastelo
 
 apud Kunratice. —
 
@@ -7184,9 +6790,7 @@ Reĝo Venceslao ankaŭ post la morto ne havis trankvilon.*
 
 Pasis pluraj jaroj, antaŭ ol li ekripozis en la sankvita katedralo proksime al sia pli feliĉa patro. Silento regis en la reĝa kripto kaj silento super ĝi, en la katedralo kaj ĉirkaŭe. Marteloj ne plu frapis, ne albatadis, adzoj ne frapegis sur trabaroj, en
 
-ŝtonminejo estis malplene, la bruon ne trapenetradis grincado de veturiloj kun ŝtonoj kaj sablo, aŭdiĝis vokado de labo-
-
-ristoj nek supre, nek malsupre. La konstruado de la sublima
+ŝtonminejo estis malplene, la bruon ne trapenetradis grincado de veturiloj kun ŝtonoj kaj sablo, aŭdiĝis vokado de laboristoj nek supre, nek malsupre. La konstruado de la sublima
 
 preĝejo, kiun komencis Karolo, kaj en kiu daŭrigis la filo Venceslao, tute ĉesis.
 
@@ -7296,9 +6900,7 @@ farinta la verkon inĝenie kaj mirige.
 
 Ankaŭ magistroj en malhelaj manteloj kaj tabardoj, starantaj pli proksime al la turo kaj trarigardantaj la astronomian
 
-horloĝon, laŭdis ĝian farinton. Ili staris serioze, magraj, obezaj, ĉar parolis latine, ĉeę kaj nur pri la cirkloj kaj signoj de la horloĝego. Ili ekridetis nur super la koko, figuroj, la Morto, maljunulo kaj la aliaj, unu el ili malestima esprimiĝis an-
-
-taŭ bakalaŭroj kaj studentoj, kiam la Morto averte sonorigis
+horloĝon, laŭdis ĝian farinton. Ili staris serioze, magraj, obezaj, ĉar parolis latine, ĉeę kaj nur pri la cirkloj kaj signoj de la horloĝego. Ili ekridetis nur super la koko, figuroj, la Morto, maljunulo kaj la aliaj, unu el ili malestima esprimiĝis antaŭ bakalaŭroj kaj studentoj, kiam la Morto averte sonorigis
 
 kaj la koko kokerikis, ke ĉi tiuj burleskuloj kaj similaj aparatoj estas faritaj nur por mirigo kaj spektaklo de la ordinara
 
@@ -7343,15 +6945,11 @@ viron. Diskoniĝis, ke li estas majstro Hanuô patro kaj majstro
 
 de la nova horloĝego.
 
-ĉiuj salutis lin respekte, ankaŭ magistroj el kolegio; li modeste dankis, kaj tuj kiam la urbestro kaj magistratanoj hal-
-
-tis antaŭ la horloĝego, li komencis ekspliki al ili laŭ ilia deziro ĉiajn signojn kaj cirklojn.
+ĉiuj salutis lin respekte, ankaŭ magistroj el kolegio; li modeste dankis, kaj tuj kiam la urbestro kaj magistratanoj haltis antaŭ la horloĝego, li komencis ekspliki al ili laŭ ilia deziro ĉiajn signojn kaj cirklojn.
 
 Li parolis pri steloj, pri la suno; poste pri la luno li rakontis, kion la horloĝego montras pri ĝi, kiam komenciĝas la
 
-unua krescento, kiam plenluno kaj kiam estas la lasta krescento, kiel ĝi kreskas kaj malkreskas. Ankaŭ pri la dek du sig-
-
-noj, kiam kaj kiuj ses signoj estas super la tero kaj kiuj ses sub la tero.
+unua krescento, kiam plenluno kaj kiam estas la lasta krescento, kiel ĝi kreskas kaj malkreskas. Ankaŭ pri la dek du signoj, kiam kaj kiuj ses signoj estas super la tero kaj kiuj ses sub la tero.
 
 
 Kaj plue klarigis majstro Hanuô, ke la astronomia horloĝo
@@ -7401,9 +6999,7 @@ certe li pro tio freneziĝus.
 
 Unu el la magistroj de Karol-Kolegio aldonis post tiu parolo, ke li estis en Italio kaj Francio, ke tie li vidis grandajn kaj rimarkindajn horloĝegoj, sed tian neni.
 
-”Kaj mi ne scias kaj ne kredas,” li aldiris, ”ke en iu regiono de la mondo oni povus trovi pli majstran kaj kuriozan hor-
-
-loĝegon. Nur en kazo, se majstro Hanuô ankoraŭ ie farus tian
+”Kaj mi ne scias kaj ne kredas,” li aldiris, ”ke en iu regiono de la mondo oni povus trovi pli majstran kaj kuriozan horloĝegon. Nur en kazo, se majstro Hanuô ankoraŭ ie farus tian
 
 horloĝon.
 
@@ -7472,9 +7068,7 @@ majstro embarasiĝis, volis demandi, kion ili volas, sed jam du
 
 el ili saltis sur lin, la tria estingis la kandelojn kaj ili trenis lin, ŝtopinte lian buŝon, al la flagranta kameno.
 
-En la domo oni dormis kaj ne aŭdis la impetajn paŝojn supre, en la ĉambreto de majstro Hanuô, same neniu en la do-
-
-mo sciis, ke la tri maskitoj malfermis al si per dirko pordeton
+En la domo oni dormis kaj ne aŭdis la impetajn paŝojn supre, en la ĉambreto de majstro Hanuô, same neniu en la domo sciis, ke la tri maskitoj malfermis al si per dirko pordeton
 
 al korteto, tra tie en la domon kaj denove tra tie post sufiĉe
 
@@ -7513,10 +7107,7 @@ granda verko. Senĉese sonis en liaj oreloj la vortoj, kiujn vokis al li iu el l
 
 horloĝegon vi jam ne faros!”
 
-Jen lia rekompenco, tion li havis por sia tuta verko. Li afliktiĝis kaj pli kaj pli korpe kadukiĝis. Jam li sentis, ke estos fino al ĉio. Kaj kolektinte ĉiujn siajn fortojn, li ekiris al la urbodo-208
-
-
-mo de Malnova Urbo, akompanata de iu el siaj estintaj lernintoj.
+Jen lia rekompenco, tion li havis por sia tuta verko. Li afliktiĝis kaj pli kaj pli korpe kadukiĝis. Jam li sentis, ke estos fino al ĉio. Kaj kolektinte ĉiujn siajn fortojn, li ekiris al la urbodomo de Malnova Urbo, akompanata de iu el siaj estintaj lernintoj.
 
 Ankaŭ la urbodoma turo staris aro da homoj atendantaj
 
@@ -7532,9 +7123,7 @@ antaŭe ili neŝate aŭdis, kiam li dirigis al ili, ke li venis rigardi la horlo
 
 Li igis konduki sin al la plej komplika, al la kvara parto. Sed
 
-ĉio estis por li en la mallumo, aro da radoj kaj radetoj, risortoj kaj krikoj. Nur ilian voĉon li aŭdis, kiel ĝuste kaj bone ili funkciis, voĉon de ilia laboro. Kaj li staris blinda kaj malsana, frutempe griziĝinta majstro deprimite antaŭ sia verko kaj aŭ-
-
-skultis ĝian sonon kaj pensis pri la konsilo kaj la skabenoj,
+ĉio estis por li en la mallumo, aro da radoj kaj radetoj, risortoj kaj krikoj. Nur ilian voĉon li aŭdis, kiel ĝuste kaj bone ili funkciis, voĉon de ilia laboro. Kaj li staris blinda kaj malsana, frutempe griziĝinta majstro deprimite antaŭ sia verko kaj aŭskultis ĝian sonon kaj pensis pri la konsilo kaj la skabenoj,
 
 kiel ili rekompencis lin per blindigo, por ke ili povu fanfaroni antaŭ la mondo, kiel ili ne atentis liajn turmentojn, liajn
 
@@ -7552,9 +7141,7 @@ la manon, kvazaŭ li klare vidus, liaj ostecaj fingroj tempeton
 
 tie laboris. Kaj kiam li retiris la manon, ekgrincis la radaj kaj la tuta aparato kvazaŭ perpleksa, ekscitita ekbruis, stertoris
 
-kaj brusonis. la radetoj, radoj sin turnegis, ĉio tremsonis, klakis, siblis, fajfis kaj la morto sonorigis. Poste subite ĉio eksilentis. La sonorilo silentiĝis, la radoj, krikoj kaj risortoj, ĉio haltis, la apostoloj finmigris sian vojaĝon, ĉiuj figuroj rigidi-
-
-ĝis, koko ne ekkokerikis.
+kaj brusonis. la radetoj, radoj sin turnegis, ĉio tremsonis, klakis, siblis, fajfis kaj la morto sonorigis. Poste subite ĉio eksilentis. La sonorilo silentiĝis, la radoj, krikoj kaj risortoj, ĉio haltis, la apostoloj finmigris sian vojaĝon, ĉiuj figuroj rigidiĝis, koko ne ekkokerikis.
 
 Konsternita popolo ekstere konfuze vokis kaj kriis. El la urbodomo oni kuris al la aparato. Tiu senmove haltis, kaj sur la
 
@@ -7567,9 +7154,7 @@ PRI DARIBOR EL KOZOJEDY
 
 Dum longaj jaroj estis silente kaj triste en la kastelo de
 
-sankta Venceslao*****. ia ĉirkaŭaĵo dezertiĝis dum la granda tempesto de la husanaj militoj, la katedralo sankta Vito es-
-
-tis disbatita kaj la reĝaj ĉambroj, de Karolo la IV-a superbe in-stalitaj, kadukiĝis pli kaj pli. De temp’al tempo kaj ne por lon-ge, ili viviĝis, kiam la reĝo de malsupre, de malnova urbo, tien el sia kortego alvenis.
+sankta Venceslao*****. ia ĉirkaŭaĵo dezertiĝis dum la granda tempesto de la husanaj militoj, la katedralo sankta Vito estis disbatita kaj la reĝaj ĉambroj, de Karolo la IV-a superbe in-stalitaj, kadukiĝis pli kaj pli. De temp’al tempo kaj ne por lon-ge, ili viviĝis, kiam la reĝo de malsupre, de malnova urbo, tien el sia kortego alvenis.
 
 Li alvenis, tempeton pasigis, sed ne restis. Ankaŭ la juna
 
@@ -7577,9 +7162,7 @@ Ladislao Postnaskito kaj lia glora posteulo reĝo Georgo, benata, rezidis pli mu
 
 la unuaj tagoj Vladislao la II-a Jagelona. Sed dum ĉi tiu estiĝis granda ŝanĝo.
 
-Post dek du jaroj de sia regado li ŝanĝis sian rezidejon. Subite ŝajnis al li, ke li ne estas sufiĉe sekurigita en sia Malnovurba kortego, ĉe kiu li igis konstrui multekostan arte kaj be-
-
-lege ornamitan turon******. Kaj li revenis en la malnovegan rezidejon de la ĉeąj reĝoj sur Hradâany, kaj igis renovigi kaj reinstali ĉion, kio dezertiĝis. Beneô el Louny konstruis tie gran-
+Post dek du jaroj de sia regado li ŝanĝis sian rezidejon. Subite ŝajnis al li, ke li ne estas sufiĉe sekurigita en sia Malnovurba kortego, ĉe kiu li igis konstrui multekostan arte kaj belege ornamitan turon******. Kaj li revenis en la malnovegan rezidejon de la ĉeąj reĝoj sur Hradâany, kaj igis renovigi kaj reinstali ĉion, kio dezertiĝis. Beneô el Louny konstruis tie gran-
 
 dan mirindan halon******* kaj ankaŭ en la sama tempo kapelon
 
@@ -7612,9 +7195,7 @@ Nelonge poste igis reĝo Vladislao konstrui novan, rondan
 
 turon post domo de la plej supera burgrafo, pli proksime al
 
-la malantaŭa pordego. Oni konstruis ĝin super la Cervo-fosaĵo por protekto de la bastiono, sed ankaŭ kiel loĝejon, mal-
-
-gajan loĝejon. Oni faris tie tri malliberejojn super si. La plej malsupra el ili estis sub la tero, sen fenestroj, sen lumo, sen
+la malantaŭa pordego. Oni konstruis ĝin super la Cervo-fosaĵo por protekto de la bastiono, sed ankaŭ kiel loĝejon, malgajan loĝejon. Oni faris tie tri malliberejojn super si. La plej malsupra el ili estis sub la tero, sen fenestroj, sen lumo, sen
 
 pordo. Arestito estis malsuprenigota per ŝnuro tra truo en la
 
@@ -7643,9 +7224,7 @@ grandajn subpremadojn. Ili ekatakis lian fortikajn, konkeris
 
 tie kuraĝe defendis sin, ili vundis lin kaj kaptis. Por ke li konservu sian gorĝon, li submetiĝis al ilia volo, kaj per sia honoro kaj kredo skribe li liberlasis ilin el sia potenco kaj progesis, ke li neniel procesos kontraŭ ili.
 
-Tiam en la najbareco de vladiko Ploskovskë vivis en sia fortikaĵo juna etnobelo Dalibor el Kozojedy, viro el la antikva fa-
-
-milio, kies antaŭulo heroe batalis kune kun reĝo Johano apud
+Tiam en la najbareco de vladiko Ploskovskë vivis en sia fortikaĵo juna etnobelo Dalibor el Kozojedy, viro el la antikva familio, kies antaŭulo heroe batalis kune kun reĝo Johano apud
 
 Crécy kaj tie ankaŭ kun li pereis. Al tiu Dalibor amasvenis la
 
@@ -7665,18 +7244,14 @@ al li, aŭdinte, ke pri ĉio ili havas skribateston de la estinta
 
 mastro. Sed tiu, kiam li saviĝis kaj resaniĝis, repostulis sian
 
-bienaron. Insiste li invokis helpon de la registaro, kaj la land-hetmanoj opiniante faron de Dalibor ŝtelo kaj agon de la Ploskov-kampuloj ribelo, kolektis landodefendon de Litomêĝice-
-
-regiono, soldatkapablajn homojn de la tuta nobelaro el tiuj
+bienaron. Insiste li invokis helpon de la registaro, kaj la land-hetmanoj opiniante faron de Dalibor ŝtelo kaj agon de la Ploskov-kampuloj ribelo, kolektis landodefendon de Litomêĝiceregiono, soldatkapablajn homojn de la tuta nobelaro el tiuj
 
 regionoj kaj civitanojn el Litomêĝice.
 
 
 Tiu granda aro ekatakis la ribeliĝintajn kampulojn; multajn
 
-ili mortigis, kaptis kaj kruele punis kaj ankaŭ Daliboron, ilian aliancanon, ili kaptis. Tiel la juna defendanto de la subpre-
-
-mata popolo estis katenigita. En katenoj oni veturigis lin al
+ili mortigis, kaptis kaj kruele punis kaj ankaŭ Daliboron, ilian aliancanon, ili kaptis. Tiel la juna defendanto de la subpremata popolo estis katenigita. En katenoj oni veturigis lin al
 
 Prago kaj ĵetis en la mezan malliberejon en la nova, ronda
 
@@ -7702,9 +7277,7 @@ nur vento fajfis kaj skuis vepron kaj arbojn. La folioj defaladis, nebuloj kuŝi
 
 la frumatenaj tagiĝoj, pluvoj ĉiumomente muĝis kaj vipis la
 
-nudajn arbustojn kaj arbokronojn. Mallonga tago en la karcero estis longa kaj la longaj noktoj kvazaŭ senfinaj. Nostal-
-
-gio kaj enuo turmentis la junan etnobelon.
+nudajn arbustojn kaj arbokronojn. Mallonga tago en la karcero estis longa kaj la longaj noktoj kvazaŭ senfinaj. Nostalgio kaj enuo turmentis la junan etnobelon.
 
 Kaj li prizorgis al si violonon el la modesta monprovizo,
 
@@ -7715,9 +7288,7 @@ kiun oni lasis al li por la nutraĵo*. Tuj kiam karcer-gardisto
 
 havigis al li la violonon, li komencis ekzerci la violonludon.
 
-Neniam li havis arĉon en la mano; nun preskaŭ li ne fordonis ĝin el la mano. Li mem lernis, ludis kaj ludis, enuo kurti-
-
-ĝis, la tempo pli rapide pasis kaj la ludo mem estis ĉiam pli
+Neniam li havis arĉon en la mano; nun preskaŭ li ne fordonis ĝin el la mano. Li mem lernis, ludis kaj ludis, enuo kurtiĝis, la tempo pli rapide pasis kaj la ludo mem estis ĉiam pli
 
 bona, arta, ĉarma.
 
@@ -7725,13 +7296,9 @@ Jam la karcer-gardisto kaj gardservistoj staradis post lia
 
 pordo kaj aŭskultis. Ne unu el la kastel-sinjoroj kaj oficistoj
 
-venis aŭskulti, kiel la etnobelo el Kozojedy ellernis en la karcero violoni. Jam en la urbo oni rakontis pri tio, jam oni vena-
+venis aŭskulti, kiel la etnobelo el Kozojedy ellernis en la karcero violoni. Jam en la urbo oni rakontis pri tio, jam oni venadis supren por konvinkiĝi: unue scivolemaj, poste nekredemaj Tomasoj. ĉiutage alvenadis pli kaj pli da homoj, ĝis ofte
 
-dis supren por konvinkiĝi: unue scivolemaj, poste nekredemaj Tomasoj. ĉiutage alvenadis pli kaj pli da homoj, ĝis ofte
-
-granda homamaso staris kaj atendis apud la malantaŭa kastela pordego, ĉe ambaŭ vojoj, inter kiuj etendiĝis tra la dekli-
-
-vo malsupren vinberejo de sankta Venceslao.
+granda homamaso staris kaj atendis apud la malantaŭa kastela pordego, ĉe ambaŭ vojoj, inter kiuj etendiĝis tra la deklivo malsupren vinberejo de sankta Venceslao.
 
 Jam estis printempo, kiam blovis milda vento de la suda
 
@@ -7827,9 +7394,7 @@ Poste kuraĝe li iris al la loko. Kaj li ekgenuis kaj klinis la kris-pan kapon s
 
 vera kristano.”
 
-Ne unu okulo ekrosis, kiam la karcer-gardisto tion rakontis. Malgaje la praganoj revenis kaj rerigardis la silentan Da-
-
-liborka.
+Ne unu okulo ekrosis, kiam la karcer-gardisto tion rakontis. Malgaje la praganoj revenis kaj rerigardis la silentan Daliborka.
 
 Kaj la turo post la burgafa domo apud la malantaŭa kastela
 
@@ -7856,9 +7421,7 @@ Ili vivis en granda humiliĝo kaj nur en sia Juda Urbo.* Sed
 
 pri ĝi ili kredis, kaj tiu kredo transiradis de generacio al generacio, ke ĝi estas pli aĝa ol la fiera Prago, ke iliaj patroj havis tie sian urboparton pli frue, ol Libuŝa fondis la pragan
 
-kastelon. Kaj ankaŭ orgojle ili rakontis al si, ke ilia malnovanova** sinagogo, ĉe kies pordo sur ŝtupo disputante kun kri-
-
-stanoj ili ĵuris je la sankta rodal***, estas de pli aĝa deveno ol la katedralo de sankta Vito kaj ol ĉiuj pragaj kirkoj.
+kastelon. Kaj ankaŭ orgojle ili rakontis al si, ke ilia malnovanova** sinagogo, ĉe kies pordo sur ŝtupo disputante kun kristanoj ili ĵuris je la sankta rodal***, estas de pli aĝa deveno ol la katedralo de sankta Vito kaj ol ĉiuj pragaj kirkoj.
 
 * Alie en Prago ili ne darfis loĝi.
 
@@ -7873,9 +7436,7 @@ stanoj ili ĵuris je la sankta rodal***, estas de pli aĝa deveno ol la katedral
 
 mallarĝaj fenestroj, altaj frontonoj, briktegmentoj pro aĝo
 
-brunetaj kaj defrotitaj, solece starantaj, kiel ogro super labirinto de stretaj stratetoj, morna memorigaĵo de praaj epo-
-
-koj kaj tumultoĵ.
+brunetaj kaj defrotitaj, solece starantaj, kiel ogro super labirinto de stretaj stratetoj, morna memorigaĵo de praaj epokoj kaj tumultoĵ.
 
 Judoj kredis, ke ĝi estas, krom templo en Worms, la plej
 
@@ -7914,9 +7475,7 @@ laŭ la jerusalema modelo, ke ili faru la fenestrojn ekstere pli
 
 larĝajn, internen mallarĝiĝantaj tra la tuta murdikeco, ke la
 
-sanktejo estu pli profunde, tiel ke oni descendu ĝin tra la ŝtuparo, ĉar estas skribite: ”El profundeco mi vokas al Ci, Eter-
-
-nulo!” Kaj tiel okazis. La sinagogo estis konstruita tiamaniere, onidire de konstruisto Lirenskë kaj ĝi staris kaj staras ĉiam la sama, neŝanĝita. Generacioj pasis post generacioj, preĝis tie kaj psalmojn kantis.
+sanktejo estu pli profunde, tiel ke oni descendu ĝin tra la ŝtuparo, ĉar estas skribite: ”El profundeco mi vokas al Ci, Eternulo!” Kaj tiel okazis. La sinagogo estis konstruita tiamaniere, onidire de konstruisto Lirenskë kaj ĝi staris kaj staras ĉiam la sama, neŝanĝita. Generacioj pasis post generacioj, preĝis tie kaj psalmojn kantis.
 
 Sed ankaŭ venadis en ĝin, sed perforte kaj malhonoris lokon al la judoj sanktan. Dufoje estingiĝis ner tamid* kaj la dia tabernaklo, Aron hakodeŝ, vualita per multekosta orbrodita
 
@@ -7924,13 +7483,9 @@ kurteno ”poroęs,” estis detruita de la furiozanta kristana
 
 popolo.
 
-Unuafoje dum la regado de reĝo Johano**, igis fosi en la sinagogo pri la kaŝitaj judaj trezoroj kaj por kiu liaj homoj el-
+Unuafoje dum la regado de reĝo Johano**, igis fosi en la sinagogo pri la kaŝitaj judaj trezoroj kaj por kiu liaj homoj elfosis tie dumil talantojn da oro kaj arĝento. Dum la sama reĝo
 
-fosis tie dumil talantojn da oro kaj arĝento. Dum la sama reĝo
-
-eĉ la sango tie fluis kaj poste dum lia nepo Venceslao la IVa. Tiam, je pasko***, tremis la tuta spaco sub la volbo bazan-
-
-ta sur du okeĝaj kolonoj, pro lamenta, malespera kriado kaj
+eĉ la sango tie fluis kaj poste dum lia nepo Venceslao la IVa. Tiam, je pasko***, tremis la tuta spaco sub la volbo bazanta sur du okeĝaj kolonoj, pro lamenta, malespera kriado kaj
 
 veado de la murdataj judoj. Ilia sango alten priŝprucis la murojn de la malnova sinagogo kaj aspergis tie la hebreajn,
 
@@ -7959,9 +7514,7 @@ ilin, nek kolorigis, kaj tial ili pli kaj pli malheliĝis, ĝis ili nigriĝis. L
 
 La malnova sinagogo postvivis ankaŭ postajn tumltojn kaj
 
-danĝerojn, Kiam antaŭ tricent jaroj grandega brulego ekkaptis Judan Urbon, kiam ĉio ekflagris kaj brulis, staris la malno-
-
-va sinagogo netuŝita super la flama fajra lago. La flamoj pereigis kaj forkonsumis ĉion ĉirkaŭe, de ĉie leviĝis kolonoj kaj
+danĝerojn, Kiam antaŭ tricent jaroj grandega brulego ekkaptis Judan Urbon, kiam ĉio ekflagris kaj brulis, staris la malnova sinagogo netuŝita super la flama fajra lago. La flamoj pereigis kaj forkonsumis ĉion ĉirkaŭe, de ĉie leviĝis kolonoj kaj
 
 nuboj da nigra, sufoka fumo. Nur sur la sinagogon falis eĉ ne
 
@@ -7998,9 +7551,7 @@ je la tuta ruĝinundo.
 
 Ankaŭ la koĉero eksentis timon. Nur la vilaĝestro ne perdis kuraĝon. Al la koĉero li ordonis, ke li ĉirkaŭligu okulojn
 
-al la ĉevaloj, ke li atendu tie, ke li iros konvinkiĝi. Kaj li iris inter la arbotrunkoj rekte al la brilo, ĝis li haltis sur negranda senarbejo kaj tiam li ekvidis mirindaĵon: grandan, grandegan amason da oraj kaj arĝentaj moneroj. Du pigmeoj, am-
-
-baŭ grizmentonaj, estis prenantaj el la alta amaso oron kaj
+al la ĉevaloj, ke li atendu tie, ke li iros konvinkiĝi. Kaj li iris inter la arbotrunkoj rekte al la brilo, ĝis li haltis sur negranda senarbejo kaj tiam li ekvidis mirindaĵon: grandan, grandegan amason da oraj kaj arĝentaj moneroj. Du pigmeoj, ambaŭ grizmentonaj, estis prenantaj el la alta amaso oron kaj
 
 arĝenton kaj plenigis per ĝi bursojn.
 
@@ -8071,9 +7622,7 @@ dum la matena krepuskiĝo ili alveturis al pordego de Juda
 
 Urbo.
 
-Rabeno Jiząk alveturis kun granda ĝojo. Kiu estas tiu feliĉega homo, kiu heredos la senmezuran riĉaĵon, kaj kion opi-
-
-niis la pigmeo per tio, kion li diris pri lia filino. Li pripensis, observis la tri dukatojn el la arbaro, meditis, sed vane. Brula
+Rabeno Jiząk alveturis kun granda ĝojo. Kiu estas tiu feliĉega homo, kiu heredos la senmezuran riĉaĵon, kaj kion opiniis la pigmeo per tio, kion li diris pri lia filino. Li pripensis, observis la tri dukatojn el la arbaro, meditis, sed vane. Brula
 
 * ĉiopova
 
@@ -8092,19 +7641,13 @@ da homoj preteriris la domon de la urbestro, tien kaj reen, sed
 
 neniu rerigardis la papereton. La tago jam estis finiĝanta, jam
 
-la urbestro volis serĉigi la moneron, kiam alkuris ia bubo ĉifonvestita kaj sufiĉe malpura, momenton li timide ĉirkaŭri-
-
-gardis, poste subite — salto — rekte al la dukato kaj jam li
+la urbestro volis serĉigi la moneron, kiam alkuris ia bubo ĉifonvestita kaj sufiĉe malpura, momenton li timide ĉirkaŭrigardis, poste subite — salto — rekte al la dukato kaj jam li
 
 kuregis for kun ĝi.
 
-La urbestron ĉagrenis, ke tia malpuruleto kaj ĉifonuleto estas akironta la trezoron. Sed li konsoliĝis, ke ĉi tio tamen es-
+La urbestron ĉagrenis, ke tia malpuruleto kaj ĉifonuleto estas akironta la trezoron. Sed li konsoliĝis, ke ĉi tio tamen estas nenia certeco. La sekvintan tagon li ĵetis la duan ormoneron en papereto sur la straton kaj denove li atendis kaj em-
 
-tas nenia certeco. La sekvintan tagon li ĵetis la duan ormoneron en papereto sur la straton kaj denove li atendis kaj em-
-
-buskis. Kaj denove dum la tuta tago homoj preteriris, la papereton ne atentis, denove antaŭvespere alkuris la sama bu-
-
-bo, forprenis la moneron kaj forkuris. Kaj la trian tagon kun
+buskis. Kaj denove dum la tuta tago homoj preteriris, la papereton ne atentis, denove antaŭvespere alkuris la sama bubo, forprenis la moneron kaj forkuris. Kaj la trian tagon kun
 
 la tria dukato.
 
@@ -8159,9 +7702,7 @@ strangan vizion. Sed al Maizl li ne diris, kial li tien veturas, ke por sakoj da
 
 nokton, ĝis la mateniĝo. Sed neniun ili ekvidis, nek brilon,
 
-nek la pigmeojn. Rabeno Jiząk revenis malkontenta en Pragon. Sed ne sen espero. Li atendis, ke alian fojon ili estos pli feliĉaj. Sed ne estis. Nek la trian fojon, kiam ili enveturis en tiun arbaron. Post iom da tempo la urbestro denove ekveturis tien, ankaŭ kun sia bofilo, al kiu ĝis tiu tempo nenion kon-
-
-fesis. Sed eĉ ĉi-foje sen sukcese. Jam la urbestro venis al la
+nek la pigmeojn. Rabeno Jiząk revenis malkontenta en Pragon. Sed ne sen espero. Li atendis, ke alian fojon ili estos pli feliĉaj. Sed ne estis. Nek la trian fojon, kiam ili enveturis en tiun arbaron. Post iom da tempo la urbestro denove ekveturis tien, ankaŭ kun sia bofilo, al kiu ĝis tiu tempo nenion konfesis. Sed eĉ ĉi-foje sen sukcese. Jam la urbestro venis al la
 
 konv, ke ĉio, kion tiam li vidis, estis infera fantasmagorio, ke diablo lin trompis, por ke li edzinigu sian filinon al tia malriĉulo. Tio ege kolerigis la urbestron.
 
@@ -8175,9 +7716,7 @@ fero kaj baldaŭ florstatigis ĝin tiel, ke ĝi estis unu el la plej renomaj en 
 
 iĝis riĉa; sed li ne orgojliĝis kaj ne malmoliĝis en sia koro. La malriĉulojn ĉiam li memoris, disdonadis multajn almozojn
 
-kaj donacojn kaj protektadis senkulpe malriĉiĝintajn kaj enŝuldiĝintajn, kiujn li elaĉetadis eĉ malliberejo. Kaj okazis, ke foje somere, antaŭ rikolto, venis al li en la butikon ia kampulo, kiun li ne konis. La kampulo elektis tute novan ilaron, fal-
-
-ĉilojn kaj serpojn, sed tuj aldiris, ke nun antaŭ la rikolto li ne havas monon, ke Maizl estu tiel bona kaj la varon donu al li
+kaj donacojn kaj protektadis senkulpe malriĉiĝintajn kaj enŝuldiĝintajn, kiujn li elaĉetadis eĉ malliberejo. Kaj okazis, ke foje somere, antaŭ rikolto, venis al li en la butikon ia kampulo, kiun li ne konis. La kampulo elektis tute novan ilaron, falĉilojn kaj serpojn, sed tuj aldiris, ke nun antaŭ la rikolto li ne havas monon, ke Maizl estu tiel bona kaj la varon donu al li
 
 kredite. Kaj Maizl, al kiu la kampulo vere ŝajnis honesta, donis al li la elektitajn aĵojn kredite. La kampulo, per tio ĝojigita, diris:
 
@@ -8191,9 +7730,7 @@ trian tagon li alveturis kun la kesto. Vere ĝi estis tre peza kaj pezis tiom, k
 
 Malfrue vespere volis Maizl malfermi la feran keston. Sed
 
-apenaŭ nur li almetis ĉizilon, apenaŭ nur li ekbatis per martelo, fermoplato mem forsaltis kaj saltleviĝis. Kaj sub la fer-
-
-moplato! Maizl miregis, kvazaŭ brilblindigita li rigardis amason da oro kaj arĝento, da ĝi la fera kesto estis plena. La juna komercisto ekĝojis, sed tuj rekonsciiĝinte, mallevis la fermo-platon, la keston fermis kaj al neniu ion diris, nek al sia ed-
+apenaŭ nur li almetis ĉizilon, apenaŭ nur li ekbatis per martelo, fermoplato mem forsaltis kaj saltleviĝis. Kaj sub la fermoplato! Maizl miregis, kvazaŭ brilblindigita li rigardis amason da oro kaj arĝento, da ĝi la fera kesto estis plena. La juna komercisto ekĝojis, sed tuj rekonsciiĝinte, mallevis la fermo-platon, la keston fermis kaj al neniu ion diris, nek al sia ed-
 
 zino. Li atendis tagon, semajnon, monaton, ke la kampulo
 
@@ -8257,9 +7794,7 @@ Dum la regado de Rudolfo la II-a vivis en Juda Urbo de Prago rabeno Jehuda Löw 
 * Maizl-strato en Josefov (Juda Urbo) estas nomata laŭ ĝi ĝis nun.
 
 
-sperta. Li estis altstatura, kaj tial oni nomis lin ”granda rabe-no.” Li estis eminente sperta en talmudo kaj kabalo, sed ankaŭ en matematiko kaj astronomio. Ne unu sekreto de la na-
-
-turo, kaŝata antaŭ aliaj, estis al li konata kaj li sciis kelkion strangan, ke homoj miregis pro lia magia potenco.
+sperta. Li estis altstatura, kaj tial oni nomis lin ”granda rabe-no.” Li estis eminente sperta en talmudo kaj kabalo, sed ankaŭ en matematiko kaj astronomio. Ne unu sekreto de la naturo, kaŝata antaŭ aliaj, estis al li konata kaj li sciis kelkion strangan, ke homoj miregis pro lia magia potenco.
 
 Famo pri li vastiĝis foren vasten kaj ankaŭ ĝi penetris supren al la kastelo de sankta Venceslao, al la kortego de Rudolfo
 
@@ -8318,13 +7853,9 @@ sia regnestro, nur pri tio li petas, ke neniu ekridetu, kiam aperos la sanktaj s
 
 La reĝo kaj korteganoj amasiĝintaj en izola halo promesis
 
-kaj avide rigardis profundan niĉon apud fenestro, kie en malhelo staris serioza, granda rabeno. Sed jam li malaperis kva-
+kaj avide rigardis profundan niĉon apud fenestro, kie en malhelo staris serioza, granda rabeno. Sed jam li malaperis kvazaŭ en nebulo kaj el la griza nubo elmergiĝis alta staturo de
 
-zaŭ en nebulo kaj el la griza nubo elmergiĝis alta staturo de
-
-maljunulo en la superhoma grandeco, en la faldita robo, solsola, hele prilumita. i aperis, majeste ŝvebis antaŭ ĉies oku-
-
-loj, ĝis li subite malaperis, kvazaŭ ĝi estingiĝus en la griza
+maljunulo en la superhoma grandeco, en la faldita robo, solsola, hele prilumita. i aperis, majeste ŝvebis antaŭ ĉies okuloj, ĝis li subite malaperis, kvazaŭ ĝi estingiĝus en la griza
 
 nubo. Tio estis aspekto de Abrahamo. Post li aperis Isaako,
 
@@ -8334,9 +7865,7 @@ la ceteraj aperadis unu post la alia kaj la reĝo kaj la korteganoj silente kaj 
 
 Sed jen el la nubo elmergiĝis ankaŭ filo de Jakobo Naftalim,
 
-viro rufa kaj lentuga, kiu rapide pretertrotis, kvazaŭ li ne volus malfruiĝi, kvazaŭ li ĉasus la ceterajn. Tiam la reĝo ne re-
-
-tenis la ridon. Sed kiam la reĝo ekridis, malaperis la nubo kaj
+viro rufa kaj lentuga, kiu rapide pretertrotis, kvazaŭ li ne volus malfruiĝi, kvazaŭ li ĉasus la ceterajn. Tiam la reĝo ne retenis la ridon. Sed kiam la reĝo ekridis, malaperis la nubo kaj
 
 ĉia vidaĵo, kaj jam bruis tra la vasta halo ekkrioj de mirego kaj hororo.
 
@@ -8347,29 +7876,21 @@ i moviĝis, versimile ĝi cedis, malleviĝis ĉiam pli kaj pli. La
 
 korteganoj mortpalaj volis al la pordoj, sed ne povis formoviĝi. Ili estis kvazaŭ fascinitaj. ĉiuj kriis je Bezalel, ankaŭ la reĝo vokis al li, ke li haltigu la plafonon.
 
-Kaj la rabeno elpaŝis el la niĉo, levis la manojn kaj ion diris. Antaŭ ol li findiris, la volbo haltis kaj jam ne plu mallevi-
-
-ĝis. La reĝon plua vizio ne interesis. Li hastis kaj post lin ĉiuj korteganoj.
+Kaj la rabeno elpaŝis el la niĉo, levis la manojn kaj ion diris. Antaŭ ol li findiris, la volbo haltis kaj jam ne plu malleviĝis. La reĝon plua vizio ne interesis. Li hastis kaj post lin ĉiuj korteganoj.
 
 La plafono ne reakiris la iaman altecon. Kien ĝi malleviĝis,
 
 tie ĝi restis. La reĝo neniam plu enpaŝis en la halon. Oni fermis ĝiajn pordojn kaj tiel fermita ĝi restis daŭre.
 
-Rabeno Löw ben Bezalel ne perdis favoron pro ĉi tiu epizodo. Jes, okazis, ke reĝo Rudolfo mem vizitis lin en lia do-
-
-mo.* Tia honoro ankoraŭ ne okazis al Juda Urbo. Sed rabeno
+Rabeno Löw ben Bezalel ne perdis favoron pro ĉi tiu epizodo. Jes, okazis, ke reĝo Rudolfo mem vizitis lin en lia domo.* Tia honoro ankoraŭ ne okazis al Juda Urbo. Sed rabeno
 
 Löw estis ankaŭ dankema por ĝi kaj pro dankemo li faris al
 
 sia reĝo kaj mastro nemalgrandan surprizon.
 
-La domo de Löw aspektis mise, ĝi estis malnova kaj ne belaspekta. Sed kiam la reĝo kun la korteganoj eniris tra malal-
+La domo de Löw aspektis mise, ĝi estis malnova kaj ne belaspekta. Sed kiam la reĝo kun la korteganoj eniris tra malalta pordo en halon, li komencis miregi. Tio ne estis halo de
 
-ta pordo en halon, li komencis miregi. Tio ne estis halo de
-
-ordinara domo, ĝi estis arte volbita, pentrita kaj per stuko ornamita ejo de princa palaco. Kaj ŝtuparo kondukanta al maz-
-
-haus**, alifoje ligna, marmore brilis, kie ne kovris ĝin multekostaj tapiŝoj. Sed tra ĝi ili ne eniris en ordinaran ejon, sed en superban halon, ornamitan per bildoj kaj raraj gobelinoj. Kaj
+ordinara domo, ĝi estis arte volbita, pentrita kaj per stuko ornamita ejo de princa palaco. Kaj ŝtuparo kondukanta al mazhaus**, alifoje ligna, marmore brilis, kie ne kovris ĝin multekostaj tapiŝoj. Sed tra ĝi ili ne eniris en ordinaran ejon, sed en superban halon, ornamitan per bildoj kaj raraj gobelinoj. Kaj
 
 * En n-ro
 
@@ -8388,9 +7909,7 @@ manĝopreparite, kaj petis lin, ke li bonvolu akcepti lian gastamecon. Kaj la re
 
 reĝa festena tablo. La reĝo, absorbita de la sorĉarto, per kiu
 
-Löw sian negrandan domon grandigis kaj tiel superbe ornamis, restis tie konsiderinde longe kaj foriris tre kontenta. Si-
-
-ajn inklinon kaj favoron li vidigis ne unufoje al la klerega rabeno. Kaj tiu, por ke konserviĝu memoro pri la vizito de la
+Löw sian negrandan domon grandigis kaj tiel superbe ornamis, restis tie konsiderinde longe kaj foriris tre kontenta. Siajn inklinon kaj favoron li vidigis ne unufoje al la klerega rabeno. Kaj tiu, por ke konserviĝu memoro pri la vizito de la
 
 ĉeą reĝo, igis skulpti leonon apud sia signo, vinberaro.
 
@@ -8412,9 +7931,7 @@ viviĝis, kiam la rabeno metis en la buŝon la sorĉan ”ŝemon.”
 
 Sed foje Löw ben Bezalel, preparante sin por konsekri en
 
-la malnova-nova sinagogo la hebrean sabaton, forgesis la golemon kaj ne eligis el ĝia buŝo la ”ŝemon.” Sed apenaŭ la ra-
-
-beno eniris en la sinagogon, ke apenaŭ li komencis psalmon,
+la malnova-nova sinagogo la hebrean sabaton, forgesis la golemon kaj ne eligis el ĝia buŝo la ”ŝemon.” Sed apenaŭ la rabeno eniris en la sinagogon, ke apenaŭ li komencis psalmon,
 
 * Bileto kun la hebrea sorĉa teksto.
 
@@ -8429,9 +7946,7 @@ La rabeno momenton hezitis; komenciĝis sabato, la psalmo jam komenciĝis. ĉia 
 
 tiu tempo estas peko. Sed la psalmon, per kiu la sabata tago
 
-estas konsekrata, li ne findiris, ankoraŭ ne komenciĝis la ĝusta momento de sabato. — Li ekatakis kaj hastis en sian do-
-
-mon. Ankoraŭ li ne alvenis kaj jam li aŭdis obtuzan bruon,
+estas konsekrata, li ne findiris, ankoraŭ ne komenciĝis la ĝusta momento de sabato. — Li ekatakis kaj hastis en sian domon. Ankoraŭ li ne alvenis kaj jam li aŭdis obtuzan bruon,
 
 bruegajn frapojn. Kiam li eniris, la ceteraj pro timo ege postrestis, li vidis abdomenon de dezertigo: frakasitan vazaron,
 
@@ -8468,9 +7983,7 @@ komencis denove diri la psalmon kaj konsekris sabaton.
 
 La sankta sabata tago pasis, sed rabeno Löw ben Bezalel ne
 
-enmetis al la galemo la ”ŝemon” en la buŝon. Kaj tiel la golemo ne leviĝis, restis argila figuro kaj estis metita sub tegmen-
-
-ton, sub tegmentojn de la malnova sinagogo, kie li dispeciĝis.
+enmetis al la galemo la ”ŝemon” en la buŝon. Kaj tiel la golemo ne leviĝis, restis argila figuro kaj estis metita sub tegmenton, sub tegmentojn de la malnova sinagogo, kie li dispeciĝis.
 
 **4**
 
@@ -8484,9 +7997,7 @@ estinta antikva Juda Urbo, de la plej praaj tempoj, kiam onidire ankoraŭ Prago*
 
 geto** kaj ĝia loĝantaro, kiam lastfoje okazis tie ”koure” (sepulto) kaj lastfoje oni preĝis ”kadiŝ” super la ovrita tombo.
 
-En ombro de siringarboj kaj arbustoj altiĝas amaso da ŝtonaj monumentoj, simplaj kaj komplikaj, plataj tabuloj stari-
-
-gitaj aŭ oblikvaj al si en formo de tegmento. Kaj sur ĉiu diversaj signoj: vinberaro, ĝenerale indikanta judan devenon, la-
+En ombro de siringarboj kaj arbustoj altiĝas amaso da ŝtonaj monumentoj, simplaj kaj komplikaj, plataj tabuloj starigitaj aŭ oblikvaj al si en formo de tegmento. Kaj sur ĉiu diversaj signoj: vinberaro, ĝenerale indikanta judan devenon, la-
 
 vujo, anoncanta, ke tie ripozas posteulo el generacio de Levi,
 
@@ -8501,9 +8012,7 @@ manoj, signo de gento de Aaron. Kaj tie figuro de junulino, tie
 
 figuro de leono, luno, cervo kaj aliaj laŭ nomo de mortinto.
 
-ĉie surskriboj en la hebrea skribo, koncizaj, kaj multvortaj, anoncantaj nomon kaj familion, jaron de morto kaj infor-
-
-mojn pri la mortinto. Oni povas legi nomojn diversajn kaj
+ĉie surskriboj en la hebrea skribo, koncizaj, kaj multvortaj, anoncantaj nomon kaj familion, jaron de morto kaj informojn pri la mortinto. Oni povas legi nomojn diversajn kaj
 
 strangajn: hebreajn, germanajn kaj el la pli malnova tempo,
 
@@ -8531,9 +8040,7 @@ kaj kiun oni benas: ”Seęr Zaddik livro˛o.”*
 
 ĉiuj generacioj de la iama Juda Urbo kunvenis ĉi tie: la
 
-malriĉaj, riĉaj, forgesitaj kaj ankaŭ famaj en sia gento. Tie ripozas la dokta rabeno Abigdor Karo, komponisto de la — elegio pri la granda masakro dum reĝo Venceslao la IV-a, tie ri-
-
-pozas Mordeąi Maizl, Filo de ŝalum, granda bonfaranto de
+malriĉaj, riĉaj, forgesitaj kaj ankaŭ famaj en sia gento. Tie ripozas la dokta rabeno Abigdor Karo, komponisto de la — elegio pri la granda masakro dum reĝo Venceslao la IV-a, tie ripozas Mordeąi Maizl, Filo de ŝalum, granda bonfaranto de
 
 siaj samkredanoj ankaŭ la glora Jehuda Löw ben Bezalel ** kaj
 
@@ -8574,9 +8081,7 @@ ludis; la skeletulo pedalis orgenbalgon. Kantikoj, petkantoj,
 
 pentpsalmoj vastiĝis tra la silenta kaj duonluma kirkspaco. La
 
-pastro per la ardaj sonoj lamentis kaj Dion petis, por esti absolvita. Sed ne plenumitaj sonis la emociaj, afliktaj petoj. An-
-
-taŭ ol batis la unua post la noktomezo sur la sanktvita turo,
+pastro per la ardaj sonoj lamentis kaj Dion petis, por esti absolvita. Sed ne plenumitaj sonis la emociaj, afliktaj petoj. Antaŭ ol batis la unua post la noktomezo sur la sanktvita turo,
 
 la orgeno silentiĝis kaj malĝoja revenis la orgenisto malsupren al la rivero.
 
@@ -8601,9 +8106,7 @@ paŝoj kaj minace tintegis armilo.
 
 Sur Malnovurba Placo staris en la nokta duonlumo veturiloj, desur kiuj oni demetadis tabulojn kaj trabojn kaj portis
 
-ilin mezen de la placo, kie laboris ĉarpentistoj. Obtuzaj hakilbatoj, martelado brusonis tra la tomba silento. Dum la nok-
-
-ta krepusko dum flagrado de peĉtorĉoj kreskis la granda eŝafodo pli kaj pli alten, kaj ĉe la tagiĝo ĝi staris jam tuta en la malvarma, plumbogriza lumo, tegita per ruĝa drapo kaj starigita ligna krucifikso sur unu flanko.
+ilin mezen de la placo, kie laboris ĉarpentistoj. Obtuzaj hakilbatoj, martelado brusonis tra la tomba silento. Dum la nokta krepusko dum flagrado de peĉtorĉoj kreskis la granda eŝafodo pli kaj pli alten, kaj ĉe la tagiĝo ĝi staris jam tuta en la malvarma, plumbogriza lumo, tegita per ruĝa drapo kaj starigita ligna krucifikso sur unu flanko.
 
 La eŝafodo. Kaj ankoraŭ malplena. Sed kiam la suno leviĝis,
 
@@ -8636,9 +8139,7 @@ apude sub pendumilo estis mortantaj. Kaj ili estis dudek sep!
 
 Sur tiuj lokoj de Malnovurba Placo, kie ĉio okazis, estadis
 
-dek ses grandaj ŝtonoj kadre metitaj. La malnovaj ĉe˛oj, iradante tra tiuj lokoj, neniam surtretis tiujn ŝtonojn, eĉ ne sur-
-
-paŝis ilin. ĉiam ili eskapis aŭ ĉirkaŭriris ilin pro respekto al la trista loko kaj verŝita sango de la ĉeąj sinjoroj.* En ĉi lokoj
+dek ses grandaj ŝtonoj kadre metitaj. La malnovaj ĉe˛oj, iradante tra tiuj lokoj, neniam surtretis tiujn ŝtonojn, eĉ ne surpaŝis ilin. ĉiam ili eskapis aŭ ĉirkaŭriris ilin pro respekto al la trista loko kaj verŝita sango de la ĉeąj sinjoroj.* En ĉi lokoj
 
 onidire aperadas la ekezkutitaj nobeloj kaj urbanoj, nome
 
@@ -8654,9 +8155,7 @@ Kobr, Jizbickë kaj la ceteraj, maljunuloj** kaj pli junaj, kaj el tiuj la plej 
 
 poste ili malaperas.
 
-Tiam staris domoj ankaŭ meze de Dobytâí trh (Bovo-foiro) kaj unu el tiuj domoj, starinta rekte al la novurba magi-
-
-strato estis nomata ĉe Seruristoj. Proksimume tridek paŝojn
+Tiam staris domoj ankaŭ meze de Dobytâí trh (Bovo-foiro) kaj unu el tiuj domoj, starinta rekte al la novurba magistrato estis nomata ĉe Seruristoj. Proksimume tridek paŝojn
 
 * Kiam Malnovurba placo estis en la jaro 1848 nove pavimita, estis fori-gita plejparto de tiuj ŝtonoj. Nur kelkaj restis en direkto al Dlouhá strato, sed ankaŭ tiuj lastatempe malaperis.
 
@@ -8702,15 +8201,11 @@ en ĝi, kaj neniu haltis ĉe ĝi, por tuŝi la feran, arte forĝitan
 
 pendantan frapilon.
 
-Post la pordego estis dezerte kaj silente; hundo tie ne ekbojis, koko ne ekkokerikis. Kaj antaŭ la pordego kreskis her-
-
-bo interŝtonoj.
+Post la pordego estis dezerte kaj silente; hundo tie ne ekbojis, koko ne ekkokerikis. Kaj antaŭ la pordego kreskis herbo interŝtonoj.
 
 Morna estis ankaŭ ĝardeno post la domo kaj flanke de rekte al vojo ĝuste kontraŭ la monaęjo Na Slovanech. Neniu
 
-zorgis pri ĝi. i ne havis bedojn, ne havis kampetojn kun floroj aŭ legomo. Eĉ vojetoj malaperis en ĝi. Ili estis superkre-
-
-skitaj de herbo. ĉie nur la herbo, trokreska, alta herbo, en kiu dronis trunkoj de maljunaj aceroj, tilioj kaj fruktarbo, kies
+zorgis pri ĝi. i ne havis bedojn, ne havis kampetojn kun floroj aŭ legomo. Eĉ vojetoj malaperis en ĝi. Ili estis superkreskitaj de herbo. ĉie nur la herbo, trokreska, alta herbo, en kiu dronis trunkoj de maljunaj aceroj, tilioj kaj fruktarbo, kies
 
 trunkoj kaj branĉoj estis surkreskitaj de likenoj kaj musko.
 
@@ -8752,9 +8247,7 @@ elŝutiĝis kaj denove estis nigra truo kiel antaŭe. Fine oni ĉesis masonadi, 
 
 komencis ĉirkaŭvagadi spirito de Faŭsto. ĉiunokte li aperadis, hantis, kaj tial eĉ la plej kuraĝa luanto ne eltenis en lia domo.
 
-Poste jam neniu tie ekloĝiĝis kaj la malnova konstruaĵo restis malplena. Neniu tien enpaŝis, ĉiu prefere ĝin evitis aŭ ĉir-
-
-kaŭiris, ĉefe dum vesperiĝo aŭ nokte. Sed foje, aŭtune, preskaŭ krepuske haltis apud la pordego de domo de Faŭsto ju-
+Poste jam neniu tie ekloĝiĝis kaj la malnova konstruaĵo restis malplena. Neniu tien enpaŝis, ĉiu prefere ĝin evitis aŭ ĉirkaŭiris, ĉefe dum vesperiĝo aŭ nokte. Sed foje, aŭtune, preskaŭ krepuske haltis apud la pordego de domo de Faŭsto ju-
 
 na homo, studento. Ke li ne abundis je mono, videblis laŭ lia
 
@@ -8787,9 +8280,7 @@ cedis kaj jam li staris en volbiĝanta veturkoridoro. i estis
 
 seka kaj la vento tie ne blovis. Kaj se li jam ĉi tien kuraĝis, li iris pluen.
 
-Tra ŝtuparo, super kiu dekstre en niĉoj staris strangaj statuoj, li atingis koridoron. i estis longa kaj ĝia fino perdiĝis en mallumo. Laŭlonge de la koridoro li vidis aron da malhelaj pordoj, kondukantaj al ĉambroj. Estis tie silente kaj dezer-
-
-te; sed el la korto kaj el la forlasita ĝardeno atingis ĝis tie muĝado de vento.
+Tra ŝtuparo, super kiu dekstre en niĉoj staris strangaj statuoj, li atingis koridoron. i estis longa kaj ĝia fino perdiĝis en mallumo. Laŭlonge de la koridoro li vidis aron da malhelaj pordoj, kondukantaj al ĉambroj. Estis tie silente kaj dezerte; sed el la korto kaj el la forlasita ĝardeno atingis ĝis tie muĝado de vento.
 
 La studento momenton pripensis, sed poste kuraĝe prenis
 
@@ -8808,9 +8299,7 @@ alta apogilo.
 
 La studento staris tempeton apud la pordo, poste li iris
 
-plue. Li ĉirkaŭrigardis, atendis, aŭskultis. Sed en la domo nenio aŭdiĝis kaj ankaŭ neniu aperis. Nur la vento ekstere mu-
-
-ĝis kaj pluvo bruis kaj plaŭdis kontraŭ la fenestroj. La studento en la fotelo atendis, aŭskultis, ĝis laco lin venkis kaj
+plue. Li ĉirkaŭrigardis, atendis, aŭskultis. Sed en la domo nenio aŭdiĝis kaj ankaŭ neniu aperis. Nur la vento ekstere muĝis kaj pluvo bruis kaj plaŭdis kontraŭ la fenestroj. La studento en la fotelo atendis, aŭskultis, ĝis laco lin venkis kaj
 
 muĝado de la vento kaj de la pluvo lin dormigis. Li ekdormis.
 
@@ -8820,9 +8309,7 @@ horon post la meznokto, li dormis ĝis la hela mateno, kaj nenio, nenio eĉ mini
 
 kie li estas, kaj rememorinte, kie li pasigis la nokton kaj kiel trankvile, li kuraĝiĝis. Li ne fuĝis, sed elane eniris en apudan ĉambron. i estis meblita kaj krome sur la muroj estis kelkaj
 
-senkoloriĝintaj, nigriĝintaj bildoj, sur kiuj iom pli klare rimar-keblis nur mornaj vizaĝoj de barbuloj. Sed post la estinta loĝanto, post doktoro Faŭsto, pri kiu li senĉese pensis, tute ne-
-
-nia memoraĵo. is en la tria ĉambro. Tie staris malnova lito
+senkoloriĝintaj, nigriĝintaj bildoj, sur kiuj iom pli klare rimar-keblis nur mornaj vizaĝoj de barbuloj. Sed post la estinta loĝanto, post doktoro Faŭsto, pri kiu li senĉese pensis, tute nenia memoraĵo. is en la tria ĉambro. Tie staris malnova lito
 
 sub baldakeno el paliĝinta ŝtofo, sur la planko kuŝis senkoloraj kapkusenoj, du faligitaj polvoplenaj seĝoj kaj dismalferma
 
@@ -8853,9 +8340,7 @@ La ĉambro estis vastspaca, la volba plafono kun desegnoj
 
 de la suno, luno kaj aliaj steloj kaj ĉielaj signoj. Apud la muroj staris malhelaj etaĝeroj plenaj de libroj antikve binditaj, grandaj kaj malgrandaj kaj tabloj kun diversaj metalaj aŭ vitraj
 
-vazetoj, boteletoj malplenaj kaj kun ruĝaj, oraj, bluaj kaj helverdaj tinkturoj. Meze de tiu granda ĉambro staris longa tab-
-
-lo kun piedapogiloj, tegita per verda drapo. Sur la tablo brilis ujetoj latunaj kaj kupraj, diversaj mezur-aparatoj, apude
+vazetoj, boteletoj malplenaj kaj kun ruĝaj, oraj, bluaj kaj helverdaj tinkturoj. Meze de tiu granda ĉambro staris longa tablo kun piedapogiloj, tegita per verda drapo. Sur la tablo brilis ujetoj latunaj kaj kupraj, diversaj mezur-aparatoj, apude
 
 kuŝis flaviĝintaj pergamenoj kaj paperoj netaj kaj plenskribitaj, malfermita libro sub stana kandelingo kun vakskandelo,
 
@@ -8894,21 +8379,15 @@ dum la trista aŭtuna tago. Li revenis denove en la domon. Tie
 
 estis jam silente. La tamburisto fintamburis. Sed al ĝi jam li
 
-ne iris, sed denove en la grandan volban ĉambron kaj rigardis jen pergamenon, jen paperojn. Sub ili li trovis glatan bri-
-
-lan pladeton el nigra marmoro kaj sur ĝi arĝentan taleron,
+ne iris, sed denove en la grandan volban ĉambron kaj rigardis jen pergamenon, jen paperojn. Sub ili li trovis glatan brilan pladeton el nigra marmoro kaj sur ĝi arĝentan taleron,
 
 puran, brilan, kvazaŭ novan.
 
 Li ekĝojis kaj ankaŭ ektimis. Tempeton li staris super ĝi,
 
-meditante, kion per ĝi. Li mem ne havis en poŝo eĉ monereton kaj malsato senteblis. Sed ĉu eble Faŭsto, aŭ eble la dia-
+meditante, kion per ĝi. Li mem ne havis en poŝo eĉ monereton kaj malsato senteblis. Sed ĉu eble Faŭsto, aŭ eble la diablo mem!
 
-blo mem!
-
-Li hezitis, timis, sed poste tamen la taleron li prenis kaj foriris en la urbon. Vespere li revenis, sata, sed timante ĉu ape-
-
-ros nokte al li ia spirito. Li eksidis denove en tiun fotelon, en kiun hieraŭ, por tranokti. Sed li ne ekdormis tiel frue kiel la
+Li hezitis, timis, sed poste tamen la taleron li prenis kaj foriris en la urbon. Vespere li revenis, sata, sed timante ĉu aperos nokte al li ia spirito. Li eksidis denove en tiun fotelon, en kiun hieraŭ, por tranokti. Sed li ne ekdormis tiel frue kiel la
 
 pasintan vesperon, kaj ankaŭ nokte li vekiĝadis. Sed venis nek
 
@@ -8920,10 +8399,7 @@ sur la tablo, li trovis sur la nigra marmora pladeto denove
 
 taleron. Hieraŭ estis tie nur unu, tiun li prenis, en la urbo
 
-monrigis, iom da moneroj restis en la poŝo, kaj nun, kiel aperis, tiel aperis, brilis talero, blanka kiel lakto sur la nigra pla-246
-
-
-deto. Certe por li. Doktoro Faŭsto aŭ iu alia favoris lin. Tiel la studento rezonis kaj la monon prenis.
+monrigis, iom da moneroj restis en la poŝo, kaj nun, kiel aperis, tiel aperis, brilis talero, blanka kiel lakto sur la nigra pladeto. Certe por li. Doktoro Faŭsto aŭ iu alia favoris lin. Tiel la studento rezonis kaj la monon prenis.
 
 Antaŭ tagmezo li foiris kaj revenis denove nur vespere,
 
@@ -8941,9 +8417,7 @@ konsumis tiom tage. Kio restis, tion li ŝparis, ĝis li ŝparis por nova vesto,
 
 bone. Pri loĝejo li ne zorgis. Li ne timis plu en la domo de
 
-Faŭsto, li kutimiĝis je la trankvila loĝejo, kie iu spirito zorgis pri li, sed neniam al li montriĝis. Por vintro li havis sufiĉe da ligno, en la korto kaj en la ĝardeno. Li hejtis, almetadis, ĝis la fajro agrable flagris kaj krakis malsupre en la ĉambro en sto-vo aŭ supre en la biblioteko en kameno; li legis kaj legis librojn el la biblioteko de Faŭsto, ankaŭ tiun, kiu kuŝis malsu-
-
-pre en la dormoĉambro. Tiun legi li aŭdacis sufiĉe malfrue;
+Faŭsto, li kutimiĝis je la trankvila loĝejo, kie iu spirito zorgis pri li, sed neniam al li montriĝis. Por vintro li havis sufiĉe da ligno, en la korto kaj en la ĝardeno. Li hejtis, almetadis, ĝis la fajro agrable flagris kaj krakis malsupre en la ĉambro en sto-vo aŭ supre en la biblioteko en kameno; li legis kaj legis librojn el la biblioteko de Faŭsto, ankaŭ tiun, kiu kuŝis malsupre en la dormoĉambro. Tiun legi li aŭdacis sufiĉe malfrue;
 
 sed ankaŭ en ĝi li plej multe trovis, nurajn pentagramojn kaj
 
@@ -9044,9 +8518,7 @@ de nia patrio. Cia gloro kaj Cia humiligo estis gloro kaj humiligo de la tuta na
 
 ĉe˛oj. De pratempoj Ci staras, patrino de niaj urboj, kaj epokoj aldonadis belecon al Ci.
 
-Gracia Ci estas kaj superba en la sunbrilo, ĉarma. kiel el fabelo, kiel aminda sonĝo dum la lunolumo; kaj la epokoj paro-
-
-las kun Ci, ke la koro timtremas.
+Gracia Ci estas kaj superba en la sunbrilo, ĉarma. kiel el fabelo, kiel aminda sonĝo dum la lunolumo; kaj la epokoj parolas kun Ci, ke la koro timtremas.
 
 Nu, adiaŭ! Estu sana, Ci rezidejo de niaj reĝoj!
 
@@ -9077,9 +8549,7 @@ Ne malproksime post la bieno, post la fiŝlagetoj, apud
 
 kampo ĉerande de arbaro super malkruta deklivo staradis
 
-potenca kverko, kaj sub la kverko li naskiĝis. Somere, en rikoltsezono, kiam la etnobelino de Trocnov iris inspekti fal-
-
-ĉistojn. Tie ekvidis lumon de la mondo ŝia filo Jan, kiu laŭ la
+potenca kverko, kaj sub la kverko li naskiĝis. Somere, en rikoltsezono, kiam la etnobelino de Trocnov iris inspekti falĉistojn. Tie ekvidis lumon de la mondo ŝia filo Jan, kiu laŭ la
 
 volo kaj spirito estis forta kiel tiu kverko**.
 
@@ -9106,9 +8576,7 @@ ankaŭ al la reĝo mem per militforto rezistis. Tiu nobelo el
 
 Roòmberk ne tro atentis rajtojn de siaj etnobelaj najbaroj, kaj
 
-tiel okazis, ke la juna vladiko de Trocnov, atentanta sian honoron kaj sian sendependecon, ekprenis armilon kaj iĝis rnal-
-
-kaŝa malamiko de la mastro en Krumlov kaj de la germanoj
+tiel okazis, ke la juna vladiko de Trocnov, atentanta sian honoron kaj sian sendependecon, ekprenis armilon kaj iĝis rnalkaŝa malamiko de la mastro en Krumlov kaj de la germanoj
 
 en Krumlov, kontraŭ kiuj ankaŭ li procesis.
 
@@ -9138,13 +8606,9 @@ En la batalo apud Tannenberg Òiòka heroe batalis kaj tiam
 
 lia okulo estis elsabrita. Post kiam li pasigis pli longan tempon en la pola reĝolando, li revenis en la patrion kaj denove
 
-en Pragon al la reĝa kortego. Estante servanto de reĝino Sofia, li akompanis ŝin ofte en la Betleheman Kapelon al predi-
+en Pragon al la reĝa kortego. Estante servanto de reĝino Sofia, li akompanis ŝin ofte en la Betleheman Kapelon al predikoj de la fama predikanto magistro Jan el Husinec. Tiun la
 
-koj de la fama predikanto magistro Jan el Husinec. Tiun la
-
-hetmano el Trocnov tre ekŝatis kaj ankaŭ lian instruon. Estante viro de seriozaj pensoj, sincere li konsentis, kiam la bet-
-
-lehema predikanto riproĉis ĉiajn ekscesojn kaj malkonvenaĵojn al la tiamaj societoj laika kaj klerika.
+hetmano el Trocnov tre ekŝatis kaj ankaŭ lian instruon. Estante viro de seriozaj pensoj, sincere li konsentis, kiam la betlehema predikanto riproĉis ĉiajn ekscesojn kaj malkonvenaĵojn al la tiamaj societoj laika kaj klerika.
 
 Tial profunda bedaŭro ekregis Òiòkan pro la fatala sorto de
 
@@ -9154,9 +8618,7 @@ Bedaŭro kaj kolero kaj indigno ekflamis en Òiòka kontraŭ ĉiuj
 
 kontraŭuloj de Hus, fremdaj kaj naturaj ĉe˛oj. Kaj kontraŭ
 
-tiuj ĉefe. Kaj Òiòka pli ofte pripensis tiom la malĝojegan sorton de magistro Jan kaj de lia amiko magistro Hieronimo Pra-
-
-ga. Ne unufoje longan tempon tute aflikte enpensiĝinta li
+tiuj ĉefe. Kaj Òiòka pli ofte pripensis tiom la malĝojegan sorton de magistro Jan kaj de lia amiko magistro Hieronimo Praga. Ne unufoje longan tempon tute aflikte enpensiĝinta li
 
 promenis tra la korto de la reĝa kastelo en Vyôehrad.
 
@@ -9224,9 +8686,7 @@ rigardis ilin el la fenestro, invitis la skabenoj tiun el Trocnov:
 
 Kaj li, elpaŝinte el la ordovica antaŭ la reĝon, parolis:
 
-”Via reĝa majesto! Jen staras ni viaj regatoj, ĉiu en la armaĵo kaj kun armilo, tiel kiel vi bonvolis ordoni, ke ni alpor-
-
-tu ĝin. Jen ĝi estas, jen vi ĝin havas, moŝta nia sinjoro, kaj nun volu ordoni, kien kun ĝi. Kien ajn vi bonvolos sendi nin, kontraŭ ĉia malamiko, ĝoje ni iros kaj vian majeston kaj ĉi tiun
+”Via reĝa majesto! Jen staras ni viaj regatoj, ĉiu en la armaĵo kaj kun armilo, tiel kiel vi bonvolis ordoni, ke ni alportu ĝin. Jen ĝi estas, jen vi ĝin havas, moŝta nia sinjoro, kaj nun volu ordoni, kien kun ĝi. Kien ajn vi bonvolos sendi nin, kontraŭ ĉia malamiko, ĝoje ni iros kaj vian majeston kaj ĉi tiun
 
 reĝolandon kuraĝe kaj ĝia sangoverŝo ni defendos.”
 
@@ -9252,16 +8712,12 @@ landon por tio, ke en la ĉeą lando estu neniu ĉe˛o.
 
 Tiam, kiam agiĝis pri pereo de nia reĝilando kaj ekstermo
 
-de la ĉeą lingvo, aperis tiu eminenta ĉe˛o el etnobela familio, tre brava, unuokula Jan Òiòka el Trocnov, kiu poste sub-
-
-skribadis sin el Kaliko.
+de la ĉeą lingvo, aperis tiu eminenta ĉe˛o el etnobela familio, tre brava, unuokula Jan Òiòka el Trocnov, kiu poste subskribadis sin el Kaliko.
 
 
 Tiu pro la digraco ekstaris kaj milite marŝis kontraŭ malamikojn de sia nacio, ankaŭ kontraŭ tiujn, kiuj akordiĝis kun
 
-ili kaj estis malamikoj de magistro Jan Hus, kaj kontraŭ tiujn, kiuj ne komuniiĝis utrakviste. ĉie li vokis al la armiloj kontraŭ ili, ke ĉiuj, kiuj povas ĉu pro zorgo aŭ juneco, estu pre-
-
-taj ĉiuhore. Li apelaciis kaj instigis, ke neniu plendu dum la
+ili kaj estis malamikoj de magistro Jan Hus, kaj kontraŭ tiujn, kiuj ne komuniiĝis utrakviste. ĉie li vokis al la armiloj kontraŭ ili, ke ĉiuj, kiuj povas ĉu pro zorgo aŭ juneco, estu pretaj ĉiuhore. Li apelaciis kaj instigis, ke neniu plendu dum la
 
 tempo de suferado, ke ĉiuj kuraĝe ekstaru kaj ne kalkulu, ke
 
@@ -9277,13 +8733,9 @@ nur per forto, kreskanta pro entuziasmo kaj per sia armeestra
 
 scio, sed ankaŭ per ruzo li pereigadis siajn malamikojn.
 
-En la jaro 1420 en marto li militiris el Plzeñ al Tábor, antaŭ nelonge fondita, kun ĉiuj siaj homoj, da kiuj estis maksi-
+En la jaro 1420 en marto li militiris el Plzeñ al Tábor, antaŭ nelonge fondita, kun ĉiuj siaj homoj, da kiuj estis maksimume kvarcent kun virinoj kaj junuloj-katapultistoj. Nur dek
 
-mume kvarcent kun virinoj kaj junuloj-katapultistoj. Nur dek
-
-du batal-veturilojn li havis kaj naŭ rajdĉevalojn. Kaj persekutis lin sinjoroj de du flankoj, estantaj en servoj de la hunga-
-
-ra reĝo. Unuj de Písek hastis al li, kaj sinjoroj el la regionoj de Plzeñ kaj Strakonice, kiujn gvidis la granda majstro el Strakonice, ano de sanktjohana ordeno.
+du batal-veturilojn li havis kaj naŭ rajdĉevalojn. Kaj persekutis lin sinjoroj de du flankoj, estantaj en servoj de la hungara reĝo. Unuj de Písek hastis al li, kaj sinjoroj el la regionoj de Plzeñ kaj Strakonice, kiujn gvidis la granda majstro el Strakonice, ano de sanktjohana ordeno.
 
 Dum Òiòka trairis Ôtêken kaj militmarŝis al Sudomêĝ, regiono herbejriĉa inter multaj fiŝlagoj, rajdatingis lin la sinjora-ro, en regiono herbejriĉa inter multaj fiŝlagoj, li ne povis reti-riĝi kaj eskapi antaŭ ilia tronombro. Persekutis lin senpere
 
@@ -9303,9 +8755,7 @@ kampoj, herbejoj kaj eĉ la vasta fiŝlago svarmis de la pezaj kavalerianoj, kie
 
 super kiuj flirtis multnombraj standardoj.
 
-Estis festotago de Anunciacio de Maria Virgino posttagmeze dum vesprotempo, kiam la kirasuloj ekatakis de ĉiuj flan-
-
-koj al la fiŝlago, kiel krabro-svarmo, al la simpla fortifiko kon-sistanta el la digo kaj veturiloj. Ili kuratakis ĝoje, kun sovaĝa krio. Ili ĝojis, ke eĉ se ili ne manmovos, nek hakos per sabro,
+Estis festotago de Anunciacio de Maria Virgino posttagmeze dum vesprotempo, kiam la kirasuloj ekatakis de ĉiuj flankoj al la fiŝlago, kiel krabro-svarmo, al la simpla fortifiko kon-sistanta el la digo kaj veturiloj. Ili kuratakis ĝoje, kun sovaĝa krio. Ili ĝojis, ke eĉ se ili ne manmovos, nek hakos per sabro,
 
 nek pikos per lanco, se ili nur la homamaseton per ĉevaloj
 
@@ -9326,9 +8776,7 @@ Kaj komenciĝis teruraj batalo kaj konfuzo; sekve de tio
 
 granda teruro, hororo inter la kirasitoj, ĉefe kiam okazis tiu
 
-kromordinara miro: kvankam ankoraŭ ne estis malfrue, ankoraŭ vespra tempo, la suno nur antaŭ tempeto subiris, sub-
-
-ite, kvazaŭ ĝi pafiĝus transmonten. Kaj estiĝis tuj granda mallumo, ke neniu vidis, kiun bati. En la mallumo la kirasitoj sin
+kromordinara miro: kvankam ankoraŭ ne estis malfrue, ankoraŭ vespra tempo, la suno nur antaŭ tempeto subiris, subite, kvazaŭ ĝi pafiĝus transmonten. Kaj estiĝis tuj granda mallumo, ke neniu vidis, kiun bati. En la mallumo la kirasitoj sin
 
 mem batis kaj hakis, ĝis fine ili retretis. Kaj ili marŝis divers-direkten kun granda honto kaj damaĝo, pluraj el ili afliktite
 
@@ -9348,9 +8796,7 @@ de virinoj kontraŭ multnombra malamika kavalerio. Alifoje li
 
 preparis kontraŭ ĝi trieĝajn akrepintajn ankretojn, kiujn li igis disĵeti sur la tero. Kiam malamikoj atakis lian armeon, iliaj
 
-ĉevaloj enpikadis al si akrajn pikilojn de la ankretoj en la piedojn. Kaj subite ili lamiĝis aŭ pro akra doloro konfuziĝis, baŭmis, el ordvico elpuŝiĝadis kaj aliajn, malantaŭajn konfuze-
-
-gis, tiel ke la batalordoąosiĝis kaj la tuta aro desorientiĝis
+ĉevaloj enpikadis al si akrajn pikilojn de la ankretoj en la piedojn. Kaj subite ili lamiĝis aŭ pro akra doloro konfuziĝis, baŭmis, el ordvico elpuŝiĝadis kaj aliajn, malantaŭajn konfuzegis, tiel ke la batalordoąosiĝis kaj la tuta aro desorientiĝis
 
 kaj malordiĝis.
 
@@ -9414,9 +8860,7 @@ celebris en ordinara jupo kaj en botegoj, sen surpliso. Tial li
 
 nomis ilin ŝuistoj, kaj ili alinomis liajn pastrojn tolvendistoj.
 
-Multajn urbojn kaj burgojn li konkeris, sed ĉie la tutan predon li ĝuigis al la fratuloj. Li mem lasis al si nenion, ordina-
-
-re nur ”araneaĵojn”. En konkerita urbo li diradis, ke la fratuloj serĉu predon, li nur forigos araneaĵojn. Tio estis ŝj en kamentuboj, fumumita viando. ĉion ĉi li ”senpolvigis”, ĉiuj
+Multajn urbojn kaj burgojn li konkeris, sed ĉie la tutan predon li ĝuigis al la fratuloj. Li mem lasis al si nenion, ordinare nur ”araneaĵojn”. En konkerita urbo li diradis, ke la fratuloj serĉu predon, li nur forigos araneaĵojn. Tio estis ŝj en kamentuboj, fumumita viando. ĉion ĉi li ”senpolvigis”, ĉiuj
 
 ”araneaĵojn”, egajn porkŝultrojn, femurojn kaj lardon li igis
 
@@ -9453,15 +8897,11 @@ tuj li demandis, kiu bruligis, ke tiu anoncu sin, kaj promesis
 
 multe da oro al la farinto. Kaj la bruliginto venis kaj fanfaronis. Tiam ordonis la koleriĝinta komandanto, ke oni donu
 
-oron al li, sed unue ĝin fandu kaj nur poste la fanditan multekostan metalon oni verŝu en lian gorĝon. Tiom Òiòka be-
-
-daŭris la belegan preĝejon.
+oron al li, sed unue ĝin fandu kaj nur poste la fanditan multekostan metalon oni verŝu en lian gorĝon. Tiom Òiòka bedaŭris la belegan preĝejon.
 
 Grandan malfacilon havis Òiòka antaŭ burgo Vlâinec, kiun
 
-li sieĝis, militmarŝante al monto Ostaŝa post Police super rivero Metuje, kie silezianoj kruele martiris kaj masakris hu-
-
-sanojn el Police.
+li sieĝis, militmarŝante al monto Ostaŝa post Police super rivero Metuje, kie silezianoj kruele martiris kaj masakris husanojn el Police.
 
 Burgo Vlâinec situis inter arbaroj sur alta terlango super
 
@@ -9475,9 +8915,7 @@ arbaroj ĉirkaŭe muĝis kvazaŭ tondrado, sed nenio helpis. La
 
 kuglegoj repuŝiĝadis de la bastionoj, muregoj kaj turoj kvazaŭ pizo.
 
-Restis nenio alia ol ĉesi. Kiam la kanonoj eksilentis, en bivako de Òiòka oni ekaŭdis muzikon el la burgo. Iu tie violo-
-
-nis. Li estis violonisto en la turfenestreto, kiun oni vidis tie ludanta ankaŭ antaŭe, dum la kanonado. Òiòka ordonis al sia
+Restis nenio alia ol ĉesi. Kiam la kanonoj eksilentis, en bivako de Òiòka oni ekaŭdis muzikon el la burgo. Iu tie violonis. Li estis violonisto en la turfenestreto, kiun oni vidis tie ludanta ankaŭ antaŭe, dum la kanonado. Òiòka ordonis al sia
 
 plej bona pafisto, ke li ekpafu kontraŭ lin. La pafisto ekprenis arbaleston, alcelis, ekis — la violono subite eksilentis kaj la ludanto malaperis for de la fenestro. Kaj jam Òiòka ordonis pafi el ĉiuj kanonoj al la burgo; apenaŭ la unuaj kuglegoj
 
@@ -9494,9 +8932,7 @@ inundis brilruĝe la ĉirkaŭajn arbarojn kaj montetojn. La burgo forbrulis kaj 
 
 Restis nur ruinoj kaj eĉ tiujn pereigadis veteraĉo kaj arboj.
 
-Nuntempe apenaŭ ĝi estas videbla. Vlâinec kovriĝis de arbaro, kaj kie iam sonis la magia violono kaj muĝis pafilegoj, mu-
-
-ĝas nur arbaro. —
+Nuntempe apenaŭ ĝi estas videbla. Vlâinec kovriĝis de arbaro, kaj kie iam sonis la magia violono kaj muĝis pafilegoj, muĝas nur arbaro. —
 
 Tiel frato Òiòka milite marŝis tra Bohemio kontraŭ malamikojn kaj aliancanojn de reĝo Sigmundo. Kaj multaj urboj
 
@@ -9528,9 +8964,7 @@ vidi Òiòkan en kiraso, rajdanta kun la batarmilo en la mano
 
 kaj gvidanta la armitan homamason al atako. Dekstre estas
 
-pentrita turo kun pordego kaj en la turo oni povas vidi Kocovskë’n, kiel li pafas sagon el pafarko. Sub la bildo estas in-
-
-terparolo kun Òiòka.
+pentrita turo kun pordego kaj en la turo oni povas vidi Kocovskë’n, kiel li pafas sagon el pafarko. Sub la bildo estas interparolo kun Òiòka.
 
 ”ĉu, vi fratulo Òiòka?”
 
@@ -9540,9 +8974,7 @@ terparolo kun Òiòka.
 
 Ekde tiu tempo Òiòka jam ne povis surĉevale konduki sian
 
-soldataron al bataloj. Sed bataloj kaj interbataloj li gvidis eminente kiel antaŭe. Sidante alte en granda veturilo apud granda standardo, sur kiu estis signo de kaliko, li igis sin veturi-
-
-gadi. Tiuj, sidantaj ĉe li, ankaŭ liaj vic-hetmanoj, ĉefe karaj kaj
+soldataron al bataloj. Sed bataloj kaj interbataloj li gvidis eminente kiel antaŭe. Sidante alte en granda veturilo apud granda standardo, sur kiu estis signo de kaliko, li igis sin veturigadi. Tiuj, sidantaj ĉe li, ankaŭ liaj vic-hetmanoj, ĉefe karaj kaj
 
 ”fidelaj fratuloj” sinjoro Viktorin el Podêbrady, Jan Bzdinka
 
@@ -9571,9 +9003,7 @@ Kaj Òiòka trapenetris Supran Landon, malsupren al Danubo inter Komárno kaj Es
 kaj forpeladis brutaron. Tiel okazadis, ke li ne havis provizojn, ĉefe da viando ne estis abunde. Dum la marŝo li envenis
 
 
-en ian vilaĝon apud Danubo super Estergom. i estis forlasita, malplena, eĉ ne unu homon ili tie trovis. Persekuti ilin ne eblis. Ili fuĝis per boatoj kaj pramoj al nemalproksima insulo en Danubo. Tien ankaŭ ili forpelis ĉiun sian burtaron, las-
-
-inte en staloj nur kelkajn bovidojn kaj junajn porkidojn, kiujn cetere ili ne transflosigus trans akvon al la insulo.
+en ian vilaĝon apud Danubo super Estergom. i estis forlasita, malplena, eĉ ne unu homon ili tie trovis. Persekuti ilin ne eblis. Ili fuĝis per boatoj kaj pramoj al nemalproksima insulo en Danubo. Tien ankaŭ ili forpelis ĉiun sian burtaron, lasinte en staloj nur kelkajn bovidojn kaj junajn porkidojn, kiujn cetere ili ne transflosigus trans akvon al la insulo.
 
 Hungaroj sur la insulo ĝojis, kiel ĉiun sian brutaron ili savis antaŭ ĉe˛oj kaj vokis al ili, ke ili nur venu al ili, ke tie da brutaro estas abunde. Ili bone sciis, ke husanoj havas nek ŝipojn nek pramojn.
 
@@ -9583,9 +9013,7 @@ Dum krepusko li ordonis, ke ”fratuloj” prenu la bovidojn kaj
 
 porkidojn, kiujn ili trovis en la vilaĝo, ke ili alkonduku ilin al bordo, ĝis rando super la akvo, kaj tie ili batu ilin kaj entute klopodu, ke la bovidoj bleku kaj la porkidoj stride kviku.
 
-Kaj la brutaro super Danubo eligadis ĉarmajn voĉojn: blekadon kaj murmuradon kaj kvikadon, orelŝiran. La sonoj por-
-
-tiĝis trans la akvon al la insulo kaj efikis, ĉefe je bovinoj kaj porkinoj. Pelataj de instinkto subite bruske ili reprenis fortojn kaj perpleksaj, en sovaĝa hasto saltis en la akvon. Vane hungaroj alkriadis ilin, sakris, vane ili kunpeladis ilin. Kaj ili ne malhelpis tion malgraŭ la sakrado, ili ne malhelpis tion ankaŭ
+Kaj la brutaro super Danubo eligadis ĉarmajn voĉojn: blekadon kaj murmuradon kaj kvikadon, orelŝiran. La sonoj portiĝis trans la akvon al la insulo kaj efikis, ĉefe je bovinoj kaj porkinoj. Pelataj de instinkto subite bruske ili reprenis fortojn kaj perpleksaj, en sovaĝa hasto saltis en la akvon. Vane hungaroj alkriadis ilin, sakris, vane ili kunpeladis ilin. Kaj ili ne malhelpis tion malgraŭ la sakrado, ili ne malhelpis tion ankaŭ
 
 al la ceteraj brutoj sin pelantaj en la riveron, kiam ili ekvidis, la unuajn antaŭennaĝanataj. La rivero svarmis de la butaro
 
@@ -9595,9 +9023,7 @@ brutaro: amuado, beado, mekado kaj kvikado, ĝis ĉion superbruis gaja krio de h
 
 akvo lavciritan brutaron facile ĉasitan ili kondukis kaj pelis en la bivakon al la flagrantaj fajroj.
 
-is tiu tempo hungaroj ne tro defendis sin kaj nenie konsiderinde malhelpis. Ili volis, ke li sentu sin sekura, ke li pe-netru profunde en la landon, kie poste per superforto ili ata-
-
-kus lin kaj pereigus. Sed li ekkomprenis, ke ne estas bone plu
+is tiu tempo hungaroj ne tro defendis sin kaj nenie konsiderinde malhelpis. Ili volis, ke li sentu sin sekura, ke li pe-netru profunde en la landon, kie poste per superforto ili atakus lin kaj pereigus. Sed li ekkomprenis, ke ne estas bone plu
 
 daŭrigi kaj returnis la veturilojn al la moravia lando.
 
@@ -9636,13 +9062,9 @@ pesto. Sed longe li ne malsanis. Vidante, ke ne plu li leviĝos,
 
 farsi testamenton por siaj karaj fidelaj ĉe˛oj, ĉefe al sinjoro
 
-Viktorin el Podêbrady, al kies filo Georgo li estis onidire baptano, al Kuneô el Bêlovice kaj al Jan Bzdinek, por ke ili defen-
+Viktorin el Podêbrady, al kies filo Georgo li estis onidire baptano, al Kuneô el Bêlovice kaj al Jan Bzdinek, por ke ili defendu ĉiam la dian veron.
 
-du ĉiam la dian veron.
-
-Dum la tristaj momentoj restadis ĉe Òiòka ankaŭ Jan Laudát, lia skribisto, kaj Mikaelo Koudel el Òitenice, en kies bra-
-
-koj Òiòka mortis nome merkrede antaŭ sankta Galo, kaj nome
+Dum la tristaj momentoj restadis ĉe Òiòka ankaŭ Jan Laudát, lia skribisto, kaj Mikaelo Koudel el Òitenice, en kies brakoj Òiòka mortis nome merkrede antaŭ sankta Galo, kaj nome
 
 sub pirarbo, kiel atestas tion malnova informo. Sed aliaj rakontas, ke sub la kverko, same kiel sub la kverko li naskiĝis.
 
@@ -9694,9 +9116,7 @@ Kaj tiel la kampo de Òiòka restis novale. Kaj sur ĝi elkreskis
 
 sambuka arbusto. i kreskis, kreskadis kaj vastiĝis tiom, ke
 
-mastro de tiu grundo volis ĝin ekstermi. Sed apenaŭ ili ekfosis, la hakfosilo deglitis kaj batis piedon de laboristo. Oni prenis hakilon. Kiam oni ekhakis, la hakilo deglitis de la hakte-
-
-nilo kaj vundis tiun, kiu en la arbuston hakis. Kaj tial la sambuk-arbusto restis. En la ĝenerala memoro restis la loko apud
+mastro de tiu grundo volis ĝin ekstermi. Sed apenaŭ ili ekfosis, la hakfosilo deglitis kaj batis piedon de laboristo. Oni prenis hakilon. Kiam oni ekhakis, la hakilo deglitis de la haktenilo kaj vundis tiun, kiu en la arbuston hakis. Kaj tial la sambuk-arbusto restis. En la ĝenerala memoro restis la loko apud
 
 bieno de Trocnov, kie Òiòka naskiĝis sub kverko. Tiu kverko
 
@@ -9706,10 +9126,7 @@ batalo sur Monto Blanka, Òiòka estis prezentata al la popolo kiel kruela sova�
 
 Sed en la memoro de la popolo restis, ke li estis batalinto
 
-nevenkebla, kvazaŭ de supernatura forto. Tiun forton oni serĉis ankaŭ surloke, kie li naskiĝis, en la kverko mem. Ili iradis tien por ĝi, fortranĉadis branĉojn de tiu arbo, elhakadis spli-tojn el la trunko, por ke ili havu ilin por hakilteniloj kaj mar-267
-
-
-teloj. Ili kredis, ke ili havos pli pezajn kaj potencajn frapojn kaj ke ili pli onge eltenos dum laboro. Kiam la kverko velkis
+nevenkebla, kvazaŭ de supernatura forto. Tiun forton oni serĉis ankaŭ surloke, kie li naskiĝis, en la kverko mem. Ili iradis tien por ĝi, fortranĉadis branĉojn de tiu arbo, elhakadis spli-tojn el la trunko, por ke ili havu ilin por hakilteniloj kaj marteloj. Ili kredis, ke ili havos pli pezajn kaj potencajn frapojn kaj ke ili pli onge eltenos dum laboro. Kiam la kverko velkis
 
 kaj el la trunko restis nur stumpo, migris tien forĝistoj kaj
 
@@ -9735,15 +9152,11 @@ apud Kopidlno kaj se vi demandos homojn en la najbareco,
 
 kion ili scias pri tiu antikva baraĵo, vi aŭdos: ”Tio estas malnov-ĉeąj fortikaĵoj, kiam Òiòka batalis. Ankaŭ lokojn, sur
 
-kiuj Òiòka dum siaj marŝoj poziciis, de kiuj li atakon komencis, ankaŭ kie li ripozis, la popolo memoris kaj en la memo-
-
-ro bone konservis de generacio al generacio.
+kiuj Òiòka dum siaj marŝoj poziciis, de kiuj li atakon komencis, ankaŭ kie li ripozis, la popolo memoris kaj en la memoro bone konservis de generacio al generacio.
 
 Apud Rychmburk estas fiŝlago Spálinec. Tial ĝi tiel nomiĝas, ĉar en tiu loko, igis Òiòka mortbruligi mona˛ojn kaptitajn
 
-en monaęjo Podlaòice. En Rychmburk mem oni havas rokon Òiòka. i estas apika roko, ĝuste kontraŭ burgo, aparti-
-
-gita de ĝi nur per mallarĝa ravino. Onidire Òiòka igis mezan
+en monaęjo Podlaòice. En Rychmburk mem oni havas rokon Òiòka. i estas apika roko, ĝuste kontraŭ burgo, apartigita de ĝi nur per mallarĝa ravino. Onidire Òiòka igis mezan
 
 parton de la roko kavigi, tie li starigis siajn kanonojn kaj igis de tie potence kanonadi la burgon, en kies murego ankoraŭ
 
@@ -9766,9 +9179,7 @@ tiu parto.
 
 En Náchod ankaŭ oni havas Tablon de Òiòka. i estas
 
-granda, ronda ŝtono sur kruda grejsa soklo, sub blanka murega turo sur la kastela monterto. Iam estis apud la tablo ŝto-
-
-na benko. En la nuntempo ĝi staras iom pli proksime. ĉe tiu
+granda, ronda ŝtono sur kruda grejsa soklo, sub blanka murega turo sur la kastela monterto. Iam estis apud la tablo ŝtona benko. En la nuntempo ĝi staras iom pli proksime. ĉe tiu
 
 tablo onidire Òiòka manĝis, nome kiam li estis revenanta tra
 
@@ -9837,9 +9248,7 @@ Ne unu nova gango estis malkovrita, ne unu minejo fondita, multaj ŝaktoj profun
 
 elhakitaj. La ministoj multiĝis, la minejoj svarmis de ili kaj ilia pia kantado aŭdiĝis el pluraj remizoj. Beno de la metalo kaj
 
-laboro estis ekkonebla ankaŭ en la urbo. Kutná Hora potenciĝis, prosperis. Estis konstruataj domoj kaj tiutempe kon-
-
-struadis en Kutná Hora Mateo Rejsek sian gloran verkon, kirkon de sankta Barbara. En la urbo ekloĝis etnobeloj, fremdu-
+laboro estis ekkonebla ankaŭ en la urbo. Kutná Hora potenciĝis, prosperis. Estis konstruataj domoj kaj tiutempe konstruadis en Kutná Hora Mateo Rejsek sian gloran verkon, kirkon de sankta Barbara. En la urbo ekloĝis etnobeloj, fremdu-
 
 loj, komercistoj tien are alveturadis; vigle kaj brue estis en ĉiuj stratoj kaj placoj kaj plej muĝe en Itala Korto, kie oficis la plej supera mon-stampestro de ĉeą Reĝolando, supera kort-intendanto, min-intendantoj, minskribistoj kaj aliaj liaj oficistoj, kie ankoraŭ havis sian oficejon la reĝa administranto de
 
@@ -9850,9 +9259,7 @@ reĝo mem.
 
 Sub iliaj kancelarioj kaj sub la superbaj reĝaj salonoj estis
 
-keloj plenaj de la multekosta metalo kaj laborejoj de monstampistoj kaj monfaristoj, kie el arĝento en fornegoj fandi-
-
-ta kaj verge fandita ili stampis briletajn ĉeąjn groŝojn.
+keloj plenaj de la multekosta metalo kaj laborejoj de monstampistoj kaj monfaristoj, kie el arĝento en fornegoj fandita kaj verge fandita ili stampis briletajn ĉeąjn groŝojn.
 
 Kutná Hora floris kaj estis la unua urbo post Prago. Tiam,
 
@@ -9860,13 +9267,9 @@ dum reĝo Vladislao la II-a, urbanoj rememoris fidelajn ĉehojn, kiuj, ĉar ili 
 
 vivantaj, ĵetitaj en minojn. Kaj ili elfosadis en malnovaj minoj ostojn de tiuj ĉe˛oj, plejmutle en ŝakto post pordego Kouĝim,
 
-por honeste ilin enterigi. Kaj jen, kia miro, estis trovita korpo, eĉ se ne tuta, kaj onidire, ĝi tiel rave kaj ĉarme bonodo-
+por honeste ilin enterigi. Kaj jen, kia miro, estis trovita korpo, eĉ se ne tuta, kaj onidire, ĝi tiel rave kaj ĉarme bonodoris kiel bonega mirho.
 
-ris kiel bonega mirho.
-
-Pro tio estiĝis en la tuta tumulto kaj kortuŝo, kaj unuanime oni parolis pri tio, ke la korpo kuŝanta jam multegajn ja-
-
-rojn en la profunda ŝakto bonodoras kiel signo de di-graco,
+Pro tio estiĝis en la tuta tumulto kaj kortuŝo, kaj unuanime oni parolis pri tio, ke la korpo kuŝanta jam multegajn jarojn en la profunda ŝakto bonodoras kiel signo de di-graco,
 
 kaj ke certe ĝi estas de ˘odek, de Jan ˘odek, iama paroęstro
 
@@ -9874,9 +9277,7 @@ en Kouĝim, kiu martirita kun siaj pastroj estis ĵetita tien kiel centoj da ali
 
 Tiu stranga trovaĵo okazis en la jaro 1492; post tiu pia emocio baldaŭ sekvis nova ekscitiĝo. Tempestoj en Kutná Hora
 
-ekbatis kaj nome el profundoj de la tero, kie bolis malkontento, kie malriĉa homo minis per peza laboro riĉon kaj bonfar-
-
-ton al riĉuloj kaj potenculoj. Sino de l¥tero donadis tiom da
+ekbatis kaj nome el profundoj de la tero, kie bolis malkontento, kie malriĉa homo minis per peza laboro riĉon kaj bonfarton al riĉuloj kaj potenculoj. Sino de l¥tero donadis tiom da
 
 erco, ke la reĝa kamero povis havi abundon da arĝento kaj
 
@@ -9896,9 +9297,7 @@ saman pezan laboron. Li ne havis multajn zorgojn, eble iam
 
 en la soleco, en la duonlumo kaj dum la scintilanta lumeto
 
-senvole li ĉesis, orelon alklinis, se subite tra la morta silento aŭdiĝis fremda voĉo, vokanta lian nomon, longeme kaj triste trifoje sensekve, aŭ li rerigardis, ĉu eble el profundoj de la malhela galerio ne eliras gnomo en minista vesto, kun lucerneto ĉe talio, kun marteloj en la manoj, vireto kun fajrerantaj okuloj, kiu ege ŝate ŝercincitis ministojn, sed ankaŭ al bo-
-
-na erco kondukadis.
+senvole li ĉesis, orelon alklinis, se subite tra la morta silento aŭdiĝis fremda voĉo, vokanta lian nomon, longeme kaj triste trifoje sensekve, aŭ li rerigardis, ĉu eble el profundoj de la malhela galerio ne eliras gnomo en minista vesto, kun lucerneto ĉe talio, kun marteloj en la manoj, vireto kun fajrerantaj okuloj, kiu ege ŝate ŝercincitis ministojn, sed ankaŭ al bona erco kondukadis.
 
 Nun la ministoj havis aliajn zorgojn. Dura maljustaĵo fare
 
@@ -9908,9 +9307,7 @@ estinta salajro ili ricevadis, kvankam ilia laboro neniel estis
 
 mildigita. Por la modesta salajro la ministoj ne povis konvene zorgi pri siaj familioj; kelkie oni jam suferis mizeron.
 
-Kaj en ĉies koroj bolis. Ili plendis reciproke inter si kaj neniu kaŝis tion, pri kio li dum la manĝo pensis, pri kio li deci-
-
-diĝis, ke tio ne povas plu tiel resti, ke ili malriĉiĝas el la minado. Ankaŭ pri la reĝo ili zorgis. Ili vidis kaj komprenis, kiom da erco kaj neta metalo estis en la minejoj ekspluatite, kiom
+Kaj en ĉies koroj bolis. Ili plendis reciproke inter si kaj neniu kaŝis tion, pri kio li dum la manĝo pensis, pri kio li decidiĝis, ke tio ne povas plu tiel resti, ke ili malriĉiĝas el la minado. Ankaŭ pri la reĝo ili zorgis. Ili vidis kaj komprenis, kiom da erco kaj neta metalo estis en la minejoj ekspluatite, kiom
 
 da neta arĝento estis fandite, kaj je kiom malmulte la oficistoj sendas ĝin al Prago.
 
@@ -9933,9 +9330,7 @@ sekrete revenis. Estis vespero, monato julio, la jaro 1496.
 
 ĉiu rapidis al Itala Korto, al la spaco antaŭ ĝi. Alkuris tien
 
-ĉiuj viroj, kiuj ĝuste ne estis en minoj, kaj ankaŭ multaj virinoj. Multaj jam ĝojis, ke la sinjoroj en la kortego ekaŭdos ku-
-
-riozajn novaĵojn, post kiuj ili mildiĝos.
+ĉiuj viroj, kiuj ĝuste ne estis en minoj, kaj ankaŭ multaj virinoj. Multaj jam ĝojis, ke la sinjoroj en la kortego ekaŭdos kuriozajn novaĵojn, post kiuj ili mildiĝos.
 
 Sed la sinjoroj ne mildiĝis, ankaŭ la ministoj ne, kvankam
 
@@ -10009,9 +9404,7 @@ Antaŭ la mateniĝo ekis kriado. La gardistoj vokis de sur la
 
 remparo ”ek”, ke proksimiĝas ia gradna aro. Kiam la pliaĝuloj
 
-suriris la remparon, ili ekvidis en la matena krepusko malhelan homamason da infanterianoj kaj kavalerianoj. Ili estis ve-
-
-nantaj denorde, de Kolín.
+suriris la remparon, ili ekvidis en la matena krepusko malhelan homamason da infanterianoj kaj kavalerianoj. Ili estis venantaj denorde, de Kolín.
 
 Jen de alia flanko oni vokis, ke videblas alia aro marŝanta
 
@@ -10104,9 +9497,7 @@ Dume la raporton li jam forsendis; sed estante koruptita de
 
 anoj el Kutná Hora, li sendis tian, kian jam antaŭe sendis la
 
-reĝaj oficistoj el Itala Korto al la reĝo. Onêk Kamenickë skribis pri la ministoj kiel pri danĝera ribeluloj, ke eble tiun ju-
-
-velon de lia reĝa majesto, kaj de la tuta ĉeą reĝolando, Kutná
+reĝaj oficistoj el Itala Korto al la reĝo. Onêk Kamenickë skribis pri la ministoj kiel pri danĝera ribeluloj, ke eble tiun juvelon de lia reĝa majesto, kaj de la tuta ĉeą reĝolando, Kutná
 
 Hora, ili detruus kaj neniigus. Antaŭ ol la seinditoj revenis, li forveturis al Kutná Hora kaj tie al la sinjoroj ilia ŝato anoncis, kion li faris, kio okazos, ke la reĝo post ĉi tiu lia raporto kondamnos la ministojn al morto, ili, sinjoroj, preparu al siaj
 
@@ -10128,9 +9519,7 @@ vojon. Ili ne antaŭvidis, ke kun la ceteraj ili ne plu revidos sin, ke ilia ako
 
 Kiam tiuj tri forveturis, venigis la hetmano la trian tagon
 
-la ceterajn dek, ne sciantaj ĝis tiam, kion la senditoj alveturigis el Hungario. Estis frumatene, vendredo, tago post festo-
-
-tago de sankta Laŭrenco. La pliaĝuloj de la fratularo miris,
+la ceterajn dek, ne sciantaj ĝis tiam, kion la senditoj alveturigis el Hungario. Estis frumatene, vendredo, tago post festotago de sankta Laŭrenco. La pliaĝuloj de la fratularo miris,
 
 kial la sinjoro tiel frue venigas ilin; eble, ĉar ĵus la senditoj alveturis. Tiel ili konsolis sin.
 
@@ -10139,17 +9528,13 @@ Sed oni ne kondukis ilin en kancelarion, sed en la korton
 
 antaŭ la balkonon, portata per tri arkoj ĝuste apud la kancelario de la hetmano. Kaj ĉirkaŭe en la korto, sur kiu ankoraŭ
 
-kuŝis matena ombro, sed super kiu leviĝis turoj kaj tegmentoj priverŝataj jam de la ombrilo de la aŭgusta mateno, sta-
-
-ris sbiroj, ĉiuj plenarmitaj, kun lancoj en la manoj. Ili estis
+kuŝis matena ombro, sed super kiu leviĝis turoj kaj tegmentoj priverŝataj jam de la ombrilo de la aŭgusta mateno, staris sbiroj, ĉiuj plenarmitaj, kun lancoj en la manoj. Ili estis
 
 multaj.
 
 La pliaĝuloj ektimis, ĉefe kiam estis ordonite al ili resti sur
 
-la korto antaŭ la balkono. Sed longe ili ne atendis. El la kancelario elpaŝis Onêk Kamenickë el Topice en nigra velura ĉa-
-
-pelo kun nigra plumo kaj ora ŝnuro, en nigra jako kaj nigraj
+la korto antaŭ la balkono. Sed longe ili ne atendis. El la kancelario elpaŝis Onêk Kamenickë el Topice en nigra velura ĉapelo kun nigra plumo kaj ora ŝnuro, en nigra jako kaj nigraj
 
 krurujoj; post li Òèárskë, urbestro de urbo Podêbrady, kaj
 
@@ -10206,9 +9591,7 @@ anoncos la hetmano amnestion al ili. Tiel ili pensis, per tiu
 
 lasta fajrero de la espero ili konsolis sin.
 
-Ili preterpasis la fortikan kastelon de Podêbrady, sur ebenaĵo apud Elbo, preteriris vilaĝeton Kluk kaj alvenis al la mal-
-
-ĝoja loko en herbejoj, inter komunumoj Polabí kaj Kluk. Maljuna pirarbo disbranĉiĝis super la senkapigejo; ankoraŭ pli
+Ili preterpasis la fortikan kastelon de Podêbrady, sur ebenaĵo apud Elbo, preteriris vilaĝeton Kluk kaj alvenis al la malĝoja loko en herbejoj, inter komunumoj Polabí kaj Kluk. Maljuna pirarbo disbranĉiĝis super la senkapigejo; ankoraŭ pli
 
 larĝbranĉa kverko, kiu altis super ĝi. iaj potencaj malsupraj
 
@@ -10235,9 +9618,7 @@ preĝi:
 
 ĉielan roson, ĝi forlavu nian senkulpan sangon!”
 
-Ilia kortuŝa voĉo sonis tra la profunda, trista silento. ĉiujn en la homamaso kaptis bedaŭro. Ankaŭ ekzekutiston Ko-
-
-lou˛. Havante jam en la mano elingitan glavon, li ĵetegis ĝin
+Ilia kortuŝa voĉo sonis tra la profunda, trista silento. ĉiujn en la homamaso kaptis bedaŭro. Ankaŭ ekzekutiston Kolou˛. Havante jam en la mano elingitan glavon, li ĵetegis ĝin
 
 sub la pirarbon kaj en emocio, ekscitiĝo li ekkriis:
 
@@ -10292,9 +9673,7 @@ kampojn kaj kavigis ravinojn ĉikraŭ Podêbrady kaj Kutná Hora. —
 
 En la sama tempo ekzekuto en Kĝivoklát anakaŭ jam estis
 
-farita. Sed ne ĉiuj tri pereis. Vít Krchñavë, kiam liaj du kunuloj estis jam senapigitaj, disŝiris ligaĵon kaj svenigis la ekzekutistoj per granda ŝtono. Poste li fuĝis en arbarojn kaj savi-
-
-ĝis.
+farita. Sed ne ĉiuj tri pereis. Vít Krchñavë, kiam liaj du kunuloj estis jam senapigitaj, disŝiris ligaĵon kaj svenigis la ekzekutistoj per granda ŝtono. Poste li fuĝis en arbarojn kaj saviĝis.
 
 
 Sed tiuj, kiuj tiel maljuste kaj kruele traktis la ministojn, ne eskapis antaŭ puno. Reĝo Vladislao, kiu estis ankaŭ hungara reĝo revenis el Hungario denove en Bohemion, eksciis de
@@ -10320,9 +9699,7 @@ senkapigejo, kie mortis la ministoj, iĝis miriga afero. Sur la
 
 kverko, sub kiu okzzis la ekzekuto, kreskis ekde tiu tempo
 
-glanoj de kurioza, neordinara formo: ili havis formon de minista kapuĉo. Sed ili kreskis nur sur unu branĉo de tiu kver-
-
-ko, sur tiu, kiun la sango de la ekzekutitoj surŝprucigis kaj kiu ekde tiu tempo havis ruĝetajn foliojn.
+glanoj de kurioza, neordinara formo: ili havis formon de minista kapuĉo. Sed ili kreskis nur sur unu branĉo de tiu kverko, sur tiu, kiun la sango de la ekzekutitoj surŝprucigis kaj kiu ekde tiu tempo havis ruĝetajn foliojn.
 
 Okazadis, ke en tempo de malbona rikolto sur la tuta grandega malnova kverko eĉ ne unu glano estis, sed la menciita
 
@@ -10461,9 +9838,7 @@ blanka sinjorino subite malaperis, la vartistino bruvekis sian
 
 kunulinon kaj ankoraŭ tremante, anoncis al ŝi rompvorte,
 
-kion ŝi vidis, kio okazis, kaj alsaltis tuj al la lulilo kaj la kunulino post ŝin. Sed nenio estis. La sinjoreto dormis kiel lepore-
-
-to, bele ruĝeta, kaj vekiĝis nur matene vigla kaj sana kaj fartis bone la tutan tagon.
+kion ŝi vidis, kio okazis, kaj alsaltis tuj al la lulilo kaj la kunulino post ŝin. Sed nenio estis. La sinjoreto dormis kiel leporeto, bele ruĝeta, kaj vekiĝis nur matene vigla kaj sana kaj fartis bone la tutan tagon.
 
 Angore atendis la vartistinoj la venontan nokton. Ili esidis
 
@@ -10479,9 +9854,7 @@ Kaj poste ŝi malaperis kiel hieraŭ, kaj ambaŭ timtremantaj
 
 vartistinoj sciis nek kion, nek kien. Nur ŝajnis al ili, kvazaŭ ŝi disiĝus ie ĉe la muro. Kaj la infano sana, dormis kviete kiel en paradizo.
 
-La teruro mildiĝis, malgrandiĝis, kaj venontaj noktoj atendis virinoj jam pli trankvile. Kaj okazis kiel pasintfoje. La blanka sinjorino aperis, prizorgis la bebon, malaperis, kaj la var-
-
-tistinoj baldaŭ post ekdormis kaj ne viglis en ekscito ĝis la
+La teruro mildiĝis, malgrandiĝis, kaj venontaj noktoj atendis virinoj jam pli trankvile. Kaj okazis kiel pasintfoje. La blanka sinjorino aperis, prizorgis la bebon, malaperis, kaj la vartistinoj baldaŭ post ekdormis kaj ne viglis en ekscito ĝis la
 
 mateno, kiel pasintan nokton. Kiam la blanka sinjorino venadis ĉiunokte kaj ĉiam tiel zorgis pri la fileto de la sinjoro, ili jam ne atendis ŝin kaj dormis trankvile, tuj kiam vespere ili
 
@@ -10496,9 +9869,7 @@ responsu antaŭ Disinjoro kaj la regneestro, se al la sinjoreto
 
 io okazus.
 
-Ankaŭ la sekvantan nokton ŝi ne ekdormis, avide atendante la meznokton, ĉu la blanka sinjorino denove venos. ŝi ve-
-
-nis. Kaj ĝuste kiel hieraŭ kaj antaŭe: rekte al la lulilo, kaj kiam la knabeto tie aŭdiĝis, tuj ŝi levis lin, en la brakojn prenis, por lin luli.
+Ankaŭ la sekvantan nokton ŝi ne ekdormis, avide atendante la meznokton, ĉu la blanka sinjorino denove venos. ŝi venis. Kaj ĝuste kiel hieraŭ kaj antaŭe: rekte al la lulilo, kaj kiam la knabeto tie aŭdiĝis, tuj ŝi levis lin, en la brakojn prenis, por lin luli.
 
 Sed jen staris kontraŭ ŝi la nova vartistino kiel kovkokino
 
@@ -10516,9 +9887,7 @@ tie.”
 
 Kaj la vartistino ekvidis ŝin ĉe la muro, kaj kiam la blanka
 
-sinjorino faris krucsignon super la muro apertiĝis kaj la aperaĵo malaperis en ĝi. Post la blanka sinjorino eĉ ne spuro res-
-
-tis; la helo malaperis, krepusko okupis la saloneton.
+sinjorino faris krucsignon super la muro apertiĝis kaj la aperaĵo malaperis en ĝi. Post la blanka sinjorino eĉ ne spuro restis; la helo malaperis, krepusko okupis la saloneton.
 
 La vartistino, iom rekonsciiĝinte, apenaŭ alportis la knabeton al lito. Tiel tremis ŝiaj kruroj.
 
@@ -10565,9 +9934,7 @@ altaro brulis kandeloj kvazaŭ dum la meso. La blanka sinjorino gestis al la kap
 
 lasta unkto, kaj kondukis lin rekte al dormoĉambro de sinjoro Joakimo. Antaŭ la pordo la lumo estingiĝis kaj la blanka
 
-sinjorino malaperis. La pastro jam komprenis. Rapide li eniris la saloneton. Flegistinoj gardontaj kaj flegontaj la malsa-
-
-nan sinjoron, profunde dormis, kaj la sinjoro — estis agonianta. Kaj la pastro helpis al li kaj servis al li per la lasta sakramento.
+sinjorino malaperis. La pastro jam komprenis. Rapide li eniris la saloneton. Flegistinoj gardontaj kaj flegontaj la malsanan sinjoron, profunde dormis, kaj la sinjoro — estis agonianta. Kaj la pastro helpis al li kaj servis al li per la lasta sakramento.
 
 En la kastelo en Jindĝichùv Hradec oni havis apartan memoraĵon pri la blanka sinjorino, disdonadon de ”dolĉa kaĉo”,
 
@@ -10577,9 +9944,7 @@ volba kuirejo en Ruĝa Turo, al malriĉuloj el la tuta regiono.
 
 Marde kaj merkrede antaŭ la paska ĵaŭdo kaj dum la paska
 
-ĵaŭdo flagris sur grandega kameno ega fajro, en kiu staris potoj kaj aliaj vazoj sur tripiedoj kaj super kiu pendis ega larĝ-
-
-funda kaldrono. Kuirante de mateno ĝis vespero, plejparte
+ĵaŭdo flagris sur grandega kameno ega fajro, en kiu staris potoj kaj aliaj vazoj sur tripiedoj kaj super kiu pendis ega larĝfunda kaldrono. Kuirante de mateno ĝis vespero, plejparte
 
 amasegojn da fiŝoj, oni flagris la fajron, ĝis potencaj fumkolonoj alten ruliĝis, al la volbo, en kvin aperturojn, tra kiuj ĝi penetradis en supr an ejon. Tie estis fumumejo, de tie ĝi poste
 
@@ -10593,9 +9958,7 @@ jupoj kaj maldelikataj manteloj; kaj konstante ili pliiĝadis,
 
 konstante novaj homamasoj alfluadis de ĉiuj flankoj. Kvar mil
 
-kunvenis, alifoje kvin mil kaj pli, kaj dum la jaroj malboniĝadis kaj mizero multiĝis, ĉefe post la tridekjara milito, vena-
-
-dis eĉ naŭ mil da ili.
+kunvenis, alifoje kvin mil kaj pli, kaj dum la jaroj malboniĝadis kaj mizero multiĝis, ĉefe post la tridekjara milito, venadis eĉ naŭ mil da ili.
 
 En la homamasoj ĉiam estis vigle; bruado kaj muĝado kaj
 
@@ -10607,10 +9970,7 @@ eksonoris la sonorilo la duan fojon, anoncante, ke jam ĉio
 
 estas preta, ke ĉiu helpanto estas sur sia loko. Poste oni ekbatis la sonorilon la trian fojon. Kaj okazadis, kvazaŭ altaj
 
-akvoj rompus digojn. Bruado kaj kriado aŭdiĝis de ĉiuj flankoj, ĉio ruliĝis kaj premiĝis al la kastela pordego. Sed nur par-292
-
-
-ton oni enlasis en la unuan korton, kaj ĉiuj pordegoj tuj estis ŝlositaj kaj ĉe ĉiuj staris gardistoj.
+akvoj rompus digojn. Bruado kaj kriado aŭdiĝis de ĉiuj flankoj, ĉio ruliĝis kaj premiĝis al la kastela pordego. Sed nur parton oni enlasis en la unuan korton, kaj ĉiuj pordegoj tuj estis ŝlositaj kaj ĉe ĉiuj staris gardistoj.
 
 Tiuj, enirintaj en la unuan korton, ricevis tie bulkojn kaj en
 
@@ -10667,9 +10027,7 @@ sur la muroj emblemoj de sinjoroj el Hradec, de iliaj edzinoj
 
 kaj blanketaj bendoj kun senkoloriĝintaj malnovĉeąj surskriboj. —
 
-Kaj en tiu silenta kapeleto, antaŭ la eta altaro kun skulptitaj bildoj, ankaŭ genuadis, kiel oni rakontas, la blanka sin-
-
-jorino. Tie ŝi preĝadis al Dio por sia tuta familio, kaj ŝia amo ne forvelkis ankaŭ en morto. Tiu elkondukadis ŝin el kripto,
+Kaj en tiu silenta kapeleto, antaŭ la eta altaro kun skulptitaj bildoj, ankaŭ genuadis, kiel oni rakontas, la blanka sinjorino. Tie ŝi preĝadis al Dio por sia tuta familio, kaj ŝia amo ne forvelkis ankaŭ en morto. Tiu elkondukadis ŝin el kripto,
 
 per ĝi instigata ŝi ĉirkaŭrigardis sidejojn de siaj posteluloj,
 
@@ -10680,9 +10038,7 @@ ROZA HERBEJETO
 
 En solejo inter ondanta greno, post kiu nigras pinboksoj,
 
-estas kaŝita negranda herbejeto, pi ol dudek paŝojn longa, dek kvin paŝojn larĝa. Sur ĝiaj randoj trokreskas multaj ar-
-
-bustoj de ruĝaj, plenaj rozoj. Ili estas aparta specio. Aliloke en la vasta ĉirkaŭaĵo ili ne troviĝas. En alia humo ili ne prospe-ras. Oni transplantis ilin, ili ne enradikiĝis. Poste oni volis ilin sarki; oni elfosis ilin, kaj antaŭ ol pasis unu jaro ili denove
+estas kaŝita negranda herbejeto, pi ol dudek paŝojn longa, dek kvin paŝojn larĝa. Sur ĝiaj randoj trokreskas multaj arbustoj de ruĝaj, plenaj rozoj. Ili estas aparta specio. Aliloke en la vasta ĉirkaŭaĵo ili ne troviĝas. En alia humo ili ne prospe-ras. Oni transplantis ilin, ili ne enradikiĝis. Poste oni volis ilin sarki; oni elfosis ilin, kaj antaŭ ol pasis unu jaro ili denove
 
 verdis. Ili trakreskas kaj diskreskas la mezo de la herbejeto.
 
@@ -10694,9 +10050,7 @@ okcidenten.
 
 De tie estas agrabla panorama de la regiono, al arbaretoj,
 
-inter kiuj vidiĝas turo de Makov, al vilaĝo ĉirkaŭe blankantaj tra la verdo, ĉefe en direkto al oriento sur altaĵoj kaj arbarmontetoj apud Âeská Tĝebová kaj la malnova belarktitektu-
-
-ra kastelo de Litomyôl. Tie antaŭ kvarcent jaroj, kiam ankoraŭ
+inter kiuj vidiĝas turo de Makov, al vilaĝo ĉirkaŭe blankantaj tra la verdo, ĉefe en direkto al oriento sur altaĵoj kaj arbarmontetoj apud Âeská Tĝebová kaj la malnova belarktitektura kastelo de Litomyôl. Tie antaŭ kvarcent jaroj, kiam ankoraŭ
 
 staris la origina kastelo, rezidis sinjoroj Kostka el Postupice, fidelaj protektantoj de ĉeąj Fratoj. Tie apud la kastelo en la
 
@@ -10744,9 +10098,7 @@ elburĝonis la rozoj, por doni ateston pri fideleco kaj amo al
 
 la kredo kaj la patrio.
 
-Tiunokte ankaŭ, kiam la piaĵo estis finita, onidire ili enfosis oran kalikon, el kiu ili komuniiĝis, kaj la kaliko ĝis nun-
-
-tempo kuŝas prufunde en la tero sur la herbejeto. —
+Tiunokte ankaŭ, kiam la piaĵo estis finita, onidire ili enfosis oran kalikon, el kiu ili komuniiĝis, kaj la kaliko ĝis nuntempo kuŝas prufunde en la tero sur la herbejeto. —
 
 Dumtempe oni forgesis la fratulojn; sed la lokon, kie ili
 
@@ -10776,9 +10128,7 @@ prisemis la herbejeton per lino, kaj en la burlego pereis ankaŭ juna filino de 
 
 Ekde tiu tempo neniu plu kuraĝis enplugi la Rozan Herbejeton.
 
-Kiam en la jaro 1813 marŝis tra tie rusoj, avancantaj kontraŭ Napoleono la I-a, demandis kelkaj el ili pri Roza Herbe-
-
-jeto. Kiam oni diris al ili, ili deĉevaliĝis kaj surgenue rampis
+Kiam en la jaro 1813 marŝis tra tie rusoj, avancantaj kontraŭ Napoleono la I-a, demandis kelkaj el ili pri Roza Herbejeto. Kiam oni diris al ili, ili deĉevaliĝis kaj surgenue rampis
 
 ĝis la herbejeto kaj tie arde preĝis.
 
@@ -10795,9 +10145,7 @@ eternan pacon. Tie inter la rozoj, sur la loko, kie adiaŭis la
 
 patrion ĉeąj Fratoj, kontraŭuloj de milito kaj sangoverŝado.
 
-La rozoj floras sur la herbejeto, la greno sur la kapoj ĉirkaŭe lante ondas, susuras. Silento tie, agrable, sed pretervo-
-
-le oni rememoras la malnovajn antaŭulojn, kia malĝojego
+La rozoj floras sur la herbejeto, la greno sur la kapoj ĉirkaŭe lante ondas, susuras. Silento tie, agrable, sed pretervole oni rememoras la malnovajn antaŭulojn, kia malĝojego
 
 premis tie ilian koron, kiam estiĝis la amara horeto de la adiaŭo, kiam larmoj aspergis la teron, kaj tiam pli senteme ci
 
@@ -10851,9 +10199,7 @@ malnovtempa kutimo per mielbareleto, ili akompanis lin kiel
 
 honora gvardio tra montoj trans la limon.
 
-Por siaj pezaj kaj ofte danĝeraj servoj ĝuis ˛odoj specialajn avantaĝojn kaj privilegiojn. De ĉiam ili estis homoj libe-
-
-raj kaj krom sia reĝo ili havis neniun superularon. Servutadon
+Por siaj pezaj kaj ofte danĝeraj servoj ĝuis ˛odoj specialajn avantaĝojn kaj privilegiojn. De ĉiam ili estis homoj liberaj kaj krom sia reĝo ili havis neniun superularon. Servutadon
 
 kaj aliajn servutulajn servojn ili ne faris, la arbarojn, kiujn ili gardis, ili uzadis libere kaj ankaŭ ĉasis en ili.
 
@@ -10869,15 +10215,11 @@ brady kaj aliaj.
 
 Lastfoje plenumis ˛odoj sian militan servadon en la fatala jaro 1620, farinte sur la bavara limregiono abatisojn en
 
-konvenaj lokoj. Tiam lastfoje aŭdiĝis tra la profundaj arbaregoj de Ôumava vokado de la ˛odaj gardistoj, tiam lastfoje flir-
-
-tis super la kapoj de la ĉeąj limgardistoj la blanka standardo kun nigra bordero, ornamita per la hunda kapo*. —
+konvenaj lokoj. Tiam lastfoje aŭdiĝis tra la profundaj arbaregoj de Ôumava vokado de la ˛odaj gardistoj, tiam lastfoje flirtis super la kapoj de la ĉeąj limgardistoj la blanka standardo kun nigra bordero, ornamita per la hunda kapo*. —
 
 Poste venis la batalo sur Blanka Monto.
 
-Inundo de la ĝenerala pereo trafis ankaŭ la montaran angulon de la libera ˘odujo. La kvardekan tagon post la ekzeku-
-
-to sur la malnovurba placo oni cedis ˛odojn per protokolo de
+Inundo de la ĝenerala pereo trafis ankaŭ la montaran angulon de la libera ˘odujo. La kvardekan tagon post la ekzekuto sur la malnovurba placo oni cedis ˛odojn per protokolo de
 
 Karolo el Li˛tenŝtejno, anstataŭanto de imperiestro, al Volf
 
@@ -10892,9 +10234,7 @@ nova mastro ne volis rekoni kaj ne agnoskis iliajn liberojn kaj
 * Tial ilia kromnomo ”Hundŝildanoj.”
 
 
-privilegiojn kaj traktis ilin kiel homojn servutajn kaj servutulojn. Sed la aŭdacaj ˛odoj ne silentis kaj neniel volis, sen ba-
-
-talo rezigni sian liberecon kaj siajn privilegiojn hereditajn
+privilegiojn kaj traktis ilin kiel homojn servutajn kaj servutulojn. Sed la aŭdacaj ˛odoj ne silentis kaj neniel volis, sen batalo rezigni sian liberecon kaj siajn privilegiojn hereditajn
 
 post la patroj. Ili procesis kontraŭ la nova superularo, kiun ili ne volis agnoski. La proceso daŭris longe. Dume Volf Vilemo
 
@@ -10957,9 +10297,7 @@ Kun li alpaŝis al la fenestro lia oficisto kaj tiu tralegis al ˛odoj sopire at
 
 jam delonge ili perdis, ke estis ordonite al ili perpetuum silentium, ke tiun ili neglektis kaj per tio kulpiĝis, kaj tial ili meri-tas punon. Tamen estos pardonite al ili, se ili ĉion rezignos kaj se ili obeos sian superularon.
 
-˘odoj per tiu verdikto estis terure elrevigitaj. Mire, ke ili ne ekatakis Lammingeron. Kion ili opinias, diris tuj juna kampisto el Újezd, Jan Sladkë, nomata Kozina, kiu super ĉiuj fervore pledis por la ˛odaj privilegioj. Li diris al la distrikta hetmano rekte en la okulojn, ke li ne kredas tion, kio estis legi-
-
-ta al ili, ĉar ĝi estas kontraŭ ĉia rajto. Kaj ili ne obeis kaj plu procesis pri siaj liberoj. Iliaj plendoj estis resenditaj al Prago por nova esploro al apelacia tribunalo kaj samtempe ordonite, ke ili sendu sep kapablajn kaj seriozajn konfidenculojn al
+˘odoj per tiu verdikto estis terure elrevigitaj. Mire, ke ili ne ekatakis Lammingeron. Kion ili opinias, diris tuj juna kampisto el Újezd, Jan Sladkë, nomata Kozina, kiu super ĉiuj fervore pledis por la ˛odaj privilegioj. Li diris al la distrikta hetmano rekte en la okulojn, ke li ne kredas tion, kio estis legita al ili, ĉar ĝi estas kontraŭ ĉia rajto. Kaj ili ne obeis kaj plu procesis pri siaj liberoj. Iliaj plendoj estis resenditaj al Prago por nova esploro al apelacia tribunalo kaj samtempe ordonite, ke ili sendu sep kapablajn kaj seriozajn konfidenculojn al
 
 la sama tibunalo en Prago. Kun la maljuna Kristoforo Hrubë,
 
@@ -10975,13 +10313,9 @@ la dokumentoj la sigelojn kaj la pergamenon distranĉis, argumentante, ke ĉio �
 
 ĵuris obeemon kaj fidelecon. Kiam ili tion ne faris, oni enkarcerigis ilin.
 
-Dume administranto Koŝ de Lamminger, agante laŭ deziro kaj volo de sia mastro, ekscitis per sia drasta agado la ˛o-
+Dume administranto Koŝ de Lamminger, agante laŭ deziro kaj volo de sia mastro, ekscitis per sia drasta agado la ˛odajn kampistojn tiom, ke ili ekatakis lin kaj liajn servistojn.
 
-dajn kampistojn tiom, ke ili ekatakis lin kaj liajn servistojn.
-
-Nome bruske li penetris en Draòenov en bienon de Kristoforo Hrubë, por uzurpi tie kelkajn leterojn de la senditoj el Vie-
-
-no tien senditajn. Kiam en Újezd li same volis fari, oni ariĝis
+Nome bruske li penetris en Draòenov en bienon de Kristoforo Hrubë, por uzurpi tie kelkajn leterojn de la senditoj el Vieno tien senditajn. Kiam en Újezd li same volis fari, oni ariĝis
 
 kontraŭ li. Administranto Koŝ ordonis al ĉasistoj en sia akompanantaro, ke ili pafu kontraŭ la homojn. Sed ˛odoj el Újezd
 
@@ -11018,9 +10352,7 @@ silentemaj, afliktitaj, ĝis oni vokos ilin tien. Ili jam estis senkuraĝigitaj,
 
 vana. Obtuzvoĉe ili recitis la ĵuron, voĉo de ne unu dume
 
-rompiĝis, ne unu voĉo tremis. Iliaj konfidenculoj, Kozina, Kristoforo Hrubë kaj la ceteraj, sidis ankoraŭ en Prago en mal-
-
-novurba magistratejo. Ankaŭ je ili oni insistis, ke ili promesu al sinjoro el Albenreuth servutecon. Kaj ili promesis, aŭ-
+rompiĝis, ne unu voĉo tremis. Iliaj konfidenculoj, Kozina, Kristoforo Hrubë kaj la ceteraj, sidis ankoraŭ en Prago en malnovurba magistratejo. Ankaŭ je ili oni insistis, ke ili promesu al sinjoro el Albenreuth servutecon. Kaj ili promesis, aŭ-
 
 dinte, kio hejme okazis. Sed ne ĉiuj. Nur la maljuna Hrubë ne
 
@@ -11039,9 +10371,7 @@ kiun la apelacia tribunalo verdiktis al ˛odoj, ne sufiĉis al li. Li
 
 apelaciis kaj plendis ĉe kriminala tribunalo. Kaj li bone sukcesis.
 
-La kriminala tribunalo verdiktis, ke Kristoforo Hrubë, Kozina Âtverák, kiel la ĉefaj kaj plej gravaj ribeluloj, estu pen-
-
-dumitaj, la ceteraj gravaj ˛odoj staru sur pilorio kaj forpentu sian aŭdacon en rigora karcero. En Vieno oni konfirmis la
+La kriminala tribunalo verdiktis, ke Kristoforo Hrubë, Kozina Âtverák, kiel la ĉefaj kaj plej gravaj ribeluloj, estu pendumitaj, la ceteraj gravaj ˛odoj staru sur pilorio kaj forpentu sian aŭdacon en rigora karcero. En Vieno oni konfirmis la
 
 verdikton, escepte tion, ke ne tri, sed unu estu pendumota.
 
@@ -11065,9 +10395,7 @@ pluraj generacioj, kiel rezisto kaj ribelo kontraŭ la mastro de
 
 Trhanov estis punitaj.
 
-Ankaŭ li mem alveturis al Plzeñ, por vidi morton de Kozina. Tiu virece prepariĝis por la malhonoriga morto kaj konso-
-
-liĝis per tio, ke Lomikar ĉe laika tribunalo gajnis, sed tie ĉe la dia juĝo gajnos li, ĉar ilia afero estis justa kaj ke li mortos
+Ankaŭ li mem alveturis al Plzeñ, por vidi morton de Kozina. Tiu virece prepariĝis por la malhonoriga morto kaj konsoliĝis per tio, ke Lomikar ĉe laika tribunalo gajnis, sed tie ĉe la dia juĝo gajnos li, ĉar ilia afero estis justa kaj ke li mortos
 
 senkulpa.
 
@@ -11162,9 +10490,7 @@ regaladon. Sed ˛odojn li ne indulgis. Ili devis servuti, kaj kiam kun gastoj li
 
 komenciĝis novembro.
 
-Tiutempe foje vespere post ĉaso li sidis kun gastoj ĉe festena tablo; ekstere minacis tempesto. Lamminger estis en bo-
-
-na humoro, ĉar lastatempe li speciale ĝojis, ke Kozina tamen
+Tiutempe foje vespere post ĉaso li sidis kun gastoj ĉe festena tablo; ekstere minacis tempesto. Lamminger estis en bona humoro, ĉar lastatempe li speciale ĝojis, ke Kozina tamen
 
 nur parolis vane; se ĝis tiu tempo nenio okazis, jam nenio
 
@@ -11203,9 +10529,7 @@ Tie en preĝejeto de Klenĉ oni metis en kripton sinjoron
 
 Lamminger el Albenreuth, kaj malbenoj de ˛odoj postiris lin.
 
-Tuj post la sepulto forveturis la vidvino kun la filinoj kaj neniam plu revenis al Trhanov. Dum unu jaro ŝi vendis ĝin, an-
-
-kaŭ Kout kaj Ryzmberk, la restantan bienaron.
+Tuj post la sepulto forveturis la vidvino kun la filinoj kaj neniam plu revenis al Trhanov. Dum unu jaro ŝi vendis ĝin, ankaŭ Kout kaj Ryzmberk, la restantan bienaron.
 
 Brava Jan Kozina restis en karmemoro de ĉiuj siaj samlandanoj, kiuj depost lia morto komencis porti nigrakolorajn
 
@@ -11234,13 +10558,9 @@ nome tiam, kiam alvenadis tien reganto de la hungara lando
 
 mem, gaja reĝo Mateo.
 
-ĉiam, kiam li ĉasis en ĉirkaŭo sur Liptov-montoj, tra arbaroj de Zvolen ursojn kaj aprojn, li haltis tie kun sia multnom-
+ĉiam, kiam li ĉasis en ĉirkaŭo sur Liptov-montoj, tra arbaroj de Zvolen ursojn kaj aprojn, li haltis tie kun sia multnombra sekvantaro: la reĝo en ĉasjupo, kun ora korno, sinjoroj
 
-bra sekvantaro: la reĝo en ĉasjupo, kun ora korno, sinjoroj
-
-magnatoj en riĉaj dolmanoj, brilaj zonoj, ĉapoj el multekosta pelto, per plumoj ornamitaj, kun lancoj enmane, kun ĉas-
-
-tranĉiloj ĉe flanko, sunbrunaj, glatvangaj, sed de po tencaj
+magnatoj en riĉaj dolmanoj, brilaj zonoj, ĉapoj el multekosta pelto, per plumoj ornamitaj, kun lancoj enmane, kun ĉastranĉiloj ĉe flanko, sunbrunaj, glatvangaj, sed de po tencaj
 
 lipharoj. Ili venis, eksidis ĉirkaŭ la ŝtona tablo, kaj ĉe iliaj piedoj ekkuŝis gregoj da ĉashundoj, lupvulpaj, aproĉasantaj,
 
@@ -11275,9 +10595,7 @@ trankvila vilaĝo, en montojn. Tie el servutuloj ili iĝis ”montaraj knaboj �
 
 En tiu malĝoja tempo denove vivece sur Králova hole kaj
 
-ĉirkaŭ la ŝtona tablo denove sidadis kompanaro kun sia estro. Sed tiu ne estis reĝo, nur ”montara knabo” Janoôík el Tar-
-
-chová en supra Trenâín-regiono, kaj kun li ne magnatoj,
+ĉirkaŭ la ŝtona tablo denove sidadis kompanaro kun sia estro. Sed tiu ne estis reĝo, nur ”montara knabo” Janoôík el Tarchová en supra Trenâín-regiono, kaj kun li ne magnatoj,
 
 grandsinjoroj en dolmanoj kaj cizelitaj zonoj, sed ”amikaro”,
 
@@ -11299,9 +10617,7 @@ la ŝtona tablo nur dum la aŭtuna tempo; kaptado kaj ĉasado
 
 estis ekde frua printempo ĝis dezerta vintro: Janoôík gvidadis
 
-ilin ”al ribelo”, por rebonigadi maljustaĵojn, por protekti povrulojn kaj malfeliĉulojn. Li bedaŭris la peze servutantan slo-
-
-vakan popolon, el kiu ankaŭ li devenis. Se li ne povis helpi al
+ilin ”al ribelo”, por rebonigadi maljustaĵojn, por protekti povrulojn kaj malfeliĉulojn. Li bedaŭris la peze servutantan slovakan popolon, el kiu ankaŭ li devenis. Se li ne povis helpi al
 
 ĝi, almenaŭ li venĝis ĝin.
 
@@ -11346,9 +10662,7 @@ Tiel kaj aliel ili ĉikanis kaj persekutis la maljunan kampiston. Sed pro la fil
 
 ĉiam li konsolis sin per Janoôík li estos mastro, li estos ekster ilia povo, kaj eble li reservos al li, por ke li, la patro, almenaŭ antaŭ la morto fartu pli bone. Dume Janoôík ŝate lernis kaj
 
-prosperis. Sed subite li estis vokita el la lernejo. El la naskvilaĝo alkuris sendito por li, ke li venu hejmen, la patrino pe-
-
-ze ekmalsanis, versimile ŝi mortos, li hastu, por adiaŭi ŝin, kiel tion lia panjo sopire deziras kaj petas.
+prosperis. Sed subite li estis vokita el la lernejo. El la naskvilaĝo alkuris sendito por li, ke li venu hejmen, la patrino peze ekmalsanis, versimile ŝi mortos, li hastu, por adiaŭi ŝin, kiel tion lia panjo sopire deziras kaj petas.
 
 Janoôík, tiam li estis dudek-unu-jara, tuj ekiris la vojon. Sed
 
@@ -11361,9 +10675,7 @@ ordonis, ke morgaŭ matene ili venu sekigi moŝtsinjoran fojnon, la maljuna kaj 
 
 profunde afliktita pro la mortmalsana patrino, apenaŭ rimarkis la sbiron. Des malpli li atentis, kion li dirigas.
 
-La maljuna patro komprenis, bone aŭdis, sed ĉi-foje, kvankam alifoje ĉiam akurate li obeis, li hezitis. La edzino agoni-
-
-anta, ĉiumomente ŝi povis morti. La hajduko mem tion vidis
+La maljuna patro komprenis, bone aŭdis, sed ĉi-foje, kvankam alifoje ĉiam akurate li obeis, li hezitis. La edzino agonianta, ĉiumomente ŝi povis morti. La hajduko mem tion vidis
 
 kaj certe tion diros en la kancelario. Eble nur en unu tia kazo
 
@@ -11448,13 +10760,9 @@ etnobelojn. Kiam li iun trafis, li ekpaŝis kontraŭ lin kaj tondris:
 
 ”ĉi tien, sinjoro, el la laborkonsumitaj kampistaj kalmanoj!”
 
-Kiam ili ricevis aŭ prenis, dividis Janoôík la predon je amasetoj kaj distribuis al ĉiu el la kompanaro; sian parton li do-
+Kiam ili ricevis aŭ prenis, dividis Janoôík la predon je amasetoj kaj distribuis al ĉiu el la kompanaro; sian parton li donadis al malriĉuloj kaj mankhavaj, aŭ metis ĝin en rokon, groton kaj malnovajn arbojn, tiel li havis trezoron, drapojn kaj
 
-nadis al malriĉuloj kaj mankhavaj, aŭ metis ĝin en rokon, groton kaj malnovajn arbojn, tiel li havis trezoron, drapojn kaj
-
-diversajn armilojn. Multon da bonstampitaj dukatoj el Kremnice onidire li enfosis, por ke la monon uzu neniu, nek nobe-
-
-loj nek rabistoj. Sur monto Vapor ofte li haltadis en groto, tie ankaŭ li havis kaŝitan trezoron, laŭdire el Vapor li havis rimen-ponton al Nova Kastelo, kaj la kruta, roka Hradová super Tisovec ofte lin akceptis. — Li ŝatis kanton kaj muzikon.
+diversajn armilojn. Multon da bonstampitaj dukatoj el Kremnice onidire li enfosis, por ke la monon uzu neniu, nek nobeloj nek rabistoj. Sur monto Vapor ofte li haltadis en groto, tie ankaŭ li havis kaŝitan trezoron, laŭdire el Vapor li havis rimen-ponton al Nova Kastelo, kaj la kruta, roka Hradová super Tisovec ofte lin akceptis. — Li ŝatis kanton kaj muzikon.
 
 Ofte vespere li eksidis en paŝtista kabano inter paŝtistoj kaj
 
@@ -11469,9 +10777,7 @@ faris fajron, en arbaro, en malluma valo aŭ alte sur Králová
 
 Hole, tiam ĉiufoje li ordonis al vigla Ilâík, ke li komencu kaj
 
-ludu sakfluton. Ilâík prenis la sonoran sakfluton kun tri basfajfiloj, kaj ludis kaj ludis, ĝis ĝi eę vastiĝis tra la arbaroj, tra la montaro, ĝis li gajigis ĉiujn ”kompanojn.” Tiam ankaŭ Ja-noôík, fumetanta el ligna pipo, marketrita per fiŝosto kaj gar-
-
-nita per kupro kaj latuno, serenigis la seriozajn, mornajn vangojn.
+ludu sakfluton. Ilâík prenis la sonoran sakfluton kun tri basfajfiloj, kaj ludis kaj ludis, ĝis ĝi eę vastiĝis tra la arbaroj, tra la montaro, ĝis li gajigis ĉiujn ”kompanojn.” Tiam ankaŭ Ja-noôík, fumetanta el ligna pipo, marketrita per fiŝosto kaj garnita per kupro kaj latuno, serenigis la seriozajn, mornajn vangojn.
 
 Sed iam dum la malfruaj horoj estis sur Králova Hole pli silente. Nome tiam, kiam iu el la kompanoj alkondukis tien iun
 
@@ -11504,9 +10810,7 @@ paroli. Li parolis serioze pri la kristana vivo, pri bonaj agoj, pri eterna repa
 
 ĉirkaŭe silente kiel en preĝejo. Kaj tie alte, inter montoj,
 
-sub la stelriĉa firmamento estis sankte, majeste kiel en katedralo. Iam la knaboj dum tia piaĵo eĉ ekploris pro la profun-
-
-da emocio, kaj la gvidanto mem klinis enpense la kapon,
+sub la stelriĉa firmamento estis sankte, majeste kiel en katedralo. Iam la knaboj dum tia piaĵo eĉ ekploris pro la profunda emocio, kaj la gvidanto mem klinis enpense la kapon,
 
 kiam la predikanto komencis pri morto, fino de ĉio. Kiam la
 
@@ -11532,9 +10836,7 @@ kara loko, tie ankaŭ li batalis kontraŭ tri taĉmentoj, kiam nobeloj sendis ko
 
 kaptu lin. Sed ili ne kaptis lin, jes, kun honto ili fuĝis. Janoôík sola forpelis ilin per sia hakilbastono, kiu hakis centoble.
 
-De temp’al tempo li restadis en Proseâná-valo kaj en Rimava-valo, kie en batalo li mortigis generalon kondukanta ses-
-
-cent soldatojn. Kiam la generalo falis, ĉiuj ekfuĝis. Janoôík
+De temp’al tempo li restadis en Proseâná-valo kaj en Rimava-valo, kie en batalo li mortigis generalon kondukanta sescent soldatojn. Kiam la generalo falis, ĉiuj ekfuĝis. Janoôík
 
 ankaŭ ofte iradis alivestita. Jen kiel almozulo li vagis de vilaĝo al vilaĝo, jen kiel mona˛o li venis en urbon; ne unufoje an-kaŭ surĉevale, en nobela vesto li alrajdis en kastelon, igis sin regali, poste li prenis, kion li volis, ofte ankaŭ orgojlan nobelon punis kaj denove forrajdis kun ”knaboj” alivestitaj je servistoj kaj hajdukoj. Jen li estis tie, jen alie. Eble en Liptov li
 
@@ -11617,9 +10919,7 @@ Kaj la potenca hakilbastono de Janoôík?
 
 Tiun nobeloj, kiam ili ĝin predis, kaŝis, fermis post sep pordoj.
 
-Sed la hakilbastono ne restis en la karcero. i mem komencis haki la pordon, hakis, ĝis ĝi trahakis sin. Kiam ĝi traha-
-
-kis la unuan pordon, ĝi komencis haki la duan, poste la trian. Kaj tiel ĝi trahakis sin tra la ceteraj. Kiam ĝi komencis haki la sepan pordon, oni kondukis Janoôík al morto. Kiam la hakilbastono trahakis la sepan pordon, estis jam malfrue. Ja-
+Sed la hakilbastono ne restis en la karcero. i mem komencis haki la pordon, hakis, ĝis ĝi trahakis sin. Kiam ĝi trahakis la unuan pordon, ĝi komencis haki la duan, poste la trian. Kaj tiel ĝi trahakis sin tra la ceteraj. Kiam ĝi komencis haki la sepan pordon, oni kondukis Janoôík al morto. Kiam la hakilbastono trahakis la sepan pordon, estis jam malfrue. Ja-
 
 noôík jam estis antaŭ la di-juĝo. Tiam la hakilbastono malaperis en la montoj, en la liberajn montojn kaj tie, kie Janoôík
 
@@ -11639,9 +10939,7 @@ li terurigadis siajn kontraŭulojn kaj migrantojn.
 
 ”La montaraj knaboj ” pereis, sed iliajn nomojn konservis
 
-la homoj en memoro. Kaj pleje kaj danke ilian gvidinton Janoôík. Ankaŭ la lokojn, kie li iradis, restadis, liajn padojn, gro-tojn. Sed plej multe oni rakontas pri liaj trezoroj, kiujn li ŝutis desupre, el arbosupro en la malnovajn trunkojn kiel Hraj-
-
-noha en fagon sub Blanka Monto aŭ en krutajn rokvandojn.
+la homoj en memoro. Kaj pleje kaj danke ilian gvidinton Janoôík. Ankaŭ la lokojn, kie li iradis, restadis, liajn padojn, gro-tojn. Sed plej multe oni rakontas pri liaj trezoroj, kiujn li ŝutis desupre, el arbosupro en la malnovajn trunkojn kiel Hrajnoha en fagon sub Blanka Monto aŭ en krutajn rokvandojn.
 
 Dise en slovakaj vilaĝoj pendas en kabanoj bildetoj de la
 
@@ -11715,10 +11013,7 @@ Ili burĝonis dum la someraj noktoj, kiam en malhelo de
 
 oldaj tilioj vilaĝa popolo plendis pro sia suferado, ili burĝonis dum la vintraj vesperoj, dum trista krepusko aŭ lumo de malriĉa kameno, kiam avo rememoris la pasintaĵn tempojn. Ili
 
-burĝonis dum nigraj horoj aŭ en sankta kvieto de la dimanĉa posttagmezo, kiam maljuna kronik-amanto rakontis al naj-
-
-
-baroj, kiel estadis, kaj anoncis, kiaj aŭguroj ankoraŭ estos,
+burĝonis dum nigraj horoj aŭ en sankta kvieto de la dimanĉa posttagmezo, kiam maljuna kronik-amanto rakontis al najbaroj, kiel estadis, kaj anoncis, kiaj aŭguroj ankoraŭ estos,
 
 kiom da hororoj trafos ankoraŭ la landon kaj popolon, antaŭ
 
@@ -11749,9 +11044,7 @@ Aŭdu la malnovajn profetaĵojn!
 
 PROFETAĴOJ DE SIBILA
 
-Sibila, reĝino de ŝabao, virgulino de menso inĝenia kaj iluminita, aŭdinte multan parolon pri tio, kiel reĝo Salomo-
-
-no estas mirige saĝa, eksopiris pri li en sia koro kaj volis lin vidi kaj aŭdi. Tial ŝi decidiĝis ekiri al li en Jerusalemon.
+Sibila, reĝino de ŝabao, virgulino de menso inĝenia kaj iluminita, aŭdinte multan parolon pri tio, kiel reĝo Salomono estas mirige saĝa, eksopiris pri li en sia koro kaj volis lin vidi kaj aŭdi. Tial ŝi decidiĝis ekiri al li en Jerusalemon.
 
 ŝi aranĝis multnombran kaj riĉe ekipitan aron da junulinoj
 
@@ -11794,17 +11087,13 @@ kaj belegajn vazojn-artaĵojn, ankaŭ rarajn spicojn kaj el arboj
 
 sekreciantaj balzamon.
 
-Kaj la reĝino restis en Jerusalemo naŭ monatojn kaj la reĝo, destininte por ŝi belegajn salonojn kaj aerplenajn kaj bon-
-
-odorajn kamerojn en palaco, situanta en rava ĝardeno, gastigis ŝin kiel decis por altŝatata reĝino. El la pluraj interparo-
+Kaj la reĝino restis en Jerusalemo naŭ monatojn kaj la reĝo, destininte por ŝi belegajn salonojn kaj aerplenajn kaj bonodorajn kamerojn en palaco, situanta en rava ĝardeno, gastigis ŝin kiel decis por altŝatata reĝino. El la pluraj interparo-
 
 loj ekkonis la reĝo, ke la virgina reĝino havas saĝan spiriton,
 
 kaj kiam ankaŭ ŝi parolis pri estontaj aferoj, li petis ŝin, ke ŝi malkaŝu al li ion pri ili.
 
-Kaj jen, dum ili sidis en ĝardeno plena de beleco kaj agrablo en ombro de malnovaj cedroj, olivarboj kaj cipresoj, enri-
-
-gardis Sibila en la malhelan estontecon kaj komencis pri ĝi
+Kaj jen, dum ili sidis en ĝardeno plena de beleco kaj agrablo en ombro de malnovaj cedroj, olivarboj kaj cipresoj, enrigardis Sibila en la malhelan estontecon kaj komencis pri ĝi
 
 paroli.
 
@@ -11820,9 +11109,7 @@ La gloro de Jerusalemo pasos kaj la templo, kiun li, Salomono, konstruigis, esto
 
 post multaj jaroj, kiam la izraela popolo humile pentos kaj al
 
-sia Dio sola vokos, komenciĝos pli bona tempo: la homoj revenos en sian patrion, renovigos Jerusalemon kaj ĝian temp-
-
-lon.
+sia Dio sola vokos, komenciĝos pli bona tempo: la homoj revenos en sian patrion, renovigos Jerusalemon kaj ĝian templon.
 
 
 ”Sed proprajn reĝojn ĝi ne havos, nur fremdajn, paganajn
@@ -11885,9 +11172,7 @@ juna reĝino, kiu estis blanke vestita, ŝanĝiĝis ŝiaj okuloj, brilante per p
 
 neniu post vi egalos al vi, kvankam estos multaj imperiestroj
 
-kaj reĝoj. Kaj ili havos novajn reĝojn. Unu el tiuj reĝoj aŭ reĝolandoj estos fama kaj bonega, fekunda pro pano. Jen la ĉe-
-
-ą lando kaj en ĝi estos ankaŭ abundo da lupolo kaj vino.
+kaj reĝoj. Kaj ili havos novajn reĝojn. Unu el tiuj reĝoj aŭ reĝolandoj estos fama kaj bonega, fekunda pro pano. Jen la ĉeą lando kaj en ĝi estos ankaŭ abundo da lupolo kaj vino.
 
 Nacio de tiu lando konstruos multajn urbojn, unu tiom grandan, ke en ĝi estos pli ol miloj da domoj.
 
@@ -11906,9 +11191,7 @@ de sia lingvo.
 
 En la ĉeąn landon entrudiĝos aroj da fremduloj, kiuj
 
-multon malbonan kune alportos. Kaj reĝo post reĝo turmentos la popolon tiom, ke al sia superularo ĝi servutos kvar ta-
-
-gojn semajne, por si ĝi laboros nur du tagojn. Unu el tiuj reĝoj komencos neaŭditajn reformojn, kiuj komence plaĉos al la
+multon malbonan kune alportos. Kaj reĝo post reĝo turmentos la popolon tiom, ke al sia superularo ĝi servutos kvar tagojn semajne, por si ĝi laboros nur du tagojn. Unu el tiuj reĝoj komencos neaŭditajn reformojn, kiuj komence plaĉos al la
 
 popolo; sed sub preteksto de la novaj ordonoj la malnovaj
 
@@ -11926,9 +11209,7 @@ Post li venos reĝo, kiu multon rezignos de la antaŭaj reformoj. Post lia mallo
 
 regado okazos grandaj militoj. Kaj la kampista popolo estos
 
-devigata senpage liveri la grenon kaj preskaŭ ĉiun sian rikolton fordonadi. Ankaŭ multe oni rekrutigos, tiel ke en la lan-
-
-do estos kvin armeoj, ĉiu kun alia nomo, kaj la popolo nutros ilin kaj per vestoj provizados.
+devigata senpage liveri la grenon kaj preskaŭ ĉiun sian rikolton fordonadi. Ankaŭ multe oni rekrutigos, tiel ke en la lando estos kvin armeoj, ĉiu kun alia nomo, kaj la popolo nutros ilin kaj per vestoj provizados.
 
 Tiutempe okazos en la ĉeą lando ege malbonaj rikoltoj
 
@@ -11974,14 +11255,10 @@ tempo okazos, montriĝos tutcerte diversaj signoj, kiel: la tagoj de la homoj es
 
 iam briladis, kaj malvarmo sekvos malvarmon tiel, ke en peltmanteloj oni rikoltos la grenon.
 
-Poste okazos militoj kaj pro ili kreskos impostoj nekredeble alte kaj la popolo ne kapablos ilin pagi. Tial ĝi estos su-
-
-ferigata, per arestado kaj skurĝoj devigata, ĝis jene ĝi aŭdigos sin: ”Sinjoroj, ni donadis al vi, dum ni havis. Nun ni ne havas, ĉion vi forprenis de ni, vi lasis al ni eĉ ne tiom, por ke ni povu kun niaj infanoj satmanĝi.”
+Poste okazos militoj kaj pro ili kreskos impostoj nekredeble alte kaj la popolo ne kapablos ilin pagi. Tial ĝi estos suferigata, per arestado kaj skurĝoj devigata, ĝis jene ĝi aŭdigos sin: ”Sinjoroj, ni donadis al vi, dum ni havis. Nun ni ne havas, ĉion vi forprenis de ni, vi lasis al ni eĉ ne tiom, por ke ni povu kun niaj infanoj satmanĝi.”
 
 
-Sed la paroloj restos sen efiko, kaj sinjoroj tamen la impostojn senkompate eldevigados. Tiam la popolo, fidele kon-
-
-korda, diros: ”Sinjoroj, donadu anstataŭ ni, ĉar jam multon vi
+Sed la paroloj restos sen efiko, kaj sinjoroj tamen la impostojn senkompate eldevigados. Tiam la popolo, fidele konkorda, diros: ”Sinjoroj, donadu anstataŭ ni, ĉar jam multon vi
 
 akaparis el niaj kalmanoj. Ni ne povas plu pagi, ĉar nenion ni
 
@@ -11995,9 +11272,7 @@ niajn infanojn pro malsato.”
 
 Tiel punos la Eternulo la sinjorojn, ĉar ili turmentadis siajn subulojn per grandaj impostoj kaj servutado.
 
-Kiam tiu lando kaj ĝia loĝantaro estos tiel maltrankviligata en konfliktoj kaj bataloj, ĝi estos sieĝita el ĉiuj kvar mon-
-
-dflankoj per potencaj malamikoj, kiuj subite invados en la
+Kiam tiu lando kaj ĝia loĝantaro estos tiel maltrankviligata en konfliktoj kaj bataloj, ĝi estos sieĝita el ĉiuj kvar mondflankoj per potencaj malamikoj, kiuj subite invados en la
 
 landon. Kaj komenciĝos batalo en ĉiuj mondflankoj kaj inter
 
@@ -12021,9 +11296,7 @@ tiel ke ĝi transverŝiĝos trans digon. Kaj estos granda kriado,
 
 kaj ĉeval-henado, tamburado kaj tia pafado granda kaj eta, ke
 
-la terura bruego estos aŭdebla dudek kvar mejlojn. La batalo daŭros plenajn dek du tagojn. La dek-trian sendos Dio hel-
-
-pon al siaj fideluloj: el monto Blaník ekmarŝos armeo, kiun
+la terura bruego estos aŭdebla dudek kvar mejlojn. La batalo daŭros plenajn dek du tagojn. La dek-trian sendos Dio helpon al siaj fideluloj: el monto Blaník ekmarŝos armeo, kiun
 
 
 Dio tie kaŝas. La Di-armeo faros grandajn miraklojn kaj pelos la malamikojn, kiuj fuĝante detruos Pragon tiom, ke post
@@ -12048,9 +11321,7 @@ Poste ĉiu revenos en sian hejmon kaj estos inter ili konkordo, vera amo kaj ĉi
 
 kaj en la ĉeą reĝolando estos tre malkare: buŝelo da sekalo
 
-sep groŝojn, buŝelo da tritiko dek du groŝojn, pajnto da biero por du krejceroj kaj funto da cervoviando por du krejce-
-
-roj. En ĉio estos abundo kaj ĉie estos kvieto kaj di-beno —”
+sep groŝojn, buŝelo da tritiko dek du groŝojn, pajnto da biero por du krejceroj kaj funto da cervoviando por du krejceroj. En ĉio estos abundo kaj ĉie estos kvieto kaj di-beno —”
 
 Reĝino Sibila eksilentis. Salomono, sopirante havi pri ĉio
 
@@ -12075,9 +11346,7 @@ scias pri la lasta juĝo, ke multaj signoj kaj miraĵoj okazos sur la suno kaj l
 
 la postaj generacioj konvinkiĝos, ke Sibila malkaŝis al vi faktajn profetaĵojn.”
 
-Kaj reĝo Salomono, saĝa kaj sperta, kliniĝis al la juna reĝino staranta antaŭ li supre sur la ŝtupo, sub tamarikoj, cipre-
-
-soj kaj olivarboj de la agrabla ĝardeno, kiun trablovis agrabla
+Kaj reĝo Salomono, saĝa kaj sperta, kliniĝis al la juna reĝino staranta antaŭ li supre sur la ŝtupo, sub tamarikoj, cipresoj kaj olivarboj de la agrabla ĝardeno, kiun trablovis agrabla
 
 venteto kaj dolĉa bonodoro kaĵ super kiu brilis la matena ĉielo. —
 
@@ -12139,9 +11408,7 @@ K. V. S. A. L. G. V. L. F. M. R.
 
 Kaj skribinte, li diris:
 
-”Kiom da literoj, tiom da reĝoj. Jen nomoj de viaj posteuloj. Post via morto, dum regado de via filo, komenciĝos civi-
-
-tana milito kaj estos granda sangverŝado. Sed la milit-gloro
+”Kiom da literoj, tiom da reĝoj. Jen nomoj de viaj posteuloj. Post via morto, dum regado de via filo, komenciĝos civitana milito kaj estos granda sangverŝado. Sed la milit-gloro
 
 kaj ĉia predo restos en la lando kaj la ĉeą lando ne suferos
 
@@ -12207,9 +11474,7 @@ R. Rudolfo, filo de Maksmiliano.
 
 ”Kaj poste?” demandis Karolo la IV-a, kiam la blinda junulo ĉesis.
 
-”Ribeloj kaj malkonstantaj princecoj. Sed plej malbone estos, kiam la reĝa familio agnate forpasos kaj surtroniĝos reĝi-
-
-no. Kontraŭ ŝi konspiros multaj malamikoj kaj jam la ĉeą
+”Ribeloj kaj malkonstantaj princecoj. Sed plej malbone estos, kiam la reĝa familio agnate forpasos kaj surtroniĝos reĝino. Kontraŭ ŝi konspiros multaj malamikoj kaj jam la ĉeą
 
 reĝolando estos falonta. La nobelaro estos mava, estiĝos ega
 
@@ -12242,9 +11507,7 @@ En tiuj militoj ĉe˛oj multe helpados al li, multe da sango en
 
 ili elverŝos kaj multan monon por ili elspezos.
 
-O. Signifas orientan popolon, nacion potencegan, kiu batalos kontraŭ siaj najbaroj, sed la ĉeąn reĝolandon ne no-
-
-cos..
+O. Signifas orientan popolon, nacion potencegan, kiu batalos kontraŭ siaj najbaroj, sed la ĉeąn reĝolandon ne nocos..
 
 F. ĉi tiu lasta litero indikas egan nombron da armitoj, kiuj
 
@@ -12254,10 +11517,7 @@ okcidento. Tiam okazos la plej granda kaj lasta batalo. Tiam
 
 homoj en sia angoro turniĝos al Dio kaj petege vokos pri helpo.
 
-Kaj la Eternulo ekkompatos la ĉeąn reĝolandon kaj sendos la helpon al ĝi. El la monto Blaník ekmarŝos kirasita ar-
-
-
-meo kontraŭ ĉiuj malamikoj de la ĉeą lando kaj sankta Venceslao sur blanka ĉevalo kondukos la kavalirojn el Blaník en
+Kaj la Eternulo ekkompatos la ĉeąn reĝolandon kaj sendos la helpon al ĝi. El la monto Blaník ekmarŝos kirasita armeo kontraŭ ĉiuj malamikoj de la ĉeą lando kaj sankta Venceslao sur blanka ĉevalo kondukos la kavalirojn el Blaník en
 
 teruregan batalon, kiu daŭros kelkajn tagojn. En tiu batalo
 
@@ -12294,9 +11554,7 @@ Kaj la junulo tute konsentis kaj veturis kun Karolo en Pragon, kie li en lia kor
 
 PROFETAĴO DE HAVLAS PAVLATA
 
-Kiam Havlas Pavlata, najbaro en urbeto Vysoké sub Giganta Montaro estis mortonta, li aĝis cent dek kvin ja-
-
-rojn. ĉirkaŭ lia mortolito staris liaj gefiloj, nepoj kaj pranepoj.
+Kiam Havlas Pavlata, najbaro en urbeto Vysoké sub Giganta Montaro estis mortonta, li aĝis cent dek kvin jarojn. ĉirkaŭ lia mortolito staris liaj gefiloj, nepoj kaj pranepoj.
 
 Kaj tiam la maljunulo, adiaŭante ĉiujn, diris: ”Filoj, filinoj
 
@@ -12304,9 +11562,7 @@ miaj kaj ĉiuj infanoj kaj amikoj, jam mi adiaŭas vin por eterne, jam mi estas 
 
 tiu mondo, cent dek kvin jarojn ĝuigis al mi Disinjoro. Kaj
 
-dum tiu tempo estis multaj jaroj bonaj, fekundaj, dum regado de nia ĉeą reĝo Vladislao Jagelona, kaj ni konservis mul-
-
-tajn groŝojn kaj helerojn, ankaŭ talerojn, krejcerojn kaj kronojn.
+dum tiu tempo estis multaj jaroj bonaj, fekundaj, dum regado de nia ĉeą reĝo Vladislao Jagelona, kaj ni konservis multajn groŝojn kaj helerojn, ankaŭ talerojn, krejcerojn kaj kronojn.
 
 Kaj vi, filoj, ankoraŭ kelkan taleron konservos. Sed poste
 
@@ -12373,9 +11629,7 @@ Vysoĉany al ni. Poste mi kondukis ĝin al Prago, Broò el Vrchlabí estis kun m
 
 teruraj okazos, pli ol tiam dum mia junaĝo.
 
-Kion ankoraŭ mi diru al vi? Malgaja estas tio, kion mi diris, sed la homoj ĝisvivos tion kaj ekkonos, ke mi parolis ve-
-
-ron.
+Kion ankoraŭ mi diru al vi? Malgaja estas tio, kion mi diris, sed la homoj ĝisvivos tion kaj ekkonos, ke mi parolis veron.
 
 Pri ĉi-punoj kaj pereoj ĉe˛oj mem estos kulpaj, ĉar stranga
 
@@ -12400,9 +11654,7 @@ Pavlata.
 
 DIVERSAJ PROFETAĴOJ
 
-Kolosa ŝtonbloko leviĝis el ŝaŭmanta fluo de sovaĝa Orlice sub ruino de burgo Potôtën. Meze de la rivero ĝi alti-
-
-ĝis, konstante atakata de la ŝaŭmantaj ondoj. Homoj en la ĉirkaŭaĵo mezuris laŭ ĝi en tempo de la printempaj aŭ aŭtunaj
+Kolosa ŝtonbloko leviĝis el ŝaŭmanta fluo de sovaĝa Orlice sub ruino de burgo Potôtën. Meze de la rivero ĝi altiĝis, konstante atakata de la ŝaŭmantaj ondoj. Homoj en la ĉirkaŭaĵo mezuris laŭ ĝi en tempo de la printempaj aŭ aŭtunaj
 
 torentoj, akvoleviĝon. Iam la ŝtonego ruĝiĝis; el kavo sur ĝia
 
@@ -12467,15 +11719,11 @@ en densaĵo, prosperis sorĉa floro, ne unu rara planto de potenca saniga forto.
 
 Sur ĝian supron ascendadis iam Libuŝa tra ligna koridoro,
 
-kiun oni konstruis por ŝi al la supro el kastelo Libice. Kaj interno de la monto konservas sekreton: sankta armeo tie dor-
-
-metas. i dormas kaj vekiĝos kaj elmarŝos el la sombra sino
+kiun oni konstruis por ŝi al la supro el kastelo Libice. Kaj interno de la monto konservas sekreton: sankta armeo tie dormetas. i dormas kaj vekiĝos kaj elmarŝos el la sombra sino
 
 de la monto, kiam trafos ĉe˛ion la plej granda danĝero.
 
-Tiam eksonos sub la monto tra la vasta ebenaĵo bruo de furioza batalo. Denorde, de la prusa lando, malamikoj almar-
-
-ŝos, ege turmentos la tutan reĝolandon, ĝis meze ĉe Cidlina
+Tiam eksonos sub la monto tra la vasta ebenaĵo bruo de furioza batalo. Denorde, de la prusa lando, malamikoj almarŝos, ege turmentos la tutan reĝolandon, ĝis meze ĉe Cidlina
 
 
 kaj Mrlina preskaŭ ĉiuj pereos. Tiel estos finita la lasta batalo kaj la prusa reĝo, funde venkita, fuĝos.
@@ -12490,9 +11738,7 @@ li kaj la tuta armeo, ĉar li ne havos jam pli da viroj, nur kiom da
 
 ili povus sidi ĉirkaŭ tamburo. Tie do sur kamplimo sub la
 
-ruĝtrunka pino lastfoje ili ripozos sur la ĉeą tero, poste transiros la limon kaj la ĉeą reĝolando por ĉiam havos trankvi-
-
-lon de ili.-
+ruĝtrunka pino lastfoje ili ripozos sur la ĉeą tero, poste transiros la limon kaj la ĉeą reĝolando por ĉiam havos trankvilon de ili.-
 
 Estos tempestoj, estos bataloj, la sango fluos tra sulkoj; sed
 
@@ -12506,9 +11752,7 @@ lando.
 
 Sed ĉio estas pasema, ankaŭ la mondo. Ankaŭ ĝiaj miraĵoj
 
-ĉesos. Tio okazos, kiam la ŝtona krucifikso sur arbarmonteto apud Solnice, kiu ĉiujare rimarkeble enfalas, tute enpro-
-
-fundiĝos.
+ĉesos. Tio okazos, kiam la ŝtona krucifikso sur arbarmonteto apud Solnice, kiu ĉiujare rimarkeble enfalas, tute enprofundiĝos.
 
 Alte sur Monto Bor en sovaĝaj rokoj sidas ŝtona virgino,
 
@@ -12518,9 +11762,7 @@ Sankta Vendredo, kiam en kirko oni kantas pasionojn, faras
 
 la ŝtona virgino sur la ĉemizo unu stebon.
 
-ĉiujare unu stebon. Kiam ŝi faros la lastan, kiam la ĉemizo estos finkudrita, pereos ĉio, kio estas sub la suno kaj oka-
-
-zos la mondfina tago.
+ĉiujare unu stebon. Kiam ŝi faros la lastan, kiam la ĉemizo estos finkudrita, pereos ĉio, kio estas sub la suno kaj okazos la mondfina tago.
 
 
 KAVALIROJ EL BLANÍK
@@ -12529,15 +11771,11 @@ Aŭdu la lastan malnovan miton kaj profetaĵon, kiun diris
 
 la blinda junulo al reĝo Karolo benmemora.
 
-Jen, Blaník* en robo de malhela arbaro, kiu ĝvras desupre sur ĉiuj flankoj. Serioze, eĉ morne ĝi observas la regio-
-
-non situanta fore de la mondo, ĝiajn montetojn kaj plataĵojn
+Jen, Blaník* en robo de malhela arbaro, kiu ĝvras desupre sur ĉiuj flankoj. Serioze, eĉ morne ĝi observas la regionon situanta fore de la mondo, ĝiajn montetojn kaj plataĵojn
 
 malmulte fekundajn. De malproksime videblas ĝia supro kaj
 
-en la ĉirkaŭaĵo ofte esplore oni rigardas ĝin. De nuboj vualita ĝi profetas malbonan veteron, se ĝi hele bluetas, ĝi prome-
-
-sas certan kaj serenan tempon.
+en la ĉirkaŭaĵo ofte esplore oni rigardas ĝin. De nuboj vualita ĝi profetas malbonan veteron, se ĝi hele bluetas, ĝi promesas certan kaj serenan tempon.
 
 Sur la supro de Blaník oni vidas en ombro de fagoj, abioj
 
@@ -12562,9 +11800,7 @@ en formo de ogivo. Tie estas enirejo en la monton, tie ankaŭ
 
 ŝprucas fonto. El ĝi trinkigas la kavaliroj el Blaník siajn ĉevalojn, kiam foje dum la lunbrilo ili elrajdas el la monto sur herbejon inter arbaroj sub la monto. Dum tia nokto sonas en la
 
-ĉirkaŭaĵon obtuza sonegado, tamburbruego kaj sono de klariono. Antaŭ mateniĝa subite ĉio eksilentas, la kavaliroj, ĉe-
-
-valoj, ĉio ĉesas en la roka pordego kaj malaperas en la mistera sino de la monto. Sole sur la herbejo restas memoraĵo
+ĉirkaŭaĵon obtuza sonegado, tamburbruego kaj sono de klariono. Antaŭ mateniĝa subite ĉio eksilentas, la kavaliroj, ĉevaloj, ĉio ĉesas en la roka pordego kaj malaperas en la mistera sino de la monto. Sole sur la herbejo restas memoraĵo
 
 post la nokta kavalkado: multegaj spuroj de ĉevalhufoj.
 
@@ -12627,9 +11863,7 @@ morne observas izolan, de la mondo foran regionon, kaj kvazaŭ melankolio de tri
 
 sanktvenceslaa armeo ankoraŭ dormas. Ankoraŭ ne venis
 
-tempo, por ke ĝi leviĝu. Tio okazos en tempo de la plej granda danĝero, kiam sur nian patrion ŝutiĝos tiom da malami-
-
-koj, ke la tutan reĝolandon ili disportus per hufoj de siaj ĉevaloj.
+tempo, por ke ĝi leviĝu. Tio okazos en tempo de la plej granda danĝero, kiam sur nian patrion ŝutiĝos tiom da malamikoj, ke la tutan reĝolandon ili disportus per hufoj de siaj ĉevaloj.
 
 Tiam oni vidos strangajn signojn: sekiĝos arbosuproj en la
 
@@ -12713,9 +11947,7 @@ mitoj estas prezentita ankaŭ la vivo kaj laboro de la popolo
 
 en la praaj tempoj. Kaj tial Jirásek tuj post prezento de la plej granda forto kaj gloro de la ĉeą popolo, post romano ”Kontraŭ ĉiuj”, verkita en la jaroj 1892-1893, eldonas en la jaro
 
-1894 ”Malnovajn Mitojn ĉeąjn”, por prezenti al la nuntempa leganto ĉiun kreivan belecon kaj riĉecon de la ĉeą popo-
-
-lo, de la plej malnova tempo ĝis preskaŭ la nuntempa. Kaj li
+1894 ”Malnovajn Mitojn ĉeąjn”, por prezenti al la nuntempa leganto ĉiun kreivan belecon kaj riĉecon de la ĉeą popolo, de la plej malnova tempo ĝis preskaŭ la nuntempa. Kaj li
 
 dediĉas sian libron al Francisko Bartoŝ, tiam la plej konata kaj ankaŭ plej meritplena esploristo moravia, sed ankaŭ per tio
 
@@ -12758,17 +11990,13 @@ por jarcentoj iĝis la plej populara laika libro de la ĉeą popolo kaj kiu same
 
 mitojn. Poste, dum la trista postmontoblanka tempo kaj post
 
-ĝi, troviĝis neniu, kiu tiel prezentus la memorindan heredaĵon post niaj antaŭuloj. Kaj venis Jirásek kaj per siaj ”Malno-
-
-vaj Mitoj ĉeąj” iĝis la kvara kaj por ni samtempuloj ilia la
+ĝi, troviĝis neniu, kiu tiel prezentus la memorindan heredaĵon post niaj antaŭuloj. Kaj venis Jirásek kaj per siaj ”Malnovaj Mitoj ĉeąj” iĝis la kvara kaj por ni samtempuloj ilia la
 
 plej vigla rakontisto kaj klasikisto. Sed, Jirásek ne limigis sin nur je la praaj mitoj, kaj oni maljustumas al lia libro, se oni
 
 vidas en ĝi rakontadon nur de la plej malnovaj mitoj. Por Jirá-
 
-sek la pasinteco ĉiam gravas kiel bazo kaj vojo al la estanteco kaj estonteco kaj li sekvas la poezian kreivon de la popo-
-
-lo, laŭ kiom temas pri ĝia historio kaj en postaj tempoj kaj tiel li prezentis ion, kion la ĉeą literaturo ĝis tiu tempo tute ne
+sek la pasinteco ĉiam gravas kiel bazo kaj vojo al la estanteco kaj estonteco kaj li sekvas la poezian kreivon de la popolo, laŭ kiom temas pri ĝia historio kaj en postaj tempoj kaj tiel li prezentis ion, kion la ĉeą literaturo ĝis tiu tempo tute ne
 
 havis kaj ne konis. Post la praaj mitoj li rakontas ankaŭ mitojn, per kiuj nia popolo ornamis al si komencojn kaj pluajn
 
@@ -12776,15 +12004,11 @@ sortojn de la kristanismo ĉe ni. Ankaŭ glora tempo de Karolo la IV-a tre efiki
 
 tion ekkaptas kaj vivigas. Kaj jam estas ĉi tie Òiòka, la plej
 
-ŝatata temo de la popola rakontado. Neniel helpis al la postmontoblanka reakcio, ke ĉie ĝi strebis nigrigi Òiòka’n en oku-
-
-loj de nia popolo. Tiu lin plu konis, amis kaj estimis kaj ornamis per li, kio nur en lia ĉirkaŭo okazis. Kaj Jirásek plektis el tio riĉan florkronon de mitoj.
+ŝatata temo de la popola rakontado. Neniel helpis al la postmontoblanka reakcio, ke ĉie ĝi strebis nigrigi Òiòka’n en okuloj de nia popolo. Tiu lin plu konis, amis kaj estimis kaj ornamis per li, kio nur en lia ĉirkaŭo okazis. Kaj Jirásek plektis el tio riĉan florkronon de mitoj.
 
 Sed estis ankoraŭ aliaj popolaj herooj, Kozina, Janoôík, kiujn la popolo en siaj memoro kaj fantazio tiel ornamis. Sed
 
-ankaŭ estis patrino de ĉiuj urboj kaj kapo kaj koro de Bohemio — Prago, kun ne malpli riĉaj mitoj, pri la horloĝo, do-
-
-mo de Faŭsto, strangaj kaj aliaj homoj kaj urboj, inter ili pri
+ankaŭ estis patrino de ĉiuj urboj kaj kapo kaj koro de Bohemio — Prago, kun ne malpli riĉaj mitoj, pri la horloĝo, domo de Faŭsto, strangaj kaj aliaj homoj kaj urboj, inter ili pri
 
 
 la karakteriza vivo de judoj, el kiuj ne unu same transiris en
@@ -12801,9 +12025,7 @@ popolo. ian koncepton Jirásek precize konservas kaj nur
 
 ankoraŭ helpas al ĝi per sia rakonta majstreco.
 
-Tial ni legu ”Malnovajn Mitojn ĉeąjn” kun amo kaj kompreno, tiel kiel ili estis verkitaj. Tiel ni eniros rekte en la animon de nia popolo, en lian popolan filozofion kaj liajn mo-
-
-ralan kaj historian konceptadojn. Kaj ni komprenos multon
+Tial ni legu ”Malnovajn Mitojn ĉeąjn” kun amo kaj kompreno, tiel kiel ili estis verkitaj. Tiel ni eniros rekte en la animon de nia popolo, en lian popolan filozofion kaj liajn moralan kaj historian konceptadojn. Kaj ni komprenos multon
 
 ankaŭ el tio, kio aperos al ni, kiam ni trairos tiun portalon kaj enpaŝos en la potencan kastelon de la ĉeą historia en verko
 
@@ -12847,9 +12069,7 @@ lanterno, kiam ŝi promenas tra arbaro. ŝiaj administrantoj
 
 volas misuzi tiun devon por forpreni la liberecon de la muelisto.
 
-En 1789 eldonis imperiestro Jozefo la II-a dekreton pri religia toleremo kaj nuligo de senrajteco, kio ebligis al ĉeą ju-
-
-nularo studi kaj reeldonadi malnovan literaturon. Estis startigita patriotisma movado, kiu dum kelkaj jardekoj reĉe˛igis
+En 1789 eldonis imperiestro Jozefo la II-a dekreton pri religia toleremo kaj nuligo de senrajteco, kio ebligis al ĉeą junularo studi kaj reeldonadi malnovan literaturon. Estis startigita patriotisma movado, kiu dum kelkaj jardekoj reĉe˛igis
 
 Pragon, jam preskaŭ tute germanigitan. La movadon priskribis Jirásek en kvinvoluma romano *F. L. Vêk* kaj kvarvoluma *ĉe* *ni*. Studentan movadon en revolucia jaro 1848 bildigas novelo *Filozofia historio*.
 

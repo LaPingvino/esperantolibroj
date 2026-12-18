@@ -146,9 +146,7 @@ destino estis garantiitaj. . . Konsideru la homon kiel mi-nejon riĉan je juvelo
 
 (Gleanings, 122, p. 259-260)
 
-Se vi povus kompreni, per kiuj mirindaĵoj de Mia malavareco kaj donacemo Mi decidis konfide doti viajn ani-
-
-mojn, vi certe malligus vin el via katenigo al ĉio kreita kaj ekhavus veran scion pri vi mem — scion egalan al la kompreno de Mia propra Esto. Vi trovus vin mem sen-dependaj de ĉio krom Mi kaj perceptus per via interna
+Se vi povus kompreni, per kiuj mirindaĵoj de Mia malavareco kaj donacemo Mi decidis konfide doti viajn animojn, vi certe malligus vin el via katenigo al ĉio kreita kaj ekhavus veran scion pri vi mem — scion egalan al la kompreno de Mia propra Esto. Vi trovus vin mem sen-dependaj de ĉio krom Mi kaj perceptus per via interna
 
 kaj via ekstera okulo, same klare kiel evidentas la revelacio de Mia brila Nomo, la en vi ondantajn marojn de
 
@@ -270,9 +268,7 @@ Nur kiam la lampo de serĉado, de plej serioza strebado, de sopira deziro, de pa
 
 ravigo kaj ekstazo eklumas en la koro de la serĉanto kaj la brizo de Lia korfavoro blovas super lia animo, la tene-bro de eraro dispeligos, la nebuloj de dubado kaj malkonfido leviĝos kaj la lumoj de scio kaj certeco envolvos lian animon. En tiu horo la Mistika Heroldo, portanta la
 
-ĝojigan mesaĝon de la Spirito, brile kiel la aŭroro eklumos el la Urbo de Dio, kaj per trombon-blovo de ek-
-
-kono vekos la koron, la animon kaj la spiriton el la dor-mo de senatento. Tiam la multnombraj favoroj kaj graco-elversoj de la sankta kaj eterna Spirito havigos al la serĉanto tian novan vivon, ke li trovos sin dotita per
+ĝojigan mesaĝon de la Spirito, brile kiel la aŭroro eklumos el la Urbo de Dio, kaj per trombon-blovo de ekkono vekos la koron, la animon kaj la spiriton el la dor-mo de senatento. Tiam la multnombraj favoroj kaj graco-elversoj de la sankta kaj eterna Spirito havigos al la serĉanto tian novan vivon, ke li trovos sin dotita per
 
 nova okulo, nova orelo, nova koro kaj nova menso. Li
 
@@ -325,9 +321,7 @@ Vi demandis Min pri la naturo de la animo. Sciu vere, ke la animo estas signo de
 
 (Gleanings, 82: 1, p. 158-159)
 
-Sciu, ke la animo de la homo estas sanktigita kaj sendependa de ĉia kadukeco de korpo aŭ menso. Ke malsa-
-
-nulo montras signojn de malforteco, ŝuldigas al la malhelpoj, kiuj intervenas inter lia korpo kaj lia animo, ĉar la animo mem restas netuŝata de korpaj difektoj. Rigardu la lumon de la lampo. Kvankam ekstera objekto po-
+Sciu, ke la animo de la homo estas sanktigita kaj sendependa de ĉia kadukeco de korpo aŭ menso. Ke malsanulo montras signojn de malforteco, ŝuldigas al la malhelpoj, kiuj intervenas inter lia korpo kaj lia animo, ĉar la animo mem restas netuŝata de korpaj difektoj. Rigardu la lumon de la lampo. Kvankam ekstera objekto po-
 
 vas perturbi ĝian radiadon, la lumo mem plubrilas kun
 
@@ -541,9 +535,7 @@ konfidi sin al alia krom nur al Li kaj fuĝi Lian Ordonon.
 
 Veran perdon suferas tiu, kies tagoj pasis en plena igno-ro pri si mem.
 
-La esenco de ĉio al vi revelaciita de Ni estas justeco, estas por la homo liberigi sin de vantaj kapricoj kaj imitadoj, percepti per la okulo de l’unueco la gloran faron de Liaj manoj kaj rigardi ĉion ajn per la okulo de l’ser-
-
-ĉanto.
+La esenco de ĉio al vi revelaciita de Ni estas justeco, estas por la homo liberigi sin de vantaj kapricoj kaj imitadoj, percepti per la okulo de l’unueco la gloran faron de Liaj manoj kaj rigardi ĉion ajn per la okulo de l’serĉanto.
 
 Tiel Ni instruis vin, manifestis por vi Vortojn de Saĝeco, ke vi estu dankoplena al la Sinjoro, via Dio, kaj gloru pri tio inter ĉiuj popoloj.
 
@@ -562,9 +554,7 @@ Scioj estas kvazaŭ flugiloj por la vivo de l’homo, kaj kvazaŭ eskalo por lia
 
 (Tablets, 5: 15, p. 51-52)
 
-Ho Miaj servantoj! Vi estas la arboj de Mia ĝardeno, vi devas produkti bonajn kaj miraklain fruktojn, por ke vi mem kaj aliaj de tio profitu. Tial estas devige por ĉiu okupiĝi je metio aŭ profesio, ĉar en tio troviĝas la sekreto de bonstato, ho homoj de kompreno! ĉar rezultoj dependas de rimedoj, kaj la graco de Dio estu al vi ĉiel sufi-
-
-ĉa. Arboj senfruktaj estis kaj ĉiam estos por la fajro.
+Ho Miaj servantoj! Vi estas la arboj de Mia ĝardeno, vi devas produkti bonajn kaj miraklain fruktojn, por ke vi mem kaj aliaj de tio profitu. Tial estas devige por ĉiu okupiĝi je metio aŭ profesio, ĉar en tio troviĝas la sekreto de bonstato, ho homoj de kompreno! ĉar rezultoj dependas de rimedoj, kaj la graco de Dio estu al vi ĉiel sufiĉa. Arboj senfruktaj estis kaj ĉiam estos por la fajro.
 
 (Kaŝitaj Vortoj, persa 80 / The Hidden Words, p. 50)
 
@@ -807,9 +797,7 @@ Estu same brila kiel la lumo kaj same radia kiel la fajro, kiu ardis en la Brula
 
 (Gleanings, 43: 6-7, p. 95-96)
 
-Ni vere plenumis Nian devon admoni la homojn kaj alporti ai ili, kion Dio, la Plejpotenca, la Plejlaŭdata, komisiis al Ni. Se ili atentus Min, ili vidus la teron kiel alian teron. . . Miaj signoj kovras la teron, kaj Mia potenco ĉir-kaŭas la tutan homaron, kaj tamen la homoj estas kuŝ-
-
-antaj en stranga dormo!
+Ni vere plenumis Nian devon admoni la homojn kaj alporti ai ili, kion Dio, la Plejpotenca, la Plejlaŭdata, komisiis al Ni. Se ili atentus Min, ili vidus la teron kiel alian teron. . . Miaj signoj kovras la teron, kaj Mia potenco ĉir-kaŭas la tutan homaron, kaj tamen la homoj estas kuŝantaj en stranga dormo!
 
 (Citita en: Promised Day, p. 6)
 
@@ -882,9 +870,7 @@ Kaj nun koncerne vian demandon pri la naturo de la
 
 religio. Sciu, ke tiuj, kiuj estas vere saĝaj, komparas la mondon kun la homa templo. Same kiel la homa korpo
 
-bezonas kostumon por esti vestita, la korpo de la homaro devas esti ornamita per la mantelo de justeco kaj saĝ-
-
-eco. ia robo estas la Revelacio donacita al ĝi de Dio.
+bezonas kostumon por esti vestita, la korpo de la homaro devas esti ornamita per la mantelo de justeco kaj saĝeco. ia robo estas la Revelacio donacita al ĝi de Dio.
 
 Kiam tiu ĉi robo estas plenuminta sian devon, la ĉiopova certe ĝin novigos. ĉar ĉiu epoko postulas novan kvanton el la lumo de Dio. ĉiu Dia Revelacio estas teren sendita tia, ke ĝi konvenas al la cirkonstancoj de la epoko, en kiu ĝi aperas.
 
@@ -1073,9 +1059,7 @@ amfavoro ĉesis versiĝi sur la homaro.
 
 (Gleanings, 13: 2, p. 18)
 
-Mia sankta, Mia die ordonita Revelacio povas esti komparata al oceano, en kies profundoj estas kaŝitaj sen-
-
-nombraj perloj de alta valoro, de nesuperebla brileco.
+Mia sankta, Mia die ordonita Revelacio povas esti komparata al oceano, en kies profundoj estas kaŝitaj sennombraj perloj de alta valoro, de nesuperebla brileco.
 
 Estas la devo de ĉiu serĉanto, ekmoviĝi kaj strebadi atingi la bordojn de tiu oceano, por ke proporcie al la fervo-ro de sia serĉado kaj la penoj faritaj li ĝuu la bonojn an-taŭdestinitajn sur la nenuligeblaj kaj kaŝitaj Tabeloj de Dio. . . Tiu ĉi grandega, tiu ĉi nesondebla kaj ondanta Oceano estas proksima, mirinde proksima al vi. Vidu, ĝi estas pli proksima al vi, ol via vivovejno! Rapide kiel pal-pebrumo de okulo vi povas, se vi nur volas, atingi kaj
 

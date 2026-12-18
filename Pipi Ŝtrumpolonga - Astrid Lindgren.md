@@ -350,9 +350,7 @@ Kaj al Anjo ŝi diris:
 
 —Kial vi ne komencas serĉi en tiu arbostumpo? Oni preskaŭ ĉiam trovas objektojn en malnovaj arbostumpoj.
 
-Anjo enŝovis la manon kaj preskaŭ tuj kaptis koralan kolĉenon. Kaj Tomi kaj ŝ i longe staris nur gapante, tiel surprizitaj ili estis. Kaj ili pensis, ke ek de nun ili estos objektoser-
-
-ĉantoj ĉiun tagon.
+Anjo enŝovis la manon kaj preskaŭ tuj kaptis koralan kolĉenon. Kaj Tomi kaj ŝ i longe staris nur gapante, tiel surprizitaj ili estis. Kaj ili pensis, ke ek de nun ili estos objektoserĉantoj ĉiun tagon.
 
 Pipi maldormis la duonan nokton pilkludante kaj nun ŝi
 
@@ -539,9 +537,7 @@ Kiam Tomi kaj Anjo jam estis en la lito tiun vesperon, Tomi diris:
 
 Pipi komencas la lernejon
 
-Tomi kaj Anjo kompreneble vizitadis la lernejon. ĉiun matenon je la oka ili paŝadis man-en-mane kun la lernoli-
-
-broj subbrake. Je tiu tempo Pipi plej ofte striglis sian ĉevalon aŭ vestis Sinjoron Nilson per lia kostumeto. Aŭ ŝi faris sian matenan gimnastikon, kiu okazis tiel, ke ŝi staris rekta kiel bastono sur la planko kaj faris kvardek tri transkapigajn saltojn unu post la alia. Poste ŝi kutimis sidiĝi sur la kuireja tablo por trinki grandan tason da kafo kun fromaĝa buterpano en plena trankvilo.
+Tomi kaj Anjo kompreneble vizitadis la lernejon. ĉiun matenon je la oka ili paŝadis man-en-mane kun la lernolibroj subbrake. Je tiu tempo Pipi plej ofte striglis sian ĉevalon aŭ vestis Sinjoron Nilson per lia kostumeto. Aŭ ŝi faris sian matenan gimnastikon, kiu okazis tiel, ke ŝi staris rekta kiel bastono sur la planko kaj faris kvardek tri transkapigajn saltojn unu post la alia. Poste ŝi kutimis sidiĝi sur la kuireja tablo por trinki grandan tason da kafo kun fromaĝa buterpano en plena trankvilo.
 
 Tomi kaj Anjo ĉiam rigardis sopire al Vilao Vilaltao, kiam ili sin trenis al la lernejo. Multe pli volonte ili irus ludi kun Pipi. Se almenaŭ Pipi ankaŭ vizitadus la lernejon, tiam ĉio estus sufiĉe bona.
 
@@ -609,9 +605,7 @@ Pipi ĵetis sin sur liberan seĝon sen ies admono. Sed la instruistino ne atenti
 
 ŝtrumpolonga, iam la teroro de la maroj, nuntempe negroreĝo. Pipi fakte estas nur mia karesnomo, ĉar paĉjo opiniis, ke estas tro longe diri Pipilota.
 
-—ĉu tiel, la instruistino diris, ja, do ni ankaŭ nomu vin Pipi. Sed ĉu ni nun iom provu viajn sciojn, ŝi daŭrigis. Vi ja estas granda knabino kaj certe jam scias multon. Eble ni komencu per kalkulado. Nu, Pipi, ĉu vi povas diri al mi, kiom fari-
-
-ĝas sep kaj kvin kune?
+—ĉu tiel, la instruistino diris, ja, do ni ankaŭ nomu vin Pipi. Sed ĉu ni nun iom provu viajn sciojn, ŝi daŭrigis. Vi ja estas granda knabino kaj certe jam scias multon. Eble ni komencu per kalkulado. Nu, Pipi, ĉu vi povas diri al mi, kiom fariĝas sep kaj kvin kune?
 
 Pipi rigardis ŝin mirigita kaj malkontenta. Kaj ŝi diris:
 
@@ -2832,9 +2826,7 @@ Li eksidis sur la planko kaj viŝis la ŝviton de sia frunto.
 
 —Nu, mi kutimas mensogi iom al la negroj sabatvespere,
 
-se ili kondutis bone dum la semajno. Ni kutimas havi malgrandan mensog- kaj kantvesperon, akompanatan de tambu-
-
-rado kaj torĉodanco. Ju pli terure mi mensogas, des pli ili batas la tamburon.
+se ili kondutis bone dum la semajno. Ni kutimas havi malgrandan mensog- kaj kantvesperon, akompanatan de tamburado kaj torĉodanco. Ju pli terure mi mensogas, des pli ili batas la tamburon.
 
 —ĉu vere, Pipi diris. Por mi ja neniu tamburadas. Mi iras ĉi tie en mia soleco kaj mensogas al mi mem tiel penege, ke oni ĝojas aŭdi, sed neniu eĉ blovas kombilon pro tia afero.
 
@@ -3924,9 +3916,7 @@ Kapitano ŝtrumpolonga laŭtlegis la enskribaĵon por Pipi
 
 kaj Tomi kaj Anjo per voĉo tremanta pro emocio. Poste li forte purigis la nazon.
 
-Kiam la suno komencis malleviĝi kaj preparis sin por malapero en la senlima sino de la Suda Maro, la tamburoj de la kurekuredutoj vokis ĉiujn homojn al la festa kaj regada placo, kiu situis meze de la vilaĝo. Tie staris la bela trono de Re-
-
-ĝo Efraimo el bambua kano, ornamita per ruĝaj hibiskofloroj. Sur ĝi li sidis, kiam li regis. Por Pipi la kurekuredutoj faris iom pli malgrandan tronon, kiu staris flanke de tiu de ŝia
+Kiam la suno komencis malleviĝi kaj preparis sin por malapero en la senlima sino de la Suda Maro, la tamburoj de la kurekuredutoj vokis ĉiujn homojn al la festa kaj regada placo, kiu situis meze de la vilaĝo. Tie staris la bela trono de Reĝo Efraimo el bambua kano, ornamita per ruĝaj hibiskofloroj. Sur ĝi li sidis, kiam li regis. Por Pipi la kurekuredutoj faris iom pli malgrandan tronon, kiu staris flanke de tiu de ŝia
 
 
 patro. Jes, en tuta rapideco ili ankaŭ ĉarpentis du malgrandajn bambuseĝojn por Tomi kaj Anjo.
@@ -4054,9 +4044,7 @@ la aliaj kurekuredutinfanoj kolektis panfruktojn kaj bananojn.
 
 Pipi faris fajron sur la strando kaj super ĝi rostis la ravajn panfruktojn. ĉiuj infanoj sidiĝis en rondo ĉirkaŭ ŝi, kaj ĉiuj ricevis solidan matenmanĝon, konsistanta el rostita panfrukto, kokosa lakto kaj bananoj.
 
-Ne estis ĉevaloj sur la Kurekuredutinsulo, tial ĉiuj nigraj infanoj estis tre interesitaj pri la ĉevalo de Pipi. Tiuj, kiuj kura-
-
-ĝis, rajtis rajdi sur ĝi dum mallonga tempo. Moana diris, ke ŝi volonte iam veturos al la lando de la blankuloj, kie ekzistas tiaj strangaj bestoj.
+Ne estis ĉevaloj sur la Kurekuredutinsulo, tial ĉiuj nigraj infanoj estis tre interesitaj pri la ĉevalo de Pipi. Tiuj, kiuj kuraĝis, rajtis rajdi sur ĝi dum mallonga tempo. Moana diris, ke ŝi volonte iam veturos al la lando de la blankuloj, kie ekzistas tiaj strangaj bestoj.
 
 Sinjoro Nilson nenie estis videbla. Li faris ekskurson en la
 
@@ -4464,9 +4452,7 @@ for de la Kurekuredutinsulo. Post tio ĝi neniam estis videbla sur tiuj marvojoj
 
 Pipi karesis sian ĉevalon. Sinjoro Nilson saltis sur ŝian ŝultron. Kaj malantaŭ la plej ekstrema pinto de la insulo longa vico da kanotoj aperis. Estis kapitano ŝtrumpolonga kaj lia societo, kiu revenis hejmen post sukcesa ĉaso. Pipi kriis kaj mansvingis al ili, kaj ili salutis per la pagajoj.
 
-Poste Pipi rapide remetis la ŝnuregon, por ke Tomi kaj An-jo kaj la aliaj povu sendanĝere lasi la groton. Kaj kiam la kanotoj momenton poste albordiĝis en la golfeto apud ”Hope-
-
-tosa”, la tuta infanaro staris tie akceptante.
+Poste Pipi rapide remetis la ŝnuregon, por ke Tomi kaj An-jo kaj la aliaj povu sendanĝere lasi la groton. Kaj kiam la kanotoj momenton poste albordiĝis en la golfeto apud ”Hopetosa”, la tuta infanaro staris tie akceptante.
 
 Kapitano ŝtrumpolonga karesis Pipin.
 
@@ -4753,9 +4739,7 @@ La steloj lumis super la tegmento de Vilao Vialaltao. Tie interne estis Pipi. ŝ
 
 La jaroj pasos, sed Pipi kaj Tomi kaj Anjo ne fariĝos grandaj.
 
-Kompreneble, se la forto ne malaperis el la krumelundpiloloj! Venos novaj printempoj kaj someroj, kaj novaj aŭtunoj kaj vintroj, sed ilia ludado daŭros. Morgaŭ ili konstruos neĝodomon kaj faros skideklivon de la tegmento de Vilao Vilaltao, kiam estos printempo ili grimpos en la kavan kverkon, kie limonado kreskas, ili ludos objektoserĉantojn, kaj ili rajdos sur la ĉevalo de Pipi, ili sidos en la lignejo kaj rakontos histo-riojn, ili eble ankaŭ revojaĝos al la Kurekuredutinsulo por viziti Momon kaj Moanan kaj la aliajn, sed ili ĉiam revenos al Vilao Vilaltao. Jes, estis mirinde konsola penso — Pipi trovi-
-
-ĝas en Vilao Vilaltao.
+Kompreneble, se la forto ne malaperis el la krumelundpiloloj! Venos novaj printempoj kaj someroj, kaj novaj aŭtunoj kaj vintroj, sed ilia ludado daŭros. Morgaŭ ili konstruos neĝodomon kaj faros skideklivon de la tegmento de Vilao Vilaltao, kiam estos printempo ili grimpos en la kavan kverkon, kie limonado kreskas, ili ludos objektoserĉantojn, kaj ili rajdos sur la ĉevalo de Pipi, ili sidos en la lignejo kaj rakontos histo-riojn, ili eble ankaŭ revojaĝos al la Kurekuredutinsulo por viziti Momon kaj Moanan kaj la aliajn, sed ili ĉiam revenos al Vilao Vilaltao. Jes, estis mirinde konsola penso — Pipi troviĝas en Vilao Vilaltao.
 
 —Se ŝi volus rigardi ĉi tien, ni povus mansvingi al ŝi, Tomi diris. Sed Pipi nur fikse rigardis antaŭ si kun revantaj okuloj.
 

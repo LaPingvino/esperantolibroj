@@ -113,9 +113,7 @@ domon per via forta voĉo kaj la krioj de la knabo. Iru hejmen kaj estu trankvil
 
 La admono nur kreskigis la koleron de la sinjorino.
 
-—Vi defendas lin, kvankam li tiel kondutis? Malbenita pedikulino! Oni provas eduki siajn infanojn kiel eble plej bone, kaj jen venas tia porkino kaj diras, ke oni devas fermi la bu-
-
-ŝon, devas esti trankvila. Zorgu unue pri viaj propraj idaĉoj kaj ne okupu vin pri la elkovaĵo de aliaj! …
+—Vi defendas lin, kvankam li tiel kondutis? Malbenita pedikulino! Oni provas eduki siajn infanojn kiel eble plej bone, kaj jen venas tia porkino kaj diras, ke oni devas fermi la buŝon, devas esti trankvila. Zorgu unue pri viaj propraj idaĉoj kaj ne okupu vin pri la elkovaĵo de aliaj! …
 
 Poste ŝi foriris kun Johano, promesante al li terure multe da vergado.
 
@@ -284,9 +282,7 @@ Sed post kelkaj tagoj la afero jam estis en bona ordo. Johano ridis pro ĝojo, k
 Frue en la matenoj ŝi iris for kaj revenis nur vespere. Pri Johano zorgis la fratino, kaj cetere li mem zorgis pri si, aranĝo kiu tre plaĉis al li.
 
 
-En aŭtuna mateno la patrino de Arne akompanis sian knabon kaj Johanon al la lernejo. La patrino de Johano labo-
-
-ris kaj tial konfidis lin al la najbarino.
+En aŭtuna mateno la patrino de Arne akompanis sian knabon kaj Johanon al la lernejo. La patrino de Johano laboris kaj tial konfidis lin al la najbarino.
 
 Ili venis en grandan, tre altan ĉambron kun malgaja aspek-to. Estis tie malgaje brunaj muroj sen ia ajn ornamo. Sur la novpurigita, vasta planko staris longaj vicoj da benkoj en la sama koloro. Same aspektis la orgeno kaj granda ŝranko en la angulo. Apartan koloron havis nur la nigra tabulo, sed ĝi ne faris pli agrablan impreson.
 
@@ -1713,9 +1709,7 @@ ankaŭ vian tutan kvaron. Sed mi ja aŭdis pri vi. Ekzemple printempe, kiam okaz
 
 —Mi ne faris skandalon. Mi diris nur, ke la homoj hipokritas, kaj ke oni devas paroli racie al la infanoj, kaj antaŭ ĉio la pli aĝaj homoj devas forlasi siajn maldecaĵojn en parolo kaj agoj. Ili estas respondecaj pri la blasfemado kaj ĉiuj maldecaĵoj de la infanoj, ĉar ilia ekzemplo efikas centoble pli forte ol la religiaj frazaĉoj en la lernejo. Tion mi diris. ĉu ne estas prave?
 
-—Jes, estas. Vi estas brava knabino. Multaj en Torento mal-laŭdas vin. Sed mi komprenas, mi komprenas. Ankaŭ mi havis revojn, fajro brulis en mia brusto. Nu, vi ne komprenas tion. Mi estas nur ebria lagokamarado, kaj eble vi malŝatas min, sed mi komprenas, mi komprenas. Vi eble estas tro ru-
-
-ĝega por mi, eble ne, kaj eble vi havas tro infanajn pensojn, sed vi estas pura en la koro, kaj estas fajro en via animo. Sincera vi estas kaj pura kiel juna florburĝono, homido netuŝi-ta de la aĉaĵoj en la mondo. Ho Dio, se mi povus partopreni vian kredon, vian junan vivon. Sed mi estas nur maljuna,
+—Jes, estas. Vi estas brava knabino. Multaj en Torento mal-laŭdas vin. Sed mi komprenas, mi komprenas. Ankaŭ mi havis revojn, fajro brulis en mia brusto. Nu, vi ne komprenas tion. Mi estas nur ebria lagokamarado, kaj eble vi malŝatas min, sed mi komprenas, mi komprenas. Vi eble estas tro ruĝega por mi, eble ne, kaj eble vi havas tro infanajn pensojn, sed vi estas pura en la koro, kaj estas fajro en via animo. Sincera vi estas kaj pura kiel juna florburĝono, homido netuŝi-ta de la aĉaĵoj en la mondo. Ho Dio, se mi povus partopreni vian kredon, vian junan vivon. Sed mi estas nur maljuna,
 
 ebria lagokamarado. La tagoj flugis for kiel revoj. Restas al mi nur la lagoj kaj la arbaroj. Kaj ankaŭ tio estas revo, bela revo.
 
@@ -2332,9 +2326,7 @@ Post lia foriro la patrino ŝajnis malgaja pro la malsukceso, kaj Arne provis ŝ
 —Nu ja. Mi pensas pri onklo. Li tamen havas kelkmil kronojn en la banko. Malgraŭ tio li povas esti prava en sia rezonado, oni devas atenti pri la ekonomio en la nuna tempo. Sed tamen …
 
 
-Preskaŭ ĉiutage Arne iris al la uzino por fari desegnojn aŭ pentri. Alekso je propra respondeco permesis al li laŭplaĉe ĉirkaŭvagi tie, kaj ankaŭ la aliaj maŝinistoj lasis lin sen-
-
-ĝene eniri, kiam Alekso klarigis al ili la aferon.
+Preskaŭ ĉiutage Arne iris al la uzino por fari desegnojn aŭ pentri. Alekso je propra respondeco permesis al li laŭplaĉe ĉirkaŭvagi tie, kaj ankaŭ la aliaj maŝinistoj lasis lin senĝene eniri, kiam Alekso klarigis al ili la aferon.
 
 Kiam Arne ne estis tro malproksime de la stacio, Alekso
 
@@ -3884,9 +3876,7 @@ Tiel pasis tuta horo antaŭ ol ili finis la bildojn pri Egiptujo, kaj tiam iliaj
 Vi ja scias, kiutempe mi estas libera.
 
 
-La novfondita esperantista klubo en Torento kvazaŭ fordegelis kun la printempa neĝo. La rondanoj estis la solaj, kiuj konservis sian intereson pri la lingvo. Ili daŭrigis inter-
-
-ŝanĝi leterojn kun siaj korespondantoj, iomete legis kaj ekzercis sin per babilado. Pri la klubo ili ne pensis, ĝis Ajna kaj Alda iun fruvintran tagon renkontis la prezidanton, kiu komencis paroli pri ĝi. Li nomiĝis Jern kaj estis vigla kaj kleriĝema junulo. Li proponis, ke oni provu revivigi la klubon.
+La novfondita esperantista klubo en Torento kvazaŭ fordegelis kun la printempa neĝo. La rondanoj estis la solaj, kiuj konservis sian intereson pri la lingvo. Ili daŭrigis interŝanĝi leterojn kun siaj korespondantoj, iomete legis kaj ekzercis sin per babilado. Pri la klubo ili ne pensis, ĝis Ajna kaj Alda iun fruvintran tagon renkontis la prezidanton, kiu komencis paroli pri ĝi. Li nomiĝis Jern kaj estis vigla kaj kleriĝema junulo. Li proponis, ke oni provu revivigi la klubon.
 
 Ajna entuziasmiĝis, sed Alda estis skeptika.
 
@@ -4004,10 +3994,7 @@ ne ŝatus la societon.
 
 —Eble ne. Sed mi tamen volas rigardi la aferon, kaj mi ŝatas esti inter vi.
 
-En la dua kunveno rolis unue Johano kiel instruisto. Komence lia instruado estis malmulte vigla kaj interesa, sed iom post iom malaperis lia ĝeniteco, kaj liaj demandoj venis pli flue kaj firme. Li ne ŝercis nek aktoris, kaj dum la tuta leciono ne aperis eĉ plej eta rideto sur lia vizaĝo. Li ne ŝatis la tas-178
-
-
-kon sed plenumis ĝin kiel eble plej zorge, kaj lia instruado estis solida.
+En la dua kunveno rolis unue Johano kiel instruisto. Komence lia instruado estis malmulte vigla kaj interesa, sed iom post iom malaperis lia ĝeniteco, kaj liaj demandoj venis pli flue kaj firme. Li ne ŝercis nek aktoris, kaj dum la tuta leciono ne aperis eĉ plej eta rideto sur lia vizaĝo. Li ne ŝatis la taskon sed plenumis ĝin kiel eble plej zorge, kaj lia instruado estis solida.
 
 Post la paŭzeto estis la vico de Arne. Li aspektis tre ĝenita. Dum kelka tempo li staris antaŭ la lernantoj, vane provante komenci. Oni rigardis lin kun streĉita atendo kaj parte amuziĝis, parte komencis kompati lin.
 
@@ -4783,9 +4770,7 @@ Li kvazaŭ hazarde levis la rigardon al ŝi, kaj en ŝiaj okuloj kaj en la tuta 
 
 —Ne, ne urĝas.
 
-—Do ni sunbanu nin, ĉu ne? Ne estas danĝere. Mi iom komencis jam antaŭ kelkaj tagoj, kaj tiam la aero estis tute fre-
-
-ŝa.
+—Do ni sunbanu nin, ĉu ne? Ne estas danĝere. Mi iom komencis jam antaŭ kelkaj tagoj, kaj tiam la aero estis tute freŝa.
 
 —Bone.
 
@@ -5375,9 +5360,7 @@ Kaj kiel antaŭ la krizo li denove faris siajn laborperiodojn, dormis aŭ ripozi
 
 —ĉu ankoraŭ vi okupas vin pri tiuj infanaĵoj? Nu ja, por mi estas egale, se vi nur fidele zorgos pri via laboro.
 
-Feliĉe por Arne lia laboro estis sufiĉe varia. Preskaŭ ĉiutage renkontis lin novaj okupoj, li malofte bezonis resti longe en unu loko sed migris kun relĉaroj de unu angulo al alia en la industriejo, kaj dum nur du semajnoj li havis ses diversajn la-borkamaradojn. Unu tagon li laboris kune kun samaĝa knabo, kiu de mateno ĝis vespero edifis lin per sporto, temo malmulte interesa por Arne. Sed li estis bona kamarado kaj ne kondutis kiel tiu, kiu en alia tago estis lia kunulo kaj konstan-te provis faciligi sian laboron je la kosto de Arne, rekompen-cante lin per la plej naŭzaj priknabinaj oratoraĵoj. Kiel savan-to el la malfeliĉo venis religia, brilokula kaj bonkora maljunulo kiu dum tri tagoj je konvenaj okazoj instruis lin pri la bona vojo kaj cetere rakontis multajn agrablajn historiojn. Poste la laborestro kunigis lin kun junulo, kiu predikis kontraŭ alkoholo kaj fervore klopodis anigi Arnen al la bontemplanoj. Lin anstataŭis poste agrabla, malmultevorta knabo, kiu per ko-respondkursoj preparis sin por mezlerneja ekzameno. Ili fari-
-
-ĝis tre bonaj amikoj, kaj Arne bedaŭris, kiam li devis disiĝi de li por labori kune kun Paŭlo. Paŭlon li ne ŝatis, sed post kelkaj laborhoroj kune kun li, li trovis, ke Paŭlo estas bona laborkamarado kaj ŝajne ne tiel malbona kiel li antaŭe imagis.
+Feliĉe por Arne lia laboro estis sufiĉe varia. Preskaŭ ĉiutage renkontis lin novaj okupoj, li malofte bezonis resti longe en unu loko sed migris kun relĉaroj de unu angulo al alia en la industriejo, kaj dum nur du semajnoj li havis ses diversajn la-borkamaradojn. Unu tagon li laboris kune kun samaĝa knabo, kiu de mateno ĝis vespero edifis lin per sporto, temo malmulte interesa por Arne. Sed li estis bona kamarado kaj ne kondutis kiel tiu, kiu en alia tago estis lia kunulo kaj konstan-te provis faciligi sian laboron je la kosto de Arne, rekompen-cante lin per la plej naŭzaj priknabinaj oratoraĵoj. Kiel savan-to el la malfeliĉo venis religia, brilokula kaj bonkora maljunulo kiu dum tri tagoj je konvenaj okazoj instruis lin pri la bona vojo kaj cetere rakontis multajn agrablajn historiojn. Poste la laborestro kunigis lin kun junulo, kiu predikis kontraŭ alkoholo kaj fervore klopodis anigi Arnen al la bontemplanoj. Lin anstataŭis poste agrabla, malmultevorta knabo, kiu per ko-respondkursoj preparis sin por mezlerneja ekzameno. Ili fariĝis tre bonaj amikoj, kaj Arne bedaŭris, kiam li devis disiĝi de li por labori kune kun Paŭlo. Paŭlon li ne ŝatis, sed post kelkaj laborhoroj kune kun li, li trovis, ke Paŭlo estas bona laborkamarado kaj ŝajne ne tiel malbona kiel li antaŭe imagis.
 
 Li spertis, ke la komuna laboro rilatigas la homojn unu al la alia en tute alia maniero ol la eksterlabora vivo. En la kuna okupo la kamaradoj vole nevole kaj nekonscie preskaŭ tuj
 
@@ -5414,10 +5397,7 @@ Johano fariĝis helpanto en la forĝejo. Tio pli bone respondis al lia ideo pri 
 
 Estis multaj tiaj aferoj en la forĝejaj rakontoj de la maljunulo, sed malgraŭ tio la fantazio de Johano trovis la forĝejan laboron agrabla, ĉar fortan laboron li ne timis.
 
-Sed la forĝejo, kie Johano komencis lerni la fundamentojn de la metio, estis pli moderna, kaj li ne bezonis trostreĉi siajn fortojn. Multaj mekanikaj martelegoj de diversaj dimensioj kaj kun diversaj nomoj staris tie kaj tie en la vasta ejo. Var-miginte pli grandan ferpecon la forĝisto tuj kuris al unu el ili sen atenti pri la laborpreteco de Johano. Tio ne plaĉis al Johano, li sentis sin kvazaŭ superflua. Foje li akompanis la forĝiston por rigardi lian laboron, foje li restis ĉe la amboso ri-233
-
-
-gardante la montrilojn de la granda murhorloĝo. Malgraŭ la ok forĝistoj kaj iliaj helpantoj, malgraŭ la flamantaj fajroj, la ĉiama bruado, la laboro kaj la okazaj babiloj kun la kamaradoj, malgraŭ tio kaj ĉio alia, kio estis nova por li, li tiam kaj tiam rigardis al la horloĝo kaj deziris, ke la montriloj moviĝu iom pli rapide. Aŭ li rigardis tra la altaj fulgokovritaj fenestroj, vidis sunbrilon kaj peceton de blua ĉielo, kaj lia penso vagis for al lagoj kaj arbaroj, al agrablaj horoj inter la rondanoj.
+Sed la forĝejo, kie Johano komencis lerni la fundamentojn de la metio, estis pli moderna, kaj li ne bezonis trostreĉi siajn fortojn. Multaj mekanikaj martelegoj de diversaj dimensioj kaj kun diversaj nomoj staris tie kaj tie en la vasta ejo. Var-miginte pli grandan ferpecon la forĝisto tuj kuris al unu el ili sen atenti pri la laborpreteco de Johano. Tio ne plaĉis al Johano, li sentis sin kvazaŭ superflua. Foje li akompanis la forĝiston por rigardi lian laboron, foje li restis ĉe la amboso rigardante la montrilojn de la granda murhorloĝo. Malgraŭ la ok forĝistoj kaj iliaj helpantoj, malgraŭ la flamantaj fajroj, la ĉiama bruado, la laboro kaj la okazaj babiloj kun la kamaradoj, malgraŭ tio kaj ĉio alia, kio estis nova por li, li tiam kaj tiam rigardis al la horloĝo kaj deziris, ke la montriloj moviĝu iom pli rapide. Aŭ li rigardis tra la altaj fulgokovritaj fenestroj, vidis sunbrilon kaj peceton de blua ĉielo, kaj lia penso vagis for al lagoj kaj arbaroj, al agrablaj horoj inter la rondanoj.
 
 —Lasu tiun ĉi pecon al mi! li foje petis, kiam la forĝisto estis preta foriri al iu el la mekanikaj marteloj. La forĝisto rigardis lin kun kurioza mieno, kaj se la laboro ne estis tro urĝa, li eble konsentis.
 
@@ -5663,9 +5643,7 @@ Iom post iom la kamaradoj kaj la kunesto kun ili pli kaj pli okupis ŝian menson
 
 ŝi ne vidis plu la bonan paŝtiston de siaj fruaj infanjaroj, sed en tiaj momentoj la bildo tamen fariĝis vivoplena kaj iel konsola.
 
-ŝi komencas fariĝi junulino, ŝiaj pensoj vagas en revomonda printempiĝo, ŝi rigardas sian bildon en la spegulo kaj belaranĝas siajn harojn kaj metas la ĉapon oblikve. Pri la paŝ-
-
-tisto ŝi ne plu pensas. Sed subite li reviviĝas. Kiam ŝi estis en la societo de Paŭlo kaj li komencis tro altrudi al ŝi siajn petolaĵojn, ŝi subite ekmemoris la momenton, kiam la patro volis altrudi al ŝi likvoron. Kaj kiel tiam ŝi malgajiĝis kaj foriris, kaj la bona paŝtisto ankoraŭ havis iom da konsolo por ŝi.
+ŝi komencas fariĝi junulino, ŝiaj pensoj vagas en revomonda printempiĝo, ŝi rigardas sian bildon en la spegulo kaj belaranĝas siajn harojn kaj metas la ĉapon oblikve. Pri la paŝtisto ŝi ne plu pensas. Sed subite li reviviĝas. Kiam ŝi estis en la societo de Paŭlo kaj li komencis tro altrudi al ŝi siajn petolaĵojn, ŝi subite ekmemoris la momenton, kiam la patro volis altrudi al ŝi likvoron. Kaj kiel tiam ŝi malgajiĝis kaj foriris, kaj la bona paŝtisto ankoraŭ havis iom da konsolo por ŝi.
 
 Kaj ankoraŭ nun ŝi foje rigardas la bildon. La paŝtisto ne plu parolas al ŝi kiel antaŭe, sed la bildo estas plena de vivo, de ŝia propra vivo, kiel malnova taglibro.
 

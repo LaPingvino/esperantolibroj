@@ -6,9 +6,7 @@ kuraĝas imagi, ke ”multaj”
 
 rajtos legi ĝin — ĉar mi tute
 
-memstare, sen ies ordono, komencas tian laboron kaj ta-
-
-men mem ne komprenas, kio
+memstare, sen ies ordono, komencas tian laboron kaj tamen mem ne komprenas, kio
 
 estas ĝia intenco. Mi volas kaj devas, tio estas ĉio. Uzino
 

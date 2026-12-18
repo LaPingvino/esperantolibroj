@@ -1,6 +1,4 @@
-La infanoj kutimis babili, antaŭ ol ili enlitiĝis. Ili sidiĝis sur la larĝa forno kaj rakontis, kio ajn venis en ilian kapon. Tra la malklaraj fenes-
-
-troj rigardis en la ĉambron la vespera krepusko per okuloj
+La infanoj kutimis babili, antaŭ ol ili enlitiĝis. Ili sidiĝis sur la larĝa forno kaj rakontis, kio ajn venis en ilian kapon. Tra la malklaraj fenestroj rigardis en la ĉambron la vespera krepusko per okuloj
 
 plenaj de sonĝoj, el ĉiuj anguloj leviĝis supren silentaj ombroj kaj kunportis mirindajn
 
@@ -714,10 +712,7 @@ La patrino etendis al li sian manon kaj ridetis:
 
 En ŝiaj okuloj kuŝis nekuracebla malĝojo. ŝi kaptis al Anne-Marie la manon, klinis la kapon kaj foriris. Li restis en la parko ankoraŭ longe post kiam malaperis de ili la lasta videto. Li sidis tie, ĝis la krepusko komencis mal-lumiĝi kaj ĉiuj infanoj estis for kaj nur trapasis tie iu aŭ alia enamiĝinta junulo kun sia amatino en firma brak-en-brako. Li pensis pri la patrino de Anne-Marie kaj li
 
-ĝojis, ke li nenion scias pri ŝiaj edzo, hejmo kaj servistoj kaj pri tio, kio povus profani la memoron pri ŝiaj malĝojaj okuloj. Li memoris ŝian rideton . . . La sufero en si mem estas nenio granda kaj sublima, li pensis, estas nur nia rideto, kiu faras ĝin granda kaj sublima. Kiam li vespere staris sur sia balkono kaj rigardis supren al la ĉie-47
-
-
-lo kaj sur la urbon, por la unua fojo li sentis sin pli proksima al la lumoj en la homaj loĝejoj ol al la steloj de la ĉielo.
+ĝojis, ke li nenion scias pri ŝiaj edzo, hejmo kaj servistoj kaj pri tio, kio povus profani la memoron pri ŝiaj malĝojaj okuloj. Li memoris ŝian rideton . . . La sufero en si mem estas nenio granda kaj sublima, li pensis, estas nur nia rideto, kiu faras ĝin granda kaj sublima. Kiam li vespere staris sur sia balkono kaj rigardis supren al la ĉielo kaj sur la urbon, por la unua fojo li sentis sin pli proksima al la lumoj en la homaj loĝejoj ol al la steloj de la ĉielo.
 
 Gertrud Lilja
 
@@ -1063,17 +1058,12 @@ La knabineto kaj la karbo
 
 La poŝto alportis al mi tiun ĉi historion. Bonŝance la letero ne dronis dum sia longa vojaĝo en tiuj ĉi historiaj tagoj. Kiam la tuta mondo ploras, ĝemas, ruiniĝas, oni diras: ”Ni vivas en historiaj tempoj” kaj ni ja povas konsoli nin, ke almenaŭ ni ne enuas.
 
-La letero venis el neŭtrala lando. Estas indiferente, el kiu. La nomoj ja estas diversaj, sed la vizaĝo de ĉiuj landoj estas egale malgaja; la milita mizero neŭtrale kaj egale ŝutas cindron por sufoki la iamajn kolorojn de la vivo. La knabineto, pri kiu mi rakontos, vivas en antaŭurbo de eŭropa metropolo. Ne tute okjara ŝi estas. Maldika. Tiu ĉi maldikeco dependas parte de tiu, ke paĉjo kaj panjo estas ja maldikaj, parte, ke ili estas tre malri-
-
-ĉaj. Por ne droni en naciekonomiaj detaloj, ni ne tre analizu, kiom da procentoj de tiu ĉi svelteco ŝarĝas la konton de la hereda naturo kaj kiom la fakton, ke oni devas ŝpari ĉe la manĝo, por povi pagi la amortizan ŝul-don de la eta domo. Panjo ofte ĝemas: ”Oni ne povas elteni, ĉio kostas tre multe.” Panjo estas artistino de la
+La letero venis el neŭtrala lando. Estas indiferente, el kiu. La nomoj ja estas diversaj, sed la vizaĝo de ĉiuj landoj estas egale malgaja; la milita mizero neŭtrale kaj egale ŝutas cindron por sufoki la iamajn kolorojn de la vivo. La knabineto, pri kiu mi rakontos, vivas en antaŭurbo de eŭropa metropolo. Ne tute okjara ŝi estas. Maldika. Tiu ĉi maldikeco dependas parte de tiu, ke paĉjo kaj panjo estas ja maldikaj, parte, ke ili estas tre malriĉaj. Por ne droni en naciekonomiaj detaloj, ni ne tre analizu, kiom da procentoj de tiu ĉi svelteco ŝarĝas la konton de la hereda naturo kaj kiom la fakton, ke oni devas ŝpari ĉe la manĝo, por povi pagi la amortizan ŝul-don de la eta domo. Panjo ofte ĝemas: ”Oni ne povas elteni, ĉio kostas tre multe.” Panjo estas artistino de la
 
 
 vivo, estas preskaŭ nekompreneble, kiel ŝi povas direk-ti la etan ŝipon de la mastrumado ĝis la feliĉa haveno de la nova monat-komenco. Tiam falas monsumo, kiel neĝoflokoj, kaj simile al ili rapide fordegelas. Cetere la metaforo ne estas tre trafa, almenaŭ ĉi jare ne, kiam la neĝoflokoj restis multe pli solidaj kaj rezistaj, ol la malgrasa salajro de paĉjo. Judit havas karbe nigrajn harojn kaj karbe nigrajn, viglajn kaj grandajn okulojn. Belaj haroj, brilaj okuloj! Ili meritas la similigon al la plej granda trezoro de la milita jaro: al la karbo. Sed unue ni parolu pri Judit. Dum niaj maloftaj renkontoj, mi lernis scii, ke la eta, vigla, rapida kaj saĝa individueto de Judit meritas atenton kaj simpation. Estas malpli motivita ŝia simpatio al mi: mondvagabondo mi estas, alvenanta malofte al tiu parto de la tero. Antaŭ kvar jaroj ŝi vizitis min. ŝi aspektis kiel eta glaci-ursido en sia neĝblanka t.
 
-n. urs-vesto, el kiu nur la nigraj okuloj kaj la saĝa vizaĝeto vidiĝis. Mi estis en sufiĉe mizera stato, post opera-cio en malsanulejo. Eta Judit serioze rigardis min, pli serioze, ol kvarjaraj knabinoj kutime rigardas. Tiutempe ŝi estis favoratino de la antaŭurbaj mona˛inoj, kies infanvartejon la knabineto vizitis. Kiam panjo kaj la knabineto forlasis min, ili atingis etan placon. Malfru-vintra tago estis, la brila neĝo transformiĝis al malvarma malpuraĵo. Krucifikso staris ĉe la placo. Panjo por momento forlasis la maneton de sia flino. Judit subite ekge-74
-
-
-nuis en la koto, antaŭ la krucifikso kaj preĝis jene: ”Je-sueto mia, resanigu mian kompatindan onklon”. Poste ŝi releviĝis kaj rimarkis la du terurajn kotmakulojn sur la neĝblanka urs-pantalono; time ŝi alrigardis panjon. Sed panjo estis okupata; subite io falis en ŝiajn okulojn kaj tiamaniere eta Judit liberiĝis de ĉiuj mallaŭdoj. Krome la onklo resaniĝis kaj li nun ŝatus, se eta Judit preĝus kun simila efiko por la malsana mondo.
+n. urs-vesto, el kiu nur la nigraj okuloj kaj la saĝa vizaĝeto vidiĝis. Mi estis en sufiĉe mizera stato, post opera-cio en malsanulejo. Eta Judit serioze rigardis min, pli serioze, ol kvarjaraj knabinoj kutime rigardas. Tiutempe ŝi estis favoratino de la antaŭurbaj mona˛inoj, kies infanvartejon la knabineto vizitis. Kiam panjo kaj la knabineto forlasis min, ili atingis etan placon. Malfru-vintra tago estis, la brila neĝo transformiĝis al malvarma malpuraĵo. Krucifikso staris ĉe la placo. Panjo por momento forlasis la maneton de sia flino. Judit subite ekgenuis en la koto, antaŭ la krucifikso kaj preĝis jene: ”Je-sueto mia, resanigu mian kompatindan onklon”. Poste ŝi releviĝis kaj rimarkis la du terurajn kotmakulojn sur la neĝblanka urs-pantalono; time ŝi alrigardis panjon. Sed panjo estis okupata; subite io falis en ŝiajn okulojn kaj tiamaniere eta Judit liberiĝis de ĉiuj mallaŭdoj. Krome la onklo resaniĝis kaj li nun ŝatus, se eta Judit preĝus kun simila efiko por la malsana mondo.
 
 Cetere ne kredu, ke Judit ne kutimas ricevi mallaŭdojn. Tiu estus granda eraro. Tiurilate ne nur panjo estas iom tro severa, sed ankaŭ la instruistino. Ili ja ne ĉiam punas, sed okazas ofte tamen, ke oni ricevas maljustan punon. Entute eta Judit havas en si certan ribelemon. La granduloj nur ŝajnigas, ke ili estas tiel saĝaj kaj ne-trom-peblaj. Oni ofte spertas tion demandante ilin pri diversaj problemoj kaj kontraŭdiroj en la mondo; estas tute simplaj demandoj, sed anstataŭ respondi, oni abrupte sendas ŝin por alporti glason da akvo kaj do oni neniam ricevas respondon je tiaj demandoj: ”Panjo, kiu estis mia patrino, kiam vi estis fraŭlino?” Ankaŭ la milito proponas amason da demandoj pri tio, ĉu oni rajtas mortigi la malamikon? Kaj ĉu onklo Paŭlo kaj onklo Petro, kiuj iĝis civitanoj en du malamikaj landoj . . . kiel estas pri ili? Kiu estas malamiko el ili? ĉu tiu estas malamiko, kiu atakas?
 

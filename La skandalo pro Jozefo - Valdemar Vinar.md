@@ -182,10 +182,7 @@ maleolojn li ne indas. Estis ja mi, kiu foje persvadis Potifaron, ke li aĉetu J
 
 Por diri veron, hodiaŭ mi mem aĉ ne plu scias, pro kio mi tiam faris, mi stultulino — verŝajne nur pro troa kompatemo. Laŭ lia febla, senforta staturo ja unuavide evidentis, ke por pena laboro li absolute ne taŭgas. Tia povruleto li aspektis, malgrasa, senpova, etmuskola; liaj nigraj okuloj plenaj de tristeco — kiel frape li kontrastis tiun palan helhaŭtan vizaĝon …
 
-Li mem versimile jam forgesis, mi tamen bone memoras. Potifar jam volis forpeli kaj lin kaj la tutan nomadan vagabondaron — sed en tiu momento mi subite iel ek-13
-
-
-kompatis la hebrean junulon, do mi diris al la edzo, atendu ja, ĉu ekzistas nur penlaboro, eble ni povus lin tamen iamaniere utiligi, ĉu li hazarde ne kapablas ion alian?
+Li mem versimile jam forgesis, mi tamen bone memoras. Potifar jam volis forpeli kaj lin kaj la tutan nomadan vagabondaron — sed en tiu momento mi subite iel ekkompatis la hebrean junulon, do mi diris al la edzo, atendu ja, ĉu ekzistas nur penlaboro, eble ni povus lin tamen iamaniere utiligi, ĉu li hazarde ne kapablas ion alian?
 
 Jes, jes, nepre li kapablas, fervore asertis la negocistoj, tiu ĉi judo scias perfekte klarigi signifon de sonĝoj! Provu nur, sinjorina moŝto, kaj certe vi bonspertos! — Ho, friponoj sagacaj, ili tre bone sciis, ke la sonĝprofetado estas nia tradicia ŝatokupo, ia — mi diru — tutnacia manio, tial ili jesis tiel trorapide.
 
@@ -335,9 +332,7 @@ Tian humiligon mi ne povis ja toleri, mi devis, d e v i s vangofrapi vin kaj bat
 
 Kaj kiam mi volis ankoraŭ reteni vin, vi prefere lasis en miaj manoj vian mantelon kaj kuregis kiel freneza negliĝulo sur la terason.
 
-Kaj — malbena fatalhoro! — tiumomente mi ekrimarkis, ke ĝuste preterpasas mia plej honorinda edza moŝ-
-
-to, tro frue rehejmiĝanta kaj pompe akompanata de aro da siaj elstaraj policanoj avertaspektaj kaj krudmienaj. Ili
+Kaj — malbena fatalhoro! — tiumomente mi ekrimarkis, ke ĝuste preterpasas mia plej honorinda edza moŝto, tro frue rehejmiĝanta kaj pompe akompanata de aro da siaj elstaraj policanoj avertaspektaj kaj krudmienaj. Ili
 
 
 ĉiuj haltis kaj stupide gapis embarasite, ne povante kompreni la skandalozan spektaklon.
@@ -554,9 +549,7 @@ Unue vi ĉiam rakontis al mi enhavon de via pasintnokta sonĝo — kaj finparoli
 
 Malgraŭ ĉio ĉi mi ne kapablas kontraŭkoleri vin. Viaj kuglodika figuro kaj memfida sinteno impresas tiel ko-mike, ke vi estas pli eble mokinda — sed kontraŭflanke eĉ iom kompatinda. Ja neniam vi emas humuri kaj ŝer-ci, senĉese vi ion strebas, klopodas, aktivas kaj fervoras, dum ĉia ĉi via penado celas nenien. Nurnure aĵoj por vi ĉiom valoras, la ecoj neniom. Honoravidulo vi estas, trofiera pri ĉiaspecaj akiraĵoj: pri via altranga ofico, pri la luksega domo, pri bienoj, pri amaso da sklavoj, pri via favoro de l’faraono, pri via alloga edzino — ja eĉ pri mi mem, kiun vi kutimis demonstri al viaj gastoj kiel kuri-ozan sovaĝbeston el ekzota regiono. Mi ĉiam estis por vi io kvazaŭ parolanta papago, kalkulscia ĉevalo aŭ pen-tripova simio.
 
-Jes, pro via animsimpleco vi eĉ ne kapablis kompreni, kiel ĝenaj por ĉiuj invititoj estis tiuj kunvenoj en via domo, kiujn vi sagace nomis ”festenoj de spirito”, ĉar la ĉefa allogaĵo, per kiu vi regalis la kunvenintojn, estis ne bongustajoj rafine preparitaj — kiel kutimas en la egipta mondumo — sed prezentado de miaj tieldiritej sonĝ-
-
-aŭguraj kapabloj. Estadis pli eble histrionaĵoj ol festenoj.
+Jes, pro via animsimpleco vi eĉ ne kapablis kompreni, kiel ĝenaj por ĉiuj invititoj estis tiuj kunvenoj en via domo, kiujn vi sagace nomis ”festenoj de spirito”, ĉar la ĉefa allogaĵo, per kiu vi regalis la kunvenintojn, estis ne bongustajoj rafine preparitaj — kiel kutimas en la egipta mondumo — sed prezentado de miaj tieldiritej sonĝaŭguraj kapabloj. Estadis pli eble histrionaĵoj ol festenoj.
 
 Al la prave surprizitaj gastoj vi ĉiam proponis nur iom da acideta vino abunde akvomiksita, laŭdire por ke ili konservu klaran menson. Damne, mankis nur aldone
 
@@ -579,9 +572,7 @@ fruktoj eskvizitaj. Ege soifante, mi vigle ascendis la terason por preni iom da 
 
 Kvazaŭ hodiaŭ mi revidas tion:
 
-Malbendamne — kia paŝtaĵo por la okuloj dea sensperta, flavbeka virgulo kamparana! ĉu li iam povis ne-
-
-ĝenite rigard-frandi tiom da femina karno harmonie el-starigita sub la diafana vualrobo, kiu kapablas kaŝi preskaŭ nenion? Kaj kio ne videblas, kio nur supozatas, tion skizas nun la ekscitita fantazio proponanta malpudorajn imagojn pri la kaŝitaj intimaĵoj … Kia ĝuego malsobra gvati la ravajn kurboformojn de matura rpo — jen vidaĵo vere unika! Damne, Eternulo, vi fakte ĉion povas, se el nura ripo de nia prapatro vi kapablis elsorĉi tian belegaĵon agace efikan …
+Malbendamne — kia paŝtaĵo por la okuloj dea sensperta, flavbeka virgulo kamparana! ĉu li iam povis neĝenite rigard-frandi tiom da femina karno harmonie el-starigita sub la diafana vualrobo, kiu kapablas kaŝi preskaŭ nenion? Kaj kio ne videblas, kio nur supozatas, tion skizas nun la ekscitita fantazio proponanta malpudorajn imagojn pri la kaŝitaj intimaĵoj … Kia ĝuego malsobra gvati la ravajn kurboformojn de matura rpo — jen vidaĵo vere unika! Damne, Eternulo, vi fakte ĉion povas, se el nura ripo de nia prapatro vi kapablis elsorĉi tian belegaĵon agace efikan …
 
 
 Jes, fascinita mi gapis ne povante turni rigardon for de la incita spektaĵo: jen ja prezentiĝas modelo de esencpu-ra femineco alloge sternita por diboĉa amfestado! … ĉu mi kulpas, ke mia viraĵo subite rigidas kaj emfaze pre-tendas sian naturan rajton? Nemirinde ja!
@@ -613,9 +604,7 @@ Nu, verŝajne baldaŭ vi forgesis, ĉar jam sufiĉe da tempo forpasis depost tia
 
 Enuo, enuo — teda enuo …
 
-Se mi almenaŭ povus klarigadi signifon de miaj propraj sonĝoj — sed estus ja stultaĵo: unue je sonĝaŭgu-rado mi ne kredas — kaj krome, vekiĝinte mi ĉion son-
-
-ĝitan tujsekve forgesas. Tamen — ne ĉion, verdire — unu sonĝon mi memortenas bonege, ĉar tiu fatale influis
+Se mi almenaŭ povus klarigadi signifon de miaj propraj sonĝoj — sed estus ja stultaĵo: unue je sonĝaŭgu-rado mi ne kredas — kaj krome, vekiĝinte mi ĉion sonĝitan tujsekve forgesas. Tamen — ne ĉion, verdire — unu sonĝon mi memortenas bonege, ĉar tiu fatale influis
 
 mian sekvan sintenon. Damne, ĝi procezis ja tiel suges-te, ke eĉ hodiaŭ mi kapablas plej detale reriveli ĝin: Mi baniĝas en vasta maro. Naĝante mi petole ŝvebas
 
@@ -659,9 +648,7 @@ Prenu la fruktojn … ili bongustas — — ĉu ŝi eble jam tiam ….?
 
 Jes, nun mi jam certis, ke nepre ontas la fatala momento, kiam ni restos nur duope solaj kaj poste … dam-ne, mi ne kuraĝis finpensi — —
 
-Tamen kiam tio okazu? ĉu ĉi nokte, ĉu dum la morgaŭa mateniĝo, ĉu post la venonta plenluno? … Tage-
-
-nokte mi atendos. ĉu mi ne brulkonsumiĝos pro la sopirego?
+Tamen kiam tio okazu? ĉu ĉi nokte, ĉu dum la morgaŭa mateniĝo, ĉu post la venonta plenluno? … Tagenokte mi atendos. ĉu mi ne brulkonsumiĝos pro la sopirego?
 
 Sed nelonge daŭris. En unu festotago vespere, sklavino alvenis por al mi mesaĝi urĝan inviton de la mastrino. Jen do mia bonŝanco! Nun okazu, kio okazontas, je ĉio mi jam fajfas — hodiaŭ ŝi devos al mi subiĝi, volupte ŝi devos barakti en mia brakumo kaj plorsingulti pro delico de spontanea, senbrida amorado, kiam ĉiuj sen-soj koncentriĝas al tiu unusola kapturniga travivaĵo unika, kian ŝi kredeble neniam povis sperti ĉeflanke de sia sentaŭga edzaĉo porkograsa..
 
@@ -720,10 +707,7 @@ al la skurĝotenantoj. Kaj tiuj malhaste, senafekte ekas sian malnoblan agadon:
 
 Bato post bato, la skurĝoj trafas la korpon de la ekze-kutato, sur kies nigra haŭto postsigniĝas sangoruĝaj stri-oj. En regula, maŝinsimila ritmo alterne vipas la knabe-goj la dorson, ŝultrojn kaj lumbon de la negro, kies mus-koloza korpo sub ĉiu bato konvulsie skuiĝas. Dekomen-ce li nur ĝemas elprofunde — sed poste, kiam la ritmo de vipado preskaŭ nerimarkeble plirapidiĝas, li komencas daŭre muĝi kvazaŭ vundita besto — la skurĝantoj
 
-bategas nun penplene, iliaj ŝvitkovritaj vizaĝoj sovaĝmienas, iliaj okuloj vidigas sangavidon, iliaj brakmusko-50
-
-
-loj krevminace streĉiĝas, tamen sian kruelan agadon ili ne ĉesigas; tenante nun ambaŭmane siajn vipojn, plenforte ili bategas — sango jam torentas el la ĉifigita haŭto de la negra dorso, kies pecigita karno ne vidiĝas kiel ununura naŭza vundo. Orelŝira vekriado de la tortura-ta sklavo regas nun la tutan spacon kaj certe aŭdeblas larĝvaste tra la libera aero — —
+bategas nun penplene, iliaj ŝvitkovritaj vizaĝoj sovaĝmienas, iliaj okuloj vidigas sangavidon, iliaj brakmuskoloj krevminace streĉiĝas, tamen sian kruelan agadon ili ne ĉesigas; tenante nun ambaŭmane siajn vipojn, plenforte ili bategas — sango jam torentas el la ĉifigita haŭto de la negra dorso, kies pecigita karno ne vidiĝas kiel ununura naŭza vundo. Orelŝira vekriado de la tortura-ta sklavo regas nun la tutan spacon kaj certe aŭdeblas larĝvaste tra la libera aero — —
 
 Ja kie vi restadas, Eternulo, ke vi mem ne aŭdas? ĉu vi eble ne komprenas negran lingvon? Helpkrioj de mor-tontoj ja ne tre diferencas, sendepende de haŭtkoloro ili sonas egale, ties signifon oni ne povas miskompreni. Ja kiel vi ĉi-foje ne aŭdigas vian striktan malpermeson NE
 
@@ -868,9 +852,7 @@ inteligentaj sklavoj multoble superas la oferton. Kredeble estas nur maldaŭra m
 
 Sed — ĉu vi opinias, ke vin mi kapablus kondukigi al foiro kvazaŭ brutaĉon? Neniam, Jozefo, neniam: Vin mi devas utiligi pli prudente. Sciu, Jozefo: mi d o n a c o s vin! Jes, mi donacos — Kaj ĉu vi emas divenprovi, al kiu?
 
-Vi ne divenus, kamarado … Al nia Plej Serena Faraona Moŝto mem mi donacos vin! Memkomprene sen pretendi ian ajn rekompencon. Mian denaturan grandani-
-
-mecon vi konas ja, ĉar vi mem sufiĉe spertis ĝin. Neniam oni avaru, precipe en rilato al la estroj. Cetere mi enkalkulas, ke nia afabla suvereno degnos vidigi sian bonvolan favoron al mia nenielsignifa persono per taŭga maniero laŭ sia plej saĝa bontrovo.
+Vi ne divenus, kamarado … Al nia Plej Serena Faraona Moŝto mem mi donacos vin! Memkomprene sen pretendi ian ajn rekompencon. Mian denaturan grandanimecon vi konas ja, ĉar vi mem sufiĉe spertis ĝin. Neniam oni avaru, precipe en rilato al la estroj. Cetere mi enkalkulas, ke nia afabla suvereno degnos vidigi sian bonvolan favoron al mia nenielsignifa persono per taŭga maniero laŭ sia plej saĝa bontrovo.
 
 Nia superulo eĉ jam scias pri vi, Jozefo — vi miras, ĉu?
 

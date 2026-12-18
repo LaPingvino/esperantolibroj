@@ -896,8 +896,6 @@ ne povis paroli aŭ fari ion ajn alian ol firme teni sian
 seĝon dum la tuta reveturo al la Smeralda Urbo.
 
 
-ĈAPITRO
-
 Loĝanta en la palaco de
 
 O z m a t i u t e m p e e s t i s
@@ -1419,8 +1417,6 @@ ilin per la fadenoj, ili sukcesis eskapi kaj grimpi al la
 supro de la monteto.
 
 
-ĈAPITRO
-
 D e l a s u p r o d e l a
 
 m o n t e t o O z m a k a j
@@ -1579,8 +1575,6 @@ ridetis kaj gestis adiaŭe al ili per siaj manoj dum
 
 denove ili flosis en la nebulon kaj malaperis.
 
-
-ĈAPITRO
 
 “Nu,” diris Doroteo
 
@@ -1842,8 +1836,6 @@ en siajn molajn litojn kaj endormiĝis preskaŭ tuj
 
 kiam iliaj kapoj tuŝis la kapkusenojn.
 
-
-ĈAPITRO
 
 L a p l a t a m o n t o
 
@@ -2233,8 +2225,6 @@ hakilojn portatajn en iliaj metalaj zonoj. Ili surportis
 
 nek ĉapelojn nek ornamaĵojn.
 
-
-ĈAPITRO
 
 K i a m i l i v i d i s k e l a
 
@@ -2779,8 +2769,6 @@ La Ple-diko turnis sin al kie antaŭe staris Ozma kaj
 Doroteo sed ili jam malaperis!
 
 
-ĈAPITRO
-
 Ozma, trovinte ke estas
 
 senutile argumenti kun la
@@ -3006,8 +2994,6 @@ Insulon. Mi supozas ke la Premloj estas en tiu granda
 
 vitra palaco, sed ni ne povas atingi ilin.”
 
-
-ĈAPITRO
 
 P r i n c i n o
 
@@ -3460,8 +3446,6 @@ Reĝino Ku-i-o, kies vizaĝo estis turnita alidirekten tiel
 
 ke ŝi ne vidis la malaproban rigardon.
 
-
-ĈAPITRO
 
 Lordino Aŭreks gvidis
 
@@ -3917,8 +3901,6 @@ la Platkapuloj vere atakos la Premlojn de la Magia
 Insulo.
 
 
-ĈAPITRO
-
 Kiam noktiĝis la tuta
 
 interno de la Granda
@@ -4247,8 +4229,6 @@ la Reĝino povis ĵeti la ŝnuron li kaptis kupran ujon kaj
 ĵetis ĝian enhavon rekte sur ŝian vizaĝon!
 
 
-ĈAPITRO
-
 Reĝino Ku-i-o lasis fali
 
 la ŝnuron, ŝanceliĝis kaj
@@ -4435,8 +4415,6 @@ Porko hazarde estas mia edzino, kaj eĉ se ŝi ne estus
 
 el oro mi certas ke ŝi estus tro malmola por manĝo.”
 
-
-ĈAPITRO
 
 Kiam la Platkapuloj
 
@@ -4990,8 +4968,6 @@ perdis sian kuraĝon.
 fari, Ozma, do mi intencas reiri kaj denove rigardadi.”
 
 
-ĈAPITRO
-
 Glinda la Bona, en sia
 
 palaco en la Lando de la
@@ -5244,8 +5220,6 @@ jam estis en la Smeralda Urbo aŭ proksime al ĝi, do
 
 saman vesperon.
 
-
-ĈAPITRO
 
 Neniu Reganto iam
 
@@ -5641,8 +5615,6 @@ ni planos foriri el la Smeralda Urbo morgaŭ je la
 
 sunleviĝo.”
 
-
-ĈAPITRO
 
 Betinjo kaj Trot, kiam
 
@@ -6130,8 +6102,6 @@ malpermesas ke vi denove perdiĝu.”
 denove perdiĝos; sed ankaŭ *ĉifoje* ne kulpis mi.”
 
 
-ĈAPITRO
-
 Mi devas nun informi
 
 vin pri kio okazis al Ervik
@@ -6470,8 +6440,6 @@ demandis:
 
 “Nun kion?”
 
-
-ĈAPITRO
 
 Kiam Glinda la Bona
 
@@ -6983,8 +6951,6 @@ ili bone konis la potencon de la Sorĉistino.
 
 Glinda.”
 
-
-ĈAPITRO
 
 Nun ni reiru al Ervik la
 
@@ -7580,8 +7546,6 @@ transformo, la Yukuhuo ne efektivigus ĝin, tamen li
 tre lerte sugestis ke ili fariĝu Adeptoj de Magio.
 
 
-ĈAPITRO
-
 Post la manĝo, Rira
 
 manĝigis siajn bestojn,
@@ -7994,8 +7958,6 @@ Ili promesis obei ŝian volon ke ili neniam revenu al
 
 ŝia dometo, kaj post tio, adiaŭante, ili foriris.
 
-
-ĈAPITRO
 
 G l i n d a l a B o n a ,
 
@@ -8450,8 +8412,6 @@ Gracie riverencante la Sorĉisto kondukis la tri
 vizitantojn antaŭ Glindan la Bonan.
 
 
-ĈAPITRO
-
 La Sorĉistino suprenrigardis de sia laboro kiam
 
 la tri knabinoj eniris, kaj
@@ -8790,8 +8750,6 @@ kaj kara malgranda Doroteo ankoraŭ estas enfermitaj
 en la Granda Kupolo de la Subakvigita Insulo.
 
 
-ĈAPITRO
-
 Tu j p o s t l a m a t e n -
 
 manĝo, la sekvan tagon,
@@ -9106,8 +9064,6 @@ al speciala ĉambro en kiu Ku-i-o gardis siajn magiilojn
 
 kaj faris ĉiujn siajn sorĉartojn.
 
-
-ĈAPITRO
 
 M u l t a j i n t e r e s a ĵ o j
 
@@ -9445,8 +9401,6 @@ Trans la akvo, sur la bordo de la lago, la
 
 Miksĉifona Knabino gestadis bonvenige.
 
-
-ĈAPITRO
 
 K o m p r e n e b l e ĉ i u j
 

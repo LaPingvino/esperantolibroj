@@ -328,9 +328,7 @@ ligo, al kies inciatintoj li skribis jenon:
 
 ”Laŭ miaj konvj mi ne povas ligi min kun la celado kaj idealoj de speciala gento aŭ religio.
 
-Mi estas profunde konvinkita, ke ĉiu nacionalismo prezentas por la homaro nur plej grandan malfeliĉon, kaj ke la celado de ĉiuj homoj devus esti krei harmonian homaron. Es-
-
-tas vero, ke la nacionalismo de gentoj premataj — kiel nature sindefenda reago — estas multe pli pardoninda ol la nacionalismo de gentoj premantaj, sed se la nacionalismo de fortuloj estas nenobla, la nacionalismo de malfortuloj estas ne-prudenta… mi volas labori nur por interhoma justeco absoluta”.1
+Mi estas profunde konvinkita, ke ĉiu nacionalismo prezentas por la homaro nur plej grandan malfeliĉon, kaj ke la celado de ĉiuj homoj devus esti krei harmonian homaron. Estas vero, ke la nacionalismo de gentoj premataj — kiel nature sindefenda reago — estas multe pli pardoninda ol la nacionalismo de gentoj premantaj, sed se la nacionalismo de fortuloj estas nenobla, la nacionalismo de malfortuloj estas ne-prudenta… mi volas labori nur por interhoma justeco absoluta”.1
 
 Li volis kredi ke ”per tio mi alportos al mia malfeliĉa gento multe pli da bono, ol per celado nacionalisma”.
 

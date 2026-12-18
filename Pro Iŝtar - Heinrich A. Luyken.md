@@ -21,9 +21,7 @@ matena krepusko en la vasta altplataĵo de la nordorienta parto de Arabujo, nomi
 
 ĝuis la plej profundan ripozon, ĝis la suno vekos ĝin al nova, ĝoja aktiveco.
 
-Tamen ne mankis signo de homa vivo. Sur malgranda altaĵo vidiĝis neforta ardo de estingiĝonta fajro, kiu ĵetis rubenoruĝan lumon sur altkreskan, senmovan figuron de viro, staranta kelke da paŝoj for de ĝi. Se facila venteto okaze ne flirtigus la randaĵon de lia baŝ-
-
-likosimila kapovesto, oni pensus, ke ĝi estas senviva statuo. La viro, kiu estis vestita per longa mantelo el ŝafofelo, peze apogis sin per ambaŭ manoj sur longa, per tufo ornamita lanco, tenante la kapon kaj la ŝultrojn iom klinitaj antaŭen. La lumo de la mortanta fajro vidigis el inter la randoj de la kapuĉo vizaĝon kun bruna barbo.
+Tamen ne mankis signo de homa vivo. Sur malgranda altaĵo vidiĝis neforta ardo de estingiĝonta fajro, kiu ĵetis rubenoruĝan lumon sur altkreskan, senmovan figuron de viro, staranta kelke da paŝoj for de ĝi. Se facila venteto okaze ne flirtigus la randaĵon de lia baŝlikosimila kapovesto, oni pensus, ke ĝi estas senviva statuo. La viro, kiu estis vestita per longa mantelo el ŝafofelo, peze apogis sin per ambaŭ manoj sur longa, per tufo ornamita lanco, tenante la kapon kaj la ŝultrojn iom klinitaj antaŭen. La lumo de la mortanta fajro vidigis el inter la randoj de la kapuĉo vizaĝon kun bruna barbo.
 
 Profunda enpenseco kaj malĝojo sin pentris sur tiu vizaĝo, kaj liaj malhelaj okuloj reve rigardis en la mallumon de apuda valeto. Steloj post steloj, en sia majesta, silenta irado malleviĝis en la okcidento, kaj malaperis trans neklare siluetita horizonto.
 
@@ -580,9 +578,7 @@ La kvar vojaĝantoj el la lando de la Nilo ankaŭ haltis momenton, kaj gravamien
 Por atingi la tendon de Ijob la vojaĝantoj devis trapasi la tutan urbon. La fremduloj ĉirkaŭrigardis kun granda intereso, komparan-te la aspekton de ĉio vidata kun similaj objektoj en sia propra lando. Ili estis por la vulgaruloj de la loko ne malpli grandaj interesaĵoj, ĉar nur malmultaj fremdlandaj vojaĝantoj maltrankviligis ĝian dor-meman serenecon. Preterpasinte aron da dometoj de malriĉuloj, la fremduloj ekvidis en kelka malproksimeco, sur altaĵeto, rimarkinde belan palacon, ne grandan, sed konstruitan, kun parada malŝpa-remo, el multekostaj materialoj. Larĝaj ŝtuparoj kaj terasoj alterne kondukis al kolonejo, ĉirkaŭanta parton de la domego. La glataj,
 
 
-poluritaj kolonoj kun riĉe ornamitaj kapiteloj kaj altaj frisoj estis el kalkŝtono, kaj montris influon de Egipta ar˛itekturo, dum la masiveco de la ĉefa konstruaĵo mem vidigis laboraĵon de Babela konstruisto. Tute glata, flanka muro sen pordo aŭ fenestroj, kiu sin prezentis al la vojaĝantoj, estis konstruita el kolorigitaj kaj brile emajlitaj brikegoj. Diversaj koloroj estis harmonie aranĝitaj laŭ longaj vicoj. La surbiranta suno moderigis kaj moligis la diverskolore-con de la muro, origante la pli helajn nuancojn, kaj lumigante la pli malhelajn. La sama sunlumo dolĉe rozkolorigis la blankecajn kalkŝ-
-
-tonojn, kaj donis al la tuta konstruaĵo magian, majestan aspekton.
+poluritaj kolonoj kun riĉe ornamitaj kapiteloj kaj altaj frisoj estis el kalkŝtono, kaj montris influon de Egipta ar˛itekturo, dum la masiveco de la ĉefa konstruaĵo mem vidigis laboraĵon de Babela konstruisto. Tute glata, flanka muro sen pordo aŭ fenestroj, kiu sin prezentis al la vojaĝantoj, estis konstruita el kolorigitaj kaj brile emajlitaj brikegoj. Diversaj koloroj estis harmonie aranĝitaj laŭ longaj vicoj. La surbiranta suno moderigis kaj moligis la diverskolore-con de la muro, origante la pli helajn nuancojn, kaj lumigante la pli malhelajn. La sama sunlumo dolĉe rozkolorigis la blankecajn kalkŝtonojn, kaj donis al la tuta konstruaĵo magian, majestan aspekton.
 
 Hamul ekbridis sian kamelon, kaj kun silenta admiro rigardis la okulfrapan vidaĵon. Post kelke da momentoj li diris:
 
@@ -853,9 +849,7 @@ Omar kaj Ijob esprimis koran dankon kaj ŝaton, kaj la Egiptujanoj aprobis ilin 
 
 Ajla kondukis la vizitantojn unue tra la maldekstra koridoro,
 
-montrante al ili, unu post alia, dekkelke da belegaj ĉambroj, bonguste ornamitaj, sed enhavantaj nur malmultajn meblojn. La plimulto el ili estis longaj, mallarĝaj ĉambroj, apartigitaj per dikaj muroj. Ili estis are aranĝitaj; kaj ĉiu areto havis unu pordon, komuniki-
-
-ĝantan kun la centra koridoro. Konjekteble ĉiu areto da ĉambroj havis apartan celon, jen por loĝigi vizitantojn, jen por kunvenoj ktp.
+montrante al ili, unu post alia, dekkelke da belegaj ĉambroj, bonguste ornamitaj, sed enhavantaj nur malmultajn meblojn. La plimulto el ili estis longaj, mallarĝaj ĉambroj, apartigitaj per dikaj muroj. Ili estis are aranĝitaj; kaj ĉiu areto havis unu pordon, komunikiĝantan kun la centra koridoro. Konjekteble ĉiu areto da ĉambroj havis apartan celon, jen por loĝigi vizitantojn, jen por kunvenoj ktp.
 
 Nur malmultaj ĉambroj havis fenestrojn, aŭ pli ĝuste, mallarĝajn malfermaĵojn por ventolado. ĉe aliaj la plafono estis subtenata de sufiĉe densaj vicoj da mallongaj kolonoj, starantaj sur la eksteraj muroj, kvazaŭ balustrado.
 
@@ -1316,9 +1310,7 @@ Ajla estis certa, ke la sigelo estis sendifekta, kiam ŝi reekbruligis la lampon
 
 Ajla sidiĝis en la seĝo de Zalmuna por ordigi al si la pensojn, kaj esplori tiun misteran aferon. ŝi preterpasigis antaŭ ŝiaj internaj okuloj ĉiujn personojn, kiuj, kiom ŝi sciis, povus sin interesi, ĝis tia grado, pri la korespondado, al kiu la ŝtelitaj cilindroj rilatis. — ĉu Ijob?
 
-Omar? Ne. Ili havis eĉ ne la plej malgrandan suspekton, kiam ili vizitis la domon la antaŭan tagon. Tro bone ŝi konis ambaŭ virojn kun ilia travidebla simpleco kaj honesteco. Ili ne povis agi tiel hipokrite. ĉu iuj malicaj, intrigemaj pastroj: Gamil-Sin, Ilu-Bur, Ri-is-Vul, A-bil-Sin? — Ne tre kredeble; ĉar ili malutilus al siaj apartaj aferoj tiom, kiom al la partio, al kiu Zalmuna apartenas. ĉu iu venĝema malamiko de Mag-Mada? Ankoraŭ malpli imageble. ĉu ali-
-
-flanke Nupta fariĝis perfidulino? Ridinda ideo! Nupta jam donis tro
+Omar? Ne. Ili havis eĉ ne la plej malgrandan suspekton, kiam ili vizitis la domon la antaŭan tagon. Tro bone ŝi konis ambaŭ virojn kun ilia travidebla simpleco kaj honesteco. Ili ne povis agi tiel hipokrite. ĉu iuj malicaj, intrigemaj pastroj: Gamil-Sin, Ilu-Bur, Ri-is-Vul, A-bil-Sin? — Ne tre kredeble; ĉar ili malutilus al siaj apartaj aferoj tiom, kiom al la partio, al kiu Zalmuna apartenas. ĉu iu venĝema malamiko de Mag-Mada? Ankoraŭ malpli imageble. ĉu aliflanke Nupta fariĝis perfidulino? Ridinda ideo! Nupta jam donis tro
 
 
 multe da pruvoj pri absoluta fideleco en provaj cirkonstancoj. Aŭ ĉu tio estas ia sekreta, ruza plano de Zalmuna mem?
@@ -1665,9 +1657,7 @@ kion mi diras: Mi, Benoe, protektos per mia vivo tiun sendefendan knabinon. Ve a
 
 Dirinte tion, li saltis sur la ĉevalon, kaj galope rajdis post la knabino kaj ŝia eskorto, kiuj jam delonge malaperis el lia vido. La disputo kun la ribelantoj jam okupis multe pli longan tempon, ol li intencis forpasigi super ĝi.
 
-Intertempe Adaha akcelis la iradon de sia rajdobesto, esperanti trafi iujn konfidindajn homojn, kies protekton ŝi povos alvoki kontraŭ la du junaj rabistoj, rajdantaj post ŝi. La suno jam malaperis, postlasante sangoruĝan, kiel fornego ardantan horizonton. Kelke da disaj, lanosimilaj nubetoj en la okcidento, kiujn la subiranta taglumiganto estis pentrinde koloriginta per ĉiuj rozaj kaj sukcenaj nuancoj, nun komencis alpreni grizan aspekton. Sed Adaha, ordina-
-
-re impresebla de naturbelaĵoj, preskaŭ ne atentis la grandiozan ko-lorspektaklon; ŝiaj okuloj sopire travagadis la ebenan landon por serĉi signaĵon de homa loĝejo. Fine ŝi ekvidis kun ĝojo, malproksime, la unuajn antaŭurbajn tendojn de Ur, kaj samtempe maljunan
+Intertempe Adaha akcelis la iradon de sia rajdobesto, esperanti trafi iujn konfidindajn homojn, kies protekton ŝi povos alvoki kontraŭ la du junaj rabistoj, rajdantaj post ŝi. La suno jam malaperis, postlasante sangoruĝan, kiel fornego ardantan horizonton. Kelke da disaj, lanosimilaj nubetoj en la okcidento, kiujn la subiranta taglumiganto estis pentrinde koloriginta per ĉiuj rozaj kaj sukcenaj nuancoj, nun komencis alpreni grizan aspekton. Sed Adaha, ordinare impresebla de naturbelaĵoj, preskaŭ ne atentis la grandiozan ko-lorspektaklon; ŝiaj okuloj sopire travagadis la ebenan landon por serĉi signaĵon de homa loĝejo. Fine ŝi ekvidis kun ĝojo, malproksime, la unuajn antaŭurbajn tendojn de Ur, kaj samtempe maljunan
 
 viron, elvenantan el apuda arbaro. Li portis sur la ŝultro malgrandan faskon da sekaj vergoj, kaj peze sin apogis sur ŝafistan bastonegon. Tuj Adaha alproksimiĝis al la viro, kaj, kuraĝigite de lia bonkora aspekto, ĝentile demandis lin, ĉu en lia tendo aŭ en najbara loĝejo ŝi povos trovi dumnoktan ŝirmon kaj protekton kontraŭ du ŝin sekvantaj rabistoj. La maljunulo haltis, deprenis sian faskon, kaj kun miro rigardis la junan virinon, ŝian neordinare belan azenon kaj la du virojn, kiuj intertempe ankaŭ haltigis siajn ĉevalojn.
 
@@ -1809,9 +1799,7 @@ Antaŭ ol Adaha povis pripensi pluan argumenton, ili rimarkis
 
 kolonon de fumo, leviĝantan malantaŭ herbokovrita altaĵeto, kaj, momenton poste, aŭdis gajan ridadon, venantan el la sama direkto. Ili trafis malgrandan karavanon, konsistantan el dudeko da viroj kaj virinoj, kiuj en tiu momento komencis fari aranĝojn por dumnokta loĝo en oportuna valeto. Laŭ aspekto la homoj estis bonhavaj kaj ĝentilaj, kaj ili tuj akceptis la alvenantojn kun afableco kaj bonhumoro; kelkaj el ili eĉ kun tumulta gajeco. Poste Adaha kaj Benoe sciiĝis, ke la karavano konsistis el tri aroj, nome, kelke da pastroj kaj hierodulinoj; dekkelke da pleje junaj sinjoroj kaj sinjorinoj el Eridu; kaj, fine tri korteganoj de la reĝa palaco en Babel; ĉiuj kune vojaĝantaj al la ĉefurbo. La unua aro volis partopreni grandan religian feston; kaj la dua iris, por ĉeesti edziĝan festenon en la palaco de reĝa oficisto, kaj por sin amuzi en la gaja urbego.
 
-Adaha komence sentis sin trankviligita kaj feliĉa pro tiu ŝajne bonŝanca renkonto, sed baldaŭ poste ŝi maldolĉe ĉagreniĝis. Frivola kaj ofte malkonvena konduto de la tuta Eriduanaro ĉirkaŭ la tendara fajro, kaj preskaŭ cinika amindumado al ŝi de du viroj naŭzis ŝin. ĉi tiu lasta malagrablaĵo estus evitigita al ŝi, se ŝi ne estus sin retirinta de la kunuleco de Benoe, kiam ajn oportuna okazo sin prezentis. Benoe observadis tion kun tre diversaj sentoj. Krom kreskanta kolerego pro la konduto de la du altrudiĝemaj viroj, kiu ĉiumomente minacis eksplodigi lin, du sentoj pleje lin regis: ĉagreno, kaŭze de la peno de Adaha eviti lin, kaj profunda raviteco pro ŝia natura nobleco kaj ŝia korpureco, kiujn akra kontrasto kun la aliaj virinoj tre klare elmontris. Neniam antaŭe li vidis knabinon, tiel altaniman, tiel nature virtan, kiel estis tiu belega junulino el la lando Uc. ŝi estis por li revelacio, okulmalfermo. La virinoj kaj eĉ la junulinoj de lia konataro difektiĝis de malvirtoj; kaj korpurecon malmultaj atendis, aŭ ŝajne deziris. Lia amo al Adaha ankoraŭ pliprofundi-
-
-ĝis; kaj li sentis strangan sopiron, forkuri de la vivo, laŭ kiu li ĝis nun iradis; for de la malvirtoj de sia propra lando, kaj ekloĝi en la lando, kiu posedas tiajn homojn, kiel tian perlan knabinon kaj ŝian sinjoron, kiu povis inspiri al ŝi tian eksterordinaran fidelecon.
+Adaha komence sentis sin trankviligita kaj feliĉa pro tiu ŝajne bonŝanca renkonto, sed baldaŭ poste ŝi maldolĉe ĉagreniĝis. Frivola kaj ofte malkonvena konduto de la tuta Eriduanaro ĉirkaŭ la tendara fajro, kaj preskaŭ cinika amindumado al ŝi de du viroj naŭzis ŝin. ĉi tiu lasta malagrablaĵo estus evitigita al ŝi, se ŝi ne estus sin retirinta de la kunuleco de Benoe, kiam ajn oportuna okazo sin prezentis. Benoe observadis tion kun tre diversaj sentoj. Krom kreskanta kolerego pro la konduto de la du altrudiĝemaj viroj, kiu ĉiumomente minacis eksplodigi lin, du sentoj pleje lin regis: ĉagreno, kaŭze de la peno de Adaha eviti lin, kaj profunda raviteco pro ŝia natura nobleco kaj ŝia korpureco, kiujn akra kontrasto kun la aliaj virinoj tre klare elmontris. Neniam antaŭe li vidis knabinon, tiel altaniman, tiel nature virtan, kiel estis tiu belega junulino el la lando Uc. ŝi estis por li revelacio, okulmalfermo. La virinoj kaj eĉ la junulinoj de lia konataro difektiĝis de malvirtoj; kaj korpurecon malmultaj atendis, aŭ ŝajne deziris. Lia amo al Adaha ankoraŭ pliprofundiĝis; kaj li sentis strangan sopiron, forkuri de la vivo, laŭ kiu li ĝis nun iradis; for de la malvirtoj de sia propra lando, kaj ekloĝi en la lando, kiu posedas tiajn homojn, kiel tian perlan knabinon kaj ŝian sinjoron, kiu povis inspiri al ŝi tian eksterordinaran fidelecon.
 
 Kiam ĉiuj retiriĝis en la tendojn, krom du gardantoj apud la tendara fajro, Benoe envolvis sin en mantelon, kaj kuŝiĝis transe antaŭ
 
@@ -2033,9 +2021,7 @@ Ridetante, Zalmuna respondis: — Nu, oni priparolas ja siajn intimajn amikojn a
 
 Omar rigardis kun miro kaj maltrankvilo la virinon, starantan
 
-antaŭ li. ŝi surhavis longan, neĝeblankan kostumon kun mallarĝa skarlata bordero kaj zono de la sama koloro. Sur la ĉebrustaĵo vidiĝis skarlata, surbrodita figuro de fluganta kolombo — sankta emblemo de la diino Iŝtar. Zalmuna dolĉe ridetis, kaj laŭ ŝajno, sen-
-
-ĝene.
+antaŭ li. ŝi surhavis longan, neĝeblankan kostumon kun mallarĝa skarlata bordero kaj zono de la sama koloro. Sur la ĉebrustaĵo vidiĝis skarlata, surbrodita figuro de fluganta kolombo — sankta emblemo de la diino Iŝtar. Zalmuna dolĉe ridetis, kaj laŭ ŝajno, senĝene.
 
 — Mi portas ĉi tiun veston, — ŝi respondis, — por kontentigi la reĝinon, kiu petis min ĉeesti gravan, religian ceremonion, nome, adeptigon de ŝia amata filo, Ilu-Zat. La reĝino estas la plej klera kaj la plej altanima virino el ĉiuj virinoj, kiujn mi konas; kaj ni harmonias unu kun la alia rilate al multaj aspiroj de la animo. ŝi honoras min per intima amikeco.
 
@@ -2353,9 +2339,7 @@ Tiam sekvis konciza rakonto pri la okazintaĵoj en Betra˛ kaj pri
 
 — ĉu vi pensas, Lemuel, ke mi agis malbone aŭ malsaĝe, postrestante ĉe la vundita viro?
 
-— Tute ne, — respondis Lemuel emfaze, — via devo estis postresti kaj fidi al la Eternulo, ke Li superregos la sekvojn. Efektive jam montriĝis, ke Li tion faris. Se vi estus foririnta kune kun la voja-
-
-ĝantoj el Eridu, mi ne estus trafinta vin, kaj eble la senditoj de Ajla atingus vin antaŭ via alveno en Babel. En tio mi klare vidas la manon de la ĉionscianto. Sed ni jam perdis altvaloran tempon, kaj ni devas tuj daŭrigi la vojaĝon.
+— Tute ne, — respondis Lemuel emfaze, — via devo estis postresti kaj fidi al la Eternulo, ke Li superregos la sekvojn. Efektive jam montriĝis, ke Li tion faris. Se vi estus foririnta kune kun la vojaĝantoj el Eridu, mi ne estus trafinta vin, kaj eble la senditoj de Ajla atingus vin antaŭ via alveno en Babel. En tio mi klare vidas la manon de la ĉionscianto. Sed ni jam perdis altvaloran tempon, kaj ni devas tuj daŭrigi la vojaĝon.
 
 — Sed, kio okazos al Benoe?
 
@@ -2386,9 +2370,7 @@ momento diris:
 
 — Via aflikto trovas kunsenton en mia koro; kaj dankeco al vi tre malfaciligas al mi la taskon pligrandigi vian ĉagrenon. Vi ne konas la cirkonstancojn. Vi ne komprenus ilin. Sed, kredu min, estas nepre konsilinde por vi elpeli el via memoro ĉi tiun aventuron. i estu por vi sonĝo, bela en la komenco, sed maldolĉa en la fino; ĝi estu sonĝo, el kiu vi vekiĝas pli saĝa kaj pli nobla, ol vi estis antaŭe.
 
-— Kiel mi povus forgesi? — rediris Benoe. — Mia animo nedisigeble alforĝiĝis al la animo de la knabino. Blindiĝinto ne povas forgesi la sunlumon; nek mi, en mallumo de malespero, la sunan esta-
-
-ĵon, kiu foje lumigis mian animon. Adaha, parolu! ĉu krueleco povas ekzisti en koro, kiu elrigardas el tiaj okuloj?
+— Kiel mi povus forgesi? — rediris Benoe. — Mia animo nedisigeble alforĝiĝis al la animo de la knabino. Blindiĝinto ne povas forgesi la sunlumon; nek mi, en mallumo de malespero, la sunan estaĵon, kiu foje lumigis mian animon. Adaha, parolu! ĉu krueleco povas ekzisti en koro, kiu elrigardas el tiaj okuloj?
 
 Inter plorĝemoj la knabino balbutis: — Ne povas esti, Benoe. Mia bonkora zorganto estas prava. Mi devas lasi lin gvidi min per sia saĝa konsilo.
 
@@ -2455,10 +2437,7 @@ Li foriris, kaj post kelke da minutoj revenis, kaj diris:
 
 — Nehemo, mia filo, kaj du servistoj ekforiros post nelonge kun duo da kvietaj azenoj kaj komforta portilo. Ni volonte prenos sur nin la zorgon pri Benoe. Ni ja konas lin kaj lian bandon — je nia malĝojo.
 
-Longe ankoraŭ la amikoj priparolis la situacion, en kiu ili sin trovis, kaj la eventualan agadon de la Babela pastraro. Se ne estus deci-dite, ke Benoe ekloĝos en la domo de Kedar, Adaha ne povus trovi en tiu tempo pli oportunan kaj sendanĝeran rifuĝejon, ol la izolan bienon de la bonkora gentestro. Sed, ĉar la cirkonstancoj tion elbaris, Lemuel decidiĝis serĉi loĝejon por Adaha en la domo de aliaj fideluloj, nome ŝalmana, filino de lia servisto Hagaj, kaj ŝia sindonema edzo, Peor. Ili estis humilaj terkulturistoj apud negranda vilaĝo, nomita Ilajim, kvin ĝis ses mejlojn nordoriente de Babel. De tie li volis ekkomunikiĝi kun Omar, kaj aranĝi renkonton kun li, kaj renkonton inter li kaj Adaha. Li volis, ke Adaha proprabuŝe rakontu al sia sinjoro, kion ŝi faris kaj suferis pro li. Tio, li pensis, estas deca justaĵo por la altanima knabino; kaj ekkono de tia pura sinoferema amo, kian ŝi alportis al Omar, estos, li esperis, la plej bonefika kon-144
-
-
-traŭilo kontraŭ la pasio, kiun inspiris al li tiu bela sorĉistino, Zalmuna.
+Longe ankoraŭ la amikoj priparolis la situacion, en kiu ili sin trovis, kaj la eventualan agadon de la Babela pastraro. Se ne estus deci-dite, ke Benoe ekloĝos en la domo de Kedar, Adaha ne povus trovi en tiu tempo pli oportunan kaj sendanĝeran rifuĝejon, ol la izolan bienon de la bonkora gentestro. Sed, ĉar la cirkonstancoj tion elbaris, Lemuel decidiĝis serĉi loĝejon por Adaha en la domo de aliaj fideluloj, nome ŝalmana, filino de lia servisto Hagaj, kaj ŝia sindonema edzo, Peor. Ili estis humilaj terkulturistoj apud negranda vilaĝo, nomita Ilajim, kvin ĝis ses mejlojn nordoriente de Babel. De tie li volis ekkomunikiĝi kun Omar, kaj aranĝi renkonton kun li, kaj renkonton inter li kaj Adaha. Li volis, ke Adaha proprabuŝe rakontu al sia sinjoro, kion ŝi faris kaj suferis pro li. Tio, li pensis, estas deca justaĵo por la altanima knabino; kaj ekkono de tia pura sinoferema amo, kian ŝi alportis al Omar, estos, li esperis, la plej bonefika kontraŭilo kontraŭ la pasio, kiun inspiris al li tiu bela sorĉistino, Zalmuna.
 
 Kedar proponis iri mem al Babel kiel eble plej frue en la venon-ta mateno kaj transdoni al Omar ian komunikon, kiun Lemuel deziros sendi. ĉi tiu tre volonte akceptis la proponon de la amiko, sed serioze avertis lin esti treege singarda:
 
@@ -2601,9 +2580,7 @@ Uzibitum turnis al ŝi la vizaĝon, kaj iom malafable respondis: —
 
 Ni jam scias pri ĝi.
 
-La heredaj pastroj, ne salutante ŝin, rigardis ŝin kun preskaŭ ne-kaŝita malplezuro. ĉi tiu malfervora akcepto tre surprizis kaj konfuzis Zalmunan. ĉiam antaŭe la ĉefpastroj traktis ŝin kun aparta kaj ŝajne sincera respekto kaj nepridubebla bonkoreco. Ilu-ulba ofte eĉ kun plaĉivolemo, kiun ŝi malŝatis. Tiun nokton neniu el la trio levi-
-
-ĝis por saluti ŝin kaj proponi al ŝi seĝon; almenaŭ ne tuj. Diversaj sentoj trakuris la kapon de Zalmuna: Surprizo kaj suspekto pri ies perfideco kontraŭ ŝi; flama indigno pro la nekutima malĝentileco de la viroj; kaj antaŭtimo, ke en ĉi tiu kriza afero ŝi ne ricevos la plenkoran simpation kaj la helpon, kiujn ŝi bezonis. Tiu lasta penso igis ŝin agi singarde. Ekvidante tri argilajn cilindretojn, kuŝantajn sur la tablo, ŝi demandis:
+La heredaj pastroj, ne salutante ŝin, rigardis ŝin kun preskaŭ ne-kaŝita malplezuro. ĉi tiu malfervora akcepto tre surprizis kaj konfuzis Zalmunan. ĉiam antaŭe la ĉefpastroj traktis ŝin kun aparta kaj ŝajne sincera respekto kaj nepridubebla bonkoreco. Ilu-ulba ofte eĉ kun plaĉivolemo, kiun ŝi malŝatis. Tiun nokton neniu el la trio leviĝis por saluti ŝin kaj proponi al ŝi seĝon; almenaŭ ne tuj. Diversaj sentoj trakuris la kapon de Zalmuna: Surprizo kaj suspekto pri ies perfideco kontraŭ ŝi; flama indigno pro la nekutima malĝentileco de la viroj; kaj antaŭtimo, ke en ĉi tiu kriza afero ŝi ne ricevos la plenkoran simpation kaj la helpon, kiujn ŝi bezonis. Tiu lasta penso igis ŝin agi singarde. Ekvidante tri argilajn cilindretojn, kuŝantajn sur la tablo, ŝi demandis:
 
 — Kiu sciigis vin?
 
@@ -2717,10 +2694,7 @@ Iom post iom la rapide kreskanta urbego ensorbis preskaŭ la
 
 tutan interspacon inter si kaj la muro de la kolegio. Sed tiel granda estis la respektego al tiu kolegio, ke la manoj de la monavidaj, spekulemaj konstruistoj reteniĝis laŭ reĝa ordono; kaj sufiĉe vasta, libera spaco restis antaŭ la muro. Tamen du tre multuzataj stratoj limtuŝis ĉi tiun liberan spacon ne tre malproksime de la pordego; kaj apuda rivera transirejo ankaŭ kaŭzis, ke la placo antaŭ la kolosaj sanktfiguroj estis dum kelkaj horoj de la tago tre vivoplena. Komercistoj kaj profesiuloj ofte uzis tiun placon kiel renkontejon, kvazaŭ borson.
 
-Varmega tagmeza suno brile lumigis la placon, la sekvantan tagon, kaj vibrigis la aeron super ĝia brika pavimo. Ne multaj homoj preterpasis. ĉi tie kaj tie vidiĝis disaj aretoj da viroj, nevigle inter-159
-
-
-parolantaj, kaj tri aŭ kvar stratvendistoj kun puŝveturiloj aŭ porte-blaj budetoj, dormeme atendantaj okazajn preterpasantojn, al kiuj ili povos proponi siajn fruktojn aŭ bagatelajn komercaĵojn. Maljuna kamparano elvenis el unu el la diritaj ĉefstratoj en la vastan placon antaŭ la pordego, haltis momenton heziteme, kaj ĉirkaŭrigardis.
+Varmega tagmeza suno brile lumigis la placon, la sekvantan tagon, kaj vibrigis la aeron super ĝia brika pavimo. Ne multaj homoj preterpasis. ĉi tie kaj tie vidiĝis disaj aretoj da viroj, nevigle interparolantaj, kaj tri aŭ kvar stratvendistoj kun puŝveturiloj aŭ porte-blaj budetoj, dormeme atendantaj okazajn preterpasantojn, al kiuj ili povos proponi siajn fruktojn aŭ bagatelajn komercaĵojn. Maljuna kamparano elvenis el unu el la diritaj ĉefstratoj en la vastan placon antaŭ la pordego, haltis momenton heziteme, kaj ĉirkaŭrigardis.
 
 Poste li ekiris malrapide en direkto al la enirejo de la kolegio. Videble li estis profunde enpensa. Unu el la stratvendistoj, kadukaspekta maljunulo, staranta apud kaduka puŝveturilo, alparolis lin per unutona, duone plenda, duone almozonpetanta voĉo:
 
@@ -2742,9 +2716,7 @@ sin, kaj rigardis la nun ridetantan kadukulon kun miro. Momenton poste li ekkrii
 
 — ŝ… ŝ, — faris Lemuel, — aŭskultu, Kedar. Ni povas interŝanĝi
 
-nur malmultajn vortojn. Jen mia plano: Volu eniri la pordegon post kvaronkaŝbuo; ne tuj. Petu unu el la pordistoj konduki vin al Sanbalto, unu el la astrologoj. Sciigu al la pordisto, ke vi deziras komuniki al Sanbalto gravan astronomian eltrovon. Hieraŭ nokte mi rimarkis en la stelbildo, nomita ”La Leono“ tre malalte ĉe la tero, steleton, kiun mi tie neniam antaŭe vidis. Sanbalto ne estas en la kolegio, ĉar mi vidis lin eliri antaŭnelonge, rajdantan sur kamelo, kaj ekipita por longa vojaĝo. Oni sendube petos vin reveni poste, kiam tute noktiĝos. ŝajnigu esti unu Dana-ilu el Karkhar apud Iridu, samprovincano kun Sanbalto. Dana-ilu mortis antaŭ kelke da tagoj. En la okazo, se prosperos al vi renkonti Omaron, avertu lin pri la dan-
-
-ĝeroj minacantaj lin de la flanko de la ĉefpastroj. Petegu lin sin savi tuj kiam li povos, ne estigante suspekton. La plej sendanĝera loko estas malpura gastejo, nomita ”La Ankradejo“. i estas loĝejo kaj renkontejo por malnoblaj ŝarĝpramistoj, ŝtelistoj kaj aliaj kanajlaroj.
+nur malmultajn vortojn. Jen mia plano: Volu eniri la pordegon post kvaronkaŝbuo; ne tuj. Petu unu el la pordistoj konduki vin al Sanbalto, unu el la astrologoj. Sciigu al la pordisto, ke vi deziras komuniki al Sanbalto gravan astronomian eltrovon. Hieraŭ nokte mi rimarkis en la stelbildo, nomita ”La Leono“ tre malalte ĉe la tero, steleton, kiun mi tie neniam antaŭe vidis. Sanbalto ne estas en la kolegio, ĉar mi vidis lin eliri antaŭnelonge, rajdantan sur kamelo, kaj ekipita por longa vojaĝo. Oni sendube petos vin reveni poste, kiam tute noktiĝos. ŝajnigu esti unu Dana-ilu el Karkhar apud Iridu, samprovincano kun Sanbalto. Dana-ilu mortis antaŭ kelke da tagoj. En la okazo, se prosperos al vi renkonti Omaron, avertu lin pri la danĝeroj minacantaj lin de la flanko de la ĉefpastroj. Petegu lin sin savi tuj kiam li povos, ne estigante suspekton. La plej sendanĝera loko estas malpura gastejo, nomita ”La Ankradejo“. i estas loĝejo kaj renkontejo por malnoblaj ŝarĝpramistoj, ŝtelistoj kaj aliaj kanajlaroj.
 
 i troviĝas apud la rivero ne malproksime de la malnova kajo. ĉiu suspektindulo en tiu kvartalo povos vin gvidi. Plenuminte vian komision, iru tien. Vi kaj Omar trovos min tie, aŭ mian konfidaton, Hagaj: Min sub alinomo Nanar; Hagajon sub la nomo Gomer. Ne
 
@@ -2804,9 +2776,7 @@ Kedar faris al si vojon tra la amaso da gastoj, kaj aliĝis al siaj amikoj, Lemu
 
 — Kian novaĵon vi alportas, mia bona Kedar? — demandis Lemuel.
 
-— Aŭskultu la raporton de simpla kamparano, kiu simple plenumis sian komision. Sed mi viglis, kiel viro kutiminta al subitaj dan-
-
-ĝeroj en kampoj kaj arbaroj. La gvardianoj ĉe la pordego traesploris min, sed ili trovis nur kamparanan simplecon. Kondukite al oficisto de la instituto, mi ripetis mian rakonton. Kiel vi, ho Lemuel, prave antaŭdiris, li invitis min reveni post noktiĝo; kaj mi reiris.
+— Aŭskultu la raporton de simpla kamparano, kiu simple plenumis sian komision. Sed mi viglis, kiel viro kutiminta al subitaj danĝeroj en kampoj kaj arbaroj. La gvardianoj ĉe la pordego traesploris min, sed ili trovis nur kamparanan simplecon. Kondukite al oficisto de la instituto, mi ripetis mian rakonton. Kiel vi, ho Lemuel, prave antaŭdiris, li invitis min reveni post noktiĝo; kaj mi reiris.
 
 Gamil-Sin kaj dekduo da astrologoj akceptis min tre afable sur la supro de alta temploturo en bela ĝardeno. Oni jam rimarkis vian novan steleton, Lemuel; tamen ili estis tre kontentaj pro mia obser-vemo kaj mia komplezemo, kaj laŭdis min. Gamil-Sin sciigis al mi, ke la subita apero de stelo en tiu stelaro estas treege grava por la horoskopo de Ilu-Zat, la princo. Dum ili tre lerte diskutis pri la nova stelo, mi lokis min apud Omar, kiun mi facile ekkonis per via priskribo, kaj en oportuna momento flustris al li: — Mi portas al vi treege gravan komunikon de Lemuel. — Post iom da tempo ni iris
 
@@ -2853,9 +2823,7 @@ Lemuel respondis: — Neniajn definitivajn; ĉar ni ne sciis, kian rezultaton ha
 Frumatene, morgaŭ, mi denove vendos ”dolĉajn vinberojn kaj freŝajn granatojn“. Per sendito mi petis Dingiron, la revoluciulon, veni sur la placon antaŭ la kolegio, por aĉeti miajn bongustajn komercaĵojn. Mi okaze renkontis lin sur la vojo apud Uruk. Rilate al vi, Kedar, mi konsilas al vi iri hejmen, antaŭ ol tagiĝos. Vi plenumis vian taskon. ĉi tie nun danĝeroj vin minacas.
 
 
-ĉirkaŭ la sama tempo, kiam Omar sin retiris en sian dormoĉambron, kun kapo konfuzita, kaj koro premegita de angoro kaj mem-
-
-riproĉoj, Zalmuna eniris la buduaron de la reĝino. En ŝia pala vizaĝo batalis decidemo kaj maltrankvilo pro la malkaŝo, kiun ŝi volis fari al la reĝa amikino. La reĝino duonkuŝis sur divano inter molaj kusenoj, kaj afable invitis Zalmunan per mangesto, okupi similan sidlokon apude.
+ĉirkaŭ la sama tempo, kiam Omar sin retiris en sian dormoĉambron, kun kapo konfuzita, kaj koro premegita de angoro kaj memriproĉoj, Zalmuna eniris la buduaron de la reĝino. En ŝia pala vizaĝo batalis decidemo kaj maltrankvilo pro la malkaŝo, kiun ŝi volis fari al la reĝa amikino. La reĝino duonkuŝis sur divano inter molaj kusenoj, kaj afable invitis Zalmunan per mangesto, okupi similan sidlokon apude.
 
 — Zir-Nana, — la reĝino diris kunsenteme, — vi aspektas, kvazaŭ vi maldormis tra la tuta nokto. Multajn fojojn hodiaŭ mi rompis al mi la kapon, demandante min, kia estas la novaĵo, kiu tiel subite povis ŝanĝi vian trankvilfeliĉan mienon en aspekton plenan de teruro. Avide mi aŭskultos vian rakonton, kaj volonte mi helpos laŭ mia povo.
 
@@ -3320,9 +3288,7 @@ mezaĝa viro kun impona eksteraĵo. Rekta, iom fiera sinteno; alta, pensema frun
 
 Lemuel leviĝis kaj respondis: — Mia animo estas plena de malĝojo. Hagaj, la plej fidela servisto, kiun iam sinjoro havis; Hagaj, kiu estis por mi amata frato, jam ne vivas. Post trankvila pripenso li oferis sian vivon por savi mian, por plifaciligi al mi la plenumadon de miaj planoj. Li donis al Zalmuna, alinomita Zir-Nana, kaj al la ĉefpastroj okazon mortigi lin per siaj oficialaj mortigistoj. Li pen-sigis ilin, ke ili silentigis min, la ĉefmalamikon, por ĉiam. Lia korpo ripozas sur la fundo de la rivero. Lemuel do estas mortinta; kaj mi povos tiom pli libere daŭrigi mian agadon kontraŭ ili.
 
-— Granda estas via perdo, ho Lemuel; kaj komprenebla via malĝojo, — diris Dingir. — La mondo ne posedas multajn tiajn nob-
-
-lulojn, kiel Hagaj, nek multajn tiajn sinjorojn, kiel vi. Kiu iam aŭdis pri alia sinjoro, kiu el sklavo faris amikon liberan kaj fraton amatan?
+— Granda estas via perdo, ho Lemuel; kaj komprenebla via malĝojo, — diris Dingir. — La mondo ne posedas multajn tiajn noblulojn, kiel Hagaj, nek multajn tiajn sinjorojn, kiel vi. Kiu iam aŭdis pri alia sinjoro, kiu el sklavo faris amikon liberan kaj fraton amatan?
 
 Nobleco noblecon naskas.
 
@@ -3442,16 +3408,11 @@ Apenaŭ krepuskiĝis, la sekvantan tagon, Adaha milde vekis la pli aĝan infanon
 
 — ŝ… ŝ… silentu. Kiam tagiĝos, sciigu al la gepatroj, ke mi devis foriri. Mi revenos antaŭ la vespero. Ili ne maltrankviliĝu pro mi. Ne moviĝu, kaj ree ekdormu.
 
-Senbrue la knabino ŝteliris el la tendo, selis sian azenon, kiu noktis en apuda herbejo, kaj rapide rajdis for en direkto al la reĝa ĉasdomo. Tuj kiam ŝi sin trovis ekster vido de la hejmbieno, ŝi malrapidigis la kuron de la besto, kaj alprenis la larĝan kaj bone pavimi-tan vojon, kondukantan al la arbara domo. La mateno estis malvarmeta; kaj morta silento regis ĉie. Post kelka tempo ŝi elseliĝis kaj piediris ĉe la flanko de la bela, kvieta azeno, por sin movi kaj dispeli la sensentecon de la membroj. La silento premis kaj timigis ŝin, kaj por faciligi al si la koron, ŝi parolis al la azeno, kvazaŭ ĝi estus homa estaĵo. Tiamaniere ili iradis kvar aŭ kvin mejlojn, ĝis ili atingis la randon de la arbaro. Laŭ informoj, okaze ricevitaj, ankoraŭ kvin-
-
-ĝis sesmejla vojo tra densa arbaro kuŝis antaŭ ŝi. Antaŭen la knabino iris, malrapide kondukante la azenon. ŝia koro estis premata de timoj. Maltrankvilaj pensoj tumulte ĵetiĝadis en ŝia kapo: ĉu Omar efektive estas en la arbara kastelo; ĉu danĝeroj minacas lin tie; kaj ĉu prosperos al ŝi vidi lin, kaj interparoli kun li? ŝi ankoraŭ ne sciis, kiel eniri en la domon, kaj kiamaniere klarigi sian alvenon.
+Senbrue la knabino ŝteliris el la tendo, selis sian azenon, kiu noktis en apuda herbejo, kaj rapide rajdis for en direkto al la reĝa ĉasdomo. Tuj kiam ŝi sin trovis ekster vido de la hejmbieno, ŝi malrapidigis la kuron de la besto, kaj alprenis la larĝan kaj bone pavimi-tan vojon, kondukantan al la arbara domo. La mateno estis malvarmeta; kaj morta silento regis ĉie. Post kelka tempo ŝi elseliĝis kaj piediris ĉe la flanko de la bela, kvieta azeno, por sin movi kaj dispeli la sensentecon de la membroj. La silento premis kaj timigis ŝin, kaj por faciligi al si la koron, ŝi parolis al la azeno, kvazaŭ ĝi estus homa estaĵo. Tiamaniere ili iradis kvar aŭ kvin mejlojn, ĝis ili atingis la randon de la arbaro. Laŭ informoj, okaze ricevitaj, ankoraŭ kvinĝis sesmejla vojo tra densa arbaro kuŝis antaŭ ŝi. Antaŭen la knabino iris, malrapide kondukante la azenon. ŝia koro estis premata de timoj. Maltrankvilaj pensoj tumulte ĵetiĝadis en ŝia kapo: ĉu Omar efektive estas en la arbara kastelo; ĉu danĝeroj minacas lin tie; kaj ĉu prosperos al ŝi vidi lin, kaj interparoli kun li? ŝi ankoraŭ ne sciis, kiel eniri en la domon, kaj kiamaniere klarigi sian alvenon.
 
 ĉia preteksto, kiu venis al ŝi en la kapon, aspektis tro neverŝajna kaj suspektinda. Post kelka tempo ŝi rimarkis ĉe la dekstra flanko mal-plenan spacon en la arbaro, lumigitan de la suno, kiu jam sufiĉe alten leviĝis super la horizonto. Gaja kantado de birdoj, venanta el tiu direkto, allogis ŝin; kaj pensante, ke estas ankoraŭ tro frue en la mateno por prezenti al la kastelanoj kredindan rakonton, ŝi kondukis la azenon en tiun senarbejon. Cetere, ŝi povos tie manĝi la pe-con da hordea pano, kiun ŝi kunportis, kaj lasi la beston ĝui la su-kan herbon.
 
-Adaha neniam antaŭe estis en tia densa, bela arbaro; kaj neniam antaŭe ŝi aŭdis tian ravan ˛oron de birdoj. ŝi ankoraŭ ne vidis templon; sed al ŝia viveca imago la majestaj arboj kun siaj densaj, kvazaŭ tegmentonformantaj branĉoj, prezentis solenejon similan al tiaj grandaj temploj, pri kiuj ŝi tiel ofte aŭdis Nuptan kaj vizitantojn el Babel rakonti. Dum kelka tempo ŝi fordonis sin al la animaltigaj impresoj, kiujn faris sur ŝin la neordinara ĉirkaŭaĵo. La plumaj kan-197
-
-
-tuloj ŝajne prezentis matenajn laŭdhimnojn al la Kreinto; kaj la tuta naturo en harmonia silento partoprenis la adorservon. Sed ne longe povis ĉi tiuj sorĉaĵoj forlogi la knabinon for de la pensoj, kiuj pre-madis ŝian koron. Senripozeco denove ekregis ŝin. Tiel pasis pli ol unu horo.
+Adaha neniam antaŭe estis en tia densa, bela arbaro; kaj neniam antaŭe ŝi aŭdis tian ravan ˛oron de birdoj. ŝi ankoraŭ ne vidis templon; sed al ŝia viveca imago la majestaj arboj kun siaj densaj, kvazaŭ tegmentonformantaj branĉoj, prezentis solenejon similan al tiaj grandaj temploj, pri kiuj ŝi tiel ofte aŭdis Nuptan kaj vizitantojn el Babel rakonti. Dum kelka tempo ŝi fordonis sin al la animaltigaj impresoj, kiujn faris sur ŝin la neordinara ĉirkaŭaĵo. La plumaj kantuloj ŝajne prezentis matenajn laŭdhimnojn al la Kreinto; kaj la tuta naturo en harmonia silento partoprenis la adorservon. Sed ne longe povis ĉi tiuj sorĉaĵoj forlogi la knabinon for de la pensoj, kiuj pre-madis ŝian koron. Senripozeco denove ekregis ŝin. Tiel pasis pli ol unu horo.
 
 Subite ŝajnis al ŝi, ke ŝi aŭdas bruon de hufoj frapantaj la vojon.
 
@@ -3598,16 +3559,11 @@ Omar eligis korŝiran ĝemon, sed tuj poste, ekreginte sin, diris per raŭka vo�
 
 kaj tial, en la nokto, antaŭ la matena krepusko, mi prenis unu el viaj plej fortaj azenoj, kaj rapidkure kondukis la infanon al Hadad. Sub lia gardado ŝi estas tute en sendanĝereco. Poste, ho mia sinjoro, mi venis ĉi tien por averti vin. Per la favoro de Dio mi sendifekte trapasis multajn terurajn danĝerojn sur la vojo, kaj ankaŭ renkontis Lemuelon inter Ur kaj Uruk. Li kondukis min al la domo de Peor kaj ŝalmana. Nun mi loĝas kun ili. Apud ilia bieno mi feliĉe ekvidis vin preterpasi hieraŭ en princa ĉaro.
 
-Adaha ĉesis paroli; parte pro spiromanko, kaj parte pro tropleneco de la koro. Omar rigardis la suprenturnitan vizaĝon de la kna-203
-
-
-bino kun sentoj de admiro kaj sincera dankemo, sed ne malpli kun sento de senespera korpremateco.
+Adaha ĉesis paroli; parte pro spiromanko, kaj parte pro tropleneco de la koro. Omar rigardis la suprenturnitan vizaĝon de la knabino kun sentoj de admiro kaj sincera dankemo, sed ne malpli kun sento de senespera korpremateco.
 
 — Adaha, — li diris kortuŝite, — vi estas bona, heroa knabino. La Eternulo riĉe rekompencos al vi ĉi tiun superegan servon. Mi ne povas. Dio pardonu al mi; mi ne povas.
 
-ĉe la lastaj vortoj de Omar la koro de la juna virino kvazaŭ ŝtoniĝis dum kelke da momentoj. is tiam ŝi ne kuraĝis image prezenti al si, kion diros aŭ faros ŝia sinjoro, sciiĝinte, kiom por li ŝi faris kaj riskis kaj suferis. ŝi nur fordonadis sin al malpreciza, tamen profunda sopiro, ke ŝia sindonema amo vekos en lia koro respondan senton. Sed unu rigardo al lia dolortordita vizaĝo komprenigis al ŝi, ke ŝia espero estas vana. La obtuza sento de dolora konfuzeco cedis sian lokon al akra ĉagreno, kaj samtempe ne malpli al korŝira kunsento kun la sufereganta viro; Omar iam amis Zalmunan per ĉion-
-
-konsumanta amo. Li ne povos denove ami.
+ĉe la lastaj vortoj de Omar la koro de la juna virino kvazaŭ ŝtoniĝis dum kelke da momentoj. is tiam ŝi ne kuraĝis image prezenti al si, kion diros aŭ faros ŝia sinjoro, sciiĝinte, kiom por li ŝi faris kaj riskis kaj suferis. ŝi nur fordonadis sin al malpreciza, tamen profunda sopiro, ke ŝia sindonema amo vekos en lia koro respondan senton. Sed unu rigardo al lia dolortordita vizaĝo komprenigis al ŝi, ke ŝia espero estas vana. La obtuza sento de dolora konfuzeco cedis sian lokon al akra ĉagreno, kaj samtempe ne malpli al korŝira kunsento kun la sufereganta viro; Omar iam amis Zalmunan per ĉionkonsumanta amo. Li ne povos denove ami.
 
 ĉion ĉi tion Omar facile divenis el la senartifika mieno de la knabino; kaj la eltrovo ankoraŭ pligrandigis lian suferon. Ankoraŭ pli forte li riproĉis sin mem pro sia malsaĝo kaj pro siaj senkoreco kaj sendankeco kontraŭ tiu bela, nobla junulino, kiu estis ja senkompare pli inda je lia amo, ol la perfidema serpento, kiun li sopiradis premi al sia brusto. Maldolĉe li malestimis sin mem pro la elbruli-teco de sia koro; sed peni, vire kontraŭbatali ĉi tiun malindan animstaton, li ne povis en tiu momento.
 
@@ -3637,9 +3593,7 @@ Dio benu kaj rekompencu vin. Mi devas konfidi mian amatan filinon al via ama pri
 Dirinte tion, Omar sin turnis kaj reiris en la parton de la domo, metitan je lia dispono.
 
 
-Vesperaj ombroj jam komencis fali, kiam Adaha atingis la farmbienon de Peor kaj ŝalmana. ŝia reveno kaŭzis grandan senpeziĝon de la koro ne nur al ĉi tiuj bonaj homoj, sed ankaŭ al Lemuel, kiu intertempe alvenis. Lemuel pensis, ke li nepre devos alporti la mal-
-
-ĝojan novaĵon pri la morto de Hagaj al lia filino kaj ties edzo, kaj sciigi al ili la cirkonstancojn, kiuj kaŭzis tiun malfeliĉon. Tion li jam faris kun doloranta koro kaj profunda kunsento, antaŭ ol Adaha
+Vesperaj ombroj jam komencis fali, kiam Adaha atingis la farmbienon de Peor kaj ŝalmana. ŝia reveno kaŭzis grandan senpeziĝon de la koro ne nur al ĉi tiuj bonaj homoj, sed ankaŭ al Lemuel, kiu intertempe alvenis. Lemuel pensis, ke li nepre devos alporti la malĝojan novaĵon pri la morto de Hagaj al lia filino kaj ties edzo, kaj sciigi al ili la cirkonstancojn, kiuj kaŭzis tiun malfeliĉon. Tion li jam faris kun doloranta koro kaj profunda kunsento, antaŭ ol Adaha
 
 revenis. La penso premis lin, ke li mem estas en granda mezuro
 
@@ -3786,9 +3740,7 @@ Tute sola rekonduki la korteganaron al ia kredo, kiom ajn supera kaj racia, estu
 — Jes, superhoma; sed super la homo estas la Eternulo.
 
 
-— Ni eniru mian skribejon malantaŭ la kurteno. Tie ni povos pli oportune paroli, — diris Abidan, kaj kondukis Hamulon en tre lukse kaj komforte meblitan ĉambron. — ĉi tie mi pasigas multe da tempo, kiun mi dediĉas, krom miaj devoj kiel sekretario, al miaj amataj studoj pri matematikaj problemoj. La astrologoj en la kolegio ofte konfuziĝus sen mia kontrolo de iliaj malsimplaj kalkuloj. Sidi-
-
-ĝu, mi petas.
+— Ni eniru mian skribejon malantaŭ la kurteno. Tie ni povos pli oportune paroli, — diris Abidan, kaj kondukis Hamulon en tre lukse kaj komforte meblitan ĉambron. — ĉi tie mi pasigas multe da tempo, kiun mi dediĉas, krom miaj devoj kiel sekretario, al miaj amataj studoj pri matematikaj problemoj. La astrologoj en la kolegio ofte konfuziĝus sen mia kontrolo de iliaj malsimplaj kalkuloj. Sidiĝu, mi petas.
 
 — En tio vi trovos en Omar altvaloran helpon. Vi ja konas lin. Mi tre deziras, ke vi intime amikiĝu kun li, kaj pasigu multe da tempo en Betra˛, lia urbo. Tie troviĝas ankoraŭ nombro da lojaluloj.
 
@@ -4012,10 +3964,7 @@ respondo de ŝankhatum, sed retenis akran rediron, kiu volis salti el liaj lipoj
 
 — Nia peto, ho reĝo, rilatas al unu Omar el Betraęn la lando
 
-Uc, kie loĝas ankaŭ, en bela palaco, Zir-Nana, la ĉefpastrino de Iŝtar. Tie, en la lando Uc, troviĝas multaj blasfemuloj, kiuj malŝate-gas niajn grandajn diojn, kaj penas forlogi iliajn adorantojn. La ĉef-221
-
-
-pastra kolegio de kelka tempo penis, per rimedoj inspiritaj de la dioj mem, elradikigi tiun herezon, kaj enplanti adoron al niaj dioj en tiuj regionoj, apud la Babela imperio. Omar, kiu estis gasto en la astrologia kolegio kune kun la Egiptaj vizitantoj, estas unu el la plej danĝeraj fervoruloj. Dum lia vizito li ricevis informon pri trovo de dokumentoj, rilatantaj al niaj klopodoj. Tiu informo povus, en liaj manoj, esti treege danĝera al nia kulto. Plue, Omar kun malpia aroganteco levis la okulojn al Zir-Nana, sindediĉintino; kaj ni timas, ke jam prosperis al li, kapti ŝian koron.
+Uc, kie loĝas ankaŭ, en bela palaco, Zir-Nana, la ĉefpastrino de Iŝtar. Tie, en la lando Uc, troviĝas multaj blasfemuloj, kiuj malŝate-gas niajn grandajn diojn, kaj penas forlogi iliajn adorantojn. La ĉefpastra kolegio de kelka tempo penis, per rimedoj inspiritaj de la dioj mem, elradikigi tiun herezon, kaj enplanti adoron al niaj dioj en tiuj regionoj, apud la Babela imperio. Omar, kiu estis gasto en la astrologia kolegio kune kun la Egiptaj vizitantoj, estas unu el la plej danĝeraj fervoruloj. Dum lia vizito li ricevis informon pri trovo de dokumentoj, rilatantaj al niaj klopodoj. Tiu informo povus, en liaj manoj, esti treege danĝera al nia kulto. Plue, Omar kun malpia aroganteco levis la okulojn al Zir-Nana, sindediĉintino; kaj ni timas, ke jam prosperis al li, kapti ŝian koron.
 
 — Kio? La koron de Zir-Nana?
 
@@ -4405,16 +4354,12 @@ Sen plua argumentado Ilu-ulba konsentis tuj forsendi du fidindajn virojn, kvanka
 
 Emfaze ripetinte la minacon, ke ŝi nepre malkovros al la mondo ilian krimon, en la okazo se Omar estos mortigita, Zalmuna eliris kaj, sekvate de la du sindonemaj servistoj, revenis hejmen.
 
-Tuj kiam Zalmuna estis sola en sia propra buduaro, granda senripozeco kaptis ŝin. Konsiderinte, sur la vojo hejmen, la situacion, en kiu ŝi sin trovis rilate al ĉio, kiu konsistigadis ŝian ĝisnunan vivon, kaj konante nun la verajn karakterojn de la viroj, kun kiuj ŝi plenkore laboradis, ŝi ne volis lasi la aferojn flosi laŭflue. ŝi forte malfidis Ilu-ulban, kaj neniel povis esti certa, ke li efektive jam forsendis la duan komunikon al la arbara ĉasdomo. La mortigema ri-
-
-gardo, kiun ŝi ricevis el la okuloj de la viro, kiu iam altrudis al ŝi sian amon, sed kiu nun malamegis ŝin, kaj lia preskaŭ malespera situacio igis ŝin timi, ke li faros atencon kontraŭ ŝia vivo antaŭ la morgaŭa mateno, prefere ol riski certan kaj plenan ruiniĝon de sia tuta kariero. Tiam venis al ŝi la penso, ke eble Padan-Rimmu dubos pri la aŭtentikeco de la reĝa letero, aŭ malvolos plenumi la ordonon, aŭ deziros prokrasti ĝian plenumon. Tuj do ŝi decidiĝis sen plua malŝparo de tempo forrapidi mem al la ĉasdomo. ŝi ne klare sciis,
+Tuj kiam Zalmuna estis sola en sia propra buduaro, granda senripozeco kaptis ŝin. Konsiderinte, sur la vojo hejmen, la situacion, en kiu ŝi sin trovis rilate al ĉio, kiu konsistigadis ŝian ĝisnunan vivon, kaj konante nun la verajn karakterojn de la viroj, kun kiuj ŝi plenkore laboradis, ŝi ne volis lasi la aferojn flosi laŭflue. ŝi forte malfidis Ilu-ulban, kaj neniel povis esti certa, ke li efektive jam forsendis la duan komunikon al la arbara ĉasdomo. La mortigema rigardo, kiun ŝi ricevis el la okuloj de la viro, kiu iam altrudis al ŝi sian amon, sed kiu nun malamegis ŝin, kaj lia preskaŭ malespera situacio igis ŝin timi, ke li faros atencon kontraŭ ŝia vivo antaŭ la morgaŭa mateno, prefere ol riski certan kaj plenan ruiniĝon de sia tuta kariero. Tiam venis al ŝi la penso, ke eble Padan-Rimmu dubos pri la aŭtentikeco de la reĝa letero, aŭ malvolos plenumi la ordonon, aŭ deziros prokrasti ĝian plenumon. Tuj do ŝi decidiĝis sen plua malŝparo de tempo forrapidi mem al la ĉasdomo. ŝi ne klare sciis,
 
 
 kion ŝi faros tie, nek kion ŝi diros al Omar, se feliĉe li ankoraŭ estas viva. Tion, ŝi pensis, ŝi povos pripensi sur la longa vojo.
 
-Malpli ol unu horon poste, Zalmuna rajdis sur verva ĉevalo, nerekoneble vualite, tra jam senhomaj stratoj de la granda urbo. Post ŝi rajdis, en malgranda distanco, ŝiaj fideloj eŭnukoj, armitaj kvazaŭ por batalo. Sed unu fojon plu la kalkulema virino eraris. ŝi mal-
-
-ĝuste taksis la danĝerojn de nokta vojaĝo en tempo de nacia maltrankvilo kaj politika konfuzeco. Neniu el la tri homoj havis tre pre-cizan scion pri la vojo al la ĉasdomo, kaj, penante eviti la ĉefvojojn, ili erariĝis en unu el la disaj antaŭurboj. Vojirinte en la daŭro de pli ol unu horo en malĝusta direkto, ili estis devigataj sin returni kaj reiri laŭ postesignoj kaj orientiloj.
+Malpli ol unu horon poste, Zalmuna rajdis sur verva ĉevalo, nerekoneble vualite, tra jam senhomaj stratoj de la granda urbo. Post ŝi rajdis, en malgranda distanco, ŝiaj fideloj eŭnukoj, armitaj kvazaŭ por batalo. Sed unu fojon plu la kalkulema virino eraris. ŝi malĝuste taksis la danĝerojn de nokta vojaĝo en tempo de nacia maltrankvilo kaj politika konfuzeco. Neniu el la tri homoj havis tre pre-cizan scion pri la vojo al la ĉasdomo, kaj, penante eviti la ĉefvojojn, ili erariĝis en unu el la disaj antaŭurboj. Vojirinte en la daŭro de pli ol unu horo en malĝusta direkto, ili estis devigataj sin returni kaj reiri laŭ postesignoj kaj orientiloj.
 
 Zalmuna, kiu okaze iom apartiĝis de sia eskorto, subite aŭdis
 
@@ -4621,10 +4566,7 @@ neniun oni rigardu kulpa antaŭ deca jura esploro. Kiom malpli virojn, kiuj okup
 
 Kviete foriru, ĉiu en sian domon. Justeco nepre fariĝos.
 
-Aŭdiĝis en la popolamaso jen aprobaj murmuroj, jen malkontentaj eldiroj de pli tumultemaj viroj; sed la plimulto estis senesprime konfuzitaj. Kiam do, laŭ okulordono de Ilu- ittia, la veturigisto an-taŭenirige vipetis la ĉevalojn, trairejo tuj malfermiĝis tra la densa arego. En ĝi la pli juna Hiksoso vidis nemalmultajn, kiuj evidente miris mute, kial ili tiel stulte obeas. Post multaj malhelpoj la vetu-254
-
-
-rilo atingis la palacon de Ilu-ulba. Tie la popolamaso estis eĉ pli granda kaj ankoraŭ pli forte ekscitita, ol antaŭ la reĝa pordego.
+Aŭdiĝis en la popolamaso jen aprobaj murmuroj, jen malkontentaj eldiroj de pli tumultemaj viroj; sed la plimulto estis senesprime konfuzitaj. Kiam do, laŭ okulordono de Ilu- ittia, la veturigisto an-taŭenirige vipetis la ĉevalojn, trairejo tuj malfermiĝis tra la densa arego. En ĝi la pli juna Hiksoso vidis nemalmultajn, kiuj evidente miris mute, kial ili tiel stulte obeas. Post multaj malhelpoj la veturilo atingis la palacon de Ilu-ulba. Tie la popolamaso estis eĉ pli granda kaj ankoraŭ pli forte ekscitita, ol antaŭ la reĝa pordego.
 
 Ilu-ittia tuj alparolis la maron da malafablaj, minacaj vizaĝoj ĉir-kaŭ li, uzante preskaŭ la samajn argumentojn. Sed baldaŭ eviden-tiĝis, ke li havas aferon kun pli obstina kaj danĝera amaso, ol li an-taŭvidis. Mokriproĉoj, incitoj kaj kriegoj aŭdiĝis el ĉiuj flankoj. La sperta diplomato tamen sentime daŭrigis sian deklamon. Unu laŭt-voĉa estro, suprengrimpinte piedestalon de obelisko apud la pordego, kriegis:
 
@@ -4673,9 +4615,7 @@ La maljunulo ne finis la frazon, kaj daŭre balancis la kapon.
 Noktaj ombroj jam kovris la grandan ĉefurbon, kiam Zalmuna ŝtele
 
 
-eniris sian domon, lamante. ŝia kapo estis klinita antaŭen, kaj ŝia mieno kaj ĉiu movo de la korpo montris ekstreman lacecon kaj korprematecon. Senbrue trapasinte koridoron kaj aron da antaŭĉam-
-
-broj, ŝi eniris sian buduaron. La ĉambro estis duonlumigita en la profundo per unu lampo, pendanta super altarosimila tablo kun
+eniris sian domon, lamante. ŝia kapo estis klinita antaŭen, kaj ŝia mieno kaj ĉiu movo de la korpo montris ekstreman lacecon kaj korprematecon. Senbrue trapasinte koridoron kaj aron da antaŭĉambroj, ŝi eniris sian buduaron. La ĉambro estis duonlumigita en la profundo per unu lampo, pendanta super altarosimila tablo kun
 
 statueto de la diino Iŝtar.
 

@@ -241,9 +241,7 @@ Dick, Dick!” ŝi komencis malespere voki en la mallumon. ŝi atendis; neniu a�
 Duono de la malĝojo kaj timo forkuris el la animo de la knabino, ŝi ja ne plu estis sola. Dick protektos ŝin, Dick ploros kun ŝi.
 
 
-La knabo tre malproksimiĝis de la kampadejo, sond-ante pri ia predo por la malpacienca pafilo. Li forgesis tute pri tempo kaj reveno. Li volis reveni kun ĉasakiraĵo, tial li atente observis la regionon forgesante ĉion cete-ran. La bruego de la ekpafoj murdantaj liajn karajn re-venigis lin en realecon. Kio okazis en la bivako, ke aŭdiĝas pafado? Nek paĉjo nek John pafis, tio ne estis sono de iliaj pafiloj. Indianoj! li ekpensis kaj galope li estis revenanta al la bivako. Sed rapidante li perdis la direkton, kaj ĉar jam vesperiĝis, vane li klopodis trovi la vojon kaj fine li vokis. Neniu respondis. Finfine li iom aŭ-
-
-dis la voĉeton de Magie. Li tute ekĝojis kaj respondan-te li kuris al la voĉo. Li enkuregis la bivakon, sed la bildo, kiu montriĝis al li en la brilo de la estingiĝanta fajro haltigis lin kaj ŝanĝis lin por momento en glacian ŝtonon.
+La knabo tre malproksimiĝis de la kampadejo, sond-ante pri ia predo por la malpacienca pafilo. Li forgesis tute pri tempo kaj reveno. Li volis reveni kun ĉasakiraĵo, tial li atente observis la regionon forgesante ĉion cete-ran. La bruego de la ekpafoj murdantaj liajn karajn re-venigis lin en realecon. Kio okazis en la bivako, ke aŭdiĝas pafado? Nek paĉjo nek John pafis, tio ne estis sono de iliaj pafiloj. Indianoj! li ekpensis kaj galope li estis revenanta al la bivako. Sed rapidante li perdis la direkton, kaj ĉar jam vesperiĝis, vane li klopodis trovi la vojon kaj fine li vokis. Neniu respondis. Finfine li iom aŭdis la voĉeton de Magie. Li tute ekĝojis kaj respondan-te li kuris al la voĉo. Li enkuregis la bivakon, sed la bildo, kiu montriĝis al li en la brilo de la estingiĝanta fajro haltigis lin kaj ŝanĝis lin por momento en glacian ŝtonon.
 
 ”Kio okazis?” li elbuŝigis post momento, dum varmegaj larmoj fluis malsupren sur liaj vangoj.
 
@@ -3267,9 +3265,7 @@ li ne renkontiĝos almenaŭ en la estonteco en nekonve-na momento kun atestinto 
 
 Li jam estis enrajdanta en montetzonojn, kreantaj la malaltan antaŭmontaron de Sierra Nevada.
 
-Li surrajdis sur unu el ili kaj rerigardis. Rerigardo sufiĉis, ke ĉiu humoro malaperu. La koron de la kanajlo tu-
-
-ŝis glacia mano de teruro. Li ekvidis malproksime post si rajdiston akompanatan de hundo. Li rajdas post mi, pasis en la kapo de Smith, li sola rajdas post mi, kunulo de infero. Smith batis sovaĝe la ĉevalon kaj devigis ĝin sovaĝe galopi. La tero estis malaperanta sub la hufoj, la montaro estis proksimiĝanta. Sur plua montetdorso li denove kuraĝis retrorigardi. La persekutanto proksimiĝis, danĝere proksimiĝis! Li atingos Smithon antaŭ ol tiu malaperos en la montoj. La ĉevalo elĵetis pro doloro, tiel krude Smith piedbatis ĝin en ingvenon. i ekkuris per lastaj fortoj, sed la rabisto sentis, ke la besto longe ne el-tenos.
+Li surrajdis sur unu el ili kaj rerigardis. Rerigardo sufiĉis, ke ĉiu humoro malaperu. La koron de la kanajlo tuŝis glacia mano de teruro. Li ekvidis malproksime post si rajdiston akompanatan de hundo. Li rajdas post mi, pasis en la kapo de Smith, li sola rajdas post mi, kunulo de infero. Smith batis sovaĝe la ĉevalon kaj devigis ĝin sovaĝe galopi. La tero estis malaperanta sub la hufoj, la montaro estis proksimiĝanta. Sur plua montetdorso li denove kuraĝis retrorigardi. La persekutanto proksimiĝis, danĝere proksimiĝis! Li atingos Smithon antaŭ ol tiu malaperos en la montoj. La ĉevalo elĵetis pro doloro, tiel krude Smith piedbatis ĝin en ingvenon. i ekkuris per lastaj fortoj, sed la rabisto sentis, ke la besto longe ne el-tenos.
 
 Unu horon, unu solan horon!
 

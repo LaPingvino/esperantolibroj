@@ -146,10 +146,7 @@ Tritika ĝermo entenas jenajn elementojn mineralajn, facile asimileblajn: kalcio
 
 Oni scias kaj atentigas, ke vitaminoj perdas sian efikon
 
-post boligado: tio veras, specife por la vitamino C, se la temperaturo de la produkto superas 100 gradojn, kaj se la boligado longe daŭras. Ankaŭ fruktomarmeladoj, pro longa kuirado perdas la naturajn vitaminojn de la fruktoj. Taŭga kui-13
-
-
-rado de pastaĵo ne detruas vitaminojn, ĉefe tiujn de la grupoj B kaj E, tipaj en malmola tritiko. Pri tio vi legos en la kvina ĉapitro.
+post boligado: tio veras, specife por la vitamino C, se la temperaturo de la produkto superas 100 gradojn, kaj se la boligado longe daŭras. Ankaŭ fruktomarmeladoj, pro longa kuirado perdas la naturajn vitaminojn de la fruktoj. Taŭga kuirado de pastaĵo ne detruas vitaminojn, ĉefe tiujn de la grupoj B kaj E, tipaj en malmola tritiko. Pri tio vi legos en la kvina ĉapitro.
 
 Muelado de malmola tritiko estas proceso tute malsimila al tiu de la mola tritiko, per kiu oni produktas farunon. La diferenco estas esenca kaj situas kaj en la muelsistemo mem, kaj en la konsisto de la grajno. Mola tritiko estas muelita per pre-mado inter du glataj cilindroj: fajna kribrilo pasigas nur la farunon, dum platigitaj ĝermoj kaj brano, restas super la meĉoj de la kribrilo.
 
@@ -508,9 +505,7 @@ cepo- kaj lardofritaĵo. Alia tipo de mallarĝaj reĝinetoj estas tripoletoj (it
 
 Pli larĝaj kaj kun rektaj marĝenoj, estas la lazanjoj, aŭ laganoj: ili estas indikitaj por pluraj saŭcoj kaj ankaŭ por pasteĉoj, finkuiritaj en forno.
 
-Ni jam menciis la longajn ĝenovajn makaroniojn; similtipa pastaĵo estas la kanelonioj (it. cannelloni), kiuj estas pli malpli longaj kaj larĝaj tuboj (kanoj) – kelkcentimetrojn longaj –, ne striitaj, kiujn oni kutime kuiras en forno kiel pasteĉon. Ekzemple, post kuirado aldente, oni kuŝigas ilin en lar-
-
-ĝan kaserolon kun viandosaŭco, beŝamelo kaj spicaĵoj, kaj lasas ĉirkaŭ dudek minutojn en forno. Simillongaj kun surfaco malglata, sed ne striita, por ke la saŭco ne forglitu, estas la antaŭe menciitaj napolaj zitoj, kies longeco kompareblas al tiu de spagetoj.
+Ni jam menciis la longajn ĝenovajn makaroniojn; similtipa pastaĵo estas la kanelonioj (it. cannelloni), kiuj estas pli malpli longaj kaj larĝaj tuboj (kanoj) – kelkcentimetrojn longaj –, ne striitaj, kiujn oni kutime kuiras en forno kiel pasteĉon. Ekzemple, post kuirado aldente, oni kuŝigas ilin en larĝan kaserolon kun viandosaŭco, beŝamelo kaj spicaĵoj, kaj lasas ĉirkaŭ dudek minutojn en forno. Simillongaj kun surfaco malglata, sed ne striita, por ke la saŭco ne forglitu, estas la antaŭe menciitaj napolaj zitoj, kies longeco kompareblas al tiu de spagetoj.
 
 Similformaj, en la kategorio de mallonga pastaĵo cilindra, estas, komencante de la plej larĝaj, kanelmakaronioj (it. rigatoni) tri centimetrojn longaj kaj unu larĝaj, striitaj (rigatoni signifas fakte eg-striitaj); iom malpli grandaj estas manikoj, kaj pli kurtaj la duonmanikoj; malpli larĝaj iom kurbaj, same striitaj, estas celerioj (pro la formo simila al tiu verdaĵo), kaj spiralegoj (it. tortiglioni) similaj, sed kun la strioj spiralaj. ĉiuj supre menciitaj estas cilindretoj rekte tranĉitaj. Kiam simil-formaj pastaĵoj estas oblikve tranĉitaj, ili prenas la nomon de plumoj (ili fakte memorigas la anserplumojn por skribi), plu-metoj, duonplumoj, ktp, kiuj povas esti kaj glataj kaj striitaj.
 
@@ -550,9 +545,7 @@ Spagetoj, kiel ankaŭ vermiĉeloj kaj bukatinoj, tre taŭgas por tomatosaŭco en
 
 Ne devas manki tradicia sicilia recepto kun melongenoj: la saŭco estas la kutima tomatosaŭco; kiam la spagetoj estos pretaj, aldonu melongenojn pecigitajn aŭ tranĉitajn laŭ striojn, kiujn vi prifarunigos kaj fritos en oleo.
 
-Tre taŭga por spagetoj, sed prefere uzu bavetojn, estas la tiel dirita karbonara saŭco, farita el fumigita lardo blondigita en cepa subfritaĵo, al kiu aldoni poste ovojn aparte miksi-tajn kun laktokremo al kiu vi aldonos abunde raspitan parmezanon aŭ ŝafan fromaĝon malmolan. Estas ankaŭ intere-
-
-sa la origino de tiu ĉi saŭco: la karbonistoj, kiuj laboris longe en la montaro, devis kunporti simplajn, facile konserveblajn, proviantojn: tiaj estis fumigita lardo kaj maljuna ŝafa fromaĝo; lakton kaj ovojn ili povis trovi, foje, ĉe montaraj kampa-ranoj, kaj jen la pastaĵo estis preta. Vi povas trinki vinon ru-
+Tre taŭga por spagetoj, sed prefere uzu bavetojn, estas la tiel dirita karbonara saŭco, farita el fumigita lardo blondigita en cepa subfritaĵo, al kiu aldoni poste ovojn aparte miksi-tajn kun laktokremo al kiu vi aldonos abunde raspitan parmezanon aŭ ŝafan fromaĝon malmolan. Estas ankaŭ interesa la origino de tiu ĉi saŭco: la karbonistoj, kiuj laboris longe en la montaro, devis kunporti simplajn, facile konserveblajn, proviantojn: tiaj estis fumigita lardo kaj maljuna ŝafa fromaĝo; lakton kaj ovojn ili povis trovi, foje, ĉe montaraj kampa-ranoj, kaj jen la pastaĵo estis preta. Vi povas trinki vinon ru-
 
 ĝan kaj korpan: ĉiuokaze devas esti vino gaja.
 
@@ -589,9 +582,7 @@ kulerojn de olivoleo, 6 nigrajn olivojn, 50 g de selaktaĵo (sala freŝa ĵus ka
 
 Alia simpla tre bongusta, tipa por striitaj konkoj estas tiu ĉi antikva saŭco: muelu tri ajlerojn kun duonkilogramo de tomatoj senŝeligitaj, iom da bazilio kaj manplenon da aman-doj (sen ŝeloj!). Verŝu la tuton en la pladon kaj aldonu olivoleon kun raspita parmezano aŭ, prefere se vi havas, malmo-la ŝafa fromaĝo el Sardinio (tamen ankaŭ en la regiono ĉirkaŭ Romo troviĝas taŭga ŝafa fromaĝo, ambaŭ en la itala pecori-no). Miksu longe kaj enmetu la kuiritajn konkojn. Kun tiu pastaĵo trinku ruĝan konsistan vinon.
 
-Por kiu ajn tipo de mallonga pastaĵo taŭgas simpla recepto kun fromaĝoj: simpla, ĉar sufiĉas miksi plurtipajn froma-
-
-ĝojn laŭ via gusto, moligi ilin simple pere de la kuirakvo aŭ
+Por kiu ajn tipo de mallonga pastaĵo taŭgas simpla recepto kun fromaĝoj: simpla, ĉar sufiĉas miksi plurtipajn fromaĝojn laŭ via gusto, moligi ilin simple pere de la kuirakvo aŭ
 
 
 varmigante kun laktokremo, iom da pipro (ne devige) kaj la saŭco estos preta. La vino, nepra, estu ruĝa kaj konsista.
@@ -676,9 +667,7 @@ bona manĝado; hodiaŭ ĝi nomiĝas gastronomio.
 
 gisto
 
-sakaromiceta (fungoj) pulvoro uzata por fermentigi knedadon por prepari panon aŭ ali-
-
-tipajn kukojn el blanka faruno.
+sakaromiceta (fungoj) pulvoro uzata por fermentigi knedadon por prepari panon aŭ alitipajn kukojn el blanka faruno.
 
 glutama acido aminoacido, kiu intervenas en pluraj biokemiaj procezoj; ĝia utiligo, far la nervaj ĉeloj
 
@@ -800,9 +789,7 @@ muslo
 
 de la svisgermana müsli, miksaĵo de cerealoj,
 
-brano kaj sekigitaj fruktoj, kiujn oni trempas en lakto aŭ jogurto por faciligi la elimi-
-
-non de grasaĵoj, pere de ĝia absorbo en la
+brano kaj sekigitaj fruktoj, kiujn oni trempas en lakto aŭ jogurto por faciligi la eliminon de grasaĵoj, pere de ĝia absorbo en la
 
 intestoj.
 

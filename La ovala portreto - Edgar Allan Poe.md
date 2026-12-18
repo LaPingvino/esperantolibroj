@@ -42,9 +42,7 @@ la tuto. La kadro estis ovala, riĉe orumita, kaj filigranita laŭ maŭra stilo.
 
 Kiel artverko nenio povis esti pli admirinda ol la pentraĵo mem. Sed ne povis esti la metodo de la verko, nek la senmorta beleco de la vizaĝo tio, kio tiel subite kaj tiel energie estis min emociinta.
 
-Eble malplej el ĉio povis esti tio, ke mia imago, vekita el ĝia duondormo, erare komprenis la kapon kiel kapon de vivanta persono. Mi vidis tuj, ke la strangaĵoj de la desegno, de la vinjetado kaj de la kadro devis tuj forigi tian ideon — devis malhelpi eĉ momentan kredon pri ĝi. Pripensante serioze tiujn punktojn, mi restis eble unu horon duonsidanta, duonkuŝanta, kun mia rigardo fiksita al la portreto. Fine, konten-ta pri la vera sekreto de ĝia efekto, mi ree kuŝiĝis en la lito. Mi trovis la sorĉon de la bildo, ĉar tio estis absoluta vivsimileco de esprimo, kio, unue surprizante min, fine mnfuzegis, subigis kaj konsternis. Per profunda kaj respektega soleneco, mi remetis la kandelabron en ĝian antaŭan lokon. La kaŭzon de mia profunda agitiĝo tiel kaŝita al mia vido, mi avide ser-
-
-ĉis en la libro, kiu priskribis la pentraĵojn kaj iliajn historiojn.
+Eble malplej el ĉio povis esti tio, ke mia imago, vekita el ĝia duondormo, erare komprenis la kapon kiel kapon de vivanta persono. Mi vidis tuj, ke la strangaĵoj de la desegno, de la vinjetado kaj de la kadro devis tuj forigi tian ideon — devis malhelpi eĉ momentan kredon pri ĝi. Pripensante serioze tiujn punktojn, mi restis eble unu horon duonsidanta, duonkuŝanta, kun mia rigardo fiksita al la portreto. Fine, konten-ta pri la vera sekreto de ĝia efekto, mi ree kuŝiĝis en la lito. Mi trovis la sorĉon de la bildo, ĉar tio estis absoluta vivsimileco de esprimo, kio, unue surprizante min, fine mnfuzegis, subigis kaj konsternis. Per profunda kaj respektega soleneco, mi remetis la kandelabron en ĝian antaŭan lokon. La kaŭzon de mia profunda agitiĝo tiel kaŝita al mia vido, mi avide serĉis en la libro, kiu priskribis la pentraĵojn kaj iliajn historiojn.
 
 Trovante la numeron, kiu reprezentis la ovalan portreton, mi legis la jenajn strangajn kaj malklarajn vortojn.
 
@@ -259,9 +257,7 @@ vitro el Venecio — unu sola peco kolorigita ĝis la nuanco de plumbo, tiel, ke
 Kelkaj sofoj kaj oraj kandelabroj laŭ orienta desegno estis dise starigitaj; kaj estis tie ankaŭ la lito — la geedza lito — laŭ hinda modelo, malalta, kaj skulptita el solida ebono, kun supre baldakeno kiel ĉerkomantelo. En ĉiu angulo de la ĉambro vertikale staris giganta sarkofago el nigra granito, de la Tomboj de la Reĝoj ĉe Luksoro, kun siaj antikvaj kovriloj plenaj de belegaj skulptaĵoj. Sed en la drapiraĵo de la ĉambro troviĝis la ĉefa fantazio el ĉiuj. La muroj, tre altaj, eĉ malproporcie altaj — estis drapiritaj de supro ĝis fundo, kun grandaj faldoj, per peza kaj dikaspekta tapeto — tapeto el ŝtofo, kiu troviĝis ankaŭ kiel planka tapiŝo, kiel tegaĵoj de la sofoj kaj la ebona lito, kiel baldakeno por la lito, kaj kiel la grandiozaj spiraloj de la kurtenoj, kiuj duone ŝirmis la fenestron.
 
 
-La ŝtofo estis la plej riĉa ordrapo. i estis tute kovrita, je variaj distancoj, per arabeskaj figuroj diametraj je unu futo, kaj teksitaj sur la drapo laŭ desegnaĵoj el gagata nigro. Sed tiuj figuroj posedis la veran karakteron de la arabesko, nur ri-gardataj de unu sola vidpunkto. Per metodo nun bone konata, kaj fakte trovebla ek de tre malproksima antikveco, ili fari-
-
-ĝis aspekte variaj. Por personoj envenantaj la ĉambron ili aspektis kiel simplaj monstraĵoj, sed, ĉe plua antaŭeniro, tiu ĉi aspekto grade foriĝis kaj, paŝo post paŝo, dum la vizitanto movis sin en la ĉambro, li trovis sin ĉirkaŭata de senlima sekvo de la teruraj figuroj, kiuj apartenas al la superstiĉo de la Normano, aŭ leviĝas dum la kulpa dormo de mona˛o. La
+La ŝtofo estis la plej riĉa ordrapo. i estis tute kovrita, je variaj distancoj, per arabeskaj figuroj diametraj je unu futo, kaj teksitaj sur la drapo laŭ desegnaĵoj el gagata nigro. Sed tiuj figuroj posedis la veran karakteron de la arabesko, nur ri-gardataj de unu sola vidpunkto. Per metodo nun bone konata, kaj fakte trovebla ek de tre malproksima antikveco, ili fariĝis aspekte variaj. Por personoj envenantaj la ĉambron ili aspektis kiel simplaj monstraĵoj, sed, ĉe plua antaŭeniro, tiu ĉi aspekto grade foriĝis kaj, paŝo post paŝo, dum la vizitanto movis sin en la ĉambro, li trovis sin ĉirkaŭata de senlima sekvo de la teruraj figuroj, kiuj apartenas al la superstiĉo de la Normano, aŭ leviĝas dum la kulpa dormo de mona˛o. La
 
 fantazmagora efekto multe pligrandiĝis pro la artaĵa konduko de forta, senĉesa fluo de vento malantaŭ la tapetoj, — kiu donis malpacan kaj abomenan vivecon al la tuto.
 
@@ -293,10 +289,7 @@ malgrasega vizaĝo. Mi sidis apud ŝia ebona lito, sur unu el la hindaj sofoj.
 
 — tia ombro, kian oni povas imagi kiel la ombro de fantomo.
 
-Sed mi estis sovaĝa pro ekscitiĝo, post malmodera dozo da opio, kaj nemulte atentis tiujn aferojn, nek parolis pri ili al Rowena. Trovinte la vinon, mi ree transiris la ĉambron, kaj verŝis plentason da ĝi, kiun mi metis al la lipoj de la svenan-ta Lady. ŝi nun parte estis refortiĝinta, kaj mem prenis la pokalon, dum mi sidfalis sur sofon apude, kvankam miaj okuloj rigardis ŝin senĉese. Estis tiam, ke mi klare rimarkis molan piedpaŝon sur la tapiŝo kaj apud la lito; kaj, post sekundo, kiam Rowena levis la vinon al siaj lipoj, mi vidis, aŭ eble sonĝis, ke mi vidas, falanta en la pokalon, kvazaŭ de ia nevi-22
-
-
-debla fonto en la atmosfero de la ĉambro, tri aŭ kvar grandajn gutojn da brila kaj rubenkolora fluidaĵo. Dum mi ĉi tion vidis, Rowena ne tion faris. ŝi glutis la vinon senhezite, kaj mi min detenis paroli pri okazaĵo, kiu devas, malgraŭ ĉio, mi opiniis, esti nur la sugesto de tro viva imago iĝinta fantazie agema pro la teruro de la Lady, pro la opio kaj la horo.
+Sed mi estis sovaĝa pro ekscitiĝo, post malmodera dozo da opio, kaj nemulte atentis tiujn aferojn, nek parolis pri ili al Rowena. Trovinte la vinon, mi ree transiris la ĉambron, kaj verŝis plentason da ĝi, kiun mi metis al la lipoj de la svenan-ta Lady. ŝi nun parte estis refortiĝinta, kaj mem prenis la pokalon, dum mi sidfalis sur sofon apude, kvankam miaj okuloj rigardis ŝin senĉese. Estis tiam, ke mi klare rimarkis molan piedpaŝon sur la tapiŝo kaj apud la lito; kaj, post sekundo, kiam Rowena levis la vinon al siaj lipoj, mi vidis, aŭ eble sonĝis, ke mi vidas, falanta en la pokalon, kvazaŭ de ia nevidebla fonto en la atmosfero de la ĉambro, tri aŭ kvar grandajn gutojn da brila kaj rubenkolora fluidaĵo. Dum mi ĉi tion vidis, Rowena ne tion faris. ŝi glutis la vinon senhezite, kaj mi min detenis paroli pri okazaĵo, kiu devas, malgraŭ ĉio, mi opiniis, esti nur la sugesto de tro viva imago iĝinta fantazie agema pro la teruro de la Lady, pro la opio kaj la horo.
 
 Tamen, mi ne povas kaŝi al mi tion, ke tuj post la falo de la rubenecaj gutoj, rapida plimalboniĝo okazis en la sano de mia edzino, tiel ke, je la tria nokto poste, la manoj de ŝiaj ser-vistinoj pretigis ŝin por la tombo; kaj, la kvaran, mi sidis sola, kune kun ŝia morttuke volvita korpo, en tiu fantazia ĉambro, kiu ŝin estis ricevinta kiel mian novedzinon. Fantaziaj vizioj, opinaskitaj, flirtis ombrece antaŭ mi. Mi rigardis per malkvieta okulo la sarkofagojn en la anguloj de la ĉambro, la vari-emajn figurojn de la drapiraĵo, kaj la tordiĝadon de la part-koloraj fajroj supre en la incensilo. Miaj rigardoj poste falis, kiam mi memoris la cirkonstancojn de la antaŭa nokto, al la loko sub la brilego de la incensilo, kie mi estis vidinta la ne-bulajn signojn de la ombro. i ne plu estis tie, tamen, kaj spi-rante pli libere, mi turnis la rigardojn al la palega kaj rigida figuro sur la lito. Tiam surfluis sur min mil memoraĵoj pri Ligeia — kaj tiam revenis en mian koron, per la tumulta forteco de diluvo, ĉiom da tiu nedirebla malĝojego, tra kiu mi estis rigardinta ŝin tiel volvitan. La nokto foriĝis, kaj ankoraŭ, kun sino plena je akraj pensoj pri ŝi, sole kaj superege amata, mi restis rigardante la kadavron de Rowena.
 
@@ -538,9 +531,7 @@ La muro nun estis preskaŭ je la nivelo de mia brusto. Mi
 
 denove paŭzis, kaj, tenante la torĉojn trans la masonaĵon, ĵetis kelkajn malfortajn radiojn sur la figuron interne.
 
-Serio da laŭtaj kaj akraj kriegoj, krevantaj subite de la gorĝo de la katenita formo, ŝajnis ŝovi min malantaŭen tre forte. Dum mallonga momento mi hezitis — mi tremis. Elingi-
-
-gante mian rapiron, mi komencis serĉi per ĝi ĉirkaŭ la alkovo; sed pripenso dum minuto min recertigis. Mi metis la manon sur la solidan strukturon de la katakomboj, kaj min sentis kontentigita.
+Serio da laŭtaj kaj akraj kriegoj, krevantaj subite de la gorĝo de la katenita formo, ŝajnis ŝovi min malantaŭen tre forte. Dum mallonga momento mi hezitis — mi tremis. Elingigante mian rapiron, mi komencis serĉi per ĝi ĉirkaŭ la alkovo; sed pripenso dum minuto min recertigis. Mi metis la manon sur la solidan strukturon de la katakomboj, kaj min sentis kontentigita.
 
 Mi realproksimiĝis al la muro. Mi respondis al la ekkrioj de li, kiu bruegis. Mi resonis — mi helpis — mi superis ilin kvante kaj forte. Mi faris tion, kaj la krianto silentiĝis.
 
@@ -666,10 +657,7 @@ Ni serĉis tre zorgeme sur la kadavro la kutimajn malfermaĵojn, tra kiuj oni el
 
 La almeto de elektro al mumio minimume tri- ĝis kvarmiljara estis ideo, se ne tre saga, almenaŭ sufiĉe neordinara, kaj ni ĉiuj aprobis ĝin tuj. Proksimume unu dekone serioze, kaj naŭ dekone ŝerce, ni aranĝis baterion en la studio de la doktoro kaj tien portis la egiptanon.
 
-Nur post multe da laboro ni sukcesis nudigi kelkajn partojn de la tempia muskolo, kiu ŝajnis malpli ŝtone rigida ol aliaj partoj de la korpo, sed kiu, kiel ni atendis, kompreneble, ne montris ian galvanan sentemon, kiam ni konektis ĝin al la elektra fadeno. Tiu ĉi, la unua provo, ŝajnis decidiga, kaj, kun kora rido pri nia propra absurdeco, ni estis dirantaj bonan nokton unu al la alia, kiam miaj okuloj, okaze ekvidante tiujn de la mumio, tuj fiksiĝis tie pro mirego. Mia mallonga ekri-41
-
-
-gardo sufiĉis por certigi min, ke la okuloj, kiujn ni ĉiuj kredis el vitro, kaj kiuj unue estis rimarkindaj pro certa stranga rigardo, nun estis tiom kovritaj per la palpebroj, ke nur malgranda parto de la tunica albuginea restis videbla.
+Nur post multe da laboro ni sukcesis nudigi kelkajn partojn de la tempia muskolo, kiu ŝajnis malpli ŝtone rigida ol aliaj partoj de la korpo, sed kiu, kiel ni atendis, kompreneble, ne montris ian galvanan sentemon, kiam ni konektis ĝin al la elektra fadeno. Tiu ĉi, la unua provo, ŝajnis decidiga, kaj, kun kora rido pri nia propra absurdeco, ni estis dirantaj bonan nokton unu al la alia, kiam miaj okuloj, okaze ekvidante tiujn de la mumio, tuj fiksiĝis tie pro mirego. Mia mallonga ekrigardo sufiĉis por certigi min, ke la okuloj, kiujn ni ĉiuj kredis el vitro, kaj kiuj unue estis rimarkindaj pro certa stranga rigardo, nun estis tiom kovritaj per la palpebroj, ke nur malgranda parto de la tunica albuginea restis videbla.
 
 Per krio mi atentigis la aliajn pri la fakto, kaj tuj ĝi evidentiĝis por ĉiu.
 
@@ -760,10 +748,7 @@ Estis kvinmil kvindek jaroj kaj kelkaj monatoj, de kiam li estis enmetita en la 
 
 ”Nu, ne tute.”
 
-”Ha, mi komprenas — bedaŭrinda nescia stato! Mi ne povas detaligi aferojn nun, sed necesas diri, ke balzamado (pra-47
-
-
-ve uzante la vorton), en Egipto, haltigis por nedifinebla periodo ĉiun animalan funkcion, kiu subiris la procedon. Mi uzas la vorton ,animala’ laŭ ĝia plej vasta senco, ampleksante per ĝi ne pli la fizikan ol la moralan kaj vivan estaĵon. Mi ripetas, la ĉefa principo de balzamado konsistis ĉe ni el tuja haltigo, kaj tenado ĉiam dormanta de ĉiu animala funkcio, kiu subiris la procedon. Mallonge, laŭ kiu ajn stato estis la indi-viduo je la tempo de sia balzamiĝo, laŭ tiu stato li restis. Nu, ĉar estas mia bonŝanco, ke mi devenas el la sango de la Skarabo, mi balzamiĝis vivanta, same kiel vi min vidas nun.”
+”Ha, mi komprenas — bedaŭrinda nescia stato! Mi ne povas detaligi aferojn nun, sed necesas diri, ke balzamado (prave uzante la vorton), en Egipto, haltigis por nedifinebla periodo ĉiun animalan funkcion, kiu subiris la procedon. Mi uzas la vorton ,animala’ laŭ ĝia plej vasta senco, ampleksante per ĝi ne pli la fizikan ol la moralan kaj vivan estaĵon. Mi ripetas, la ĉefa principo de balzamado konsistis ĉe ni el tuja haltigo, kaj tenado ĉiam dormanta de ĉiu animala funkcio, kiu subiris la procedon. Mallonge, laŭ kiu ajn stato estis la indi-viduo je la tempo de sia balzamiĝo, laŭ tiu stato li restis. Nu, ĉar estas mia bonŝanco, ke mi devenas el la sango de la Skarabo, mi balzamiĝis vivanta, same kiel vi min vidas nun.”
 
 ”La sango de la Skarabo?” ekkriis d-ro Ponnonner.
 
@@ -875,9 +860,7 @@ Mi tiam demandis, kion li povas diri pri niaj fervojoj.
 
 Mi parolis pri niaj gigantaj meąnikaj fortoj. Li konsentis, ke ni scias iom pri tio, sed demandis, kiel mi komencus labori, por enlokigi la superaĵojn sur la pordtraboj eĉ de la malgranda palaco en Carnac.
 
-Tiun demandon mi decidis ne aŭdi, kaj demandis ĉu li posedas ian ideon pri artezaj putoj; sed li nur levis la brovojn, dum sinjoro Gliddon okulsignis al mi forte kaj diris mallaŭ-
-
-te, ke unu lastatempe estis trovita de la inĝenieroj senditaj por bori pro akvo en la Granda oazo.
+Tiun demandon mi decidis ne aŭdi, kaj demandis ĉu li posedas ian ideon pri artezaj putoj; sed li nur levis la brovojn, dum sinjoro Gliddon okulsignis al mi forte kaj diris mallaŭte, ke unu lastatempe estis trovita de la inĝenieroj senditaj por bori pro akvo en la Granda oazo.
 
 Mi tiam menciis nian ŝtalon, sed la fremdulo suprenturnis sian nazon, kaj demandis ĉu nia ŝtalo povus esti farinta la klaran skulptaĵon vidatan sur la obeliskoj, kiu estis ĉizita tute per iloj el kupro.
 
@@ -986,9 +969,7 @@ estis kontentigita, kaj mi decidis fari tujan esploron inter miaj amikoj koncern
 
 fuit1, dum la Bugabua kaj Kikapua militiro.
 
-La unua okazo, kiu sin prezentis, kaj kiun (bedaŭrinde) mi neniel skrupulis kapti, okazis ĉe la preĝejo de lia pastra moŝto, d-ro Drummummupp, kie mi troviĝis unu dimanĉon, pre-
-
-cize je predika tempo, ne nur sur la sidejo, sed ankaŭ flanke de tiu mia inda kaj informema amikino, fraŭlino Tabitha T.
+La unua okazo, kiu sin prezentis, kaj kiun (bedaŭrinde) mi neniel skrupulis kapti, okazis ĉe la preĝejo de lia pastra moŝto, d-ro Drummummupp, kie mi troviĝis unu dimanĉon, precize je predika tempo, ne nur sur la sidejo, sed ankaŭ flanke de tiu mia inda kaj informema amikino, fraŭlino Tabitha T.
 
 1 Latine: ”kiujn li partoprenis kiel ĉefa parto”.
 

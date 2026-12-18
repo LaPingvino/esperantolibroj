@@ -589,10 +589,7 @@ La imperiestro konsentis kaj la ŝiparo veturis al la loko, kie mi trovis la boa
 
 Mi ree vadis en la maron. La marfluo estis pelinta la boaton pli proksimen al la bordo. La maristoj havis ŝnureton torditan kvaroble kaj fortigitan. Mi piediris kiel eble plej proksimen al la boato kaj poste naĝis al ĝi. La maristoj ĵetis al mi la ŝnureton kaj per ĝi mi ligis la boaton al la militŝipo. Irante post la boato, mi naĝis kaj puŝis, ĝis mi povis meti piedon sur la fundon de la maro, kaj post nelonge atingis teron kune kun la boato.
 
-Dumil viroj per ŝnuroj kaj maŝinoj helpis min renver-se rektigi la boaton. i estis bonstata kaj mi laboris multajn tagojn farante remilojn kaj pretigante la boaton por veturi. La homoj de Blefusku venis kaj rigardis mirigitaj, ĉar la boato estis tiel granda! Mi diris al la imperiestro, ke bonŝanco donis al mi tiun boaton por forporti min al iu loko, de kie mi eble povos reiri al mia patrujo. Mi pe-58
-
-
-tis, ke li permesu al mi provizi la boaton per necesaĵoj, kaj ankaŭ ke li donu al mi permeson foriri, kiam ĉio estos preta. Tion lia Moŝto bonkore konsentis al mi.
+Dumil viroj per ŝnuroj kaj maŝinoj helpis min renver-se rektigi la boaton. i estis bonstata kaj mi laboris multajn tagojn farante remilojn kaj pretigante la boaton por veturi. La homoj de Blefusku venis kaj rigardis mirigitaj, ĉar la boato estis tiel granda! Mi diris al la imperiestro, ke bonŝanco donis al mi tiun boaton por forporti min al iu loko, de kie mi eble povos reiri al mia patrujo. Mi petis, ke li permesu al mi provizi la boaton per necesaĵoj, kaj ankaŭ ke li donu al mi permeson foriri, kiam ĉio estos preta. Tion lia Moŝto bonkore konsentis al mi.
 
 ĉiam mi miris, ke mi aŭdis nenion de la imperiestro de Liliputo. Poste oni diris al mi, ke lia Moŝto, kredante, ke mi nenion scias pri la puno, kiun li pretigis por mi, atendis mian tujan revenon. Sed ĉar mi restis tiel longe, li estis maltrankvila kaj sendis serviston al Blefusku, por doni al la imperiestro kopion de la denuncoj kontraŭ mi.
 

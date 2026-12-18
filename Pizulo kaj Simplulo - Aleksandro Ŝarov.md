@@ -436,9 +436,7 @@ Sur la sojlo de rozkolora dometo kun la blua tegolo staris ruĝnaza dikulo kun r
 
 Li malfermis la pordon, kaj mi ekvidis bluan forte-pianon kun levita flugilo.
 
-—Se vi sukcesos en ekzameno, vi fariĝos disĉiplo de mirinde kaj surprize Granda Maestro, tio estas mia disĉiplo, — li diris, kiam mi sidiĝis sur rozkoloran seĝon ĉe la blua fortepiano. — Por atingi ĉi tiun grandegan feli-
-
-ĉon, vi devas fortepiani la bonstilegan pastoralon, kom-ponitan de mi. Vi devas dudekfoje karesege, pianissimo, tuŝi la blankajn klavojn, kaj poste dekfoje forte, kresĉen-do, bati la klavojn nigrajn. Komencu!
+—Se vi sukcesos en ekzameno, vi fariĝos disĉiplo de mirinde kaj surprize Granda Maestro, tio estas mia disĉiplo, — li diris, kiam mi sidiĝis sur rozkoloran seĝon ĉe la blua fortepiano. — Por atingi ĉi tiun grandegan feliĉon, vi devas fortepiani la bonstilegan pastoralon, kom-ponitan de mi. Vi devas dudekfoje karesege, pianissimo, tuŝi la blankajn klavojn, kaj poste dekfoje forte, kresĉen-do, bati la klavojn nigrajn. Komencu!
 
 Mi tuŝis la blankajn klavojn, kaj la Maestro, klininte la kapon, flustris:
 

@@ -25,9 +25,7 @@ Moseo
 
 1 En la komenco Dio kreis la ĉielon kaj la teron. 2 Kaj la tero estis
 
-senforma kaj dezerta, kaj mallumo estis super la abismo; kaj la spirito de Dio ŝvebis super la akvo. 3 Kaj Dio diris: Estu lumo; kaj fari-
-
-ĝis lumo. 4 Kaj Dio vidis la lumon, ke ĝi estas bona; kaj Dio apartigis la lumon de la mallumo. 5 Kaj Dio nomis la lumon Tago, kaj la
+senforma kaj dezerta, kaj mallumo estis super la abismo; kaj la spirito de Dio ŝvebis super la akvo. 3 Kaj Dio diris: Estu lumo; kaj fariĝis lumo. 4 Kaj Dio vidis la lumon, ke ĝi estas bona; kaj Dio apartigis la lumon de la mallumo. 5 Kaj Dio nomis la lumon Tago, kaj la
 
 mallumon Li nomis Nokto. Kaj estis vespero, kaj estis mateno, unu
 
@@ -107,9 +105,7 @@ kreskis, ĉar Dio la Eternulo ne pluvigis sur la teron, kaj ne ekzistis
 
 homo, por prilabori la teron. 6 Sed nebulo leviĝadis de la tero kaj
 
-donadis malsekecon al la tuta supraĵo de la tero. 7 Kaj Dio la Eternulo kreis la homon el polvo de la tero, kaj Li enblovis en lian na-
-
-zon spiron de vivo, kaj la homo fariĝis viva animo. 8 Kaj Dio la Eternulo plantis ĝardenon en Eden en la Oriento, kaj Li metis tien la
+donadis malsekecon al la tuta supraĵo de la tero. 7 Kaj Dio la Eternulo kreis la homon el polvo de la tero, kaj Li enblovis en lian nazon spiron de vivo, kaj la homo fariĝis viva animo. 8 Kaj Dio la Eternulo plantis ĝardenon en Eden en la Oriento, kaj Li metis tien la
 
 homon, kiun Li kreis. 9 Kaj Dio la Eternulo elkreskigis el la tero ĉiun arbon ĉarman por la vido kaj bonan por la manĝo, kaj la arbon de
 
@@ -168,9 +164,7 @@ manĝos ion de ili, malfermiĝos viaj okuloj kaj vi estos kiel Dio, vi
 
 scios bonon kaj malbonon. 6 Kaj la virino vidis, ke la arbo estas bona
 
-por manĝi kaj ĝi estas ĉarma por la okuloj, kaj la arbo estas dezirinda por saĝiĝi; kaj ŝi prenis de ĝiaj fruktoj, kaj ŝi manĝis, kaj ŝi do-
-
-nis kune ankaŭ al sia edzo, kaj li manĝis. 7 Kaj malfermiĝis la okuloj de ili ambaŭ, kaj ili sciiĝis, ke ili estas nudaj; kaj ili kunkudris foliojn de figarbo kaj faris al si zonaĵojn. 8 Kaj ili aŭdis la voĉon de Dio la Eternulo, kiu marŝis en la ĝardeno dum la malvarmeto de la
+por manĝi kaj ĝi estas ĉarma por la okuloj, kaj la arbo estas dezirinda por saĝiĝi; kaj ŝi prenis de ĝiaj fruktoj, kaj ŝi manĝis, kaj ŝi donis kune ankaŭ al sia edzo, kaj li manĝis. 7 Kaj malfermiĝis la okuloj de ili ambaŭ, kaj ili sciiĝis, ke ili estas nudaj; kaj ili kunkudris foliojn de figarbo kaj faris al si zonaĵojn. 8 Kaj ili aŭdis la voĉon de Dio la Eternulo, kiu marŝis en la ĝardeno dum la malvarmeto de la
 
 tago; kaj Adam kaj lia edzino kaŝiĝis de Dio la Eternulo inter la arboj de la ĝardeno. 9 Kaj Dio la Eternulo vokis Adamon, kaj diris al
 
@@ -199,9 +193,7 @@ doloro vi naskados infanojn; kaj al via viro vi vin tiros, kaj li regos super vi
 
 kaj vi manĝis de la arbo, pri kiu Mi ordonis al vi, dirante, ke vi ne
 
-manĝu de ĝi, tial malbenita estu la tero pro vi; kun suferoj vi manĝados de ĝi dum via tuta vivo. 18 Kaj dornojn kaj pikaĵojn ĝi kres-
-
-kigos por vi, kaj vi manĝados herbojn de la kampo. 19 En la ŝvito de
+manĝu de ĝi, tial malbenita estu la tero pro vi; kun suferoj vi manĝados de ĝi dum via tuta vivo. 18 Kaj dornojn kaj pikaĵojn ĝi kreskigos por vi, kaj vi manĝados herbojn de la kampo. 19 En la ŝvito de
 
 via vizaĝo vi manĝados panon, ĝis vi revenos en la teron, el kiu vi
 
@@ -211,9 +203,7 @@ donis al sia edzino la nomon Eva, ĉar ŝi estis patrino de ĉiuj vivantoj. 21 K
 
 el felo, kaj Li vestis ilin.
 
-22 Kaj Dio la Eternulo diris: Jen Adam fariĝis kiel unu el Ni, sciante bonon kaj malbonon; nun eble li etendos sian manon kaj pre-
-
-nos ankaŭ de la arbo de vivo kaj manĝos kaj vivos eterne. 23 Kaj Dio
+22 Kaj Dio la Eternulo diris: Jen Adam fariĝis kiel unu el Ni, sciante bonon kaj malbonon; nun eble li etendos sian manon kaj prenos ankaŭ de la arbo de vivo kaj manĝos kaj vivos eterne. 23 Kaj Dio
 
 la Eternulo eligis lin el la Edena ĝardeno, por ke li prilaboradu la
 
@@ -421,9 +411,7 @@ aperturoj de la ĉielo malfermiĝis. 12 Kaj estis pluvo sur la tero dum
 
 kvardek tagoj kaj kvardek noktoj. 13 uste en tiu tago eniris en la
 
-arkeon Noa, kaj ŝem kaj ˘am kaj Jafet, la filoj de Noa, kaj la edzino de Noa, kaj la tri edzinoj de liaj filoj kune kun ili; 14 ili, kaj ĉiuj bestoj laŭ siaj specoj, kaj ĉiuj brutoj laŭ siaj specoj, kaj ĉiuj rampaĵoj, kiuj rampas sur la tero, laŭ siaj specoj, kaj ĉiuj flugaĵoj laŭ siaj specoj, ĉiuj birdoj, ĉiuj flugilhavantoj. 15 Kaj eniris al Noa en la arkeon po du el ĉiu karno, kiu havas en si spiriton de vivo. 16 Kaj la ve-
-
-nintoj, virbesto kaj ino el ĉiu karno, eniris, kiel ordonis al ili Dio; kaj la Eternulo fermis post ili. 17 Kaj estis diluvo dum kvardek tagoj sur
+arkeon Noa, kaj ŝem kaj ˘am kaj Jafet, la filoj de Noa, kaj la edzino de Noa, kaj la tri edzinoj de liaj filoj kune kun ili; 14 ili, kaj ĉiuj bestoj laŭ siaj specoj, kaj ĉiuj brutoj laŭ siaj specoj, kaj ĉiuj rampaĵoj, kiuj rampas sur la tero, laŭ siaj specoj, kaj ĉiuj flugaĵoj laŭ siaj specoj, ĉiuj birdoj, ĉiuj flugilhavantoj. 15 Kaj eniris al Noa en la arkeon po du el ĉiu karno, kiu havas en si spiriton de vivo. 16 Kaj la venintoj, virbesto kaj ino el ĉiu karno, eniris, kiel ordonis al ili Dio; kaj la Eternulo fermis post ili. 17 Kaj estis diluvo dum kvardek tagoj sur
 
 la tero; kaj multiĝis la akvo kaj levis la arkeon, kaj ĝi estis alte super la tero. 18 Kaj la akvo fortiĝis sur la tero, kaj la arkeo naĝis sur la supraĵo de la akvo. 19 Kaj la akvo treege fortiĝis kaj tre multiĝis
 
@@ -486,15 +474,11 @@ longe, kiel la tero ekzistos, semado kaj rikoltado, malvarmo kaj varmo, somero k
 
 1 Kaj Dio benis Noan kaj liajn filojn, kaj diris al ili: Fruktu kaj mul-tiĝu, kaj plenigu la teron. 2 Kaj ili timu vin kaj tremu antaŭ vi, ĉiuj bestoj de la tero kaj ĉiuj birdoj de la ĉielo, ĉio, kio moviĝas sur la
 
-tero, kaj ĉiuj fiŝoj de la maro; en viajn manojn ili estas transdonitaj. 3 ĉio, kio moviĝas kaj vivas, servu al vi kiel manĝaĵo; kiel ver-
-
-dan herbon, Mi donis al vi ĉion. 4 Nur karnon kune kun ĝia animo,
+tero, kaj ĉiuj fiŝoj de la maro; en viajn manojn ili estas transdonitaj. 3 ĉio, kio moviĝas kaj vivas, servu al vi kiel manĝaĵo; kiel verdan herbon, Mi donis al vi ĉion. 4 Nur karnon kune kun ĝia animo,
 
 la sango, ne manĝu. 5 Ankaŭ vian sangon kaj animon Mi repostulos, el la manoj de ĉiuj bestoj Mi ĝin repostulos, kaj el la manoj de
 
-homo, el la manoj de ĉiu homo pro lia frato Mi repostulos la animon de homo. 6 Se iu verŝos sangon de homo, lia sango ankaŭ es-
-
-tos verŝita de homo; ĉar laŭ la bildo de Dio estas farita la homo.
+homo, el la manoj de ĉiu homo pro lia frato Mi repostulos la animon de homo. 6 Se iu verŝos sangon de homo, lia sango ankaŭ estos verŝita de homo; ĉar laŭ la bildo de Dio estas farita la homo.
 
 Kaj vi fruktu kaj multiĝu, moviĝadu sur la tero kaj multiĝu sur ĝi.
 
@@ -568,9 +552,7 @@ komencis esti potenca sur la tero. 9 Li estis potenca ĉasisto antaŭ la
 
 Eternulo; tial oni diras: Kiel Nimrod, potenca ĉasisto antaŭ la Eternulo. 10 Kaj la komenco de lia regno estis Babel kaj Ere˛ kaj Akad
 
-kaj Kalne en la lando ŝinar. 11 El ĉi tiu lando li eliris en Asirion kaj konstruis la urbojn Nineve kaj Re˛obot kaj Kala˛, 12 kaj Resen inter Nineve kaj Kala˛ (ĝi estis la granda urbo). 13 Kaj Micraim naskigis la Ludidojn kaj la Anamidojn kaj la Lehabidojn kaj la Naftu˛i-
-
-dojn 14 kaj la Patrusidojn kaj la Kaslu˛idojn (de kiuj devenis la Filiŝtoj) kaj la Kaftoridojn.
+kaj Kalne en la lando ŝinar. 11 El ĉi tiu lando li eliris en Asirion kaj konstruis la urbojn Nineve kaj Re˛obot kaj Kala˛, 12 kaj Resen inter Nineve kaj Kala˛ (ĝi estis la granda urbo). 13 Kaj Micraim naskigis la Ludidojn kaj la Anamidojn kaj la Lehabidojn kaj la Naftu˛idojn 14 kaj la Patrusidojn kaj la Kaslu˛idojn (de kiuj devenis la Filiŝtoj) kaj la Kaftoridojn.
 
 15 Kaj de Kanaan naskiĝis Cidon, lia unuenaskito, kaj ˘et, 16 kaj
 
@@ -670,9 +652,7 @@ filino de Haran, kiu estis la patro de Milka kaj la patro de Jiska.
 
 Kaj Saraj estis senfrukta kaj ne havis infanon. 31 Kaj Tera˛ prenis
 
-sian filon Abram kaj sian nepon Lot, filo de Haran, kaj sian bofilinon Saraj, edzino de lia filo Abram; kaj ili eliris kune el Ur la ˘al-
-
-dea, por iri en la landon Kanaanan; kaj ili venis ĝis ˘aran kaj enloĝiĝis tie. 32 Kaj Teraątingis la aĝon de ducent kvin jaroj, kaj Tera˛
+sian filon Abram kaj sian nepon Lot, filo de Haran, kaj sian bofilinon Saraj, edzino de lia filo Abram; kaj ili eliris kune el Ur la ˘aldea, por iri en la landon Kanaanan; kaj ili venis ĝis ˘aran kaj enloĝiĝis tie. 32 Kaj Teraątingis la aĝon de ducent kvin jaroj, kaj Tera˛
 
 mortis en ˘aran.
 
@@ -705,9 +685,7 @@ li konstruis tie altaron al la Eternulo kaj preĝadis al la Eternulo.
 
 Kaj Abram iris pluen, ĉiam pluen al sudo.
 
-10 Kaj estis malsato en la lando. Kaj Abram malsupreniris Egiptujon, por tie loĝi kelktempe, ĉar malfacila estis la malsato en la lan-
-
-do. 11 Kaj kiam li estis jam proksime de Egiptujo, li diris al sia edzino Saraj: Mi scias ja, ke vi estas virino belaspekta; 12 kaj kiam la
+10 Kaj estis malsato en la lando. Kaj Abram malsupreniris Egiptujon, por tie loĝi kelktempe, ĉar malfacila estis la malsato en la lando. 11 Kaj kiam li estis jam proksime de Egiptujo, li diris al sia edzino Saraj: Mi scias ja, ke vi estas virino belaspekta; 12 kaj kiam la
 
 Egiptoj vin vidos, ili diros: Tio estas lia edzino; kaj ili mortigos min, kaj vin ili lasos viva. 13 Diru do, ke vi estas mia fratino, por ke al mi estu bone pro vi kaj por ke mia animo restu viva pro vi. 14 Kaj kiam
 
@@ -755,9 +733,7 @@ antaŭ ol la Eternulo pereigis Sodomon kaj Gomoran, tuta estas akvumata kiel ĝa
 
 orienten; kaj ili apartiĝis unu de la alia: 12 Abram enloĝiĝis en la
 
-lando Kanaana, kaj Lot enloĝiĝis en la urboj de la ĉirkaŭaĵo kaj starigis siajn tendojn ĝis Sodom. 13 Kaj la loĝantoj de Sodom estis mal-
-
-bonaj kaj tre pekaj kontraŭ la Eternulo. 14 Kaj la Eternulo diris al
+lando Kanaana, kaj Lot enloĝiĝis en la urboj de la ĉirkaŭaĵo kaj starigis siajn tendojn ĝis Sodom. 13 Kaj la loĝantoj de Sodom estis malbonaj kaj tre pekaj kontraŭ la Eternulo. 14 Kaj la Eternulo diris al
 
 Abram, post kiam Lot apartiĝis de li: Levu viajn okulojn, kaj rigardu de la loko, sur kiu vi nun estas, norden kaj suden kaj orienten kaj
 
@@ -782,9 +758,7 @@ nun estas la Sala Maro. 4 Dek du jarojn ili servis al Kedorlaomer, kaj
 
 en la dek-tria ili ribeliĝis. 5 Kaj en la dek-kvara jaro venis Kedorlaomer, kaj la reĝoj, kiuj estis kun li, kaj ili venkobatis la Rafaidojn en Aŝterot-Karnaim, kaj la Zuzidojn en Ham, kaj la Emidojn en ŝave-Kirjataim, 6 kaj la ˘oridojn sur ilia monto Seir ĝis El-Paran, kiu estas ĉe la dezerto. 7 Kaj ili reiris kaj venis al En-Miŝpat, kiu estas Kadeŝ, kaj venkobatis la tutan kampon de la Amalekidoj, kaj ankaŭ la
 
-Amoridojn, kiuj loĝis en ˘acacon-Tamar. 8 Kaj eliris la reĝo de Sodom kaj la reĝo de Gomora kaj la reĝo de Adma kaj la reĝo de Ce-
-
-boim, kaj la reĝo de Bela, kiu estas Coar, kaj komencis batalon kontraŭ ili en la valo Sidim, 9 kontraŭ Kedorlaomer, reĝo de Elam, kaj
+Amoridojn, kiuj loĝis en ˘acacon-Tamar. 8 Kaj eliris la reĝo de Sodom kaj la reĝo de Gomora kaj la reĝo de Adma kaj la reĝo de Ceboim, kaj la reĝo de Bela, kiu estas Coar, kaj komencis batalon kontraŭ ili en la valo Sidim, 9 kontraŭ Kedorlaomer, reĝo de Elam, kaj
 
 Tidal, reĝo de Gojim, kaj Amrafel, reĝo de ŝinar, kaj Arjo˛, reĝo de
 
@@ -940,9 +914,7 @@ idaro post vi en iliaj generacioj. 10 Jen estas Mia interligo, kiun vi
 
 devas gardi inter Mi kaj vi kaj via idaro post vi: ĉiu virseksulo ĉe vi estu cirkumcidata. 11 Kaj cirkumcidu la karnon de via prepucio, kaj
 
-tio estu signo de interligo inter Mi kaj vi. 12 Kaj en la aĝo de ok tagoj estu cirkumcidata ĉe vi en viaj generacioj ĉiu virseksulo naski-
-
-ta en la domo aŭ aĉetita per mono ĉe iu aligentulo, kiu ne estas el
+tio estu signo de interligo inter Mi kaj vi. 12 Kaj en la aĝo de ok tagoj estu cirkumcidata ĉe vi en viaj generacioj ĉiu virseksulo naskita en la domo aŭ aĉetita per mono ĉe iu aligentulo, kiu ne estas el
 
 via idaro. 13 Cirkumcidata estu ĉiu naskita en via domo aŭ aĉetita
 
@@ -965,9 +937,7 @@ naŭdekjara naskos? 18 Kaj Abraham diris al Dio: Ho, ke Iŝmael vivu
 
 antaŭ vi! 19 Kaj Dio diris: Efektive Sara, via edzino, naskos al vi filon, kaj vi donos al li la nomon Isaak; kaj Mi starigos Mian interligon
 
-kun li kiel interligon eternan por lia idaro post li. 20 Ankaŭ pri Iŝmael Mi aŭdis vin: jen Mi benis lin, kaj Mi fruktigos lin kaj Mi mul-
-
-tigos lin tre forte; dek du princoj naskiĝos de li, kaj mi devenigos de li grandan popolon. 21 Sed Mian interligon Mi starigos kun Isaak,
+kun li kiel interligon eternan por lia idaro post li. 20 Ankaŭ pri Iŝmael Mi aŭdis vin: jen Mi benis lin, kaj Mi fruktigos lin kaj Mi multigos lin tre forte; dek du princoj naskiĝos de li, kaj mi devenigos de li grandan popolon. 21 Sed Mian interligon Mi starigos kun Isaak,
 
 kiun naskos al vi Sara en ĉi tiu tempo en la venonta jaro. 22 Kaj Li
 
@@ -1008,15 +978,11 @@ la bovoj Abraham kuris, kaj li prenis bovidon delikatan kaj bonan
 
 kaj donis al la junulo, kaj tiu rapide pretigis ĝin. 8 Kaj li prenis buteron kaj lakton kaj la pretigitan bovidon kaj metis antaŭ ilin, kaj li staris apud ili sub la arbo, kaj ili manĝis. 9 Kaj ili diris al li: Kie estas Sara, via edzino? Kaj li respondis: Jen ŝi estas en la tendo. 10 Kaj Li diris: Mi revenos al vi en la sama jartempo, kaj tiam estos filo ĉe
 
-Sara, via edzino. Kaj Sara aŭskultis ĉe la pordo de la tendo, kiu estis malantaŭ Li. 11 Kaj Abraham kaj Sara estis maljunuloj de profun-
-
-da aĝo; ĉe Sara ĉesiĝis la virinaj ordinaraĵoj. 12 Kaj Sara ekridis interne, dirante: ĉu kiam mi kadukiĝis, mi havus ankoraŭ volupton?
+Sara, via edzino. Kaj Sara aŭskultis ĉe la pordo de la tendo, kiu estis malantaŭ Li. 11 Kaj Abraham kaj Sara estis maljunuloj de profunda aĝo; ĉe Sara ĉesiĝis la virinaj ordinaraĵoj. 12 Kaj Sara ekridis interne, dirante: ĉu kiam mi kadukiĝis, mi havus ankoraŭ volupton?
 
 kaj mia sinjoro estas ja maljuna! 13 Kaj la Eternulo diris al Abraham:
 
-Kial do Sara ridas, dirante: ĉu efektive mi naskos, kiam mi maljuniĝis? 14 ĉu por la Eternulo io estas malfacila? en la difinita tem-
-
-po mi revenos al vi en la venonta jaro, kaj Sara havos filon. 15 Sed
+Kial do Sara ridas, dirante: ĉu efektive mi naskos, kiam mi maljuniĝis? 14 ĉu por la Eternulo io estas malfacila? en la difinita tempo mi revenos al vi en la venonta jaro, kaj Sara havos filon. 15 Sed
 
 Sara malkonfesis, dirante: Mi ne ridis; ĉar ŝi timis. Sed Li diris: Ne, vi ridis.
 
@@ -1088,9 +1054,7 @@ tiuj laciĝis, serĉante la pordon. 12 Kaj la viroj diris al Lot: Kiun vi havas 
 
 kiun vi havas en la urbo, elirigu ilin el ĉi tiu loko; 13 ĉar ni ekstermos ĉi tiun lokon, ĉar granda fariĝis ilia kriado antaŭ la Eternulo,
 
-kaj la Eternulo sendis nin, por ĝin pereigi. 14 Kaj Lot eliris, kaj parolis kun siaj bofiloj, prenontaj liajn filinojn, kaj diris: Leviĝu, eliru el ĉi tiu loko, ĉar la Eternulo pereigos la urbon. Sed liaj bofiloj rigardis lin kiel ŝercanton. 15 Kiam leviĝis la matenruĝo, la anĝeloj rapi-
-
-digis Loton, dirante: Leviĝu, prenu vian edzinon kaj ambaŭ viajn
+kaj la Eternulo sendis nin, por ĝin pereigi. 14 Kaj Lot eliris, kaj parolis kun siaj bofiloj, prenontaj liajn filinojn, kaj diris: Leviĝu, eliru el ĉi tiu loko, ĉar la Eternulo pereigos la urbon. Sed liaj bofiloj rigardis lin kiel ŝercanton. 15 Kiam leviĝis la matenruĝo, la anĝeloj rapidigis Loton, dirante: Leviĝu, prenu vian edzinon kaj ambaŭ viajn
 
 filinojn, kiuj ĉi tie troviĝas, por ke vi ne pereu pro la krimeco de la urbo. 16 Sed ĉar li malrapidis, tial la viroj kaptis lian manon kaj la
 
@@ -1105,9 +1069,7 @@ sur la monton savu vin, por ke vi ne pereu. 18 Kaj Lot diris al ili: Ho, ne, mia
 
 malfeliĉo kaj mi mortus. 20 Jen ĉi tiu urbo estas sufiĉe proksima, por
 
-kuri tien, kaj ĝi estas malgranda; mi savos min tien; ĝi estas ja malgranda; kaj mia animo restos viva. 21 Kaj Li diris al li: Jen Mi kom-
-
-plezos al vi ankaŭ en ĉi tiu afero, kaj Mi ne renversos la urbon, pri
+kuri tien, kaj ĝi estas malgranda; mi savos min tien; ĝi estas ja malgranda; kaj mia animo restos viva. 21 Kaj Li diris al li: Jen Mi komplezos al vi ankaŭ en ĉi tiu afero, kaj Mi ne renversos la urbon, pri
 
 kiu vi parolis. 22 Rapide savu vin tien, ĉar Mi nenion povas fari, ĝis
 
@@ -1125,9 +1087,7 @@ Abraham leviĝis kaj iris al la loko, kie li estis starinta antaŭ la Eternulo; 
 
 tuta lando de la ĉirkaŭaĵo, kaj li vidis, ke jen fumo leviĝas de la tero kiel fumo el forno.
 
-29 Kaj kiam Dio estis pereiganta la urbojn de la ĉirkaŭaĵo, Li rememoris pri Abraham, kaj Li elirigis Loton el la mezo de la ruini-
-
-gado, kiam Li estis ruiniganta la urbojn, en kiuj loĝis Lot.
+29 Kaj kiam Dio estis pereiganta la urbojn de la ĉirkaŭaĵo, Li rememoris pri Abraham, kaj Li elirigis Loton el la mezo de la ruinigado, kiam Li estis ruiniganta la urbojn, en kiuj loĝis Lot.
 
 30 Kaj Lot eliris el Coar kaj ekloĝis sur la monto, kaj liaj du filinoj kun li; ĉar li timis loĝi en Coar. Kaj li loĝis en kaverno, li kaj liaj du filinoj. 31 Kaj la pli maljuna diris al la pli juna: Nia patro estas maljuna, kaj en la lando ne ekzistas viro, kiu envenus al ni laŭ la
 
@@ -1195,9 +1155,7 @@ sklavinojn, kaj ili komencis naski. 18 ĉar la Eternulo estis ŝlosinta
 
 ĉapitro
 
-1 Kaj la Eternulo rememoris Saran, kiel Li diris, kaj la Eternulo faris al Sara, kiel Li parolis. 2 Kaj Sara gravediĝis kaj naskis al Abra-
-
-ham filon en lia maljuneco, en la difinita tempo, pri kiu Dio al li
+1 Kaj la Eternulo rememoris Saran, kiel Li diris, kaj la Eternulo faris al Sara, kiel Li parolis. 2 Kaj Sara gravediĝis kaj naskis al Abraham filon en lia maljuneco, en la difinita tempo, pri kiu Dio al li
 
 diris. 3 Kaj Abraham donis al sia filo, kiu naskiĝis al li, kiun naskis al li Sara, la nomon Isaak. 4 Kaj Abraham cirkumcidis sian filon Isaak, kiam tiu havis la aĝon de ok tagoj, kiel ordonis al li Dio. 5 Kaj
 
@@ -1378,9 +1336,7 @@ parolis aŭdeble por la filoj de ˘et, kvarcent siklojn da arĝento, uzata en la
 
 kiu estis antaŭ Mamre, la kampo kaj la kaverno sur ĝi kaj ĉiuj arboj sur la kampo, inter ĉiuj ĝiaj limoj ĉirkaŭe, fariĝis 18 posedaĵo de Abraham antaŭ la okuloj de la filoj de ˘et, de ĉiuj, kiuj venis en la
 
-pordegon de lia urbo. 19 Kaj post tio Abraham enterigis sian edzinon Sara en la duobla kaverno de la kampo, antaŭ Mamre, kiu es-
-
-tas ˘ebron, en la lando Kanaana. 20 Kaj la kampo kaj la kaverno sur
+pordegon de lia urbo. 19 Kaj post tio Abraham enterigis sian edzinon Sara en la duobla kaverno de la kampo, antaŭ Mamre, kiu estas ˘ebron, en la lando Kanaana. 20 Kaj la kampo kaj la kaverno sur
 
 ĝi fariĝis tomba posedaĵo de Abraham, kiun li akiris de la filoj de
 
@@ -1411,9 +1367,7 @@ Dio de mia sinjoro Abraham, sukcesigu min hodiaŭ kaj faru favorkoraĵon al mia 
 
 akvo, kaj la filinoj de la urbanoj eliras, por ĉerpi akvon; 14 kaj la junulinon, al kiu mi diros: Volu klini vian kruĉon, ke mi trinku, kaj ŝi
 
-diros: Trinku, kaj mi trinkigos ankaŭ viajn kamelojn—ŝin Vi destinis por Via sklavo Isaak; kaj per tio mi sciiĝos, ke Vi faris favor-
-
-koraĵon al mia sinjoro. 15 Kaj antaŭ ol li finis paroli, jen eliras Rebe-ka, kiu estis naskita al Betuel, la filo de Milka, edzino de Na˛or,
+diros: Trinku, kaj mi trinkigos ankaŭ viajn kamelojn—ŝin Vi destinis por Via sklavo Isaak; kaj per tio mi sciiĝos, ke Vi faris favorkoraĵon al mia sinjoro. 15 Kaj antaŭ ol li finis paroli, jen eliras Rebe-ka, kiu estis naskita al Betuel, la filo de Milka, edzino de Na˛or,
 
 frato de Abraham; kaj ŝia kruĉo estis sur ŝia ŝultro. 16 Kaj la junulino estis tre belaspekta, virgulino, kiun ankoraŭ ne ekkonis viro. Kaj
 
@@ -1644,9 +1598,7 @@ vi faris al ni! preskaŭ jam kuŝiĝis unu el la popolo kun via edzino,
 
 kaj vi venigus sur nin krimon. 11 Kaj Abimele˛ faris ordonon al la
 
-tuta popolo jene: Kiu tuŝos ĉi tiun viron aŭ lian edzinon, tiu mortos. 12 Kaj Isaak semis en tiu lando, kaj havis en tiu jaro centoble-
-
-mezuran rikolton; kaj la Eternulo lin benis. 13 Kaj tiu homo grandiĝis kaj ĉiam pli kaj pli grandiĝadis, ĝis li fariĝis tre granda. 14 Kaj li havis tre multe da brutoj malgrandaj kaj brutoj grandaj kaj grandan servistaron; kaj la Filiŝtoj enviis lin. 15 Kaj ĉiujn putojn, kiujn elfosis la sklavoj de lia patro en la tempo de lia patro Abraham, la
+tuta popolo jene: Kiu tuŝos ĉi tiun viron aŭ lian edzinon, tiu mortos. 12 Kaj Isaak semis en tiu lando, kaj havis en tiu jaro centoblemezuran rikolton; kaj la Eternulo lin benis. 13 Kaj tiu homo grandiĝis kaj ĉiam pli kaj pli grandiĝadis, ĝis li fariĝis tre granda. 14 Kaj li havis tre multe da brutoj malgrandaj kaj brutoj grandaj kaj grandan servistaron; kaj la Filiŝtoj enviis lin. 15 Kaj ĉiujn putojn, kiujn elfosis la sklavoj de lia patro en la tempo de lia patro Abraham, la
 
 Filiŝtoj ŝtopis kaj plenigis ilin per tero. 16 Tiam Abimele˛ diris al
 
@@ -1799,9 +1751,7 @@ Vi deĵetos lian jugon de via kolo.
 
 patro; kaj Esav diris en sia koro: Baldaŭ venos la tagoj de funebro
 
-pro mia patro, tiam mi mortigos mian fraton Jakob. 42 Kaj oni raportis al Rebeka la vortojn de ŝia pli maljuna filo Esav; tiam ŝi sen-
-
-dis kaj vokis sian pli junan filon Jakob, kaj diris al li: Jen via frato Esav minacas mortigi vin; 43 tial nun, mia filo, aŭskultu mian voĉon;
+pro mia patro, tiam mi mortigos mian fraton Jakob. 42 Kaj oni raportis al Rebeka la vortojn de ŝia pli maljuna filo Esav; tiam ŝi sendis kaj vokis sian pli junan filon Jakob, kaj diris al li: Jen via frato Esav minacas mortigi vin; 43 tial nun, mia filo, aŭskultu mian voĉon;
 
 kaj leviĝu, forkuru al mia frato Laban en ˘aran; 44 kaj loĝu ĉe li
 
@@ -1817,9 +1767,7 @@ se Jakob prenos edzinon el ĉi tiuj ˘etidinoj, el la filinoj de la lando, tiam 
 
 ĉapitro
 
-1 Tiam Isaak alvokis Jakobon kaj benis lin, kaj ordonis al li, dirante: Ne prenu edzinon el la filinoj Kanaanaj. 2 Leviĝu, iru Mezopo-
-
-tamion, al la domo de Betuel, la patro de via patrino, kaj prenu al
+1 Tiam Isaak alvokis Jakobon kaj benis lin, kaj ordonis al li, dirante: Ne prenu edzinon el la filinoj Kanaanaj. 2 Leviĝu, iru Mezopotamion, al la domo de Betuel, la patro de via patrino, kaj prenu al
 
 vi el tie edzinon el la filinoj de Laban, la frato de via patrino. 3 Kaj Dio la Plejpotenca benu vin kaj fruktigu vin kaj multigu vin, kaj
 
@@ -1911,9 +1859,7 @@ Kaj Jakob ekamis Raęlon, kaj diris: Mi servos vin sep jarojn pro
 
 Raęl, via pli juna filino. 19 Tiam Laban diris: Pli bone estas, ke mi
 
-donu ŝin al vi, ol ke mi donu ŝin al alia viro; loĝu ĉe mi. 20 Kaj Jakob servis pro Raęl sep jarojn, kaj ili estis en liaj okuloj kiel kelke da tagoj, ĉar li amis ŝin. 21 Kaj Jakob diris al Laban: Donu mian edzinon, ĉar finiĝis mia tempo, kaj mi envenos al ŝi. 22 Kaj Laban kun-
-
-venigis ĉiujn homojn de tiu loko kaj faris festenon. 23 Sed vespere
+donu ŝin al vi, ol ke mi donu ŝin al alia viro; loĝu ĉe mi. 20 Kaj Jakob servis pro Raęl sep jarojn, kaj ili estis en liaj okuloj kiel kelke da tagoj, ĉar li amis ŝin. 21 Kaj Jakob diris al Laban: Donu mian edzinon, ĉar finiĝis mia tempo, kaj mi envenos al ŝi. 22 Kaj Laban kunvenigis ĉiujn homojn de tiu loko kaj faris festenon. 23 Sed vespere
 
 li prenis sian filinon Lea kaj enirigis ŝin al li; kaj tiu envenis al ŝi.
 
@@ -1941,13 +1887,9 @@ kaj li servis ĉe li ankoraŭ aliajn sep jarojn.
 
 uteron; sed Raęl estis senfrukta. 32 Kaj Lea gravediĝis kaj naskis
 
-filon, kaj ŝi donis al li la nomon Ruben, ĉar ŝi diris: La Eternulo vidis mian mizeron, kaj nun mia edzo min amos. 33 Kaj ŝi denove gra-
+filon, kaj ŝi donis al li la nomon Ruben, ĉar ŝi diris: La Eternulo vidis mian mizeron, kaj nun mia edzo min amos. 33 Kaj ŝi denove gravediĝis kaj naskis filon. Kaj ŝi diris: La Eternulo aŭdis, ke mi estas
 
-vediĝis kaj naskis filon. Kaj ŝi diris: La Eternulo aŭdis, ke mi estas
-
-malamata, tial Li donis al mi ankaŭ ĉi tiun; kaj ŝi donis al li la nomon Simeon. 34 Kaj ŝi denove gravediĝis kaj naskis filon. Kaj ŝi di-
-
-ris: La nunan fojon mia edzo aliĝos al mi, ĉar mi naskis al li tri filojn; tial al li estis donita la nomo Levi. 35 Kaj ŝi denove gravediĝis kaj
+malamata, tial Li donis al mi ankaŭ ĉi tiun; kaj ŝi donis al li la nomon Simeon. 34 Kaj ŝi denove gravediĝis kaj naskis filon. Kaj ŝi diris: La nunan fojon mia edzo aliĝos al mi, ĉar mi naskis al li tri filojn; tial al li estis donita la nomo Levi. 35 Kaj ŝi denove gravediĝis kaj
 
 
 naskis filon. Kaj ŝi diris: Nun mi dankos la Eternulon; tial ŝi donis
@@ -2021,9 +1963,7 @@ mi laboros ankaŭ por mia domo? 31 Kaj Laban diris: Kion mi donu
 
 al vi? Kaj Jakob diris: Donu al mi nenion; sed se vi faros al mi jenon, tiam mi denove paŝtos kaj gardos viajn ŝafojn: 32 mi pasos hodiaŭ
 
-tra via tuta ŝafaro; apartigu el ĝi ĉiun ŝafon mikskoloran kaj makulitan kaj ĉiun bruton nigran inter la ŝafoj, kaj makulitan kaj miksko-
-
-loran inter la kaproj; kaj ili estu mia rekompenco. 33 Kaj respondos
+tra via tuta ŝafaro; apartigu el ĝi ĉiun ŝafon mikskoloran kaj makulitan kaj ĉiun bruton nigran inter la ŝafoj, kaj makulitan kaj mikskoloran inter la kaproj; kaj ili estu mia rekompenco. 33 Kaj respondos
 
 por mi mia justeco en la morgaŭa tago, kiam vi venos vidi mian rekompencon; ĉiu el la kaproj, kiu ne estos mikskolora aŭ makulita,
 
@@ -2032,9 +1972,7 @@ kaj ĉiu el la ŝafoj, kiu ne estos nigra, estu rigardata kiel ŝtelita de mi.
 34 Kaj Laban diris: i estu, kiel vi diris. 35 Kaj li apartigis en tiu tago
 
 
-la virkaprojn striitajn kaj makulitajn kaj ĉiujn kaprinojn mikskolorajn kaj makulitajn, ĉiujn, kiuj havis sur si iom da blankaĵo, kaj ĉi-
-
-ujn nigrajn ŝafojn; kaj li transdonis ilin en la manojn de siaj filoj.
+la virkaprojn striitajn kaj makulitajn kaj ĉiujn kaprinojn mikskolorajn kaj makulitajn, ĉiujn, kiuj havis sur si iom da blankaĵo, kaj ĉiujn nigrajn ŝafojn; kaj li transdonis ilin en la manojn de siaj filoj.
 
 Kaj li faris interspacon de tritaga irado inter si kaj Jakob. Kaj Jakob paŝtis la restintajn ŝafojn de Laban. 37 Kaj Jakob prenis al si bastonojn el verdaj poploj, migdalarboj, kaj platanarboj, kaj senŝeligis sur ili blankajn striojn tiamaniere, ke la blankaĵo sur la bastonoj el-montriĝis. 38 Kaj li metis la skrapitajn bastonojn antaŭ la ŝafoj en la akvotrinkigajn kanalojn, al kiuj la ŝafoj venadis por trinki, kaj ili
 
@@ -2079,9 +2017,7 @@ patro, apartenas al ni kaj al niaj infanoj. Kaj nun ĉion, kion Dio al
 
 vi diris, faru. 17 Jakob leviĝis, kaj metis siajn infanojn kaj siajn edzinojn sur la kamelojn. 18 Kaj li forkondukis sian tutan brutaron kaj
 
-sian tutan havon, kiun li akiris, sian propraĵon, kiun li akiris en Mezopotamio, por iri al sia patro Isaak en la landon Kanaanan. 19 La-
-
-ban estis foririnta, por tondi siajn ŝafojn; tiam Raęl ŝtelis la domajn diojn de sia patro. 20 Jakob trompis la atenton de Laban la Siriano,
+sian tutan havon, kiun li akiris, sian propraĵon, kiun li akiris en Mezopotamio, por iri al sia patro Isaak en la landon Kanaanan. 19 Laban estis foririnta, por tondi siajn ŝafojn; tiam Raęl ŝtelis la domajn diojn de sia patro. 20 Jakob trompis la atenton de Laban la Siriano,
 
 ne dirante al li, ke li forkuras. 21 Kaj li rapide foriris kun ĉio, kion li havis. Kaj li transpasis la Riveron kaj direktiĝis al la monto Gilead.
 
@@ -2233,9 +2169,7 @@ favore. 21 Kaj la donaco pasis antaŭ li; sed li pasigis tiun nokton en
 
 la tendaro.
 
-22 Kaj li leviĝis en tiu nokto, kaj prenis siajn du edzinojn kaj siajn du sklavinojn kaj siajn dek unu infanojn, kaj transpasis la vade-
-
-jon de Jabok. 23 Kaj li prenis ilin kaj transirigis ilin trans la riveron, kaj transigis tion, kion li havis. 24 Kaj Jakob restis sola. Kaj iu luktis kun li ĝis la apero de la matenruĝo. 25 Vidinte, ke li ne povas lin
+22 Kaj li leviĝis en tiu nokto, kaj prenis siajn du edzinojn kaj siajn du sklavinojn kaj siajn dek unu infanojn, kaj transpasis la vadejon de Jabok. 23 Kaj li prenis ilin kaj transirigis ilin trans la riveron, kaj transigis tion, kion li havis. 24 Kaj Jakob restis sola. Kaj iu luktis kun li ĝis la apero de la matenruĝo. 25 Vidinte, ke li ne povas lin
 
 venki, tiu tuŝis la artikon de lia femuro; kaj la femuro de Jakob elartikiĝis, dum li luktis kun tiu. 26 Kaj tiu diris: Forliberigu min, ĉar leviĝis la matenruĝo. Sed li diris: Mi ne forliberigos vin, antaŭ ol vi min benos. 27 Kaj tiu diris al li: Kia estas via nomo? Kaj li respondis:
 
@@ -2287,9 +2221,7 @@ vojon al Seir. 17 Kaj Jakob ekiris al Sukot kaj konstruis al si domon,
 
 kaj por siaj brutoj li faris kabanojn; tial la loko ricevis la nomon Sukot. 18 Veninte el Mezopotamio, Jakob alvenis bonstate en la urbo
 
-de ŝeęm, kiu estas en la lando Kanaana; kaj li starigis sian tendaron antaŭ la urbo. 19 Kaj la kampoparton, sur kiu li starigis sian ten-
-
-don, li aĉetis el la manoj de la filoj de ˘amor, la patro de ŝeęm,
+de ŝeęm, kiu estas en la lando Kanaana; kaj li starigis sian tendaron antaŭ la urbo. 19 Kaj la kampoparton, sur kiu li starigis sian tendon, li aĉetis el la manoj de la filoj de ˘amor, la patro de ŝeęm,
 
 por cent kesitoj. 20 Kaj li starigis tie altaron, kaj li nomis ĝin El, la Dio de Izrael.
 
@@ -2345,9 +2277,7 @@ Kaj ˘amoron kaj lian filon ŝeęm ili mortigis per glavo, kaj prenis
 
 Dinan el la domo de ŝeęm kaj eliris. 27 La filoj de Jakob venis al la
 
-mortigitoj, kaj prirabis la urbon pro tio, ke ili senhonorigis ilian fratinon. 28 Iliajn ŝafojn kaj iliajn bovojn kaj iliajn azenojn kaj ĉion, kio estis en la urbo, kaj tion, kio estis sur la kampo, ili prenis. 29 Kaj ilian tutan riĉon kaj ĉiujn iliajn infanojn kaj iliajn edzinojn ili malliberigis, kaj rabis ĉion, kio estis en la domoj. 30 Tiam Jakob diris al Simeon kaj al Levi: Vi afliktis min kaj faris min malaminda por la lo-
-
-ĝantoj de la lando, por la Kanaanidoj kaj Perizidoj. Mi havas ja malmulte da homoj; kiam ili kolektiĝos kontraŭ mi kaj venkobatos min,
+mortigitoj, kaj prirabis la urbon pro tio, ke ili senhonorigis ilian fratinon. 28 Iliajn ŝafojn kaj iliajn bovojn kaj iliajn azenojn kaj ĉion, kio estis en la urbo, kaj tion, kio estis sur la kampo, ili prenis. 29 Kaj ilian tutan riĉon kaj ĉiujn iliajn infanojn kaj iliajn edzinojn ili malliberigis, kaj rabis ĉion, kio estis en la domoj. 30 Tiam Jakob diris al Simeon kaj al Levi: Vi afliktis min kaj faris min malaminda por la loĝantoj de la lando, por la Kanaanidoj kaj Perizidoj. Mi havas ja malmulte da homoj; kiam ili kolektiĝos kontraŭ mi kaj venkobatos min,
 
 tiam estos ekstermita mi kaj mia domo. 31 Sed ili diris: ĉu estas permesite agi kun nia fratino kiel kun publikulino?
 
@@ -2403,9 +2333,7 @@ la turo Eder. 22 En la tempo, kiam Izrael loĝis en tiu lando, Ruben
 iris kaj kuŝis kun Bilha, la kromvirino de lia patro. Kaj pri tio aŭdis Izrael.
 
 
-La filoj de Jakob estis dek du: 23 la filoj de Lea: Ruben, la unuenaskito de Jakob, kaj Simeon kaj Levi kaj Jehuda kaj Isaąr kaj Ze-
-
-bulun; 24 la filoj de Raęl: Jozef kaj Benjamen; 25 kaj la filoj de Bilha, sklavino de Raęl: Dan kaj Naftali; 26 kaj la filoj de Zilpa, skla-
+La filoj de Jakob estis dek du: 23 la filoj de Lea: Ruben, la unuenaskito de Jakob, kaj Simeon kaj Levi kaj Jehuda kaj Isaąr kaj Zebulun; 24 la filoj de Raęl: Jozef kaj Benjamen; 25 kaj la filoj de Bilha, sklavino de Raęl: Dan kaj Naftali; 26 kaj la filoj de Zilpa, skla-
 
 vino de Lea: Gad kaj Aŝer. Tio estas la filoj de Jakob, kiuj naskiĝis
 
@@ -2417,9 +2345,7 @@ sata de vivo. Kaj lin enterigis liaj filoj Esav kaj Jakob.
 
 ĉapitro
 
-1 Jen estas la generaciaro de Esav, kiu ankaŭ estas Edom. 2 Esav prenis siajn edzinojn el la Kanaanidinoj: Adan, filinon de Elon la ˘eti-
-
-do, kaj Oholibaman, filinon de Ana, filino de Cibeon la ˘ivido, 3 kaj
+1 Jen estas la generaciaro de Esav, kiu ankaŭ estas Edom. 2 Esav prenis siajn edzinojn el la Kanaanidinoj: Adan, filinon de Elon la ˘etido, kaj Oholibaman, filinon de Ana, filino de Cibeon la ˘ivido, 3 kaj
 
 Basmaton, filinon de Iŝmael, fratinon de Nebajot. 4 Kaj Ada naskis
 
@@ -2431,9 +2357,7 @@ siajn filojn kaj siajn filinojn kaj ĉiujn siajn domanojn kaj sian havon kaj ĉi
 
 ĉar ilia havo estis tiel granda, ke ili ne povis loĝi kune; kaj la lando, en kiu ili vivis fremdule, ne povis teni ilin pro la grandeco de iliaj brutaroj. 8 Kaj Esav ekloĝis sur la monto Seir; Esav estas ankaŭ
 
-Edom. 9 Kaj jen estas la generaciaro de Esav, la patro de la Edomidoj, sur la monto Seir: 10 jen estas la nomoj de la filoj de Esav: Eli-
-
-faz, filo de Ada, edzino de Esav; Reuel, filo de Basmat, edzino de
+Edom. 9 Kaj jen estas la generaciaro de Esav, la patro de la Edomidoj, sur la monto Seir: 10 jen estas la nomoj de la filoj de Esav: Elifaz, filo de Ada, edzino de Esav; Reuel, filo de Basmat, edzino de
 
 Esav. 11 Kaj la filoj de Elifaz estis: Teman, Omar, Cefo kaj Gatam kaj
 
@@ -2472,9 +2396,7 @@ Timna. 23 Kaj jen estas la filoj de ŝobal: Alvan kaj Manaąt kaj Ebal,
 
 ŝefo kaj Onam. 24 Kaj jen estas la infanoj de Cibeon: Aja kaj Ana. Tio
 
-estas tiu Ana, kiu trovis la varmajn akvojn en la dezerto, kiam li paŝtis la azenojn de sia patro Cibeon. 25 Kaj jen estas la infanoj de Ana: Diŝon, kaj Oholibama, filino de Ana. 26 Kaj jen estas la filoj de Di-
-
-ŝon: ˘emdan kaj Eŝban kaj Jitran kaj Keran. 27 Jen estas la filoj de
+estas tiu Ana, kiu trovis la varmajn akvojn en la dezerto, kiam li paŝtis la azenojn de sia patro Cibeon. 25 Kaj jen estas la infanoj de Ana: Diŝon, kaj Oholibama, filino de Ana. 26 Kaj jen estas la filoj de Diŝon: ˘emdan kaj Eŝban kaj Jitran kaj Keran. 27 Jen estas la filoj de
 
 Ecer: Bilhan kaj Zaavan kaj Akan. 28 Jen estas la filoj de Diŝan: Uc
 
@@ -2497,9 +2419,7 @@ Kiam mortis Samla, ekreĝis anstataŭ li ŝaul el Re˛obot ĉe la Rivero. 38 Kia
 
 bor. 39 Kiam mortis Baal-˘anan, filo de A˛bor, ekreĝis anstataŭ li
 
-Hadar; la nomo de lia urbo estis Pau, kaj la nomo de lia edzino estis Mehetabel, filino de Matred, filino de Me-Zahab. 40 Kaj jen es-
-
-tas la nomoj de la ĉefoj de Esav, laŭ iliaj gentoj, lokoj, kaj nomoj:
+Hadar; la nomo de lia urbo estis Pau, kaj la nomo de lia edzino estis Mehetabel, filino de Matred, filino de Me-Zahab. 40 Kaj jen estas la nomoj de la ĉefoj de Esav, laŭ iliaj gentoj, lokoj, kaj nomoj:
 
 ĉefo Timna, ĉefo Alva, ĉefo Jetet, 41 ĉefo Oholibama, ĉefo Ela, ĉefo
 
@@ -2563,9 +2483,7 @@ Iŝmaelidoj, por ke nia mano ne metiĝu sur lin; ĉar li estas nia frato, nia ka
 
 Midjanidoj, la komercistoj, preteriris, ili eltiris kaj levis Jozefon el la puto kaj vendis Jozefon al la Iŝmaelidoj por dudek arĝentaj moneroj; kaj tiuj forkondukis Jozefon al Egiptujo. 29 Kiam Ruben revenis al la puto, li vidis, ke Jozef ne estas en la puto. Kaj li disŝiris siajn vestojn. 30 Kaj li reiris al siaj fratoj, kaj diris: La knabo forestas, kaj kien mi nun iros? 31 Kaj ili prenis la veston de Jozef kaj buĉis
 
-kapron kaj trempis la veston en la sango. 32 Kaj ili sendis la mikskoloran veston kaj venigis ĝin al sia patro, kaj dirigis: ĉi tion ni tro-
-
-vis; rigardu, ĉu ĝi estas la vesto de via filo aŭ ne. 33 Kaj li rekonis ĝin, kaj diris: i estas la vesto de mia filo! sovaĝa besto lin formanĝis!
+kapron kaj trempis la veston en la sango. 32 Kaj ili sendis la mikskoloran veston kaj venigis ĝin al sia patro, kaj dirigis: ĉi tion ni trovis; rigardu, ĉu ĝi estas la vesto de via filo aŭ ne. 33 Kaj li rekonis ĝin, kaj diris: i estas la vesto de mia filo! sovaĝa besto lin formanĝis!
 
 disŝirita estas Jozef! 34 Kaj Jakob disŝiris siajn vestojn kaj metis sakaĵon ĉirkaŭ sian lumbon kaj funebris pri sia filo multe da tagoj. 35 Kaj ĉiuj liaj filoj kaj filinoj penis konsoli lin, sed li ne volis konsoliĝi, kaj diris: En funebro mi iros en ŝeolon al mia filo. Tiel ploris pri li lia patro. 36 Sed la Midjanidoj vendis lin en Egiptujo al Potifar, kortegano de Faraono, estro de la korpogardistoj.
 
@@ -2582,9 +2500,7 @@ de iu Kanaanido, nomata ŝua, kaj li prenis ŝin kaj envenis al ŝi. 3 Kaj ŝi g
 
 Jehuda estis en Kezib, kiam ŝi naskis tiun. 6 Kaj Jehuda prenis edzinon por sia unuenaskito Er, kaj ŝia nomo estis Tamar. 7 Sed Er, la
 
-unuenaskito de Jehuda, estis malbona antaŭ la okuloj de la Eternulo, kaj la Eternulo lin mortigis. 8 Tiam Jehuda diris al Onan: Enve-
-
-nu al la edzino de via frato, kaj boedziĝu kun ŝi kaj naskigu idaron
+unuenaskito de Jehuda, estis malbona antaŭ la okuloj de la Eternulo, kaj la Eternulo lin mortigis. 8 Tiam Jehuda diris al Onan: Envenu al la edzino de via frato, kaj boedziĝu kun ŝi kaj naskigu idaron
 
 al via frato. 9 Sed Onan sciis, ke ne por li estos la idaro; tial, envenante al la edzino de sia frato, li elverŝadis la semon sur la teron,
 
@@ -2615,23 +2531,17 @@ kiu estas en via mano. Kaj li donis al ŝi kaj envenis al ŝi, kaj ŝi gravediĝ
 
 la kapron per sia amiko la Adulamano, por preni la garantiaĵon el
 
-la manoj de la virino; sed li ŝin ne trovis. 21 Kaj li demandis la homojn de ŝia loko, dirante: Kie estas la publikulino, kiu sidis en Ena-
-
-im ĉe la vojo? Kaj ili diris: ĉi tie ne estis publikulino. 22 Kaj li revenis al Jehuda, kaj diris: Mi ŝin ne trovis, kaj ankaŭ la homoj de la
+la manoj de la virino; sed li ŝin ne trovis. 21 Kaj li demandis la homojn de ŝia loko, dirante: Kie estas la publikulino, kiu sidis en Enaim ĉe la vojo? Kaj ili diris: ĉi tie ne estis publikulino. 22 Kaj li revenis al Jehuda, kaj diris: Mi ŝin ne trovis, kaj ankaŭ la homoj de la
 
 loko diris, ke tie ne estis publikulino. 23 Tiam Jehuda diris: ŝi prenu ĝin al si, por ke ni ne estu mokataj; mi sendis ja ĉi tiun kapron,
 
 sed vi ŝin ne trovis. 24 Post la paso de tri monatoj oni sciigis al Jehuda, dirante: Tamar, via bofilino, malĉastiĝis, kaj ŝi eĉ gravediĝis
 
-de malĉasteco. Tiam Jehuda diris: Elkonduku ŝin, kaj oni ŝin brulmortigu. 25 Kiam oni ŝndukis, ŝi sendis, ke oni diru al ŝia bopa-
-
-tro: Mi gravediĝis de la viro, al kiu apartenas ĉi tio. Kaj ŝi diris: Re-konu, al kiu apartenas la sigelilo kaj la ŝnuretoj kaj ĉi tiu bastono.
+de malĉasteco. Tiam Jehuda diris: Elkonduku ŝin, kaj oni ŝin brulmortigu. 25 Kiam oni ŝndukis, ŝi sendis, ke oni diru al ŝia bopatro: Mi gravediĝis de la viro, al kiu apartenas ĉi tio. Kaj ŝi diris: Re-konu, al kiu apartenas la sigelilo kaj la ŝnuretoj kaj ĉi tiu bastono.
 
 26 Kaj Jehuda rekonis, kaj li diris: ŝi estas pli prava ol mi, ĉar mi ne donis ŝin al mia filo ŝela. Kaj li ŝin ne plue konis. 27 Kiam ŝi devis
 
-naski, montriĝis, ke ĝemeloj estas en ŝia ventro. 28 Kaj kiam ŝi estis naskanta, elŝoviĝis la mano de unu infano; kaj la akuŝistino pre-
-
-nis kaj alligis al la mano ruĝan fadenon, dirante: ĉi tiu eliris la unua.
+naski, montriĝis, ke ĝemeloj estas en ŝia ventro. 28 Kaj kiam ŝi estis naskanta, elŝoviĝis la mano de unu infano; kaj la akuŝistino prenis kaj alligis al la mano ruĝan fadenon, dirante: ĉi tiu eliris la unua.
 
 29 Sed kiam li retiris sian manon, eliris lia frato. Kaj ŝi diris: Kial vi faris por vi traŝiron? Kaj oni donis al li la nomon Perec. 30 Poste eliris lia frato, kiu havis sur sia mano la ruĝan fadenon. Kaj oni donis al
 
@@ -2658,24 +2568,15 @@ lasis ĉion, kion li havis, en la manoj de Jozef, kaj li sciis pri nenio, krom n
 
 Jozefon, kaj diris: Kuŝiĝu kun mi. 8 Sed li rifuzis, kaj li diris al la edzino de sia sinjoro: Jen, mia sinjoro kontrolas ĉe mi nenion en la
 
-domo, kaj ĉion, kion li havas, li transdonis en miajn manojn; 9 neniu en ĉi tiu domo estas pli granda ol mi, kaj li retenis de mi neni-
+domo, kaj ĉion, kion li havas, li transdonis en miajn manojn; 9 neniu en ĉi tiu domo estas pli granda ol mi, kaj li retenis de mi nenion, krom vi, ĉar vi estas lia edzino. Kiel do mi faros ĉi tiun grandan
 
-on, krom vi, ĉar vi estas lia edzino. Kiel do mi faros ĉi tiun grandan
+malbonagon kaj pekos antaŭ Dio? 10 Dum ŝi paroladis al Jozef ĉiutage kaj li ne volis obei ŝin kaj kuŝiĝi kun ŝi kaj esti kun ŝi, 11 okazis unu tagon, ke li venis en la domon, por fari sian laboron, kaj neniu el la domanoj estis en la domo; 12 tiam ŝi kaptis lin je lia vesto, dirante: Kuŝiĝu kun mi. Sed li lasis sian veston en ŝiaj manoj kaj forkuris for el la domo. 13 Kaj kiam ŝi vidis, ke li lasis sian veston en ŝia mano kaj forkuris el la domo, 14 ŝi vokis siajn domanojn, kaj diris al
 
-malbonagon kaj pekos antaŭ Dio? 10 Dum ŝi paroladis al Jozef ĉiutage kaj li ne volis obei ŝin kaj kuŝiĝi kun ŝi kaj esti kun ŝi, 11 okazis unu tagon, ke li venis en la domon, por fari sian laboron, kaj ne-
-
-niu el la domanoj estis en la domo; 12 tiam ŝi kaptis lin je lia vesto, dirante: Kuŝiĝu kun mi. Sed li lasis sian veston en ŝiaj manoj kaj forkuris for el la domo. 13 Kaj kiam ŝi vidis, ke li lasis sian veston en ŝia mano kaj forkuris el la domo, 14 ŝi vokis siajn domanojn, kaj diris al
-
-ili: Rigardu, li venigis al ni Hebreon, por moki nin; ĉi tiu venis al mi, por kuŝiĝi kun mi; sed mi ekkriis per laŭta voĉo; 15 kaj kiam li aŭdis, ke mi ekkriis per laŭta voĉo, li lasis sian veston ĉe mi kaj forku-76
-
-
-ris for el la domo. 16 Kaj ŝi kuŝigis lian veston apud si, ĝis lia sinjoro venis en sian domon. 17 Kaj ŝi rakontis al li tion saman, dirante: La
+ili: Rigardu, li venigis al ni Hebreon, por moki nin; ĉi tiu venis al mi, por kuŝiĝi kun mi; sed mi ekkriis per laŭta voĉo; 15 kaj kiam li aŭdis, ke mi ekkriis per laŭta voĉo, li lasis sian veston ĉe mi kaj forkuris for el la domo. 16 Kaj ŝi kuŝigis lian veston apud si, ĝis lia sinjoro venis en sian domon. 17 Kaj ŝi rakontis al li tion saman, dirante: La
 
 sklavo, la Hebreo, kiun vi venigis al ni, venis al mi, por petoli kun
 
-mi; 18 sed kiam mi laŭte ekkriis, li lasis sian veston ĉe mi kaj elkuris el la domo. 19 Kiam lia sinjoro aŭdis la vortojn de sia edzino, ki-
-
-ujn ŝi diris al li, parolante: Tiel agis kun mi via sklavo—tiam li forte ekkoleris. 20 Kaj la sinjoro de Jozef prenis lin kaj fordonis lin en malliberejon, en la lokon, kie la malliberuloj de la reĝo estis tenataj; kaj li estis tie en la malliberejo. 21 Kaj la Eternulo estis kun Jozef kaj estis favorkora al li kaj havigis al li la favoron de la estro de la malliberejo. 22 Kaj la estro de la malliberejo transdonis en la manojn de Jozef ĉiujn malliberulojn, kiuj estis en la malliberejo; kaj ĉio, kion ili tie faris, estis farata sub lia kontrolo. 23 La estro de la malliberejo rigardis nenion, kio estis sub lia disponado, ĉar la Eter-
+mi; 18 sed kiam mi laŭte ekkriis, li lasis sian veston ĉe mi kaj elkuris el la domo. 19 Kiam lia sinjoro aŭdis la vortojn de sia edzino, kiujn ŝi diris al li, parolante: Tiel agis kun mi via sklavo—tiam li forte ekkoleris. 20 Kaj la sinjoro de Jozef prenis lin kaj fordonis lin en malliberejon, en la lokon, kie la malliberuloj de la reĝo estis tenataj; kaj li estis tie en la malliberejo. 21 Kaj la Eternulo estis kun Jozef kaj estis favorkora al li kaj havigis al li la favoron de la estro de la malliberejo. 22 Kaj la estro de la malliberejo transdonis en la manojn de Jozef ĉiujn malliberulojn, kiuj estis en la malliberejo; kaj ĉio, kion ili tie faris, estis farata sub lia kontrolo. 23 La estro de la malliberejo rigardis nenion, kio estis sub lia disponado, ĉar la Eter-
 
 nulo estis kun li; kaj ĉion, kion li faris, la Eternulo sukcesigis.
 
@@ -2694,13 +2595,9 @@ nokto, ĉiu kun aparta signifo de la sonĝo, la vinisto kaj la bakisto de la re�
 
 domo de lia sinjoro, dirante: Kial viaj vizaĝoj estas ĉagrenitaj hodiaŭ? 8 Kaj ili diris al li: Ni sonĝis sonĝon, sed estas ĉi tie neniu, kiu
 
-ĝin signifoklarigus. Kaj Jozef diris al ili: La signifoklarigoj apartenas al Dio; tamen rakontu al mi. 9 Tiam la vinistestro rakontis sian sonĝon al Jozef, kaj diris al li: En mia sonĝo mi vidis antaŭ mi vinber-
+ĝin signifoklarigus. Kaj Jozef diris al ili: La signifoklarigoj apartenas al Dio; tamen rakontu al mi. 9 Tiam la vinistestro rakontis sian sonĝon al Jozef, kaj diris al li: En mia sonĝo mi vidis antaŭ mi vinbertrunkon; 10 la trunko havis tri branĉojn; apenaŭ ĝi ekfloris, tuj aperis sur ĝi beraroj kun maturaj beroj; 11 kaj la pokalo de Faraono estis
 
-trunkon; 10 la trunko havis tri branĉojn; apenaŭ ĝi ekfloris, tuj aperis sur ĝi beraroj kun maturaj beroj; 11 kaj la pokalo de Faraono estis
-
-en mia mano; kaj mi prenis la berojn, kaj mi elpremis ilin en la pokalon de Faraono, kaj mi donis la pokalon en la manon de Farao-
-
-no. 12 Kaj Jozef diris al li: Jen estas ĝia signifoklarigo: la tri branĉoj estas tri tagoj; 13 post tri tagoj Faraono levos vian kapon kaj redonos al vi vian oficon, kaj vi donos la pokalon de Faraono en lian
+en mia mano; kaj mi prenis la berojn, kaj mi elpremis ilin en la pokalon de Faraono, kaj mi donis la pokalon en la manon de Faraono. 12 Kaj Jozef diris al li: Jen estas ĝia signifoklarigo: la tri branĉoj estas tri tagoj; 13 post tri tagoj Faraono levos vian kapon kaj redonos al vi vian oficon, kaj vi donos la pokalon de Faraono en lian
 
 manon laŭ la maniero de antaŭe, kiam vi estis lia vinisto. 14 Sed
 
@@ -2741,9 +2638,7 @@ sep spikoj leviĝas sur unu spiktrunko, dikaj kaj bonaj. 6 Sed jen sep
 
 spikoj, maldikaj kaj bruligitaj de la orienta vento, elkreskas post ili.
 
-7 Kaj la maldikaj spikoj englutis la sep spikojn dikajn kaj plenajn. Kaj Faraono vekiĝis, kaj vidis, ke tio estis sonĝo. 8 En la mateno lia spirito afliktiĝis; kaj li sendis kaj vokigis ĉiujn sorĉistojn de Egiptujo kaj ĉiujn ĝiajn saĝulojn, kaj Faraono rakontis al ili sian sonĝon; sed neniu povis signifoklarigi ĝin al Faraono. 9 Tiam la vinistestro ekparolis al Faraono, dirante: Miajn pekojn mi rememoras hodiaŭ. 10 Fa-
-
-raono koleris siajn sklavojn, kaj metis min en malliberejon en la
+7 Kaj la maldikaj spikoj englutis la sep spikojn dikajn kaj plenajn. Kaj Faraono vekiĝis, kaj vidis, ke tio estis sonĝo. 8 En la mateno lia spirito afliktiĝis; kaj li sendis kaj vokigis ĉiujn sorĉistojn de Egiptujo kaj ĉiujn ĝiajn saĝulojn, kaj Faraono rakontis al ili sian sonĝon; sed neniu povis signifoklarigi ĝin al Faraono. 9 Tiam la vinistestro ekparolis al Faraono, dirante: Miajn pekojn mi rememoras hodiaŭ. 10 Faraono koleris siajn sklavojn, kaj metis min en malliberejon en la
 
 domon de la estro de la korpogardistoj, min kaj la bakistestron.
 
@@ -2753,9 +2648,7 @@ aparta signifo. 12 Kaj tie estis kun ni Hebrea junulo, sklavo de la estro de la 
 
 14 Tiam Faraono sendis alvoki Jozefon; kaj oni rapide eligis lin el la
 
-malliberejo, kaj li sin razis kaj ŝanĝis siajn vestojn kaj venis al Faraono., 15 Kaj Faraono diris al Jozef: Mi sonĝis sonĝon, kaj neniu po-
-
-vas ĝin klarigi; sed pri vi mi aŭdis, ke kiam vi aŭdas sonĝon, vi tuj
+malliberejo, kaj li sin razis kaj ŝanĝis siajn vestojn kaj venis al Faraono., 15 Kaj Faraono diris al Jozef: Mi sonĝis sonĝon, kaj neniu povas ĝin klarigi; sed pri vi mi aŭdis, ke kiam vi aŭdas sonĝon, vi tuj
 
 ĝin klarigas. 16 Kaj Jozef respondis al Faraono, dirante: i ne dependas de mi; Dio respondos bonon al Faraono. 17 Kaj Faraono diris al
 
@@ -2788,9 +2681,7 @@ abundeco en la Egipta lando, kaj la malsato konsumos la teron.
 
 Kaj ne restos postesigno de la abundeco en la lando, pro tiu malsato, kiu venos poste, ĉar ĝi estos tre malfacila. 32 Kaj se la sonĝo
 
-dufoje ripetiĝis al Faraono, tio montras, ke la afero estas firme decidita de Dio, kaj Dio rapidos plenumi tion. 33 Kaj nun Faraono el-
-
-serĉu homon kompetentan kaj saĝan kaj estrigu lin super la Egipta
+dufoje ripetiĝis al Faraono, tio montras, ke la afero estas firme decidita de Dio, kaj Dio rapidos plenumi tion. 33 Kaj nun Faraono elserĉu homon kompetentan kaj saĝan kaj estrigu lin super la Egipta
 
 lando; 34 Faraono ordonu, ke li starigu observistojn en la lando kaj
 
@@ -2799,9 +2690,7 @@ prenadu kvinonon de ĉiuj produktoj de la Egipta tero dum la sep
 jaroj de abundeco. 35 Kaj oni kolektu la tutan manĝaĵon de tiuj venontaj bonaj jaroj, kaj oni amasigu manĝeblan grenon en la urboj
 
 
-sub la disponon de Faraono, kaj oni ĝnservu. 36 Kaj tiu manĝaĵo estos provizo por la lando por la sep jaroj de malsato, kiuj es-
-
-tos en la Egipta lando, por ke la lando ne pereu de malsato. 37 Kaj
+sub la disponon de Faraono, kaj oni ĝnservu. 36 Kaj tiu manĝaĵo estos provizo por la lando por la sep jaroj de malsato, kiuj estos en la Egipta lando, por ke la lando ne pereu de malsato. 37 Kaj
 
 tio plaĉis al Faraono kaj al ĉiuj liaj servantoj. 38 Kaj Faraono diris al siaj servantoj: ĉu ni povus trovi tian homon, kiel li, en kiu estas la
 
@@ -2840,9 +2729,7 @@ diris al ĉiuj Egiptoj: Iru al Jozef, kaj kion li diros al vi, tion faru.
 
 La malsato estis en la tuta lando. Jozef malfermis ĉiujn grenejojn,
 
-kaj vendadis al la Egiptoj. Kaj la malsato estis tre granda en la Egipta lando. 57 Kaj el ĉiuj landoj oni venadis Egiptujon, por aĉeti de Jo-
-
-zef, ĉar la malsato estis tre granda en ĉiuj landoj.
+kaj vendadis al la Egiptoj. Kaj la malsato estis tre granda en la Egipta lando. 57 Kaj el ĉiuj landoj oni venadis Egiptujon, por aĉeti de Jozef, ĉar la malsato estis tre granda en ĉiuj landoj.
 
 ĉapitro
 
@@ -2991,13 +2878,9 @@ porcioj de ĉiuj. Kaj ili trinkis kaj ebriiĝis kun li.
 
 1 Kaj Jozef ordonis al la estro de sia domo jene: Plenigu la sakojn de
 
-tiuj homoj per greno tiom, kiom ili nur povas porti, kaj metu la monon de ĉiu en la aperturon de lia sako; 2 kaj mian pokalon, la arĝen-
+tiuj homoj per greno tiom, kiom ili nur povas porti, kaj metu la monon de ĉiu en la aperturon de lia sako; 2 kaj mian pokalon, la arĝentan pokalon, metu en la aperturon de la sako de la plej juna, kune
 
-tan pokalon, metu en la aperturon de la sako de la plej juna, kune
-
-kun la mono por lia greno. Kaj tiu faris, kiel Jozef diris. 3 Kiam eklumis la mateno, oni forsendis la homojn, ilin kaj iliajn azenojn. 4 Kiam ili eliris el la urbo kaj ankoraŭ ne estis malproksime, Jozef di-
-
-ris al la estro de sia domo: Leviĝu, kuru post tiuj homoj kaj kiam vi
+kun la mono por lia greno. Kaj tiu faris, kiel Jozef diris. 3 Kiam eklumis la mateno, oni forsendis la homojn, ilin kaj iliajn azenojn. 4 Kiam ili eliris el la urbo kaj ankoraŭ ne estis malproksime, Jozef diris al la estro de sia domo: Leviĝu, kuru post tiuj homoj kaj kiam vi
 
 atingos ilin, diru al ili: Kial vi pagis malbonon por bono? 5 i estas
 
@@ -3196,9 +3079,7 @@ la lando Goŝen. 5 Tiam Faraono diris al Jozef jene: Via patro kaj viaj
 
 fratoj venis al vi; 6 la lando Egipta estas antaŭ vi; en la plej bona loko de la lando loĝigu vian patron kaj viajn fratojn; ili loĝu en la lando
 
-Goŝen; kaj se vi scias, ke estas inter ili kapablaj homoj, faru ilin ad-ministrantoj de miaj brutoj. 7 Kaj Jozef enkondukis sian patron Jakob kaj starigis lin antaŭ Faraono; kaj Jakob benis Faraonon. 8 Fa-
-
-raono diris al Jakob: Kian aĝon vi havas? 9 Kaj Jakob diris al Faraono: La nombro de la jaroj de mia migrado estas cent tridek jaroj;
+Goŝen; kaj se vi scias, ke estas inter ili kapablaj homoj, faru ilin ad-ministrantoj de miaj brutoj. 7 Kaj Jozef enkondukis sian patron Jakob kaj starigis lin antaŭ Faraono; kaj Jakob benis Faraonon. 8 Faraono diris al Jakob: Kian aĝon vi havas? 9 Kaj Jakob diris al Faraono: La nombro de la jaroj de mia migrado estas cent tridek jaroj;
 
 malmultaj kaj malbonaj estis la jaroj de mia vivo, kaj ili ne atingis
 
@@ -3270,9 +3151,7 @@ diris. 31 Kaj li diris: ĵuru al mi. Kaj tiu ĵuris. Kaj Izrael adorkliniĝis su
 
 streĉis siajn fortojn kaj sidiĝis sur la lito. 3 Kaj Jakob diris al Jozef: Dio la Plejpotenca aperis al mi en Luz, en la lando Kanaana, kaj benis min. 4 Kaj Li diris al mi: Mi fruktigos vin kaj multigos vin kaj
 
-faros vin amaso da popoloj, kaj Mi donos ĉi tiun landon al via idaro post vi kiel eternan posedaĵon. 5 Kaj nun viaj du filoj, kiuj naski-
-
-ĝis al vi en la lando Egipta antaŭ mia alveno al vi en Egiptujon, estas miaj; Efraim kaj Manase estu al mi, kiel Ruben kaj Simeon. 6 Sed
+faros vin amaso da popoloj, kaj Mi donos ĉi tiun landon al via idaro post vi kiel eternan posedaĵon. 5 Kaj nun viaj du filoj, kiuj naskiĝis al vi en la lando Egipta antaŭ mia alveno al vi en Egiptujon, estas miaj; Efraim kaj Manase estu al mi, kiel Ruben kaj Simeon. 6 Sed
 
 viaj infanoj, kiuj naskiĝos al vi post ili, estu viaj; per la nomo de siaj fratoj ili estos nomataj en sia hereda parto. 7 Kiam mi venis el Mezopotamio, mortis ĉe mi Raęl en la lando Kanaana, dum la vojo,
 
@@ -3293,9 +3172,7 @@ mano, kontraŭ la dekstra de Izrael, kaj alkondukis ilin al li. 14 Sed
 
 Izrael etendis sian dekstran manon kaj metis ĝin sur la kapon de
 
-Efraim, kvankam li estis la pli juna, kaj sian maldekstran sur la kapon de Manase; li intence tiel faris per siaj manoj, ĉar Manase es-
-
-tis la unuenaskito. 15 Kaj li benis Jozefon, kaj diris: Dio, antaŭ kiu
+Efraim, kvankam li estis la pli juna, kaj sian maldekstran sur la kapon de Manase; li intence tiel faris per siaj manoj, ĉar Manase estis la unuenaskito. 15 Kaj li benis Jozefon, kaj diris: Dio, antaŭ kiu
 
 iradis miaj patroj Abraham kaj Isaak, Dio, kiu paŝtis min de mia
 
@@ -3508,13 +3385,9 @@ kvardek tagoj; ĉar tiel longe daŭras la tagoj de balzamado. Kaj la
 
 Egiptoj ploris pri li sepdek tagojn.
 
-4 Kiam pasis la tagoj de lia priplorado, Jozef ekparolis al la domanoj de Faraono, dirante: Se mi akiris vian favoron, diru al Fara-
+4 Kiam pasis la tagoj de lia priplorado, Jozef ekparolis al la domanoj de Faraono, dirante: Se mi akiris vian favoron, diru al Faraono jene: 5 Mia patro ĵurigis min, dirante: Jen mi mortas; en mia
 
-ono jene: 5 Mia patro ĵurigis min, dirante: Jen mi mortas; en mia
-
-tombo, kiun mi elfosis al mi en la lando Kanaana, tie vi min enterigu. Nun mi volus iri, enterigi mian patron, kaj reveni. 6 Kaj Fara-
-
-ono diris: Iru kaj enterigu vian patron, kiel li ĵurigis vin. 7 Kaj Jozef iris, por enterigi sian patron; kaj kun li iris ĉiuj servantoj de Faraono, la ĉefoj de lia domo kaj ĉiuj ĉefoj de la lando Egipta, 8 kaj la
+tombo, kiun mi elfosis al mi en la lando Kanaana, tie vi min enterigu. Nun mi volus iri, enterigi mian patron, kaj reveni. 6 Kaj Faraono diris: Iru kaj enterigu vian patron, kiel li ĵurigis vin. 7 Kaj Jozef iris, por enterigi sian patron; kaj kun li iris ĉiuj servantoj de Faraono, la ĉefoj de lia domo kaj ĉiuj ĉefoj de la lando Egipta, 8 kaj la
 
 tuta domo de Jozef, kaj liaj fratoj kaj la domo de lia patro; nur siajn infanojn kaj siajn malgrandajn kaj grandajn brutojn ili restigis
 
@@ -3561,9 +3434,7 @@ Jakob; ĉiu venis kun siaj domanoj: 2 Ruben, Simeon, Levi, kaj Jehuda; 3 Isaąr,
 
 5 Kaj la nombro de ĉiuj animoj, kiuj eliris el la lumbo de Jakob, estis sepdek; kaj Jozef estis jam en Egiptujo. 6 Kaj mortis Jozef kaj ĉiuj liaj fratoj kaj tiu tuta generacio. 7 Kaj la Izraelidoj fruktis kaj diskreskis kaj multiĝis kaj treege fortiĝis, kaj la lando pleniĝis de ili.
 
-8 Aperis en Egiptujo nova reĝo, kiu ne konis Jozefon. 9 Kaj li diris al sia popolo: Jen la popolo de la Izraelidoj estas pli multenom-
-
-bra kaj pli forta ol ni; 10 ni uzu do ruzon kontraŭ ĝi, por ke ĝi ne
+8 Aperis en Egiptujo nova reĝo, kiu ne konis Jozefon. 9 Kaj li diris al sia popolo: Jen la popolo de la Izraelidoj estas pli multenombra kaj pli forta ol ni; 10 ni uzu do ruzon kontraŭ ĝi, por ke ĝi ne
 
 multiĝu, ĉar se okazos milito, tiam ankaŭ tiu popolo aliĝos al niaj
 
@@ -3596,9 +3467,7 @@ al sia tuta popolo, dirante: ĉiun filon, kiu naskiĝis, ĵetu en la Riveron, ka
 
 lin, tial ŝi prenis por li keston el kanoj kaj ĉirkaŭŝmiris ĝin per asfalto kaj peĉo, kaj metis tien la infanon kaj metis ĝin inter la kanojn sur la bordo de la Rivero. 4 Kaj lia fratino stariĝis malproksime, por
 
-sciiĝi, kio fariĝos kun li. 5 Kaj la filino de Faraono malsupreniris, por lavi sin en la Rivero, kaj ŝiaj servantinoj iradis sur la bordo de la Rivero. ŝi ekvidis la keston meze de la kanoj, kaj ŝi sendis sian sklavinon, ke ŝi ĝin prenu. 6 ŝi malfermis, kaj ekvidis la infanon; ĝi es-
-
-tis knabeto, kiu ploris. Kaj ŝi kompatis lin, kaj diris: i estas el la Hebreaj infanoj. 7 Tiam lia fratino diris al la filino de Faraono: ĉu
+sciiĝi, kio fariĝos kun li. 5 Kaj la filino de Faraono malsupreniris, por lavi sin en la Rivero, kaj ŝiaj servantinoj iradis sur la bordo de la Rivero. ŝi ekvidis la keston meze de la kanoj, kaj ŝi sendis sian sklavinon, ke ŝi ĝin prenu. 6 ŝi malfermis, kaj ekvidis la infanon; ĝi estis knabeto, kiu ploris. Kaj ŝi kompatis lin, kaj diris: i estas el la Hebreaj infanoj. 7 Tiam lia fratino diris al la filino de Faraono: ĉu
 
 mi iru kaj voku al vi virinon nutrantinon el la Hebreinoj, ke ŝi nutru por vi la infanon? 8 Kaj la filino de Faraono diris al ŝi: Iru. Kaj la knabino iris kaj vokis la patrinon de la infano. 9 Kaj la filino de Faraono diris al ŝi: Prenu ĉi tiun infanon kaj nutru ĝin por mi, kaj mi
 
@@ -3658,9 +3527,7 @@ mielo, sur la lokon de la Kanaanidoj kaj la ˘etidoj kaj la Amoridoj
 
 kaj la Perizidoj kaj la ˘ividoj kaj la Jebusidoj. 9 Nun la krioj de la
 
-Izraelidoj venis al Mi; kaj Mi vidis la turmentojn, per kiuj la Egiptoj turmentas ilin. 10 Iru do, Mi sendos vin al Faraono, kaj elkondu-
-
-ku Mian popolon la Izraelidojn el Egiptujo. 11 Kaj Moseo diris al
+Izraelidoj venis al Mi; kaj Mi vidis la turmentojn, per kiuj la Egiptoj turmentas ilin. 10 Iru do, Mi sendos vin al Faraono, kaj elkonduku Mian popolon la Izraelidojn el Egiptujo. 11 Kaj Moseo diris al
 
 Dio: Kiu mi estas, ke mi iru al Faraono kaj mi elkonduku la Izraelidojn el Egiptujo? 12 Kaj Li diris: Mi estos kun vi; kaj tio estu por vi signo, ke Mi vin sendis: kiam vi estos elkondukinta Mian popolon
 
@@ -3677,9 +3544,7 @@ Kaj plue Dio diris al Moseo: Tiel diru al la Izraelidoj: La Eternulo,
 
 la Dio de viaj patroj, la Dio de Abraham, la Dio de Isaak, kaj la Dio
 
-de Jakob, sendis min al vi. Tia estas Mia nomo por eterne, kaj tia estas memoraĵo pri Mi por ĉiuj generacioj. 16 Iru, kaj kunvenigu la ĉe-
-
-fojn de Izrael, kaj diru al ili: La Eternulo, la Dio de viaj patroj, aperis al mi, la Dio de Abraham, Isaak, kaj Jakob, kaj Li diris: Mi atentis vin, kaj tion, kio estas farita al vi en Egiptujo. 17 Kaj Mi diris: Mi elirigos vin el la mizero de Egiptujo en la landon de la Kanaanidoj kaj
+de Jakob, sendis min al vi. Tia estas Mia nomo por eterne, kaj tia estas memoraĵo pri Mi por ĉiuj generacioj. 16 Iru, kaj kunvenigu la ĉefojn de Izrael, kaj diru al ili: La Eternulo, la Dio de viaj patroj, aperis al mi, la Dio de Abraham, Isaak, kaj Jakob, kaj Li diris: Mi atentis vin, kaj tion, kio estas farita al vi en Egiptujo. 17 Kaj Mi diris: Mi elirigos vin el la mizero de Egiptujo en la landon de la Kanaanidoj kaj
 
 la ˘etidoj kaj la Amoridoj kaj la Perizidoj kaj la ˘ividoj kaj la Jebusidoj, en landon, en kiu fluas lakto kaj mielo. 18 Kaj ili aŭskultos vian voĉon, kaj vi venos, vi kaj la ĉefoj de Izrael, al la reĝo de Egiptujo, kaj vi diros al li: La Eternulo, la Dio de la Hebreoj, vokis nin; lasu
 
@@ -3687,9 +3552,7 @@ do nin iri vojon de tri tagoj en la dezerton, por ke ni faru oferon al
 
 la Eternulo, nia Dio. 19 Sed Mi scias, ke la reĝo de Egiptujo ne permesos al vi iri, se ne devigos lin forta mano. 20 Kaj Mi etendos Mian
 
-manon, kaj Mi batos Egiptujon per ĉiuj Miaj mirakloj, kiujn Mi faros meze de ĝi; kaj poste li lasos vin iri. 21 Kaj Mi donos al tiu po-
-
-polo favoron de la Egiptoj; kaj kiam vi iros, vi ne iros kun malplenaj manoj. 22 ĉiu virino petos de sia najbarino kaj de sia samdoma-
+manon, kaj Mi batos Egiptujon per ĉiuj Miaj mirakloj, kiujn Mi faros meze de ĝi; kaj poste li lasos vin iri. 21 Kaj Mi donos al tiu popolo favoron de la Egiptoj; kaj kiam vi iros, vi ne iros kun malplenaj manoj. 22 ĉiu virino petos de sia najbarino kaj de sia samdoma-
 
 nino vazojn arĝentajn kaj vazojn orajn kaj vestojn; kaj vi metos tion
 
@@ -3706,17 +3569,13 @@ li etendis sian manon kaj kaptis ĝin, kaj ĝi fariĝis bastono en lia mano), 5 
 
 la Eternulo diris al li plue: Metu vian manon en vian sinon. Kaj li
 
-metis sian manon en sian sinon; kaj kiam li elprenis ĝin, jen lia mano estis leprokovrita kvazaŭ neĝo. 7 Kaj Li diris: Remetu vian ma-
-
-non en vian sinon (kaj li remetis sian manon en sian sinon; kaj kiam
+metis sian manon en sian sinon; kaj kiam li elprenis ĝin, jen lia mano estis leprokovrita kvazaŭ neĝo. 7 Kaj Li diris: Remetu vian manon en vian sinon (kaj li remetis sian manon en sian sinon; kaj kiam
 
 li elprenis ĝin el sia sino, jen ĝi denove fariĝis kiel lia karno); 8 kaj se ili ne kredos al vi kaj ne aŭskultos la voĉon de la unua signo, ili
 
 kredos al la voĉo de la alia signo. 9 Kaj se ili ne kredos eĉ al ambaŭ
 
-tiuj signoj kaj ne aŭskultos vian voĉon, tiam prenu akvon el la Rivero kaj verŝu ĝin sur la sekan teron; kaj tiam la akvo, kiun vi pre-
-
-nis el la Rivero, fariĝos sango sur la seka tero. 10 Kaj Moseo diris al la Eternulo: Ho, mia Sinjoro, mi ne estas elokventa, nek de hieraŭ,
+tiuj signoj kaj ne aŭskultos vian voĉon, tiam prenu akvon el la Rivero kaj verŝu ĝin sur la sekan teron; kaj tiam la akvo, kiun vi prenis el la Rivero, fariĝos sango sur la seka tero. 10 Kaj Moseo diris al la Eternulo: Ho, mia Sinjoro, mi ne estas elokventa, nek de hieraŭ,
 
 nek de antaŭhieraŭ, nek de tiu tempo, kiam Vi komencis paroli al
 
@@ -3735,17 +3594,11 @@ kaj kun lia buŝo, kaj Mi instruos vin, kion vi devas fari. 16 Kaj li parolos po
 18 Moseo iris kaj revenis al sia bopatro Jitro, kaj diris al li: Mi
 
 
-volas iri kaj reveni al miaj fratoj, kiuj estas en Egiptujo, kaj vidi, ĉu ili vivas ankoraŭ. Kaj Jitro diris al Moseo: Iru en paco. 19 Kaj la Eternulo diris al Moseo en Midjanujo: Iru, revenu Egiptujon; ĉar mortis ĉiuj homoj, kiuj volis vin mortigi. 20 Tiam Moseo prenis sian ed-
+volas iri kaj reveni al miaj fratoj, kiuj estas en Egiptujo, kaj vidi, ĉu ili vivas ankoraŭ. Kaj Jitro diris al Moseo: Iru en paco. 19 Kaj la Eternulo diris al Moseo en Midjanujo: Iru, revenu Egiptujon; ĉar mortis ĉiuj homoj, kiuj volis vin mortigi. 20 Tiam Moseo prenis sian edzinon kaj siajn filojn kaj sidigis ilin sur azeno, kaj ekiris al la lando Egipta. Kaj Moseo prenis la bastonon de Dio en sian manon. 21 Kaj
 
-zinon kaj siajn filojn kaj sidigis ilin sur azeno, kaj ekiris al la lando Egipta. Kaj Moseo prenis la bastonon de Dio en sian manon. 21 Kaj
+la Eternulo diris al Moseo: Kiam vi revenos Egiptujon, tiam rigardu, ĉiujn miraklojn, kiujn Mi donis en vian manon, faru antaŭ Faraono. Sed Mi malmoligos lian koron, kaj li ne permesos al la popolo foriri. 22 Kaj vi diru al Faraono: Tiel diris la Eternulo; Mia filo unuenaskita estas Izrael; 23 kaj Mi diras al vi: Permesu, ke Mia filo
 
-la Eternulo diris al Moseo: Kiam vi revenos Egiptujon, tiam rigardu, ĉiujn miraklojn, kiujn Mi donis en vian manon, faru antaŭ Fa-
-
-raono. Sed Mi malmoligos lian koron, kaj li ne permesos al la popolo foriri. 22 Kaj vi diru al Faraono: Tiel diris la Eternulo; Mia filo unuenaskita estas Izrael; 23 kaj Mi diras al vi: Permesu, ke Mia filo
-
-iru kaj faru al Mi servon; se vi ne permesos al li iri, tiam Mi mortigos vian unuenaskitan filon. 24 Sur la vojo, en la noktohaltejo, ren-
-
-kontis lin la Eternulo kaj volis mortigi lin; 25 sed Cipora prenis akran ŝtonon, kaj detranĉis la prepucion de sia filo kaj ektuŝis liajn piedojn, kaj diris: Sanga fianĉo vi estas por mi. 26 Tiam Li forlasis lin.
+iru kaj faru al Mi servon; se vi ne permesos al li iri, tiam Mi mortigos vian unuenaskitan filon. 24 Sur la vojo, en la noktohaltejo, renkontis lin la Eternulo kaj volis mortigi lin; 25 sed Cipora prenis akran ŝtonon, kaj detranĉis la prepucion de sia filo kaj ektuŝis liajn piedojn, kaj diris: Sanga fianĉo vi estas por mi. 26 Tiam Li forlasis lin.
 
 Kaj ŝi diris: Sanga fianĉo per la cirkumcido.
 
@@ -3817,15 +3670,11 @@ popolo, kaj Vi ne savis Vian popolon.
 
 ĉapitro
 
-1 Sed la Eternulo diris al Moseo: Nun vi vidos, kion Mi faros al Faraono; ĉar pro mano forta li foririgos ilin kaj pro mano forta li el-
-
-pelos ilin el sia lando.
+1 Sed la Eternulo diris al Moseo: Nun vi vidos, kion Mi faros al Faraono; ĉar pro mano forta li foririgos ilin kaj pro mano forta li elpelos ilin el sia lando.
 
 2 Kaj Dio ekparolis al Moseo kaj diris al li: Mi estas la ETERNU-
 
-LO. 3 Mi aperis al Abraham, al Isaak, kaj al Jakob kiel Dio la Plejpotenca, sed Mian nomon ETERNULO Mi ne sciigis al ili. 4 Mi stari-
-
-gis Mian interligon kun ili, ke Mi donos al ili la landon Kanaanan,
+LO. 3 Mi aperis al Abraham, al Isaak, kaj al Jakob kiel Dio la Plejpotenca, sed Mian nomon ETERNULO Mi ne sciigis al ili. 4 Mi starigis Mian interligon kun ili, ke Mi donos al ili la landon Kanaanan,
 
 la landon de ilia migrado, en kiu ili loĝis kiel fremduloj. 5 Kaj Mi
 
@@ -3834,9 +3683,7 @@ aŭdis la ĝemadon de la Izraelidoj, kiujn la Egiptoj premas per laboroj, kaj Mi
 Mi liberigos vin el ilia sklaveco, kaj Mi savos vin per etendita brako kaj grandaj juĝoj. 7 Kaj Mi prenos vin kiel Mian popolon, kaj Mi
 
 
-estos via Dio; kaj vi scios, ke Mi estas la Eternulo, via Dio, kiu elirigas vin el sub la jugo de Egiptujo. 8 Kaj Mi venigos vin en la lan-
-
-don, pri kiu Mi, levinte Mian manon, promesis, ke Mi donos ĝin al
+estos via Dio; kaj vi scios, ke Mi estas la Eternulo, via Dio, kiu elirigas vin el sub la jugo de Egiptujo. 8 Kaj Mi venigos vin en la landon, pri kiu Mi, levinte Mian manon, promesis, ke Mi donos ĝin al
 
 Abraham, al Isaak, kaj al Jakob, kaj Mi donos ĝin al vi kiel posedaĵon, Mi, la Eternulo. 9 Moseo parolis tiel al la Izraelidoj; sed ili ne aŭskultis Moseon pro malforteco de spirito kaj pro la malfacilaj laboroj.
 
@@ -3846,17 +3693,13 @@ Faraono, la reĝo de Egiptujo, ke li ellasu la Izraelidojn el sia lando.
 
 12 Moseo ekparolis antaŭ la Eternulo, dirante: Jen la Izraelidoj ne
 
-aŭskultas min, kiel do min aŭskultos Faraono? kaj mi havas nelertajn lipojn. 13 Sed la Eternulo ekparolis al Moseo kaj Aaron, kaj do-
-
-nis al ili ordonojn por la Izraelidoj, kaj por Faraono, reĝo de Egiptujo, por elirigi la Izraelidojn el la lando Egipta.
+aŭskultas min, kiel do min aŭskultos Faraono? kaj mi havas nelertajn lipojn. 13 Sed la Eternulo ekparolis al Moseo kaj Aaron, kaj donis al ili ordonojn por la Izraelidoj, kaj por Faraono, reĝo de Egiptujo, por elirigi la Izraelidojn el la lando Egipta.
 
 14 Jen estas la ĉefoj de iliaj familioj: la filoj de Ruben, unuenaskito de Izrael: ˘ano˛ kaj Palu, ˘ecron kaj Karmi. Tio estas la familioj de
 
 Ruben. 15 Kaj la filoj de Simeon: Jemuel kaj Jamin kaj Ohad kaj Ja˛in
 
-kaj Coąr, kaj ŝaul, filo de Kanaanidino. Tio estas la familioj de Simeon. 16 Kaj jen estas la nomoj de la filoj de Levi laŭ ilia naskiĝo: Ger-
-
-ŝon kaj Kehat kaj Merari. La daŭro de la vivo de Levi estis cent tridek sep jaroj. 17 La filoj de Gerŝon: Libni kaj ŝimei, kun iliaj famili-oj. 18 Kaj la filoj de Kehat: Amram kaj Jichar kaj ˘ebron kaj Uziel.
+kaj Coąr, kaj ŝaul, filo de Kanaanidino. Tio estas la familioj de Simeon. 16 Kaj jen estas la nomoj de la filoj de Levi laŭ ilia naskiĝo: Gerŝon kaj Kehat kaj Merari. La daŭro de la vivo de Levi estis cent tridek sep jaroj. 17 La filoj de Gerŝon: Libni kaj ŝimei, kun iliaj famili-oj. 18 Kaj la filoj de Kehat: Amram kaj Jichar kaj ˘ebron kaj Uziel.
 
 La daŭro de la vivo de Kehat estis cent tridek tri jaroj. 19 Kaj la filoj de Merari: Ma˛li kaj Muŝi. Tio estas la familioj de Levi laŭ ilia naskiĝo. 20 Amram prenis al si sian onklinon Joębed kiel edzinon, kaj
 
@@ -3900,9 +3743,7 @@ Faraono diros al vi, ke vi faru miraklon, tiam diru al Aaron: Prenu
 
 vian bastonon kaj ĵetu ĝin antaŭ Faraonon; ĝi fariĝos serpento.
 
-Moseo kaj Aaron venis al Faraono, kaj faris tiel, kiel ordonis la Eternulo. Aaron ĵetis sian bastonon antaŭ Faraonon kaj antaŭ liajn ser-
-
-vantojn, kaj ĝi fariĝis serpento. 11 Tiam ankaŭ Faraono alvokis la
+Moseo kaj Aaron venis al Faraono, kaj faris tiel, kiel ordonis la Eternulo. Aaron ĵetis sian bastonon antaŭ Faraonon kaj antaŭ liajn servantojn, kaj ĝi fariĝis serpento. 11 Tiam ankaŭ Faraono alvokis la
 
 saĝulojn kaj sorĉistojn; kaj ankaŭ ili, la Egiptaj sorĉistoj, per siaj
 
@@ -3941,15 +3782,11 @@ koro ne atentis eĉ tion. 24 Kaj ĉiuj Egiptoj ekfosis ĉirkaŭ la rivero pro ak
 
 diris la Eternulo: Permesu al Mia popolo iri, por ke ĝi faru servon
 
-al Mi. 2 Kaj se vi ne volos permesi tion, jen Mi frapos vian tutan regionon per ranoj; 3 kaj eksvarmos la rivero per ranoj, kaj ili elram-
-
-pos kaj venos en vian domon kaj en vian dormoĉambron kaj sur
+al Mi. 2 Kaj se vi ne volos permesi tion, jen Mi frapos vian tutan regionon per ranoj; 3 kaj eksvarmos la rivero per ranoj, kaj ili elrampos kaj venos en vian domon kaj en vian dormoĉambron kaj sur
 
 vian liton kaj en la domojn de viaj servantoj kaj de via popolo kaj
 
-en viajn fornojn kaj en viajn pastujojn; 4 kaj sur vin kaj sur vian popolon kaj sur ĉiujn viajn servantojn rampos la ranoj. 5 Kaj la Eter-
-
-nulo diris al Moseo: Diru al Aaron: Etendu vian manon kun via
+en viajn fornojn kaj en viajn pastujojn; 4 kaj sur vin kaj sur vian popolon kaj sur ĉiujn viajn servantojn rampos la ranoj. 5 Kaj la Eternulo diris al Moseo: Diru al Aaron: Etendu vian manon kun via
 
 bastono super la riverojn, super la torentojn, kaj super la lagojn, kaj elirigu la ranojn sur la landon Egiptan. 6 Kaj Aaron etendis sian
 
@@ -4021,9 +3858,7 @@ Moseo diris: Jen mi foriras de vi, kaj mi preĝos al la Eternulo, ke
 
 foriĝu la fiinsektoj for de Faraono, de liaj servantoj, kaj de lia popolo morgaŭ; sed Faraono ne plu trompu, ne forliberigante la popolon,
 
-por fari oferon al la Eternulo. 30 Moseo eliris for de Faraono kaj preĝis al la Eternulo. 31 Kaj la Eternulo faris, kiel diris Moseo, kaj forigis la fiinsektojn for de Faraono, de liaj servantoj, kaj de lia popo-
-
-lo; ne restis eĉ unu. 32 Sed Faraono obstinigis sian koron ankaŭ ĉi
+por fari oferon al la Eternulo. 30 Moseo eliris for de Faraono kaj preĝis al la Eternulo. 31 Kaj la Eternulo faris, kiel diris Moseo, kaj forigis la fiinsektojn for de Faraono, de liaj servantoj, kaj de lia popolo; ne restis eĉ unu. 32 Sed Faraono obstinigis sian koron ankaŭ ĉi
 
 tiun fojon, kaj ne forliberigis la popolon.
 
@@ -4161,9 +3996,7 @@ restigis la hajlo. 13 Kaj Moseo etendis sian bastonon super la landon
 
 Egiptan, kaj la Eternulo direktis orientan venton sur la landon dum
 
-tiu tuta tago kaj dum la tuta nokto. Kiam fariĝis mateno, la orienta vento alportis la akridojn. 14 Kaj la akridoj venis sur la tutan landon Egiptan kaj sidiĝis en la tuta Egipta regiono en tre granda ama-
-
-so; antaŭ ili neniam estis akridaro simila al ili, kaj poste neniam
+tiu tuta tago kaj dum la tuta nokto. Kiam fariĝis mateno, la orienta vento alportis la akridojn. 14 Kaj la akridoj venis sur la tutan landon Egiptan kaj sidiĝis en la tuta Egipta regiono en tre granda amaso; antaŭ ili neniam estis akridaro simila al ili, kaj poste neniam
 
 estos tia. 15 Kaj ili kovris la tutan supraĵon de la tero, kaj la tero
 
@@ -4229,9 +4062,7 @@ lando Egipta, de la unuenaskito de Faraono, kiu sidas sur sia trono,
 
 ĉiu unuenaskito el la brutoj. 6 Kaj estos granda kriado en la tuta lando Egipta, tia, ke simila al ĝi neniam estis kaj neniam plu estos.
 
-Sed ĉe ĉiuj Izraelidoj ne movos hundo sian langon, nek kontraŭ homon, nek kontraŭ bruton; por ke vi sciu, kiel la Eternulo faras apar-
-
-tigon inter la Egiptoj kaj la Izraelidoj. 8 Kaj venos ĉiuj viaj sklavoj al mi kaj terĵetiĝos antaŭ mi, dirante: Eliru vi kaj la tuta popolo, kiu
+Sed ĉe ĉiuj Izraelidoj ne movos hundo sian langon, nek kontraŭ homon, nek kontraŭ bruton; por ke vi sciu, kiel la Eternulo faras apartigon inter la Egiptoj kaj la Izraelidoj. 8 Kaj venos ĉiuj viaj sklavoj al mi kaj terĵetiĝos antaŭ mi, dirante: Eliru vi kaj la tuta popolo, kiu
 
 vin sekvas. Post tio mi eliros. Kaj li eliris for de Faraono kun granda kolero.
 
@@ -4301,9 +4132,7 @@ laboro estu farata en tiuj tagoj; nur kio estas necesa por manĝi por
 
 lando Egipta; kaj observu tiun tagon en viaj generacioj kiel leĝon
 
-eternan. 18 De post la vespero de la dek-kvara tago de la unua monato manĝu macojn ĝis la vespero de la dudek-unua tago de la mo-
-
-nato. 19 Dum sep tagoj fermentaĵo ne troviĝu en viaj domoj; ĉar kiu
+eternan. 18 De post la vespero de la dek-kvara tago de la unua monato manĝu macojn ĝis la vespero de la dudek-unua tago de la monato. 19 Dum sep tagoj fermentaĵo ne troviĝu en viaj domoj; ĉar kiu
 
 manĝos fermentaĵon, ties animo ekstermiĝos el la komunumo de
 
@@ -4395,9 +4224,7 @@ kaj kiel memorigaĵo inter viaj okuloj; por ke la instruo de la Eternulo estu en
 
 el Egiptujo. 10 Plenumu ĉi tiun leĝon en ĝia tempo en ĉiu jaro.
 
-11 Kaj kiam la Eternulo venigos vin en la landon de la Kanaanidoj, kiel Li ĵuris al vi kaj al viaj patroj, kaj donos ĝin al vi, 12 tiam transdonadu ĉiun utermalferminton al la Eternulo, kaj ĉiun unuenaskiton el la brutoj, virseksulon, al la Eternulo. 13 Kaj ĉiun unue-
-
-naskiton el la azenoj elaĉetu per ŝafido; kaj se vi ne elaĉetos, tiam
+11 Kaj kiam la Eternulo venigos vin en la landon de la Kanaanidoj, kiel Li ĵuris al vi kaj al viaj patroj, kaj donos ĝin al vi, 12 tiam transdonadu ĉiun utermalferminton al la Eternulo, kaj ĉiun unuenaskiton el la brutoj, virseksulon, al la Eternulo. 13 Kaj ĉiun unuenaskiton el la azenoj elaĉetu per ŝafido; kaj se vi ne elaĉetos, tiam
 
 rompu al ĝi la kolon; kaj ĉiun homan unuenaskiton inter viaj filoj
 
@@ -4455,13 +4282,9 @@ sed la Izraelidojn elirigis mano alta. 9 La Egiptoj postkuris ilin, kaj ĉiuj ĉ
 
 levis siajn okulojn, kaj ekvidis, ke jen la Egiptoj iras post ili; kaj ili tre ektimis, kaj la Izraelidoj ekkriis al la Eternulo. 11 Kaj ili diris al Moseo: ĉu ne ekzistis tomboj en Egiptujo, ke vi prenis nin, por
 
-morti en la dezerto? kion vi faris al ni, elkondukinte nin el Egiptujo? 12 Tion ni diris ja al vi en Egiptujo: Lasu nin, kaj ni servu la Egiptojn; ĉar pli bone estus por ni servi la Egiptojn, ol morti en la de-
+morti en la dezerto? kion vi faris al ni, elkondukinte nin el Egiptujo? 12 Tion ni diris ja al vi en Egiptujo: Lasu nin, kaj ni servu la Egiptojn; ĉar pli bone estus por ni servi la Egiptojn, ol morti en la dezerto. 13 Tiam Moseo diris al la popolo: Ne timu; staru, kaj vidu la
 
-zerto. 13 Tiam Moseo diris al la popolo: Ne timu; staru, kaj vidu la
-
-savon de la Eternulo, kiun Li faros al vi hodiaŭ; ĉar la Egiptojn, kiujn vi vidas hodiaŭ, vi eterne neniam plu vidos. 14 La Eternulo mi-
-
-litos por vi, kaj vi silentu.
+savon de la Eternulo, kiun Li faros al vi hodiaŭ; ĉar la Egiptojn, kiujn vi vidas hodiaŭ, vi eterne neniam plu vidos. 14 La Eternulo militos por vi, kaj vi silentu.
 
 15 Kaj la Eternulo diris al Moseo: Kion vi krias al Mi? diru al la
 
@@ -4642,9 +4465,7 @@ eliris al la dezerto ŝur; ili iris dum tri tagoj tra la dezerto kaj ne trovis a
 
 Mara, ĉar ĝi estis maldolĉa; tial oni donis al la loko la nomon Mara.
 
-24 Kaj la popolo ekmurmuris kontraŭ Moseo, dirante: Kiam ni trinkos? 25 Tiam li kriis al la Eternulo, kaj la Eternulo montris al li ar-
-
-bon, kaj li ĵetis ĝin en la akvon, kaj la akvo fariĝis dolĉa. Tie Li donis al ili leĝon kaj juĝon, kaj tie Li ilin elprovis. 26 Kaj Li diris: Se vi aŭskultados la voĉon de la Eternulo, via Dio, kaj farados tion, kio
+24 Kaj la popolo ekmurmuris kontraŭ Moseo, dirante: Kiam ni trinkos? 25 Tiam li kriis al la Eternulo, kaj la Eternulo montris al li arbon, kaj li ĵetis ĝin en la akvon, kaj la akvo fariĝis dolĉa. Tie Li donis al ili leĝon kaj juĝon, kaj tie Li ilin elprovis. 26 Kaj Li diris: Se vi aŭskultados la voĉon de la Eternulo, via Dio, kaj farados tion, kio
 
 plaĉas al Li, kaj vi atentados Liajn ordonojn kaj observados ĉiujn
 
@@ -4756,9 +4577,7 @@ ke ĝi estu konservata en viaj generacioj, por ke oni vidu la panon,
 
 kiun Mi manĝigis al vi en la dezerto, kiam Mi elkondukis vin el la
 
-lando Egipta. 33 Kaj Moseo diris al Aaron: Prenu unu vazon kaj enmetu tien plenan omeron da manao kaj starigu ĝin antaŭ la Eter-
-
-nulo, por ke ĝi estu konservata en viaj generacioj. 34 Kiel la Eternulo ordonis al Moseo, Aaron starigis ĝin antaŭ la Atesto, por konserviĝi.
+lando Egipta. 33 Kaj Moseo diris al Aaron: Prenu unu vazon kaj enmetu tien plenan omeron da manao kaj starigu ĝin antaŭ la Eternulo, por ke ĝi estu konservata en viaj generacioj. 34 Kiel la Eternulo ordonis al Moseo, Aaron starigis ĝin antaŭ la Atesto, por konserviĝi.
 
 35 Kaj la Izraelidoj manĝis la manaon dum kvardek jaroj, ĝis ili venis en landon loĝeblan; la manaon ili manĝis, ĝis ili venis al la limo
 
@@ -4790,15 +4609,11 @@ Izrael. 7 Kaj li donis al tiu loko la nomon Masa kaj Meriba, pro la
 
 malpaco de la Izraelidoj, kaj pro tio, ke ili provis la Eternulon, dirante: ĉu la Eternulo estas inter ni, aŭ ne?
 
-8 Venis la Amalekidoj, kaj ekmilitis kontraŭ la Izraelidoj en Refidim. 9 Tiam Moseo diris la Josuo: Elektu al ni virojn, kaj eliru, ba-
-
-talu kontraŭ la Amalekidoj. Morgaŭ mi staros sur supro de monteto, kaj la Dian bastonon mi havos en mia mano. 10 Kaj Josuo faris,
+8 Venis la Amalekidoj, kaj ekmilitis kontraŭ la Izraelidoj en Refidim. 9 Tiam Moseo diris la Josuo: Elektu al ni virojn, kaj eliru, batalu kontraŭ la Amalekidoj. Morgaŭ mi staros sur supro de monteto, kaj la Dian bastonon mi havos en mia mano. 10 Kaj Josuo faris,
 
 kiel diris al li Moseo, kaj batalis kontraŭ la Amalekidoj; kaj Moseo,
 
-Aaron, kaj ˘ur supreniris sur la supron de la monteto. 11 Kaj ĉiufoje, kiam Moseo levis sian manon, venkis Izrael; kaj kiam li mal-
-
-levis sian manon, venkis Amalek. 12 Sed la manoj de Moseo estis
+Aaron, kaj ˘ur supreniris sur la supron de la monteto. 11 Kaj ĉiufoje, kiam Moseo levis sian manon, venkis Izrael; kaj kiam li mallevis sian manon, venkis Amalek. 12 Sed la manoj de Moseo estis
 
 pezaj; tial ili prenis ŝtonon kaj metis ĝin sub lin, kaj li sidiĝis sur ĝi; kaj Aaron kaj ˘ur subtenis liajn manojn, unu de unu flanko, la dua
 
@@ -4819,9 +4634,7 @@ kontraŭ Amalek de generacio al generacio.
 
 1 Jitro, la Midjana pastro, la bopatro de Moseo, aŭdis ĉion, kion la
 
-Eternulo faris al Moseo kaj al Sia popolo Izrael, ke la Eternulo elkondukis Izraelon el Egiptujo. 2 Kaj Jitro, la bopatro de Moseo, pre-
-
-nis Ciporan, la edzinon de Moseo, kiun tiu forlasis; 3 kaj ŝiajn du
+Eternulo faris al Moseo kaj al Sia popolo Izrael, ke la Eternulo elkondukis Izraelon el Egiptujo. 2 Kaj Jitro, la bopatro de Moseo, prenis Ciporan, la edzinon de Moseo, kiun tiu forlasis; 3 kaj ŝiajn du
 
 filojn, el kiuj unu havis la nomon Gerŝom; ĉar la patro diris: Mi estas fremdulo en fremda lando; 4 kaj la dua havis la nomon Eliezer,
 
@@ -4883,9 +4696,7 @@ Izrael stariĝis tie tendare antaŭ la monto. 3 Kaj Moseo supreniris al
 
 Dio; kaj la Eternulo vokis al li de la monto, dirante: Tiel diru al la
 
-domo de Jakob kaj sciigu al la filoj de Izrael: 4 Vi vidis, kion Mi faris al la Egiptoj kaj kiel Mi portis vin sur aglaj flugiloj kaj venigis vin al Mi. 5 Kaj nun se vi obeos Mian voĉon kaj observos Mian interligon, vi estos Mia amata propraĵo inter ĉiuj popoloj, ĉar al Mi apart-
-
-enas la tuta tero. 6 Kaj vi estos por Mi regno de pastroj kaj popolo
+domo de Jakob kaj sciigu al la filoj de Izrael: 4 Vi vidis, kion Mi faris al la Egiptoj kaj kiel Mi portis vin sur aglaj flugiloj kaj venigis vin al Mi. 5 Kaj nun se vi obeos Mian voĉon kaj observos Mian interligon, vi estos Mia amata propraĵo inter ĉiuj popoloj, ĉar al Mi apartenas la tuta tero. 6 Kaj vi estos por Mi regno de pastroj kaj popolo
 
 sankta. Tio estas la vortoj, kiujn vi diru al la Izraelidoj. 7 Moseo
 
@@ -4924,9 +4735,7 @@ pli kaj pli forta; Moseo paroladis, kaj Dio respondadis al li per voĉo.
 
 20 Kaj la Eternulo malsupreniris sur la monton Sinaj, sur la supron
 
-de la monto; kaj la Eternulo vokis Moseon sur la supron de la monto, kaj Moseo supreniris. 21 Kaj la Eternulo diris al Moseo: Iru mal-
-
-supren, avertu la popolon, ke ili ne translimiĝu perforte al la Eternulo, por vidi, ĉar tiam multaj el ili falus. 22 Eĉ la pastroj, kiuj alproksimiĝos al la Eternulo, sanktigu sin, por ke la Eternulo ne fra-
+de la monto; kaj la Eternulo vokis Moseon sur la supron de la monto, kaj Moseo supreniris. 21 Kaj la Eternulo diris al Moseo: Iru malsupren, avertu la popolon, ke ili ne translimiĝu perforte al la Eternulo, por vidi, ĉar tiam multaj el ili falus. 22 Eĉ la pastroj, kiuj alproksimiĝos al la Eternulo, sanktigu sin, por ke la Eternulo ne fra-
 
 kasu ilin. 23 Kaj Moseo diris al la Eternulo: La popolo ne povas supreniri sur la monton Sinaj, ĉar Vi avertis nin, dirante: Faru limon
 
@@ -4999,13 +4808,9 @@ Moseo: Parolu vi kun ni, kaj ni aŭskultos, sed Dio ne parolu kun ni,
 
 por ke ni ne mortu. 20 Kaj Moseo diris al la popolo: Ne timu; ĉar por
 
-vin elprovi venis Dio, kaj por ke la timo antaŭ Li estu antaŭ via vizaĝo, por ke vi ne peku. 21 Kaj la popolo staris malproksime; sed Mo-
+vin elprovi venis Dio, kaj por ke la timo antaŭ Li estu antaŭ via vizaĝo, por ke vi ne peku. 21 Kaj la popolo staris malproksime; sed Moseo alproksimiĝis al la mallumo, kie estis Dio.
 
-seo alproksimiĝis al la mallumo, kie estis Dio.
-
-22 Kaj la Eternulo diris al Moseo: Tiel diru al la Izraelidoj: Vi vidis, kiel Mi parolis kun vi el la ĉielo. 23 Ne faru antaŭ Mi diojn ar-
-
-ĝentajn, kaj diojn orajn ne faru al vi. 24 Altaron el tero faru al Mi, kaj
+22 Kaj la Eternulo diris al Moseo: Tiel diru al la Izraelidoj: Vi vidis, kiel Mi parolis kun vi el la ĉielo. 23 Ne faru antaŭ Mi diojn arĝentajn, kaj diojn orajn ne faru al vi. 24 Altaron el tero faru al Mi, kaj
 
 
 oferu sur ĝi viajn bruloferojn kaj pacoferojn, viajn ŝafojn kaj viajn
@@ -5054,9 +4859,7 @@ mano, li devas esti mortigita. 17 Kiu malbenas sian patron aŭ sian
 
 patrinon, tiu devas esti mortigita.
 
-18 Se homoj kverelos, kaj unu batos la alian per ŝtono aŭ per pugno kaj tiu ne mortos, sed devos kuŝi en lito: 19 se li leviĝos kaj ira-
-
-dos ekstere per apogilo, tiam la batinto estu senkulpa; li nur kompensu al li lian malliberigitecon kaj zorgu pri lia kuracado.
+18 Se homoj kverelos, kaj unu batos la alian per ŝtono aŭ per pugno kaj tiu ne mortos, sed devos kuŝi en lito: 19 se li leviĝos kaj irados ekstere per apogilo, tiam la batinto estu senkulpa; li nur kompensu al li lian malliberigitecon kaj zorgu pri lia kuracado.
 
 20 Se iu batos sian sklavon aŭ sian sklavinon per bastono, kaj tiu
 
@@ -5136,9 +4939,7 @@ kampo kaj per plejbonaĵo el sia vinberejo.
 
 6 Se eliros fajro kaj trafos dornojn kaj ekstermos garbojn aŭ starantan grenon aŭ kampon, tiam tiu kompensu, kiu kaŭzis la brulon.
 
-7 Se iu donos al sia proksimulon monon aŭ uzataĵojn, por konservi, kaj ili estos ŝtelitaj el la domo de tiu homo, tiam, se la ŝtelin-to estos trovita, li kompensu duoble. 8 Se la ŝtelinto ne estos trovi-
-
-ta, tiam la mastro de la domo venu al la potenculoj, kaj ĵuru, ke li
+7 Se iu donos al sia proksimulon monon aŭ uzataĵojn, por konservi, kaj ili estos ŝtelitaj el la domo de tiu homo, tiam, se la ŝtelin-to estos trovita, li kompensu duoble. 8 Se la ŝtelinto ne estos trovita, tiam la mastro de la domo venu al la potenculoj, kaj ĵuru, ke li
 
 ne etendis sian manon sur la apartenaĵon de sia proksimulo. 9 Pri
 
@@ -5146,9 +4947,7 @@ ne etendis sian manon sur la apartenaĵon de sia proksimulo. 9 Pri
 
 10 Se iu donos al sia proksimulo azenon aŭ bovon aŭ ŝafon aŭ
 
-alian bruton, por konservi, kaj ĝi mortos aŭ estos difektita aŭ forkaptita, kaj neniu tion vidos, 11 tiam ĵuro antaŭ la Eternulo estu in-
-
-ter ili, ke li ne etendis sian manon sur la apartenaĵon de sia proksimulo, kaj ĝia mastro ĝin prenos kaj li ne kompensos. 12 Sed se oni
+alian bruton, por konservi, kaj ĝi mortos aŭ estos difektita aŭ forkaptita, kaj neniu tion vidos, 11 tiam ĵuro antaŭ la Eternulo estu inter ili, ke li ne etendis sian manon sur la apartenaĵon de sia proksimulo, kaj ĝia mastro ĝin prenos kaj li ne kompensos. 12 Sed se oni
 
 ĝin ŝtelos de li, tiam li devas kompensi al ĝia mastro. 13 Se ĝi estos
 
@@ -5205,23 +5004,17 @@ malbonaĵoj; kaj en juĝo ne kliniĝu al la opinio de la plimulto, por
 
 dekliniĝi de la vero. 3 Ankaŭ malriĉulon ne favoru en lia juĝa afero.
 
-4 Se vi renkontos bovon de via malamiko aŭ lian azenon erarvagantan, rekonduku ĝin al li. 5 Se vi vidos, ke azeno de via malami-
-
-ko falis sub sia ŝarĝo, ne forlasu ĝin, sed alportu helpon kune kun
+4 Se vi renkontos bovon de via malamiko aŭ lian azenon erarvagantan, rekonduku ĝin al li. 5 Se vi vidos, ke azeno de via malamiko falis sub sia ŝarĝo, ne forlasu ĝin, sed alportu helpon kune kun
 
 li.
 
 6 Ne forklinu la rajton de via malriĉulo en lia juĝa afero. 7 De
 
-mensogaĵo malproksimiĝu, kaj senkulpulon kaj virtulon ne mortigu; ĉar Mi ne pravigos maljustulon. 8 Donacojn ne akceptu; ĉar do-
-
-nacoj blindigas vidantojn kaj malĝustigas la aferojn de virtuloj.
+mensogaĵo malproksimiĝu, kaj senkulpulon kaj virtulon ne mortigu; ĉar Mi ne pravigos maljustulon. 8 Donacojn ne akceptu; ĉar donacoj blindigas vidantojn kaj malĝustigas la aferojn de virtuloj.
 
 Fremdulon ne premu; vi konas ja la animon de fremdulo, ĉar fremduloj vi estis en la lando Egipta.
 
-10 Dum ses jaroj prisemu vian teron kaj rikoltu ĝiajn produktaĵojn; 11 sed en la sepa jaro ripozigu ĝin kaj ne tuŝu ĝin, por ke man-
-
-ĝu la malriĉuloj el via popolo, kaj la restaĵon manĝu la bestoj de la
+10 Dum ses jaroj prisemu vian teron kaj rikoltu ĝiajn produktaĵojn; 11 sed en la sepa jaro ripozigu ĝin kaj ne tuŝu ĝin, por ke manĝu la malriĉuloj el via popolo, kaj la restaĵon manĝu la bestoj de la
 
 kampo. Tiel same agu kun via vinberejo kaj kun via olivarbejo.
 
@@ -5233,9 +5026,7 @@ sep tagoj manĝu macojn, kiel Mi ordonis al vi, en la difinita tempo
 
 en la monato Abib (ĉar en tiu tempo vi eliris el Egiptujo); kaj oni ne
 
-aperu antaŭ Mi kun malplenaj manoj; 16 ankaŭ la feston de la rikolto de la unuaj fruktoj de via laboro, de tio, kion vi semos sur la kam-
-
-po; kaj la feston de kolekto en la fino de la jaro, kiam vi kolektos
+aperu antaŭ Mi kun malplenaj manoj; 16 ankaŭ la feston de la rikolto de la unuaj fruktoj de via laboro, de tio, kion vi semos sur la kampo; kaj la feston de kolekto en la fino de la jaro, kiam vi kolektos
 
 viajn laborfruktojn el la kampo. 17 Tri fojojn ĉiujare aperu ĉiuj viaj
 
@@ -5255,10 +5046,7 @@ vizaĝo kaj aŭskultu lian voĉon; ne incitu lin, ĉar li ne pardonos vian
 
 pekon; ĉar Mia nomo estas en li. 22 Sed se vi aŭskultos lian voĉon,
 
-kaj faros ĉion, kion Mi diros, tiam Mi malamikos kontraŭ viaj malamikoj kaj premos viajn premantojn. 23 Kiam Mia anĝelo iros an-
-
-
-taŭ vi, kaj Mi venigos vin al la Amoridoj, la ˘etidoj, la Perizidoj, la Kanaanidoj, la ˘ividoj, kaj la Jebusidoj, kaj Mi ilin ekstermos: 24 ne
+kaj faros ĉion, kion Mi diros, tiam Mi malamikos kontraŭ viaj malamikoj kaj premos viajn premantojn. 23 Kiam Mia anĝelo iros antaŭ vi, kaj Mi venigos vin al la Amoridoj, la ˘etidoj, la Perizidoj, la Kanaanidoj, la ˘ividoj, kaj la Jebusidoj, kaj Mi ilin ekstermos: 24 ne
 
 adoru iliajn diojn kaj ne servu ilin, kaj ne agu kiel ili agas, sed frakasu ilin kaj detruu iliajn statuojn. 25 Kaj servu la Eternulon, vian
 
@@ -5336,9 +5124,7 @@ monton; kaj Moseo estis sur la monto dum kvardek tagoj kaj kvardek noktoj.
 
 1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 Diru al la Izraelidoj, ke ili alportu por mi oferdonon; de ĉiu homo, kies koro deziros do-ni, prenu la oferdonon por Mi. 3 Kaj jen estas la oferdono, kiun vi
 
-prenos de ili: oro kaj arĝento kaj kupro, 4 kaj blua teksaĵo kaj purpura kaj ruĝa, kaj bisino kaj kapra lano, 5 kaj virŝafaj feloj ruĝe ko-
-
-lorigitaj kaj antilopaj feloj, kaj akacia ligno, 6 oleo por lumigado,
+prenos de ili: oro kaj arĝento kaj kupro, 4 kaj blua teksaĵo kaj purpura kaj ruĝa, kaj bisino kaj kapra lano, 5 kaj virŝafaj feloj ruĝe kolorigitaj kaj antilopaj feloj, kaj akacia ligno, 6 oleo por lumigado,
 
 aromaĵoj por la sankta oleo kaj por la bonodoraj incensoj, 7 ŝtonoj
 
@@ -5366,10 +5152,7 @@ la fermoplato faru la kerubojn, sur ĝiaj du flankoj. 20 Kaj la keruboj
 
 estu etendantaj siajn flugilojn supren, kovrante per siaj flugiloj la
 
-fermoplaton, kaj iliaj vizaĝoj estu unu kontraŭ la alia; al la fermoplato estu turnitaj la vizaĝoj de la keruboj. 21 Kaj metu la fermopla-
-
-
-ton sur la keston supre, kaj en la keston metu la ateston, kiun Mi
+fermoplaton, kaj iliaj vizaĝoj estu unu kontraŭ la alia; al la fermoplato estu turnitaj la vizaĝoj de la keruboj. 21 Kaj metu la fermoplaton sur la keston supre, kaj en la keston metu la ateston, kiun Mi
 
 donos al vi. 22 Kaj Mi aperados al vi tie, kaj Mi parolados kun vi
 
@@ -5422,13 +5205,9 @@ longo de ĉiu tapiŝo estu dudek ok ulnoj, kaj la larĝo de ĉiu tapiŝo
 
 estu kvar ulnoj; unu mezuro estu por ĉiuj tapiŝoj. 3 Kvin tapiŝoj estu
 
-kunigitaj unu kun la alia, kaj la kvin ceteraj tapiŝoj estu ankaŭ kunigitaj unu kun la alia. 4 Kaj faru maŝojn el blua teksaĵo sur la ran-
+kunigitaj unu kun la alia, kaj la kvin ceteraj tapiŝoj estu ankaŭ kunigitaj unu kun la alia. 4 Kaj faru maŝojn el blua teksaĵo sur la rando de unu tapiŝo, sur la rando de la kuniĝo, kaj tiel same faru sur
 
-do de unu tapiŝo, sur la rando de la kuniĝo, kaj tiel same faru sur
-
-la rando de la ekstrema tapiŝo, sur la dua rando de kuniĝo. 5 Kvindek maŝojn faru sur unu tapiŝo, kaj kvindek maŝojn faru sur la ran-
-
-do de tiu tapiŝo, sur kiu estas la dua flanko de la kuniĝo; la maŝoj
+la rando de la ekstrema tapiŝo, sur la dua rando de kuniĝo. 5 Kvindek maŝojn faru sur unu tapiŝo, kaj kvindek maŝojn faru sur la rando de tiu tapiŝo, sur kiu estas la dua flanko de la kuniĝo; la maŝoj
 
 devas esti reciproke aranĝitaj unu kontraŭ alia. 6 Kaj faru kvindek
 
@@ -5464,9 +5243,7 @@ larĝo de ĉiu tabulo. 17 Du pivotoj estu ĉe ĉiu tabulo, alĝustigitaj unu al 
 
 Kaj kvardek arĝentajn bazojn faru sub la dudek tabuloj: du bazojn
 
-sub ĉiu tabulo, por ĝiaj du pivotoj. 20 Kaj sur la dua flanko de la tabernaklo, sur la flanko norda, estu dudek tabuloj, 21 kaj kvardek ar-
-
-ĝentaj bazoj por ili, po du bazoj sub ĉiu tabulo. 22 Kaj sur la malantaŭa flanko de la tabernaklo, okcidente, faru ses tabulojn. 23 Kaj du
+sub ĉiu tabulo, por ĝiaj du pivotoj. 20 Kaj sur la dua flanko de la tabernaklo, sur la flanko norda, estu dudek tabuloj, 21 kaj kvardek arĝentaj bazoj por ili, po du bazoj sub ĉiu tabulo. 22 Kaj sur la malantaŭa flanko de la tabernaklo, okcidente, faru ses tabulojn. 23 Kaj du
 
 tabulojn faru en la anguloj de la tabernaklo sur la malantaŭa flanko.
 
@@ -5493,9 +5270,7 @@ kurteno faru por vi apartigon inter la sanktejo kaj la plejsanktejo.
 
 34 Kaj metu la fermoplaton sur la keston de atesto en la plejsanktejo. 35 Kaj starigu la tablon ekster la kurteno, kaj la kandelabron
 
-kontraŭ la tablo, en la suda parto de la tabernaklo; la tablon starigu en la norda parto. 36 Kaj faru kovrotukon por la pordo de la ta-
-
-bernaklo, el blua, purpura, kaj ruĝa teksaĵo, kaj el tordita bisino,
+kontraŭ la tablo, en la suda parto de la tabernaklo; la tablon starigu en la norda parto. 36 Kaj faru kovrotukon por la pordo de la tabernaklo, el blua, purpura, kaj ruĝa teksaĵo, kaj el tordita bisino,
 
 kun brodaĵoj; 37 kaj faru por la kovrotuko kvlonojn el akacia
 
@@ -5523,10 +5298,7 @@ de la altaro, kiam oni ĝin portos. 8 Interne malplena faru ĝin el tabuloj; kie
 
 9 Kaj faru korton por la tabernaklo; sur la flanko suda estu kurtenoj por la korto, el tordita bisino; unu flanko havu la longon de
 
-cent ulnoj; 10 kaj ĝiaj dudek kolonoj kaj iliaj dudek bazoj estu el kupro; la hokoj de la kolonoj kaj iliaj ligiloj estu el arĝento. 11 Tiel same ankaŭ sur la norda flanko laŭlonge estu kurtenoj, havantaj la long-154
-
-
-on de cent ulnoj; kaj dudek kolonoj, kaj por ili dudek bazoj el kupro; la hokoj de la kolonoj kaj iliaj ligiloj estu el arĝento. 12 Sed laŭ-
+cent ulnoj; 10 kaj ĝiaj dudek kolonoj kaj iliaj dudek bazoj estu el kupro; la hokoj de la kolonoj kaj iliaj ligiloj estu el arĝento. 11 Tiel same ankaŭ sur la norda flanko laŭlonge estu kurtenoj, havantaj la longon de cent ulnoj; kaj dudek kolonoj, kaj por ili dudek bazoj el kupro; la hokoj de la kolonoj kaj iliaj ligiloj estu el arĝento. 12 Sed laŭ-
 
 larĝe de la korto, sur la flanko okcidenta, estu kurtenoj, havantaj la
 
@@ -5550,9 +5322,7 @@ puran, pistitan, por lumigado, por ke lucerno brulu ĉiam. 21 En la
 
 tabernaklo de kunveno, ekstere de la kurteno, kiu pendas antaŭ la
 
-atesto, aranĝadu ĝin Aaron kaj liaj filoj de vespero ĝis mateno antaŭ la Eternulo. Tio estu eterna leĝo en la generacioj de la Izraeli-
-
-doj.
+atesto, aranĝadu ĝin Aaron kaj liaj filoj de vespero ĝis mateno antaŭ la Eternulo. Tio estu eterna leĝo en la generacioj de la Izraelidoj.
 
 ĉapitro
 
@@ -5645,9 +5415,7 @@ por servi en la sanktejo; por ke ili ne faru pekon kaj ne mortu. Eterna leĝo ĝ
 
 2 kaj macan panon, kaj macajn kukojn, miksitajn kun oleo, kaj macajn flanojn, ŝmiritajn per oleo; el delikata tritika faruno faru ilin.
 
-3 Kaj metu ilin en unu korbon, kaj venigu ilin en la korbo, kaj ankaŭ la bovidon kaj la du virŝafojn. 4 Kaj Aaronon kaj liajn filojn al-
-
-venigu al la pordo de la tabernaklo de kunveno, kaj lavu ilin per
+3 Kaj metu ilin en unu korbon, kaj venigu ilin en la korbo, kaj ankaŭ la bovidon kaj la du virŝafojn. 4 Kaj Aaronon kaj liajn filojn alvenigu al la pordo de la tabernaklo de kunveno, kaj lavu ilin per
 
 akvo. 5 Kaj prenu la vestojn, kaj metu sur Aaronon la ˛itonon kaj la
 
@@ -5664,9 +5432,7 @@ buĉu la bovidon antaŭ la Eternulo, ĉe la pordo de la tabernaklo de
 
 kunveno. 12 Kaj prenu iom el la sango de la bovido kaj metu per viaj
 
-fingroj sur la kornojn de la altaro, kaj la tutan ceteran sangon elverŝu ĉe la bazo de la altaro. 13 Kaj prenu la tutan sebon, kiu kov-
-
-ras la internaĵon, kaj la reton de la hepato, kaj la du renojn, kaj la
+fingroj sur la kornojn de la altaro, kaj la tutan ceteran sangon elverŝu ĉe la bazo de la altaro. 13 Kaj prenu la tutan sebon, kiu kovras la internaĵon, kaj la reton de la hepato, kaj la du renojn, kaj la
 
 sebon, kiu estas sur ili, kaj incense bruligu ilin sur la altaro. 14 Kaj la karnon de la bovido kaj ĝian felon kaj ĝian malpuraĵon forbruligu per fajro ekster la tendaro; ĝi estas pekofero. 15 Kaj unu virŝafon prenu, kaj Aaron kaj liaj filoj metu siajn manojn sur la kapon de
 
@@ -5761,9 +5527,7 @@ kornojn; kaj faru al ĝi oran kronon ĉirkaŭe. 4 Kaj du orajn ringojn
 
 faru al ĝi sub ĝia krono, sur ĝiaj du lateroj; sur du flankoj faru ilin; kaj ili estu ingoj por stangoj, per kiuj oni portu ĝin. 5 Kaj faru la
 
-stangojn el akacia ligno, kaj tegu ilin per oro. 6 Kaj starigu ĝin antaŭ la kurteno, kiu estas antaŭ la kesto de atesto, kontraŭ la fermo-
-
-plato de la kesto de atesto, kie Mi aperados al vi. 7 Kaj Aaron incensadu sur ĝi aroman incenson; ĉiumatene, kiam li ordigos la lucer-
+stangojn el akacia ligno, kaj tegu ilin per oro. 6 Kaj starigu ĝin antaŭ la kurteno, kiu estas antaŭ la kesto de atesto, kontraŭ la fermoplato de la kesto de atesto, kie Mi aperados al vi. 7 Kaj Aaron incensadu sur ĝi aroman incenson; ĉiumatene, kiam li ordigos la lucer-
 
 nojn, li incensu. 8 Kaj kiam Aaron ekbruligos la lucernojn ĉirkaŭ
 
@@ -5795,9 +5559,7 @@ monon de la liberigo de la Izraelidoj kaj uzu ĝin por la servado en
 
 la tabernaklo de kunveno, kaj tio estos por la Izraelidoj kiel memorigaĵo antaŭ la Eternulo, por liberigi viajn animojn.
 
-17 Kaj la Eternulo ekparolis al Moseo, dirante: 18 Faru kupran lavujon kun kupra piedestalo, por lavado; kaj starigu ĝin inter la ta-
-
-bernaklo de kunveno kaj la altaro, kaj enverŝu tien akvon. 19 Kaj
+17 Kaj la Eternulo ekparolis al Moseo, dirante: 18 Faru kupran lavujon kun kupra piedestalo, por lavado; kaj starigu ĝin inter la tabernaklo de kunveno kaj la altaro, kaj enverŝu tien akvon. 19 Kaj
 
 Aaron kaj liaj filoj lavu per ĝi siajn manojn kaj piedojn: 20 kiam ili
 
@@ -5807,9 +5569,7 @@ ne mortu; aŭ kiam ili alproksimiĝos al la altaro, por servi, por incensi fajro
 
 22 Plue la Eternulo ekparolis al Moseo, dirante: 23 Prenu al vi plej
 
-bonajn aromaĵojn: da bonodora mirho kvincent siklojn, kaj da aroma cinamo duonon de tio, ducent kvindek, kaj da aroma kano du-
-
-cent kvindek, 24 kaj da kasio kvincent siklojn laŭ la mezuro de la
+bonajn aromaĵojn: da bonodora mirho kvincent siklojn, kaj da aroma cinamo duonon de tio, ducent kvindek, kaj da aroma kano ducent kvindek, 24 kaj da kasio kvincent siklojn laŭ la mezuro de la
 
 sankta siklo, kaj da olivoleo unu hinon. 25 Kaj faru el tio oleon por
 
@@ -5872,9 +5632,7 @@ vi; kiu ĝin malsanktigos, tiu mortu; ĉar se iu faros en ĝi laboron, tiu animo
 
 faru laboron, sed la sepan tagon estas sabato de ripozo, sankta por
 
-la Eternulo; ĉiu, kiu faros laboron en la tago sabata, estu mortigita. 16 Kaj la Izraelidoj observu la sabaton, por fari la sabaton en siaj generacioj eterna interligo. 17 Inter Mi kaj la Izraelidoj ĝi estu signo por ĉiam; ĉar dum ses tagoj la Eternulo faris la ĉielon kaj la te-
-
-ron, sed en la sepa tago Li ĉesis kaj ripozis.
+la Eternulo; ĉiu, kiu faros laboron en la tago sabata, estu mortigita. 16 Kaj la Izraelidoj observu la sabaton, por fari la sabaton en siaj generacioj eterna interligo. 17 Inter Mi kaj la Izraelidoj ĝi estu signo por ĉiam; ĉar dum ses tagoj la Eternulo faris la ĉielon kaj la teron, sed en la sepa tago Li ĉesis kaj ripozis.
 
 
 18 Kaj, fininte paroli al li sur la monto Sinaj, la Eternulo donis al
@@ -5914,9 +5672,7 @@ la Egiptoj diru: Por malbono Li elirigis ilin, por mortigi ilin en la
 
 montoj kaj por ekstermi ilin de sur la tero? Forlasu Vian flaman
 
-koleron kaj fordecidu la malbonon kontraŭ Via popolo. 13 Rememoru Abrahamon, Isaakon, kaj Izraelon, Viajn sklavojn, al kiuj Vi ĵu-
-
-ris per Vi, kaj al kiuj Vi diris: Mi multigos vian semon kiel la steloj de la ĉielo, kaj la tutan tiun landon, pri kiu Mi parolis, Mi donos al
+koleron kaj fordecidu la malbonon kontraŭ Via popolo. 13 Rememoru Abrahamon, Isaakon, kaj Izraelon, Viajn sklavojn, al kiuj Vi ĵuris per Vi, kaj al kiuj Vi diris: Mi multigos vian semon kiel la steloj de la ĉielo, kaj la tutan tiun landon, pri kiu Mi parolis, Mi donos al
 
 viaj idoj, kaj ili posedos ĝin eterne. 14 Kaj la Eternulo fordecidis la malbonon, pri kiu Li diris, ke Li faros ĝin al Sia popolo.
 
@@ -5948,9 +5704,7 @@ tiu popolo pekis per granda peko kaj faris al si orajn diojn; 32 nun
 
 volu pardoni ilian pekon; kaj se ne, tiam volu elstreki min el Via
 
-libro, kiun Vi skribis. 33 Sed la Eternulo diris al Moseo; Kiu ajn pekis antaŭ Mi, tiun Mi elstrekos al Mia libro. 34 Kaj nun iru, kondu-
-
-ku la popolon tien, kien Mi diris al vi. Jen Mia anĝelo iros antaŭ vi;
+libro, kiun Vi skribis. 33 Sed la Eternulo diris al Moseo; Kiu ajn pekis antaŭ Mi, tiun Mi elstrekos al Mia libro. 34 Kaj nun iru, konduku la popolon tien, kien Mi diris al vi. Jen Mia anĝelo iros antaŭ vi;
 
 kaj en la tago de Mia rememorigado Mi rememorigos sur ili ilian
 
@@ -5967,9 +5721,7 @@ bovidon, kiun faris Aaron.
 la Amoridojn kaj la ˘etidojn kaj la Perizidojn, la ˘ividojn kaj la Jebusidojn. 3 Iru al lando, en kiu fluas lakto kaj mielo. Mi ne iros meze de vi; ĉar vi estas popolo malmolnuka, kaj Mi eble ekstermus vin
 
 
-dum la vojo. 4 Kaj la popolo aŭdis tiun malbonan sciigon, kaj ili ekfunebris, kaj neniu metis sur sin siajn ornamaĵojn. 5 Kaj la Eternu-
-
-lo diris al Moseo: Diru al la Izraelidoj: Vi estas popolo malmolnuka; se Mi nur unu momenton irus meze de vi, Mi vin ekstermus;
+dum la vojo. 4 Kaj la popolo aŭdis tiun malbonan sciigon, kaj ili ekfunebris, kaj neniu metis sur sin siajn ornamaĵojn. 5 Kaj la Eternulo diris al Moseo: Diru al la Izraelidoj: Vi estas popolo malmolnuka; se Mi nur unu momenton irus meze de vi, Mi vin ekstermus;
 
 nun demetu de vi viajn ornamaĵojn, kaj Mi rigardos, kion Mi faru
 
@@ -6028,9 +5780,7 @@ la Eternulo diris: Jen estas loko ĉe Mi; stariĝu sur la roko. 22 Kaj
 
 kiam preteriros Mia gloro, Mi metos vin en fendon de la roko, kaj
 
-Mi ŝirmos vin per Mia mano, ĝis Mi pasos. 23 Kaj kiam Mi formetos Mian manon, vi vidos Mian malantaŭan flankon, sed Mia viza-
-
-ĝo ne estos videbla.
+Mi ŝirmos vin per Mia mano, ĝis Mi pasos. 23 Kaj kiam Mi formetos Mian manon, vi vidos Mian malantaŭan flankon, sed Mia vizaĝo ne estos videbla.
 
 ĉapitro
 
@@ -6052,9 +5802,7 @@ al li la Eternulo, kaj li prenis en siajn manojn la du ŝtonajn tabelojn.
 
 5 Kaj la Eternulo malleviĝis en nubo, kaj Moseo stariĝis apud Li tie
 
-kaj alvokis la nomon de la Eternulo. 6 Kaj la Eternulo preteriris antaŭ li, kaj li ekkriis: Eternulo, Eternulo, Dio indulgema kaj kompa-
-
-tema, multepacienca, favorkora, kaj verema; 7 kiu konservas favorkorecon por miloj, pardonas kulpon kaj krimon kaj pekon, sed an-
+kaj alvokis la nomon de la Eternulo. 6 Kaj la Eternulo preteriris antaŭ li, kaj li ekkriis: Eternulo, Eternulo, Dio indulgema kaj kompatema, multepacienca, favorkora, kaj verema; 7 kiu konservas favorkorecon por miloj, pardonas kulpon kaj krimon kaj pekon, sed an-
 
 taŭ kiu neniu estas senkulpa; kiu punas la kulpon de patroj sur filoj
 
@@ -6097,9 +5845,7 @@ la plugado kaj de la rikoltado ripozu. 22 Kaj feston de semajnoj faru
 
 al vi en la komenco de la rikoltado de tritiko, kaj feston de kolektado de fruktoj en la fino de la jaro. 23 Tri fojojn en la jaro ĉiuj viaj virseksuloj aperu antaŭ la Sinjoro, la Eternulo, Dio de Izrael. 24 ĉar
 
-Mi forpelos gentojn antaŭ vi kaj vastigos viajn limojn, kaj neniu deziros havi vian landon, kiam vi iros, por montriĝi antaŭ la Eternu-
-
-lo, via Dio, tri fojojn en la jaro. 25 Ne buĉverŝu sur fermentintaĵon
+Mi forpelos gentojn antaŭ vi kaj vastigos viajn limojn, kaj neniu deziros havi vian landon, kiam vi iros, por montriĝi antaŭ la Eternulo, via Dio, tri fojojn en la jaro. 25 Ne buĉverŝu sur fermentintaĵon
 
 la sangon de Mia ofero, kaj ne devas resti ĝis mateno la ofero de la
 
@@ -6113,9 +5859,7 @@ vi ĉi tiujn vortojn, ĉar laŭ ĉi tiuj vortoj Mi faris interligon kun vi kaj k
 
 29 Kiam Moseo estis malsupreniranta de la monto Sinaj kaj la du
 
-tabeloj de atesto estis en la manoj de Moseo dum lia malsuprenirado de la monto, Moseo ne sciis, ke la haŭto de lia vizaĝo lumra-
-
-diis pro tio, ke li parolis kun Li. 30 Kaj Aaron kaj ĉiuj Izraelidoj ekvidis Moseon, kaj jen la haŭto de lia vizaĝo lumradias; kaj ili timis
+tabeloj de atesto estis en la manoj de Moseo dum lia malsuprenirado de la monto, Moseo ne sciis, ke la haŭto de lia vizaĝo lumradiis pro tio, ke li parolis kun Li. 30 Kaj Aaron kaj ĉiuj Izraelidoj ekvidis Moseon, kaj jen la haŭto de lia vizaĝo lumradias; kaj ili timis
 
 alproksimiĝi al li. 31 Sed Moseo vokis ilin, kaj returniĝis al li Aaron kaj ĉiuj ĉefoj de la komunumo, kaj Moseo ekparolis al ili. 32 Poste
 
@@ -6144,9 +5888,7 @@ al la Eternulo; ĉiu, kiu faros en ĝi laboron, estu mortigita. 3 Ne bruligu faj
 
 la Eternulo: ĉiu memvole alportu la oferdonon por la Eternulo: oron
 
-kaj arĝenton kaj kupron, 6 kaj bluan teksaĵon kaj purpuran kaj ruĝan, kaj bisinon kaj kapran lanon, 7 kaj virŝafajn felojn ruĝe kolo-
-
-rigitajn, kaj antilopajn felojn, kaj akacian lignon, 8 kaj oleon por lumigado, kaj aromaĵojn por la sankta oleo kaj por la bonodoraj incensoj, 9 kaj ŝtonojn oniksajn kaj ŝtonojn enkadrigeblajn por la efo-
+kaj arĝenton kaj kupron, 6 kaj bluan teksaĵon kaj purpuran kaj ruĝan, kaj bisinon kaj kapran lanon, 7 kaj virŝafajn felojn ruĝe kolorigitajn, kaj antilopajn felojn, kaj akacian lignon, 8 kaj oleon por lumigado, kaj aromaĵojn por la sankta oleo kaj por la bonodoraj incensoj, 9 kaj ŝtonojn oniksajn kaj ŝtonojn enkadrigeblajn por la efo-
 
 do kaj por la surbrustaĵo. 10 Kaj ĉiu el vi, kiu estas kompetentulo,
 
@@ -6160,9 +5902,7 @@ kaj ĉiujn ĝiajn apartenaĵojn kaj la panojn de propono; 14 kaj la kandelabron 
 
 la oleon por lumigi; 15 kaj la altaron de incensado kaj ĝiajn stangojn kaj la sanktan oleon kaj la bonodoran incenson kaj la pordan
 
-kovrotukon antaŭ la pordo de la tabernaklo; 16 la altaron de bruloferoj kaj ĝian kupran kradon, ĝiajn stangojn kaj ĉiujn ĝiajn aparte-
-
-naĵojn, la lavujon kaj ĝian piedestalon; 17 la kurtenojn de la korto,
+kovrotukon antaŭ la pordo de la tabernaklo; 16 la altaron de bruloferoj kaj ĝian kupran kradon, ĝiajn stangojn kaj ĉiujn ĝiajn apartenaĵojn, la lavujon kaj ĝian piedestalon; 17 la kurtenojn de la korto,
 
 ĝiajn kolonojn kaj bazojn kaj la kovrotukon de la pordego de la
 
@@ -6210,9 +5950,7 @@ talenta brodado sur teksaĵo blua kaj purpura kaj ruĝa kaj sur bisino, por teks
 
 1 Kaj laboros Becalel kaj Oholiab kaj ĉiuj kompetentuloj, en kiujn
 
-la Eternulo enmetis saĝon kaj prudenton, por ke ili sciu fari ĉiun laboron por la servado en la sanktejo, laŭ ĉio, kion ordonis la Eter-
-
-nulo.
+la Eternulo enmetis saĝon kaj prudenton, por ke ili sciu fari ĉiun laboron por la servado en la sanktejo, laŭ ĉio, kion ordonis la Eternulo.
 
 2 Kaj Moseo alvokis Becalelon kaj Oholiabon, kaj ĉiun kompetentulon, al kiu la Eternulo enmetis saĝon en la koron, ĉiun, kiun
 
@@ -6256,13 +5994,9 @@ tapiŝo. 18 Kaj li faris kvindek kuprajn hoketojn, por kunigi la tendon, por ke 
 
 20 Kaj li faris la tabulojn por la tabernaklo, starantajn, el akacia
 
-ligno. 21 Dek ulnoj estis la longo de ĉiu tabulo, kaj unu ulno kaj duono la larĝo de ĉiu tabulo. 22 ĉiu tabulo havis du pivotojn, alĝu-
+ligno. 21 Dek ulnoj estis la longo de ĉiu tabulo, kaj unu ulno kaj duono la larĝo de ĉiu tabulo. 22 ĉiu tabulo havis du pivotojn, alĝustigitajn unu al la alia; tiel li faris ĉe ĉiuj tabuloj de la tabernaklo.
 
-stigitajn unu al la alia; tiel li faris ĉe ĉiuj tabuloj de la tabernaklo.
-
-Kaj li faris la tabulojn por la tabernaklo; dudek tabulojn por la flanko suda. 24 Kaj kvardek arĝentajn bazojn li faris sub la dudek tabu-
-
-loj, du bazojn sub ĉiu tabulo, por ĝiaj du pivotoj. 25 Kaj sur la dua
+Kaj li faris la tabulojn por la tabernaklo; dudek tabulojn por la flanko suda. 24 Kaj kvardek arĝentajn bazojn li faris sub la dudek tabuloj, du bazojn sub ĉiu tabulo, por ĝiaj du pivotoj. 25 Kaj sur la dua
 
 flanko de la tabernaklo, sur la flanko norda, li faris dudek tabulojn,
 
@@ -6291,9 +6025,7 @@ el tordita bisino; per artista laboro li faris sur ĝi kerubojn. 36 Kaj li faris
 
 ĉapitro
 
-1 Kaj Becalel faris la keston el akacia ligno; du ulnoj kaj duono estis ĝia longo, kaj unu ulno kaj duono ĝia larĝo, kaj unu ulno kaj du-
-
-ono ĝia alto. 2 Kaj li tegis ĝin per pura oro interne kaj ekstere, kaj
+1 Kaj Becalel faris la keston el akacia ligno; du ulnoj kaj duono estis ĝia longo, kaj unu ulno kaj duono ĝia larĝo, kaj unu ulno kaj duono ĝia alto. 2 Kaj li tegis ĝin per pura oro interne kaj ekstere, kaj
 
 li faris al ĝi oran kronon ĉirkaŭe. 3 Kaj li fandis por ĝi kvar orajn
 
@@ -6316,9 +6048,7 @@ unu ulno ĝia larĝo, kaj unu ulno kaj duono ĝia alto. 11 Kaj li tegis ĝin per
 
 ĝiajn kruĉojn kaj la kalikojn, per kiuj oni verŝas, li faris el pura oro.
 
-17 Kaj li faris la kandelabron el pura oro, per forĝa laboro li faris la kandelabron; ĝia trunko kaj ĝiaj branĉoj, ĝiaj kalikoj, ĝiaj ka-
-
-petoj, kaj ĝiaj floroj elstaris el ĝi. 18 Kaj ses branĉoj elstaris el ĝiaj flankoj: tri branĉoj de la kandelabro el unu flanko, kaj tri branĉoj de la kandelabro el la dua flanko; 19 tri migdalformaj kalikoj, kapeto,
+17 Kaj li faris la kandelabron el pura oro, per forĝa laboro li faris la kandelabron; ĝia trunko kaj ĝiaj branĉoj, ĝiaj kalikoj, ĝiaj kapetoj, kaj ĝiaj floroj elstaris el ĝi. 18 Kaj ses branĉoj elstaris el ĝiaj flankoj: tri branĉoj de la kandelabro el unu flanko, kaj tri branĉoj de la kandelabro el la dua flanko; 19 tri migdalformaj kalikoj, kapeto,
 
 kaj floro estis sur unu branĉo, kaj tri migdalformaj kalikoj, kapeto,
 
@@ -6390,23 +6120,17 @@ kvar kupraj bazoj; iliaj hokoj estis el arĝento, iliaj kapoj estis tegitaj per 
 
 21 Jen estas la kalkulo pri la tabernaklo, la tabernaklo de atesto,
 
-kiu estis kalkulita laŭ la ordono de Moseo, por la servo de la Levidoj, sub la kontrolo de Itamar, filo de la pastro Aaron. 22 Kaj Beca-
-
-lel, filo de Uri, filo de ˘ur, el la tribo de Jehuda, faris ĉion, kion ordonis la Eternulo al Moseo; 23 kaj kun li Oholiab, filo de A˛isama˛,
+kiu estis kalkulita laŭ la ordono de Moseo, por la servo de la Levidoj, sub la kontrolo de Itamar, filo de la pastro Aaron. 22 Kaj Becalel, filo de Uri, filo de ˘ur, el la tribo de Jehuda, faris ĉion, kion ordonis la Eternulo al Moseo; 23 kaj kun li Oholiab, filo de A˛isama˛,
 
 el la tribo de Dan, artista skulptisto, teksisto, kaj brodisto sur blua, purpura, kaj ruĝa teksaĵo, kaj sur bisino.
 
 24 La tuta oro, kiu estis uzita por ĉiuj laboroj de la sanktejo, la
 
-oro, kiu estis alportita kiel oferdonoj, prezentis la kvanton de dudek naŭ kikaroj kaj sepcent tridek sikloj laŭ la mezuro de la sank-
-
-ta siklo. 25 Kaj la arĝento, akirita per la kalkulado de la komunumo,
+oro, kiu estis alportita kiel oferdonoj, prezentis la kvanton de dudek naŭ kikaroj kaj sepcent tridek sikloj laŭ la mezuro de la sankta siklo. 25 Kaj la arĝento, akirita per la kalkulado de la komunumo,
 
 prezentis la kvanton de cent kikaroj kaj mil sepcent sepdek kvin
 
-sikloj laŭ la sankta siklo: 26 po unu bek’o, tio estas po duono de siklo laŭ la sankta siklo, por ĉiu kapo, de ĉiuj, kiuj trapasis la kalku-
-
-lon, kiuj havis la aĝon de dudek jaroj kaj pli, de sescent tri mil kvincent kvindek homoj. 27 Cent kikaroj da arĝento estis uzitaj por elfandi la bazojn de la sanktejo kaj la bazojn de la kurteno; cent ba-
+sikloj laŭ la sankta siklo: 26 po unu bek’o, tio estas po duono de siklo laŭ la sankta siklo, por ĉiu kapo, de ĉiuj, kiuj trapasis la kalkulon, kiuj havis la aĝon de dudek jaroj kaj pli, de sescent tri mil kvincent kvindek homoj. 27 Cent kikaroj da arĝento estis uzitaj por elfandi la bazojn de la sanktejo kaj la bazojn de la kurteno; cent ba-
 
 
 zoj el cent kikaroj, po unu kikaro por bazo. 28 Kaj el mil sepcent
@@ -6429,9 +6153,7 @@ Aaron, kiel la Eternulo orodonis al Moseo.
 
 kaj el tordita bisino. 3 Kaj ili batetendis foliojn da oro kaj tranĉis ilin en formo de fadenoj, por enteksi internen de la blua, purpura, kaj
 
-ruĝa teksaĵo kaj de la bisino per artista laboro. 4 Surŝultraĵojn kunigantajn ili faris al ĝi; sur siaj du finoj ĝi estis ligita. 5 Kaj la ĉirkaŭ-
-
-liganta zono sur ĝi estis kontinuaĵo de ĝi, la sama laboraĵo, el oro,
+ruĝa teksaĵo kaj de la bisino per artista laboro. 4 Surŝultraĵojn kunigantajn ili faris al ĝi; sur siaj du finoj ĝi estis ligita. 5 Kaj la ĉirkaŭliganta zono sur ĝi estis kontinuaĵo de ĝi, la sama laboraĵo, el oro,
 
 el blua, purpura, kaj ruĝa teksaĵo, kaj el tordita bisino; kiel la Eternulo ordonis al Moseo.
 
@@ -6460,9 +6182,7 @@ Kaj ili faris al la surbrustaĵo plektitajn ĉenetojn, kuniĝantajn per siaj fin
 
 Kaj ili metis la du orajn plektitajn ĉenetojn en la du ringojn ĉe la
 
-finoj de la surbrustaĵo. 18 Kaj la du finojn de la du plektitaj ĉenetoj ili alfortikigis al la du kadretoj, kaj alfortikigis ilin al la surŝultraĵoj de la efodo sur la antaŭa flanko. 19 Kaj ili faris du orajn ringojn, kaj alfortikigis ilin al la du aliaj finoj de la surbrustaĵo, sur ĝia rando interna, direktita al la efodo. 20 Kaj ili faris du orajn ringojn, kaj alfortikigis ilin al la du surŝultraĵoj de la efodo malsupre, sur la antaŭa flanko, ĉe ĝia kuniĝo, super la zono de la efodo. 21 Kaj ili alli-
-
-gis la surbrustaĵon per ĝiaj ringoj al la ringoj de la efodo per laĉo el blua ŝtofo, por ke ĝi estu super la zono de la efodo kaj por ke la surbrustaĵo ne forŝoviĝu de sur la efodo; kiel la Eternulo ordonis al
+finoj de la surbrustaĵo. 18 Kaj la du finojn de la du plektitaj ĉenetoj ili alfortikigis al la du kadretoj, kaj alfortikigis ilin al la surŝultraĵoj de la efodo sur la antaŭa flanko. 19 Kaj ili faris du orajn ringojn, kaj alfortikigis ilin al la du aliaj finoj de la surbrustaĵo, sur ĝia rando interna, direktita al la efodo. 20 Kaj ili faris du orajn ringojn, kaj alfortikigis ilin al la du surŝultraĵoj de la efodo malsupre, sur la antaŭa flanko, ĉe ĝia kuniĝo, super la zono de la efodo. 21 Kaj ili alligis la surbrustaĵon per ĝiaj ringoj al la ringoj de la efodo per laĉo el blua ŝtofo, por ke ĝi estu super la zono de la efodo kaj por ke la surbrustaĵo ne forŝoviĝu de sur la efodo; kiel la Eternulo ordonis al
 
 Moseo.
 
@@ -6497,9 +6217,7 @@ kunveno. Kaj la Izraelidoj faris konforme al ĉio, kion la Eternulo
 
 ordonis al Moseo; tiel ili faris.
 
-33 Kaj ili alportis la konstruaĵon al Moseo, la tabernaklon kaj ĉiujn ĝiajn apartenaĵojn: hokojn, tabulojn, riglilojn, kolonojn, kaj ba-
-
-zojn; 34 kaj la kovron el ruĝaj virŝafaj feloj kaj la kovron el antilopaj feloj kaj la kurtenon; 35 la keston de atesto kaj ĝiajn stangojn kaj la fermoplaton; 36 la tablon, ĉiujn ĝiajn apartenaĵojn, kaj la panon
+33 Kaj ili alportis la konstruaĵon al Moseo, la tabernaklon kaj ĉiujn ĝiajn apartenaĵojn: hokojn, tabulojn, riglilojn, kolonojn, kaj bazojn; 34 kaj la kovron el ruĝaj virŝafaj feloj kaj la kovron el antilopaj feloj kaj la kurtenon; 35 la keston de atesto kaj ĝiajn stangojn kaj la fermoplaton; 36 la tablon, ĉiujn ĝiajn apartenaĵojn, kaj la panon
 
 de propono; 37 la puran kandelabron, ĝiajn lucernojn, la lucernojn
 
@@ -6526,9 +6244,7 @@ laboron. 43 Kaj Moseo vidis la tutan laboron, li vidis, ke ili faris ĝin tute t
 
 1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 En la unua monato,
 
-en la unua tago de la monato starigu la konstruaĵon de la tabernaklo de kunveno. 3 Kaj metu tien la keston de atesto kaj ŝirmu la kes-
-
-ton per la kurteno. 4 Kaj enportu la tablon kaj aranĝu sur ĝi ĝian
+en la unua tago de la monato starigu la konstruaĵon de la tabernaklo de kunveno. 3 Kaj metu tien la keston de atesto kaj ŝirmu la keston per la kurteno. 4 Kaj enportu la tablon kaj aranĝu sur ĝi ĝian
 
 aranĝotaĵon, kaj enportu la kandelabron kaj ekbruligu ĝiajn lucernojn. 5 Kaj starigu la oran altaron por la incensado antaŭ la kesto
 
@@ -6536,9 +6252,7 @@ de atesto, kaj pendigu la kovrotukon ĉe la eniro de la tabernaklo.
 
 Kaj starigu la altaron de bruloferoj antaŭ la eniro en la konstruaĵon
 
-de la tabernaklo de kunveno. 7 Kaj starigu la lavujon inter la tabernaklo de kunveno kaj la altaro kaj enverŝu en ĝin akvon. 8 Kaj aran-
-
-ĝu la korton ĉirkaŭe, kaj pendigu la kovrotukon ĉe la pordego de la
+de la tabernaklo de kunveno. 7 Kaj starigu la lavujon inter la tabernaklo de kunveno kaj la altaro kaj enverŝu en ĝin akvon. 8 Kaj aranĝu la korton ĉirkaŭe, kaj pendigu la kovrotukon ĉe la pordego de la
 
 korto. 9 Kaj prenu la sanktan oleon, kaj sanktoleu la loĝejon, kaj
 
@@ -6555,9 +6269,7 @@ sanktaj vestoj kaj sanktoleu lin kaj sanktigu lin, ke li estu Mia pastro. 14 Kaj
 sanktoleu ilin, kiel vi sanktoleis ilian patron, ke ili estu Miaj pastroj; kaj ilia sanktoleiteco estu por ili por eterna pastreco en iliaj generacioj. 16 Kaj Moseo faris konforme al ĉio, kion la Eternulo al li ordonis; tiel li faris.
 
 
-17 En la unua monato de la dua jaro, en la unua tago de la monato estis starigita la tabernaklo. 18 Kaj Moseo starigis la taberna-
-
-klon kaj metis ĝiajn bazojn kaj kaj starigis ĝiajn tabulojn kaj aranĝis
+17 En la unua monato de la dua jaro, en la unua tago de la monato estis starigita la tabernaklo. 18 Kaj Moseo starigis la tabernaklon kaj metis ĝiajn bazojn kaj kaj starigis ĝiajn tabulojn kaj aranĝis
 
 ĝiajn riglilojn kaj starigis ĝiajn kolonojn. 19 Kaj li etendis tendon
 
@@ -6581,9 +6293,7 @@ tabernaklo de kunveno antaŭ la kurteno. 27 Kaj li bruligis sur ĝi
 
 bonodoran incenson, kiel la Eternulo ordonis al Moseo. 28 Kaj li
 
-pendigis la kovrotukon ĉe la pordo de la tabernaklo. 29 Kaj la altaron de bruloferoj li starigis ĉe la eniro de la tabernaklo de kunve-
-
-no, kaj li alportis sur ĝi la bruloferon kaj la farunoferon, kiel la Eternulo ordonis al Moseo. 30 Kaj li starigis la lavujon inter la tabernaklo de kunveno kaj la altaro, kaj enverŝis tien akvon por sin lavi.
+pendigis la kovrotukon ĉe la pordo de la tabernaklo. 29 Kaj la altaron de bruloferoj li starigis ĉe la eniro de la tabernaklo de kunveno, kaj li alportis sur ĝi la bruloferon kaj la farunoferon, kiel la Eternulo ordonis al Moseo. 30 Kaj li starigis la lavujon inter la tabernaklo de kunveno kaj la altaro, kaj enverŝis tien akvon por sin lavi.
 
 Kaj lavis per ĝi Moseo kaj Aaron kaj liaj filoj siajn manojn kaj siajn
 
@@ -6784,9 +6494,7 @@ kiel propekan oferon kaj venigu ĝin antaŭ la tabernaklon de kunveno. 15 Kaj la
 
 la kapon de la bovido antaŭ la Eternulo, kaj oni buĉu la bovidon
 
-antaŭ la Eternulo. 16 Kaj la sanktoleita pastro enportu iom el la sango de la bovido en la tabernaklon de kunveno. 17 Kaj la pastro trem-
-
-pu sian fingron en la sango, kaj aspergu sep fojojn antaŭ la Eternulo, antaŭ la kurteno. 18 Kaj iom el la sango li metu sur la kornojn de
+antaŭ la Eternulo. 16 Kaj la sanktoleita pastro enportu iom el la sango de la bovido en la tabernaklon de kunveno. 17 Kaj la pastro trempu sian fingron en la sango, kaj aspergu sep fojojn antaŭ la Eternulo, antaŭ la kurteno. 18 Kaj iom el la sango li metu sur la kornojn de
 
 la altaro, kiu estas antaŭ la Eternulo en la tabernaklo de kunveno,
 
@@ -6840,9 +6548,7 @@ vidos aŭ scios, sed ne sciigos kaj portos sur si la pekon; 2 aŭ se iu
 
 ektuŝos ion malpuran, aŭ kadavraĵon de malpura besto, aŭ kadavraĵon de malpura bruto, aŭ kadavraĵon de malpura rampaĵo, kaj li
 
-tion ne scios, kaj li malpuriĝos kaj kulpiĝos; 3 aŭ se iu ektuŝos malpuraĵon de homo, kia ajn estus tiu malpuraĵo, per kiu oni malpuri-
-
-ĝas, kaj li tion ne scios, kaj poste li sciiĝos, kaj li estos kulpa; 4 aŭ se iu per nesingarda buŝo ĵuros fari ion malbonan aŭ bonan, kion ajn
+tion ne scios, kaj li malpuriĝos kaj kulpiĝos; 3 aŭ se iu ektuŝos malpuraĵon de homo, kia ajn estus tiu malpuraĵo, per kiu oni malpuriĝas, kaj li tion ne scios, kaj poste li sciiĝos, kaj li estos kulpa; 4 aŭ se iu per nesingarda buŝo ĵuros fari ion malbonan aŭ bonan, kion ajn
 
 homo elesprimas per ĵuro, kaj li tion ne rimarkos, kaj poste li sciiĝos, kaj li estos kulpa pri io el tiuj aferoj: 5 se iu estos kulpa pri io el tiuj aferoj, li faru konfeson pri tio, kion li pekis; 6 kaj pro sia peko, kiun li pekis, li alportu al la Eternulo kiel propekan oferon inon el
 
@@ -6881,15 +6587,11 @@ donu tion al la pastro; kaj la pastro pekliberigos lin per la prokulpa virŝafo,
 
 17 Kaj se iu pekos, farante iun el tiuj aferoj, kiujn la Eternulo malpermesis, sed li ne sciis kaj fariĝis kulpa, kaj li portos sur si sian pekon: 18 tiam li alportu virŝafon sendifektan el la malgrandaj brutoj,
 
-laŭ via taksado, kiel kulpoferon al la pastro; kaj la pastro pekliberigos lncerne lian eraron, kiun li faris ne sciante, kaj estos pardonite al li. 19 i estas prokulpa ofero; li kulpiĝis antaŭ la Eternu-
-
-lo.
+laŭ via taksado, kiel kulpoferon al la pastro; kaj la pastro pekliberigos lncerne lian eraron, kiun li faris ne sciante, kaj estos pardonite al li. 19 i estas prokulpa ofero; li kulpiĝis antaŭ la Eternulo.
 
 ĉapitro
 
-1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 Se iu pekos kaj krimos antaŭ la Eternulo, neante al sia proksimulo koncerne konfidi-
-
-taĵon aŭ deponitaĵon aŭ rabitaĵon, aŭ se li trompe forprenos ion de
+1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 Se iu pekos kaj krimos antaŭ la Eternulo, neante al sia proksimulo koncerne konfiditaĵon aŭ deponitaĵon aŭ rabitaĵon, aŭ se li trompe forprenos ion de
 
 sia proksimulo, 3 aŭ se li trovos perditaĵon kaj neos tion, aŭ se li
 
@@ -6916,21 +6618,15 @@ sur sin sian linan veston, kaj siajn linajn pantalonojn li surmetu sur
 
 sian korpon, kaj li deprenu la cindron, kiun la fajro elbruligis el la
 
-brulofero sur la altaro, kaj li metu ĝin apud la altaron. 11 Kaj li demetu siajn vestojn kaj metu sur sin aliajn vestojn kaj elportu la cin-
-
-dron ekster la tendaron sur puran lokon. 12 Kaj la fajro sur la altaro restu brulanta sur ĝi kaj ne estingiĝu; kaj la pastro bruligu sur ĝi lignon ĉiumatene, kaj aranĝu sur ĝi la bruloferon kaj bruligu sur ĝi
+brulofero sur la altaro, kaj li metu ĝin apud la altaron. 11 Kaj li demetu siajn vestojn kaj metu sur sin aliajn vestojn kaj elportu la cindron ekster la tendaron sur puran lokon. 12 Kaj la fajro sur la altaro restu brulanta sur ĝi kaj ne estingiĝu; kaj la pastro bruligu sur ĝi lignon ĉiumatene, kaj aranĝu sur ĝi la bruloferon kaj bruligu sur ĝi
 
 la sebon de la pacoferoj. 13 Eterna fajro brulu sur la altaro, ne estin-giĝu.
 
 14 Kaj jen estas la leĝo pri la farunofero: la filoj de Aaron alportu ĝin antaŭ la Eternulon sur la antaŭan parton de la altaro. 15 Kaj
 
-la pastro prenu el ĝi plenmanon el la delikata faruno de la farunofero kaj el ĝia oleo, kaj la tutan olibanon, kiu estas sur la farunofe-
+la pastro prenu el ĝi plenmanon el la delikata faruno de la farunofero kaj el ĝia oleo, kaj la tutan olibanon, kiu estas sur la farunofero, kaj li bruligu sur la altaro kiel agrablan odoraĵon, memoraĵon al
 
-ro, kaj li bruligu sur la altaro kiel agrablan odoraĵon, memoraĵon al
-
-la Eternulo. 16 Kaj la restaĵon el ĝi manĝu Aaron kaj liaj filoj; senfermente ili ĝin manĝu sur sankta loko, sur la korto de la taberna-
-
-klo de kunveno ili ĝin manĝu. 17 i ne estu bakata fermentinte; kiel
+la Eternulo. 16 Kaj la restaĵon el ĝi manĝu Aaron kaj liaj filoj; senfermente ili ĝin manĝu sur sankta loko, sur la korto de la tabernaklo de kunveno ili ĝin manĝu. 17 i ne estu bakata fermentinte; kiel
 
 ilian parton Mi donis ĝin el Miaj fajroferoj; ĝi estas plejsanktaĵo,
 
@@ -6963,9 +6659,7 @@ manĝu ĝin; sur sankta loko ĝi estu manĝata, sur la korto de la tabernaklo de
 
 sankta; kaj se iu aspergos per ĝia sango la veston, li lavu la aspergitan pecon sur sankta loko. 28 Kaj la argilan vazon, en kiu ĝi estis
 
-kuirita, oni disrompu; kaj se ĝi estis kuirita en kupra vazo, oni purigu ĉi tiun kaj lavu ĝin per akvo. 29 ĉiu virseksulo el la pastroj po-
-
-vas ĝin manĝi; ĝi estas plejsanktaĵo. 30 Sed ĉiu pekofero, el kies sango oni enportos en la tabernaklon de kunveno por pekliberigo en
+kuirita, oni disrompu; kaj se ĝi estis kuirita en kupra vazo, oni purigu ĉi tiun kaj lavu ĝin per akvo. 29 ĉiu virseksulo el la pastroj povas ĝin manĝi; ĝi estas plejsanktaĵo. 30 Sed ĉiu pekofero, el kies sango oni enportos en la tabernaklon de kunveno por pekliberigo en
 
 la sanktejo, ne estu manĝata; per fajro oni ĝin forbruligu.
 
@@ -6993,17 +6687,13 @@ al ĉiuj Aaronidoj, al ĉiuj egale.
 
 Eternulo: 12 se iu ĝin alportas kiel dankon, li alportu kun la danka
 
-ofero nefermentintajn kukojn, miksitajn kun oleo, kaj nefermentintajn flanojn, ŝmiritajn per oleo, kaj el delikata faruno kukojn fri-
-
-titajn, miksitajn kun oleo. 13 Kune kun kukoj el pano fermentinta li
+ofero nefermentintajn kukojn, miksitajn kun oleo, kaj nefermentintajn flanojn, ŝmiritajn per oleo, kaj el delikata faruno kukojn frititajn, miksitajn kun oleo. 13 Kune kun kukoj el pano fermentinta li
 
 alportu sian oferon, ĉe sia danka pacofero. 14 Kaj li alportu unu el
 
 ili, el ĉiu ofero, kiel oferdonon al la Eternulo; al la pastro, kiu asper-gas la sangon de la pacofero, ĝi apartenu. 15 Kaj la viando de la danka pacofero estu manĝata en la tago de la oferado; oni ne devas
 
-restigi iom el ĝi ĝis la mateno. 16 Sed se lia ofero estas sankta promeso aŭ memvola ofero, ĝi estu manĝata en la tago de la alporta-
-
-do de la ofero; kaj ankaŭ en la sekvanta tago oni povas manĝi tion,
+restigi iom el ĝi ĝis la mateno. 16 Sed se lia ofero estas sankta promeso aŭ memvola ofero, ĝi estu manĝata en la tago de la alportado de la ofero; kaj ankaŭ en la sekvanta tago oni povas manĝi tion,
 
 kio restis el ĝi. 17 Kaj kio restis el la viando de la ofero ĝis la tria tago, tio estu forbruligata per fajro. 18 Se iu manĝos el la viando de sia pacofero en la tria tago, ĝi ne akiros plaĉon; kiu alportos ĝin, al tiu ĝi ne estos kalkulata; ĝi estos abomenindaĵo, kaj kiu ĝin manĝos, tiu
 
@@ -7040,9 +6730,7 @@ brustaĵo li alportu; la brustaĵon, por skui ĝin kiel skuoferon antaŭ
 
 la Eternulo. 31 Kaj la pastro bruligos la sebon sur la altaro, kaj la
 
-brustaĵo estos por Aaron kaj por liaj filoj. 32 Kaj la dekstran femuron el viaj pacoferoj donu kiel levoferon al la pastro. 33 Kiu el la Aaronidoj alportas la sangon de la pacoferoj kaj la sebon, al tiu apar-
-
-tenu la dekstra femuro kiel lia parto: 34 ĉar la brustaĵon-skuoferon
+brustaĵo estos por Aaron kaj por liaj filoj. 32 Kaj la dekstran femuron el viaj pacoferoj donu kiel levoferon al la pastro. 33 Kiu el la Aaronidoj alportas la sangon de la pacoferoj kaj la sebon, al tiu apartenu la dekstra femuro kiel lia parto: 34 ĉar la brustaĵon-skuoferon
 
 kaj la femuron-levoferon Mi prenis de la Izraelidoj el iliaj pacoferoj, kaj Mi donis ilin al la pastro Aaron kaj al liaj filoj kiel eternan destinitaĵon de la flanko de la Izraelidoj.
 
@@ -7057,9 +6745,7 @@ sur la monto Sinaj, kiam Li ordonis al la Izraelidoj en la dezerto Sinaja, ke il
 
 1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 Prenu Aaronon kaj
 
-liajn filojn kune kun li kaj la vestojn kaj la sanktan oleon kaj bovidon por pekofero kaj du virŝafojn kaj korbon da macoj. 3 Kaj la tu-
-
-tan komunumon kunvenigu ĉe la eniro de la tabernaklo de kunveno. 4 Kaj Moseo faris, kiel la Eternulo al li ordonis; kaj la komunu-
+liajn filojn kune kun li kaj la vestojn kaj la sanktan oleon kaj bovidon por pekofero kaj du virŝafojn kaj korbon da macoj. 3 Kaj la tutan komunumon kunvenigu ĉe la eniro de la tabernaklo de kunveno. 4 Kaj Moseo faris, kiel la Eternulo al li ordonis; kaj la komunu-
 
 mo kolektiĝis ĉe la eniro de la tabernaklo de kunveno. 5 Kaj Moseo
 
@@ -7082,17 +6768,13 @@ oleo sur la kapon de Aaron, kaj li ŝmiris lin, por sanktigi lin. 13 Kaj Moseo a
 liaj filoj metis siajn manojn sur la kapon de la propeka bovido. 15 Kaj Moseo ĝin buĉis, kaj li prenis iom el la sango kaj metis per sia fingro sur la kornojn de la altaro ĉirkaŭe kaj pekliberigis la altaron; kaj la ceteran sangon li elverŝis ĉe la bazo de la altaro, kaj sanktigis ĉi tiun, por pekliberigi ĝin. 16 Kaj li prenis la tutan sebon, kiu estis sur la internaĵoj, kaj la reton de la hepato, kaj ambaŭ renojn kaj ilian sebon,
 
 
-kaj Moseo bruligis tion sur la altaro. 17 Kaj la bovidon kaj ĝian felon kaj ĝian karnon kaj ĝian malpuraĵon li forbruligis per fajro eks-
-
-ter la tendaro, kiel la Eternulo ordonis al Moseo. 18 Kaj li alkondukis la virŝafon de brulofero; kaj Aaron kaj liaj filoj metis siajn ma-
+kaj Moseo bruligis tion sur la altaro. 17 Kaj la bovidon kaj ĝian felon kaj ĝian karnon kaj ĝian malpuraĵon li forbruligis per fajro ekster la tendaro, kiel la Eternulo ordonis al Moseo. 18 Kaj li alkondukis la virŝafon de brulofero; kaj Aaron kaj liaj filoj metis siajn ma-
 
 nojn sur la kapon de la virŝafo. 19 Kaj Moseo ĝin buĉis, kaj aspergis
 
 per la sango la altaron ĉirkaŭe. 20 Kaj la virŝafon li dishakis en partojn, kaj Moseo ekbruligis la kapon kaj la partojn kaj la grason.
 
-La internaĵojn kaj la krurojn li lavis per akvo; kaj Moseo forbruligis la tutan ŝafon sur la altaro; ĝi estis brulofero por agrabla odo-
-
-raĵo, fajrofero al la Eternulo, kiel la Eternulo ordonis al Moseo.
+La internaĵojn kaj la krurojn li lavis per akvo; kaj Moseo forbruligis la tutan ŝafon sur la altaro; ĝi estis brulofero por agrabla odoraĵo, fajrofero al la Eternulo, kiel la Eternulo ordonis al Moseo.
 
 Kaj li alkondukis la duan virŝafon, la virŝafon de konsekrado; kaj
 
@@ -7157,9 +6839,7 @@ Aaron kaj liaj filoj faris ĉion, kion la Eternulo ordonis per Moseo.
 
 por pekofero kaj virŝafon por brulofero, sendifektajn, kaj alkonduku
 
-ilin antaŭ la Eternulon. 3 Kaj al la Izraelidoj diru jene: Prenu virkapron por propeka ofero, kaj bovidon kaj ŝafidon jaraĝajn, sendifek-
-
-tajn, por brulofero, 4 kaj virbovon kaj virŝafon por pacofero, por fari oferon antaŭ la Eternulo, kaj farunoferon, miksitan kun oleo; ĉar
+ilin antaŭ la Eternulon. 3 Kaj al la Izraelidoj diru jene: Prenu virkapron por propeka ofero, kaj bovidon kaj ŝafidon jaraĝajn, sendifektajn, por brulofero, 4 kaj virbovon kaj virŝafon por pacofero, por fari oferon antaŭ la Eternulo, kaj farunoferon, miksitan kun oleo; ĉar
 
 hodiaŭ la Eternulo aperos antaŭ vi. 5 Kaj ili alportis tion, kion ordonis Moseo, antaŭ la pordon de la tabernaklo de kunveno; kaj la
 
@@ -7230,21 +6910,15 @@ inter malpuraĵo kaj puraĵo; 11 kaj por ke vi instruu al la Izraelidoj
 
 ĉiujn leĝojn, kiujn eldiris al ili la Eternulo per Moseo.
 
-12 Kaj Moseo diris al Aaron, kaj al Eleazar kaj al Itamar, liaj restintaj filoj: Prenu la farunoferon, kiu restis el la fajroferoj de la Eternulo, kaj manĝu ĝin senfermente apud la altaro; ĉar ĝi estas plej-
-
-sanktaĵo. 13 Kaj manĝu ĝin sur sankta loko; ĉar ĝi estas via destinitaĵo kaj la destinitaĵo de viaj filoj el la fajroferoj de la Eternulo; ĉar tiel estas ordonite al mi. 14 Kaj la brustaĵon de skuado kaj la femuron de levado manĝu sur loko pura, vi kaj viaj filoj kaj viaj filinoj
+12 Kaj Moseo diris al Aaron, kaj al Eleazar kaj al Itamar, liaj restintaj filoj: Prenu la farunoferon, kiu restis el la fajroferoj de la Eternulo, kaj manĝu ĝin senfermente apud la altaro; ĉar ĝi estas plejsanktaĵo. 13 Kaj manĝu ĝin sur sankta loko; ĉar ĝi estas via destinitaĵo kaj la destinitaĵo de viaj filoj el la fajroferoj de la Eternulo; ĉar tiel estas ordonite al mi. 14 Kaj la brustaĵon de skuado kaj la femuron de levado manĝu sur loko pura, vi kaj viaj filoj kaj viaj filinoj
 
 kune kun vi; ĉar ili estas donitaj kiel via destinitaĵo kaj destinitaĵo de viaj filoj el la pacoferoj de la Izraelidoj. 15 La femuron de levado kaj la brustaĵon de skuado ili alportu kun la fajroferoj el la sebo, por skui tion kiel skuoferon antaŭ la Eternulo; kaj tio estu por vi kaj por viaj filoj eterna destinitaĵo, kiel ordonis la Eternulo.
 
-16 Kaj la kapron propekan Moseo serĉis, sed montriĝis, ke ĝi estas forbruligita. Tiam li ekkoleris kontraŭ Eleazar kaj kontraŭ Ita-
-
-mar, la restintaj filoj de Aaron, kaj li diris: 17 Kial vi ne manĝis la pekoferon sur loko sankta? ĝi estas ja plejsanktaĵo, kaj ĝi estas donita al vi, por forporti la pekon de la komunumo, por pekliberigi ilin
+16 Kaj la kapron propekan Moseo serĉis, sed montriĝis, ke ĝi estas forbruligita. Tiam li ekkoleris kontraŭ Eleazar kaj kontraŭ Itamar, la restintaj filoj de Aaron, kaj li diris: 17 Kial vi ne manĝis la pekoferon sur loko sankta? ĝi estas ja plejsanktaĵo, kaj ĝi estas donita al vi, por forporti la pekon de la komunumo, por pekliberigi ilin
 
 antaŭ la Eternulo. 18 Jen ĝia sango ne estas enportita en la internon
 
-de la sanktejo; vi devis manĝi ĝin en la sanktejo, kiel estas ordonite al mi. 19 Kaj Aaron diris al Moseo: Jen hodiaŭ ili alportis sian pe-
-
-koferon kaj sian bruloferon antaŭ la Eternulon, kaj okazis al mi tia
+de la sanktejo; vi devis manĝi ĝin en la sanktejo, kiel estas ordonite al mi. 19 Kaj Aaron diris al Moseo: Jen hodiaŭ ili alportis sian pekoferon kaj sian bruloferon antaŭ la Eternulon, kaj okazis al mi tia
 
 afero; se vi manĝus hodiaŭ pekoferon, ĉu tio plaĉus al la Eternulo?
 
@@ -7261,9 +6935,7 @@ el ĉiuj brutoj, kiuj estas sur la tero: 3 ĉiun bruton, kiu havas disfenditajn 
 
 maĉitaĵon, vi povas manĝi. 4 Nur ĉi tiujn ne manĝu el la remaĉantaj maĉitaĵon kaj el la havantaj disfenditajn hufojn: la kamelon, ĉar
 
-ĝi remaĉas maĉitaĵon, sed disfenditajn hufojn ĝi ne havas, malpura ĝi estas por vi; 5 kaj la hirakon, ĉar ĝi remaĉas maĉitaĵon, sed disfenditajn hufojn ĝi ne havas, malpura ĝi estas por vi; 6 kaj la lepo-
-
-ron, ĉar ĝi remaĉas maĉitaĵon, sed disfenditajn hufojn ĝi ne havas,
+ĝi remaĉas maĉitaĵon, sed disfenditajn hufojn ĝi ne havas, malpura ĝi estas por vi; 5 kaj la hirakon, ĉar ĝi remaĉas maĉitaĵon, sed disfenditajn hufojn ĝi ne havas, malpura ĝi estas por vi; 6 kaj la leporon, ĉar ĝi remaĉas maĉitaĵon, sed disfenditajn hufojn ĝi ne havas,
 
 malpura ĝi estas por vi; 7 kaj la porkon, ĉar ĝi havas disfenditajn hufojn kaj distranĉan sulkon sur la hufoj, sed ĝi ne remaĉas maĉitaĵon,
 
@@ -7341,9 +7013,7 @@ kadavraĵo falos sur ĝin, tiam ĝi estos malpura por vi.
 
 kiu ektuŝos ĝian kadavron, estos malpura ĝis la vespero. 40 Kaj tiu,
 
-kiu manĝos ion el ĝia kadavraĵo, lavu siajn vestojn, kaj li estos malpura ĝis la vespero; kaj tiu, kiu portos ĝian kadavron, lavu siajn ve-
-
-stojn, kaj li estos malpura ĝis la vespero.
+kiu manĝos ion el ĝia kadavraĵo, lavu siajn vestojn, kaj li estos malpura ĝis la vespero; kaj tiu, kiu portos ĝian kadavron, lavu siajn vestojn, kaj li estos malpura ĝis la vespero.
 
 41 ĉia rampaĵo, kiu rampas sur la tero, estas abomenindaĵo, ĝi ne
 
@@ -7626,9 +7296,7 @@ la dekstra orelo de la purigato kaj sur la dikan fingron de lia dekstra mano kaj
 
 la pastro verŝos sur sian maldekstran manplaton. 27 Kaj la pastro
 
-aspergos per sia dekstra fingro, per la oleo, kiu estos sur lia maldekstra manplato, sep fojojn antaŭ la Eternulo. 28 Kaj la pastro me-
-
-tos iom el la oleo, kiu estos sur lia manplato, sur la malsupran randon de la dekstra orelo de la purigato kaj sur la dikan fingron de lia
+aspergos per sia dekstra fingro, per la oleo, kiu estos sur lia maldekstra manplato, sep fojojn antaŭ la Eternulo. 28 Kaj la pastro metos iom el la oleo, kiu estos sur lia manplato, sur la malsupran randon de la dekstra orelo de la purigato kaj sur la dikan fingron de lia
 
 dekstra mano kaj sur la dikan fingron de lia dekstra piedo, sur la
 
@@ -7644,9 +7312,7 @@ havas infektaĵon de lepro kaj kiu ne estas sufiĉe bonstata dum sia
 
 puriĝado.
 
-33 Kaj la Eternulo ekparolis al Moseo kaj al Aaron, dirante: 34 Kiam vi venos en la landon Kanaanan, kiun Mi donas al vi kiel pose-
-
-daĵon, kaj Mi ĵetus infektaĵon de lepro sur iun domon en la lando,
+33 Kaj la Eternulo ekparolis al Moseo kaj al Aaron, dirante: 34 Kiam vi venos en la landon Kanaanan, kiun Mi donas al vi kiel posedaĵon, kaj Mi ĵetus infektaĵon de lepro sur iun domon en la lando,
 
 kiun vi posedos, 35 tiam tiu, al kiu apartenas la domo, devas veni,
 
@@ -7656,9 +7322,7 @@ kaj diri al la pastro jene: Sur mia domo aperis io simila al infektaĵo.
 
 estas en la domo; kaj post tio eniros la pastro, por ĉirkaŭrigardi la
 
-domon. 37 Kaj li rigardos la infektaĵon, kaj se li vidos, ke estas infek-taĵo sur la muroj de la domo, kavetoj verdetaj aŭ ruĝetaj, kaj ili aspektas pli profundaj ol la supraĵo de la muro, 38 tiam la pastro eli-
-
-ros el la domo antaŭ la pordon de la domo, kaj li ŝlosos la domon
+domon. 37 Kaj li rigardos la infektaĵon, kaj se li vidos, ke estas infek-taĵo sur la muroj de la domo, kavetoj verdetaj aŭ ruĝetaj, kaj ili aspektas pli profundaj ol la supraĵo de la muro, 38 tiam la pastro eliros el la domo antaŭ la pordon de la domo, kaj li ŝlosos la domon
 
 por sep tagoj. 39 Kaj revenos la pastro en la sepa tago kaj rigardos;
 
@@ -7751,9 +7415,7 @@ la vespero.
 
 19 Kaj kiam virino havos elfluon, sango fluos el ŝia korpo, tiam ŝi
 
-dum sep tagoj restu en sia malpureco; kaj ĉiu, kiu ŝin ektuŝos, estos malpura ĝis la vespero. 20 Kaj ĉio, sur kio ŝi kuŝos dum sia mal-
-
-pureco, estos malpura; kaj ĉio, sur kio ŝi sidos, estos malpura. 21 Kaj ĉiu, kiu ektuŝos ŝian liton, lavu siajn vestojn kaj banu sin en akvo,
+dum sep tagoj restu en sia malpureco; kaj ĉiu, kiu ŝin ektuŝos, estos malpura ĝis la vespero. 20 Kaj ĉio, sur kio ŝi kuŝos dum sia malpureco, estos malpura; kaj ĉio, sur kio ŝi sidos, estos malpura. 21 Kaj ĉiu, kiu ektuŝos ŝian liton, lavu siajn vestojn kaj banu sin en akvo,
 
 kaj li estos malpura ĝis la vespero. 22 Kaj ĉiu, kiu ektuŝos ian objekton, sur kiu ŝi sidis, lavu siajn vestojn kaj banu sin en akvo, kaj li
 
@@ -7784,9 +7446,7 @@ al la pastro, al la pordo de la tabernaklo de kunveno. 30 Kaj la pastro oferfaro
 
 pastro pekliberigos ŝin antaŭ la Eternulo koncerne la elfluon de ŝia
 
-malpureco. 31 Tiel antaŭgardu la Izraelidojn kontraŭ ilia malpureco, por ke ili ne mortu en sia malpureco, malpurigante Mian loĝe-
-
-jon, kiu estas inter ili.
+malpureco. 31 Tiel antaŭgardu la Izraelidojn kontraŭ ilia malpureco, por ke ili ne mortu en sia malpureco, malpurigante Mian loĝejon, kiu estas inter ili.
 
 32 Tio estas la leĝo pri la havanto de elfluo, kaj pri tiu, kiu havas
 
@@ -7812,9 +7472,7 @@ kaj per lina zono li zonu sin, kaj linan cidaron li havu sur la kapo:
 
 tio estas sanktaj vestoj. Kaj li banu en akvo sian korpon kaj surmetu
 
-ilin sur sin. 5 Kaj de la komunumo de la Izraelidoj li prenu du kaprojn por pekofero kaj unu virŝafon por brulofero. 6 Kaj Aaron al-
-
-portos sian bovidon de pekofero, kaj pekliberigos sin kaj sian domon. 7 Kaj li prenos la du kaprojn, kaj starigos ilin antaŭ la Eternu-
+ilin sur sin. 5 Kaj de la komunumo de la Izraelidoj li prenu du kaprojn por pekofero kaj unu virŝafon por brulofero. 6 Kaj Aaron alportos sian bovidon de pekofero, kaj pekliberigos sin kaj sian domon. 7 Kaj li prenos la du kaprojn, kaj starigos ilin antaŭ la Eternu-
 
 lo, ĉe la pordo de la tabernaklo de kunveno. 8 Kaj Aaron faros lotojn pri la du kaproj: unu loton por la Eternulo kaj la duan loton por
 
@@ -7853,9 +7511,7 @@ iliaj pekoj; kaj tiel li agos kun la tabernaklo de kunveno, kiu estas
 
 inter ili, meze de iliaj malpuraĵoj. 17 Neniu homo estu en la tabernaklo de kunveno, kiam li eniros, por pekliberigi la sanktejon, ĝis
 
-li eliros. Kaj li pekliberigos sin kaj sian domon kaj la tutan komunumon de Izrael. 18 Kaj li eliros al la altaro, kiu estas antaŭ la Eternulo, kaj pekliberigos ĝin; kaj li prenos iom el la sango de la bov-
-
-ido kaj el la sango de la kapro, kaj metos ĝin sur la kornojn de la
+li eliros. Kaj li pekliberigos sin kaj sian domon kaj la tutan komunumon de Izrael. 18 Kaj li eliros al la altaro, kiu estas antaŭ la Eternulo, kaj pekliberigos ĝin; kaj li prenos iom el la sango de la bovido kaj el la sango de la kapro, kaj metos ĝin sur la kornojn de la
 
 altaro ĉirkaŭe. 19 Kaj li aspergos ĝin sep fojojn per la sango, kiu estas sur lia fingro, kaj li purigos ĝin kaj sanktigos ĝin de la malpuraĵoj de la Izraelidoj. 20 Kiam li finos la pekliberigadon de la sanktejo kaj de la tabernaklo de kunveno kaj de la altaro, li alkondukos la vivan
 
@@ -7892,9 +7548,7 @@ tago de la monato, premu viajn animojn, kaj faru nenian laboron,
 
 nek la indiĝeno, nek la fremdulo, kiu loĝas inter vi. 30 ĉar en tiu tago oni vin pekliberigos, por purigi vin; de ĉiuj viaj pekoj antaŭ la Eternulo vi fariĝos puraj. 31 Sabato de plena ripozo ĝi estu por vi; kaj
 
-premu viajn animojn; ĝi estu leĝo por eterne. 32 Pekliberigos la pastro, kiu estas sanktoleita, kaj kiu estas konsekrita, por pastri ansta-
-
-taŭ sia patro; kaj li surmetos sur sin la linajn vestojn, la sanktajn
+premu viajn animojn; ĝi estu leĝo por eterne. 32 Pekliberigos la pastro, kiu estas sanktoleita, kaj kiu estas konsekrita, por pastri anstataŭ sia patro; kaj li surmetos sur sin la linajn vestojn, la sanktajn
 
 vestojn. 33 Kaj li pekliberigos la plej sanktan sanktejon kaj la tabernaklon de kunveno, kaj la altaron li pekliberigos; kaj la pastrojn kaj
 
@@ -7915,9 +7569,7 @@ kaj ne alkondukos ĝin al la pordo de la tabernaklo de kunveno, por
 
 prezenti ĝin kiel oferon al la Eternulo, antaŭ la loĝejo de la Eternulo, tiam tiu homo estos kulpa pri sango: li verŝis sangon, kaj tiu
 
-homo ekstermiĝos el inter sia popolo. 5 Por ke la Izraelidoj alkondukadu siajn buĉotojn, kiujn ili volas buĉi sur la kampo, kaj ili al-
-
-konduku ilin antaŭ la Eternulon, al la pordo de la tabernaklo de
+homo ekstermiĝos el inter sia popolo. 5 Por ke la Izraelidoj alkondukadu siajn buĉotojn, kiujn ili volas buĉi sur la kampo, kaj ili alkonduku ilin antaŭ la Eternulon, al la pordo de la tabernaklo de
 
 kunveno, al la pastro, kaj ili buĉu ilin kiel pacoferojn al la Eternulo. 6 Kaj la pastro aspergos per la sango la altaron de la Eternulo ĉe
 
@@ -7964,9 +7616,7 @@ ili: Mi estas la Eternulo, via Dio. 5 Kaj observu Miajn leĝojn kaj Miajn decido
 
 Eternulo.
 
-6 Neniu alproksimiĝu al iu sia korpoparencino, por malkovri nudecon: Mi estas la Eternulo. 7 La nudecon de via patro kaj la nude-
-
-con de via patrino ne malkovru: ŝi estas via patrino, ne malkovru
+6 Neniu alproksimiĝu al iu sia korpoparencino, por malkovri nudecon: Mi estas la Eternulo. 7 La nudecon de via patro kaj la nudecon de via patrino ne malkovru: ŝi estas via patrino, ne malkovru
 
 ŝian nudecon. 8 La nudecon de via patredzino ne malkovru: ĝi estas la nudeco de via patro. 9 La nudecon de via fratino, filino de via
 
@@ -8028,9 +7678,7 @@ kaj por ke vi ne malpuriĝu per ili: Mi estas la Eternulo, via Dio.
 
 ĉapitro
 
-1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 Parolu al la tuta komunumo de la Izraelidoj, kaj diru al ili: Sanktaj estu, ĉar sankta es-
-
-tas Mi, la Eternulo, via Dio. 3 ĉiu el vi timu sian patrinon kaj sian
+1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 Parolu al la tuta komunumo de la Izraelidoj, kaj diru al ili: Sanktaj estu, ĉar sankta estas Mi, la Eternulo, via Dio. 3 ĉiu el vi timu sian patrinon kaj sian
 
 patron, kaj Miajn sabatojn observu: Mi estas la Eternulo, via Dio.
 
@@ -8038,9 +7686,7 @@ patron, kaj Miajn sabatojn observu: Mi estas la Eternulo, via Dio.
 
 ĝin, por akiri plaĉon. 6 En la tago de la oferado ĝi estu manĝata kaj
 
-en la morgaŭa tago; sed tion, kio restis ĝis la tria tago, oni forbruligu per fajro. 7 Sed se oni ĝin manĝos en la tria tago, ĝi estos abo-
-
-menaĵo, ĝi ne plaĉos. 8 Kaj ĝia manĝinto portos sur si sian malbonagon, ĉar li malhonoris la sanktaĵon de la Eternulo; kaj tiu animo
+en la morgaŭa tago; sed tion, kio restis ĝis la tria tago, oni forbruligu per fajro. 7 Sed se oni ĝin manĝos en la tria tago, ĝi estos abomenaĵo, ĝi ne plaĉos. 8 Kaj ĝia manĝinto portos sur si sian malbonagon, ĉar li malhonoris la sanktaĵon de la Eternulo; kaj tiu animo
 
 ekstermiĝos el sia popolo.
 
@@ -8052,13 +7698,9 @@ rando de via kampo, kaj la restaĵon de via rikoltaĵo ne forkolektu.
 
 via vinberejo ne forkolektu; por la malriĉulo kaj por la fremdulo
 
-restigu ilin; Mi estas la Eternulo, via Dio. 11 Ne ŝtelu, kaj ne mensogu, kaj ne trompu unu alian. 12 Kaj ne ĵuru per Mia nomo men-
+restigu ilin; Mi estas la Eternulo, via Dio. 11 Ne ŝtelu, kaj ne mensogu, kaj ne trompu unu alian. 12 Kaj ne ĵuru per Mia nomo mensoge, malhonorante la nomon de via Dio: Mi estas la Eternulo. 13 Ne
 
-soge, malhonorante la nomon de via Dio: Mi estas la Eternulo. 13 Ne
-
-premu vian proksimulon kaj ne rabu; la pago por dungito ne noktorestu ĉe vi ĝis mateno. 14 Ne malbenu surdulon, kaj antaŭ blin-
-
-dulo ne kuŝigu falilon; timu vian Dion: Mi estas la Eternulo. 15 Ne
+premu vian proksimulon kaj ne rabu; la pago por dungito ne noktorestu ĉe vi ĝis mateno. 14 Ne malbenu surdulon, kaj antaŭ blindulo ne kuŝigu falilon; timu vian Dion: Mi estas la Eternulo. 15 Ne
 
 faru maljustaĵon en la juĝado, ne estu partia por malriĉulo kaj ne
 
@@ -8073,9 +7715,7 @@ admonu vian proksimulon, por ke vi ne portu sur vi pekon pro li.
 
 Miajn leĝojn observu. Vian bruton ne parigu miksospece, vian kampon ne prisemu miksospece, kaj veston miksospecan el lano kaj lino
 
-ne surmetu sur vin. 20 Se viro kuŝas kun virino pro semo, kaj ŝi estas sklavino, ordonita al viro, sed ankoraŭ ne elaĉetita aŭ ne rice-
-
-vinta liberecon, tiam devas esti enketo, sed ili ne mortu, ĉar ŝi ne
+ne surmetu sur vin. 20 Se viro kuŝas kun virino pro semo, kaj ŝi estas sklavino, ordonita al viro, sed ankoraŭ ne elaĉetita aŭ ne ricevinta liberecon, tiam devas esti enketo, sed ili ne mortu, ĉar ŝi ne
 
 estis libera. 21 Li alportu pro sia kulpo al la Eternulo antaŭ la pordon de la tabernaklo de kunveno virŝafon kiel pekoferon. 22 Kaj la
 
@@ -8118,15 +7758,11 @@ kaj ĉiujn Miajn decidojn kaj plenumu ilin: Mi estas la Eternulo.
 
 mortigu lin per ŝtonoj. 3 Mi turnos Mian vizaĝon kontraŭ tiun homon, kaj Mi ekstermos lin el inter lia popolo pro tio, ke el siaj idoj
 
-li donis al Mole˛, por malpurigi Mian sanktejon kaj malhonori Mian sanktan nomon. 4 Kaj se la popolo de la lando kovros siajn oku-
-
-lojn for de tiu homo, kiam li donos iun el siaj idoj al Mole˛, kaj ne
+li donis al Mole˛, por malpurigi Mian sanktejon kaj malhonori Mian sanktan nomon. 4 Kaj se la popolo de la lando kovros siajn okulojn for de tiu homo, kiam li donos iun el siaj idoj al Mole˛, kaj ne
 
 mortigos lin: 5 tiam Mi turnos Mian vizaĝon kontraŭ tiun homon
 
-kaj kontraŭ lian familion, kaj Mi ekstermos lin, kaj ĉiujn, kiuj malĉastos, imitante lin en la malĉastado por Mole˛, el inter ilia popo-
-
-lo. 6 Kaj se iu animo sin turnos al magiistoj kaj sorĉistoj, por malĉasti sub ilia gvido, tiam Mi turnos Mian vizaĝon kontraŭ tiun ani-
+kaj kontraŭ lian familion, kaj Mi ekstermos lin, kaj ĉiujn, kiuj malĉastos, imitante lin en la malĉastado por Mole˛, el inter ilia popolo. 6 Kaj se iu animo sin turnos al magiistoj kaj sorĉistoj, por malĉasti sub ilia gvido, tiam Mi turnos Mian vizaĝon kontraŭ tiun ani-
 
 mon kaj ekstermos ĝin el inter ĝia popolo. 7 Sanktigu vin kaj estu
 
@@ -8228,9 +7864,7 @@ idaro de Aaron la patro, alproksimiĝu, por alporti la fajroferojn de
 
 la Eternulo: li havas kriplaĵon, tial li ne alproksimiĝu, por alporti la panon de sia Dio. 22 La panon de sia Dio el la plejsanktaĵoj kaj el la
 
-sanktaĵoj li povas manĝi. 23 Sed al la kurteno li ne aliru kaj al la altaro li ne alproksimiĝu, ĉar li havas kriplaĵon; por ke li ne malhonoru Miajn sanktejojn, ĉar Mi, la Eternulo, ilin sanktigas. 24 Kaj Mo-
-
-seo tion diris al Aaron kaj al liaj filoj kaj al ĉiuj Izraelidoj.
+sanktaĵoj li povas manĝi. 23 Sed al la kurteno li ne aliru kaj al la altaro li ne alproksimiĝu, ĉar li havas kriplaĵon; por ke li ne malhonoru Miajn sanktejojn, ĉar Mi, la Eternulo, ilin sanktigas. 24 Kaj Moseo tion diris al Aaron kaj al liaj filoj kaj al ĉiuj Izraelidoj.
 
 ĉapitro
 
@@ -8238,9 +7872,7 @@ seo tion diris al Aaron kaj al liaj filoj kaj al ĉiuj Izraelidoj.
 
 liaj filoj, ke ili agu singarde koncerne la sanktaĵojn de la Izraelidoj, kaj ili ne malhonoru Mian sanktan nomon en tio, kion ili konsekras
 
-al Mi: Mi estas la Eternulo. 3 Diru al ili: Se iu en viaj generacioj el via tuta idaro aliros al la sanktaĵoj, kiujn la Izraelidoj konsekras al la Eternulo, kaj li havos sur si malpuraĵon, tiam tiu animo ekstermiĝos de antaŭ Mi: Mi estas la Eternulo. 4 Se iu el la idaro de Aaron havos lepron aŭ elfluon, tiu ne manĝu la sanktaĵojn, ĝis li puri-
-
-ĝos. Kiu ektuŝis iun, kiu malpuriĝis per mortinto, aŭ kiu havas elfluon de semo; 5 aŭ kiu ektuŝis ian rampaĵon, per kiu li malpuriĝis, aŭ
+al Mi: Mi estas la Eternulo. 3 Diru al ili: Se iu en viaj generacioj el via tuta idaro aliros al la sanktaĵoj, kiujn la Izraelidoj konsekras al la Eternulo, kaj li havos sur si malpuraĵon, tiam tiu animo ekstermiĝos de antaŭ Mi: Mi estas la Eternulo. 4 Se iu el la idaro de Aaron havos lepron aŭ elfluon, tiu ne manĝu la sanktaĵojn, ĝis li puriĝos. Kiu ektuŝis iun, kiu malpuriĝis per mortinto, aŭ kiu havas elfluon de semo; 5 aŭ kiu ektuŝis ian rampaĵon, per kiu li malpuriĝis, aŭ
 
 iun homon, de kiu li malpuriĝis per ia lia malpuraĵo; 6 tiu, ektuŝinte
 
@@ -8291,9 +7923,7 @@ plaĉon. 21 Kaj se iu alportas pacoferon al la Eternulo, por plenumi
 
 promeson aŭ memvole, el grandaj aŭ malgrandaj brutoj, ĝi estu
 
-sendifekta, por ke ĝi plaĉu; nenia difekto estu sur ĝi. 22 Beston blindan aŭ difektitan aŭ kriplan aŭ absceshavan aŭ aknohavan aŭ fa-
-
-van ne alportu al la Eternulo; kaj ne donu ilin kiel fajroferon sur la
+sendifekta, por ke ĝi plaĉu; nenia difekto estu sur ĝi. 22 Beston blindan aŭ difektitan aŭ kriplan aŭ absceshavan aŭ aknohavan aŭ favan ne alportu al la Eternulo; kaj ne donu ilin kiel fajroferon sur la
 
 altaron de la Eternulo. 23 Bovon aŭ ŝafon, kiu havas tro longajn aŭ
 
@@ -8427,13 +8057,9 @@ la monato, de vespero ĝis vespero festu vian sabaton.
 
 estu festo de laŭboj dum sep tagoj al la Eternulo. 35 En la unua tago
 
-estu sankta kunveno, faru nenian laboron. 36 Dum sep tagoj alportadu fajroferojn al la Eternulo; en la oka tago estu ĉe vi sankta kun-
+estu sankta kunveno, faru nenian laboron. 36 Dum sep tagoj alportadu fajroferojn al la Eternulo; en la oka tago estu ĉe vi sankta kunveno, kaj alportu fajroferon al la Eternulo; ferma festo ĝi estas, faru nenian laboron.
 
-veno, kaj alportu fajroferon al la Eternulo; ferma festo ĝi estas, faru nenian laboron.
-
-37 Tio estas la festoj de la Eternulo, kiujn vi nomos sanktaj kunvenoj, por alporti fajroferon al la Eternulo, bruloferon kaj faruno-
-
-feron, buĉoferon kaj verŝoferojn, ĉiun en ĝia tago; 38 krom la sabatoj
+37 Tio estas la festoj de la Eternulo, kiujn vi nomos sanktaj kunvenoj, por alporti fajroferon al la Eternulo, bruloferon kaj farunoferon, buĉoferon kaj verŝoferojn, ĉiun en ĝia tago; 38 krom la sabatoj
 
 de la Eternulo kaj krom viaj donoj kaj krom ĉiuj viaj promesoj, kaj
 
@@ -8455,9 +8081,7 @@ viaj generacioj, ke en laŭboj Mi loĝigis la Izraelidojn, kiam Mi elkondukis il
 
 ĉapitro
 
-1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 Ordonu al la Izraelidoj, ke ili alportadu al vi oleon olivan, puran, pistitan, por lumiga-
-
-do, por ke lucerno brulu ĉiam. 3 Ekster la kurteno de la atesto en la
+1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 Ordonu al la Izraelidoj, ke ili alportadu al vi oleon olivan, puran, pistitan, por lumigado, por ke lucerno brulu ĉiam. 3 Ekster la kurteno de la atesto en la
 
 tabernaklo de kunveno Aaron ĝin ĉiam aranĝadu de vespero ĝis
 
@@ -8549,9 +8173,7 @@ jaro; ne semu, kaj ne rikoltu tion, kio mem elkreskis, kaj ne deprenu la berojn 
 
 estas, sankta ĝi estu por vi; de la kampo manĝu ĝiajn produktaĵojn.
 
-13 En tiu jubilea jaro ĉiu revenu al sia posedaĵo. 14 Kaj se vi ion vendos al via proksimulo, aŭ se vi aĉetos el la manoj de via proksimulo, unu ne malprofitigu la alian. 15 Laŭ la kalkulo de la jaroj post la jubileo aĉetu de via proksimulo; laŭ la kalkulo de la jaroj de produk-tado li vendu al vi. 16 Laŭ la multeco de la jaroj pligrandigu la pre-
-
-zon, kaj ju pli malmultaj estas la jaroj, des pli malgrandigu la prezon; ĉar la nombron de la rikoltoj li vendas al vi. 17 Kaj ne malprofi-
+13 En tiu jubilea jaro ĉiu revenu al sia posedaĵo. 14 Kaj se vi ion vendos al via proksimulo, aŭ se vi aĉetos el la manoj de via proksimulo, unu ne malprofitigu la alian. 15 Laŭ la kalkulo de la jaroj post la jubileo aĉetu de via proksimulo; laŭ la kalkulo de la jaroj de produk-tado li vendu al vi. 16 Laŭ la multeco de la jaroj pligrandigu la prezon, kaj ju pli malmultaj estas la jaroj, des pli malgrandigu la prezon; ĉar la nombron de la rikoltoj li vendas al vi. 17 Kaj ne malprofi-
 
 tigu unu la alian, kaj timu vian Dion; ĉar Mi estas la Eternulo, via
 
@@ -8577,9 +8199,7 @@ al Mi apartenas la tero, ĉar vi estas fremduloj kaj pasloĝantoj ĉe Mi.
 
 24 Kaj sur la tuta tero de via posedado permesu liberigon de la tero.
 
-25 Se via frato malriĉiĝos kaj vendos ion de sia posedaĵo, sed venos reaĉetanto, lia proksima parenco, tiam li povu reaĉeti la vendi-
-
-taĵon de sia frato. 26 Kaj se iu ne trovos por si reaĉetanton, sed li
+25 Se via frato malriĉiĝos kaj vendos ion de sia posedaĵo, sed venos reaĉetanto, lia proksima parenco, tiam li povu reaĉeti la venditaĵon de sia frato. 26 Kaj se iu ne trovos por si reaĉetanton, sed li
 
 mem fariĝos sufiĉe bonstata, kaj havos tiom, ke li povos reaĉeti,
 
@@ -8596,9 +8216,7 @@ restas por ĉiam ĉe ĝia aĉetinto en liaj generacioj; ĝi ne foriras en
 
 jaro jubilea. 31 La domoj en la vilaĝoj ne ĉirkaŭitaj de muro estu kalkulataj kiel kampo de tero; oni povas ilin reaĉeti, kaj en jubilea jaro ili foriras. 32 Koncerne la urbojn de la Levidoj, la domojn en la urboj de ilia posedado, la Levidoj ĉiam havas la rajton de reaĉeto.
 
-Se iu elaĉetos ion de la Levidoj, tiam la vendita domo aŭ la urba posedaĵo foriras en la jubilea jaro; ĉar la domoj en la urboj de la Le-
-
-vidoj estas ilia posedaĵo inter la Izraelidoj. 34 Kaj la kampoj ĉirkaŭ
+Se iu elaĉetos ion de la Levidoj, tiam la vendita domo aŭ la urba posedaĵo foriras en la jubilea jaro; ĉar la domoj en la urboj de la Levidoj estas ilia posedaĵo inter la Izraelidoj. 34 Kaj la kampoj ĉirkaŭ
 
 iliaj urboj ne estu vendataj, ĉar tio estas ilia porĉiama posedaĵo.
 
@@ -8616,9 +8234,7 @@ doni al vi la landon Kanaanan, por esti via Dio.
 
 ne ŝarĝu lin per laborado sklava; 40 kiel dungito, kiel pasloĝanto li
 
-estu ĉe vi; ĝis la jubilea jaro li servu ĉe vi; 41 kaj tiam li foriru de vi, li mem kaj ankaŭ liaj filoj kun li, kaj li revenu al sia familio kaj al la posedaĵo de siaj patroj. 42 ĉar ili estas Miaj sklavoj, kiujn Mi elkondukis el la lando Egipta; ili ne estu vendataj, kiel oni vendas sklavojn. 43 Ne regu ilin kun krueleco, kaj timu vian Dion. 44 Via skla-
-
-vo kaj via sklavino, kiujn vi povas havi, devas esti el la popoloj, kiuj estas ĉirkaŭ vi; el ili aĉetu sklavon kaj sklavinon. 45 Ankaŭ el la idoj de la pasloĝantoj, kiuj fremdule loĝas ĉe vi, el ili vi povas aĉeti, kaj el iliaj familioj, kiuj estas ĉe vi kaj kiuj naskiĝis en via lando; ili povas esti via posedaĵo. 46 Kaj vi povas transdoni ilin herede al viaj filoj post vi kiel porĉiaman posedaĵon; ilin vi povas uzi kiel sklavojn, sed
+estu ĉe vi; ĝis la jubilea jaro li servu ĉe vi; 41 kaj tiam li foriru de vi, li mem kaj ankaŭ liaj filoj kun li, kaj li revenu al sia familio kaj al la posedaĵo de siaj patroj. 42 ĉar ili estas Miaj sklavoj, kiujn Mi elkondukis el la lando Egipta; ili ne estu vendataj, kiel oni vendas sklavojn. 43 Ne regu ilin kun krueleco, kaj timu vian Dion. 44 Via sklavo kaj via sklavino, kiujn vi povas havi, devas esti el la popoloj, kiuj estas ĉirkaŭ vi; el ili aĉetu sklavon kaj sklavinon. 45 Ankaŭ el la idoj de la pasloĝantoj, kiuj fremdule loĝas ĉe vi, el ili vi povas aĉeti, kaj el iliaj familioj, kiuj estas ĉe vi kaj kiuj naskiĝis en via lando; ili povas esti via posedaĵo. 46 Kaj vi povas transdoni ilin herede al viaj filoj post vi kiel porĉiaman posedaĵon; ilin vi povas uzi kiel sklavojn, sed
 
 
 super viaj fratoj, super Izraelidoj, ne regu unuj super aliaj kun krueleco.
@@ -8643,9 +8259,7 @@ Egipta: Mi estas la Eternulo, via Dio.
 
 sanktejon respektegu: Mi estas la Eternulo.
 
-3 Se vi agos laŭ Miaj leĝoj kaj observos Miajn ordonojn kaj plenumos ilin, 4 tiam Mi donos al vi pluvojn iliatempe, kaj la tero do-
-
-nos siajn produktaĵojn, kaj la kampa arbo donos siajn fruktojn. 5 Kaj
+3 Se vi agos laŭ Miaj leĝoj kaj observos Miajn ordonojn kaj plenumos ilin, 4 tiam Mi donos al vi pluvojn iliatempe, kaj la tero donos siajn produktaĵojn, kaj la kampa arbo donos siajn fruktojn. 5 Kaj
 
 la tempo de draŝado daŭros ĉe vi ĝis la enkolektado de la vinberoj,
 
@@ -8690,9 +8304,7 @@ Mi sepoble pligrandigos la punon pro viaj pekoj. 19 Kaj Mi rompos
 
 vian fieran obstinecon, kaj Mi faros vian ĉielon kiel fero kaj vian
 
-teron kiel kupro. 20 Kaj vane konsumiĝos via forto; via tero ne donos siajn produktaĵojn, kaj la arboj de la tero ne donos siajn fruk-
-
-tojn. 21 Kaj se vi malgraŭ tio spitos Min kaj ne volos obei Min, tiam
+teron kiel kupro. 20 Kaj vane konsumiĝos via forto; via tero ne donos siajn produktaĵojn, kaj la arboj de la tero ne donos siajn fruktojn. 21 Kaj se vi malgraŭ tio spitos Min kaj ne volos obei Min, tiam
 
 Mi aldonos sepoble da frapoj laŭ viaj pekoj. 22 Kaj Mi venigos sur
 
@@ -8740,14 +8352,9 @@ ne ripozis en viaj sabatoj, kiam vi loĝis sur ĝi. 36 Kaj al la restintoj el vi
 
 kaj pelos ilin brueto de falanta folio, kaj ili kuros, kiel oni kuras de glavo, kaj ili falos, kiam neniu ilin persekutos. 37 Kaj ili falos unu sur alian, kiel de glavo, dum neniu ilin pelos; kaj vi ne havos forton por
 
-stari antaŭ viaj malamikoj. 38 Kaj vi pereos inter la popoloj, kaj formanĝos vin la lando de viaj malamikoj. 39 Kaj la restintoj el vi sen-
+stari antaŭ viaj malamikoj. 38 Kaj vi pereos inter la popoloj, kaj formanĝos vin la lando de viaj malamikoj. 39 Kaj la restintoj el vi senfortiĝos pro siaj pekoj en la landoj de viaj malamikoj, kaj ankaŭ pro
 
-
-fortiĝos pro siaj pekoj en la landoj de viaj malamikoj, kaj ankaŭ pro
-
-la pekoj de siaj patroj ili senfortiĝos. 40 Tiam ili konfesos sian kulpon kaj la kulpon de siaj patroj en la malbonagoj, kiujn ili faris kon-
-
-traŭ Mi kaj pri kio ili spitis Min. 41 Ankaŭ Mi iris kontraŭ ilin kaj
+la pekoj de siaj patroj ili senfortiĝos. 40 Tiam ili konfesos sian kulpon kaj la kulpon de siaj patroj en la malbonagoj, kiujn ili faris kontraŭ Mi kaj pri kio ili spitis Min. 41 Ankaŭ Mi iris kontraŭ ilin kaj
 
 envenigis ilin en la landon de iliaj malamikoj; kaj se tiam humiliĝos
 
@@ -8775,9 +8382,7 @@ Eternulo.
 
 1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 Parolu al la Izraelidoj, kaj diru al ili: Se iu faros sanktan promeson dediĉi animon laŭ
 
-via taksado al la Eternulo, 3 tiam via taksado devas esti: pro virseksulo en la aĝo de dudek jaroj ĝis sesdek jaroj via taksado estu kvin-
-
-dek sikloj da arĝento laŭ la sankta siklo. 4 Kaj se tio estos virino,
+via taksado al la Eternulo, 3 tiam via taksado devas esti: pro virseksulo en la aĝo de dudek jaroj ĝis sesdek jaroj via taksado estu kvindek sikloj da arĝento laŭ la sankta siklo. 4 Kaj se tio estos virino,
 
 tiam via taksado estu tridek sikloj. 5 Kaj se tio estos aĝulo de kvin
 
@@ -8829,13 +8434,9 @@ taksado, kaj ĝi restos lia. 20 Sed se li ne elaĉetos la kampon kaj la
 kampo estos vendita al alia homo, tiam ĝi ne estos plu elaĉetebla.
 
 
-21 Kaj tiu kampo, kiam ĝi foriros en la jubilea jaro, estos konsekrita al la Eternulo, kiel kampo priĵurita: ĝi fariĝos posedaĵo de la pas-
+21 Kaj tiu kampo, kiam ĝi foriros en la jubilea jaro, estos konsekrita al la Eternulo, kiel kampo priĵurita: ĝi fariĝos posedaĵo de la pastro. 22 Kaj se iu dediĉos al la Eternulo kampon, kiun li aĉetis kaj kiu ne estas el la kampoj de lia hereda posedaĵo, 23 tiam la pastro kalkulu al li la takson ĝis la jubilea jaro, kaj li donu la takson en tiu
 
-tro. 22 Kaj se iu dediĉos al la Eternulo kampon, kiun li aĉetis kaj kiu ne estas el la kampoj de lia hereda posedaĵo, 23 tiam la pastro kalkulu al li la takson ĝis la jubilea jaro, kaj li donu la takson en tiu
-
-tago, kiel konsekritaĵon al la Eternulo. 24 En la jubilea jaro la kampo revenos al tiu, de kiu oni ĝin aĉetis, al kiu apartenas hereda pose-
-
-dado de tiu tero. 25 ĉiu via taksado estu laŭ la sankta siklo: el dudek geroj konsistu la siklo.
+tago, kiel konsekritaĵon al la Eternulo. 24 En la jubilea jaro la kampo revenos al tiu, de kiu oni ĝin aĉetis, al kiu apartenas hereda posedado de tiu tero. 25 ĉiu via taksado estu laŭ la sankta siklo: el dudek geroj konsistu la siklo.
 
 26 Nur unuenaskiton, kiu el la brutoj apartenas al la Eternulo pro
 
@@ -8904,9 +8505,7 @@ de Naftali, A˛ira, filo de Enan. 16 Tio estas la distingitoj el la komunumo, la
 
 monato; kaj la kunvenintoj legitimis sin laŭ siaj familioj, laŭ siaj
 
-patrodomoj, laŭ la nombroj de la nomoj, de la aĝuloj de dudek jaroj kaj pli, laŭkape, 19 kiel la Eternulo ordonis al Moseo. Kaj li pri-
-
-kalkulis ilin en la dezerto Sinaj.
+patrodomoj, laŭ la nombroj de la nomoj, de la aĝuloj de dudek jaroj kaj pli, laŭkape, 19 kiel la Eternulo ordonis al Moseo. Kaj li prikalkulis ilin en la dezerto Sinaj.
 
 20 Kaj montriĝis, ke la filoj de Ruben, la unuenaskito de Izrael,
 
@@ -8919,9 +8518,7 @@ da nomoj laŭkape, ĉiuj virseksuloj en la aĝo de dudek jaroj kaj pli,
 
 kvardek ses mil kvincent.
 
-22 La filoj de Simeon laŭ sia deveno, laŭ siaj familioj, laŭ siaj patrodomoj, kalkulitaj laŭ la nombro da nomoj laŭkape, ĉiuj virsek-
-
-suloj en la aĝo de dudek jaroj kaj pli, ĉiuj militkapablaj, 23 prezentis en la tribo de Simeon la nombron de kvindek naŭ mil tricent.
+22 La filoj de Simeon laŭ sia deveno, laŭ siaj familioj, laŭ siaj patrodomoj, kalkulitaj laŭ la nombro da nomoj laŭkape, ĉiuj virseksuloj en la aĝo de dudek jaroj kaj pli, ĉiuj militkapablaj, 23 prezentis en la tribo de Simeon la nombron de kvindek naŭ mil tricent.
 
 24 La filoj de Gad laŭ sia deveno, laŭ siaj familioj, laŭ siaj patrodomoj, laŭ la nombro da nomoj, en la aĝo de dudek jaroj kaj pli, ĉiuj
 
@@ -8945,9 +8542,7 @@ kvindek kvar mil kvarcent.
 
 de kvindek sep mil kvarcent.
 
-32 La filoj de Jozef, la filoj de Efraim laŭ sia deveno, laŭ siaj familioj, laŭ siaj patrodomoj, laŭ la nombro da nomoj, en la aĝo de du-
-
-dek jaroj kaj pli, ĉiuj militkapablaj, 33 prezentis en la tribo de Efraim la nombron de kvardek mil kvincent.
+32 La filoj de Jozef, la filoj de Efraim laŭ sia deveno, laŭ siaj familioj, laŭ siaj patrodomoj, laŭ la nombro da nomoj, en la aĝo de dudek jaroj kaj pli, ĉiuj militkapablaj, 33 prezentis en la tribo de Efraim la nombron de kvardek mil kvincent.
 
 34 La filoj de Manase laŭ sia deveno, laŭ siaj familioj, laŭ siaj patrodomoj, laŭ la nombro da nomoj, en la aĝo de dudek jaroj kaj pli,
 
@@ -9019,15 +8614,11 @@ tendare la standardo de la tendaro de Jehuda, laŭ iliaj taĉmentoj;
 
 kaj la princo de la Jehudaidoj estas Na˛ŝon, filo de Aminadab; 4 kaj
 
-lia taĉmento kaj ĝiaj kalkulitoj estas sepdek kvar mil sescent. 5 Apude staru la tribo de Isaąr; kaj la princo de la Isaąridoj estas Ne-
-
-tanel, filo de Cuar; 6 kaj lia taĉmento kaj ĝiaj kalkulitoj estas kvindek kvar mil kvarcent. 7 Poste la tribo de Zebulun; kaj la princo de
+lia taĉmento kaj ĝiaj kalkulitoj estas sepdek kvar mil sescent. 5 Apude staru la tribo de Isaąr; kaj la princo de la Isaąridoj estas Netanel, filo de Cuar; 6 kaj lia taĉmento kaj ĝiaj kalkulitoj estas kvindek kvar mil kvarcent. 7 Poste la tribo de Zebulun; kaj la princo de
 
 la Zebulunidoj estas Eliab, filo de ˘elon; 8 kaj lia taĉmento kaj ĝiaj
 
-kalkulitoj estas kvindek sep mil kvarcent. 9 ĉiuj kalkulitoj de la tendaro de Jehuda estas cent okdek ses mil kvarcent laŭ iliaj taĉmen-
-
-toj; ili elmoviĝu la unuaj.
+kalkulitoj estas kvindek sep mil kvarcent. 9 ĉiuj kalkulitoj de la tendaro de Jehuda estas cent okdek ses mil kvarcent laŭ iliaj taĉmentoj; ili elmoviĝu la unuaj.
 
 10 La standardo de la tendaro de Ruben estu sude, laŭ iliaj taĉmentoj; kaj la princo de la Rubenidoj estas Elicur, filo de ŝedeur;
 
@@ -9048,9 +8639,7 @@ Levidoj inter la tendaroj; kiel ili staros tendare, tiel ili elmoviĝu, ĉiu la�
 
 18 La standardo de la tendaro de Efraim, laŭ iliaj taĉmentoj, estu
 
-okcidente; kaj la princo de la Efraimidoj estas Eliŝama, filo de Amihud; 19 kaj lia taĉmento kaj ĝiaj kalkulitoj estas kvardek mil kvin-
-
-cent. 20 Apude estu la tribo de Manase; kaj la princo de la Manaseidoj estas Gamliel, filo de Pedacur; 21 kaj lia taĉmento kaj ĝiaj kalku-
+okcidente; kaj la princo de la Efraimidoj estas Eliŝama, filo de Amihud; 19 kaj lia taĉmento kaj ĝiaj kalkulitoj estas kvardek mil kvincent. 20 Apude estu la tribo de Manase; kaj la princo de la Manaseidoj estas Gamliel, filo de Pedacur; 21 kaj lia taĉmento kaj ĝiaj kalku-
 
 litoj estas tridek du mil ducent. 22 Poste la tribo de Benjamen; kaj
 
@@ -9091,9 +8680,7 @@ tendare kun siaj standardoj, kaj tiel ili elmoviĝadis, ĉiu laŭ sia familio, l
 
 la Eternulo parolis al Moseo sur la monto Sinaj. 2 Jen estas la nomoj de la filoj de Aaron: la unuenaskito Nadab, kaj Abihu, Eleazar,
 
-kaj Itamar. 3 Tio estas la nomoj de la filoj de Aaron, la pastroj sanktoleitaj, kiujn li konsekris por pastri. 4 Sed Nadab kaj Abihu mor-
-
-tis antaŭ la Eternulo, kiam ili oferalportis fremdan fajron antaŭ la
+kaj Itamar. 3 Tio estas la nomoj de la filoj de Aaron, la pastroj sanktoleitaj, kiujn li konsekris por pastri. 4 Sed Nadab kaj Abihu mortis antaŭ la Eternulo, kiam ili oferalportis fremdan fajron antaŭ la
 
 Eternulon en la dezerto Sinaj; kaj filojn ili ne havis. Kaj pastris Eleazar kaj Itamar apud Aaron ilia patro.
 
@@ -9118,9 +8705,7 @@ homo ĝis bruto; Miaj ili estu: Mi estas la Eternulo.
 
 14 Kaj la Eternulo ekparolis al Moseo en la dezerto Sinaj, dirante: 15 Prikalkulu la Levidojn laŭ iliaj patrodomoj, laŭ iliaj familioj; ĉiun virseksulon en la aĝo de unu monato kaj pli prikalkulu. 16 Kaj
 
-Moseo prikalkulis ilin laŭ la diro de la Eternulo, kiel estis ordonite. 17 Kaj jenaj estis la filoj de Levi laŭ iliaj nomoj: Gerŝon kaj Kehat kaj Merari. 18 Kaj jen estas la nomoj de la filoj de Gerŝon laŭ iliaj familioj: Libni kaj ŝimei. 19 Kaj la filoj de Kehat laŭ iliaj familioj: Amram kaj Jichar, ˘ebron kaj Uziel. 20 Kaj la filoj de Merari laŭ iliaj familioj: Ma˛li kaj Muŝi. Tio estas la familioj de Levi laŭ iliaj patro-
-
-domoj.
+Moseo prikalkulis ilin laŭ la diro de la Eternulo, kiel estis ordonite. 17 Kaj jenaj estis la filoj de Levi laŭ iliaj nomoj: Gerŝon kaj Kehat kaj Merari. 18 Kaj jen estas la nomoj de la filoj de Gerŝon laŭ iliaj familioj: Libni kaj ŝimei. 19 Kaj la filoj de Kehat laŭ iliaj familioj: Amram kaj Jichar, ˘ebron kaj Uziel. 20 Kaj la filoj de Merari laŭ iliaj familioj: Ma˛li kaj Muŝi. Tio estas la familioj de Levi laŭ iliaj patrodomoj.
 
 21 De Gerŝon la familio de la Libniidoj kaj la familio de la ŝimeiidoj; tio estas la familioj de la Gerŝonidoj. 22 Iliaj kalkulitoj laŭ la nombro de ĉiuj virseksuloj en la aĝo de unu monato kaj pli prezen-tas la nombron de sep mil kvincent. 23 La familioj de la Gerŝonidoj
 
@@ -9206,9 +8791,7 @@ jaroj, ĉiujn kapablajn por servi, por fari laboron en la tabernaklo de
 
 kunveno. 4 Tio estas la servado de la Kehatidoj en la tabernaklo de
 
-kunveno, en la plejsanktejo. 5 Aaron kaj liaj filoj eniru, kiam la tendaro devos elmoviĝi, kaj ili deprenu la kovrantan kurtenon kaj kov-
-
-ru per ĝi la keston de atesto. 6 Kaj ili metu sur ĝin tegon el antilopaj feloj, kaj ili sternu supre bluan tukon, kaj ili enmetu ĝiajn stan-
+kunveno, en la plejsanktejo. 5 Aaron kaj liaj filoj eniru, kiam la tendaro devos elmoviĝi, kaj ili deprenu la kovrantan kurtenon kaj kovru per ĝi la keston de atesto. 6 Kaj ili metu sur ĝin tegon el antilopaj feloj, kaj ili sternu supre bluan tukon, kaj ili enmetu ĝiajn stan-
 
 gojn. 7 Kaj sur la tablo de la panoj de propono ili sternu bluan tukon, kaj ili metu sur ĝin la pladojn kaj la kulerojn kaj la tasojn kaj
 
@@ -9217,9 +8800,7 @@ la pokalojn de la verŝoferoj; kaj ĝia konstanta pano estu sur ĝi. 8 Kaj ili s
 feloj, kaj ili enmetu ĝiajn stangojn. 9 Kaj ili prenu bluan tukon kaj
 
 
-kovru la kandelabron de lumigado kaj ĝiajn lucernojn kaj ĝiajn prenilojn kaj ĝiajn cindrujojn, kaj ĉiujn ĝiajn oleujojn, kiuj estas uza-
-
-taj ĉe ĝi. 10 Kaj ili metu ĝin kaj ĉiujn ĝiajn apartenaĵojn en tegon el antilopaj feloj, kaj ili metu tion sur portilon. 11 Kaj sur la ora altaro ili sternu bluan tukon kaj tegu ĝin per tego el antilopaj feloj, kaj ili enmetu ĝiajn stangojn. 12 Kaj ili prenu ĉiujn objektojn de servado,
+kovru la kandelabron de lumigado kaj ĝiajn lucernojn kaj ĝiajn prenilojn kaj ĝiajn cindrujojn, kaj ĉiujn ĝiajn oleujojn, kiuj estas uzataj ĉe ĝi. 10 Kaj ili metu ĝin kaj ĉiujn ĝiajn apartenaĵojn en tegon el antilopaj feloj, kaj ili metu tion sur portilon. 11 Kaj sur la ora altaro ili sternu bluan tukon kaj tegu ĝin per tego el antilopaj feloj, kaj ili enmetu ĝiajn stangojn. 12 Kaj ili prenu ĉiujn objektojn de servado,
 
 per kiuj oni servas en la sanktejo, kaj ili metu tion en bluan tukon
 
@@ -9262,9 +8843,7 @@ Tio estas la laboro de la familioj de la Gerŝonidoj en la tabernaklo
 
 de kunveno; kaj la kontrolon super ili havas Itamar, filo de la pastro Aaron.
 
-29 La filojn de Merari prikalkulu laŭ iliaj familioj, laŭ ilia patrodomo. 30 De la havantaj la aĝon de tridek jaroj kaj pli ĝis la havan-
-
-taj la aĝon de kvindek jaroj prikalkulu ilin, ĉiujn servokapablajn,
+29 La filojn de Merari prikalkulu laŭ iliaj familioj, laŭ ilia patrodomo. 30 De la havantaj la aĝon de tridek jaroj kaj pli ĝis la havantaj la aĝon de kvindek jaroj prikalkulu ilin, ĉiujn servokapablajn,
 
 por plenumi la laborojn de la tabernaklo de kunveno. 31 Kaj jen
 
@@ -9282,10 +8861,7 @@ apartenaĵoj kaj kun ĉiuj iliaj servobjektoj; kaj laŭnome prikalkulu
 
 kunveno, sub la kontrolo de Itamar, filo de la pastro Aaron.
 
-34 Kaj Moseo kaj Aaron kaj la estroj de la komunumo prikalkulis la Kehatidojn laŭ iliaj familioj kaj laŭ ilia patrodomo, 35 de la havantaj la aĝon de tridek jaroj kaj pli ĝis la havantaj la aĝon de kvin-
-
-
-dek jaroj, ĉiujn servokapablajn por la laborado en la tabernaklo de
+34 Kaj Moseo kaj Aaron kaj la estroj de la komunumo prikalkulis la Kehatidojn laŭ iliaj familioj kaj laŭ ilia patrodomo, 35 de la havantaj la aĝon de tridek jaroj kaj pli ĝis la havantaj la aĝon de kvindek jaroj, ĉiujn servokapablajn por la laborado en la tabernaklo de
 
 kunveno. 36 Kaj ilia kalkulita nombro laŭ iliaj familioj estis du mil
 
@@ -9371,9 +8947,7 @@ sendifekta de ĉi tiu maldolĉa malbeniga akvo; 20 sed se vi forflankiĝis kun a
 
 kuŝis kun vi krom via edzo— 21 la pastro ĵurligos la virinon per ĵuro
 
-de malbeno, kaj la pastro diros al la virino: Tiam la Eternulo fordonu vin al malbeno kaj al ĵuro inter via popolo, farante vian femu-
-
-ron maldikiĝinta kaj vian ventron ŝvelinta; 22 kaj ĉi tiu malbeniga
+de malbeno, kaj la pastro diros al la virino: Tiam la Eternulo fordonu vin al malbeno kaj al ĵuro inter via popolo, farante vian femuron maldikiĝinta kaj vian ventron ŝvelinta; 22 kaj ĉi tiu malbeniga
 
 akvo eniru en viajn internaĵojn, por ke ŝvelu via ventro kaj maldikiĝu via femuro. Kaj la virino diros: Amen, amen! 23 Kaj la pastro
 
@@ -9426,9 +9000,7 @@ puriĝo, en la sepa tago li ĝin pritondu; 10 kaj en la oka tago li alportu du t
 
 dua bruloferon, kaj li pekliberigos lin de tio, kion li pekis per la
 
-mortinta korpo, kaj li sanktigos lian kapon en tiu tago. 12 Kaj li konsekros sin al la Eternulo por la tempo de sia konsekriteco, kaj li al-
-
-portos jaraĝan ŝafidon kiel kulpoferon; kaj la tempo antaŭa perdos
+mortinta korpo, kaj li sanktigos lian kapon en tiu tago. 12 Kaj li konsekros sin al la Eternulo por la tempo de sia konsekriteco, kaj li alportos jaraĝan ŝafidon kiel kulpoferon; kaj la tempo antaŭa perdos
 
 sian valoron, ĉar lia konsekriteco malpuriĝis.
 
@@ -9505,9 +9077,7 @@ Sed al la filoj de Kehat li ne donis, ĉar ili havis laboradon sanktan;
 
 sur la ŝultroj ili devis porti. 10 Kaj la estroj alportis oferojn por in-aŭgura dono de la altaro, en la tago, en kiu ĝi estis sanktoleita; kaj
 
-la estroj alportis sian oferon antaŭ la altaron. 11 Kaj la Eternulo diris al Moseo: Po unu estro en tago ili alportu sian oferon por la in-
-
-aŭguro de la altaro.
+la estroj alportis sian oferon antaŭ la altaron. 11 Kaj la Eternulo diris al Moseo: Po unu estro en tago ili alportu sian oferon por la inaŭguro de la altaro.
 
 12 En la unua tago la alportanto de sia ofero estis Na˛ŝon, filo de
 
@@ -9552,9 +9122,7 @@ por pacofero du bovoj, kvin virŝafoj, kvin virkaproj, kvin jaraĝaj
 
 ŝafidoj. Tio estis la ofero de Eliab, filo de ˘elon.
 
-30 En la kvara tago—la estro de la Rubenidoj, Elicur, filo de ŝedeur. 31 Lia ofero: unu arĝenta plado, havanta la pezon de cent tri-
-
-dek sikloj, unu arĝenta kaliko de sepdek sikloj, laŭ la sankta siklo,
+30 En la kvara tago—la estro de la Rubenidoj, Elicur, filo de ŝedeur. 31 Lia ofero: unu arĝenta plado, havanta la pezon de cent tridek sikloj, unu arĝenta kaliko de sepdek sikloj, laŭ la sankta siklo,
 
 ambaŭ plenaj de delikata faruno, miksita kun oleo, por farunofero;
 
@@ -9569,9 +9137,7 @@ jaraĝaj ŝafidoj. Tio estis la ofero de Elicur, filo de ŝedeur.
 
 Curiŝadaj. 37 Lia ofero: unu arĝenta plado, havanta la pezon de cent
 
-tridek sikloj, unu arĝenta kaliko de sepdek sikloj, laŭ la sankta siklo, ambaŭ plenaj de delikata faruno, miksita kun oleo, por faruno-
-
-fero; 38 unu ora kulero deksikla, plena de incenso; 39 unu bovido,
+tridek sikloj, unu arĝenta kaliko de sepdek sikloj, laŭ la sankta siklo, ambaŭ plenaj de delikata faruno, miksita kun oleo, por farunofero; 38 unu ora kulero deksikla, plena de incenso; 39 unu bovido,
 
 unu virŝafo, unu jaraĝa ŝafido por brulofero; 40 unu kapro por pekofero; 41 kaj por pacofero du bovoj, kvin virŝafoj, kvin virkaproj,
 
@@ -9595,9 +9161,7 @@ por pacofero du bovoj, kvin virŝafoj, kvin virkaproj, kvin jaraĝaj
 
 Amihud. 49 Lia ofero: unu arĝenta plado, havanta la pezon de cent
 
-tridek sikloj, unu arĝenta kaliko de sepdek sikloj, laŭ la sankta siklo, ambaŭ plenaj de delikata faruno, miksita kun oleo, por faruno-
-
-fero; 50 unu ora kulero deksikla, plena de incenso; 51 unu bovido,
+tridek sikloj, unu arĝenta kaliko de sepdek sikloj, laŭ la sankta siklo, ambaŭ plenaj de delikata faruno, miksita kun oleo, por farunofero; 50 unu ora kulero deksikla, plena de incenso; 51 unu bovido,
 
 unu virŝafo, unu jaraĝa ŝafido por brulofero; 52 unu kapro por pekofero; 53 kaj por pacofero du bovoj, kvin virŝafoj, kvin virkaproj,
 
@@ -9622,9 +9186,7 @@ por pacofero du bovoj, kvin virŝafoj, kvin virkaproj, kvin jaraĝaj
 
 Gideoni. 61 Lia ofero: unu arĝenta plado, havanta la pezon de cent
 
-tridek sikloj, unu arĝenta kaliko de sepdek sikloj, laŭ la sankta siklo, ambaŭ plenaj de delikata faruno, miksita kun oleo, por faruno-
-
-fero; 62 unu ora kulero deksikla, plena de incenso; 63 unu bovido,
+tridek sikloj, unu arĝenta kaliko de sepdek sikloj, laŭ la sankta siklo, ambaŭ plenaj de delikata faruno, miksita kun oleo, por farunofero; 62 unu ora kulero deksikla, plena de incenso; 63 unu bovido,
 
 unu virŝafo, unu jaraĝa ŝafido por brulofero; 64 unu kapro por pekofero; 65 kaj por pacofero du bovoj, kvin virŝafoj, kvin virkaproj,
 
@@ -9702,9 +9264,7 @@ el inter la Izraelidoj kaj purigu ilin. 7 Kaj tiel agu kun ili, por purigi ilin:
 
 kaj lavu siajn vestojn kaj purigu sin. 8 Kaj ili prenu bovidon kaj al
 
-ĝi farunoferon, delikatan farunon, miksitan kun oleo, kaj duan bovidon prenu por pekofero. 9 Kaj venigu la Levidojn antaŭ la taber-
-
-naklon de kunveno, kaj kunvenigu la tutan komunumon de la Izraelidoj. 10 Kaj alvenigu la Levidojn antaŭ la Eternulon, kaj la Izraeli-
+ĝi farunoferon, delikatan farunon, miksitan kun oleo, kaj duan bovidon prenu por pekofero. 9 Kaj venigu la Levidojn antaŭ la tabernaklon de kunveno, kaj kunvenigu la tutan komunumon de la Izraelidoj. 10 Kaj alvenigu la Levidojn antaŭ la Eternulon, kaj la Izraeli-
 
 doj metu siajn manojn sur la Levidojn. 11 Kaj Aaron faru super la Levidoj skuon antaŭ la Eternulo en la nomo de la Izraelidoj, por ke ili
 
@@ -9716,9 +9276,7 @@ el la dua bruloferon al la Eternulo, por pekliberigi la Levidojn. 13 Kaj starigu
 
 Izraelidoj, kaj la Levidoj apartenu al Mi. 15 Kaj post tio la Levidoj
 
-eniros, por servi en la tabernaklo de kunveno, kiam vi estos puriginta ilin kaj plenuminta super ili la skuon. 16 ĉar ili estas fordoni-
-
-taj al Mi el inter la Izraelidoj; anstataŭ ĉiuj utermalfermintoj unuenaskitoj el ĉiuj Izraelidoj Mi prenis ilin por Mi. 17 ĉar al Mi apart-
+eniros, por servi en la tabernaklo de kunveno, kiam vi estos puriginta ilin kaj plenuminta super ili la skuon. 16 ĉar ili estas fordonitaj al Mi el inter la Izraelidoj; anstataŭ ĉiuj utermalfermintoj unuenaskitoj el ĉiuj Izraelidoj Mi prenis ilin por Mi. 17 ĉar al Mi apart-
 
 enas ĉiuj unuenaskitoj de la Izraelidoj, el la homoj kaj el la brutoj;
 
@@ -9728,9 +9286,7 @@ Mi sanktigis ilin por Mi. 18 Kaj Mi prenis la Levidojn anstataŭ ĉiuj
 
 unuenaskitoj inter la Izraelidoj. 19 Kaj Mi fordonis la Levidojn al
 
-Aaron kaj al liaj filoj el inter la Izraelidoj, por ke ili faru servon pro la Izraelidoj en la tabernaklo de kunveno kaj por pekliberigi la Izraelidojn; por ke ne trafu la Izraelidojn frapo, se la Izraelidoj alproksimiĝus al la sanktejo. 20 Kaj Moseo kaj Aaron kaj la tuta komunu-
-
-mo de la Izraelidoj agis kun la Levidoj konforme al ĉio, kion la Eternulo ordonis al Moseo pri la Levidoj; tiel agis kun ili la Izraelidoj.
+Aaron kaj al liaj filoj el inter la Izraelidoj, por ke ili faru servon pro la Izraelidoj en la tabernaklo de kunveno kaj por pekliberigi la Izraelidojn; por ke ne trafu la Izraelidojn frapo, se la Izraelidoj alproksimiĝus al la sanktejo. 20 Kaj Moseo kaj Aaron kaj la tuta komunumo de la Izraelidoj agis kun la Levidoj konforme al ĉio, kion la Eternulo ordonis al Moseo pri la Levidoj; tiel agis kun ili la Izraelidoj.
 
 
 21 Kaj la Levidoj sin purigis kaj lavis siajn vestojn, kaj Aaron faris
@@ -9800,9 +9356,7 @@ kaj laŭ la ordono de la Eternulo ili starigadis sian tendaron; dum la
 
 tuta tempo, kiam la nubo restis super la tabernaklo, ili staradis tendare. 19 Kaj se la nubo restadis super la tabernaklo longan tempon,
 
-la Izraelidoj plenumadis la instrukcion de la Eternulo kaj ne elmoviĝadis. 20 Iufoje la nubo restadis kelke da tagoj super la tabernaklo, sed ili laŭ la ordono de la Eternulo restadis tendare kaj laŭ la ordono de la Eternulo elmoviĝadis. 21 Iufoje la nubo restadis de vespe-
-
-ro ĝis mateno; tiam, kiam la nubo leviĝis matene, ili elmoviĝadis;
+la Izraelidoj plenumadis la instrukcion de la Eternulo kaj ne elmoviĝadis. 20 Iufoje la nubo restadis kelke da tagoj super la tabernaklo, sed ili laŭ la ordono de la Eternulo restadis tendare kaj laŭ la ordono de la Eternulo elmoviĝadis. 21 Iufoje la nubo restadis de vespero ĝis mateno; tiam, kiam la nubo leviĝis matene, ili elmoviĝadis;
 
 iufoje tagon kaj nokton— kiam la nubo leviĝis, ili elmoviĝadis.
 
@@ -9839,9 +9393,7 @@ Dio, kaj vi estos helpitaj kontraŭ viaj malamikoj. 10 Kaj en la tago de via ĝo
 
 trumpetoj ĉe viaj bruloferoj kaj ĉe viaj pacoferoj; kaj tio estos memorigo pri vi antaŭ via Dio: Mi estas la Eternulo, via Dio.
 
-11 En la dua jaro, en la dua monato, en la dudeka tago de la monato, leviĝis la nubo de super la tabernaklo de atesto. 12 Kaj elmo-
-
-viĝis la Izraelidoj en sian vojiron el la dezerto Sinaj, kaj la nubo haltis en la dezerto Paran. 13 Kaj ili elmoviĝis la unuan fojon konforme
+11 En la dua jaro, en la dua monato, en la dudeka tago de la monato, leviĝis la nubo de super la tabernaklo de atesto. 12 Kaj elmoviĝis la Izraelidoj en sian vojiron el la dezerto Sinaj, kaj la nubo haltis en la dezerto Paran. 13 Kaj ili elmoviĝis la unuan fojon konforme
 
 al la ordono de la Eternulo per Moseo. 14 Kaj unue elmoviĝis la
 
@@ -9908,9 +9460,7 @@ Moseo preĝis al la Eternulo, kaj la fajro estingiĝis. 3 Kaj li donis al tiu lo
 
 kaj ankaŭ la Izraelidoj ekploris, kaj diris: Kiu manĝigos al ni viandon? 5 Ni memoras la fiŝojn, kiujn ni manĝis en Egiptujo senpage,
 
-la kukumojn kaj la melonojn kaj la poreojn kaj la bulbojn kaj la ajlojn. 6 Kaj nun nia animo velkas; estas nenio krom ĉi tiu manao an-
-
-taŭ niaj okuloj. 7 Kaj la manao estis kiel semo de koriandro, kaj ĝia
+la kukumojn kaj la melonojn kaj la poreojn kaj la bulbojn kaj la ajlojn. 6 Kaj nun nia animo velkas; estas nenio krom ĉi tiu manao antaŭ niaj okuloj. 7 Kaj la manao estis kiel semo de koriandro, kaj ĝia
 
 aspekto estis kiel la aspekto de bedelio. 8 La popolo disiradis kaj
 
@@ -9980,9 +9530,7 @@ de Moseo detempe de lia juneco, kaj diris: Mia sinjoro Moseo, malpermesu al ili.
 
 dezirinde, ke la tuta popolo de la Eternulo fariĝu profetoj, se la
 
-Eternulo metus Sian spiriton sur ilin. 30 Kaj revenis Moseo en la tendaron, li kaj la plejaĝuloj de Izrael. 31 Kaj vento elmoviĝis de la Eternulo, kaj alportis de la maro koturnojn kaj ĵetis ilin sur la tendar-
-
-on, sur la spaco de unutaga irado sur unu flanko kaj sur la spaco de
+Eternulo metus Sian spiriton sur ilin. 30 Kaj revenis Moseo en la tendaron, li kaj la plejaĝuloj de Izrael. 31 Kaj vento elmoviĝis de la Eternulo, kaj alportis de la maro koturnojn kaj ĵetis ilin sur la tendaron, sur la spaco de unutaga irado sur unu flanko kaj sur la spaco de
 
 unutaga irado sur la dua flanko, ĉirkaŭ la tendaro kaj en denseco de
 
@@ -9994,17 +9542,13 @@ ilin al si ĉirkaŭ la tendaro. 33 Kiam la viando estis ankoraŭ inter iliaj den
 
 la kolero de la Eternulo, kaj la Eternulo frapis la popolon per tre
 
-granda frapo. 34 Kaj oni donis al tiu loko la nomon Kibrot-Hataava, ĉar tie oni enterigis la homojn, kiuj kapricis. 35 De Kibrot-Hataa-
-
-va la popolo ekvojiris al ˘acerot kaj restis en ˘acerot.
+granda frapo. 34 Kaj oni donis al tiu loko la nomon Kibrot-Hataava, ĉar tie oni enterigis la homojn, kiuj kapricis. 35 De Kibrot-Hataava la popolo ekvojiris al ˘acerot kaj restis en ˘acerot.
 
 ĉapitro
 
 1 Kaj ekparolis Mirjam kaj Aaron kontraŭ Moseo pro la edzino Etiopino, kiun li prenis; ĉar li prenis al si edzinon Etiopinon. 2 Kaj ili diris: ĉu nur kun Moseo parolis la Eternulo? Li parolis ja ankaŭ kun
 
-ni. Kaj la Eternulo tion aŭdis. 3 Sed Moseo estis homo tre modesta, pli ol ĉiuj homoj sur la tero. 4 Kaj subite diris la Eternulo al Moseo kaj al Aaron kaj al Mirjam: Eliru vi tri al la tabernaklo de kun-
-
-veno. Kaj ili eliris ĉiuj tri. 5 Kaj la Eternulo malleviĝis en nuba kolono kaj stariĝis ĉe la pordo de la tabernaklo, kaj Li vokis Aaronon
+ni. Kaj la Eternulo tion aŭdis. 3 Sed Moseo estis homo tre modesta, pli ol ĉiuj homoj sur la tero. 4 Kaj subite diris la Eternulo al Moseo kaj al Aaron kaj al Mirjam: Eliru vi tri al la tabernaklo de kunveno. Kaj ili eliris ĉiuj tri. 5 Kaj la Eternulo malleviĝis en nuba kolono kaj stariĝis ĉe la pordo de la tabernaklo, kaj Li vokis Aaronon
 
 kaj Mirjamon, kaj ili ambaŭ eliris. 6 Kaj Li diris: Aŭskultu Miajn
 
@@ -10016,9 +9560,7 @@ buŝo Mi parolas kun li, kaj malkaŝe, ne per enigmoj; kaj la bildon
 
 de la Eternulo li vidas. Kial vi ne timis paroli kontraŭ Mia sklavo
 
-Moseo? 9 Kaj ekflamis la kolero de la Eternulo kontraŭ ili, kaj Li foriris. 10 Kaj la nubo forturniĝis de super la tabernaklo, kaj jen Mir-
-
-jam kovriĝis per lepro, kiel per neĝo. Kaj Aaron turniĝis al Mirjam,
+Moseo? 9 Kaj ekflamis la kolero de la Eternulo kontraŭ ili, kaj Li foriris. 10 Kaj la nubo forturniĝis de super la tabernaklo, kaj jen Mirjam kovriĝis per lepro, kiel per neĝo. Kaj Aaron turniĝis al Mirjam,
 
 kaj li ekvidis, ke ŝi estas lepra. 11 Kaj Aaron diris al Moseo: Mi petas, mia sinjoro, ne kalkulu al ni kiel pekon, ke ni agis malsaĝe kaj
 
@@ -10076,13 +9618,9 @@ la Sudo, kaj venis ĝis ˘ebron, kie loĝis A˛iman, ŝeŝaj, kaj Talmaj,
 
 idoj de Anak. (˘ebron estis konstruita sep jarojn antaŭ ol Coan de
 
-Egiptujo.) 23 Kaj ili venis ĝis la valo Eŝkol, kaj ili detranĉis tie branĉon kun unu peniko da vinberoj, kaj ili ekportis ĝin sur stango du-
+Egiptujo.) 23 Kaj ili venis ĝis la valo Eŝkol, kaj ili detranĉis tie branĉon kun unu peniko da vinberoj, kaj ili ekportis ĝin sur stango duope; ankaŭ iom da granatoj kaj da figoj. 24 Al tiu loko oni donis la
 
-ope; ankaŭ iom da granatoj kaj da figoj. 24 Al tiu loko oni donis la
-
-nomon Eŝkol, pro la peniko da vinberoj, kiun detranĉis tie la Izraelidoj. 25 Kaj ili revenis post la esplorrigardo de la lando post kvar-
-
-dek tagoj. 26 Kaj ili iris kaj venis al Moseo kaj al Aaron kaj al la tuta komunumo de la Izraelidoj en la dezerton Paran, en la lokon Kadeŝ,
+nomon Eŝkol, pro la peniko da vinberoj, kiun detranĉis tie la Izraelidoj. 25 Kaj ili revenis post la esplorrigardo de la lando post kvardek tagoj. 26 Kaj ili iris kaj venis al Moseo kaj al Aaron kaj al la tuta komunumo de la Izraelidoj en la dezerton Paran, en la lokon Kadeŝ,
 
 kaj donis al ili raporton kaj al la tuta komunumo kaj montris al ili
 
@@ -10105,9 +9643,7 @@ ni vidis la gigantojn, la idojn de Anak el la gigantoj, kaj ni estis en niaj oku
 
 ĉapitro
 
-1 Tiam tumultiĝis la tuta komunumo kaj ekkriis, kaj la popolo ploris en tiu nokto. 2 Kaj ekmurmuris kontraŭ Moseo kaj kontraŭ Aa-
-
-ron ĉiuj Izraelidoj, kaj la tuta komunumo diris al ili: Ho, se ni estus mortintaj en la lando Egipta, aŭ se ni mortus en ĉi tiu dezerto! 3 Kaj
+1 Tiam tumultiĝis la tuta komunumo kaj ekkriis, kaj la popolo ploris en tiu nokto. 2 Kaj ekmurmuris kontraŭ Moseo kaj kontraŭ Aaron ĉiuj Izraelidoj, kaj la tuta komunumo diris al ili: Ho, se ni estus mortintaj en la lando Egipta, aŭ se ni mortus en ĉi tiu dezerto! 3 Kaj
 
 por kio la Eternulo irigas nin en tiun landon, por ke ni falu de glavo? niaj edzinoj kaj infanoj fariĝos militakiro. ĉu ne estas pli bone,
 
@@ -10138,13 +9674,9 @@ kaj ke Via nubo staras super ili, kaj ke Vi iras antaŭ ili dum la tago
 
 en nuba kolono kaj dum la nokto en kolono fajra; 15 se Vi ekstermos
 
-ĉi tiun popolon kiel unu homon, tiam la popoloj, kiuj aŭdis la famon pri Vi, dirus: 16 ĉar la Eternulo ne povis venigi ĉi tiun popo-
+ĉi tiun popolon kiel unu homon, tiam la popoloj, kiuj aŭdis la famon pri Vi, dirus: 16 ĉar la Eternulo ne povis venigi ĉi tiun popolon en la landon, pri kiu Li ĵuris al ili, tial Li buĉis ilin en la dezerto. 17 Nun montriĝu do granda la forto de mia Sinjoro, laŭ la parolo,
 
-lon en la landon, pri kiu Li ĵuris al ili, tial Li buĉis ilin en la dezerto. 17 Nun montriĝu do granda la forto de mia Sinjoro, laŭ la parolo,
-
-kiun Vi diris: 18 La Eternulo estas longepacienca kaj multe favorkora; Li pardonas kulpon kaj krimon, sed antaŭ Li neniu estas senkul-
-
-pa; Li punas la kulpon de patroj sur filoj kaj nepoj, en la tria kaj
+kiun Vi diris: 18 La Eternulo estas longepacienca kaj multe favorkora; Li pardonas kulpon kaj krimon, sed antaŭ Li neniu estas senkulpa; Li punas la kulpon de patroj sur filoj kaj nepoj, en la tria kaj
 
 kvara generacioj. 19 Ho, pardonu la kulpon de ĉi tiu popolo laŭ Via
 
@@ -10183,9 +9715,7 @@ la dezerto. 34 Laŭ la nombro de la tagoj, dum kiuj vi esplorrigardis
 
 la landon, kvardek tagoj, po jaro pro ĉiu tago, vi portos la punon
 
-pro via malbonago dum kvardek jaroj, por ke vi ekkonu Mian malfavoron. 35 Mi, la Eternulo, tion diris: tion Mi faros al tiu tuta mal-
-
-bona komunumo, kiu ribelis kontraŭ Mi; en ĉi tiu dezerto ili pereos kaj ĉi tie ili mortos. 36 Kaj la viroj, kiujn Moseo sendis, por esplorrigardi la landon, kaj kiuj revenis kaj murmurigis kontraŭ li la tu-
+pro via malbonago dum kvardek jaroj, por ke vi ekkonu Mian malfavoron. 35 Mi, la Eternulo, tion diris: tion Mi faros al tiu tuta malbona komunumo, kiu ribelis kontraŭ Mi; en ĉi tiu dezerto ili pereos kaj ĉi tie ili mortos. 36 Kaj la viroj, kiujn Moseo sendis, por esplorrigardi la landon, kaj kiuj revenis kaj murmurigis kontraŭ li la tu-
 
 tan komunumon, disvastigante malbonan famon pri la lando—
 
@@ -10218,9 +9748,7 @@ Mi donas al vi, 3 kaj vi faros fajroferon al la Eternulo, bruloferon aŭ buĉofe
 
 oferon, aŭ en viaj festoj, por fari agrablan odoraĵon al la Eternulo
 
-el grandaj brutoj aŭ el malgrandaj: 4 tiam la oferdonanto devas alporti al la Eternulo farunoferon el dekono de efo da delikata faru-
-
-no, miksita kun kvarono de hino da oleo; 5 kaj da vino por verŝofero kvaronon de hino aldonu al la brulofero aŭ al la buĉofero al ĉiu
+el grandaj brutoj aŭ el malgrandaj: 4 tiam la oferdonanto devas alporti al la Eternulo farunoferon el dekono de efo da delikata faruno, miksita kun kvarono de hino da oleo; 5 kaj da vino por verŝofero kvaronon de hino aldonu al la brulofero aŭ al la buĉofero al ĉiu
 
 ŝafido. 6 Kaj ĉe ŝafo alportu farunoferon el du dekonoj de efo da
 
@@ -10228,9 +9756,7 @@ delikata faruno, miksita kun triono de hino da oleo. 7 Kaj da vino
 
 por verŝofero trionon de hino; alportu tion kiel agrablan odoraĵon
 
-al la Eternulo. 8 Kaj se bovidon vi alportos kiel bruloferon aŭ buĉoferon, por plenumi sanktan promeson, aŭ kiel pacoferon al la Eter-
-
-nulo, 9 tiam kun la bovido oni devas alporti farunoferon el tri dekonoj de efo da delikata faruno, miksita kun duono de hino da oleo;
+al la Eternulo. 8 Kaj se bovidon vi alportos kiel bruloferon aŭ buĉoferon, por plenumi sanktan promeson, aŭ kiel pacoferon al la Eternulo, 9 tiam kun la bovido oni devas alporti farunoferon el tri dekonoj de efo da delikata faruno, miksita kun duono de hino da oleo;
 
 10 kaj da vino por verŝofero alportu duonon de hino kiel fajroferon,
 
@@ -10240,17 +9766,13 @@ aŭ ĉe ĉiu ŝafo aŭ ĉe brutido el ŝafoj aŭ kaproj. 12 Laŭ la nombro de
 
 la oferoj, kiujn vi faros, agu tiel ĉe ĉiu, laŭ ilia nombro. 13 ĉiu indiĝeno faru tion tiamaniere, alportante fajroferon, agrablan odoraĵon
 
-al la Eternulo. 14 Kaj se loĝas inter vi fremdulo aŭ kiu ajn estas inter vi en viaj generacioj, kaj li alportos fajroferon, agrablan odoraĵon al la Eternulo, tiam li faru tiel, kiel vi faras. 15 Por la tuta komunumo devas esti unu leĝo, por vi kaj por la fremdulo inter vi; leĝo eter-
-
-na en viaj generacioj, kiel por vi, tiel ankaŭ por la fremdulo, estu
+al la Eternulo. 14 Kaj se loĝas inter vi fremdulo aŭ kiu ajn estas inter vi en viaj generacioj, kaj li alportos fajroferon, agrablan odoraĵon al la Eternulo, tiam li faru tiel, kiel vi faras. 15 Por la tuta komunumo devas esti unu leĝo, por vi kaj por la fremdulo inter vi; leĝo eterna en viaj generacioj, kiel por vi, tiel ankaŭ por la fremdulo, estu
 
 antaŭ la Eternulo. 16 Unu leĝo kaj unu rajto estu por vi, kaj por la
 
 fremdulo, kiu loĝas kun vi.
 
-17 Kaj la Eternulo ekparolis al Moseo, dirante: 18 Parolu al la Izraelidoj, kaj diru al ili: Kiam vi venos en la landon, en kiun Mi vndukas, 19 kaj vi manĝos la panon de tiu lando, tiam donu ofer-
-
-donon al la Eternulo. 20 Kiel unuaaĵon el via pasto alportu oferdone kukon; kiel oferdonon el la grenejo, tiel oferdonu ĝin. 21 El la
+17 Kaj la Eternulo ekparolis al Moseo, dirante: 18 Parolu al la Izraelidoj, kaj diru al ili: Kiam vi venos en la landon, en kiun Mi vndukas, 19 kaj vi manĝos la panon de tiu lando, tiam donu oferdonon al la Eternulo. 20 Kiel unuaaĵon el via pasto alportu oferdone kukon; kiel oferdonon el la grenejo, tiel oferdonu ĝin. 21 El la
 
 unuaaĵoj de via pasto donu al la Eternulo oferdonon en viaj generacioj.
 
@@ -10258,9 +9780,7 @@ unuaaĵoj de via pasto donu al la Eternulo oferdonon en viaj generacioj.
 
 Eternulo diris al Moseo, 23 ĉion, kion la Eternulo ordonis al vi per
 
-Moseo, de la tago, en kiu la Eternulo ordonis, kaj plue, en viaj generacioj; 24 tiam se pro neatento de la komunumo estis farita la er-
-
-aro, la tuta komunumo alportu unu bovidon kiel bruloferon, kiel
+Moseo, de la tago, en kiu la Eternulo ordonis, kaj plue, en viaj generacioj; 24 tiam se pro neatento de la komunumo estis farita la eraro, la tuta komunumo alportu unu bovidon kiel bruloferon, kiel
 
 agrablan odoraĵon al la Eternulo, kun ĝia farunofero kaj ĝia verŝofero laŭ la regularo, kaj unu kapron kiel pekoferon. 25 Kaj la pastro
 
@@ -10278,10 +9798,7 @@ blasfemis kontraŭ la Eternulo; kaj ekstermiĝos tiu homo el inter sia
 
 popolo; 31 ĉar la vorton de la Eternulo li malestimis kaj Lian ordonon li malobeis; ekstermiĝu tiu homo, lia peko estas sur li.
 
-32 Kiam la Izraelidoj estis en la dezerto, ili trovis homon, kiu kolektis lignon en tago sabata. 33 Kaj tiuj, kiuj trovis lin, kiam li kolektis lignon, alkondukis lin al Moseo kaj al Aaron kaj al la tuta komunu-282
-
-
-mo. 34 Kaj oni metis lin en gardejon, ĉar ne estis ankoraŭ klarigite,
+32 Kiam la Izraelidoj estis en la dezerto, ili trovis homon, kiu kolektis lignon en tago sabata. 33 Kaj tiuj, kiuj trovis lin, kiam li kolektis lignon, alkondukis lin al Moseo kaj al Aaron kaj al la tuta komunumo. 34 Kaj oni metis lin en gardejon, ĉar ne estis ankoraŭ klarigite,
 
 kion oni devas fari al li. 35 Kaj la Eternulo diris al Moseo: Tiu homo
 
@@ -10305,9 +9822,7 @@ ke Mi estu via Dio. Mi estas la Eternulo, via Dio.
 
 kvindek viroj, estroj de la komunumo, vokataj al la kunvenoj; homoj eminentaj; 3 kaj ili kolektiĝis kontraŭ Moseo kaj kontraŭ Aaron,
 
-kaj diris al ili: Sufiĉe por vi! la tuta komunumo, ĉiuj estas ja sanktaj, kaj inter ili estas la Eternulo; kial do vi estrigas vin super la komunumo de la Eternulo? 4 Kaj Moseo tion aŭdis, kaj ĵetis sin vizaĝ-
-
-altere. 5 Kaj li ekparolis al Kora˛ kaj al lia tuta anaro, dirante: Mor-gaŭ la Eternulo montros, kiu estas Lia kaj kiu estas sankta, por ke
+kaj diris al ili: Sufiĉe por vi! la tuta komunumo, ĉiuj estas ja sanktaj, kaj inter ili estas la Eternulo; kial do vi estrigas vin super la komunumo de la Eternulo? 4 Kaj Moseo tion aŭdis, kaj ĵetis sin vizaĝaltere. 5 Kaj li ekparolis al Kora˛ kaj al lia tuta anaro, dirante: Mor-gaŭ la Eternulo montros, kiu estas Lia kaj kiu estas sankta, por ke
 
 Li alproksimigu lin al Si; kaj kiun Li elektos, tiun Li alproksimigos
 
@@ -10335,15 +9850,11 @@ ne iros. 15 Kaj tio tre kolerigis Moseon, kaj li diris al la Eternulo: Ne turnu 
 
 via tuta anaro estu antaŭ la Eternulo morgaŭ, vi kaj ili kaj Aaron.
 
-17 Kaj prenu ĉiu sian incensujon kaj metu sur ĝin incenson, kaj alportu antaŭ la Eternulon ĉiu sian incensujon, ducent kvindek in-
-
-censujojn; ankaŭ vi kaj Aaron, ĉiu sian incensujon. 18 Kaj ili prenis
+17 Kaj prenu ĉiu sian incensujon kaj metu sur ĝin incenson, kaj alportu antaŭ la Eternulon ĉiu sian incensujon, ducent kvindek incensujojn; ankaŭ vi kaj Aaron, ĉiu sian incensujon. 18 Kaj ili prenis
 
 ĉiu sian incensujon kaj metis sur ĝin fajron kaj ŝutis sur ĝin incenson, kaj ili stariĝis ĉe la pordo de la tabernaklo de kunveno, ankaŭ
 
-Moseo kaj Aaron. 19 Kaj kunvenigis kontraŭ ili Kora˛ la tutan anaron ĉe la pordo de la tabernaklo de kunveno; kaj montriĝis la maje-
-
-sto de la Eternulo al la tuta komunumo.
+Moseo kaj Aaron. 19 Kaj kunvenigis kontraŭ ili Kora˛ la tutan anaron ĉe la pordo de la tabernaklo de kunveno; kaj montriĝis la majesto de la Eternulo al la tuta komunumo.
 
 20 Kaj la Eternulo ekparolis al Moseo kaj al Aaron, dirante:
 
@@ -10376,9 +9887,7 @@ la sorto, kiu povas trafi ĉiun homon, tiam ne la Eternulo sendis min.
 
 buŝon, kaj englutos ilin, kaj ĉion, kio apartenas al ili, kaj ili vivaj malsupreniros en ŝeolon, tiam sciu, ke ĉi tiuj homoj blasfemis kontraŭ la Eternulo. 31 Apenaŭ li finis paroli ĉion tion, disfendiĝis la
 
-tero, kiu estis sub ili; 32 kaj la tero malfermis sian buŝon kaj englutis ilin kaj iliajn domojn kaj ĉiujn homojn de Kora˛ kaj la tutan ha-
-
-von. 33 Kaj ili, kaj ĉio, kio apartenis al ili, malsupreniris vivaj en ŝeolon, kaj fermiĝis super ili la tero, kaj ili forpereis el inter la komunumo. 34 Kaj ĉiuj Izraelidoj, kiuj estis ĉirkaŭ ili, forkuris ĉe ilia krio; ĉar ili diris: Ke nin ankaŭ la tero ne englutu. 35 Kaj fajro eliris de la Eternulo, kaj ĝi forbruligis tiujn ducent kvindek homojn, kiuj alportis la incenson. 36 Kaj la Eternulo ekparolis al Moseo, dirante:
+tero, kiu estis sub ili; 32 kaj la tero malfermis sian buŝon kaj englutis ilin kaj iliajn domojn kaj ĉiujn homojn de Kora˛ kaj la tutan havon. 33 Kaj ili, kaj ĉio, kio apartenis al ili, malsupreniris vivaj en ŝeolon, kaj fermiĝis super ili la tero, kaj ili forpereis el inter la komunumo. 34 Kaj ĉiuj Izraelidoj, kiuj estis ĉirkaŭ ili, forkuris ĉe ilia krio; ĉar ili diris: Ke nin ankaŭ la tero ne englutu. 35 Kaj fajro eliris de la Eternulo, kaj ĝi forbruligis tiujn ducent kvindek homojn, kiuj alportis la incenson. 36 Kaj la Eternulo ekparolis al Moseo, dirante:
 
 Diru al Eleazar, filo de la pastro Aaron, ke li levu la incensujon el
 
@@ -10393,9 +9902,7 @@ anaro, kiel diris la Eternulo al li per Moseo.
 
 41 Kaj en la sekvanta tago la tuta komunumo de la Izraelidoj ekmurmuris kontraŭ Moseo kaj kontraŭ Aaron, dirante: Vi mortigis
 
-la popolon de la Eternulo. 42 Kaj kiam kolektiĝis la komunumo kontraŭ Moseo kaj kontraŭ Aaron, ili turniĝis al la tabernaklo de kun-
-
-veno; kaj jen kovris ĝin la nubo kaj aperis la majesto de la Eternulo. 43 Kaj eniris Moseo kaj Aaron en la antaŭan parton de la taber-
+la popolon de la Eternulo. 42 Kaj kiam kolektiĝis la komunumo kontraŭ Moseo kaj kontraŭ Aaron, ili turniĝis al la tabernaklo de kunveno; kaj jen kovris ĝin la nubo kaj aperis la majesto de la Eternulo. 43 Kaj eniris Moseo kaj Aaron en la antaŭan parton de la taber-
 
 naklo de kunveno. 44 Kaj la Eternulo ekparolis al Moseo, dirante:
 
@@ -10403,9 +9910,7 @@ Foriĝu el inter ĉi tiu komunumo, kaj Mi pereigos ilin en momento.
 
 Sed ili ĵetiĝis vizaĝaltere. 46 Kaj Moseo diris al Aaron: Prenu vian
 
-incensujon kaj metu sur ĝin fajron de la altaro kaj ŝutu sur ĝin incenson kaj iru rapide al la komunumo kaj pekliberigu ĝin; ĉar eli-
-
-ris kolero de antaŭ la Eternulo, komenciĝis la frapado. 47 Tiam Aaron prenis, kiel diris Moseo, kaj kuris en la mezon de la komunu-
+incensujon kaj metu sur ĝin fajron de la altaro kaj ŝutu sur ĝin incenson kaj iru rapide al la komunumo kaj pekliberigu ĝin; ĉar eliris kolero de antaŭ la Eternulo, komenciĝis la frapado. 47 Tiam Aaron prenis, kiel diris Moseo, kaj kuris en la mezon de la komunu-
 
 mo; kaj jen komenciĝis jam la frapado en la popolo. Kaj li metis la
 
@@ -10430,9 +9935,7 @@ bastono de Aaron estis inter iliaj bastonoj. 7 Kaj Moseo kuŝigis la
 
 bastonojn antaŭ la Eternulo en la tabernaklo de atesto. 8 Kaj en la
 
-sekvanta tago Moseo venis en la tabernaklon de atesto; kaj jen ekfloris la bastono de Aaron de la domo de Levi, kaj ĝi elirigis bur-
-
-ĝonojn kaj donis florojn kaj maturigis migdalojn. 9 Kaj Moseo elportis ĉiujn bastonojn de antaŭ la Eternulo al ĉiuj Izraelidoj; kaj ili vidis, kaj ĉiu prenis sian bastonon. 10 Kaj la Eternulo diris al Moseo:
+sekvanta tago Moseo venis en la tabernaklon de atesto; kaj jen ekfloris la bastono de Aaron de la domo de Levi, kaj ĝi elirigis burĝonojn kaj donis florojn kaj maturigis migdalojn. 9 Kaj Moseo elportis ĉiujn bastonojn de antaŭ la Eternulo al ĉiuj Izraelidoj; kaj ili vidis, kaj ĉiu prenis sian bastonon. 10 Kaj la Eternulo diris al Moseo:
 
 Remetu la bastonon de Aaron antaŭ la keston de atesto, por ke ĝi
 
@@ -10456,17 +9959,13 @@ patro kune kun vi portos sur vi la kulpon pri la tabernaklo, kaj vi kaj viaj fil
 
 al vi; ili aliĝu al vi kaj servu vin; kaj vi kune kun viaj filoj estos ĉe la tabernaklo de atesto. 3 Kaj ili prizorgu la gardadon de vi kaj la gardadon de la tuta tabernaklo; nur al la objektoj de la sanktejo kaj al
 
-la altaro ili ne alproksimiĝu, por ke ili ne mortu, kiel ili, tiel ankaŭ vi. 4 Ili aliĝu al vi kaj plenumu la zorgadon pri la tabernaklo de kunveno, koncerne ĉiujn servojn en la tabernaklo; sed laiko ne alproksimiĝu al vi. 5 Kaj plenumu la zorgadon pri la sanktejo kaj la zorga-
-
-don pri la altaro, por ke ne estu plu kolero kontraŭ la Izraelidoj.
+la altaro ili ne alproksimiĝu, por ke ili ne mortu, kiel ili, tiel ankaŭ vi. 4 Ili aliĝu al vi kaj plenumu la zorgadon pri la tabernaklo de kunveno, koncerne ĉiujn servojn en la tabernaklo; sed laiko ne alproksimiĝu al vi. 5 Kaj plenumu la zorgadon pri la sanktejo kaj la zorgadon pri la altaro, por ke ne estu plu kolero kontraŭ la Izraelidoj.
 
 Kaj Mi prenis viajn fratojn, la Levidojn, el inter la Izraelidoj; donace al vi ili estas donitaj por la Eternulo, por plenumi la servojn en la
 
 tabernaklo de kunveno. 7 Kaj vi kune kun viaj filoj plenumu vian
 
-pastradon en ĉio, kio koncernas la altaron, kaj tion, kio estas malantaŭ la kurteno, kaj servu; kiel donacon Mi donas al vi la serva-
-
-don de via pastrado; sed laiko, kiu alproksimiĝos, estu mortigita.
+pastradon en ĉio, kio koncernas la altaron, kaj tion, kio estas malantaŭ la kurteno, kaj servu; kiel donacon Mi donas al vi la servadon de via pastrado; sed laiko, kiu alproksimiĝos, estu mortigita.
 
 8 Kaj la Eternulo diris al Aaron: Mi donis al vi la zorgadon pri
 
@@ -10484,9 +9983,7 @@ bonan el mosto kaj el greno, iliajn unuaaĵojn, kiujn ili donas al la
 
 Eternulo, Mi fordonis al vi. 13 La unuaj produktoj de ĉio, kio estas
 
-sur ilia tero, kiujn ili alportos al la Eternulo, apartenas al vi; ĉiu pura en via domo povas tion manĝi. 14 ĉio, kio estas konsekrita en Izrael, apartenas al vi. 15 ĉiu utermalferminto el ĉiuj vivaj estaĵoj, kiun ili alportas al la Eternulo, kiel el homoj, tiel ankaŭ el brutoj, apartenas al vi; tamen prenu elaĉeton pro unuenaskito el homoj, kaj ankaŭ pro unuenaskito el malpuraj brutoj prenu elaĉeton. 16 Ilia elaĉe-
-
-to estas: post la aĝo de unu monato prenu elaĉeton laŭ via takso,
+sur ilia tero, kiujn ili alportos al la Eternulo, apartenas al vi; ĉiu pura en via domo povas tion manĝi. 14 ĉio, kio estas konsekrita en Izrael, apartenas al vi. 15 ĉiu utermalferminto el ĉiuj vivaj estaĵoj, kiun ili alportas al la Eternulo, kiel el homoj, tiel ankaŭ el brutoj, apartenas al vi; tamen prenu elaĉeton pro unuenaskito el homoj, kaj ankaŭ pro unuenaskito el malpuraj brutoj prenu elaĉeton. 16 Ilia elaĉeto estas: post la aĝo de unu monato prenu elaĉeton laŭ via takso,
 
 kvin siklojn da arĝento laŭ la sankta siklo, kiu konsistas el dudek
 
@@ -10514,9 +10011,7 @@ kunveno kaj portu sur si ilian pekon; leĝo eterna tio estu en viaj
 
 generacioj; kaj inter la Izraelidoj ili ne havos posedaĵon. 24 ĉar la
 
-dekonaĵon de la Izraelidoj, kiun ili alportos al la Eternulo oferdone, Mi donis al la Levidoj kiel posedaĵon; tial Mi diris al ili, ke in-
-
-ter la Izraelidoj ili ne havu posedaĵon.
+dekonaĵon de la Izraelidoj, kiun ili alportos al la Eternulo oferdone, Mi donis al la Levidoj kiel posedaĵon; tial Mi diris al ili, ke inter la Izraelidoj ili ne havu posedaĵon.
 
 25 Kaj la Eternulo ekparolis al Moseo, dirante: 26 Al la Levidoj parolu, kaj diru al ili: Kiam vi prenos de la Izraelidoj la dekonaĵon,
 
@@ -10524,10 +10019,7 @@ kiun Mi donas al vi de ili kiel posedaĵon, tiam levu el ĝi oferdonon
 
 por la Eternulo, dekonaĵon el la dekonaĵo. 27 Kaj estos kalkulata al
 
-vi via oferdono, kiel greno el la garbejo kaj kiel abundaĵo el la vinpremejo. 28 Tiamaniere vi ankaŭ alportos oferdonon al la Eternu-
-
-
-lo el ĉiuj viaj dekonaĵoj, kiujn vi prenos de la Izraelidoj; kaj vi donos el ili la oferdonon, destinitan por la Eternulo, al la pastro Aa-
+vi via oferdono, kiel greno el la garbejo kaj kiel abundaĵo el la vinpremejo. 28 Tiamaniere vi ankaŭ alportos oferdonon al la Eternulo el ĉiuj viaj dekonaĵoj, kiujn vi prenos de la Izraelidoj; kaj vi donos el ili la oferdonon, destinitan por la Eternulo, al la pastro Aa-
 
 ron. 29 El ĉiuj ricevataj donacoj alportu oferdonon al la Eternulo, el
 
@@ -10547,9 +10039,7 @@ tio; kaj vi ne malsanktigos la konsekritaĵon de la Izraelidoj, kaj vi ne mortos
 
 1 Kaj la Eternulo ekparolis al Moseo kaj al Aaron, dirante: 2 Jen estas la instrukcio de la leĝo, kiun la Eternulo starigis, dirante: Diru
 
-al la Izraelidoj, ke ili venigu al vi bovinon ruĝan, sanan, kiu ne havas difekton kaj sur kiun ne estis metita jugo. 3 Kaj donu ĝin al Elea-
-
-zar, la pastro, kaj li elkonduku ĝin ekster la tendaron, kaj oni buĉu
+al la Izraelidoj, ke ili venigu al vi bovinon ruĝan, sanan, kiu ne havas difekton kaj sur kiun ne estis metita jugo. 3 Kaj donu ĝin al Eleazar, la pastro, kaj li elkonduku ĝin ekster la tendaron, kaj oni buĉu
 
 ĝin antaŭ li. 4 Kaj Eleazar, la pastro, prenu iom el ĝia sango per sia
 
@@ -10593,9 +10083,7 @@ homo aŭ tombon, estos malpura dum sep tagoj. 17 Oni prenu por
 
 la malpurulo iom el la cindro de la bruligita pekofero kaj verŝu sur
 
-ĝin akvon vivan en vazon; 18 kaj viro pura prenu hisopon kaj trempu ĝin en akvo, kaj aspergu la tendojn kaj ĉiujn vazojn, kaj la ho-
-
-mojn, kiuj tie estis, kaj la tuŝinton de la osto aŭ de la mortigito aŭ
+ĝin akvon vivan en vazon; 18 kaj viro pura prenu hisopon kaj trempu ĝin en akvo, kaj aspergu la tendojn kaj ĉiujn vazojn, kaj la homojn, kiuj tie estis, kaj la tuŝinton de la osto aŭ de la mortigito aŭ
 
 de la mortinto aŭ de la tombo. 19 Kaj la purulo aspergu la malpurulon en la tria tago kaj en la sepa tago kaj senpekigu lin en la sepa
 
@@ -10630,9 +10118,7 @@ kun niaj brutoj? 5 Kaj por kio vi elirigis nin el Egiptujo, por venigi
 
 nin al ĉi tiu malbona loko, kie oni ne povas semi, kie ne ekzistas
 
-figarboj nek vinberoj nek granatoj, kaj kie ne ekzistas akvo por trinki? 6 Tiam Moseo kaj Aaron iris de antaŭ la komunumo al la por-
-
-do de la tabernaklo de kunveno kaj ĵetiĝis vizaĝaltere, kaj la majesto de la Eternulo aperis al ili. 7 Kaj la Eternulo ekparolis al Moseo, dirante: 8 Prenu la bastonon kaj kunvenigu la komunumon, vi kaj
+figarboj nek vinberoj nek granatoj, kaj kie ne ekzistas akvo por trinki? 6 Tiam Moseo kaj Aaron iris de antaŭ la komunumo al la pordo de la tabernaklo de kunveno kaj ĵetiĝis vizaĝaltere, kaj la majesto de la Eternulo aperis al ili. 7 Kaj la Eternulo ekparolis al Moseo, dirante: 8 Prenu la bastonon kaj kunvenigu la komunumon, vi kaj
 
 via frato Aaron, kaj parolu antaŭ iliaj okuloj al la roko, kaj ĝi donos sian akvon; kaj vi elirigos por ili akvon el la roko, kaj vi trinkigos la komunumon kaj ĝiajn brutojn. 9 Kaj Moseo prenis la bastonon de
 
@@ -10679,15 +10165,11 @@ ordonon ĉe la Akvo de Malpaco, li ne venos en la landon, kiun Mi
 
 donas al la Izraelidoj. 25 Prenu Aaronon, kaj Eleazaron, lian filon,
 
-kaj suririgu ilin sur la monton Hor; 26 kaj deprenu de Aaron liajn vestojn, kaj surmetu ilin sur Eleazaron, lian filon; kaj Aaron alkolek-
-
-tiĝu al sia popolo kaj mortu tie. 27 Kaj Moseo faris, kiel ordonis la
+kaj suririgu ilin sur la monton Hor; 26 kaj deprenu de Aaron liajn vestojn, kaj surmetu ilin sur Eleazaron, lian filon; kaj Aaron alkolektiĝu al sia popolo kaj mortu tie. 27 Kaj Moseo faris, kiel ordonis la
 
 Eternulo; kaj ili suriris sur la monton Hor antaŭ la okuloj de la tuta
 
-komunumo. 28 Kaj Moseo deprenis de Aaron liajn vestojn, kaj surmetis ilin sur Eleazaron, lian filon. Kaj Aaron mortis tie sur la su-
-
-pro de la monto. Kaj Moseo kaj Eleazar malsupreniris de la monto. 29 Kaj la tuta komunumo vidis, ke Aaron mortis, kaj la tuta domo
+komunumo. 28 Kaj Moseo deprenis de Aaron liajn vestojn, kaj surmetis ilin sur Eleazaron, lian filon. Kaj Aaron mortis tie sur la supro de la monto. Kaj Moseo kaj Eleazar malsupreniris de la monto. 29 Kaj la tuta komunumo vidis, ke Aaron mortis, kaj la tuta domo
 
 de Izrael priploris Aaronon dum tridek tagoj.
 
@@ -10709,9 +10191,7 @@ por ĉirkaŭiri la landon de Edom. Kaj senkuraĝiĝis la animo de la
 
 popolo sur la vojo. 5 Kaj la popolo ekparolis kontraŭ Dio kaj kontraŭ Moseo: Kial vi elkondukis nin el Egiptujo, por ke ni mortu en
 
-la dezerto? ĉar ekzistas nek pano nek akvo, kaj al nia animo naŭzas la mizera nutraĵo. 6 Tiam la Eternulo sendis sur la popolon ve-
-
-nenajn serpentojn, kaj ili mordis la popolon, kaj mortis multe da
+la dezerto? ĉar ekzistas nek pano nek akvo, kaj al nia animo naŭzas la mizera nutraĵo. 6 Tiam la Eternulo sendis sur la popolon venenajn serpentojn, kaj ili mordis la popolon, kaj mortis multe da
 
 homoj el Izrael. 7 Kaj la popolo venis al Moseo, kaj diris: Ni pekis,
 
@@ -10863,9 +10343,7 @@ Kaj ili venis al Bileam, kaj diris al li: Tiel diris Balak, filo de Cipor: Ne ri
 
 diros al mi, mi faros; venu do, malbenu al mi tiun popolon. 18 Sed
 
-Bileam respondis kaj diris al la servantoj de Balak: Eĉ se Balak donos al mi sian plenan domon da arĝento kaj oro, mi ne povas ma-
-
-lobei la ordonon de la Eternulo, mia Dio, farante ion malgrandan
+Bileam respondis kaj diris al la servantoj de Balak: Eĉ se Balak donos al mi sian plenan domon da arĝento kaj oro, mi ne povas malobei la ordonon de la Eternulo, mia Dio, farante ion malgrandan
 
 aŭ grandan. 19 Tamen restu ĉi tie ankaŭ vi dum la nokto, kaj mi
 
@@ -11039,9 +10517,7 @@ per beno benu ilin. 26 Sed Bileam respondis kaj diris al Balak: ĉu mi
 ne diris al vi, ke ĉion, kion diros la Eternulo, tion mi faros? 27 Kaj
 
 
-Balak diris al Bileam: Venu, mi prenos vin sur alian lokon; eble plaĉos al Dio, kaj vi malbenos ilin al mi de tie. 28 Kaj Balak prenis Bileamon sur la supron de Peor, kiu estas turnita al la dezerto. 29 Kaj Bi-
-
-leam diris al Balak: Konstruu al mi ĉi tie sep altarojn, kaj pretigu al mi ĉi tie sep bovidojn kaj sep virŝafojn. 30 Kaj Balak faris, kiel diris Bileam, kaj oferis po unu bovido kaj po unu virŝafo sur ĉiu altaro.
+Balak diris al Bileam: Venu, mi prenos vin sur alian lokon; eble plaĉos al Dio, kaj vi malbenos ilin al mi de tie. 28 Kaj Balak prenis Bileamon sur la supron de Peor, kiu estas turnita al la dezerto. 29 Kaj Bileam diris al Balak: Konstruu al mi ĉi tie sep altarojn, kaj pretigu al mi ĉi tie sep bovidojn kaj sep virŝafojn. 30 Kaj Balak faris, kiel diris Bileam, kaj oferis po unu bovido kaj po unu virŝafo sur ĉiu altaro.
 
 ĉapitro
 
@@ -11222,9 +10698,7 @@ mortintoj per la punfrapado estis dudek kvar mil.
 
 Eleazar, la filo de la pastro Aaron, deturnis Mian koleregon de la
 
-Izraelidoj, ĉar li fervoris pri Mi inter ili, kaj Mi ne ekstermis la Izraelidojn en Mia severeco. 12 Tial diru: Jen Mi donas al li Mian interligon pri paco; 13 kaj ĝi estu por li kaj por lia idaro post li interligo de eterna pastreco, pro tio, ke li fervoris pri sia Dio kaj pekliberigis la Izraelidojn. 14 La nomo de la mortigita Izraelido, kiu estis mortigita kune kun la Midjanidino, estis Zimri, filo de Salu, ĉefo de pa-
-
-trodomo el la Simeonidoj; 15 kaj la nomo de la mortigita Midjanidino estis Kozbi, filino de Cur, estro de la anoj de patrodomo en
+Izraelidoj, ĉar li fervoris pri Mi inter ili, kaj Mi ne ekstermis la Izraelidojn en Mia severeco. 12 Tial diru: Jen Mi donas al li Mian interligon pri paco; 13 kaj ĝi estu por li kaj por lia idaro post li interligo de eterna pastreco, pro tio, ke li fervoris pri sia Dio kaj pekliberigis la Izraelidojn. 14 La nomo de la mortigita Izraelido, kiu estis mortigita kune kun la Midjanidino, estis Zimri, filo de Salu, ĉefo de patrodomo el la Simeonidoj; 15 kaj la nomo de la mortigita Midjanidino estis Kozbi, filino de Cur, estro de la anoj de patrodomo en
 
 Midjan.
 
@@ -11300,9 +10774,7 @@ filo de ˘efer, ne havis filojn, sed nur filinojn; kaj la nomoj de la filinoj de
 
 mil sepcent.
 
-35 Jen estas la filoj de Efraim laŭ iliaj familioj: de ŝutela˛, la familio de la ŝutela˛idoj; de Beęr, la familio de la Beęridoj; de Ta-
-
-ąn, la familio de la Taąnidoj. 36 Kaj jen estas la filoj de ŝutela˛: de Eran, la familio de la Eranidoj. 37 Tio estas la familioj de la filoj de
+35 Jen estas la filoj de Efraim laŭ iliaj familioj: de ŝutela˛, la familio de la ŝutela˛idoj; de Beęr, la familio de la Beęridoj; de Taąn, la familio de la Taąnidoj. 36 Kaj jen estas la filoj de ŝutela˛: de Eran, la familio de la Eranidoj. 37 Tio estas la familioj de la filoj de
 
 
 Efraim, laŭ ilia nombro tridek du mil kvincent. Tio estas la filoj de
@@ -11337,13 +10809,9 @@ kvin mil kvarcent.
 
 sepcent tridek.
 
-52 Kaj la Eternulo ekparolis al Moseo, dirante: 53 Al tiuj estu dividita la tero kiel posedaĵo laŭ la nombro de la nomoj. 54 Al la pli-
+52 Kaj la Eternulo ekparolis al Moseo, dirante: 53 Al tiuj estu dividita la tero kiel posedaĵo laŭ la nombro de la nomoj. 54 Al la plinombra donu pli grandan posedaĵon, kaj al la malplinombra donu
 
-nombra donu pli grandan posedaĵon, kaj al la malplinombra donu
-
-malpli grandan posedaĵon; al ĉiu laŭ lia nombro estu donita lia posedaĵo. 55 Sed per loto oni dividu la teron; laŭ la nomo de siaj pa-
-
-traj triboj ili ricevu posedaĵon. 56 Per la loto oni dividu al ĉiu lian posedaĵon, kiel al la plinombraj, tiel al la malplinombraj.
+malpli grandan posedaĵon; al ĉiu laŭ lia nombro estu donita lia posedaĵo. 55 Sed per loto oni dividu la teron; laŭ la nomo de siaj patraj triboj ili ricevu posedaĵon. 56 Per la loto oni dividu al ĉiu lian posedaĵon, kiel al la plinombraj, tiel al la malplinombraj.
 
 57 Kaj jen estas la kalkulitoj de Levi laŭ iliaj familioj: de Gerŝon,
 
@@ -11380,9 +10848,7 @@ Tirca; 2 kaj ili stariĝis antaŭ Moseo kaj antaŭ la pastro Eleazar kaj
 
 antaŭ la estroj kaj la tuta komunumo ĉe la pordo de la tabernaklo
 
-de kunveno, kaj diris: 3 Nia patro mortis en la dezerto, kaj li ne estis inter la anaro, kiu ribelis kontraŭ la Eternulo en la anaro de Ko-
-
-ra˛; sed pro sia peko li mortis, kaj filojn li ne havis. 4 Kial malaperu la nomo de nia patro el inter la familio, ĉar li ne havis filon? Do-
+de kunveno, kaj diris: 3 Nia patro mortis en la dezerto, kaj li ne estis inter la anaro, kiu ribelis kontraŭ la Eternulo en la anaro de Kora˛; sed pro sia peko li mortis, kaj filojn li ne havis. 4 Kial malaperu la nomo de nia patro el inter la familio, ĉar li ne havis filon? Do-
 
 nu al ni posedaĵon inter la fratoj de nia patro. 5 Kaj Moseo prezentis
 
@@ -11408,16 +10874,12 @@ kaj kiu elkondukadus ilin kaj kiu enkondukadus ilin, por ke ne estu
 
 la komunumo de la Eternulo kiel ŝafoj, kiuj ne havas paŝtiston.
 
-Kaj la Eternulo diris al Moseo: Prenu al vi Josuon, filon de Nun, viron, kiu havas en si spiriton, kaj metu vian manon sur lin; 19 kaj sta-
-
-rigu lin antaŭ Eleazar, la pastro, kaj antaŭ la tuta komunumo, kaj
+Kaj la Eternulo diris al Moseo: Prenu al vi Josuon, filon de Nun, viron, kiu havas en si spiriton, kaj metu vian manon sur lin; 19 kaj starigu lin antaŭ Eleazar, la pastro, kaj antaŭ la tuta komunumo, kaj
 
 
 donu al li instrukciojn antaŭ iliaj okuloj; 20 kaj metu sur lin parton
 
-de via majesto, por ke aŭskultu lin la tuta komunumo de la Izraelidoj. 21 Kaj li staru antaŭ la pastro Eleazar kaj demandu lin pri dec-
-
-ido per la signoj de lumo antaŭ la Eternulo; laŭ lia vorto devas eliri kaj laŭ lia vorto devas eniri li kaj ĉiuj Izraelidoj kun li kaj la tuta komunumo. 22 Kaj Moseo faris, kiel ordonis al li la Eternulo; kaj li
+de via majesto, por ke aŭskultu lin la tuta komunumo de la Izraelidoj. 21 Kaj li staru antaŭ la pastro Eleazar kaj demandu lin pri decido per la signoj de lumo antaŭ la Eternulo; laŭ lia vorto devas eliri kaj laŭ lia vorto devas eniri li kaj ĉiuj Izraelidoj kun li kaj la tuta komunumo. 22 Kaj Moseo faris, kiel ordonis al li la Eternulo; kaj li
 
 prenis Josuon kaj starigis lin antaŭ la pastro Eleazar kaj antaŭ la
 
@@ -11486,9 +10948,7 @@ fajroferon, bruloferon al la Eternulo: du bovidojn kaj unu virŝafon
 
 kaj sep jaraĝajn ŝafidojn; sendifektaj ili estu ĉe vi; 20 kaj kiel ilian farunoferon alportu delikatan farunon, miksitan kun oleo, tri dekonojn por bovido kaj du dekonojn por la virŝafo; 21 po unu dekono
 
-alportu por ĉiu el la sep ŝafidoj; 22 kaj unu virkapron, por pekliberigi vin. 23 Krom la matena brulofero, kiu estas konstanta brulofe-
-
-ro, alportu tion. 24 Tiel faru en ĉiu el la sep tagoj; tio estas manĝaĵo, fajrofero, agrabla odoraĵo al la Eternulo; krom la konstanta brulofero oni tion alportu kune kun ĝia verŝofero. 25 Kaj en la sepa tago
+alportu por ĉiu el la sep ŝafidoj; 22 kaj unu virkapron, por pekliberigi vin. 23 Krom la matena brulofero, kiu estas konstanta brulofero, alportu tion. 24 Tiel faru en ĉiu el la sep tagoj; tio estas manĝaĵo, fajrofero, agrabla odoraĵo al la Eternulo; krom la konstanta brulofero oni tion alportu kune kun ĝia verŝofero. 25 Kaj en la sepa tago
 
 estu ĉe vi sankta kunveno; faru nenian servan laboron.
 
@@ -11503,9 +10963,7 @@ jaraĝajn ŝafidojn; 28 kaj kiel ilian farunoferon delikatan farunon,
 
 miskitan kun oleo, tri dekonojn por ĉiu bovido, du dekonojn por la
 
-unu virŝafo; 29 po unu dekono por ĉiu el la sep ŝafidoj; 30 unu virkapron, por pekliberigi vin. 31 Krom la konstanta brulofero kaj ĝia verŝ-
-
-ofero alportu tion; sendifektaj ili estu ĉe vi kaj kun siaj verŝoferoj.
+unu virŝafo; 29 po unu dekono por ĉiu el la sep ŝafidoj; 30 unu virkapron, por pekliberigi vin. 31 Krom la konstanta brulofero kaj ĝia verŝofero alportu tion; sendifektaj ili estu ĉe vi kaj kun siaj verŝoferoj.
 
 ĉapitro
 
@@ -11519,9 +10977,7 @@ Eternulo: unu bovidon, unu virŝafon, sep jaraĝajn ŝafidojn sendifektajn; 3 ka
 
 oleo, tri dekonojn por la bovido, du dekonojn por la virŝafo; 4 kaj
 
-po unu dekono por ĉiu el la sep ŝafidoj; 5 kaj unu virkapron, kiel pekoferon, por pekliberigi vin; 6 krom la monata brulofero kaj ĝia fa-
-
-runofero kaj la konstanta brulofero kaj ĝia farunofero; kaj iliajn
+po unu dekono por ĉiu el la sep ŝafidoj; 5 kaj unu virkapron, kiel pekoferon, por pekliberigi vin; 6 krom la monata brulofero kaj ĝia farunofero kaj la konstanta brulofero kaj ĝia farunofero; kaj iliajn
 
 verŝoferojn laŭ ilia regularo; kiel agrablan odoraĵon, fajroferon al la Eternulo.
 
@@ -11550,27 +11006,19 @@ el la dek kvar ŝafidoj; 16 kaj unu virkapron, kiel pekoferon, krom la
 
 konstanta brulofero, ĝia farunofero, kaj ĝia verŝofero.
 
-17 Kaj en la dua tago: dek du bovidojn, du virŝafojn, dek kvar jaraĝajn ŝafidojn sendifektajn; 18 kaj ilian farunoferon kaj iliajn verŝo-
-
-ferojn por la bovidoj, por la virŝafoj, kaj por la ŝafidoj, laŭ ilia nombro, laŭ la regularo; 19 kaj unu virkapron, kiel pekoferon, krom la
+17 Kaj en la dua tago: dek du bovidojn, du virŝafojn, dek kvar jaraĝajn ŝafidojn sendifektajn; 18 kaj ilian farunoferon kaj iliajn verŝoferojn por la bovidoj, por la virŝafoj, kaj por la ŝafidoj, laŭ ilia nombro, laŭ la regularo; 19 kaj unu virkapron, kiel pekoferon, krom la
 
 konstanta brulofero kaj ĝia farunofero kaj iliaj verŝoferoj.
 
 20 Kaj en la tria tago: dek unu bovidojn, du virŝafojn, dek kvar
 
-jaraĝajn ŝafidojn sendifektajn; 21 kaj ilian farunoferon kaj iliajn verŝoferojn por la bovidoj, por la virŝafoj, kaj por la ŝafidoj, laŭ ilia nombro, laŭ la regularo; 22 kaj unu virkapron pekoferan, krom la kon-
+jaraĝajn ŝafidojn sendifektajn; 21 kaj ilian farunoferon kaj iliajn verŝoferojn por la bovidoj, por la virŝafoj, kaj por la ŝafidoj, laŭ ilia nombro, laŭ la regularo; 22 kaj unu virkapron pekoferan, krom la konstanta brulofero kaj ĝia farunofero kaj ĝia verŝofero.
 
-stanta brulofero kaj ĝia farunofero kaj ĝia verŝofero.
-
-23 Kaj en la kvara tago: dek bovidojn, du virŝafojn, dek kvar jaraĝajn ŝafidojn sendifektajn; 24 ilian farunoferon kaj iliajn verŝofe-
-
-rojn por la bovidoj, por la virŝafoj, kaj por la ŝafidoj, laŭ ilia nombro, laŭ la regularo; 25 kaj unu virkapron pekoferan, krom la kon-
+23 Kaj en la kvara tago: dek bovidojn, du virŝafojn, dek kvar jaraĝajn ŝafidojn sendifektajn; 24 ilian farunoferon kaj iliajn verŝoferojn por la bovidoj, por la virŝafoj, kaj por la ŝafidoj, laŭ ilia nombro, laŭ la regularo; 25 kaj unu virkapron pekoferan, krom la kon-
 
 stanta brulofero, ĝia farunofero, kaj ĝia verŝofero.
 
-26 Kaj en la kvina tago: naŭ bovidojn, du virŝafojn, dek kvar jaraĝajn ŝafidojn sendifektajn; 27 kaj ilian farunoferon kaj iliajn verŝo-
-
-ferojn por la bovidoj, por la virŝafoj, kaj por la ŝafidoj, laŭ ilia nombro, laŭ la regularo; 28 kaj unu virkapron pekoferan, krom la konstanta brulofero kaj ĝia farunofero kaj ĝia verŝofero.
+26 Kaj en la kvina tago: naŭ bovidojn, du virŝafojn, dek kvar jaraĝajn ŝafidojn sendifektajn; 27 kaj ilian farunoferon kaj iliajn verŝoferojn por la bovidoj, por la virŝafoj, kaj por la ŝafidoj, laŭ ilia nombro, laŭ la regularo; 28 kaj unu virkapron pekoferan, krom la konstanta brulofero kaj ĝia farunofero kaj ĝia verŝofero.
 
 29 Kaj en la sesa tago: ok bovidojn, du virŝafojn, dek kvar jaraĝajn
 
@@ -11581,21 +11029,15 @@ por la bovidoj, por la virŝafoj, kaj por la ŝafidoj, laŭ ilia nombro, laŭ
 
 la regularo; 31 kaj unu virkapron pekoferan, krom la konstanta brulofero, ĝia farunofero, kaj ĝia verŝofero.
 
-32 Kaj en la sepa tago: sep bovidojn, du virŝafojn, dek kvar jaraĝajn ŝafidojn sendifektajn; 33 kaj ilian farunoferon kaj iliajn verŝo-
+32 Kaj en la sepa tago: sep bovidojn, du virŝafojn, dek kvar jaraĝajn ŝafidojn sendifektajn; 33 kaj ilian farunoferon kaj iliajn verŝoferojn por la bovidoj, por la virŝafoj, kaj por la ŝafidoj, laŭ ilia nombro, laŭ la regularo; 34 kaj unu virkapron pekoferan, krom la konstanta brulofero, ĝia farunofero, kaj ĝia verŝofero.
 
-ferojn por la bovidoj, por la virŝafoj, kaj por la ŝafidoj, laŭ ilia nombro, laŭ la regularo; 34 kaj unu virkapron pekoferan, krom la konstanta brulofero, ĝia farunofero, kaj ĝia verŝofero.
-
-35 Kaj en la oka tago estu ĉe vi sankta kunveno; faru nenian servan laboron; 36 kaj alportu bruloferon, fajroferon, agrablan odo-
-
-raĵon al la Eternulo; unu bovidon, unu virŝafon, sep jaraĝajn ŝafidojn sendifektajn; 37 ilian farunoferon kaj iliajn verŝoferojn por la
+35 Kaj en la oka tago estu ĉe vi sankta kunveno; faru nenian servan laboron; 36 kaj alportu bruloferon, fajroferon, agrablan odoraĵon al la Eternulo; unu bovidon, unu virŝafon, sep jaraĝajn ŝafidojn sendifektajn; 37 ilian farunoferon kaj iliajn verŝoferojn por la
 
 bovido, por la virŝafo, kaj por la ŝafidoj, laŭ ilia nombro, laŭ la regularo; 38 kaj unu virkapron pekoferan, krom la konstanta brulofero
 
 kaj ĝia farunofero kaj ĝia verŝofero.
 
-39 Tion faru al la Eternulo en viaj festoj, krom viaj sanktaj promesitaĵoj kaj viaj propravolaj donacoj, viaj bruloferoj kaj viaj faru-
-
-noferoj kaj viaj verŝoferoj kaj viaj pacoferoj. 40 Kaj Moseo raportis
+39 Tion faru al la Eternulo en viaj festoj, krom viaj sanktaj promesitaĵoj kaj viaj propravolaj donacoj, viaj bruloferoj kaj viaj farunoferoj kaj viaj verŝoferoj kaj viaj pacoferoj. 40 Kaj Moseo raportis
 
 al la Izraelidoj konforme al ĉio, kion la Eternulo ordonis al Moseo.
 
@@ -11727,9 +11169,7 @@ apartigis Moseo de la viroj, kiuj militis 43 (kaj la duono, apartenanta al la ko
 
 da homoj dek ses mil)— 47 Kaj Moseo prenis el la duono, apartenanta al la Izraelidoj, unu prenitaĵon el kvindek, kiel el la homoj, tiel
 
-ankaŭ el la brutoj, kaj li donis ilin al la Levidoj, kiuj plenumas oficojn en la tabernaklo de la Eternulo, kiel la Eternulo ordonis al Mo-
-
-seo. 48 Kaj aliris al Moseo la estroj de la miloj da militistoj, la milestroj kaj la centestroj; 49 kaj ili diris al Moseo: Viaj servantoj kalkulis la militistojn, kiuj estis komisiitaj al ni, kaj mankas el ili neniu; 50 tial ni alportas oferon al la Eternulo, kion ĉiu el ni trovis, orajn vazojn, ĉenetojn, braceletojn, ringojn, orelornamojn, kaj kolringojn,
+ankaŭ el la brutoj, kaj li donis ilin al la Levidoj, kiuj plenumas oficojn en la tabernaklo de la Eternulo, kiel la Eternulo ordonis al Moseo. 48 Kaj aliris al Moseo la estroj de la miloj da militistoj, la milestroj kaj la centestroj; 49 kaj ili diris al Moseo: Viaj servantoj kalkulis la militistojn, kiuj estis komisiitaj al ni, kaj mankas el ili neniu; 50 tial ni alportas oferon al la Eternulo, kion ĉiu el ni trovis, orajn vazojn, ĉenetojn, braceletojn, ringojn, orelornamojn, kaj kolringojn,
 
 por pekliberigi niajn animojn antaŭ la Eternulo. 51 Kaj Moseo kaj la
 
@@ -11768,10 +11208,7 @@ kontraŭ Izrael, kaj Li igis ilin vagadi en la dezerto dum kvardek jaroj, ĝis m
 
 la Eternulo. 14 Kaj jen vi leviĝis anstataŭ viaj patroj, nova generacio da pekuloj, por ankoraŭ plifortigi la flaman koleron de la Eternulo kontraŭ Izrael. 15 Se vi deturniĝos de Li, tiam Li denove restigos
 
-ilin en la dezerto; kaj vi pereigos tiun tutan popolon. 16 Kaj ili aliris al li, kaj diris: Baraĵojn por ŝafoj ni konstruos ĉi tie por niaj brutaroj kaj urbojn por niaj infanoj; 17 sed ni mem rapidos armitaj an-
-
-
-taŭ la Izraelidoj, ĝis ni alkondukos ilin al iliaj lokoj; kaj niaj infanoj loĝos en la fortikigitaj urboj pro la loĝantoj de la lando. 18 Ni ne
+ilin en la dezerto; kaj vi pereigos tiun tutan popolon. 16 Kaj ili aliris al li, kaj diris: Baraĵojn por ŝafoj ni konstruos ĉi tie por niaj brutaroj kaj urbojn por niaj infanoj; 17 sed ni mem rapidos armitaj antaŭ la Izraelidoj, ĝis ni alkondukos ilin al iliaj lokoj; kaj niaj infanoj loĝos en la fortikigitaj urboj pro la loĝantoj de la lando. 18 Ni ne
 
 revenos al niaj domoj, ĝis la Izraelidoj ekposedos ĉiu sian posedaĵon. 19 Ni ne prenos kun ili posedaĵon transe de Jordan kaj plue;
 
@@ -11874,9 +11311,7 @@ Hagidgad kaj haltis tendare en Jotbata. 34 Kaj ili eliris el Jotbata kaj haltis 
 la dezerto Cin (tio estas Kadeŝ). 37 Kaj ili eliris el Kadeŝ, kaj haltis tendare ĉe la monto Hor, ĉe la rando de la lando de Edom. 38 Kaj la
 
 
-pastro Aaron supreniris sur la monton Hor laŭ la ordono de la Eternulo, kaj mortis tie en la jaro kvardeka post la eliro de la Izraelidoj el la lando Egipta, en la kvina monato, en la unua tago de la monato. 39 Kaj Aaron havis la aĝon de cent dudek tri jaroj, kiam li mor-
-
-tis sur la monto Hor. 40 Kaj la Kanaanido, la reĝo de Arad, kiu loĝis
+pastro Aaron supreniris sur la monton Hor laŭ la ordono de la Eternulo, kaj mortis tie en la jaro kvardeka post la eliro de la Izraelidoj el la lando Egipta, en la kvina monato, en la unua tago de la monato. 39 Kaj Aaron havis la aĝon de cent dudek tri jaroj, kiam li mortis sur la monto Hor. 40 Kaj la Kanaanido, la reĝo de Arad, kiu loĝis
 
 en la sudo de la lando Kanaana, aŭdis, ke venas la Izraelidoj. 41 Kaj
 
@@ -11888,9 +11323,7 @@ tendare en Ije-Abarim, ĉe la limo de Moab. 45 Kaj ili eliris el Ije-
 
 Abarim kaj haltis tendare en Dibon-Gad. 46 Kaj ili eliris el Dibon-
 
-Gad kaj haltis tendare en Almon-Diblataim. 47 Kaj ili eliris el Almon-Diblataim, kaj haltis tendare ĉe la montoj Abarim, antaŭ Ne-
-
-bo. 48 Kaj ili foriris de la montoj Abarim, kaj haltis tendare en la
+Gad kaj haltis tendare en Almon-Diblataim. 47 Kaj ili eliris el Almon-Diblataim, kaj haltis tendare ĉe la montoj Abarim, antaŭ Nebo. 48 Kaj ili foriris de la montoj Abarim, kaj haltis tendare en la
 
 stepoj de Moab, ĉe la Jerią Jordan. 49 Kaj ili aranĝis sian tendaron
 
@@ -11925,9 +11358,7 @@ vi al la altaĵo Akrabim kaj iros tra Cin, kaj ĝiaj elstaraĵoj iros suden
 
 ĝis Kadeŝ-Barnea kaj atingos ĝis ˘acar-Adar kaj pasos tra Acmon;
 
-5 kaj de Acmon la limo turniĝos al la Egipta torento, kaj ĝiaj elstaraĵoj estos ĝis la maro. 6 Kaj por okcidenta limo estu por vi la Gran-
-
-da Maro kiel limo; tio estos por vi la limo okcidenta. 7 Kaj tia estu
+5 kaj de Acmon la limo turniĝos al la Egipta torento, kaj ĝiaj elstaraĵoj estos ĝis la maro. 6 Kaj por okcidenta limo estu por vi la Granda Maro kiel limo; tio estos por vi la limo okcidenta. 7 Kaj tia estu
 
 por vi la limo norda: de la Granda Maro vi tiros ĝin al vi ĝis la monto Hor; 8 de la monto Hor tiru ĝin ĝis ˘amat, kaj la elstaraĵoj de la
 
@@ -11941,9 +11372,7 @@ bordon de la maro Kineret oriente; 12 kaj pluen la limo iros ĝis Jordan, kaj ĝ
 
 ĝiaj limoj ĉirkaŭe. 13 Kaj Moseo ordonis al la Izraelidoj, dirante: Tio estas la lando, kiun vi dividos inter vi per loto kaj kiun la Eternulo
 
-ordonis doni al naŭ triboj kaj al duontribo; 14 ĉar la tribo de la Rubenidoj laŭ iliaj patrodomoj, kaj la tribo de la Gadidoj laŭ iliaj pa-
-
-trodomoj, kaj duono de la tribo de la Manaseidoj prenis sian parton; 15 la du triboj kaj la duontribo prenis sian parton transe de la
+ordonis doni al naŭ triboj kaj al duontribo; 14 ĉar la tribo de la Rubenidoj laŭ iliaj patrodomoj, kaj la tribo de la Gadidoj laŭ iliaj patrodomoj, kaj duono de la tribo de la Manaseidoj prenis sian parton; 15 la du triboj kaj la duontribo prenis sian parton transe de la
 
 Jerią Jordan, oriente, sur la flanko de sunleviĝo.
 
@@ -11960,9 +11389,7 @@ posedaĵojn al la Izraelidoj en la lando Kanaana.
 
 ĉapitro
 
-1 Kaj la Eternulo ekparolis al Moseo en la stepoj de Moab ĉe la Jerią Jordan, dirante: 2 Ordonu al la Izraelidoj, ke ili donu al la Levi-
-
-doj el siaj posedaĵoj urbojn por loĝi; ankaŭ la kampojn ĉirkaŭ tiuj
+1 Kaj la Eternulo ekparolis al Moseo en la stepoj de Moab ĉe la Jerią Jordan, dirante: 2 Ordonu al la Izraelidoj, ke ili donu al la Levidoj el siaj posedaĵoj urbojn por loĝi; ankaŭ la kampojn ĉirkaŭ tiuj
 
 urboj donu al la Levidoj. 3 Kaj la urboj estos por ili por loĝi, kaj la kampoj estos por iliaj brutoj kaj por ilia havo kaj por ĉiuj iliaj bezonoj de la vivo. 4 Kaj la kampoj de tiuj urboj, kiujn vi donos al la
 
@@ -11983,9 +11410,7 @@ el la posedaĵoj de la Izraelidoj, de la plimultaj prenu pli multe kaj
 
 de la malplimultaj prenu malpli multe; ĉiu konforme al sia posedaĵo, kiun li ricevos, devas doni el siaj urboj al la Levidoj.
 
-9 Kaj la Eternulo ekparolis al Moseo, dirante: 10 Parolu al la Izraelidoj, kaj diru al ili: Kiam vi transiros Jordanon en la landon Kana-
-
-anan, 11 tiam elektu al vi urbojn, kiuj estu ĉe vi urboj de rifuĝo, kien povas forkuri mortiginto, kiu mortigis homon senintence. 12 Kaj tiuj
+9 Kaj la Eternulo ekparolis al Moseo, dirante: 10 Parolu al la Izraelidoj, kaj diru al ili: Kiam vi transiros Jordanon en la landon Kanaanan, 11 tiam elektu al vi urbojn, kiuj estu ĉe vi urboj de rifuĝo, kien povas forkuri mortiginto, kiu mortigis homon senintence. 12 Kaj tiuj
 
 urboj estos ĉe vi rifuĝejo kontraŭ venĝanto, por ke ne mortu la mortiginto, antaŭ ol li staros antaŭ la komunumo por juĝo. 13 Kaj el la
 
@@ -12090,9 +11515,7 @@ ordonis al li por ili. 4 Post kiam li venkobatis Si˛onon, la reĝon de
 
 la Amoridoj, kiu loĝis en ˘eŝbon, kaj Ogon, la reĝon de Baŝan, kiu
 
-loĝis en Aŝtarot kaj en Edrei; 5 transe de Jordan, en la lando de Moab, Moseo komencis klarigi ĉi tiun instruon, kaj diris: 6 La Eternu-
-
-lo, nia Dio, diris al ni sur ˘oreb jene: Sufiĉe vi loĝis sur ĉi tiu monto; 7 turniĝu kaj elmoviĝu, kaj iru sur la monton de la Amoridoj kaj al
+loĝis en Aŝtarot kaj en Edrei; 5 transe de Jordan, en la lando de Moab, Moseo komencis klarigi ĉi tiun instruon, kaj diris: 6 La Eternulo, nia Dio, diris al ni sur ˘oreb jene: Sufiĉe vi loĝis sur ĉi tiu monto; 7 turniĝu kaj elmoviĝu, kaj iru sur la monton de la Amoridoj kaj al
 
 ĉiuj iliaj najbaroj en la stepo, sur la monto kaj en la valo kaj en la
 
@@ -12115,9 +11538,7 @@ ilin, kiel viajn estrojn. 14 Kaj vi respondis al mi kaj diris: Bona estas la afe
 
 fremdulo. 17 Ne distingu vizaĝojn ĉe la juĝo; malgrandan kaj grandan egale aŭskultu; timu neniun, ĉar la juĝo estas afero de Dio; kaj
 
-aferon, kiu estos malfacila por vi, venigu al mi, kaj mi ĝin aŭskultos. 18 Kaj mi donis al vi ordonon en tiu tempo pri ĉio, kion vi de-
-
-vas fari.
+aferon, kiu estos malfacila por vi, venigu al mi, kaj mi ĝin aŭskultos. 18 Kaj mi donis al vi ordonon en tiu tempo pri ĉio, kion vi devas fari.
 
 19 Kaj ni foriris de ˘oreb, kaj trairis tiun tutan grandan kaj teruran dezerton, kiun vi vidis, sur la vojo al la monto de la Amoridoj,
 
@@ -12160,9 +11581,7 @@ al Izrael kiel posedaĵon. 39 Kaj viaj infanoj, pri kiuj vi diris, ke ili fariĝ
 
 nek malbonon, ili venos tien, kaj al ili Mi donos ĝin, kaj ili ekposedos ĝin. 40 Sed vi turniĝu, kaj iru en la dezerton en la direkto al la
 
-Ruĝa Maro. 41 Kaj vi respondis kaj diris al mi: Ni pekis antaŭ la Eternulo; ni iros kaj batalos, konforme al ĉio, kion ordonis al ni la Eter-
-
-nulo, nia Dio; kaj ĉiu el vi zonis sin per siaj bataliloj, kaj vi pretigis vin, por iri sur la monton. 42 Sed la Eternulo diris al mi: Diru al ili: Ne iru kaj ne batalu, ĉar Mi ne estas inter vi; por ke vi ne estu frapitaj de viaj malamikoj. 43 Kaj mi diris al vi, sed vi ne aŭskultis; kaj vi malobeis la vortojn de la Eternulo, kaj vi estis malhumilaj kaj iris sur la monton. 44 Tiam eliris kontraŭ vin la Amoridoj, kiuj loĝis sur
+Ruĝa Maro. 41 Kaj vi respondis kaj diris al mi: Ni pekis antaŭ la Eternulo; ni iros kaj batalos, konforme al ĉio, kion ordonis al ni la Eternulo, nia Dio; kaj ĉiu el vi zonis sin per siaj bataliloj, kaj vi pretigis vin, por iri sur la monton. 42 Sed la Eternulo diris al mi: Diru al ili: Ne iru kaj ne batalu, ĉar Mi ne estas inter vi; por ke vi ne estu frapitaj de viaj malamikoj. 43 Kaj mi diris al vi, sed vi ne aŭskultis; kaj vi malobeis la vortojn de la Eternulo, kaj vi estis malhumilaj kaj iris sur la monton. 44 Tiam eliris kontraŭ vin la Amoridoj, kiuj loĝis sur
 
 
 tiu monto, kaj ili pelis vin tiel, kiel faras la abeloj, kaj batis vin sur Seir ĝis ˘orma. 45 Kaj vi revenis kaj ploris antaŭ la Eternulo; sed la
@@ -12199,9 +11618,7 @@ vi. 8 Kaj ni preteriris flanke de niaj fratoj la Esavidoj, kiuj loĝas sur Seir,
 
 Kaj ni turnis nin kaj iris laŭ la vojo al la dezerto de Moab. 9 Kaj
 
-la Eternulo diris al mi: Ne faru malamikaĵon al Moab kaj ne komencu militon kontraŭ ili, ĉar Mi ne donos al vi heredaĵon el ilia lan-
-
-do; ĉar al la filoj de Lot mi donis Aron kiel heredan posedaĵon. (10
+la Eternulo diris al mi: Ne faru malamikaĵon al Moab kaj ne komencu militon kontraŭ ili, ĉar Mi ne donos al vi heredaĵon el ilia lando; ĉar al la filoj de Lot mi donis Aron kiel heredan posedaĵon. (10
 
 La Emidoj antaŭe loĝis tie, popolo granda kaj grandnombra, kaj altkreska kiel la Anakidoj. 11 Ankaŭ ilin oni kalkulis inter la Rafaidoj,
 
@@ -12234,9 +11651,7 @@ famon pri vi, ektremos kaj ektimos antaŭ vi.
 
 26 Kaj mi sendis senditojn el la dezerto Kedemot al Si˛on, la reĝo
 
-de ˘eŝbon, kun vortoj de paco, dirante: 27 Mi dezirus iri tra via lando; mi iros nur laŭ la vojo, mi ne forflankiĝos dekstren nek mal-
-
-dekstren; 28 manĝaĵon vendu al mi pro mono, kaj mi manĝos, kaj
+de ˘eŝbon, kun vortoj de paco, dirante: 27 Mi dezirus iri tra via lando; mi iros nur laŭ la vojo, mi ne forflankiĝos dekstren nek maldekstren; 28 manĝaĵon vendu al mi pro mono, kaj mi manĝos, kaj
 
 
 akvon donu al mi pro mono, kaj mi trs: nur per miaj piedoj mi
@@ -12247,9 +11662,7 @@ kiun la Eternulo, nia Dio, donas al ni. 30 Sed ne volis Si˛on, la reĝo
 
 de ˘eŝbon, tralasi nin, ĉar la Eternulo, via Dio, obstinigis lian spiriton kaj malcedemigis lian koron, por transdoni lin en vian manon,
 
-kiel nun. 31 Kaj la Eternulo diris al mi: Rigardu, Mi komencas transdoni al vi Si˛onon kaj lian landon; komencu posedpreni lian lan-
-
-don. 32 Kaj Si˛on eliris kontraŭ nin, li kaj lia tuta popolo, por batalo apud Jahac. 33 Kaj transdonis lin la Eternulo, nia Dio, al ni, kaj ni
+kiel nun. 31 Kaj la Eternulo diris al mi: Rigardu, Mi komencas transdoni al vi Si˛onon kaj lian landon; komencu posedpreni lian landon. 32 Kaj Si˛on eliris kontraŭ nin, li kaj lia tuta popolo, por batalo apud Jahac. 33 Kaj transdonis lin la Eternulo, nia Dio, al ni, kaj ni
 
 venkobatis lin kaj liajn filojn kaj lian tutan popolon. 34 Kaj ni militakiris en tiu tempo ĉiujn liajn urbojn, kaj ni ekstermis en ĉiu urbo
 
@@ -12313,21 +11726,15 @@ via Dio, donis al vi ĉi tiun landon, por ke vi posedu ĝin; armitaj iru
 
 antaŭ viaj fratoj la Izraelidoj, ĉiuj militkapablaj. 19 Nur viaj edzinoj kaj viaj infanoj kaj viaj brutaroj—mi scias, ke vi havas grandnombrajn brutarojn—restu en viaj urboj, kiujn mi donis al vi; 20 ĝis la
 
-Eternulo donos ripozon al viaj fratoj, kiel al vi, kaj ili ankaŭ ekposedos la landon, kiun la Eternulo, via Dio, donas al ili transe de Jor-
-
-dan; tiam vi reiros ĉiu al sia posedaĵo, kiun mi donis al vi. 21 Kaj al Josuo mi ordonis en tiu tempo, dirante: Viaj okuloj vidis ĉion, kion
+Eternulo donos ripozon al viaj fratoj, kiel al vi, kaj ili ankaŭ ekposedos la landon, kiun la Eternulo, via Dio, donas al ili transe de Jordan; tiam vi reiros ĉiu al sia posedaĵo, kiun mi donis al vi. 21 Kaj al Josuo mi ordonis en tiu tempo, dirante: Viaj okuloj vidis ĉion, kion
 
 la Eternulo, via Dio, faris al tiuj du reĝoj; tiel la Eternulo faros al ĉiuj regnoj, kiujn vi trairos. 22 Ne timu ilin; ĉar la Eternulo, via Dio, batalas por vi.
 
-23 Kaj mi preĝis al la Eternulo en tiu tempo, dirante: 24 Mia Sinjoro, ho Eternulo! Vi komencis montradi al Via servanto Vian gran-
-
-decon kaj Vian fortan manon; ĉar kie estas dio en la ĉielo aŭ sur la
+23 Kaj mi preĝis al la Eternulo en tiu tempo, dirante: 24 Mia Sinjoro, ho Eternulo! Vi komencis montradi al Via servanto Vian grandecon kaj Vian fortan manon; ĉar kie estas dio en la ĉielo aŭ sur la
 
 tero, kiu povus fari simile al Viaj faroj kaj al Via potenco? 25 Mi dezirus transiri kaj vidi tiun bonan landon, kiu estas transe de Jordan,
 
-tiun belan monton kaj Lebanonon. 26 Sed la Eternulo ekkoleris kontraŭ mi pro vi kaj ne aŭskultis min; kaj la Eternulo diris al mi: Su-
-
-fiĉe, ne parolu al Mi plu pri tio. 27 Supreniru sur la supron de Pisga, kaj direktu viajn okulojn al okcidento kaj al nordo kaj al sudo kaj al oriento kaj rigardu per viaj okuloj; ĉar vi ne transiros ĉi tiun Jordanon. 28 Kaj donu instrukciojn al Josuo kaj fortigu kaj kuraĝigu lin,
+tiun belan monton kaj Lebanonon. 26 Sed la Eternulo ekkoleris kontraŭ mi pro vi kaj ne aŭskultis min; kaj la Eternulo diris al mi: Sufiĉe, ne parolu al Mi plu pri tio. 27 Supreniru sur la supron de Pisga, kaj direktu viajn okulojn al okcidento kaj al nordo kaj al sudo kaj al oriento kaj rigardu per viaj okuloj; ĉar vi ne transiros ĉi tiun Jordanon. 28 Kaj donu instrukciojn al Josuo kaj fortigu kaj kuraĝigu lin,
 
 ĉar li transiros antaŭ ĉi tiu popolo, kaj li posedigos al ili la landon, kiun vi vidos. 29 Kaj ni restis en la valo, kontraŭ Bet-Peor.
 
@@ -12340,9 +11747,7 @@ la landon, kiun la Eternulo, la Dio de viaj patroj, donas al vi. 2 Ne
 
 aldonu al tio, kion mi ordonas al vi, kaj ne deprenu de ĝi; sed observu la ordonojn de la Eternulo, via Dio, kiujn mi ordonas al vi.
 
-Viaj okuloj vidis, kion la Eternulo faris pro Baal-Peor; ĉar ĉiun homon, kiu sekvis Baal-Peoron, la Eternulo, via Dio, ekstermis el in-
-
-ter vi; 4 sed vi, kiuj restis aliĝintaj al la Eternulo, via Dio, vi ĉiuj vivas hodiaŭ. 5 Rigardu, mi instruis al vi leĝojn kaj regulojn, kiel ordonis al mi la Eternulo, mia Dio, ke vi agu tiel en la lando, en kiun
+Viaj okuloj vidis, kion la Eternulo faris pro Baal-Peor; ĉar ĉiun homon, kiu sekvis Baal-Peoron, la Eternulo, via Dio, ekstermis el inter vi; 4 sed vi, kiuj restis aliĝintaj al la Eternulo, via Dio, vi ĉiuj vivas hodiaŭ. 5 Rigardu, mi instruis al vi leĝojn kaj regulojn, kiel ordonis al mi la Eternulo, mia Dio, ke vi agu tiel en la lando, en kiun
 
 vi venas, por ekposedi ĝin. 6 Kaj observu kaj plenumu ilin; ĉar tio
 
@@ -12460,9 +11865,7 @@ faris tiun interligon, sed kun ni, kun ni, kiuj nun ĉi tie ĉiuj vivas.
 
 Vizaĝon kontraŭ vizaĝo la Eternulo parolis kun vi sur la monto el
 
-meze de la fajro; 5 mi tiam staris inter la Eternulo kaj vi, por transdiri al vi la vorton de la Eternulo, ĉar vi timis la fajron kaj ne sup-
-
-reniris sur la monton. Kaj Li diris:
+meze de la fajro; 5 mi tiam staris inter la Eternulo kaj vi, por transdiri al vi la vorton de la Eternulo, ĉar vi timis la fajron kaj ne supreniris sur la monton. Kaj Li diris:
 
 6 Mi estas la Eternulo, via Dio, kiu elkondukis vin el la lando
 
@@ -12570,9 +11973,7 @@ ilin sur la fostoj de via domo kaj sur viaj pordegoj.
 
 10 Kaj kiam la Eternulo, via Dio, venigos vin en la landon, pri kiu
 
-Li ĵuris al viaj patroj, al Abraham, al Isaak, kaj al Jakob, ke Li donos al vi grandajn kaj bonajn urbojn, kiujn vi ne konstruis, 11 kaj domojn plenajn de ĉia bonaĵo, kiujn vi ne plenigis, kaj putojn, elhakitajn en ŝtono, kiujn vi ne elhakis, vinberejojn kaj olivarbojn, ki-
-
-ujn vi ne plantis; kaj vi manĝos kaj estos sata: 12 tiam gardu vin, ke
+Li ĵuris al viaj patroj, al Abraham, al Isaak, kaj al Jakob, ke Li donos al vi grandajn kaj bonajn urbojn, kiujn vi ne konstruis, 11 kaj domojn plenajn de ĉia bonaĵo, kiujn vi ne plenigis, kaj putojn, elhakitajn en ŝtono, kiujn vi ne elhakis, vinberejojn kaj olivarbojn, kiujn vi ne plantis; kaj vi manĝos kaj estos sata: 12 tiam gardu vin, ke
 
 vi ne forgesu la Eternulon, kiu elkondukis vin el la lando Egipta, el
 
@@ -12627,9 +12028,7 @@ faru kun ili interligon kaj ne indulgu ilin. 3 Kaj ne boparenciĝu kun
 
 ili: vian filinon ne donu al ilia filo, kaj ilian filinon ne prenu por via filo; 4 ĉar ili forturnos viajn filojn de Mi, ke ili servu al aliaj dioj, kaj ekflamos kontraŭ vi la kolero de la Eternulo, kaj Li ekstermos vin
 
-rapide. 5 Sed tiele agu kun ili: iliajn altarojn detruu kaj iliajn statuojn rompu kaj iliajn sanktajn stangojn dishaku kaj iliajn idolojn for-
-
-bruligu per fajro. 6 ĉar popolo sankta vi estas al la Eternulo, via Dio; vin elektis la Eternulo, via Dio, ke vi estu Lia popolo propra el ĉiuj
+rapide. 5 Sed tiele agu kun ili: iliajn altarojn detruu kaj iliajn statuojn rompu kaj iliajn sanktajn stangojn dishaku kaj iliajn idolojn forbruligu per fajro. 6 ĉar popolo sankta vi estas al la Eternulo, via Dio; vin elektis la Eternulo, via Dio, ke vi estu Lia popolo propra el ĉiuj
 
 popoloj, kiuj estas sur la tero. 7 Ne pro tio, ke vi estas la plej grandnombra el ĉiuj popoloj, la Eternulo ekdeziris vin kaj elektis vin, ĉar
 
@@ -12661,10 +12060,7 @@ frukton de viaj bovinoj kaj la frukton de viaj ŝafinoj, sur la tero, pri kiu Li
 
 ne metos ilin sur vin, sed Li metos ilin sur ĉiujn viajn malamantojn.
 
-16 Kaj vi konsumos ĉiujn popolojn, kiujn la Eternulo, via Dio, transdonas al vi; ne indulgu ilin via okulo, kaj vi ne servu al iliaj dioj, ĉar tio estus falilo por vi. 17 Eble vi diros en via koro: Tiuj popoloj es-346
-
-
-tas pli grandnombraj ol mi, kiel mi povos forpeli ilin? 18 Ne timu
+16 Kaj vi konsumos ĉiujn popolojn, kiujn la Eternulo, via Dio, transdonas al vi; ne indulgu ilin via okulo, kaj vi ne servu al iliaj dioj, ĉar tio estus falilo por vi. 17 Eble vi diros en via koro: Tiuj popoloj estas pli grandnombraj ol mi, kiel mi povos forpeli ilin? 18 Ne timu
 
 ilin: memoru, kion faris la Eternulo, via Dio, al Faraono kaj al la tuta Egiptujo, 19 la grandajn provojn, kiujn vidis viaj okuloj, kaj la signojn kaj la miraklojn kaj la fortan manon kaj la etenditan brakon, per
 
@@ -12688,9 +12084,7 @@ kaj abomenu ĝin, ĉar ĝi estas anatemaĵo.
 
 ĉapitro
 
-1 ĉiujn ordonojn, kiujn mi ordonas al vi hodiaŭ, observu, por plenumi ilin, por ke vi vivu kaj multiĝu, kaj venu kaj ekposedu la lan-
-
-don, pri kiu la Eternulo ĵuris al viaj patroj. 2 Kaj memoru la tutan
+1 ĉiujn ordonojn, kiujn mi ordonas al vi hodiaŭ, observu, por plenumi ilin, por ke vi vivu kaj multiĝu, kaj venu kaj ekposedu la landon, pri kiu la Eternulo ĵuris al viaj patroj. 2 Kaj memoru la tutan
 
 vojon, laŭ kiu kondukis vin la Eternulo, via Dio, dum kvardek jaroj
 
@@ -12723,9 +12117,7 @@ kiam vi manĝos kaj satiĝos kaj konstruos bonajn domojn kaj enloĝiĝos, 13 kaj
 
 havos multe da arĝento kaj oro kaj via tuta havo grandiĝos, 14 tiam
 
-ne altiĝu via koro, kaj ne forgesu la Eternulon, vian Dion, kiu elkondukis vin el la lando Egipta, el la domo de sklaveco; 15 kaj kiu tra-
-
-kondukis vin tra la granda kaj terura dezerto, kie estis serpentoj, aspidoj kaj skorpioj kaj sekaj lokoj senakvaj; kaj kiu eligis por vi ak-
+ne altiĝu via koro, kaj ne forgesu la Eternulon, vian Dion, kiu elkondukis vin el la lando Egipta, el la domo de sklaveco; 15 kaj kiu trakondukis vin tra la granda kaj terura dezerto, kie estis serpentoj, aspidoj kaj skorpioj kaj sekaj lokoj senakvaj; kaj kiu eligis por vi ak-
 
 von el granita roko; 16 kaj kiu nutris vin en la dezerto per manao,
 
@@ -12758,9 +12150,7 @@ Anakidojn, kiujn vi konas, kaj pri kiuj vi aŭdis: Kiu povas kontraŭstari al la
 
 iras antaŭ vi, kiel fajro konsumanta; Li ekstermos ilin kaj Li submetos ilin antaŭ vi, kaj vi forpelos ilin kaj pereigos ilin rapide, kiel la Eternulo diris al vi. 4 Ne diru en via koro, kiam la Eternulo, via Dio, forpelos ilin de antaŭ vi: Pro mia virteco la Eternulo venigis min por
 
-ekposedi ĉi tiun landon; pro la malvirteco de ĉi tiuj popoloj la Eternulo forpelas ilin de antaŭ vi. 5 Ne pro via virteco kaj pro la hones-
-
-teco de via koro vi venas por ekposedi ilian landon; sed pro la malvirteco de ĉi tiuj popoloj la Eternulo, via Dio, forpelas ilin de antaŭ vi, kaj por plenumi tion, kion la Eternulo ĵuris al viaj patroj, al Abraham, al Isaak, kaj al Jakob. 6 Sciu do, ke ne pro via virteco la Eternulo, via Dio, donas al vi tiun bonan landon por ekposedi ĝin; ĉar
+ekposedi ĉi tiun landon; pro la malvirteco de ĉi tiuj popoloj la Eternulo forpelas ilin de antaŭ vi. 5 Ne pro via virteco kaj pro la honesteco de via koro vi venas por ekposedi ilian landon; sed pro la malvirteco de ĉi tiuj popoloj la Eternulo, via Dio, forpelas ilin de antaŭ vi, kaj por plenumi tion, kion la Eternulo ĵuris al viaj patroj, al Abraham, al Isaak, kaj al Jakob. 6 Sciu do, ke ne pro via virteco la Eternulo, via Dio, donas al vi tiun bonan landon por ekposedi ĝin; ĉar
 
 vi estas popolo malmolnuka. 7 Memoru, ne forgesu, kiel vi kolerigis la Eternulon, vian Dion, en la dezerto; de post la tago, en kiu vi
 
@@ -12775,9 +12165,7 @@ akvon mi ne trinkis: 10 tiam la Eternulo donis al mi la du ŝtonajn
 
 tabelojn skribitajn per la fingro de Dio, kaj sur ili estis ĉiuj vortoj, kiujn diris al vi la Eternulo sur la monto el meze de fajro en la tago
 
-de kunveno. 11 Kaj tio estis post la paso de kvardek tagoj kaj kvardek noktoj, ke la Eternulo donis al mi la du ŝtonajn tabelojn, la ta-
-
-belojn de la interligo. 12 Kaj la Eternulo diris al mi: Leviĝu, rapide
+de kunveno. 11 Kaj tio estis post la paso de kvardek tagoj kaj kvardek noktoj, ke la Eternulo donis al mi la du ŝtonajn tabelojn, la tabelojn de la interligo. 12 Kaj la Eternulo diris al mi: Leviĝu, rapide
 
 iru malsupren de ĉi tie, ĉar malmoraliĝis via popolo, kiun vi elkondukis el Egiptujo; rapide ili forflankiĝis de la vojo, kiun Mi ordonis
 
@@ -12802,9 +12190,7 @@ prenis kaj forbruligis ĝin per fajro kaj disbatis ĝin, disfrakasante tiel, ke 
 torenton, kiu defluas de la monto. 22 Ankaŭ en Tabera kaj en Masa
 
 
-kaj en Kibrot-Hataava vi kolerigis la Eternulon. 23 Kaj kiam la Eternulo sendis vin el Kadeŝ-Barnea, dirante: Iru kaj ekposedu la lan-
-
-don, kiun Mi donas al vi; tiam vi malobeis la vortojn de la Eternulo, via Dio, kaj vi ne kredis al Li kaj ne aŭskultis Lian voĉon. 24 Ma-
+kaj en Kibrot-Hataava vi kolerigis la Eternulon. 23 Kaj kiam la Eternulo sendis vin el Kadeŝ-Barnea, dirante: Iru kaj ekposedu la landon, kiun Mi donas al vi; tiam vi malobeis la vortojn de la Eternulo, via Dio, kaj vi ne kredis al Li kaj ne aŭskultis Lian voĉon. 24 Ma-
 
 lobeemaj vi estis kontraŭ la Eternulo de la tago, kiam mi ekkonis
 
@@ -12878,9 +12264,7 @@ donante al li panon kaj veston. 19 Amu do la fremdulon; ĉar fremduloj vi estis 
 
 al Li servu kaj al Li algluiĝu kaj per Lia nomo ĵuru. 21 Li estas via
 
-gloro, kaj Li estas via Dio, kiu faris por vi tiujn grandajn kaj timindajn aferojn, kiujn vidis viaj okuloj. 22 En la nombro de sepdek ani-
-
-moj viaj patroj foriris en Egiptujon, kaj nun la Eternulo, via Dio,
+gloro, kaj Li estas via Dio, kiu faris por vi tiujn grandajn kaj timindajn aferojn, kiujn vidis viaj okuloj. 22 En la nombro de sepdek animoj viaj patroj foriris en Egiptujon, kaj nun la Eternulo, via Dio,
 
 faris vin grandnombraj kiel la steloj de la ĉielo.
 
@@ -12929,9 +12313,7 @@ kaj en vian animon, kaj alligu ilin kiel signon al via mano, kaj ili estu kiel m
 
 vivo de viaj infanoj sur la tero, pri kiu la Eternulo ĵuris al viaj patroj, ke Li donos ĝin al ili, kiel longe estas la ĉielo super la tero. 22 Se vi observos ĉiujn ĉi tiujn ordonojn, kiujn mi ordonas al vi plenumi,
 
-amante la Eternulon, vian Dion, irante laŭ ĉiuj Liaj vojoj, kaj algluiĝante al Li: 23 tiam la Eternulo forpelos de antaŭ vi ĉiujn tiujn po-
-
-polojn, kaj vi ekposedos popolojn pli grandajn kaj pli fortajn ol vi.
+amante la Eternulon, vian Dion, irante laŭ ĉiuj Liaj vojoj, kaj algluiĝante al Li: 23 tiam la Eternulo forpelos de antaŭ vi ĉiujn tiujn popolojn, kaj vi ekposedos popolojn pli grandajn kaj pli fortajn ol vi.
 
 24 ĉiu loko, sur kiu ekpaŝos via piedo, fariĝos via; de la dezerto kaj
 
@@ -12943,23 +12325,17 @@ diris al vi.
 
 26 Rigardu, mi proponas al vi hodiaŭ benon kaj malbenon: 27 benon, se vi aŭskultos la ordonojn de la Eternulo, via Dio, kiujn mi
 
-ordonas al vi hodiaŭ; 28 kaj malbenon, se vi ne aŭskultos la ordonojn de la Eternulo, via Dio, sed forflankiĝos de la vojo, kiun mi or-
-
-donas al vi hodiaŭ, kaj sekvos diojn aliajn, kiujn vi ne konas.
+ordonas al vi hodiaŭ; 28 kaj malbenon, se vi ne aŭskultos la ordonojn de la Eternulo, via Dio, sed forflankiĝos de la vojo, kiun mi ordonas al vi hodiaŭ, kaj sekvos diojn aliajn, kiujn vi ne konas.
 
 29 Kiam la Eternulo, via Dio, venigos vin en la landon, en kiun vi
 
-iras, por ekposedi ĝin, tiam vi esprimos la benon sur la monto Gerizim kaj la malbenon sur la monto Ebal; 30 ili estas transe de Jor-
-
-dan, malantaŭ la vojo al la okcidento, en la lando de la Kanaanidoj,
+iras, por ekposedi ĝin, tiam vi esprimos la benon sur la monto Gerizim kaj la malbenon sur la monto Ebal; 30 ili estas transe de Jordan, malantaŭ la vojo al la okcidento, en la lando de la Kanaanidoj,
 
 kiuj loĝas en la stepo, kontraŭ Gilgal, apud la kverko More. 31 ĉar
 
 vi transiras Jordanon, por veni ekposedi la landon, kiun la Eternulo,
 
-via Dio, donas al vi, kaj vi ekposedos ĝin kaj ekloĝos en ĝi. 32 Observu do, ke vi plenumu ĉiujn leĝojn kaj instrukciojn, kiujn mi do-
-
-nas al vi hodiaŭ.
+via Dio, donas al vi, kaj vi ekposedos ĝin kaj ekloĝos en ĝi. 32 Observu do, ke vi plenumu ĉiujn leĝojn kaj instrukciojn, kiujn mi donas al vi hodiaŭ.
 
 ĉapitro
 
@@ -12999,9 +12375,7 @@ viandon laŭ la beno de la Eternulo, via Dio, kiun Li donos al vi en
 
 aŭ cervon. 16 Nur la sangon ne manĝu; sur la teron elverŝu ĝin, kiel
 
-akvon. 17 Vi ne devas manĝi en viaj urboj la dekonaĵon el via greno kaj el via mosto kaj el via oleo, kaj la unuenaskitojn el viaj gran-
-
-daj kaj malgrandaj brutoj, kaj ĉiujn viajn promesitaĵojn, kiujn vi
+akvon. 17 Vi ne devas manĝi en viaj urboj la dekonaĵon el via greno kaj el via mosto kaj el via oleo, kaj la unuenaskitojn el viaj grandaj kaj malgrandaj brutoj, kaj ĉiujn viajn promesitaĵojn, kiujn vi
 
 promesos, kaj viajn memvolajn oferojn kaj la oferdonojn de viaj
 
@@ -13030,9 +12404,7 @@ brutoj, kiujn la Eternulo donis al vi, kiel mi ordonis al vi, kaj manĝu en viaj
 
 kiel oni manĝas gazelon kaj cervon; malpurulo kaj purulo egale povas tion manĝi. 23 Nur detenu vin, ke vi ne manĝu la sangon; ĉar la
 
-sango estas la animo, kaj vi ne devas manĝi la animon kun la viando; 24 ne manĝu ĝin, sur la teron elverŝu ĝin, kiel akvon; 25 ne man-
-
-ĝu ĝin, por ke estu bone al vi kaj al viaj idoj post vi, se vi faros plaĉantaĵon antaŭ la okuloj de la Eternulo. 26 Sed viajn sanktaĵojn, ki-
+sango estas la animo, kaj vi ne devas manĝi la animon kun la viando; 24 ne manĝu ĝin, sur la teron elverŝu ĝin, kiel akvon; 25 ne manĝu ĝin, por ke estu bone al vi kaj al viaj idoj post vi, se vi faros plaĉantaĵon antaŭ la okuloj de la Eternulo. 26 Sed viajn sanktaĵojn, ki-
 
 ujn vi havos, kaj viajn promesitaĵojn portu, kaj venu sur la lokon,
 
@@ -13091,9 +12463,7 @@ sklaveco. 11 Kaj la tuta Izrael tion aŭdos kaj ektimos, kaj oni ne plu
 
 faros tian malbonan agon inter vi.
 
-12 Se vi aŭdos pri iu el viaj urboj, kiujn la Eternulo, via Dio, donas al vi por loĝado, kaj oni diras: 13 Eliris el inter vi homoj sen-
-
-taŭgaj kaj forlogis la loĝantojn de sia urbo, dirante: Ni iru kaj servu al aliaj dioj, kiujn vi ne konis; 14 kaj vi serĉos kaj esploros kaj
+12 Se vi aŭdos pri iu el viaj urboj, kiujn la Eternulo, via Dio, donas al vi por loĝado, kaj oni diras: 13 Eliris el inter vi homoj sentaŭgaj kaj forlogis la loĝantojn de sia urbo, dirante: Ni iru kaj servu al aliaj dioj, kiujn vi ne konis; 14 kaj vi serĉos kaj esploros kaj
 
 bone pridemandos; kaj montriĝos, ke tio estas preciza vero, ke la
 
@@ -13105,9 +12475,7 @@ brutojn mortigu per glavo. 16 Kaj ĝian tutan havon kolektu sur la
 
 mezon de placo, kaj forbruligu per fajro la urbon kaj ĝian tutan
 
-havon, absolute ĉion, al la Eternulo, via Dio; kaj ĝi estu eterna ruino, oni neniam ĝin rekonstruu. 17 Kaj nenio el la anatemaĵo alglu-
-
-iĝu al via mano, por ke la Eternulo forlasu Sian flaman koleron kaj
+havon, absolute ĉion, al la Eternulo, via Dio; kaj ĝi estu eterna ruino, oni neniam ĝin rekonstruu. 17 Kaj nenio el la anatemaĵo algluiĝu al via mano, por ke la Eternulo forlasu Sian flaman koleron kaj
 
 donu al vi favorkorecon kaj indulgu vin kaj multigu vin, kiel Li ĵuris al viaj patroj, 18 se vi aŭskultos la voĉon de la Eternulo, via Dio, observante ĉiujn Liajn ordonojn, kiujn mi ordonas al vi hodiaŭ,
 
@@ -13124,13 +12492,9 @@ ibekso kaj antilopo kaj uro kaj tragelafo. 6 ĉian bruton, kiu havas
 disfenditajn hufojn kaj distranĉan sulkon inter la du duonhufoj kaj
 
 
-kiu remaĉas maĉitaĵon, tian el la brutoj vi povas manĝi. 7 Nur ĉi tiujn ne manĝu el la remaĉantaj maĉitaĵon kaj el la havantaj disfen-
+kiu remaĉas maĉitaĵon, tian el la brutoj vi povas manĝi. 7 Nur ĉi tiujn ne manĝu el la remaĉantaj maĉitaĵon kaj el la havantaj disfenditajn hufojn kun distranĉa sulko: la kamelon kaj la leporon kaj la
 
-ditajn hufojn kun distranĉa sulko: la kamelon kaj la leporon kaj la
-
-hirakon; ĉar ili remaĉas maĉitajon, sed iliaj hufoj ne estas disfenditaj, malpuraj ili estas por vi; 8 kaj la porkon, ĉar ĝiaj hufoj estas disfenditaj, sed ĝi ne remaĉas maĉitaĵon, malpura ĝi estas por vi; ili-
-
-an viandon ne manĝu, kaj ilian kadavron ne ektuŝu.
+hirakon; ĉar ili remaĉas maĉitajon, sed iliaj hufoj ne estas disfenditaj, malpuraj ili estas por vi; 8 kaj la porkon, ĉar ĝiaj hufoj estas disfenditaj, sed ĝi ne remaĉas maĉitaĵon, malpura ĝi estas por vi; ilian viandon ne manĝu, kaj ilian kadavron ne ektuŝu.
 
 9 ĉi tiujn vi povas manĝi el ĉiuj bestoj, kiuj estas en la akvo: ĉiujn, kiuj havas naĝilojn kaj skvamojn, vi povas manĝi; 10 sed ĉiujn,
 
@@ -13148,9 +12512,7 @@ ardeon kun ĝia speco kaj la upupon kaj la vesperton. 19 Kaj ĉia rampaĵo flugi
 
 puran birdon vi povas manĝi.
 
-21 Manĝu nenian kadavraĵon; al la fremdulo, kiu estas en via urbo, vi povas ĝin doni, ke li ĝin manĝu; aŭ vi povas vendi al alilan-
-
-dulo; ĉar vi estas popolo sankta al la Eternulo, via Dio. Ne kuiru
+21 Manĝu nenian kadavraĵon; al la fremdulo, kiu estas en via urbo, vi povas ĝin doni, ke li ĝin manĝu; aŭ vi povas vendi al alilandulo; ĉar vi estas popolo sankta al la Eternulo, via Dio. Ne kuiru
 
 kapridon en la lakto de ĝia patrino.
 
@@ -13193,16 +12555,12 @@ estos ĉe vi malriĉulo (ĉar la Eternulo benos vin en la lando, kiun la
 
 Eternulo, via Dio, donas al vi kiel heredan posedaĵon), 5 se vi nur
 
-obeos la voĉon de la Eternulo, via Dio, por observi kaj plenumi ĉiujn ĉi tiujn ordonojn, kiujn mi ordonas al vi hodiaŭ. 6 ĉar la Eter-
-
-nulo, via Dio, benos vin, kiel Li diris al vi; kaj vi pruntedonos al multaj popoloj, sed vi ne prunteprenos; kaj vi regos super multaj popoloj, sed super vi ili ne regos.
+obeos la voĉon de la Eternulo, via Dio, por observi kaj plenumi ĉiujn ĉi tiujn ordonojn, kiujn mi ordonas al vi hodiaŭ. 6 ĉar la Eternulo, via Dio, benos vin, kiel Li diris al vi; kaj vi pruntedonos al multaj popoloj, sed vi ne prunteprenos; kaj vi regos super multaj popoloj, sed super vi ili ne regos.
 
 
 7 Se estos inter vi malriĉulo iu el viaj fratoj en iu el viaj urboj en
 
-via lando, kiun la Eternulo, via Dio, donas al vi, tiam ne malmoligu vian koron kaj ne fermu vian manon antaŭ via frato, la malriĉu-
-
-lo; 8 sed malfermu al li vian manon, kaj pruntedonu al li laŭmezure de lia manko, kio mankos al li. 9 Gardu vin, ke ne aperu en via
+via lando, kiun la Eternulo, via Dio, donas al vi, tiam ne malmoligu vian koron kaj ne fermu vian manon antaŭ via frato, la malriĉulo; 8 sed malfermu al li vian manon, kaj pruntedonu al li laŭmezure de lia manko, kio mankos al li. 9 Gardu vin, ke ne aperu en via
 
 koro malpia penso: Alproksimiĝas la sepa jaro, la jaro de forlaso; kaj
 
@@ -13218,9 +12576,7 @@ ordonas al vi jene: malfermu vian manon al via frato, al via senhavulo, kaj al v
 
 dum ses jaroj, sed en la sepa jaro forsendu lin de vi en libereco.
 
-Kaj kiam vi forsendos lin de vi en libereco, ne forsendu lin kun malplenaj manoj; 14 sed havigu al li iom el viaj brutoj kaj el via garbe-
-
-jo kaj el via vinpremejo; per kio benis vin la Eternulo, via Dio, tion
+Kaj kiam vi forsendos lin de vi en libereco, ne forsendu lin kun malplenaj manoj; 14 sed havigu al li iom el viaj brutoj kaj el via garbejo kaj el via vinpremejo; per kio benis vin la Eternulo, via Dio, tion
 
 donu al li. 15 Memoru, ke vi estis sklavo en la lando Egipta, kaj la
 
@@ -13249,9 +12605,7 @@ pordegoj vi povas ĝin manĝi, malpurulo kaj purulo egale, kiel gazelon kaj cerv
 
 1 Observu la monaton Abib, kaj faru Paskon al la Eternulo, via Dio;
 
-ĉar en la monato Abib elkondukis vin la Eternulo, via Dio, el Egiptujo en la nokto. 2 Kaj buĉu Paskon al la Eternulo, via Dio, el gran-
-
-daj kaj malgrandaj brutoj, sur la loko, kiun la Eternulo elektos, por
+ĉar en la monato Abib elkondukis vin la Eternulo, via Dio, el Egiptujo en la nokto. 2 Kaj buĉu Paskon al la Eternulo, via Dio, el grandaj kaj malgrandaj brutoj, sur la loko, kiun la Eternulo elektos, por
 
 loĝigi tie Sian nomon. 3 Ne manĝu kun tio fermentintaĵon; dum sep
 
@@ -13308,9 +12662,7 @@ viaj produktaĵoj kaj en ĉiuj faroj de viaj manoj, kaj vi estos tute gaja.
 
 16 Tri fojojn en la jaro ĉiu via virseksulo devas aperi antaŭ la Eternulo, via Dio, sur la loko, kiun Li elektos: en la festo de macoj kaj
 
-en la festo de semajnoj kaj en la festo de laŭboj; kaj li ne aperu antaŭ la Eternulo kun malplenaj manoj; 17 ĉiu kun donaco en sia ma-
-
-no, konforme al la beno de la Eternulo, via Dio, kiun Li donis al vi.
+en la festo de semajnoj kaj en la festo de laŭboj; kaj li ne aperu antaŭ la Eternulo kun malplenaj manoj; 17 ĉiu kun donaco en sia mano, konforme al la beno de la Eternulo, via Dio, kiun Li donis al vi.
 
 18 Juĝistojn kaj kontrolistojn starigu al vi en ĉiuj viaj urboj, kiujn la Eternulo, via Dio, donos al vi laŭ viaj triboj; kaj ili juĝu la popolon per juĝo justa. 19 Ne klinu la leĝon, ne atentu personojn; kaj
 
@@ -13337,9 +12689,7 @@ Eternulo, via Dio.
 
 Dio, malobeante Lian interligon; 3 kaj li iros kaj servos al aliaj dioj, kaj adorkliniĝos antaŭ ili aŭ antaŭ la suno aŭ antaŭ la luno aŭ an-taŭ la tuta armeo de la ĉielo, kion mi ne ordonis; 4 kaj estos dirite
 
-al vi, kaj vi aŭdos kaj bone esploros, kaj montriĝos, ke la afero estas preciza vero, ke tiu abomenaĵo estas farita en Izrael; 5 tiam el-
-
-konduku tiun viron aŭ tiun virinon, kiuj faris tiun malbonan aferon,
+al vi, kaj vi aŭdos kaj bone esploros, kaj montriĝos, ke la afero estas preciza vero, ke tiu abomenaĵo estas farita en Izrael; 5 tiam elkonduku tiun viron aŭ tiun virinon, kiuj faris tiun malbonan aferon,
 
 al via pordego, la viron aŭ la virinon, kaj ĵetu sur ilin ŝtonojn, ke ili mortu. 6 Laŭ la akuzo de du atestantoj aŭ tri atestantoj la mortigoto
 
@@ -13382,9 +12732,7 @@ li kaj liaj filoj, inter Izrael.
 
 ĉapitro
 
-1 Ne havos la pastroj Levidoj, la tuta tribo de Levi, parton kaj heredaĵon kun Izrael: la fajroferojn de la Eternulo kaj Lian aparte-
-
-naĵon ili manĝados. 2 Heredaĵon ili ne havos inter siaj fratoj: la Eternulo estas ilia heredaĵo, kiel Li diris al ili. 3 Jen estas tio, kion devas doni al la pastroj la popolo, la oferbuĉantoj de bovo aŭ ŝafo: oni
+1 Ne havos la pastroj Levidoj, la tuta tribo de Levi, parton kaj heredaĵon kun Izrael: la fajroferojn de la Eternulo kaj Lian apartenaĵon ili manĝados. 2 Heredaĵon ili ne havos inter siaj fratoj: la Eternulo estas ilia heredaĵo, kiel Li diris al ili. 3 Jen estas tio, kion devas doni al la pastroj la popolo, la oferbuĉantoj de bovo aŭ ŝafo: oni
 
 donu al la pastro la ŝultron kaj la makzelojn kaj la stomakon; 4 la
 
@@ -13437,15 +12785,11 @@ Eternulo, via Dio, donas al vi, kaj vi forpelos ilin kaj ekloĝos en ili-aj urbo
 
 al vi la vojon, kaj dividu en tri partojn la spacon de via lando, kiun
 
-havigos al vi la Eternulo, via Dio; kaj ili estos por tio, ke tien forkuru ĉiu mortiginto. 4 Kaj jen estas la afero pri mortiginto, kiu povas forkuri tien kaj resti vivanta: se iu mortigos sian proksimulon senintence, ne estinte lia malamiko antaŭe; 5 aŭ se iu iros kun sia prok-
-
-simulo en arbaron, por haki lignon, kaj eksvingiĝos lia mano kun
+havigos al vi la Eternulo, via Dio; kaj ili estos por tio, ke tien forkuru ĉiu mortiginto. 4 Kaj jen estas la afero pri mortiginto, kiu povas forkuri tien kaj resti vivanta: se iu mortigos sian proksimulon senintence, ne estinte lia malamiko antaŭe; 5 aŭ se iu iros kun sia proksimulo en arbaron, por haki lignon, kaj eksvingiĝos lia mano kun
 
 la hakilo, por haki la arbon, kaj la fero desaltos de la tenilo kaj trafos la proksimulon kaj tiu mortos—li forkuru al unu el tiuj urboj,
 
-por resti vivanta; 6 por ke ne postkuru la sangovenĝanto la mortiginton, kiam ekflamos lia koro, kaj ne kuratingu lin, se la vojo es-
-
-tos longa, kaj ne mortigu lin; ĉar li ne meritas morton, ĉar li ne estis lia malamiko antaŭe. 7 Tial mi ordonas al vi, dirante: Tri urbojn
+por resti vivanta; 6 por ke ne postkuru la sangovenĝanto la mortiginton, kiam ekflamos lia koro, kaj ne kuratingu lin, se la vojo estos longa, kaj ne mortigu lin; ĉar li ne meritas morton, ĉar li ne estis lia malamiko antaŭe. 7 Tial mi ordonas al vi, dirante: Tri urbojn
 
 apartigu al vi. 8 Kaj kiam la Eternulo, via Dio, plilarĝigos viajn limojn, kiel Li ĵuris al viaj patroj, kaj donos al vi la tutan landon, kiun Li promesis doni al viaj patroj; 9 se ĉiujn ĉi tiujn ordonojn, kiujn mi donas al vi hodiaŭ, vi observos kaj plenumos, amante la Eternulon,
 
@@ -13527,18 +12871,13 @@ popoloj, kiujn la Eternulo, via Dio, donas al vi kiel posedaĵon, lasu
 
 la vivon al neniu animo; 17 sed ekstermu ilin: la ˘etidojn kaj la
 
-Amoridojn, la Kanaanidojn kaj la Perizidojn, la ˘ividojn kaj la Jebusidojn, kiel ordonis al vi la Eternulo, via Dio; 18 por ke ili ne in-
-
-
-struu al vi fari simile al ĉiuj iliaj abomenaĵoj, kiujn ili faris por siaj dioj, kaj por ke vi ne peku antaŭ la Eternulo, via Dio.
+Amoridojn, la Kanaanidojn kaj la Perizidojn, la ˘ividojn kaj la Jebusidojn, kiel ordonis al vi la Eternulo, via Dio; 18 por ke ili ne instruu al vi fari simile al ĉiuj iliaj abomenaĵoj, kiujn ili faris por siaj dioj, kaj por ke vi ne peku antaŭ la Eternulo, via Dio.
 
 19 Se vi dum longa tempo sieĝos urbon, por militakiri ĝin kaj preni ĝin, ne ruinigu ĝiajn arbojn, levante kontraŭ ilin hakilon; ĉar vi
 
 povas manĝi fruktojn de ili, tial ne forhaku ilin; ĉar ĉu arbo de kampo estas homo, ke ĝi povus foriri de vi en la fortikaĵon? 20 Nur tian
 
-arbon, pri kiu vi scios, ke ĝi ne estas arbo fruktodona, vi povas ruinigi kaj forhaki, por konstrui bastionojn kontraŭ la urbo, kiu mili-
-
-tas kontraŭ vi, ĝis vi ĝin venkos.
+arbon, pri kiu vi scios, ke ĝi ne estas arbo fruktodona, vi povas ruinigi kaj forhaki, por konstrui bastionojn kontraŭ la urbo, kiu militas kontraŭ vi, ĝis vi ĝin venkos.
 
 ĉapitro
 
@@ -13548,9 +12887,7 @@ donas al vi kiel posedaĵon, kuŝanta sur la kampo, kaj oni ne scios,
 
 kiu lin mortigis: 2 tiam eliru viaj plejaĝuloj kaj viaj juĝistoj, kaj ili mezuru ĝis la urboj, kiuj troviĝas ĉirkaŭe de la mortigito. 3 Kaj kiu
 
-urbo estos plej proksime de la mortigito, ties plejaĝuloj prenu bovidinon, per kiu oni ne laboris kaj kiu ne portis jugon; 4 kaj la plej-
-
-aĝuloj de tiu urbo forkonduku la bovidinon al valo kun fluanta
+urbo estos plej proksime de la mortigito, ties plejaĝuloj prenu bovidinon, per kiu oni ne laboris kaj kiu ne portis jugon; 4 kaj la plejaĝuloj de tiu urbo forkonduku la bovidinon al valo kun fluanta
 
 akvo, valo, kiu ne estas plugita nek prisemita, kaj ili rompu tie la
 
@@ -13610,9 +12947,7 @@ teron, kiun la Eternulo, via Dio, donas al vi kiel posedaĵon.
 
 ĉapitro
 
-1 Kiam vi vidos, ke bovo de via frato aŭ lia ŝafo erarvagas, ne forturnu vin de ili, sed rekonduku ilin al via frato. 2 Se via frato ne estas proksime de vi aŭ se vi lin ne konas, tiam enpelu ilin en vian do-
-
-mon, kaj ili estu ĉe vi, ĝis via frato ilin serĉos, kaj tiam redonu ilin al li. 3 Tiel same agu kun lia azeno, tiel same agu kun lia vesto, kaj
+1 Kiam vi vidos, ke bovo de via frato aŭ lia ŝafo erarvagas, ne forturnu vin de ili, sed rekonduku ilin al via frato. 2 Se via frato ne estas proksime de vi aŭ se vi lin ne konas, tiam enpelu ilin en vian domon, kaj ili estu ĉe vi, ĝis via frato ilin serĉos, kaj tiam redonu ilin al li. 3 Tiel same agu kun lia azeno, tiel same agu kun lia vesto, kaj
 
 tiel same agu kun ĉia perditaĵo de via frato, kun ĉio, kio estos perdita de li kaj kion vi trovos: vi ne devas forturni vin.
 
@@ -13626,9 +12961,7 @@ estas ĉiu, kiu faras tion.
 
 6 Se vi trovos neston de birdo antaŭ vi sur la vojo, sur iu arbo aŭ
 
-sur la tero, kun birdidoj aŭ kun ovoj, kaj la patrino sidas sur la birdidoj aŭ sur la ovoj, ne prenu la patrinon kune kun la idoj; 7 la pa-
-
-trinon forliberigu, kaj la idojn vi povas preni al vi; por ke estu al vi bone kaj por ke vi longe vivu.
+sur la tero, kun birdidoj aŭ kun ovoj, kaj la patrino sidas sur la birdidoj aŭ sur la ovoj, ne prenu la patrinon kune kun la idoj; 7 la patrinon forliberigu, kaj la idojn vi povas preni al vi; por ke estu al vi bone kaj por ke vi longe vivu.
 
 8 Kiam vi konstruos novan domon, faru balustradon ĉirkaŭ via
 
@@ -13647,9 +12980,7 @@ vvras.
 
 13 Se iu prenos edzinon kaj envenos al ŝi kaj ekmalamos ŝin, 14 kaj
 
-li akuzos ŝin kalumnie kaj kurigos pri ŝi malbonon famon, kaj diros: ĉi tiun virinon mi prenis, kaj mi alproksimiĝis al ŝi kaj ne tro-
-
-vis ĉe ŝi virgecon: 15 tiam la patro de la junulino kaj ŝia patrino pre-nu kaj elportu la signojn de virgeco de la junulino al la plejaĝuloj
+li akuzos ŝin kalumnie kaj kurigos pri ŝi malbonon famon, kaj diros: ĉi tiun virinon mi prenis, kaj mi alproksimiĝis al ŝi kaj ne trovis ĉe ŝi virgecon: 15 tiam la patro de la junulino kaj ŝia patrino pre-nu kaj elportu la signojn de virgeco de la junulino al la plejaĝuloj
 
 de la urbo al la pordego; 16 kaj la patro de la junulino diru al la plej-aĝuloj: Mian filinon mi donis al ĉi tiu viro kiel edzinon, kaj li ekmalamis ŝin; 17 kaj jen li akuzis ŝin kalumnie, dirante: Mi ne trovis ĉe
 
@@ -13673,9 +13004,7 @@ ekstermu la malbonon el Izrael.
 
 23 Se juna virgulino estos fianĉigita kun viro, kaj iu renkontos ŝin
 
-en la urbo kaj kuŝos kun ŝi: 24 tiam konduku ilin ambaŭ al la pordego de tiu urbo, kaj priĵetu ilin per ŝtonoj, ke ili mortu; la junuli-
-
-non pro tio, ke ŝi ne kriis en la urbo, kaj la viron pro tio, ke li senhonorigis la edzinon de sia proksimulo. Tiel ekstermu la malbonon
+en la urbo kaj kuŝos kun ŝi: 24 tiam konduku ilin ambaŭ al la pordego de tiu urbo, kaj priĵetu ilin per ŝtonoj, ke ili mortu; la junulinon pro tio, ke ŝi ne kriis en la urbo, kaj la viron pro tio, ke li senhonorigis la edzinon de sia proksimulo. Tiel ekstermu la malbonon
 
 el inter vi.
 
@@ -13804,9 +13133,7 @@ kaj vi ne pekmakulu la teron, kiun la Eternulo, via Dio, donas al vi
 
 kiel heredaĵon. 5 Se iu antaŭ nelonge edziĝis, li ne iru en militon, kaj oni nenion metu sur lin; li restu libera en sia domo dum unu jaro,
 
-kaj li gajigu sian edzinon, kiun li prenis. 6 Neniu prenu kiel garantiaĵon muelilon aŭ supran muelŝtonon, ĉar tiam li prenus garanti-
-
-aĵe animon.
+kaj li gajigu sian edzinon, kiun li prenis. 6 Neniu prenu kiel garantiaĵon muelilon aŭ supran muelŝtonon, ĉar tiam li prenus garantiaĵe animon.
 
 7 Se oni trovos iun, kiu ŝtelis iun el siaj fratoj, el la Izraelidoj, kaj
 
@@ -13887,9 +13214,7 @@ kaptos lian hontan parton: 12 tiam dehaku ŝian manon, via okulo ne
 indulgu ŝin.
 
 
-13 Ne havu en via sako duspecajn pezilojn, grandajn kaj malgrandajn. 14 Ne havu en via domo duspecajn efojn, grandan kaj mal-
-
-grandan. 15 Pezilon plenan kaj ĝustan vi devas havi, efon plenan kaj
+13 Ne havu en via sako duspecajn pezilojn, grandajn kaj malgrandajn. 14 Ne havu en via domo duspecajn efojn, grandan kaj malgrandan. 15 Pezilon plenan kaj ĝustan vi devas havi, efon plenan kaj
 
 ĝustan vi devas havi; por ke vi longe vivu sur la tero, kiun la Eternulo, via Dio, donas al vi. 16 ĉar abomenaĵo por la Eternulo, via Dio,
 
@@ -13897,9 +13222,7 @@ estas ĉiu, kiu faras tion, ĉiu, kiu faras maljustaĵon.
 
 17 Memoru, kion faris al vi Amalek sur la vojo, kiam vi iris el
 
-Egiptujo; 18 kiel li renkontis vin sur la vojo, kaj mortigis ĉe vi ĉiujn, kiuj, malfortiĝinte, restis malantaŭe, kiam vi estis laca kaj mul-
-
-telaborinta; kaj li ne timis Dion. 19 Tial, kiam la Eternulo, via Dio,
+Egiptujo; 18 kiel li renkontis vin sur la vojo, kaj mortigis ĉe vi ĉiujn, kiuj, malfortiĝinte, restis malantaŭe, kiam vi estis laca kaj multelaborinta; kaj li ne timis Dion. 19 Tial, kiam la Eternulo, via Dio,
 
 ripozigos vin de ĉiuj viaj malamikoj ĉirkaŭe en la lando, kiun la
 
@@ -13945,9 +13268,7 @@ kaj al la fremdulo, al la orfo kaj al la vidvino, tute laŭ Via ordono,
 
 kiun Vi faris al mi; mi ne transpaŝis Viajn ordonojn kaj mi ne forgesis; 14 mi ne manĝis el ĝi en la tagoj de mia malĝojo, kaj mi ne
 
-apartigis el ĝi en stato de malpureco, kaj mi ne donis el ĝi por mortinto; mi aŭskultis la voĉon de la Eternulo, mia Dio; mi faris kon-
-
-forme al ĉio, kion Vi ordonis al mi. 15 Ekrigardu al Via sankta loĝejo, el la ĉielo, kaj benu Vian popolon Izrael, kaj la teron, kiun Vi donis
+apartigis el ĝi en stato de malpureco, kaj mi ne donis el ĝi por mortinto; mi aŭskultis la voĉon de la Eternulo, mia Dio; mi faris konforme al ĉio, kion Vi ordonis al mi. 15 Ekrigardu al Via sankta loĝejo, el la ĉielo, kaj benu Vian popolon Izrael, kaj la teron, kiun Vi donis
 
 al ni, kiel Vi ĵuris al niaj patroj, la landon, en kiu fluas lakto kaj mielo.
 
@@ -13966,9 +13287,7 @@ honoro, gloro, kaj majesto, kaj ke vi estos popolo sankta al la Eternulo, via Di
 
 ĉapitro
 
-1 Kaj Moseo kaj la plejaĝuloj de Izrael ordonis al la popolo, dirante: Observu ĉiujn ordonojn, kiujn mi ordonas al vi hodiaŭ. 2 Kaj ki-
-
-am vi transiros trans Jordanon en la landon, kiun la Eternulo, via
+1 Kaj Moseo kaj la plejaĝuloj de Izrael ordonis al la popolo, dirante: Observu ĉiujn ordonojn, kiujn mi ordonas al vi hodiaŭ. 2 Kaj kiam vi transiros trans Jordanon en la landon, kiun la Eternulo, via
 
 Dio, donas al vi, tiam starigu al vi grandajn ŝtonojn kaj ĉirkaŭŝmiru ilin per kalko; 3 kaj skribu sur ili ĉiujn vortojn de ĉi tiu instruo, kiam vi transiros, por ke vi venu en la landon, kiun la Eternulo, via
 
@@ -13996,9 +13315,7 @@ Ruben, Gad kaj Aŝer kaj Zebulun, Dan kaj Naftali. 14 Kaj la Levidoj
 
 ekparolos, kaj diros al ĉiuj Izraelidoj per laŭta voĉo:
 
-15 Malbenita estu la homo, kiu faros idolon skulptitan aŭ fanditan, abomenaĵon antaŭ la Eternulo, manfaritaĵon de artisto, kaj sta-
-
-rigos ĝin sekrete. Kaj la tuta popolo respondos kaj diros: Amen.
+15 Malbenita estu la homo, kiu faros idolon skulptitan aŭ fanditan, abomenaĵon antaŭ la Eternulo, manfaritaĵon de artisto, kaj starigos ĝin sekrete. Kaj la tuta popolo respondos kaj diros: Amen.
 
 16 Malbenita estu, kiu ne respektas sian patron kaj sian patrinon.
 
@@ -14153,9 +13470,7 @@ via Dio, por observi Liajn ordonojn kaj Liajn leĝojn, kiujn Li donis
 al vi. 46 Kaj ili estos kiel signoj kaj avertoj sur vi kaj sur via idaro eterne; 47 pro tio, ke vi ne servis al la Eternulo, via Dio, en gajeco
 
 
-kaj kun ĝoja koro, kiam vi ĉion havis abunde. 48 Kaj vian malamikon, kiun la Eternulo sendos sur vin, vi servos en malsato kaj soi-
-
-fo kaj nudeco kaj manko de ĉio; kaj li metos feran jugon sur vian
+kaj kun ĝoja koro, kiam vi ĉion havis abunde. 48 Kaj vian malamikon, kiun la Eternulo sendos sur vin, vi servos en malsato kaj soifo kaj nudeco kaj manko de ĉio; kaj li metos feran jugon sur vian
 
 kolon, ĝis li ekstermos vin. 49 La Eternulo venigos sur vin popolon
 
@@ -14185,9 +13500,7 @@ filon kaj sian filinon, 57 ne donante al ili la placenton, kiu eliras el inter �
 
 59 tiam la Eternulo distingos viajn plagojn kaj la plagojn de via idaro, kiel plagojn grandajn kaj longedaŭrajn kaj malsanojn malbonajn
 
-kaj longedaŭrajn. 60 Kaj Li turnos sur vin ĉiujn malsanojn de Egiptujo, kiujn vi timis, kaj ili alkroĉiĝos al vi. 61 Ankaŭ ĉian malsanon kaj ĉian plagon, kiuj ne estas skribitaj en ĉi tiu libro de instruo, la Eternulo venigos sur vin, ĝis vi estos ekstermita. 62 Kaj restos de vi mal-
-
-granda amaseto, anstataŭ tio, ke vi estis multaj, kiel la steloj de la
+kaj longedaŭrajn. 60 Kaj Li turnos sur vin ĉiujn malsanojn de Egiptujo, kiujn vi timis, kaj ili alkroĉiĝos al vi. 61 Ankaŭ ĉian malsanon kaj ĉian plagon, kiuj ne estas skribitaj en ĉi tiu libro de instruo, la Eternulo venigos sur vin, ĝis vi estos ekstermita. 62 Kaj restos de vi malgranda amaseto, anstataŭ tio, ke vi estis multaj, kiel la steloj de la
 
 ĉielo; pro tio, ke vi ne aŭskultis la voĉon de la Eternulo, via Dio.
 
@@ -14242,9 +13555,7 @@ por ke vi sukcesu en ĉio, kion vi faros.
 
 triboj, viaj plejaĝuloj, kaj viaj oficistoj, ĉiuj Izraelidoj; 11 viaj infanoj, viaj edzinoj, kaj via fremdulo, kiu estas en via tendaro, de la hakan-to de via ligno ĝis la ĉerpanto de via akvo; 12 por ke vi transiru en
 
-la interligon de la Eternulo, via Dio, kaj en Lian ĵuran interkonsenton, kiun la Eternulo, via Dio, faras kun vi hodiaŭ, 13 por ke Li sta-
-
-rigu vin hodiaŭ kiel Sian popolon, kaj Li estu al vi Dio, kiel Li diris al vi, kaj kiel Li ĵuris al viaj patroj, al Abraham, al Isaak, kaj al Jakob.
+la interligon de la Eternulo, via Dio, kaj en Lian ĵuran interkonsenton, kiun la Eternulo, via Dio, faras kun vi hodiaŭ, 13 por ke Li starigu vin hodiaŭ kiel Sian popolon, kaj Li estu al vi Dio, kiel Li diris al vi, kaj kiel Li ĵuris al viaj patroj, al Abraham, al Isaak, kaj al Jakob.
 
 14 Kaj ne kun vi solaj mi faras ĉi tiun interligon kaj ĉi tiun ĵuran in-terkonsenton, 15 sed kun tiuj, kiuj staras hodiaŭ ĉi tie antaŭ la Eternulo, nia Dio, kaj kun tiuj, kiuj ne estas hodiaŭ ĉi tie kun ni. 16 ĉar vi scias, kiel ni loĝis en la lando Egipta, kaj kiel ni trairis meze de la popoloj, tra kiuj vi trairis; 17 kaj vi vidis iliajn abomenaĵojn, kaj iliajn idolojn el ligno kaj el ŝtono, el arĝento kaj el oro, kiujn ili havas.
 
@@ -14271,9 +13582,7 @@ la interligo, kiu estas skribita en ĉi tiu libro de instruo. 22 Kaj diros la ve
 
 lando kaj ĝiajn malsanojn, per kiuj la Eternulo ĝin frapos— 23 sulfuro kaj salo, bruligitaĵo estas la tuta lando; ĝi ne estas prisemata kaj ne naskas, kaj nenia herbo tie elkreskas, simile al la ruinoj de Sodom kaj Gomora, Adma kaj Ceboim, kiujn la Eternulo ruinigis en
 
-Sia kolero kaj en Sia furiozo— 24 ĉiuj popoloj diros: Pro kio la Eternulo tiel agis kun ĉi tiu lando? pro kio estas tiu granda flamo de ko-
-
-lero? 25 Kaj oni respondos: Pro tio, ke ili forlasis la interligon de la Eternulo, la Dio de iliaj patroj, kiun Li faris kun ili, kiam Li elkondukis ilin el la lando Egipta, 26 kaj ili iris kaj servis al aliaj dioj kaj adorkliniĝis al ili, al dioj, kiujn ili ne konis kaj kiujn Li ne destinis por ili: 27 pro tio ekflamis la kolero de la Eternulo kontraŭ tiu lando, kaj Li venigis sur ĝin ĉiujn malbenojn, kiuj estas skribitaj en ĉi
+Sia kolero kaj en Sia furiozo— 24 ĉiuj popoloj diros: Pro kio la Eternulo tiel agis kun ĉi tiu lando? pro kio estas tiu granda flamo de kolero? 25 Kaj oni respondos: Pro tio, ke ili forlasis la interligon de la Eternulo, la Dio de iliaj patroj, kiun Li faris kun ili, kiam Li elkondukis ilin el la lando Egipta, 26 kaj ili iris kaj servis al aliaj dioj kaj adorkliniĝis al ili, al dioj, kiujn ili ne konis kaj kiujn Li ne destinis por ili: 27 pro tio ekflamis la kolero de la Eternulo kontraŭ tiu lando, kaj Li venigis sur ĝin ĉiujn malbenojn, kiuj estas skribitaj en ĉi
 
 tiu libro; 28 kaj la Eternulo elĵetis ilin el ilia lando en kolero kaj en furiozo kaj en granda indigno, kaj Li ĵetis ilin en landon alian, kiel
 
@@ -14298,9 +13607,7 @@ cirkumcidos vian koron kaj la koron de via idaro, por ke vi amu la
 
 Eternulon, vian Dion, per via tuta koro kaj per via tuta animo, por
 
-ke vi vivu. 7 Kaj la Eternulo, via Dio, venigos ĉiujn ĉi tiujn malbenojn sur viajn malamikojn kaj sur viajn malamantojn, kiuj perseku-
-
-tis vin. 8 Kaj vi konvertiĝos kaj aŭskultos la voĉon de la Eternulo, kaj plenumos ĉiujn Liajn ordonojn, kiujn mi transdonas al vi hodiaŭ.
+ke vi vivu. 7 Kaj la Eternulo, via Dio, venigos ĉiujn ĉi tiujn malbenojn sur viajn malamikojn kaj sur viajn malamantojn, kiuj persekutis vin. 8 Kaj vi konvertiĝos kaj aŭskultos la voĉon de la Eternulo, kaj plenumos ĉiujn Liajn ordonojn, kiujn mi transdonas al vi hodiaŭ.
 
 Kaj la Eternulo, via Dio, donos al vi abundon en ĉiu faro de viaj
 
@@ -14366,9 +13673,7 @@ idoj de Levi, kiuj portis la keston de la interligo de la Eternulo, kaj al ĉiuj
 
 laŭboj, 11 kiam la tuta Izrael venos, por aperi antaŭ la Eternulo, via
 
-Dio, sur la loko, kiun Li elektos, tiam antaŭlegu ĉi tiun instruon antaŭ la tuta Izrael, antaŭ iliaj oreloj. 12 Kunvenigu la popolon, la vi-
-
-rojn kaj la virinojn kaj la infanojn, kaj viajn fremdulojn, kiuj estos
+Dio, sur la loko, kiun Li elektos, tiam antaŭlegu ĉi tiun instruon antaŭ la tuta Izrael, antaŭ iliaj oreloj. 12 Kunvenigu la popolon, la virojn kaj la virinojn kaj la infanojn, kaj viajn fremdulojn, kiuj estos
 
 en viaj urboj, por ke ili aŭdu kaj lernu, kaj timu la Eternulon, vian
 
@@ -14413,13 +13718,9 @@ keston de interligo de la Eternulo, dirante: 26 Prenu ĉi tiun libron de la inst
 
 vian malobeemecon kaj vian malmolan nukon; ja eĉ nun, kiam mi
 
-estas ankoraŭ vivanta inter vi, vi estis malobeemaj kontraŭ la Eternulo: kio do estos post mia morto? 28 Kunvenigu al mi ĉiujn plej-
+estas ankoraŭ vivanta inter vi, vi estis malobeemaj kontraŭ la Eternulo: kio do estos post mia morto? 28 Kunvenigu al mi ĉiujn plejaĝulojn de viaj triboj kaj viajn oficistojn, kaj mi parolos antaŭ iliaj oreloj tiujn vortojn, kaj mi atestigos kontraŭ ili la ĉielon kaj la teron. 29 ĉar mi scias, ke post mia morto vi malboniĝos kaj dekliniĝos
 
-aĝulojn de viaj triboj kaj viajn oficistojn, kaj mi parolos antaŭ iliaj oreloj tiujn vortojn, kaj mi atestigos kontraŭ ili la ĉielon kaj la teron. 29 ĉar mi scias, ke post mia morto vi malboniĝos kaj dekliniĝos
-
-de la vojo, pri kiu mi ordonis al vi; kaj trafos vin mizero en la estonta tempo pro tio, ke vi faros malbonon antaŭ la okuloj de la Eter-
-
-nulo, kolerigante Lin per la faroj de viaj manoj.
+de la vojo, pri kiu mi ordonis al vi; kaj trafos vin mizero en la estonta tempo pro tio, ke vi faros malbonon antaŭ la okuloj de la Eternulo, kolerigante Lin per la faroj de viaj manoj.
 
 30 Kaj Moseo eldiris antaŭ la oreloj de la tuta komunumo de Izrael la vortojn de ĉi tiu kanto ĝis la fino:
 
@@ -14731,9 +14032,7 @@ estas por vi; sed ĝi estas via vivo, kaj per ĉi tiu afero vi longe vivos sur l
 
 48 Kaj la Eternulo ekparolis al Moseo en la sama tago, dirante:
 
-Supreniru sur ĉi tiun monton Abarim, sur la monton Nebo, kiu estas en la lando Moaba, kontraŭ Jeri˛o; kaj rigardu la landon Kana-
-
-anan, kiun Mi donas al la Izraelidoj kiel posedaĵon; 50 kaj mortu sur
+Supreniru sur ĉi tiun monton Abarim, sur la monton Nebo, kiu estas en la lando Moaba, kontraŭ Jeri˛o; kaj rigardu la landon Kanaanan, kiun Mi donas al la Izraelidoj kiel posedaĵon; 50 kaj mortu sur
 
 la monto, sur kiun vi supreniras, kaj alkolektiĝu al via popolo, kiel
 
@@ -14986,9 +14285,7 @@ kaj neniu scias lian tombon ĝis hodiaŭ. 7 Kaj Moseo havis la aĝon
 
 de cent dudek jaroj, kiam li mortis; ne malakriĝis lia okulo, kaj ne
 
-malaperis lia freŝeco. 8 Kaj la Izraelidoj priploris Moseon sur la stepoj de Moab dum tridek tagoj. Kaj pasis la tagoj de plorado kaj fu-
-
-nebrado pri Moseo. 9 Kaj Josuo, filo de Nun, estis plena de spirito
+malaperis lia freŝeco. 8 Kaj la Izraelidoj priploris Moseon sur la stepoj de Moab dum tridek tagoj. Kaj pasis la tagoj de plorado kaj funebrado pri Moseo. 9 Kaj Josuo, filo de Nun, estis plena de spirito
 
 de saĝeco, ĉar Moseo metis siajn manojn sur lin; kaj la Izraelidoj
 
@@ -15038,14 +14335,10 @@ tiam vi havos feliĉon sur viaj vojoj, kaj tiam vi havos sukceson. 9 Jen Mi ordo
 
 10 Kaj Josuo ordonis al la oficistoj de la popolo, dirante: 11 Iru tra
 
-la tendaro, kaj ordonu al la popolo, dirante: Pretigu por vi manĝaĵon, ĉar post tri tagoj vi transiros ĉi tiun Jordanon, por iri ekpo-
-
-sedi la landon, kiun la Eternulo, via Dio, donas al vi kiel posedaĵon.
+la tendaro, kaj ordonu al la popolo, dirante: Pretigu por vi manĝaĵon, ĉar post tri tagoj vi transiros ĉi tiun Jordanon, por iri ekposedi la landon, kiun la Eternulo, via Dio, donas al vi kiel posedaĵon.
 
 
-12 Kaj al la Rubenidoj kaj al la Gadidoj kaj al la duontribo de Manase, Josuo diris jene: 13 Memoru la aferon, kiun ordonis al vi Mo-
-
-seo, servanto de la Eternulo, dirante: La Eternulo, via Dio, ripozigis vin, kaj donis al vi ĉi tiun teron; 14 viaj edzinoj, viaj infanoj, kaj viaj brutoj restos sur la tero, kiun donis al vi Moseo transe de Jordan; kaj vi iru armitaj antaŭ viaj fratoj, ĉiuj, kiuj taŭgas por la mi-
+12 Kaj al la Rubenidoj kaj al la Gadidoj kaj al la duontribo de Manase, Josuo diris jene: 13 Memoru la aferon, kiun ordonis al vi Moseo, servanto de la Eternulo, dirante: La Eternulo, via Dio, ripozigis vin, kaj donis al vi ĉi tiun teron; 14 viaj edzinoj, viaj infanoj, kaj viaj brutoj restos sur la tero, kiun donis al vi Moseo transe de Jordan; kaj vi iru armitaj antaŭ viaj fratoj, ĉiuj, kiuj taŭgas por la mi-
 
 lito, kaj helpu ilin, 15 ĝis la Eternulo ripozigos viajn fratojn, kiel vin, kaj ili ankaŭ ekposedos la teron, kiun la Eternulo, via Dio, donas al
 
@@ -15059,9 +14352,7 @@ ne aŭskultos viajn vortojn en ĉio, kion vi ordonis al li, estos mortigita. Nur
 
 ĉapitro
 
-1 Kaj Josuo, filo de Nun, sendis el ŝitim du esplorrigardantojn sekrete, dirinte: Iru, pririgardu la landon kaj Jeri˛on. Kaj ili iris, kaj venis en la domon de malĉastistino, kies nomo estis Raąb, kaj ili dor-
-
-mis tie. 2 Kaj oni diris al la reĝo de Jeri˛o jene: Jen venis ĉi tien en la nokto viroj el la Izraelidoj, por esplorrigardi la landon. 3 Tiam la reĝo de Jeri˛o sendis al Raąb, por diri: Elirigu la virojn, kiuj venis
+1 Kaj Josuo, filo de Nun, sendis el ŝitim du esplorrigardantojn sekrete, dirinte: Iru, pririgardu la landon kaj Jeri˛on. Kaj ili iris, kaj venis en la domon de malĉastistino, kies nomo estis Raąb, kaj ili dormis tie. 2 Kaj oni diris al la reĝo de Jeri˛o jene: Jen venis ĉi tien en la nokto viroj el la Izraelidoj, por esplorrigardi la landon. 3 Tiam la reĝo de Jeri˛o sendis al Raąb, por diri: Elirigu la virojn, kiuj venis
 
 al vi, kiuj venis en vian domon; ĉar por esplorrigardi la tutan landon ili venis. 4 Sed la virino prenis la du virojn kaj kaŝis ilin, kaj diris: Efektive venis al mi la viroj, sed mi ne scias, el kie ili estas; 5 kaj kiam en la mallumo oni estis fermontaj la pordegon, la viroj eliris; mi ne
 
@@ -15082,9 +14373,7 @@ patro; kaj donu al mi signon de vereco, 13 ke vi konservos la vivon
 
 al mia patro kaj al mia patrino kaj al miaj fratoj kaj al miaj fratinoj, kaj al ĉiu, kiun ili havas, kaj vi savos niajn animojn kontraŭ morto.
 
-14 Kaj la viroj diris al ŝi: Nia animo mortu anstataŭ via, se vi ne rakontos pri ĉi tiu nia afero; kaj kiam la Eternulo donos al ni la lan-
-
-don, tiam ni faros al vi favorkoraĵon kaj fidelaĵon. 15 Kaj ŝi malsuprenigis ilin per ŝnuro tra la fenestro; ĉar ŝia domo estis en la muro
+14 Kaj la viroj diris al ŝi: Nia animo mortu anstataŭ via, se vi ne rakontos pri ĉi tiu nia afero; kaj kiam la Eternulo donos al ni la landon, tiam ni faros al vi favorkoraĵon kaj fidelaĵon. 15 Kaj ŝi malsuprenigis ilin per ŝnuro tra la fenestro; ĉar ŝia domo estis en la muro
 
 de la urbo, kaj ŝi loĝis en la muro. 16 Kaj ŝi diris al ili: Iru sur la monton, por ke ne renkontu vin la postkurantoj, kaj kaŝu vin tie dum tri
 
@@ -15117,16 +14406,11 @@ vin, ĉar morgaŭ la Eternulo faros inter vi miraklojn. 6 Kaj Josuo diris al la 
 
 la popolo. Kaj ili prenis la keston de interligo, kaj preteriris antaŭ
 
-la popolo. 7 Kaj la Eternulo diris al Josuo: En ĉi tiu tago Mi komencos altigi vin antaŭ la okuloj de la tuta Izrael, por ke ili sciu, ke kiel Mi estis kun Moseo, tiel Mi estos kun vi. 8 Kaj vi ordonu al la pas-409
-
-
-troj, kiuj portas la keston de interligo, dirante: Kiam vi venos al la
+la popolo. 7 Kaj la Eternulo diris al Josuo: En ĉi tiu tago Mi komencos altigi vin antaŭ la okuloj de la tuta Izrael, por ke ili sciu, ke kiel Mi estis kun Moseo, tiel Mi estos kun vi. 8 Kaj vi ordonu al la pastroj, kiuj portas la keston de interligo, dirante: Kiam vi venos al la
 
 rando de la akvo de Jordan, tiam stariĝu en Jordan.
 
-9 Kaj Josuo diris al la Izraelidoj: Aliru ĉi tien, kaj aŭskultu la vortojn de la Eternulo, via Dio. 10 Kaj Josuo diris: Per tio vi ekscios, ke la vivanta Dio estas inter vi, kaj ke Li forpelos de antaŭ vi la Kanaanidojn kaj la ˘etidojn kaj la ˘ividojn kaj la Perizidojn kaj la Gir-
-
-gaŝidojn kaj la Amoridojn kaj la Jebusidojn: 11 jen la kesto de interligo de la Sinjoro de la tuta tero transiros antaŭ vi Jordanon. 12 Kaj
+9 Kaj Josuo diris al la Izraelidoj: Aliru ĉi tien, kaj aŭskultu la vortojn de la Eternulo, via Dio. 10 Kaj Josuo diris: Per tio vi ekscios, ke la vivanta Dio estas inter vi, kaj ke Li forpelos de antaŭ vi la Kanaanidojn kaj la ˘etidojn kaj la ˘ividojn kaj la Perizidojn kaj la Girgaŝidojn kaj la Amoridojn kaj la Jebusidojn: 11 jen la kesto de interligo de la Sinjoro de la tuta tero transiros antaŭ vi Jordanon. 12 Kaj
 
 nun prenu al vi dek du virojn el la triboj de Izrael, po unu viro el ĉiu tribo. 13 Kaj kiam la plandoj de la piedoj de la pastroj, kiuj portas la keston de la Eternulo, la Sinjoro de la tuta tero, haltos en la akvo de Jordan, la akvo de Jordan detiriĝos, la akvo, kiu fluas de supre; kaj
 
@@ -15157,15 +14441,11 @@ tribo, 3 kaj ordonu al ili, dirante: Prenu al vi de ĉi tie, el la mezo de
 
 Jordan, kie firme staris la piedoj de la pastroj, dek du ŝtonojn, kaj
 
-transportu ilin kun vi, kaj metu ilin sur la nokthaltejo, kie vi pasigos ĉi tiun nokton. 4 Kaj Josuo alvokis la dek du virojn, kiujn li de-
-
-stinis el la Izraelidoj, po unu viro el ĉiu tribo; 5 kaj Josuo diris al ili: Iru antaŭ la kesto de la Eternulo, via Dio, en la mezo de Jordan, kaj
+transportu ilin kun vi, kaj metu ilin sur la nokthaltejo, kie vi pasigos ĉi tiun nokton. 4 Kaj Josuo alvokis la dek du virojn, kiujn li destinis el la Izraelidoj, po unu viro el ĉiu tribo; 5 kaj Josuo diris al ili: Iru antaŭ la kesto de la Eternulo, via Dio, en la mezo de Jordan, kaj
 
 levu al vi sur vian ŝultron ĉiu po unu ŝtono, laŭ la nombro de la
 
-triboj de la Izraelidoj; 6 por ke ĉi tio estu signo inter vi. Se viaj infanoj morgaŭ demandos vin, dirante: Pro kio estas ĉe vi ĉi tiuj ŝtonoj? 7 tiam vi diros al ili: Pro tio, ke disflankiĝis la akvo de Jordan antaŭ la kesto de interligo de la Eternulo; kiam ĝi iris trans Jordanon, disflankiĝis la akvo de Jordan. Kaj ĉi tiuj ŝtonoj estos memo-
-
-rigaĵo por la Izraelidoj eterne. 8 Kaj la Izraelidoj faris tiel, kiel ordonis Josuo; kaj ili prenis dek du ŝtonojn el meze de Jordan, kiel la
+triboj de la Izraelidoj; 6 por ke ĉi tio estu signo inter vi. Se viaj infanoj morgaŭ demandos vin, dirante: Pro kio estas ĉe vi ĉi tiuj ŝtonoj? 7 tiam vi diros al ili: Pro tio, ke disflankiĝis la akvo de Jordan antaŭ la kesto de interligo de la Eternulo; kiam ĝi iris trans Jordanon, disflankiĝis la akvo de Jordan. Kaj ĉi tiuj ŝtonoj estos memorigaĵo por la Izraelidoj eterne. 8 Kaj la Izraelidoj faris tiel, kiel ordonis Josuo; kaj ili prenis dek du ŝtonojn el meze de Jordan, kiel la
 
 Eternulo diris al Josuo, laŭ la nombro de la triboj de la Izraelidoj;
 
@@ -15202,9 +14482,7 @@ ili timu la Eternulon, vian Dion, en ĉiu tempo.
 
 1 Kaj kiam ĉiuj reĝoj de la Amoridoj, kiuj loĝis transe de Jordan okcidente, kaj ĉiuj reĝoj de la Kanaanidoj, kiuj loĝis apud la maro,
 
-aŭdis, ke la Eternulo elsekigis la akvon de Jordan antaŭ la Izraelidoj, ĝis ili transiris, tiam ektimis ilia koro, kaj ili ne havis plu kura-
-
-ĝon antaŭ la Izraelidoj.
+aŭdis, ke la Eternulo elsekigis la akvon de Jordan antaŭ la Izraelidoj, ĝis ili transiris, tiam ektimis ilia koro, kaj ili ne havis plu kuraĝon antaŭ la Izraelidoj.
 
 2 En tiu tempo la Eternulo diris al Josuo: Faru al vi ŝtonajn tranĉilojn, kaj cirkumcidu la Izraelidojn denove, duan fojon. 3 Kaj Josuo
 
@@ -15215,9 +14493,7 @@ monteto Aralot. 4 Kaj jen estas la kaŭzo, pro kiu Josuo cirkumcidis:
 la tuta popolo, kiu eliris el Egiptujo, la virseksuloj, ĉiuj militkapablaj, mortis en la dezerto, sur la vojo, kiam ili iris el Egiptujo; 5 ĉar cirkumcidita estis la tuta popolo, kiu eliris; sed ĉiuj, kiuj naskiĝis en
 
 
-la dezerto, sur la vojo, kiam ili iris el Egiptujo, ne estis cirkumciditaj. 6 ĉar dum kvardek jaroj la Izraelidoj iris en la dezerto, ĝis la tuta popolo militkapabla, kiu eliris el Egiptujo, elmortis, pro tio, ke ili ne obeis la voĉon de la Eternulo; al ili la Eternulo ĵuris, ke Li ne montros al ili la landon, pri kiu la Eternulo ĵuris al iliaj patroj, ke Li donos al ni landon, en kiu fluas lakto kaj mielo. 7 Iliajn filojn Li starigis anstataŭ ili. Tiujn Josuo cirkumcidis; ĉar ili estis necirkumciditaj, ĉar oni ne cirkumcidis ilin dum la vojo. 8 Kaj kiam estis finita la cirkumcidado de la tuta popolo, ili restis sur sia loko en la tendaro, ĝis ili resaniĝis. 9 Kaj la Eternulo diris al Josuo: Hodiaŭ Mi de-
-
-rulis de vi la hontindaĵon de Egiptujo. Kaj tiu loko ricevis la nomon
+la dezerto, sur la vojo, kiam ili iris el Egiptujo, ne estis cirkumciditaj. 6 ĉar dum kvardek jaroj la Izraelidoj iris en la dezerto, ĝis la tuta popolo militkapabla, kiu eliris el Egiptujo, elmortis, pro tio, ke ili ne obeis la voĉon de la Eternulo; al ili la Eternulo ĵuris, ke Li ne montros al ili la landon, pri kiu la Eternulo ĵuris al iliaj patroj, ke Li donos al ni landon, en kiu fluas lakto kaj mielo. 7 Iliajn filojn Li starigis anstataŭ ili. Tiujn Josuo cirkumcidis; ĉar ili estis necirkumciditaj, ĉar oni ne cirkumcidis ilin dum la vojo. 8 Kaj kiam estis finita la cirkumcidado de la tuta popolo, ili restis sur sia loko en la tendaro, ĝis ili resaniĝis. 9 Kaj la Eternulo diris al Josuo: Hodiaŭ Mi derulis de vi la hontindaĵon de Egiptujo. Kaj tiu loko ricevis la nomon
 
 Gilgal ĝis hodiaŭ.
 
@@ -15258,9 +14534,7 @@ sep jubileajn trumpetojn antaŭ la Eternulo, ekiris kaj ektrumpetis
 
 per la trumpetoj; kaj la kesto de interligo de la Eternulo iris post ili.
 
-9 Kaj la armitoj iris antaŭ la pastroj, kiuj trumpetis per la trumpetoj, kaj la resto de la popolo iris post la kesto; oni iris kaj trumpe-
-
-tis per trumpetoj. 10 Kaj al la popolo Josuo ordonis, dirante: Ne kriu, kaj ne aŭdigu vian voĉon, kaj neniu vorto eliru el via buŝo, ĝis la
+9 Kaj la armitoj iris antaŭ la pastroj, kiuj trumpetis per la trumpetoj, kaj la resto de la popolo iris post la kesto; oni iris kaj trumpetis per trumpetoj. 10 Kaj al la popolo Josuo ordonis, dirante: Ne kriu, kaj ne aŭdigu vian voĉon, kaj neniu vorto eliru el via buŝo, ĝis la
 
 tago, kiam mi diros al vi, ke vi kriu; tiam vi krios. 11 Kaj la kesto de la Eternulo ekiris ĉirkaŭ la urbo, ĉirkaŭiris ĝin unu fojon; kaj ili
 
@@ -15270,15 +14544,11 @@ venis en la tendaron kaj tranoktis en la tendaro.
 
 de la Eternulo. 13 Kaj la sep pastroj, kiuj portis sep jubileajn trumpetojn antaŭ la kesto de la Eternulo, iris kaj senĉese trumpetis per
 
-la trumpetoj; kaj la armitoj iris antaŭ ili, kaj la resto de la popolo iris post la kesto de la Eternulo, kaj oni senĉese trumpetis per trumpetoj. 14 Kaj ili ĉirkaŭiris la urbon en la dua tago unu fojon, kaj reve-
-
-nis en la tendaron. Tiel oni faris dum ses tagoj. 15 En la sepa tago ili leviĝis frue, kiam montriĝis la matena ĉielruĝo, kaj ili ĉirkaŭiris la
+la trumpetoj; kaj la armitoj iris antaŭ ili, kaj la resto de la popolo iris post la kesto de la Eternulo, kaj oni senĉese trumpetis per trumpetoj. 14 Kaj ili ĉirkaŭiris la urbon en la dua tago unu fojon, kaj revenis en la tendaron. Tiel oni faris dum ses tagoj. 15 En la sepa tago ili leviĝis frue, kiam montriĝis la matena ĉielruĝo, kaj ili ĉirkaŭiris la
 
 urbon en la sama maniero sep fojojn; en tiu sola tago ili ĉirkaŭiris
 
-la urbon sep fojojn. 16 Kaj ĉe la sepa fojo, kiam la pastroj trumpetis per la trumpetoj, Josuo diris al la popolo: Ekkriu, ĉar la Eternu-
-
-lo transdonis al vi la urbon. 17 Kaj la urbo estu sub anatemo de la
+la urbon sep fojojn. 16 Kaj ĉe la sepa fojo, kiam la pastroj trumpetis per la trumpetoj, Josuo diris al la popolo: Ekkriu, ĉar la Eternulo transdonis al vi la urbon. 17 Kaj la urbo estu sub anatemo de la
 
 Eternulo, ĝi kaj ĉio, kio estas en ĝi; nur la malĉastistino Raąb restu
 
@@ -15288,9 +14558,7 @@ vi ne anatemiĝu, se vi prenos ion el la anatemitaĵo, kaj por ke vi ne
 
 faligu anatemon sur la tendaron de Izrael kaj ne malfeliĉigu ĝin.
 
-Kaj la tuta arĝento kaj oro, kaj ĉiuj vazoj kupraj kaj feraj, estu sanktigitaj al la Eternulo; en la trezorejon de la Eternulo ili venos. 20 Kaj la popolo ekkriis, kaj oni ektrumpetis per trumpetoj. Kaj kiam la popolo ekaŭdis la sonadon de la trumpeto, la popolo ekkriis per laŭta voĉo; kaj la muro falis malsupren, kaj la popolo eniris en la ur-
-
-bon, ĉiu rekte antaŭen, kaj ili prenis la urbon. 21 Kaj ili ekstermis per glavo ĉion, kio estis en la urbo, la virojn kaj virinojn, junulojn kaj
+Kaj la tuta arĝento kaj oro, kaj ĉiuj vazoj kupraj kaj feraj, estu sanktigitaj al la Eternulo; en la trezorejon de la Eternulo ili venos. 20 Kaj la popolo ekkriis, kaj oni ektrumpetis per trumpetoj. Kaj kiam la popolo ekaŭdis la sonadon de la trumpeto, la popolo ekkriis per laŭta voĉo; kaj la muro falis malsupren, kaj la popolo eniris en la urbon, ĉiu rekte antaŭen, kaj ili prenis la urbon. 21 Kaj ili ekstermis per glavo ĉion, kio estis en la urbo, la virojn kaj virinojn, junulojn kaj
 
 maljunulojn, bovojn kaj ŝafojn kaj azenojn. 22 Kaj al la du viroj, kiuj esplorrigardis la landon, Josuo diris: Iru en la domon de la malĉastistino, kaj elkonduku el tie la virinon, kaj ĉiujn, kiuj estas ĉe ŝi, kiel vi ĵuris al ŝi. 23 Kaj la junuloj esplorrigardintoj iris, kaj elkondukis Raąbon kaj ŝian patron kaj ŝian patrinon kaj ŝiajn fratojn, kaj ĉiujn, kiuj estis ĉe ŝi, kaj ŝian tutan familion ili elkondukis, kaj starigis ilin ekster la tendaron de Izrael. 24 Kaj la urbon oni forbruligis
 
@@ -15317,15 +14585,11 @@ oriente de Bet-El, kaj li diris al ili jene: Iru kaj esplorrigardu la landon. Ka
 
 malgrandnombraj. 4 Kaj iris tien el la popolo ĉirkaŭ tri mil viroj; sed ili forkuris de antaŭ la loĝantoj de Aj. 5 Kaj la loĝantoj de Aj mortigis el ili tridek ses homojn, kaj persekutis ilin de la pordego ĝis ŝe-barim, kaj venkobatis ilin sur la deklivo de la monto; kaj malkuraĝiĝis la koro de la popolo kaj fariĝis kiel akvo. 6 Tiam Josuo disŝiris
 
-siajn vestojn, kaj ĵetis sin vizaĝaltere antaŭ la keston de la Eternulo, restante tiel ĝis la vespero, li kaj la plejaĝuloj de Izrael; kaj ili ŝutis polvon sur siajn kapojn. 7 Kaj Josuo diris: Ho, mia Sinjoro, Eternulo, kial Vi transirigis ĉi tiun popolon trans Jordanon, por transdo-
-
-ni nin en la manon de la Amoridoj, por pereigi nin? ho, kial ni ne
+siajn vestojn, kaj ĵetis sin vizaĝaltere antaŭ la keston de la Eternulo, restante tiel ĝis la vespero, li kaj la plejaĝuloj de Izrael; kaj ili ŝutis polvon sur siajn kapojn. 7 Kaj Josuo diris: Ho, mia Sinjoro, Eternulo, kial Vi transirigis ĉi tiun popolon trans Jordanon, por transdoni nin en la manon de la Amoridoj, por pereigi nin? ho, kial ni ne
 
 restis sur tiu flanko de Jordan? 8 Ho, mia Sinjoro! kion mi povas diri, post kiam Izrael turnis sian dorson al siaj malamikoj? 9 Kiam aŭdos
 
-la Kanaanidoj kaj ĉiuj loĝantoj de la lando, ili ĉirkaŭos nin kaj ekstermos nian nomon de sur la tero; kaj kion Vi faros por Via gran-
-
-da nomo? 10 Tiam la Eternulo diris al Josuo: Leviĝu! por kio vi ĵetis
+la Kanaanidoj kaj ĉiuj loĝantoj de la lando, ili ĉirkaŭos nin kaj ekstermos nian nomon de sur la tero; kaj kion Vi faros por Via granda nomo? 10 Tiam la Eternulo diris al Josuo: Leviĝu! por kio vi ĵetis
 
 vin vizaĝaltere? 11 Izrael pekis, kaj ili agis kontraŭ Mia interligo,
 
@@ -15349,9 +14613,7 @@ montro falis sur Zabdin. 18 Kaj li alirigis lian domon laŭ apartaj homoj, kaj l
 
 filo de Zera˛, el la tribo de Jehuda. 19 Tiam Josuo diris al Aąn: Mia
 
-filo! donu gloron al la Eternulo, Dio de Izrael, kaj faru al Li konfeson, kaj diru al mi, kion vi faris; ne kaŝu antaŭ mi. 20 Kaj Aąn re-
-
-spondis al Josuo, kaj diris: Efektive, mi pekis antaŭ la Eternulo, Dio
+filo! donu gloron al la Eternulo, Dio de Izrael, kaj faru al Li konfeson, kaj diru al mi, kion vi faris; ne kaŝu antaŭ mi. 20 Kaj Aąn respondis al Josuo, kaj diris: Efektive, mi pekis antaŭ la Eternulo, Dio
 
 de Izrael, kaj tiel kaj tiel mi faris. 21 Mi vidis inter la militakiraĵo belan ŝinaran mantelon, kaj ducent siklojn da arĝento, kaj unu
 
@@ -15371,9 +14633,7 @@ Eternulo. Pro tio tiu loko havas la nomon valo A˛or ĝis hodiaŭ.
 
 ĉapitro
 
-1 Kaj la Eternulo diris al Josuo: Ne timu, kaj ne estu malkuraĝa; prenu kun vi ĉiujn militistojn, kaj leviĝu kaj iru al Aj; vidu, Mi trans-
-
-donis en vian manon la reĝon de Aj kaj lian popolon kaj lian urbon
+1 Kaj la Eternulo diris al Josuo: Ne timu, kaj ne estu malkuraĝa; prenu kun vi ĉiujn militistojn, kaj leviĝu kaj iru al Aj; vidu, Mi transdonis en vian manon la reĝon de Aj kaj lian popolon kaj lian urbon
 
 kaj lian landon. 2 Kaj agu kun Aj kaj kun ĝia reĝo, kiel vi agis kun
 
@@ -15381,9 +14641,7 @@ Jeri˛o kaj kun ĝia reĝo; nur ilian militakiraĵon kaj iliajn brutojn vi
 
 povas rabi por vi. Faru insidon malantaŭ la urbo. 3 Kaj leviĝis Josuo
 
-kaj ĉiuj militistoj, por iri al Aj; kaj Josuo elektis tridek mil homojn, bonajn militistojn, kaj sendis ilin nokte, 4 kaj ordonis al ili, dirante: Vidu, vi faros insidon ĉe la urbo, malantaŭ la urbo; no tro malproksimiĝu de la urbo, kaj estu ĉiuj pretaj. 5 Kaj mi, kaj la tuta po-
-
-polo, kiu estas kun mi, alproksimiĝos al la urbo. Kaj kiam ili eliros
+kaj ĉiuj militistoj, por iri al Aj; kaj Josuo elektis tridek mil homojn, bonajn militistojn, kaj sendis ilin nokte, 4 kaj ordonis al ili, dirante: Vidu, vi faros insidon ĉe la urbo, malantaŭ la urbo; no tro malproksimiĝu de la urbo, kaj estu ĉiuj pretaj. 5 Kaj mi, kaj la tuta popolo, kiu estas kun mi, alproksimiĝos al la urbo. Kaj kiam ili eliros
 
 kontraŭ nin, kiel antaŭe, ni forkuros de ili. 6 Kaj ili eliros post ni, ĝis
 
@@ -15400,9 +14658,7 @@ ilin, kaj ili iris en insidejon, kaj ili eksidis inter Bet-El kaj Aj, okcidente 
 
 10 Kaj Josuo leviĝis frue matene, kaj ordigis la popolon, kaj ekiris li kaj la plejaĝuloj de Izrael antaŭ la popolo al Aj. 11 Kaj ĉiuj militistoj, kiuj estis kun li, iris, kaj alproksimiĝis, kaj venis antaŭ la urbon, kaj starigis sian tendaron norde de Aj; kaj inter ili kaj Aj estis valo. 12 Kaj li prenis ĉirkaŭ kvin mil homojn, kaj aranĝis ilin inside
 
-inter Bet-El kaj Aj, okcidente de Aj. 13 Kaj la popolo starigis la tutan tendaron, kiu estis norde de la urbo, tiel, ke ĝia fina parto es-
-
-tis okcidente de la urbo. Kaj Josuo iris en tiu nokto en la mezon de
+inter Bet-El kaj Aj, okcidente de Aj. 13 Kaj la popolo starigis la tutan tendaron, kiu estis norde de la urbo, tiel, ke ĝia fina parto estis okcidente de la urbo. Kaj Josuo iris en tiu nokto en la mezon de
 
 la valo. 14 Kiam la reĝo de Aj tion ekvidis, tiam la loĝantoj de la urbo rapide leviĝis kaj eliris kontraŭ Izraelon milite, li kaj lia tuta popolo, sur difinitan lokon antaŭ la valo. Kaj li ne sciis, ke estas kontraŭ li insido malantaŭ la urbo. 15 Kaj Josuo kaj la tuta Izrael ŝajnigis sin venkobatitaj de ili, kaj ekkuris en la direkto al la dezerto. 16 Kaj ili per krio vokis la tutan popolon, kiu estis en la urbo, por persekuti
 
@@ -15437,10 +14693,7 @@ kaj amasigis super ĝi grandan amason da ŝtonoj, kiu restis ĝis hodiaŭ.
 
 30 Tiam Josuo konstruis sur la monto Ebal altaron al la Eternulo, Dio de Izrael, 31 kiel ordonis Moseo, servanto de la Eternulo, al
 
-la Izraelidoj, kiel estas skribite en la libro de instruo de Moseo, altaron el ŝtonoj nehakitaj, sur kiujn oni ne levis feron. Kaj oni alportis sur ĝi bruloferojn al la Eternulo, kaj oni buĉis pacoferojn. 32 Kaj li skribis tie sur la ŝtonoj kopion de la instruo de Moseo, kiun li skribis antaŭ la Izraelidoj. 33 Kaj la tuta Izrael kaj liaj plejaĝuloj kaj ofi-420
-
-
-cistoj kaj liaj juĝistoj staris ĉe ambaŭ flankoj de la kesto, kontraŭ la pastroj Levidoj, kiuj portis la keston de interligo de la Eternulo, kiel la fremduloj, tiel ankaŭ la indiĝenoj; duono staris kontraŭ la monto Gerizim, kaj la dua duono kontraŭ la monto Ebal, kiel ordonis
+la Izraelidoj, kiel estas skribite en la libro de instruo de Moseo, altaron el ŝtonoj nehakitaj, sur kiujn oni ne levis feron. Kaj oni alportis sur ĝi bruloferojn al la Eternulo, kaj oni buĉis pacoferojn. 32 Kaj li skribis tie sur la ŝtonoj kopion de la instruo de Moseo, kiun li skribis antaŭ la Izraelidoj. 33 Kaj la tuta Izrael kaj liaj plejaĝuloj kaj oficistoj kaj liaj juĝistoj staris ĉe ambaŭ flankoj de la kesto, kontraŭ la pastroj Levidoj, kiuj portis la keston de interligo de la Eternulo, kiel la fremduloj, tiel ankaŭ la indiĝenoj; duono staris kontraŭ la monto Gerizim, kaj la dua duono kontraŭ la monto Ebal, kiel ordonis
 
 antaŭe Moseo, servanto de la Eternulo, por beni la popolon. 34 Kaj
 
@@ -15454,9 +14707,7 @@ infanoj, kaj fremduloj, kiuj estis inter ili.
 
 1 Kaj kiam aŭdis ĉiuj reĝoj, kiuj loĝis trans Jordan, sur la monto kaj
 
-en la valo, kaj sur la tuta bordo de la Granda Maro kontraŭ Lebanon, la ˘etidoj, kaj la Amoridoj, la Kanaanidoj, la Perizidoj, la ˘ivi-
-
-doj, kaj la Jebusidoj, 2 ili kolektiĝis kune, por militi unuanime kontraŭ Josuo kaj kontraŭ Izrael.
+en la valo, kaj sur la tuta bordo de la Granda Maro kontraŭ Lebanon, la ˘etidoj, kaj la Amoridoj, la Kanaanidoj, la Perizidoj, la ˘ividoj, kaj la Jebusidoj, 2 ili kolektiĝis kune, por militi unuanime kontraŭ Josuo kaj kontraŭ Izrael.
 
 3 Kaj la loĝantoj de Gibeon aŭdis, kion faris Josuo al Jeri˛o kaj al
 
@@ -15624,9 +14875,7 @@ li lasis neniun restanton, simile al ĉio, kion li faris al Eglon; kaj li ekster
 
 en ĝi; li lasis neniun restanton; kiel li faris al ˘ebron, tiel li faris al Debir kaj al ĝia reĝo, kaj kiel li faris al Libna kaj al ĝia reĝo.
 
-40 Kaj Josuo venkobatis la tutan landon sur la monto, kaj la sudan kaj la malaltan kaj la deklivan, kaj ĉiujn iliajn reĝojn; li lasis neniun restanton, kaj li ekstermis ĉion vivantan, kiel ordonis la Eter-
-
-nulo, Dio de Izrael. 41 Kaj Josuo batis ilin de Kadeŝ-Barnea ĝis Gaza,
+40 Kaj Josuo venkobatis la tutan landon sur la monto, kaj la sudan kaj la malaltan kaj la deklivan, kaj ĉiujn iliajn reĝojn; li lasis neniun restanton, kaj li ekstermis ĉion vivantan, kiel ordonis la Eternulo, Dio de Izrael. 41 Kaj Josuo batis ilin de Kadeŝ-Barnea ĝis Gaza,
 
 kaj la tutan landon Goŝen, ĝis Gibeon. 42 Kaj ĉiujn tiujn reĝojn kaj
 
@@ -15639,9 +14888,7 @@ iliajn landojn Josuo prenis per unu fojo; ĉar la Eternulo, Dio de Izrael, batal
 
 Madon, kaj al la reĝo de ŝimron kaj al la reĝo de A˛ŝaf, 2 kaj al la
 
-reĝoj, kiuj loĝis norde sur la monto, kaj sur la stepo sude de Kinerot, kaj sur la malaltaĵo, kaj en Nafot-Dor apud la maro, 3 al la Ka-
-
-naanidoj oriente kaj okcidente, kaj al la Amoridoj kaj ˘etidoj kaj
+reĝoj, kiuj loĝis norde sur la monto, kaj sur la stepo sude de Kinerot, kaj sur la malaltaĵo, kaj en Nafot-Dor apud la maro, 3 al la Kanaanidoj oriente kaj okcidente, kaj al la Amoridoj kaj ˘etidoj kaj
 
 Perizidoj, kaj Jebusidoj sur la monto, kaj al la ˘ividoj sub ˘ermon
 
@@ -15661,9 +14908,7 @@ manojn de la Izraelidoj, kaj ĉi tiuj batis ilin, kaj persekutis ilin ĝis Grand
 
 ĝian reĝon li mortigis per glavo; ĉar ˘acor antaŭe estis la ĉefa el ĉiuj tiuj regnoj. 11 Kaj ili mortigis per glavo ĉion vivantan, kio estis en ĝi; ili ekstermis tiel, ke restis neniu animo; kaj ˘acoron li forbruligis
 
-per fajro. 12 Kaj ĉiujn urbojn de tiuj reĝoj kaj ĉiujn iliajn reĝojn Josuo prenis, kaj mortigis ilin per glavo, ekstermis ilin, kiel ordonis Moseo, servanto de la Eternulo. 13 Sed ĉiujn urbojn, kiuj staris sur montetoj, la Izraelidoj ne forbruligis; nur ˘acoron solan Josuo forbru-
-
-ligis. 14 Kaj la tutan akireblaĵon el tiuj urboj kaj la brutojn la Izraelidoj rabis al si; nur ĉiujn homojn ili mortigis per glavo, ĝis ili ekstermis ilin, restigante neniun animon. 15 Kiel la Eternulo ordonis al Sia
+per fajro. 12 Kaj ĉiujn urbojn de tiuj reĝoj kaj ĉiujn iliajn reĝojn Josuo prenis, kaj mortigis ilin per glavo, ekstermis ilin, kiel ordonis Moseo, servanto de la Eternulo. 13 Sed ĉiujn urbojn, kiuj staris sur montetoj, la Izraelidoj ne forbruligis; nur ˘acoron solan Josuo forbruligis. 14 Kaj la tutan akireblaĵon el tiuj urboj kaj la brutojn la Izraelidoj rabis al si; nur ĉiujn homojn ili mortigis per glavo, ĝis ili ekstermis ilin, restigante neniun animon. 15 Kiel la Eternulo ordonis al Sia
 
 servanto Moseo, tiel Moseo ordonis al Josuo, kaj tiel faris Josuo; li
 
@@ -15673,9 +14918,7 @@ mankigis nenion el ĉio, kion la Eternulo ordonis al Moseo.
 
 tutan sudan parton kaj la tutan landon Goŝen kaj la malaltaĵon kaj
 
-la stepon kaj la monton de Izrael kun ĝia bazo; 17 de la monto ˘alak, kiu leviĝas en la direkto al Seir, ĝis Baal-Gad en la valo de Le-
-
-banon, sub la monto ˘ermon; kaj ĉiujn iliajn reĝojn li prenis, kaj
+la stepon kaj la monton de Izrael kun ĝia bazo; 17 de la monto ˘alak, kiu leviĝas en la direkto al Seir, ĝis Baal-Gad en la valo de Lebanon, sub la monto ˘ermon; kaj ĉiujn iliajn reĝojn li prenis, kaj
 
 batis ilin kaj mortigis ilin. 18 Dum longa tempo Josuo militis kontraŭ
 
@@ -15782,9 +15025,7 @@ estas meze de la valo, kaj la tutan ebenaĵon Medba ĝis Dibon; 10 kaj
 
 ĉiujn urbojn de Si˛on, reĝo de la Amoridoj, kiu regis en ˘eŝbon, ĝis
 
-la limo de la Amonidoj; 11 kaj Gileadon, kaj la regionon de la Geŝuridoj kaj Maaątidoj, kaj la tutan monton ˘ermon, kaj la tutan Ba-
-
-ŝanon ĝis Salą; 12 la tutan regnon de Og en Baŝan, kiu regis en Aŝtarot kaj Edrei. Li restis el la Rafaidoj. Kaj Moseo venkobatis ilin, kaj forpelis ilin. 13 Sed la Izraelidoj ne forpelis la Geŝuridojn kaj la Ma-430
+la limo de la Amonidoj; 11 kaj Gileadon, kaj la regionon de la Geŝuridoj kaj Maaątidoj, kaj la tutan monton ˘ermon, kaj la tutan Baŝanon ĝis Salą; 12 la tutan regnon de Og en Baŝan, kiu regis en Aŝtarot kaj Edrei. Li restis el la Rafaidoj. Kaj Moseo venkobatis ilin, kaj forpelis ilin. 13 Sed la Izraelidoj ne forpelis la Geŝuridojn kaj la Ma-430
 
 
 aątidojn; kaj la Geŝuridoj kaj la Maahatidoj restis inter la Izraelidoj ĝis nun. 14 Nur al la tribo de Levi li ne donis heredan parton; la
@@ -15857,17 +15098,13 @@ sendis min el Kadeŝ-Barnea, por esplorrigardi la landon; kaj mi alportis al li 
 kun mi, malkuraĝigis la koron de la popolo; sed mi obeis la Eternulon, mian Dion. 9 Kaj Moseo ĵuris en tiu tago, dirante: La tero, sur
 
 
-kiu paŝis via piedo, estos posedaĵo por vi kaj por viaj filoj eterne, ĉar vi obeis la Eternulon, mian Dion. 10 Kaj nun jen la Eternulo konservis min viva, kiel Li diris. Nun pasis kvardek kvin jaroj de tiu tempo, kiam la Eternulo diris tion al Moseo, dum Izrael iradis en la de-
-
-zerto; kaj nun jen mi havas la aĝon de okdek kvin jaroj. 11 Ankoraŭ
+kiu paŝis via piedo, estos posedaĵo por vi kaj por viaj filoj eterne, ĉar vi obeis la Eternulon, mian Dion. 10 Kaj nun jen la Eternulo konservis min viva, kiel Li diris. Nun pasis kvardek kvin jaroj de tiu tempo, kiam la Eternulo diris tion al Moseo, dum Izrael iradis en la dezerto; kaj nun jen mi havas la aĝon de okdek kvin jaroj. 11 Ankoraŭ
 
 hodiaŭ mi estas tiel forta, kiel en la tago, kiam Moseo min sendis;
 
 kiom da forto mi tiam havis, tiom mi nun havas por la milito, por
 
-eliri kaj eniri. 12 Donu do al mi nun ĉi tiun monton, pri kiu la Eternulo parolis en tiu tago; ĉar vi aŭdis en tiu tago, ke tie estas Ana-
-
-kidoj kaj grandaj kaj fortikigitaj urboj; eble la Eternulo estos kun mi kaj mi forpelos ilin, kiel diris la Eternulo. 13 Tiam Josuo benis lin, kaj donis ˘ebronon al Kaleb, filo de Jefune, kiel posedaĵon. 14 Tial ˘ebron fariĝis posedaĵo de Kaleb, filo de Jefune, la Kenizido, ĝis la nuna tago; pro tio, ke li obeis la Eternulon, Dion de Izrael. 15 Kaj la
+eliri kaj eniri. 12 Donu do al mi nun ĉi tiun monton, pri kiu la Eternulo parolis en tiu tago; ĉar vi aŭdis en tiu tago, ke tie estas Anakidoj kaj grandaj kaj fortikigitaj urboj; eble la Eternulo estos kun mi kaj mi forpelos ilin, kiel diris la Eternulo. 13 Tiam Josuo benis lin, kaj donis ˘ebronon al Kaleb, filo de Jefune, kiel posedaĵon. 14 Tial ˘ebron fariĝis posedaĵo de Kaleb, filo de Jefune, la Kenizido, ĝis la nuna tago; pro tio, ke li obeis la Eternulon, Dion de Izrael. 15 Kaj la
 
 nomo de ˘ebron antaŭe estis urbo de Arba, granda homo inter la
 
@@ -15898,9 +15135,7 @@ monto, kiu estas okcidente kontraŭ la valo de Hinom, kiu estas ĉe
 
 la fino de la valo Refaim norde. 9 Kaj de la supro de la monto la limo
 
-turniĝas al la fonto de la akvo Neftoa˛ kaj iras al la urboj de la monto Efron; kaj la limo turniĝas al Baala, kiu estas Kirjat-Jearim. 10 Kaj la limo turniĝas de Baala okcidenten al la monto ŝeir, kaj iras preter la norda flanko de la monto Jearim, kiu estas Kesalon, kaj mal-
-
-leviĝas al Bet-ŝemeŝ kaj iras al Timna; 11 kaj la limo iras preter la
+turniĝas al la fonto de la akvo Neftoa˛ kaj iras al la urboj de la monto Efron; kaj la limo turniĝas al Baala, kiu estas Kirjat-Jearim. 10 Kaj la limo turniĝas de Baala okcidenten al la monto ŝeir, kaj iras preter la norda flanko de la monto Jearim, kiu estas Kesalon, kaj malleviĝas al Bet-ŝemeŝ kaj iras al Timna; 11 kaj la limo iras preter la
 
 norda flanko de Ekron; kaj la limo turniĝas al ŝikron kaj pasas tra
 
@@ -15916,9 +15151,7 @@ Anak (tio estas ˘ebron). 14 Kaj Kaleb elpelis el tie la tri filojn de
 
 Anak: ŝeŝaj kaj A˛iman kaj Talmaj, la naskitojn de Anak. 15 Kaj de
 
-tie li iris al la loĝantoj de Debir; la nomo de Debir antaŭe estis Kirjat-Sefer. 16 Kaj Kaleb diris: Kiu venkobatos Kirjat-Seferon kaj pre-
-
-nos ĝin, al tiu mi donos mian filinon A˛sa kiel edzinon. 17 Kaj prenis ĝin Otniel, filo de Kenaz, frato de Kaleb; kaj li donis al li sian
+tie li iris al la loĝantoj de Debir; la nomo de Debir antaŭe estis Kirjat-Sefer. 16 Kaj Kaleb diris: Kiu venkobatos Kirjat-Seferon kaj prenos ĝin, al tiu mi donos mian filinon A˛sa kiel edzinon. 17 Kaj prenis ĝin Otniel, filo de Kenaz, frato de Kaleb; kaj li donis al li sian
 
 filinon A˛sa kiel edzinon. 18 Kaj kiam ŝi venis, ŝi instigis lin peti de ŝia patro kampon. Kaj ŝi malsupreniĝis de la azeno, kaj Kaleb diris
 
@@ -15931,9 +15164,7 @@ al ŝi: Kio estas al vi? 19 Kaj ŝi diris: Donu al mi benon; ĉar vi donis al mi
 
 limo de Edom sude, estis: Kabceel kaj Eder kaj Jagur 22 kaj Kina kaj
 
-Dimona kaj Adada 23 kaj Kedeŝ kaj ˘acor kaj Jitnan, 24 Zif kaj Telem kaj Bealot 25 kaj ˘acor-˘adata kaj Keriot-˘ecron (tio estas ˘a-
-
-cor), 26 Amam kaj ŝema kaj Molada 27 kaj ˘acar-Gada kaj ˘eŝmon
+Dimona kaj Adada 23 kaj Kedeŝ kaj ˘acor kaj Jitnan, 24 Zif kaj Telem kaj Bealot 25 kaj ˘acor-˘adata kaj Keriot-˘ecron (tio estas ˘acor), 26 Amam kaj ŝema kaj Molada 27 kaj ˘acar-Gada kaj ˘eŝmon
 
 kaj Bet-Pelet 28 kaj ˘acar-ŝual kaj Beer-ŝeba kaj Bizjotja, 29 Baala
 
@@ -15969,9 +15200,7 @@ Keila kaj A˛zib kaj Mareŝa: naŭ urboj kaj iliaj vilaĝoj.
 
 vilaĝoj, ĝis la torento Egipta; kaj la Granda Maro estas la limo.
 
-48 Kaj sur la monto: ŝamir kaj Jatir kaj So˛o 49 kaj Dana kaj Kirjat-Sana (tio estas Debir) 50 kaj Anab kaj Eŝtemo kaj Anim 51 kaj Go-
-
-ŝen kaj ˘olon kaj Gilo: dek unu urboj kaj iliaj vilaĝoj.
+48 Kaj sur la monto: ŝamir kaj Jatir kaj So˛o 49 kaj Dana kaj Kirjat-Sana (tio estas Debir) 50 kaj Anab kaj Eŝtemo kaj Anim 51 kaj Goŝen kaj ˘olon kaj Gilo: dek unu urboj kaj iliaj vilaĝoj.
 
 52 Arab kaj Duma kaj Eŝan 53 kaj Janum kaj Bet-Tapua˛ kaj Afeka
 
@@ -16014,14 +15243,10 @@ kaj Efraim, filoj de Jozef. 5 Kaj la regiono de la Efraimidoj estis laŭ iliaj f
 
 kaj la limo turniĝas orienten ĉe Taanat-ŝilo, kaj trapasas ĝin orienten al Janoa˛. 7 Kaj ĝi malleviĝas de Janoaąl Atarot kaj Naara, kaj
 
-tuŝas Jeri˛on, kaj finiĝas ĉe Jordan. 8 De Tapua˛ la limo iras okcidenten al la torento Kana, kaj finiĝas ĉe la maro. Tio estas la pose-
-
-daĵo de la tribo de la Efraimidoj laŭ iliaj familioj; 9 kaj la urboj, kiuj
+tuŝas Jeri˛on, kaj finiĝas ĉe Jordan. 8 De Tapua˛ la limo iras okcidenten al la torento Kana, kaj finiĝas ĉe la maro. Tio estas la posedaĵo de la tribo de la Efraimidoj laŭ iliaj familioj; 9 kaj la urboj, kiuj
 
 
-estas apartigitaj por la Efraimidoj meze de la posedaĵo de la Manaseidoj, ĉiuj urboj kun iliaj vilaĝoj. 10 Kaj ili ne forpelis la Kanaanidojn, kiuj loĝis en Gezer; kaj la Kanaanidoj restis meze de la Efrai-
-
-midoj ĝis la nuna tago, servante kiel tributuloj.
+estas apartigitaj por la Efraimidoj meze de la posedaĵo de la Manaseidoj, ĉiuj urboj kun iliaj vilaĝoj. 10 Kaj ili ne forpelis la Kanaanidojn, kiuj loĝis en Gezer; kaj la Kanaanidoj restis meze de la Efraimidoj ĝis la nuna tago, servante kiel tributuloj.
 
 ĉapitro
 
@@ -16037,9 +15262,7 @@ la naskitoj de Manase, filo de Jozef, la virseksuloj, laŭ iliaj familioj.
 
 Manase, ne havis filojn, sed nur filinojn; jen estas la nomoj de liaj
 
-filinoj: Ma˛la, kaj Noa, ˘ogla, Milka, kaj Tirca. 4 Kaj ili aliris al la pastro Eleazar, kaj al Josuo, filo de Nun, kaj al la estroj, dirante: La Eternulo ordonis al Moseo doni al ni posedaĵon meze de niaj fratoj. Kaj li donis al ili, konforme al la diro de la Eternulo, posedaĵon inter la fratoj de ilia patro. 5 Kaj Manase ricevis dek parcelojn, krom la lando Gileada kaj Baŝana, kiu estas transe de Jordan; 6 ĉar la filinoj de Manase ricevis posedaĵon inter liaj filoj, kaj la lando Gileada estis por la ceteraj filoj de Manase. 7 Kaj la limo de Manase es-
-
-tis de Aŝer ĝis Mi˛metat, kiu estas kontraŭ ŝeęm; kaj la limo iras
+filinoj: Ma˛la, kaj Noa, ˘ogla, Milka, kaj Tirca. 4 Kaj ili aliris al la pastro Eleazar, kaj al Josuo, filo de Nun, kaj al la estroj, dirante: La Eternulo ordonis al Moseo doni al ni posedaĵon meze de niaj fratoj. Kaj li donis al ili, konforme al la diro de la Eternulo, posedaĵon inter la fratoj de ilia patro. 5 Kaj Manase ricevis dek parcelojn, krom la lando Gileada kaj Baŝana, kiu estas transe de Jordan; 6 ĉar la filinoj de Manase ricevis posedaĵon inter liaj filoj, kaj la lando Gileada estis por la ceteraj filoj de Manase. 7 Kaj la limo de Manase estis de Aŝer ĝis Mi˛metat, kiu estas kontraŭ ŝeęm; kaj la limo iras
 
 dekstren, al la loĝantoj de En-Tapua˛. 8 Manase ricevis la landon
 
@@ -16078,10 +15301,7 @@ malgraŭ ke ili estas fortaj.
 
 ĉapitro
 
-1 Kaj la tuta komunumo de la Izraelidoj kolektiĝis en ŝilo, kaj ili starigis tie la tabernaklon de kunveno; kaj la lando estis jam submetita al ili. 2 Kaj restis inter la Izraelidoj ankoraŭ sep triboj, al kiuj an-438
-
-
-koraŭ ne estis disdividita ilia hereda posedaĵo. 3 Kaj Josuo diris al la Izraelidoj: is kiam vi prokrastos iri kaj ekposedi la landon, kiun
+1 Kaj la tuta komunumo de la Izraelidoj kolektiĝis en ŝilo, kaj ili starigis tie la tabernaklon de kunveno; kaj la lando estis jam submetita al ili. 2 Kaj restis inter la Izraelidoj ankoraŭ sep triboj, al kiuj ankoraŭ ne estis disdividita ilia hereda posedaĵo. 3 Kaj Josuo diris al la Izraelidoj: is kiam vi prokrastos iri kaj ekposedi la landon, kiun
 
 donis al vi la Eternulo, Dio de viaj patroj? 4 Elektu al vi po tri homoj el ĉiu tribo, kaj mi sendos ilin, ke ili leviĝu kaj trairu la landon kaj priskribu ĝin laŭ ĝiaj heredaj partoj kaj venu al mi. 5 Kaj dividu
 
@@ -16187,9 +15407,7 @@ de la Aŝeridoj, laŭ iliaj familioj, tiuj urboj kaj iliaj vilaĝoj.
 
 Adami-Nekeb, kaj Jabneel, ĝis Lakum; kaj ĝi finiĝas ĉe Jordan. 34 Kaj
 
-la limio turniĝas okcidenten al Aznot-Tabor, kaj eliras de tie al ˘ukok, kaj kuntuŝiĝas al Zebulun sude, kaj al Aŝer ĝi kuntuŝiĝas ok-
-
-cidente, kaj al Jehuda ĉe Jordan oriente. 35 Kaj fortikigitaj urboj: Cidim, Cer kaj ˘amat, Rakat kaj Kineret 36 kaj Adama kaj Rama kaj
+la limio turniĝas okcidenten al Aznot-Tabor, kaj eliras de tie al ˘ukok, kaj kuntuŝiĝas al Zebulun sude, kaj al Aŝer ĝi kuntuŝiĝas okcidente, kaj al Jehuda ĉe Jordan oriente. 35 Kaj fortikigitaj urboj: Cidim, Cer kaj ˘amat, Rakat kaj Kineret 36 kaj Adama kaj Rama kaj
 
 ˘acor 37 kaj Kedeŝ kaj Edrei kaj En-˘acor 38 kaj Jiron kaj Migdal-
 
@@ -16288,9 +15506,7 @@ kampon de la urbo kaj ĝiajn vilaĝojn oni donis al Kaleb, filo de Jefune, kiel 
 13 Kaj al la filoj de la pastro Aaron oni donis la urbon de rifuĝo
 
 
-por mortiginto ˘ebron kaj ĝiajn ĉirkaŭaĵojn, kaj Libna kaj ĝiajn ĉirkaŭaĵojn, 14 kaj Jatir kaj ĝiajn ĉirkaŭaĵojn, kaj Eŝtemoa kaj ĝiajn ĉir-kaŭaĵojn, 15 kaj ˘olon kaj ĝiajn ĉirkaŭaĵojn, kaj Debir kaj ĝiajn ĉir-
-
-kaŭaĵojn, 16 kaj Ain kaj ĝiajn ĉirkaŭaĵojn, kaj Juta kaj ĝiajn ĉirkaŭaĵojn, Bet-ŝemeŝ kaj ĝiajn ĉirkaŭaĵojn: naŭ urbojn de tiuj du triboj.
+por mortiginto ˘ebron kaj ĝiajn ĉirkaŭaĵojn, kaj Libna kaj ĝiajn ĉirkaŭaĵojn, 14 kaj Jatir kaj ĝiajn ĉirkaŭaĵojn, kaj Eŝtemoa kaj ĝiajn ĉir-kaŭaĵojn, 15 kaj ˘olon kaj ĝiajn ĉirkaŭaĵojn, kaj Debir kaj ĝiajn ĉirkaŭaĵojn, 16 kaj Ain kaj ĝiajn ĉirkaŭaĵojn, kaj Juta kaj ĝiajn ĉirkaŭaĵojn, Bet-ŝemeŝ kaj ĝiajn ĉirkaŭaĵojn: naŭ urbojn de tiuj du triboj.
 
 17 Kaj de la tribo de Benjamen: Gibeon kaj ĝiajn ĉirkaŭaĵojn, Geba
 
@@ -16316,9 +15532,7 @@ por la familioj de la restintaj Kehatidoj estis dek.
 
 27 Kaj al la Gerŝonidoj, el la familioj de la Levidoj, oni donis de
 
-la duontribo de Manase la rifuĝurbon por mortiginto Golan en Baŝan kaj ĝiajn ĉirkaŭaĵojn, kaj Beeŝtera kaj ĝiajn ĉirkaŭaĵojn: du ur-
-
-bojn. 28 Kaj de la tribo de Isaąr: Kiŝjon kaj ĝiajn ĉirkaŭaĵojn, Dabrat kaj ĝiajn ĉirkaŭaĵojn, 29 Jarmut kaj ĝiajn ĉirkaŭaĵojn, En-Ganim
+la duontribo de Manase la rifuĝurbon por mortiginto Golan en Baŝan kaj ĝiajn ĉirkaŭaĵojn, kaj Beeŝtera kaj ĝiajn ĉirkaŭaĵojn: du urbojn. 28 Kaj de la tribo de Isaąr: Kiŝjon kaj ĝiajn ĉirkaŭaĵojn, Dabrat kaj ĝiajn ĉirkaŭaĵojn, 29 Jarmut kaj ĝiajn ĉirkaŭaĵojn, En-Ganim
 
 kaj ĝiajn ĉirkaŭaĵojn: kvar urbojn. 30 Kaj de la tribo de Aŝer: Miŝal
 
@@ -16353,17 +15567,13 @@ tribo de Gad: la rifuĝurbon por mortiginto Ramot en Gilead kaj
 
 la Izraelidoj estis kvardek ok urboj kaj iliaj ĉirkaŭaĵoj. 42 Tiuj urboj estis ĉiu urbo kun ĝiaj ĉirkaŭaĵoj; tiel estis kun ĉiuj tiuj urboj. 43 Kaj la Eternulo donis al la Izraelidoj la tutan landon, kiun doni Li ĵuris
 
-al iliaj patroj; kaj ili ekposedis ĝin kaj enloĝiĝis en ĝi. 44 Kaj la Eternulo donis al ili trankvilecon ĉirkaŭe, konforme al ĉio, kion Li ĵuris al iliaj patroj; kaj neniu homo el ĉiuj iliaj malamikoj rezistis an-taŭ ili; ĉiujn iliajn malamikojn la Eternulo transdonis en iliajn ma-
-
-nojn. 45 Ne mankis eĉ unu vorto el ĉiuj bonaj vortoj, kiujn la Eternulo diris al la domo de Izrael; ĉio plenumiĝis.
+al iliaj patroj; kaj ili ekposedis ĝin kaj enloĝiĝis en ĝi. 44 Kaj la Eternulo donis al ili trankvilecon ĉirkaŭe, konforme al ĉio, kion Li ĵuris al iliaj patroj; kaj neniu homo el ĉiuj iliaj malamikoj rezistis an-taŭ ili; ĉiujn iliajn malamikojn la Eternulo transdonis en iliajn manojn. 45 Ne mankis eĉ unu vorto el ĉiuj bonaj vortoj, kiujn la Eternulo diris al la domo de Izrael; ĉio plenumiĝis.
 
 ĉapitro
 
 1 Tiam Josuo alvokis la Rubenidojn kaj la Gadidojn kaj la duontribon de Manase; 2 kaj li diris al ili: Vi plenumis ĉion, kion ordonis al vi Moseo, servanto de la Eternulo, kaj vi obeis mian voĉon en ĉio,
 
-kion mi ordonis al vi. 3 Vi ne forlasis viajn fratojn dum longa tempo ĝis nun, kaj vi plenumis la deciditaĵon laŭ la ordono de la Eter-
-
-nulo, via Dio. 4 Nun la Eternulo, via Dio, donis ripozon al viaj fratoj, kiel Li diris al ili; turnu do vin nun, kaj iru al viaj tendoj sur la teron de via posedaĵo, kiun donis al vi Moseo, servanto de la Eternulo, transe de Jordan. 5 Sed forte penu plenumi la ordonojn kaj la
+kion mi ordonis al vi. 3 Vi ne forlasis viajn fratojn dum longa tempo ĝis nun, kaj vi plenumis la deciditaĵon laŭ la ordono de la Eternulo, via Dio. 4 Nun la Eternulo, via Dio, donis ripozon al viaj fratoj, kiel Li diris al ili; turnu do vin nun, kaj iru al viaj tendoj sur la teron de via posedaĵo, kiun donis al vi Moseo, servanto de la Eternulo, transe de Jordan. 5 Sed forte penu plenumi la ordonojn kaj la
 
 instruon, kiujn donis al vi Moseo, servanto de la Eternulo, por ami
 
@@ -16377,13 +15587,9 @@ en Baŝan, kaj al la dua duono Josuo donis posedaĵon kun iliaj fratoj transe de
 
 iliaj tendoj, li benis ilin. 8 Kaj li diris al ili jene: Kun granda riĉaĵo vi reiras nun al viaj tendoj, kaj kun tre granda brutaro, kun arĝento kaj
 
-kun oro kaj kun kupro kaj kun fero, kaj kun tre multe da vestoj; dividu la militakiron, kiun vi ricevis de viaj malamikoj, kun viaj fra-
+kun oro kaj kun kupro kaj kun fero, kaj kun tre multe da vestoj; dividu la militakiron, kiun vi ricevis de viaj malamikoj, kun viaj fratoj.
 
-toj.
-
-9 Kaj turniĝis la Rubenidoj kaj la Gadidoj kaj la duontribo de Manase, kaj foriris de la Izraelidoj el ŝilo, kiu estas en la lando Kana-
-
-ana, por iri en la landon Gilead, en la landon de ilia posedaĵo, kiun
+9 Kaj turniĝis la Rubenidoj kaj la Gadidoj kaj la duontribo de Manase, kaj foriris de la Izraelidoj el ŝilo, kiu estas en la lando Kanaana, por iri en la landon Gilead, en la landon de ilia posedaĵo, kiun
 
 ili ekposedis laŭ la ordono de la Eternulo per Moseo. 10 Kaj ili venis en la distriktojn ĉe Jordan, kiuj estas en la lando Kanaana; kaj
 
@@ -16400,9 +15606,7 @@ aŭdis, tiam la tuta komunumo de la Izraelidoj kolektiĝis en ŝilo, por
 iri kontraŭ ilin milite.
 
 
-13 Kaj la Izraelidoj sendis al la Rubenidoj kaj la Gadidoj kaj la duontribo de Manase en la landon Gilead Pineąson, filon de la pas-
-
-tro Eleazar, 14 kaj kun li dek ĉefojn, po unu ĉefo el tribo, el ĉiuj triboj de Izrael; kaj ĉiu el ili estis estro de patrodomo inter la miloj de Izrael. 15 Kaj ili venis al la Rubenidoj kaj la Gadidoj kaj la duontribo de Manase en la landon Gilead, kaj ekparolis al ili, dirante: 16 Tiel diras la tuta komunumo de la Eternulo: Kio estas ĉi tiu krimo, kiun
+13 Kaj la Izraelidoj sendis al la Rubenidoj kaj la Gadidoj kaj la duontribo de Manase en la landon Gilead Pineąson, filon de la pastro Eleazar, 14 kaj kun li dek ĉefojn, po unu ĉefo el tribo, el ĉiuj triboj de Izrael; kaj ĉiu el ili estis estro de patrodomo inter la miloj de Izrael. 15 Kaj ili venis al la Rubenidoj kaj la Gadidoj kaj la duontribo de Manase en la landon Gilead, kaj ekparolis al ili, dirante: 16 Tiel diras la tuta komunumo de la Eternulo: Kio estas ĉi tiu krimo, kiun
 
 vi faris kontraŭ la Dio de Izrael, forturniĝinte hodiaŭ de la Eternulo, konstruinte al vi altaron kaj ribelante hodiaŭ kontraŭ la Eternulo?
 
@@ -16418,9 +15622,7 @@ transiru en la landon de la posedaĵo de la Eternulo, en kiu staras la
 
 loĝejo de la Eternulo, kaj prenu posedaĵon inter ni; sed kontraŭ la
 
-Eternulo ne ribelu, kaj kontraŭ ni ne ribelu, konstruante al vi altaron krom la altaro de la Eternulo, nia Dio. 20 Jen, Aąn, filo de Ze-
-
-ra˛, faris krimon koncerne la anatemitaĵon, kaj la kolero estis kontraŭ la tuta komunumo de Izrael, kaj ne li sola mortis pro sia kri-
+Eternulo ne ribelu, kaj kontraŭ ni ne ribelu, konstruante al vi altaron krom la altaro de la Eternulo, nia Dio. 20 Jen, Aąn, filo de Zera˛, faris krimon koncerne la anatemitaĵon, kaj la kolero estis kontraŭ la tuta komunumo de Izrael, kaj ne li sola mortis pro sia kri-
 
 mo.
 
@@ -16443,9 +15645,7 @@ al niaj filoj: Vi ne havas parton en la Eternulo. 28 Kaj ni pensis: Se
 
 ili diros tion al ni kaj al niaj estontaj generacioj, tiam ni diros: Vidu la similaĵon de la altaro de la Eternulo, kiun faris niaj patroj, ne por brulofero nek por buĉofero, sed nur kiel ateston inter ni kaj vi.
 
-Malproksima de ni estas la deziro ribeli kontraŭ la Eternulo kaj defali hodiaŭ de la Eternulo, konstrui altaron por brulofero, por faru-
-
-nofero kaj por buĉofero, krom la altaro de la Eternulo, nia Dio, kiu
+Malproksima de ni estas la deziro ribeli kontraŭ la Eternulo kaj defali hodiaŭ de la Eternulo, konstrui altaron por brulofero, por farunofero kaj por buĉofero, krom la altaro de la Eternulo, nia Dio, kiu
 
 estas antaŭ Lia tabernaklo.
 
@@ -16457,18 +15657,14 @@ Eleazar, kaj la ĉefoj reiris de la Rubenidoj kaj la Gadidoj el la lando Gilead 
 
 respondon. 33 Kaj tio plaĉis al la Izraelidoj; kaj la Izraelidoj benis
 
-Dion, kaj ne havis plu la intencon iri kontraŭ ilin milite, por ruinigi la landon, en kiu loĝis la Rubenidoj kaj la Gadidoj. 34 Kaj la Ru-
-
-benidoj kaj la Gadidoj donis nomon al la altaro: ke ĝi estu atesto
+Dion, kaj ne havis plu la intencon iri kontraŭ ilin milite, por ruinigi la landon, en kiu loĝis la Rubenidoj kaj la Gadidoj. 34 Kaj la Rubenidoj kaj la Gadidoj donis nomon al la altaro: ke ĝi estu atesto
 
 inter ni, ke la Eternulo estas la Dio.
 
 
 ĉapitro
 
-1 Longan tempon post kiam la Eternulo donis al Izrael ripozon kontraŭ ĉiuj aliaj malamikoj ĉirkaŭe, Josuo maljuniĝis, atingis profun-
-
-dan aĝon. 2 Tiam Josuo alvokis la tutan Izrael, iliajn plejaĝulojn kaj
+1 Longan tempon post kiam la Eternulo donis al Izrael ripozon kontraŭ ĉiuj aliaj malamikoj ĉirkaŭe, Josuo maljuniĝis, atingis profundan aĝon. 2 Tiam Josuo alvokis la tutan Izrael, iliajn plejaĝulojn kaj
 
 ĉefojn kaj juĝistojn kaj observistojn, kaj diris al ili: Mi maljuniĝis, mi atingis profundan aĝon. 3 Kaj vi vidis ĉion, kion faris la Eternulo, via Dio, al ĉiuj tiuj popoloj antaŭ vi; ĉar la Eternulo, via Dio,
 
@@ -16507,9 +15703,7 @@ al vi, tiel la Eternulo venigos sur vin ĉion malbonan, ĝis Li ekstermos vin de
 
 ĉapitro
 
-1 Kaj Josuo kunvenigis ĉiujn tribojn de Izrael en ŝeęmon, kaj alvokis la plejaĝulojn de Izrael kaj iliajn ĉefojn kaj juĝistojn kaj obser-
-
-vistojn; kaj ili stariĝis antaŭ Dio. 2 Kaj Josuo diris al la tuta popolo: Tiel diris la Eternulo, Dio de Izrael: Transe de la Rivero loĝis viaj
+1 Kaj Josuo kunvenigis ĉiujn tribojn de Izrael en ŝeęmon, kaj alvokis la plejaĝulojn de Izrael kaj iliajn ĉefojn kaj juĝistojn kaj observistojn; kaj ili stariĝis antaŭ Dio. 2 Kaj Josuo diris al la tuta popolo: Tiel diris la Eternulo, Dio de Izrael: Transe de la Rivero loĝis viaj
 
 patroj en la tempo antikva, Tera˛, patro de Abraham kaj patro de
 
@@ -16550,9 +15744,7 @@ Dio severa; Li ne estos indulga kontraŭ viaj malbonagoj kaj pekoj.
 
 20 Se vi forlasos la Eternulon kaj servos al fremdaj dioj, tiam Li Sin
 
-turnos kaj faros al vi malbonon kaj ekstermos vin, post kiam Li faris al vi bonon. 21 Kaj la popolo diris al Josuo: Ne, nur al la Eternu-
-
-lo ni servos. 22 Kaj Josuo diris al la popolo: Vi estas atestantoj por
+turnos kaj faros al vi malbonon kaj ekstermos vin, post kiam Li faris al vi bonon. 21 Kaj la popolo diris al Josuo: Ne, nur al la Eternulo ni servos. 22 Kaj Josuo diris al la popolo: Vi estas atestantoj por
 
 vi, ke vi elektis al vi la Eternulon, por servi al Li. Kaj ili respondis: Ni estas atestantoj. 23 Nun forpuŝu do la fremdajn diojn, kiuj estas
 
@@ -16574,13 +15766,9 @@ estis apud la sanktejo de la Eternulo. 27 Kaj Josuo diris al la tuta popolo: Jen
 
 Eternulo, havante la aĝon de cent dek jaroj. 30 Kaj oni enterigis lin
 
-inter la limoj de lia posedaĵo en Timnat-Sera˛, kiu estas sur la monto de Efraim, norde de la monto Gaaŝ. 31 Kaj Izrael servis al la Eter-
+inter la limoj de lia posedaĵo en Timnat-Sera˛, kiu estas sur la monto de Efraim, norde de la monto Gaaŝ. 31 Kaj Izrael servis al la Eternulo dum la tuta vivo de Josuo, kaj dum la tuta vivo de la plejaĝuloj,
 
-nulo dum la tuta vivo de Josuo, kaj dum la tuta vivo de la plejaĝuloj,
-
-kiuj vivis longe post Josuo, kaj kiuj sciis ĉiujn farojn de la Eternulo, kiujn Li faris al Izrael. 32 Kaj la ostojn de Jozef, kiujn la Izraelidoj kunportis el Egiptujo, oni enterigis en ŝeęm, sur la kampop-
-
-arto, kiun Jakob aĉetis de la filoj de ˘amor, patro de ŝeęm, pro
+kiuj vivis longe post Josuo, kaj kiuj sciis ĉiujn farojn de la Eternulo, kiujn Li faris al Izrael. 32 Kaj la ostojn de Jozef, kiujn la Izraelidoj kunportis el Egiptujo, oni enterigis en ŝeęm, sur la kampoparto, kiun Jakob aĉetis de la filoj de ˘amor, patro de ŝeęm, pro
 
 cent kesitoj, kaj kiu fariĝis posedaĵo de la filoj de Jozef. 33 Kaj Eleazar, filo de Aaron, mortis; kaj oni enterigis lin sur la monteto de
 

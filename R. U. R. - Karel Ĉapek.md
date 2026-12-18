@@ -412,9 +412,7 @@ Nu do.
 
 Estis en jaro 1920, kiam la maljuna Rossum, granda fiziologo, sed tiam ankoraŭ
 
-juna sciencisto, veturis sur ĉi tiun malproksiman insulon por studi maran ani-
-
-malaron. Punkto. Dum tio li provadis per
+juna sciencisto, veturis sur ĉi tiun malproksiman insulon por studi maran animalaron. Punkto. Dum tio li provadis per
 
 kemia sintezo imiti vivan materion nomatan protoplasmo ĝis iun fojon neatendite li
 
@@ -498,9 +496,7 @@ Mi absolute nenion. Sciu, per tiaj likvaĵoj li kapablis fari, kion li volis. Li
 
 aŭ lumbrikon longan kvindek metrojn.
 
-Sed, ĉar li posedis nek eron da komiksento, li ekintencis fari normalan vertebru-
-
-lon aŭ eble homon. Li do eklaboris.
+Sed, ĉar li posedis nek eron da komiksento, li ekintencis fari normalan vertebrulon aŭ eble homon. Li do eklaboris.
 
 **Helena**
 
@@ -602,9 +598,7 @@ Mi komprenas.
 
 **Domin**
 
-Mi montros al vi en la muzeo, kion li finfuŝis dum dek jaroj. Tio povus prezenti vi-
-
-ron, ĝi vivis tutajn tri tagojn. Maljuna Rossum ne havis ian belguston. Estis teruraĵo,
+Mi montros al vi en la muzeo, kion li finfuŝis dum dek jaroj. Tio povus prezenti viron, ĝi vivis tutajn tri tagojn. Maljuna Rossum ne havis ian belguston. Estis teruraĵo,
 
 kion li produktis. Sed interne tio havis
 
@@ -714,9 +708,7 @@ Atendu. Kiuj estas superfluaj, se ekzemple
 
 ĝi devas teksi aŭ adicii. Naftomotoro ne
 
-devas havi kvastojn kaj ornamentojn, fraŭlino Glory. Kaj fabriki artefaritajn labo-
-
-ristojn estas la samo, kiel fabriki naftomotorojn. La fabrikado devas esti kiel eble
+devas havi kvastojn kaj ornamentojn, fraŭlino Glory. Kaj fabriki artefaritajn laboristojn estas la samo, kiel fabriki naftomotorojn. La fabrikado devas esti kiel eble
 
 plej simpla kaj la fabrikaĵo praktike plej
 
@@ -822,9 +814,7 @@ Mi ne atentis.
 
 Sciu, la akcia uzino de ”Rossumaj Universal-Robotoj” ne fabrikas nur unuspecan
 
-komercaĵon. Ni havas pli aü malpli kvalitajn Robotojn. La pli bonaj vivos eble du-
-
-dek jarojn.
+komercaĵon. Ni havas pli aü malpli kvalitajn Robotojn. La pli bonaj vivos eble dudek jarojn.
 
 **Helena**
 
@@ -1223,9 +1213,7 @@ Estas Robotoj. ĉiuj niaj oficistoj estas Robotoj. is kiam vi vidos la uzinon �
 
 **Domin**
 
-Tagmezo. Robotoj ne scias, kiam ĉesi la laboron. Je la dua mi montros al vi knedu-
-
-jojn.
+Tagmezo. Robotoj ne scias, kiam ĉesi la laboron. Je la dua mi montros al vi knedujojn.
 
 **Helena**
 
@@ -1251,9 +1239,7 @@ Kian ŝpinejon?
 
 Nervoŝpinejon. Vejnoŝpinejon. ŝpinejon,
 
-kie oni fabrikas samtempe tutajn kilometrojn da faringoj. Poste estas la munte-
-
-jo, kie oni kunigas ĉion, sciu, kiel aŭtomobilojn. ĉiu laboristo aligas nur unu parton
+kie oni fabrikas samtempe tutajn kilometrojn da faringoj. Poste estas la muntejo, kie oni kunigas ĉion, sciu, kiel aŭtomobilojn. ĉiu laboristo aligas nur unu parton
 
 kaj aŭtomate tio kuras pluen al la dua, tria, senfine. Tio estas la plej interesa spektaklo.
 
@@ -1289,9 +1275,7 @@ lernas paroli, skribi kaj kalkuli. Ili posedas ja miregindan memoron. Se vi tral
 
 ili dudekvoluman enciklopedion, ili ĉion
 
-ripetos al vi. Ion novan ili neniam elpensos. Ili tute bone povus instrui en universi-
-
-tatoj. Poste oni klasigas ilin laŭ specoj kaj dissendas. ĉiutage dek kvin mil pecojn, ne
+ripetos al vi. Ion novan ili neniam elpensos. Ili tute bone povus instrui en universitatoj. Poste oni klasigas ilin laŭ specoj kaj dissendas. ĉiutage dek kvin mil pecojn, ne
 
 enkalkulite ĉiamam percenton da difektitaj, kiujn oni ĵetas en pistmaŝinon … kaj
 
@@ -1721,9 +1705,7 @@ Robotojn kontraŭ vin.
 
 Kara fraŭlino Glory, ĉi tie estis jam centoj
 
-da savistoj kaj profetoj. ĉiu ŝipo alveturigas iun. Misiistojn, anarkistojn, Savarm-
-
-eon, ĉion eblan. Estas tre mirinde, kiom da
+da savistoj kaj profetoj. ĉiu ŝipo alveturigas iun. Misiistojn, anarkistojn, Savarmeon, ĉion eblan. Estas tre mirinde, kiom da
 
 eklezioj kaj frenezuloj estas sur la mondo.
 
@@ -1834,9 +1816,7 @@ Tio ne estas malbona celo. La maŝinoj devas esti bone prizorgataj. Je mia animo
 
 estas laŭdinda. Mi ne ŝatas difektitajn
 
-aĵojn. Mi petas vin, fraŭlino Glory, enskribu nin ĉiujn kiel subtenantojn, kiel ordina-
-
-rajn, kiel fondantajn anojn de tiu via Ligo!
+aĵojn. Mi petas vin, fraŭlino Glory, enskribu nin ĉiujn kiel subtenantojn, kiel ordinarajn, kiel fondantajn anojn de tiu via Ligo!
 
 **Helena**
 
@@ -2136,9 +2116,7 @@ komencante de Adamo. Adamo, Adamo!
 
 Vi ne plu manĝos vian panon kun ŝvitanta
 
-vizaĝo; vi ne plu sentos malsaton kaj soifon, laciĝon kaj humiligon; vi revenos pa-
-
-radizon, kie nutris vin la mano de la Sinjoro. Vi estos libera kaj suverena; vi ne ha-
+vizaĝo; vi ne plu sentos malsaton kaj soifon, laciĝon kaj humiligon; vi revenos paradizon, kie nutris vin la mano de la Sinjoro. Vi estos libera kaj suverena; vi ne ha-
 
 vos alian taskon, alian laboron, alian zorgon, ol pliperfektigi vin mem. Vi estos
 
@@ -2241,9 +2219,7 @@ Pro Dio, tio estos festeno! Kaj kion scipovas sinjoro — konstruisto —
 
 **Domin**
 
-ĉu Alquist? Nenion. Li nur ordigos la tablon kaj — kaj Fabry havigos iom da fruk-
-
-toj. Tre modesta kuiro, fraŭlino Glory.
+ĉu Alquist? Nenion. Li nur ordigos la tablon kaj — kaj Fabry havigos iom da fruktoj. Tre modesta kuiro, fraŭlino Glory.
 
 **Helena**
 
@@ -2684,9 +2660,7 @@ Kio okazis?
 
 **Nana**
 
-Ree tio atakis iun ĉe ni. Li ekbategas statuojn kaj bildojn, grincas per la dentoj, ŝaŭ-
-
-mon ĉe la buŝego, — tute frenezaĉa, brr!
+Ree tio atakis iun ĉe ni. Li ekbategas statuojn kaj bildojn, grincas per la dentoj, ŝaŭmon ĉe la buŝego, — tute frenezaĉa, brr!
 
 i estas ja pli aĉa ol besto.
 
@@ -3107,9 +3081,7 @@ Ho, sinjoro centra direktoro, min tiel interesas via entrepreno!
 
 **Domin**
 
-Pardonu, fraŭlino Glory, kvankam estas severe malpermesite — La fabrikado de arte-
-
-faritaj homoj estas sekreta —
+Pardonu, fraŭlino Glory, kvankam estas severe malpermesite — La fabrikado de artefaritaj homoj estas sekreta —
 
 **Helena**
 
@@ -3208,9 +3180,7 @@ Kio malsukcesadis?
 
 **Helena**
 
-Viaj planoj, Harry. Kiam ekzemple la laboristoj ekribeladis kontraŭ Robotoj kaj dis-
-
-batadis ilin, kaj kiam la homoj donis armilojn al Robotoj kontraŭ tiuj ribeloj kaj la
+Viaj planoj, Harry. Kiam ekzemple la laboristoj ekribeladis kontraŭ Robotoj kaj disbatadis ilin, kaj kiam la homoj donis armilojn al Robotoj kontraŭ tiuj ribeloj kaj la
 
 Robotoj mortigis tiom da homoj — kaj
 
@@ -3265,9 +3235,7 @@ Ho, mi ne scias! Kvazaŭ io falus sur nin kaj
 
 sur ĉion — neeviteble — mi petas vin, faru
 
-tion! Prenu nin ĉiujn for de ĉi tie! Ni trovos en la mondo lokon, kie neniu estas. Al-
-
-quist konstruos domon al ni, ĉiuj edziĝos
+tion! Prenu nin ĉiujn for de ĉi tie! Ni trovos en la mondo lokon, kie neniu estas. Alquist konstruos domon al ni, ĉiuj edziĝos
 
 kaj havos idojn kaj poste …
 
@@ -3664,9 +3632,7 @@ per martelo —
 
 Nu do al animo. Mi pensas, ke estas pli
 
-ĝuste meti unu brikon, ol desegni tro grandajn planojn. Mi estas jam maljuna sin-
-
-joro, Helena; mi havas miajn pasietojn.
+ĝuste meti unu brikon, ol desegni tro grandajn planojn. Mi estas jam maljuna sinjoro, Helena; mi havas miajn pasietojn.
 
 **Helena**
 
@@ -3675,9 +3641,7 @@ Tio ne estas pasietoj, Alquist.
 
 **Alquist**
 
-Vi estas prava. Mi estas tro malprogresema, sinjorino Helena. Mi ne ŝatas eĉ mal-
-
-multe ĉi tiun progreson.
+Vi estas prava. Mi estas tro malprogresema, sinjorino Helena. Mi ne ŝatas eĉ malmulte ĉi tiun progreson.
 
 **Helena**
 
@@ -4367,9 +4331,7 @@ Diru tion al mi!
 
 **D-ro Gall**
 
-ĉar oni fabrikas Robotojn. ĉar abundas laborfortoj. ĉar la homo estas verdire mal-
-
-modernaĵo. Estas ja preskaŭ, kvazaŭ — —
+ĉar oni fabrikas Robotojn. ĉar abundas laborfortoj. ĉar la homo estas verdire malmodernaĵo. Estas ja preskaŭ, kvazaŭ — —
 
 e˛!
 
@@ -4927,9 +4889,7 @@ la mondo.
 
 *pugne frapas la tablon*
 
-— kiu aranĝis ĝin! Neniu en la mondo kapablis eksciti Robotojn, neniu agitisto, ne-
-
-niu savonto de la mondo, kaj subite — ĉi
+— kiu aranĝis ĝin! Neniu en la mondo kapablis eksciti Robotojn, neniu agitisto, neniu savonto de la mondo, kaj subite — ĉi
 
 tio, mi petas!
 
@@ -5394,9 +5354,7 @@ Tralegu ĝin laŭte.
 
 **Fabry**
 
-Komprenu, da tiuj flugfolioj alportis Amelio multege da pakaĵoj. Neniujn aliajn poŝ-
-
-taĵojn.
+Komprenu, da tiuj flugfolioj alportis Amelio multege da pakaĵoj. Neniujn aliajn poŝtaĵojn.
 
 **Hallemeier ** *eksaltas*
 
@@ -5435,9 +5393,7 @@ Kaj nun la tria alineo.
 
 ”Robotoj de la mondo, ni ordonas al vi, ke
 
-vi formurdu la homaron. Ne indulgu virojn. Ne indulgu virinojn. Konservu la uzi-
-
-nojn, fervojojn, maŝinojn, minejojn kaj
+vi formurdu la homaron. Ne indulgu virojn. Ne indulgu virinojn. Konservu la uzinojn, fervojojn, maŝinojn, minejojn kaj
 
 krudaĵojn. La ceteron detruu. Poste vi reiru
 
@@ -6125,9 +6081,7 @@ de longe mortaj kaj ni revenas nur por
 
 parkere diri, kion ni jam iufuje parolis …
 
-antaŭ la morto. Kvazaŭ mi estus jam travivinta ĉion ĉi tion. Kvazaŭ mi estus jam iu-
-
-foje ricevinta ĝin. Pafvundon — ĉi tien —
+antaŭ la morto. Kvazaŭ mi estus jam travivinta ĉion ĉi tion. Kvazaŭ mi estus jam iufoje ricevinta ĝin. Pafvundon — ĉi tien —
 
 en la kolon. Kaj vi, Fabry —
 
@@ -6210,9 +6164,7 @@ homaron.
 
 Mi akuzas la sciencon! Mi akuzas la teknikon! Dominon! Min! Nin ĉiujn! Ni, ni estas
 
-kulpaj! Pro nia megalomanio, pro ies profito, pro progreso, mi ne scias pro kiaj gra-
-
-vegaj aferoj ni mortigis la homaron! Nu,
+kulpaj! Pro nia megalomanio, pro ies profito, pro progreso, mi ne scias pro kiaj gravegaj aferoj ni mortigis la homaron! Nu,
 
 do krevu pro via grandeco! Tiel gigantan
 
@@ -6278,9 +6230,7 @@ Kial vi diris nenion?
 
 **D-ro Gall**
 
-Mi faris tion sekrete … je mia risko. Mi formadis el ili homojn. Mi rompis ilian ekvili-
-
-bron. Jam nun ili iel superas nin. Ili estas
+Mi faris tion sekrete … je mia risko. Mi formadis el ili homojn. Mi rompis ilian ekvilibron. Jam nun ili iel superas nin. Ili estas
 
 pli fortaj ol ni.
 
@@ -6657,9 +6607,7 @@ paroli pri tio. Sed kiam mi faris la bilancon ĉi tie, mi ekkomprenis, ke histor
 
 ĉiuj honestaj, iom ŝtelemaj kaj egoismaj
 
-hometoj, tio estas de ĉiuj entute. ĉiuj pensoj, amoj, planoj, heroismoj, ĉiuj tiuj ae-
-
-raĵoj taŭgas eble por tio, ke la homo estu
+hometoj, tio estas de ĉiuj entute. ĉiuj pensoj, amoj, planoj, heroismoj, ĉiuj tiuj aeraĵoj taŭgas eble por tio, ke la homo estu
 
 
 per ili remburita por muzeo de la Universo, kun surskribo: Jen, la homo. Punkto.
@@ -6710,9 +6658,7 @@ Kompreneble. Mi diros al ili ekzemple:
 
 ”Sinjoroj Robotoj, via moŝtaro, vi havas
 
-ĉion. Vi havas intelekton, vi havas potencon, vi havas armilojn; sed ni havas ian in-
-
-teresan skribaĵaĉon, tian malnovan, flavan,
+ĉion. Vi havas intelekton, vi havas potencon, vi havas armilojn; sed ni havas ian interesan skribaĵaĉon, tian malnovan, flavan,
 
 malpuran paperon —”
 
@@ -6923,9 +6869,7 @@ Harry, pro Dio, ne iru!
 
 *rigardas el la fenestro*
 
-Vin eviti, milkapa morto; vin ribeligita materio, senpripensa amaso, superakvego, su-
-
-perakvego, ankoraŭ unufoje savi la homan
+Vin eviti, milkapa morto; vin ribeligita materio, senpripensa amaso, superakvego, superakvego, ankoraŭ unufoje savi la homan
 
 vivon sur unusola ŝipo —
 
@@ -6934,9 +6878,7 @@ vivon sur unusola ŝipo —
 
 Ne timu, sinjorino Helena; ni fornaĝos
 
-malproksimen de ĉi tie kaj fondos modelan homan kolonion; ni ekvivos de komen-
-
-co —
+malproksimen de ĉi tie kaj fondos modelan homan kolonion; ni ekvivos de komenco —
 
 **Helena**
 
@@ -7603,9 +7545,7 @@ Ploru, Helena!
 
 *ĉe la fenestro*
 
-Vidu, Busman, neniu reĝo havis pli grandan tombopiramidon ol vi. Duonan miliar-
-
-don sur la koro. — A˛, tio aspektas ja kvazaŭ plenmano da sekaj folioj sur mortigita
+Vidu, Busman, neniu reĝo havis pli grandan tombopiramidon ol vi. Duonan miliardon sur la koro. — A˛, tio aspektas ja kvazaŭ plenmano da sekaj folioj sur mortigita
 
 sciuro, kompatinda Busman!
 
@@ -8035,13 +7975,9 @@ homo! Vidigu vin, vidigu, tiel longe mi ne
 
 vidis homan vizaĝon! Homan rideton! Kio,
 
-ĉu tio ĉi estas ekrideto? ĉu tiuj flavaj klakantaj dentoj? Okuloj, kiamaniere vi pal-
+ĉu tio ĉi estas ekrideto? ĉu tiuj flavaj klakantaj dentoj? Okuloj, kiamaniere vi palpebrumas? Fi, fi, tio estas maljunulaj larmoj, malaperu! Vi ne kapablas plu teni
 
-pebrumas? Fi, fi, tio estas maljunulaj larmoj, malaperu! Vi ne kapablas plu teni
-
-vian sukon, hontu! Kaj vi moliĝintaj, bluiĝintaj lipoj, kion vi balbutas? Kiel vi tre-
-
-mas, vi makulita mentono? ĉu tio ĉi estas
+vian sukon, hontu! Kaj vi moliĝintaj, bluiĝintaj lipoj, kion vi balbutas? Kiel vi tremas, vi makulita mentono? ĉu tio ĉi estas
 
 la lasta homo?
 
@@ -8370,9 +8306,7 @@ Instruu al ni fabriki Robotojn.
 
 Ni naskos per maŝino. Ni konstruos mil
 
-vaporajn patrinojn. Ni fluegigos el ili riveron da vivo. Nuran vivon! Nurajn Robo-
-
-tojn! Solajn Robotojn!
+vaporajn patrinojn. Ni fluegigos el ili riveron da vivo. Nuran vivon! Nurajn Robotojn! Solajn Robotojn!
 
 **Alquist**
 
@@ -9384,9 +9318,7 @@ Venu ĉi tien, knabino, **vidigu vin** al mi! ĉu vi do estas Helena?
 
 Ne timu, ne retiru vin. ĉu vi rememoras
 
-pri sinjorino Domin? A˛, Helena, kiajn harojn ŝi havis! Ne ne, vi ne volas min rigar-
-
-di. Do kion, knabino, ĉu la sekcejo estas
+pri sinjorino Domin? A˛, Helena, kiajn harojn ŝi havis! Ne ne, vi ne volas min rigardi. Do kion, knabino, ĉu la sekcejo estas
 
 ordigita?
 
@@ -9551,32 +9483,24 @@ La sesa tago! ha tago de la graco!
 
 Nun vi liberlasos el Viaj servoj, Sinjoro,
 
-Vian serviston — Vian plej superfluan serviston Alquist! Rossum, Fabry, Gall, gran-
-
-daj inventistoj, kion vi inventis gravan
+Vian serviston — Vian plej superfluan serviston Alquist! Rossum, Fabry, Gall, grandaj inventistoj, kion vi inventis gravan
 
 kompare al tiu knabino, kompare al tiu
 
 knabo, kompare al tiu unua paro, kiu
 
-inventis la amon, la ploron, la rideton, rideton de la amo, la amon de viro kaj viri-
-
-no? Naturo, naturo, la vivo ne pereos! Dio,
+inventis la amon, la ploron, la rideton, rideton de la amo, la amon de viro kaj virino? Naturo, naturo, la vivo ne pereos! Dio,
 
 
 la vivo ne pereos! Kamaradoj, Helena, la
 
 vivo ne pereos! Ree ĝi komenciĝos el amo,
 
-komenciĝos nuda kaj malgranda; ĝi enradikiĝos en dezerto, kaj estos por ĝi nebe-
-
-zonata tio, kion ni faris kaj konstruis, nebezonataj estos la urboj kaj uzinoj, nebe-
+komenciĝos nuda kaj malgranda; ĝi enradikiĝos en dezerto, kaj estos por ĝi nebezonata tio, kion ni faris kaj konstruis, nebezonataj estos la urboj kaj uzinoj, nebe-
 
 zonata nia arto, nebezonataj niaj pensoj,
 
-kaj tamen ĝi ne pereos! Nur ni pereis. Disfalos la domoj kaj maŝinoj, disiĝos la siste-
-
-moj kaj la nomoj de eminentuloj defalos
+kaj tamen ĝi ne pereos! Nur ni pereis. Disfalos la domoj kaj maŝinoj, disiĝos la sistemoj kaj la nomoj de eminentuloj defalos
 
 kiel foliaro; nur vi, amo, ekfloros sur la ru-bejo kaj al la ventoj vi transdonos la semon de la vivo. Nun vi liberigos el Viaj
 

@@ -588,8 +588,6 @@ sufiĉe kuraĝis fronti ĝin kaj atendi la rezulton de la
 aventuro.
 
 
-ĈAPITRO
-
 La Kaverno sub la Maro
 
 La cirkloj estis tiom pli malgrandaj ĉe la fundo de
@@ -1045,8 +1043,6 @@ ke kaj Trot kaj ŝia kompano gapis ĝin mirante—
 
 mirante kaj ankaŭ iom timante.
 
-
-ĈAPITRO
 
 La Orko
 
@@ -1915,8 +1911,6 @@ malnunan veliston.
 “Nepre jam estas nova tago,” diris li.
 
 
-ĈAPITRO
-
 Fine la Taglumo
 
 Kap’tano Vilĉjo frotis siajn okulojn, flamigis
@@ -2288,8 +2282,6 @@ sed ĝi ja estas konstruaĵo. Ni transiru kaj trovu ĉu ĝi
 
 estas enloĝata.”
 
-
-ĈAPITRO
 
 La Malgranda Oldulo de la Insulo
 
@@ -3173,8 +3165,6 @@ kaj sidiĝi. Jam tiam la Orko estis alte en la aero kaj
 rapidanta trans la oceanon.
 
 
-ĈAPITRO
-
 La Flugo de la Etuloj
 
 Kap’tano Vilĉjo kaj Trot veturis tre komforte en la
@@ -3467,8 +3457,6 @@ por ĉirkaŭrigardi kaj vidi sur kian lokon la Orko
 
 surteriĝis.
 
-
-ĈAPITRO
 
 La Bululo
 
@@ -3912,8 +3900,6 @@ sonon. Sed la knabineto povis aŭdi tute neniun sonon
 
 escepte de la ronkado de Kap’tano Vilĉjo.
 
-
-ĈAPITRO
 
 Buton-Brilo Perdiĝas kaj Retroviĝas
 
@@ -4653,8 +4639,6 @@ fortaj reguloj batoj fare de la grandaj flugiloj sekvante
 sian gvidanton.
 
 
-ĈAPITRO
-
 La Regno Omenlando
 
 Trot rajdis pli komforte ol ŝi anticipis, kvankam la
@@ -5145,8 +5129,6 @@ sono de plorado, kvazaŭ iu amare malfeliĉas, atingis
 iliajn orelojn kaj devigis ilin abrupte ekhalti.
 
 
-ĈAPITRO
-
 Pon, la Knabo de l’ Ĝardenisto
 
 Buton-Brilo la unua trovis, kuŝanta survizaĝe sub
@@ -5439,8 +5421,6 @@ lasis la knabon de l’ ĝardenisto staranta apud la vojeto,
 
 kaj rekomencis sian marŝadon cele la kastelon.
 
-
-ĈAPITRO
 
 La Fia Reĝo kaj Gugli-Gu
 
@@ -5942,8 +5922,6 @@ du fiuloj foriris al la Reĝa Konsili-Ĉambro por
 
 renkonti la Fian Sorĉistinon.
 
-
-ĈAPITRO
 
 La Lignokrura Akrido
 
@@ -6579,8 +6557,6 @@ bona por ili ĉar ĝi alportis forgeson al ili dum iom da
 tempo.
 
 
-ĈAPITRO
-
 Glinda la Bona kaj la Birdotimigilo de Oz
 
 Tiu lando sude de la Smeralda Urbo, en la Lando
@@ -6937,8 +6913,6 @@ estas la turoj de la kastelo de la Reĝo kaj tiucelen li
 
 tuj komencis marŝi.
 
-
-ĈAPITRO
 
 La Glaciigita Koro
 
@@ -7616,8 +7590,6 @@ Gu lamis reire al sia domego por ke oni purigu la
 koton de liaj multekostaj veluraj vestoj.
 
 
-ĈAPITRO
-
 Trot Renkontas la Birdotimigilon
 
 Trot kaj Pon transiris multajn kilometrojn da tero,
@@ -7979,8 +7951,6 @@ en danĝero pro la ruzoj de la kruela Reĝo kaj la
 Fisorĉistino.
 
 
-ĈAPITRO
-
 Pon Vokas la Reĝon Cedi
 
 Gloria proksimiĝis al la grupo por aŭskulti ilian
@@ -8285,8 +8255,6 @@ riverencis al la tuta grupo kaj foriris el la kabano,
 marŝante senhaste survoje al la kastelo de la Reĝo.
 
 
-ĈAPITRO
-
 La Orko Savas Buton-Brilon
 
 Nun mi devas informi vin pri kio okazis al Buton-
@@ -8563,8 +8531,6 @@ vortojn, Buton-Brilo, kiam nia Orko ja revenos, estas unu
 
 kruela Reĝo en Omenlando kiu volegos ke tio ne okazis.”
 
-
-ĈAPITRO
 
 La Birdotimigilo Renkontas Malamikon
 
@@ -8905,8 +8871,6 @@ efektivigis tion, amiko Orko, kaj ekde nun vi rajtas
 
 kalkuli min kiel vian humilan servanton.”
 
-
-ĈAPITRO
 
 La Sorĉistino Estas Konkerita
 
@@ -9308,8 +9272,6 @@ pro sia sorto, kaj neniu kiu vidis ŝin foriri simpatiis
 
 kun ŝi.
 
-
-ĈAPITRO
 
 Reĝino Gloria
 
@@ -9899,8 +9861,6 @@ ajn. La Birdotimigilo, kiu ne povis dormi, rigardis el
 la fenestro kaj penis kalkuli la stelojn.
 
 
-ĈAPITRO
-
 Doroteo, Betinjo kaj Ozma
 
 Mi supozas ke multaj el miaj legantoj jam legis
@@ -10222,8 +10182,6 @@ fremdulojn ĉe la palaco de Glinda.”
 
 Betinjon kaj prepari por la veturo.
 
-
-ĈAPITRO
 
 La Akvofalo
 
@@ -10573,8 +10531,6 @@ rigardante pro miro ĝis tuj apud ili la korpo de la
 Birdotimigilo eksaltis denove el la akvo.
 
 
-ĈAPITRO
-
 La Lando Oz
 
 La ekapero de la pajlulo sur la akvo estis tiel subita
@@ -10761,8 +10717,6 @@ Birdotimigilo. “Sed nun ni hastu, alie ne ne atingos
 
 la palacon de Glinda antaŭ la noktiĝo.”
 
-
-ĈAPITRO
 
 La Reĝa Akcepto
 

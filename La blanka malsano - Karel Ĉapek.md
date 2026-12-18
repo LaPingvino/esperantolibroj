@@ -40,9 +40,7 @@ DE LA AŬTORO
 
 La unuan instigon al tiu ĉi teatraĵo donis al mi antaŭ
 
-jaroj sugesto de amiko-kuracisto: doktoro, kiu malkovras novajn radiojn, kapablajn detrui pereigajn tumo-
-
-rojn, trovas inter ili radiojn de la morto; iliahelpe li iĝas
+jaroj sugesto de amiko-kuracisto: doktoro, kiu malkovras novajn radiojn, kapablajn detrui pereigajn tumorojn, trovas inter ili radiojn de la morto; iliahelpe li iĝas
 
 aŭtokrato kaj fatala savonto de la mondo. El tiu ĉi sugesto fiksiĝis en mia memoro bildo de kuracisto, kiu laŭ sia
 
@@ -64,9 +62,7 @@ malŝate nomas humaneco; jen vorto ampleksanta pian
 
 estimon al homaj vivo kaj rajtoj, amon al libereco kaj
 
-paco, celadon al vero kaj justeco kaj al aliaj moralaj postuloj, kiuj estis ĝis nun rigardataj, konforme al la eŭro-
-
-pa tradicio, kiel senco de la homa evoluo. Kiel konate,
+paco, celadon al vero kaj justeco kaj al aliaj moralaj postuloj, kiuj estis ĝis nun rigardataj, konforme al la eŭropa tradicio, kiel senco de la homa evoluo. Kiel konate,
 
 ekregis kelkajn landojn kaj popolojn tute alia spirito; ne
 
@@ -82,15 +78,11 @@ absolute subigita al la tiel nomata kolektiva reĝimo, kiu
 
 esence estas tamen pure aŭtokratia kaj perforte altrudita. La spirito de la politika aŭtoritato en la nuna stato de
 
-la mondo atakeme luktas kun la eŭropa tradicio de morala kaj demokratia humaneco; tiu ĉi konflikto ludas ja-
-
-ron post jaro pli timigan rolon en internaciaj okazaĵoj,
+la mondo atakeme luktas kun la eŭropa tradicio de morala kaj demokratia humaneco; tiu ĉi konflikto ludas jaron post jaro pli timigan rolon en internaciaj okazaĵoj,
 
 sed ĝi estas samtempe interna problemo de ĉiu popolo.
 
-Ekstere ĝi plej klare manifestiĝas per daŭra militminaco en la nuna Eŭropo kaj per kreskanta emo al perfor-
-
-ta kaj ruiniga solvo de politikaj problemoj.
+Ekstere ĝi plej klare manifestiĝas per daŭra militminaco en la nuna Eŭropo kaj per kreskanta emo al perforta kaj ruiniga solvo de politikaj problemoj.
 
 Jes, la nunan mondkonflikton eblas difini ankaŭ per
 
@@ -111,17 +103,13 @@ perforto estas bonvena rimedo kaj la homa vivo nura
 instrumento. Dirite per terminoj nun uzataj, ĝi estas
 
 
-konflikto de idealoj de demokratio kun idealoj de nelimigitaj kaj honoravidaj diktaturoj. Kaj ĝuste tiu ĉi kon-
-
-flikto en sia tragika aktualeco instigis min skribi la *Blankan malsanon. *
+konflikto de idealoj de demokratio kun idealoj de nelimigitaj kaj honoravidaj diktaturoj. Kaj ĝuste tiu ĉi konflikto en sia tragika aktualeco instigis min skribi la *Blankan malsanon. *
 
 Anstataŭ la fikcia »blanka malsano« ĝi povus esti kancero aŭ alia malsano; sed la aŭtoro klopodis transloki en
 
 fikcian sferon kiom eble ĉiujn bildojn, ja eĉ la lokigon de
 
-sia teatraĵo por ke oni devu pensi nek pri efektiva malsano nek pri efektiva ŝtato aŭ reĝimo; krome li certagra-
-
-de sentis la lepron simbole, kvazaŭ fantomon de profunda disfalo de la blanka raso; tia epidemio impresas la
+sia teatraĵo por ke oni devu pensi nek pri efektiva malsano nek pri efektiva ŝtato aŭ reĝimo; krome li certagrade sentis la lepron simbole, kvazaŭ fantomon de profunda disfalo de la blanka raso; tia epidemio impresas la
 
 nunan homon kvazaŭ reveno al la pestepidemioj de la
 
@@ -137,9 +125,7 @@ la lepra homaro kaj en ilia konflikto decidiĝas pri ĝiaj
 
 vivo kaj morto. Tiu, kiu reprezentas la volon al povo, ne
 
-lasas haltigi sin sur sia vojo per kompato al homaj doloro kaj teruro; kaj tiu, kiu luktas kun li en la nomo de hu-
-
-maneco kaj estimo al vivo, rifuzas sian helpon al suferantoj, ĉar li mem fatale akceptas la senkompatan mo-
+lasas haltigi sin sur sia vojo per kompato al homaj doloro kaj teruro; kaj tiu, kiu luktas kun li en la nomo de humaneco kaj estimo al vivo, rifuzas sian helpon al suferantoj, ĉar li mem fatale akceptas la senkompatan mo-
 
 ralon de la batalo. Ankaŭ en la nomo de paco kaj humaneco oni mortigados kaj mortados po hekatomboj, se
 
@@ -154,9 +140,7 @@ la nehaltigebla meąnismo de la masakro, kiun li ekfunkciigis, sensente ruliĝas
 
 aŭtoro la senesperan pezon de la tutmonda konflikto,
 
-kiun ni travivas; en ĝi ne luktas simple nigro kun blanko, malbono kun bono, senrajto kun rajto; en ĝi kun-
-
-puŝiĝas sur ambaŭ flankoj grandaj valoroj sed ankaŭ
+kiun ni travivas; en ĝi ne luktas simple nigro kun blanko, malbono kun bono, senrajto kun rajto; en ĝi kunpuŝiĝas sur ambaŭ flankoj grandaj valoroj sed ankaŭ
 
 nepacigeblaj krudecoj; sed kion la konflikto endanĝerigas, tio estas la tuto de bono kaj rajto kaj homa vivo.
 
@@ -185,9 +169,7 @@ ne signifas solvon; sed ĉar temas pri efektiva lukto, kiu
 
 okazas en niaj tempo kaj spaco inter efektivaj homaj fortoj, ni ne povas solvi ĝin per vortoj kaj ni devas lasi la
 
-solvon al la historio. Eble ni povas fidi ankaŭ la venontajn homojn, kiaj estas la du honestaj kaj prudentaj ju-
-
-naj homoj ĉe la finiĝo de la teatraĵo; sed la fina solvo
+solvon al la historio. Eble ni povas fidi ankaŭ la venontajn homojn, kiaj estas la du honestaj kaj prudentaj junaj homoj ĉe la finiĝo de la teatraĵo; sed la fina solvo
 
 restas al la politika kaj spirita historioj, kiujn ni partoprenas ne kiel nuraj rigardantoj, sed kiel kunbatalantoj
 
@@ -274,9 +256,7 @@ estas sola; sed kiam oni naŭzas siajn proprajn
 
 edzinon kaj infanojn. — La kompatinduloj, kiel ili
 
-eltenu kun mi! Kaj sur la mamo de la edzino aperis nun blanka makulo. — Najbare al ni loĝas ta-
-
-petisto, kaj tiu veas tage kaj nokte, tage kaj nokte! —
+eltenu kun mi! Kaj sur la mamo de la edzino aperis nun blanka makulo. — Najbare al ni loĝas tapetisto, kaj tiu veas tage kaj nokte, tage kaj nokte! —
 
 **LA TRIA LEPRULO:** Jesuo — Jesuo — Jesuo …
 
@@ -375,9 +355,7 @@ ni batalas, sed kontraŭ nekonata malamiko. Vi
 
 povas skribi, ke en nia kliniko oni laboras pri la
 
-afero jam la trian jaron; pri nia malsano ni publikigis jam respektindan vicon de sciencaj artiko-
-
-loj, kiuj estas ofte kaj laŭde citataj en la faka literaturo. * — Li sonorigas. * is nun oni nerefuteble
+afero jam la trian jaron; pri nia malsano ni publikigis jam respektindan vicon de sciencaj artikoloj, kiuj estas ofte kaj laŭde citataj en la faka literaturo. * — Li sonorigas. * is nun oni nerefuteble
 
 konstatis — bedaŭrinde mi havas nur tri minutojn da tempo.
 
@@ -426,9 +404,7 @@ malvarmeta kiel marmoro kaj tute sensentiĝinta
 
 tute karakteriza kaj diferenca de la ordinara leprosis maculosa. Ni nomas ĝin simple la malsano
 
-de ĉeng aŭ Morbus Tshengi. Doktoro ĉeng, disĉiplo de Charcot kaj kompreneble ankaŭ interni-
-
-sto kiel unua priskribis kelkajn ĝiajn kazojn en la
+de ĉeng aŭ Morbus Tshengi. Doktoro ĉeng, disĉiplo de Charcot kaj kompreneble ankaŭ internisto kiel unua priskribis kelkajn ĝiajn kazojn en la
 
 Peipinga malsanulejo. Tre bela publikaĵo, sinjoro;
 
@@ -491,10 +467,7 @@ kiujn oni nomas maljuniĝado, supozeble prezentas al ĝi favoran grundon —
 
 **LA KORTEGA KONSILANTO:** Nu tial. Se vi estus pli aĝa, cer-te ĝi ne ŝajnus al vi … tiel interesa. Plue ni scias
 
-nepre certe, ke post la unua simptomo de la malsano estas prognosis infaustissima; la morto sek-
-
-
-vas post tri ĝis kvin monatoj, ordinare pro ĝenerala sepso. — Laŭ mia opinio kaj laŭ la opinio de
+nepre certe, ke post la unua simptomo de la malsano estas prognosis infaustissima; la morto sekvas post tri ĝis kvin monatoj, ordinare pro ĝenerala sepso. — Laŭ mia opinio kaj laŭ la opinio de
 
 mia skolo, kiu ankoraŭ nun fieras pri tio, ke ĝi
 
@@ -504,9 +477,7 @@ mortinta bopatro, tion vi povus mencii, — do laŭ
 
 la opinio de la klasika skolo de Lilienthal estas
 
-Morbus Tshengi infekta malsano, kiun komunikas ĝis nun nekonata aganto; la inklino al ĝi koin-
-
-cidas kun la unuaj signoj de la korpa maljuniĝado; la simptomoj kaj la evoluo de la malsano —
+Morbus Tshengi infekta malsano, kiun komunikas ĝis nun nekonata aganto; la inklino al ĝi koincidas kun la unuaj signoj de la korpa maljuniĝado; la simptomoj kaj la evoluo de la malsano —
 
 tion ni povus preterlasi, ĉu ne? Homo, tio estas
 
@@ -520,9 +491,7 @@ nur por doktoroj. Klasika recepto de la granda
 
 Lilienthal. Tio estis kuracisto, amiko! Se ni havus
 
-lin hodiaŭ! — ĉu vi havas ankoraŭ iun demandon? Restas al mi nome nur tri minutoj da tem-
-
-po.
+lin hodiaŭ! — ĉu vi havas ankoraŭ iun demandon? Restas al mi nome nur tri minutoj da tempo.
 
 **LA GAZETISTO:** Se la sinjoro kortega konsilanto permesus
 
@@ -641,9 +610,7 @@ kiam la blanka malsano tiel disvastiĝas —
 
 **LA KORTEGA KONSILANTO:** Morbus Tshengi, sinjoro kolego: Sciencisto esprimiĝas precize kaj mallonge.
 
-**D-RO GALÉN:** Kaj kiam oni vidas la mizeron … kiel la lepruloj putras ĉe la viva korpo … meze de la fami-
-
-lio … la terura fiodoro, ĉu ne? …
+**D-RO GALÉN:** Kaj kiam oni vidas la mizeron … kiel la lepruloj putras ĉe la viva korpo … meze de la familio … la terura fiodoro, ĉu ne? …
 
 **LA KORTEGA KONSILANTO:** Uzu rimedojn, kiuj forigas la
 
@@ -690,9 +657,7 @@ kolego Galén. Kiam oni ne scias kiel kuraci iun
 
 malsanon, oni elpensas almenaŭ teorion pri ĝi.
 
-Tion oni kutimas fari. Sed praktika kuracisto devas laŭ mia opinio prefere uzi elprovitajn rime-
-
-dojn. Kial toleru viaj klientoj, ke vi elprovadu ĉe
+Tion oni kutimas fari. Sed praktika kuracisto devas laŭ mia opinio prefere uzi elprovitajn rimedojn. Kial toleru viaj klientoj, ke vi elprovadu ĉe
 
 ili viajn dubindajn ideojn? Tiucele ekzistas klinikoj, sinjoro kolego.
 
@@ -737,9 +702,7 @@ al mi. Eĉ kelkaj kuracistoj estis inter ili.
 
 mi faru kun vi? — Rigardu, sinjoro kolego, mi
 
-komprenas tion; trovi kuracilon kontraŭ la ĉengmalsano, tiu imago estas alloga. Tio signifus fa-
-
-mon, fabelan klientaron, la Nobel-premion kaj
+komprenas tion; trovi kuracilon kontraŭ la ĉengmalsano, tiu imago estas alloga. Tio signifus famon, fabelan klientaron, la Nobel-premion kaj
 
 eble eĉ universitatan katedron, ĉu ne? Tiuokaze
 
@@ -800,9 +763,7 @@ diradis Lilienthal; kaj kia domaĝo pro la doktoro
 
 Infanulo! — Homo, kial vi ne restis ĉe li?
 
-**D-RO GALÉN:** Estis diversaj kaŭzoj, sinjoro kortega konsilanto … la ĉefa … mi volis edziĝi … kaj kiel asis-
-
-tanto mi ne kapablus vivteni familion, ĉu ne?
+**D-RO GALÉN:** Estis diversaj kaŭzoj, sinjoro kortega konsilanto … la ĉefa … mi volis edziĝi … kaj kiel asistanto mi ne kapablus vivteni familion, ĉu ne?
 
 **LA KORTEGA KONSILANTO:** Erara decido. Mi ĉiam diradas
 
@@ -844,9 +805,7 @@ nur, ke neniu nin ĝenu nun … *etendas la manon*
 
 *por preni la telefonon. *
 
-**D-RO GALÉN:** Pardonu, mi petas, sinjoro kortega konsilanto, tamen … antaŭ ol ĝi estos klinike elprovi-
-
-ta … mi diros al neniu, kiel mi kuracas la blankan
+**D-RO GALÉN:** Pardonu, mi petas, sinjoro kortega konsilanto, tamen … antaŭ ol ĝi estos klinike elprovita … mi diros al neniu, kiel mi kuracas la blankan
 
 malsanon. Mi petas, mi efektive ne povas.
 
@@ -969,9 +928,7 @@ vian metodon, sed ĝian pluan aplikadon vi rezervus por vi mem. Proksimume tiel 
 
 **D-RO GALÉN:** Jes, sinjoro kortega konsilanto. Nome …
 
-**LA KORTEGA KONSILANTO:** Atendu. Tio estas senlima arogaĵo postuli ion similan de la kliniko de Lilien-
-
-thal, sinjoro doktoro Galén, kaj mi emegas ĵeti
+**LA KORTEGA KONSILANTO:** Atendu. Tio estas senlima arogaĵo postuli ion similan de la kliniko de Lilienthal, sinjoro doktoro Galén, kaj mi emegas ĵeti
 
 vin propramane de sur la ŝtuparo. Mi komprenas
 
@@ -994,9 +951,7 @@ estas ekstreme malkolegeca al la ceteraj kuracistoj. Ankaŭ ili volas sanigi sia
 
 kolego; per tio ili sin ja vivtenas. Tiel statas la afero. Vi konsideras vian metodon kiel aferon de via
 
-privata profito; mi devas konsideri ĝin — bedaŭrinde — kiel sciencisto kaj kiel kuracisto, kiu kon-
-
-scias pri sia devo al la homaro. Niaj vidpunktoj
+privata profito; mi devas konsideri ĝin — bedaŭrinde — kiel sciencisto kaj kiel kuracisto, kiu konscias pri sia devo al la homaro. Niaj vidpunktoj
 
 principe diverĝas, sinjoro doktoro Galén. Momenton. *Li prenas la telefonon. * Sendu al mi ĉi tien
 
@@ -1072,9 +1027,7 @@ mia persona deziro.
 
 **LA KORTEGA KONSILANTO:** Ne necesas. Mi faras tion **nur**
 
-en la intereso de la medicina scienco, sinjoro kolego. Al ĝi devas cedi ĉio — eĉ la plej forta mal-
-
-inklino. Se vi volas, vi povas tuj rigardi vian numeron dek tri. *Li ekprenas la telefonon. * Supera
+en la intereso de la medicina scienco, sinjoro kolego. Al ĝi devas cedi ĉio — eĉ la plej forta malinklino. Se vi volas, vi povas tuj rigardi vian numeron dek tri. *Li ekprenas la telefonon. * Supera
 
 flegistino, vi gvidos sinjoron doktoron Galén al
 
@@ -1145,9 +1098,7 @@ el ĉinujo. Jen, mi ĉiam diras: oni faru el ĉinujo
 eŭropan kolonion, faru tie ordon kaj ni povos esti
 
 
-trankvilaj. Jen la sekvo, ĉar oni ankoraŭ nun toleras tiajn malprogresemajn landojn. Nuraj mal-
-
-sato kaj mizero, neniu higieno kaj simile: kaj la
+trankvilaj. Jen la sekvo, ĉar oni ankoraŭ nun toleras tiajn malprogresemajn landojn. Nuraj malsato kaj mizero, neniu higieno kaj simile: kaj la
 
 sekvo estas la lepro. — Li, Sigelius, ĉi tie skribas,
 
@@ -1159,9 +1110,7 @@ fari.
 
 **LA PATRO:** Malliberigi la leprulojn kaj ne lasi ilin inter la homojn. Tuj kiam la blanka malsano montriĝas
 
-ĉe iu, for lin! Tio estas ja terura, panjo, ke oni lasas al ni supre en la domo la mortantan viri-
-
-naĉon. Oni devas ja timi iri hejmen … krome la
+ĉe iu, for lin! Tio estas ja terura, panjo, ke oni lasas al ni supre en la domo la mortantan virinaĉon. Oni devas ja timi iri hejmen … krome la
 
 fiodoro sur la ŝtuparo …
 
@@ -1233,9 +1182,7 @@ kvindeka jaro, ĉu ne vere, filineto?
 
 **LA FILINO:** Mi parolis ĝenerale, paĉjo. Juna homo trovas
 
-ja nun nenian ekzistadon — en la mondo simple ne estas tiom da postenoj. — Io devis jam oka-
-
-zi, por ke ni junaj povu fine vivi kaj fondi familiojn!
+ja nun nenian ekzistadon — en la mondo simple ne estas tiom da postenoj. — Io devis jam okazi, por ke ni junaj povu fine vivi kaj fondi familiojn!
 
 **LA PATRINO:** Tiurilate ŝi pravas, paĉjo!
 
@@ -1336,9 +1283,7 @@ kolego. Mi provis tion ĉe mi mem, nu, kaj nenio
 
 okazis, nenia malagrabla reakcio; kaj por kelka
 
-tempo la pacientoj fartas pli bone. — Do mi komencos per ĝi. *Li aŭskultas ĉe la pordo. * Jen, la aĝu-
-
-lo predikas. »La publikigon de nia metodo ni devas ankoraŭ prokrasti. —« Kia ruzulo! Li scias pri
+tempo la pacientoj fartas pli bone. — Do mi komencos per ĝi. *Li aŭskultas ĉe la pordo. * Jen, la aĝulo predikas. »La publikigon de nia metodo ni devas ankoraŭ prokrasti. —« Kia ruzulo! Li scias pri
 
 ĝi same tiom, kiom mi. — Nun li diras tion angle al tiuj mandarenoj. Jes, lingvojn li konas, la
 
@@ -1365,9 +1310,7 @@ Dume mi profitdone ekkomercos per la lepro —
 
 Sian budon en la antaŭurbo li laŭdire eĉ fermis
 
-kaj entute ne profesias. — La flegistino el numero dek tri diris, ke li havas nenion plu eĉ por ma-
-
-ĉi; laŭdire li portas en siaj poŝoj nur kelkajn bulkojn. — ŝi volis alportadi manĝaĵon al li kiel al la
+kaj entute ne profesias. — La flegistino el numero dek tri diris, ke li havas nenion plu eĉ por maĉi; laŭdire li portas en siaj poŝoj nur kelkajn bulkojn. — ŝi volis alportadi manĝaĵon al li kiel al la
 
 malsanuloj, sed la administranto finigis tion; laŭdire li ne havas doktoron Galén en la listo, kaj
 
@@ -1625,9 +1568,7 @@ kortega konsilanto.
 
 **LA KORTEGA KONSILANTO:** Nu, kaj por kio ĝi?
 
-**LA UNUA ASISTANTO:** Oni povus uzi ĝin … anstataŭ la ĝustaj injektaĵoj de doktoro Galén. Mi nome garan-
-
-tias, ke ĝi ne malutilas.
+**LA UNUA ASISTANTO:** Oni povus uzi ĝin … anstataŭ la ĝustaj injektaĵoj de doktoro Galén. Mi nome garantias, ke ĝi ne malutilas.
 
 **LA KORTEGA KONSILANTO:** Kaj la saniga rezulto?
 
@@ -1640,9 +1581,7 @@ malsanuloj fartas por kelka tempo pli bone —
 **LA KORTEGA KONSILANTO:** Sed la malsano progresas, ĉu?
 
 
-**LA UNUA ASISTANTO:** La injektaĵoj de doktoro Galén restis en kelkaj kazoj ankaŭ senefikaj, sinjoro korte-
-
-ga konsilanto.
+**LA UNUA ASISTANTO:** La injektaĵoj de doktoro Galén restis en kelkaj kazoj ankaŭ senefikaj, sinjoro kortega konsilanto.
 
 **LA KORTEGA KONSILANTO:** — Vi pravas, junulo. Sed
 
@@ -1698,9 +1637,7 @@ la vestiblo. Ankaŭ la ministro por publika higieno estas jam tie, mi devas rapi
 
 *ras. *
 
-**LA OFICIALA SINJORO** *komandas*: Atentu! *La viroj en flegistaj kiteloj starigas sin en »atentu-pozon«. * Do la lastan fojon: Neniu rajtas trairi ĉi tie krom la sek-
-
-vantaro de la ekscelenco! *— Li komandas:* Ripozu!
+**LA OFICIALA SINJORO** *komandas*: Atentu! *La viroj en flegistaj kiteloj starigas sin en »atentu-pozon«. * Do la lastan fojon: Neniu rajtas trairi ĉi tie krom la sekvantaro de la ekscelenco! *— Li komandas:* Ripozu!
 
 *Hupo de aŭtomobilo. *
 
@@ -1874,14 +1811,9 @@ mi, ke mi en la nomo de mia fako —«
 
 **LA KORTEGA KONSILANTO:** Via ekscelenco, mi apenaŭ kapablas esprimi … Ni, la Lilienthal-kliniko, atingis
 
-tiel altan aprobon … Ni sciencaj laborantoj tamen konscias, kiel modesta kaj eta estas nia me-
+tiel altan aprobon … Ni sciencaj laborantoj tamen konscias, kiel modesta kaj eta estas nia merito kompare al la merito de tiu, kiu venkis multe pli danĝeran tuberon: la tuberon de anarkio, la
 
-
-rito kompare al la merito de tiu, kiu venkis multe pli danĝeran tuberon: la tuberon de anarkio, la
-
-epidemion de barbara libereco, la lepron de korupto kaj la peston de societa disfalo, kiu ekkap-
-
-tis kaj preskaŭ mortige malfortigis la organismon
+epidemion de barbara libereco, la lepron de korupto kaj la peston de societa disfalo, kiu ekkaptis kaj preskaŭ mortige malfortigis la organismon
 
 de nia popolo —
 
@@ -1889,9 +1821,7 @@ de nia popolo —
 
 **LA KORTEGA KONSILANTO:** Kaj pro tio mi, simpla kuracisto, uzas tiun ĉi maloftan okazon, por fari mian
 
-humilan riverencon antaŭ la plej granda kuracisto, kiu sanigis nin el tutpopola lepro per senkom-
-
-pata, kelkfoje ˛irurgia, sed ĉiam saviga terapio. *Li*
+humilan riverencon antaŭ la plej granda kuracisto, kiu sanigis nin el tutpopola lepro per senkompata, kelkfoje ˛irurgia, sed ĉiam saviga terapio. *Li*
 
 *profunde kliniĝas antaŭ la* *MARŜALO*.
 
@@ -1975,9 +1905,7 @@ min eliri! — Tio estas terura! — Teruro!
 
 **LA DUA ASISTANTO:** Nu nature. Kaj tie ĉi, en numero dek
 
-tri, la sinjoroj povas mem konvinkiĝi, kiel aspektas la rezultoj post kelkaj semajnoj de nia kura-
-
-cado. Mi petas, bonvolu nenion timi —
+tri, la sinjoroj povas mem konvinkiĝi, kiel aspektas la rezultoj post kelkaj semajnoj de nia kuracado. Mi petas, bonvolu nenion timi —
 
 *La ARETO DA ĴURNALISTOJ hezitante iras en nu-*
 
@@ -1993,9 +1921,7 @@ la sinjoroj ĵurnalistoj ĵus troviĝas en numero dek
 
 tri …
 
-**LA KORTEGA KONSILANTO:** Nun ili povus lasi min trankvila! Mi estas tiel kortuŝita … Do rapide, kie vi ha-
-
-vas ilin?
+**LA KORTEGA KONSILANTO:** Nun ili povus lasi min trankvila! Mi estas tiel kortuŝita … Do rapide, kie vi havas ilin?
 
 
 **LA DUA ASISTANTO** *en la pordo de numero dek tri:* Bonvolu, sinjoroj, la sinjoro kortega konsilanto ĵus venis.
@@ -2010,9 +1936,7 @@ sed mi estas tiel profunde emociita … Se vi vidus,
 
 kun kia kunsento … kaj kun kia morala braveco
 
-nia marŝalo kliniĝis super la litoj de la plej kompatindaj mizeruloj … Sinjoroj, tio estis neforgese-
-
-bla momento!
+nia marŝalo kliniĝis super la litoj de la plej kompatindaj mizeruloj … Sinjoroj, tio estis neforgesebla momento!
 
 **LA UNUA GAZETISTO:** Kaj kion li diris?
 
@@ -2020,9 +1944,7 @@ bla momento!
 
 flate —
 
-**LA DUA ASISTANTO:** Se la sinjoro kortega konsilanto permesus, lia ekscelenco esprimiĝis jene: Mi gratu-
-
-las al vi, kara Sigelius. Tio estas miraklo. Vi faris
+**LA DUA ASISTANTO:** Se la sinjoro kortega konsilanto permesus, lia ekscelenco esprimiĝis jene: Mi gratulas al vi, kara Sigelius. Tio estas miraklo. Vi faris
 
 grandan verkon, sinjoro kortega konsilanto.
 
@@ -2055,9 +1977,7 @@ antaŭulo Lilienthal.
 
 **LA KORTEGA KONSILANTO:** Venu ĉi tien, Galén! Sinjoroj,
 
-jen estas ankoraŭ unu el la meritplenaj kunbatalantoj. En nia medicina scienco ne gravas perso-
-
-naj sukcesoj; ni laboras simple por la homaro. —
+jen estas ankoraŭ unu el la meritplenaj kunbatalantoj. En nia medicina scienco ne gravas personaj sukcesoj; ni laboras simple por la homaro. —
 
 Ne hontu, kara Infanulo. Ni ĉiuj plenumis nian
 
@@ -2075,18 +1995,14 @@ metodo de la Lilienthal-kliniko. ia esenco —
 
 sinjoroj, tion ni sciigos al la kuracistoj; sanigiloj
 
-konvenas nur por manoj de fakuloj. Diru al la publiko, kion vi tie ĉi vidis. Skribu simple: la medi-
-
-kamento kontraŭ la plej mortiga malsano estas
+konvenas nur por manoj de fakuloj. Diru al la publiko, kion vi tie ĉi vidis. Skribu simple: la medikamento kontraŭ la plej mortiga malsano estas
 
 trovita. Nenion plu. Tamen se vi volas eternigi ĉi
 
 tiun ĝojigan tagon, skribu, sinjoroj, pri la granda
 
 
-militestro … pri la estro de nia ŝtato… pri la senkompara heroo, kiu eniris inter la leprulojn rezis-
-
-tante la teruron kaj infekton… Sinjoroj, tio estis
+militestro … pri la estro de nia ŝtato… pri la senkompara heroo, kiu eniris inter la leprulojn rezistante la teruron kaj infekton… Sinjoroj, tio estis
 
 superhoma! Vere, mi ne estras eĉ miajn vortojn
 
@@ -2124,9 +2040,7 @@ antaŭ ol ili promesos, ke ne plu okazos buĉado!
 
 Mi petas vin, sinjoroj, diru al ili, ke mi al ili tion
 
-sciigas! Mi vere … neniu alia konas mian rimedon, demandu ĉi tie en la kliniko; nur mi kapa-
-
-blas kuraci, nur mi … Diru al ili, ke ili estas jam
+sciigas! Mi vere … neniu alia konas mian rimedon, demandu ĉi tie en la kliniko; nur mi kapablas kuraci, nur mi … Diru al ili, ke ili estas jam
 
 maljunaj … ĉiuj, kiuj regas. Diru al ili, ke ili putros ĉe la viva korpo … same kiel ĉi tiuj. Diru, ke
 
@@ -2199,9 +2113,7 @@ neniu ŝtato.
 
 mortadi siajn anojn? ĉu jes? ĉu oni lasos tiom da
 
-homoj senkaŭze suferi? Kaj … kaj … kaj ĉu la homoj tion toleros, ĉu? ĉu vi opinias, ke ili ne ribe-
-
-los? Kaj eĉ la potenculoj mem putros ĉe la viva
+homoj senkaŭze suferi? Kaj … kaj … kaj ĉu la homoj tion toleros, ĉu? ĉu vi opinias, ke ili ne ribelos? Kaj eĉ la potenculoj mem putros ĉe la viva
 
 korpo … Homo, ili timos ja … ĉiuj timos …
 
@@ -2257,15 +2169,11 @@ nervo-malsaniĝis.
 
 **LA KORTEGA KONSILANTO:** Sinjoroj, jen post tiu ĉi pordo
 
-estas infekta malsano. Estas en via intereso foriri. Sinjoro asistanto, akompanu la sinjorojn re-
-
-daktorojn al la elirejo.
+estas infekta malsano. Estas en via intereso foriri. Sinjoro asistanto, akompanu la sinjorojn redaktorojn al la elirejo.
 
 *La areto da ĵurnalistoj malproksimiĝas. *
 
-**LA KORTEGA KONSILANTO:** Galén, vi freneziĝis! Mi ne toleros sur la grundo de mia kliniko tiajn sensen-
-
-cajn kaj subfosajn parolojn — kaj atentu bone,
+**LA KORTEGA KONSILANTO:** Galén, vi freneziĝis! Mi ne toleros sur la grundo de mia kliniko tiajn sensencajn kaj subfosajn parolojn — kaj atentu bone,
 
 hodiaŭ, en tia tago! Mi devus tuj arestigi vin pro
 
@@ -2294,17 +2202,13 @@ kortega konsilanto.
 
 **LA KORTEGA KONSILANTO:** Galén, vi estas aŭ frenezulo aŭ
 
-patrujperfidulo! Mi insiste petas vin, ke vi kondutu kiel kuracisto. Via devo estas helpi la malsa-
-
-nulojn; ĉio cetera ne koncernas vin.
+patrujperfidulo! Mi insiste petas vin, ke vi kondutu kiel kuracisto. Via devo estas helpi la malsanulojn; ĉio cetera ne koncernas vin.
 
 **D-RO GALÉN:** Sed kiel kuracisto mi dezirus, ke la homoj
 
 ne plu mortigu sin reciproke —
 
-**LA KORTEGA KONSILANTO:** Sed tiajn opiniojn mi malpermesas sur la grundo de mia kliniko! Sinjoro ko-
-
-lego, ni ne servas al la humaneco sed al la scienco
+**LA KORTEGA KONSILANTO:** Sed tiajn opiniojn mi malpermesas sur la grundo de mia kliniko! Sinjoro kolego, ni ne servas al la humaneco sed al la scienco
 
 — kaj al nia popolo. Ne forgesu, ke vi troviĝas en
 
@@ -2341,17 +2245,13 @@ vi pensas, ke mi ne kompatas la malsanulojn, kiuj
 
 plue mortados pro la ĉeng-malsano? ĉu? Kaj ĉu
 
-vi pensas, ke mi ne vidas … la diable strangan situacion, en kiu mi nun troviĝas? Homo, kian ro-
-
-lon mi ludos nun? Jen mi solene deklaris, ke ni
+vi pensas, ke mi ne vidas … la diable strangan situacion, en kiu mi nun troviĝas? Homo, kian rolon mi ludos nun? Jen mi solene deklaris, ke ni
 
 havas kuracilon kontraŭ la lepro; nu, ĉio nun
 
 finiĝis, kaj mi. — Doktoro Infanulo, jen la fino de
 
-mia scienca honoro; mi tro bone scias, kia skandalo tio estos. Tamen mi preferas ĉi tiun malven-
-
-kon, ol allasi … Galén, vian utopian ĉantaĝon!
+mia scienca honoro; mi tro bone scias, kia skandalo tio estos. Tamen mi preferas ĉi tiun malvenkon, ol allasi … Galén, vian utopian ĉantaĝon!
 
 Prefere mi lasos perei la tutan mondon pro la lepro, ol toleri ĉi tie … eĉ dum unusola momento …
 
@@ -2413,15 +2313,11 @@ pri tio?
 
 **LA PATRINO:** Nu jes, mi ĝojas — pro vi.
 
-**LA PATRO:** Kaj ĉu pro vi ne? Pripensu, patrino, tio signifas dek du mil jare pli! Mi ne scias, sed se vi havas tie ankoraŭ la botelon da vino, kiun mi dona-
-
-cis al vi okaze de via naskiĝotago —
+**LA PATRO:** Kaj ĉu pro vi ne? Pripensu, patrino, tio signifas dek du mil jare pli! Mi ne scias, sed se vi havas tie ankoraŭ la botelon da vino, kiun mi donacis al vi okaze de via naskiĝotago —
 
 **LA PATRINO** *ekstaras*: ĉu ni ne ĝisatendos la infanojn?
 
-**LA PATRO:** Kial atendi? La knabino estas ie kun sia amanto kaj la bubo submetiĝos morgaŭ al universita-
-
-ta ekzameno. — Do alportu ĝin!
+**LA PATRO:** Kial atendi? La knabino estas ie kun sia amanto kaj la bubo submetiĝos morgaŭ al universitata ekzameno. — Do alportu ĝin!
 
 **LA PATRINO:** Laŭ via deziro. *ŝi foriras*.
 
@@ -2435,9 +2331,7 @@ M i ne. *Li forĵetas la gazeton, ekstaras, iras tien kaj*
 
 *reen kaj ĝoĵfrotas siajn manojn. * Do direktoro de la
 
-librotenejo! entilan komplimenton, sinjoro direktoro! Kiel vi bonvolis dormi, sinjoro direk-
-
-toro? — Nu iel tiel; vi scias ja, la respondeco —
+librotenejo! entilan komplimenton, sinjoro direktoro! Kiel vi bonvolis dormi, sinjoro direktoro? — Nu iel tiel; vi scias ja, la respondeco —
 
 *La PATRINO alportas botelon da vino kaj unu gla-*
 
@@ -2510,22 +2404,15 @@ estis tie — tion vi devas mem legi. Laŭdire tio
 
 estis superhoma momento. Tion mi kredas. Mi
 
-vidis lin foje, kiam li veturis tra la strato, li pretersiblis, kvazaŭ vento. — Tio estas granda viro. Im-
-
-pona soldato, patrino.
+vidis lin foje, kiam li veturis tra la strato, li pretersiblis, kvazaŭ vento. — Tio estas granda viro. Impona soldato, patrino.
 
 **LA PATRINO:** Kaj la milito … ĉu ĝi estos?
 
 **LA PATRO:** Nu kompreneble, ke jes. Estus ja peko, panjo,
 
-se ĝi ne estus, nun kiam ni havas tian brilan militestron. ĉe ni, en la konzerno de Krüg, oni labo-
+se ĝi ne estus, nun kiam ni havas tian brilan militestron. ĉe ni, en la konzerno de Krüg, oni laboras nun tagnokte en tri ŝanĝoj, nura municio. —
 
-ras nun tagnokte en tri ŝanĝoj, nura municio. —
-
-Al neniu diru tion, sed nun ni ekfabrikis ĉe ni novan gason. — Laŭdire ĝi estas io fabela. La baro-
-
-
-no konstruas ses novajn fabrikojn. — Kredu, tie
+Al neniu diru tion, sed nun ni ekfabrikis ĉe ni novan gason. — Laŭdire ĝi estas io fabela. La barono konstruas ses novajn fabrikojn. — Kredu, tie
 
 n u n fariĝi direktoro de la librotenejo, tio estas
 
@@ -2574,9 +2461,7 @@ Tion hodiaŭ neniu ŝtato ja povas fari! ĉu ni do
 
 sencele donis tiom da miliardoj por armado?
 
-Eterna paco! Tio estas ja rekta krimo! Oni do fermu la konzernon de Krüg, ĉu? Kaj elĵetu ducent-
-
-mil homojn sur pavimon, ĉu? Kaj vi demandas
+Eterna paco! Tio estas ja rekta krimo! Oni do fermu la konzernon de Krüg, ĉu? Kaj elĵetu ducentmil homojn sur pavimon, ĉu? Kaj vi demandas
 
 ankoraŭ, ĉu tio estas krimo! Oni devus malliberigi tiun ulon! Paroli hodiaŭ pri paco, tio estas ja
 
@@ -2617,9 +2502,7 @@ humaneco!
 
 **LA PATRO:** Kia fiulo! ĉu do la gloro de la popolo valoras nenion? Kaj — kaj — kiam nia ŝtato bezonas pli
 
-grandan teritorion, tiam iu donos ĝin propravole, ĉu? Kiu parolas kontraŭ la mortigado, tiu pa-
-
-rolas kontraŭ niaj plej sanktaj interesoj, ĉu vi
+grandan teritorion, tiam iu donos ĝin propravole, ĉu? Kiu parolas kontraŭ la mortigado, tiu parolas kontraŭ niaj plej sanktaj interesoj, ĉu vi
 
 komprenas?
 
@@ -2825,9 +2708,7 @@ blanka malsano.
 
 **LA KORTEGA KONSILANTO:** Tio karakterizas la baronon
 
-Krüg. Eĉ en tiel granda kaj decida tempo li pensas pri sciencaj taskoj. — ĉiam egale grandforma-
-
-ta kaj spontanea. Kompreneble, sinjoro barono,
+Krüg. Eĉ en tiel granda kaj decida tempo li pensas pri sciencaj taskoj. — ĉiam egale grandformata kaj spontanea. Kompreneble, sinjoro barono,
 
 ni volonte akceptos kaj uzos ĝin laŭ niaj fortoj al
 
@@ -2847,9 +2728,7 @@ Sigelius —
 
 Bonŝance la homoj nun pli multe pensas pri la
 
-estonta milito ol pri la blanka malsano. La animstato estas tre optimisma, barono Krüg. Absolu-
-
-ta fido.
+estonta milito ol pri la blanka malsano. La animstato estas tre optimisma, barono Krüg. Absoluta fido.
 
 **BARONO KRÜG:** Ke oni venkos la malsanon, ĉu?
 
@@ -2948,9 +2827,7 @@ baldaŭ sukcesos limigi la pluan disvastiĝon de la
 Vere, tre plezure … Kaj per kio, mi petas vin —
 
 
-**LA KORTEGA KONSILANTO:** Tio estas ankoraŭ severe konfidenca, tamen — Koncize dirite, en la plej prok-
-
-simaj tagoj aperos ordono, kiu enkondukos la devigan izoligon de la tiel nomataj lepruloj. Tio es-
+**LA KORTEGA KONSILANTO:** Tio estas ankoraŭ severe konfidenca, tamen — Koncize dirite, en la plej proksimaj tagoj aperos ordono, kiu enkondukos la devigan izoligon de la tiel nomataj lepruloj. Tio es-
 
 tas mia verko, sinjoro barono. La marŝalo mem
 
@@ -2970,9 +2847,7 @@ malsanulo, ĉiu, sur kiu montriĝos blanka makulo, estos transportota en gardata
 
 morti.
 
-**LA KORTEGA KONSILANTO:** Jes, sed sub kuracista kontrolo. La ĉeng-malsano estas infekta kaj ĉiu malsa-
-
-nulo disvastigas ĝin plu. Kontraŭ tio ni devas ŝirmi nin ceterajn, ŝatata barono. ĉiu sentimentale-
+**LA KORTEGA KONSILANTO:** Jes, sed sub kuracista kontrolo. La ĉeng-malsano estas infekta kaj ĉiu malsanulo disvastigas ĝin plu. Kontraŭ tio ni devas ŝirmi nin ceterajn, ŝatata barono. ĉiu sentimentale-
 
 co estus rekta krimo. Kiu provus fuĝi el la tendaro, tiun oni mortpafos. ĉiu regnano pli aĝa ol
 
@@ -3116,9 +2991,7 @@ vi konsentus kuraci min, mi donus al via … persona dispono … kiom ni diru? �
 
 **BARONO KRÜG:** Vi pravas. Kvin milionojn. Doktoro, tio
 
-estas jam respektinda sumo. — Mi diris dek milionojn, ĉu ne? Per dek milionoj oni povas mul-
-
-ton fari … ekzemple se vi volus fari certan propagandon —
+estas jam respektinda sumo. — Mi diris dek milionojn, ĉu ne? Per dek milionoj oni povas multon fari … ekzemple se vi volus fari certan propagandon —
 
 **D-RO GALÉN:** Atendu … ĉu vi diris … dek milionojn?
 
@@ -3169,9 +3042,7 @@ al mi, mi ne sukcesus.
 
 senco … terure honesta homo.
 
-**BARONO KRÜG:** Eble. Kaj vi estas terure naiva homo, doktoro. Vi opinias, ke vi sola, tute sola, povas pro-
-
-praforte eldevigi la pacon —
+**BARONO KRÜG:** Eble. Kaj vi estas terure naiva homo, doktoro. Vi opinias, ke vi sola, tute sola, povas propraforte eldevigi la pacon —
 
 **D-RO GALÉN:** Ne, sinjoro, ne mi sola. Mi havas … fortan
 
@@ -3457,9 +3328,7 @@ Marŝalo, savu min!
 
 **BARONO KRÜG** *leviĝas:* Mi petas, via ekscelenco.
 
-**LA MARŜALO:** Barono Krüg, vi devas plialtigi la produktadon de la pormilita materialo. Mi ne estas kon-
-
-tenta kun la ciferoj, kiujn vi indikis al mi. Pli, pli,
+**LA MARŜALO:** Barono Krüg, vi devas plialtigi la produktadon de la pormilita materialo. Mi ne estas kontenta kun la ciferoj, kiujn vi indikis al mi. Pli, pli,
 
 ĉu vi komprenas?
 
@@ -3534,9 +3403,7 @@ Tio estas admirinda.
 
 **D-RO GALÉN** *embarasita kaj* *kortuŝita*: Mi dankas ĝentile, sinjoro … via ekscelenco.
 
-**LA MARŜALO:** Jen mi preparis projekton. — Nome mi volas fari el la malsanulejo ĉe Sankta Spirito insti-
-
-tuton por kontraŭbatali la ĉeng-malsanon. Doktoro Galén, vi ekoficos tie kiel gvidanta kuracis-
+**LA MARŜALO:** Jen mi preparis projekton. — Nome mi volas fari el la malsanulejo ĉe Sankta Spirito instituton por kontraŭbatali la ĉeng-malsanon. Doktoro Galén, vi ekoficos tie kiel gvidanta kuracis-
 
 to.
 
@@ -3652,9 +3519,7 @@ Aŭskultu, ankaŭ mi havus peton.
 
 **LA MARŜALO:** Tio ne estas respondo.
 
-**D-RO GALÉN:** Mi petas vin, via ekscelenco, mi nur momenton … Vi estas tia ŝtatisto kaj havas tian sen-
-
-liman potencon … Ne ke mi volus flati vin, tamen
+**D-RO GALÉN:** Mi petas vin, via ekscelenco, mi nur momenton … Vi estas tia ŝtatisto kaj havas tian senliman potencon … Ne ke mi volus flati vin, tamen
 
 — bedaŭrinde la afero estas tia, ĉu ne? … Rigardu, se vi volus proponi eternan pacon … Dio, kiel
 
@@ -3752,9 +3617,7 @@ rajto vi propre faras tion? Diru, ĉu tio estas al vi
 
 ne …?
 
-**LA MARŜALO:** Tiam vi ne rajtas fari tion, doktoro. Necesas pli alta misio … Necesas pli alta volo, kiu gvi-
-
-das nin —
+**LA MARŜALO:** Tiam vi ne rajtas fari tion, doktoro. Necesas pli alta misio … Necesas pli alta volo, kiu gvidas nin —
 
 **D-RO GALÉN:** Kies volo?
 
@@ -3832,9 +3695,7 @@ ricevis petskribon kun multaj milionoj da subskriboj —
 
 **LA MARŜALO:** Tion mi scias.
 
-**LA MINISTRO:** ŝia majesto terure timas la blankan malsanon; ĝi ekkaptis ŝian onklinon. — La reĝo laŭdi-
-
-re preparas alvokon al ĉiuj registaroj de la mondo, ke ili sendu delegitojn al konferenco pri daŭ-
+**LA MINISTRO:** ŝia majesto terure timas la blankan malsanon; ĝi ekkaptis ŝian onklinon. — La reĝo laŭdire preparas alvokon al ĉiuj registaroj de la mondo, ke ili sendu delegitojn al konferenco pri daŭ-
 
 ra paco.
 
@@ -3861,9 +3722,7 @@ apenaŭ unu fojon dum cent jaroj! Diru, ĉu vi garantias al mi, ke oni subpremos
 
 malmilitemon?
 
-**LA MINISTRO:** Via ekscelenco, por longa tempo mi ne povas tion garantii. La junularo estas plena de en-
-
-tuziasmo kaj iros por vi tra fajro; sed inter la pli
+**LA MINISTRO:** Via ekscelenco, por longa tempo mi ne povas tion garantii. La junularo estas plena de entuziasmo kaj iros por vi tra fajro; sed inter la pli
 
 aĝaj homoj disvastiĝas angoro kaj timo —
 
@@ -4221,9 +4080,7 @@ nekredebla! Tia malgranda nacio —
 
 Ni havas sukcesojn, tamen la atako kontraŭ la
 
-ĉefurbo malsukcesis. Ni perdis tie okdek aeroplanojn … La tankoj renkontis fortan kontraŭsta-
-
-ron —
+ĉefurbo malsukcesis. Ni perdis tie okdek aeroplanojn … La tankoj renkontis fortan kontraŭstaron —
 
 **LA FILINO:** ĉu tio estas malbona?
 
@@ -4300,9 +4157,7 @@ Mi skribe sciigos miajn ordonojn. *Li eksidas al sia*
 
 **KRÜG ** *prenas de li la folion:* Jes, sinjoro marŝalo.
 
-**LA MARŜALO:** Kaj jen. — *Li* *febrece strekas ion. —* Ne, tio ne estas ebla. *Li ŝiras folion de notkajero, ĉifas kaj ĵetas ĝin en la korbon. * Tion oni devas fari alimaniere. *— Li skribas kaj denove embarasiĝas. * Ne. Aten-
-
-du momenton. *Li* *metas la kapon* *sur la* *tablon. *
+**LA MARŜALO:** Kaj jen. — *Li* *febrece strekas ion. —* Ne, tio ne estas ebla. *Li ŝiras folion de notkajero, ĉifas kaj ĵetas ĝin en la korbon. * Tion oni devas fari alimaniere. *— Li skribas kaj denove embarasiĝas. * Ne. Atendu momenton. *Li* *metas la kapon* *sur la* *tablon. *
 
 *KRÜG konfuzita rigardas al Aneto. *
 
@@ -4325,9 +4180,7 @@ mia misio, ĉu vi scias? Kaj kiam ni estos venkintaj … mi rajdos antaŭ la sol
 
 ĉefurbo. Kaj mi rajdos, la karno jam de longe estos falinta de mi … mi havos jam nur la okulojn,
 
-tamen ĉiam ankoraŭ mi rajdos frunte de la soldatoj, skeleto sur blanka ĉevalo … Kaj la homoj vo-
-
-kos: Vivu la marŝalo! Vivu Lia Ekscelenco la Skeleto!
+tamen ĉiam ankoraŭ mi rajdos frunte de la soldatoj, skeleto sur blanka ĉevalo … Kaj la homoj vokos: Vivu la marŝalo! Vivu Lia Ekscelenco la Skeleto!
 
 *La FILINO plore ekĝemas kaj kovras sian vizaĝon*
 
@@ -4335,9 +4188,7 @@ kos: Vivu la marŝalo! Vivu Lia Ekscelenco la Skeleto!
 
 **KRÜG: **Vi ne darfas tiel paroli, marŝalo!
 
-**LA MARŜALO:** Vi pravas, Paŭlo … Ne timu, tion mi ne ĝisatendos. Mi scias, kion mi faros. Morgaŭ … mor-
-
-gaŭ mi ekokupos mian lokon frunte de la soldatoj. Sed ne en la ĉefa tendo. Tie mi … eble … jam
+**LA MARŜALO:** Vi pravas, Paŭlo … Ne timu, tion mi ne ĝisatendos. Mi scias, kion mi faros. Morgaŭ … morgaŭ mi ekokupos mian lokon frunte de la soldatoj. Sed ne en la ĉefa tendo. Tie mi … eble … jam
 
 tro malbonodorus al miaj generaloj. Sed frunte
 
@@ -4348,9 +4199,7 @@ de la atakanta armeo… kun la sabro en la mano
 
 mortfalos, Paŭlo … nome mi devas fali. Tiam la
 
-soldatoj almenaŭ venĝos sian marŝalon … Ili batalos kvazaŭ diabloj … Knaboj, antaŭen! Bajonet-
-
-atako! Huraaa, knaboj, faru bravan laboron! *Li*
+soldatoj almenaŭ venĝos sian marŝalon … Ili batalos kvazaŭ diabloj … Knaboj, antaŭen! Bajonetatako! Huraaa, knaboj, faru bravan laboron! *Li*
 
 *batas* *sian* *bruston. * Ni gajnis! Ni … Ni … *Li* *palpas* *sian bruston. * Mi … Aneto! Aneto, mi timas! —
 
@@ -4604,9 +4453,7 @@ tio sonas.
 
 granda misio, ĉu ne, Aneto? Jam pro tio, ke en la
 
-mondo ĉesus la blanka malsano. — Tio estus giganta venko, ĉu ne? Fari pacon: tiuokaze nia po-
-
-polo estus la unua inter ĉiuj. — Nu, tio estos laboro por longa tempo, sed se mi vivos … Nur se
+mondo ĉesus la blanka malsano. — Tio estus giganta venko, ĉu ne? Fari pacon: tiuokaze nia popolo estus la unua inter ĉiuj. — Nu, tio estos laboro por longa tempo, sed se mi vivos … Nur se
 
 mi havos taskon de Dio! — Do, kie estas la doktoro, Aneto? Kie estas la doktoro?
 

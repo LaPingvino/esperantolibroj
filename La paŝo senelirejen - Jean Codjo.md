@@ -74,9 +74,7 @@ La etoso ĉiutaga de la domo renormaliĝas, sed daŭre Biova ne ĉesas fari al s
 
 La ĉiutagaj okupoj okazas normale, sed tute neatendite en la posttagmezo Azuka petas Biovan akompani lin en la arbaron. Kutime tia akompano okazas frumatene. Li obeas kaj denove kun sia sako surdorse kaj sago en la dekstra mano ili survojiĝas unu post la alia. Ili paŝas trans la arbaro, kiun ili kutime vizitas, daŭrigas la vojon ĝis alia pli densa arbaro.
 
-Biova ne kuraĝas fari demandon pri la celo de tiu longa vojaĝo, sed je kelkaj centoj da paŝoj for de loko tute ĉirkaŭata de tre gigantaj arboj, li ekaŭdas voĉojn de homoj. Tiuj vo-
-
-ĉoj devas esti nur de knaboj, knabinoj neniam rajtas eniri tian sekretan lokon. La ritmo de la piedpaŝo de Biova ne plu estas regula, liaj gamboj ektremas, la kontakto de la piedplan-do kun la tero ne plu estas sentebla, la bato de la koro fariĝas nenormala; tamen li devas montri kuraĝon, li neniam rezig-nas, li estas virseksa kaj devos baldaŭ tion pruvi. Li jen kaj jen direktas sian rigardon inter siajn gambojn por esti certa, ke sia virorgano ankoraŭ estas tie, sed ĝi estas preskaŭ nevide-bla kaj eĉ netuŝebla. Li havas la impreson, ke ĝi malaperas
+Biova ne kuraĝas fari demandon pri la celo de tiu longa vojaĝo, sed je kelkaj centoj da paŝoj for de loko tute ĉirkaŭata de tre gigantaj arboj, li ekaŭdas voĉojn de homoj. Tiuj voĉoj devas esti nur de knaboj, knabinoj neniam rajtas eniri tian sekretan lokon. La ritmo de la piedpaŝo de Biova ne plu estas regula, liaj gamboj ektremas, la kontakto de la piedplan-do kun la tero ne plu estas sentebla, la bato de la koro fariĝas nenormala; tamen li devas montri kuraĝon, li neniam rezig-nas, li estas virseksa kaj devos baldaŭ tion pruvi. Li jen kaj jen direktas sian rigardon inter siajn gambojn por esti certa, ke sia virorgano ankoraŭ estas tie, sed ĝi estas preskaŭ nevide-bla kaj eĉ netuŝebla. Li havas la impreson, ke ĝi malaperas
 
 
 pro timo, sed iel ĝi devos aperi, por ke Biova fariĝu finfine viro.

@@ -2081,9 +2081,7 @@ Najloplena tabureto.
 ĉar mi estas krucoportanta kaj persekutata eklezio.
 
 
-Kaj persekutata, vi mem fariĝas persekutanto. En la nomo de la libera esplorado vi for-
-
-ĝas el kredo altruditan kredon, el kredanto pseŭdokredanton. Traserĉoj en la koroj kaj kranioj plimultigas nur pseŭdokredantojn.
+Kaj persekutata, vi mem fariĝas persekutanto. En la nomo de la libera esplorado vi forĝas el kredo altruditan kredon, el kredanto pseŭdokredanton. Traserĉoj en la koroj kaj kranioj plimultigas nur pseŭdokredantojn.
 
 CALVndiĉe, sed ne koncede: estu prefere altrudita kredo ol miskredo.
 
@@ -3057,9 +3055,7 @@ Ne galopu, ne impetu kiel blindigita ĉevalo!
 En la eŭforio de la potenco Zwingli mem
 
 
-fosis sian tombon. Li lasis metiĝi sub nutraĵan blokadon samtempe kvin kantonojn kun malforta armitaro kaj malplenaj manĝ-
-
-kameroj. Liaj militestroj estis nekleraj fari-zeoj kaj neniu kuraĝis reteni lin en la reali-go de liaj planoj. Li ekstermis fakte la since-ran, malkaŝeman konduton — samkiel vi —
+fosis sian tombon. Li lasis metiĝi sub nutraĵan blokadon samtempe kvin kantonojn kun malforta armitaro kaj malplenaj manĝkameroj. Liaj militestroj estis nekleraj fari-zeoj kaj neniu kuraĝis reteni lin en la reali-go de liaj planoj. Li ekstermis fakte la since-ran, malkaŝeman konduton — samkiel vi —
 
 eĉ ĉe stratpurigistoj. La malamiko ankoraŭ malproksimis kaj Zuriko jam ŝanceliĝis sangoperde pro timo kaj malfido. La timo semita de vi en nin, estas la aperta vundo de la eklezio.
 
@@ -3304,9 +3300,7 @@ Kiel pitagora ŝtipkapulo en la papagokaĝo de la spirita servuteco, ĉu? Kaj vi
 
 Tiel parolas Perrin, kies Pitagoro estas vi.
 
-Vin citas la misvalora disĉiplo. Anstataŭ la unusola Dio ekzistas trikapa monstro. Magister dixit, tio estas doktoro Mikelo Servet, kiun mi ne povas plu ŝirmi, ĉar li multobliĝis. Kiom da falsaj opinioj, tiom da Mikeloj Servet vivas en ĉi tiu urbo. El soleca persono vi fariĝis epidemio de pensoj. Sed mi bridos vin. Mi dekoktos, seninfektigos sale-lesive la animojn tuŝitajn de vi. Ni daŭrigos en Saint Pierre, kiel mi promesis al mia malfeli-
-
-ĉa Idelette. (Li preparas sin foriri.) SERVET
+Vin citas la misvalora disĉiplo. Anstataŭ la unusola Dio ekzistas trikapa monstro. Magister dixit, tio estas doktoro Mikelo Servet, kiun mi ne povas plu ŝirmi, ĉar li multobliĝis. Kiom da falsaj opinioj, tiom da Mikeloj Servet vivas en ĉi tiu urbo. El soleca persono vi fariĝis epidemio de pensoj. Sed mi bridos vin. Mi dekoktos, seninfektigos sale-lesive la animojn tuŝitajn de vi. Ni daŭrigos en Saint Pierre, kiel mi promesis al mia malfeliĉa Idelette. (Li preparas sin foriri.) SERVET
 
 Ankoraŭ vorton, Johano! Senhonorigu min, sed ne tuŝu mian verkon! Mian libron. Mi ne trovis la sidejon de la animo en la sangotu-boj. La animo loĝas en ili pli profunde. Eble
 

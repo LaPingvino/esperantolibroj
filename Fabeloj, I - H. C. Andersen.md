@@ -135,9 +135,7 @@ La hundo tuj malaperis, kaj aŭtaŭ ol la soldato povis pensi pri tio, li vidis 
 
 Post tio la hundo kun la reĝidino forkuris returne. Kiam
 
-fariĝis mateno kaj la reĝo kaj la reĝino sidis ĉe la matenmanĝo, la reĝidino diris, ke ŝi havis en la nokto tre strangan son-
-
-ĝon pri hundo kaj soldato; ke ŝi rajdis sur la hundo kaj la soldato ŝin kisis.
+fariĝis mateno kaj la reĝo kaj la reĝino sidis ĉe la matenmanĝo, la reĝidino diris, ke ŝi havis en la nokto tre strangan sonĝon pri hundo kaj soldato; ke ŝi rajdis sur la hundo kaj la soldato ŝin kisis.
 
 ”Tio estus efektive bela historio!” diris la reĝino. Oni decidis, ke en la venonta nokto unu el la maljunaj sinjorinoj de la
 
@@ -248,10 +246,7 @@ Tie estis kovrita granda tablo, kaj sur ĝi staris vino kaj rostaĵo kaj delikat
 
 kian belegan kukon li tie vidis! Jes, kia festeno tio estis! Subite li aŭdis, ke iu alrajdas de la vojo al la domo; tio estis la edzo de la vilaĝanino, venanta hejmen.
 
-Li estis ĝenerale bona homo, sed li havis la strangan malfortecon, ke li ne povis toleri la aspekton de sakristiano. Se li vidis sakristianon, li fariĝis tute furioza. Tio estis la kaŭzo, pro kiu la sakristiano iris saluti la virinon, kiam li sciis, ke ŝia edzo ne estas hejme, kaj la bona virino metis antaŭ lin la plej bo-14
-
-
-najn manĝaĵojn, kiujn ŝi havis. Kiam ili nun aŭdis, ke la edzo venas, ili tre ektimis, kaj la virino petis la sakristianon, ke li enrampu en grandan malplenan keston, kiu staris en angulo.
+Li estis ĝenerale bona homo, sed li havis la strangan malfortecon, ke li ne povis toleri la aspekton de sakristiano. Se li vidis sakristianon, li fariĝis tute furioza. Tio estis la kaŭzo, pro kiu la sakristiano iris saluti la virinon, kiam li sciis, ke ŝia edzo ne estas hejme, kaj la bona virino metis antaŭ lin la plej bonajn manĝaĵojn, kiujn ŝi havis. Kiam ili nun aŭdis, ke la edzo venas, ili tre ektimis, kaj la virino petis la sakristianon, ke li enrampu en grandan malplenan keston, kiu staris en angulo.
 
 Tion li efektive faris, ĉar li ja sciis, ke la kompatinda edzo ne povas toleri la aspekton de sakristiano. La virino rapide kaŝis la tutan bonegan manĝaĵon kaj la vinon en sian bakfornon,
 
@@ -410,9 +405,7 @@ homo, sed tiel koleriĝema, kvazaŭ li havus en si pipron kaj tabakon.
 
 frue metis sur vin viajn dimanĉajn vestojn!.”
 
-”Jes!” diris la malgranda Niko, ”mi veturas kun mia maljuna avino al la urbo, ŝi sidas tie en la veturilo; mi ne povas konsentigi ŝin iri en la ĉambron. ĉu vi ne donos al ŝi glason da trinkmielo? Vi devas tamen laŭte krii, ĉar ŝi ne bone aŭ-
-
-das.”
+”Jes!” diris la malgranda Niko, ”mi veturas kun mia maljuna avino al la urbo, ŝi sidas tie en la veturilo; mi ne povas konsentigi ŝin iri en la ĉambron. ĉu vi ne donos al ŝi glason da trinkmielo? Vi devas tamen laŭte krii, ĉar ŝi ne bone aŭdas.”
 
 ”Bone, mi tion faros!” diris la mastro kaj enverŝis grandan glason da trinkmielo, kun kiu li iris al la mortinta avino, kiu troviĝis en sidanta pozicio en la veturilo.
 
@@ -791,9 +784,7 @@ Subite alflugis granda majskarabo; kiu ŝin ekvidis kaj tuj
 
 Ho, kiel forte ektimis la kompatinda Elinjo-fingreto, kiam
 
-la majskarabo flugis kun ŝi sur la arbon! Sed plej multe malĝojigis ŝin la penso pri la bela blanka papilio, kiun ŝi estis al-liginta al la folio. Se ĝi ne povos liberiĝi, ĝi devos ja nesave-ble morti de malsato. Sed tio tute ne tuŝis la majskarabon. i sidiĝis kun ŝi sur la plej granda verda folio de la arbo, man-
-
-ĝigis al ŝi la mielon de floroj kaj diris, ke ŝi estas tre bela, kvankam ŝi tute neniel estas simila al majskarabo. Poste venis kun vizito ĉiuj aliaj majskaraboj, kiuj loĝis en la arbo; ili ĉirkaŭrigardis Elinjon-fingreton de ĉiuj flankoj, kaj la majskarabaj fraŭlinoj levis siajn palpilojn kaj diris: ”ŝi havas ja nur du piedojn, tio aspektas ja tre mizere!” ”ŝi ne havas palpilojn!” mokis la aliaj.” Kiel maldika ŝi estas ĉe la koksoj! Fi, ŝi
+la majskarabo flugis kun ŝi sur la arbon! Sed plej multe malĝojigis ŝin la penso pri la bela blanka papilio, kiun ŝi estis al-liginta al la folio. Se ĝi ne povos liberiĝi, ĝi devos ja nesave-ble morti de malsato. Sed tio tute ne tuŝis la majskarabon. i sidiĝis kun ŝi sur la plej granda verda folio de la arbo, manĝigis al ŝi la mielon de floroj kaj diris, ke ŝi estas tre bela, kvankam ŝi tute neniel estas simila al majskarabo. Poste venis kun vizito ĉiuj aliaj majskaraboj, kiuj loĝis en la arbo; ili ĉirkaŭrigardis Elinjon-fingreton de ĉiuj flankoj, kaj la majskarabaj fraŭlinoj levis siajn palpilojn kaj diris: ”ŝi havas ja nur du piedojn, tio aspektas ja tre mizere!” ”ŝi ne havas palpilojn!” mokis la aliaj.” Kiel maldika ŝi estas ĉe la koksoj! Fi, ŝi
 
 
 estas tute simila al homo! Kiel malbela ŝi estas!” diris ĉiuj majskarabaj virinoj, kaj tamen Elinjo-fingreto estis ja tiel bela.
@@ -811,9 +802,7 @@ Tute ĉe la rando de la arbaro, kien ŝi nun venis, troviĝis
 granda grenkampo; sed la greno jam de longe estis fortranĉi-ta, nur la nudaj sekaj stoploj elstaris el la glaciiĝinta tero. Por
 
 
-ŝi ili estis kiel granda arbaro, kiun ŝi devis tramigri, kaj ŝiaj dentoj frapadis pro malvarmo. Vagante, ŝi alvenis al la loĝejo de kampa muso. La tuta loĝejo konsistis el malgranda kaverno sub la stoploj. Tie la kampa muso loĝis ŝirmite kaj komforte, ĝi havis ĉambron plenan de greno kaj bonegan kuire-
-
-jon kaj provizejon. La kompatinda Elinjo-fingreto stariĝis an-taŭ la pordo, tute tiel same kiel ĉiu alia almozulino, kaj petis pri malgranda peco da hordea greno, ĉar de du tagoj ŝi ricevis absolute nenion por manĝi.
+ŝi ili estis kiel granda arbaro, kiun ŝi devis tramigri, kaj ŝiaj dentoj frapadis pro malvarmo. Vagante, ŝi alvenis al la loĝejo de kampa muso. La tuta loĝejo konsistis el malgranda kaverno sub la stoploj. Tie la kampa muso loĝis ŝirmite kaj komforte, ĝi havis ĉambron plenan de greno kaj bonegan kuirejon kaj provizejon. La kompatinda Elinjo-fingreto stariĝis an-taŭ la pordo, tute tiel same kiel ĉiu alia almozulino, kaj petis pri malgranda peco da hordea greno, ĉar de du tagoj ŝi ricevis absolute nenion por manĝi.
 
 ”Ho kompatinda etulino!” diris la muso, ĉar en efektiveco
 
@@ -833,9 +822,7 @@ kaj ”La pastro iras al la fojno.” Pro ŝia bela voĉo la talpo enamiĝis je 
 
 Antaŭ nelonge li elfosis al si longan trairejon tra la tero de sia loĝejo ĝis ŝia; la muso kaj Elinjo-fingreto havis la permeson promenadi en ĝi kiom ili volis. Li tamen petis ilin, ke ili ne timu la mortintan birdon, kiu kuŝas en la trairejo. Tio estis tuta birdo kun plumoj kaj beko, kiu mortis antaŭ nelonge, kredeble en la komenco de la vintro, kaj estas enterigita ĝuste tie, kie li aranĝis sian trairejon.
 
-La talpo prenis putran lignopecon en la buŝon, ĉar tia ligno en mallumo brilas kiel fajro; kun tio li iris antaŭen kaj lumigis al ili en la longa malluma koridoro. Kiam ili alvenis al la loko, kie kuŝis la mortinta birdo, la talpo ekpremis per sia larĝa nazo la arkaĵan plafonon kaj dispuŝis la teron tiamaniere, ke fariĝis granda truo, tra kiu penetris lumo. Meze sur la planko kuŝis mortinta hirundo kun la belaj flugiloj forte al-premitaj al la flanko, kun la piedoj kaj kapo ŝovitaj sub la plumojn. La malfeliĉa birdo certe mortis de malvarmo. Elinjo-
-
-fingreto sincere bedaŭris ĝin, ŝi amis ĉiujn malgrandajn bir-detojn, ĉar ili ja dum la tuta somero tiel bele kantadis kaj pepadis al ŝi, sed la talpo puŝis ĝin per siaj mallongaj piedoj kaj diris: ”Nun ĝi plu ne fajfos! Estas kredeble tre malagrabla afero naŝkiĝi malgranda birdeto! Dank’ al Dio, ke miaj infanoj ne fariĝos tiaj. Krom sia ’ kvivit’ tia birdo havas ja nenion, kaj en vintro ĝi devas mizere morti de malsato!”
+La talpo prenis putran lignopecon en la buŝon, ĉar tia ligno en mallumo brilas kiel fajro; kun tio li iris antaŭen kaj lumigis al ili en la longa malluma koridoro. Kiam ili alvenis al la loko, kie kuŝis la mortinta birdo, la talpo ekpremis per sia larĝa nazo la arkaĵan plafonon kaj dispuŝis la teron tiamaniere, ke fariĝis granda truo, tra kiu penetris lumo. Meze sur la planko kuŝis mortinta hirundo kun la belaj flugiloj forte al-premitaj al la flanko, kun la piedoj kaj kapo ŝovitaj sub la plumojn. La malfeliĉa birdo certe mortis de malvarmo. Elinjofingreto sincere bedaŭris ĝin, ŝi amis ĉiujn malgrandajn bir-detojn, ĉar ili ja dum la tuta somero tiel bele kantadis kaj pepadis al ŝi, sed la talpo puŝis ĝin per siaj mallongaj piedoj kaj diris: ”Nun ĝi plu ne fajfos! Estas kredeble tre malagrabla afero naŝkiĝi malgranda birdeto! Dank’ al Dio, ke miaj infanoj ne fariĝos tiaj. Krom sia ’ kvivit’ tia birdo havas ja nenion, kaj en vintro ĝi devas mizere morti de malsato!”
 
 ”Jes, kiel prudenta homo vi kompreneble povas tion diri!”
 
@@ -887,9 +874,7 @@ bona bela knabineto!” diris la hirundo kaj elflugis en la lumon de la suno. El
 
 ”Kvivit, kvivit!” kantis la birdo kaj enflugis en la verdan arbaron.
 
-Elinjo-fingreto estis tre malĝoja. ŝi neniam ricevis permeson eliri en la varman lumon de la suno. La greno, kiu estis semita sur la kampo super la domo de la kampa muso, elkreskis alte en la aeron; por la kompatinda malgranda kna-
-
-bino, kiu apenaŭ havis la longon de unu fingro, tio estis tute nepenetrebla arbaro.
+Elinjo-fingreto estis tre malĝoja. ŝi neniam ricevis permeson eliri en la varman lumon de la suno. La greno, kiu estis semita sur la kampo super la domo de la kampa muso, elkreskis alte en la aeron; por la kompatinda malgranda knabino, kiu apenaŭ havis la longon de unu fingro, tio estis tute nepenetrebla arbaro.
 
 ”Dum la somero vi devas kudri vian dotaĵon,” diris al ŝi la muso, ĉar nun la najbaro, la enuiga talpo en la nigra velura pelto, petis pri ŝia mano. ”Vi havos lanaĵon kaj linaĵon. Mi donos al vi dote tablotolaĵon kaj litaĵojn, kiam vi fariĝos edzino de la talpo.”
 
@@ -1186,9 +1171,7 @@ Johano kaj la vojkamarado ne volis tuj eniri en la urbon,
 
 sed ili restis en eksterurba gastejo, por ke ili antaŭe povu bon-aranĝi siajn vestojn, ĉar ili volis ja bele aspekti, kiam ili montros sin sur la stratoj. La mastro rakontis al ili, ke la reĝo estas bona kaj afabla homo, kiu al neniu homo faras ian malbonon, sed lia filino — ho, Dio nin gardu, ŝi estas tre malbona reĝidino. Beleco al ŝi ne mankas, kontraŭe, neniu povas
 
-esti tiel bela kaj alloga; sed por kio tio servas? ŝi estas malbona, kruela sorĉistino, kaj ŝi estas la kaŭzo, pro kiu multaj bonegaj reĝidoj perdis sian vivon. ĉiuj homoj havas la permeson aspiri pri edziĝo kun ŝi; ĉiu povas veni, tute egale, ĉu li estas reĝido, ĉu almozulo; sed li devas diveni tri aferojn, pri kiuj ŝi demandas. Se li povos tion fari, ŝi edziniĝos kun li, kaj post la morto de ŝia patro li fariĝos reĝo super la tuta lando; sed se li ne povas diveni la tri aferojn, ŝi ordonas pendigi aŭ senkapigi lin; tiel malbona kaj kruela estas la reĝidino. ŝia patro, la maljuna reĝo, estas tre malĝoja pro tio, li tamen ne povas malpermesi al ŝi esti tiel malbona, ĉar li unu fojon diris, ke en la aferon de ŝiaj aspirantoj li ne volas sin enmiksi, ke ŝi povas mem agi, kiel plaĉas al ŝi. ĉiun fojon, kiam venas reĝido kaj devas diveni, por ricevi la reĝidinon, li tion ne povas fari, kaj tiam oni lin pendigas aŭ senkapigas. Oni ja ĝus-tatempe avertis lin, li povis ja rifuzi la svatiĝadon. La maljuna reĝo estas tiel afliktita de tiu tuta malbonaĵo kaj malfeli-
-
-ĉaĵo, ke ĉiujare li dum tuta tago kuŝas sur la genuoj kune kun ĉiuj siaj soldatoj kaj preĝas, ke la reĝidino fariĝu pli bona, ŝi tamen tute ne volas tion fari. La maljunaj virinoj, kiuj trinkas brandon, por funebro donas al ĝi antaŭ la trinkado tute nigran koloron, pli ili ja ne povas fari.
+esti tiel bela kaj alloga; sed por kio tio servas? ŝi estas malbona, kruela sorĉistino, kaj ŝi estas la kaŭzo, pro kiu multaj bonegaj reĝidoj perdis sian vivon. ĉiuj homoj havas la permeson aspiri pri edziĝo kun ŝi; ĉiu povas veni, tute egale, ĉu li estas reĝido, ĉu almozulo; sed li devas diveni tri aferojn, pri kiuj ŝi demandas. Se li povos tion fari, ŝi edziniĝos kun li, kaj post la morto de ŝia patro li fariĝos reĝo super la tuta lando; sed se li ne povas diveni la tri aferojn, ŝi ordonas pendigi aŭ senkapigi lin; tiel malbona kaj kruela estas la reĝidino. ŝia patro, la maljuna reĝo, estas tre malĝoja pro tio, li tamen ne povas malpermesi al ŝi esti tiel malbona, ĉar li unu fojon diris, ke en la aferon de ŝiaj aspirantoj li ne volas sin enmiksi, ke ŝi povas mem agi, kiel plaĉas al ŝi. ĉiun fojon, kiam venas reĝido kaj devas diveni, por ricevi la reĝidinon, li tion ne povas fari, kaj tiam oni lin pendigas aŭ senkapigas. Oni ja ĝus-tatempe avertis lin, li povis ja rifuzi la svatiĝadon. La maljuna reĝo estas tiel afliktita de tiu tuta malbonaĵo kaj malfeliĉaĵo, ke ĉiujare li dum tuta tago kuŝas sur la genuoj kune kun ĉiuj siaj soldatoj kaj preĝas, ke la reĝidino fariĝu pli bona, ŝi tamen tute ne volas tion fari. La maljunaj virinoj, kiuj trinkas brandon, por funebro donas al ĝi antaŭ la trinkado tute nigran koloron, pli ili ja ne povas fari.
 
 ”Malbonega reĝidino!” diris Johano, ”ŝi efektive devus ricevi vergojn, tio bone efikus. Se mi estus la maljuna reĝo, tiam certe ne mankus al ŝi decaj punoj!”
 
@@ -1228,9 +1211,7 @@ En tiu momento la reĝidino kun ĉiuj siaj sinjorinoj enrajdis en la palacon. Ti
 
 povis manĝi, kaj la spiconuksoj estis ankaŭ tro malmolaj por li.
 
-Estis nun interkonsentite, ke Jobano en la sekvanta mateno denove venos en la palacon, kie estos kolektiĝintaj la ju-
-
-ĝistoj kaj la tuta konsilistaro, por aŭdi, kiel li faras sian ekzamenon. Se li divenos ĝuste, tiam li devos veni ankoraŭ du
+Estis nun interkonsentite, ke Jobano en la sekvanta mateno denove venos en la palacon, kie estos kolektiĝintaj la juĝistoj kaj la tuta konsilistaro, por aŭdi, kiel li faras sian ekzamenon. Se li divenos ĝuste, tiam li devos veni ankoraŭ du
 
 fojojn; tamen ĝis nun troviĝis ankoraŭ neniu, kiu havus suk-ceson en la provo unuafoja, kaj ĉiuj perdis sian vivon.
 
@@ -1264,9 +1245,7 @@ En la tuta urbo estis tute silente. Jen la horloĝo sonis tri kvaronojn de la de
 
 grandecon de sunfloroj, ruĝaj kaj bluaj, brilis ĉe la muroj, sed neniu povis deŝiri la florojn, ĉar iliaj trunketoj estis abome-nindaj, venenaj serpentoj, kaj la floroj mem estis fajro, kiu flamis el iliaj faŭkoj. ĉe la plafono brilis lampiroj kaj ĉielbluaj vespertoj, kiuj frapadis per la maldikaj flugiloj. ĉio aspektis tre strange. En la mezo sur la tero staris trono, kiun portis sur si kvar ĉevalskeletoj, havantaj jungilaron el ruĝaj fajraraneoj.
 
-La trono mem estis el laktoblanka vitro, kaj la kuseno sur ĝi konsistis el malgrandaj nigraj musoj, kiuj reciproke mordadis al si la vostojn. Super la trono estis baldakeno el rozokoloraj araneaĵoj, inkrustitaj per plej ĉarmaj malgrandaj verdaj muŝoj, kiuj brilis kiel multekostaj ŝtonoj. Sur la trono sidis maljuna sorĉisto kun krono sur la abomeninda kapo kaj kun scep-
-
-tro en la mano. Li kisis la reĝidinon sur la frunto, sidigis ŝin flanke de si sur la multekosta trono, kaj nun komenciĝis la muziko. Grandaj nigraj akridoj ludis sur busąrmoniko kaj
+La trono mem estis el laktoblanka vitro, kaj la kuseno sur ĝi konsistis el malgrandaj nigraj musoj, kiuj reciproke mordadis al si la vostojn. Super la trono estis baldakeno el rozokoloraj araneaĵoj, inkrustitaj per plej ĉarmaj malgrandaj verdaj muŝoj, kiuj brilis kiel multekostaj ŝtonoj. Sur la trono sidis maljuna sorĉisto kun krono sur la abomeninda kapo kaj kun sceptro en la mano. Li kisis la reĝidinon sur la frunto, sidigis ŝin flanke de si sur la multekosta trono, kaj nun komenciĝis la muziko. Grandaj nigraj akridoj ludis sur busąrmoniko kaj
 
 strigo frapadis sin sur la ventron, ĉar ĝi ne havis tamburon.
 
@@ -1306,17 +1285,13 @@ la afero pasis; sed Johano kunmetis la manojn kaj dankis al la bona Dio, kiu cer
 
 La vespero pasis kiel la hieraŭa. Kiam Johano dormis, la
 
-vojkamarado flugis malantaŭ la reĝidino al la monto kaj vipadis ŝin ankoraŭ pli forte ol la unuan fojon, ĉar nun li kunprenis kun si du vergojn. Neniu povis lin vidi, kaj li ĉion aŭ-
-
-dis. La reĝidino decidis pensi pri sia ganto, kaj tion li rakontis al Johano, kvazaŭ li tion sonĝis. Johano facile povis ĝuste diveni, kaj en la palaco fariĝis plej granda ĝojo. Nun la tuta kortego saltis transkapiĝe, imitante tion, kion la reĝo faris la unuan fojon, sed la reĝidino kuŝis sur sofo kaj ne povis diri eĉ unu vorton. Nun ĉio dependis de tio, ĉu Johano ankaŭ la trian fojon povos bone diveni. Se li sukcesos, li ricevos ja la belan reĝidinon kaj heredos la tutan regnon post la morto de la
+vojkamarado flugis malantaŭ la reĝidino al la monto kaj vipadis ŝin ankoraŭ pli forte ol la unuan fojon, ĉar nun li kunprenis kun si du vergojn. Neniu povis lin vidi, kaj li ĉion aŭdis. La reĝidino decidis pensi pri sia ganto, kaj tion li rakontis al Johano, kvazaŭ li tion sonĝis. Johano facile povis ĝuste diveni, kaj en la palaco fariĝis plej granda ĝojo. Nun la tuta kortego saltis transkapiĝe, imitante tion, kion la reĝo faris la unuan fojon, sed la reĝidino kuŝis sur sofo kaj ne povis diri eĉ unu vorton. Nun ĉio dependis de tio, ĉu Johano ankaŭ la trian fojon povos bone diveni. Se li sukcesos, li ricevos ja la belan reĝidinon kaj heredos la tutan regnon post la morto de la
 
 maljuna reĝo; sed se li divenos malĝuste, li perdos sian vivon kaj la sorĉisto manĝos liajn belajn bluajn okulojn.
 
 En la vespero antaŭ tiu lasta divenado Johano frue enlitiĝis, faris sian vesperan preĝon kaj trankvile endormiĝis; sed la vojkamarado alligis siajn flugilojn al la dorso, zonis la sabron al sia flanko kaj prenis kun si ĉiujn tri vergojn, kaj tiam li flugis al la palaco.
 
-Estis mallumega nokto; estis tia ventego, ke la tegoloj deflugis de la tegmentoj kaj en la ĝardeno la arboj, sur kiuj pendis la skeletoj, ĉiuminute fleksis sin kiel kano. Fulmadis sen-
-
-ĉese, kaj tondroj bruadis dum la tuta nokto tiamaniere, kva-zaŭ tio estus unu seninterrompa frapo. Jen la fenestro malfermiĝis, kaj la reĝidino elflugis. ŝi estis pala, kiel la morto, sed ŝi ridis pri la malbona vetero, kiu ŝajnis al ŝi ankoraŭ ne sufiĉe sovaĝa kaj ventega, kaj ŝia blanka mantelo saltadis en la aero kiel granda velo de ŝipo. Sed la vojkamarado vipadis ŝin per siaj tri vergoj tiamaniere, ke ŝia sango gutadis sur la teron kaj ŝi preskaŭ tute ne povis flugi pluen. Fine ŝi tamen atingis la monton.
+Estis mallumega nokto; estis tia ventego, ke la tegoloj deflugis de la tegmentoj kaj en la ĝardeno la arboj, sur kiuj pendis la skeletoj, ĉiuminute fleksis sin kiel kano. Fulmadis senĉese, kaj tondroj bruadis dum la tuta nokto tiamaniere, kva-zaŭ tio estus unu seninterrompa frapo. Jen la fenestro malfermiĝis, kaj la reĝidino elflugis. ŝi estis pala, kiel la morto, sed ŝi ridis pri la malbona vetero, kiu ŝajnis al ŝi ankoraŭ ne sufiĉe sovaĝa kaj ventega, kaj ŝia blanka mantelo saltadis en la aero kiel granda velo de ŝipo. Sed la vojkamarado vipadis ŝin per siaj tri vergoj tiamaniere, ke ŝia sango gutadis sur la teron kaj ŝi preskaŭ tute ne povis flugi pluen. Fine ŝi tamen atingis la monton.
 
 ”Estas granda hajlo kaj ventego”, ŝi diris, ”neniam mi estis eksterdome en tia vetero!”
 
@@ -1859,10 +1834,7 @@ kiu la prefero estis donita al nia tempo. La jura konsilisto opiniis, ke la plej
 
 Dum tuta ĉi tiu parolado kaj diskutado, kiu nur por unu
 
-momento estis interompita per la alporto de la gazetoj, kiuj cetere enhavis nenion legindan, ni enrigardu iom en la antaŭĉambron, kie trovis rifuĝon la supervestoj, bastonoj, pluvombreloj kaj galoŝoj. Tie sidis du knabinoj, juna kaj maljuna; oni povus pensi, ke ili venis, por rekonduki kun si siajn mastri-114
-
-
-nojn, tiun aŭ alian maljunan fraŭlinon aŭ vidvinon. Sed se oni rigardis pli precize, oni povis tuj rimarki, ke ili ne povis esti simplaj servistinoj: iliaj manoj estis tro delikataj, ilia teniĝo kaj moviĝado estis tro reĝaj, kaj iliaj vestoj havis tro origina-lan fasonon: Tio estis du feinoj; la pli juna estis ne la Diino de Feliĉo mem, sed unu el la servistinoj de ŝiaj ĉambelaninoj, kiuj disdonas la malpli gravajn donacojn de la feliĉo; la dua aspektis eksterordinare serioze, ŝi estis la malĝojo; ĉi tiu faras siajn aferojn ĉiam mem, per sia propra persono, ĉar tiam ŝi scias, ke la aferoj estas bone plenumitaj.
+momento estis interompita per la alporto de la gazetoj, kiuj cetere enhavis nenion legindan, ni enrigardu iom en la antaŭĉambron, kie trovis rifuĝon la supervestoj, bastonoj, pluvombreloj kaj galoŝoj. Tie sidis du knabinoj, juna kaj maljuna; oni povus pensi, ke ili venis, por rekonduki kun si siajn mastrinojn, tiun aŭ alian maljunan fraŭlinon aŭ vidvinon. Sed se oni rigardis pli precize, oni povis tuj rimarki, ke ili ne povis esti simplaj servistinoj: iliaj manoj estis tro delikataj, ilia teniĝo kaj moviĝado estis tro reĝaj, kaj iliaj vestoj havis tro origina-lan fasonon: Tio estis du feinoj; la pli juna estis ne la Diino de Feliĉo mem, sed unu el la servistinoj de ŝiaj ĉambelaninoj, kiuj disdonas la malpli gravajn donacojn de la feliĉo; la dua aspektis eksterordinare serioze, ŝi estis la malĝojo; ĉi tiu faras siajn aferojn ĉiam mem, per sia propra persono, ĉar tiam ŝi scias, ke la aferoj estas bone plenumitaj.
 
 Ili rakontis al si reciproke, kie ili estis en tiu tago; tiu, kiu estis servistino de ĉambelanino de la Diino de Feliĉo, plenumis nur negravajn komisiojn: ŝi ŝirmis, kiel ŝi rakontis, novan ĉapelon kontraŭ subita pluvego, ŝi havigis al unu honesta homo saluton de ia altranga nulo, kaj aliajn similajn komisiojn; sed tio, kion ŝi estis ankoraŭ faronta, estis io tute eksterordinara.
 
@@ -2313,9 +2285,7 @@ La gardisto, kiun ni certe ankoraŭ memoras, dume rememoris pri la galoŝoj, kiu
 
 La skribisto sin turnis, parolis kun la enirinto, kaj kiam la interparolado estis finita kaj li denove pririgardis la galoŝojn, li tute ne sciis, ĉu al li apartenas tiuj, kiuj staras dekstre, ĉu tiuj, kiuj staras maldekstre.
 
-”Kredeble tiuj, kiuj estas malsekaj!” li pensis; sed li pensis malĝuste, ĉar tio estis la galoŝoj de feliĉo. Sed ĉu la polico ankaŭ ne povas erari? Li metis sur sin la galoŝojn, enŝovis kelkajn paperojn en la poŝon, prenis aliajn sub la brakon, por hejme ilin tralegi kaj transskribi. Tiam estis dimanĉa antaŭtagmezo, kaj la vetero estis bela. ”Promeno al Monto Frede-
-
-rika certe estus bona por mi”, li pensis, kaj li ekvojiris.
+”Kredeble tiuj, kiuj estas malsekaj!” li pensis; sed li pensis malĝuste, ĉar tio estis la galoŝoj de feliĉo. Sed ĉu la polico ankaŭ ne povas erari? Li metis sur sin la galoŝojn, enŝovis kelkajn paperojn en la poŝon, prenis aliajn sub la brakon, por hejme ilin tralegi kaj transskribi. Tiam estis dimanĉa antaŭtagmezo, kaj la vetero estis bela. ”Promeno al Monto Frederika certe estus bona por mi”, li pensis, kaj li ekvojiris.
 
 Neniu povis esti pli modesta kaj pii diligenta ol tiu juna
 
@@ -2356,9 +2326,7 @@ komedio. — Sed kiamaniere mi venis al tio? Certe oni ŝovis
 
 tion al mi en la poŝon. Jen estas ankaŭ letero.” La letero estis de teatra direktoro; la teatraĵoj estis malakceptitaj, kaj la letero estis en tute ne ĝentila tono. ”Hm, hm!” diris la skribisto kaj sidiĝis sur benko; multe da pensoj atakis lin, lia koro estis agordita melankolie, nevole li deŝiris unu el la plej proksimaj floroj. Tio estis simpla lekanto; kion la naturistoj povas diri al ni nur per multe da lekcioj, ĝi rakontis en unu minuto: ĝi rakontis la historion de sia naskiĝo, ĝi rakontis pri la vivodona forto de la sunradioj, kiuj disvolvis ĝiajn delikatajn foliojn kaj devigis ilin bonodori; tiam li ekpensis pri la bata-loj de la vivo, kiuj ankaŭ vekis la sentojn en nia brusto. Aero kaj lumo, li pensis, karese donas al la floro la florstaton, sed la lumo estas la plifavorato inter tiuj du konkurantoj, al ĝi la floro sin klinas, kaj kiam ĝi malaperas, tiam la floro kunvol-vas siajn foliojn kaj kviete endormiĝas sub la ĉirkaŭpreno de la aero. ”La ornamon donas al mi la lumo!” diris la floro; ”sed la aero donas al vi la spiradon!” flustris la voĉo de la poeto.
 
-Proksime staris knabo kaj frapadis per sia bastono en marĉan kavon, tiel ke gutoj da akvo ŝprucadis supren ĝis la verdaj branĉoj. Tiam la skribisto ekpensis pri la milionoj da nevideblaj bestetoj, kiuj en ĉiu guto estis ĵetegataj en tian alte-con, kiu en komparo kun ilia grandeco devis ŝajni al ili alte-co de la nuboj. Dum la skribisto okupadis sin per tiu penso kaj meditadis pri la ŝanĝo, kiu fariĝis en li, li ridetis: ”Mi dormas kaj sonĝas; estas tamen mirinde, kiel vive oni povas son-
-
-ĝi kaj samtempe tamen konscii, ke tio estas nur sonĝo! Mi
+Proksime staris knabo kaj frapadis per sia bastono en marĉan kavon, tiel ke gutoj da akvo ŝprucadis supren ĝis la verdaj branĉoj. Tiam la skribisto ekpensis pri la milionoj da nevideblaj bestetoj, kiuj en ĉiu guto estis ĵetegataj en tian alte-con, kiu en komparo kun ilia grandeco devis ŝajni al ili alte-co de la nuboj. Dum la skribisto okupadis sin per tiu penso kaj meditadis pri la ŝanĝo, kiu fariĝis en li, li ridetis: ”Mi dormas kaj sonĝas; estas tamen mirinde, kiel vive oni povas sonĝi kaj samtempe tamen konscii, ke tio estas nur sonĝo! Mi
 
 dezirus nur; ke morgaŭ ĉe la vekiĝo mi tion ankoraŭ memoru. ŝajnas al mi, ke mi havas tre strangan naturon! ĉio staras klare kaj plastike antaŭ mia animo, mi sentas min tiel vigla,
 
@@ -2390,9 +2358,7 @@ Sur la returna vojo li renkontis du lernejkamaradojn el pli alta klaso, kiuj aĉ
 
 alaŭdo! Nur mia poeta talento povis kaŭzi la aliformiĝon en tiun besteton. Tio estas tute ne gaja afero, precipe se oni en-falas en la manojn de iaj buboj. Mi estas scivola, kiel tio finiĝos!”
 
-La knaboj portis lin en tre riĉe meblitan ĉambron. Dika ridetanta virino akceptis ilin, sed ŝi tute ne estis kontenta, ke ili enportis kun si la simplan kampan birdon, kiel ŝi nomis la alaŭdon. ”Hodiaŭ, ŝi diris, mi tamen tion permesas”, kaj ili devis meti ĝin en malplenan kaĝon, kiu staris apud la fenestro. ”Papĉjo eble ĝojos pri tio!” ŝi diris plue kaj ekrigardis ridetante al granda verda papago, kiu en sia bela flavkupra ka-
-
-ĝo grandsinjore balancadis sin en ringo. ”Hodiaŭ estas naskiĝtago de papĉjo!” ŝi diris ŝerce, ”tial la malgranda kampa birdo volas gratuli ĝin!”
+La knaboj portis lin en tre riĉe meblitan ĉambron. Dika ridetanta virino akceptis ilin, sed ŝi tute ne estis kontenta, ke ili enportis kun si la simplan kampan birdon, kiel ŝi nomis la alaŭdon. ”Hodiaŭ, ŝi diris, mi tamen tion permesas”, kaj ili devis meti ĝin en malplenan kaĝon, kiu staris apud la fenestro. ”Papĉjo eble ĝojos pri tio!” ŝi diris plue kaj ekrigardis ridetante al granda verda papago, kiu en sia bela flavkupra kaĝo grandsinjore balancadis sin en ringo. ”Hodiaŭ estas naskiĝtago de papĉjo!” ŝi diris ŝerce, ”tial la malgranda kampa birdo volas gratuli ĝin!”
 
 Papĉjo ne respondis eĉ unu vorton, sed nur balancadis sin
 
@@ -2495,9 +2461,7 @@ povis plu rekoni, amasege sidis sur ili la muŝoj, kaj nur por unu momento tio h
 
 Al ĝi oni sopiris multe pli, ol al la bela naturo.
 
-La vojo kondukis tra olivarbaro, oni havis la senton, kvazaŭ oni veturas hejme inter tuberkovritaj salikoj, kaj tie staris soleca enveturejo. Kvin aŭ ses almozpetantaj kripluloj sie-
-
-ĝis ĝian pordon: La plej sana el ili aspektis, ”kiel la plej aĝa filo de la Malsato”, la aliaj estis aŭ blindaj, havis velksekiĝintajn piedojn kaj rampis sur la manoj, aŭ iliaj brakoj estis ftiziĝintaj
+La vojo kondukis tra olivarbaro, oni havis la senton, kvazaŭ oni veturas hejme inter tuberkovritaj salikoj, kaj tie staris soleca enveturejo. Kvin aŭ ses almozpetantaj kripluloj sieĝis ĝian pordon: La plej sana el ili aspektis, ”kiel la plej aĝa filo de la Malsato”, la aliaj estis aŭ blindaj, havis velksekiĝintajn piedojn kaj rampis sur la manoj, aŭ iliaj brakoj estis ftiziĝintaj
 
 
 kaj iliaj manoj kripliĝintaj. Tie la mizero senorname rigardis el siaj ĉifonoj. ”Kompatu, afablaj sinjoroj, kompatu!” ili ĝemadis kaj montradis siajn malsanajn membrojn. La mastrino
@@ -2886,9 +2850,7 @@ kion ŝi aŭdis, estis nur la maro. ŝi estis jam tute proksima al la preĝejoj,
 
 ”Nun ni rigardos, kion vi hodiaŭ nokte sonĝos ĉi tie!” diris la plej juna frato kaj montris al ŝi ŝian dormoĉambron.
 
-”Ho se mi sonĝus, kiamaniere mi povas vin liberigi!” ŝi respondis. Tiu penso okupadis ŝin tiel vive, ŝi tiel plenkore petadis Dion pri helpo, eĉ dum la dormado ŝia spirito plue pre-
-
-ĝadis, ke fine ekŝajnis al ŝi, ke ŝi flugas alte en la aeron al la nuba palaco de Fata-Morgano, kaj la feino eliris al ŝi renkonte, bela kaj brilanta. Kaj tamen ŝi similis al la maljuna virino; kiu en la arbaro donis al ŝi berojn kaj rakontis al ŝi pri la cignoj kun la oraj kronoj.
+”Ho se mi sonĝus, kiamaniere mi povas vin liberigi!” ŝi respondis. Tiu penso okupadis ŝin tiel vive, ŝi tiel plenkore petadis Dion pri helpo, eĉ dum la dormado ŝia spirito plue preĝadis, ke fine ekŝajnis al ŝi, ke ŝi flugas alte en la aeron al la nuba palaco de Fata-Morgano, kaj la feino eliris al ŝi renkonte, bela kaj brilanta. Kaj tamen ŝi similis al la maljuna virino; kiu en la arbaro donis al ŝi berojn kaj rakontis al ŝi pri la cignoj kun la oraj kronoj.
 
 ”Viaj fratoj povas esti liberigitaj!” ŝi diris; ”sed ĉu vi havas kuraĝon kaj persiston? La maro estas pli mola ol viaj delikataj manoj kaj tamen ĝi aliformigas la malmolajn ŝtonojn, sed
 
@@ -2960,9 +2922,7 @@ Kiel ŝi sciis, la urtikoj, la solaj, kiujn ŝi povas uzi, kreskas sur la tombej
 
 ”Ho, kion signifas la doloro de miaj fingroj en komparo
 
-kun la turmento, kiun suferas mia koro!” ŝi pensis. ”Mi devas riski, Dio ne fortiros de mi sian manon!” Kun kora timo, kvazaŭ ŝi entreprenus malbonan aferon, ŝi en unu lunluma nokto ŝtelmaniere iris malsupren en la ĝardenon, kaj tra la longaj aleoj kaj dezertaj stratoj ŝi iris al la tombejo. Tie sur unu el la plej larĝaj tombaj ŝtonoj ŝi ekvidis rondeton da malbelaj sor-
-
-ĉistinoj. lli demetis de si siajn ĉifonaĵojn, kvazaŭ ili volus sin bani, kaj per siaj longaj, malgrasaj fingroj ili fosis en la freŝajn tombojn kaj elprenis la viandon de la mortintoj. Elizo devis iri tute proksime preter ili, kaj ili fiksis sur ŝi siajn malbonajn rigardojn, sed ŝi preĝis, kolektis la bruligantajn urtikojn kaj prenis ilin kun si al la palaco.
+kun la turmento, kiun suferas mia koro!” ŝi pensis. ”Mi devas riski, Dio ne fortiros de mi sian manon!” Kun kora timo, kvazaŭ ŝi entreprenus malbonan aferon, ŝi en unu lunluma nokto ŝtelmaniere iris malsupren en la ĝardenon, kaj tra la longaj aleoj kaj dezertaj stratoj ŝi iris al la tombejo. Tie sur unu el la plej larĝaj tombaj ŝtonoj ŝi ekvidis rondeton da malbelaj sorĉistinoj. lli demetis de si siajn ĉifonaĵojn, kvazaŭ ili volus sin bani, kaj per siaj longaj, malgrasaj fingroj ili fosis en la freŝajn tombojn kaj elprenis la viandon de la mortintoj. Elizo devis iri tute proksime preter ili, kaj ili fiksis sur ŝi siajn malbonajn rigardojn, sed ŝi preĝis, kolektis la bruligantajn urtikojn kaj prenis ilin kun si al la palaco.
 
 
 Nur unu sola homo ŝin vidis, la ĉefepiskopo; li ankoraŭ ne
@@ -3005,18 +2965,13 @@ El la urba pordego torente moviĝadis la tuta popolo, por
 
 vidi, kiel oni forbruligos la sorĉistinon. Mizera ĉevalaĉo tiris la ĉaron, sur kiu ŝi sidis. Oni vestis ŝin per kitelo el maldelikata saktolo; ŝiaj longaj belegaj haroj senorde ondiĝadis ĉir-kaŭ la bela kapo, ŝiaj vangoj estis kadavre palaj, ŝiaj lipoj malforte moviĝadis, dum ŝiaj fingroj plektadis la verdan linon. Eĉ sur sia vojo al la morto ŝi ne interrompis la komencitan laboron, la dek maŝkirasoj kuŝis antaŭ ŝiaj piedoj, la dekunuan ŝi trikis; la popolamaso mokis ŝin.
 
-”Rigardu la sorĉistinon, kiel ŝi murmuras al si mem; preĝolibron ŝi ne havas en la mano, ne, kun sia abomeninda sor-
-
-ĉaĵo ŝi tie sidas. Disŝiru tion al ŝi en mil pecojn!”
+”Rigardu la sorĉistinon, kiel ŝi murmuras al si mem; preĝolibron ŝi ne havas en la mano, ne, kun sia abomeninda sorĉaĵo ŝi tie sidas. Disŝiru tion al ŝi en mil pecojn!”
 
 ĉiuj alpuŝiĝis al ŝi kaj volis tion disŝiri. Tiam alflugis dek blankaj cignoj, ili sidiĝis ĉirkaŭ ŝi sur la ĉaro kaj batis per siaj grandaj flugiloj. Tiam la popolamaso timigite retiriĝis flanken.
 
 ”Tio estas signo el la ĉielo! ŝi certe estas senkulpa!” flustris multaj, sed eldiri tion laŭte ili ne kuraĝis.
 
-Nun la juĝeja servisto prenis ŝin je la mano. Tiam ŝi rapide ĵetis sur la cignojn la dek unu maŝkirasojn, kaj subite mon-178
-
-
-triĝis dek unu graciaj reĝidoj, sed la plej juna havis cignan flugilon anstataŭ unu el la brakoj, ĉar al lia maŝkiraso mankis unu maniko, kiun ŝi ankoraŭ ne finis.
+Nun la juĝeja servisto prenis ŝin je la mano. Tiam ŝi rapide ĵetis sur la cignojn la dek unu maŝkirasojn, kaj subite montriĝis dek unu graciaj reĝidoj, sed la plej juna havis cignan flugilon anstataŭ unu el la brakoj, ĉar al lia maŝkiraso mankis unu maniko, kiun ŝi ankoraŭ ne finis.
 
 ”Nun estas al mi permesate paroli!” ŝi ekkriis, ”mi estas
 
@@ -3394,9 +3349,7 @@ Ili sidis flanko ĉe flanko, kaj li rakontadis al ŝi historiojn pri ŝiaj okulo
 
 Jes, tio estis belegaj historioj! Poste li faris al la reĝidino edziĝopeton, kaj ŝi tuj diris ”jes”.
 
-”Sed vi devas veni dimanĉe, tiam la reĝo kaj la reĝino estas ĉe mi al teo. Ili estos tre fieraj pri tio, ke mi ricevas la dion de la Turkoj. Sed zorgu pri tio, ke vi povu rakonti suliĉe belan fabelon, ĉar tio estas por miaj gepatroj la plej agrabla tem-popasigo. Mia patrino amas aŭdi fabelojn moralajn kaj bon-
-
-morajn, kaj mia patro gajajn, pri kiuj oni povas ridi.”
+”Sed vi devas veni dimanĉe, tiam la reĝo kaj la reĝino estas ĉe mi al teo. Ili estos tre fieraj pri tio, ke mi ricevas la dion de la Turkoj. Sed zorgu pri tio, ke vi povu rakonti suliĉe belan fabelon, ĉar tio estas por miaj gepatroj la plej agrabla tem-popasigo. Mia patrino amas aŭdi fabelojn moralajn kaj bonmorajn, kaj mia patro gajajn, pri kiuj oni povas ridi.”
 
 ”Jes, mi alportos nenian alian fianĉdonacon krom fabelo!”
 
@@ -4033,9 +3986,7 @@ Post unu monato li venis denove kaj rakontis al ni, ke li
 
 devas veturi kun ŝipo al Patras kaj Korfu. Li tamen devis an-taŭe diri al ni adiaŭ, kaj krom tio li alportis al mia patrino grandan fiŝon. Li povosciis multe rakonti, ne sole pri la fiŝoj en la golfo de Lepanto, sed ankaŭ pri reĝoj kaj herooj, kiuj iam regis en Grekujo tute tiel, kiel nun la Turkoj.
 
-Mi vidis, kiel rozujo ricevis burĝonon, kaj ĉi tiu post nemultaj tagoj kaj semajnoj fariĝis disvolviĝinta floro; ĝi fariĝis tia, antaŭ ol mi komencis mediti pri tio, kiel granda, kiel bela kaj ruĝa ĝi estas. Tiel same estis ankaŭ kun Anastazio. ŝi estis belega plenkreska knabino; mi estis forta junulo. La lupo-felojn sur la lito de mia patrino kaj de Anastazio mi mem de-
-
-ŝiris de la bestoj, kiujn mia pafilo mortigis. Pasis jaroj. Unu vesperon venis Aftanido, gracia kiel kano, forta kaj bruna. Li kisis nin ĉiujn kaj rakontis pri la: nemezurebla maro, pri la fortikaĵoj de Malto kaj pri la mirindaj tombolokoj de Egiptujo.
+Mi vidis, kiel rozujo ricevis burĝonon, kaj ĉi tiu post nemultaj tagoj kaj semajnoj fariĝis disvolviĝinta floro; ĝi fariĝis tia, antaŭ ol mi komencis mediti pri tio, kiel granda, kiel bela kaj ruĝa ĝi estas. Tiel same estis ankaŭ kun Anastazio. ŝi estis belega plenkreska knabino; mi estis forta junulo. La lupo-felojn sur la lito de mia patrino kaj de Anastazio mi mem deŝiris de la bestoj, kiujn mia pafilo mortigis. Pasis jaroj. Unu vesperon venis Aftanido, gracia kiel kano, forta kaj bruna. Li kisis nin ĉiujn kaj rakontis pri la: nemezurebla maro, pri la fortikaĵoj de Malto kaj pri la mirindaj tombolokoj de Egiptujo.
 
 
 ĉio sonis mirinde, kiel la legendoj pri la sanktuloj. Mi rigardis lin kun ia respektego.
@@ -4050,9 +4001,7 @@ moron ol ni, Grekoj!”
 
 Anastazio ruĝiĝis kiel freŝa folio de rozo, mia patrino kisis Aftanidon.
 
-En unŭora distanco de nia kabano, kie la rokoj estas kovritaj de humo kaj solece starantaj arboj donas ombron, sta-
-
-ris la malgranda preĝejo; arĝenta lampo pendis antaŭ la altaro.
+En unŭora distanco de nia kabano, kie la rokoj estas kovritaj de humo kaj solece starantaj arboj donas ombron, staris la malgranda preĝejo; arĝenta lampo pendis antaŭ la altaro.
 
 Mi havis sur mi miajn plej bonajn vestojn, la ruĝa kamizolo sidis sur mi strikte kaj streĉite, la kvasto sur mia fezo estis ornamita per arĝento; en mia zono sidis tranĉilo kaj pistolo.
 

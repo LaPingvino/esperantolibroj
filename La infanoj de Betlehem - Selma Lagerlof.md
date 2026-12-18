@@ -218,9 +218,7 @@ danĝeron. La viro tenis en la mano hakilon, kaj li firme prem-tenis ĝin, kvaza
 
 Sed la soldato ne tiel atentis la viron kiel la virinon. Li pripensis, ke ŝi estas same altkreska kiel la juna patrino, kiu forsavis sin de li la pasintan vesperon, Li ankaŭ observis, ke ŝi portas la jupon surkape jetita. ”Eble ŝi portas ĝin tiel,” li pensis, ”por kaŝi, ke ŝi tenas infanon surbrake.”
 
-Ju pli ili alproksimiĝis, des pli klare la soldato vidis Ia infanon, kiun la virino portis surbrake, sin premsignantan sub la suprenĵetita jupo. ”Mi estas certa, ke estas ĝuste ŝi, kiu sin savis hieraŭ,” li pensis. ”Mi ne havis la tempon, vidi ŝian vizaĝon, sed mi rekonas la altan staturon. Kaj jen ŝi venas kun la infano sur la brako, eĉ ne penante ĝin kaŝi. Mi certe ne kura-
-
-ĝis esperi pri tia bonŝanco.”
+Ju pli ili alproksimiĝis, des pli klare la soldato vidis Ia infanon, kiun la virino portis surbrake, sin premsignantan sub la suprenĵetita jupo. ”Mi estas certa, ke estas ĝuste ŝi, kiu sin savis hieraŭ,” li pensis. ”Mi ne havis la tempon, vidi ŝian vizaĝon, sed mi rekonas la altan staturon. Kaj jen ŝi venas kun la infano sur la brako, eĉ ne penante ĝin kaŝi. Mi certe ne kuraĝis esperi pri tia bonŝanco.”
 
 La viro kaj la virino ĉiam rapide alproksimiĝis, ĝis kiam ili atingis la urbopordegon. Ili ŝajne ne atendis, ke ili estos hal-tigitaj ĉi tie, kaj ili timigite ekskuiĝis, kiam la soldato etendis sian lancon antaŭ ili, barante al ili la vojon.
 

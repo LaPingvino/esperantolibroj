@@ -4,9 +4,7 @@ de malproksime, en diversaj
 
 okazoj. Mi estis pasinta apud
 
-ĝi, dufoje aŭ trifoje: butika fenestro kun logantaj objektetoj, magiaj pilkoj, magiaj ko-
-
-kinoj, mirigaj konusoj, pupoj
+ĝi, dufoje aŭ trifoje: butika fenestro kun logantaj objektetoj, magiaj pilkoj, magiaj kokinoj, mirigaj konusoj, pupoj
 
 de ventroparolistoj, materialo por korba ĵonglaĵo, kartaroj,
 
@@ -1175,9 +1173,7 @@ Mi loĝis en domoj ekipitaj kaj instalitaj kun ĉiuj tiuj meąnikaj aĵoj, kiujn
 
 ĉi tie en mia hotelĉambro kun numero 20 sur la pordo, mi volas resti ĝis mi povos. Antaŭ nelonge mi skribis al mia pliaĝa filo, kiu havas mian baptonomon Albert: ”ĉi tie en Laguna Beach mi intencas resti kaj loĝi en tiu ĉi hotelo dum mia restanta vivo, se mi havos rimedojn por tio. Mi volas sidi ĉi tie ĉe mia fenestro kaj rigardi eksteren al la oceano kaj pensi pri la okazintaĵoj, kiujn mi travivis.”
 
-Estonte mi volas esti lokfiksita estaĵo. Plejparton de miaj lastaj jaroj mi uzis por vojaĝoj. La intenco de iu vojaĝo estas atingi iun fiksitan celon, kiun oni povas retrovi en geografio. Sed por miaj vojaĝoj ne ekzistis iu celo sur la tero. El la vidpunkto de rezulto tiuj vojaĝoj havis neniun sencon, ĉar ili donis al mi neniun rezulton. Mi serĉis ion, kion mi estis devigata serĉi, sed la celo ekzistis en la vojaĝanto mem kaj ne estis trovebla ie alie. Mi ser-
-
-ĉis ŝirmilon kontraŭ mia konscio. Mia konscio tenis min moviĝanta, pelis min kaj devigis min al novaj ekvojaĝoj.
+Estonte mi volas esti lokfiksita estaĵo. Plejparton de miaj lastaj jaroj mi uzis por vojaĝoj. La intenco de iu vojaĝo estas atingi iun fiksitan celon, kiun oni povas retrovi en geografio. Sed por miaj vojaĝoj ne ekzistis iu celo sur la tero. El la vidpunkto de rezulto tiuj vojaĝoj havis neniun sencon, ĉar ili donis al mi neniun rezulton. Mi serĉis ion, kion mi estis devigata serĉi, sed la celo ekzistis en la vojaĝanto mem kaj ne estis trovebla ie alie. Mi serĉis ŝirmilon kontraŭ mia konscio. Mia konscio tenis min moviĝanta, pelis min kaj devigis min al novaj ekvojaĝoj.
 
 La vojaĝoj efikis je mi kiel narkotiko efikas kontraŭ doloro: ili kvietigis la simptomojn, sed povis fari nenion kontraŭ la kaŭzo.
 

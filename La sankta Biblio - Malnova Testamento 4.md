@@ -35,30 +35,21 @@ de malbonagoj, al la idaro krima, al la filoj pereuloj! ili forlasis la Eternulo
 
 la tuta kapo estas malsana, kaj la tuta koro estas senforta. 6 De la
 
-plando de la piedo ĝis la kapo estas en ĝi nenio sendifekta, nur vundoj kaj tuberoj kaj ulceroj pusaj, kiuj ne estas purigitaj, nek ĉirkaŭ-
-
-ligitaj, nek moligitaj per oleo. 7 Via lando estas dezerta, viaj urboj estas forbruligitaj per fajro, vian kampon antaŭ vi formanĝas fremduloj, kaj dezerta ĝi estas, kiel ruinigita de fremduloj. 8 Kaj restis la filino de Cion kiel tendo en vinberĝardeno, kiel budo sur kukum-kampo, kiel urbo sieĝata. 9 Se la Eternulo Cebaot ne lasus al ni restaĵon, ni fariĝus preskaŭ kiel Sodom, ni similiĝus al Gomora.
+plando de la piedo ĝis la kapo estas en ĝi nenio sendifekta, nur vundoj kaj tuberoj kaj ulceroj pusaj, kiuj ne estas purigitaj, nek ĉirkaŭligitaj, nek moligitaj per oleo. 7 Via lando estas dezerta, viaj urboj estas forbruligitaj per fajro, vian kampon antaŭ vi formanĝas fremduloj, kaj dezerta ĝi estas, kiel ruinigita de fremduloj. 8 Kaj restis la filino de Cion kiel tendo en vinberĝardeno, kiel budo sur kukum-kampo, kiel urbo sieĝata. 9 Se la Eternulo Cebaot ne lasus al ni restaĵon, ni fariĝus preskaŭ kiel Sodom, ni similiĝus al Gomora.
 
 10 Aŭskultu la vortojn de la Eternulo, estroj de Sodom; atentu la
 
 instruon de nia Dio, popolo de Gomora! 11 Por kio Mi bezonas vian
 
-multegon da buĉoferoj? diras la Eternulo; Mi trosatiĝis de la bruloferoj de ŝafoj kaj de la sebo de grasigitaj brutoj, kaj la sangon de bovoj kaj ŝafidoj kaj kaproj Mi ne deziras. 12 Kiam vi venas, por ape-1324
-
-
-ri antaŭ Mia vizaĝo, kiu postulas tion de viaj manoj, ke vi paŝu sur
+multegon da buĉoferoj? diras la Eternulo; Mi trosatiĝis de la bruloferoj de ŝafoj kaj de la sebo de grasigitaj brutoj, kaj la sangon de bovoj kaj ŝafidoj kaj kaproj Mi ne deziras. 12 Kiam vi venas, por aperi antaŭ Mia vizaĝo, kiu postulas tion de viaj manoj, ke vi paŝu sur
 
 Mian korton? 13 Ne plu alportu hipokritajn donacojn; la incensado
 
-estas abomenindaĵo por Mi; monatkomencon, sabaton, kaj kunvokon de kunvenoj Mi ne toleras— krimo kaj sankta kunveno! 14 Vi-
-
-ajn monatkomencojn kaj festojn Mia animo malamas; ili fariĝis por
+estas abomenindaĵo por Mi; monatkomencon, sabaton, kaj kunvokon de kunvenoj Mi ne toleras— krimo kaj sankta kunveno! 14 Viajn monatkomencojn kaj festojn Mia animo malamas; ili fariĝis por
 
 mi ŝarĝo, tedis al Mi porti ilin. 15 Kiam vi etendas viajn manojn, Mi
 
-kaŝas antaŭ vi Miajn okulojn; eĉ kiam vi multe preĝas, Mi ne aŭskultas; viaj manoj estas plenaj de sango. 16 Lavu vin, purigu vin; fo-
-
-rigu la malbonon de viaj faroj antaŭ Miaj okuloj, ĉesu malbonagi.
+kaŝas antaŭ vi Miajn okulojn; eĉ kiam vi multe preĝas, Mi ne aŭskultas; viaj manoj estas plenaj de sango. 16 Lavu vin, purigu vin; forigu la malbonon de viaj faroj antaŭ Miaj okuloj, ĉesu malbonagi.
 
 17 Lernu agi bone, celu justecon, helpu prematon, havigu juston al
 
@@ -119,9 +110,7 @@ teron. 22 ĉesu zorgi pri homo, kies animo estas en liaj nazotruoj; ĉar kion li
 
 1 ĉar jen la Sinjoro, la Eternulo Cebaot, forprenos de Jerusalem kaj
 
-de Judujo la apogon kaj forton, ĉian apogon de pano kaj ĉian apogon de akvo; 2 heroon kaj militiston, juĝiston kaj profeton, aŭguris-
-
-ton kaj plejaĝulon, 3 kvindekestron kaj eminentulon, konsiliston,
+de Judujo la apogon kaj forton, ĉian apogon de pano kaj ĉian apogon de akvo; 2 heroon kaj militiston, juĝiston kaj profeton, aŭguriston kaj plejaĝulon, 3 kvindekestron kaj eminentulon, konsiliston,
 
 majstron, kaj lertan sorĉiston. 4 Kaj junulojn Mi faros iliaj estroj, kaj petoluloj regos ilin. 5 Kaj premos la popolo ĉiu la alian kaj ĉiu sian proksimulon; junulo estos aroganta kontraŭ maljunulo, kaj senva-lorulo antaŭ eminentulo. 6 Homo ekkaptos sian fraton en la domo
 
@@ -132,9 +121,7 @@ ruino estu sub via mano. 7 Sed ĉi tiu laŭte protestos, dirante: Mi ne
 volas esti kuracanto; nek panon nek veston mi havas en mia domo;
 
 
-ne faru min estro de la popolo. 8 ĉar malfortiĝis Jerusalem, kaj Judujo falis; ĉar iliaj paroloj kaj iliaj faroj estas kontraŭ la Eternulo kaj ofendas la okulojn de Lia majesto. 9 La signoj de iliaj vizaĝoj atestis kontraŭ ili, kaj sian pekon, simile al la Sodomanoj, ili proklamas, ne kaŝas. Ve al iliaj animoj! ĉar ili mem repagis al si malbonon. 10 Parolu pri la justulo, ke estas bone al li; ĉar ili manĝas la fruktojn de siaj faroj. 11 Ve al la malbona malvirtulo! ĉar la faroj de liaj manoj estos repagitaj al li. 12 Mian popolon premas infanoj, kaj virinoj regas ĝin. Mia popolo! viaj gvidantoj erarigas vin kaj ruinigas la vo-
-
-jon de via irado. 13 La Eternulo stariĝis, por juĝi; Li staras, por juĝi popolojn. 14 La Eternulo faros juĝan proceson kontraŭ la plejaĝuloj
+ne faru min estro de la popolo. 8 ĉar malfortiĝis Jerusalem, kaj Judujo falis; ĉar iliaj paroloj kaj iliaj faroj estas kontraŭ la Eternulo kaj ofendas la okulojn de Lia majesto. 9 La signoj de iliaj vizaĝoj atestis kontraŭ ili, kaj sian pekon, simile al la Sodomanoj, ili proklamas, ne kaŝas. Ve al iliaj animoj! ĉar ili mem repagis al si malbonon. 10 Parolu pri la justulo, ke estas bone al li; ĉar ili manĝas la fruktojn de siaj faroj. 11 Ve al la malbona malvirtulo! ĉar la faroj de liaj manoj estos repagitaj al li. 12 Mian popolon premas infanoj, kaj virinoj regas ĝin. Mia popolo! viaj gvidantoj erarigas vin kaj ruinigas la vojon de via irado. 13 La Eternulo stariĝis, por juĝi; Li staras, por juĝi popolojn. 14 La Eternulo faros juĝan proceson kontraŭ la plejaĝuloj
 
 de Lia popolo kaj kontraŭ ĝiaj estroj: Vi ruinigis la vinberĝardenon;
 
@@ -175,9 +162,7 @@ de la tago, kaj por rifuĝigi kaj ŝirmi kontraŭ malbona vetero kaj pluvo.
 
 ĉapitro
 
-1 Mi kantos al mia amato la kanton de mia amiko pri lia vinberĝardeno. Vinberĝardenon havis mia amiko sur grasa altaĵo; 2 kaj li ĉir-
-
-kaŭfosis ĝin, senŝtonigis ĝin, kaj plantis en ĝi plej bonspecajn vinberbranĉojn; kaj li konstruis turon meze de ĝi, kaj ankaŭ vinpreme-
+1 Mi kantos al mia amato la kanton de mia amiko pri lia vinberĝardeno. Vinberĝardenon havis mia amiko sur grasa altaĵo; 2 kaj li ĉirkaŭfosis ĝin, senŝtonigis ĝin, kaj plantis en ĝi plej bonspecajn vinberbranĉojn; kaj li konstruis turon meze de ĝi, kaj ankaŭ vinpreme-
 
 jon li elhakis en ĝi; kaj li esperis, ke ĝi donos bonajn vinberojn, sed
 
@@ -189,26 +174,19 @@ ankoraŭ fari al mia vinberĝardeno, kion mi ne faris por ĝi? kial mi
 
 esperis, ke ĝi donos bonajn vinberojn, kaj ĝi tamen donis berojn
 
-senvalorajn? 5 Nun mi sciigos al vi, kion mi faros al mia vinberĝardeno: forigita estos ĝia barilo, kaj ĝi estos ruinigata, ĝiaj muroj es-1329
-
-
-tos disĵetitaj, kaj ĝi estos piedpremata. 6 Mi lasos ĝin dezerta, ĝi ne estos pritranĉata nek prifosata, kaj elkreskos en ĝi dornoj kaj pikarbustoj; kaj al la nuboj mi ordonos, ke ili ne verŝu sur ĝin pluvon.
+senvalorajn? 5 Nun mi sciigos al vi, kion mi faros al mia vinberĝardeno: forigita estos ĝia barilo, kaj ĝi estos ruinigata, ĝiaj muroj estos disĵetitaj, kaj ĝi estos piedpremata. 6 Mi lasos ĝin dezerta, ĝi ne estos pritranĉata nek prifosata, kaj elkreskos en ĝi dornoj kaj pikarbustoj; kaj al la nuboj mi ordonos, ke ili ne verŝu sur ĝin pluvon.
 
 La vinberĝardeno de la Eternulo Cebaot estas la domo de Izrael, kaj
 
 la viroj de Jehuda estas Lia plej amata plantaĵo; kaj Li esperis justecon, sed montriĝis malnoblaĵo—bonagojn, sed montriĝis kriindaĵo.
 
-8 Ve al vi, kiuj aligas domon al domo, kampon al kampo, ĝis restas jam nenia loko, por ke vi solaj posedu la landon! 9 En miaj ore-
-
-loj estas la vortoj de la Eternulo Cebaot: Multaj domoj fariĝos dezertaj, grandaj kaj bonaj estos sen loĝantoj. 10 ĉar dek parceloj da
+8 Ve al vi, kiuj aligas domon al domo, kampon al kampo, ĝis restas jam nenia loko, por ke vi solaj posedu la landon! 9 En miaj oreloj estas la vortoj de la Eternulo Cebaot: Multaj domoj fariĝos dezertaj, grandaj kaj bonaj estos sen loĝantoj. 10 ĉar dek parceloj da
 
 vinberĝardeno donos nur unu bat’on, kaj ˛omero da semoj donos
 
 nur unu efon.
 
-11 Ve al tiuj, kiuj leviĝas frue matene, por fordoni sin al drinkado, sidas malfrue nokte, por varmegigi sin per vino! 12 Harpo, ps-
-
-altero, tamburino, fluto, kaj vino estas en iliaj festenoj; sed la verkon de la Eternulo ili ne rigardas, kaj la faron de Liaj manoj ili ne
+11 Ve al tiuj, kiuj leviĝas frue matene, por fordoni sin al drinkado, sidas malfrue nokte, por varmegigi sin per vino! 12 Harpo, psaltero, tamburino, fluto, kaj vino estas en iliaj festenoj; sed la verkon de la Eternulo ili ne rigardas, kaj la faron de Liaj manoj ili ne
 
 vidas. 13 Tial mia popolo estas forkondukita en malliberecon pro nekomprenado, kaj ĝiaj eminentuloj konsumiĝis de malsato, kaj ĝia
 
@@ -216,9 +194,7 @@ popolamaso senfortiĝis de soifo. 14 Pro tio ŝeol larĝigis sian internon kaj e
 
 ĝia gloro kaj ĝia amaso kaj ĝia bruantaro kaj ĝia gajularo. 15 Kliniĝos homo kaj malaltiĝos viro, kaj la okuloj de fieruloj humiliĝos. 16 Sed
 
-la Eternulo Cebaot altiĝos en la juĝo, kaj la sankta Dio estos sankta en la justeco. 17 Tiam la ŝafidoj paŝitiĝos en bona ordo, kaj frem-
-
-duloj manĝos tion, kio restos de la fortuloj.
+la Eternulo Cebaot altiĝos en la juĝo, kaj la sankta Dio estos sankta en la justeco. 17 Tiam la ŝafidoj paŝitiĝos en bona ordo, kaj fremduloj manĝos tion, kio restos de la fortuloj.
 
 18 Ve al tiuj, kiuj altiras malbonagon per ŝnuroj de vanteco kaj
 
@@ -226,9 +202,7 @@ pekon kvazaŭ per ĉenoj de ĉaroj; 19 al tiuj, kiuj diras: Li rapidu, Li akcelu
 
 alproksimiĝu kaj venu, por ke ni ĝin ekkonu!
 
-20 Ve al tiuj, kiuj la malbonon nomas bono kaj la bonon malbono, kiuj mallumon faras lumo kaj la lumon mallumo, kiuj maldol-
-
-ĉon faras dolĉo kaj la dolĉon maldolĉo!
+20 Ve al tiuj, kiuj la malbonon nomas bono kaj la bonon malbono, kiuj mallumon faras lumo kaj la lumon mallumo, kiuj maldolĉon faras dolĉo kaj la dolĉon maldolĉo!
 
 21 Ve al tiuj, kiuj estas saĝuloj en siaj okuloj kaj antaŭ si mem
 
@@ -279,9 +253,7 @@ prenis de la altaro, 7 kaj li ektuŝis mian buŝon, kaj diris: Jen ĉi tio ektu�
 
 sendos, kaj kiu iros por ni? Kaj mi diris: Jen mi estas, sendu min.
 
-Tiam Li diris: Iru kaj diru al tiu popolo: Vi aŭdos, sed ne komprenos; vi vidos, sed ne rimarkos. 10 Sensentigu la koron de tiu popo-
-
-lo, kaj ĝiajn orelojn surdigu, kaj ĝiajn okulojn blindigu, por ke ĝi ne vidu per siaj okuloj, kaj por ke ĝi ne aŭdu per siaj oreloj, por ke ĝi ne komprenu per sia koro, por ke ĝi ne konvertiĝu kaj ne saniĝu.
+Tiam Li diris: Iru kaj diru al tiu popolo: Vi aŭdos, sed ne komprenos; vi vidos, sed ne rimarkos. 10 Sensentigu la koron de tiu popolo, kaj ĝiajn orelojn surdigu, kaj ĝiajn okulojn blindigu, por ke ĝi ne vidu per siaj okuloj, kaj por ke ĝi ne aŭdu per siaj oreloj, por ke ĝi ne komprenu per sia koro, por ke ĝi ne konvertiĝu kaj ne saniĝu.
 
 Mi diris: is kiam, ho Sinjoro? Kaj Li respondis: is malpleniĝos la
 
@@ -296,9 +268,7 @@ kiuj post la dehako restas ankoraŭ radiko; sankta semo estos ĝia radiko.
 
 1 En la tempo de Aąz, filo de Jotam, filo de Uzija, reĝo de Judujo,
 
-eliris Recin, reĝo de Sirio, kaj Peka˛, filo de Remalja, reĝo de Izrael, kontraŭ Jerusalemon, por militi kontraŭ ĝi; sed ili ne povis kon-
-
-keri ĝin. 2 Oni raportis al la domo de David, dirante: La Sirianoj
+eliris Recin, reĝo de Sirio, kaj Peka˛, filo de Remalja, reĝo de Izrael, kontraŭ Jerusalemon, por militi kontraŭ ĝi; sed ili ne povis konkeri ĝin. 2 Oni raportis al la domo de David, dirante: La Sirianoj
 
 stariĝis tendare en la lando de Efraim. Tiam ektremis lia koro kaj la
 
@@ -308,9 +278,7 @@ koro de lia popolo, kiel la arboj de arbaro tremas de vento.
 
 filo ŝear-Jaŝub, al la fino de la akvotubo de la supra lageto, ĉe la
 
-vojo al la kampo de fulistoj, 4 kaj diru al li: Gardu vin, kaj estu trankvila; ne timu, kaj via koro ne senkuraĝiĝu pro la du fumantaj brulŝtipoj, pro la furiozo de Recin kun la Sirianoj kaj de la filo de Remal-ja. 5 La Sirianoj, kun Efraim kaj kun la filo de Remalja, havas mal-
-
-bonan intencon kontraŭ vi, kaj diras: 6 Ni iru kontraŭ Judujon, ni
+vojo al la kampo de fulistoj, 4 kaj diru al li: Gardu vin, kaj estu trankvila; ne timu, kaj via koro ne senkuraĝiĝu pro la du fumantaj brulŝtipoj, pro la furiozo de Recin kun la Sirianoj kaj de la filo de Remal-ja. 5 La Sirianoj, kun Efraim kaj kun la filo de Remalja, havas malbonan intencon kontraŭ vi, kaj diras: 6 Ni iru kontraŭ Judujon, ni
 
 malgrandigu ĝin, malkovru ĝin por ni, kaj ni starigu kiel reĝon super ĝi la filon de Tabeel. 7 Tiele diris la Sinjoro, la Eternulo: Tio ne plenumiĝos, kaj tio ne estos. 8 ĉar la kapo de Sirio estas Damasko,
 
@@ -349,9 +317,7 @@ manĝos ĉiu, kiu restos en la lando.
 
 23 En tiu tempo ĉiu loko, kie estas mil vinberbranĉoj, havantaj la
 
-prezon de mil arĝentaj moneroj, kovriĝos per dornoj kaj pikarbustoj. 24 Kun sagoj kaj pafarkoj oni venos tien, ĉar la tuta lando kovri-
-
-ĝos per dornoj kaj pikarbustoj. 25 Kaj sur ĉiujn montojn, kiujn oni
+prezon de mil arĝentaj moneroj, kovriĝos per dornoj kaj pikarbustoj. 24 Kun sagoj kaj pafarkoj oni venos tien, ĉar la tuta lando kovriĝos per dornoj kaj pikarbustoj. 25 Kaj sur ĉiujn montojn, kiujn oni
 
 prilaboradis per pioĉoj, oni ne povos supreniri pro timo antaŭ la
 
@@ -382,9 +348,7 @@ super ĉiujn siajn bordojn. 8 Kaj ĝi enpenetros en Judujon, inundos,
 
 leviĝos, kaj atingos ĝis la kolo; kaj ĝis etendos siajn flugilojn kaj plenigos vian tutan landon, ho Emanuel.
 
-9 Koleru, ho popoloj, tamen vi ektimos; atentu, vi ĉiuj en la malproksimaj landoj; armu vin, sed vi ektimos; armu vin, sed vi ekti-
-
-mos. 10 Pripensu entreprenon, sed ĝi neniiĝos; parolu vortojn, sed
+9 Koleru, ho popoloj, tamen vi ektimos; atentu, vi ĉiuj en la malproksimaj landoj; armu vin, sed vi ektimos; armu vin, sed vi ektimos. 10 Pripensu entreprenon, sed ĝi neniiĝos; parolu vortojn, sed
 
 ili ne plenumiĝos, ĉar kun ni estas Dio. 11 ĉar tiel diris al mi la Eternulo, tenante la manon sur mi, kaj Li instruis al mi, ke mi ne iru la
 
@@ -402,9 +366,7 @@ falilo por la loĝantoj de Jerusalem. 15 Kaj multaj falpuŝiĝos, kaj falos kaj 
 
 mi esperas al Li. 18 Jen, mi kaj la infanoj, kiujn la Eternulo donis al mi, estas kiel signoj kaj atentigiloj en Izrael de la Eternulo Cebaot, kiu loĝas sur la monto Cion.
 
-19 Kaj se oni diros al vi: Demandu la antaŭdiristojn kaj la sorĉistojn, la flustristojn kaj la murmuretistojn, ĉar popolo ja deman-
-
-das sian Dion, per la mortintoj por la vivantoj: 20 tiam al la instruo 1335
+19 Kaj se oni diros al vi: Demandu la antaŭdiristojn kaj la sorĉistojn, la flustristojn kaj la murmuretistojn, ĉar popolo ja demandas sian Dion, per la mortintoj por la vivantoj: 20 tiam al la instruo 1335
 
 
 kaj al la atesto! se ili ne diros konforme al tio, ili ne havos matenan ĉielruĝon. 21 Ili irados sur ĝi premataj kaj malsataj; kaj kiam ili estos malsataj, ili koleros kaj insultos sian reĝon kaj sian Dion, kaj rigardos supren. 22 Kaj la teron ili rigardos, kaj ili vidos mizeron kaj mallumon, premantan mallumon, kaj en la mallumon ili estos puŝataj.
@@ -425,9 +387,7 @@ morta ombro, ekbrilis lumo. 3 Vi multigis la popolon, Vi grandigis
 
 de ilia ŝultro, kaj la bastonon de ilia premanto Vi rompis, kiel en la tempo de Midjan. 5 ĉar ĉiu armaĵo de tiuj, kiuj sin brue armis, kaj
 
-la vestoj, kiuj ruliĝis en sango, estos forbruligitaj, ekstermitaj per fajro. 6 ĉar infano naskiĝis al ni, filo estas donita al ni, kaj la regado estos sur lia ŝultro, kaj lia nomo estos: Mirinda, Konsilisto, Potenculo, Patro de Eterneco, Princo de Paco; 7 por pligrandigi la re-
-
-gadon kaj por paco senfina sur la trono de David kaj en lia regno,
+la vestoj, kiuj ruliĝis en sango, estos forbruligitaj, ekstermitaj per fajro. 6 ĉar infano naskiĝis al ni, filo estas donita al ni, kaj la regado estos sur lia ŝultro, kaj lia nomo estos: Mirinda, Konsilisto, Potenculo, Patro de Eterneco, Princo de Paco; 7 por pligrandigi la regadon kaj por paco senfina sur la trono de David kaj en lia regno,
 
 por fortikigi ĝin kaj fortigi ĝin per justeco kaj vero de nun ĝis eter-ne. La fervoro de la Eternulo Cebaot tion faros.
 
@@ -444,9 +404,7 @@ Filiŝtojn de malantaŭe; kaj ili formanĝos Izraelon per la tuta buŝo.
 
 Malgraŭ ĉio ĉi tio ne kvietiĝis Lia kolero, kaj Lia brako estas ankoraŭ etendita.
 
-13 Sed la popolo ne turnas sin al Tiu, kiu ĝin batas, kaj la Eternulon Cebaot ili ne serĉas. 14 Tial la Eternulo dehakos ĉe Izrael la ka-
-
-pon kaj la voston, branĉon kaj kanon, en unu tago. 15 Maljunulo kaj
+13 Sed la popolo ne turnas sin al Tiu, kiu ĝin batas, kaj la Eternulon Cebaot ili ne serĉas. 14 Tial la Eternulo dehakos ĉe Izrael la kapon kaj la voston, branĉon kaj kanon, en unu tago. 15 Maljunulo kaj
 
 eminentulo estas la kapo; kaj profeto, kiu instruas malveraĵon, estas la vosto. 16 La gvidantoj de tiu popolo erarigas, kaj la gvidatoj
 
@@ -454,9 +412,7 @@ pereos. 17 Tial la Sinjoro ne ĝojos pro iliaj junuloj, kaj iliajn orfojn kaj vi
 
 kvietiĝis Lia kolero, kaj Lia brako estas ankoraŭ etendita.
 
-18 ĉar la malbonageco ekbrulis kiel fajro, dornojn kaj pikarbustojn ĝi formanĝas, ĝi brulas en densejo de arbaro, kaj leviĝas ko-
-
-lonoj da fumo. 19 De la kolero de la Eternulo Cebaot ekbrulis la tero, kaj la popolo fariĝis manĝaĵo por la fajro; neniu kompatas sian fraton. 20 Oni tranĉas dekstre kaj restas malsataj, oni manĝas maldekstre kaj ne satiĝas; ĉiu manĝas la karnon de sia brako. 21 Manase
+18 ĉar la malbonageco ekbrulis kiel fajro, dornojn kaj pikarbustojn ĝi formanĝas, ĝi brulas en densejo de arbaro, kaj leviĝas kolonoj da fumo. 19 De la kolero de la Eternulo Cebaot ekbrulis la tero, kaj la popolo fariĝis manĝaĵo por la fajro; neniu kompatas sian fraton. 20 Oni tranĉas dekstre kaj restas malsataj, oni manĝas maldekstre kaj ne satiĝas; ĉiu manĝas la karnon de sia brako. 21 Manase
 
 estas kontraŭ Efraim, kaj Efraim kontraŭ Manase, ambaŭ kune
 
@@ -468,10 +424,7 @@ brako estas ankoraŭ etendita.
 
 1 Ve al la leĝdonantoj, kiuj starigas maljustajn leĝojn, kaj al tiuj, kiuj skribas maljustajn verdiktojn, 2 por forpuŝi malriĉulojn de la leĝo
 
-kaj forrabi la justecon de senhavuloj de Mia popolo, por ke la vidvinoj fariĝu lia rabakiro, kaj por prirabi la orfojn! 3 Sed kion vi fa-1337
-
-
-ros en la tago de puno kaj de pereo, kiu venos de malproksime? al
+kaj forrabi la justecon de senhavuloj de Mia popolo, por ke la vidvinoj fariĝu lia rabakiro, kaj por prirabi la orfojn! 3 Sed kion vi faros en la tago de puno kaj de pereo, kiu venos de malproksime? al
 
 kiu vi kuros, por serĉi helpon? kaj kie vi lasos vian honoron, 4 por
 
@@ -499,9 +452,7 @@ Cion kaj en Jerusalem, Mi rememoros la frukton de la malhumila
 
 reĝo de Asirio kaj la majeston de liaj arogantaj okuloj; 13 ĉar li diris: Mi tion faris per la forto de mia mano kaj per mia saĝeco, ĉar
 
-mi estas saĝa; mi forigis la limojn de la popoloj, rabis iliajn provizojn, kaj mi deĵetis kiel potenculo la sidantojn; 14 kaj mia mano tro-
-
-vis la riĉaĵon de la popoloj kiel neston; kaj kiel oni enkolektas forlasitajn ovojn, mi enkolektis la tutan teron; kaj neniu movis flugi-
+mi estas saĝa; mi forigis la limojn de la popoloj, rabis iliajn provizojn, kaj mi deĵetis kiel potenculo la sidantojn; 14 kaj mia mano trovis la riĉaĵon de la popoloj kiel neston; kaj kiel oni enkolektas forlasitajn ovojn, mi enkolektis la tutan teron; kaj neniu movis flugi-
 
 lon, malfermis la buŝon, nek krietis. 15 ĉu povas hakilo fanfaroni
 
@@ -520,9 +471,7 @@ lumo de Izrael fariĝos fajro, kaj lia Sanktulo fariĝos flamo; kaj ĝi
 
 forbruligos kaj ekstermos liajn pikarbustojn kaj dornojn en unu
 
-tago, 18 kaj ekstermos la majeston de lia arbaro kaj de lia fruktoĝardeno, de la animo ĝis la karno; kaj li fariĝos kiel senfortigita ka-dukulo. 19 La restaĵo de la arboj de lia arbaro estos malgrandnom-
-
-bra, kaj knabo povos ilin registri.
+tago, 18 kaj ekstermos la majeston de lia arbaro kaj de lia fruktoĝardeno, de la animo ĝis la karno; kaj li fariĝos kiel senfortigita ka-dukulo. 19 La restaĵo de la arboj de lia arbaro estos malgrandnombra, kaj knabo povos ilin registri.
 
 20 En tiu tago la restintoj de Izrael kaj la savitoj de la domo de
 
@@ -680,17 +629,13 @@ malliberigintojn kaj regos siajn premintojn.
 
 3 Kaj en tiu tago, kiam la Eternulo ripozigos vin de via suferado
 
-kaj de via mizero, kaj de la malfacila laborado, per kiu oni laborigis vin, 4 vi eldiros ĉi tiun mokokanton pri la reĝo de Babel, kaj di-
-
-ros: Kiel kvietiĝis la premanto, ĉesiĝis la tributo! 5 La Eternulo rompis la bastonon de la maljustuloj, la vergon de la regantoj, 6 kiu
+kaj de via mizero, kaj de la malfacila laborado, per kiu oni laborigis vin, 4 vi eldiros ĉi tiun mokokanton pri la reĝo de Babel, kaj diros: Kiel kvietiĝis la premanto, ĉesiĝis la tributo! 5 La Eternulo rompis la bastonon de la maljustuloj, la vergon de la regantoj, 6 kiu
 
 kolere batadis popolojn per batoj senĉesaj, kolere regadis popolojn,
 
 senĉese persekutante. 7 Ekripozis, trankviliĝis la tuta tero, ĝojkrias, kantante. 8 Eĉ la cipresoj ĝojas pri vi, la cedroj de Lebanon: De tiu
 
-tempo, kiam vi ekkuŝis, neniu hakanto venas al ni. 9 ŝeol sube ekskuiĝis pro vi, renkontante vin venantan; ĝi vekis por vi la mortin-
-
-tojn, ĉiujn potenculojn de la tero; ĝi levis por vi de iliaj tronoj ĉiu-jn reĝojn de la popoloj. 10 Ili ĉiuj ekparolos kaj diros al vi: Vi ankaŭ senfortiĝis, kiel ni, vi similiĝis al ni; 11 en ŝeolon estas ĵetita via majesto kaj la bruo de viaj psalteroj; sub vi sterniĝos vermoj, kaj vermoj estos via kovrilo. 12 Kial vi falis de la ĉielo, ho brilo, filo de la matenruĝo! hakita sur la teron vi estas, ho turmentinto de la popo-1343
+tempo, kiam vi ekkuŝis, neniu hakanto venas al ni. 9 ŝeol sube ekskuiĝis pro vi, renkontante vin venantan; ĝi vekis por vi la mortintojn, ĉiujn potenculojn de la tero; ĝi levis por vi de iliaj tronoj ĉiu-jn reĝojn de la popoloj. 10 Ili ĉiuj ekparolos kaj diros al vi: Vi ankaŭ senfortiĝis, kiel ni, vi similiĝis al ni; 11 en ŝeolon estas ĵetita via majesto kaj la bruo de viaj psalteroj; sub vi sterniĝos vermoj, kaj vermoj estos via kovrilo. 12 Kial vi falis de la ĉielo, ho brilo, filo de la matenruĝo! hakita sur la teron vi estas, ho turmentinto de la popo-1343
 
 
 loj. 13 Kaj vi diris en via koro: Mi supreniros en la ĉielon, pli alten ol la steloj de Dio mi levos mian tronon, kaj mi sidos sur la monto
@@ -749,9 +694,7 @@ barboj estas razitaj. 3 Sur siaj stratoj ili ĉirkaŭzonis sin per sakaĵoj; sur
 
 ĝemploras la armitoj de Moab, lia animo tremas en li. 5 Mia koro
 
-krias pro Moab; liaj forkurintoj kuras ĝis Coar, ĝis la tria Eglat; ĉar laŭ la vojo supren al Lu˛it ili iras plorante, ĉar sur la vojo al ˘oronaim leviĝas kriado de malfeliĉo. 6 ĉar la akvo de Nimrim sekforiĝis, ĉar sekiĝis la herbo, malaperis kreskaĵoj, verdaĵo jam ne ekzis-
-
-tas. 7 Tial la abundaĵon, kiun ili kolektis, kaj sian ŝparitaĵon ili trans-portas trans la riveron de la salikoj. 8 ĉar la kriado ĉirkaŭas la limojn de Moab, ĝis Eglaim atingas lia plorado, kaj ĝis Beer-Elim atingas
+krias pro Moab; liaj forkurintoj kuras ĝis Coar, ĝis la tria Eglat; ĉar laŭ la vojo supren al Lu˛it ili iras plorante, ĉar sur la vojo al ˘oronaim leviĝas kriado de malfeliĉo. 6 ĉar la akvo de Nimrim sekforiĝis, ĉar sekiĝis la herbo, malaperis kreskaĵoj, verdaĵo jam ne ekzistas. 7 Tial la abundaĵon, kiun ili kolektis, kaj sian ŝparitaĵon ili trans-portas trans la riveron de la salikoj. 8 ĉar la kriado ĉirkaŭas la limojn de Moab, ĝis Eglaim atingas lia plorado, kaj ĝis Beer-Elim atingas
 
 lia plorado. 9 ĉar la akvo de Dimon estas plena de sango; ĉar Mi ankoraŭ pli multe venigos sur Dimonon, leonon sur la saviĝintojn de
 
@@ -780,9 +723,7 @@ Kir-˘areset ili ploras, profunde frapitaj. 8 ĉar la kampoj de ˘eŝbon
 
 dezertiĝis, ankaŭ la vinberĝardenoj de Sibma; la estroj de la popoloj
 
-dishakis la la plej bonajn branĉojn, kiuj atingis ĝis Jazer, etendiĝis en la dezerton; ĝiaj markotoj disĵetiĝis, transiris la maron. 9 Tial per la ploro de Jazer mi ploros pri la vinberĝardeno de Sibma; mi pri-verŝos vin per miaj larmoj, ho ˘eŝbon kaj Eleale; ĉar krioj de triumfo falis sur viajn somerajn fruktojn kaj sur vian grenrikolton. 10 Fori-
-
-ĝis de la kampo ĝojo kaj gajeco, kaj en la vinberĝardenoj oni ne
+dishakis la la plej bonajn branĉojn, kiuj atingis ĝis Jazer, etendiĝis en la dezerton; ĝiaj markotoj disĵetiĝis, transiris la maron. 9 Tial per la ploro de Jazer mi ploros pri la vinberĝardeno de Sibma; mi pri-verŝos vin per miaj larmoj, ho ˘eŝbon kaj Eleale; ĉar krioj de triumfo falis sur viajn somerajn fruktojn kaj sur vian grenrikolton. 10 Foriĝis de la kampo ĝojo kaj gajeco, kaj en la vinberĝardenoj oni ne
 
 kantas nek ĝojkrias; vinon en la vinpremejoj oni ne premas; la ĝojkriojn Mi ĉesigis. 11 Tial mia interno sonas pri Moab kiel harpo, kaj
 
@@ -874,9 +815,7 @@ kaj ili demandos la idolojn kaj la sorĉistojn kaj la aŭguristojn kaj la antaŭ
 
 senakviĝos kaj sekiĝos. 6 Kaj senhaviĝos la riveroj, elĉerpiĝos kaj
 
-sekiĝos la kanaloj de Egiptujo, kano kaj junko velkos. 7 La herbejoj apudakvaj, super la akvo mem, kaj ĉio semita apud la akvo vel-
-
-kos, sekiĝos, kaj malaperos. 8 Kaj malĝojos la fiŝkaptistoj, kaj ploros ĉiuj, kiuj ĵetas fiŝhokojn en la akvon, kaj la etendantoj de retoj surakvaj estos malfeliĉaj. 9 Kaj hontos la prilaboristoj de lino kom-bita kaj la teksistoj de blanka tolo. 10 Kaj la pilastroj de la lando estos disbatitaj; ĉiuj dungatoj estos malgajaj. 11 Malsaĝaj estas la princoj de Coan; la saĝaj konsilistoj de Faraono fariĝis senkonsilaj. Kiel vi diros al Faraono: Mi estas filo de saĝuloj, ido de antikvaj reĝoj?
+sekiĝos la kanaloj de Egiptujo, kano kaj junko velkos. 7 La herbejoj apudakvaj, super la akvo mem, kaj ĉio semita apud la akvo velkos, sekiĝos, kaj malaperos. 8 Kaj malĝojos la fiŝkaptistoj, kaj ploros ĉiuj, kiuj ĵetas fiŝhokojn en la akvon, kaj la etendantoj de retoj surakvaj estos malfeliĉaj. 9 Kaj hontos la prilaboristoj de lino kom-bita kaj la teksistoj de blanka tolo. 10 Kaj la pilastroj de la lando estos disbatitaj; ĉiuj dungatoj estos malgajaj. 11 Malsaĝaj estas la princoj de Coan; la saĝaj konsilistoj de Faraono fariĝis senkonsilaj. Kiel vi diros al Faraono: Mi estas filo de saĝuloj, ido de antikvaj reĝoj?
 
 12 Kie do nun estas viaj saĝuloj? ili do diru al vi kaj sciigu, kion la Eternulo Cebaot decidis pri Egiptujo. 13 Malsaĝiĝis la princoj de
 
@@ -887,9 +826,7 @@ vosto, branĉo aŭ kano.
 16 En tiu tempo Egiptujo estos kiel virinoj; ĝi tremos kaj timos
 
 
-antaŭ la moviĝo de la mano de la Eternulo Cebaot, kiun Li svingos super ĝi. 17 Kaj la lando de Jehuda fariĝos teruraĵo por la Egip-
-
-toj; ĉiu, kiu rememoros ĝin, ektimos, pro la decido de la Eternulo
+antaŭ la moviĝo de la mano de la Eternulo Cebaot, kiun Li svingos super ĝi. 17 Kaj la lando de Jehuda fariĝos teruraĵo por la Egiptoj; ĉiu, kiu rememoros ĝin, ektimos, pro la decido de la Eternulo
 
 Cebaot, kiun Li decidis pri ili.
 
@@ -907,9 +844,7 @@ ili krios al la Eternulo pro la premantoj, kaj Li sendos al ili savanton kaj pot
 
 al la Egiptoj; kaj la Egiptoj tiam ekkonos la Eternulon, kaj alportos
 
-buĉoferojn kaj farunoferojn, kaj faros sanktajn promesojn al la Eternulo kaj plenumos. 22 La Eternulo frapos la Egiptojn, frapos kaj re-
-
-sanigos; kaj ili returnos sin al la Eternulo, kaj Li aŭskultos ilian peton kaj resanigos ilin.
+buĉoferojn kaj farunoferojn, kaj faros sanktajn promesojn al la Eternulo kaj plenumos. 22 La Eternulo frapos la Egiptojn, frapos kaj resanigos; kaj ili returnos sin al la Eternulo, kaj Li aŭskultos ilian peton kaj resanigos ilin.
 
 23 En tiu tempo estos vojo de Egiptujo al Asirio; kaj la Asirianoj
 
@@ -1003,18 +938,13 @@ de bruo, urbo tumulta, urbo gaja, viaj mortigitoj ne estas mortigitaj per glavo 
 
 de mia popolo. 5 ĉar tio estas tago de konsterno kaj de piedpremado kaj de konfuzo antaŭ la Sinjoro, la Eternulo Cebaot, en la valo
 
-de vizio; detruado de muroj kaj vokado al la montoj. 6 Kaj Elam portis sagujon en vico da rajdantoj, kaj Kir briligis ŝildon. 7 Kaj viaj plej bonaj valoj pleniĝis de ĉaroj, kaj rajdantoj sin aranĝis antaŭ la por-1352
-
-
-dego. 8 Kaj oni formetis la kurtenon de Jehuda; kaj vi rigardis en tiu tago la armilojn de la arbara domo, 9 kaj vi vidis, ke estas multe da
+de vizio; detruado de muroj kaj vokado al la montoj. 6 Kaj Elam portis sagujon en vico da rajdantoj, kaj Kir briligis ŝildon. 7 Kaj viaj plej bonaj valoj pleniĝis de ĉaroj, kaj rajdantoj sin aranĝis antaŭ la pordego. 8 Kaj oni formetis la kurtenon de Jehuda; kaj vi rigardis en tiu tago la armilojn de la arbara domo, 9 kaj vi vidis, ke estas multe da
 
 fendoj en la urbo de David; kaj vi kolektis la akvon de la malsupra
 
 lageto. 10 Kaj vi kalkulis la domojn de Jerusalem; kaj vi detruis la
 
-domojn, por fortikigi la muron. 11 Kaj inter la du muroj vi faris basenon por la akvo de la malnova lageto. Sed vi ne direktis vian ri-
-
-gardon al Tiu, kiu tion faris, kaj ĝian antikvan Kreinton vi ne rigardis. 12 Kaj en tiu tago la Sinjoro, la Eternulo Cebaot, vokis, ke oni
+domojn, por fortikigi la muron. 11 Kaj inter la du muroj vi faris basenon por la akvo de la malnova lageto. Sed vi ne direktis vian rigardon al Tiu, kiu tion faris, kaj ĝian antikvan Kreinton vi ne rigardis. 12 Kaj en tiu tago la Sinjoro, la Eternulo Cebaot, vokis, ke oni
 
 ploru kaj kriu, kaj detranĉu siajn harojn kaj surmetu sur sin sakaĵon.
 
@@ -1043,9 +973,7 @@ loko fidinda, kaj li estos trono de honoro en la domo de sia patro.
 24 Kaj pendos sur li la tuta gloro de la domo de lia patro, la infanoj 1353
 
 
-kaj idoj, ĉiuj malgrandaj vazoj, de la vazoj por manĝado ĝis la vazoj por trinkado. 25 En tiu tago, diras la Eternulo Cebaot, estos fo-
-
-rigita la najlo, fortikigita sur loko fidinda; ĝi estos rompita kaj falos, kaj pereos la ŝarĝo, kiu estis sur ĝi; ĉar la Eternulo diris.
+kaj idoj, ĉiuj malgrandaj vazoj, de la vazoj por manĝado ĝis la vazoj por trinkado. 25 En tiu tago, diras la Eternulo Cebaot, estos forigita la najlo, fortikigita sur loko fidinda; ĝi estos rompita kaj falos, kaj pereos la ŝarĝo, kiu estis sur ĝi; ĉar la Eternulo diris.
 
 ĉapitro
 
@@ -1057,30 +985,22 @@ neniu domo, neniu pordo. El la lando de la Kitidoj tio estas sciigita al ili. 2 
 
 oni venigadis al ĝi semojn de ŝi˛or, rikoltaĵon de Nilo; kaj ĝi estis
 
-komercejo de la popoloj. 4 Hontu, Cidon; ĉar la maro, la mara fortikaĵo diris: Mi ne havis dolorojn, mi ne naskis, mi ne edukis kna-
-
-bojn, mi ne kreskigis knabinojn. 5 Kiam oni tion aŭdos en Egiptujo, oni ektremos ĉe la sciigo pri Tiro. 6 Transiru al Tarŝiŝ, plorkriu, ho loĝantoj de la apudmara lando. 7 ĉu tio estas via gaja urbo, la tre antikva? ĝiaj piedoj forportas ĝin, por loĝi malproksime. 8 Kiu decidis tion pri Tiro, la kronita, kies komercistoj estas princoj kaj kies negocistoj estas eminentuloj de la lando? 9 La Eternulo Cebaot tion
+komercejo de la popoloj. 4 Hontu, Cidon; ĉar la maro, la mara fortikaĵo diris: Mi ne havis dolorojn, mi ne naskis, mi ne edukis knabojn, mi ne kreskigis knabinojn. 5 Kiam oni tion aŭdos en Egiptujo, oni ektremos ĉe la sciigo pri Tiro. 6 Transiru al Tarŝiŝ, plorkriu, ho loĝantoj de la apudmara lando. 7 ĉu tio estas via gaja urbo, la tre antikva? ĝiaj piedoj forportas ĝin, por loĝi malproksime. 8 Kiu decidis tion pri Tiro, la kronita, kies komercistoj estas princoj kaj kies negocistoj estas eminentuloj de la lando? 9 La Eternulo Cebaot tion
 
 decidis, por malaperigi la majeston de ĉiu gloro, por humiligi ĉiujn eminentulojn de la lando. 10 Trapasu vian landon kiel rivero, ho
 
-filino de Tarŝiŝ; jam nenio vin zonas. 11 Sian manon Li etendis super la maron, Li skuis regnojn; la Eternulo faris ordonon pri Kana-
-
-an, por ekstermi liajn fortikaĵojn. 12 Kaj Li diris: Vi en plu estos gaja, vi, senhonorigita virgulino, filino de Cidon! Leviĝu, transiru al la Kitidoj; sed ankaŭ tie vi ne havos trankvilecon. 13 Jen la lando de la
+filino de Tarŝiŝ; jam nenio vin zonas. 11 Sian manon Li etendis super la maron, Li skuis regnojn; la Eternulo faris ordonon pri Kanaan, por ekstermi liajn fortikaĵojn. 12 Kaj Li diris: Vi en plu estos gaja, vi, senhonorigita virgulino, filino de Cidon! Leviĝu, transiru al la Kitidoj; sed ankaŭ tie vi ne havos trankvilecon. 13 Jen la lando de la
 
 ˘aldeoj: ĉi tiu popolo ne ekzistis; la Asiriano ĝin fondis por la loĝantoj de la dezerto; ili starigis sieĝajn turojn, detruis ĝiajn palacojn, 1354
 
 
 faris ĝin ruino. 14 Plorkriu, ho ŝipoj de Tarŝiŝ; ĉar detruita estas via potenco. 15 En tiu tempo Tiro estos forgesita dum sepdek jaroj, kiuj
 
-estas kiel la tempo de unu reĝo; post la fino de la sepdek jaroj estos kun Tiro tio, kion oni kantas pri malĉastistino: 16 Prenu la har-
-
-pon, ĉirkaŭiru la urbon, ho forgesita malĉastistino; ludu bone, kantu multe, por ke oni rememoru vin. 17 Kaj post la fino de la sepdek
+estas kiel la tempo de unu reĝo; post la fino de la sepdek jaroj estos kun Tiro tio, kion oni kantas pri malĉastistino: 16 Prenu la harpon, ĉirkaŭiru la urbon, ho forgesita malĉastistino; ludu bone, kantu multe, por ke oni rememoru vin. 17 Kaj post la fino de la sepdek
 
 jaroj la Eternulo vizitos Tiron, kiu denove ricevados promalĉastajn
 
-donacojn kaj malĉastados kun ĉiuj regnoj de la mondo sur la supraĵo de la tero. 18 Kaj ĝia komercenspezo kaj ĝiaj promalĉastaj do-
-
-nacoj estos konsekritaj al la Eternulo; ili ne estos kolektataj en trezorejon nek konservataj; sed por tiuj, kiuj loĝas antaŭ la vizaĝo de
+donacojn kaj malĉastados kun ĉiuj regnoj de la mondo sur la supraĵo de la tero. 18 Kaj ĝia komercenspezo kaj ĝiaj promalĉastaj donacoj estos konsekritaj al la Eternulo; ili ne estos kolektataj en trezorejon nek konservataj; sed por tiuj, kiuj loĝas antaŭ la vizaĝo de
 
 la Eternulo, estos ĝia komercenspezo, por ke ili manĝu sate kaj havu belajn vestojn.
 
@@ -1143,15 +1063,11 @@ fortaj gentoj Vin timos. 4 ĉar Vi fariĝis fortikaĵo por senhavulo, fortikaĵo
 
 kontraŭ varmego; ĉar la spirito de potenculoj estas kiel pluvego
 
-kontraŭ muron. 5 Kiel varmegon en dezerto Vi kvietigis la malhumilecon de la barbaroj; kiel varmego per ombro de nubo estas mal-
-
-laŭtigita la kantado de la potenculoj. 6 Kaj la Eternulo Cebaot faros
+kontraŭ muron. 5 Kiel varmegon en dezerto Vi kvietigis la malhumilecon de la barbaroj; kiel varmego per ombro de nubo estas mallaŭtigita la kantado de la potenculoj. 6 Kaj la Eternulo Cebaot faros
 
 por ĉiuj popoloj sur tiu monto festenon el grasaĵoj, festenon el bona
 
-vino, el grasaĵoj sukoplenaj, el vinoj ne fermentintaj. 7 Kaj Li forigos sur tiu monto la kovrilon, kiu kovras ĉiujn popolojn, kaj la kur-
-
-tenon, kiu estas etendita super ĉiuj gentoj. 8 Li neniigos la morton
+vino, el grasaĵoj sukoplenaj, el vinoj ne fermentintaj. 7 Kaj Li forigos sur tiu monto la kovrilon, kiu kovras ĉiujn popolojn, kaj la kurtenon, kiu estas etendita super ĉiuj gentoj. 8 Li neniigos la morton
 
 por ĉiam; kaj la Sinjoro, la Eternulo, forviŝos la larmojn de ĉiuj vizaĝoj, kaj la honton de Sia popolo Li forigos de la tuta tero; ĉar la Eternulo tion diris.
 
@@ -1186,22 +1102,15 @@ loĝantoj de la mondo lernis justecon. 10 Se malvirtulo estas indulgata, li ne l
 
 ne rigardas la majeston de la Eternulo.
 
-11 Ho Eternulo, levita estis Via mano, sed ili ne vidis tion; ili ekvidos kun honto Vian ĵaluzon pri la popolo; Via flama kolero kon-
+11 Ho Eternulo, levita estis Via mano, sed ili ne vidis tion; ili ekvidos kun honto Vian ĵaluzon pri la popolo; Via flama kolero kontraŭ Viaj malamikoj formanĝos ilin. 12 Ho Eternulo, Vi starigos por
 
-traŭ Viaj malamikoj formanĝos ilin. 12 Ho Eternulo, Vi starigos por
-
-ni pacon; ĉar ankaŭ ĉiujn niajn aferojn Vi faris por ni. 13 Ho Eternulo, nia Dio! regis super ni sinjoroj krom Vi, sed nur per Vi ni glo-
-
-ras Vian nomon. 14 Ili mortis kaj ne reviviĝos, ili estas malvivuloj kaj ne releviĝos; ĉar Vi ilin punis kaj ekstermis, kaj Vi malaperigis ĉiun memoron pri ili. 15 Vi multigis la popolon, ho Eternulo, Vi multigis
+ni pacon; ĉar ankaŭ ĉiujn niajn aferojn Vi faris por ni. 13 Ho Eternulo, nia Dio! regis super ni sinjoroj krom Vi, sed nur per Vi ni gloras Vian nomon. 14 Ili mortis kaj ne reviviĝos, ili estas malvivuloj kaj ne releviĝos; ĉar Vi ilin punis kaj ekstermis, kaj Vi malaperigis ĉiun memoron pri ili. 15 Vi multigis la popolon, ho Eternulo, Vi multigis
 
 la popolon; Vi gloriĝis vaste sur ĉiuj finoj de la tero.
 
 16 Ho Eternulo, en mizero ili rememoris Vin, ili preĝis mallaŭte,
 
-kiam Vi ilin punis. 17 Kiel gravedulino ĉe la alproksimiĝo de la naskado turmentiĝas kaj krias en siaj doloroj, tiel ni estis antaŭ Vi, ho Eternulo. 18 Ni estis gravedaj, ni turmentiĝis, ni naskis kvazaŭ ven-1358
-
-
-ton; savon ni ne venigis al la tero, kaj ne falis la loĝantoj de la mon-do. 19 Reviviĝos Viaj mortintoj, miaj kadavroj releviĝos. Vekiĝu kaj
+kiam Vi ilin punis. 17 Kiel gravedulino ĉe la alproksimiĝo de la naskado turmentiĝas kaj krias en siaj doloroj, tiel ni estis antaŭ Vi, ho Eternulo. 18 Ni estis gravedaj, ni turmentiĝis, ni naskis kvazaŭ venton; savon ni ne venigis al la tero, kaj ne falis la loĝantoj de la mon-do. 19 Reviviĝos Viaj mortintoj, miaj kadavroj releviĝos. Vekiĝu kaj
 
 ĝoju vi, kuŝantaj en la tero; ĉar roso sur kreskaĵoj estas Via roso, kaj la tero elĵetos la mortintojn.
 
@@ -1223,9 +1132,7 @@ serpenton kurbiĝantan; kaj Li mortigos la drakon, kiu estas en la
 
 maro.
 
-2 En tiu tago kanto pri ĝi, pri la kara vinberĝardeno: 3 Mi, la Eternulo, estas ĝia gardanto; ĉiumomente Mi trinkigas ĝin; por ke ne-
-
-niu ĝin difektu, Mi gardas ĝin tage kaj nokte. 4 ĉu Mi ne havas koleron? ĉu iu elmetus batale kontraŭ Mi dornojn kaj pikarbustojn? Mi
+2 En tiu tago kanto pri ĝi, pri la kara vinberĝardeno: 3 Mi, la Eternulo, estas ĝia gardanto; ĉiumomente Mi trinkigas ĝin; por ke neniu ĝin difektu, Mi gardas ĝin tage kaj nokte. 4 ĉu Mi ne havas koleron? ĉu iu elmetus batale kontraŭ Mi dornojn kaj pikarbustojn? Mi
 
 elpaŝus kontraŭ ilin, kaj ĉiujn kune forbruligus. 5 Nur en la okazo,
 
@@ -1264,9 +1171,7 @@ monto en Jerusalem.
 
 ĉapitro
 
-1 Ve al la fiera krono de la ebriuloj de Efraim! ilia bela majesto estas velkinta floro; sur la supro de grasa kampo ili estas senkonscii-
-
-gitaj de vino. 2 Jen la Sinjoro havas fortulon kaj potenculon; kiel
+1 Ve al la fiera krono de la ebriuloj de Efraim! ilia bela majesto estas velkinta floro; sur la supro de grasa kampo ili estas senkonsciigitaj de vino. 2 Jen la Sinjoro havas fortulon kaj potenculon; kiel
 
 hajla pluvego, kiel pereiga ventego, kiel inundo de forta disverŝiĝinta akvo, li potence ĵetos ilin sur la teron. 3 Per piedoj estos premata la fiera krono de la ebriuloj de Efraim. 4 Kaj ilia bela majesto
 
@@ -1297,9 +1202,7 @@ vipo estos trapasanta, ĝi nin ne atingos, ĉar mensogon ni faris nia
 
 rifuĝejo kaj per malvero ni nvros. 16 Pro tio tiele diris la Sinjoro, la Eternulo: Jen Mi por fundamento kuŝigas ŝtonon en Cion,
 
-ŝtonon elprovitan, bazangulan, valoregan, fortikigitan fundamenton; la fidanto ne maltrankviliĝu. 17 Kaj Mi faros justecon la mezurŝ-
-
-nuro, kaj veron la vertikalo; kaj hajlo forbatos la rifuĝejon de mensogo, kaj la kaŝejon forportos akvo. 18 Kaj forigita estos via interli-go kun la morto, kaj via interkonsento kun ŝeol ne teniĝos; kiam la
+ŝtonon elprovitan, bazangulan, valoregan, fortikigitan fundamenton; la fidanto ne maltrankviliĝu. 17 Kaj Mi faros justecon la mezurŝnuro, kaj veron la vertikalo; kaj hajlo forbatos la rifuĝejon de mensogo, kaj la kaŝejon forportos akvo. 18 Kaj forigita estos via interli-go kun la morto, kaj via interkonsento kun ŝeol ne teniĝos; kiam la
 
 frapanta vipo estos trapasanta, vi estos frakasata de ĝi. 19 ĉiufoje,
 
@@ -1307,10 +1210,7 @@ kiam ĝi trairos, ĝi kaptos vin; ĉar ĉiutage ĝi trairos, tage kaj nokte, kaj
 
 la lito, por sin etendi; kaj la litkovrilo estos tro mallarĝa, por sin enkovri. 21 ĉar la Eternulo leviĝos, kiel sur la monto Peracim, Li
 
-koleros, kiel en la valo Gibeona, por plenumi Sian faron, Sian eksterordinaran faron, kaj fari Sian laboron, Sian eksterordinaran la-
-
-
-boron. 22 Kaj nun ne moku, por ke viaj katenoj ne plifortiĝu; ĉar mi
+koleros, kiel en la valo Gibeona, por plenumi Sian faron, Sian eksterordinaran faron, kaj fari Sian laboron, Sian eksterordinaran laboron. 22 Kaj nun ne moku, por ke viaj katenoj ne plifortiĝu; ĉar mi
 
 aŭdis, ke de la Sinjoro, la Eternulo Cebaot, tio estas neŝanĝeble
 
@@ -1351,9 +1251,7 @@ kun tondro kaj tertremo kaj granda bruo, kun ventego kaj turnovento kaj konsumeg
 
 vizio estos la multo de la popoloj, kiuj batalos kontraŭ Ariel kaj
 
-kontraŭ ĉiuj liaj fortikaĵoj kaj kiuj premos lin. 8 Kiel malsatanto sonĝas, ke li manĝas, sed li vekiĝas, kaj lia interno estas malplena; kaj kiel soifanto sonĝas, ke li trinkas, sed li vekiĝas, kaj li estas senforta kaj lia animo forte soifas: tiel estos kun la multego de ĉiuj popo-
-
-loj, kiuj batalos kontraŭ la monto Cion.
+kontraŭ ĉiuj liaj fortikaĵoj kaj kiuj premos lin. 8 Kiel malsatanto sonĝas, ke li manĝas, sed li vekiĝas, kaj lia interno estas malplena; kaj kiel soifanto sonĝas, ke li trinkas, sed li vekiĝas, kaj li estas senforta kaj lia animo forte soifas: tiel estos kun la multego de ĉiuj popoloj, kiuj batalos kontraŭ la monto Cion.
 
 9 Haltu kaj miru, ŝajnigu vin blindaj kaj blindiĝu. Ili ebriiĝis, sed
 
@@ -1377,9 +1275,7 @@ kaj kies faroj estas en mallumo, kaj kiuj diras: Kiu nin vidas? kaj kiu scias pr
 
 kiel egala al la argilo? ĉu faritaĵo diras pri sia farinto: Li min ne faris? kaj ĉu kreitaĵo diras pri sia kreinto: Li ne estas kompetenta?
 
-Sed jen baldaŭ, post mallonga tempo, Lebanon aliformiĝos en fruktoportan kampon, kaj la fruktoporta kampo estos rigardata kiel ar-
-
-baro. 18 Kaj en tiu tago la surduloj aŭdos la vortojn de la libro, kaj la okuloj de la blinduloj ekvidos tra mallumo kaj nokto. 19 Kaj la mizeruloj havos grandan ĝojon en la Eternulo, kaj la homoj malriĉaj
+Sed jen baldaŭ, post mallonga tempo, Lebanon aliformiĝos en fruktoportan kampon, kaj la fruktoporta kampo estos rigardata kiel arbaro. 18 Kaj en tiu tago la surduloj aŭdos la vortojn de la libro, kaj la okuloj de la blinduloj ekvidos tra mallumo kaj nokto. 19 Kaj la mizeruloj havos grandan ĝojon en la Eternulo, kaj la homoj malriĉaj
 
 triumfos en la Sanktulo de Izrael. 20 ĉar malaperos premanto, kaj
 
@@ -1393,9 +1289,7 @@ Pro tio tiele diris pri la domo de Jakob la Eternulo, kiu elaĉetis Abrahamon: N
 
 kiam li vidos meze de si siajn infanojn, la faron de Miaj manoj, ili
 
-honoros Mian nomon kaj honoros la Sanktulon de Jakob kaj respektos la Dion de Izrael. 24 Kaj la spirite-erarantoj ricevos pruden-
-
-ton, kaj la malpacemuloj akceptos instruon.
+honoros Mian nomon kaj honoros la Sanktulon de Jakob kaj respektos la Dion de Izrael. 24 Kaj la spirite-erarantoj ricevos prudenton, kaj la malpacemuloj akceptos instruon.
 
 ĉapitro
 
@@ -1436,9 +1330,7 @@ Sanktulo de Izrael: Per pento kaj trankvileco vi saviĝus, en kvieteco kaj fido 
 
 tuta milo, de la minaco de kvin vi ĉiuj forkuros, ĝis vi restos kiel signo sur la supro de monto kaj kiel flago sur monteto. 18 Tial la Eternulo atendos, antaŭ ol Li vrfavoros, kaj tial Li leviĝos, antaŭ ol Li vmpatos; ĉar la Eternulo estas Dio de juĝo; feliĉaj estas ĉiuj, kiuj fidas Lin.
 
-19 ĉar, ho popolo de Cion, loĝantoj de Jerusalem, vi ne plu ploros; Li korfavoros vin, kiam vi plorkrios; kiam Li aŭdos vin, Li re-
-
-spondos al vi. 20 Kaj la Sinjoro donos al vi panon en la mizero kaj
+19 ĉar, ho popolo de Cion, loĝantoj de Jerusalem, vi ne plu ploros; Li korfavoros vin, kiam vi plorkrios; kiam Li aŭdos vin, Li respondos al vi. 20 Kaj la Sinjoro donos al vi panon en la mizero kaj
 
 akvon en la premado; kaj ne plu kaŝiĝos viaj instruantoj, kaj viaj
 
@@ -1462,9 +1354,7 @@ flamas kaj estas pezega; Lia buŝo estas plena de indigno, kaj Lia
 
 lango estas kiel fajro ekstermanta; 28 kaj Lia spiro estas kiel torento disverŝiĝinta, kiu atingas ĝis la kolo, por trakribri la popolojn per kribrilo de pereo; kaj erariga brido estos sur la makzeloj de la popoloj. 29 Kantado estos ĉe vi, kiel en la nokto de celebrado de festo; kaj kora ĝojo, kiel ĉe tiu, kiu iras kun fluto, por veni sur la monton de
 
-la Eternulo al la Roko de Izrael. 30 Kaj la Eternulo aŭdigos Sian majestan voĉon, kaj la pezon de Sia brako Li vidigos en bolanta kole-
-
-ro kaj en flamo de ekstermanta fajro, en ventego kaj pluvego kaj
+la Eternulo al la Roko de Izrael. 30 Kaj la Eternulo aŭdigos Sian majestan voĉon, kaj la pezon de Sia brako Li vidigos en bolanta kolero kaj en flamo de ekstermanta fajro, en ventego kaj pluvego kaj
 
 ŝtona hajlo. 31 ĉar ektremos la Asiriano de la voĉo de la Eternulo,
 
@@ -1518,9 +1408,7 @@ bonfaranto. 6 ĉar malnoblulo parolas malnoblaĵon, kaj lia koro faras malbonago
 
 malveraĵon, senmanĝigante la animon de malsatanto kaj forprenante trinkaĵon de soifanto. 7 La iloj de malpiulo estas malbonaj; li
 
-havas intencojn malvirtajn, por pereigi malriĉulojn per vortoj mensogaj, eĉ kiam la senhavulo diras pravaĵon. 8 Sed noblulo havas in-
-
-tencojn noblajn, kaj li restas en nobleco.
+havas intencojn malvirtajn, por pereigi malriĉulojn per vortoj mensogaj, eĉ kiam la senhavulo diras pravaĵon. 8 Sed noblulo havas intencojn noblajn, kaj li restas en nobleco.
 
 9 Virinoj senzorgaj, leviĝu, aŭskultu mian voĉon; filinoj ne pensantaj pri danĝero, atentu miajn vortojn. 10 Post tagoj kaj jaro vi
 
@@ -1553,9 +1441,7 @@ kaj en sidejoj sendanĝeraj kaj en ripozejoj senzorgaj, 19 kaj disŝutiĝos kiel
 
 korfavoru nin! je Vi ni esperas; estu ilia brako ĉiumatene kaj nia
 
-savo en la tempo de mizero. 3 De la sono de tondro forkuris popoloj, de Via majesto diskuris gentoj. 4 Kaj kolektita estos via rabaki-
-
-ro, kiel kolektas vermoj; kaj oni kuros post ĝi, kiel kuras akridoj.
+savo en la tempo de mizero. 3 De la sono de tondro forkuris popoloj, de Via majesto diskuris gentoj. 4 Kaj kolektita estos via rabakiro, kiel kolektas vermoj; kaj oni kuros post ĝi, kiel kuras akridoj.
 
 La Eternulo altiĝis, ĉar Li loĝas alte; Li plenigas Cionon per justeco kaj vero. 6 Saĝo kaj scio, forte de via savo, estos la garantiaĵo de via estonteco; timo antaŭ la Eternulo estos lia trezoro.
 
@@ -1573,9 +1459,7 @@ la Eternulo; nun Mi altiĝos, nun Mi leviĝos. 11 Vi, gravedaj per fojno, naskos
 
 13 Aŭskultu, malproksimuloj, kion Mi faris; kaj ekkonu, proksimuloj, Mian forton. 14 Ektimos la pekuloj sur Cion, tremo kaptos la
 
-hipokritulojn: Kiu el ni eltenos ĉe la ekstermanta fajro? kiu el ni eltenos ĉe la eterna ardego? 15 Kiu agas juste kaj parolas veron, abomenas profiton rabitan, forskuas siajn manojn, por ne preni sub-
-
-aĉeton, ŝtopas siajn orelojn, por ne aŭskulti aferojn sangajn, kaj fermas siajn okulojn, por ne rigardi malbonon, 16 tiu loĝos sur la altaĵoj; fortikaĵoj el rokoj estos lia defendo; pano estos donita al li, akvon li havos konstante. 17 Viaj okuloj vidos la reĝon en lia majesto, ili rigardos landon vastan. 18 Via koro rememoros la teruraĵon:
+hipokritulojn: Kiu el ni eltenos ĉe la ekstermanta fajro? kiu el ni eltenos ĉe la eterna ardego? 15 Kiu agas juste kaj parolas veron, abomenas profiton rabitan, forskuas siajn manojn, por ne preni subaĉeton, ŝtopas siajn orelojn, por ne aŭskulti aferojn sangajn, kaj fermas siajn okulojn, por ne rigardi malbonon, 16 tiu loĝos sur la altaĵoj; fortikaĵoj el rokoj estos lia defendo; pano estos donita al li, akvon li havos konstante. 17 Viaj okuloj vidos la reĝon en lia majesto, ili rigardos landon vastan. 18 Via koro rememoros la teruraĵon:
 
 
 Kie estas la kalkulanto? kie estas la pesanto? kie estas la kontrolanto de la turoj? 19 La popolon arogantan vi ne vidos, la popolon kun
@@ -1594,9 +1478,7 @@ Tiam estos dividata la granda rabakiro; eĉ lamuloj iros kapti rabaĵon. 24 Kaj 
 
 ĉapitro
 
-1 Alproksimiĝu, popoloj, por aŭskulti; kaj atentu, ho gentoj; aŭskultu la tero, kaj ĉio, kio ĝin plenigas, la mondo kaj ĉiuj ĝiaj produk-
-
-toj. 2 ĉar indignas la Eternulo kontraŭ ĉiuj popoloj kaj flame koleras kontraŭ ilia tuta anaro; Li kondamnis ilin, eldonis ilin al buĉa-
+1 Alproksimiĝu, popoloj, por aŭskulti; kaj atentu, ho gentoj; aŭskultu la tero, kaj ĉio, kio ĝin plenigas, la mondo kaj ĉiuj ĝiaj produktoj. 2 ĉar indignas la Eternulo kontraŭ ĉiuj popoloj kaj flame koleras kontraŭ ilia tuta anaro; Li kondamnis ilin, eldonis ilin al buĉa-
 
 do. 3 Kaj iliaj mortigitoj estos disĵetitaj, kaj iliaj kadavroj eligos mal-bonodoron, kaj la montoj trapenetriĝos de ilia sango. 4 Kaj velkos
 
@@ -1621,9 +1503,7 @@ de generacio al generacio ĝi restos dezerta, en eterneco neniu iros
 
 sur ĝi. 11 Ekposedos ĝin pelikano kaj botaŭro, kaj gufo kaj korvo
 
-loĝos sur ĝi; kaj Li etendos super ĝi rektoŝnuron de ruinigo kaj vertikalon de detruo. 12 i ne havos potenculojn, kiuj povus tie prokla-
-
-mi regnon, kaj ĉiuj ĝiaj princoj malaperos. 13 Kaj en ĝiaj palacoj
+loĝos sur ĝi; kaj Li etendos super ĝi rektoŝnuron de ruinigo kaj vertikalon de detruo. 12 i ne havos potenculojn, kiuj povus tie proklami regnon, kaj ĉiuj ĝiaj princoj malaperos. 13 Kaj en ĝiaj palacoj
 
 kreskos dornoj kaj urtikoj, kaj sur ĝiaj fortikaĵoj kreskos pikarbustoj; kaj ĝi estos loĝejo de ŝakaloj, spaco por strutoj. 14 Kaj renkontiĝos
 
@@ -1677,9 +1557,7 @@ kano rompita, kiu, se iu sin apogas sur ĝi, eniras en lian manon kaj
 trapikas ĝin. Tia estas Faraono, reĝo de Egiptujo, por ĉiuj, kiuj fidas lin. 7 Eble vi diros al mi: La Eternulon, nian Dion, ni fidas? Sed Li
 
 
-estas ja Tiu, kies altaĵojn kaj altarojn ˘izkija forigis, dirante al Judujo kaj Jerusalem: Antaŭ ĉi tiu altaro adorkliniĝu. 8 Nun provu konkuri kun mia sinjoro, la reĝo de Asirio; mi donos al vi du mil ĉeva-
-
-lojn—ĉu vi povas trovi rajdantojn por ili? 9 Kiel vi povas forigi estron, unu el la plej malgrandaj servantoj de mia sinjoro, kaj fidi
+estas ja Tiu, kies altaĵojn kaj altarojn ˘izkija forigis, dirante al Judujo kaj Jerusalem: Antaŭ ĉi tiu altaro adorkliniĝu. 8 Nun provu konkuri kun mia sinjoro, la reĝo de Asirio; mi donos al vi du mil ĉevalojn—ĉu vi povas trovi rajdantojn por ili? 9 Kiel vi povas forigi estron, unu el la plej malgrandaj servantoj de mia sinjoro, kaj fidi
 
 Egiptujon pro la ĉaroj kaj rajdistoj? 10 Cetere, ĉu sen la volo de la
 
@@ -1724,9 +1602,7 @@ restintoj, kiuj ankoraŭ ekzistas. 5 Kaj la servantoj de la reĝo ˘izkija venis
 
 lin spiriton, ke, aŭdinte sciigon, li reiros en sian landon; kaj Mi faligos lin per glavo en lia lando.
 
-8 Kaj Rabŝake revenis, kaj trovis la reĝon de Asirio militanta kontraŭ Libna; ĉar li aŭdis, ke li foriris de La˛iŝ. 9 Kaj venis sciigo pri Tirhaka, reĝo de Etiopujo, nome: Li eliris, por militi kontraŭ vi. Ki-am li tion aŭdis, li sendis senditojn al ˘izkija kun la sekvanta ko-
-
-misio: 10 Tiele diru al ˘izkija, reĝo de Judujo: Ne forlogu vin via Dio, kiun vi fidas, dirante: Jerusalem ne estos transdonita en la manojn
+8 Kaj Rabŝake revenis, kaj trovis la reĝon de Asirio militanta kontraŭ Libna; ĉar li aŭdis, ke li foriris de La˛iŝ. 9 Kaj venis sciigo pri Tirhaka, reĝo de Etiopujo, nome: Li eliris, por militi kontraŭ vi. Ki-am li tion aŭdis, li sendis senditojn al ˘izkija kun la sekvanta komisio: 10 Tiele diru al ˘izkija, reĝo de Judujo: Ne forlogu vin via Dio, kiun vi fidas, dirante: Jerusalem ne estos transdonita en la manojn
 
 de la reĝo de Asirio. 11 Vi aŭdis ja, kion faris la reĝoj de Asirio al ĉiuj landoj, ruiniginte ilin; ĉu vi do saviĝos? 12 ĉu ilin savis la dioj de la 1374
 
@@ -1761,9 +1637,7 @@ Sanęrib, reĝo de Asirio, 22 jen estas tio, kion diris pri li la Eternu-lo: Mal
 
 vi la kapon la filino de Jerusalem. 23 Kiun vi blasfemis kaj insultis?
 
-kaj kontraŭ kiun vi laŭtigis voĉon kaj alte levis viajn okulojn? Kontraŭ la Sanktulon de Izrael! 24 Per viaj servantoj vi blasfemis la Sinjoron, kaj vi diris: Kun mia multo da ĉaroj mi supreniris sur la sup-
-
-ron de montoj, sur la randon de Lebanon, kaj mi dehakis ĝiajn altajn cedrojn, ĝiajn plej bonajn cipresojn, kaj mi atingis ĝian plej altan pinton, ĝian ĝardensimilan arbaron. 25 Mi fosis kaj trinkis ak-
+kaj kontraŭ kiun vi laŭtigis voĉon kaj alte levis viajn okulojn? Kontraŭ la Sanktulon de Izrael! 24 Per viaj servantoj vi blasfemis la Sinjoron, kaj vi diris: Kun mia multo da ĉaroj mi supreniris sur la supron de montoj, sur la randon de Lebanon, kaj mi dehakis ĝiajn altajn cedrojn, ĝiajn plej bonajn cipresojn, kaj mi atingis ĝian plej altan pinton, ĝian ĝardensimilan arbaron. 25 Mi fosis kaj trinkis ak-
 
 von, kaj mi sekigos per la plandoj de miaj piedoj ĉiujn riverojn de
 
@@ -1899,9 +1773,7 @@ Dum nia tuta vivo en la domo de la Eternulo.
 
 sendis leteron kaj donacojn al ˘izkija; ĉar li aŭdis, ke li estis malsana kaj resaniĝis. 2 Kaj ˘izkija ĝojis pri ili, kaj montris al ili sian trezorejon, la arĝenton kaj la oron kaj la aromaĵojn kaj la karan oleon kaj sian tutan armilejon, kaj ĉion, kio troviĝis en liaj trezorejoj; estis nenio, kion ˘izkija ne montrus al ili en sia domo kaj en sia tuta posedaĵo. 3 Kaj venis la profeto Jesaja al la reĝo ˘izkija, kaj diris al li: Kion parolis tiuj homoj? kaj de kie ili venis al vi? Kaj ˘izkija diris: El lando malproksima ili venis al mi, el Babel. 4 Kaj li diris: Kion ili vidis en via domo? Kaj ˘izkija respondis: ĉion, kio estas en mia
 
-domo, ili vidis; estis nenio, kion mi ne montrus al ili en miaj trezorejoj. 5 Tiam Jesaja diris al ˘izkija: Aŭskultu la diron de la Eternu-
-
-lo Cebaot: 6 Jen venos tagoj, kaj ĉio, kio estas en via domo kaj kion
+domo, ili vidis; estis nenio, kion mi ne montrus al ili en miaj trezorejoj. 5 Tiam Jesaja diris al ˘izkija: Aŭskultu la diron de la Eternulo Cebaot: 6 Jen venos tagoj, kaj ĉio, kio estas en via domo kaj kion
 
 kolektis viaj patroj ĝis la nuna tago, estos forportata en Babelon;
 
@@ -1921,10 +1793,7 @@ duoble pro ĉiuj siaj pekoj.
 
 la montaro fariĝu valo. 5 Kaj aperos la majesto de la Eternulo; kaj
 
-ĉiu karno kune vidos, ke la buŝo de la Eternulo parolis. 6 Voĉo diras: Proklamu! sed li diras: Kion mi proklamu? ĉiu karno estas her-
-
-
-bo, kaj ĉiu ĝia ĉarmo estas kiel kampa floreto. 7 Sekiĝas herbo, velkas floreto, kiam la spiro de la Eternulo blovetas sur ĝin; vere, la popolo estas herbo. 8 Sekiĝas herbo, velkas floreto; sed la vorto de nia Dio restas eterne.
+ĉiu karno kune vidos, ke la buŝo de la Eternulo parolis. 6 Voĉo diras: Proklamu! sed li diras: Kion mi proklamu? ĉiu karno estas herbo, kaj ĉiu ĝia ĉarmo estas kiel kampa floreto. 7 Sekiĝas herbo, velkas floreto, kiam la spiro de la Eternulo blovetas sur ĝin; vere, la popolo estas herbo. 8 Sekiĝas herbo, velkas floreto; sed la vorto de nia Dio restas eterne.
 
 9 Sur altan monton supreniru, ho predikantino de Cion; laŭtigu
 
@@ -2061,9 +1930,7 @@ Lian gloron ili proklamu sur la insuloj. 13 La Eternulo eliros kiel
 
 heroo, kiel homo de milito Li vekos fervoron, Li vokos kaj aŭdigos
 
-militan krion, Li montros Sian potencon sur Siaj malamikoj. 14 Longe Mi silentis, estis kvieta, kaj detenis Min; nun Mi krios kiel nas-
-
-kantino, Mi neniigos kaj englutos ĉion. 15 Mi dezertigos montojn kaj
+militan krion, Li montros Sian potencon sur Siaj malamikoj. 14 Longe Mi silentis, estis kvieta, kaj detenis Min; nun Mi krios kiel naskantino, Mi neniigos kaj englutos ĉion. 15 Mi dezertigos montojn kaj
 
 montetojn, kaj ilian tutan verdaĵon Mi elsekigos; Mi faros la riverojn insuloj, kaj la lagojn Mi elsekigos. 16 Mi kondukos la blindulojn laŭ vojo, kiun ili ne konas, laŭ irejoj por ili ne konataj Mi irigos ilin; la mallumon antaŭ ili Mi faros lumo, kaj la vojojn kurbajn rektaj.
 
@@ -2082,9 +1949,7 @@ tio estas popolo prirabita kaj senhavigita; ili ĉiuj estas ligitaj en kavernoj 
 
 savas, kaptitaĵo, kaj neniu diras: Redonu. 23 Kiu el vi atentos ĉio
 
-tion, komprenos kaj aŭskultos por la tempo estonta? 24 Kiu fordonis Jakobon por ruinigo kaj Izraelon al la rabistoj? ĉu ne la Eternulo, kontraŭ kiu ni pekis, ne volis iri laŭ Liaj vojoj kaj ne aŭskultis Lian instruon? 25 Kaj Li elverŝis sur lin la ardon de Sia kolero kaj la potencon de la milito; kaj Li faris brulon ĉirkaŭe de li, sed li ne kom-
-
-prenis; Li ĵetis flamojn sur lin, sed li ne prenis tion al sia koro.
+tion, komprenos kaj aŭskultos por la tempo estonta? 24 Kiu fordonis Jakobon por ruinigo kaj Izraelon al la rabistoj? ĉu ne la Eternulo, kontraŭ kiu ni pekis, ne volis iri laŭ Liaj vojoj kaj ne aŭskultis Lian instruon? 25 Kaj Li elverŝis sur lin la ardon de Sia kolero kaj la potencon de la milito; kaj Li faris brulon ĉirkaŭe de li, sed li ne komprenis; Li ĵetis flamojn sur lin, sed li ne prenis tion al sia koro.
 
 ĉapitro
 
@@ -2122,15 +1987,11 @@ komenco de la tempo Mi estas la sama, kaj neniu povas savi kontraŭ Mia mano; ki
 
 Pro vi Mi sendis en Babelon kaj pelis malsupren ĉiujn forkurantojn,
 
-kaj la ĝojadon de la ˘aldeoj Mi aliformigis en ploradon. 15 Mi estas la Eternulo, via Sanktulo, la Kreinto de Izrael, via Reĝo. 16 Tie-
-
-le diras la Eternulo, kiu faris vojon sur la maro kaj vojeton sur potenca akvo, 17 kiu elirigis ĉarojn kaj ĉevalojn, militistaron kaj potencon, kiuj ĉiuj kune falis kaj ne leviĝos, senfajriĝis, estingiĝis kiel meĉo: 18 Ne rememoru tion, kio estis antaŭlonge, kaj ne meditu pri
+kaj la ĝojadon de la ˘aldeoj Mi aliformigis en ploradon. 15 Mi estas la Eternulo, via Sanktulo, la Kreinto de Izrael, via Reĝo. 16 Tiele diras la Eternulo, kiu faris vojon sur la maro kaj vojeton sur potenca akvo, 17 kiu elirigis ĉarojn kaj ĉevalojn, militistaron kaj potencon, kiuj ĉiuj kune falis kaj ne leviĝos, senfajriĝis, estingiĝis kiel meĉo: 18 Ne rememoru tion, kio estis antaŭlonge, kaj ne meditu pri
 
 tio, kio estis en la tempo antikva. 19 Jen Mi faras ion novan, nun ĝi
 
-elkreskas; ĉu vi tion ne komprenas? Mi faros vojon en la dezerto, riverojn en senakva lando. 20 Gloros Min la bestoj de la kampo, ŝa-
-
-kaloj kaj strutoj; ĉar Mi donis akvon en la dezerto, riverojn en senakva lando, por trinkigi la popolon, kiun Mi elektis, 21 tiun popo-
+elkreskas; ĉu vi tion ne komprenas? Mi faros vojon en la dezerto, riverojn en senakva lando. 20 Gloros Min la bestoj de la kampo, ŝakaloj kaj strutoj; ĉar Mi donis akvon en la dezerto, riverojn en senakva lando, por trinkigi la popolon, kiun Mi elektis, 21 tiun popo-
 
 lon, kiun Mi kreis por Mi, por ke ĝi rakontu pri Mia gloro. 22 Sed ne
 
@@ -2144,9 +2005,7 @@ vin per olibano. 24 Vi ne aĉetis por Mi per mono bonodoran kanon
 
 kaj ne satigis Min per la sebo de viaj buĉoferoj; vi nur laborŝarĝis
 
-Min per viaj pekoj, lacigis Min per viaj malbonagoj. 25 Mi, Mi forviŝas viajn krimojn pro Mi mem, kaj viajn pekojn Mi ne rememo-
-
-ros. 26 Rememorigu al Mi, kaj ni faru juĝon inter ni; rakontu vi, por
+Min per viaj pekoj, lacigis Min per viaj malbonagoj. 25 Mi, Mi forviŝas viajn krimojn pro Mi mem, kaj viajn pekojn Mi ne rememoros. 26 Rememorigu al Mi, kaj ni faru juĝon inter ni; rakontu vi, por
 
 ke vi vin pravigu. 27 Via prapatro pekis, kaj viaj profetoj defalis de 1386
 
@@ -2233,9 +2092,7 @@ senditoj; kiu diras pri Jerusalem: i havos multe da loĝantoj; kaj pri la urboj 
 
 1 Tiele diras la Eternulo pri Sia sanktoleito Ciro: Mi prenis lin je lia dekstra mano, por faligi antaŭ li popolojn, kaj la lumbojn de reĝoj
 
-Mi senzonigos, por malfermi antaŭ li la pordojn, kaj por ke la pordegoj ne estu ŝlositaj. 2 Mi iros antaŭ vi kaj ebenigos altaĵojn; ku-
-
-prajn pordojn Mi disbatos, kaj ferajn riglilojn Mi rompos. 3 Kaj Mi
+Mi senzonigos, por malfermi antaŭ li la pordojn, kaj por ke la pordegoj ne estu ŝlositaj. 2 Mi iros antaŭ vi kaj ebenigos altaĵojn; kuprajn pordojn Mi disbatos, kaj ferajn riglilojn Mi rompos. 3 Kaj Mi
 
 transdonos al vi trezorojn sekretajn kaj riĉaĵojn kaŝitajn, por ke vi
 
@@ -2316,9 +2173,7 @@ kion Mi deziras, Mi faras. 11 Mi vokas de oriento aglon, el lando
 
 malproksima viron de Mia destino. Kion Mi diris, tion Mi venigos;
 
-kion Mi pripensis, tion Mi plenumos. 12 Aŭskultu Min, vi, kiuj havas malhumilan koron, kiuj estas malproksimaj de la vero: 13 Mi al-
-
-proksimigis Mian veron, por ke ĝi ne estu malproksima, kaj Mia
+kion Mi pripensis, tion Mi plenumos. 12 Aŭskultu Min, vi, kiuj havas malhumilan koron, kiuj estas malproksimaj de la vero: 13 Mi alproksimigis Mian veron, por ke ĝi ne estu malproksima, kaj Mia
 
 savo ne prokrastiĝos; kaj Mi donos al Cion savon, al Izrael Mian
 
@@ -2338,9 +2193,7 @@ Liberiganto—Lia nomo estas Eternulo Cebaot, Sanktulo de Izrael.
 
 5 Sidu silente kaj iru en mallumon, ho filino de la ˘aldeoj, ĉar oni
 
-ne plu nomos vin estrino de regnoj. 6 Kiam Mi koleris Mian popolon, malhonoris Mian heredaĵon, kaj transdonis ilin en viajn ma-
-
-nojn, vi ne montris al ili kompaton, sur maljunulon vi metis tre peze
+ne plu nomos vin estrino de regnoj. 6 Kiam Mi koleris Mian popolon, malhonoris Mian heredaĵon, kaj transdonis ilin en viajn manojn, vi ne montris al ili kompaton, sur maljunulon vi metis tre peze
 
 vian jugon; 7 vi diris: Eterne mi estos estrino; vi ne prenis tion al via koro, ne pensis pri la sekvoj.
 
@@ -2348,18 +2201,14 @@ vian jugon; 7 vi diris: Eterne mi estos estrino; vi ne prenis tion al via koro, 
 
 en sia koro: Mi estas, kaj ne ekzistas alia krom mi; mi ne fariĝos vidvino, kaj mi ne konos perdon de infanoj. 9 Venos do sur vin tiuj du
 
-aferoj subite, en unu tago; seninfaneco kaj vidvineco en plena mezuro trafos vin, malgraŭ viaj multaj sorĉoj, malgraŭ la granda for-
-
-to de viaj magiaĵoj. 10 Vi sentis vin sendanĝera en via malboneco; vi
+aferoj subite, en unu tago; seninfaneco kaj vidvineco en plena mezuro trafos vin, malgraŭ viaj multaj sorĉoj, malgraŭ la granda forto de viaj magiaĵoj. 10 Vi sentis vin sendanĝera en via malboneco; vi
 
 diris: Neniu min vidas; via saĝeco kaj via scio estis viaj delogantoj; kaj vi diris en via koro: Mi estas, kaj ne ekzistas alia krom mi. 11 Tial 1392
 
 
 venos sur vin malbono, kies komencon vi ne scios, kaj falos sur vin
 
-malfeliĉo, el kiu vi ne povos vin elaĉeti, kaj surprizos vin pereo, kiun vi ne antaŭvidis. 12 Restu do ĉe viaj magiaĵoj, kaj ĉe viaj multaj sorĉoj, super kiuj vi laboris de via juneco; eble vi povos profiti, eble vi fortiĝos. 13 Vi laciĝis de la multo de viaj konsiliĝoj; nun ili stariĝu, la mezurantoj de la ĉielo, la esplorantoj de la steloj, la antaŭdiristoj laŭ la luno, kaj ili savu vntraŭ tio, kio trafos vin. 14 Jen, ili fari-
-
-ĝos kiel pajlo; la fajro forbruligos ilin; ili ne savos sian animon el la forto de la flamo; ne estos la karbo, ĉe kiu sin varmigi, nek fajro,
+malfeliĉo, el kiu vi ne povos vin elaĉeti, kaj surprizos vin pereo, kiun vi ne antaŭvidis. 12 Restu do ĉe viaj magiaĵoj, kaj ĉe viaj multaj sorĉoj, super kiuj vi laboris de via juneco; eble vi povos profiti, eble vi fortiĝos. 13 Vi laciĝis de la multo de viaj konsiliĝoj; nun ili stariĝu, la mezurantoj de la ĉielo, la esplorantoj de la steloj, la antaŭdiristoj laŭ la luno, kaj ili savu vntraŭ tio, kio trafos vin. 14 Jen, ili fariĝos kiel pajlo; la fajro forbruligos ilin; ili ne savos sian animon el la forto de la flamo; ne estos la karbo, ĉe kiu sin varmigi, nek fajro,
 
 antaŭ kiu sidi. 15 Tiaj fariĝis por vi tiuj, kun kiuj vi multe penis, kun kiuj vi interrilatis de via juneco; ĉiu forvagis siaflanken, neniu vin savos.
 
@@ -2371,9 +2220,7 @@ nomo de Izrael, kiuj devenis el la fonto de Jehuda, kiuj ĵuras per la
 
 nomo de la Eternulo kaj citas la Dion de Izrael, ne en vero kaj ne
 
-en justeco. 2 Laŭ la sankta urbo ili sin nomas, kaj je la Dio de Izrael ili sin apogas; Eternulo Cebaot estas Lia nomo. 3 La estintajn oka-
-
-zintaĵojn Mi anoncis antaŭlonge, el Mia buŝo tio eliris, kaj Mi ĝin
+en justeco. 2 Laŭ la sankta urbo ili sin nomas, kaj je la Dio de Izrael ili sin apogas; Eternulo Cebaot estas Lia nomo. 3 La estintajn okazintaĵojn Mi anoncis antaŭlonge, el Mia buŝo tio eliris, kaj Mi ĝin
 
 aŭdigis; Mi agis subite, kaj ĉio plenumiĝis. 4 ĉar Mi sciis, ke vi estas obstina kaj via kolo estas fera tendeno kaj via frunto estas kupra, 5 tial Mi anoncis al vi antaŭlonge, Mi aŭdigis al vi, antaŭ ol tio plenumiĝis, por ke vi ne diru: Mia idolo tion faris, mia statuo kaj mia
 
@@ -2423,21 +2270,15 @@ kaŝis min en Sia sagujo. 3 Kaj Li diris al mi: Vi estas Mia servanto,
 
 ho Izrael, per kiu Mi gloriĝos. 4 Mi opiniis, ke vane mi penis, ke sen-cele kaj vane mi konsumis mian forton; sed vere mia rajto estas ĉe
 
-la Eternulo, kaj mia rekompenco ĉe mia Dio. 5 Kaj nun diris la Eternulo, kiu el la patrina ventro kreis min Lia servanto, por ke mi re-
-
-venigu al Li Jakobon kaj por ke Izrael kolektiĝu ĉe li (ĉar mi estas
+la Eternulo, kaj mia rekompenco ĉe mia Dio. 5 Kaj nun diris la Eternulo, kiu el la patrina ventro kreis min Lia servanto, por ke mi revenigu al Li Jakobon kaj por ke Izrael kolektiĝu ĉe li (ĉar mi estas
 
 honorata antaŭ la okuloj de la Eternulo, kaj mia Dio estas mia forto)— 6 Li diris: Ne sufiĉas, ke vi estas Mia servanto, por restarigi la tribojn de Jakob kaj revenigi la konservitojn de Izrael; sed Mi faros
 
 vin lumo por la nacioj, por ke Mia savo etendiĝu ĝis la fino de la
 
-tero. 7 Tiele diras la Eternulo, la Liberiganto de Izrael, lia Sanktulo, al la malestimata animo, al la abomenato de la popoloj, al la skla-vo de la regantoj: Reĝoj ekvidos kaj leviĝos; princoj, kaj ili ador-
+tero. 7 Tiele diras la Eternulo, la Liberiganto de Izrael, lia Sanktulo, al la malestimata animo, al la abomenato de la popoloj, al la skla-vo de la regantoj: Reĝoj ekvidos kaj leviĝos; princoj, kaj ili adorkliniĝos; pro la Eternulo, kiu estas fidinda, pro la Sanktulo de Izrael, kiu vin elektis. 8 Tiele diras la Eternulo: En la tempo de favoro Mi
 
-kliniĝos; pro la Eternulo, kiu estas fidinda, pro la Sanktulo de Izrael, kiu vin elektis. 8 Tiele diras la Eternulo: En la tempo de favoro Mi
-
-aŭskultos vin, kaj en la tago de savo Mi helpos vin, kaj Mi konservos vin kaj faros vin interligo por la popoloj, por restarigi la teron, por ekposedi dezertigitajn posedaĵojn, 9 por diri al la malliberigitoj: Eliru! al la troviĝantaj en mallumo: Montriĝu! ĉe la vojoj ili pa-
-
-ŝtiĝos, kaj sur ĉiuj nudaj montetoj estos ilia paŝtejo. 10 Ili ne malsatos nek soifos, ne frapos ilin siroko nek la suno; ĉar ilia Kompatanto ilndukos, kaj al fontoj de akvo Li ilin gvidos. 11 Kaj Mi faros
+aŭskultos vin, kaj en la tago de savo Mi helpos vin, kaj Mi konservos vin kaj faros vin interligo por la popoloj, por restarigi la teron, por ekposedi dezertigitajn posedaĵojn, 9 por diri al la malliberigitoj: Eliru! al la troviĝantaj en mallumo: Montriĝu! ĉe la vojoj ili paŝtiĝos, kaj sur ĉiuj nudaj montetoj estos ilia paŝtejo. 10 Ili ne malsatos nek soifos, ne frapos ilin siroko nek la suno; ĉar ilia Kompatanto ilndukos, kaj al fontoj de akvo Li ilin gvidos. 11 Kaj Mi faros
 
 ĉiujn Miajn montojn vojo, kaj Miaj vojetoj estos ebene altigitaj.
 
@@ -2489,9 +2330,7 @@ Savanto kaj via Liberiganto, la Potenculo de Jakob.
 
 1 Tiele diras la Eternulo: Kie estas la eksedziga letero de via patrino, per kiu Mi ŝin forpuŝis? aŭ al kiu el Miaj kreditoroj Mi vendis
 
-vin? Jen pro viaj pekoj vi estas venditaj, kaj pro viaj krimoj estas forpuŝita via patrino. 2 Kial neniu estis, kiam Mi venis? kial neniu respondis, kiam Mi vokis? ĉu Mia mano fariĝis tro mallonga, por li-
-
-berigi? kaj ĉu ne ekzistas en Mi forto, por savi? Jen per Mia severa
+vin? Jen pro viaj pekoj vi estas venditaj, kaj pro viaj krimoj estas forpuŝita via patrino. 2 Kial neniu estis, kiam Mi venis? kial neniu respondis, kiam Mi vokis? ĉu Mia mano fariĝis tro mallonga, por liberigi? kaj ĉu ne ekzistas en Mi forto, por savi? Jen per Mia severa
 
 vorto Mi sekigas maron, Mi faras el riveroj dezerton; iliaj fiŝoj putras pro senakveco kaj mortas de soifo. 3 Mi vestas la ĉielon per
 
@@ -2553,13 +2392,9 @@ vojo por transiro de la liberigitoj? 11 Kaj la elaĉetitoj de la Eternulo reveno
 
 ĝemado.
 
-12 Mi, Mi mem estas via konsolanto. Kiu vi estas, ke vi timas homon morteman, kaj homidon, kiu estas egala al herbo; 13 kaj vi for-
+12 Mi, Mi mem estas via konsolanto. Kiu vi estas, ke vi timas homon morteman, kaj homidon, kiu estas egala al herbo; 13 kaj vi forgesis la Eternulon, vian Kreinton, kiu etendis la ĉielon kaj fondis la teron; kaj konstante, ĉiutage, vi timas la furiozon de la premanto,
 
-gesis la Eternulon, vian Kreinton, kiu etendis la ĉielon kaj fondis la teron; kaj konstante, ĉiutage, vi timas la furiozon de la premanto,
-
-kiu celas ekstermi? Sed kie estas la furiozo de la premanto? 14 Baldaŭ la kaptito estos liberigita, ke li ne mortu en la kavo kaj ne man-
-
-ku al li pano. 15 Mi estas la Eternulo, via Dio, kiu kvietigas la maron, kiam bruas ĝiaj ondoj, kaj kies nomo estas Eternulo Cebaot. 16 Mi
+kiu celas ekstermi? Sed kie estas la furiozo de la premanto? 14 Baldaŭ la kaptito estos liberigita, ke li ne mortu en la kavo kaj ne manku al li pano. 15 Mi estas la Eternulo, via Dio, kiu kvietigas la maron, kiam bruas ĝiaj ondoj, kaj kies nomo estas Eternulo Cebaot. 16 Mi
 
 metis Miajn vortojn en vian buŝon kaj kovris vin per la ombro de
 
@@ -2602,15 +2437,11 @@ leviĝu, sidiĝu, ho Jerusalem; disigu la ligilojn de via kolo, ho kaptita filin
 
 arĝento vi estos elaĉetita. 4 ĉar tiele diras la Sinjoro, la Eternulo: En Egiptujon iam iris Mia popolo, por loĝi tie kelktempe, kaj la Asiriano pro nenio ĝin premis; 5 kion do Mi nun ĉi tie devas fari, diras
 
-la Eternulo, kiam Mia popolo estas prenita pro nenio? ĝiaj regantoj triumfe krias, diras la Eternulo, kaj konstante, ĉiutage, Mia no-
-
-mo estas insultata. 6 Tial Mia popolo ekkonos Mian nomon; tial ĝi
+la Eternulo, kiam Mia popolo estas prenita pro nenio? ĝiaj regantoj triumfe krias, diras la Eternulo, kaj konstante, ĉiutage, Mia nomo estas insultata. 6 Tial Mia popolo ekkonos Mian nomon; tial ĝi
 
 ekscios en tiu tago, ke Mi estas Tiu sama, kiu diras: Jen Mi estas.
 
-7 Kiel ĉarmaj estas sur la montoj la piedoj de anoncanto, kiu proklamas pacon, anoncas bonon, sciigas pri helpo, diras al Cion: Re-
-
-ĝas via Dio! 8 Jen eksonis la voĉo de viaj gardostarantoj; ili levas la voĉon kaj kune ĝojkrias, ĉar per siaj propraj okuloj ili vidas, kiel la Eternulo revenas al Cion. 9 Triumfu, ĝojkriu kune, ho ruinoj de Jerusalem; ĉar la Eternulo konsolis Sian popolon, liberigis Jerusalemon. 10 La Eternulo malkovris Sian sanktan brakon antaŭ la oku-
+7 Kiel ĉarmaj estas sur la montoj la piedoj de anoncanto, kiu proklamas pacon, anoncas bonon, sciigas pri helpo, diras al Cion: Reĝas via Dio! 8 Jen eksonis la voĉo de viaj gardostarantoj; ili levas la voĉon kaj kune ĝojkrias, ĉar per siaj propraj okuloj ili vidas, kiel la Eternulo revenas al Cion. 9 Triumfu, ĝojkriu kune, ho ruinoj de Jerusalem; ĉar la Eternulo konsolis Sian popolon, liberigis Jerusalemon. 10 La Eternulo malkovris Sian sanktan brakon antaŭ la oku-
 
 loj de ĉiuj nacioj; kaj ĉiuj finoj de la tero vidas la helpon de nia Dio.
 
@@ -2690,9 +2521,7 @@ eksplodo de kolero Mi forturnis de vi Mian vizaĝon por momento,
 
 sed per eterna favorkoreco Mi vmpatis, diras via Liberiginto,
 
-la Eternulo. 9 ĉar tio estas por Mi kiel la akvo de Noa; kiel Mi ĵuris, ke Mi ne plu venigos la akvon de Noa sur la teron, tiel Mi ĵu-
-
-ris, ke Mi ne koleros vin nek insultos vin. 10 ĉar montoj forŝoviĝos
+la Eternulo. 9 ĉar tio estas por Mi kiel la akvo de Noa; kiel Mi ĵuris, ke Mi ne plu venigos la akvon de Noa sur la teron, tiel Mi ĵuris, ke Mi ne koleros vin nek insultos vin. 10 ĉar montoj forŝoviĝos
 
 kaj altaĵoj ŝanceliĝos; sed Mia favorkoreco ne foriĝos de vi, kaj la interligo de Mia paco ne ŝanceliĝos, diras la Eternulo, via Kompatanto.
 
@@ -2751,9 +2580,7 @@ elkreskos cipreso, anstataŭ urtiko elkreskos mirto; kaj tio estos gloro por la 
 
 venos Mia savo kaj malkaŝiĝos Mia vero. 2 Feliĉa estas la homo, kiu
 
-tion faras, kaj la homido, kiu sin tenas je tio, kaj observas sabaton, por ne malsanktigi ĝin, kaj gardas sian manon, por fari nenian malbonon. 3 La fremdulo, kiu aliĝis al la Eternulo, ne diru: La Eternulo elapartigos min de Sia popolo; kaj la eŭnuko ne diru: Jen mi es-
-
-tas arbo velkinta. 4 ĉar tiele diras la Eternulo pri la eŭnukoj, kiuj observas Miajn sabatojn, elektas tion, kio plaĉas al Mi, kaj tenas sin
+tion faras, kaj la homido, kiu sin tenas je tio, kaj observas sabaton, por ne malsanktigi ĝin, kaj gardas sian manon, por fari nenian malbonon. 3 La fremdulo, kiu aliĝis al la Eternulo, ne diru: La Eternulo elapartigos min de Sia popolo; kaj la eŭnuko ne diru: Jen mi estas arbo velkinta. 4 ĉar tiele diras la Eternulo pri la eŭnukoj, kiuj observas Miajn sabatojn, elektas tion, kio plaĉas al Mi, kaj tenas sin
 
 
 je Mia interligo: 5 Al ili Mi donos en Mia domo kaj inter Miaj muroj
@@ -2762,17 +2589,13 @@ lokon kaj nomon pli bonan ol al filoj kaj filinoj; Mi donos al ili nomon eternan
 
 la Eternulo, por servi al Li kaj ami la nomon de la Eternulo, por estis Liaj sklavoj, ĉiujn, kiuj observas sabaton, por ne malsanktigi ĝin, kaj kiuj tenas sin je Mia interligo, 7 Mi venigos sur Mian sanktan monton kaj ĝojigos en Mia preĝejo; iliaj bruloferoj kaj buĉoferoj estos
 
-favore akceptataj sur Mia altaro; ĉar Mia domo estos nomata preĝejo por ĉiuj popoloj. 8 La Sinjoro, la Eternulo, kiu kolektas la dis-
-
-pelitojn de Izrael, diras: Al liaj kolektitoj Mi kolektos ankoraŭ pli.
+favore akceptataj sur Mia altaro; ĉar Mia domo estos nomata preĝejo por ĉiuj popoloj. 8 La Sinjoro, la Eternulo, kiu kolektas la dispelitojn de Izrael, diras: Al liaj kolektitoj Mi kolektos ankoraŭ pli.
 
 9 Venu por manĝi, ho ĉiuj bestoj kampaj, ĉiuj bestoj arbaraj.
 
 Liaj gardistoj ĉiuj estas blindaj, senkomprenaj; ili ĉiuj estas hundoj mutaj, kiuj ne povas boji, dormemaj, kuŝemaj, amantaj dormeti.
 
-Tamen ili estas hundoj avidaj, kiuj ne povas satiĝi; kaj ili estas paŝtistoj, kiuj nenion komprenas; ĉiu iras sian vojon, ĉiu siaflanke ser-
-
-ĉas sian profiton, dirante: 12 Venu, mi prenos vinon, kaj ni trinku
+Tamen ili estas hundoj avidaj, kiuj ne povas satiĝi; kaj ili estas paŝtistoj, kiuj nenion komprenas; ĉiu iras sian vojon, ĉiu siaflanke serĉas sian profiton, dirante: 12 Venu, mi prenos vinon, kaj ni trinku
 
 ebriigaĵon; kaj kiel estas hodiaŭ, tiel estos morgaŭ, multe kaj ankoraŭ multe pli.
 
@@ -2828,9 +2651,7 @@ ekzistas paco por la malpiuloj, diras mia Dio.
 
 1 Kriu per la tuta gorĝo, ne detenu vin, laŭtigu vian voĉon simile al
 
-fanfaro, kaj eldiru al Mia popolo ĝian krimon kaj al la domo de Jakob ĝiajn pekojn. 2 Min ili ĉiutage serĉas, kaj ili deziras ekkoni Mi-
-
-ajn vojojn; kiel popolo, kiu faras bonon kaj ne forlasis la leĝon de
+fanfaro, kaj eldiru al Mia popolo ĝian krimon kaj al la domo de Jakob ĝiajn pekojn. 2 Min ili ĉiutage serĉas, kaj ili deziras ekkoni Miajn vojojn; kiel popolo, kiu faras bonon kaj ne forlasis la leĝon de
 
 sia Dio, ili postulas de Mi justan juĝon, deziras proksimecon de Dio:
 
@@ -2848,9 +2669,7 @@ nomas fasto kaj tago plaĉanta al la Eternulo? 6 Ja nur tio estas fasto, kiu pla
 
 7 se vi derompos vian panon por malsatulo kaj senhejmajn malriĉulojn enkondukos en vian domon; se, vidante nudulon, vi lin vestos,
 
-kaj antaŭ viaj samkarnuloj vi vin ne kaŝos. 8 Tiam via lumo ekbrilos kiel matenruĝo, kaj via saniĝo rapide progresos; via virto iros an-taŭ vi; la gloro de la Eternulo gardos vin malantaŭe. 9 Tiam vi vo-
-
-kos, kaj la Eternulo respondos; vi krios, kaj Li diros: Jen Mi estas!
+kaj antaŭ viaj samkarnuloj vi vin ne kaŝos. 8 Tiam via lumo ekbrilos kiel matenruĝo, kaj via saniĝo rapide progresos; via virto iros an-taŭ vi; la gloro de la Eternulo gardos vin malantaŭe. 9 Tiam vi vokos, kaj la Eternulo respondos; vi krios, kaj Li diros: Jen Mi estas!
 
 Se vi forigos el inter vi premadon, montradon per fingro, kaj paroladon malbonan, 10 kaj malfermos antaŭ malsatulo vian koron, kaj
 
@@ -2861,9 +2680,7 @@ krepusko estos kiel tagmezo; 11 kaj la Eternulo kondukos vin ĉiam
 
 kaj satigos vian animon en tempo de senpluveco, kaj Li fortikigos
 
-viajn ostojn; kaj vi estas kiel ĝardeno akvumata, kaj kiel akva fonto, kies akvo ne mankas. 12 Kaj oni rekonstruos ĉe vi la antikvajn ru-
-
-inojn; la fundamentojn de antaŭ multaj generacioj vi restarigos; kaj
+viajn ostojn; kaj vi estas kiel ĝardeno akvumata, kaj kiel akva fonto, kies akvo ne mankas. 12 Kaj oni rekonstruos ĉe vi la antikvajn ruinojn; la fundamentojn de antaŭ multaj generacioj vi restarigos; kaj
 
 oni nomos vin riparanto de breĉoj, reboniganto de vojoj por loĝado.
 
@@ -2902,9 +2719,7 @@ faletas kiel en krepusko, en mallumo kiel mortintoj. 11 Ni ĉiuj blekegas kiel u
 
 ĝi forestas; savon, sed ĝi estas malproksime de ni. 12 ĉar multiĝis
 
-niaj krimoj antaŭ Vi, kaj niaj pekoj atestas kontraŭ ni; ĉar niaj krimoj estas kun ni, kaj niajn pekojn ni konas. 13 Ni krimis kaj men-
-
-sogis kontraŭ la Eternulo, kaj ni forturnis nin de nia Dio; ni parolis pri rabado kaj malbonagado, ni preparis kaj eligis el la koro vor-
+niaj krimoj antaŭ Vi, kaj niaj pekoj atestas kontraŭ ni; ĉar niaj krimoj estas kun ni, kaj niajn pekojn ni konas. 13 Ni krimis kaj mensogis kontraŭ la Eternulo, kaj ni forturnis nin de nia Dio; ni parolis pri rabado kaj malbonagado, ni preparis kaj eligis el la koro vor-
 
 tojn mensogajn. 14 Kaj forturniĝis malantaŭen la justeco, kaj la virto staras malproksime; ĉar la vero faletis sur la strato, kaj la ĝusteco
 
@@ -2922,9 +2737,7 @@ malamiko venos kiel rivero, pelata de la spirado de la Eternulo.
 
 Kaj venos Liberiganto por Cion, kaj por tiuj el Jakob, kiuj retiriĝis
 
-de malbonagoj, diras la Eternulo. 21 Kaj Mi faras kun ili jenan interligon, diras la Eternulo: Mia spirito, kiu estas sur vi, kaj Miaj vor-
-
-toj, kiujn Mi metis en vian buŝon, ne foriĝos de via buŝo nek de la
+de malbonagoj, diras la Eternulo. 21 Kaj Mi faras kun ili jenan interligon, diras la Eternulo: Mia spirito, kiu estas sur vi, kaj Miaj vortoj, kiujn Mi metis en vian buŝon, ne foriĝos de via buŝo nek de la
 
 buŝo de viaj infanoj nek de la buŝo de via plua idaro, de nun ĝis
 
@@ -3038,9 +2851,7 @@ manĝos, kaj laŭdos la Eternulon; kaj ĝiaj kolektantoj ĝin trs en
 
 la korto de Mia sanktejo.
 
-10 Pasu, pasu tra la pordegoj, pretigu vojon por la popolo; ebenigu, ebenigu la vojon, liberigu ĝin de ŝtonoj; levu standardon su-
-
-per la popoloj. 11 Jen la Eternulo aŭdigas ĝis la fino de la tero: Diru al la filino de Cion: Jen venas via Savanto; jen Lia rekompenco estas kun Li, kaj Lia repago antaŭ Li. 12 Kaj oni nomos ilin la sankta
+10 Pasu, pasu tra la pordegoj, pretigu vojon por la popolo; ebenigu, ebenigu la vojon, liberigu ĝin de ŝtonoj; levu standardon super la popoloj. 11 Jen la Eternulo aŭdigas ĝis la fino de la tero: Diru al la filino de Cion: Jen venas via Savanto; jen Lia rekompenco estas kun Li, kaj Lia repago antaŭ Li. 12 Kaj oni nomos ilin la sankta
 
 popolo, la liberigitoj de la Eternulo; kaj vin oni nomos urbo multevizitata kaj ne forlasata.
 
@@ -3165,9 +2976,7 @@ faris malbonon antaŭ Miaj okuloj, kaj elektis tion, kio ne plaĉis al
 
 Mi.
 
-13 Tial tiele diras la Sinjoro, la Eternulo: Jen Miaj servantoj manĝos, kaj vi malsatos; Miaj servantoj trs, kaj vi soifos; Miaj ser-
-
-vantoj ĝojos, kaj vi hontos; 14 Miaj servantoj kantos pro kora gajeco, kaj vi krios pro kora doloro kaj ploros pro aflikto de spirito. 15 Kaj 1416
+13 Tial tiele diras la Sinjoro, la Eternulo: Jen Miaj servantoj manĝos, kaj vi malsatos; Miaj servantoj trs, kaj vi soifos; Miaj servantoj ĝojos, kaj vi hontos; 14 Miaj servantoj kantos pro kora gajeco, kaj vi krios pro kora doloro kaj ploros pro aflikto de spirito. 15 Kaj 1416
 
 
 vi donos vian nomon al Miaj elektitoj por malbeno, kaj la Sinjoro,
@@ -3186,9 +2995,7 @@ nek voĉon de plendo. 20 Ne plu estos tie infano aŭ maljunulo, kiu
 
 ne atingus la plenecon de siaj tagoj; ĉar junulo mortos en la aĝo de
 
-cent jaroj, kaj pekulo estos malbenata per aĝo centjara. 21 Ili konstruos domojn kaj loĝos en ili; ili plantos vinberĝardenojn kaj man-
-
-ĝos iliajn fruktojn. 22 Ili ne konstruos, ke alia loĝu; ili ne plantos, ke alia manĝu; ĉar kiel la tagoj de arbo estas la tagoj de Mia popolo,
+cent jaroj, kaj pekulo estos malbenata per aĝo centjara. 21 Ili konstruos domojn kaj loĝos en ili; ili plantos vinberĝardenojn kaj manĝos iliajn fruktojn. 22 Ili ne konstruos, ke alia loĝu; ili ne plantos, ke alia manĝu; ĉar kiel la tagoj de arbo estas la tagoj de Mia popolo,
 
 kaj Miaj elektitoj eluzos la produktojn de siaj manoj ĝis plena malnoviĝo. 23 Ili ne laboros vane kaj ne naskos por pereo; ĉar ili estos
 
@@ -3237,9 +3044,7 @@ diras via Dio.
 
 10 oju kun Jerusalem kaj estu gajaj pri ĝi ĉiuj ĝiaj amantoj; forte ĝoju pri ĝi ĉiuj, kiuj ploris pri ĝi. 11 Suĉu kaj satiĝu el la brusto de
 
-ĝiaj konsoloj; suĉu kaj ĝuu la abundon de ĝia gloro. 12 ĉar tiele diras la Eternulo: Jen Mi fluigos sur ĝin pacon kiel riveron, kaj la ri-
-
-ĉaĵon de la popoloj kiel disverŝiĝintan torenton, por ke vi suĉu; sur
+ĝiaj konsoloj; suĉu kaj ĝuu la abundon de ĝia gloro. 12 ĉar tiele diras la Eternulo: Jen Mi fluigos sur ĝin pacon kiel riveron, kaj la riĉaĵon de la popoloj kiel disverŝiĝintan torenton, por ke vi suĉu; sur
 
 la brakoj vi estos portataj, kaj sur la genuoj vi estos dorlotataj. 13 Kiel homon, kiun konsolas lia patrino, tiel Mi vnsolos; kaj en Jerusalem vi estos konsolataj. 14 Kaj vi vidos, kaj ĝojos via koro, kaj viaj 1418
 
@@ -3248,17 +3053,11 @@ ostoj vigliĝos kiel freŝa verdaĵo; kaj la mano de la Eternulo fariĝos
 
 konata al Liaj servantoj, kaj Lia kolero al Liaj malamikoj. 15 ĉar jen la Eternulo venos en fajro, kaj Lia ĉaro estos kiel ventego, por elverŝi en ardo Sian koleron kaj en flama fajro Sian indignon. 16 ĉar
 
-per fajro kaj glavo la Eternulo faros juĝon super ĉiu karno; kaj multaj estos la frapitoj de la Eternulo. 17 Tiuj, kiuj sanktigas kaj purigas sin por la ĝardenoj, starante post unu en la mezo, kiuj manĝas viandon de porko kaj abomenindaĵon kaj musojn, ĉiuj kune estos ek-
+per fajro kaj glavo la Eternulo faros juĝon super ĉiu karno; kaj multaj estos la frapitoj de la Eternulo. 17 Tiuj, kiuj sanktigas kaj purigas sin por la ĝardenoj, starante post unu en la mezo, kiuj manĝas viandon de porko kaj abomenindaĵon kaj musojn, ĉiuj kune estos ekstermitaj, diras la Eternulo. 18 Kaj por Mi, pro iliaj faroj kaj intencoj, venis la tempo kolekti ĉiujn popolojn kaj gentojn, por ke ili
 
-stermitaj, diras la Eternulo. 18 Kaj por Mi, pro iliaj faroj kaj intencoj, venis la tempo kolekti ĉiujn popolojn kaj gentojn, por ke ili
+venu kaj vidu Mian gloron. 19 Kaj Mi faros sur ili signon, kaj la saviĝintojn el ili Mi sendos al la popoloj Tarŝiŝ, Pul, kaj Lud, al la streĉantoj de pafarkoj, al Tubal kaj Javan, sur la malproksimajn insulojn, kiuj ne aŭdis la famon pri Mi kaj ne vidis Mian gloron; kaj ili
 
-venu kaj vidu Mian gloron. 19 Kaj Mi faros sur ili signon, kaj la saviĝintojn el ili Mi sendos al la popoloj Tarŝiŝ, Pul, kaj Lud, al la stre-
-
-ĉantoj de pafarkoj, al Tubal kaj Javan, sur la malproksimajn insulojn, kiuj ne aŭdis la famon pri Mi kaj ne vidis Mian gloron; kaj ili
-
-proklamos Mian gloron inter la popoloj. 20 Kaj ili venigos ĉiujn viajn fratojn el inter ĉiuj popoloj kiel donacon al la Eternulo, sur ĉe-
-
-valoj kaj ĉaroj, en veturiloj, kaj sur muloj kaj kameloj, sur Mian
+proklamos Mian gloron inter la popoloj. 20 Kaj ili venigos ĉiujn viajn fratojn el inter ĉiuj popoloj kiel donacon al la Eternulo, sur ĉevaloj kaj ĉaroj, en veturiloj, kaj sur muloj kaj kameloj, sur Mian
 
 sanktan monton en Jerusalemon, diras la Eternulo, simile al tio, kiel
 
@@ -3299,9 +3098,7 @@ rompi, pereigi, kaj detrui, por konstrui kaj planti.
 
 Jeremia? Kaj mi diris: Mi vidas bastonon maldormantan. 12 Kaj la
 
-Eternulo diris al mi: Vi vidis bone; ĉar Mi maldormos pri Mia vorto, por plenumi ĝin. 13 Kaj duafoje aperis al mi la vorto de la Eter-
-
-nulo, dirante: Kion vi vidas? Kaj mi diris: Mi vidas flame bolantan
+Eternulo diris al mi: Vi vidis bone; ĉar Mi maldormos pri Mia vorto, por plenumi ĝin. 13 Kaj duafoje aperis al mi la vorto de la Eternulo, dirante: Kion vi vidas? Kaj mi diris: Mi vidas flame bolantan
 
 
 poton, kaj ĝi rigardas de norde. 14 Kaj la Eternulo diris al mi: De
@@ -3318,9 +3115,7 @@ forlasis Min kaj incensis al aliaj dioj kaj adorkliniĝis antaŭ la fari-taĵo d
 
 ili ĉion, kion Mi ordonas al vi; ne tremu antaŭ ili, por ke Mi ne tremigu vin antaŭ ili. 18 Jen Mi faras vin hodiaŭ fortikigita urbo, fera
 
-kolono, kaj kupraj muroj en la tuta lando, kontraŭ la reĝoj de Judujo, kontraŭ ĝiaj princoj, kontraŭ ĝiaj pastroj, kaj kontraŭ la popo-
-
-lo de la lando. 19 Ili batalos kontraŭ vi, sed ne venkos vin; ĉar Mi estas kun vi, diras la Eternulo, por savi vin.
+kolono, kaj kupraj muroj en la tuta lando, kontraŭ la reĝoj de Judujo, kontraŭ ĝiaj princoj, kontraŭ ĝiaj pastroj, kaj kontraŭ la popolo de la lando. 19 Ili batalos kontraŭ vi, sed ne venkos vin; ĉar Mi estas kun vi, diras la Eternulo, por savi vin.
 
 ĉapitro
 
@@ -3330,9 +3125,7 @@ sanktaĵo de la Eternulo, Lia unua frukto; ĉiuj, kiuj manĝis ĝin, estis konda
 
 4 Aŭskultu la vorton de la Eternulo, ho domo de Jakob kaj ĉiuj
 
-familioj de la domo de Izrael. 5 Tiele diras la Eternulo: Kian maljustaĵon viaj patroj trovis en Mi, ke ili malproksimiĝis de Mi kaj sek-
-
-vis vantaĵon kaj mem vantiĝis? 6 Kaj ili ne diris: Kie estas la Eternu-lo, kiu elkondukis nin el la Egipta lando, kiu kondukis nin tra dezerto, tra lando de stepoj kaj kavoj, tra lando seka kaj malluma, tra
+familioj de la domo de Izrael. 5 Tiele diras la Eternulo: Kian maljustaĵon viaj patroj trovis en Mi, ke ili malproksimiĝis de Mi kaj sekvis vantaĵon kaj mem vantiĝis? 6 Kaj ili ne diris: Kie estas la Eternu-lo, kiu elkondukis nin el la Egipta lando, kiu kondukis nin tra dezerto, tra lando de stepoj kaj kavoj, tra lando seka kaj malluma, tra
 
 lando, kiun neniu trapasis kaj kie neniu loĝis? 7 Kaj Mi venigis vin
 
@@ -3374,9 +3167,7 @@ kiel do vi ŝanĝiĝis ĉe Mi je vinberbranĉo sovaĝa? 22 Se vi eĉ lavus vin p
 
 makula antaŭ Mi, diras la Sinjoro, la Eternulo. 23 Kiel vi povas diri: Mi ne malpurigis min, mi ne sekvis Baalojn? rigardu vian agadon
 
-en la valo, pripensu, kion vi faris, juna kamelino rapidpieda, petolanta sur sia vojo. 24 Kiu povas reteni sovaĝan azeninon, alkutimi-
-
-ĝintan al la dezerto, kiam ĝi sopiregas de sia volupta celado? ĉiuj,
+en la valo, pripensu, kion vi faris, juna kamelino rapidpieda, petolanta sur sia vojo. 24 Kiu povas reteni sovaĝan azeninon, alkutimiĝintan al la dezerto, kiam ĝi sopiregas de sia volupta celado? ĉiuj,
 
 kiuj ĝin serĉas, ne bezonas laciĝi, en la sama strato ili ĝin trovos.
 
@@ -3390,9 +3181,7 @@ domo de Izrael, ili, iliaj reĝoj, iliaj princoj, iliaj pastroj, kaj iliaj profe
 
 sia malfeliĉo ili diras: Leviĝu, kaj savu nin. 28 Kie do estas viaj dioj, kiujn vi faris al vi? ili leviĝu, se ili povas vin savi en la tempo de via malfeliĉo; ĉar kiom da urboj, tiom da dioj vi havas, ho Jehuda.
 
-29 Kial vi volas disputi kun Mi? vi ĉiuj defalis de Mi, diras la Eternulo. 30 Vane Mi frapis viajn infanojn, ili ne akceptis la moralinstru-on; via glavo ekstermis viajn profetojn, kiel furioza leono. 31 Ho ge-
-
-neracio, atentu la vorton de la Eternulo! ĉu Mi estis por Izrael dezerto aŭ lando malluma? Kial do Mia popolo diras: Ni mem estas
+29 Kial vi volas disputi kun Mi? vi ĉiuj defalis de Mi, diras la Eternulo. 30 Vane Mi frapis viajn infanojn, ili ne akceptis la moralinstru-on; via glavo ekstermis viajn profetojn, kiel furioza leono. 31 Ho generacio, atentu la vorton de la Eternulo! ĉu Mi estis por Izrael dezerto aŭ lando malluma? Kial do Mia popolo diras: Ni mem estas
 
 sinjoroj, ni ne plu iros al Vi? 32 ĉu virgulino forgesas sian ornamon, aŭ fianĉino sian ĉirkaŭligon? sed Mia popolo Min forgesis jam de
 
@@ -3404,9 +3193,7 @@ agoj malbonaj vi ja alkutimiĝis. 34 Eĉ sur viaj baskoj oni trovas sang-on de m
 
 ĉapitro
 
-1 Oni diras: Se viro forigas sian edzinon, kaj ŝi foriras de li kaj edziniĝas kun alia viro, ĉu li tiam povas reveni al ŝi denove? ĉu ne malpuriĝus per tio tiu lando? Kaj vi malĉastis kun multaj amantoj; ta-
-
-men revenu al Mi, diras la Eternulo. 2 Levu viajn okulojn al la altaĵoj, kaj rigardu; kie vi ne adultis? ĉe la vojoj vi sidis por ili, kiel Arabo en la dezerto, kaj vi malpurigis la landon per via malĉastado kaj malbonagoj. 3 Pro tio estas retenitaj la pluvoj, kaj la printem-pa pluvo ne aperis; sed vi havas frunton de malĉastistino, vi ne plu
+1 Oni diras: Se viro forigas sian edzinon, kaj ŝi foriras de li kaj edziniĝas kun alia viro, ĉu li tiam povas reveni al ŝi denove? ĉu ne malpuriĝus per tio tiu lando? Kaj vi malĉastis kun multaj amantoj; tamen revenu al Mi, diras la Eternulo. 2 Levu viajn okulojn al la altaĵoj, kaj rigardu; kie vi ne adultis? ĉe la vojoj vi sidis por ili, kiel Arabo en la dezerto, kaj vi malpurigis la landon per via malĉastado kaj malbonagoj. 3 Pro tio estas retenitaj la pluvoj, kaj la printem-pa pluvo ne aperis; sed vi havas frunton de malĉastistino, vi ne plu
 
 volas honti. 4 Tamen vi kriis al Mi: Mia patro, Vi, gvidinto de mia
 
@@ -3414,18 +3201,14 @@ juneco! 5 ĉu Vi koleros eterne kaj konservos la koleron por ĉiam?
 
 Tiel vi parolas, kaj tamen vi faras malbonon kaj kontraŭstaras.
 
-6 La Eternulo diris al mi en la tempo de la reĝo Joŝija: ĉu vi vidis, kion faris la defalinta Izrael? ŝi iris sur ĉiun altan monton kaj sub ĉiun verdan arbon kaj tie malĉastis. 7 Kaj post kiam ŝi faris ĉion ĉi tion, Mi diris: Revenu al Mi; sed ŝi ne revenis. Kaj tion vidis ŝia perfidema fratino Judujo. 8 Mi vidis ĉiujn adultaĵojn de la defalinta Izrael, kaj Mi forpelis ŝin kaj donis al ŝi eksedzigan leteron; tamen ne ektimis ŝia perfidema fratino Judujo, sed ŝi iris kaj ankaŭ mal-
-
-ĉastis. 9 Kaj de la bruo de ŝia malĉastado malpuriĝis la lando, kaj ŝi adultis kun ŝtono kaj kun ligno. 10 Kaj malgraŭ ĉio ŝia perfidema fratino Judujo revenis al Mi ne per sia tuta koro, sed nur hipokrite, diras la Eternulo. 11 Kaj la Eternulo diris al mi: La defalinta Izrael estas piulino en komparo kun la perfidema Judujo. 12 Iru, kaj pro-
+6 La Eternulo diris al mi en la tempo de la reĝo Joŝija: ĉu vi vidis, kion faris la defalinta Izrael? ŝi iris sur ĉiun altan monton kaj sub ĉiun verdan arbon kaj tie malĉastis. 7 Kaj post kiam ŝi faris ĉion ĉi tion, Mi diris: Revenu al Mi; sed ŝi ne revenis. Kaj tion vidis ŝia perfidema fratino Judujo. 8 Mi vidis ĉiujn adultaĵojn de la defalinta Izrael, kaj Mi forpelis ŝin kaj donis al ŝi eksedzigan leteron; tamen ne ektimis ŝia perfidema fratino Judujo, sed ŝi iris kaj ankaŭ malĉastis. 9 Kaj de la bruo de ŝia malĉastado malpuriĝis la lando, kaj ŝi adultis kun ŝtono kaj kun ligno. 10 Kaj malgraŭ ĉio ŝia perfidema fratino Judujo revenis al Mi ne per sia tuta koro, sed nur hipokrite, diras la Eternulo. 11 Kaj la Eternulo diris al mi: La defalinta Izrael estas piulino en komparo kun la perfidema Judujo. 12 Iru, kaj pro-
 
 klamu ĉi tiujn vortojn norden, kaj diru: Revenu, defalinta Izrael,
 
 diras la Eternulo; Mi ne forturnos de vi Mian vizaĝon, ĉar Mi estas
 
 
-kompatema, diras la Eternulo, Mi ne koleros eterne. 13 Nur konfesu vian kulpon, ke vi pekis kontraŭ la Eternulo, via Dio, kaj kura-
-
-dis al aliaj sub ĉiun verdan arbon, kaj Mian voĉon vi ne aŭskultis,
+kompatema, diras la Eternulo, Mi ne koleros eterne. 13 Nur konfesu vian kulpon, ke vi pekis kontraŭ la Eternulo, via Dio, kaj kuradis al aliaj sub ĉiun verdan arbon, kaj Mian voĉon vi ne aŭskultis,
 
 diras la Eternulo. 14 Revenu, defalintaj infanoj, diras la Eternulo, ĉar Mi estas via sinjoro, kaj Mi prenos vin po unu el urbo kaj po du el
 
@@ -3480,13 +3263,9 @@ Plugu al vi novan plugokampon, kaj ne semu inter dornaĵo. 4 Cirkumcidu vin al l
 
 viroj de Judujo kaj loĝantoj de Jerusalem, por ke Mia kolero ne eliru
 
-kiel fajro kaj ne brulu pro viaj malbonagoj tiel, ke neniu ĝin estingos. 5 Proklamu en Judujo, aŭdigu en Jerusalem, prediku kaj trum-
+kiel fajro kaj ne brulu pro viaj malbonagoj tiel, ke neniu ĝin estingos. 5 Proklamu en Judujo, aŭdigu en Jerusalem, prediku kaj trumpetu en la lando; voku per plena voĉo, kaj diru: Kolektiĝu, kaj ni iru en la fortikigitajn urbojn. 6 Levu standardon en Cion, kuru, ne haltu; ĉar malfeliĉon Mi venigas de nordo kaj grandan pereon. 7 Leono
 
-petu en la lando; voku per plena voĉo, kaj diru: Kolektiĝu, kaj ni iru en la fortikigitajn urbojn. 6 Levu standardon en Cion, kuru, ne haltu; ĉar malfeliĉon Mi venigas de nordo kaj grandan pereon. 7 Leono
-
-leviĝas el sia densejo, kaj pereiganto de popoloj elmoviĝas kaj eliras el sia loko, por fari vian landon dezerto; viaj urboj estos detru-
-
-itaj, kaj neniu loĝos en ili. 8 Pro tio zonu vin per sakaĵo, ploru kaj
+leviĝas el sia densejo, kaj pereiganto de popoloj elmoviĝas kaj eliras el sia loko, por fari vian landon dezerto; viaj urboj estos detruitaj, kaj neniu loĝos en ili. 8 Pro tio zonu vin per sakaĵo, ploru kaj
 
 ĝemu, ĉar la flama kolero de la Eternulo ne foriĝas de ni. 9 En tiu
 
@@ -3517,9 +3296,7 @@ estas maldolĉa, ĉar ĝi penetris ĝis via koro.
 
 ne povas silenti; ĉar vi, mia animo, aŭdis sonon de korno, trumpetadon de batalo. 20 Estas proklamata malfeliĉo post malfeliĉo, ĉar
 
-la tuta lando estas ruinigata, subite estas detruataj miaj domoj, momente miaj tendoj. 21 Kiel longe ankoraŭ mi vidos standardon, aŭ-
-
-dos sonadon de korno? 22 ĉar Mia popolo estas freneza, Min ili ne
+la tuta lando estas ruinigata, subite estas detruataj miaj domoj, momente miaj tendoj. 21 Kiel longe ankoraŭ mi vidos standardon, aŭdos sonadon de korno? 22 ĉar Mia popolo estas freneza, Min ili ne
 
 rekonas; ili estas malsaĝaj infanoj, ili ne komprenas; saĝaj ili estas por fari malbonon, sed fari bonon ili ne povoscias.
 
@@ -3541,10 +3318,7 @@ en densajn arbarojn, grimpas sur rokojn; ĉiuj urboj malpleniĝis, kaj
 
 neniu en ili loĝas. 30 Kaj vi, dezertigita, kion vi faros? Eĉ se vi metos sur vin purpuron, se vi ornamos vin per oraj ornamoj, se vi ruĝe
 
-kolorigos vian vizaĝon, vi ornamos vin vane: viaj amantoj vin malestimos, ili volos vin mortigi. 31 ĉar Mi aŭdas krion, kiel de naskan-
-
-
-tino, ĝemegadon kiel de virino naskanta la unuan infanon, krion de
+kolorigos vian vizaĝon, vi ornamos vin vane: viaj amantoj vin malestimos, ili volos vin mortigi. 31 ĉar Mi aŭdas krion, kiel de naskantino, ĝemegadon kiel de virino naskanta la unuan infanon, krion de
 
 la filino de Cion; ŝi ĝemas, kaj etendas siajn manojn: Ho ve al mi!
 
@@ -3601,18 +3375,14 @@ skuiĝas, ĝi nenion povas fari; kiom ajn bruas ĝiaj ondoj, ili ne povas ĝin t
 
 neobeeman, ili defalis kaj foriris. 24 Kaj ili ne diris en sia koro: Ni timu la Eternulon, nian Dion, kiu donas al ni pluvon frusezonan kaj
 
-malfrusezonan en ĝia tempo, kiu gardas por ni la semajnojn, destinitajn por la rikolto. 25 Viaj malbonagoj tion forklinis, kaj viaj pe-
-
-koj forigis de vi la bonon. 26 ĉar inter Mia popolo troviĝas malvirtuloj, kiuj faras insidojn, starigas pereigajn kaptilojn, kaptas la homojn. 27 Kiel birdejo estas plena de birdoj, tiel iliaj domoj estas ple-1429
+malfrusezonan en ĝia tempo, kiu gardas por ni la semajnojn, destinitajn por la rikolto. 25 Viaj malbonagoj tion forklinis, kaj viaj pekoj forigis de vi la bonon. 26 ĉar inter Mia popolo troviĝas malvirtuloj, kiuj faras insidojn, starigas pereigajn kaptilojn, kaptas la homojn. 27 Kiel birdejo estas plena de birdoj, tiel iliaj domoj estas ple-1429
 
 
 naj de trompakiraĵoj; tial ili fariĝis grandaj kaj riĉaj. 28 Ili fariĝis grasaj, ili fariĝis dikaj; ili faris malbonajn agojn; juĝon ili ne faras, juĝon pri orfo, sed ili ĝuas la vivon; justecon al malriĉuloj ili ne faras. 29 ĉu Mi povas lasi tion sen puno? diras la Eternulo; ĉu al tia popolo Mia
 
 animo ne venĝos?
 
-30 Io konsterna kaj terura fariĝis en la lando: 31 la profetoj profetas malveraĵon, kaj la pastroj regas per ili; kaj al mia popolo tio pla-
-
-ĉas. Kaj kion vi faros en la estonteco?
+30 Io konsterna kaj terura fariĝis en la lando: 31 la profetoj profetas malveraĵon, kaj la pastroj regas per ili; kaj al mia popolo tio plaĉas. Kaj kion vi faros en la estonteco?
 
 ĉapitro
 
@@ -3628,9 +3398,7 @@ kaj ni detruu ŝiajn palacojn. 6 ĉar tiele diras la Eternulo Cebaot:
 
 Haku ŝiajn arbojn kaj aranĝu remparon ĉirkaŭ Jerusalem; ĉi tiun
 
-urbon oni devas puni, ĝi estas tute plena de malbonagoj. 7 Kiel fonto elfluigas sian akvon, tiel ĝi elfluigas el si malbonon; nur perfor-
-
-teco kaj rabado estas aŭdataj en ĝi, antaŭ Mi estas ĉiam turmentado
+urbon oni devas puni, ĝi estas tute plena de malbonagoj. 7 Kiel fonto elfluigas sian akvon, tiel ĝi elfluigas el si malbonon; nur perforteco kaj rabado estas aŭdataj en ĝi, antaŭ Mi estas ĉiam turmentado
 
 kaj batado. 8 Prudentiĝu, ho Jerusalem, por ke ne foriĝu de vi Mia
 
@@ -3658,9 +3426,7 @@ bona stato. 15 ĉu ili hontas, ke ili faras abomenindaĵon? ili tute ne
 
 hontas, ili eĉ ne povoscias ruĝiĝi; tial ili falos inter la falantoj, ili renversiĝos, kiam Mi vizitos ilin, diras la Eternulo.
 
-16 Tiele diras la Eternulo: Stariĝu sur la vojoj kaj rigardu, kaj demandu pri la vojoj antikvaj, kia estas la bona vojo, kaj iru laŭ ĝi kaj trovu ripozon por via animo. Sed ili diris: Ni ne iros. 17 Kaj Mi starigis gardistojn super vi, dirante: Atentu la sonadon de la trumpe-
-
-to. Sed ili diris: Ni ne atentos. 18 Tial aŭdu, ho popoloj, kaj sciu, ho komunumoj, kio fariĝas ĉe ili. 19 Aŭskultu, ho tero! jen Mi venigas
+16 Tiele diras la Eternulo: Stariĝu sur la vojoj kaj rigardu, kaj demandu pri la vojoj antikvaj, kia estas la bona vojo, kaj iru laŭ ĝi kaj trovu ripozon por via animo. Sed ili diris: Ni ne iros. 17 Kaj Mi starigis gardistojn super vi, dirante: Atentu la sonadon de la trumpeto. Sed ili diris: Ni ne atentos. 18 Tial aŭdu, ho popoloj, kaj sciu, ho komunumoj, kio fariĝas ĉe ili. 19 Aŭskultu, ho tero! jen Mi venigas
 
 malfeliĉon sur ĉi tiun popolon, frukton de iliaj pensoj; ĉar ili ne
 
@@ -3697,9 +3463,7 @@ vin inter Mia popolo, fortan, ke vi ekkonu kaj esploru ilian vojon.
 
 1 Jen estas la vorto, kiu aperis al Jeremia de la Eternulo: 2 Stariĝu en la pordego de la domo de la Eternulo, kaj tie proklamu ĉi tiun vorton, kaj diru: Aŭskultu la vorton de la Eternulo, ĉiuj Judoj, kiuj venas en ĉi tiun pordegon, por adorkliniĝi al la Eternulo. 3 Tiele diras la Eternulo Cebaot, Dio de Izrael: Plibonigu vian vojon kaj vian
 
-konduton; tiam Mi loĝigos vin sur ĉi tiu loko. 4 Ne fidu la mensogajn vortojn, kiam oni diras al vi: ĉi tie estas la templo de la Eter-
-
-nulo, la templo de la Eternulo, la templo de la Eternulo. 5 Nur se vi
+konduton; tiam Mi loĝigos vin sur ĉi tiu loko. 4 Ne fidu la mensogajn vortojn, kiam oni diras al vi: ĉi tie estas la templo de la Eternulo, la templo de la Eternulo, la templo de la Eternulo. 5 Nur se vi
 
 plibonigos vian vojon kaj vian konduton, se vi agos juste unu rilate la alian, 6 se vi ne premos fremdulon, orfon, kaj vidvinon, se vi
 
@@ -3752,9 +3516,7 @@ moralinstruon; la kredo malaperis kaj estas ekstermita el ilia buŝo.
 
 sur la altaĵoj; ĉar la Eternulo forrifuzis kaj forpuŝis la generacion, kiun Li koleras. 30 ĉar la filoj de Jehuda faras malbonon antaŭ Miaj
 
-okuloj, diras la Eternulo; siajn abomenindaĵojn ili metis en la domon, kiu estas nomata per Mia nomo, por malpurigi ĝin. 31 Ili aran-
-
-ĝis altaĵojn de Tofet en la valo de la filo de Hinom, por bruligi siajn filojn kaj siajn filinojn en fajro, kion Mi ne ordonis kaj kio neniam
+okuloj, diras la Eternulo; siajn abomenindaĵojn ili metis en la domon, kiu estas nomata per Mia nomo, por malpurigi ĝin. 31 Ili aranĝis altaĵojn de Tofet en la valo de la filo de Hinom, por bruligi siajn filojn kaj siajn filinojn en fajro, kion Mi ne ordonis kaj kio neniam
 
 estis en Miaj pensoj. 32 Pro tio jen venos tempo, diras la Eternulo,
 
@@ -3784,9 +3546,7 @@ ili parolas nenion ĝustan; neniu pentas sian malbonecon, dirante:
 
 Kion mi faris? ĉiu fordonis sin al sia kurado, kiel ĉevalo, kiu flugrapide kuras en la batalon. 7 Eĉ cikonio sub la ĉielo scias sian tempon, turto, hirundo, kaj gruo observas la tempon, kiam ili devas veni; sed
 
-Mia popolo ne scias la leĝon de la Eternulo. 8 Kiel vi diras: Ni estas saĝuloj, kaj ni havas antaŭ ni la instruon de la Eternulo? i fari-
-
-ĝis ja mensogaĵo per la mensoga skribilo de la skribistoj. 9 Per honto kovris sin la saĝuloj, konfuziĝis kaj implikigis; jen ili forrifuzis la vorton de la Eternulo, kian do saĝecon ili havas? 10 Tial Mi fordonos iliajn edzinojn al aliuloj, iliajn kampojn al venkintoj; ĉar de malgrandulo ĝis grandulo ili ĉiuj estas profitavidaj, de profeto ĝis pastro ili ĉiuj faras malhonestaĵon. 11 Kaj la vundojn de la filino de Mia
+Mia popolo ne scias la leĝon de la Eternulo. 8 Kiel vi diras: Ni estas saĝuloj, kaj ni havas antaŭ ni la instruon de la Eternulo? i fariĝis ja mensogaĵo per la mensoga skribilo de la skribistoj. 9 Per honto kovris sin la saĝuloj, konfuziĝis kaj implikigis; jen ili forrifuzis la vorton de la Eternulo, kian do saĝecon ili havas? 10 Tial Mi fordonos iliajn edzinojn al aliuloj, iliajn kampojn al venkintoj; ĉar de malgrandulo ĝis grandulo ili ĉiuj estas profitavidaj, de profeto ĝis pastro ili ĉiuj faras malhonestaĵon. 11 Kaj la vundojn de la filino de Mia
 
 popolo ili kuracas per facilanimigo, dirante, ke ĉio estas en bona
 
@@ -3801,9 +3561,7 @@ ni esperis tempon de resaniĝo, sed jen estas teruro. 16 El la regiono de Dan on
 
 iliaj fortaj ĉevaloj tremas la tuta tero; ili iras, kaj ili formanĝos la teron, kaj tion, kio estas sur ĝi, la urbon kaj ĝiajn loĝantojn. 17 ĉar jen Mi sendos sur vin serpentojn, vipurojn, kiujn oni ne povas sorĉligi, kaj ili pikos vin, diras la Eternulo.
 
-18 Mia malĝojo estas super ĉiuj malĝojoj, mia koro en mi doloras. 19 Jen mi aŭdas kriadon de la filino de mia popolo el lando mal-
-
-proksima: ĉu jam ne ekzistas la Eternulo en Cion? ĉu ĝia Reĝo ne
+18 Mia malĝojo estas super ĉiuj malĝojoj, mia koro en mi doloras. 19 Jen mi aŭdas kriadon de la filino de mia popolo el lando malproksima: ĉu jam ne ekzistas la Eternulo en Cion? ĉu ĝia Reĝo ne
 
 estas en ĝi? Sed kial ili kolerigis min per siaj idoloj, per fremdaj vantaĵoj? 20 Pasis la rikolto, finiĝis la somero, sed ni ne ricevis helpon.
 
@@ -3834,9 +3592,7 @@ malbonagado. 6 Vi loĝas meze de malhonesteco; pro malhonesteco ili ne volas kon
 
 ilin; ĉar kiel alie Mi povas agi kun la filino de Mia popolo? 8 Ilia
 
-lango estas vundanta sago, ĝi parolas trompe; per sia buŝo ili afable salutas sian proksimulon, sed en sia koro ili faras insidon kon-
-
-traŭ li. 9 ĉu pro tio Mi povas ne puni ilin? diras la Eternulo; ĉu al
+lango estas vundanta sago, ĝi parolas trompe; per sia buŝo ili afable salutas sian proksimulon, sed en sia koro ili faras insidon kontraŭ li. 9 ĉu pro tio Mi povas ne puni ilin? diras la Eternulo; ĉu al
 
 tia popolo Mia animo ne venĝos?
 
@@ -3877,9 +3633,7 @@ fortulo pri sia forteco, ne fieru riĉulo pri sia riĉeco; 24 sed kiu volas fier
 
 tero; ĉar ĉi tio plaĉas al Mi, diras la Eternulo. 25 Jen venos tagoj,
 
-diras la Eternulo, kiam Mi punvizitos ĉiujn cirkumciditajn kaj necirkumciditajn, 26 Egiptujon, Judujon, Edomon, la Amonidojn, Mo-
-
-abon, kaj ĉiujn, kiuj tondas la harojn sur la tempioj kaj kiuj loĝas en la dezerto; ĉar ĉiuj popoloj havas necirkumciditan prepucion, sed
+diras la Eternulo, kiam Mi punvizitos ĉiujn cirkumciditajn kaj necirkumciditajn, 26 Egiptujon, Judujon, Edomon, la Amonidojn, Moabon, kaj ĉiujn, kiuj tondas la harojn sur la tempioj kaj kiuj loĝas en la dezerto; ĉar ĉiuj popoloj havas necirkumciditan prepucion, sed
 
 la tuta domo de Izrael havas necirkumciditan koron.
 
@@ -3972,9 +3726,7 @@ interligon, kiun Mi faris kun iliaj patroj. 11 Tial tiele diras la Eternulo: Jen
 
 kaj la loĝantoj de Jerusalem iros kaj krios al tiuj dioj, al kiuj ili incensas, sed tiuj ne helpos ilin en la tempo de ilia malfeliĉo. 13 ĉar
 
-kiom da urboj, tiom da dioj vi havas, ho Jehuda; kaj kiom da stratoj estas en Jerusalem, tiom da hontindaj altaroj vi starigis, por in-
-
-censi al Baal. 14 Kaj vi ne preĝu por ĉi tiu popolo kaj ne direktu por ili supren peton kaj preĝon; ĉar Mi ne aŭskultos, kiam ili vokos al
+kiom da urboj, tiom da dioj vi havas, ho Jehuda; kaj kiom da stratoj estas en Jerusalem, tiom da hontindaj altaroj vi starigis, por incensi al Baal. 14 Kaj vi ne preĝu por ĉi tiu popolo kaj ne direktu por ili supren peton kaj preĝon; ĉar Mi ne aŭskultos, kiam ili vokos al
 
 Mi en la tempo de sia malfeliĉo.
 
@@ -3982,9 +3734,7 @@ Mi en la tempo de sia malfeliĉo.
 
 kaj alportas la sanktan viandon, se vi fariĝas ĉiam pli malbona kaj
 
-ankoraŭ ĝojas pri tio? 16 La Eternulo nomis vin verda, bela, fruktoriĉa olivarbo; sed kun granda bruo ekbruligis ĝin fajro, kaj ĝiaj bran-
-
-ĉoj difektiĝis. 17 La Eternulo Cebaot, kiu plantis vin, dekretis por vi malbonon pro la malbono de la domo de Izrael kaj de la domo de
+ankoraŭ ĝojas pri tio? 16 La Eternulo nomis vin verda, bela, fruktoriĉa olivarbo; sed kun granda bruo ekbruligis ĝin fajro, kaj ĝiaj branĉoj difektiĝis. 17 La Eternulo Cebaot, kiu plantis vin, dekretis por vi malbonon pro la malbono de la domo de Izrael kaj de la domo de
 
 Jehuda, kiun ili faris, kolerigante Min per la incensado al Baal.
 
@@ -3994,9 +3744,7 @@ al mi iliajn farojn. 19 Kaj mi, kiel milda ŝafido, kondukata al la buĉo, ne sc
 
 ekstermu la arbon kun ĝiaj fruktoj, ni elhaku ĝin el la tero de la vivo, por ke lia nomo ne plu estu rememorata. 20 Sed Vi, ho Eternulo
 
-Cebaot, kiu juĝas juste, kiu esploras la internon kaj la koron, vidigu al mi Vian venĝon kontraŭ ili, ĉar al Vi mi transdonis mian pro-
-
-ceson. 21 Tial tiele diras la Eternulo pri la loĝantoj de Anatot, kiuj serĉas vian animon, kaj diras: Ne profetu al ni en la nomo de la
+Cebaot, kiu juĝas juste, kiu esploras la internon kaj la koron, vidigu al mi Vian venĝon kontraŭ ili, ĉar al Vi mi transdonis mian proceson. 21 Tial tiele diras la Eternulo pri la loĝantoj de Anatot, kiuj serĉas vian animon, kaj diras: Ne profetu al ni en la nomo de la
 
 Eternulo, por ke vi ne mortu de niaj manoj; 22 tiele diras la Eternulo 1441
 
@@ -4015,9 +3763,7 @@ konas; Vi vidis kaj esploris, kia estas mia koro koncerne Vin. Pelu
 
 ilin, kiel ŝafojn al la buĉo, kaj apartigu ilin por la tago de mortigo.
 
-4 Kiel longe Vi tenos la landon en malĝojo kaj la herbo sur ĉiuj kampoj velkos? Brutoj kaj birdoj pereas pro la malboneco de ĝiaj lo-
-
-ĝantoj, kiuj diras: Li ne scias, kio estos al ni. 5 Se vi kuras kun pie-dirantoj kaj ili vin lacigas, kiel do vi povas konkuri kun ĉevaloj? se vi esperas trovi sendanĝerecon en lando paca, kion vi faros ĉe la
+4 Kiel longe Vi tenos la landon en malĝojo kaj la herbo sur ĉiuj kampoj velkos? Brutoj kaj birdoj pereas pro la malboneco de ĝiaj loĝantoj, kiuj diras: Li ne scias, kio estos al ni. 5 Se vi kuras kun pie-dirantoj kaj ili vin lacigas, kiel do vi povas konkuri kun ĉevaloj? se vi esperas trovi sendanĝerecon en lando paca, kion vi faros ĉe la
 
 majesta Jordan? 6 ĉar eĉ viaj fratoj kaj la domo de via patro agas
 
@@ -4025,9 +3771,7 @@ perfide kontraŭ vi, krias post vi plenvoĉe. Ne fidu ilin, eĉ se ili parolos a
 
 7 Mi forlasis Mian domon, Mi foriris de Mia heredaĵo; tion, kio
 
-estis kara por Mia animo, Mi fordonis en la manojn de ĝiaj malamikoj. 8 Mia heredaĵo fariĝis por Mi kiel leono en la arbaro: ĝi ek-
-
-blekegis kontraŭ Mi, tial Mi ĝin ekmalamis. 9 Mia heredaĵo fariĝis
+estis kara por Mia animo, Mi fordonis en la manojn de ĝiaj malamikoj. 8 Mia heredaĵo fariĝis por Mi kiel leono en la arbaro: ĝi ekblekegis kontraŭ Mi, tial Mi ĝin ekmalamis. 9 Mia heredaĵo fariĝis
 
 kiel diverskolora rabobirdo, kiun ĉirkaŭe atakis aliaj rabobirdoj.
 
@@ -4037,9 +3781,7 @@ Multo da paŝtistoj ruinigis Mian vinberĝardenon, dispremis per la
 
 piedoj Mian kampoparton, Mian plej amatan kampoparton ili faris senfrukta dezerto. 11 Ili faris ĝin dezerto, kaj ĝia dezerteco plendas antaŭ Mi; la tuta lando estas dezertigita, kaj neniu zorgas pri tio.
 
-12 Sur ĉiujn altaĵojn en la dezerto venis ruinigantoj, ĉar la glavo de la Eternulo ekstermas ĉion de unu rando de la lando ĝis la alia; neniu karno estas indulgata. 13 Ili semis tritikon, sed rikoltis dornojn; ili elspezis, sed ne profitis; viaj enspezoj estos hontindaj, pro la flama kolero de la Eternulo. 14 Tiele diras la Eternulo pri ĉiuj malbonaj najbaroj, kiuj tuŝis la posedaĵon, kiun Mi heredigis al Mia po-
-
-polo Izrael: Jen Mi elŝiros ilin el ilia lando, kaj la domon de Jehuda Mi eltiros el inter ili. 15 Kaj kiam Mi estos elŝirinta ilin, Mi denove kompatos ilin kaj revenigos ĉiun al lia heredaĵo kaj ĉiun en lian landon. 16 Kaj se ili lernos la agmanieron de Mia popolo, por ĵuri per
+12 Sur ĉiujn altaĵojn en la dezerto venis ruinigantoj, ĉar la glavo de la Eternulo ekstermas ĉion de unu rando de la lando ĝis la alia; neniu karno estas indulgata. 13 Ili semis tritikon, sed rikoltis dornojn; ili elspezis, sed ne profitis; viaj enspezoj estos hontindaj, pro la flama kolero de la Eternulo. 14 Tiele diras la Eternulo pri ĉiuj malbonaj najbaroj, kiuj tuŝis la posedaĵon, kiun Mi heredigis al Mia popolo Izrael: Jen Mi elŝiros ilin el ilia lando, kaj la domon de Jehuda Mi eltiros el inter ili. 15 Kaj kiam Mi estos elŝirinta ilin, Mi denove kompatos ilin kaj revenigos ĉiun al lia heredaĵo kaj ĉiun en lian landon. 16 Kaj se ili lernos la agmanieron de Mia popolo, por ĵuri per
 
 Mia nomo: Kiel vivas la Eternulo, simile al tio, kiel ili lernigis al Mia popolo ĵuri per Baal, tiam ili estos konstrue aranĝitaj inter Mia popolo. 17 Sed se ili ne aŭskultos, tiam Mi tute elŝiros tiun popolon kaj ekstermos ĝin, diras la Eternulo.
 
@@ -4060,13 +3802,9 @@ Kaj aperis al mi la vorto de la Eternulo, dirante: 9 Tiele diras la Eternulo: Ti
 
 Jerusalem. 10 Tiu malbona popolo, kiu ne volas obei Miajn vortojn,
 
-kiu sekvas la obstinecon de sia koro, kaj sekvas aliajn diojn, servante al ili kaj adorkliniĝante al ili, fariĝos kiel ĉi tiu zono, kiu jam taŭ-
+kiu sekvas la obstinecon de sia koro, kaj sekvas aliajn diojn, servante al ili kaj adorkliniĝante al ili, fariĝos kiel ĉi tiu zono, kiu jam taŭgas por nenio. 11 Kiel zono estas alligata al la lumboj de homo, tiel
 
-gas por nenio. 11 Kiel zono estas alligata al la lumboj de homo, tiel
-
-Mi alligis al Mi la tutan domon de Izrael kaj la tutan domon de Jehuda, diras la Eternulo, por ke ili estu Mia popolo, Mia nomo, glo-
-
-ro, kaj ornamo; sed ili ne obeis. 12 Kaj diru al ili ĉi tion: Tiele diras la Eternulo, Dio de Izrael: ĉiu vinkruĉo estos plenigata de vino. Ili
+Mi alligis al Mi la tutan domon de Izrael kaj la tutan domon de Jehuda, diras la Eternulo, por ke ili estu Mia popolo, Mia nomo, gloro, kaj ornamo; sed ili ne obeis. 12 Kaj diru al ili ĉi tion: Tiele diras la Eternulo, Dio de Izrael: ĉiu vinkruĉo estos plenigata de vino. Ili
 
 diros al vi: ĉu ni ne scias, ke ĉiu vinkruĉo estos plenigata de vino?
 
@@ -4076,9 +3814,7 @@ diros al vi: ĉu ni ne scias, ke ĉiu vinkruĉo estos plenigata de vino?
 
 16 Donu honoron al la Eternulo, via Dio, antaŭ ol Li venigos mallumon, kaj antaŭ ol viaj piedoj falpuŝiĝos sur la mallumaj montoj;
 
-tiam vi atendos lumon, sed Li donos anstataŭ ĝi ombron de morto, densan nebulon. 17 Se vi ne aŭskultos, tiam mia animo kaŝe plo-
-
-ros pro via fiero, ĝi ploros maldolĉe, kaj el miaj okuloj fluegos larmoj, ĉar kaptita estos la paŝtataro de la Eternulo. 18 Diru al la reĝo kaj al la reĝino: Sidiĝu pli malalte, ĉar la krono de via majesto defalis de via kapo. 19 La sudaj urboj estas fermitaj, kaj neniu ilin malfermos; la tuta Judujo estas forkondukita en kaptitecon, ĝi tuta estas forkondukita.
+tiam vi atendos lumon, sed Li donos anstataŭ ĝi ombron de morto, densan nebulon. 17 Se vi ne aŭskultos, tiam mia animo kaŝe ploros pro via fiero, ĝi ploros maldolĉe, kaj el miaj okuloj fluegos larmoj, ĉar kaptita estos la paŝtataro de la Eternulo. 18 Diru al la reĝo kaj al la reĝino: Sidiĝu pli malalte, ĉar la krono de via majesto defalis de via kapo. 19 La sudaj urboj estas fermitaj, kaj neniu ilin malfermos; la tuta Judujo estas forkondukita en kaptitecon, ĝi tuta estas forkondukita.
 
 20 Levu viajn okulojn, kaj rigardu tiujn, kiuj venas de nordo. Kie
 
@@ -4095,9 +3831,7 @@ leopardo siajn makulojn? tiel ankaŭ vi, ĉu vi povas fari bonon, alkutimiĝinte
 
 kiujn dispelas la vento el la dezerto. 25 Tio estos via sorto, via par-to, destinita de Mi, diras la Eternulo, pro tio, ke vi forgesis Min kaj fidis malveraĵon. 26 Kaj Mi levos la randojn de viaj vestoj ĝis via
 
-vizaĝo, kaj montriĝos via hontindaĵo, 27 via adulto, via voluptegeco, viaj malĉastaj pensoj. Sur la montetoj de la kampo Mi vidis vi-
-
-ajn abomenindaĵojn. Ve al vi, ho Jerusalem! ĉu vi ne puriĝos? kiam
+vizaĝo, kaj montriĝos via hontindaĵo, 27 via adulto, via voluptegeco, viaj malĉastaj pensoj. Sur la montetoj de la kampo Mi vidis viajn abomenindaĵojn. Ve al vi, ho Jerusalem! ĉu vi ne puriĝos? kiam
 
 do fine?
 
@@ -4165,15 +3899,11 @@ kontraŭ Cion? kial Vi frapis nin tiel, ke neniu povas nin resanigi? Ni esperis 
 
 sed ni havas nur teruron. 20 Ni konfesas, ho Eternulo, nian malpiecon kaj la malbonagojn de niaj patroj; ĉar ni pekis antaŭ Vi. 21 Pro
 
-Via nomo ne malestimegu nin, ne malaltigu la tronon de Via gloro; memoru kaj ne rompu Vian interligon kun ni. 22 ĉu inter la ido-
-
-loj de la nacioj ekzistas tiaj, kiuj povas doni pluvon? ĉu la ĉielo per si mem donas pluvegon? Vi estas ja la Eternulo, nia Dio, kaj ni esperas al Vi, ĉar Vi faras ĉion ĉi tion.
+Via nomo ne malestimegu nin, ne malaltigu la tronon de Via gloro; memoru kaj ne rompu Vian interligon kun ni. 22 ĉu inter la idoloj de la nacioj ekzistas tiaj, kiuj povas doni pluvon? ĉu la ĉielo per si mem donas pluvegon? Vi estas ja la Eternulo, nia Dio, kaj ni esperas al Vi, ĉar Vi faras ĉion ĉi tion.
 
 ĉapitro
 
-1 Kaj la Eternulo diris al mi: Eĉ se stariĝus antaŭ Mi Moseo kaj Samuel, eĉ tiam Mia animo ne estos kun tiu popolo; forpelu ilin de an-
-
-taŭ Mia vizaĝo, ili foriru. 2 Kaj se ili diros al vi: Kien ni iru? tiam diru al ili, ke tiele diras la Eternulo: Kiu estas destinita por la morto, tiu iru al la morto; kiu estas destinita por la glavo, tiu iru al la glavo; kiu estas destinita por la malsato, tiu iru al la malsato; kiu estas destinita por kaptiteco, tiu iru en kaptitecon. 3 Mi punos ilin per kvar
+1 Kaj la Eternulo diris al mi: Eĉ se stariĝus antaŭ Mi Moseo kaj Samuel, eĉ tiam Mia animo ne estos kun tiu popolo; forpelu ilin de antaŭ Mia vizaĝo, ili foriru. 2 Kaj se ili diros al vi: Kien ni iru? tiam diru al ili, ke tiele diras la Eternulo: Kiu estas destinita por la morto, tiu iru al la morto; kiu estas destinita por la glavo, tiu iru al la glavo; kiu estas destinita por la malsato, tiu iru al la malsato; kiu estas destinita por kaptiteco, tiu iru en kaptitecon. 3 Mi punos ilin per kvar
 
 specoj, diras la Eternulo: per glavo, por mortigi; per hundoj, por
 
@@ -4190,9 +3920,7 @@ manon sur vin kaj pereigas vin; Mi laciĝis de kompatado. 7 Mi disŝutis ilin pe
 
 faros, ke da vidvinoj ĉe ili estos pli ol da sablo ĉe la maro; en ilian ĉefurbon Mi venigos junan militiston, kiu ruinigas meze de la tago;
 
-Mi ĵetos sur ĝin subite timon kaj teruron. 9 Naskintino de sep infanoj estas senforta, eliras ŝia animo; subiras ŝia suno, kiam estas an-
-
-koraŭ tago; ŝi estas kovrita de honto kaj de malhonoro. Kaj tiujn,
+Mi ĵetos sur ĝin subite timon kaj teruron. 9 Naskintino de sep infanoj estas senforta, eliras ŝia animo; subiras ŝia suno, kiam estas ankoraŭ tago; ŝi estas kovrita de honto kaj de malhonoro. Kaj tiujn,
 
 kiuj restis, Mi transdonos al glavo antaŭ iliaj malamikoj, diras la
 
@@ -4230,10 +3958,7 @@ povas resaniĝi? Vi fariĝis por mi kiel malaperanta fonto de akvo
 
 nefidebla.
 
-19 Tial tiele diras la Eternulo: Se vi revenos, tiam Mi denove starigos vin antaŭ Mi; se el senvaloraĵo vi eltiros la valoraĵon, vi fariĝos kiel Mia buŝo; ili revenos al vi, sed vi ne revenos al ili. 20 Kaj Mi sta-1448
-
-
-rigos vin por tiu popolo kiel fortikan kupran muron; ili batalos kontraŭ vi, sed ne venkos vin; ĉar Mi estas kun vi, por vin helpi kaj savi, diras la Eternulo. 21 Mi savos vin el la mano de malbonuloj, kaj Mi
+19 Tial tiele diras la Eternulo: Se vi revenos, tiam Mi denove starigos vin antaŭ Mi; se el senvaloraĵo vi eltiros la valoraĵon, vi fariĝos kiel Mia buŝo; ili revenos al vi, sed vi ne revenos al ili. 20 Kaj Mi starigos vin por tiu popolo kiel fortikan kupran muron; ili batalos kontraŭ vi, sed ne venkos vin; ĉar Mi estas kun vi, por vin helpi kaj savi, diras la Eternulo. 21 Mi savos vin el la mano de malbonuloj, kaj Mi
 
 liberigos vin el la mano de tiranoj.
 
@@ -4243,9 +3968,7 @@ liberigos vin el la mano de tiranoj.
 
 edzinon, kaj ne havu filojn nek filinojn, sur ĉi tiu loko. 3 ĉar tiele diras la Eternulo pri la filoj kaj filinoj, kiuj naskiĝas sur ĉi tiu loko, pri iliaj patrinoj, kiuj naskas ilin, kaj pri iliaj patroj, kiuj naskigas ilin en ĉi tiu lando: 4 Per diversaj doloraj mortoj ili mortos; ili ne estos priplorataj nek enterigitaj, ili estos kiel sterko sur la supraĵo de la tero; de glavo kaj de malsato ili pereos, kaj iliaj kadavroj estos manĝaĵo por la birdoj de la ĉielo kaj por la bestoj de la tero. 5 ĉar tiele diras la Eternulo: Ne eniru en la domon de plorado, ne iru funebri,
 
-kaj ne konsolu ilin; ĉar Mi forprenis de tiu popolo Mian pacon, diras la Eternulo, la favorkorecon kaj la kompaton. 6 Mortos la gran-
-
-duloj kaj la malgranduloj en tiu lando; ili ne estos enterigitaj nek
+kaj ne konsolu ilin; ĉar Mi forprenis de tiu popolo Mian pacon, diras la Eternulo, la favorkorecon kaj la kompaton. 6 Mortos la granduloj kaj la malgranduloj en tiu lando; ili ne estos enterigitaj nek
 
 priplorataj; oni ne faros al si tranĉojn nek kalvaĵon pro ili. 7 Oni ne disdonos inter ili panon de funebro, por konsoli ilin pri la mortinto, kaj oni ne trinkigos al ili kalikon de konsolo pri ilia patro kaj pri ilia patrino. 8 Ankaŭ en la domon de festeno ne iru, por sidi kun ili, por manĝi kaj trinki. 9 ĉar tiele diras la Eternulo Cebaot, Dio de
 
@@ -4266,9 +3989,7 @@ ke viaj patroj forlasis Min, diras la Eternulo, kaj sekvis aliajn diojn kaj serv
 
 la fendoj de la rokoj. 17 ĉar Miaj okuloj vidas ĉiujn iliajn vojojn; ili ne estas kovritaj antaŭ Mi, kaj iliaj malbonagoj ne estas kaŝitaj an-taŭ Miaj okuloj. 18 Antaŭ ĉio Mi duoble pagos pro iliaj malbonagoj
 
-kaj iliaj pekoj, pro tio, ke ili malpurigis Mian landon: per la kadavroj de siaj idoloj kaj per siaj abomenindaĵoj ili plenigis Mian here-
-
-daĵon. 19 Ho Eternulo, mia forto kaj mia fortikeco kaj mia rifuĝo en
+kaj iliaj pekoj, pro tio, ke ili malpurigis Mian landon: per la kadavroj de siaj idoloj kaj per siaj abomenindaĵoj ili plenigis Mian heredaĵon. 19 Ho Eternulo, mia forto kaj mia fortikeco kaj mia rifuĝo en
 
 tempo de malfeliĉo! al Vi venos nacioj de la randoj de la tero, kaj
 
@@ -4287,9 +4008,7 @@ verdaj arboj sur la altaj montetoj. 3 ĉu Mia monto estas sur la kampo? vian hav
 
 viajn altaĵojn pro la pekoj en ĉiuj viaj limoj. 4 Kaj vi estos elpuŝita el la heredaĵo, kiun Mi donis al vi, kaj Mi servigos vin al viaj malamikoj en lando, kiun vi ne konas; ĉar vi ekbruligis fajron de Mia kolero, ĝi flamos eterne.
 
-5 Tiele diras la Eternulo: Malbenita estas la homo, kiu fidas homon kaj faris karnon lia apogo kaj kies koro forturnis sin de la Eter-
-
-nulo. 6 Li estos kiel nuda arbo en la dezerto; li ne vidos, kiam venos bono; li loĝos sur sunbruligita loko, en lando senfrukta kaj ne loĝa-ta. 7 Benita estas la homo, kiu fidas la Eternulon, kaj la Eternulo
+5 Tiele diras la Eternulo: Malbenita estas la homo, kiu fidas homon kaj faris karnon lia apogo kaj kies koro forturnis sin de la Eternulo. 6 Li estos kiel nuda arbo en la dezerto; li ne vidos, kiam venos bono; li loĝos sur sunbruligita loko, en lando senfrukta kaj ne loĝa-ta. 7 Benita estas la homo, kiu fidas la Eternulon, kaj la Eternulo
 
 estos lia apogo. 8 Li estos kiel arbo, plantita ĉe akvo kaj etendanta
 
@@ -4305,9 +4024,7 @@ kaj en la fino li restos malsaĝulo.
 
 12 Sed la loko de nia sanktejo estas trono de gloro, alta de tempo antikva. 13 Ho Eternulo, espero de Izrael! ĉiuj, kiuj forlasas Vin, estos hontigitaj, la defalintoj estos skribitaj sur la tero; ĉar ili forlasis la Eternulon, la fonton de viva akvo. 14 Sanigu min, ho Eternulo, kaj
 
-mi estos sanigita; savu min, kaj mi estos savita; ĉar Vi estas mia glo-ro. 15 Jen ili diras al mi: Kie estas la vorto de la Eternulo? ĝi plenumiĝu. 16 Sed mi ne forklinis min de tio, esti paŝtisto laŭ Via mon-
-
-tro; la tagon de malfeliĉo mi ne deziris, tion Vi scias; kio eliris el mia buŝo, tio estis ĝusta antaŭ Via vizaĝo. 17 Ne estu por mi terura, Vi,
+mi estos sanigita; savu min, kaj mi estos savita; ĉar Vi estas mia glo-ro. 15 Jen ili diras al mi: Kie estas la vorto de la Eternulo? ĝi plenumiĝu. 16 Sed mi ne forklinis min de tio, esti paŝtisto laŭ Via montro; la tagon de malfeliĉo mi ne deziris, tion Vi scias; kio eliris el mia buŝo, tio estis ĝusta antaŭ Via vizaĝo. 17 Ne estu por mi terura, Vi,
 
 mia rifuĝejo en la tago de mizero! 18 Miaj persekutantoj estu hontigitaj, sed mi ne estu hontigita; ili tremu, sed mi ne tremu; venigu
 
@@ -4317,21 +4034,15 @@ sur ilin tagon de mizero, kaj frapu ilin per duobla frapo.
 
 simpla popolo, tiu pordego, tra kiu eniras kaj eliras la reĝoj de Judu-jo, kaj en ĉiuj pordegoj de Jerusalem; 20 kaj diru al ili: Aŭskultu la vorton de la Eternulo, ho reĝoj de Judujo, kaj ĉiuj Judoj kaj ĉiuj
 
-loĝantoj de Jerusalem, kiuj iras tra ĉi tiuj pordegoj. 21 Tiele diras la Eternulo: Gardu viajn animojn, kaj ne portu ŝarĝojn en la tago sabata, kaj ne enportu ilin tra la pordegoj de Jerusalem; 22 kaj ne elportu ŝarĝon el viaj domoj en la tago sabata, kaj faru nenian labo-
-
-ron, sed sanktigu la tagon sabatan, kiel Mi ordonis al viaj patroj.
+loĝantoj de Jerusalem, kiuj iras tra ĉi tiuj pordegoj. 21 Tiele diras la Eternulo: Gardu viajn animojn, kaj ne portu ŝarĝojn en la tago sabata, kaj ne enportu ilin tra la pordegoj de Jerusalem; 22 kaj ne elportu ŝarĝon el viaj domoj en la tago sabata, kaj faru nenian laboron, sed sanktigu la tagon sabatan, kiel Mi ordonis al viaj patroj.
 
 Sed ili ne aŭskultis kaj ne alklinis sian orelon, sed obstinigis sian
 
 nukon, por ne aŭskulti kaj por ne akcepti moralinstruon. 24 Se vi
 
-aŭskultos Min, diras la Eternulo, kaj ne portos ŝarĝon tra la pordegoj de ĉi tiu urbo en la tago sabata, sed vi sanktigos la tagon saba-
+aŭskultos Min, diras la Eternulo, kaj ne portos ŝarĝon tra la pordegoj de ĉi tiu urbo en la tago sabata, sed vi sanktigos la tagon sabatan, farante en ĝi nenian laboron: 25 tiam tra la pordegoj de ĉi tiu
 
-tan, farante en ĝi nenian laboron: 25 tiam tra la pordegoj de ĉi tiu
-
-urbo irados reĝoj kaj princoj, sidantaj sur la trono de David, veturantaj sur ĉaroj kaj ĉevaloj, ili kaj iliaj princoj, la Judoj kaj la lo-
-
-ĝantoj de Jerusalem, kaj ĉi tiu urbo estos loĝata eterne. 26 Kaj oni
+urbo irados reĝoj kaj princoj, sidantaj sur la trono de David, veturantaj sur ĉaroj kaj ĉevaloj, ili kaj iliaj princoj, la Judoj kaj la loĝantoj de Jerusalem, kaj ĉi tiu urbo estos loĝata eterne. 26 Kaj oni
 
 venados el la urboj de Judujo, el la ĉirkaŭaĵoj de Jerusalem, el la lan-do de Benjamen, de la ebenaĵo, de la montoj, kaj de sudo, alportante bruloferojn kaj buĉoferojn kaj farunoferojn kaj olibanon kaj
 
@@ -4356,9 +4067,7 @@ estingiĝos.
 
 faranta el argilo, li faris denove alian vazon, kian al li plaĉis fari.
 
-5 Tiam aperis al mi la jena vorto de la Eternulo: 6 ĉu Mi ne povas agi kun vi, ho domo de Izrael, kiel tiu potisto? diras la Eternu-
-
-lo; jen kiel la argilo en la mano de la potisto, tiel vi estas en Mia
+5 Tiam aperis al mi la jena vorto de la Eternulo: 6 ĉu Mi ne povas agi kun vi, ho domo de Izrael, kiel tiu potisto? diras la Eternulo; jen kiel la argilo en la mano de la potisto, tiel vi estas en Mia
 
 mano, ho domo de Izrael. 7 Unu momenton Mi decidas pri popolo kaj pri regno, ke Mi ĝin elŝiros, disfrapos, kaj pereigos; 8 sed se tiu popolo pentas sian malbonecon, pro kiu Mi decidis pri ĝi, tiam
 
@@ -4385,9 +4094,7 @@ popolo forgesis Min, incensas al idoloj; per sia konduto ili senordigas la vojoj
 
 la tago de ilia pereo.
 
-18 Ili diris: Ni iru kaj interkonsiliĝu kontraŭ Jeremia; ĉar ne malaperis la leĝinstruo ĉe la pastro, nek konsilo ĉe la saĝulo, nek pa-
-
-rolo ĉe la profeto; venu, ni batu lin per la lango, kaj ni ne atentu
+18 Ili diris: Ni iru kaj interkonsiliĝu kontraŭ Jeremia; ĉar ne malaperis la leĝinstruo ĉe la pastro, nek konsilo ĉe la saĝulo, nek parolo ĉe la profeto; venu, ni batu lin per la lango, kaj ni ne atentu
 
 liajn vortojn.
 
@@ -4421,9 +4128,7 @@ valo de la filo de Hinom, sed valo de mortigado. 7 Kaj Mi detruos
 
 sur ĉi tiu loko la planon de Judujo kaj Jerusalem; kaj Mi faligos ilin de glavo antaŭ iliaj malamikoj, kaj de la mano de tiuj, kiuj serĉas
 
-ilian animon, kaj Mi donos iliajn kadavrojn kiel manĝaĵon al la birdoj de la ĉielo kaj al la bestoj de la tero. 8 Kaj Mi faros ĉi tiun urbon dezerto kaj mokataĵo; ĉiu, kiu preterpasos ĝin, miros kaj mokos ĉiujn ĝiajn frapojn. 9 Kaj Mi manĝigos al ili la karnon de iliaj filoj kaj la karnon de iliaj filinoj, kaj ĉiu manĝos la karnon de sia proksimulo, dum la sieĝo, kaj en la premado, per kiu premos ilin iliaj mala-
-
-mikoj kaj la serĉantoj de iliaj animoj. 10 Kaj disrompu la kruĉon
+ilian animon, kaj Mi donos iliajn kadavrojn kiel manĝaĵon al la birdoj de la ĉielo kaj al la bestoj de la tero. 8 Kaj Mi faros ĉi tiun urbon dezerto kaj mokataĵo; ĉiu, kiu preterpasos ĝin, miros kaj mokos ĉiujn ĝiajn frapojn. 9 Kaj Mi manĝigos al ili la karnon de iliaj filoj kaj la karnon de iliaj filinoj, kaj ĉiu manĝos la karnon de sia proksimulo, dum la sieĝo, kaj en la premado, per kiu premos ilin iliaj malamikoj kaj la serĉantoj de iliaj animoj. 10 Kaj disrompu la kruĉon
 
 antaŭ la okuloj de tiuj viroj, kiuj venis kun vi: 11 kaj diru al ili: Tiele diras la Eternulo Cebaot: Tiele Mi disrompos ĉi tiun popolon kaj
 
@@ -4514,17 +4219,11 @@ frapos la loĝantojn de ĉi tiu urbo, la homojn kaj la brutojn; de granda pesto 
 
 de iliaj malamikoj, kaj en la manon de tiuj, kiuj deziras ilian morton; kaj li mortigos ilin per glavo; li ne hezitos, ne indulgos, kaj ne kompatos. 8 Kaj al ĉi tiu popolo diru: Tiele diras la Eternulo: Jen Mi proponas al vi vojon de vivo kaj vojon de morto: 9 kiu restos en ĉi
 
-tiu urbo, tiu mortos de glavo aŭ de malsato aŭ de pesto; kaj kiu eliros kaj transdonos sin al la ˘aldeoj, kiuj vin sieĝas, tiu restos viv-
+tiu urbo, tiu mortos de glavo aŭ de malsato aŭ de pesto; kaj kiu eliros kaj transdonos sin al la ˘aldeoj, kiuj vin sieĝas, tiu restos vivanta, kaj lia animo estos lia akiro. 10 ĉar Mi turnis Mian vizaĝon
 
-anta, kaj lia animo estos lia akiro. 10 ĉar Mi turnis Mian vizaĝon
+kontraŭ ĉi tiun urbon por malbono, ne por bono, diras la Eternulo; en la manon de la reĝo de Babel ĝi estos transdonita, kaj li forbruligos ĝin per fajro.
 
-kontraŭ ĉi tiun urbon por malbono, ne por bono, diras la Eternulo; en la manon de la reĝo de Babel ĝi estos transdonita, kaj li for-
-
-bruligos ĝin per fajro.
-
-11 Kaj koncerne la domon de la reĝo de Judujo aŭskultu la vorton de la Eternulo: 12 Domo de David! diras la Eternulo: Frue mat-
-
-ene faru juĝon kaj savu prematon el la mano de premanto, por ke
+11 Kaj koncerne la domon de la reĝo de Judujo aŭskultu la vorton de la Eternulo: 12 Domo de David! diras la Eternulo: Frue matene faru juĝon kaj savu prematon el la mano de premanto, por ke
 
 Mia kolero ne aperu kiel fajro kaj ĝi ne ekflamu pro viaj malbonagoj tiel, ke neniu povos ĝin estingi. 13 Jen Mi iras kontraŭ vin, kiu
 
@@ -4587,13 +4286,9 @@ vento, kaj viaj amantoj iros en kaptitecon; tiam vvros honto kaj
 
 malhonoro pro ĉiuj viaj malbonagoj. 23 Vi sidas sur Lebanon, vi faris
 
-al vi neston inter cedroj; kiel mizera vi estos, kiam atakos vin doloroj, kiel doloroj de naskantino! 24 Kiel Mi vivas, diras la Eternu-
+al vi neston inter cedroj; kiel mizera vi estos, kiam atakos vin doloroj, kiel doloroj de naskantino! 24 Kiel Mi vivas, diras la Eternulo, se Konja, filo de Jehojakim, reĝo de Judujo, eĉ estus sigelringo
 
-lo, se Konja, filo de Jehojakim, reĝo de Judujo, eĉ estus sigelringo
-
-sur Mia dekstra mano, eĉ de tie Mi vin deŝirus. 25 Kaj Mi transdonos vin en la manon de tiuj, kiujn vi timegas, en la manon de Ne-
-
-bukadnecar, reĝo de Babel, kaj en la manon de la ˘aldeoj. 26 Kaj Mi
+sur Mia dekstra mano, eĉ de tie Mi vin deŝirus. 25 Kaj Mi transdonos vin en la manon de tiuj, kiujn vi timegas, en la manon de Nebukadnecar, reĝo de Babel, kaj en la manon de la ˘aldeoj. 26 Kaj Mi
 
 ĵetos vin, kaj vian patrinon, kiu naskis vin, en alian landon, kie vi ne naskiĝis; kaj tie vi mortos. 27 Sed en la landon, kien ili tre dezirus reveni, tien ili ne revenos. 28 ĉu ĉi tiu homo, Konja, estas objekto
 
@@ -4613,9 +4308,7 @@ Miaj ŝafoj el ĉiuj landoj, kien Mi dispelis ilin, kaj Mi revenigos ilin sur il
 
 5 Jen venos tempo, diras la Eternulo, kaj Mi aperigos de David
 
-markoton virtan, kaj ekregos reĝo, kaj li estos prudenta, kaj li farados juĝon kaj justecon sur la tero. 6 En lia tempo Jehuda estos sa-
-
-vita kaj Izrael loĝos sendanĝere; kaj jen estas la nomo, per kiu oni
+markoton virtan, kaj ekregos reĝo, kaj li estos prudenta, kaj li farados juĝon kaj justecon sur la tero. 6 En lia tempo Jehuda estos savita kaj Izrael loĝos sendanĝere; kaj jen estas la nomo, per kiu oni
 
 lin nomos: La Eternulo estas nia justeco. 7 Pro tio jen venos tempo,
 
@@ -4691,9 +4384,7 @@ domon. 35 Nur tiel diru ĉiu al sia proksimulo kaj ĉiu al sia frato:
 
 Kion respondis la Eternulo? aŭ: Kion diris la Eternulo? 36 Kaj la esprimon: ŝarĝo de la Eternulo, ne plu uzu; ĉar por ĉiu homo lia vorto
 
-fariĝos ŝarĝo, pro tio, ke vi malĝustigas la vortojn de la vivanta Dio, de la Eternulo Cebaot, nia Dio. 37 Tiele diru al la profeto: Kion respondis al vi la Eternulo? kion diris la Eternulo? 38 Sed se vi diros: ŝarĝo de la Eternulo, tiam tiele diras la Eternulo: ĉar vi eldiris tiujn vortojn: ŝarĝo de la Eternulo, dum Mi sendis, por diri al vi, ke vi ne uzu la esprimon: ŝarĝo de la Eternulo: 39 tial jen Mi tute forlasos kaj forpelos de antaŭ Mia vizaĝo vin, kaj la urbon, kiun Mi do-
-
-nis al vi kaj al viaj patroj; 40 kaj Mi metos sur vin eternan honton kaj eternan malhonoron, kiu ne forgesiĝos.
+fariĝos ŝarĝo, pro tio, ke vi malĝustigas la vortojn de la vivanta Dio, de la Eternulo Cebaot, nia Dio. 37 Tiele diru al la profeto: Kion respondis al vi la Eternulo? kion diris la Eternulo? 38 Sed se vi diros: ŝarĝo de la Eternulo, tiam tiele diras la Eternulo: ĉar vi eldiris tiujn vortojn: ŝarĝo de la Eternulo, dum Mi sendis, por diri al vi, ke vi ne uzu la esprimon: ŝarĝo de la Eternulo: 39 tial jen Mi tute forlasos kaj forpelos de antaŭ Mia vizaĝo vin, kaj la urbon, kiun Mi donis al vi kaj al viaj patroj; 40 kaj Mi metos sur vin eternan honton kaj eternan malhonoron, kiu ne forgesiĝos.
 
 ĉapitro
 
@@ -4719,10 +4410,7 @@ ruinigos, Mi plantos ilin, ne elŝiros. 7 Kaj Mi donos al ili koron, ke ili konu
 
 estos ilia Dio; ĉar ili konvertiĝos al Mi per sia tuta koro. 8 Sed koncerne la malbonajn figojn, kiujn oni ne povas manĝi pro ilia malboneco, tiele diras la Eternulo: Al ili Mi similigos Cidkijan, reĝon de Judujo, kaj liajn princojn, kaj la restintajn Jerusalemanojn, kiuj restis en ĉi tiu lando kaj kiuj loĝas en la lando Egipta; 9 kaj Mi donos al
 
-ili suferadon kaj mizeron en ĉiuj regnoj de la tero, Mi faros ilin objekto de honto, de ekzemplo, de moko, kaj de malbeno sur ĉiuj lo-
-
-
-koj, kien Mi dispelos ilin; 10 kaj Mi sendos sur ilin glavon, malsaton, kaj peston, ĝis Mi ekstermos ilin el la lando, kiun Mi donis al ili kaj al iliaj patroj.
+ili suferadon kaj mizeron en ĉiuj regnoj de la tero, Mi faros ilin objekto de honto, de ekzemplo, de moko, kaj de malbeno sur ĉiuj lokoj, kien Mi dispelos ilin; 10 kaj Mi sendos sur ilin glavon, malsaton, kaj peston, ĝis Mi ekstermos ilin el la lando, kiun Mi donis al ili kaj al iliaj patroj.
 
 ĉapitro
 
@@ -4730,9 +4418,7 @@ koj, kien Mi dispelos ilin; 10 kaj Mi sendos sur ilin glavon, malsaton, kaj pest
 
 Jeremia proklamis al la tuta Juda popolo kaj al ĉiuj loĝantoj de Jerusalem, dirante: 3 De post la dek-tria jaro de Joŝija, filo de Amon,
 
-reĝo de Judujo, ĝis la nuna tago, en la daŭro de dudek tri jaroj, aperadis al mi la vorto de la Eternulo, kaj mi paroladis al vi, konstan-
-
-te paroladis; sed vi ne aŭskultis. 4 La Eternulo sendis al vi ĉiujn Siajn servantojn, la profetojn; ĉiutage Li sendadis; sed vi ne aŭskultis, vi ne alklinis vian orelon, por aŭskulti. 5 Ili diris: Deturnu vin ĉiu de sia malbona vojo kaj de viaj malbonaj agoj, kaj loĝu sur la tero,
+reĝo de Judujo, ĝis la nuna tago, en la daŭro de dudek tri jaroj, aperadis al mi la vorto de la Eternulo, kaj mi paroladis al vi, konstante paroladis; sed vi ne aŭskultis. 4 La Eternulo sendis al vi ĉiujn Siajn servantojn, la profetojn; ĉiutage Li sendadis; sed vi ne aŭskultis, vi ne alklinis vian orelon, por aŭskulti. 5 Ili diris: Deturnu vin ĉiu de sia malbona vojo kaj de viaj malbonaj agoj, kaj loĝu sur la tero,
 
 kiun la Eternulo donis al vi kaj al viaj patroj de ĉiam kaj por ĉiam;
 
@@ -4748,13 +4434,9 @@ Mi sendos kaj kolektos ĉiujn nordajn gentojn, diras la Eternulo, kaj
 
 Mian servanton Nebukadnecar, reĝo de Babel, kaj Mi venigos ilin
 
-sur ĉi tiun landon kaj sur ĝiajn loĝantojn kaj sur ĉiujn naciojn ĉirkaŭe; kaj Mi elmetos ilin al ekstermo, kaj Mi faros ilin ruinoj, mo-
+sur ĉi tiun landon kaj sur ĝiajn loĝantojn kaj sur ĉiujn naciojn ĉirkaŭe; kaj Mi elmetos ilin al ekstermo, kaj Mi faros ilin ruinoj, mokataĵo, kaj eterna dezertaĵo. 10 Kaj Mi ĉesigos ĉe ili la sonojn de ĝojo kaj la sonojn de gajeco, la voĉon de fianĉo kaj la voĉon de fianĉino,
 
-kataĵo, kaj eterna dezertaĵo. 10 Kaj Mi ĉesigos ĉe ili la sonojn de ĝojo kaj la sonojn de gajeco, la voĉon de fianĉo kaj la voĉon de fianĉino,
-
-la bruon de muelilo kaj la lumon de lucerno. 11 Kaj ĉi tiu tuta lando fariĝos ruino kaj dezerto; kaj tiuj nacioj servos al la reĝo de Ba-
-
-bel dum sepdek jaroj. 12 Sed kiam finiĝos la sepdek jaroj, Mi punos
+la bruon de muelilo kaj la lumon de lucerno. 11 Kaj ĉi tiu tuta lando fariĝos ruino kaj dezerto; kaj tiuj nacioj servos al la reĝo de Babel dum sepdek jaroj. 12 Sed kiam finiĝos la sepdek jaroj, Mi punos
 
 la reĝon de Babel kaj tiun nacion, diras la Eternulo, pro ĝiaj malbonagoj, kaj la landon ˘aldean, kaj Mi faros ĝin eterna dezerto. 13 Kaj
 
@@ -4797,15 +4479,11 @@ la Eternulo Cebaot. 30 Profetu al ili ĉion ĉi tion, kaj diru al ili: La Eternu
 
 voĉon; Li forte ekbruos kontraŭ Sian restadejon; kanton de vinpremantoj Li eksonigos super ĉiuj loĝantoj de la tero. 31 La bruo atingos
 
-ĝis la fino de la tero; ĉar la Eternulo havos juĝon kontraŭ la popoloj, Li juĝos ĉiun karnon; la malpiulojn Li transdonos al glavo, di-
-
-ras la Eternulo.
+ĝis la fino de la tero; ĉar la Eternulo havos juĝon kontraŭ la popoloj, Li juĝos ĉiun karnon; la malpiulojn Li transdonos al glavo, diras la Eternulo.
 
 32 Tiele diras la Eternulo Cebaot: Jen plago iros de popolo al popolo, kaj granda ventego leviĝos de la randoj de la tero. 33 Kaj la
 
-mortigitoj de la Eternulo en tiu tago estos de unu fino de la tero ĝis la alia fino de la tero; ili ne estos priplorataj, ne estos kolektataj, nek enterigataj; ili fariĝos sterko sur la supraĵo de la tero. 34 Ploru, ho paŝtistoj, kriu kaj rulu vin en polvo, ho regantoj de la ŝafoj; ĉar venis por vi la tempo de buĉo; Mi disĵetos vin, kaj vi disfalos, kiel multekosta vazo. 35 Kaj ne ekzistos forkuro por la paŝtistoj, nek forsaviĝo por la regantoj de la ŝafaro. 36 Estos aŭdata kriado de la paŝ-
-
-tistoj kaj plorado de la regantoj de la ŝafaro, ĉar la Eternulo faros
+mortigitoj de la Eternulo en tiu tago estos de unu fino de la tero ĝis la alia fino de la tero; ili ne estos priplorataj, ne estos kolektataj, nek enterigataj; ili fariĝos sterko sur la supraĵo de la tero. 34 Ploru, ho paŝtistoj, kriu kaj rulu vin en polvo, ho regantoj de la ŝafoj; ĉar venis por vi la tempo de buĉo; Mi disĵetos vin, kaj vi disfalos, kiel multekosta vazo. 35 Kaj ne ekzistos forkuro por la paŝtistoj, nek forsaviĝo por la regantoj de la ŝafaro. 36 Estos aŭdata kriado de la paŝtistoj kaj plorado de la regantoj de la ŝafaro, ĉar la Eternulo faros
 
 ekstermon en ilia ŝafaro. 37 Disfalos la pacaj loĝejoj antaŭ la flama
 
@@ -4870,9 +4548,7 @@ parolis al ni en la nomo de la Eternulo, nia Dio. 17 Kaj leviĝis kelkaj el la p
 
 jene: 18 Mią, la Moreŝetano, profetis en la tempo de ˘izkija, reĝo
 
-de Judujo, kaj diris al la tuta Juda popolo jene: Tiele diras la Eternulo Cebaot: Cion estos plugita kiel kampo, Jerusalem fariĝos rui-
-
-naĵo, kaj la monto de la templo fariĝos arbara altaĵo. 19 ĉu mortigis
+de Judujo, kaj diris al la tuta Juda popolo jene: Tiele diras la Eternulo Cebaot: Cion estos plugita kiel kampo, Jerusalem fariĝos ruinaĵo, kaj la monto de la templo fariĝos arbara altaĵo. 19 ĉu mortigis
 
 lin ˘izkija, reĝo de Judujo, kaj ĉiuj Judoj? ili timis ja la Eternulon kaj preĝis antaŭ la Eternulo, kaj la Eternulo fordecidis la malbonon,
 
@@ -4930,9 +4606,7 @@ decidis pri popolo, kiu ne servos al la reĝo de Babel? 14 Ne aŭskultu la vorto
 
 elpelu vin, kaj por ke vi pereu, vi kaj la profetoj, kiuj profetas al vi.
 
-16 Kaj al la pastroj kaj al la tuta ĉi tiu popolo mi diris jene: Tiele diras la Eternulo: Ne aŭskultu la vortojn de viaj profetoj, kiuj profetas al vi jene: Jen la vazoj de la domo de la Eternulo nun baldaŭ es-
-
-tos revenigitaj el Babel; ĉar malveraĵon ili profetas al vi. 17 Ne aŭskultu ilin; servu al la reĝo de Babel, por ke vi vivu; por kio ĉi tiu urbo fariĝu dezerto? 18 Se ili estas profetoj kaj se ili havas la vorton de la Eternulo, ili elpetegu de la Eternulo Cebaot, ke la vazoj, kiuj restis en la domo de la Eternulo kaj en la domo de la reĝo de Judujo kaj
+16 Kaj al la pastroj kaj al la tuta ĉi tiu popolo mi diris jene: Tiele diras la Eternulo: Ne aŭskultu la vortojn de viaj profetoj, kiuj profetas al vi jene: Jen la vazoj de la domo de la Eternulo nun baldaŭ estos revenigitaj el Babel; ĉar malveraĵon ili profetas al vi. 17 Ne aŭskultu ilin; servu al la reĝo de Babel, por ke vi vivu; por kio ĉi tiu urbo fariĝu dezerto? 18 Se ili estas profetoj kaj se ili havas la vorton de la Eternulo, ili elpetegu de la Eternulo Cebaot, ke la vazoj, kiuj restis en la domo de la Eternulo kaj en la domo de la reĝo de Judujo kaj
 
 en Jerusalem, ne transiru en Babelon. 19 ĉar tiele diras la Eternulo
 
@@ -5019,10 +4693,7 @@ Cebaot, Dio de Izrael: Viaj profetoj, kiuj estas inter vi, kaj viaj magiistoj ne
 
 9 ĉar malveraĵon ili profetas al vi en Mia nomo; Mi ne sendis ilin,
 
-diras la Eternulo. 10 ĉar tiele diras la Eternulo: Kiam en Babel pasos sepdek jaroj, Mi rememoros vin kaj plenumos super vi Mian bo-
-
-
-nan vorton, revenigante vin sur ĉi tiun lokon. 11 ĉar Mi scias la intencojn, kiujn Mi havas koncerne vin, diras la Eternulo, intencojn
+diras la Eternulo. 10 ĉar tiele diras la Eternulo: Kiam en Babel pasos sepdek jaroj, Mi rememoros vin kaj plenumos super vi Mian bonan vorton, revenigante vin sur ĉi tiun lokon. 11 ĉar Mi scias la intencojn, kiujn Mi havas koncerne vin, diras la Eternulo, intencojn
 
 al bono kaj ne al malbono, por doni al vi estontecon kaj esperon.
 
@@ -5034,9 +4705,7 @@ profetojn en Babel. 16 ĉar tiele diras la Eternulo pri la reĝo, kiu sidas sur 
 
 peston, kaj Mi similigos ilin al malbonaj figoj, kiujn oni ne povas
 
-manĝi pro ilia malboneco; 18 Mi persekutos ilin per glavo, per malsato, kaj per pesto, kaj Mi faros ilin objekto de teruro por ĉiuj reg-
-
-noj de la tero, objekto de malbeno, mirego, moko, kaj malhonoro
+manĝi pro ilia malboneco; 18 Mi persekutos ilin per glavo, per malsato, kaj per pesto, kaj Mi faros ilin objekto de teruro por ĉiuj regnoj de la tero, objekto de malbeno, mirego, moko, kaj malhonoro
 
 inter ĉiuj popoloj, kien Mi dispelos ilin; 19 pro tio, ke ili ne aŭskultis Miajn vortojn, diras la Eternulo; Mi sendadis al ili Miajn servantojn, la profetojn, Mi konstante sendadis, sed vi ne aŭskultis, diras
 
@@ -5057,9 +4726,7 @@ siaj proksimuloj, kaj parolis en Mia nomo malveraĵon, kiun Mi ne
 
 ordonis al ili. Tion Mi scias kaj atestas, diras la Eternulo.
 
-24 Kaj al ŝemaja, la Neęlamano, diru jene: 25 Tiele diras la Eternulo Cebaot, Dio de Izrael: Pro tio, ke vi sendis en via nomo lete-
-
-rojn al la tuta popolo, kiu estas en Jerusalem, kaj al la pastro Cefan-ja, filo de Maaseja, kaj al ĉiuj pastroj, kun la sekvanta enhavo: 26 La Eternulo starigis vin pastro anstataŭ la pastro Jehojada, por ke vi
+24 Kaj al ŝemaja, la Neęlamano, diru jene: 25 Tiele diras la Eternulo Cebaot, Dio de Izrael: Pro tio, ke vi sendis en via nomo leterojn al la tuta popolo, kiu estas en Jerusalem, kaj al la pastro Cefan-ja, filo de Maaseja, kaj al ĉiuj pastroj, kun la sekvanta enhavo: 26 La Eternulo starigis vin pastro anstataŭ la pastro Jehojada, por ke vi
 
 estu kontrolanto en la domo de la Eternulo super ĉiu frenezulo, kiu
 
@@ -5073,9 +4740,7 @@ tio, ke ŝemaja profetis al vi, kvankam Mi ne sendis lin, kaj li fidigis vin per
 
 ŝemajan, la Neęlamanon, kaj lian idaron: neniu restos ĉe li meze
 
-de ĉi tiu popolo, kaj li ne vidos la bonon, kiun Mi faros al Mia popolo, diras la Eternulo; ĉar li parolis kontraŭ la volo de la Eternu-
-
-lo.
+de ĉi tiu popolo, kaj li ne vidos la bonon, kiun Mi faros al Mia popolo, diras la Eternulo; ĉar li parolis kontraŭ la volo de la Eternulo.
 
 ĉapitro
 
@@ -5090,9 +4755,7 @@ kaj Mi revenigos ilin en la landon, kiun Mi donis al iliaj patroj, kaj ili ĝin 
 
 aŭdas, ne de paco. 6 Demandu kaj rigardu, ĉu viro naskas? kial do
 
-Mi vidas, ke ĉiu viro tenas siajn manojn ĉe siaj lumboj, kiel naskantino, kaj ĉies vizaĝoj verdiĝis? 7 Ho ve, kiel granda estas tiu tago! ne ekzistas simila al ĝi; tempo de mizero ĝi estas por Jakob, sed li estos savita el ĝi. 8 En tiu tempo, diras la Eternulo Cebaot, Mi forrom-
-
-pos lian jugon de via kolo, kaj viajn ligilojn Mi disŝiros, kaj fremduloj ne plu servigos lin. 9 Sed ili servos al la Eternulo, sia Dio, kaj al David, sia reĝo, kiun Mi restarigos al ili. 10 Kaj vi ne timu, ho Mia
+Mi vidas, ke ĉiu viro tenas siajn manojn ĉe siaj lumboj, kiel naskantino, kaj ĉies vizaĝoj verdiĝis? 7 Ho ve, kiel granda estas tiu tago! ne ekzistas simila al ĝi; tempo de mizero ĝi estas por Jakob, sed li estos savita el ĝi. 8 En tiu tempo, diras la Eternulo Cebaot, Mi forrompos lian jugon de via kolo, kaj viajn ligilojn Mi disŝiros, kaj fremduloj ne plu servigos lin. 9 Sed ili servos al la Eternulo, sia Dio, kaj al David, sia reĝo, kiun Mi restarigos al ili. 10 Kaj vi ne timu, ho Mia
 
 servanto Jakob, diras la Eternulo, kaj ne tremu, ho Izrael; ĉar jen Mi savos vin el malproksime kaj vian idaron el la lando de ilia kaptiteco, kaj Jakob revenos kaj vivos trankvile kaj pace, kaj neniu lin timigos. 11 ĉar Mi estos kun vi, diras la Eternulo, por savi vin; ĉar Mi ekstermos ĉiujn popolojn, inter kiujn Mi disĵetis vin, sed vin Mi ne
 
@@ -5119,9 +4782,7 @@ kaj Mi resanigos vin de viaj vundoj, diras la Eternulo; ĉar ili nomis
 
 vin forpuŝitino, ho Cion, pri kiu neniu demandas. 18 Tiele diras la
 
-Eternulo: Jen Mi revenigos el kaptiteco la tendojn de Jakob, kaj liajn loĝejojn Mi kompatos; kaj la urbo estos konstruita sur sia mon-
-
-teto, kaj la templo estos starigita laŭ sia ordo. 19 Kaj eliros el ili dankado kaj voĉo de gajuloj; Mi multigos ilin kaj ili ne malmultiĝos; Mi
+Eternulo: Jen Mi revenigos el kaptiteco la tendojn de Jakob, kaj liajn loĝejojn Mi kompatos; kaj la urbo estos konstruita sur sia monteto, kaj la templo estos starigita laŭ sia ordo. 19 Kaj eliros el ili dankado kaj voĉo de gajuloj; Mi multigos ilin kaj ili ne malmultiĝos; Mi
 
 donos al ili honoron, kaj ili ne malaltiĝos. 20 Kaj ili havos filojn kiel antaŭe, kaj ilia komunumo forte staros antaŭ Mi, kaj Mi punos ĉiujn iliajn premintojn. 21 Kaj ilia potenculo estos el ili mem, kaj ilia reganto devenos el ilia propra mezo; Mi alproksimigos lin, kaj li
 
@@ -5137,9 +4798,7 @@ la intencojn de Sia koro; en la tempo estonta vi tion komprenos.
 
 Izrael, kaj ili estos Mia popolo. 2 Tiele diras la Eternulo: En la dezerto trovis favoron popolo, kiu restis ne ekstermita de la glavo;
 
-Izrael iras al sia trankviliĝo. 3 De malproksime aperis al mi la Eternulo, dirante: Mi ekamis vin per amo eterna, tial Mi altiris vin fa-
-
-vorkore. 4 Denove Mi aranĝos vin, kaj vi estos aranĝita, ho virgulino de Izrael; denove vi ornamos vin per viaj tamburinoj kaj eliros
+Izrael iras al sia trankviliĝo. 3 De malproksime aperis al mi la Eternulo, dirante: Mi ekamis vin per amo eterna, tial Mi altiris vin favorkore. 4 Denove Mi aranĝos vin, kaj vi estos aranĝita, ho virgulino de Izrael; denove vi ornamos vin per viaj tamburinoj kaj eliros
 
 en dancrondojn de gajuloj. 5 Denove vi plantos vinberĝardenojn sur
 
@@ -5200,9 +4859,7 @@ lin, diras la Eternulo.
 
 vojon, laŭ kiu vi iris; revenu, virgulino de Izrael, revenu en ĉi tiujn viajn urbojn. 22 is kiam vi turnados vin, ho defalinta filino? ĉar la Eternulo kreis ion novan sur la tero: virino ĉirkaŭos viron.
 
-23 Tiele diras la Eternulo Cebaot, Dio de Izrael: Ankoraŭ oni parolos jenajn vortojn en la Juda lando kaj en ĝiaj urboj, kiam Mi re-
-
-venigos iliajn kaptitojn: La Eternulo vin benu, ho loĝejo de justeco,
+23 Tiele diras la Eternulo Cebaot, Dio de Izrael: Ankoraŭ oni parolos jenajn vortojn en la Juda lando kaj en ĝiaj urboj, kiam Mi revenigos iliajn kaptitojn: La Eternulo vin benu, ho loĝejo de justeco,
 
 sankta monto! 24 Kaj loĝos apud ĝi Jehuda kune kun ĉiuj siaj urboj,
 
@@ -5231,9 +4888,7 @@ sed jen estas la interligo, kiun Mi faros kun la domo de Izrael post
 tiu tempo, diras la Eternulo: Mi metos Mian leĝon en ilian internon,
 
 
-kaj sur ilia koro Mi ĝin skribos, kaj Mi estos ilia Dio, kaj ili estos Mia popolo. 34 Kaj ne plu instruos ĉiu sian proksimulon kaj ĉiu sian fraton, dirante: Ekkonu la Eternulon; ĉar ĉiuj Mnos, de iliaj malgranduloj ĝis iliaj granduloj, diras la Eternulo; ĉar Mi pardonos ili-
-
-ajn kulpojn, kaj iliajn pekojn Mi ne plu rememoros. 35 Tiele diras la
+kaj sur ilia koro Mi ĝin skribos, kaj Mi estos ilia Dio, kaj ili estos Mia popolo. 34 Kaj ne plu instruos ĉiu sian proksimulon kaj ĉiu sian fraton, dirante: Ekkonu la Eternulon; ĉar ĉiuj Mnos, de iliaj malgranduloj ĝis iliaj granduloj, diras la Eternulo; ĉar Mi pardonos iliajn kulpojn, kaj iliajn pekojn Mi ne plu rememoros. 35 Tiele diras la
 
 Eternulo, kiu donas la sunon por lumo en la tago, leĝojn al la luno
 
@@ -5261,9 +4916,7 @@ angulo de la Pordego de ĉevaloj oriente, estos sanktaj al la Eternulo, ne detru
 
 1 Jen estas la vorto, kiu aperis al Jeremia de la Eternulo en la deka
 
-jaro de Cidkija, reĝo de Judujo, tio estas en la dek-oka jaro de Nebukadnecar. 2 Tiam la militistaro de la reĝo de Babel sieĝis Jerusa-
-
-lemon, kaj la profeto Jeremia estis malliberigita sur la korto de la
+jaro de Cidkija, reĝo de Judujo, tio estas en la dek-oka jaro de Nebukadnecar. 2 Tiam la militistaro de la reĝo de Babel sieĝis Jerusalemon, kaj la profeto Jeremia estis malliberigita sur la korto de la
 
 malliberejo, kiu estis apud la domo de la reĝo de Judujo. 3 Tie malliberigis lin Cidkija, reĝo de Judujo, dirante: Kial vi profetas, parolante, ke tiele diras la Eternulo: Jen Mi transdonos ĉi tiun urbon en
 
@@ -5376,9 +5029,7 @@ ke ĝi estas transdonita en la manojn de la ˘aldeoj. 44 Oni aĉetos
 
 kampojn per mono, oni enskribos en dokumentojn kaj sigelos, kaj
 
-starigos atestantojn, en la lando en Benjamen, en la ĉirkaŭaĵo de Jerusalem, en la urboj de Judujo, en la urboj de la montoj, en la ur-
-
-boj de la valoj, kaj en la urboj de la sudo; ĉar Mi revenigos ilin el la kaptiteco, diras la Eternulo.
+starigos atestantojn, en la lando en Benjamen, en la ĉirkaŭaĵo de Jerusalem, en la urboj de Judujo, en la urboj de la montoj, en la urboj de la valoj, kaj en la urboj de la sudo; ĉar Mi revenigos ilin el la kaptiteco, diras la Eternulo.
 
 ĉapitro
 
@@ -5405,9 +5056,7 @@ faras al ili, kaj ili ektimos kaj ektremos pro la tuta bono kaj la tuta bonstato
 
 loko—pri kiu vi diras, ke ĝi estas dezertigita tiel, ke jam ne ekzistas homoj nek brutoj en la urboj de Judujo kaj sur la stratoj de Jerusalem, kiuj fariĝis malplenaj pro foresto de homoj kaj de loĝantoj kaj
 
-de brutoj— 11 ankoraŭ estos aŭdataj sonoj de ĝojo kaj sonoj de gajeco, voĉo de fianĉo kaj voĉo de fianĉino, voĉo de homoj, kiuj paro-
-
-los: Laŭdu la Eternulon Cebaot, ĉar la Eternulo estas bona, ĉar eterna estas Lia favorkoreco; kaj kiuj alportados dankoferojn en la do-
+de brutoj— 11 ankoraŭ estos aŭdataj sonoj de ĝojo kaj sonoj de gajeco, voĉo de fianĉo kaj voĉo de fianĉino, voĉo de homoj, kiuj parolos: Laŭdu la Eternulon Cebaot, ĉar la Eternulo estas bona, ĉar eterna estas Lia favorkoreco; kaj kiuj alportados dankoferojn en la do-
 
 mon de la Eternulo; ĉar Mi revenigos la forkaptitojn de la lando kiel
 
@@ -5443,9 +5092,7 @@ idaron de Mia servanto David, kaj la Levidojn, kiuj faras servadon
 
 al Mi. 23 Kaj aperis vorto de la Eternulo al Jeremia, dirante: 24 ĉu vi ne vidas, kiel ĉi tiu popolo parolas kaj diras: La du gentojn, kiujn la Eternulo elektis, Li forpuŝis? Kaj ili malestimas Mian popolon, kvazaŭ ĝi jam ne estus popolo antaŭ ili. 25 Tiele diras la Eternulo: Se Mi ne farus interligon pri tago kaj nokto kaj Miajn leĝojn pri la ĉielo kaj la tero, 26 tiam Mi forpuŝus la idaron de Jakob kaj de Mia servanto
 
-David, ne prenante el lia idaro regantojn super la idaro de Abraham, Isaak, kaj Jakob; ĉar Mi revenigos iliajn forkaptitojn kaj kom-
-
-patos ilin.
+David, ne prenante el lia idaro regantojn super la idaro de Abraham, Isaak, kaj Jakob; ĉar Mi revenigos iliajn forkaptitojn kaj kompatos ilin.
 
 ĉapitro
 
@@ -5457,13 +5104,9 @@ ne saviĝos el lia mano, sed vi estos kaptita kaj transdonita en lian
 
 manon, kaj viaj okuloj rigardos la okulojn de la reĝo de Babel, kaj
 
-lia buŝo parolos kun via buŝo, kaj vi iros en Babelon. 4 Tamen aŭskultu la vorton de la Eternulo, ho Cidkija, reĝo de Judujo: Tiele di-
+lia buŝo parolos kun via buŝo, kaj vi iros en Babelon. 4 Tamen aŭskultu la vorton de la Eternulo, ho Cidkija, reĝo de Judujo: Tiele diras la Eternulo pri vi: Vi ne mortos de glavo; 5 vi mortos en paco;
 
-ras la Eternulo pri vi: Vi ne mortos de glavo; 5 vi mortos en paco;
-
-kaj kiel oni faris brulon al viaj patroj, la antaŭaj reĝoj, kiuj estis antaŭ vi, tiel oni faros brulon al vi, kaj oni priploros vin: Ho ve, sinjoro! ĉar Mi parolis la vorton, diras la Eternulo. 6 Kaj la profeto Je-
-
-remia raportis al Cidkija, reĝo de Judujo, ĉiujn tiujn vortojn en Jerusalem, 7 dum la militistaro de la reĝo de Babel militis kontraŭ
+kaj kiel oni faris brulon al viaj patroj, la antaŭaj reĝoj, kiuj estis antaŭ vi, tiel oni faros brulon al vi, kaj oni priploros vin: Ho ve, sinjoro! ĉar Mi parolis la vorton, diras la Eternulo. 6 Kaj la profeto Jeremia raportis al Cidkija, reĝo de Judujo, ĉiujn tiujn vortojn en Jerusalem, 7 dum la militistaro de la reĝo de Babel militis kontraŭ
 
 Jerusalem, kaj kontraŭ ĉiuj restintaj urboj de Judujo, kontraŭ La˛iŝ
 
@@ -5530,9 +5173,7 @@ la princoj, super la ĉambro de Maaseja, filo de ŝalum, gardisto de
 
 pordego. 5 Kaj oni starigis antaŭ la filoj de la domo de la Reąbidoj
 
-pokalojn plenajn de vino, kaj kalikojn, kaj mi diris al ili: Trinku vinon. 6 Sed ili diris: Ni ne trinkas vinon, ĉar nia patro Jonadab, filo de Reąb, ordonis al ni, dirante: Ne trinku vinon, vi kaj viaj infanoj, eterne; 7 kaj domon ne konstruu, kaj semon ne semu, kaj vinber-
-
-ĝardenon ne plantu kaj ne posedu, sed loĝu en tendoj dum via tuta
+pokalojn plenajn de vino, kaj kalikojn, kaj mi diris al ili: Trinku vinon. 6 Sed ili diris: Ni ne trinkas vinon, ĉar nia patro Jonadab, filo de Reąb, ordonis al ni, dirante: Ne trinku vinon, vi kaj viaj infanoj, eterne; 7 kaj domon ne konstruu, kaj semon ne semu, kaj vinberĝardenon ne plantu kaj ne posedu, sed loĝu en tendoj dum via tuta
 
 vivo, por ke vi vivu longan tempon sur la tero, sur kiu vi loĝas fremdule. 8 Kaj ni obeis la voĉon de nia patro Jonadab, filo de Reąb, en
 
@@ -5561,9 +5202,7 @@ malbonon, kiun Mi eldiris pri ili, pro tio, ke Mi parolis al ili kaj ili 1489
 
 ne aŭskultis, Mi vokis al ili kaj ili ne respondis. 18 Sed al la domo de la Reąbidoj Jeremia diris: Tiele diras la Eternulo Cebaot, Dio de
 
-Izrael: Pro tio, ke vi obeis la ordonon de via patro Jonadab kaj observis ĉiujn liajn ordonojn, kaj agis konforme al ĉio, kion li reko-
-
-mendis al vi, 19 pro tio tiele diras la Eternulo Cebaot, Dio de Izrael: Neniam mankos ĉe Jonadab, filo de Reąb, viro, staranta antaŭ
+Izrael: Pro tio, ke vi obeis la ordonon de via patro Jonadab kaj observis ĉiujn liajn ordonojn, kaj agis konforme al ĉio, kion li rekomendis al vi, 19 pro tio tiele diras la Eternulo Cebaot, Dio de Izrael: Neniam mankos ĉe Jonadab, filo de Reąb, viro, staranta antaŭ
 
 Mi.
 
@@ -5581,9 +5220,7 @@ domo de la Eternulo en tago de fasto; kaj ankaŭ en la orelojn de ĉiuj
 
 Judoj, kiuj venis el siaj urboj, legu tion. 7 Eble falos ilia preĝo antaŭ la Eternulo, kaj ili returniĝos ĉiu de sia malbona vojo; ĉar granda
 
-estas la kolero kaj indigno, kiujn la Eternulo esprimis pri ĉi tiu popolo. 8 Kaj Baru˛, filo de Nerija, plenumis ĉion, kion ordonis la pro-
-
-feto Jeremia, kaj li voĉlegis el la libro la vortojn de la Eternulo en la domo de la Eternulo.
+estas la kolero kaj indigno, kiujn la Eternulo esprimis pri ĉi tiu popolo. 8 Kaj Baru˛, filo de Nerija, plenumis ĉion, kion ordonis la profeto Jeremia, kaj li voĉlegis el la libro la vortojn de la Eternulo en la domo de la Eternulo.
 
 
 9 En la kvina jaro de Jehojakim, filo de Joŝija, reĝo de Judujo, en
@@ -5598,15 +5235,11 @@ de la kanceliero ŝafan, sur la supra korto, ĉe la nova pordego de la
 
 domo de la Eternulo, laŭte al la tuta popolo. 11 Kaj Miąja, filo de
 
-Gemarja, filo de ŝafan, aŭdis el la libro ĉiujn vortojn de la Eternulo; 12 kaj li iris en la domon de la reĝo, en la ĉambron de la kance-
-
-liero. Kaj jen tie sidis ĉiuj eminentuloj: la kanceliero Eliŝama, Delaja, filo de ŝemaja, Elnatan, filo de A˛bor, Gemarja, filo de ŝafan, Cidkija, filo de ˘ananja, kaj ĉiuj eminentuloj. 13 Kaj Miąja raportis al
+Gemarja, filo de ŝafan, aŭdis el la libro ĉiujn vortojn de la Eternulo; 12 kaj li iris en la domon de la reĝo, en la ĉambron de la kanceliero. Kaj jen tie sidis ĉiuj eminentuloj: la kanceliero Eliŝama, Delaja, filo de ŝemaja, Elnatan, filo de A˛bor, Gemarja, filo de ŝafan, Cidkija, filo de ˘ananja, kaj ĉiuj eminentuloj. 13 Kaj Miąja raportis al
 
 ili ĉiujn vortojn, kiujn li aŭdis, kiam Baru˛ legis el la libro en la orelojn de la popolo. 14 Tiam ĉiuj eminentuloj sendis al Baru˛ Jehudin,
 
-filon de Netanja, filo de ŝelemja, filo de Kuŝi, por diri: La skribrulaĵon, el kiu vi legis en la orelojn de la popolo, prenu en vian ma-
-
-non, kaj venu. Kaj Baru˛, filo de Nerija, prenis kun si la skribrulaĵon, kaj venis al ili. 15 Kaj ili diris al li: Sidiĝu, kaj voĉlegu ĝin al ni.
+filon de Netanja, filo de ŝelemja, filo de Kuŝi, por diri: La skribrulaĵon, el kiu vi legis en la orelojn de la popolo, prenu en vian manon, kaj venu. Kaj Baru˛, filo de Nerija, prenis kun si la skribrulaĵon, kaj venis al ili. 15 Kaj ili diris al li: Sidiĝu, kaj voĉlegu ĝin al ni.
 
 Kaj Baru˛ voĉlegis al ili. 16 Kiam ili aŭdis ĉiujn vortojn, ili eksentis teruron unu antaŭ la alia, kaj ili diris al Baru˛: Ni raportos al la reĝo ĉiujn ĉi tiujn vortojn. 17 Kaj ili demandis Baru˛on, dirante: Diru al
 
@@ -5683,9 +5316,7 @@ reĝo Cidkija sendis kaj prenis lin, kaj la reĝo sekrete en sia domo demandis l
 
 diris: Estas: vi estos transdonita en la manon de la reĝo de Babel.
 
-Kaj Jeremia diris al la reĝo Cidkija: Per kio mi pekis antaŭ vi aŭ antaŭ viaj servantoj aŭ antaŭ ĉi tiu popolo, ke vi metis min en mall-
-
-iberejon? 19 Kaj kie estas viaj profetoj, kiuj profetis al vi, ke la reĝo de Babel ne venos kontraŭ vin kaj kontraŭ ĉi tiun landon? 20 Nun
+Kaj Jeremia diris al la reĝo Cidkija: Per kio mi pekis antaŭ vi aŭ antaŭ viaj servantoj aŭ antaŭ ĉi tiu popolo, ke vi metis min en malliberejon? 19 Kaj kie estas viaj profetoj, kiuj profetis al vi, ke la reĝo de Babel ne venos kontraŭ vin kaj kontraŭ ĉi tiun landon? 20 Nun
 
 aŭskultu, mia sinjoro, ho reĝo, mia petego falu antaŭ vi: ne revenigu
 
@@ -5697,9 +5328,7 @@ la bakistoj, ĝis konsumiĝis la tuta pano en la urbo. Tiamaniere Jeremia restis
 
 ĉapitro
 
-1 ŝefatja, filo de Matan, Gedalja, filo de Paŝ˛ur, Juąl, filo de ŝelemja, kaj Paŝ˛ur, filo de Malkija, aŭdis la vortojn, kiujn Jeremia pa-
-
-rolis al la tuta popolo, dirante: 2 Tiele diras la Eternulo: Kiu restos en ĉi tiu urbo, tiu mortos de glavo, de malsato, aŭ de pesto; sed kiu
+1 ŝefatja, filo de Matan, Gedalja, filo de Paŝ˛ur, Juąl, filo de ŝelemja, kaj Paŝ˛ur, filo de Malkija, aŭdis la vortojn, kiujn Jeremia parolis al la tuta popolo, dirante: 2 Tiele diras la Eternulo: Kiu restos en ĉi tiu urbo, tiu mortos de glavo, de malsato, aŭ de pesto; sed kiu
 
 eliros al la ˘aldeoj, tiu restos vivanta, lia animo estos lia akiro, kaj li vivos. 3 Tiele diras la Eternulo: ĉi tiu urbo estos transdonita en la manojn de la militistaro de la reĝo de Babel, kaj li venkoprenos ĝin.
 
@@ -5710,9 +5339,7 @@ eliros al la ˘aldeoj, tiu restos vivanta, lia animo estos lia akiro, kaj li viv
 
 ne estis akvo, sed nur ŝlimo, kaj Jeremia eniĝis en la ŝlimon. 7 Kaj
 
-Ebed-Mele˛, Etiopo, eŭnuko, kiu estis en la domo de la reĝo, aŭdis, ke oni ĵetis Jeremian en la kavon; la reĝo tiam sidis ĉe la Por-
-
-dejo de Benjamen. 8 Tiam Ebed-Meleęliris el la domo de la reĝo,
+Ebed-Mele˛, Etiopo, eŭnuko, kiu estis en la domo de la reĝo, aŭdis, ke oni ĵetis Jeremian en la kavon; la reĝo tiam sidis ĉe la Pordejo de Benjamen. 8 Tiam Ebed-Meleęliris el la domo de la reĝo,
 
 kaj ekparolis al la reĝo, dirante: 9 Mia sinjoro, ho reĝo! malbone agis tiuj homoj, ke ili tion faris al la profeto Jeremia, ke ili ĵetis lin en la kavon: li mortos tie de malsato, ĉar jam en ekzistas pano en la urbo.
 
@@ -5737,9 +5364,7 @@ manojn de tiuj homoj, kiuj celas vian morton. 17 Kaj Jeremia diris al
 Cidkija: Tiele diras la Eternulo, Dio Cebaot, Dio de Izrael: Se vi eliros al la eminentuloj de la reĝo de Babel, via animo restos vivanta,
 
 
-kaj ĉi tiu urbo ne estos forbruligita per fajro, kaj vi kaj via domo vivos; 18 sed se vi ne eliros al la eminentuloj de la reĝo de Babel, tiam ĉi tiu urbo estos transdonita en la manojn de la ˘aldeoj, kaj ili forbruligos ĝin per fajro, kaj vi ne saviĝos el iliaj manoj. 19 Kaj la reĝo Cidkija diris al Jeremia: Mi timas la Judojn, kiuj transkuris al la ˘aldeoj, ke oni ne transdonu min en iliajn manojn, por ke ili mokturmentu min. 20 Tiam Jeremia diris: Oni ne transdonos vin; aŭskul-
-
-tu la voĉon de la Eternulo pri tio, kion mi diras al vi; tiam estos bone al vi, kaj via animo restos vivanta. 21 Sed se vi ne volos eliri, en tia okazo jen estas tio, kion la Eternulo vidigis al mi: 22 Jen ĉiuj virinoj, kiuj restis en la domo de la reĝo de Judujo, estos elkondukitaj al la
+kaj ĉi tiu urbo ne estos forbruligita per fajro, kaj vi kaj via domo vivos; 18 sed se vi ne eliros al la eminentuloj de la reĝo de Babel, tiam ĉi tiu urbo estos transdonita en la manojn de la ˘aldeoj, kaj ili forbruligos ĝin per fajro, kaj vi ne saviĝos el iliaj manoj. 19 Kaj la reĝo Cidkija diris al Jeremia: Mi timas la Judojn, kiuj transkuris al la ˘aldeoj, ke oni ne transdonu min en iliajn manojn, por ke ili mokturmentu min. 20 Tiam Jeremia diris: Oni ne transdonos vin; aŭskultu la voĉon de la Eternulo pri tio, kion mi diras al vi; tiam estos bone al vi, kaj via animo restos vivanta. 21 Sed se vi ne volos eliri, en tia okazo jen estas tio, kion la Eternulo vidigis al mi: 22 Jen ĉiuj virinoj, kiuj restis en la domo de la reĝo de Judujo, estos elkondukitaj al la
 
 eminentuloj de la reĝo de Babel, kaj ili diros: Viaj konsolantoj forlogis vin kaj superfortis vin; viaj piedoj enprofundiĝis en koton, kaj tiuj foriĝis de vi. 23 Kaj ĉiuj viajn edzinojn kaj viajn filojn oni forkondukos al la ˘aldeoj, kaj vi ne saviĝos el iliaj manoj; vi estos kaptita en la manojn de la reĝo de Babel, kaj ĉi tiu urbo estos forbruligita
 
@@ -5752,9 +5377,7 @@ eminentuloj al Jeremia kaj demandis lin, kaj li respondis al ili konforme al ĉi
 
 ĉapitro
 
-1 En la naŭa jaro de Cidkija, reĝo de Judujo, en la deka monato, venis Nebukadnecar, reĝo de Babel, kun sia tuta militistaro al Jerusa-
-
-lem, kaj eksieĝis ĝin. 2 En la dek-unua jaro de Cidkija, en la kvara
+1 En la naŭa jaro de Cidkija, reĝo de Judujo, en la deka monato, venis Nebukadnecar, reĝo de Babel, kun sia tuta militistaro al Jerusalem, kaj eksieĝis ĝin. 2 En la dek-unua jaro de Cidkija, en la kvara
 
 monato, en la naŭa tago de la monato, oni faris enrompon en la
 
@@ -5768,9 +5391,7 @@ Babel buĉis la filojn de Cidkija en Ribla antaŭ liaj okuloj, kaj ĉiujn eminen
 
 Cidkija li blindigis, kaj li ligis lin per katenoj, por forkonduki lin en Babelon. 8 Kaj la domon de la reĝo kaj la domojn de la popolo la
 
-˘aldeoj forbruligis per fajro, kaj la muregojn de Jerusalem ili detruis. 9 Kaj la ceteran popolon, kiu restis en la urbo, kaj la transkurintojn, kiuj transkuris al li, kaj la tutan reston de la popolo Nebuza-
-
-radan, estro de la korpogardistoj, forkondukis en Babelon. 10 Sed la
+˘aldeoj forbruligis per fajro, kaj la muregojn de Jerusalem ili detruis. 9 Kaj la ceteran popolon, kiu restis en la urbo, kaj la transkurintojn, kiuj transkuris al li, kaj la tutan reston de la popolo Nebuzaradan, estro de la korpogardistoj, forkondukis en Babelon. 10 Sed la
 
 malriĉulojn el la popolo, kiuj nenion havis, Nebuzaradan, estro de
 
@@ -5792,9 +5413,7 @@ Izrael: Jen Mi plenumos Miajn vortojn pri ĉi tiu urbo al malbono,
 
 ne al bono, kaj ili plenumiĝos antaŭ via vizaĝo en tiu tempo. 17 Sed
 
-vin Mi savos en tiu tempo, diras la Eternulo, kaj vi ne estos transdonita en la manojn de tiuj homoj, kiujn vi timas. 18 ĉar Mi forsa-
-
-vos vin, kaj vi ne falos de glavo, kaj via animo estos via akiro; ĉar vi fidis Min, diras la Eternulo.
+vin Mi savos en tiu tempo, diras la Eternulo, kaj vi ne estos transdonita en la manojn de tiuj homoj, kiujn vi timas. 18 ĉar Mi forsavos vin, kaj vi ne falos de glavo, kaj via animo estos via akiro; ĉar vi fidis Min, diras la Eternulo.
 
 ĉapitro
 
@@ -5813,9 +5432,7 @@ al Gedalja, filo de A˛ikam, en Micpan, kaj ekloĝis kun li inter la popolo, kiu
 
 7 Kiam ĉiuj militestroj, kiuj estis sur la kampo, ili kaj iliaj homoj, aŭdis, ke la reĝo de Babel starigis Gedaljan, filon de A˛ikam, kiel
 
-estron de la lando, kaj ke li metis sub lian regadon la virojn, virinojn, infanojn, kaj malriĉulojn de la lando, kiuj ne estis transloĝi-
-
-gitaj en Babelon, 8 tiam ili venis al Gedalja en Micpan: Iŝmael, filo
+estron de la lando, kaj ke li metis sub lian regadon la virojn, virinojn, infanojn, kaj malriĉulojn de la lando, kiuj ne estis transloĝigitaj en Babelon, 8 tiam ili venis al Gedalja en Micpan: Iŝmael, filo
 
 de Netanja, Joąnan kaj Jonatan, filoj de Karea˛, Seraja, filo de Tan-
 
@@ -5862,9 +5479,7 @@ korpo, kaj en iliaj manoj estis donacoj kaj olibano, por alporti ilin
 
 en la domon de la Eternulo. 6 Kaj Iŝmael, filo de Netanja, eliris al ili renkonte el Micpa, irante kaj plorante; kaj kiam li atingis ilin, li diris al ili: Iru al Gedalja, filo de A˛ikam. 7 Sed kiam ili venis en la mezon de la urbo, Iŝmael, filo de Netanja, kune kun la homoj, kiuj estis kun li, buĉis ilin kaj ĵetis en kavon. 8 Tamen troviĝis inter ili dek
 
-homoj, kiuj diris al Iŝmael: Ne mortigu nin, ĉar ni havas sur la kampo abundajn provizojn da tritiko, hordeo, oleo, kaj mielo. Kaj li hal-
-
-tis, kaj ne mortigis ilin kune kun iliaj fratoj. 9 La kavo, en kiun Iŝmael ĵetis ĉiujn kadavrojn de la homoj, kiujn li mortigis samtempe
+homoj, kiuj diris al Iŝmael: Ne mortigu nin, ĉar ni havas sur la kampo abundajn provizojn da tritiko, hordeo, oleo, kaj mielo. Kaj li haltis, kaj ne mortigis ilin kune kun iliaj fratoj. 9 La kavo, en kiun Iŝmael ĵetis ĉiujn kadavrojn de la homoj, kiujn li mortigis samtempe
 
 kiel Gedaljan, estis tiu, kiun faris la reĝo Asa kontraŭ Baaŝa, reĝo de Izrael; ĝin Iŝmael, filo de Netanja, plenigis per mortigitoj. 10 Kaj Iŝmael kaptis la tutan restaĵon de la popolo, kiu estis en Micpa, la
 
@@ -5886,9 +5501,7 @@ Joąnan kun ok homoj kaj iris al la Amonidoj. 16 Joąnan, filo de
 
 Karea˛, kaj ĉiuj militestroj, kiuj estis kun li, prenis la tutan restaĵon de la popolo, kiun li revenigis de Iŝmael, filo de Netanja, el Micpa,
 
-post kiam ĉi tiu mortigis Gedaljan, filon de A˛ikam: virojn, militistojn, virinojn, infanojn, kaj eŭnukojn, kiujn li revenigis el Gibe-
-
-on. 17 Kaj ili iris kaj haltis ĉe la gastejo Kimham, apud Bet-Leęm,
+post kiam ĉi tiu mortigis Gedaljan, filon de A˛ikam: virojn, militistojn, virinojn, infanojn, kaj eŭnukojn, kiujn li revenigis el Gibeon. 17 Kaj ili iris kaj haltis ĉe la gastejo Kimham, apud Bet-Leęm,
 
 por direkti sin al Egiptujo, 18 for de la ˘aldeoj; ĉar ili timis ilin pro tio, ke Iŝmael, filo de Netanja, mortigis Gedaljan, filon de A˛ikam,
 
@@ -6040,9 +5653,7 @@ Tion, kion vi diris al ni en la nomo de la Eternulo, ni ne obeos al vi; 17 sed n
 
 bone, kaj malbonon ni ne vidis. 18 Sed de tiu tempo, kiam ni ĉesis
 
-incensi al la reĝino de la ĉielo kaj verŝi al ŝi verŝoferojn, ĉio mankas al ni, kaj ni pereas de glavo kaj de malsato. 19 Kaj kiam ni incensas al la reĝino de la ĉielo kaj verŝas al ŝi verŝoferojn, ĉu sen la scio de niaj edzoj ni faras al ŝi kukojn kun ŝia bildo kaj verŝas al ŝi verŝoferojn? 20 Tiam Jeremia diris al la tuta popolo, pri la viroj kaj virinoj, kaj pri ĉiuj el la popolo, kiuj respondis al li: 21 uste tiun incen-sadon, kiun vi faradis en la urboj de Judujo kaj sur la stratoj de Je-
-
-rusalem, vi kaj viaj patroj, viaj reĝoj kaj viaj eminentuloj kaj la popolo de la lando—ĝuste tion la Eternulo ja rememoris, kaj ĝi atingis
+incensi al la reĝino de la ĉielo kaj verŝi al ŝi verŝoferojn, ĉio mankas al ni, kaj ni pereas de glavo kaj de malsato. 19 Kaj kiam ni incensas al la reĝino de la ĉielo kaj verŝas al ŝi verŝoferojn, ĉu sen la scio de niaj edzoj ni faras al ŝi kukojn kun ŝia bildo kaj verŝas al ŝi verŝoferojn? 20 Tiam Jeremia diris al la tuta popolo, pri la viroj kaj virinoj, kaj pri ĉiuj el la popolo, kiuj respondis al li: 21 uste tiun incen-sadon, kiun vi faradis en la urboj de Judujo kaj sur la stratoj de Jerusalem, vi kaj viaj patroj, viaj reĝoj kaj viaj eminentuloj kaj la popolo de la lando—ĝuste tion la Eternulo ja rememoris, kaj ĝi atingis
 
 Lian koron. 22 Kaj la Eternulo ne plu povis toleri viajn malbonajn
 
@@ -6083,13 +5694,9 @@ de tiuj, kiuj celas lian morton, kiel Mi transdonis Cidkijan, reĝon de Judujo, 
 
 Nerija, kiam ĉi tiu skribis tiujn vortojn en libron sub diktado de Jeremia, en la kvara jaro de Jehojakim, filo de Joŝija, reĝo de Judujo:
 
-2 Tiele diras la Eternulo, Dio de Izrael, pri vi, ho Baru˛: 3 Vi diris: Ve al mi! ĉar la Eternulo aldonis malĝojon al mia suferado; mi laciĝis de mia ĝemado, kaj mi ne trovas ripozon. 4 Tiele diru al li: Tie-
+2 Tiele diras la Eternulo, Dio de Izrael, pri vi, ho Baru˛: 3 Vi diris: Ve al mi! ĉar la Eternulo aldonis malĝojon al mia suferado; mi laciĝis de mia ĝemado, kaj mi ne trovas ripozon. 4 Tiele diru al li: Tiele diras la Eternulo: Jen tion, kion Mi konstruis, Mi detruas, kaj kion Mi plantis, tion Mi elradikigas, ĉi tiun tutan Mian landon; 5 kaj vi
 
-le diras la Eternulo: Jen tion, kion Mi konstruis, Mi detruas, kaj kion Mi plantis, tion Mi elradikigas, ĉi tiun tutan Mian landon; 5 kaj vi
-
-postulas por vi grandaĵon! Ne postulu; ĉar jen Mi venigos malbonon sur ĉiun karnon, diras la Eternulo, sed al vi Mi donos vian ani-
-
-mon kiel akiron sur ĉiuj lokoj, kien vi iros.
+postulas por vi grandaĵon! Ne postulu; ĉar jen Mi venigos malbonon sur ĉiun karnon, diras la Eternulo, sed al vi Mi donos vian animon kiel akiron sur ĉiuj lokoj, kien vi iros.
 
 ĉapitro
 
@@ -6143,9 +5750,7 @@ reĝo de Egiptujo, estas nur bruo; li preterlasis la difinitan tempon.
 
 18 Kiel Mi vivas, diras la Reĝo, kies nomo estas Eternulo Cebaot, li
 
-venos kiel Tabor inter la montoj kaj kiel Karmel ĉe la maro. 19 Pretigu al vi ĉion, kio estas necesa por elmigro, ho loĝantino, filino de Egiptujo; ĉar Nof estos ruinigita kaj dezertigita, ke neniu en ĝi lo-
-
-ĝos. 20 Tre bela bovidino estas Egiptujo; sed de nordo venas jam la
+venos kiel Tabor inter la montoj kaj kiel Karmel ĉe la maro. 19 Pretigu al vi ĉion, kio estas necesa por elmigro, ho loĝantino, filino de Egiptujo; ĉar Nof estos ruinigita kaj dezertigita, ke neniu en ĝi loĝos. 20 Tre bela bovidino estas Egiptujo; sed de nordo venas jam la
 
 buĉonto. 21 Ankaŭ ĝiaj dungitoj interne de ĝi estas kiel bone nutritaj bovidoj; sed ili ankaŭ turnis sin malantaŭen, kune forkuris, ne povis kontraŭstari; ĉar la tago de ilia malfeliĉo venis sur ilin, la tem-po de ilia puno. 22 ia voĉo sonos kiel voĉo de serpento; ĉar ili iros kun militistaro, kaj kun hakiloj ili venos al ĝi, kiel lignohakistoj.
 
@@ -6162,9 +5767,7 @@ ilian morton, kaj en la manojn de Nebukadnecar, reĝo de Babel, kaj
 
 en la manojn de liaj servantoj; sed poste ĝi estos loĝata, kiel en la
 
-tempo antaŭa, diras la Eternulo. 27 Sed vi ne timu, ho Mia servanto Jakob, kaj ne tremu, ho Izrael; ĉar jen Mi savos vin el malprok-
-
-sime kaj vian idaron el la lando de ilia kaptiteco, kaj Jakob revenos
+tempo antaŭa, diras la Eternulo. 27 Sed vi ne timu, ho Mia servanto Jakob, kaj ne tremu, ho Izrael; ĉar jen Mi savos vin el malproksime kaj vian idaron el la lando de ilia kaptiteco, kaj Jakob revenos
 
 kaj vivos trankvile kaj pace, kaj neniu lin timigos. 28 Vi ne timu, ho Mia servanto Jakob, diras la Eternulo, ĉar Mi estas kun vi; ĉar Mi
 
@@ -6195,9 +5798,7 @@ maro; tien Li destinis ĝin.
 
 1 Pri Moab: Tiele diras la Eternulo Cebaot, Dio de Izrael: Ve al Nebo! ĉar ĝi estas ruinigita; hontigita kaj venkoprenita estas Kirjataim; hontigita kaj tremigita estas la fortikaĵo. 2 Jam ne ekzistas la gloro de Moab; en Heŝbon oni intencas kontraŭ ĝi malbonon, dirante: Ni
 
-iru, kaj ni ekstermu ĝin, ke ĝi ne plu estu popolo. Ankaŭ vi, ho Madmen, eksilentu; vin persekutos glavo. 3 Kriadon oni aŭdas de ˘or-
-
-onaim, tie estas ruinigado kaj granda malfeliĉo. 4 Disbatita estas
+iru, kaj ni ekstermu ĝin, ke ĝi ne plu estu popolo. Ankaŭ vi, ho Madmen, eksilentu; vin persekutos glavo. 3 Kriadon oni aŭdas de ˘oronaim, tie estas ruinigado kaj granda malfeliĉo. 4 Disbatita estas
 
 Moab; ĝiaj infanoj laŭte krias. 5 Kiuj supreniras al Lu˛it, tiuj iras kun plorado; ĉe la malsuprenirado de ˘oronaim la malamikoj aŭdas
 
@@ -6222,9 +5823,7 @@ diru: Kiele disrompiĝis la forta vergo, la belega bastono! 18 Iru malsupren de 
 
 Dibon; ĉar la ruiniganto de Moab elpaŝis kontraŭ vin kaj detruis
 
-viajn fortikaĵojn. 19 Staru ĉe la vojo kaj rigardu, ho loĝantino de Aro-er; demandu la forkuranton kaj la forsaviĝanton, kaj diru: Kio fariĝis? 20 Hontigita estas Moab, ĉar li estas frapita; ploru kaj kriu, sciigu en Arnon, ke Moab estas ruinigita. 21 Juĝo venis kontraŭ la lan-
-
-do de la ebenaĵo, kontraŭ ˘olon, Jahac, kaj Mefaat, 22 kontraŭ Dibon, Nebo, kaj Bet-Diblataim, 23 kontraŭ Kirjataim, Bet-Gamul, kaj
+viajn fortikaĵojn. 19 Staru ĉe la vojo kaj rigardu, ho loĝantino de Aro-er; demandu la forkuranton kaj la forsaviĝanton, kaj diru: Kio fariĝis? 20 Hontigita estas Moab, ĉar li estas frapita; ploru kaj kriu, sciigu en Arnon, ke Moab estas ruinigita. 21 Juĝo venis kontraŭ la lando de la ebenaĵo, kontraŭ ˘olon, Jahac, kaj Mefaat, 22 kontraŭ Dibon, Nebo, kaj Bet-Diblataim, 23 kontraŭ Kirjataim, Bet-Gamul, kaj
 
 Bet-Meon, 24 kontraŭ Keriot kaj Bocra, kaj kontraŭ ĉiuj urboj de la
 
@@ -6310,9 +5909,7 @@ saĝo en Teman? ĉu la filoj jam ne havas konsilon? ĉu ilia saĝeco
 
 malaperis? 8 Forkuras, turnis sian dorson, kaj profunde sin kaŝas la
 
-loĝantoj de Dedan; ĉar malfeliĉon de Esav Mi venigis sur lin, la tempon de lia puno. 9 Kiam venos al vi vinberkolektantoj, ili ne resti-
-
-gos forgesitajn berojn; se venos ŝtelistoj en la nokto, ili rabos plenan kvanton. 10 ĉar Mi nudigis Esavon, Mi malkaŝis liajn sekretajn
+loĝantoj de Dedan; ĉar malfeliĉon de Esav Mi venigis sur lin, la tempon de lia puno. 9 Kiam venos al vi vinberkolektantoj, ili ne restigos forgesitajn berojn; se venos ŝtelistoj en la nokto, ili rabos plenan kvanton. 10 ĉar Mi nudigis Esavon, Mi malkaŝis liajn sekretajn
 
 rifuĝejojn, por ke li ne povu sin kaŝi; ekstermitaj estas lia idaro, liaj fratoj, kaj liaj najbaroj, kaj li jam ne ekzistas. 11 Restigu viajn orfojn, Mi konservos ilian vivon; kaj viaj vidvinoj fidu Min. 12 ĉar tiele diras la Eternulo: Jen tiuj, kiuj ne meritis trinki la pokalon, tamen ĝin trs; ĉu vi do povas resti nepunita? vi ne restos nepunita, sed vi
 
@@ -6362,9 +5959,7 @@ vi. 31 Leviĝu, iru kontraŭ popolon trankvilan, kiu sidas en sendanĝereco, dir
 
 izolite. 32 Kaj iliaj kameloj estos forrabitaj, kaj la multo de iliaj brutoj fariĝos rabakiro; kaj Mi dispelos ilin al ĉiuj ventoj, ilin, kiuj tondas la harojn sur la tempioj, kaj de ĉiuj flankoj Mi venigos ilian malfeliĉon, diras la Eternulo. 33 Kaj ˘acor fariĝos loĝejo de ŝakaloj, eterna dezerto; neniu tie restos, kaj neniu homido tie loĝos.
 
-34 Jen estas la vorto de la Eternulo, kiu aperis al la profeto Jeremia pri Elam, en la komenco de la reĝado de Cidkija, reĝo de Judu-
-
-jo: 35 Tiele diras la Eternulo Cebaot: Jen Mi rompos la pafarkon de
+34 Jen estas la vorto de la Eternulo, kiu aperis al la profeto Jeremia pri Elam, en la komenco de la reĝado de Cidkija, reĝo de Judujo: 35 Tiele diras la Eternulo Cebaot: Jen Mi rompos la pafarkon de
 
 Elam, ilian ĉefan forton. 36 Kaj Mi venigos sur Elamon kvar ventojn
 
@@ -6454,9 +6049,7 @@ kontraŭ Babelon, ĉiujn, kiuj streĉas pafarkon; stariĝu tendare ĉirkaŭ ĝi,
 
 stratoj, kaj ĉiuj ĝiaj militistoj pereos en tiu tago, diras la Eternulo.
 
-31 Jen Mi estas kontraŭ vi, ho malhumilulo, diras la Sinjoro, la Eternulo Cebaot; ĉar venis via tago, la tempo de via puno. 32 Kaj la mal-
-
-humilulo falpuŝiĝos kaj falos, kaj neniu lin levos; kaj Mi ekbruligos
+31 Jen Mi estas kontraŭ vi, ho malhumilulo, diras la Sinjoro, la Eternulo Cebaot; ĉar venis via tago, la tempo de via puno. 32 Kaj la malhumilulo falpuŝiĝos kaj falos, kaj neniu lin levos; kaj Mi ekbruligos
 
 fajron en liaj urboj, kaj ĝi ekstermos ĉiujn liajn ĉirkaŭaĵojn.
 
@@ -6466,9 +6059,7 @@ Izrael kune kun la idoj de Jehuda; kaj ĉiuj iliaj kaptintoj forte ilin tenas, n
 
 tero skuiĝos kaj la loĝantoj de Babel ektremos. 35 Glavo falu sur la
 
-˘aldeojn, diras la Eternulo, sur la loĝantojn de Babel, sur ĝiajn eminentulojn kaj saĝulojn; 36 glavo sur la antaŭdiristojn, ke ili mal-
-
-saĝiĝu; glavo sur ĝiajn heroojn, ke ili senkuraĝiĝu; 37 glavo sur ĝiajn ĉevalojn kaj sur ĝiajn ĉarojn, kaj sur ĉiujn diversgentajn loĝantojn,
+˘aldeojn, diras la Eternulo, sur la loĝantojn de Babel, sur ĝiajn eminentulojn kaj saĝulojn; 36 glavo sur la antaŭdiristojn, ke ili malsaĝiĝu; glavo sur ĝiajn heroojn, ke ili senkuraĝiĝu; 37 glavo sur ĝiajn ĉevalojn kaj sur ĝiajn ĉarojn, kaj sur ĉiujn diversgentajn loĝantojn,
 
 kiuj estas en ĝi, ke ili fariĝu kiel virinoj; glavo sur ĝiajn trezorojn, ke ili estu disrabitaj. 38 Sekeco trafu ĝiajn akvojn, ke ili malaperu; ĉar tio estas lando de idoloj, kaj pri siaj monstroj ili fanfaronas. 39 Tial tie ekloĝos stepaj bestoj kaj ŝakaloj, kaj strutoj en ĝi loĝos; ĝi neniam plu estos loĝata, kaj neniu tie havos domon en ĉiuj venontaj
 
@@ -6541,10 +6132,7 @@ gento de Lia heredo; Eternulo Cebaot estas Lia nomo.
 
 naciojn, kaj per vi Mi ekstermis regnojn; 21 Mi frakasis per vi ĉevalon kaj ĝian rajdanton, Mi frakasis per vi ĉaron kaj ĝian veturanton;
 
-22 Mi frakasis per vi viron kaj virinon, Mi frakasis per vi maljunulon kaj junulon, Mi frakasis per vi junulon kaj junulinon; 23 Mi fra-
-
-
-kasis per vi paŝtiston kaj lian ŝafaron, Mi frakasis per vi terlaboriston kaj lian jungaĵon, Mi frakasis per vi komandantojn kaj estrojn.
+22 Mi frakasis per vi viron kaj virinon, Mi frakasis per vi maljunulon kaj junulon, Mi frakasis per vi junulon kaj junulinon; 23 Mi frakasis per vi paŝtiston kaj lian ŝafaron, Mi frakasis per vi terlaboriston kaj lian jungaĵon, Mi frakasis per vi komandantojn kaj estrojn.
 
 24 Kaj Mi repagos al Babel kaj al ĉiuj loĝantoj de ˘aldeujo pro ilia
 
@@ -6558,19 +6146,13 @@ Mi rulĵetos vin de la rokoj kaj faros vin monto de brulo. 26 Oni ne
 
 prenos el vi angulŝtonon, nek ŝtonon por fundamento, sed vi estos
 
-eterna ruino, diras la Eternulo. 27 Levu standardon en la lando, blovu per trumpeto inter la nacioj, armu kontraŭ ĝin popolojn, kun-
+eterna ruino, diras la Eternulo. 27 Levu standardon en la lando, blovu per trumpeto inter la nacioj, armu kontraŭ ĝin popolojn, kunvoku kontraŭ ĝin la regnojn de Ararat, Mini, kaj Aŝkenaz; starigu
 
-voku kontraŭ ĝin la regnojn de Ararat, Mini, kaj Aŝkenaz; starigu
-
-kontraŭ ĝin militestron, alkonduku ĉevalojn kiel pikantajn skarabojn. 28 Armu kontraŭ ĝin popolojn, la reĝojn de Medujo, ĝiajn ko-
-
-mandantojn kaj ĉiujn ĝiajn estrojn, kaj la tutan landaron, super kiu
+kontraŭ ĝin militestron, alkonduku ĉevalojn kiel pikantajn skarabojn. 28 Armu kontraŭ ĝin popolojn, la reĝojn de Medujo, ĝiajn komandantojn kaj ĉiujn ĝiajn estrojn, kaj la tutan landaron, super kiu
 
 ĝi regas. 29 Kaj la tero skuiĝas kaj tremas, ĉar plenumiĝas super Babel la intencoj de la Eternulo, por fari la landon de Babel dezerto,
 
-en kiu neniu loĝas. 30 La herooj de Babel ĉesis batali, ili restis en la fortikaĵoj; malaperis ilia forto, ili fariĝis kiel virinoj; ĝiaj loĝejoj ekbrulis, ĝiaj rigliloj estas rompitaj. 31 Kuranto kuras renkonte al kuranto, sciiganto renkonte al sciiganto, por raporti al la reĝo de Ba-
-
-bel, ke lia urbo estas venkoprenita ĉe ĉiuj flankoj, 32 ke la transirejoj estas okupitaj, la fortikaĵoj brulas per fajro, kaj la militistojn atakis teruro.
+en kiu neniu loĝas. 30 La herooj de Babel ĉesis batali, ili restis en la fortikaĵoj; malaperis ilia forto, ili fariĝis kiel virinoj; ĝiaj loĝejoj ekbrulis, ĝiaj rigliloj estas rompitaj. 31 Kuranto kuras renkonte al kuranto, sciiganto renkonte al sciiganto, por raporti al la reĝo de Babel, ke lia urbo estas venkoprenita ĉe ĉiuj flankoj, 32 ke la transirejoj estas okupitaj, la fortikaĵoj brulas per fajro, kaj la militistojn atakis teruro.
 
 33 ĉar tiele diras la Eternulo Cebaot, Dio de Izrael: La filino de
 
@@ -6589,13 +6171,9 @@ pro vi, Mi sekigos ĝian maron kaj Mi senakvigos ĝian fonton. 37 Kaj
 
 Babel fariĝos amaso da ŝtonoj, loĝejo de ŝakaloj, objekto de teruro
 
-kaj mokado, kaj neniu en ĝi loĝos. 38 Ili ĉiuj blekegos kiel junaj leonoj, krios kiel leonidoj. 39 Dum ilia varmegiĝo Mi faros al ili festenon, kaj Mi ebriigos ilin, por ke ili fariĝu gajaj kaj ekdormu per eter-na dormo kaj ne vekiĝu, diras la Eternulo. 40 Mi kondukos ilin mal-
+kaj mokado, kaj neniu en ĝi loĝos. 38 Ili ĉiuj blekegos kiel junaj leonoj, krios kiel leonidoj. 39 Dum ilia varmegiĝo Mi faros al ili festenon, kaj Mi ebriigos ilin, por ke ili fariĝu gajaj kaj ekdormu per eter-na dormo kaj ne vekiĝu, diras la Eternulo. 40 Mi kondukos ilin malsupren, kiel ŝafidojn al la buĉo, kiel ŝafojn kun kaproj. 41 Kiele prenita estas ŝeŝa˛! kaj kaptita la gloro de la tuta mondo! kiele Babel
 
-supren, kiel ŝafidojn al la buĉo, kiel ŝafojn kun kaproj. 41 Kiele prenita estas ŝeŝa˛! kaj kaptita la gloro de la tuta mondo! kiele Babel
-
-fariĝis objekto de teruro inter la popoloj! 42 Leviĝis kontraŭ Babelon la maro kaj kovris ĝin per la multego de siaj ondoj. 43 iaj ur-
-
-boj fariĝis dezerto, tero seka kaj senviva, tero, sur kiu neniu loĝas
+fariĝis objekto de teruro inter la popoloj! 42 Leviĝis kontraŭ Babelon la maro kaj kovris ĝin per la multego de siaj ondoj. 43 iaj urboj fariĝis dezerto, tero seka kaj senviva, tero, sur kiu neniu loĝas
 
 kaj tra kiu neniu homido trairas. 44 Kaj Mi punos Belon en Babel, Mi
 
@@ -6611,10 +6189,7 @@ la tero estos perforteco, unu reganto kontraŭ alia reganto. 47 Tial jen venos t
 
 estos hontigita, kaj ĉiuj ĝiaj mortigitoj falos meze de ĝi. 48 Kaj ĝojkantos pri Babel la ĉielo kaj la tero, kaj ĉio, kio estas sur ili; ĉar el la nordo venos al ĝi ruinigantoj, diras la Eternulo. 49 Kiel Babel faligis la mortigitojn de Izrael, tiel ankaŭ en Babel falos mortigitoj el la tuta lando. 50 Vi, kiuj forsaviĝis de glavo, iru, ne haltu; en mal-proksimeco rememoru la Eternulon, kaj Jerusalem sin levu en via
 
-koro. 51 Ni hontis, kiam ni aŭdis la insulton; honto kovris nian vizaĝon, kiam fremduloj eniris en la sanktejon de la domo de la Eter-
-
-
-nulo. 52 Tial jen venos tempo, diras la Eternulo, kiam Mi vizitos
+koro. 51 Ni hontis, kiam ni aŭdis la insulton; honto kovris nian vizaĝon, kiam fremduloj eniris en la sanktejon de la domo de la Eternulo. 52 Tial jen venos tempo, diras la Eternulo, kiam Mi vizitos
 
 ĝiajn idolojn, kaj en la tuta lando ĝemos morte-vunditoj. 53 Eĉ se
 
@@ -6624,9 +6199,7 @@ la Eternulo ruinigas Babelon kaj pereigas ĝin kun ĝia granda bruo;
 
 iliaj ondoj bruas kiel granda akvo, aŭdiĝas ilia malkvieta voĉo. 56 ĉar venos sur ĝin, sur Babelon, ruiniganto, kaj kaptitaj estos ĝiaj herooj, rompitaj estos iliaj pafarkoj; ĉar la Eternulo, Dio de repagado, nepre repagos. 57 Mi ebriigos ĝiajn eminentulojn, saĝulojn, komandantojn, estrojn, kaj heroojn, kaj ili ekdormos per eterna dormo kaj
 
-ne vekiĝos, diras la Reĝo, kies nomo estas Eternulo Cebaot. 58 Tiele diras la Eternulo Cebaot: La larĝaj muregoj de Babel estos sub-
-
-fositaj, kaj ĝiaj altaj pordegoj estos forbruligitaj per fajro; kaj vana fariĝos la penado de la popoloj, kaj gentoj estos lacigintaj sin por
+ne vekiĝos, diras la Reĝo, kies nomo estas Eternulo Cebaot. 58 Tiele diras la Eternulo Cebaot: La larĝaj muregoj de Babel estos subfositaj, kaj ĝiaj altaj pordegoj estos forbruligitaj per fajro; kaj vana fariĝos la penado de la popoloj, kaj gentoj estos lacigintaj sin por
 
 fajro.
 
@@ -6686,9 +6259,7 @@ kiuj transkuris al la reĝo de Babel, kaj la ceteran popolamason forkondukis Neb
 
 la malriĉuloj de la lando Nebuzaradan, la estro de la korpogardistoj,
 
-restigis, ke ili estu vinberistoj kaj terkultivistoj. 17 La kuprajn kolonojn, kiuj estis en la domo de la Eternulo, kaj la bazaĵojn kaj la kupran maron, kiuj estis en la domo de la Eternulo, la ˘aldeoj disrom-
-
-pis kaj forportis ilian tutan kupron en Babelon. 18 Kaj la potojn kaj
+restigis, ke ili estu vinberistoj kaj terkultivistoj. 17 La kuprajn kolonojn, kiuj estis en la domo de la Eternulo, kaj la bazaĵojn kaj la kupran maron, kiuj estis en la domo de la Eternulo, la ˘aldeoj disrompis kaj forportis ilian tutan kupron en Babelon. 18 Kaj la potojn kaj
 
 la ŝovelilojn kaj la tranĉilojn kaj la aspergajn kalikojn kaj la kulerojn kaj ĉiujn kuprajn vazojn, kiuj estis uzataj ĉe la servado, ili forprenis. 19 Kaj la tasojn kaj la karbujojn kaj la aspergajn kalikojn kaj la potojn kaj la lucernojn kaj la kulerojn kaj la verŝilojn, kiuj estis aŭ el oro aŭ el arĝento, prenis la estro de la korpogardistoj. 20 Koncerne la du kolonojn, la unu maron, la dek du kuprajn bovojn, kiuj servis kiel subtenilo, kiujn faris la reĝo Salomono por la domo de la
 
@@ -6702,10 +6273,7 @@ granatoj. 23 Da granatoj estis sur ĉiu flanko naŭdek ses; la nombro
 
 de la granatoj ĉirkaŭ la krono estis cent. 24 Kaj la korpogardistestro prenis la ĉefpastron Seraja kaj la duan pastron Cefanja kaj la tri
 
-pordogardistojn. 25 Kaj el la urbo li prenis unu korteganon, kiu estis super la militistoj, kaj sep virojn el la adjutantoj de la reĝo, kiuj troviĝis en la urbo, kaj la skribiston de la militestro, kiu enregistra-1526
-
-
-dis militistojn el la popolo de la lando, kaj sesdek homojn el la popolo de la lando, kiuj troviĝis en la urbo. 26 Ilin prenis Nebuzaradan, la estro de la korpogardistoj, kaj forkondukis al la reĝo de Babel en
+pordogardistojn. 25 Kaj el la urbo li prenis unu korteganon, kiu estis super la militistoj, kaj sep virojn el la adjutantoj de la reĝo, kiuj troviĝis en la urbo, kaj la skribiston de la militestro, kiu enregistradis militistojn el la popolo de la lando, kaj sesdek homojn el la popolo de la lando, kiuj troviĝis en la urbo. 26 Ilin prenis Nebuzaradan, la estro de la korpogardistoj, kaj forkondukis al la reĝo de Babel en
 
 Riblan. 27 Kaj la reĝo de Babel frapis ilin kaj mortigis ilin en Ribla, en la lando ˘amat. Tiamaniere Jehuda estis elhejmigita el sia lando. 28 Jen estas la kvanto de la popolo, kiun Nebukadnecar elhejmigis: en la sepa jaro tri mil dudek tri Judojn; 29 en la dek-oka jaro de Nebukadnecar okcent tridek du homojn el Jerusalem; 30 en la dudek-tria jaro de Nebukadnecar la korpogardistestro Nebuzaradan
 
@@ -7592,9 +7160,7 @@ ili haltis, iliaj flugiloj malleviĝis. 25 Kiam aŭdiĝis voĉo el super la firm
 
 siajn flugilojn. 26 Supre de la firmamento, kiu estis super iliaj kapoj, estis io, aspektanta kiel safiro, havanta la formon de trono; kaj super la bildo de la trono estis kvazaŭ bildo de homo, sidanta sur ĝi.
 
-27 Kaj mi vidis kvazaŭ helegan brilon, kvazaŭ fajron interne kaj ĉirkaŭe, de la bildo de liaj lumboj supren kaj de la bildo de liaj lum-
-
-boj malsupren; mi vidis aspekton de fajro kaj brilon ĉirkaŭ de li.
+27 Kaj mi vidis kvazaŭ helegan brilon, kvazaŭ fajron interne kaj ĉirkaŭe, de la bildo de liaj lumboj supren kaj de la bildo de liaj lumboj malsupren; mi vidis aspekton de fajro kaj brilon ĉirkaŭ de li.
 
 
 Kiel la aspekto de ĉielarko, kiu montriĝas en la nuboj en la tempo
@@ -7650,9 +7216,7 @@ Izrael; 6 ne al multaj popoloj kun nekomprenebla lingvo kaj malfacila parolado, 
 
 sendus vin, eĉ ili aŭskultus vin. 7 Sed la domo de Izrael ne volos
 
-aŭskulti vin, ĉar ili ne volas aŭskulti Min; ĉar la tuta domo de Izrael havas malmolan frunton kaj obstinan koron. 8 Jen Mi faris vian vi-zaĝon forta kontraŭ iliaj vizaĝoj kaj vian frunton forta kontraŭ iliaj fruntoj. 9 Mi faris vian frunton kiel diamanto pli forta ol siliko; ne timu ilin, kaj ne sentu teruron antaŭ ili, ĉar ili estas domo malobeema. 10 Kaj Li diris al mi: Ho filo de homo, ĉiujn Miajn vortojn, ki-
-
-ujn Mi parolos al vi, prenu en vian koron kaj aŭskultu per viaj oreloj. 11 Kaj iru al la elpelitoj, al la filoj de via popolo, kaj parolu al ili, kaj diru al ili: Tiele diras la Sinjoro, la Eternulo—tute egale, ĉu ili aŭskultos aŭ ne aŭskultos.
+aŭskulti vin, ĉar ili ne volas aŭskulti Min; ĉar la tuta domo de Izrael havas malmolan frunton kaj obstinan koron. 8 Jen Mi faris vian vi-zaĝon forta kontraŭ iliaj vizaĝoj kaj vian frunton forta kontraŭ iliaj fruntoj. 9 Mi faris vian frunton kiel diamanto pli forta ol siliko; ne timu ilin, kaj ne sentu teruron antaŭ ili, ĉar ili estas domo malobeema. 10 Kaj Li diris al mi: Ho filo de homo, ĉiujn Miajn vortojn, kiujn Mi parolos al vi, prenu en vian koron kaj aŭskultu per viaj oreloj. 11 Kaj iru al la elpelitoj, al la filoj de via popolo, kaj parolu al ili, kaj diru al ili: Tiele diras la Sinjoro, la Eternulo—tute egale, ĉu ili aŭskultos aŭ ne aŭskultos.
 
 12 Kaj levis min la spirito, kaj mi ekaŭdis malantaŭ mi grandan
 
@@ -7720,9 +7284,7 @@ sur ĝi, vi portos sur vi ilian malpiecon. 5 La jarojn de ilia malpieco Mi kalku
 
 vi la malpiecon de la domo de Izrael. 6 Kiam vi tion plenumos, tiam
 
-denove kuŝiĝu sur vian dekstran flankon, kaj portu sur vi la malpiecon de la domo de Jehuda dum kvardek tagoj; ĉiun tagon Mi kalku-
-
-los al vi kiel jaron. 7 Kaj kontraŭ la sieĝatan Jerusalemon direktu
+denove kuŝiĝu sur vian dekstran flankon, kaj portu sur vi la malpiecon de la domo de Jehuda dum kvardek tagoj; ĉiun tagon Mi kalkulos al vi kiel jaron. 7 Kaj kontraŭ la sieĝatan Jerusalemon direktu
 
 vian vizaĝon kaj vian etenditan brakon, kaj profetu kontraŭ ĝi. 8 Kaj
 
@@ -7751,9 +7313,7 @@ animo ne malpuriĝis, kadavraĵon aŭ disŝiritaĵon mi ne manĝis de
 
 mia juneco ĝis nun, kaj nenia abomeninda viando eniris iam en
 
-mian buŝon. 15 Kaj Li diris al mi: Jen Mi permesas al vi uzi ekskrementojn de brutoj anstataŭ ekskrementoj de homoj, kaj sur ili pre-
-
-tigu vian panon. 16 Kaj Li diris al mi: Ho filo de homo! jen Mi rompos la panan apogon en Jerusalem, kaj oni manĝos panon laŭpeze
+mian buŝon. 15 Kaj Li diris al mi: Jen Mi permesas al vi uzi ekskrementojn de brutoj anstataŭ ekskrementoj de homoj, kaj sur ili pretigu vian panon. 16 Kaj Li diris al mi: Ho filo de homo! jen Mi rompos la panan apogon en Jerusalem, kaj oni manĝos panon laŭpeze
 
 kaj en zorgoj, kaj akvon oni trs laŭmezure kaj kun afliktoj; 17 ĉar mankos al ili pano kaj akvo, kaj ili kun teruro rigardos unu la alian, kaj ili konsumiĝos pro sia malpieco.
 
@@ -7823,9 +7383,7 @@ defalis de Mi, kaj iliajn okulojn, kiuj malĉastis kun siaj idoloj; kaj ili mem 
 
 11 Tiele diras la Sinjoro, la Eternulo: Plaŭdu per viaj manoj, frapu per via piedo, kaj diru: Ve pro ĉiuj malbonaj abomenindaĵoj de
 
-la domo de Izrael, pro kiuj ili falos de glavo, de malsato, kaj de pesto. 12 Kiu estas malproksime, tiu mortos de pesto; kiu estas prok-
-
-sime, tiu falos de glavo; kiu restis kaj konserviĝis, tiu mortos de
+la domo de Izrael, pro kiuj ili falos de glavo, de malsato, kaj de pesto. 12 Kiu estas malproksime, tiu mortos de pesto; kiu estas proksime, tiu falos de glavo; kiu restis kaj konserviĝis, tiu mortos de
 
 malsato. Tiel Mi konsumos Mian koleron sur ili. 13 Kaj vi ekscios, ke
 
@@ -7856,9 +7414,7 @@ venas; 6 fino venas, venas la fino, ĝi vekiĝas kontraŭ vin, jen ĝi venas. 7 
 
 la tempo, proksima estas la tago de tumulto, kiam oni ne plu kantos sur la montoj. 8 Nun Mi baldaŭ elverŝos Mian indignon sur vin,
 
-Mi plene kontentigos Mian koleron sur vi, Mi juĝos vin laŭ via konduto, kaj Mi metos sur vin ĉiujn viajn abomenindaĵojn. 9 Ne indul-
-
-gos Mia okulo, kaj Mi ne kompatos; laŭ via konduto Mi redonos al
+Mi plene kontentigos Mian koleron sur vi, Mi juĝos vin laŭ via konduto, kaj Mi metos sur vin ĉiujn viajn abomenindaĵojn. 9 Ne indulgos Mia okulo, kaj Mi ne kompatos; laŭ via konduto Mi redonos al
 
 vi, kaj viaj abomenindaĵoj estos meze de vi; kaj vi ekscios, ke Mi, la Eternulo, estas la batanto. 10 Jen estas la tago, jen ĝi venas, leviĝis la matenruĝo, la vergo elkreskis, la fiero ekfloris. 11 La perforteco
 
@@ -7868,9 +7424,7 @@ ilia amaso, nek de ilia popola bruo, neniu ĝemos ĉe ili. 12 Venas la
 
 tempo, alproksimiĝas la tago; la aĉetanto ne ĝoju, kaj la vendanto
 
-ne malĝoju; ĉar la kolero trafis ilian tutan amason. 13 ĉar la vendanto ne plu revenos al la venditaĵo, eĉ se ili ankoraŭ estus vivantaj; ĉar la vizio pri ilia tuta amaso ne retiriĝos, kaj neniu fortikigos sian vivon per sia malpieco. 14 Eksonigu la trumpeton, kaj ĉiu armiĝu; ne-
-
-niu tamen iros en la militon, ĉar Mia kolero estas super ilia tuta
+ne malĝoju; ĉar la kolero trafis ilian tutan amason. 13 ĉar la vendanto ne plu revenos al la venditaĵo, eĉ se ili ankoraŭ estus vivantaj; ĉar la vizio pri ilia tuta amaso ne retiriĝos, kaj neniu fortikigos sian vivon per sia malpieco. 14 Eksonigu la trumpeton, kaj ĉiu armiĝu; neniu tamen iros en la militon, ĉar Mia kolero estas super ilia tuta
 
 amaso. 15 La glavo estas ekstere, la pesto kaj la malsato interne; kiu estas sur la kampo, tiu mortos de la glavo, kaj kiu estas en la urbo,
 
@@ -7934,9 +7488,7 @@ vi vidas, kion la plejaĝuloj de la domo de Izrael faras en mallumo,
 
 ĉiu en sia ĉambro de pentraĵoj? ĉar ili diras: La Eternulo ne vidas
 
-nin, la Eternulo forlasis la landon. 13 Kaj Li diris al mi: Vi denove ankoraŭ vidos grandajn abomenindaĵojn, kiujn ili faras. 14 Kaj Li venigis min al la enirejo de la norda pordego de la domo de la Eter-
-
-nulo, kaj jen tie sidas virinoj, kiuj ploras pri Tamuz. 15 Kaj Li diris al mi: ĉu vi vidas, ho filo de homo? vi vidos ankoraŭ pli grandajn
+nin, la Eternulo forlasis la landon. 13 Kaj Li diris al mi: Vi denove ankoraŭ vidos grandajn abomenindaĵojn, kiujn ili faras. 14 Kaj Li venigis min al la enirejo de la norda pordego de la domo de la Eternulo, kaj jen tie sidas virinoj, kiuj ploras pri Tamuz. 15 Kaj Li diris al mi: ĉu vi vidas, ho filo de homo? vi vidos ankoraŭ pli grandajn
 
 abomenindaĵojn ol tiuj. 16 Kaj Li venigis min en la internan korton
 
@@ -8010,9 +7562,7 @@ vizaĝo de leono, kaj la kvara estis vizaĝo de aglo. 15 Kaj leviĝis la
 
 keruboj. Tio estis tiu kreitaĵo, kiun mi vidis ĉe la rivero Kebar. 16 Kaj kiam la keruboj iris, la radoj iradis apud ili; kaj kiam la keruboj levis siajn flugilojn, por leviĝi de la tero, tiam ankaŭ la radoj ne deturniĝadis de ili. 17 Kiam tiuj staris, ili ankaŭ staris, kaj kiam tiuj leviĝis, ili ankaŭ leviĝadis; ĉar la spirito de la kreitaĵoj estis en ili. 18 Kaj la majesto de la Eternulo foriĝis de la sojlo de la domo kaj stariĝis
 
-super la keruboj. 19 Kaj la keruboj levis siajn flugilojn, kaj suprenflugis de la tero antaŭ miaj okuloj, kaj la radoj kune kun ili; kaj ili stariĝis ĉe la enirejo de la orienta pordego de la domo de la Eternulo; kaj la majesto de Dio de Izrael aperis supre super ili. 20 Tio estis la kreitaĵo, kiun mi vidis sub Dio de Izrael ĉe la rivero Kebar; kaj mi eks-
-
-ciis, ke tio estas keruboj. 21 ĉiu el ili havis kvar vizaĝojn, kaj ĉiu havis kvar flugilojn, kaj similaĵo de homaj manoj estis sub iliaj flugiloj.
+super la keruboj. 19 Kaj la keruboj levis siajn flugilojn, kaj suprenflugis de la tero antaŭ miaj okuloj, kaj la radoj kune kun ili; kaj ili stariĝis ĉe la enirejo de la orienta pordego de la domo de la Eternulo; kaj la majesto de Dio de Izrael aperis supre super ili. 20 Tio estis la kreitaĵo, kiun mi vidis sub Dio de Izrael ĉe la rivero Kebar; kaj mi eksciis, ke tio estas keruboj. 21 ĉiu el ili havis kvar vizaĝojn, kaj ĉiu havis kvar flugilojn, kaj similaĵo de homaj manoj estis sub iliaj flugiloj.
 
 Kaj la aspekto de iliaj vizaĝoj estis kiel tiuj vizaĝoj, kiujn mi vidis ĉe la rivero Kebar, ilia aspekto kaj ili mem. ĉiu moviĝis laŭ la direkto
 
@@ -8047,9 +7597,7 @@ el la landoj, kien vi estas disĵetitaj, kaj Mi donos al vi la landon de Izrael.
 
 novan spiriton Mi enmetos en vin, kaj Mi elprenos el ilia korpo la
 
-koron ŝtonan kaj donos al ili koron karnan, 20 por ke ili sekvu Miajn leĝojn kaj observu Miajn decidojn kaj plenumu ilin; kaj ili es-
-
-tos Mia popolo, kaj Mi estos ilia Dio. 21 Sed al tiuj, kiuj sin fordonas al la fiaĵoj kaj abomenindaĵoj de sia koro, Mi turnos ilian kon-
+koron ŝtonan kaj donos al ili koron karnan, 20 por ke ili sekvu Miajn leĝojn kaj observu Miajn decidojn kaj plenumu ilin; kaj ili estos Mia popolo, kaj Mi estos ilia Dio. 21 Sed al tiuj, kiuj sin fordonas al la fiaĵoj kaj abomenindaĵoj de sia koro, Mi turnos ilian kon-
 
 duton kontraŭ ilian kapon, diras la Sinjoro, la Eternulo. 22 Tiam la
 
@@ -8078,15 +7626,11 @@ la ŝultron, elportu ilin en mallumo, kovru vian vizaĝon, por ke vi ne
 
 vidu la teron; ĉar Mi faris vin antaŭsigno por la domo de Izrael.
 
-Kaj mi agis tiel, kiel estis ordonite al mi: miajn necesaĵojn mi elportis, kiel necesaĵojn de migranto, ĉe la taglumo; kaj vespere mi trabatis al mi per la mano aperturon en la muro, en mallumo mi elpor-
-
-tis, kaj levis sur mian ŝultron antaŭ iliaj okuloj. 8 Kaj matene aperis al mi vorto de la Eternulo, dirante: 9 Ho filo de homo! ĉu la domo de Izrael, la domo malobeema, ne demandis vin, kion vi faras?
+Kaj mi agis tiel, kiel estis ordonite al mi: miajn necesaĵojn mi elportis, kiel necesaĵojn de migranto, ĉe la taglumo; kaj vespere mi trabatis al mi per la mano aperturon en la muro, en mallumo mi elportis, kaj levis sur mian ŝultron antaŭ iliaj okuloj. 8 Kaj matene aperis al mi vorto de la Eternulo, dirante: 9 Ho filo de homo! ĉu la domo de Izrael, la domo malobeema, ne demandis vin, kion vi faras?
 
 Diru al ili: Tiele diras la Sinjoro, la Eternulo: ĉi tiu portaĵo koncernas la princon de Jerusalem, kaj la tutan domon de Izrael, kiu estas en ĝi. 11 Diru: Mi estas via antaŭsigno: kiel mi agis, tiel oni agos kun ili: en elhejmiĝon, en kaptitecon ili iros. 12 Kaj la princo, kiu
 
-estas inter ili, en mallumo prenos siajn aĵojn sur la ŝultron kaj eliros; oni trarompos en la muro aperturon, por elkonduki lin; li kov-
-
-ros sian vizaĝon, por ke li ne vidu per la okulo la teron. 13 Kaj Mi
+estas inter ili, en mallumo prenos siajn aĵojn sur la ŝultron kaj eliros; oni trarompos en la muro aperturon, por elkonduki lin; li kovros sian vizaĝon, por ke li ne vidu per la okulo la teron. 13 Kaj Mi
 
 sternos Mian reton kontraŭ li, kaj li estos kaptita en Mian kaptilon,
 
@@ -8096,9 +7640,7 @@ li ĝin ne vidos, kvankam tie li mortos. 14 Kaj ĉiujn liajn ĉirkaŭantojn, lia
 
 la landojn. 16 Sed malgrandan nombron el ili Mi restigos de la glavo, malsato, kaj pesto, por ke ili rakontu pri ĉiuj siaj abomenindaĵoj, inter la nacioj, al kiuj ili venos; kaj oni ekscios, ke Mi estas la Eternulo.
 
-17 Kaj aperis al mi vorto de la Eternulo, dirante: 18 Ho filo de homo! manĝu vian panon kun tremo, kaj trinku vian akvon kun ĉag-
-
-reno kaj zorgoj. 19 Kaj diru al la popolo de la lando: Tiele diras la
+17 Kaj aperis al mi vorto de la Eternulo, dirante: 18 Ho filo de homo! manĝu vian panon kun tremo, kaj trinku vian akvon kun ĉagreno kaj zorgoj. 19 Kaj diru al la popolo de la lando: Tiele diras la
 
 Sinjoro, la Eternulo, pri la loĝantoj de Jerusalem, pri la lando de
 
@@ -8118,9 +7660,7 @@ de Izrael. 25 ĉar Mi, la Eternulo, parolas; kaj vorto, kiun Mi parolas, plenumi
 
 malobeema, Mi parolas vorton, kaj Mi ĝin plenumos, diras la Sinjoro, la Eternulo.
 
-26 Kaj aperis al mi vorto de la Eternulo, dirante: 27 Ho filo de homo! jen la domo de Izrael diras: La profetaĵo, kiun li profetas, ve-
-
-nos ankoraŭ post longa tempo; pri tempoj malproksimaj li profetas. 28 Tial diru al ili: Tiele diras la Sinjoro, la Eternulo: Neniu el Miaj 1560
+26 Kaj aperis al mi vorto de la Eternulo, dirante: 27 Ho filo de homo! jen la domo de Izrael diras: La profetaĵo, kiun li profetas, venos ankoraŭ post longa tempo; pri tempoj malproksimaj li profetas. 28 Tial diru al ili: Tiele diras la Sinjoro, la Eternulo: Neniu el Miaj 1560
 
 
 vortoj plu prokrastiĝos; vorto, kiun Mi diros, plenumiĝos, diras la
@@ -8172,13 +7712,9 @@ la Eternulo.
 
 popolo, kiuj profetas laŭ elpenso de sia koro; kaj profetu pri ili,
 
-kaj diru: Tiele diras la Sinjoro, la Eternulo: Ve al tiuj, kiuj kudras kusenojn sub ĉiujn kubutojn kaj faras kaptukojn por kapoj de ĉia alteco, por kapti animojn! kaptante la animojn de Mia popolo, vi vo-
+kaj diru: Tiele diras la Sinjoro, la Eternulo: Ve al tiuj, kiuj kudras kusenojn sub ĉiujn kubutojn kaj faras kaptukojn por kapoj de ĉia alteco, por kapti animojn! kaptante la animojn de Mia popolo, vi volas konservi viajn animojn. 29 Kaj vi malsanktigas Min antaŭ Mia
 
-las konservi viajn animojn. 29 Kaj vi malsanktigas Min antaŭ Mia
-
-popolo pro plenmano da hordeo kaj pro peco da pano, mortigante animojn, kiuj ne devas morti, kaj konservante la vivon al tiaj ani-
-
-moj, kiuj ne devas vivi, mensogante al Mia popolo, kiu volonte aŭskultas mensogon. 20 Tial tiele diras la Sinjoro, la Eternulo: Jen Mi
+popolo pro plenmano da hordeo kaj pro peco da pano, mortigante animojn, kiuj ne devas morti, kaj konservante la vivon al tiaj animoj, kiuj ne devas vivi, mensogante al Mia popolo, kiu volonte aŭskultas mensogon. 20 Tial tiele diras la Sinjoro, la Eternulo: Jen Mi
 
 iros kontraŭ viajn kusenojn, per kiuj vi kaptas tie la animojn flugemajn, Mi elŝiros ilin el viaj brakoj, kaj forliberigos la animojn, kiu-jn vi allogas, ke ili flugu. 21 Kaj Mi disŝiros viajn kaptukojn, kaj savos Mian popolon el viaj manoj, kaj ili ne plu estos kaptotaĵo por
 
@@ -8213,9 +7749,7 @@ Mian vizaĝon kontraŭ tiun homon kaj faros lin avertilo kaj ekzemplo, kaj Mi ek
 
 estas la Eternulo. 9 Kaj se la profeto estos delogita kaj ion parolos, tiam Mi, la Eternulo, malsaĝigis tiun profeton, kaj Mi etendos Mian
 
-manon sur lin kaj ekstermos lin el inter Mia popolo Izrael. 10 Tiamaniere ili estos punitaj pro sia malpieco: la puno de la demandan-
-
-to kaj la puno de la profeto estos egalaj; 11 por ke ili ne plu forerarigu de Mi la domon de Izrael kaj ili ne plu malpurigu sin per ĉiuj
+manon sur lin kaj ekstermos lin el inter Mia popolo Izrael. 10 Tiamaniere ili estos punitaj pro sia malpieco: la puno de la demandanto kaj la puno de la profeto estos egalaj; 11 por ke ili ne plu forerarigu de Mi la domon de Izrael kaj ili ne plu malpurigu sin per ĉiuj
 
 
 siaj krimoj; sed ili estu Mia popolo kaj Mi estu ilia Dio, diras la Sinjoro, la Eternulo.
@@ -8296,9 +7830,7 @@ plena kaj granda, vi fariĝis tute bela; viaj mamoj formiĝis, viaj haroj abunde
 
 preter vi kaj ekvidis vin, kaj Mi vidis, ke estas via tempo, la tempo
 
-de amo; kaj Mi etendis Mian mantelon sur vin kaj kovris vian nudecon; kaj Mi ĵuris al vi, kaj Mi faris interligon kun vi, diras la Sinjoro, la Eternulo, kaj vi fariĝis Mia. 9 Mi lavis vin per akvo. Mi for-
-
-lavis de vi vian sangon, kaj Mi ŝmiris vin per oleo. 10 Mi vestis vin
+de amo; kaj Mi etendis Mian mantelon sur vin kaj kovris vian nudecon; kaj Mi ĵuris al vi, kaj Mi faris interligon kun vi, diras la Sinjoro, la Eternulo, kaj vi fariĝis Mia. 9 Mi lavis vin per akvo. Mi forlavis de vi vian sangon, kaj Mi ŝmiris vin per oleo. 10 Mi vestis vin
 
 per brodita vesto, sur viajn piedojn Mi metis delikatledajn ŝuojn, Mi
 
@@ -8361,22 +7893,15 @@ la malo de aliaj.
 
 35 Tial, ho malĉastistino, aŭskultu la vorton de la Eternulo:
 
-Tiele diras la Sinjoro, la Eternulo: Pro tio, ke vi malŝparas vian metalon kaj via nudeco estas malkovrata en via malĉastado al viaj ami-
-
-
-stoj kaj al ĉiuj viaj abomenindaj idoloj, kaj pro la sango de viaj infanoj, kiujn vi fordonas al ili— 37 pro tio Mi kolektos ĉiujn viajn
+Tiele diras la Sinjoro, la Eternulo: Pro tio, ke vi malŝparas vian metalon kaj via nudeco estas malkovrata en via malĉastado al viaj amistoj kaj al ĉiuj viaj abomenindaj idoloj, kaj pro la sango de viaj infanoj, kiujn vi fordonas al ili— 37 pro tio Mi kolektos ĉiujn viajn
 
 amistojn, kun kiuj vi ĝuis, kaj ĉiujn, kiujn vi amis, kaj ĉiujn, kiujn vi malamis, kaj Mi kolektos ilntraŭ vi de ĉirkaŭe, kaj Mi malkovros antaŭ ili vian nudecon, kaj ili vidos vian tutan hontindaĵon.
 
-Kaj Mi juĝos vin laŭ la juĝoj kontraŭ adultulinoj kaj kontraŭ sangoverŝantinoj, kaj Mi transdonos vin al sangoverŝo kruela kaj seve-
-
-ra. 39 Mi transdonos vin en iliajn manojn, kaj ili detruos vian malĉastejon kaj disbatos viajn fialtaĵojn, ili deprenos de vi viajn vestojn, prenos viajn ornamaĵojn, kaj restigos vin nuda kaj nekovrita. 40 Kaj
+Kaj Mi juĝos vin laŭ la juĝoj kontraŭ adultulinoj kaj kontraŭ sangoverŝantinoj, kaj Mi transdonos vin al sangoverŝo kruela kaj severa. 39 Mi transdonos vin en iliajn manojn, kaj ili detruos vian malĉastejon kaj disbatos viajn fialtaĵojn, ili deprenos de vi viajn vestojn, prenos viajn ornamaĵojn, kaj restigos vin nuda kaj nekovrita. 40 Kaj
 
 ili venigos kontraŭ vin homamason, kiu mortigos vin per ŝtonoj kaj
 
-dishakos per siaj glavoj. 41 Kaj ili forbruligos viajn domojn per fajro, kaj faros al vi juĝon antaŭ la okuloj de multaj virinoj; kaj Mi ĉesigos vian malĉastadon, kaj vi ne plu donos donacojn. 42 Mi konten-
-
-tigos sur vi Mian koleron, kaj Mia severeco trankviliĝos sur vi tiel,
+dishakos per siaj glavoj. 41 Kaj ili forbruligos viajn domojn per fajro, kaj faros al vi juĝon antaŭ la okuloj de multaj virinoj; kaj Mi ĉesigos vian malĉastadon, kaj vi ne plu donos donacojn. 42 Mi kontentigos sur vi Mian koleron, kaj Mia severeco trankviliĝos sur vi tiel,
 
 ke Mi trankviliĝos kaj ne plu koleros. 43 Pro tio, ke vi ne rememoris la tagojn de via juneco, sed incitis Min per ĉio tio, Mi ankaŭ
 
@@ -8393,9 +7918,7 @@ patro estas Amorido. 46 Via pli maljuna fratino estas Samario kun
 siaj filinoj, kiu loĝas maldekstre de vi; kaj via pli juna fratino, kiu loĝas dekstre de vi, estas Sodom kun siaj filinoj. 47 Sed eĉ ne laŭ ilia vojo vi iris, kaj ne iliajn abomenindaĵojn vi faris; tio estis malmulta por vi, kaj vi malboniĝis pli ol ili en ĉiuj viaj agoj. 48 Kiel Mi vivas, diras la Sinjoro, la Eternulo, via fratino Sodom kaj ŝiaj filinoj ne faris tion, kion faris vi kaj viaj filinoj. 49 Jen kio estis la kulpo de via 1568
 
 
-fratino Sodom: malmodesteco, trosatiĝo per manĝado, kaj senzorgeco, kiun havis ŝi kaj ŝiaj filinoj; kaj la manon de malriĉulo kaj senhavulo ŝi ne subtenis. 50 Kaj ili fieriĝis kaj faris abomenindaĵon an-
-
-taŭ Mi, kaj Mi forpuŝis ilin, kiam Mi tion vidis. 51 Samario ne faris
+fratino Sodom: malmodesteco, trosatiĝo per manĝado, kaj senzorgeco, kiun havis ŝi kaj ŝiaj filinoj; kaj la manon de malriĉulo kaj senhavulo ŝi ne subtenis. 50 Kaj ili fieriĝis kaj faris abomenindaĵon antaŭ Mi, kaj Mi forpuŝis ilin, kiam Mi tion vidis. 51 Samario ne faris
 
 eĉ duonon de viaj pekoj; vi faris pli da abomenindaĵoj, ol ili; per ĉiuj viaj abomenindaĵoj, kiujn vi faris, vi faris viajn fratinojn preskaŭ virtulinoj. 52 Tial ankaŭ vi nun portu vian malhonoron, kiun vi kondamnis en viaj fratinoj, pro viaj pekoj, per kiuj vi abomenindiĝis pli ol ili; ili estas virtulinoj en komparo kun vi; hontu kaj portu vian
 
@@ -8407,9 +7930,7 @@ Mi revenigos iliajn forkaptitojn, la forkaptitojn de Sodom kaj de ŝiaj filinoj 
 
 objekto de rezonado en via buŝo en la tempo de via fiereco, 57 antaŭ ol elmontriĝis via malboneco, kiel en la tempo de la malhonoro
 
-de la filinoj de Sirio kaj ĉiuj ĝiaj ĉirkaŭaĵoj, kaj de la filinoj de Filiŝtujo, kiuj malestimis vin ĉirkaŭe? 58 Suferu do pro via malĉasteco kaj pro viaj abomenindaĵoj, diras la Eternulo. 59 ĉar tiele diras la Sinjoro, la Eternulo: Mi agos kun vi tiel, kiel vi agis, malŝatante la ĵu-
-
-ron kaj rompante la interligon. 60 Tamen Mi rememoros Mian interligon kun vi en la tempo de via juneco, kaj Mi restarigos kun vi
+de la filinoj de Sirio kaj ĉiuj ĝiaj ĉirkaŭaĵoj, kaj de la filinoj de Filiŝtujo, kiuj malestimis vin ĉirkaŭe? 58 Suferu do pro via malĉasteco kaj pro viaj abomenindaĵoj, diras la Eternulo. 59 ĉar tiele diras la Sinjoro, la Eternulo: Mi agos kun vi tiel, kiel vi agis, malŝatante la ĵuron kaj rompante la interligon. 60 Tamen Mi rememoros Mian interligon kun vi en la tempo de via juneco, kaj Mi restarigos kun vi
 
 interligon eternan. 61 Kaj vi rememoros vian konduton, kaj hontos,
 
@@ -8429,9 +7950,7 @@ kaj grandaj korpomembroj, plene kovrita de diverskoloraj plumoj,
 
 venis sur Lebanonon kaj prenis pinton de cedro; 4 ĝi deŝiris ĝian
 
-supran junan branĉeton kaj alportis ĝin en la landon de komercado kaj kuŝigis ĝin en urbo de komercistoj. 5 i prenis iom el la se-
-
-moj de la lando, plantis ĝin sur prisemebla kampo, aranĝis ĝin apud
+supran junan branĉeton kaj alportis ĝin en la landon de komercado kaj kuŝigis ĝin en urbo de komercistoj. 5 i prenis iom el la semoj de la lando, plantis ĝin sur prisemebla kampo, aranĝis ĝin apud
 
 abunda akvo, tre singarde. 6 Kaj ĝi elkreskis kaj fariĝis vasta vinberkreskaĵo kun malalta trunko; ĝiaj flankobranĉoj fleksiĝis al ĝi malsupren, kaj ĝiaj radikoj estis sub ĝi; kaj ĝi fariĝis vinbertrunko kaj elkreskigis branĉojn kaj branĉetojn. 7 Kaj estis alia granda aglo kun
 
@@ -8476,9 +7995,7 @@ alta cedro kaj metos ĝin; el la supraj junaj branĉetoj Mi deŝiros la
 
 plej delikatan, kaj Mi plantos ĝin sur monto alta kaj eminenta.
 
-Sur la alta monto de Izrael Mi ĝin plantos, kaj ĝi elkreskigos branĉojn kaj donos fruktojn kaj fariĝos belega cedro; kaj loĝos sub ĝi ĉi-
-
-aspecaj birdoj, ĉiaspecaj flugiluloj nestos en la ombro de ĝiaj branĉoj. 24 Kaj ekscios ĉiuj arboj de la kampo, ke Mi, la Eternulo, mal-
+Sur la alta monto de Izrael Mi ĝin plantos, kaj ĝi elkreskigos branĉojn kaj donos fruktojn kaj fariĝos belega cedro; kaj loĝos sub ĝi ĉiaspecaj birdoj, ĉiaspecaj flugiluloj nestos en la ombro de ĝiaj branĉoj. 24 Kaj ekscios ĉiuj arboj de la kampo, ke Mi, la Eternulo, mal-
 
 
 altigas arbon altan kaj altigas arbon malaltan, ke Mi velkigas arbon
@@ -8499,9 +8016,7 @@ ne manĝas sur la montoj kaj ne levas siajn okulojn al la idoloj de la
 
 domo de Izrael, ne malpurigas la edzinon de sia proksimulo kaj ne
 
-alproksimiĝas al virino en la tempo de ŝia monataĵo; 7 neniun perfortas, redonas al la ŝuldanto lian garantiaĵon, ne faras rabon, do-
-
-nas sian panon al malsatulo kaj nudulon kovras per vesto; 8 ne donas kontraŭ procentegoj kaj ne prenas troprofiton, detenas sian
+alproksimiĝas al virino en la tempo de ŝia monataĵo; 7 neniun perfortas, redonas al la ŝuldanto lian garantiaĵon, ne faras rabon, donas sian panon al malsatulo kaj nudulon kovras per vesto; 8 ne donas kontraŭ procentegoj kaj ne prenas troprofiton, detenas sian
 
 manon de maljustaĵo, faras inter homo kaj homo juĝon justan;
 
@@ -8574,9 +8089,7 @@ montoj de Izrael.
 
 10 Via patrino estis, simile al vi, kiel vinberkreskaĵo, plantita apud akvo, fruktoriĉa kaj branĉoriĉa pro la abundo de akvo. 11 Kaj elkreskis al ĝi branĉoj tiel fortikaj, ke ili taŭgis kiel sceptroj de regantoj, kaj alte leviĝis ĝia trunko inter la branĉaro; kaj ĝi estis bone videbla pro sia alteco kaj pro la multo de siaj branĉoj. 12 Sed en kolero oni ĝin elŝiris kaj ĵetis sur la teron, kaj la orienta vento elsekigis ĝiajn fruktojn; derompiĝis kaj velksekiĝis la fortikaj branĉoj, faj-ro ilnsumis. 13 Kaj nun ĝi estas transplantita en la dezerton, en landon sekan kaj senakvan. 14 Kaj eliris fajro el unu el ĝiaj branĉoj
 
-kaj forkonsumis ĝiajn fruktojn; kaj jam ne restis sur ĝi fortika branĉo por sceptro de regado. Funebra kanto tio estas, kaj ĝi restos fu-
-
-nebra kanto.
+kaj forkonsumis ĝiajn fruktojn; kaj jam ne restis sur ĝi fortika branĉo por sceptro de regado. Funebra kanto tio estas, kaj ĝi restos funebra kanto.
 
 ĉapitro
 
@@ -8632,9 +8145,7 @@ per iliaj idoloj. 19 Mi, la Eternulo, estas via Dio; Miajn leĝojn sekvu, kaj Mi
 Miajn sabatojn, por ke ili estu signo inter Mi kaj vi, por ke vi sciu, ke Mi, la Eternulo, estas via Dio. 21 Sed la infanoj malobeis Min:
 
 
-Miajn leĝojn ili ne sekvis, ili ne observis kaj ne plenumis Miajn decidojn, per kies plenumado homo vivas, malsanktigis Miajn saba-
-
-tojn. Kaj Mi intencis elverŝi Mian koleron sur ilin, kontentigi Mian
+Miajn leĝojn ili ne sekvis, ili ne observis kaj ne plenumis Miajn decidojn, per kies plenumado homo vivas, malsanktigis Miajn sabatojn. Kaj Mi intencis elverŝi Mian koleron sur ilin, kontentigi Mian
 
 indignon sur ili en la dezerto. 22 Tamen Mi retiris Mian manon kaj
 
@@ -8718,9 +8229,7 @@ sia ingo kontraŭ ĉiun karnon de la sudo ĝia la nordo. 5 Kaj ĉiu karno ekscio
 
 la lumboj, kaj maldolĉe ĝemu antaŭ iliaj okuloj. 7 Kaj kiam ili demandos vin, pro kio vi ĝemas, respondu: Pro la sciigo, kiu venis, kaj
 
-de kiu ĉiu koro disfandiĝos, ĉiuj manoj senfortiĝos, ĉiu spirito senkuraĝiĝos, kaj ĉiuj genuoj fariĝos kiel akvo; jen tio venas kaj plenu-
-
-miĝos, diras la Sinjoro, la Eternulo.
+de kiu ĉiu koro disfandiĝos, ĉiuj manoj senfortiĝos, ĉiu spirito senkuraĝiĝos, kaj ĉiuj genuoj fariĝos kiel akvo; jen tio venas kaj plenumiĝos, diras la Sinjoro, la Eternulo.
 
 8 Kaj aperis al mi vorto de la Eternulo, dirante: 9 Ho filo de homo,
 
@@ -8812,9 +8321,7 @@ inter vi, al orfo kaj vidvino oni faris maljustaĵon ĉe vi. 8 Miajn sank-taĵoj
 
 malĉastaĵojn oni faris meze de vi. 10 Nudaĵon de patro oni malkovris
 
-ĉe vi, perfortis virinon dum ŝia monataĵo. 11 Oni faris abomenindaĵon kun la edzino de sia proksimulo, oni malpurigis sian bofili-
-
-non per malĉastaĵo, oni perfortis ĉe vi sian fratinon, filinon de sia
+ĉe vi, perfortis virinon dum ŝia monataĵo. 11 Oni faris abomenindaĵon kun la edzino de sia proksimulo, oni malpurigis sian bofilinon per malĉastaĵo, oni perfortis ĉe vi sian fratinon, filinon de sia
 
 patro. 12 Subaĉeton oni prenis ĉe vi, por verŝi sangon, procentegon
 
@@ -8835,9 +8342,7 @@ estas la Eternulo.
 
 jen Mi kolektos vin en Jerusalemon. 20 Kiel oni kolektas arĝenton,
 
-kupron, feron, plumbon, kaj stanon en forno, por blovi sur ilin fajron kaj fandi ilin, tiel Mi kolektos en Mia kolero kaj en Mia indig-
-
-no, kuŝigos, kaj fandos vin. 21 Mi kunigos vin kaj blovos sur vin la
+kupron, feron, plumbon, kaj stanon en forno, por blovi sur ilin fajron kaj fandi ilin, tiel Mi kolektos en Mia kolero kaj en Mia indigno, kuŝigos, kaj fandos vin. 21 Mi kunigos vin kaj blovos sur vin la
 
 fajron de Mia kolero, kaj vi fandiĝos en ĝi. 22 Kiel fandiĝas arĝento
 
@@ -8845,9 +8350,7 @@ en la forno, tiel vi fandiĝos en ĝi; kaj vi ekscios, ke Mi, la Eternulo, elver
 
 23 Kaj aperis al mi vorto de la Eternulo, dirante: 24 Ho filo de homo, diru al ĝi: Vi estas lando ne purigata, ne pripluvata en la tago
 
-de kolero. 25 La amasiĝintaj profetoj en ĝi estas kiel blekeganta leono, kiu disŝiras kaptitaĵon; ili manĝas animojn, forprenas valo-
-
-raĵojn kaj multekostaĵojn, multigas en ĝi la nombron de ĝiaj vidvinoj. 26 iaj pastroj kripligas Mian instruon kaj malsanktigas Mi-
+de kolero. 25 La amasiĝintaj profetoj en ĝi estas kiel blekeganta leono, kiu disŝiras kaptitaĵon; ili manĝas animojn, forprenas valoraĵojn kaj multekostaĵojn, multigas en ĝi la nombron de ĝiaj vidvinoj. 26 iaj pastroj kripligas Mian instruon kaj malsanktigas Mi-
 
 ajn sanktaĵojn; ili ne distingas inter sanktaĵo kaj nesanktaĵo, ne
 
@@ -8880,9 +8383,7 @@ verŝadis sur ŝin sian malĉastaĵon. 9 Tial Mi transdonis ŝin en la manojn de
 
 malbone ol ŝi, kaj ŝia malĉastado estis ankoraŭ pli granda, ol la malĉastado de ŝia fratino. 12 ŝi amis volupte la filojn de Asirio, estrojn kaj urboregantojn, siajn najbarojn, kiuj portis belajn vestojn, estis
 
-lertaj rajdistoj, kaj ĉiuj estis ĉarmaj junuloj. 13 Mi vidis, ke ŝi malpuriĝis, kaj ke ambaŭ havas la saman konduton. 14 Sed ĉi tiu malĉastis ankoraŭ pli. Kiam ŝi vidis pentritajn virojn sur la muro, bil-
-
-dojn de ˘aldeoj, kolore pentritajn, 15 kun zonoj ĉirkaŭ siaj lumboj,
+lertaj rajdistoj, kaj ĉiuj estis ĉarmaj junuloj. 13 Mi vidis, ke ŝi malpuriĝis, kaj ke ambaŭ havas la saman konduton. 14 Sed ĉi tiu malĉastis ankoraŭ pli. Kiam ŝi vidis pentritajn virojn sur la muro, bildojn de ˘aldeoj, kolore pentritajn, 15 kun zonoj ĉirkaŭ siaj lumboj,
 
 kun longaj kapkovroj sur siaj kapoj, aspektantajn kiel herooj, prezentantajn la bildon de Babelanoj el ˘aldeujo, ilia naskiĝlando,
 
@@ -8919,9 +8420,7 @@ vi estos mokata kaj insultata pli, ol oni povas elporti. 33 Vi fariĝos plena de
 
 la kaliko de via fratino Samario. 34 Kaj vi eltrs ĝin ĝisfunde, kaj vi ĉirkaŭlekos ĝiajn rompopecetojn, kaj vi disŝiros vian bruston; ĉar
 
-Mi tion parolis, diras la Sinjoro, la Eternulo. 35 Tial tiele diras la Sinjoro, la Eternulo: Pro tio, ke vi forgesis Min kaj forĵetis Min malantaŭ vian dorson, tial suferu nun pro viaj malvirtoj kaj pro viaj mal-
-
-ĉastaĵoj.
+Mi tion parolis, diras la Sinjoro, la Eternulo. 35 Tial tiele diras la Sinjoro, la Eternulo: Pro tio, ke vi forgesis Min kaj forĵetis Min malantaŭ vian dorson, tial suferu nun pro viaj malvirtoj kaj pro viaj malĉastaĵoj.
 
 36 Kaj la Eternulo diris al mi: Ho filo de homo! ĉu vi volas juĝi
 
@@ -8937,9 +8436,7 @@ sendito estis sendita; kaj ili venis, tiuj, por kiuj vi vin lavis, kolerigis via
 
 luksa lito, antaŭ kiu estis aranĝita tablo, kaj sur ĝin vi metis Mian
 
-incenson kaj Mian oleon. 42 Kaj tie estis aŭdata ĝojkriado de homamaso, kaj al la granda amaso da homoj venis ankaŭ ebriuloj el la de-
-
-zerto, kaj metis braceletojn sur ilijan manojn kaj belajn kronojn sur
+incenson kaj Mian oleon. 42 Kaj tie estis aŭdata ĝojkriado de homamaso, kaj al la granda amaso da homoj venis ankaŭ ebriuloj el la dezerto, kaj metis braceletojn sur ilijan manojn kaj belajn kronojn sur
 
 iliajn kapojn. 43 Mi diris pri la maljuniĝinta en adultado: ŝi alkutimiĝis al la malĉastado kaj ne povas ĉesi. 44 Oni venadis al ŝi, kiel oni 1586
 
@@ -9003,9 +8500,7 @@ Mi juĝos vin, diras la Sinjoro, la Eternulo.
 
 viaj okuloj; sed vi ne plendu, kaj ne ploru, kaj ne elfluigu larmojn.
 
-17 emu mallaŭte; funebran ceremonion ne faru, sed vian kapornamon metu sur vin, kaj viajn ŝuojn metu sur viajn piedojn, ne kov-
-
-ru vian buŝon, kaj ne manĝu panon de funebrantoj. 18 Mi parolis al
+17 emu mallaŭte; funebran ceremonion ne faru, sed vian kapornamon metu sur vin, kaj viajn ŝuojn metu sur viajn piedojn, ne kovru vian buŝon, kaj ne manĝu panon de funebrantoj. 18 Mi parolis al
 
 la popolo matene, kaj vespere mortis mia edzino; kaj en la sekvanta
 
@@ -9026,9 +8521,7 @@ kion li faris, vi ankaŭ faros; kiam tio venos, vi ekscios, ke Mi estas la Sinjo
 
 turnu vian vizaĝon al la Amonidoj, kaj profetu pri ili; 3 kaj diru al
 
-la Amonidoj: Aŭskultu la vorton de la Sinjoro, la Eternulo: Tiele diras la Sinjoro, la Eternulo: Pro tio, ke vi diras pri Mia sanktejo: Ha, ha! ĝi estas malsanktigita; kaj pri la lando de Izrael: i estas dezertigita; kaj pri la domo de Jehuda: Ili estas forkondukitaj en kaptite-
-
-con— 4 pro tio jen Mi transdonos vin kiel posedaĵon al la filoj de la
+la Amonidoj: Aŭskultu la vorton de la Sinjoro, la Eternulo: Tiele diras la Sinjoro, la Eternulo: Pro tio, ke vi diras pri Mia sanktejo: Ha, ha! ĝi estas malsanktigita; kaj pri la lando de Izrael: i estas dezertigita; kaj pri la domo de Jehuda: Ili estas forkondukitaj en kaptitecon— 4 pro tio jen Mi transdonos vin kiel posedaĵon al la filoj de la
 
 oriento, kaj ili starigos ĉe vi siajn tendarojn kaj aranĝos ĉe vi siajn loĝejojn; ili manĝos viajn fruktojn, kaj ili trs vian lakton. 5 Kaj Mi faros el Raba stalon por kameloj, kaj el la lando de la Amonidoj
 
@@ -9043,9 +8536,7 @@ la popoloj, malaperigos vin el inter la landoj, kaj pereigos vin; kaj
 
 vi ekscios, ke Mi estas la Eternulo.
 
-8 Tiele diras la Sinjoro, la Eternulo: Pro tio, ke Moab kaj Seir diras: Jen la domo de Jehuda estas kiel ĉiuj nacioj— 9 pro tio Mi mal-
-
-fermos la flankon de Moab en la urboj, en ĝiaj limaj urboj, la belan
+8 Tiele diras la Sinjoro, la Eternulo: Pro tio, ke Moab kaj Seir diras: Jen la domo de Jehuda estas kiel ĉiuj nacioj— 9 pro tio Mi malfermos la flankon de Moab en la urboj, en ĝiaj limaj urboj, la belan
 
 landon de Bet-Jeŝimot, Baal-Meon, kaj Kirjataim; 10 kaj Mi donos
 
@@ -9077,9 +8568,7 @@ ekstermon laŭ sia eterna malamo— 16 pro tio tiele diras la Sinjoro,
 
 la Eternulo: Jen Mi etendos Mian manon kontraŭ la Filiŝtojn, ekstermos la Keretidojn, kaj pereigos la restintojn ĉe la bordo de la
 
-maro. 17 Kaj Mi faros kontraŭ ili grandan venĝon kun kolerega puno; kaj ili ekscios, ke Mi estas la Eternulo, kiam Mi faros Mian ven-
-
-ĝon kontraŭ ili.
+maro. 17 Kaj Mi faros kontraŭ ili grandan venĝon kun kolerega puno; kaj ili ekscios, ke Mi estas la Eternulo, kiam Mi faros Mian venĝon kontraŭ ili.
 
 
 ĉapitro
@@ -9088,9 +8577,7 @@ maro. 17 Kaj Mi faros kontraŭ ili grandan venĝon kun kolerega puno; kaj ili ek
 
 vorto de la Eternulo, dirante: 2 Ho filo de homo! pro tio, ke Tiro
 
-diras pri Jerusalem: Ha, ha! ĝi estas frakasita, la pordo de la popoloj, ĝi turnas sin al mi, mi pleniĝos de ĝia dezertiĝo— 3 pro tio tie-
-
-le diras la Sinjoro, la Eternulo: Jen Mi iras kontraŭ vin, ho Tiro, kaj Mi levos kontraŭ vin multe da nacioj, kiel maro levas siajn ondojn.
+diras pri Jerusalem: Ha, ha! ĝi estas frakasita, la pordo de la popoloj, ĝi turnas sin al mi, mi pleniĝos de ĝia dezertiĝo— 3 pro tio tiele diras la Sinjoro, la Eternulo: Jen Mi iras kontraŭ vin, ho Tiro, kaj Mi levos kontraŭ vin multe da nacioj, kiel maro levas siajn ondojn.
 
 4 Kaj ili detruos la muregojn de Tiro kaj disrompos ĝiajn turojn; kaj
 
@@ -9129,9 +8616,7 @@ Mi, la Eternulo, tion parolis, diras la Sinjoro, la Eternulo.
 
 15 Tiele diras la Sinjoro, la Eternulo, pri Tiro: Vere, de la bruo de
 
-via falado, de la ĝemado de viaj vunditoj, kiam meze de vi estos farata mortigado, ektremos la insuloj. 16 Kaj malsupreniros de siaj tro-
-
-noj ĉiuj princoj de la maro, ili demetos de si sian purpuron kaj siajn broditajn vestojn; timo ilin atakos; ili sidiĝos sur la tero, tremos ĉiuminute, kaj eksentos teruron pro vi. 17 Kaj ili ekkantos pri vi funebran kanton, kaj diros pri vi: Kiele vi pereis, vi, loĝata de mari-
+via falado, de la ĝemado de viaj vunditoj, kiam meze de vi estos farata mortigado, ektremos la insuloj. 16 Kaj malsupreniros de siaj tronoj ĉiuj princoj de la maro, ili demetos de si sian purpuron kaj siajn broditajn vestojn; timo ilin atakos; ili sidiĝos sur la tero, tremos ĉiuminute, kaj eksentos teruron pro vi. 17 Kaj ili ekkantos pri vi funebran kanton, kaj diros pri vi: Kiele vi pereis, vi, loĝata de mari-
 
 stoj, glora urbo, kiu estis forta sur la maro, ĝi kaj ĝiaj loĝantoj, kiuj ĵetadis timon sur ĉiujn loĝantojn de la mara regiono! 18 Nun ektremos la maraj regionoj en la tago de via falo, kaj la insuloj sur la
 
@@ -9156,9 +8641,7 @@ enirejo de la maro kaj kiu komercas kun la popoloj sur multaj insuloj: Tiele dir
 konstruintoj faris vin faris vin perfekte bela. 5 El cipresoj de Senir 1592
 
 
-ili konstruis por vi ĉiujn viajn tabulojn, cedrojn de Lebanon ili prenis, por fari viajn mastojn. 6 El kverkoj de Baŝan ili faris viajn remilojn, viajn benkojn ili faris el eburo kaj el bukso de la insuloj de la Kitidoj. 7 El delikata brodita tolo Egipta estis viaj veloj, kaj tio estis ankaŭ via standardo; blua kaj purpura ŝtofo de la insuloj de Eliŝa estis viaj kovrotukoj. 8 La loĝantoj de Cidon kaj Arvad estis viaj remi-
-
-stoj; viajn proprajn kompetentulojn vi havis, ho Tiro, kaj ili estis viaj ŝipgvidistoj. 9 La plejaĝuloj de Gebal kaj ĝiaj kompetentuloj estis ĉe vi kalfatristoj; ĉiaj ŝipoj de la maro kaj iliaj ŝipistoj estis ĉe vi, por servi al via komercado. 10 Persoj, Ludidoj, kaj Putidoj estis en via
+ili konstruis por vi ĉiujn viajn tabulojn, cedrojn de Lebanon ili prenis, por fari viajn mastojn. 6 El kverkoj de Baŝan ili faris viajn remilojn, viajn benkojn ili faris el eburo kaj el bukso de la insuloj de la Kitidoj. 7 El delikata brodita tolo Egipta estis viaj veloj, kaj tio estis ankaŭ via standardo; blua kaj purpura ŝtofo de la insuloj de Eliŝa estis viaj kovrotukoj. 8 La loĝantoj de Cidon kaj Arvad estis viaj remistoj; viajn proprajn kompetentulojn vi havis, ho Tiro, kaj ili estis viaj ŝipgvidistoj. 9 La plejaĝuloj de Gebal kaj ĝiaj kompetentuloj estis ĉe vi kalfatristoj; ĉiaj ŝipoj de la maro kaj iliaj ŝipistoj estis ĉe vi, por servi al via komercado. 10 Persoj, Ludidoj, kaj Putidoj estis en via
 
 armeo, kiel viaj militistoj, pendigis ĉe vi siajn ŝildojn kaj kaskojn, kaj estis via beleco. 11 La filoj de Arvad kaj via militistaro staris sur viaj muregoj ĉirkaŭe kaj estis gardistoj sur viaj turoj; siajn ŝildojn ili
 
@@ -9186,9 +8669,7 @@ mielon, oleon, kaj balzamon. 18 Damasko donadis al vi komerce
 
 kontraŭ la multo de viaj faritaĵoj multe da diversaj valoraĵoj, vinon
 
-el ˘elbon, kaj plej blankan lanon. 19 Dan, Javan, kaj Meuzal alportadis al via komercejo ŝtalaĵojn, kasion, kaj bonodoran kanon. 20 De-
-
-dan komercis kun vi per belaj vestoj por rajdado. 21 Arabujo kaj ĉiuj
+el ˘elbon, kaj plej blankan lanon. 19 Dan, Javan, kaj Meuzal alportadis al via komercejo ŝtalaĵojn, kasion, kaj bonodoran kanon. 20 Dedan komercis kun vi per belaj vestoj por rajdado. 21 Arabujo kaj ĉiuj
 
 
 princoj de Kedar komercis kun vi, donante al vi ŝafidojn, ŝafojn, kaj
@@ -9255,9 +8736,7 @@ via kreiĝo, ĝis troviĝis en vi malbonago. 16 Pro la grandeco de via
 
 komercado via interno pleniĝis de maljusteco, kaj vi pekis; tial Mi
 
-deĵetos vin de la monto de Dio, kaj malaperigos vin, ho kerubo protektanto, el inter la fajraj ŝtonoj. 17 De via beleco fieriĝis via koro, pro via majesteco vi perdis vian saĝon; tial Mi ĵetos vin sur la teron kaj faros vin mokataĵo antaŭ la reĝoj. 18 Per la multo de viaj malbonagoj kaj per via malhonesta komercado vi malhonoris vian sank-
-
-tejon; kaj Mi elirigos el vi fajron, kiu ekstermos vin, kaj Mi faros vin cindro sur la tero antaŭ la okuloj de ĉiuj viaj vidantoj. 19 ĉiuj, kiuj konas vin inter la popoloj, eksentos teruron pri vi; vi neniiĝis, kaj
+deĵetos vin de la monto de Dio, kaj malaperigos vin, ho kerubo protektanto, el inter la fajraj ŝtonoj. 17 De via beleco fieriĝis via koro, pro via majesteco vi perdis vian saĝon; tial Mi ĵetos vin sur la teron kaj faros vin mokataĵo antaŭ la reĝoj. 18 Per la multo de viaj malbonagoj kaj per via malhonesta komercado vi malhonoris vian sanktejon; kaj Mi elirigos el vi fajron, kiu ekstermos vin, kaj Mi faros vin cindro sur la tero antaŭ la okuloj de ĉiuj viaj vidantoj. 19 ĉiuj, kiuj konas vin inter la popoloj, eksentos teruron pri vi; vi neniiĝis, kaj
 
 neniam plu ekzistos.
 
@@ -9343,10 +8822,7 @@ al vi Mi donos liberecon de parolado inter ili; kaj ili ekscios, ke Mi estas la 
 
 profetu, kaj diru: Tiele diras la Sinjoro, la Eternulo: Plorkriu: Ve al la tago! 3 ĉar proksima estas la tago, jes, proksima estas la tago de
 
-la Eternulo, malluma tago; venas la tempo de la nacioj. 4 Venos glavo sur Egiptujon, kaj tremo atakos Etiopujon, kiam mortigitoj fa-
-
-
-los en Egiptujo kaj oni forprenos ĝiajn riĉaĵojn kaj detruos ĝiajn
+la Eternulo, malluma tago; venas la tempo de la nacioj. 4 Venos glavo sur Egiptujon, kaj tremo atakos Etiopujon, kiam mortigitoj falos en Egiptujo kaj oni forprenos ĝiajn riĉaĵojn kaj detruos ĝiajn
 
 fundamentojn. 5 La Etiopoj, la Putidoj, kaj la Ludidoj, kaj ĉiuj diversgentaj popoloj, kaj Kub, kaj la filoj de la lando de interligo kune kun ili falos de glavo.
 
@@ -9374,9 +8850,7 @@ Mi, la Eternulo, tion parolis.
 
 13 Tiele diras la Sinjoro, la Eternulo: Mi ekstermos la idolojn kaj
 
-neniigos la malverajn diojn en Nof, kaj ne plu estos princo el la lando Egipta, kaj Mi venigos timon sur la landon Egiptan. 14 Mi ruini-
-
-gos Patroson, Mi ekbruligos fajron en Coan, kaj Mi faros juĝon en
+neniigos la malverajn diojn en Nof, kaj ne plu estos princo el la lando Egipta, kaj Mi venigos timon sur la landon Egiptan. 14 Mi ruinigos Patroson, Mi ekbruligos fajron en Coan, kaj Mi faros juĝon en
 
 No. 15 Mi elverŝos Mian koleron sur la Egiptan fortikaĵon Sin, kaj
 
@@ -9386,9 +8860,7 @@ Egiptujo; forte ektremos Sin, No estos trarompita, kaj Nof havos
 
 ĉiutagan angoron. 17 La junuloj de Aven kaj de Pi-Beset falos de
 
-glavo, kaj la virinoj iros en forkaptitecon. 18 En Ta˛panęs mallumiĝos la tago, kiam Mi rompos tie la jugon de Egiptujo, kaj mala-
-
-peros en ĝi la fiereco de ĝia forto; mallumo ĝvros, kaj ĝiaj filinoj iros en forkaptitecon. 19 Kaj Mi faros juĝon kontraŭ Egiptujo; kaj oni ekscios, ke Mi estas la Eternulo.
+glavo, kaj la virinoj iros en forkaptitecon. 18 En Ta˛panęs mallumiĝos la tago, kiam Mi rompos tie la jugon de Egiptujo, kaj malaperos en ĝi la fiereco de ĝia forto; mallumo ĝvros, kaj ĝiaj filinoj iros en forkaptitecon. 19 Kaj Mi faros juĝon kontraŭ Egiptujo; kaj oni ekscios, ke Mi estas la Eternulo.
 
 20 En la dek-unua jaro, en la unua monato, en la sepa tago de la
 
@@ -9420,9 +8892,7 @@ diru al Faraono, reĝo de Egiptujo, kaj al lia tuta popolo: Al kiu vi
 
 similigas vin en via grandeco? 3 Jen Asirio estis kiel cedro sur Lebanon, kun belaj branĉoj, kun densa foliaro, kun alta kresko, kaj ĝia
 
-supro estis inter la nuboj. 4 Akvo elkreskigis ĝin, la profundo altigis ĝin, ĉirkaŭante ĝian junan trunkon per siaj riveroj kaj sendan-
-
-te siajn fluojn al ĉiuj arboj de la kampo. 5 Tial ĝi fariĝis pli alta ol ĉiuj arboj de la kampo; ĝi ricevis multe da branĉoj, kaj ĝiaj branĉoj longiĝis, ĉar ĝi havis multe da akvo, por disetendiĝi. 6 Sur ĝiaj branĉoj havis siajn nestojn ĉiaj birdoj de la ĉielo, sub ĝiaj branĉoj naskis
+supro estis inter la nuboj. 4 Akvo elkreskigis ĝin, la profundo altigis ĝin, ĉirkaŭante ĝian junan trunkon per siaj riveroj kaj sendante siajn fluojn al ĉiuj arboj de la kampo. 5 Tial ĝi fariĝis pli alta ol ĉiuj arboj de la kampo; ĝi ricevis multe da branĉoj, kaj ĝiaj branĉoj longiĝis, ĉar ĝi havis multe da akvo, por disetendiĝi. 6 Sur ĝiaj branĉoj havis siajn nestojn ĉiaj birdoj de la ĉielo, sub ĝiaj branĉoj naskis
 
 idojn ĉiaj bestoj de la kampo, kaj sub ĝia ombro loĝis ĉiaj grandaj
 
@@ -9465,9 +8935,7 @@ subtera ĉiuj arboj de Eden, la plej elektitaj kaj plej bonaj de Lebanon, ĉiuj 
 
 inter la nacioj.
 
-18 Al kiu el la arboj de Eden vi estis simila per majesto kaj grandeco? tamen kune kun la arboj de Eden vi estos ĵetita en la profun-
-
-don subteran; kaj vi kuŝos meze de necirkumciditoj kune kun tiuj,
+18 Al kiu el la arboj de Eden vi estis simila per majesto kaj grandeco? tamen kune kun la arboj de Eden vi estos ĵetita en la profundon subteran; kaj vi kuŝos meze de necirkumciditoj kune kun tiuj,
 
 kiuj mortis de glavo. Tio estas dirita pri Faraono kaj pri lia tuta
 
@@ -9511,9 +8979,7 @@ kantos, diras la Sinjoro, la Eternulo.
 
 17 En la dek-dua jaro, en la dek-kvina tago de la sama monato,
 
-aperis al mi vorto de la Eternulo, dirante: 18 Ho filo de homo, priploru la popolon de Egiptujo, kaj puŝu ĝin kaj la filinojn de poten-
-
-caj nacioj en la profundon subteran kune kun tiuj, kiuj iris en la
+aperis al mi vorto de la Eternulo, dirante: 18 Ho filo de homo, priploru la popolon de Egiptujo, kaj puŝu ĝin kaj la filinojn de potencaj nacioj en la profundon subteran kune kun tiuj, kiuj iris en la
 
 tombon. 19 ĉu vi estas pli bona ol iu? falu, kaj kuŝu kun la necirkumciditoj. 20 Inter tiuj, kiuj mortis de glavo, ili falos; al la glavo ĝi estas transdonita; oni tiros ĝin kaj ĝian tutan grandnombran popolon.
 
@@ -9563,13 +9029,9 @@ atentis la averton, tial lia sango estos sur lia kapo; sed kiu atentos la averto
 
 avertita, kaj la glavo venos kaj prenos la vivon de iu: tiam ĉi tiu estos prenita pro sia peko, sed lian sangon Mi repostulos el la mano
 
-de la observanto. 7 Kaj nun, ho filo de homo, Mi starigis vin kiel observanton por la domo de Izrael; kaj kiam vi aŭdos el Mia buŝo vor-
+de la observanto. 7 Kaj nun, ho filo de homo, Mi starigis vin kiel observanton por la domo de Izrael; kaj kiam vi aŭdos el Mia buŝo vorton, avertu ilin en Mia nomo. 8 Kiam Mi diros pri la malvirtulo:
 
-ton, avertu ilin en Mia nomo. 8 Kiam Mi diros pri la malvirtulo:
-
-Malvirtulo, vi devas morti; kaj vi ne parolos, por averti la malvirtulon kontraŭ lia konduto: tiam li, la malvirtulo, mortos pro sia mal-
-
-virteco, sed lian sangon Mi repostulos el via mano. 9 Sed se vi avertis la malvirtulon kontraŭ lia konduto, ke li deturnu sin de ĝi, kaj li ne deturnis sin de sia konduto: tiam li mortos pro sia malvirteco
+Malvirtulo, vi devas morti; kaj vi ne parolos, por averti la malvirtulon kontraŭ lia konduto: tiam li, la malvirtulo, mortos pro sia malvirteco, sed lian sangon Mi repostulos el via mano. 9 Sed se vi avertis la malvirtulon kontraŭ lia konduto, ke li deturnu sin de ĝi, kaj li ne deturnis sin de sia konduto: tiam li mortos pro sia malvirteco
 
 kaj vi savos vian vivon.
 
@@ -9629,17 +9091,13 @@ estas la vorto, kiu eliris de la Eternulo! 31 Kaj ili venas al vi kiel al popola
 
 tio en siaj buŝoj, kaj ilia koro celas nur profiton. 32 Vi estas por ili kiel volupta kanto, kiel homo kun bela voĉo kaj bone kantanta; ili
 
-aŭskultas viajn vortojn, sed ne plenumas ilin. 33 Sed kiam plenumiĝos tio, kio devas plenumiĝi, tiam ili ekscios, ke profeto estis me-
-
-ze de ili.
+aŭskultas viajn vortojn, sed ne plenumas ilin. 33 Sed kiam plenumiĝos tio, kio devas plenumiĝi, tiam ili ekscios, ke profeto estis meze de ili.
 
 ĉapitro
 
 1 Kaj aperis al mi vorto de la Eternulo, dirante: 2 Ho filo de homo,
 
-profetu pri la paŝtistoj de Izrael, profetu, kaj diru al ili, al la paŝtistoj: Tiele diras la Sinjoro, la Eternulo: Ve al la paŝtistoj de Izrael, kiuj paŝtas sin mem! ĉu ne la ŝafojn devas paŝti la paŝtistoj? 3 La grasaĵon vi manĝas, per la lano vi vin vestas, la grasigitan ŝafon vi bu-
-
-ĉas; sed la ŝafojn vi ne paŝtas. 4 La malfortajn vi ne flegas, malsanan vi ne kuracas, vunditan vi ne bandaĝas, forerarintan vi ne revenigas, perditan vi ne serĉas; sed vi regas super ili maldelikate kaj kruele. 5 Kaj ili diskuris, ĉar ili ne havas paŝtiston; kaj ili fariĝis manĝaĵo por ĉiuj bestoj de la kampo, ili diskuris. 6 Erarvagas Miaj ŝafoj sur
+profetu pri la paŝtistoj de Izrael, profetu, kaj diru al ili, al la paŝtistoj: Tiele diras la Sinjoro, la Eternulo: Ve al la paŝtistoj de Izrael, kiuj paŝtas sin mem! ĉu ne la ŝafojn devas paŝti la paŝtistoj? 3 La grasaĵon vi manĝas, per la lano vi vin vestas, la grasigitan ŝafon vi buĉas; sed la ŝafojn vi ne paŝtas. 4 La malfortajn vi ne flegas, malsanan vi ne kuracas, vunditan vi ne bandaĝas, forerarintan vi ne revenigas, perditan vi ne serĉas; sed vi regas super ili maldelikate kaj kruele. 5 Kaj ili diskuris, ĉar ili ne havas paŝtiston; kaj ili fariĝis manĝaĵo por ĉiuj bestoj de la kampo, ili diskuris. 6 Erarvagas Miaj ŝafoj sur
 
 ĉiuj montoj kaj sur ĉiuj altaj montetoj, kaj sur la tutan teron diskuris Miaj ŝafoj, kaj neniu demandas pri ili, neniu ilin serĉas. 7 Tial, ho
 
@@ -9647,9 +9105,7 @@ paŝtistoj, aŭskultu la vorton de la Eternulo: 8 Kiel Mi vivas, diras la Sinjor
 
 kampo, kaj Miaj paŝistoj ne serĉis Miajn ŝafojn, kaj la paŝtistoj paŝtis sin mem, sed Miajn ŝafojn ili ne paŝtis— 9 pro tio, ho paŝtistoj,
 
-aŭskultu la vorton de la Eternulo: 10 Tiele diras la Sinjoro, la Eternulo: Jen Mi iras kontraŭ la paŝtistojn, kaj Mi elpostulos Miajn ŝa-
-
-fojn el iliaj manoj, kaj Mi forprenos de ili la paŝtadon de ŝafoj, kaj la paŝtistoj jam ne plu paŝtos sin mem, kaj Mi savos Miajn ŝafojn
+aŭskultu la vorton de la Eternulo: 10 Tiele diras la Sinjoro, la Eternulo: Jen Mi iras kontraŭ la paŝtistojn, kaj Mi elpostulos Miajn ŝafojn el iliaj manoj, kaj Mi forprenos de ili la paŝtadon de ŝafoj, kaj la paŝtistoj jam ne plu paŝtos sin mem, kaj Mi savos Miajn ŝafojn
 
 el ilia buŝo, por ke ili en plu estu manĝaĵo por ili. 11 ĉar tiele diras la Sinjoro, la Eternulo: Jen Mi venos, kaj Mi serĉos Miajn ŝafojn kaj
 
@@ -9663,10 +9119,7 @@ Sur bona paŝtejo Mi ilin paŝtos, kaj sur la altaj montoj de Izrael
 
 estos ilia loĝloko; tie ili ripozos en bona restejo, kaj paŝtiĝos sur
 
-grasa paŝtejo, sur la montoj de Izrael. 15 Mi paŝtos Miajn ŝafojn, kaj Mi ripozigos ilin, diras la Sinjoro, la Eternulo. 16 La ŝafon perdiĝintan Mi elserĉos, la forpelitan Mi revenigos, la vunditan Mi ban-
-
-
-daĝos, la malsanan Mi fortigos; sed la grasan kaj fortan Mi ekstermos; Mi paŝtos kun justeco. 17 Kaj pri vi, ho Miaj ŝafoj, tiele diras
+grasa paŝtejo, sur la montoj de Izrael. 15 Mi paŝtos Miajn ŝafojn, kaj Mi ripozigos ilin, diras la Sinjoro, la Eternulo. 16 La ŝafon perdiĝintan Mi elserĉos, la forpelitan Mi revenigos, la vunditan Mi bandaĝos, la malsanan Mi fortigos; sed la grasan kaj fortan Mi ekstermos; Mi paŝtos kun justeco. 17 Kaj pri vi, ho Miaj ŝafoj, tiele diras
 
 la Sinjoro, la Eternulo: Jen Mi faros juĝon inter ŝafo kaj ŝafo, al virŝafoj kaj virkaproj. 18 ĉu ne sufiĉas al vi, ke vi paŝtiĝas sur bona
 
@@ -9711,9 +9164,7 @@ monto Seir, kaj Mi etendos Mian manon kontraŭ vin kaj faros vin
 
 absoluta dezerto. 4 Viajn urbojn Mi ruinigos, kaj vi mem dezertiĝos;
 
-kaj vi ekscios, ke Mi estas la Eternulo. 5 ĉar vi havis eternan malamon, kaj elmetadis la Izraelidojn al glavo en la tempo de ilia mal-
-
-feliĉo, kiam iliaj malbonagoj finiĝis: 6 tial, kiel Mi vivas, diras la Sinjoro, la Eternulo, Mi faros vin sanganta, kaj sanga venĝo vin persekutos; ĉar vi ne malamis sangon, tial sanga venĝo vin persekutos.
+kaj vi ekscios, ke Mi estas la Eternulo. 5 ĉar vi havis eternan malamon, kaj elmetadis la Izraelidojn al glavo en la tempo de ilia malfeliĉo, kiam iliaj malbonagoj finiĝis: 6 tial, kiel Mi vivas, diras la Sinjoro, la Eternulo, Mi faros vin sanganta, kaj sanga venĝo vin persekutos; ĉar vi ne malamis sangon, tial sanga venĝo vin persekutos.
 
 7 Kaj Mi faros la monton Seir absoluta dezerto, kaj Mi malaperigos
 
@@ -9736,9 +9187,7 @@ kontraŭ Mi; Mi tion aŭdis. 14 Tiele diras la Sinjoro, la Eternulo: Kiam la tut
 
 1 Kaj vi, ho filo de homo, profetu pri la montoj de Izrael, kaj diru:
 
-Ho montoj de Izrael, aŭskultu la vorton de la Eternulo! 2 Tiele diras la Sinjoro, la Eternulo: ĉar la malamiko diras pri vi: Ha, ha! an-
-
-kaŭ la eternaj altaĵoj fariĝis niaj posedaĵoj; 3 tial profetu, kaj diru: Tiele diras la Sinjoro, la Eternulo: Pro tio, ĝuste pro tio, ke oni dezertigis vin kaj premis vin de ĉiuj flankoj, por ke vi fariĝu heredaĵo por la aliaj nacioj, kaj oni prenis vin sur sian langon kaj la popoloj vin kalumnias, 4 tial, ho montoj de Izrael, aŭskultu la vorton de la
+Ho montoj de Izrael, aŭskultu la vorton de la Eternulo! 2 Tiele diras la Sinjoro, la Eternulo: ĉar la malamiko diras pri vi: Ha, ha! ankaŭ la eternaj altaĵoj fariĝis niaj posedaĵoj; 3 tial profetu, kaj diru: Tiele diras la Sinjoro, la Eternulo: Pro tio, ĝuste pro tio, ke oni dezertigis vin kaj premis vin de ĉiuj flankoj, por ke vi fariĝu heredaĵo por la aliaj nacioj, kaj oni prenis vin sur sian langon kaj la popoloj vin kalumnias, 4 tial, ho montoj de Izrael, aŭskultu la vorton de la
 
 Sinjoro, la Eternulo: Tiele diras la Sinjoro, la Eternulo, al la montoj kaj al la montetoj, al la terfendoj kaj al la valoj, al la dezertigitaj ruinoj kaj al la forlasitaj urboj, kiuj fariĝis rabataĵo kaj mokataĵo por la aliaj nacioj ĉirkaŭe; 5 tiele diras la Sinjoro, la Eternulo: Kredu, ke en la fajro de Mia fervoro Mi parolis pri la aliaj nacioj kaj pri la tuta Edomujo, kiuj alproprigis al si Mian landon kun tutkora ĝojo kaj
 
@@ -9829,9 +9278,7 @@ Min al la domo de Izrael, kaj faros al ili: Mi multigos ĉe ili la homojn kiel �
 
 ĉapitro
 
-1 Aperis super mi la mano de la Eternulo, kaj elirigis min en la inspiro de la Eternulo, kaj starigis min meze de ebenaĵo, kiu estis ple-
-
-na de ostoj. 2 Kaj Li kondukis min ĉirkaŭe ĉirkaŭ ili; estis tre multe da ili sur la ebenaĵo, kaj ili estis tre sekaj. 3 Kaj Li diris al mi: Ho filo de homo! ĉu reviviĝos ĉi tiuj ostoj? Mi respondis: Ho Sinjoro, ho
+1 Aperis super mi la mano de la Eternulo, kaj elirigis min en la inspiro de la Eternulo, kaj starigis min meze de ebenaĵo, kiu estis plena de ostoj. 2 Kaj Li kondukis min ĉirkaŭe ĉirkaŭ ili; estis tre multe da ili sur la ebenaĵo, kaj ili estis tre sekaj. 3 Kaj Li diris al mi: Ho filo de homo! ĉu reviviĝos ĉi tiuj ostoj? Mi respondis: Ho Sinjoro, ho
 
 Eternulo, nur Vi tion scias. 4 Kaj Li diris al mi: Profetu pri ĉi tiuj ostoj, kaj diru al ili: Ho sekaj ostoj, aŭskultu la vorton de la Eternulo! 5 Tiele diras la Sinjoro, la Eternulo, al ĉi tiuj ostoj: Jen Mi venigos en vin spiriton, kaj vi reviviĝos; 6 kaj Mi donos al vi tendenojn, Mi kreskigos ĉirkaŭ vi karnon, Mi kovros vin per haŭto, Mi enmetos en vin spiriton, kaj vi reviviĝos; kaj vi ekscios, ke Mi estas la
 
@@ -9908,9 +9355,7 @@ leviĝos, kaj venos kiel ventego; vi estos kiel nubego, kiu volas kovri la teron
 Tiele diras la Sinjoro, la Eternulo: En tiu tempo venos en vian koron
 
 
-diversaj deziroj, kaj vi pripensos malbonajn intencojn. 11 Kaj vi diros: Mi iros kontraŭ la landon nebaritan, mi iros kontraŭ la trankvi-
-
-lulojn, kiuj pensas, ke ili loĝas ekster danĝero, kiuj loĝas ĉiuj sen
+diversaj deziroj, kaj vi pripensos malbonajn intencojn. 11 Kaj vi diros: Mi iros kontraŭ la landon nebaritan, mi iros kontraŭ la trankvilulojn, kiuj pensas, ke ili loĝas ekster danĝero, kiuj loĝas ĉiuj sen
 
 muroj kaj ne havas riglilojn nek pordojn; 12 por ke mi faru rabadon
 
@@ -9924,9 +9369,7 @@ kaj oron, por preni brutojn kaj havaĵojn, por fari grandan rabadon?
 
 14 Tial profetu, ho filo de homo, kaj diru al Gog: Tiele diras la
 
-Sinjoro, la Eternulo: ĉu vi ne scias pri tiu tempo, kiam Mia popolo Izrael devas loĝi sendanĝere? 15 Vi venos de via loko, de la nordaj randoj, vi kaj multaj popoloj kun vi, ĉiuj rajdante sur ĉevaloj, granda homomulto kaj potenca armeo; 16 kaj vi iros kontraŭ Mian popolon Izrael kiel nubo, por kovri la landon. Tio okazos en la lasta tem-
-
-po. Mi permesos al vi veni en Mian landon, por ke la nacioj ekkonu
+Sinjoro, la Eternulo: ĉu vi ne scias pri tiu tempo, kiam Mia popolo Izrael devas loĝi sendanĝere? 15 Vi venos de via loko, de la nordaj randoj, vi kaj multaj popoloj kun vi, ĉiuj rajdante sur ĉevaloj, granda homomulto kaj potenca armeo; 16 kaj vi iros kontraŭ Mian popolon Izrael kiel nubo, por kovri la landon. Tio okazos en la lasta tempo. Mi permesos al vi veni en Mian landon, por ke la nacioj ekkonu
 
 Min, kiam Mi montros sur vi Mian sanktecon antaŭ iliaj okuloj, ho
 
@@ -9979,10 +9422,7 @@ nomon; kaj la popoloj ekscios, ke Mi estas la Eternulo, la Sanktulo
 
 en Izrael. 8 Jen tio venos kaj plenumiĝos, diras la Sinjoro, la Eternu-lo; tio estos la tempo, pri kiu Mi parolis. 9 Kaj eliros la loĝantoj de la urboj de Izrael, faros fajron, kaj bruligos la armilojn, la ŝildojn kaj kirasojn, la pafarkojn kaj sagojn, la ponardojn kaj lancojn; kaj ili
 
-bruligados per tio fajron en la daŭro de sep jaroj. 10 Ili ne alportados lignon de la kampo, ne hakados el la arbaroj, sed per la armi-
-
-
-loj ili farados fajron; ili prirabos siajn rabintojn, kaj prenos kaptaĵon de tiuj, kiuj prenis kaptaĵon de ili, diras la Sinjoro, la Eternulo.
+bruligados per tio fajron en la daŭro de sep jaroj. 10 Ili ne alportados lignon de la kampo, ne hakados el la arbaroj, sed per la armiloj ili farados fajron; ili prirabos siajn rabintojn, kaj prenos kaptaĵon de tiuj, kiuj prenis kaptaĵon de ili, diras la Sinjoro, la Eternulo.
 
 11 En tiu tempo Mi donos al Gog tombolokon en Izrael, la valon,
 
@@ -10016,9 +9456,7 @@ trs sangon. 18 Karnon de fortuloj vi manĝos, kaj sangon de princoj de la tero v
 
 tablo vi satiĝos de ĉevaloj kaj rajdantoj, de fortuloj kaj ĉiaspecaj
 
-militistoj, diras la Sinjoro, la Eternulo. 21 Kaj Mi montros Mian majeston inter la nacioj, kaj ĉiuj nacioj vidos Mian juĝon, kiun Mi fa-
-
-ris, kaj Mian manon, kiun Mi metis sur ilin. 22 Kaj la domo de Izrael
+militistoj, diras la Sinjoro, la Eternulo. 21 Kaj Mi montros Mian majeston inter la nacioj, kaj ĉiuj nacioj vidos Mian juĝon, kiun Mi faris, kaj Mian manon, kiun Mi metis sur ilin. 22 Kaj la domo de Izrael
 
 ekscios, ke Mi estas la Eternulo, ilia Dio, de tiu tempo kaj plue.
 
@@ -10064,9 +9502,7 @@ laŭlarĝe kaj unu stangon laŭalte. 6 Kaj li aliris al la pordego, kiu estis tu
 
 unu sojlo de la pordego la larĝon de unu stango kaj sur la dua sojlo la larĝon de unu stango. 7 Kaj en la flankaj ĉambretoj li mezuris
 
-unu stangon da longo kaj unu stangon da larĝo, kaj inter la ĉambretoj kvin ulnojn; kaj sur la sojlo de la pordego apud la portiko, kon-
-
-dukanta al la interna pordego, ankaŭ unu stangon. 8 Kaj en la portiko de la interna pordego li mezuris unu stangon. 9 En la portiko
+unu stangon da longo kaj unu stangon da larĝo, kaj inter la ĉambretoj kvin ulnojn; kaj sur la sojlo de la pordego apud la portiko, kondukanta al la interna pordego, ankaŭ unu stangon. 8 Kaj en la portiko de la interna pordego li mezuris unu stangon. 9 En la portiko
 
 de la pordego li mezuris ok ulnojn kaj sur ĝiaj kolonoj du ulnojn;
 
@@ -10078,9 +9514,7 @@ enirejo de la pordego, dek ulnojn; laŭlonge de la pordego li mezuris dek tri ul
 
 sur ambaŭ flankoj, kaj la ĉambretoj havis po ses ulnoj sur ambaŭ
 
-flankoj. 13 Kaj li mezuris la pordegon de la tegmento de unu ĉambreto ĝis la tegmento de la dua ĉambreto, dudek kvin ulnojn laŭ-
-
-larĝe; unu pordo estis kontraŭ la alia pordo. 14 Kaj en la kolonoj li
+flankoj. 13 Kaj li mezuris la pordegon de la tegmento de unu ĉambreto ĝis la tegmento de la dua ĉambreto, dudek kvin ulnojn laŭlarĝe; unu pordo estis kontraŭ la alia pordo. 14 Kaj en la kolonoj li
 
 kalkulis sesdek ulnojn, en la kolonoj de la korto kaj de la pordego
 
@@ -10115,9 +9549,7 @@ jen estis pordego turnita suden; kaj li mezuris ĝiajn kolonojn kaj
 
 vestiblojn, kaj ilia mezuro estis la sama, kiel ĉe la aliaj. 25 Kaj fenestrojn kaj vestiblojn ĉirkaŭe ĝi havis tiajn samajn, kiel tiuj fenestroj; la longo de la pordego estis kvindek ulnoj, kaj la larĝo dudek kvin
 
-ulnoj. 26 Kaj por supreniri ĝi havis sep ŝtupojn, kaj iliaj vestibloj estis antaŭ ili, kaj palmornamojn ĝiaj kolonoj havis po unu sur unu flanko kaj unu sur la alia flanko. 27 Ankaŭ ĉe la interna korto estis pordego turnita suden; kaj li mezuris de unu pordego al la alia, turni-
-
-ta suden, cent ulnojn.
+ulnoj. 26 Kaj por supreniri ĝi havis sep ŝtupojn, kaj iliaj vestibloj estis antaŭ ili, kaj palmornamojn ĝiaj kolonoj havis po unu sur unu flanko kaj unu sur la alia flanko. 27 Ankaŭ ĉe la interna korto estis pordego turnita suden; kaj li mezuris de unu pordego al la alia, turnita suden, cent ulnojn.
 
 28 Kaj li venigis min sur la internan korton tra la suda pordego;
 
@@ -10161,9 +9593,7 @@ la norda pordego; ili estis turnitaj per sia vizaĝa flanko suden, sed
 
 unu, flanke de la orienta ĉambro, estis turnita norden. 45 Kaj li diris al mi: ĉi tiu ĉambro, kiu estas turnita suden, estas por la pastroj, kiuj plenumas la servadon en la domo; 46 kaj la ĉambro, kiu estas
 
-turnita per sia vizaĝa flanko norden, estas por la pastroj, kiuj plenumas la servadon ĉe la altaro: tio estas la filoj de Cadok, kiuj so-
-
-laj el la idoj de Levi povas alproksimiĝi al la Eternulo, por servi al Li. 47 Kaj li mezuris la korton: ĝi havis la longon de cent ulnoj kaj la larĝon de cent ulnoj, ĝi estis kvadrata; kaj la altaro staris antaŭ la domo.
+turnita per sia vizaĝa flanko norden, estas por la pastroj, kiuj plenumas la servadon ĉe la altaro: tio estas la filoj de Cadok, kiuj solaj el la idoj de Levi povas alproksimiĝi al la Eternulo, por servi al Li. 47 Kaj li mezuris la korton: ĝi havis la longon de cent ulnoj kaj la larĝon de cent ulnoj, ĝi estis kvadrata; kaj la altaro staris antaŭ la domo.
 
 48 Kaj li venigis min en la vestiblon de la domo; kaj li mezuris ĉe
 
@@ -10177,14 +9607,9 @@ ulnoj, kaj la larĝo dek unu ulnoj, kaj ĝi havis ŝtupojn por supreniri; kaj la
 
 1 Kaj li venigis min en la templon; kaj li mezuris ĉe la kolonoj ses
 
-ulnojn da larĝo ĉe unu flanko kaj ses ulnojn da larĝo ĉe la alia flanko, laŭlarĝe de la tabernaklo. 2 La larĝo de la pordo estis dek ulnoj, kaj la flankoj de la pordo havis la larĝon de kvin ulnoj ĉe unu flanko kaj kvin ulnoj ĉe la alia flanko; kaj li mezuris la longon de la templo, kvardek ulnojn, kaj la larĝon, dudek ulnojn. 3 Kaj li eniris internen, kaj mezuris sur la kolono de la pordo du ulnojn kaj sur la por-
+ulnojn da larĝo ĉe unu flanko kaj ses ulnojn da larĝo ĉe la alia flanko, laŭlarĝe de la tabernaklo. 2 La larĝo de la pordo estis dek ulnoj, kaj la flankoj de la pordo havis la larĝon de kvin ulnoj ĉe unu flanko kaj kvin ulnoj ĉe la alia flanko; kaj li mezuris la longon de la templo, kvardek ulnojn, kaj la larĝon, dudek ulnojn. 3 Kaj li eniris internen, kaj mezuris sur la kolono de la pordo du ulnojn kaj sur la pordo mem ses ulnojn; kaj la larĝo de la pordo estis sep ulnoj. 4 Kaj li
 
-do mem ses ulnojn; kaj la larĝo de la pordo estis sep ulnoj. 4 Kaj li
-
-mezuris en la longo de la templo dudek ulnojn kaj en la larĝo dudek ulnojn en la interna parto de la templo; kaj li diris al mi: ĉi tio estas la plejsanktejo. 5 Kaj li mezuris la muron de la domo, kiu ha-1624
-
-
-vis ses ulnojn da diko, kaj la larĝo de la flanka galerio ĉirkaŭe de la tuta domo estis kvar ulnoj. 6 Kaj la flankaj galerioj, unu apud la alia, havis la longon de tridek tri futoj, kaj limiĝis per la muro, kiu estis ĉe la domo por la galerioj ĉirkaŭe, por ke ili estu kunigitaj inter si, sed ne kunigitaj kun la muro de la domo. 7 Kaj la larĝo kaj amplekso
+mezuris en la longo de la templo dudek ulnojn kaj en la larĝo dudek ulnojn en la interna parto de la templo; kaj li diris al mi: ĉi tio estas la plejsanktejo. 5 Kaj li mezuris la muron de la domo, kiu havis ses ulnojn da diko, kaj la larĝo de la flanka galerio ĉirkaŭe de la tuta domo estis kvar ulnoj. 6 Kaj la flankaj galerioj, unu apud la alia, havis la longon de tridek tri futoj, kaj limiĝis per la muro, kiu estis ĉe la domo por la galerioj ĉirkaŭe, por ke ili estu kunigitaj inter si, sed ne kunigitaj kun la muro de la domo. 7 Kaj la larĝo kaj amplekso
 
 de la flankaj galerioj estis des pli grandaj ju pli alte; ĉar ankaŭ la domo estis ju pli alte des pli ampleksa ĉiuflanke, kaj supre la domo
 
@@ -10285,9 +9710,7 @@ flankon li mezuris, ankaŭ kvincent mezurajn stangojn. 19 Li turnis
 sin al la okcidenta flanko, kaj tie ankaŭ mezuris kvincent mezurajn
 
 
-stangojn. 20 De kvar flankoj li mezuris; la muro ĉirkaŭe havis kvincent stangojn da longo kaj kvincent stangojn da larĝo, por aparti-
-
-gi la sanktaĵon de la nesanktaĵo.
+stangojn. 20 De kvar flankoj li mezuris; la muro ĉirkaŭe havis kvincent stangojn da longo kaj kvincent stangojn da larĝo, por apartigi la sanktaĵon de la nesanktaĵo.
 
 ĉapitro
 
@@ -10318,9 +9741,7 @@ Mia kolero. 9 Sed nun ili forigos de Mi sian malĉastaĵon kaj la kadavraĵojn d
 
 13 Kaj jen estas la mezuroj de la altaro laŭ ulnoj, kun aldono po
 
-manlarĝo por ĉiu ulno: la bazo havu unu ulnon kaj la larĝo unu ulnon, kaj la listelo ĉe ĝia rando ĉirkaŭe havu la larĝon de unu man-
-
-streĉo; kaj tia estu la dorso de la altaro. 14 Kaj de la bazo sur la tero
+manlarĝo por ĉiu ulno: la bazo havu unu ulnon kaj la larĝo unu ulnon, kaj la listelo ĉe ĝia rando ĉirkaŭe havu la larĝon de unu manstreĉo; kaj tia estu la dorso de la altaro. 14 Kaj de la bazo sur la tero
 
 ĝis la malsupra elstaraĵo devas esti du ulnoj, kaj la larĝo estu unu
 
@@ -10350,10 +9771,7 @@ kornojn kaj sur la kvar angulojn de la elstaraĵo kaj sur la listelon
 
 ĉirkaŭe; kaj per tio vi ĝin purigos kaj pekliberigos. 21 Poste prenu la pekoferan bovidon, kaj forbruligu ĝin sur aparta loko de la domo
 
-ekster la sanktejo. 22 Kaj en la sekvanta tago alportu virkapron sendifektan kiel pekoferon; kaj oni pekliberigu la altaron tiel same, kiel oni pekliberigis per la bovido. 23 Kiam vi finos la pekliberigon, al-1629
-
-
-portu bovidon sendifektan, kaj sendifektan virŝafon el la ŝafoj; 24 kaj alportu ilin antaŭ la Eternulon, kaj la pastroj ĵetu sur ilin salon kaj faru el ili bruloferon al la Eternulo. 25 Dum sep tagoj alportu ĉiutage pekoferan kapron; kaj ili alportu po unu bovido el la bovoj kaj po
+ekster la sanktejo. 22 Kaj en la sekvanta tago alportu virkapron sendifektan kiel pekoferon; kaj oni pekliberigu la altaron tiel same, kiel oni pekliberigis per la bovido. 23 Kiam vi finos la pekliberigon, alportu bovidon sendifektan, kaj sendifektan virŝafon el la ŝafoj; 24 kaj alportu ilin antaŭ la Eternulon, kaj la pastroj ĵetu sur ilin salon kaj faru el ili bruloferon al la Eternulo. 25 Dum sep tagoj alportu ĉiutage pekoferan kapron; kaj ili alportu po unu bovido el la bovoj kaj po
 
 unu virŝafo el la ŝafoj, sendifektajn. 26 Dum sep tagoj oni pekliberigu la altaron kaj purigu ĝin kaj konsekru ĝin. 27 Kiam finiĝos tiuj
 
@@ -10388,9 +9806,7 @@ vi alportadis Mian panon, grasaĵon, kaj sangon, kaj rompadis Mian
 
 interligon per ĉiuj viaj abomenindaĵoj. 8 Vi ne plenumadis mem
 
-Mian sanktan servadon, sed vi faris ilin plenumantoj de Mia servado en Mia sanktejo. 9 Tiele diras la Sinjoro, la Eternulo: Neniu ali-
-
-gentulo kun necirkumcidita koro kaj necirkumcidita karno eniru en
+Mian sanktan servadon, sed vi faris ilin plenumantoj de Mia servado en Mia sanktejo. 9 Tiele diras la Sinjoro, la Eternulo: Neniu aligentulo kun necirkumcidita koro kaj necirkumcidita karno eniru en
 
 Mian sanktejon, eĉ el tiuj aligentuloj, kiuj loĝas inter la Izraelidoj.
 
@@ -10443,9 +9859,7 @@ aŭ el la brutoj la pastroj ne manĝu.
 
 1 Kiam vi lote dividos la teron en heredaĵojn, tiam apartigu oferdonon al la Eternulo, sanktan terpecon, havantan la longon de dudek
 
-kvin mil mezurstangoj kaj la larĝon de dek mil; tiu loko estu sankta en ĉiuj siaj limoj ĉirkaŭe. 2 El ĝi devas esti por la sanktejo kvadra-to de kvincent mezuroj ĉiuflanke, kaj kvindek ulnoj ĉirkaŭe kiel li-
-
-bera placo por ĝi. 3 Per tiu mezuro mezuru la longon de dudek kvin
+kvin mil mezurstangoj kaj la larĝon de dek mil; tiu loko estu sankta en ĉiuj siaj limoj ĉirkaŭe. 2 El ĝi devas esti por la sanktejo kvadra-to de kvincent mezuroj ĉiuflanke, kaj kvindek ulnoj ĉirkaŭe kiel libera placo por ĝi. 3 Per tiu mezuro mezuru la longon de dudek kvin
 
 mil kaj la larĝon de dek mil; sur tiu loko estos la sanktejo, la plejsanktaĵo. 4 La cetera parto de la sankta tero apartenu al la pastroj,
 
@@ -10473,18 +9887,14 @@ Eternulo. 10 usta pesilo, ĝusta ŝutmezurilo, kaj ĝusta verŝmezurilo estu ĉe
 
 ˛omero: laŭ la ˛omero oni fiksu ilian amplekson. 12 La siklo devas
 
-enteni dudek gerojn; dudek sikloj, dudek vin sikloj, kaj dek kvin sikloj estu por vi unu min’o. 13 Jen estas la oferdono, kiun vi devas al-
-
-portadi: sesono de efo el ˛omero da tritiko, kaj sesono de efo el
+enteni dudek gerojn; dudek sikloj, dudek vin sikloj, kaj dek kvin sikloj estu por vi unu min’o. 13 Jen estas la oferdono, kiun vi devas alportadi: sesono de efo el ˛omero da tritiko, kaj sesono de efo el
 
 ˛omero da hordeo. 14 Kaj la leĝo pri la oleo estas: bat’o da oleo;
 
 bat’o estas dekono de kor’o; dek bat’oj faras ˛omeron, ĉar ˛omero
 
 
-entenas dek bat’ojn. 15 Kaj unu ŝafidon oni donu el ducento da ŝafoj de paŝtejo de Izrael. Tio estos farunofero, brulofero, kaj pacofe-
-
-ro, por pekliberigo por ili, diras la Sinjoro, la Eternulo. 16 La tuta popolo de al lando alportadu tian oferdonon al la princo de Izrael.
+entenas dek bat’ojn. 15 Kaj unu ŝafidon oni donu el ducento da ŝafoj de paŝtejo de Izrael. Tio estos farunofero, brulofero, kaj pacofero, por pekliberigo por ili, diras la Sinjoro, la Eternulo. 16 La tuta popolo de al lando alportadu tian oferdonon al la princo de Izrael.
 
 17 Kaj la princo devas zorgi pri la bruloferoj, farunofero, kaj verŝofero en la festoj, monatkomencoj, kaj sabatoj, en ĉiuj festoj de la
 
@@ -10510,9 +9920,7 @@ dek-kvara tago de la unua monato estu ĉe vi Pasko, festo septaga,
 
 en kiu oni devas manĝi macojn. 22 Kaj la princo en tiu tago devas
 
-alporti pro si kaj pro la tuta popolo de la lando bovon kiel propekan oferon. 23 Kaj dum la sep tagoj de la festo li alportadu brulofe-
-
-ron al la Eternulo, po sep bovoj kaj po sep virŝafoj sendifektaj ĉiutage dum la sep tagoj, kaj po unu virkapro kiel pekoferon ĉiutage.
+alporti pro si kaj pro la tuta popolo de la lando bovon kiel propekan oferon. 23 Kaj dum la sep tagoj de la festo li alportadu bruloferon al la Eternulo, po sep bovoj kaj po sep virŝafoj sendifektaj ĉiutage dum la sep tagoj, kaj po unu virkapro kiel pekoferon ĉiutage.
 
 24 Kaj da farunofero li alportos po unu efo por ĉiu bovo, kaj po unu
 
@@ -10733,9 +10141,7 @@ la triboj de Izrael, kaj tio estas iliaj partoj, diras la Sinjoro, la Eternulo.
 
 kvincent mezurstangoj; 31 kaj la pordegoj de la urbo estos nomataj
 
-laŭ la nomoj de la triboj de Izrael; tri pordegoj norde: unu Pordego de Ruben, unu Pordego de Jehuda, unu Pordego de Levi. 32 An-
-
-kaŭ sur la orienta flanko kvar mil kvincent mezurstangoj; kaj tri
+laŭ la nomoj de la triboj de Izrael; tri pordegoj norde: unu Pordego de Ruben, unu Pordego de Jehuda, unu Pordego de Levi. 32 Ankaŭ sur la orienta flanko kvar mil kvincent mezurstangoj; kaj tri
 
 pordegoj: unu Pordego de Jozef, unu Pordego de Benjamen, unu
 
@@ -10786,9 +10192,7 @@ manĝi legomojn, kaj por trinki akvon; 13 poste montriĝu al vi nia aspekto, kaj
 
 reĝo; kaj poste agu kun viaj servantoj laŭ tio, kion vi vidos. 14 Li
 
-obeis ilin en tio kaj faris kun ili provon dum dek tagoj. 15 Post paso de la dek tagoj montriĝis, ke ili estas pli bonaspektaj kaj pli bonkor-paj, ol ĉiuj knaboj, kiuj manĝis la manĝaĵon de la reĝo. 16 Tia la inspektisto forportadis ilian manĝaĵon, kaj la vinon, kiu estis destinita al ili por trinki, kaj donadis al ili legomojn. 17 Kaj al tiuj kvar knaboj Dio donis kapablojn kaj komprenemecon pri ĉiuj libroj kaj saĝa-
-
-ĵo, kaj Daniel estis ankaŭ kompetenta pri ĉiaj vizioj kaj sonĝoj.
+obeis ilin en tio kaj faris kun ili provon dum dek tagoj. 15 Post paso de la dek tagoj montriĝis, ke ili estas pli bonaspektaj kaj pli bonkor-paj, ol ĉiuj knaboj, kiuj manĝis la manĝaĵon de la reĝo. 16 Tia la inspektisto forportadis ilian manĝaĵon, kaj la vinon, kiu estis destinita al ili por trinki, kaj donadis al ili legomojn. 17 Kaj al tiuj kvar knaboj Dio donis kapablojn kaj komprenemecon pri ĉiuj libroj kaj saĝaĵo, kaj Daniel estis ankaŭ kompetenta pri ĉiaj vizioj kaj sonĝoj.
 
 Kiam pasis la tempo, kiun la reĝo difinis por ilia venigo, la korteganestro prezentis ilin al Nebukadnecar. 19 La reĝo parolis kun ili,
 
@@ -10814,9 +10218,7 @@ kaj grandan honoron. Tial diru al mi la sonĝon kaj ĝian signifon.
 
 Ili denove respondis: La reĝo diru sian sonĝon al siaj servantoj, kaj
 
-ni klarigos ĝian signifon. 8 La reĝo diris: Mi scias bone, ke vi deziras gajni tempon, ĉar vi vidas, ke la afero malaperis el mia memo-
-
-ro. 9 Se vi ne diros al mi la sonĝon, tio montros, ke vi havas unu intencon: vi preparas vin, por doni al mi mensogan kaj sentaŭgan re-
+ni klarigos ĝian signifon. 8 La reĝo diris: Mi scias bone, ke vi deziras gajni tempon, ĉar vi vidas, ke la afero malaperis el mia memoro. 9 Se vi ne diros al mi la sonĝon, tio montros, ke vi havas unu intencon: vi preparas vin, por doni al mi mensogan kaj sentaŭgan re-
 
 spondon, ĝis la tempo pasos. Tial rakontu al mi la sonĝon, tiam mi
 
@@ -10855,9 +10257,7 @@ tiu tiele: Inter la transloĝigitaj filoj de Judujo mi trovis homon, kiu povas d
 
 sonĝon, kiun mi vidis, kaj ĝian signifon? 27 Daniel respondis al la
 
-reĝo kaj diris: La kaŝitaĵon, pri kiu la reĝo demandas, ne povas malkaŝi al la reĝo la saĝuloj, nek la sorĉistoj, nek la astrologoj, nek la divenistoj; 28 sed en la ĉielo ekzistas Dio, kiu malkaŝas kaŝitaĵon; Li malkaŝis al la reĝo Nebukadnecar tion, kio estos en tempo estonta. Via sonĝo kaj la vizioj de via kapo sur via lito estis jenaj: 29 vi, ho reĝo, meditis sur via lito pri tio, kio estos poste; kaj la Malkaŝanto de kaŝitaĵoj montris al vi, kio estos. 30 Kaj al mi tiu kaŝitaĵo malkaŝi-
-
-ĝis ne pro tio, ke mi kvazaŭ estus pli saĝa ol ĉiuj vivantoj, sed por
+reĝo kaj diris: La kaŝitaĵon, pri kiu la reĝo demandas, ne povas malkaŝi al la reĝo la saĝuloj, nek la sorĉistoj, nek la astrologoj, nek la divenistoj; 28 sed en la ĉielo ekzistas Dio, kiu malkaŝas kaŝitaĵon; Li malkaŝis al la reĝo Nebukadnecar tion, kio estos en tempo estonta. Via sonĝo kaj la vizioj de via kapo sur via lito estis jenaj: 29 vi, ho reĝo, meditis sur via lito pri tio, kio estos poste; kaj la Malkaŝanto de kaŝitaĵoj montris al vi, kio estos. 30 Kaj al mi tiu kaŝitaĵo malkaŝiĝis ne pro tio, ke mi kvazaŭ estus pli saĝa ol ĉiuj vivantoj, sed por
 
 tio, ke la reĝo ricevu klarigon kaj ke vi eksciu la pensojn de via koro.
 
@@ -10918,9 +10318,7 @@ la satrapoj, regionestroj, militestroj, ĉefaj juĝistoj, urbestroj, leĝistoj, 
 
 statuo, kiun starigis la reĝo Nebukadnecar. 6 Kiu ne faligos sin kaj
 
-ne adorkliniĝos, tiu tuj estos ĵetita en ardantan fornon. 7 Tial, kiam ĉiuj popoloj ekaŭdis la sonon de korno, fluto, harpo, sabeko, psaltero, kaj diversaj muzikaj instrumentoj, ili faligis sin kaj adorkliniĝis al la ora statuo, kiun starigis la reĝo Nebukadnecar. 8 En tiu tempo tuj aliris kelkaj ˘aldeoj kaj akuzis la Judojn. 9 Ili ekparolis, kaj diris al la reĝo Nebukadnecar: Ho reĝo, vivu eterne! 10 Vi, ho reĝo, or-
-
-donis, ke ĉiu homo, kiu aŭdos la sonon de korno, fluto, harpo, sabeko, psaltero, sakfajfilo, kaj diversaj muzikaj instrumentoj, faligu
+ne adorkliniĝos, tiu tuj estos ĵetita en ardantan fornon. 7 Tial, kiam ĉiuj popoloj ekaŭdis la sonon de korno, fluto, harpo, sabeko, psaltero, kaj diversaj muzikaj instrumentoj, ili faligis sin kaj adorkliniĝis al la ora statuo, kiun starigis la reĝo Nebukadnecar. 8 En tiu tempo tuj aliris kelkaj ˘aldeoj kaj akuzis la Judojn. 9 Ili ekparolis, kaj diris al la reĝo Nebukadnecar: Ho reĝo, vivu eterne! 10 Vi, ho reĝo, ordonis, ke ĉiu homo, kiu aŭdos la sonon de korno, fluto, harpo, sabeko, psaltero, sakfajfilo, kaj diversaj muzikaj instrumentoj, faligu
 
 sin kaj adorkliniĝu al la ora statuo; 11 kaj kiu ne faligos sin kaj ne adorkliniĝos, tiu estu ĵetita en ardantan fornon. 12 Ekzistas tamen
 
@@ -11009,9 +10407,7 @@ vi povas, ĉar vi havas en vi la spiriton de la sanktaj dioj.
 
 19 Tiam Daniel, kiu havis la nomon Beltŝacar, en la daŭro de unu
 
-horo staris konsternite, kaj liaj pensoj lin malĝojigis. La reĝo ekparolis, kaj diris: Ho Beltŝacar, ne embarasu vin la sonĝo kaj ĝia sig-
-
-nifo. Beltŝacar respondis kaj diris: Ho mia sinjoro, por viaj malamikoj estu tiu sonĝo, kaj por viaj malamantoj estu ĝia signifo. 20 La
+horo staris konsternite, kaj liaj pensoj lin malĝojigis. La reĝo ekparolis, kaj diris: Ho Beltŝacar, ne embarasu vin la sonĝo kaj ĝia signifo. Beltŝacar respondis kaj diris: Ho mia sinjoro, por viaj malamikoj estu tiu sonĝo, kaj por viaj malamantoj estu ĝia signifo. 20 La
 
 arbo, kiun vi vidis, kiu elkreskis alte kaj forte, atingis per sia pinto la ĉielon, kaj estis videbla sur la tuta tero, 21 kaj sur kiu estis bela foliaro, multe da fruktoj kaj manĝaĵo por ĉiuj, sub kiu sidis bestoj de
 
@@ -11070,9 +10466,7 @@ alporti la orajn kaj arĝentajn vazojn, kiujn lia patro Nebukadnecar
 
 venigis el la templo de Jerusalem, por ke el ili trinku la reĝo kaj liaj eminentuloj, liaj edzinoj kaj kromvirinoj. 3 Tiam oni alportis la orajn vazojn, kiuj estis prenitaj el la sanktejo de la domo de Dio en Jerusalem; kaj trinkis el ili la reĝo kaj liaj eminentuloj, liaj edzinoj kaj kromvirinoj. 4 Ili trinkis vinon, kaj gloris la diojn orajn kaj arĝentajn, kuprajn, ferajn, lignajn, kaj ŝtonajn. 5 En tiu momento aperis fingroj de homa mano kaj komencis skribi kontraŭ la kandelabro sur la
 
-kalkita muro de la reĝa salono; kaj la reĝo vidis la manon, kiu skribis. 6 Tiam ŝanĝiĝis la vizaĝaspekto de la reĝo, liaj pensoj konfuziĝis, la ligiloj de liaj lumboj malstreĉiĝis, kaj liaj genuoj tremante kunfrapiĝadis. 7 La reĝo laŭtege ekkriis, ke oni venigu la magiistojn, ˘al-
-
-deojn, kaj divenistojn. La reĝo ekparolis, kaj diris al la saĝuloj de
+kalkita muro de la reĝa salono; kaj la reĝo vidis la manon, kiu skribis. 6 Tiam ŝanĝiĝis la vizaĝaspekto de la reĝo, liaj pensoj konfuziĝis, la ligiloj de liaj lumboj malstreĉiĝis, kaj liaj genuoj tremante kunfrapiĝadis. 7 La reĝo laŭtege ekkriis, ke oni venigu la magiistojn, ˘aldeojn, kaj divenistojn. La reĝo ekparolis, kaj diris al la saĝuloj de
 
 Babel: Kiu ajn tralegos ĉi tiun surskribon kaj klarigos al mi ĝian signifon, tiu ricevos purpuran veston, ora ĉeno estos sur lia kolo, kaj
 
@@ -11083,15 +10477,11 @@ reĝo; sed ili ne povis tralegi la surskribon, nek klarigi al la reĝo ĝian sig
 
 eterne! Ne konsternu vin viaj pensoj, kaj ne ŝanĝiĝu via vizaĝaspekto. 11 En via regno ekzistas viro, kiu havas en si la spiriton de la
 
-sanktaj dioj; en la tempo de via patro oni trovis en li lumon, prudenton, kaj saĝon, similan al la saĝo de la dioj; kaj la reĝo Nebukad-
-
-necar, via patro, la reĝo mem, via patro, faris lin ĉefo de la astrologoj, sorĉistoj, ˘aldeoj, kaj divenistoj; 12 ĉar en li oni trovis altan spiriton, scion, kaj prudenton, por klarigi sonĝojn, komentarii sen-tencojn, kaj malkaŝi kaŝitaĵojn. Tio estas Daniel, al kiu la reĝo donis la nomon Beltŝacar. Tial oni voku Danielon, kaj li klarigos la
+sanktaj dioj; en la tempo de via patro oni trovis en li lumon, prudenton, kaj saĝon, similan al la saĝo de la dioj; kaj la reĝo Nebukadnecar, via patro, la reĝo mem, via patro, faris lin ĉefo de la astrologoj, sorĉistoj, ˘aldeoj, kaj divenistoj; 12 ĉar en li oni trovis altan spiriton, scion, kaj prudenton, por klarigi sonĝojn, komentarii sen-tencojn, kaj malkaŝi kaŝitaĵojn. Tio estas Daniel, al kiu la reĝo donis la nomon Beltŝacar. Tial oni voku Danielon, kaj li klarigos la
 
 signifon.
 
-13 Tiam oni alkondukis Danielon antaŭ la reĝon; kaj la reĝo ekparolis, kaj diris al Daniel: ĉu vi estas Daniel, unu el la forkaptitaj filoj de Judujo, kiujn mia patro, la reĝo, venigis el Judujo? 14 Mi aŭ-
-
-dis pri vi, ke la spirito de la dioj estas en vi, kaj ke lumo, prudento, kaj eksterordinara saĝo troviĝas en vi. 15 Nun estis alkondukitaj al
+13 Tiam oni alkondukis Danielon antaŭ la reĝon; kaj la reĝo ekparolis, kaj diris al Daniel: ĉu vi estas Daniel, unu el la forkaptitaj filoj de Judujo, kiujn mia patro, la reĝo, venigis el Judujo? 14 Mi aŭdis pri vi, ke la spirito de la dioj estas en vi, kaj ke lumo, prudento, kaj eksterordinara saĝo troviĝas en vi. 15 Nun estis alkondukitaj al
 
 mi la saĝuloj kaj magiistoj, por tralegi ĉi tiun surskribon kaj klarigi al mi ĝian signifon; sed ili ne povis klarigi al mi la sencon de ĉi tiuj vortoj. 16 Sed mi aŭdis pri vi, ke vi povoscias klarigi signifon kaj malkaŝi kaŝitaĵon. Tial, se vi povas tralegi ĉi tiun surskribon kaj klarigi al mi ĝian signifon, vi ricevos purpuran veston, ora ĉeno estos
 
@@ -11127,14 +10517,10 @@ ricevis la regnon, havante la aĝon de sesdek du jaroj.
 
 por administri lian tutan regnon; 2 kaj super ili tri ĉefajn estrojn,
 
-inter kiuj estis ankaŭ Daniel, por ke la satrapoj donadu al li kalkulraportojn, kaj por ke la reĝo ne havu malprofiton. 3 Sed Daniel su-
-
-peris la aliajn ĉefajn estrojn kaj satrapojn, ĉar li havis eksterordinaran saĝon; kaj la reĝo havis jam la intencon starigi lin super la tuta 1655
+inter kiuj estis ankaŭ Daniel, por ke la satrapoj donadu al li kalkulraportojn, kaj por ke la reĝo ne havu malprofiton. 3 Sed Daniel superis la aliajn ĉefajn estrojn kaj satrapojn, ĉar li havis eksterordinaran saĝon; kaj la reĝo havis jam la intencon starigi lin super la tuta 1655
 
 
-regno. 4 Tiam la ĉefaj estroj kaj la satrapoj komencis serĉi pretekston, por akuzi Danielon koncerne la aferojn de la regno. Sed ili po-
-
-vis trovi nenian pretekston nek kulpon; ĉar li estis fidela, kaj nenia kulpo nek krimo estis trovebla en li. 5 Tiam tiuj homoj diris: Ni ne
+regno. 4 Tiam la ĉefaj estroj kaj la satrapoj komencis serĉi pretekston, por akuzi Danielon koncerne la aferojn de la regno. Sed ili povis trovi nenian pretekston nek kulpon; ĉar li estis fidela, kaj nenia kulpo nek krimo estis trovebla en li. 5 Tiam tiuj homoj diris: Ni ne
 
 povos trovi kulpon en tiu Daniel, se ni ne trovos ion kontraŭ li en
 
@@ -11146,9 +10532,7 @@ malobeata, kiel leĝo de Medujo kaj Persujo, kiun neniu povas senvalorigi. 9 La 
 
 eksciis, ke estas subskribita tia ordono, li iris en sian domon, kaj
 
-antaŭ la fenestroj de sia ĉambro, malfermitaj en la direkto al Jerusalem, li tri fojojn ĉiutage genuis kaj preĝis al sia Dio kaj gloradis Lin, kiel li faradis antaŭe. 11 Tiam tiuj homoj ĉirkaŭis Danielon, kaj trovis lin preĝanta kaj petanta favorkorecon antaŭ sia Dio. 12 Kaj ili iris, kaj diris al la reĝo koncerne la reĝan dekreton: ĉu vi ne ordonis per dekreto, ke ĉiun homon, kiu en la daŭro de tridek tagoj pe-
-
-tos ion de ia dio aŭ homo krom vi, ho reĝo, oni ĵetu en kavon de
+antaŭ la fenestroj de sia ĉambro, malfermitaj en la direkto al Jerusalem, li tri fojojn ĉiutage genuis kaj preĝis al sia Dio kaj gloradis Lin, kiel li faradis antaŭe. 11 Tiam tiuj homoj ĉirkaŭis Danielon, kaj trovis lin preĝanta kaj petanta favorkorecon antaŭ sia Dio. 12 Kaj ili iris, kaj diris al la reĝo koncerne la reĝan dekreton: ĉu vi ne ordonis per dekreto, ke ĉiun homon, kiu en la daŭro de tridek tagoj petos ion de ia dio aŭ homo krom vi, ho reĝo, oni ĵetu en kavon de
 
 leonoj? La reĝo respondis kaj diris: Jes, tio efektive estas dekretita, kiel neforigebla leĝo de Medujo kaj Persujo. 13 Tiam ili respondis kaj diris al la reĝo: Jen Daniel, kiu estas el la transloĝigitaj filoj de Judujo, ne atentas vin, ho reĝo, nek la dekreton, subskribitan de vi, sed
 
@@ -11172,9 +10556,7 @@ reĝo: Ho reĝo, vivu eterne! 22 Mia Dio sendis Sian anĝelon, kaj baris la buŝ
 
 krimon. 23 Tiam la reĝo tre ekĝojis pri li kaj ordonis levi Danielon
 
-el la kavo. Kaj oni eligis Danielon el la kavo, kaj nenia difekto montriĝis sur li; ĉar li kredis al sia Dio. 24 Kaj la reĝo ordonis alkonduki tiujn virojn, kiuj per sia akuzo volis pereigi Danielon, kaj ĵeti en la kavon de la leonoj ilin mem, kaj ankaŭ iliajn infanojn kaj iliajn edzinojn; kaj ankoraŭ antaŭ ol ili atingis la fundon de la kavo, la leo-
-
-noj kaptis ilin kaj frakasis ĉiujn iliajn ostojn.
+el la kavo. Kaj oni eligis Danielon el la kavo, kaj nenia difekto montriĝis sur li; ĉar li kredis al sia Dio. 24 Kaj la reĝo ordonis alkonduki tiujn virojn, kiuj per sia akuzo volis pereigi Danielon, kaj ĵeti en la kavon de la leonoj ilin mem, kaj ankaŭ iliajn infanojn kaj iliajn edzinojn; kaj ankoraŭ antaŭ ol ili atingis la fundon de la kavo, la leonoj kaptis ilin kaj frakasis ĉiujn iliajn ostojn.
 
 25 Post tio la reĝo Dario skribis al ĉiuj popoloj, gentoj, kaj lingvoj de la tuta tero: Kresku via bonfarto! 26 Mi donas ordonon, ke en
 
@@ -11189,9 +10571,7 @@ kontraŭ leonoj. 28 Kaj Daniel havis sukceson dum la reĝado de Dario, kaj dum l
 
 1 En la unua jaro de Belŝacar, reĝo de Babel, Daniel havis sonĝon
 
-kaj vizion de sia kapo sur sia lito. Li enskribis tiun sonĝon, prezentinte la esencon de la afero. 2 Daniel komencis sian rakonton, dirante: Mi vidis en mia nokta vizio, ke jen kvar ventoj de la ĉielo bata-
-
-las inter si sur granda maro. 3 Kaj eliris el la maro kvar grandegaj
+kaj vizion de sia kapo sur sia lito. Li enskribis tiun sonĝon, prezentinte la esencon de la afero. 2 Daniel komencis sian rakonton, dirante: Mi vidis en mia nokta vizio, ke jen kvar ventoj de la ĉielo batalas inter si sur granda maro. 3 Kaj eliris el la maro kvar grandegaj
 
 bestoj malsimilaj unu al alia. 4 La unua estis kiel leono, sed ĝi havis flugilojn de aglo; mi vidis, kiel fine oni deŝiris de ĝi la flugilojn, oni levis ĝin de la tero, kaj starigis sur piedoj, kiel homon, kaj homa koro estis donita al ĝi. 5 Jen ankaŭ dua besto, simila al urso, staris ĉe ĝia flanko, kaj tri kojnodentojn ĝi havis en sia buŝo, inter siaj
 
@@ -11203,9 +10583,7 @@ kaj potenco estis donita al ĝi. 7 Poste mi vidis en la nokta vizio beston kvara
 
 ferajn dentojn; ĝi manĝegis kaj frakasis, kaj la restaĵon ĝi dispremis per la piedoj; ĝi estis malsimila al ĉiuj antaŭaj bestoj kaj havis dek kornojn. 8 Mi rigardis tiujn kornojn, kaj jen inter ili aperis alia korno, malgranda; kaj tri el la antaŭaj kornoj estis elŝiritaj antaŭ ĝi kun la radiko; kaj jen montriĝis, ke tiu korno havas okulojn, kiel okuloj
 
-de homo, kaj buŝon, kiu parolas malhumile. 9 Fine mi vidis, ke estas starigitaj tronoj, kaj sidiĝis la Antaŭtempulo. Lia vesto estis blanka kiel neĝo, kaj la haroj sur Lia kapo estis kiel pura lano; Lia tro-
-
-no estis brilantaj flamoj, ĝiaj radoj estis flamanta fajro. 10 Fajra rivero elfluis kaj disverŝiĝis antaŭ Li; miloj da miloj servis al Li, kaj 1658
+de homo, kaj buŝon, kiu parolas malhumile. 9 Fine mi vidis, ke estas starigitaj tronoj, kaj sidiĝis la Antaŭtempulo. Lia vesto estis blanka kiel neĝo, kaj la haroj sur Lia kapo estis kiel pura lano; Lia trono estis brilantaj flamoj, ĝiaj radoj estis flamanta fajro. 10 Fajra rivero elfluis kaj disverŝiĝis antaŭ Li; miloj da miloj servis al Li, kaj 1658
 
 
 dekmiloj da dekmiloj staris antaŭ Li. La juĝantoj sidiĝis, kaj la libroj malfermiĝis. 11 Tiam mi vidis, kiel fine, pro la malhumilaj vortoj,
@@ -11246,17 +10624,13 @@ mi konservis en mia koro.
 
 vizion, mi estis en la kastelurbo ŝuŝan, kiu troviĝas en la lando
 
-Elam; sed en la vizio mi vidis, ke mi estas ĉe la rivero Ulaj. 3 Mi levis miajn okulojn, kaj mi ekvidis: jen unu virŝafo staras ĉe la rivero; ĝi havas du kornojn, kaj ambaŭ kornoj estas altaj, sed unu es-
-
-tas pli alta ol la dua, kaj la pli alta elkreskis poste. 4 Mi vidis, ke tiu virŝafo kornopuŝas okcidenten, norden, kaj suden, kaj nenia besto
+Elam; sed en la vizio mi vidis, ke mi estas ĉe la rivero Ulaj. 3 Mi levis miajn okulojn, kaj mi ekvidis: jen unu virŝafo staras ĉe la rivero; ĝi havas du kornojn, kaj ambaŭ kornoj estas altaj, sed unu estas pli alta ol la dua, kaj la pli alta elkreskis poste. 4 Mi vidis, ke tiu virŝafo kornopuŝas okcidenten, norden, kaj suden, kaj nenia besto
 
 povas kontraŭstari al ĝi, kaj neniu povas savi kontraŭ ĝia forto; kaj
 
 ĝi faras ĉion, kion ĝi volas, kaj ĝi estas granda. 5 Dum mi atente ĝin rigardis, jen de okcidente iras virkapro sur la tutan teron, kaj ĝi ne tuŝas la teron. Tiu virkapro havis bone videblan kornon inter siaj
 
-okuloj. 6 Kaj ĝi iris al tiu kornohava virŝafo, kiun mi vidis starantan ĉe la rivero, kaj ĵetis sin sur ĝin kun furioza forto; 7 kaj mi vidis, ke, alproksimiĝinte al la virŝafo, ĝi furioziĝis kontraŭ ĝi, frapis la virŝafon, kaj rompis ambaŭ ĝiajn kornojn; kaj la virŝafo ne havis la for-
-
-ton, por kontraŭstari al ĝi, kaj ĉi tiu ĵetis ĝin sur la teron kaj disbatis ĝin per la piedoj; kaj neniu povis savi la virŝafon kontraŭ ĝia for-to. 8 Tiam la virkapro forte grandiĝis. Kiam ĝi fariĝis tre forta, rom-piĝis la granda korno, kaj anstataŭ ĝi eliris kvar aliaj en la direkto al la kvar ventoj de la ĉielo. 9 El unu el ili eliris alia korno malgranda, kiu forte kreskis suden kaj orienten kaj al la plej bela lando.
+okuloj. 6 Kaj ĝi iris al tiu kornohava virŝafo, kiun mi vidis starantan ĉe la rivero, kaj ĵetis sin sur ĝin kun furioza forto; 7 kaj mi vidis, ke, alproksimiĝinte al la virŝafo, ĝi furioziĝis kontraŭ ĝi, frapis la virŝafon, kaj rompis ambaŭ ĝiajn kornojn; kaj la virŝafo ne havis la forton, por kontraŭstari al ĝi, kaj ĉi tiu ĵetis ĝin sur la teron kaj disbatis ĝin per la piedoj; kaj neniu povis savi la virŝafon kontraŭ ĝia for-to. 8 Tiam la virkapro forte grandiĝis. Kiam ĝi fariĝis tre forta, rom-piĝis la granda korno, kaj anstataŭ ĝi eliris kvar aliaj en la direkto al la kvar ventoj de la ĉielo. 9 El unu el ili eliris alia korno malgranda, kiu forte kreskis suden kaj orienten kaj al la plej bela lando.
 
 Kaj ĝi kreskis ĝis la armeo de la ĉielo, kaj ĝi ĵetis sur la teron parton de tiu armeo kaj de la steloj, kaj dispremis ilin per la piedoj.
 
@@ -11317,9 +10691,7 @@ Dio, la Sinjoro, por preĝi kaj petegi, en fastado, sakaĵo, kaj cindro.
 
 4 Kaj mi preĝis al la Eternulo, mia Dio, mi faris konfeson, kaj mi
 
-diris: Mi petas Vin, ho Sinjoro, Dio granda kaj timinda, kiu konservas la interligon kaj favorkorecon al Liaj amantoj kaj al la plenu-
-
-mantoj de Liaj ordonoj! 5 Ni pekis, ni malbonagis, ni estis malpiaj,
+diris: Mi petas Vin, ho Sinjoro, Dio granda kaj timinda, kiu konservas la interligon kaj favorkorecon al Liaj amantoj kaj al la plenumantoj de Liaj ordonoj! 5 Ni pekis, ni malbonagis, ni estis malpiaj,
 
 ni ribelis, kaj ni defalis de Viaj ordonoj kaj decidoj; 6 ni ne aŭskultis Viajn servantojn, la profetojn, kiuj parolis en Via nomo al niaj
 
@@ -11365,9 +10737,7 @@ Eternulon, mian Dion, pri la sankta monto de mia Dio; 21 dum mi
 
 ankoraŭ parolis preĝante, la viro Gabriel, kiun mi vidis antaŭe en
 
-la vizio, alflugis, kaj ektuŝis min ĉirkaŭ la tempo de la vespera ofero; 22 kaj, klarigante, li ekparolis al mi, kaj diris: Ho Daniel, nun mi eliris, por komprenigi al vi la aferon. 23 ĉe la komenco de via pre-
-
-ĝado eliris ordono, kaj mi venas, por sciigi ĝin, ĉar vi estas homo
+la vizio, alflugis, kaj ektuŝis min ĉirkaŭ la tempo de la vespera ofero; 22 kaj, klarigante, li ekparolis al mi, kaj diris: Ho Daniel, nun mi eliris, por komprenigi al vi la aferon. 23 ĉe la komenco de via preĝado eliris ordono, kaj mi venas, por sciigi ĝin, ĉar vi estas homo
 
 agrabla al Dio; atentu la vorton, kaj komprenu la vizion. 24 Sepdek
 
@@ -11398,9 +10768,7 @@ Daniel, kiu havis la nomon Beltŝacar; kaj vera estis tiu vorto kaj tre grava. L
 
 tempo mi, Daniel, funebris dum tri semajnoj. 3 Bongustan manĝaĵon mi ne manĝis, viando kaj vino ne venis en mian buŝon, kaj per
 
-oleo mi min ne ŝmiris, ĝis la fino de la tri semajnoj. 4 En la dudekkvara tago de la unua monato mi estis sur la bordo de granda rive-
-
-ro, nome de ˘idekel. 5 Kaj levinte miajn okulojn, mi ekvidis: jen staras unu viro, vestita per tolaj vestoj, kaj liaj lumboj estas zonitaj per pura oro el Ufaz. 6 Lia korpo estas kiel turkiso, lia vizaĝo aspektas
+oleo mi min ne ŝmiris, ĝis la fino de la tri semajnoj. 4 En la dudekkvara tago de la unua monato mi estis sur la bordo de granda rivero, nome de ˘idekel. 5 Kaj levinte miajn okulojn, mi ekvidis: jen staras unu viro, vestita per tolaj vestoj, kaj liaj lumboj estas zonitaj per pura oro el Ufaz. 6 Lia korpo estas kiel turkiso, lia vizaĝo aspektas
 
 kiel fulmo, liaj okuloj kiel fajraj flamoj, liaj brakoj kaj kruroj kiel brilanta kupro, kaj la voĉo de lia parolado estas kiel voĉo de amaso da homoj. 7 Nur mi sola, Daniel, vidis tiun vizion; la homoj, kiuj
 
@@ -11416,9 +10784,7 @@ tago, kiam vi sincere penis kompreni kaj pentofari antaŭ via Dio,
 
 viaj vortoj estis aŭditaj; kaj mi venis laŭ via peto. 13 Sed la protektanto de la Persa regno kontraŭstaris al mi dum dudek unu tagoj,
 
-kaj , ĝis Miąel, unu el la plej ĉefaj protektantoj, venis kun helpo al mi, mi restis tie apud la reĝoj de Persujo. 14 Nun mi venis, por in-formi vin, kio estos kun via popolo en la estonta tempo, ĉar la vizio koncernas tempon estontan. 15 Dum li parolis al mi tiujn vor-
-
-tojn, mi almetis mian vizaĝon al la tero kaj silentis. 16 Sed jen iu,
+kaj , ĝis Miąel, unu el la plej ĉefaj protektantoj, venis kun helpo al mi, mi restis tie apud la reĝoj de Persujo. 14 Nun mi venis, por in-formi vin, kio estos kun via popolo en la estonta tempo, ĉar la vizio koncernas tempon estontan. 15 Dum li parolis al mi tiujn vortojn, mi almetis mian vizaĝon al la tero kaj silentis. 16 Sed jen iu,
 
 simila al homido, ektuŝis miajn lipojn, kaj mi malfermis mian buŝon, ekparolis kaj diris al tiu, kiu staris kontraŭ mi: Ho mia sinjoro, de ĉi tiu vizio kurbiĝis mia vizaĝo, kaj mi jam ne havas fortojn. 17 Kaj kiel la sklavo de mia sinjoro povas paroli kun tia mia sinjoro, se mi
 
@@ -11463,25 +10829,17 @@ inundo, kaj denove faros militon ĝis lia fortikaĵo. 11 Tiam la suda
 
 reĝo indignos, eliros kaj militos kontraŭ li, kontraŭ la norda reĝo,
 
-kaj starigos grandan homomulton, kaj tiu homamaso estos transdonita en lian manon. 12 Li forkondukos tiun homamason, kaj fieri-
-
-ĝos lia koro; sed kvankam li venkos multajn milojn, li tamen ne
+kaj starigos grandan homomulton, kaj tiu homamaso estos transdonita en lian manon. 12 Li forkondukos tiun homamason, kaj fieriĝos lia koro; sed kvankam li venkos multajn milojn, li tamen ne
 
 fariĝos pli forta. 13 La norda reĝo denove starigos homomulton, pli
 
-grandan ol la antaŭa, kaj post kelka tempo li eliros kun granda militistaro kaj kun granda riĉeco. 14 En tiu tempo multaj stariĝos kon-
-
-traŭ la suda reĝo, kaj malkvietaj filoj de via popolo leviĝos, por ke
+grandan ol la antaŭa, kaj post kelka tempo li eliros kun granda militistaro kaj kun granda riĉeco. 14 En tiu tempo multaj stariĝos kontraŭ la suda reĝo, kaj malkvietaj filoj de via popolo leviĝos, por ke
 
 plenumiĝu la profetaĵo, sed ili falos. 15 Kaj venos la norda reĝo, ŝutaranĝos remparon, kaj venkoprenos la fortikigitan urbon; kaj la
 
-forto de la sudo ne povos kontraŭstari, kaj ĝia plej bona militistaro ne havos forton, por rezisti. 16 Kaj ĉiu, kiu venos al li, faros tion, kion li postulos, neniu povos kontraŭstari al li; li stariĝos en la plej bela lando, kaj pereigos ĝin per sia mano. 17 Kaj li intencos veni kun la potenco de sia tuta regno kaj kun siaj bravuloj, kaj li tion faros; kaj la urbo de virinoj estos donita al li por ekstermi; kaj ĝi ne povos kontraŭstari; sed ĝi ankaŭ ne fariĝos lia. 18 Kaj li direktos sian viza-
+forto de la sudo ne povos kontraŭstari, kaj ĝia plej bona militistaro ne havos forton, por rezisti. 16 Kaj ĉiu, kiu venos al li, faros tion, kion li postulos, neniu povos kontraŭstari al li; li stariĝos en la plej bela lando, kaj pereigos ĝin per sia mano. 17 Kaj li intencos veni kun la potenco de sia tuta regno kaj kun siaj bravuloj, kaj li tion faros; kaj la urbo de virinoj estos donita al li por ekstermi; kaj ĝi ne povos kontraŭstari; sed ĝi ankaŭ ne fariĝos lia. 18 Kaj li direktos sian vizaĝon al la insuloj kaj venkoprenos multajn; sed unu princo ĉesigos
 
-ĝon al la insuloj kaj venkoprenos multajn; sed unu princo ĉesigos
-
-lian malhonoradon, ke li ne plu malhonoru. 19 Tiam li denove turnos sin al la fortikaĵoj de sia lando; sed li falpuŝiĝos, falos, kaj oni lin jam ne trovos. 20 Sur lia loko stariĝos tia, kiu sendos impostis-ton tra la tuta glora regno; sed post kelke da tagoj li pereos, kvan-
-
-kam ne per kolero kaj ne per batalo. 21 Sur lia loko stariĝos homo
+lian malhonoradon, ke li ne plu malhonoru. 19 Tiam li denove turnos sin al la fortikaĵoj de sia lando; sed li falpuŝiĝos, falos, kaj oni lin jam ne trovos. 20 Sur lia loko stariĝos tia, kiu sendos impostis-ton tra la tuta glora regno; sed post kelke da tagoj li pereos, kvankam ne per kolero kaj ne per batalo. 21 Sur lia loko stariĝos homo
 
 malestimata, sur kiun oni ne metos la reĝan ornamon; sed li venos
 
@@ -11528,9 +10886,7 @@ nur jenaj: Edom, Moab, kaj la ĉefaj el la Amonidoj. 42 Kaj li etendos
 
 sian manon kontraŭ diversajn landojn; ankaŭ la lando Egipta ne
 
-saviĝos. 43 Kaj li fariĝos mastro super la trezoroj de oro, arĝento, kaj ĉiuj grandvaloraĵoj de Egiptujo; Luboj kaj Etiopoj sekvos liajn paŝojn. 44 Sed ektimigos lin famoj de oriento kaj de nordo, kaj li eli-
-
-ros kun granda furiozo, por pereigi kaj ekstermi multajn. 45 Kaj li
+saviĝos. 43 Kaj li fariĝos mastro super la trezoroj de oro, arĝento, kaj ĉiuj grandvaloraĵoj de Egiptujo; Luboj kaj Etiopoj sekvos liajn paŝojn. 44 Sed ektimigos lin famoj de oriento kaj de nordo, kaj li eliros kun granda furiozo, por pereigi kaj ekstermi multajn. 45 Kaj li
 
 starigos sian belegan tendon inter la maro kaj la monto de la bela
 
@@ -11586,9 +10942,7 @@ rompos la pafarkon de Izrael en la valo Jizreel. 6 Kaj ŝi denove gravediĝis ka
 
 de ili pagon. 7 Tamen la domon de Jehuda mi kompatos, kaj Mi
 
-helpos al ili per la Eternulo, ilia Dio; Mi ne helpos al ili per pafar-ko, glavo, kaj batalo, nek per ĉevaloj kaj rajdantoj. 8 Kiam ŝi demamigis Lo-Ruąman, ŝi gravediĝis kaj naskis filon. 9 Kaj Li diris: Do-
-
-nu al li la nomon Lo-Ami; ĉar vi ne estas Mia popolo, kaj Mi ne
+helpos al ili per la Eternulo, ilia Dio; Mi ne helpos al ili per pafar-ko, glavo, kaj batalo, nek per ĉevaloj kaj rajdantoj. 8 Kiam ŝi demamigis Lo-Ruąman, ŝi gravediĝis kaj naskis filon. 9 Kaj Li diris: Donu al li la nomon Lo-Ami; ĉar vi ne estas Mia popolo, kaj Mi ne
 
 estos por vi.
 
@@ -11660,9 +11014,7 @@ Mia popolo; kaj ĝi diros: Vi estas mia Dio.
 
 ĉapitro
 
-1 Kaj la Eternulo diris al mi plue: Iru, kaj komencu amaĵon kun virino, kiun amas ŝia edzo, sed kiu adultas, simile al tio, kiel la Eternulo amas la Izraelidojn, sed ili turnas sin al aliaj dioj kaj amas iliajn vinberkukojn. 2 Kaj mi akiris ŝin al mi per dek kvin arĝentaj mo-
-
-neroj kaj ˛omero kaj duono da hordeo. 3 Kaj mi diris al ŝi: Longan
+1 Kaj la Eternulo diris al mi plue: Iru, kaj komencu amaĵon kun virino, kiun amas ŝia edzo, sed kiu adultas, simile al tio, kiel la Eternulo amas la Izraelidojn, sed ili turnas sin al aliaj dioj kaj amas iliajn vinberkukojn. 2 Kaj mi akiris ŝin al mi per dek kvin arĝentaj moneroj kaj ˛omero kaj duono da hordeo. 3 Kaj mi diris al ŝi: Longan
 
 tempon restu ĉe mi; ne malĉastu, kaj fordonu vin al neniu viro; tiel
 
@@ -11679,17 +11031,13 @@ bonon en la fina tempo.
 
 havas juĝan disputon kun la loĝantoj de la tero; ĉar sur la tero ne
 
-ekzistas vero, nek amo, nek konado de Dio. 2 Malbenado kaj trompado, mortigado, ŝtelado, kaj adultado tre disvastiĝis, kaj sango-
-
-verŝo sekvas sangoverŝon. 3 Pro tio ekploros la tero, kaj malfeliĉo
+ekzistas vero, nek amo, nek konado de Dio. 2 Malbenado kaj trompado, mortigado, ŝtelado, kaj adultado tre disvastiĝis, kaj sangoverŝo sekvas sangoverŝon. 3 Pro tio ekploros la tero, kaj malfeliĉo
 
 trafos ĉiujn ĝiajn loĝantojn kaj la bestojn de la kampo kaj la birdojn de la ĉielo; eĉ la fiŝoj de la maro malaperos. 4 Sed neniu malpacu,
 
 neniu riproĉu; via popolo estas kiel insultantoj de pastro. 5 Vi falos meze de la tago, kaj ankaŭ la profeto falos kun vi en la nokto; kaj
 
-Mi pereigos vian patrinon. 6 Mia popolo pereos pro tio, ke ĝi ne havas scion. ĉar vi forpuŝis la scion, tial Mi vin forpuŝos, ke vi ne plu estu Mia pastro. ĉar vi forgesis la instruon de via Dio, tial ankaŭ Mi forgesos viajn infanojn. 7 Ju pli ili multiĝas, des pli ili pekas kontraŭ Mi; ilian honoron Mi faros senhonoreco. 8 Per la pekoj de Mia popolo ili sin nutras, kaj al ĝia malpieco strebas ilia animo. 9 Kaj fari-
-
-ĝos al la popolo tiel same, kiel al la pastroj: Mi punos ĝin pro ĝia
+Mi pereigos vian patrinon. 6 Mia popolo pereos pro tio, ke ĝi ne havas scion. ĉar vi forpuŝis la scion, tial Mi vin forpuŝos, ke vi ne plu estu Mia pastro. ĉar vi forgesis la instruon de via Dio, tial ankaŭ Mi forgesos viajn infanojn. 7 Ju pli ili multiĝas, des pli ili pekas kontraŭ Mi; ilian honoron Mi faros senhonoreco. 8 Per la pekoj de Mia popolo ili sin nutras, kaj al ĝia malpieco strebas ilia animo. 9 Kaj fariĝos al la popolo tiel same, kiel al la pastroj: Mi punos ĝin pro ĝia
 
 konduto, kaj Mi repagos al ĝi pro ĝiaj agoj. 10 Ili manĝos kaj ne satiĝos, ili malĉastos kaj ne disvastiĝos; ĉar ili forlasis la Eternulon kaj ne atentas Lin. 11 Malĉastado, vino, kaj mosto forprenas la prudenton. 12 Mia popolo demandas sian lignon, kaj ĝia bastono donas al
 
@@ -11702,9 +11050,7 @@ viajn bofilinojn, se ili adultas, se ili apartiĝas kune kun la malĉastistinoj 
 
 Jehuda ne kulpiĝu; ne iru en Gilgalon, ne iru en Bet-Avenon, kaj ne
 
-ĵuru: Kiel vivas la Eternulo. 16 ĉar Izrael obstinas, kiel obstina bovino; ĉu nun la Eternulo povas paŝti ilin, kiel ŝafidon sur vasta paŝ-
-
-tejo? 17 Efraim aliĝis al idoloj; lasu lin. 18 Abomeninda fariĝis ilia drinkado; ili fordonis sin al malĉastado kaj malhonora amo; honto al iliaj protektantoj. 19 La vento forportos ilin per siaj flugiloj, kaj ili hontos pri siaj oferoj.
+ĵuru: Kiel vivas la Eternulo. 16 ĉar Izrael obstinas, kiel obstina bovino; ĉu nun la Eternulo povas paŝti ilin, kiel ŝafidon sur vasta paŝtejo? 17 Efraim aliĝis al idoloj; lasu lin. 18 Abomeninda fariĝis ilia drinkado; ili fordonis sin al malĉastado kaj malhonora amo; honto al iliaj protektantoj. 19 La vento forportos ilin per siaj flugiloj, kaj ili hontos pri siaj oferoj.
 
 ĉapitro
 
@@ -11712,9 +11058,7 @@ tejo? 17 Efraim aliĝis al idoloj; lasu lin. 18 Abomeninda fariĝis ilia drinkad
 
 viajn orelojn, ho reĝa domo; ĉar vin trafos juĝo pro tio, ke vi estis
 
-kaptilo en Micpa kaj etendita reto sur Tabor. 2 Per premado ili profundigis la pekojn; Mi punos ĉiujn. 3 Mi konas Efraimon, kaj Izra-
-
-el ne estas kaŝita antaŭ Mi: vi nun malĉastas, ho Efraim, kaj Izrael
+kaptilo en Micpa kaj etendita reto sur Tabor. 2 Per premado ili profundigis la pekojn; Mi punos ĉiujn. 3 Mi konas Efraimon, kaj Izrael ne estas kaŝita antaŭ Mi: vi nun malĉastas, ho Efraim, kaj Izrael
 
 malpuriĝis. 4 Iliaj agoj ne permesas al ili reveni al ilia Dio, ĉar spirito de malĉasteco estas en ili kaj la Eternulon ili ne konas. 5 La malmodesteco de Izrael parolas kontraŭ li antaŭ lia vizaĝo; tial Izrael
 
@@ -11731,9 +11075,7 @@ la triboj de Izrael Mi avertis fidele. 10 La princoj de Jehuda fariĝis similaj 
 
 akvon. 11 Efraim estas premata, frapita de la juĝo; ĉar li memvole
 
-sekvis homan ordonon. 12 Mi estos por Efraim kiel tineo, kiel putro por la domo de Jehuda. 13 Efraim vidis sian malsanon, kaj Jehu-
-
-da sian vundon; tiam Efraim iris al Asirio, kaj sendis al reĝo, kiu
+sekvis homan ordonon. 12 Mi estos por Efraim kiel tineo, kiel putro por la domo de Jehuda. 13 Efraim vidis sian malsanon, kaj Jehuda sian vundon; tiam Efraim iris al Asirio, kaj sendis al reĝo, kiu
 
 venĝus pro li; sed li ne povas sanigi vin, ne forigos de vi la vundon.
 
@@ -11765,9 +11107,7 @@ bando da embuskantoj la anaro de la pastroj pereigas tiujn, kiuj iras
 
 al ŝeęm; abomenindaĵon ili faras. 10 En la domo de Izrael Mi vidas
 
-teruraĵon: tie malĉastas Efraim, malpurigas Izrael. 11 Sed ankaŭ Jehuda havos rikolton, kiam Mi revenigos la forkaptitojn de Mia po-
-
-polo.
+teruraĵon: tie malĉastas Efraim, malpurigas Izrael. 11 Sed ankaŭ Jehuda havos rikolton, kiam Mi revenigos la forkaptitojn de Mia popolo.
 
 ĉapitro
 
@@ -11779,15 +11119,11 @@ eniras, kaj bandoj rabas sur la strato. 2 Ili ne pensis en sia koro, ke Mi memor
 
 staras antaŭ Mia vizaĝo. 3 Per sia malboneco ili gajigas la reĝon kaj
 
-per siaj trompoj la princojn. 4 ĉiuj ili adultas, kiel forno, forte hej-tita de la bakisto, kiu ĉesis hejti nur de post la knedado de sia pasto ĝis ĝia fermentiĝo. 5 Hodiaŭ estas festo de nia reĝo; kaj la prin-
-
-coj komencas fariĝi frenezaj de la vino, kaj li etendas sian manon
+per siaj trompoj la princojn. 4 ĉiuj ili adultas, kiel forno, forte hej-tita de la bakisto, kiu ĉesis hejti nur de post la knedado de sia pasto ĝis ĝia fermentiĝo. 5 Hodiaŭ estas festo de nia reĝo; kaj la princoj komencas fariĝi frenezaj de la vino, kaj li etendas sian manon
 
 kun la blasfemantoj. 6 Ili armas sian koron per malico, kiel fornon,
 
-kaj kvankam la bakisto dormas dum la tuta nokto, ĝi tamen matene brulas kiel flamanta fajro. 7 ĉiuj ili ardas, kiel forno, kaj for-
-
-manĝas siajn juĝistojn; ĉiuj iliaj reĝoj falis, kaj neniu el ili vokas al Mi. 8 Efraim miksis sin kun la popoloj, Efraim fariĝis kiel platkuko,
+kaj kvankam la bakisto dormas dum la tuta nokto, ĝi tamen matene brulas kiel flamanta fajro. 7 ĉiuj ili ardas, kiel forno, kaj formanĝas siajn juĝistojn; ĉiuj iliaj reĝoj falis, kaj neniu el ili vokas al Mi. 8 Efraim miksis sin kun la popoloj, Efraim fariĝis kiel platkuko,
 
 bakita sen renversado. 9 Fremduloj konsumis liajn fortojn, kaj li ne
 
@@ -11808,17 +11144,13 @@ Ili returnas sin, sed ne al la Plejaltulo; ili fariĝis kiel malĝusta pafarko; 
 
 Eternulo, pro tio, ke ili agis kontraŭ Mia interligo kaj defalis de Mia instruo. 2 Al Mi ili vokos: Ho mia Dio, ni, Izraelidoj, ekkonis Vin.
 
-Izrael forpuŝis la bonon; malamiko lin persekutos. 4 Ili starigis reĝojn, sed ne de Mi; ili starigis princojn, sed sen Mia scio; el sia ar-
-
-ĝento kaj oro ili faris al si idolojn, por pereigi sin. 5 Forpuŝita estas via bovido, ho Samario; ekflamis kontraŭ ili Mia kolero; kiel longe
+Izrael forpuŝis la bonon; malamiko lin persekutos. 4 Ili starigis reĝojn, sed ne de Mi; ili starigis princojn, sed sen Mia scio; el sia arĝento kaj oro ili faris al si idolojn, por pereigi sin. 5 Forpuŝita estas via bovido, ho Samario; ekflamis kontraŭ ili Mia kolero; kiel longe
 
 ankoraŭ ili ne povos puriĝi? 6 ĉar ĝi estas faritaĵo de Izrael; artisto
 
 ĝin faris, kaj ĝi ne estas dio; dispecetiĝos la bovido de Samario. 7 ĉar ili semas venton, ili rikoltos ventegon; grenon li ne havos; la kres-kantaĵo ne donos farunon; se ĝi eĉ donos, fremduloj ĝin formanĝos.
 
-8 Izrael estas formanĝata; nun ili fariĝis inter la popoloj kiel senvalora vazo. 9 ĉar ili iris en Asirion, kiel sovaĝa azeno solece vaganta; la Efraimidoj donis amajn donacojn. 10 Kvankam ili donis dona-
-
-cojn al la nacioj, Mi nun kolektus ilin, por ke ili iom ripozu de la
+8 Izrael estas formanĝata; nun ili fariĝis inter la popoloj kiel senvalora vazo. 9 ĉar ili iris en Asirion, kiel sovaĝa azeno solece vaganta; la Efraimidoj donis amajn donacojn. 10 Kvankam ili donis donacojn al la nacioj, Mi nun kolektus ilin, por ke ili iom ripozu de la
 
 ŝarĝo de la reĝo de la princoj. 11 Sed multe da altaroj konstruis Efra-im, por peki; ili fariĝis por li altaroj pekigaj. 12 Mi skribis por li la multon de Miaj leĝoj; sed li rigardas ilin kiel fremdaĵon. 13 La oferojn, donacatajn al Mi, ili buĉas nur pro viando, por ĝin manĝi; la
 
@@ -11916,9 +11248,7 @@ infanoj. 15 Tion faros al vi Bet-El pro via granda malpieco. Frue pereos, pereos
 
 1 Kiam Izrael estis junulo, Mi lin ekamis, kaj el Egiptujo Mi vokis
 
-Mian filon. 2 Sed nun oni vokas ilin, kaj ili sin deturnas; al la Baaloj ili oferas, kaj al idoloj ili incensas. 3 Mi instruis al Efraim la iradon; Mi prenis ilin je la brako, kaj ili ne rimarkis, ke Mi ilin kura-
-
-cas. 4 Per ŝnuroj de homoj Mi tiris ilin, per ligiloj de amo; Mi estis por ili kiel levanto de la jugo, kaj Mi metis antaŭ ili la manĝaĵon.
+Mian filon. 2 Sed nun oni vokas ilin, kaj ili sin deturnas; al la Baaloj ili oferas, kaj al idoloj ili incensas. 3 Mi instruis al Efraim la iradon; Mi prenis ilin je la brako, kaj ili ne rimarkis, ke Mi ilin kuracas. 4 Per ŝnuroj de homoj Mi tiris ilin, per ligiloj de amo; Mi estis por ili kiel levanto de la jugo, kaj Mi metis antaŭ ili la manĝaĵon.
 
 Ili ne revenos en la landon Egiptan, sed Asirio estos ilia reĝo, ĉar ili ne volis penti. 6 Glavo falos sur liajn urbojn kaj ekstermos liajn idojn kaj formanĝos ilin pro iliaj entreprenoj. 7 Mia popolo rigidiĝis en la defalo de Mi; kaj kvankam oni ĝin vokas al la Plejaltulo, ĝi ne levas
 
@@ -11928,9 +11258,7 @@ Renversiĝis en Mi Mia koro, varmegiĝis Mia tuta kompato. 9 Mi ne
 
 agos laŭ Mia flama kolero, Mi ne plu ekstermos Efraimon; ĉar Mi
 
-estas Dio, ne homo, Mi estas Sanktulo inter vi; Mi ne venos en furiozo. 10 La Eternulon ili sekvos, kiel kriantan leonon; kiam Li kri-
-
-os, tiam timigite venos la filoj de okcidente. 11 Timigite kiel birdo ili 1681
+estas Dio, ne homo, Mi estas Sanktulo inter vi; Mi ne venos en furiozo. 10 La Eternulon ili sekvos, kiel kriantan leonon; kiam Li krios, tiam timigite venos la filoj de okcidente. 11 Timigite kiel birdo ili 1681
 
 
 venos el Egiptujo, kaj kiel kolombo el la lando Asiria; kaj Mi enloĝigos ilin en iliaj domoj, diras la Eternulo.
@@ -11967,9 +11295,7 @@ Sirio, Izrael servis por edzino, kaj por edzino li devis gardi. 13 Kaj per profe
 
 1 Kiam Efraim parolis, oni timis; li altiĝis en Izrael. Sed li fariĝis kulpa per Baal, kaj mortis. 2 Nun ili ankoraŭ pli pekas; ili faris al si el sia arĝento statuojn, idolojn laŭ sia kompreno, kiuj estas ja ĉiuj faritaĵo de forĝistoj; ili parolas pri ili: Tiuj, kiuj oferbuĉas homojn, povas kisi la bovidojn. 3 Pro tio ili estos kiel matena nebulo, kiel
 
-roso, kiu frue malaperas, kiel grenventumaĵo, kiun la vento forblovas de la draŝejo, kaj kiel fumo el la kamentubo. 4 Sed Mi, la Eter-
-
-nulo, estas via Dio de post la lando Egipta; kaj alian Dion krom Mi
+roso, kiu frue malaperas, kiel grenventumaĵo, kiun la vento forblovas de la draŝejo, kaj kiel fumo el la kamentubo. 4 Sed Mi, la Eternulo, estas via Dio de post la lando Egipta; kaj alian Dion krom Mi
 
 vi ne devas koni, kaj ne ekzistas alia Savanto krom Mi. 5 Mi konis
 
@@ -11987,10 +11313,7 @@ konservita. 13 Doloroj de naskantino atakos lin. Li estas infano sensaĝa; alie 
 
 El ŝeol Mi savos ilin, de la morto Mi liberigos ilin; kie estas via veneno, ho morto? kie estas via pereigeco, ho ŝeol? Sed la konsolo
 
-estas ankoraŭ kaŝita antaŭ Miaj okuloj. 15 Kvankam li estas fruktoriĉa inter la fratoj, venos tamen vento orienta, vento de la Eternu-
-
-
-lo, blovanta el la dezerto, kaj tiam elsekiĝos lia fonto, dezertiĝos lia devenejo; kaj li disrabos la trezorejon de ĉiuj grandvaloraĵoj. 16 Samario suferos, ĉar ĝi ribelis kontraŭ sia Dio. De glavo ili falos; iliaj malgrandaj infanoj estos frakasitaj, iliaj gravedulinoj estos dishakitaj.
+estas ankoraŭ kaŝita antaŭ Miaj okuloj. 15 Kvankam li estas fruktoriĉa inter la fratoj, venos tamen vento orienta, vento de la Eternulo, blovanta el la dezerto, kaj tiam elsekiĝos lia fonto, dezertiĝos lia devenejo; kaj li disrabos la trezorejon de ĉiuj grandvaloraĵoj. 16 Samario suferos, ĉar ĝi ribelis kontraŭ sia Dio. De glavo ili falos; iliaj malgrandaj infanoj estos frakasitaj, iliaj gravedulinoj estos dishakitaj.
 
 ĉapitro
 
@@ -12033,13 +11356,9 @@ figarbon, tute senŝeligis ĝin kaj forĵetis; blankiĝis ĝiaj branĉoj.
 
 emu, kiel junulino, kiu metis sur sin sakaĵon pro sia fianĉo. 9 For
 
-estas la farunoferoj kaj verŝoferoj el la domo de la Eternulo; funebras la pastroj, servistoj de la Eternulo. 10 Dezertigita estas la kam-po, funebras la tero; ĉar ekstermita estas la greno, elsekiĝis la mos-
+estas la farunoferoj kaj verŝoferoj el la domo de la Eternulo; funebras la pastroj, servistoj de la Eternulo. 10 Dezertigita estas la kam-po, funebras la tero; ĉar ekstermita estas la greno, elsekiĝis la mosto, velkis la olivoj. 11 Konsternitaj estas la plugistoj, plorĝemas la vinberkultivistoj, pro la tritiko kaj hordeo, pro la pereo de la rikolto sur la kampo. 12 Elsekiĝis la vinberbranĉo, velkis la figarbo; la
 
-to, velkis la olivoj. 11 Konsternitaj estas la plugistoj, plorĝemas la vinberkultivistoj, pro la tritiko kaj hordeo, pro la pereo de la rikolto sur la kampo. 12 Elsekiĝis la vinberbranĉo, velkis la figarbo; la
-
-granatarbo, la palmo, kaj la pomarbo, ĉiuj arboj de la kampo elsekiĝis; malaperis gajeco ĉe la homoj. 13 Zonu vin kaj ploru, ho pas-
-
-troj; ĝemegu, ho servistoj de la altaro; iru kaj kuŝu en sakaĵoj, ho
+granatarbo, la palmo, kaj la pomarbo, ĉiuj arboj de la kampo elsekiĝis; malaperis gajeco ĉe la homoj. 13 Zonu vin kaj ploru, ho pastroj; ĝemegu, ho servistoj de la altaro; iru kaj kuŝu en sakaĵoj, ho
 
 servistoj de mia Dio; ĉar malaperis el la domo de via Dio la farunoferoj kaj verŝoferoj. 14 Sanktigu faston, proklamu solenan kunvenon,
 
@@ -12063,9 +11382,7 @@ kampo sopiras al Vi; ĉar elsekiĝis la torentoj da akvo, kaj fajro ekstermis la
 
 ĉapitro
 
-1 Blovu per korno en Cion, kaj kriu alarmon sur Mia sankta monto; ektremu ĉiuj loĝantoj de la lando; ĉar venas la tago de la Eter-
-
-nulo, ĝi estas jam proksima; 2 tago de mallumo kaj senlumeco, tago
+1 Blovu per korno en Cion, kaj kriu alarmon sur Mia sankta monto; ektremu ĉiuj loĝantoj de la lando; ĉar venas la tago de la Eternulo, ĝi estas jam proksima; 2 tago de mallumo kaj senlumeco, tago
 
 de nuboj kaj nebulo; simile al la matena ĉielruĝo disvastiĝas sur la
 
@@ -12096,9 +11413,7 @@ via Dio.
 
 15 Blovu per korno en Cion, sanktigu faston, proklamu solenan
 
-kunvenon. 16 Kunvenigu la popolon, sanktigu la komunumon, invitu la maljunulojn, kolektu la malgrandajn infanojn kaj suĉinfa-
-
-nojn; fianĉo eliru el sia ĉambro, kaj fianĉino el sub sia baldakeno.
+kunvenon. 16 Kunvenigu la popolon, sanktigu la komunumon, invitu la maljunulojn, kolektu la malgrandajn infanojn kaj suĉinfanojn; fianĉo eliru el sia ĉambro, kaj fianĉino el sub sia baldakeno.
 
 17 Inter la portiko kaj la altaro ploru la pastroj, servistoj de la Eternulo, kaj ili diru: Indulgu, ho Eternulo, Vian popolon, kaj ne kovru per honto Vian heredaĵon, la nacioj ne moku ilin; por kio oni diru
 
@@ -12117,9 +11432,7 @@ kaj dezertan, lian antaŭan parton al la maro orienta, kaj lian malantaŭan part
 ĉar li faris multe da malbono. 21 Ne timu, ho tero, ĝoju kaj estu gaja, 1687
 
 
-ĉar la Eternulo faros ion grandan. 22 Ne timu, ho bestoj de la kampo, ĉar verdiĝos la paŝtejoj de la stepoj; la arboj portos siajn fruk-
-
-tojn, la figarbo kaj vinberujo donos sian riĉaĵon. 23 Kaj vi, ho infanoj de Cion, ĝoju kaj estu gajaj pri la Eternulo, via Dio; ĉar Li do-
+ĉar la Eternulo faros ion grandan. 22 Ne timu, ho bestoj de la kampo, ĉar verdiĝos la paŝtejoj de la stepoj; la arboj portos siajn fruktojn, la figarbo kaj vinberujo donos sian riĉaĵon. 23 Kaj vi, ho infanoj de Cion, ĝoju kaj estu gajaj pri la Eternulo, via Dio; ĉar Li do-
 
 nos al vi instruanton pri virteco, kaj Li sendos al vi pluvon, fruan kaj malfruan, kiel antaŭe. 24 La grenejoj pleniĝos de greno, kaj la premejoj superpleniĝos de mosto kaj de oleo. 25 Kaj Mi rekompencos
 
@@ -12156,9 +11469,7 @@ iliaj limoj; 7 sed jen Mi vekos ilin el tiu loko, kien vi vendis ilin, kaj vian 
 
 viajn filinojn en la manojn de la Judoj, kaj ĉi tiuj vendos ilin al la ŝebaanoj, al popolo malproksima; ĉar la Eternulo tion diris.
 
-9 Proklamu tion inter la nacioj; pretiĝu al milito, veku la kuraĝulojn; ĉiuj militistoj leviĝu kaj eliru. 10 Forĝu el viaj plugiloj glavojn, kaj el viaj rikoltiloj lancojn; la malfortulo diru: Mi estas forta. 11 Rapidu kaj venu, ĉiuj nacioj de ĉiuj flankoj, kaj kolektiĝu; tien alkon-
-
-duku, ho Eternulo, Viajn fortulojn. 12 La popoloj leviĝu kaj iru en la valon de Jehoŝafat; ĉar tie Mi sidiĝos, por juĝi ĉiujn naciojn de ĉiuj flankoj. 13 Svingu la rikoltilon, ĉar la rikoltaĵo estas matura; venu
+9 Proklamu tion inter la nacioj; pretiĝu al milito, veku la kuraĝulojn; ĉiuj militistoj leviĝu kaj eliru. 10 Forĝu el viaj plugiloj glavojn, kaj el viaj rikoltiloj lancojn; la malfortulo diru: Mi estas forta. 11 Rapidu kaj venu, ĉiuj nacioj de ĉiuj flankoj, kaj kolektiĝu; tien alkonduku, ho Eternulo, Viajn fortulojn. 12 La popoloj leviĝu kaj iru en la valon de Jehoŝafat; ĉar tie Mi sidiĝos, por juĝi ĉiujn naciojn de ĉiuj flankoj. 13 Svingu la rikoltilon, ĉar la rikoltaĵo estas matura; venu
 
 malsupren, ĉar la premejoj estas plenaj kaj la tinoj tropleniĝis; ĉar
 
@@ -12179,9 +11490,7 @@ montetoj fluos lakto, kaj ĉiuj torentoj de Judujo estos plenaj de
 
 akvo; kaj fonto eliros el la domo de la Eternulo kaj liveros akvon al
 
-la valo ŝitima. 19 Egiptujo fariĝos dezerto, kaj Edom fariĝos senviva dezerto, pro tio, ke ili premis la idojn de Jehuda kaj verŝis sen-
-
-kulpan sangon en sia lando. 20 Sed Judujo estos loĝata eterne, kaj
+la valo ŝitima. 19 Egiptujo fariĝos dezerto, kaj Edom fariĝos senviva dezerto, pro tio, ke ili premis la idojn de Jehuda kaj verŝis senkulpan sangon en sia lando. 20 Sed Judujo estos loĝata eterne, kaj
 
 Jerusalem en ĉiuj generacioj. 21 Kaj Mi venĝos pro ilia sango, kiu ne
 
@@ -12279,9 +11588,7 @@ vi ekposedu la landon de la Amorido. 11 El viaj filoj Mi faris profetojn kaj el 
 
 fortulo ne povos ion fari per sia forto, kaj heroo ne povos savi sian
 
-vivon; 15 la arkpafistoj ne povos kontraŭstari, rapidpiedulo ne saviĝos, kaj rajdanto ne savos sian vivon; 16 kaj la plej kuraĝa el la he-
-
-rooj forkuros nuda en tiu tago, diras la Eternulo.
+vivon; 15 la arkpafistoj ne povos kontraŭstari, rapidpiedulo ne saviĝos, kaj rajdanto ne savos sian vivon; 16 kaj la plej kuraĝa el la herooj forkuros nuda en tiu tago, diras la Eternulo.
 
 ĉapitro
 
@@ -12289,9 +11596,7 @@ rooj forkuros nuda en tiu tago, diras la Eternulo.
 
 vin Mi distingis el ĉiuj gentoj de la tero, tial Mi punos vin pro ĉiuj viaj malbonagoj. 3 ĉu iras du kune, se ili ne interkonsentis? 4 ĉu
 
-leono krias en la arbaro, se ĝi ne havas disŝirotaĵon? ĉu leonido aŭdigas sian voĉon el sia kaverno, se ĝi nenion kaptis? 5 ĉu birdo fa-
-
-las en kaptilon sur la tero, se ne ekzistas birdokaptisto? ĉu kaptilo
+leono krias en la arbaro, se ĝi ne havas disŝirotaĵon? ĉu leonido aŭdigas sian voĉon el sia kaverno, se ĝi nenion kaptis? 5 ĉu birdo falas en kaptilon sur la tero, se ne ekzistas birdokaptisto? ĉu kaptilo
 
 leviĝas de la tero, se nenio kaptiĝis per ĝi? 6 ĉu oni blovas per korno en urbo, kaj la popolo ne ektimas? ĉu okazas malfeliĉo en urbo,
 
@@ -12349,9 +11654,7 @@ ne pripluvita, elsekiĝis. 8 Kaj du, tri urboj iris al unu urbo, pro trinki akvo
 
 formanĝis raŭpoj; vi tamen ne revenis al Mi, diras la Eternulo. 10 Mi
 
-sendis sur vin peston sur la vojo al Egiptujo, Mi mortigis per glavo viajn junulojn kaj forkondukis viajn ĉevalojn, kaj Mi levis la mal-
-
-bonodoron de via tendaro en viajn nazotruojn; vi tamen ne revenis al Mi, diras la Eternulo. 11 Mi faris inter vi renverson, kiel Dio renversis Sodomon kaj Gomoran, kaj vi fariĝis kiel brulanta ŝtipo,
+sendis sur vin peston sur la vojo al Egiptujo, Mi mortigis per glavo viajn junulojn kaj forkondukis viajn ĉevalojn, kaj Mi levis la malbonodoron de via tendaro en viajn nazotruojn; vi tamen ne revenis al Mi, diras la Eternulo. 11 Mi faris inter vi renverson, kiel Dio renversis Sodomon kaj Gomoran, kaj vi fariĝis kiel brulanta ŝtipo,
 
 savita el brulo; vi tamen ne revenis al Mi, diras la Eternulo. 12 Tial tiele Mi agos kun vi plue, ho Izrael; kaj ĉar Mi tiele agos kun vi, tial pretigu vin renkonte al via Dio, ho Izrael. 13 ĉar Li estas Tiu, kiu
 
@@ -12378,9 +11681,7 @@ tago Li faras malluman nokton; Li vokas la akvon de la maro kaj
 
 verŝas ĝin sur la teron; Lia nomo estas Eternulo. 9 Li sendas malfeliĉon sur fortulon, kaj malfeliĉo trafas urbon fortikigitan. 10 Sed ili malamas tiun, kiu admonas ilin en la pordego, kaj ili abomenas
 
-tiun, kiu parolas honestaĵon. 11 Tial pro tio, ke vi premas senhavulon kaj forprenas de li la panon per grandaj impostoj, vi konstru-
-
-os domojn el hakitaj ŝtonoj, sed vi ne loĝos en ili; vi plantos ĉarmajn vinberĝardenojn, sed vi ne trs ilian vinon. 12 ĉar Mi scias, kiel
+tiun, kiu parolas honestaĵon. 11 Tial pro tio, ke vi premas senhavulon kaj forprenas de li la panon per grandaj impostoj, vi konstruos domojn el hakitaj ŝtonoj, sed vi ne loĝos en ili; vi plantos ĉarmajn vinberĝardenojn, sed vi ne trs ilian vinon. 12 ĉar Mi scias, kiel
 
 multaj estas viaj krimoj kaj kiel gravaj estas viaj pekoj: vi premas
 
@@ -12454,9 +11755,7 @@ tion: Tio ne estos, diris la Eternulo.
 
 4 Tian vizion donis al mi la Sinjoro, la Eternulo: jen la Sinjoro, la
 
-Eternulo, proklamis juĝon per fajro, ke ĝi ekstermu la grandan abismon kaj ekstermu la kampojn. 5 Kaj mi diris: Ho Sinjoro, ho Eter-
-
-nulo, volu haltigi! Kiu restarigos Jakobon? li estas ja malgranda. 6 La Eternulo bedaŭris ankaŭ tion: Tio ne estos, diris la Sinjoro, la Eternulo.
+Eternulo, proklamis juĝon per fajro, ke ĝi ekstermu la grandan abismon kaj ekstermu la kampojn. 5 Kaj mi diris: Ho Sinjoro, ho Eternulo, volu haltigi! Kiu restarigos Jakobon? li estas ja malgranda. 6 La Eternulo bedaŭris ankaŭ tion: Tio ne estos, diris la Sinjoro, la Eternulo.
 
 7 Li donis al mi tian vizion: jen la Sinjoro staris sur murego vertikala, kaj vertikalon Li tenis en Sia mano. 8 Kaj la Eternulo diris al mi: Kion vi vidas, Amos? Mi respondis: Vertikalon. Kaj la Sinjoro
 
@@ -12511,9 +11810,7 @@ per falsa pesilo; 6 ni aĉetos senhavulojn per mono kaj malriĉulon
 
 per paro da ŝuoj, kaj grenventumaĵon ni vendos kun la greno. 7 La
 
-Eternulo ĵuris per la gloro de Jakob: Neniam Mi forgesos ĉiujn iliajn farojn. 8 ĉu pro tio ne ektremos la tero, ne ekploros ĉiuj ĝiaj lo-
-
-ĝantoj? i tuta ekskuiĝos kiel lago, ĝi leviĝos kaj malleviĝos kiel la Rivero de Egiptujo. 9 En tiu tago, diras la Sinjoro, la Eternulo, Mi
+Eternulo ĵuris per la gloro de Jakob: Neniam Mi forgesos ĉiujn iliajn farojn. 8 ĉu pro tio ne ektremos la tero, ne ekploros ĉiuj ĝiaj loĝantoj? i tuta ekskuiĝos kiel lago, ĝi leviĝos kaj malleviĝos kiel la Rivero de Egiptujo. 9 En tiu tago, diras la Sinjoro, la Eternulo, Mi
 
 subirigos la sunon en tagmezo, kaj Mi mallumigos la teron meze de
 
@@ -12543,9 +11840,7 @@ malleviĝas kiel la Rivero de Egiptujo. 6 Li konstruis Sian loĝejon en
 
 la ĉielo, kaj Sian firmamenton Li fundamentis sur la tero; Li vokas
 
-la akvon de la maro kaj verŝas ĝin sur la teron; Lia nomo estas Eternulo. 7 ĉu vi ne estas por Mi kiel la Etiopoj, ho Izraelidoj? diras la Eternulo; ĉu Mi ne elkondukis Izraelon el la lando Egipta, la Filiŝ-
-
-tojn el Kaftor, kaj la Sirianojn el Kir? 8 Jen la okuloj de la Sinjoro, la Eternulo, estas direktitaj sur la pekan regnon, kaj Mi ekstermos ĝin
+la akvon de la maro kaj verŝas ĝin sur la teron; Lia nomo estas Eternulo. 7 ĉu vi ne estas por Mi kiel la Etiopoj, ho Izraelidoj? diras la Eternulo; ĉu Mi ne elkondukis Izraelon el la lando Egipta, la Filiŝtojn el Kaftor, kaj la Sirianojn el Kir? 8 Jen la okuloj de la Sinjoro, la Eternulo, estas direktitaj sur la pekan regnon, kaj Mi ekstermos ĝin
 
 de sur la tero; tamen ne tute Mi ekstermos la domon de Jakob, diras la Eternulo. 9 Jen Mi ordonos, kaj disĵetigos la domon de Izrael
 
@@ -12576,10 +11871,7 @@ Obadja
 
 Tiele diras la Sinjoro, la Eternulo, pri Edom: Diron ni aŭdis de la
 
-Eternulo, kaj kuriero estas sendita al la nacioj: Leviĝu, ni iru milite kontraŭ lin. 2 Vidu, Mi faris vin malgranda inter la nacioj; vi es-
-
-
-tas tre malestimata. 3 La fiereco de via koro delogis vin; loĝante en
+Eternulo, kaj kuriero estas sendita al la nacioj: Leviĝu, ni iru milite kontraŭ lin. 2 Vidu, Mi faris vin malgranda inter la nacioj; vi estas tre malestimata. 3 La fiereco de via koro delogis vin; loĝante en
 
 la fendegoj de rokoj, sur via alta sidejo, vi diras en via koro: Kiu de-puŝos min sur la teron? 4 Sed se vi eĉ leviĝus tiel alte, kiel aglo, aŭ se vi aranĝus vian neston inter la steloj, eĉ de tie Mi ĵetos vin malsupren, diras la Eternulo. 5 ĉu ŝtelistoj venis al vi, aŭ noktaj rabistoj?
 
@@ -12807,9 +12099,7 @@ valon kaj nudigos ĝiajn fundamentojn. 7 ĉiuj ĝiaj idoloj estos disbatitaj, ĉ
 
 Jerusalem. 10 Ne diru tion en Gat, ne ploru laŭte; en Bet-Leafra rulu
 
-vin en cindro. 11 Foriru, ho loĝantino de ŝafir, en nudeco kaj honto; ne eliros la loĝantino de Caanan; la plorado en Bet-Ecel ne per-
-
-mesos al vi tie halti. 12 Afliktiĝas pri sia bono la loĝantino de Marot; ĉar malfeliĉo venis de la Eternulo al la pordego de Jerusalem.
+vin en cindro. 11 Foriru, ho loĝantino de ŝafir, en nudeco kaj honto; ne eliros la loĝantino de Caanan; la plorado en Bet-Ecel ne permesos al vi tie halti. 12 Afliktiĝas pri sia bono la loĝantino de Marot; ĉar malfeliĉo venis de la Eternulo al la pordego de Jerusalem.
 
 13 Jungu al la ĉaro kurĉevalojn, ho loĝantino de La˛iŝ; vi estas la
 
@@ -12825,9 +12115,7 @@ la gloro de Izrael. 16 Detondu viajn harojn kaj razu vin pro viaj amataj filoj; 
 
 kuŝejo, por plenumi ilin matene, kiam ilia mano havas forton. 2 Ili
 
-ekdeziras kampojn kaj rabas ilin, domojn kaj forprenas ilin; ili premas homon kaj lian domon, viron kaj lian posedaĵon. 3 Tial tiele di-
-
-ras la Eternulo: Jen Mi entreprenas kontraŭ tiu gento tian malbonon,
+ekdeziras kampojn kaj rabas ilin, domojn kaj forprenas ilin; ili premas homon kaj lian domon, viron kaj lian posedaĵon. 3 Tial tiele diras la Eternulo: Jen Mi entreprenas kontraŭ tiu gento tian malbonon,
 
 de kiu vi ne liberigos vian kolon kaj ne iros kun levita kapo; ĉar tio estos tempo malfacila. 4 En tiu tempo oni parolos pri vi parabolon,
 
@@ -12837,9 +12125,7 @@ spirito de la Eternulo? ĉu tiaj estas Liaj agoj? ĉu ne estas bonfaraj
 
 Miaj vortoj por tiu, kiu kondutas ĝuste? 8 Sed Mia popolo leviĝis kiel malamiko; vi rabas la supran kaj la malsupran vestojn de la trankvi-laj preterirantoj, kvazaŭ ili revenus de batalo. 9 La virinojn de Mia
 
-popolo vi elpelas el iliaj amataj loĝejoj; de iliaj junaj infanoj vi forprenas por ĉiam Mian ornamon. 10 Leviĝu kaj foriru, ĉar ĉi tie vi ne ha-
-
-vos ripozon; pro sia malpureco la lando estos kruele ruinigita. 11 Se
+popolo vi elpelas el iliaj amataj loĝejoj; de iliaj junaj infanoj vi forprenas por ĉiam Mian ornamon. 10 Leviĝu kaj foriru, ĉar ĉi tie vi ne havos ripozon; pro sia malpureco la lando estos kruele ruinigita. 11 Se
 
 iu falsanimulo elpensus mensogon, kaj dirus: Mi predikos al vi pri
 
@@ -12902,9 +12188,7 @@ tiel laŭte? ĉu vi ne havas reĝon? ĉu pereis viaj konsilistoj, ke vin
 atakis doloroj kiel naskantinon? 10 Suferu, kaj havu dolorojn, ho
 
 
-filino de Cion, kiel naskantino; ĉar nun vi eliros el la urbo kaj loĝos sur la kampo kaj venos ĝis Babel; tie vi estos savata; tie la Eternulo liberigos vin el la mano de viaj malamikoj. 11 Nun kolektiĝis kontraŭ vi multe da nacioj, kiuj diras: i malsanktiĝu, kun ĝuo ni rigar-
-
-du Cionon! 12 Sed ili ne scias la pensojn de la Eternulo, ili ne komprenas Lian intencon, ke Li kolektis ilin kiel garbojn en la draŝejon.
+filino de Cion, kiel naskantino; ĉar nun vi eliros el la urbo kaj loĝos sur la kampo kaj venos ĝis Babel; tie vi estos savata; tie la Eternulo liberigos vin el la mano de viaj malamikoj. 11 Nun kolektiĝis kontraŭ vi multe da nacioj, kiuj diras: i malsanktiĝu, kun ĝuo ni rigardu Cionon! 12 Sed ili ne scias la pensojn de la Eternulo, ili ne komprenas Lian intencon, ke Li kolektis ilin kiel garbojn en la draŝejon.
 
 13 Leviĝu kaj draŝu, ho filino de Cion, ĉar vian kornon Mi faros fera, viajn hufojn Mi faros kupraj, kaj vi dispremos multe da popoloj, vi
 
@@ -12922,18 +12206,14 @@ de Judujo, el vi eliros al Mi tiu, kiu devas esti reganto en Izrael kaj kies dev
 
 kiam la naskontino estos naskinta; tiam liaj ceteraj fratoj revenos al la idoj de Izrael. 4 Li stariĝos kaj paŝtos kun la forto de la Eternulo, kun la majesto de la nomo de la Eternulo, lia Dio, kaj tiuj konvertiĝos; ĉar tiam li fariĝos granda ĝis la randoj de la tero. 5 Kaj li estos paco. Kiam la Asiriano venos en nian landon kaj enpaŝos en
 
-niajn palacojn, ni starigos kontraŭ li sep paŝtistojn kaj ok eminentulojn. 6 Ili paŝtos la landon Asirian per glavo kaj la landon de Nim-
-
-rod per iliaj lancoj; kaj li savos nntraŭ la Asiriano, kiam ĉi tiu venos en nian landon kaj enpaŝos en niajn limojn. 7 Kaj la restaĵo
+niajn palacojn, ni starigos kontraŭ li sep paŝtistojn kaj ok eminentulojn. 6 Ili paŝtos la landon Asirian per glavo kaj la landon de Nimrod per iliaj lancoj; kaj li savos nntraŭ la Asiriano, kiam ĉi tiu venos en nian landon kaj enpaŝos en niajn limojn. 7 Kaj la restaĵo
 
 de Jakob estos inter multe da popoloj kiel roso de la Eternulo, kiel
 
 pluvaj gutoj sur herbo; kaj li ne esperos je homo kaj ne fidos homidojn. 8 Kaj la restaĵo de Jakob estos inter la nacioj, meze de multaj
 
 
-popoloj, kiel leono inter la bestoj de la arbaro, kiel leonido meze de ŝafaroj, kiu dispremas pasante, disŝiras, kaj neniu povas savi. 9 Leviĝos via mano super viaj kontraŭuloj, kaj ĉiuj viaj malamikoj ekster-
-
-miĝos.
+popoloj, kiel leono inter la bestoj de la arbaro, kiel leonido meze de ŝafaroj, kiu dispremas pasante, disŝiras, kaj neniu povas savi. 9 Leviĝos via mano super viaj kontraŭuloj, kaj ĉiuj viaj malamikoj ekstermiĝos.
 
 10 En tiu tago, diras la Eternulo, Mi ekstermos viajn ĉevalojn ĉe
 
@@ -12953,9 +12233,7 @@ faros venĝon super la nacioj, kiuj ne volos obei.
 
 la montoj, kaj la montetoj aŭdu vian voĉon. 2 Aŭskultu, ho montoj,
 
-la juĝan disputon de la Eternulo, kaj ankaŭ vi, ho potencaj fundamentoj de la tero; ĉar la Eternulo havas juĝan disputon kun Sia po-
-
-polo, kaj al Izrael Li volas doni moralinstruon. 3 Ho Mia popolo!
+la juĝan disputon de la Eternulo, kaj ankaŭ vi, ho potencaj fundamentoj de la tero; ĉar la Eternulo havas juĝan disputon kun Sia popolo, kaj al Izrael Li volas doni moralinstruon. 3 Ho Mia popolo!
 
 kion Mi faris al vi, kaj per kio Mi faris al vi maljustaĵon? respondu
 
@@ -13053,9 +12331,7 @@ Egiptaj, de Egiptujo ĝis la Rivero, de maro ĝis maro, kaj de monto
 
 kiu loĝas izolite en la arbaro, meze de Karmel; ili paŝtiĝu en Baŝan
 
-kaj Gilead, kiel en la tempo antikva. 15 Kiel en la tempo de via eliro el la lando Egipta, Mi montros al li mirindaĵojn. 16 La nacioj vi-
-
-dos kaj hontos, malgraŭ ilia tuta potenco; ili metos la manon sur la
+kaj Gilead, kiel en la tempo antikva. 15 Kiel en la tempo de via eliro el la lando Egipta, Mi montros al li mirindaĵojn. 16 La nacioj vidos kaj hontos, malgraŭ ilia tuta potenco; ili metos la manon sur la
 
 buŝon, iliaj oreloj surdiĝos. 17 Ili lekos polvon, kiel serpento; kiel la rampaĵoj sur la tero, kun tremado ili elvenos el siaj kaŝejoj; ili ektimos la Eternulon, nian Dion, ili ekrespektos Vin. 18 Kiu estas Dio
 
@@ -13084,9 +12360,7 @@ forgesas pri Siaj kontraŭuloj. 3 La Eternulo estas longepacienca, kaj
 
 potenca per Sia forto, kaj neniu estas senkulpa antaŭ Li; la vojo de
 
-la Eternulo estas en fulmotondro kaj ventego, kaj nubo estas la polvo sub Liaj piedoj. 4 Kiam Li ekparolas kolere al la maro, Li elseki-
-
-gas ĝin, kaj ĉiujn riverojn Li senakvigas; malgajiĝas Baŝan kaj Karmel, kaj velkas ĉio, kio floras sur Lebanon. 5 La montoj tremas an-
+la Eternulo estas en fulmotondro kaj ventego, kaj nubo estas la polvo sub Liaj piedoj. 4 Kiam Li ekparolas kolere al la maro, Li elsekigas ĝin, kaj ĉiujn riverojn Li senakvigas; malgajiĝas Baŝan kaj Karmel, kaj velkas ĉio, kio floras sur Lebanon. 5 La montoj tremas an-
 
 taŭ Li, la montetoj disfandiĝas; skuiĝas antaŭ Li la tero, la mondo
 
@@ -13109,9 +12383,7 @@ Mi rompos lian jugon, kiu estas sur vi, kaj Mi disŝiros viajn ligilojn.
 
 nomon; el la domo de viaj dioj Mi ekstermos la idolojn kaj statuojn;
 
-Mi signos sur via tombo, ke vi fariĝis senvalora. 15 Jen sur la montoj estas la piedoj de sciiganto, kiu proklamas pacon! Festu, ho Jdu-
-
-jo, viajn festojn, plenumu viajn sanktajn promesojn; ĉar ne plu iros
+Mi signos sur via tombo, ke vi fariĝis senvalora. 15 Jen sur la montoj estas la piedoj de sciiganto, kiu proklamas pacon! Festu, ho Jdujo, viajn festojn, plenumu viajn sanktajn promesojn; ĉar ne plu iros
 
 tra vi la sentaŭgulo; li estas tute ekstermita.
 
@@ -13125,9 +12397,7 @@ la Eternulo restarigos la majeston de Jakob, kiel ankaŭ la majeston
 
 de Izrael; ĉar la ruinigantoj ilin ruinigis kaj ekstermis iliajn vinberbranĉojn. 3 La ŝildo de liaj herooj estas ruĝigita; liaj militistoj estas kiel en purpuro; kiel fajro brilas la ĉaroj en la tago de lia armiĝo; la lancoj ŝanceliĝas. 4 Sur la stratoj rapide ruliĝas la ĉaroj, bruas sur la placoj; ili aspektas kiel torĉoj, brilas kiel fulmoj. 5 Li vokas siajn fortulojn, sed ili falpuŝiĝos dum sia irado; ili rapidas al la murego kaj preparas defendon. 6 La pordegoj ĉe la akvo malfermiĝos, kaj la palaco cedos. 7 Decidita estas ĝia kapto kaj forkonduko, kaj ĝiaj sklavinoj ĝemos kiel kolomboj kaj batos sian bruston. 8 Nineve estas de
 
-ĉiam kiel baseno da akvo; sed nun ĝi forkuras: Haltu, haltu! sed neniu revenas. 9 Disrabu arĝenton, disrabu oron; senfinaj estas la tre-
-
-zoroj, estas multege da diversaj valoraĵoj. 10 Prirabita kaj plene ruinigita ĝi estos; la koro svenas, la genuoj tremas; ĉies lumboj sen-
+ĉiam kiel baseno da akvo; sed nun ĝi forkuras: Haltu, haltu! sed neniu revenas. 9 Disrabu arĝenton, disrabu oron; senfinaj estas la trezoroj, estas multege da diversaj valoraĵoj. 10 Prirabita kaj plene ruinigita ĝi estos; la koro svenas, la genuoj tremas; ĉies lumboj sen-
 
 fortiĝis, kaj ĉies vizaĝoj nigriĝis. 11 Kie nun estas la loĝejo de la leonoj, kaj tiu paŝtejo de leonidoj, kie iradis leono, leonino, kaj leonidoj, kaj neniu ilin timigis? 12 La leono disŝiradis sufiĉon por siaj idoj, sufokadis por siaj leoninoj, plenigadis siajn kavernojn per kaptaĵo kaj siajn nestegojn per disŝiritaĵo. 13 Jen Mi iras kontraŭ vin,
 
@@ -13140,9 +12410,7 @@ kaj glavo ekstermos viajn leonidojn; Mi ĉesigos sur la tero vian disŝiradon, k
 
 1 Ve al la urbo sangavida, kiu estas plena de trompoj kaj raboj, kaj
 
-ne volas ĉesigi la rabadon! 2 Oni aŭdas la sonadon de vipoj, la sonadon de bruantaj radoj; blekas ĉevalo, saltas ĉaro; 3 moviĝas raj-
-
-dantoj, brilas glavoj, fulmas lancoj; estas multe da mortigitoj kaj
+ne volas ĉesigi la rabadon! 2 Oni aŭdas la sonadon de vipoj, la sonadon de bruantaj radoj; blekas ĉevalo, saltas ĉaro; 3 moviĝas rajdantoj, brilas glavoj, fulmas lancoj; estas multe da mortigitoj kaj
 
 amasoj da kadavroj; sennombraj estas la kadavroj, oni falpuŝiĝas
 
@@ -13158,9 +12426,7 @@ kaj diros: Ruinigita estas Nineve; kiu bedaŭros ĝin? kie mi povas
 
 serĉi por vi konsolantojn? 8 ĉu vi estas pli bona ol No-Amon, kiu
 
-troviĝas inter riveroj, estas ĉirkaŭata de akvo, kaj kies forto kaj murego estis la maro? 9 Etiopujo kaj la senfina Egiptujo estis ĝia forto, la Putidoj kaj Luboj donadis al vi helpon; 10 tamen ĝi ankaŭ es-
-
-tas elpatrujigita kaj forkaptita; eĉ ĝiaj malgrandaj infanoj estas frakasitaj en la komenco de ĉiuj stratoj; pri ĝiaj eminentuloj oni lotis, kaj ĉiujn ĝiajn altrangulojn oni katenis. 11 Tiel ankaŭ vi ebriiĝos kaj kaŝos vin kaj serĉos defendon kontraŭ la malamikoj. 12 ĉiuj viaj
+troviĝas inter riveroj, estas ĉirkaŭata de akvo, kaj kies forto kaj murego estis la maro? 9 Etiopujo kaj la senfina Egiptujo estis ĝia forto, la Putidoj kaj Luboj donadis al vi helpon; 10 tamen ĝi ankaŭ estas elpatrujigita kaj forkaptita; eĉ ĝiaj malgrandaj infanoj estas frakasitaj en la komenco de ĉiuj stratoj; pri ĝiaj eminentuloj oni lotis, kaj ĉiujn ĝiajn altrangulojn oni katenis. 11 Tiel ankaŭ vi ebriiĝos kaj kaŝos vin kaj serĉos defendon kontraŭ la malamikoj. 12 ĉiuj viaj
 
 fortikaĵoj estas kiel figarboj kun maturaj fruktoj; se oni ekskuas ilin, ili falas en la buŝon de manĝonto. 13 Jen via popolo estas ĉe vi kiel
 
@@ -13203,9 +12469,7 @@ ilin por juĝo; Vi, ho nia Roko, destinis ilin por puni. 13 Viaj okuloj estas tr
 
 ĉapitro
 
-1 Sur mia gardista posteno mi staris; kaj, stariĝinte sur turo, mi observis, por vidi, kion Li diros al mi kaj kion mi devas respondi al la riproĉo kontraŭ mi. 2 Kaj la Eternulo ekparolis al mi, kaj diris: Enskribu la vizion, kaj desegnu bone sur la tabeloj, por ke leganto po-
-
-vu facile tralegi. 3 ĉar la vizio koncernas tempon difinitan kaj parolas pri la fino, sed ĝi ne mensogas; se ĝi prokrastiĝus, atendu ĝin, ĉar
+1 Sur mia gardista posteno mi staris; kaj, stariĝinte sur turo, mi observis, por vidi, kion Li diros al mi kaj kion mi devas respondi al la riproĉo kontraŭ mi. 2 Kaj la Eternulo ekparolis al mi, kaj diris: Enskribu la vizion, kaj desegnu bone sur la tabeloj, por ke leganto povu facile tralegi. 3 ĉar la vizio koncernas tempon difinitan kaj parolas pri la fino, sed ĝi ne mensogas; se ĝi prokrastiĝus, atendu ĝin, ĉar
 
 ĝi nepre plenumiĝos, ne estos fordecidita. 4 Vidu, kiu estas malhumila, ties animo ne estos trankvila en li; sed virtulo vivos per sia fideleco. 5 La vino trompas viron fieran, kaj li ne humiliĝas; li larĝigas sian animon kiel ŝeol, kaj kiel la morto li estas nesatigebla, li kolektas al si ĉiujn naciojn kaj kaptas al si ĉiujn popolojn. 6 Sed ili ja ĉiuj parolos pri li alegorion kaj mokan enigmon, kaj diros: Ve al tiu, kiu tro multigas al si fremdaĵon sen fino kaj metas sur sin tro grandan ŝarĝon de ŝuldoj! 7 Subite ja leviĝos viaj pikontoj kaj vekiĝos
 
@@ -13227,17 +12491,13 @@ la popoloj klopodas por la fajro kaj la gentoj lacigas sin vane. 14 ĉar la tero
 
 plenigas la maron.
 
-15 Ve al vi, kiu drinkigas sian proksimulon, por elverŝi vian koleron, kaj ebriigas lin, por vidi lian honton! 16 Vi satiĝis per honto anstataŭ per honoro; drinku do ankaŭ vi, kaj kovru vin per honto; an-
-
-kaŭ al vi venos la kaliko el la dekstra mano de la Eternulo, kaj nenii-go de via gloro. 17 ĉar via perforteco sur Lebanon falos sur vin, kaj
+15 Ve al vi, kiu drinkigas sian proksimulon, por elverŝi vian koleron, kaj ebriigas lin, por vidi lian honton! 16 Vi satiĝis per honto anstataŭ per honoro; drinku do ankaŭ vi, kaj kovru vin per honto; ankaŭ al vi venos la kaliko el la dekstra mano de la Eternulo, kaj nenii-go de via gloro. 17 ĉar via perforteco sur Lebanon falos sur vin, kaj
 
 atakate de bestoj vi estos terurata pro la sango de homoj, pro la premado de la lando, de la urbo, kaj de ĉiuj ĝiaj loĝantoj.
 
 18 Kion helpos la skulptaĵo, kiun skulptis la artisto, la fanditaĵo
 
-kaj malvera instruanto, kvankam la majstro fidis sian propran faritaĵon, farante mutajn idolojn? 19 Ve al tiu, kiu diras al ligno: Levi-
-
-ĝu, kaj al muta ŝtono: Vekiĝu! ĉu ĝi povas instrui? ĝi estas ja tegita per oro kaj arĝento, sed havas en si nenian spiriton. 20 Sed la
+kaj malvera instruanto, kvankam la majstro fidis sian propran faritaĵon, farante mutajn idolojn? 19 Ve al tiu, kiu diras al ligno: Leviĝu, kaj al muta ŝtono: Vekiĝu! ĉu ĝi povas instrui? ĝi estas ja tegita per oro kaj arĝento, sed havas en si nenian spiriton. 20 Sed la
 
 Eternulo estas en Sia sankta templo; la tuta tero silentu antaŭ Li!
 
@@ -13407,9 +12667,7 @@ Eternulo, kiuj ne serĉis la Eternulon kaj ne turnis sin al Li.
 
 7 Silentu antaŭ la Sinjoro, la Eternulo, ĉar proksima estas la tago
 
-de la Eternulo; ĉar la Eternulo pretigis buĉoferon kaj destinis la invitotojn. 8 En la tago de la buĉofero de la Eternulo Mi punos la al-
-
-trangulojn kaj la reĝidojn, kaj ĉiujn, kiuj vestas sin per vestoj de aligentuloj; 9 Mi punos en tiu tago ĉiujn, kiuj transsaltas la sojlon kaj plenigas la domon de sia sinjoro per perforteco kaj trompoj. 10 En
+de la Eternulo; ĉar la Eternulo pretigis buĉoferon kaj destinis la invitotojn. 8 En la tago de la buĉofero de la Eternulo Mi punos la altrangulojn kaj la reĝidojn, kaj ĉiujn, kiuj vestas sin per vestoj de aligentuloj; 9 Mi punos en tiu tago ĉiujn, kiuj transsaltas la sojlon kaj plenigas la domon de sia sinjoro per perforteco kaj trompoj. 10 En
 
 tiu tago, diras la Eternulo, estos laŭta kriado ĉe la Pordego de Fiŝoj,
 
@@ -13424,9 +12682,7 @@ malaperos la tuta popolo de la butikistoj, kaj ekstermitaj estos ĉiuj
 
 kun lumiloj, kaj Mi punos tiujn, kiuj ripozas sur sia feĉo, kaj diras
 
-en sia koro: La Eternulo ne faras bonon, nek malbonon. 13 Ilia havaĵo fariĝos rabaĵo, kaj iliaj domoj fariĝos ruinoj; ili konstruos do-
-
-mojn, sed ne loĝos en ili, ili plantos vinberĝardenojn, sed ne trinkos ilian vinon. 14 Proksima estas la granda tago de la Eternulo, ĝi
+en sia koro: La Eternulo ne faras bonon, nek malbonon. 13 Ilia havaĵo fariĝos rabaĵo, kaj iliaj domoj fariĝos ruinoj; ili konstruos domojn, sed ne loĝos en ili, ili plantos vinberĝardenojn, sed ne trinkos ilian vinon. 14 Proksima estas la granda tago de la Eternulo, ĝi
 
 estas proksima kaj venos tre baldaŭ; oni aŭdas jam la tagon de la
 
@@ -13495,17 +12751,13 @@ Mi punus ĝin; sed ili rapidis malbonigi ĉiujn siajn agojn. 8 Tial aten-du Min,
 
 kolekti la naciojn, kunvenigi la regnojn, por elverŝi sur ilin Mian
 
-koleron, la tutan flamon de Mia indigno; ĉar de la fajro de Mia severeco forbrulos la tuta tero. 9 Tiam Mi redonos al la popoloj ling-
-
-von puran, por ke ĉiuj vokadu la nomon de la Eternulo kaj servadu al Li unuanime. 10 El trans la riveroj de Etiopujo Miaj adorantoj,
+koleron, la tutan flamon de Mia indigno; ĉar de la fajro de Mia severeco forbrulos la tuta tero. 9 Tiam Mi redonos al la popoloj lingvon puran, por ke ĉiuj vokadu la nomon de la Eternulo kaj servadu al Li unuanime. 10 El trans la riveroj de Etiopujo Miaj adorantoj,
 
 Mia disĵetita popolo, alportos al Mi donacojn. 11 En tiu tempo vi ne
 
 plu hontos pri ĉiuj viaj agoj, per kiuj vi krimis kontraŭ Mi; ĉar tiam Mi forigos el inter vi viajn fierajn fanfaronulojn, kaj vi ne plu tenos vin malhumile sur Mia sankta monto. 12 Mi restigos en via mezo
 
-popolon humilan kaj malriĉan, kaj ili fidados la nomon de la Eternulo. 13 La restintoj el Izrael ne faros maljustaĵon, ne parolos men-
-
-sogon, kaj en ilia buŝo ne troviĝos lango trompa, sed ili paŝtiĝados
+popolon humilan kaj malriĉan, kaj ili fidados la nomon de la Eternulo. 13 La restintoj el Izrael ne faros maljustaĵon, ne parolos mensogon, kaj en ilia buŝo ne troviĝos lango trompa, sed ili paŝtiĝados
 
 kaj ripozados, kaj neniu ilin timigos. 14 ojkriu, ho filino de Cion;
 
@@ -13520,9 +12772,7 @@ estas meze de vi, forta Savanto; Li ĝojos pri vi gaje, Li pardonos al
 
 vi pro Sia amo, Li ĝoje triumfos pri vi. 18 La sentaŭgulojn el via mezo Mi forprenos, por ke vi ne plu havu malhonoron pro ili. 19 Jen Mi
 
-faros finon en tiu tempo al ĉiuj viaj premantoj, Mi helpos la lamulojn, Mi kolektos la dispelitojn, kaj Mi faros ilin gloraj kaj honora-
-
-taj en ĉiuj landoj, kie oni malestimis ilin. 20 En tiu tempo Mi venigos vin, kaj en tiu tempo Mi kolektos vin; ĉar Mi faros vin gloraj kaj honorataj inter ĉiuj popoloj de la lando, kiam Mi revenigos viajn
+faros finon en tiu tempo al ĉiuj viaj premantoj, Mi helpos la lamulojn, Mi kolektos la dispelitojn, kaj Mi faros ilin gloraj kaj honorataj en ĉiuj landoj, kie oni malestimis ilin. 20 En tiu tempo Mi venigos vin, kaj en tiu tempo Mi kolektos vin; ĉar Mi faros vin gloraj kaj honorataj inter ĉiuj popoloj de la lando, kiam Mi revenigos viajn
 
 kaptitojn antaŭ viaj okuloj, diras la Eternulo.
 
@@ -13537,17 +12787,13 @@ de la monato, aperis vorto de la Eternulo per la profeto ˘agaj al
 
 Zerubabel, filo de ŝealtiel, regionestro de Judujo, kaj al la ĉefpastro Josuo, filo de Jehocadak, dirante: 2 Tiele diras la Eternulo Cebaot:
 
-Tiu popolo diras, ke ankoraŭ ne venis la tempo, por konstrui la domon de la Eternulo. 3 Sed aperis vorto de la Eternulo per la profe-
-
-to ˘agaj, dirante: 4 ĉu por vi mem estas nun la ĝusta tempo, por
+Tiu popolo diras, ke ankoraŭ ne venis la tempo, por konstrui la domon de la Eternulo. 3 Sed aperis vorto de la Eternulo per la profeto ˘agaj, dirante: 4 ĉu por vi mem estas nun la ĝusta tempo, por
 
 sidi en viaj tabulitaj domoj, dum tiu domo estas ruinoj? 5 Nun tiele diras la Eternulo Cebaot: Pripensu bone vian staton: 6 vi semas
 
 multe, sed enportas malmulte; vi manĝas, sed ne ĝissate; vi trinkas,
 
-sed ne ĝisebrie; vi vestas vin, sed ne estas al vi varme; kiu laborenspezas monon, tiu laborenspezas por truhava saketo. 7 Tiele di-
-
-ras la Eternulo Cebaot: Pripensu bone vian staton. 8 Iru sur la monton, prenu lignon, kaj konstruu la domon; Mi akceptos ĝin favore,
+sed ne ĝisebrie; vi vestas vin, sed ne estas al vi varme; kiu laborenspezas monon, tiu laborenspezas por truhava saketo. 7 Tiele diras la Eternulo Cebaot: Pripensu bone vian staton. 8 Iru sur la monton, prenu lignon, kaj konstruu la domon; Mi akceptos ĝin favore,
 
 kaj Mi montros Mian gloron, diras la Eternulo. 9 Vi atendis multon,
 
@@ -13567,9 +12813,7 @@ ilia Dio, kaj la vortojn de la profeto ˘agaj, kun kiuj lin sendis la
 
 Eternulo, ilia Dio; kaj la popolo ektimis la Eternulon. 13 Kaj ˘agaj,
 
-la sendito de la Eternulo, diris al la popolo en la nomo de la Eternulo jene: Mi estas kun vi, diras la Eternulo. 14 Kaj la Eternulo vig-
-
-ligis la spiriton de Zerubabel, filo de ŝealtiel, regionestro de Judujo, kaj la spiriton de la ĉefpastro Josuo, filo de Jehocadak, kaj la
+la sendito de la Eternulo, diris al la popolo en la nomo de la Eternulo jene: Mi estas kun vi, diras la Eternulo. 14 Kaj la Eternulo vigligis la spiriton de Zerubabel, filo de ŝealtiel, regionestro de Judujo, kaj la spiriton de la ĉefpastro Josuo, filo de Jehocadak, kaj la
 
 spiriton de la tuta cetera popolo; kaj ili venis kaj komencis labori en la domo de la Eternulo Cebaot, ilia Dio, 15 en la dudek-kvara tago
 
@@ -13579,9 +12823,7 @@ de la sesa monato, en la dua jaro de la reĝo Dario.
 
 1 En la sepa monato, en la dudek-unua tago de la monato, aperis
 
-vorto de la Eternulo per la profeto ˘agaj, dirante: 2 Diru al Zerubabel, filo de ŝealtiel, regionestro de Judujo, kaj al la ĉefpastro Josuo, filo de Jehocadak, kaj al la cetera popolo jene: 3 Kiu restis in-
-
-ter vi, kiu vidis ĉi tiun domon en ĝia antaŭa belegeco? kaj kion vi
+vorto de la Eternulo per la profeto ˘agaj, dirante: 2 Diru al Zerubabel, filo de ŝealtiel, regionestro de Judujo, kaj al la ĉefpastro Josuo, filo de Jehocadak, kaj al la cetera popolo jene: 3 Kiu restis inter vi, kiu vidis ĉi tiun domon en ĝia antaŭa belegeco? kaj kion vi
 
 vidas en ĝi nun? ĉu ĝi ne aperas antaŭ viaj okuloj kiel nenio? 4 Sed
 
@@ -13620,9 +12862,7 @@ kaj diris: i malpuriĝos. 14 Tiam ˘agaj diris: Tia estas ĉi tiu popolo, kaj ti
 
 antaŭ ol estis metita ŝtono sur ŝtonon en la templo de la Eternulo:
 
-16 kiam iu venis al garbaro, kiu devis havi dudek mezurojn, ĝi havis nur dek; kiam iu venis al la vinpremejo, por ĉerpi kvindek me-
-
-zurojn, troviĝis nur dudek; 17 Mi frapis vin per sekiga vento, per for-velkado kaj per hajlo ĉiujn laborojn de viaj manoj, sed vi tamen ne
+16 kiam iu venis al garbaro, kiu devis havi dudek mezurojn, ĝi havis nur dek; kiam iu venis al la vinpremejo, por ĉerpi kvindek mezurojn, troviĝis nur dudek; 17 Mi frapis vin per sekiga vento, per for-velkado kaj per hajlo ĉiujn laborojn de viaj manoj, sed vi tamen ne
 
 turnis vin al Mi, diras la Eternulo. 18 Pripensu bone la tempon de ĉi
 
@@ -13638,9 +12878,7 @@ de Judujo, jene: Mi ekmovos la ĉielon kaj la teron; 22 Mi renversos
 
 tronojn de regnoj, Mi ekstermos la forton de regnoj de la nacioj, Mi
 
-renversos ĉarojn kun iliaj veturantoj; falos la ĉevaloj, kaj iliaj rajdantoj falos unu de glavo de alia. 23 En tiu tempo, diras la Eternulo Ce-
-
-baot, Mi prenos vin, ho Zerubabel, Mia servanto, filo de ŝealtiel,
+renversos ĉarojn kun iliaj veturantoj; falos la ĉevaloj, kaj iliaj rajdantoj falos unu de glavo de alia. 23 En tiu tempo, diras la Eternulo Cebaot, Mi prenos vin, ho Zerubabel, Mia servanto, filo de ŝealtiel,
 
 diras la Eternulo, kaj Mi konservos vin kiel sigelringon; ĉar vin Mi
 
@@ -13667,9 +12905,7 @@ al la profeto Zeąrja, filo de Bere˛ja, filo de Ido, dirante: 8 Mi vidis en la 
 
 blankaj. 9 Mi demandis: Kiuj ili estas, mia sinjoro? Kaj la anĝelo, kiu parolis kun mi, diris al mi: Mi montros al vi, kiuj ili estas. 10 Kaj la viro, kiu troviĝis inter la mirtoj, ekparolis kaj diris: Ili estas tiuj, kiujn la Eternulo sendis, por trairi la teron. 11 Kaj ili mem ekparolis al la anĝelo de la Eternulo, kiu troviĝis inter la mirtoj, kaj diris: Ni trairis la teron, kaj ni trovis, ke la tuta tero estas trankvila kaj paca.
 
-Tiam ekparolis la anĝelo de la Eternulo kaj diris: Ho Eternulo Cebaot, kiel longe Vi ne kompatos Jerusalemon kaj la urbojn de Judu-
-
-jo, kiujn Vi koleras jam dum sepdek jaroj? 13 Kaj la Eternulo respondis al la anĝelo, kiu parolis kun mi, vortojn bonajn, vortojn konso-
+Tiam ekparolis la anĝelo de la Eternulo kaj diris: Ho Eternulo Cebaot, kiel longe Vi ne kompatos Jerusalemon kaj la urbojn de Judujo, kiujn Vi koleras jam dum sepdek jaroj? 13 Kaj la Eternulo respondis al la anĝelo, kiu parolis kun mi, vortojn bonajn, vortojn konso-
 
 lajn. 14 Tiam diris al mi la anĝelo, kiu parolis kun mi: Proklamu kaj
 
@@ -13738,9 +12974,7 @@ li. 2 Kaj la Eternulo diris al Satano: La Eternulo faras al vi severan riproĉon
 
 Jerusalemon; ĝi estas ja brulŝtipo, savita el la fajro. 3 Josuo estis vestita per malpuraj vestoj, kaj staris antaŭ la anĝelo. 4 ĉi tiu ekparolis kaj diris al tiuj, kiuj staris antaŭ li: Deprenu de li la malpurajn vestojn. Kaj al li mem li diris: Vidu, mi deprenis de vi vian pekon,
 
-kaj mi metos sur vin festajn vestojn. 5 Kaj li diris, ke oni metu puran kapornamon sur lian kapon; kaj oni metis la puran kaporna-
-
-mon sur lian kapon kaj vestis lin per novaj vestoj, en la ĉeesto de
+kaj mi metos sur vin festajn vestojn. 5 Kaj li diris, ke oni metu puran kapornamon sur lian kapon; kaj oni metis la puran kapornamon sur lian kapon kaj vestis lin per novaj vestoj, en la ĉeesto de
 
 la anĝelo de la Eternulo. 6 Kaj la anĝelo de la Eternulo atestis al
 
@@ -13766,9 +13000,7 @@ sub figarbon.
 
 kiel oni vekas iun el lia dormo. 2 Kaj li diris al mi: Kion vi vidas? Mi respondis: Mi vidas kandelabron tute el oro, kaj kaliketon ĝi havas
 
-sur sia supro, kaj sep lucernoj estas sur ĝi, kaj po sep tubetoj troviĝas sur la lucernoj supre de ĝi. 3 Kaj du olivarboj troviĝas super ĝi: unu dekstre de la kaliketo kaj la dua maldekstre de ĝi. 4 Kaj mi ekparolis kaj diris al la anĝelo, kiu parolis kun mi: Kio tio estas, ho mia sinjoro? 5 La anĝelo, kiu parolis kun mi, respondis kaj diris: ĉu vi ne scias, kio tio estas? Mi diris: Ne, mia sinjoro. 6 Tiam li responde diris al mi jene: Tio estas la vorto de la Eternulo al Zerubabel, kaj signifas: Ne per militistaro kaj ne per forto, sed nur per Mia spirito, di-
-
-ras la Eternulo Cebaot. 7 Kiu vi estas, ho granda monto? antaŭ Zerubabel vi fariĝos ebenaĵo; kaj li metos la unuan ŝtonon sub komu-
+sur sia supro, kaj sep lucernoj estas sur ĝi, kaj po sep tubetoj troviĝas sur la lucernoj supre de ĝi. 3 Kaj du olivarboj troviĝas super ĝi: unu dekstre de la kaliketo kaj la dua maldekstre de ĝi. 4 Kaj mi ekparolis kaj diris al la anĝelo, kiu parolis kun mi: Kio tio estas, ho mia sinjoro? 5 La anĝelo, kiu parolis kun mi, respondis kaj diris: ĉu vi ne scias, kio tio estas? Mi diris: Ne, mia sinjoro. 6 Tiam li responde diris al mi jene: Tio estas la vorto de la Eternulo al Zerubabel, kaj signifas: Ne per militistaro kaj ne per forto, sed nur per Mia spirito, diras la Eternulo Cebaot. 7 Kiu vi estas, ho granda monto? antaŭ Zerubabel vi fariĝos ebenaĵo; kaj li metos la unuan ŝtonon sub komu-
 
 
 na vokado: Feliĉo, feliĉo al ĝi! 8 Kaj aperis al mi vorto de la Eternulo, dirante: 9 La manoj de Zerubabel fondis ĉi tiun domon, kaj liaj manoj ankaŭ finos ĝin; kaj vi ekscios, ke la Eternulo Cebaot sendis min
@@ -13787,9 +13019,7 @@ al mi kaj diris: ĉu vi ne scias, kio tio estas? Mi diris: Ne, mia sinjoro. 14 T
 
 ĉapitro
 
-1 Mi levis denove miajn okulojn, kaj mi ekvidis disvolvitan skribrulaĵon. 2 Kaj li diris al mi: Kion vi vidas? Mi respondis: Mi vidas disvolvitan skribrulaĵon, kiu havas la longon de dudek ulnoj kaj la lar-
-
-ĝon de dek ulnoj. 3 Tiam li diris al mi: Tio estas la malbeno, kiu eliras sur la supraĵon de la tuta lando; ĉar ĉiu, kiu ŝtelas, estos ekstermita, kiel estas dirite en ĝi, kaj ĉiu, kiu ĵuras mensoge, estos ekstermita, kiel estas dirite en ĝi. 4 Mi elirigas ĝin, diras la Eternulo Cebaot, kaj ĝi eniros en la domon de ŝtelisto, kaj en la domon de tiu,
+1 Mi levis denove miajn okulojn, kaj mi ekvidis disvolvitan skribrulaĵon. 2 Kaj li diris al mi: Kion vi vidas? Mi respondis: Mi vidas disvolvitan skribrulaĵon, kiu havas la longon de dudek ulnoj kaj la larĝon de dek ulnoj. 3 Tiam li diris al mi: Tio estas la malbeno, kiu eliras sur la supraĵon de la tuta lando; ĉar ĉiu, kiu ŝtelas, estos ekstermita, kiel estas dirite en ĝi, kaj ĉiu, kiu ĵuras mensoge, estos ekstermita, kiel estas dirite en ĝi. 4 Mi elirigas ĝin, diras la Eternulo Cebaot, kaj ĝi eniros en la domon de ŝtelisto, kaj en la domon de tiu,
 
 kiu malvere ĵuras per Mia nomo; kaj ĝi restos en lia domo kaj ekstermos ĝin kune kun ĝia ligno kaj kun ĝiaj ŝtonoj.
 
@@ -13809,9 +13039,7 @@ li ĵetis la plumban mason. 9 Mi levis miajn okulojn, kaj vidis, ke aperas du vi
 
 havis ĉevalojn ruĝajn, la dua ĉaro havis ĉevalojn nigrajn, 3 la tria
 
-ĉaro havis ĉevalojn blankajn, kaj la kvara ĉaro havis ĉevalojn makulitajn kaj brunajn. 4 Mi ekparolis kaj diris al la anĝelo, kiu paro-
-
-lis kun mi: Kio tio estas, mia sinjoro? 5 La anĝelo respondis kaj diris al mi: Tio estas la kvar spiritoj de la ĉielo, kiuj eliras post sia starado antaŭ la Reganto de la tuta tero. 6 La ĉaro kun la nigraj ĉeva-
+ĉaro havis ĉevalojn blankajn, kaj la kvara ĉaro havis ĉevalojn makulitajn kaj brunajn. 4 Mi ekparolis kaj diris al la anĝelo, kiu parolis kun mi: Kio tio estas, mia sinjoro? 5 La anĝelo respondis kaj diris al mi: Tio estas la kvar spiritoj de la ĉielo, kiuj eliras post sia starado antaŭ la Reganto de la tuta tero. 6 La ĉaro kun la nigraj ĉeva-
 
 loj iris al la lando norda, la blankaj iris post ili, kaj la makulitaj iris al la lando suda. 7 La brunaj eliris, kaj deziris trairi la teron; kaj li diris: Iru, trairu la teron; kaj ili trairis la teron. 8 Kaj li kriis al mi, kaj diris al mi jene: Vidu, kiuj, kiuj eliris al la lando norda, kontentigis Mian spiriton en la lando norda.
 
@@ -13822,9 +13050,7 @@ de Joŝija, filo de Cefanja, iru en la sama tago, kiam ili venos el Babel; 11 pr
 kapon de la ĉefpastro Josuo, filo de Jehocadak, 12 kaj diru al li jene: 1742
 
 
-Tiele diras la Eternulo Cebaot: Jen estas viro, kies nomo estas Markoto; li kreskos el sia loko kaj konstruos la templon de la Eternu-
-
-lo. 13 Li konstruos la templon de la Eternulo, li ricevos gloron kaj sidos kaj regos sur sia trono; li estos ankaŭ pastro sur sia trono, kaj
+Tiele diras la Eternulo Cebaot: Jen estas viro, kies nomo estas Markoto; li kreskos el sia loko kaj konstruos la templon de la Eternulo. 13 Li konstruos la templon de la Eternulo, li ricevos gloron kaj sidos kaj regos sur sia trono; li estos ankaŭ pastro sur sia trono, kaj
 
 konsiliĝo paca estos inter ambaŭ. 14 Kaj tiuj kronoj estos ĉe ˘elem,
 
@@ -13838,9 +13064,7 @@ sendis min al vi; kaj tio okazos, se vi obeados la voĉon de la Eternulo, via Di
 
 1 En la kvara jaro de la reĝo Dario aperis vorto de la Eternulo al Zeąrja, en la kvara tago de la naŭa monato, tio estas de Kislev; 2 kiam
 
-Bet-El sendis ŝareceron kaj Regem-Mele˛on kun iliaj akompanantoj, por preĝi antaŭ la Eternulo, 3 kaj demandi la pastrojn, kiuj es-
-
-tis en la domo de la Eternulo Cebaot, kaj la profetojn, jene: ĉu ni
+Bet-El sendis ŝareceron kaj Regem-Mele˛on kun iliaj akompanantoj, por preĝi antaŭ la Eternulo, 3 kaj demandi la pastrojn, kiuj estis en la domo de la Eternulo Cebaot, kaj la profetojn, jene: ĉu ni
 
 devas plori en la kvina monato, kaj fasti, kiel ni faradis jam dum
 
@@ -13854,10 +13078,7 @@ estas tiuj vortoj, kiujn la Eternulo proklamis per la antaŭaj profetoj, kiam Je
 
 8 Kaj aperis vorto de la Eternulo al Zeąrja, dirante: 9 Tiele diras
 
-la Eternulo Cebaot: Faru juĝon justan, ĉiu estu bona kaj kompatema al sia frato; 10 vidvinon, orfon, fremdulon, kaj malriĉulon ne pre-
-
-
-mu, kaj ne portu en via koro malbonajn intencojn kontraŭ via frato. 11 Sed ili ne volis atenti, ili deturnis de Mi sian flankon, kaj siajn orelojn ili ŝtopis, por ne aŭdi. 12 Sian koron ili faris kiel diamanta ŝtono, por ne obei la instruon, kaj la vortojn, kiujn la Eternulo Cebaot sendis en Sia spirito per la antaŭaj profetoj; pro tio aperis
+la Eternulo Cebaot: Faru juĝon justan, ĉiu estu bona kaj kompatema al sia frato; 10 vidvinon, orfon, fremdulon, kaj malriĉulon ne premu, kaj ne portu en via koro malbonajn intencojn kontraŭ via frato. 11 Sed ili ne volis atenti, ili deturnis de Mi sian flankon, kaj siajn orelojn ili ŝtopis, por ne aŭdi. 12 Sian koron ili faris kiel diamanta ŝtono, por ne obei la instruon, kaj la vortojn, kiujn la Eternulo Cebaot sendis en Sia spirito per la antaŭaj profetoj; pro tio aperis
 
 granda kolero de la Eternulo Cebaot. 13 Kaj ĉar Li vokis, kaj ili ne
 
@@ -13922,15 +13143,11 @@ diras la Eternulo Cebaot: La fastotago de la kvara monato kaj la fastotago de la
 
 deka estos por la domo de Jehuda ĝojo kaj gajeco kaj agrablaj festoj;
 
-tial amu la veron kaj la pacon. 20 Tiele diras la Eternulo Cebaot: Venados ankoraŭ popoloj kaj loĝantoj de multaj urboj; 21 kaj la loĝan-
-
-toj de unu urbo venos al la loĝantoj de alia urbo, kaj diros: Ni iru
+tial amu la veron kaj la pacon. 20 Tiele diras la Eternulo Cebaot: Venados ankoraŭ popoloj kaj loĝantoj de multaj urboj; 21 kaj la loĝantoj de unu urbo venos al la loĝantoj de alia urbo, kaj diros: Ni iru
 
 rapide, por preĝi antaŭ la Eternulo kaj por turni nin al la Eternulo
 
-Cebaot; mi ankaŭ iros. 22 Kaj venos multaj popoloj kaj potencaj nacioj, por serĉi la Eternulon Cebaot en Jerusalem kaj por preĝi an-
-
-taŭ la Eternulo. 23 Tiele diras la Eternulo Cebaot: En tiu tempo forte 1745
+Cebaot; mi ankaŭ iros. 22 Kaj venos multaj popoloj kaj potencaj nacioj, por serĉi la Eternulon Cebaot en Jerusalem kaj por preĝi antaŭ la Eternulo. 23 Tiele diras la Eternulo Cebaot: En tiu tempo forte 1745
 
 
 kaptos dek homoj el ĉialingvaj nacioj la baskon de Judo, kaj diros:
@@ -13939,9 +13156,7 @@ Ni iros kun vi, ĉar ni aŭdis, ke Dio estas kun vi.
 
 ĉapitro
 
-1 Profeta vorto de la Eternulo pri la lando ˘adra˛ kaj pri ĝia ripozejo Damasko (ĉar la Eternulo rigardas ĉiujn homojn, kiel ĉiujn tri-
-
-bojn de Izrael), 2 kaj pri ˘amat, kiu havas sian limon apud ĝi, pri
+1 Profeta vorto de la Eternulo pri la lando ˘adra˛ kaj pri ĝia ripozejo Damasko (ĉar la Eternulo rigardas ĉiujn homojn, kiel ĉiujn tribojn de Izrael), 2 kaj pri ˘amat, kiu havas sian limon apud ĝi, pri
 
 Tiro kaj Cidon, kiuj pensas, ke ili estas tre saĝaj. 3 Tiro konstruis al si fortikaĵon, kaj kolektis arĝenton kiel polvon, kaj oron kiel stratan koton; 4 sed jen la Sinjoro faros ĝin malriĉa kaj ĵetos en la maron
 
@@ -13949,9 +13164,7 @@ Tiro kaj Cidon, kiuj pensas, ke ili estas tre saĝaj. 3 Tiro konstruis al si for
 
 vidos kaj ektimos, Gaza forte ektremos, ankaŭ Ekron, ĉar ĝia fido
 
-kovriĝos per honto; pereos la reĝo de Gaza, kaj Aŝkelon ne plu estos loĝata. 6 En Aŝdod loĝos fremduloj, kaj Mi ekstermos la fiere-
-
-con de Filiŝtujo. 7 Mi forigos la sangon el ĝia buŝo kaj la abomenindan manĝaĵon el ĝiaj dentoj, kaj ĝi mem fariĝos apartenaĵo de nia
+kovriĝos per honto; pereos la reĝo de Gaza, kaj Aŝkelon ne plu estos loĝata. 6 En Aŝdod loĝos fremduloj, kaj Mi ekstermos la fierecon de Filiŝtujo. 7 Mi forigos la sangon el ĝia buŝo kaj la abomenindan manĝaĵon el ĝiaj dentoj, kaj ĝi mem fariĝos apartenaĵo de nia
 
 Dio, kaj ĝi estos distrikto de Judujo, kaj Ekron fariĝos kiel la Jebusidoj. 8 Mi gardos Mian domon kontraŭ la militistoj, por ke neniu
 
@@ -13979,9 +13192,7 @@ Cebaot defendos ilin, kaj ili ekstermos, kaj ili piedpremos la ŝtonojn de la ŝ
 
 1 Petu de la Eternulo pluvon printempan; la Eternulo faros fulmojn,
 
-kaj donos abundan pluvon por ĉiuj kreskaĵoj sur la kampo. 2 La domaj dioj parolas sensencaĵon, la antaŭdiristoj havas malverajn vi-
-
-ziojn, rakontas mensogajn sonĝojn, kaj konsolas per vantaĵo; tial ili
+kaj donos abundan pluvon por ĉiuj kreskaĵoj sur la kampo. 2 La domaj dioj parolas sensencaĵon, la antaŭdiristoj havas malverajn viziojn, rakontas mensogajn sonĝojn, kaj konsolas per vantaĵo; tial ili
 
 diskuras kiel ŝafoj, suferas pro tio, ke ili ne havas paŝtiston. 3 Kontraŭ la paŝtistoj ekflamis Mia kolero, kaj la antaŭirantajn virkaprojn Mi punos; sed la Eternulo Cebaot vizitos Sian ŝafaron, la domon de
 
@@ -13992,9 +13203,7 @@ kvazaŭ koton sur la strato; kaj ili batalos, ĉar la Eternulo estos kun ili, ka
 ĉar Mi kompatas ilin. Kaj ili estos en tia stato, kvazaŭ Mi neniam ilin forlasis; ĉar Mi, la Eternulo, estas ilia Dio, kaj Mi aŭskultos ilin.
 
 
-Efraim estos kiel fortegulo; kaj ilia koro estos gaja, kiel de vino; iliaj filoj vidos kaj ĝojos; ilia koro triumfos per la Eternulo. 8 Mi fajfos al ili kaj kunvenigos ilin, ĉar Mi elaĉetis ilin; kaj ili multiĝos, kiel ili multiĝis antaŭe. 9 Mi semos ilin inter la popoloj, kaj en malproksimaj landoj ili memoros Min, kaj ili vivos kun siaj infanoj kaj revenos. 10 Mi revenigos ilin el la lando Egipta, Mi kolektos ilin el Asi-
-
-rio, Mi revenigos ilin en la landon Gileadan kaj sur Lebanonon, kaj
+Efraim estos kiel fortegulo; kaj ilia koro estos gaja, kiel de vino; iliaj filoj vidos kaj ĝojos; ilia koro triumfos per la Eternulo. 8 Mi fajfos al ili kaj kunvenigos ilin, ĉar Mi elaĉetis ilin; kaj ili multiĝos, kiel ili multiĝis antaŭe. 9 Mi semos ilin inter la popoloj, kaj en malproksimaj landoj ili memoros Min, kaj ili vivos kun siaj infanoj kaj revenos. 10 Mi revenigos ilin el la lando Egipta, Mi kolektos ilin el Asirio, Mi revenigos ilin en la landon Gileadan kaj sur Lebanonon, kaj
 
 ne troviĝos sufiĉe da loko por ili. 11 Malfeliĉo trairos la maron, batos la ondojn de la maro, kaj sekiĝos ĉiuj profundaj lokoj de Nilo;
 
@@ -14025,9 +13234,7 @@ Kaj mi forigis tri paŝtistojn en unu monato; kaj deturnis sin de ili
 
 mia animo, kiel ankaŭ ilia animo deturnis sin de mi. 9 Kaj mi diris:
 
-Mi vin ne paŝtos: la mortonta mortu, la pereonta pereu, kaj la ceteraj manĝu unu la karnon de la alia. 10 Kaj mi prenis mian basto-
-
-non Afableco kaj rompis ĝin, por detrui la interligon, kiun mi faris
+Mi vin ne paŝtos: la mortonta mortu, la pereonta pereu, kaj la ceteraj manĝu unu la karnon de la alia. 10 Kaj mi prenis mian bastonon Afableco kaj rompis ĝin, por detrui la interligon, kiun mi faris
 
 kun ĉiuj popoloj; 11 kaj ĝi estis detruita en tiu tago. Kaj tiam la malfeliĉaj ŝafoj, kiuj atentadis min, eksciis, ke tio estas vorto de la Eternulo. 12 Kaj mi diris al ili: Se plaĉas al vi, donu al mi mian laborpagon; se ne, tiam ne faru tion. Kaj ili pesis al mi kiel mian laborpagon tridek arĝentajn monerojn. 13 Kaj la Eternulo diris al mi: ĵetu
 
@@ -14035,9 +13242,7 @@ tion en la trezorejon; bela prezo, per kiu ili taksis Min! Kaj mi prenis la trid
 
 por detrui la fratecon inter Jehuda kaj Izrael.
 
-15 Kaj la Eternulo diris al mi: Prenu al vi ankoraŭ la ilaron de paŝtisto malsaĝa; 16 ĉar jen Mi starigos sur la tero paŝtiston, kiu ne ser-
-
-ĉos la ŝafojn perdiĝintajn, ne zorgos pri la junaj, ne kuracos la malsanajn, ne nutros la sanajn, sed manĝos la viandon de la grasaj kaj
+15 Kaj la Eternulo diris al mi: Prenu al vi ankoraŭ la ilaron de paŝtisto malsaĝa; 16 ĉar jen Mi starigos sur la tero paŝtiston, kiu ne serĉos la ŝafojn perdiĝintajn, ne zorgos pri la junaj, ne kuracos la malsanajn, ne nutros la sanajn, sed manĝos la viandon de la grasaj kaj
 
 disbatos iliajn hufojn. 17 Ve al la malsaĝa paŝtisto, kiu forlasas la
 
@@ -14072,9 +13277,7 @@ la Eternulo defendos la loĝantojn de Jerusalem, kaj la plej malforta el ili est
 
 kiel Dio, kiel anĝelo de la Eternulo antaŭ ili. 9 En tiu tempo Mi decidos ekstermi ĉiujn naciojn, kiuj atakas Jerusalemon. 10 Sed sur la
 
-domon de David kaj sur la loĝantojn de Jerusalem Mi verŝos spiriton de amo kaj de preĝoj; kaj ili rigardos tiun, kiun ili trapikis, kaj ili ploros pri li, kiel oni ploras pri solfilo, kaj ili malĝojos pri li, kiel oni malĝojas pri unuenaskito. 11 En tiu tempo estos granda plorado en Jerusalem, kiel la plorado en Hadadrimon en la valo de Me-
-
-gidon. 12 Ploros la lando, ĉiu familio aparte: la familio de la domo
+domon de David kaj sur la loĝantojn de Jerusalem Mi verŝos spiriton de amo kaj de preĝoj; kaj ili rigardos tiun, kiun ili trapikis, kaj ili ploros pri li, kiel oni ploras pri solfilo, kaj ili malĝojos pri li, kiel oni malĝojas pri unuenaskito. 11 En tiu tempo estos granda plorado en Jerusalem, kiel la plorado en Hadadrimon en la valo de Megidon. 12 Ploros la lando, ĉiu familio aparte: la familio de la domo
 
 de David aparte, kaj iliaj edzinoj aparte; la familio de la domo de
 
@@ -14093,9 +13296,7 @@ la nomojn de la idoloj, kaj ili ne plu estos rememorataj; ankaŭ la
 
 profetojn kaj la malpuran spiriton Mi forigos de la lando. 3 Se iu
 
-tiam diros profetaĵon, tiam lia patro kaj lia patrino, kiuj naskis lin, diros al li: Vi ne devas vivi, ĉar vi parolis malveraĵon en la nomo de la Eternulo; kaj lia patro kaj lia patrino, kiuj naskis lin, trapikos lin, kiam li profetos. 4 En tiu tempo ĉiu el la profetoj hontos pri sia vizio, kiam li volos profeti, kaj oni ne metos sur sin harkovritan mantelon por trompi; 5 sed ĉiu diros: Mi ne estas profeto, mi estas ter-
-
-kultivisto, ĉar al la tero mi alkutimiĝis de mia infaneco. 6 Se oni diros al li: Kio estas ĉi tiuj vundoj sur viaj manoj? tiam li respondos: Oni batis min en la domo de miaj amantoj.
+tiam diros profetaĵon, tiam lia patro kaj lia patrino, kiuj naskis lin, diros al li: Vi ne devas vivi, ĉar vi parolis malveraĵon en la nomo de la Eternulo; kaj lia patro kaj lia patrino, kiuj naskis lin, trapikos lin, kiam li profetos. 4 En tiu tempo ĉiu el la profetoj hontos pri sia vizio, kiam li volos profeti, kaj oni ne metos sur sin harkovritan mantelon por trompi; 5 sed ĉiu diros: Mi ne estas profeto, mi estas terkultivisto, ĉar al la tero mi alkutimiĝis de mia infaneco. 6 Se oni diros al li: Kio estas ĉi tiuj vundoj sur viaj manoj? tiam li respondos: Oni batis min en la domo de miaj amantoj.
 
 7 Ho glavo, leviĝu kontraŭ Mian paŝtiston kaj kontraŭ Mian plej
 
@@ -14134,9 +13335,7 @@ ekfluos viviga akvo el Jerusalem, duono de ĝi al la maro orienta kaj
 
 duono al la maro okcidenta; ĝi fluados en somero kaj en vintro.
 
-Kaj la Eternulo estos Reĝo super la tuta tero; en tiu tempo la Eternulo estos sola, kaj Lia nomo estos sola. 10 La tuta lando fariĝos ebe-naĵo, de Geba ĝis Rimon, sude de Jerusalem; ĉi tiu altiĝos kaj sta-
-
-ros sur sia loko, de la Pordego de Benjamen ĝis la loko de la unua
+Kaj la Eternulo estos Reĝo super la tuta tero; en tiu tempo la Eternulo estos sola, kaj Lia nomo estos sola. 10 La tuta lando fariĝos ebe-naĵo, de Geba ĝis Rimon, sude de Jerusalem; ĉi tiu altiĝos kaj staros sur sia loko, de la Pordego de Benjamen ĝis la loko de la unua
 
 pordego, ĝis la Pordego Angula, kaj de la turo de ˘ananel ĝis la
 
@@ -14174,9 +13373,7 @@ Mala˛i
 
 ekamis? ĉu Esav ne estas frato de Jakob? diras la Eternulo; tamen
 
-Mi ekamis Jakobon, 3 kaj Esavon mi malamis, kaj Mi dezertigis liajn montojn, kaj lian posedaĵon Mi donis al la ŝakaloj de la dezer-
-
-to. 4 Se la Edomidoj diras: Ni estas ruinigitaj, sed ni revenos kaj rekonstruos la ruinojn—la Eternulo Cebaot diras tiele: Ili konstruos,
+Mi ekamis Jakobon, 3 kaj Esavon mi malamis, kaj Mi dezertigis liajn montojn, kaj lian posedaĵon Mi donis al la ŝakaloj de la dezerto. 4 Se la Edomidoj diras: Ni estas ruinigitaj, sed ni revenos kaj rekonstruos la ruinojn—la Eternulo Cebaot diras tiele: Ili konstruos,
 
 kaj mi detruos, kaj oni nomos ilin lando de malpieco, kaj popolo,
 
@@ -14192,16 +13389,11 @@ malhonoras Mian nomon. Kaj vi diras: Per kio ni malhonoras Vian
 
 nomon? 7 Vi alportas sur Mian altaron panon malpuran, kaj tamen
 
-vi diras: Per kio ni malpuriĝis antaŭ Vi? Per tio, ke vi diras: La tab-lo de la Eternulo estas senvalora. 8 Kaj kiam vi alportas oferon blindan, ĉu tio ne estas malbona? aŭ kiam vi alportas laman aŭ mals-
-
-anan, ĉu tio ne estas malbona? Provu alporti ĝin al via regionestro—
+vi diras: Per kio ni malpuriĝis antaŭ Vi? Per tio, ke vi diras: La tab-lo de la Eternulo estas senvalora. 8 Kaj kiam vi alportas oferon blindan, ĉu tio ne estas malbona? aŭ kiam vi alportas laman aŭ malsanan, ĉu tio ne estas malbona? Provu alporti ĝin al via regionestro—
 
 ĉu vi tiam plaĉos al li, kaj ĉu li akceptos vin favore? diras la Eternulo Cebaot. 9 Preĝu de nun al Dio, ke Li indulgu nin; se tio estas farita
 
-de viaj manoj, ĉu Li povas favore akcepti vin? diras la Eternulo Cebaot. 10 Estus bone, se iu el vi ŝlosus la pordon, por ke vi ne bruli-
-
-
-gu vane fajron sur Mia altaro. Vi ne estas agrablaj al Mi, diras la
+de viaj manoj, ĉu Li povas favore akcepti vin? diras la Eternulo Cebaot. 10 Estus bone, se iu el vi ŝlosus la pordon, por ke vi ne bruligu vane fajron sur Mia altaro. Vi ne estas agrablaj al Mi, diras la
 
 Eternulo Cebaot; kaj donacon el via mano Mi ne akceptos favore.
 
@@ -14213,9 +13405,7 @@ vi diras: La tablo de la Eternulo estas malsankta, kaj la manĝaĵo sur
 
 ĝi estas senvalora. 13 Kaj vi diras: Tio estas nur klopodoj! Kaj vi malŝatas tion, diras la Eternulo Cebaot, kaj vi alportas tion, kio estas
 
-ŝtelita, lama, aŭ malsana, kaj vi alportas ankaŭ tiaspecan farunoferon. ĉu Mi povas favore akcepti tion el via mano? diras la Eternu-
-
-lo. 14 Malbenata estu la hipokritulo, kiu havas en sia brutaro sendifektan virbruton, sed, farinte sanktan promeson, li alportas ofere al
+ŝtelita, lama, aŭ malsana, kaj vi alportas ankaŭ tiaspecan farunoferon. ĉu Mi povas favore akcepti tion el via mano? diras la Eternulo. 14 Malbenata estu la hipokritulo, kiu havas en sia brutaro sendifektan virbruton, sed, farinte sanktan promeson, li alportas ofere al
 
 la Sinjoro kriplaĵon; ĉar Mi estas Reĝo granda, diras la Eternulo
 
@@ -14258,9 +13448,7 @@ agis perfide, kvankam ŝi estas via kamaradino kaj via leĝa edzino.
 
 15 Tion ne faris eĉ seninfanulo, se en li restis spirito. Kion faris la seninfanulo? li petis de Dio idaron. Estu do singardaj en via spirito,
 
-kaj neniu agu perfide kontraŭ la edzino de sia juneco. 16 Kiu ekmalamis ŝin kaj forpuŝas ŝin, diras la Eternulo, Dio de Izrael, tiu makulas sian veston per perfortaĵo, diras la Eternulo Cebaot: estu do sin-
-
-gardaj en via spirito, kaj ne agu perfide.
+kaj neniu agu perfide kontraŭ la edzino de sia juneco. 16 Kiu ekmalamis ŝin kaj forpuŝas ŝin, diras la Eternulo, Dio de Izrael, tiu makulas sian veston per perfortaĵo, diras la Eternulo Cebaot: estu do singardaj en via spirito, kaj ne agu perfide.
 
 17 Vi indignigis la Eternulon per viaj vortoj. Tamen vi diras: Per
 
@@ -14281,15 +13469,11 @@ aperos? ĉar Li estas kiel la fajro de fandisto, kaj kiel la sapo de la fulistoj
 
 alportadu al la Eternulo la donojn kun pieco. 4 Tiam al la Eternulo
 
-estos agrablaj la oferoj de Jehuda kaj de Jerusalem, kiel en la tempo antikva kaj kiel en la jaroj antaŭaj. 5 Kaj Mi venos al vi, por juĝi; kaj Mi estos rapida atestanto kontraŭ la sorĉistoj kaj adultuloj, kontraŭ tiuj, kiuj ĵuras mensoge, kontraŭ tiuj, kiuj estas maljustaj en la pagado al dungito, al vidvino kaj al orfo, kaj kontraŭ tiuj, kiuj forklinas la rajton de fremdulo kaj Min ne timas, diras la Eternulo Ce-
-
-baot. 6 ĉar Mi, la Eternulo, ne ŝanĝiĝas; kaj vi, ho filoj de Jakob, ne neniiĝos.
+estos agrablaj la oferoj de Jehuda kaj de Jerusalem, kiel en la tempo antikva kaj kiel en la jaroj antaŭaj. 5 Kaj Mi venos al vi, por juĝi; kaj Mi estos rapida atestanto kontraŭ la sorĉistoj kaj adultuloj, kontraŭ tiuj, kiuj ĵuras mensoge, kontraŭ tiuj, kiuj estas maljustaj en la pagado al dungito, al vidvino kaj al orfo, kaj kontraŭ tiuj, kiuj forklinas la rajton de fremdulo kaj Min ne timas, diras la Eternulo Cebaot. 6 ĉar Mi, la Eternulo, ne ŝanĝiĝas; kaj vi, ho filoj de Jakob, ne neniiĝos.
 
 7 De post la tagoj de viaj patroj vi deturnis vin de Miaj leĝoj kaj
 
-ne observas ilin; revenu al Mi, kaj tiam Mi returnos Min al vi, diras la Eternulo Cebaot. Sed vi diras: En kio ni devas reveni? 8 ĉu po-
-
-vas homo ruzi kontraŭ Dio? tamen vi ruzas kontraŭ Mi. Vi diras: En
+ne observas ilin; revenu al Mi, kaj tiam Mi returnos Min al vi, diras la Eternulo Cebaot. Sed vi diras: En kio ni devas reveni? 8 ĉu povas homo ruzi kontraŭ Dio? tamen vi ruzas kontraŭ Mi. Vi diras: En
 
 kio ni ruzas kontraŭ Vi? En la dekonaĵo kaj la oferdonoj. 9 Sub la
 
@@ -14301,14 +13485,9 @@ ne malfermos al vi la aperturon de la ĉielo kaj ĉu Mi ne verŝos sur
 
 vin benon abundan. 11 Tiam Mi faros por vi malpermeson al la
 
-manĝeganto, ke li ne pereigu al vi la fruktojn de la tero kaj ne senfruktigu al vi la vinberbranĉojn sur la kampo, diras la Eternulo Ce-
+manĝeganto, ke li ne pereigu al vi la fruktojn de la tero kaj ne senfruktigu al vi la vinberbranĉojn sur la kampo, diras la Eternulo Cebaot. 12 Kaj ĉiuj nacioj nomos vin feliĉaj, ĉar vi estos lando ravanta, diras la Eternulo Cebaot.
 
-
-baot. 12 Kaj ĉiuj nacioj nomos vin feliĉaj, ĉar vi estos lando ravanta, diras la Eternulo Cebaot.
-
-13 Arogantaj estas kontraŭ Mi viaj vortoj, diras la Eternulo. Tamen vi diras: Kion ni parolas kontraŭ Vi? 14 Vi parolas: Vane ni ser-
-
-vas al Dio: kian profiton ni havas, se ni plenumas Liajn preskribojn
+13 Arogantaj estas kontraŭ Mi viaj vortoj, diras la Eternulo. Tamen vi diras: Kion ni parolas kontraŭ Vi? 14 Vi parolas: Vane ni servas al Dio: kian profiton ni havas, se ni plenumas Liajn preskribojn
 
 kaj se ni iradas senĝoje antaŭ la Eternulo Cebaot? 15 Tial ni diras, ke la malbonuloj estas feliĉaj, kaj la malpiuloj estas bone aranĝitaj; ili incitas Dion, sed restas sendifektaj. 16 Sed tiuj, kiuj timas la Eternulon, diras al si reciproke: La Eternulo atentas kaj aŭdas, kaj memorlibro estas skribata antaŭ Li pri tiuj, kiuj timas la Eternulon kaj respektas Lian nomon. 17 Kaj ili estos Miaj, diras la Eternulo Cebaot,
 

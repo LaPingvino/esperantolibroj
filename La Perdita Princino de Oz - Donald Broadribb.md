@@ -547,7 +547,6 @@ pendis.
 
 La Problemoj de Glinda la Bona
 
-ĈAPITRO
 
 Tiun saman matenon estis granda
 
@@ -779,7 +778,6 @@ Arkivo-Libron.”
 
 Rabo Trafas Kuknjon la Kuketo-Kuiristinon
 
-ĈAPITRO
 
 Unu grava ŝtelo
 
@@ -1543,7 +1541,6 @@ nokto trafos nin.”
 
 Inter la Palpbrumoj
 
-ĈAPITRO
 
 La loĝataj partoj
 
@@ -1801,7 +1798,6 @@ ni nepre devos trovi ĝin.”
 
 La Amikoj de Ozma Perpleksiĝas
 
-ĈAPITRO
 
 “Vere,” diris Dorot e o , a s p e k t a n t e
 
@@ -2295,7 +2291,6 @@ servi laŭ ŝia direktado.
 
 Oni Serĉas
 
-ĈAPITRO
 
 La sekvan matenon, tuj je la
 
@@ -2895,11 +2890,8 @@ amikeman paŝtiston, kaj pluiris.
 
 La Karuselaj Montoj
 
-ĈAPITRO
 
-La Ondanta Ebenaĵo ne estis mal-
-
-facile transirebla,
+La Ondanta Ebenaĵo ne estis malfacile transirebla,
 
 kvankam ĝi estis
 
@@ -3516,7 +3508,6 @@ jungilaro de la Segĉevalo.
 
 La Mistera Urbo
 
-ĈAPITRO
 
 Ili sidis sur la
 
@@ -4156,7 +4147,6 @@ miregis.
 
 La Alta Koko-Lorum de Ti
 
-ĈAPITRO
 
 Kaj nun la Miksĉifona Knabino
 
@@ -4932,7 +4922,6 @@ bedaŭri nenion kaj deziri nenion pli.”
 
 Toto Perdas Ion
 
-ĈAPITRO
 
 Dum kelka tempo
 
@@ -5282,7 +5271,6 @@ kiel ŝteli la tutan magion de Oz.”
 
 Buton-Brilo Perdas Sin
 
-ĈAPITRO
 
 L a M i k s ĉ i f o n a
 
@@ -5800,7 +5788,6 @@ sia antaŭtuko por dampi la bruon.
 
 La Carsuprulo de Herkuo
 
-ĈAPITRO
 
 Trot vekiĝis ĝuste
 
@@ -6478,7 +6465,6 @@ kaj direktis sin al la okcidentaj montoj.
 
 La Vero-Lageto
 
-ĈAPITRO
 
 Ŝajnas ke delonge
 
@@ -6881,7 +6867,6 @@ konsilon.
 
 La Malfeliĉa Pramisto
 
-ĈAPITRO
 
 Fo r l a s i n t e
 
@@ -7257,7 +7242,6 @@ branĉoj.
 
 La Granda Lavenda Urso
 
-ĈAPITRO
 
 E s t i s
 
@@ -7554,7 +7538,6 @@ siaj brilaj palruĝaj okuloj.
 
 La Malgranda Palruĝa Urso
 
-ĈAPITRO
 
 “Unu Persono kaj
 
@@ -8073,7 +8056,6 @@ kaj popigis la korkon adiaŭe.
 
 La Renkontiĝo
 
-ĈAPITRO
 
 Dum la Ranulo
 
@@ -8566,7 +8548,6 @@ la herbon kaj la arbojn kaj la arbustojn ĉirkaŭ ili.
 
 La Konferenco
 
-ĈAPITRO
 
 “Nu, nun,” diris
 
@@ -8893,7 +8874,6 @@ mi preskaŭ certas.”
 
 La Ŝufaristo Ugu
 
-ĈAPITRO
 
 La Ŝufaristo Ugu
 
@@ -9190,7 +9170,6 @@ renkonti ilin kaj venki ilian strebon konkeri lin.
 
 Pli da Surprizoj
 
-ĈAPITRO
 
 Tiun tutan unuan
 
@@ -9644,7 +9623,6 @@ devos diri al ni kie trovi ŝin.”
 
 Magio Kontraŭ Magio
 
-ĈAPITRO
 
 La Sorĉisto bone
 
@@ -10016,7 +9994,6 @@ kuraĝe eniris la loĝejon de la Ŝufaristo Ugu.
 
 En la Vimenaĵa Kastelo
 
-ĈAPITRO
 
 Tu j k i a m l a
 
@@ -10592,7 +10569,6 @@ rulis ŝin kaj perfrape reĝustigis ŝian formon.
 
 Defio al la Ŝufaristo Ugu
 
-ĈAPITRO
 
 L a
 
@@ -10936,7 +10912,6 @@ en eron de gudro.”
 
 La Malgranda Palruĝa Urso Parolas Veron
 
-ĈAPITRO
 
 D u m
 
@@ -11145,7 +11120,6 @@ Lavenda Urso plilaŭtiĝis kaj li diris per triumfa tono:
 
 Ozma de Oz
 
-ĈAPITRO
 
 “Estas strange,”
 
@@ -11466,7 +11440,6 @@ mi estos tute feliĉa sen ĝi.”
 
 Doroteo Pardonas
 
-ĈAPITRO
 
 La griza kolombo
 

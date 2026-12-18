@@ -567,9 +567,7 @@ Mi konformigis, kompreneble, al mia vesto ankaŭ la eksteran aspekton de mia lo�
 
 oni ne povas resaluti, ne riskante tute perdi societajn interrilatojn — mi tion faris pro facile kompreneblaj kaŭzoj: la ĉapelo fuŝformiĝas per ofta depreno, la kolumo kaj kravato ĉifiĝas pro ofta kapklino. Dum la unuaj tagoj estis al mi iel strange, sed danke al miaj novaj kona-toj, konformigitaj al la nova vestaro, mi kutimiĝis al multe da novaj objektoj: kelnerojn mi igis ne plu nomi min ”sinjoro,” kaj mi nomis ilin mallonge ”ci,” al almo-zuloj mi ne donis moneron, ĉar pro ofta elpreno de la monujo eluziĝas la poŝoj. Miaj interrilatoj kun la edzino kaj infanoj ankaŭ malvarmiĝis: pro nenia trezoro de la mondo mi prenus la infanon sur miajn genuojn, ĉar tio malutilas la pantalonon, krome — infano povas havi malpurajn manojn; mi klopodis ne proksimiĝi al la edzino por ne ĉifi ŝian belan matenveston kaj mian kravaton. Mi fariĝis furioza, kiam io minacis la purecon aŭ tutecon de mia vesto, kio malgraŭ ĉiu singardemo ofte okazis.
 
-Foje la domgardisto surŝprucigis per akvo mian novan, helan, someran palton kun silkaj refaldaĵoj. Mi insultis lin, dirante, ke li estas malsaĝulo, idioto, stultulo, kaj kiam la kompatindulo, volante senkulpigi sin, buŝo-tuŝis mian manikon kaj lasis sur ĝi guteton da humida tabako, mi venigis policiston kaj ordonis, ke li metu la domgardiston en malliberejon. Alifoje iu blinda maljunulo surpaŝis mian elegantan ĉaman boteton, — mi forsendis lin al ĉiuj diabloj. Mi fariĝis eksterordinare iriti-
-
-ĝema: eĉ la plej malgranda bagatelo perdigis al mi la saĝon. Iu virino venis foje al mi: ŝi estis funebre vestita kaj petis min pri helpo. Mi tute ne sciis, kion ŝi deziris, kvankam ŝi longe parolis kaj ploris maldolĉe. ĉu vi scias, kial mi ne aŭdis ŝin? Tial ke mi rimarkis sur la tapiŝo ŝian kotan piedsignon: ŝi venis dum pluvo sengaloŝe.
+Foje la domgardisto surŝprucigis per akvo mian novan, helan, someran palton kun silkaj refaldaĵoj. Mi insultis lin, dirante, ke li estas malsaĝulo, idioto, stultulo, kaj kiam la kompatindulo, volante senkulpigi sin, buŝo-tuŝis mian manikon kaj lasis sur ĝi guteton da humida tabako, mi venigis policiston kaj ordonis, ke li metu la domgardiston en malliberejon. Alifoje iu blinda maljunulo surpaŝis mian elegantan ĉaman boteton, — mi forsendis lin al ĉiuj diabloj. Mi fariĝis eksterordinare iritiĝema: eĉ la plej malgranda bagatelo perdigis al mi la saĝon. Iu virino venis foje al mi: ŝi estis funebre vestita kaj petis min pri helpo. Mi tute ne sciis, kion ŝi deziris, kvankam ŝi longe parolis kaj ploris maldolĉe. ĉu vi scias, kial mi ne aŭdis ŝin? Tial ke mi rimarkis sur la tapiŝo ŝian kotan piedsignon: ŝi venis dum pluvo sengaloŝe.
 
 Alifoje mi interesiĝus pri ŝia malĝojo, ĉar mi treege kom-patas plorantajn virinojn, tamen tiufoje mi nur diris:
 
@@ -636,9 +634,7 @@ En la unua momento mi pensis, ke li mokas min.
 
 ”ĉu vi jam riĉiĝis? ĉu vi eble aĉetos domon?” mi demandis.
 
-Mi severe lin rigardis, kaj imagu, mi unuafoje rimarkis, ke li estas proksimume tridekjara viro kun grizetaj haroj — li havas nazon, okulojn kaj orelojn. ĉu tio estas stranga? Ho, tute ne, kvankam tio iom mirigis min, ke kelnero havas ion plian ol manojn por donadi tagmanĝon kaj ricevadi pagon kun trinkmono. Sed, kio estis pli stranga, mi rimarkis, ke la kelnero havas malgajan vizaĝ-
-
-esprimon.
+Mi severe lin rigardis, kaj imagu, mi unuafoje rimarkis, ke li estas proksimume tridekjara viro kun grizetaj haroj — li havas nazon, okulojn kaj orelojn. ĉu tio estas stranga? Ho, tute ne, kvankam tio iom mirigis min, ke kelnero havas ion plian ol manojn por donadi tagmanĝon kaj ricevadi pagon kun trinkmono. Sed, kio estis pli stranga, mi rimarkis, ke la kelnero havas malgajan vizaĝesprimon.
 
 ”ĉu vi estas drinkinta aŭ ne sufiĉe dorminta?” mi demandis lin.
 
@@ -1017,10 +1013,7 @@ Sed se vi havas la vorteton ”kiu,” vi baldaŭ scias. Kiu frapis. kiu estas p
 
 Mi jam diris al vi, ke ekzistas en la gramatiko lingvopartoj, kiuj ŝanĝas siajn finaĵojn — ili estas riĉaj sinjoroj, povantaj el unu vorto fari multajn aliajn. Kaj tia utila konjunkcio aŭ prepozicio estas malriĉa — ili ne havas ŝanĝojn. Estas vortoj: el, pri, de, en, kiuj restas tiaj dum la tuta vivo, kvankam ili estas utilaj laborantoj kaj hel-pantoj. Kaj vi vidas ankaŭ, ke riĉa adjektivo pruntedo-nas siajn vortojn al adverbo: el ”bona” oni faras adver-bon ”bone”.
 
-La homa lingvo estas kiel maljuna, mistera arbaro, en-havanta laŭtajn kaj gajajn kantojn kaj terurajn, neko-natajn murmurojn, ĝi estas plena de ĝojo kaj de malĝojo, de juneco kaj de morto. En la homa lingvo ekzistas fortaj kaj potencaj vortoj, kvazaŭ kverkoj, suprenle-73
-
-
-vantaj sin, kiel: kuraĝo, heroo, amo; vortoj gajaj, kiel: suno, kanto, rido, — vortoj malhelaj, kiel: premo, mal-nobleco, — vortoj sonantaj kiel alaŭdkanto en ĉielbluo de printempa mateno, aŭ siblantaj kiel venena vipero, aŭ plendantaj kiel ĝemo.
+La homa lingvo estas kiel maljuna, mistera arbaro, en-havanta laŭtajn kaj gajajn kantojn kaj terurajn, neko-natajn murmurojn, ĝi estas plena de ĝojo kaj de malĝojo, de juneco kaj de morto. En la homa lingvo ekzistas fortaj kaj potencaj vortoj, kvazaŭ kverkoj, suprenlevantaj sin, kiel: kuraĝo, heroo, amo; vortoj gajaj, kiel: suno, kanto, rido, — vortoj malhelaj, kiel: premo, mal-nobleco, — vortoj sonantaj kiel alaŭdkanto en ĉielbluo de printempa mateno, aŭ siblantaj kiel venena vipero, aŭ plendantaj kiel ĝemo.
 
 Atentu, infanoj, ke estas vortoj, kiuj per sia tono imi-tas tion, kion ili esprimas, ekzemple: muĝo, trilo, fajfo, siblo, krako, tondro, ĝemo.
 

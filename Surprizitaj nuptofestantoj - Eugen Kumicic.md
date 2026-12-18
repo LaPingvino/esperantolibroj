@@ -59,10 +59,7 @@ Kiam la pastro venis en la sakristion, li senvestis sin kaj spirblovinte en la m
 
 —Fran, mi dirus, ke vi iomete tremas!
 
-—Mi… mi, sinjoro? is kiam la benita akvo en la aspergilo ne glaciiĝas, ĝis tiam Fran vintron ne konas! Alispecan vin-4
-
-
-tron mi trasuferis en Odesa, — mansvingis Fran kaj eklulis sin sur siaj kruroj.
+—Mi… mi, sinjoro? is kiam la benita akvo en la aspergilo ne glaciiĝas, ĝis tiam Fran vintron ne konas! Alispecan vintron mi trasuferis en Odesa, — mansvingis Fran kaj eklulis sin sur siaj kruroj.
 
 —He, ho! sesdek jaroj estas jam for! Tiam alia sango fluis en viaj vejnoj.
 
@@ -86,10 +83,7 @@ malfermiĝas malviva golfo, kaj sub la grandegaj krutaĵoj blankas fajna sablo s
 
 La bordo de Luĉica aspektas grandioze kaj tristece. Se oni admiras ĝin, sidante fore en barko, oni ne povas perokule sufiĉe ĝui pro la teruraj klifegoj. La grizaj kaj akraj krutaĵoj ne povas la koron ĝojigi, nek vigligi, nek mildigi. Se oni rigardas ilin dum ili kviete en la maro speguliĝas, la animo trankvilas, la koro batas pli lante, dolĉaj kaj sensonaj sentoj enfluas la bruston, kaj la okulrigardo malleviĝas laŭ la krutaĵoj al la ravaj profundoj, kie rebrilas la lazura ĉielvolbo. La maro prezentas sin kiel nemezurebla senfino, samkiel la ĉielo mem.
 
-Observante la tenebrajn ŝtontrabojn kaj rokojn, kiel ili longiĝas kaj malaperas en la senfinon sub la nigra barketo, la penso mergiĝas pli kaj pli profunden, ĝis kiam ĝi subite ĉesas animtreme… La fiŝo klupeo ekplaŭdis sur la kvieta supraĵo, oni ektremetas, la spirito kursvingiĝas en la malvar-majn profundojn, timo ekokupas la koron, ĉar oni opinias, ke ĉio ĉirkaŭa estas sorĉita ĝiseterne, ke nenie ekzistas vivo. La okulo ankoraŭ vagas en la bluaj profundoj; sed kiam oni ri-6
-
-
-markas aron da mevoj, kaj kiam oni aŭdas super la kapo su-suron de la flugiloj, ilian ĉirpon, oni ekobservas la ĉielon sekvante la flugon de la liberaj mevoj, oni enluliĝas en sentimen-talajn pensojn…
+Observante la tenebrajn ŝtontrabojn kaj rokojn, kiel ili longiĝas kaj malaperas en la senfinon sub la nigra barketo, la penso mergiĝas pli kaj pli profunden, ĝis kiam ĝi subite ĉesas animtreme… La fiŝo klupeo ekplaŭdis sur la kvieta supraĵo, oni ektremetas, la spirito kursvingiĝas en la malvar-majn profundojn, timo ekokupas la koron, ĉar oni opinias, ke ĉio ĉirkaŭa estas sorĉita ĝiseterne, ke nenie ekzistas vivo. La okulo ankoraŭ vagas en la bluaj profundoj; sed kiam oni rimarkas aron da mevoj, kaj kiam oni aŭdas super la kapo su-suron de la flugiloj, ilian ĉirpon, oni ekobservas la ĉielon sekvante la flugon de la liberaj mevoj, oni enluliĝas en sentimen-talajn pensojn…
 
 Spirante tiun prispicitan kaj salecan odoron de la marakvo, oni pensas tute pri nenio…
 
@@ -170,9 +164,7 @@ En tiu momento haste venis al la sojlo de la kuirejo junu-lo stature malalta kaj
 
 —Kio okazis, Antonio? — demandas Tomo la junulon.
 
-—Barko surmare, — respondis Antonio basvoĉe, daŭre starante sur la sojlo kaj kructenante fortajn brakojn antaŭ la lar-
-
-ĝa dekoltita brusto.
+—Barko surmare, — respondis Antonio basvoĉe, daŭre starante sur la sojlo kaj kructenante fortajn brakojn antaŭ la larĝa dekoltita brusto.
 
 
 —ĉu vi, Antonio, ŝatus iom da brando? — proponis al li
@@ -241,9 +233,7 @@ Jam estis la oka horo. La tago estis serena, la ĉielo travidebla. Nur super la 
 
 disŝiritaj purpuraj ĉifonegoj, origitaj per la ruĝo de la sunradioj. La maristoj luĉicanoj disŝutiĝis laŭ la rokoj super la ravino de Sadriŝĉe.
 
-Sur la rifo elstaranta de la kalva kabo malantaŭ Luĉica ariĝis kelkaj virinoj, maljunuloj kaj pli aĝaj infanoj. La vento, muĝante inter la klifoj, kuspadis la robojn ĉirkaŭ la korpojn kaj skuis la malaltajn kaj maldensajn juniperojn. La infanoj klakante per dentoj, tremante pro la malvarmo, mute rigardis la boaton. La pastro vestita kiel por sepulto, tenis en la mano malgrandan krucifikson, kaj liaj palaj lipoj lante movi-
-
-ĝis, flustris ardan preĝon.
+Sur la rifo elstaranta de la kalva kabo malantaŭ Luĉica ariĝis kelkaj virinoj, maljunuloj kaj pli aĝaj infanoj. La vento, muĝante inter la klifoj, kuspadis la robojn ĉirkaŭ la korpojn kaj skuis la malaltajn kaj maldensajn juniperojn. La infanoj klakante per dentoj, tremante pro la malvarmo, mute rigardis la boaton. La pastro vestita kiel por sepulto, tenis en la mano malgrandan krucifikson, kaj liaj palaj lipoj lante moviĝis, flustris ardan preĝon.
 
 La ĉagreno, kiu reflektiĝis sur la vizaĝoj de tiuj homoj, estis pli intensa ol la horora neniigo, etendiĝanta sur la maro.
 
@@ -513,10 +503,7 @@ al ni, ke ni ne faris ĉion eblan.
 
 —Vi ne pravas, kara panjo! Mi kaj vi ne vizitis lernejon, ni nenion scias, sed kuracistoj lernas pri ĉiaĵoj en grandaj urboj, ili ankaŭ mortintajn homojn sekcas kaj distranĉas.
 
-—Hontinda ago, ĉu ili ne abomenas homan korpon! Marija, ne parolu al mi pri tio, ĉar mi tuj rememoras mian Markon! Sufiĉe mi penis pri li, multfoje mi persvadis lin, ke la pastra profesio estas la plej utila kaj la plej bela en tiu ĉi mondo. Jes, vanas paroli aŭ peti, la gefiloj ne taŭgas, kiel iam an-taŭe! Se li estus obeinta min, mi certe savus mian spiriton, sed tiele, Dio scias kien sankta Miąelo dum la juĝtago pelos min. Ne estus malkomforte por Marko, se li mencius kel-29
-
-
-kiam ankaŭ mian nomon dum nigra meso! Ho, gefiloj! Li ne
+—Hontinda ago, ĉu ili ne abomenas homan korpon! Marija, ne parolu al mi pri tio, ĉar mi tuj rememoras mian Markon! Sufiĉe mi penis pri li, multfoje mi persvadis lin, ke la pastra profesio estas la plej utila kaj la plej bela en tiu ĉi mondo. Jes, vanas paroli aŭ peti, la gefiloj ne taŭgas, kiel iam an-taŭe! Se li estus obeinta min, mi certe savus mian spiriton, sed tiele, Dio scias kien sankta Miąelo dum la juĝtago pelos min. Ne estus malkomforte por Marko, se li mencius kelkiam ankaŭ mian nomon dum nigra meso! Ho, gefiloj! Li ne
 
 volis obei min, kaj jen li nun en Vieno tranĉas mortintajn homojn! Kia lernejo? Mi miras, kial la imperiestro permesas tion en sia loko. Certe la tuta urbo malbonodoras! ĉu ne estus pli bone por li, se li estus paroęstro ĉi tie en Luĉica? Kiu el ni pli bone vivas, ol la sinjoro paroęstro? Pastro, paroęstro! Ho, kara Marija! Nur turni sin du, tri foje ĉe la altaro, kelkfoje diri: Sinjoro estu kun vi! Kaj jen enpoŝiĝo de kelkaj dekoj da moneroj, konforme al la speco de la sankta meso. Aldone tion, ankaŭ entombigoj, geedziĝoj, baptoj kaj alio! Ili ricevas ankaŭ salajron de la imperiestro, Dio donu ĉian bonon al li, jes, jes salajron; ja kiu alia raportus al la imperiestro, se ne paro˛-
 
@@ -562,10 +549,7 @@ sur lia kapo.
 
 Marija, restariĝinte mallaŭte, proksimiĝis al la lito kaj apogis sin al ĝi ĉe la piedoj de Mato. ŝi mallevis sian belan kapon en la polmon de sia dekstra mano kaj sinkis en melankoliajn pensojn.
 
-Marija surhavis nigran jupon, kun pezaj kaj densaj faldoj, kiu falis laŭ ŝia svelta kaj plenforma korpo. Sur ŝia ĉarma vi-zaĝo vidiĝis melankolia konsterniĝo kaj dolora angoro. Ama-ro enverŝiĝis en ŝian animon. Granda tristeco krispigis la tu-taĵon de vejnetoj super la profundaj okuloj, akra doloro premis ŝiajn nigrajn brovojn, dolĉa kaj indulgema kompato verŝiĝis laŭ ŝia tuta korpo. La nigra kaj glate kombita hararo pre-31
-
-
-zentis modestan kaj subtilan ĉarmon de ŝia malserena frun-to. La brilaj okuloj de Marija, evidente konsternitaj, ripozis sur la suferplena vizaĝo de la vundita junulo. La knabino longtempe karesis lin per siaj mildaj rigardoj, observante kaj rigardante jen la frunton, jen la buŝon, kaj jen la fermitajn okulojn de la malsanulo. Kiam ŝi eksentis larmojn sur siaj palpebroj, ŝi venis al la fenestro kaj rigardis al la maro, kiu ankoraŭ ŝaŭmis. La vento iom malintensiĝis, kaj la nebulo super la maro kelkie disŝiriĝis. Nun estis eble vidi la verdajn kaj konfuzajn ondojn kaj ilian salan akvon, kiu flugis kiel nebulo trans la ondanta surfaco. Marija, starante proksime ĉe la vitro kaj malklariginte ĝin per sia elspiro, viŝis ĝin kaj denove rigardis al la maro. Kiam la vitro denove malklariĝis, ŝi perfingre surskribis: Mato.
+Marija surhavis nigran jupon, kun pezaj kaj densaj faldoj, kiu falis laŭ ŝia svelta kaj plenforma korpo. Sur ŝia ĉarma vi-zaĝo vidiĝis melankolia konsterniĝo kaj dolora angoro. Ama-ro enverŝiĝis en ŝian animon. Granda tristeco krispigis la tu-taĵon de vejnetoj super la profundaj okuloj, akra doloro premis ŝiajn nigrajn brovojn, dolĉa kaj indulgema kompato verŝiĝis laŭ ŝia tuta korpo. La nigra kaj glate kombita hararo prezentis modestan kaj subtilan ĉarmon de ŝia malserena frun-to. La brilaj okuloj de Marija, evidente konsternitaj, ripozis sur la suferplena vizaĝo de la vundita junulo. La knabino longtempe karesis lin per siaj mildaj rigardoj, observante kaj rigardante jen la frunton, jen la buŝon, kaj jen la fermitajn okulojn de la malsanulo. Kiam ŝi eksentis larmojn sur siaj palpebroj, ŝi venis al la fenestro kaj rigardis al la maro, kiu ankoraŭ ŝaŭmis. La vento iom malintensiĝis, kaj la nebulo super la maro kelkie disŝiriĝis. Nun estis eble vidi la verdajn kaj konfuzajn ondojn kaj ilian salan akvon, kiu flugis kiel nebulo trans la ondanta surfaco. Marija, starante proksime ĉe la vitro kaj malklariginte ĝin per sia elspiro, viŝis ĝin kaj denove rigardis al la maro. Kiam la vitro denove malklariĝis, ŝi perfingre surskribis: Mato.
 
 Marija lernis legi kaj skribi de la bona maljuna paroęstro.
 
@@ -1553,10 +1537,7 @@ trafis nian hejmon! Ne, ne, nur Dio povas helpi al ni!
 
 —Antun, ĉu vi Dion ne timas? Ja ankaŭ li estas baptita! Ni gardu nin de tiu familio surmonte, vi mem scias, ke jam la tuta Luĉica sufiĉe suferis pro ili. Malbone por ĉiu, kiu havas rilaton kun la maljuna Saletti! Kia patro, tia filo. Trankviliĝu, kara Antun, al Dio preĝu, por ke la malbona spirito ne devo-jigu vin. Ni devas ne peki, ĉar se Dio tuŝus lin perfingre, lia orgojlo…, —Jela ne findiris, ĉar ŝia edzo interrompis ŝian parolon.
 
-—Ne kriaĉu, edzino! Vi ne ekkonis la mondon! Se oni pekas pervorte, oni tamen ne vendis al diablo sian spiriton. Mi diris, ke mi mortpafus lin, sed tamen mi ankoraŭ ne pafis al li! Marija, filino mia, trankviliĝu, ne ploru! Jes, jes! Tiaj estas la sinjoroj! ĉion tiuj friponoj forrabis, konfiskis, senhaŭtigis nin, kaj nun ili volas ankoraŭ profani nian sangon. Malbono, malbono por ni, ĉar ni ne estas mastroj en niaj domoj. Ili alvagis ĉi tien malsataj kaj ĉifonvestitaj, kaj nun ili estras super ni; por ili ŝvitas niaj povraj fosistoj, ĉion kio valoras en Luĉi-62
-
-
-ca ili forrabis trompe kaj ruze. Kion ni povas kontraŭ ili? Dio ne pagas ĉiusabate, kaj la imperiestro estas malproksime, li ne konas niajn suferojn!
+—Ne kriaĉu, edzino! Vi ne ekkonis la mondon! Se oni pekas pervorte, oni tamen ne vendis al diablo sian spiriton. Mi diris, ke mi mortpafus lin, sed tamen mi ankoraŭ ne pafis al li! Marija, filino mia, trankviliĝu, ne ploru! Jes, jes! Tiaj estas la sinjoroj! ĉion tiuj friponoj forrabis, konfiskis, senhaŭtigis nin, kaj nun ili volas ankoraŭ profani nian sangon. Malbono, malbono por ni, ĉar ni ne estas mastroj en niaj domoj. Ili alvagis ĉi tien malsataj kaj ĉifonvestitaj, kaj nun ili estras super ni; por ili ŝvitas niaj povraj fosistoj, ĉion kio valoras en Luĉica ili forrabis trompe kaj ruze. Kion ni povas kontraŭ ili? Dio ne pagas ĉiusabate, kaj la imperiestro estas malproksime, li ne konas niajn suferojn!
 
 —ĉu justo ne ekzistas en la mondo? Antun, pri niaj turmentoj ni sciigos la sinjoron paroęstron kaj Stipen, ili helpos al ni, ili diros kion fari, — kapjesis Jela.
 
@@ -1626,9 +1607,7 @@ Malfrue en la nokto laŭ la ŝoseo iras malalta, fortika viro, singarde observan
 
 La viro estis Antonio. Li ne foriris fiŝkapti, kiel li estis dir-inta al la ŝabariĉanoj antaŭ proksimume du horojn, sed li venis antaŭ la domon de Saletti.
 
-Antonio apogis sin, starante sur trunko, per ambaŭ kubutoj kontraŭ la muron, kaj rigardis al la lumigitaj fenestroj. La kverkopintoj lante moviĝis pro la spiro de la nokta brizo. Inter la branĉoj susuris la foliaro. La okuloj de Antonio brilis en la mallumo sub dika kverka branĉo. La fenestroj estis malfermitaj. En la ĉambroj pendis orumitaj lumigiloj. La brizo ŝve-bigis la blankajn altajn kurtenojn. La lumo el la ĉambroj disverŝis sin laŭ la arboverdaĵo. En unu ĉambro brue tintis kor-doj, kiujn iu plukis. Kun la kordosono fandiĝis arĝenteca vo-
-
-ĉo. Elvira Saletti kantis, sed ne kiel aliaj junulinoj en Luĉica, ne kiel maristaj filinoj. La voĉo aŭdiĝis jen pli silente, jen pli
+Antonio apogis sin, starante sur trunko, per ambaŭ kubutoj kontraŭ la muron, kaj rigardis al la lumigitaj fenestroj. La kverkopintoj lante moviĝis pro la spiro de la nokta brizo. Inter la branĉoj susuris la foliaro. La okuloj de Antonio brilis en la mallumo sub dika kverka branĉo. La fenestroj estis malfermitaj. En la ĉambroj pendis orumitaj lumigiloj. La brizo ŝve-bigis la blankajn altajn kurtenojn. La lumo el la ĉambroj disverŝis sin laŭ la arboverdaĵo. En unu ĉambro brue tintis kor-doj, kiujn iu plukis. Kun la kordosono fandiĝis arĝenteca voĉo. Elvira Saletti kantis, sed ne kiel aliaj junulinoj en Luĉica, ne kiel maristaj filinoj. La voĉo aŭdiĝis jen pli silente, jen pli
 
 
 laŭte, tiam plorsingulte, suspire, kaj tiam, kvazaŭ ŝi kverus.
@@ -2267,9 +2246,7 @@ Mato ĵetis rigardon al Marija, kaj kiam li rimarkis ŝin ruĝiĝanta, li ruĝi�
 
 Marija mallaŭte.
 
-—Marko, hontu iom! Ne koncernu vin pri tio, kio ne rilatas al vi! Vi persiste klopodas inciti Marijan kaj tiklas ŝin sen-
-
-ĉese, de kiam vi venis hejmen, — diris Jela ridetante.
+—Marko, hontu iom! Ne koncernu vin pri tio, kio ne rilatas al vi! Vi persiste klopodas inciti Marijan kaj tiklas ŝin senĉese, de kiam vi venis hejmen, — diris Jela ridetante.
 
 —Li ŝercu iom! Bele estas, kiam la sinjoroj estas bonhumoraj, — mansvingis Mato.
 
@@ -2638,9 +2615,7 @@ Elvira! — Li altiris brusten la sveltan kaj junan virinon.
 
 V
 
-La maljuna nobelo Saletti estis tre severa, ŝparema kaj riĉaĵavida homo. En lia domo oni ne ŝiris panon senlabo-
-
-re. ĉiuj servistoj ĉiam estis okupitaj per senĉesa laboro, krom Lovro kaj Luko, kiuj, per preteksto kutimis vagi en Luĉican, por ekscii ion pri Marija de ŝabariĉ. La servistoj senĉese spi-onis la junan knabinon, klopodante sciiĝi, kie ŝi iras; singarde kaj ruze ili demandadis bonintencajn homojn en espero, ke ili tamen ion priflaros, per kio ili povus trankviligi sian mastron. Ili tutkorpe sentis jukon pro granda kaj blinda sen-pacienco, tial ili plej baldaŭ intencis plenumi la teruran taskon, kaj akiri la promesitan premion.
+La maljuna nobelo Saletti estis tre severa, ŝparema kaj riĉaĵavida homo. En lia domo oni ne ŝiris panon senlabore. ĉiuj servistoj ĉiam estis okupitaj per senĉesa laboro, krom Lovro kaj Luko, kiuj, per preteksto kutimis vagi en Luĉican, por ekscii ion pri Marija de ŝabariĉ. La servistoj senĉese spi-onis la junan knabinon, klopodante sciiĝi, kie ŝi iras; singarde kaj ruze ili demandadis bonintencajn homojn en espero, ke ili tamen ion priflaros, per kio ili povus trankviligi sian mastron. Ili tutkorpe sentis jukon pro granda kaj blinda sen-pacienco, tial ili plej baldaŭ intencis plenumi la teruran taskon, kaj akiri la promesitan premion.
 
 Alfredo tute ne dubis pri la plenumo de la intenco, ĉar li plene fidis la lerton kaj fidelon de siaj servistoj. ĉu li, Alfredo Saletti, jes, Saletti, la nobelo, riĉa kaj sciplena, multon spertinta, ĉu li, kiu triumfis tiomajn gravajn venkojn eksterlande, ĉu nun li elprovu ŝancokonspiron en tiu bagatela entrepreno?
 
@@ -3117,9 +3092,7 @@ mi estas viva. Joso, atentu pri Luka!
 
 —ĉu vi volas, ke mi surspicu vin?
 
-La nobelo tremis pro ĉagreno kaj timo, vidante la malbonhumoran mienon de Antonio, kaj lian nigriĝintan kaj mal-
-
-serenan vizaĝon.
+La nobelo tremis pro ĉagreno kaj timo, vidante la malbonhumoran mienon de Antonio, kaj lian nigriĝintan kaj malserenan vizaĝon.
 
 Kiam Marija pretiĝis, Antonio ordonis:
 
@@ -3300,9 +3273,7 @@ Liaj gepatroj provis trankviligi lin, sed vane. Stipe kriis kvazaŭ senracia. Ki
 
 Antonio kaj Joso lasis la pafilojn en la vendejo, eliris el la domo kaj ekiris al la domo de ŝabariĉ.
 
-Jela kaj Marija sidis ĉe la fajrejo plorante kaj veante. Marko promenis en la kuirejo. Lia vizaĝo estis pala kaj enpensi-
-
-ĝinta. Post kiam la virinoj rimarkis Antonion kaj Joson, ili laŭte eksingultis. En la ĉambro sur alta lito kuŝis la maljuna Antun. La malfeliĉa maristo rigardis per siaj vitrecaj kaj larmoplenaj okuloj al la fenestroj kaj aŭskultis la singultadon de siaj edzino kaj filino.
+Jela kaj Marija sidis ĉe la fajrejo plorante kaj veante. Marko promenis en la kuirejo. Lia vizaĝo estis pala kaj enpensiĝinta. Post kiam la virinoj rimarkis Antonion kaj Joson, ili laŭte eksingultis. En la ĉambro sur alta lito kuŝis la maljuna Antun. La malfeliĉa maristo rigardis per siaj vitrecaj kaj larmoplenaj okuloj al la fenestroj kaj aŭskultis la singultadon de siaj edzino kaj filino.
 
 —Ho, Dio kara, kian kulpon ni faris! — Jela suspiris klakante per siaj manoj. Mia kulpo, pri ĉio mi kulpas! Ho, povra mi! Nun mi komprenas, kial hieraŭ Luka pridemandadis min
 
@@ -3432,10 +3403,7 @@ Elvira ekstaris kaj ekiris al la fenesto. ŝi estis altstatura kaj svelta. De la
 
 Super Velebit la ĉielo lumis, kaj super la lumo, iom pli al nordo palis belvida stelo. En la arbareto ĉirkaŭ de la domo pepis birdoj serĉantaj tranoktejojn ene de la branĉoj. El Luĉi-ca aŭdeblis diversaj voĉoj kaj ies rido.
 
-Elvira rigardis en la mallumon. El malantaŭ Velebit montriĝis peco de brila arĝento. La luno leviĝis lante, kaj post ĝia elkoviĝo, ĝia lumo disŝutiĝis super la tutan Kvarner kaj prilumis ankaŭ la karan vizaĝon de Elvira, kiun vualigis tristo kaj ĉagreno. Elvira spiris peze; sub la disflorinta brusto ŝian koron premis amara doloro, io bruligis ŝian animon, kie inter-128
-
-
-kruciĝis amaraj kaj pesimismaj antaŭsentoj, dum la ora lunlumo logis ŝin al ekzotaj mondopartoj…
+Elvira rigardis en la mallumon. El malantaŭ Velebit montriĝis peco de brila arĝento. La luno leviĝis lante, kaj post ĝia elkoviĝo, ĝia lumo disŝutiĝis super la tutan Kvarner kaj prilumis ankaŭ la karan vizaĝon de Elvira, kiun vualigis tristo kaj ĉagreno. Elvira spiris peze; sub la disflorinta brusto ŝian koron premis amara doloro, io bruligis ŝian animon, kie interkruciĝis amaraj kaj pesimismaj antaŭsentoj, dum la ora lunlumo logis ŝin al ekzotaj mondopartoj…
 
 Iu frapis al la pordo.
 
@@ -4651,9 +4619,7 @@ la onidirojn.
 
 IX
 
-La urbestro Ermano Murelli okupiĝis iom longe en sia oficejo, foliumante kaj rigardante diversajn aktojn. Jam es-
-
-tis malfrue; pasis jam kompleta horo post kiam Alfredo foriris hejmen ĝoja kaj kontenta palpante la poŝon, en kiu troviĝis la mono, la kvincent forintoj. La urbestro legis ankaŭ liajn leterojn same ridetante kaj karesante sian rondan kaj ruĝan vizaĝon. La malgranda ĉambreto estis plena de fumo.
+La urbestro Ermano Murelli okupiĝis iom longe en sia oficejo, foliumante kaj rigardante diversajn aktojn. Jam estis malfrue; pasis jam kompleta horo post kiam Alfredo foriris hejmen ĝoja kaj kontenta palpante la poŝon, en kiu troviĝis la mono, la kvincent forintoj. La urbestro legis ankaŭ liajn leterojn same ridetante kaj karesante sian rondan kaj ruĝan vizaĝon. La malgranda ĉambreto estis plena de fumo.
 
 Sur la tablo ankoraŭ ruĝis iom da vino en botelo. Murelli, tenante cigaron per siaj dentoj, iom flanken, supren, klinis sian kapon al la dekstra ŝultro, fermis sian dekstran okulon, por tiel eviti fumon, li spektis la subskribon de Alfredo sur la obligacio. Ankaŭ li trinkis sufiĉe de la saniga vino, ke ruĝis liaj vangoj kaj oreloj, kiuj estis vilaj interne. Ridetante super la subskribo de la nobelo, li trinketis, ŝmacis, lekis siajn lipojn kaj rigardis al la flamo de la sebkandelo, kies meĉo fumegis.
 
@@ -5235,10 +5201,7 @@ kaj apoginte sntraŭ la malalta muro, li lante trenis bro-son, blovante ofte en 
 
 —Jes, mi loĝas en Luĉica; jes, la filino de Saletti.
 
-—Ankaŭ mi tion diras! Kompreneble, vi estas! Mi bone konas vin! ĉiun fojon, kiam mi elŝutas la nigrajn krejcerojn el almozkolektujo sur la benkon en la sakristio, mi tuj scias, ke la blankaj estas la viaj, la sesoj. He, he! La almozo plej gran-191
-
-
-da prebendo! Kiel do vi ne scias, kie estas la domo de la ŝabariĉanoj?
+—Ankaŭ mi tion diras! Kompreneble, vi estas! Mi bone konas vin! ĉiun fojon, kiam mi elŝutas la nigrajn krejcerojn el almozkolektujo sur la benkon en la sakristio, mi tuj scias, ke la blankaj estas la viaj, la sesoj. He, he! La almozo plej granda prebendo! Kiel do vi ne scias, kie estas la domo de la ŝabariĉanoj?
 
 Elvira ruĝiĝis sub la nigra vualo.
 
@@ -5945,9 +5908,7 @@ Antonio staris rigida malantaŭ la preĝeja pordo. Post kiam li aŭdis la respon
 
 estro, li skuiĝis, li mallevis siajn brakojn apud la korpon, li eksentis mallumon antaŭ siaj okuloj, kaj lia kapo kolapsis brusten… Senfortigita, kun fendita koro, li kaŝe eliris el la preĝejo.
 
-Iom poste la nov-geedzoj montriĝis sur la sojlo de la preĝejo. Pafiloj tondris, pistolegoj krakis, la malnovaj pistiloj tre-migis la preĝejon. La verda hedero tremis sur la duone ruini-
-
-ĝinta murego, infanoj kriegis surbrake de siaj patrinoj, kaj paseroj freneziĝis pro timo, aŭdace ili elflugis el sub la tego-loj por disiĝi en la arbustoj diskutonte pri la puno kiu trafis ilin. La nuptofestantoj laŭte bruegis en la stretaj stratetoj, tra la tuta Luĉica oni aŭdis nur ĝojan jubiladon kaj popolkantojn.
+Iom poste la nov-geedzoj montriĝis sur la sojlo de la preĝejo. Pafiloj tondris, pistolegoj krakis, la malnovaj pistiloj tre-migis la preĝejon. La verda hedero tremis sur la duone ruiniĝinta murego, infanoj kriegis surbrake de siaj patrinoj, kaj paseroj freneziĝis pro timo, aŭdace ili elflugis el sub la tego-loj por disiĝi en la arbustoj diskutonte pri la puno kiu trafis ilin. La nuptofestantoj laŭte bruegis en la stretaj stratetoj, tra la tuta Luĉica oni aŭdis nur ĝojan jubiladon kaj popolkantojn.
 
 Antaŭ la preĝejo daŭre ruliĝis la pistiloj de Stipe, ankoraŭ la ĉielo tremis pro la ega tondrado, dum en la plej vasta ĉambro en la domo de Stipe oni jam dancis tradiciajn popoldan-cojn. La planko knaris, la vizaĝoj ruĝis, la maristoj dancis, kantis kaj klakis permane kun ekkrioj al la knabinoj: Turniĝu, kara, tiel, tiel! Ho, ĝoje, suno mia! Frapu, frapu, pomo ruĝa!
 

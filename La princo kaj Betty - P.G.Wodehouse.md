@@ -86,9 +86,7 @@ kiom vi bezonos por viaj elspezoj — nepre trafu unuan vagonaron al Londono se 
 
 kie vi estas, sed kie ajn vi estas, vi povas trafi vagonaron al Dover morgaŭ vespere — ne restu en Londono por malŝpari
 
-semajnon per aĉetado — prenu la dumnoktan ŝipon de Dover al Calais kaj alvenu Parizon merkrede matene — vesper-
-
-manĝu en Parizo — trafu ’train-de-luxe’ naŭ dekkvin merkrede vespere por Marseille — mi rezervis dormkupeon — ne
+semajnon per aĉetado — prenu la dumnoktan ŝipon de Dover al Calais kaj alvenu Parizon merkrede matene — vespermanĝu en Parizo — trafu ’train-de-luxe’ naŭ dekkvin merkrede vespere por Marseille — mi rezervis dormkupeon — ne
 
 malŝparu tempon vizitante Parizajn magazenojn — tion vi
 
@@ -243,9 +241,7 @@ Li sidiĝis, kaj malfermis la libron.
 
 ”Vi ne volas aŭdi kiel Jasono iris tien serĉante la Oran ŝaflanon, kaj kiel Uliso laŭfame vizitis ĝin dum sia vojaĝo, ĉu?
 
-Vi deziras ion pli modernan. Nu, ĝi estas insulo en la Mezmaro, kiel mi diris, kaj mi miras, ke vi neniam aŭdis pri ĝi, Elsa, ĉar ĝi estas ja bonkonata en sia speco. i estas la plej malgranda memstara ŝtato en la mondo. Eĉ pli malgranda ol Mo-
-
-nako. Jen kelkaj faktoj. La nombro de la loĝantaro, kiam presiĝis ĉi tiu enciklopedio — la nombro estas kredeble nun pli
+Vi deziras ion pli modernan. Nu, ĝi estas insulo en la Mezmaro, kiel mi diris, kaj mi miras, ke vi neniam aŭdis pri ĝi, Elsa, ĉar ĝi estas ja bonkonata en sia speco. i estas la plej malgranda memstara ŝtato en la mondo. Eĉ pli malgranda ol Monako. Jen kelkaj faktoj. La nombro de la loĝantaro, kiam presiĝis ĉi tiu enciklopedio — la nombro estas kredeble nun pli
 
 granda — estis dekunu mil dekses. is la jaro 1886 ĝin regis
 
@@ -321,9 +317,7 @@ sinjoro Scobell ĝin trovis.
 
 La projekto de la financisto estis malkaŝita la unuan fojon
 
-al sinjoro d’Orby, la prezidanto de la respubliko, granda, kor-pulenta ŝtatisto kun eĉ pli de la dormema instinkto ol la plimultaj mervanoj. Li dormis en seĝo ĉe la portiko de sia kampodomo kiam sinjoro Scobell lin vizitis, kaj la sekretario de la financisto, ĉeestante la kunvenon kiel interpretisto, devis lin vigle balanci dum plena minuto, antaŭ ol li montris pli klaran signon de vivo ol ronkadon similan al la muĝado de mal-
-
-proksima tondro. Kiam finfine li malfermis la okulojn, li rimarkis la inkuban figuron de sinjoro Scobell staranta antaŭ
+al sinjoro d’Orby, la prezidanto de la respubliko, granda, kor-pulenta ŝtatisto kun eĉ pli de la dormema instinkto ol la plimultaj mervanoj. Li dormis en seĝo ĉe la portiko de sia kampodomo kiam sinjoro Scobell lin vizitis, kaj la sekretario de la financisto, ĉeestante la kunvenon kiel interpretisto, devis lin vigle balanci dum plena minuto, antaŭ ol li montris pli klaran signon de vivo ol ronkadon similan al la muĝado de malproksima tondro. Kiam finfine li malfermis la okulojn, li rimarkis la inkuban figuron de sinjoro Scobell staranta antaŭ
 
 li kaj parolanta. La financisto, senpacienciĝinte, jam komencis paroli kelkajn minutojn antaŭ ol la gravulo vekiĝis.
 
@@ -364,9 +358,7 @@ tiu insulo, same kiel oni donis al li. Scobell estas mia nomo.
 
 Diru al li, Crump.”
 
-Sinjoro Crump refoje faris sian devon. Ekbrilo de komprenemo aperis en la dormemaj okuloj de la prezidanto. Li kap-
-
-balancis unu-dufoje. Li parolis multvorte en la franca lingvo al sinjoro Crump, kiu respondis en la sama lingvo.
+Sinjoro Crump refoje faris sian devon. Ekbrilo de komprenemo aperis en la dormemaj okuloj de la prezidanto. Li kapbalancis unu-dufoje. Li parolis multvorte en la franca lingvo al sinjoro Crump, kiu respondis en la sama lingvo.
 
 
 ”La ideo ŝajne lin allogas, sinjoro,” diris sinjoro Crump.
@@ -434,9 +426,7 @@ en la Svisa ĉambro, aŭ, en ankoraŭ aliaj konvene meblitaj
 
 de ĝentila pruntisto, kiu scipovas sep lingvojn kvazaŭ ĉiu estas la gepatra, kaj kiu estas preta prunti monon kontraŭ sufiĉa garantio.
 
-La projekto estis kolosa, sed ĝi suferis pro la manko propra al la plimultaj grandaj aferoj; ĝi moviĝis malrapide. Ke ĝi ja konstante moviĝis, tio estis iom da konsolo por sinjoro Scobell. i sendube progresos pli kaj pli rapide, kun la paso de la tempo, ĝis finfine la Kazino fariĝos neelĉerpebla ormine-jo. Sed intertempe ĝi funkciis kun malgajno. Tiu estis neevi-
-
-tebla, tamen sinjoro Scobell ĉagreniĝis. Li paŝis sur la insulo kaj meditis. Lia menso konstante okupiĝis pri la problemo.
+La projekto estis kolosa, sed ĝi suferis pro la manko propra al la plimultaj grandaj aferoj; ĝi moviĝis malrapide. Ke ĝi ja konstante moviĝis, tio estis iom da konsolo por sinjoro Scobell. i sendube progresos pli kaj pli rapide, kun la paso de la tempo, ĝis finfine la Kazino fariĝos neelĉerpebla ormine-jo. Sed intertempe ĝi funkciis kun malgajno. Tiu estis neevitebla, tamen sinjoro Scobell ĉagreniĝis. Li paŝis sur la insulo kaj meditis. Lia menso konstante okupiĝis pri la problemo.
 
 Ideoj por prosperigi sian vartaton venis al li en la kapon je ĉiuj horoj — ĉe la manĝo, en la nokto, dum li sin lavis, sin ra-zis, promenis, legis, brosis siajn harojn.
 
@@ -447,9 +437,7 @@ distrite al sia fratino Marion, kiu laŭtlegis pecojn de novaĵo el New York Her
 
 ”Je Jovo!” li diris. ”Legu tion refoje, Marion. Mi havas ideon.”
 
-Fraŭlino Scobell, enprofundiĝinte en la ĵurnalon, ne atentis. Nur malmultaj homoj divenus, ke ŝi estas la fratino de la financisto. ŝi malsimilis al li en preskaŭ ĉiu rilato. Li estis malalta, vigla, kaj atakema; ŝi estis alta, malrapidema, kaj sensignifa. ŝi estis unu el tiuj virinoj, kiujn la Naturo ŝajne kreis kun la celo alligi ilin al iu viro en la stranga situacio de sendependa dependeco, kaj kiuj ne estas imageblaj en aliaj cir-
-
-konstancoj. Oni ne atendus vidi fraŭlinon Scobell fari ion ajn alian krom verŝi la kafon al la frato, fliki liajn ŝtrumpetojn, kaj sidi kviete dum li parolas. Tamen estus malvere diri, ke ŝi dependas de li. ŝi havis memstaran menson. Kvankam ŝia tuta
+Fraŭlino Scobell, enprofundiĝinte en la ĵurnalon, ne atentis. Nur malmultaj homoj divenus, ke ŝi estas la fratino de la financisto. ŝi malsimilis al li en preskaŭ ĉiu rilato. Li estis malalta, vigla, kaj atakema; ŝi estis alta, malrapidema, kaj sensignifa. ŝi estis unu el tiuj virinoj, kiujn la Naturo ŝajne kreis kun la celo alligi ilin al iu viro en la stranga situacio de sendependa dependeco, kaj kiuj ne estas imageblaj en aliaj cirkonstancoj. Oni ne atendus vidi fraŭlinon Scobell fari ion ajn alian krom verŝi la kafon al la frato, fliki liajn ŝtrumpetojn, kaj sidi kviete dum li parolas. Tamen estus malvere diri, ke ŝi dependas de li. ŝi havis memstaran menson. Kvankam ŝia tuta
 
 vivo estis dediĉita al lia komforto, kaj kvankam ŝi lin treege admiris, ŝi tamen ŝajne neniam plene atentis lian konversacion. ŝi aŭskultis al li preskaŭ same kiel ŝi aŭskultus al bojanta hundeto.
 
@@ -459,9 +447,7 @@ vivo estis dediĉita al lia komforto, kaj kvankam ŝi lin treege admiris, ŝi ta
 
 Sinjoro Scobell malbenis la kvinkruran kuniklon.
 
-”Lasu viajn kuniklojn. Mi volas aŭdi tiun pecon kiun vi legis antaŭe. La pecon pri la princo de Monako. Aŭskultu, Ma-
-
-rion!”
+”Lasu viajn kuniklojn. Mi volas aŭdi tiun pecon kiun vi legis antaŭe. La pecon pri la princo de Monako. Aŭskultu, Marion!”
 
 ”La princo de Monako, kara? Jes. Li kaptis ankoraŭ fiŝon aŭ
 
@@ -582,9 +568,7 @@ La juna viro ridetis.
 
 ”Hola, Della!” li diris.
 
-Della Morrison estis usonanino, el Novjorko; ŝin ŝia senripozemo kaj la amerika pasio por vojaĝado venigis al Londo-
-
-no, antaŭ monato, kun rekomenda letero, kiun la Novjorka
+Della Morrison estis usonanino, el Novjorko; ŝin ŝia senripozemo kaj la amerika pasio por vojaĝado venigis al Londono, antaŭ monato, kun rekomenda letero, kiun la Novjorka
 
 agento de la firmo adresis al Andrew Westley. ŝi estis nun
 
@@ -594,9 +578,7 @@ interrilatiĝis. Johano, efektive, estis ĝenerale populara inter siaj kunlabora
 
 ”Jen, kie vi estis?” diris Della. ”La maljunulo terure furiozas de kiam li trovis, ke vi foriris senpermese. Li ĵus demandis pri vi. Kien vi pafis vin?”
 
-”Della,” diris Johano,”pro via malfeliĉa edukado, vi ne fervoras pri la kriketludo; sed se vi tamen fervorus, kaj se vi levi-
-
-ĝus iun tagon kaj trovus, ke la mateno estas belega, kaj memorus, ke hodiaŭ komenciĝas konkurso inter Anglujo kaj Aŭ-
+”Della,” diris Johano,”pro via malfeliĉa edukado, vi ne fervoras pri la kriketludo; sed se vi tamen fervorus, kaj se vi leviĝus iun tagon kaj trovus, ke la mateno estas belega, kaj memorus, ke hodiaŭ komenciĝas konkurso inter Anglujo kaj Aŭ-
 
 stralio, kaj rigardus al viaj letero, kaj vidus, ke iu proponis al vi sidlokon en la paviliono, kion tiam vi farus? Estis al mi tiel neeble malakcepti, kiel… Nu do, mi supozas, ke estos pli bone lukti kun la onklo senprokraste. Tio ne estas evitebla.”
 
@@ -664,9 +646,7 @@ kiel li maldungus alian komizon sub similaj cirkonstancoj. Se estos tiel, li est
 
 Preskaŭ gaje li aliris la pordon de la interna oficejo.
 
-Dum li alproksimiĝis, ĝi ĵetmalfermiĝis kaj malkovris sinjoron Westley mem, altan, malgrasan viron; lin vidante, Del-
-
-la agitiĝis kaj maltrankvile ekokupis sin pri siaj paperoj.
+Dum li alproksimiĝis, ĝi ĵetmalfermiĝis kaj malkovris sinjoron Westley mem, altan, malgrasan viron; lin vidante, Della agitiĝis kaj maltrankvile ekokupis sin pri siaj paperoj.
 
 Johano iris al li renkonte.
 
@@ -729,9 +709,7 @@ Subita impulso devigis lin reiri al la skribotablo.
 
 ”Onklo…” li ekkriis.
 
-Li haltis. La vaneco de ĉiuj provoj por pli bone interkompreniĝi kun la onklo lin subigis. Sinjoro Westley jam komen-
-
-cis skribi. Li sendube vidis la movon de Johano, sed li daŭre skribis kvazaŭ li estas sola en la ĉambro.
+Li haltis. La vaneco de ĉiuj provoj por pli bone interkompreniĝi kun la onklo lin subigis. Sinjoro Westley jam komencis skribi. Li sendube vidis la movon de Johano, sed li daŭre skribis kvazaŭ li estas sola en la ĉambro.
 
 Johano sin turnis denove al la pordo.
 
@@ -760,10 +738,7 @@ ke nenio povas lin timigi, estas vera nur inter certaj limoj. La plej kuraĝa vi
 
 kaj antaŭ la neceseco perlabori tie la vivrimedojn, verŝajne
 
-ŝanceliĝos momenton. Gladiatoro, atendante meze de la areno dum la Koloseaj oficistoj manipulis la riglilojn de la por-27
-
-
-do malantaŭ kiu paŝas la muĝanta tigro kun kiu li baldaŭ interrilatiĝos, sendube havis kelkajn el la emocioj, kiujn spertis Johano en siaj unuaj horoj kiel senmastra viro en la met-
+ŝanceliĝos momenton. Gladiatoro, atendante meze de la areno dum la Koloseaj oficistoj manipulis la riglilojn de la pordo malantaŭ kiu paŝas la muĝanta tigro kun kiu li baldaŭ interrilatiĝos, sendube havis kelkajn el la emocioj, kiujn spertis Johano en siaj unuaj horoj kiel senmastra viro en la met-
 
 ropolo.
 
@@ -807,9 +782,7 @@ estis elekti la plej simpatian laboron. Ja venis al li la penso, ke laŭ la vidp
 
 kontraŭ juna viro sen aparta scio pri io ajn, kaj kiu estis mal-dungita ĉe sia lasta posteno; sed tiun penson li forigis el la kapo. La vivo estis tro agrabla por tiaj malsanaj meditoj. La unuan fojon de kiam li revenis de Cambridge li bonege amuziĝis.
 
-La sola malbonaĵo en lia libertempo estis pli kaj pli kreskanta sento pri soleco. Nur la kvinan tagon li renkontis ami-
-
-kinon, sian malnovan konatinon, Della Morrison.
+La sola malbonaĵo en lia libertempo estis pli kaj pli kreskanta sento pri soleco. Nur la kvinan tagon li renkontis amikinon, sian malnovan konatinon, Della Morrison.
 
 Ili renkontiĝis en la vestiblo. ŝia eksteraĵo estis tiel ŝanĝita, ke ĉe la unua rigardo, li ŝin ne rekonis. La Della Morrison,
 
@@ -826,9 +799,7 @@ kiun li konis, estis vigla, neta figuro en simpla blua vesto, kaj kun amaso de h
 
 denove renkontos iun, kiun mi konas. Kion vi faras ĉi tie, Del-la? Vi aspektas kvazaŭ vi akiris riĉaĵojn.”
 
-”Mi ja akiris riĉaĵojn. Almenaŭ paĉjo akiris. Mia kapo ankoraŭ zumas. Paĉjo kaj panjo alvenis de Novjorko per Lusi-
-
-tania la tagon post via eksigo. Ili ne estis telegrafintaj, nek min sciigintaj alimaniere. Mi sciis pri ilia alveno la unuan fojon nur kiam ili eniris la oficejon, kaj ordonis min eksiĝi, ĉar mi estas herodontino. Mi tiel surpriziĝis, ke eĉ per plumo oni
+”Mi ja akiris riĉaĵojn. Almenaŭ paĉjo akiris. Mia kapo ankoraŭ zumas. Paĉjo kaj panjo alvenis de Novjorko per Lusitania la tagon post via eksigo. Ili ne estis telegrafintaj, nek min sciigintaj alimaniere. Mi sciis pri ilia alveno la unuan fojon nur kiam ili eniris la oficejon, kaj ordonis min eksiĝi, ĉar mi estas herodontino. Mi tiel surpriziĝis, ke eĉ per plumo oni
 
 estus povinta min faligi!”
 
@@ -860,15 +831,11 @@ dukojn kaj grafojn kaj lordajn moŝtojn. Unue ni vizitos Parizon, kaj post tio, 
 
 tian. Kial?”
 
-”ĉar oni prezentos min ĉe la Kortego. ĉu vi rimarkis anglon, kiu ĉirkaŭvagas ĉi tie kaj aspektas kvazaŭ li aĉetis la hotelon kaj tamen ne havas bonan opinion pri ĝi? Li estas lor-
-
-do. Hayling li nomiĝas. Lord Arthur Hayling. Nu, panjo konatiĝis kun li, kaj faris el li nian bojanton. Hodiaŭ ni lunĉos ĉi tie kun li.”
+”ĉar oni prezentos min ĉe la Kortego. ĉu vi rimarkis anglon, kiu ĉirkaŭvagas ĉi tie kaj aspektas kvazaŭ li aĉetis la hotelon kaj tamen ne havas bonan opinion pri ĝi? Li estas lordo. Hayling li nomiĝas. Lord Arthur Hayling. Nu, panjo konatiĝis kun li, kaj faris el li nian bojanton. Hodiaŭ ni lunĉos ĉi tie kun li.”
 
 ”Vian kion?”
 
-”Nian bojanton. Kiel ĉe la Coney-insulo. Ho, vi neniam vizitis Coney — nu, lia tasko estas stari antaŭ ni kun megafo-
-
-no kaj krii al duko Percy kaj lordino Mabel, ke ili venu vidi nin. Ni luos belan grandan domon, kaj knabo Hayling promesis zorgi, ke la genobeloj venu. Li havas influon inter la
+”Nian bojanton. Kiel ĉe la Coney-insulo. Ho, vi neniam vizitis Coney — nu, lia tasko estas stari antaŭ ni kun megafono kaj krii al duko Percy kaj lordino Mabel, ke ili venu vidi nin. Ni luos belan grandan domon, kaj knabo Hayling promesis zorgi, ke la genobeloj venu. Li havas influon inter la
 
 ĉitieaj altranguloj. Se li estus naskiĝinta unu jaron pli frue, li estus duko; sed lia frato antaŭis. Pri tio mi ne miras. Li estas malenergia ulo. Nu, li prezentigos min al la reĝo, kaj kiel mi tion elportos, ne konvulsiinte, Johano Maude, mi tute ne scias. Halo, jen panjo kaj lia lorda moŝto — ili serĉas min. Adi-aŭ. Sonĝu agrable.”
 
@@ -1070,9 +1037,7 @@ sekretario.
 
 ”Mi sciis,” li diris, ”vi estas gajulo. Tuj kiam mi vidis vin, mi diris, ’Jen venas bonega bravulo.’ Ni ne havas tempon por
 
-perdi. Se ni volas vigligi ĉi tiun grandan urbon, ni devas tuj eklabori. Prenu la ĉapelon, kaj venu. Oni ne princiĝas ĉiutage. Necesas festi la okazon. ĉu vi konsentas, Crump, malju-
-
-na knabo?”
+perdi. Se ni volas vigligi ĉi tiun grandan urbon, ni devas tuj eklabori. Prenu la ĉapelon, kaj venu. Oni ne princiĝas ĉiutage. Necesas festi la okazon. ĉu vi konsentas, Crump, maljuna knabo?”
 
 ”Efektive, via Princa Moŝto,” diris la sendito, ekstaze.
 
@@ -1105,18 +1070,14 @@ sian valoran ŝarĝon, ne estis tiel impona kiel estus la akcep-to al la monar˛
 
 faktojn pri Mervo; unu fakto estis, ke la nombro de plenkreskuloj estas jam malpli ol dektri mil, kio lin preparis por iaj mankoj en la demonstracioj de la popolo.
 
-Efektive, sinjoro Scobell estis treege kontenta pri la grandiozeco de la akcepto, kiu al lia menso ŝajnis preskaŭ pom-
-
-po. La palaca gvardio, kun kvardek anoj, viciĝis laŭ la kajo.
+Efektive, sinjoro Scobell estis treege kontenta pri la grandiozeco de la akcepto, kiu al lia menso ŝajnis preskaŭ pompo. La palaca gvardio, kun kvardek anoj, viciĝis laŭ la kajo.
 
 Krom tio, estis kvar oficiroj, orkestro, kaj dekses karabenistoj surĉevale. La cetera armeo estis dismetita laŭ la stratoj. Aldone al la militistaro, kolektiĝis cent kvindek civitanoj, ĉefe el inter la fiŝistoj. La plimultaj el ili restis senemocie silentaj dum la tuta tempo, sed tri, pli ekscitiĝemaj, forte hurais kiam juna viro, kun valizo en la mano, paŝis sur la ponteton, kaj iris al la marbordo. Generalo Poineau, blankhara militisto, kun
 
 timigaj lipharoj, paŝis antaŭen kaj salutis. La palaca gvardio levis la armilojn. La orkestro ekludis la nacian himnon de
 
 
-Mervo. Generalo Poineau mallevis la manon, surmetis nazumon, kaj komencis malvolvi la pergamenon sur kiu estis skri-
-
-bita la bonveniga alparolado.
+Mervo. Generalo Poineau mallevis la manon, surmetis nazumon, kaj komencis malvolvi la pergamenon sur kiu estis skribita la bonveniga alparolado.
 
 Tiam evidentiĝis, ke la juna viro estas sinjoro Crump. Generalo Poineau deprenis la nazumon kaj malpacience tordis
 
@@ -1146,9 +1107,7 @@ demetinte la valizon sur la kajon kaj farinte trumpeton el siaj manoj.
 
 vagulo-komediisto.”
 
-Generalo Poineau dume klarigis la situacian al la muzikistaro, kiu do abrupte tranĉis la nacian himnon meze de takta-
-
-ro; la kornetisto tamen brave daŭrigis tute sola, ĝis sento de izoliteco konstatigis al li la veron. Sekvis ĝena atendo, kiu daŭris ĝis Johano vidiĝis transpaŝanta la ferdekon, kaj iam
+Generalo Poineau dume klarigis la situacian al la muzikistaro, kiu do abrupte tranĉis la nacian himnon meze de taktaro; la kornetisto tamen brave daŭrigis tute sola, ĝis sento de izoliteco konstatigis al li la veron. Sekvis ĝena atendo, kiu daŭris ĝis Johano vidiĝis transpaŝanta la ferdekon, kaj iam
 
 leviĝis ankoraŭ huraoj, kaj generalo Poineau, remetinte la
 
@@ -1184,9 +1143,7 @@ lito. Mi supozas, ke ili sciis, ke via oratoro faros ĉion necesan.
 Li tamen nenion diris pri la matenmanĝo, ĉu? ĉu lia alparolado jam venis al la temo pri avengrio kaj poĉitaj ovoj? Jen la parto kiu interesos min.”
 
 
-”Estos matenmanĝo ĉe mia kampodomo, via Princa Moŝto,” diris sinjoro Scobell. ”Mia aŭtomobilo atendas ne mal-
-
-proksime.”
+”Estos matenmanĝo ĉe mia kampodomo, via Princa Moŝto,” diris sinjoro Scobell. ”Mia aŭtomobilo atendas ne malproksime.”
 
 La generalo atingis la lastan parton de sia parolado, traluktis al si vojon tra ĝi, kaj faris finon per militista kunklako de la kalkanumoj kaj saluto. La orkestro ankoraŭ unu fojon galopis tra la nacia himno.
 
@@ -1243,9 +1200,7 @@ Crump.
 
 Mi volas manĝi.”
 
-Dum la unua parto de la veturado sinjoro Scobell estis silenta kaj enpensiĝinta. La parolado de Johano lin ne impre-
-
-sis, nek kiel oratoreco nek kiel indiko pri lia mensa sinteno.
+Dum la unua parto de la veturado sinjoro Scobell estis silenta kaj enpensiĝinta. La parolado de Johano lin ne impresis, nek kiel oratoreco nek kiel indiko pri lia mensa sinteno.
 
 Li ĝin ne interrompis ĉar li sciis, ke neniu ĉeestanto povas ĝmpreni, kaj ke li povas fidi al la redaktaj kapabloj de sinjoro Crump. Sed la parolado efektive ne plaĉis al li. Li ja mem ne prenis la mervanojn por gravaj homoj, sed tia sinteno ĉe
 
@@ -1414,9 +1369,7 @@ alprenante definitivan formon dum la rozkoloraj nebuloj forŝiriĝas antaŭ la r
 
 senbezonan averton de inter sia fasko de breĉitaj rokoj, li
 
-unuafoje ekvidis la urbon nestiĝantan ĉe la piedo de la monteto, blanke brilantan kontraste kun la verdaĵo, kun la ora kupolo de la Kazino leviĝanta el ĝia mezo. En tuta suda Eŭro-
-
-po ne estis alia vidindaĵo, kiu povis egali tiun laŭ trankvila beleco. Malgraŭ sia fortika kaj muskola korpo, Johano havis
+unuafoje ekvidis la urbon nestiĝantan ĉe la piedo de la monteto, blanke brilantan kontraste kun la verdaĵo, kun la ora kupolo de la Kazino leviĝanta el ĝia mezo. En tuta suda Eŭropo ne estis alia vidindaĵo, kiu povis egali tiun laŭ trankvila beleco. Malgraŭ sia fortika kaj muskola korpo, Johano havis
 
 poezian animon, kaj la vidaĵo vibrigis al li la korkordojn kva-zaŭ vino.
 
@@ -1582,9 +1535,7 @@ kiam li estis studento, efektive lin neniam trompis; ia dua
 
 memo alrigadis kaj priridis la kompatindan imitaĵon.
 
-ĉi tiu afero estas alia. i havas nenion komunan kun lunlumo kaj dolĉa muziko. i estas kruda kaj malmola. i vun-
-
-das. i estas io akra kaj breĉita, kio ŝirtiras la radikojn de la animo.
+ĉi tiu afero estas alia. i havas nenion komunan kun lunlumo kaj dolĉa muziko. i estas kruda kaj malmola. i vundas. i estas io akra kaj breĉita, kio ŝirtiras la radikojn de la animo.
 
 Li denove rigardis al la poŝhorloĝo, kaj la mondo malheliĝis. Estis duono post la deka. Li rigardis laŭ la vojeto jam la centan fojon. Super li kuŝis la montdeklivo, dormetante sub
 
@@ -1619,9 +1570,7 @@ princo anstataŭ respubliko? Nu, jen kie vi eniras sur la scenejon.”
 
 ”Jes ja,” diris sinjoro Scobell.
 
-Estis iom da obstino en lia voĉo. Je Jovo, li ne toleros sensencaĵon, sed tamen la rigardon el la larĝe malfermitaj oku-
-
-loj de Betty li ne trovis facile renkontebla. Li daŭrigis rapide:
+Estis iom da obstino en lia voĉo. Je Jovo, li ne toleros sensencaĵon, sed tamen la rigardon el la larĝe malfermitaj okuloj de Betty li ne trovis facile renkontebla. Li daŭrigis rapide:
 
 
 ”Preterlasu ĉiujn malsaĝajn ideojn pri romantiko.”
@@ -1648,9 +1597,7 @@ staras tie en sia blanka robo, sed kiom koncernas bildojn,
 
 sinjoro Scobell evidente preferis senanimaĵojn, ĉar lia rigar-do neniam forlasis la cigarstumpon, kiun li prenis el la buŝo por defrapi la cindretaĵon.
 
-Betty daŭre rigardis lin senŝanceliĝe. Liaj vortoj ŝin iagrade sensentigis. En tiu momento ŝi nur pensis, tute senemo-
-
-cie, kia neordinare aĉa viro li aspektas, kaj ŝi demandis al si
+Betty daŭre rigardis lin senŝanceliĝe. Liaj vortoj ŝin iagrade sensentigis. En tiu momento ŝi nur pensis, tute senemocie, kia neordinare aĉa viro li aspektas, kaj ŝi demandis al si
 
 — ne la unuan fojon — kian strangan econ, nevideblan al iu
 
@@ -1703,10 +1650,7 @@ kiun li neniam vidis?”
 
 ”Li preskaŭ forbojis al mi la kapon, mia kara,” murmuretis fraŭlino Scobell, trankvile trikante.
 
-”Vi opinias, ke Mervo estas ordinara ŝtato, kaj ke la princo estas unu el tiuj sendependaj, purracaj, dekapigantaj re-
-
-
-gantoj pri kiuj oni legas en la romanoj. Nu, li ne estas. Se vi volas scii, kiu estas la grava viro ĉi tie, tiu estas mi — mi! ĉi tiu princo estas simple mia dungito. Vi komprenas? Kiu venigis lin? Mi. Kiu surtronigis lin? Mi. Kiu pagas lian salajron?
+”Vi opinias, ke Mervo estas ordinara ŝtato, kaj ke la princo estas unu el tiuj sendependaj, purracaj, dekapigantaj regantoj pri kiuj oni legas en la romanoj. Nu, li ne estas. Se vi volas scii, kiu estas la grava viro ĉi tie, tiu estas mi — mi! ĉi tiu princo estas simple mia dungito. Vi komprenas? Kiu venigis lin? Mi. Kiu surtronigis lin? Mi. Kiu pagas lian salajron?
 
 Mi, el la profito de la Kazino. ĉu vi nun komprenas? Li scias sian devon. Li scias kies kanton li kantas. Kiam mi sciigos lin pri ĉi tiu edziĝo, ĉu vi scias, kion li diros? Li diros ’Dankon, sinjoro!’ Jen kiel statas la aferoj sur ĉi tiu insulo.”
 
@@ -1763,10 +1707,7 @@ homa fulmofajro.
 
 En ĉi tiu afero pri la reĝa interligiĝo, li intencis tuj ataki kaj fari finon. Jam klare metinte sian vidpunkton antaŭ Betty, li decidis ĝin meti nun kun egala klareco antaŭ la princon. Estas ja malsaĝe prokrasti la aferon. Ju pli frue ĉiuj koncernatoj komprenos kiel statas la afero, des pli frue ĝi estos aranĝita.
 
-Ke sian sciigon Betty ne akceptis kun ĝojo, tio lin ne malfeliĉigis. Li ne havis bonan opinion pri la virina menso. Junu-58
-
-
-linoj plenigas la kapon per sensencaĵo el romanoj kaj teatraĵoj. Prenu ekzemple Betty. Jen ŝi kontraŭstaras al homoj pli saĝaj ol ŝi, kiuj ŝin provizas per tute bona princo kiel edzo.
+Ke sian sciigon Betty ne akceptis kun ĝojo, tio lin ne malfeliĉigis. Li ne havis bonan opinion pri la virina menso. Junulinoj plenigas la kapon per sensencaĵo el romanoj kaj teatraĵoj. Prenu ekzemple Betty. Jen ŝi kontraŭstaras al homoj pli saĝaj ol ŝi, kiuj ŝin provizas per tute bona princo kiel edzo.
 
 Pro ia malsaĝa ideo pri romantiko, kompreneble. Li ne koleras. Li ne kulpigas ŝin, same kiel ˛irurgo ne kulpigas pacienton pri la posedo de netaŭga apendico. Li ne ofendiĝas. ŝia
 
@@ -1929,9 +1870,7 @@ Laŭgrade, Betty venis al la konkludo, ke la amo, en la plena senco de la vorto,
 
 ŝin ekkaptis.
 
-Estis nun nenia troigo kaj nenia nekompreneblo ĉe la poetoj. Ili jam ne loĝis en alia mondo, kie regas kurioze kom-
-
-pleksaj emocioj. Ili estis ŝiaj fratoj — ordinaraj viroj kun ordinaraj sentoj kaj stranga kapablo por ilin envortigi. ŝi sciis nun, ke estas eble malami la viron kiun vi amas, kaj ami la
+Estis nun nenia troigo kaj nenia nekompreneblo ĉe la poetoj. Ili jam ne loĝis en alia mondo, kie regas kurioze kompleksaj emocioj. Ili estis ŝiaj fratoj — ordinaraj viroj kun ordinaraj sentoj kaj stranga kapablo por ilin envortigi. ŝi sciis nun, ke estas eble malami la viron kiun vi amas, kaj ami la
 
 viron kiun vi malamas; dolore sopiri al la vido de viro, eĉ dum vi forkuras de li.
 
@@ -2090,9 +2029,7 @@ Vi perlaboros la medalon de la vivsavintoj.”
 
 IX: Betty trovas laboron
 
-Ni iru al alia kupeo, kie ni povos paroli,” proponis la junulino nomata Della, post kiam ĉiu obstaklo estis ven-
-
-kita kaj ili jam trabatis al si vojon al la vagonaro. ”Panjo amas legi dum vojaĝo, kaj la maljunulo bezonos fumi la pipon por
+Ni iru al alia kupeo, kie ni povos paroli,” proponis la junulino nomata Della, post kiam ĉiu obstaklo estis venkita kaj ili jam trabatis al si vojon al la vagonaro. ”Panjo amas legi dum vojaĝo, kaj la maljunulo bezonos fumi la pipon por
 
 kvietigi siajn nervojn.”
 
@@ -2100,9 +2037,7 @@ Ili paŝis laŭ la koridoro ĝis ili trovis malplenan kupeon.
 
 Della deprenis la grandon ĉapelon, aranĝis la harojn antaŭ la spegulo, kaj sidiĝis kun kontenta spirĝemo.
 
-”Dank’al Dio,” ŝi diris, dum la vagonaro rapidigis sian kuron. ”Parizon mi ne volas vidi plu antaŭ ol bataliono de pro-
-
-fesoroj estos min amikigintaj kun la lingvo. Kiel strange estas.
+”Dank’al Dio,” ŝi diris, dum la vagonaro rapidigis sian kuron. ”Parizon mi ne volas vidi plu antaŭ ol bataliono de profesoroj estos min amikigintaj kun la lingvo. Kiel strange estas.
 
 Estis tempo kiam mi ĉiam diris, ke mi freneze deziras iri al
 
@@ -2165,9 +2100,7 @@ diras, ke mi ne ĝojas, ke mi elliberiĝis el la laboro ĉe la oficejo, sed krom
 
 ”Estas ĉiam io, laŭŝajne,” diris Betty.
 
-”Estas. Sed ĉi tiu afero estas plej malbona. Antaŭ ol mi eksciis, ke oni postlasis al paĉjo tiom da mono, mi ĵus fianĉini-
-
-ĝis.”
+”Estas. Sed ĉi tiu afero estas plej malbona. Antaŭ ol mi eksciis, ke oni postlasis al paĉjo tiom da mono, mi ĵus fianĉiniĝis.”
 
 ŝi ekĝemis.
 
@@ -2299,13 +2232,9 @@ La cetera parto de la vojaĝo pasis por Betty tre rapide.
 
 Granda ŝarĝo deruliĝis de ŝia koro. Nun kiam ĉio estas aranĝita, ŝi vidis kiel terura efektive estis la malklara estonteco, kaj kiel senprudenta estis ŝia senpripensa forkuro al la nekonata. ŝi sentis sin nun pli sekura.
 
-Gesinjoroj Morrison jam antaŭmendis ĉambrojn ĉe la hotelo Cecil. Della, kies grandegan energion ne elĉerpis la laci-ga vojaĝo de Parizo, forkondukis Betty, tuj post la manĝo, al teatro, kaj ĉe la reveno, ŝi sidis sur ŝia lito, parolante, ĝis la respondoj de Betty fariĝis dormemaj kaj malklaraj. Tiam, severe malpermesinte al ŝi eĉ pensi pri leviĝo antaŭ la lunĉho-
+Gesinjoroj Morrison jam antaŭmendis ĉambrojn ĉe la hotelo Cecil. Della, kies grandegan energion ne elĉerpis la laci-ga vojaĝo de Parizo, forkondukis Betty, tuj post la manĝo, al teatro, kaj ĉe la reveno, ŝi sidis sur ŝia lito, parolante, ĝis la respondoj de Betty fariĝis dormemaj kaj malklaraj. Tiam, severe malpermesinte al ŝi eĉ pensi pri leviĝo antaŭ la lunĉhoro, ŝi iris al la propra ĉambro.
 
-ro, ŝi iris al la propra ĉambro.
-
-Estis jam malfrue en la sekvanta mateno kiam Betty malsupreniris. Kiam ŝi demandis pri gesinjoroj Morrison, oni do-
-
-nis al ŝi letereton de Della, kiu ŝin sciigis, ke ili foriris viziti Westminster Abbey, sed revenos je la unua por la lunĉo.
+Estis jam malfrue en la sekvanta mateno kiam Betty malsupreniris. Kiam ŝi demandis pri gesinjoroj Morrison, oni donis al ŝi letereton de Della, kiu ŝin sciigis, ke ili foriris viziti Westminster Abbey, sed revenos je la unua por la lunĉo.
 
 Kun unu horo je sia dispono, Betty promenis ĝis la Strand.
 
@@ -2372,22 +2301,15 @@ ke…”
 
 ”Efektive?”
 
-La blondaj brovoj de lord Arthur leviĝis milimetron. Kvankam li mem alkroĉis sin al la familio Morrison kun la persis-
+La blondaj brovoj de lord Arthur leviĝis milimetron. Kvankam li mem alkroĉis sin al la familio Morrison kun la persistemo de hirudo, kaj jam de kelka tempo pripensis la ideon
 
-temo de hirudo, kaj jam de kelka tempo pripensis la ideon
-
-fari al Della la saman gravegan peton, kiun Betty malakceptis ĉe ilia lasta renkontiĝo, tamen lia kasta antipatio restis neŝanĝita. Estus estinte ideale, se li povus havi ilian monon sen ilia kunuleco; sed en ĉi tiu neperfekta mondo nur malofte oni povas havigi la siropon sen la pilolo: li do filozofie tole-77
-
-
-ris ilian kunulecon kiel bedaŭrindan necesan. Sed ke Betty,
+fari al Della la saman gravegan peton, kiun Betty malakceptis ĉe ilia lasta renkontiĝo, tamen lia kasta antipatio restis neŝanĝita. Estus estinte ideale, se li povus havi ilian monon sen ilia kunuleco; sed en ĉi tiu neperfekta mondo nur malofte oni povas havigi la siropon sen la pilolo: li do filozofie toleris ilian kunulecon kiel bedaŭrindan necesan. Sed ke Betty,
 
 devigate de neniu tia neceso, vojaĝas kun ili, tio lin mirigis.
 
 Lord Arthur Hayling estis, en sia stranga maniero, aferema
 
-viro, kaj li do neniam estus permesinta, ke sentimento miksiĝu kun aferoj. Li intencis edziĝi kun mono: nenio povus de-
-
-klini lin de tiu decido: sed li estus bonveniginta okazon edziĝi kun virino, kiu lin allogis alie ol per sia mono; kaj jen kial la malakcepto de Betty lin malfeliĉigis. Aferoj kaj sentimento
+viro, kaj li do neniam estus permesinta, ke sentimento miksiĝu kun aferoj. Li intencis edziĝi kun mono: nenio povus deklini lin de tiu decido: sed li estus bonveniginta okazon edziĝi kun virino, kiu lin allogis alie ol per sia mono; kaj jen kial la malakcepto de Betty lin malfeliĉigis. Aferoj kaj sentimento
 
 estus admirinde kuniĝintaj, se li edziĝus kun ŝi. ĉar Betty vekis en lia lorda moŝto pli sinceran emocion ol li spertis iam antaŭe. Li admiris ŝin kiel virinon apenaŭ ne malpli ol kiel
 
@@ -2403,9 +2325,7 @@ lia voĉo.
 
 Li karesis la lipharojn, kaj Betty ruĝiĝis. Li kapablis diri per unu kareso pli ol alia viro estus dirinta en du-minuta parolado.
 
-Lia sinteno sukcesis liberigi Betty de la timemo, kiun ŝi eksentis. ŝi atendis kun ia sovaĝa plezuro la efikon de la bom-
-
-bo kiun ŝi estis tuj eksplodigonta sub la nazo de lia lorda moŝto. Estos interese vidi kian efikon ĝi havos sur lian grandsin-joran serenecon.
+Lia sinteno sukcesis liberigi Betty de la timemo, kiun ŝi eksentis. ŝi atendis kun ia sovaĝa plezuro la efikon de la bombo kiun ŝi estis tuj eksplodigonta sub la nazo de lia lorda moŝto. Estos interese vidi kian efikon ĝi havos sur lian grandsin-joran serenecon.
 
 ”Kiam mi diras, ke mi vojaĝas kun la familio Morrison,” ŝi
 
@@ -2576,9 +2496,7 @@ Londono estis ankoraŭ nekonata urbo, kaj ŝi kaj la patrino
 
 ekiris ĝin esplori kun tiu severa elfaremo, kiu estas la propraĵo de certa tipo de amerikana vizitanto. La gvidlibron en la ma-no, ili ĵetis sin sur unu lokon post la alia, avide manĝante per la rigardo la turon kaj ponton de Londono, la katedralon de
 
-Sankta Paŭlo, la bestoĝardenon, la kristalan palacon, la ĝardenojn ĉe Kew, kaj la ceterajn vidindaĵojn, po du aŭ tri ĉiu-
-
-tage. ĉe ĉi tiuj ekskursoj ili ĝenerale kunprenis Betty, sed sinjoro Morrison decide rifuzis klerigi al si la menson. Li estis malkaŝe kontraŭlondona. Li atentigis, kun iom de justeco, ke
+Sankta Paŭlo, la bestoĝardenon, la kristalan palacon, la ĝardenojn ĉe Kew, kaj la ceterajn vidindaĵojn, po du aŭ tri ĉiutage. ĉe ĉi tiuj ekskursoj ili ĝenerale kunprenis Betty, sed sinjoro Morrison decide rifuzis klerigi al si la menson. Li estis malkaŝe kontraŭlondona. Li atentigis, kun iom de justeco, ke
 
 Londono havis jam preskaŭ mil jarojn da tempo por fari el si
 
@@ -2595,9 +2513,7 @@ pasis, kaj ŝi turnis la okulojn al la senfina perspektivo de la venontaj jaroj,
 ĝojo por ĝlorigi. Tiun humoron Londono pliakrigis. Della, nepre intencante amuziĝi, ŝajnigis, ke ŝi trovas kuriozecon
 
 
-kie Betty trovis nur malpurecon; sed eĉ Della ne montris bedaŭron, kiam lord Arthur anoncis iun matenon, ke la ”loke-
-
-to” de sinjorino Morrison estas preta por la novaj luantoj, kaj oni decidis, ke ĉi tiuj iru al Hampshire en la sekvanta tago.
+kie Betty trovis nur malpurecon; sed eĉ Della ne montris bedaŭron, kiam lord Arthur anoncis iun matenon, ke la ”loketo” de sinjorino Morrison estas preta por la novaj luantoj, kaj oni decidis, ke ĉi tiuj iru al Hampshire en la sekvanta tago.
 
 Lord Arthur dum la tuta semajno kondutis kiel Galahad. Se
 
@@ -2693,9 +2609,7 @@ Scobell sur la kajo ĉe Mervo, sed pripensinte sian agadplanon, li konstatis, ke
 
 klara kaj certa; sed tie ĝi eble estus tute perdiĝinta, se sinjoro Scobell ne estus metinta neniajn limojn al la elspezoj de la
 
-ekskurso. Sed nemalhelpate de financaj obstakloj, Johano povis fari ampleksan esploron, kiu kondukis lin al Gare du Nord, kaj tie la vojo denove fariĝis klara. Inter la multego de dung-itoj pridemandataj de Johano kaj privata detektivo, kiu funk-
-
-ciis kiel interpretisto, kaj kiu unue iom emis priridi Johanon
+ekskurso. Sed nemalhelpate de financaj obstakloj, Johano povis fari ampleksan esploron, kiu kondukis lin al Gare du Nord, kaj tie la vojo denove fariĝis klara. Inter la multego de dung-itoj pridemandataj de Johano kaj privata detektivo, kiu funkciis kiel interpretisto, kaj kiu unue iom emis priridi Johanon
 
 — ĝis li estis senkuraĝigita de lia malmilda sinteno — estis la blubluza semaforisto, kiu antaŭe tiel ĝenis Della kaj ŝiajn gepatrojn. El li la detektivo, en la daŭro de interparolo kiu sonis al Johano kiel amara kverelo inter du gramofonoj kun difektitaj pingloj, elĉerpis la informon, ke la juna sinjorino foriris el Gare du Nord per la boatvagonaro al Calais en la akompano de amerikana familio el tri homoj, patro, patrino, kaj
 
@@ -2722,9 +2636,7 @@ portistoj ĉe la stacidomo de Charing Cross, kiujn li pridemandis, ne povis memo
 
 urbo de hazardaj renkontiĝoj, sed li ne havis feliĉon. Londono estas ankaŭ la urbo kie homoj povas loĝi en najbaraj domoj
 
-kaj neniam renkontiĝi. Sekve, kvankam Johano kaj Betty moviĝis dum preskaŭ semajno en la sama orbito, iliaj vojoj ne-
-
-niam kruciĝis. Johano manĝis iun vesperon ĉe Carlton. Betty jam lunĉis tie plu frue en la sama tago. Iun posttagmezon
+kaj neniam renkontiĝi. Sekve, kvankam Johano kaj Betty moviĝis dum preskaŭ semajno en la sama orbito, iliaj vojoj neniam kruciĝis. Johano manĝis iun vesperon ĉe Carlton. Betty jam lunĉis tie plu frue en la sama tago. Iun posttagmezon
 
 Betty kaj ŝia grupo lunĉis ĉe Ritz. Tiun vesperon Johano manĝis ĉe la najbara tablo.
 
@@ -2946,9 +2858,7 @@ Della ĵetis sur lin rapidan rigardon, kaj ekridis.
 
 ”Nu,” ŝi diris,”nun kiam vi tion mencias, mi kredas, ke ne.
 
-Diru, Johano, kiel li plaĉas al vi?” ŝi movis la kapon en la direkto de la lago, kie lia lorda moŝto, manipulante la nesuspektatan stangon, malrapide veturigis la prameton sur la ak-
-
-vo. ”Li ne plaĉas al mi.” ŝi daŭrigis, ne atendinte respondon.
+Diru, Johano, kiel li plaĉas al vi?” ŝi movis la kapon en la direkto de la lago, kie lia lorda moŝto, manipulante la nesuspektatan stangon, malrapide veturigis la prameton sur la akvo. ”Li ne plaĉas al mi.” ŝi daŭrigis, ne atendinte respondon.
 
 ”Kaj li ne plaĉas ankaŭ al la maljunulo. Lia lorda moŝto similas al ĉi tiu loko. i min frostigas. ĉu ankaŭ sur vin la loko tiel efikas? De kiam mi venis ĉi tien, mi sentas kvazaŭ mi estas ia speco de vermo. Paĉjo diras, ke la loko igas lin senti kvazaŭ li promenas sur Broadway meze de Aprilo, surhavante pajlan
 
@@ -3085,16 +2995,11 @@ vundis lin. Lian koron ŝi ne estus pli ŝirinta, eĉ se ŝi eligus krion de kor
 
 ŝi daŭrigis rapide, spasme.
 
-”Mi ĉion scias. Mia duonpatro min sciigis. Li diris — li diris, ke vi estas lia” — ŝi eksufokiĝis — ”lia dungito; ke li pagas vin, por ke vi restu tie por reklami la Kazinon. Kaj li venigis min kaj intencis ordoni al vi edziĝi kun mi... Ho, estas ja abo-100
-
-
-meninde. Ke estis vi! Vi, kiu estis — vi ne povas kompreni, kio vi estis por mi — de kiam ni renkontiĝis. Vi ne povus kompreni. Mi ne povas diri al vi ... Ia apogilo ... Io … io kio … mi ne povas klarigi. Sed helpis al mi, nur pensi pri vi. Estis egale al mi, ĉu mi iam denove vidos vin. Mi ne atendis vidi vin denove. Nur povi pensi pri vi... Jen kio helpis... Vi estis io, al kio mi povis fidi. Io forta … solida.” ŝi ridis amare. ”Mi supozas, ke mi faris el vi heroon. Knabinoj estas ja malsaĝaj. Sed helpis al mi senti, ke vivas almenaŭ unu viro kiu … kiu ŝatas honoron
+”Mi ĉion scias. Mia duonpatro min sciigis. Li diris — li diris, ke vi estas lia” — ŝi eksufokiĝis — ”lia dungito; ke li pagas vin, por ke vi restu tie por reklami la Kazinon. Kaj li venigis min kaj intencis ordoni al vi edziĝi kun mi... Ho, estas ja abomeninde. Ke estis vi! Vi, kiu estis — vi ne povas kompreni, kio vi estis por mi — de kiam ni renkontiĝis. Vi ne povus kompreni. Mi ne povas diri al vi ... Ia apogilo ... Io … io kio … mi ne povas klarigi. Sed helpis al mi, nur pensi pri vi. Estis egale al mi, ĉu mi iam denove vidos vin. Mi ne atendis vidi vin denove. Nur povi pensi pri vi... Jen kio helpis... Vi estis io, al kio mi povis fidi. Io forta … solida.” ŝi ridis amare. ”Mi supozas, ke mi faris el vi heroon. Knabinoj estas ja malsaĝaj. Sed helpis al mi senti, ke vivas almenaŭ unu viro kiu … kiu ŝatas honoron
 
 pli ol monon.”
 
-ŝi eksilentis. Johano staris senmove, rigardante en la ombrojn. La unuan fojon en sia facilanima vivo, li ekkonis hon-
-
-ton. Eĉ nun li ne plene komprenis la tutan signifon de ŝiaj
+ŝi eksilentis. Johano staris senmove, rigardante en la ombrojn. La unuan fojon en sia facilanima vivo, li ekkonis honton. Eĉ nun li ne plene komprenis la tutan signifon de ŝiaj
 
 vortoj. La vualo ekfalis de liaj okuloj, sed li ankoraŭ vidis nur malklare.
 
@@ -3143,9 +3048,7 @@ returne,” diris sinjoro Morrison. ”La sonorilo por la vestiĝo ankoraŭ ne s
 
 ”Mi vidis fraŭlinon Brown eniri la domon antaŭ momento,” diris sinjoro Morrison. ”ŝi ja rapidis. Kia bela vespero!”
 
-La luno jam leviĝis super la arboj trans la lago, kaj la ĝardeno malsupre pli kaj pli distingiĝis. La supro de la lago fari-
-
-ĝis senbrile arĝenta. Por tiu sceno konvenis silento kaj medito, kaj Johano ekmalamis la amikiĝeman vireton, kiu alkro-
+La luno jam leviĝis super la arboj trans la lago, kaj la ĝardeno malsupre pli kaj pli distingiĝis. La supro de la lago fariĝis senbrile arĝenta. Por tiu sceno konvenis silento kaj medito, kaj Johano ekmalamis la amikiĝeman vireton, kiu alkro-
 
 ĉiĝis al li kaj babilis. Li volis pensi. Li volis alĝustigi sian menso al tiu nova vidpunkto pri si, kiun donis al li la vortoj de Betty.
 
@@ -3192,9 +3095,7 @@ hodiaŭ nokte? Se li povos atingi Londonon frue matene, li
 
 povos trafi la tagmezan ŝipon ĉe Dover.
 
-Li forĵetis la cigaron kaj reeniris la domon por trovi horaron. Jes, estas malrapida vagonaro kiu demetos lin en Londo-
-
-no nelonge post noktomezo. Li supreniris al sia ĉambro, ŝanĝis la vestojn, kaj plenigis la valizon. Poste, singarde malsu-prenirinte laŭ la malantaŭa ŝtuparo, li ŝteliĝis tra la servistejo el la domo, kaj komencis sian kvinmejlan marŝadon al la stacidomo.
+Li forĵetis la cigaron kaj reeniris la domon por trovi horaron. Jes, estas malrapida vagonaro kiu demetos lin en Londono nelonge post noktomezo. Li supreniris al sia ĉambro, ŝanĝis la vestojn, kaj plenigis la valizon. Poste, singarde malsu-prenirinte laŭ la malantaŭa ŝtuparo, li ŝteliĝis tra la servistejo el la domo, kaj komencis sian kvinmejlan marŝadon al la stacidomo.
 
 
 XV: Ultimato de la trono
@@ -3342,9 +3243,7 @@ Johano fikse rigardis al li. Malrapide li ekkomprenis.
 
 Johano tranĉis liajn klarigon per subita akra krio. Blindiga
 
-lumo de kompreno disradiis en lia menso. Estis kvazaŭ li palpas al si vojon en malluma kaverno kaj subite falpuŝiĝas ne-
-
-atendite en brilan sunlumon. Li nun ĉion komprenis. ĉiu vorto kiun Betty parolis, ĉiu ŝia gesto, fariĝis mirinde klara. Li vidis nun, kial ŝi retiriĝis de li, kial ŝiaj okuloj enhavis tiun rigardon. Li ne kuraĝis demandi al si, kion ŝi sendube pensas pri li, pri la viro kiun la Kazino de sinjoro Scobell pagas por ke li edziĝu kun ŝi, pri la dungito, kiu perlaboras sian salajron, parolante la vortojn de amo.
+lumo de kompreno disradiis en lia menso. Estis kvazaŭ li palpas al si vojon en malluma kaverno kaj subite falpuŝiĝas neatendite en brilan sunlumon. Li nun ĉion komprenis. ĉiu vorto kiun Betty parolis, ĉiu ŝia gesto, fariĝis mirinde klara. Li vidis nun, kial ŝi retiriĝis de li, kial ŝiaj okuloj enhavis tiun rigardon. Li ne kuraĝis demandi al si, kion ŝi sendube pensas pri li, pri la viro kiun la Kazino de sinjoro Scobell pagas por ke li edziĝu kun ŝi, pri la dungito, kiu perlaboras sian salajron, parolante la vortojn de amo.
 
 Sento de vomemo lin atakis. Li ŝanceliĝis sur siaj piedoj.
 
@@ -3416,9 +3315,7 @@ Johano flegme renkontis lian mirigitan rigardon.
 
 ĝi estas skribita. in donis la respubliko. La respubliko estas finita. Se vi volas havi Kazinon en Mervo, nur unu viro povas doni al vi la permeson, kaj tiu estas mi. La agoj de la respubliko ne ligas min. Ek de mia alveno vi vetludis sen koncesio sur ĉi tiu insulo, kaj nun tio devos ĉesiĝi. ĉu vi komprenas?”
 
-”Sed, princo, parolu saĝe.” La voĉo de sinjoro Scobell estis preskaŭ plorema. ”Estas vi, kiu ne komprenas. Pro la no-
-
-mo de la ĉielo, revenu sur la teron kaj parolu saĝe. ĉu vi supozas, ke la ĉitieaj homoj tion toleros? Tute ne. Ne por minu-to. Atentu. Mi ne riproĉas al vi. Mi scias, ke vi ne komprenas, kion vi diras. Sed ĉion tion vi devas preterlasi. Vi devas ne enpreni al vi en la kapon tiajn ideojn. Zorgu vian taskon, kaj ne miksu vin en alian. ĉu vi scias, kiom longe vi restus princo de ĉi tiu loko, se vi ekpetolus kun mia Kazino? uste sufiĉe
+”Sed, princo, parolu saĝe.” La voĉo de sinjoro Scobell estis preskaŭ plorema. ”Estas vi, kiu ne komprenas. Pro la nomo de la ĉielo, revenu sur la teron kaj parolu saĝe. ĉu vi supozas, ke la ĉitieaj homoj tion toleros? Tute ne. Ne por minu-to. Atentu. Mi ne riproĉas al vi. Mi scias, ke vi ne komprenas, kion vi diras. Sed ĉion tion vi devas preterlasi. Vi devas ne enpreni al vi en la kapon tiajn ideojn. Zorgu vian taskon, kaj ne miksu vin en alian. ĉu vi scias, kiom longe vi restus princo de ĉi tiu loko, se vi ekpetolus kun mia Kazino? uste sufiĉe
 
 
 longe por lasi vin plenigi la valizon. Kaj post tio, ne plu estos princo. Zorgu vian taskon, kaj mi zorgos mian. Vi estas ja
@@ -3663,9 +3560,7 @@ cigaredon, kiam li ekkonsciiĝis pri viro, kiu kaŭras kun la dorso turnita al l
 
 La scio de Johano pri la franca lingvo ne estis profunda, sed ĉi tion li povis kompreni, kaj li ĉagreniĝis.
 
-Dum li rigardis, la viro, kaŭrante sur la kalkanoj, klinis sin antaŭen por plibeligi unu el la literoj. Se li estus intence preninta tiun pozon, li ne povus meti sin en pli oportunan po-
-
-zicion.
+Dum li rigardis, la viro, kaŭrante sur la kalkanoj, klinis sin antaŭen por plibeligi unu el la literoj. Se li estus intence preninta tiun pozon, li ne povus meti sin en pli oportunan pozicion.
 
 Johano estis futbala lundanto antaŭ ol li fariĝis princo. La
 
@@ -3776,10 +3671,7 @@ Ekster la fenestro de la ĉambro, kiu donis vidon sur placon,
 
 estis malgranda balkono kun balustrado el ŝtono. Kiam Johano montris sin, kolera muĝado leviĝis de la popolaĉo.
 
-Johano paŝis sur la balkonon, kaj staris, apogante la brakojn sur la balustradon, kaj rigardante al la amaso. La muĝa-
-
-
-do ripetiĝis, kaj de la malantaŭo de la popolamaso venis la
+Johano paŝis sur la balkonon, kaj staris, apogante la brakojn sur la balustradon, kaj rigardante al la amaso. La muĝado ripetiĝis, kaj de la malantaŭo de la popolamaso venis la
 
 akra pafo de fusilo, kaj kuglo, la unua kaj la lasta de la milito, forŝiris pecon de la kolumo de lia jako, kaj batiĝis al la muro.
 
@@ -3961,9 +3853,7 @@ estus ĵus deirinta de tramo, evitinte la konduktoron kaj ne
 
 paginte la veturprezon. Li profunde konsciis, ke li estas en
 
-treege malglora situacio. Li estis ŝtelrompisto sen la kompen-sa eksciteco, kiu supozeble kuraĝigas domrabiston post sukcesa sed danĝeroplena entrepreno. Nenian danĝeron li bezo-
-
-nis eviti. La vivon lin ne riskis, kiel farus heroo de la roman-tikeco. Se oni malkovrus lin, li estus malvarme elĵetita. Tian situacion nenio povus romantikigi.
+treege malglora situacio. Li estis ŝtelrompisto sen la kompen-sa eksciteco, kiu supozeble kuraĝigas domrabiston post sukcesa sed danĝeroplena entrepreno. Nenian danĝeron li bezonis eviti. La vivon lin ne riskis, kiel farus heroo de la roman-tikeco. Se oni malkovrus lin, li estus malvarme elĵetita. Tian situacion nenio povus romantikigi.
 
 Li viŝis al si la frunto per poŝtuko. Li estis ege malfeliĉa.
 
@@ -3977,9 +3867,7 @@ povis vidi la lagon, kaj aŭdi la sonojn de aristokrata festado sur la teraso ma
 
 komenciĝis. La teraso, punktita de someraj robaj, prezentis
 
-gajan kaj viglan aspekton. Ankaŭ sinjorino Morrison, sidante meze de la kunvenintaro, prezentis gajnan kaj viglan as-
-
-pekton, sed Johano, ŝin observante, dubis pri la sincereco de ŝia gajeco. ŝajnis al li, ke ŝi nun trapasas tian provon, kian ŝi neniam antaŭe spertis. Li deziris, ke li estu pli proksime, por aŭdi la konversacion. Al alrigardanto de fenestro sur la dua
+gajan kaj viglan aspekton. Ankaŭ sinjorino Morrison, sidante meze de la kunvenintaro, prezentis gajnan kaj viglan aspekton, sed Johano, ŝin observante, dubis pri la sincereco de ŝia gajeco. ŝajnis al li, ke ŝi nun trapasas tian provon, kian ŝi neniam antaŭe spertis. Li deziris, ke li estu pli proksime, por aŭdi la konversacion. Al alrigardanto de fenestro sur la dua
 
 
 etaĝo, ĉio ŝajne iris bone kaj glate; sed duaetaĝaj impresoj pri
@@ -4021,9 +3909,7 @@ kaj ili rigardas al vi kvazaŭ vi estas io kondamnita laŭ la leĝoj pri malpura
 
 survoje al la salono por lasi mian poŝtukon sur la fortepiano.
 
-Post ĉirkaŭ kvin minutoj, kiam mi estos tro okupata por foriri de la tablo, mi demandos al Betty, ĉu ŝi bonvolos supre-
-
-niri por…”
+Post ĉirkaŭ kvin minutoj, kiam mi estos tro okupata por foriri de la tablo, mi demandos al Betty, ĉu ŝi bonvolos supreniri por…”
 
 ”Della, vi estas juvelo. ĉu mi ne povas fari ion por vi?”
 
@@ -4218,9 +4104,7 @@ Li haltis.
 
 vidi, sed mi ne vidis. La penso neniam ekvenis al mi en la
 
-kapon. Kiam mi postsekvis vin de Mervo, mi tute ne sciis, kio estas al vi. Poste, vi sciigis min, kaj mi vidis. Mi neniam an-taŭe rigardis mian pozicion laŭ tiu vidpunkto. Sed mi komprenis, ke vi pravas, kaj ke mi ne povos vidi vin denove an-
-
-taŭ ol mi estos min ĝustiginta. Mi estus devinta resti por diri al vi, kion mi intencas fari, sed mi ne kuraĝis rigardi al vi rekte en la vizaĝon antaŭ ol mi estos ĉion ordiginta. Mi iris rekte reen al Mervo, kaj mi vidis vian duonpatron, kaj li diris al mi
+kapon. Kiam mi postsekvis vin de Mervo, mi tute ne sciis, kio estas al vi. Poste, vi sciigis min, kaj mi vidis. Mi neniam an-taŭe rigardis mian pozicion laŭ tiu vidpunkto. Sed mi komprenis, ke vi pravas, kaj ke mi ne povos vidi vin denove antaŭ ol mi estos min ĝustiginta. Mi estus devinta resti por diri al vi, kion mi intencas fari, sed mi ne kuraĝis rigardi al vi rekte en la vizaĝon antaŭ ol mi estos ĉion ordiginta. Mi iris rekte reen al Mervo, kaj mi vidis vian duonpatron, kaj li diris al mi
 
 … kion li antaŭe diris al vi... Kaj tiam mi fermis la Kazinon.”
 
@@ -4245,9 +4129,7 @@ la viron kiun ŝi amas.
 
 ”Mi volas vin,” ŝi diris simple.
 
-Kaj dum ŝi parolis, duonforgesita parolo de Elsa Kieth fulme revenis al ŝi en la memoron. Jes, Elsa pravis. Estas ja kva-zaŭ oni revenas en vintra vespero kaj trovas la domon lumi-
-
-gita, kaj scias, ke oni jam atingis la hejmon.
+Kaj dum ŝi parolis, duonforgesita parolo de Elsa Kieth fulme revenis al ŝi en la memoron. Jes, Elsa pravis. Estas ja kva-zaŭ oni revenas en vintra vespero kaj trovas la domon lumigita, kaj scias, ke oni jam atingis la hejmon.
 
 ŝi premis sin pli proksimen al liaj brakoj. Fortaj brakoj ili estis, ripoziga apogilo ĉe la vojaĝfino.
 
@@ -4262,9 +4144,7 @@ efikis rimarkeble sur la dignoplenajn gefestenantojn sur la
 
 teraso. Liaj freneza helpokrioj forigis la supozon, ke tiun pozicion li alprenis por sin amuzi, kaj sekve, la fenomeno okazigis konsiderindan miradon.
 
-Sed la gastoj de sinjorino Morrison rapide reakiris sian ekvilibron. La bonedukita brito havas du rimedojn por kontraŭ-
-
-stari neordinaran situacion, kaj se unu fiaskas, la alia ĉiam sukcesas. Lia unua ago, kiam li sin trovas antaŭ situacio kiu ŝajne fariĝos embarasa, estas ĝin ignori. Se ĝi ne estas igno-rebla, li simple foriras.
+Sed la gastoj de sinjorino Morrison rapide reakiris sian ekvilibron. La bonedukita brito havas du rimedojn por kontraŭstari neordinaran situacion, kaj se unu fiaskas, la alia ĉiam sukcesas. Lia unua ago, kiam li sin trovas antaŭ situacio kiu ŝajne fariĝos embarasa, estas ĝin ignori. Se ĝi ne estas igno-rebla, li simple foriras.
 
 La gastoj ĉe la ĝardena festeto alprenis la duan rimedon. La
 
@@ -4340,10 +4220,7 @@ nervojn de sinjoro Briggs kaj lia kolego.
 
 Ilia paraliziĝo ne daŭris longe.
 
-Koncerne la taktoplenan malaperon, la brita servisto staras en la sama rilato al la brita gasto kiel profesiulo staras al amatoro. Scivolemo devigis ilin resti kelkan tempon por observi la disvolviĝon de ĉi tiu multpromesa situacio. Sed ilia tuta edukado kaj la tradicio atentigis ilin, ke ili plibone estu for. ĉeservistoj — kaj en malpli granda mezuro, pro siaj rela-141
-
-
-tivaj juneco kaj sensperteco, ankaŭ lakeoj — ĉe tia krizo nek marŝas nek kuras. Ili forvelkas. Sinjoro Briggs kaj Henriko
+Koncerne la taktoplenan malaperon, la brita servisto staras en la sama rilato al la brita gasto kiel profesiulo staras al amatoro. Scivolemo devigis ilin resti kelkan tempon por observi la disvolviĝon de ĉi tiu multpromesa situacio. Sed ilia tuta edukado kaj la tradicio atentigis ilin, ke ili plibone estu for. ĉeservistoj — kaj en malpli granda mezuro, pro siaj relativaj juneco kaj sensperteco, ankaŭ lakeoj — ĉe tia krizo nek marŝas nek kuras. Ili forvelkas. Sinjoro Briggs kaj Henriko
 
 nun ekforvelkis. Silente, kun trankvila sereneco, ili forvelkis en la direkto de la ŝtuparo.
 
@@ -4373,9 +4250,7 @@ senpolvigi liajn vestojn, li staris, rigide rekte, tirante la lipharojn.
 
 Estis unu el tiuj situacioj, al kiuj, je la unua vido, ŝajnas neeble aldoni pluan embarason. ĉi tion tamen Della sukcesis fari.
 
-Lia lorda moŝto en la unua momento ne rimarkis, ke ŝi ĉeestas, sed nun, ŝin ekvidante, li sin turnis abrupte, kaj pretigis sin por paroli. is alvenos ŝia patrino, ŝi reprezentis aŭ-
-
-toritaton, kaj li do intencis meti sian plendaĵon antaŭ ŝin. Liaj nervoj tamen estis tiel streĉitaj kaj lia menso tiel konfuzita, ke
+Lia lorda moŝto en la unua momento ne rimarkis, ke ŝi ĉeestas, sed nun, ŝin ekvidante, li sin turnis abrupte, kaj pretigis sin por paroli. is alvenos ŝia patrino, ŝi reprezentis aŭtoritaton, kaj li do intencis meti sian plendaĵon antaŭ ŝin. Liaj nervoj tamen estis tiel streĉitaj kaj lia menso tiel konfuzita, ke
 
 
 li hezitis momenton por ordigi siajn pensojn. Kaj en tiu momento Della pekis nepardoneble. ŝi ridis.
@@ -4454,9 +4329,7 @@ Sinjorino Morrison malfeliĉe balancis la kapon.
 
 ŝi haltis. Della jam ĵetis sin sur ŝian kolon kaj ŝin ekstaze premis al si.
 
-”Vi kara! Vi karulino!” ŝi kriis. ”Vi anĝelo!” Sinjoro Morrison jam komencis danci iaspecan dancon. Li turniĝis malrap-
-
-ide, klakante per la fingroj kaj eligante nenaturajn kriojn. Kaj Betty kaj Johano, lin singarde evitante, glitis nerimarkite el la ĉambro.
+”Vi kara! Vi karulino!” ŝi kriis. ”Vi anĝelo!” Sinjoro Morrison jam komencis danci iaspecan dancon. Li turniĝis malrapide, klakante per la fingroj kaj eligante nenaturajn kriojn. Kaj Betty kaj Johano, lin singarde evitante, glitis nerimarkite el la ĉambro.
 
 Aldone al sia kapablo taktoplene malaperi, kiam ŝajnas ke
 
@@ -4585,9 +4458,7 @@ vi. ĉi tiu loko plaĉas al mi. Mi sentas deziron resti ĉi tie por
 
 magazenojn, kaj ĉion tion. La ĉitieaj homoj ne estas entreprenemaj.”
 
-Enirinte, Johano vidis, ke la financisto sidas antaŭ la restaĵoj de malfrua matenmanĝo, kaj ankoraŭ ridetas, kaj evi-
-
-dente intencas forgesi pri pasintaĵoj.
+Enirinte, Johano vidis, ke la financisto sidas antaŭ la restaĵoj de malfrua matenmanĝo, kaj ankoraŭ ridetas, kaj evidente intencas forgesi pri pasintaĵoj.
 
 ”Unue,” li komencis, ”pri vi kaj Betty. Parolu malkaŝe. Mi
 
@@ -4642,9 +4513,7 @@ Sinjoro Scobell sin klinis antaŭen.
 
 mian vartistinon, ĉar ŝi rakontis al mi tiun historion.”
 
-”Nu, tiel estas kun mi. Vi scias, ke mi havas amason da interesoj en Ameriko? Nu, mi havas amason da uloj, kiuj obser-
-
-vas tiujn interesojn miaparte. Kion mi nun bezonas estas iu
+”Nu, tiel estas kun mi. Vi scias, ke mi havas amason da interesoj en Ameriko? Nu, mi havas amason da uloj, kiuj observas tiujn interesojn miaparte. Kion mi nun bezonas estas iu
 
 por observi tiujn ulojn. ĉu vi komprenas, kion mi celas? Mi
 
@@ -4690,9 +4559,7 @@ post la manĝo la novaj geedzoj foriris per aŭtomobilo, donacita de la duonpatr
 
 vojaĝon.
 
-Dum la veturigisto turnis la krankon de la aŭtomobilo, sinjoro Benjamin Scobell montris la solan signon de sentimen-
-
-to, kiun la historio enskribis en lian krediton.
+Dum la veturigisto turnis la krankon de la aŭtomobilo, sinjoro Benjamin Scobell montris la solan signon de sentimento, kiun la historio enskribis en lian krediton.
 
 Betty estis jam en la kupeo, kaj Johano, butonumante sian
 

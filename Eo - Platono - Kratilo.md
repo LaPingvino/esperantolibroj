@@ -681,9 +681,7 @@ videbla en la nomo.
 
 mem, escepte de kvar: e, u, o, kaj ō.2 Vi scias ke por la aliaj vokaloj,
 
-kaj la konsonantoj, ni aldonas ekstrajn literojn por formi iliajn nomojn. Sed se ni klare konservas la signifon, la nomo estas korekta. Ek-
-
-zemple, bēta. Vi vidas ke la aldonitaj e kaj t kaj a ne malhelpas tiun
+kaj la konsonantoj, ni aldonas ekstrajn literojn por formi iliajn nomojn. Sed se ni klare konservas la signifon, la nomo estas korekta. Ekzemple, bēta. Vi vidas ke la aldonitaj e kaj t kaj a ne malhelpas tiun
 
 1.
 
@@ -700,9 +698,7 @@ literon montri sian naturon per la tuta nomo decidita de la leĝfarinto. Li bone
 
 **394 ʀ: **Nu, ĉu ne estas same pri “reĝo”? Reĝo naskiĝas de reĝo, bo-na el bona, bela el bela, ktp., el ĉiu speco ido simila naskiĝas, krom se
 
-naskiĝas monstro, do ĝi havas la saman nomon. Povas esti ke la silaboj estas tre diversaj, tiel ke amatoro kredus ke ili estas tute malsimi-
-
-laj kvankam ili signifas la samon. Estas simile kiam ni uzas medikamentojn, la koloroj kaj odoroj povas multe varii kiam temas pri la
+naskiĝas monstro, do ĝi havas la saman nomon. Povas esti ke la silaboj estas tre diversaj, tiel ke amatoro kredus ke ili estas tute malsimilaj kvankam ili signifas la samon. Estas simile kiam ni uzas medikamentojn, la koloroj kaj odoroj povas multe varii kiam temas pri la
 
 sama substanco. Por la kuracisto, kiu konas ilian koncepton, ili estas
 
@@ -716,9 +712,7 @@ Kiel ni ĵus diris, Astianaks kaj Hektōr havas neniujn komunajn literojn escept
 
 estas komunaj al ili kaj Arĥepolis2? Sed ili signifas la samon. Kaj estas
 
-multaj aliaj nomoj kiuj nur signifas “reĝo”. Pluraj vortoj signifas “generalo”, ekzemple Agis, kaj Polemarĥos3, kaj Eupolemos. Kaj estas di-
-
-versaj kiuj signifas “kuracisto”: Iatroklēs kaj Akesimbrotos4. Kaj simile ni povas trovi multegajn aliajn kiuj distingiĝas per siaj silaboj kaj
+multaj aliaj nomoj kiuj nur signifas “reĝo”. Pluraj vortoj signifas “generalo”, ekzemple Agis, kaj Polemarĥos3, kaj Eupolemos. Kaj estas diversaj kiuj signifas “kuracisto”: Iatroklēs kaj Akesimbrotos4. Kaj simile ni povas trovi multegajn aliajn kiuj distingiĝas per siaj silaboj kaj
 
 literoj, sed indikas la samajn konceptojn. Ĉu vi samopinias?
 
@@ -783,9 +777,7 @@ pro sia persistado. Same la nomo Atreo estas korekta. Li murdis Krisipon kaj tre
 
 ruiniĝon de sia bonfamo. Tiu priskriba nomo estas iomete ŝanĝita kaj
 
-kaŝita, tiel ke la naturo de tiu homo ne estas klara al ĉiuj. Sed la signifo de Atreo estas sufiĉe klara al spertuloj pri nomoj. Kaj rilate al obs-
-
-tineco [ateires], sentimeco [atreston], kaj ruinigo [atēron] tiu nomo
+kaŝita, tiel ke la naturo de tiu homo ne estas klara al ĉiuj. Sed la signifo de Atreo estas sufiĉe klara al spertuloj pri nomoj. Kaj rilate al obstineco [ateires], sentimeco [atreston], kaj ruinigo [atēron] tiu nomo
 
 estas ĉiel korekta. Ankaŭ la nomo de Pelopso ŝajnas al mi ĝusta. Ĝi
 
@@ -822,9 +814,7 @@ malfacile observi tion. La nomo de Zeŭso simple estas kia frazo. Oni
 
 dividas ĝin, kaj unuj uzas unu parton, la aliaj uzas la alian parton —
 
-iuj nomas lin Zēna, aliaj nomas lin Dia. Kombinite, ili klarigas la naturon de la dio. Kiel ni diris, estas taŭge ke nomo kongruas al la sig-
-
-nifato. Por ni kaj ĉiuj aliaj neniu alia estas la kaŭzo de vivo pli ol la
+iuj nomas lin Zēna, aliaj nomas lin Dia. Kombinite, ili klarigas la naturon de la dio. Kiel ni diris, estas taŭge ke nomo kongruas al la signifato. Por ni kaj ĉiuj aliaj neniu alia estas la kaŭzo de vivo pli ol la
 
 estro kaj reĝo de ĉio. Do estas korekte ke ĉi tiu nomiĝas Dio, pro kiu
 
@@ -832,9 +822,7 @@ estro kaj reĝo de ĉio. Do estas korekte ke ĉi tiu nomiĝas Dio, pro kiu
 
 knabon sed lian puran [kaθaron] kaj senmakulan [akēraton] menson.2 Li estas laŭtradicie filo de Urano3, kies signifo “suprenrigardo”
 
-estas ankaŭ bele taŭga nomo, ĉar tiel, Hermogeno, laŭ la astronomiistoj oni akiras puran menson.4 Do la nomo estas ĝusta. Se mi me-
-
-morus la geneaologion laŭ Hesiodo mi parolus simile ankaŭ pri la
+estas ankaŭ bele taŭga nomo, ĉar tiel, Hermogeno, laŭ la astronomiistoj oni akiras puran menson.4 Do la nomo estas ĝusta. Se mi memorus la geneaologion laŭ Hesiodo mi parolus simile ankaŭ pri la
 
 antaŭaj generacioj, montrante ke iliaj nomoj estas ĝustaj, por provi
 
@@ -844,9 +832,7 @@ kie.
 
 **ʜʀɢɴ: **Nu, Sokrato, vi ŝajnas al mi subite orakoli ekstaze.
 
-**ʀ: **Tion mi ŝuldas, Hermogeno, al Eŭtifro el Prospaltio. Jam de ĉi-matene mi multe estas kun li aŭskultante lin. Ekstaze li ne nur plenigis miajn orelojn per la saĝodajmono sed ankaŭ kaptis mian mens-
-
-on. Mi kredas ke li instigas nin. Hodiaŭ li inspiru nin por fini la enketon pri nomoj. Sed morgaŭ, se vi akceptas, ni forsendos la inspiron
+**ʀ: **Tion mi ŝuldas, Hermogeno, al Eŭtifro el Prospaltio. Jam de ĉi-matene mi multe estas kun li aŭskultante lin. Ekstaze li ne nur plenigis miajn orelojn per la saĝodajmono sed ankaŭ kaptis mian menson. Mi kredas ke li instigas nin. Hodiaŭ li inspiru nin por fini la enketon pri nomoj. Sed morgaŭ, se vi akceptas, ni forsendos la inspiron
 
 kaj trovos personon kiu kapablas purigi nin de la ekstazo — aŭ pastr-
 
@@ -1140,9 +1126,7 @@ psuĥē [psiko].1
 
 **ʀ: **Pluraj ebloj ekzistas. Tre multaj, se oni permesas kelkajn ŝanĝetojn. Iuj diras ke sōma estas sēma de la psiko, kvazaŭ enterigita en la
 
-nuntempo. Kaj ĉar ĝi vidigas kion la psiko esprimas [sēmainēi], ĝi estas korekte nomata sēma.2 Tamen mi kredas ke la du Orfeoj donis ti-
-
-un nomon, ĉar ili supozis ke la psiko suferas punon kaj estas ĉirkaŭita kvazaŭ en karcero, gardate ĝis ĝi pagos siajn ŝuldojn. Tiu karcero
+nuntempo. Kaj ĉar ĝi vidigas kion la psiko esprimas [sēmainēi], ĝi estas korekte nomata sēma.2 Tamen mi kredas ke la du Orfeoj donis tiun nomon, ĉar ili supozis ke la psiko suferas punon kaj estas ĉirkaŭita kvazaŭ en karcero, gardate ĝis ĝi pagos siajn ŝuldojn. Tiu karcero
 
 estas la korpo. Kaj ne necesas sanĝi eĉ unu literon.
 
@@ -1348,9 +1332,7 @@ tiajn vortojn Hadeso scias diri. Laŭ tiu argumento, tiu dio estas plejkompetent
 
 li sendas tiom da bonaĵoj ankaŭ ĉi tien. Li havas multe pli tie, kaj pro
 
-tio li ricevis la nomon Riĉo [Plouton]. Li ne volas esti kun korpohavaj homoj, nur kun personoj kies psiko puriĝis el ĉiuj korpaj mal-
-
-bonoj kaj emocioj — ĉu tio ne indikas al vi ke li filozofie planas? Ĉar
+tio li ricevis la nomon Riĉo [Plouton]. Li ne volas esti kun korpohavaj homoj, nur kun personoj kies psiko puriĝis el ĉiuj korpaj malbonoj kaj emocioj — ĉu tio ne indikas al vi ke li filozofie planas? Ĉar
 
 tiel li povas teni ilin ĉenitaj per fervoro esti piaj. Sed dum ilin regas la
 
@@ -1382,9 +1364,7 @@ ame posedis ŝin. Eble la leĝfaristo astronomiante maskis la vorton
 
 Apolono, verŝajne pro sia manko de sperto pri la ĝusteco de nomoj.
 
-Ili ŝanĝas ĝin al Fersefone,3 kaj ĝi teruras ilin. Sed ĝi sciigas ke la diino estas saĝa [sofē]. Ĉar ĉio moviĝas [feromenas ], saĝeco [sofia] tu-
-
-ŝas kaj tuŝetas kaj kapablas akompani ĝin. La diino prave ankaŭ nomiĝas Ferepafa, aŭ io tia, pro sia saĝeco, kaj ĉar ŝi tuŝas la moviĝ-
+Ili ŝanĝas ĝin al Fersefone,3 kaj ĝi teruras ilin. Sed ĝi sciigas ke la diino estas saĝa [sofē]. Ĉar ĉio moviĝas [feromenas ], saĝeco [sofia] tuŝas kaj tuŝetas kaj kapablas akompani ĝin. La diino prave ankaŭ nomiĝas Ferepafa, aŭ io tia, pro sia saĝeco, kaj ĉar ŝi tuŝas la moviĝ-
 
 1.
 
@@ -1399,9 +1379,7 @@ Varianta formo de la nomo Persefonē = Persefona.
 f/ = mov- , port- ; sof/p = saĝ- .
 
 
-anton.1 — Tial Hadeso estas kun ŝi, ĉar ŝi estas saĝa kaj li estas saĝa. — Nuntempe oni aliigas ŝian nomon por belsonigi ĝin, oni opi-
-
-nias tion pli grava ol vereco, kaj nomas ŝin Ferrefatta. Kiel mi diris,
+anton.1 — Tial Hadeso estas kun ŝi, ĉar ŝi estas saĝa kaj li estas saĝa. — Nuntempe oni aliigas ŝian nomon por belsonigi ĝin, oni opinias tion pli grava ol vereco, kaj nomas ŝin Ferrefatta. Kiel mi diris,
 
 ankaŭ estas same pri la dio Apolono, kies nomon multaj personoj
 
@@ -1421,9 +1399,7 @@ muzikan kaj orakolan kaj kuracan kaj persagan karakterojn.
 
 **ʜʀɢɴ:** Diru, ĉar vi diras al mi ke tiu nomo estas vere miriga.
 
-**ʀ: **Pli ĝuste, harmonia, ĉar la dio estas muzikisto. Unue, la “purigoj”2 kaj purigaj oferoj en la kuracarto kaj la orakolarto kaj iliaj medikamentoj kaj la fumigoj uzataj de la orakoloj kaj la banoj kaj la asper-
-
-gadoj kiujn ili uzas, ĉiuj tiuj povas provizi puriĝon al la homoj korpe
+**ʀ: **Pli ĝuste, harmonia, ĉar la dio estas muzikisto. Unue, la “purigoj”2 kaj purigaj oferoj en la kuracarto kaj la orakolarto kaj iliaj medikamentoj kaj la fumigoj uzataj de la orakoloj kaj la banoj kaj la aspergadoj kiujn ili uzas, ĉiuj tiuj povas provizi puriĝon al la homoj korpe
 
 kaj psike, ĉu ne?
 
@@ -1450,9 +1426,7 @@ Ankaŭ varianto de la nomo Persefonē = Persefona. En iu epoko, eble tiu de Plat
 Medicina termino = fekigo, urinigo, vomigo, sangigo, kredataj “purigi” la internajn organojn per elfluigo de toksoj.
 
 
-anto) kaj “akoitis” (edzino)],1 la a ofte signifas “kune”, kaj tiel “kunvagado” [homou polesis] ĉirkaŭ la ĉielo — oni parolas pri la polo [po-
-
-lusoj/ĉieloj]2 — kaj pri la kantoharmonio. Oni nomas tion “kunsonado”, ĉar li kunmovas ĉion harmonie, laŭ la spertuloj pri muziko kaj
+anto) kaj “akoitis” (edzino)],1 la a ofte signifas “kune”, kaj tiel “kunvagado” [homou polesis] ĉirkaŭ la ĉielo — oni parolas pri la polo [polusoj/ĉieloj]2 — kaj pri la kantoharmonio. Oni nomas tion “kunsonado”, ĉar li kunmovas ĉion harmonie, laŭ la spertuloj pri muziko kaj
 
 astronomio. Ĉi tiu dio estras la harmonion, “kunmovas” [homopolōn]
 
@@ -1606,9 +1580,7 @@ kion ili supozis pli bela.
 
 **ʜʀɢɴ: **Mi demandas.
 
-**ʀ: **Nu, se vi akceptas, li estas Areso [Ares] ĉar li estas maskla [ar-rēs] kaj vireca [andreios]. Aŭ li nomiĝis ĉar li estas rigida kaj malŝanĝiĝema, do arrotos kio signifas “malŝanĝiĝema”, do Areso ĉiel taŭ-
-
-gas por militdio.
+**ʀ: **Nu, se vi akceptas, li estas Areso [Ares] ĉar li estas maskla [ar-rēs] kaj vireca [andreios]. Aŭ li nomiĝis ĉar li estas rigida kaj malŝanĝiĝema, do arrotos kio signifas “malŝanĝiĝema”, do Areso ĉiel taŭgas por militdio.
 
 **ʜʀɢɴ:** Certe.
 
@@ -1850,9 +1822,7 @@ Vidu la diskuton en 394.
 
 nuntempaj saĝuloj, serĉas por trovi informon pri estaĵoj kaj pro sia
 
-propra tro multa mensturniĝo ili konkludas ke tiuj objektoj mem ĉirkaŭiras. Ili ne rimarkas ke la kaŭzo estas ilia propra interna kapturn-
-
-iĝo, sed decidas ke la aferoj faras tion laŭnature, ke nenio estas senmova aŭ plene stabila, ke ĉio fluas kaj moviĝas kaj estas plena de ĉia
+propra tro multa mensturniĝo ili konkludas ke tiuj objektoj mem ĉirkaŭiras. Ili ne rimarkas ke la kaŭzo estas ilia propra interna kapturniĝo, sed decidas ke la aferoj faras tion laŭnature, ke nenio estas senmova aŭ plene stabila, ke ĉio fluas kaj moviĝas kaj estas plena de ĉia
 
 movo kaj konstanta ŝanĝiĝado. Mi diras tion pripensinte ĉiujn vortojn ĝis nun pritraktitajn.
 
@@ -1884,9 +1854,7 @@ de tiu vorto ne estis noēsis, oni diris duoblan e: noeesis.
 
 **412** Prudento [sofrosunē] estas savo [sōtēria] de la sagaco [fronēsis] kiun ni ĵus ekzamenis.
 
-Scio [epistēmē] signifas ke valora menso sekvas [hepomenēs] la moviĝon de objektoj, kaj nek postlasiĝas nek antaŭiras. Do necesas en-
-
-meti e kaj diri hepeistēmē.
+Scio [epistēmē] signifas ke valora menso sekvas [hepomenēs] la moviĝon de objektoj, kaj nek postlasiĝas nek antaŭiras. Do necesas enmeti e kaj diri hepeistēmē.
 
 Intelekto [sunesis] ŝajnas simile esti ia kolektaĵo, kaj esprimas kuniri
 
@@ -1905,9 +1873,7 @@ vorton por la senco “rapide ataki”. Saĝo [sofia] signifas moviĝotuŝon
 
 Bona [agaθos] estas nomo aplikata al ĉio kiu pro sia naturo estas admirinda. Ĉar ekzistaĵoj moviĝas — kelkaj estas rapidaj, kelkaj estas
 
-malrapidaj — tiu vorto ne aplikiĝas al ĉiuj rapidaĵoj, nur al la admirindaj. Al la admirinda rapido [θoou agastō] atribuiĝas la vorto “la bo-
-
-no”.
+malrapidaj — tiu vorto ne aplikiĝas al ĉiuj rapidaĵoj, nur al la admirindaj. Al la admirinda rapido [θoou agastō] atribuiĝas la vorto “la bono”.
 
 Justeco [dikaiosunē] havas sian nomon pro konscio pri kio estas justa
 
@@ -1927,9 +1893,7 @@ estras ĉion alian kiam ĝi trairas. Ĉi tiu vorto prave nomiĝas dikaios,
 
 la k aldoniĝis por facila prononco.
 
-**413** Ĝis tio estas ĝenerala interkonsento rilate al kion ni ĵus diris pri justo. Sed mi, Hermogeno, ĉar mi estas obstina pri ĝi, informiĝis, sekrete, ke la Justo kaj la Kaŭzo estas unusama afero — tio per kio io ek-
-
-ekzistas estas kaŭzo — kaj pro tio estas ĝuste nomi ĝin Dia, laŭ ies
+**413** Ĝis tio estas ĝenerala interkonsento rilate al kion ni ĵus diris pri justo. Sed mi, Hermogeno, ĉar mi estas obstina pri ĝi, informiĝis, sekrete, ke la Justo kaj la Kaŭzo estas unusama afero — tio per kio io ekekzistas estas kaŭzo — kaj pro tio estas ĝuste nomi ĝin Dia, laŭ ies
 
 diro. Tiam mi, aŭdinte ĉion ĉi, kviete demandas al ili: “Amiko, kio estas justo, se estas tiel?”
 
@@ -2041,9 +2005,7 @@ Sed, kiel mi ĵus diris, ni iru al la kulmino de la diskuto ĉar necesas
 
 ekzameni “virto” [aretē] kaj “malvirto” [kakia]. Mi ne klare vidas la
 
-originon de la unua el tiuj vortoj, sed mi kredas ke la dua estas evidenta. Ĝi akordas kun ĉiuj vortoj jam diskutitaj: ĉiuj ekzistaĵoj mov-
-
-la tekston. Rimarku ankaŭ ke Platono egaligas la literojn ξ ks kaj χ ĥ.
+originon de la unua el tiuj vortoj, sed mi kredas ke la dua estas evidenta. Ĝi akordas kun ĉiuj vortoj jam diskutitaj: ĉiuj ekzistaĵoj movla tekston. Rimarku ankaŭ ke Platono egaligas la literojn ξ ks kaj χ ĥ.
 
 1.
 
@@ -2078,9 +2040,7 @@ Malfacilo [aporia] estas malbono, kaj tia estas ĉio, mi opinias, kiu
 
 malhelpas iradon kaj marŝadon [poreuesθai].3 Tio laŭaspekte signifas
 
-“malbone iri”, sinretene kaj malhelpate marŝi. Kiam la psiko havas tion, ĝi pleniĝas per malvirto. Kiam tiel estas, la signifo estas “malvir-
-
-to”, la kontraŭo de “virto”. “Virto” [aretē] signifas. unue, facilan iron,
+“malbone iri”, sinretene kaj malhelpate marŝi. Kiam la psiko havas tion, ĝi pleniĝas per malvirto. Kiam tiel estas, la signifo estas “malvirto”, la kontraŭo de “virto”. “Virto” [aretē] signifas. unue, facilan iron,
 
 kaj, due, la ĉeson de la ĉiama fluo de bono en la psiko. Tial, ŝajne, ĝi
 
@@ -2206,9 +2166,7 @@ Vortludo: kalein (nomi) kaj kaloun (beleco). Krome, la vorto kaloun sonas tre si
 
 portiĝon [hama fora] de la psiko kun objektoj,1 kaj kio estas farata
 
-per tio nomiĝas kunportaĵoj [sumferonta], do sumperiferesθai {kunĉirkaŭportiĝi]. Profitdono [kerdaleon]: tiu vorto venas el profito. Pro-
-
-fito [kerdos], se la d ŝanĝiĝas en n, indikas sian signifon. Ĝi estas alia
+per tio nomiĝas kunportaĵoj [sumferonta], do sumperiferesθai {kunĉirkaŭportiĝi]. Profitdono [kerdaleon]: tiu vorto venas el profito. Profito [kerdos], se la d ŝanĝiĝas en n, indikas sian signifon. Ĝi estas alia
 
 maniero esprimi la bonon. Kiam ĝi estas kunmiksita [kerannutai]
 
@@ -2331,9 +2289,7 @@ bon-vortoj kiujn ni diskutis, se oni anstataŭigas la e per i kaj uzas la
 
 malnovan formon diion [Zeŭsa]. Tio indikas “bonon”, do ĝi estas
 
-laŭda vorto, eĉ kvankam deon ne estas tia. Tiel la nomfarinto ne kontraŭdiras sin mem, kaj “ĝusteco, avantaĝo, profitdono, profitigo, bo-
-
-no, valoro, prospero” indikas la saman aferon: kelkaj laŭde indikas
+laŭda vorto, eĉ kvankam deon ne estas tia. Tiel la nomfarinto ne kontraŭdiras sin mem, kaj “ĝusteco, avantaĝo, profitdono, profitigo, bono, valoro, prospero” indikas la saman aferon: kelkaj laŭde indikas
 
 ordigon kaj ĉiemoviĝon, aliaj malaprobe indikas retenon kaj ligon.
 
@@ -2420,9 +2376,7 @@ Ankaŭ decido [boulē] parencas al ĵeto [bolē] kaj voli [boulesθai], ĝi
 
 signfas kaj alĵeton kaj pripenson [bouleuesθai]. Ĉiuj tiuj vortoj ŝajnas
 
-esti bildigitaj laŭ ĵeto [bolē]. Estas same pri la malo, aboulia [senzorgo] kiu klare estas misfortuno de persono kiu maltrafas kion li ce-
-
-lis kaj volis kaj deziris.
+esti bildigitaj laŭ ĵeto [bolē]. Estas same pri la malo, aboulia [senzorgo] kiu klare estas misfortuno de persono kiu maltrafas kion li celis kaj volis kaj deziris.
 
 **ʜʀɢɴ:** Vi vere pritraktas multon nun, Sokrato.
 
@@ -2837,9 +2791,7 @@ parolas alia Muso jam delonge troviĝanta en vi.
 
 mi malfidas ĝin. Mi opinias ke ni devas reekzameni kion mi diras,
 
-ĉar sintrompo estas plej aĉa. Kiam la trompanto eĉ ne iomete forestas sed ĉiam ĉeestas, ja estas terure, ĉu ne? Ofte necesas rekonside-
-
-ri la jamdiraĵojn kaj peni, laŭ la vortoj de la poeto, rigardi “kaj antaŭen kaj malantaŭen”3. Do nun ni rigardi kion ni diris. Ni diras ke
+ĉar sintrompo estas plej aĉa. Kiam la trompanto eĉ ne iomete forestas sed ĉiam ĉeestas, ja estas terure, ĉu ne? Ofte necesas rekonsideri la jamdiraĵojn kaj peni, laŭ la vortoj de la poeto, rigardi “kaj antaŭen kaj malantaŭen”3. Do nun ni rigardi kion ni diris. Ni diras ke
 
 korekta nomo estas tiu kiu montras kia estas la objekto — ĉu tio jam
 
@@ -3080,9 +3032,7 @@ bildigas viajn koloron kaj formon, kiel faras portretisto, sed ankaŭ
 
 ĉion internan precize kia ĝi estas, inkluzive de moleco kaj varmeco,
 
-kaj moviĝon kaj psikon kaj menson ĝuste kiaj ili estas en vi. Unuvorte, ĉion kion vi havas, kaj starigas tiun duoblaĵon apud vin. Ĉu te-
-
-mas pri Kratilo kaj bildo de Kratilo, aŭ du Kratiloj?
+kaj moviĝon kaj psikon kaj menson ĝuste kiaj ili estas en vi. Unuvorte, ĉion kion vi havas, kaj starigas tiun duoblaĵon apud vin. Ĉu temas pri Kratilo kaj bildo de Kratilo, aŭ du Kratiloj?
 
 **433** **ʀ:** Nu, mi supozas, Sokrato, ke estus du Kratiloj.
 
@@ -3104,9 +3054,7 @@ la objekto kaj kiu estas la nomo.
 
 alia ne, kaj ne postulu ke la literoj estu precize kia estas la objekto
 
-kiuj ili nomas. Permesu ke netaŭgaj literoj uziĝu. Kaj se tio estas valida pri literoj, ĝi ankaŭ estas valida pri vortoj en frazo. Kaj se tio valid-
-
-as pri vorto, do ankaŭ frazo en parolo povas enhavi malĝustaĵojn.
+kiuj ili nomas. Permesu ke netaŭgaj literoj uziĝu. Kaj se tio estas valida pri literoj, ĝi ankaŭ estas valida pri vortoj en frazo. Kaj se tio validas pri vorto, do ankaŭ frazo en parolo povas enhavi malĝustaĵojn.
 
 Malgraŭ tio ĝi nomas kaj esprimas aferojn sufiĉe, se ĝia kerno estas
 
@@ -3328,9 +3276,7 @@ parolas ke ĉio estas ordohava kaj la nomoj fariĝis laŭ unusola principo?
 
 nomdoninto jam en la komenco eraris, li perforte ordigis ĉion alian
 
-konforme. Ne estas mirinde, same kiel kelkfoje diagramoj estas origine iomete kaj neklare eraraj kaj ĉio cetera rezultanta el ili interakord-
-
-as. Jam en la komenco de ĉio, ĉiu persono nepre tre zorge konsideru
+konforme. Ne estas mirinde, same kiel kelkfoje diagramoj estas origine iomete kaj neklare eraraj kaj ĉio cetera rezultanta el ili interakordas. Jam en la komenco de ĉio, ĉiu persono nepre tre zorge konsideru
 
 kaj ekzamenu ĉu ĝi jes aŭ ne estas korekta. Sufiĉe ekzameninte, la
 
@@ -3489,9 +3435,7 @@ La leganto memoru ke “nomoj” kaj “vortoj” estas sama termino en ĉi tiu 
 
 similtendenco de tiuj multaj nomoj, se efektive la nomdonintoj faris
 
-ilin pro sia kredo ke ĉio konstante moviĝas kaj fluas — mi mem opinias ke ili ja kredis tion — nu, se tiel estis, ili eraris, kaj ili mem kva-
-
-zaŭ falis en turnakvon kaj ĉirkaŭturniĝas kaj penas ankaŭ entiri nin.
+ilin pro sia kredo ke ĉio konstante moviĝas kaj fluas — mi mem opinias ke ili ja kredis tion — nu, se tiel estis, ili eraris, kaj ili mem kvazaŭ falis en turnakvon kaj ĉirkaŭturniĝas kaj penas ankaŭ entiri nin.
 
 Plej kara Kratilo, rigardu kion mi ofte revis: ĉu ni diru ke ekzistas belo kaj bono mem kaj ĉiu tia realo, aŭ ne?
 

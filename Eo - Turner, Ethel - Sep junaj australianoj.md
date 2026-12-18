@@ -2185,9 +2185,7 @@ pupon kiu estis la Benjamino de ŝia multnombra familio.
 
 pensas” Judi diris per sufoka voĉo kaj profunde kortuŝita de
 
-tiuj donacoj. “Ho! kaj, Bunty kara! metu korkon super la r-rrano, mi petas, ĝi eble perdiĝus, la kompatinda! en tiu g-g-
-
-granda kesto.”
+tiuj donacoj. “Ho! kaj, Bunty kara! metu korkon super la r-rrano, mi petas, ĝi eble perdiĝus, la kompatinda! en tiu g-ggranda kesto.”
 
 “Nu bone,” diris Bunty. “Vi bone p-p-prizorgos ĝin, ĉ-ĉu
 

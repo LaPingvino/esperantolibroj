@@ -18,9 +18,7 @@ L A M O N O D E S I N J O RO A R N E
 
 En la pastrodomo de Solberga
 
-En la tempo, kiam la reĝo Fredriko la dua de Danlando regis la provincon Bohuslän, tiam loĝis en Marstrand mal-riĉa fiŝvendisto, kiu nomiĝis Torarin. Li estis malforta kaj se-naplomba homo. Unu el liaj brakoj estis paralizita, kaj li taŭgis nek por fiŝado nek por remado. Li ne povis gajni sian vivtenon sur la maro kiel ĉiuj aliaj marbordanoj, sed li ĉirkaŭ-
-
-veturis kaj vendis salitan aŭ sekigitan fiŝon al homoj sur la firma tero. Li ne estis hejme multajn tagojn en la jaro, li ĉiam veturis de vilaĝo al vilaĝo kun sia fiŝoŝarĝo.
+En la tempo, kiam la reĝo Fredriko la dua de Danlando regis la provincon Bohuslän, tiam loĝis en Marstrand mal-riĉa fiŝvendisto, kiu nomiĝis Torarin. Li estis malforta kaj se-naplomba homo. Unu el liaj brakoj estis paralizita, kaj li taŭgis nek por fiŝado nek por remado. Li ne povis gajni sian vivtenon sur la maro kiel ĉiuj aliaj marbordanoj, sed li ĉirkaŭveturis kaj vendis salitan aŭ sekigitan fiŝon al homoj sur la firma tero. Li ne estis hejme multajn tagojn en la jaro, li ĉiam veturis de vilaĝo al vilaĝo kun sia fiŝoŝarĝo.
 
 En la krepuskiĝo iun februaran tagon Torarin veturis sur la vojo, kiu de Kungshäll kondukas al la paro˛o Solberga. La vojo estis soleca kaj senhoma, sed Torarin ne bezonis silenti pro tio. Sur la ŝarĝo li havis apud si plenvaloran amikon, kun kiu li povis paroli. Estis malgranda, nigra hundo kun densa hararo, kiun Torarin nomis Grim. Plej ofte ĝi kuŝis senmova kun la kapo malsuprenpremita inter la kruroj kaj nur palpebrumis al ĉio, kion diris la mastro. Sed kiam ĝi aŭdis ion, kio ne plaĉis al ĝi, tiam ĝi ekstaris sur la ŝarĝo, streĉis sian buŝon aeren kaj hurlis pli terure ol lupo.
 
@@ -262,9 +260,7 @@ de Svedlando dum plenaj dek jaroj, sed nun ni elserviĝis kaj intencas veturi he
 
 Tiam Elseto ankoraŭfoje rakontis pri la sovaĝa traktado de la rabistoj. ŝi rakontis, kiel la maljunaj servistoj kolektis sin ĉirkaŭ sinjoro Arne por defendi lin, kaj kiel sinjoro Arne mem ekkaptis sian glavon de sur la muro kaj paŝis al la rabistoj, sed tiuj venkis ilin ĉiujn. Kaj la maljuna edzino de la pastro levis la glavon de sia edzo de la planko kaj iris kontraŭ la rabistojn, sed ŝin ili nur priridis kaj faligis per lignoŝtipo.
 
-Kaj ĉiuj aliaj virinoj rampe kaŝis sin sur la forno, sed kiam la viroj estis mortintaj, la murdantoj venis kaj eltiris kaj mortigis ilin. ”La lasta, kiun ili mortigis,” diris Elseto, ”estis mia kara nutrofratino. ŝi tiel humile petis por sia vivo, kaj du el ili volis lasi ŝin vivi, sed la tria diris, ke ĉiuj devas morti, kaj li puŝis sian tranĉilon en ŝian koron.” Tiel longe, ke Elseto parolis pri murdo kaj sango, la tri viroj staris senmovaj antaŭ ŝi. Ili ne interŝanĝis eĉ unu rigardon, sed iliaj oreloj stre-
-
-ĉiĝis pro la aŭskulto, kaj iliaj okuloj fajreris, kaj kelkfoje iliaj lipoj disiĝis tiel, ke la dentaroj ekbrilis.
+Kaj ĉiuj aliaj virinoj rampe kaŝis sin sur la forno, sed kiam la viroj estis mortintaj, la murdantoj venis kaj eltiris kaj mortigis ilin. ”La lasta, kiun ili mortigis,” diris Elseto, ”estis mia kara nutrofratino. ŝi tiel humile petis por sia vivo, kaj du el ili volis lasi ŝin vivi, sed la tria diris, ke ĉiuj devas morti, kaj li puŝis sian tranĉilon en ŝian koron.” Tiel longe, ke Elseto parolis pri murdo kaj sango, la tri viroj staris senmovaj antaŭ ŝi. Ili ne interŝanĝis eĉ unu rigardon, sed iliaj oreloj streĉiĝis pro la aŭskulto, kaj iliaj okuloj fajreris, kaj kelkfoje iliaj lipoj disiĝis tiel, ke la dentaroj ekbrilis.
 
 La okuloj de Elseto estis plenaj de larmoj, eĉ ne unu fojon ŝi levis la rigardon, dum ŝi parolis. ŝi ne vidis, ke la viro an-taŭ ŝi havas okulojn kaj dentojn kiel lupo. Nur finparolinte ŝi viŝis siajn okulojn kaj suprenrigardis al li.
 

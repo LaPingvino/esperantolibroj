@@ -94,9 +94,7 @@ Poste mi ekiris singarde al la rivero, ofte ĉirkaŭrigardante, sed ne ekvidante
 
 Senmalhelpe mi transiris la ponton kaj mi decidis iri sur la blanka vojo al la direkto de la arbaro, mi proksimiĝis al la plej proksima arbogrupo, kiu staris sur la rando de la aleo. Subite mi repuŝiĝis ektiminte kaj nevole mi kaptis mian poŝtukon. Por momento ŝajnis, ke la arbo, kiu staris plej proksime al mi, eĉ ne estas arbo, sed vivanta estaĵo. Tiel, el dudekpaŝa distanco, mi klare povis vidi
 
-ĝian tutan figuron, sendube ĝi estis homforma, kvankam ĝi aspektis eksterordinare nekutima. Anstataŭ haŭ-
-
-to, ĝian korpon kovris bruna krusto, ĝiaj du piedoj radi-kiĝis en la teron, kaj inter ĝiaj etenditaj brakoj strangaj folioj formis folitendon super ĝia kapo. La kapo estis dika kaj malalta, la bruna krustvizaĝo estis turnita al mi.
+ĝian tutan figuron, sendube ĝi estis homforma, kvankam ĝi aspektis eksterordinare nekutima. Anstataŭ haŭto, ĝian korpon kovris bruna krusto, ĝiaj du piedoj radi-kiĝis en la teron, kaj inter ĝiaj etenditaj brakoj strangaj folioj formis folitendon super ĝia kapo. La kapo estis dika kaj malalta, la bruna krustvizaĝo estis turnita al mi.
 
 Rekonsciiĝinte el mia surprizo, mi kredis kompreni, ke mi staras antaŭ stranga statuo, aŭ iu ŝerca kreaĵo de la
 

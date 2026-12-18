@@ -916,9 +916,7 @@ Unu el ili estis malsana. Io tia, kompreneble, povas okazi; ĉiuj ne povas esti 
 
 la vivo. Nur la morto liberigas nin de la malsanoj.
 
-Tiu ĉi okazo venis, kompreneble, maloportune, kaj ĉagreno densiĝis ĉirkaŭ la lito de la malsanulo. Ili kuŝis longe kaj malametis lin pro la malsano; ili opinis, ke li sabotas kontraŭ ilia kolektivo nun, kiam finfine ili ricevis bonan arbaran hakejon kaj akcepteblan pagon. Samtempe ili iomete timis an-
-
-kaŭ infektiĝon, ĉar li tre suspektinde tusadis kaj sputis amason da muko ĉirkaŭ sin.
+Tiu ĉi okazo venis, kompreneble, maloportune, kaj ĉagreno densiĝis ĉirkaŭ la lito de la malsanulo. Ili kuŝis longe kaj malametis lin pro la malsano; ili opinis, ke li sabotas kontraŭ ilia kolektivo nun, kiam finfine ili ricevis bonan arbaran hakejon kaj akcepteblan pagon. Samtempe ili iomete timis ankaŭ infektiĝon, ĉar li tre suspektinde tusadis kaj sputis amason da muko ĉirkaŭ sin.
 
 Jonas, la gvidanto, malfermis la kuraclibron, ĉar Persson
 
@@ -1375,9 +1373,7 @@ por la maksimumo, por la plej multo da valuto, doni kiel eble plej malmulte por 
 
 Sed tamen mi havis ĉivespere la ŝancon ricevi helpon de
 
-maljunulo, kiu iel respondas al miaj ebloj, kiu kreskis per terpomo kaj buterlakto, kiu dum sia tuta vivo devis kontentiĝi per seka pano, kiu dum siaj plej bonaj jaroj laboris ĉiutage dekdu horojn kaj eĉ pli, por eta salajro. Tiel estus ideale, se la tagsalajro reduktiĝus je minimumo, sed la normala monkon-sumo en ĉiu tereno perturbiĝus. Sed tiam, kiu kuraĝus preni laboron, kiun li sola ne povus aranĝi, kaj kiu permesus al si ekpreni la direktilon de la ŝtato kun la espero trovi spon-tanan financministron? Eĉ la diablo mem, kiu nuntempe ŝaj-
-
-ne transprenis la gvidon en la ĉefkontoro de la mondordo, ne kuraĝus preni sur sin la taskon.
+maljunulo, kiu iel respondas al miaj ebloj, kiu kreskis per terpomo kaj buterlakto, kiu dum sia tuta vivo devis kontentiĝi per seka pano, kiu dum siaj plej bonaj jaroj laboris ĉiutage dekdu horojn kaj eĉ pli, por eta salajro. Tiel estus ideale, se la tagsalajro reduktiĝus je minimumo, sed la normala monkon-sumo en ĉiu tereno perturbiĝus. Sed tiam, kiu kuraĝus preni laboron, kiun li sola ne povus aranĝi, kaj kiu permesus al si ekpreni la direktilon de la ŝtato kun la espero trovi spon-tanan financministron? Eĉ la diablo mem, kiu nuntempe ŝajne transprenis la gvidon en la ĉefkontoro de la mondordo, ne kuraĝus preni sur sin la taskon.
 
 Estas do plej bone, ke ĉio povas resti, kiel estas, dum ĝi restas tuto.
 
@@ -1653,10 +1649,7 @@ Dekatos dormis dum tutaj tago kaj nokto kaj vekiĝinte,
 
 volis manĝi kaj trinki iom, kaj tiam oni komprenis, ke li estas resaniĝonta kaj oni perdis la intereson pri li. Li kuŝis sur sia benko kaj ripozis dum pluraj tagoj. Li kuŝis kaj palpebrumis per sia okulo tra la pordaperturo kaj atente rigardis ĉiun, kiu transiris la korton; li fiksis en sia memoro ilian aspekton, iliajn vestojn, iliajn staturon kaj irmanieron. Li neglektis la de-mandojn, kiujn la aliaj servistoj faris al li. Nur kiam la mastro mem sciigis al li iumatene, ke tiu ĉi bieno ne estas tia, kie la homoj povas kuŝi kaj refortiĝi kaj farti bone dum longa tempo kaj nur manĝi kaj dormi, li forlasis la liton, ĝustigis la ĉifonojn sur la okulo kaj iris eksteren, kie li etendis sin kaj palpebrumis al la spaco por rigardi, ĉu estos bela vetero.
 
-Li havis kapturnon; la detruita okulo ankoraŭ doloris kaj la kruroj tremis. Sed la tago estis tiel freŝa kaj serena, ke oni devis rideti. Li aŭdis la murmuron el la kuirejo, la bojon de la hundoj ekstere sur la kampoj kaj la akrajn vokojn de la paŝtistoj, kiuj e˛is inter la montoj, la gruntadon de la porkoj kaj la ronkon el la grandaj haloj, kie iu kuŝis kaj dormis. Sur ne-stabilaj piedoj iris Dekatos al la pordo kaj enokulumis. Plej interne en la malluma halo, tuj antaŭ la malferma fajrujo, kuŝis Fenevs sur felo kaj ronkis kun malfermita buŝo. Deka-92
-
-
-tos turnis sin hezite al la malplena korto. Li fiksis sian rigardon nun al la spaco; estis klare, sed tre fore la nuboj grupiĝis, li vidis tiel, ĉirkaŭ la montpintoj. De tie venis la malvarmeta vento kaj ankaŭ la benita pluvo venis de tie.
+Li havis kapturnon; la detruita okulo ankoraŭ doloris kaj la kruroj tremis. Sed la tago estis tiel freŝa kaj serena, ke oni devis rideti. Li aŭdis la murmuron el la kuirejo, la bojon de la hundoj ekstere sur la kampoj kaj la akrajn vokojn de la paŝtistoj, kiuj e˛is inter la montoj, la gruntadon de la porkoj kaj la ronkon el la grandaj haloj, kie iu kuŝis kaj dormis. Sur ne-stabilaj piedoj iris Dekatos al la pordo kaj enokulumis. Plej interne en la malluma halo, tuj antaŭ la malferma fajrujo, kuŝis Fenevs sur felo kaj ronkis kun malfermita buŝo. Dekatos turnis sin hezite al la malplena korto. Li fiksis sian rigardon nun al la spaco; estis klare, sed tre fore la nuboj grupiĝis, li vidis tiel, ĉirkaŭ la montpintoj. De tie venis la malvarmeta vento kaj ankaŭ la benita pluvo venis de tie.
 
 —Nia Sinjoro Zevs, li flustris, se vi donas pluvon je mia
 
@@ -1869,9 +1862,7 @@ I V A R L O - J O H A N S S O N
 
 Infanstriko
 
-En Kjula en Sörmland loĝis en la XIX-a jarcento bienservisto, kiun oni nomis la Forta Andreo, sed cetere lia no-
-
-mo estis Andreo Andersson, unu el la sennomuloj, kiu sen sia forto estus restinta ĉiam sennoma. Jam kiel infano li pruvis sian neĉiutagan korpan forton. Li iĝis dum siaj junaj jaroj jun-servisto en Barva, kaj tie li prezentis sian unuan veran forto-provon. Iun tagon dum la tagmeza paŭzo la viroj amuzis sin per tio, ke ili provis kurbigi du fer-relojn, eliĝantajn el iu ma-gazeno. Du el ili sukcesis nuancete fleksi supren la relojn. Iu ŝerce demandis la junan kortserviston, ĉu ankaŭ li volus fari provon. Andreo staris senvorta momente, nesciante, ĉu li
+En Kjula en Sörmland loĝis en la XIX-a jarcento bienservisto, kiun oni nomis la Forta Andreo, sed cetere lia nomo estis Andreo Andersson, unu el la sennomuloj, kiu sen sia forto estus restinta ĉiam sennoma. Jam kiel infano li pruvis sian neĉiutagan korpan forton. Li iĝis dum siaj junaj jaroj jun-servisto en Barva, kaj tie li prezentis sian unuan veran forto-provon. Iun tagon dum la tagmeza paŭzo la viroj amuzis sin per tio, ke ili provis kurbigi du fer-relojn, eliĝantajn el iu ma-gazeno. Du el ili sukcesis nuancete fleksi supren la relojn. Iu ŝerce demandis la junan kortserviston, ĉu ankaŭ li volus fari provon. Andreo staris senvorta momente, nesciante, ĉu li
 
 efektive rajtas partopreni en tiu ĉi fortprovo de la pli aĝaj.
 
@@ -1891,9 +1882,7 @@ Ofte estis pli ol dudek infanoj, dekjaraj kaj dekdujaraj, kiuj volis prefere lud
 
 Ili do staris tie vice, ĵetis la grenfaskon al la sino unu al la alia, ĝis la lasta en la vico metis la grenfaskon supren al la apertura tablo, post kiam la ”nutranto” igis la faskon disfiltriĝi en la draŝcilindro.
 
-Ekster la tremantaj draŝejmuroj 6–8 paroj da bovoj, gvidataj de subservisto, tiradis en rondo la draŝmaŝinon grandan, kaj provis ŝtele surtreti la bartrabojn. La tondrado de la draŝ-
-
-maŝino plenigis ĉiujn valojn. Sur la alia flanko de la grenejo kreskis la pajlo je stakoj, similantaj flaveblankajn montarojn.
+Ekster la tremantaj draŝejmuroj 6–8 paroj da bovoj, gvidataj de subservisto, tiradis en rondo la draŝmaŝinon grandan, kaj provis ŝtele surtreti la bartrabojn. La tondrado de la draŝmaŝino plenigis ĉiujn valojn. Sur la alia flanko de la grenejo kreskis la pajlo je stakoj, similantaj flaveblankajn montarojn.
 
 Interne sur la planko kuŝis musidoj en etaj, vilaj nestoj. Sed la infanoj devis labori! Por 12-hora laboro ricevis ĉiu infano pagon de dek du oeroj.
 
@@ -2031,9 +2020,7 @@ Liaj samuloj rimarkis tion pleje el ĉiuj. Samtempe ili rimarkis, ke la studento
 
 Estinte sindiko dum iom da tempo, li komencis grasiĝi,
 
-ricevis rondan ventron kaj dikan kolon kaj pezajn, pendsakajn vangojn. La plej multaj sindikataj oficistoj kaj funkci-uloj same havis grasajn ventron kaj nukon kaj pezajn van-
-
-gojn. Tio estis facile klarigebla. ĉiuj estis tiaj, kiuj transiris el la korpa laboro al la trankvile sida vivo. Ili ĉiuj provis dum certa tempo konservi la formojn de sia korpo. Sed la laboro ligis ilin al la seĝoj, al la skribtabloj. Ili apartenis al tiu generacio de la laborista movado, kiu translokiĝis rekte de la plugkampoj, montoj kaj arbaroj. Nur en la sekva generacio venos la teoriulo, la librovermo, la funkciulo, edukita al tio. Nun ili estis, kiaj ili estis. Nun ili povis aŭdi de siaj opinikontraŭuloj same kiel de siaj samuloj:
+ricevis rondan ventron kaj dikan kolon kaj pezajn, pendsakajn vangojn. La plej multaj sindikataj oficistoj kaj funkci-uloj same havis grasajn ventron kaj nukon kaj pezajn vangojn. Tio estis facile klarigebla. ĉiuj estis tiaj, kiuj transiris el la korpa laboro al la trankvile sida vivo. Ili ĉiuj provis dum certa tempo konservi la formojn de sia korpo. Sed la laboro ligis ilin al la seĝoj, al la skribtabloj. Ili apartenis al tiu generacio de la laborista movado, kiu translokiĝis rekte de la plugkampoj, montoj kaj arbaroj. Nur en la sekva generacio venos la teoriulo, la librovermo, la funkciulo, edukita al tio. Nun ili estis, kiaj ili estis. Nun ili povis aŭdi de siaj opinikontraŭuloj same kiel de siaj samuloj:
 
 
 —Estas abomeninde vidi grasan socialiston! diris kontraŭulo.
@@ -2053,9 +2040,7 @@ Starante antaŭ la labordonantoj, li mem estis plej interne la terproleto. En la
 
 al tio, ke oni forgesu lin, ke neniu kalkulus pri li, ke li ĉiam restu tie, kie li estas)!
 
-Nun ankaŭ X, la studento, komencis agiti inter la terproletoj kaj terlaboristoj. Li estis svelta kaj elasta, ĉar li ĉiam estis kutima al ĝusta dieto. Li konsideris la tuton romantika ludo, ĉar tio estis nur parentezo por li, kaj ĉar li intencis iam forte avanci. La studento veturis per aŭtobuso, diris subite al la ŝoforo, ke li haltu, malsupreniris al la ŝosea fosaĵo kaj sidi-
-
-ĝis por skribi afiŝon. Li parolis ĉe provizejoj kaj grenejoj, kaj li tute ne estis angora iri al la kastelo, ĉar li sentis sin hejme en ĝia interno. Iun tagon li venis ien, kie oni volis havi Kristnask-festovesperon. Tiam li iris al la arbaro kaj faligis abion.
+Nun ankaŭ X, la studento, komencis agiti inter la terproletoj kaj terlaboristoj. Li estis svelta kaj elasta, ĉar li ĉiam estis kutima al ĝusta dieto. Li konsideris la tuton romantika ludo, ĉar tio estis nur parentezo por li, kaj ĉar li intencis iam forte avanci. La studento veturis per aŭtobuso, diris subite al la ŝoforo, ke li haltu, malsupreniris al la ŝosea fosaĵo kaj sidiĝis por skribi afiŝon. Li parolis ĉe provizejoj kaj grenejoj, kaj li tute ne estis angora iri al la kastelo, ĉar li sentis sin hejme en ĝia interno. Iun tagon li venis ien, kie oni volis havi Kristnask-festovesperon. Tiam li iris al la arbaro kaj faligis abion.
 
 Vespere li venis al la ejo de la soleno kun du proletidoj sur la ŝultroj kaj unu en la brakoj, kaj poste li dancis kun edzinoj kaj melkistinoj ĝismatene. Pri li oni diris:
 
@@ -2155,10 +2140,7 @@ En la silento de la nokto mi sentis varmega la nazon, ĝi
 
 la homoj, mi ne speciale senreviĝis, kiam la kalabozo senkonscience retenis matene okdek kvar pesojn kaj redonis al mi unu peson kun la aserto, ke estis tiom kiom mi kunhavis. Mi sciis ja tre bone, ke en la kalabozoj de ĉilio sidas banditoj en la gardĉambroj, dum sur la ĉelplankojn falas la plej sendanĝeraj uloj de la socio.
 
-La konsterniĝo estis tute alispeca ol pro la pesoj. ĉar kiam la ĉelpordo ĉe la malfermo enlasis ok kubmetrojn da maten-lumo, sidis sur kuŝbenko juna indianino kaj frostotremis. En la karbmalhelo de la ĉelnokto mi sidis kolere sur la sama benko kaj blasfemis laŭ ĉiuj skandinavaj manieroj. ŝi opiniis min ebria, danĝera sovaĝulo kaj mortsilente ŝi sidis dum la tuta nokto. Nun ŝi sidis tie sin kuntiranta kaj frostis en la maldikaj kotonvestaĵoj, kiuj estis ellavitaj ĝis la disŝiriĝo; la flor-motivoj estis forfrotitaj de koroda perua ŝmirsapo. ŝi nome estis el Peruo, tion mi poste eksciis; ŝi estis eta, perua laboris-tino de pajlĉapelfabriko; ŝi intencis alveni Santiagon kaj serĉi servistinan postenon. Tion ŝi ne ricevis, ĉar ŝi lasis tro mal-heligi sian haŭton sub la perua suno, kaj io tia ne estas konsiderata kiel eleganta ĉe la sinjoraro tie, en Santiago. Fieraĉa rangbando, kompreneble; iliaj grasaj virinoj tremas de in-stinktoj kaj pasio, sed ŝajnas, ke la arogantecon kaj la rang-malsanon ili neniam povas forfraji de si; kvankam ilia fraju-jo estas granda kaj balkonoj kaj verandoj (kun rigardo al la neĝpintoj de la Andoj) arkiĝas kaj luliĝas kiel prahispana ŝip-116
-
-
-beka fortikaĵo sub ilia idaro. La indianknabino devis doni sin al vagado kaj almozpetado.
+La konsterniĝo estis tute alispeca ol pro la pesoj. ĉar kiam la ĉelpordo ĉe la malfermo enlasis ok kubmetrojn da maten-lumo, sidis sur kuŝbenko juna indianino kaj frostotremis. En la karbmalhelo de la ĉelnokto mi sidis kolere sur la sama benko kaj blasfemis laŭ ĉiuj skandinavaj manieroj. ŝi opiniis min ebria, danĝera sovaĝulo kaj mortsilente ŝi sidis dum la tuta nokto. Nun ŝi sidis tie sin kuntiranta kaj frostis en la maldikaj kotonvestaĵoj, kiuj estis ellavitaj ĝis la disŝiriĝo; la flor-motivoj estis forfrotitaj de koroda perua ŝmirsapo. ŝi nome estis el Peruo, tion mi poste eksciis; ŝi estis eta, perua laboris-tino de pajlĉapelfabriko; ŝi intencis alveni Santiagon kaj serĉi servistinan postenon. Tion ŝi ne ricevis, ĉar ŝi lasis tro mal-heligi sian haŭton sub la perua suno, kaj io tia ne estas konsiderata kiel eleganta ĉe la sinjoraro tie, en Santiago. Fieraĉa rangbando, kompreneble; iliaj grasaj virinoj tremas de in-stinktoj kaj pasio, sed ŝajnas, ke la arogantecon kaj la rang-malsanon ili neniam povas forfraji de si; kvankam ilia fraju-jo estas granda kaj balkonoj kaj verandoj (kun rigardo al la neĝpintoj de la Andoj) arkiĝas kaj luliĝas kiel prahispana ŝipbeka fortikaĵo sub ilia idaro. La indianknabino devis doni sin al vagado kaj almozpetado.
 
 Nun estas tiel, ke la vagabonda vivo en si mem ne havas
 
@@ -2940,9 +2922,7 @@ Antono silentis kolere, sed scivole. Estis io en la voĉo de Paŭlo. Kaj tiu nen
 
 Tie mi iris ofte kun panjo, kiam ŝi vivis. Nur de tie ĉi vi vidas tion.
 
-Antono sekvis la rigardon de Paŭlo. Iadistance de ili en la sekalo kreskis sola papavo. i vivis kiel okulo, kiam tigoj luliĝis en la vento kaj jen kaj jen ili kaŝis ĝin. Infanecaj revoj veki-
-
-ĝis en la animo de Antono, revoj — esti papavo en la sekalo.
+Antono sekvis la rigardon de Paŭlo. Iadistance de ili en la sekalo kreskis sola papavo. i vivis kiel okulo, kiam tigoj luliĝis en la vento kaj jen kaj jen ili kaŝis ĝin. Infanecaj revoj vekiĝis en la animo de Antono, revoj — esti papavo en la sekalo.
 
 —Kiel vi do plaĉas al ŝi?
 
@@ -3299,13 +3279,9 @@ la fajrujon, kie kelkaj ardaĵoj disigis ŝpareme lumon. Ni salutis kaj aŭdis r
 
 —Ni intencas vidi unue la arbaron, ni diris.
 
-—Ne estas multe por vidi, li respondis. Estas plej saĝe komenci rekte la hakadon … por ke estu iom da mono, mi vo-
+—Ne estas multe por vidi, li respondis. Estas plej saĝe komenci rekte la hakadon … por ke estu iom da mono, mi volas diri.
 
-las diri.
-
-Poste li demandis, ĉu ni deziras kafon kaj antaŭ ol ni povis respondi, li estis ĉe la fajrujo por blovi vivon en la nigri-
-
-ĝintan ardaĵon. Li surĵetis kelkajn lignopecojn kaj pendigis fulgan kafujon sur hokon super la fajron. Ses, sep ĝibaj, ful-gaj kafujoj prezentis siajn rondajn formojn ĉirkaŭ la fajro. Du fritujoj havis lokon ĉe la angulo de la fajrujo.
+Poste li demandis, ĉu ni deziras kafon kaj antaŭ ol ni povis respondi, li estis ĉe la fajrujo por blovi vivon en la nigriĝintan ardaĵon. Li surĵetis kelkajn lignopecojn kaj pendigis fulgan kafujon sur hokon super la fajron. Ses, sep ĝibaj, ful-gaj kafujoj prezentis siajn rondajn formojn ĉirkaŭ la fajro. Du fritujoj havis lokon ĉe la angulo de la fajrujo.
 
 Nun, kiam la fajro ekflamis, transformiĝis la kabano. Oni
 

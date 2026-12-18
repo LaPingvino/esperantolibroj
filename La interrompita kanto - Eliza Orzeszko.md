@@ -2179,9 +2179,7 @@ Al kiu ŝi povus konfesi tion krom mi? Mi lulis ŝian patrinon kaj ŝin mem sur 
 
 … ĝis …” Via princa moŝto komprenas? ”Sed, — ŝi aldonis —
 
-mi ne parolos pri ĉi tio kun la patro, ĉar oni devas paroli kun li malvarmasange, kaj mi ne povus fari tion …” Mi do iris mem kaj mi ĉion rakontis al sinjoro Teofilo, klarigis, proponis: Li estas prudenta homo. Li komprenis kaj konsentis, li eĉ dankis min. Kiam Klaro revenis hejmen, li kisis ŝin kaj iom riproĉis … nur iom … Nokte li multe tusis, sed la tuso pasos, pasos. Hodiaŭ frumatene mi transportigis ĉiujn miajn vesta-
-
-ĵojn kaj meblojn ĉi tien kaj iliajn en mian loĝejon. Kaj jen mi estas. Mi diris ĉion al via princa moŝto, ĉar mi devis tion fari.
+mi ne parolos pri ĉi tio kun la patro, ĉar oni devas paroli kun li malvarmasange, kaj mi ne povus fari tion …” Mi do iris mem kaj mi ĉion rakontis al sinjoro Teofilo, klarigis, proponis: Li estas prudenta homo. Li komprenis kaj konsentis, li eĉ dankis min. Kiam Klaro revenis hejmen, li kisis ŝin kaj iom riproĉis … nur iom … Nokte li multe tusis, sed la tuso pasos, pasos. Hodiaŭ frumatene mi transportigis ĉiujn miajn vestaĵojn kaj meblojn ĉi tien kaj iliajn en mian loĝejon. Kaj jen mi estas. Mi diris ĉion al via princa moŝto, ĉar mi devis tion fari.
 
 Oni ne ĉiam estas estro de la propra koro, ĉu oni estas princo, ĉu vilaĝano. Kiam la koro doloras, ĝi doloras, kruele do estus lasi doloron en malcerteco. Mi ĉion diris al via princa moŝto.
 

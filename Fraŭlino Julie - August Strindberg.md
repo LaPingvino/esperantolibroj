@@ -49,9 +49,7 @@ Granda antikviĝinta sonorigilo super la pordo kaj elbuŝiganta paroltubo sur la
 
 Kristin staras apud la kameno kaj fritas en fritpoto; ŝi
 
-estas vestita en hela kotonvesto kaj havas kuirejan antaŭtukon antaŭ si; Jean eniras, vestita en livreo, port-
-
-anta paron da grandaj rajdbotoj spronhavaj, kiujn li
+estas vestita en hela kotonvesto kaj havas kuirejan antaŭtukon antaŭ si; Jean eniras, vestita en livreo, portanta paron da grandaj rajdbotoj spronhavaj, kiujn li
 
 metas for de si sur videblan lokon sur la planko.
 
@@ -93,9 +91,7 @@ strangaĵoj.
 
 Sidiĝas apud la fino de la tablo.
 
-Estas tamen strange, pri la fraŭlino, hm, preferi resti hejme kun la popolo, ĉu ne?, ol akompani sian pa-
-
-tron por viziti parencojn?
+Estas tamen strange, pri la fraŭlino, hm, preferi resti hejme kun la popolo, ĉu ne?, ol akompani sian patron por viziti parencojn?
 
 Kristin
 
@@ -119,9 +115,7 @@ Jes, tion mi faris. — Ili estis en la ĉevaleja korto iun
 
 vesperon kaj la fraŭlino sportekzercis lin, kiel ŝi nomis tion — ĉu vi scias, kio tio estis? Jes, ßi igis lin
 
-transkuri la rajdvipon simile al hundo, kiun oni instruas salti. Li kuris du fojojn kaj ricevis unu vipoba-
-
-ton ĉiufoje; sed la trian fojon li prenis el ŝia mano la
+transkuri la rajdvipon simile al hundo, kiun oni instruas salti. Li kuris du fojojn kaj ricevis unu vipobaton ĉiufoje; sed la trian fojon li prenis el ŝia mano la
 
 rajdvipon kaj rompis ĝin en mil pecojn; post tio li foriris.
 
@@ -377,9 +371,7 @@ subuloj antaŭ aliaj, kiuj atendas saman neordinaran
 
 honoron …
 
-La fraŭlino Preferi! Kiaj pensoj! Mi estas mirigita! Mi, la domes-trino, honoras per mia ĉeesto la dancadon de la popolo, kaj kiam nun fakte mi volas danci, tiam mi vo-
-
-las danci kun homo scianta konduki, tiel ke mi evitu
+La fraŭlino Preferi! Kiaj pensoj! Mi estas mirigita! Mi, la domes-trino, honoras per mia ĉeesto la dancadon de la popolo, kaj kiam nun fakte mi volas danci, tiam mi volas danci kun homo scianta konduki, tiel ke mi evitu
 
 fariĝi ridinda.
 
@@ -705,9 +697,7 @@ sidiĝas
 
 Mi ne volas ofendi vin, sed ili uzis esprimojn, kiuj
 
-ĵetis suspektojn tiaspecajn, ke … ja tion vi povas kompreni mem! Vi ne estas infano, kaj kiam oni vidas sin-
-
-jorinon trinkantan sola kun viro — eĉ se estas domservisto — nokte — oni …
+ĵetis suspektojn tiaspecajn, ke … ja tion vi povas kompreni mem! Vi ne estas infano, kaj kiam oni vidas sinjorinon trinkantan sola kun viro — eĉ se estas domservisto — nokte — oni …
 
 La fraŭlino Oni kion! Kaj cetere ni ne estas solaj. Kristin ja ĉeestas.
 
@@ -1073,13 +1063,9 @@ kazo. Tute egale! Unu fojon mi envenis en la paradizon kun mia patrino por sarki
 plantejoj de la ĝardeno staris turka pavilono en la
 
 
-ombro de jasmenoj kaj kovrita per kreskanta lonicero. Mi ne sciis, por kio ĝi povas esti uzata, sed mi ne-
+ombro de jasmenoj kaj kovrita per kreskanta lonicero. Mi ne sciis, por kio ĝi povas esti uzata, sed mi neniam estis vidinta tiel belan konstruaĵon. Homoj eniris tien kaj poste eliris, kaj iun tagon la pordo restis
 
-niam estis vidinta tiel belan konstruaĵon. Homoj eniris tien kaj poste eliris, kaj iun tagon la pordo restis
-
-nefermita. Mi enŝteliĝis kaj vidis, ke la muroj estas ornamitaj per pentraĵoj de reĝoj kaj imperiestoj, kaj an-
-
-taŭ la fenestroj estis ruĝaj kurtenoj kun franĝoj — vi
+nefermita. Mi enŝteliĝis kaj vidis, ke la muroj estas ornamitaj per pentraĵoj de reĝoj kaj imperiestoj, kaj antaŭ la fenestroj estis ruĝaj kurtenoj kun franĝoj — vi
 
 ja komprenas kion mi aludas. Mi —
 
@@ -1091,9 +1077,7 @@ Mi neniam estis enirinta la kastelon, neniam vidis pli
 
 multe ol la preĝejon — sed ĉi tio estis pli bela; kaj kiel ajn miaj pensoj kuradis, ili konstante reiris tien. Kaj
 
-iom post iom naskiĝis en mi la sopiro provi unu fojon la plezuron de — fine, mi enŝteliĝis, vidis kaj ad-
-
-miris. Sed tiam iu venis! Ekzistis nur unu elirejo por
+iom post iom naskiĝis en mi la sopiro provi unu fojon la plezuron de — fine, mi enŝteliĝis, vidis kaj admiris. Sed tiam iu venis! Ekzistis nur unu elirejo por
 
 sinjoraj homoj, sed por mi ekzistis ankoraŭ unu, kaj
 
@@ -1101,9 +1085,7 @@ mi ne havis alian elekton ol ĝin!
 
 La fraŭlino kiu prenis la siringon, lasas ĝin fali sur la tablon Jean
 
-Post tio mi komencis kuri, ĵetis min tra vico de frambarbustoj, rapidegis trans plantejon de fragoj kaj alve-
-
-nis sur la terason de rozoj. Tie mi ekvidis rozkoloran
+Post tio mi komencis kuri, ĵetis min tra vico de frambarbustoj, rapidegis trans plantejon de fragoj kaj alvenis sur la terason de rozoj. Tie mi ekvidis rozkoloran
 
 veston kaj paron da blankaj ŝtrumpoj — tio estis vi.
 
@@ -1458,9 +1440,7 @@ Kun via aspekto … kaj via kondutmaniero — ho estos
 
 certa sukceso! Kolosa! Vi sidas kvazaŭ reĝino en la
 
-kontoro movigante la sklavojn per ekpremo al elektra butono; la gastoj pretermarŝas en longa vico an-
-
-taŭ via trono kaj metas modestaj sian trezoron sur
+kontoro movigante la sklavojn per ekpremo al elektra butono; la gastoj pretermarŝas en longa vico antaŭ via trono kaj metas modestaj sian trezoron sur
 
 vian tablon — vi ne povas kredi, kiel tremas la homoj,
 
@@ -1500,17 +1480,13 @@ Jean
 
 turmentite
 
-Mi ne povas! Ekzistas baroj inter ni ankoraŭ, tiel longe kiel ni restas en ĉi tiu domo — ekzistas la estinte-
-
-co, ekzistas la grafo — kaj mi neniam renkontis iun
+Mi ne povas! Ekzistas baroj inter ni ankoraŭ, tiel longe kiel ni restas en ĉi tiu domo — ekzistas la estinteco, ekzistas la grafo — kaj mi neniam renkontis iun
 
 personon, al kiu mi havas tian respekton — sufiĉas,
 
 ke mi ekvidas liajn gantojn kuŝantaj sur seĝo, mi tuj
 
-sentas min malgranda — sufiĉas, ke mi ekaŭdas la sonorileton tie supre, mi kuntiriĝas pro timo, kiel time-
-
-ma ĉevalo — kaj kiam mi vidas nun liajn botojn starantaj tiel rektaj kaj fieraj, mi sentas ektiriĝon en mia dorso!
+sentas min malgranda — sufiĉas, ke mi ekaŭdas la sonorileton tie supre, mi kuntiriĝas pro timo, kiel timema ĉevalo — kaj kiam mi vidas nun liajn botojn starantaj tiel rektaj kaj fieraj, mi sentas ektiriĝon en mia dorso!
 
 piedfrapas la botojn
 
@@ -1529,9 +1505,7 @@ se mi nur ekkaptos la unuan branĉon, tiam vi vidos,
 
 ke mi surrampos la arbon! Mi estas lakeo hodiaŭ, sed
 
-venontjare mi estos posedanto, post dek jaroj mi estos rentulo, kaj poste mi iros en Rumanujon, ordeni-
-
-gos min, kaj povos — rimarku bone ke mi diras povos
+venontjare mi estos posedanto, post dek jaroj mi estos rentulo, kaj poste mi iros en Rumanujon, ordenigos min, kaj povos — rimarku bone ke mi diras povos
 
 — fini kiel grafo!
 
@@ -1604,9 +1578,7 @@ La fraŭlino Sed per ĝi vi eĉ ne povas aĉeti fervojan bileton.
 
 Jean
 
-Tio estas sendube vera; sed jen la kaŭzo, kial mi serĉas komanditanton, kiu povos pruntedoni la fondka-
-
-pitalon!
+Tio estas sendube vera; sed jen la kaŭzo, kial mi serĉas komanditanton, kiu povos pruntedoni la fondkapitalon!
 
 La fraŭlino Kie vi trovos tian homon rapide?
 
@@ -1665,9 +1637,7 @@ Jean
 
 Tion mi lernis, kaj tia mi estas! Ne estu nun nerva kaj
 
-ne ludu noblamaniere, ĉar ni estas nun ambaŭ egalvaloraj! — Nu nu, knabineto mia, venu kaj mi propo-
-
-nos al vi glason da ekstra bonaĵo!
+ne ludu noblamaniere, ĉar ni estas nun ambaŭ egalvaloraj! — Nu nu, knabineto mia, venu kaj mi proponos al vi glason da ekstra bonaĵo!
 
 Malfermas la tirkeston de la tablo kaj elprenas vinbotelon; plenigas du uzitajn glasojn.
 
@@ -1752,9 +1722,7 @@ kontencas esti dormema
 
 Preskaŭ! Tiun rakonton mi laŭ mia memoro legis en
 
-ia gazeto pri kamentubisto, kiu kuŝiĝis sin en brulolignaĵujon kun siringfloroj, ĉar li estis leĝe persekuta-
-
-ta pro ŝuldata infaneduka pago …
+ia gazeto pri kamentubisto, kiu kuŝiĝis sin en brulolignaĵujon kun siringfloroj, ĉar li estis leĝe persekutata pro ŝuldata infaneduka pago …
 
 La fraŭlino Ha, vi estas tia …
 
@@ -1810,9 +1778,7 @@ ke mi estas kruda? Tiel krude, kiel vi kondutis hodiaŭ
 
 vespere, neniam kondutis iu el miaj egaluloj. ĉu vi
 
-kredas, ke iu servistino atakas virojn kiel vi? ĉu vi vidis iun knabinon el mia klaso sin proponi tiamanie-
-
-re? Tion mi vidis nur inter bestoj kaj virinoj falintaj!
+kredas, ke iu servistino atakas virojn kiel vi? ĉu vi vidis iun knabinon el mia klaso sin proponi tiamaniere? Tion mi vidis nur inter bestoj kaj virinoj falintaj!
 
 
 La fraŭlino frakasita
@@ -1851,9 +1817,7 @@ Ne! Pardonu al mi, anstataŭe, tion, kion mi diris! Mi
 
 ne batas senarmigiton, eĉ malpli virinon. Mi ne povas nei, ke unuflanke mi ĝojas esti vidinta, ke estis
 
-nur kata oro tio, kio nin tie supre blindigis, esti vidinta, ke la akcipitro nur estis griza ankaŭ sur sia dor-
-
-so, ke estis pudro sur la delikata vango, kaj ke povis
+nur kata oro tio, kio nin tie supre blindigis, esti vidinta, ke la akcipitro nur estis griza ankaŭ sur sia dorso, ke estis pudro sur la delikata vango, kaj ke povis
 
 esti nigraj la randoj de la ungoj poluritaj, ke la naztuko estis malpura kvankam ĝi odoris parfumon — sed
 
@@ -1890,9 +1854,7 @@ Jean
 
 ŝtelisto ne estas la plej malbona! Ekzistas pli malbona
 
-speco! kaj cetere: ĉar mi servas en iu domo, mi konsideras min iasence membro de la familio, kvazaŭ in-
-
-fano de la familio, kaj oni ne kalkulas kiel ŝtelon, ke
+speco! kaj cetere: ĉar mi servas en iu domo, mi konsideras min iasence membro de la familio, kvazaŭ infano de la familio, kaj oni ne kalkulas kiel ŝtelon, ke
 
 la infanoj rabetas beron el plenaj arbetoj!
 
@@ -1990,17 +1952,13 @@ la virino kaj ĉio simila; kaj ŝi havis certan malemon al
 
 geedzeco. Tial, kiam mia patro edziĝopetis ŝin, ŝi respondis, ke ŝi neniam volas fariĝi lia edzino, sed ke ŝi
 
-povos fariĝi lia amantino. Li klarigis al ŝi, ke li ne volas, ke la virino, kiun li amis, ricevu malpli da respekto ol li mem. Al ŝia klarigo, ke la respekto de la ĉir-
-
-kaŭa mondo ne gravis por ŝi, kaj influita de sia pasio,
+povos fariĝi lia amantino. Li klarigis al ŝi, ke li ne volas, ke la virino, kiun li amis, ricevu malpli da respekto ol li mem. Al ŝia klarigo, ke la respekto de la ĉirkaŭa mondo ne gravis por ŝi, kaj influita de sia pasio,
 
 li akceptis ŝiajn kondiĉojn.
 
 Sed per tio li estis forigita de sia kunularo kaj restis al li nur la hejma vivo, kiu ne povis kontentigi lin.
 
-Mi eniris la mondon — kontraŭ la deziro de mia patrino, laŭ kio mi povis kompreni. Do, mi estis eduki-
-
-ta de mia patrino por esti infano de la naturo kaj
+Mi eniris la mondon — kontraŭ la deziro de mia patrino, laŭ kio mi povis kompreni. Do, mi estis edukita de mia patrino por esti infano de la naturo kaj
 
 krom tio mi lernis ĉion, kion knabo lernas, por ke mi
 
@@ -2023,9 +1981,7 @@ el la ensorĉo, li ribelis, tiel ke ĉio estis ŝangita laŭ lia deziro. Mia pat
 
 mi ne scias — sed ŝi ofte havis konvulsiojn, kaŝis sin
 
-en la subtegmentejo kaj en la ĝardeno, kaj ŝi restis eksterdome la tutan nokton. Poste okazis la granda bru-
-
-lo, pri kiu vi aŭdis. La domo, la ĉevalejo kaj la bovinejo forbrulis, kaj tio en cirkonstancoj, kiuj vekis sus-
+en la subtegmentejo kaj en la ĝardeno, kaj ŝi restis eksterdome la tutan nokton. Poste okazis la granda brulo, pri kiu vi aŭdis. La domo, la ĉevalejo kaj la bovinejo forbrulis, kaj tio en cirkonstancoj, kiuj vekis sus-
 
 pektojn pri vola bruligo, ĉar la malfeIiĉo venis en la
 
@@ -2043,9 +1999,7 @@ Ne trinku pli multe!
 
 La fraŭlino Ho, ĉu tio gravas! — Ni estis sen hejmo kaj devis dormi en la veturiloj. Mia patro ne sciis, kie ricevi monon
 
-por la rekonstruo de la domoj. Tiam la patrino proponis al li pruntepreni de amiko el ŝia juneco, brik-
-
-fabrikisto en la proksimaĵo. La patro prunteprenis,
+por la rekonstruo de la domoj. Tiam la patrino proponis al li pruntepreni de amiko el ŝia juneco, brikfabrikisto en la proksimaĵo. La patro prunteprenis,
 
 sed ne bezonas pagi procentaĵon, kio mirigas lin. Kaj
 
@@ -2174,9 +2128,7 @@ La lago de Komo estas pluvnesto, kaj mi tie ne vidis
 
 oranĝojn ekster la spicobutikoj; sed ĝi estas bona loko por fremduloj, ĉar estas tie multe da somerdomoj
 
-luigataj al geamantoj, kaj tio estas tre profitodona industrio — ĉu vi scias kial? Ho, ili faras sian lukontrak-
-
-ton por duonjaro kaj tamen post tri semajnoj ili foriras!
+luigataj al geamantoj, kaj tio estas tre profitodona industrio — ĉu vi scias kial? Ho, ili faras sian lukontrakton por duonjaro kaj tamen post tri semajnoj ili foriras!
 
 La fraŭlino naive
 
@@ -2249,9 +2201,7 @@ La fraŭlino ĉu vi povas certi, ke ne?
 
 Jean
 
-Vi ne povas certi pri la malo, ĉar ni ne starigas genealogian registron — krom ĉe la polico! Sed pri via ge-
-
-nealogio mi legis en libro sur la tablo de la salono. ĉu
+Vi ne povas certi pri la malo, ĉar ni ne starigas genealogian registron — krom ĉe la polico! Sed pri via genealogio mi legis en libro sur la tablo de la salono. ĉu
 
 vi scias, kiu estis via fonda patro? Li estis muelisto, ĉe kies edzino la reĝo dormis unu nokton dum la dana
 
@@ -2580,13 +2530,9 @@ Kion?
 
 Kristin
 
-Ja-ja! Vi estas sendube bona, sed estas diferenco inter homoj kaj homoj, ĉiuokaze. — Ne, tion mi neni-
+Ja-ja! Vi estas sendube bona, sed estas diferenco inter homoj kaj homoj, ĉiuokaze. — Ne, tion mi neniam povos forgesi. — La fraŭlino, kiu estis tiel fiera,
 
-am povos forgesi. — La fraŭlino, kiu estis tiel fiera,
-
-tiel akra al viroj, ke oni neniam volis kredi ke ŝi fordonos sin — kaj al tiaspeculo! ŝi kiu preskaŭ pafmorti-
-
-gis Dianan, la kompatindan, ĉar ŝi kuris kun la mopso
+tiel akra al viroj, ke oni neniam volis kredi ke ŝi fordonos sin — kaj al tiaspeculo! ŝi kiu preskaŭ pafmortigis Dianan, la kompatindan, ĉar ŝi kuris kun la mopso
 
 de la barilgardisto! — Jes, mi diras! — Sed ĉi tie mi ne
 
@@ -2868,9 +2814,7 @@ tiam mi ĉion rakontos! ĉion! Ho estos agrable atingi
 
 finon — ke nur la fino venu! — Kaj poste lin frapos
 
-apopleksio kun morto! — Tiel la fino nin trafos ĉiujn — poste venos la trankvilo — la ripozo! — la eter-
-
-na ripozo! — Tiel la blazono frakasiĝos sur la ĉerko —
+apopleksio kun morto! — Tiel la fino nin trafos ĉiujn — poste venos la trankvilo — la ripozo! — la eterna ripozo! — Tiel la blazono frakasiĝos sur la ĉerko —
 
 la grafa gento estingiĝos kaj la lakea gento daŭrigos
 
@@ -2935,9 +2879,7 @@ tio mi ne zorgas, ĉar ne estas mia afero. Sed se ŝi celas logi lin forkuri, mi
 
 La fraŭlino treege nervoze
 
-Penu nun esti trankvila kaj aŭskultu. min! Mi ne povas resti ĉi tie kaj Jean ne povas resti ĉi tie — ni de-
-
-vas forveturi.
+Penu nun esti trankvila kaj aŭskultu. min! Mi ne povas resti ĉi tie kaj Jean ne povas resti ĉi tie — ni devas forveturi.
 
 Kristin
 
@@ -2972,15 +2914,11 @@ foriros por vidi la mondon. Vi tute ne povas supozi,
 
 kiel plezure estas vojaĝi per vagonaro — senĉese novaj homoj — novaj landoj — kaj jen ni alvenos al
 
-Hamburgo kaj vidos la zoologian ĝardenon preterpasante — tion plaĉos al vi — kaj poste ni iros en te-
-
-atron por aŭdi operon — kaj kiam ni venos al Munkeno estos tie la muzeoj, kaj tie estas Rubens kaj Raf-
+Hamburgo kaj vidos la zoologian ĝardenon preterpasante — tion plaĉos al vi — kaj poste ni iros en teatron por aŭdi operon — kaj kiam ni venos al Munkeno estos tie la muzeoj, kaj tie estas Rubens kaj Raf-
 
 faelo, la grandaj pentristoj. Vi ja aŭdis pri Munkeno,
 
-kie la reĝo Ludoviko loĝis — la reĝo, vi scias, kiu freneziĝis — kaj jen ni vidos lian palacon — li havas an-
-
-koraŭ palacojn, kiuj estas faritaj kiel en la fabeloj —
+kie la reĝo Ludoviko loĝis — la reĝo, vi scias, kiu freneziĝis — kaj jen ni vidos lian palacon — li havas ankoraŭ palacojn, kiuj estas faritaj kiel en la fabeloj —
 
 kaj de tie ne estas malproksime al Svisujo — kun la
 
@@ -2988,9 +2926,7 @@ Alpoj — imagu al vi la Alpojn neĝokovritaj dum somermezo — kaj tie kreskas 
 
 estas verdaj la tutan jaron —
 
-Jean vidiĝas en la dekstra kuliso, akriganta sian razilon per rimeno, kiun li tenas inter la dentoj kaj la mal-
-
-dekstra mano; aŭskultas kontenta la interparoladon
+Jean vidiĝas en la dekstra kuliso, akriganta sian razilon per rimeno, kiun li tenas inter la dentoj kaj la maldekstra mano; aŭskultas kontenta la interparoladon
 
 kaj kapobalancetas konsente iom post iom.
 
@@ -3023,9 +2959,7 @@ vi komprenas — tiajn homojn oni facile
 
 malrapidiĝas
 
-kaptas — kaj poste ni riĉiĝos — kaj konstruos kampodomon ĉe la lago de Komo — tie ja iom pluvas oka-
-
-ze — sed
+kaptas — kaj poste ni riĉiĝos — kaj konstruos kampodomon ĉe la lago de Komo — tie ja iom pluvas okaze — sed
 
 malförtiĝas
 
@@ -3179,9 +3113,7 @@ Kristin
 
 Estas mia viva kredo envere, kaj estas mia infaneca
 
-kredo, kiun mi konservis el mia juneco, fraŭlino Julie. Kaj tie kie la peko superfluas, tie ankaŭ superflu-
-
-os la pardono!
+kredo, kiun mi konservis el mia juneco, fraŭlino Julie. Kaj tie kie la peko superfluas, tie ankaŭ superfluos la pardono!
 
 La fraŭlino Ho, se mi havus vian kredon! Ho, se —
 
@@ -3362,9 +3294,7 @@ mi ne povas ordoni al vi — kaj nun, post kiam la grafo
 
 parolis al mi — mi ne ĝuste povas klarigi tion, sed —
 
-oh, estas la diabla servisto, kiu troviĝas en mia dorso! — mi kredas, ke se la grafo nun venus — kaj ord-
-
-onus al mi tranĉi mian kolon, mi tion tuj farus!
+oh, estas la diabla servisto, kiu troviĝas en mia dorso! — mi kredas, ke se la grafo nun venus — kaj ordonus al mi tranĉi mian kolon, mi tion tuj farus!
 
 La fraŭlino ŝajnigu do, ke vi estas li kaj ke mi estas vi! — Vi ja povis antaŭ momento ludi tiel bone, kiam vi genu-fleksis — tiam vi estis la nobelulo — aŭ — ĉu vi neniam estis en la teatro kaj vidis la magnetiziston? —
 

@@ -1694,10 +1694,7 @@ Li estas prava.
 Sciu, Jakobo, vi kaj viaj similaj, ke tablo kovrita per troa viando estas insido, por montri sin amiko de siaj gastoj, estas bezonate, ke modereco regu ĉe la manĝo, kaj, laŭ la diro de antikva saĝulo: Oni devas manĝi por vivi kaj ne vivi por manĝi.
 
 
-Ha! Kiel bone dirita estas tio ĉi! Proksimiĝu, por ke mi vin kisu pro tiu parolo. Tio estas la plej bela sentenco, kiun mi iam aŭ-
-
-
-dis: Oni devas vivi por manĝi, kaj ne manĝi por vi . . . Ne, ne estas tiel. Kiel vi diras?
+Ha! Kiel bone dirita estas tio ĉi! Proksimiĝu, por ke mi vin kisu pro tiu parolo. Tio estas la plej bela sentenco, kiun mi iam aŭdis: Oni devas vivi por manĝi, kaj ne manĝi por vi . . . Ne, ne estas tiel. Kiel vi diras?
 
 
 Ke oni devas manĝi por vivi kaj ne vivi por manĝi.
@@ -1924,9 +1921,7 @@ Sed ĉu vi eksciis, kiu li estas?
 Ne, mi ne scias, kiu li estas, sed mi scias, ke li havas mienon tian, ke oni lin amu, ke, se oni lasus min elekti, mi lin akceptus prefere al iun ajn, kaj ke li ne malmulte kunhelpas, por igi min rigardi kiel teruran turmentilon la edzon, kiun oni volas doni al mi.
 
 
-He! ĉiuj tiuj blonduloj estas agrablaj, kaj babiladas tre lerte; sed plej multaj estas malriĉaj kiel ratoj. Kaj estas pli bone por vi preni maljunan edzon, kiu donos al vi multe da posedaĵo. Mi konfesas, ke la sentoj ne trovas ĉe tiuj tiel grandan plezuron, kaj ke oni devas ja suferi kelkajn negravajn naŭzaĵojn kun tia edzo, sed tio ne longe daŭ-
-
-ros, kaj kredu al mi, lia morto baldaŭ ebli-gos al vi preni alian edzon pli amindan, kiu rebonigos ĉion.
+He! ĉiuj tiuj blonduloj estas agrablaj, kaj babiladas tre lerte; sed plej multaj estas malriĉaj kiel ratoj. Kaj estas pli bone por vi preni maljunan edzon, kiu donos al vi multe da posedaĵo. Mi konfesas, ke la sentoj ne trovas ĉe tiuj tiel grandan plezuron, kaj ke oni devas ja suferi kelkajn negravajn naŭzaĵojn kun tia edzo, sed tio ne longe daŭros, kaj kredu al mi, lia morto baldaŭ ebli-gos al vi preni alian edzon pli amindan, kiu rebonigos ĉion.
 
 
 Dio mia! Frozino, estas stranga situacio kiam, por fariĝi feliĉa, oni devas deziri aŭ atendi ies morton! Kaj morto ne konformiĝas al ĉiuj niaj projektoj.
@@ -2054,9 +2049,7 @@ Vidu kia frenezo! Li daŭrigas ankoraŭ pli forte.
 Denove! ĉu vi faros la komplezon ŝanĝi vian manieron paroli?
 
 
-Nu! ĉar vi volas, ke mi parolu alimaniere: Permesu, fraŭlino, ke mi prenu ĉi tie la lokon de mia patro, kaj konfesu al vi, ke mi neniam vidis en la mondo ion same ĉarman kiel vi, ke mi nenion povas imagi egalan al la ĝojo plaĉi al vi, kaj ke la titolo de edzo via estas gloro kaj feliĉo, kiujn mi preferus al la sorto de la plej grandaj princoj de la tero. Jes, fraŭlino, la feliĉo posedi vin estas, laŭ mia opinio, la plej bela el ĉiuj feli-
-
-ĉoj, al tio celas ĉiuj miaj deziroj. Nenio estas, kion mi ne estus kapabla fari por tiel trezora akiro, kaj la plej potencaj kontraŭaĵoj . . .
+Nu! ĉar vi volas, ke mi parolu alimaniere: Permesu, fraŭlino, ke mi prenu ĉi tie la lokon de mia patro, kaj konfesu al vi, ke mi neniam vidis en la mondo ion same ĉarman kiel vi, ke mi nenion povas imagi egalan al la ĝojo plaĉi al vi, kaj ke la titolo de edzo via estas gloro kaj feliĉo, kiujn mi preferus al la sorto de la plej grandaj princoj de la tero. Jes, fraŭlino, la feliĉo posedi vin estas, laŭ mia opinio, la plej bela el ĉiuj feliĉoj, al tio celas ĉiuj miaj deziroj. Nenio estas, kion mi ne estus kapabla fari por tiel trezora akiro, kaj la plej potencaj kontraŭaĵoj . . .
 
 
 Moderigu vin, mia filo, mi petas.

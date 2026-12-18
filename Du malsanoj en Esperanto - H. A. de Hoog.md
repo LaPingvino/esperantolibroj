@@ -142,9 +142,7 @@ konjunkcia adverbo.
 
 Mi scias kiel tio estas farata. Ni vidis kiel unu cigno frapis per siaj flugiloj la marmoran rokon. (”Fabeloj” de And.).
 
-Faru kiel oni ordonas al vi. Vidu kiel bona estas la Eternulo (Ps. 34: 8). Maria rigardis kiel la maljuna mano trans-
-
-kuras la paperon (Fab. de And.).
+Faru kiel oni ordonas al vi. Vidu kiel bona estas la Eternulo (Ps. 34: 8). Maria rigardis kiel la maljuna mano transkuras la paperon (Fab. de And.).
 
 §5
 
@@ -315,9 +313,7 @@ estas ekstreme vulgare”.
 
 Aliaj kontestas tion pro la simpla fakto ke la lingvofaranta
 
-amaso ne sekvas tiun regulon! Gaja ŝercemulo kiel Prof. Leacock ridindigas la nenecesan distingon, kaj ĉiu povas konklu-
-
-di ke la simileco inter prepozicioj kaj konjunkcioj estas tiel granda ke estas ofte tute neeble distingi inter ambaŭ specoj.
+amaso ne sekvas tiun regulon! Gaja ŝercemulo kiel Prof. Leacock ridindigas la nenecesan distingon, kaj ĉiu povas konkludi ke la simileco inter prepozicioj kaj konjunkcioj estas tiel granda ke estas ofte tute neeble distingi inter ambaŭ specoj.
 
 Esperantistoj evidente estas tro seriozaj por akcepti ion
 
@@ -351,9 +347,7 @@ Ni simple difinu:
 
 Kiel estas struktur-vorto i. a. uzata por esprimi komparojn.
 
-Tia elirpunkto ŝparos al ni la superlogikaĵojn de nia tempo. ĉar la simpleco de la Zamenhofa kiel ne plaĉas kaj kon-
-
-tentigas kelkajn malmodernajn modernulojn.
+Tia elirpunkto ŝparos al ni la superlogikaĵojn de nia tempo. ĉar la simpleco de la Zamenhofa kiel ne plaĉas kaj kontentigas kelkajn malmodernajn modernulojn.
 
 Kaj kiel sekvo aperas la monstraĵoj: homo-kia-mi, larĝakiom-manplato, dika-kia-porko, peza-kiom-fero.
 
@@ -392,9 +386,7 @@ nuancoj havas formon tute difinitan kaj precizan” (Let. de Z.
 
 73). *)
 
-Mi scias ke la ”Londona Biblio” ne havas precize la originalan Zamenhofan tekston, sed komparante grandajn par-
-
-tojn de tiu biblio kun la originala teksto, mi trovis ke la ŝanĝoj de la Londona komitato nenie koncernis la t.n. tabelvortojn.
+Mi scias ke la ”Londona Biblio” ne havas precize la originalan Zamenhofan tekston, sed komparante grandajn partojn de tiu biblio kun la originala teksto, mi trovis ke la ŝanĝoj de la Londona komitato nenie koncernis la t.n. tabelvortojn.
 
 Ankaŭ la teksto de ”Fabeloj” estas, post la morto de Za-
 
@@ -415,9 +407,7 @@ La kompara senco de kiel ne estas ĉiam same klara.
 
 Oni povus distingi multajn kazojn.
 
-Por atingi mian celon, mi elektis kiel elirpunkton la uzadon de kiel post substantivo akompanita de la adjektiva pro-
-
-nomo tia.
+Por atingi mian celon, mi elektis kiel elirpunkton la uzadon de kiel post substantivo akompanita de la adjektiva pronomo tia.
 
 Jen kelkaj ekzemploj de Zamenhof:
 
@@ -466,9 +456,7 @@ Tiaj homoj kiel via edzo (M 96) = homoj de la klaso, pri
 
 kiu via edzo estas ekzemplo.
 
-Korekti Zamenhof estas afero tre delikata. Mi tute ne volas aserti ke li neniam eraris, sed … sen ia ajn dubo li estis la plej kompetenta Esperantisto! Tio devus averti ĉiujn kiuj aŭ-
-
-dacas entrepreni tiajn korektojn!!
+Korekti Zamenhof estas afero tre delikata. Mi tute ne volas aserti ke li neniam eraris, sed … sen ia ajn dubo li estis la plej kompetenta Esperantisto! Tio devus averti ĉiujn kiuj aŭdacas entrepreni tiajn korektojn!!
 
 Nuntempe ”oni” volas kredigi al ni ke Zamenhof en ĉi tiu
 
@@ -514,15 +502,11 @@ a. korelativeco en la vortformado
 
 b. korelativeco en la sintakso.
 
-a. La vortvico ia, tia, kia, ĉia, nenia estas formita tute laŭ la sama maniero kiel ekz. ie, tie, kie, ĉie, nenie. Tial oni diras ke inter tiuj du vicoj ekzistas korelativeco. ĉiu Esperantisto scias ke en Esperanto troviĝas naŭ tiaj korelati-
-
-vaj vicoj, kiuj formas la konatan tabelon de ”korelativoj”.
+a. La vortvico ia, tia, kia, ĉia, nenia estas formita tute laŭ la sama maniero kiel ekz. ie, tie, kie, ĉie, nenie. Tial oni diras ke inter tiuj du vicoj ekzistas korelativeco. ĉiu Esperantisto scias ke en Esperanto troviĝas naŭ tiaj korelativaj vicoj, kiuj formas la konatan tabelon de ”korelativoj”.
 
 b. Sed tian korelativecon oni nepre ne intermiksu kun la sintaksa korelativeco.
 
-Sintaksa korelativeco ekzistas se du vortoj, havantaj similan sencon kaj funkcion estas uzataj paralele en reciproka de-
-
-pendeco.
+Sintaksa korelativeco ekzistas se du vortoj, havantaj similan sencon kaj funkcion estas uzataj paralele en reciproka dependeco.
 
 Ekzemploj:
 
@@ -609,9 +593,7 @@ Unualoke la elkovantoj de tiu regulo intermiksas korelativecon ĉe la formado ku
 
 Dualoke la aŭtomata sekvado de kia post tia ne povas esti
 
-ĝusta el lingva vidpunkto, ĉar aŭtomateco ne ekzistas en gramatikaj aferoj. Trialoke estas ĝuste la manko de ĉia ajn kore-
-
-lativeco kiu faras la uzadon de kia en ĉi tiuj kazoj nepardonebla eraro kontraŭ la logiko. Nome: KIA neniam povas havi
+ĝusta el lingva vidpunkto, ĉar aŭtomateco ne ekzistas en gramatikaj aferoj. Trialoke estas ĝuste la manko de ĉia ajn korelativeco kiu faras la uzadon de kia en ĉi tiuj kazoj nepardonebla eraro kontraŭ la logiko. Nome: KIA neniam povas havi
 
 prepozician funkcion.
 
@@ -710,9 +692,7 @@ Efektive, mi kredas ke imitemo ludas pli gravan rolon en la
 
 lingvouzado ol multaj supozas.
 
-Tamen alia faktoro estas ke la nova formo estas distrumpetita kiel pli logika, kaj neniu ja ŝatas esti rigardata kiel mal-logikulo. LOGIKO ja estas severa diino, multe adorata en Es-
-
-perantujo!
+Tamen alia faktoro estas ke la nova formo estas distrumpetita kiel pli logika, kaj neniu ja ŝatas esti rigardata kiel mal-logikulo. LOGIKO ja estas severa diino, multe adorata en Esperantujo!
 
 Antaŭ du jaroj mi priparolis la kazon kun unu el la verkistoj menciitaj en §18. Li donis al mi tri argumentojn:
 
@@ -720,9 +700,7 @@ Antaŭ du jaroj mi priparolis la kazon kun unu el la verkistoj menciitaj en §18
 
 ĝi estas ofte subkomprenata (§18)
 
-2. Oni povas ”kompletigi ” tiajn esprimojn per la verboformo estas, tio estas kopulo, do logike oni devas uzi la ad-
-
-jektivan formon kia anstataŭ la Zamenhofa kiel. Ni do havas:
+2. Oni povas ”kompletigi ” tiajn esprimojn per la verboformo estas, tio estas kopulo, do logike oni devas uzi la adjektivan formon kia anstataŭ la Zamenhofa kiel. Ni do havas:
 
 Zamenhof skribis: ”knabo kiel mi”
 
@@ -746,13 +724,9 @@ vidis ke inter tia kaj kiel ne ekzistas korelativeco en tiaj
 
 kazoj, do ke la uzado de tia ne povas postuli la paralelan
 
-uzadon de kia. Tio kompreneble pli forte validas se la vorto tia tute mankas. ĉi tie mi nur volas akcenti la prepozi-
+uzadon de kia. Tio kompreneble pli forte validas se la vorto tia tute mankas. ĉi tie mi nur volas akcenti la prepozician karakteron de kiel en esprimoj kiel: knabo kiel mi.
 
-cian karakteron de kiel en esprimoj kiel: knabo kiel mi.
-
-La uzado de kia ja kondukas al treege stranga lingva fenomeno. Nome: Se la esprimo ”homoj kiaj kuracistoj” estus ĝu-
-
-sta, Esperanto havus prepozicion kiun oni povus pluraligi!
+La uzado de kia ja kondukas al treege stranga lingva fenomeno. Nome: Se la esprimo ”homoj kiaj kuracistoj” estus ĝusta, Esperanto havus prepozicion kiun oni povus pluraligi!
 
 Tio estas konsekvenco de la uzado de vorto, pri kiu Zamenhof skribis ke ĝi estas pure adjektiva. (L. R. pĝ 64, 3a eld.), en funkcio kunliganta. Pure adjektiva, tio do signifas, ke en
 
@@ -793,9 +767,7 @@ singarda pri elipseco kaj kompletigo!
 
 enerale oni eliras de la malĝusta ideo ke, kiam du formoj ekzistas unu flanke de la alia, la mallonga nepre devas esti mallongigo de la longa. Kaj tio estas tre malĝusta supozo. Jam ofte lingvistoj atentigis pri la fakto ke kontraŭe la longaj formoj estas ofte plivastigoj de la mallongaj, aŭ ke ambaŭ formoj ekzistis en tre frua periodo de la koncerna lingvo. El tio sekvas ke la moderna lingvistiko ne plu parolas pri elipseco krom en okazo de nepra gramatika neceso.
 
-Ekz: En la frazo: ”Kiu estas soldato, tiu sekvu sian generalon, kiel mi” (R. 47), la esprimo ”kiel mi” ne estas komple-
-
-ta per si mem, do elipsa kaj oni povas kompletigi per ”faros”
+Ekz: En la frazo: ”Kiu estas soldato, tiu sekvu sian generalon, kiel mi” (R. 47), la esprimo ”kiel mi” ne estas kompleta per si mem, do elipsa kaj oni povas kompletigi per ”faros”
 
 aŭ per ”sekvos lin”.
 
@@ -850,9 +822,7 @@ La konkludo: ” ’estas’ estas kopulo, do kiel estas eraro”, estas eble ne
 
 Kvare: ĉu la ”kompletigo” per la verbo esti vere kaj nekontesteble estas la ĝusta? Kial ne kompletigi alimaniere?
 
-Ekz: nomo kiel Benelukso — nomo trafa kiel la nomo Benelukso; honorinda persono kiel la dekano — persono ho-
-
-norinda kiel la dekano.
+Ekz: nomo kiel Benelukso — nomo trafa kiel la nomo Benelukso; honorinda persono kiel la dekano — persono honorinda kiel la dekano.
 
 Kontraŭ tio ja povas oponi nur tiuj kelkaj unuopuloj, kiuj
 
@@ -997,9 +967,7 @@ Tial mi antaŭe citas denove la tri ekzemplojn de la rilatpronoma kiel, kiujn mi
 
 16. Oni detranĉis fajfilon de la saliko, kiel li ricevis jam de aliaj salikoj (F. 48).
 
-Mi tuj atentigas vin ke la uzado de kiel post tia por enkonduki epitetan subpropozicion estas ege malofta en la Zamen-
-
-hofa literaturo. is nun mi trovis nur ĉi tiujn tri frazojn kvankam mi traserĉis preskaŭ la tutan Zamenhofan verkaron.
+Mi tuj atentigas vin ke la uzado de kiel post tia por enkonduki epitetan subpropozicion estas ege malofta en la Zamenhofa literaturo. is nun mi trovis nur ĉi tiujn tri frazojn kvankam mi traserĉis preskaŭ la tutan Zamenhofan verkaron.
 
 Se iu el vi trovas specimenojn de la sama kazo, nepre ne
 
@@ -1007,9 +975,7 @@ forgesu informi min pri tio!
 
 Pri tiu malofteco mi cetere neniel miras. La vorto kiel, kiu
 
-estas adverbo, prepozicio aŭ konjunkcio kaj tial ne estas deklinaciebla, tute ne taŭgas por la rolo de rilata pronomo, sa-
-
-me malmulte kiel la pronomo kia taŭgus por funkcio pure
+estas adverbo, prepozicio aŭ konjunkcio kaj tial ne estas deklinaciebla, tute ne taŭgas por la rolo de rilata pronomo, same malmulte kiel la pronomo kia taŭgus por funkcio pure
 
 kunliganta (vidu §16 kaj 17).
 
@@ -1021,9 +987,7 @@ formo.
 
 Tiel: ”ni ne restigis riĉecon, kiel la homoj asertis”. Legu ĝin kun klare markita paŭzo post ”riĉecon”. Se vi havas bonan
 
-memoron flanke de sufiĉe da studemo, vi rimarkos ke tiu frazo estas de la tipo kiun mi menciis en §6 jam. Kiel estas kon-
-
-junkcio kaj la frazo havas adverban karakteron, proksimume
+memoron flanke de sufiĉe da studemo, vi rimarkos ke tiu frazo estas de la tipo kiun mi menciis en §6 jam. Kiel estas konjunkcio kaj la frazo havas adverban karakteron, proksimume
 
 kun la senco:
 
@@ -1041,9 +1005,7 @@ Nun venas la malfacilaĵoj. ”Kiel la homoj asertis” sendube kompletigas ”t
 
 kaj vi ricevos la respondon: ”Nu … kiel la homoj asertis”.
 
-La frazo estas do epiteta (adjektiva). Sed samtempe ĝi havas en si ankoraŭ multon de la adverba karaktero kiun ni tro-
-
-vis en la unua, modifita frazo.
+La frazo estas do epiteta (adjektiva). Sed samtempe ĝi havas en si ankoraŭ multon de la adverba karaktero kiun ni trovis en la unua, modifita frazo.
 
 ĉi tie ni havas unu el tiaj frazoj kun hibrida karaktero,
 
@@ -1134,9 +1096,7 @@ rimarkigojn (§34).
 
 En frazo 16 mi ne vidas ian motivon por la ne-uzado de
 
-kian. Tamen mi ne parolos pri eraro en tiu frazo, eble ke Zamenhof, verkante ĝin, sentis la adverban elementon pli for-
-
-te ol en aliaj tiaj frazoj. Nuancoj, nuancoj!
+kian. Tamen mi ne parolos pri eraro en tiu frazo, eble ke Zamenhof, verkante ĝin, sentis la adverban elementon pli forte ol en aliaj tiaj frazoj. Nuancoj, nuancoj!
 
 Fine ni trovas en Rab. pĝ. 31:
 
@@ -1485,9 +1445,7 @@ Zamenhof uzis post tiu sama kaj post la sama ĉiam kaj senescepte la pronomon ki
 
 la Esperantistaro sekvis tiun ekzemplon, kiel ĉiu povas konstati en ĉiuj libroj kaj gazetoj. ĉar tiu uzado estas nepre logika. Nome: ”la sama ” aŭ ”tiu sama” ne esprimas unualoke la
 
-komparon, sed konstatas identecon. Tia konstato kompreneble estas nur farebla post ia komparado, sed uzante ”la sam-
-
-an” aŭ ”tiun saman” oni jam preteriris en sia menso la stadion de komparado, tiel ke tio lasta kvazaŭ retiriĝas kaj la rezultato de la komparado, nome la identeco emerĝas kaj okupas
+komparon, sed konstatas identecon. Tia konstato kompreneble estas nur farebla post ia komparado, sed uzante ”la saman” aŭ ”tiun saman” oni jam preteriris en sia menso la stadion de komparado, tiel ke tio lasta kvazaŭ retiriĝas kaj la rezultato de la komparado, nome la identeco emerĝas kaj okupas
 
 la unuan lokon. (Kp §30)
 
@@ -1534,9 +1492,7 @@ la sama lando kaj je la sama dato kiel la Olimpaj Ludoj.”
 
 Nun la sama historio en ”pli logika” formo(!!):
 
-Petro estas alta kia giganto, li estas filo de la sama popolo kies mi, kaj loĝas en la sama urbo kie mi, kie li vizitis la saman lernejon kiun mi. Dum la pasinta somero li intencis vo-
-
-jaĝi en la saman regionon kien mi, eĉ je la sama tempo kiam
+Petro estas alta kia giganto, li estas filo de la sama popolo kies mi, kaj loĝas en la sama urbo kie mi, kie li vizitis la saman lernejon kiun mi. Dum la pasinta somero li intencis vojaĝi en la saman regionon kien mi, eĉ je la sama tempo kiam
 
 mi, sed li devis rezigni tiun intencon pro la sama kaŭzo kial
 
@@ -1563,9 +1519,7 @@ Vi skribas: ”Kvankam mi volonte kredas ke via rubriko estas interesa por teori
 
 Kara amiko, mi komprenas vian plendon, sed vi estas
 
-malprava pensante ke mia kiel-traktato havas nur teorian valoron. Kontraŭe, ĝia praktika valoro povas esti granda. Mul-
-
-taj praktikaj Esperantistoj ja apenaŭ kuragas paroli aŭ verki
+malprava pensante ke mia kiel-traktato havas nur teorian valoron. Kontraŭe, ĝia praktika valoro povas esti granda. Multaj praktikaj Esperantistoj ja apenaŭ kuragas paroli aŭ verki
 
 en Esperanto, ĉar ili malkovris ke tiu lingvo estas treege malfacila kaj postulas multe pli da cerbostreĉo ol la naturaj lingvoj. Tion kaŭzas la perfektigistoj kaj reformistoj, kiuj, sub la ŝajno de logiko, trudas al la lingvo pezecon kaj apenaŭ trans-salteblajn barojn. El miaj ĝisnunaj artikoloj vi povas distili
 
@@ -1709,9 +1663,7 @@ estas: LOGIKO!!
 
 §43
 
-ĉu la predikativa kiel-esprimo vere prezentas al ni novan kazon? ĉu estas diferenco inter: homo kiel mia patro kaj: Li es-
-
-tas kiel mia patro. Mi opinias ke jes. Tio certe estas la kaŭzo ke nur la ĝisostaj kia-istoj uzas kia en la predikativoj, dum, kiel ni vidis, la uzado de kia en la kiel-suplementoj jam fariĝis preskaŭ ĝenerala (§18).
+ĉu la predikativa kiel-esprimo vere prezentas al ni novan kazon? ĉu estas diferenco inter: homo kiel mia patro kaj: Li estas kiel mia patro. Mi opinias ke jes. Tio certe estas la kaŭzo ke nur la ĝisostaj kia-istoj uzas kia en la predikativoj, dum, kiel ni vidis, la uzado de kia en la kiel-suplementoj jam fariĝis preskaŭ ĝenerala (§18).
 
 La diferenco inter la du esprimoj estas paralela kun la diferenco inter la epiteta adjektivo kaj la predikativa (la alta arbo — la arbo estas alta).
 
@@ -2056,9 +2008,7 @@ kazoj Zamenhof ĉiam uzis la adverban formon: a) resti kun
 
 leono estas danĝere (infinitiva subjekto)
 
-(Ekz. §7). b) estus tre bele ke mi iru al la fonto (propozicia subjekto) (Ekz. §19). c) ĉu estas varme? (sensubjekta fra-
-
-zo) (Ekz. §25).
+(Ekz. §7). b) estus tre bele ke mi iru al la fonto (propozicia subjekto) (Ekz. §19). c) ĉu estas varme? (sensubjekta frazo) (Ekz. §25).
 
 Trie mi mencias la heziton inter adverbo kaj adjektivo ĉe
 
@@ -2076,13 +2026,9 @@ Sufiĉe por pruvi ke en la predikativoj ekzistas ĉe Zamenhof
 
 ia ŝanceliĝado inter adverbo kaj adjektivo. Kelkaj gramatikistoj provis klarigi tion per ”influoj de la rusa lingvo”, en kiu la predikativa adjektivo havas alian formon ol la epiteta (dom nov = (la) domo estas nova; dom novyj — (la) nova domo).
 
-Tiu ”neŭtra adjektivo” povas ankaŭ roli kiel adverbo (Plena Gr. §196). Nu, mi neniam kontestos ke Zamenhof estis el-
+Tiu ”neŭtra adjektivo” povas ankaŭ roli kiel adverbo (Plena Gr. §196). Nu, mi neniam kontestos ke Zamenhof estis elmetita al fortaj influoj de sia patrina lingvo, tamen mi kredas ke en ĉi tiu kazo la radikoj iras pli profunden. Nome: la predikativo havas logike kaj psikologi(k)e mezan pozicion inter la epitetoj kaj la adjektoj, alivorte ĝi estas duonadjektiva, duon-adverba.
 
-metita al fortaj influoj de sia patrina lingvo, tamen mi kredas ke en ĉi tiu kazo la radikoj iras pli profunden. Nome: la predikativo havas logike kaj psikologi(k)e mezan pozicion inter la epitetoj kaj la adjektoj, alivorte ĝi estas duonadjektiva, duon-adverba.
-
-La ruslingva ”neŭtra adjektivo” estas nur la ekstera manifestiĝo de tiu lingvistika ”leĝo”. Anstataŭ imputi la Zamenho-
-
-fan ”ŝanceliĝadon” al la rusa lingvo, estas multe pli bone rekoni ke Zamenhof lasis sin influi de tiu sama lingvistika leĝo kiu en la rusa lingvo trovis sian eksteran stampon en la ”neŭ-
+La ruslingva ”neŭtra adjektivo” estas nur la ekstera manifestiĝo de tiu lingvistika ”leĝo”. Anstataŭ imputi la Zamenhofan ”ŝanceliĝadon” al la rusa lingvo, estas multe pli bone rekoni ke Zamenhof lasis sin influi de tiu sama lingvistika leĝo kiu en la rusa lingvo trovis sian eksteran stampon en la ”neŭ-
 
 tra adjektivo”. Ni ja vidas similajn fenomenojn en ne-slavaj
 
@@ -2142,9 +2088,7 @@ por la predikativo krom en la tri kazoj de §48.
 
 Sed ni neniam forgesu ke tio estas praktika regulo kaj neniom pli ol tio. i ne estas logika, ĉar ĝi ja ignoras la apartan karakteron de la predikativo.
 
-Iam mi legis ke la finna lingvo havas kvar diversajn formojn por la predikativo. Tio devas averti nin ke ni ne rigar-
-
-du la predikativon nur el okcident-eŭropa gramatika vidpunkto, kiu vidpunkto estas tre ofte sub la forta influo de la tradiciaj latin-devenaj lingvo-konceptoj.
+Iam mi legis ke la finna lingvo havas kvar diversajn formojn por la predikativo. Tio devas averti nin ke ni ne rigardu la predikativon nur el okcident-eŭropa gramatika vidpunkto, kiu vidpunkto estas tre ofte sub la forta influo de la tradiciaj latin-devenaj lingvo-konceptoj.
 
 §51
 
@@ -2203,10 +2147,7 @@ pĝ 123).
 
 §53
 
-Tiu korektado de Dro Zamenhof, kvankam nepra konsekvenco de la kia-ismo, malhavas ĉian bazon. Eĉ la ”kompleti-
-
-
-go” per estas, al kiu oni atribuas tian grandan valoron (§§19, 23, 45-51), ne povas aplikiĝi en ĉi tiu kazo.
+Tiu korektado de Dro Zamenhof, kvankam nepra konsekvenco de la kia-ismo, malhavas ĉian bazon. Eĉ la ”kompletigo” per estas, al kiu oni atribuas tian grandan valoron (§§19, 23, 45-51), ne povas aplikiĝi en ĉi tiu kazo.
 
 Tamen: Jen ilia klarigo: Aspekti estas kopulo, ĝi apartenas
 
@@ -2565,9 +2506,7 @@ Laŭ la prezidanto de nia Akademio regas inter la Esperantistoj infekta malsano 
 
 Efektive! i ofte infektas la samajn personojn kiuj jam suferas de la kia-ismo, sed estas eĉ pli disvastiĝinta ol la lasta. Kia feliĉo ke tiuj kiom-istoj ankoraŭ ne atentis la grad-espriman
 
-valoron de multaj kiel-adjektoj! ĉar tuj post kiam ili malkovros tion, ilia logiko devigos ilin ŝanĝi centojn da Zamenho-
-
-faĵoj, skribante ekz.: Li furiozas kiom apro; la perlo lumas kiom
+valoron de multaj kiel-adjektoj! ĉar tuj post kiam ili malkovros tion, ilia logiko devigos ilin ŝanĝi centojn da Zamenhofaĵoj, skribante ekz.: Li furiozas kiom apro; la perlo lumas kiom
 
 
 stelo! ĉar prave diris Goethe: ”En ag’ malbona kuŝas tiu ĉi
@@ -2669,9 +2608,7 @@ prox. (Let. de Zam. Il: 48)
 
 3. … tiu haladzo, kiun tuj rimarkigis homoj tiel diferencaj kiaj S-roj Aymonier kaj von Wahl … (Let. de Zam.ll: 47).
 
-En la unua frazo la vorto ”formojn” ne havas akompanantan adjektivon, en la dua frazo ”punktojn” estas akompa-
-
-nata de la antaŭstaranta adjektivo ”akcesorajn”, kaj la komparo ”kiaj minme, ultre aŭ prox” rilatas al la tutaĵo ”akcesoraj punktoj”. Sed en la tria frazo la adjektivo (diferencaj) staras malantaŭe, estas determinita de la vorto tiel, kaj la komparo
+En la unua frazo la vorto ”formojn” ne havas akompanantan adjektivon, en la dua frazo ”punktojn” estas akompanata de la antaŭstaranta adjektivo ”akcesorajn”, kaj la komparo ”kiaj minme, ultre aŭ prox” rilatas al la tutaĵo ”akcesoraj punktoj”. Sed en la tria frazo la adjektivo (diferencaj) staras malantaŭe, estas determinita de la vorto tiel, kaj la komparo
 
 (kiaj Aymonier kaj von Wahl) rilatas nur la adjektivo. Se Prof.
 
@@ -2728,10 +2665,7 @@ por la unua fojo, li povus diri: ”La floroj estas blankaj”, kaj, vidante la 
 
 En skribita lingvo oni tiam uzus komon post blankaj, tiel:
 
-La floroj estas blankaj, kiel neĝo estas. (Notu bone ke miskompreno estas neebla, nur se la infanoj scias ke temas pri ko-75
-
-
-loroj. Se ili ne scius tion, ili povus kompreni ke la floroj estas ekz. malvarmaj, ĉar ”kiel neĝo estas” tute ne diras, kiu eco de neĝo estas aludita!) Sed en blanka kiel neĝo la kiel-esprimo
+La floroj estas blankaj, kiel neĝo estas. (Notu bone ke miskompreno estas neebla, nur se la infanoj scias ke temas pri koloroj. Se ili ne scius tion, ili povus kompreni ke la floroj estas ekz. malvarmaj, ĉar ”kiel neĝo estas” tute ne diras, kiu eco de neĝo estas aludita!) Sed en blanka kiel neĝo la kiel-esprimo
 
 tute ne havas kiel funkcion difini la nocion blanka. i havas
 
@@ -2860,9 +2794,7 @@ Nederlando”, sur pĝ. 50: ”grandaj kiom manplato” (kp Ps 39:
 
 5).
 
-Sufiĉe por averti kontraŭ tiaj ekscesaj konsekvencoj. ŝajnas al mi plej bone trakti la tiom-kiom-problemon en sia tu-
-
-teco kiel duan parton de ĉi tiu traktato.
+Sufiĉe por averti kontraŭ tiaj ekscesaj konsekvencoj. ŝajnas al mi plej bone trakti la tiom-kiom-problemon en sia tuteco kiel duan parton de ĉi tiu traktato.
 
 
 XV
@@ -2927,9 +2859,7 @@ Kaj kial, kial?? Mi vere ne scias kio estas la utilo de tiu
 
 ŝanĝo en la vortuzo, kiu estas nek bela, nek klara. Oni eĉ povas nomi ĝntraŭ-fundamenta, ĉar ŝanĝi la signifojn de
 
-la korelativa tabelo ja ne estas nura enkonduko de neologismoj. Mi povas vidi la fenomenon nur kiel senpripensan imi-
-
-tadon de malbona ekzemplo. Sed espereble la konstato de la
+la korelativa tabelo ja ne estas nura enkonduko de neologismoj. Mi povas vidi la fenomenon nur kiel senpripensan imitadon de malbona ekzemplo. Sed espereble la konstato de la
 
 malsano jam estos utila por la kuracado. ĉiu Esperantisto
 
@@ -3007,9 +2937,7 @@ sablo” kaj ne havis iajn pozitivajn rezultatojn.
 
 Plue restas la fakto ke la nuna situacio strange impresas
 
-eksterulojn kaj novulojn. Iu nova Esperantisto, leginte ”kiomistan” libron petis de mi klarigon en jena formo: ”ĉu la tra-
-
-dukinto eble skribas alian dialekton de Esperanto?”
+eksterulojn kaj novulojn. Iu nova Esperantisto, leginte ”kiomistan” libron petis de mi klarigon en jena formo: ”ĉu la tradukinto eble skribas alian dialekton de Esperanto?”
 
 Tial ŝajnas al mi konsilinde trakti la temon denove. Tion
 
@@ -3086,9 +3014,7 @@ Oni do scias kiom pli alta ĝi estas; kaj per tio scias ankaŭ:
 
 kiom alta ĝi estas.
 
-Tiu ĉi ekzemplo ŝajnas al ni (t. e. Degenkamp) sufiĉa pruvo, ke la iom-korelativoj logike havas la signifon de gra-
-
-do.”
+Tiu ĉi ekzemplo ŝajnas al ni (t. e. Degenkamp) sufiĉa pruvo, ke la iom-korelativoj logike havas la signifon de grado.”
 
 
 §73
@@ -3105,9 +3031,7 @@ difinitan kaj precizan” (Let. de Z. I 73), ni devas esti iom mo-destaj. Almena
 
 eraremo aŭ neĝusteco, antaŭ ol esplori detale la koncernajn
 
-punktojn. Se el tiaj esploroj evidentiĝas ke Zamenhof senpripense, kvazaŭ kaprice, elektis jen iel-formojn jen iom-for-
-
-mojn, nur tiam, kaj ne pli frue ol tiam ni povas konkludi al
+punktojn. Se el tiaj esploroj evidentiĝas ke Zamenhof senpripense, kvazaŭ kaprice, elektis jen iel-formojn jen iom-formojn, nur tiam, kaj ne pli frue ol tiam ni povas konkludi al
 
 nekonsekvenceco. Sed eĉ tiam ni gardu nntraŭ tro rapidaj konkludoj aŭ tro facilaj ĝeneraligoj.
 
@@ -3171,9 +3095,7 @@ mediti iom pri tiuj problemoj (id. 245); altranĉadon mi
 
 iom scias (Marta 109).
 
-6. iom plus adjektivo (adverbo) por esprimi gradon: Iom varmeta, iom strange, iom longa, iom malnova, iom mal-
-
-proksimen.
+6. iom plus adjektivo (adverbo) por esprimi gradon: Iom varmeta, iom strange, iom longa, iom malnova, iom malproksimen.
 
 7. La esprimo iom-post-iom, kiu tamen ne esprimas la gradon mem, sed la laŭgradan iradon de iu proceso.
 
@@ -3277,9 +3199,7 @@ Resume ni povas diri:
 
 Iom esprimas nedifinitan kvanton, limigitan tamen unuflanke de multe, aliflanke de malmulte.
 
-En akordo kun la lingvaj kutimoj de multaj Eŭropaj popoloj, Zamenhof uzis tiun iom, kun ĝia speciala nuanco, an-
-
-kaŭ por esprimi gradon. Tion li faris konscie kaj poste aplikis ĝin tre konsekvence.
+En akordo kun la lingvaj kutimoj de multaj Eŭropaj popoloj, Zamenhof uzis tiun iom, kun ĝia speciala nuanco, ankaŭ por esprimi gradon. Tion li faris konscie kaj poste aplikis ĝin tre konsekvence.
 
 uste pro ĝia speciala senco oni ne povas uzi la vorton
 
@@ -3352,9 +3272,7 @@ Progr. 1948 pĝ 73).
 La sekvo estas ke, kondamnante frazon kiel: ”ŝi neniam
 
 
-kriis tiom terure kiom ĵus” (Perfido 35), oni ricevas la respondon: ”Sed, ĉu vi ne scias ke Zamenhof mem ne estis konsekvenca?” Tial mi ripetas kun granda emfazo: Zamenhof ne-
-
-niam uzis tiom plus adjektivo (adverbo) plus kiom, sekvatan
+kriis tiom terure kiom ĵus” (Perfido 35), oni ricevas la respondon: ”Sed, ĉu vi ne scias ke Zamenhof mem ne estis konsekvenca?” Tial mi ripetas kun granda emfazo: Zamenhof neniam uzis tiom plus adjektivo (adverbo) plus kiom, sekvatan
 
 de alia frazparto, en frazoj kiel la ĉi-supraj.
 
@@ -3409,9 +3327,7 @@ aŭ pomojn, anstataŭ kafo aŭ kafon, kvar metroj da aŭ de tiu
 
 ĉi ŝtofo. ĉar la tiom-kiom-ismo grave ŝanĝas la tutan aspekton de nia lingvo kaj impresas ĉiun kiel nova dialekto.
 
-Kiel ajn estu: La kiom-istoj ignoris el tiu sama Fundamento la gravan admonon, kiu koncernas ĝuste ĝian duan punk-
-
-ton, la ”perfektigadon” per novaj reguloj:
+Kiel ajn estu: La kiom-istoj ignoris el tiu sama Fundamento la gravan admonon, kiu koncernas ĝuste ĝian duan punkton, la ”perfektigadon” per novaj reguloj:
 
 ”Sed ni devas kompreneble esti tre singardaj kun ĉia ”perfektigado” de la lingvo: a. Ili devas tion fari ne facilanime, sed nur en okazoj de efektiva neceseco. b. fari tion povas ne apartaj personoj, sed nur ia centra institucio, kiu havos nedisputeblan aŭtoritatecon por la tuta Esperantistaro”.
 
@@ -3470,9 +3386,7 @@ Sed jam ĝenerala fariĝis inter ili la uzado:
 
 A. de tiom anstataŭ tiel antaŭ adjektivo aŭ adverbo:
 
-1. Li pendis tiom dolĉe malantaŭen. (Perl. pĝ 11); tiom strange nereale (idem 15); tiom nova (idem 24); ion tiom mal-
-
-saĝan (idem 25); k.t.p.
+1. Li pendis tiom dolĉe malantaŭen. (Perl. pĝ 11); tiom strange nereale (idem 15); tiom nova (idem 24); ion tiom malsaĝan (idem 25); k.t.p.
 
 2. tiom grava degenero (La Nevenkebla eno, pĝ 5); ne tiom
 
@@ -3531,10 +3445,7 @@ por tio adverbojn de kvanto. Ankaŭ la patrolingvo de Zamenhof, la rusa, montras
 
 trovas novan argumenton: ”Zamenhof verŝajne lasis sin influi de sia propra lingvo.”
 
-Oni tamen estu singarda kaj ne saltu al tro baldaŭaj konkludoj! Se iu lingva fenomeno estas tiel ĝenerala, tiel disvasti-97
-
-
-ĝinta, ke ni trovas ĝin en lingvoj de tre malproksima parenceco, ni povas esti preskaŭ certaj ke iu ĝenerala ”lingvistika leĝo” troviĝas ĉe la radiko, el kiu tiu fenomeno kreskas.
+Oni tamen estu singarda kaj ne saltu al tro baldaŭaj konkludoj! Se iu lingva fenomeno estas tiel ĝenerala, tiel disvastiĝinta, ke ni trovas ĝin en lingvoj de tre malproksima parenceco, ni povas esti preskaŭ certaj ke iu ĝenerala ”lingvistika leĝo” troviĝas ĉe la radiko, el kiu tiu fenomeno kreskas.
 
 La lingvoj naturaj ja ne estas tieląosaj kuiraĵoj, kiel oni
 
@@ -3677,9 +3588,7 @@ materio. Laŭ tiu principo oni mezuras ĉiajn valorojn en ĉiaj
 
 diversaj branĉoj de la fiziko.
 
-Ankaŭ en tiu sfero ni rimarkas ke la nocio ”grado” troviĝas en la sama kategorio kiel ”mezuro, forteco, kvanta, vo-
-
-lumeno, grando, nombro, proporcio, supereco” k. s., kvankam tio neniel pravigas la difinon ke ”grado estas speco de
+Ankaŭ en tiu sfero ni rimarkas ke la nocio ”grado” troviĝas en la sama kategorio kiel ”mezuro, forteco, kvanta, volumeno, grando, nombro, proporcio, supereco” k. s., kvankam tio neniel pravigas la difinon ke ”grado estas speco de
 
 kvanto.” Oni povas konstati nur, ke tiuj du nocioj kvantogrado estas inter si parencaj kaj sendube ĉiu filozofo klasos
 
@@ -3691,9 +3600,7 @@ Sed … ĉu tio havas valoron por la gramatiko de lingvoj, por
 
 la lingvistiko? Oni lasu ĉi tiun demandon penetri profunden
 
-en sian menson! Kaj tuj oni eksentos dubon. ĉar tiu demando tuŝas la kernon de la tiom-tiel disputo, de ĝia respondo de-pendos la praveco de la uzado de tiu argumento, la sola ar-
-
-gumento de la kiom-istoj:
+en sian menson! Kaj tuj oni eksentos dubon. ĉar tiu demando tuŝas la kernon de la tiom-tiel disputo, de ĝia respondo de-pendos la praveco de la uzado de tiu argumento, la sola argumento de la kiom-istoj:
 
 ”Grado estas speco de kvanto, do … grado devas esti esprimita per la kvanto-vortoj.”
 
@@ -3708,9 +3615,7 @@ debaton pri la rolo de la logiko en Esperanto. Pri tio oni jam tre (eble tro) mu
 
 Eĉ pli grava tiu ĉi eraro fariĝas, se oni kuraĝas uzi ĉe tio
 
-la vorton ”logiko”, kiel tio okazas en la disputo tiom-tiel. ĉar, se la eldiro ”grado estas speco de kvanto” jam atestas pri tre granda kaj naiva supraĵemo, la konkludo: ”do grado estu esprimota per kvanto-vortoj” liveras tipan ekzemplon de malĝusta, malkorekta koncepto pri la ideo ”lingvo”, per sia konfu-
-
-zado de nocioj semantikaj kun nocioj sintaksaj; nome: semantikaj (kategorioj de signifo) tute ne bezonas korespondi
+la vorton ”logiko”, kiel tio okazas en la disputo tiom-tiel. ĉar, se la eldiro ”grado estas speco de kvanto” jam atestas pri tre granda kaj naiva supraĵemo, la konkludo: ”do grado estu esprimota per kvanto-vortoj” liveras tipan ekzemplon de malĝusta, malkorekta koncepto pri la ideo ”lingvo”, per sia konfuzado de nocioj semantikaj kun nocioj sintaksaj; nome: semantikaj (kategorioj de signifo) tute ne bezonas korespondi
 
 kun sintaksaj kategorioj, eĉ ne povas ĉiam korespondi. Se oni
 
@@ -3737,9 +3642,7 @@ Ni prenu simplan ekzemplon:
 
 Sinjorino N. N., transloĝiĝinte de P al R, trovas ke en ŝia
 
-nova loĝloko la akvo estas ”malmola” (vidu §84). Kompreneble tio estas por ŝi tre malagrabla kaj en multaj konversacioj kun la novaj najbaroj ŝi plendas pri tiu ĝeno. Ni vidu kiamaniere ŝi povas esprimi sian indigniĝon pri la tro granda kvan-
-
-to da kalciaĵoj en la akvo. ŝi povas uzi simplan adverbon, dirante:
+nova loĝloko la akvo estas ”malmola” (vidu §84). Kompreneble tio estas por ŝi tre malagrabla kaj en multaj konversacioj kun la novaj najbaroj ŝi plendas pri tiu ĝeno. Ni vidu kiamaniere ŝi povas esprimi sian indigniĝon pri la tro granda kvanto da kalciaĵoj en la akvo. ŝi povas uzi simplan adverbon, dirante:
 
 La akvo estas tre malmola, tro malmola, iom malmola,
 
@@ -3800,13 +3703,9 @@ en konciza formo en la ĉefpropozicio la enhavon de la subpropozicio. 2e. ĝi es
 
 de tiu adjektivo.
 
-La subpropozicio esprimas ian manieron de agado aŭ suferado; tiu maniero estas — tute nature — anoncita per la ma-
+La subpropozicio esprimas ian manieron de agado aŭ suferado; tiu maniero estas — tute nature — anoncita per la manier-indika vorto tiel, kiu samtempe esprimas la gradon. Alivorte: La grado estas esprimita per ia agmaniero.
 
-nier-indika vorto tiel, kiu samtempe esprimas la gradon. Alivorte: La grado estas esprimita per ia agmaniero.
-
-Klare ni konstatas la veron de la regulo kiun ni jam trovis en §60 kaj §66: En la praktika lingvo-uzado grado kaj ma-
-
-niero ne estas disigeblaj.
+Klare ni konstatas la veron de la regulo kiun ni jam trovis en §60 kaj §66: En la praktika lingvo-uzado grado kaj maniero ne estas disigeblaj.
 
 §88
 
@@ -3847,9 +3746,7 @@ Kelkaj ilustraĵoj:
 
 maniero aŭ en perfekta grado? Ambaŭ!
 
-2. Kiel ili turmentis min! ĉu tio rilatas la manieron de turmentado aŭ la gradon? Ambaŭ! La grado (t.e. la intense-
-
-co) de la turmentado manifestiĝis per la rafinitaj manieroj de turmentado!
+2. Kiel ili turmentis min! ĉu tio rilatas la manieron de turmentado aŭ la gradon? Ambaŭ! La grado (t.e. la intenseco) de la turmentado manifestiĝis per la rafinitaj manieroj de turmentado!
 
 3. ŝi estas eksterordinarie bela. (F. Krest. 19) ĉu bela en eksterordinara maniero aŭ en eksterordinara grado? Ambaŭ:
 
@@ -3865,9 +3762,7 @@ morte laca, k.t.p. (kp. §61 k. skv.)
 
 4. ŝi sentis sin neniel trankvila (Kruit en La Perfido, 41). ĉu trankvila en nenia maniero? Aŭ maltrankvila en forta grado? Ambaŭ? ĉar ŝi estas maltrankvila en ĉiaj manieroj, tial
 
-ŝi atingas la plej grandan gradon de maltrankvileco! Atentu ke eĉ sinjoro Kruit ne skribis: ŝi sentis sin neniom tran-
-
-kvila, kvankam la gradindiko estas nekontestebla!
+ŝi atingas la plej grandan gradon de maltrankvileco! Atentu ke eĉ sinjoro Kruit ne skribis: ŝi sentis sin neniom trankvila, kvankam la gradindiko estas nekontestebla!
 
 5. ŝi sentis sin iel malvigla, io mankis al ŝi (Fab. III 107); Iel malfacile iras la afero ĉe mia diino (Marta 54). En ambaŭ
 
@@ -3948,9 +3843,7 @@ prepozicia funkcio ĝi ne povas esti anstataŭigata per kia.
 
 Kiom do havas kun kia la saman komunan trajton ke ili
 
-neniam uziĝas prepozicie. Ni jam detale priparolis tion rilate la vorton kia kaj poste vidos kian motivon Zamenhof po-
-
-vus havi por agi same rilate kiom.
+neniam uziĝas prepozicie. Ni jam detale priparolis tion rilate la vorton kia kaj poste vidos kian motivon Zamenhof povus havi por agi same rilate kiom.
 
 
 §91
@@ -4060,9 +3953,7 @@ temas pri monŝuldo).
 
 Pri tiu ĉi uzado ne ekzistas diferenco de opinioj. Mi mencias ĝin pro kompleteco kaj ĉar ĝi donas al mi okazon diri kelkajn vortojn pri la stranga argumento, kiun kelkaj oponantoj
 
-al la kiom-ismo pruntis el ĝi. Tiu argumento tekstas: ”La uzado de kiom (tiom) kiel adverbo de grado jam pro tio estas era-
-
-ra, ke kiom tute ne estas adverbo, sed numeralo!”
+al la kiom-ismo pruntis el ĝi. Tiu argumento tekstas: ”La uzado de kiom (tiom) kiel adverbo de grado jam pro tio estas erara, ke kiom tute ne estas adverbo, sed numeralo!”
 
 
 Mi ne hezitas nomi tiun argumenton absurda! Ke tiom
@@ -4093,9 +3984,7 @@ argumento montras nedefendeblan lingvo-koncepton. ĉar eĉ
 
 se ekzistus aparta klaso de numeraloj, kaj eĉ se kiom apartenus al tiu klaso, kie estas la leĝo kiu kondamnas ian vorton resti ”enkarcerita en sia vortspeco”? Vortoj, kaj precipe partik-loj, ja ne limigas sin je nur unu servo kaj la (dek) latindevenaj vortklasoj ne estas hermete fermitaj ĉeloj! Krome: ĉiu scias ke tiu dekklasa divido estas tute ne kontentiga, kaj ke eminen-taj lingvistoj pene serĉas pli bonan kadron.
 
-Tiu miskoncepto — la sankteco de la malnovaj kategorioj — jam faris multe da malbono en diskutoj inter Esperan-
-
-to-gramatikistoj. (vidu ankaŭ §11)
+Tiu miskoncepto — la sankteco de la malnovaj kategorioj — jam faris multe da malbono en diskutoj inter Esperanto-gramatikistoj. (vidu ankaŭ §11)
 
 
 §94
@@ -4247,9 +4136,7 @@ La vortoj ne tiom … kiom indikas la proporcion laŭ kiu tiuj kaŭzoj efikis: l
 
 certe estas en ia senco gradesprimo. Sed rimarku ke la gramatika interrilato inter tiom kaj kiom estas tute diferenca en ĉi tiu frazo kompare kun ekzemple frazoj 23, 24, 25 de §94. En
 
-tiuj lastaj kiom komencas subpropozicion, kiu estas anoncita per kaj kvazaŭ kunprenita en la vorto tiom en la ĉefpropo-
-
-zicio. Tiu anoncilo eĉ ne estas ĉiam necesa, vidu kiel pruvon
+tiuj lastaj kiom komencas subpropozicion, kiu estas anoncita per kaj kvazaŭ kunprenita en la vorto tiom en la ĉefpropozicio. Tiu anoncilo eĉ ne estas ĉiam necesa, vidu kiel pruvon
 
 
 frazon 26 (§94), kie ĝi mankas kaj konstatu ke ĝi povus manki
@@ -4316,23 +4203,17 @@ Malpermeso de unu el ambaŭ rimedoj malriĉigus Esperanton, ĉar forprenus la eb
 
 3. En la frazoj 5, 7, eble ankaŭ en 16, 17, 18 kaj certe denove en la frazoj 19-26 la uzado de la iom-vortoj esprimas ne
 
-stilan, sed gramatikan nuancon. La iom-vortoj tie havas limigan funkcion. (ĉi tie mi sentas la mankon de la vorto restrik-
-
-tiva en Esp-o.) En tiu funkcio ili neniel estas anstataŭigeblaj per iel-vortoj. Tiu limiga funkcio signifas ke la amplekseco de iu ago estas malvastigita inter certaj limoj, ke la valideco de iu konstato, deklaro, eldiro ne estas sen rezervoj, sed ke ĝi
+stilan, sed gramatikan nuancon. La iom-vortoj tie havas limigan funkcion. (ĉi tie mi sentas la mankon de la vorto restriktiva en Esp-o.) En tiu funkcio ili neniel estas anstataŭigeblaj per iel-vortoj. Tiu limiga funkcio signifas ke la amplekseco de iu ago estas malvastigita inter certaj limoj, ke la valideco de iu konstato, deklaro, eldiro ne estas sen rezervoj, sed ke ĝi
 
 validas nur en certa grado, nur povas aplikiĝi en specialaj kazoj, ke ĝi estas submetita al iaj plistriktigaj kondiĉoj. La nederlanda lingvo tiam uzas ”zover, voorz over, inzoverre, zoveel, voorzoveel”, la angla havas ”in so far as, as far as, so far as, in as much as”, la franca uzas (au) tant (que). Tre bonan
 
 ekzemplon ni trovas en Let. de Zam. II 202, eĉ kun parafrazo de Zamenhof mem:
 
-”Ni aŭskultis la voĉon de Cart nur tiom same kiom ni aŭskultis la voĉojn de ĉiuj aliaj Esperantistoj; ni demandis oficiale la opinion de Cart nur en tia sama grado, en kiu ni deman-
-
-dis la opinion de ĉiuj aliaj membroj.”
+”Ni aŭskultis la voĉon de Cart nur tiom same kiom ni aŭskultis la voĉojn de ĉiuj aliaj Esperantistoj; ni demandis oficiale la opinion de Cart nur en tia sama grado, en kiu ni demandis la opinion de ĉiuj aliaj membroj.”
 
 §97
 
-La vorto kiom en sia limiga funkcio ĉiam troviĝas ĉe la komeneo de limigaj subpropozicioj. (Inter krampoj: Kial tiuj pro-
-
-pozicioj ne estas menciitaj en Plena Gramatiko?) Tiuj kiomoj do ĉiam havas konjunkcian funkcion. Ekzistas nur unu ka-
+La vorto kiom en sia limiga funkcio ĉiam troviĝas ĉe la komeneo de limigaj subpropozicioj. (Inter krampoj: Kial tiuj propozicioj ne estas menciitaj en Plena Gramatiko?) Tiuj kiomoj do ĉiam havas konjunkcian funkcion. Ekzistas nur unu ka-
 
 zo en kiu tiu kiom ne estas sekvata de kompleta frazo, nome
 
@@ -4400,9 +4281,7 @@ ne estas certa pri tiu ebleco, li scias ke ĉiaj cirkonstancoj povas malhelpi ra
 
 Ankaŭ en ĉi tiu kazo Zamenhof esprimis per kiom eble
 
-specialan nuancon, kiu estas ne nur stila, sed ankaŭ gramatika. Nome: kiom estas ĉi tie adverbo de grado, sed kun spe-
-
-ciala, nome limiga, funkcio.
+specialan nuancon, kiu estas ne nur stila, sed ankaŭ gramatika. Nome: kiom estas ĉi tie adverbo de grado, sed kun speciala, nome limiga, funkcio.
 
 §98
 
@@ -4529,9 +4408,7 @@ jene: Kiom multe li pensadis pri Anjo. Sed oni nepre ne konkludu ke ”do” kie
 
 aparta, izolita kazo, rezultanta el la karaktero kaj signifo de tiom kaj kiom.
 
-ĉi tiuj tiom multe kaj kiom multe povas simple esti rigardataj kiel leksikonaj unuoj kaj oni gardu sntraŭ la jam farita miskompreno uzi ilin kiel argumenton por la tiom-kiom-
-
-ismo!
+ĉi tiuj tiom multe kaj kiom multe povas simple esti rigardataj kiel leksikonaj unuoj kaj oni gardu sntraŭ la jam farita miskompreno uzi ilin kiel argumenton por la tiom-kiomismo!
 
 §99
 
@@ -4561,10 +4438,7 @@ Por tiu ĉi uzado (ĝi estas tre malofta; la 6 ekzemploj de tiu
 
 ĉi paragrafo estas la solaj kiujn mi trovis), validas plej-grandparte la samaj konsideroj kiel por tiom multe (malmulte).
 
-Oni povus sen iu ajn malprofito por la senco ellasi la vorton same, kaj — ankaŭ tio estas pruvanta provo por la vali-
-
-
-deco de niaj rimarkigoj — en ĉiuj kvar ekzemploj oni povus
+Oni povus sen iu ajn malprofito por la senco ellasi la vorton same, kaj — ankaŭ tio estas pruvanta provo por la valideco de niaj rimarkigoj — en ĉiuj kvar ekzemploj oni povus
 
 aldoni la vorton multe.
 
@@ -4617,9 +4491,7 @@ bone la grandlitere presitajn KIEL-ojn en frazo 18 de §98, en
 
 frazoj 3, 4 kaj 6 de §99, kaj en frazoj 2, 3 kaj 4 de ĉi tiu paragrafo.
 
-Gravuru en vian cerbon: Zamenhof ne uzis tie yiomkiom, sed tiom-KIEL. Tio estas forta bato kontraŭ tiuj logiku-
-
-loj kiuj logikumas: ”Post tia nepre sekvu kia”, aŭ ”tiom povas logike nur esti sekvata de kiom”.
+Gravuru en vian cerbon: Zamenhof ne uzis tie yiomkiom, sed tiom-KIEL. Tio estas forta bato kontraŭ tiuj logikuloj kiuj logikumas: ”Post tia nepre sekvu kia”, aŭ ”tiom povas logike nur esti sekvata de kiom”.
 
 Sed tiuj ĉi ekzemploj denove pruvas ke Zamenhof malatentas tian logikon (!) rimadon! Denove, ĉar ni rimarkis tion
 
@@ -4817,9 +4689,7 @@ ni novan apartan kazon, de ĉiuj lingvoj distingitan dis-de la
 
 gradesprimo en unua instanco.
 
-Tial oni povas nur miri pri la supraĵemo per kiu iaj, kiombatalantoj volas ”logike” pruvi ke la uzado de ”tiom pli gran-
-
-da” pravigas la uzadon de ”tiom granda kiom”. Tre mankhava estas la rezono kiun ni menciis en §72 sub. 7. La aŭtoro
+Tial oni povas nur miri pri la supraĵemo per kiu iaj, kiombatalantoj volas ”logike” pruvi ke la uzado de ”tiom pli granda” pravigas la uzadon de ”tiom granda kiom”. Tre mankhava estas la rezono kiun ni menciis en §72 sub. 7. La aŭtoro
 
 bazas sin sur ekzemplo kiu esprimas nur la kvanton: ”Kiom pli
 
@@ -4848,9 +4718,7 @@ Ankoraŭ du rimarkigoj:
 
 3. La esprimo tiom … ke ĉe la kapo de iu subpropozicio
 
-havas tre apartan funkcion. Name, ĝi anoncas ke la subpropozicio mencios kaŭzon aŭ motivon (ofte surprizan aŭ neaten-
-
-ditan) de la ĉefpropozicia ago. La gradesprima valoro de tiom
+havas tre apartan funkcion. Name, ĝi anoncas ke la subpropozicio mencios kaŭzon aŭ motivon (ofte surprizan aŭ neatenditan) de la ĉefpropozicia ago. La gradesprima valoro de tiom
 
 en tiu formo estas tial treege malforta, eble eĉ duba. Plej simple estas rigardi la vortkombinon tiom pli ke kiel leksikonan
 
@@ -4905,16 +4773,11 @@ Regule tamen estas: tiel multaj kaj kiel multaj (vidu ekz.
 
 Psalmoj 3, 25, 104)
 
-Mi nepre atentigas miajn legantojn pri la ekstreme granda malofteco de tiaj ekzemploj. Ekzistas diversaj libroj de Zamenhof, en kiuj mi eĉ ne trovis unu solan ekzemplon (Mar-
-
-ta, Revizoro, Ifigenio, Maln. Test.), nur unufoje mi renkontis ĉi tiun kazon en Rabistoj, en Fabeloj II, en Fabeloj III, en Leteroj de Z. I; dufoje en Let. de Z. II, kaj en Fund. Krest.
+Mi nepre atentigas miajn legantojn pri la ekstreme granda malofteco de tiaj ekzemploj. Ekzistas diversaj libroj de Zamenhof, en kiuj mi eĉ ne trovis unu solan ekzemplon (Marta, Revizoro, Ifigenio, Maln. Test.), nur unufoje mi renkontis ĉi tiun kazon en Rabistoj, en Fabeloj II, en Fabeloj III, en Leteroj de Z. I; dufoje en Let. de Z. II, kaj en Fund. Krest.
 
 Ili preskaŭ dronas en la maro de miloj da tiel-oj en simila pozicio. Malgraŭ tio mi ne kredas ke Zamenhof uzis ilin
 
-pro manko je sinkritiko, aŭ eĉ simple pro ”forglito de la plumo”. Tio ja ne estas ebla! uste pro sia malofteco ili estas tiel frapaj ke ili kvazaŭ ”saltas en la okulon”, kaj do certe estus el-134
-
-
-kribritaj ĉe eĉ tre supraĵa tralegado aŭ korektado. Ne, Zamenhof ne eraris kaj ankaŭ ne estis devigita de ia logiko, ”kiu estis pli potenco ol lia propra modelo”. (vidu • 92)
+pro manko je sinkritiko, aŭ eĉ simple pro ”forglito de la plumo”. Tio ja ne estas ebla! uste pro sia malofteco ili estas tiel frapaj ke ili kvazaŭ ”saltas en la okulon”, kaj do certe estus elkribritaj ĉe eĉ tre supraĵa tralegado aŭ korektado. Ne, Zamenhof ne eraris kaj ankaŭ ne estis devigita de ia logiko, ”kiu estis pli potenco ol lia propra modelo”. (vidu • 92)
 
 Sed estas inverse!
 
@@ -4954,15 +4817,11 @@ Limigan nuancon ni ankaŭ trovas en n-roj 7 kaj 8. Atentu ke en n-ro 7 ne estas 
 
 5 kaj 8 verŝajne la fakto, ke ”blindigita” kaj ”prilumitaj” estas participoj, do de-verb-aĵoj, ludas ankaŭ rolon.
 
-Zamenhof estis plene konscia ke ofta uzado de tiu rimedo forprenus ĝian frapecon kaj saĝe li limigis sin je tiu kon-
-
-statita maloftegeco. Tiu estu averto por tiuj personoj, kiuj tute laŭ kaprico uzas jen tiel-, jen tiom-formojn laŭ la ”inspiro” de la momento.
+Zamenhof estis plene konscia ke ofta uzado de tiu rimedo forprenus ĝian frapecon kaj saĝe li limigis sin je tiu konstatita maloftegeco. Tiu estu averto por tiuj personoj, kiuj tute laŭ kaprico uzas jen tiel-, jen tiom-formojn laŭ la ”inspiro” de la momento.
 
 ĉar tio estas unu el la plej fatalaj sekvoj de la ”kiel-kiommilito”, ke multaj, tre multaj, tiris el ĝi la solan konkludon:
 
-”Estas tute indiferente kion uzi, ĉu tiom-oj, ĉu tiel-oj, ĉar Zamenhof mem agis same!” Klare ni povas konstati tion en la Esperanto-literaturo de post proks. 1937. Kaj tiel kreskas la dan-
-
-ĝero ke la posta generacio ne plu povos distingi puran Esperanton disde fuŝita, malriĉigita.
+”Estas tute indiferente kion uzi, ĉu tiom-oj, ĉu tiel-oj, ĉar Zamenhof mem agis same!” Klare ni povas konstati tion en la Esperanto-literaturo de post proks. 1937. Kaj tiel kreskas la danĝero ke la posta generacio ne plu povos distingi puran Esperanton disde fuŝita, malriĉigita.
 
 
 XX
@@ -5088,9 +4947,7 @@ kaj diversaj ceteraj lokoj montriĝis ke speciale la ligiteco
 
 inter maniero kaj grado estas tiel forta, ke ĝi ne estas malligebla.
 
-ĉiaj vortoj povas esprimi gradojn, sed tre speciale ĉiuj indikaj aŭ ekkriaj vortoj. Ofte nur iom pli da akcento estas sufi-
-
-ĉa por ke la senco de tia vorto havu kroman gradindikan valoron. Tio validas por tiel, kiel tiom, kiom, sed same multe por tia kaj kia.
+ĉiaj vortoj povas esprimi gradojn, sed tre speciale ĉiuj indikaj aŭ ekkriaj vortoj. Ofte nur iom pli da akcento estas sufiĉa por ke la senco de tia vorto havu kroman gradindikan valoron. Tio validas por tiel, kiel tiom, kiom, sed same multe por tia kaj kia.
 
 Ekz.: ”Kia vetero!” povas esprimi gradon de boneco aŭ
 
@@ -5120,9 +4977,7 @@ Kontraŭe: Zamenhof rezervis al si iom da libereco, sed
 
 agis tre regule kaj konsekvence, tiel konservante, por Esperanto la samajn eblojn kiujn posedas la naturaj lingvoj.
 
-Tial pravas S-ro Isbrucker kiam li nomis la tiom-kiom-ismon malsano. Li faris tion nur ŝerce, kaj kiel forte oni ekin-
-
-dignis kontraŭ li! Sed vere la tiom-kiom-ismo malriĉigas Esperanton, postulante unuformecon tie, kie diversaj nuancoj
+Tial pravas S-ro Isbrucker kiam li nomis la tiom-kiom-ismon malsano. Li faris tion nur ŝerce, kaj kiel forte oni ekindignis kontraŭ li! Sed vere la tiom-kiom-ismo malriĉigas Esperanton, postulante unuformecon tie, kie diversaj nuancoj
 
 postulas diversecon. Ne mirinde ke la tiom-kiom-stilo impresas rigide, pro la pezeco kiun la uzantoj trudas al si mem. Eĉ
 

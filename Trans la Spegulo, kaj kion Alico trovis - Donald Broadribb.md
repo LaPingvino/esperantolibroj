@@ -7177,9 +7177,7 @@ siajn
 
 manojn
 
-sur siajn orelojn, vane klo-
-
-podante elteni la teruran bruaĉon.
+sur siajn orelojn, vane klopodante elteni la teruran bruaĉon.
 
 “Se oni ne sukcesos ‘tambure peli’ ilin
 

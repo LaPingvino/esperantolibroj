@@ -20,9 +20,7 @@ I.
 
 i estis kiel fermita horloĝo — la domo.
 
-Ne laŭŝajne, ĉar ĝiaj pordegoj estis malfermitaj por ĉiuj, por ĉiu vizitanto troviĝis ami-
-
-ka vorto kaj ĉiu mizeruto sciis, ke ĉe la mastrino de Heikkilä li ricevos la plej abundan
+Ne laŭŝajne, ĉar ĝiaj pordegoj estis malfermitaj por ĉiuj, por ĉiu vizitanto troviĝis amika vorto kaj ĉiu mizeruto sciis, ke ĉe la mastrino de Heikkilä li ricevos la plej abundan
 
 donon — kaj tiun el varma mano.
 
@@ -70,9 +68,7 @@ Kaj nun oni vidis la mirindaĵon, ke ĉe la juna mastro, kap-tinta la bridojn de
 
 La vojaĝoj al la urbo ankaŭ plioftiĝis, kaj la viro, antaŭe deckonduta, nebabilema, nune revenis nur malfruvespere,
 
-veturante kun senbrida rapidego, draste kriegante ĉe la voj-kurbiĝoj kaj en la vilaĝoj kaj aere svingante ledrimenan skurĝon. ”Bildo de sia patro, kvankam multe pli maldeca”, ekdiris la homoj la kapon balancante, ĉar vivegaj ĉevaloj estis dum generacioj la emblemoj de la familio, kaj la rimena skur-
-
-ĝo transiris jam kiel hereda sceptro tra du generacioj — kiel memoraĵo pri iama ĉefo de la familio, ekscesa foiristo. Kaj tute same kiel nun la filo, siatempe la avo-helpjuĝisto kriegis kaj ensorbis brandon kvazaŭ putra ligno, kvankam li neniam fordrinkis la piedojn de sub si nek ian dignecan teniĝon de helpjuĝisto. En la filo subite ekkreskis ĉiuj distingiloj de la familio, krom la fiera sinteno, kiu donis neflekseblecon al la spi-no de la antaŭaj reprezentantoj.
+veturante kun senbrida rapidego, draste kriegante ĉe la voj-kurbiĝoj kaj en la vilaĝoj kaj aere svingante ledrimenan skurĝon. ”Bildo de sia patro, kvankam multe pli maldeca”, ekdiris la homoj la kapon balancante, ĉar vivegaj ĉevaloj estis dum generacioj la emblemoj de la familio, kaj la rimena skurĝo transiris jam kiel hereda sceptro tra du generacioj — kiel memoraĵo pri iama ĉefo de la familio, ekscesa foiristo. Kaj tute same kiel nun la filo, siatempe la avo-helpjuĝisto kriegis kaj ensorbis brandon kvazaŭ putra ligno, kvankam li neniam fordrinkis la piedojn de sub si nek ian dignecan teniĝon de helpjuĝisto. En la filo subite ekkreskis ĉiuj distingiloj de la familio, krom la fiera sinteno, kiu donis neflekseblecon al la spi-no de la antaŭaj reprezentantoj.
 
 Kelkaj kredis sin nun kompreni la pli fruan ŝanĝon ĉe la mastrino — ŝi kredeble havis ian antaŭsentan timon pri ĉi tia estonto. Tamen ne mankis ankaŭ tiuj, laŭ kies opinio la mastro komencis drinki pro tio, ke la mastrino estis tia.
 
@@ -415,9 +411,7 @@ Ree svingis la skurĝo en la korto de Heikkilä, ree aŭdiĝis kriaĉoj kaj la �
 
 La mastro estis kvazaŭ demonhavanta — kvazaŭ la antaŭaj
 
-drinkuloj, foiristoj kaj diboĉuloj estus komencintaj fantomi en lia figuro. Li povis antaŭtagmeze drinki en la urbo, tagmeze en iu gastejo, vespere en alia kaj nokte en tria. Hejmon li vizitis nur tiam kaj iam por ŝanĝi ĉevalon kaj inciti la servistojn per ĉiaj diablaĵoj, kiajn nur la cerbo de drinkulo povas elpensi. Aŭ li ekgalopis en la korton kun veturilo plena de diboĉuloj kaj instalis furiozan orgion. Tiam li povis ordoni la lignokru-
-
-ĉojn sur la tablon kaj plenigi ilin ĝis la randoj per rumo. Tempeto, kaj lin kaptis la ideo, ke ili devis manĝi. Senceremonie ŝafon el stalo, en la meznokto ĝin tuta en ferpotegon kaj tia sur la tablon, ĉe kiu la herooj manĝegis. Sed meze de tio li povis ekkriegi kiel freneza, stariĝi ĉe la tablo kun rondaj okuloj kaj plaŭdigi per skurĝo ĉirkaŭ si, murmuri nekomprene-blajn vortojn, sin ĵeti eksteren kaj veturi galope, kriegante kaj hurlante, foren.
+drinkuloj, foiristoj kaj diboĉuloj estus komencintaj fantomi en lia figuro. Li povis antaŭtagmeze drinki en la urbo, tagmeze en iu gastejo, vespere en alia kaj nokte en tria. Hejmon li vizitis nur tiam kaj iam por ŝanĝi ĉevalon kaj inciti la servistojn per ĉiaj diablaĵoj, kiajn nur la cerbo de drinkulo povas elpensi. Aŭ li ekgalopis en la korton kun veturilo plena de diboĉuloj kaj instalis furiozan orgion. Tiam li povis ordoni la lignokruĉojn sur la tablon kaj plenigi ilin ĝis la randoj per rumo. Tempeto, kaj lin kaptis la ideo, ke ili devis manĝi. Senceremonie ŝafon el stalo, en la meznokto ĝin tuta en ferpotegon kaj tia sur la tablon, ĉe kiu la herooj manĝegis. Sed meze de tio li povis ekkriegi kiel freneza, stariĝi ĉe la tablo kun rondaj okuloj kaj plaŭdigi per skurĝo ĉirkaŭ si, murmuri nekomprene-blajn vortojn, sin ĵeti eksteren kaj veturi galope, kriegante kaj hurlante, foren.
 
 Li ne nur drinkis, sed ankaŭ alie diboĉis laŭ povo. En gas-tejoj li svingis per la skurĝo dispecige fenestrojn, glasojn kaj porcelanaĵojn de tabloj sur plankon. ĉio vidiĝis, ke li nun decidis havigi rekompencon por la unu kaj duono da jardekoj, dum kiuj li fastis, kaj pereigi HeikkiIän ĝis la subangulaj so-kleroj.
 
@@ -434,9 +428,7 @@ Tiel ŝajnis.
 
 II.
 
-a marta lunaĵo paŝadis sur brilanta printempa neĝkrusto kaj kaŝe enrigardis tra la fene-
-
-stro de malgranda soleca dometo.
+a marta lunaĵo paŝadis sur brilanta printempa neĝkrusto kaj kaŝe enrigardis tra la fenestro de malgranda soleca dometo.
 
 La loĝanto de la dometo ankoraŭ ne estis
 
@@ -446,9 +438,7 @@ estis estingita, sed li sidis plenvestita ĉe la fenestro, apogante la kapon al 
 
 ”Saluton, Matio de Valiportti!” la luno ekdiris familiare. ”Pro kio vi nun tiel okupita, maldorma …?”
 
-Sed la viro nek aŭdis nek vidis ion, nur sidadis enpensiĝinta — dum la luno medite rigardis lian kapon, kiu jam estis senhara en la centro, kaj lian malgrasan, sekiĝintan viza-
-
-ĝon, sur kiu vidiĝis la hardaj fingropalpaĵoj de vivo.
+Sed la viro nek aŭdis nek vidis ion, nur sidadis enpensiĝinta — dum la luno medite rigardis lian kapon, kiu jam estis senhara en la centro, kaj lian malgrasan, sekiĝintan vizaĝon, sur kiu vidiĝis la hardaj fingropalpaĵoj de vivo.
 
 Li sidis tiamaniere longe, kvankam meznokto jam alproksi-miĝis. Li havis la intencon eliri, sed tamen restis sidanta kaj meditanta, ĉar li planis ion, kion li neniam antaŭe faris, sed kio kvazaŭ sin apogis al la antaŭpasinta vivovojo.
 
@@ -551,9 +541,7 @@ Sed la virino intervenis.
 
 Li reŝanceliĝis kvazaŭ svenige batita. Kaj en tiu momento li sentis, ke li ja vere havis nenian interrilaton kun la viro, nur kun la virino.
 
-Sed la virino repuŝis lin malvarme kvazaŭ fremdan trudemulon. ĉu li estis ”fremdulo” aŭ iu alia — ĉiuokaze la skurĝ-
-
-batoj de la viro estis pli ŝatataj ol lia hepo. Aŭ ĉu la virino tion diris nur pro la flankuloj?
+Sed la virino repuŝis lin malvarme kvazaŭ fremdan trudemulon. ĉu li estis ”fremdulo” aŭ iu alia — ĉiuokaze la skurĝbatoj de la viro estis pli ŝatataj ol lia hepo. Aŭ ĉu la virino tion diris nur pro la flankuloj?
 
 Li atendis — malpacienca, kun pasia necerteco ŝiranta la bruston.
 
@@ -713,9 +701,7 @@ Ili vekis ankaŭ la alion, kiu jam estingiĝis.
 
 La virino definitive estis pereiga najlo en la boato de lia vivo! Kial ŝi fleksiĝis sub la devigo de siaj gepatroj kaj ĉu la devigo vere estis tiom premanta? Kial ŝi post tio iĝis harda, fiera kaj nekomprenebla? ĉu ŝi ne en tiu momento parolis, preskaŭ ĵuris ion? ĉu ne ankaŭ ion pri tio, ke ”se vi iam he-zonos ... ?” ĉu li bezonis — tion certe la mastrino de Heikkilä plej bone sciis. Kaj la helpo? Impertinenta demando sur landvojo kun la titolo diboĉulo!
 
-Al li ŝajnis nun kvazaŭ nekoruptebla verdikto de la provi-denco, ke li tiel subite estis deŝirata el inter siaj idoloj: riĉeco kaj prospero. Kaj la mastro de Heikkilä estis kvazaŭ ven-
-
-ĝilo en la mano, de la eterna justeco, kiu volis en momento detrui kion krudeco kaj senkoreco kolektis dum jaroj.
+Al li ŝajnis nun kvazaŭ nekoruptebla verdikto de la provi-denco, ke li tiel subite estis deŝirata el inter siaj idoloj: riĉeco kaj prospero. Kaj la mastro de Heikkilä estis kvazaŭ venĝilo en la mano, de la eterna justeco, kiu volis en momento detrui kion krudeco kaj senkoreco kolektis dum jaroj.
 
 La penso estis ankaŭ alie, pro speciala kaŭzo, kvazaŭ ser-penta veneno por lia malfervoriĝinta sango. La nuna vintro estis al li ĉiamaniere pli severa ol la aliaj. Li kutime kulturis terpomojn en sia kampo, kiujn li poste vendis dum la tuta vintro, kaj ekster tio li faris korbojn el radikoj. Sed nun la terpomoj estis jam venditaj ĝis vintromezo; da pretaj korbaĵoj estis sufiĉe, sed li ne estis ema ilin ekkapti — la mizero entru-diĝis tra la pordoj kaj fenestroj.
 
@@ -770,9 +756,7 @@ Tuj post lia sledeto staras virino, knabino, kiun li konus el inter miloj. ŝi e
 
 ”Heikkilä estas detruata — nun mi bezonas helpon!”
 
-En la voĉo vibras doloro kaj embaraso. Momento — ŝi turnis sian dorson kaj paŝis foren. Sed laŭ ŝia dorso ne pendas harplektaĵo, sed la hararo estas suprentorde kombita kaj de sub la tordaĵo ekvidiĝas en la lunbrilo malhela, brilanta rondaĵo — kvazaŭ kapo de granda harpinglo. Ankoraŭ momen-
-
-to — la virino malaperis.
+En la voĉo vibras doloro kaj embaraso. Momento — ŝi turnis sian dorson kaj paŝis foren. Sed laŭ ŝia dorso ne pendas harplektaĵo, sed la hararo estas suprentorde kombita kaj de sub la tordaĵo ekvidiĝas en la lunbrilo malhela, brilanta rondaĵo — kvazaŭ kapo de granda harpinglo. Ankoraŭ momento — la virino malaperis.
 
 Li staras tempeton kvazaŭ alnajlita al sia loko dum la brusto forte frapbruas. Kio tio efektive estis, ĉu li maldormas aŭ sonĝas?
 

@@ -18026,9 +18026,7 @@ personoj, sed ne ĉiam. La kunteksto decidas.
 
 ***Kelkaj*** (fruktoj/pomoj?) *estas preskaŭ tute maturaj. *
 
-Kiel oni vidas, la subkomprenataj O-vortoj estas ofte tre ĝeneralaj. Ofte oni ne povas diri, kiu Ovorto estas subkomprenata, se oni ne konas la kuntekston. Iafoje preskaŭ ne eblas enmeti O-
-
-vorton. Tiam la A-vorto plene alprenis O-vortan rolon. Tion oni povus nomi pronomeca uzo.
+Kiel oni vidas, la subkomprenataj O-vortoj estas ofte tre ĝeneralaj. Ofte oni ne povas diri, kiu Ovorto estas subkomprenata, se oni ne konas la kuntekston. Iafoje preskaŭ ne eblas enmeti Ovorton. Tiam la A-vorto plene alprenis O-vortan rolon. Tion oni povus nomi pronomeca uzo.
 
 
 ***Multaj** el niaj amikoj ne volas pacience atendi kaj labori. *(OV.59) *Multaj* egalas principe al *multaj* *amikoj*, sed, se oni enmetas la vorton *amikoj*, la frazo fariĝas stranga.
@@ -20342,9 +20340,7 @@ ANT-formo. La AT-formoj perdis sian daŭran signifonuancon, kio kaŭzis malsimet
 
 Ekzistas tamen ekstremaj atistoj, kiuj por ripari la malsimetrion en la atismo volas nuligi la
 
-daŭran sencon ankaŭ de la ANT-formoj. Estas iom neklare, kian uzon ili tiam trovas por la ANTformoj. Sed efektive tio estas nur teoria afero, ĉar en la praktiko ankaŭ atistoj uzas la ANT-
-
-formojn por montri daŭradon aŭ ripetadon.
+daŭran sencon ankaŭ de la ANT-formoj. Estas iom neklare, kian uzon ili tiam trovas por la ANTformoj. Sed efektive tio estas nur teoria afero, ĉar en la praktiko ankaŭ atistoj uzas la ANTformojn por montri daŭradon aŭ ripetadon.
 
 Legu pri atismo ankaŭ ĉe "Pasivo".
 

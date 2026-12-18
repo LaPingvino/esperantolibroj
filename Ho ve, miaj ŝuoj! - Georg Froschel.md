@@ -176,10 +176,7 @@ Kaj nun komenciĝis freneza veturkonkurso inter la aŭto kaj la rapidvagonaro. P
 
 Nun malfermiĝis antaŭ ili rektlinia ŝoseo, apud kiu la fer-vojdigo paralele etendiĝis.
 
-Per tondra motoro kaj postlasante grandegan polvonubon, la aŭto rapidis inter la poploj. La arboj, la unuopaj kam-pardomoj ĉe la flankoj vere preterflugis, malmole kaj akre la vento batis la vizaĝon de Karlo. Tie, kie la reloj de la fervoj-15
-
-
-digo ĉe la horizonto ŝajne unuiĝis al unu punkto, ekvidiĝis nun eta blanka nubo, la vaporo de la rapidvagonara lokomo-tivo. La aŭto veturis pli rapide ol la vagonaro, pli kaj pli gran-diĝis la vagonaro ĉe la horizonto. Jam tute klare oni povis rekoni la silueton de la lasta vagono. Ankoraŭ brava atako! Ili atingis la vagonaron, ili estis apud ĝi, ili veturis laŭlonge de
+Per tondra motoro kaj postlasante grandegan polvonubon, la aŭto rapidis inter la poploj. La arboj, la unuopaj kam-pardomoj ĉe la flankoj vere preterflugis, malmole kaj akre la vento batis la vizaĝon de Karlo. Tie, kie la reloj de la fervojdigo ĉe la horizonto ŝajne unuiĝis al unu punkto, ekvidiĝis nun eta blanka nubo, la vaporo de la rapidvagonara lokomo-tivo. La aŭto veturis pli rapide ol la vagonaro, pli kaj pli gran-diĝis la vagonaro ĉe la horizonto. Jam tute klare oni povis rekoni la silueton de la lasta vagono. Ankoraŭ brava atako! Ili atingis la vagonaron, ili estis apud ĝi, ili veturis laŭlonge de
 
 ĝi sur la ŝoseo, tiel ke ili tute klare povis rekoni la pasaĝerojn en la diversaj kupeoj kaj rigardi la matenmanĝantojn en la manĝovagono.
 

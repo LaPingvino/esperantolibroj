@@ -29,9 +29,7 @@ Rudolf Fridrich
 
 I.
 
-La soldata gloro estas por malpasia intelekto io nekomprenebla. Ni meditu nur: miloj kaj miloj da ho-
-
-moj malkatenigitaj de la naskiĝeja terbulo kaj forŝiritaj el la familia ligo, lasas sin armi, marŝas malproksimegen for de la hejma lando kaj atakas tie milojn da aliaj homoj, kiujn ili ne konas, pri kiuj ili apenaŭ iam aŭdis, kiuj ilin neniam ofendis, tondras inter ilin el kanonoj, pafas el pafiloj, fine pikas per bajoneto kaj frapas per kolbo —
+La soldata gloro estas por malpasia intelekto io nekomprenebla. Ni meditu nur: miloj kaj miloj da homoj malkatenigitaj de la naskiĝeja terbulo kaj forŝiritaj el la familia ligo, lasas sin armi, marŝas malproksimegen for de la hejma lando kaj atakas tie milojn da aliaj homoj, kiujn ili ne konas, pri kiuj ili apenaŭ iam aŭdis, kiuj ilin neniam ofendis, tondras inter ilin el kanonoj, pafas el pafiloj, fine pikas per bajoneto kaj frapas per kolbo —
 
 ĉio laŭ signo de unu homo, kiun ili estis vidintaj apenaŭ kelkafoje sur ekzercejo aŭ dum manovroj kaj kiu ĵus staras ie post ilia dorso ekster la trafpovo baldaŭ sur ĉi tiu, baldaŭ sur tiu, baldaŭ sur alia monteto, rigardas tra lorno kaj ordonas peli taĉmentegon post taĉmentego da junaj sanaj viroj en batalon, kie oni mortas kaj kripliĝas.
 
@@ -59,9 +57,7 @@ Kompreneble, ke simila armeestro ankaŭ devis esti
 
 por soldato fenomeno rigardsorĉanta. La soldato povis kredi je dio, sed adori li devis sian komandanton. En la komandanto devis esti io supernatura, giganta. Io kiel enkorpiĝinta neevitebla fatalo. Li devis esti ĉiam preta, ĉiam scii kiel agi, neniam montri timon, konstante ega-lanima kaj precipe: li ne devis indulgi la amason da soldatoj. Pri individuo zorgi kiel patro, jes, sed la amason li devis trakti senkompate kiel buĉisto. Tiela sorto de la maljuna prusa Fritz repelanta la soldatojn en batalon:
 
-”Bestaĉoj, ĉu vi volas vivi eterne?” pli sukcesis ol plej brilanta parolado. Kaj samtempe, kiel mi jam diris, la individuo postulis zorgemon; afablan vorton, frapetadon sur ŝultrojn, kompaton en klopodoj, demandadon pri aferoj privataj, pri nutrado kaj servo de la soldateto — la diaĵo devis malleviĝi al senvalora vivo, por ke tiu vivo iel kre-sku, fariĝu grava kaj akiru valoron… ĉiuj grandaj militistoj estis simila diaĵo de siaj soldatoj: la puna Hannibal, kiu per sia soldata genio sciis regi plej diferencajn popolaĉojn de okcidenta Eŭropo aŭ Afriko kaj konduki ilin en batalojn malproksime de la hejma lando, kio signifis en antikveco la plej grandan oferon; Julius Caesar, dio de la romaj legioj, kiuj iris post li tiel entuziasme kontraŭ barbarojn kiel kontraŭ samnacianojn, ĉar la senco de ilia vivo estis la persono de Caesar; simila diaĵo estis la italaj kondotieroj en mezepoko kaj la habsburga kondotie-ro en la tridekjara milito Wallenstein, la granda Condé de Ludoviko XIV., la mortiganto de Turkoj princo Eŭ-
-
-gen, la prusa Fritz kaj la aŭstria Laŭdon, la rusa Suvorov kaj fine la plej granda el ĉiuj, direkte tipa soldata genio, Napoleon, dio de militoj, la fatalo de Eŭropo. Frosta tre-mado ludas en nervoj, se oni okupiĝas hodiaŭ, post cent jaroj, pri tiu rigardsorĉanta aperaĵo: kiel devis bati la koro en sennomaj miloj, kiuj marŝis preter li sidanta sur sia blanka ĉevalo, en fajron por morti kaj aklamis lin entuziasme: *Vive l’empereur! *? Kaj li, senmova kiel Fatalo, kun nekovrita kapo sidis tie kaj rigardis per sia malvarma, ŝtala rigardo la amasojn, kiuj estis donontaj vivon por liaj ideoj, planoj, pasioj, esperoj — monstra afero, ĉi tiu soldata gloro.
+”Bestaĉoj, ĉu vi volas vivi eterne?” pli sukcesis ol plej brilanta parolado. Kaj samtempe, kiel mi jam diris, la individuo postulis zorgemon; afablan vorton, frapetadon sur ŝultrojn, kompaton en klopodoj, demandadon pri aferoj privataj, pri nutrado kaj servo de la soldateto — la diaĵo devis malleviĝi al senvalora vivo, por ke tiu vivo iel kre-sku, fariĝu grava kaj akiru valoron… ĉiuj grandaj militistoj estis simila diaĵo de siaj soldatoj: la puna Hannibal, kiu per sia soldata genio sciis regi plej diferencajn popolaĉojn de okcidenta Eŭropo aŭ Afriko kaj konduki ilin en batalojn malproksime de la hejma lando, kio signifis en antikveco la plej grandan oferon; Julius Caesar, dio de la romaj legioj, kiuj iris post li tiel entuziasme kontraŭ barbarojn kiel kontraŭ samnacianojn, ĉar la senco de ilia vivo estis la persono de Caesar; simila diaĵo estis la italaj kondotieroj en mezepoko kaj la habsburga kondotie-ro en la tridekjara milito Wallenstein, la granda Condé de Ludoviko XIV., la mortiganto de Turkoj princo Eŭgen, la prusa Fritz kaj la aŭstria Laŭdon, la rusa Suvorov kaj fine la plej granda el ĉiuj, direkte tipa soldata genio, Napoleon, dio de militoj, la fatalo de Eŭropo. Frosta tre-mado ludas en nervoj, se oni okupiĝas hodiaŭ, post cent jaroj, pri tiu rigardsorĉanta aperaĵo: kiel devis bati la koro en sennomaj miloj, kiuj marŝis preter li sidanta sur sia blanka ĉevalo, en fajron por morti kaj aklamis lin entuziasme: *Vive l’empereur! *? Kaj li, senmova kiel Fatalo, kun nekovrita kapo sidis tie kaj rigardis per sia malvarma, ŝtala rigardo la amasojn, kiuj estis donontaj vivon por liaj ideoj, planoj, pasioj, esperoj — monstra afero, ĉi tiu soldata gloro.
 
 Se tamen oni skribos ĝian historion, ĝuste kun Napoleon finiĝos unu periodo: Li estis la plej granda, sed an-kaŭ la lasta rigardsorĉanta aperaĵo de direktanto de bataloj. Kvazaŭ lia estaĵo disiĝus en apartajn elementojn kaj liaj sekvantoj vivus nur per unu el tiuj elementoj
 
@@ -77,9 +73,7 @@ ili, sed post mallonga paŭzo li eĉ ne rekonas la oficirojn, kun kiuj li dum ja
 
 La soldateco fariĝis scienco. La buĉistoj de la homaro estas matematikistoj kaj konstruistoj. Oni ne plu improvizas.
 
-Kaj la poezio de heroeco malsupreniris je kelkaj ŝtupoj. Al subarmeestroj, komandantoj de divizioj, regi-
-
-mentoj kaj batalionoj.
+Kaj la poezio de heroeco malsupreniris je kelkaj ŝtupoj. Al subarmeestroj, komandantoj de divizioj, regimentoj kaj batalionoj.
 
 Skobelev en la rusa-turka milito, Devet ĉe la Boeroj, Kondratenko en la fortikaĵo de Port-Artur, — tiuj fascinas soldatojn, sed ankaŭ iras kun ili en unu linio sur buĉejon. Kaj tia rigardsorĉanta komandanto en linio
 
@@ -151,9 +145,7 @@ marŝi antaŭen kaj lasi Cremonan. Li ŝaŭmis kaj bolis pro furiozo kaj malbeno
 
 raporton, kie li esprimis sin pri sia tempa ĉefo per vortoj ne tro serĉataj. Kaj la maljuna sinjoro havis evidente la saman opinion: pro direktado de la majstra retiriĝo li havigis por Benedek komandoran krucon de Leopold.
 
-Benedek estis tiam en Mantova. La Sardinia reĝo Carlo Alberto marŝis post la Aŭstrianoj. Iun nokton la arda kolonelo ekkuris kun areto da soldatoj kaj atakis la malamikan armeon. Li ne iris malproksimen, la gvardi-
-
-oj ĝustatempe ekpafis, sed la Italoj havis sufiĉe da timo.
+Benedek estis tiam en Mantova. La Sardinia reĝo Carlo Alberto marŝis post la Aŭstrianoj. Iun nokton la arda kolonelo ekkuris kun areto da soldatoj kaj atakis la malamikan armeon. Li ne iris malproksimen, la gvardioj ĝustatempe ekpafis, sed la Italoj havis sufiĉe da timo.
 
 Kiam la maljuna marŝalo subite sin turnis ofensive
 
@@ -187,9 +179,7 @@ perdis la prudenton kaj minacordonis al ĝi — formeti la
 
 armilojn. Kaj la surprizitaj Italoj obeis. Nun Benedek estis adorita heroo de la soldatoj kaj teruro de la mala-mikoj. *Benedek é qui! * (Benedek estas ĉi tie!) estis por la Italoj signalo por forkuri.
 
-Du tagojn post tio estis la batalo apud Novara, batalo, kiu estis epilogo de la tuta militiro kaj kostis la tronon al Carlo Alberto. Benedek skribas pri ĝi, ke ”lia feliĉo similas al fabelo.” Li havas dekok vunditajn oficirojn en sia regimento, du kugloj traflugis lian mantelon, karto-
-
-ĉa pafaĵo forŝiris pecon de lia pantalono. Se li ne havus la ordenon de Maria Theresia, nun li devus ĝin ricevi.
+Du tagojn post tio estis la batalo apud Novara, batalo, kiu estis epilogo de la tuta militiro kaj kostis la tronon al Carlo Alberto. Benedek skribas pri ĝi, ke ”lia feliĉo similas al fabelo.” Li havas dekok vunditajn oficirojn en sia regimento, du kugloj traflugis lian mantelon, kartoĉa pafaĵo forŝiris pecon de lia pantalono. Se li ne havus la ordenon de Maria Theresia, nun li devus ĝin ricevi.
 
 Ar˛iduko Albrecht donis al li sabron, kiun estis havinta lia patro, ar˛iduko Karlo, en batalo apud Aspern kaj petis ŝanĝe la sabron de Benedek. Ambaŭ viroj ligis sin tiam per amikeco.
 
@@ -361,10 +351,7 @@ Sed Krismaniâ opiniis, ke la ĉefa principo de la mili-to estas havi siajn fort
 
 estroj, estis venkataj en ĉiuj flankoj. La Saksoj kaj la malfeliĉega Clam-Gallas — post batalo apud Magenta oni
 
-donis al li komandantecon en Bohemujo — estis venkitaj de princo Fridrich Karl, Rammingon venkis Steinme-28
-
-
-tz kaj la ar˛iduko Leopold, kiu komencis la batalon malgraŭ la klara malpermeso de la komandanto, perdis
+donis al li komandantecon en Bohemujo — estis venkitaj de princo Fridrich Karl, Rammingon venkis Steinmetz kaj la ar˛iduko Leopold, kiu komencis la batalon malgraŭ la klara malpermeso de la komandanto, perdis
 
 apud la rivero Upa en kelkaj horoj 5000 homojn. Clam-
 
@@ -386,10 +373,7 @@ La batalo komenciĝis. Elbo en la dorso kaj Prusoj en
 
 duonrondo ĉirkaŭe — sed ankoraŭ unufoje ekridetis la
 
-trompema Feliĉo la maljunan soldaton: dum la tuta antaŭtagmezo la aŭstriaj ŝancoj estis bonaj. La Prusoj kun sopiro atendis la alvenon de ilia kronprinco … La prin-29
-
-
-co almarŝis sur la batalejon je la dua horo. La katastrofo estis jam ĉi tie.
+trompema Feliĉo la maljunan soldaton: dum la tuta antaŭtagmezo la aŭstriaj ŝancoj estis bonaj. La Prusoj kun sopiro atendis la alvenon de ilia kronprinco … La princo almarŝis sur la batalejon je la dua horo. La katastrofo estis jam ĉi tie.
 
 La aŭstria infanterio forkuradis. La artilerio kaj kavalerio ŝirmis ĝian retiriĝon. Kaj Benedek la lastan fojon tondris sur la batalejo de pozicio en pozicion tra pluvo da kugloj kaj grenadoj, ordonante, malbenante, petante …
 
@@ -428,9 +412,7 @@ Benedek foriris al Pensionopolon de la aŭstriaj soldatoj, al Graz. En seka stil
 
 postuli de li klarigon de pasintaj malbonaj aferoj. ĉar li estis respondeca nur al li.
 
-Malordoj de multaj jardekoj, malseriozeco, malzorgeco, putriĝanta sistemo kaj ĉiuflanka kulpoplena admi-
-
-nistrado kaŭzis la rezulton de tiu milito — li portis la respondecon pro fremdaj kulpoj kaj estas nature, ke li deziris sin liberigi de ĝi. Kiel en malliberejo li atendis en Graz la vorton, kiu estis elkondukonta lin foren. Dume flugadis al lia orelo aliaj vortoj. Moltke, granda silentan-to kaj lia triumfanta kontraŭulo, ekparolis. Oni demandis lin pri Benedek, kaj tiu seka matematikisto de mortigado diris: ”Venkita armeestro! Se laiko havus nur iom da ideo, kio kaŝas sin sub tiuj vortoj! Vespere post la batalo apud Králové Hradec en la aŭstria ĉefkvartalo! Se oni tion imagas! Kaj tiel meritplena, kuraĝa kej prudenta generalo kiel Benedek!”
+Malordoj de multaj jardekoj, malseriozeco, malzorgeco, putriĝanta sistemo kaj ĉiuflanka kulpoplena administrado kaŭzis la rezulton de tiu milito — li portis la respondecon pro fremdaj kulpoj kaj estas nature, ke li deziris sin liberigi de ĝi. Kiel en malliberejo li atendis en Graz la vorton, kiu estis elkondukonta lin foren. Dume flugadis al lia orelo aliaj vortoj. Moltke, granda silentan-to kaj lia triumfanta kontraŭulo, ekparolis. Oni demandis lin pri Benedek, kaj tiu seka matematikisto de mortigado diris: ”Venkita armeestro! Se laiko havus nur iom da ideo, kio kaŝas sin sub tiuj vortoj! Vespere post la batalo apud Králové Hradec en la aŭstria ĉefkvartalo! Se oni tion imagas! Kaj tiel meritplena, kuraĝa kej prudenta generalo kiel Benedek!”
 
 Fine okazis io.
 

@@ -259,9 +259,7 @@ Eliras Gratiano kaj Lorenzo.
 Nu, ĉu tio estas io?
 
 
-Gratiano parolas teruran kvanton da nenio, eĉ pli multe ol ĉiu viro en tuta Venecio. Liaj pensoj estas kvazaŭ du grajnoj tritikaj kaŝitaj en du buŝeloj da grenventumaĵo: tutan tagon vi ser-
-
-ĉos ilin antaŭ ol vi trovos; kaj trovite ili ne valoras la serĉadon.
+Gratiano parolas teruran kvanton da nenio, eĉ pli multe ol ĉiu viro en tuta Venecio. Liaj pensoj estas kvazaŭ du grajnoj tritikaj kaŝitaj en du buŝeloj da grenventumaĵo: tutan tagon vi serĉos ilin antaŭ ol vi trovos; kaj trovite ili ne valoras la serĉadon.
 
 
 Nu, diru min pri tiu sinjorino, al kiu vi vin ĵuris pilgrimanto sekreta, kun promeso, ke hodiaŭ rakontos vi al mi.

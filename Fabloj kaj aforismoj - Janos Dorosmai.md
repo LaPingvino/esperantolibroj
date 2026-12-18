@@ -969,9 +969,7 @@ En la Azeno, kiu cetere ekde eko marŝadis meze de la ŝafaro, kaj validis propr
 
 —Fine-resume, — li diris, — mi estas la plej granda kaj maljuna en la ŝafaro, decas, ke la gvidanto estu same mi.
 
-Kaj la alian matenon, pendiginte la tintilon de la gvidŝafo sur sian kolon, stariĝis tuj fronte al la ŝafaro, kaj sonorigante, — kiel li vidis de la gvida virŝafo, — ekmar-
-
-ŝis antaŭ la grego. Kompreneble direkte al la Karduejo.
+Kaj la alian matenon, pendiginte la tintilon de la gvidŝafo sur sian kolon, stariĝis tuj fronte al la ŝafaro, kaj sonorigante, — kiel li vidis de la gvida virŝafo, — ekmarŝis antaŭ la grego. Kompreneble direkte al la Karduejo.
 
 Sed ja el la grego neniu sekvis lin, ĉiuj nur marŝis en la kutima direkto ĉiutaga, kiel ĝis tiam.
 
@@ -1971,10 +1969,7 @@ Kaj tiel same: kiam la ekzekuciisto de la birdoj anoncis sin, li tuj plonĝis en
 
 La ursogeneracio
 
-—Diru al mi, Via Reĝa Moŝto, ĉu ĉi tiuj ursoj viaj estas fakte tiel nemalhaveblaj, ĉu vere tiom neanstataŭigeblaj, ke vi jam eĉ jardekon pluservigas ilin post la regula deĵortempo? — diras la Juna Tigro al la Leono. — La laŭ-
-
-
-vica generacio ja jam malkontentas kaj stamfas pro sen-pacienco … Vi vidos, iam io eksplodos …
+—Diru al mi, Via Reĝa Moŝto, ĉu ĉi tiuj ursoj viaj estas fakte tiel nemalhaveblaj, ĉu vere tiom neanstataŭigeblaj, ke vi jam eĉ jardekon pluservigas ilin post la regula deĵortempo? — diras la Juna Tigro al la Leono. — La laŭvica generacio ja jam malkontentas kaj stamfas pro sen-pacienco … Vi vidos, iam io eksplodos …
 
 —ĉu nemalhaveblaj? Eĉ por minuto ne! — replikas la Leono, — ilia laboro ja eĉ groŝon ne valoras jam ekde du jardekoj, sed ĉu iu kapablas tiel leki la manojn, kiel ĉi tiuj?
 
@@ -2955,9 +2950,7 @@ Junkokinoj, Kokinoj
 
 Rekono, Morto
 
-Sur la polvoplena landvojo de la vivo, fore antaŭe marŝas, marŝadas la Homo. Li ĉiam iras … iradas malgraŭ-
-
-vole al sia tombo.
+Sur la polvoplena landvojo de la vivo, fore antaŭe marŝas, marŝadas la Homo. Li ĉiam iras … iradas malgraŭvole al sia tombo.
 
 Fore post li malrapide paŝetas la Rekono.
 
@@ -4101,9 +4094,7 @@ Kaj tio ankaŭ okazis laŭvorte.
 
 Kaj tamen, la Pelargonioj baldaŭ fariĝis same malgajaj, same solecaj kaj same malfeliĉaj, kiel ili estis. Maksimume ili ne plu plendis.
 
-ĉar estas ja vero, ke por tio, ke floroj povu laŭ sia plaĉo kaj deziro prosperi, verdi, odori kaj esti feliĉaj ne sufi-
-
-ĉas — tio nun evidentiĝis — malfermi la fenestron, elmeti ilin en la sunon, sed krome oni devas disbati ankaŭ ilian Poton katene sufokantan iliajn radikojn!
+ĉar estas ja vero, ke por tio, ke floroj povu laŭ sia plaĉo kaj deziro prosperi, verdi, odori kaj esti feliĉaj ne sufiĉas — tio nun evidentiĝis — malfermi la fenestron, elmeti ilin en la sunon, sed krome oni devas disbati ankaŭ ilian Poton katene sufokantan iliajn radikojn!
 
 
 Saĝo kaj potenco

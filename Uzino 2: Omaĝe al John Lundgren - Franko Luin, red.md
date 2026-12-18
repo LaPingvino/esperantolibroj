@@ -6,9 +6,7 @@ Idlago. Estis somermezo, kvieta bela somermezo, unu el
 
 tiuj, kiujn oni ne forgesas. Pri la somermeza festo oni ĉiam
 
-ĝojas, sed oni ŝatas ĝin duoble kiam ĝi estas kvieta, so-
-
-lena kaj brila. Uzino
+ĝojas, sed oni ŝatas ĝin duoble kiam ĝi estas kvieta, solena kaj brila. Uzino
 
 
 UZINO 2: OMAE AL JOHN LUNDGREN
@@ -119,9 +117,7 @@ Estis bela tago. La du foliaj branĉoj, per kiuj li ornamis la enirejon, ombris 
 
 ĝusta sentharmonio.
 
-En tiu ĉi tago la pensoj vagis malproksimen, kaj la pipo estis dormiĝema. Sed tuj kiam ĝi ronketis, li per rapidaj eksuĉoj revigligis ĝin. Estas strange, kiel vaste pensoj povas atingi. Ne troviĝas baroj por ili. Muroj ne en-fermas ilin, la tempo ne malhelpas ilian flugon, ciferoj ne povas montri ilian rapidon. Li bone rememoris tiun tempon, kiam li estis kvinjara kaj staris tie apud la rivero, kun salika vergo, apenaŭ metrolonga; — li havis hokon el butonpinglo, kaj la vermo sidis transverse. Sed malgraŭ tio li kaptis truton; granda ĝi estis, tre granda, kaj ĝi vostobatis terure. Li estis metinta la vergon sur la ŝultron kaj portis hejmen la truton. Li apenaŭ kuraĝis malfirmigi ĝin de la hoko; la patro ridis preskaŭ raŭkiĝe, karesbatis lin sur la ŝultro kaj diris: vi fariĝos brava fiŝ-
-
-kaptisto, Jannes. i pezis 2 hektojn, sed Jannes certe kredis, ke estas iom tromalmulte pesita.
+En tiu ĉi tago la pensoj vagis malproksimen, kaj la pipo estis dormiĝema. Sed tuj kiam ĝi ronketis, li per rapidaj eksuĉoj revigligis ĝin. Estas strange, kiel vaste pensoj povas atingi. Ne troviĝas baroj por ili. Muroj ne en-fermas ilin, la tempo ne malhelpas ilian flugon, ciferoj ne povas montri ilian rapidon. Li bone rememoris tiun tempon, kiam li estis kvinjara kaj staris tie apud la rivero, kun salika vergo, apenaŭ metrolonga; — li havis hokon el butonpinglo, kaj la vermo sidis transverse. Sed malgraŭ tio li kaptis truton; granda ĝi estis, tre granda, kaj ĝi vostobatis terure. Li estis metinta la vergon sur la ŝultron kaj portis hejmen la truton. Li apenaŭ kuraĝis malfirmigi ĝin de la hoko; la patro ridis preskaŭ raŭkiĝe, karesbatis lin sur la ŝultro kaj diris: vi fariĝos brava fiŝkaptisto, Jannes. i pezis 2 hektojn, sed Jannes certe kredis, ke estas iom tromalmulte pesita.
 
 Li memoris la okazon, kiam li metis formikojn en la flartabakujon de Tajlor-Lars. Bruldolorigaj formikoj ili estis, malgrandaj, ruĝaj kaj koleraj. Li estis miopulo, la tajlor-mastro, tiel miopa, ke la kurbnazo kuŝis sur la papero, kiam li estis leganta ion. Sed monerojn li povis vidi tre bone. Homoj diris ke li estas avara, sed tio estis ja eble nur malico. Verŝajne li havis des pli bonan palpsen-ton, ĉar li vidis malbone, kaj moneroj pezas malsame.
 
@@ -971,10 +967,7 @@ Multaj el la pordoj kondukis en vendejojn, kaj vino kaj aliaj pli malpli alkohol
 
 La karbvendisto vendis vinon, almenaŭ somertempe.
 
-Familio, kiu estis aĉetinta kvanton da soldatĉemizoj el amerika militista provizejo kaj tial havis ekipejon por sinjoroj, vendis vinon. La barbiro, kiu provizis al la loĝantaro gazetojn, terurajn revuojn, poŝtkartvidaĵojn kaj preskaŭ librojn, vendis ankaŭ vinon. Lia juna filino staris malantaŭ la magazena tablo ridetante, kaj la grandaj glasoj briletis orflave aŭ rubenruĝe antaŭ pramistoj kaj aliaj vagantaj klientoj, dum la paĉjo sekigis sur la pan-67
-
-
-talonpostaĵo la manojn, sapumis la klientojn kaj verŝis sur iliaj haroj mirinde odorantajn oleojn.
+Familio, kiu estis aĉetinta kvanton da soldatĉemizoj el amerika militista provizejo kaj tial havis ekipejon por sinjoroj, vendis vinon. La barbiro, kiu provizis al la loĝantaro gazetojn, terurajn revuojn, poŝtkartvidaĵojn kaj preskaŭ librojn, vendis ankaŭ vinon. Lia juna filino staris malantaŭ la magazena tablo ridetante, kaj la grandaj glasoj briletis orflave aŭ rubenruĝe antaŭ pramistoj kaj aliaj vagantaj klientoj, dum la paĉjo sekigis sur la pantalonpostaĵo la manojn, sapumis la klientojn kaj verŝis sur iliaj haroj mirinde odorantajn oleojn.
 
 La filino de la panisto estis tiel ĉarma, ke mi apenaŭ kuraĝis rigardi ŝin — kvankam ŝiaj kruroj ne estis tre graciaj, kompreneble. En la fenestro estis elmontrataj malnova seka panbulo kaj vitra ujo kun ĉokoladaj bom-bonoj. La bakisto mem en ĉemizaj manikoj staris en la pordotruo inter la vendejo kaj la kuirejo — granda, dika, nigreta, terure forta kaj kun la vilaj brakoj apenaŭ puri-gitaj de la pasto, kiun li ĵus knedis.
 
@@ -1635,9 +1628,7 @@ Matias And tre paliĝis, kaj liaj manoj tremis en la aero, kiel pafe trafitaj fl
 
 —Sinjoro ar˛iepiskopo, — li diris. — La bildo estas tiel malnova, kiel la preĝejo. La apostolo de Södermanland.
 
-—Ne estas aliaj apostoloj, ol tiuj, kiujn nomas la nova testamento. Kaj en la Svea regno ĉesiĝos la sanktulkulto kaj bildadorado, sorĉbenoj kaj malĉastemo. Sinjoro preposto, danku Dion, ĉar favoro anstataŭas juron kaŭ-
-
-ze de via aĝo. ĉar vi devus perdi paro˛on kaj oficon.
+—Ne estas aliaj apostoloj, ol tiuj, kiujn nomas la nova testamento. Kaj en la Svea regno ĉesiĝos la sanktulkulto kaj bildadorado, sorĉbenoj kaj malĉastemo. Sinjoro preposto, danku Dion, ĉar favoro anstataŭas juron kaŭze de via aĝo. ĉar vi devus perdi paro˛on kaj oficon.
 
 Kiam la paŝtistoj de la pura kredo suferis ekzilon kaj maldolĉecon pro la ĝusta instruado de la sankta libro, kiam mi sidis malsata en Saltvik, sur Åland, tiam vi ludis kun oranĝoj tie ĉi en Österås, pensante, ke la epoko de gaja papisma malseriozeco estas reveninta … Sed la seriozeco venis, kaj jam estos pura aero, kristanaj kredo kaj morkorektado en la lando … Forigu la idolon, diras mi.
 

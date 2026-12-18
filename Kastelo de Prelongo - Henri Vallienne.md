@@ -344,9 +344,7 @@ ekkriis, el fenestro, ridanta voĉo de junulino.
 
 Uzante la haltigan momenton kaŭzitan de tiu intermeto, sinjoro Benojto rapide eniris en la vestiblon.
 
-La gastoj, kiuj en tiu momento loĝis en la antikva kastelo, estis nemultaj. Krom la gekastelmastroj kaj Matildo, ilia sola filino, troviĝis en la salono, en kiun penetris la abato, nur fraŭlino de Savinako, ŝia intima amikino, la juna duko Gastono de Blasano, kiu, de kvar jaroj, venis ĉiusomere pasigi en la kastelo kelkajn semajnojn, fine la grafo Frederiko de Ruvezo, iam kunlernanto kun tiu lasta junulo, nun infanteria sub-leŭtenanto, kiu, loĝ-
-
-ante en la Milianah’a garnizono, por la unua fojo venis Prelongon.
+La gastoj, kiuj en tiu momento loĝis en la antikva kastelo, estis nemultaj. Krom la gekastelmastroj kaj Matildo, ilia sola filino, troviĝis en la salono, en kiun penetris la abato, nur fraŭlino de Savinako, ŝia intima amikino, la juna duko Gastono de Blasano, kiu, de kvar jaroj, venis ĉiusomere pasigi en la kastelo kelkajn semajnojn, fine la grafo Frederiko de Ruvezo, iam kunlernanto kun tiu lasta junulo, nun infanteria sub-leŭtenanto, kiu, loĝante en la Milianah’a garnizono, por la unua fojo venis Prelongon.
 
 —Ho, sinjoro paroęstro, vi, kiu estas la akurateco mem, hodiaŭ preskaŭ malfruiĝis.
 
@@ -715,9 +713,7 @@ Kaj presinte sur la lipojn de Josefino kisegon ankoraŭ pli fervoran ol la aliaj
 
 Alproksimiĝis la tago de la granda festo; kaj la junulo sin sentis maltrankvila. ĉar li estis rajdisto tre rimarkinda, li deziris sin montri antaŭ Matildo kun ĉiuj siaj kvalitoj.
 
-Sed la du belegaj arabĉevaloj, kiujn li rajdis en Alĝerio, devige estis lasitaj en la soldatejo. Aliparte la patra farmodomo havis nur veturilajn ĉevalojn; pro tio li antaŭvidis, ne sen granda ĉagreno, ke li estos devigata sekvi la ĉasantojn en kaleŝo. Feliĉe la markizo bonvolis ĉesigi tiun malkvietecon. ĉar dum la ĝentileca vizito, kiun faris la juna kapitano por danki sinjoron de Prelongo pri lia invito, Raŭlo proponis, ke li prenu en lia ĉevalejo la beston, kiu al li plej plaĉus. Nun Viktoron nur embarasis la elekto: fine li montris al la gardisto vivegan ruĝ-
-
-brunan senmikssangulon tute ŝatindan.
+Sed la du belegaj arabĉevaloj, kiujn li rajdis en Alĝerio, devige estis lasitaj en la soldatejo. Aliparte la patra farmodomo havis nur veturilajn ĉevalojn; pro tio li antaŭvidis, ne sen granda ĉagreno, ke li estos devigata sekvi la ĉasantojn en kaleŝo. Feliĉe la markizo bonvolis ĉesigi tiun malkvietecon. ĉar dum la ĝentileca vizito, kiun faris la juna kapitano por danki sinjoron de Prelongo pri lia invito, Raŭlo proponis, ke li prenu en lia ĉevalejo la beston, kiu al li plej plaĉus. Nun Viktoron nur embarasis la elekto: fine li montris al la gardisto vivegan ruĝbrunan senmikssangulon tute ŝatindan.
 
 La kunvenejo troviĝis sur la vojkruciĝo de la Stelo, kiu
 
@@ -1034,9 +1030,7 @@ Baldaŭ el tiu belega sinjorega domo restis nur kvadrato da nudaj kaj plorindaj 
 
 tra malfermegitaj fenestroj, entenante du masivajn turojn kaj superante korton plenan da sovaĝaj herboj kaj da arbtrunkoj putriĝantaj sur la tero. i estis la restaĵo de la antikva parko.
 
-Sed per tiuj sinsekvaj komercagoj, la posedaĵo de Linŝardo ĉiutage pligrandiĝis. Li revendis metalmone tion, kion li estis aĉetinta papermone, sciis atendi kaj ekkapti okazon favoran. ĉar la multekostaj objektoj estis retro-vontaj sian antikvan valoron nur sub registaro iom malpli popola, li ĝoje salutis la alvenon de l’Imperio. Francujo, laca pro la sanga tragedio de Teruro, retrovis rilatan kvietecon sub la fera mano, kiu ĝin premegis, kaj ĝi penadis forgesi, dank’al ĝuadoj de lukso kaj de facilaj plezuroj, la teruran inkubsonĝon de lastaj jaroj. Riĉa da gloro, sed malriĉa da viroj, al ĝi mankis laboristoj, man-
-
-ĝitaj de la militado. Pro tio, la vendo de artaj objektoj kaj de mebloj maloftaj estis facila. Dank’al tiu farmaniero, Linŝardo dekobligis riĉaĵojn, kiujn neniu povis al li protesti: kaj kiam la falo de Napoleono ebligis al gemarkizoj ilian revenon en Francujon, li estis preta ilin akcepti.
+Sed per tiuj sinsekvaj komercagoj, la posedaĵo de Linŝardo ĉiutage pligrandiĝis. Li revendis metalmone tion, kion li estis aĉetinta papermone, sciis atendi kaj ekkapti okazon favoran. ĉar la multekostaj objektoj estis retro-vontaj sian antikvan valoron nur sub registaro iom malpli popola, li ĝoje salutis la alvenon de l’Imperio. Francujo, laca pro la sanga tragedio de Teruro, retrovis rilatan kvietecon sub la fera mano, kiu ĝin premegis, kaj ĝi penadis forgesi, dank’al ĝuadoj de lukso kaj de facilaj plezuroj, la teruran inkubsonĝon de lastaj jaroj. Riĉa da gloro, sed malriĉa da viroj, al ĝi mankis laboristoj, manĝitaj de la militado. Pro tio, la vendo de artaj objektoj kaj de mebloj maloftaj estis facila. Dank’al tiu farmaniero, Linŝardo dekobligis riĉaĵojn, kiujn neniu povis al li protesti: kaj kiam la falo de Napoleono ebligis al gemarkizoj ilian revenon en Francujon, li estis preta ilin akcepti.
 
 ĉar, kiel por la aĉeto de la kastelo, ĉiuj tiuj vendadoj estis faritaj sub nomo de tria persono fremda kaj nekonita en la lando, al kiu, por lin rekompensi pro lia servemo, Linŝardo pagis gravan makleron. Dank’al tiu kunkulpeco, la subskribo de l’ekssubregisto nenie troviĝis:
 
@@ -1749,9 +1743,7 @@ Viktoro daŭrigis silenti. Kiam ĝia cigaredo estis rulita, li ĝin ekbruligis, 
 
 celigu ĝin efektivigi. Sekve, mia kara infano, necese estas ke vi dresu vian malafablan naturecon, por ke, kiam oni parolos pri vi, oni samtempe estu devigata proklami viajn laŭdojn. Pripensu ke ĉe la celo troviĝas la sukceso.
 
-En tiu momento, vi staras sur disduiĝo de du vojoj. La unua vndukos, flanke de via frato, al la hejma feliĉeco, en intimeco de kamparana filino, kiu al vi donos multajn infanojn, kaj kies idealo estos nur zorgi mem pri la bona konservado de ŝiaj staloj: la alia kontraŭe vin forportos en la paradizon de viaj revoj, al la gloro, la riĉ-
-
-eco, la nobeleco kaj la potenco. Elektu.
+En tiu momento, vi staras sur disduiĝo de du vojoj. La unua vndukos, flanke de via frato, al la hejma feliĉeco, en intimeco de kamparana filino, kiu al vi donos multajn infanojn, kaj kies idealo estos nur zorgi mem pri la bona konservado de ŝiaj staloj: la alia kontraŭe vin forportos en la paradizon de viaj revoj, al la gloro, la riĉeco, la nobeleco kaj la potenco. Elektu.
 
 Heleno silentis: Viktoro pripensis. Kaj kiam li tiamaniere pripensis, oni povas esti certa, ke tiu cerba laboro ne restos senfrukta.
 
@@ -2385,9 +2377,7 @@ Lia proceso estis rapide juĝita. Sed la kulpigo de ĉasŝtelo ne estis pruvebla
 
 Kamuŝo estis malkontenta pro tia juĝo. Li komprenis ke, anstataŭ pliboniĝi, Serĉuo fariĝos kontraŭe ankoraŭ pli maltimema ol antaŭe, kaj eliros el la malliberejo kun soifo al venĝado. Tiam ne nur la ĉasbestoj sed li mem estos minacitaj. La rigardo, kiun la rabisto, aŭdinte sian kondamnon, sendis al la gardisto, pruvis sendiskuteble, ke tiu ĉi neniel eraris.
 
-Raŭlo, kiun tedegis tiuj aferoj, ordonis al Kamuŝo ke li ne promenadu nokte, uzu observon nur ordinaran pri la aliaj ĉasŝtelistoj pli timemaj, malpli timindaj ol Serĉuo, kaj fine lasu tiun vagiston tute trankvila. Sed la gardisto, kiun malnova malamo kolerigis, ne volis aŭdi. Li ĉagreniĝis, pensante ke tiu bela fazanejo, lia propra kreo, eble malprosperos pro la malboneco de sentaŭ-
-
-gulo. Unu fojon eĉ sinjoro de Prelongo aŭdis lin, kiu murmuris:
+Raŭlo, kiun tedegis tiuj aferoj, ordonis al Kamuŝo ke li ne promenadu nokte, uzu observon nur ordinaran pri la aliaj ĉasŝtelistoj pli timemaj, malpli timindaj ol Serĉuo, kaj fine lasu tiun vagiston tute trankvila. Sed la gardisto, kiun malnova malamo kolerigis, ne volis aŭdi. Li ĉagreniĝis, pensante ke tiu bela fazanejo, lia propra kreo, eble malprosperos pro la malboneco de sentaŭgulo. Unu fojon eĉ sinjoro de Prelongo aŭdis lin, kiu murmuris:
 
 —Ha! rabisto, la proksiman fojon, kiam mi vin surprizos ĉasŝteladantan, vi povas esti certa, ke mi pafos kuglon en vian kapon.
 
@@ -2471,9 +2461,7 @@ Kiam la operacio estis finita, la ĉasgardisto, dank’al sia fortika natureco, 
 
 Tio, kio pligrandigis lian fizikan doloron, estis morala sufero: ne sin senti en sia hejmo, ĉar la nova gardisto, nomita Mareĉalo, atendis senpacience, ke la loĝejo estu malplena. ĉar la kuracistoj certigis, ke la mara aero estos por la malsanulo kuracilo potenca kaj rapidigos lian resanigon, Matildo decidis, ke ŝi efektivigos projekton de kelka tempo jam elpensitan.
 
-ĉerpinte en la patran kason, antaŭ ŝi larĝe malfermatan de sinjoro de Prelongo, ŝi aĉetis dometon konstruitan supre de krutaĵo. De tiu alta supraĵo, la rigardo vastiĝis super Oceano ĝis dekmejla horizonto; dum dufoje ĉiutage la marfluo frapis ĝian fundamenton per la sen-
-
-ĉesa movado de alfluo kaj de elfluo.
+ĉerpinte en la patran kason, antaŭ ŝi larĝe malfermatan de sinjoro de Prelongo, ŝi aĉetis dometon konstruitan supre de krutaĵo. De tiu alta supraĵo, la rigardo vastiĝis super Oceano ĝis dekmejla horizonto; dum dufoje ĉiutage la marfluo frapis ĝian fundamenton per la senĉesa movado de alfluo kaj de elfluo.
 
 Kiam ĉiuj aranĝoj estis finitaj, fraŭlino de Prelongo akompanata de Valentino, sia sendisiĝa amikino, veturigis ge-Kamuŝojn en sia propra kaleŝo. La du junulinoj kun granda plezuro loĝigis mem tiujn bonajn geedzojn, kiuj ploris pro ĝojo, ilin dankante.
 
@@ -2846,10 +2834,7 @@ la memoroj de l’antaŭtago, sin ĵetis en la brakojn unu de la alia, ili konse
 
 Sinjoro de Ruvezo estis tre malkontenta pro tiu kontraŭaĵo, kiu, ilin senigante da loko senhoma kaj facile alirebla, malfaciligis iliajn amrenkontojn, kaj ilin faris tre danĝeraj. ĉar por aliri nokte al sia amantino tra la inter-naj apartementoj, la grafo devis trairi la tutan ĉambraron de sinjoro de Prelongo, sekve peti de la markizo la du ŝlosilojn, kiujn li bezonis por tion fari. Kompreneble tia farmaniero estis tute neebla. Aliparte por ŝin vizitadi dum la tago, li devis unue malsupreniri lian ŝtuparon, poste transiri la korton, fine supreniri la ŝtuparon de la junulino, kaj fari tian kurbaĵon tra koridoroj pli malpli plenaj da servistoj. Li sentis ke post tri tagoj de tiaj vojaĝoj tra la kastelo, ilia kara sekreto fariĝos la temo de ĉiuj interbabiladoj. Do tiu dua rimedo estis tiel neefektivigebla kiel la unua.
 
-Sekve dum la tuta tago Frederiko promenadis laŭlonge kaj laŭlarĝe antaŭ la malnova konstruaĵo, studante tre atente ĉiujn ar˛itekturajn elementojn, ornamaĵojn, kornicojn, balkonojn kaj elstaraĵojn: okule li mezuris la altecon de etaĝojn, notante en sia memoro la plej etajn kaj ŝajne plej senvalorajn detalojn. Poste li supreniris en grenejojn kaj penetris ĝis la plej alta teraso de la gran-199
-
-
-da turo, de kiu li superis la vastan tutecon de la tegmen-taro. Li similis ar˛itekturiston studantan la elementojn de ar˛itektura plano. Sed sur tiun planon sinjoro de Ruvezo notis nur kelkajn partojn elstarantajn, neniel zorgante pri ĉiuj aliaj detaloj, kiuj lin ne speciale interesis.
+Sekve dum la tuta tago Frederiko promenadis laŭlonge kaj laŭlarĝe antaŭ la malnova konstruaĵo, studante tre atente ĉiujn ar˛itekturajn elementojn, ornamaĵojn, kornicojn, balkonojn kaj elstaraĵojn: okule li mezuris la altecon de etaĝojn, notante en sia memoro la plej etajn kaj ŝajne plej senvalorajn detalojn. Poste li supreniris en grenejojn kaj penetris ĝis la plej alta teraso de la granda turo, de kiu li superis la vastan tutecon de la tegmen-taro. Li similis ar˛itekturiston studantan la elementojn de ar˛itektura plano. Sed sur tiun planon sinjoro de Ruvezo notis nur kelkajn partojn elstarantajn, neniel zorgante pri ĉiuj aliaj detaloj, kiuj lin ne speciale interesis.
 
 La morgaŭan tagon, pretekstante ke li bezonas sigeligi sian permesaĵon per la milita estraro, li veturis Rouen’on kaj revenis alportante pakaĵon, kiun li mistere kaŝis en sian ĉambron. in malferminte, li eltiris tuberŝnuron, unu el tiuj dikaj manteloj por veturigistoj, nomitaj limu-sinoj, kaj paron da Strasburgaj lanŝuoj.
 
@@ -3235,10 +3220,7 @@ Instigante sinjoron Benojton, ke li riproĉos la markizinon pri ŝia hundo, Vikt
 
 ĉiufoje kiam Viktoro bezonis veni en la kastelon, ĉiam la hundego lin akceptis per timigaj gorĝbleketoj. Kiam
 
-ĝi lin ekvidis, ĝiaj haroj stariĝis, ĝiaj okuloj pleniĝis da sango. Vane per karesoj, frandaĵoj, sukerpecoj, la filo Linŝardo penis ĝin malsovaĝigi; nenio sukcesis. La hundo akceptis la sukeron sed malakceptis la karesojn. Kaj kiam ĝi plenbŭse estis englutinta ĉiujn bonajn manĝaĵojn, kiujn Viktoro al ĝi ĵetis de malproksime tra la kradego, denove ĝi lin rigardis oblikvokule, kaj rekomencis siajn gorĝbleketojn. Instinkto ĝin avertis, ke troviĝas an-taŭ ĝi malamiko al ĝia juna estrino, kaj ke ĉiuokaze estas prudente malfidi. Pro tio, la kapitano frotis siajn manojn unu kontraŭ la alia, eksciante ke de nun la Novterhun-228
-
-
-do ne povos plu malutili iun. Li murmuris, mokridetan-te:
+ĝi lin ekvidis, ĝiaj haroj stariĝis, ĝiaj okuloj pleniĝis da sango. Vane per karesoj, frandaĵoj, sukerpecoj, la filo Linŝardo penis ĝin malsovaĝigi; nenio sukcesis. La hundo akceptis la sukeron sed malakceptis la karesojn. Kaj kiam ĝi plenbŭse estis englutinta ĉiujn bonajn manĝaĵojn, kiujn Viktoro al ĝi ĵetis de malproksime tra la kradego, denove ĝi lin rigardis oblikvokule, kaj rekomencis siajn gorĝbleketojn. Instinkto ĝin avertis, ke troviĝas an-taŭ ĝi malamiko al ĝia juna estrino, kaj ke ĉiuokaze estas prudente malfidi. Pro tio, la kapitano frotis siajn manojn unu kontraŭ la alia, eksciante ke de nun la Novterhundo ne povos plu malutili iun. Li murmuris, mokridetan-te:
 
 —Nu, tio tre bone komencas: se tio daŭras, ni treege amuziĝos.
 
@@ -3563,9 +3545,7 @@ Tiam, memorante pri la stranga laboro farita de Matildo, kiam ŝi ŝin renkontis
 
 Ili do decidis ke nek unu nek alia parolos. Sin lasinte, ambaŭ junulinoj sin kisadis kun veraj amikelmontroj; ĉar nun duobla sekreto ekzistis inter ili. Tiu mistero povis nur kuntiri pli mallarĝe ankoraŭ ol antaŭe la ligi-lojn tamen tre malvastajn de l’amikeco, kiu ilin unuigis.
 
-La markizo volis ilin demandi aparte; sed li ricevis res-pondojn neniel kontentigajn. Ambaŭ certigis ke ili nenion aŭdis. Kiam Raŭlo petis de sia filino kial la vitraĵo, remetita dum la tago, estis denove rompita, Matildo respondis, ke kredeble oni ĝin malbone fiksis; ĉar, fermante. sian fenestron eble tro maldelikate, ŝi vidis ĝin disi-
-
-ĝantan kaj falantan en la ĝardenon. Kaj tiun respondon plene certigis la ekzameno de vitraj disrompaĵoj trovitaj piede de la muro.
+La markizo volis ilin demandi aparte; sed li ricevis res-pondojn neniel kontentigajn. Ambaŭ certigis ke ili nenion aŭdis. Kiam Raŭlo petis de sia filino kial la vitraĵo, remetita dum la tago, estis denove rompita, Matildo respondis, ke kredeble oni ĝin malbone fiksis; ĉar, fermante. sian fenestron eble tro maldelikate, ŝi vidis ĝin disiĝantan kaj falantan en la ĝardenon. Kaj tiun respondon plene certigis la ekzameno de vitraj disrompaĵoj trovitaj piede de la muro.
 
 Nun restis punkto klarigota. Kia estis tiu nekonatulo?
 
@@ -3910,9 +3890,7 @@ Por klarigi siajn vundojn, kompreneble li rakontis historion tute fantazian.
 
 Poste li aliris al la urbo por peti ateston de la milit-kuracisto: li aldonis al sia letero tiun necesegan skribaĵon kaj sendis la tuton al sia hierarkia ĉefo.
 
-La respondo de la regimentestro ne malfruiĝis. Dezirante montri al la kapitano, ke li tre multe lin ŝatas, ne nur li konsentis lian peton, sed plie li volis, ke tiu permesaĵo estu alportita de unu el kolegoj de Viktoro, la leŭ-
-
-tenanto Karadelo, kiu revenis Francujon.
+La respondo de la regimentestro ne malfruiĝis. Dezirante montri al la kapitano, ke li tre multe lin ŝatas, ne nur li konsentis lian peton, sed plie li volis, ke tiu permesaĵo estu alportita de unu el kolegoj de Viktoro, la leŭtenanto Karadelo, kiu revenis Francujon.
 
 —ĉar vi estas devigata trairi Prelongon, por aliri al via familio, li diris iam al la juna oficiro, estu do sufiĉe afabla por halti en tiu urbo, kaj konigi al la kapitano Linŝardo la ĉagrenon, kiun mi sentis, kiam mi eksciis la malfeliĉon al li okazintan.
 
@@ -4490,10 +4468,7 @@ Nur dum la vespero, ŝi povis iom eliri por spiri la vivigan aeron, elblovatan e
 
 La patrino Kamuŝo faris ĉion eblan por ŝin distri: sed ŝia senĉesa babilado pli lacigis Valentinon ol ĝi ŝin amuzis; escepte tamen kiam Virginio parolis pri sia malnova metio, kaj rakontis aventurojn similajn al tiuj de la junulino, aventurojn kies ŝi estis sola atestantino. La stato en kiu troviĝis fraŭlino de Savinako ebligis, ke la maljuna akuŝistino penetru en detalojn, kiujn ŝi ne estus kuraĝinta rakonti, en la ĉeesto de Matildo. Tiamaniere la horoj pasis malrapide, tre malrapide, sed pasis tamen en la dometo konstruita sur la krutaĵo.
 
-La rimedo, kiun plej ofte uzis Valentino por kontraŭbatali la enuon, estis la legado. Sed la libraro de Kamuŝo, tre maldensa, enhavis nur librojn de ĉasarto. Tiu de Matildo estis baldaŭ legita ĝis la lasta libro. Certe troviĝis la granda librejo de la kastelo, kiu estus enhavanta nekonsumeblan libraron, se al fraŭlino de Prelongo oni estus permesinta eniri en ĝin libere. Sed kredeble en ĝi troviĝis libroj, kiuj ne taŭgas al junulino, ĉar la markizo ĉiam ŝlosis zorge tiun ĉambron kaj Matildo ne kuraĝis peti de li la ŝlosilon. Fine ŝi trovis kelkajn librojn pri natura historio, kiujn ŝi alportis triumfe al fraŭlino de Sa-316
-
-
-vinako. Ne havante pli amuzan legaĵon, ŝi ilin englutis
+La rimedo, kiun plej ofte uzis Valentino por kontraŭbatali la enuon, estis la legado. Sed la libraro de Kamuŝo, tre maldensa, enhavis nur librojn de ĉasarto. Tiu de Matildo estis baldaŭ legita ĝis la lasta libro. Certe troviĝis la granda librejo de la kastelo, kiu estus enhavanta nekonsumeblan libraron, se al fraŭlino de Prelongo oni estus permesinta eniri en ĝin libere. Sed kredeble en ĝi troviĝis libroj, kiuj ne taŭgas al junulino, ĉar la markizo ĉiam ŝlosis zorge tiun ĉambron kaj Matildo ne kuraĝis peti de li la ŝlosilon. Fine ŝi trovis kelkajn librojn pri natura historio, kiujn ŝi alportis triumfe al fraŭlino de Savinako. Ne havante pli amuzan legaĵon, ŝi ilin englutis
 
 ĝis la lasta linio, kaj tiamaniere sin nevole instruis.
 
@@ -4951,9 +4926,7 @@ Tiam la malnova kondamnito rakontis historion tiel malsimplan, ke la filo Linŝa
 
 Duponto estis la filo de honorindaj komercistoj, kiuj rapide riĉiĝis en la komercado de sapoj. Orfa tro frue, li heredis, en sia plenaĝo, preskaŭ unu milionon. Dezirante ĝuegi la vivon, havante apud si neniun kiu lin direktas, tre rapide li malŝparis tiun gravan kapitalon en ĉiuspecaj malsaĝaĵoj, kaj en malnoblaj ĝuadoj. Fine, ruiniĝinte, sed volante spite de sia ruino daŭrigi vivmanieron, kiu fariĝis neebla pro manko de mono, li faris falsajn subskribaĵojn. La juĝistaro lndamnis al kvin jaroj da publiklaboroj. De ses monatoj, li estis fininta sian pu-non, kiam Viktoro lin renkontis. De sia reveno en Francujon, li vivis nur de hazardaĵoj, farante ĉiujn metiojn, bonajn aŭ malbonajn, sed pli ofte la duajn ol la unuajn.
 
-Tamen la fundo de lia natureco ne estis tute malvirta. En la liceo, li estis amita de siaj kolegoj. Kvankam lernanto ne rimarkinda, tamen li ne estis lokita inter la mallaboreguloj. Sed la fundamenta difekto de lia karaktero estis la inercia forteco. Bone direktita, li estus fari-
-
-ĝinta bonegulo. Simila al bulo metita sur la randon de tegmento, li bezonis nur tre malfortan ekpuŝon por ruliĝi ĉu dekstren ĉu maldekstren. Bedaŭrinde li falis maldekstren. Unue malrapida, la kurado pli kaj pli akceliĝis; kaj poste li ruliĝis sur la deklivo de la malvirto laŭ rapideco tiel terura ke fine li falis en la porkriman juĝistaron, kaj de tie saltegis ĝis la publiklaborejo.
+Tamen la fundo de lia natureco ne estis tute malvirta. En la liceo, li estis amita de siaj kolegoj. Kvankam lernanto ne rimarkinda, tamen li ne estis lokita inter la mallaboreguloj. Sed la fundamenta difekto de lia karaktero estis la inercia forteco. Bone direktita, li estus fariĝinta bonegulo. Simila al bulo metita sur la randon de tegmento, li bezonis nur tre malfortan ekpuŝon por ruliĝi ĉu dekstren ĉu maldekstren. Bedaŭrinde li falis maldekstren. Unue malrapida, la kurado pli kaj pli akceliĝis; kaj poste li ruliĝis sur la deklivo de la malvirto laŭ rapideco tiel terura ke fine li falis en la porkriman juĝistaron, kaj de tie saltegis ĝis la publiklaborejo.
 
 —Nu, mia malnova kunulo, ekkriis la kapitano, kion vi dirus, se mi proponus al vi gajnon da mil frankoj?
 
@@ -5564,9 +5537,7 @@ Ja, ŝi estis Matildo. En momento de la marfrapego, kiu renversis la plafonon de
 
 La densega senlumeco ŝin ĉirkaŭanta igis ankoraŭ pli terura la terurigecon de ŝia situacio. Sed ŝi pri tio neniel atentis. ŝi toleris fatalon, kiun ŝi ne povis klarigi: tio ŝajnis al ŝi inkubsonĝo, kiu fariĝus realaĵo.
 
-De kiom da horoj ŝi troviĝis tie? Tion ŝi ne eĉ suspektis. Per restaĵo de instinkta energio, en kiu ŝia voleco ne partoprenis, ŝi daŭrigis sian alkroĉiĝadon sur la roko, kaj penis al la konservado de sia ekvilibro, kiam la matenruĝo ekkoloris de roza rebrilo la blankajn murojn de la nova duoncirko. Tiam nur ŝi komprenis. ŝi pendis meze de la krutaĵo. Malsupre, la ŝaŭmanta maro; supre la blua ĉielo; inter tiuj du ekstremaĵoj, la kruta kaj blanka murego. Bruo de veturilo levigis al ŝi la okulojn: kapoj klini-
-
-ĝis super ŝi, tre supre, tre malproksime, tiel malgrandaj kiel pupaj kapoj. ŝi ĵetis al ili rigardon senvivan, sende-ziran, ne konsciante tion kion ŝi faras, eĉ pensante nek alvoki, nek peti helpadon.
+De kiom da horoj ŝi troviĝis tie? Tion ŝi ne eĉ suspektis. Per restaĵo de instinkta energio, en kiu ŝia voleco ne partoprenis, ŝi daŭrigis sian alkroĉiĝadon sur la roko, kaj penis al la konservado de sia ekvilibro, kiam la matenruĝo ekkoloris de roza rebrilo la blankajn murojn de la nova duoncirko. Tiam nur ŝi komprenis. ŝi pendis meze de la krutaĵo. Malsupre, la ŝaŭmanta maro; supre la blua ĉielo; inter tiuj du ekstremaĵoj, la kruta kaj blanka murego. Bruo de veturilo levigis al ŝi la okulojn: kapoj kliniĝis super ŝi, tre supre, tre malproksime, tiel malgrandaj kiel pupaj kapoj. ŝi ĵetis al ili rigardon senvivan, sende-ziran, ne konsciante tion kion ŝi faras, eĉ pensante nek alvoki, nek peti helpadon.
 
 Tamen veturilo alvenis, alportante de Blazurbo ŝnu-regojn kaj ŝtupetarojn. Aliparte fiŝkaptistoj avertitaj, flo-sinte siajn barkojn, plenvelare sin direktis al la rodeto obstrukcita de ruboj. Viro bonvola sindoneme riskis sian vivon por savi tiun de la junulino. Alliginte ĉirkaŭ sia zono kaj sub siaj subbrakoj firmajn ŝnurojn, li sin ŝovis laŭlonge de la muro, dum dek fortikaj brakoj lin malsuprenirigis malrapide. Alveninte apud la rokan elstaraĵon, sur kiu Matildo rajdas alkroĉiĝante, li kriis ke oni haltigu, ekkaptis la ekstremaĵon de ŝnurego, kiun oni ĵetis al li de supre, kaj ĝin volvis ĉirkaŭ la talio de la junulino. Sed kiam li volis ekpreni en siajn brakojn la malfeliĉan infaninon, kaj ŝin eligi el la roka sprono sur kiu ŝi rajdis, Matildo puŝis kriegon teruran, nehoman, veran
 
@@ -5611,10 +5582,7 @@ Kiam brako mankas, ne estas facila la naĝado.
 
 —Kredeble: oni mortus pro kontuzo malpli grava.
 
-Kvankam la malsupreniro estis malfacilaĵo por viro jam maljuneta, tamen sinjoro de Prelongo sekvis al la bordo ĉiujn ĉeestantojn. Sed antaŭ la vidaĵo prezentiĝanta, li nevole sentis sin tremetanta pro teruro. lnter du rifoj kuŝis la maljuna nutristino de lia filino, nur rekone-379
-
-
-bla per siaj vestoj. ĉar ŝia kapo, premegita de pezega rokpeco eliĝinta el la krutaĵo estis aliformigita en du-beruĝan molaĵon ne havantan homan formon.
+Kvankam la malsupreniro estis malfacilaĵo por viro jam maljuneta, tamen sinjoro de Prelongo sekvis al la bordo ĉiujn ĉeestantojn. Sed antaŭ la vidaĵo prezentiĝanta, li nevole sentis sin tremetanta pro teruro. lnter du rifoj kuŝis la maljuna nutristino de lia filino, nur rekonebla per siaj vestoj. ĉar ŝia kapo, premegita de pezega rokpeco eliĝinta el la krutaĵo estis aliformigita en du-beruĝan molaĵon ne havantan homan formon.
 
 —Gemalfeliĉuloj! murmuris Raŭlo, Dio akceptu iliajn animojn!
 
@@ -5681,9 +5649,7 @@ La markizo aprobis per skuo de kapo, ne havante forton elparoli unu vorton. Repr
 
 Sur la dezerta ebenaĵo, senfruktigita de la mara vento, tiu aro da malgajaj homoj serpente longiĝis kiel funebra sekvantaro.
 
-Preteririnte Blazurbon, tiuj kiuj alestis al tiu kortuŝanta vidaĵo ekvidis la kaleŝon de la markizo rapidege revenantan. Aŭdinte la malprecizajn klarigojn de la veturigisto, sinjorino de Prelongo malpacienciĝis. Man-
-
-ĝegite de maltrankvileco, pli amante scii tuj tion kio okazis, ŝi sentis ke ŝi ne havos kuraĝon atendi kviete en sia hejmo la realporton de sia filino sur portilo. ĉar la veturilo troviĝis ankoraŭ jungata en la korto, ŝi eliris, antaŭsciiginte neniun, nek sinjorinon de Blasano nek la du-382
+Preteririnte Blazurbon, tiuj kiuj alestis al tiu kortuŝanta vidaĵo ekvidis la kaleŝon de la markizo rapidege revenantan. Aŭdinte la malprecizajn klarigojn de la veturigisto, sinjorino de Prelongo malpacienciĝis. Manĝegite de maltrankvileco, pli amante scii tuj tion kio okazis, ŝi sentis ke ŝi ne havos kuraĝon atendi kviete en sia hejmo la realporton de sia filino sur portilo. ĉar la veturilo troviĝis ankoraŭ jungata en la korto, ŝi eliris, antaŭsciiginte neniun, nek sinjorinon de Blasano nek la du-382
 
 
 kon, kaj ordonis, ke la veturigisto instigu la ĉevalojn kiel eble plej rapide.
@@ -7433,10 +7399,7 @@ La morgaŭan tagon, sinjoro de Prelongo veturis Parizon, kaj sin prezentis al la
 
 —ĉu vi bonvolus, li diris al la fratino pordistino, porti tiun vizitkarton al la Sinjorino Superulino, kaj peti de ŝi, ke ŝi konsentu al interparolado kun mi?
 
-La markizo estis enmetita en parolejon, kies vaksumi-ta planko brilis kiel spegulo. La kvar nudaj muroj havis kiel ornamaĵon nur du malgrandajn religiajn desegnaĵojn. Supre de pordoj kaj de fenestroj legiĝis moralaj sentencoj eltiritaj el Sanktaj-Skribaĵoj. Dekdu pajloseĝoj, korekte liniigitaj je dek centimetroj for de la muro, sta-478
-
-
-ris ĉirkaŭ la ĉambro: antaŭ ĉiu seĝo kuŝis malgranda kvadrata tapiŝo el drapaj pecetoj.
+La markizo estis enmetita en parolejon, kies vaksumi-ta planko brilis kiel spegulo. La kvar nudaj muroj havis kiel ornamaĵon nur du malgrandajn religiajn desegnaĵojn. Supre de pordoj kaj de fenestroj legiĝis moralaj sentencoj eltiritaj el Sanktaj-Skribaĵoj. Dekdu pajloseĝoj, korekte liniigitaj je dek centimetroj for de la muro, staris ĉirkaŭ la ĉambro: antaŭ ĉiu seĝo kuŝis malgranda kvadrata tapiŝo el drapaj pecetoj.
 
 Post duono da horo, fratino avertis la markizon, ke la Patrino Superulino bonvolas lin akcepti. Lin antaŭirante tra senfinaj koridoroj, ŝi lin enmetis en alian parolejon tiel nudan kiel la unuan.
 
@@ -9793,9 +9756,7 @@ Matildo pensis, ke la komandanto rapidos al ŝiaj genuoj, kovros ŝiajn manojn d
 
 Do, post momento:
 
-—Kial tiuvespere, mia kara Matildo, li respondis dolĉe. Viaj fortoj estas konsumitaj: vi bezonas ripozon, nutraĵon, dormadon. Nun, ĉar mi havas vian promeson, tio sufiĉas. Mi scios atendi pacience dum semajnoj, eĉ dum monatoj, se estas necese, ĝis kiam via farto tute resani-
-
-ĝos.
+—Kial tiuvespere, mia kara Matildo, li respondis dolĉe. Viaj fortoj estas konsumitaj: vi bezonas ripozon, nutraĵon, dormadon. Nun, ĉar mi havas vian promeson, tio sufiĉas. Mi scios atendi pacience dum semajnoj, eĉ dum monatoj, se estas necese, ĝis kiam via farto tute resaniĝos.
 
 —Ne, ekkriis la grafino decidtone. ĉar mi estas absolute devigata toleri tian abomenaĵon, mi pli amas, ke ĝi okazu kiel eble plej baldaŭ. Hodiaŭ mi estas bonvola: eble morgaŭ mi estos ŝanĝinta mian opinion. Mi volas, ke la neriparebleco plenumiĝu, por ke mi estu malhel-pita repreni mian decidon.
 
@@ -10047,9 +10008,7 @@ Pro tiuj vortoj la markizino tremetis.
 
 —Kiel vi, mi absolute nenion komprenas en tio.
 
-—Nu, amikino mia, ni atendu kaj observu. Se la afero ne estas neriparebla, ni penos haltigi Matildon sur la bordo de la profundegaĵo. Se ne, ĉar en tiu domo ni lo-
-
-ĝas ĉe nia filino, ĉar restante ni ŝajnus aprobi tian skandalon, necese estos ke ni delasu la kastelon.
+—Nu, amikino mia, ni atendu kaj observu. Se la afero ne estas neriparebla, ni penos haltigi Matildon sur la bordo de la profundegaĵo. Se ne, ĉar en tiu domo ni loĝas ĉe nia filino, ĉar restante ni ŝajnus aprobi tian skandalon, necese estos ke ni delasu la kastelon.
 
 Sed la maljuna markizo ne povis elparoli tiujn vortojn, kaj samtempe ne senti sian voĉon sufokitan de plorego.
 
@@ -10063,10 +10022,7 @@ Estis konsentite inter la gepatroj de Matildo, ke neniu aludo estos farita pri t
 
 Sed vane Raŭlo kaj Suzano observis ambaŭ plej atentege, ili povis malkovri neniun kulpigaĵon.
 
-ĉiumatene Matildo eniris en la apartamenton de fraŭlino de Savinako; ĉiutage ŝi eliris el ĝi pli ĝoja. Ne povan-635
-
-
-te silenti, ŝia patrino petis de ŝi la motivon de tiu nova kaprico.
+ĉiumatene Matildo eniris en la apartamenton de fraŭlino de Savinako; ĉiutage ŝi eliris el ĝi pli ĝoja. Ne povante silenti, ŝia patrino petis de ŝi la motivon de tiu nova kaprico.
 
 —Tiu ĉambro al mi memorigas mian amikinon, respondis la grafino. ĉe la fenestro de la turo, la vidaĵo estas mirinda. Fine por revadi mi troviĝas en ĝi pli agrable ol en ĉiu ajn loko.
 
@@ -10212,10 +10168,7 @@ Tiuj lastaj vortoj direktiĝis al Viktoro.
 
 Kun haroj starigitaj, kun ŝaŭmo sur la lipoj, kun manoj agititaj de konvulsia tremado, la edzo de Matildo rulis ĉirkaŭ si furiozajn okulojn.
 
-ĉiuj ĉeestantoj sentis srtuŝitaj pro la rakonto aŭdita. Multaj inter ili naŭzitaj, ĉar ili kontaktiĝis kun estaĵo kapabla de tiaj malnoblaĵoj, premis siajn pugnojn, kaj ĵetis al la filo Linŝardo kolerajn kaj indignajn rigardojn. Eĉ malsonoraj minacoj estis maĉadataj de la plej perfortuloj. ĉu la komandanto komprenis la danĝeron de li riskatan? Estas eble. ĉar subite li streĉis siajn kru-644
-
-
-rojn, saltegis kun kapo antaŭa al la minacantaj grupoj, kiuj alpaŝis al li, kaj, simila al furioza bovviro, li rapidis ekster la salono, farinte truon inter la mebloj kaj la homoj, kiujn li renversis pasante.
+ĉiuj ĉeestantoj sentis srtuŝitaj pro la rakonto aŭdita. Multaj inter ili naŭzitaj, ĉar ili kontaktiĝis kun estaĵo kapabla de tiaj malnoblaĵoj, premis siajn pugnojn, kaj ĵetis al la filo Linŝardo kolerajn kaj indignajn rigardojn. Eĉ malsonoraj minacoj estis maĉadataj de la plej perfortuloj. ĉu la komandanto komprenis la danĝeron de li riskatan? Estas eble. ĉar subite li streĉis siajn krurojn, saltegis kun kapo antaŭa al la minacantaj grupoj, kiuj alpaŝis al li, kaj, simila al furioza bovviro, li rapidis ekster la salono, farinte truon inter la mebloj kaj la homoj, kiujn li renversis pasante.
 
 Tio fariĝis fulmorapide. La puŝegitoj ne havis la tempon sin relevi, kaj jam oni aŭdis la kradon de la kastelo fermiĝantan malantaŭ li.
 
@@ -11259,10 +11212,7 @@ Kiam la komandanto ebria pro kolerego penis rompi la pordon per hakilbatoj, sinj
 
 Alvenis fine la tago en kiu la sentenco estis konigita.
 
-Inter la atestantoj certigantaj la identecon troviĝis: la markizo kaj la markizino de Prelongo, la vidvino Linŝar-do, grafino de Prelongo, edzino de la petanto, fine Laŭrento, la maljuna ĉambristo de la mortinta duko. Sed la atesto, kiu plej forte pezis sur la decidon de la juĝistoj estis tiu de la kavaliro de Blasano. ĉi tiu rakontis la in-709
-
-
-terparoladon okazintan kun lia kuzo, certigis, ke la viro petanta la strekon de la mortakto estas vere la duko de Blasano, kaj aldonis, ke li estas preta redoni heredaĵon al kies posedo li rekonas havi nenian rajton. Aŭdante tiun senartifikan certigon, kiu malutilis la profitojn de la juna scienculo, la juĝistaro estis konvinkita. ĉar Henriko tiel parolis, tio pruvis, ke lia parolo estas la esprimo
+Inter la atestantoj certigantaj la identecon troviĝis: la markizo kaj la markizino de Prelongo, la vidvino Linŝar-do, grafino de Prelongo, edzino de la petanto, fine Laŭrento, la maljuna ĉambristo de la mortinta duko. Sed la atesto, kiu plej forte pezis sur la decidon de la juĝistoj estis tiu de la kavaliro de Blasano. ĉi tiu rakontis la interparoladon okazintan kun lia kuzo, certigis, ke la viro petanta la strekon de la mortakto estas vere la duko de Blasano, kaj aldonis, ke li estas preta redoni heredaĵon al kies posedo li rekonas havi nenian rajton. Aŭdante tiun senartifikan certigon, kiu malutilis la profitojn de la juna scienculo, la juĝistaro estis konvinkita. ĉar Henriko tiel parolis, tio pruvis, ke lia parolo estas la esprimo
 
 ĝusta de la plena vero. La juĝistaro, kiu ne povis sin montri pli severa ol la kavaliro, liveris favoran sentencon. La morto de la duko de Blasano estis konsiderita kiel nula; oni eligis el la libroj de la civila registro tiun fatalan akton, kiu malpermesis ke li vivu, kaj tiam, sed nur tiam, la duko kaj la dukino de Blasano povis fine ricevis tiun geedziĝan religian benon, kiun iam interrompis la ĉeesto de Valento.
 

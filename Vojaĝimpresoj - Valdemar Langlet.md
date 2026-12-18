@@ -64,10 +64,7 @@ Peterburgo en junio ne estas Peterburgo. Oni ĝin diris al mi kaj mi mem povis �
 
 En Peterburgo mi faris la unuan sperton en esperanta parolado, renkontinte unu eston, sinjoron W. Waher, kiu tute ne scias aliajn lingvojn krom rusa kaj esta, de kiuj ambaŭ mi ne scis eĉ vorton. Ni tamen fervore paroladis en la lingvo Esperanto, kvankam ni ambaŭ nun la unua fojo havis okazon paroli en ĝi kun persono de alia nacio.
 
-Sed en Moskvo mi havis pli gravan sperton. Tie mi en daŭro de la tuta tago estis kune kun s-ro Puĉkovski, kiu tute libere uzas nian lingvon. Nia kunestado estis por mi tre agrabla. Tie ankaŭ mi konatiĝis kun kelkaj aliaj adeptoj de la lingvo internacia kaj kompreneble ni uzadis sole nian komunan lingvon. La moskvaj amikoj montris al ni ĉion vidindan en la urbo kaj ni estis efektive ravitaj de la amasoj da antikvaj kon-6
-
-
-struaĵoj tre malordinaraj, strangaj kaj belaj, — precipe, kompreneble, la Kreml.
+Sed en Moskvo mi havis pli gravan sperton. Tie mi en daŭro de la tuta tago estis kune kun s-ro Puĉkovski, kiu tute libere uzas nian lingvon. Nia kunestado estis por mi tre agrabla. Tie ankaŭ mi konatiĝis kun kelkaj aliaj adeptoj de la lingvo internacia kaj kompreneble ni uzadis sole nian komunan lingvon. La moskvaj amikoj montris al ni ĉion vidindan en la urbo kaj ni estis efektive ravitaj de la amasoj da antikvaj konstruaĵoj tre malordinaraj, strangaj kaj belaj, — precipe, kompreneble, la Kreml.
 
 El Moskvo la fervoja vagonaro nndukis dum tri tagoj kaj tri noktoj trans la grandega rusa stepo ĝis Sevastopolo. La vojo estas longa kaj ne tre bela, tamen interesa, se oni havas la okulojn malfermitajn por la lum-efektoj, kiujn efikas en la stepa pejzaĝo, la suno ĉe ĝia leviĝo kaj malleviĝo, la luno, la steloj, kaj por la karakteristikaj diferencoj inter la homoj, kiuj tago post tago aperas, malaperas antaŭ ili.
 
@@ -169,9 +166,7 @@ La konataj ŝtonegoj en la buŝo de Bosporo.
 
 belulino”, kiel ili ĝin nomas, kun ĉiuj ĝiaj moskeoj, minaretoj kaj turoj.
 
-Ankoraŭ kelkaj minutoj, — kaj nia Jekaterina II estas jam sur sia placo, antaŭ Top-hane, la ŝipa urbparto. Tuj la vaporŝipo estas ĉirkaŭita de dudeko da boatoj, duobla nombro da krieguloj atakas la ferdekon, kaj baldaŭ ĉiu vojaĝanto, ĉirkaŭ-
-
-iĝas per bando da viroj, kiuj ĉiamaniere kaj en ĉiuj eblaj lingvoj delogante kaj devigante penas tiri lin en ĉiujn eblajn di-rektoin samfoje. Post mallonge ankaŭ ni estas ĉirkaŭbaŭitaj, enŝlositaj kaj pakigitaj en amaso da 20 homoj, kiuj samfoje krias ĉiu en sia lingvo, frapas niajn ŝultrojn, tiras niajn vestaĵojn kaj brakojn kaj volas fortiri niajn pakaĵojn. Dum ia momenta paŭzo, kiun ni akiris kriante svede eble plej laŭte, ni rapide faris la decidon, elektinte individuon de sufiĉe bona eksteraĵo, kiu senĉese trumpetis en niajn orelojn- ”Hotel Pest, gut und billig und à la carte! Hotel Pesth, wissen Sie, gut und billig und à la carte!” — kaj por la pleja konvinkado kalkula-dis la diritajn tri eminentajn ecojn sur siaj longaj, malpuraj fingroj.
+Ankoraŭ kelkaj minutoj, — kaj nia Jekaterina II estas jam sur sia placo, antaŭ Top-hane, la ŝipa urbparto. Tuj la vaporŝipo estas ĉirkaŭita de dudeko da boatoj, duobla nombro da krieguloj atakas la ferdekon, kaj baldaŭ ĉiu vojaĝanto, ĉirkaŭiĝas per bando da viroj, kiuj ĉiamaniere kaj en ĉiuj eblaj lingvoj delogante kaj devigante penas tiri lin en ĉiujn eblajn di-rektoin samfoje. Post mallonge ankaŭ ni estas ĉirkaŭbaŭitaj, enŝlositaj kaj pakigitaj en amaso da 20 homoj, kiuj samfoje krias ĉiu en sia lingvo, frapas niajn ŝultrojn, tiras niajn vestaĵojn kaj brakojn kaj volas fortiri niajn pakaĵojn. Dum ia momenta paŭzo, kiun ni akiris kriante svede eble plej laŭte, ni rapide faris la decidon, elektinte individuon de sufiĉe bona eksteraĵo, kiu senĉese trumpetis en niajn orelojn- ”Hotel Pest, gut und billig und à la carte! Hotel Pesth, wissen Sie, gut und billig und à la carte!” — kaj por la pleja konvinkado kalkula-dis la diritajn tri eminentajn ecojn sur siaj longaj, malpuraj fingroj.
 
 Kun helpo de tiu individuo ni baldaŭ metiĝis en boaton, kaj post kelkaj minutoj la unuan fojon paŝis sur la klasika tero de Konstantinopolo, kie nia unua multekoste aĉetita sperto estis, bedaŭrinde, ke nia elokventulo estas granda fripono, ke la hotelo Pesth estas nek ”gut” nek ”malkara”, sed kontraŭe
 
@@ -248,9 +243,7 @@ l’hufoj sur la strato tamen
 
 vekigas tie kaj tie iun
 
-dvornik’on, kiu dormetante sidas en ia angulo an-
-
-taŭ la domo, kiu estas
+dvornik’on, kiu dormetante sidas en ia angulo antaŭ la domo, kiu estas
 
 sub lia gardo. Videble li
 
@@ -439,9 +432,7 @@ Nun nur restis la decido pri la nomo, kaj ĉio estus preta.
 
 ĉar en Rusujo nur estas permesita doni al infanoj tiujn no-mojn, kiujn portis la sanktuloj — kaj sanktulinoj — oni ordinare ne longtempe serĉas. Aŭ oni prenas la nomon de la patro aŭ, pli bone, de la avo, aŭ la nomon, kiun tiu tago portas en la almanako. ĉar tie ĉi la unua ebleco forestis, — neniu do konis eĉ la patron kaj ankoraŭ malpli la avon kaj la dua ebleco ankaŭ prezentis malfacilaĵojn, ĉar oni en la rapideco ne povis trovi la almanakon, proponis Avanov, la princo, tre bonvole ke li mem, kiel sian kontingenton en la armado de l’
 
-malgrandulo kontraŭ la malbonaĵoj de l’mondo, donu sian nomon, Dmitrij — kiun malŝparan proponon ĝentile sed dec-ide reĵetis la baptopatro, kiu opiniis ke lia propra nomo, Sergej, estis por tiu celo egale uzebla. ĉar neniu riskis kontraŭ-
-
-diri tion ĉi, oni rigardis la aferon kiel deciditan, kaj kiam la etulo en la sama momento estis alportita, komencis tuj la akton.
+malgrandulo kontraŭ la malbonaĵoj de l’mondo, donu sian nomon, Dmitrij — kiun malŝparan proponon ĝentile sed dec-ide reĵetis la baptopatro, kiu opiniis ke lia propra nomo, Sergej, estis por tiu celo egale uzebla. ĉar neniu riskis kontraŭdiri tion ĉi, oni rigardis la aferon kiel deciditan, kaj kiam la etulo en la sama momento estis alportita, komencis tuj la akton.
 
 En la malgranda malsanulejo oni aranĝis sufiĉe bone laŭ la cirkonstancoj. En mezo sur la planko staris provizora baptingo; ĉirkaŭ la supera rando de ĝi estis alpremitaj kelkaj kandeloj, longaj graciaj, brulantaj. La popo apude staris, vestita en arĝent-kudrita, sendube kaj ĉifona kaj malpura, sed en la malforta lumado tamen sufiĉe ”prezentebla” kaftano. Sergej Aleksandroviĉ tenis la infaneton, kaj Anna Fedorovna estis preta akcepti ĝin post la akto. La patrino kuŝis, vestita, sur la apuda lito, kun la malgracia, pala vizaĝo kontraŭ la lumo. Mi rigardegis ĝin, sed tiom kiom mi povis vidi, estis rimarkebla en ĝi preskaŭ nenia alia esprimo ol tiu de indiferenteco mal-interesita — la sceno estis sendube por ŝi malpli nova kaj malpli interesa ol por mi. Kiel atestaĵo de tio ĉi povis ankaŭ esti kalkulitaj la malgranduloj, kiuj timantaj sidis en ia anguleto.
 
@@ -539,22 +530,15 @@ Mi tial devis kontentiĝi rigardi ĝin de malgranda altaĵo ekster la urbo el ti
 
 —, en la spiroj kaj krucoj, kaj reflektiĝis de la ergverdaj pla-taj ladtegmentoj de la blankaj domoj. Sur la larĝaj, senfine longaj kaj rektaj stratoj la trafiko ankoraŭ ne sukcesi kirligi la polvonubon, kiu cetere, pli poste en la tago, kovras kiel nebulo ĉiun sud- kaj orientrusan urbon — ĉio daŭre brilis tiel travideble klare, ke ŝajnis ebli vidi la plej etajn detalojn en la dekoracio de la preĝejoj kaj domoj. Sube sur la verda herbejo ekster la urbo paŝtis sin ĉevaloj kaj serĉfosis porkoj; anseroj promenis en longaj vicoj, kun siaj koloj kaj bekoj en la direkto de la vento ili formis, vidite de supre, longajn rektajn blankajn striojn sur la herbejo. Tirbestoj akvumis sin en la rivero; ilin puŝis en la akvon senĉapaj muĵikoj, kies flamruĝaj ĉemizoj akre kontrastis la kolorojn de la akvo kaj herbo; vestaĵoj estis lavataj apude de nudkruraj virinoj kun suprenfal-ditaj jupoj — ilia vigla babilado atingis min sur mia alta observopunkto en komuna ˛oro kun la same vigla blekado de la anseroj kaj anasoj.
 
-Je la alia flanko de la rivero videblis la akraj linioj de la ruĝaj domoj de la cara fusilfaktorio, kaj pli fore, maldekstre, la blankaj antaŭurboj de ĉulkova brilis en la verdo simile al po-
-
-ĉitaj ovoj sur telero kun ŝpinaco. Dekstre la urbo grimpis ku-raĝe supren sur monteton kaj fiksis siajn blanke kaj verde koloritajn brakojn ĉirkaŭ ĝia pinto, kiu estis kronita per longaj rektaj muroj de malnova monaęjo kaj multkoloraj kaj multformaj kupoloj. Sed plej pitoreske, belege kaj brile kuŝis Kreml, la fortikaĵo, konstruita dum la tempo de Jekaterina II kaj enhavanta la plej belajn templojn de Tula, el kiuj speciale unu, Sobor uspenija Bogorodici — Katedralo de la ĉieliro —
+Je la alia flanko de la rivero videblis la akraj linioj de la ruĝaj domoj de la cara fusilfaktorio, kaj pli fore, maldekstre, la blankaj antaŭurboj de ĉulkova brilis en la verdo simile al poĉitaj ovoj sur telero kun ŝpinaco. Dekstre la urbo grimpis ku-raĝe supren sur monteton kaj fiksis siajn blanke kaj verde koloritajn brakojn ĉirkaŭ ĝia pinto, kiu estis kronita per longaj rektaj muroj de malnova monaęjo kaj multkoloraj kaj multformaj kupoloj. Sed plej pitoreske, belege kaj brile kuŝis Kreml, la fortikaĵo, konstruita dum la tempo de Jekaterina II kaj enhavanta la plej belajn templojn de Tula, el kiuj speciale unu, Sobor uspenija Bogorodici — Katedralo de la ĉieliro —
 
 superas ĉiujn aliaj per siaj imponaj formoj, siaj kupoloj, bri-lantaj en plej bela ĉielblua koloro kaj oro kaj arĝento, kaj sia grandioza alta turo, ankaŭ ĝi kronita de ora, brilanta, bulbo-forma kupolo … Estis pratempa kaj nuntempa Tula samtempe, estis pasinta grandiozo kaj nuna prospero, ĉiuj samtempe antaŭ mi rigardanta tiun urbon, kiu kun sia glora historio kunigas la ŝancon je daŭra prosperado en riĉeco kaj influo.
 
 ĉar Tula estas la ĉefurbo de la samnoma bonfarta gubernio kaj urbo kun preskaŭ cent mil loĝantoj, konata en tuta Ruslando pro sia grandioza metalindustrio; ĝi estas por la rusoj tio kio Eskilstuna estas por svedoj.
 
-Mi grimpis suben de la muro kaj promenis inter la sovaĝiĝintaj betuloj kaj kverkoj de la tombejo. Iu kuŝis tie ĉe la pre-
+Mi grimpis suben de la muro kaj promenis inter la sovaĝiĝintaj betuloj kaj kverkoj de la tombejo. Iu kuŝis tie ĉe la preĝeja muro. Mi proksimiĝis. Amaso da ĉifonaĵoj, disŝiritaj fli-kaĵoj — io kaj kolore kaj forme nepriskribebla, nedifinebla.
 
-ĝeja muro. Mi proksimiĝis. Amaso da ĉifonaĵoj, disŝiritaj fli-kaĵoj — io kaj kolore kaj forme nepriskribebla, nedifinebla.
-
-Nun ĝi moviĝas, krampe, spasme. Kio estas tio? El la ĉifamaso elvenas mano, brako — ho, estas nur dormanta viro, kiu ĉasas iom tro obstinajn ĝenulojn. Kun peno mi distingas ankaŭ paron da kruroj kaj piedoj, vinditaj per malpuraj linĉifonoj, ligitaj per bastobendo. Sed kio nun — la tiritan manon, kiu estis dekstra, sekvas alia mano, ankaŭ dekstra! Mi ne scias, kion pensi, antaŭ ol mi konscias, ke sub ĉiuj ĉifonoj kaŝigas ankaŭ alia figuro — virino. Ho ve, estas paro de mizeruloj de ĉi tiu socio, parioj, kiuj rondiras sen favoro kaj sen protekto, kiuj malhavas hejmon kaj estas pli malriĉaj ol birdoj en siaj nestoj, ĉar ili ne havas ion, al kio apogi sian kapon. Duonnu-daj en siaj ĉifonoj ili sin ĵetis ĉi tie sur la deklivon por tranokti; kie ili kuŝas kaj dormas, videblas iliaj maldikaj korpoj tra la mizeraj vestaĵoj. Miriadoj da neinvititaj gastoj konstante ĝenas ilian dormon, sed nur la pli kaj pli varmigantaj sunradioj kaj eble ankaŭ la senkonscia sento, ke iu rigardas ilin, vekas la viron; li duonrektigas sin, rigardas min, frotas siajn okulojn kaj rerigardas min — komence iom timigite, poste nur scivo-leme — li tuj vidas, ke mi ne estas malbonema. Per malmil-da bato li vekas la virinon, kiu levas sin sur la kubuton fiks-53
-
-
-rigardante la sunon. Kiam mi vidas ilin ambaŭ unu apud la alia, tiuj plej mizeraj inter mizeruloj, la plej forpuŝitaj kaj plej aĉaj, dividante sorton pli malbonan ol la plej malbona, mia koro pleniĝas per tiel senlima kompato, ke mi sentas, ke mi volas doni ĉion, kion mi posedas kaj post tio mian vivon por aranĝi por ili kaj kelkaj el iliaj miloj kaj miloj da similuloj iom pli bonan kaj feliĉan vivon. Sed mi ne donis al ili ĉion, kion mi posedas, nek mian vivon, sed entute dudek kopekojn por tabako, kiam la viro petis de mi cigaredon. Li gapis al mi miri-gita. Sed mi iris de tie kun doloro kaj amaro en la koro.
+Nun ĝi moviĝas, krampe, spasme. Kio estas tio? El la ĉifamaso elvenas mano, brako — ho, estas nur dormanta viro, kiu ĉasas iom tro obstinajn ĝenulojn. Kun peno mi distingas ankaŭ paron da kruroj kaj piedoj, vinditaj per malpuraj linĉifonoj, ligitaj per bastobendo. Sed kio nun — la tiritan manon, kiu estis dekstra, sekvas alia mano, ankaŭ dekstra! Mi ne scias, kion pensi, antaŭ ol mi konscias, ke sub ĉiuj ĉifonoj kaŝigas ankaŭ alia figuro — virino. Ho ve, estas paro de mizeruloj de ĉi tiu socio, parioj, kiuj rondiras sen favoro kaj sen protekto, kiuj malhavas hejmon kaj estas pli malriĉaj ol birdoj en siaj nestoj, ĉar ili ne havas ion, al kio apogi sian kapon. Duonnu-daj en siaj ĉifonoj ili sin ĵetis ĉi tie sur la deklivon por tranokti; kie ili kuŝas kaj dormas, videblas iliaj maldikaj korpoj tra la mizeraj vestaĵoj. Miriadoj da neinvititaj gastoj konstante ĝenas ilian dormon, sed nur la pli kaj pli varmigantaj sunradioj kaj eble ankaŭ la senkonscia sento, ke iu rigardas ilin, vekas la viron; li duonrektigas sin, rigardas min, frotas siajn okulojn kaj rerigardas min — komence iom timigite, poste nur scivo-leme — li tuj vidas, ke mi ne estas malbonema. Per malmil-da bato li vekas la virinon, kiu levas sin sur la kubuton fiksrigardante la sunon. Kiam mi vidas ilin ambaŭ unu apud la alia, tiuj plej mizeraj inter mizeruloj, la plej forpuŝitaj kaj plej aĉaj, dividante sorton pli malbonan ol la plej malbona, mia koro pleniĝas per tiel senlima kompato, ke mi sentas, ke mi volas doni ĉion, kion mi posedas kaj post tio mian vivon por aranĝi por ili kaj kelkaj el iliaj miloj kaj miloj da similuloj iom pli bonan kaj feliĉan vivon. Sed mi ne donis al ili ĉion, kion mi posedas, nek mian vivon, sed entute dudek kopekojn por tabako, kiam la viro petis de mi cigaredon. Li gapis al mi miri-gita. Sed mi iris de tie kun doloro kaj amaro en la koro.
 
 Tiel ni ĉiam faras, ni ”altklasuloj” — ni fieras pri niaj sentoj, kiuj eble laŭ boneco, forto kaj nobleco multoble superas tiujn, kiuj ekbrulas en koroj, kiuj batas sub laborista jako, ŝafa peltmantelo de muĵiko aŭ trikita torsvesto de kamparanino.
 
@@ -680,17 +664,13 @@ T. skribis artikolon pri temo, kiu igis lin akre ataki plurajn aŭtoritatojn, in
 Kontraŭkutime la manuskripto ne trapasis la ”hejman” cen-zuron, antaŭ ol ĝi estis sendita por preso en renoma rusa revuo, sed la redaktoro de tiu revuo, saĝa homo kaj persona Jasnaja Poljana, el la ĝardeno
 
 
-amiko de Tolstoj, laŭ propra iniciato entreprenis plurajn for-strekojn en ties intereso, pri kio la aŭtoro post pli posta pripenso sentis sin sufiĉe kontenta. Dumtempe juna anglo, ni nomu lin sinjoro C., iom malmodesta kaj tromemfida persono, sukcesis en nekonata maniero — supozeble per la preseja personaro — havigi al si la originalan manuskripton kaj baldaŭ li publikigis en anglaj gazetoj iom torditan kaj akrigitan tradukon de la jam akra originalo. i vekis grandan atenton; la caro mem kaj kelkaj ministroj publike eldiris sian miron kaj bedaŭron kaj riproĉis akre — kaj prave — kaj la tonon kaj la enhavon de la studo. La anglo, kiu embarasiĝis, tuj veturis al Jasnaja Poljana kun skri-
-
-baĵo, kiu laŭ lia propra informo al Tolstoj nur enhavis kel-
+amiko de Tolstoj, laŭ propra iniciato entreprenis plurajn for-strekojn en ties intereso, pri kio la aŭtoro post pli posta pripenso sentis sin sufiĉe kontenta. Dumtempe juna anglo, ni nomu lin sinjoro C., iom malmodesta kaj tromemfida persono, sukcesis en nekonata maniero — supozeble per la preseja personaro — havigi al si la originalan manuskripton kaj baldaŭ li publikigis en anglaj gazetoj iom torditan kaj akrigitan tradukon de la jam akra originalo. i vekis grandan atenton; la caro mem kaj kelkaj ministroj publike eldiris sian miron kaj bedaŭron kaj riproĉis akre — kaj prave — kaj la tonon kaj la enhavon de la studo. La anglo, kiu embarasiĝis, tuj veturis al Jasnaja Poljana kun skribaĵo, kiu laŭ lia propra informo al Tolstoj nur enhavis kel-
 
 kajn ĝentilajn vortojn pri li
 
 mem kaj lia agado, kaj postulis la subskribon de la grafo
 
-por poste publikigi la skribaĵon. Tolstoj en sia sensuspek-
-
-tema fido pretis jam skribi
+por poste publikigi la skribaĵon. Tolstoj en sia sensuspektema fido pretis jam skribi
 
 sian nomon sur ĝin, kiam la grafino envenis kaj petis, ke ŝi almenaŭ rajtu rigardi la paperon, antaŭ ol ĝi estos subskribi-ta. La anglo fariĝis konfuzita kaj ekskuzis sin, ke la tempo ne permesas tian tralegon, ke li devas kapti trajnon k. t. p. La grafino klarigis same trankvile kaj tute ĝentile, ke li estos bonvena gasto en la domo por kiom ajn longa tempo, sed la skribaĵon ŝi nepre legos.
 

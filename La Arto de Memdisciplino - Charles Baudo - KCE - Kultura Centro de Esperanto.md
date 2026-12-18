@@ -323,9 +323,7 @@ vi tiam rajtos vin glori, ĝar almenaŭ vi fieros pri bono, kiu
 
 “Ne maltrankviliĝu, imagante bildon de via tuta vivo vere apartenas al vi.(19)
 
-estonta. Neniam prezentu al vi kune la multecon kaj gravecon de viaj probablaj suferoj. Sed tuj kiam okazas io al vi, ekzemple ankaŭ tiu bonega vino estas iom da suko elpre-
-
-ĝiufoje demandu vin: Kio estas tie netolerebla? Æar vi mita el kelkaj vinberoj; tiu purpura vesto estas nur tola hontos, tion konfesi. Poste memoru tiun veron, ke nek teksa¼o sorbigita per sango de konka molusko.” (Mark-estonteco nek estinteco vin trafas, sed nur ĝiam estanteco.
+estonta. Neniam prezentu al vi kune la multecon kaj gravecon de viaj probablaj suferoj. Sed tuj kiam okazas io al vi, ekzemple ankaŭ tiu bonega vino estas iom da suko elpreĝiufoje demandu vin: Kio estas tie netolerebla? Æar vi mita el kelkaj vinberoj; tiu purpura vesto estas nur tola hontos, tion konfesi. Poste memoru tiun veron, ke nek teksa¼o sorbigita per sango de konka molusko.” (Mark-estonteco nek estinteco vin trafas, sed nur ĝiam estanteco.
 
 Aŭrelo.)(25)
 

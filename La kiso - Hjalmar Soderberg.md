@@ -145,9 +145,7 @@ LA SAKRAMENTO DE LA KOMUNIO
 
 Okazis preskaŭ en mia infanaĝo.
 
-Estis aŭtuna vespero kun forta vento sur unu el la insularaj ŝipoj. Ni ankoraŭ ne transloĝiĝis urben de nia kampara somera domo, kaj mi veturadis al kaj el la urbo pro mia lernejo. Mi kiel kutime estis maldiligenta kaj devis ekzameni-
-
-ĝi pri kelkaj studobjektoj por esti akceptita en supera klaso.
+Estis aŭtuna vespero kun forta vento sur unu el la insularaj ŝipoj. Ni ankoraŭ ne transloĝiĝis urben de nia kampara somera domo, kaj mi veturadis al kaj el la urbo pro mia lernejo. Mi kiel kutime estis maldiligenta kaj devis ekzameniĝi pri kelkaj studobjektoj por esti akceptita en supera klaso.
 
 En la krepusko mi vagis tien kaj reen sur la ferdeko, kun kuspita kolumo kaj la manoj enpoŝe, pensante pri mia mal-prospero en la lernejo. Mi estis preskaŭ certa ke mi devos refari la klason. Kliniĝante antaŭen super la ŝiprando kaj vidante la ondojn ŝaŭmi blanke kaj la babordan lanternon ĵeti fajre verdajn rebrilojn kontraŭ la nigra akvo, io min tentis salti transranden. Tiam ja la matematika instruisto bedaŭros sian pedantemon — tiam, kiam jam estos tro malfrue.
 
@@ -445,9 +443,7 @@ Denove mi vagis en neĝo. Mi ja intencis hejmeniri. Mi klopodis persvadi min mem
 
 mi iras la plej mallongan vojon. Mi oblikve transiris stratojn kaj turniĝis ĉe anguloj, sed kien ajn mi venis, ŝajnis al mi, ke mi ĵus pasis tie. ĉe stratlampo staris maljunulino etendante sian manon, sed kaŝante la vizaĝon. Mi preterpasis ŝin, sed samtempe instinkte palpis enpoŝe, ĉu mi havas moneron. Mi elpoŝigis arĝentan moneron, sed rigardante ĝin zorge mi trovis, ke ĝi estas malnova kaj trivita kaj ne plu valida. i portas la profilon de tiu reĝo, kiu regis en mia junaĝo, kaj ĉirkaŭ la rando troviĝas lia devizo, duone neniigita de tempo: Bono de l’ frataj popoloj*. Mi longe staris gapante al tiu malnova monero, kaj sentis bezonon plori.
 
-Nu ja, estis tiu epoko... La epoko de ora paco, kiel la hodiaŭaj poetoj ĝin nomis. Poste venis aliaj epokoj. Denove mi vidis antaŭ mi la ruĝan kazernon kaj la krudajn botojn de la fremdaj soldatoj. Kaj miaj infanoj kaj hejmo, kiujn mi ĵus serĉis? Ho, nun mi ĉion memoras. Mi estas maljuna kaj ĉion transvivis, mi ne havas infanojn nek hejmon. Mian filinon mi edukis laŭ miaj ideoj, sed plenkreskinte ŝi enamiĝis al misiis-to, edziniĝis al li kaj malaperis. Kaj mia filo — kiel estas, ĉu li ne volis fariĝi oficiro? Jes, efektive, sed tio tro malplaĉis al mi, kaj krome mi ne havis sufiĉe da mono por tio. Sed li militser-vis, kiam ekflamis la granda milito, kaj mortis pro malsato norde en Laponio. Se li estus oficiro, eble li almenaŭ ne mor-tus pro malsato. Sed ĉio ĉi okazis antaŭlonge, kaj mi ĝin memoras nur obtuze. Mi ĉion transvivis, kaj mi mem estas son-
-
-ĝo. Kaj mi flustris al mi mem kelkajn vortojn, kiujn mi iam legis sur tombo, kiam mi pratempe en blua printempa vespe-
+Nu ja, estis tiu epoko... La epoko de ora paco, kiel la hodiaŭaj poetoj ĝin nomis. Poste venis aliaj epokoj. Denove mi vidis antaŭ mi la ruĝan kazernon kaj la krudajn botojn de la fremdaj soldatoj. Kaj miaj infanoj kaj hejmo, kiujn mi ĵus serĉis? Ho, nun mi ĉion memoras. Mi estas maljuna kaj ĉion transvivis, mi ne havas infanojn nek hejmon. Mian filinon mi edukis laŭ miaj ideoj, sed plenkreskinte ŝi enamiĝis al misiis-to, edziniĝis al li kaj malaperis. Kaj mia filo — kiel estas, ĉu li ne volis fariĝi oficiro? Jes, efektive, sed tio tro malplaĉis al mi, kaj krome mi ne havis sufiĉe da mono por tio. Sed li militser-vis, kiam ekflamis la granda milito, kaj mortis pro malsato norde en Laponio. Se li estus oficiro, eble li almenaŭ ne mor-tus pro malsato. Sed ĉio ĉi okazis antaŭlonge, kaj mi ĝin memoras nur obtuze. Mi ĉion transvivis, kaj mi mem estas sonĝo. Kaj mi flustris al mi mem kelkajn vortojn, kiujn mi iam legis sur tombo, kiam mi pratempe en blua printempa vespe-
 
 *) Devizo de Oskar II, reĝo de Svedio kaj Norvegio inter 1872 kaj 1905.
 

@@ -1470,9 +1470,7 @@ Mi ne moviĝis. Pugaĉov mallevis sian manon, dirante kun rideto:
 
 Oni min levis kaj lasis libera. Mi rigardis la daŭrigatan teruran spektaklon.
 
-La loĝantoj faris sian ĵuron. Unu post la alia ili aliris, kisis la krucifikson kaj sin klinis antaŭ la uzurpulo. Tie staris an-kaŭ niaj garnizonaj soldatoj; la rota tajloro, armita per mal-akra tondilo, fortranĉadis iliajn harligojn. Forskuante harerojn de siaj vestoj, ili aliris al la mano de Pugaĉov, kiu donis al ili sian pardonon kaj akceptis ilin en sian bandon. ĉio ĉi daŭris proksimume tri horojn. Fine Pugaĉov sin levis de la seĝo kaj malsupreniris de la perono, akompanata de kozakaj estroj. Oni alkondukis por li blankan ĉevalon en riĉa jungilaro. Du kozakoj, subtenante Pugaĉovon sub la brakoj, helpis lin surĉevaliĝi. Pugaĉov diris al patro Gerasim, ke li tagman-
-
-ĝos ĉe li. En la sama momento aŭdiĝis virina kriado. Kelkaj el la rabistoj tirtrenis sur la peronon Vasilisan Jegorovnan, tute nudan, kun disligitaj haroj; unu el ili jam sin vestis per ŝia ta-livesto; aliaj elportadis kusenegojn, kestegojn, tevazaron, to-laĵon kaj ceteran domaĵaron.
+La loĝantoj faris sian ĵuron. Unu post la alia ili aliris, kisis la krucifikson kaj sin klinis antaŭ la uzurpulo. Tie staris an-kaŭ niaj garnizonaj soldatoj; la rota tajloro, armita per mal-akra tondilo, fortranĉadis iliajn harligojn. Forskuante harerojn de siaj vestoj, ili aliris al la mano de Pugaĉov, kiu donis al ili sian pardonon kaj akceptis ilin en sian bandon. ĉio ĉi daŭris proksimume tri horojn. Fine Pugaĉov sin levis de la seĝo kaj malsupreniris de la perono, akompanata de kozakaj estroj. Oni alkondukis por li blankan ĉevalon en riĉa jungilaro. Du kozakoj, subtenante Pugaĉovon sub la brakoj, helpis lin surĉevaliĝi. Pugaĉov diris al patro Gerasim, ke li tagmanĝos ĉe li. En la sama momento aŭdiĝis virina kriado. Kelkaj el la rabistoj tirtrenis sur la peronon Vasilisan Jegorovnan, tute nudan, kun disligitaj haroj; unu el ili jam sin vestis per ŝia ta-livesto; aliaj elportadis kusenegojn, kestegojn, tevazaron, to-laĵon kaj ceteran domaĵaron.
 
 ”Karuloj!” kriis la kompatindulino, ”lasu min pentofari1.
 
@@ -2629,10 +2627,7 @@ Mi sentis min profunde ofendita per la parolo de la gvardia oficiro kaj komencis
 
 La severaspekta maljunulo prenis de la tablo leteron kaj legis ĝin voĉe:
 
-”Je la oficiala demandoj de via moŝto pri la signojunkro Grinjov, kiu laŭdire partoprenis la lastan ribelon kaj havis kun la uzurpulo rilatojn kontraŭajn al ĵurdevo kaj nepermeseblajn por oficiro, mi havas la honoron raporti, ke la dirita signojunkro Grinjov servis en Orenburgo de oktobro de la pasinta 1773-a jaro ĝis la 24-a de februaro de la nuna jaro, je kia dato li forlasis la urbon kaj ne revenis plu sub mian komandon. De kelkaj forkurintoj ni aŭdis, ke Grinjov estis en la tendaro de Pugaĉov, ke li kune kun Pu-135
-
-
-gaĉov vizitis la Bjelogorskan citadelon, en kiu li antaŭe estis servinta; pri lia konduto mi povas …”
+”Je la oficiala demandoj de via moŝto pri la signojunkro Grinjov, kiu laŭdire partoprenis la lastan ribelon kaj havis kun la uzurpulo rilatojn kontraŭajn al ĵurdevo kaj nepermeseblajn por oficiro, mi havas la honoron raporti, ke la dirita signojunkro Grinjov servis en Orenburgo de oktobro de la pasinta 1773-a jaro ĝis la 24-a de februaro de la nuna jaro, je kia dato li forlasis la urbon kaj ne revenis plu sub mian komandon. De kelkaj forkurintoj ni aŭdis, ke Grinjov estis en la tendaro de Pugaĉov, ke li kune kun Pugaĉov vizitis la Bjelogorskan citadelon, en kiu li antaŭe estis servinta; pri lia konduto mi povas …”
 
 ĉi tie li interrompis sian legadon kaj diris al mi severe:
 

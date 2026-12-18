@@ -33,9 +33,7 @@ Adiaŭ al la civilizacio
 
 Post kelksemajna restado en Tokio kaj Yokohama, dum kiu ni
 
-per helpo de la sveda legacio ordigis la diplomatajn formalaĵojn, kiuj estis necesaj antaŭ Ia ekvojaĝo al Kamĉatko, kaj kompletigis la lastan parton de la ekipo, ni ekiris al la havenurbo Hakodate en norda Japanio. De tie eliras la plej multaj japanaj ŝipoj al Kam-
-
-ĉatko, kaj preskaŭ ĉiuj rusaj haltas en tiu loko.
+per helpo de la sveda legacio ordigis la diplomatajn formalaĵojn, kiuj estis necesaj antaŭ Ia ekvojaĝo al Kamĉatko, kaj kompletigis la lastan parton de la ekipo, ni ekiris al la havenurbo Hakodate en norda Japanio. De tie eliras la plej multaj japanaj ŝipoj al Kamĉatko, kaj preskaŭ ĉiuj rusaj haltas en tiu loko.
 
 Ni jam estis en Hakodate iom pli ol unu semajnon. La ŝancoj
 
@@ -176,9 +174,7 @@ Ni forlasas Kabon Lopatka sur la japanaj torpedŝipoj. (Fotis la aŭtoro) La ŝi
 
 Do ni returneniris kaj daŭrigis nian vivadon sur la dezerta bor-do esperante, ke iu militŝipo venos por nin savi.
 
-Post du tagoj aŭdiĝis de sur la nebula maro fajfegantaj sirensonoj, kaj kiam la nebulo tuj poste maldensiĝis, ni ekvidis du ekstreme mallarĝajn kaj elegantajn torpedŝipojn, kiuj kuŝis ĉe ankro iom ekster la ŝipruino. La japanaj oficistoj estis treege afablaj kaj nun proponis surŝipigi ĉiujn ŝiprompiĝulojn, sed nur malmulte da paka-
-
-ĵo pro nesufiĉa loko. Ni tamen sukcesis kunpreni ĉiujn niajn apartenaĵojn, kaj en la Nokto de Sankta Johano ni suriris la du militŝipojn, kiuj kun granda zorgemo navigaciis al la Pacifiko. Baldaŭ la du torpedŝipoj kuniĝis kun ankoraŭ du, kaj poste ĉiuj kvar ŝipoj sekvis en vico la rokplenan orientan marbordon de Kamĉatko, ĝis ili post unu tagnokto ennaĝis en Avaĉan Golfon.
+Post du tagoj aŭdiĝis de sur la nebula maro fajfegantaj sirensonoj, kaj kiam la nebulo tuj poste maldensiĝis, ni ekvidis du ekstreme mallarĝajn kaj elegantajn torpedŝipojn, kiuj kuŝis ĉe ankro iom ekster la ŝipruino. La japanaj oficistoj estis treege afablaj kaj nun proponis surŝipigi ĉiujn ŝiprompiĝulojn, sed nur malmulte da pakaĵo pro nesufiĉa loko. Ni tamen sukcesis kunpreni ĉiujn niajn apartenaĵojn, kaj en la Nokto de Sankta Johano ni suriris la du militŝipojn, kiuj kun granda zorgemo navigaciis al la Pacifiko. Baldaŭ la du torpedŝipoj kuniĝis kun ankoraŭ du, kaj poste ĉiuj kvar ŝipoj sekvis en vico la rokplenan orientan marbordon de Kamĉatko, ĝis ili post unu tagnokto ennaĝis en Avaĉan Golfon.
 
 La rokplena sudorienta marbordo. (Fotis la aŭtoro)
 
@@ -362,9 +358,7 @@ Nur post ses plenaj horoj oni finbabilis kaj Jana levis la ankron.
 
 La tempo ne multe valoras ĉi tie malproksime en la sovaĝa Orien-to. Sur tiu sveda ŝipo, per kiu ni vojaĝis al Japanio, oni kalkulis ĉiun minuton en la havenoj kaj ĉio iris en febra rapideco.
 
-La proksiman tagon la sensacio por ni estis rigardi la plej grandan vulkanan konuson de la mondo, la senkompare belegan Kluĉevskaja. i tamen ankoraŭ estis proksimume 150 km malproksi-
-
-ma kaj nur estis vidata kvazaŭ en nebulo.
+La proksiman tagon la sensacio por ni estis rigardi la plej grandan vulkanan konuson de la mondo, la senkompare belegan Kluĉevskaja. i tamen ankoraŭ estis proksimume 150 km malproksima kaj nur estis vidata kvazaŭ en nebulo.
 
 Nur en la mateno de la tria tago la ŝipo ĵetis ankron kelkajn kilometrojn ekster la enfluejo de la granda Kamĉatka rivero. La lando interna estis nuda kaj senarbara — la granda delta lando de la rivero. Per lorno oni povis distingi arojn da grizaj domoj. Kelkloke an-kaŭ du-tri fumtubegojn. La grandaj japanaj konservajaj fabrikejoj estis.
 
@@ -599,9 +593,7 @@ peltojn, boacfelajn botojn kaj aliajn necesaĵojn por vintra vojaĝo en Kamĉatk
 
 Hedström en sia plej sovaĝa stadio. (Fotis la aŭtoro)
 
-Poste ni telegrafis al la kamaradoj, ke ni intencas starti per skioj al Petropavlovsk. En la vespero antaŭ la starto, Hatasawa mobi-lizis ĉiujn niajn japanajn amikojn, kaj deputacio el japanoj venis al ni por fari lastan provon igi nin rezigni la entreprenon. Ili promesis ĉion, se ni nur restos. Ili ankaŭ prizorgos, ke ni ricevu senpage nutraĵon al ĉiuj tirhundoj dum la resto de la vintro, se ni nur restos. Hatasawa kaj Koike havis larmojn en la okuloj, kaj estis kortuŝe vidi iliajn malegoistan bonvolon kaj amikecon. Ili fakte kredis, ke ni nepre pereos en neĝoŝtormo kaj malvarmego, estos formanĝitaj de sovaĝaj bestoj aŭ atakataj de sovaĝaj homoj. Kaj ili timtremis aŭ-
-
-dante ke ni devos dormi ekstere en la neĝo. Hatasawa volis dona-ci al ni ĉion, por ke estu komforte al ni dum la vojaĝo. I.a. li volis doni al ni tri kampajn litojn kaj proponis, ke lia ĉarpentisto faru tablon kun tri metrojn altaj kruroj por meti en la profundan neĝon, sur kiu ni komforte povos manĝi. Nur kun malfacilo mi igis lin lasi tion kiel ankaŭ sendi barelon kun petrolo, kiu ŝajnis al li bona por verŝi sur la brullignon, kiam ĝi estas malsekega en la arbaro.
+Poste ni telegrafis al la kamaradoj, ke ni intencas starti per skioj al Petropavlovsk. En la vespero antaŭ la starto, Hatasawa mobi-lizis ĉiujn niajn japanajn amikojn, kaj deputacio el japanoj venis al ni por fari lastan provon igi nin rezigni la entreprenon. Ili promesis ĉion, se ni nur restos. Ili ankaŭ prizorgos, ke ni ricevu senpage nutraĵon al ĉiuj tirhundoj dum la resto de la vintro, se ni nur restos. Hatasawa kaj Koike havis larmojn en la okuloj, kaj estis kortuŝe vidi iliajn malegoistan bonvolon kaj amikecon. Ili fakte kredis, ke ni nepre pereos en neĝoŝtormo kaj malvarmego, estos formanĝitaj de sovaĝaj bestoj aŭ atakataj de sovaĝaj homoj. Kaj ili timtremis aŭdante ke ni devos dormi ekstere en la neĝo. Hatasawa volis dona-ci al ni ĉion, por ke estu komforte al ni dum la vojaĝo. I.a. li volis doni al ni tri kampajn litojn kaj proponis, ke lia ĉarpentisto faru tablon kun tri metrojn altaj kruroj por meti en la profundan neĝon, sur kiu ni komforte povos manĝi. Nur kun malfacilo mi igis lin lasi tion kiel ankaŭ sendi barelon kun petrolo, kiu ŝajnis al li bona por verŝi sur la brullignon, kiam ĝi estas malsekega en la arbaro.
 
 
 Per skioj tra Kamĉatko
@@ -692,9 +684,7 @@ i estas konsiderata kiel lukso.
 
 Ni jam diris adiaŭ al niaj gastigantoj kaj estis komencontaj la duan migrotagon. Rekompence por la gastamo mi fotografis la familion ekster la kabano kaj promesis pli poste sendi al ili la fotojn.
 
-Sed tion mi neniam estu farinta. Kiel fajro tiu fakto disvastiĝis an-taŭ ni ĝis Petropavlovsk, kaj en ĉiu venonta vilaĝo preskaŭ ĉiu kamĉatkano atakis min petante ke mi fotografu lin kun edzino, infanoj kaj hundoj. Sed mia provizo de plakoj kaj filmoj estis tre limigita, kaj mi forĵetis neniun nenecese. Krom la gastiganto en la plej multaj vilaĝoj neniu el la aspirantoj estis ”eternigita”, kiu ne meritigis sin iamaniere, ekz. kontribuis al la kolektoj aŭ donis al mi hundnutra-
-
-ĵon, Kelkaj tamen meritiĝis sin nur per sia aspekto. Ke ili ne ricevis promeson pri la bildo pli frue ol post unu jaro neniom influis. La tempo havas, kiel mi jam menciis, nenian valoron en tiu lando. La indiĝenoj ĉiam alkutimiĝis devi atendi minimume unu jaron, kiam ili mendas ion de komercisto, kion li ne havas en sia stoko. Se li tiam
+Sed tion mi neniam estu farinta. Kiel fajro tiu fakto disvastiĝis an-taŭ ni ĝis Petropavlovsk, kaj en ĉiu venonta vilaĝo preskaŭ ĉiu kamĉatkano atakis min petante ke mi fotografu lin kun edzino, infanoj kaj hundoj. Sed mia provizo de plakoj kaj filmoj estis tre limigita, kaj mi forĵetis neniun nenecese. Krom la gastiganto en la plej multaj vilaĝoj neniu el la aspirantoj estis ”eternigita”, kiu ne meritigis sin iamaniere, ekz. kontribuis al la kolektoj aŭ donis al mi hundnutraĵon, Kelkaj tamen meritiĝis sin nur per sia aspekto. Ke ili ne ricevis promeson pri la bildo pli frue ol post unu jaro neniom influis. La tempo havas, kiel mi jam menciis, nenian valoron en tiu lando. La indiĝenoj ĉiam alkutimiĝis devi atendi minimume unu jaron, kiam ili mendas ion de komercisto, kion li ne havas en sia stoko. Se li tiam
 
 
 iel miskomprenis la mendon, daŭras ankoraŭ unu jaron. Sed tio
@@ -966,10 +956,7 @@ respektata en ĉiu kabano en la tuta Kamĉatka duoninsulo. En ĉiu jaro Swenson 
 
 Ili havas grandan emon superi sian pagkapablon vidante ĉiujn belajn objektojn, kiujn Swenson kunportis de Ameriko kaj kiuj tute ne konsistas el nur pafiloj, kartoĉoj kaj kaptiloj. En la naĝanta vendejo oni povas aĉeti ĉion inter tero kaj ĉielo, de motorboato ĝis kudrilo, de maĉgumo ĝis rikoltmaŝinoj. Sufiĉe solventaj aĉetantoj ricevas krediton ĝis mirige grandaj sumoj. Ili ĝoje vendas la felon de la urso, antaŭ ol ĝi estas pafita.
 
-Tiamaniere Swenson iras de loko al loko ĉirkaŭ la bordo. La fa-mo pri lia alveno disvastiĝas kun granda rapideco kaj ĉiam alvenas antaŭ li. En pli eminentaj lokoj, kiaj Ust-Kamĉatsk, li elŝarĝas grandajn kvantojn da varoj, kiujn poste liaj lokaj agentoj distribuas kaj ŝanĝas por feloj. Kiam li en tiu honesta maniero ”senfeligis” Kamĉatkon, li daŭrigas supren al la Anadyr- kaj ĉukĉolandoj. Se permesas la tempo, li faras rondveturon al la polusmara bordo kaj revenas en la malfrua aŭtuno al Seattle, malplena je varoj sed kun milion-90
-
-
-valoroj el felaĵoj. La tutan tempon dum la vojaĝo li igas sin infor-mata pri la fluktuantaj mondprezoj sur la fela merkato per sia propra ”senfadena”.
+Tiamaniere Swenson iras de loko al loko ĉirkaŭ la bordo. La fa-mo pri lia alveno disvastiĝas kun granda rapideco kaj ĉiam alvenas antaŭ li. En pli eminentaj lokoj, kiaj Ust-Kamĉatsk, li elŝarĝas grandajn kvantojn da varoj, kiujn poste liaj lokaj agentoj distribuas kaj ŝanĝas por feloj. Kiam li en tiu honesta maniero ”senfeligis” Kamĉatkon, li daŭrigas supren al la Anadyr- kaj ĉukĉolandoj. Se permesas la tempo, li faras rondveturon al la polusmara bordo kaj revenas en la malfrua aŭtuno al Seattle, malplena je varoj sed kun milionvaloroj el felaĵoj. La tutan tempon dum la vojaĝo li igas sin infor-mata pri la fluktuantaj mondprezoj sur la fela merkato per sia propra ”senfadena”.
 
 Post tiu deflankiĝo ni estas pretaj por rigardi tiun motorboaton, kiu transportas la varojn de Swenson al la vilaĝo. i kuŝas superneĝita apud alia tia, cetere konkuranta boato, sed nia mastro, kiu estas maŝinisto sur unu, rakontas, ke ambaŭ estas provizitaj per svedaj motoroj, Bolinder kaj Atlas. Ili ricevis treege bonan ateston pri longedaŭra kaj fidela servo. En tiu konekso oni povas mencii, ke la motorboatoj ĉe la grandaj konservajaj fabrikejoj apud Ust-Kamĉatsk grandparte estas provizitaj per svedaj motoroj.
 
@@ -1356,9 +1343,7 @@ La sledvojaĝo al Norda Kamĉatko
 
 La starto el Petropavlovsk
 
-Mi havis la intencon kun helpo de mia edzino dediĉi tiun vintron al studoj pri la boacbredantaj nomadpopoloj, la korja-
-
-koj kaj la lamutoj, en norda kaj meza Kamĉatko. Mi deziris ankaŭ ekkoni la kamĉatkanojn ĉe la okcidenta marbordo de la duoninsulo, kie malgranda restaĵo de tiu popolo ankoraŭ ne estas rusigita, kiel ĉie alie en Kamĉatko, kaj i. a. ankoraŭ parolas sian propran idiomon. Kompreneble mi krome intencis daŭrigi la studojn pri la bestara vivo.
+Mi havis la intencon kun helpo de mia edzino dediĉi tiun vintron al studoj pri la boacbredantaj nomadpopoloj, la korjakoj kaj la lamutoj, en norda kaj meza Kamĉatko. Mi deziris ankaŭ ekkoni la kamĉatkanojn ĉe la okcidenta marbordo de la duoninsulo, kie malgranda restaĵo de tiu popolo ankoraŭ ne estas rusigita, kiel ĉie alie en Kamĉatko, kaj i. a. ankoraŭ parolas sian propran idiomon. Kompreneble mi krome intencis daŭrigi la studojn pri la bestara vivo.
 
 El la du supre menciitaj nomadpopoloj precipe la lamutoj estas tre malmulte konataj. Ili estas tungusa gento, kaj pri la lamutoj en Kamĉatko ne troviĝas multaj informoj en la literaturo. La kaŭzo estas antaŭ ĉio, ke estas ekstreme malfacile trairi al iliaj loĝejoj. Ili loĝas en la montegaj regionoj de meza kaj norda Kamĉatko. Se oni provas penetri al tiuj montegaj regionoj en la somero, oni renkontas rapidfluajn riverojn, marĉojn kaj densejojn. Dum la vintro marĉoj kaj riveroj estas frostigintaj, sed tiam la neĝoŝtormoj kune kun la montega tereno estas la plej malfacilaj baroj. Tamen estas pli facile atingi ilin dum tiu tempo ol dum la somero. Kiel nomadoj la lamutoj ja krom tio ne havas konstantan vivlokon sed transloĝiĝas ĉiame.
 
@@ -1444,10 +1429,7 @@ La arkta varmbanejo. Rimarku la sinbanantan indiĝenon!
 
 (Fotis A. Sandberg)
 
-Nun estis mia plano, kun elirpunkto de la vilaĝo Kosyrevsk entrepreni antaŭenmarŝon al la montegoj kaj la nomadoj. Sed ni ha-136
-
-
-vis bonan vojdistancon trairotan antaŭ tio. Kosyrevsk nome situas pli ol 500 km. de Petropavlovsk.
+Nun estis mia plano, kun elirpunkto de la vilaĝo Kosyrevsk entrepreni antaŭenmarŝon al la montegoj kaj la nomadoj. Sed ni havis bonan vojdistancon trairotan antaŭ tio. Kosyrevsk nome situas pli ol 500 km. de Petropavlovsk.
 
 En la vilaĝo Naĉika neĝoŝtormo malfruigis nin tutan semajnon.
 
@@ -1457,9 +1439,7 @@ Je mallonga distanco de la vilaĝo kuŝas varma fonto, kie la kamĉatkanoj eĉ k
 
 Kiam mi tuj poste min banis, estis –36 gradoj en la aero kaj en la akvo +39 gradoj. Estis agrabla sento rampi en la akvon. Kiam oni sufiĉe longe kuŝis en la akvo, oni estis tiel travarmigita, ke oni povis stari nuda tre longan tempon en la morda frosto sentante neniom da malvarmo. Sed oni devas sin gardi ke oni ne trempas la kapon, ĉar tiam la haroj glaciiĝas. Dum de- kaj surmeto de la vestoj estis agrable havi fajron en la forno.
 
-La kamĉatkanoj tre ŝatas tiujn varmajn fontojn, kiuj en Kamĉat-ko havas grandan reputacion kiel sanigaj fontoj. Ili estas supozataj povi kuraci preskaŭ ĉiujn malsanojn. En la pasinto mi menciis, kiel la fonto apud Zemljadik havas famon tra tuta Kamĉatko, ke ĝi povas kuraci sifilison. Iu ajn kuracista flegado en la interno de Kamĉatko ne ekzistas, escepte tiun, kiun povas prezenti iuj blufantaj ĉarlatanoj, sed estas la varmaj fontoj kiuj konsistigas la universalan sanigilon por ĉio. Se oni ricevis ian vundon sur la korpo aŭ hakis al si la kruron, tio estas kuracata en la varma fonto tiel bone kiel reŭ-
-
-matismo. Pro tiu lasta malsano tamen estas plej ofte vizitataj la
+La kamĉatkanoj tre ŝatas tiujn varmajn fontojn, kiuj en Kamĉat-ko havas grandan reputacion kiel sanigaj fontoj. Ili estas supozataj povi kuraci preskaŭ ĉiujn malsanojn. En la pasinto mi menciis, kiel la fonto apud Zemljadik havas famon tra tuta Kamĉatko, ke ĝi povas kuraci sifilison. Iu ajn kuracista flegado en la interno de Kamĉatko ne ekzistas, escepte tiun, kiun povas prezenti iuj blufantaj ĉarlatanoj, sed estas la varmaj fontoj kiuj konsistigas la universalan sanigilon por ĉio. Se oni ricevis ian vundon sur la korpo aŭ hakis al si la kruron, tio estas kuracata en la varma fonto tiel bone kiel reŭmatismo. Pro tiu lasta malsano tamen estas plej ofte vizitataj la
 
 
 fontoj. ĉiu kamĉatkano, kaj viro kaj virino, suferas de reŭmatismo.
@@ -1489,10 +1469,7 @@ Post tiu vigliga interamuzaĵo ni devis trapenetri montecan betu-larbaron kaj io
 
 Vespere la hundoj perdis la neĝokovritan vojon, kaj dum pluraj horoj ni ĉirkaŭvagadis en la mallumo ne trovante ĝin, ĝis kiam ni tuj antaŭ noktomezo je nia granda ĝojo ekaŭdis la hundojn en la vilaĝo Malka, kaj gvidate de la sono ni povis elserĉi la vilaĝon.
 
-La hundoj, kiuj estis la solaj nedormantoj en la vilaĝo, salutis nin per senĉesa bojado. Ni elserĉis la domon de la kaŭkaziano Afaj Aleksandroviĉ, kiun ni vizitis la pasintan vintron, kaj sukcesis timi-gante veki tataron, kiu estis servisto ĉe li. Afaj mem estis forvojaĝinta je tiu okazo. Lastfoje, kiam ni ekloĝis en lia domo, li havis kvar bovidojn en la manĝoĉambro. Nun tiuj forestis, sed anstataŭe amaso da katoj ĉirkaŭkuris en la ĉambro. La tataro neniam kuraĝis el-140
-
-
-lasi ilin pro la hundoj, kaj tial estis terura haladzo de kato en la domo.
+La hundoj, kiuj estis la solaj nedormantoj en la vilaĝo, salutis nin per senĉesa bojado. Ni elserĉis la domon de la kaŭkaziano Afaj Aleksandroviĉ, kiun ni vizitis la pasintan vintron, kaj sukcesis timi-gante veki tataron, kiu estis servisto ĉe li. Afaj mem estis forvojaĝinta je tiu okazo. Lastfoje, kiam ni ekloĝis en lia domo, li havis kvar bovidojn en la manĝoĉambro. Nun tiuj forestis, sed anstataŭe amaso da katoj ĉirkaŭkuris en la ĉambro. La tataro neniam kuraĝis ellasi ilin pro la hundoj, kaj tial estis terura haladzo de kato en la domo.
 
 La proksiman nokton ni pasigis en malgranda agrabla jurto, kie ni renkontis tri kamĉatkanajn zibelĉasistojn. Ili kunhavis frostigitan zibelon, kiun ili pafis dum la tago. Ni havis agrablan vesperon kune, kaj kiam ni vekiĝis estis antau-Kristnaska vespero. La kamĉatkanoj ekiris arbaren, kaj ni daŭrigis nian vojaĝon kaj vespere alvenis al la vilaĝo Ganala, situanta ĉi-flanke de la vasta Ganalska Tundro.
 
@@ -1634,9 +1611,7 @@ Ni estis tute rigidaj pro frosto. Nun estis necese unue akiri brullignon por la 
 
 Ni sidis plejeble proksime al la fajro kaj faris niajn notojn por la tago, laŭdante la dian varmon. La kompatindaj tirhundoj kiel ĉiam devis kuŝi ekstere. Tirhundo en Kamĉatko verdire ne havas enviin-dan sorton. Kiel mi antaŭe menciis, ĝi neniam en sia vivo rajtas veni endomen. Kiel malfacila la neĝoŝtormo eĉ estas aŭ kiel morda la malvarmego, ĝi devas ĉiam kuŝi eksterdome. Kaj tamen ĝi malofte perdas la kuraĝon.
 
-ĉirkaŭ noktomezo ni enrampis en niajn dormsakojn kaj ekdormis. La laceco estis tiel forta, ke ĝi eĉ neŭtralizis la potencan kafo-dozon. Sed post kelkaj horoj ni vekiĝis. Estis tiel terura malvarmo, ke ni neeble povis dormi. La termometro en la kabano estis frosti-
-
-ĝinta kaj la kafkruĉo, kiu staris apud la fajrujo plena de akvo, ĝisfunde frostiĝinta. Ni ne povis kuŝi senmove. Ne estis alia rimedo ol ke mi devis denove eliri en la lunlumo por havigi brullignon. Tio estis unu inter la plej malfacilaj aferoj, kiujn mi spertis. La hundoj kun miro ekrigardis, kiam ili vidis min venanta el la kabano meze en la nokto. Supozeble kun timo ili miris, ĉu ili jam leviĝu por iri en la jungilon. Ili alkutimiĝis, ke ili neniam povas prikalkuli, kiam la mastro vojaĝos.
+ĉirkaŭ noktomezo ni enrampis en niajn dormsakojn kaj ekdormis. La laceco estis tiel forta, ke ĝi eĉ neŭtralizis la potencan kafo-dozon. Sed post kelkaj horoj ni vekiĝis. Estis tiel terura malvarmo, ke ni neeble povis dormi. La termometro en la kabano estis frostiĝinta kaj la kafkruĉo, kiu staris apud la fajrujo plena de akvo, ĝisfunde frostiĝinta. Ni ne povis kuŝi senmove. Ne estis alia rimedo ol ke mi devis denove eliri en la lunlumo por havigi brullignon. Tio estis unu inter la plej malfacilaj aferoj, kiujn mi spertis. La hundoj kun miro ekrigardis, kiam ili vidis min venanta el la kabano meze en la nokto. Supozeble kun timo ili miris, ĉu ili jam leviĝu por iri en la jungilon. Ili alkutimiĝis, ke ili neniam povas prikalkuli, kiam la mastro vojaĝos.
 
 Ni trinkis ankoraŭ kelkajn tasojn da kafo, kaj poste ne penindis provi dormi. Ni sidis apud la fajro kaj subtenadis ĝin kaj parolis, ĝis kiam komencis la tagiĝo. Tiam ni jungis la hundojn. Ni devis preni ilin duope kaj intertempe enkuri kaj varmigi nin iomete ĉe la fajro por ne frostdifekti la fingrojn.
 
@@ -1830,9 +1805,7 @@ el la aliaj komercistoj ne ricevis eĉ unu felon. Lia vizaĝo radiis pro
 
 Sed tio estis nur en la komenco de la tago, ĉar baldaŭ ni devis pensi pri aliaj aferoj. Sávanoh jam matene kuraĝigis min per tio, ke la hieraŭa vojo estis kvazaŭ tundro kompare kun la vojo al la sekvonta jurto. La koro preskaŭ saltos el la buŝo, tiel peniga ĝi estos, li diris.
 
-Dufoje ni devis dejungi la hundojn, ligi ĉenojn sub la glitilojn kaj per komunaj fortoj malsupren treni po unu sledon. Sed poste ni venis al la plej terura deklivo, kiun ni renkontis dum la vintra vojaĝo. Kiam ni staris ĉe ĝia piedo, mi ne kredis, ke estus eble per ŝar-
-
-ĝitaj sledoj suprengrimpi tiajn krutaĵojn. Ni prenis po unu sledon.
+Dufoje ni devis dejungi la hundojn, ligi ĉenojn sub la glitilojn kaj per komunaj fortoj malsupren treni po unu sledon. Sed poste ni venis al la plej terura deklivo, kiun ni renkontis dum la vintra vojaĝo. Kiam ni staris ĉe ĝia piedo, mi ne kredis, ke estus eble per ŝarĝitaj sledoj suprengrimpi tiajn krutaĵojn. Ni prenis po unu sledon.
 
 La hundoj, la admirindaj bestoj, ektiregis per ĉiuj fortoj. La langoj pendis el iliaj buŝoj, kaj ili spiregis kiel bloviloj. Iris metron post metro. Se ni cedis por momento, la sledo glitis malantaŭen. Kiam ni fine suprenigis la du unuajn sledojn sur la supron, ni estis malsekaj kiel ĉifonoj, kaj la koro batis tiel ke ni povus timi, ke ĝi kre-vos. Sed estis neniu tempo por ripozo. Ni ligis la hundojn kaj renversis la sledojn, jen ni devis ŝoviĝi malsupren en la abismon por kunhelpi pri la posta sledo.
 
@@ -1953,10 +1926,7 @@ Alia ludo, kiu pli rekte antaŭekzercis ilin por la estonteco, estis ĵeti kapt�
 Pluraj knaboj nun povis samtempe ĵeti kaptŝnuron post la svingiĝanta pezaĵo.
 
 
-La kvinjara Ilja jam povis rajdi kiel plenaĝa viro. (Fotis la aŭtoro) Ivan Petroviĉ ŝatis rakontadi pri sia knabo Ilja, kiu nur havis kvin jarojn, sed tamen povis rajdi sur boaco kiel plenaĝa viro kaj jam kunhelpis gardante la gregon. Li eĉ komencis elmeti kaptilojn la pasintan vintron kaj sukcesis kapti du ermenojn. Por la unu li interŝanĝe akiris tetason, por la alia tintilon al sia rajdboaco. En akompano kun la patro li lastsomere ekvidis sian unuan urson en la arbaro. En la venonta vintro li rajtos komenci iomete ĉeesti ĉe la zi-185
-
-
-bela ĉasado, la paĉjo deklaris kun videbla fiero. Sed la eta Ilja estis escepto, aliaj knaboj komencis rajdi nur je sep jaroj.
+La kvinjara Ilja jam povis rajdi kiel plenaĝa viro. (Fotis la aŭtoro) Ivan Petroviĉ ŝatis rakontadi pri sia knabo Ilja, kiu nur havis kvin jarojn, sed tamen povis rajdi sur boaco kiel plenaĝa viro kaj jam kunhelpis gardante la gregon. Li eĉ komencis elmeti kaptilojn la pasintan vintron kaj sukcesis kapti du ermenojn. Por la unu li interŝanĝe akiris tetason, por la alia tintilon al sia rajdboaco. En akompano kun la patro li lastsomere ekvidis sian unuan urson en la arbaro. En la venonta vintro li rajtos komenci iomete ĉeesti ĉe la zibela ĉasado, la paĉjo deklaris kun videbla fiero. Sed la eta Ilja estis escepto, aliaj knaboj komencis rajdi nur je sep jaroj.
 
 Sed Ivan Petroviĉ ne nur fanfaronis pri sia filo, li ankaŭ fanfaronis pri si mem. I a. li rakontis, ke ekzistas neniu lamuto kaj nur unu korjako, kiu povas trinki tiom da alkoholo kiom li ne fariĝante piano. Li povis trinki tri botelojn (1/2 l. nediluita en ĉiu) unu post la alia kaj tamen iri firme sur la piedoj. Nur kiam li trinkis 5 aŭ 6 botelojn, li senkonsciiĝis kaj kuŝis kiel sako. ”Aliaj lamutoj ebriiĝas pro nur kelkaj glasoj!”, li deklaris aroge.
 
@@ -2079,9 +2049,7 @@ Korjaka familio ekster sia fela jurto. (Fotis la aŭtoro)
 
 Ni vojaĝis trans unu monteton post la alia kovritan de larikarbaroj, kaj pli malfrue en la tago ni alvenis al valo, en kies fundo estis videbla ronda nigra punkto. Estis la jurto de la korjako. Grandan areon ĉirkaŭ la jurto kovris arbetaro. Per sia malplena sledo la korjako atingis longan antaŭspacon kaj estis malaperinta el nia vido.
 
-Kun kelkaj ĉenoj sub la glitiloj ni feliĉe malsuprenveturis la montdeklivojn. Sed en la lasta deklivo ni faris rulfalon, kaj tio estis tre bona, ĉar tio haltigis la sledon. La hundoj estis tre ekscititaj. La arbetaro nome komencis moviĝi. i transformiĝis je ondiĝanta boa-ca grego, kaj la hundoj flarsentis kaj vidis ĝin. Restis proksimume 600 metroj ĝis la jurto kaj la grego. La hundoj nur staris kaj bojis kaj volis alkuri. Mi apenaŭ kuraĝis komandi starton, ĉar mi sciis, ke eĉ per ĉiuj fortoj mi ne povus haltigi ilin. Ili estis sangavidaj kiel lupoj, kaj kiam mi fine lasis ilin kuri kun la sledo, kiu kun ŝarĝo kaj pasa-
-
-ĝeroj pezis 250 kg, ili fakte flugis laŭ la neĝo, kaj rekte al la grego.
+Kun kelkaj ĉenoj sub la glitiloj ni feliĉe malsuprenveturis la montdeklivojn. Sed en la lasta deklivo ni faris rulfalon, kaj tio estis tre bona, ĉar tio haltigis la sledon. La hundoj estis tre ekscititaj. La arbetaro nome komencis moviĝi. i transformiĝis je ondiĝanta boa-ca grego, kaj la hundoj flarsentis kaj vidis ĝin. Restis proksimume 600 metroj ĝis la jurto kaj la grego. La hundoj nur staris kaj bojis kaj volis alkuri. Mi apenaŭ kuraĝis komandi starton, ĉar mi sciis, ke eĉ per ĉiuj fortoj mi ne povus haltigi ilin. Ili estis sangavidaj kiel lupoj, kaj kiam mi fine lasis ilin kuri kun la sledo, kiu kun ŝarĝo kaj pasaĝeroj pezis 250 kg, ili fakte flugis laŭ la neĝo, kaj rekte al la grego.
 
 Unu solan komunan bojegon ili aŭdigis. Mi bremsis per la ”ostol”, tiel ke la neĝo kirliĝis ĉirkaŭ ni, sed tio neniel helpis. Grupo da korjakoj, kiuj staris ekster la jurto, ĵus kaptis kelkajn boacojn. Ili ne volis, ke la grego estu dispelita, kaj tial tri kuris kontraŭ nin kun la kaptŝnuro preta en la mano. Kiam ni atingis ĝis ĉ. 50 metroj de la plej proksimaj boacoj, ĉiu per fulmerapidaj movoj ĵetis la ŝnuron kontraŭ la alkurantajn hundojn. La du unuaj estis kaptataj en la maŝoj, la postkurantaj kuris en unu amason, kaj fariĝis subita halto. Poste la korjakoj kunhelpis dejungi kaj ligi la ekscititajn hundojn.
 
@@ -2247,9 +2215,7 @@ Sed ni havis alion por fari en la vilaĝo ol ripozi. Kolektoj estis pakotaj, pla
 
 ĉirkaŭ la varmiga bivaka fajro. (Fotis la aŭtoro)
 
-Interne de vastaj spacoj la Jelovka pasejo estas la sola ebla punkto en norda Kamĉatko por transpasi la potencan masivon de montegoj, kiu apartigas la orientan marbordon de la okcidenta. Sed ĝi estas malbone konata kaj timata tra la tuta duoninsulo pro siaj ne-
-
-ĝoŝtormoj, kiuj povas furiozi dum semajnoj sen ĉeso. La malfacilo kun tiu montpasejo estas, ke kvar penigaj tagvojaĝoj estas necesaj por transiri de la lasta homloĝejo de unu flanko al la unua ĉe la alia flanko. Kaj okazas treege malofte dum la vintro, ke pasas kvar tagoj sen neĝoŝtormo en tiuj regionoj. Mi demandis al multaj personoj en la vilaĝo. Kiam ili eksciis, ke mi volas tra la Jelovka pasejo, ili repuŝis per ambaŭ manoj. Sed kamĉatkano, kiu konis la vojon, promesis akompani min por 1000 kronoj. Alia prenus sur sin la taskon, se li ricevus mian dutuban pafilon. Mi estis preta oferi Zeiss-lornon, sed pli mi absolute ne volis pagi. Fine mi trovis kamĉatkanon, kiu konsentis akompani min je akcepteblaj kondiĉoj.
+Interne de vastaj spacoj la Jelovka pasejo estas la sola ebla punkto en norda Kamĉatko por transpasi la potencan masivon de montegoj, kiu apartigas la orientan marbordon de la okcidenta. Sed ĝi estas malbone konata kaj timata tra la tuta duoninsulo pro siaj neĝoŝtormoj, kiuj povas furiozi dum semajnoj sen ĉeso. La malfacilo kun tiu montpasejo estas, ke kvar penigaj tagvojaĝoj estas necesaj por transiri de la lasta homloĝejo de unu flanko al la unua ĉe la alia flanko. Kaj okazas treege malofte dum la vintro, ke pasas kvar tagoj sen neĝoŝtormo en tiuj regionoj. Mi demandis al multaj personoj en la vilaĝo. Kiam ili eksciis, ke mi volas tra la Jelovka pasejo, ili repuŝis per ambaŭ manoj. Sed kamĉatkano, kiu konis la vojon, promesis akompani min por 1000 kronoj. Alia prenus sur sin la taskon, se li ricevus mian dutuban pafilon. Mi estis preta oferi Zeiss-lornon, sed pli mi absolute ne volis pagi. Fine mi trovis kamĉatkanon, kiu konsentis akompani min je akcepteblaj kondiĉoj.
 
 Plenuminte ĉion, kio estis farota en la vilaĝo, ni diris adiaŭ al Persson, en kies gastama domo ni ricevis etan rememorigon pri la benoj de la civilizacio, kaj startis en suna vintra tago al la 90 verstojn malproksima vilaĝo Jelovka, kiu estis la elirpunkto de la trans-monta vojaĝo. Ankoraŭ du kamĉatkanoj kaj unu siberiano el Jakutsk uzis la okazon sekvi niajn paŝosignojn. Ili ankaŭ intencis transiĝi al la okcidenta, marbordo.
 
@@ -2265,10 +2231,7 @@ Jam antaŭ la tagiĝo ni elrampis el la dormsakoj en la mordan
 
 malvarmegon, kaj la leviĝanta suno trovis nin torde rampantaj laŭ interkrutaĵoj kaj montfendoj ĉiam pli kaj pli supren. La hundoj klopodis kaj spiregis. Senĉese oni devis kuraĝigi ilin per alvokoj ĉe malfacilaj lokoj.
 
-La hundkaravano serpentumas antaŭen al la Jelovka pasejo. (Fotis la aŭtoro) ĉiam pli kruta kaj senvoja estis la grundo, ĝis kiam ni fine survenis altebenaĵon, nomatan ”Stolbovaja Tundro”. ĉiuflanke ĝi krutas apike. Nur en du lokoj oni povas pasi supren kaj malsupren. La kamĉatkanoj ofte rakontas, kiel danĝere estas, se onin trafas neĝoŝtormo sur tiu altebenaĵo. La ventego povas esti tiel forta, ke ĝi for-218
-
-
-balaas la sledojn, kvazaŭ ili estus el papero, trans la montplataĵon kaj malsupren en la abismon.
+La hundkaravano serpentumas antaŭen al la Jelovka pasejo. (Fotis la aŭtoro) ĉiam pli kruta kaj senvoja estis la grundo, ĝis kiam ni fine survenis altebenaĵon, nomatan ”Stolbovaja Tundro”. ĉiuflanke ĝi krutas apike. Nur en du lokoj oni povas pasi supren kaj malsupren. La kamĉatkanoj ofte rakontas, kiel danĝere estas, se onin trafas neĝoŝtormo sur tiu altebenaĵo. La ventego povas esti tiel forta, ke ĝi forbalaas la sledojn, kvazaŭ ili estus el papero, trans la montplataĵon kaj malsupren en la abismon.
 
 En neĝa valo proksime de la kruco. (Fotis la aŭtoro)
 
@@ -2326,10 +2289,7 @@ En densa sinsekvo ni veturis plejeble proksime unu de la alia. Mi egale admiris 
 
 La neĝoŝtormo alterne kreskis kaj velkis. Se oni sin turnis kontraŭ la vento, oni ne povis spiri. Intertempe la neĝo ŝutiĝis tiel dense, ke oni nur vidis la plej proksimajn hundojn. Longajn tempojn ni sidis kaŭre sen povo levi la rigardon, fidante ke la hundoj sekvas la antaŭan sledon. Mi admiris la fidelajn bestojn kaj ĝojis, ke mi povos doni al ili tiom da manĝaĵo, kiom ili deziras, en la unua vilaĝo, kie troviĝas fiŝo.
 
-Ni klopodis antaŭen dum la tuta tago. Vespere ni havis interkonsiliĝon. Ni ĉiuj timis novan tranoktadon kun dormsakoj kaj pel-223
-
-
-toj plenaj de neĝo. Ni decidis peli la hundojn ĝis ekstremo por se eble atingi al Sedanka. Krepuskiĝis. Ni venis sur vastan tundron. La espero trovi la vilaĝon antaŭ la nokto fariĝis ĉiam pli malforta, ju pli mallumiĝis. La hundoj estis ĝismorte lacaj, kaj ni ne estis multe pli fortaj. Ni neniom dormis lastnokte kaj nenion manĝis dum la tago. Plue ni estis trafrostitaj. La espero povi dormi sur planko en dometo viziis en malproksima foraĵo. La hundoj ankaŭ estis sen-kuraĝaj kaj kun peno antaŭen trenis la pezajn sledojn. Al ili ĉiuj pendis la kapoj.
+Ni klopodis antaŭen dum la tuta tago. Vespere ni havis interkonsiliĝon. Ni ĉiuj timis novan tranoktadon kun dormsakoj kaj peltoj plenaj de neĝo. Ni decidis peli la hundojn ĝis ekstremo por se eble atingi al Sedanka. Krepuskiĝis. Ni venis sur vastan tundron. La espero trovi la vilaĝon antaŭ la nokto fariĝis ĉiam pli malforta, ju pli mallumiĝis. La hundoj estis ĝismorte lacaj, kaj ni ne estis multe pli fortaj. Ni neniom dormis lastnokte kaj nenion manĝis dum la tago. Plue ni estis trafrostitaj. La espero povi dormi sur planko en dometo viziis en malproksima foraĵo. La hundoj ankaŭ estis sen-kuraĝaj kaj kun peno antaŭen trenis la pezajn sledojn. Al ili ĉiuj pendis la kapoj.
 
 Sed subite tremeto ekskuis ilin ĉiujn je unu fojo. Ili rektiĝis kaj aŭskultis. Ili aŭdis ion kaj plirapidigs la kuron. Ni apenaŭ kredis niajn orelojn pro ĝojo, kiam ni tuj poste aŭdis hundbojojn tute apude. Lumo ekbriletis. Ni atingis la kamĉatkanan vilaĝon Sedanka kaj estis savitaj. Neniam vilaĝo estis tiel bonvena kiel tiu.
 
@@ -2350,10 +2310,7 @@ Sedanka estas tre originala vilaĝo. i kuŝas 50 verstojn flanke de la granda vo
 
 Dum tiuj tagoj, kiujn ni restis en la vilaĝo, mi sciigis, ke ni deziras interŝanĝi al ni produktojn de kamĉatkana hejma slojdo. Kiel interŝanĝaĵon ni i. a. havis bombonojn. Unu kamĉatkano post la alia venis al nia restadejo kun diversaj objektoj. Plejparte estis betulŝelaj laboraĵoj el diversaj specoj, kun aŭ sen ornamaĵoj. Plue fajriloj, fiŝoleaj lampoj, modeloj de kanotoj kaj saporoj kaj multe aliaj. La tutan tagon alvenis la kamĉatkanoj, pleje infanoj. Ili ricevis por ĉiu objekto unu aŭ du plenmanojn da bombonoj en mikskoloraj pape-roj. Sed ni ne nur sidis kaj akceptis. ĉiu dometo estis esplorata, kaj kiam ni forlasis Sedanka, ni ricevis pli ol 50 etnografiaĵojn. Mi devis lui ekstran sledon por transporti ilin al la granda vilaĝo Tigil, kiu estis nia plej proksima celo, kaj kie la objektoj estis deponotaj por pli poste iri per ŝipo al Petropavlovsk.
 
-Kiel vojaĝan manĝaĵon ni ricevis donace de preskaŭ ĉiu dometo en la vilaĝo unu aŭ plurajn boacajn langojn. Kiam ili jam honoris nin per pli ol 20 frostigitaj boacaj langoj, mi devis multajn mal-226
-
-
-akcepti. Oni povis vidi je ĉio en la vilaĝo, ke la kamĉatkanoj tute vivas per la korjakoj. En ĉiu domo oni manĝis nur boacan viandon, kiun la korjakoj devis doni. La fiŝkaptado nome tute malsukcesis en la lasta somero. Kiam la salmokaptiloj estis pretaj, la akvo altiĝis tiel eksternorme, ke ili estis forŝirataj. La tuta vilaĝo estis superakvita, kaj oni remis per kanoto inter la domoj.
+Kiel vojaĝan manĝaĵon ni ricevis donace de preskaŭ ĉiu dometo en la vilaĝo unu aŭ plurajn boacajn langojn. Kiam ili jam honoris nin per pli ol 20 frostigitaj boacaj langoj, mi devis multajn malakcepti. Oni povis vidi je ĉio en la vilaĝo, ke la kamĉatkanoj tute vivas per la korjakoj. En ĉiu domo oni manĝis nur boacan viandon, kiun la korjakoj devis doni. La fiŝkaptado nome tute malsukcesis en la lasta somero. Kiam la salmokaptiloj estis pretaj, la akvo altiĝis tiel eksternorme, ke ili estis forŝirataj. La tuta vilaĝo estis superakvita, kaj oni remis per kanoto inter la domoj.
 
 Sekvante la Sedanka- kaj Tigil-riverojn ni jen atingis la grandan vilaĝon Tigil, la plej nordan lokon, kiun ni vizitis dum la ekspedicio. Tie ni konsiderinde pligrandigis niajn etnografiajn kolektojn, enpakis ilin en kestojn kaj deponis tiujn ĉe la loka reprezentanto de la Hudson-Bay-kompanio por plua transporto al Petropavlovsk.
 
@@ -2521,10 +2478,7 @@ Post kiam oni senigis la pakboacojn je iliaj sakoj kaj la rajd- kaj tirboacojn j
 
 La skeleto de la nova jurto. (Fotis la aŭtoro)
 
-Oni difinis la lokon por la du jurtoj kaj tuj komencis la laboron aranĝi ilin. Nur la virinoj laboris je tio. Unue oni forŝovelis la neĝon sur la elektita loko. La lamutoj havas specialajn hejmefaritajn neĝoŝovelilojn por tiu celo. Kiam la neĝo estis bone forŝovita, oni stari-244
-
-
-gis tri fortikajn stangojn en la mezo. Ili poste subportos ĉiujn ceterajn jurtstangojn. Jen oni kolektis branĉetaĵojn kaj sternis sur la planko de la estonta jurto. Post tio oni starigis la tutan skeleton de la tendo. ĉiuj stangoj estis kunportitaj de la antaŭa tendejo. Kiel estas videble laŭ la bildoj, la tegmento de la jurto estas rompita proksimume unu metron super la tero, kie la skeleto konsistas el vertikalaj palisoj. Tiuj estas duope kunligitaj unu kun la alia per rimenoj. La tegmentaj stangoj, kiuj ĉiuj iras al la fumelirejo kaj estas apoŝitaj sur la tri unue menciitaj fortikaj stangoj, eliras de la supra ekstremo de tiuj duopaj mallongaj palisoj, kie ili estas fiksli-gitaj. Kiam la tuta skeleto estas preta, ĝi prezentas treege fortan sveltforman, ja efektive elegantan trabaron, kiu certe ne estas elek-sperimentita en unu fojo. Nun oni metas grandajn tavolojn da kunkudritaj boacaj feloj sur la tegmenton kaj la flankojn. Ili estas fiksataj per rimenoj tie kaj tie ĉi. Oni komencas, malsupre kaj daŭrigas supren, ĝis kiam la tuta jurto estas kovrita. Ankoraŭ estas nur la virinoj kiuj laboras. La viroj sidas sur la sledoj fumante aŭ amuz-ante sin per io alia. Kelkaj el ili tamen hejmen portas sekan brullignon. Tio apartenas al la devoj de la viroj. Ne pasis pli ol kelkaj horoj, ĝis kiam la jurto estis starigita, la internaj tendoj instalitaj, boacaj feloj kuŝis sur la planko kaj la tekruĉo pendis super la fajro en la nova loĝejo. Nur la duona tago estis pasinta, kaj ni admiris tiun teknikon, kun kio ĉio estis farita. Ne malpli ol ses familioj kun domo kaj hejmo kaj ĉiuj posedaĵoj, kaj vivaj kaj mortaj, estis translokiĝintaj. La loĝejoj estis malkonstruitaj, disprenitaj je eroj kaj per helpo de 60 boacoj kaj 30 hundoj translokitaj duonan mejlon kaj denove starigitaj. En vero bona laboro dum duona tago.
+Oni difinis la lokon por la du jurtoj kaj tuj komencis la laboron aranĝi ilin. Nur la virinoj laboris je tio. Unue oni forŝovelis la neĝon sur la elektita loko. La lamutoj havas specialajn hejmefaritajn neĝoŝovelilojn por tiu celo. Kiam la neĝo estis bone forŝovita, oni starigis tri fortikajn stangojn en la mezo. Ili poste subportos ĉiujn ceterajn jurtstangojn. Jen oni kolektis branĉetaĵojn kaj sternis sur la planko de la estonta jurto. Post tio oni starigis la tutan skeleton de la tendo. ĉiuj stangoj estis kunportitaj de la antaŭa tendejo. Kiel estas videble laŭ la bildoj, la tegmento de la jurto estas rompita proksimume unu metron super la tero, kie la skeleto konsistas el vertikalaj palisoj. Tiuj estas duope kunligitaj unu kun la alia per rimenoj. La tegmentaj stangoj, kiuj ĉiuj iras al la fumelirejo kaj estas apoŝitaj sur la tri unue menciitaj fortikaj stangoj, eliras de la supra ekstremo de tiuj duopaj mallongaj palisoj, kie ili estas fiksli-gitaj. Kiam la tuta skeleto estas preta, ĝi prezentas treege fortan sveltforman, ja efektive elegantan trabaron, kiu certe ne estas elek-sperimentita en unu fojo. Nun oni metas grandajn tavolojn da kunkudritaj boacaj feloj sur la tegmenton kaj la flankojn. Ili estas fiksataj per rimenoj tie kaj tie ĉi. Oni komencas, malsupre kaj daŭrigas supren, ĝis kiam la tuta jurto estas kovrita. Ankoraŭ estas nur la virinoj kiuj laboras. La viroj sidas sur la sledoj fumante aŭ amuz-ante sin per io alia. Kelkaj el ili tamen hejmen portas sekan brullignon. Tio apartenas al la devoj de la viroj. Ne pasis pli ol kelkaj horoj, ĝis kiam la jurto estis starigita, la internaj tendoj instalitaj, boacaj feloj kuŝis sur la planko kaj la tekruĉo pendis super la fajro en la nova loĝejo. Nur la duona tago estis pasinta, kaj ni admiris tiun teknikon, kun kio ĉio estis farita. Ne malpli ol ses familioj kun domo kaj hejmo kaj ĉiuj posedaĵoj, kaj vivaj kaj mortaj, estis translokiĝintaj. La loĝejoj estis malkonstruitaj, disprenitaj je eroj kaj per helpo de 60 boacoj kaj 30 hundoj translokitaj duonan mejlon kaj denove starigitaj. En vero bona laboro dum duona tago.
 
 Regis treege gaja kaj agrabla agordo, kiam ni trinkis la unuan teon en la nova jurto. ĉiuj estis ĝojegaj esti venintaj al nova loko, kaj
 

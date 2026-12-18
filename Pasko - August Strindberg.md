@@ -105,9 +105,7 @@ Paskan libertempon! Kvin belajn tagojn por
 
 (Donas la manon al Kristina kaj poste sidiĝas en la brakseĝon.)
 
-Ho vidu, la suno revenis … ĝi foriris en novembro, mi memoras la tagon, kiam ĝi mala-
-
-peris malantaŭ la bierfarejo oblikve trans la
+Ho vidu, la suno revenis … ĝi foriris en novembro, mi memoras la tagon, kiam ĝi malaperis malantaŭ la bierfarejo oblikve trans la
 
 strato … Ho, tiu vintro! Tiu longa vintro!
 
@@ -159,9 +157,7 @@ Kristina
 
 Elis
 
-Apenaŭ estis oliva, sed mi kredas, ke estis pacosigno, kaj ĝuste nun mi sentas sunan, ĉiel-
-
-feliĉan trankvilon … Kie estas patrino?
+Apenaŭ estis oliva, sed mi kredas, ke estis pacosigno, kaj ĝuste nun mi sentas sunan, ĉielfeliĉan trankvilon … Kie estas patrino?
 
 Kristina
 
@@ -181,9 +177,7 @@ kiel mi aŭdas tion? — Plej pro la aksingoj de
 
 la veturiloj … sed kio estas? La fringoj kantas!
 
-Kaj oni martelas en la ŝipkonstruejo, kaj odoras oleofarbo de la vaporŝipoj, de la ruĝa mi-
-
-nio.
+Kaj oni martelas en la ŝipkonstruejo, kaj odoras oleofarbo de la vaporŝipoj, de la ruĝa minio.
 
 Kristina
 
@@ -548,9 +542,7 @@ Kaj nun ni ne disiĝos plu, ĉar se vi nun forirus,
 
 tiam mi efektive mortus! … Jen venas patrino!
 
-Diru nenion, indulgu ŝin en ŝia imagita mondo, kie ŝi vivas kaj kredas, ke patro estas mar-
-
-tiro kaj ĉiuj liaj viktimoj friponoj.
+Diru nenion, indulgu ŝin en ŝia imagita mondo, kie ŝi vivas kaj kredas, ke patro estas martiro kaj ĉiuj liaj viktimoj friponoj.
 
 
 Sinjorino Heyst (envenas el la kuirejo, en kuireja antaŭtuko, senŝeligante pomon; parolas afable, iom nalve)
@@ -687,9 +679,7 @@ De kiu?
 
 Elis
 
-Anonime! … Nu, tio estas ja nur ŝerco, mi metos ĝin en akvon, kaj ĝi verdiĝos kiel la basto-
-
-no de Aron! Betulo … ”kiel iam en la infanago” … Kaj Lindkvist venis tien ĉi.
+Anonime! … Nu, tio estas ja nur ŝerco, mi metos ĝin en akvon, kaj ĝi verdiĝos kiel la bastono de Aron! Betulo … ”kiel iam en la infanago” … Kaj Lindkvist venis tien ĉi.
 
 Kristina
 
@@ -972,9 +962,7 @@ Ne, nun li amuzas min … Li ŝajnas heliĝi, kvazaŭ li vidus la kaptaĵon en k
 
 nur! … Li kalkulas la paŝojn al la barilpordo,
 
-kaj pro la malfermita pordo li vidis, ke ni estas hejme … Sed nun li renkontis iun kaj hal-
-
-tas por babili … Li parolas, pri ni, ĉar li rigardas tien ĉi …
+kaj pro la malfermita pordo li vidis, ke ni estas hejme … Sed nun li renkontis iun kaj haltas por babili … Li parolas, pri ni, ĉar li rigardas tien ĉi …
 
 Kristina
 
@@ -1313,13 +1301,9 @@ butiko de fratino malproksime en Ameriko.
 Kiam bone iras por mia fratino kaj ŝi povas
 
 
-vendi, tiam mi sentas ŝian ĝojon, kaj mi suferas, kiam iras malbone por ŝi, sed plej mi su-
+vendi, tiam mi sentas ŝian ĝojon, kaj mi suferas, kiam iras malbone por ŝi, sed plej mi suferas, kiam ŝi agas maljuste. Benjamin, vi nomiĝas Benjamin, ĉar vi estas la plej juna el
 
-feras, kiam ŝi agas maljuste. Benjamin, vi nomiĝas Benjamin, ĉar vi estas la plej juna el
-
-miaj amikoj … jes, ĉiuj homoj estas miaj amikoj … se vi permesas al mi aligi vin, mi sufe-
-
-ros ankaŭ por vi.
+miaj amikoj … jes, ĉiuj homoj estas miaj amikoj … se vi permesas al mi aligi vin, mi suferos ankaŭ por vi.
 
 Benjamin
 
@@ -1467,9 +1451,7 @@ Ho, vi, kion vi atendis? Diru, vi malbona homo, kiu kredas nur malbonon! Tiu ĉi
 
 alportos nur bonon, ĉar mi konas Kristinan,
 
-kiu estos mia bofratino. Kaj tiu renkonto evitigos malfeliĉon al frato Elis … ĉu vi prome-
-
-sas silenti, Benjamin?
+kiu estos mia bofratino. Kaj tiu renkonto evitigos malfeliĉon al frato Elis … ĉu vi promesas silenti, Benjamin?
 
 Benjamin
 
@@ -1538,9 +1520,7 @@ Jen! ”Petro” — diris unu. ”Judaso” diris la alia
 
 — ”Same multe” diris la unua. — ”Fi, fi, fi!”
 
-diris la dua. Sed ĉu vi rimarkis, ke la najtingaloj kantas nur en la ĝardeno de la surdmutu-
-
-loj tie ĉi apude?
+diris la dua. Sed ĉu vi rimarkis, ke la najtingaloj kantas nur en la ĝardeno de la surdmutuloj tie ĉi apude?
 
 Benjamin
 
@@ -1570,9 +1550,7 @@ Neniam disputu pri miaj vortoj, kaj neniam
 
 diru, ke tiel vi diris tiam, kaj tiam vi diris tiel
 
-… ĉu mi parolu ankoraŭ pri birdoj! Estas malica birdo, kiu nomiĝas mus-buteo; kiel la no-
-
-mo diras, ili vivas de musoj. Sed ĉar ĝi estas
+… ĉu mi parolu ankoraŭ pri birdoj! Estas malica birdo, kiu nomiĝas mus-buteo; kiel la nomo diras, ili vivas de musoj. Sed ĉar ĝi estas
 
 malica birdo, ĝi laŭdire malfacile kaptas la
 
@@ -1591,9 +1569,7 @@ havas la kvaliton, ke ĝi faras grandigvitron el
 
 la okulo … Male la beladono faras tiel, ke oni
 
-vidas ĉion malgrandigita … Bone, nun mi povas vidi pli malproksimen ol aliaj, kaj mi po-
-
-vas vidi la stelojn meze en la tago!
+vidas ĉion malgrandigita … Bone, nun mi povas vidi pli malproksimen ol aliaj, kaj mi povas vidi la stelojn meze en la tago!
 
 Benjamin
 
@@ -1642,9 +1618,7 @@ provis … ĉu vi povas imagi, mia pordŝlosilo
 konvenis … Mi eniris … Jes, ĉu vi komprenas
 
 
-la silentan lingvon de la floroj? ĉiu odoro esprimas amason da pensoj, kaj tiuj pensoj ata-
-
-kis min; kaj per mia pligrandigita okulo mi vidis en iliajn laboratoriojn, kiujn neniu vidis.
+la silentan lingvon de la floroj? ĉiu odoro esprimas amason da pensoj, kaj tiuj pensoj atakis min; kaj per mia pligrandigita okulo mi vidis en iliajn laboratoriojn, kiujn neniu vidis.
 
 Kaj ili parolis al mi pri siaj ĉagrenoj, kiujn
 
@@ -1717,9 +1691,7 @@ Kian malsanon vi havis?
 
 Eleonora
 
-Tiu malsano ne estas mortiga, sed por la gloro de Dio! ”Mi atendis bonon, sed venis mal-
-
-bono; mi atendis lumon, sed venis mallumo!”
+Tiu malsano ne estas mortiga, sed por la gloro de Dio! ”Mi atendis bonon, sed venis malbono; mi atendis lumon, sed venis mallumo!”
 
 … Kia estis via infanaĝo, Benjamin?
 
@@ -1866,9 +1838,7 @@ Elis
 
 Mi scias, sed mi ja estas ĵetata kiel lignosplito inter kontraŭaj ondoj.
 
-Sinjorino Heyst Precize ŝajnis al mi, ke mi aŭdas, fremdan voĉon, kiun mi rekonas! — Sed verŝajne mi era-
-
-ris!
+Sinjorino Heyst Precize ŝajnis al mi, ke mi aŭdas, fremdan voĉon, kiun mi rekonas! — Sed verŝajne mi eraris!
 
 (Montras al la surtuto.)
 
@@ -2218,13 +2188,9 @@ la konfesoj de patro … tiel: ”la akuzito konfesis kun larmoj” … Tiom da 
 
 larmoj. Kaj tiuj paperoj … kun siaj stampoj,
 
-kiuj memorigas pri falsaj monbiletoj aŭ malliberejaj seruroj; kaj la ŝnuroj kaj la ruĝaj sige-
+kiuj memorigas pri falsaj monbiletoj aŭ malliberejaj seruroj; kaj la ŝnuroj kaj la ruĝaj sigeloj … ili similas al la kvin vundoj de Jesuo …
 
-loj … ili similas al la kvin vundoj de Jesuo …
-
-kaj la frazoj, kiuj ne havas finon — al la eternaj suferoj … Estas laboro por la Sankta vend-
-
-redo … Hieraŭ lumis la suno, hieraŭ ni veturis kamparen, en la pensoj … Kristina … ima-
+kaj la frazoj, kiuj ne havas finon — al la eternaj suferoj … Estas laboro por la Sankta vendredo … Hieraŭ lumis la suno, hieraŭ ni veturis kamparen, en la pensoj … Kristina … ima-
 
 gu, se ni devos resti tie ĉi dum la somero!
 
@@ -2243,9 +2209,7 @@ tago, kaj oni vidas la longan, grizan straton
 
 serpenti kiel tranĉeo, neniun homon, neniun
 
-ĉevalon, neniun hundon … Sed el la kloakelfluejoj elvenas la ratoj, ĉar la katoj someru-
-
-mas … Kaj malantaŭ la reflektspeguloj sidas
+ĉevalon, neniun hundon … Sed el la kloakelfluejoj elvenas la ratoj, ĉar la katoj somerumas … Kaj malantaŭ la reflektspeguloj sidas
 
 kelkaj restantoj kaj observas la vestojn de siaj
 
@@ -2263,9 +2227,7 @@ konkerintoj de la urbo … kie ĵus ludis belaj,
 
 bonvestitaj infanoj dum karesaj, vigligaj vortoj de belaj patrinoj, tie nun svarmas aroj da
 
-ĉifonuloj, kiuj insultas kaj suferigas unu la alian … Mi memoras Johanotagon antaŭ du ja-
-
-roj!
+ĉifonuloj, kiuj insultas kaj suferigas unu la alian … Mi memoras Johanotagon antaŭ du jaroj!
 
 Kristina
 
@@ -2474,9 +2436,7 @@ Sinjorino Heyst Sed la meblojn li ne prenu. Kie ni loĝus, se li forprenus ĉiuj
 
 Elis
 
-La vulpoj havas kavernojn kaj la birdoj nestojn, ekzistas senhejmuloj, kiuj loĝas en la ar-
-
-baro.
+La vulpoj havas kavernojn kaj la birdoj nestojn, ekzistas senhejmuloj, kiuj loĝas en la arbaro.
 
 Sinjorino Heyst Tie la friponoj devus loĝi sed ne honestaj homoj.
 
@@ -2493,9 +2453,7 @@ Elis
 
 Ne, mi kredas, ke ekzistas neniu!
 
-Sinjorino Heyst Sed mi ĵus renkontis la urban notarion, kaj li diris, ke povus esti iu formala eraro, iu netaŭga atestanto, iu nepruvita aserto aŭ iu kon-
-
-traŭdira atesto. Certe vi ne legas zorge!
+Sinjorino Heyst Sed mi ĵus renkontis la urban notarion, kaj li diris, ke povus esti iu formala eraro, iu netaŭga atestanto, iu nepruvita aserto aŭ iu kontraŭdira atesto. Certe vi ne legas zorge!
 
 Elis
 
@@ -2570,9 +2528,7 @@ Li estas malhelpanto! Li malhelpas ĉion; li
 
 malhelpis la popolan altlernejon, malhelpis la
 
-armilekzercojn de la junuloj, li volis malebligi la senkulpajn biciklojn, la belajn somerko-
-
-loniojn por lernantoj … kaj li malhelpis min!
+armilekzercojn de la junuloj, li volis malebligi la senkulpajn biciklojn, la belajn somerkoloniojn por lernantoj … kaj li malhelpis min!
 
 Sinjorino Heyst Tion mi ne komprenas … kaj povas esti ega-le. ĉiukaze la guberniestro faris paroladon …
 
@@ -2619,9 +2575,7 @@ Ne blasfemu!
 
 Sinjorino Heyst (kun esprimo de anima grandeco)
 
-”ĉu ne prefere maljustulo hava tiun ĉi malfacilaĵon kaj malbonfaranto suferu en tia mi-
-
-zero.”
+”ĉu ne prefere maljustulo hava tiun ĉi malfacilaĵon kaj malbonfaranto suferu en tia mizero.”
 
 Eleonora
 
@@ -3014,9 +2968,7 @@ ping, ping! Nun estas la oka! Ping, ping, ping
 
 dekdua! … Nun estas sankta sabato! Baldaŭ la
 
-suno leviĝos, kaj tiam ni skribos sur la paskovoj! Mi skribos tiel: ”Jen postulis vin la mal-
-
-amiko por kribri vin kiel tritikon; sed mi preĝis por vi” …
+suno leviĝos, kaj tiam ni skribos sur la paskovoj! Mi skribos tiel: ”Jen postulis vin la malamiko por kribri vin kiel tritikon; sed mi preĝis por vi” …
 
 
 Benjamin
@@ -3031,9 +2983,7 @@ staris en la neĝo la tutan tagon kaj la tutan
 
 nokton kaj sentas froston en la mallumo!
 
-Kiom ili suferas! Certe la nokto estas plej malfacila, kiam estas mallume kaj ili timas la mal-
-
-lumon kaj ne povas forkuri … kaj staras kaj
+Kiom ili suferas! Certe la nokto estas plej malfacila, kiam estas mallume kaj ili timas la mallumon kaj ne povas forkuri … kaj staras kaj
 
 atendas la tagiĝon. ĉio, ĉio suferas, sed plej la
 
@@ -3128,9 +3078,7 @@ Eleonora
 
 (elrigardas malantaŭ la kurtenoj sen kaŝi sin)
 
-Estis nur du knaboj! Ho, ni senfidaj; ĉu vi kredas, ke Dio estis tiel kruela, kvankam mi ne-
-
-nion malbonan faris, nur agis senpense …
+Estis nur du knaboj! Ho, ni senfidaj; ĉu vi kredas, ke Dio estis tiel kruela, kvankam mi nenion malbonan faris, nur agis senpense …
 
 Tion mi meritis! Kial mi malfidis!
 
@@ -3140,9 +3088,7 @@ Sed morgaŭ venos li, kiu volas preni la meblojn.
 
 Eleonora
 
-Li venu! Kaj ni eliru! De ĉio … de ĉiuj malnovaj mebloj, kiujn patro kolektis por ni, kaj ki-
-
-ujn mi vidis, de kiam mi estis infaneto! Jes, oni
+Li venu! Kaj ni eliru! De ĉio … de ĉiuj malnovaj mebloj, kiujn patro kolektis por ni, kaj kiujn mi vidis, de kiam mi estis infaneto! Jes, oni
 
 ne devas posedi ion, kio ligas al la tero. Eksteren sur la ŝtonajn vojojn por iradi per vundaj
 
@@ -3205,9 +3151,7 @@ Jes, kion mi faru! . . .
 
 Eleonora
 
-Vi estas bona knabo, Benjamin, sed vi estu serioza! Memoru la branĉeton, kiu sidas malan-
-
-taŭ la spegulo!
+Vi estas bona knabo, Benjamin, sed vi estu serioza! Memoru la branĉeton, kiu sidas malantaŭ la spegulo!
 
 
 Benjamin
@@ -3226,9 +3170,7 @@ Hm!
 
 Eleonora
 
-Vi volis ridi la tutan tagon, sed tial vi ankaŭ ricevis punon! Kaj mi ŝatas vin, nur kiam vi es-
-
-tas serioza. Memoru tion!
+Vi volis ridi la tutan tagon, sed tial vi ankaŭ ricevis punon! Kaj mi ŝatas vin, nur kiam vi estas serioza. Memoru tion!
 
 Benjamin
 
@@ -3254,9 +3196,7 @@ interne sentas la odoron de degelanta neĝo …
 
 kaj morgaŭ la violoj elburĝoniĝos ĉe la sudflanko! La nuboj leviĝos, tion mi sentas, kiam
 
-mi spiras … ho, mi tiel bone scias, kiam la ĉielo ne estas kaŝita! … Iru flankentiri la kurte-
-
-nojn, Benjamin; mi volas, ke Dio vidu nin!
+mi spiras … ho, mi tiel bone scias, kiam la ĉielo ne estas kaŝita! … Iru flankentiri la kurtenojn, Benjamin; mi volas, ke Dio vidu nin!
 
 Benjamin
 
@@ -3457,9 +3397,7 @@ Eleonora
 
 ĉio! La tuta vivo estas terura! Sed ni tamen
 
-devas esti kontentaj! … Pensu pri Elis kaj Kristina; ili ŝatas unu la alian, kaj tamen ili mala-
-
-mas unu la alian, tiel ke la termometro malaltiĝas, kiam ili iras tra la ĉambro! ŝi estis en
+devas esti kontentaj! … Pensu pri Elis kaj Kristina; ili ŝatas unu la alian, kaj tamen ili malamas unu la alian, tiel ke la termometro malaltiĝas, kiam ili iras tra la ĉambro! ŝi estis en
 
 
 la koncerto hieraŭ, kaj hodiaŭ ili ne parolas
@@ -3490,9 +3428,7 @@ Eleonora
 
 Jes! ĉu ne estas, kvazaŭ la tuta malbono en ĝi
 
-estus penetrinta en lian animon kaj nun elbrilus tra lia vizaĝo kaj liaj rigardoj . . . Tion sen-
-
-tas Kristina, kaj por ke ŝi ne infektiĝu de lia
+estus penetrinta en lian animon kaj nun elbrilus tra lia vizaĝo kaj liaj rigardoj . . . Tion sentas Kristina, kaj por ke ŝi ne infektiĝu de lia
 
 malbono, ŝi faras al si kirason el glacio! Ho,
 
@@ -3640,9 +3576,7 @@ mian edzon senkulpa? Mi ja sciis, ke li estis
 
 pruvita kulpa per materiaj, evidentaj pruvoj,
 
-kaj ke li mem konfesis! … Kaj vi, Elis, ĉu vi havas vian prudenton, kiam vi ne vidas, ke Kris-
-
-tina amas vin? Kiam vi kredas, ke ŝi malamas
+kaj ke li mem konfesis! … Kaj vi, Elis, ĉu vi havas vian prudenton, kiam vi ne vidas, ke Kristina amas vin? Kiam vi kredas, ke ŝi malamas
 
 vin?
 
@@ -4134,9 +4068,7 @@ Lindkvist
 
 (elprenas alian sed bluan paperon kaj metas ĝin sur la ta-blan).
 
-Vidu, nun mi metas tiun ĉi paperon sur la tablon, kaj ĝi efektive estas blua … tamen an-
-
-koraŭ mankas stampoj!
+Vidu, nun mi metas tiun ĉi paperon sur la tablon, kaj ĝi efektive estas blua … tamen ankoraŭ mankas stampoj!
 
 Elis
 
@@ -4235,9 +4167,7 @@ Estu ĝentila al mi, ĉar mi estas sendefenda …
 
 nome vin subtenas la publika opinio sed min
 
-nur la justeco. Kion vi havas kontraŭ la guberniestro? Li ne ŝatas biciklojn kaj popolajn alt-
-
-lernejojn, tio apartenas al liaj malgrandaj
+nur la justeco. Kion vi havas kontraŭ la guberniestro? Li ne ŝatas biciklojn kaj popolajn altlernejojn, tio apartenas al liaj malgrandaj
 
 apartaĵoj. Ni ne bezonas precize respekti la
 
@@ -4248,9 +4178,7 @@ tenu nin al la ĉefaferoj, inter homo kaj homo!
 
 En la grandaj krizoj de la vivo ni devas akcepti
 
-unu la alian kun mankoj kaj malfortecoj, engluti kun haŭto kaj haroj! … Iru al la gubernie-
-
-stro!
+unu la alian kun mankoj kaj malfortecoj, engluti kun haŭto kaj haroj! … Iru al la guberniestro!
 
 Elis
 
@@ -4270,9 +4198,7 @@ Lindkvist
 
 (leviĝas kaj komencas iri tien kaj reen sur la planko kun siaj knarantaj botoj, gestante per la blua papero).
 
-Malfacila afero! Malfacila! … Nu, do mi komencu de alia flanko! … Venkema persono in-
-
-tencas akuzi vian patrinon. Tion vi povas malebligi!
+Malfacila afero! Malfacila! … Nu, do mi komencu de alia flanko! … Venkema persono intencas akuzi vian patrinon. Tion vi povas malebligi!
 
 Elis
 
@@ -4371,9 +4297,7 @@ la karnoruĝa karneolo; la giganto el la montoj,
 
 kiu ne manĝas infanojn, nur timigas ilin! Mi
 
-timigos vin, jes, tiel ke vi freneziĝos. La valoron de ĉiu meblopeco mi elpremos … mi ha-
-
-vas la liston tie ĉi en la poŝo, kaj se mankos iu
+timigos vin, jes, tiel ke vi freneziĝos. La valoron de ĉiu meblopeco mi elpremos … mi havas la liston tie ĉi en la poŝo, kaj se mankos iu
 
 sola peco, tiam vi iros en lokon, kie lumos nek
 
@@ -4473,9 +4397,7 @@ Lindkvist
 
 ĉu ni nun denove estas tie! … Aŭskultu! Per
 
-perado de via amiko Petro la guberniestro estas persvadita pledi por via patrino! Tial vi de-
-
-vas skribi leteron al Petro por danki lin! Promesu tion!
+perado de via amiko Petro la guberniestro estas persvadita pledi por via patrino! Tial vi devas skribi leteron al Petro por danki lin! Promesu tion!
 
 Elis
 
@@ -4637,9 +4559,7 @@ Kiel …
 
 Lindkvist
 
-Li fianĉiĝis al fraŭlino Alice, kaj la afero pretiĝis hieraŭ vespere en koncerto, kie via fian-
-
-ĉino aperis kiel peranto!
+Li fianĉiĝis al fraŭlino Alice, kaj la afero pretiĝis hieraŭ vespere en koncerto, kie via fianĉino aperis kiel peranto!
 
 Elis
 
@@ -4688,9 +4608,7 @@ min per afablaj vortoj. Kiam mi trairis la vestiblon, oni malfermis butikan vitr
 
 puŝis mian kubuton, kaj la vitro rompiĝis. La
 
-furioza butikisto kaptis min kaj postulis pagon, aŭ li vokos la policon. Imagu mian male-
-
-speron, kaj antaŭ mi nokto sur la strato! — La
+furioza butikisto kaptis min kaj postulis pagon, aŭ li vokos la policon. Imagu mian malesperon, kaj antaŭ mi nokto sur la strato! — La
 
 bonvola nekonato, kiu vidis la tumulton, intervenas, faras al si la penon voki la policon
 

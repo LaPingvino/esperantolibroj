@@ -841,9 +841,7 @@ Muneto kapoklinas kaj nenion respondas. Sodehagi rigardas lin malestime kaj daŭ
 
 ”ĉu vi ankoraŭ ne komprenas, kion mi diras, Muneto? Aŭskultu, estus prave, se alia homo estus kortuŝita pro la kompato kaj grandanimeco de la generalo, sed viaokaze tute ne. Kiu estas la sola celato de nia venĝo?
 
-Kiu ofendis vin mem kiel kaptiton? Pro kiu mi devas tur-menti tiujn naivajn infanojn tiel terure? ĉu vi jam forgesis, ke mi, kiu devus esti sekvinta mian karulon, kontraŭ-
-
-vole ankoraŭ postvivas kaj venas tien ĉi travivante ne-esprimeblajn malfacilaĵojn, nur por apogi min sur viaj vortoj je la lasta disiĝo? Vi ankaŭ elportis hontindan kaptiĝon kaj venis tiel malproksimen nur por plenumi la promesitan gravan agon, ĉu ne? Ke Joŝiije estas bonko-ra kaj kompatema, estas jam de longe konata fakto, vi tion sciis antaŭ ol vi fariĝis kaptito. Vi nun estimas la malamikon pli ol viajn parencojn. Se ne estas senpru-dente al mi diri, vi kvazaŭ surportas ĉapelon kaj ŝuojn reciproke interŝsanĝitajn.”
+Kiu ofendis vin mem kiel kaptiton? Pro kiu mi devas tur-menti tiujn naivajn infanojn tiel terure? ĉu vi jam forgesis, ke mi, kiu devus esti sekvinta mian karulon, kontraŭvole ankoraŭ postvivas kaj venas tien ĉi travivante ne-esprimeblajn malfacilaĵojn, nur por apogi min sur viaj vortoj je la lasta disiĝo? Vi ankaŭ elportis hontindan kaptiĝon kaj venis tiel malproksimen nur por plenumi la promesitan gravan agon, ĉu ne? Ke Joŝiije estas bonko-ra kaj kompatema, estas jam de longe konata fakto, vi tion sciis antaŭ ol vi fariĝis kaptito. Vi nun estimas la malamikon pli ol viajn parencojn. Se ne estas senpru-dente al mi diri, vi kvazaŭ surportas ĉapelon kaj ŝuojn reciproke interŝsanĝitajn.”
 
 Muneto ankoraŭ firme fermas la buŝon kaj senmove staras. Sodehagi ankaŭ silentas, ne kuraĝante diri ion plian. Kijodo, kiu rigardas jen la patrinon, jen la onklon, aŭskultante la nekompreneblajn parolojn de la patrino dum frosttremiga ventado, sin turnas al la onklo kaj diras:
 
@@ -1018,9 +1016,7 @@ Iam, antaŭ multaj jaroj, estis vojaĝanto, kaj li ekvojaĝis. Estis magia voja�
 
 Li laŭiris iom malluman vojeton dum certa tempo, renkontante nenion, ĝis fine li venis al bela infano. Do li diris al la infano: ”Kion vi faras ĉi tie?” Kaj la infano diris: ”Mi ĉiam ludas. Venu ludi kun mi!”
 
-Do, li ludis kun tiu infano la tutan tagon kaj ili estis tre gajaj. La ĉielo estis tiel blua, la suno tiel hela, la akvo tiel brileta, la folioj tiel verdaj, la floroj tiel belaj, kaj ili aŭdis tiajn kantbirdojn kaj vidis tiom da papilioj, ke ĉio estis bela. Tiel estis dum serena vetero. Kiam pluvis, ili amis observi la falantajn gutojn, kaj flari la freŝajn odo-rojn. Kiam blovis, estis rave aŭskulti la venton, kaj imagi kion ĝi diras, kiam ĝi venas kuregante el sia domo — kie estas tiu, ili scivolis! — fajfante kaj ululante, pelante la nubojn antaŭ si, fleksante la arbojn, rulsonante en la kamentuboj, skuante la domon kaj igante la maron mu-
-
-ĝi en furiozo. Sed kiam neĝis, jen plej bone el ĉio; ĉar pli
+Do, li ludis kun tiu infano la tutan tagon kaj ili estis tre gajaj. La ĉielo estis tiel blua, la suno tiel hela, la akvo tiel brileta, la folioj tiel verdaj, la floroj tiel belaj, kaj ili aŭdis tiajn kantbirdojn kaj vidis tiom da papilioj, ke ĉio estis bela. Tiel estis dum serena vetero. Kiam pluvis, ili amis observi la falantajn gutojn, kaj flari la freŝajn odo-rojn. Kiam blovis, estis rave aŭskulti la venton, kaj imagi kion ĝi diras, kiam ĝi venas kuregante el sia domo — kie estas tiu, ili scivolis! — fajfante kaj ululante, pelante la nubojn antaŭ si, fleksante la arbojn, rulsonante en la kamentuboj, skuante la domon kaj igante la maron muĝi en furiozo. Sed kiam neĝis, jen plej bone el ĉio; ĉar pli
 
 
 ol ion alian ili amis suprenrigardi al la blankaj neĝeroj, falantaj rapide kaj dense, kiel lanugo el la brustoj de milionoj da blankaj birdoj; kaj vidi kiel glata kaj profunda estas la blovaĵo; kaj aŭskulti la silentiĝon ĉe la voje-toj kaj ŝoseoj.

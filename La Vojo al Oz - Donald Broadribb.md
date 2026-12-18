@@ -5709,9 +5709,7 @@ renkontintaj nin?”
 
 monotona voĉo, ĉar ĉiuj sonoj en liaj vortoj estis
 
-samnivelaj—“Prin-ci-no Oz-ma vi-dis vi-n en si-a magi-a bil-do, kaj sci-is ke vi ve-nas ĉi ti-e-n; do ŝi sen-
-
-dis Vil-ĉin-jo-n kaj mi-n por bon-ve-ni-gi vi-n, ĉar ŝi
+samnivelaj—“Prin-ci-no Oz-ma vi-dis vi-n en si-a magi-a bil-do, kaj sci-is ke vi ve-nas ĉi ti-e-n; do ŝi sendis Vil-ĉin-jo-n kaj mi-n por bon-ve-ni-gi vi-n, ĉar ŝi
 
 ne po-vis mem ve-ni; do—fiz-i-dig-le kum-so-lut-e hiber-gob-le in-tu-zib-ik—”
 

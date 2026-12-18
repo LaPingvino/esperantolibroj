@@ -180,9 +180,7 @@ Ankaŭ en la urbo la popolamason baldaŭ ekkaptis la nomo de la ”nigra galero�
 
 Kiu alia en tia ventega nokto, kia la pasinta, povus esti farinta tian faron, ol la ”nigra galero”?
 
-Sur la placoj, en la stratetoj, en la metiejoj, en la preĝejoj, en la magistrata domo kaj en la citadelo estis aŭ-
-
-data la vorto. Sur la militaj kaj komercaj ŝipoj, kiuj estis ankrigitaj al la kajo tute proksime apud la domoj kaj muroj de la urbo, ĝi rondiris. ĉie oni vidis konfuzon aŭ kaŝitan ĝojegon sur la vizaĝoj.
+Sur la placoj, en la stratetoj, en la metiejoj, en la preĝejoj, en la magistrata domo kaj en la citadelo estis aŭdata la vorto. Sur la militaj kaj komercaj ŝipoj, kiuj estis ankrigitaj al la kajo tute proksime apud la domoj kaj muroj de la urbo, ĝi rondiris. ĉie oni vidis konfuzon aŭ kaŝitan ĝojegon sur la vizaĝoj.
 
 ”La nigra galero, la nigra galero!”
 
@@ -364,10 +362,7 @@ Kion povos fari la bedaŭrinda sola Myga en la sovaĝa mondo, se Jan estis morti
 
 La nokto pli kaj pli proksimiĝis; sed Myga timis kuŝiĝi.
 
-ĉar ŝi ne povis dormi pro zorgo kaj korpremo, kial kuŝiĝi? Iom post iom la ĉambreto malvarmiĝis, sed la orfino ne ŝajnis senti ĝin, ŝi ne metis novajn karbojn en la kam-32
-
-
-eneton. ŝi formetis la ŝpinilon, kaj kovris la vizaĝon per la manoj, klinante la kapon al la brusto. Tiel ŝi sidis kel-kan tempon, ĝis tamen ŝi eklevis sin por kuŝiĝi.
+ĉar ŝi ne povis dormi pro zorgo kaj korpremo, kial kuŝiĝi? Iom post iom la ĉambreto malvarmiĝis, sed la orfino ne ŝajnis senti ĝin, ŝi ne metis novajn karbojn en la kameneton. ŝi formetis la ŝpinilon, kaj kovris la vizaĝon per la manoj, klinante la kapon al la brusto. Tiel ŝi sidis kel-kan tempon, ĝis tamen ŝi eklevis sin por kuŝiĝi.
 
 Ankoraŭ foje ŝi kliniĝis al la rigliloj de la pordo, por vidi, ĉu ili estis ekzakte alŝovitaj, kiam subite ŝi aŭskultis — senspire aŭskultis.
 
@@ -411,10 +406,7 @@ Ne, ne diru tion al mi, ja estas vana malsaĝo; preferu raporti pri la danĝero,
 Nun aŭskultu, Myga. Mi estis apud la kajo fininta miajn aferojn kaj sciiĝis, ke kvar galeroj de Spinola hodiaŭ matene iris maren por kapti la nigran galeron, plue bedaŭrinde mi eksciis, ke patro Michael mortis, ekzakte stu-dis la lastan ĝenovan ŝipon, Andrea Doria, kiu estas tie
 
 
-ĉi ankrigita, pro la konstruadmaniero, kaj dum tio venis la vespero. Tage jam ofte kaŝe mi rigardis al via fenestro, karulino, sed ne trovis unu minuton por ŝteliri al vi, ĉar kelkaj homoj observis min. Mi do intencis atendi la mallumon — mi ja havas la domŝlosilon — kaj malrapide vagis tra la stratetoj, ĝis antaŭ lumigita trinkeja pordo mi decidis atendi la nokton sidante kaj krome atenti la kon-duton de la popolo kaj de la fremduloj — pro mia afero, komprenu! — Bone, mi eniris la tavernon, demandis bo-telon da vino kaj eksidis ĉe tablo, apogante la kubutojn, kvazaŭ la tuta mondo estus mia kaj mi ne estus en danĝero kaj zorgo pri la bedaŭrinda Myga, kies patro mortis dum mia foresto. ĉirkaŭ mi estis bruego kiel dum la Babilona turkonstruo. Germanoj, burgundoj, hispanoj, italoj, nederlandoj parolaĉis kaj malbenis kaj kriis, ĉiu estaĵo en sia lingvo, kaj drinkis ĉiuj sammaniere. ĉiu tablo kaj angulo estis okupitaj, kaj nur apud mi du ŝegoj estis neuzataj. Jen venis du arogantuloj, mi ilnas bonege, unu estas la estro de Andrea Doria, la alia estas lia leŭtenanto. Ili paŝis super la tablojn kaj benkojn kaj eksidis apud mi. Mi ankaŭ volonte lasis al ili sidlokon, ĉar ekkoni ilin estas tre valore por mi, kaj ĉiun vorton parolatan de ili mi zorge pesis. Sed mi agis kvazaŭ neniam mi estus vidinta ilin, metis kvazaŭ dormeme la kapon sur la du brakojn kaj atentis nenion en la mondo, sed la orelojn mi malfermegis. Nun la du italaĉoj men-36
-
-
-dis vinon, kaj la plej juna, la leŭtenanto, ĉirkaŭprenis la koksojn de la servistino. Sed la alia tute mizere kaj me-lankolie rigardadis, kvazaŭ lia petroselo estus hajldetru-ita; — mi preskaŭ priridis lin; sed pro la ĵuro de la geŭzoj; ne estis okazo por ridi! Nun vortoj estis interŝan-
+ĉi ankrigita, pro la konstruadmaniero, kaj dum tio venis la vespero. Tage jam ofte kaŝe mi rigardis al via fenestro, karulino, sed ne trovis unu minuton por ŝteliri al vi, ĉar kelkaj homoj observis min. Mi do intencis atendi la mallumon — mi ja havas la domŝlosilon — kaj malrapide vagis tra la stratetoj, ĝis antaŭ lumigita trinkeja pordo mi decidis atendi la nokton sidante kaj krome atenti la kon-duton de la popolo kaj de la fremduloj — pro mia afero, komprenu! — Bone, mi eniris la tavernon, demandis bo-telon da vino kaj eksidis ĉe tablo, apogante la kubutojn, kvazaŭ la tuta mondo estus mia kaj mi ne estus en danĝero kaj zorgo pri la bedaŭrinda Myga, kies patro mortis dum mia foresto. ĉirkaŭ mi estis bruego kiel dum la Babilona turkonstruo. Germanoj, burgundoj, hispanoj, italoj, nederlandoj parolaĉis kaj malbenis kaj kriis, ĉiu estaĵo en sia lingvo, kaj drinkis ĉiuj sammaniere. ĉiu tablo kaj angulo estis okupitaj, kaj nur apud mi du ŝegoj estis neuzataj. Jen venis du arogantuloj, mi ilnas bonege, unu estas la estro de Andrea Doria, la alia estas lia leŭtenanto. Ili paŝis super la tablojn kaj benkojn kaj eksidis apud mi. Mi ankaŭ volonte lasis al ili sidlokon, ĉar ekkoni ilin estas tre valore por mi, kaj ĉiun vorton parolatan de ili mi zorge pesis. Sed mi agis kvazaŭ neniam mi estus vidinta ilin, metis kvazaŭ dormeme la kapon sur la du brakojn kaj atentis nenion en la mondo, sed la orelojn mi malfermegis. Nun la du italaĉoj mendis vinon, kaj la plej juna, la leŭtenanto, ĉirkaŭprenis la koksojn de la servistino. Sed la alia tute mizere kaj me-lankolie rigardadis, kvazaŭ lia petroselo estus hajldetru-ita; — mi preskaŭ priridis lin; sed pro la ĵuro de la geŭzoj; ne estis okazo por ridi! Nun vortoj estis interŝan-
 
 ĝataj, kaj komence oni nature nur parolis pri nia fiera verko, pri la afero de la antaŭpasinta nokto, pri la ĉieli-ro de Immacolata Concezione. Pri tio mi kore ĝojegis, sed subite ĉiuj pulsoj ekstaris, ĉar nomo estas nomata, kiun mi konas. Pri vi, Myga van Bergen, ili parolis!”
 
@@ -734,10 +726,7 @@ Akraj okuloj gardas sur ĉiuj tiuj muroj kaj remparoj, kaj voko kaj revoko nek t
 
 Sed proksima kaj vigla estas ankaŭ la malamiko. ĉi-umomente li povas aperi. Kiu konas la horon, je kiu li venos?
 
-ĉirkaŭ la bordoj de Zeeland frapadas la ondoj de la Nordmaro. Loĝas sur Tholen, sur Schouwen, sur norda kaj suda Beveland, sur Walcheren la sovaĝa fera raso, kiu, unua, ĵuris plivolonte fariĝi turka ol papa, kiu la arĝentan duonlunon portas sur la ĉapelo kaj la neesting-eblan ĝismortan malamon kontraŭ la hispanoj en la koro. Kiajn infanojn naskas la patrinoj sur tiuj sablomontetoj ĉirkaŭlavataj de la maro! Defendu nur, turoj de Kastilujo, bone nur gardu antaŭ la bastiono de Flandrujo, Leono de Leon; — ”plivolonte pereigita ol perdita estu la tero” — tio estis zeelandaj ŝipanoj, kiuj de la ven-62
-
-
-kitaj hispanoj apud Veere, apud Leyden ŝiris la korojn el la brustoj, mordis kaj ĵetis ilin antaŭ la hundojn:
+ĉirkaŭ la bordoj de Zeeland frapadas la ondoj de la Nordmaro. Loĝas sur Tholen, sur Schouwen, sur norda kaj suda Beveland, sur Walcheren la sovaĝa fera raso, kiu, unua, ĵuris plivolonte fariĝi turka ol papa, kiu la arĝentan duonlunon portas sur la ĉapelo kaj la neesting-eblan ĝismortan malamon kontraŭ la hispanoj en la koro. Kiajn infanojn naskas la patrinoj sur tiuj sablomontetoj ĉirkaŭlavataj de la maro! Defendu nur, turoj de Kastilujo, bone nur gardu antaŭ la bastiono de Flandrujo, Leono de Leon; — ”plivolonte pereigita ol perdita estu la tero” — tio estis zeelandaj ŝipanoj, kiuj de la venkitaj hispanoj apud Veere, apud Leyden ŝiris la korojn el la brustoj, mordis kaj ĵetis ilin antaŭ la hundojn:
 
 ”Manĝu, sed ili estas maldolĉaj.”
 

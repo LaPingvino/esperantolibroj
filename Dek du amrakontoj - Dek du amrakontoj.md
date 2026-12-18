@@ -1488,9 +1488,7 @@ Kun granda senpacienco mi ĝisatendis la finon de mia libertempo kaj per la post
 
 La sekvan tagon vespere mi jam rapidis al Danute. ŝi loĝis ĉe la stacia strato, en granda domo kun fumiĝintaj muroj, milittempe abunde trafitaj de kuglegaj splitoj.
 
-Suprenirante sur malnova ŝtuparo de unu ĝis la alia etaĝo, en la krepusko, tre malfacile mi trovis la dekduan loĝejon. Ekscitita kaj kun pensoj pri tio, ke baldaŭ mi ekvidos tiun knabinon, kiu eble funde ŝanĝos mian tutan vivon, mi premis la sonorilbutonon. Tuj aŭdiĝis pa-
-
-ŝoj kaj en la pordo aperis virino, vestita en nokta vestaĵo.
+Suprenirante sur malnova ŝtuparo de unu ĝis la alia etaĝo, en la krepusko, tre malfacile mi trovis la dekduan loĝejon. Ekscitita kaj kun pensoj pri tio, ke baldaŭ mi ekvidos tiun knabinon, kiu eble funde ŝanĝos mian tutan vivon, mi premis la sonorilbutonon. Tuj aŭdiĝis paŝoj kaj en la pordo aperis virino, vestita en nokta vestaĵo.
 
 Vere ŝi venis rekte el la lito.
 
@@ -1630,9 +1628,7 @@ ordigi inter la bretoj kaj en la stokejo. Alian helpon li ne kutimis ricevi de m
 
 Pli helpema estis onklino Dana. Hejme ŝi prizorgis la kokinojn, la verdaĵĝardenon ĉe la domo kaj relative grandan kampon pli longe for. ŝia plej granda intereso estis tamen la floroj, al kiuj ŝi dediĉis almenaŭ du horojn da atento ĉiun tagon. Laŭlonge de unu el la dommuroj ŝi havis siajn rozojn, dekon da ili, ĉiu de malsama speco, tiel ke ĉiam dum la somero minimume unu el ili estis floranta. Sur la balkono, sub ĝi kaj en ĉiuj fenestroj estis potoj kun plej diversaj florspecoj kaj pri ĉiu el ili ŝi havis historieton.
 
-Mi diris, ke onklino Dana estis pli helpema. Unu- aŭ dufoje semajne ŝi kaj Popo listigis, kion oni devos alaĉeti por la butiko. La tagon poste ŝi prenis aŭtobuson al la centra koopera stokejo en la urbo kaj mendis laŭ la listo. Ne malofte ŝi aldone prenis varojn, kiujn ŝi hazarde trovis tie: glasojn kaj telerojn, manĝilaron, somerseĝojn, vintre neĝoŝovelilojn, varmajn vestaĵojn. ŝi ĉiam bone trafis kaj la varoj post nur kelkaj tagoj troviĝis en la vilaĝaj domoj. Tiun saman laboron Popo povus esti aran-
-
-ĝinta per simpla telefonmendo, sed en tiu kazo mankus en la butiko la kromaj kompletigoj, kiujn onklino Dana aranĝis; tial ŝi daŭrigis siajn ĉiusemajnajn vizitojn al la urbo.
+Mi diris, ke onklino Dana estis pli helpema. Unu- aŭ dufoje semajne ŝi kaj Popo listigis, kion oni devos alaĉeti por la butiko. La tagon poste ŝi prenis aŭtobuson al la centra koopera stokejo en la urbo kaj mendis laŭ la listo. Ne malofte ŝi aldone prenis varojn, kiujn ŝi hazarde trovis tie: glasojn kaj telerojn, manĝilaron, somerseĝojn, vintre neĝoŝovelilojn, varmajn vestaĵojn. ŝi ĉiam bone trafis kaj la varoj post nur kelkaj tagoj troviĝis en la vilaĝaj domoj. Tiun saman laboron Popo povus esti aranĝinta per simpla telefonmendo, sed en tiu kazo mankus en la butiko la kromaj kompletigoj, kiujn onklino Dana aranĝis; tial ŝi daŭrigis siajn ĉiusemajnajn vizitojn al la urbo.
 
 Ankaŭ mia helpo al ŝi estis pli teoria ol praktika. Mi ja helpetis pluki pizojn por la manĝoj, purigi laktukon aŭ
 

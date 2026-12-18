@@ -23,9 +23,7 @@ La tasko de la esperantistoj estas duflanka: je unu flanko socia, je la alia pur
 
 al la neesperantista publiko — en la propagando por pligra-vigi la rolon de la lingvo kiel socian faktoron. Kaj ĝi estas direktita internen — al la lingvo mem, kies kontentigan funkcion kiel teknikan kaj literaturan komunikilon devas prizor-gi ĝiaj uzantoj. El la projekto ”Lingvo internacia” ellaboriĝas la lingvo esperanto per kolektiva kreado de esperantistaj
 
-amasoj. La evoluo de la naciaj lingvoj okazas pli malpli hazar-de sen alia gvido ol la kutimo kaj la tradicioj, dum la bazo de la evoluo en la universala lingvo estas farita tiel simpla, ke eĉ por la granda nelingvistika publiko estas sufiĉe facila afero sekvi rekte la vojon de logiko, racio, lingva ekonomio kaj laŭreguleco. Necesas nur montri la danĝeran influon de la ne-
-
-raciaj, anarkie kreiĝintaj malnovaj lingvoj. Utilas sisteme akcenti la preferindon de la raciigita esperanta sistemo antaŭ la arbitra sistemo de la malnovaj idiomoj. Tiel kaj nur per tia klerigado al la uzantoj de la planlingvo oni zorge atentas la lingvan flankon de la tasko kaj konservas la tute konscian kaj malblindan evoluon de tiu lingvo.
+amasoj. La evoluo de la naciaj lingvoj okazas pli malpli hazar-de sen alia gvido ol la kutimo kaj la tradicioj, dum la bazo de la evoluo en la universala lingvo estas farita tiel simpla, ke eĉ por la granda nelingvistika publiko estas sufiĉe facila afero sekvi rekte la vojon de logiko, racio, lingva ekonomio kaj laŭreguleco. Necesas nur montri la danĝeran influon de la neraciaj, anarkie kreiĝintaj malnovaj lingvoj. Utilas sisteme akcenti la preferindon de la raciigita esperanta sistemo antaŭ la arbitra sistemo de la malnovaj idiomoj. Tiel kaj nur per tia klerigado al la uzantoj de la planlingvo oni zorge atentas la lingvan flankon de la tasko kaj konservas la tute konscian kaj malblindan evoluon de tiu lingvo.
 
 Konforme al tio ĉi mi en la jena verketo provis fari gvidilon pri esperantigo de fremdvortoj laŭ la 15-a regulo, sinop-tike pritraktante la diversajn konsiderojn, kiujn oni devas fari en la aplikado de tiu regulo.
 
@@ -52,10 +50,7 @@ de unu radiko estas pli bone uzi senŝanĝe nur la vorton
 
 fundamentan kaj la ceterajn formi el tiu ĉi laŭ la reguloj de la lingvo Esperanto.
 
-Partoprenas en la granda ĝenerala evoluo de la homa kulturo ankaŭ la evoluo de la lingvo. Tiu homo, kiu antaŭ jarmiloj vivis en la sovaĝa praarbaro, esprimis sin per simpla lingvo konforma al la simpla vivmaniero de la tiama tempo. Kaj hodiaŭ, kiam ni kuras en stratoj inter altegaj ŝtonloĝejoj, flugas super lando kaj maro kaj interparolas telefone de kontinento al kontinento, ni esprimas la melodiojn de nia plilongiĝanta pensoskalo per lingvo konforma al la kulturo de la nuna tempo. Per la ĉiutaga funkcio en parolo kaj skribo la lingvo ricevas iajn esprimojn, iajn frazojn, kiuj frapas la orelojn per sia bonsoneco kaj elokvento aŭ aliel plaĉas kaj oni akceptas ilin por la ĝenerala lingvo. Tiel okazas, ke lingvo ekposedas stilon, spiriton, tiel okazis, ke ekz. la franca lingvo, kiu tra jarcentoj kolektis abundon da eŭfemismoj, fariĝis la lingvo de ĝentilo kaj afablo. Samtempe la evoluo de la scienco kaj tekniko daŭre devigas krei novajn vortojn el elementoj indigenaj aŭ frem-5
-
-
-daj — kaj esprimoj ŝanĝiĝas en formo aŭ signifo. La evoluon de la frazoj, parolturnoj, de la stilo kaj per tio parte de la ”spirito” de la lingvo, oni eble povas nomi la evoluo per la sin-takso, dum la naskiĝo de vortoj (fakaj, ĵargonaj k.a.) aŭ ŝanĝiĝo de vortoj en formo (ekz. mallongiĝo, simpliĝo) aŭ en signifo (kreiĝo de eŭfemismoj, metaforoj, katakresoj k.t.p.) apartenas al la evoluo per la vortaro. Tiun ĉi lastan tuŝas la demando pri fremdvortoj, kiun ni ĉi tie devas priparoli.
+Partoprenas en la granda ĝenerala evoluo de la homa kulturo ankaŭ la evoluo de la lingvo. Tiu homo, kiu antaŭ jarmiloj vivis en la sovaĝa praarbaro, esprimis sin per simpla lingvo konforma al la simpla vivmaniero de la tiama tempo. Kaj hodiaŭ, kiam ni kuras en stratoj inter altegaj ŝtonloĝejoj, flugas super lando kaj maro kaj interparolas telefone de kontinento al kontinento, ni esprimas la melodiojn de nia plilongiĝanta pensoskalo per lingvo konforma al la kulturo de la nuna tempo. Per la ĉiutaga funkcio en parolo kaj skribo la lingvo ricevas iajn esprimojn, iajn frazojn, kiuj frapas la orelojn per sia bonsoneco kaj elokvento aŭ aliel plaĉas kaj oni akceptas ilin por la ĝenerala lingvo. Tiel okazas, ke lingvo ekposedas stilon, spiriton, tiel okazis, ke ekz. la franca lingvo, kiu tra jarcentoj kolektis abundon da eŭfemismoj, fariĝis la lingvo de ĝentilo kaj afablo. Samtempe la evoluo de la scienco kaj tekniko daŭre devigas krei novajn vortojn el elementoj indigenaj aŭ fremdaj — kaj esprimoj ŝanĝiĝas en formo aŭ signifo. La evoluon de la frazoj, parolturnoj, de la stilo kaj per tio parte de la ”spirito” de la lingvo, oni eble povas nomi la evoluo per la sin-takso, dum la naskiĝo de vortoj (fakaj, ĵargonaj k.a.) aŭ ŝanĝiĝo de vortoj en formo (ekz. mallongiĝo, simpliĝo) aŭ en signifo (kreiĝo de eŭfemismoj, metaforoj, katakresoj k.t.p.) apartenas al la evoluo per la vortaro. Tiun ĉi lastan tuŝas la demando pri fremdvortoj, kiun ni ĉi tie devas priparoli.
 
 
 LA NATURO KAJ LA FONTOJ
@@ -255,10 +250,7 @@ ESPERANTIGO DE FONTVORTO
 
 Dum el mortintaj lingvoj oni plej ofte devenigas laŭ origina grafia formo pro ties pli granda internacieco, oni el vivantaj lingvoj tre ofte preferas devenigi laŭ la prononca formo, ĉar la vortoj devenigotaj, kiuj en multaj okazoj apartenas al praktikaj aŭ metiaj fakoj, ordinare estas pli ofte prononcataj ol skribataj. Tiel ekz. en la moderna tempo la anglaj radiotermi-noj broadcast, speaker k.t.p. eniris en multajn naciajn lingvojn kun la proksimuma prononco originlingva. Tiajn vortojn oni preferas esperantigi laŭ prononca formo: brodkasti, futbalo, laŭnteniso, intervjuo, ŝoseo, vodvilo, kamariljo (Verax), baseno, edelvejso k.t.p.
 
-Parolante pri devenigo laŭ prononca formo oni devas konscii pri la relativeco de tiu esprimo. Futbalo ne estas plene laŭprononca — oni tre ofte ankaŭ iomgrade atentas la grafion. Oni ne rigore transskribas futbolo, edelvajso k.t.p. Estas neeble doni ekzaktajn regulojn pri transskribado en esperan-17
-
-
-to, en kio regas ia lingva instinkto. Konsiderante ankaŭ la grafion oni faris (laŭ PV) apaĉo (fr. apache) kaj ne apaŝo, kontraŭe ataŝeo (fr. attache) plene laŭ prononco kaj ne la analogan ataĉeo.
+Parolante pri devenigo laŭ prononca formo oni devas konscii pri la relativeco de tiu esprimo. Futbalo ne estas plene laŭprononca — oni tre ofte ankaŭ iomgrade atentas la grafion. Oni ne rigore transskribas futbolo, edelvajso k.t.p. Estas neeble doni ekzaktajn regulojn pri transskribado en esperanto, en kio regas ia lingva instinkto. Konsiderante ankaŭ la grafion oni faris (laŭ PV) apaĉo (fr. apache) kaj ne apaŝo, kontraŭe ataŝeo (fr. attache) plene laŭ prononco kaj ne la analogan ataĉeo.
 
 
 POSTULOJ POR LINGVA BONECO
@@ -570,10 +562,7 @@ redaktejo, administrejo.
 
 [8] En aliaj vortoj -cio estas forigebla. Verax ekz. diras koaguli kaj ne koagulacii — li eĉ proponas koagli. Koagulacii pekus kontraŭ la principo de vorta ekonomio kaj de bonsoneco. Aliflanke koagli estas bonsona kaj konciza, sed tamen dube bona, ĉar la formo koaguli estas pli konforma al la principo de internacieco.
 
-[9] Same estas uzata anstataŭ la malbonsona kaj malkonciza opozicii (oficiala) la neoficiala vorto oponi, sed oni ne uzas konsekvence la formon opono (kontraŭ la principo de laŭre-33
-
-
-guleco), ĉar opozicio estas pli senpere internacie komprena-ta.
+[9] Same estas uzata anstataŭ la malbonsona kaj malkonciza opozicii (oficiala) la neoficiala vorto oponi, sed oni ne uzas konsekvence la formon opono (kontraŭ la principo de laŭreguleco), ĉar opozicio estas pli senpere internacie komprena-ta.
 
 [10] Oni diras diskuti, sed jen oni uzas konsekvencan formon diskuto kaj ne la malpli bonsonan kaj koncizan, sed pli internacian formon diskucio.
 
@@ -694,9 +683,7 @@ Vortoj kun finaĵo -enc’ aŭ -ent’.
 
 En la oficiala radikaro ni trovas kelkajn neanalogajn formojn kun tiuj finaĵoj: konsekvenco, potenco, sed elokventa, evi-denta, kompetenta, impertinenta, indiferenta, inteligenta k.t.p.
 
-Laŭ la oficiala difino de tiuj vortoj ili ĉiuj reprezentas kvali-ton t.e. ili posedas adjektivan naturon. Laŭ la principo de laŭreguleco estus konvene estonte eviti devenigon en esperan-
-
-ton de substantive devenigitaj adjektivradikaj fontvortoj kiel konsekvenca k.t.p. (Tamen ekscelenco, eminenco, ĉar ili estas substantivradikaj kiel titoloj).
+Laŭ la oficiala difino de tiuj vortoj ili ĉiuj reprezentas kvali-ton t.e. ili posedas adjektivan naturon. Laŭ la principo de laŭreguleco estus konvene estonte eviti devenigon en esperanton de substantive devenigitaj adjektivradikaj fontvortoj kiel konsekvenca k.t.p. (Tamen ekscelenco, eminenco, ĉar ili estas substantivradikaj kiel titoloj).
 
 [11] Vortoj kiel kondolenci (vidu pĝ. 13), riverenci, diferenci, dekadenco estas devenigitaj de substantivaj formoj de verb-radikaj vortoj. Kiel fundamentajn formojn estus pli logike elekti la mallongajn kondoli, riveri (franca révérer), diferi (franca différer), dekadi (hispana decaer). La oficialaj formoj tamen hodiaŭ estas absolute preferindaj pro sia internacieco, (kaj riverenci eble ankaŭ pro ekzisto de rivero en signifo de fluanta akvaro).
 
@@ -887,10 +874,7 @@ bestoj ekzistas granda fonto, el kiu oni povas ĉerpi, kiam oni havas la taskon 
 
 ĝuste pro ĝia poezio ĉiu infaneto en la respektivaj landoj. Sed en esperanto oni ne sukcesis trovi ekvivalenton por ĝi. Mi kredas, ke jen kreado de tiaj nomoj estas tasko inda por niaj verkistoj kaj poetoj — ili uzu sian fantazion kaj kreu nomojn, kiuj en konciza, klara, bela formo instigu la povon imagi per tio donante precizan bildon pri tiu besto aŭ tiu planto, por kiu oni deziras en la menson voki kaj memore reteni ideon.
 
-En la nomo neĝborulo (”tiu, kiu boras tra neĝo”) la aŭtoro tra-fis belan ideon kaj oni facile memoras la nomon, ĉar ĝi memorigas pri nacilingvaj nomoj. Galanto estas ĝenerale uzata en esperanto por tiu floro, ĝi bone taŭgas, ĉar ĝi estas mal-44
-
-
-longa kaj klara, kaj ĉar la nefakulo uzante ĝin ne bezonas diferencigi inter la diversaj ĝardene uzataj specoj de la gento galanthus. Sed la enkonduko de tiu radiko fakte estis evitebla kun profito, ĉar la ĝenerala publiko ne konas la nomon galanthus. Kaj same, ĉu ne milpiedulo (myriopoda) estus pli facile komprenata ol miriapodo. Oni jam uzas similajn nomojn por
+En la nomo neĝborulo (”tiu, kiu boras tra neĝo”) la aŭtoro tra-fis belan ideon kaj oni facile memoras la nomon, ĉar ĝi memorigas pri nacilingvaj nomoj. Galanto estas ĝenerale uzata en esperanto por tiu floro, ĝi bone taŭgas, ĉar ĝi estas mallonga kaj klara, kaj ĉar la nefakulo uzante ĝin ne bezonas diferencigi inter la diversaj ĝardene uzataj specoj de la gento galanthus. Sed la enkonduko de tiu radiko fakte estis evitebla kun profito, ĉar la ĝenerala publiko ne konas la nomon galanthus. Kaj same, ĉu ne milpiedulo (myriopoda) estus pli facile komprenata ol miriapodo. Oni jam uzas similajn nomojn por
 
 kelkaj zoologiaj grupoj; ekz. krustuloj (klaso crustacea), pikbe-kuloj (familio sylviadĝ), roduloj (ordo rodentia). — Majskarabo (melolontha-specoj) memorigas pri angla maybug, germana
 
@@ -999,9 +983,7 @@ vorto: ”senfina dormo” estas eŭfemismo anstataŭ
 
 Gramatika naturo Oni distingas inter vortoj apartenantaj
 
-al tri ĉefaj grupoj de vortradikoj gramatike devenigeblaj: la substantiva grupo, kies radikoj en-
-
-havas sencon de objekto, persono, aĵo, (hund’,
+al tri ĉefaj grupoj de vortradikoj gramatike devenigeblaj: la substantiva grupo, kies radikoj enhavas sencon de objekto, persono, aĵo, (hund’,
 
 dom’, aer’, spirit’), la adjektiva grupo, kies radikoj enhavas la sencon de kvalito, eco (bon’, bel’,
 
@@ -1036,9 +1018,7 @@ lanugo).
 
 Metaforo
 
-Esprimmaniero laŭ kiu oni donas al iu vorto signifon alian ol ĝia propra, klarigebla per subkom-
-
-prenita komparo (PV).
+Esprimmaniero laŭ kiu oni donas al iu vorto signifon alian ol ĝia propra, klarigebla per subkomprenita komparo (PV).
 
 Neologismo Nova, antaŭe ne uzata vorto aŭ esprimo (PV).
 
@@ -1050,9 +1030,7 @@ deriveblaj vortoj en esperanto kaj sur la regulo
 
 estas memstaraj vortoj. La principo postulas, ke
 
-oni ne senbezone esprimu dufoje la saman ideon kiel ekz. en sufiĉeco, komprenebleco, kiuj enha-
-
-vas superfluan adjektivan ideon de ec’ jam ekzistantan en sufiĉ’, ebl’, en negrulo, laikulo, kiuj
+oni ne senbezone esprimu dufoje la saman ideon kiel ekz. en sufiĉeco, komprenebleco, kiuj enhavas superfluan adjektivan ideon de ec’ jam ekzistantan en sufiĉ’, ebl’, en negrulo, laikulo, kiuj
 
 ambaŭ havas duoblan esprimadon de substantiveco: negro kaj ulo, laiko kaj ulo — en ekzistado,
 
@@ -1075,9 +1053,7 @@ klare kaj plene la ideon reprezentotan de tiu
 vorto.
 
 
-b) Principo de sufiĉo: Se la ideo tiamaniere esprimita estas jam bone kaj nekonfuzeble kom-
-
-prenata el la kunteksto sen iu el la sufiksoj uzitaj, tiu sufikso povas esti elĵetata kiel neutila kaj
+b) Principo de sufiĉo: Se la ideo tiamaniere esprimita estas jam bone kaj nekonfuzeble komprenata el la kunteksto sen iu el la sufiksoj uzitaj, tiu sufikso povas esti elĵetata kiel neutila kaj
 
 nenecesa.
 

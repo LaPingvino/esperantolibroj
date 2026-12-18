@@ -681,9 +681,7 @@ Eĉ ne la neŭrastenio povis kontraŭstari tian surprizon.
 
 ”Eble jes,” respondis Rodney. ”Vi ja antaŭ momento rakontis, ke ekzistas ĉiuj eblaj specoj de animoj. Jen estas alia speco,” li aldonis, kiam li servis la kafon. ”Estu nun singardaj, ĉar ĉi tiu estas malobeema animo, kaj povas okazi, ke ĝi mor-dos vian langon, se ĝi havos eblecon.”
 
-Kompreneble la ĉefkelnero en la hejmo de la lignoreĝo estis kontrolinta, ke la termoso enhavas bonan kafon kun taŭ-
-
-gaj kvantoj da sukero kaj kremo. Bobo laŭdis laŭtvoĉe la varman trinkaĵon, kaj Rodney klarigis, ke estas la animo de la suno, kiun homoj lernis enfermi en butelojn kaj trinki.
+Kompreneble la ĉefkelnero en la hejmo de la lignoreĝo estis kontrolinta, ke la termoso enhavas bonan kafon kun taŭgaj kvantoj da sukero kaj kremo. Bobo laŭdis laŭtvoĉe la varman trinkaĵon, kaj Rodney klarigis, ke estas la animo de la suno, kiun homoj lernis enfermi en butelojn kaj trinki.
 
 Li rakontis al ili, ke la citronoj venas el suda Kalifornio kaj la sukero el Louisiana kaj la kafo de Brazilo kaj la kremo el Wisconsin. Ne estis facile ĉion kompreni, ĉar tiuj etaj estaĵoj ne havis imagon, ke la tero estas tiel granda, kaj malgraŭ tio, ke ili aŭdis pri maroj, ili ne komprenis, kiel ŝipoj povas veli sur ili. Krome estas erare paroli pri ŝipoj, kiam oni provas gajigi maljunan gnomon, ĉar oni devas konfesi, ke pluraj el ili estas faritaj el murditaj arboj.
 
@@ -1155,10 +1153,7 @@ Elizabeto volis scii, ĉu Rodney kredas, ke panjo vidos la artikolon. Rodney res
 
 Ili veturis laŭ la marborda vojo — ĉefvojo 101, estis skribite sur la ŝildo. Unue la montaj deklivoj estis kovritaj per arbaroj kaj en la valoj fluis ĉarmaj verdaj riveretoj. Poste fariĝis pli varme kaj la arbaroj en la deklivoj fariĝis pli maldensaj, kaj en la valoj kreskis fruktarboj. La gnomoj neniam aŭdis pri la ekzisto de tiaj arboj, malsovaĝaj arboj, kiujn la granduloj kulturas por propra bezono. Glogo estis pesimisma pri tiu manipulado. Li estis konvinkita, ke tio neniam povos konduki al feliĉa fino por tiuj arboj. Ne mirigis lin, kiam li aŭdis, ke la fruktarboj ofte estas atakataj de diversaj malsanoj, kaj ke ili tial jen kaj jen devas esti ŝprucataj per malbonodoraj kemi-aĵoj.
 
-Baldaŭ ili venis al lokoj, kiuj fariĝis tre famaj pere de la libro ”Luna valo” de Jack London. Rodney, kiu estis almenaŭ same bona kiel manlibro por vojaĝantoj, rakontis, ke Jack London estis fama aŭtoro, kiu ŝatis liberan vivon kaj ĉiujn sovaĝajn estaĵojn. Kiel ĉarme estus, se li estus renkontinta la gnomoj, kaj kiel fervore li estus stariĝinta je ilia flanko kontraŭ la ”lignobonzoj”. Sed, ho ve! Jack London ricevis malfeliĉan finon. La ĉarma bienego, kie li revis pri feliĉo, estis divi-48
-
-
-dita en malgrandajn partojn, kaj la publiko estis invitita aĉeti romantikon laŭ kvadrataj metroj.
+Baldaŭ ili venis al lokoj, kiuj fariĝis tre famaj pere de la libro ”Luna valo” de Jack London. Rodney, kiu estis almenaŭ same bona kiel manlibro por vojaĝantoj, rakontis, ke Jack London estis fama aŭtoro, kiu ŝatis liberan vivon kaj ĉiujn sovaĝajn estaĵojn. Kiel ĉarme estus, se li estus renkontinta la gnomoj, kaj kiel fervore li estus stariĝinta je ilia flanko kontraŭ la ”lignobonzoj”. Sed, ho ve! Jack London ricevis malfeliĉan finon. La ĉarma bienego, kie li revis pri feliĉo, estis dividita en malgrandajn partojn, kaj la publiko estis invitita aĉeti romantikon laŭ kvadrataj metroj.
 
 Ili remetis la gnomojn en la korbojn kaj restis en la urbo por aĉeti manĝaĵon. Rodney demandis pri filikaj semoj, sed montriĝis, ke tio estis varo, kiu ne troviĝas en la merkato. Li ricevis semojn por kanariaj birdoj, kaj li ricevis karvion, kiu estas uzata ĉe bakado, sed la gnomoj ne ŝatis tion. Ili kontentiĝis per la manĝaĵo de la granduloj, kaj ili klarigis, ke ili jam havis sian favoritmanĝajon. Viandon ili ne volis tuŝi en iu ajn formo — la penso pri murditaj bestoj estis por ili eĉ pli terura ol pri murditaj arboj, sed, male, ili tre ŝatis mordeti maturajn olivojn.
 
@@ -1780,9 +1775,7 @@ Oka ĉapitro
 
 En kiu la anseroj estas vendataj
 
-La gnomaŭto plene ŝarĝiĝis denove kaj ili veturis rapidege al la marbordo. Kiam ili atingis la unuan urbon, Rod-
-
-ney sendis la telegramojn. La animo de la fulmo tuj ekspedis ilin al la granda urbo, kaj ĉiuj invititaj personoj devus aperi je la menciita horo. Pli poste Rodney aĉetis la posttagmezajn gazetojn en alia urbo, kaj en ili troviĝis priskribo de iliaj aventuroj en la sama mateno, kiel ili enskribis sin en hotelo sub la nomo Jenkins, kiel ili aranĝis la aŭton, ke ĝi estu taŭga por la anseroj, kaj kiel la ekscentra juna heredonto pagis al dika sinjoro, por ke tiu stariĝu inter li kaj la fotisto. Kiam li estis tra-leginta ĉion tion, li estis pli konvinkita ol iam, ke venos pli ol sufiĉe da partoprenantoj al lia gazetara konferenco.
+La gnomaŭto plene ŝarĝiĝis denove kaj ili veturis rapidege al la marbordo. Kiam ili atingis la unuan urbon, Rodney sendis la telegramojn. La animo de la fulmo tuj ekspedis ilin al la granda urbo, kaj ĉiuj invititaj personoj devus aperi je la menciita horo. Pli poste Rodney aĉetis la posttagmezajn gazetojn en alia urbo, kaj en ili troviĝis priskribo de iliaj aventuroj en la sama mateno, kiel ili enskribis sin en hotelo sub la nomo Jenkins, kiel ili aranĝis la aŭton, ke ĝi estu taŭga por la anseroj, kaj kiel la ekscentra juna heredonto pagis al dika sinjoro, por ke tiu stariĝu inter li kaj la fotisto. Kiam li estis tra-leginta ĉion tion, li estis pli konvinkita ol iam, ke venos pli ol sufiĉe da partoprenantoj al lia gazetara konferenco.
 
 Rodney adaptis la rapidecon tiel, ke ili alvenis antaŭ la Imperian Hotelon kelkajn minutojn antaŭ la decidita tempo. Li pardonpetis al la gnomoj pro tio, ke ili bedaŭrinde devos perdi tiun interesan spektaklon. Pardonon li ankaŭ petis de Elizabeto, ĉar li opiniis, ke estas plej sekure, se ŝi restas kun la gnomoj por protekti ilin. Rodney devos sola ĉion aranĝi kaj reveni kiel eble plej baldaŭ. Poste ili estos liberaj kaj povos foriri el ĉi tiu peliga, bruanta urbo kaj ree al la arbaroj.
 
@@ -1816,9 +1809,7 @@ La ĵurnalistoj kapsignis penseme. Ili, la viroj kiuj kaŭzis tiun publikecon, s
 
 ke eta malmulto de tre riĉaj personoj fakte malŝatas ĝin. Kaj kiam iu rakontas tion, tio kompreneble faras fortan impreson.
 
-”De post kelka tempo,” daŭrigis Rodney, ”mi estis interesita de la laboro, kiun faras la Verda Kruco, societo, kiu laboras por protekti niajn arbarojn kaj kontraŭlaboras la dan-
-
-ĝeran detruon de la grundo. Konsiderante la grandan intereson, kiun montris la publiko por miaj anseroj, mi opinias, ke ili estas sufiĉe valoraj.
+”De post kelka tempo,” daŭrigis Rodney, ”mi estis interesita de la laboro, kiun faras la Verda Kruco, societo, kiu laboras por protekti niajn arbarojn kaj kontraŭlaboras la danĝeran detruon de la grundo. Konsiderante la grandan intereson, kiun montris la publiko por miaj anseroj, mi opinias, ke ili estas sufiĉe valoraj.
 
 Tial mi decidis donaci ilin al Verda Kruco, kiu vendu ilin en publika aŭkcio kaj uzu la akiritan nomon por siaj celoj. Mi petas la sekretarion de la societo veni ĉi tien, kaj mi esperas, ke li volos akcepti la donacon.”
 
@@ -1847,9 +1838,7 @@ Rodney ne havis eĉ etan imagon, ĉu la ansero provos forigi la ĉapon aŭ ĉu �
 
 ”Eniru miaj sinjoroj!”
 
-La tuta societo eniris la ĉambron. Tie ili vidis antaŭ si paron da plene vivantaj anseroj, kaj ili havis tute ĝuste rozru-
-
-ĝajn vangojn kaj orflavajn ringojn ĉirkaŭ la verto, kaj brunajn pintĉapojn sur la kapoj. Ili staris tie kaj aspektis timiĝintaj kaj sufiĉe sovaĝaj. Ne estis tute impona vidaĵo, sed kiel ajn — la tuta mondo atendis ilin, kaj la fotistoj tuj komencis labori. La fulmoj flamis. Unue ili faris bildojn de la anseroj, kaj poste de Rodney kun la anseroj, kaj poste de la sekretario de Verda Kruco, kaj fine ankaŭ de la aŭkciisto. La unuaj bildoj de reĝaj abisenaj anseroj, kiuj iam estis faritaj en Ameriko. La ĵurnalistoj kompreneble volis daŭrigi siajn demandojn, sed Rodney abrupte interrompis ilin: ”Miaj sinjoroj, mi rakontis la tutan historion. Mi ne estas artisto de distrado, kaj mi ne intencas, ke tiuj bedaŭrindaj timigitaj bestoj montru siajn artojn en hotelĉambro. Mi faris ĉion, kion mi povas por vi, kaj la venonta numero estos aŭkcio.”
+La tuta societo eniris la ĉambron. Tie ili vidis antaŭ si paron da plene vivantaj anseroj, kaj ili havis tute ĝuste rozruĝajn vangojn kaj orflavajn ringojn ĉirkaŭ la verto, kaj brunajn pintĉapojn sur la kapoj. Ili staris tie kaj aspektis timiĝintaj kaj sufiĉe sovaĝaj. Ne estis tute impona vidaĵo, sed kiel ajn — la tuta mondo atendis ilin, kaj la fotistoj tuj komencis labori. La fulmoj flamis. Unue ili faris bildojn de la anseroj, kaj poste de Rodney kun la anseroj, kaj poste de la sekretario de Verda Kruco, kaj fine ankaŭ de la aŭkciisto. La unuaj bildoj de reĝaj abisenaj anseroj, kiuj iam estis faritaj en Ameriko. La ĵurnalistoj kompreneble volis daŭrigi siajn demandojn, sed Rodney abrupte interrompis ilin: ”Miaj sinjoroj, mi rakontis la tutan historion. Mi ne estas artisto de distrado, kaj mi ne intencas, ke tiuj bedaŭrindaj timigitaj bestoj montru siajn artojn en hotelĉambro. Mi faris ĉion, kion mi povas por vi, kaj la venonta numero estos aŭkcio.”
 
 ”Kiam ĝi okazos?”
 
@@ -1972,9 +1961,7 @@ La glacikonuso estas unu el la kontribuoj, kiujn Ameriko donis al la civilizo. i
 
 Portlando en Maine sur la orienta bordo ĝi estas ĉiam de sa-ma formo, grandeco, gusto kaj prezo. Se ĝi ne estus tiel facile pereiĝanta, ĝi certe estus uzebla kiel pagilo.
 
-La vojo ne plu estis asfaltita, ĝi estis makadama vojo. Tio kaŭzis, ke ili rapidis antaŭen en grandegaj kirliĝantaj polvonuboj. Sed tiujn ili konstante havis malantaŭ si — la bone edukita gnomaŭto ĵetis la polvon en la vizaĝon de la renkontiĝantoj. La trafiko tamen estis maldensa en tiuj regionoj, kaj estis la salvioj kaj la spicherboj, kiuj ricevis la plejparton. Estis ankaŭ kavaĵoj en la vojo, kaj Glogo kaj Bobo devis uzi la stre-
-
-ĉitajn ŝnurojn. Bobo opiniis, ke estas gajege fariĝi ĵetita tien kaj reen, kaj Rodney nomis lin ’la juna gnomo en la fluganta trapezo’.
+La vojo ne plu estis asfaltita, ĝi estis makadama vojo. Tio kaŭzis, ke ili rapidis antaŭen en grandegaj kirliĝantaj polvonuboj. Sed tiujn ili konstante havis malantaŭ si — la bone edukita gnomaŭto ĵetis la polvon en la vizaĝon de la renkontiĝantoj. La trafiko tamen estis maldensa en tiuj regionoj, kaj estis la salvioj kaj la spicherboj, kiuj ricevis la plejparton. Estis ankaŭ kavaĵoj en la vojo, kaj Glogo kaj Bobo devis uzi la streĉitajn ŝnurojn. Bobo opiniis, ke estas gajege fariĝi ĵetita tien kaj reen, kaj Rodney nomis lin ’la juna gnomo en la fluganta trapezo’.
 
 Bobo kaj Elizabeto eltrovis ĉiuspecajn ludojn por rompi la enuon dum longaj veturoj. Ili vetis pri la numeroj de la ren-kontotaj aŭtoj. Ili havis nenion por priveti, sed ili tamen vetis kaj zorgeme kontrolis gajnojn kaj perdojn.
 
@@ -2000,9 +1987,7 @@ Oni vidis ege densan elefantgregon, poste aŭtoparkejegon, kiu solviĝis ĉe la 
 
 Poste alia giganto estis veninta kun skatolo kaj akvofarboj, simila al la malkara skatolo de Elizabeto, sed pli granda. Li estis metinta la penikon en la helruĝan farbon kaj pentris la flankojn de la rokoj, same kiel Elizabeto pentris la reĝajn abisenajn anserojn.
 
-En iu alia loko ŝajnis, ke la gigantoj havis batalon. ĉi tie la montflankoj estis tute helruĝaj, kvazaŭ sango estus fluinta el la vejnoj de la giganto. Arboj provis kaŝi la vundojn kaj makulojn verde kaj ruĝe. Kaj pli fore oni vidis pli altan mont-
-
-ĉenon kun blankaj makuloj — eble estis neĝo, eble marmoro, estis neeble konstati. Estis ankaŭ nigraj montoj kaj brunaj montoj kaj grizaj montoj kaj ĉiuj tiuj koloroj en diversaj nu-ancoj kaj miksaĵoj.
+En iu alia loko ŝajnis, ke la gigantoj havis batalon. ĉi tie la montflankoj estis tute helruĝaj, kvazaŭ sango estus fluinta el la vejnoj de la giganto. Arboj provis kaŝi la vundojn kaj makulojn verde kaj ruĝe. Kaj pli fore oni vidis pli altan montĉenon kun blankaj makuloj — eble estis neĝo, eble marmoro, estis neeble konstati. Estis ankaŭ nigraj montoj kaj brunaj montoj kaj grizaj montoj kaj ĉiuj tiuj koloroj en diversaj nu-ancoj kaj miksaĵoj.
 
 La vojo serpentumis tien kaj reen tra tiu stranga pejzaĝo.
 
@@ -2275,9 +2260,7 @@ Homamaso kolektiĝis ĉirkaŭ ili kaj aŭskultis scivoleme. Ili atendis ion mult
 
 Tie staris la bedaŭrinda lignaĵheredonto, modesta kaj elektema juna viro kun sia difektita gnomaŭto, kiu devis esti for-transportita por ne malhelpi la trafikon. Li devis resti kaj gardi ĝin, ĝis savaŭto venos por tiri la gnomaŭton al aŭtomalsanulejo, kaj poste lia nevino devos porti la korbojn al hotelo kaj mendi ĉambrojn kaj atendi ĝis la aŭtokirurgo finfaros sian operacion.
 
-Rodney kompreneble enskribis ilin sub iliaj gnitonomoj Timotheus T. Pettigrew kaj Pamela Pettigrew. Sed ĉifoje li ne havis multan esperon pri sukceso. Li komprenis, ke la policisto perfidos lian sekreton, kiam li venos al la stacio, kaj la gazetistoj ĉiam tenas kontakton kun la policejoj. Kiam la ĵurnalistoj nur ekhavis spuron, ili facile povas ekscii, kien la gnomaŭto estis transportita, kaj kiam ili ekscios, ke la pasa-
-
-ĝeroj portis du grandajn salikokorbojn, estos facila ludo trovi la hotelon, kie ili enskribiĝis. Rodney nun sciis, ke la hoteloj ĉiam kunlaboras kun la ĵurnalistoj.
+Rodney kompreneble enskribis ilin sub iliaj gnitonomoj Timotheus T. Pettigrew kaj Pamela Pettigrew. Sed ĉifoje li ne havis multan esperon pri sukceso. Li komprenis, ke la policisto perfidos lian sekreton, kiam li venos al la stacio, kaj la gazetistoj ĉiam tenas kontakton kun la policejoj. Kiam la ĵurnalistoj nur ekhavis spuron, ili facile povas ekscii, kien la gnomaŭto estis transportita, kaj kiam ili ekscios, ke la pasaĝeroj portis du grandajn salikokorbojn, estos facila ludo trovi la hotelon, kie ili enskribiĝis. Rodney nun sciis, ke la hoteloj ĉiam kunlaboras kun la ĵurnalistoj.
 
 
 Pro tio li tute ne miriĝis, kiam la telefono sonoris kaj ĝentila voĉo demandis: ”ĉu estas sinjoro Sinsabow?”
@@ -2855,9 +2838,7 @@ En la sama momento asistento aperis por atentigi, ke estas tempo por nova prezen
 
 ”Tion mi volonte faros,” Elizabeto diris, kaj tiel la plej malgranda el ĉiuj homaj estaĵoj estis prezentita de knabineto, kaj tuj malantaŭ la kurtenoj staris tri grandaj fortikaj viroj por kontroli, ke neniu levas fingron por forporti la vireton.
 
-Kiam la prezentado estis finita, Bobo daŭrigis sian agrablan interparolon kun Elizabeto, kaj Rodney prenis ”hone-
-
-stan oldan Charlie” flanken kaj havis sinceran interparolon kun li. Por faciligi la etoson li tuj diris, ke lia sola intereso estas certiĝi, ke Bobo bonfartas, kaj se estas la vera deziro de Bobo daŭrigi en la branĉo de distrado, Rodney ne kontraŭas tion kaj li volonte volos forgesi kaj pardoni. Tio igis Willowbyn konsiderinde pli bonhumora. Li ne konis la punleĝojn por
+Kiam la prezentado estis finita, Bobo daŭrigis sian agrablan interparolon kun Elizabeto, kaj Rodney prenis ”honestan oldan Charlie” flanken kaj havis sinceran interparolon kun li. Por faciligi la etoson li tuj diris, ke lia sola intereso estas certiĝi, ke Bobo bonfartas, kaj se estas la vera deziro de Bobo daŭrigi en la branĉo de distrado, Rodney ne kontraŭas tion kaj li volonte volos forgesi kaj pardoni. Tio igis Willowbyn konsiderinde pli bonhumora. Li ne konis la punleĝojn por
 
 gnomŝtelo, sed li havis senton, ke ili eventuale estas severaj.
 
@@ -3121,10 +3102,7 @@ Li furiozis, sed kion li povus fari pri la afero?
 
 ”Sed mi havas prezentadon ĉi tie, sinjoro Sinsabow, kaj la publiko krevigos la pordojn —”
 
-”Eble, sed se li estas for dum mallonga tempo, mi ne kredas, ke tio kaŭzos damaĝon. Vi povas ja diri, ke okazis gno-144
-
-
-moŝtelo — pripensu nur, kian sensaciegon vi povas fari el tio!
+”Eble, sed se li estas for dum mallonga tempo, mi ne kredas, ke tio kaŭzos damaĝon. Vi povas ja diri, ke okazis gnomoŝtelo — pripensu nur, kian sensaciegon vi povas fari el tio!
 
 Vi scias — tiaj aferoj fakte okazas.”
 

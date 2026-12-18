@@ -381,9 +381,7 @@ scias, ĉu ni ne elkreskis el la okuloj kaj el la lipoj de la mortigito?” Kaj 
 
 La elfo ne povis kompreni ilian ŝajnan trankvilecon kaj elflugis al la abeloj, kiuj kolektadis mielon; li rakontis al ili la historion pri la malbona frato, kaj la abeloj raportis tion al sia reĝino, kiu ordonis, ke ili ĉiuj en la sekvanta mateno mortigu la mortiginton.
 
-Sed en la antaŭiranta nokto — tio estis la unua nokto post la morto de la fratino, — kiam la frato dormis en sia lito, tute apud la odoranta jasmena arbetaĵo, ĉiu florkaliko malfermiĝis. Nevideble, sed kun venenaj pikiloj, leviĝis la floranimoj, sidiĝis antaŭe ĉe lia orelo kaj rakontis al li malbonajn son-
-
-ĝojn, kaj poste ili flugis trans liajn lipojn kaj enpuŝis siajn venenajn pikilojn en lian langon. ”Nun ni venĝis la mortin-ton!” ili diris kaj iris returne en la blankajn kloŝojn de la jasmeno.
+Sed en la antaŭiranta nokto — tio estis la unua nokto post la morto de la fratino, — kiam la frato dormis en sia lito, tute apud la odoranta jasmena arbetaĵo, ĉiu florkaliko malfermiĝis. Nevideble, sed kun venenaj pikiloj, leviĝis la floranimoj, sidiĝis antaŭe ĉe lia orelo kaj rakontis al li malbonajn sonĝojn, kaj poste ili flugis trans liajn lipojn kaj enpuŝis siajn venenajn pikilojn en lian langon. ”Nun ni venĝis la mortin-ton!” ili diris kaj iris returne en la blankajn kloŝojn de la jasmeno.
 
 Kiam fariĝis mateno kaj oni malfermis la fenestron de la
 
@@ -739,9 +737,7 @@ Fine ili trovis malgrandan, malriĉan kuirejan knabineton.
 ? diris ”Ho Dio, la najtingalo! Mi bone ĝnas! Jes, kiel
 
 
-bonege ĝi kantas! ĉiuvespere oni permesas al mi forporti por mia bedaŭrinda malsana patrino kelkajn restaĵojn da manĝaĵoj; ŝi loĝas malsupre apud la bordo de la maro; kaj kiam mi iras returne, estas laca kaj ripozas en la arbaro, tiam mi aŭ-
-
-das la najtingalon. Tiam larmoj staras en miaj okuloj kaj mi havas tian senton kvazaŭ mi kisus mian patrinon!”
+bonege ĝi kantas! ĉiuvespere oni permesas al mi forporti por mia bedaŭrinda malsana patrino kelkajn restaĵojn da manĝaĵoj; ŝi loĝas malsupre apud la bordo de la maro; kaj kiam mi iras returne, estas laca kaj ripozas en la arbaro, tiam mi aŭdas la najtingalon. Tiam larmoj staras en miaj okuloj kaj mi havas tian senton kvazaŭ mi kisus mian patrinon!”
 
 ”Malgranda kuireja knabineto!” diris la kortegestro, ”ni havigos al vi konstantan oficon en la kuirejo kaj permeson vi-dadi, kiel la imperiestro manĝas, se vi povas konduki nin al la najtingalo, ĉar estas ordonite, ke ĝi hodiaŭ vespere venu por kanti!”
 
@@ -784,9 +780,7 @@ Estas tre strange, ke ni antaŭe neniam ĝin aŭdis! i havos grandan sukceson en
 
 ”La plej bonan efikon ĝi faras en verdaĵo!” respondis la najtingalo, sed ĝi tamen iris kun ili, kiam ĝi aŭdis, ke la imperiestro tion deziras.
 
-En la palaco ĉio estis en festa parado. La muroj kaj plankoj, kiuj estis el porcelano, brilis en la lumo de multaj miloj da oraj lampoj. La plej belaj floroj, kiuj povis laŭte tinti per siaj sonoriletoj, staris en la koridoroj. Tie estis granda movi-
-
-ĝado, kio kaŭzis grandan trablovan venton, kaj ĉiuj sonoriloj sonoris tiel senĉese, ke oni ne povis kompreni eĉ sian propran vortun.
+En la palaco ĉio estis en festa parado. La muroj kaj plankoj, kiuj estis el porcelano, brilis en la lumo de multaj miloj da oraj lampoj. La plej belaj floroj, kiuj povis laŭte tinti per siaj sonoriletoj, staris en la koridoroj. Tie estis granda moviĝado, kio kaŭzis grandan trablovan venton, kaj ĉiuj sonoriloj sonoris tiel senĉese, ke oni ne povis kompreni eĉ sian propran vortun.
 
 Meze en la salono, en kiu sidis la imperiestro, estis starigita
 
@@ -863,10 +857,7 @@ Pasis kvin jaroj, Subite la tuta lando ricevis efektivan kaŭzon por granda mal�
 
 ”P!” li respondadis kaj balancadis la kapon,
 
-Malvarma kaj pala kuŝis la imperiestro en sia granda belega lito; la tuta kortego rigardis lin kiel jam mortintan, kaj ĉiu kuris montri sian respekton al la nova imperiestro; la palacaj servistoj elkuris, por babili pri tio, kaj la palacaj servistinoj havis multe da gastoj. En ĉiuj salonoj kaj koridoroj estis ster-nitaj drapaj kovraĵoj, por ke oni ne aŭdu la paŝojn, kaj tial ĉie estis tiel silente, tiel silente. Sed la imperiestro ankoraŭ ne mortis. Rigida kaj pala li kuŝis en la belega lito kun la longaj veluraj kurtenoj kaj la pezaj oraj penikoj. Alte supre unu fe-48
-
-
-nestro estis malfermita, kaj la luno lumis sur la imperiestron kaj la artefaritan birdon.
+Malvarma kaj pala kuŝis la imperiestro en sia granda belega lito; la tuta kortego rigardis lin kiel jam mortintan, kaj ĉiu kuris montri sian respekton al la nova imperiestro; la palacaj servistoj elkuris, por babili pri tio, kaj la palacaj servistinoj havis multe da gastoj. En ĉiuj salonoj kaj koridoroj estis ster-nitaj drapaj kovraĵoj, por ke oni ne aŭdu la paŝojn, kaj tial ĉie estis tiel silente, tiel silente. Sed la imperiestro ankoraŭ ne mortis. Rigida kaj pala li kuŝis en la belega lito kun la longaj veluraj kurtenoj kaj la pezaj oraj penikoj. Alte supre unu fenestro estis malfermita, kaj la luno lumis sur la imperiestron kaj la artefaritan birdon.
 
 La malfeliĉa imperiestro apenaŭ povis spiri; estis al li, kvazaŭ io kuŝus sur lia brusto. Li malfermis la okulojn, kaj tiam li vidis, ke tio, kio sidis sur lia brusto, estas la morto. ĝi metis sur sin lian oran kronon kaj tenis en unu mano la oran glavon de la imperiestro kaj en la dua mano lian belegan
 
@@ -986,9 +977,7 @@ La patrino permesis al ili rigardi, kiom ili volis, ĉar la verda koloro estas b
 
 ”ĉu vi pensas, ke tio estas jam la tuta mondo?” diris la patrino. ”La mondo etendiĝas ankoraŭ malproksime trans la
 
-dua flanko de la ĝardeno, ĝis la kampo de la pastro; tamen tie mi ankoraŭ neniam estis! Vi estas ja ĉi tie ĉiuj kune!” ŝi diris plue kaj leviĝis. ”Ne, mi ne havas, ankoraŭ ĉiujn! La plej granda ovo ĉiam ankoraŭ tie kuŝas! Kiel longe do tio ankoraŭ daŭros? Nun tio efektive baldaŭ tedos al mi!” Kaj ŝi denove kuŝi-
-
-ĝis.
+dua flanko de la ĝardeno, ĝis la kampo de la pastro; tamen tie mi ankoraŭ neniam estis! Vi estas ja ĉi tie ĉiuj kune!” ŝi diris plue kaj leviĝis. ”Ne, mi ne havas, ankoraŭ ĉiujn! La plej granda ovo ĉiam ankoraŭ tie kuŝas! Kiel longe do tio ankoraŭ daŭros? Nun tio efektive baldaŭ tedos al mi!” Kaj ŝi denove kuŝiĝis.
 
 ”Nu, kiel la afero iras?” demandis unu maljuna anasino,
 
@@ -1253,10 +1242,7 @@ La arbo rekonsciiĝis nur tiam, kiam sur la korto, kie oni ĝin demetis kune kun
 
 Tiam venis du servistoj en parada livreo kaj forportis la
 
-abion en grandan belan salonon. ĉirkaŭe sur la muroj pendis portretoj, kaj apud la granda forno staris ˛inaj vazoj kun leonoj sur la kovriloj. Tie staris balancoseĝoj, sofoj kun silka tego, grandaj tabloj, kovritaj de bildolibroj kaj ludiloj kostan-taj multajn centojn da spesmiloj — tiel almenaŭ asertis la infanoj. La abion oni starigis en granda sabloplena vazo, tamen neniu povis rimarki, ke tio estas vazo, ĉar ĉiuflanke ĉirkaŭe ĝi estis kovrita per verda ŝtofo kaj ĝi staris sur granda kolorriĉa tapiŝo. Ho, kiel la arbo tremis! Kio do nun okazos? Venis la servistoj kaj la fraŭlinoj kaj ornamis ĝin. Sur la branĉoj ili pendigis malgrandajn retojn, eltranĉitajn el diverskolora pa-70
-
-
-pero; ĉiu reto estis plenigita per sukeraĵoj. Oritaj pomoj kaj juglandoj pendis kvazaŭ alkreskintaj kaj pli ol cent ruĝaj, bluaj kaj blankaj kandeletoj estis alfiksitaj al la branĉoj. Pupoj, kiuj aspektis kiel veraj homoj — la arbo antaŭe neniam vidis tiajn — ŝvebis en la verdaĵo, kaj tute supre, sur la pinto, brilis stelo el orsimila papero. Estis belege, nekompareble belege!
+abion en grandan belan salonon. ĉirkaŭe sur la muroj pendis portretoj, kaj apud la granda forno staris ˛inaj vazoj kun leonoj sur la kovriloj. Tie staris balancoseĝoj, sofoj kun silka tego, grandaj tabloj, kovritaj de bildolibroj kaj ludiloj kostan-taj multajn centojn da spesmiloj — tiel almenaŭ asertis la infanoj. La abion oni starigis en granda sabloplena vazo, tamen neniu povis rimarki, ke tio estas vazo, ĉar ĉiuflanke ĉirkaŭe ĝi estis kovrita per verda ŝtofo kaj ĝi staris sur granda kolorriĉa tapiŝo. Ho, kiel la arbo tremis! Kio do nun okazos? Venis la servistoj kaj la fraŭlinoj kaj ornamis ĝin. Sur la branĉoj ili pendigis malgrandajn retojn, eltranĉitajn el diverskolora papero; ĉiu reto estis plenigita per sukeraĵoj. Oritaj pomoj kaj juglandoj pendis kvazaŭ alkreskintaj kaj pli ol cent ruĝaj, bluaj kaj blankaj kandeletoj estis alfiksitaj al la branĉoj. Pupoj, kiuj aspektis kiel veraj homoj — la arbo antaŭe neniam vidis tiajn — ŝvebis en la verdaĵo, kaj tute supre, sur la pinto, brilis stelo el orsimila papero. Estis belege, nekompareble belege!
 
 ”Hodiaŭ vespere,” diris ĉiuj, ”hodiaŭ ĝi brilos!”
 
@@ -1452,10 +1438,7 @@ varman fornon, kaj ĝi devos disfandiĝi!”
 
 Sed la avino glatigis al li la harojn kaj rakontis aliajn historiojn.
 
-Vespere, kiam la malgranda Kay estis hejme kaj duone senvestigita, li grimpis sur la seĝon ĉe la fenestro kaj rigardis tra la malgranda truo. Kelke da neĝaj flokoj falis ekstere, kaj unu el ili, la plej granda, alkroĉiĝis al la rando de unu el la florke-81
-
-
-stoj. La neĝa floko kreskis kaj kreskis, ĝis ĝi fine ricevis la formon de efektiva virino, vestita per plej delikata blanka gazo, kiu kvazaŭ estis kunmetita el milionoj da stelformaj flokoj. ŝi estis bela kaj delikata, sed el glacio, el blindiga, brilanta glacio; ŝi tamen estis vivanta. La okuloj brilis kiel du helaj steloj, sed ili maltrankvile ruliĝadis tien kaj reen senhalte kaj senripoze. ŝi kapsignis al la fenestro kaj voksignis per la mano. La malgranda knabo timegiĝis kaj desaltis de la seĝo. Tiam ŝajnis al li, ke granda birdo ekstere preterflugis la fenestron.
+Vespere, kiam la malgranda Kay estis hejme kaj duone senvestigita, li grimpis sur la seĝon ĉe la fenestro kaj rigardis tra la malgranda truo. Kelke da neĝaj flokoj falis ekstere, kaj unu el ili, la plej granda, alkroĉiĝis al la rando de unu el la florkestoj. La neĝa floko kreskis kaj kreskis, ĝis ĝi fine ricevis la formon de efektiva virino, vestita per plej delikata blanka gazo, kiu kvazaŭ estis kunmetita el milionoj da stelformaj flokoj. ŝi estis bela kaj delikata, sed el glacio, el blindiga, brilanta glacio; ŝi tamen estis vivanta. La okuloj brilis kiel du helaj steloj, sed ili maltrankvile ruliĝadis tien kaj reen senhalte kaj senripoze. ŝi kapsignis al la fenestro kaj voksignis per la mano. La malgranda knabo timegiĝis kaj desaltis de la seĝo. Tiam ŝajnis al li, ke granda birdo ekstere preterflugis la fenestron.
 
 En la sekvanta tago estis serena frosta vetero, kaj poste
 
@@ -1591,9 +1574,7 @@ La fenestroj estis tre alte kaj iliaj vitroj estis ruĝaj, bluaj kaj flavaj. La 
 
 ”Tian belan malgrandan infanon mi jam tre longe deziris
 
-havi!” diris la maljunulino. ”Vi vidos, kiel bone ni ambaŭ plaĉos unu al la alia!” Kaj ju pli longe ŝi kombis la harojn de la malgranda Gerda, des pli ĉi tiu forgesis sian kuneedukiton Kayon, ĉar la maljuna virino povosciis sorĉi, sed ŝi ne estis malbona sorĉistino. ŝi nur iom sorĉadis por sia plezuro, kaj ŝi tre deziris restigi ĉe si la malgrandan Gerdan. Tial ŝi eliris en la ĝardenon, etendis sian apogbastonon super ĉiujn rozarbetaĵojn, kaj kvankam ili ĵus aukoraŭ belege floris, ili nun ĉiuj malaperis internen en la nigran teron, tiel ke oni ne povis plu vidi ian signon, kie ili estis starintaj. La maljunulino timis, ke ĉe la vido de la rozoj Gerda rememorus siajn pro-
-
-prajn, rememorus la malgrandan Kayon kaj forkurus.
+havi!” diris la maljunulino. ”Vi vidos, kiel bone ni ambaŭ plaĉos unu al la alia!” Kaj ju pli longe ŝi kombis la harojn de la malgranda Gerda, des pli ĉi tiu forgesis sian kuneedukiton Kayon, ĉar la maljuna virino povosciis sorĉi, sed ŝi ne estis malbona sorĉistino. ŝi nur iom sorĉadis por sia plezuro, kaj ŝi tre deziris restigi ĉe si la malgrandan Gerdan. Tial ŝi eliris en la ĝardenon, etendis sian apogbastonon super ĉiujn rozarbetaĵojn, kaj kvankam ili ĵus aukoraŭ belege floris, ili nun ĉiuj malaperis internen en la nigran teron, tiel ke oni ne povis plu vidi ian signon, kie ili estis starintaj. La maljunulino timis, ke ĉe la vido de la rozoj Gerda rememorus siajn proprajn, rememorus la malgrandan Kayon kaj forkurus.
 
 Nun ŝi elkondukis Gerdan en la florĝardenon: Kia bonodoro, kia belego regis tie! ĉiuj imageblaj floroj, apartenantaj al ĉiuj sezonoj, staris tie en plej luksa florado: Nenia bildolibro povus esti pli kolorriĉa kaj pli bela. Gerda saltadis de ĝojo kaj ludadis, ĝis la suno subiris malantaŭ la altaj ĉerizarboj. Tiam ŝi ricevis beletan liton kun ruĝaj silkaj kusenoj, plenigitaj per bluaj violoj, kaj ŝi dormis kaj sonĝis tiel ĉarmege, kiel reĝino en la tago de sia edziniĝo.
 
@@ -1750,9 +1731,7 @@ Kompreneble ĝia amatino estis ankaŭ korniko, ĉar ĉiu korniko serĉas similan
 
 ”La gazetoj tuj aperis kun rando el koroj kaj monogramoj
 
-de la reĝidino. ĉiu povis legi en ili nigre sur blanke, ke ĉiu juna viro kun bela eksteraĵo havas la rajton veni en la palacon kaj paroli kun la reĝidino, kaj ke tiun, kiu povoscius tiel paroli, ke malgraŭ la ĉirkaŭanta brilo li esprimus siajn pensojn senĝene kaj samtempe parolus plej bone, tiun la reĝidino prenos kiel edzon. Jes, jes!” diris la korniko, ”vi povas kredi al mi, tio estas tiel same vera, kiel la fakto, ke mi sidas ĉi tie. La homoj venis en grandaj amasoj, estis granda kurado kaj puŝiĝado, tamen neniu sukcesis, nek ta unuan nek la duan ta-
-
-gon. Kiam ili estis ekstere sur la strato, ĉiuj bonege povosciis babili, sed apenaŭ ili eniris tra la pordego de la palaco kaj
+de la reĝidino. ĉiu povis legi en ili nigre sur blanke, ke ĉiu juna viro kun bela eksteraĵo havas la rajton veni en la palacon kaj paroli kun la reĝidino, kaj ke tiun, kiu povoscius tiel paroli, ke malgraŭ la ĉirkaŭanta brilo li esprimus siajn pensojn senĝene kaj samtempe parolus plej bone, tiun la reĝidino prenos kiel edzon. Jes, jes!” diris la korniko, ”vi povas kredi al mi, tio estas tiel same vera, kiel la fakto, ke mi sidas ĉi tie. La homoj venis en grandaj amasoj, estis granda kurado kaj puŝiĝado, tamen neniu sukcesis, nek ta unuan nek la duan tagon. Kiam ili estis ekstere sur la strato, ĉiuj bonege povosciis babili, sed apenaŭ ili eniris tra la pordego de la palaco kaj
 
 
 ekvidis la arĝentokovritajn korpogardistojn kaj supre de la ŝtuparoj la servistojn en oro kaj la grandajn prilumitajn salonojn, ili tuj konfuziĝis. Kaj kiam ili staris antaŭ la trono, sur kiu sidis la reĝidino, ili povis nur ripeti ŝian lastan vorton, kaj tia sola ripetado ne estis simpatia por ŝi. La homoj estis tiel konfuzitaj, ke ili preskaŭ troviĝis en sveno, ĝis ili returne estis sur la strato, tiam la babilado komenciĝis denove. En tutaj vicoj ili staris de la urba pordego ĝis la palaco. Mi mem estis tie, por ankaŭ tion vidi!” asertis la korniko. ”Ili fariĝis malsataj kaj soifaj, tamen en la palaco oni ne donis al ili eĉ iom da malfreŝa akvo. Estas vero, ke kelkaj el la plej saĝaj provizis sin per buterpanoj, sed ili ne dividis ilin kun sia najbaro. Ili pensis: ”Li aspektu malsata, tiam la reĝidino lin ne prenos!”
@@ -1905,9 +1884,7 @@ multon da stangoj, kiuj alte supre estis enbatitaj en la muron antaŭ truo. ”T
 
 ”ĉu dum la dormado vi restigos la tranĉilon ĉe vi?” demandis Gerda kaj rigardis ŝin kun iom da timo.”
 
-”Mi ĉiam dormas kun la tranĉilo,” diris la malgranda rabista knabino. ”Oni ne scias, kio povas okazi. Sed nun rakontu al mi ankoraŭ unu fojon, kion vi antaŭe rakontis al mi pri la malgranda Kay, kaj kial vi eliris en la malproksiman mondon.” Kaj Gerda komencis sian rakonton denove de la kom-
-
-enco, kaj la arbaraj kolomboj kveris supre en sia kaĝo, sed la aliaj kolomboj dormis. La malgranda rabista knabino metis
+”Mi ĉiam dormas kun la tranĉilo,” diris la malgranda rabista knabino. ”Oni ne scias, kio povas okazi. Sed nun rakontu al mi ankoraŭ unu fojon, kion vi antaŭe rakontis al mi pri la malgranda Kay, kaj kial vi eliris en la malproksiman mondon.” Kaj Gerda komencis sian rakonton denove de la komenco, kaj la arbaraj kolomboj kveris supre en sia kaĝo, sed la aliaj kolomboj dormis. La malgranda rabista knabino metis
 
 sian brakon ĉirkaŭ la kolon de Gerda, tenis la tranĉilon en la alia mano kaj tre laŭte ronkadis. Sed Gerda ne povis eĉ fermi okulon, ĉar ŝi ja ne sciis, ĉu ŝi konservos la vivon aŭ ĉu ŝi mortos. La rabistoj sidis en rondo ĉirkaŭ la fajro, manĝis kaj
 
@@ -2000,9 +1977,7 @@ Tie ĝi demetis Gerdan, kisis ŝin sur la buŝo, kaj al la besto sur la vangoj r
 
 grande kaj artoplene ili aspektis sub la pligrandiga vitro. Sed ĉi tie ili montriĝis ankoraŭ en tute alia grandeco kaj terura aspekto; ili estis vivantaj estaĵoj, ili estis la autaŭkurantoj de la neĝa reĝino. Ili havis la plej strangajn formojn; unuj aspektis kiel malbelaj grandaj histrikoj, aliaj, kiel serpentaj tordo-buloj, el kiuj elstaris la kapoj, ankoraŭ aliaj kiel malgrandaj dikaj ursoj, sur kiuj la haroj stariĝis; sed ĉiuj briletis blanke, ĉiuj estis vivantaj neĝaj flokoj.
 
-Tiam la malgranda Gerda ekpreĝis sian Patronian. La malvarmo estis tiel forta, ke ŝi povis vidi sian propran spiron, kiu staris antaŭ ŝia buŝo kiel fumo. La spiro fariĝis pli kaj pli densa kaj ricevis la formon de malgrandaj klaraj anĝeloj, kiuj ĉe ĉiu ektuŝo de la tero ĉiam pli kaj pli kreskis, kaj ili havis kas-kon sur la kapo kaj lancon kaj ŝildon en la manoj. Ilia nombro fariĝis ĉiam pli granda, kaj kiam Gerda finis sian preĝon, tuta legio estis jam ĉirkaŭ ŝi. Ili pikis per siaj lancoj la terurajn neĝajn flokojn, tiel ke ĉi tiuj diskrevis en cent pecojn kaj la malgranda Gerda povis paŝi antaŭen sendanĝere kaj gaje. La anĝeloj tuŝetis ŝiajn piedojn kaj manojn, kaj tiam ŝi malpli sentis la malvarmon kaj iris rapide al la palaco de la neĝa re-
-
-ĝino.
+Tiam la malgranda Gerda ekpreĝis sian Patronian. La malvarmo estis tiel forta, ke ŝi povis vidi sian propran spiron, kiu staris antaŭ ŝia buŝo kiel fumo. La spiro fariĝis pli kaj pli densa kaj ricevis la formon de malgrandaj klaraj anĝeloj, kiuj ĉe ĉiu ektuŝo de la tero ĉiam pli kaj pli kreskis, kaj ili havis kas-kon sur la kapo kaj lancon kaj ŝildon en la manoj. Ilia nombro fariĝis ĉiam pli granda, kaj kiam Gerda finis sian preĝon, tuta legio estis jam ĉirkaŭ ŝi. Ili pikis per siaj lancoj la terurajn neĝajn flokojn, tiel ke ĉi tiuj diskrevis en cent pecojn kaj la malgranda Gerda povis paŝi antaŭen sendanĝere kaj gaje. La anĝeloj tuŝetis ŝiajn piedojn kaj manojn, kaj tiam ŝi malpli sentis la malvarmon kaj iris rapide al la palaco de la neĝa reĝino.
 
 Sed nun ni devas antaŭe vidi, kio estis kun Kay. Li certe ne pensis pri la malgranda Gerda, kaj plej certe li ne supozis, ke ŝi staras ekstere antaŭ la palaco.
 
@@ -2444,9 +2419,7 @@ dormi!”
 
 ”Kiuj povas esti tiuj fremduloj?” diris ĉiuj lacertoj. ”Kio povis okazi? aŭskultu, kiel tie zumas! aŭskultu, kiel tie bruas!”
 
-Subite la monteto de elfoj malfermiĝis, kaj nejuna elfknabino, kiu krom la nuda dorso estis tre konvene vestita, saltet-ante eliris. Tio estis la mastrumistino de la maljuna reĝo de elfoj, ŝi estis malproksima parencino de la familio kaj portis sukcenan koron sur la frunto. Vigle ŝi movadis siajn piedetojn, kaj kun lerta saltetado ŝi iris rekte malsupren, al la mar-
-
-ĉo, al la nokta korvo.
+Subite la monteto de elfoj malfermiĝis, kaj nejuna elfknabino, kiu krom la nuda dorso estis tre konvene vestita, saltet-ante eliris. Tio estis la mastrumistino de la maljuna reĝo de elfoj, ŝi estis malproksima parencino de la familio kaj portis sukcenan koron sur la frunto. Vigle ŝi movadis siajn piedetojn, kaj kun lerta saltetado ŝi iris rekte malsupren, al la marĉo, al la nokta korvo.
 
 ”Oni invitas vin por hodiaŭ nokte en la monteton de elfoj!”
 
@@ -2525,10 +2498,7 @@ La akvofeoj sidis ĉe tablo en tinoj kun akvo, ili diris, ke ili sentas sin tute
 
 ”La piedojn for de la plado!” ordonis la maljuna gnomo,
 
-kaj efektive ili obeis, kvankam kun kelka hezitado. Sian ĉetablan sinjorinon ili tikladis per abiaj konusoj, kiujn ili havis ĉe si, kaj, por pli oportune sidi; ili demetis siajn botojn kaj donis ilin al la sinjorino, por ke ŝi ilin tenu. Tute alia estis la patro, la maljuna gnomo el Dovro. Li rakontis en plej interesa maniero pri la fieraj nordaj rokoj kaj pri la falakvoj, kiuj saŭmante falegas malsupren kun bruo simila al frapoj de tond-
-
-
-ro kaj sonoj de orgeno; li rakontis pri la salmo, kiu saltas eĉ kontraŭ la falantan akvon, kiam la akvofeino ludas sur ora harpo. Li rakontis pri la lumaj vintraj noktoj, kiam la tintiloj de la glitveturiloj tintadis kaj la knaboj kun brulantaj torĉoj kuradis sur la brilante pura glacio, kiu estis tiel travidebla, ke ili povis vidi, kiel la fiŝoj sub iliaj piedoj timiĝis. Jes, li povosciis rakonti tiel, ke la priskribatajn objektojn oni vidis antaŭ si kvazaŭ vivantajn. Oni aŭdis bone la krakadon de la mue-liloj, la kantadon de la servistoj kaj servistinoj, kaj oni vidis iliajn kamparajn dancojn. Hura! subite la maljuna gnomo donis al la nejuna elfknabino laŭtan kison, tian kison, kian oni akceptas senkolere, kaj tamen ili tute ne estis en ia parenceco inter si.
+kaj efektive ili obeis, kvankam kun kelka hezitado. Sian ĉetablan sinjorinon ili tikladis per abiaj konusoj, kiujn ili havis ĉe si, kaj, por pli oportune sidi; ili demetis siajn botojn kaj donis ilin al la sinjorino, por ke ŝi ilin tenu. Tute alia estis la patro, la maljuna gnomo el Dovro. Li rakontis en plej interesa maniero pri la fieraj nordaj rokoj kaj pri la falakvoj, kiuj saŭmante falegas malsupren kun bruo simila al frapoj de tondro kaj sonoj de orgeno; li rakontis pri la salmo, kiu saltas eĉ kontraŭ la falantan akvon, kiam la akvofeino ludas sur ora harpo. Li rakontis pri la lumaj vintraj noktoj, kiam la tintiloj de la glitveturiloj tintadis kaj la knaboj kun brulantaj torĉoj kuradis sur la brilante pura glacio, kiu estis tiel travidebla, ke ili povis vidi, kiel la fiŝoj sub iliaj piedoj timiĝis. Jes, li povosciis rakonti tiel, ke la priskribatajn objektojn oni vidis antaŭ si kvazaŭ vivantajn. Oni aŭdis bone la krakadon de la mue-liloj, la kantadon de la servistoj kaj servistinoj, kaj oni vidis iliajn kamparajn dancojn. Hura! subite la maljuna gnomo donis al la nejuna elfknabino laŭtan kison, tian kison, kian oni akceptas senkolere, kaj tamen ili tute ne estis en ia parenceco inter si.
 
 Nun la elfknabinoj devis danci, antaŭe simple, poste kun
 
@@ -2686,9 +2656,7 @@ La ekzekutisto respondis: ”Vi kredeble ne scias, kiu mi estas! Mi dehakas al l
 
 aŭdas, ke mia hakilo tintas!”
 
-”Ne dehaku al mi la kapon!” diris Karen, ”ĉar en tia okazo mi ne povus penti mian pekon! Sed dehaku al mi la pie-
-
-dojn kun la ruĝaj ŝuoj.” ŝi konfesis sian grandan kulpon, kaj la ekzekutisto dehakis al ŝi la piedojn kun la ruĝaj ŝuoj, sed la ŝuoj dancis kun la malgrandaj piedoj for, trans la kampon, en la profundan arbaron.
+”Ne dehaku al mi la kapon!” diris Karen, ”ĉar en tia okazo mi ne povus penti mian pekon! Sed dehaku al mi la piedojn kun la ruĝaj ŝuoj.” ŝi konfesis sian grandan kulpon, kaj la ekzekutisto dehakis al ŝi la piedojn kun la ruĝaj ŝuoj, sed la ŝuoj dancis kun la malgrandaj piedoj for, trans la kampon, en la profundan arbaron.
 
 Li faris por ŝi lignajn krurojn kaj lambastonojn, lernigis al ŝi mortkanton, kiun ordinare kantas la malriĉaj pekuloj, kaj ŝi kisis la manon, kiu dehakis ŝiajn piedojn, kaj ŝi iris pluen tra la erikejo.
 
@@ -2700,9 +2668,7 @@ varmegaj larmoj; sed kiam venis la dimanĉo, ŝi diris: ”Vere, nun mi sufiĉe 
 
 ŝi iris al la domo de la pastro kaj proponis sin kiel servistinon; ŝi promesis, ke ŝi estos diligenta kaj faros ĉion, kion ŝiaj fortoj permesos, ke pri la pago ŝi ne zorgas, ŝi nur deziras denove ricevi rifuĝon kaj esti ĉe bonaj homoj. La pastredzi-no kompatis ŝin kaj prenis ŝin kiel servistinon. ŝi estis ĉiam diligenta kaj meditema. Silente ŝi sidadis kaj aŭskultadis atente, kiam la pastro vespere laŭte legis el la Biblio. ĉiuj infanoj ŝin ekamis; sed kiam ili parolis pri belaj vestoj kaj ornamoj kaj pri tio, kiel agrable kredeble estas esti reĝidino, ŝi balancadis la kapon.
 
-La sekvantan dimanĉon ĉiuj iris en la preĝejon kaj demandis ŝin, ĉu ŝi volas akompani ilin; sed malĝoje kaj kun larmoj en la okuloj ŝi rigardis siajn lambastonojn, kaj tiam la aliaj iris, por aŭskulti la vorton de Dio, sed ŝi iris sola en sian malgrandan ĉambreton, kiu estis nur tiel granda, por doni lokon al lito kaj unu seĝo. Tie ŝi sidiĝis kun sia preĝolibro, kaj dum ŝi kun pia animo legis en ĝi, la vento alportadis al ŝi el la preĝejo la sonojn de la orgeno, kaj ŝi levis sian larmomalsekan viza-
-
-ĝon kaj diris: ”Dio estu favorkora al mi, la pekulino!”
+La sekvantan dimanĉon ĉiuj iris en la preĝejon kaj demandis ŝin, ĉu ŝi volas akompani ilin; sed malĝoje kaj kun larmoj en la okuloj ŝi rigardis siajn lambastonojn, kaj tiam la aliaj iris, por aŭskulti la vorton de Dio, sed ŝi iris sola en sian malgrandan ĉambreton, kiu estis nur tiel granda, por doni lokon al lito kaj unu seĝo. Tie ŝi sidiĝis kun sia preĝolibro, kaj dum ŝi kun pia animo legis en ĝi, la vento alportadis al ŝi el la preĝejo la sonojn de la orgeno, kaj ŝi levis sian larmomalsekan vizaĝon kaj diris: ”Dio estu favorkora al mi, la pekulino!”
 
 Tiam la suno eklumis hele kaj serene, kaj tute antaŭ ŝi aperis la anĝelo de Dio en la blankaj vestoj, la sama, kiun ŝi en tiu fatala nokto vidis en la preĝejo, sed li ne tenis plu la akran glavon, li tenis belegan verdan branĉon, tute kovritan de rozoj. Li ektuŝis per ĝi la plafonon, kiu etendis sin pli kaj pli alten, kaj tie, kie ĝi estis tuŝita, eklumis ora stelo; li ektuŝis la murojn, kaj ili plivastiĝis, ĝis ŝi ekvidis la orgenon, kiu estis ludata, kaj la malnovajn bildojn de la antaŭaj pastroj kaj pas-tredzinoj. La paroąnoj sidis en la feste ornamitaj seĝoj kaj kantis el la preĝolibro. Tiamaniere la preĝejo mem venis al la kompatinda servistino en ŝian malgrandan, malvastan ĉambreton, aŭ eble ŝi venis tien. ŝi sidis en preĝeja seĝo apud la
 
@@ -2808,9 +2774,7 @@ vazon, kiu staras tie en la angulo; tie ni povas kuŝi sur rozoj kaj lavendoj, k
 
 ”krom tio mi scias, ke la maljuna ˛ino kaj tiu vazo iam estis fianĉigitaj inter si, kaj malnova amo, kiel oni diras, ne rustiĝas. Ne, restas nenia alia rimedo, ol iri en la malproksiman mondon!”
 
-”ĉu vi efektive havas la kuraĝon iri kun mi en la malproksiman mondon?” demandis la kamentubisto. ”ĉu vi pripen-
-
-sis, kiel granda ĝi estas kaj ke ni neniam plu povos reveni ĉi tien?”
+”ĉu vi efektive havas la kuraĝon iri kun mi en la malproksiman mondon?” demandis la kamentubisto. ”ĉu vi pripensis, kiel granda ĝi estas kaj ke ni neniam plu povos reveni ĉi tien?”
 
 ”Mi pripensis!” ŝi diris decide.
 
@@ -2835,9 +2799,7 @@ Alte super ili etendiĝis la ĉielo kun ĉiuj siaj steloj, kaj sub ili vidiĝis 
 
 amas.”
 
-La kamentubisto admonis ŝin per prudento, direktis la interparoladon sur la maljunan ˛inon kaj la kapropiedan sup-
-
-eran kaj suban ĝeneralan ĉefmilitestron, sed ŝi ĝemploris tiel, ke eĉ ŝtono aŭ pli ĝuste porcelano devis moliĝi, kaj ŝi kisis sian malgrandan kamentubiston tiel kore, ke li ne povis sin deteni, por ne cedi al ŝi, kiel ajn malsaĝa tio estis.
+La kamentubisto admonis ŝin per prudento, direktis la interparoladon sur la maljunan ˛inon kaj la kapropiedan superan kaj suban ĝeneralan ĉefmilitestron, sed ŝi ĝemploris tiel, ke eĉ ŝtono aŭ pli ĝuste porcelano devis moliĝi, kaj ŝi kisis sian malgrandan kamentubiston tiel kore, ke li ne povis sin deteni, por ne cedi al ŝi, kiel ajn malsaĝa tio estis.
 
 Tiel ili nun denove kun granda malfacileco grimpis tra la
 
@@ -2872,9 +2834,7 @@ En Danujo staras malnova kastelo, nomata Kronborg, kiu
 
 troviĝas tute ĉe la Sundo, kie la grandaj ŝipoj ĉiutage
 
-grandanombre preterveturas, Anglaj, Rusaj, Prusaj, Ili salutas la malnovan kastelon per kanonoj: ”Bum!” kaj la malnova kastelo respondas ankaŭ per kanonoj: ”Bum!” ĉar tio es-
-
-tas la lingvo de la kanonoj, per kiu ili diras ”Bouan tagon” kaj
+grandanombre preterveturas, Anglaj, Rusaj, Prusaj, Ili salutas la malnovan kastelon per kanonoj: ”Bum!” kaj la malnova kastelo respondas ankaŭ per kanonoj: ”Bum!” ĉar tio estas la lingvo de la kanonoj, per kiu ili diras ”Bouan tagon” kaj
 
 ”Koran dankon”, En vintro tie ne pasas ŝipoj, tiam la tuta Sundo ĝis la Sveda bordo estas kovrita de glacio. Plenforma vojo tie transkondukas, sur ĝi flirtas la flagoj Dana kaj Sveda, kaj la frataj popoloj de Danujo kaj Svedujo salutas sin reciproke, ne per kanonoj, sed per amika manpremo, kaj ili prenas unuj de la aliaj blankan panon kaj kringojn, ĉar fremda mangaĵo havas plej bonan guston. Sed la plej bela kaj plej interesa estas tamen la malnova Kronborg, sub kiu, en profunda, malluma kelo, kien oni neniun enlasas, sidas la Dano Holger. Li estas vestita per fero kaj ŝtalo kaj apogas sian kapon sur la fortaj brakoj; lia longa barbo pendas malsupren el la marmora tablo, kiun ĝi trakreskis. Li dormas kaj sonĝas, sed en la sonĝo li vidas ĉion, kio okazas supre en Danujo. ĉiun Kristnaskan vesperon venas anĝelo de Dio kaj diras al li, ke liaj sonĝoj estas bazitaj sur realaĵo kaj ke li povas trankvile dormi plue, ĉar Danujo ankoraŭ ne troviĝas en ia granda
 
@@ -3045,9 +3005,7 @@ Kaj ĝuste tiu dramo el la vivo preterportiĝas antaŭ la ani-mo de tiu maljuna 
 
 Malnova strata lanterno
 
-ĉu vi aŭdis jam la historion pri la malnova strata lanterno? i certe ne estas tre gaja kaj amuza, tamen unu fo-
-
-jon oni povas ĝin aŭskulti. Tio estis bona malnova strata lanterno, kiu dum tre multe da jaroj bone servis, sed nun devis esti forigita. Tio estis la lasta vespero, kiun ĝi sidis sur sia kolono kaj prilumis la straton, kaj en la koro estis al ĝi tiel, kiel al maljuna baletistino, kiu dancas la lastan vesperon kaj scias, ke komencante de morgaŭ ŝi malgaje pasigados sian vivon en soleca subtegmenta ĉambreto. La lanterno sentis veran
+ĉu vi aŭdis jam la historion pri la malnova strata lanterno? i certe ne estas tre gaja kaj amuza, tamen unu fojon oni povas ĝin aŭskulti. Tio estis bona malnova strata lanterno, kiu dum tre multe da jaroj bone servis, sed nun devis esti forigita. Tio estis la lasta vespero, kiun ĝi sidis sur sia kolono kaj prilumis la straton, kaj en la koro estis al ĝi tiel, kiel al maljuna baletistino, kiu dancas la lastan vesperon kaj scias, ke komencante de morgaŭ ŝi malgaje pasigados sian vivon en soleca subtegmenta ĉambreto. La lanterno sentis veran
 
 teruron antaŭ la morgaŭa tago, ĉar ĝi sciis ja, ke en tiu tago
 
@@ -3144,9 +3102,7 @@ lanterno ekknaris en sia lada kamentubo, pensante: ”Fine en ilian kapon venas 
 
 mortis kaj ke gi mem venis al ferfandisto por esti refandita.
 
-ĝi havis la saman antaŭtimon kiel tiam, kiam ĝi estis venon-ta en la urbodomon kaj ekzamenota de sinjoroj la urbaj delegitoj. Kvankam ĝi posedis la kapablon rustiĝi kaj disfali en polvon, ĝi tamen ne faris uzon de tio, kaj tial ĝi venis en la fandofornon kaj fariĝis plej bela fera kandelingo, kiu tre taŭ-
-
-gis por vakskandeloj. ĝi havis la formon de anĝelo, kiu portis bukedon, kaj mezen en la bukedon oni enmetadis la kandelon. La kandelingo ricevis lokon sur verda skribtablo, kaj la ĉambro estis tre hejmeca kaj komforta. Tie staris multe da libroj, tie pendis grandvaloraj bildoj, tio estis la ĉambro de poeto. ĉio, kion li pensis kaj skribis, preterpasadis antaŭ li tute korpe kaj vivante. Lia ĉambro aliformiĝadis en profun-dajn mallumajn arbarojn, en sunplenajn herbejojn, kie gra-
+ĝi havis la saman antaŭtimon kiel tiam, kiam ĝi estis venon-ta en la urbodomon kaj ekzamenota de sinjoroj la urbaj delegitoj. Kvankam ĝi posedis la kapablon rustiĝi kaj disfali en polvon, ĝi tamen ne faris uzon de tio, kaj tial ĝi venis en la fandofornon kaj fariĝis plej bela fera kandelingo, kiu tre taŭgis por vakskandeloj. ĝi havis la formon de anĝelo, kiu portis bukedon, kaj mezen en la bukedon oni enmetadis la kandelon. La kandelingo ricevis lokon sur verda skribtablo, kaj la ĉambro estis tre hejmeca kaj komforta. Tie staris multe da libroj, tie pendis grandvaloraj bildoj, tio estis la ĉambro de poeto. ĉio, kion li pensis kaj skribis, preterpasadis antaŭ li tute korpe kaj vivante. Lia ĉambro aliformiĝadis en profun-dajn mallumajn arbarojn, en sunplenajn herbejojn, kie gra-
 
 vamiene promenadis la cikonio, kaj en ferdekon de ŝipo alte sur ondiĝanta maro.
 
@@ -3216,17 +3172,13 @@ kaj ekbruetis.
 
 havas belan situacion!”
 
-Sed la malgranda Tuk ne kuŝis, li subite fariĝis sidanta sur ĉevalo. Li rajdis galope, galope. Belege vestita kavaliro kan lumanta kasko kaj gaje flirtanta plumaĵo tenis lin antaŭ si sur la ĉevalo. lli rajdis tra la arbaro al la malnova urbo Vordingborg, kaj tio estis granda, bruoplena urbo. Altaj turoj fiere staris sur la reĝa kastelo, kaj lumo de kandeloj elradiis malproksimen tra la fenestroj. Kantoj kaj dancoj plenigis la salonon. La reĝo Valdemar kaj junaj riĉe ornamitaj fraŭlinaj turniĝadis en gaja danco. Fariĝis mateno, kaj kiam la suno levi-
-
-ĝis, enfalis en la teron la urbo kaj la kastelo de la reĝo, unu turo post la alia, fine staris nur unu turo sur la monteto, sur kiu antaŭe troviĝis la kastelo. La nova urbo estis tre malgranda kaj malriĉa; la lernejaj knaboj venis kun siaj libroj sub la brako kaj diris: ”Du mil loĝantoj”, sed tio estis trograndigita, tiom multe tie ne estis.
+Sed la malgranda Tuk ne kuŝis, li subite fariĝis sidanta sur ĉevalo. Li rajdis galope, galope. Belege vestita kavaliro kan lumanta kasko kaj gaje flirtanta plumaĵo tenis lin antaŭ si sur la ĉevalo. lli rajdis tra la arbaro al la malnova urbo Vordingborg, kaj tio estis granda, bruoplena urbo. Altaj turoj fiere staris sur la reĝa kastelo, kaj lumo de kandeloj elradiis malproksimen tra la fenestroj. Kantoj kaj dancoj plenigis la salonon. La reĝo Valdemar kaj junaj riĉe ornamitaj fraŭlinaj turniĝadis en gaja danco. Fariĝis mateno, kaj kiam la suno leviĝis, enfalis en la teron la urbo kaj la kastelo de la reĝo, unu turo post la alia, fine staris nur unu turo sur la monteto, sur kiu antaŭe troviĝis la kastelo. La nova urbo estis tre malgranda kaj malriĉa; la lernejaj knaboj venis kun siaj libroj sub la brako kaj diris: ”Du mil loĝantoj”, sed tio estis trograndigita, tiom multe tie ne estis.
 
 Kaj la malgranda Tuk kuŝis en sia lito; li havis la impreson, ke li sonĝas kaj tamen ne sonĝas. Sed iu troviĝis tute apud li.
 
 ”Malgranda Tuk! Malgranda Tuk!” oni flustris. Tio estis
 
-maristo, tute malgranda persono, kvazaŭ li estus kadeto. ”Mi havas por vi multe da salutoj el Kors?. ĝi estas potence disvolviĝanta, vigla urbo, al kiu la vaporŝipoj kaj fervojo alveni-gas riĉaĵojn kaj vojaĝantojn. Antaŭe oni ĝin nomis malbela urbo, sed tio estas opinio, kiu jam perdis sian sencon. Mi kuŝas ĉe la maro, diris Kors?, mi havas bonajn vojojn kaj agra-blajn arbaretojn, mi naskis poeton, kiu estas interesa, kaj tion oni ne pri ĉiuj povas diri. Mi volis elsendi ŝipon por ĉirkaŭ-
-
-monda veturo; estas vero, ke mi tion ne faris, sed mi povus tion fari; kaj krom tio mi disvastigas belegajn bonodorojn,
+maristo, tute malgranda persono, kvazaŭ li estus kadeto. ”Mi havas por vi multe da salutoj el Kors?. ĝi estas potence disvolviĝanta, vigla urbo, al kiu la vaporŝipoj kaj fervojo alveni-gas riĉaĵojn kaj vojaĝantojn. Antaŭe oni ĝin nomis malbela urbo, sed tio estas opinio, kiu jam perdis sian sencon. Mi kuŝas ĉe la maro, diris Kors?, mi havas bonajn vojojn kaj agra-blajn arbaretojn, mi naskis poeton, kiu estas interesa, kaj tion oni ne pri ĉiuj povas diri. Mi volis elsendi ŝipon por ĉirkaŭmonda veturo; estas vero, ke mi tion ne faris, sed mi povus tion fari; kaj krom tio mi disvastigas belegajn bonodorojn,
 
 ĝuste apud mia pordego floras la plej belaj rozoj.”
 
@@ -3517,9 +3469,7 @@ Kaj tien la scienculo efektive devis iri, ĉar la soldatoj obeis la ombron, scia
 
 prudenton!”
 
-”Malfeliĉa ombro!” rediris la reĝidino, ”mi ĝin tre bedaŭras; estus tre bone por ĝi, se oni ĝin liberigus de ĝia malfeli-
-
-ĉa vivo. Se mi bone pripensas, mi trovas, ke estas necese ĝin senbrue tute forigi.”
+”Malfeliĉa ombro!” rediris la reĝidino, ”mi ĝin tre bedaŭras; estus tre bone por ĝi, se oni ĝin liberigus de ĝia malfeliĉa vivo. Se mi bone pripensas, mi trovas, ke estas necese ĝin senbrue tute forigi.”
 
 ”Kvankam tio estus por mi tre dolora!” diris la ombro, ”ĉar
 
@@ -3658,9 +3608,7 @@ La tago pasis, la malgranda knabo venis hejmen, kaj semajnoj post semajnoj pasis
 
 La malgranda knabo devis longe sidi kaj vaporblovi sur la
 
-fenestrojn, por ricevi truon, tra kiu li povus rigardi al la malnova domo kontraŭe. Tie la neĝo enpenetris en ĉiujn volvaĵojn kaj surskribojn: la tuta ŝtuparo estis ulnoalte kovrita de neĝo, kvazaŭ neniu loĝus en tiu domo. Tie efektive neniu lo-
-
-ĝis, la maljuna viro mortis.
+fenestrojn, por ricevi truon, tra kiu li povus rigardi al la malnova domo kontraŭe. Tie la neĝo enpenetris en ĉiujn volvaĵojn kaj surskribojn: la tuta ŝtuparo estis ulnoalte kovrita de neĝo, kvazaŭ neniu loĝus en tiu domo. Tie efektive neniu loĝis, la maljuna viro mortis.
 
 Vespere antaŭ la pordo haltis veturilo, kaj sur ĝi oni lin en lia malvasta ĉerko forveturigis en la kamparon, por ripozigi lin tie en lia hereda tombo. Tiel li nun veturis, sed neniu akompanis lin, ĉar ĉiuj liaj amikoj estis jam mortintaj. Nur la malgranda knabo ĉe la preterveturado de la veturilo sendis al
 

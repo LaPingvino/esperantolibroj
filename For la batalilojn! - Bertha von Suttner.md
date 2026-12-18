@@ -30,9 +30,7 @@ al Esperanto! Senfinan spiritan kaj animan gajnon, multajn
 
 neforgeseblajn tagojn, la plej karajn memorojn! Tial kun
 
-granda plezuro mi plenumas la peton, verki mallongan antaŭparolon por ĉi tiu libro, ĉar tio donas al mi la okazon, es-
-
-primi el plena koro mian dankon al la altŝatata batalantino
+granda plezuro mi plenumas la peton, verki mallongan antaŭparolon por ĉi tiu libro, ĉar tio donas al mi la okazon, esprimi el plena koro mian dankon al la altŝatata batalantino
 
 por pacon kreantaj ideoj, dankon por ŝia tiama instigo.
 
@@ -40,9 +38,7 @@ Kiam la konata germana poeto Peter Rosegger la unuan
 
 fojon legis la libron de Bertha von Suttner ”Die Waffen nieder!” li diris: ”Kiel la biblio, ĉi tiu libro estu tradukota en ĉiujn
 
-lingvojn de la mondo”, kaj baldaŭ la libro komencis sian vojaĝon, trakuris ĉiujn landojn de la mondo kaj estas traduki-
-
-ta en multajn naciajn lingvojn, kaj ĉie ĝi varbis novajn anojn
+lingvojn de la mondo”, kaj baldaŭ la libro komencis sian vojaĝon, trakuris ĉiujn landojn de la mondo kaj estas tradukita en multajn naciajn lingvojn, kaj ĉie ĝi varbis novajn anojn
 
 por la granda ideo de la paco kaj de la interkompreno inter
 
@@ -65,9 +61,7 @@ unuiĝis en ĉi tiu libro. Tiel ili kune plenumu sian taskon, por
 
 neforgeseble utili al la homaro; tiam la traduko estos atinginta sian celon. La esperantistaj pacifistoj ŝuldas grandan
 
-dankon al la tradukinto de la libro, sinjoro Prof. Armand Caumont, kiu entuziasme kaj malegoiste prenis sur sin ĉi tiun la-
-
-boron. Dankon ankaŭ al la Esperantista Literatura Asocio, kiu
+dankon al la tradukinto de la libro, sinjoro Prof. Armand Caumont, kiu entuziasme kaj malegoiste prenis sur sin ĉi tiun laboron. Dankon ankaŭ al la Esperantista Literatura Asocio, kiu
 
 tralegis la manuskripton, dankon ankaŭ al la du altŝatataj
 
@@ -76,9 +70,7 @@ amikinoj de la paco- kaj Esperanto-movadoj, Misses P. H. kaj
 
 de la verko.
 
-i do eliru en la mondon, ĝi donu multe da utilo kaj da bono. Financa profito fluu en la kason de la nove fondita unu-
-
-iĝo: Paco per Esperanto.
+i do eliru en la mondon, ĝi donu multe da utilo kaj da bono. Financa profito fluu en la kason de la nove fondita unuiĝo: Paco per Esperanto.
 
 Dresden 1914
 
@@ -129,13 +121,9 @@ longe malaperintaj, la pensoj neniam plu repensitaj, la sentoj neniam plu resent
 
 entuziasmaj ideoj estis en la malsaĝa, beleta kapo. Ankaŭ tiu
 
-beleteco, pri kiu mia spegulo ne multe memorigas, estas certigata de malnovaj portretoj. Mi povas imagi, kiel enviata es-
+beleteco, pri kiu mia spegulo ne multe memorigas, estas certigata de malnovaj portretoj. Mi povas imagi, kiel enviata estulino povis esti la juna grafino Marta Althaus, kies belecon
 
-tulino povis esti la juna grafino Marta Althaus, kies belecon
-
-oni laŭdis, kaj kiu estis ĉirkaŭata de ĉia lukso. Tamen la strangaj sub ruĝa kovrilo binditaj folioj montras pli multe da me-
-
-lankolio ol da ĝojo pri la vivo. La demando nun estas jena: ĉu
+oni laŭdis, kaj kiu estis ĉirkaŭata de ĉia lukso. Tamen la strangaj sub ruĝa kovrilo binditaj folioj montras pli multe da melankolio ol da ĝojo pri la vivo. La demando nun estas jena: ĉu
 
 efektive mi estis sufiĉe malsaĝa, por ne koni la superecojn de
 
@@ -151,9 +139,7 @@ povas esti kiel vi! svingi la sanktan flagon, kroni mian reĝon
 
 kaj poste morti por la patrujo, la kara.”
 
-Por la efektivigo de tiuj ĉi modestaj pretendoj ne prezentiĝis al mi ia okazo. Ankaŭ alia de mi enviata sorto: esti dis-
-
-ŝirita de leono en cirko, kiel kristana martirino (laŭ enskribo
+Por la efektivigo de tiuj ĉi modestaj pretendoj ne prezentiĝis al mi ia okazo. Ankaŭ alia de mi enviata sorto: esti disŝirita de leono en cirko, kiel kristana martirino (laŭ enskribo
 
 de la 19-a de ), ne estis por mi atingebla, kaj
 
@@ -164,15 +150,11 @@ mi sopiris, neniam estos plenumitaj, ke mia vivo, se mi ĝuste
 
 prijuĝas la aferon, estis malsukceso. Ha, kial mi ne naskiĝis
 
-knabo! (ankaŭ riproĉo ofte kaj vane esprimita kontraŭ la sorto en la ruĝa kajero) — mi tiam estus povinta celi kaj plenu-
-
-mi noblaĵojn. Pri virinaj heroaĵoj la historio raportas nur malmultajn ekzemplojn. Kiel malofte ni sukcesas havi Gra˛ojn
+knabo! (ankaŭ riproĉo ofte kaj vane esprimita kontraŭ la sorto en la ruĝa kajero) — mi tiam estus povinta celi kaj plenumi noblaĵojn. Pri virinaj heroaĵoj la historio raportas nur malmultajn ekzemplojn. Kiel malofte ni sukcesas havi Gra˛ojn
 
 kiel filojn, aŭ dorse transporti niajn edzojn el la Weinsbergaj
 
-pordegoj, aŭ esti alparolitaj de sabrosvingantaj maĝiaroj: ”Vivu Maria Teresia, nia reĝo!” Sed se oni estas viro, oni nur be-
-
-zonas zonumi la glavon kaj rapidi eksteren, por akiri gloron
+pordegoj, aŭ esti alparolitaj de sabrosvingantaj maĝiaroj: ”Vivu Maria Teresia, nia reĝo!” Sed se oni estas viro, oni nur bezonas zonumi la glavon kaj rapidi eksteren, por akiri gloron
 
 kaj laŭrojn — konkeri por si mem tronon kiel Cromwell,
 
@@ -204,10 +186,7 @@ Mia patro estis generalo en la aŭstria armeo kaj estis batalinta ĉe Custozza s
 
 Ha! kiom da militanekdotoj mi devis aŭskulti! Mia bona patro estis tiel fiera pri siaj spertoj dum la militoj kaj parolis kun
 
-tia kontentiĝo pri la plenumitaj militiroj, ke mi nevole kompatis ĉiun viron, kiu ne havis tiajn rememorojn. Kia malg-
-
-
-randigo do de la ina sekso, ke ĝi estas eksigita de tiu grandioza elmontro de la homaj honor- kaj devo-sentoj! … Se iam
+tia kontentiĝo pri la plenumitaj militiroj, ke mi nevole kompatis ĉiun viron, kiu ne havis tiajn rememorojn. Kia malgrandigo do de la ina sekso, ke ĝi estas eksigita de tiu grandioza elmontro de la homaj honor- kaj devo-sentoj! … Se iam
 
 mi ion aŭdis pri la aspiroj de la virinoj al egalrajtoj — sed dum
 
@@ -223,9 +202,7 @@ najbaran regnon — ŝi konkeris tiun aŭ alian landon …”
 
 enerale la historio, kiel oni ĝin montras al la junularo,
 
-fariĝas la ĉefa kaŭzo de la militadmiro. Enradikiĝas ĉe la infanoj la ideo, ke la Sinjoro de la armeoj senĉese ordonas ba-
-
-talojn, ke ili estas, por tiel diri, la veturiloj, per kiuj la sortoj
+fariĝas la ĉefa kaŭzo de la militadmiro. Enradikiĝas ĉe la infanoj la ideo, ke la Sinjoro de la armeoj senĉese ordonas batalojn, ke ili estas, por tiel diri, la veturiloj, per kiuj la sortoj
 
 de la popoloj rulvolvas tra la tempoj; ke ili estas la plenumo
 
@@ -239,9 +216,7 @@ plene kompensataj: por la tuto per la graveco de la rezultoj,
 
 por la aparta individuo per la gloro akirota, aŭ per la konscio,
 
-ke li plenumas plej altan devon. ĉu do ekzistas pli bela morto ol la morto sur batalkampo de honoro, pli nobla senmor-
-
-teco ol tiu de heroo? ĉio ĉi klare montriĝas en ĉiuj lerno- kaj
+ke li plenumas plej altan devon. ĉu do ekzistas pli bela morto ol la morto sur batalkampo de honoro, pli nobla senmorteco ol tiu de heroo? ĉio ĉi klare montriĝas en ĉiuj lerno- kaj
 
 legolibroj. En ili, krom la fakta historio, prezentita nur kiel
 
@@ -251,9 +226,7 @@ kaj poemoj ĉiam raportas nur pri heroaj bataloj. Tio estas
 
 apartenaĵo de patriota edukado. ĉar ĉiu lernanto devas fariĝi
 
-defendanto de sia patrujo, la entuziasmo por tiu lia unua patriota devo devas esti vekata jam en la infano. Oni devas mal-
-
-moligi lian koron kontraŭ la natura abomeno, kiun la teruroj
+defendanto de sia patrujo, la entuziasmo por tiu lia unua patriota devo devas esti vekata jam en la infano. Oni devas malmoligi lian koron kontraŭ la natura abomeno, kiun la teruroj
 
 de la milito povus kaŭzi, rakontante kiel eble plej naive pri la
 
@@ -311,9 +284,7 @@ eklezia institucio. Ni pasigis la vintrajn monatojn en Vieno,
 
 la someron sur familia bieno en malsupra Aŭstrio.
 
-Al miaj edukistinoj kaj instruistoj mi faris grandan plezuron — tion mi bone memoras — ĉar mi estis lernantino inte-
-
-ligenta, havanta bonan memoron, kaj estis precipe ambicia
+Al miaj edukistinoj kaj instruistoj mi faris grandan plezuron — tion mi bone memoras — ĉar mi estis lernantino inteligenta, havanta bonan memoron, kaj estis precipe ambicia
 
 lernantino. Ne povante, kiel mi jam diris, kontentigi mian
 
@@ -339,36 +310,25 @@ libertempo. Mi ĉiufoje konsideris min iom pli saĝa, kiam mi
 
 estis pleniginta mian memoron per nova fakto, nomo aŭ dato
 
-el la estinteco. La pianoludon — kiu ankaŭ estis deviga parto de edukado — mi tute malŝatis kaj kontraŭbatalis. Mi ha-
-
-vis nek talenton, nek deziron por la muziko, kaj mi komprenis, ke per ĝi mi neniam kontentigus mian gloramon. Mi tiel
+el la estinteco. La pianoludon — kiu ankaŭ estis deviga parto de edukado — mi tute malŝatis kaj kontraŭbatalis. Mi havis nek talenton, nek deziron por la muziko, kaj mi komprenis, ke per ĝi mi neniam kontentigus mian gloramon. Mi tiel
 
 longe kaj insiste petegis, ke oni ne mallongigu per senutila
 
 ludadaĉo la valoran tempon, kiun mi intencis dediĉi al miaj
 
-aliaj studoj, ke mia bona patro min liberigis de la muzika servuto. Sed mia onklino tion tre bedaŭris, opiniante, ke sen pia-
+aliaj studoj, ke mia bona patro min liberigis de la muzika servuto. Sed mia onklino tion tre bedaŭris, opiniante, ke sen pianoludado ne ekzistas ia vera klereco.
 
-noludado ne ekzistas ia vera klereco.
-
-La 10-an de mi festis mian deksepan naskiĝtagon. ”Jam dek sep” estas je tiu dato la enskribaĵo en la tag-
-
-
-libro. Tiu ”jam” estas poemo. Ne estas komentario apude, sed
+La 10-an de mi festis mian deksepan naskiĝtagon. ”Jam dek sep” estas je tiu dato la enskribaĵo en la taglibro. Tiu ”jam” estas poemo. Ne estas komentario apude, sed
 
 verŝajne mi intencis diri: ”kaj mi faris ankoraŭ nenion por
 
 senmorteco”. Tiuj ĉi ruĝaj kajeroj nuntempe faras al mi bonan
 
-servon. Ili al mi ebligas priskribi tute detale la pasintajn okazintaĵojn, kiuj restis en mia memoro nur kiel nebulaj kon-
-
-turoj, kaj laŭvorte reprodukti pensojn de longe forgesitajn aŭ
+servon. Ili al mi ebligas priskribi tute detale la pasintajn okazintaĵojn, kiuj restis en mia memoro nur kiel nebulaj konturoj, kaj laŭvorte reprodukti pensojn de longe forgesitajn aŭ
 
 interparoladojn jam de longe silentiĝintajn.
 
-La proksiman karnavalon mi devis esti enkondukata en societon. Sed tiu perspektivo ne tiom min ravis, kiom ĝi ordi-
-
-nare ravas la junulinojn. Mia animo celis ion pli altan ol baltriumfojn. Kion mi celis? Al tia demando mi mem ne estus
+La proksiman karnavalon mi devis esti enkondukata en societon. Sed tiu perspektivo ne tiom min ravis, kiom ĝi ordinare ravas la junulinojn. Mia animo celis ion pli altan ol baltriumfojn. Kion mi celis? Al tia demando mi mem ne estus
 
 povinta respondi. Verŝajne amon … tamen mi tion ne konsciis. ĉiuj ĉi revoj kaj sopiroj al gloro, kiuj ŝveligas la virajn kaj
 
@@ -386,9 +346,7 @@ antaŭekzerco en dancado kaj interparolado, por ke, dum mia
 
 unua karnavala sezono, mi ne aspektu tro timema kaj mallerta.
 
-Sed kio okazis ĉe la unua ”réunion”, kiun mi ĉeestis? Granda, intensega enamiĝo. Kompreneble, li estis husara leŭte-
-
-nanto. La civiluloj ĉeestantaj en la ĉambrego ŝajnis al mi,
+Sed kio okazis ĉe la unua ”réunion”, kiun mi ĉeestis? Granda, intensega enamiĝo. Kompreneble, li estis husara leŭtenanto. La civiluloj ĉeestantaj en la ĉambrego ŝajnis al mi,
 
 kompare kun la militistoj, kiel majskaraboj apud papilioj. Kaj
 
@@ -401,9 +359,7 @@ la plej blindiga. Alta pli ol ses futojn, nigra, krispa hararo, lipharoj alten t
 
 rigardi kaj penetre kaj karese — mallonge, ĉe lia demando:
 
-”ĉu vi estas ankoraŭ libera por la kotiljono, grafino?” mi sentis, ke povas ekzisti aliaj triumfoj same emociantaj kiel la fla-
-
-gosvingado de la virgulino de Orleans, aŭ la sceptrosvingado
+”ĉu vi estas ankoraŭ libera por la kotiljono, grafino?” mi sentis, ke povas ekzisti aliaj triumfoj same emociantaj kiel la flagosvingado de la virgulino de Orleans, aŭ la sceptrosvingado
 
 de la granda Katarina. Kaj li, dudekdujarulo, sendube sentis
 
@@ -490,9 +446,7 @@ Tiucele Arno estis haviginta al si longan forpermeson. Pri eksiĝo el la militse
 posedis sufiĉe grandan havon — sed mia edzo ŝategis sian
 
 
-profesion, kaj mi same. Mi estis fiera pri mia bela husara oficiro kaj plezure antaŭvidis la tempon, kiam li estos promoci-
-
-ita kavaleriestro kolonelo — kaj poste iam guberniestro … Kiu
+profesion, kaj mi same. Mi estis fiera pri mia bela husara oficiro kaj plezure antaŭvidis la tempon, kiam li estos promociita kavaleriestro kolonelo — kaj poste iam guberniestro … Kiu
 
 scias, eble li foje brilos en la patruja historio kiel granda militestro …
 
@@ -504,9 +458,7 @@ tempo de la fianĉineco kaj de la ”miela luno”, mi nun tre bedaŭras. Certe 
 
 iu rebrilo de ili estus fiksita inter la folioj. Sed ne: por mia
 
-ĉagreno kaj miaj doloroj mi trovis sufiĉe da plendoj kaj signoj de penso kaj de ekkrio; pri la aferoj de ĉagreno mi zorge-
-
-me kaj plorĝeme sciigis la kunvivantaron kaj la posteularon,
+ĉagreno kaj miaj doloroj mi trovis sufiĉe da plendoj kaj signoj de penso kaj de ekkrio; pri la aferoj de ĉagreno mi zorgeme kaj plorĝeme sciigis la kunvivantaron kaj la posteularon,
 
 sed la belajn horojn mi silente ĝuegis. Mi ne estis fiera pri mia
 
@@ -526,18 +478,14 @@ dornoj, kardoj, vermoj, bufoj kaj preterlasus ĉiujn florojn kaj
 
 papiliojn.
 
-Tamen mi rememoras: estis ĉarmega epoko, speco de feina sonĝo. Mi ja havis ĉion, kion juna virina koro povas dezi-
-
-ri: amon, riĉecon, rangon, povon — kaj la plimulto estis tiel
+Tamen mi rememoras: estis ĉarmega epoko, speco de feina sonĝo. Mi ja havis ĉion, kion juna virina koro povas deziri: amon, riĉecon, rangon, povon — kaj la plimulto estis tiel
 
 nova, tiel surpriza, tiel miriga! Ni nin reciproke amis freneze, mia Arno kaj mi, per la tuta ardo de nia juneco, plena de
 
 vivo kaj beleco. Kaj krom tio mia brila husaro estis brava,
 
 
-bonkora, noblanima junulo kun mondula klereco kaj gaja humoro (li ja povus esti — kian garantion prezentis la Marien-
-
-bada balo kontraŭ tio? — malbonulo, brutulo) kaj mi ankaŭ
+bonkora, noblanima junulo kun mondula klereco kaj gaja humoro (li ja povus esti — kian garantion prezentis la Marienbada balo kontraŭ tio? — malbonulo, brutulo) kaj mi ankaŭ
 
 estis sufiĉe prudenta kaj bonkora (dum la dirita balo li ja povus enamiĝi en kaprican beletan ansereton). Tiamaniere do
 
@@ -545,9 +493,7 @@ okazis, ke ni estis tute feliĉaj, kaj ke la ruĝe bindita ĉeflibro
 
 restis longatempe malplena.
 
-Haltu! Jen mi vidas gajan enskribon. — Ravoj pri nova patrina indeco. La 1-an de (ĉu ĝi estis novjara do-
-
-naco?) fileto al ni naskiĝis. Tiu okazaĵo kompreneble nin tiom
+Haltu! Jen mi vidas gajan enskribon. — Ravoj pri nova patrina indeco. La 1-an de (ĉu ĝi estis novjara donaco?) fileto al ni naskiĝis. Tiu okazaĵo kompreneble nin tiom
 
 mirigis kaj fierigis, kvazaŭ ni estus la unua paro, kiu ion similan spertis. Pro tio sendube la redaŭrigo de la taglibro. La
 
@@ -557,9 +503,7 @@ mirinde arta kaj literatura. i estas unu el la temoj plej bone
 
 prikantitaj kaj plej ofte pentritaj; estas tiel facile havi pri ĝi
 
-senton mistikan, pieman, kortuŝan, naivan kaj dolĉan — unuvorte poezian. Por nutri tiun senton, ĉiuspecaj poemaroj, ilu-
-
-stritaj revuoj, galerioj de pentraĵoj kaj landkutimaj frazoj de
+senton mistikan, pieman, kortuŝan, naivan kaj dolĉan — unuvorte poezian. Por nutri tiun senton, ĉiuspecaj poemaroj, ilustritaj revuoj, galerioj de pentraĵoj kaj landkutimaj frazoj de
 
 ravo en la rubriko ”Patrina amo”, ”Patrina feliĉo”, ”Patrina
 
@@ -573,9 +517,7 @@ Kompreneble mi en tio ne postrestis. Mia eta karega Ruru
 
 estis por mi la plej grava mirindaĵo. Ha, mia filo — mia plenkreska belega Rudolf — tio, kion mi sentas por vi, paligas tiun
 
-naivan admiron al babies — kompare kun ĝi, tiu blinda, laŭsimia amo de junaj patrinoj estas tiel senvalora kiel suĉinfa-
-
-no, kompare kun homo plene evoluinta.
+naivan admiron al babies — kompare kun ĝi, tiu blinda, laŭsimia amo de junaj patrinoj estas tiel senvalora kiel suĉinfano, kompare kun homo plene evoluinta.
 
 Ankaŭ la juna patro estis tre fiera pri sia posteulo kaj faris
 
@@ -694,9 +636,7 @@ niaj edzinoj, ke ni, viroj, militiras.”
 
 Mi ne scias, kial tiuj ĉi vortoj, kiujn mi jam ofte aŭdis kaj
 
-aprobis, ĉifoje sonoris al miaj oreloj kvazaŭ ”frazo” … Ne estas ĉi tie minacata fajrujo, neniaj barbaraj bandoj staras an-
-
-taŭ la pordegoj — simple politika streĉo inter du ministraroj
+aprobis, ĉifoje sonoris al miaj oreloj kvazaŭ ”frazo” … Ne estas ĉi tie minacata fajrujo, neniaj barbaraj bandoj staras antaŭ la pordegoj — simple politika streĉo inter du ministraroj
 
 … Se do mia edzo entuziasme volas iri al la milito, tio ne okazos pro urĝa neceso protekti edzinon, infanon kaj patrujon,
 
@@ -745,9 +685,7 @@ tiun aserton, la Radetzki-anekdotoj ree plimultiĝis. Mi aŭdis
 
 pri la minacanta militiro nur de la strategia vidpunkto, nome
 
-konsiderojn pri la ŝancoj, kie kaj kiam la malamiko malvenkus, kaj pri la profitoj, kiuj rezultus por ”ni”. La humana vid-
-
-punkto — nome ke, ĉu perdita aŭ gajnita, ĉiu batalo postulas
+konsiderojn pri la ŝancoj, kie kaj kiam la malamiko malvenkus, kaj pri la profitoj, kiuj rezultus por ”ni”. La humana vidpunkto — nome ke, ĉu perdita aŭ gajnita, ĉiu batalo postulas
 
 sennombrajn oferojn de sango kaj de larmoj — neniam estis
 
@@ -809,9 +747,7 @@ Sardinujo postulas, ke Sardinujo senarmiĝu — kion ĝi kompreneble ne faros, k
 
 Mi falis surgenuen — mi ne povis fari alie. Silente, kaj tamen fortege, eliĝis el mia animo al ĉielo la petego: ”Pacon,
 
-pacon!” Arno restarigis min: ”Vi malsaĝulino!” Mi ĉirkaŭprenis lian kolon kaj ekploris. Ne estis doloresprimo, ĉar la mal-
-
-feliĉo ankoraŭ ne estis efektivigita — sed la sciigo min tiel
+pacon!” Arno restarigis min: ”Vi malsaĝulino!” Mi ĉirkaŭprenis lian kolon kaj ekploris. Ne estis doloresprimo, ĉar la malfeliĉo ankoraŭ ne estis efektivigita — sed la sciigo min tiel
 
 forte estis skuinta, ke miaj tremantaj nervoj kaŭzis tiun ĉi
 
@@ -819,9 +755,7 @@ ploreksplodon.
 
 ”Marta, Marta, vi mlerigos,” riproĉis Arno. ”ĉu vi ne
 
-estas mia kuraĝa soldatedzino? ĉu vi forgesas, ke vi estas filino de generalo, edzino de superleŭtenanto kaj” — li finis ri-
-
-detante — ”patrino de kaporalo?”
+estas mia kuraĝa soldatedzino? ĉu vi forgesas, ke vi estas filino de generalo, edzino de superleŭtenanto kaj” — li finis ridetante — ”patrino de kaporalo?”
 
 ”Ne, ne, mia Arno … Mi min mem ne komprenas … estis
 
@@ -866,9 +800,7 @@ pasintan jaron, li ree ĉefus sian armeon, kaj mi, pro Dio, irus
 
 kun li … Ni ambaŭ jam montris, kiamaniere oni traktas tiujn
 
-italojn. Sed la leciono ne sufiĉas al ili, ili deziras duan. Bonege: nia lombard-venecia reĝlando havos tre ŝatindan pligran-
-
-digon per la piemonta lando — mi jam antaŭvidas la eniron
+italojn. Sed la leciono ne sufiĉas al ili, ili deziras duan. Bonege: nia lombard-venecia reĝlando havos tre ŝatindan pligrandigon per la piemonta lando — mi jam antaŭvidas la eniron
 
 de niaj trupoj en Torino.”
 
@@ -905,9 +837,7 @@ Mia koro tremis, sed mi ne povis fari alion ol admiri tiujn
 
 du virojn. Kun kia ĝoja egalanimeco ili parolis pri estonta militiro, kvazaŭ temus pri projektita promenado. Mia kuraĝa
 
-Arno eĉ deziris libervole renkonteniri al la malamiko, ne estante alvokita de la devo, kaj mia grandanima patro konside-
-
-ris tion tute simpla kaj natura. Mi ree kuraĝiĝis. Estu for, mia
+Arno eĉ deziris libervole renkonteniri al la malamiko, ne estante alvokita de la devo, kaj mia grandanima patro konsideris tion tute simpla kaj natura. Mi ree kuraĝiĝis. Estu for, mia
 
 infanaĵa virina senkuraĝeco! Mi devas fariĝi inda je tiuj ĉi
 
@@ -940,17 +870,13 @@ Arno alportis al mi tiun ĉi sciigon.
 
 Li sidiĝis apud mi kaj kviete mnsolis.
 
-”Karulino mia, kuraĝon — trankviliĝu! Ne estas tiel terure … post malmulte da tempo ni revenos hejmen kiel venkin-
-
-toj … Tiam ni ambaŭ estos duoble feliĉaj. Ne ploru, tio disŝiras al mi la koron … mi preskaŭ pentas, ke mi promesis ĉiu-
+”Karulino mia, kuraĝon — trankviliĝu! Ne estas tiel terure … post malmulte da tempo ni revenos hejmen kiel venkintoj … Tiam ni ambaŭ estos duoble feliĉaj. Ne ploru, tio disŝiras al mi la koron … mi preskaŭ pentas, ke mi promesis ĉiu-
 
 okaze kuniri … sed ne, konsideru: se miaj kamaradoj devas
 
 formarŝi, ĉu mi rajtas resti hejme? Vi mem devus honti pri mi
 
-… Iufoje mi ja devos ricevi la fajrobapton — antaŭ ol tio estos okazinta, mi ne povas senti min viro kaj soldato. Nur pri-
-
-pensu, kiel bele estus — se mi revenus — kun tria stelsigno
+… Iufoje mi ja devos ricevi la fajrobapton — antaŭ ol tio estos okazinta, mi ne povas senti min viro kaj soldato. Nur pripensu, kiel bele estus — se mi revenus — kun tria stelsigno
 
 sur la kolumo — eble kun kruco sur la brusto.”
 
@@ -987,9 +913,7 @@ al mia spirito kun du tute malsamaj signifoj. Duone kun la
 
 kutima, historia, patosa, admirinda signifo, duone kun la
 
-naŭziga de la sangaj, brutaj silaboj ”batal” … Jes, batitaj, buĉitaj ili kuŝas sur la kampo, la kompatindaj homoj — kun dis-
-
-starantaj, ruĝaj vundoj — kaj eble inter ili … ĉe tiu penso mi
+naŭziga de la sangaj, brutaj silaboj ”batal” … Jes, batitaj, buĉitaj ili kuŝas sur la kampo, la kompatindaj homoj — kun disstarantaj, ruĝaj vundoj — kaj eble inter ili … ĉe tiu penso mi
 
 laŭtigis krion.
 
@@ -1032,9 +956,7 @@ venis. Via patro ankaŭ tuj alvenos, ne por konsoli, sed por
 
 gratuli: li ĝojegas pro la milito kaj opinias, ke estas bonega
 
-ŝanco por Arno, ke li povas partopreni. Verdire li estas prava … por soldato ne estas pli bona afero ol milito. Tiamanie-
-
-re vi ankaŭ devas ĝnsideri, kara infano — plenumo de
+ŝanco por Arno, ke li povas partopreni. Verdire li estas prava … por soldato ne estas pli bona afero ol milito. Tiamaniere vi ankaŭ devas ĝnsideri, kara infano — plenumo de
 
 ofica devo ĉion superas. Kio devas esti —”
 
@@ -1050,9 +972,7 @@ neŝangebla —”
 
 ĉiu homo estas fiksita jam depost lia naskiĝa horo. Kaj ni preĝos tiom multe kaj fervore por niaj karaj militistoj —”
 
-Mi ne povis diskuti la kontraŭdiron entenatan en la du supozoj: ke la morto povas esti determinita kaj samtempe evi-
-
-tota per preĝoj. Mi mem tion ne komprenis, kaj pro mia edukado, mi havis la konfuzan konscion, ke oni ne rajtas rezoni
+Mi ne povis diskuti la kontraŭdiron entenatan en la du supozoj: ke la morto povas esti determinita kaj samtempe evitota per preĝoj. Mi mem tion ne komprenis, kaj pro mia edukado, mi havis la konfuzan konscion, ke oni ne rajtas rezoni
 
 pri tiaj sanktaj temoj. Se mi estus espriminta tiajn skrupulojn
 
@@ -1064,18 +984,14 @@ pensi pri ili” estas la konvena ordono rilate al la misteroj. Kiel
 
 la kortega kutimo malpermesas adresi demandojn al la reĝo,
 
-estas ankaŭ speco de blasfema rompo de etiketo, se oni provas esplori dogmon. Cetere ”ne pripensi” estas tre facile ple-
-
-numebla ordono, kaj en tiu okazo mi volonte ĝin obeis; mi do
+estas ankaŭ speco de blasfema rompo de etiketo, se oni provas esplori dogmon. Cetere ”ne pripensi” estas tre facile plenumebla ordono, kaj en tiu okazo mi volonte ĝin obeis; mi do
 
 ne komencis diskuton kun onklino, sed kontraŭe alkroĉiĝis al
 
 
 la konsolo entenata en la konsilo pri preĝo. Jes, dum la tuta
 
-daŭro de la foresto de mia edzo, mi tiel piege petegos la protekton de la ĉielo, ke ĝi certe deturnos de Arno ĉiujn alflugan-
-
-tajn kuglojn … Deturnos kien? Al la brusto de aliulo, por kiu
+daŭro de la foresto de mia edzo, mi tiel piege petegos la protekton de la ĉielo, ke ĝi certe deturnos de Arno ĉiujn alflugantajn kuglojn … Deturnos kien? Al la brusto de aliulo, por kiu
 
 sendube iu ankaŭ preĝas? … Kaj kio estis montrita al mi en la
 
@@ -1095,9 +1011,7 @@ plenumos nian peton: Arno restos nevundita.”
 
 ĉi malfeliĉon, por ke vi forigu vian kutiman indiferentecon.”
 
-Ankaŭ pri tio mi ne tute povis konsenti, ke la malkonsento inter Aŭstrio kaj Sardinujo devenanta de la krimuja mili-
-
-to, ĉiuj traktatoj, la starigo de la ultimato kaj la rifuzo de ĝi,
+Ankaŭ pri tio mi ne tute povis konsenti, ke la malkonsento inter Aŭstrio kaj Sardinujo devenanta de la krimuja milito, ĉiuj traktatoj, la starigo de la ultimato kaj la rifuzo de ĝi,
 
 estis aranĝitaj de Dio nur por favore influi mian indiferentan
 
@@ -1105,9 +1019,7 @@ pensmanieron.
 
 Sed estus estinte maldece, esprimi ankaŭ ĉi tiun dubon.
 
-Kiam iu uzas la dian nomon, tio aldonas al la kun ĝi kunligita esprimo certan edifan imunecon. Rilate al la riproĉita indi-
-
-ferenteco, la kulpigo estis iomete rajtigita. La religieco de onklino Maria elvenis el profunda koro, dum mi estis nur su-
+Kiam iu uzas la dian nomon, tio aldonas al la kun ĝi kunligita esprimo certan edifan imunecon. Rilate al la riproĉita indiferenteco, la kulpigo estis iomete rajtigita. La religieco de onklino Maria elvenis el profunda koro, dum mi estis nur su-
 
 praĵe pia. Mia patro estis en tiu rilato tute indiferenta, same
 
@@ -1122,9 +1034,7 @@ respekto kaj piegeco; sed tamen ĉio ĉi estis pli malpli kvazaŭ
 
 plenumo de etiketo konvena al mia rango; mi plenumis la
 
-religiajn devojn kun la sama korekteco, kun kiu mi ĉe la kortegaj baloj dancis laŭ la figuroj de la ”lanciers” kaj faris la kor-
-
-tegan riverencon, kiam la imperiestrino eniris la ĉambregon.
+religiajn devojn kun la sama korekteco, kun kiu mi ĉe la kortegaj baloj dancis laŭ la figuroj de la ”lanciers” kaj faris la kortegan riverencon, kiam la imperiestrino eniris la ĉambregon.
 
 Nia kastela kapelano en malsupra Aŭstrio ne povis ion riproĉi
 
@@ -1148,9 +1058,7 @@ respondeco falas sur tiun potencon, kiu ne dependas de aparta homa volo, kaj kiu
 
 destinojn de la popoloj. Tio do estas la malklara kaj respektata ideo de la milito, kiun havas la plimulto de la homoj, kaj
 
-kiu estis ankaŭ la mia. Mi tute ne sentis abomenon al la militado, sed mi nur suferis je la penso, ke mia amata edzo de-
-
-vos sin elmeti al la danĝero kaj mi resti en soleco kaj maltrankvilo. Mi rememoris ĉiujn miajn malnovajn impresojn de
+kiu estis ankaŭ la mia. Mi tute ne sentis abomenon al la militado, sed mi nur suferis je la penso, ke mia amata edzo devos sin elmeti al la danĝero kaj mi resti en soleco kaj maltrankvilo. Mi rememoris ĉiujn miajn malnovajn impresojn de
 
 la tempo, kiam mi studis historion, por min kuraĝigi kaj entuziasmigi per la penso, ke estas la plej alta homa devo, kiu
 
@@ -1175,9 +1083,7 @@ nenio alia oni legis en la gazetoj, preĝis por nenio alia en la
 
 preĝejoj: kien ajn oni iris, ĉie la samaj ekscititaj vizaĝoj kaj la
 
-samaj viglaj interparoladoj pri la militaj eventualaĵoj. ĉio cetera, kio alitempe interesas la homojn: teatro, arto, aliaj afe-
-
-roj — estis nun konsiderata kiel tute flanka. Oni sentis, kvazaŭ oni ne rajtus pensi pri io alia dum tiu grava, historia oka-
+samaj viglaj interparoladoj pri la militaj eventualaĵoj. ĉio cetera, kio alitempe interesas la homojn: teatro, arto, aliaj aferoj — estis nun konsiderata kiel tute flanka. Oni sentis, kvazaŭ oni ne rajtus pensi pri io alia dum tiu grava, historia oka-
 
 zaĵo. Kaj la diversaj militaj ordonoj kun la konataj fieraj kaj
 
@@ -1187,9 +1093,7 @@ sonoj de muziko kun flirtantaj flagoj; kaj la gazetartikoloj kaj
 
 publikaj paroladoj lojale kaj fervore patriotaj; tiu konstanta
 
-alvoko al virto, honoro, devo, kuraĝo, memofero; tiuj ĉi reciprokaj certigoj, ke oni estas la nacio plej nevenkebla, plej ku-
-
-raĝa, destinita por granda plivastiĝo de potenco, la plej bona
+alvoko al virto, honoro, devo, kuraĝo, memofero; tiuj ĉi reciprokaj certigoj, ke oni estas la nacio plej nevenkebla, plej kuraĝa, destinita por granda plivastiĝo de potenco, la plej bona
 
 kaj plej nobla nacio! ĉio ĉi disvastigas heroan atmosferon,
 
@@ -1203,18 +1107,13 @@ la milito, sed ĉiam nur ĉe la malamiko. Ties malboneco estas
 
 evidenta. Ne konsiderante la neeviteblon de la ĵus komencita militiro kaj la profiton, kiu sendube rezultos de ĝi por la
 
-patrujo, la malvenko de la kontraŭulo estas morala fakto, puno plenumita de la genio de la civilizo … Tiuj italoj, kia mal-
-
-
-laborema, malverdirema, facilanima, fanfarona popolo! Kaj
+patrujo, la malvenko de la kontraŭulo estas morala fakto, puno plenumita de la genio de la civilizo … Tiuj italoj, kia mallaborema, malverdirema, facilanima, fanfarona popolo! Kaj
 
 tiu Louis Napoleon — kia miksaĵo de gloramo kaj intrigemo.
 
 Kiam, la 29-an de aprilo, li publikigis sian militmanifeston
 
-kun la devizo: ”Italujo libera ĝis la Adriatika maro,” kian indignegon tio naskis ĉe ni! Mi tiam permesis al mi fari ri-
-
-marketon, ke vere tio estis sinforgesema, bela ideo, kiu devus
+kun la devizo: ”Italujo libera ĝis la Adriatika maro,” kian indignegon tio naskis ĉe ni! Mi tiam permesis al mi fari rimarketon, ke vere tio estis sinforgesema, bela ideo, kiu devus
 
 plaĉi al italaj patriotoj; sed tuj oni min silentigis. Estis malpermesite tuŝi la dogmon: ”Louis Napoleon estas malbonulo,”
 
@@ -1246,9 +1145,7 @@ disiĝi de ”ni” ne estas batalantoj por libereco, sed nur ribelantoj, kaj ke
 
 estas plene rajtigitaj.
 
-La unuajn tagojn de majo — feliĉe ili estis malvarmaj, pluvaj tagoj, ĉar sunbrila, printempa vetero estus kaŭzinta kon-
-
-traston ankoraŭ pli doloran — formarŝis la regimento, al kiu
+La unuajn tagojn de majo — feliĉe ili estis malvarmaj, pluvaj tagoj, ĉar sunbrila, printempa vetero estus kaŭzinta kontraston ankoraŭ pli doloran — formarŝis la regimento, al kiu
 
 aliĝis Arno. Je la sepa horo matene … ha, la antaŭa nokto estis
 
@@ -1265,9 +1162,7 @@ teruraĵojn?
 
 Arno dormis kviete spirante, kun gaja vizaĝesprimo li kuŝis
 
-tie. Mi estis bruliginta novan kandelon kaj ĝin metinta malantaŭ ŝirmilon, ĉar mi nun ne povis resti en mallumo. Dor-
-
-mi dum tiu lasta nokto mi kompreneble ne povis. Do mi devis almenaŭ la tutan tempon rigardi lian karan vizaĝon. Ves-
+tie. Mi estis bruliginta novan kandelon kaj ĝin metinta malantaŭ ŝirmilon, ĉar mi nun ne povis resti en mallumo. Dormi dum tiu lasta nokto mi kompreneble ne povis. Do mi devis almenaŭ la tutan tempon rigardi lian karan vizaĝon. Ves-
 
 tita per ĉambra robo, mi kuŝis sur mia lito; apogante la kubuton sur la kusenon, la mentonon sur la manplato, mi rigardis
 
@@ -1303,9 +1198,7 @@ horojn plu … tik-tak-tik-tak: senkompate kaj certe la tempo
 
 rapidas al ĉia celo. Tiu indiferenta tik-tak min suferigis. Ankaŭ la kandelo brulis same indiferente malantaŭ sia ŝirmilo,
 
-kiel tikadis la horloĝo kun sia stulta, senmova, bronza Amoro … ĉu do ĉiuj ĉi objektoj ne komprenis, ke tio estas la las-
-
-ta nokto? Miaj larmoplenaj okuloj fermiĝis, la konscio iom
+kiel tikadis la horloĝo kun sia stulta, senmova, bronza Amoro … ĉu do ĉiuj ĉi objektoj ne komprenis, ke tio estas la lasta nokto? Miaj larmoplenaj okuloj fermiĝis, la konscio iom
 
 post iom malaperis kaj, mallevinte la kapon sur la kusenon,
 
@@ -1364,9 +1257,7 @@ mi … mi ne volas ripeti la hieraŭan adiaŭon … Estos iam plezuro por li, ki
 
 ĉeestis la famajn italajn venkojn.”
 
-Mi avide aŭskultis lin. Tiu parolado plena de konfido trankviligis min. Li ja foriris volonte kaj ĝoje — mia ĉagreno es-
-
-tis do egoista, do malrajtigita — tiu penso donos al mi la forton ĝin suferi.
+Mi avide aŭskultis lin. Tiu parolado plena de konfido trankviligis min. Li ja foriris volonte kaj ĝoje — mia ĉagreno estis do egoista, do malrajtigita — tiu penso donos al mi la forton ĝin suferi.
 
 Denove frapo al la pordo.
 
@@ -1507,9 +1398,7 @@ ni ree povas esti kune …
 
 Mia patro estis tre malĝoja. Unu malbona sciigo sekvis la
 
-alian. Unue Montebello, poste Magenta. Ne nur li — tuta Vieno estis malgaja. Komence oni esperis, ke seninterrompaj sci-
-
-igoj pri venko okazigos ornamadon de la domoj per flagoj kaj
+alian. Unue Montebello, poste Magenta. Ne nur li — tuta Vieno estis malgaja. Komence oni esperis, ke seninterrompaj sciigoj pri venko okazigos ornamadon de la domoj per flagoj kaj
 
 kantadon de Te deum; sed kontraŭe: la flagoj flirtis kaj la pastroj kantis en Torino … Tie oni diris: ”Sinjoro Dio, mi laŭdas
 
@@ -1648,9 +1537,7 @@ La barono danke akceptis mian donacon kaj kompleze sciigis min pri la agadoj de 
 
 aŭdi, kiom da bono fariĝis. Jen venis la poŝtisto kun leteroj
 
-anoncantaj, ke du puŝveturiloj plenaj de sendaĵoj el la provincoj estas transdonotaj. Mi sidiĝis sur sofon, por atendi la en-
-
-porton de la pakaĵoj. Sed oni ilin metis en alian ĉambron.
+anoncantaj, ke du puŝveturiloj plenaj de sendaĵoj el la provincoj estas transdonotaj. Mi sidiĝis sur sofon, por atendi la enporton de la pakaĵoj. Sed oni ilin metis en alian ĉambron.
 
 Tiam eniris tre maljuna sinjoro, kiu laŭ sintenado ŝajnis esti
 
@@ -1662,9 +1549,7 @@ kaj sidiĝante sur seĝon apud la tablo, ”permesu, ke mi ankaŭ
 
 iomete kunhelpu en via bonfarado”. Li prezentis bankbileton
 
-de cent guldenoj. ”Mi konsideras vin ĉiujn, kiuj tion ĉi organizas, veraj anĝeloj … Vidu, mi estas ekssoldato (marŝalo-leŭ-
-
-tenanto Z., li aldonis, sin prezentante), kaj mi povas juĝi, kia
+de cent guldenoj. ”Mi konsideras vin ĉiujn, kiuj tion ĉi organizas, veraj anĝeloj … Vidu, mi estas ekssoldato (marŝalo-leŭtenanto Z., li aldonis, sin prezentante), kaj mi povas juĝi, kia
 
 grandega bono tio estas por la kompatindaj homoj tie batalantaj … Mi ĉeestis la militirojn de la jaroj 9 kaj 13 — tiam ne
 
@@ -1745,9 +1630,7 @@ Nun mi daŭrigis mian vojon. La amikino, kiun mi intencis
 viziti, loĝis tute proksime de la parlamentejo sur Kohlmarkt.
 
 
-Survoje mi eniris libro- kaj artaĵvendejon por aĉeti novan karton de supra ltalujo; la mia estis jam tute truita per la flag-
-
-pingloj. ĉeestis krom mi ankaŭ aliaj aĉetantoj. ĉiuj postulis
+Survoje mi eniris libro- kaj artaĵvendejon por aĉeti novan karton de supra ltalujo; la mia estis jam tute truita per la flagpingloj. ĉeestis krom mi ankaŭ aliaj aĉetantoj. ĉiuj postulis
 
 kartojn, skemojn kaj tiuspecajn objektojn. Nun estis mia vico.
 
@@ -1779,15 +1662,11 @@ la bono de la lando dum tridek jaroj … ”Via negoco do ne
 
 prosperas?” mi nun laŭte diris.
 
-”Ne nur la mia. ĉiuj, preskaŭ ĉiuj, via sinjorina moŝto,” respondis la libristo. ”Esceptante la militajn liverantojn; ne es-
-
-tas komercisto, al kiu la milito ne alportas gravan malutilon.
+”Ne nur la mia. ĉiuj, preskaŭ ĉiuj, via sinjorina moŝto,” respondis la libristo. ”Esceptante la militajn liverantojn; ne estas komercisto, al kiu la milito ne alportas gravan malutilon.
 
 ĉio haltas: la laboro en la fabrikejoj, la laboro sur la kampoj;
 
-sennombraj homoj estas senigitaj de gajno kaj pano. La monpaperoj falas, la aĝio supreniras, ĉiu deziro al entrepreno mal-
-
-aperas, multaj firmoj bankrotas — unuvorte, estas mizero —
+sennombraj homoj estas senigitaj de gajno kaj pano. La monpaperoj falas, la aĝio supreniras, ĉiu deziro al entrepreno malaperas, multaj firmoj bankrotas — unuvorte, estas mizero —
 
 mizero!”
 
@@ -1812,9 +1691,7 @@ honoris, kaj ŝi tute ne dubis pri ilia reveno.
 
 ŝi min akceptis brakomalferme.
 
-”Bonan tagon, Marta, estas tre afable de vi, ke vi min vizitas. — Sed vi aspektas tre pala kaj korpremata … ĉu vi rice-
-
-vis malbonan sciigon de la militscenejo?”
+”Bonan tagon, Marta, estas tre afable de vi, ke vi min vizitas. — Sed vi aspektas tre pala kaj korpremata … ĉu vi ricevis malbonan sciigon de la militscenejo?”
 
 ”Ne, dank’al Dio. Sed la tuta afero estas tiel malĝoja —”
 
@@ -1855,9 +1732,7 @@ malrapida, nun ili havos ŝancon —”
 
 ”ĉu ili ĉiuj bonfartas?”
 
-”Verdire de longe ne. Sed vi scias, kiel ofte la poŝtaj komunikoj estas interrompitaj, kaj kiam oni estas laca post mar-
-
-ŝado aŭ batalado, oni ne ŝatas skribi leteron. Mi estas tute
+”Verdire de longe ne. Sed vi scias, kiel ofte la poŝtaj komunikoj estas interrompitaj, kaj kiam oni estas laca post marŝado aŭ batalado, oni ne ŝatas skribi leteron. Mi estas tute
 
 trankvila. Kiel Ludwig, tiel ankaŭ miaj fratoj portas sanktigitajn amuletojn — Panjo mem ilin al ili ĉirkaŭmetis …”
 
@@ -1966,15 +1841,11 @@ Mi min interrompis por ĉirkaŭpreni mian amikinon.
 
 Per voĉo sufokita de larmoj mi daŭrigis la legadon.
 
-”Via edzo estas nevundita, kaj mi ankaŭ. Ho, kial la malamika kuglo ne prefere min trafis! Mi envias al Karl lian he-
-
-roan morton — li falis je la komenco de la batalo, ne sciante
+”Via edzo estas nevundita, kaj mi ankaŭ. Ho, kial la malamika kuglo ne prefere min trafis! Mi envias al Karl lian heroan morton — li falis je la komenco de la batalo, ne sciante
 
 ke ĝi ankaŭ estas perdita. Tio estas treege maldolĉa. Mi vidis
 
-lin falanta, ĉar ni rajdis kune. Mi tuj deĉevaliĝis, por lin relevi — nur unu rigardo kaj li mortis. La kuglo estis penetrin-
-
-ta en lian koron aŭ pulmon; estis rapida kaj sendolora morto. Kiom da aliaj devis suferi dum horoj kaj meze de la bruo
+lin falanta, ĉar ni rajdis kune. Mi tuj deĉevaliĝis, por lin relevi — nur unu rigardo kaj li mortis. La kuglo estis penetrinta en lian koron aŭ pulmon; estis rapida kaj sendolora morto. Kiom da aliaj devis suferi dum horoj kaj meze de la bruo
 
 de la batalo forlasitaj atendi, ĝis kiam la morto ilin liberigos,
 
@@ -1999,9 +1870,7 @@ Mi estis reveninta en mian knabinan hejmon kun mia malgranda Rudolf. Ok tagojn p
 
 mia familio transloĝiĝis al Grumitz, nia kampobieno en malsupra Aŭstrio, kaj mi kune kun ĝi. Sola mi ja malesperus. Ili
 
-nun estis ĉirkaŭ mi, kiel antaŭ mia edziniĝo: mia patro, onklino Maria, mia malgranda frato kaj miaj du prospere kres-
-
-kantaj fratinoj. Ili ĉiuj plej eble penis kvietigi mian ĉagrenon
+nun estis ĉirkaŭ mi, kiel antaŭ mia edziniĝo: mia patro, onklino Maria, mia malgranda frato kaj miaj du prospere kreskantaj fratinoj. Ili ĉiuj plej eble penis kvietigi mian ĉagrenon
 
 kaj kondutis kontraŭ mi kun speco de respektego, kiun mi tre
 
@@ -2013,9 +1882,7 @@ la sango, kiun la soldatoj verŝis sur la altaro de la patrujo, la
 
 larmoj verŝitaj sur la sama altaro de la senigitaj soldatpatrinoj, edzinoj kaj fianĉinoj estas ja alia sankta oferverŝo. Estis
 
-do dolĉa fiero — konscio, ke ĝi prezentas, por tiel diri, militistan indecon, esti perdinta amatan edzon sur la honorkam-
-
-po, kiu plej bone helpis min, elteni mian doloron. Kaj mi ne
+do dolĉa fiero — konscio, ke ĝi prezentas, por tiel diri, militistan indecon, esti perdinta amatan edzon sur la honorkampo, kiu plej bone helpis min, elteni mian doloron. Kaj mi ne
 
 estis la sola. Kiel multaj, multaj homoj en la tuta lando estis
 
@@ -2050,15 +1917,11 @@ kazo la demando estas pri Aŭstrio.”
 
 ”Kaj ĉu ĝi ne konsistas nur el apartaj homoj?”
 
-”Mia infano, regno, ŝtato vivas vivon pli longan kaj pli gravan ol la individuoj. Tiuj ĉi malaperas, generacio post gene-
-
-racio, kaj la regno daŭrigas kreski; ĝi altiĝas al gloro, grandeco
+”Mia infano, regno, ŝtato vivas vivon pli longan kaj pli gravan ol la individuoj. Tiuj ĉi malaperas, generacio post generacio, kaj la regno daŭrigas kreski; ĝi altiĝas al gloro, grandeco
 
 kaj potenco, aŭ ĝi malaltiĝas, velkas kaj malaperas, se ĝi estas venkita de aliaj regnoj. Tial la plej grava kaj plej alta devo
 
-de ĉiu aparta ŝtatano estas la konservado de la ekzisto, grandeco kaj bonstato de la regno, pro kiu li ĉiam devas esti pre-
-
-ta morti.”
+de ĉiu aparta ŝtatano estas la konservado de la ekzisto, grandeco kaj bonstato de la regno, pro kiu li ĉiam devas esti preta morti.”
 
 Tiujn vortojn mi enpresis en mian memoron por enskribi
 
@@ -2076,16 +1939,12 @@ malfeliĉo mem estas parto de ĝi.
 
 Onklino Maria havis ankoraŭ aliajn konsolojn por mi. ”Ne
 
-ploru, kara infano,” ŝi diris, kiam ŝi trovis min enprofundiĝinta en funebro. ”Ne estu tiel egoista priplendi tiun, kiu es-
-
-tas nun tiel feliĉa. Li estas inter la feliĉeguloj kaj benante rigardas malsupren al vi. Post kelkaj rapide forfluantaj teraj
+ploru, kara infano,” ŝi diris, kiam ŝi trovis min enprofundiĝinta en funebro. ”Ne estu tiel egoista priplendi tiun, kiu estas nun tiel feliĉa. Li estas inter la feliĉeguloj kaj benante rigardas malsupren al vi. Post kelkaj rapide forfluantaj teraj
 
 jaroj, vi lin retrovos en lia plena gloro. Por tiuj, kiuj mortas sur
 
 
-batalkampo, la ĉielo pretigas siajn plej belajn loĝejojn. Feliĉaj tiuj, kiuj estas forvokataj en la momento, kiam ili plenu-
-
-mas sanktan devon. Mortanta soldato preskaŭ atingas la meriton de mortanta martiro.”
+batalkampo, la ĉielo pretigas siajn plej belajn loĝejojn. Feliĉaj tiuj, kiuj estas forvokataj en la momento, kiam ili plenumas sanktan devon. Mortanta soldato preskaŭ atingas la meriton de mortanta martiro.”
 
 ”Mi do devas ĝoji, ke Arno —”
 
@@ -2109,9 +1968,7 @@ Kiel kuraĝige — kvankam dolorige — estis impresinta min
 
 la granda funebra soleno, kiun mi ĉeestis en la ĉefpreĝejo
 
-Sankta Stefano, en la tago antaŭ nia foriro. Estis la De Profundis por niaj militistoj mortintaj en fremda lando kaj tie ente-
-
-rigitaj. En la mezo de la preĝejo staris alta katafalko ĉirkaŭata
+Sankta Stefano, en la tago antaŭ nia foriro. Estis la De Profundis por niaj militistoj mortintaj en fremda lando kaj tie enterigitaj. En la mezo de la preĝejo staris alta katafalko ĉirkaŭata
 
 de centoj da brulantaj vakskandeloj kaj ornamita per militistaj emblemoj, standardoj, armiloj ktp. De la ˛orejo sonoris la
 
@@ -2119,15 +1976,11 @@ kortuŝe kantata requiem, kaj la ĉeestantoj — plej multe virinoj nigre vestit
 
 nur pro unu, kiun ŝi estis perdinta, sed pro ĉiuj aliaj, kiuj same mortis: ili ja ĉiuj, la kompatindaj, bravaj militfratoj, kune
 
-fordonis sian vivon por ni ĉiuj, t. e. por sia lando, por la honoro de la nacio. Kaj la vivantaj soldatoj, kiuj ĉeestis tiun sole-
-
-non — ĉiuj generaloj kaj oficiroj restintaj en Vieno ĉeestis, kaj
+fordonis sian vivon por ni ĉiuj, t. e. por sia lando, por la honoro de la nacio. Kaj la vivantaj soldatoj, kiuj ĉeestis tiun solenon — ĉiuj generaloj kaj oficiroj restintaj en Vieno ĉeestis, kaj
 
 kelkaj rotoj da soldatoj plenigis la malantaŭaĵon — ĉiuj ĉi estis
 
-pretaj senhezite, senmurmure, sentime, sekvi siajn mortintajn kamaradojn … Jes, kune kun la bonodorfumo, la sonora-
-
-do kaj la orgensonoj, kun la larmoj verŝitaj pro komuna doloro, sendube agrabla ofero leviĝis al la ĉielo, kaj la Sinjoro de
+pretaj senhezite, senmurmure, sentime, sekvi siajn mortintajn kamaradojn … Jes, kune kun la bonodorfumo, la sonorado kaj la orgensonoj, kun la larmoj verŝitaj pro komuna doloro, sendube agrabla ofero leviĝis al la ĉielo, kaj la Sinjoro de
 
 la armeoj certe superŝutis tiujn per sia beno, por kiuj ĉi tiu
 
@@ -2147,9 +2000,7 @@ tiun pacon; al kio mi respondis, ke ĉiuokaze estas ĝojige pensi, ke la malbona
 
 patro nepre volis doni al mi senkulpigajn kialojn:
 
-”Vi ne rajtas kredi, ke ni timas … kvankam ŝajnas, ke ni faris cedeman kontrakton, ni nin ne senhonorigas kaj bone sci-
-
-as, kion ni faras. Se ĝi estus nur afero nia, ni ne estus cedintaj,
+”Vi ne rajtas kredi, ke ni timas … kvankam ŝajnas, ke ni faris cedeman kontrakton, ni nin ne senhonorigas kaj bone scias, kion ni faras. Se ĝi estus nur afero nia, ni ne estus cedintaj,
 
 kaŭze de la negrava malsukceso en Solferino. Ho, ne! Ni nur
 
@@ -2215,17 +2066,13 @@ La tempo pasinta laŭkutime efikis, iom post iom kvietigante mian doloron. La ma
 
 en melankolion, la melankolio en indiferentecon, kaj tiu fine
 
-en renovigitan vivĝojon. Iun matenon mi vekiĝis kun la konscio, ke mi ja troviĝas en enviinda, feliĉon promesanta situa-
-
-cio: dudektrijara, bela, riĉa, nobela, libera, patrino de ĉarma
+en renovigitan vivĝojon. Iun matenon mi vekiĝis kun la konscio, ke mi ja troviĝas en enviinda, feliĉon promesanta situacio: dudektrijara, bela, riĉa, nobela, libera, patrino de ĉarma
 
 knabo, anino de amema familio — ĉu tio ne sufiĉas por ĝui la
 
 vivon?
 
-La mallonga jaro de mia edzineca vivo kuŝis post mi kvazaŭ sonĝo. Jes — mi estis treege enamiĝinta al mia bela hu-
-
-saro; jes — la disiĝo faris al mi grandan ĉagrenon, la perdo
+La mallonga jaro de mia edzineca vivo kuŝis post mi kvazaŭ sonĝo. Jes — mi estis treege enamiĝinta al mia bela husaro; jes — la disiĝo faris al mi grandan ĉagrenon, la perdo
 
 sovaĝan doloron — sed tio estis nun pasinta. Mia amo ne estis tiel intime kunligita kun la vivo de mia animo, ke mi ne
 
@@ -2266,9 +2113,7 @@ Mi neniam plu nomis la infanon ”Ruru” aŭ ”kaporalo,” la
 
 infanaj ludoj de la enamiĝintaj gepatroj estis pasintaj; la etulo
 
-fariĝis mia ”filo Rudolf,” la sankta centro de ĉiuj miaj penado, espero kaj amo. Por estonte povi esti por li bona instru-
-
-antino — aŭ almenaŭ por esti kapabla sekvi liajn studojn kaj
+fariĝis mia ”filo Rudolf,” la sankta centro de ĉiuj miaj penado, espero kaj amo. Por estonte povi esti por li bona instruantino — aŭ almenaŭ por esti kapabla sekvi liajn studojn kaj
 
 esti por li intelekta kamaradino, mi volis mem akiri kiel eble
 
@@ -2280,9 +2125,7 @@ mian estinte preferatan studon de la historio. Dum la lasta
 
 tempo, kiam la milito postulis tiom da oferoj de mi kaj de
 
-miaj samtempuloj, mia antaŭa entuziasmo treege malvarmiĝis, kaj mi deziris ĝin revarmigi per taŭga legado. Kaj efek-
-
-tive ĝi kelkfoje havigis al mi iom da konsolo, kiam, leginte
+miaj samtempuloj, mia antaŭa entuziasmo treege malvarmiĝis, kaj mi deziris ĝin revarmigi per taŭga legado. Kaj efektive ĝi kelkfoje havigis al mi iom da konsolo, kiam, leginte
 
 kelkajn paĝojn de batalraportoj kaj la aldonitajn glorigojn de
 
@@ -2295,17 +2138,13 @@ ne povis plene retrovi la sentojn de mia knabineco, kiam mi
 
 volis simili al la virgulino de Orléans. Multaj el la legitaj fieraj
 
-laŭdadoj, akompanantaj la batalpriskribojn, ŝajnis al mi neĝustaj kaj nerealaj, kiam mi samtempe prezentis al mi la teru-
-
-raĵojn de la batalo — tiel falsaj kiel ladaj moneroj, ricevitaj kiel
+laŭdadoj, akompanantaj la batalpriskribojn, ŝajnis al mi neĝustaj kaj nerealaj, kiam mi samtempe prezentis al mi la teruraĵojn de la batalo — tiel falsaj kiel ladaj moneroj, ricevitaj kiel
 
 pago por vera perlo. ĉu la perlo ”vivo” estas honeste pagata
 
 per la ladaj frazoj de la historiaj postmortaj laŭdadoj?
 
-Mi baldaŭ estis elĉerpinta la provizon de la historiaj verkoj en la libraro. Mi petis nian libriston, ke li sendu al mi no-
-
-van historian verkon por ekzameno. Li sendis ”History of Civilisation” de Thomas Buckle. ”La verko ne estas finita,” skribis
+Mi baldaŭ estis elĉerpinta la provizon de la historiaj verkoj en la libraro. Mi petis nian libriston, ke li sendu al mi novan historian verkon por ekzameno. Li sendis ”History of Civilisation” de Thomas Buckle. ”La verko ne estas finita,” skribis
 
 la libristo, ”sed la du senditaj volumoj, destinitaj kiel enkonduko, estas per si mem tutaĵo, kaj ilia apero faris grandan
 
@@ -2315,9 +2154,7 @@ aŭtoro, oni diras, fondis per ĝi novan komprenon de historio.”
 
 Efektive, jes: tute novan. Kiam mi estis leginta kaj releginta
 
-tiujn du volumojn, mi sentis kiel iu, kiu ĉiam loĝinta en mallarĝa valo, por la unua fojo estas kondukata sur unu el la ĉir-
-
-kaŭantaj suproj, de kiu vidiĝas vasta kamparo, kovrita per
+tiujn du volumojn, mi sentis kiel iu, kiu ĉiam loĝinta en mallarĝa valo, por la unua fojo estas kondukata sur unu el la ĉirkaŭantaj suproj, de kiu vidiĝas vasta kamparo, kovrita per
 
 konstruaĵoj kaj ĝardenoj, kaj limigita de senfina maro. Mi ne
 
@@ -2366,9 +2203,7 @@ mia konv. Eĉ dum mia mallonga vivo tiu malfortiĝo okazis; kaj se mi ofte estis
 
 malkuraĝon, kredante ke mi sola estas kulpa de tia krimo, mi
 
-nun ekkonis, ke tio estis en mi nur malforta resono de la spirito de la epoko, ke scienculoj kaj pensemuloj kiel ĉi tiu his-
-
-toriisto, ke sennombraj homoj kune kun li perdis la antaŭan
+nun ekkonis, ke tio estis en mi nur malforta resono de la spirito de la epoko, ke scienculoj kaj pensemuloj kiel ĉi tiu historiisto, ke sennombraj homoj kune kun li perdis la antaŭan
 
 admiron al la milito, kiu —kiel ĝi estis fazo de mia infaneco
 
@@ -2395,15 +2230,11 @@ unua verko de Buckle donis al mi guston al pripensado kaj
 
 havigis al mi la ĝojon de plivastigita vido de la mondo. Tion
 
-mi nun deziris ĝui pli kaj pli, kaj pro tio mi legis ankaŭ multajn aliajn librojn, verkitajn en la sama spirito. Kaj la intere-
-
-so, la plezuro, kiun mi trovis en tiaj studoj kunhelpis min eniri la trian fazon — nome forigi la melankolion. Sed kiam la
+mi nun deziris ĝui pli kaj pli, kaj pro tio mi legis ankaŭ multajn aliajn librojn, verkitajn en la sama spirito. Kaj la intereso, la plezuro, kiun mi trovis en tiaj studoj kunhelpis min eniri la trian fazon — nome forigi la melankolion. Sed kiam la
 
 lasta aliiĝo okazis en mi, kiam la ĝojo de la vivo denove vekiĝis, tiam subite la libroj ne plu sufiĉis al mi, tiam mi subite
 
-komprenis, ke etnografio kaj antropologio kaj kompara mitologio kaj aliaj -logioj kaj -grafioj tute ne kapablus konten-
-
-tigi miajn sopirojn, ke por juna virino en mia situacio la vivo
+komprenis, ke etnografio kaj antropologio kaj kompara mitologio kaj aliaj -logioj kaj -grafioj tute ne kapablus kontentigi miajn sopirojn, ke por juna virino en mia situacio la vivo
 
 pretigas ankaŭ aliajn pli belajn florojn de feliĉo, al kiuj mi nur
 
@@ -2416,9 +2247,7 @@ en la mondon, kaj mi malfermis miajn salonojn al la viena
 societo.
 
 
-Marta, grafino Dotzky, riĉa, juna vidvino, sub tiu multpromesanta nomo mi troviĝis en la nomaro de la ”granda mond-
-
-komedio”. Kaj mi devas konfesi, ke tiu rolo plaĉis al mi. Ne
+Marta, grafino Dotzky, riĉa, juna vidvino, sub tiu multpromesanta nomo mi troviĝis en la nomaro de la ”granda mondkomedio”. Kaj mi devas konfesi, ke tiu rolo plaĉis al mi. Ne
 
 estas malgranda plezuro, ricevi respektesprimojn de ĉiuj flankoj, esti festata, dorlotata, superŝutata per honoroj de la tuta
 
@@ -2446,9 +2275,7 @@ kiu ”tie supre min atendas”, ĉar, se dum la mallongaj teraj
 
 jaroj, kiuj apartigis min de la tombo, mi alprenus duan edzon
 
-— eventualaĵo dezirita de onklino Maria mem — la agrableco de la ĉiela revido kun la unua estus pro tio treege malpli-
-
-igita.
+— eventualaĵo dezirita de onklino Maria mem — la agrableco de la ĉiela revido kun la unua estus pro tio treege malpliigita.
 
 ŝajnis, ke ĉiuj ĉirkaŭ mi estis forgesintaj la ekziston de
 
@@ -2458,9 +2285,7 @@ doloron pri li — lian figuron ĝi ne estis elviŝinta. Oni povas
 
 ĉesi funebri pri siaj mortintoj — la funebro ne dependas de
 
-la volo — sed oni ne rajtas ilin forgesi. Mi konsideris tiun silenton de mia ĉirkaŭantaro pri la martinto kiel duan morti-
-
-gon, kaj volis des pli multe pensi pri li. Mi prenis sur min la
+la volo — sed oni ne rajtas ilin forgesi. Mi konsideris tiun silenton de mia ĉirkaŭantaro pri la martinto kiel duan mortigon, kaj volis des pli multe pensi pri li. Mi prenis sur min la
 
 devon, ĉiutage paroli kun eta Rudolf pri lia patro, kaj en sia
 
@@ -2481,9 +2306,7 @@ la amindumantoj. Sed strange! Kvankam mi ĝojis vidi aron da
 
 amindumantoj ĉirkaŭ mi, neniu el ili min forte impresis. Barilo preskaŭ neforigebla estis inter ili kaj mi. Kaj tiu barilo
 
-stariĝis dum la tri jaroj de mia soleca studado kaj pripensado. ĉiuj ĉi brilaj junaj sinjoroj, kies vivinteresoj ĉefe konsis-
-
-tis el sporto, ludado, baleto, kortega babilado kaj maksimume
+stariĝis dum la tri jaroj de mia soleca studado kaj pripensado. ĉiuj ĉi brilaj junaj sinjoroj, kies vivinteresoj ĉefe konsistis el sporto, ludado, baleto, kortega babilado kaj maksimume
 
 el profesia ambicio — la plimulto estis militistoj — havis neniun ideon pri la veroj, kiujn mi vidis en miaj libroj kaj tiel
 
@@ -2552,9 +2375,7 @@ literaturistoj kaj artistoj, en diskutadoj eterne samaj: ĉe kiu
 
 oni dancis hieraŭ, kaj ĉe kiu oni dancos morgaŭ — ĉu ĉe
 
-Schwarzenberg, ĉe Pallavicini aŭ ĉe la kortego — kiujn pasiojn inspiras la baronino Pacher, kiun aspiranton grafino Palf-
-
-fy rifuzis, kiom da bienoj posedas princo Croy, de kia ”nasko”
+Schwarzenberg, ĉe Pallavicini aŭ ĉe la kortego — kiujn pasiojn inspiras la baronino Pacher, kiun aspiranton grafino Palffy rifuzis, kiom da bienoj posedas princo Croy, de kia ”nasko”
 
 estas la juna Almasi, ĉu Festetics aŭ Wenkheim, kaj ĉu tiu
 
@@ -2671,27 +2492,19 @@ reganta familio) lin al si katenas per amaj ligiloj — pro tio li
 
 ne edziĝos. Lia regimento nur de nelonge alvenis ĉi tien, kaj
 
-tial oni ankoraŭ ne ofte lin vidis en societo — li ankaŭ, mi supozas, tute ne ŝatas balojn kaj tiuspecajn amuzadojn. Mi ko-
-
-natiĝis kun li en la nobela kazino, kie li ĉiutage pasigas kelkajn horojn; sed plej ofte li estas enprofundiĝinta en gazetojn
+tial oni ankoraŭ ne ofte lin vidis en societo — li ankaŭ, mi supozas, tute ne ŝatas balojn kaj tiuspecajn amuzadojn. Mi konatiĝis kun li en la nobela kazino, kie li ĉiutage pasigas kelkajn horojn; sed plej ofte li estas enprofundiĝinta en gazetojn
 
 en la legoĉambro, aŭ okupata per ŝakludo kun la plej bonaj
 
-ludantoj. Mi miris, vidante lin ĉi tie — sed, ĉar la dommastrino estas lia kuzino, lia mallonga ĉeesto ĉe la balo fariĝas kom-
-
-prenebla — li jam estas for. Kiam li estis adiaŭinta vin, mi vidis lin foriri.”
+ludantoj. Mi miris, vidante lin ĉi tie — sed, ĉar la dommastrino estas lia kuzino, lia mallonga ĉeesto ĉe la balo fariĝas komprenebla — li jam estas for. Kiam li estis adiaŭinta vin, mi vidis lin foriri.”
 
 ”ĉu vi lin prezentis al aliaj sinjorinoj?”
 
 ”Ne, nur al vi. Sed pro tio vi ne rajtas imagi, ke li de malproksime enamiĝis, kaj tial deziris konatiĝi kun vi: — ’ĉu vi
 
-ne povas diri al mi,’ li min demandis, ’ĉu grafino Dotzky, naskita Althaus — verŝajne via parencino — estas tie ĉi? Mi de-
+ne povas diri al mi,’ li min demandis, ’ĉu grafino Dotzky, naskita Althaus — verŝajne via parencino — estas tie ĉi? Mi devas paroli kun ŝi.’ — ’Jes,’ mi respondis, montrante vin al li ’tie
 
-vas paroli kun ŝi.’ — ’Jes,’ mi respondis, montrante vin al li ’tie
-
-en tiu angulo, sur la sofo — blue vestita.’ — ’Ha tiu? Bonvolu prezenti min al ŝi.’ — Tion mi komplezerne faris, — ne su-
-
-spektante, ke mi per tio vin maltrankviligos.”
+en tiu angulo, sur la sofo — blue vestita.’ — ’Ha tiu? Bonvolu prezenti min al ŝi.’ — Tion mi komplezerne faris, — ne suspektante, ke mi per tio vin maltrankviligos.”
 
 ”Ne diru sensencaĵon, Konrad — mian trankvilon oni ne
 
@@ -2729,9 +2542,7 @@ ne plu deziris danci, mi sentis min laca kaj sopiris al soleco.
 
 Kial? … ĉu certe ne, por povi senĝene pensi pri Tilling? … Nu,
 
-jes — ĉar je noktmezo mi ankoraŭ enskribis en la ruĝajn kajerojn la supre cititan interparoladon, aldonante la jenajn ri-
-
-markojn: ”Interesa homo, tiu Tilling … La altranga virino, kiu
+jes — ĉar je noktmezo mi ankoraŭ enskribis en la ruĝajn kajerojn la supre cititan interparoladon, aldonante la jenajn rimarkojn: ”Interesa homo, tiu Tilling … La altranga virino, kiu
 
 lin amas, eble nun pensas pri li … aŭ eble li ĵus genufleksas
 
@@ -2800,13 +2611,9 @@ Arno Dotzky.”
 
 ”Vi forprenas ŝtonon de mia koro. Rakontu.”
 
-”Mi ne ripetos al vi la sensignifan frazon, per kiu oni kutimas konsoli la postvivantojn de soldatoj: ’Li mortis kiel he-
+”Mi ne ripetos al vi la sensignifan frazon, per kiu oni kutimas konsoli la postvivantojn de soldatoj: ’Li mortis kiel heroo’”; ĉar mi ne bone komprenas, kion tio signifas; — sed la
 
-roo’”; ĉar mi ne bone komprenas, kion tio signifas; — sed la
-
-veran konsolon mi povas prezenti al vi: li mortis ne pensante pri morto. Li de la komenco estis konvinkita, ke neniu mal-
-
-bono trafos lin. Ni ofte estis kune, kaj li ofte rakontis al mi pri
+veran konsolon mi povas prezenti al vi: li mortis ne pensante pri morto. Li de la komenco estis konvinkita, ke neniu malbono trafos lin. Ni ofte estis kune, kaj li ofte rakontis al mi pri
 
 sia familia feliĉo, montris al mi la portreton de sia juna, bela
 
@@ -2819,9 +2626,7 @@ de la antaŭaj scenoj — io tia estas nerakontebla. Militemaj
 
 viroj en mezo de la pulvofumo kaj de la kuglohajlo estas kaptataj de tia deliro, ke ili efektive ne scias, kio okazas ĉirkaŭe.
 
-Dotzky estis tia viro. Liaj okuloj brilegis, li celis per firma mano; li estis en plena milita ebrieco, tion mi — sobrulo — po-
-
-vis vidi. Tiam alflugis grenadkuglo kaj falis kelkajn paŝojn for
+Dotzky estis tia viro. Liaj okuloj brilegis, li celis per firma mano; li estis en plena milita ebrieco, tion mi — sobrulo — povis vidi. Tiam alflugis grenadkuglo kaj falis kelkajn paŝojn for
 
 de ni. Kiam la monstro krevis, dek homoj falis — inter ili
 
@@ -2841,9 +2646,7 @@ se lia stato estus estinta nur sveno kaj ne morto — oni ne povis timi, ke li r
 
 da rajdantoj rapide alkuris, kiuj ĉi tiujn falintojn superrajdos
 
-— feliĉa la senkonsciulo! Lia vizaĝo havis esprimon tute trankvilan, sendoloran — kaj kiam, post la batalo, ni kolektis ni-
-
-ajn mortintojn kaj vunditojn, mi trovis lin sur la sama loko kaj
+— feliĉa la senkonsciulo! Lia vizaĝo havis esprimon tute trankvilan, sendoloran — kaj kiam, post la batalo, ni kolektis niajn mortintojn kaj vunditojn, mi trovis lin sur la sama loko kaj
 
 kun la sama paca esprimo. Tion mi volis diri al vi, grafino. Mi
 
@@ -2858,9 +2661,7 @@ dolorajn rememorojn; mi tamen kredas, ke mi plenumis devon, liberigante vin de m
 
 Li stariĝis. Mi etendis al li la manon.
 
-”Mi dankas, barono Tilling,” mi diris, sekigante miajn larmojn. ”Vi efektive faris al mi valoran donacon: la trankvili-
-
-gon, ke la fino de mia kara edzo estis sen doloro kaj turmento
+”Mi dankas, barono Tilling,” mi diris, sekigante miajn larmojn. ”Vi efektive faris al mi valoran donacon: la trankviligon, ke la fino de mia kara edzo estis sen doloro kaj turmento
 
 … Sed restu iom pli longe, mi petas … Mi dezirus aŭdi vin
 
@@ -2889,9 +2690,7 @@ diris malvarme.
 Ne petante eĉ la permeson reveni, li riverencis kaj foriris.
 
 
-La karnavalo estis finita. Roza kaj Lili, miaj fratinoj, estis treege amuziĝintaj. ĉiu enkatalogis duonan dekduon da ”kon-
-
-keroj”; tamen ne estis inter ili dezirinda fianĉo, la ”ĝusta” ne
+La karnavalo estis finita. Roza kaj Lili, miaj fratinoj, estis treege amuziĝintaj. ĉiu enkatalogis duonan dekduon da ”konkeroj”; tamen ne estis inter ili dezirinda fianĉo, la ”ĝusta” ne
 
 ankoraŭ aperis, nek por unu, nek por la alia. Des pli bone; ili
 
@@ -2906,9 +2705,7 @@ impresojn notitajn jene:
 
 ”Mi ĝojas, ke la dancado finiĝis. i komencis fariĝi monotona. ĉiam la samaj dancaj rondiroj kaj ĉiam la samaj
 
-paroladoj kaj ĉiam la sama dancanto — ĉar ĉu estas la husara leŭtenanto Z. , aŭ la dragona leŭtenanto P. , aŭ la ula-
-
-na kapitano N. — estas tamen ĉiam la samaj kliniĝoj, la samaj rimarkoj, la samaj ĝemoj kaj rigardoj. Ne unu interesa
+paroladoj kaj ĉiam la sama dancanto — ĉar ĉu estas la husara leŭtenanto Z. , aŭ la dragona leŭtenanto P. , aŭ la ulana kapitano N. — estas tamen ĉiam la samaj kliniĝoj, la samaj rimarkoj, la samaj ĝemoj kaj rigardoj. Ne unu interesa
 
 homo inter ili, ne eĉ unu. Kaj la sola, kiu eble … ni ne parolu
 
@@ -2930,9 +2727,7 @@ al mi, ke mi ne regule ĉeestis la fastopredikojn; ŝi sin venĝis
 
 pro mia indiferenteco trenante Rozan kaj Lilin al ĉiuj famaj
 
-predikistoj. Tio ne malplaĉis al la junulinoj, ĉar unue ili renkontis en la preĝejoj sian tutan konataron — patro Klw-
-
-strom estis same laŭmoda ĉe la jesuitoj kiel la Murska en la
+predikistoj. Tio ne malplaĉis al la junulinoj, ĉar unue ili renkontis en la preĝejoj sian tutan konataron — patro Klwstrom estis same laŭmoda ĉe la jesuitoj kiel la Murska en la
 
 operejo — kaj due ili estis ankaŭ sufiĉe piaj.
 
@@ -2953,9 +2748,7 @@ Tilling pri la fino de Arno; sed li ricevis la sciigon sufiĉe malvarme. ĉu sol
 
 li demando tute negrava. ”Esti restinta” — kiel nomiĝas morto sur batalkampo — estis laŭ lia opinio afero tiel laŭdinda,
 
-kaŭzita de destino tiel nobla, ke la detaloj de la korpaj suferadoj estis ne atentindaj. En lia buŝo ”restinta” sonoris kva-
-
-zaŭ enviinda konstato de speciala supereco, kaj la plej proksima agrablaĵo, laŭ lia percepto, evidente estis ”esti vundita”.
+kaŭzita de destino tiel nobla, ke la detaloj de la korpaj suferadoj estis ne atentindaj. En lia buŝo ”restinta” sonoris kvazaŭ enviinda konstato de speciala supereco, kaj la plej proksima agrablaĵo, laŭ lia percepto, evidente estis ”esti vundita”.
 
 La maniero, laŭ kiu li rakontis pri si mem kun fiero, kaj pri
 
@@ -3016,9 +2809,7 @@ al mi la honoron de sia ĉeesto — mi necese devas havi sinjorinon por ilin akc
 
 ”ŝi hodiaŭ havas kapdoloron; ne estas alia elturniĝo —”
 
-”Ol oferi vian filinon — kiel jam faris aliaj patroj en antikva tempo — ekzemple Agamemnono Ifigenion — Mi sub-
-
-metiĝas.”
+”Ol oferi vian filinon — kiel jam faris aliaj patroj en antikva tempo — ekzemple Agamemnono Ifigenion — Mi submetiĝas.”
 
 ”Cetere, estas inter la gastoj ankaŭ kelkaj pli junaj personoj: d-ro Bresser, kiu tiel bone min kuracis dum mia lasta
 
@@ -3039,9 +2830,7 @@ Sed, paĉjo, la kvinjara infano do ne rajtas —”
 
 ”Mi ludis per soldatoj kiel trijara knabeto — oni ne povas
 
-komenci tro frue … Miaj unuaj impresoj estis tamburoj, sabroj — ekzerci, komandi; tiamaniere vekiĝas la amo al la pro-
-
-fesio, tiamaniere —”
+komenci tro frue … Miaj unuaj impresoj estis tamburoj, sabroj — ekzerci, komandi; tiamaniere vekiĝas la amo al la profesio, tiamaniere —”
 
 ”Mia filo Rudolf ne fariĝos soldato,” mi interrompis.
 
@@ -3077,9 +2866,7 @@ Mia patro faris mienon tre koleran. Sed poste li suprentiris
 
 la ŝultrojn:
 
-”Ha, vi virinoj!” li diris malestime. ”Feliĉe la junulo ne petos vian permeson; en liaj vejnoj fluas soldatsango — kaj ver-
-
-ŝajne li ne restos via sola filo. Vi devas reedziniĝi, Marta. Je via
+”Ha, vi virinoj!” li diris malestime. ”Feliĉe la junulo ne petos vian permeson; en liaj vejnoj fluas soldatsango — kaj verŝajne li ne restos via sola filo. Vi devas reedziniĝi, Marta. Je via
 
 aĝo ne estas bone resti sola. Diru al mi: ĉu ne estas inter viaj
 
@@ -3168,9 +2955,7 @@ Tion mia patro volonte konsentis.
 
 ”Hupfauf do — el la regimento de la tirolaj ĉasistoj — mem
 
-tirolano — okazigis aplaŭdindan sceneton. Li estis la plej bona pafisto imagebla; ĉe ĉiuj celpafadoj li estis reĝo — li pres-
-
-kaŭ ĉiufoje trafis la celon. Kion faris tiu homo, kiam la milananoj revoluciis? Li petis la permeson supreniri sur la teg-
+tirolano — okazigis aplaŭdindan sceneton. Li estis la plej bona pafisto imagebla; ĉe ĉiuj celpafadoj li estis reĝo — li preskaŭ ĉiufoje trafis la celon. Kion faris tiu homo, kiam la milananoj revoluciis? Li petis la permeson supreniri sur la teg-
 
 menton de la katedralo kun kvar kamaradoj, por de tie mortpafi la ribelantojn. Oni tion permesis al li, kaj li efektivigis
 
@@ -3238,9 +3023,7 @@ paroladon) ”la afero aŭdiĝas iomete strange; tamen ĝi ne estas ŝerco, ĝi 
 
 per la aparato de diligente kolektitaj faktoj, kiun ja certe specialistoj sufiĉe refutis, sed kiu kiel ĉiuj aventuraj ideoj — kiel
 
-ajn malbongustaj ili estas — produktas certan efekton kaj trovas siajn defendantojn. Fariĝis modo diskuti pri Darwin. Bal-
-
-daŭ oni elpensos la vorton ”darwinismo” — sed tiam sendube la tiel nomata teorio ne plu estos serioze konsiderata. Es-
+ajn malbongustaj ili estas — produktas certan efekton kaj trovas siajn defendantojn. Fariĝis modo diskuti pri Darwin. Baldaŭ oni elpensos la vorton ”darwinismo” — sed tiam sendube la tiel nomata teorio ne plu estos serioze konsiderata. Es-
 
 tas malprave tiel ekscitiĝi kontraŭ angla strangulo; per tio oni
 
@@ -3315,15 +3098,11 @@ super la besto —”
 
 la teknikaj eltrovaĵoj ne estas natur-devenaĵoj de la homo —
 
-sovaĝulo ankaŭ nuntempe ne povus konstrui telegrafaparaton; ĉiuj ĉi estas fruktoj de malrapida, iom post ioma per-
-
-fektiĝo kaj evoluiĝo —”
+sovaĝulo ankaŭ nuntempe ne povus konstrui telegrafaparaton; ĉiuj ĉi estas fruktoj de malrapida, iom post ioma perfektiĝo kaj evoluiĝo —”
 
 ”Jes, jes, kara doktoro,” diris la generalo, ”mi scias: evoluo
 
-estas la signalvorto de la nova teorio — sed el makropo neniam evoluiĝos kamelo … kaj kial oni ne vidas hodiaŭ simi-
-
-on, kiu fariĝas homo?”
+estas la signalvorto de la nova teorio — sed el makropo neniam evoluiĝos kamelo … kaj kial oni ne vidas hodiaŭ simion, kiu fariĝas homo?”
 
 Nun mi min turnis al barono Tilling: ”Kaj kion vi diras? ĉu
 
@@ -3331,9 +3110,7 @@ vi aŭdis pri Darwin, kaj ĉu vi apartenas al liaj adeptoj aŭ —
 
 al liaj kontraŭuloj?”
 
-”Mi jam multe aŭdis pri tiu afero, grafino; sed mi ne kapablas juĝi; ĉar mi ne legis la pridisputatan verkon: The Ori-
-
-gin of Species.”
+”Mi jam multe aŭdis pri tiu afero, grafino; sed mi ne kapablas juĝi; ĉar mi ne legis la pridisputatan verkon: The Origin of Species.”
 
 ”Mi devas konfesi,” diris la doktoro, ”mi ankaŭ ne.”
 
@@ -3343,9 +3120,7 @@ gin of Species.”
 
 nun la aliaj.
 
-”Sed,” daŭrigis la ministro, ”la temo estas tiel ofte priparolata, la signalvortoj de la sistemo estas en ĉiuj buŝoj: ”bata-
-
-lo pri ekzisto” — ”natura selekto” — ”evoluo” ktp. , ke tamen oni
+”Sed,” daŭrigis la ministro, ”la temo estas tiel ofte priparolata, la signalvortoj de la sistemo estas en ĉiuj buŝoj: ”batalo pri ekzisto” — ”natura selekto” — ”evoluo” ktp. , ke tamen oni
 
 povas fari al si ideon de la tuto kaj stariĝi por aŭ kontraŭ. Al la
 
@@ -3359,15 +3134,11 @@ tiun de kontraŭuloj; vidmanieron, kiu tamen —”
 
 ”Ne estas kun certeco defendebla, se oni ne konas tiun de
 
-la adeptoj,” aldonis Tilling. ”Por scii, kiom valoras la kontraŭaj argumentoj, kiuj hore aŭdiĝas, tuj kiam nova ideo pre-
-
-zentiĝas, oni devas mem esti detale esplorinta tiun novan
+la adeptoj,” aldonis Tilling. ”Por scii, kiom valoras la kontraŭaj argumentoj, kiuj hore aŭdiĝas, tuj kiam nova ideo prezentiĝas, oni devas mem esti detale esplorinta tiun novan
 
 ideon. Ordinare estas la plej malbonaj, la plej supraĵaj kialoj,
 
-kiuj estas tiel unuvoĉe ripetataj de la amasoj — kaj mi ne volas apogi mian juĝon sur ili. Kiam montriĝis la teorio de Ko-
-
-pernikus, nur tiuj, kiuj penis kontroli la Kopernikajn kalkulojn, povis kompreni ilian ĝustecon; la aliaj, kiuj direktis sian
+kiuj estas tiel unuvoĉe ripetataj de la amasoj — kaj mi ne volas apogi mian juĝon sur ili. Kiam montriĝis la teorio de Kopernikus, nur tiuj, kiuj penis kontroli la Kopernikajn kalkulojn, povis kompreni ilian ĝustecon; la aliaj, kiuj direktis sian
 
 
 juĝon laŭ la ekskomunikoj publikigitaj de Romo kontraŭ la
@@ -3384,9 +3155,7 @@ tiu de la scienco.”
 
 ili estas estonte pravigotaj, novaj hipotezoj estas komence
 
-ĉiam kontraŭdirataj de partio malprogresema inter la sciencistoj. Tiu ankaŭ hodiaŭ malpermesas, ke oni ataku siajn tra-
-
-diciajn opiniojn kaj dogmojn; same kiel tiam ne nur la ekleziaj patroj, sed ankaŭ la astronomiistoj batalis kontraŭ Ko-
+ĉiam kontraŭdirataj de partio malprogresema inter la sciencistoj. Tiu ankaŭ hodiaŭ malpermesas, ke oni ataku siajn tradiciajn opiniojn kaj dogmojn; same kiel tiam ne nur la ekleziaj patroj, sed ankaŭ la astronomiistoj batalis kontraŭ Ko-
 
 pernikus.”
 
@@ -3454,9 +3223,7 @@ tiu festeno?” — Ne, vere, mi ne povus pasigi pli agrablan vesperon, mi pensi
 
 ”Jes, jes, inter la dua kaj la kvara … Tion vi ne rajtas atendi de mi, grafino. Sincere, mi ne konas ion pli teruran ol ĉeesti
 
-tiujn oficialajn akceptotagojn. Eniri salonon plena de fremduloj; — riverenci antaŭ la dommastrino; — sidiĝi ĉe la ek-
-
-stremaĵo de duonrondo; — aŭskulti rimarkojn pri la vetero;
+tiujn oficialajn akceptotagojn. Eniri salonon plena de fremduloj; — riverenci antaŭ la dommastrino; — sidiĝi ĉe la ekstremaĵo de duonrondo; — aŭskulti rimarkojn pri la vetero;
 
 se oni okaze sidas apud konatulo, aldoni propran rimarkon;
 
@@ -3479,9 +3246,7 @@ aliaj, adiaŭi al la dommastrino kaj foriri … ne, grafino, tio superas miajn m
 
 ”Entute vi ŝajnas eviti societojn — oni nenie vin vidas. ĉu
 
-vi estas homevitemulo? … Sed ne, mi reprenas tiun demandon. El kelkaj viaj diroj mi komprenis, ke vi amas ĉiujn ho-
-
-mojn.”
+vi estas homevitemulo? … Sed ne, mi reprenas tiun demandon. El kelkaj viaj diroj mi komprenis, ke vi amas ĉiujn homojn.”
 
 ”Mi amas la homaron, sed ĉu ĉiujn homojn? — Ne. Estas
 
@@ -3497,9 +3262,7 @@ bedaŭras, ke edukado kaj cirkonstancoj ne permesis al ili fariĝi amindaj.”
 
 malboneco kaj pro tio ne estas abomeninda?”
 
-”La konkludo ne estas necesa rezulto de la premiso; senkulpa certe — sed tamen abomeninda. Vi ankaŭ estas senkul-
-
-pa pri via beleco, kaj tamen pro tio admirinda.”
+”La konkludo ne estas necesa rezulto de la premiso; senkulpa certe — sed tamen abomeninda. Vi ankaŭ estas senkulpa pri via beleco, kaj tamen pro tio admirinda.”
 
 ”Barono Tilling! Kiel du saĝaj homoj ni komencis paroli pri
 
@@ -3530,9 +3293,7 @@ respondon.”
 
 Tilling skuis la kapon, kvazaŭ li elŝirus sin el revado:
 
-”Mi? … Antaŭ momento? … Mi ne memoras. Kontraŭe, ŝajnas al mi, ke mi llerigis per mia rimarko rilate al Spring-
-
-auf — Hopsauf —”
+”Mi? … Antaŭ momento? … Mi ne memoras. Kontraŭe, ŝajnas al mi, ke mi llerigis per mia rimarko rilate al Springauf — Hopsauf —”
 
 ”Hupfauf.”
 
@@ -3556,10 +3317,7 @@ ligna kruro ne kapablus vundi muŝon.”
 
 ”Per tiu demando vi pruvas, ke vi rigardis en mian koron.
 
-Ne mi — ne la trideknaŭjara Tilling, kiu partoprenis tri militirojn, elektis la profesion, sed la dek- aŭ dekdujara malgran-
-
-
-da Friĉjo, kiu grandiĝis inter lignaj batalĉevaloj kaj plumbaj
+Ne mi — ne la trideknaŭjara Tilling, kiu partoprenis tri militirojn, elektis la profesion, sed la dek- aŭ dekdujara malgranda Friĉjo, kiu grandiĝis inter lignaj batalĉevaloj kaj plumbaj
 
 regimentoj, kaj al kiu lia onklo, la knabnkeranta leŭtenanto vigle demandis: ”Knabo, kio vi volas fariĝi? Kio alia ol
 
@@ -3593,9 +3351,7 @@ lernis. Oni ĉiam povas fari ion bonan kaj utilan ĉirkaŭ si; mi
 
 havas sufiĉe da okazoj faciligi la vivon al la homoj, kiuj servas sub mi. Kaj pri mi mem — mi estas ja ankaŭ proksimulo
 
-— mi ĝuas la respekton, kiun la mondo dediĉas al mia profesio; mi faris karieron sufiĉe bonan — mi estas amata de la ka-
-
-maradoj kaj ĝojas pro tiuj ĉi sukcesoj. Riĉaĵon mi ne havas,
+— mi ĝuas la respekton, kiun la mondo dediĉas al mia profesio; mi faris karieron sufiĉe bonan — mi estas amata de la kamaradoj kaj ĝojas pro tiuj ĉi sukcesoj. Riĉaĵon mi ne havas,
 
 kiel privatulo mi ne havus la rimedojn utili al mi kaj al la aliaj
 
@@ -3636,9 +3392,7 @@ mi konigis al li la rimarkojn de Buckle pri la plimalfortiĝo de
 
 la milita spirito laŭ la disvolviĝo de la civilizo — tiaj paroladoj ne taŭgis por la oreloj de generalo Althaus. Mi sentis, ke
 
-estas de la flanko de Tilling signo de granda konfido, tiel malkaŝe malkovri al mi sian intiman penson pri tia afero — to-
-
-rento de simpatio estis transfluinta de unu animo al la alia …
+estas de la flanko de Tilling signo de granda konfido, tiel malkaŝe malkovri al mi sian intiman penson pri tia afero — torento de simpatio estis transfluinta de unu animo al la alia …
 
 ”Vi tie estas enprofundiĝintaj en tre vigla murmurado!”
 
@@ -3771,9 +3525,7 @@ bone tiamaniere. Kiam, post kelkaj semajnoj, la impresoj, kiuj
 
 min tiel forte emociis, malfortiĝos, mi denove povos renkonti
 
-Tilling tute trankvile, alkutimiĝinte al la ideo, ke li amas alian virinon; kaj mi sendanĝere povos ĝui lian amikan kaj in-
-
-teresan societon. ĉar vere estas plezuro rilati kun li — li estas tiel alia, tiel tute alia ol ĉiuj aliaj. Mi efektive ĝojas, ke
+Tilling tute trankvile, alkutimiĝinte al la ideo, ke li amas alian virinon; kaj mi sendanĝere povos ĝui lian amikan kaj interesan societon. ĉar vere estas plezuro rilati kun li — li estas tiel alia, tiel tute alia ol ĉiuj aliaj. Mi efektive ĝojas, ke
 
 hodiaŭ mi povas tiel trankvile tion konstati — hieraŭ mi dum
 
@@ -3781,21 +3533,15 @@ momento timis, ke mi perdis mian trankvilecon kaj ke mi fariĝus kaptaĵo de tur
 
 ekzistas.”
 
-La saman tagon mi faris viziton al mia amikino Lori Griesbach — la sama, ĉe kiu mi eksciis pri la morto de mia kompa-
-
-tinda Arno. ŝi estis tiu el la junaj sinjorinoj de mia konataro,
+La saman tagon mi faris viziton al mia amikino Lori Griesbach — la sama, ĉe kiu mi eksciis pri la morto de mia kompatinda Arno. ŝi estis tiu el la junaj sinjorinoj de mia konataro,
 
 kun kiu mi plej intime interrilatis. Ni ne akordiĝis pri ĉiuj demandoj kaj ne komprenis nin reciproke perfekte — kiel tio
 
 devas esti ĉe vera amikeco — sed ni estis kunludantinoj en
 
-infanaĝo, kaj koleginoj kiel junaj edzinoj; tiam ni preskaŭ ĉiutage nin vizitis, kaj tiamaniere naskiĝis inter ni certa kutim-
+infanaĝo, kaj koleginoj kiel junaj edzinoj; tiam ni preskaŭ ĉiutage nin vizitis, kaj tiamaniere naskiĝis inter ni certa kutimintimeco, kiu malgraŭ la fundamenta diferenco de niaj naturoj — igis niajn rilatojn tre agrablaj. Estis malvaste limigi-
 
-intimeco, kiu malgraŭ la fundamenta diferenco de niaj naturoj — igis niajn rilatojn tre agrablaj. Estis malvaste limigi-
-
-ta kampo, sur kiu ni nin renkontis; sed sur ĝi ni nin reciproke amis. Granda parto de mia anima vivo restis de ŝi nekona-
-
-ta. Mi neniam estis koniginta al ŝi la opiniojn, kiujn mi akiris dum mia trankvila studado, kaj mi eĉ ne deziris tion fari.
+ta kampo, sur kiu ni nin renkontis; sed sur ĝi ni nin reciproke amis. Granda parto de mia anima vivo restis de ŝi nekonata. Mi neniam estis koniginta al ŝi la opiniojn, kiujn mi akiris dum mia trankvila studado, kaj mi eĉ ne deziris tion fari.
 
 Kiel malofte oni povas sin tute malkovri al aliulo! Mi ofte
 
@@ -3821,9 +3567,7 @@ ankaŭ de longe ne havis la honoron vidi ĉe mi — Beatrix tion
 
 tre malbone akceptos … Nun, rakontu, mia karulino, kion vi
 
-faras? … Kaj kiel fartas Roza kaj Lili? Por Lili mi havas tre interesan sciigon, kiun mia edzo alportis al mi hieraŭ el la ka-
-
-fejo: iu estas tre enamiĝinta en ŝin — iu, pri kiu mi opiniis, ke
+faras? … Kaj kiel fartas Roza kaj Lili? Por Lili mi havas tre interesan sciigon, kiun mia edzo alportis al mi hieraŭ el la kafejo: iu estas tre enamiĝinta en ŝin — iu, pri kiu mi opiniis, ke
 
 li amindumis vin … Do mi tion rakontos poste. Kian beletan
 
@@ -3845,9 +3589,7 @@ plej naive demandis:
 
 — — kun barono Tilling?”
 
-”Mi aŭdis ion similan — sed tio estas nun de l’histoire ancienne. Hodiaŭ estas afero tutkonata, ke la princino entuzias-
-
-miĝas pri aktoro de la Burg-teatro. ĉu vi eble interesiĝas pri
+”Mi aŭdis ion similan — sed tio estas nun de l’histoire ancienne. Hodiaŭ estas afero tutkonata, ke la princino entuziasmiĝas pri aktoro de la Burg-teatro. ĉu vi eble interesiĝas pri
 
 tiu barono Tilling? — Vi ruĝiĝas? Ne helpas neanta skuado de
 
@@ -3932,9 +3674,7 @@ Beatrix komencos paroli, mi dungos por ŝi anglan vartistinon
 
 … Pri la francino de Xaver mi estas tre malkontenta … Antaŭ
 
-nelonge mi renkontis ŝin sur la strato; ŝi promenigis la etulon, kaj junulo — ŝajne komizo —paŝis apude, intime paro-
-
-lante kun ŝi. Jen subite mi staris antaŭ ili. — Ha, kia embaraso! Entute, tiuj personoj kaŭzas multe da malplezuro! … Jen
+nelonge mi renkontis ŝin sur la strato; ŝi promenigis la etulon, kaj junulo — ŝajne komizo —paŝis apude, intime parolante kun ŝi. Jen subite mi staris antaŭ ili. — Ha, kia embaraso! Entute, tiuj personoj kaŭzas multe da malplezuro! … Jen
 
 mia ĉambristino eksiĝis por edziniĝi — nun, kiam mi al ŝi
 
@@ -3945,17 +3685,13 @@ servistaro … Kio? Vi jam volas foriri?!”
 
 ”Jes, karulino, mi devas fari ankoraŭ kelkajn neprokrasteblajn vizitojn …”
 
-Kaj mi ne lasis min reteni eĉ nur kvin minutojn plie, kvankam la neprokrasteblaj vizitoj estis nur ŝajnigitaj. Aliajn foj-
-
-ojn mi dum longaj horoj estis pacience aŭskultinta tian malgravan babilaĉon kaj eĉ estis kunbabilinta — sed nun ĝi kaŭ-
+Kaj mi ne lasis min reteni eĉ nur kvin minutojn plie, kvankam la neprokrasteblaj vizitoj estis nur ŝajnigitaj. Aliajn fojojn mi dum longaj horoj estis pacience aŭskultinta tian malgravan babilaĉon kaj eĉ estis kunbabilinta — sed nun ĝi kaŭ-
 
 zis al mi tedon. Sopiro kaptis min … Ha, ree tian interparoladon kia estis la hieraŭa — ha, Tilling — Friedrich Tilling! …
 
 La radoj de la veturilo estis do pravaj kun sia rekantaĵo … Mi
 
-aliiĝis — mi estis altiĝinta en alian sentregionon: tiuj bagateloj, kiuj tute okupis mian amikinon: tualetoj, servistinoj, ra-
-
-kontoj pri edziĝoj kaj heredaĵoj estis aferoj tro senvaloraj, tro
+aliiĝis — mi estis altiĝinta en alian sentregionon: tiuj bagateloj, kiuj tute okupis mian amikinon: tualetoj, servistinoj, rakontoj pri edziĝoj kaj heredaĵoj estis aferoj tro senvaloraj, tro
 
 mizeraj, tro sufokigaj … Eksteren, supren en alian atmosferon! Kaj Tilling ja estis libera: la princino ”entuziasmiĝas je
 
@@ -3976,10 +3712,7 @@ atendi de mi” kaj liaj vortoj diritaj ĉe la pordeto de la kaleŝo:
 
 en tiu tago.
 
-Mi lin ofendis tiun vesperon, tio estis certa, kaj li evitis renkonti min, tio estis evidenta. Sed kion mi povis fari? Mi de-
-
-
-ziregis revidi lin, rebonigi mian tiaman malĝentilaĵon kaj rehavi novan interparoladon kiel tiun, kiun mi havis en la pa-
+Mi lin ofendis tiun vesperon, tio estis certa, kaj li evitis renkonti min, tio estis evidenta. Sed kion mi povis fari? Mi deziregis revidi lin, rebonigi mian tiaman malĝentilaĵon kaj rehavi novan interparoladon kiel tiun, kiun mi havis en la pa-
 
 tra domo, parolado, kies ĉarmo estus centoble pligrandigita
 
@@ -3995,9 +3728,7 @@ aŭdi ion pri la viro, kiu okupas miajn pensojn. Tamen mi ne
 
 kuraĝis fari tian demandon; mi sentis, ke mi ne povus eldiri
 
-lian nomon ne ruĝiĝante, kaj sekve mi parolis kun mia vizitantino pri cent diversaj aferoj — inter aliaj ankaŭ pri la ve-
-
-tero — sed nur ne pri tio, kion mi havis en la koro.
+lian nomon ne ruĝiĝante, kaj sekve mi parolis kun mia vizitantino pri cent diversaj aferoj — inter aliaj ankaŭ pri la vetero — sed nur ne pri tio, kion mi havis en la koro.
 
 ”Ha, Marta,” ŝi diris subite, ”mi havas komision por vi: mia
 
@@ -4022,9 +3753,7 @@ sciis, ke la skribaĵo venis de Tilling. i enhavis jenon:
 
 la 30-an de je la 1-a nokte.
 
-Kara grafino! Mi devas plendi al iu … Kial al vi? ĉu mi rajtas tion fari? Ne — sed mi havas nekontraŭstareblan dezire-
-
-gon tion fari. Vi komprenos miajn sentojn — mi tion scias.
+Kara grafino! Mi devas plendi al iu … Kial al vi? ĉu mi rajtas tion fari? Ne — sed mi havas nekontraŭstareblan deziregon tion fari. Vi komprenos miajn sentojn — mi tion scias.
 
 Se vi konus la mortantinon, vi ŝin amus. Tiu sentima
 
@@ -4099,9 +3828,7 @@ mi reiras al ŝi. Jam estas la kvara. Mi ĵus aŭdis la kvar batojn el ĉiuj son
 
 malĝojiga, ke la tempo progresas konstante, seninterrompe
 
-tra la tuta eterneco, dum por multamata estulo ĝi estas ĉesonta — por la eterneco. Sed ju pli malvarme, ju pli indife-
-
-rente la naturo agas rilate al nia doloro, des pli sopireme ni
+tra la tuta eterneco, dum por multamata estulo ĝi estas ĉesonta — por la eterneco. Sed ju pli malvarme, ju pli indiferente la naturo agas rilate al nia doloro, des pli sopireme ni
 
 rifuĝas al alia homa koro, pri kiu ni kredas, ke ĝi batas simpatie. Tial min allogis la blanka paperfolio, kiun la kuracisto
 
@@ -4110,9 +3837,7 @@ lasis sur la tablo, kiam li skribis recepton — kaj tial mi sendas la folion al
 
 7-a horo. Estas finite.
 
-—”Adiaŭ, mia knabo,” estis ŝiaj lastaj vortoj. Poste ŝi fermis la okulojn kaj ekdormis — Dormu bone, mia kara patri-
-
-no!
+—”Adiaŭ, mia knabo,” estis ŝiaj lastaj vortoj. Poste ŝi fermis la okulojn kaj ekdormis — Dormu bone, mia kara patrino!
 
 Plorante kisas viajn karajn manojn via morte malĝoja
 
@@ -4126,9 +3851,7 @@ mi tiam surkovris la karan skribaĵon. ”Morte malĝoja” — jes,
 
 sed ankaŭ ĝojega mi estis, post kiam mi estis leginta. Kvankam ne estis en ĝi eĉ unu vorto pri amo — neniu letero povus
 
-pli klare pruvi, ke la skribanto amis la ricevontinon kaj neniun alian. La fakto, ke en tiu horo, apud la mortlito de sia pa-
-
-trino, li deziris plorplendi sian ĉagrenon ne sur la koro de la
+pli klare pruvi, ke la skribanto amis la ricevontinon kaj neniun alian. La fakto, ke en tiu horo, apud la mortlito de sia patrino, li deziris plorplendi sian ĉagrenon ne sur la koro de la
 
 princino, sed sur mia — devis certe ĉesigi ĉian dubon.
 
@@ -4226,9 +3949,7 @@ biletojn por la piedlavado?”
 
 ĉu mi iros.”
 
-”Ho, tion vi devas — ne estas io pli bela kaj pli entuziasmiga ol tiu solenaĵo … la triumfo de la kristana humileco: im-
-
-periestro kaj imperiestrino ŝoviĝantaj sur la tero, por lavi la
+”Ho, tion vi devas — ne estas io pli bela kaj pli entuziasmiga ol tiu solenaĵo … la triumfo de la kristana humileco: imperiestro kaj imperiestrino ŝoviĝantaj sur la tero, por lavi la
 
 piedojn de malriĉaj prebenduloj kaj prebendulinoj — ĉu tio
 
@@ -4304,9 +4025,7 @@ decas en la antaŭpaska semajno, iris en la grandan ceremonihalon de ”Burg.”
 
 la membroj de la aristokrataro kaj de la diplomataro. Oni do
 
-estis denove inter si kaj disdonis salutojn dekstren kaj maldekstren. Ankaŭ la galerio estis dense plenigita: same pri-
-
-vilegiitoj, kiuj estis ricevintaj enirbiletojn — sed tamen iomete
+estis denove inter si kaj disdonis salutojn dekstren kaj maldekstren. Ankaŭ la galerio estis dense plenigita: same privilegiitoj, kiuj estis ricevintaj enirbiletojn — sed tamen iomete
 
 miksitaj, ne apartenantaj al la ”kremo,” kiel ni tie malsupre
 
@@ -4418,9 +4137,7 @@ pentrinda ol antaŭe. La vazaro kaj la manĝaĵoj kaj la maniero, laŭ kiu la pa
 
 bildojn pri festenoj en renesanca stilo.
 
-Sed apenaŭ la manĝaĵoj estis lokigitaj, ili jam estis forprenitaj, laboro kiun — ankaŭ kiel signo de humileco — la ĉef-
-
-dukoj plenumis. Poste la tablo estis forportata kaj la plej
+Sed apenaŭ la manĝaĵoj estis lokigitaj, ili jam estis forprenitaj, laboro kiun — ankaŭ kiel signo de humileco — la ĉefdukoj plenumis. Poste la tablo estis forportata kaj la plej
 
 efektplena sceno de la prezentado (kion la francoj nomas ”le
 
@@ -4428,9 +4145,7 @@ clou de la pièce”, la piedlavado komenciĝis. Kompreneble nur
 
 ŝajna piedlavado, kiel la festeno estis nur ŝajna festeno. Teren
 
-genuante, la imperiestro per tuko tuŝetis la piedojn de la maljunuloj, post kiam la helpanta pastro el kruĉo estis ŝajne ver-
-
-ŝinta akvon sur ilin, kaj nun li antaŭen ŝovis sin de la unua
+genuante, la imperiestro per tuko tuŝetis la piedojn de la maljunuloj, post kiam la helpanta pastro el kruĉo estis ŝajne verŝinta akvon sur ilin, kaj nun li antaŭen ŝovis sin de la unua
 
 prebendulo ĝis la lasta, dum la imperiestrino — kiun oni alie
 
@@ -4461,9 +4176,7 @@ estis la espero al la ruĝsilka saketo kun la tridek arĝentaj moneroj, donota a
 
 plena de manĝaĵo, kiun ili forportos hejmen.
 
-La tuta ceremonio baldaŭ finiĝis, kaj tuj poste la ĉambrego malpleniĝis. Unue la kortego eliris, poste la aliaj ĉeestan-
-
-toj kaj samtempe la publiko de sur la estrado kaj galerio.
+La tuta ceremonio baldaŭ finiĝis, kaj tuj poste la ĉambrego malpleniĝis. Unue la kortego eliris, poste la aliaj ĉeestantoj kaj samtempe la publiko de sur la estrado kaj galerio.
 
 ”i estis bela, bela!” murmuris Roza kun profunda spirado.
 
@@ -4494,9 +4207,7 @@ morgaŭ vespere por danceto.” — ”ĉu vi hieraŭ ĉeestis la predikon ĉe l
 
 miaj filinoj faras retiriĝon.” — ”La plej proksima provo de nia
 
-bonfara prezentado okazos mardon je la dekdua, kara barono, venu ĝustatempe.” — ”ĉu vi rimarkis, Lori, kiel la ĉefdu-
-
-ko Ludwig Viktor ĉiam strabe rigardis al Fanny?” — ”Madame, j’ai l’honneur de vous présenter mes hommages.” — ”Ah, c’est
+bonfara prezentado okazos mardon je la dekdua, kara barono, venu ĝustatempe.” — ”ĉu vi rimarkis, Lori, kiel la ĉefduko Ludwig Viktor ĉiam strabe rigardis al Fanny?” — ”Madame, j’ai l’honneur de vous présenter mes hommages.” — ”Ah, c’est
 
 vous; marquis … charmée.” — ”I wish you good morning, Lord
 
@@ -4514,9 +4225,7 @@ plenumita humileca meditado.
 
 Fine ni elpaŝis antaŭ la pordegon, kie niaj veturiloj atendis,
 
-kaj kie estis amasiĝintaj multaj homoj. Tiuj ĉi deziris vidi almenaŭ tiujn, kiuj havis la feliĉon vidi la kortegon; ili poste sia-
-
-vice, kiel tiuj, kiuj vidis la vidintojn, povos sin montri al la
+kaj kie estis amasiĝintaj multaj homoj. Tiuj ĉi deziris vidi almenaŭ tiujn, kiuj havis la feliĉon vidi la kortegon; ili poste siavice, kiel tiuj, kiuj vidis la vidintojn, povos sin montri al la
 
 malpli privilegiitaj.
 
@@ -4541,9 +4250,7 @@ Li mute kliniĝis kaj ni enkaleŝiĝis.
 
 ”Vi certe malvarmumis, Marta,” diris mia fratino dum la
 
-veturo, ”via invito sonoris terure raŭka. Kaj kial vi ne prezentis al mi tiun melankolian oficiron? Mi ne ofte vidis viza-
-
-ĝon pli malgajan.”
+veturo, ”via invito sonoris terure raŭka. Kaj kial vi ne prezentis al mi tiun melankolian oficiron? Mi ne ofte vidis vizaĝon pli malgajan.”
 
 
 Je la fiksitaj tago kaj horo Tilling sin anoncis ĉe mi. Antaŭe mi
@@ -4581,17 +4288,13 @@ is tie mi skribis. La lasta linio estas preskaŭ nelegebla,
 
 signo, ke tiu korbatado, tiu tremado ne estis nur retorika figuro.
 
-Antaŭvido kaj realeco ne akordiĝis: Dum sia duonhora vizito Tilling kondutis singarde kaj malvarme. Li petis pardo-
-
-non de mi pro sia maltimo skribi al mi; tiu flankenlaso de
+Antaŭvido kaj realeco ne akordiĝis: Dum sia duonhora vizito Tilling kondutis singarde kaj malvarme. Li petis pardonon de mi pro sia maltimo skribi al mi; tiu flankenlaso de
 
 etiketo, li diris, estis la sekvo de la nerespondeco de homo en
 
 dolora momento. Poste li ankoraŭ rakontis kelkajn trajtojn el
 
-la vivo kaj lastaj tagoj de sia patrino; sed pri tio, kion mi atendis — ne eĉ unu vorton. Sekve mi ankaŭ fariĝis pli kaj pli sin-
-
-garda kaj malvarma. Kiam li stariĝis por foriri, mi faris neniun
+la vivo kaj lastaj tagoj de sia patrino; sed pri tio, kion mi atendis — ne eĉ unu vorton. Sekve mi ankaŭ fariĝis pli kaj pli singarda kaj malvarma. Kiam li stariĝis por foriri, mi faris neniun
 
 provon reteni lin, nek invitis lin reveni.
 
@@ -4640,9 +4343,7 @@ antaŭfesto de la granda maja korso — bone sukcesis. Mi ankaŭ memoras kiel ti
 
 tiam ĉirkaŭanta, kontrastis kun la malĝojo, kiu plenigis mian
 
-animon. Kaj tamen mi ne volonte estus fordoninta mian malĝojon por havi denove gajan, sed samtempe malplenan ko-
-
-ron, kiel antaŭ ĉirkaŭ du monatoj, kiam mi ne ankoraŭ konatiĝis kun Tilling. ĉar, se mia amo ŝajne estis malfeliĉa, ĝi ta-
+animon. Kaj tamen mi ne volonte estus fordoninta mian malĝojon por havi denove gajan, sed samtempe malplenan koron, kiel antaŭ ĉirkaŭ du monatoj, kiam mi ne ankoraŭ konatiĝis kun Tilling. ĉar, se mia amo ŝajne estis malfeliĉa, ĝi ta-
 
 men estis amo — t. e. pliigo de la intenseco de la vivo: tiu
 
@@ -4731,9 +4432,7 @@ la diversaj demandoj.
 
 Dume mi estis reginta min.
 
-”Estis rapida decido” mi diris, kiel eble plej trankvile. ”Kiamaniere vin ofendis nia Vieno, ke vi ĝin forlasas tiel neaten-
-
-dite?”
+”Estis rapida decido” mi diris, kiel eble plej trankvile. ”Kiamaniere vin ofendis nia Vieno, ke vi ĝin forlasas tiel neatendite?”
 
 ”i estas tro viva kaj tro gaja. Mi sopiras al dezerta stepo.”
 
@@ -4774,9 +4473,7 @@ vidpunkto —”
 
 ”Permesu, ekscelenco,”interrompis Tilling, ”ke, por mia
 
-persono, mi forigu la supozon, ke mi deziras militon, kaj ankaŭ, ke mi protestu kontraŭ la pretendo, ke la militista vid-
-
-punkto estas alia ol la homa. Ni estas ĉi tie por defendi la landon, se malamiko ĝin minacas, same kiel la fajrobrigado es-
+persono, mi forigu la supozon, ke mi deziras militon, kaj ankaŭ, ke mi protestu kontraŭ la pretendo, ke la militista vidpunkto estas alia ol la homa. Ni estas ĉi tie por defendi la landon, se malamiko ĝin minacas, same kiel la fajrobrigado es-
 
 tas tie par estingi fajron, se iu okazas. Pro tio la soldato ne
 
@@ -4802,9 +4499,7 @@ plej granda bonfaro — aŭ pli ĝuste la foresto de la plej granda malbonfaro �
 
 kiu la interesoj de la loĝantaro povas esti prosperigataj; kaj ĉu
 
-vi volas doni al parto de tiu loĝantaro — al la armeo — la rajton fordeziri la prosperan staton kaj aldeziri la pereigan? sti-
-
-muli tiun deziron, ĝis kiam ĝi fariĝos postulo, kaj eble ĝin eĉ
+vi volas doni al parto de tiu loĝantaro — al la armeo — la rajton fordeziri la prosperan staton kaj aldeziri la pereigan? stimuli tiun deziron, ĝis kiam ĝi fariĝos postulo, kaj eble ĝin eĉ
 
 plenumi? militiri, por ke la arrneo estu okupata kaj kontentigata — bruligi domojn, por ke la fajrobrigado distingiĝu kaj
 
@@ -4812,9 +4507,7 @@ rikoltu laŭdon?”
 
 ”Via komparo lamas, kara leŭtenant-kolonelo,” diris mia
 
-patro, kontraŭ sia kutimo alparolante Tillingon per lia militista titolo, eble por rememorigi lin, ke liaj opinioj ne akor-
-
-diĝas kun lia profesio. ”Fajroj alportas nur domaĝon, dum
+patro, kontraŭ sia kutimo alparolante Tillingon per lia militista titolo, eble por rememorigi lin, ke liaj opinioj ne akordiĝas kun lia profesio. ”Fajroj alportas nur domaĝon, dum
 
 militoj povas havigi al la lando potencon kaj grandecon. ĉu
 
@@ -4825,13 +4518,9 @@ plezurigas la soldaton en milito; estas antaŭ ĉio la nacia, la
 
 patruja fiereco, kiu tie ĉerpas bonegan nutraĵon; — unuvorte estas la patriotismo —”
 
-”Nome la amo al la patrujo,” diris Tilling. ”Mi ne komprenas, kial ni militistoj imagas, ke ni solaj posedas tiun sen-
+”Nome la amo al la patrujo,” diris Tilling. ”Mi ne komprenas, kial ni militistoj imagas, ke ni solaj posedas tiun senton, kiun nature havas la plimulto de la homoj. ĉiu amas la
 
-ton, kiun nature havas la plimulto de la homoj. ĉiu amas la
-
-terbulon, sur kiu li naskiĝis; ĉiu deziras la progreson kaj prosperon de siaj samlandanoj; sed feliĉo kaj gloro estas akire-
-
-blaj per aliaj rimedoj ol per milita; oni povas fieriĝi pri aliaj
+terbulon, sur kiu li naskiĝis; ĉiu deziras la progreson kaj prosperon de siaj samlandanoj; sed feliĉo kaj gloro estas akireblaj per aliaj rimedoj ol per milita; oni povas fieriĝi pri aliaj
 
 heroaĵoj ol bataloj; ekzemple mi estas pli fiera pri nia Anastasius Grün ol pri ĉi tiu aŭ tiu ĉefgeneralo.”
 
@@ -4847,9 +4536,7 @@ pli bela.”
 
 fervoro, la militista entuziasmo?”
 
-”Tiujn sentojn mi bone konas, estimata sinjorino. Inspirita de ili, mi kiel deknaŭjara junulo la unuan fojon iris al mi-
-
-lito. Sed kiam mi vidis la realaĵon; kiam mi estis atestanto de
+”Tiujn sentojn mi bone konas, estimata sinjorino. Inspirita de ili, mi kiel deknaŭjara junulo la unuan fojon iris al milito. Sed kiam mi vidis la realaĵon; kiam mi estis atestanto de
 
 la sovaĝeco dum ĝi senkatenigita, mia entuziasmo ĉesis, kaj
 
@@ -4880,9 +4567,7 @@ vastajn, estis preskaŭ nekonata.”
 
 ”Nu, grafo Althaus, per tiuj ĉi vortoj vi karakterizas la jam
 
-tre ŝancelitan vidmanieron de la estinteco pri ĉiuj sociaj malbonaĵoj, nome la vidpunkton de la rezignacio, laŭ kiu oni ri-
-
-gardas ĉion neevitebla kaj naturnecesa. Sed kiam foje, je la
+tre ŝancelitan vidmanieron de la estinteco pri ĉiuj sociaj malbonaĵoj, nome la vidpunkton de la rezignacio, laŭ kiu oni rigardas ĉion neevitebla kaj naturnecesa. Sed kiam foje, je la
 
 vido de granda mizero, la duba demando ”ĉu ĝi devas esti?”
 
@@ -4945,9 +4630,7 @@ diras dum daŭras la ludo — ’ne valoras’. Sed kiam kelkfoje la
 
 ludfervoro malfortiĝas, kiam la interkonsentita ’ne valoras’
 
-dum momento estas forgesita, kaj kiam oni vidas la ĉirkaŭantajn scenojn laŭ ilia realeco kaj komprenas, ke tiu profunde-
-
-ga malfeliĉo, tiu krimego plene ’valoras’, tiam oni deziras nur
+dum momento estas forgesita, kaj kiam oni vidas la ĉirkaŭantajn scenojn laŭ ilia realeco kaj komprenas, ke tiu profundega malfeliĉo, tiu krimego plene ’valoras’, tiam oni deziras nur
 
 ion, por eviti la nesufereblan doloron de tiu kompreno: — esti
 
@@ -5029,9 +4712,7 @@ La nomo tiel eldirita trapenetris min kiel radio de feliĉo.
 
 ”Je la sama horo.”
 
-Ni interkonsentis. Mi reiris al la aliaj, kaj Tilling, almetinte mian manon al siaj lipoj kaj salutinte la ceterajn per rive-
-
-renco, pasis tra la pordo.
+Ni interkonsentis. Mi reiris al la aliaj, kaj Tilling, almetinte mian manon al siaj lipoj kaj salutinte la ceterajn per riverenco, pasis tra la pordo.
 
 ”Stranga homo,” rimarkis mia patro balancante la kapon.
 
@@ -5071,9 +4752,7 @@ sin interrompis. ”ĉu vi ploris? ĉu vi ploras ankoraŭ?”
 
 kameno … Sidiĝu, Tilling … mi ĝojas, ke vi venis —”
 
-”Kaj mi ĝojas, ke vi ordonis al mi, ke mi venu — ĉu vi memoras? vi ordonis je la nomo de mia patrino … Mi do inten-
-
-cas diri al vi ĉion, kio min maltrankviligas. Mi —”
+”Kaj mi ĝojas, ke vi ordonis al mi, ke mi venu — ĉu vi memoras? vi ordonis je la nomo de mia patrino … Mi do intencas diri al vi ĉion, kio min maltrankviligas. Mi —”
 
 ”Nu, kial vi haltas?”
 
@@ -5148,9 +4827,7 @@ Tilling stariĝis:
 
 ”Mia sciigo ne tiom urĝas.”
 
-Mi deziris, ke paĉjo kun sia familia afero estu ĉe la antipodoj. Neniu interrompo povis esti por mi pli maloportuna. Til-
-
-ling ne povis fari ion alian ol foriri. Sed laŭ tio, kio ĵus okazis
+Mi deziris, ke paĉjo kun sia familia afero estu ĉe la antipodoj. Neniu interrompo povis esti por mi pli maloportuna. Tilling ne povis fari ion alian ol foriri. Sed laŭ tio, kio ĵus okazis
 
 inter ni, foriro ne signifis ĉiaman disiĝon: niaj pensoj, niaj
 
@@ -5183,9 +4860,7 @@ grafino Dotzky, naskita Althaus, neniel risku vian bonan reputacion.”
 
 ”Kara patro, la plej certan gardanton de mia reputacio kaj
 
-de mia honoro mi ja posedas en la persono de mia malgranda Rudolf Dotzky, kaj rilate al la patra aŭtoritato de grafo Alt-
-
-haus, mi respektplene vin memorigas, ke kiel sendependa
+de mia honoro mi ja posedas en la persono de mia malgranda Rudolf Dotzky, kaj rilate al la patra aŭtoritato de grafo Althaus, mi respektplene vin memorigas, ke kiel sendependa
 
 vidvino, mi povas ĝin malatenti. Mi ne intencas havigi al mi
 
@@ -5213,16 +4888,11 @@ militiron, kies lacigojn kaj suferojn li evidente timas. Kaj, ĉar
 
 li ne posedas havon, li tre saĝe projektas riĉan edziĝon. Sed
 
-mi kore esperas, ke virino, kiu estas filino de maljuna soldato, batalinta en kvar militoj kaj preta denove entuziasme ek-
-
-militi — kiu krom tio estas la vidvino de kuraĝa, juna militisto, mortinta sur la honorkampo, ne konsentos tiun unuiĝon.”
+mi kore esperas, ke virino, kiu estas filino de maljuna soldato, batalinta en kvar militoj kaj preta denove entuziasme ekmiliti — kiu krom tio estas la vidvino de kuraĝa, juna militisto, mortinta sur la honorkampo, ne konsentos tiun unuiĝon.”
 
 Mia patro, kiu dum sia parolado grandpaŝe tien kaj reen
 
-iris en la ĉambro, estis tute ruĝa pro ekscito, kaj lia voĉo tremis. Mi ankaŭ interne estis tre emociita. La frazoj, la sen-
-
-
-signifa vortotintado, sub kiu kaŝiĝis la atakoj kontraŭ la viro
+iris en la ĉambro, estis tute ruĝa pro ekscito, kaj lia voĉo tremis. Mi ankaŭ interne estis tre emociita. La frazoj, la sensignifa vortotintado, sub kiu kaŝiĝis la atakoj kontraŭ la viro
 
 de mia amo, min naŭzis. Sed mi trovis nenion por kontraŭdiri. Mi sentis, ke mia defendo ne kapablus neniigi la tute
 
@@ -5250,16 +4920,12 @@ altirata al la kalumniita viro, kaj des pli mi decidis fariĝi lia.
 
 Feliĉe mi ja estis libera. La malaprobo de mia patro min certe povis malĝojigi, sed ĝi ne povis deteni min de mia koramo.
 
-Krom tio, ne estis loko en mia animo por tro granda ĉagreno. La mirinda, potenca feliĉo, kiu antaŭ kvaronhoro sin pre-
-
-zentis al mi, estis tro intensa por flanke toleri tedon.
+Krom tio, ne estis loko en mia animo por tro granda ĉagreno. La mirinda, potenca feliĉo, kiu antaŭ kvaronhoro sin prezentis al mi, estis tro intensa por flanke toleri tedon.
 
 
 La sekvantan matenon mi vekiĝis kun sento simila al tiu, kun
 
-kiu mi ĉiufoje vekiĝis la kristnaskan tagon dum mia infaneco kaj unufoje kiel fianĉino la matenon de mia edziniĝo: la sa-
-
-ma neesprimebla atendo, la sama vigla konscio, ke io ĝoja, io
+kiu mi ĉiufoje vekiĝis la kristnaskan tagon dum mia infaneco kaj unufoje kiel fianĉino la matenon de mia edziniĝo: la sama neesprimebla atendo, la sama vigla konscio, ke io ĝoja, io
 
 granda alproksimiĝas. Certe iom da malbonhumoro kaŭzis al
 
@@ -5270,9 +4936,7 @@ tagon — sed tiun penson mi baldaŭ forpelis.
 Ankoraŭ ne estis la naŭa, kiam mi elkaleŝiĝis ĉe la enirejo
 
 
-de la Prateraleoj, kaj supreniris sur la ĉevalon, kiun la ĉevalejservisto estis alkondukinta. La vetero estis printempa kaj mil-
-
-da — kvankam sensuna, sed des pli dolĉa, kaj sunbrilon mi ja
+de la Prateraleoj, kaj supreniris sur la ĉevalon, kiun la ĉevalejservisto estis alkondukinta. La vetero estis printempa kaj milda — kvankam sensuna, sed des pli dolĉa, kaj sunbrilon mi ja
 
 havis en la koro. Dum la nokto estis pluvinte; la foliaro brilis je freŝa verdeco kaj el la tero eliĝis odoro de malsekeco.
 
@@ -5381,9 +5045,7 @@ vi? Hodiaŭ via favoro al mi ridetas kaj min altigas ĝis la sepa
 ĉielo … Morgaŭ — aŭ iom pli poste — vi reprenos de mi vian
 
 
-nemerititan favoron kaj min puŝos en abismon de malespero … Mi min mem ne plu rekonas. Kiel hiperbole mi nun pa-
-
-rolas — kvankam mi ordinare estas trankvila, pripensema
+nemerititan favoron kaj min puŝos en abismon de malespero … Mi min mem ne plu rekonas. Kiel hiperbole mi nun parolas — kvankam mi ordinare estas trankvila, pripensema
 
 homo, malamiko de ĉiuj trograndigoj … Sed apud vi nenio
 
@@ -5401,9 +5063,7 @@ aŭ mizera …”
 
 ’Burg’ — por kiom da tempo? ĉar ŝia koro sin ofte fordonas
 
-— tiu sinjorino ne devigus eĉ la plej diskretan viron al silento — vi do povas duoble min kredi. Kaj cetere: ĉu mi estus de-
-
-zirinta forlasi Vienon, se tiu famo estus pravigita?”
+— tiu sinjorino ne devigus eĉ la plej diskretan viron al silento — vi do povas duoble min kredi. Kaj cetere: ĉu mi estus dezirinta forlasi Vienon, se tiu famo estus pravigita?”
 
 ”ĵaluzo ne scias fari konkludojn: ĉu mi vin venigus ĉi tien,
 
@@ -5444,9 +5104,7 @@ vi?”
 
 miaj pensoj rifuĝis al vi!”
 
-”Tiel mi ankaŭ tion komprenis. Sed vi ne komprenis la lingvon de la ruĝa rozo kunplektita kun la blankaj floroj de mor-
-
-to; alie vi min ne estus evitinta post via reveno. Mi ankoraŭ
+”Tiel mi ankaŭ tion komprenis. Sed vi ne komprenis la lingvon de la ruĝa rozo kunplektita kun la blankaj floroj de morto; alie vi min ne estus evitinta post via reveno. Mi ankoraŭ
 
 ne komprenas la kialon de tiu evito — kaj kial vi deziris forveturi.”
 
@@ -5468,9 +5126,7 @@ trudinta min inter tiu anaro.”
 
 ”Per ĉi tiuj vortoj vi montras la baron, kiu min ĉefe detenis
 
-de la varbado: riĉa vidvino — kaj mi tute senhava. Prefere perei pro malfeliĉa amo ol esti suspektata de la mondo kaj pre-
-
-cipe de la virino, kiun mi adoras, pri tio, kial vi ĵus kulpigis
+de la varbado: riĉa vidvino — kaj mi tute senhava. Prefere perei pro malfeliĉa amo ol esti suspektata de la mondo kaj precipe de la virino, kiun mi adoras, pri tio, kial vi ĵus kulpigis
 
 vian aspirantaron.”
 
@@ -5515,9 +5171,7 @@ blanka mano — la virina indeco — la mirinda —”
 
 diru la unu tialon!”
 
-”Tio certe estas pli simpla, ĉar tiu unu, laŭ sia forto kaj nekontraŭstarebleco, ampleksas ĉiujn aliajn. Mi vin amas, Mar-
-
-ta, ĉar — mi vin amas. Tial.”
+”Tio certe estas pli simpla, ĉar tiu unu, laŭ sia forto kaj nekontraŭstarebleco, ampleksas ĉiujn aliajn. Mi vin amas, Marta, ĉar — mi vin amas. Tial.”
 
 
 De Prater mi rekte veturis al mia patro.
@@ -5530,9 +5184,7 @@ baldaŭ liberigi min de tiu neevitebla malagrablaĵo, kaj prefere
 
 ĝntraŭstari sub la unua impreso de mia ĵus akirita feliĉo.
 
-Mia patro, kiu kutimis malfrue enlitiĝi, estis ankoraŭ matenmanĝanta kaj leganta la gazetojn, kiam mi eniris lian ĉam-
-
-bron. Onklino Maria ankaŭ ĉeestis, same okupata per legado de gazetoj.
+Mia patro, kiu kutimis malfrue enlitiĝi, estis ankoraŭ matenmanĝanta kaj leganta la gazetojn, kiam mi eniris lian ĉambron. Onklino Maria ankaŭ ĉeestis, same okupata per legado de gazetoj.
 
 ĉe mia iom subita eniro mia patro surprizite levis la okulojn, kaj onklino Maria demetis sian gazeton el la mano.
 
@@ -5540,9 +5192,7 @@ bron. Onklino Maria ankaŭ ĉeestis, same okupata per legado de gazetoj.
 
 Mi ĉirkaŭprenis ambaŭ, kaj ĵetante min en apogseĝon, diris:
 
-”Tio signifas, ke mi revenas de rajdado en Prater, kie okazis io, kion mi volas sciigi al vi senprokraste. Mi do eĉ ne pre-
-
-nis tempon, iri hejmen por ŝanĝi vestaĵon —”
+”Tio signifas, ke mi revenas de rajdado en Prater, kie okazis io, kion mi volas sciigi al vi senprokraste. Mi do eĉ ne prenis tempon, iri hejmen por ŝanĝi vestaĵon —”
 
 ”Do io tre grava kaj urĝa?” demandis mia patro, bruligante
 
@@ -5585,9 +5235,7 @@ estas devigata serĉi tiel nomatan ”konvenan” fianĉiniĝon. Patro —kara p
 
 la altan feliĉon, kiun mi en ĉi tiu momento sentas — mia bona, amata paĉjo!”
 
-”Sed infano,” li respondis per tono iom kvietigita, ĉar kareso lin ĉiam senarmigis, ”estas ĝuste via feliĉo, kiun mi ce-
-
-las. Mi ne povus feliĉiĝi kun soldato, kiu ne estas soldato korpe kaj anime.”
+”Sed infano,” li respondis per tono iom kvietigita, ĉar kareso lin ĉiam senarmigis, ”estas ĝuste via feliĉo, kiun mi celas. Mi ne povus feliĉiĝi kun soldato, kiu ne estas soldato korpe kaj anime.”
 
 ”Ne estas vi, kiu edziĝos kun Tilling,” rimarkigis onklino
 
@@ -5615,18 +5263,14 @@ Maria, ”kaj nun, anstataŭ altiĝi, vi malaltiĝas laŭ socia rango!”
 
 vi min amas. Jen, la unuan fojon depost la morto de kompatinda Arno, mi aperas antaŭ vi kun la sciigo, ke mi min
 
-sentas plene feliĉa, kaj anstataŭ ĝoji pri tio, vi elmetas ĉiuspecajn kontraŭdirojn por min malĝojigi — kaj kiuj? militaris-
-
-mo, Jehovo, socia rango!”
+sentas plene feliĉa, kaj anstataŭ ĝoji pri tio, vi elmetas ĉiuspecajn kontraŭdirojn por min malĝojigi — kaj kiuj? militarismo, Jehovo, socia rango!”
 
 Post apenaŭ duonhoro mi tamen estis sukcesinta sufiĉe
 
 ŝanĝi la humoron de la gemaljunuloj. Laŭ la antaŭtaga parolado de mia patro, mi atendis de lia flanko kontraŭstaron pli
 
 
-fortan. Eble li estus povinta sufoki mian intencon kaj inklinon, se mi estus havinta nur intencon kaj inklinon; sed kon-
-
-traŭ la ”fait accompli” li komprenis, ke malcedo ne plu utilus.
+fortan. Eble li estus povinta sufoki mian intencon kaj inklinon, se mi estus havinta nur intencon kaj inklinon; sed kontraŭ la ”fait accompli” li komprenis, ke malcedo ne plu utilus.
 
 Aŭ, ĉu eble estis la influo de la superbordiĝanta feliĉsento, sin
 
@@ -5648,9 +5292,7 @@ malaperis el mia memoro — mi nur rememoras, ke ili estis
 
 belegaj horoj.
 
-Por la teo mi estis kunveniginta ĉirkaŭ mi la tutan familion, kaj mi prezentis al ili Friedrich von Tilling kiel mian fian-
-
-ĉon.
+Por la teo mi estis kunveniginta ĉirkaŭ mi la tutan familion, kaj mi prezentis al ili Friedrich von Tilling kiel mian fianĉon.
 
 Roza kaj Lili estis ravitaj; Konrad Althaus ekkriis: ”Brave,
 
@@ -5717,9 +5359,7 @@ kaj okupo estus pli grava ol tiu de garnizona vivo, ĉu ne vere?
 
 Kaj la risko, ke mia edziĝo estu atribuita al mallaboremo aŭ
 
-malkuraĝo estus pli malbona ol la danĝeroj de militiro. Verdire, la penso neniam venis en mian kapon … Espereble an-
-
-kaŭ ne en vian, Marta?”
+malkuraĝo estus pli malbona ol la danĝeroj de militiro. Verdire, la penso neniam venis en mian kapon … Espereble ankaŭ ne en vian, Marta?”
 
 ”Kaj se mi farus el ĝi kondiĉon?”
 
@@ -5746,9 +5386,7 @@ Mi silentis. Mi tute ne celis fariĝi komandantedzino. Mi
 
 plej multe estus ŝatinta pasigi mian vivon kun la viro de mia
 
-elekto en kampara retiriĝo; tamen liaj esprimitaj decidoj plaĉis al mi; ĉar ili gardis lntraŭ la malnobliganta suspek-
-
-to, kiun mia patro havis kontraŭ li, kaj kiun li certe estus suferinta ankaŭ de la flanko de la mondo.
+elekto en kampara retiriĝo; tamen liaj esprimitaj decidoj plaĉis al mi; ĉar ili gardis lntraŭ la malnobliganta suspekto, kiun mia patro havis kontraŭ li, kaj kiun li certe estus suferinta ankaŭ de la flanko de la mondo.
 
 ”Jes, tute kontenta” — daŭrigis mia patro. ”ĉar, malkaŝe,
 
@@ -5800,9 +5438,7 @@ el liaj proprecoj, en kiu mi tuj estis enamiĝinta — sed ĉar ĝi
 
 ŝajnis al mi, kompare kun la aŭstria elparolado, elmontri pli
 
-altan gradon de klereco; aŭ, pli ĝuste, ne nur ŝajnis, sed efektive montris. Se oni mezuras la valoron de homo laŭ la gra-
-
-do de klereco — kaj kiu pli ĝusta mezurilo ekzistas ol ĝi? —
+altan gradon de klereco; aŭ, pli ĝuste, ne nur ŝajnis, sed efektive montris. Se oni mezuras la valoron de homo laŭ la grado de klereco — kaj kiu pli ĝusta mezurilo ekzistas ol ĝi? —
 
 norda germano estas iomete pli homo ol suda germano.
 
@@ -5816,9 +5452,7 @@ Nian unuan viziton en Berlino — forlasinte la tombejon —
 
 ni faris al la fratino de la mortintino. Laŭ la amindeco kaj spirita eminenteco de tiu virino, mi povis konkludi, kiel afabla
 
-kaj rimarkinda certe estis la patrino de Friedrich, se ŝi similis al sinjorino Kornelia von Tessow. ŝi estis vidvino de pru-
-
-sa generalo kaj havis nur unu filon, ĵus fariĝinta leŭtenanto.
+kaj rimarkinda certe estis la patrino de Friedrich, se ŝi similis al sinjorino Kornelia von Tessow. ŝi estis vidvino de prusa generalo kaj havis nur unu filon, ĵus fariĝinta leŭtenanto.
 
 Pli belan junulon ol Gottfried von Tessow mi neniam vidis
 
@@ -5851,9 +5485,7 @@ aliaj). — Oni do tute ne pensas pri probableco de morto. i
 
 ja ekzistas; sed ĝi estas la sama por ĉiu naskito, kaj neniu pensas pri la morto. Pri la forigo de malagrablaj ideoj la spirito
 
-faras mirindaĵojn. Kaj fine, kian pli agrablan kaj pli belan situacion povas havi prusa nobelo oltiun de prusa kavaleriofi-
-
-ciro?”
+faras mirindaĵojn. Kaj fine, kian pli agrablan kaj pli belan situacion povas havi prusa nobelo oltiun de prusa kavalerioficiro?”
 
 ŝajnis, ke mi ankaŭ plaĉis al onklino Kornelia. ”Ha,” ŝi foje
 
@@ -5882,9 +5514,7 @@ multajn korojn —”
 
 ”Kiel Friedrich sian —”
 
-”Tion vi ankoraŭ ne povas scii, mia kara; pri tio ni reparolos post dek jaroj. Dum la unuaj semajnoj preskaŭ ĉiuj ge-
-
-edzoj estas feliĉaj. Sed per tio mi ne intencas esprimi ian dubon pri mia nevo aŭ vi — mi mem kredas, ke via feliĉo estos
+”Tion vi ankoraŭ ne povas scii, mia kara; pri tio ni reparolos post dek jaroj. Dum la unuaj semajnoj preskaŭ ĉiuj geedzoj estas feliĉaj. Sed per tio mi ne intencas esprimi ian dubon pri mia nevo aŭ vi — mi mem kredas, ke via feliĉo estos
 
 daŭra.”
 
@@ -5892,9 +5522,7 @@ De Berlino ni veturis al la germanaj banlokoj. Escepte de
 
 mia mallonga vojaĝo en ltalujo kun Arno — pri kiu mi cetere havis nur tre malprecizan rememoron — mi neniam estis
 
-forlasinta la hejmon. Tiu koniĝo kun novaj lokoj, novaj homoj, novaj vivmanieroj, min tre ravis. La mondo subite as-
-
-pektis pli bela kaj duoble interesa. Se ne estus estinta mia eta
+forlasinta la hejmon. Tiu koniĝo kun novaj lokoj, novaj homoj, novaj vivmanieroj, min tre ravis. La mondo subite aspektis pli bela kaj duoble interesa. Se ne estus estinta mia eta
 
 Rudolf, kiun mi postlasis, mi estus proponinta al Friedrich:
 
@@ -5974,9 +5602,7 @@ urbo dum la posttagmezaj kafkunvenoj; kaj same Friedrich
 
 ne partoprenis la ludpartiojn de la kolonelo kaj la trinkkunvenojn de la oficiroj. Ni povis agi pli bone. La mondo, en kiu
 
-ni moviĝis, sidante dum vespero apud la zumanta tekaldrono, estis tiel malproksima de la mondo de la olmützaj socie-
-
-taj rondoj, kiel la steloj de la tero; — kaj tio kelkfoje laŭlitere
+ni moviĝis, sidante dum vespero apud la zumanta tekaldrono, estis tiel malproksima de la mondo de la olmützaj societaj rondoj, kiel la steloj de la tero; — kaj tio kelkfoje laŭlitere
 
 — ĉar kelkaj el niaj plej ŝatataj spiritaj ekskursoj direktiĝis al
 
@@ -5986,21 +5612,15 @@ profundaĵojn de la terglobo kaj la altaĵojn de la ĉiela vastaĵo;
 
 jen ni esploris la sekretojn de la mikroskope senfinaj malgrandaĵoj kaj de la teleskope senlima malproksimo, kaj ju pli
 
-grande kaj vaste sin montris al ni la universo, des pli malgrandiĝis Dia intereso por la aferoj de la olmützanoj. Nia le-
-
-gado ne rilatis nur al natura historio, ĝi koncernis ankaŭ multajn aliajn partojn de la esplorado kaj pensado. Interalie mi la
+grande kaj vaste sin montris al ni la universo, des pli malgrandiĝis Dia intereso por la aferoj de la olmützanoj. Nia legado ne rilatis nur al natura historio, ĝi koncernis ankaŭ multajn aliajn partojn de la esplorado kaj pensado. Interalie mi la
 
 trian fojon min okupis pri mia ŝatata Buckle, por konigi tiun
 
-aŭtoron al Friedrich, kaj nun li lin same admiris kiel mi. Samtempe ni ankaŭ legis romanverkistojn kaj poetojn, kaj tiama-
-
-niere niaj komunaj legovesperoj fariĝis veraj festoj por la intelekto — dum nia cetera ekzisto fakte estis neinterrompita fes-
+aŭtoron al Friedrich, kaj nun li lin same admiris kiel mi. Samtempe ni ankaŭ legis romanverkistojn kaj poetojn, kaj tiamaniere niaj komunaj legovesperoj fariĝis veraj festoj por la intelekto — dum nia cetera ekzisto fakte estis neinterrompita fes-
 
 to por la koro. ĉiutage ni nin reciproke amis pli multe; kion
 
-la pasio laŭ ardeco perdis, tion gajnis la amikeco laŭ intimeco, la estimo laŭ forteco. La interrilato inter Friedrich kaj Ru-
-
-dolf min ravegis. La du estis la plej bonaj kamaradoj en la
+la pasio laŭ ardeco perdis, tion gajnis la amikeco laŭ intimeco, la estimo laŭ forteco. La interrilato inter Friedrich kaj Rudolf min ravegis. La du estis la plej bonaj kamaradoj en la
 
 mondo, kaj vidi ilin kune ludantaj estis ĉarmege. Tiam Friedrich estis el la du preskaŭ la pli petolema. Kompreneble mi
 
@@ -6015,9 +5635,7 @@ due li estis efektive aminda, kaj tiel karese li sin alpremis al
 
 sia duonpatro. Ni ofte faris projektojn pri la estonto de la
 
-knabo. ĉu soldato? … Ne. Por tio li ne taŭgus, ĉar en nia edukado ne estos loko por dresado al militista gloramo. ĉu di-
-
-plomato? Eble. Sed pli verŝajne terkulturisto. Kiel heredonto
+knabo. ĉu soldato? … Ne. Por tio li ne taŭgus, ĉar en nia edukado ne estos loko por dresado al militista gloramo. ĉu diplomato? Eble. Sed pli verŝajne terkulturisto. Kiel heredonto
 
 de la Dotzkya bieno, laŭ la rajto de unuenaskito, post la morto de la nuntempe 66-jara onklo de Arno, li devos sin okupi
 
@@ -6033,9 +5651,7 @@ nian kompaton al la mizero premanta kaj certe ankoraŭ
 
 longe premonta la plimulton de la homoj: malriĉeco, nescio,
 
-mallibereco — inter ĉiuj ĉi malbonaĵoj la plej terura: la milito. Ha, se oni povus kunhelpi ĝin forigi! Tiu sopira deziro ple-
-
-nigis niajn korojn, sed la konsidero pri la ekzistantaj cirkonstancoj kaj opinioj kontraŭmetis al tiu deziro senkuraĝigan
+mallibereco — inter ĉiuj ĉi malbonaĵoj la plej terura: la milito. Ha, se oni povus kunhelpi ĝin forigi! Tiu sopira deziro plenigis niajn korojn, sed la konsidero pri la ekzistantaj cirkonstancoj kaj opinioj kontraŭmetis al tiu deziro senkuraĝigan
 
 ”neeble”. Bedaŭrinde la bela sonĝo, ke ĉiu bonfartu kaj longe
 
@@ -6053,9 +5669,7 @@ sendube restis la konv de mia patro, kaj ankaŭ de onklino Maria; aliparte ili d
 
 tre feliĉigis min, kaj pro tio ili estis dankemaj.
 
-Roza kaj Lili bedaŭris, ke dum la venonta karnavalo ili eniros en la ”mondon” ne sub mia observado, sed sub tiu mul-
-
-te pli severa de onklino. Konrad Althaus, kiel antaŭe, estis
+Roza kaj Lili bedaŭris, ke dum la venonta karnavalo ili eniros en la ”mondon” ne sub mia observado, sed sub tiu multe pli severa de onklino. Konrad Althaus, kiel antaŭe, estis
 
 ofta vizitanto en la domo, kaj ŝajnis al mi, ke li faris kelkajn
 
@@ -6092,10 +5706,7 @@ Bresser havis la saman penson:
 
 ”ĉu vi ankoraŭ memoras la piketpartion, kiun mi ludis kun
 
-via patro, dum vi babilis kun barono Tilling apud la kameno?” li demandis min. ”ĉu mi ne ŝajne estis tute enprofun-
-
-
-diĝinta en mia ludo? Sed tamen mi streĉis mian orelon laŭ via
+via patro, dum vi babilis kun barono Tilling apud la kameno?” li demandis min. ”ĉu mi ne ŝajne estis tute enprofundiĝinta en mia ludo? Sed tamen mi streĉis mian orelon laŭ via
 
 direkto, kaj el la sonoro de la voĉoj — la vortojn mi ne povis
 
@@ -6123,9 +5734,7 @@ junaj homoj, kiel la priparolita feliĉa paro, ĝi estas tiel malproksima —”
 
 ”Kion utilas al soldato juneco kaj sano?”
 
-”Forpelu tiajn ideojn, karega baronino. Minacas neniu milito. ĉu ne vere, ekscelenco,” li alparolis la ministron, ”nun-
-
-tempe ne vidiĝas sur la ĉielo politika la ofte citita nigra punkto?”
+”Forpelu tiajn ideojn, karega baronino. Minacas neniu milito. ĉu ne vere, ekscelenco,” li alparolis la ministron, ”nuntempe ne vidiĝas sur la ĉielo politika la ofte citita nigra punkto?”
 
 ”Punkto signifas tro malmulte,” respondis la alparolita.
 
@@ -6137,9 +5746,7 @@ Mi ektremis ĝis interne.
 
 ”Danujo tro malbone kondutas …”
 
-”Ha, Danujo,” mi diris trankviligita. ”La nubo do ne minacas nin. Mi ja ĉiuokaze ĉagreniĝas aŭdante, ke ie estos bata-
-
-lo — sed se militiros la danoj kaj ne la aŭstrianoj, mi certe tion
+”Ha, Danujo,” mi diris trankviligita. ”La nubo do ne minacas nin. Mi ja ĉiuokaze ĉagreniĝas aŭdante, ke ie estos batalo — sed se militiros la danoj kaj ne la aŭstrianoj, mi certe tion
 
 bedaŭras, sed mi ne timas pro tio.”
 
@@ -6151,17 +5758,13 @@ kies perdo povus esti kaŭzata de malsukcesa milito —”
 
 ”ĉu vi do kredas, paĉjo, ke — se niaj trupoj devus elmarŝi
 
-— mi pensus pri aferoj kiel aŭstria teritorio kaj dana perforto? Mi vidus nur unu aferon: la mortdanĝeron de niaj ama-
-
-toj. Kaj tiu restas same grava, ĉu okazas milito pro tiu aŭ alia
+— mi pensus pri aferoj kiel aŭstria teritorio kaj dana perforto? Mi vidus nur unu aferon: la mortdanĝeron de niaj amatoj. Kaj tiu restas same grava, ĉu okazas milito pro tiu aŭ alia
 
 kaŭzo.”
 
 ”La individuaj sortoj ne gravas, kara infano, kiam la afero
 
-estas pri historiaj okazaĵoj. Se okazas milito, silentas la demando, ĉu ĉi tiu aŭ tiu mortos aŭ ne, kaj nur aŭdiĝas la gra-
-
-vega demando, kiom la patrujo per tio gajnos aŭ perdos. Kaj
+estas pri historiaj okazaĵoj. Se okazas milito, silentas la demando, ĉu ĉi tiu aŭ tiu mortos aŭ ne, kaj nur aŭdiĝas la gravega demando, kiom la patrujo per tio gajnos aŭ perdos. Kaj
 
 kiel mi diris: se ni batalos kontraŭ la danoj, ni perdos nenion,
 
@@ -6183,9 +5786,7 @@ Lombardio kaj — eble? — al ni havigus tian plifortigon, ke ni
 
 facile regajnus tiun provincon.”
 
-Mi sendis rigardon al Friedrich. Li ne partoprenis la konversacion, sed ridante interparolis kun Lili. Akra doloro tra-
-
-penetris mian animon: doloro kvazaŭ en unu fasko unuigante
+Mi sendis rigardon al Friedrich. Li ne partoprenis la konversacion, sed ridante interparolis kun Lili. Akra doloro trapenetris mian animon: doloro kvazaŭ en unu fasko unuigante
 
 multajn diversajn perceptojn: Milito … kaj li, mia ĉio, devos
 
@@ -6222,9 +5823,7 @@ saĝuloj, bonuloj, justuloj — por deturni la minacantan malbonon —
 
 povis eviti tiajn konfliktojn, ĉu vi ne sukcesos ilin malhelpi?”
 
-”ĉu vi do kredas, baronino, ke estas nia ofico starigi eternan pacon? Tio sendube estus bela misio — sed neplenume-
-
-bla. Mia ofico nur estas gardi la interesojn de niaj respektivaj
+”ĉu vi do kredas, baronino, ke estas nia ofico starigi eternan pacon? Tio sendube estus bela misio — sed neplenumebla. Mia ofico nur estas gardi la interesojn de niaj respektivaj
 
 ŝtatoj kaj dinastioj, por kontraŭstari al ĉiu minacanta malpliigo de ilia potenco, laŭpove akiri ĉiun eblan superecon,
 
@@ -6306,9 +5905,7 @@ idealo. Iom post iom, kiam tiu idealo ekregos, la prihonora
 
 opinio ankaŭ aliiĝos: unue insulto suferita, sed ne meritita, ne
 
-refalos kiel malhonoro sur la suferinton, sed sur la malĝentilan insultinton; due la kutimo de memvenĝado en afe-
-
-roj de honoro estos forigita, same kiel la memvalidigo de propra rajto en aliaj aferoj efektive jam ĉesis en civilizitaj sociaj
+refalos kiel malhonoro sur la suferinton, sed sur la malĝentilan insultinton; due la kutimo de memvenĝado en aferoj de honoro estos forigita, same kiel la memvalidigo de propra rajto en aliaj aferoj efektive jam ĉesis en civilizitaj sociaj
 
 rondoj. is tiam —”
 
@@ -6391,10 +5988,7 @@ esti? pri kiu Friedrich iam parolis, mi rilate al la milito ofte
 
 estis neinta, kaj anstataŭ rezignacio mi sentis doloron kaj koleron — mi dezirus voki al ili ĉiuj: Ne faru ĝin! — ne faru ĝin!
 
-ĉi tiu Schlesvig-Holstein kaj la dana konstitucio — ĉu tio nncernas? ĉu la ”laŭprotokola princo” neniigis la fundamentajn leĝojn de la 13-a de , aŭ ĉu li ilnfir-
-
-
-mis — kion tio signifas por ni? Sed jen ĉiuj gazetoj kaj konversacioj enhavis nur diskutojn pri tiu demando, kvazaŭ ĝi
+ĉi tiu Schlesvig-Holstein kaj la dana konstitucio — ĉu tio nncernas? ĉu la ”laŭprotokola princo” neniigis la fundamentajn leĝojn de la 13-a de , aŭ ĉu li ilnfirmis — kion tio signifas por ni? Sed jen ĉiuj gazetoj kaj konversacioj enhavis nur diskutojn pri tiu demando, kvazaŭ ĝi
 
 estus la afero plej grava, plej decida, plej revolucia de la mondo, kaj la demando: ĉu niaj edzoj kaj filoj estos mortigitaj aŭ
 
@@ -6418,9 +6012,7 @@ furioza ol nun la malamo al la dano — mi jam tiam estus
 
 kompreninta, kiel mi nun komprenas, ke la motivoj cititaj kiel
 
-pravigo de la atako estis nur frazoj kaj pretekstoj. La vesperon antaŭ novjaro ni denove pasigis en la domo de mia pa-
-
-tro. Kiam sonoris la dekdua, tiu levis sian punĉglason: ”La
+pravigo de la atako estis nur frazoj kaj pretekstoj. La vesperon antaŭ novjaro ni denove pasigis en la domo de mia patro. Kiam sonoris la dekdua, tiu levis sian punĉglason: ”La
 
 milito, kiu nin atendas en la novenaskita jaro fariĝu glora por
 
@@ -6494,9 +6086,7 @@ la neevitebla neceso de tiu milito kontraŭ Danujo?”
 
 ”Mi scias, mi scias: — okazaĵoj povas ankoraŭ malhelpi la
 
-malbonaĵon. Sed ne la hazardo, ne politikaj ruzaĵoj kaj kapricoj devus decidi tian gravan demandon, nur la firma, since-
-
-ra homa v o l o . Kion utilas mia ’devus’ kaj ’ne devus’ — mi
+malbonaĵon. Sed ne la hazardo, ne politikaj ruzaĵoj kaj kapricoj devus decidi tian gravan demandon, nur la firma, sincera homa v o l o . Kion utilas mia ’devus’ kaj ’ne devus’ — mi
 
 ne povas ŝangi la ordon de la faroj, sed nur plendi pri ili. Por
 
@@ -6535,13 +6125,9 @@ forgesis la minacantan estonton kaj enprofundiĝis en la dolĉan pacon de la nun
 
 La 10-an de januaro ni reiris al Olmütz.
 
-Neniu nun dubis pri la venonta milito. En Vieno mi ankoraŭ estis aŭdinta kelkajn personojn, kiuj opiniis, ke la dan-
+Neniu nun dubis pri la venonta milito. En Vieno mi ankoraŭ estis aŭdinta kelkajn personojn, kiuj opiniis, ke la danholsteina demando eble povus esti solvata per diplomatio;
 
-holsteina demando eble povus esti solvata per diplomatio;
-
-sed en la militistaj rondoj de nia fortikaĵa garnizono oni nepre malkredis la eblecon de paco. Inter la oficiroj kaj iliaj ed-
-
-zinoj plej multe regis ĝoja eksciteco: estonta okazo de distingiĝo kaj avanco por kontentigi la agemecon de la unua, la
+sed en la militistaj rondoj de nia fortikaĵa garnizono oni nepre malkredis la eblecon de paco. Inter la oficiroj kaj iliaj edzinoj plej multe regis ĝoja eksciteco: estonta okazo de distingiĝo kaj avanco por kontentigi la agemecon de la unua, la
 
 ambicion de la dua, la monbezonon de la tria.
 
@@ -6549,9 +6135,7 @@ ambicion de la dua, la monbezonon de la tria.
 
 kiu ni estis festenantaj kune kun kelkaj aliaj oficiroj kaj oficiredzinoj, ”bonega milito, kiu estas ankaŭ tre populara. Neniu
 
-danĝero por nia teritorio — ankaŭ la kamparanojn ĝi ne malutilos, ĉar la milita scenejo estos en fremda lando. En tiaj cir-
-
-konstancoj la plezuro batali estas vere duobligita.”
+danĝero por nia teritorio — ankaŭ la kamparanojn ĝi ne malutilos, ĉar la milita scenejo estos en fremda lando. En tiaj cirkonstancoj la plezuro batali estas vere duobligita.”
 
 ”Kio min entuziasmigas,” diris juna superleŭtenanto, ”estas la nobla motivo defendi la subpremitajn rajtojn de niaj
 
@@ -6565,9 +6149,7 @@ La ideo de nacieco —”
 
 iom severtone. ”Por aŭstro ĉi tiu trompo ne bone konvenas.
 
-Estis tiu ideo, kiu okazigis la militon de 59, ĉar sur tiu ĉevalaĉo ”itala ltalujo” ĉiam rajdis Louis Napoléon. Kaj tiu prin-
-
-cipo tute ne taŭgas por Aŭstrio; bohemoj, hungaroj, germanoj, kroatoj — kie estas la nacia ligilo? Ni konas nur unu prin-
+Estis tiu ideo, kiu okazigis la militon de 59, ĉar sur tiu ĉevalaĉo ”itala ltalujo” ĉiam rajdis Louis Napoléon. Kaj tiu principo tute ne taŭgas por Aŭstrio; bohemoj, hungaroj, germanoj, kroatoj — kie estas la nacia ligilo? Ni konas nur unu prin-
 
 cipon nin unuigantan, la lojalan amon al nia dinastio. Kio nin
 
@@ -6621,9 +6203,7 @@ Tio igis mian patron skribi al ni gratulan leteron:
 
 la batojn ricevitajn en 59, batante la danojn. Se ni revenos
 
-hejmen el la nordo kiel venkintoj, ni povos poste nin ree direkti al la sudo: la prusoj restas niaj liganoj, kaj tiam la mal-
-
-bonegaj italoj kun sia intrigema Louis Napoleon ne plu valoros.”
+hejmen el la nordo kiel venkintoj, ni povos poste nin ree direkti al la sudo: la prusoj restas niaj liganoj, kaj tiam la malbonegaj italoj kun sia intrigema Louis Napoleon ne plu valoros.”
 
 La regimento de Friedrich ne estis sendita al la landlimo,
 
@@ -6635,9 +6215,7 @@ mia patro alvenis al ni kondolenca skribaĵo:
 
 servi en regimento ne destinita por komenci militiron sin tiel
 
-glore anoncantan; cetere estas ankoraŭ eble, ke la alvoko sekvos. Marta kompreneble vidas nur la bonan flankon de la afe-
-
-ro kaj ĝojas, ke ŝi ne rajtas timi pro la amata edzo, kaj ankaŭ
+glore anoncantan; cetere estas ankoraŭ eble, ke la alvoko sekvos. Marta kompreneble vidas nur la bonan flankon de la afero kaj ĝojas, ke ŝi ne rajtas timi pro la amata edzo, kaj ankaŭ
 
 Friedrich, laŭ konfeso, ne estas amiko de milito; sed mi pensas, ke li nur teorie ĝin malŝatas, ke por tiel diritaj ”homamaj”
 
@@ -6667,9 +6245,7 @@ batalojn. Mi konfesas, ke la deziro ne estis ĉefe patriota. Kompreneble mi pref
 
 atendis de ĝi, estis unue la finiĝo de la milito, antaŭ ol mia
 
-”ĉio en la mondo” estus devigata partopreni, nur due la triumfo de miaj samlandanoj, kaj laste la interesoj de la ”mar-
-
-ĉirkaŭata” peco de lando. ĉu Schlesvig apartenus al Danujo
+”ĉio en la mondo” estus devigata partopreni, nur due la triumfo de miaj samlandanoj, kaj laste la interesoj de la ”marĉirkaŭata” peco de lando. ĉu Schlesvig apartenus al Danujo
 
 aŭ ne, estis por mi afero tute indiferenta. Kaj fine — ĉu ĝi ne
 
@@ -6685,21 +6261,15 @@ princoj. Kiam kelkaj hundoj malpaciĝas pro kelkaj ostoj, la
 
 hundoj mem mordas unuj la aliajn; sed en la historio de la
 
-popoloj la malsaĝaj ostoj interbatalas kaj sin reciproke pereigas, por defendi la rajtojn de siaj aspirantoj. ”Min Azor dezi-
-
-regas” — kaj ”Min postulas Pluto” — ”Mi protestas kontraŭ
+popoloj la malsaĝaj ostoj interbatalas kaj sin reciproke pereigas, por defendi la rajtojn de siaj aspirantoj. ”Min Azor deziregas” — kaj ”Min postulas Pluto” — ”Mi protestas kontraŭ
 
 la ungegoj de Karo,” kaj ”Mi fieriĝas, ĉar mi estas manĝota de
 
 Minka”, diras la ostoj. ”Danujo ĝis Eider,” kriis la danaj patriotoj. ”Ni postulas Friedrichon von Augustenburg kiel dukon,”
 
-vokis la lojaluloj el Holstein. Niaj gazetaj artikoloj kaj la babiladoj de niaj politikistoj kompreneble proklamis la ak-
+vokis la lojaluloj el Holstein. Niaj gazetaj artikoloj kaj la babiladoj de niaj politikistoj kompreneble proklamis la aksiomon, ke la afero, kiun ni defendas, estas la pli justa, la sola
 
-siomon, ke la afero, kiun ni defendas, estas la pli justa, la sola
-
-”historie evoluita”, la sole necesa por la konservo de la ”eŭropa ekvilibro”. Kompreneble en la gazetoj kaj politikaj kon-
-
-versacioj en Kopenhago la kontraŭa aksiomo estis defendata kun egala energio. Kial ne reciproke kompari la rajtojn, por
+”historie evoluita”, la sole necesa por la konservo de la ”eŭropa ekvilibro”. Kompreneble en la gazetoj kaj politikaj konversacioj en Kopenhago la kontraŭa aksiomo estis defendata kun egala energio. Kial ne reciproke kompari la rajtojn, por
 
 interkonsenti, kaj se tio malsukcesas, elekti trian potencon
 
@@ -6806,16 +6376,11 @@ konsiderata dana provinco.
 
 Tio aliigas la aferon: mi nun vidas, ke la danoj estas pravaj.
 
-Sed ne tute, ĉar la Viena kongreso de 1815 proklamas Holsteinon parto de la Germana Ligo … Sed tio kolerigas la da-
-
-
-nojn. Ili elpensas la signalvorton: ”Danujo ĝis Eider” kaj celas la plenan akiron de Schlesvig de ili nomita ”Suda Jutlan-
+Sed ne tute, ĉar la Viena kongreso de 1815 proklamas Holsteinon parto de la Germana Ligo … Sed tio kolerigas la danojn. Ili elpensas la signalvorton: ”Danujo ĝis Eider” kaj celas la plenan akiron de Schlesvig de ili nomita ”Suda Jutlan-
 
 do”. ĉi tie kontraŭe oni uzas la signalvorton ”heredrajto de la
 
-Princo de Augustenburg” por okazigi german-naciajn demonstraciojn. En 1846 reĝo Christian skribas publikan lete-
-
-ron, en kiu li difinas kiel celon la nedivideblecon de la tuta
+Princo de Augustenburg” por okazigi german-naciajn demonstraciojn. En 1846 reĝo Christian skribas publikan leteron, en kiu li difinas kiel celon la nedivideblecon de la tuta
 
 ŝtato, malgraŭ la protesto de la ”germanaj landoj”. Du jarojn
 
@@ -6870,9 +6435,7 @@ la Regna Konsilantaro. Du tagojn poste mortas la reĝo. Kun
 
 li denove estingiĝas familio — nome la familio Holstein-
 
-Glückstadt, kaj en la momento, kiam la sekvanto de la monar˛o konfirmas la dutagan leĝon, aperas Friederich von Au-
-
-gustenburg (tiun familion mi preskaŭ estus forgesinta), valorigas siajn pretendojn kaj sin turnas kune kun la kavaliraro al
+Glückstadt, kaj en la momento, kiam la sekvanto de la monar˛o konfirmas la dutagan leĝon, aperas Friederich von Augustenburg (tiun familion mi preskaŭ estus forgesinta), valorigas siajn pretendojn kaj sin turnas kune kun la kavaliraro al
 
 la Germana Ligo por peti de ĝi helpon.
 
@@ -6987,9 +6550,7 @@ La 14-an de aprilo la Düppelaj redutoj fine estis okupitaj.
 
 La sciigo estis akceptita kun ĝojego, kvazaŭ kuŝus malantaŭ
 
-tiuj redutoj la konkerita paradizo. Oni sin reciproke ĉirkaŭprenis sur la stratoj. ”ĉu vi jam scias? Düppel! … Ho, nia bra-
-
-va militistaro … Neaŭdita heroaĵo! … Nun ĉiuj danku Dion.”
+tiuj redutoj la konkerita paradizo. Oni sin reciproke ĉirkaŭprenis sur la stratoj. ”ĉu vi jam scias? Düppel! … Ho, nia brava militistaro … Neaŭdita heroaĵo! … Nun ĉiuj danku Dion.”
 
 Kaj en la preĝejoj oni kantis la tedeumon; la ĉefoj de militistaj orkestroj verkis ”Düppelredutoj-marŝo,” ”Düppelgalopo”
 
@@ -7009,9 +6570,7 @@ F o r l a b a t a l i l o j n — por ĉiam! — Mi enskribis la vorton en la ru
 
 inter krampoj: ”Utopio”.
 
-Ke la londona kongreso ĉesigos la militon, mi tute ne dubis. La liganoj estis venkintaj, la Düppelaj redutoj estis oku-
-
-pitaj — tiuj redutoj nun ludis tiel gravan rolon, ke ilia konkero
+Ke la londona kongreso ĉesigos la militon, mi tute ne dubis. La liganoj estis venkintaj, la Düppelaj redutoj estis okupitaj — tiuj redutoj nun ludis tiel gravan rolon, ke ilia konkero
 
 ŝajnis al mi definitive decidiga — kiel estis eble, ke la danoj
 
@@ -7043,9 +6602,7 @@ estas por mi dolorige ne havi lin …
 
 Estis la 20-a de junio matene. ĉiuj detaloj de tiu memorinda tago estas neforigeble impresitaj en mia memoro.
 
-Ekstere regis premanta varmego, kaj por ĝin forigi la rulkurtenoj en mia ĉambro estis mallevitaj. Envolvita en malpe-
-
-zaj kaj malligitaj vestaĵoj, mi kuŝis laca sur litseĝo. La nokton
+Ekstere regis premanta varmego, kaj por ĝin forigi la rulkurtenoj en mia ĉambro estis mallevitaj. Envolvita en malpezaj kaj malligitaj vestaĵoj, mi kuŝis laca sur litseĝo. La nokton
 
 mi estis pasiginta sendorme, kaj nun revema duondormo fermis miajn okulojn. Apud mi, sur tableto, staris vazo kun forte
 
@@ -7058,9 +6615,7 @@ konscio min ne tute estis forlasinta. Nur duono de ĝi — la
 
 danĝeron pri la milito kaj pri mi mem: mi nur sciis, ke mi
 
-estas viva, ke la rozoj — laŭ la ritmo de la veksignalo — elspiras ebriige dolĉajn bonodorojn, ke mia amata edzo povas ĉiu-
-
-minute eniri, ke se li min vidas dormanta, li paŝos nur malforte por ne veki min. Kaj efektive: post momento la pordo
+estas viva, ke la rozoj — laŭ la ritmo de la veksignalo — elspiras ebriige dolĉajn bonodorojn, ke mia amata edzo povas ĉiuminute eniri, ke se li min vidas dormanta, li paŝos nur malforte por ne veki min. Kaj efektive: post momento la pordo
 
 kontraŭ mi malfermiĝis. Ne levante la palpebrojn, tra nur
 
@@ -7155,9 +6710,7 @@ dua disiĝo mi konsciis, ke ni ambaŭ estis egale kompatindaj.
 
 Jes, ni suferis samgrade, kaj ni tion plende diris unu al la alia
 
-— neniu hipokriteco, neniuj vanaj frazoj por nnsoli, neniuj fanfaronaj vortoj. Ni ja estis unuopiniaj, kaj unu ne pro-
-
-vis trompi la alian. Estis mia plej bona konsolo, scii ke ni reciproke plene komprenas nian senkonsolon. Ni ne penis vuali
+— neniu hipokriteco, neniuj vanaj frazoj por nnsoli, neniuj fanfaronaj vortoj. Ni ja estis unuopiniaj, kaj unu ne provis trompi la alian. Estis mia plej bona konsolo, scii ke ni reciproke plene komprenas nian senkonsolon. Ni ne penis vuali
 
 la grandecon de nia malfeliĉo per kutimaj patriotaj kaj heroaj
 
@@ -7167,15 +6720,11 @@ iujn danojn ne estis por li kompenso — tute ne — por la sufero disiĝi de mi
 
 detruado naŭzas ĉiun ”noblulon”. Kaj por mi ankaŭ ne estis
 
-kompenso al mia sufero, ke la multamato altiĝos je unu rangŝtupo. Kaj se la malfeliĉo de danĝera disiĝo fariĝus malfeliĉe-
-
-go de eterna disiĝo — se Friedrich mortus— la ŝtata prudento,
+kompenso al mia sufero, ke la multamato altiĝos je unu rangŝtupo. Kaj se la malfeliĉo de danĝera disiĝo fariĝus malfeliĉego de eterna disiĝo — se Friedrich mortus— la ŝtata prudento,
 
 pro kiu ĉi tiu milito devis okazi, ne ŝajnis al mi sufiĉe nobla
 
-kaj sankta, por kompensi tiel grandan oferon. — Defendanto de la patrujo: tio estas belsona titolo por soldato. Kaj efek-
-
-tive: ĉu povas ekzisti pli nobla devo por ano de societo ol tiu,
+kaj sankta, por kompensi tiel grandan oferon. — Defendanto de la patrujo: tio estas belsona titolo por soldato. Kaj efektive: ĉu povas ekzisti pli nobla devo por ano de societo ol tiu,
 
 defendi la minacitan societon? Sed kial la ĵuro de la soldato
 
@@ -7201,9 +6750,7 @@ imperiestro, ne estante perfidulo aŭ blasfemanto, kaj al kiu
 
 oni vane atendus respondon …
 
-La regimento devis formarŝi je la deka matene. Ni ne enlitiĝis dum la nokto. Ni ne volis perdi eĉ unu minuton de kun-
-
-estado.
+La regimento devis formarŝi je la deka matene. Ni ne enlitiĝis dum la nokto. Ni ne volis perdi eĉ unu minuton de kunestado.
 
 Ni havis tiom por diri unu al la alia, kaj tamen ni interparolis nur malmulte. Kisoj kaj larmoj pli elokvente ol vortoj
 
@@ -7211,9 +6758,7 @@ esprimis: Mi vin amas kaj devas vin forlasi. Intertempe ni
 
 diris ankaŭ esperplenajn vortojn: ”Kiam vi revenos hejmen”
 
-… Estis ja eble … tiom multaj revenas. Sed strange! mi ripetis: ”kiam vi revenos” kaj penis imagi la feliĉon de tiu oka-
-
-zontaĵo, sed vane: mia imagpovo ne kapablis krei alian figuraĵon ol la edzan kadavron sur la batalkampo, aŭ min mem
+… Estis ja eble … tiom multaj revenas. Sed strange! mi ripetis: ”kiam vi revenos” kaj penis imagi la feliĉon de tiu okazontaĵo, sed vane: mia imagpovo ne kapablis krei alian figuraĵon ol la edzan kadavron sur la batalkampo, aŭ min mem
 
 sur la portilo kun senviva infano sur la brako …
 
@@ -7231,9 +6776,7 @@ Ni nun rememoris centon da detaletoj okazintaj depost nia
 
 unua renkonto ĝis ĉi tiu horo.
 
-”Kaj mia ideto, mia kompatinda ideto, kiun mi eble neniam premos sur mian koron — per kia nomo ĝi estos bapto-
-
-ta?”
+”Kaj mia ideto, mia kompatinda ideto, kiun mi eble neniam premos sur mian koron — per kia nomo ĝi estos baptota?”
 
 ”Friedrich aŭ Friederike.”
 
@@ -7295,9 +6838,7 @@ danĝero estus plej granda, mi ne povus reveni.”
 
 ”Estas maldolĉe, sinjoro barono,” certigis la kuracisto …
 
-”Sed estu trankvila — la pacientino estas juna kaj forta … hodiaŭ vespere ĉio estos pasinta, kaj vi ricevos trankviligajn sci-
-
-igojn.”
+”Sed estu trankvila — la pacientino estas juna kaj forta … hodiaŭ vespere ĉio estos pasinta, kaj vi ricevos trankviligajn sciigojn.”
 
 ”Jes, vi ĉiuokaze min sciigos favore, ĉar la malo ne utilus …
 
@@ -7357,9 +6898,7 @@ Dum kelkaj semajnoj mi restis inter vivo kaj morto. Mia
 
 infano mortis en la tago de sia naskiĝo. La morala doloro,
 
-kiun kaŭzis al mi la disiĝo de mia kara edzo — ĝuste en la momento, kiam mi bezonis ĉiujn fortojn, por elteni la fizikan do-
-
-loron — estis depreninta de mi la kapablon kontraŭstari, kaj
+kiun kaŭzis al mi la disiĝo de mia kara edzo — ĝuste en la momento, kiam mi bezonis ĉiujn fortojn, por elteni la fizikan doloron — estis depreninta de mi la kapablon kontraŭstari, kaj
 
 mi preskaŭ pereis.
 
@@ -7375,9 +6914,7 @@ neniun rekonis kaj deliris tage kaj nokte. Estis stranga deliro.
 
 Mi konservis de ĝi nur malprecizan memoron, kiam mi denove rekonsciiĝis — sed ne estas eble por mi, ĝin raporti per
 
-saĝaj vortoj. En la nenormala turniĝo de la febra cerbo formiĝas konceptoj kaj ideoj, por kiuj la lingvo alfarita al la norma-
-
-la penso ne havas esprimojn. Nur tiom mi povas sciigi —mi
+saĝaj vortoj. En la nenormala turniĝo de la febra cerbo formiĝas konceptoj kaj ideoj, por kiuj la lingvo alfarita al la normala penso ne havas esprimojn. Nur tiom mi povas sciigi —mi
 
 provis enskribi tiujn fantaziaĵojn en la ruĝajn kajerojn —: Mi
 
@@ -7387,9 +6924,7 @@ al mi, kvazaŭ kanonoj kaj brilaj armiloj — mi malkonfuze
 
 sentis la bajonetpikojn — estus la instrumentoj de la nasko,
 
-kaj kvazaŭ mi kuŝus tie kiel objekto de malpaco inter du armeoj sin reciproke atakantaj … Ke mia edzo foriris, mi kon-
-
-sciis; tamen mi lin vidis en formo de la mortinta Arno, dum
+kaj kvazaŭ mi kuŝus tie kiel objekto de malpaco inter du armeoj sin reciproke atakantaj … Ke mia edzo foriris, mi konsciis; tamen mi lin vidis en formo de la mortinta Arno, dum
 
 Friedrich ĉe mia flanko, alivestita kiel flegistino, karesis la
 
@@ -7424,9 +6959,7 @@ Tiu rekonsciiĝo, post longa nekonscieco, estas io stranga.
 
 Unue la ĝoja, miriga percepto, ke oni vivas, kaj poste la streĉita demando al si mem: kiu oni vere estas …
 
-Sed la subite kaj klare alveninta respondo al ĉi tiu demando aliformigis la ĵus vekiĝintan ĝojon de vivo en fortegan do-
-
-loron: Mi estis la malsana Marta Tilling, kies novenaskita infano mortis, kies edzo estis foririnta al la milito … De kiam?
+Sed la subite kaj klare alveninta respondo al ĉi tiu demando aliformigis la ĵus vekiĝintan ĝojon de vivo en fortegan doloron: Mi estis la malsana Marta Tilling, kies novenaskita infano mortis, kies edzo estis foririnta al la milito … De kiam?
 
 Tion mi ne sciis.
 
@@ -7485,9 +7018,7 @@ mi nova pruvo, kiel ege efikas la propeto de la sanktuloj — ĉar
 
 vi estis jam ĉe la tomborando, kredu min — kiam mi min turnis al via ĉiela patronino, sankta Marta —”
 
-”Kaj mi,” interrompis mia patro, kiu politike estis tre klerikala, sed praktike tute ne simpatiis kun sia fratino, ”mi veni-
-
-gis el Vieno d-ron Braun, kaj li vin savis.”
+”Kaj mi,” interrompis mia patro, kiu politike estis tre klerikala, sed praktike tute ne simpatiis kun sia fratino, ”mi venigis el Vieno d-ron Braun, kaj li vin savis.”
 
 La postan tagon oni permesis al mi tralegi ĉiujn alvenintajn
 
@@ -7530,9 +7061,7 @@ nun nia vojo trapasis konkeritajn regionojn, kiujn la danoj
 
 estis forlasintaj. Fumantaj ruinoj de vilaĝoj, piedpremitaj
 
-grenkampoj, herbejoj kovritaj de armiloj kaj tornistroj, teraĵoj sulkigitaj de grenadoj, sangaj marĉetoj, ĉevalaj kadav-
-
-roj, komunaj tomboj: — jen la pejzaĝoj kaj iliaj ornamoj, tra
+grenkampoj, herbejoj kovritaj de armiloj kaj tornistroj, teraĵoj sulkigitaj de grenadoj, sangaj marĉetoj, ĉevalaj kadavroj, komunaj tomboj: — jen la pejzaĝoj kaj iliaj ornamoj, tra
 
 kiuj ni sekvis la venkinton; por, se eble, efektivigi novajn
 
@@ -7583,9 +7112,7 @@ mortintaj, ĉu vunditaj, ĉu ankaŭ nevunditaj, ni devos nepre
 
 postlasi, nome tiujn, kiuj kuŝas sub la ruinoj de disfalintaj
 
-domoj. Ili, se ili estas mortintaj, iom post iom putros, se vunditaj perdos la sangon, kaj se nevunditaj mortos pro malsa-
-
-to. Kaj ni — hurá! — daŭrigos nian viglan, gajan militiron …
+domoj. Ili, se ili estas mortintaj, iom post iom putros, se vunditaj perdos la sangon, kaj se nevunditaj mortos pro malsato. Kaj ni — hurá! — daŭrigos nian viglan, gajan militiron …
 
 La proksima renkonto kredeble fariĝos granda batalo.
 
@@ -7661,9 +7188,7 @@ diras: Ho, indulgu min!
 Mia ĉevalo estas selita — mi nun devas ĉesi tiun skribaĵon. Saluton! Marta — se vi ankoraŭ vivas.”
 
 
-Feliĉe estis ankoraŭ en la pakaĵo sciigoj pli novaj ol la ĵus citita skribaĵo … Post la batalo antaŭe menciita Friedrich skri-
-
-bis:
+Feliĉe estis ankoraŭ en la pakaĵo sciigoj pli novaj ol la ĵus citita skribaĵo … Post la batalo antaŭe menciita Friedrich skribis:
 
 ”Ni venkis. Mi estas nevundita. Tio estas du bonaj sciigoj —
 
@@ -7723,9 +7248,7 @@ rajton de la germanaj landoj, kaj estas por mi plezuro, ke mi
 povas kontentigi tiun malamon … Estas afero stranga kaj
 
 
-mistera, tiu permeso mortigi — mia devo mortigi — ne estante ordinara mortiganto, kaj kun kuraĝa oferado de la pro-
-
-pra vivo …’
+mistera, tiu permeso mortigi — mia devo mortigi — ne estante ordinara mortiganto, kaj kun kuraĝa oferado de la propra vivo …’
 
 Tiel sensence parolis la knabo, kaj mi lasis lin daŭrigi. ĉu
 
@@ -7733,9 +7256,7 @@ mi mem ne sentis same, kiam la unua batalo bruis ĉirkaŭ
 
 mi? ’Eposa’, jes, li diris la ĝustan vorton. La heroaj poemoj
 
-kaj historioj, per kiuj la lernejo nin edukas por la militservado, fariĝas vibrantaj en nia cerbo dum la tondrado de pafile-
-
-goj, la fulmado de brilaj armiloj kaj la krioj de la batalantoj.
+kaj historioj, per kiuj la lernejo nin edukas por la militservado, fariĝas vibrantaj en nia cerbo dum la tondrado de pafilegoj, la fulmado de brilaj armiloj kaj la krioj de la batalantoj.
 
 Kaj la eksterordinareco, la nekomprenebla eksterleĝeco, en
 
@@ -7747,15 +7268,11 @@ inferaj spiritoj … Sed ĉe mi tiu eksciteco baldaŭ malaperis,
 
 kaj mi nur penege povas renaski en mi la sentojn, kiujn la
 
-juna Tessow priskribis. Mi tro frue komprenis, ke la batalemo ne estas io superhoma, sed io malsuperhoma; nenia mis-
-
-tika malkaŝiĝo el la Lucifera regno, sed rememoro el la animala regno — revekiĝo de la bestialeco. Nur tiu, kiu povas
+juna Tessow priskribis. Mi tro frue komprenis, ke la batalemo ne estas io superhoma, sed io malsuperhoma; nenia mistika malkaŝiĝo el la Lucifera regno, sed rememoro el la animala regno — revekiĝo de la bestialeco. Nur tiu, kiu povas
 
 ebriiĝi ĝis freneza mortiĝemo, kiu — kiel mi vidis, ke kelkaj
 
-el ni faris — per pripensita frapo fendas la kranion de senarmigita malamiko; kiu, malnobliĝinta, fariĝis berserko — an-
-
-koraŭ pli malbone — sangon soifanta tigro, tiu dum kelkaj
+el ni faris — per pripensita frapo fendas la kranion de senarmigita malamiko; kiu, malnobliĝinta, fariĝis berserko — ankoraŭ pli malbone — sangon soifanta tigro, tiu dum kelkaj
 
 momentoj ĝuis ’la volupton de la batalo’. Mi neniam — kara
 
@@ -7765,10 +7282,7 @@ Gottfried ĝojas; ke ni aŭstrianoj batalas por la sama ’justa
 
 afero’ kiel la prusoj. (Kion li scias? ĉu ne ĉiu afero estas prezentata kiel ’justa’ en milita ordono?) ’Jes, ni germanoj estas
 
-unuanima popolo de fratoj’ — ’Tio vidiĝis jam en la tridekjara milito — kaj ankaŭ en la sepjara’, mi duonlaŭte enme-
-
-
-tis. Gottfried ne aŭdis min kaj daŭrigis: ’Ni venkos ĉiun malamikon unu por la alia, unu kun la alia’. — ’Kion vi dirus,
+unuanima popolo de fratoj’ — ’Tio vidiĝis jam en la tridekjara milito — kaj ankaŭ en la sepjara’, mi duonlaŭte enmetis. Gottfried ne aŭdis min kaj daŭrigis: ’Ni venkos ĉiun malamikon unu por la alia, unu kun la alia’. — ’Kion vi dirus,
 
 mia karulo, se hodiaŭ aŭ morgaŭ la prusoj batalus kontraŭ
 
@@ -7804,9 +7318,7 @@ La plej nova el la sciigoj estis forsendita antaŭ kvin tagoj
 
 kaj alveninta antaŭ du tagoj. Kio povis esti okazinta dum tiuj
 
-ĉi kvin tagoj — kvin tagoj de batalado? Min kaptis maltrankvilo kaj timo. Kial ne alvenis iu novaĵo hieraŭ, kial ne ho-
-
-diaŭ? Ho, tiu sopiro al letero — prefere al telegramo —; mi
+ĉi kvin tagoj — kvin tagoj de batalado? Min kaptis maltrankvilo kaj timo. Kial ne alvenis iu novaĵo hieraŭ, kial ne hodiaŭ? Ho, tiu sopiro al letero — prefere al telegramo —; mi
 
 kredas, ke neniu vundito turmentata de febro povas tiel sopire avidi akvon, kiel mi tiam avidis sciigon. Mi estis savita;
 
@@ -7839,9 +7351,7 @@ telegrafi al li, por lin demandi: ”ĉu vi vivas?”
 
 al mi, ”alie vi remalsaniĝos. Du tagojn sen sciigo: ĉu tio estas
 
-grava? Vere, tio ne estas kaŭzo de maltrankvilo. Dum militiro oni ne ĉie trovas leterkestojn kaj telegrafstaciojn ne kon-
-
-siderante, ke dum la marŝado kaj la batalo oni estas tute nekapabla skribi. La milita poŝto ne ĉiam regule funkcias; oni
+grava? Vere, tio ne estas kaŭzo de maltrankvilo. Dum militiro oni ne ĉie trovas leterkestojn kaj telegrafstaciojn ne konsiderante, ke dum la marŝado kaj la batalo oni estas tute nekapabla skribi. La milita poŝto ne ĉiam regule funkcias; oni
 
 povas resti dek kvar tagojn sen sciigoj, kaj tio ne signifas malbonon. Mi ofte pli longe ne skribis hejmen, kaj pro tio oni ne
 
@@ -7862,16 +7372,12 @@ aŭ ne — via patro revenos al ni.”
 ”Kaj se mi ne estus reveninta, vi estis sufiĉe patriotaj por
 
 
-kompreni, ke afero tiel senvalora kiel la vivo de unuopa soldato, tute malaperas en la granda intereso, por kiu li ĝin per-
-
-dis. Vi, mia filino, ne estas sufiĉe patriota. Sed mi nun ne volas disputi kun vi … La ĉefa afero estas, ke vi resaniĝu kaj vnservu por via Rudi, por fari el li bravan homon kaj defen-
+kompreni, ke afero tiel senvalora kiel la vivo de unuopa soldato, tute malaperas en la granda intereso, por kiu li ĝin perdis. Vi, mia filino, ne estas sufiĉe patriota. Sed mi nun ne volas disputi kun vi … La ĉefa afero estas, ke vi resaniĝu kaj vnservu por via Rudi, por fari el li bravan homon kaj defen-
 
 donton de la patrujo.
 
 
-Mi ne resaniĝis tiel rapide, kiel oni komence esperis. La daŭranta manko de sciigoj min tiel forte ekscitis, ke la febro pres-
-
-kaŭ ne forlasis min. Miaj noktoj plenigis per teruraj fantazioj,
+Mi ne resaniĝis tiel rapide, kiel oni komence esperis. La daŭranta manko de sciigoj min tiel forte ekscitis, ke la febro preskaŭ ne forlasis min. Miaj noktoj plenigis per teruraj fantazioj,
 
 kaj miaj tagoj pasis en sopira atendado aŭ melankolia pripensado. Estis do malfacile por mi reakiri fortojn.
 
@@ -7885,9 +7391,7 @@ al mi submetiĝon, kaj ŝiaj kialoj — nome la ĉiam revenanta
 
 ”destino” — havis la efikon min ekstreme eksciti; kaj anstataŭ
 
-lasi ŝin kviete prediki, mi bedaŭrinde pasie kontraŭdiris, ribele riproĉis la sorton kaj decide asertis, ke ŝia ”destino” ŝaj-
-
-nas al mi sensencaĵo. Tio ĉi kompreneble sonis blasfeme, kaj
+lasi ŝin kviete prediki, mi bedaŭrinde pasie kontraŭdiris, ribele riproĉis la sorton kaj decide asertis, ke ŝia ”destino” ŝajnas al mi sensencaĵo. Tio ĉi kompreneble sonis blasfeme, kaj
 
 la bona onklino ne nur sentis sin persone ofendita, sed ŝi ankaŭ tremis pro mia animo, kiu eble baldaŭ aperos antaŭ la dia
 
@@ -7900,15 +7404,11 @@ estonto!” … Tiamaniere mi interne alparolis la etulon, kiam
 
 mi lin ekvidis, Sed li ne volonte restis en la malgaja, malluma
 
-ĉambro de la malsanulino. Li sentis sin malkomforta, vidante sian iam tiel gajan patrinon nun ĉiam en lito kuŝanta, plo-
-
-ranta kaj pala. Li mem fariĝis tute malĝoja, kaj sekve mi lin
+ĉambro de la malsanulino. Li sentis sin malkomforta, vidante sian iam tiel gajan patrinon nun ĉiam en lito kuŝanta, ploranta kaj pala. Li mem fariĝis tute malĝoja, kaj sekve mi lin
 
 restigis nur malmulte da tempo ĉe mi.
 
-De mia patro alvenis ofte demandoj kaj sciigoj. Li estis skribinta al la kolonelo de Friedrich kaj al kelkaj aliaj, sed ne an-
-
-koraŭ estis ricevinta respondon. Kiam alvenis nomaro de la
+De mia patro alvenis ofte demandoj kaj sciigoj. Li estis skribinta al la kolonelo de Friedrich kaj al kelkaj aliaj, sed ne ankoraŭ estis ricevinta respondon. Kiam alvenis nomaro de la
 
 mortintoj, li sendis al mi depeŝon:
 
@@ -7932,17 +7432,13 @@ letero, de depeŝo. ĉe ĉiu bruo en la apuda ĉambro mi imagis,
 
 ke alvenas sendito; preskaŭ konstante miaj rigardoj direktis
 
-sin al la pordo, kun la persistanta imago, ke iu tie devas eniri, tenante en mano la feliĉigan informon … Kiam mi reme-
-
-moras tiujn tagojn, ili ŝajnas al mi longa turmentplena jaro.
+sin al la pordo, kun la persistanta imago, ke iu tie devas eniri, tenante en mano la feliĉigan informon … Kiam mi rememoras tiujn tagojn, ili ŝajnas al mi longa turmentplena jaro.
 
 La unua luma radio estis la sciigo, ke nova batalhalto okazis
 
 — eble tiun fojon ĝi signifos pacon. La tagon post tiu informo mi unuafoje ellitiĝis. Paco! Kia dolĉa, agrabla penso …
 
-Eble tro malfrue por mi! … Malgraŭ tio, mi sentis min nekredeble trankviligita; mi almenaŭ ne plu bezonas ĉiutage, ĉiu-
-
-hore imagi la bruantan batalon ĉirkaŭanta mian amaton …
+Eble tro malfrue por mi! … Malgraŭ tio, mi sentis min nekredeble trankviligita; mi almenaŭ ne plu bezonas ĉiutage, ĉiuhore imagi la bruantan batalon ĉirkaŭanta mian amaton …
 
 ”Dank’al Dio vi nun baldaŭ resaniĝos,” diris iun tagon onklino, post kiam ŝi estis helpinta min sidiĝi sur litseĝon, kiun
 
@@ -8051,9 +7547,7 @@ el la apuda ĉambro. ŝi ankaŭ ne estis suspektinta la revenon
 
 de Friedrich, kaj ĉe lia apero ŝi lasis sin fali sur la plej proksiman seĝon kun laŭta ”Jesuo, Maria kaj Josefo!”
 
-Daŭris longe, ĝis kiam la unua ĝoja eksciteco sufiĉe kvietiĝis, por ambaŭflanke ebligi demandojn, sciigojn kaj rapor-
-
-tojn. Tiam ni eksciis, ke Friedrich postrestis en kamparana
+Daŭris longe, ĝis kiam la unua ĝoja eksciteco sufiĉe kvietiĝis, por ambaŭflanke ebligi demandojn, sciigojn kaj raportojn. Tiam ni eksciis, ke Friedrich postrestis en kamparana
 
 domo, dum lia regimento daŭrigis la marŝadon. La vundo ne
 
@@ -8073,9 +7567,7 @@ la esperon retrovi sian plej amatan edzinon … kaj tiu espero
 
 ne estis trompita; li nun retrovis sian plej amatan edzinon, savita kaj feliĉega — super ĉia mezuro …
 
-Baldaŭ ni ĉiuj transloĝiĝis en la bienon de mia patro. Friedrich estis ricevinta sufiĉe longan forpermeson por sia resa-
-
-niĝo, kaj la sanigilojn ordonitajn de la kuracisto: ripozo kaj
+Baldaŭ ni ĉiuj transloĝiĝis en la bienon de mia patro. Friedrich estis ricevinta sufiĉe longan forpermeson por sia resaniĝo, kaj la sanigilojn ordonitajn de la kuracisto: ripozo kaj
 
 bona aero, li plej bone povis havigi al si ĉe ni, en Grumitz.
 
@@ -8096,23 +7588,17 @@ kiam mi nun vidis lin antaŭ mi, mia koro ĝojegis. Mi lin nun
 
 amis centoble pli varme, la retrovitan edzon, kaj mi ŝatis lian
 
-posedon kiel riĉaĵon pli kaj pli kreskantan. Mi jam konsideris min kvazaŭ almozulino — kaj nun: mi posedis ĝojigan mi-
-
-lionon!
+posedon kiel riĉaĵon pli kaj pli kreskantan. Mi jam konsideris min kvazaŭ almozulino — kaj nun: mi posedis ĝojigan milionon!
 
 La tuta familio estis kunveninta en Grumitz. Ankaŭ Otto,
 
-mia frato, pasigis kun ni sian libertempon. Li estis nun dekkvinjara kaj devis studi ankoraŭ tri jarojn en la Wiener-Neu-
-
-stadta militakademio. Kara knabeto, mia frato, la favorato kaj
+mia frato, pasigis kun ni sian libertempon. Li estis nun dekkvinjara kaj devis studi ankoraŭ tri jarojn en la Wiener-Neustadta militakademio. Kara knabeto, mia frato, la favorato kaj
 
 fiero de la patro. Li kaj Lili kaj Roza plenigis la domon per sia
 
 gajeco. Estis senĉesa ridado, kurado, ludado per pilko, kaj
 
-ĉiuspeca petolado. Kuzo Konrad, kies regimento restis proksime de Grumitz, kiel eble plej ofte alvenis rajdante, kaj vo-
-
-lonte partoprenis en la amuzadoj de la gejunuloj. Duan partion formis la gemaljunuloj — nome onklino Maria, mia pa-
+ĉiuspeca petolado. Kuzo Konrad, kies regimento restis proksime de Grumitz, kiel eble plej ofte alvenis rajdante, kaj volonte partoprenis en la amuzadoj de la gejunuloj. Duan partion formis la gemaljunuloj — nome onklino Maria, mia pa-
 
 tro kaj kelkaj el liaj kamaradoj gastantaj ĉe ni. Tiuj ĉi diligente
 
@@ -8138,10 +7624,7 @@ kontentiĝon en reciproka societo. Post la antaŭ ne longe spertitaj ĉagrenoj, 
 
 junularo, nek kunsenti kun la interesoj kaj interparoloj de la
 
-altranguloj, kaj tial ni preferis — per la silente konsentita privilegio de enamiĝinta paro — ĝui kiel eble plej grandan sole-
-
-
-con. Ni kune faris longajn promenojn, kelkfoje ekskursojn en
+altranguloj, kaj tial ni preferis — per la silente konsentita privilegio de enamiĝinta paro — ĝui kiel eble plej grandan solecon. Ni kune faris longajn promenojn, kelkfoje ekskursojn en
 
 la najbaraĵo, forrestante la tutan tagon; multajn horojn ni
 
@@ -8167,21 +7650,15 @@ la hospitalo. Mi ŝategis la tonon de indigno kaj doloro, kiu
 
 dum tiaj raportoj tremis en lia voĉo. El la maniero, laŭ kiu li
 
-parolis pri la abomenaĵoj, kies atestanto li estis dum la batalo, mi ĉerpis la promeson, ke estonte nobla humaneco subi-
-
-gu la barbarecon, unue en unuopaj homoj, poste en multaj,
+parolis pri la abomenaĵoj, kies atestanto li estis dum la batalo, mi ĉerpis la promeson, ke estonte nobla humaneco subigu la barbarecon, unue en unuopaj homoj, poste en multaj,
 
 fine en — ĉiuj.
 
 Ankaŭ mia patro kaj Otto ofte petis de Friedrich, ke li rakontu epizodojn el la okazinta milito. Kompreneble ili tion
 
-faris laŭ sento tute malsama ol tiu, laŭ kiu mi petis tian rakonton, kaj sekve la rakonto de Friedrich ankaŭ estis laŭ sen-
+faris laŭ sento tute malsama ol tiu, laŭ kiu mi petis tian rakonton, kaj sekve la rakonto de Friedrich ankaŭ estis laŭ sento diferenca. Li kontentiĝis konigi la taktikajn movojn de la
 
-to diferenca. Li kontentiĝis konigi la taktikajn movojn de la
-
-trupoj, la rezultojn de la bataloj, la nomojn de la lokoj defenditaj kaj kaptitaj, priskribis kelkajn scenojn en la tendaro, ri-
-
-petis parolojn diritajn de la militestroj kaj aliajn tiuspecajn
+trupoj, la rezultojn de la bataloj, la nomojn de la lokoj defenditaj kaj kaptitaj, priskribis kelkajn scenojn en la tendaro, ripetis parolojn diritajn de la militestroj kaj aliajn tiuspecajn
 
 militsciigojn. Lia aŭdantaro estis ravita; mia patro aŭskultis
 
@@ -8219,9 +7696,7 @@ alia nian — la kuraĝon. Pri la voluptoj de la ”miela luno” neniu ”virin
 
 ”vira” viro povas ion rakonti. Kiel? Dum la ravo de la amo vi
 
-verŝis dolĉajn larmojn — kiel? — sub la bato de la morta falĉilo, — mi plende kriis. — Kiel ni povus konfesi, vi tian volup-
-
-ton, kaj mi tian malkuraĝon?”
+verŝis dolĉajn larmojn — kiel? — sub la bato de la morta falĉilo, — mi plende kriis. — Kiel ni povus konfesi, vi tian volupton, kaj mi tian malkuraĝon?”
 
 ”Kaj ĉu vi kriis — ĉu vi tremis, Friedrich? Al mi vi tion povas diri. Mi ne kaŝas al vi la sekretojn de mia ama vivo, vi do
 
@@ -8289,9 +7764,7 @@ rezigni oficon kaj renton por, kiel li diris ”nenion fari, nenio
 
 esti kaj nenion havi”; sed lia amo al mi estis sento pli forta ol
 
-lia fiereco, kaj li ne povis kontraŭstari miajn petojn. Mi klarigis, ke mi ne duan fojon povus suferi la animan maltrankvi-
-
-lon, kiun kaŭzis al mi la lasta disiĝo — kaj li mem ne deziris
+lia fiereco, kaj li ne povis kontraŭstari miajn petojn. Mi klarigis, ke mi ne duan fojon povus suferi la animan maltrankvilon, kiun kaŭzis al mi la lasta disiĝo — kaj li mem ne deziris
 
 renovigi tiun doloron al ni ambaŭ. La delikata sento, kiu antaŭ lia edziĝo kun mi, igis lin timi vivon per la havo de riĉa
 
@@ -8313,9 +7786,7 @@ mi, ke venontan aŭtunon, kiam la diskutoj pri la paco estos
 
 finitaj, li petos sian eksiĝon.
 
-Ni projektis aĉeti bienon per mia havo, deponita en la banko Schmitt & Filoj, kaj la administrado de ĝi estus por Fried-
-
-rich taŭga okupo. Tiamaniere la unua parto de lia ĉagreno
+Ni projektis aĉeti bienon per mia havo, deponita en la banko Schmitt & Filoj, kaj la administrado de ĝi estus por Friedrich taŭga okupo. Tiamaniere la unua parto de lia ĉagreno
 
 ”nenion fari, nenio esti kaj nenion posedi” estus forigita. Pri
 
@@ -8336,9 +7807,7 @@ esprimus riproĉojn — kaj tio estis nun ankoraŭ superflua. Poste ni estus ĉi
 
 unu por la alia ĉio en ĉio, ĉiu fremda, kontraŭa opinio fariĝas
 
-senvalora. Tiu akirita certeco pri la estonto, kiu cetere favore kontrastis kun la malfeliĉa estinto … Mi nur povas ĝin re-
-
-diri: ĝi estis bela vivtempo.
+senvalora. Tiu akirita certeco pri la estonto, kiu cetere favore kontrastis kun la malfeliĉa estinto … Mi nur povas ĝin rediri: ĝi estis bela vivtempo.
 
 Mia filo Rudolf, nun sepjara vireto, komencis lerni legi kaj
 
@@ -8354,9 +7823,7 @@ faris — respondi laŭ eblo. Ni ne volis mensogi. Ni ne timis
 
 respondi: ”tion oni ne scias, Rudi,” kiam li faris demandojn,
 
-kiujn neniu povas solvi. Komence okazis, ke Rudolf, ne kontenta kun tiu respondo, ripetis sian demandon al onklino Ma-
-
-ria, al sia avo aŭ al — la vartistino, kaj de ili li ĉiam ricevis sendubajn klarigojn. Tiam li triumfe venis al ni: ”Vi ne scias, kian
+kiujn neniu povas solvi. Komence okazis, ke Rudolf, ne kontenta kun tiu respondo, ripetis sian demandon al onklino Maria, al sia avo aŭ al — la vartistino, kaj de ili li ĉiam ricevis sendubajn klarigojn. Tiam li triumfe venis al ni: ”Vi ne scias, kian
 
 aĝon havas la luno? Mi nun scias: ses mil jarojn — memoru
 
@@ -8385,9 +7852,7 @@ nacioj:
 
 ”Kaj ĉi tiu estas senkora aŭstro,” li diris, faligante kelkajn
 
-fortajn batojn sur la ŝultrojn de Rudolf. La italo kaj dano ĝojege forkuris, kaj la ĝemado nun venis de nia malgranda sam-
-
-landano.
+fortajn batojn sur la ŝultrojn de Rudolf. La italo kaj dano ĝojege forkuris, kaj la ĝemado nun venis de nia malgranda samlandano.
 
 ”ĉu vi koleras kontraŭ mi, Marta, pro tio, ke mi batis vian
 
@@ -8436,9 +7901,7 @@ sia amo, ne ripetis sian peton — tamen lia konduto estis vera
 
 sieĝo.
 
-”Kiel estas diversaj manieroj konkeri fortikaĵon,” li foje klarigis al mi, per atako, per malsato — same estas ankaŭ diver-
-
-saj rimedoj por igi virinan koron kapitulaci. Unu el la plej
+”Kiel estas diversaj manieroj konkeri fortikaĵon,” li foje klarigis al mi, per atako, per malsato — same estas ankaŭ diversaj rimedoj por igi virinan koron kapitulaci. Unu el la plej
 
 efikaj estas la kutimo — la kortuŝo … Do devas ŝrtuŝi, ke
 
@@ -8501,9 +7964,7 @@ interesi nian junan baroninon Marta — ni devus ilin nur pritrakti inter ni, ĉ
 
 Sed tian indulgon mi rifuzis, kaj insiste petis, ke oni daŭrigu la konversacion. Mi vere treege interesiĝis pri la okazaĵoj
 
-en la militista kaj diplamatia mondoj. Ne de la sama vidpunkto kiel tiuj sinjoroj: tamen mi tre deziris esplori ĝis definiti-
-
-va konkludo la ”Danan demandon,” kies devenon kaj disvolvon mi kaŭze de la milito tiel atente estis studinta. Nun, post
+en la militista kaj diplamatia mondoj. Ne de la sama vidpunkto kiel tiuj sinjoroj: tamen mi tre deziris esplori ĝis definitiva konkludo la ”Danan demandon,” kies devenon kaj disvolvon mi kaŭze de la milito tiel atente estis studinta. Nun, post
 
 tiuj bataloj kaj venkoj devus esti decidita la sorto de la duklandoj — sed daŭris ankoraŭ la demandoj kaj duboj. ĉu la
 
@@ -8548,9 +8009,7 @@ kiel homo kaj edzino — afero de koro.
 
 4. ”La elspezoj de la milito estas pagotaj de la duklandoj.”
 
-Tion mi iel komprenis. La lando estis dezertigita, la surkampa greno piedpremita, la junuloj mortigitaj: ian kompen-
-
-son ĝi meritis — nu, ĝi pagos la militajn elspezojn.
+Tion mi iel komprenis. La lando estis dezertigita, la surkampa greno piedpremita, la junuloj mortigitaj: ian kompenson ĝi meritis — nu, ĝi pagos la militajn elspezojn.
 
 ”Kaj kia novaĵo pri Schlesvig-Holstein hodiaŭ?” mi demandis, kiam la interparoloj ankoraŭ ne temis pri politiko.
 
@@ -8647,9 +8106,7 @@ Post kelkaj tagoj jen alia novaĵo:
 
 Reĝo Wilhelm de Prusujo faris viziton al nia imperiestro en
 
-Schönbrunn. Korega akcepto, ĉirkaŭpreno. Suprentiritaj prusaj flagoj. La prusa nacia himno ludata de ĉiuj militistaj or-
-
-kestroj. ojegaj krioj de bonveno. Tiuj raportoj plaĉis al mi,
+Schönbrunn. Korega akcepto, ĉirkaŭpreno. Suprentiritaj prusaj flagoj. La prusa nacia himno ludata de ĉiuj militistaj orkestroj. ojegaj krioj de bonveno. Tiuj raportoj plaĉis al mi,
 
 ĉar ili neniigis la malbonan antaŭdiron de d-ro Bresser, ke la
 
@@ -8657,9 +8114,7 @@ du ĉefŝtatoj interdisputos pri la landeto, kiun ili kune liberigis. Tiun trank
 
 Mia patro ankaŭ ĝojis pri la amikaj interrilatoj en Schönbrunn.
 
-Tamen ne de la paca vidpunkto, sed de la milita. ”Mi ĝojas,” li diris, ”ke ni nun havas novan liganon. Ligitaj kun Pru-
-
-sujo, ni same facile kiel ni akiris la duklandajn — povos repreni Lombardion.”
+Tamen ne de la paca vidpunkto, sed de la milita. ”Mi ĝojas,” li diris, ”ke ni nun havas novan liganon. Ligitaj kun Prusujo, ni same facile kiel ni akiris la duklandajn — povos repreni Lombardion.”
 
 ”Tion Napoleon ne konsentos, kaj kun li la pruso ne volonte malpaciĝos,” opiniis unu el la generaloj. ”Cetere estas tre
 
@@ -8687,9 +8142,7 @@ de Friedrich.
 
 Sed la homo pensas, kaj la cirkonstancoj direktas. Okazis,
 
-io — maldolĉa bato por mi — kio renversis miajn tiel ĝoje faritajn projektojn. Simple tio: la firmo Schmitt & Filoj bankro-
-
-tis kaj mia tuta privata havaĵo perdiĝis.
+io — maldolĉa bato por mi — kio renversis miajn tiel ĝoje faritajn projektojn. Simple tio: la firmo Schmitt & Filoj bankrotis kaj mia tuta privata havaĵo perdiĝis.
 
 Estis ankaŭ sekvo de la milito, tiu bankroto. La kartoĉoj kaj
 
@@ -8748,9 +8201,7 @@ milita gloro akirita en Schlesvig-Holstein, ne estis do kaŭzo,
 
 eĉ por militista gloramo, komenci novan militiron. Rilate al
 
-tio mi do estis trankvila. Ke milito antaŭ ne longe okazis, estis por mi garantio, ke ĝi ne baldaŭ reokazos. Post pluvo ve-
-
-nas sunlumo, kaj en la sunlumo oni forgesas la pluvon. Ankaŭ post tertremoj kaj vulkanaj eksplodoj la homoj rekon-
+tio mi do estis trankvila. Ke milito antaŭ ne longe okazis, estis por mi garantio, ke ĝi ne baldaŭ reokazos. Post pluvo venas sunlumo, kaj en la sunlumo oni forgesas la pluvon. Ankaŭ post tertremoj kaj vulkanaj eksplodoj la homoj rekon-
 
 struas novajn domojn sur la rubo sen pripensi la danĝeron,
 
@@ -8763,9 +8214,7 @@ Ni luis vintran loĝejon en Vieno. Friedrich nun trovis okupon en la milita mini
 servon en la kazerno. Tiun ĉi jaron miaj fratinoj kun onklino
 
 
-Maria pasigis la karnavalon en Prago. ĉu la fakto, ke la regimento de Konrad restis en la bohema ĉefurbo, estis nur ha-
-
-zardo? Aŭ ĉu tiu cirkonstanco influis la elekton de la vintra
+Maria pasigis la karnavalon en Prago. ĉu la fakto, ke la regimento de Konrad restis en la bohema ĉefurbo, estis nur hazardo? Aŭ ĉu tiu cirkonstanco influis la elekton de la vintra
 
 restadejo? Kiam mi okaze esprimis tiun lastan supozon al mia
 
@@ -8783,9 +8232,7 @@ rento, kiun donacis al mi mia patro, plene sufiĉis por nia modesta mastrumado. 
 
 abonitajn loĝiojn, kortegajn balojn — entute la ”iradon en la
 
-mondon”. Sed kiel facile ni rezignis ĉion ĉi! Estis al ni eĉ agrable, ke niaj monaj perdoj pravigis tiun retiriĝon — ĉar ni ŝa-
-
-tegis solecon.
+mondon”. Sed kiel facile ni rezignis ĉion ĉi! Estis al ni eĉ agrable, ke niaj monaj perdoj pravigis tiun retiriĝon — ĉar ni ŝategis solecon.
 
 Tamen al malgranda rondo de parencoj kaj amikoj nia domo restis malfermita. Precipe mia amikino de la infaneco Lori
 
@@ -8913,9 +8360,7 @@ Amiko — eble ankaŭ malamiko — ĉiuokaze scianto, kiu ne
 
 volas sin nomi, vin per tio sciigas, ke vi estas trompata. Plej
 
-perfide trompata. Via hipokrita edzo kaj via laŭ ŝajno senkulpa amikino mokas vian bonaniman konfidon, kompatin-
-
-da, blindigita sinjorino. Mi havas miajn tialojn, por senmaskigi ilin. Mi ne agas pro bonvolo al vi; ĉar mi bone kompre-
+perfide trompata. Via hipokrita edzo kaj via laŭ ŝajno senkulpa amikino mokas vian bonaniman konfidon, kompatinda, blindigita sinjorino. Mi havas miajn tialojn, por senmaskigi ilin. Mi ne agas pro bonvolo al vi; ĉar mi bone kompre-
 
 nas, ke tiu senmaskigo de du amataj personoj kaŭzos al vi
 
@@ -8933,15 +8378,11 @@ al anonima letero. La tie ĉi aldonitan leteron la grafino Gr.
 
 sur nia manĝotablo. Friedrich sidis kontraŭ mi, okupita per
 
-siaj poŝtaĵoj, dum mi legis kaj relegis la suprajn liniojn. La letereto aldonita al la perfida skribaĵo estis enfermita en apar-
-
-ta koverto kaj mi hezitis ĝin malfermi.
+siaj poŝtaĵoj, dum mi legis kaj relegis la suprajn liniojn. La letereto aldonita al la perfida skribaĵo estis enfermita en aparta koverto kaj mi hezitis ĝin malfermi.
 
 Mi rigardis al Friedrich. Li estis enprofundiĝinta en matena
 
-gazeto, tamen li sentis mian rigardon fiksitan sur si; li mallevis la gazeton kaj turnis la kapon al mi kun sia kutima kare-
-
-sa, ridetanta vizaĝesprimo:
+gazeto, tamen li sentis mian rigardon fiksitan sur si; li mallevis la gazeton kaj turnis la kapon al mi kun sia kutima karesa, ridetanta vizaĝesprimo:
 
 ”Nu, kio okazis, Marta? Kial vi min tiel fikse rigardas?”
 
@@ -8958,9 +8399,7 @@ Mi hezitis. ĉu mi montru la leteron al li? ĉu mi ekzamenu
 
 unue la pruvskribaĵon, kiun mi ankoraŭ tenis nemalfermita
 
-en la mano? La pensoj en mia kapo konfuziĝis … Mia Friedrich, mia ĉio, mia amiko kaj edzo, mia intimulo, mia ama-
-
-to — ĉu vi povus esti por mi perdita? ĉu malfidela — li? Ha,
+en la mano? La pensoj en mia kapo konfuziĝis … Mia Friedrich, mia ĉio, mia amiko kaj edzo, mia intimulo, mia amato — ĉu vi povus esti por mi perdita? ĉu malfidela — li? Ha,
 
 momenta konfuzo de sentoj, nenio plu … ĉu ne estas en mia
 
@@ -9000,9 +8439,7 @@ sufiĉas?”
 
 Tamen ĝi ne falis en la flamojn, sed apud la kradon. Friedrich sin ĵetis sur ĝin kaj ĝin levis. ”Ne, ne, ni ne ĝin detruu —
 
-mi estas tro scivola … ni ĝin ekzamenu kune. Mi ne memoras, ke mi iam skribis al via amikino ion ajn, kio povus supo-
-
-zigi intiman rilaton — kiu vere neniam ekzistis.”
+mi estas tro scivola … ni ĝin ekzamenu kune. Mi ne memoras, ke mi iam skribis al via amikino ion ajn, kio povus supozigi intiman rilaton — kiu vere neniam ekzistis.”
 
 ”Sed vi plaĉas al ŝi, Friedrich … Vi nur bezonas ĵeti vian
 
@@ -9059,9 +8496,7 @@ brulas en mi (tamen mi estas jam kvardekjara) ĝi brulas por
 
 vi. Vi estas por mi la sola virino en la mondo. Kaj se efektive
 
-iam alia tento alproksimiĝus al mi — mi havas la firman volon ĝin subigi. La feliĉo, kiu kuŝas en la konscio, ke oni res-
-
-tis fidela al la ampromeso, la fiera trankvilo de konscienco,
+iam alia tento alproksimiĝus al mi — mi havas la firman volon ĝin subigi. La feliĉo, kiu kuŝas en la konscio, ke oni restis fidela al la ampromeso, la fiera trankvilo de konscienco,
 
 kun kiu oni povas diri al si mem, ke oni ĉiurilate konservis
 
@@ -9176,9 +8611,7 @@ Mi ja ankaŭ estis timinta la morton. Unue ĉar mi treege
 
 estus bedaŭrinta perdi vivon ŝajne tiel riĉan je beleco kaj feliĉo, kaj forlasi miajn amatojn, — Friedrich, kun kiu mi deziris
 
-maljuniĝi, Rudolf, kiun mi intencis plene eduki; due mi malamis la ideon de morto — ne pro egoismo, sed rilate al Frie-
-
-drich —; ĉar mi sciis, ke la doloro min enterigi estus nesuferebla por la senigito … Ne, ne: homoj feliĉaj, homoj de karaj
+maljuniĝi, Rudolf, kiun mi intencis plene eduki; due mi malamis la ideon de morto — ne pro egoismo, sed rilate al Friedrich —; ĉar mi sciis, ke la doloro min enterigi estus nesuferebla por la senigito … Ne, ne: homoj feliĉaj, homoj de karaj
 
 estuloj amataj, tute ne p o v a s malestimi la morton. Pro tio
 
@@ -9229,9 +8662,7 @@ de junio — li transloĝiĝis al Grumitz kaj insiste invitis min
 
 veni kun li, kune kun mia eta Rudolf. Sed, ĉar Friedrich pro
 
-deĵoro ne povis forlasi la urbon, mi preferis esti en la proksimeco de Vieno, kie mia edzo povis min ĉiutage viziti. Sek-
-
-ve mi luis loĝejon por kampara restado en Hietzing.
+deĵoro ne povis forlasi la urbon, mi preferis esti en la proksimeco de Vieno, kie mia edzo povis min ĉiutage viziti. Sekve mi luis loĝejon por kampara restado en Hietzing.
 
 Miaj fratinoj, ĉiam sub la protekto de onklino Maria, forveturis al Marienbad. En ŝia lasta letero el Prago Lili skribis
 
@@ -9241,9 +8672,7 @@ al mi interalie:
 
 kuzon Konrad. Dum kelkaj dancadoj mi estis preta diri ’jes’,
 
-se li nur farus la atenditan demandon. Sed li ne faris la decidigan klopodon ĝ u s t a t e m p e . Kiam li aŭdis pri mia fo-
-
-riro, li denove proponis gefianĉiĝon; sed tiam mi estis en nea
+se li nur farus la atenditan demandon. Sed li ne faris la decidigan klopodon ĝ u s t a t e m p e . Kiam li aŭdis pri mia foriro, li denove proponis gefianĉiĝon; sed tiam mi estis en nea
 
 humoro. Tion mi jam nun tiel kutimis, ke, kiam la malfeliĉa
 
@@ -9345,9 +8774,7 @@ Antaŭ kaj post mia malsano mi ja estis leginta multe, kiel
 
 ĉiam: tagajn kaj semajnajn gazetojn, revuojn kaj librojn, sed
 
-la ĉefartikolojn mi estis ne atentinta. De kiam mi ne plu demandis: ”ĉu milito aŭ ne milito,” la politika babilaĉo pri in-
-
-ternaj aŭ eksteraj aferoj havis por mi nenian intereson. Nur
+la ĉefartikolojn mi estis ne atentinta. De kiam mi ne plu demandis: ”ĉu milito aŭ ne milito,” la politika babilaĉo pri internaj aŭ eksteraj aferoj havis por mi nenian intereson. Nur
 
 okaze de la P. S. de la citita letero mi decidis fine informi min
 
@@ -9436,16 +8863,12 @@ duklandojn, escepte la nordan parton de Schlesvig, kies loĝantaro parolas la da
 
 ne volas. La 22-an de ĝi fine formulas siajn pretendojn jene: Prusaj trupoj restos en la landoj; tiuj ĉi lastaj
 
-metas siajn armeon kaj ŝiparon je la dispono de Prusujo, escepte de unu budĝeta kontingento. Oni okupos la Kielan ha-
-
-venon: la poŝto kaj la telegrafoj fariĝos prusaj, kaj la duklandoj aliĝos al la dogana unuiĝo.
+metas siajn armeon kaj ŝiparon je la dispono de Prusujo, escepte de unu budĝeta kontingento. Oni okupos la Kielan havenon: la poŝto kaj la telegrafoj fariĝos prusaj, kaj la duklandoj aliĝos al la dogana unuiĝo.
 
 
 Pro tiuj postuloj ĉagrenigas — mi ne scias kial — nia ministro Mensdorf-Ponilly; kaj plie — mi tute ne scias, kial —
 
-ankaŭ la mezaj ŝtatoj ĉagreniĝas — kredeble pro envio, tiu karakteriza trajto en la traktado pri ”eksteraj aferoj”. — La las-
-
-taj insiste postulas, ke la duko de Augustenburg tuj prenu sur
+ankaŭ la mezaj ŝtatoj ĉagreniĝas — kredeble pro envio, tiu karakteriza trajto en la traktado pri ”eksteraj aferoj”. — La lastaj insiste postulas, ke la duko de Augustenburg tuj prenu sur
 
 sin la administradon de la duklandoj. Sed ankaŭ Aŭstrio volas ion diri kaj diras — konsiderante Augustenburgon kvazaŭ
 
@@ -9498,13 +8921,9 @@ eĉ la perdojn de tiuj, kiuj priploras siajn mortintajn amatojn?
 
 … Tre ĝojigas mntrakto subskribita la 14-an de aŭgusto
 
-en Gastein. — ”Kontrakto”, la vorto sonas kvazaŭ ĝi promesas pacon. — Nur pli malfrue mi spertis, ke la internaciaj kon-
+en Gastein. — ”Kontrakto”, la vorto sonas kvazaŭ ĝi promesas pacon. — Nur pli malfrue mi spertis, ke la internaciaj kontraktoj ofte nur ekzistas, por ke ili kaŭzu per okazaj malobeoj
 
-traktoj ofte nur ekzistas, por ke ili kaŭzu per okazaj malobeoj
-
-tion, kion oni nomas ”casus belli”. Tiam unu nur bezonas kulpigi la alian pri ”kontraktrompo” kaj tuj — ŝajne por defen-
-
-di garantiitajn rajtojn — oni eligas la glavojn el la ingoj.
+tion, kion oni nomas ”casus belli”. Tiam unu nur bezonas kulpigi la alian pri ”kontraktrompo” kaj tuj — ŝajne por defendi garantiitajn rajtojn — oni eligas la glavojn el la ingoj.
 
 Tamen la Gasteina kontrakto trankviligis min. ŝajnis, ke la
 
@@ -9516,9 +8935,7 @@ Holstein; — Manteuffel en Schlesvig. Sed mi devis definitive
 
 forlasi la esperon, ke, laŭ la certigo al mi farita en 1460, la
 
-landoj por ĉiam restos ”nedividitaj”. Kaj koncerne mian Augustenburgon, por kies rajtoj mi tiel pene estis entuziasmi-
-
-ĝinta, okazis, ke la princo, foje veninta en la landon, estis de
+landoj por ĉiam restos ”nedividitaj”. Kaj koncerne mian Augustenburgon, por kies rajtoj mi tiel pene estis entuziasmiĝinta, okazis, ke la princo, foje veninta en la landon, estis de
 
 siaj fideluloj ĝojege akceptita; pro tio Manteuffel sciigis lin,
 
@@ -9529,9 +8946,7 @@ Kiu en t i o ne vidas spritaĵon de la muzo Klia, tiu ne kapablas kompreni la �
 
 Malgraŭ la Gasteina kontrakto, la afero ne aranĝiĝis, kaj ĉar
 
-mi nun — timigita de la letero de onklino Maria kaj de la ricevitaj informoj — denove regule legis la politikajn ĉefarti-
-
-kolojn kaj min ĉiuflanke informis pri la regantaj opinioj, mi
+mi nun — timigita de la letero de onklino Maria kaj de la ricevitaj informoj — denove regule legis la politikajn ĉefartikolojn kaj min ĉiuflanke informis pri la regantaj opinioj, mi
 
 * En Germanujo tre fama amuziga gazeto. (Rim. de la tradukinto)
 
@@ -9550,9 +8965,7 @@ disvolvon de tiu afero, kies diversajn stadojn mi estis notinta
 
 en la ruĝaj kajeroj:
 
-La 9-an de . En la Frankfurta kunveno de deputitoj oni decidis: 1-e. La Schlesvig-Holsteina popolo konser-
-
-vas la rajton de memdecido pri sia sorto. La Gasteina kontrakto estas malakceptita de la nacio kiel rajtrompo.
+La 9-an de . En la Frankfurta kunveno de deputitoj oni decidis: 1-e. La Schlesvig-Holsteina popolo konservas la rajton de memdecido pri sia sorto. La Gasteina kontrakto estas malakceptita de la nacio kiel rajtrompo.
 
 2-e. ĉiuj reprezentantoj de la popolo devas rifuzi al la registaroj la impostojn kaj pruntojn, kiujn postulas la ĝisnuna
 
@@ -9583,9 +8996,7 @@ la kafkunvenoj de la urbetanoj kiel en la ministrejoj de la
 
 grandaj potencoj.
 
-La vintro ree kunvenigis nian tutan familion en Vieno. Roza kaj Lili sin tre bone estis amuzintaj en la bohemaj banlo-
-
-koj, sed neniu el ili estis fianĉiniĝinta. La akcioj de Konrad
+La vintro ree kunvenigis nian tutan familion en Vieno. Roza kaj Lili sin tre bone estis amuzintaj en la bohemaj banlokoj, sed neniu el ili estis fianĉiniĝinta. La akcioj de Konrad
 
 estis bone promesantaj. Dum la ĉassezono li venis al Grumitz,
 
@@ -9679,9 +9090,7 @@ al memofero, al heroeco, unuvorte por fortigi la karakterojn.
 
 interpuŝiĝi, sekve daŭra paco —sensencaĵo.
 
-Neniu el tiuj tezoj, precipe neniu el la entenataj ”sekve” eltenas atentan ekzamenon. Sed ĉiu el ili servas al la defen-
-
-danto kiel remparo, post kiam li estis devigata cedi la aliajn.
+Neniu el tiuj tezoj, precipe neniu el la entenataj ”sekve” eltenas atentan ekzamenon. Sed ĉiu el ili servas al la defendanto kiel remparo, post kiam li estis devigata cedi la aliajn.
 
 Kaj dum la nova remparo falas, la malnova jam restariĝas.
 
@@ -9711,18 +9120,14 @@ faras tion por la bono de la venontaj generacioj. La perforta
 
 malpliigo de la nuna homaro per mortigo, artifika epidemio
 
-kaj malriĉigo certe ne estas por deturni de la estonta la danĝeron de ebla mizerego; se homa helpo estus necesa por mal-
-
-helpi tromultiĝon de la homoj, ekzistus rimedoj pli senperaj
+kaj malriĉigo certe ne estas por deturni de la estonta la danĝeron de ebla mizerego; se homa helpo estus necesa por malhelpi tromultiĝon de la homoj, ekzistus rimedoj pli senperaj
 
 ol milito. La argumento estas do nur trompilo, ofte tamen
 
 efike uzata, ĉar ĝi miregigas; ĝi ŝajnas tiel klera kaj vere tre
 
 
-homama, — oni nur pensu: al niaj karaj posteuloj, ekzistontaj post kelkcentoj da jaroj, ni ja devas havigi sufiĉan kubut-
-
-spacon! —Tiu numero 3-a konfuzigas multajn defendantojn
+homama, — oni nur pensu: al niaj karaj posteuloj, ekzistontaj post kelkcentoj da jaroj, ni ja devas havigi sufiĉan kubutspacon! —Tiu numero 3-a konfuzigas multajn defendantojn
 
 de paco. Pri tiaj natursciencaj kaj sociologiaj demandoj nur
 
@@ -9746,9 +9151,7 @@ loĝantaro, — tiu iluzia fantomo — tute ne okazas.
 
 Sed ĉion ĉi oni ne sufiĉe klare vidas, oni nur instinktive
 
-sentas, ke la fama numero 3-a ne povas esti ĝusta kaj ne povas esti la sincera opinio de la alia. Tiam oni nur citas la mal-
-
-novan proverbon: ”Iu jam zorgis, ke la arboj ne tuŝu la ĉielon,” kaj plie — ne tian rezulton celas la potenculoj …
+sentas, ke la fama numero 3-a ne povas esti ĝusta kaj ne povas esti la sincera opinio de la alia. Tiam oni nur citas la malnovan proverbon: ”Iu jam zorgis, ke la arboj ne tuŝu la ĉielon,” kaj plie — ne tian rezulton celas la potenculoj …
 
 —Konsentite — sed la 1-a.
 
@@ -9766,9 +9169,7 @@ Ke tiaj argumentoj devenas de la plej malsamaj vidpunktoj,
 
 ke sekve ili sin ne nur ne reciproke subtenas, sed sin ofte eĉ
 
-reciproke nuligas, tio estas al ili tute egala. Ne ĉar tiaj konkludoj eliĝis el ilia propra meditado kaj estas konformaj al la pro-
-
-pra konv, ne pro tio ili faris sian aserton, sed nur por subteni tiun ĉi lastan, ili sendistinge uzas la deduktojn de aliaj
+reciproke nuligas, tio estas al ili tute egala. Ne ĉar tiaj konkludoj eliĝis el ilia propra meditado kaj estas konformaj al la propra konv, ne pro tio ili faris sian aserton, sed nur por subteni tiun ĉi lastan, ili sendistinge uzas la deduktojn de aliaj
 
 elpensitaj.
 
@@ -9816,13 +9217,9 @@ kun bondeziroj kaj benoj senfinaj.
 
 vian ligon, infanoj!” — ”Mi kore gratulas, kuzo!” — ”Estu feliĉa, fratino!” ktp. oja kaj emocia humoro kaptis nin ĉiujn.
 
-Eble ne ĉiujn sen envio; ĉar same kiel morto estas la plej malĝoja kaj kompatinda okazaĵo, tiel amo — la vivkreanta sank-
+Eble ne ĉiujn sen envio; ĉar same kiel morto estas la plej malĝoja kaj kompatinda okazaĵo, tiel amo — la vivkreanta sankciita amo — estas la plej ĝoja kaj enviinda. Mi certe ne sentis envion, ĉar la feliĉo nur promesita al la nova fianĉino jam
 
-ciita amo — estas la plej ĝoja kaj enviinda. Mi certe ne sentis envion, ĉar la feliĉo nur promesita al la nova fianĉino jam
-
-estis por mi efektiva, certa posedaĵo; mi pli ĝuste sentis dubon: Tiu perfekta feliĉo, kian havigas al mi Friedrich, ne po-
-
-vos esti destinita al la kompatinda Lili … Konrad estas sendube amindulo, sed ekzistas n u r u n u Friedrich.
+estis por mi efektiva, certa posedaĵo; mi pli ĝuste sentis dubon: Tiu perfekta feliĉo, kian havigas al mi Friedrich, ne povos esti destinita al la kompatinda Lili … Konrad estas sendube amindulo, sed ekzistas n u r u n u Friedrich.
 
 Mia patro finis la bruon de gratulado, frapante la glason
 
@@ -9850,9 +9247,7 @@ kaj respektas vian fatalismon — grandan neatenditan feliĉon,
 
 aŭ plenan pekpardonon, aŭ kion ajn vi ankoraŭ deziras … Al
 
-vi, mia Otto, ĝi donu eminentan rezulton de via lasta ekzameno kaj ĉiuspecajn soldatajn virtojn kaj konojn, por ke vi es-
-
-tonte fariĝu ornamo de la armeo kaj la fiero de via maljuna
+vi, mia Otto, ĝi donu eminentan rezulton de via lasta ekzameno kaj ĉiuspecajn soldatajn virtojn kaj konojn, por ke vi estonte fariĝu ornamo de la armeo kaj la fiero de via maljuna
 
 patro … Al ĉi tiu lasta mi ankaŭ volas deziri ian bonaĵon, kaj
 
@@ -9869,13 +9264,9 @@ arogantaj prusoj tiun landon, kiun ili ŝtelis de la granda Maria
 
 Theresia …”
 
-Mi memoras, ke la fino de la patra tosto kaŭzis, ”malvarmon”. Lombardio kaj Silezio — vere neniu el ni ilin multe de-
+Mi memoras, ke la fino de la patra tosto kaŭzis, ”malvarmon”. Lombardio kaj Silezio — vere neniu el ni ilin multe deziris. Kaj la kaŝita deziro al milito, kiun ĝi enhavis — do nova
 
-ziris. Kaj la kaŝita deziro al milito, kiun ĝi enhavis — do nova
-
-mizero, novaj turmentoj — tute ne akordiĝis kun la dolĉa gajeco, kiun ĉi tiu per nova amligo sanktigita horo estis vekin-
-
-ta en niaj koroj. Mi eĉ kuraĝis respondi:
+mizero, novaj turmentoj — tute ne akordiĝis kun la dolĉa gajeco, kiun ĉi tiu per nova amligo sanktigita horo estis vekinta en niaj koroj. Mi eĉ kuraĝis respondi:
 
 ”Ne, kara patro, la italoj kaj prusoj hodiaŭ ankaŭ festas
 
@@ -9889,9 +9280,7 @@ Mia patro levis la ŝultrojn.
 
 ”Ho, vi revulino,” li diris kompateme.
 
-”Tute ne,” protestis Friedrich. ”La deziro esprimita de Marta ne estas revo — ĉar ties plenumo estas al ni science garan-
-
-tiita. La homoj konstante fariĝas pli interkonsentaj kaj pli feliĉaj — de la komenco ĝis nun. Sed tiel malrapide, ke tia mal-
+”Tute ne,” protestis Friedrich. ”La deziro esprimita de Marta ne estas revo — ĉar ties plenumo estas al ni science garantiita. La homoj konstante fariĝas pli interkonsentaj kaj pli feliĉaj — de la komenco ĝis nun. Sed tiel malrapide, ke tia mal-
 
 granda tempospaco, kia estas unu jaro, ne povas montri videblan progreson.”
 
@@ -9938,9 +9327,7 @@ milito en ĉi tiu jaro, ĉu ne? Mi ne volas plu permesi al vi militiri, mi ne vo
 
 ”Kion utilas tiu pasia ’mi ne volas’, Marta mia? Konsiderinte la cirkonstancojn, vi ja estas la unua, kiu nuligas tian
 
-diron. Ju pli verŝajne estas, ke milito komenciĝas, des pli neeble estas por mi peti eksiĝon. Tuj post la Schlesvig-Holstei-
-
-na afero ĝi estus efektivigebla. —”
+diron. Ju pli verŝajne estas, ke milito komenciĝas, des pli neeble estas por mi peti eksiĝon. Tuj post la Schlesvig-Holsteina afero ĝi estus efektivigebla. —”
 
 ”Ha, tiuj malbonaj Schmitt & Filoj!” …
 
@@ -9971,9 +9358,7 @@ armas sin. Ili neas — ne, estas malvere: n i armas nin. Se ili
 
 armas sin, ni ankaŭ devas armi nin. Se ni malarmas nin, kiu
 
-scias ĉu ili malarmas sin? Tiamaniere la armadaĉo en ĉiuspecaj varioj trafis miajn orelojn. — Sed kial tiu tintado de armi-
-
-loj, se oni ne intencas ataki? mi demandis; al kio mia patro respondis per la malnova diro: Si vis pacem, para bellum: Niaj ar-
+scias ĉu ili malarmas sin? Tiamaniere la armadaĉo en ĉiuspecaj varioj trafis miajn orelojn. — Sed kial tiu tintado de armiloj, se oni ne intencas ataki? mi demandis; al kio mia patro respondis per la malnova diro: Si vis pacem, para bellum: Niaj ar-
 
 mas sin nur pro singardemo. — Kaj kial la aliaj? — Kun la intenco nin ataki. — Sed ili ankaŭ diras, ke ili sin nur gardas
 
@@ -9999,9 +9384,7 @@ tio, kiam oni mem kaŝas sub la samaj frazoj la samajn intencojn, pro kiuj oni k
 
 — ankaŭ la diplomatoj tre bone scias, al kio ĉiu el ili kaŝe celas per la publikaj ceremonioj kaj parolmanieroj …
 
-La ambaŭflanka militpreparado daŭris dum la unuaj monatoj de la jaro. La 12-an de marto mia patro, plena de ĝoje-
-
-go, eniris mian ĉambron.
+La ambaŭflanka militpreparado daŭris dum la unuaj monatoj de la jaro. La 12-an de marto mia patro, plena de ĝojego, eniris mian ĉambron.
 
 ”Hura’!” li ekkriis. ”Bonaj sciigoj —”
 
@@ -10009,9 +9392,7 @@ go, eniris mian ĉambron.
 
 ”Tute ne! Kontraŭe, jen la bona sciigo: Hieraŭ estis granda milita konsiliĝo … Estas admirinde, kiel grandan armeon
 
-ni povas disponi … La aroganta pruso sin bone kaŝu. — Ni estas ĉiuhore pretaj formarŝi kun 800 000 soldatoj. Kaj Bene-
-
-dek, nia plej taŭga strategiisto, fariĝos ĉefkomandanto kun
+ni povas disponi … La aroganta pruso sin bone kaŝu. — Ni estas ĉiuhore pretaj formarŝi kun 800 000 soldatoj. Kaj Benedek, nia plej taŭga strategiisto, fariĝos ĉefkomandanto kun
 
 senlima plenpovo … Mi tion sekrete diras al vi, infano: Silezio estos nia, se ni nur volas.”
 
@@ -10027,17 +9408,13 @@ Ni volas (t. e. ne mi, ĉar mi tute konsentus la regajnon de nia
 
 Silezio), sed la registaro volas konservi pacon — ĝi tion sufiĉe
 
-ofte asertis. Kaj la favora stato de nia aktiva armeo, kiel rezultas el la komunikaĵoj prezentitaj al la imperiestro en la hie-
-
-raŭa milita konsiliĝo, certe treege imponos al ĉiuj regnestroj
+ofte asertis. Kaj la favora stato de nia aktiva armeo, kiel rezultas el la komunikaĵoj prezentitaj al la imperiestro en la hieraŭa milita konsiliĝo, certe treege imponos al ĉiuj regnestroj
 
 … Prusujo certe unue senkuraĝiĝos kaj ĉesos fanfaroni …
 
 Dank’al Dio, ni ankoraŭ rajtas diri nian opinion pri Schlesvig-
 
-Holstein — kaj ni certe neniam toleros, ke la alia granda ŝtato havigu al si superan situacion en Germanujo per tropli-
-
-grandigo de sia potenco … Tio koncernas nian honoron, nian
+Holstein — kaj ni certe neniam toleros, ke la alia granda ŝtato havigu al si superan situacion en Germanujo per tropligrandigo de sia potenco … Tio koncernas nian honoron, nian
 
 prestige — eble nian ekziston — tion vi ne komprenas. — La
 
@@ -10047,17 +9424,13 @@ rilatas al la mizera Schlesvig — sed la belega milita konsiliĝo
 
 klare montris, kiu okupas la unuan rangon kaj k i u povas
 
-trudi kondiĉojn al la aliaj, ĉu la idoj de la malgrandaj Brandenburgaj princoj-elektistoj aŭ tiuj de la longa vico de romaj-
-
-germanaj imperiestroj! Mi opinias, ke paco estas certa … Sed
+trudi kondiĉojn al la aliaj, ĉu la idoj de la malgrandaj Brandenburgaj princoj-elektistoj aŭ tiuj de la longa vico de romajgermanaj imperiestroj! Mi opinias, ke paco estas certa … Sed
 
 se la aliaj tamen daŭrigos konduti impertinente kaj arogante, kaj per tio igos la militon neevitebla, la venko estas al ni
 
 garantiita kaj samtempe nekalkuleblaj profitoj … Estus dezirinde, ke oni komencu.” —
 
-”Nu jes, vi ja tion deziras, patro — kaj kune kun vi verŝajne la tuta milita konsilantaro! Oni do prefere diru tion mal-
-
-kaŝe … Oni nur evitu tiun hipokritecon, certigi al la popolo
+”Nu jes, vi ja tion deziras, patro — kaj kune kun vi verŝajne la tuta milita konsilantaro! Oni do prefere diru tion malkaŝe … Oni nur evitu tiun hipokritecon, certigi al la popolo
 
 kaj al la pacamantoj, ke la mendo de armiloj, la pligrandigo
 
@@ -10080,9 +9453,7 @@ nenion — kaj fine mi ekploregis.
 
 Sekvis tempo, dum kiu ni ŝanceliĝis inter espero kaj timo.
 
-Hodiaŭ oni diris ”paco estas certa,” morgaŭ: ”milito estas neevitebla”. La plimulto havis la lastan opinion. Ne, ĉar la cir-
-
-konstancoj necesigis sangan finon, sed ĉar, kiam la vorto ”milito” estas foje dirita, oni ĝenerale povas ankoraŭ longe pri-
+Hodiaŭ oni diris ”paco estas certa,” morgaŭ: ”milito estas neevitebla”. La plimulto havis la lastan opinion. Ne, ĉar la cirkonstancoj necesigis sangan finon, sed ĉar, kiam la vorto ”milito” estas foje dirita, oni ĝenerale povas ankoraŭ longe pri-
 
 diskuti la aferon, sed laŭ sperto la fino estas ĉiufoje la milito.
 
@@ -10095,9 +9466,7 @@ pendanta disputo, kaj pro tio mi tiam sciis, kaj ankoraŭ hodiaŭ scias, kiamani
 
 efektiviĝis. Sen tiuj enskriboj mi certe scius tiel malmulte pri
 
-tiu parto de la historio kiel la plej multaj homoj eĉ travivintaj ĝin. Ordinare la loĝantaro ne scias, kial kaj kiel fariĝas mi-
-
-lito — oni dum kelka tempo ĝin vidas alproksimiĝi — kaj jen
+tiu parto de la historio kiel la plej multaj homoj eĉ travivintaj ĝin. Ordinare la loĝantaro ne scias, kial kaj kiel fariĝas milito — oni dum kelka tempo ĝin vidas alproksimiĝi — kaj jen
 
 ĝi estas. Kaj kiam ĝi fakte ekzistas, oni ne plu demandas pri
 
@@ -10107,15 +9476,11 @@ sed oni sin okupas nur pri la grandegaj faroj de ĝia disvolvo.
 
 Kaj kiam ĝi estas pasinta, oni nur rememoras la persone travivitajn teruraĵojn aŭ kontraŭe profitojn kaj triumfojn — sed
 
-pri la politikaj devenkaŭzoj oni jam tute ne pensas. En la diversaj historiaj verkoj, kiuj aperas post ĉiu militiro sub tito-
-
-loj kiel ”La milito de la jaro — historie kaj strategie priskribita
+pri la politikaj devenkaŭzoj oni jam tute ne pensas. En la diversaj historiaj verkoj, kiuj aperas post ĉiu militiro sub titoloj kiel ”La milito de la jaro — historie kaj strategie priskribita
 
 —” kaj similaj, ĉiuj kaŭzoj de la disputo kaj ĉiuj taktikaj movoj
 
-de la dirita militiro estas cititaj, kaj la personoj, kiuj interesiĝas pri tio povas sin instrui; sed en la memoro de la popo-
-
-lo tiu historio ne konserviĝas. Ankaŭ la sentoj de malamo kaj
+de la dirita militiro estas cititaj, kaj la personoj, kiuj interesiĝas pri tio povas sin instrui; sed en la memoro de la popolo tiu historio ne konserviĝas. Ankaŭ la sentoj de malamo kaj
 
 de entuziasmo, de kolero kaj de espero al venko, per kiuj la
 
@@ -10174,9 +9539,7 @@ aludas al diro de Bismarck al Károlyi ”ke oni senĝene malatentos la Gasteina
 
 dependas de t i o , kion du diplomatoj en pli malpli bona humoro interparolas pri kontraktoj! Kaj entute, kiom valoras
 
-kontraktoj, kies plenumo dependas de la bonvolo de la kontraktantoj kaj ne estas garantiita per ia supera arbitracia aŭ-
-
-toritato?
+kontraktoj, kies plenumo dependas de la bonvolo de la kontraktantoj kaj ne estas garantiita per ia supera arbitracia aŭtoritato?
 
 Al tiu proklamo Prusujo respondas la 15-an de aprilo, ke la
 
@@ -10227,9 +9590,7 @@ nuraj d e f e n d a n t o j kontraŭstaras unuj al aliaj, ili ne povos fakte rom
 
 kiel ajn firme ili estas deciditaj sin defendi ĝis morto.
 
-Kia eraro! Krom ”atako” ekzistas ankaŭ aliaj manieroj komenci malamikaĵojn. Jen estas la postuloj rilatantaj trian lan-
-
-deton, kiuj, estante maljustaj, povas esti neatentitaj; jen estas
+Kia eraro! Krom ”atako” ekzistas ankaŭ aliaj manieroj komenci malamikaĵojn. Jen estas la postuloj rilatantaj trian landeton, kiuj, estante maljustaj, povas esti neatentitaj; jen estas
 
 ankaŭ la malnovaj kontraktoj, pri kiuj oni diras, ke ili estas
 
@@ -10297,15 +9658,11 @@ kriantoj kaj skribistoj, unu sola homo — eĉ sur trono — ne
 povas kontraŭstari.
 
 
-La 1-an de junio Prusujo deklaras al la Federacia Konsilantaro, ke ĝi tuj malarmos sin, se Aŭstrio kaj Saksujo donos la ek-
-
-zemplon. Oni respondas el Vieno per la kulpigo, ke Prusujo
+La 1-an de junio Prusujo deklaras al la Federacia Konsilantaro, ke ĝi tuj malarmos sin, se Aŭstrio kaj Saksujo donos la ekzemplon. Oni respondas el Vieno per la kulpigo, ke Prusujo
 
 kune kun ltalujo de longe preparis atakon kontraŭ Aŭstrio;
 
-pro tio la lasta nun tute aliĝos al la Germana Ligo, por postuli, ke ĝi prenu sur sin la decidon pri la duklandoj. Samtem-
-
-pe ĝi kunvokos la Holsteinan deputitaron.
+pro tio la lasta nun tute aliĝos al la Germana Ligo, por postuli, ke ĝi prenu sur sin la decidon pri la duklandoj. Samtempe ĝi kunvokos la Holsteinan deputitaron.
 
 Kontraŭ tiu deklaro protestis Prusujo, ĉar, laŭ sia opinio, ĝi
 
@@ -10321,25 +9678,19 @@ sed protestante.
 
 Antaŭe Bismarck estis dirinta en cirkulero: de Vieno ni
 
-spertis nenian cedemon. Male la reĝo eksciis pri diroj de aŭstriaj diplomatoj kaj konsilantoj de la imperiestro (sensen-
-
-caĵo), kiuj pruvas, ke la ministroj je ĉia kosto deziras la militon (d e z i r a s la popolmortigon: kia terura kulpigo!), par-
+spertis nenian cedemon. Male la reĝo eksciis pri diroj de aŭstriaj diplomatoj kaj konsilantoj de la imperiestro (sensencaĵo), kiuj pruvas, ke la ministroj je ĉia kosto deziras la militon (d e z i r a s la popolmortigon: kia terura kulpigo!), par-
 
 te ĉar ili esperas la venkon, parte por eligi el internaj malfacilaĵoj kaj por rebonigi la proprajn malordigitajn financojn
 
 per prusa militimposto (ŝtata saĝeco).
 
-La 9-an de junio Prusujo deklaras al la Federacia Konsilantaro, ke ĝi ne rajtas sola decidi la Schlesvig-Holsteinan de-
-
-mandon. Nova projekto pri reformo de la Ligo estas proponata, laŭ kiu Nederlando kaj Aŭstrio restos eksigitaj.
+La 9-an de junio Prusujo deklaras al la Federacia Konsilantaro, ke ĝi ne rajtas sola decidi la Schlesvig-Holsteinan demandon. Nova projekto pri reformo de la Ligo estas proponata, laŭ kiu Nederlando kaj Aŭstrio restos eksigitaj.
 
 La gazetaro estas nun tute militema, kaj, laŭ patriota moro,
 
 certa pri venko. La ebleco de malvenko tute ne rajtas ekzisti
 
-por lojala regato, kiun sia reĝo vokas al batalo. Diversaj gazetartikoloj priskribas la baldaŭan enmarŝon de Benedek en Ber-
-
-linon, kiel ankaŭ la disrabadon de tiu urbo per la kroatoj. Kelkaj ankaŭ konsilas detrui la ĉefurbon de Prusujo. ”Rabi”, ”de-
+por lojala regato, kiun sia reĝo vokas al batalo. Diversaj gazetartikoloj priskribas la baldaŭan enmarŝon de Benedek en Berlinon, kiel ankaŭ la disrabadon de tiu urbo per la kroatoj. Kelkaj ankaŭ konsilas detrui la ĉefurbon de Prusujo. ”Rabi”, ”de-
 
 trui”, ”mortbati” — tiuj ĉi vortoj ne estas plu konformaj al la
 
@@ -10347,9 +9698,7 @@ nuntempa popola sento; sed ili restis en la homaj memoroj
 
 sekve de la lernejaj lecionoj pri iama multa historio. Tiaj esprimoj tiel ofte troviĝas en parkere lernitaj batalraportoj, tiel
 
-ofte estas uzitaj en skribaĵoj de lernantoj, ke se nun estas skribotaj gazet-artikoloj pri la temo milito, oni vole nevole skri-
-
-bas tiajn vortojn. La malestimo kontraŭ la malamiko ne povas tro draste esti esprimita; por la prusaj trupoj la vienaj
+ofte estas uzitaj en skribaĵoj de lernantoj, ke se nun estas skribotaj gazet-artikoloj pri la temo milito, oni vole nevole skribas tiajn vortojn. La malestimo kontraŭ la malamiko ne povas tro draste esti esprimita; por la prusaj trupoj la vienaj
 
 gazetoj ne plu havas alian nomon ol ”la tajloroj”. La generaladjudanto grafo Grünne diris: ”Tiujn prusojn ni forpelos
 
@@ -10392,9 +9741,7 @@ Reĝo Wilhelm diris:
 
 ”Aŭstrio ne volas forgesi, ke ĝiaj princoj iam regis Germanujon; ĝi ne volas akcepti la junan Prusujon kiel liganon, sed
 
-nur kiel malamikan konkuranton. i opinias, ke Prusujo devas esti kontraŭbatalata rilate al ĉiuj siaj aspiroj, ĉar kio uti-
-
-las al Prusujo, tio malutilas al Aŭstrio. Malnova, bedaŭrinda
+nur kiel malamikan konkuranton. i opinias, ke Prusujo devas esti kontraŭbatalata rilate al ĉiuj siaj aspiroj, ĉar kio utilas al Prusujo, tio malutilas al Aŭstrio. Malnova, bedaŭrinda
 
 ĵaluzo denove ekflamis.
 
@@ -10449,9 +9796,7 @@ genufleksante antaŭ li, kiel plenuminton de ”kultura misio”.
 
 Kaj ”antaŭ la tribunalon de Dio ĉiopova”? Sed ĉu li ne estas
 
-la sama, kiu estas ĉiam prezentata kiel direktanto de la bataloj? ĉu do per komenciĝo kaj per finiĝo de la milito ne plenu-
-
-miĝas la volo de tiu sama ĉiopovulo? Ho, kontraŭdiro post
+la sama, kiu estas ĉiam prezentata kiel direktanto de la bataloj? ĉu do per komenciĝo kaj per finiĝo de la milito ne plenumiĝas la volo de tiu sama ĉiopovulo? Ho, kontraŭdiro post
 
 kontraŭdiro! Tio do devas ĉie okazi, kie la vero estas kaŝata
 
@@ -10476,9 +9821,7 @@ jaroj de paco la malamiko ne havas eĉ unu generalon, kiu
 
 havis okazon sin instrui sur la batalkampoj. Veteranoj de
 
-Mincio kaj Palestro, mi esperas, ke sub viaj spertaj kondukantoj vi konsideros kiel specialan honoron, ke tia kontraŭu-
-
-lo ne havu eĉ la plej malgrandan sukceson. La malamiko de
+Mincio kaj Palestro, mi esperas, ke sub viaj spertaj kondukantoj vi konsideros kiel specialan honoron, ke tia kontraŭulo ne havu eĉ la plej malgrandan sukceson. La malamiko de
 
 longe fanfaronas pri sia rapida pafado — sed, soldatoj, mi
 
@@ -10496,9 +9839,7 @@ Fine parolas Friedrich-Karl:
 
 tempo, sen militdeklaro, malrespektis la prusajn limojn de
 
-supra Silezio. Mi do ankaŭ sen deklaro estus povinta transpaŝi la boheman limon. Mi tion ne faris. Hodiaŭ mi transdo-
-
-nigis sciigon rilate al tio, kaj ni alpaŝos la teritorion de la
+supra Silezio. Mi do ankaŭ sen deklaro estus povinta transpaŝi la boheman limon. Mi tion ne faris. Hodiaŭ mi transdonigis sciigon rilate al tio, kaj ni alpaŝos la teritorion de la
 
 malamiko, por indulgi nian propran. Ni komencu kun Dio.
 
@@ -10527,9 +9868,7 @@ longe de ni mem apud Düppel kaj sur Alsen, ĉu ili vane estas
 
 verŝitaj? Neniel! Ni volas konservi Prusujon kia ĝi estas, kaj
 
-ĝin plifortigi kaj plipotencigi per venkoj. Ni nin montros indaj je niaj patroj. Ni fidas al la Dio de niaj patroj, kiu bon-
-
-volu nin favori kaj beni la prusajn armilojn. Kaj nun antaŭen kun nia malnova batalkrio: Kun Dio por reĝo kaj pa-
+ĝin plifortigi kaj plipotencigi per venkoj. Ni nin montros indaj je niaj patroj. Ni fidas al la Dio de niaj patroj, kiu bonvolu nin favori kaj beni la prusajn armilojn. Kaj nun antaŭen kun nia malnova batalkrio: Kun Dio por reĝo kaj pa-
 
 trujo. Vivu la reĝo!”
 
@@ -10551,9 +9890,7 @@ la aferoj estis tiaj, ke mi povis esperi, ke la malfeliĉa, negrava disputo pri 
 
 fojon la korŝiranta adiaŭo, kiu ordinare antaŭiras la tujan
 
-militiradon de la amato, ne okazis. Kiam mia patro triumfante alportis al mi la sciigon: ”Nun ĝi komenciĝas,” mi jam es-
-
-tis sola de du semajnoj. Kaj de kelka tempo mi jam atendis
+militiradon de la amato, ne okazis. Kiam mia patro triumfante alportis al mi la sciigon: ”Nun ĝi komenciĝas,” mi jam estis sola de du semajnoj. Kaj de kelka tempo mi jam atendis
 
 tiun sciigon kiel krimulo en sia ĉelo atendas la anoncon de sia
 
@@ -10624,10 +9961,7 @@ estas la lasta. Mi trovas nur jenon: ”Marta!” Vi scias, kion
 
 tio signifas por mi.”
 
-Konrad Althaus ankaŭ devis formarŝi. Li estis plena de batalfervoro kaj sufiĉe inspirita de malamo al la prusoj por ple-
-
-
-zure militiri; tamen la adiaŭo lin ĉagrenis. La edziĝa permeso estis alveninta nur du tagojn antaŭ la ekmarŝa ordono.
+Konrad Althaus ankaŭ devis formarŝi. Li estis plena de batalfervoro kaj sufiĉe inspirita de malamo al la prusoj por plezure militiri; tamen la adiaŭo lin ĉagrenis. La edziĝa permeso estis alveninta nur du tagojn antaŭ la ekmarŝa ordono.
 
 ”Ho, Lili, Lili,” li diris malĝoje, adiaŭante sian fianĉinon, ”kial
 
@@ -10659,9 +9993,7 @@ Mia patro, la fratinoj kaj onklino Maria nun transloĝiĝis al
 
 Grumitz. Mi volonte konsentis kuniri kun mia fileto. ŝajnis al
 
-mi, ke mia propra hejmo estis dezerta kiam Friedrich forestis — mi ne kapablus resti en tia soleco. Estis strange: mi sen-
-
-tis min tiel forlasita, kvazaŭ la sciigo de la komenciĝinta milito estus samtempe sciigo pri la morto de Friedrich. Kelkfo-
+mi, ke mia propra hejmo estis dezerta kiam Friedrich forestis — mi ne kapablus resti en tia soleco. Estis strange: mi sentis min tiel forlasita, kvazaŭ la sciigo de la komenciĝinta milito estus samtempe sciigo pri la morto de Friedrich. Kelkfo-
 
 je, en la mezo de mia malluma funebro, eklumis ĝoja penso:
 
@@ -10692,9 +10024,7 @@ okazoj, kiajn via ekscitita imago montras al vi, okazas kelkfoje
 
 — tre malofte — ĉe la soldataro — sed staban oficiron, kia
 
-estas via edzo, oni ne lasos sur la kampo. Entute oni ne rajtas pensi pri tiaj abomenindaĵoj. Estas speco de ofendo, sen-
-
-sanktigo de la milito, se, anstataŭ konsideri la grandecon de
+estas via edzo, oni ne lasos sur la kampo. Entute oni ne rajtas pensi pri tiaj abomenindaĵoj. Estas speco de ofendo, sensanktigo de la milito, se, anstataŭ konsideri la grandecon de
 
 la tuto, oni nur vidas la mizerajn detalojn … pri tiuj oni ne
 
@@ -10706,15 +10036,11 @@ kutimo rilate al ĉia homa mizero … ’Ne pripensi’: sur tio sin
 
 apogas ĉia barbareco …”
 
-Nia familia kuracisto, d-ro Bresser, tiufoje ne estis en Grumitz; li libervole metis sin je la dispono de la patriota help-
-
-unuiĝo kaj foriris al la milita scenejo. Mi ankaŭ pripensis, ĉu
+Nia familia kuracisto, d-ro Bresser, tiufoje ne estis en Grumitz; li libervole metis sin je la dispono de la patriota helpunuiĝo kaj foriris al la milita scenejo. Mi ankaŭ pripensis, ĉu
 
 mi eble estu kunironta kiel flegantino? … Ja, se mi scius, ke mi
 
-proksimiĝus al Friedrich, ke mi povus helpi, se li estus vundita, mi certe ne hezitus; sed ĉu por aliaj? Ne, tiuokaze man-
-
-kus al mi la forto, la kuraĝo de la oferemo. Vidi homojn mortantajn, aŭdi stertorantojn — deziri helpi centon da vunditoj
+proksimiĝus al Friedrich, ke mi povus helpi, se li estus vundita, mi certe ne hezitus; sed ĉu por aliaj? Ne, tiuokaze mankus al mi la forto, la kuraĝo de la oferemo. Vidi homojn mortantajn, aŭdi stertorantojn — deziri helpi centon da vunditoj
 
 petegantaj pri helpo kaj ne esti kapabla ilin helpi — preni sur
 
@@ -10746,9 +10072,7 @@ horojn de la tago. Roza kaj Lili plenumis sian laboron kun
 
 mienoj de kortuŝeco preskaŭ gajaj. Kiam la maldikaj fadenetoj sub niaj fingroj fariĝis molaj amasoj, kiam ni estis bele kaj
 
-orde faldintaj la striojn de tolo unu super la alia, la du knabinoj sentis, kvazaŭ ili kvietigus doloregojn, malhelpus la per-
-
-don de sango, kvazaŭ ili aŭdus la kvietigantajn ĝemadojn kaj
+orde faldintaj la striojn de tolo unu super la alia, la du knabinoj sentis, kvazaŭ ili kvietigus doloregojn, malhelpus la perdon de sango, kvazaŭ ili aŭdus la kvietigantajn ĝemadojn kaj
 
 vidus la dankajn rigardojn de la flegitaj. Estis preskaŭ ĝojiga
 
@@ -10766,9 +10090,7 @@ En tia naiva koncepto certigis ilin mia patro:
 
 ”Bone, bone; knabinoj — hodiaŭ vi estas denove diligentaj
 
-… jen vi ree ĝojigis centon el niaj bravaj soldatoj! Kiel agrabla estas tia paketo da ĉarpio sur sanganta vundo — mi po-
-
-vas iom rakonti pri tio: … Kiam ĉe Palestro pafo trafis mian
+… jen vi ree ĝojigis centon el niaj bravaj soldatoj! Kiel agrabla estas tia paketo da ĉarpio sur sanganta vundo — mi povas iom rakonti pri tio: … Kiam ĉe Palestro pafo trafis mian
 
 kruron — ktp.”
 
@@ -10779,15 +10101,11 @@ rakontojn pri vundoj ol estis tiuj de mia patro — rakontojn rilatantaj al la o
 
 la realeco de mizera vivo de paŝtisto rilatas al la paŝtistaj pentraĵoj de Watteau.
 
-La Ruĝa Kruco … mi sciis, per kia dolorege ekscitita universala kompato tiu institucio estis kreita. Mi estis leginta la dis-
-
-kutojn faritajn pri ĝi en enevo kaj la verkon de Dunant, ĉi
+La Ruĝa Kruco … mi sciis, per kia dolorege ekscitita universala kompato tiu institucio estis kreita. Mi estis leginta la diskutojn faritajn pri ĝi en enevo kaj la verkon de Dunant, ĉi
 
 tiu verko! La nobla ĝeneva patricio rapidis al la batalkampo
 
-de Solferino por plejeble helpi, kaj tion, kion li tie vidis, li rakontis al la mondo. Sennombraj vunditoj, kiuj restis kuŝan-
-
-taj kvin, ses tagojn — sen helpo … ĉiujn li volis savi, sed kion
+de Solferino por plejeble helpi, kaj tion, kion li tie vidis, li rakontis al la mondo. Sennombraj vunditoj, kiuj restis kuŝantaj kvin, ses tagojn — sen helpo … ĉiujn li volis savi, sed kion
 
 li povis fari sola, kion povis fari la aliaj malmultaj helpantoj
 
@@ -10803,16 +10121,11 @@ Aŭstrio tiam ankoraŭ ne estis aliĝinta al la eneva Konvencio. Kial? … Kial 
 
 bonfaranta kaj simpla ĝi estas? — La leĝo de la apatio — la
 
-forto de la sankta kutimo … ”La ideo estas tre bela, sed neplenumebla,” oni diras — ankaŭ mian patron mi aŭdis ripe-
-
-ti la dubajn argumentojn, esprimitajn de diversaj delegitoj
+forto de la sankta kutimo … ”La ideo estas tre bela, sed neplenumebla,” oni diras — ankaŭ mian patron mi aŭdis ripeti la dubajn argumentojn, esprimitajn de diversaj delegitoj
 
 dum la konferenco de 1863 — ”neplenumebla, kaj eĉ se plenumebla tamen kelkrilate nedezirinda. La militaj estraroj ne
 
-povas permesi privatan agadon sur la batalkampo. En la milito la taktikaj utiloj devas superi eĉ humanecon — kaj kiama-
-
-
-niere oni povus sin ŝirmi kontraŭ ebla spionado de tiu privata
+povas permesi privatan agadon sur la batalkampo. En la milito la taktikaj utiloj devas superi eĉ humanecon — kaj kiamaniere oni povus sin ŝirmi kontraŭ ebla spionado de tiu privata
 
 kunlaborado? kaj la elspezoj! ĉu la milito sen tio ne sufiĉe
 
@@ -10835,9 +10148,7 @@ la malamiko akazis la 25-an de junio en Liebenau. Tiun ĉi
 
 novaĵon sciigis al ni mia patro kun sia kutima triumfa mieno:
 
-”Jen belega komenciĝo,” li diris. ”Oni vidas, ke la ĉielo estas kun ni. Estas signife, ke la unuaj, kiuj kun tiuj fanfaronu-
-
-loj kunpuŝis, estis la soldatoj de nia fama ”fera brigado” … vi
+”Jen belega komenciĝo,” li diris. ”Oni vidas, ke la ĉielo estas kun ni. Estas signife, ke la unuaj, kiuj kun tiuj fanfaronuloj kunpuŝis, estis la soldatoj de nia fama ”fera brigado” … vi
 
 bone memoras: la brigado Poschacher, kiu tiel kuraĝe defendis Königsbergon en Silezio. i ilin fortege batos! (Tamen la
 
@@ -10851,9 +10162,7 @@ kaj ke en la sama nokto la barikadita Podol estis atakita de
 
 generalo Horn, kaj ke la batalo tie daŭris sub hela lunlumo —
 
-tion ĉi mi ankaŭ eksciis nur poste.) ”Sed pli bela ol en la nordo,” diris plue mia patro, ”estas la agado en la sudo. ĉe Cu-
-
-stozza okazis venko, miaj infanoj — tiel glora kiel la plej gloraj
+tion ĉi mi ankaŭ eksciis nur poste.) ”Sed pli bela ol en la nordo,” diris plue mia patro, ”estas la agado en la sudo. ĉe Custozza okazis venko, miaj infanoj — tiel glora kiel la plej gloraj
 
 … Mi ĉiam diris: Lombardio d e v a s fariĝi nia! … ĉu vi do ne
 
@@ -10879,9 +10188,7 @@ danĝere —”
 
 ”Bova pesto” — ”tre danĝere” — ”bonaj sciigoj,” mi diris
 
-balancante la kapon. ”Efektive belaj, ĝojigaj okazaĵoj en milita tempa … Estas feliĉe, ke ĉe la landlimo troviĝas flavaj-
-
-nigraj limfostoj por malhelpi la transpason de la pesto” …
+balancante la kapon. ”Efektive belaj, ĝojigaj okazaĵoj en milita tempa … Estas feliĉe, ke ĉe la landlimo troviĝas flavajnigraj limfostoj por malhelpi la transpason de la pesto” …
 
 Sed mia patro ne aŭskultis kaj daŭrigis sian ĝojigan legadon:
 
@@ -10891,9 +10198,7 @@ marĉa lando, la malbona nutraĵo kaj la mizeraj restejoj en la
 
 ĉirkaŭaĵo devige havis tian efikon ĉe la amasigitaj trupoj. La
 
-aŭstroj eĉ ne povas imagi kian nutradon havas la prusaj soldatoj. La nobeluloj opinias, ke ili do povas malindulgi la ’po-
-
-polaĉon’. Ses lodojn da porkaĵo por soldato, kiu ne kutimis al
+aŭstroj eĉ ne povas imagi kian nutradon havas la prusaj soldatoj. La nobeluloj opinias, ke ili do povas malindulgi la ’popolaĉon’. Ses lodojn da porkaĵo por soldato, kiu ne kutimis al
 
 lacigaj marŝoj kaj aliaj penegadoj, kiu absolute ne estas hardita militisto.”
 
@@ -10906,9 +10211,7 @@ gazetojn, Marta.”
 
 Kaj mi e f e k t i v e il n s e r v i s . Tion oni ĉiam devus fari, kaj kiam okazas nova nacia disputo, oni ne legu la
 
-plej novajn gazetojn, sed tiujn havantajn la daton de la antaŭa milito. Tiam oni vidas, kiom valoras la antaŭdiroj, fan-
-
-faronadoj kaj ankaŭ la raportoj kaj sciigoj. Tio estas instrua.
+plej novajn gazetojn, sed tiujn havantajn la daton de la antaŭa milito. Tiam oni vidas, kiom valoras la antaŭdiroj, fanfaronadoj kaj ankaŭ la raportoj kaj sciigoj. Tio estas instrua.
 
 El la norda militscenejo.
 
@@ -10938,9 +10241,7 @@ Interesan okazaĵon dum la marŝado tra Munkeno de
 
 aŭstriaj trupoj de itala nacieco rakontas la Nova Frankfurta
 
-Gazeto jene: Inter la trupoj trapasintaj Munkenon estas batalionoj de linio. Oni ilin regalis kiel la aliajn en gasteja ĝar-
-
-deno kuŝanta proksime de la stacidomo. ĉiu povis snvinki, ke tiuj ĉi venecianoj ĝojege montris sian deziron batali
+Gazeto jene: Inter la trupoj trapasintaj Munkenon estas batalionoj de linio. Oni ilin regalis kiel la aliajn en gasteja ĝardeno kuŝanta proksime de la stacidomo. ĉiu povis snvinki, ke tiuj ĉi venecianoj ĝojege montris sian deziron batali
 
 kontraŭ la malamikoj de Aŭstrio (Eble ankaŭ ’ĉiu’ povis
 
@@ -10971,9 +10272,7 @@ aldonante la jenan tagordonon:
 
 de la suda armeo la jenan telegramon: ’La artileria generalo
 
-Benedek kaj la tuta norda armeo sendas al la glora komandanta moŝto de la brava suda armeo kun ĝoja admiro kore-
-
-gajn gratulojn pro la glora tago de Custozza. Per nova glora
+Benedek kaj la tuta norda armeo sendas al la glora komandanta moŝto de la brava suda armeo kun ĝoja admiro koregajn gratulojn pro la glora tago de Custozza. Per nova glora
 
 venko de niaj armiloj komenciĝas la milito en la sudo. La
 
@@ -11064,9 +10363,7 @@ se oni nur juĝus pri mia vivo aŭ morto, la maltrankvilo ne
 
 estus tiel granda. Mia maltrankvilo koncernas vivon multe
 
-pli karan ol la propra estas … Kaj al eĉ pli malbona afero rilatas mia timo — ĝi rilatas al via ebla agonio … Ho, mi dezi-
-
-ras, ke ĝi estu finita, finita! Niaj venkoj okazu rapidege unu
+pli karan ol la propra estas … Kaj al eĉ pli malbona afero rilatas mia timo — ĝi rilatas al via ebla agonio … Ho, mi deziras, ke ĝi estu finita, finita! Niaj venkoj okazu rapidege unu
 
 post la alia, ne pro la venkoj, sed pro la fino!
 
@@ -11126,10 +10423,7 @@ mia ripozo estas perdita. Mi deziras, ke la ventego jam estu
 
 pasinta, ke vi jam estu en Berlino, diktante al reĝo Wilhelm
 
-la kondiĉojn de paco! Nome mia patro estas firme konvinkita, ke tio estos la fino de la militiro, kaj laŭ ĉio, kion oni aŭ-
-
-
-das kaj vidas, mi ankaŭ devas tion kredi. ’Tuj kiam per la
+la kondiĉojn de paco! Nome mia patro estas firme konvinkita, ke tio estos la fino de la militiro, kaj laŭ ĉio, kion oni aŭdas kaj vidas, mi ankaŭ devas tion kredi. ’Tuj kiam per la
 
 dia helpo la malamiko estos venkita’ — tiel ja diris la proklamo de Benedek — ’ni lin persekutos, kaj en la malamika
 
@@ -11141,9 +10435,7 @@ kaj malkaŝe diri: ’Vi povas rabi, bruligi, mortigi, perforti’,
 
 kiel estis kutimo en la mezepoko, por eksciti la bandojn; —
 
-nun oni povas maksimume promesi al ili malavaran disdonon de pizaj kolbasoj; sed tio ne estus tre alloga; oni do sim-
-
-ple diras: ’tiujn distraĵojn, kiuj — ’. ĉe tio ĉiu povas pensi
+nun oni povas maksimume promesi al ili malavaran disdonon de pizaj kolbasoj; sed tio ne estus tre alloga; oni do simple diras: ’tiujn distraĵojn, kiuj — ’. ĉe tio ĉiu povas pensi
 
 tion, kio al li plaĉas. La principo de ’milita pago’ trovota en
 
@@ -11196,17 +10488,13 @@ homoj, kiuj ne volas tute malakcepti la malnovon, kiuj ne
 
 povas plene konsenti la novon, provas kunmiksi unu kun la
 
-alia, kaj el tio naskiĝas tiu malsincera, nekonsekvenca, kontraŭdira, ŝanceliĝa praktiko, kiu tiel maltrankviligas kaj su-
-
-ferigas la sincerajn, la veron amantajn animojn …
+alia, kaj el tio naskiĝas tiu malsincera, nekonsekvenca, kontraŭdira, ŝanceliĝa praktiko, kiu tiel maltrankviligas kaj suferigas la sincerajn, la veron amantajn animojn …
 
 Ha, kion mi estas skribinta! Vi verŝajne ne estas inklina al
 
 tiaj konsideroj — kiel dum niaj pacaj, hejmaj interparoladoj.
 
-Vin bruege ĉirkaŭas terura realaĵo, kiun vi devas kontraŭstari.. Estus multe pli bone, se vi povus ĝin rigardi same nai-
-
-ve kiel oni kutimis fari antaŭe, kiam la milita vivo estis por
+Vin bruege ĉirkaŭas terura realaĵo, kiun vi devas kontraŭstari.. Estus multe pli bone, se vi povus ĝin rigardi same naive kiel oni kutimis fari antaŭe, kiam la milita vivo estis por
 
 la militisto vera ĝuego. Kaj estus ankaŭ pli bone, se mi povus
 
@@ -11308,9 +10596,7 @@ de Henry Thomas Buckle la provon de tiu plimalfortiĝo, ĉu
 
 vi memoras? Sed mi ne bezonas presitajn pruvojn — unu rigardo en vian koron, vian noblan homan koron, sufiĉas por
 
-mnvinki … Mi daŭrigu la sciigojn: De ĉiuj niaj bienhavantaj parencoj kaj konatoj el Bohemujo ni ricevis tre mal-
-
-ĝojajn leterojn. La tramarŝado de trupoj — eĉ kiam ili iras al
+mnvinki … Mi daŭrigu la sciigojn: De ĉiuj niaj bienhavantaj parencoj kaj konatoj el Bohemujo ni ricevis tre malĝojajn leterojn. La tramarŝado de trupoj — eĉ kiam ili iras al
 
 venko — dezertigas la landon kaj ĝin elĉerpas. Kio fariĝos,
 
@@ -11324,9 +10610,7 @@ por forkuri — la posedaĵoj estas pakitaj; la trezoroj enfositaj.
 
 pri paca restado en la kampobienoj, pri brilaj aŭtunaj ĉasoj
 
-kaj ĉiuokaze pri la kutimaj enspezoj el farmkampoj kaj industrio. La rikoltoj estas piedpremitaj, la fabrikejoj, se ili ne es-
-
-tas bruligitaj, estas senigitaj de laboristoj. ’Estas vera malfeliĉo,’ ili skribas, ’ke ni loĝas apud la limo de la lando — kaj
+kaj ĉiuokaze pri la kutimaj enspezoj el farmkampoj kaj industrio. La rikoltoj estas piedpremitaj, la fabrikejoj, se ili ne estas bruligitaj, estas senigitaj de laboristoj. ’Estas vera malfeliĉo,’ ili skribas, ’ke ni loĝas apud la limo de la lando — kaj
 
 dua malfeliĉo, ke Benedek ne pli frue kaj pli fortege komencis la atakon, por ke la milito okazu en Prusujo’. Eble oni
 
@@ -11357,23 +10641,17 @@ Clam-Gallas barikadita vilaĝo atakita kaj okupita dumnokte
 
 en brilo de la lumo kaj de la flamoj — poste Gitschnkerita … La nova pafilo — la malbenita nadlopafilo falĉis niajn
 
-soldatojn grandare. La du grandaj korpusoj — tiu de la kronprinco kaj tiu de princo Friedrich Karl — kuniĝis kaj nun an-
-
-taŭenmarŝas kontraŭ Münchengrätz …”
+soldatojn grandare. La du grandaj korpusoj — tiu de la kronprinco kaj tiu de princo Friedrich Karl — kuniĝis kaj nun antaŭenmarŝas kontraŭ Münchengrätz …”
 
 Tiaj estis la teruraj sciigoj, kiujn mia patro same ĝemante
 
 raportis, kiel li ĝojegante estis anoncinta la sciigojn pri la venko de Custozza. Sed lia konfido ankoraŭ ne ŝanceliĝis:
 
-”Ili nur venu ĉiuj en nian Bohemujon por tie esti ekstermitaj — ĉiuj — ne unu homo restu … Eliro, reveno ne plu ekzis-
-
-tos por ili; ni ilin ĉirkaŭos … kaj la indignanta kamparanaro
+”Ili nur venu ĉiuj en nian Bohemujon por tie esti ekstermitaj — ĉiuj — ne unu homo restu … Eliro, reveno ne plu ekzistos por ili; ni ilin ĉirkaŭos … kaj la indignanta kamparanaro
 
 ilin finmortigos … Ne estas tiel profite kiel oni pensas, ataki
 
-en malamika lando, ĉar tie oni havas kontraŭ si ne nur la armeon, sed ankaŭ la tutan loĝantaron … En Trautenau la ho-
-
-moj verŝis el la fenestroj bolantan akvon kaj oleon sur la soldatojn.*”
+en malamika lando, ĉar tie oni havas kontraŭ si ne nur la armeon, sed ankaŭ la tutan loĝantaron … En Trautenau la homoj verŝis el la fenestroj bolantan akvon kaj oleon sur la soldatojn.*”
 
 Mi aŭdigis sonon de naŭzo.
 
@@ -11482,9 +10760,7 @@ nun ili alvenas tien ĉi trenante la piedojn de laciĝo, allogitaj
 
 de la gardofajro. Sed ne ĉiuj — multaj ankoraŭ kuŝas en
 
-malproksima foso aŭ sur grenkampo. Ha, kia terura varmego dum la perforta marŝado! La suno brilegis, kvazaŭ ĝi vo-
-
-lis boligi niajn cerbojn; krom tio la peza tornistro, la peza
+malproksima foso aŭ sur grenkampo. Ha, kia terura varmego dum la perforta marŝado! La suno brilegis, kvazaŭ ĝi volis boligi niajn cerbojn; krom tio la peza tornistro, la peza
 
 pafilo sur la vundfrotitaj ŝultroj … kaj tamen neniu murmuris. Sed kelkaj falis kaj ne povis restariĝi. Du aŭ tri mortis
 
@@ -11512,9 +10788,7 @@ Strange, kiel blindaj estas la homoj! Pro la iamaj ’je la pli
 
 granda gloro de Dio’ ekflamigitaj ŝtiparoj ili malbenas la
 
-blindan, kruelan, sensencan fanatikecon, kaj pro la nuntempaj batalkampoj kovritaj per kadavroj ili estas plenaj de ad-
-
-miro. La turmentejoj de la malluma mezepoko inspiras al ili
+blindan, kruelan, sensencan fanatikecon, kaj pro la nuntempaj batalkampoj kovritaj per kadavroj ili estas plenaj de admiro. La turmentejoj de la malluma mezepoko inspiras al ili
 
 abomenon — sed ili fieriĝas pri siaj batalejoj … La kandelo
 
@@ -11544,9 +10818,7 @@ neniu fluanta sango, neniu stertoro de mortanto — nenio
 
 alia ol belegaj linioj kaj koloroj. Jen estas sur longa vojo la
 
-zigzago de la marŝantaro, senfina procesio de piedregimentoj, de kavaleriaj taĉmentoj kaj de baterioj; poste la pafpro-
-
-viza veturilaro, la rekvizitaj kamparanaj ĉaroj, la pakĉevaloj
+zigzago de la marŝantaro, senfina procesio de piedregimentoj, de kavaleriaj taĉmentoj kaj de baterioj; poste la pafproviza veturilaro, la rekvizitaj kamparanaj ĉaroj, la pakĉevaloj
 
 kaj fine ankoraŭ la pakaĵoj. Eĉ pli impresiga estas la vidaĵo,
 
@@ -11605,9 +10877,7 @@ kaj denove ĝi estas nia — kaj ree konkeraĵo de la malamiko;
 
 sed vilaĝo ĝi ne plu estas, ĝi estas fumanta ruino.
 
-La loĝantoj (ĉu ĝi fakte ne estas i l i a vilaĝo?) estis forlasintaj ĝin jam antaŭe kaj estis forkurintaj. Feliĉe — ĉar ba-
-
-talo en loĝata loko estas teruraĵo: la kugloj de amikoj kaj
+La loĝantoj (ĉu ĝi fakte ne estas i l i a vilaĝo?) estis forlasintaj ĝin jam antaŭe kaj estis forkurintaj. Feliĉe — ĉar batalo en loĝata loko estas teruraĵo: la kugloj de amikoj kaj
 
 
 malamikoj falas en la ĉambrojn, mortigante virinojn kaj infanojn. — Unu familio tamen postrestis en la vilaĝo, kiun ni
@@ -11622,9 +10892,7 @@ ruĝa tegmento, loĝas mia edzino kun siaj maljunaj gepatroj
 
 … Ili ne povis forkuri, la kompatinduloj. Mia edzino ĉiumomente akuŝos kaj la maljunuloj estas duone lamaj — pro la
 
-dia amo, sinjoro, komandu min tien.’ La kompatindulo! li alvenis ĝustatempe por vidi kiel la akuŝintino kaj la infano es-
-
-tis mortantaj; bombo estis ĵus krevinta apud la lito … Kio
+dia amo, sinjoro, komandu min tien.’ La kompatindulo! li alvenis ĝustatempe por vidi kiel la akuŝintino kaj la infano estis mortantaj; bombo estis ĵus krevinta apud la lito … Kio
 
 fariĝis kun la maljunuloj, tion mi ne scias. Verŝajne ili estis
 
@@ -11665,9 +10933,7 @@ malamiko. Eĉ ne unu pafo interŝanĝiĝis. Apartigite je kelkaj
 
 paŝoj, la du vicoj laŭtigis tondran ’hurá!’. (Kriegado ebriigas:
 
-tion scias la indianoj kaj zuluoj eĉ pli bone ol ni), kaj tiamaniere unu sin ĵetis sur la alian, ĉevalo apud ĉevalo kaj ge-
-
-nuo apud genuo; la sabroj leviĝis alten kaj falis sur la kapojn. Baldaŭ ĉiuj estis tro dense interpremitaj por uzi la ar-
+tion scias la indianoj kaj zuluoj eĉ pli bone ol ni), kaj tiamaniere unu sin ĵetis sur la alian, ĉevalo apud ĉevalo kaj genuo apud genuo; la sabroj leviĝis alten kaj falis sur la kapojn. Baldaŭ ĉiuj estis tro dense interpremitaj por uzi la ar-
 
 milojn; jen oni luktis brusto kontraŭ brusto, dum la timigitaj
 
@@ -11743,9 +11009,7 @@ forprenis de ili per rekvizicio. ’Rekvizicio’ … sufiĉas ja havi
 por tiu afero belsonan sankciitan nomon.
 
 
-Tamen mi ĝojis pri la bona kuŝejo kaj la bona vespermanĝo. Kaj — eksciu: Mi ĵus estis kuŝonta, kiam mia servosolda-
-
-to anoncas, ke viro el nia regimento ĉeestas, petante permeson eniri, ĉar li alportas ion ol mi. ’Venigu lin’. La viro eni-
+Tamen mi ĝojis pri la bona kuŝejo kaj la bona vespermanĝo. Kaj — eksciu: Mi ĵus estis kuŝonta, kiam mia servosoldato anoncas, ke viro el nia regimento ĉeestas, petante permeson eniri, ĉar li alportas ion ol mi. ’Venigu lin’. La viro eni-
 
 ris.
 
@@ -11767,9 +11031,7 @@ denove esti kun sia mastro, laŭ kies ago ĝi certe nun komprenis, ke ĝi maljus
 
 sceno de revido! Antaŭ ĉio, tr da akvo. Kiel bongusta ĝi
 
-estis … ĝi dekfoje interrompis la avidan trinkadon por bojante montri al mi sian ĝojon. Poste mi bandaĝis ĝiajn krur-
-
-stumpojn, prezentis al ĝi bongustan vespermanĝon kun viando kaj fromaĝo, kaj kuŝigis ĝin sur mian liton. Ni ambaŭ
+estis … ĝi dekfoje interrompis la avidan trinkadon por bojante montri al mi sian ĝojon. Poste mi bandaĝis ĝiajn krurstumpojn, prezentis al ĝi bongustan vespermanĝon kun viando kaj fromaĝo, kaj kuŝigis ĝin sur mian liton. Ni ambaŭ
 
 bone dormis. Matene; kiam mi vekiĝis, ĝi ree dankeme lekis
 
@@ -11790,9 +11052,7 @@ gajaj impresoj? Tio estas, ĉar ili sin indiferentigas kontraŭ
 
 doloro kaj la teruron — ili p r i s i l e n t a s . Skribante aŭ
 
-rakontante, ili tute ne penas priskribi la okazintaĵojn laŭnature, sed diligente provas imiti legitajn priskribojn kaj mon-
-
-tri insiste nur tiujn sentojn, kiuj estas konsiderataj heroaj.
+rakontante, ili tute ne penas priskribi la okazintaĵojn laŭnature, sed diligente provas imiti legitajn priskribojn kaj montri insiste nur tiujn sentojn, kiuj estas konsiderataj heroaj.
 
 Kiam ili kelkfoje raportas pri scenoj de ruinigo, enhavantaj
 
@@ -11812,9 +11072,7 @@ al Dio, kaj la pugnon al la malamiko’. Hurá kaj trará!
 
 Jen du bildoj enradikiĝintaj en mian memoron:
 
-Krutaj, rokaj altaĵoj — ĉasistoj suprenrampantaj kiel katoj; estas necese ’okupi’ la altaĵon, — de alte pafas la mal-
-
-amiko. — Kion mi vidas, estas la formoj de la suprenirantaj
+Krutaj, rokaj altaĵoj — ĉasistoj suprenrampantaj kiel katoj; estas necese ’okupi’ la altaĵon, — de alte pafas la malamiko. — Kion mi vidas, estas la formoj de la suprenirantaj
 
 atakantoj.
 
@@ -11851,9 +11109,7 @@ la ĉevaloj ŝvitante antaŭeniras. Sed unu, jam morte laca ne
 
 plu kapablas. Batado ne helpas: ĝi ja volas — ĝi ne k a p a -
 
-b l a s , ne kapablas. ĉu la homo, kies batoj falas sur la kompatinda besto, tion ne komprenas? Se la brutulo estus veturi-
-
-gisto de ŝarĝveturilo transportanta ŝtonojn por ia konstruajo, ĉiu policano — mi mem — lin arestus. Sed tiu kanonisto,
+b l a s , ne kapablas. ĉu la homo, kies batoj falas sur la kompatinda besto, tion ne komprenas? Se la brutulo estus veturigisto de ŝarĝveturilo transportanta ŝtonojn por ia konstruajo, ĉiu policano — mi mem — lin arestus. Sed tiu kanonisto,
 
 kiu devis antaŭenirigi la mortŝarĝitan veturilon, faris nur
 
@@ -11877,10 +11133,7 @@ nur malfacile ilin esprimas, — kvazaŭ mi estus la ĉagrenkonscio de tiu artil
 
 100 000 — ĉar sonĝante mi rapide kalkulis la nombron de
 
-la pereantaj ĉevaloj en militiro — kaj jen tiu ĉagreno centmilobliĝis … La homoj ja s c i a s , kial ilia vivo estas elmeta-
-
-
-ta al danĝero, ili konas la kien? la kial? — sed ni, malfeliĉaj
+la pereantaj ĉevaloj en militiro — kaj jen tiu ĉagreno centmilobliĝis … La homoj ja s c i a s , kial ilia vivo estas elmetata al danĝero, ili konas la kien? la kial? — sed ni, malfeliĉaj
 
 estaĵoj, scias nenion, por ni ĉio estas nokto kaj teruro. La homoj kune kun amikoj marŝas kontraŭ la malamiko, sed ni
 
@@ -11902,15 +11155,11 @@ mi mem havis febran soifon.”
 
 ”Denove strata batalo — en la urbeto Saar. Kun la bruo de
 
-krioj kaj de pafiloj kunmiksiĝas la krakado de traboj, la disfalo de muroj. Grenado trafas domon, kaj la aerpremo kaŭ-
-
-zita de ĝia krevo estas tiel fortega, ke kelkaj soldatoj estas
+krioj kaj de pafiloj kunmiksiĝas la krakado de traboj, la disfalo de muroj. Grenado trafas domon, kaj la aerpremo kaŭzita de ĝia krevo estas tiel fortega, ke kelkaj soldatoj estas
 
 vunditaj de la rubaĵoj disĵetitaj en la aeron. Super mia kapo
 
-preterflugas fenestro — kun la vitroj. Kamentuboj falas malsupren. La gipso polve disiĝas, plenigante la aeron per sufo-
-
-ka nubo, kiu suferigas la okulojn. La batalo formoviĝas de
+preterflugas fenestro — kun la vitroj. Kamentuboj falas malsupren. La gipso polve disiĝas, plenigante la aeron per sufoka nubo, kiu suferigas la okulojn. La batalo formoviĝas de
 
 unu strato al alia (kiel la hufoj klakas sur la pinta pavimo!)
 
@@ -11944,9 +11193,7 @@ ke li — mi aŭdis la krakon — rompis lian spinon …
 Ankaŭ al tio la virgulino donis sian ŝtonecan benon.”
 
 
-”De sur altaĵo, hodiaŭ denove, montriĝis spektaklo tre diversa al la per lorno provizitaj okuloj de la staboficiroj. Jen ek-
-
-zemple la falo de ponto dum veturilaro ĝin transiras. ĉu estis en la veturiloj vunditoj? — Mi ne scias — mi ne povis tion
+”De sur altaĵo, hodiaŭ denove, montriĝis spektaklo tre diversa al la per lorno provizitaj okuloj de la staboficiroj. Jen ekzemple la falo de ponto dum veturilaro ĝin transiras. ĉu estis en la veturiloj vunditoj? — Mi ne scias — mi ne povis tion
 
 vidi— mi nur vidis, ke ĉio — veturiloj, ĉevaloj kaj homoj —
 
@@ -12042,9 +11289,7 @@ la apero de tiu dio ĉe la homoj, kiu antaŭe malbeligis ankaŭ
 
 mian spiriton, min nun tute forlasis. Ne plu ŝajnas al mi, ke
 
-la milita liturgio kaj la ritaj frazoj pri heroismo estas inspirita origina teksto; la potenca orgentono de kanonoj, la bono-
-
-dorfumo de pulvo min ne plu povas ravi; mi ĉeestas la teruran solenon sen kredo kaj respekto, kaj ne povas vidi en ĝi
+la milita liturgio kaj la ritaj frazoj pri heroismo estas inspirita origina teksto; la potenca orgentono de kanonoj, la bonodorfumo de pulvo min ne plu povas ravi; mi ĉeestas la teruran solenon sen kredo kaj respekto, kaj ne povas vidi en ĝi
 
 ion alian ol la suferojn de viktimo, nek aŭdi ion alian ol ĝian
 
@@ -12062,15 +11307,11 @@ Kaj neniu letero, neniu depeŝo de Friedrich! ĉu li estas
 vundita — mortinta? — Konrad sciigis sian fianĉinon: li estas
 
 
-nevundita. La nomaro de la falintoj ne estas ankoraŭ alveninta; oni nur diris: Apud Königgrätz estis kvardek mil mortin-
-
-toj kaj vunditoj. Kaj la lasta informo, kiun mi ricevis, estis:
+nevundita. La nomaro de la falintoj ne estas ankoraŭ alveninta; oni nur diris: Apud Königgrätz estis kvardek mil mortintoj kaj vunditoj. Kaj la lasta informo, kiun mi ricevis, estis:
 
 ’Hodiaŭ ni marŝos al Königgrätz’.
 
-La trian tagon mi estas ankoraŭ sen sciigo. Mi ploras, ploradas dum horoj. ĉar mia ĉagreno ne estas ankoraŭ tute sen-
-
-espera, mi k a p a b l a s plori; se mi scius, ke ĉio estas finita,
+La trian tagon mi estas ankoraŭ sen sciigo. Mi ploras, ploradas dum horoj. ĉar mia ĉagreno ne estas ankoraŭ tute senespera, mi k a p a b l a s plori; se mi scius, ke ĉio estas finita,
 
 mankus larmoj al la graveco de mia doloro. Ankaŭ mia patro
 
@@ -12110,17 +11351,13 @@ vespere, al Königinhof, la lasta stacio antaŭ Königgrätz, kiun
 
 oni ankoraŭ povas fervoje atingi, por tie atendi la kuraĝan
 
-virinon. Bresser petas nin, se fareble, sendi al tiu stacio bandaĝojn kaj aliajn tiuspecajn aĵojn, por ke li estu ilin akcepton-
-
-ta tie.
+virinon. Bresser petas nin, se fareble, sendi al tiu stacio bandaĝojn kaj aliajn tiuspecajn aĵojn, por ke li estu ilin akceptonta tie.
 
 Leginte tiun leteron, mi tuj decidis, ke mi mem portu la
 
 keston kun la bandaĝoj. Eble Friedrich kuŝas en unu el la hospitaloj, kiujn sinjorino Simon intencas viziti … Mi aliĝos al
 
-ŝi kaj trovos, flegos, savos la karan malsanulon … ĉi tiu imago kaptis min per forto tiel nekontraŭstarebla, ke mi ĝn-
-
-sideris kiel magnetan influon de la amato al mi sopiranta kaj
+ŝi kaj trovos, flegos, savos la karan malsanulon … ĉi tiu imago kaptis min per forto tiel nekontraŭstarebla, ke mi ĝnsideris kiel magnetan influon de la amato al mi sopiranta kaj
 
 min vokanta. Ne koniginte mian decidon al iu el mia familio
 
@@ -12132,9 +11369,7 @@ mi volas mem aĉeti kaj ekspedi en Vieno la aĵojn postulitajn
 
 de la doktoro. Tiamaniere estis eble, ke mi sen malhelpo foriru el Grumitz. El Vieno mi intencis skribi al mia patro: ”Mi
 
-forveturis al la militejo”. Verdire, mi havis dubojn: Mia nekapablo kaj malsperto, mia abomeno al vundoj, sango kaj mor-
-
-to; sed tiujn dubojn mi forpelis. Kion mi faris, tion mi devis
+forveturis al la militejo”. Verdire, mi havis dubojn: Mia nekapablo kaj malsperto, mia abomeno al vundoj, sango kaj morto; sed tiujn dubojn mi forpelis. Kion mi faris, tion mi devis
 
 fari. La rigardo de la edzo, peteganta kaj ordonanta, estis fiksita sur mi; de sia lito la vundito etendis siajn brakojn al mi,
 
@@ -12159,15 +11394,11 @@ Mi igis min veturi en gastejon. De tie mi faris miajn aĉetojn, ekspedis la lete
 simpla, fortika vojaĝvestaĵo kaj veturis al la norda stacidomo.
 
 
-Mi volis uzi la plej baldaŭ forirontan vagonaron, por ĝustatempe veni al mia celo. Tiujn miajn agadojn mi plenumis kva-
-
-zaŭ sub gvido de iu deviga povo.
+Mi volis uzi la plej baldaŭ forirontan vagonaron, por ĝustatempe veni al mia celo. Tiujn miajn agadojn mi plenumis kvazaŭ sub gvido de iu deviga povo.
 
 En la stacidomo regis vigla aktiveco aŭ eble pli bone dirite ”vigla mortemeco”. — La halo, la ĉambregoj, la perono; ĉiuj
 
-plenaj de vunditoj, multaj el ili mortantaj. Kaj konfuza amasego da homoj: malsanulistoj, soldatoj, religiaj flegistinoj, kura-
-
-cistoj; viroj kaj virinoj el ĉiuj sociaj klasoj venintaj por vidi, ĉu
+plenaj de vunditoj, multaj el ili mortantaj. Kaj konfuza amasego da homoj: malsanulistoj, soldatoj, religiaj flegistinoj, kuracistoj; viroj kaj virinoj el ĉiuj sociaj klasoj venintaj por vidi, ĉu
 
 la lasta transporto alkondukis unu el ilia familio; aŭ ankaŭ
 
@@ -12175,9 +11406,7 @@ por disdoni al la vunditoj donacojn: vinon, cigarojn ktp. La
 
 oficistaro kaj la servistaro ĉie penis repuŝi la sin antaŭŝovantan publikon. Ankaŭ min oni provis forsendi:
 
-”Kion vi volas? … For, pli da spaco! … La disdono de manĝaĵoj kaj trinkaĵoj estas malpermesita … Turnu vin al la komi-
-
-tato … tie oni akceptas la donacojn …”
+”Kion vi volas? … For, pli da spaco! … La disdono de manĝaĵoj kaj trinkaĵoj estas malpermesita … Turnu vin al la komitato … tie oni akceptas la donacojn …”
 
 ”Ne, ne,” mi diris, ”mi volas forveturi. Kiam foriros la venonta vagonaro?”
 
@@ -12221,9 +11450,7 @@ kunveturu! Mia mortanta edzo min deziras … Se vi havas koron — kaj vi ja pru
 
 via koro — ne rifuzu mian peton!”
 
-Post ĉiuspecaj duboj kaj hezitoj fine mia peto estis plenumita. Barono S. , alvokante kuraciston senditan de la help-
-
-unuiĝo, konfidis min al lia protekto kiel kunvojaĝantinon.
+Post ĉiuspecaj duboj kaj hezitoj fine mia peto estis plenumita. Barono S. , alvokante kuraciston senditan de la helpunuiĝo, konfidis min al lia protekto kiel kunvojaĝantinon.
 
 is la forveturo estis ankoraŭ unu horo. Mi volis iri en la
 
@@ -12243,9 +11470,7 @@ nur al li — al li, kiu min alvokis.
 
 Sed ne estis trovebla iu angulo, en kiu oni ne havis la vidon
 
-de ĝemindaj scenoj. Mi rifuĝis sur la peronon, kaj tie mi vidis la plej teruran: la alvenon de longa vagonaro, kies ĉiu va-
-
-gono estis plena de vunditoj, kaj la transportadon de ili. La ne
+de ĝemindaj scenoj. Mi rifuĝis sur la peronon, kaj tie mi vidis la plej teruran: la alvenon de longa vagonaro, kies ĉiu vagono estis plena de vunditoj, kaj la transportadon de ili. La ne
 
 tro grave vunditaj mem elvagoniĝis kaj treniĝis antaŭen, sed
 
@@ -12272,9 +11497,7 @@ senforta kreitaĵo!” — mi riproĉe murmuris — ”kion mi serĉas
 
 tie, en tiuj lokoj de mizero, kie mi ne kapablas — tute ne kapablas helpi … kie mi pereos pro abomeno.” … Nur la penso
 
-pri Friedrich min ree starigis. Jes, por li, eĉ se li estus same difektita kiel la malfeliĉulo ĉe miaj piedoj, mi povas ĉion sufe-
-
-ri plie, mi lin ĉirkaŭprenus kaj kisus, kaj ĉiu abomeno, ĉiu
+pri Friedrich min ree starigis. Jes, por li, eĉ se li estus same difektita kiel la malfeliĉulo ĉe miaj piedoj, mi povas ĉion suferi plie, mi lin ĉirkaŭprenus kaj kisus, kaj ĉiu abomeno, ĉiu
 
 teruro perdiĝus en la ĉiovenkanta sento — la a m o — ”Friedrich — Friedrich mia, mi venas!” mi denove ripetis. i estis
 
@@ -12302,9 +11525,7 @@ malespera gesto levis ambaŭ brakojn ĉielen.
 Nun mi sidis en la vagono kun la du kuracistoj kaj kvar
 
 
-religiaj flegistinoj. Estis varmege kaj la aero plena de hospitalaj kaj sakristiaj odoroj — karbolo kaj incenso. Mi fartis mal-
-
-bone. Min apogante en mia angulo, mi fermis la okulojn.
+religiaj flegistinoj. Estis varmege kaj la aero plena de hospitalaj kaj sakristiaj odoroj — karbolo kaj incenso. Mi fartis malbone. Min apogante en mia angulo, mi fermis la okulojn.
 
 La vagonaro forveturis. Jen estas momento, dum kiu ĉiu
 
@@ -12328,9 +11549,7 @@ kaj sufero. Mi frostotremis.
 
 ke vi mem estas malsana … Vi aspektas tiel pala kaj suferanta.”
 
-Mi levis la okulojn. La parolinto estis simpatia, juna sinjoro. Kredeble tio estis la unua profesia agado de ĵus promo-
-
-ciita medicinisto. Kiel laŭdinde, ke li dediĉis siajn unuajn servojn al tiu danĝera kaj peniga ofico! Mi estis danka al tiuj
+Mi levis la okulojn. La parolinto estis simpatia, juna sinjoro. Kredeble tio estis la unua profesia agado de ĵus promociita medicinisto. Kiel laŭdinde, ke li dediĉis siajn unuajn servojn al tiu danĝera kaj peniga ofico! Mi estis danka al tiuj
 
 homoj apud mi sidantaj en la vagono, pro la plidolĉigo, kiun
 
@@ -12340,9 +11559,7 @@ flegistinoj; mi sentis admiron kaj dankemon. Tamen, kiom
 
 alportis ĉiu en tiuj bonkoraj homoj? L o d o n da helpo por
 
-mil centfuntoj da mizero. La kuraĝaj mona˛inoj kredeble havis por ĉiuj homoj tian fortegan amon, kia plenigis mian ko-
-
-ron por mia edzo. Kiel mi antaŭe sentis, ke ĉiu abomeno malaperus se la terure difektita kaj naŭziga soldato, stertoranta
+mil centfuntoj da mizero. La kuraĝaj mona˛inoj kredeble havis por ĉiuj homoj tian fortegan amon, kia plenigis mian koron por mia edzo. Kiel mi antaŭe sentis, ke ĉiu abomeno malaperus se la terure difektita kaj naŭziga soldato, stertoranta
 
 antaŭ miaj piedoj, estus estinta mia edzo, — tian saman senton sendube ili havis por ĉiu homfrato, kaj tio en la nomo de
 
@@ -12371,23 +11588,17 @@ traserĉis la batalkampon.” …
 
 ”Traserĉis la batalkampon” … mi tremante ripetis — ”rakontu —”
 
-”Jes, jes, sinjoro doktoro rakontu!” petis unu el la mona˛inoj, ”nia deĵoro povas ankaŭ devigi nin kunhelpi en tia tra-
-
-serĉado.”
+”Jes, jes, sinjoro doktoro rakontu!” petis unu el la mona˛inoj, ”nia deĵoro povas ankaŭ devigi nin kunhelpi en tia traserĉado.”
 
 Kaj la regimenta kuracisto rakontis. Mi kompreneble ne
 
 povas ripeti liajn priskribojn laŭvorte; cetere li ne parolis senĉese, sed kun oftaj interrompoj, kaj ŝajne kontraŭvole kaj nur
 
-devige, sekve de la obstinaj demandoj, per kiuj la scivolaj mona˛inoj kaj mi lin instigis. Tamen la malkunaj rakontoj esti-
-
-gis antaŭ mia interna okulo vicon da bildoj, kiuj tiel vivece
+devige, sekve de la obstinaj demandoj, per kiuj la scivolaj mona˛inoj kaj mi lin instigis. Tamen la malkunaj rakontoj estigis antaŭ mia interna okulo vicon da bildoj, kiuj tiel vivece
 
 impresiĝis en mia memoro, ke mi povas ilin revidi eĉ nun tute
 
-klare. En aliaj cirkonstancoj mi ne tiel bone estus perceptinta kaj memorinta la priskribojn de la doktoro — oni ĝenera-
-
-le tiel facile forgesas ion legitan aŭ aŭditan — sed la rakontoj faris sur min la impreson preskaŭ de io de mi mem travi-
+klare. En aliaj cirkonstancoj mi ne tiel bone estus perceptinta kaj memorinta la priskribojn de la doktoro — oni ĝenerale tiel facile forgesas ion legitan aŭ aŭditan — sed la rakontoj faris sur min la impreson preskaŭ de io de mi mem travi-
 
 vita. Mi estis en stato de granda nerva eksciteco; la konstanta
 
@@ -12424,9 +11635,7 @@ kontraŭ kiu baterio komencis pafadon. Ili trapasas grizan vualon de pulva fumo,
 
 tero kaj polvo turniĝe leviĝas. Post nur kelkaj paŝoj ili jam
 
-renkontas vunditojn, kiuj, estante nur negrave vunditaj, treniĝis al la ambulanco, unuope aŭ duope, sin reciproke sub-
-
-tenante. Unu falas teren. Sed ne estas lia vundo, kiu senigis
+renkontas vunditojn, kiuj, estante nur negrave vunditaj, treniĝis al la ambulanco, unuope aŭ duope, sin reciproke subtenante. Unu falas teren. Sed ne estas lia vundo, kiu senigis
 
 lin de forto — estas lia elĉerpiĝo. ”Dum du tagoj ni nenion
 
@@ -12447,17 +11656,13 @@ devas antaŭeniri por serĉi la meze de la batalejo falintajn —
 
 eble oni povos kunpreni tiujn ĉi ĉe la reveno …
 
-Kaj la patrolo marŝas antaŭen, proksimiĝas al la batalantoj … Pli kaj pli nombraj estas la ŝanceliĝe alvenantaj vundi-
-
-toj, kiuj sin mem aŭ sin reciproke penege antaŭentrenas. Al
+Kaj la patrolo marŝas antaŭen, proksimiĝas al la batalantoj … Pli kaj pli nombraj estas la ŝanceliĝe alvenantaj vunditoj, kiuj sin mem aŭ sin reciproke penege antaŭentrenas. Al
 
 tiuj, kiuj ankoraŭ kapablas piediri, oni disdonas la enhavon
 
 de kampaj boteloj, kaj ĉirkaŭliginte la sangantajn vundojn,
 
-oni montras al ili la vojon al la ambulanco. Kaj ree oni daŭrigas la serĉadon, preterpasante mortintojn — amasojn da ka-
-
-davroj … Multaj el tiuj kadavroj vidigas postsignojn de terurega agonio: la okuloj nenature malfermitaj — la manoj bo-
+oni montras al ili la vojon al la ambulanco. Kaj ree oni daŭrigas la serĉadon, preterpasante mortintojn — amasojn da kadavroj … Multaj el tiuj kadavroj vidigas postsignojn de terurega agonio: la okuloj nenature malfermitaj — la manoj bo-
 
 ritaj en la teron — la haroj de la barbo starigintaj — la dentoj kunpremitaj sub konvulsie malfermitaj lipoj — la kruroj
 
@@ -12515,13 +11720,9 @@ Kion la regimenta kuracisto raportis pri la marŝado de la sanitara patrolo sur 
 
 priskribojn kaj eĉ pli terurigajn. Ekzemple la rakonto pri la
 
-momentoj, kiam la kugloj kaj grenadoj falis mezen de la flegejoj, ŝirante novajn vundojn; aŭ kiam la hazardo de la mili-
+momentoj, kiam la kugloj kaj grenadoj falis mezen de la flegejoj, ŝirante novajn vundojn; aŭ kiam la hazardo de la milito proksimigas la batalon al la ambulancoj, tiamaniere, ke la
 
-to proksimigas la batalon al la ambulancoj, tiamaniere, ke la
-
-tuta sanitara oficistaro kune kun la kuracistoj kaj la malsanuloj subite sin trovas inter la amaso da batalantoj aŭ forkuran-
-
-taj aŭ persekutantaj trupoj; kiam timigitaj senigitaj ĉevaloj
+tuta sanitara oficistaro kune kun la kuracistoj kaj la malsanuloj subite sin trovas inter la amaso da batalantoj aŭ forkurantaj aŭ persekutantaj trupoj; kiam timigitaj senigitaj ĉevaloj
 
 alkuregas kaj renversas la portilon, sur kiun oni ĵus kuŝigis
 
@@ -12560,9 +11761,7 @@ kaj de la malbona nokto, kaj mi eĉ kuraĝis peti pluajn detalojn. ŝajnis al mi
 
 aŭdis la lastajn, la plej terurajn el tiuj abomenaĵoj. Kaj kiam
 
-unufoje la soifo al abomeno estas ekscitata, oni ne kontentiĝas, ĝis kiam ĝi estas kvietigita per la plej teruriga malbone-
-
-gaĵo. Kaj efektive: ekzistas io ankoraŭ pli terura ol batalkampo dum la batalo — tio estas la kampo p o s t la batalo.
+unufoje la soifo al abomeno estas ekscitata, oni ne kontentiĝas, ĝis kiam ĝi estas kvietigita per la plej teruriga malbonegaĵo. Kaj efektive: ekzistas io ankoraŭ pli terura ol batalkampo dum la batalo — tio estas la kampo p o s t la batalo.
 
 Ne plu tondrado de kanonoj, ne plu sonado de fanfaroj, ne
 
@@ -12579,21 +11778,15 @@ plektobariloj disŝiritaj de kartoĉoj … Kaj sur tiu batalkampo
 miloj kaj miloj da mortintoj kaj mortantoj — mortantaj sen
 
 
-helpo! Sur la vojoj kaj herbejoj ne vidiĝas floroj, sed nur sabroj, bajonetoj, tornistroj, manteloj, renversitaj municiaj ve-
-
-turiloj, dispecigitaj pulvoĉaroj, kanonoj kun rompitaj afustoj
+helpo! Sur la vojoj kaj herbejoj ne vidiĝas floroj, sed nur sabroj, bajonetoj, tornistroj, manteloj, renversitaj municiaj veturiloj, dispecigitaj pulvoĉaroj, kanonoj kun rompitaj afustoj
 
 … Apud la kanonoj, kies faringoj estas nigrigitaj de la fumo,
 
-la tero estas plej sanga; tie kuŝas la plej multaj kaj la plej kripligitaj mortintoj kaj duonmortintoj — tute disŝiritaj de la kug-
-
-loj. Kaj la mortintaj kaj duone mortintaj ĉevaloj — tiuj, kiuj
+la tero estas plej sanga; tie kuŝas la plej multaj kaj la plej kripligitaj mortintoj kaj duonmortintoj — tute disŝiritaj de la kugloj. Kaj la mortintaj kaj duone mortintaj ĉevaloj — tiuj, kiuj
 
 stariĝas sur la restintaj kruroj por ree malleviĝi, stariĝas por
 
-denove refali, ĝis fine ili levas la kapon por ellaŭtigi sian mortokrion … Kavaĵo estas tute plenigita per korpoj piedpremi-
-
-taj en la koto de la vojo. La malfeliĉuloj sendube rifuĝis tien
+denove refali, ĝis fine ili levas la kapon por ellaŭtigi sian mortokrion … Kavaĵo estas tute plenigita per korpoj piedpremitaj en la koto de la vojo. La malfeliĉuloj sendube rifuĝis tien
 
 por esti savitaj — sed baterio superveturis ilin — ili estas frakasitaj de la ĉevalhufoj kaj radoj … Multaj el ili ankoraŭ vivas
 
@@ -12672,14 +11865,9 @@ sufiĉe da laboro, flegante la vunditojn.”
 
 ”ĉu komanditaj trupoj?”
 
-”Ne, kanajlaro libervole alkurinta aŭ venigita: Vagistoj, veturilaristoj, kiuj restis en la budoj de la provizistoj, ĉe la trans-
+”Ne, kanajlaro libervole alkurinta aŭ venigita: Vagistoj, veturilaristoj, kiuj restis en la budoj de la provizistoj, ĉe la transportveturiloj, estas nun alpelataj kune kun la loĝantoj de la almozulejoj kaj kabanoj, por fosi tombojn — tre grandajn, t. e.
 
-
-portveturiloj, estas nun alpelataj kune kun la loĝantoj de la almozulejoj kaj kabanoj, por fosi tombojn — tre grandajn, t. e.
-
-vastajn, ĉar oni ilin ne faras profundaj. Por tio ne estus tempo. En ilin oni ĵetas la kadavrojn — kun kapoj supren aŭ mal-
-
-supren, laŭ hazardo. Aŭ oni faras jenon: Sur amason da korpoj oni ĵetas tavolon da tero, altan unu aŭ du futojn; tio as-
+vastajn, ĉar oni ilin ne faras profundaj. Por tio ne estus tempo. En ilin oni ĵetas la kadavrojn — kun kapoj supren aŭ malsupren, laŭ hazardo. Aŭ oni faras jenon: Sur amason da korpoj oni ĵetas tavolon da tero, altan unu aŭ du futojn; tio as-
 
 pektas kiel ”tumuluso”. Post kelkaj tagoj pluvos, kaj la pluvo
 
@@ -12691,9 +11879,7 @@ laboristoj ili estas. tion oni ne povas kontraŭdiri. Ili fajfas melodiojn kaj d
 
 kelkfoje rondodanco de hienoj ĉirkaŭ malfermita tombo. ĉu
 
-en kelkaj korpoj tien enĵetitaj aŭ kovritaj per tero, estas ankoraŭ vivo — estas por ili tute indiferenta. La afero estas ne-
-
-evitebla, ĉar tetano ofte okazas ĉe vunditoj. Kelkaj hazarde
+en kelkaj korpoj tien enĵetitaj aŭ kovritaj per tero, estas ankoraŭ vivo — estas por ili tute indiferenta. La afero estas neevitebla, ĉar tetano ofte okazas ĉe vunditoj. Kelkaj hazarde
 
 savitaj soldatoj rakontis pri tiu danĝero de viva enteriĝo. Sed
 
@@ -12761,9 +11947,7 @@ d e l a m a l a m i k o . ”La prusoj alvenas! la prusoj alvenas!”
 
 estis la terura signalvorto sur la tuta vojo; kaj kvankam la preterveturantoj ne povis aŭdi tiujn vortojn, ili klare povis vidi
 
-ilian efikon de la vagonfenestro. ĉie, sur ĉiuj stratoj kaj vojoj, homoj forkurantaj, forlasintaj sian hejmon kun siaj apar-
-
-tenaĵoj. Tutaj veturilaroj antaŭenmoviĝis, plenigitaj per litaĵoj,
+ilian efikon de la vagonfenestro. ĉie, sur ĉiuj stratoj kaj vojoj, homoj forkurantaj, forlasintaj sian hejmon kun siaj apartenaĵoj. Tutaj veturilaroj antaŭenmoviĝis, plenigitaj per litaĵoj,
 
 meblaro kaj provizaĵoj. ĉio videble tre rapide enŝarĝita. Sur
 
@@ -12794,9 +11978,7 @@ privataj, atendantaj la proksiman vagonaron pretan por
 
 transporti novan vunditaron. Ili do devas atendi longajn horojn — kaj kiu scias, kiom da transportoj ili jam travivis? De
 
-batalkampo al bandaĝejo, de tie al ambulanco kaj al kamphospitalo, poste al vilaĝo — nun al stacidomo; kaj de tie ili an-
-
-taŭvidas ankoraŭ veturadon al Vieno; tie de stacidomo al hospitalo kaj, post tiom da suferado, eble ili returneniros al la
+batalkampo al bandaĝejo, de tie al ambulanco kaj al kamphospitalo, poste al vilaĝo — nun al stacidomo; kaj de tie ili antaŭvidas ankoraŭ veturadon al Vieno; tie de stacidomo al hospitalo kaj, post tiom da suferado, eble ili returneniros al la
 
 regimento, eble al tombejo … Mi tiel, tiel kompatis la mizerulojn! — Mi deziris genufleksi antaŭ ĉiu el ili aparte, por
 
@@ -12841,15 +12023,11 @@ sur la grandan politikan foirejon, kie oni komercaĉas per
 
 ĉu ili estis batalkanto? — ellaŭtiĝis superbruante la ruliĝadon
 
-de la radoj; unu minuton — kaj la vagonaro estis malaperinta. En venta rapideco ĝi forportis parton de sia ŝarĝo renkon-
-
-te al c e r t a m o r t o — jes — al certa morto … Kvankam individue neniu povas diri, ke li certe mortos, certa procentaĵo
+de la radoj; unu minuton — kaj la vagonaro estis malaperinta. En venta rapideco ĝi forportis parton de sia ŝarĝo renkonte al c e r t a m o r t o — jes — al certa morto … Kvankam individue neniu povas diri, ke li certe mortos, certa procentaĵo
 
 el la tuta nombro devas morti kaj mortos. Militirantaj armeoj
 
-piede aŭ ĉevale formoviĝantaj povas eble havi iom da pratempa poezieco; sed la moderna fervojo, la simbolo de inter-
-
-nacia civilizo, kiel komunikilo de senbrida barbareco: — tio
+piede aŭ ĉevale formoviĝantaj povas eble havi iom da pratempa poezieco; sed la moderna fervojo, la simbolo de internacia civilizo, kiel komunikilo de senbrida barbareco: — tio
 
 estas tro sensenca kaj abomeninda. Krom tio, kiel malharmonie sonas la telegrafa tintado … tiu glora venksigno de la
 
@@ -12858,9 +12036,7 @@ homa intiligenteco, kiu sukcesis fulmorapide konduki la penson de unu lando al a
 
 plibonigi la rilatojn inter la popoloj, faciligi la vivon, ĝin plibeligi kaj riĉigi, estas nun misuzataj de tiu malnova principo,
 
-celanta la disiĝon de la popoloj kaj la detruon de la vivo ”Vidu niajn fervojojn, vidu niajn telegrafojn — ni estas civilizi-
-
-taj nacioj,” ni fanfaronas antaŭ la sovaĝuloj, kaj tamen ni uzas
+celanta la disiĝon de la popoloj kaj la detruon de la vivo ”Vidu niajn fervojojn, vidu niajn telegrafojn — ni estas civilizitaj nacioj,” ni fanfaronas antaŭ la sovaĝuloj, kaj tamen ni uzas
 
 tiujn ilojn por centoble montri nian sovaĝecon …
 
@@ -12870,9 +12046,7 @@ mian malfeliĉon dum mi en la stacidomoj atendis la daŭrigon
 
 de mia vojaĝo. Mi preskaŭ enviis tiujn, kiuj tordis siajn manojn kaj ploris pro nur naiva doloro, kiuj ne koleregis kontraŭ
 
-la tuta terura komedio, kiuj neniun kulpigis, eĉ ne tiun ”Estron de la armeoj,” pri kiu ili certe kredis, ke estas li, kiu kaŭ-
-
-zis ilian malfeliĉon …
+la tuta terura komedio, kiuj neniun kulpigis, eĉ ne tiun ”Estron de la armeoj,” pri kiu ili certe kredis, ke estas li, kiu kaŭzis ilian malfeliĉon …
 
 
 Estis malfrue en la vespero, kiam mi alvenis al Königinhof.
@@ -12883,9 +12057,7 @@ estis sola — tremanta pro timo. Kio okazos, se d-ro Bresser ne
 
 venos? Kion mi tiam faru? Krom tio, mi estis tute rigida de la
 
-veturado kaj tute sennervigita de la travivitaj sentoj de funebro kaj abomeno. Se ne estus la dezirego revidi mian Fried-
-
-richon, mi dezirus nur la morton. — Ho, kuŝiĝi nun por dormi
+veturado kaj tute sennervigita de la travivitaj sentoj de funebro kaj abomeno. Se ne estus la dezirego revidi mian Friedrichon, mi dezirus nur la morton. — Ho, kuŝiĝi nun por dormi
 
 kaj ne plu vekiĝi en mondo, kie okazas faroj tiel teruraj kaj
 
@@ -12905,9 +12077,7 @@ same kiel honesteco estas por la animo — tiu dua naturo de
 
 la civilizita homo: mi nun devis sperti, ke en tiaj tempoj oni
 
-nepre estas devigata ĝin rezigni. Nu jes — estas ja konsekvence: milito estas la neo de civilizo, tial per ĝi devas esti forigi-
-
-taj ĉiuj akiraĵoj de la civilizo; ĝi estas reveno al sovaĝeco; sekvas do, ke ĝi prosperigos ĉiujn sovaĝecojn — kaj inter ili la
+nepre estas devigata ĝin rezigni. Nu jes — estas ja konsekvence: milito estas la neo de civilizo, tial per ĝi devas esti forigitaj ĉiuj akiraĵoj de la civilizo; ĝi estas reveno al sovaĝeco; sekvas do, ke ĝi prosperigos ĉiujn sovaĝecojn — kaj inter ili la
 
 econ tiel terure malamatan de la noblulo: la m a l p u r e c o n .
 
@@ -12970,9 +12140,7 @@ posedo de bankbiletoj ĉiam garantias rimedojn pri informo.
 
 Instinkte mi tuŝis la lokon, kie la saketo devus pendi … Dio!
 
-la rimeno, al kiu ĝi estis fiksita, forŝirita — la saketo for — perdita! … Kia bato de la sorto! kaj tamen mi ne kulpigis la sor-
-
-ton; mi ne povis ĝemi: Hazardo, kiel maldolĉe vi min trafas,
+la rimeno, al kiu ĝi estis fiksita, forŝirita — la saketo for — perdita! … Kia bato de la sorto! kaj tamen mi ne kulpigis la sorton; mi ne povis ĝemi: Hazardo, kiel maldolĉe vi min trafas,
 
 ĉar en tempo, kiam ĉirkaŭe kvazaŭ hajlas la malfeliĉoj, estus
 
@@ -12992,9 +12160,7 @@ Kion fari nun? Al kiu min turni? Mi haltigis preterpasanton:
 
 Ne al tiu mi intencis paroli; sed eble li povus informi min
 
-pri d-ro Bresser. Mi proksimiĝis al la montrita loko. La stabkuracisto ĵus parolis kun sinjoro staranta antaŭ li: ”Estas mi-
-
-zero,” mi aŭdis lin diri. ”Oni tie ĉi kaj en Turnau starigis deponejojn por ĉiuj hospitaloj de la militscenejo; la donacoj
+pri d-ro Bresser. Mi proksimiĝis al la montrita loko. La stabkuracisto ĵus parolis kun sinjoro staranta antaŭ li: ”Estas mizero,” mi aŭdis lin diri. ”Oni tie ĉi kaj en Turnau starigis deponejojn por ĉiuj hospitaloj de la militscenejo; la donacoj
 
 amase alvenas — tolaĵo, nutraĵoj, bandaĝoj tiom, kiom oni
 
@@ -13004,9 +12170,7 @@ agemaj oficistoj —.”
 
 Mi ĵus estis alparolonta la stabkuraciston, kiam mi vidis
 
-sinjoron al li alkurantan, en kiu — kia ĝojo — mi rekonis dron Bresser. En mia ekscito mi ĉirkaŭprenis la malnovan fa-
-
-milian amikon.
+sinjoron al li alkurantan, en kiu — kia ĝojo — mi rekonis dron Bresser. En mia ekscito mi ĉirkaŭprenis la malnovan familian amikon.
 
 ”ĉu vi? vi baronino Tilling? Kion vi do faras ĉi tie?”
 
@@ -13066,9 +12230,7 @@ per kampoveturilo ĵus alportinta de tie vunditojn. Ni sidiĝis
 
 sur pajlon ankoraŭ sangan pro la antaŭa ŝarĝo. La soldato
 
-sidanta apud la veturigisto tenis lanternon, kiu ĵetis malcertan lumon sur nian vojon. ”Malbona sonĝo — malbona son-
-
-ĝo”: ĉiam pli kaj pli mi havis la impreson, ke mi tian estas travivanta. La sola cirkonstanco memoriganta al mi la realecon
+sidanta apud la veturigisto tenis lanternon, kiu ĵetis malcertan lumon sur nian vojon. ”Malbona sonĝo — malbona sonĝo”: ĉiam pli kaj pli mi havis la impreson, ke mi tian estas travivanta. La sola cirkonstanco memoriganta al mi la realecon
 
 de mia situacio kaj samtempe trankviliganta min, estis la ĉeesto de d-ro Bresser. Mi estis metinta mian manon en lian, kaj
 
@@ -13086,9 +12248,7 @@ risortohavaj kaleŝoj kaj molaj litoj — kiel malagrable estas —
 
 precipe post laciga vojaĝo — sidi sur skuanta veturilo, kies
 
-malmola fundo estas kovrita nur per tavolo de sanga, malseka pajlo. Kaj tamen mi estis nevundita — kiel do devis su-
-
-feri tiuj, kiuj estas rapide transportataj per tiaj veturiloj sur
+malmola fundo estas kovrita nur per tavolo de sanga, malseka pajlo. Kaj tamen mi estis nevundita — kiel do devis suferi tiuj, kiuj estas rapide transportataj per tiaj veturiloj sur
 
 ŝtonaj vojoj kun rompitaj membroj kaj elstarantaj ostosplitoj.
 
@@ -13101,9 +12261,7 @@ membroj sentis doloron — pro la eksciteco de miaj nervoj mi
 
 ja ne kapablis dormi; des pli kruele efikis la nekontraŭstarebla dormemo. Pensoj kaj figuroj, tiel konfuzaj kiel febrorevoj,
 
-turniĝis en mia cerbo. ĉiuj teruraj scenoj, rakontitaj de la regimenta kuracisto, ripetiĝadis en mia spirito, parte per la vor-
-
-toj de la rakontinto mem, parte kiel prezentaĵoj de aŭdo kaj
+turniĝis en mia cerbo. ĉiuj teruraj scenoj, rakontitaj de la regimenta kuracisto, ripetiĝadis en mia spirito, parte per la vortoj de la rakontinto mem, parte kiel prezentaĵoj de aŭdo kaj
 
 vido. Mi vidis la ŝovelantajn tombistojn, vidis la hienojn ŝtelirantajn, aŭdis la malesperantajn kriantajn viktimojn de la
 
@@ -13121,9 +12279,7 @@ d-ro Bresser; ”sed la fortikaĵo estis ŝlosita, kaj de la remparoj
 
 oni pafis al la rifuĝantoj — precipe al la saksoj, kiujn en la
 
-krepusko oni konsideris prusoj. Centoj el ili falis en la remparfosojn kaj dronis … ĉe Elbe la forkuro haltis, kaj la kon-
-
-fuzo fariĝis plej granda. La pontoj estis tiel ŝtopitaj per ĉevaloj
+krepusko oni konsideris prusoj. Centoj el ili falis en la remparfosojn kaj dronis … ĉe Elbe la forkuro haltis, kaj la konfuzo fariĝis plej granda. La pontoj estis tiel ŝtopitaj per ĉevaloj
 
 kaj pafilegoj, ke la infanterio ne plu trovis lokon … Miloj sin
 
@@ -13193,9 +12349,7 @@ kompatindaj …”
 ”Sendube multaj el ili mortas survoje, ĉu ne?”
 
 
-”Certe. Aŭ, se ili estas elveturiligitaj — en ia superplenigita loko — ili mortas silente kaj nerimarkite sur la unue ren-
-
-kontita fasko da pajlo, sur kiun ili sin lasis fali. Kelkaj silente
+”Certe. Aŭ, se ili estas elveturiligitaj — en ia superplenigita loko — ili mortas silente kaj nerimarkite sur la unue renkontita fasko da pajlo, sur kiun ili sin lasis fali. Kelkaj silente
 
 — sed aliaj furioziĝante kaj freneziĝante en malespera agonio,
 
@@ -13203,9 +12357,7 @@ eldirante la plej terurajn blasfemojn … Tiajn blasfemojn sendube aŭdis sinjor
 
 kunveno faris la jenan proponon: ’Kiam la stato de vundito ne
 
-lasas la plej malgrandan esperon de resaniĝo, ĉu en tia okazo ne estus ĝuste, ke oni unue havigu al li la religian konso-
-
-lon, lasu al li laŭ eblo de cirkonstancoj momenton por enpensiĝo kaj poste ĉesigu lian agonion kiel eble plej sendolo-
+lasas la plej malgrandan esperon de resaniĝo, ĉu en tia okazo ne estus ĝuste, ke oni unue havigu al li la religian konsolon, lasu al li laŭ eblo de cirkonstancoj momenton por enpensiĝo kaj poste ĉesigu lian agonion kiel eble plej sendolo-
 
 re? Tiamaniere oni malhelpus, ke li mortos iom pli poste kun
 
@@ -13223,9 +12375,7 @@ Dio de la kristanoj ne estas tiel maljusta, kaj li certe indulge
 
 akceptas ĉiun falintan militiston …”
 
-”La mohameta paradizo estas ankaŭ promesita al ĉiu turko mortiginta kristanon,” respondis Bresser. ”Kredu min, esti-
-
-mata sinjorino Simon, ĉiuj ĉi dioj, pri kiuj oni opinias, ke ili
+”La mohameta paradizo estas ankaŭ promesita al ĉiu turko mortiginta kristanon,” respondis Bresser. ”Kredu min, estimata sinjorino Simon, ĉiuj ĉi dioj, pri kiuj oni opinias, ke ili
 
 direktas la militon kaj kies helpon kaj benon la pastroj kaj
 
@@ -13254,9 +12404,7 @@ rondiris ĉirkaŭ la suno. Malamikaj astroj ne ekzistas! La
 
 homo havas neniun alian malamikon ol la homon — sed tiu
 
-estas sufiĉe furioza.” ”Kaj ankaŭ neniun alian amikon,” aldonis Bresser post mallonga silento, ”De tio vi mem estas ek-
-
-zemplo, grandkora sinjorino, vi estas —”
+estas sufiĉe furioza.” ”Kaj ankaŭ neniun alian amikon,” aldonis Bresser post mallonga silento, ”De tio vi mem estas ekzemplo, grandkora sinjorino, vi estas —”
 
 ”Ho, doktoro!” interrompis sinjorino Simon, ”vidu tie la
 
@@ -13276,9 +12424,7 @@ Mi preferis partopreni en la interparolo de la gesinjoroj kaj
 
 liberigi min de miaj propraj pensoj.
 
-Sed nun ambaŭ silentis. Ili rigardis al la loko, kie nun efektive la nokta astro leviĝis. Kaj tamen post momento miaj oku-
-
-loj ree fermiĝis. ĉifoje estis dormo. Dum tiu sekundo, en kiu
+Sed nun ambaŭ silentis. Ili rigardis al la loko, kie nun efektive la nokta astro leviĝis. Kaj tamen post momento miaj okuloj ree fermiĝis. ĉifoje estis dormo. Dum tiu sekundo, en kiu
 
 mi konsciis, ke mi ekdormas, ke la mondo ĉirkaŭ mi ĉesas
 
@@ -13286,10 +12432,7 @@ ekzisti, mi sentis tian ĝuegon de neekzisto, ke eĉ la frato de
 
 mia feliĉiganto — la morto — estus estinta bonvena.
 
-Mi ne scias, kiom da tempo mi pasigis en tiu, laŭ nea vidpunkto, feliĉiga sinforgeso — sed subite kaj perforte io ĉesi-
-
-
-gis tiun staton. Nek bruo nek skuo min vekis, sed haladzo de
+Mi ne scias, kiom da tempo mi pasigis en tiu, laŭ nea vidpunkto, feliĉiga sinforgeso — sed subite kaj perforte io ĉesigis tiun staton. Nek bruo nek skuo min vekis, sed haladzo de
 
 nesufereble malbonodora aero.
 
@@ -13305,9 +12448,7 @@ verŝajne muro de tombejo. ĉiuokaze ĝi servis kiel protektilo
 
 — apud ĝi kuŝis amasigitaj multaj kadavroj … Estis la odoro
 
-de putrado, venanta de tiuj korpoj, kiu min elŝiris el mia dormado. Kiam ni preterveturis, densa aro da korvoj kaj korni-
-
-koj grakante suprenleviĝis de la kadavroj, flugetis momenton
+de putrado, venanta de tiuj korpoj, kiu min elŝiris el mia dormado. Kiam ni preterveturis, densa aro da korvoj kaj kornikoj grakante suprenleviĝis de la kadavroj, flugetis momenton
 
 kiel nigra nubaro sur ĉielblua fundo, kaj poste ree malleviĝis
 
@@ -13321,17 +12462,13 @@ edzo ne povas esti inter ili.”
 
 La veturiganta soldato estis rapidiginta siajn ĉevalojn, por
 
-pli baldaŭ eliri el la amplekso de la haladzo: la veturilo brukrakis kaj saltegis, kvazaŭ ni estus freneze forkurantaj. Mi su-
-
-pozis, ke la ĉevaloj furiozis … tremtimo kaptis min. Per ambaŭ manoj mi alkroĉigis al la brako de Bresser; sed la kapon
+pli baldaŭ eliri el la amplekso de la haladzo: la veturilo brukrakis kaj saltegis, kvazaŭ ni estus freneze forkurantaj. Mi supozis, ke la ĉevaloj furiozis … tremtimo kaptis min. Per ambaŭ manoj mi alkroĉigis al la brako de Bresser; sed la kapon
 
 mi nevole turnis malantaŭen, por rigardi tiun muron, kaj —
 
 ĉu estis pro la trompanta lunlumo, aŭ pro la movoj de la birdoj revenintaj al sia kaptaĵo — ŝajnis al mi, kvazaŭ la tuta aro
 
-da mortintoj moviĝus, kvazaŭ tiuj kadavroj etendus la brakojn al ni, pretaj por nin persekuti … Mi volis krii, sed la tim-
-
-premita gorĝo rifuzis funkcii.
+da mortintoj moviĝus, kvazaŭ tiuj kadavroj etendus la brakojn al ni, pretaj por nin persekuti … Mi volis krii, sed la timpremita gorĝo rifuzis funkcii.
 
 
 Ree la veturilo pasis vojturnon.
@@ -13397,9 +12534,7 @@ tie ploris kaj ĝemis: ”Kion fari nun?”
 
 per viaj alumetoj ĝis la elirejo; kaj vi, sinjorino Marta, intertempe restu ĉi tie —”
 
-ĉi tie sola — en la mallumo, kun tiuj ĉi plorĝemantaj homoj, en tiu sufoka malbonodoro! Kia situacio! Mi sentis frost-
-
-otremon ĝis la midolo. Sed mi ne kontraŭdiris.
+ĉi tie sola — en la mallumo, kun tiuj ĉi plorĝemantaj homoj, en tiu sufoka malbonodoro! Kia situacio! Mi sentis frostotremon ĝis la midolo. Sed mi ne kontraŭdiris.
 
 ”Jes,” mi diris — ”mi restos en ĉi tiu loko, atendante vian
 
@@ -13411,9 +12546,7 @@ kun ni — vi ne rajtas postresti en ĉi tiu purgatorio — eble
 
 inter febrofrenezuloj.”
 
-Mi estis danka al la amiko pro tiu decido kaj firme alkroĉiĝis al lia brako — la postresto en tiu loko eble min frenezi-
-
-gus pro teruro … Ha, kia senkuraĝa, senhelpa estulino mi
+Mi estis danka al la amiko pro tiu decido kaj firme alkroĉiĝis al lia brako — la postresto en tiu loko eble min frenezigus pro teruro … Ha, kia senkuraĝa, senhelpa estulino mi
 
 estis, nekapabla kontraŭstari la teruraĵojn, al kiuj mi renkonten iris! … Kial mi ne restis hejme? Tamen, se mi retrovus
 
@@ -13470,9 +12603,7 @@ Unue estis necese trovi ĉiujn aliajn kaŝitajn loĝantojn, por ke
 
 ili kunlaboru: enterigi la ĉirkaŭe kuŝantajn mortintojn, ree
 
-funkciigi la putojn, ĉerpi akvon por la vivantoj, kolekti la militajn kaldronojn disĵetitajn sur la vojoj por havigi al ŝi vaza-
-
-ron; malplenigi la tornistrojn de la mortintoj kaj falintoj kaj
+funkciigi la putojn, ĉerpi akvon por la vivantoj, kolekti la militajn kaldronojn disĵetitajn sur la vojoj por havigi al ŝi vazaron; malplenigi la tornistrojn de la mortintoj kaj falintoj kaj
 
 utiligi la en ili entenatan tolaĵon por la vunditoj. Nun venis
 
@@ -13525,9 +12656,7 @@ muroj piece interplektis la manojn kaj alten levis la kapojn
 
 sub la orradianta glorkrono? …
 
-”Ho, Dipatrino, sankta patrino de Dio … unu guton da akvo … kompatu min!” mi aŭdis kompatindan soldaton pete-
-
-ganta. Tian preĝon li jam de kelkaj tagoj senĉese sed vane
+”Ho, Dipatrino, sankta patrino de Dio … unu guton da akvo … kompatu min!” mi aŭdis kompatindan soldaton peteganta. Tian preĝon li jam de kelkaj tagoj senĉese sed vane
 
 direktis al la multkolora surda figuro. — Ho, vi kompatindaj
 
@@ -13560,9 +12689,7 @@ Pli ankoraŭ. Ne nur mian propran memoron mi volas streĉi
 
 atestantoj de tiuj scenoj estas raportintaj: sinjorino Simon,
 
-d-ro Braŭer kaj la saksa ambulanca komandanto d-ro Naundorff (Oni komparu lian emociigan libron ”Sub la ruĝa kru-
-
-co”).
+d-ro Braŭer kaj la saksa ambulanca komandanto d-ro Naundorff (Oni komparu lian emociigan libron ”Sub la ruĝa kruco”).
 
 Kiel en Horonevos, la infero havis siajn filiojn ankaŭ en
 
@@ -13589,9 +12716,7 @@ kien mi estis sendita la 6-an tagon post la multmortiga batalo,
 
 kaj kie regis ankoraŭ tiun saman tagon la plej granda mizero, kiun povas elpensi la homa imago. Tie mi trovis nian R.
 
-kun 650 vunditoj, sen flego, meze de mortintoj kaj duonmortintoj en la propra koto. Tie okazis, ke post starigo de la tom-
-
-bo de la falinta regimentestro v. F. , mi estis tiel subigita de
+kun 650 vunditoj, sen flego, meze de mortintoj kaj duonmortintoj en la propra koto. Tie okazis, ke post starigo de la tombo de la falinta regimentestro v. F. , mi estis tiel subigita de
 
 doloro, ke d u m u n u h o r o m i v e r ŝ i s b r u l a n -
 
@@ -13605,9 +12730,7 @@ en la praktiko de mia profesio mi lernis elteni la vidaĵon de
 
 turmentita homa naturo, tamen ĉi tie miaj okuloj fakte verŝis
 
-nehaltigeblajn larmojn. Estis en Rossnitz, kie mi, la duan tagon, koninte, ke niaj fortoj ne sufiĉus por sukcese helpi, sen-
-
-kuraĝiĝinte ĉesis bandaĝi!” — — —
+nehaltigeblajn larmojn. Estis en Rossnitz, kie mi, la duan tagon, koninte, ke niaj fortoj ne sufiĉus por sukcese helpi, senkuraĝiĝinte ĉesis bandaĝi!” — — —
 
 ” … Ne estas eble priskribi laŭvere, en kia stato estis tiuj
 
@@ -13650,9 +12773,7 @@ Tiuj sesdek soldatoj, kiel ankaŭ la plimulto el la ceteraj,
 
 estis depost unu semajno sur la sama loko. Iliaj vundoj estis
 
-aŭ tute ne, aŭ nur nesufiĉe bandaĝitaj; de la tago de la batalo ili kuŝis tie, nekapablaj moviĝi, nesufiĉe nutritaj, suferan-
-
-taj pro manko de akvo. Vivantaj kadavroj, tra kies konvulsie
+aŭ tute ne, aŭ nur nesufiĉe bandaĝitaj; de la tago de la batalo ili kuŝis tie, nekapablaj moviĝi, nesufiĉe nutritaj, suferantaj pro manko de akvo. Vivantaj kadavroj, tra kies konvulsie
 
 tremantaj membroj venenita fluo de sango nur penege cirkulis. Ili ne povis morti, kaj tamen — kiel ili povis esperi reviviĝi?
 
@@ -13707,22 +12828,16 @@ estis alrnenaŭ sufiĉe da loko, kaj la malfeliĉuloj kuŝis unu
 
 a p u d la alia; sed tie ĉi ili estis amasigitaj bulforme unu sur
 
-kaj en la alia; en la preĝejo funkciis ja flegantoj — eble trapasanta ambulanca roto — kiu provizis ilin per iaspeca, kvan-
-
-kam nesufiĉa, helpo, sed tie ĉi estis nur tute netrovitaj homoj
+kaj en la alia; en la preĝejo funkciis ja flegantoj — eble trapasanta ambulanca roto — kiu provizis ilin per iaspeca, kvankam nesufiĉa, helpo, sed tie ĉi estis nur tute netrovitaj homoj
 
 — amaso da tremantaj, ĝemantaj, duone putraj homrestaĵoj
 
 … Sufoka naŭzo min kaptis je la gorĝo, maldolĉega ĉagreno
 
-je la koro — estis al mi kvazaŭ ĉi tiu rompiĝus — kaj mi laŭtigis tranĉan krion. Tiu krio estas la lasta faro, kiun mi memo-
-
-ras pri tiu sceno.
+je la koro — estis al mi kvazaŭ ĉi tiu rompiĝus — kaj mi laŭtigis tranĉan krion. Tiu krio estas la lasta faro, kiun mi memoras pri tiu sceno.
 
 
-Rekonsciiĝinte mi troviĝis en veturanta fervoja vagono. Kontraŭ mi sidis d-ro Bresser. Kiam li vidis, ke mi estas malfer-
-
-manta la okulojn kaj ke mi surprize ĉirkaŭrigardis, li kaptis
+Rekonsciiĝinte mi troviĝis en veturanta fervoja vagono. Kontraŭ mi sidis d-ro Bresser. Kiam li vidis, ke mi estas malfermanta la okulojn kaj ke mi surprize ĉirkaŭrigardis, li kaptis
 
 mian manon.
 
@@ -13736,9 +12851,7 @@ Vieno.”
 
 Kaj tiel estis. La doktoro estis kondukinta transporton de
 
-vunditoj de Horonevos al Königinhof, kaj de tie alia transporto estis konfidita al li por esti ekspedata Vienon. Min svenin-
-
-tan li kunprenis kaj rekondukis hejmen. En tiuj lokoj de mizero mi estis montrinta min tute neutila kaj nekapabla, kiel
+vunditoj de Horonevos al Königinhof, kaj de tie alia transporto estis konfidita al li por esti ekspedata Vienon. Min svenintan li kunprenis kaj rekondukis hejmen. En tiuj lokoj de mizero mi estis montrinta min tute neutila kaj nekapabla, kiel
 
 nura malhelpaĵo kaj ŝarĝo; sinjorino Simon estis tre kontenta, kiam d-ro Bresser min forprenis. Kaj mi devis konsenti, ke
 
@@ -13765,9 +12878,7 @@ malfeliĉo ne estas fatalaĵo, sed krimo.
 
 Mi dormis preskaŭ dum la tuta veturo. D-ro Bresser estis
 
-doninta al mi malfortan narkotikaĵon, por ke longa kaj profunda dormo iom trankviligu miajn nervojn tiel forte emoci-
-
-itajn de la travivaĵoj en Horonevos.
+doninta al mi malfortan narkotikaĵon, por ke longa kaj profunda dormo iom trankviligu miajn nervojn tiel forte emociitajn de la travivaĵoj en Horonevos.
 
 Kiam ni alvenis al la Viena stacidomo, estis tie mia patro
 
@@ -13962,9 +13073,7 @@ estis enabismigitaj en suferon kaj morton de la sama sorto,
 
 kiu min estis favorinta — tion pensante, mi ne kapablis esti
 
-sufiĉe malmodesta, por akcepti tiun favoron kiel de Dio intencitan privilegion, pro kiu mi estus rajtigita danki. Mi pen-
-
-sis, ke, kiel antaŭ nelonge sinjorino Walter, nia mastrumistino, per balailo purigis iun ŝrankon, kie svarmis amaso da su-
+sufiĉe malmodesta, por akcepti tiun favoron kiel de Dio intencitan privilegion, pro kiu mi estus rajtigita danki. Mi pensis, ke, kiel antaŭ nelonge sinjorino Walter, nia mastrumistino, per balailo purigis iun ŝrankon, kie svarmis amaso da su-
 
 kerflarantaj formikoj — sammaniere la sorto balais sur la batalkampo de Bohemujo; — la kompatindaj, nigraj, laboremaj
 
@@ -13972,9 +13081,7 @@ bestetoj estis plej multe dispremitaj, mortigitaj, dispelitaj; nur
 
 kelkaj restis nedifektitaj. ĉu estus saĝe kaj konvene de ili, se
 
-ili kore dankus sinjorinon Walter pro tio? … Ne, kiel ajn granda estis la ĝojo de la revido, mi ne povis tute forigi la ĉagre-
-
-non el mia koro — mi ne povis kaj ne volis. Mi ja ne kapablis
+ili kore dankus sinjorinon Walter pro tio? … Ne, kiel ajn granda estis la ĝojo de la revido, mi ne povis tute forigi la ĉagrenon el mia koro — mi ne povis kaj ne volis. Mi ja ne kapablis
 
 helpi; por bandaĝi, flegi, varti — kiel faris tiuj mona˛inoj kaj
 
@@ -14017,9 +13124,7 @@ povas esti tiom malsaĝa, por en ĝi inciti la fajron de la morto kaj mizero alp
 
 ”Mi ankaŭ vidis ion teruran, Marta — ion, kion mi neniam
 
-povos forgesi. — lmagu — sin ĵetanta sur min, kun levita glavo — tio okazis dum kavaleria batalo apud Sadova — sin ĵe-
-
-tanta sur min — Gottfried von Tessow.”
+povos forgesi. — lmagu — sin ĵetanta sur min, kun levita glavo — tio okazis dum kavaleria batalo apud Sadova — sin ĵetanta sur min — Gottfried von Tessow.”
 
 ”ĉu la filo de onklino Kornelia?”
 
@@ -14103,23 +13208,17 @@ Pli bone do estus halti dum la malbona serio — la tempo por
 
 kontentiĝo kaj venĝo sendube venos …
 
-ĉu venĝo kaj ĉiam venĝo? ĉiu milito devas elmontri venkiton, kaj se tiu lasta povas trovi kontentiĝon nur en venon-
-
-ta milito, kiu kompreneble ree kreos kontentigon postulantan venkiton — kiam tio finiĝos? Kiel do justeco realiĝos?
+ĉu venĝo kaj ĉiam venĝo? ĉiu milito devas elmontri venkiton, kaj se tiu lasta povas trovi kontentiĝon nur en venonta milito, kiu kompreneble ree kreos kontentigon postulantan venkiton — kiam tio finiĝos? Kiel do justeco realiĝos?
 
 Kiam oni repaciĝos pri malnova maljusteco, se intencante
 
-kompensi la aferon, oni ĉiam denove faros maljustaĵon? Neniu saĝulo entreprenos purigi inkan makulon per , ole-
-
-an makulon per oleo — nur sangon oni volas ĉiam ree forlavi per sango!
+kompensi la aferon, oni ĉiam denove faros maljustaĵon? Neniu saĝulo entreprenos purigi inkan makulon per , olean makulon per oleo — nur sangon oni volas ĉiam ree forlavi per sango!
 
 La animsento reganta en Grumitz estis entute malĝoja. En
 
 la urbeto regis paniko: ”La prusoj alvenas, la prusoj alvenas!”
 
-tio estis ankaŭ tie — kvankam kelkaj esperis pri paco — la komuna signaldiro, kaj la loĝantoj forpakis aŭ enfosis siajn tre-
-
-zorojn; ankaŭ ĉe ni, en la kastelo, onklino Maria kaj sinjorino Walter kaŝis la familian arĝentaĵaron. Lili konstante timis
+tio estis ankaŭ tie — kvankam kelkaj esperis pri paco — la komuna signaldiro, kaj la loĝantoj forpakis aŭ enfosis siajn trezorojn; ankaŭ ĉe ni, en la kastelo, onklino Maria kaj sinjorino Walter kaŝis la familian arĝentaĵaron. Lili konstante timis
 
 pri Konrad, pri kiu ŝi ne havis sciigojn de kelkaj tagoj; mia patro sentis sin ofendita koncerne sian patriotan honoron, kaj
 
@@ -14154,9 +13253,7 @@ mi; tamen ili atente aŭskultis, kiam mi rakontis pri la okazintaĵoj travivitaj
 
 sinjorinon Simon kaj ĵuris, ke se la milito daŭros, ŝi aliĝos al
 
-la saksa samaritanino. Tion mia patro kompreneble kontraŭdiris: ”Escepte la mona˛inojn kaj la provizistinojn, neniu vi-
-
-rino rajtas resti sur batalejo … Vi ja vidas, kiel nekapabla estis nia Marta. Tio estis nepardonebla vagado viaflanke, vi
+la saksa samaritanino. Tion mia patro kompreneble kontraŭdiris: ”Escepte la mona˛inojn kaj la provizistinojn, neniu virino rajtas resti sur batalejo … Vi ja vidas, kiel nekapabla estis nia Marta. Tio estis nepardonebla vagado viaflanke, vi
 
 malsaĝa infano — Via edzo devus vin ankoraŭ aldone puni
 
@@ -14191,13 +13288,9 @@ sango kaj malpuraĵo, sed brodi la flagojn, kiuj flirtos super la
 
 buĉado; la knabinoj ne rajtas scii, ke iliaj fianĉoj povas fariĝi
 
-nekapablaj ricevi la rekompencon de ilia amo, sed ĉi tiun rekompencon ili devas promesi al ili, por kuraĝigi ilin al bata-
+nekapablaj ricevi la rekompencon de ilia amo, sed ĉi tiun rekompencon ili devas promesi al ili, por kuraĝigi ilin al batalo. La morto kaj mortigo ne havas ion malmoralan por vi dorlotitaj knabinoj — sed ĉe la nura cito de la aĵoj, kiuj estas la
 
-lo. La morto kaj mortigo ne havas ion malmoralan por vi dorlotitaj knabinoj — sed ĉe la nura cito de la aĵoj, kiuj estas la
-
-fontoj de la daŭrigota vivo, vi devas ruĝiĝante flanken rigardi. Tio estas kruela moralo, ĉu vi tion scias? Kruela kaj mal-
-
-kuraĝa! Tia flankenrigardado per la korpa kaj spirita okulo —
+fontoj de la daŭrigota vivo, vi devas ruĝiĝante flanken rigardi. Tio estas kruela moralo, ĉu vi tion scias? Kruela kaj malkuraĝa! Tia flankenrigardado per la korpa kaj spirita okulo —
 
 estas la kulpa kaŭzo de la daŭra ekzistado de tiom da mizero kaj maljusteco! Se oni nur havus la kuraĝon rigardi tien,
 
@@ -14210,9 +13303,7 @@ mondo —ĝi ja estas mizera valo, kaj tia ĝi restos eterne.”
 ”Tia ĝi n e restos,” mi diris kaj havis la lastan vorton.
 
 
-”La danĝero, ke oni kontraktos pacon, pli kaj pli alproksimiĝas,” iun tagon plende diris mia frato Otto. Ni denove si-
-
-dis ĉirkaŭ la familia tablo — Friedrich apude sur sia kuŝejo —
+”La danĝero, ke oni kontraktos pacon, pli kaj pli alproksimiĝas,” iun tagon plende diris mia frato Otto. Ni denove sidis ĉirkaŭ la familia tablo — Friedrich apude sur sia kuŝejo —
 
 kaj iu ĵus estis leginta en la gazeto la sciigon, ke Benedetti
 
@@ -14225,9 +13316,7 @@ de la milito, kaj ke ne estus eble por li forpeli la malamikon
 el la lando. Nome oni estis raportinta el Wiener-Neustadt la
 
 
-informon, ke, se la malamikaĵoj rekomenciĝos, dum la venonta revuo, la 18-an de aŭgusto, ne nur al la rekrutoj el la las-
-
-ta, sed ankaŭ al kelkaj el la antaŭlasta jaro, estos permesite
+informon, ke, se la malamikaĵoj rekomenciĝos, dum la venonta revuo, la 18-an de aŭgusto, ne nur al la rekrutoj el la lasta, sed ankaŭ al kelkaj el la antaŭlasta jaro, estos permesite
 
 plenumi la aktivan servon. Tiu ŝanco ravis la junan heroon.
 
@@ -14267,15 +13356,11 @@ de la terura skurĝo, mia malamo kaj malestimo kontraŭ la
 
 milito estis tiel fortiĝintaj, ke ĉiu defendo de ĝi min tuŝis kvazaŭ persona ofendo. Pri Friedrich, ni ja estis unuanimaj: li
 
-eksiĝos; kaj ankaŭ pri la jeno mi ne havis dubon: Mia filo Rudolf ne estos sendita en militistan lernejon, kie la tuta eduka-
-
-do celas — kaj logike devas celi — la flamiĝon de la junuloj pri
+eksiĝos; kaj ankaŭ pri la jeno mi ne havis dubon: Mia filo Rudolf ne estos sendita en militistan lernejon, kie la tuta edukado celas — kaj logike devas celi — la flamiĝon de la junuloj pri
 
 militaj faroj. Mi foje demandis mian fraton, kiaj estas la ideoj, kiujn oni inspiras al la lernantoj rilate al la milito. El liaj
 
-respondoj montriĝis la jeno: La militon oni ŝajnigas kiel necesan malbonaĵon (do tamen malbonaĵo — koncesio al la spi-
-
-rito de la epoko), sed samtempe kiel la plej bonan vekanton
+respondoj montriĝis la jeno: La militon oni ŝajnigas kiel necesan malbonaĵon (do tamen malbonaĵo — koncesio al la spirito de la epoko), sed samtempe kiel la plej bonan vekanton
 
 de la plej belaj homaj virtoj, nome: kuraĝo, rezignacio kaj
 
@@ -14326,9 +13411,7 @@ Mi konis la historion kaj malhelpis la rakontadon, interrompante: ”Tiu raporto
 
 ne destinita por militistaj rondoj. Aŭskultu.”
 
-Kaj sen atendi permeson mi legis la tekston: ”—Je la kvara horo niaj trupoj komencis retiriĝi. Ni kuracistoj estis an-
-
-koraŭ plene okupitaj per bandaĝado de la vunditoj — kelkcentoj da ili. Subite rajdistoj nin pretergalopis kaj trans al-
+Kaj sen atendi permeson mi legis la tekston: ”—Je la kvara horo niaj trupoj komencis retiriĝi. Ni kuracistoj estis ankoraŭ plene okupitaj per bandaĝado de la vunditoj — kelkcentoj da ili. Subite rajdistoj nin pretergalopis kaj trans al-
 
 taĵojn kaj kampojn — kun kanonoj kaj ŝargveturiloj — ili rapidegis al Königgrätz. Multe da rajdistoj falis kaj estis d i s -
 
@@ -14342,9 +13425,7 @@ estis antaŭen puŝataj de la densa aro, ne sciante kien. Mi adiaŭis la vivon. 
 
 adiaŭ! … Subite ni vidis akvon antaŭ ni, dekstre estis fervoja
 
-digo, maldekstre kavaĵo plenigita per pezaj provizaĵ- kaj vunditveturiloj, kaj malantaŭ ni grandega aro da rajdistoj. Ni tra-
-
-vadis la akvon. Nun venis la komando detranĉi la ligilojn de
+digo, maldekstre kavaĵo plenigita per pezaj provizaĵ- kaj vunditveturiloj, kaj malantaŭ ni grandega aro da rajdistoj. Ni travadis la akvon. Nun venis la komando detranĉi la ligilojn de
 
 la ĉevaloj, savi la ĉevalojn kaj postlasi la veturilojn. ĉu ankaŭ
 
@@ -14363,13 +13444,9 @@ surrampis altaĵojn, transsaltis faligitajn arbojn kaj venis je la
 
 unua nokte en arbareton, kie ni teren falis pro elĉerpiĝo kaj
 
-febro. Je la tria ni denove ekmarŝis — t. e. parto el ni; alia parto devis postresti por morti — ni marŝis pluen tute treman-
+febro. Je la tria ni denove ekmarŝis — t. e. parto el ni; alia parto devis postresti por morti — ni marŝis pluen tute tremante pro malseko kaj malvarmo. ĉiuj vilaĝoj estis malplenaj —
 
-te pro malseko kaj malvarmo. ĉiuj vilaĝoj estis malplenaj —
-
-neniuj homoj, neniaj nutraĵoj, eĉ ne trinkakvo — la aero malbonodora. Mortintoj sur la piedpremitaj kampoj, nigraj ka-
-
-davroj kun okuloj elstarantaj —”
+neniuj homoj, neniaj nutraĵoj, eĉ ne trinkakvo — la aero malbonodora. Mortintoj sur la piedpremitaj kampoj, nigraj kadavroj kun okuloj elstarantaj —”
 
 ”Sufiĉe, sufiĉe!” kriis la knabinoj. ”Tiajn rakontojn la cenzuristo ne devus permesi,” rimarkigis mia patro. ”Tio povus
 
@@ -14397,9 +13474,7 @@ povas tiel precize disigi la homojn laŭ kuraĝaj kaj senkuraĝaj,
 
 sed ĉiu havas siajn pli malpli senkuraĝajn momentojn. Kaj
 
-precipe, kiam temas pri aroj, ĉiu aparte dependas de la stato de siaj kunuloj. Ni estas brutaraj estuloj kaj regataj de bru-
-
-taraj sentoj. Kie unu ŝafo transsaltas, la aliaj postsaltos; kie
+precipe, kiam temas pri aroj, ĉiu aparte dependas de la stato de siaj kunuloj. Ni estas brutaraj estuloj kaj regataj de brutaraj sentoj. Kie unu ŝafo transsaltas, la aliaj postsaltos; kie
 
 unu, kriante ’hurá’ antaŭen rapidas, la aliaj postkurante kunrapidos; kaj tie, kie unu forĵetas sian pafilon por forkuri, la
 
@@ -14416,21 +13491,15 @@ Oni ne rajtas rigardi kuraĝon kaj timon kiel konstante ekzistantajn ecojn, pref
 
 funebro. Dum mia unua militiro, mi foje eniĝis en la la turniĝon de tia sovaĝa forkurado. En la oficialaj notoj de la ĉefa
 
-stabo la afero estas priskribita per kelkaj vortoj kiel ’orda retiriĝo’ — sed ĝi estis vera forkurado: ĉio furiozis, ruliĝis, for-
+stabo la afero estas priskribita per kelkaj vortoj kiel ’orda retiriĝo’ — sed ĝi estis vera forkurado: ĉio furiozis, ruliĝis, forkuregis laŭ nepriskribebla konfuzo: armiloj, tornistroj, ĉakoj
 
-kuregis laŭ nepriskribebla konfuzo: armiloj, tornistroj, ĉakoj
-
-kaj manteloj estis forĵetitaj — neniu komanda vorto estis aŭdebla — spiregante, kriante, malesperante, la disigitaj bata-
-
-lionoj forkuregis, persekutataj de la postkuranta kaj postpafanta malamiko … Tio estas, inter la multaj kruelaj fazoj de la
+kaj manteloj estis forĵetitaj — neniu komanda vorto estis aŭdebla — spiregante, kriante, malesperante, la disigitaj batalionoj forkuregis, persekutataj de la postkuranta kaj postpafanta malamiko … Tio estas, inter la multaj kruelaj fazoj de la
 
 milito, la plej kruela: kiam la du kontraŭuloj agas, ne plu kiel
 
 batalantoj, sed kiel ĉasistoj kaj ĉasaĵo. Tiam la ĉasisto vidigas
 
-la plej krudan mortigemon, la ĉasaĵo la plej akran mortotimon. La persekutitoj kvazaŭ deliriĝas; ĉiujn per edukado aki-
-
-ritajn sentojn kaj opiniojn inspirantaj la batalon — amo al patrujo, gloramo, agemeco — perdis la forkuranto. Lin regas nur
+la plej krudan mortigemon, la ĉasaĵo la plej akran mortotimon. La persekutitoj kvazaŭ deliriĝas; ĉiujn per edukado akiritajn sentojn kaj opiniojn inspirantaj la batalon — amo al patrujo, gloramo, agemeco — perdis la forkuranto. Lin regas nur
 
 instinkto treege ekscitita, la plej incitema el ĉiuj regantaj iun
 
@@ -14460,9 +13529,7 @@ kaj pli laŭte jam oni aŭdis la vorton ”paco”. La antaŭenmarŝo
 
 de la prusoj, kiuj ne plu trovis ian kontraŭstaron sur sia vojo,
 
-kaj kiuj tra Brünn — kies ŝlosilon la urbestro estis transdoninta al reĝo Wilhelm — kviete marŝis al Vieno, tiu antaŭen-
-
-marŝo similis pli al militista promeno ol al militiro — kaj la
+kaj kiuj tra Brünn — kies ŝlosilon la urbestro estis transdoninta al reĝo Wilhelm — kviete marŝis al Vieno, tiu antaŭenmarŝo similis pli al militista promeno ol al militiro — kaj la
 
 26-an de julio, en Nikolsburg, oni fakte interkonsentis pri
 
@@ -14495,9 +13562,7 @@ Alia politika okazintaĵo dum tiuj tagoj estis, ke Aŭstrio nun
 
 aliĝis al la eneva konvencio.
 
-”Nu, ĉu vi nun estas kontenta?” demandis mia patro, leginte tiun sciigon: — ”ĉu vi komprenas, ke milito, kiun vi kon-
-
-stante nomas barbaraĵo, fariĝas pli kaj pli humana per la progreso de la civilizo? Mi ankaŭ deziras humanan militadon: Al
+”Nu, ĉu vi nun estas kontenta?” demandis mia patro, leginte tiun sciigon: — ”ĉu vi komprenas, ke milito, kiun vi konstante nomas barbaraĵo, fariĝas pli kaj pli humana per la progreso de la civilizo? Mi ankaŭ deziras humanan militadon: Al
 
 la vunditoj estas ŝuldata plej zorgema flegado kaj ĉiuspecaj
 
@@ -14535,10 +13600,7 @@ mia konscienco devadmonon — kvazaŭ iu al mi ordonus:
 
 ”Malhelpu, gardu, ne toleru ĝin!” Nur kiam mi tute vekiĝis
 
-kaj rememoris, kiu mi estas, mi ekkonsciis pri mia senpotenco: Kion mi do povas malhelpi kaj antaŭgardi? Oni samma-
-
-
-niere antaŭ la minace ekscitita maro povus al mi ordoni: Ne
+kaj rememoris, kiu mi estas, mi ekkonsciis pri mia senpotenco: Kion mi do povas malhelpi kaj antaŭgardi? Oni sammaniere antaŭ la minace ekscitita maro povus al mi ordoni: Ne
 
 toleru ĝin! Elĉerpu ĝin! — Kaj mia tuja penso — precipe kiam
 
@@ -14558,9 +13620,7 @@ sento ja antaŭ ne longe estis vekiĝinta en la koro de la etulo.
 
 ĉar mi estis foririnta el Grumitz ne adiaŭinte lin, ĉar mi, reveninte, ne unue lin ĉirkaŭprenis; ĉar mi ĝenerale dum la tuta
 
-tago ne forlasis mian edzon — pro ĉiuj ĉi kaŭzoj la kompatinda knabo iun matenon plorante sin ĵetis sur min kaj ĉir-
-
-kaŭante mian kolon per siaj brakoj, ĝemante kriis:
+tago ne forlasis mian edzon — pro ĉiuj ĉi kaŭzoj la kompatinda knabo iun matenon plorante sin ĵetis sur min kaj ĉirkaŭante mian kolon per siaj brakoj, ĝemante kriis:
 
 ”Panjo, panjo, vi min tute ne plu amas!”
 
@@ -14588,9 +13648,7 @@ militservo kaj retiriĝo en malgrandan, malkaran lokon, kie la
 
 kolonela pensio de Friedrich kaj mia aldono sufiĉus por nia
 
-modesta mastrumado. Ni antaŭĝojis pri tiu soleca, sendependa kunestado, kiel paro da junaj geamantoj. Per la lastaj tra-
-
-vivitaj okazintaĵoj ni denove konvinke estis spertintaj, ke ni
+modesta mastrumado. Ni antaŭĝojis pri tiu soleca, sendependa kunestado, kiel paro da junaj geamantoj. Per la lastaj travivitaj okazintaĵoj ni denove konvinke estis spertintaj, ke ni
 
 estas unu por la alia la tuta mondo. Cetere la eta Rudolf nepre estis entenata en ĉi tiu komuneco. Lia edukado estos nia
 
@@ -14598,9 +13656,7 @@ estas unu por la alia la tuta mondo. Cetere la eta Rudolf nepre estis entenata e
 
 ni kune farotaj. Inter la sciencoj estis speciale unu fako de la
 
-leĝoscienco, nome la interpopola rajto, al kiu Friedrich intencis sin dediĉi. Li volis, flankelasante ĉiujn utopiajn kaj sen-
-
-timentalajn teoriojn, ekzameni la praktikan, realan flankon
+leĝoscienco, nome la interpopola rajto, al kiu Friedrich intencis sin dediĉi. Li volis, flankelasante ĉiujn utopiajn kaj sentimentalajn teoriojn, ekzameni la praktikan, realan flankon
 
 de paco inter popoloj. Per la legado de Buckle — al kiu mi lin
 
@@ -14655,9 +13711,7 @@ krimuloj? Neniam. Escepte, se ili venus al ni humile rampante.”
 
 piedon sur ilian nukon; ligojn oni celas kaj kontraktas nur
 
-kun tiuj, kiuj al ni imponas, aŭ kiuj povas nin protekti kontraŭ komuna malamiko, egoismo estas en politiko la plej su-
-
-pera principo.”
+kun tiuj, kiuj al ni imponas, aŭ kiuj povas nin protekti kontraŭ komuna malamiko, egoismo estas en politiko la plej supera principo.”
 
 ”Nu jes,” diris mia patro, ”se la ego nomiĝas patrujo, oni
 
@@ -14696,9 +13750,7 @@ alvenanto el milito. Ja ne estis nun la ”reveno de la venkinto”
 
 kiel oni ĝin ofte prezentas en la baladoj kaj gravuraĵoj; sed la
 
-homaj sentoj de la amanta fianĉino ne estis ĝenataj de la patriotaj; kaj eĉ se kuzo Konrad estus konkerinta la urbon Ber-
-
-lino — mi opinias, ke tio ne povus pliigi la afablecon de la
+homaj sentoj de la amanta fianĉino ne estis ĝenataj de la patriotaj; kaj eĉ se kuzo Konrad estus konkerinta la urbon Berlino — mi opinias, ke tio ne povus pliigi la afablecon de la
 
 akcepto de Lili.
 
@@ -14757,23 +13809,17 @@ Konrad, ”tamen mi kunportas el ĝi kelkajn belajn rememorojn.”
 
 ”Rakontu, rakontu,” petegis Lili kaj Otto.
 
-”Mi ne povas rakonti multajn detalojn — ĉio kuŝas malantaŭ mi kvazaŭ travivita deliraĵo … la pulvo tre strange mal-
-
-sobrigas. Verdire la ebrieco, aŭ la febro — unuvorte la milita
+”Mi ne povas rakonti multajn detalojn — ĉio kuŝas malantaŭ mi kvazaŭ travivita deliraĵo … la pulvo tre strange malsobrigas. Verdire la ebrieco, aŭ la febro — unuvorte la milita
 
 fervorego — komenciĝas jam dum la ekmarŝo. La disiĝo de la
 
-amatino ja estis malĝoja — estis momento, kiu plenigis la koron per melankolio — sed kiam mi estis ekstere kun la kama-
-
-radoj, mi diris al mi: nun mi plenumos la plej altan taskon de
+amatino ja estis malĝoja — estis momento, kiu plenigis la koron per melankolio — sed kiam mi estis ekstere kun la kamaradoj, mi diris al mi: nun mi plenumos la plej altan taskon de
 
 la vivo, defendi la patrujon … kaj kiam la muzikistoj ekludis
 
 la Radetzky-marŝon kaj la silkaj faldoj de la standardoj flirtis
 
-en la vento: mi devas konfesi, ke en tiu momento mi ne volus returnen iri — eĉ ne en la brakojn de amo … Tiam mi sen-
-
-tis, ke mi nur estus inda je tiu amo, se mi farus mian devon
+en la vento: mi devas konfesi, ke en tiu momento mi ne volus returnen iri — eĉ ne en la brakojn de amo … Tiam mi sentis, ke mi nur estus inda je tiu amo, se mi farus mian devon
 
 tie ekstere apud miaj fratoj … Ni tute ne dubis, ke ni estas
 
@@ -14805,9 +13851,7 @@ la ekscito, kiam oni renkontas la malamikon kaj konscias, ke
 
 la batalo komenciĝos … Tiu konscio, ke la momento estas
 
-grava historia okazaĵo — kaj plue la fiero, la ĝojo pri la propra kuraĝo — dekstre kaj maldekstre la morto, la granda, mi-
-
-stera, kiun oni virece kontraŭstaras —”
+grava historia okazaĵo — kaj plue la fiero, la ĝojo pri la propra kuraĝo — dekstre kaj maldekstre la morto, la granda, mistera, kiun oni virece kontraŭstaras —”
 
 ”Precize kiel la kompatinda Gottfried Tessow,” murmuris
 
@@ -14864,15 +13908,11 @@ fariĝos rabbestoj. Do atentu: Unu, du, tri — sonoras la signalo, tamburas por
 
 aliajn! — Kaj kiam dek mil, aŭ laŭ la plimultigita armeo, centmil nerealaj tigroj kun batalkrioj sin reciproke apud P-vilaĝo
 
-estos formanĝegintaj, oni tion nomos la historia P-vilaĝa batalo; la iniciatintoj poste kunvenos ĉirkaŭ verda kongrestab-
-
-lo en iu K-urbo, ordigos sur la landkarto kelkajn liniojn delokigitajn, marĉandos pri sumoj de kontribuo, subskribos pa-
+estos formanĝegintaj, oni tion nomos la historia P-vilaĝa batalo; la iniciatintoj poste kunvenos ĉirkaŭ verda kongrestablo en iu K-urbo, ordigos sur la landkarto kelkajn liniojn delokigitajn, marĉandos pri sumoj de kontribuo, subskribos pa-
 
 peron, kiu estos enskribita en la jarlibroj sub la titolo ”Paco
 
-de la K-urbo”; poste ili denove trifoje brubatos la manojn, dirante al la restantaj ruĝ- kaj bluvestuloj: ĉirkaŭprenu vin re-
-
-ciproke, homfratoj.”
+de la K-urbo”; poste ili denove trifoje brubatos la manojn, dirante al la restantaj ruĝ- kaj bluvestuloj: ĉirkaŭprenu vin reciproke, homfratoj.”
 
 
 ĉie en la ĉirkaŭaĵo estis enloĝigitaj prusaj soldatoj, kaj baldaŭ
@@ -14893,15 +13933,11 @@ kamparanaro rigardu la prusojn kiel homfratojn. La nura nomo de la kontraŭbatal
 
 tutan nombron da apudaj signifoj — ĝi ne plu estas la nura
 
-nomo de raso de la momente konkerata nacio, ĝi fariĝas sinonimo de ”malamiko” kaj enhavas la tutan abomenon espr-
-
-imitan per tiu vorto.
+nomo de raso de la momente konkerata nacio, ĝi fariĝas sinonimo de ”malamiko” kaj enhavas la tutan abomenon esprimitan per tiu vorto.
 
 Tial okazis, ke la kamparanoj tremis, kvazaŭ lupoj ilin atakus, kiam prusa loĝiga serĝento venis por provizi loĝejojn por
 
-iu taĉmento. Multaj vidigis ne nur timon, sed ankaŭ malamon, kaj opiniis, ke ili plenumas patriotan devon malutilan-
-
-te al pruso — el kaŝejo forsendante pafilkuglon al la ”malamiko”. Tio ofte okazis, kaj kiam la kulpulo estis trovita, li sence-
+iu taĉmento. Multaj vidigis ne nur timon, sed ankaŭ malamon, kaj opiniis, ke ili plenumas patriotan devon malutilante al pruso — el kaŝejo forsendante pafilkuglon al la ”malamiko”. Tio ofte okazis, kaj kiam la kulpulo estis trovita, li sence-
 
 remonie estis ekzekutita. Tiaj ekzemploj efikis, ke la homoj
 
@@ -14998,9 +14034,7 @@ regis min por iri en la ĉambron de Friedrich. Sed antaŭ ol mi
 
 tien alvenis, mia patro revenis, sekvata de Otto. Laŭ iliaj mienoj mi vidis, ke la danĝero estis pasinta.
 
-La aŭskultado estis koniginta la jenon: La pafo okazis hazarde. Kiam la ulanoj alvenis, Otto deziris vidi ilin de prok-
-
-sime; li transkuris la kampon, faletis, falis apud vojkavo kaj
+La aŭskultado estis koniginta la jenon: La pafo okazis hazarde. Kiam la ulanoj alvenis, Otto deziris vidi ilin de proksime; li transkuris la kampon, faletis, falis apud vojkavo kaj
 
 dume lia pafilo malŝarĝiĝis. Unue la eldiro de la juna ĉasisto
 
@@ -15045,9 +14079,7 @@ la supozitan krimulon. Tiam la malbona milito, kiu ĝis nun
 
 indulgis nian domon, estus ĝin malfeliĉiginta …
 
-La dirita taĉmento alvenis por prepari loĝejojn. La kastelo Grumitz estis elektita por gastigi du kolonelojn kaj ses ofi-
-
-cirojn de la prusa armeo. La soldataro loĝos en la vilaĝo, du
+La dirita taĉmento alvenis por prepari loĝejojn. La kastelo Grumitz estis elektita por gastigi du kolonelojn kaj ses oficirojn de la prusa armeo. La soldataro loĝos en la vilaĝo, du
 
 soldatoj gardostaros en la kastela korto.
 
@@ -15077,17 +14109,13 @@ el Vieno, aŭdinte ke ĉeestas fremdaj oficiroj, estis elpakinta
 
 sian plej belan robon kaj sin estis ornaminta per freŝaj rozoj.
 
-ŝi evidente intencis konfuzi la kapon al unu aŭ alia reprezentanto de la malamika armeo. Nu, mi ne malhelpos ŝian kon-
-
-keron de ĉiuj prusaj batalionoj — se ŝi nur evitos Friedrichon
+ŝi evidente intencis konfuzi la kapon al unu aŭ alia reprezentanto de la malamika armeo. Nu, mi ne malhelpos ŝian konkeron de ĉiuj prusaj batalionoj — se ŝi nur evitos Friedrichon
 
 … Lili, la feliĉa fianĉino, surhavis hele bluan robon; Roza —
 
 verŝajne ankaŭ kontenta, ke ŝi povas sin ree montri al junaj
 
-kavaliroj — estis vestita per rozkolora muslino, nur mi, opiniante, ke milita tempo — eĉ se oni ne priploras iun mortin-
-
-ton — estas ĉiam funebra tempo, estis surmetinta nigran tualeton.
+kavaliroj — estis vestita per rozkolora muslino, nur mi, opiniante, ke milita tempo — eĉ se oni ne priploras iun mortinton — estas ĉiam funebra tempo, estis surmetinta nigran tualeton.
 
 Mi ankoraŭ memoras la strangan impreson, kiun mi havis,
 
@@ -15099,9 +14127,7 @@ virinoj, la belaj uniformoj: kia kontrasto kun la antaŭ ne longe
 
 viditaj scenoj de mizero, malpureco kaj teruro! Kaj estas ja la
 
-briluloj, gajuloj, nobeloj mem, kiuj memvole okazigas la militan mizeron, kiuj volas fari nenion por ĝin forigi, kiuj kon-
-
-traŭe ĝin laŭdegas kaj per oraj galonoj kaj steloj montras,
+briluloj, gajuloj, nobeloj mem, kiuj memvole okazigas la militan mizeron, kiuj volas fari nenion por ĝin forigi, kiuj kontraŭe ĝin laŭdegas kaj per oraj galonoj kaj steloj montras,
 
 kiom ili fieriĝas pri tio, ke ili estas la akcelantoj kaj helpantoj
 
@@ -15116,9 +14142,7 @@ Tiaj do estis niaj malamikoj: Perfektaj ”gentlemen” kun la
 
 plej gentilaj laŭsocietaj manieroj. Nu vere, oni ja bone scias,
 
-ke kiam hodiaŭ oni militas kontraŭ najbara nacio, oni ne batalas kontraŭ hunoj aŭ vandaloj; sed tamen estus pli laŭna-
-
-ture prezenti al si la malamikon kiel sovaĝulon, kaj oni nur
+ke kiam hodiaŭ oni militas kontraŭ najbara nacio, oni ne batalas kontraŭ hunoj aŭ vandaloj; sed tamen estus pli laŭnature prezenti al si la malamikon kiel sovaĝulon, kaj oni nur
 
 malfacile konsentas, ke li estas ano de egalranga kulturo.
 
@@ -15134,9 +14158,7 @@ Grumitza pastro. Kiamaniere do la aŭskultantaro devis imagi la furiozajn malami
 
 estis plenuminta la peton de la aliaj, subpreminte n i a n furiozon — la furioza mortiĝema malamiko, kiu estis venkita
 
-per la forto de la dia defendo (ni prefere nomis ĝin nadlopafilo), estis n i . — Ho sankta absurdajo! … Tiaj estis prok-
-
-simume miaj pensoj, kiam ni sidiĝis ĉe la tablo riĉe ornamita
+per la forto de la dia defendo (ni prefere nomis ĝin nadlopafilo), estis n i . — Ho sankta absurdajo! … Tiaj estis proksimume miaj pensoj, kiam ni sidiĝis ĉe la tablo riĉe ornamita
 
 per floroj kaj fruktopladoj. Ankaŭ la arĝentaĵojn oni laŭ ordono de la dommastro estis elpreninta el la kaŝejo. Mi sidis
 
@@ -15150,9 +14172,7 @@ tio, mi neniel estus ĵaluza, li ja estis mia Friedrich, plej mia …
 
 Oni tre multe kaj gaje interparolis. Post la spertitaj lacigoj
 
-kaj senigoj, la prusoj evidente sin sentis tre kontentaj denove festi ĉe bone provizita tablo kaj en bona societo; kaj la kon-
-
-scio, ke la finita militiro estis venka, certe kunhelpis vigligi
+kaj senigoj, la prusoj evidente sin sentis tre kontentaj denove festi ĉe bone provizita tablo kaj en bona societo; kaj la konscio, ke la finita militiro estis venka, certe kunhelpis vigligi
 
 ilian bonhumoron. Sed ankaŭ ni, la venkitoj, vidigis nenian
 
@@ -15165,9 +14185,7 @@ perfekta ĝentileco. La plej malgaja el ni estis Otto. Pro lia malamo al la prus
 
 lando, estis al li videble tre malagrable, nun esti devigata ĝentile prezenti al la sama malamiko pipron kaj salon, anstataŭ
 
-lin trapiki per bajoneto. La temon pri milito oni zorgeme evitis en la interparolo. Ni kondutis kontraŭ la fremduloj, kva-
-
-zaŭ ili estus ekskursantoj okaze vizitantaj nian regionon, kaj
+lin trapiki per bajoneto. La temon pri milito oni zorgeme evitis en la interparolo. Ni kondutis kontraŭ la fremduloj, kvazaŭ ili estus ekskursantoj okaze vizitantaj nian regionon, kaj
 
 ili mem ankoraŭ pli timeme evitis aludi la fakton, ke ili loĝis
 
@@ -15189,9 +14207,7 @@ trankvila — kiel mi ankaŭ estis en la fundo de mia koro. Estus
 
 pli prudente kaj laŭcele, se mia atakema leŭtenanto estus celinta siajn mortigajn okulpafojn al la bela Lori. Konrad kaj Lili
 
-kiel gefianĉoj (tiajn homojn oni ja devus meti malantaŭ kradojn) tute malkaŝe interŝanĝis amrigardojn kaj flustris, kaj se-
-
-krete tintigis siajn glasojn kune, kaj faris aliajn similajn salonamajn manovrojn. Kaj kiel ŝajnis al mi, tria f l i r t a ĵ o oka-
+kiel gefianĉoj (tiajn homojn oni ja devus meti malantaŭ kradojn) tute malkaŝe interŝanĝis amrigardojn kaj flustris, kaj sekrete tintigis siajn glasojn kune, kaj faris aliajn similajn salonamajn manovrojn. Kaj kiel ŝajnis al mi, tria f l i r t a ĵ o oka-
 
 zis. Nome la germana princido — Heinrich la tioma — tre
 
@@ -15227,9 +14243,7 @@ vidante min en mia malluma angulo, ili min preterpasis. Jen
 
 ili haltis, apogitaj sur la balustrado, proksime, tre proksime
 
-unu de la alia. Mi eĉ supozas, ke la juna pruso — la malamiko — tenis la manon de mia fratino en sia. Ili interparolis mal-
-
-laŭte; tamen kelkaj vortoj el la princida parolado alvenis al
+unu de la alia. Mi eĉ supozas, ke la juna pruso — la malamiko — tenis la manon de mia fratino en sia. Ili interparolis mallaŭte; tamen kelkaj vortoj el la princida parolado alvenis al
 
 mi: ”ĉarma knabino … subita, venkcerta pasio … sopiro al
 
@@ -15239,9 +14253,7 @@ mi do inspiras al vi abomenon?” Rozo nee skuis la kapon.
 
 Tiam li almetis ŝian manon al siaj lipoj kaj provis ĉirkaŭpreni ŝian talion. ŝi, bone edukita, rapide sin liberigis.
 
-Ha, mi preskaŭ preferis, ke la milda lumo estus montrinta amkison … Post tiom da scenoj de malamo kaj akra mize-
-
-ro, kiujn mi antaŭ ne longe devis rigardi, sceno de amo kaj
+Ha, mi preskaŭ preferis, ke la milda lumo estus montrinta amkison … Post tiom da scenoj de malamo kaj akra mizero, kiujn mi antaŭ ne longe devis rigardi, sceno de amo kaj
 
 ĝuo estus estinta por mi kvazaŭ kompenso.
 
@@ -15258,9 +14270,7 @@ al mi.
 
 Bonvolu esti al mi favora. Mia agadmaniero sendube ŝajnas
 
-al vi ambaŭ iomete trorapida, eĉ maltima. Alitempe mi certe estus aginta pli pripense kaj pli modeste — sed dum la las-
-
-taj semajnoj mi kutimis antaŭenrajdi rapide kaj kuraĝege —
+al vi ambaŭ iomete trorapida, eĉ maltima. Alitempe mi certe estus aginta pli pripense kaj pli modeste — sed dum la lastaj semajnoj mi kutimis antaŭenrajdi rapide kaj kuraĝege —
 
 ne estis permesitaj ŝanceliĝo kaj timo — kaj tion, kion mi faris en la milito, mi nun instinkte denove praktikis, en afero de
 
@@ -15342,9 +14352,7 @@ suferantoj, dum momentoj tute foriĝis. — El la ekstera mondo alvenis ankoraŭ
 
 en la milito estis perdintaj sian havaĵon kaj amatajn parencojn; informoj pri minacantaj bankrotoj, pri komenciĝantaj
 
-epidemioj. La ˛olero, oni diris, montriĝas inter la prusa soldataro — eĉ en nia vilaĝo oni konstatis unu okazon, sed du-
-
-ban.
+epidemioj. La ˛olero, oni diris, montriĝas inter la prusa soldataro — eĉ en nia vilaĝo oni konstatis unu okazon, sed duban.
 
 
 ”Estas eble disenterio — ĝi montriĝas ĉiujare en somero,”
@@ -15418,9 +14426,7 @@ demando devas esti klare disigata de la persona. Mia filo —
 
 Dio permesu, ke mi tion ĝisvivu — estonte militiros kontraŭ
 
-Prusujo; mi mem, se mi ne estus tro maljuna, kaj se mia imperiestro min vokus, tuj prenus sur mmandon por mi-
-
-liti kontraŭ Wilhelm I, kaj precipe kontraŭ via aroganta Bismarck. Tio ne malhelpas, ke mi admiras la militistajn virtojn
+Prusujo; mi mem, se mi ne estus tro maljuna, kaj se mia imperiestro min vokus, tuj prenus sur mmandon por militi kontraŭ Wilhelm I, kaj precipe kontraŭ via aroganta Bismarck. Tio ne malhelpas, ke mi admiras la militistajn virtojn
 
 de la prusa armeo kaj la militarton de ties kondukantoj, kaj
 
@@ -15472,9 +14478,7 @@ certe ne opinias prudenta?”
 ”Kion vi diras? Mi ne komprenas eĉ unu vorton …” La laŭkutima surdeco denove okazis ĝustatempe.
 
 
-Post kelkaj tagoj ĉio retrankviliĝis en Grumitz. Niaj enloĝigitoj devis foriri kaj ankaŭ Konrad devis realiĝi al sia regimen-
-
-to. Lori Griesbach kaj la ministro estis forvojaĝintaj jam pli
+Post kelkaj tagoj ĉio retrankviliĝis en Grumitz. Niaj enloĝigitoj devis foriri kaj ankaŭ Konrad devis realiĝi al sia regimento. Lori Griesbach kaj la ministro estis forvojaĝintaj jam pli
 
 frue. Oni decidis, ke la geedziĝa soleno de miaj du fratinoj
 
@@ -15505,9 +14509,7 @@ Sendube — la milito estis finita. T. e. oni estis deklarinta, ke
 
 paco estas kontraktita. Unu vorto sufiĉas por senkatenigi teruraĵojn, kaj sekve oni opinias, ke ankaŭ unu vorto sufiĉas por
 
-tuj forigi ilin — tamen neniu aŭtoritata parolo havas tian efikon. La malamikaĵoj ĉesas, sed la malamikeco daŭras. La se-
-
-mo por venontaj militoj estas disĵetita kaj la frukto de la ĵus
+tuj forigi ilin — tamen neniu aŭtoritata parolo havas tian efikon. La malamikaĵoj ĉesas, sed la malamikeco daŭras. La semo por venontaj militoj estas disĵetita kaj la frukto de la ĵus
 
 finita milito plue disvolviĝas: Mizero, sovaĝiĝo, epidemioj.
 
@@ -15554,9 +14556,7 @@ tieldirita disenterio, kiu regis inter la soldatoj tie ĉi enloĝigitaj,
 
 kaj pro kiu jam dudek pereis — ĝi estis ˛olero. En la vilaĝo
 
-regas timego, ĉar la kuracisto alveninte tien ĉi el la urbo, malkaŝe diris, ke la terura malsano nun sendube kaptis la ĉi tie-
-
-an loĝantaron.
+regas timego, ĉar la kuracisto alveninte tien ĉi el la urbo, malkaŝe diris, ke la terura malsano nun sendube kaptis la ĉi tiean loĝantaron.
 
 ”Kio okazas?” mi demandis aŭskultante — ”oni aŭdas sonoradon.”
 
@@ -15611,9 +14611,7 @@ matenmanĝa epizodo estis la lasta, kiun mi enskribis en la
 
 ruĝajn kajerojn. Nur memore mi povas raporti la okazintaĵojn
 
-de la sekvantaj tagoj. Timo kaj maltrankvilo nin ĉiujn ekscitis. Kiu ne tremus en tempo de epidemio, vivante kun estu-
-
-loj amataj? Super la kapo de ĉiu ja flugpendas la glavo de Damoklo — kaj la ŝanco, ke oni mem mortos tiel terure kaj senu-
+de la sekvantaj tagoj. Timo kaj maltrankvilo nin ĉiujn ekscitis. Kiu ne tremus en tempo de epidemio, vivante kun estuloj amataj? Super la kapo de ĉiu ja flugpendas la glavo de Damoklo — kaj la ŝanco, ke oni mem mortos tiel terure kaj senu-
 
 tile — kiun tiu penso ne terurigus? La kuraĝo maksimume
 
@@ -15678,9 +14676,7 @@ Kion fari nun? ĉu oni povas lasi morti la malfeliĉan knabinon tute sola, sen i
 
 certe mortus — kaj ne nur li mem — li plie kaŭzus la morton
 
-de aliaj. — Ho ve, domo en kiun epidemio eniris, estas kiel domo ĉirkaŭita de rabistoj aŭ domo flamanta — ĉie, en ĉiuj an-
-
-guloj kaj ekstremaĵoj — ĉe ĉiu paŝo minace ridaĉas la morto —
+de aliaj. — Ho ve, domo en kiun epidemio eniris, estas kiel domo ĉirkaŭita de rabistoj aŭ domo flamanta — ĉie, en ĉiuj anguloj kaj ekstremaĵoj — ĉe ĉiu paŝo minace ridaĉas la morto —
 
 ”Tuj venigu la kuraciston,” ordonis mia patro. ”Kaj vi, infanoj, rapidigu vian forveturon” …
 
@@ -15705,9 +14701,7 @@ Estis terure, vidi kiel suferis la kompatinda fratino. Kaj neniu kuracisto apude
 
 funkciis kiel tio. Li ordonis la necesaĵojn: varmajn kataplasmojn, sinapismojn sur la stomako kaj ĉe la kruroj — pecetojn
 
-da glacio — ĉampanon. Nenio utilis. La kuraciloj, kiuj ordinare sufiĉas por malgravaj atakoj ne povis ŝin savi. Tamen ili ha-
-
-vigis al la malsanulino kaj al la ĉeestantoj la konsolon, ke oni
+da glacio — ĉampanon. Nenio utilis. La kuraciloj, kiuj ordinare sufiĉas por malgravaj atakoj ne povis ŝin savi. Tamen ili havigis al la malsanulino kaj al la ĉeestantoj la konsolon, ke oni
 
 faris sian eblon. Kiam la atakoj ĉesis, komenciĝis la spasmoj
 
@@ -15849,32 +14843,24 @@ Tia rezignacio nin ĉiujn kaptis; ni forlasis la forkurajn projektojn; ĉiu alir
 
 Bresser ne plu provis malpermesi al ni tiun agadon — la sole
 
-humanan. Lia proksimeco, lia energia, senripoza agemo donis al ni la solan senton de ŝirmiteco; almenaŭ nia subakvi-
-
-ĝanta ŝipo ne estis sen estro.
+humanan. Lia proksimeco, lia energia, senripoza agemo donis al ni la solan senton de ŝirmiteco; almenaŭ nia subakviĝanta ŝipo ne estis sen estro.
 
 Ha, tiu ˛olera semajno en Grumitz! … Pli ol dudek jaroj
 
 pasis de tiu tempo, sed mi ankoraŭ frostotremegas, kiam mi
 
-rememoras ĝin. Estis nur larmoj, ĝemoj, korŝirantaj mortoscenoj — karbola odoro, ostokrakado de la konvulsie tordi-
-
-ĝantoj, naŭzaj simptomoj, konstanta sonorado de la promorta sonorilo, entombigoj — ne, enŝoveloj — ĉar en tiuj okazoj
+rememoras ĝin. Estis nur larmoj, ĝemoj, korŝirantaj mortoscenoj — karbola odoro, ostokrakado de la konvulsie tordiĝantoj, naŭzaj simptomoj, konstanta sonorado de la promorta sonorilo, entombigoj — ne, enŝoveloj — ĉar en tiuj okazoj
 
 ne fariĝas ia funebra ceremonio; — malatento pri ĉia vivordo:
 
 neniuj manĝoj — la kuiristino estis mortinta — neniu enlitiĝo
 
-por nokta dormo — de tempo al tempo peco da manĝaĵo starante englutata, kaj frumatene malprofunda dormeto. Ekste-
-
-re, kvazaŭ ironio de la indiferenta naturo, estis la plej bela somera vetero, gaja kanto de merlo, multkolora florado de la
+por nokta dormo — de tempo al tempo peco da manĝaĵo starante englutata, kaj frumatene malprofunda dormeto. Ekstere, kvazaŭ ironio de la indiferenta naturo, estis la plej bela somera vetero, gaja kanto de merlo, multkolora florado de la
 
 
 floraj bedoj … En la vilaĝo seninterrompa mortado — la restintaj prusoj ĉiuj mortis. ”Hodiaŭ mi renkontis la tombiston,”
 
-rakontis Franz, la ĉambristo, revenanta kun malplena veturilo el la tombejo. ”ĉu vi denove forkondukis kelkajn mortin-
-
-tojn?” mi demandis. ”Jes, denove ses aŭ sep … ĉiutage duonan dekduon, kelkfoje pli multe … Okazas ankaŭ, ke iu aŭ
+rakontis Franz, la ĉambristo, revenanta kun malplena veturilo el la tombejo. ”ĉu vi denove forkondukis kelkajn mortintojn?” mi demandis. ”Jes, denove ses aŭ sep … ĉiutage duonan dekduon, kelkfoje pli multe … Okazas ankaŭ, ke iu aŭ
 
 alia ankoraŭ iomete movetiĝas en la veturilo — sed ne gravas
 
@@ -15886,17 +14872,13 @@ poŝto alportis nur malĝojaĵojn, de ĉie sciigojn pri la furiozaĵoj
 
 de la epidemio kaj amleterojn de princido Heinrich, kiu nenion suspektis. Al Konrad mi estis skribinta linion, por lin
 
-prepari por la terura okazintaĵo: ”Lili tre malsana”. Li ne povis tuj veni — la servo lin detenis. Nur la kvaran tagon la mal-
-
-feliĉulo rapide alkuris. ”ĉu Lili?” li ekkriis — ”ĉu estas vere?”
+prepari por la terura okazintaĵo: ”Lili tre malsana”. Li ne povis tuj veni — la servo lin detenis. Nur la kvaran tagon la malfeliĉulo rapide alkuris. ”ĉu Lili?” li ekkriis — ”ĉu estas vere?”
 
 Survoje li estis aŭdinta pri la malfeliĉo.
 
 Ni jesis.
 
-Li restis nenature silenta kaj senlarma. Li nur mallaŭte diris, kvazaŭ parolante al si mem: ”Mi amis ŝin dum multaj ja-
-
-roj”. Poste laŭte: ”Kie ŝi kuŝas? — ĉu en la tombejo?; … Mi
+Li restis nenature silenta kaj senlarma. Li nur mallaŭte diris, kvazaŭ parolante al si mem: ”Mi amis ŝin dum multaj jaroj”. Poste laŭte: ”Kie ŝi kuŝas? — ĉu en la tombejo?; … Mi
 
 volas viziti ŝin … adiaŭi … ŝi min atendas …” ”ĉu mi iru kun
 
@@ -15910,10 +14892,7 @@ la 4-a husara regimento, dudeksepjara.
 
 En alia tempo ĉi tiu tragedia okazintaĵo estus kaŭzinta pli
 
-grandan emocion, sed nun: multajn junajn oficirojn la milito estis forpreninta senpere — tiun ĉi nur pere. Kaj en la mo-
-
-
-mento, kiam ni eksciis pri la fakto, okazis en mia rondo nova
+grandan emocion, sed nun: multajn junajn oficirojn la milito estis forpreninta senpere — tiun ĉi nur pere. Kaj en la momento, kiam ni eksciis pri la fakto, okazis en mia rondo nova
 
 malfeliĉo postulanta nian tutan korpreman atenton: Otto —
 
@@ -15935,15 +14914,11 @@ maljunulo laŭtigis dum horoj kaj horoj … Lia filo, lia filo, lia
 
 Otto, lia ĉio!
 
-Sekvis subite rigida, muta apatio. Li ne povis ĉeesti la entombigon de sia plejamato. Li senmove kuŝis sur sofo kaj ŝaj-
-
-ne senkonscie. Bresser ordonis, ke li estu senvestigita kaj metita en liton.
+Sekvis subite rigida, muta apatio. Li ne povis ĉeesti la entombigon de sia plejamato. Li senmove kuŝis sur sofo kaj ŝajne senkonscie. Bresser ordonis, ke li estu senvestigita kaj metita en liton.
 
 Post unu horo li ŝajnis reviviĝi. Onklino Maria, Friedrich
 
-kaj mi estis apud li. Li momenton ĉirkaŭrigardis kun demanda rigardo, poste li rektiĝis kaj provis paroli. Tamen li ne suk-
-
-cesis diri eĉ unu vorton kaj kun dolore terurigita vizaĝo li
+kaj mi estis apud li. Li momenton ĉirkaŭrigardis kun demanda rigardo, poste li rektiĝis kaj provis paroli. Tamen li ne sukcesis diri eĉ unu vorton kaj kun dolore terurigita vizaĝo li
 
 penis spiri. Tiam li skuiĝis, kvazaŭ li estus kaptita de tiuj teruraj konvulsioj, kiuj estas la lastaj simptomoj de la ˛olero, kaj
 
@@ -15989,9 +14964,7 @@ Tio, dirata tiel seke, aŭdiĝas kiel rimarkinda statistika noto,
 
 se legata en rakonta libro — kiel trograndigita fantaziaĵo de
 
-la verkisto. Sed ĝi estas nek tiel seka kiel la unua, nek tiel terure romantika kiel la dua; ĝi estas malvarma, palpebla, mal-
-
-ĝojplena realaĵo.
+la verkisto. Sed ĝi estas nek tiel seka kiel la unua, nek tiel terure romantika kiel la dua; ĝi estas malvarma, palpebla, malĝojplena realaĵo.
 
 En nia regiono ne nur en Grumitz la ˛olero tiel kruele furiozis. La leganto de jarlibroj de la najbaraj lokoj kaj kasteloj
 
@@ -16014,9 +14987,7 @@ Mi tiam estis kaptita de tia funebra kaj morta rezignacio,
 
 ke mi ĉiuhore atendis, ke la morto forprenos min kaj miajn
 
-ceterajn amatojn. Miajn Friedrichon kaj Rudolfon mi jam anticipe priploris. Tamen en mia malfeliĉo mi havis ankaŭ dol-
-
-ĉajn horojn. Estis tiam, kiam klinita sur la brusto de mia edzo,
+ceterajn amatojn. Miajn Friedrichon kaj Rudolfon mi jam anticipe priploris. Tamen en mia malfeliĉo mi havis ankaŭ dolĉajn horojn. Estis tiam, kiam klinita sur la brusto de mia edzo,
 
 ame ĉirkaŭprenita de li, mi povis pensi pri mia doloro. Kiel
 
@@ -16041,9 +15012,7 @@ plej multaj animoj, ili estonte venkos kaj regos la tutan homan familion: la est
 
 Ni pasigis la reston de la somero en la najbaraĵo de enevo.
 
-D-ro Bresser estis sukcesinta konvinki min pri la neceso forkuri el la infektita regiono. Unue mi rifuzis tiel baldaŭ forla-
-
-si la tombojn de miaj amatoj, estante, kiel mi jam diris, tiel
+D-ro Bresser estis sukcesinta konvinki min pri la neceso forkuri el la infektita regiono. Unue mi rifuzis tiel baldaŭ forlasi la tombojn de miaj amatoj, estante, kiel mi jam diris, tiel
 
 plena de mortrezignacio, ke mi fariĝis tute apatia kaj konsideris senutila ĉiun provon forkuri; — sed fine Bresser tamen
 
@@ -16080,15 +15049,11 @@ sekvoj?”
 
 vi intencas diri. La senkora egoismo, kiu ĝojas pri gajno deveninta el alies malfeliĉo — tiun movon, kiun la unuopulo, se
 
-vere li estas sufiĉe malnobla por ĝin havi, tamen penas malmontri — pri ĝi nacioj kaj dinastioj fiere kaj malkaŝe konfe-
-
-sas: Miloj pereis en nedirebla suferado — sed ni gajnis teritorion kaj potencon: ni danku la ĉielon pro la feliĉa milito.”
+vere li estas sufiĉe malnobla por ĝin havi, tamen penas malmontri — pri ĝi nacioj kaj dinastioj fiere kaj malkaŝe konfesas: Miloj pereis en nedirebla suferado — sed ni gajnis teritorion kaj potencon: ni danku la ĉielon pro la feliĉa milito.”
 
 Ni vivis trankvile kaj izolite en malgranda kampara domo
 
-sur la lagbordo. Mi estis tiel premegita de la travivitaj okazintaĵoj, ke mi nepre volis eviti societon de ĉiu fremdulo. Fried-
-
-rich respektis mian funebron kaj tute ne provis proponi la
+sur la lagbordo. Mi estis tiel premegita de la travivitaj okazintaĵoj, ke mi nepre volis eviti societon de ĉiu fremdulo. Friedrich respektis mian funebron kaj tute ne provis proponi la
 
 vulgaran rimedon ”distro”. Mi ŝuldis al la grumitzaj tomboj —
 
@@ -16147,10 +15112,7 @@ mian ĉeeston. Post la plenumo de ĉi tiuj aferoj ni intencis resti
 
 kelkan tempon en Parizo. Friedrich havis la deziron laŭpove
 
-helpi la agadon de la paca ligo, kaj opiniis, ke la venonta tutmonda ekspozicio havigos la plej bonan okazon por organi-
-
-
-zi kongreson de la pacamantoj; li ankaŭ konsideris Parizon la
+helpi la agadon de la paca ligo, kaj opiniis, ke la venonta tutmonda ekspozicio havigos la plej bonan okazon por organizi kongreson de la pacamantoj; li ankaŭ konsideris Parizon la
 
 plej taŭga loko por efektivigi internacian entreprenon.
 
@@ -16196,10 +15158,7 @@ De Vieno mi pilgrimis al Grumitz — kies mastrino mi nun
 
 estis. Sed mi ne eniris la kastelon. Mi nur metis kvar girlandojn sur la tombojn kaj reveturis.
 
-Kiam miaj plej gravaj aferoj estis ordigitaj, Friedrich proponis malgrandan vojaĝon al Berlino, por viziti la kompatin-
-
-
-dan onklinon Kornelia. Mi konsentis. Por la daŭro de nia foresto mi konfidis mian fileton al la prizorgo de onklino Maria.
+Kiam miaj plej gravaj aferoj estis ordigitaj, Friedrich proponis malgrandan vojaĝon al Berlino, por viziti la kompatindan onklinon Kornelia. Mi konsentis. Por la daŭro de nia foresto mi konfidis mian fileton al la prizorgo de onklino Maria.
 
 ŝi estis nedireble premigita sekve de la okazintaĵoj dum la
 
@@ -16209,9 +15168,7 @@ distraĵo kaj kuraĝigo por ŝi, havi la infanon apud si dum kelka
 
 tempo.
 
-La 1-an de novembro ni forlasis Vienon. En Prago ni interrompis nian vojaĝon por pasigi la nokton. La sekvantan ta-
-
-gon, anstataŭ daŭrigi la vojaĝon al Berlino, ni denove pilgrimis.
+La 1-an de novembro ni forlasis Vienon. En Prago ni interrompis nian vojaĝon por pasigi la nokton. La sekvantan tagon, anstataŭ daŭrigi la vojaĝon al Berlino, ni denove pilgrimis.
 
 ”Festo de la mortintoj!” mi diris, kiam mia rigardo falis sur
 
@@ -16219,9 +15176,7 @@ gazetfolion, alportitan en nian hotelan ĉambron kune kun la
 
 matenmanĝo.
 
-”Festo de la mortintoj” — ripetis Friedrich. ”Kiom da mortintoj kuŝas tie sur la proksimaj batalkampoj, al kiuj ne uti-
-
-las ĉi tiu festotago — ĉar ili ne havas tombojn … Kiu ilin vizitos?”
+”Festo de la mortintoj” — ripetis Friedrich. ”Kiom da mortintoj kuŝas tie sur la proksimaj batalkampoj, al kiuj ne utilas ĉi tiu festotago — ĉar ili ne havas tombojn … Kiu ilin vizitos?”
 
 Mi momenton silente lin rigardis. Poste duonvoĉe:
 
@@ -16264,17 +15219,13 @@ Bedaŭrinde, jes, la ruinoj tentas la gloramantojn, tiel longe
 
 kiel la historio —t. e. tiuj, kiuj ĝin verkas — konstruas monumentojn al la herooj el militaj ruinoj kaj prezentas laŭrojn al
 
-la titanoj de la popolmortigo. Rezigni la laŭran kronon, rezigni la famon estus nobla ago, opinias la poeto. Oni unue sen-
-
-igu de ĝia nimbo la objekton, kiun rezigni ŝajnas tiel dezirinde, kaj neniu ambiciulo deziros ĝin posedi.
+la titanoj de la popolmortigo. Rezigni la laŭran kronon, rezigni la famon estus nobla ago, opinias la poeto. Oni unue senigu de ĝia nimbo la objekton, kiun rezigni ŝajnas tiel dezirinde, kaj neniu ambiciulo deziros ĝin posedi.
 
 Jam noktigis, kiam ni alvenis en Chlum, kaj de tie, brakon
 
 en brako, ni silente alpaŝis al la proksima batalkampo. Falis
 
-nebulo, miksita kun tre malgrandaj neĝeroj, kaj la nudaj arbobranĉoj kurbiĝis sub la blovo de malvarma novembra ven-
-
-to. Multege da tomboj kaj ankaŭ komunaj tomboj ĉirkaŭe.
+nebulo, miksita kun tre malgrandaj neĝeroj, kaj la nudaj arbobranĉoj kurbiĝis sub la blovo de malvarma novembra vento. Multege da tomboj kaj ankaŭ komunaj tomboj ĉirkaŭe.
 
 Sed ĉu F r i e d h o f ?* Ne. La tie kuŝantoj ne estis pilgriman-
 
@@ -16303,9 +15254,7 @@ ol la alia!” rakontis maljunulo tute kurbiĝinta. Kaj kelkaj aliaj
 
 el la kunvojaĝantoj aldonis siajn plendojn: pro la frato, la
 
-edzo, la patro. — Sed nenio min tiel forte impresis kiel la senlarma, surda ”tri filojn, tri filojn!” de la kompatinda maljunu-
-
-lo.
+edzo, la patro. — Sed nenio min tiel forte impresis kiel la senlarma, surda ”tri filojn, tri filojn!” de la kompatinda maljunulo.
 
 Sur la kampo mem vidiĝis ĉiuflanke, sur ĉiuj vojoj nigraj
 
@@ -16360,9 +15309,7 @@ Nun ni alvenis al la loko, kie la plimulto el la militistoj —
 
 amikoj kaj malamikoj — estis kune enterigitaj. La loko estis
 
-ĉirkaŭita de barilo kiel tombejo. Tien iris la plimulto el la funebrantoj, ĉar estis plej kredeble, ke tie kuŝas la de ili priplo-
-
-ratoj. ĉe tiu barilo genufleksis la forlasitoj, tie ili pendigis siajn girlandojn kaj lanternojn.
+ĉirkaŭita de barilo kiel tombejo. Tien iris la plimulto el la funebrantoj, ĉar estis plej kredeble, ke tie kuŝas la de ili priploratoj. ĉe tiu barilo genufleksis la forlasitoj, tie ili pendigis siajn girlandojn kaj lanternojn.
 
 Granda, gracia viro, de nobla, juna staturo, kovrita per generala mantelo alpaŝis al la teraltaĵeto. La aliaj respektplene
 
@@ -16370,10 +15317,7 @@ flankeniris, kaj mi aŭdis murmuri kelkajn voĉojn:
 
 ”La impenestro …”
 
-Jes, estis li, Franz Joseph. Estis la landestro, la plej alta militestro, kiu ĉe la festo de la mortintoj estis alveninta por ple-
-
-
-numi silentan preĝon por siaj mortintaj soldatoj. Ankaŭ li
+Jes, estis li, Franz Joseph. Estis la landestro, la plej alta militestro, kiu ĉe la festo de la mortintoj estis alveninta por plenumi silentan preĝon por siaj mortintaj soldatoj. Ankaŭ li
 
 staris tie kun malkovrita, klinita kapo kaj kun dolora respekto
 
@@ -16409,9 +15353,7 @@ estus preta morti por la bono de mia popolo … Ho, kial mi ne
 
 sekvis la deziron de mia koro, rifuzante diri ”jes,” kiam ili ĉiuj
 
-ĉirkaŭe kriis: ”Militon, militon!” … Tamen ĉu mi povis kontraŭstari? Dio estas mia atestanto, mi ne povis … Kio min de-
-
-vigis — mi mem tion ne plu precize scias — tion mi nur scias — estis nekontraŭstarebla premo de la ekstero — de vi
+ĉirkaŭe kriis: ”Militon, militon!” … Tamen ĉu mi povis kontraŭstari? Dio estas mia atestanto, mi ne povis … Kio min devigis — mi mem tion ne plu precize scias — tion mi nur scias — estis nekontraŭstarebla premo de la ekstero — de vi
 
 mem, vi mortintaj soldatoj … Ho, kiel malĝoje, malĝoje — kiel
 
@@ -16437,9 +15379,7 @@ Kvina Libro
 
 Paca tempo
 
-Kiam ni venis al Berlino, la loĝantaro estis laŭte ĝojeganta. ĉiu butikisto kaj ĉiu vagulo vidigis iom da venka sen-
-
-to. ”N i venkis la aliajn!” tio ŝajnas esti sento tre entuziasmiga kaj populara. Tamen en la familioj, kiujn ni vizitis, ni tro-
+Kiam ni venis al Berlino, la loĝantaro estis laŭte ĝojeganta. ĉiu butikisto kaj ĉiu vagulo vidigis iom da venka sento. ”N i venkis la aliajn!” tio ŝajnas esti sento tre entuziasmiga kaj populara. Tamen en la familioj, kiujn ni vizitis, ni tro-
 
 vis multe da malĝojegaj homoj, ĉar ili perdis neforgeseblan
 
@@ -16455,9 +15395,7 @@ Nia vizito estis anoncita. Kun korbato mi eniris la domon
 
 de sinjorino von Tessow. Jam en la antaŭĉambro vidiĝis la
 
-funebro reganta en la domo. La servisto, kiu nin enirigis, havis nigran livreon; en la granda salono, kies seĝoj estis kov-
-
-ritaj per tegiloj, ne estis fajro, kaj la speguloj kaj pentraĵoj ĉe
+funebro reganta en la domo. La servisto, kiu nin enirigis, havis nigran livreon; en la granda salono, kies seĝoj estis kovritaj per tegiloj, ne estis fajro, kaj la speguloj kaj pentraĵoj ĉe
 
 la muroj estis ĉiuj tegitaj per krepo. De tie oni malfermis al ni
 
@@ -16467,9 +15405,7 @@ atendis. Tiu vasta ejo, dividita per kurteno — malantaŭ kiu
 
 staris la lito — estis nun la konstanta restadejo de onklino. ŝi
 
-ne plu eliris el la domo, escepte por ĉiudimanĉe iri en la katedralon — kaj nur malofte el la ĉambro, nur unu horon ĉiu-
-
-tage, kiun ŝi pasigis en la estinta privata ĉambro de Gottfried.
+ne plu eliris el la domo, escepte por ĉiudimanĉe iri en la katedralon — kaj nur malofte el la ĉambro, nur unu horon ĉiutage, kiun ŝi pasigis en la estinta privata ĉambro de Gottfried.
 
 
 En tiu ĉambro ĉio estis en la sama loko, en kiu li ĝin estis lasinta en la tago de sia foriro. Dum nia vizito ŝi nndukis
@@ -16529,9 +15465,7 @@ subteni min en mia ĉagreno —”
 
 povis pluon diri.
 
-”Tiam via filo estis ankoraŭ en ĉi tiu peka mondo, elmetita al ĉiuj tentoj kaj danĝeroj; sed nun li estas enirinta la do-
-
-mon de la ĉiela patro, post la plej glora, plej feliĉa morto por
+”Tiam via filo estis ankoraŭ en ĉi tiu peka mondo, elmetita al ĉiuj tentoj kaj danĝeroj; sed nun li estas enirinta la domon de la ĉiela patro, post la plej glora, plej feliĉa morto por
 
 reĝo kaj patrujo. Vi, sinjoro kolonelo,” li sin turnis al mia
 
@@ -16566,9 +15500,7 @@ mi revenos post kelkaj tagoj … Dume altigu viajn pensojn al
 
 la ĉiokompatulo, sen kies volo ne falas eĉ unu haro de nia
 
-kapo kaj kiu igas ĉiujn aferojn utili al tiu, kiu lin amas, eĉ ĉagrenon kaj suferon, eĉ mizeron kaj morton. Mi estas via ser-
-
-vanto, adiaŭ.”
+kapo kaj kiu igas ĉiujn aferojn utili al tiu, kiu lin amas, eĉ ĉagrenon kaj suferon, eĉ mizeron kaj morton. Mi estas via servanto, adiaŭ.”
 
 Mia oklino premis lian manon:
 
@@ -16662,10 +15594,7 @@ antaŭ la domo de sinjorino von Tessow, ”kial vi la konsistorian konsilanton �
 
 devas servi al mi kiel studa materialo. Mi deziras reaŭdi kaj
 
-ĉifoje noti — per kiaj argumentoj la pastroj defendas la popolmortigon. Mi antaŭmetis vin kiel direktontinon de la disku-
-
-
-to. Pli decas al juna virino ol al kolonelo havi dubojn de la
+ĉifoje noti — per kiaj argumentoj la pastroj defendas la popolmortigon. Mi antaŭmetis vin kiel direktontinon de la diskuto. Pli decas al juna virino ol al kolonelo havi dubojn de la
 
 kristana vidpunkto pri rajtigo de la milito —”
 
@@ -16724,9 +15653,7 @@ m o r t i g u .” Sed mortigo por memdefendo ne estas atenco.
 
 Kaj milito estas nur necesa memdefendo pogrande. Ni povas
 
-kaj devas, laŭ la milda admono de nia savinto, ami la malamikojn; sed tio ne signifas, ke ni ne rajtas milite deturni evi-
-
-dentan maljustaĵon kaj perforton.”
+kaj devas, laŭ la milda admono de nia savinto, ami la malamikojn; sed tio ne signifas, ke ni ne rajtas milite deturni evidentan maljustaĵon kaj perforton.”
 
 ”El tio do rezultas, ke nur defendaj militoj estas justaj, kaj
 
@@ -16744,9 +15671,7 @@ oni havas la plej sanktan rajton, ne estas necese preterlasi la
 
 favoran momenton kaj atendi, ĝis kiam li nin estas atakinta,
 
-sed laŭ cirkonstancoj devas esti permesite al la landestro antaŭiĝi al la perforta maljustulo. Tion farante, li obeas la skri-
-
-bitan vorton: Kiu uzas la glavon, pereu per la glavo. Li kontraŭstaras la malamikon kiel servanto kaj venĝanto de Dio,
+sed laŭ cirkonstancoj devas esti permesite al la landestro antaŭiĝi al la perforta maljustulo. Tion farante, li obeas la skribitan vorton: Kiu uzas la glavon, pereu per la glavo. Li kontraŭstaras la malamikon kiel servanto kaj venĝanto de Dio,
 
 celante pereigi tiun, kiu uzis la glavon kontraŭ li —”
 
@@ -16786,9 +15711,7 @@ al la proksimulo kaj al la malamiko.”
 
 ”Ankaŭ en la nova Testamento en la parabolo Luk. 14,
 
-Jesuo parolas sen iu riproĉo pri reĝo intencanta militiri kontraŭ alia reĝo. Kaj ankaŭ la apostolo Paŭlo tre ofte uzas figu-
-
-rojn el la milita vivo. Li diras Rom. 13, 4, ke la estraro ne vane
+Jesuo parolas sen iu riproĉo pri reĝo intencanta militiri kontraŭ alia reĝo. Kaj ankaŭ la apostolo Paŭlo tre ofte uzas figurojn el la milita vivo. Li diras Rom. 13, 4, ke la estraro ne vane
 
 portas la glavon, sed, ke ĝi estas la servanto kaj venĝanto de
 
@@ -16804,9 +15727,7 @@ kiu celas altigi la propran, malfortan prudenton super la dia
 
 parolo. Kontraŭdiro estas io neperfekta, nedia; se mi montras,
 
-ke io troviĝas en la biblio, la pruvo estas farita — kiel ajn nekomprenebla ĝi estas por la homa racio — ke ĝi ne povas en-
-
-havi en si ian kontraŭdiron.”
+ke io troviĝas en la biblio, la pruvo estas farita — kiel ajn nekomprenebla ĝi estas por la homa racio — ke ĝi ne povas enhavi en si ian kontraŭdiron.”
 
 ”Se ne estus pli ĝuste pruvite per la ekzisto de la kontraŭdiro, ke la cititaj diroj tute ne povas esti el dia deveno.” Tiu
 
@@ -16836,9 +15757,7 @@ ribelanton. En la Deŭteronomio oni povas legi kiamaniere
 
 Dio per Moseo kuraĝigas sian popolon al la venko kaj eĉ donas al li siajn pastrojn kiel antaŭgvardion.
 
-La unua artifiko uziĝis kontraŭ la urbo Hai. Dum tiu hebrea milito la suno devis brili du tagojn sur la ĉiela firma-
-
-mento, por ke la venko povu esti plenumita, multaj miloj da
+La unua artifiko uziĝis kontraŭ la urbo Hai. Dum tiu hebrea milito la suno devis brili du tagojn sur la ĉiela firmamento, por ke la venko povu esti plenumita, multaj miloj da
 
 homoj mortigitaj kaj reĝoj pendigitaj.
 
@@ -16866,9 +15785,7 @@ estis rifuzintaj al li iom da manĝaĵo: pendigo kaj rado, glavo
 
 kaj fajro ne sufiĉis; ili estis draŝataj kaj disŝirataj per dornoj
 
-— kaj tio ŝajnis bona al la diaj okuloj. La reĝa profeto Davido, homo laŭ la koro de Dio, elpensis la plej kruelajn tur-
-
-mentojn por la jam venkitaj idoj de Ammon ĉe Rabboth; li
+— kaj tio ŝajnis bona al la diaj okuloj. La reĝa profeto Davido, homo laŭ la koro de Dio, elpensis la plej kruelajn turmentojn por la jam venkitaj idoj de Ammon ĉe Rabboth; li
 
 ordonis dispecigi ilin per sabroj, ilin frakasi sub la radoj de
 
@@ -16882,9 +15799,7 @@ Ammon. Plue —”
 
 kruda dungito el la sovaĝa epoko de la tridekjara milito povis citi tiajn ekzemplojn el la biblio, por montri la rajtigon de
 
-krueleco kontraŭ la malamiko. Hodiaŭ ni anoncas tute malsimilajn doktrinojn: En milito ni nur malebligu al la malami-
-
-ko, ke li nin malutilu — malebligu tion ĝis morto — sen ia
+krueleco kontraŭ la malamiko. Hodiaŭ ni anoncas tute malsimilajn doktrinojn: En milito ni nur malebligu al la malamiko, ke li nin malutilu — malebligu tion ĝis morto — sen ia
 
 malica intenco kontraŭ la vivo de unuopulo. Se tia intenco, aŭ
 
@@ -16919,9 +15834,7 @@ alprenas nur tiom da certigo, kiom taŭgas por lia opinio.”
 
 manko de respekto al la dia parolo kaj pri mia manko de sagaceco ĉe la klarigo de ĝi.”
 
-Tamen mi sukcesis rekonduki la interparoladon al nia ĝusta temo, kaj nun la konsilanto longe parolis — ĉifoje neinter-
-
-rompite — pri la rilato inter kristana kaj militista spiritoj; li
+Tamen mi sukcesis rekonduki la interparoladon al nia ĝusta temo, kaj nun la konsilanto longe parolis — ĉifoje neinterrompite — pri la rilato inter kristana kaj militista spiritoj; li
 
 memorigis la religian solenecon apartenanta al la ĵuro al la
 
@@ -16980,9 +15893,7 @@ plej malnovaj tradicioj de nia popolo.”
 
 Tiamaniere li ankoraŭ longtempe parolis, jen kun olea
 
-dolĉeco, mallevita kapo kaj molaj nuancoj pri amo, ĉielo, humileco, ”infanetoj”, savo kaj ”ĉarmegaj aferoj”; — jen per mil-
-
-itista komanda voĉo, kun fiera disciplino — akre kaj tranĉe —
+dolĉeco, mallevita kapo kaj molaj nuancoj pri amo, ĉielo, humileco, ”infanetoj”, savo kaj ”ĉarmegaj aferoj”; — jen per militista komanda voĉo, kun fiera disciplino — akre kaj tranĉe —
 
 glavo kaj defendo. La vorton ĝojo li nur uzis en kune kun la
 
@@ -17090,17 +16001,13 @@ Sed nia ”batalema Nazaretano” ne vidis kio okazis en mia
 
 spirito; li ne volis esti interrompata, kaj adiaŭante li havis la
 
-kredon, ke li mnvinkis pri du aferoj: ke multo de la kristana vidpunkto estas rajtigita — kaj ke per si mem ĝi estas bo-
-
-naĵo. Ke per tiu retorika venko li plenumis sian devon kaj faris
+kredon, ke li mnvinkis pri du aferoj: ke multo de la kristana vidpunkto estas rajtigita — kaj ke per si mem ĝi estas bonaĵo. Ke per tiu retorika venko li plenumis sian devon kaj faris
 
 gravan servon al la fremda kolonelo, estis evidente por li tre
 
 kontentige, ĉar kiam li stariĝis por foriri kaj ni esprimis nian
 
-dankon pro lia komplezema penado, li malakceptante respondis: ”Ne, m i devas danki vin, ke vi havigis al mi la oka-
-
-zon per mia malforta parolo, kies tuta efikeco estas kaŭzita
+dankon pro lia komplezema penado, li malakceptante respondis: ”Ne, m i devas danki vin, ke vi havigis al mi la okazon per mia malforta parolo, kies tuta efikeco estas kaŭzita
 
 nur per la ofte citita dia parolo, forigi dubojn, kiuj certe estis turmentigaj kaj por kristanino kaj por soldatedzino. La
 
@@ -17137,15 +16044,11 @@ de Dio, pri kiu li tamen devas scii, ke li estas same alvokata
 
 de la malamiko? Tiuj ĉi aludoj al ’nia popolo’, al ’nia sole justa
 
-afero, estanta samtempe la afero de Dio’, estis tamen nur eblaj en epoko, kiam unu popolo, apartigita de ĉiuj aliaj popo-
-
-loj, opiniis, ke ĝi estas la sola, rajtigita ekzisti kaj la sola amata
+afero, estanta samtempe la afero de Dio’, estis tamen nur eblaj en epoko, kiam unu popolo, apartigita de ĉiuj aliaj popoloj, opiniis, ke ĝi estas la sola, rajtigita ekzisti kaj la sola amata
 
 de Dio. Kaj plie, tiuj ĉi konsolaj promesoj de estonta rekompenco en la ĉielo, por des pli facile akiri la oferon de la tera
 
-vivo, ĉiuj ĉi ceremonioj — solenaĵoj, ĵuroj, kantoj — kiuj devas naski en la brusto de la militironto la tiel amatan mort-
-
-ĝojon — mi abomenas la vorton — ĉu tio ne estas —”
+vivo, ĉiuj ĉi ceremonioj — solenaĵoj, ĵuroj, kantoj — kiuj devas naski en la brusto de la militironto la tiel amatan mortĝojon — mi abomenas la vorton — ĉu tio ne estas —”
 
 ”ĉio havas du flankojn, Marta,” interrompis Friedrich. ”ĉar
 
@@ -17166,9 +16069,7 @@ per kiuj ili fariĝis ne nur sufereblaj, sed eĉ plaĉaj. Kiom da
 
 kompatindaj mortantoj estas helpataj per tiu nenatura
 
-’mortĝojo’; kiom da piaj animoj fidis al la dia helpo, al ili certigita de la pastroj; kiom da senkulpa vanteco kaj fiera hono-
-
-ramo estis vekita kaj kontentigita per tiuj solenaĵoj; kiom da
+’mortĝojo’; kiom da piaj animoj fidis al la dia helpo, al ili certigita de la pastroj; kiom da senkulpa vanteco kaj fiera honoramo estis vekita kaj kontentigita per tiuj solenaĵoj; kiom da
 
 koroj batis pli forte ĉe la sonoj de tiuj kantoj? De la tuta sufero, kiun alportis al la homoj la milito, ni almenaŭ deprenu
 
@@ -17195,9 +16096,7 @@ kontraŭdironta; sed mi min detenis: certe mi ne devis komenci disputon kun ĉi 
 
 ŝia amata teorio pri ”destino”.
 
-”Unu konsolon mi havas,” ŝi daŭrigis, ”ke vi almenaŭ vivos, kara Marta … Via edzo revenis el du militiroj — la ˛ole-
-
-ro vin indulgis — estas do klare montrite, ke vi estas destinitaj
+”Unu konsolon mi havas,” ŝi daŭrigis, ”ke vi almenaŭ vivos, kara Marta … Via edzo revenis el du militiroj — la ˛olero vin indulgis — estas do klare montrite, ke vi estas destinitaj
 
 kune maljuniĝi … Nur provu fari el la malgranda Rudolf bonan kristanon kaj bonan soldaton, por ke lia avo tie supre
 
@@ -17245,9 +16144,7 @@ nia sola vizitanto, antaŭ ne longe estis eksiĝinta aŭ eksigita —
 
 mi tion neniam povis ekscii — mallonge, li estis sin retirinta
 
-en privatan vivon, sed ĉiam ankoraŭ ŝategis sin okupi pri politiko. Li ĉiam sciis alkonduki la interparoladon al tiu sia pre-
-
-ferata temo kaj ni ankaŭ volonte donis al li rebaton. ĉar
+en privatan vivon, sed ĉiam ankoraŭ ŝategis sin okupi pri politiko. Li ĉiam sciis alkonduki la interparoladon al tiu sia preferata temo kaj ni ankaŭ volonte donis al li rebaton. ĉar
 
 
 Friedrich sin nun tiel diligente okupis pri la studo de popolrajto, plaĉis al li ĉiu diskuto rilatanta tiun objekton. Post la
@@ -17291,9 +16188,7 @@ tiel ĝenerale mallaŭdata kaj mokata? ’Armitaj tajloroj’ ktp.”
 ”Ja certe, ni havis antaŭ ne longe antaŭjuĝon kontraŭ ĝi —
 
 
-sed ni devas konfesi, ke ĝi bone sukcesis en Prusujo. Kaj verdire — de la morala vidpunkto — eĉ de la demokrata kaj libe-
-
-rala, kiun vi ja ofte tiel entuziasme ŝajnis aprobi — estas certe
+sed ni devas konfesi, ke ĝi bone sukcesis en Prusujo. Kaj verdire — de la morala vidpunkto — eĉ de la demokrata kaj liberala, kiun vi ja ofte tiel entuziasme ŝajnis aprobi — estas certe
 
 io justa kaj nobla en la postulo, ke ĉiu filo de la patrujo, ne
 
@@ -17307,9 +16202,7 @@ utilinta lin. Ergo — se oni ĉie enkondukus la devigan servon,
 
 ĝi utilus al neniu. Oni ludus la militan dramon kun pli da figuroj; sed tamen la venko ankoraŭ dependus de la ŝanco aŭ
 
-lerteco de la ludantoj. Mi supozas, ke se ĉiuj eŭropaj potencoj alprenus la ĝeneralan servadon, la proporcio potenca re-
-
-stus tute sama — la diferenco estus nur, ke por la decido ne
+lerteco de la ludantoj. Mi supozas, ke se ĉiuj eŭropaj potencoj alprenus la ĝeneralan servadon, la proporcio potenca restus tute sama — la diferenco estus nur, ke por la decido ne
 
 nur centmiloj, sed milionoj da homoj devus esti buĉataj.”
 
@@ -17331,9 +16224,7 @@ restas — ankaŭ ambaŭflanke — la perdo de bonega spirita
 
 materialo, forprenita de la lando per tio, ke la plej edukitaj —
 
-tiuj, kiuj per elpensaĵoj, artaĵoj aŭ sciencaj esploroj estus antaŭen puŝontaj la civilizon — estas nun envicigitaj kaj elme-
-
-titaj kiel celobjektoj al la malamikaj pafilegoj.”
+tiuj, kiuj per elpensaĵoj, artaĵoj aŭ sciencaj esploroj estus antaŭen puŝontaj la civilizon — estas nun envicigitaj kaj elmetitaj kiel celobjektoj al la malamikaj pafilegoj.”
 
 ”Ne grave — elpensi, produkti artaĵojn kaj esplori kraniojn
 
@@ -17355,9 +16246,7 @@ regnanaj devoj. La sangimposton ni nepre devas pagi — ĝi do
 
 devas esti dividita egale inter ĉiuj.”
 
-”Se per tiu divido la imposto de la unuopulo estus malpliigita, ĝi eble estus akceptinda. Sed tio ne okazus — la sang-
-
-imposto ne estus d i v i d i t a , sed pliigita. Mi esperas, ke la
+”Se per tiu divido la imposto de la unuopulo estus malpliigita, ĝi eble estus akceptinda. Sed tio ne okazus — la sangimposto ne estus d i v i d i t a , sed pliigita. Mi esperas, ke la
 
 projekto ne estos efektivigita. Estas nevideble, kien tio nndukus. Tiam ĉiu regno dezirus superi la alian per grandeco de la armeo kaj fine ne estus plu armeoj, sed nur armitaj
 
@@ -17414,9 +16303,7 @@ moderna Darwin.”
 
 infektita de ’humaneca ĉarlataneco’ — laŭ la amata signalvorto de la milita partio …”
 
-”Ja certe, mi ne povas kaŝi al vi, ke por la atingo de tia idealo mankas ĉiu fundamento. Oni devas kalkuli kun la ek-
-
-zistantaj faktoj. Inter ili estas la homaj pasioj, la konkurencoj,
+”Ja certe, mi ne povas kaŝi al vi, ke por la atingo de tia idealo mankas ĉiu fundamento. Oni devas kalkuli kun la ekzistantaj faktoj. Inter ili estas la homaj pasioj, la konkurencoj,
 
 la malsameco de interesoj, la neebleco konsenti pri ĉiuj demandoj —”
 
@@ -17439,9 +16326,7 @@ povas imagi unu k l a s o n de soldatoj entuziasma pri sia
 
 profesio, ĉar ĝia stato estas escepta kaj rekompencas la kun
 
-ĝi kunigitajn aferojn per la profesia indeco; sed kiam la escepto ĉesas, ĉesas ankaŭ la supereco; malaperas la admira dan-
-
-kemo, kiun la hejmrestintoj dediĉas al la foririntaj protektantoj — ĉar ne plu estas iaj hejmrestintoj. La militamaj sentoj,
+ĝi kunigitajn aferojn per la profesia indeco; sed kiam la escepto ĉesas, ĉesas ankaŭ la supereco; malaperas la admira dankemo, kiun la hejmrestintoj dediĉas al la foririntaj protektantoj — ĉar ne plu estas iaj hejmrestintoj. La militamaj sentoj,
 
 kiujn oni supozas ĉe la soldato, kaj kiuj pro tiu supozo estas
 
@@ -17453,9 +16338,7 @@ Estas tiuj, kiuj ne rajtas sin elmeti al la danĝero militiri — la
 
 profesoroj, la politikistoj, la bierejaj politikaj parolantoj — la
 
-˛oro de maljunuloj, kiel en ’Faŭsto’. Post la perdo de la sendanĝereco, tiu ˛oro silentos. Plue; se oni alvokas al militser-
-
-vado ne nur tiujn, kiuj ĝin ŝatas, sed se oni devigas al ĝi ankaŭ tiujn, kiuj ĝin abomenas, tiu abomeno devos montriĝi. La
+˛oro de maljunuloj, kiel en ’Faŭsto’. Post la perdo de la sendanĝereco, tiu ˛oro silentos. Plue; se oni alvokas al militservado ne nur tiujn, kiuj ĝin ŝatas, sed se oni devigas al ĝi ankaŭ tiujn, kiuj ĝin abomenas, tiu abomeno devos montriĝi. La
 
 poetoj, filozofoj, filantropoj, homoj mildaj, homoj timemaj:
 
@@ -17469,9 +16352,7 @@ malkuraĝuloj — por ne perdi la favoron de siaj superuloj.”
 
 ”ĉu silenti? Ne ĉiam. Kiel mi parolas — kvankam mi longe
 
-silentis — same ankaŭ la aliaj diros sian senton. Kiam la konv maturiĝas, ĝi fariĝas parolo. Mi mem fariĝis kvardek-
-
-jarulo, ĝis kiam mia konv sufiĉe fortiĝis, por trovi esprimon. Kaj se mi bezonis du, tri jardekojn, la amasoj bezonos
+silentis — same ankaŭ la aliaj diros sian senton. Kiam la konv maturiĝas, ĝi fariĝas parolo. Mi mem fariĝis kvardekjarulo, ĝis kiam mia konv sufiĉe fortiĝis, por trovi esprimon. Kaj se mi bezonis du, tri jardekojn, la amasoj bezonos
 
 eble du, tri generaciojn, sed tamen ili fine parolos.”
 
@@ -17482,17 +16363,13 @@ Ni festis la lastan vesperon de la jaro tute solaj, mia Friedrich kaj mi. Kiam s
 
 ”ĉu vi memoras la toston,” mi ĝemante demandis, ”kiun
 
-mia patro diris pasintjare je ĉi tiu horo? Mi nun tute ne kuraĝas deziri al vi feliĉon — la estonteco ofte neatendite alpor-
-
-tas teruraĵojn, kaj neniam homo sukcesis ilin deturni …”
+mia patro diris pasintjare je ĉi tiu horo? Mi nun tute ne kuraĝas deziri al vi feliĉon — la estonteco ofte neatendite alportas teruraĵojn, kaj neniam homo sukcesis ilin deturni …”
 
 ”Anstataŭ pensi pri la estonteco, ni uzu la jarturniĝon,
 
 Marta, por malantaŭen rigardi en la ĵus pasintan jaron. Kiom
 
-vi devis suferi, mia kompatinda, brava edzino! Tiom el viaj familianoj enterigitaj … kaj la teruraj tagoj sur la bohemaj ba-
-
-talkampoj —”
+vi devis suferi, mia kompatinda, brava edzino! Tiom el viaj familianoj enterigitaj … kaj la teruraj tagoj sur la bohemaj batalkampoj —”
 
 ”Mi ne bedaŭras, ke mi vidis la tieajn abomenindaĵojn —
 
@@ -17522,9 +16399,7 @@ estanteco, la feliĉo posedi vin, mia soleamato! Mi ankaŭ kredas — tamen ni n
 
 ke ni havos antaŭ ni belegan estontecon … Unuanimaj, amaj,
 
-sendependaj, riĉaj — kiom da dolĉegaj ĝuoj la vivo povas ankoraŭ havigi al ni: ni vojaĝos, ni vidos la mondon, la tiel be-
-
-lan mondon … Bela, tiel longe kiel daŭros la paco, kaj ĝi povos nun daŭri multajn jarojn … kaj se denove okazus milito,
+sendependaj, riĉaj — kiom da dolĉegaj ĝuoj la vivo povas ankoraŭ havigi al ni: ni vojaĝos, ni vidos la mondon, la tiel belan mondon … Bela, tiel longe kiel daŭros la paco, kaj ĝi povos nun daŭri multajn jarojn … kaj se denove okazus milito,
 
 vi ne plu partoprenos en ĝi … Ankaŭ Rudolf ne estas minacata, ĉar li ne fariĝos soldato …”
 
@@ -17542,9 +16417,7 @@ teruro, funebro, ke ree kunmiksiĝis kun liaj mildaj karesoj ia
 
 flamo min ĉirkaŭflirtanta per dolĉa ardeco. Forgesitaj estis
 
-milito, ˛olero, la festo de la mortintoj en tiu feliĉega ”silvestra” nokto — kaj — — nia la 1-an de naskita fili-
-
-neto estis baptita S i l v i a .
+milito, ˛olero, la festo de la mortintoj en tiu feliĉega ”silvestra” nokto — kaj — — nia la 1-an de naskita filineto estis baptita S i l v i a .
 
 La karnavalo de la sama jaro ree alportis balojn kaj ĉiuspecajn amuzaĵojn. Kompreneble ne por ni — mia funebro
 
@@ -17560,10 +16433,7 @@ preferataj dancantoj estis la revenintoj el la italaj aŭ bohemaj
 
 batalejoj; kaj plej multe estis festataj la ŝipoficiroj — precipe
 
-la kunbatalintoj apud Lissa. La duono de la virinaro estis enamiĝinta en Tegethoff, la juneca admiralo (kiel post la Schles-
-
-
-vig-Holsteina militiro en la belan generalon Gablenz). Custozza kaj Lissa estis la du temoj de ĉiu konversacio pri la
+la kunbatalintoj apud Lissa. La duono de la virinaro estis enamiĝinta en Tegethoff, la juneca admiralo (kiel post la Schlesvig-Holsteina militiro en la belan generalon Gablenz). Custozza kaj Lissa estis la du temoj de ĉiu konversacio pri la
 
 lasta milito, krom nadlopafilo kaj deviga militservo — du institucioj tuj enkondukotaj, por certigi estontajn venkojn.
 
@@ -17575,21 +16445,15 @@ demonstracioj de la politikistoj. Se ni mem ne atakos Prusujon, eble aliaj preno
 
 Francujo malkonsentos kun niaj venkintoj, kaj tiam ni povos
 
-repagi multajn batojn — la afero jam havis nomon en diplomataj rondoj: la revanche de Sadova. Tion la ministro ”Ja cer-
-
-te” sciigis al ni kun granda kontentiĝo.
+repagi multajn batojn — la afero jam havis nomon en diplomataj rondoj: la revanche de Sadova. Tion la ministro ”Ja certe” sciigis al ni kun granda kontentiĝo.
 
 Estis je la komenco de printempo, kiam ree leviĝis sur la
 
-horizonto nova ”nigra punkto” — tiel dirita ”demando”. Ankaŭ la sciigoj pri francaj armadoj igis la konjektantajn politi-
-
-kistojn diri la amatan ”milito verŝajna”. La demando tiufoje
+horizonto nova ”nigra punkto” — tiel dirita ”demando”. Ankaŭ la sciigoj pri francaj armadoj igis la konjektantajn politikistojn diri la amatan ”milito verŝajna”. La demando tiufoje
 
 estis la luksemburga.
 
-ĉu luksemburga? ĉu tio estis do mondgrava? Mi devis rekomenci studojn, kiel antaŭe pri Schlesvig-Holstein. La no-
-
-mon mi konis nur el la operedo ”La gajegulo” de Suppé, en
+ĉu luksemburga? ĉu tio estis do mondgrava? Mi devis rekomenci studojn, kiel antaŭe pri Schlesvig-Holstein. La nomon mi konis nur el la operedo ”La gajegulo” de Suppé, en
 
 kiu iu ”grafo de Luksemburgo” sian tutan havon malŝparas.
 
@@ -17612,9 +16476,7 @@ paco de Prago estis stariginta novan sistemon en Germanujo,
 
 laŭ kiu la interligo kun Luksemburgo ne plu ekzistis — kial do
 
-la prusoj konservas la rajton garnizoni? Certe tio estis komplikaĵo; sed ĝi plej profite kaj juste povis esti solvita per bu-
-
-ĉado de novaj centmiloj da homoj — tion ja ĉiu ”prudenta”
+la prusoj konservas la rajton garnizoni? Certe tio estis komplikaĵo; sed ĝi plej profite kaj juste povis esti solvita per buĉado de novaj centmiloj da homoj — tion ja ĉiu ”prudenta”
 
 politikisto devas konsenti. La holanda popolo neniam deziris
 
@@ -17640,15 +16502,11 @@ traktadoj de 1859, kiuj estis la fundamento de la regno Holando. La publika opin
 
 la gazetistoj?) en Prusujo indignas, ke la malnova germana
 
-imperia lando devas esti forŝirata; en la nordgermana parlamento — la 1-an de aprilo — estas farataj viglegaj interpela-
-
-cioj pri tiu afero. Verdire Luksemburgo estis indiferenta al
+imperia lando devas esti forŝirata; en la nordgermana parlamento — la 1-an de aprilo — estas farataj viglegaj interpelacioj pri tiu afero. Verdire Luksemburgo estis indiferenta al
 
 Bismarck, tamen li tiuokaze organizas armadojn kontraŭ
 
-Francujo, kio kompreneble kaŭzas francajn kontraŭarmadojn. Ha, kiel bone mi konas tiun melodion! Tiam mi ektre-
-
-megis, ke nova fajro okazos en Eŭropo. Ne mankis la incitantoj: En Parizo Cassagnac kaj Emile de Girardin, en Berlino
+Francujo, kio kompreneble kaŭzas francajn kontraŭarmadojn. Ha, kiel bone mi konas tiun melodion! Tiam mi ektremegis, ke nova fajro okazos en Eŭropo. Ne mankis la incitantoj: En Parizo Cassagnac kaj Emile de Girardin, en Berlino
 
 Menzel kaj Heinrich Leo. ĉu do tiuj incitantoj al la milito ne
 
@@ -17710,9 +16568,7 @@ poste de la orientaj najbaroj bombita — urbo. ĉiuj popoloj de
 
 la tero estis kolektiĝintaj en la vasta palaco de Champ de Mars
 
-por la paca — sole utila, ĉar kreanta kaj ne detruanta — batalo de konkurado. Tiom da artaĵoj kaj metiaj mirindaĵoj es-
-
-tis ĉi tie kunportitaj, ke en ĉiu rigardanto devis naskiĝi la fiero
+por la paca — sole utila, ĉar kreanta kaj ne detruanta — batalo de konkurado. Tiom da artaĵoj kaj metiaj mirindaĵoj estis ĉi tie kunportitaj, ke en ĉiu rigardanto devis naskiĝi la fiero
 
 vivi en epoko tiel progresinta kaj eĉ promesanta pluajn progresojn; kaj krom tiu fiero devis kompreneble estiĝi ankaŭ la
 
@@ -17737,9 +16593,7 @@ Napoleon III — mi ĝin aŭdis el la buŝo de liaj plej proksimaj
 parencoj kaj konfidatoj —: En la venonta okazo li faros al ĉiuj
 
 
-eŭropaj registaroj la proponon, malpliigi la armeon ĝis minimumo. Tio estis bona ideo — pli saĝa ol tiu de ĝenerala pli-
-
-grandigo de la armeoj. Tiamaniere plenumiĝus la konata
+eŭropaj registaroj la proponon, malpliigi la armeon ĝis minimumo. Tio estis bona ideo — pli saĝa ol tiu de ĝenerala pligrandigo de la armeoj. Tiamaniere plenumiĝus la konata
 
 postulo de Kant, kiu en la paragrafo 3-a de la ”Antaŭaj artikoloj pri eterna paco” estas formulita jene:
 
@@ -17765,9 +16619,7 @@ Friedrich ne havis la saman fidon kiel mi: ”Unue,” li diris,
 
 ”mi dubas, ke Napoleon sincere havas tian projekton. Kaj eĉ
 
-se li tion farus; la premo de la milita partio malebligus la efektivigon. enerale la regantoj ĉiam estas malhelpataj de sia ĉir-
-
-kaŭantaro en la plenumo de tiaj neordinaraj deziroj. Due oni
+se li tion farus; la premo de la milita partio malebligus la efektivigon. enerale la regantoj ĉiam estas malhelpataj de sia ĉirkaŭantaro en la plenumo de tiaj neordinaraj deziroj. Due oni
 
 ne povas tiel facile ordoni al vivanta estaĵo, ke ĝi ĉesu ekzisti. i kontraŭstaras.”
 
@@ -17786,13 +16638,9 @@ Nuntempe tiu organismo prosperas, kaj — kiel vi vidas —la
 
 mi batalos kontraŭ ĝi, favorante alian, ankoraŭ tre malforte
 
-ĝermantan estaĵeton, kiu plifortiĝante kaj disvastiĝante forpuŝos la alian. Ke mi parolas pere de tiaj natursciencaj meta-
+ĝermantan estaĵeton, kiu plifortiĝante kaj disvastiĝante forpuŝos la alian. Ke mi parolas pere de tiaj natursciencaj metaforoj, estas via kulpo, Marta. Vi unua min instigis al studado
 
-foroj, estas via kulpo, Marta. Vi unua min instigis al studado
-
-de la verkoj de la modernaj natursciencistoj. Per tio mi ekkonis, ke ankaŭ la fenomenoj de la socia vivo povas esti kom-
-
-prenataj en sia deveno kaj antaŭvidataj en sia estonta evoluo,
+de la verkoj de la modernaj natursciencistoj. Per tio mi ekkonis, ke ankaŭ la fenomenoj de la socia vivo povas esti komprenataj en sia deveno kaj antaŭvidataj en sia estonta evoluo,
 
 nur kondiĉe, ke oni ilnsideru estantaj sub la influo de
 
@@ -17829,9 +16677,7 @@ estis vere surdigita de tio. Sed kiel ajn interese kaj ĝojige estis por mi, ens
 mi tamen silente deziregis forlasi tiun bruegon por reiri en
 
 
-izolitan, pacan loketon, kie mi povus vivi solece kaj trankvile kun Friedrich kaj mia infano — miaj i n f a n o j , ĉar mi an-
-
-taŭvidis novan patrinan ĝojon. — Estas strange — mi trovas
+izolitan, pacan loketon, kie mi povus vivi solece kaj trankvile kun Friedrich kaj mia infano — miaj i n f a n o j , ĉar mi antaŭvidis novan patrinan ĝojon. — Estas strange — mi trovas
 
 tion ofte certigita en la ruĝaj kajeroj — ke en apartiĝo naskiĝas la sopiro al okazaĵoj kaj faroj, al travivaĵoj kaj amuzoj, kaj
 
@@ -17843,9 +16689,7 @@ nur al nia ambasadoro Metternich, kaj tiuokaze ni diris al li,
 
 ke pro nia funebro ni ne deziras enkondukon al la kortego kaj
 
-en la societon. Sed ni konatiĝis kun kelkaj eminentaj politikistoj kaj literaturistoj; parte pro persona intereso kaj por tro-
-
-vi spiritan stimulon, parte ankaŭ por utili al la ”servo” de
+en la societon. Sed ni konatiĝis kun kelkaj eminentaj politikistoj kaj literaturistoj; parte pro persona intereso kaj por trovi spiritan stimulon, parte ankaŭ por utili al la ”servo” de
 
 Friedrich. Kvankam li havis nur malmulte da espero koncerne
 
@@ -17863,13 +16707,9 @@ povis ekscii, ni tie enskribis. Krom tio la eldirojn de kelkaj
 
 filozofoj, poetoj, juristoj kaj verkistoj pri ”Milito kaj paco”. i
 
-baldaŭ fariĝis sufiĉe granda libreto, kaj en la daŭro de la tempo — mi daŭrigis tiun librotenadon ĝis la estanteco — eĉ fari-
+baldaŭ fariĝis sufiĉe granda libreto, kaj en la daŭro de la tempo — mi daŭrigis tiun librotenadon ĝis la estanteco — eĉ fariĝis el ĝi kelkaj volumetoj. Kiam oni tion komparas kun la bibliotekoj plenigitaj per strategiaj verkoj, kun la nekalkuleblaj
 
-ĝis el ĝi kelkaj volumetoj. Kiam oni tion komparas kun la bibliotekoj plenigitaj per strategiaj verkoj, kun la nekalkuleblaj
-
-miloj da volumoj enhavantaj militan historion, militajn studojn kaj militajn laŭdojn, kun la militsciencaj kaj milittekni-
-
-kaj lernolibroj kaj instrulibroj pri rekrutdresado kaj balistiko,
+miloj da volumoj enhavantaj militan historion, militajn studojn kaj militajn laŭdojn, kun la militsciencaj kaj militteknikaj lernolibroj kaj instrulibroj pri rekrutdresado kaj balistiko,
 
 kun la batalkronikoj kaj ĉefstabraportoj, soldataj kantoj: jes,
 
@@ -17926,15 +16766,11 @@ toleremo kaj paco estu por ĉiam certigitaj. Li deziris vidi la
 
 dek ses ŝtatojn, kiuj formis Eŭropon (Rusujo kaj Turkujo estis konsiderataj kiel apartenantaj al Azio) unuigitaj en unu
 
-ligo. ĉiu el tiuj ĉi dek ses ŝtatoj sendu, laŭ lia opinio, du delegitojn al ”eŭropa parlamento”; ĉi tiu parlamento konsistan-
-
-ta el 32 membroj havu la taskon certigi la religian pacon kaj
+ligo. ĉiu el tiuj ĉi dek ses ŝtatoj sendu, laŭ lia opinio, du delegitojn al ”eŭropa parlamento”; ĉi tiu parlamento konsistanta el 32 membroj havu la taskon certigi la religian pacon kaj
 
 ordigi ĉiujn internaciajn konfliktojn. Se ĉiu stato promesus
 
-submetiĝi al la decidoj de la parlamento, ĉiu ebleco de estonta eŭropa milito malaperus. La reĝo komunikis tiun ĉi pro-
-
-jekton al sia ministro Suny, kiu ĝin entuziasme akceptis kaj
+submetiĝi al la decidoj de la parlamento, ĉiu ebleco de estonta eŭropa milito malaperus. La reĝo komunikis tiun ĉi projekton al sia ministro Suny, kiu ĝin entuziasme akceptis kaj
 
 tuj komencis trakti kun la aliaj ŝtatoj. Jam estis gajnita Elizabeth de Anglujo, jam la papo kaj Holando kaj kelkaj aliaj;
 
@@ -17999,9 +16835,7 @@ En la jaro 1795 unu el la plej grandaj pensemuloj de ĉiuj
 
 epokoj, Immanuel Kant, verkas sian traktaton ”Por la ĉiama
 
-paco”. La angla publicisto Bentham aliĝas al la ĉiam pligrandiĝantaj vicoj de la pacamantoj — Fourrier, Saint-Si-
-
-mon k. a.; Beranger verkas la poemon: ”Sankta ligo de la
+paco”. La angla publicisto Bentham aliĝas al la ĉiam pligrandiĝantaj vicoj de la pacamantoj — Fourrier, Saint-Simon k. a.; Beranger verkas la poemon: ”Sankta ligo de la
 
 popoloj”; Lamartine la ”Marseillaise de la Paix”. En enevo grafo Cellon fondas pacan unuiĝon, en kies nomo li
 
@@ -18025,9 +16859,7 @@ de ĝenerala senarmigo, por interkonsente eviti estontajn militojn.
 
 Tre maloftaj estis tiam la enskriboj en mia protokolo! Poste
 
-tio tute aliiĝis. Sed tamen ili pruvas, ke la e b l e c o de monda paco estis jam de longe atentata. Nur dise, post longaj in-
-
-tertempoj, laŭtiĝis la voĉoj kaj silentis — ne nur neatentitaj,
+tio tute aliiĝis. Sed tamen ili pruvas, ke la e b l e c o de monda paco estis jam de longe atentata. Nur dise, post longaj intertempoj, laŭtiĝis la voĉoj kaj silentis — ne nur neatentitaj,
 
 sed plej ofte eĉ neaŭditaj. Estas tute same pri ĉiuj eltrovajoj,
 
@@ -18057,9 +16889,7 @@ Sed estis nun tute alie ol tiam, kiam Friedrich devis min
 
 forlasi — pro la duko de Augustenburg. ĉifoje li estis apud mi
 
-— tie, kie edzo devas esti — per sia ĉeesto kaj kompato moderigante la suferon de la edzino. La sento, ke li ĉeestas, es-
-
-tis por mi tiel trankviliga kaj feliĉiga, ke mi preskaŭ forgesis
+— tie, kie edzo devas esti — per sia ĉeesto kaj kompato moderigante la suferon de la edzino. La sento, ke li ĉeestas, estis por mi tiel trankviliga kaj feliĉiga, ke mi preskaŭ forgesis
 
 la korpan doloron.
 
@@ -18117,21 +16947,15 @@ tian respekton al mia persono … Sed de la tempo, kiam subite
 
 nova perspektivo malfermiĝis antaŭ mi, kiam mi akiris komprenon de la modema spirito, mi ekkonsciis pri mia nescio …
 
-Nu jes, de la nove akiritaj konoj mi lernis neniom en mia junaĝo — pli vere la malon. Mi do devas nun — malgraŭ la ar-
-
-ĝentaj fadenoj ĉe miaj tempioj — rekomenci de la komenco!
+Nu jes, de la nove akiritaj konoj mi lernis neniom en mia junaĝo — pli vere la malon. Mi do devas nun — malgraŭ la arĝentaj fadenoj ĉe miaj tempioj — rekomenci de la komenco!
 
 La vintron post la naskiĝo de Silvia ni pasigis tute trankvile
 
-en Vieno. La sekvantan printempon ni vojaĝis en ltalujon. Ekkono de la mondo ja apartenis al nia nova vivprogramo. Li-
-
-beraj kaj riĉaj ni estis; nenio malebligis al ni realigi tion. Certe
+en Vieno. La sekvantan printempon ni vojaĝis en ltalujon. Ekkono de la mondo ja apartenis al nia nova vivprogramo. Liberaj kaj riĉaj ni estis; nenio malebligis al ni realigi tion. Certe
 
 malgrandaj infanoj estas iom embarasigaj dum vojaĝoj; sed
 
-estas fareble, se oni povas kunkonduki sufiĉan aron da servistinoj kaj vartistinoj. Mi havis en mia servo maljunan servisti-
-
-non, kiu iam estis estinta infana vartistino de mi kaj de mia
+estas fareble, se oni povas kunkonduki sufiĉan aron da servistinoj kaj vartistinoj. Mi havis en mia servo maljunan servistinon, kiu iam estis estinta infana vartistino de mi kaj de mia
 
 fratino, kiu poste edziniĝis kun oficisto kaj nun estis vidvino.
 
@@ -18166,17 +16990,13 @@ en kiu estis farita al la franca registaro la propono, sin meti
 
 ĉe la kapo de la eŭropaj ŝtatoj, por doni la ekzemplon de senarmiĝo.
 
-”Per tio Francujo certigos al si la aliĝon kaj sinceran amikecon de ĉiuj ŝtatoj, kiuj tiam ĉesus timi Francujon, kies kun-
-
-helpon ili bezonas. Tiamaniere ĝenerala senarmigo fariĝus
+”Per tio Francujo certigos al si la aliĝon kaj sinceran amikecon de ĉiuj ŝtatoj, kiuj tiam ĉesus timi Francujon, kies kunhelpon ili bezonas. Tiamaniere ĝenerala senarmigo fariĝus
 
 de si mem, la principo de konkero estus por ĉiam forlasita
 
 kaj la konfederacio de ŝtatoj tute nature formus plej superan
 
-tribunalon de internacia justeco, kapabla per la ofico de arbitraciaj juĝistoj, forigi ĉiujn disputojn, kiujn la milito neni-
-
-am sukcesus decidi. Agante tiamaniere, Francujo metus ĉe
+tribunalon de internacia justeco, kapabla per la ofico de arbitraciaj juĝistoj, forigi ĉiujn disputojn, kiujn la milito neniam sukcesus decidi. Agante tiamaniere, Francujo metus ĉe
 
 sia flanko la sole realan kaj sole daŭran forton — nome la
 
@@ -18192,9 +17012,7 @@ deziris ekkoni la vivon ankaŭ de tiu flanko — ni plene eniĝis
 
 en la ”grandan mondon”.
 
-Estis vivo iom laciga, sed dum kelka tempo tamen tre ĝojiga. Ni estis luintaj — por havi hejmon — malgrandan meb-
-
-litan domon en la kvartalo ”Champs Elisées”, kien ni povis
+Estis vivo iom laciga, sed dum kelka tempo tamen tre ĝojiga. Ni estis luintaj — por havi hejmon — malgrandan meblitan domon en la kvartalo ”Champs Elisées”, kien ni povis
 
 kelkfoje inviti niajn multajn konatojn, kiuj nin estis invitintaj
 
@@ -18230,21 +17048,15 @@ bulvarda teatro, por vidi Hortense Schneider kiel granddukinon de Gerolstein, a�
 
 Estas strange, kiel, kiam oni estas en mezo de tia turniĝo
 
-de brilaj amuzaĵoj, tiu malgranda ”grand monde” subite aspektas tiel terure grava, kaj kiel la tie regantaj leĝoj pri ele-
+de brilaj amuzaĵoj, tiu malgranda ”grand monde” subite aspektas tiel terure grava, kaj kiel la tie regantaj leĝoj pri eleganteco kaj ”chic” (tiam oni ankoraŭ diris chic) altrudas specon de serioze akceptitaj devoj: Okupi en teatro malpli gra-
 
-ganteco kaj ”chic” (tiam oni ankoraŭ diris chic) altrudas specon de serioze akceptitaj devoj: Okupi en teatro malpli gra-
-
-van lokon ol antaŭscenejan loĝion; sin montri en Bois de Boulogne en veturilo, kies jungitaro ne estas neriproĉinda; ĉees-
-
-ti la kortegan balon ne vestita per tualeto ”subskribita” de
+van lokon ol antaŭscenejan loĝion; sin montri en Bois de Boulogne en veturilo, kies jungitaro ne estas neriproĉinda; ĉeesti la kortegan balon ne vestita per tualeto ”subskribita” de
 
 Worth por 2 000 frankoj; sidiĝi ĉe tablo (Madame la baronne
 
 est servie …) — eĉ sen gastoj ne estante servata de inda ma *ĵ* tre
 
-d’ hôtel kaj de kelkaj lakeoj prezentantaj la plej bonajn manĝaĵojn kaj la plej noblajn vinojn — ĉiuj ĉi estus tre gravaj mal-
-
-korektaĵoj.
+d’ hôtel kaj de kelkaj lakeoj prezentantaj la plej bonajn manĝaĵojn kaj la plej noblajn vinojn — ĉiuj ĉi estus tre gravaj malkorektaĵoj.
 
 Por ni, aŭstroj, la parizanoj havis grandan simpation. Ofte
 
@@ -18255,9 +17067,7 @@ kvazaŭ la maljustaĵo farita al ni antaŭ du jaroj devus esti venĝota. Kvazaŭ
 
 povas pagi batojn nur per batoj — la afero ja neniam havas
 
-finon. Precipe al mia edzo kaj al mi, ĉar li estis militisto partopreninta la boheman militiron, la francoj opiniis diri agra-
-
-blaĵon kaj gentilaĵon, aludante al estonta Sadova-venĝo, kiun
+finon. Precipe al mia edzo kaj al mi, ĉar li estis militisto partopreninta la boheman militiron, la francoj opiniis diri agrablaĵon kaj gentilaĵon, aludante al estonta Sadova-venĝo, kiun
 
 ili konsideris kiel historian, la ”eŭropan ekvilibron” certigantan kaj per diplomatiaj preparoj jam certigitan okazontaĵon.
 
@@ -18279,9 +17089,7 @@ asertis, ke ni havas nenian alian deziron ol vidi, ke la nuna
 
 paco ne rompiĝu.
 
-Tiun saman deziron — kiel li almenaŭ deklaris — havis ankaŭ Napoleon III. ĉar ni rilatis kun intimuloj de la imperies-
-
-tro, ni havis sufiĉe da okazoj, ekkoni liajn politikajn opiniojn,
+Tiun saman deziron — kiel li almenaŭ deklaris — havis ankaŭ Napoleon III. ĉar ni rilatis kun intimuloj de la imperiestro, ni havis sufiĉe da okazoj, ekkoni liajn politikajn opiniojn,
 
 kiel li ilnfideme eldiris. Li ne nur deziris la nuntempan
 
@@ -18291,9 +17099,7 @@ n e s t r o j ĝ e n e r a l a n s e n a r m i g o n . Sed por ĝin
 
 efektivigi, li momente opiniis sian pozicion en la lando ne
 
-sufiĉe neŝancela. Malkontentego bolis kaj fermentis en la loĝantaro, kaj tute proksime de la trono ekzistis partio, kiu opi-
-
-niis, ke la trono nur povas esti firmigita per eksterlanda feliĉa milito: iu triumfa promenadeto al riverego Rejno — kaj la
+sufiĉe neŝancela. Malkontentego bolis kaj fermentis en la loĝantaro, kaj tute proksime de la trono ekzistis partio, kiu opiniis, ke la trono nur povas esti firmigita per eksterlanda feliĉa milito: iu triumfa promenadeto al riverego Rejno — kaj la
 
 brilo, la konstanteco de la napoleona dinastio fariĝus certa. ”Il
 
@@ -18319,15 +17125,11 @@ la ondofrapo akompanas nur per mallaŭta, neatentata baso.
 
 La brila, laciga amuzado atingis sian plej altan gradon dum
 
-la printempaj monatoj. Tiam okazis ankaŭ la longaj veturadoj en Bois de Boulogne, la diversaj ekspozicioj de artaĵoj, ĝar-
-
-denfestoj, ĉevalkuradoj, kamparaj ekskursoj — kaj krom ĉio
+la printempaj monatoj. Tiam okazis ankaŭ la longaj veturadoj en Bois de Boulogne, la diversaj ekspozicioj de artaĵoj, ĝardenfestoj, ĉevalkuradoj, kamparaj ekskursoj — kaj krom ĉio
 
 ĉi ne malpli da teatro, vizitaj, festenoj kaj vesperfestoj ol meze
 
-de la vintro. Ni jam komencis sopiri al ripozo. Tia vivo verdire havas veran ĉarmon nur, se ĝi estas kunigita kun koke-
-
-teco kaj amindumaĵoj. Junulinoj, kiuj emas edziniĝi, virinoj
+de la vintro. Ni jam komencis sopiri al ripozo. Tia vivo verdire havas veran ĉarmon nur, se ĝi estas kunigita kun koketeco kaj amindumaĵoj. Junulinoj, kiuj emas edziniĝi, virinoj
 
 kiuj serĉas amindumantojn kaj viroj dezirantaj aventurojn —
 
@@ -18358,9 +17160,7 @@ Kiam alvenis la somero, post la kurado por la ”grand prix”,
 
 kaj kiam la diversaj anoj de la societo komencis forlasi Parizon, — la unuaj al Teonville kaj Dieppe, al Biarritz kaj Vichy,
 
-la aliaj al Baden-Baden, la triaj al siaj kasteloj — princino Matilde al St. Gratien, la kortego al Compiègne — tiam oni kon-
-
-silis al ni, elekti saman vojaĉelon kaj insiste invitis nin al
+la aliaj al Baden-Baden, la triaj al siaj kasteloj — princino Matilde al St. Gratien, la kortego al Compiègne — tiam oni konsilis al ni, elekti saman vojaĉelon kaj insiste invitis nin al
 
 kamparaj domoj; sed ni tute ne deziris daŭrigi la ĵus travivitan luks- kaj plezurmilitiron dum la venonta somero.
 
@@ -18403,17 +17203,13 @@ fantazias pri libereco!
 
 Mi neis per la kapo:
 
-”Kaj se estus nur dum unu tago! Oni neniam devus devigi homon, eĉ unu tagon, plenumi oficon, kiun li eble mal-
-
-amas, ĉar tiun tagon li devas profesii la malon de tio, kion li
+”Kaj se estus nur dum unu tago! Oni neniam devus devigi homon, eĉ unu tagon, plenumi oficon, kiun li eble malamas, ĉar tiun tagon li devas profesii la malon de tio, kion li
 
 sentas, devas ĵuri, ke li volonte faras tion, kion li abomenas —
 
 unuvorte li devas mensogi — kaj mian filon mi precipe deziras eduki por veremo.”
 
-”Tiam li devus naskiĝi kelkcenton da jaroj pli malfrue, karulino!” respondis Friedrich. ”Tute verema povas esti nur ho-
-
-mo tute libera: kaj ju pli mi studas, des pli mi scias, ke nuntempe oni nur tro malmulte atentas veremon kaj liberecon.”
+”Tiam li devus naskiĝi kelkcenton da jaroj pli malfrue, karulino!” respondis Friedrich. ”Tute verema povas esti nur homo tute libera: kaj ju pli mi studas, des pli mi scias, ke nuntempe oni nur tro malmulte atentas veremon kaj liberecon.”
 
 En nia nuna soleco Friedrich povis laŭplaĉe daŭrigi siajn
 
@@ -18425,9 +17221,7 @@ konservis la projekton pasigi la venontan vintron en Parizo.
 
 Sed ĉifoje ne kun la intenco amuziĝi, sed por laŭpove praktike labori por nia celo. Tamen ni ne havis la konfidon, ke per
 
-tio ni ion atingos — sed se ŝajnas, ke ekzistas eĉ nur la ombro de iu ŝanco, rilate al la laboro por afero, kiun oni ekko-
-
-nis plej bela, oni konsideras kiel nepran devon, ke oni esploru
+tio ni ion atingos — sed se ŝajnas, ke ekzistas eĉ nur la ombro de iu ŝanco, rilate al la laboro por afero, kiun oni ekkonis plej bela, oni konsideras kiel nepran devon, ke oni esploru
 
 ĉi tiun ŝancon.
 
@@ -18446,9 +17240,7 @@ havigi kopion de ĝi al la franca imperiestro; samtempe ni provis, dank’al nia
 
 registarojn al la proponoj de la franca registaro; mi povis tion
 
-efektivigi per ministro ”Ja certe,” kaj Friedrich havis en Berlino parencon en influa politika situacio kaj ŝatata de la kort-
-
-ego.
+efektivigi per ministro ”Ja certe,” kaj Friedrich havis en Berlino parencon en influa politika situacio kaj ŝatata de la kortego.
 
 En decembro, kiam ni estis transloĝontaj al Parizo, ni estis malhelpitaj fari tion. Nia trezoro — nia eta Silvia fariĝis
 
@@ -18489,9 +17281,7 @@ saman palaceton, en kiu ni loĝis la pasintan jaron, kaj apud
 
 la enirejo nin ankaŭ jam atendis nia antaŭjara ma *ĵ* tre d’hotel.
 
-Kiam, por atingi nian loĝejon, ni pasis Champs Elysées — estis precize la Bois-horo — ni renkontis kelkajn el niaj malno-
-
-vaj konatoj kaj interŝanĝis ĝojajn salutojn. La multnombraj
+Kiam, por atingi nian loĝejon, ni pasis Champs Elysées — estis precize la Bois-horo — ni renkontis kelkajn el niaj malnovaj konatoj kaj interŝanĝis ĝojajn salutojn. La multnombraj
 
 violĉaretoj, kiuj en tiu sezono rondiras sur la parizaj stratoj,
 
@@ -18505,9 +17295,7 @@ de la multaj veturiloj. Inter aliaj ankaŭ la bela imperiestrino
 
 preterpasis nin en kaleŝo jungita à la Daumont kaj, rekoninte min, salutis per la mano.
 
-Estas speciale interesaj bildoj kaj scenoj, kiuj sin enfotografas kaj enfonografas en la memoron kune kun la ilin akom-
-
-panantaj sentoj kaj samtempe eldiritaj vortoj: ”Bela estas ja
+Estas speciale interesaj bildoj kaj scenoj, kiuj sin enfotografas kaj enfonografas en la memoron kune kun la ilin akompanantaj sentoj kaj samtempe eldiritaj vortoj: ”Bela estas ja
 
 ĉi tiu Parizo!” tiam kriis Friedrich — kaj mia sento estis infana antaŭĝojo por la venonta restado. Se mi estus sciinta tion,
 
@@ -18540,9 +17328,7 @@ trono ne estas sur firmaj piedoj; granda malkontento bolis kaj
 
 fermentis en la popolo, kaj por ĝin subpremi, ĉiuj policaj kaj
 
-cenzuraj rimedoj estis pliseverigitaj — kio naskis nur pli grandan malkontenton. La sola afero, diris kelkaj saĝuloj, kiu po-
-
-vus doni al la dinastio novan brilon kaj konstantecon, estus
+cenzuraj rimedoj estis pliseverigitaj — kio naskis nur pli grandan malkontenton. La sola afero, diris kelkaj saĝuloj, kiu povus doni al la dinastio novan brilon kaj konstantecon, estus
 
 feliĉa militiro … Por tio ne estis ŝanco; sed paroli pri senarmigo certe estus eraro; per tio oni tute neniigus la bonapartan
 
@@ -18556,9 +17342,7 @@ kiel falsa tono. Male, por konservi la bonfarojn de la paco, oni
 
 devas plifortigi la armeon — la francoj ne estas fidindaj … la
 
-rusoj ankaŭ ne … la italoj tute ne; la lastaj tuj konkerus Trieston kaj Trenton, se prezentiĝus okazo — mallonge, oni daŭri-
-
-gis diligente zorgi pri ĝenerala armado.
+rusoj ankaŭ ne … la italoj tute ne; la lastaj tuj konkerus Trieston kaj Trenton, se prezentiĝus okazo — mallonge, oni daŭrigis diligente zorgi pri ĝenerala armado.
 
 ”La nuntempaj cirkonstancoj ne estas maturaj,” diris
 
@@ -18575,13 +17359,9 @@ kiam mi ekkonis tiun malgrandaĵon kiel mian devon, ĝi fariĝis por mi grandega
 
 Kvankam la projekto de senarmigo provizore estis forlasita, mi fariĝis kvieta: neniu milito minacis. La milita partio en
 
-la loĝantaro kaj ĉe la kortego, kiu opiniis, ke la dinastio devas esti refreŝigita per sango, kaj ke la lando bezonas renovi-
+la loĝantaro kaj ĉe la kortego, kiu opiniis, ke la dinastio devas esti refreŝigita per sango, kaj ke la lando bezonas renovigitan militan gloron, estis devigita rezigni projektojn de atako kaj la ”allogan militireton pro la Rejna landlimo,” ĉar Fran-
 
-gitan militan gloron, estis devigita rezigni projektojn de atako kaj la ”allogan militireton pro la Rejna landlimo,” ĉar Fran-
-
-cujo ne havis liganojn. En la lando regis granda sekeco; manko de furaĝo estis antaŭvidita; oni estis devigita vendi la mi-
-
-litistajn ĉevalojn; nenie ”pendanta demando”; la rekruta kontingento estis malpliigita de la parlamento — tiuokaze Olli-
+cujo ne havis liganojn. En la lando regis granda sekeco; manko de furaĝo estis antaŭvidita; oni estis devigita vendi la militistajn ĉevalojn; nenie ”pendanta demando”; la rekruta kontingento estis malpliigita de la parlamento — tiuokaze Olli-
 
 vier proklamis de la tribuno: la paco de Eŭropo estas certa.
 
@@ -18595,9 +17375,7 @@ Sed kiom valoris tiu certeco proklamita de ŝtatministro la
 
 ĉiam denove kun naiva konfido aŭskultas — neniun garantion entenas. La eŭropa situacio montras neniun ”pendantan
 
-demandon”; pro tio la paco estas certigita: — kia malforta logiko! La demandoj povas ja ĉiumomente alflugi; — nur kon-
-
-diĉe, ke alia rimedo ol la milito estas preta, oni vere estas certigita kontraŭ la milito.
+demandon”; pro tio la paco estas certigita: — kia malforta logiko! La demandoj povas ja ĉiumomente alflugi; — nur kondiĉe, ke alia rimedo ol la milito estas preta, oni vere estas certigita kontraŭ la milito.
 
 
 Denove la pariza societo disiĝis laŭ ĉiuj direktoj. Sed ni — pro
@@ -18616,9 +17394,7 @@ ankaŭ estonte pasigi kelkajn monatojn dum vintro en Parizo,
 
 kaj ĉar la dirita propono estis bonega afero, ni faris la aĉeton.
 
-La fnstruadon ni mem volis kontroli, kaj pro tio ni restis en Parizo. Plie la ornamado de propra hejmo estas labo-
-
-ro tiel plezuriga, ke ni volonte prenis sur nin la malagrablaĵon, pasigi la someron en la urbo.
+La fnstruadon ni mem volis kontroli, kaj pro tio ni restis en Parizo. Plie la ornamado de propra hejmo estas laboro tiel plezuriga, ke ni volonte prenis sur nin la malagrablaĵon, pasigi la someron en la urbo.
 
 Cetere ni havis ankoraŭ sufiĉe da kunrestantoj. La kastelo
 
@@ -18702,9 +17478,7 @@ la folioj de arbaro bruas, same oni aŭdis bruetantajn voĉojn
 
 en la popolo: ”Nous aurons la guerre — nous aurons la guerre!
 
-” Granda maltrankvilo min kaptis. Ne por la miaj, ĉar nin aŭstrojn la afero momente ne koncernis: kontraŭe, oni eble do-
-
-nus al ni kontentigon — la konatan Sadova-venĝon. Sed ni
+” Granda maltrankvilo min kaptis. Ne por la miaj, ĉar nin aŭstrojn la afero momente ne koncernis: kontraŭe, oni eble donus al ni kontentigon — la konatan Sadova-venĝon. Sed ni
 
 estis mallernintaj konsideri militon de la nacia vidpunkto, kaj
 
@@ -18785,9 +17559,7 @@ dank’al Dio, por malebligi tian avidecon … En tiu tono daŭrigas Girardin. D
 
 de la paco; sed ĉirkaŭ li oni ĝenerale opinias, ke milito estas
 
-neevitebla, ke — ĉar la popolo ŝajnas malkontenta je sia registaro — oni ne povas pli bone agi, por certigi al si la respek-
-
-ton de la glorema lando ol entrepreni feliĉan militiron: ”Il fa *ŭ* t
+neevitebla, ke — ĉar la popolo ŝajnas malkontenta je sia registaro — oni ne povas pli bone agi, por certigi al si la respekton de la glorema lando ol entrepreni feliĉan militiron: ”Il fa *ŭ* t
 
 faire grand”.
 
@@ -18797,10 +17569,7 @@ Nun la aliaj eŭropaj ministraroj estas laŭvice demanditaj.
 
 publikigas manifeston el popolaj rondoj, subskribitan inter
 
-aliaj ankaŭ de L i e b k n e c h t, en kiu ni legas: ”La nura penso pri german-franca milito estas krimo”. ĉe tiu okazo mi ek-
-
-
-scias kaj povas ĝin enskribi en mian pacprotokolon: ”ke ekzistas granda unuiĝo de centmiloj da anoj, kiu starigis kiel
+aliaj ankaŭ de L i e b k n e c h t, en kiu ni legas: ”La nura penso pri german-franca milito estas krimo”. ĉe tiu okazo mi ekscias kaj povas ĝin enskribi en mian pacprotokolon: ”ke ekzistas granda unuiĝo de centmiloj da anoj, kiu starigis kiel
 
 programpunkton la forigon de ĉiuj antaŭjuĝoj de la ŝtato kaj
 
@@ -18836,9 +17605,7 @@ franca registaro, ke princo Leopold, por ne doni pretekston
 
 al milito, r e z i g n a s akcepton de la proponita krono.
 
-Nu, dank’al Dio, la tuta ”demando” estas nun simple forigita. La novaĵo estas sciigita al la parlamento la 12-an tagme-
-
-ze, kaj Ollivier deklaras, ke tio estas la fino de la disputo. Tamen la saman tagon (evidente por plenumi antaŭajn ordo-
+Nu, dank’al Dio, la tuta ”demando” estas nun simple forigita. La novaĵo estas sciigita al la parlamento la 12-an tagmeze, kaj Ollivier deklaras, ke tio estas la fino de la disputo. Tamen la saman tagon (evidente por plenumi antaŭajn ordo-
 
 nojn) trupoj kaj materialo estas direktitaj al Metz kaj en la
 
@@ -18898,9 +17665,7 @@ simple oni solvus tian malgravan konflikton.
 
 La 19-an de julio. La franca ambasadoro en Berlino transdonas al la prusa registaro la militan deklaron.
 
-M i l i t a d e k l a r o . La kelkaj silaboj elparoliĝas tute facile. Kaj kion ĝi signifas plue? La komenciĝon de eksterpo-
-
-litika agado, kaj samtempe duonmilionon da mortkondamnoj.
+M i l i t a d e k l a r o . La kelkaj silaboj elparoliĝas tute facile. Kaj kion ĝi signifas plue? La komenciĝon de eksterpolitika agado, kaj samtempe duonmilionon da mortkondamnoj.
 
 Ankaŭ tiun ĉi dokumenton mi enskribis en la ruĝajn kajerojn. i diras laŭvorte:
 
@@ -18959,15 +17724,11 @@ flanko de ĉefo; tamen ankaŭ respublikoj estas militemaj. Estas la spirito, la 
 
 kia ajn estu la formo de ilia registaro — al malamo, al rabemo, al gloramo.
 
-Mi memoras, kiel stranga sento min kaptis, kiam la germana-franca milito prepariĝis kaj poste eksplodis. Tiu sufo-
-
-keco antaŭ la fulmotondro, tiu ventego post la malvarmiĝo …
+Mi memoras, kiel stranga sento min kaptis, kiam la germana-franca milito prepariĝis kaj poste eksplodis. Tiu sufokeco antaŭ la fulmotondro, tiu ventego post la malvarmiĝo …
 
 La tuta loĝantaro havis febron, kaj kiu povas eviti tian epidemion? Kompreneble — laŭ malnova kutimo — la komenciĝo
 
-de la militiro estis jam konsiderata kiel venkiro, tio estis ja patriota devo. ”Al Berlino, al Berlino!” gaje aŭdiĝis sur la stra-
-
-toj kaj de la supro de la omnibusoj; la Marseillaise je ĉiuj flankoj: Le jour de gloire est arrivé! En ĉiu teatra prezentado la
+de la militiro estis jam konsiderata kiel venkiro, tio estis ja patriota devo. ”Al Berlino, al Berlino!” gaje aŭdiĝis sur la stratoj kaj de la supro de la omnibusoj; la Marseillaise je ĉiuj flankoj: Le jour de gloire est arrivé! En ĉiu teatra prezentado la
 
 unua aktorino — en la operejo estis Marie Sass — vestita kiel
 
@@ -19046,9 +17807,7 @@ lmperiestro Napoleon siavice publikigis la jenan proklamon:
 
 ”Kontraŭ la arogantaj pretendoj de Prusujo ni protestis.
 
-Tiun ĉi proteston oni mokis. Sekvis agadoj, kiuj montris kontraŭ ni malrespekton. Pro tio nia lando estas fortege eksciti-
-
-ta kaj nun de unu ekstremo de Francujo al alia laŭtiĝas militkrioj. Ne restas al ni io alia ol transdoni nian destinon al
+Tiun ĉi proteston oni mokis. Sekvis agadoj, kiuj montris kontraŭ ni malrespekton. Pro tio nia lando estas fortege ekscitita kaj nun de unu ekstremo de Francujo al alia laŭtiĝas militkrioj. Ne restas al ni io alia ol transdoni nian destinon al
 
 la sorto de la armiloj. Ni ne militas kontraŭ Germanujo, kies
 
@@ -19072,15 +17831,11 @@ Francujo tiu militiro. Kaj kio rezultis el ĝi? — ”L’année terrible” ka
 
 — per karbo oni ne povas blankigi, per asa fœtida ne bonodorigi kaj per milito ne pacigi. Tiu mizera stato, kiun aludis
 
-Napoleon, kiom ĝi de tiam ankoraŭ plimalboniĝis! La imperiestro serioze, tre serioze projektis prepari eŭropan senarmi-
-
-gon, mi tion eksciis per liaj plej proksimaj parencoj; sed la
+Napoleon, kiom ĝi de tiam ankoraŭ plimalboniĝis! La imperiestro serioze, tre serioze projektis prepari eŭropan senarmigon, mi tion eksciis per liaj plej proksimaj parencoj; sed la
 
 milita partio lin trudis, devigis — kaj li cedis … Tamen li ne
 
-povis sin deteni eĉ en la milita deklaro, memorigi sian amatan ideon. ia efektivigo estos nur prokrastita. ”Post la mili-
-
-tiro — post la venko …” li al si mem diris, por snsoli.
+povis sin deteni eĉ en la milita deklaro, memorigi sian amatan ideon. ia efektivigo estos nur prokrastita. ”Post la militiro — post la venko …” li al si mem diris, por snsoli.
 
 Okazis alimaniere.
 
@@ -19088,9 +17843,7 @@ Okazis alimaniere.
 
 mi, oni abomenas la militon en si mem, oni tute ne povas
 
-pasie interesiĝi pri la rezulto de ia militiro; la sola penso estas: ĝi neniam devis komenciĝi, ĉi tiu militiro — kaj mi dezi-
-
-ras, ke ĝi estu finita!
+pasie interesiĝi pri la rezulto de ia militiro; la sola penso estas: ĝi neniam devis komenciĝi, ĉi tiu militiro — kaj mi deziras, ke ĝi estu finita!
 
 Mi ne kredis, ke la nuntempa milito daŭros longe kaj havos gravajn konsekvencojn. Du aŭ tri bataloj tie ĉi aŭ tie, kaj
 
@@ -19107,13 +17860,9 @@ Ha, mi estis tre malsaga! Neniam la konsekvencoj de milito proporcie respondas a
 
 disvolviĝo, kiu difinas la konsekvencojn.
 
-Ni volonte estus forlasintaj Parizon, ĉar la granda entuziasmo montrita de la loĝantaro faris sur nin malagrablan im-
+Ni volonte estus forlasintaj Parizon, ĉar la granda entuziasmo montrita de la loĝantaro faris sur nin malagrablan impreson. Sed la vojo al oriento estis nun barita; ankaŭ la konstruo de nia domo nin detenis — do: ni restis. Societajn rila-
 
-preson. Sed la vojo al oriento estis nun barita; ankaŭ la konstruo de nia domo nin detenis — do: ni restis. Societajn rila-
-
-tojn ni preskaŭ ne havis. ĉiuj, kiuj povis, estis forlasintaj Parizon, kaj en la tiamaj cirkonstancoj neniu el la restintoj pen-
-
-sis pri invitoj. Nur kelkajn konatojn el literaturaj rondoj ni
+tojn ni preskaŭ ne havis. ĉiuj, kiuj povis, estis forlasintaj Parizon, kaj en la tiamaj cirkonstancoj neniu el la restintoj pensis pri invitoj. Nur kelkajn konatojn el literaturaj rondoj ni
 
 ofte vizitis. Precize en ĉi tiu fazo de la komenciĝanta milito
 
@@ -19154,17 +17903,13 @@ tiam ne estus plu militoj.”
 
 Kaj Ernest Renan parolis jene:
 
-”ĉu ne estas korŝirante pensi, ke ĉio, kion ni sciencistoj penege konstruis depost kvindek jaroj, nun tuj falegis: la sim-
-
-patioj inter popoloj, la reciproka kompreno, la fruktoplena
+”ĉu ne estas korŝirante pensi, ke ĉio, kion ni sciencistoj penege konstruis depost kvindek jaroj, nun tuj falegis: la simpatioj inter popoloj, la reciproka kompreno, la fruktoplena
 
 kunlaboro? Ho kiel tia milito mortigas la amon al la vero!
 
 ĉiu mensogo, ĉiu kalumnio de unu popolo de nun ree estos
 
-avide kredata de la alia dum kvindek novaj jaroj kaj ilin disigos dum nekalkuleblaj jaroj! Kia prokrasto de eŭropa pro-
-
-greso! Dum cent jaroj ni ne kapablos restarigi tion, kion tiuj
+avide kredata de la alia dum kvindek novaj jaroj kaj ilin disigos dum nekalkuleblaj jaroj! Kia prokrasto de eŭropa progreso! Dum cent jaroj ni ne kapablos restarigi tion, kion tiuj
 
 homoj faligis en unu tago.”
 
@@ -19176,9 +17921,7 @@ milito komenciĝis. Jen ĝi estas:
 
 ”Mi estas senespera pro la stulteco de miaj samlandanoj. La
 
-nekorektebla barbareco de la homaro min plenigas per profunda funebro. ĉi tiu entuziasmo malplena de ĉia ideo efi-
-
-kas, ke mi volus morti, por ne plu vidi ĝin. La bona franco
+nekorektebla barbareco de la homaro min plenigas per profunda funebro. ĉi tiu entuziasmo malplena de ĉia ideo efikas, ke mi volus morti, por ne plu vidi ĝin. La bona franco
 
 deziras batali 1-e ĉar li opinias, ke li estas instigita de la
 
@@ -19203,9 +17946,7 @@ kvincent jarojn pli malfrue — tio pli valorus ol la beduenoj.”
 
 Estas do nuntempe la stadio de la proklamoj kaj militordonoj.
 
-ĉiam la sama rekantaĵo kaj ĉiam denove la publiko forlogita al aplaŭdo kaj entuziasmo. Oni ĝojegas pri la venkoj ga-
-
-rantiitaj de la manifestoj, kvazaŭ ili jam estus efektivigitaj.
+ĉiam la sama rekantaĵo kaj ĉiam denove la publiko forlogita al aplaŭdo kaj entuziasmo. Oni ĝojegas pri la venkoj garantiitaj de la manifestoj, kvazaŭ ili jam estus efektivigitaj.
 
 La 28-an de julio Napoleon III sendis de la generalejo en
 
@@ -19242,9 +17983,7 @@ tion farante, naski la saman konfidon. ĉu ekzistas io pli mallonga kaj pli malf
 
 La 31-an de julio reĝo Wilhelm forlasas Berlinon kaj eldonas la jenan manifeston:
 
-”Irante hodiaŭ al la armeo, por kune kun ĝi batali por la honoro kaj por la konservo de niaj plej karaj havaĵoj, mi ordo-
-
-nas amnestion al la politikaj krimuloj. Mia popolo scias same kiel mi, ke la rompo de la paco kaj la malamikeco ne es-
+”Irante hodiaŭ al la armeo, por kune kun ĝi batali por la honoro kaj por la konservo de niaj plej karaj havaĵoj, mi ordonas amnestion al la politikaj krimuloj. Mia popolo scias same kiel mi, ke la rompo de la paco kaj la malamikeco ne es-
 
 tis ĉe nia flanko. Sed minace elvokitaj, ni konfidas al Dio,
 
@@ -19264,9 +18003,7 @@ Krom la aliaj manifestoj mi trovas en miaj ruĝaj kajeroj enskribaĵon kun la st
 
 ”Se Ollivier estus edziĝinta kun la filino de Meyerbeer, ĉu la milito estus okazinta?”
 
-Jen la afero: Inter niaj Parizaj konatoj troviĝis ankaŭ la literaturisto Alexander Wein, kaj estis li, kiu faris la cititan de-
-
-mandon, samtempe rakontante al ni la jenon:
+Jen la afero: Inter niaj Parizaj konatoj troviĝis ankaŭ la literaturisto Alexander Wein, kaj estis li, kiu faris la cititan demandon, samtempe rakontante al ni la jenon:
 
 ”Meyerbeer serĉis talentan edzon por sia dua filino, kaj lia
 
@@ -19307,9 +18044,7 @@ estus permesinta, ke lia bofilo fariĝu ministro de la imperiestro. Oni scias, k
 
 militon, se Ollivier estus minacinta ĝin, ke li preferas rezigni anstataŭ deklari la militon. La nuna milito estas la faro de
 
-tri intimaj, sekretaj ministroj de la imperiestrino, nome Jerome David, Paul de Cassagnac kaj duko de Grammont. La im-
-
-periestrino, instigita de la papo, kies religia pupo ŝi estas, deziris tiun militon — ĉar ŝi ne dubas pri la venko por certigi la
+tri intimaj, sekretaj ministroj de la imperiestrino, nome Jerome David, Paul de Cassagnac kaj duko de Grammont. La imperiestrino, instigita de la papo, kies religia pupo ŝi estas, deziris tiun militon — ĉar ŝi ne dubas pri la venko por certigi la
 
 tronon al sia filo. ŝi diris: ’C’est ma guerre à moi et à mon fils’
 
@@ -19326,9 +18061,7 @@ el Germanujo.”
 
 ”Auskultu plue,” diris Alexander Wein. ”La 15-an de julio
 
-Ollivier diris al mi, kiam mi lin renkontis sur Place de la Concorde: ’La paco estas certa — mi prefere eksiĝus’. Kiel do oka-
-
-zis, ke la sama homo post kelkaj tagoj, anstataŭ eksiĝi, deklaris la militon ’d’un cœur léger’, kiel li mem diris en la kunsido.
+Ollivier diris al mi, kiam mi lin renkontis sur Place de la Concorde: ’La paco estas certa — mi prefere eksiĝus’. Kiel do okazis, ke la sama homo post kelkaj tagoj, anstataŭ eksiĝi, deklaris la militon ’d’un cœur léger’, kiel li mem diris en la kunsido.
 
 ”Facilanime!” mi kriis denove abomenplene.
 
@@ -19385,21 +18118,15 @@ el St. Cloud al la militscenejo. La malamiko enmarŝis en la
 
 landon. La gazetoj ne sufiĉe povas esprimi sian indignon pri
 
-la ”invado”. La krio ”al Berlino!” tamen — ŝajnas al mi — ankaŭ signifis intencitan invadon — sed en t i o estis nenio in-
-
-digninda; — sed ke la orientaj barbaroj kuraĝis invadi la belan, diamatan Francujon, tio estis ja sovaĝeco, krimo — tion
+la ”invado”. La krio ”al Berlino!” tamen — ŝajnas al mi — ankaŭ signifis intencitan invadon — sed en t i o estis nenio indigninda; — sed ke la orientaj barbaroj kuraĝis invadi la belan, diamatan Francujon, tio estis ja sovaĝeco, krimo — tion
 
 oni devas tuj malhelpi.
 
-La provizora milita ministro konigas dekreton, ke ĉiuj fortaj regnanoj tridek- ĝis kvardekjaraj, ne ankoraŭ apartenan-
-
-taj al la nacia gvardio, tuj estu envicigotaj. Formiĝas ministraro de la landdefendo. La konsentita prunto de kvincent mi-
+La provizora milita ministro konigas dekreton, ke ĉiuj fortaj regnanoj tridek- ĝis kvardekjaraj, ne ankoraŭ apartenantaj al la nacia gvardio, tuj estu envicigotaj. Formiĝas ministraro de la landdefendo. La konsentita prunto de kvincent mi-
 
 lionoj estas altigita ĝis mil milionoj. Estas nepre korĝojige
 
-vidi, kiel ofereme la homoj ĉiam disponas pri la vivo kaj mono de aliaj. Verdire malgranda financa malagrablaĵo tuj mon-
-
-triĝas al la publiko: ŝanĝante banknotojn, oni devas pagi al la
+vidi, kiel ofereme la homoj ĉiam disponas pri la vivo kaj mono de aliaj. Verdire malgranda financa malagrablaĵo tuj montriĝas al la publiko: ŝanĝante banknotojn, oni devas pagi al la
 
 monsanĝisto dek procentojn — ne estas en la franca banko
 
@@ -19430,9 +18157,7 @@ ulanoj — speco de duonhomoj, sen pago, devigataj vivi per
 
 rabado. Krom terurfamoj oni aŭdas ankaŭ triumfofamojn.
 
-Mensogado pri sukcesoj estas afero de la ŝovinistoj. Kompreneble: Estas necese subteni la kuraĝon. La ordono de ve-
-
-reco — kiel multe da aliaj moralaj ordonoj — perdas sian gravecon dum milito. El la gazeto Le Volontaire Friedrich diktis
+Mensogado pri sukcesoj estas afero de la ŝovinistoj. Kompreneble: Estas necese subteni la kuraĝon. La ordono de vereco — kiel multe da aliaj moralaj ordonoj — perdas sian gravecon dum milito. El la gazeto Le Volontaire Friedrich diktis
 
 al mi la jenajn frazojn por miaj ruĝaj kajeroj:
 
@@ -19471,9 +18196,7 @@ Tiam ankaŭ naskiĝis la famo, ke la prusa reĝo pro malespero pri la malbonstat
 
 Oni aŭdas nur pri monstraĵoj. La eksciteco, la febro de la
 
-loĝantaro hore pligrandiĝas. La milito là-bas ĉesis esti konsiderata kiel militista promeno. Oni konscias, ke la senkateni-
-
-taj potencoj nun alportas al la mondo teruraĵojn — oni nun
+loĝantaro hore pligrandiĝas. La milito là-bas ĉesis esti konsiderata kiel militista promeno. Oni konscias, ke la senkatenitaj potencoj nun alportas al la mondo teruraĵojn — oni nun
 
 parolas nur pri neniigitaj armeoj, frenezaj generaloj, diablaj
 
@@ -19510,9 +18233,7 @@ la sanga ludo estu f i n i t a — al tio celas mia sopiro. Sed ne:
 
 nenio estas ankoraŭ decidita — restas ja ankoraŭ aliaj fortikaĵoj. Post malvenko oni devas releviĝi kaj duoble forte batali
 
-— la sorto de la armiloj povas ŝanĝiĝi. Ja, certe povas esti sukceso jen tie, jen tie ĉi, se nur ne estus ambaŭflanke certa mi-
-
-zero, certa morto.
+— la sorto de la armiloj povas ŝanĝiĝi. Ja, certe povas esti sukceso jen tie, jen tie ĉi, se nur ne estus ambaŭflanke certa mizero, certa morto.
 
 Trochu opinias, ke li devas rekuraĝigi la loĝantaron per
 
@@ -19530,9 +18251,7 @@ civilizita, riĉa, art- kaj vivama mondo, la fonto de la brilo, de
 
 la modo, de la sprito — ĉi tiu urbo volas sin nun fortikigi, t. e.
 
-fariĝi la celo de malamikaj atakoj, de pafado, forigi ĉiun societon kaj sin elmeti al la danĝero esti forbruligita aŭ malsa-
-
-tigita? Kaj tion tiuj homoj faras *”de gaĵté de cœur” *, kun oferemo, kvazaŭ ĝi estus plenumo utila de la plej nobla laboro?
+fariĝi la celo de malamikaj atakoj, de pafado, forigi ĉiun societon kaj sin elmeti al la danĝero esti forbruligita aŭ malsatigita? Kaj tion tiuj homoj faras *”de gaĵté de cœur” *, kun oferemo, kvazaŭ ĝi estus plenumo utila de la plej nobla laboro?
 
 Oni eklaboras febre kaj rapide. Devas esti konstruataj remparoj por starigo de soldatoj, tranĉataj embrazuroj, farataj fosoj,
 
@@ -19546,9 +18265,7 @@ malutilo, detruo — kio eĉ ne estas memcelo, sed nur strategia ŝakmovo — es
 
 Por esti kapabla elteni sieĝon supozeble longan, la urbo sin
 
-provizas. is nun — laŭ la spertoj faritaj — ne ankoraŭ ekzistis fortikaĵoj nevenkeblaj; kapitulaco estas nur afero de tem-
-
-po. Kaj tamen novaj fortikaĵoj konstante estas konstruataj,
+provizas. is nun — laŭ la spertoj faritaj — ne ankoraŭ ekzistis fortikaĵoj nevenkeblaj; kapitulaco estas nur afero de tempo. Kaj tamen novaj fortikaĵoj konstante estas konstruataj,
 
 provizataj, kvankam pro malsatego estas tute neeble ilin
 
@@ -19570,9 +18287,7 @@ lando estas alvokataj por garnizoni en Parizo. Se dume brulas en la provinco —
 
 malaperas, kiam la afero temas pri nacia malfeliĉo. La 17-an
 
-de aŭgusto jam 60 000 fajrestingistoj eniris la ĉefurbon. Ankaŭ la maristoj estas alvokitaj, kaj ĉiutage formiĝas novaj kor-
-
-pusoj kun diversaj nomoj: volontaires, franctireurs, eclaireurs.
+de aŭgusto jam 60 000 fajrestingistoj eniris la ĉefurbon. Ankaŭ la maristoj estas alvokitaj, kaj ĉiutage formiĝas novaj korpusoj kun diversaj nomoj: volontaires, franctireurs, eclaireurs.
 
 
 ĉiam pli kaj pli rapide sekvis la okazaĵoj unu la alian. Sed nur
@@ -19586,9 +18301,7 @@ ne ankoraŭ eksplodis, sed oni aŭdas ĝian bruadon. En ĉiuj
 
 oficialaj elmontroj, en la stratbruoj, en ĉiuj publikaj aranĝoj
 
-— ĉie nur la sola celo: ”mort aux Prussiens”. ĉiuj ĉi trupoj, regulaj kaj malregulaj, tiuj ĉi municioj, tiuj ĉi laboristoj rapidan-
-
-taj al la fortikaĵoj kun siaj iloj kaj ĉaroj, tiuj ĉi transportoj de
+— ĉie nur la sola celo: ”mort aux Prussiens”. ĉiuj ĉi trupoj, regulaj kaj malregulaj, tiuj ĉi municioj, tiuj ĉi laboristoj rapidantaj al la fortikaĵoj kun siaj iloj kaj ĉaroj, tiuj ĉi transportoj de
 
 armiloj, ĉio, kion oni vidas kaj aŭdas, signifas per formoj aŭ
 
@@ -19624,9 +18337,7 @@ kiu kaŭzis la malfeliĉon. ĉi tiu nun ĉeestas, kaj ĉiu forto, ĉiu
 
 entuziasmo estas uzata por ĝin forigi aŭ kune perei kun nepra oferkuraĝo. Kredu min: troviĝas granda amkapablo en ni
 
-homoj; nur estas domaĝe, ke ni ĝin malŝparas sur la malnovaj vojoj de la malamikeco … Kaj transe, kion faras la mal-
-
-amataj, invadantaj, ruĝharaj, orientaj barbaroj? Ili estas minace elvokitaj kaj ili invadas la landon de tiuj, kiuj minacis in-
+homoj; nur estas domaĝe, ke ni ĝin malŝparas sur la malnovaj vojoj de la malamikeco … Kaj transe, kion faras la malamataj, invadantaj, ruĝharaj, orientaj barbaroj? Ili estas minace elvokitaj kaj ili invadas la landon de tiuj, kiuj minacis in-
 
 vadi ilian: ’al Berlino, al Berlino!’ ĉu vi memoras, kiel tiu krio
 
@@ -19694,9 +18405,7 @@ sensacian ordonon, kiun li ĵus publikigis.”
 
 ne?”
 
-”Vi ne ankoraŭ divenis. Forigitaj estas iuj, — kaj provizistinoj ili ankaŭ estas, ĉar ili prezentas la pokalon de la volup-
-
-to, kaj eĉ flegistinoj estas forigitaj laŭ speciala vidpunkto,
+”Vi ne ankoraŭ divenis. Forigitaj estas iuj, — kaj provizistinoj ili ankaŭ estas, ĉar ili prezentas la pokalon de la volupto, kaj eĉ flegistinoj estas forigitaj laŭ speciala vidpunkto,
 
 unuvorte — sen plua ŝarado: la demimonde estas forpelita.
 
@@ -19714,9 +18423,7 @@ malvirto estos forpelita el la urbo — opinias la piuloj — kiu
 
 scias, ĉu la evidente kolerigita ĉielo ne ree verŝos sian favoron sur la loĝantaron? Kaj nun, kiam oni sin preparas por la
 
-serioza, malhava tempo de la sieĝo, kion farus ĉi tie la frenezaj, malŝparemaj publikulinoj? La aranĝo do ŝajnas al la pli-
-
-multo inda, morala kaj krom tio ankaŭ patriota, ĉar granda
+serioza, malhava tempo de la sieĝo, kion farus ĉi tie la frenezaj, malŝparemaj publikulinoj? La aranĝo do ŝajnas al la plimulto inda, morala kaj krom tio ankaŭ patriota, ĉar granda
 
 nombro de tiuj virinoj estas fremdulinoj, anglinoj, sudlandaninoj, eĉ germaninoj — eble inter la lastaj spioninoj. Ne, ne,
 
@@ -19738,9 +18445,7 @@ grandaj, florantaj, belegaj landoj — ne estis plu du nacioj, kies
 
 armeoj plenumis kavaliran duelon: en la tutan popolon eniĝis
 
-la malamo al la tuta kontraŭula popolo. La malamikeco fariĝis institucio ne dependa de la daŭro de la milito, sed certi-
-
-ganta sian konstantecon eĉ en la venonta idaro.
+la malamo al la tuta kontraŭula popolo. La malamikeco fariĝis institucio ne dependa de la daŭro de la milito, sed certiganta sian konstantecon eĉ en la venonta idaro.
 
 Elpelitaj — post tri tagoj ili estis devigataj forlasi la urbon
 
@@ -19748,17 +18453,13 @@ Elpelitaj — post tri tagoj ili estis devigataj forlasi la urbon
 
 ordono trafis multajn honestajn, senkulpajn familiojn. Inter
 
-la komercistoj, kiuj nin provizis per komercaĵoj por la meblado de nia hejmo, troviĝis kelkaj germanoj: kaleŝfaristo, tapeti-
-
-sto kaj meblisto. Depost dek, dudek jaroj ili loĝis en Parizo;
+la komercistoj, kiuj nin provizis per komercaĵoj por la meblado de nia hejmo, troviĝis kelkaj germanoj: kaleŝfaristo, tapetisto kaj meblisto. Depost dek, dudek jaroj ili loĝis en Parizo;
 
 tie ili fondis hejmon; tie ili havis ĉiujn siajn komercajn rilatojn
 
 — oni nun postulis, ke ili foriru post tri tagoj, ŝlosu siajn pordojn, forlasu ĉion al ili karan kaj kutiman; perdu sian havon,
 
-sian klientaron, sian akiraĵon. —Konsternitaj la kompatinduloj alkuris por komuniki al ni la ilin trafantan malfeliĉon; an-
-
-kaŭ la laboro, kiun ili estis liverontaj al ni, devis esti interrompita, la metiejoj fermitaj. Tordante siajn manojn kaj kun lar-
+sian klientaron, sian akiraĵon. —Konsternitaj la kompatinduloj alkuris por komuniki al ni la ilin trafantan malfeliĉon; ankaŭ la laboro, kiun ili estis liverontaj al ni, devis esti interrompita, la metiejoj fermitaj. Tordante siajn manojn kaj kun lar-
 
 moj en okuloj ili plende diris al ni sian ĉagrenon: ”Mi havas
 
@@ -19975,9 +18676,7 @@ sentas. La cerba malsano, kiun mi suferis, la preskaŭ konstanta foresto aŭ alm
 
 ĉiuj pensado kaj juĝado, ĉiuj meditado kaj pripensado malaperis el mia kapo, kaj restis nur malpreciza ĝuado de ekzisto,
 
-kia ĝi estas — kiel dirite — sentata de infanoj, precipe de infanoj dorlotataj … Ne mankis al mi ama flegado. La edzo, zor-
-
-gema, amema kaj nelacigebla estis apud mi tage kaj nokte. Li
+kia ĝi estas — kiel dirite — sentata de infanoj, precipe de infanoj dorlotataj … Ne mankis al mi ama flegado. La edzo, zorgema, amema kaj nelacigebla estis apud mi tage kaj nokte. Li
 
 ankaŭ ofte alkondukis miajn infanojn al mia lito. Kiom da
 
@@ -20005,9 +18704,7 @@ edzo estas apud mi, min protektante kaj gardante, kiel la plej
 
 karan trezoron de sia koro. Pri la milito, kiu furiozis ekstere,
 
-antaŭ la pordegoj de la urbo, mi preskaŭ ĉion estis forgesinta; kaj kiam tamen iufoje rememoro de ĝi fulme sin prezen-
-
-tis al mi, mi ĝnsideris kiel aferon tute malproksiman,
+antaŭ la pordegoj de la urbo, mi preskaŭ ĉion estis forgesinta; kaj kiam tamen iufoje rememoro de ĝi fulme sin prezentis al mi, mi ĝnsideris kiel aferon tute malproksiman,
 
 
 min ne koncemantan, kvazaŭ ĝi okazus en Ajnujo aŭ sur alia
@@ -20024,9 +18721,7 @@ malvarma, ĝemanta urbo. La milito ankoraŭ furiozis.
 
 Dume la vintro estis alveninta, glacia. Nun mi eksciis, kio
 
-okazis dum mia longa senkonscio. La ĉefurbo de la ”frata lando”, Strassburg, ”la belega,” la ”vere germana,” estis bombi-
-
-ta; ĝia biblioteko detruita; sume falis sur ĝin 193 722 bomboj
+okazis dum mia longa senkonscio. La ĉefurbo de la ”frata lando”, Strassburg, ”la belega,” la ”vere germana,” estis bombita; ĝia biblioteko detruita; sume falis sur ĝin 193 722 bomboj
 
 kaj grenadoj — kvar, kvin ĉiuminute.
 
@@ -20034,15 +18729,11 @@ Strassburg estas o k u p i t a .
 
 —La lando nun sovaĝe malesperas — per tia malespero
 
-degeneranta ĝis furiozo kaj frenezo. Oni serĉas en Nostradamus, por trovi antaŭdirojn de la nuntempaj okazaĵoj. Anko-
-
-raŭ pli malbone: demonhavantoj montriĝas: estas kvazaŭ refalo en mezepokan spiritnokton, tralumigitan de inferaj faj-
+degeneranta ĝis furiozo kaj frenezo. Oni serĉas en Nostradamus, por trovi antaŭdirojn de la nuntempaj okazaĵoj. Ankoraŭ pli malbone: demonhavantoj montriĝas: estas kvazaŭ refalo en mezepokan spiritnokton, tralumigitan de inferaj faj-
 
 roj …
 
-”Mi rifuĝu al la beduenoj!” kriis Gustave Flaubert. ”Mi reiru en la duone konscian revlandon de mia malsano!” mi plen-
-
-de diris. Nun mi denove estis sana kaj devis sperti kaj kompreni ĉion okazanta ĉirkaŭ mi. Tiam rekomenciĝis miaj en-
+”Mi rifuĝu al la beduenoj!” kriis Gustave Flaubert. ”Mi reiru en la duone konscian revlandon de mia malsano!” mi plende diris. Nun mi denove estis sana kaj devis sperti kaj kompreni ĉion okazanta ĉirkaŭ mi. Tiam rekomenciĝis miaj en-
 
 skriboj en la ruĝajn kajerojn, kaj mi trovas en ili la jenajn
 
@@ -20081,9 +18772,7 @@ Sougé (tio estas patriota devo). Generalo Kraatz ordonas
 
 la punon de tiuj lokoj (tio estas generala devo). ”Ekbruligu” estas la ordono, kaj la soldatoj — verŝajne bonanimaj,
 
-mildaj homoj — obeas (tio estas soldata devo) kaj bruligas. La flamoj altiĝas al ĉielo kaj la domoj krakante disfa-
-
-las sur edzon, edzinon kaj infanojn — sur forkurantajn,
+mildaj homoj — obeas (tio estas soldata devo) kaj bruligas. La flamoj altiĝas al ĉielo kaj la domoj krakante disfalas sur edzon, edzinon kaj infanojn — sur forkurantajn,
 
 plorantajn, blekantajn kaj brulantajn homojn kaj bestojn.
 
@@ -20096,9 +18785,7 @@ Kontraŭ la lasta supozo protestas la civilizita konscienco.
 
 ĉu bombi tiun ĉi ”ville lumière”, tiun ĉi allogejon de ĉiuj
 
-nacioj, tiun ĉi brilan artejon — kun ĝiaj neanstataŭeblaj riĉaĵoj kaj trezoroj kiel iun ajn fortikaĵon? Neeble; la tuta neŭ-
-
-trala gazetaro (kiel mi poste eksciis) protestas. Male, la gazetoj de la milita partio en Berlino instigas al tio. Estus, ili skri-
+nacioj, tiun ĉi brilan artejon — kun ĝiaj neanstataŭeblaj riĉaĵoj kaj trezoroj kiel iun ajn fortikaĵon? Neeble; la tuta neŭtrala gazetaro (kiel mi poste eksciis) protestas. Male, la gazetoj de la milita partio en Berlino instigas al tio. Estus, ili skri-
 
 
 bas, la sola rimedo por fini la militon, kaj k o n k e r i kaj
@@ -20156,20 +18843,14 @@ egalaj antaŭ la danĝero. C’est le bombardement — c’est le bombardement! 
 
 Estis terure — kaj tamen, mi ne precize rememoras mian
 
-senton: estis certa admiranta tremo, speco de kontento, travivi ion tiel grandiozan, esti en mezo de ĉi tiu gravega oka-
-
-zaĵo, ne timante la propran danĝeron. Miaj pulsoj batis, mi
+senton: estis certa admiranta tremo, speco de kontento, travivi ion tiel grandiozan, esti en mezo de ĉi tiu gravega okazaĵo, ne timante la propran danĝeron. Miaj pulsoj batis, mi
 
 sentis ion — kiel mi ĝin nomos? — kvazaŭ fieron de kuraĝo.
 
 
-Cetere la afero estis malpli terura ol ĝi ŝajnis en la unua momento. Estis neniuj brulantaj domoj, neniuj terurkriantaj ho-
+Cetere la afero estis malpli terura ol ĝi ŝajnis en la unua momento. Estis neniuj brulantaj domoj, neniuj terurkriantaj homoj, neniu konstante alfluganta bombhajlo — sed nur surda,
 
-moj, neniu konstante alfluganta bombhajlo — sed nur surda,
-
-malproksima, de pli malpli longaj intertempoj disigita rulado. Post kelka tempo oni preskaŭ alkutimiĝis al ĝi. La pariza-
-
-noj elektis kiel promencelon tiajn punktojn, de kiuj pli bone
+malproksima, de pli malpli longaj intertempoj disigita rulado. Post kelka tempo oni preskaŭ alkutimiĝis al ĝi. La parizanoj elektis kiel promencelon tiajn punktojn, de kiuj pli bone
 
 aŭdebliĝis la kanonmuziko. ĵetitaĵo okaze falis sur straton,
 
@@ -20202,9 +18883,7 @@ aperanta antaŭ mia interna okulo malkovris al mi la tutan
 
 ĉagrenegon entenata en tiu simpla anonco … mi vidis niajn
 
-du infanojn, Rudolf kaj Silvia — Ne, mi ne povis toleri la penson! La sciigoj, kiujn oni ricevas, estas maloftaj; ĉiuj poŝtaj ko-
-
-munikaĵoj kompreneble estas interrompitaj; oni rilatas kun la
+du infanojn, Rudolf kaj Silvia — Ne, mi ne povis toleri la penson! La sciigoj, kiujn oni ricevas, estas maloftaj; ĉiuj poŝtaj komunikaĵoj kompreneble estas interrompitaj; oni rilatas kun la
 
 ekstero nur per leterkolomboj kaj balonoj. La famoj, kiuj disvastiĝas, estas kontraŭdiraj. Oni raportas pri venkaj atakoj, aŭ
 
@@ -20216,9 +18895,7 @@ aŭ oni certigas, ke prefere la komandantoj de la fortikaĵoj
 
 eksplodigus sin mem kaj tutan Parizon, ol ili permesos al unu
 
-germana soldato eniri la urbon. Oni rakontas, ke la tuta loĝantaro de la lando, precipe el la sudo (”le midi se lève”) ata-
-
-kas la sieĝaŭtojn de malantaŭe, por malebligi ilian returnan
+germana soldato eniri la urbon. Oni rakontas, ke la tuta loĝantaro de la lando, precipe el la sudo (”le midi se lève”) atakas la sieĝaŭtojn de malantaŭe, por malebligi ilian returnan
 
 marŝon kaj por ilin ĉiujn mortigi. Krom la malveraj sciigoj,
 
@@ -20292,9 +18969,7 @@ milito naskita, ĉi tiu rezulto estos honorata. De nun estos la
 
 du plej progresintaj civilizitaj landoj de la kontinento, kiuj
 
-daŭrigos la militan spiriton — unu por repagi la ricevitan baton, la alia por konservi la akiritan potencon; ĉi tie pro ma-
-
-lamo, tie pro amo; ĉi tie pro venĝemo, tie pro dankemo —
+daŭrigos la militan spiriton — unu por repagi la ricevitan baton, la alia por konservi la akiritan potencon; ĉi tie pro malamo, tie pro amo; ĉi tie pro venĝemo, tie pro dankemo —
 
 tute same: Vi nur fermu vian pacan protokolon — por longa
 
@@ -20322,9 +18997,7 @@ princoj, prezenti la imperiestran kronon al la maljuna venkinto, havas ion entuz
 
 ke tiu unuiĝo ne rezultis el paca, sed el milita klopodo. ĉu do,
 
-se Napoleono, la 19-an de julio, ne estus forsendinta la militan deklaron, la germanoj ne estus havintaj sufiĉe da patrio-
-
-tismo, da forto, da unueco por per si mem efektivigi tion, pri
+se Napoleono, la 19-an de julio, ne estus forsendinta la militan deklaron, la germanoj ne estus havintaj sufiĉe da patriotismo, da forto, da unueco por per si mem efektivigi tion, pri
 
 kio ili de nun estos tiel fieraj, nome esti ”unuanima popolo de
 
@@ -20381,14 +19054,9 @@ ni ankaŭ priparolis la estontecon: Parizo devos kapitulaci, la
 
 milito finiĝos kaj tiam ni povos denove esti feliĉaj kun bona
 
-konscienco. Samtempe ni ekzamenis la garantiojn de nia feliĉo. Dum la ok jaraj de nia geedziĝa vivo estis eĉ ne unu mal-
+konscienco. Samtempe ni ekzamenis la garantiojn de nia feliĉo. Dum la ok jaraj de nia geedziĝa vivo estis eĉ ne unu malafabla vorto — multon ni kune estis suferintaj kaj ĝuintaj —
 
-
-afabla vorto — multon ni kune estis suferintaj kaj ĝuintaj —
-
-vere, nia amo, nia unueco estis tiel fortika, ke ĝia malplifortiĝo ne estis timota. Kontraŭe! — ni nur pli kaj pli intime ku-
-
-niĝos — ĉiu nova komuna sperto fariĝos nova ligilo. Fariĝinte
+vere, nia amo, nia unueco estis tiel fortika, ke ĝia malplifortiĝo ne estis timota. Kontraŭe! — ni nur pli kaj pli intime kuniĝos — ĉiu nova komuna sperto fariĝos nova ligilo. Fariĝinte
 
 paro de blankharaj gemaljunuloj — kun kia ĝojo ni tiam povos rememori la feliĉan estintecon, kia ore milda vivvespero
 
@@ -20417,9 +19085,7 @@ tio, ridetante interŝanĝitaj amaj rigardoj kaj paroloj: ”ĉu vi
 memoras? … tiam, kiam —”
 
 
-Multajn el la antaŭaj folioj mi skribis kun abomeno kaj penego. Ne sen interna teruro mi povis priskribi la scenojn tra-
-
-vivitajn dum mia veturo al Bohemujo kaj dum la ˛olera semajno en Grumitz. Mi tion faris por obei al devadmono.
+Multajn el la antaŭaj folioj mi skribis kun abomeno kaj penego. Ne sen interna teruro mi povis priskribi la scenojn travivitajn dum mia veturo al Bohemujo kaj dum la ˛olera semajno en Grumitz. Mi tion faris por obei al devadmono.
 
 Amata buŝo iam solene ordonis al mi laŭvorte:
 
@@ -20440,9 +19106,7 @@ Ne, mi tute ne kapablas ĝin priskribi!
 
 Mi provis tion fari: dek duone surskribitaj, disŝiritaj paperfolioj kuŝas sur la planko apud mia skribotablo — korspasmo
 
-min kaptis — la pensoj haltis aŭ sovaĝe rondiris en mia cerbo — mi estis devigita forĵeti la plumon kaj plorĝemi mal-
-
-dolĉe, fortege, plende, kiel infano.
+min kaptis — la pensoj haltis aŭ sovaĝe rondiris en mia cerbo — mi estis devigita forĵeti la plumon kaj plorĝemi maldolĉe, fortege, plende, kiel infano.
 
 Nun, post kelkaj horoj, mi daŭrigas mian taskon. Sed mi
 
@@ -20470,9 +19134,7 @@ Kiam mi rekonsciiĝis, la paco estis farita — la komunuma
 
 milito finita. Dum monatoj mi vivis en malsano — flegata de mia fidela sinjorino Anna — ne sciante, ke mi vivas. Kaj
 
-kia malsano ĝi estis, mi eĉ hodiaŭ ne scias. Miaj amikoj dolĉanime ĝin nomis tifo; sed mi kredas, ke ĝi estis simple frene-
-
-zeco.
+kia malsano ĝi estis, mi eĉ hodiaŭ ne scias. Miaj amikoj dolĉanime ĝin nomis tifo; sed mi kredas, ke ĝi estis simple frenezeco.
 
 Tute konfuze mi memoras, ke en la lasta tempo mia spirito
 
@@ -20490,13 +19152,9 @@ komprenon de mia malfeliĉo, ne atencis mian vivon, aŭ ke la
 
 doloro min ne mortigis, okazis pro la posedo de miaj infanoj.
 
-Per ili mi kapablis, por ili mi d e v i s vivi. Jam antaŭ mia malsano — la tagon mem de la teruraĵo — Rudolf savis mian vi-
+Per ili mi kapablis, por ili mi d e v i s vivi. Jam antaŭ mia malsano — la tagon mem de la teruraĵo — Rudolf savis mian vivon. Laŭte ĝemante mi estis falinta surgenue, ripetante:
 
-von. Laŭte ĝemante mi estis falinta surgenue, ripetante:
-
-”Morti morti! … Mi devas morti!” Tiam du brakoj min ĉirkaŭprenis kaj peteganta, dolore serioza, mirinde aminda kna-
-
-ba vizaĝo min rigardis:
+”Morti morti! … Mi devas morti!” Tiam du brakoj min ĉirkaŭprenis kaj peteganta, dolore serioza, mirinde aminda knaba vizaĝo min rigardis:
 
 ”Patrino!”
 
@@ -20507,9 +19165,7 @@ en ĉi tiu momento, la unuan fojon — li uzis la vorton p a t r i -
 n o , tio diris al mi en tri silaboj: ”Vi ne estas sola — vi havas
 
 
-filon, kiu partoprenas en via sufero — kiu vin amas kaj honoras pli ol ĉiun, kiu havas neniun en la mondo ol vin — ne for-
-
-lasu vian infanon, patrino!”
+filon, kiu partoprenas en via sufero — kiu vin amas kaj honoras pli ol ĉiun, kiu havas neniun en la mondo ol vin — ne forlasu vian infanon, patrino!”
 
 Mi premis la karulon sur mian koron; — kaj por montri al
 
@@ -20566,9 +19222,7 @@ devus ploregi, mizere ĝemi. Tio daŭras kelkajn sekundojn, la
 
 vekiĝinta ego, ne ankoraŭ sciante, kial tiu malfeliĉa alia estas
 
-tiel malfeliĉa … La sekvanta stadio estas mondampleksa kompato, kiu simpatiplene ekĝemas: ”Ho, vi kompatindaj ho-
-
-moj!” Tiam mi vidas fantomojn kriantajn kaj falantajn pro
+tiel malfeliĉa … La sekvanta stadio estas mondampleksa kompato, kiu simpatiplene ekĝemas: ”Ho, vi kompatindaj homoj!” Tiam mi vidas fantomojn kriantajn kaj falantajn pro
 
 hajlo de mortpafoj — kaj nur nun mi rememoras, ke ankaŭ
 
@@ -20602,10 +19256,7 @@ sola kulpulo estas la m i l i t a s p i r i t o , kaj nur kontraŭ ĝi
 
 mi povus direkti mian — tro malfortan — persekutadon.
 
-Mia filo Rudolf kunsentas kun miaj opinioj — kio kompreneble ne malhelpas lin ĉiujare partopreni la militistajn ekzer-
-
-
-cojn, nek malhelpos lin marŝi al la landlimo, se morgaŭ okazos la eŭropa militego nin minacanta. Kaj tiam mi eble an-
+Mia filo Rudolf kunsentas kun miaj opinioj — kio kompreneble ne malhelpas lin ĉiujare partopreni la militistajn ekzercojn, nek malhelpos lin marŝi al la landlimo, se morgaŭ okazos la eŭropa militego nin minacanta. Kaj tiam mi eble an-
 
 koraŭ unu fojon vidos, kiel mia plej kara trezoro en la monda estos oferata al Molo˛ — kiel la ambenita hejmo, en kiu
 
@@ -20613,9 +19264,7 @@ mia maljunaĝo trovus ripozon kaj pacon, estos detruata.
 
 ĉu mi devos ankoraŭ tion suferi kaj tiam fariĝi por ĉiam
 
-freneza, aŭ ĉu mi vidos la triumfon de la justeco kaj de la humaneco, kiu nuntempe tiel serioze provas efektiviĝi per mult-
-
-oblaj interligoj kaj en ĉiuj klasoj de la popoloj?
+freneza, aŭ ĉu mi vidos la triumfon de la justeco kaj de la humaneco, kiu nuntempe tiel serioze provas efektiviĝi per multoblaj interligoj kaj en ĉiuj klasoj de la popoloj?
 
 La ruĝaj kajeroj — mia taglibro — ne enhavas pluajn enskribaĵojn. Sub la daton de la 1-a de mi metis
 
@@ -20668,25 +19317,19 @@ en Germanujo, en Svisujo, en Ameriko — formiĝis unuiĝoj,
 
 kies celo estas per deviga premo de la popola volo admoni la
 
-registarojn, ke ili transmetu siajn estontajn disputojn al internacia arbitracia tribunalo — de ili mem rajtigita — por ke tia-
-
-maniere unufoje por ĉiam ili per r a j t o anstataŭu krudan
+registarojn, ke ili transmetu siajn estontajn disputojn al internacia arbitracia tribunalo — de ili mem rajtigita — por ke tiamaniere unufoje por ĉiam ili per r a j t o anstataŭu krudan
 
 perforton. Ke tio ne estas revo, ne fantaziaĵo, pruvas la faktoj: Alabamo, la Insuloj Karolinaj kaj kelkaj aliaj ”demandoj”
 
 estas tiamaniere solvitaj. Kaj ne estas nur homoj sen potenco kaj rango — kiel iam la malriĉa forĝisto — kiuj nun kuniĝas
 
-por ĉi tiu paca laboro, ne: parlamentanoj, episkopoj, sciencistoj, senatoroj, ministroj troviĝas sur la listoj, ankaŭ tiu par-
-
-tio, kiu jam havas kelkajn milionojn da anoj, la partio de la
+por ĉi tiu paca laboro, ne: parlamentanoj, episkopoj, sciencistoj, senatoroj, ministroj troviĝas sur la listoj, ankaŭ tiu partio, kiu jam havas kelkajn milionojn da anoj, la partio de la
 
 laboristoj, de la p o p o l o , en kies programo troviĝas inter
 
 aliaj gravaj postuloj la p o p o l a p a c o . — ĉion ĉi mi scias
 
-(la plimulto pri tio ne sciiĝas), ĉar mi daŭrigis rilati kun la personoj, kun kiuj Friedrich estis konatiĝinta, por servi sian al-
-
-tan celon. Kion mi ekkonis per ili pri la sukcesoj kaj planoj de
+(la plimulto pri tio ne sciiĝas), ĉar mi daŭrigis rilati kun la personoj, kun kiuj Friedrich estis konatiĝinta, por servi sian altan celon. Kion mi ekkonis per ili pri la sukcesoj kaj planoj de
 
 
 la pacaj societoj, mi fidele kaj precize enskribis en la ”protokolon”.
@@ -20703,9 +19346,7 @@ London 41, Outer Temple,
 
 Tre estimata sinjorino, vi faris al mi la honoron postuli de
 
-mi detalojn pri la nuna stato de la grava afero, al kiu vi dediĉis vian vivon. Jen mia respondo: Eble neniam en la mon-
-
-da historio, la paca demando estis tiom promesanta. ŝajnas,
+mi detalojn pri la nuna stato de la grava afero, al kiu vi dediĉis vian vivon. Jen mia respondo: Eble neniam en la monda historio, la paca demando estis tiom promesanta. ŝajnas,
 
 ke fine la longa nokto de mortigo kaj ruinigo finiĝas; kaj ni,
 
@@ -20735,9 +19376,7 @@ teruro.”
 
 ”Kiuj antaŭsignoj,” vi demandas, ”estas videblaj per ĉi tiu
 
-alveno de pli hela tago?” Nu permesu, ke mi responde demandu vin, ĉu la ĵus en Parizo okazinta kunveno de repre-
-
-zentantoj de c e n t societoj por la deklaro de internacia interkonsento, por la anstataŭo de stato perforta kaj maljusta
+alveno de pli hela tago?” Nu permesu, ke mi responde demandu vin, ĉu la ĵus en Parizo okazinta kunveno de reprezentantoj de c e n t societoj por la deklaro de internacia interkonsento, por la anstataŭo de stato perforta kaj maljusta
 
 per lojala kaj justa, ne estas okazintaĵo sen komparo en historio? ĉu ni ne vidis, en tiu okazo, homojn el multaj landoj
 
@@ -20784,13 +19423,9 @@ nombraj, sed ke ĉi tiu kongreso estu ne laŭvola, sed oficiala,
 diplomata kongreso. Kion ni ne povas efektivigi per leĝa devigo, tion ni tamen povas efike helpi. Kiel reprezentantoj de
 
 
-la diversaj ŝtatoj ni povas uzi la plej fortan ekzistantan potencon — nome la potencon al ni transdonitan de niaj elek-
+la diversaj ŝtatoj ni povas uzi la plej fortan ekzistantan potencon — nome la potencon al ni transdonitan de niaj elektintoj.
 
-tintoj.
-
-Vi devas tion scii, sinjoroj, la plimulto el niaj samlandanoj estas pacamantoj. Permesu do, ke, konsente kun la fran-
-
-coj, mi korege deziru al vi bonvenon ktp.”
+Vi devas tion scii, sinjoroj, la plimulto el niaj samlandanoj estas pacamantoj. Permesu do, ke, konsente kun la francoj, mi korege deziru al vi bonvenon ktp.”
 
 La ĉeestantaj konferencanoj de la dana, hispana kaj itala
 
@@ -20802,9 +19437,7 @@ en Londono.
 
 Ankaŭ princa manifesto troviĝas en la blua kajero — datumita: marton 1888 — manifesto, en kiu fine — rompante la
 
-tradicion — aperas paca spirito anstataŭ malpaca. Sed la noblulo, kiu diris tiujn vortojn al sia popolo, la mortanto, kiu elu-
-
-zis siajn lastajn fortojn, kaptante la sceptron, kiun li intencis
+tradicion — aperas paca spirito anstataŭ malpaca. Sed la noblulo, kiu diris tiujn vortojn al sia popolo, la mortanto, kiu eluzis siajn lastajn fortojn, kaptante la sceptron, kiun li intencis
 
 manuzi, kvazaŭ ĝi estus palmbranĉo — tiu noblulo senpotence restis katenita sur sia dolorlito, kaj tre baldaŭ ĉio estis
 
@@ -20922,17 +19555,13 @@ La bapto okazis hieraŭ. ĉi tiu solenaĵo fariĝis duoble feliĉiga,
 
 grafo Anton Delnitzky.
 
-Mi do estas per miaj infanoj ĉirkaŭita de bonegaj cirkonstancoj. Rudolf, depost ses jaraj posedanto de la Dotzkya he-
-
-redaĵo kaj depost kvar jaroj edziĝinta kun Beatrix, naskita
+Mi do estas per miaj infanoj ĉirkaŭita de bonegaj cirkonstancoj. Rudolf, depost ses jaraj posedanto de la Dotzkya heredaĵo kaj depost kvar jaroj edziĝinta kun Beatrix, naskita
 
 Griesbach, al li destinita de la infaneco — la plej ĉarma estulino imagebla — vidas nun per la naskiĝo de heredonto sian
 
 plej koran deziron plenumita. Resume: brilaj, enviindaj sortoj.
 
-Tagmanĝo servita en la ĝardenhalo kunigis la baptogastojn. La vitraj pordoj estis malfermitaj, kaj la aero de la dolĉe-
-
-ga somera posttagmezo eniĝis kun odoro de rozoj.
+Tagmanĝo servita en la ĝardenhalo kunigis la baptogastojn. La vitraj pordoj estis malfermitaj, kaj la aero de la dolĉega somera posttagmezo eniĝis kun odoro de rozoj.
 
 Apud mi sidis grafino Lori Griesbach, la patrino de Beatrix.
 
@@ -20995,9 +19624,7 @@ via filo — sed mi tute ne deziras resti kun Beatrix … Cetere ŝi
 
 ankaŭ tion ne postulas: bopatrino en la hejmo ne estas dezirinda, ĉar oni volas estri en la domo … Kompreneble oni koleras
 
-kontraŭ la servistaro; sed oni almenaŭ povas ordoni al ili. Kredu min: mi tute ne estus malinklina al nova edziniĝo. Kom-
-
-preneble, prudenta edziniĝo kun seriozulo —”
+kontraŭ la servistaro; sed oni almenaŭ povas ordoni al ili. Kredu min: mi tute ne estus malinklina al nova edziniĝo. Kompreneble, prudenta edziniĝo kun seriozulo —”
 
 ”Ministro aŭ iu simila —” mi interrompis ridetante.
 
@@ -21030,13 +19657,9 @@ Unu el la gastoj, iu r. k. i. ekskolonelo, frapetis sian glason
 
 kaj, ho ve — tosto! pensis la plimulto, interrompante siajn
 
-apartajn interparoladojn kaj kun ĝemoj sin pretigante al aŭskultado de la oratoro. Estis vere ĝeminde: tri fojojn la mal-
+apartajn interparoladojn kaj kun ĝemoj sin pretigante al aŭskultado de la oratoro. Estis vere ĝeminde: tri fojojn la malfeliĉulo haltis, kaj liaj eldiritaj deziroj estis same malfeliĉaj. Li
 
-feliĉulo haltis, kaj liaj eldiritaj deziroj estis same malfeliĉaj. Li
-
-aprobis la baptinfanon, ke li naskiĝis en epoko, en kiu la patrujo baldaŭ bezonos filojn … ”Li estonte same kiel lia patri-
-
-na prapatro, same kiel lia patra avo manuzu la glavon … li
+aprobis la baptinfanon, ke li naskiĝis en epoko, en kiu la patrujo baldaŭ bezonos filojn … ”Li estonte same kiel lia patrina prapatro, same kiel lia patra avo manuzu la glavon … li
 
 mem nasku multajn filojn, kiuj siaflanke faros honoron al la
 
@@ -21066,9 +19689,7 @@ armeo, kiun ni havas nun, estas io grandioza kaj devas terurigi ĉiujn malpacant
 
 La leĝo pri la rezervarmeo, trudante la militservon al ĉiuj
 
-taŭgaj ŝtatanoj de la 19-a vivjaro ĝis la 42-a, al la estontaj oficiroj eĉ ĝis la 60-a, permesas al ni, jam per la unua kolekta-
-
-do, envicigi 4 800 000 soldatojn. Aliflanke oni ne povas nei,
+taŭgaj ŝtatanoj de la 19-a vivjaro ĝis la 42-a, al la estontaj oficiroj eĉ ĝis la 60-a, permesas al ni, jam per la unua kolektado, envicigi 4 800 000 soldatojn. Aliflanke oni ne povas nei,
 
 
 ke la kreskanta postulo de la milita administracio troŝarĝas la
@@ -21144,19 +19765,13 @@ masko — palpebrumas la interkonsentaj rigardoj; kaj la deputitoj, kiuj konsent
 
 kune kun ili.”
 
-”ĉu la reprezentantoj de la popolo?” interrompis la ministro. ”Oni povas nur laŭdi la oferkuraĝon, kiun ili ĉiam mon-
-
-tras en gravaj tempoj kaj kiu trovas sian aprobindan esprimon en la unuanima voĉdona akcepto de la respondaj leĝoj.”
+”ĉu la reprezentantoj de la popolo?” interrompis la ministro. ”Oni povas nur laŭdi la oferkuraĝon, kiun ili ĉiam montras en gravaj tempoj kaj kiu trovas sian aprobindan esprimon en la unuanima voĉdona akcepto de la respondaj leĝoj.”
 
 ”Pardonu, ekscelenco, al ĉiu el tiuj unuanimaj voĉdonintoj
 
-mi volus krii: Via ’jes’ forprenos al iu patrino ŝian solan infanon; — via elpikos la okulojn al iu kompatindulo; — via bru-
+mi volus krii: Via ’jes’ forprenos al iu patrino ŝian solan infanon; — via elpikos la okulojn al iu kompatindulo; — via bruligos neanstataŭeblan bibliotekon; — via frakasos la cerbon
 
-ligos neanstataŭeblan bibliotekon; — via frakasos la cerbon
-
-de poeto, kiu estus estinta la gloro de sia lando … Sed vi voĉdonis tiun ’jes’ nur por ne ŝajni malkuraĝa — kvazaŭ oni de-
-
-vus timi la konsenton nur por si mem. — ĉu vi do ne estis
+de poeto, kiu estus estinta la gloro de sia lando … Sed vi voĉdonis tiun ’jes’ nur por ne ŝajni malkuraĝa — kvazaŭ oni devus timi la konsenton nur por si mem. — ĉu vi do ne estis
 
 deputita por valorigi la volon de la popolo? Kaj la popolo volas fruktoportan laboron, senŝarĝigon, pacon …”
 
@@ -21179,13 +19794,9 @@ povas hodiaŭ klare antaŭvidi. Pro la timindeco de la jam
 
 atingita kaj ankoraŭ pligrandiĝonta armila tekniko, pro la
 
-vastegeco de la armeoj, la proksima milito ne estos nur ’grava’, sed — ne ekzistas vorto por tio — ĝeminda, kolosa mal-
+vastegeco de la armeoj, la proksima milito ne estos nur ’grava’, sed — ne ekzistas vorto por tio — ĝeminda, kolosa malfeliĉego … Helpo kaj flegado estos neeblaj … la aranĝoj por la
 
-feliĉego … Helpo kaj flegado estos neeblaj … la aranĝoj por la
-
-vunditoj kaj la provizado, kompare kun la postuloj, montriĝos kiel nura ironio. La proksima milito, pri kiu la homoj pa-
-
-rolas tiel flue kaj trankvilanime, ne signifos gajnon por unuj
+vunditoj kaj la provizado, kompare kun la postuloj, montriĝos kiel nura ironio. La proksima milito, pri kiu la homoj parolas tiel flue kaj trankvilanime, ne signifos gajnon por unuj
 
 kaj perdon por la aliaj; sed p e r e o n p o j ĉ i u j . Kiu el ni,
 
@@ -21203,9 +19814,7 @@ pli malsaĝajn ol vin mem? Do mi volas rakonti al vi fabeleton:
 
 Antaŭ la fermita pordo de bela ĝardeno, sopirege rigardante en ĝin, staris amaso da homoj, mil kaj unu. La pordisto
 
-havis la ordonon, enirigi la homojn, se la plimulto tion deziras. Li alvokis unu el ili: ’Diru, sed tute malkaŝe — ĉu vi de-
-
-ziras eniri?’
+havis la ordonon, enirigi la homojn, se la plimulto tion deziras. Li alvokis unu el ili: ’Diru, sed tute malkaŝe — ĉu vi deziras eniri?’
 
 ’Ho jes, mi certe, sed ne la aliaj mil.’ Tiun ĉi respondon la
 
@@ -21224,13 +19833,9 @@ tio okazis, ĉar ĉiu kredis, ke li devas ankaŭ respondi por la
 
 aliaj, anstataŭ nur por si mem.”
 
-”Ja certe,” diris mediteme la ministro, kaj ree Lori Griesbach lin admire rigardis — ”estus certe io bela, se okazus unu-
+”Ja certe,” diris mediteme la ministro, kaj ree Lori Griesbach lin admire rigardis — ”estus certe io bela, se okazus unuanima voĉdonado por propono de senarmigo; — sed aliflanke, kiu registaro kuraĝus komenci? Ja certe, ne estas io pli
 
-anima voĉdonado por propono de senarmigo; — sed aliflanke, kiu registaro kuraĝus komenci? Ja certe, ne estas io pli
-
-dezirinda ol interkonsento; sed aliflanke: kiel mi povas konsideri ebla daŭran interkonsenton, tiel longe kiel ekzistas ho-
-
-maj pasioj kaj apartaj interesoj?”
+dezirinda ol interkonsento; sed aliflanke: kiel mi povas konsideri ebla daŭran interkonsenton, tiel longe kiel ekzistas homaj pasioj kaj apartaj interesoj?”
 
 ”Permesu,” ekparolis nun mia filo Rudolf. ”Kvardek milionoj da ŝtatanoj faras tuton, ĉu ne vere? Kial do ne kelkaj
 
@@ -21277,9 +19882,7 @@ falas la iluzio, laŭ kiu la ŝtata egoismo havas tiun trompan
 
 la profiton de alia … Iam ekestos la kompreno, ke justeco devas esti la fundamento de ĉiu socia vivo … kaj el tiu kompreno
 
-ekfloros la humaneco, la humaneco de la noblulo, kiel Friedrich Tilling kutimis diri … Patrino, jen tiun ĉi glason mi trin-
-
-kos je la memoro de via por ĉiam neforgesebla amato kaj priplorato, al kiu ankaŭ mi ŝuldas ĉion, kion mi pensas kaj ĉiun
+ekfloros la humaneco, la humaneco de la noblulo, kiel Friedrich Tilling kutimis diri … Patrino, jen tiun ĉi glason mi trinkos je la memoro de via por ĉiam neforgesebla amato kaj priplorato, al kiu ankaŭ mi ŝuldas ĉion, kion mi pensas kaj ĉiun
 
 econ, kiun mi havas. Kaj el ĉi tiu glaso” — li ĵetis ĝin al la muro, kie ĝi rompiĝis — ”neniu alia tr fariĝu, kaj hodiaŭ,
 
@@ -21295,9 +19898,7 @@ Kion vi vidas tie?”
 
 Mia rigardo estis direktita al la malfermita vitra pordo. La
 
-radioj de la subiranta suno ĉirkaŭteksis rozujon per ora vaporo kaj — disiĝante de ĝi — klara kiel vivo — mia reva bil-
-
-do: Mi vidas la ĝardentondilon lumetantan — la blankajn
+radioj de la subiranta suno ĉirkaŭteksis rozujon per ora vaporo kaj — disiĝante de ĝi — klara kiel vivo — mia reva bildo: Mi vidas la ĝardentondilon lumetantan — la blankajn
 
 harojn brilantajn … ”Ni estas feliĉa maljuna paro” — li ridetante diras — ”ĉu ne?”
 

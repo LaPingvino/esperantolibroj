@@ -449,9 +449,7 @@ Sed cirkulis malbonaj diroj pri Altringer kaj mi. Tio estus doninta grandan dolo
 
 La diroj pri ni venis al miaj patro kaj patrino, kiam ili iris inter la karbigstakoj en la arbaro de Elvdalen. La maljunulino ne longe pripensis; ŝi veturis tien ĉi por paroli kun mi.
 
-Iun tagon, kiam mi sidis manĝante kun Altringer kaj kelkaj aliaj, ŝi alvenis. Mi vidis ŝin eniri, sed mi ne povis senti, ke ŝi estas mia patrino, Gösta Berling. Mi salutis ŝin kiel fremdulinon kaj invitis ŝin eksidi ĉe mia tablo kaj partopreni la man-
-
-ĝon.
+Iun tagon, kiam mi sidis manĝante kun Altringer kaj kelkaj aliaj, ŝi alvenis. Mi vidis ŝin eniri, sed mi ne povis senti, ke ŝi estas mia patrino, Gösta Berling. Mi salutis ŝin kiel fremdulinon kaj invitis ŝin eksidi ĉe mia tablo kaj partopreni la manĝon.
 
 ŝi volis paroli al mi kiel al sia filino, sed mi diris al ŝi, ke ŝi eraras, miaj gepatroj estas mortintaj, ili ambaŭ mortis en mia edziniĝa tago.
 
@@ -502,10 +500,7 @@ La almozulo ĉe la pordo estis aŭskultinta, kaj la vortoj por momento forprenis
 
 Tiel li lernu, ke malĝojo kaj kulpo troviĝas ne nur ĉe li. Li levis sin kaj iris al la majorino.
 
-”ĉu vi nun volas vivi, Gösta Berling?” ŝi demandis per voĉo, kiun ploro sufokis. ”Kial vi volas morti? Vi havis eblon fariĝi bona pastro, sed neniam tiu Gösta Berling, kiun vi dro-28
-
-
-nigis en brando, estis tiel brile senkulpe blanka, kiel tiu Margareta Celsing, kiun mi sufokis per malamo. ĉu vi volas vivi?”
+”ĉu vi nun volas vivi, Gösta Berling?” ŝi demandis per voĉo, kiun ploro sufokis. ”Kial vi volas morti? Vi havis eblon fariĝi bona pastro, sed neniam tiu Gösta Berling, kiun vi dronigis en brando, estis tiel brile senkulpe blanka, kiel tiu Margareta Celsing, kiun mi sufokis per malamo. ĉu vi volas vivi?”
 
 Gösta ekgenuis antaŭ la majorino.
 
@@ -594,18 +589,13 @@ La ebeno plendas pri tio, ke ĝi havas malgrandan lokon kaj ne povas rigardi mal
 
 ”Vi estas stulta,” la montoj respondas, ”vi devus senti la blovon tie ĉi apud la lago. Por elteni ion tian oni bezonas almenaŭ ŝtonan dorson kaj picean pelton. Cetere vi povas rigardi nin kaj esti kontenta.”
 
-Jes, ĝuste tion la ebeno faras, rigardas la montojn. i bone konas ĉiujn misterajn nuancojn de helo kaj ombro, kiuj moviĝas sur ili. i scias, kiel ili en tagmeza lumo malaltiĝas al la horizonto, malaltaj kaj hele bluetaj, kaj en matena kaj vespera lumo levas sin respektinde altaj, klarbluaj kiel la ĉielo en ze-34
-
-
-nito. Kelkfoje la lumo falas tiel akre sur ilin, ke ili fariĝas verdaj aŭ nigrebluaj, kaj ĉiu unuopa pino, ĉiu vojo kaj ravino estas videbla de mejlolonga distanco.
+Jes, ĝuste tion la ebeno faras, rigardas la montojn. i bone konas ĉiujn misterajn nuancojn de helo kaj ombro, kiuj moviĝas sur ili. i scias, kiel ili en tagmeza lumo malaltiĝas al la horizonto, malaltaj kaj hele bluetaj, kaj en matena kaj vespera lumo levas sin respektinde altaj, klarbluaj kiel la ĉielo en zenito. Kelkfoje la lumo falas tiel akre sur ilin, ke ili fariĝas verdaj aŭ nigrebluaj, kaj ĉiu unuopa pino, ĉiu vojo kaj ravino estas videbla de mejlolonga distanco.
 
 Kelkie okazas ja, ke la montoj iras flanken, donante lokon al la ebeno, por ke ĝi povu rigardi la lagon. Sed kiam ĝi ekvidas la lagon, kiam ĝi kolere siblas kaj sputas kiel sovaĝa kato aŭ estas kovrita de la malvarma fumo, kiu devenas de tio, ke la nimfo okupas sin pri lavado aŭ bierfarado, tiam ĝi baldaŭ konsentas al la montoj kaj retiras sin en sian mallarĝan kap-titejon.
 
 De la plej malnova tempo la homoj kulturis la belegan ebenon, kaj tie fariĝis riĉa regiono. Uzinoj kaj muelejoj estiĝis ĉiuloke, kie rivereto kun sia blankŝaŭma torento ĵetas sin malsupren sur la borda deklivo. Sur la helaj, senarbaj lokoj, kie la ebeno venas al la lago, oni konstruis preĝejojn kaj pas-trodomojn, sed ĉe la valrandoj, meze sur la deklivoj sur ŝton-plena tero, kie la greno ne bone kreskas, tie kuŝas la domoj de la kamparanoj, loĝejoj de oficiroj kaj kelkaj grandbienoj.
 
-Tamen oni rimarku, ke la regiono dum la 1820-aj jaroj tute ne estis tiel kulturita kiel nun. Estis arbaro, lago aŭ marĉo en multaj lokoj, kiuj nun estas kulturataj. La homoj ankaŭ ne estis tre multnombraj. Ili akiris sian vivtenon parte per transportado aŭ per laboro ĉe la multaj uzinoj, parte per laboro en aliaj lokoj; la agrikulturo ne povis nutri ilin. En tiu tempo la loĝantoj de la ebeno vestis sin per hejme teksitaj vestoj, manĝis avenan panon kaj kontentiĝis pri taga salajro de dekdu ŝilingoj7. La mizero estis granda ĉe multaj el ili, sed ofte mildigis ĝin gaja kaj agrabla humoro kaj denaska lerteco kaj taŭ-
-
-geco.
+Tamen oni rimarku, ke la regiono dum la 1820-aj jaroj tute ne estis tiel kulturita kiel nun. Estis arbaro, lago aŭ marĉo en multaj lokoj, kiuj nun estas kulturataj. La homoj ankaŭ ne estis tre multnombraj. Ili akiris sian vivtenon parte per transportado aŭ per laboro ĉe la multaj uzinoj, parte per laboro en aliaj lokoj; la agrikulturo ne povis nutri ilin. En tiu tempo la loĝantoj de la ebeno vestis sin per hejme teksitaj vestoj, manĝis avenan panon kaj kontentiĝis pri taga salajro de dekdu ŝilingoj7. La mizero estis granda ĉe multaj el ili, sed ofte mildigis ĝin gaja kaj agrabla humoro kaj denaska lerteco kaj taŭgeco.
 
 7 ŝilingo — iama sveda monero, laŭ la nuna monsistemo ĉ. 2 oeroj.
 
@@ -1511,9 +1501,7 @@ Tranĉu la kordojn, rompu la arĉon! Kial li ludas tiun mal-benitan dancon! Kial
 
 la fleksiĝantaj planktabuloj de la kavalira domo, inter mallarĝaj muroj; fulgigitaj de fumo kaj grasaj de malpuraĵo, sub tiu malalta plafono? Ve al vi, ĉar vi tiel ludas!
 
-ĉu la cachucha estas por ni, por ni kavaliroj? Ekstere muĝas la neĝovento. ĉu vi intencas instrui la flokojn danci laŭ-
-
-takte, ĉu vi ludas por la facilpiedaj infanoj de la kirliĝanta neĝo?
+ĉu la cachucha estas por ni, por ni kavaliroj? Ekstere muĝas la neĝovento. ĉu vi intencas instrui la flokojn danci laŭtakte, ĉu vi ludas por la facilpiedaj infanoj de la kirliĝanta neĝo?
 
 Virinaj korpoj, kiuj tremas pro la pulsobatoj de la bolanta sango, malgrandaj fulgaj manoj, kiuj formetis la poton por preni la kastanjetojn, nudaj piedoj sub suprentfalditaj jupoj, korto pavimita per marmoraj pecetoj, kaŭrantaj ciganoj kun sakfajfilo kaj tamburino, maŭraj21 arkadoj, lunlumo kaj nigraj okuloj, ĉu tio troviĝas tie ĉi, majstro? Se ne, la violono ripo-zu!
 
@@ -2477,9 +2465,7 @@ Sed iom post iom oni komprenas, kia urso tiu estas, kaj kial Gösta Berling ne p
 
 En Ekeby troviĝas viro, kiu pli ol iu alia devas ĉagreniĝi pro tio. Kiel oni facile povas kompreni, tiu estas Anders Fuchs, la ursmortiganto. Li perdas kaj apetiton kaj dormon pro la ĉagreno, ke li ne povas faligi la grandan urson sur Gurlita. Fine komprenas ankaŭ li, ke oni povas mortigi la urson nur per arĝenta kuglo.
 
-La severa majoro Anders Fuchs ne estis bela viro. Li havis pezan, malgracian korpon kaj larĝan, ruĝan vizaĝon kun pendantaj saketoj sub la vangoj kaj multoblan mentonon. Malmolaj kiel porkharoj sidis la nigraj lipharoj super liaj dikaj lipoj, kaj la nigraj haroj staris densaj kaj malmolaj rekte supren sur lia kapo. Krome li estis silentema homo kaj man-
-
-ĝeganto. Li ne estis tia viro, kian la virinoj renkontas kun sunaj ridetoj kaj etenditaj brakoj, kaj li ankaŭ ne donis mildajn rigardojn al ili. Oni ne kredis, ke li iam trovos virinon, kiun li povos toleri, kaj ĉio, kio apartenas al amo kaj amindumo, estis malproksima de li.
+La severa majoro Anders Fuchs ne estis bela viro. Li havis pezan, malgracian korpon kaj larĝan, ruĝan vizaĝon kun pendantaj saketoj sub la vangoj kaj multoblan mentonon. Malmolaj kiel porkharoj sidis la nigraj lipharoj super liaj dikaj lipoj, kaj la nigraj haroj staris densaj kaj malmolaj rekte supren sur lia kapo. Krome li estis silentema homo kaj manĝeganto. Li ne estis tia viro, kian la virinoj renkontas kun sunaj ridetoj kaj etenditaj brakoj, kaj li ankaŭ ne donis mildajn rigardojn al ili. Oni ne kredis, ke li iam trovos virinon, kiun li povos toleri, kaj ĉio, kio apartenas al amo kaj amindumo, estis malproksima de li.
 
 Jen venas ĵaŭda vespero, kiam la luno estas du fingrojn larĝa kaj restas super la horizonto kelkajn horojn post la sunsubiro. Tiam majoro Fuchs malaperas de Ekeby sen diri, kien li intencas iri. Li havas fajroŝtalon kaj kuglofandujon en la ĉassako kaj la pafilon sur la dorso kaj iras supren al la preĝejo de Bro por vidi, kion la bonsorto volas fari por honesta viro.
 
@@ -4183,9 +4169,7 @@ Ho, infanoj de tempo estanta!
 
 Mi ja ne postulas, ke iu kredu tiujn malnovajn rakontojn.
 
-Ili ja ne povas esti io alia ol mensogo kaj elpensaĵoj. Sed la pento, kiu balanciĝas tien kaj reen sur la koro, ĝis tiu ĝemas kiel la planktabuloj sub la balanciĝanta seĝo en la salono de Sintram, sed la dubo, kiu sonoras por la oreloj, kiel la sonoriloj tintis por Anna Stjärnhök en la soleca arbaro, kiam ili fari-
-
-ĝos mensogo kaj elpensaĵo?
+Ili ja ne povas esti io alia ol mensogo kaj elpensaĵoj. Sed la pento, kiu balanciĝas tien kaj reen sur la koro, ĝis tiu ĝemas kiel la planktabuloj sub la balanciĝanta seĝo en la salono de Sintram, sed la dubo, kiu sonoras por la oreloj, kiel la sonoriloj tintis por Anna Stjärnhök en la soleca arbaro, kiam ili fariĝos mensogo kaj elpensaĵo?
 
 Ho, ke ili povu fariĝi tio!
 
@@ -5593,9 +5577,7 @@ Ordinara barĝisto, ordinara mortulo ne rajtas akompani la feron. La kavaliroj v
 
 kornoj kaj violonoj, kun pafiloj, fiŝfadenoj kaj kamfiaj kartoj.
 
-Ili faros ĉion por sia kara fero kaj ne forlasos ĝin antaŭ ol ĝi kuŝos malŝarĝita sur la kajo en Gotenburgo. Ili mem malŝarĝos kaj ŝarĝos, mem prizorgos velojn kaj direktilojn. Vere ili estas la ĝustaj por tia tasko. ĉu ekzistas sablorifo en Klar-
-
-älven aŭ rifo en Venern, kiun ili ne konas? ĉu iliaj manoj ne same lerte traktas direktilojn kaj pulion kiel arĉon kaj kondukrimenon?
+Ili faros ĉion por sia kara fero kaj ne forlasos ĝin antaŭ ol ĝi kuŝos malŝarĝita sur la kajo en Gotenburgo. Ili mem malŝarĝos kaj ŝarĝos, mem prizorgos velojn kaj direktilojn. Vere ili estas la ĝustaj por tia tasko. ĉu ekzistas sablorifo en Klarälven aŭ rifo en Venern, kiun ili ne konas? ĉu iliaj manoj ne same lerte traktas direktilojn kaj pulion kiel arĉon kaj kondukrimenon?
 
 La feron sur tiuj barĝoj ili amas pli ol ion alian en la mondo. Ili gardas ĝin kiel plej delikatan vitron, ili sternas kovri-legojn sur ĝi. Eĉ peceto de ĝi ne devas kuŝi nekovrita. Estas tiuj pezaj, grizaj stangoj, kiuj redonos al Ekeby ĝian honoron.
 
@@ -5910,9 +5892,7 @@ Tiam la maljunulino ektremas sub la ŝtormo de kolero. Al la alto ŝi etendas la
 
 ŝi foriras, murmurante malbenojn, sovaĝe svingante la bastonon. ŝi iras returne hejmen. Pli suden ŝi ne iras. Jen la filino de la solecejo plenumis tiun aferon, por kiu ŝi forlasis la montojn.
 
-Grafino Märta restas sur la perono kaj ridas pri ŝia senlima kolero. Sed sur siaj lipoj la rido baldaŭ silentiĝos, ĉar jen ili venas! ŝi ne povas kredi siajn okulojn. ŝi pensas, ke ŝi son-
-
-ĝas, sed jen ili venas, la pigoj, kiuj manĝos ŝin.
+Grafino Märta restas sur la perono kaj ridas pri ŝia senlima kolero. Sed sur siaj lipoj la rido baldaŭ silentiĝos, ĉar jen ili venas! ŝi ne povas kredi siajn okulojn. ŝi pensas, ke ŝi sonĝas, sed jen ili venas, la pigoj, kiuj manĝos ŝin.
 
 El parko kaj ĝardeno ili alsusuras kontraŭ ŝin, dudekoj da pigoj, kun streĉitaj ungoj kaj la bekoj etenditaj por haki. Ili venas kriaĉante kaj ridante. Nigraj kaj blankaj flugiloj brilas antaŭ ŝiaj okuloj. Kvazaŭ duonkonscie ŝi vidas malantaŭ tiu svarmo ĉiujn pigojn de la reglono alproksimiĝi, la tuta ĉielo estas plena de nigraj kaj blankaj flugiloj. La metalkoloroj de la plumoj brilas en la akra suno de la antaŭtagmezo. La koloj hirtiĝas kiel sur koleraj rabobirdoj. En pli kaj pli malvas-taj cirkloj la bestaĉoj flugas ĉirkaŭ la grafino, celante per bekoj kaj ungoj al ŝiaj vizaĝo kaj manoj. Tiam ŝi devas fuĝi en la vestiblon kaj fermi la pordon. ŝi apogas sin al ĝi, spiregante pro angoro, dum la pigoj ridante ĉirkaŭflugas ekstere.
 
@@ -6047,9 +6027,7 @@ Tie li povas sidi dum horoj kaj lasi la fingrojn gliti trans la nigrajn kaj blan
 
 Sed la maljunulo ne kuraĝas ekfrapi alian instrumenton ol la lignan tablon. Por la piano li sentas estimplenan teruron.
 
-i logas lin, sed ĝi timigas lin ankoraŭ pli. La bruanta instrumento, el kiu oni eltondrigis tiom da polskoj, estas lia sanktejo. Li neniam kuraĝis tuŝi ĝin. Jen la mirinda objekto kun la multaj kordoj, kiu povus doni vivon al la kreaĵoj de la granda majstro! Li bezonas nur meti la orelon al ĝi, kaj tuj li aŭdas, kiel andantoj kaj skercoj susuras interne. Jes, la piano vere estas la ĝusta altaro, kie oni devas adori sinjorinon Musica. Sed li neniam ludis tian instrumenton. Mem li ja neniam tiel riĉiĝos, ke li povos aĉeti iun, kaj sur tiu ĉi li neniam kura-
-
-ĝis ludi. La majorino ankaŭ ne tre emis malfermi ĝin por li.
+i logas lin, sed ĝi timigas lin ankoraŭ pli. La bruanta instrumento, el kiu oni eltondrigis tiom da polskoj, estas lia sanktejo. Li neniam kuraĝis tuŝi ĝin. Jen la mirinda objekto kun la multaj kordoj, kiu povus doni vivon al la kreaĵoj de la granda majstro! Li bezonas nur meti la orelon al ĝi, kaj tuj li aŭdas, kiel andantoj kaj skercoj susuras interne. Jes, la piano vere estas la ĝusta altaro, kie oni devas adori sinjorinon Musica. Sed li neniam ludis tian instrumenton. Mem li ja neniam tiel riĉiĝos, ke li povos aĉeti iun, kaj sur tiu ĉi li neniam kuraĝis ludi. La majorino ankaŭ ne tre emis malfermi ĝin por li.
 
 Li ja aŭdis, kiel oni ludis polskojn kaj valsojn kaj tintigis Bellman-melodiojn sur ĝi. Sed sub tia malsankta muziko la belega instrumento povis ja nur ĝemi kaj brui. Ne, se venus Beethoven, tiam ĝi aŭdigus sian veran, puran sonon.
 
@@ -6194,9 +6172,7 @@ Helpu min, por ke mi povu akcepti ŝin! Jen estas mono, se mono povos helpi, sed
 
 Ho, Eroso! La virinoj amas vin. Prefere ili iras cent paŝojn por vi ol unu por aliaj dioj.
 
-En la ĉefparoęstra domo de Bro oni malplenigas la ĉambrojn, malplenigas la kuirejon, malplenigas la provizejon. ĉe la ĉefparoęstra domo en Bro oni plenŝarĝas la laborveturi-lojn kaj veturigas ilin al la subpastra domo. Kiam la ĉefparoęstro revenos de la instruado al la konfirmotoj, li iros en malplenaj ĉambroj, malfermetos la kuirejan pordon por demandi pri sia tagmanĝo sed trovos neniun tie. Nek tagman-
-
-ĝon, nek sinjorinon, nek servistinon! Kiu estas kulpa? Eroso tiel volis, Eroso, la ĉionreganto.
+En la ĉefparoęstra domo de Bro oni malplenigas la ĉambrojn, malplenigas la kuirejon, malplenigas la provizejon. ĉe la ĉefparoęstra domo en Bro oni plenŝarĝas la laborveturi-lojn kaj veturigas ilin al la subpastra domo. Kiam la ĉefparoęstro revenos de la instruado al la konfirmotoj, li iros en malplenaj ĉambroj, malfermetos la kuirejan pordon por demandi pri sia tagmanĝo sed trovos neniun tie. Nek tagmanĝon, nek sinjorinon, nek servistinon! Kiu estas kulpa? Eroso tiel volis, Eroso, la ĉionreganto.
 
 
 Jen en la posttagmezo la peza kaleŝo radbruas veturante supren sur la deklivoj de Broby. Kaj la malgranda fraŭlino demandis sin, ĉu ne okazos nova malfacilaĵo, ĉu efektive estas vero, ke ŝi nun iras por renkonti la solan ĝojon de sia vivo.
@@ -6622,9 +6598,7 @@ Sed eble estis bone por li, ke li vidis tion. ĉar li ne havis la favoron vidi v
 
 Kapitano Lennart staris tie sur la deklivoj de Broby kaj komencis pensi, ke Dio eble bezonas lin.
 
-Estas rimarkinde, ke la kavaliroj poste neniel povis kompreni, kiamaniere ili kulpas pri la malmoleco de la kapitanedzino. Sintram silentis. Tra la regiono iris multe da mallaŭ-
-
-da parolo pri la edzino, kiu estis tro fiera por akcepti tiel bonan edzon. Oni diris, ke ŝi tuj interrompis ĉiun, kiu provis paroli al ŝi pri la edzo. ŝi ne toleris, ke oni mencias lian nomon. Kapitano Lennart faris nenion por ŝangi ŝiajn pensojn.
+Estas rimarkinde, ke la kavaliroj poste neniel povis kompreni, kiamaniere ili kulpas pri la malmoleco de la kapitanedzino. Sintram silentis. Tra la regiono iris multe da mallaŭda parolo pri la edzino, kiu estis tro fiera por akcepti tiel bonan edzon. Oni diris, ke ŝi tuj interrompis ĉiun, kiu provis paroli al ŝi pri la edzo. ŝi ne toleris, ke oni mencias lian nomon. Kapitano Lennart faris nenion por ŝangi ŝiajn pensojn.
 
 Estis unu tagon poste.
 
@@ -6780,10 +6754,7 @@ Jen tiuj tri indaj homoj sidas ĉirkaŭ la tombo kaj serioze kaj fervore disdona
 
 Mi elrigardas sur la mondon, mi vidas multajn tombojn.
 
-Jen ripozas la potenculo, pezita de marmoro. La funebra marŝo muĝas super li. Flagoj malleviĝas super la tombo. Mi vidas la tombojn de tiuj, kiujn oni multe amis. Floroj, malsekaj de larmoj, karesitaj de kisoj, kuŝas malpeze sur iliaj verdaj ta-363
-
-
-piŝoj. Forgesitajn tombojn mi vidas, arogajn tombojn, men-sogantajn ripozejojn kaj aliajn, kiuj nenion diras, sed neniam antaŭe mi vidis, ke oni proponis por la ĝojo de la tomba gasto la nigre kaj blankkvadratan kamfian arlekenon kun la arle-kensonorilo sur la ĉapo.
+Jen ripozas la potenculo, pezita de marmoro. La funebra marŝo muĝas super li. Flagoj malleviĝas super la tombo. Mi vidas la tombojn de tiuj, kiujn oni multe amis. Floroj, malsekaj de larmoj, karesitaj de kisoj, kuŝas malpeze sur iliaj verdaj tapiŝoj. Forgesitajn tombojn mi vidas, arogajn tombojn, men-sogantajn ripozejojn kaj aliajn, kiuj nenion diras, sed neniam antaŭe mi vidis, ke oni proponis por la ĝojo de la tomba gasto la nigre kaj blankkvadratan kamfian arlekenon kun la arle-kensonorilo sur la ĉapo.
 
 ”Johan Fredrik gajnis,” la kolonelo fiere diras.
 

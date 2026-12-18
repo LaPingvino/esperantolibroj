@@ -591,9 +591,7 @@ Olej forturnis la kapon.
 
 Kaj per rapidemaj paŝoj li foriĝis fajfetante.
 
-Olej ŝanceliĝis al la muro. La forto forlasis lin. Li volis krii ion post la foriranton, sed la lipoj nur mute moviĝis, voĉo ne elvenis; liaj sovaĝe turniĝantaj okuloj fiksiĝis kun nepriskribebla rigardo post la princo; teruro, naŭ-
-
-zo respeguliĝis en ili.
+Olej ŝanceliĝis al la muro. La forto forlasis lin. Li volis krii ion post la foriranton, sed la lipoj nur mute moviĝis, voĉo ne elvenis; liaj sovaĝe turniĝantaj okuloj fiksiĝis kun nepriskribebla rigardo post la princo; teruro, naŭzo respeguliĝis en ili.
 
 Alpremiĝante kaj apogiĝante al la muro, li ŝanceliris en la ĉambron. Lia kapo turniĝis, turmentaj pensoj kirliĝis en ĝi, kiuj — simile al rokoj, ruliĝantaj de monta kru-to — iom post iom peziĝis sur lian koron, kunpremegan-te ĝin.
 

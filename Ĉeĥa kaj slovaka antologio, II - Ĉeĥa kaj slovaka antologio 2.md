@@ -45,9 +45,7 @@ PRI LA HOMO NESCIANTA,
 
 KIAM LI NASKIIS
 
-Mi opinias, ke mi jam unufoje skribis tion, ke en unu afero okupis nia familio dum kelkaj jardekoj la unuan lo-
-
-kon antaŭ ĉiuj familioj en malnova Brázdim: en nombro de
+Mi opinias, ke mi jam unufoje skribis tion, ke en unu afero okupis nia familio dum kelkaj jardekoj la unuan lokon antaŭ ĉiuj familioj en malnova Brázdim: en nombro de
 
 infanoj. Eble ne pro tio, ke en aliaj familioj estus estinta manko de tiuj utilaj kreaĵoj. Ankaŭ aliloke estis sufiĉe da infanoj, sed tiom, kiom ĉe ni, estis nenie. Eĉ se iu estis mortinta; sed
 
@@ -94,9 +92,7 @@ manojn. ”Ne, tio ne estas ĉiuj, klarigis la patrino kompleze,
 
 Estis ”konskripcio”. Eble tio estis la unua popolsumigo, ĉar
 
-la tuta vilaĝo estis ekscitita. La najbaroj kunvenis ĉe la vilaĝestro kaj la sinjoro instruisto ĉiujn esploris individue kaj en-
-
-skribis detale ĉiujn informojn. Venis la vico de la patro.
+la tuta vilaĝo estis ekscitita. La najbaroj kunvenis ĉe la vilaĝestro kaj la sinjoro instruisto ĉiujn esploris individue kaj enskribis detale ĉiujn informojn. Venis la vico de la patro.
 
 ”Do, mastro, kiom da infanoj vi havas?”
 
@@ -153,9 +149,7 @@ kiam li enskribigis infanon en la matrikulon. Tiam estis tiaj
 
 patriarkaj rilatoj, ke la patro povis elekti. Li povis enskribigi la infanojn aŭ en la judan matrikulon en Brandës aŭ en katolikan en Sluhy. La patro preferis la katolikan matrikulon,
 
-ĉar li kun la sinjoroj en Brandës ne vivis en bona interkonsento — ĉiam tiuj elpensadis novajn depagojn — sed kun la pa-
-
-roęstro en Sluhy li ĉiam havis bonan iriterrilaton. Kaj ĉefe:
+ĉar li kun la sinjoroj en Brandës ne vivis en bona interkonsento — ĉiam tiuj elpensadis novajn depagojn — sed kun la paroęstro en Sluhy li ĉiam havis bonan iriterrilaton. Kaj ĉefe:
 
 en Brandës li estus devinta kuri kun ĉiu unuopa infano aparte, — ĉar la sinjoroj en Brandës prenis tion terure severe —
 
@@ -200,9 +194,7 @@ Nome, diversaj amikoj komencis min esploradi, kiam do mi
 
 naskiĝis kaj demandadis ĉiam pli insiste kaj kun fervoro inda
 
-je pli bona afero. Certe mi naskiĝis, sed kiam, tion mi ne scias. La tagon post la edziĝfesto demandis min ankaŭ mia ed-
-
-zino, kiam mi naskiĝis. Mi hontis — en la tago post la edziĝfesto — ke mi ne scias tian memkompreneblan aferon, do mi
+je pli bona afero. Certe mi naskiĝis, sed kiam, tion mi ne scias. La tagon post la edziĝfesto demandis min ankaŭ mia edzino, kiam mi naskiĝis. Mi hontis — en la tago post la edziĝfesto — ke mi ne scias tian memkompreneblan aferon, do mi
 
 diris al ŝi jaron kaj tagon, kiajn la salivo portis al mi sur la
 
@@ -215,13 +207,9 @@ ne estas. Cetere al mi ĉiam sufiĉis la konscio, ke mi naskiĝis;
 
 kiam tio estis, pri tio mi neniam cerbumadis. Sed kiam al mi
 
-la amikoj tiel insiste metadis tiun demandon, komencis ankaŭ min interesi la tago kaj jaro de mia naskiĝo, ĉar mi opi-
+la amikoj tiel insiste metadis tiun demandon, komencis ankaŭ min interesi la tago kaj jaro de mia naskiĝo, ĉar mi opiniis, ke la amikoj intencas donaci al mi ion kaj ke estus facilanime senigi sin de tiu donaceto. Kaj ĉar ne estas malbona
 
-niis, ke la amikoj intencas donaci al mi ion kaj ke estus facilanime senigi sin de tiu donaceto. Kaj ĉar ne estas malbona
-
-ago primensogi la edzinon, sed estas abomene trompi amikojn, mi decidis radikalan agon. Mi skribis al la sinjoro pa-
-
-roęstro en Sluhy kaj petis lin respektplene, alsendi eltiron el
+ago primensogi la edzinon, sed estas abomene trompi amikojn, mi decidis radikalan agon. Mi skribis al la sinjoro paroęstro en Sluhy kaj petis lin respektplene, alsendi eltiron el
 
 la matrikulo, kiutage kaj kiujare mi naskiĝis; mi scias nek la
 
@@ -233,9 +221,7 @@ kaj tiu alvenis tuj la trian tagon. Estas egaj malfacilaĵoj — skribis la sinj
 
 tiom malpli ordinara paroęstro. Inter jaroj 1840 kaj 1870
 
-estas enskribitaj en la matrikulo el nia familio entute 19 infanoj (mi scias precize, ke estis nur 17), kaj inter ili en la tem-
-
-pospaco de mi indikita (1860 ĝis 1870) tri Adalbertoj (tiun tri
+estas enskribitaj en la matrikulo el nia familio entute 19 infanoj (mi scias precize, ke estis nur 17), kaj inter ili en la tempospaco de mi indikita (1860 ĝis 1870) tri Adalbertoj (tiun tri
 
 substrekis la sinjoro paroęstro) kaj nome: la unua Adalberto
 
@@ -306,13 +292,9 @@ tro rigardas min!” — ”Ho, ne timu, naivuleto. ŝi ja estas bona.
 
 Sciu, la mielon — tiun ni ricevis de ŝi.” — ”Sed kiam ŝi …”
 
-Sed tiam vokis baptopanjo Skarabinjon. Ili iris en la antaŭĉambron kaj Lampirĉjo rapide sekvis ilin. ”Baptopanjo, vi ha-
+Sed tiam vokis baptopanjo Skarabinjon. Ili iris en la antaŭĉambron kaj Lampirĉjo rapide sekvis ilin. ”Baptopanjo, vi havas ankoraŭ ion?” — ”Mi havas. Vi ja estas nunjare la lastan
 
-vas ankoraŭ ion?” — ”Mi havas. Vi ja estas nunjare la lastan
-
-fojon tie ĉi kaj venos denove nur somere.” — ”Kion do vi havas?” — ”Atendu! Vi miros. Venu, vi helpos nin.” — Kaj Lam-
-
-pirĉjo promesis, ke li helpos. Kaj ili iris, sed ne al la ŝranko.
+fojon tie ĉi kaj venos denove nur somere.” — ”Kion do vi havas?” — ”Atendu! Vi miros. Venu, vi helpos nin.” — Kaj Lampirĉjo promesis, ke li helpos. Kaj ili iris, sed ne al la ŝranko.
 
 Tie malantaŭe en la korto ili havis ankoraŭ provizejon, kaj en
 
@@ -330,10 +312,7 @@ marteleton, elpuŝis pedunklon, enpuŝis kraneton, kaj baptopanjo jam tenis kris
 
 ĝin el la krano. Kaj baptopaĉjo plenigis, ke tio ruĝis kaj saltis.
 
-Kaj mun tostis unue panjo, poste Janinka, post tio baptopanjo, post ŝi paĉjo, poste baptopaĉjo, kaj ankaŭ al Lampir-
-
-
-ĉjo kaj Skarabinjo ili donis, sed nur leketi. Kaj ĉiuj ege ĝin
+Kaj mun tostis unue panjo, poste Janinka, post tio baptopanjo, post ŝi paĉjo, poste baptopaĉjo, kaj ankaŭ al Lampirĉjo kaj Skarabinjo ili donis, sed nur leketi. Kaj ĉiuj ege ĝin
 
 laŭdis, tiel dolĉa ĝi estis! — Nur ĝi ŝajnis al ili tro forta. Kaj baptopanjo do diris: ”Skarabinjo, rapide kuru al la herbejo
 
@@ -351,9 +330,7 @@ nokton bele lumis kaj kiam li antaŭ tagiĝo flugis ree hejmen,
 
 subite aperis tia grandega verda pego kaj preskaŭ-preskaŭ lin
 
-englutis vivantan. Baptopaĉjo tre ektimis, sed rapidege rekonsciiĝis kaj ”frrr” al fago, sed la verda pego ”hrrr” lin sek-
-
-vis. Kaj tial baptopaĉjo rapidis en truon, sed la verda pego per
+englutis vivantan. Baptopaĉjo tre ektimis, sed rapidege rekonsciiĝis kaj ”frrr” al fago, sed la verda pego ”hrrr” lin sekvis. Kaj tial baptopaĉjo rapidis en truon, sed la verda pego per
 
 beko tuj lin sekvis. Kaj ĉar la truo estis malgranda, ĝi jam per
 
@@ -375,10 +352,7 @@ estis jam tute limigita. ŝi vokis kaj ploris, flugis kaj kuris, rigardis kaj de
 
 Tiam ŝi kuris al la paĉjo de Janinka. Ankaŭ li nenion sciis, sed
 
-konsilis, ke baptopanjo nur ne ploru, ke baptopaĉjo estis obeema, kaj obeemajn lampirojn prizorgas Dio, tiel ke nenio po-
-
-
-vas okazi al ili, kaj eĉ se io okazas al ili, ke estas bone tiel, ĉar Dio tiel deziris kaj ke ne decas, ke lampiroj tre ploru kaj plendu. Baptopanjo iru nur hejmen kaj trankvile atendu. Kaj baptopanjo iris hejmen, kaj kiam ŝi revenas, jen venas baptopaĉjo
+konsilis, ke baptopanjo nur ne ploru, ke baptopaĉjo estis obeema, kaj obeemajn lampirojn prizorgas Dio, tiel ke nenio povas okazi al ili, kaj eĉ se io okazas al ili, ke estas bone tiel, ĉar Dio tiel deziris kaj ke ne decas, ke lampiroj tre ploru kaj plendu. Baptopanjo iru nur hejmen kaj trankvile atendu. Kaj baptopanjo iris hejmen, kaj kiam ŝi revenas, jen venas baptopaĉjo
 
 al ŝi renkonte. Kiom ŝi ĝojis!
 
@@ -425,9 +399,7 @@ el ili supreniris sur tian trabareton, kie estis malgranda tablo, kaj diris, ke 
 
 ne estis obeemaj, Dio ilin pardonu pro sia kara Filo kaj pere
 
-da sia Sankta Spirito ilin benu. Poste li malfermis sur la tableto egan libron kaj legis el ĝi pri fermita mano kaj pri verme-
-
-to, kaj ke oni ne timu. Kaj kiam ili ree sidiĝis, tiam li bele rakontis al ili, ke tiu, kiu timas Dion, devas timi neniun, li ja eĉ ne rajtas, ĉar Dio tion ne volas. Poste ili refoje preĝis kaj ree kantis kaj kiam ili estis jam elirantaj, ili metis ion en teleron ĉe l’ pordo, kaj tio tintis. — ”ĉu vere, knaboj, tio estis bela,”
+da sia Sankta Spirito ilin benu. Poste li malfermis sur la tableto egan libron kaj legis el ĝi pri fermita mano kaj pri vermeto, kaj ke oni ne timu. Kaj kiam ili ree sidiĝis, tiam li bele rakontis al ili, ke tiu, kiu timas Dion, devas timi neniun, li ja eĉ ne rajtas, ĉar Dio tion ne volas. Poste ili refoje preĝis kaj ree kantis kaj kiam ili estis jam elirantaj, ili metis ion en teleron ĉe l’ pordo, kaj tio tintis. — ”ĉu vere, knaboj, tio estis bela,”
 
 diris la paĉjo de Janinka. ”Sed nun ni devas rapide ree lumi
 
@@ -459,17 +431,13 @@ dum la venonta tago de Sankta Johano.
 
 Kaj tiel restis. Jam ili leviĝis kaj sin vestis por foriri. ”Ho ve, denove la vintro!” plendis panjo. — ”Nu, la bona Dio aranĝos,
 
-ke ree estos somero kaj ni revidos nin,” konsolis ŝin baptopanjo. Kaj komencis adiaŭado. Ili bele interkisiĝis kaj konfi-
-
-dis sis al Dio. Jam estis preskaŭ malvarmete. Ili do rapidis.
+ke ree estos somero kaj ni revidos nin,” konsolis ŝin baptopanjo. Kaj komencis adiaŭado. Ili bele interkisiĝis kaj konfidis sis al Dio. Jam estis preskaŭ malvarmete. Ili do rapidis.
 
 Janinka al la arbaro en erikejon, Lampirĉjo kun paĉjo kaj panjo al la deklivo, tien, sub juniperon. Ili estis jam meze de la
 
 herbejo, kiam Lampirĉjo ankoraŭfoje rerigardis. Janinka jam
 
-estia for, baptopatro kun Skarabinjo staris antaŭ la kabaneto sub kverko kaj rigardis al ili. — ”Adiaŭ, baptopanjo, je rev-
-
-ido nur somere!” ekkriis Lampirĉjo. Kaj ili ne plu estis videblaj.
+estia for, baptopatro kun Skarabinjo staris antaŭ la kabaneto sub kverko kaj rigardis al ili. — ”Adiaŭ, baptopanjo, je revido nur somere!” ekkriis Lampirĉjo. Kaj ili ne plu estis videblaj.
 
 Jam dumvoje diris paĉjo: ”Ne, nenion ni prokrastu! Povus
 
@@ -489,9 +457,7 @@ peceta musko. Per ĝi li bone kovris la plafonon, por ke ili ne
 
 sentu malvarmon de supre, la reston li ĵetis malsupren kaj la
 
-tegmento-fenestreton li alnajlis. Pasintjare ĝin la gento trarompis kaj mire, ke ĝi (la vento) la tutan tegmenton ne disŝi-
-
-ris. Kiel feliĉe, ke ne estis tre kruela vintro! Kaj nun ili ĉirkaŭiris la kabaneton kaj kie estis ia trueto, ili bone ĝin kalfatris, tiel ke nenie povis trapenetri vento. Poste ili fermis la pordon
+tegmento-fenestreton li alnajlis. Pasintjare ĝin la gento trarompis kaj mire, ke ĝi (la vento) la tutan tegmenton ne disŝiris. Kiel feliĉe, ke ne estis tre kruela vintro! Kaj nun ili ĉirkaŭiris la kabaneton kaj kie estis ia trueto, ili bone ĝin kalfatris, tiel ke nenie povis trapenetri vento. Poste ili fermis la pordon
 
 per kroĉanso, enpuŝis kroĉhoketon, kaj la tutan pordon kovris per ligno, por ke ĝi ne ĝenu en la ejo. Laste, post ĉio, ili
 
@@ -611,9 +577,7 @@ dum foiro. Li trovis la domon de l’ onklo.
 
 Tio ne estis somerdomo kun kolonaro. Tio estis domo malhela, malnova, loĝata de malriĉularo.
 
-Jaroslav longan tempon sonorigis ĉe malalta pordo, remburita per pajlosako, kaj poste longan tempon li ne povis in-
-
-terkompreniĝi kun dika, malafabla maljunulino, pri parenceco nenion ŝi emis scii.
+Jaroslav longan tempon sonorigis ĉe malalta pordo, remburita per pajlosako, kaj poste longan tempon li ne povis interkompreniĝi kun dika, malafabla maljunulino, pri parenceco nenion ŝi emis scii.
 
 Jaroslav jam turnis sin por forkuri, kiam subite aŭdiĝis de
 
@@ -629,9 +593,7 @@ La maljunulino puŝis lin al lito en la angulo.
 
 Tie kuŝis pala, malsana maljunulo, nur ostoj kaj haŭto; sole
 
-la fajrerantaj okuloj, plenaj de malfido kaj ankaŭ de ia sagaca humileco, malkaŝis, ke en la maljunulo estas ankoraŭ su-
-
-fiĉe da vivo.
+la fajrerantaj okuloj, plenaj de malfido kaj ankaŭ de ia sagaca humileco, malkaŝis, ke en la maljunulo estas ankoraŭ sufiĉe da vivo.
 
 Jaroslav kliniĝis kaj kisis la manon kuŝantan sur la kuseno;
 
@@ -652,9 +614,7 @@ Li proksimiĝis al malplena benko kaj sidiĝis por rekonsciiĝi
 
 kaj spiri freŝan aeron.
 
-Eble trijara infaneto alpaŝetis al li sur dikaj, larĝe disstarantaj piedetoj; ĝi portis per ambaŭ manetoj ladan poteton ple-
-
-nan de sablo, la sablon ĝi elŝutis en la sinon de Jaroslav kaj
+Eble trijara infaneto alpaŝetis al li sur dikaj, larĝe disstarantaj piedetoj; ĝi portis per ambaŭ manetoj ladan poteton plenan de sablo, la sablon ĝi elŝutis en la sinon de Jaroslav kaj
 
 denove malaperis.
 
@@ -690,9 +650,7 @@ malĝoje en ĝi. Sed por komplezi al la patrino, li elserĉis ankaŭ la malriĉa
 
 Ili loĝis en Letná en nova domo. Estis en ĝi pli hele kaj pli
 
-afable, ankaŭ la onklo, horloĝisto, estis pli agrabla kaj pli afabla kaj la onklino bonvenigis lin amike kaj certigis, ke ŝi memoras Jarĉjon de kiam li estis ankoraŭ tute malgranda. ŝi in-
-
-vitis lin al posttagmeza manĝo kaj konstante babilis kaj demandis pri ĉio ebla.
+afable, ankaŭ la onklo, horloĝisto, estis pli agrabla kaj pli afabla kaj la onklino bonvenigis lin amike kaj certigis, ke ŝi memoras Jarĉjon de kiam li estis ankoraŭ tute malgranda. ŝi invitis lin al posttagmeza manĝo kaj konstante babilis kaj demandis pri ĉio ebla.
 
 
 Vespere venis hejmen kuzo, dekokjara komerc-akademiano, malaltkreska, diketa, kalve hartondita.
@@ -803,9 +761,7 @@ tablo. Nur kiam la universitatano implikiĝis en la debato kaj
 
 la tria junulo manĝis kaj trinkis, ŝi turnis siajn rondajn bluajn, kvazaŭ konstante mirantajn okulojn al Jaroslav. Unue tiuj
 
-okuloj nur miris, poste ili estis tre malrapide mallarĝiĝantajmallarĝiĝantaj; en la iomete malfermitaj rozkoloraj lipoj ape-
-
-ris etaj, maldensaj dentoj. ŝi ridetis. Jaroslav ruiĝis. Estis al li varme kaj dolĉe.
+okuloj nur miris, poste ili estis tre malrapide mallarĝiĝantajmallarĝiĝantaj; en la iomete malfermitaj rozkoloraj lipoj aperis etaj, maldensaj dentoj. ŝi ridetis. Jaroslav ruiĝis. Estis al li varme kaj dolĉe.
 
 ”Kiel plaĉas al vi en Praha?” ekparolis la knabino dorlotvoĉe, kaj duonlaŭte ŝi ekridis.
 
@@ -858,9 +814,7 @@ genuo, kaj neniu konjektis eĉ ion plej etan.
 
 ”Tio estas belega panoramo, ĉu?” ŝi diris kaj montris per la
 
-elstaranta mentoneto antaŭ sin, al Praha kun la tegolaj tegmentoj, kun la verda kupolo de Sankta Nikolao, kun la brilan-
-
-ta rivero; al Praą centotura, al Praha plena de vivo kaj memoraĵoj, pri glora pasinteco …
+elstaranta mentoneto antaŭ sin, al Praha kun la tegolaj tegmentoj, kun la verda kupolo de Sankta Nikolao, kun la brilanta rivero; al Praą centotura, al Praha plena de vivo kaj memoraĵoj, pri glora pasinteco …
 
 La vivo estis proksimiĝanta, la nekonata vivo; el Praha, la
 
@@ -874,9 +828,7 @@ unua loko en la ordo de la plej belaj urboj.
 
 Praha, Konstantinoplo ktp …
 
-Krepuskiĝis, kaj ĉiuj turoj, ĉiuj pontoj kaj tegmentoj submergis sin en bluajn kaj verdajn mallumojn kaj miloj da lu-
-
-moj ekbrulis en grupoj kaj vicoj.
+Krepuskiĝis, kaj ĉiuj turoj, ĉiuj pontoj kaj tegmentoj submergis sin en bluajn kaj verdajn mallumojn kaj miloj da lumoj ekbrulis en grupoj kaj vicoj.
 
 La kuzo kaj la universitatano ĝisorele eniĝis en la preme
 
@@ -941,9 +893,7 @@ kaj fuĝis kun li al la maro. Tio, kredu, estas tuta romano.
 
 Atendu, mi rakontos al vi; sed ni tro malrapidas …”
 
-ŝi premis lian manon kaj tiretis lin post si. Estis al li agrable, ke ŝi prenis lin je la mano kaj ke ŝi kondukis lin dum mo-
-
-mento.
+ŝi premis lian manon kaj tiretis lin post si. Estis al li agrable, ke ŝi prenis lin je la mano kaj ke ŝi kondukis lin dum momento.
 
 Ili estis sur la Ponto de Karolo, meze de la malhele blua
 
@@ -1043,9 +993,7 @@ la ŝvitgutetojn sur ŝia nazeto.
 
 ŝi ne respondis: ŝi rigardis …
 
-”Buŝaĉeton etan … buŝaĉeton etan ci havaa, belan kaj karan,” ŝi flustris delikate kaj malĝoje kaj premis per sia kubu-
-
-to lian kubuton al si.
+”Buŝaĉeton etan … buŝaĉeton etan ci havaa, belan kaj karan,” ŝi flustris delikate kaj malĝoje kaj premis per sia kubuto lian kubuton al si.
 
 ”Ne do! Rakontu al mi pri via panjo …kaj pri la maro. Mi
 
@@ -1157,9 +1105,7 @@ el tiuj ok tagoj tiu ĉi estis la plej bela. Mi ne scias, kiel tio okazis, ke nu
 
 tutan grandan feliĉon, mia vivo kuŝis antaŭ mi ŝanĝita kaj
 
-mia sango estis nova kaj pura. En la stratoj estis multaj homoj, multe pli ol iam ajn, sed eble tio nur ŝajnis al mi. Kelk-
-
-momente preterflugis nin tramo kiel ia bela ŝtormo; tio taŭge
+mia sango estis nova kaj pura. En la stratoj estis multaj homoj, multe pli ol iam ajn, sed eble tio nur ŝajnis al mi. Kelkmomente preterflugis nin tramo kiel ia bela ŝtormo; tio taŭge
 
 respondis al mia humoro kaj mia koro pafadis en tiun muĝadon kiel pistolo. Ni marŝis tra lokoj plenaj de suna brilo,
 
@@ -1173,9 +1119,7 @@ vizaĝon kiel branĉeto jasmena. Sammomente malfermiĝis
 
 mia koro, la blanka ĉevalo baŭmiĝis kaj traveturis mian koron
 
-kiel triumf-arkon. ĉio finiĝis eminente, kaj kiam poste mi klopodis konvinki Martan, ke io tia efektive okazis, ŝi faris ridin-
-
-de kompateman mienon kaj per fingro frapis signifplene sur
+kiel triumf-arkon. ĉio finiĝis eminente, kaj kiam poste mi klopodis konvinki Martan, ke io tia efektive okazis, ŝi faris ridinde kompateman mienon kaj per fingro frapis signifplene sur
 
 la frunton.
 
@@ -1209,9 +1153,7 @@ Sed hejme mi iom ektimis. Ni enpaŝis la ĉambron kaj Marta, eĉ ne demetinte la
 
 svenos ĉe mi. Sed jen ŝi ĵam malfermis la okulojn kaj montris al mi sian feliĉon dronantan en larmoj; nenio malbona, ŝi
 
-estis nur feliĉa. Mi vidis tion kaj mi faris, kion sub tiuj kondiĉoj nur estis eble fari; mi ekfrenezis. Mi murmuris konfu-
-
-zajn vortojn, kiuj marŝis surkape, sed mia koro estis dum tio
+estis nur feliĉa. Mi vidis tion kaj mi faris, kion sub tiuj kondiĉoj nur estis eble fari; mi ekfrenezis. Mi murmuris konfuzajn vortojn, kiuj marŝis surkape, sed mia koro estis dum tio
 
 serioza, mia koro kuris dum tio plej seriozan ĵuron.
 
@@ -1223,9 +1165,7 @@ kaj kure prenis jakon kaj ĉapelon. Marta demandis surprizite, sed ne ricevis re
 
 mienon kaj sendis al ŝi de ĉe la pordo kison.
 
-Post kelkaj momentoj mi staris en delikataĵejo. ”Du botelojn da mosela!” Kaj dum oni pakis la vinon, mi elprenis hor-
-
-loĝeton kaj rigardis senpacience la flugantan sekundmontrilon. Marta atendas, Marta atendas, flustris haste mia tuta in-
+Post kelkaj momentoj mi staris en delikataĵejo. ”Du botelojn da mosela!” Kaj dum oni pakis la vinon, mi elprenis horloĝeton kaj rigardis senpacience la flugantan sekundmontrilon. Marta atendas, Marta atendas, flustris haste mia tuta in-
 
 terno. Fine mi firmtenis la botelojn en la brakoj kaj rapidis
 
@@ -1413,9 +1353,7 @@ histeria plorado kun kalumnioj akraj, maljustaj, en nesilentigebla riproĉado pe
 
 vagado de elorbigitaj grandaj okuloj — la du, tri horoj de tiu
 
-vespero, dum kiuj mi alternis en arda konfesado kaj minacado, petado kaj malbenado, rampado sur genuoj kaj furioza-
-
-do, tuj horoj sufiĉis por ke ili ĵetu nian amon al niaj piedoj,
+vespero, dum kiuj mi alternis en arda konfesado kaj minacado, petado kaj malbenado, rampado sur genuoj kaj furiozado, tuj horoj sufiĉis por ke ili ĵetu nian amon al niaj piedoj,
 
 trapikitan per mil pikoj …
 
@@ -1447,13 +1385,9 @@ Antaŭen ni ĉiuj rigardis sen ektremo, rigidiĝintaj, senpensaj
 
 kaj ŝtonaj. La ĉevaloj eĉ ne ekhenis, nur pli firme ili enigis la hufojn en la molan argilon.
 
-Kaj al ni atake kuris en ritma galopo longa falango de kavalerianoj peze vestitaj kaj post ĝi denove alia kaj alia en rek-
+Kaj al ni atake kuris en ritma galopo longa falango de kavalerianoj peze vestitaj kaj post ĝi denove alia kaj alia en rektaj linioj. Lancojn ili tenis direktitajn kontraŭ ni kiel ni kontraŭ ili, kaj ties pintoj kvazaŭ jam eniĝis en nin. Mi vidis vi-
 
-taj linioj. Lancojn ili tenis direktitajn kontraŭ ni kiel ni kontraŭ ili, kaj ties pintoj kvazaŭ jam eniĝis en nin. Mi vidis vi-
-
-ron, kiu kuregis al mi. La ĉevaloj flugis al ni pli rapide ol hirundoj, la homoj sur ili sidantaj kreskis pli kaj pli ĝis gigan-
-
-teco — kaj subite je du aŭ tri paŝoj antaŭ ni — tio estis, kvazaŭ arĝenta kordo trostreĉita rompiĝus — ili kiel akvofalo
+ron, kiu kuregis al mi. La ĉevaloj flugis al ni pli rapide ol hirundoj, la homoj sur ili sidantaj kreskis pli kaj pli ĝis giganteco — kaj subite je du aŭ tri paŝoj antaŭ ni — tio estis, kvazaŭ arĝenta kordo trostreĉita rompiĝus — ili kiel akvofalo
 
 ekruliĝis al ni.
 
@@ -1474,13 +1408,9 @@ tio estis ankoraŭ pli terura.
 
 Tio estas en tempo, kiam ni ĉiuj malsatis, pli malbone ol
 
-hundoj. La sango bolis en ni pro malsato kaj niaj pupiloj estis plilarĝigitaj, kvazaŭ ni estus trinkintaj venenon. Ni malsa-
+hundoj. La sango bolis en ni pro malsato kaj niaj pupiloj estis plilarĝigitaj, kvazaŭ ni estus trinkintaj venenon. Ni malsatis ne al manĝajo — ho, tute ne, la duko ja sendadis al ni de
 
-tis ne al manĝajo — ho, tute ne, la duko ja sendadis al ni de
-
-tempo al tempo kun la salajro beletan brutaron — sed al virinoj ni malsatis. Jam la kvinan monaton ni elrabadis la regi-
-
-onojn de ribelemaj urboj; ĉie estis jam dezerto kaj la kamparaj loĝantoj estis lokitaj en urboj bone riparitaj, nevenkeblaj
+tempo al tempo kun la salajro beletan brutaron — sed al virinoj ni malsatis. Jam la kvinan monaton ni elrabadis la regionojn de ribelemaj urboj; ĉie estis jam dezerto kaj la kamparaj loĝantoj estis lokitaj en urboj bone riparitaj, nevenkeblaj
 
 por kavaleriaj trupoj. Kiam ni rajdis sub iliaj remparoj, ni vidis virinojn kiel vizion el alia mondo, rigardantajn al ni de sur la pinaklo.
 
@@ -1526,9 +1456,7 @@ Poste venis la printempo.
 
 Mi rememoris pri niaj blankaj virinoj. Iliaj orecindrokoloraj
 
-haroj briletadis en miaj sonĝoj ie sub la suno, kaj estis momentoj, kiam mi ekvidis ilin starantaj antaŭ mi je maneten-
-
-do.
+haroj briletadis en miaj sonĝoj ie sub la suno, kaj estis momentoj, kiam mi ekvidis ilin starantaj antaŭ mi je manetendo.
 
 Je manetendo iliaj rozkoloraj 1ipoj kaj okuloj grize-bluaj
 
@@ -1610,17 +1538,13 @@ kaj la lumo lumigis la dezertajn angulojn de la ĉambro. En la
 
 fono estis ankoraŭ unu pordo, mi eniris tra ĝi kaj —
 
-En la lumo de finbrulanta keno, jen lito kaj sur ĝi dormanta virino … knabino … Brunaj malhelaj haroj ruĝege ekbrile-
-
-tis kaj oni ekvidis blankan brakon. Poste la keno eksiblis kaj
+En la lumo de finbrulanta keno, jen lito kaj sur ĝi dormanta virino … knabino … Brunaj malhelaj haroj ruĝege ekbriletis kaj oni ekvidis blankan brakon. Poste la keno eksiblis kaj
 
 estingiĝis.
 
 Sed en la ĉambro ne estis tute mallume. Fenestro super la
 
-lito enlasis malfortan noktan lumon, kiu kiel aera vualo plenigis la tutan spacon; en blanka dvonlumo mi vidis, ke ŝi es-
-
-tas bela.
+lito enlasis malfortan noktan lumon, kiu kiel aera vualo plenigis la tutan spacon; en blanka dvonlumo mi vidis, ke ŝi estas bela.
 
 En la unua momento mi volis krii pro ĝojo, kiel vulturo
 
@@ -1634,10 +1558,7 @@ Mallaŭte, mallaŭte … Mi sentis timon kiel antaŭ io sankta. Virino … Tiel 
 
 iun. Kaj ŝajnas al mi, ke mi…dankis Dion …
 
-Mallaŭte, mallaŭte…Virino! Tie ŝi kuŝis kaj miaj lipoj soifis al kisoj, ili estis krevintaj pro soifo. Sed ŝi kuŝis tiel konfi-387
-
-
-deme, ke mi ne kuraĝis ŝin veki. Mi ŝin ne vekos, ĝis ŝi mem
+Mallaŭte, mallaŭte…Virino! Tie ŝi kuŝis kaj miaj lipoj soifis al kisoj, ili estis krevintaj pro soifo. Sed ŝi kuŝis tiel konfideme, ke mi ne kuraĝis ŝin veki. Mi ŝin ne vekos, ĝis ŝi mem
 
 vekiĝos —
 
@@ -1659,9 +1580,7 @@ Ekstere kantis birdo, kaj nokta odoro de herboj eniris en la
 
 ekhenis.
 
-Mi revis starante, febre revis pri ia sovaĝa paradizo plenkovrita de dornaro kaj de blankaj rozoj, sed senĉese mi veki-
-
-ĝadis el la revo kaj ripetis al mi: ”Jen, ĉi tie estas virino”, tiel ke mi ne sciis, kio estas revo kaj kio realo.
+Mi revis starante, febre revis pri ia sovaĝa paradizo plenkovrita de dornaro kaj de blankaj rozoj, sed senĉese mi vekiĝadis el la revo kaj ripetis al mi: ”Jen, ĉi tie estas virino”, tiel ke mi ne sciis, kio estas revo kaj kio realo.
 
 Senmove mi staras kaj la nokto daŭras jam eternon. Kvazaŭ ĝi ne volus ĉesi. Foriri ĝi ne volas kaj pasas malrapide,
 
@@ -1714,9 +1633,7 @@ vekis ŝin.
 
 En tiu momento enflugis tra la fenestro du muŝoj, grandaj,
 
-nigraj. Ili zumis kaj dufoje ĉirkaŭflugis la kapon de la knabino. Ili vekos ŝin; mi etendis la manon por ilin forpeli. Sed an-
-
-taŭ ol mi faris tion, ili ambaŭ sidiĝis sur la palpebro de fermita okulo. Nun ŝi vekiĝos! Ne, ŝi ne vekiĝis. ĉu ŝi ne sentis ilin?
+nigraj. Ili zumis kaj dufoje ĉirkaŭflugis la kapon de la knabino. Ili vekos ŝin; mi etendis la manon por ilin forpeli. Sed antaŭ ol mi faris tion, ili ambaŭ sidiĝis sur la palpebro de fermita okulo. Nun ŝi vekiĝos! Ne, ŝi ne vekiĝis. ĉu ŝi ne sentis ilin?
 
 La nigraj muŝoj rampis malrapide sur ŝia frunto kaj eksidis
 
@@ -1769,9 +1686,7 @@ La luno lumigas montojn malproksimajn, blankajn de
 
 neĝo, fermantajn la horizonton, majeste elstarantajn ĝis la
 
-firmamento. La tuta naturo brilas en vintra, arĝentkolora vesto. En tiu beleco estas plezure paroli pri la arto. Estas agra-
-
-ble, ĉarme.
+firmamento. La tuta naturo brilas en vintra, arĝentkolora vesto. En tiu beleco estas plezure paroli pri la arto. Estas agrable, ĉarme.
 
 La harmonion de sentoj kaj pensoj neatendite interrompas
 
@@ -1808,15 +1723,11 @@ neĝkovritan regionon, tiel kviete ĝi ridetas, kvazaŭ ĝi estus
 
 konvinkita, ke la vivo estas fabelo, ke ĉiuj homoj fartas bone…
 
-La spireganta virino rigardis ĝin kaj timeme ŝi eniris la domon de homoj al ŝi nekonataj, kiuj vokis ŝin, por ke ŝi var-
-
-miĝu. Honteme ŝi eksidis sur seĝo apud malkovrita lito kun
+La spireganta virino rigardis ĝin kaj timeme ŝi eniris la domon de homoj al ŝi nekonataj, kiuj vokis ŝin, por ke ŝi varmiĝu. Honteme ŝi eksidis sur seĝo apud malkovrita lito kun
 
 blankaj kusenoj.
 
-”Neniam plu mi revenos al li. ĉe li ne estas vivo, nur eterna timo. Mi perlaboros tiom, ke mi povu vivi, kvankam mi es-
-
-tas malsanema, aŭ mi mortos pro malsato, sed al li neniam mi
+”Neniam plu mi revenos al li. ĉe li ne estas vivo, nur eterna timo. Mi perlaboros tiom, ke mi povu vivi, kvankam mi estas malsanema, aŭ mi mortos pro malsato, sed al li neniam mi
 
 revenos. Mia vivo estas al mi ja pli kara, ol liaj batoj kaj drinkemo.”
 
@@ -1855,9 +1766,7 @@ sia senkulpigo, ”ŝi ilin prizorgu.” ”Mi jam ne povas reveni al
 
 li. Sufiĉis dek jaroj …”, per ia necerta, rompita voĉo ŝi parolas.
 
-ŝi rigardas malproksimen. Oni vidas: ŝi pensas pri la infanoj kaj dume ŝi konsciiĝas pri sia malforteco, senpovo kon-
-
-traŭ la sorto. ŝi ne kapablas defendi sntraŭ ĝi kaj neniu
+ŝi rigardas malproksimen. Oni vidas: ŝi pensas pri la infanoj kaj dume ŝi konsciiĝas pri sia malforteco, senpovo kontraŭ la sorto. ŝi ne kapablas defendi sntraŭ ĝi kaj neniu
 
 en la mondo al ŝi helpos.
 
@@ -1958,9 +1867,7 @@ subite komencis elveturadi. Li portis vestojn, el kiuj oni povis bone diveni lia
 
 igis montri al si dukatajn monerojn. Li elektadis tre zorge,
 
-kvazaŭ ili havus diversan valoron. Poste li enpaŝis la aŭtomobilon kaj veturigis sin sur lokojn, kie estas, eĉ dum tago, mi-
-
-zero kaj mallumo.
+kvazaŭ ili havus diversan valoron. Poste li enpaŝis la aŭtomobilon kaj veturigis sin sur lokojn, kie estas, eĉ dum tago, mizero kaj mallumo.
 
 La maŝino spiregis kaj kuregis supren sur abruptan krutaĵon. La koto ŝprucadis sur la fenestrojn, akvo plaŭdis sub la
 
@@ -1993,21 +1900,15 @@ kvazaŭ vekitaj el sonĝo, serioze, neniu ridis; sole la infanoj
 
 ridis, sed tiuj ankoraŭ sciis pri nenio. ŝajnis, ke la amariĝanta pano kaj la fermentantaj restaĵoj de supo kaj kafo mokas ilin,
 
-ke iu ilin trompas per mizera nutraĵo, kiel oni trompas maldikajn ĉevalojn dum mizer-epoko per verde kolorigita ba-
+ke iu ilin trompas per mizera nutraĵo, kiel oni trompas maldikajn ĉevalojn dum mizer-epoko per verde kolorigita balaaĵo. Eĉ la vestoj de tiuj ĉi malriĉaj homoj estis sole iaspeca
 
-laaĵo. Eĉ la vestoj de tiuj ĉi malriĉaj homoj estis sole iaspeca
-
-groteska fantasmagorio, kiu ne povas kaŝi la mizeron de korpo kaj animo, kiel papermaskoj dum la plej simplista masko-
-
-balo. Eĉ tiu laboro, pri kiu atestis iliaj kaloj kaj sulkiĝintaj, nigriĝintaj vangoj kaj kavaj okuloj malbonodoris pro la fumo
+groteska fantasmagorio, kiu ne povas kaŝi la mizeron de korpo kaj animo, kiel papermaskoj dum la plej simplista maskobalo. Eĉ tiu laboro, pri kiu atestis iliaj kaloj kaj sulkiĝintaj, nigriĝintaj vangoj kaj kavaj okuloj malbonodoris pro la fumo
 
 de abomene ridindaj laborejoj, kie oni el koto fabrikas koton
 
 kaj el balaaĵo balaaĵon. ĉion ĉi ekvidis Jozefo Ôvestka en unusola momento, ankaŭ tiujn homojn, ankaŭ la gastejmastron,
 
-kiu aspektis sur la vitro kvazaŭ presita el multkoloraj transglueblaj bildoj, kiajn vendas papervendistoj al malriĉaj infa-
-
-noj po kvin por krejcero, kaj la figuron de la gastejmastro
+kiu aspektis sur la vitro kvazaŭ presita el multkoloraj transglueblaj bildoj, kiajn vendas papervendistoj al malriĉaj infanoj po kvin por krejcero, kaj la figuron de la gastejmastro
 
 sufiĉus forskrapi for de la vitro kaj forlavi per salivo kaj li
 
@@ -2017,9 +1918,7 @@ bot-ciro: kiel la preterirantoj rigardis antaŭe la aŭtomobilon,
 
 poste lin, kaj komprenis, ke la aŭtomobilo apartenas al li. Kaj
 
-en rapido li ekvidetis estaĵon venantan de supre, sed ties okuloj ne multe perfidis. Iris tri knabinoj, sed ne interparolis, ĉiu iris aparte. Ili estis eble skribistinoj aŭ vendistinoj el la kar-bovenda entrepreno, vestitaj kun duobla malriĉeco, kiu klo-
-
-podas rimarkigi profesion diferencantan de la profesio de
+en rapido li ekvidetis estaĵon venantan de supre, sed ties okuloj ne multe perfidis. Iris tri knabinoj, sed ne interparolis, ĉiu iris aparte. Ili estis eble skribistinoj aŭ vendistinoj el la kar-bovenda entrepreno, vestitaj kun duobla malriĉeco, kiu klopodas rimarkigi profesion diferencantan de la profesio de
 
 
 taglaboristinoj per pli bona titolo kaj malpli bona salajro. El
@@ -2028,9 +1927,7 @@ iliaj okuloj oni legis, ke ili havas dudek ĝis tridek guldenojn
 
 monate, hejme malsaton, ĉambron plenan de gefratoj, nepagitan lupagon, ŝuldon ĉe la butikistino kaj en bretaro unusole
 
-la odoron de malvarma kafo kaj de musoj. Tra la nesufiĉe riparitaj truoj de malkaraj gantoj videblis la frosteco de la ma-
-
-noj. La jupoj estis malnovaj, plurfoje rekudritaj. Kaj Jozefo
+la odoron de malvarma kafo kaj de musoj. Tra la nesufiĉe riparitaj truoj de malkaraj gantoj videblis la frosteco de la manoj. La jupoj estis malnovaj, plurfoje rekudritaj. Kaj Jozefo
 
 Ôvestka disbutonumis sian multekostan peltsurtuton, kiun li
 
@@ -2060,16 +1957,12 @@ knabino, kiu estis certe la plej mizera kaj la plej malsata. ŝiaj okuloj lin vi
 
 satiginta. Ili rigardis lin kaj strangaj fajreroj ekbrulis en ili. ŝia vesto intencis esti pli bona ol la vesto de knabino portanta
 
-surdorse sakon da karbo, sed mankeco ridis el ĝi tra la malforte kunkudritaj ŝiraĵoj kaj neripareblaj makuloj. Singarde-
-
-me ŝi iris, por ne perdi la malfermiĝantajn ŝuplandojn, por
+surdorse sakon da karbo, sed mankeco ridis el ĝi tra la malforte kunkudritaj ŝiraĵoj kaj neripareblaj makuloj. Singardeme ŝi iris, por ne perdi la malfermiĝantajn ŝuplandojn, por
 
 eviti la krevon de io ajn en sia vesto, kiu konsistis el ĉiaj ripa-raĵoj kaj pecoj: hejme ne estis versimile eĉ peceto da kudrofadeno. ŝiaj okuloj jam ne rakontis pri la esperoj de simpla
 
 
-knabino, kiam ŝi post mallonga semestro en komerca lernejo ricevas la unuan postenon kun kelkaj guldenoj, el ŝiaj oku-
-
-loj oni povis vidi, ke ŝi volonte rezignus pri ĉiuj revoj, kiuj jam delonge neniiĝis, se ŝi nur povus sur io sin ekteni, ien foriri.
+knabino, kiam ŝi post mallonga semestro en komerca lernejo ricevas la unuan postenon kun kelkaj guldenoj, el ŝiaj okuloj oni povis vidi, ke ŝi volonte rezignus pri ĉiuj revoj, kiuj jam delonge neniiĝis, se ŝi nur povus sur io sin ekteni, ien foriri.
 
 ŝi ekvidis, kiel sinjoro pelt-vestita esploradis paketon de bankbiletoj, ŝi vidis lian aŭtomobilon kaj sentis, kiel ŝia vesto ŝin tranĉas per ĉiuj siaj kadukaj fadenoj, per kiuj ŝi riparadis
 
@@ -2081,9 +1974,7 @@ kaj artifika atento en ŝiaj okuloj kaj en ŝiaj pensoj.
 
 Li alternigis dum momento, kiam ŝi povis fari preskaŭ kvin
 
-paŝojn, la plej enigman kaj la plej mortan rigardon kun la rigardo de tigra manĝemo, kiu ekbrilis dum unusola momen-
-
-to kaj ne povis esti malatentata de ŝi. Eble ŝi estus ruĝiĝinta
+paŝojn, la plej enigman kaj la plej mortan rigardon kun la rigardo de tigra manĝemo, kiu ekbrilis dum unusola momento kaj ne povis esti malatentata de ŝi. Eble ŝi estus ruĝiĝinta
 
 pro doloro, se ŝi estus havinta pli da sango. Poste aperis la
 
@@ -2160,9 +2051,7 @@ neniu volis aĉeti. ŝi portadis hejmen dudek kvin guldenojn
 
 monate, sed nun ŝi estis devigita preni antaŭpagojn kaj labori
 
-dum monato sen salajro. La patro antaŭe disrompadis gruzon, la patrino almozpetadis kaj gajnadis kiel mizera poho-
-
-ra servantino, sed nun ili jam ne povis kaj la salajro de ilia
+dum monato sen salajro. La patro antaŭe disrompadis gruzon, la patrino almozpetadis kaj gajnadis kiel mizera pohora servantino, sed nun ili jam ne povis kaj la salajro de ilia
 
 filino jam ne sufiĉis por ŝuldoj kaj nutrado. La malsano kaj
 
@@ -2199,13 +2088,9 @@ Poste ŝi vidis lin la duan fojon, ŝajnis al ŝi, ke li jam volas
 
 alproksimiĝi, sed ŝi sentis malkonfidon, lia vesto ja povis diri
 
-a ŝi, ke li, pro rendevuo kun ŝi, povus fariĝi minimume stranga. Li venis la trian fojon, sed tiam liaj okuloj jam estis mal-
+a ŝi, ke li, pro rendevuo kun ŝi, povus fariĝi minimume stranga. Li venis la trian fojon, sed tiam liaj okuloj jam estis malvarme esploremaj kaj ŝi ilin evitis. Poste ŝi vidis lin plurfoje
 
-varme esploremaj kaj ŝi ilin evitis. Poste ŝi vidis lin plurfoje
-
-denove, sed ŝi rimarkis, ke li strange aspektas, strange sin vestas, strange rigardas, ĉiun tagon pli okulfrape kaj pli antipa-
-
-tie. Poste li ekzamenadis ŝin ofende kaj moke, vestadis sin
+denove, sed ŝi rimarkis, ke li strange aspektas, strange sin vestas, strange rigardas, ĉiun tagon pli okulfrape kaj pli antipatie. Poste li ekzamenadis ŝin ofende kaj moke, vestadis sin
 
 pompe kaj afekte tiel, ke ŝi komparadis lin kun malbelaj aĵoj,
 
@@ -2233,9 +2118,7 @@ el sia iama dotaĵo iajn ridindajn restaĵetojn. La maljunuloj
 
 dormis en la antaŭĉambro sur bretoj, la pajlo estis kovrita per
 
-disŝiritaj sakoj. Malbonodoris tie ĉi argilo kaj museco. ŝi demetis la bluzon, ŝi timis disŝiri ĝin dum laboro, prenis balai-
-
-lon en la malbone nutritajn manojn kaj penis ordigi, ion aranĝi kaj ornami por sia terura edziĝnokto, nesciante ankoraŭ,
+disŝiritaj sakoj. Malbonodoris tie ĉi argilo kaj museco. ŝi demetis la bluzon, ŝi timis disŝiri ĝin dum laboro, prenis balailon en la malbone nutritajn manojn kaj penis ordigi, ion aranĝi kaj ornami por sia terura edziĝnokto, nesciante ankoraŭ,
 
 ĉu ŝi trovos fianĉon. La maljunuloj observis ŝin, sub la glacio
 
@@ -2270,9 +2153,7 @@ ilin, ke tio estas sole por mallonga tempo, kiam ŝi pli bonfartos, estos pli be
 
 mordadis venene.
 
-ŝi mem estis pereige ekscitita kaj klopodis kaŝi al siaj gepatroj sian eksciton, sed iliaj okuloj estus ŝin vidintaj tra de-
-
-kobla muro. ŝi ja vidis plurajn knabinojn, kiuj iris gaje kaj la
+ŝi mem estis pereige ekscitita kaj klopodis kaŝi al siaj gepatroj sian eksciton, sed iliaj okuloj estus ŝin vidintaj tra dekobla muro. ŝi ja vidis plurajn knabinojn, kiuj iris gaje kaj la
 
 duan tagon revenadis kun rido kaj provoka mieno, ĝojante je
 
@@ -2329,15 +2210,11 @@ postenon kaj ŝi devus denove komenci en mizero ankoraŭ pli
 
 granda. ŝi ne volis imagi al si la kadavron de la gepatroj. Ja
 
-eble transiros kelkaj tagoj kiel tempesto, ŝi maldormos kelkajn maldolĉajn noktojn, ŝi tremetos kelkajn tagojn pro fros-
-
-teco kaj naŭzeco kaj poste ŝi rekonsciiĝos kaj eble ŝi fartos ne
+eble transiros kelkaj tagoj kiel tempesto, ŝi maldormos kelkajn maldolĉajn noktojn, ŝi tremetos kelkajn tagojn pro frosteco kaj naŭzeco kaj poste ŝi rekonsciiĝos kaj eble ŝi fartos ne
 
 bone sed ankaŭ ne plej malbone. ŝi tiel sidis longe kaj proksimiĝis krepusko. ŝi prenis febre kuraĝon kaj elkondukis la
 
-gepatrojn el la kabano. Ili protestis kaj vokis per teruraj preĝoj kaj per timegaj ĵuroj por helpo. Sed ŝiaj manoj estis for-
-
-taj, ŝi forkondukis kaj forportis ilin al ermita maljunulino kaj
+gepatrojn el la kabano. Ili protestis kaj vokis per teruraj preĝoj kaj per timegaj ĵuroj por helpo. Sed ŝiaj manoj estis fortaj, ŝi forkondukis kaj forportis ilin al ermita maljunulino kaj
 
 petis pardonon, ke ŝi estas devigita anstataŭi en la fabriko
 
@@ -2357,9 +2234,7 @@ ne rajtos peti pli grandan sumon por la unua oferto de sia
 
 infana korpo, kaj ĉu iu trompos ŝin, mokos ŝin kaj forkuros
 
-sen pago kaj ŝi estos malsata kaj mortante ŝi serĉos en la dezerta nokto plue. Jam ŝi estis sur la strato. Estis nebulo, mal-
-
-peza pluvo ŝprucadis en lumantajn lanternojn, marĉetoj brilis, malsupre bruis stacidomo en lumo de maloj da lampoj.
+sen pago kaj ŝi estos malsata kaj mortante ŝi serĉos en la dezerta nokto plue. Jam ŝi estis sur la strato. Estis nebulo, malpeza pluvo ŝprucadis en lumantajn lanternojn, marĉetoj brilis, malsupre bruis stacidomo en lumo de maloj da lampoj.
 
 Kaj tamen estis al ĝi iel facile, preskaŭ gaje. ŝi aŭskultos, kiel batas ŝia koro, ŝi sentis ĝin bone. ŝi estis ekscitita kaj atende-ma. Ju pli frue, despli bone. Kaj tamen ne estis al ŝi ĉio egala. ŝi ektremetis, kiam venis abomena estaĵo, kiu triobligus
 
@@ -2383,9 +2258,7 @@ kaj rigardis ŝin, kaj despli malrapide ŝi iris, ĝis kiam ŝia koro ĉesis bat
 
 kaj tamen ili nun estis venantaj. Li alproksimiĝis kaj demandis malvarme: ”ĉu mi povas iri kun vi?”
 
-ŝi tremetis. Estis malvarme, malvarme. Li staris kaj rigardis ŝin. Estis jam malfrue. ŝi ne volis ekrigardi en liajn oku-
-
-lojn, sed ŝi devis. ŝi vidia, ke ŝi rigardas ĝis en la koro, ĝis
+ŝi tremetis. Estis malvarme, malvarme. Li staris kaj rigardis ŝin. Estis jam malfrue. ŝi ne volis ekrigardi en liajn okulojn, sed ŝi devis. ŝi vidia, ke ŝi rigardas ĝis en la koro, ĝis
 
 kiam tiu rigardo bruis en la koro. ŝi resendis rigardon al li, ĉu tamen estas li. i estis li. ŝi kapjesis.
 
@@ -2426,9 +2299,7 @@ kiam iliaj okuloj dum tio renkontiĝis, ŝi jam ne povis cedi kaj
 
 fiera kuntiro de la lipoj ŝi defendis sntraŭ la perforto de
 
-liaj okuloj, kiuj minacis, ke li estus treege batinta, se li estus malfruiĝinta je tempospaco. ŝi disŝiris la manikon, kaj ektimis. i estis kiel la lasta tribunala decido. ŝi do jam havis nenion por vesti, nun ŝi jam devis esti tiel. Sed ĉu tio iom gra-
-
-vas? ŝi restos tiel! Li metis manon sur ŝian ŝultron. La ĉemizo estis tenita per pinglo, kaj kvankam ĝi estis la plej bona,
+liaj okuloj, kiuj minacis, ke li estus treege batinta, se li estus malfruiĝinta je tempospaco. ŝi disŝiris la manikon, kaj ektimis. i estis kiel la lasta tribunala decido. ŝi do jam havis nenion por vesti, nun ŝi jam devis esti tiel. Sed ĉu tio iom gravas? ŝi restos tiel! Li metis manon sur ŝian ŝultron. La ĉemizo estis tenita per pinglo, kaj kvankam ĝi estis la plej bona,
 
 kiun ŝi konservadis en la kofreto; ĝi estis priplorinda eĉ por
 
@@ -2443,9 +2314,7 @@ el la strato. ŝi ektimis, ĉu ili iras, ĉu ili venas. ŝi ekrigardis lin kaj �
 
 ŝultro kaj saltis rapide kaj pasie al la pordo, levis la manon tiel strange blankan kaj riglis la pordon, por ke neniu ilin surpri-zu, kaj li bone vidis, ke ŝi saltis kiel tigrino, kiam oni forprenas al ŝi la idojn; poste ŝi falis sur lian bruston kaj ŝajnis al li, ke ŝiaj blanka frunto, blanka gorĝo, blankaj ŝultroj ĉirkaŭprenas kaj varmigas la liajn, vidis la angoran elspiron de ŝia brusto kaj ŝian tremon.
 
-”Iru!” ŝi elkriis malespere kaj tiris lin post ŝi en la malgrandan ĉambreton, ke oni ne vidu ilin tra nekovrita fenestro. Po-
-
-ste ŝi kuris rapide por la kandelo, ŝi oscilis kvazaŭ, kaj jam ŝi sidis apud li sur sia lito kaj singultis. Tiam li alpremis ŝin al si kaj klinis al ŝi la kapon. Li sentis alfluon de sango al la okuloj; jam li tuŝis per la vizaĝo ŝian vangon kaj liaj lipoj malrapide serĉis ŝiajn lipojn, sed ili ne kuraĝis la kison, nek kuraĝis foriĝi de ŝiaj lipoj. Al ŝi estis strange, ŝajnis al ŝi, ke ŝi estas subite inter miriga silento, tia silento, kia eble ne povas ekzisti en la mondo, eble nur post la tombo. En tiu silento ŝi aŭdis
+”Iru!” ŝi elkriis malespere kaj tiris lin post ŝi en la malgrandan ĉambreton, ke oni ne vidu ilin tra nekovrita fenestro. Poste ŝi kuris rapide por la kandelo, ŝi oscilis kvazaŭ, kaj jam ŝi sidis apud li sur sia lito kaj singultis. Tiam li alpremis ŝin al si kaj klinis al ŝi la kapon. Li sentis alfluon de sango al la okuloj; jam li tuŝis per la vizaĝo ŝian vangon kaj liaj lipoj malrapide serĉis ŝiajn lipojn, sed ili ne kuraĝis la kison, nek kuraĝis foriĝi de ŝiaj lipoj. Al ŝi estis strange, ŝajnis al ŝi, ke ŝi estas subite inter miriga silento, tia silento, kia eble ne povas ekzisti en la mondo, eble nur post la tombo. En tiu silento ŝi aŭdis
 
 sian koron kiel alarman sonorilon, ĝi batis forte kaj laŭte, sed
 
@@ -2468,9 +2337,7 @@ pordo, aŭ kiel se al la musoj akvo fluas en la truojn. Poste tiuj sonoj intermi
 
 se vagantaj vespertoj batas sur fenestrojn. Poste tiuj sonoj
 
-rapide plifortiĝis, alternadis kaj malaperadis, jen frapo, poste kelkaj frapoj sinsekvaj, kvazaŭ iu batus per kotbuletoj, po-
-
-ste ululo kaj ploro, kiel se vento siblas, kaj poste ŝajnis al ili, ke tiu ĉi koncerto de sufokataj bestoj havas aspekton de homaj voĉoj, de homaj paŝoj kaj de homaj movoj. Ili aŭskultis
+rapide plifortiĝis, alternadis kaj malaperadis, jen frapo, poste kelkaj frapoj sinsekvaj, kvazaŭ iu batus per kotbuletoj, poste ululo kaj ploro, kiel se vento siblas, kaj poste ŝajnis al ili, ke tiu ĉi koncerto de sufokataj bestoj havas aspekton de homaj voĉoj, de homaj paŝoj kaj de homaj movoj. Ili aŭskultis
 
 streĉe kaj rigidiĝis pro teruro. Ili aŭdis teruran ĝemadon: ”Lidinjo! Infano nia! Helpon!”
 
@@ -2478,21 +2345,15 @@ i estis la maljunuloj; ili tamen rekolektis la fortojn, fuĝis
 
 el sia ekzilejo, kun freneza peno ili provis savi sian filinon
 
-plorante, vokante kaj frapante sur la fenestron. En tiu teruro ili eĉ ne ricevis la ideon elrompi la fenestron. Poste ili ti-
-
-mis, ke tiu terura homo ŝin premsufokos. Li eliru mallaŭte kaj
+plorante, vokante kaj frapante sur la fenestron. En tiu teruro ili eĉ ne ricevis la ideon elrompi la fenestron. Poste ili timis, ke tiu terura homo ŝin premsufokos. Li eliru mallaŭte kaj
 
 ne revenu plu! Kaj ili vidis, ke ĉio estas vana, kaj ke ili povus atentigi la homojn, kiuj poste povus eltiri Lidinjon nudan en
 
-la koton — ! Tial ili preferis kaŭri sub la fenestro kiel du agoniantaj muŝoj kaj mallaŭte ploris, povante nek ĝemi nek plen-
-
-di.
+la koton — ! Tial ili preferis kaŭri sub la fenestro kiel du agoniantaj muŝoj kaj mallaŭte ploris, povante nek ĝemi nek plendi.
 
 Lidinjo estus volinta stariĝi kaj doni al ili tra la fenestreto
 
-signon, ke ili lasu ŝin, sed ŝi hontetis kaj ne volis eĉ por momento el lia brakumo. ŝi atendis, kion faros li mem. Li obser-
-
-vadis ŝin, kaj kiam li vidis ŝian sindonan atendadon kaj mallaŭtan dolĉecon de malriĉeco, li kisis ŝin kun la neretenebla
+signon, ke ili lasu ŝin, sed ŝi hontetis kaj ne volis eĉ por momento el lia brakumo. ŝi atendis, kion faros li mem. Li observadis ŝin, kaj kiam li vidis ŝian sindonan atendadon kaj mallaŭtan dolĉecon de malriĉeco, li kisis ŝin kun la neretenebla
 
 abrupteco de la unua amo, lasante ŝin aŭskultadi la tempeston de sia koro kaj feliĉa amdeklaro.
 
@@ -2619,9 +2480,7 @@ kaj multan monon ne reportis. i ne estis tiom multa, kiom
 
 ĝi ŝajnis. Ili karesis ŝin kaj rigardis ŝin terurigite. ŝi forkondukis ilin al la maljunulino kaj ili devis promesi, ke ili ne ĝenos.
 
-Ili promesis kiel infanoj. Proksimiĝis la vespero. Lidinjo atendis kun timo. ŝi prenis novan ĉemizeton kaj ĉion pure prepa-
-
-ris, sed ne povis ĝisatendi. Eble li ne venos! Eble tamen venos
+Ili promesis kiel infanoj. Proksimiĝis la vespero. Lidinjo atendis kun timo. ŝi prenis novan ĉemizeton kaj ĉion pure preparis, sed ne povis ĝisatendi. Eble li ne venos! Eble tamen venos
 
 iu alia kaj estos devigita superigi la postan amaron per la rememoro pri la unua
 
@@ -2668,9 +2527,7 @@ kaŝante en konfuzo sian vizaĝon sur lia brusto.
 
 mi estos ĉiam la via.”
 
-Trankvile ŝi toleris lian rigardon, kiu varmigis ŝian tremantan nudecon. ŝi kuŝis sur liaj manoj tiom sendefende kaj sin-
-
-done, kiom ŝi povis dediĉi sin al li. ŝiaj genuoj kaj kubutoj
+Trankvile ŝi toleris lian rigardon, kiu varmigis ŝian tremantan nudecon. ŝi kuŝis sur liaj manoj tiom sendefende kaj sindone, kiom ŝi povis dediĉi sin al li. ŝiaj genuoj kaj kubutoj
 
 kuntiriĝis kaj blankis sur lia brusto, la manoj lin ĉirkaŭprenadis kaj la koro mallaŭtiĝis.
 
@@ -2723,9 +2580,7 @@ aŭdis terurajn spritaĵojn. Al ŝi estis varme kaj froste, ŝi estus volinta ka
 
 brusto. Estis strange al ŝi, kiam ŝi devis pensi pri la fino. Iam venos fino. ŝiaj okuloj sangploros pro li, kaj tamen ŝi kontentas, ke ĝi tiel okazis. ŝi sentis, ke ŝi ŝuldas al li ion grandan, kion ŝi ne povus pagi al li eĉ per la plej bela korpo. ŝi aŭdis
 
-malbonajn vortojn kaj sekan ridon, la maljunaj dungitoj proponis ŝian rezervigon por si, kiam ŝia nuna fianĉo ŝin forla-
-
-sos, kaj la knabinoj ridis tiel laŭte, ke fine ŝajnis al ŝi, ke eĉ la pupitroj, decimalaj pesiloj kaj malpuraj muroj ŝin priridas.
+malbonajn vortojn kaj sekan ridon, la maljunaj dungitoj proponis ŝian rezervigon por si, kiam ŝia nuna fianĉo ŝin forlasos, kaj la knabinoj ridis tiel laŭte, ke fine ŝajnis al ŝi, ke eĉ la pupitroj, decimalaj pesiloj kaj malpuraj muroj ŝin priridas.
 
 Sed plej volonte ankaŭ ŝi mem estus ridinta kaj eĉ fiere fanfaroninta. Multan laboron ŝi ne faris, ĉar ŝi estis ekscitita. Kaj kiam eksonis la fajfiloj per angora kaj moka bleko al la fumi-gita firmamento, ŝi ekskuiĝis, kvazaŭ frapita sur la frunton.
 
@@ -2733,9 +2588,7 @@ Sed plej volonte ankaŭ ŝi mem estus ridinta kaj eĉ fiere fanfaroninta. Multan
 
 ekridetus ŝia koro! ŝi eliris ekctitita kaj timis ĉirkaŭrigardi. Li ja ne povis veni hodiaŭ, estis la tutan nokton ĉe ŝi!
 
-Kaj kiam ŝi lin ekvidis, ŝi ektremetis. ŝi vidis simple vestitan junan viron en mallonga surtuteto, ne tro nova kaj nek-
-
-ara, kiajn portas laborejestroj en laborejo. Nenio restis sur li
+Kaj kiam ŝi lin ekvidis, ŝi ektremetis. ŝi vidis simple vestitan junan viron en mallonga surtuteto, ne tro nova kaj nekara, kiajn portas laborejestroj en laborejo. Nenio restis sur li
 
 el tiu timiga masko, kiu ŝin terurigadis morde dum la lastaj
 
@@ -2753,9 +2606,7 @@ aŭdas orkestrionojn, kie estas jam la fina stacio de la tramo,
 
 kaj kie la kabanaĉoj de malpuraj knabinoj kaj harplenaj batalaĉemuloj tiel strange ridetas en la grizan taglumon. Ambaŭ
 
-parolis pri tio, kion ili ĉirkaŭ si vidis; poste ili sidiĝis sur benketo sub malnova robinio, malpura de fulgo, kaj tiom mal-
-
-nobligita inter karba fumo kaj malklara nebulo, kaj ripozadis.
+parolis pri tio, kion ili ĉirkaŭ si vidis; poste ili sidiĝis sur benketo sub malnova robinio, malpura de fulgo, kaj tiom malnobligita inter karba fumo kaj malklara nebulo, kaj ripozadis.
 
 Ili aĉetis al si en butiko bulkon kaj manĝis. Kaj ili havis nenian alian deziron. Ili observis sin mem inter tiu mistera kaj tiom
 
@@ -2830,9 +2681,7 @@ dolora malardo, sed nun ŝi ne povis.
 
 ”ĉu vi iros min akompani?”
 
-”Vi foriras de mi kaj ĉu la lastan fojon ne — ” ekkriis Lidinjo, sed haltis en la mezo de pasia kaj kuraĝa alvoko kaj ekbru-
-
-lis per arda kaj malhela pudoro.
+”Vi foriras de mi kaj ĉu la lastan fojon ne — ” ekkriis Lidinjo, sed haltis en la mezo de pasia kaj kuraĝa alvoko kaj ekbrulis per arda kaj malhela pudoro.
 
 ”ĉu mi devas?” li demandis tre mallaŭte.
 
@@ -2893,9 +2742,7 @@ gepatrojn. ŝi iris kaj pensis pri nenio. ŝi ne atentis lumojn,
 
 relojn, tegmentojn, kamenojn, homojn, ombrojn. Venis al
 
-tramstacio. Estis jam malfrua horo. Kiam ili enpaŝis en vagonon, ŝi ekpensis, kien versimile li ŝin veturigas. Estis ĉio egala al ŝi. El lia graco ŝia vivo iĝis vivo, el lia volo ĝi fariĝu eĉ tombo. Radoj de vagono sub ili bruis kaj saltis, la vagono sin mo-
-
-vis senregule, la kondukisto frapis sur sonorilon. Ili enveturis en la ĉefstraton. Domo apogis sin je domo en longa vico,
+tramstacio. Estis jam malfrua horo. Kiam ili enpaŝis en vagonon, ŝi ekpensis, kien versimile li ŝin veturigas. Estis ĉio egala al ŝi. El lia graco ŝia vivo iĝis vivo, el lia volo ĝi fariĝu eĉ tombo. Radoj de vagono sub ili bruis kaj saltis, la vagono sin movis senregule, la kondukisto frapis sur sonorilon. Ili enveturis en la ĉefstraton. Domo apogis sin je domo en longa vico,
 
 tiuj domoj havis senfinajn vicojn de fenestroj, estis tiaj vicoj
 
@@ -2913,17 +2760,13 @@ ree kraketis ŝlosilo en la pordo; li enŝovis ŝin delikate en malluman ejon. L
 
 pecojn de meblo. Li eniris, ŝlosis, demetis la surtuton kaj turnis la konektilon de la elektra lumo. La lumo ŝin blindigis. i
 
-estis malgranda ejo kun simplaj oficejaj mebloj, estis tie pupitroj plenaj de kontlibroj kaj korespondaĵoj, lito kaj otoma-
-
-no. La lito estis jam preparita.
+estis malgranda ejo kun simplaj oficejaj mebloj, estis tie pupitroj plenaj de kontlibroj kaj korespondaĵoj, lito kaj otomano. La lito estis jam preparita.
 
 ”Vi estas laca, senvestigu vin kaj kuŝiĝu! Ne atendu je mi!”
 
 ŝi estis ĝenata, kiel infano ĉe fremdaj homoj. Kio ĝi estos! Sed
 
-li invitis ŝin kaj ŝi estis devigita. ŝi kuŝiĝis en la molajn kusenojn kaj meditis. ŝi aŭdis, ke li sidiĝas ĉe la tablo, faras el ĵurnalo lamp-ŝirmilon kaj skribas en kontlibroj. ŝi ne povis ek-
-
-dormi, sed ŝia spiro estis kvieta. ŝi meditis senzorge, kio okazos pri ŝi. Eble li kondukis ŝin sole kiel frenezan homon tra
+li invitis ŝin kaj ŝi estis devigita. ŝi kuŝiĝis en la molajn kusenojn kaj meditis. ŝi aŭdis, ke li sidiĝas ĉe la tablo, faras el ĵurnalo lamp-ŝirmilon kaj skribas en kontlibroj. ŝi ne povis ekdormi, sed ŝia spiro estis kvieta. ŝi meditis senzorge, kio okazos pri ŝi. Eble li kondukis ŝin sole kiel frenezan homon tra
 
 la urbo kaj morgaŭ iu venos, estos krio en la domo, ŝi estos
 
@@ -2939,9 +2782,7 @@ tramoj.
 
 Kiam ŝi vekiĝis, estis griza tago. Jozefo Ôvestka sidis kaj
 
-skribis, iom post iom li telefonis. Sur tableto ŝi havis preparitan kafon kun bulkoj, ŝiaj vestoj kaj ŝuoj estis purigitaj, es-
-
-tis preparita ankaŭ lavovazo kaj ĉio bezona. Li diris al ŝi bonan matenon. ŝi vestis sin rapide, pensante ke ŝi vekiĝis mal-
+skribis, iom post iom li telefonis. Sur tableto ŝi havis preparitan kafon kun bulkoj, ŝiaj vestoj kaj ŝuoj estis purigitaj, estis preparita ankaŭ lavovazo kaj ĉio bezona. Li diris al ŝi bonan matenon. ŝi vestis sin rapide, pensante ke ŝi vekiĝis mal-
 
 frue. ŝi ne kuraĝis lavi sin, nur kiam li ŝin invitis.
 
@@ -2990,9 +2831,7 @@ povus permesi al mi sendi petskribon pri tiu posteno?”
 
 Lian rigardon ŝi ne komprenis. ŝi ne povis diveni, ĉu ĝi
 
-estas senmorala aŭ ruza. Ili enpaŝis antaŭĉambron. Tie li diris al ŝi rapide: ”Eble ni interkonsentos. Nur nun rapide sub-
-
-skribu, por ke ni ne perdu la tempon!”
+estas senmorala aŭ ruza. Ili enpaŝis antaŭĉambron. Tie li diris al ŝi rapide: ”Eble ni interkonsentos. Nur nun rapide subskribu, por ke ni ne perdu la tempon!”
 
 Kaj li jam rapide enŝovis ŝin en ian oficejon; estis tie oficistoj kaj servistoj, ŝi ekrimarkis ankaŭ pastron, ĝi eble estis
 
@@ -3099,9 +2938,7 @@ flustris: ”Mi pensas, ke vi estas inteligenta. ĉio dependas de
 
 vi, se vi ne timas malbelan nomon.”
 
-ŝi volis lin pri io demandi, sed jam ili veturis. ŝvestka ridetis kaj diris: ”Vi miras, ke ni tiom ofte veturas en aŭtomobi-
-
-lo; sed tio sole ankoraŭ hodiaŭ. Morgaŭ vi iros piede.”
+ŝi volis lin pri io demandi, sed jam ili veturis. ŝvestka ridetis kaj diris: ”Vi miras, ke ni tiom ofte veturas en aŭtomobilo; sed tio sole ankoraŭ hodiaŭ. Morgaŭ vi iros piede.”
 
 Kiom ete ĝi valoris por ŝi!
 
@@ -3115,13 +2952,9 @@ Sed dum la sono de la sonorileto fluis larmoj el ŝiaj okuloj
 
 kaj estis al ŝi dolĉe kaj nostalgie, kvankam ŝi ne komprenis,
 
-kia ĝi estas repaciĝo. Eble por ke ŝi povu elplori ĉion kaj silentiĝi post ĉio. Poste oni denove ordonis al ŝi, ke ŝi surge-
+kia ĝi estas repaciĝo. Eble por ke ŝi povu elplori ĉion kaj silentiĝi post ĉio. Poste oni denove ordonis al ŝi, ke ŝi surgenuiĝu; Jozefo ŝvestka surgenuiĝis apud ŝi, venis pastro kaj
 
-nuiĝu; Jozefo ŝvestka surgenuiĝis apud ŝi, venis pastro kaj
-
-Lidinjon kaptis angoro, teruro, tremo, kiam ŝi aŭdis demandon. ŝi estis aŭdanta malantaŭ si ploron kaj ne sciis, kio oka-
-
-zas. ŝi preĝis al Dio, ke li veku ŝin el tiu angora, moka sonĝo.
+Lidinjon kaptis angoro, teruro, tremo, kiam ŝi aŭdis demandon. ŝi estis aŭdanta malantaŭ si ploron kaj ne sciis, kio okazas. ŝi preĝis al Dio, ke li veku ŝin el tiu angora, moka sonĝo.
 
 Sed la figuroj ne malaperis antaŭ ŝiaj okuloj kaj ŝi aŭdis el la
 
@@ -3134,9 +2967,7 @@ Poste ŝi mem aŭdis tiun demandon kaj timis, ke ŝi svenos.
 Sed li eble ĉion ordonis kaj ŝi devas akcepti lian volon. Tial ŝi
 
 
-konsentis kvazaŭ ŝi estus falanta en tombon. Sed jam li metis malmolan oran ringon sur ŝian fingron, pri kiu ŝi ne po-
-
-vis dubi, kaj li atendis. Estis tiom malfacile por ŝi surmeti al
+konsentis kvazaŭ ŝi estus falanta en tombon. Sed jam li metis malmolan oran ringon sur ŝian fingron, pri kiu ŝi ne povis dubi, kaj li atendis. Estis tiom malfacile por ŝi surmeti al
 
 li lian ringon. Kaj jam li kisis ŝin sur la lipoj antaŭ ĉiuj homoj kaj antaŭ Dio. La gepatroj rapidis al ŝi sufokate de ploro, ŝi
 
@@ -3199,9 +3030,7 @@ FINANCA MIZERO
 
 Oficisto de la banka entrepreno ”Paŝulo kaj Komp-io” la
 
-maljuna ŝimo, prenis post dekkvin jaroj finfine la kuraĝon kaj frapetis la pordon de la kontoro de financulo Paŝu-
-
-lo, por ke li petu lin plialtigi lian salajron depost la Novjaro
+maljuna ŝimo, prenis post dekkvin jaroj finfine la kuraĝon kaj frapetis la pordon de la kontoro de financulo Paŝulo, por ke li petu lin plialtigi lian salajron depost la Novjaro
 
 je dudek kronoj.
 
@@ -3240,17 +3069,13 @@ volas 20 kronojn da plisalajro! La merkato de valoraĵoj fretaj
 
 estas karakterizata per malviglaj kaj aĉaj negocoj, la ŝtataj
 
-fervojoj falas je kompletaj 12 kronoj. La itala registaro ne povis elprunti en Francujo 100 milionojn da frankoj, kaj vi vo-
-
-las de mi 20 kronojn da plisalajro.
+fervojoj falas je kompletaj 12 kronoj. La itala registaro ne povis elprunti en Francujo 100 milionojn da frankoj, kaj vi volas de mi 20 kronojn da plisalajro.
 
 Francujo volas vendi la fabrikojn, oni parolas pri vendo de
 
 la ŝtatbienoj en Rusio, kaj vi venas al mi kvazaŭ tio estus
 
-memkomprenebla: ””Mi servis fidele dum dekkvin jaroj, sinjoro ĉefo, dekkvin jarojn, mi permesas al mi peti rilate al fi-
-
-nanca mizero, ĝenerala plikariĝo, dek infanoj, truaj botoj,
+memkomprenebla: ””Mi servis fidele dum dekkvin jaroj, sinjoro ĉefo, dekkvin jarojn, mi permesas al mi peti rilate al financa mizero, ĝenerala plikariĝo, dek infanoj, truaj botoj,
 
 malsaneca stato, monate 20 kronojn da plisalajro.”” Malfeliĉulo, vi pravas, la financa mizero estas granda. La akcioj de
 
@@ -3291,9 +3116,7 @@ salajron je 20 kronoj.”” Homulo, ĉu vi scias, ke oni parolas pri
 
 fuzio de la Rosicaj karboejoj kun la Frederik-entreprenoj, kaj
 
-ĉu vi scias, ke la aĉeto de la minejakcioj de la minista entrepreno ”Maria-Anna” sekvigos la malgrandigon de la jara spe-
-
-zo je 20 mil kronoj? Spekulacio sukcesas nenie. Aĉetu akciojn
+ĉu vi scias, ke la aĉeto de la minejakcioj de la minista entrepreno ”Maria-Anna” sekvigos la malgrandigon de la jara spezo je 20 mil kronoj? Spekulacio sukcesas nenie. Aĉetu akciojn
 
 de la Podola cementejo, maljuna viro, kaj vi vidos, kiom vi
 
@@ -3348,9 +3171,7 @@ balkonoj. Vento, la senpacienca amanto, taŭzis la harojn de
 
 belaj virinoj sub la ĉapeloj, lumigis iliajn okulojn, kolorigis
 
-iliajn vangojn, kaj maltrankviligis iliajn movojn. La rustkoloran foliaron ĝi ŝiregis de la arboj kaj malbele mokis la malju-
-
-najn homojn, iliajn peltojn. He! Jen mi estas! — ĝi vokis —
+iliajn vangojn, kaj maltrankviligis iliajn movojn. La rustkoloran foliaron ĝi ŝiregis de la arboj kaj malbele mokis la maljunajn homojn, iliajn peltojn. He! Jen mi estas! — ĝi vokis —
 
 forkuru! kaŝu vin! Jen mi estas! Senprudente ĝi kuris antaŭen,
 
@@ -3416,9 +3237,7 @@ etendis manon al alia, ŝi ne estris sin — ŝiaj lipoj ektremis kaj en la okul
 
 vendisto kun rideto, ”estas nur dekunu da ili!”
 
-Ridetis la sinjoro, ridetis eĉ la vendisto-aŭtomato konsiderante ilin ambaŭ novaj geedzoj, kaj la sinjoro refoje profun-
-
-de rigardis en la verdajn okulojn en la spegulo. Tuŝproksime
+Ridetis la sinjoro, ridetis eĉ la vendisto-aŭtomato konsiderante ilin ambaŭ novaj geedzoj, kaj la sinjoro refoje profunde rigardis en la verdajn okulojn en la spegulo. Tuŝproksime
 
 malantaŭ li ili lumis helbrilante per io, kio sen ilia volo flugportis ilin ien alten.
 
@@ -3533,9 +3352,7 @@ tiam mi imagadis vin. ĉu ne, vi estas mia Ventfeino?”
 
 En la parko sur vojeto restis sole la melankoliulo, jam vane
 
-rememoranta la amatinon, estis jam preskaŭ mallume, la Flamoj en la lanternoj flagris preskaŭ kruele hele kaj kelkmo-
-
-mente la vento laŭte tintigis ilin.
+rememoranta la amatinon, estis jam preskaŭ mallume, la Flamoj en la lanternoj flagris preskaŭ kruele hele kaj kelkmomente la vento laŭte tintigis ilin.
 
 ”ĉu vi scias,” li diris subite, ”kion verdire mi hodiaŭ perdis? Prudenton!”
 
@@ -3607,13 +3424,9 @@ la suno ĝin kisas, la vento ĝin ĉirkaŭblovetas, la pluvo ĝin vipas, sed ĝi
 
 veterojn. Foje mi vidis okulon de abelo sub mikroskopo. Tuta
 
-reto da etaj okuloj tio estis — belegaj kaj regulaj. Tiajn fenestrojn havas ankaŭ la preĝejeto sur nia altaĵo. Ili estas kunme-
+reto da etaj okuloj tio estis — belegaj kaj regulaj. Tiajn fenestrojn havas ankaŭ la preĝejeto sur nia altaĵo. Ili estas kunmetitaj nur el etaj, zorge enplumbumitaj sesangulaj tabuletoj
 
-titaj nur el etaj, zorge enplumbumitaj sesangulaj tabuletoj
-
-vitraj, kaj per tiuj ĉi strangaj fenestroj ĝi do rigardas la tutan regionon. La frosto longan tempon desegnis sur ili siajn sorĉajn florojn,ventego skuis ilin, neĝo skurĝis ilin, sed la fene-
-
-stroj ĉion eltenis, ĝis fine ili ĝisatendis — printempon. Ili malklariĝis kaj kiel larmoj fluis sur ili la akviĝinta vaporo kaj gut-falis sur la mucidan, malvarman plankon. Tiam en la tombejo, sur la tomboj ĉirkaŭ la preĝejo jam ekĝermis la unua her-
+vitraj, kaj per tiuj ĉi strangaj fenestroj ĝi do rigardas la tutan regionon. La frosto longan tempon desegnis sur ili siajn sorĉajn florojn,ventego skuis ilin, neĝo skurĝis ilin, sed la fenestroj ĉion eltenis, ĝis fine ili ĝisatendis — printempon. Ili malklariĝis kaj kiel larmoj fluis sur ili la akviĝinta vaporo kaj gut-falis sur la mucidan, malvarman plankon. Tiam en la tombejo, sur la tomboj ĉirkaŭ la preĝejo jam ekĝermis la unua her-
 
 
 baro, densa kaj mola kiel delikata pelto, kaj tie kaj tie ĉi nekuraĝe elrigardis el ĝi la dolĉa okulo de blanka lekanto kun
@@ -3632,9 +3445,7 @@ kantfrazojn. ŝprucmakulaj sturnoj pro envio skuis siajn flugilojn, klopodante f
 
 la tuta birda ˛oro. Precipe la paseroj repepaĉis kiel senlacaj
 
-kaj severaj kritikistoj, dum la emberizoj kun la paruetoj kontentiĝis per mallonga bruska melodio — kvazaŭ moka rimar-
-
-ko nur — sed kompense ili ĝin ripetadis ĝis tedego. Eble du
+kaj severaj kritikistoj, dum la emberizoj kun la paruetoj kontentiĝis per mallonga bruska melodio — kvazaŭ moka rimarko nur — sed kompense ili ĝin ripetadis ĝis tedego. Eble du
 
 aŭ tri alaŭdoj ŝvebis tiumatene alte super la tombejo, arboj
 
@@ -3664,9 +3475,7 @@ planko ŝvitis, sed ĝiaj fenestroj jam sekiĝis kaj ekbrilis ĝoje en la suna b
 
 akcepti ĉiujn kaj tial premis sin la homoj — kapo ĉe kapo —
 
-en la pordoj, eĉ antaŭ ili kaj varmeta printempa zefiro blovetis super iliaj kapoj tra la preĝeja navo ĝis la altaro en la ab-
-
-sido.
+en la pordoj, eĉ antaŭ ili kaj varmeta printempa zefiro blovetis super iliaj kapoj tra la preĝeja navo ĝis la altaro en la absido.
 
 Tie staris la pastro en mesa robo kun la evangelio en la
 
@@ -3674,9 +3483,7 @@ mano kaj per simplaj vortoj klarigis la sencon de la festo
 
 ”anuncacio” ne nur sciigo pri veno de la printempo en la naturo, sed ankaŭ de la printempo idea, nome de Kristo, kies
 
-naskon ”anĝelo de Dio anoncis al la Virgulino Maria” la hodiaŭan tagon. Kiam li finis, aŭdiĝis la seriozaj sonoj de l’ or-
-
-geno kaj tuj ankaŭ la entuziasma kantado de la homamaso.
+naskon ”anĝelo de Dio anoncis al la Virgulino Maria” la hodiaŭan tagon. Kiam li finis, aŭdiĝis la seriozaj sonoj de l’ orgeno kaj tuj ankaŭ la entuziasma kantado de la homamaso.
 
 Kaj ankaŭ tiu kantado sonis hodiaŭ vigle, ĝoje, la brusto per
 
@@ -3684,41 +3491,31 @@ tiu kantado vastiĝis, la vangoj ruĝiĝis, animo kun animo fandiĝis, kaj tiel 
 
 ĉirkaŭ si estis venkanta kaj ebriiganta per pura ĝojo.
 
-La pastro ĵus turnis sin de la altaro por saluti sian paroąnaron per la vortoj de Kristo: ”Pacon al vi”, kiam, ĉi-mo-
-
-mente, okazis io terura. Akra sono, kvazaŭ oni svingus glavon, tranĉis la aeron, ĉiuj kvazaŭ je komando levis la okulojn
+La pastro ĵus turnis sin de la altaro por saluti sian paroąnaron per la vortoj de Kristo: ”Pacon al vi”, kiam, ĉi-momente, okazis io terura. Akra sono, kvazaŭ oni svingus glavon, tranĉis la aeron, ĉiuj kvazaŭ je komando levis la okulojn
 
 supren kaj ankaŭ tuj tiris la kapon inter la ŝultrojn. La pastro
 
 ĉe l’ altaro staris kiel ŝtoniĝinta; liaj manoj rigidiĝis en la pozo, kiel li estis levinta ilin por la saluto, kaj vortoj formortis sur liaj lipoj. Kiel zigzaga nigra fulmo ekflagris en tiu momento
 
 
-tutproksime super la homamaso du birdoj: malgranda, angore pepanta parueto kaj post ĝi granda alaŭdfalko. La paru-
-
-eto flugis kiel sago rekte al la altaro, sed la alaŭdfalko turnis sin dum sia flugo meze de la navo kaj, antaŭ ol la homoj rekonsciiĝis, ĝi flugis, malalte super iliaj kapoj, tra la pordo eksteren. Kvazaŭ nevidebla mano estus ekpreminta iliajn gorĝojn, ĉiuj subite ĉesis kanti, krio de surprizo kaj teruro sonis
+tutproksime super la homamaso du birdoj: malgranda, angore pepanta parueto kaj post ĝi granda alaŭdfalko. La parueto flugis kiel sago rekte al la altaro, sed la alaŭdfalko turnis sin dum sia flugo meze de la navo kaj, antaŭ ol la homoj rekonsciiĝis, ĝi flugis, malalte super iliaj kapoj, tra la pordo eksteren. Kvazaŭ nevidebla mano estus ekpreminta iliajn gorĝojn, ĉiuj subite ĉesis kanti, krio de surprizo kaj teruro sonis
 
 tra la preĝejo, sinjoro ˛orestro nesciante kio okazis, ekstaris
 
-malantaŭ la orgeno, streĉis la kolon, rigardis surprizite malsupren kaj el la tuta tonludo nur la orgena pedalo muĝis pro-
-
-funde, timige kaj persiste, ĉar li staris sur ĝi per la tuta pezo de sia korpo.
+malantaŭ la orgeno, streĉis la kolon, rigardis surprizite malsupren kaj el la tuta tonludo nur la orgena pedalo muĝis profunde, timige kaj persiste, ĉar li staris sur ĝi per la tuta pezo de sia korpo.
 
 
 Neniu el la tuta birda aro ĝis hodiaŭ supozis, ke el la sudo
 
 revenis ankaŭ ĝia terura malamiko — la maljuna alaŭdfalko.
 
-i revenis sekrete dum nokta malhelo, kaj kiam ĉiuj senzorge ripozis, lacaj pro la longa flugo, ĝi trovis en nemalproksi-
-
-ma nigra arbaro sur alta deklivo neston por si. Fremdan neston! Perforte ĝi forpelis el ĝi du nigrajn frugilegojn kaj ekloĝis en ĝi mem kiel hejme. i dormis en ĝi malsata, kaj post sun-leviĝo ĝi flugis el la arbaro la unuan fojon en la vastajn kam-
+i revenis sekrete dum nokta malhelo, kaj kiam ĉiuj senzorge ripozis, lacaj pro la longa flugo, ĝi trovis en nemalproksima nigra arbaro sur alta deklivo neston por si. Fremdan neston! Perforte ĝi forpelis el ĝi du nigrajn frugilegojn kaj ekloĝis en ĝi mem kiel hejme. i dormis en ĝi malsata, kaj post sun-leviĝo ĝi flugis el la arbaro la unuan fojon en la vastajn kam-
 
 pojn por ĉasi. Agrabla zefiro taŭzetis ĝian krispan, molan plumaron, varma aero ĉirkaŭis ĝin kiel milda bano, alte super ĝi
 
 la suno ore brilis. Plezure ĝi direktis sin al ĝi kaj en la altego, eĉ etan sonon ne eligante, ĝi ŝvebis silente, sed mortinside.
 
-Du longaj, mallarĝaj kaj akrapintaj flugiloj kiel du glavoj etendis sin de ĝia svelta korpo, kiel ventumilo dismetis sin duon-
-
-cirkle la firmaj plumoj de ĝia vosto,— tiel jam momenton ĝi
+Du longaj, mallarĝaj kaj akrapintaj flugiloj kiel du glavoj etendis sin de ĝia svelta korpo, kiel ventumilo dismetis sin duoncirkle la firmaj plumoj de ĝia vosto,— tiel jam momenton ĝi
 
 
 ŝvebis kaj banis sin ĝoje en la maldensa kaj pura aero, kiam
@@ -3753,15 +3550,11 @@ kaŭriĝis en la nestoj.
 
 Nur la malgranda parueto ne estis hejme, ĝi ne aŭdis la
 
-avertantan senditon kaj senzorge, trankvilfluge ĝi estis revenanta nun al sia hejmo. Surprizis ĝin la tomba silento, ĝi ek-
-
-aŭdis ankaŭ la avertan vokadon de la fratinoj: ”Kaŝu vin, kaŝu
+avertantan senditon kaj senzorge, trankvilfluge ĝi estis revenanta nun al sia hejmo. Surprizis ĝin la tomba silento, ĝi ekaŭdis ankaŭ la avertan vokadon de la fratinoj: ”Kaŝu vin, kaŝu
 
 vin — falko flugas,” ĝi direktis sin rapide al kava tilio, kie ĝi estis fondinta varman nesteton remburitan per musko kaj
 
-plumoj, kiam eksonis malantaŭ ĝi la bone al ĝi konata flugilsusurado kaj jam ĝi ekvidis la rabiston super si. ”Mi ne ĝisflu-
-
-gos — morto atendas min,” trafulmis ĝian kapon. — Jen tutproksime antaŭ ĝiaj okuloj nigris la malfermita enirejo pre-
+plumoj, kiam eksonis malantaŭ ĝi la bone al ĝi konata flugilsusurado kaj jam ĝi ekvidis la rabiston super si. ”Mi ne ĝisflugos — morto atendas min,” trafulmis ĝian kapon. — Jen tutproksime antaŭ ĝiaj okuloj nigris la malfermita enirejo pre-
 
 ĝeja, plena de nekovritaj kapoj homaj, sur la altaro ĝi rimarkis brulantajn vakskandelojn, sen pripenso ĝi direktis sin al
 
@@ -3820,9 +3613,7 @@ aŭskultus la majestan kanton mesan, kiun la paroąnaro kantis strofon post stro
 
 Sed subite silentiĝis la orgeno, estis la kantado, kaj nur la
 
-altara sonorilaro arĝentvoĉe anoncis, ke venas la sankta momento de ”Transsubstanciĝo de Kristo”. La pastro surgenu-
-
-iĝis, kaj poste li dum profunda, respektoplena silento levis la
+altara sonorilaro arĝentvoĉe anoncis, ke venas la sankta momento de ”Transsubstanciĝo de Kristo”. La pastro surgenuiĝis, kaj poste li dum profunda, respektoplena silento levis la
 
 sanktan hostion super la kapon por montri ĝin al la genufleksanta kristana komunumo. Kaj jen! En tiu majesta momento
 
@@ -3830,17 +3621,13 @@ aŭdigis sin la parueto. Jubile ĝi pepis sian mallongan kantfrazon unuafoje —
 
 danke kaj ĝoje ekkantis la duan fojon. Tio sonis tiel nekutime,
 
-tio surprizis kaj kortuŝis tiom profunde kaj vere, ke la akolito forgesis sonorigi kaj en la okuloj de la pastro kaj kredan-
-
-toj aperis roso de larmoj.
+tio surprizis kaj kortuŝis tiom profunde kaj vere, ke la akolito forgesis sonorigi kaj en la okuloj de la pastro kaj kredantoj aperis roso de larmoj.
 
 De tiu momento la malgranda parueto fariĝis nia birdeto
 
 en la preĝejo. Ni havis la plej bonan volon liberigi ĝin, ni lasis fenestrojn kaj pordon la tutan tagon malfermitajn por ĝi,
 
-la parueto — kvankam ĝi sidiĝis sur la fenestra krado kaj rigardis eksteren, tamen — kvazaŭ en ĝia malgranda kapo veki-
-
-ĝus rememoro je la terura alaŭdfalko, ĝi eksaltis kaj revenis
+la parueto — kvankam ĝi sidiĝis sur la fenestra krado kaj rigardis eksteren, tamen — kvazaŭ en ĝia malgranda kapo vekiĝus rememoro je la terura alaŭdfalko, ĝi eksaltis kaj revenis
 
 en la preĝejon. ĉi tie ĝi vizitis ĉiun angulon, kornicon kaj fendon, serĉis araneojn kaj muŝojn, la preĝejservisto ekamis ĝin,
 
@@ -3851,9 +3638,7 @@ metis ilin por ĝi sur la kradon antaŭ la altaro kaj rigardis la
 
 birdeton, kiel ĝi sidiĝas sur la randon de la malprofunda benakvujo marmora kaj trinkas. Dum ludis la orgeno kaj kantis
 
-infanaj voĉoj, la birdo silente aŭskultis, sed kiam dum Transsubstanciĝo silentiĝis la orgeno, aŭdiĝis ĝia kortuŝa, delika-
-
-ta solkanto, tiel ke ĉiuj jam senpacience atendis ĉi tiun momenton, kaj la parueto neniam trompis ilin.
+infanaj voĉoj, la birdo silente aŭskultis, sed kiam dum Transsubstanciĝo silentiĝis la orgeno, aŭdiĝis ĝia kortuŝa, delikata solkanto, tiel ke ĉiuj jam senpacience atendis ĉi tiun momenton, kaj la parueto neniam trompis ilin.
 
 —Tiel pasis la Palmdimanĉo kaj alvenis la Paska Vendredo.
 
@@ -3863,17 +3648,13 @@ tago oni forgesis eĉ la parueton. Tiu ĉi sidas sur la altara kornico kaj atend
 
 orgeno en la ˛orejo kaj la homoj en la preĝeja navo — sed
 
-vane. La sonorilo pendas kiel mortinta, la orgeno kvazaŭ mutiĝis, ankaŭ la homoj silentas, nur la malserenaj sonoj de lig-
-
-naj klakiloj ekbruas de tempo al tempo tra la preĝejo.
+vane. La sonorilo pendas kiel mortinta, la orgeno kvazaŭ mutiĝis, ankaŭ la homoj silentas, nur la malserenaj sonoj de lignaj klakiloj ekbruas de tempo al tempo tra la preĝejo.
 
 ”Kio do? Kio do? Kial vi do ne kantas?” malkviete demandas la parueto kaj flugas de sur la altaro rekte en ˛orejon, kaj
 
 eksidas sur la fermita orgeno. ia koreto bategas denove
 
-tiom, ke ĝia krispa plumaro sur la delikata brusto leviĝas. ŝajnas al ĝi, ke malbona rabisto ŝtele eniras la preĝejon, ke al-
-
-proksimiĝas mem la terura kaj fantoma morto kaj eĉ la preĝejo ne malhelpos ĝian eniron.
+tiom, ke ĝia krispa plumaro sur la delikata brusto leviĝas. ŝajnas al ĝi, ke malbona rabisto ŝtele eniras la preĝejon, ke alproksimiĝas mem la terura kaj fantoma morto kaj eĉ la preĝejo ne malhelpos ĝian eniron.
 
 ”Kio do? Kio do?” ĝi pepis denove. i vidas la pastron malkovri la sanktan krucifikson, kisi ĝiajn vundojn, ĝi aŭdas la
 
@@ -3881,18 +3662,13 @@ mallaŭtigitan de ploro kanton: ”Popolo mia, popolo mia, kion
 
 malbonan mi faris al vi?” Peza funebro plenigas la preĝejon,
 
-premas ĉies koron, kaj ankaŭ la koron de la parueto. Angoro kaj timo ekregis ĝin, ĝi sentis la premon, eksteren — ekste-
-
-
-ren en la mondon ĝi volas — eksteren, kie la suno brilas, arboj jam verdiĝas kaj kie kolorabundas bunta floraro sur ver-
+premas ĉies koron, kaj ankaŭ la koron de la parueto. Angoro kaj timo ekregis ĝin, ĝi sentis la premon, eksteren — eksteren en la mondon ĝi volas — eksteren, kie la suno brilas, arboj jam verdiĝas kaj kie kolorabundas bunta floraro sur ver-
 
 da herbejo.
 
 Sur nigra kovraĵo sternita antaŭ la ĉefa altaro, sur la tero
 
-kuŝas krucifikso, antaŭ ĝi sur la ŝtona planko genuas la pastro, nudpieda, kun kapo nekovrita, kun manoj interfingrigi-
-
-taj, kun okuloj larmantaj, ĉirkaŭ li genuas infanoj kaj maturuloj kaj kisas la vundojn de la mortinta Savinto.
+kuŝas krucifikso, antaŭ ĝi sur la ŝtona planko genuas la pastro, nudpieda, kun kapo nekovrita, kun manoj interfingrigitaj, kun okuloj larmantaj, ĉirkaŭ li genuas infanoj kaj maturuloj kaj kisas la vundojn de la mortinta Savinto.
 
 ”Kio okazis do?” traflugis la kapon de l’ birdeto. ”Mi fuĝos,” ĝi ekpensis kaj de la ˛orejo flugis rektlinie al la ronda
 
@@ -3925,22 +3701,15 @@ En tiu vespero la spaco estis ŝarĝita per fulmotondra
 
 maltrankvilo. Manja ne povis decidiĝi, ĉu ŝi kun Tonĉjo
 
-dum tia vetero ekiru ĉe noktiĝo gardi la kampojn al Hrachoviôté. Rezultiĝis, ke mi akompanos ŝin. Ne ĝene por mi! Hav-
+dum tia vetero ekiru ĉe noktiĝo gardi la kampojn al Hrachoviôté. Rezultiĝis, ke mi akompanos ŝin. Ne ĝene por mi! Havante kelke da ulnoj da tenda tolo sub mi, mi povas longe rezisti eĉ al forta pluvego.
 
-ante kelke da ulnoj da tenda tolo sub mi, mi povas longe rezisti eĉ al forta pluvego.
-
-Ekpensinte pri la venanta nokto mi tremas pro malpacienco. La musko estas kvazaŭ preparita kuŝejo kun natura bal-
-
-dakeno. Odoro de tento el ĝi leviĝas, spiras el mallumo kvazaŭ viva estaĵo. La cerbo, sentemiĝinta de silento, senĉese jam
+Ekpensinte pri la venanta nokto mi tremas pro malpacienco. La musko estas kvazaŭ preparita kuŝejo kun natura baldakeno. Odoro de tento el ĝi leviĝas, spiras el mallumo kvazaŭ viva estaĵo. La cerbo, sentemiĝinta de silento, senĉese jam
 
 nudas duopan paŝadon.
 
 Mi imagas … se renkontas Manjo fonton, ŝi certe per sia
 
-ore brunigita piedo haltigas la kurantan akvon. La fluo ondiĝas trans neatendita baro. Manjo malsekigas siajn manpla-
-
-
-tojn, malvarmigas la vangon. Kaj al mi febro vipas la sangon,
+ore brunigita piedo haltigas la kurantan akvon. La fluo ondiĝas trans neatendita baro. Manjo malsekigas siajn manplatojn, malvarmigas la vangon. Kaj al mi febro vipas la sangon,
 
 mi ekkriegus kun malklara konscio kiel vundita besto.
 
@@ -3974,9 +3743,7 @@ kiam li leviĝos, ke li ekkaptos la aferon de alia, pli sagaca flan-ko.”
 
 haŭton. Se ĝi al li bonfare malardigus almenaŭ la cerbon!”
 
-Sed Manjo estas iel delire malgaja; ŝi parolas kun somnambula fremdeco. Neatendite super ni mallumiĝis, kvazaŭ efek-
-
-tive nubaroj alflugus super niajn kapojn. Vere estas nur pli
+Sed Manjo estas iel delire malgaja; ŝi parolas kun somnambula fremdeco. Neatendite super ni mallumiĝis, kvazaŭ efektive nubaroj alflugus super niajn kapojn. Vere estas nur pli
 
 densiĝintaj suproj de la maljuna arbaro, kiuj super ni pendas
 
@@ -3986,9 +3753,7 @@ nemateria etendigita palporgano mi sentas proksimecon de
 
 pina aŭ picea trunko kaj evitas por ne ekpuŝi. Manjo tamen
 
-iras tra la iluziiga mallumo facile, kun certeco de somnambulo, kvazaŭ por ĝi ne ekzistus baroj; ŝiaj maldikaj brakoj cer-
-
-te disigas densaĵon antaŭ ni. Mi apogas min fine al ĝia brako; en varma kubutangulo ŝi tenas mian manon kiel en bol-
+iras tra la iluziiga mallumo facile, kun certeco de somnambulo, kvazaŭ por ĝi ne ekzistus baroj; ŝiaj maldikaj brakoj certe disigas densaĵon antaŭ ni. Mi apogas min fine al ĝia brako; en varma kubutangulo ŝi tenas mian manon kiel en bol-
 
 tingo.
 
@@ -4082,9 +3847,7 @@ tiu muta provoko. Momento, kaj ni kunpuŝas la kapojn kiel
 
 du luktantoj.
 
-”Oh, hohohoho!” Tonĉjo super ni eksplodas en batala hurao de amo. Nun li rektigis sur la malhela venta ĉevalo, ekhe-
-
-nis sovaĝe, kriegis …
+”Oh, hohohoho!” Tonĉjo super ni eksplodas en batala hurao de amo. Nun li rektigis sur la malhela venta ĉevalo, ekhenis sovaĝe, kriegis …
 
 ŝiaj genuoj nun subrompiĝis en terura angulo; sekundon
 
@@ -4106,42 +3869,30 @@ Grandioza fulmo ankoraŭ de malproksime bruligis nun la
 
 tutan firmamenton. i sufiĉas, ke mi rimarku, ke supre sur la
 
-roketo ne plu estas la pigmea pino kun la memkreskita pendigito. Estas nur freŝe fendita misforma stumpo, kiu ne elte-
-
-nis tiun ŝarĝon.
+roketo ne plu estas la pigmea pino kun la memkreskita pendigito. Estas nur freŝe fendita misforma stumpo, kiu ne eltenis tiun ŝarĝon.
 
 Kaj ne estis tie Tonĉjo. De malsupre, el profunde de la alia
 
 flanko en la unuan ekmurmuron de tondro aŭ en muĝadon
 
-de miaj delirantaj tempioj enŝiriĝas kaveca, ĝis nervojn frostiganta hurlado. La genuanta ombro de Manjo ululas kiel be-
-
-sto ĉe rando de la abismo.
+de miaj delirantaj tempioj enŝiriĝas kaveca, ĝis nervojn frostiganta hurlado. La genuanta ombro de Manjo ululas kiel besto ĉe rando de la abismo.
 
 ”Jen! Rapide … tra ĉi tie!”
 
-Manjo somnambule subiĝas malsupren tra abruptejo vivoriska eĉ dumtage. Per ĉiu forto de la volo mi superas la sen-
-
-fortecon, kiu pezigas la membrojn kiel en dormo. Mi puŝas
+Manjo somnambule subiĝas malsupren tra abruptejo vivoriska eĉ dumtage. Per ĉiu forto de la volo mi superas la senfortecon, kiu pezigas la membrojn kiel en dormo. Mi puŝas
 
 
 min post ŝi. Akra doloro en la genuo … mi malatentas ĝin kaj
 
 plue min batas je ŝtonrandoj kaj rompaĵoj.
 
-La hurlado malsupre malfortiĝas al ĝemoj, kiuj ŝajnas kreski ĝis senfino. Mi alglitas tien, kie Manjo jam estis ĉirkaŭka-
-
-resanta malhelan kaj sin skuantan materion.
+La hurlado malsupre malfortiĝas al ĝemoj, kiuj ŝajnas kreski ĝis senfino. Mi alglitas tien, kie Manjo jam estis ĉirkaŭkaresanta malhelan kaj sin skuantan materion.
 
 Mi rememoras pri lampeto en la poŝo; elĉerpita ĝi vibras
 
-nur per malakra, blindiganta okulo. En ĝia rondo inter ŝtoegoj kunturiĝas estaĵo per sango surverŝita kun miaforma bru-
+nur per malakra, blindiganta okulo. En ĝia rondo inter ŝtoegoj kunturiĝas estaĵo per sango surverŝita kun miaforma brusto frakasita kaj abrupte altiĝanta, haroj kungluitaj kaj absorbantaj la malsekecon.
 
-sto frakasita kaj abrupte altiĝanta, haroj kungluitaj kaj absorbantaj la malsekecon.
-
-Manjo jam de sur si forŝiris ĉion, per kio estis eble la haltigi. ŝi bandaĝas la kontuzitan frateton kun mireginda lerte-
-
-co. Mi rimarkas, kiel ruĝo nereteneble traigas ĉion kaj mi
+Manjo jam de sur si forŝiris ĉion, per kio estis eble la haltigi. ŝi bandaĝas la kontuzitan frateton kun mireginda lerteco. Mi rimarkas, kiel ruĝo nereteneble traigas ĉion kaj mi
 
 hontas, kiel mi estas ĉe ŝi senhelpa.
 
@@ -4161,9 +3912,7 @@ per salto de sovaĝa kato ŝi forkuras en mallumon.
 
 ĉio en mi muĝas kiel kluzo sen formo kaj tempo. Stertoraj
 
-ĝemoj, poste jam nur siblaj ekspiroj de la vundito, superbruataj de infero en la atmosfero. Tondraj radoj ruliĝas tra la fir-
-
-mamento, fulmoj alternas kun nokto pli malhela ol malĝojego; nuboj kiel nigraj kaproj kunpuŝiĝas per fruntoj kaj kor-
+ĝemoj, poste jam nur siblaj ekspiroj de la vundito, superbruataj de infero en la atmosfero. Tondraj radoj ruliĝas tra la firmamento, fulmoj alternas kun nokto pli malhela ol malĝojego; nuboj kiel nigraj kaproj kunpuŝiĝas per fruntoj kaj kor-
 
 noj, fulma kontraŭ si per apraj dentegoj, rikanigas fajrajn nazotruojn.
 
@@ -4205,9 +3954,7 @@ stertore spiregante, sputis alterne dekstren kaj maldekstren
 
 amason da segaĵo. La granda hakarbaro tamen similis, kaj ne
 
-malmulte, al kampo de morto. Forta odoro de velkantaj koniferbranĉoj kaj freŝe gutanta rezino ŝanĝis la simplan aeron ar-
-
-baran solena, tia, kian oni spiras dum tremanta atendado de
+malmulte, al kampo de morto. Forta odoro de velkantaj koniferbranĉoj kaj freŝe gutanta rezino ŝanĝis la simplan aeron arbaran solena, tia, kian oni spiras dum tremanta atendado de
 
 venantaj aferoj en ornamitaj salonegoj.
 
@@ -4268,9 +4015,7 @@ tero muĝis en mallongaj paŭzoj, la hakiloj gaje elkriadis sian
 
 lado. La suno rigardis de sia ega alto en la hakejon kaj per siaj pasiaj kisoj devigis la arbojn odori duoble forte. Poste ĝi malrapide klinis sin al la arbosuproj, tuŝis ilin kaj ŝanĝis sian koloron. Kaj subite elŝprucis el la tero mirakloj. La ombroj de la
 
-pintaj piceoj violkoloriĝis, en la arbaron metis sin blua nebulo, la branĉaro kontraŭ la sunbrilo malheliĝis kaj la vid-al-
-
-vide situanta verda junarbaro ruĝetiĝis. La majesteco de vespero etendis sin super la hakejo kaj prenis per sorĉa ordono
+pintaj piceoj violkoloriĝis, en la arbaron metis sin blua nebulo, la branĉaro kontraŭ la sunbrilo malheliĝis kaj la vid-alvide situanta verda junarbaro ruĝetiĝis. La majesteco de vespero etendis sin super la hakejo kaj prenis per sorĉa ordono
 
 de ripozo la ilojn el la manoj de la hakistoj.
 
@@ -4309,9 +4054,7 @@ arboj ne egalas; tiu, kiu estas faligota, kapablas plori. — Li
 
 diris, ke li faligos ĝin, eĉ se ĝi krius. — Post tio la forstestro kontente ridetis, frapis lin per larĝa manplato sur la malmolan junan dorson kaj ekbruligis pipon.
 
-La duan tagon matene li venigis lin al la arbo en la kastela parko kaj rapide foriris. Efektive, ĝi estis stranga arbo. Se-
-
-lon sur la trunko ĝi havis arĝente grizan, brilantan kaj sen ia
+La duan tagon matene li venigis lin al la arbo en la kastela parko kaj rapide foriris. Efektive, ĝi estis stranga arbo. Selon sur la trunko ĝi havis arĝente grizan, brilantan kaj sen ia
 
 ajn fendeto, la branĉoj disstaris unu de la alia tiel strange,
 
@@ -4348,13 +4091,9 @@ kaj falis en la altan herbon.
 
 Li elspiris kontente, kiam li finis sian laboron. En la brusto
 
-li sentis doloron kaj ŝajnis al li, ke tiu ĉi arbo ne estis faligenda, ĉar ĝi ne maturiĝis al morto. Li kliniĝis al ĝi por ĝin trarigardi. Kaj jen! ia bela blanka ligno estis maldensa — kva-
+li sentis doloron kaj ŝajnis al li, ke tiu ĉi arbo ne estis faligenda, ĉar ĝi ne maturiĝis al morto. Li kliniĝis al ĝi por ĝin trarigardi. Kaj jen! ia bela blanka ligno estis maldensa — kvazaŭ de pizujo.
 
-zaŭ de pizujo.
-
-En tiu momento venis al li la maljuna, griza grafino. Li riverencis antaŭ ŝi, manon kisis kaj rigardis en la vizaĝon. Ne-
-
-niam vidis ŝin iu tia. La alitempe pala vizaĝo estis sange ruĝa
+En tiu momento venis al li la maljuna, griza grafino. Li riverencis antaŭ ŝi, manon kisis kaj rigardis en la vizaĝon. Neniam vidis ŝin iu tia. La alitempe pala vizaĝo estis sange ruĝa
 
 kaj ŝiaj okuloj brilis verde, pro malamo, kiel la okuloj de kato
 
@@ -4394,9 +4133,7 @@ La lasta el la arbhakistoj volvis sin en krudan kovrilon, sub la
 
 kapon ŝovis kunrulitan jakon kaj turnis la vizaĝon al la ĉielo.
 
-— La okcidento estis paca, la steloj brilis kviete, tiel ke ne estis necese timi malbonan veteron. En tiaj certecaj noktoj preferas la arbhakistoj dormi ekstere meze en la bonodoro, anstataŭ en la malvasta budo kunmetita el traboj, kun truoj ŝtopi-
-
-taj per musko kaj argilo kaj vandoj kovritaj per arba ŝelo.
+— La okcidento estis paca, la steloj brilis kviete, tiel ke ne estis necese timi malbonan veteron. En tiaj certecaj noktoj preferas la arbhakistoj dormi ekstere meze en la bonodoro, anstataŭ en la malvasta budo kunmetita el traboj, kun truoj ŝtopitaj per musko kaj argilo kaj vandoj kovritaj per arba ŝelo.
 
 La kanto de l’ nokto komenciĝis. En la granda silento, pendanta en la mallumo, estis aŭdeblaj la paŝoj de nevideblaj
 
@@ -4410,9 +4147,7 @@ suno. — La atmosfero konfuzita dumtage de miloj da sonoj
 
 nun kvietiĝis kaj alportis el la valo frapsonojn de muelejoj …
 
-Kaj la ĉielo stelluma rigardis riproĉe al la tero, al la ĝardeno de eterne ĝermantaj kaj eterne mortantaj promenoj, klo-
-
-podoj kaj fortoj. i kompatis la bagatelemajn konstante interbatalantajn homojn, kiuj, malgraŭ tio, ke ili havas la forton
+Kaj la ĉielo stelluma rigardis riproĉe al la tero, al la ĝardeno de eterne ĝermantaj kaj eterne mortantaj promenoj, klopodoj kaj fortoj. i kompatis la bagatelemajn konstante interbatalantajn homojn, kiuj, malgraŭ tio, ke ili havas la forton
 
 penetri ĝiajn sekretojn terurajn pro silento, mortas pro bagatelaĵoj. Kaj en ĉagrena meditado ruliĝis hela flava larmo sur
 
@@ -4709,9 +4444,7 @@ mi ne povas, ŝajnas al mi, ke eĉ muŝo min faligus teren.
 
 Stach ekridis. En la spirito li kalkulis, kion ĉion oni povas
 
-fari. Li povas lin esplori eĉ dum horo kaj elpremos de li minimume cent kronojn. Li palpis lian pulson; ŝajnis, ke li ha-
-
-vas febron. Verŝajne malforta gripo. Se la paciento estus asekurito, li ŝovus al li en la manon kelkajn aspirinojn kaj forsen-
+fari. Li povas lin esplori eĉ dum horo kaj elpremos de li minimume cent kronojn. Li palpis lian pulson; ŝajnis, ke li havas febron. Verŝajne malforta gripo. Se la paciento estus asekurito, li ŝovus al li en la manon kelkajn aspirinojn kaj forsen-
 
 dus lin post kvin minutoj. Sed paganta paciento?
 
@@ -4770,13 +4503,9 @@ vi konsentas? Tio kostas nur okdek kronojn.
 
 —Neniom timu.
 
-Kaj li starigis lin antaŭ malarandan transporteblan röntgenaparaton kaj prilaboris lin, kiel ŝajnis al la viro, tiel kon-
+Kaj li starigis lin antaŭ malarandan transporteblan röntgenaparaton kaj prilaboris lin, kiel ŝajnis al la viro, tiel konscience, ke ŝvito eliris al li sur frunton pro timo.
 
-science, ke ŝvito eliris al li sur frunton pro timo.
-
-—Nu, via pulmo estas difektita, sed mi vin sanigos. Vi devas min viziti ĉiun duan tagon, mi vin inokulados. ĉu vi ve-
-
-nos?
+—Nu, via pulmo estas difektita, sed mi vin sanigos. Vi devas min viziti ĉiun duan tagon, mi vin inokulados. ĉu vi venos?
 
 —Mi venos, kial ne?
 
@@ -4935,9 +4664,7 @@ vere tre facile mim trafos apopleksio. Diru jam, kion vi volas.
 
 —Vi mem vidas, ke vi koleras. Sinjoro doktoro, ne koleru,
 
-humile mi petas. Nur tion mi volis demandi, en kiun apotekon mi iru por tiu medikamento. Sed ne bonvolu koleri, hum-
-
-ile mi vin petas ankoraŭ foje.
+humile mi petas. Nur tion mi volis demandi, en kiun apotekon mi iru por tiu medikamento. Sed ne bonvolu koleri, humile mi vin petas ankoraŭ foje.
 
 La petegado kaj stulta demando de Krkvoñ kaŭzis, ke
 
@@ -5127,9 +4854,7 @@ por konservi ilin aŭ foĝeti. Kaj inter ili estis la lasta fakturo por ĉemizoj
 
 Li ne iris plu aĉeti, sed li vagis tra la ĉambro kaj meditis. Li
 
-rigardis malantaŭen en tiom kaj tiom da jaroj da soleco; depost la morto de lia edzino mastrumis ĉe li Johanka kaj neni-
-
-am, eĉ por momento ne aperis ĉe li suspekto aŭ malkonfido;
+rigardis malantaŭen en tiom kaj tiom da jaroj da soleco; depost la morto de lia edzino mastrumis ĉe li Johanka kaj neniam, eĉ por momento ne aperis ĉe li suspekto aŭ malkonfido;
 
 sed nun traigis lin angoro, ke li estis priŝtelata dum ĉiu tiu
 
@@ -5149,9 +4874,7 @@ Li fermis la ŝrankon kaj devigis sin pensi pri aliaj aferoj:
 
 ekzemple pri la bankedo hodiaŭ vespere. Sed tiuj pasintaj
 
-jaroj revenadis necedeble. Ili ŝajnis nun pli dezertaj, pli amaraj, pli mizeraj, ol kiam li travivis ilin; ili estis subite kvazaŭ prirabitaj, kaj blovis el ili plej aĉa turmento. Jes, dum tiuj jaroj li estis kelktempe eĉ kontenta, lulita, kvazaŭ en duondor-
-
-mo; sed nun terurita li vidis tiun duondormon de homo soleca, de kiu fremdaj manoj ŝtelas eĉ la kusenon sub la kapo;
+jaroj revenadis necedeble. Ili ŝajnis nun pli dezertaj, pli amaraj, pli mizeraj, ol kiam li travivis ilin; ili estis subite kvazaŭ prirabitaj, kaj blovis el ili plej aĉa turmento. Jes, dum tiuj jaroj li estis kelktempe eĉ kontenta, lulita, kvazaŭ en duondormo; sed nun terurita li vidis tiun duondormon de homo soleca, de kiu fremdaj manoj ŝtelas eĉ la kusenon sub la kapo;
 
 li ekplendis pri si, displugita per doloro pli forta, ol li travivis depost la tago … depost la tago, kiam li revenis de la enterigo. Li ŝajnis al si subite maljuna kaj laca kiel tiu, al kiu estis la vivo tro severa.
 
@@ -5173,9 +4896,7 @@ kuirejon kaj alkriis Johankan per io simila al ”malbenita aĉa
 
 maljunulino” kaj denove li forkuris lasante ŝin terurite elorbitigi la larmajn rondajn okulojn de maljuna ŝafo.
 
-Dum la resto de la tago li ne parolis kun ŝi; ŝi ĝemis ofendite kaj batis per ĉio, kio venis en ŝiajn manojn, ne kompren-
-
-ante eĉ iomete, kio okazas. Posttagmeze li entreprenis revizion de ĉiuj tirkestoj kaj ŝrankoj; estis terure; li ekmemoris
+Dum la resto de la tago li ne parolis kun ŝi; ŝi ĝemis ofendite kaj batis per ĉio, kio venis en ŝiajn manojn, ne komprenante eĉ iomete, kio okazas. Posttagmeze li entreprenis revizion de ĉiuj tirkestoj kaj ŝrankoj; estis terure; li ekmemoris
 
 tiun kaj alian objekton, kiun li iam havis, iujn familiajn memoraĵojn, kiuj nun ŝajnis al li eksterordinare raraj. Estis tie ĉi plu nenio, nenio, nenio el tio ĉio. Kiel post brulo. Li estis rekte ekploronta pro kolero kaj forlasiteco.
 
@@ -5224,9 +4945,7 @@ Li eltiris ĉiujn tirkestojn kaj serĉis ian ŝlosilon: li provis ĉiu-jn siajn 
 
 konstati, ke la ŝranko entute ne estas fermita kaj ke oni malfermas ĝin per ŝuhoketo.
 
-Bele ordigita, gladita kuŝis la tolaĵo en la fakoj. Kaj tuj supre liaj novaj ses ĉemizoj, ankoraŭ ĉirkaŭligitaj per blua ru-
-
-bando el magazeno. En papera skatolo la broĉo de lia edzino kun malhela ametisto; 1a perlamotaj manum-butonoj de
+Bele ordigita, gladita kuŝis la tolaĵo en la fakoj. Kaj tuj supre liaj novaj ses ĉemizoj, ankoraŭ ĉirkaŭligitaj per blua rubando el magazeno. En papera skatolo la broĉo de lia edzino kun malhela ametisto; 1a perlamotaj manum-butonoj de
 
 la patro: portreto de la patrino sur eburo — dio, eĉ tio taŭgis
 
@@ -5235,9 +4954,7 @@ por ŝi? Li eltiris el la ŝranko ĉion; li trovis siajn ŝtrumpojn kaj kolumojn
 
 veŝton, tegaĵojn kusenajn, malnovan oficiran pistolon, ĉion
 
-eblan, eĉ nigre fumumitan kaj vere neuzeblan sukcenan cigaringon. i estis nur ruinoj de lia vestaĵa provizo; la pli gran-
-
-da parto verŝajne jam delonge transmigris al la krispa nevo.
+eblan, eĉ nigre fumumitan kaj vere neuzeblan sukcenan cigaringon. i estis nur ruinoj de lia vestaĵa provizo; la pli granda parto verŝajne jam delonge transmigris al la krispa nevo.
 
 La kolero pasis, restis sole plenda malgajo: Do tiel estas …
 
@@ -5267,10 +4984,7 @@ ke ĝi estas franĝita; kaj apenaŭ finvestita li malaperis kiel ŝtelisto kaj d
 
 ne atentata; li provis sin ekligi konfidence kun malnovaj konatoj, sed dio mem scias, kiel tiuj jaroj intermetiĝis inter lin
 
-kaj la homojn; vidu, ni apenaŭ interkompreniĝas! Sed neniun li riproĉis pro tio; li stariĝis flanke kaj ridetis, blindigita de lumo kaj akvo, ĝis en li naskiĝis, nekonate de kie, nova ekti-480
-
-
-mo: Kiel mi aspektas! ĉi tie el mia ĉemizo pendas ja fadenoj,
+kaj la homojn; vidu, ni apenaŭ interkompreniĝas! Sed neniun li riproĉis pro tio; li stariĝis flanke kaj ridetis, blindigita de lumo kaj akvo, ĝis en li naskiĝis, nekonate de kie, nova ektimo: Kiel mi aspektas! ĉi tie el mia ĉemizo pendas ja fadenoj,
 
 jen makuloj sur frako kaj kiaj ŝuoj, mia dio! Li estus prefere
 
@@ -5304,9 +5018,7 @@ vian sendankon; estu honesta kaj fidela; plion mi ne postulas de vi. Mi estas ma
 
 Li entuziasmiĝis per tio en tia grado, ke li eĉ ne imagis kaj
 
-jam estis hejme, jam li malfermis la pordon. ĉe Johanka ankoraŭ estis lume. Sole nur iomete li ĵetis okulon tra la kurte-
-
-no en la kuirejon kaj vidu! Kio estas tio? Johanka ruĝa, kun
+jam estis hejme, jam li malfermis la pordon. ĉe Johanka ankoraŭ estis lume. Sole nur iomete li ĵetis okulon tra la kurteno en la kuirejon kaj vidu! Kio estas tio? Johanka ruĝa, kun
 
 ŝvela vizaĝo de ploro trakuras la kuirejon kaj ĵetas siajn objektojn en kofron. Li ekmiris terure. Por kio kofro? Li eniris
 
@@ -5317,9 +5029,7 @@ Jen sur la tablo ĉiuj tiuj objektoj, kiujn ŝi forŝtelis. Li tuŝis ilin, sed 
 
 samhore maldungos; tial ŝi jam kunmetas la siaĵon. Bone, mi
 
-lasos ŝin … ĝis mateno, ke ŝi estu punita: nur matene mi parolos kun ŝi. Sed eble … eble ŝi ankoraŭ nun venos peti pardo-
-
-non! ŝi ploros al mi ĉi tie; ŝi falos sur la genuojn kaj tion kaj tion. Bone, Johanka, mi ne volas esti kruela; vi povas resti.
+lasos ŝin … ĝis mateno, ke ŝi estu punita: nur matene mi parolos kun ŝi. Sed eble … eble ŝi ankoraŭ nun venos peti pardonon! ŝi ploros al mi ĉi tie; ŝi falos sur la genuojn kaj tion kaj tion. Bone, Johanka, mi ne volas esti kruela; vi povas resti.
 
 Li sidiĝis, vestita en frako, por atendi. Estis jam silento,
 
@@ -5374,9 +5084,7 @@ pasia doloro. ”ĉu mi estas ia ŝtelistino? Mi, el tia familio! Tion
 
 … tion mi ne atendis kaj … ne meritis!”
 
-”Sed — Johanka”, li diris malvarmiĝinte, ”havu tamen prudenton: kiel venis tiuj ĉi objektoj en vian ŝrankon? ĉu ili es-
-
-tas viaj aŭ miaj? Diru, persono, ĉu la viaj?”
+”Sed — Johanka”, li diris malvarmiĝinte, ”havu tamen prudenton: kiel venis tiuj ĉi objektoj en vian ŝrankon? ĉu ili estas viaj aŭ miaj? Diru, persono, ĉu la viaj?”
 
 ”Mi nenion volas aŭskulti”, singultas Johanka. ”Mia Kristo, tia honto!… Kvazaŭ mi… estus ciganino!… Trarigardi mian
 
@@ -5427,9 +5135,7 @@ tia … ĉu tiu virino estas freneza?
 
 Sed iom post iom li ŝin ĉiam pli kaj pli bedaŭris. Vi vidas
 
-do, li diris al si, ĉiu havas sian malfortan flankon, sed per nenio vi lin ofendos pli forte, ol se vi ĝin ekkonos. Ho, kiel sen-
-
-mezuran moralan sentemon kaŝas la homo en siaj kulpoj! Ho,
+do, li diris al si, ĉiu havas sian malfortan flankon, sed per nenio vi lin ofendos pli forte, ol se vi ĝin ekkonos. Ho, kiel senmezuran moralan sentemon kaŝas la homo en siaj kulpoj! Ho,
 
 kiel rompeble kaj dolore delikata li estas en siaj malbonaĵoj!
 
@@ -5467,9 +5173,7 @@ Ivan Buñka, komitatano de la Sindikato de ĉeąj verkistoj,
 
 etendis sin en apogseĝo kaj rigardis la fumstrieton, suprenleviĝantan el egipta cigaredo. La fumo krispiĝis kaj ringe
 
-flugis, sed tra ĝia griza vualo Buñka vidis la tutan longan vojon, kiun la ĉeą verkistaro jam faris, dank’ al la senlaca age-
-
-mo de ĝia Sindikato ĝenerale, de ĝia komitato precipe kaj de
+flugis, sed tra ĝia griza vualo Buñka vidis la tutan longan vojon, kiun la ĉeą verkistaro jam faris, dank’ al la senlaca agemo de ĝia Sindikato ĝenerale, de ĝia komitato precipe kaj de
 
 Ivan Buñka antaŭ ĉiuj.
 
@@ -5487,9 +5191,7 @@ ekridi: kvazaŭ li vidus ilin …
 
 min respektplene al vi. Mi estas grandeldonisto Filip Bohumír
 
-Kocábek. Mia firmo estas al vi certe konata. La plej eminentaj kaj famaj majstroj de la plumo honoris min per sia kon-
-
-fido kaj presigas ĉe mi siajn verkojn. Tamen mi konsiderus
+Kocábek. Mia firmo estas al vi certe konata. La plej eminentaj kaj famaj majstroj de la plumo honoris min per sia konfido kaj presigas ĉe mi siajn verkojn. Tamen mi konsiderus
 
 
 speciala honoro, se mi povus … se mi rajtus :…ehm … pardomu mian kompreneblan embarason … ”
@@ -5526,17 +5228,13 @@ konsentos mem: nepra manko de skribpapero …”
 
 ĉiujn elspezojn, paperon, preson, grafikartiston, reklamon kaj
 
-mi ne volas eĉ heleron por tio! La tutan enspezon povas reteni, la fama majstro, sole se li konsentos, ke aperu sur la li-
-
-bro mia nomo kiel eldonanto.”
+mi ne volas eĉ heleron por tio! La tutan enspezon povas reteni, la fama majstro, sole se li konsentos, ke aperu sur la libro mia nomo kiel eldonanto.”
 
 ”Hm … via propono ja ne malhavas ion interesan, sed interalie mi rememorigas, ke ni havas ĉi tie amasegon de samaj
 
 petoj …”
 
-”Tamen se estus eble, ke mi parolu persone kun la majstro… mi havas ĉi tie rekomendan leteron de la opereta kan-
-
-tistino fraŭlino Mrnina …”
+”Tamen se estus eble, ke mi parolu persone kun la majstro… mi havas ĉi tie rekomendan leteron de la opereta kantistino fraŭlino Mrnina …”
 
 ”La majstron oni ne povas nun ĝeni. Li ripozas post la tagmanĝo. Se vi havas ian specialan rekomendon, aldonu ĝin al
 
@@ -5560,9 +5258,7 @@ cirkonstancoj! Jen ekzemple la hodiaŭa anonco en gazeto:
 
 infanoj, troviĝanta en plej granda mizero, petas la estimatajn
 
-sinjorojn verkistojn pri ia ajn okupo. Kopiado de manuskriptoj, farado de korektoj, skribado laŭ diktado, bonvenaj. Afa-
-
-blajn proponojn sub ĉifro: ”Diligenta kaj modesta” en la administracion de tiu ĉi gazeto.”
+sinjorojn verkistojn pri ia ajn okupo. Kopiado de manuskriptoj, farado de korektoj, skribado laŭ diktado, bonvenaj. Afablajn proponojn sub ĉifro: ”Diligenta kaj modesta” en la administracion de tiu ĉi gazeto.”
 
 Tamen venis ilia vico! Kaj nur per la giganta laboro de la
 
@@ -5627,9 +5323,7 @@ kiel komitatano de l’ Sindikato …”
 
 li jam iraĉu … ”
 
-La sekretario kliniĝis kaj forglitis. El la antaŭĉambro aŭdiĝis trorapida dankado kaj laŭta laŭdado de l’ mizerulo gran-
-
-deldonisto.
+La sekretario kliniĝis kaj forglitis. El la antaŭĉambro aŭdiĝis trorapida dankado kaj laŭta laŭdado de l’ mizerulo grandeldonisto.
 
 Ivan Buñka etendis sin en la apogseĝo. Lin superregis la
 
@@ -5703,9 +5397,7 @@ en kinoteatro estas nenio pli facila ol skribi leteron. ĉion ni
 
 havas preta. Elegantan skribotablon kun belgusta skribilaro.
 
-Se ni estas bela knabino, ni kondutas tiamaniere: Rapidmove ni eksaltetas kaj turnas nin sur la kalkanumo. Sen troa en-
-
-pensiĝo ni faros per la plumo sole iajn zigzagojn, ni elmetos
+Se ni estas bela knabino, ni kondutas tiamaniere: Rapidmove ni eksaltetas kaj turnas nin sur la kalkanumo. Sen troa enpensiĝo ni faros per la plumo sole iajn zigzagojn, ni elmetos
 
 la langon, ĉirkaŭlekos la koverton kaj premos la kontakton de
 
@@ -5749,16 +5441,12 @@ ankoraŭ progreso: ĝi estas nur ornamo, ĉarma orumaĵo. Sub
 
 la antikvaj romanoj kaj egiptoj. En la lernejoj ni nur instruas
 
-la gejunulojn, sed ni ne edukas ilin al la homaraneco: ni inokulas krudan egoismon en iliajn korojn, kiamaniere ili rezig-
-
-nu je sia lingvo kaj deveno por ke ili havigu al si oficon, riĉaĵon. E1 la instruoj de Kristo eĉ unu ne enradikiĝis en nia
+la gejunulojn, sed ni ne edukas ilin al la homaraneco: ni inokulas krudan egoismon en iliajn korojn, kiamaniere ili rezignu je sia lingvo kaj deveno por ke ili havigu al si oficon, riĉaĵon. E1 la instruoj de Kristo eĉ unu ne enradikiĝis en nia
 
 socio. Elokventaj dimanĉaj oratoroj ilin predikas, batas al si
 
 
-la bruston, ke ili estas veraj konfesantoj, sed en la koro mankas konv. Kiu sekvas Kriston? ĉu tiuj, kiuj lin afekte kon-
-
-fesas sur la placoj? ĉu la potencaj ŝtatistoj, kiuj en la arto de regado sekvas Cezaron, Anguston kaj ne la Krucumitan? Kiu
+la bruston, ke ili estas veraj konfesantoj, sed en la koro mankas konv. Kiu sekvas Kriston? ĉu tiuj, kiuj lin afekte konfesas sur la placoj? ĉu la potencaj ŝtatistoj, kiuj en la arto de regado sekvas Cezaron, Anguston kaj ne la Krucumitan? Kiu
 
 plenumas hodiaŭ Lian ordonon: ”Disdonu ĉion, kion vi havas kaj sekvu min?” Mi vidas, neniu disdonas, ĉiu akaparas,
 
@@ -5774,9 +5462,7 @@ volas aŭdi pri la Amo de Kristo: oni diras ke estas pli valore
 
 havi nur iom da povo kaj potenco, ol grandan kvanton da
 
-vero kaj justo. La potenco servas al egoismo, donas avantaĝojn, ni diru — monon. Mono estas potenco, pro tio ni sopi-
-
-ras je ĝi kaj foĝetas la veron de Kristo kaj la justecon. Oni vidas, ke ĉiu volas sian profiton: la subpremanto kaj la subpre-
+vero kaj justo. La potenco servas al egoismo, donas avantaĝojn, ni diru — monon. Mono estas potenco, pro tio ni sopiras je ĝi kaj foĝetas la veron de Kristo kaj la justecon. Oni vidas, ke ĉiu volas sian profiton: la subpremanto kaj la subpre-
 
 mato; ĉiu servas al sia Mi, ne al Amo kaj Justeco. ”Kredu al
 
@@ -5794,9 +5480,7 @@ pereas pro ĝi. Antaŭ ĝi falas eĉ la amo de Kristo, kiun li instruis al ni.
 
 al li sinjoro Simon. ”Ni vidas en ĝi nur krudan substancon.
 
-Sur ĝin alkroĉiĝas volupto, ĝuemo, subpremado de malfortuloj. Ni ne volas ridi en ĝi moralan flankon, kiu donas libere-
-
-con de laboro. La liberecon de laboro havas hodiaŭ nur tiu,
+Sur ĝin alkroĉiĝas volupto, ĝuemo, subpremado de malfortuloj. Ni ne volas ridi en ĝi moralan flankon, kiu donas liberecon de laboro. La liberecon de laboro havas hodiaŭ nur tiu,
 
 kiu havas monon. Li havas liberan vojon al riĉeco. Kiu monon
 
@@ -5829,9 +5513,7 @@ kiun kreis al si unuopuloj, kiuj scipovis havigi al si la liberecon de laboro. T
 
 fidela laboro. Li rigardis sinjoron Simon iom konfuzita. Pri ĉi
 
-tiu vojo al la granda Libereco li ĝis nun ne aŭdis. ”i postulas, ke oni liberiĝu de imago, ke mono estas riĉeco: nura kru-
-
-da, aĉa materio. Kiam ni kapablos vidi klare la aĵon, kiu al ni
+tiu vojo al la granda Libereco li ĝis nun ne aŭdis. ”i postulas, ke oni liberiĝu de imago, ke mono estas riĉeco: nura kruda, aĉa materio. Kiam ni kapablos vidi klare la aĵon, kiu al ni
 
 plaĉas nur pro tio, ĉar ni metis en ĝin ĉion, kio estas en ni
 
@@ -5841,9 +5523,7 @@ nia barbara Mi.”
 
 La ĉiliano respondis post momento. ”Do, atingi la nivelon,
 
-kie la mono estus nur fundamento de libera laboro kaj egaleco, estas granda peno. Kiam vi sukcesos tion fari? Kiamanie-
-
-re? Vi devus aliformi nian erarvagintan, egoisman racion,
+kie la mono estus nur fundamento de libera laboro kaj egaleco, estas granda peno. Kiam vi sukcesos tion fari? Kiamaniere? Vi devus aliformi nian erarvagintan, egoisman racion,
 
 niajn sentojn kaj ĉiujn niajn opiniojn. Tio estos por vi malfacila laboro, ĉar al ni fakte plaĉas tio, kio en la mono estas
 
@@ -5888,9 +5568,7 @@ ejeton, kie estas kaŝita la sopiro je io pli bona. Tie estas eĉ
 
 konscienco, kvankam iomete timigita. Oni bezonas nur iom
 
-pligrandigi la ejeton, doni al la bono, kiu estas en ĝi kunpremita, iom pli da spaco kaj tuj ni malpli multe adoros la bar-
-
-baran Mi. Kiu scias, ĉu ni ĝin ne deĵetos foje de la piedestalo, kiel siatempe oni deĵetis la Oran Bovidon.”
+pligrandigi la ejeton, doni al la bono, kiu estas en ĝi kunpremita, iom pli da spaco kaj tuj ni malpli multe adoros la barbaran Mi. Kiu scias, ĉu ni ĝin ne deĵetos foje de la piedestalo, kiel siatempe oni deĵetis la Oran Bovidon.”
 
 ”Do vi volas diri: Ni rekonsciiĝu, pliboniĝu: ni ĉiuj bone
 
@@ -5978,9 +5656,7 @@ Nikola lin rigardis konfuzite, kion li pensas? Kian liberigon
 
 li profetas? ĉiutage peceton. Kia Libereco ĝi estos?
 
-Ankaŭ Kreŝimir klinis la kapon, lia mieno montris meditadon. Sinjoro Simon kantas do sian kanton: aliformi la ho-
-
-mojn, krei novajn korojn. Kiam li ilin aliformos? Tiu vojo ne
+Ankaŭ Kreŝimir klinis la kapon, lia mieno montris meditadon. Sinjoro Simon kantas do sian kanton: aliformi la homojn, krei novajn korojn. Kiam li ilin aliformos? Tiu vojo ne
 
 ekzistas. — ĉu ankaŭ li plendu kune kun Nikola: ”Mi ne ĝisvivos, mi ne vidos la tagon de l’ gloro?” La Libereco naskiĝas;
 
@@ -6019,32 +5695,24 @@ liberigos la naciojn kaj ankaŭ personojn. i havas potencan
 
 armilon, kiu nek rustiĝas, nek malakriĝas, fratoj. Libereco de
 
-laboro estas forĝata el la senco de mono. — El ĝi fontas bonstato kaj feliĉo ne por unu aŭ du, sed por ĉiuj. En la bonsta-
-
-to floras kontenteco kaj malavideco, kiu estas jam la unua
+laboro estas forĝata el la senco de mono. — El ĝi fontas bonstato kaj feliĉo ne por unu aŭ du, sed por ĉiuj. En la bonstato floras kontenteco kaj malavideco, kiu estas jam la unua
 
 ŝtupo al la Amo. — Oni donu liberecon de laboro al ĉiu, kaj
 
-de si mem disfalos la granda altaro, sur kiu sidas la nesatigebla Mi. Tiam ni komprenos, kion signifas ”Amu la proksimu-
-
-lon” kaj ”Disdonu ĉion, kion vi havas kaj sekvu min.” Tio estos nia glora tago de l’ Libereco. Venkos por ĉiam La poten-
+de si mem disfalos la granda altaro, sur kiu sidas la nesatigebla Mi. Tiam ni komprenos, kion signifas ”Amu la proksimulon” kaj ”Disdonu ĉion, kion vi havas kaj sekvu min.” Tio estos nia glora tago de l’ Libereco. Venkos por ĉiam La poten-
 
 ca leĝo de la Amo.”
 
 Ili skuis dubeme la kapojn. Libereco ne iradas sur flankaj
 
-vojoj, sed tra ĉefa pordo. — i baptiĝas en sango, en ĝi rejuniĝas kaj ekfloras. Ili afliktiĝis, ke la bapto estos nek hodi-
-
-aŭ nek morgaŭ. — Oni devas travivi la unue la grandan tagon
+vojoj, sed tra ĉefa pordo. — i baptiĝas en sango, en ĝi rejuniĝas kaj ekfloras. Ili afliktiĝis, ke la bapto estos nek hodiaŭ nek morgaŭ. — Oni devas travivi la unue la grandan tagon
 
 de l’ finkalkulado …
 
 
 Kaj tamen, kvankam ili dubis, el li blovis sur ilian dubon
 
-freŝa spiro de espero kaj konsolo. Kaj se tamen la homoj ŝanĝiĝos eĉ sen la finkalkulado? ĉu ne povas klerigi ilin la spiri-
-
-to, montri al ili kie brilas la Libereco por ĉiuj? Kial la batalo kaj sango, se malaperos avideco kaj nesatigebleco, kiuj fermas
+freŝa spiro de espero kaj konsolo. Kaj se tamen la homoj ŝanĝiĝos eĉ sen la finkalkulado? ĉu ne povas klerigi ilin la spirito, montri al ili kie brilas la Libereco por ĉiuj? Kial la batalo kaj sango, se malaperos avideco kaj nesatigebleco, kiuj fermas
 
 la vojon al la libereco de laboro kaj al bonfarto de ĉiuj? Kial
 
@@ -6074,9 +5742,7 @@ sed ne hodiaŭ, nek morgaŭ. — Ni ne vivos ĝis tiu tago. Sed
 
 egale! La popolo ne vivas en unu generacio. i vivis jarmilojn, vivos pluajn jarmilojn kaj atingos ĝin. Proksimiĝas la tago,
 
-malrapide sed certe. Disfalos, disfalos la altaroj de l’ koruptita Mi. ”Tiun tagon mi ne vidos per miaj okuloj”, li diris kon-
-
-vinke ”sed vidas ĝin mia kredo. Venos la tagiĝo kaj elaĉetos la
+malrapide sed certe. Disfalos, disfalos la altaroj de l’ koruptita Mi. ”Tiun tagon mi ne vidos per miaj okuloj”, li diris konvinke ”sed vidas ĝin mia kredo. Venos la tagiĝo kaj elaĉetos la
 
 homojn el la abomena servo de Mi.”
 
@@ -6146,9 +5812,7 @@ RENKONTO
 
 Se mi estus pentristo, mi pentrus al mi jenan bildon: Post
 
-varmega, seka somera tago, la suno ĝuste nun malaperadas malantaŭ la malproksima horizonto. La lastaj radioj an-
-
-koraŭ blindigas la okulojn, rapide leviĝas sur la arbojn, en la
+varmega, seka somera tago, la suno ĝuste nun malaperadas malantaŭ la malproksima horizonto. La lastaj radioj ankoraŭ blindigas la okulojn, rapide leviĝas sur la arbojn, en la
 
 aeron kaj en la maldensajn blankajn nubojn. Kaj se dumtage
 
@@ -6160,9 +5824,7 @@ Iom malebena regiono, ĉie nur kampoj, nur de loko al loko
 
 ereto da malhela verdaĵo, ankoraŭ nedistingebla, ĉu arbaro
 
-aŭ fruktoĝardenoj kaj en ili kaŝitaj vilaĝoj. Flavaj falĉitaj kampoj, stoplejoj, ie eĉ areo da nematura greno, aŭ da alia kreskaĵo kaj herbo. Sur molaj kampovojoj jen leviĝas, jen alte-
-
-riĝas polvo post veturilo ŝarĝita per greno (sur ĝi flirtas buntaj kostumoj de ukrainaj virinoj). Dum la lumo rapide malaperas, malheliĝas la blankaj nuboj en okcidento, borderitaj per
+aŭ fruktoĝardenoj kaj en ili kaŝitaj vilaĝoj. Flavaj falĉitaj kampoj, stoplejoj, ie eĉ areo da nematura greno, aŭ da alia kreskaĵo kaj herbo. Sur molaj kampovojoj jen leviĝas, jen alteriĝas polvo post veturilo ŝarĝita per greno (sur ĝi flirtas buntaj kostumoj de ukrainaj virinoj). Dum la lumo rapide malaperas, malheliĝas la blankaj nuboj en okcidento, borderitaj per
 
 oraj puntoj: eĉ ili estas enviaj, kaŝas kaj kovras abundon da
 
@@ -6184,13 +5846,9 @@ ora kupolo de l’ preĝejo.
 
 La nuboj en okcidento kovriĝas per ruĝa brilo. Ni proksimiĝas al la vilaĝo. Tie jam krepuskiĝas. Venas al ni renkonte
 
-rajdantoj, knaboj, knabinoj sur rondformaj malgrandaj ĉevaletoj akompanataj de ĉevalidoj. La okuloj, anstataŭ sur la ĉe-
+rajdantoj, knaboj, knabinoj sur rondformaj malgrandaj ĉevaletoj akompanataj de ĉevalidoj. La okuloj, anstataŭ sur la ĉevalkovrilon de rajdanto, glitas sur sunbrunigitan piedon de
 
-valkovrilon de rajdanto, glitas sur sunbrunigitan piedon de
-
-maturiĝanta knabino, kiu, vidante soldatojn, devigas la obeeman ĉevalon iri plie ĉe la rando de la vojo, ol iras aliaj infa-
-
-noj.
+maturiĝanta knabino, kiu, vidante soldatojn, devigas la obeeman ĉevalon iri plie ĉe la rando de la vojo, ol iras aliaj infanoj.
 
 Ili pasigos la nokton paŝtante ĉevalojn kaj ne rakontos al
 
@@ -6208,9 +5866,7 @@ kantado ekmoviĝas infanaj manetoj, piedoj; kriado, procesioj
 
 de junularo; edzinoj, patrinoj viŝas okulojn per antaŭtukoj kaj
 
-bedaŭras nin per malgajaj rigardoj. Ne unu patrino kaj edzino kaŝe kaj malkaŝe eklarmis, kiam ni revenadis de la disfal-
-
-inta fronto tra rusaj vilaĝoj.
+bedaŭras nin per malgajaj rigardoj. Ne unu patrino kaj edzino kaŝe kaj malkaŝe eklarmis, kiam ni revenadis de la disfalinta fronto tra rusaj vilaĝoj.
 
 ”ĉu ankaŭ vi jam…? Do ni malvenkis … ”
 
@@ -6231,9 +5887,7 @@ Sur mallarĝa vojo kondukanta en flankan straton haltas
 
 kontraŭ ni veturilo, por ke ni povu preterpasi.
 
-Kiu veturas malfrue vespere en kamparon? Sur la veturilo, sur la antaŭa akso sidas virino, nudpieda en brodita kite-
-
-lo, juna, belega. ŝi rigardas neniun, senmove ŝi sidas, sed mi
+Kiu veturas malfrue vespere en kamparon? Sur la veturilo, sur la antaŭa akso sidas virino, nudpieda en brodita kitelo, juna, belega. ŝi rigardas neniun, senmove ŝi sidas, sed mi
 
 observas ŝin: la grandaj bluaj okuloj en la plena ronda vizaĝo
 
@@ -6326,17 +5980,13 @@ per malpure griza uniformo. Grizaj estis la kotkovritaj soldatoj en la malsekaj 
 
 grenadoj, grizaj estis ankaŭ la brulintaj restajoj de ruinigitaj
 
-arbaroj. Kaj ankaŭ la ĉielo estis eterne griza, griza nebulo kuŝis sur la kamparo, grizaj, nekonsoleblaj estis ankaŭ la pen-
-
-soj de la lacaj martiroj … Kion vi volas? La koroj mem griziĝis,
+arbaroj. Kaj ankaŭ la ĉielo estis eterne griza, griza nebulo kuŝis sur la kamparo, grizaj, nekonsoleblaj estis ankaŭ la pensoj de la lacaj martiroj … Kion vi volas? La koroj mem griziĝis,
 
 falis sur ilin malpura ŝimo, kiu venenis en ili ĉion homan kaj
 
 bonan.
 
-Tiun tutan plataĵon ni dividis je tri ĉefaj partoj, nome: ”Cimone-Ost”, ”Cimone-West” kaj ”Cimone-Sĝd”. Plej deformi-
-
-ta, plej eksponita kaj plej danĝera estis nature ”Cimone-Sĝd”,
+Tiun tutan plataĵon ni dividis je tri ĉefaj partoj, nome: ”Cimone-Ost”, ”Cimone-West” kaj ”Cimone-Sĝd”. Plej deformita, plej eksponita kaj plej danĝera estis nature ”Cimone-Sĝd”,
 
 kun propra pinto Monte Cimone (1230 m), kiu nur proksimume 100 metrojn elstaris el la tuta masivo. ĉiu el tiuj partoj
 
@@ -6346,9 +5996,7 @@ En aŭgusto ni perdis la montopinton pro la malzorgemo
 
 de la gardantoj kaj per tio estis minacata ankaŭ nia pozicio
 
-sur la aliaj partoj de Monte Cimone. Nia unua linio devis retiriĝi proksimume 60 metrojn de la montopinto kaj tie aten-
-
-di la taŭgan momenton por reakiro de la perditaj pozicioj.
+sur la aliaj partoj de Monte Cimone. Nia unua linio devis retiriĝi proksimume 60 metrojn de la montopinto kaj tie atendi la taŭgan momenton por reakiro de la perditaj pozicioj.
 
 Imagu, kion signifas kuŝi preskaŭ ĉe la nazo de malamiko
 
@@ -6385,9 +6033,7 @@ ni devis eĉ tri-kvar-foje iri sub la montopinton. Kalkulu, kiom
 
 el ni povis resti kun sendifektaj membroj. — Ne, ne estis jam
 
-ĉi tie loko, kiu ne estus trapenetrita de homa sango kaj granda sufero. Kiom da senlima malfeliĉo vidis tiuj flaviĝintaj, fra-
-
-kasitaj rokoj, kiom da teruraj turmentoj, kiom da mortado.
+ĉi tie loko, kiu ne estus trapenetrita de homa sango kaj granda sufero. Kiom da senlima malfeliĉo vidis tiuj flaviĝintaj, frakasitaj rokoj, kiom da teruraj turmentoj, kiom da mortado.
 
 Tion neniu komprenos, kiu mem tion ne travivis. Ne, neeblaĵo tion kompreni… Kiamanie?
 
@@ -6485,9 +6131,7 @@ pleniĝis de ĝemado, veado, nehoma rido, ploro, blasfemaj
 
 frenezaj vortoj… La tuta monto ŝajnis esti viva, de ĉiu angulo
 
-eliradis sonoj, el sub ĉiu bloko, eĉ el la tero … Kio per la eksplodo ne estis mortigita, dispremita aŭ superŝutita, tio morta-
-
-dis inter la ruboj kaj ŝtonoj de la frakasita montopinto.
+eliradis sonoj, el sub ĉiu bloko, eĉ el la tero … Kio per la eksplodo ne estis mortigita, dispremita aŭ superŝutita, tio mortadis inter la ruboj kaj ŝtonoj de la frakasita montopinto.
 
 La morto havis regalon…
 
@@ -6506,9 +6150,7 @@ de Capomaggiore. Ho, almenaŭ nun helpu …
 
 —Kelkaj konvulsie ridas kaj ilia rido estas tiel terura, ke la
 
-homoj mankovras al si la orelojn, ĉi tiuj malsentemaj pro milito, krudaj homoj. Rido de frenezuloj, kiuj travivis ĉiujn teru-
-
-rojn de la Infero de Dante. Plejgrandparte ili vokas la nomojn
+homoj mankovras al si la orelojn, ĉi tiuj malsentemaj pro milito, krudaj homoj. Rido de frenezuloj, kiuj travivis ĉiujn terurojn de la Infero de Dante. Plejgrandparte ili vokas la nomojn
 
 de siaj plej karaj, la nomojn de patrinoj, patroj, edzinoj, fianĉinoj, infanoj.
 
@@ -6571,9 +6213,7 @@ estas grandaj kiel domo. Kia ega forto devis esti, kiu ĵetis ilin
 
 ĝis la nuboj. Itataj gazetoj skribis poste, ke kvazaŭ la tero estus malfermiĝinta, en egan alton eksaltis ruĝegaj f1amoj kaj
 
-ĝis la ĉielo leviĝis nigra nubo, en kies interno furiozis efektiva fulmotondro. La ektremo de l’ eksplodo estis sentebla mul-
-
-tegajn kilometrojn malproksimen, laŭdire ĝis Vicenza.
+ĝis la ĉielo leviĝis nigra nubo, en kies interno furiozis efektiva fulmotondro. La ektremo de l’ eksplodo estis sentebla multegajn kilometrojn malproksimen, laŭdire ĝis Vicenza.
 
 Niaj soldatoj okupis la krateron kaj post la unuopaj blokoj
 
@@ -6595,9 +6235,7 @@ sub ŝtonego kapo de dispremita leŭtenanto.. la okuloj eligitaj, la buŝo tute 
 
 surprizis lin la morto; nemalproksime de ni pendas sur roko
 
-sangoplektaĵo de intestoj, renoj, hepatoj; paŝon pli malproksime soleca piedo kies la para kuŝas oni ne scias kie.. Kilo-
-
-metrojn malproksimen disflugis unuopaj korpomembroj, la
+sangoplektaĵo de intestoj, renoj, hepatoj; paŝon pli malproksime soleca piedo kies la para kuŝas oni ne scias kie.. Kilometrojn malproksimen disflugis unuopaj korpomembroj, la
 
 
 tuta ĉirkaŭaĵo estis malpurigita de la ĉifonoj de homa haŭto,
@@ -6618,9 +6256,7 @@ premis al la buŝo malgrandan objekton: fotografaĵon, kruceton, buklon de haroj
 
 mondo.
 
-La tagoj fluis. La krateron ni transformis en efektivan fortikaĵon. Subteraj koridoroj, ŝtuparejoj, grandaj haloj, ĉiuj bo-
-
-ritaj en graniton, profunde en la interno de la monto, kaj
+La tagoj fluis. La krateron ni transformis en efektivan fortikaĵon. Subteraj koridoroj, ŝtuparejoj, grandaj haloj, ĉiuj boritaj en graniton, profunde en la interno de la monto, kaj
 
 pavimitaj per ligno. En iu longega koridoro senĉese 1aboris
 
@@ -6653,9 +6289,7 @@ senlogike kiel frenezuloj kaj kiam ni montris al ili panbulon,
 
 ili sin ĵetis sur nin kiel furiozuloj. Ni devis ilin forpeladi per pafilkolboj.
 
-Jam de certa tempo mi observis ĉe la soldatoj ian strangan maltrankvilon. Mi postulis informon de la deĵoranta ĉef-
-
-serĝento. Neniel li volis diri la kaŭzon. Post longa pripensado li fine konfidis al mi ĉion:
+Jam de certa tempo mi observis ĉe la soldatoj ian strangan maltrankvilon. Mi postulis informon de la deĵoranta ĉefserĝento. Neniel li volis diri la kaŭzon. Post longa pripensado li fine konfidis al mi ĉion:
 
 —Oni diras, ke en la ĉirkaŭaĵo de la kratero estas fantomoj.
 
@@ -6696,9 +6330,7 @@ de l’ kratero kaj ĝia ĉirkaŭaĵo. De l’ ĉielo falas eta delikata
 
 pluveto, inter la ŝtonblokoj rampas eroj de la disfalinta nebulo, similaj al fantaziaj monstroj. Eĉ ne unu pafo en la tuta
 
-fronto, nur de tempo al tempo flugas alten raketo de la antaŭaj gardantoj kaj surverŝas la regionon arĝentkolora, nena-
-
-tura brilo. Tiam ĉiu objekto prenas sur sntraŭnaturajn
+fronto, nur de tempo al tempo flugas alten raketo de la antaŭaj gardantoj kaj surverŝas la regionon arĝentkolora, nenatura brilo. Tiam ĉiu objekto prenas sur sntraŭnaturajn
 
 fabelajn formojn …
 
@@ -6737,9 +6369,7 @@ en malluma nokto, sed ankaŭ dumtage. Mi ekkrias en la mallumon:
 
 —Kiu tie?
 
-Neniu respondo. Mi ekkrias denove kaj la silento estas ankoraŭ pli granda. Plej volonte mi estus ekstarinta, sed la pie-
-
-doj estas pezaj kvazaŭ plumbo.
+Neniu respondo. Mi ekkrias denove kaj la silento estas ankoraŭ pli granda. Plej volonte mi estus ekstarinta, sed la piedoj estas pezaj kvazaŭ plumbo.
 
 ĉu mi estas freneza? Denove tiu terurega ĝemo… kaj post
 
@@ -6782,15 +6412,11 @@ kampaj gardantoj. Ili estis lokitaj, same kiel ĉiuj aliaj, en komforta, profund
 sekaj, glataj muroj. Ho, kia dolĉa sento, vidi la bonanimajn
 
 
-vizaĝojn de soldatoj kaj observi la sobrajn detalojn de armilaro. Nun kiam mi jam estas inter la homoj kaj aŭskultas ili-
-
-an maldelikatan parolon, ŝajnas al mi, ke ĉio, kion mi antaŭ
+vizaĝojn de soldatoj kaj observi la sobrajn detalojn de armilaro. Nun kiam mi jam estas inter la homoj kaj aŭskultas ilian maldelikatan parolon, ŝajnas al mi, ke ĉio, kion mi antaŭ
 
 momento travivis, estis sonĝo. Kun skeptika ekrido mi rakontas al serioza barbohava kaporalo pri la stranga plorado sur
 
-Monte Cimone kaj atendas, ke ankaŭ li ridetos kaj skuos dubeme la kapon. Sed li serioziĝas, rigardas senmove en ang-
-
-ulon de l’ kaverno, ordigas al si porcelanpipon kaj fine rimarkas prudente:
+Monte Cimone kaj atendas, ke ankaŭ li ridetos kaj skuos dubeme la kapon. Sed li serioziĝas, rigardas senmove en angulon de l’ kaverno, ordigas al si porcelanpipon kaj fine rimarkas prudente:
 
 —Pri tiuj aferoj pli bone estas ne paroli.
 
@@ -6800,9 +6426,7 @@ La soldatoj jesas kaj unu post la alia ekparolas:
 
 Kompreneble, mi estas hodiaŭ konvinkita, ke tio estis nur
 
-certa speco de amasa epidemia freneziĝo, kion koncedas ankaŭ la medicina scienco. Imagu nur: unue la senrezulta ata-
-
-kado de l’ montopinto, poste la ega detruado kaŭzita de grenadoj, bomboj, flamĵetiloj; post la eksplodo la fantoma aspek-
+certa speco de amasa epidemia freneziĝo, kion koncedas ankaŭ la medicina scienco. Imagu nur: unue la senrezulta atakado de l’ montopinto, poste la ega detruado kaŭzita de grenadoj, bomboj, flamĵetiloj; post la eksplodo la fantoma aspek-
 
 to de l’ kratero … la nervoj devis ĉesi funkcii. Mirinde, ke temis nur pri periodaj halucinacioj kaj ke ni tute ne freneziĝis.
 
@@ -6840,9 +6464,7 @@ ejo, kurierojn kaj serviston en la dekstra. Sufiĉis nur voki aŭ
 
 ekfajfi, kaj tuj oni min priservis. Ideala komforto. Nur unu
 
-afero malbonigis al mi la humoron; la egaj aroj de ratoj. Diablo scias, kiamaniere ili venis ĉi tien sur la pinton de la mon-
-
-to — subite ili estis ĉi tie — kaj ne eblis ilin ekstermi. ĉien ili enpenetris: en la magazenojn, en la manĝejon, en la oficirajn
+afero malbonigis al mi la humoron; la egaj aroj de ratoj. Diablo scias, kiamaniere ili venis ĉi tien sur la pinton de la monto — subite ili estis ĉi tie — kaj ne eblis ilin ekstermi. ĉien ili enpenetris: en la magazenojn, en la manĝejon, en la oficirajn
 
 ejojn, kaj oni devis esti lerta por ŝirmi kontraŭ ili la manĝajon.
 
@@ -6850,9 +6472,7 @@ Vane oni pendigis sian panosakon meze de la plafono: la rato
 
 rampis en konvenan alton — saltis — kaj estjis jam en la panosako. Ni provis per vitro, per veneno — vana klopodo.
 
-Precipe por mi estis tio ege malagrabla. Mi sentas ian troigitan abomenon kontraŭ ĉio, kio grimpas kaj rampas, preci-
-
-pe kontraŭ blatoj, cimoj kaj ratoj. Mi pensas, ke mi mortmalsaniĝus pro abomeno, se hazarde tia estaĵo venus en mi-
+Precipe por mi estis tio ege malagrabla. Mi sentas ian troigitan abomenon kontraŭ ĉio, kio grimpas kaj rampas, precipe kontraŭ blatoj, cimoj kaj ratoj. Mi pensas, ke mi mortmalsaniĝus pro abomeno, se hazarde tia estaĵo venus en mi-
 
 ajn manojn. Dum multaj noktoj mi maldormis pro timo de
 
@@ -6866,16 +6486,12 @@ preta ekpafi, se montriĝos eĉ nur la vosto aŭ nazopinto de
 
 rato. Sed la ratoj — kvazaŭ ili antaŭsentus, kion mi intencas
 
-— restas kaŝitaj sub la pavimo kaj faras teruran bruegon. Poste, antaŭ mateniĝo, mi havis pezan sonĝon. Mi ne scias pre-
-
-cize, kion mi sonĝis; nur tion mi memoras, ke iu senĉese atakis min kaj volis atingi mian kolon, por ke li min sufoku. Mi
+— restas kaŝitaj sub la pavimo kaj faras teruran bruegon. Poste, antaŭ mateniĝo, mi havis pezan sonĝon. Mi ne scias precize, kion mi sonĝis; nur tion mi memoras, ke iu senĉese atakis min kaj volis atingi mian kolon, por ke li min sufoku. Mi
 
 
 defendas min furioze, sed la fortoj malaperas, mi falas sur la
 
-teron … Terura bruego kaj sur mia brusto eksidas io premanta, monstra … i ĉirkaŭprenas, kvazaŭ en feran prenilon, am-
-
-baŭ miajn brakojn, mi jam sentas proksimiĝi la lastan momenton, la spiro ĉesas, la koro mortas … Kun la streĉo de la
+teron … Terura bruego kaj sur mia brusto eksidas io premanta, monstra … i ĉirkaŭprenas, kvazaŭ en feran prenilon, ambaŭ miajn brakojn, mi jam sentas proksimiĝi la lastan momenton, la spiro ĉesas, la koro mortas … Kun la streĉo de la
 
 lastaj fortoj mi eksaltas kaj komencas krii per nehoma voĉo
 
@@ -6909,9 +6525,7 @@ Sed brakoj miaj, brakoj! Ankoraŭ ĉiam mi sentas sur ili
 
 tiun feran kunpremon, apenaŭ mi kapablas ilin ekmovi. Oni
 
-demetas al mi la bluzon, forigas la ĉemizon … Sur ambaŭ brakoj po kvin malhelbluaj punktoj. Oni rigardas min embara-
-
-site kaj heziteme, kun certa timo ili balancas la kapojn.
+demetas al mi la bluzon, forigas la ĉemizon … Sur ambaŭ brakoj po kvin malhelbluaj punktoj. Oni rigardas min embarasite kaj heziteme, kun certa timo ili balancas la kapojn.
 
 —Neniu estis ĉi tie krom la sinjoro leŭtenanto.
 
@@ -6961,9 +6575,7 @@ haroj kaj ŝia blanka frunto, mole modelita kvazaŭ el vato,
 
 estis inundita de la ombro de tiuj metalondoj; sed kvankam
 
-ŝi sentis, ke tiamaniere ŝia blonda, jam iomete velkanta beleco pleje trovas valoriĝon, ŝi tamen estis malgajmiena kaj ri-
-
-gardis al sia amikino per melankoliaj okuloj. ŝiaj tromaturaj
+ŝi sentis, ke tiamaniere ŝia blonda, jam iomete velkanta beleco pleje trovas valoriĝon, ŝi tamen estis malgajmiena kaj rigardis al sia amikino per melankoliaj okuloj. ŝiaj tromaturaj
 
 lipoj ĉiam facile tremis, sed longe silentis.
 
@@ -7006,9 +6618,7 @@ aludoj, mi poste trapensas ilin ĝis konsekvencoj kaj poste mi
 
 envicigas ilin laŭ propra sistemo. Tio estas nun mia pasio. Se
 
-mi estus min dediĉinta al ĝi ekde mia junaĝo, mi povus hodiaŭ havi jam grandegan materialon pri la psikologio de mo-
-
-derna virino. Sed mia junaĝo estis, ve, tre nedisciplinita, kaj
+mi estus min dediĉinta al ĝi ekde mia junaĝo, mi povus hodiaŭ havi jam grandegan materialon pri la psikologio de moderna virino. Sed mia junaĝo estis, ve, tre nedisciplinita, kaj
 
 duoble ve, ankaŭ tre naiva. Ho, la juneco tiel volonte suferas
 
@@ -7049,9 +6659,7 @@ homo. Sed dio scias, kiam verdire la juneco mortas…Oni eĉ
 
 ne scias, ĉu ĝi estas morta kaj aperas nur fantome, aŭ ĉu ĝi
 
-vivas ĝis nun. Kaj sekve la tuta vivo estas iel fantoma … Rakontu, mi petas, ankoraŭ; min tre interesas via psikologia ma-
-
-terialo. Vi havas pri ĉio tiajn bonajn teoriojn. Kaj la teorioj, tio eble estas certeco. Mi pensas: certeco en opinio. Aŭ ĝi povas
+vivas ĝis nun. Kaj sekve la tuta vivo estas iel fantoma … Rakontu, mi petas, ankoraŭ; min tre interesas via psikologia materialo. Vi havas pri ĉio tiajn bonajn teoriojn. Kaj la teorioj, tio eble estas certeco. Mi pensas: certeco en opinio. Aŭ ĝi povas
 
 esti io tute alia. Mi vere ne scias. Eĉ pri mi mem mi nenion
 
@@ -7099,26 +6707,20 @@ kaj ekkaŭris en la apogseĝo.
 
 Marta ĉiam rigardis ŝin kiel karan, naivan infanon. Sed ŝi
 
-amis ŝin, ŝi amis ŝiajn molajn movojn, ŝiajn malkuraĝajn okulojn kaj la klinon de ŝiaj petale delikataj palpebroj. Kaj ŝi ri-
-
-gardis nun longe, kiel tiuj diafanaj palpebroj pli kaj pli malleviĝas, ĝis ili tralasas apenaŭ ŝajnon de helo el la orecaj oku-
+amis ŝin, ŝi amis ŝiajn molajn movojn, ŝiajn malkuraĝajn okulojn kaj la klinon de ŝiaj petale delikataj palpebroj. Kaj ŝi rigardis nun longe, kiel tiuj diafanaj palpebroj pli kaj pli malleviĝas, ĝis ili tralasas apenaŭ ŝajnon de helo el la orecaj oku-
 
 loj.
 
 
 ”Pavel havas ion parencan al vi,” ŝi ekparolis post momento mediteme. ”Li iam diras frazeton, kiel ekzemple vi diris
 
-nun, kaj mi pensas: Tio estis ironio.” Sed sufiĉas al mi, ekrigardi lian senruzan vizaĝon, por tuj ekkoni, ke li eĉ ne ekpen-
-
-sis pri ironio … precize kiel vi … Sed tio ĉi ne estas via propra aspekto: i konsistas en tio, ke ankaŭ li scias siajn mortintojn
+nun, kaj mi pensas: Tio estis ironio.” Sed sufiĉas al mi, ekrigardi lian senruzan vizaĝon, por tuj ekkoni, ke li eĉ ne ekpensis pri ironio … precize kiel vi … Sed tio ĉi ne estas via propra aspekto: i konsistas en tio, ke ankaŭ li scias siajn mortintojn
 
 entombigi tiel profunde, ke ili eĉ ne venadas lin timigi.”
 
 Erika tre malkvietiĝis, levis tuj la delikatajm palpebrojn kaj
 
-ŝiaj belaj okuloj ekvagis de la amikino al horloĝo, de la horloĝo al pordo kaj ree al Marta. ŝia konfuzita koro ekbatis mal-
-
-kvietege per mallongaj, rapidaj frapoj.
+ŝiaj belaj okuloj ekvagis de la amikino al horloĝo, de la horloĝo al pordo kaj ree al Marta. ŝia konfuzita koro ekbatis malkvietege per mallongaj, rapidaj frapoj.
 
 ”Ho, se ankaŭ rigardo en vian vizaĝon sufiĉus por ke mi
 
@@ -7164,9 +6766,7 @@ al ni evidentiĝas, ke ni verdire sin sklavigas per tiu ĉi sufero, ni scias ĝn
 
 Marta ekridis rifuze, sed indulgeme.
 
-”La ĵaluzo neniam povas esti sufero de matura homo, Erika! Neniam. Eble konscio pri propraj mankoj kaŭzas ian en-
-
-vian sopiremon, eble malĝojo pro perdita regado pelas la homojn al egoisma amaro, sed …”
+”La ĵaluzo neniam povas esti sufero de matura homo, Erika! Neniam. Eble konscio pri propraj mankoj kaŭzas ian envian sopiremon, eble malĝojo pro perdita regado pelas la homojn al egoisma amaro, sed …”
 
 ”Pri tio mi ja ne parolas!” preskaŭ ekkriis Erika. ”Tio estas
 
@@ -7204,9 +6804,7 @@ Kaj Marta daŭrigis severe kaj tamen triumfe:
 
 ”Do, la ĵaluzo estas tiam motivita, se la viro, kiun vi amas,
 
-efektive amas alian virinon; sed tiam rekonu, ke ĉiu sinturmentado estas vana, ke ĝi ne revenigos al vi la vivantan ama-
-
-ton, kiel la preĝo ne revenigos al vi la mortintan — kaj la ĵaluzo estas tiam nemotivita, se la viro la alian virinon ne amas;
+efektive amas alian virinon; sed tiam rekonu, ke ĉiu sinturmentado estas vana, ke ĝi ne revenigos al vi la vivantan amaton, kiel la preĝo ne revenigos al vi la mortintan — kaj la ĵaluzo estas tiam nemotivita, se la viro la alian virinon ne amas;
 
 sed tiam ĝi estas nenio alia ol infaneca nervozo, ĝi estas pruvo
 
@@ -7271,9 +6869,7 @@ miro.
 
 ”Ho, mi efektive ĵaluzis je ŝi. Nur je ŝi sola. Kaj tio estis
 
-turmento, kiun vi eĉ ne kapablas imagi. Kaj neniaj viaj karesaĵoj kaj neniu via ĵuro helpis al mi. Tio kuŝis sur mi kiel ven-
-
-ena nebulo. is ŝi mem forpelis ĝin de mi …”
+turmento, kiun vi eĉ ne kapablas imagi. Kaj neniaj viaj karesaĵoj kaj neniu via ĵuro helpis al mi. Tio kuŝis sur mi kiel venena nebulo. is ŝi mem forpelis ĝin de mi …”
 
 Kaj ŝi metis kareseme sian brakon ree sub brakon de Pavel.
 
@@ -7289,15 +6885,11 @@ Kaj ŝi metis kareseme sian brakon ree sub brakon de Pavel.
 
 LA MIELKUKA KORO
 
-Filipo Benĉ nur iel-tiel sin ŝovis meze inter la ceteraj jarfoiraj vizitantoj, kvazaŭ li efektive eĉ ne estus sur la foi-
-
-ro. La okulojn li ja ĵetadis tien kaj reen, sed nenio povis kapti lian atenton, li serpentumis eĉ inter tiujn butikojn, kien
+Filipo Benĉ nur iel-tiel sin ŝovis meze inter la ceteraj jarfoiraj vizitantoj, kvazaŭ li efektive eĉ ne estus sur la foiro. La okulojn li ja ĵetadis tien kaj reen, sed nenio povis kapti lian atenton, li serpentumis eĉ inter tiujn butikojn, kien
 
 propre iradas ja nur virinoj. Ankaŭ la konatojn li preterlasis
 
-iel senvorte. Siajn pezajn botojn li metadis malrapide, preskaŭ pesante, en la dispremitan koton kaj suprenĵetis foje-
-
-foje la ŝultron, por reĝustigi la feltmantelon, ĉar ja ĉiupaŝe oni
+iel senvorte. Siajn pezajn botojn li metadis malrapide, preskaŭ pesante, en la dispremitan koton kaj suprenĵetis fojefoje la ŝultron, por reĝustigi la feltmantelon, ĉar ja ĉiupaŝe oni
 
 ĝin detiretis en tiu interpremo. Poste li ĉesis zorgi eĉ pri tio.
 
@@ -7431,15 +7023,11 @@ nenion pri ili. ĉe la tria li reĝustigis sian ĉapelon al la antaŭa kaploko. 
 
 Al la kukaĵoj li eĉ nun ne rigardis.
 
-Ankoraŭ ĉiam li pensis pri Verona, kaj nenion bonan li kirlis en sia cerbo pri ŝi. Kia langmovulino, hu! Kaj ĉien ŝin alpe-
-
-las Belzebubo, kie neniel ŝi estas bezonata. Tiel ŝi volis lin
+Ankoraŭ ĉiam li pensis pri Verona, kaj nenion bonan li kirlis en sia cerbo pri ŝi. Kia langmovulino, hu! Kaj ĉien ŝin alpelas Belzebubo, kie neniel ŝi estas bezonata. Tiel ŝi volis lin
 
 memorigi pri la hieraŭo…la aĉulino! ŝi volas sin enmiksi en
 
-aferojn neniom ŝin rilatantajn. Sufiĉajn ŝi ja povus havi zorgojn pri si mem. Unu karnavalo pasas post la alia, kaj pri sva-
-
-tantoj ŝi ankoraŭ ne havis turmentojn. Pro kio ŝi do devas
+aferojn neniom ŝin rilatantajn. Sufiĉajn ŝi ja povus havi zorgojn pri si mem. Unu karnavalo pasas post la alia, kaj pri svatantoj ŝi ankoraŭ ne havis turmentojn. Pro kio ŝi do devas
 
 memorigi Anna-n?! Kaj, se ŝi volas mokadon, el kava kverko
 
@@ -7517,9 +7105,7 @@ Vere tute vane ŝi etendis sian kolon.
 
 De sur la deplektita fadeneto la koro komencis malrapide
 
-sin turnadi; ĝi montris jen sian flankon ruĝan, per bele ornampentritaj flavaj rozetoj, jen tuj poste, la bakejrostan, ne-
-
-ornamitan dorsflankon.
+sin turnadi; ĝi montris jen sian flankon ruĝan, per bele ornampentritaj flavaj rozetoj, jen tuj poste, la bakejrostan, neornamitan dorsflankon.
 
 Nu, al Filipo ĝi plaĉis ankaŭ tiarnaniere.
 
@@ -7556,9 +7142,7 @@ la trinkkuvon, kiel ŝi karesparolas al Florino, tamen al lia flan-ko ŝi eĉ ri
 
 Kaj dum krepuskiĝis, ŝi ankoraŭ plurfoje turniĝis ĉirkaŭ la
 
-bovineto, nur — la koron, pendantan de sur la ŝnureto, ankoraŭ ĉiam ŝi ne ekvidis. La nuboj sur la frunto de Filipo pli-
-
-densiĝis kaj kiam li ekvidis ŝin en- kaj el-paŝi kun la lanterno kaj la laktositelo, miene ankoraŭ neniel ŝanĝiĝintan, nu,
+bovineto, nur — la koron, pendantan de sur la ŝnureto, ankoraŭ ĉiam ŝi ne ekvidis. La nuboj sur la frunto de Filipo plidensiĝis kaj kiam li ekvidis ŝin en- kaj el-paŝi kun la lanterno kaj la laktositelo, miene ankoraŭ neniel ŝanĝiĝintan, nu,
 
 tio precipe estis oleo sur la fajrolangetoj, kiuj tiom danĝere
 
@@ -7587,10 +7171,7 @@ tiel alten!
 
 Apenaŭ li transpaŝis la subtegmentejan trabon, sur la
 
-apuddoma irejo aŭdiĝis iaj paŝoj. Filipo tuj ekstaris je tiu paŝfrapado. Bone li ja konis la trotmanieron de l’ maljuna Bu-
-
-
-kovĉiĉino, la patrino de Anna. Li eĉ ne devis rigardi tra la trabo-fendoj, tamen li estus povinta ĵuri, ke venis tiu ĉi.
+apuddoma irejo aŭdiĝis iaj paŝoj. Filipo tuj ekstaris je tiu paŝfrapado. Bone li ja konis la trotmanieron de l’ maljuna Bukovĉiĉino, la patrino de Anna. Li eĉ ne devis rigardi tra la trabo-fendoj, tamen li estus povinta ĵuri, ke venis tiu ĉi.
 
 Hja! facile li povis tion diveni; la maljuna Bukovĉiĉino eĉ
 
@@ -7661,9 +7242,7 @@ VIZAO KONTRAŭ VIZAO
 
 La ĉambreto, kiun Emma kaj Jaromír luprenis, estis tiel
 
-mallarĝa, ke du homoj pene moviĝis en ĝi. Jaromír ridetis rigardante la feran liton kaj difektitan kanapon, la eluzi-
-
-tan apogseĝon dormetantan ĉe la fenestro, kiu en la tempo de
+mallarĝa, ke du homoj pene moviĝis en ĝi. Jaromír ridetis rigardante la feran liton kaj difektitan kanapon, la eluzitan apogseĝon dormetantan ĉe la fenestro, kiu en la tempo de
 
 sia juneco verŝajne gastigis vantajn korpojn de nobelaj aŭstrianinoj.
 
@@ -7722,9 +7301,7 @@ El ĉiu angulo ili penis diveni la direkton, en kiu kuŝas ilia
 
 hejmo.
 
-Dank’ al la pentristo Marvánek, kun kiu ili en Praha konatiĝis kaj ĉe kiu li ofte pasigis nokton, Jaromír havis la doku-
-
-mentojn en ordo kaj Emma trovis laboron en militizita fabriko.
+Dank’ al la pentristo Marvánek, kun kiu ili en Praha konatiĝis kaj ĉe kiu li ofte pasigis nokton, Jaromír havis la dokumentojn en ordo kaj Emma trovis laboron en militizita fabriko.
 
 Ili vekiĝis longe antaŭ la tago kaj iris poste en stratojn; li
 
@@ -7738,18 +7315,13 @@ fabrika veturkoridoro, li troviĝis sola sur la bruanta strato.
 
 Vieno ekfrapis lin kiel la unuan tagon, kiam li venis tien ĉi
 
-kun kelkaj kronoj en la poŝo. Sonoris tramoj, bruegis ŝarĝaŭtobusoj. Li venis al la Rosauer-kazerno, ektimis pro ĝia as-
-
-
-pekto kaj aŭdinte kriaĉi suboficirojn en ĝia korto, li forkuris.
+kun kelkaj kronoj en la poŝo. Sonoris tramoj, bruegis ŝarĝaŭtobusoj. Li venis al la Rosauer-kazerno, ektimis pro ĝia aspekto kaj aŭdinte kriaĉi suboficirojn en ĝia korto, li forkuris.
 
 Fremdeco forpuŝadis lin de la homoj kaj domoj. Se nur jam
 
 estus vespero, por ke li povu paroli kun Emma!
 
-Bruanta fluo da junaj virinoj elŝprucis tagmeze el la malhela buŝego de la fabriko. Jen ŝi estas, ridetanta, iomete roz-
-
-kolora, belega! Li ĵetis sin al ŝi, brako sub brako kiel jungeedzoj, knabinoj postrigardis ilin. Li sentis ŝian korpon, kaj kiam
+Bruanta fluo da junaj virinoj elŝprucis tagmeze el la malhela buŝego de la fabriko. Jen ŝi estas, ridetanta, iomete rozkolora, belega! Li ĵetis sin al ŝi, brako sub brako kiel jungeedzoj, knabinoj postrigardis ilin. Li sentis ŝian korpon, kaj kiam
 
 ili sidis kontraŭ si en malgranda restoracio, li rigardis nur ŝin, ŝi estis al li tiel kara. Mallaŭte fordancis Vieno, nur ili du estis solaj en la mondo, ŝiaj malgrandaj vortoj kaj briletantaj
 
@@ -7784,13 +7356,9 @@ Avide li legis sciigojn de la batalkampoj, ĉeąjn kaj jugoslavajn paroladojn el
 memkonfide kaj pli atake.
 
 
-Li sidadis en parkoj, por ripozi post sencela vagado, venadis en laboristajn antaŭurbojn malantaŭ Gĝrtl, kie Vieno as-
+Li sidadis en parkoj, por ripozi post sencela vagado, venadis en laboristajn antaŭurbojn malantaŭ Gĝrtl, kie Vieno aspektis tute alie. Dum la centro de la urbo mensogis kontentecon kaj sekurecon — kvazaŭ ne estus milito! — en la grizaj kaj
 
-pektis tute alie. Dum la centro de la urbo mensogis kontentecon kaj sekurecon — kvazaŭ ne estus milito! — en la grizaj kaj
-
-malvarmaj antaŭurbaj stratoj volviĝis senfinaj frontoj da malgrasegaj virinoj kaj maljunuloj kaj je tiuj staturoj kaj je la paleco de la infanoj! li denove vidis, ke la milito plej multe su-
-
-ferigas malriĉulojn, tiujn, kiuj plej multe kaj plej malfacile
+malvarmaj antaŭurbaj stratoj volviĝis senfinaj frontoj da malgrasegaj virinoj kaj maljunuloj kaj je tiuj staturoj kaj je la paleco de la infanoj! li denove vidis, ke la milito plej multe suferigas malriĉulojn, tiujn, kiuj plej multe kaj plej malfacile
 
 laboras.
 
@@ -7802,9 +7370,7 @@ sub la marmoraj tabletoj ĉe Maksim renkontiĝadis la piedoj
 
 de ordenportantaj oficiroj kun tiuj de forlasitaj virinoj, kiuj
 
-gajnis monon en ĉenkomercoj per sukero kaj furaĝo, per liveraĵoj por armeo, per vestaĵetoj por orfoj de falintaj solda-
-
-toj kaj per vestaĵetoj por infanoj, kies patroj ĝis somero certe estos mortigitaj.
+gajnis monon en ĉenkomercoj per sukero kaj furaĝo, per liveraĵoj por armeo, per vestaĵetoj por orfoj de falintaj soldatoj kaj per vestaĵetoj por infanoj, kies patroj ĝis somero certe estos mortigitaj.
 
 Ili perceptis Vienon nur per la supraĵo de la korpo, ĝi restis por ili fremda, indiferenta, ĝi restis kontraŭ ili malamika,
 
@@ -7849,9 +7415,7 @@ Sur la franca tero estis jam duonmiliono da amerikaj soldatoj, kiuj komencis par
 
 Blamonte.
 
-Malantaŭ la dorso de Jaromír parolis virina voĉo. Kie li aŭdis ĝin? Li turniĝis: ĉu ŝi ne estas Zoôa? Sed Zoôa estis blond-
-
-hara, tiu ĉi estas nigra! Li ree turniĝis. Eleganta sinjorino sidanta kun ŝtaba oficiro ĉesis subite paroli, post momento leviĝis kaj preteriris Jaromír, pafante lin per okuloj, kiujn li bone memortenis de tiu tago, kiam li ree deproksime vidis junan
+Malantaŭ la dorso de Jaromír parolis virina voĉo. Kie li aŭdis ĝin? Li turniĝis: ĉu ŝi ne estas Zoôa? Sed Zoôa estis blondhara, tiu ĉi estas nigra! Li ree turniĝis. Eleganta sinjorino sidanta kun ŝtaba oficiro ĉesis subite paroli, post momento leviĝis kaj preteriris Jaromír, pafante lin per okuloj, kiujn li bone memortenis de tiu tago, kiam li ree deproksime vidis junan
 
 virinon. Li povus ĝisvorte ripeti, kion ili tiam kune parolis. En kia animstato li tiam estis! Ne, la kolorigitaj haroj ne erarigos lin! Se li nur povus demandi, kio al ŝi okazis! Li havis homan
 
@@ -7902,9 +7466,7 @@ poste la tutan vivon. ĉu post unu monato, ĉu post unu jaro?
 
 Li insultis sin iradante tra la ĉambro. Pro tiu ĉi ŝia malĝojo
 
-certe li estas kulpa per sia malfruiĝo! Aŭ ĉu ŝi ĵaluzas, opiniante, ke li rigardas aliajn virinojn? Aŭ ĉu li ne kaŭzis ŝian mal-
-
-ĝojon per siaj tro fruaj esperoj je la fino de la milito, je la morto de la monar˛io? Per sia stulteco! Estas terure ekspluati
+certe li estas kulpa per sia malfruiĝo! Aŭ ĉu ŝi ĵaluzas, opiniante, ke li rigardas aliajn virinojn? Aŭ ĉu li ne kaŭzis ŝian malĝojon per siaj tro fruaj esperoj je la fino de la milito, je la morto de la monar˛io? Per sia stulteco! Estas terure ekspluati
 
 malfortan virinon! Li trovos por ŝi laboron! Kian ajn! Jam antaŭ longe li povis ion serĉi. Du monatojn li mallaboraĉas kaj
 
@@ -7925,9 +7487,7 @@ Li penis ŝin trankviligi.
 
 —Eble estas pli bone, ke ĝi ne naskiĝis. Se ĝi iam devus
 
-travivi tagojn plenajn de mizero kaj sufero! Kiel ni nun, hieraŭ, antaŭ unu jaro! Mi ne scias, ĉu ĝi dankus al ni, ke ni vo-
-
-kis ĝin en la mondon. En la venenitan kaj murdeman mondon. Emma!
+travivi tagojn plenajn de mizero kaj sufero! Kiel ni nun, hieraŭ, antaŭ unu jaro! Mi ne scias, ĉu ĝi dankus al ni, ke ni vokis ĝin en la mondon. En la venenitan kaj murdeman mondon. Emma!
 
 Kiom malmulte li komprenis ŝin!
 
@@ -7945,9 +7505,7 @@ Li rigardis ŝin, ŝiajn malgrasiĝintajn vangojn, bluajn vejnoplenajn tempiojn,
 
 kaŝita kiel en silko. ĉu li rajtis elŝiri ŝin el ĝi kaj venigi ŝin ĝis ĉi tien? Kion li donis al ŝi kompense por la forrabita feliĉo de
 
-la senzorga juneco? Li eksentis riproĉojn rigardante ŝiajn paliĝintajn lipojn. La ungojn ŝi havis difektitajn de maŝinskri-
-
-bado kaj de la akvo, per kiu ŝi lavis la vazojn kaj frotegis la
+la senzorga juneco? Li eksentis riproĉojn rigardante ŝiajn paliĝintajn lipojn. La ungojn ŝi havis difektitajn de maŝinskribado kaj de la akvo, per kiu ŝi lavis la vazojn kaj frotegis la
 
 plankon. Li levis ŝin kaj portis al la lito.
 
@@ -8031,9 +7589,7 @@ alportis novan suferon, nur la merititan ripozon ĝi neniam
 
 donis…
 
-Mia patrino havis nur matenojn, vekitajn per krio de malgranduloj en lulilo, nur matenojn jungitajn en ĉaron de zor-
-
-goj. ŝi havis nur antaŭtagmezojn en la kuirejo, brogitajn per
+Mia patrino havis nur matenojn, vekitajn per krio de malgranduloj en lulilo, nur matenojn jungitajn en ĉaron de zorgoj. ŝi havis nur antaŭtagmezojn en la kuirejo, brogitajn per
 
 la haladzoj de la potoj, surŝutitajn per pensoj, kio okazos al
 
@@ -8108,9 +7664,7 @@ La afliktita, subpremita animo de mia patrino.
 
 Kaj neniu estis, kiu estus al ŝi helpinta, kiu estus ŝin subteninta, aŭ almenaŭ doninta bonan konsilon. Tiam ankoraŭ
 
-neniu de ni kapablis kompreni, kio estas la rompita, la vundita animo de la patrino. Eĉ per kontentiga vorto ni ne scip-
-
-ovis ŝin alparoli. Tiam mi ankoraŭ ne sciis, kiom ŝi suferas,
+neniu de ni kapablis kompreni, kio estas la rompita, la vundita animo de la patrino. Eĉ per kontentiga vorto ni ne scipovis ŝin alparoli. Tiam mi ankoraŭ ne sciis, kiom ŝi suferas,
 
 kiom ŝi turmentas sin pro ni.
 
@@ -8122,9 +7676,7 @@ patrino havas similan sorton.
 
 ŝi ne kontraŭstaris, ŝi ne defendis sin. ŝi sciis, ke ne ekzistas por ŝi helpo. Tute ŝi fordonis sin al sia sorto …
 
-Kaj ŝi nur plue naskis nin, en kaŝita doloro, humila hontemo, kun eterna timo en la koro. Inter la vivo kaj la morto tre-
-
-mis ŝia sorto, kiam ni en la lulilo kriegis, kiam ni ŝin nokte
+Kaj ŝi nur plue naskis nin, en kaŝita doloro, humila hontemo, kun eterna timo en la koro. Inter la vivo kaj la morto tremis ŝia sorto, kiam ni en la lulilo kriegis, kiam ni ŝin nokte
 
 vekis; por ke ŝi nin suĉigu, kiam ni ŝin dumtage turmentis,
 
@@ -8210,9 +7762,7 @@ Sed dum la vivo de mia patrino, nek mi mem, nek miaj
 
 gefratoj tion sciis. Dio pardonos al ni, ni ne sciis, kion ni faras, ni ne sciis.
 
-La vivo estas tia, ke la tempo forigas el mia penso ŝian paliĝantan memoron. Eĉ ŝian fotografaĵon mi ne havas. Kaj ta-
-
-men, se malfacilaĵoj baras al mi la vojon, se mi malgaje antaŭeniras, se pro kolero mi preskaŭ sufokiĝas, se mi perdas la
+La vivo estas tia, ke la tempo forigas el mia penso ŝian paliĝantan memoron. Eĉ ŝian fotografaĵon mi ne havas. Kaj tamen, se malfacilaĵoj baras al mi la vojon, se mi malgaje antaŭeniras, se pro kolero mi preskaŭ sufokiĝas, se mi perdas la
 
 fundamenton sub la piedoj kaj vagas en marĉo de eraroj, se
 
@@ -8255,9 +7805,7 @@ Estis tio nek agrabla nek malagrabla: estis nur neceso okupiĝi
 
 pri li. Estis ŝia karaktera trajto, ke ŝi devigis sin kaj sukcesis simpatii kun homoj nesimpatiindaj kaj foĝetitaj. Tamen an-kaŭ ŝi havis certajn postulojn plenumendajn, por ke ŝi ne estus suferonta. Foje diris al ŝi Jan: ”Mi estis inter jakutoj kaj ili estas krudegaj. Poste mi venis inter rusojn. Tiuj estas multe
 
-pli malbonaj. Nu sed nun mi estas jam hejme.” ĉe tio li provis rideti, sed ambaŭ: la mallaŭta laŭdo de hejmo kaj la ekri-
-
-deto efektis vitrece kaj peciĝis romp-tinte. Sur sinjorinon
+pli malbonaj. Nu sed nun mi estas jam hejme.” ĉe tio li provis rideti, sed ambaŭ: la mallaŭta laŭdo de hejmo kaj la ekrideto efektis vitrece kaj peciĝis romp-tinte. Sur sinjorinon
 
 Bednáĝ falis pezo. Tio estis por ŝi nekomprenebla; ŝi ne kapablis descendi en la animon de Jan kaj nenio povis al ŝi pravigi
 
@@ -8382,9 +7930,7 @@ Al Jan restis nenio alia, ol mortigi la maljunulinon. Veninte
 
 al tiu ĉi konkludo, li ektremis ne nur ĉar tio estis murdo, sed
 
-ankaŭ, ĉar li amis ŝin. ŝi senarmigis lin ĉiutage per sia boneco, li ja rimarkis eĉ tion, ke li estas al ŝi same malmulte agra-
-
-bla kiel al ĉiuj aliaj, sed ke pro kompatemo, kiun li ne povis
+ankaŭ, ĉar li amis ŝin. ŝi senarmigis lin ĉiutage per sia boneco, li ja rimarkis eĉ tion, ke li estas al ŝi same malmulte agrabla kiel al ĉiuj aliaj, sed ke pro kompatemo, kiun li ne povis
 
 kompreni, ŝi sciis venki sian naŭzon.
 
@@ -8404,17 +7950,13 @@ tempon por vendi la valorpaperojn kaj kaŝi la rabaĵon. En la
 
 plej misŝanca kazo, la unua suspekto aperos antaŭ vespero,
 
-se sinjorino Bednáĝ kontraŭkutime ne eliros. is tiam li ordigos jam la aferon. Tamen estas pli verŝajne, ke ĉio disko-
-
-niĝos nur la alian tagon. Li povis ja fari la aferon ankaŭ nokte, sed li devas timi, ke per ia hazardo ĝi malkaŝiĝos jam mat-
+se sinjorino Bednáĝ kontraŭkutime ne eliros. is tiam li ordigos jam la aferon. Tamen estas pli verŝajne, ke ĉio diskoniĝos nur la alian tagon. Li povis ja fari la aferon ankaŭ nokte, sed li devas timi, ke per ia hazardo ĝi malkaŝiĝos jam mat-
 
 ene, ekzemple sekve de vizito, kaj tiam li ne plu havus tempon por vendi la valorpaperojn, kiuj estos lia ĉefrabaĵo.
 
 Veninte ĝis tie ĉi Jan embarasiĝis: sed se venos la vizito jam
 
-antaŭtagmeze, post kiam li estos plenuminta sian faron? Sinjorino Bednáĝ akceptadis ja preskaŭ neniun, tamen de tem-
-
-po al tempo al ŝi venis ŝia nevino kaj kelkfoje maljuna kuzino. Kompreneble li estis konvinkita, ke unu el tiuj virinoj
+antaŭtagmeze, post kiam li estos plenuminta sian faron? Sinjorino Bednáĝ akceptadis ja preskaŭ neniun, tamen de tempo al tempo al ŝi venis ŝia nevino kaj kelkfoje maljuna kuzino. Kompreneble li estis konvinkita, ke unu el tiuj virinoj
 
 volos viziti sinjorinon Bednáĝ ĝuste tiun antaŭtagmezon.
 
@@ -8430,15 +7972,11 @@ estas tempo por vizitoj.
 
 ĉion bone prirezoninte li trovis, ke li povas sian agon fari
 
-nur dum tagmezaj horoj. Li facile ekscios, ĉu sinjorino Bednáĝ atendas iun al tagmanĝo. Poste li estos sekura antaŭ in-
-
-terveno. Li faros la aferon rapide, revenos hejmen kaj tio ne
+nur dum tagmezaj horoj. Li facile ekscios, ĉu sinjorino Bednáĝ atendas iun al tagmanĝo. Poste li estos sekura antaŭ interveno. Li faros la aferon rapide, revenos hejmen kaj tio ne
 
 estos malfacila, ĉar lia viktimo loĝas ĝuste super lia ĉambro.
 
-Li havos tempon por tagmanĝi kaj vendi la valorpaperojn antaŭ ol la bankoj fermiĝos, kio okazas je la dua. La tutan ra-
-
-baĵon li poste kaŝos en preparita loko kaj rehejmiĝos. Necesos pro eventualaj komplikaĵoj, ke plej eble multaj homoj
+Li havos tempon por tagmanĝi kaj vendi la valorpaperojn antaŭ ol la bankoj fermiĝos, kio okazas je la dua. La tutan rabaĵon li poste kaŝos en preparita loko kaj rehejmiĝos. Necesos pro eventualaj komplikaĵoj, ke plej eble multaj homoj
 
 vidu lin tiutage ĉe lia fenestro.
 
@@ -8456,9 +7994,7 @@ hejme abunde da likvoroj propramane produktitaj kiel ĉiuj
 
 malnovmodaj virinoj. ŝi prezentos al li glason, li akceptos.
 
-Tagmeze li vizitos ŝin pretekstante la renoviĝon de la malfacilaĵoj. Li demandos en la kuirejo, ĉu li ne ĝenas, kaj tiama-
-
-niere li ekscios, ĉu ŝi atendas iun al tagmanĝo.
+Tagmeze li vizitos ŝin pretekstante la renoviĝon de la malfacilaĵoj. Li demandos en la kuirejo, ĉu li ne ĝenas, kaj tiamaniere li ekscios, ĉu ŝi atendas iun al tagmanĝo.
 
 Sed kie estas la likvoraĵoj? Li tuj ekkuris supren kaj eksciis:
 
@@ -8469,13 +8005,9 @@ manĝoĉambro havis fenestron al la korto, kaj ĝi estis tegita
 
 per peza kurteno. Tio estis ree unu ero de lia ĉeno: li pretekstos, ke li ne volas eniri la manĝoĉambron, ŝi iros mem. Tion
 
-li eluzos, ŝlosos la kuirejon kaj sekvos ŝin. ŝi estos iomete surprizita, sed li diros al ŝi: ”Mi opinias, ke ni provu alian likvoron, mi venas por diri tion al vi.” ŝi plenumos la deziron, klinos sin kaj tiam li batos ŝin per la ĉen-globo, kiun li siatem-
+li eluzos, ŝlosos la kuirejon kaj sekvos ŝin. ŝi estos iomete surprizita, sed li diros al ŝi: ”Mi opinias, ke ni provu alian likvoron, mi venas por diri tion al vi.” ŝi plenumos la deziron, klinos sin kaj tiam li batos ŝin per la ĉen-globo, kiun li siatempe ĵetadis en konkuro.
 
-pe ĵetadis en konkuro.
-
-La cetero estos facila. Dum tagmezo, kiam la homoj kaŝiĝos en la loĝejoj, sur la koridoro estas unu duonhoro da ab-
-
-soluta trankvilo. Li konstatis, ke la lasta loĝanto venas je la
+La cetero estos facila. Dum tagmezo, kiam la homoj kaŝiĝos en la loĝejoj, sur la koridoro estas unu duonhoro da absoluta trankvilo. Li konstatis, ke la lasta loĝanto venas je la
 
 duono post la dekdua. Tiam komenciĝas denove movo je la
 
@@ -8483,9 +8015,7 @@ kvarono post la unua. Li havos do unu horon da tempo por
 
 malplenigi la tolaĵŝrankon kaj la tablon kaj por foriri nerimarkate. Li elektos tagon, kiam la patrino lavas tolaĵojn supre en
 
-la lavejo. Tiam ili tagmanĝos nur je la tria. Li havos do tempon por malsupreniri en la bankon kaj fini la reston de ma-
-
-novroj.
+la lavejo. Tiam ili tagmanĝos nur je la tria. Li havos do tempon por malsupreniri en la bankon kaj fini la reston de manovroj.
 
 Li kalkulis ankaŭ je tio, ke li estos suspektata kaj eble eĉ
 
@@ -8506,9 +8036,7 @@ post kiam ĉio rekvietiĝos, li estos libera.
 
 Sian agon li efektivigis jam ekzakte laŭ sia plano. Li ekhavis
 
-stomakan malfacilaĵon, sinjorino Bednáĝ prezentis al li likvoron. Komence, kiam li staris en la kuirejo, li tremis pro teru-
-
-ra streĉo. Se ŝi estus, eble nur per ekrigardo, vidiginta suspekton aŭ malbonhumoron, li estus foririnta kaj neniam plu li
+stomakan malfacilaĵon, sinjorino Bednáĝ prezentis al li likvoron. Komence, kiam li staris en la kuirejo, li tremis pro terura streĉo. Se ŝi estus, eble nur per ekrigardo, vidiginta suspekton aŭ malbonhumoron, li estus foririnta kaj neniam plu li
 
 kuraĝus transpaŝi ŝian sojlon. Sed sinjorino Bednáĝ , bedaŭrante liajn malfacilaĵojn, estis pli afabla ol alitempe. Li ŝlosis aŭtomate, kaj jen: kvazaŭ ĉio estus de sur li falinta kaj li tran-kvilege vidis antaŭ si sian taskon. Li kunpuŝiĝis kun ŝi en la
 
@@ -8532,9 +8060,7 @@ kaj valorpaperojn. Poste li prenis la juvelojn facile kaŝeblajn.
 
 ĉion ĉi li havis preta en kelkaj minutoj. Se li nun forirus, li
 
-kvazaŭ per fingro montrus sin mem kiel krimulo. Ne, fremda rabmurdinto devasąosigi la tutan loĝejon antaŭ ol li tro-
-
-vas sian aferon. Do li komencis laŭmetode fari malordon, eltiri la tirkestojn, elĵetadi la tolaĵojn kaj vestaĵojn, li forrompis ankaŭ kelkajn serurojn, disĵetis la dormoĉambron, malordi-gis la kuirejon kaj estante jam kontenta pri la efekto, li reve-
+kvazaŭ per fingro montrus sin mem kiel krimulo. Ne, fremda rabmurdinto devasąosigi la tutan loĝejon antaŭ ol li trovas sian aferon. Do li komencis laŭmetode fari malordon, eltiri la tirkestojn, elĵetadi la tolaĵojn kaj vestaĵojn, li forrompis ankaŭ kelkajn serurojn, disĵetis la dormoĉambron, malordi-gis la kuirejon kaj estante jam kontenta pri la efekto, li reve-
 
 nis al la maljunulino.
 
@@ -8563,9 +8089,7 @@ por konvinkiĝi. Nu, nepre ne estis dubeble, ke la maljunulino estas morta. La r
 
 lin. Li prenis ĉemizon, kiun li siatempe elĵetis kaj ĉirkaŭvindis per ĝi la kapon de la maljunulino. Poste li revenis en la
 
-kuirejon. Regis terura silento — nur el la dua etaĝo oni mallaŭte aŭdis tintadon. ĉu eble lavas jam la servistino la vaza-
-
-ron? Sed nenio estis farebla. Li devis atendi ĝis duono post la
+kuirejon. Regis terura silento — nur el la dua etaĝo oni mallaŭte aŭdis tintadon. ĉu eble lavas jam la servistino la vazaron? Sed nenio estis farebla. Li devis atendi ĝis duono post la
 
 dekdua, ĝis preterpasos la lasta iranto, la juna servistino el la tria etaĝo.
 
@@ -8634,9 +8158,7 @@ Dekomenre li konsciis, ke la vizito de la banko estas konsiderinde danĝera. Ke 
 
 oficisto lin certe pririgardos, same la kasisto. Sed kontraŭ tio
 
-estis nenio farebla, ĉar simple alia eblo ne ekzistis. La valorpaperoj havis nominalan valoron de okdekmil. Estis tro gran-
-
-da sumo kompare al lia eksteraĵo; tion li konsciis. Komence
+estis nenio farebla, ĉar simple alia eblo ne ekzistis. La valorpaperoj havis nominalan valoron de okdekmil. Estis tro granda sumo kompare al lia eksteraĵo; tion li konsciis. Komence
 
 li volis dividi tion inter kelkaj bankoj, tiel la sumoj ne estus
 
@@ -8670,9 +8192,7 @@ domon; en la granda halo, sinjoro!” Li ŝovis la pakaĵon al Jan
 
 kaj ekrigardis lin. Eble estis tio nepre preterpase, sen ia ajn
 
-suspekto. La bankoficistoj ricevas en la manojn tiom da valorpaperoj! Se ili ĉiun suspektus je murdo? Tamen lia rigar-
-
-do trafis Janon kiel batego de martelo. Kvankam li rapide levis
+suspekto. La bankoficistoj ricevas en la manojn tiom da valorpaperoj! Se ili ĉiun suspektus je murdo? Tamen lia rigardo trafis Janon kiel batego de martelo. Kvankam li rapide levis
 
 1a okulojn, li estis certa, ke la oficisto bone pririgardis lin kun
 
@@ -8686,9 +8206,7 @@ Do Pĝíhoda murmuris dankon. Poste ĝi ordonis: Foriru ne
 
 okulfrape kiel tiu, kiu posedas paperojn en la valoro de 8o.ooo. Li sukcesis eĉ pri tio. Tamen, kiam li estis jam en la
 
-turniĝanta pordo, li ne rezistis la tenton kaj returnis la okulojn al la oficisto, ĉar ŝajnis al li, ke lia rigardo trabruligas lian dorson. Efektive. La oficisto rigardis post lin. Eble li pririgardis liajn ir-uzitajn plandojn kaj lian franĝe ĉifonan pantalo-
-
-non. Nesciante kion li faru, li ekridetis al la oficisto, kiu post malgranda hezito, ŝajnis al li, reciprokis la rideton.
+turniĝanta pordo, li ne rezistis la tenton kaj returnis la okulojn al la oficisto, ĉar ŝajnis al li, ke lia rigardo trabruligas lian dorson. Efektive. La oficisto rigardis post lin. Eble li pririgardis liajn ir-uzitajn plandojn kaj lian franĝe ĉifonan pantalonon. Nesciante kion li faru, li ekridetis al la oficisto, kiu post malgranda hezito, ŝajnis al li, reciprokis la rideton.
 
 Fine li estis ekstere, kaj li preskaŭ ekĝemis: Mekanike li
 
@@ -8701,9 +8219,7 @@ manon …
 
 Jan ne plu iris en la ĉefhalon. Estis ekster liaj fortoj — eĉ se
 
-oni ne konsideras, ke li ĵetiĝus per tio kapantaŭen en la pereon. Dum kelkaj minutoj li amasigis kontraŭ si tiom da pruv-
-
-materialo! Du homoj havas la eblon de direkta atesto kontraŭ
+oni ne konsideras, ke li ĵetiĝus per tio kapantaŭen en la pereon. Dum kelkaj minutoj li amasigis kontraŭ si tiom da pruvmaterialo! Du homoj havas la eblon de direkta atesto kontraŭ
 
 li eĉ ne konsiderante, ke en Pragobanko la detektivo povis lin
 
@@ -8757,9 +8273,7 @@ okazintaĵoj. Trankvila domo, fermita fenestro de sinjorino
 
 Bednáĝ ; neniu preteriradisa sur la trotuaro … cetere de post
 
-la ago pasis nur ok horoj … Lia volo estis paralizita, li ne povis regi langon — nur la okulojn, la terure mirigitajn, timigi-
-
-tajn okulojn li arde boris en la detektivon.
+la ago pasis nur ok horoj … Lia volo estis paralizita, li ne povis regi langon — nur la okulojn, la terure mirigitajn, timigitajn okulojn li arde boris en la detektivon.
 
 ”Neniu murdinto kondutus alimaniere ol vi,” diris ankoraŭ
 
@@ -8780,9 +8294,7 @@ alrigardis nur duono da dekduo da personoj, kiel oni forveturigas Janon. Kaj tam
 
 **VI. **
 
-Tuj el la unuaj vortoj de la polica komisaro, kiu lin demandesploris, eksciis Jan, ke oni ankoraŭ ne havas kontraŭ li pruv-
-
-materialon. Oni lin kaptis, ĉar liaj oftaj rilatoj al la murditino ŝajnis suspektindaj. Ili provis fortimigi lin per krudeco, ili
+Tuj el la unuaj vortoj de la polica komisaro, kiu lin demandesploris, eksciis Jan, ke oni ankoraŭ ne havas kontraŭ li pruvmaterialon. Oni lin kaptis, ĉar liaj oftaj rilatoj al la murditino ŝajnis suspektindaj. Ili provis fortimigi lin per krudeco, ili
 
 traktis kiel pruvitan murdinton, kaj tuj poste ili turnis sin al
 
@@ -8802,9 +8314,7 @@ sufiĉe da forto, por ke li povu al ili ripetadi la saman sindefendon. Finfine i
 
 Je la dekunua ordonis fine la komisaro, lacigita mem pli ol
 
-Jan, ke oni lin forkonduku en la ĉelon. Estis malpura, malgranda kaj malgaja ejo. Kiu eniris, tiu havis la impreson, kva-
-
-zaŭ la vivo post li fermiĝus. La paŝoj sonis en la koridoro kiel
+Jan, ke oni lin forkonduku en la ĉelon. Estis malpura, malgranda kaj malgaja ejo. Kiu eniris, tiu havis la impreson, kvazaŭ la vivo post li fermiĝus. La paŝoj sonis en la koridoro kiel
 
 terbuloj falantaj sur ĉerkon.
 
@@ -8812,9 +8322,7 @@ Plej malbone estis, ke li trovis tie la mortintinon. ŝi penetris la aeron, kiun
 
 devis rigardi. ŝi estis nek batalema, nek terura — ŝi estis nur
 
-malgaja kaj silentema. Sed tio estis la plej turmenta. La suspektindulojn oni igas frakasi per silento kaj izoleco, kiuj el-
-
-premas el ili kiel hidraŭlika premilo la tutan kuraĝon. Jan vane penis pensi pri nenio kaj ekdormi. La mortintino flamis
+malgaja kaj silentema. Sed tio estis la plej turmenta. La suspektindulojn oni igas frakasi per silento kaj izoleco, kiuj elpremas el ili kiel hidraŭlika premilo la tutan kuraĝon. Jan vane penis pensi pri nenio kaj ekdormi. La mortintino flamis
 
 
 antaŭ liaj okuloj kiel vivanta flava punkto. Li estis blindigita
@@ -8827,9 +8335,7 @@ Sed li ne estis longe sola. Oni lin rapide rekondukis antaŭ
 
 la komisaron, kiu diris al li: ”Vi asertis, ke antaŭ la tria horo vi ne forlasis la ĉambron de via patrino. ĉu mi pravas?”
 
-La oficisto diris tion kun perfekta trankvilo, sed tio ne povis trompi la murdinton. Li divenis, ke la vendistino jam ek-
-
-parolis. La viro sin defendas, se oni lin atakas, kaj de sur Jan
+La oficisto diris tion kun perfekta trankvilo, sed tio ne povis trompi la murdinton. Li divenis, ke la vendistino jam ekparolis. La viro sin defendas, se oni lin atakas, kaj de sur Jan
 
 defalis ĉiu malforto.
 
@@ -8917,13 +8423,9 @@ oni lin antaŭvokis, ankoraŭ antaŭ ol li ekparolis, por ekscii,
 
 ĉu la virino sin jam anoncis. La oficisto estiĝis nervoza, ĉar la esplorado restis senrezulta, kvankam la gazetaro diskonigis la
 
-murdon. Li havis kontraŭ la akuzito neniom pli ol 1i jam sciigis al li. Tio sufiĉis plenigi lin per konvinkiĝo, ke Pĝíhoda es-
+murdon. Li havis kontraŭ la akuzito neniom pli ol 1i jam sciigis al li. Tio sufiĉis plenigi lin per konvinkiĝo, ke Pĝíhoda estas murdinto, sed por la tribunalo tio estis malmulte. Ne estis pli ol kelke da indicoj. Kun la progresado de la tago la mur-
 
-tas murdinto, sed por la tribunalo tio estis malmulte. Ne estis pli ol kelke da indicoj. Kun la progresado de la tago la mur-
-
-dinto reakiradis la kuraĝon. La tuta Praha jam scias el gazetoj, ke okazis besteca murdo kaj la kasisto tamen ne alkure-
-
-gas kun sia atesto … Oni trovis la gantojn en 1a banko, kaj
+dinto reakiradis la kuraĝon. La tuta Praha jam scias el gazetoj, ke okazis besteca murdo kaj la kasisto tamen ne alkuregas kun sia atesto … Oni trovis la gantojn en 1a banko, kaj
 
 tamen ili nenion eksuspektis — idiotoj! Eble kaŝis ilin la servisto kaj nun paradas per ili sur siaj honestaj manoj, se li ne
 
@@ -8970,9 +8472,7 @@ murmuris Jan.
 
 ”Jes.” Tio eksonis kiel bato de sonorilo. ”Mi rekonas lin
 
-nepre certe, mi atentis lin, ĉar li havis tiom da havaĵo, kvankam li estis malriĉe vestita — kaj krome li kondutis embara-
-
-se.”
+nepre certe, mi atentis lin, ĉar li havis tiom da havaĵo, kvankam li estis malriĉe vestita — kaj krome li kondutis embarase.”
 
 ”Se vi ne konas tiun sinjoron, eble vi konos tion ĉi,” daŭrigis dolĉe la komisaro.
 
@@ -8996,22 +8496,15 @@ diris la komisaro kontente. ”Mi eĉ nenion alian atendis.” Subite li forlasi
 
 ankoraŭ havas kuraĝon por kontesti! Rigardu, kiel la pruvmaterialo fermiĝas ĉirkaŭ vi ringon, el kiu vi ne eskapos. Oni
 
-vidis vin antaŭ la pordo de la murditino, vi volis vendi la valorpaperojn, kiuj estis al ŝi forrabitaj, la gantoj kun sangma-
-
-
-kuloj, la gantoj, kiujn la murdinto en tipa ekscitiĝo forgesis en la banko, konvenas al via mano — kaj vi ankoraŭ kontestas!
+vidis vin antaŭ la pordo de la murditino, vi volis vendi la valorpaperojn, kiuj estis al ŝi forrabitaj, la gantoj kun sangmakuloj, la gantoj, kiujn la murdinto en tipa ekscitiĝo forgesis en la banko, konvenas al via mano — kaj vi ankoraŭ kontestas!
 
 ”Mi estas senkulpa,” li flustris. ”Bone — se eĉ tio ne sufiĉas,
 
 por ke vi moliĝu, pruvos vian faron via viktimo.” Kaj kiam li
 
-fiksis jam sur lin frenezajn okulojn, li diris: ”Ni vntraŭstarigos al sinjoro Bednáĝ , apenaŭ ŝi almenaŭ iomete refor-
+fiksis jam sur lin frenezajn okulojn, li diris: ”Ni vntraŭstarigos al sinjoro Bednáĝ , apenaŭ ŝi almenaŭ iomete refortiĝos. Mi esperas, ke tio okazos dum tri tagoj.” ”ĉu ŝi ne estas, ŝi ne es-tas mor-ta?” li ekbalbutis kaj svene kolapsis.
 
-tiĝos. Mi esperas, ke tio okazos dum tri tagoj.” ”ĉu ŝi ne estas, ŝi ne es-tas mor-ta?” li ekbalbutis kaj svene kolapsis.
-
-Tri tagoj plimultiĝis ĝis ok, kvazaŭ estus destinite, ke li travivu ankoraŭ pli terurajn suferojn. Fine oni sciigis al li: ”Pre-
-
-paru vin, vi veturos en malsanulejon.” Oni sidigis lin en fermitan aŭtomobilon, kiu rapide ekveturis. Kiel li estus volin-
+Tri tagoj plimultiĝis ĝis ok, kvazaŭ estus destinite, ke li travivu ankoraŭ pli terurajn suferojn. Fine oni sciigis al li: ”Preparu vin, vi veturos en malsanulejon.” Oni sidigis lin en fermitan aŭtomobilon, kiu rapide ekveturis. Kiel li estus volin-
 
 ta bremsi ĝiajn radojn! La terura momento, kiam li devos rigardi al tiu, kiun li estis murdonta, proksimiĝis kun terura
 
@@ -9031,10 +8524,7 @@ Jan minacis fari la samon. La komisaro sarkasme komandis:
 
 ”Iraĉu!” A˛, kiel li malamis lin! Li havis ankoraŭ iomete da
 
-forto por malami; li malamis ĉiun, kiu ne devis iri al la mortintino, la tutan hordon, kiu lin ĉirkaŭis kiel sekvantaro gran-
-
-
-dan sinjoron. Tiu ĉi sento helpis lin deŝuti la svenigan teruron kaj li faris kun sufiĉa sinrego tiujn kelkajn paŝojn. Homoj
+forto por malami; li malamis ĉiun, kiu ne devis iri al la mortintino, la tutan hordon, kiu lin ĉirkaŭis kiel sekvantaro grandan sinjoron. Tiu ĉi sento helpis lin deŝuti la svenigan teruron kaj li faris kun sufiĉa sinrego tiujn kelkajn paŝojn. Homoj
 
 rigardegis lin kiel sovaĝan beston. Revenis al li tiu flegma
 
@@ -9060,9 +8550,7 @@ virino. La virino ne toleras rigardi perfortaĵon. ŝi forgesas pro
 
 mem.
 
-Kaj Jan fiksis siajn pezajn okulojn al tiu hela grizo, kiu formis du kernojn de malgaja bandaĝbulo. Tiu bandaĝo reme-
-
-morigis lin pri la ĉemizo, per kiu li vindis la kapon de la murditino. Jen, li perdis sian provokemon kaj teruro lin ekregis:
+Kaj Jan fiksis siajn pezajn okulojn al tiu hela grizo, kiu formis du kernojn de malgaja bandaĝbulo. Tiu bandaĝo rememorigis lin pri la ĉemizo, per kiu li vindis la kapon de la murditino. Jen, li perdis sian provokemon kaj teruro lin ekregis:
 
 li perdis ankaŭ la konscion pri sia ĉirkaŭaĵo. ŝajnis al li, ke 1i estas kun ŝi en la manĝoĉambro kaj per la grizaj okuloj ŝi sekvas sarkasme lian agadon. Li volis ion diri, li volis silentigi per granda peto tiujn okulojn, sed sono ne transpaŝis liajn lipojn
 
@@ -9090,15 +8578,11 @@ Sed tio ja estis ekskludita: Neniam estis murdo pli fidinde
 
 pruvita. Cetere, se la pruvmaterialo ankoraŭ ŝajnis nesufiĉa,
 
-oni nur rigardu lin: ĉu li jam baldaŭ teren falos kaj en terura turmento, kiu scias frakasi eĉ plej obstinan cinismon, ek-
-
-parolos sian konfeson, sian mortigan kaj ardan malpeziĝon,
+oni nur rigardu lin: ĉu li jam baldaŭ teren falos kaj en terura turmento, kiu scias frakasi eĉ plej obstinan cinismon, ekparolos sian konfeson, sian mortigan kaj ardan malpeziĝon,
 
 por ke li ne disflugu kiel eksplodaĵo, elradikigita el sia substanco per tiu ĉi miriga turno de la kontraŭstarigo.
 
-Ho, kiel Jan vere eksopiregis tiun malpeziĝon! Do, oni lndamnu al puno, kiun ili bontrovos — sed ĉu ankaŭ murdinto ne havas rajton je certa kompato? Aŭ, ĉu permesita pu-
-
-no estas tiu ĉi hontigo senmezura kaj senfina, ĉe kiu la animo spasme baraktas pli ol vermo; tiu ĉi redukto de homo ĝis
+Ho, kiel Jan vere eksopiregis tiun malpeziĝon! Do, oni lndamnu al puno, kiun ili bontrovos — sed ĉu ankaŭ murdinto ne havas rajton je certa kompato? Aŭ, ĉu permesita puno estas tiu ĉi hontigo senmezura kaj senfina, ĉe kiu la animo spasme baraktas pli ol vermo; tiu ĉi redukto de homo ĝis
 
 je unu senso, kiu nepriskribeble doloras kaj deliras en nelimigita turmento? Homoj! defendu min! volis Jan krii, kaj li estus
 
@@ -9113,9 +8597,7 @@ timo pri tio, ke li perdos la ĉasaĵon, ĝis tiu ĉi momento jam
 certan, ne scietante, ke li troviĝas sur rando de plej perfekta
 
 
-triumfo. Li — unusola krom la murdinto — divenis, ke la maljunulino ne estas freneza, escepte se certa grado de kompa-
-
-temo estas frenezo. ŝi pardonos lin kaj al li eskapos pruvita
+triumfo. Li — unusola krom la murdinto — divenis, ke la maljunulino ne estas freneza, escepte se certa grado de kompatemo estas frenezo. ŝi pardonos lin kaj al li eskapos pruvita
 
 murdinto kaj kun li, ankaŭ la flata laŭdo de la superuloj. Li ne
 
@@ -9180,9 +8662,7 @@ kelkaj tagoj, post kiam ŝi resaniĝos, parolos alimaniere.”
 
 Oni rekondukis Janon en lian ĉelon, sed nur por nelonge: La
 
-komisaro, fininte la provizoran enketon, transdonis la malliberulon al la tribunalo. La nova inkvizitoro tuj ekhavis kon-
-
-vinkiĝon pri la kulpo de Jan kaj eldiris la opinion, ke estis
+komisaro, fininte la provizoran enketon, transdonis la malliberulon al la tribunalo. La nova inkvizitoro tuj ekhavis konvinkiĝon pri la kulpo de Jan kaj eldiris la opinion, ke estis
 
 nesingarde kontraŭstarigi la murdinton al la viktimo, se ŝi
 
@@ -9190,13 +8670,9 @@ ankoraŭ ne estis sufiĉe resaniĝinta. Eble ŝi havas truon en
 
 memoro, eble ŝi ne estis ankoraŭ respondeca. Eĉ tion li ne
 
-ekskludis, ke ŝi estis sub hipnota influo de Pĝíhoda. Li decidiĝis procedi singarde kaj traktis Janon kiel pruvitan mur-
+ekskludis, ke ŝi estis sub hipnota influo de Pĝíhoda. Li decidiĝis procedi singarde kaj traktis Janon kiel pruvitan murdinton. Sed poste, tuj post la unua esplordemando de sinjorino Bednáĝ , fariĝis al li klara, ke la maljunulino estis nek
 
-dinton. Sed poste, tuj post la unua esplordemando de sinjorino Bednáĝ , fariĝis al li klara, ke la maljunulino estis nek
-
-nerespondeca, nek senfortiĝinta, nek forgesema — ke ŝi, simple pro ia, por li tute nekomprenebla motivo, volas savi Ja-
-
-non. ŝi respondadis tute klare, ŝi ree kontestis la krimaŭtorecon de Jan kaj ŝi eĉ priskribis la supozitan murdinton: Estis
+nerespondeca, nek senfortiĝinta, nek forgesema — ke ŝi, simple pro ia, por li tute nekomprenebla motivo, volas savi Janon. ŝi respondadis tute klare, ŝi ree kontestis la krimaŭtorecon de Jan kaj ŝi eĉ priskribis la supozitan murdinton: Estis
 
 viro, kiun ŝi ne konis kaj kiu venis pretekstante, ke li trans
 
@@ -9224,9 +8700,7 @@ nombro da motivoj, kiuj lin igus konfesi, estis ankaŭ por kontestado.
 
 Sed la juĝisto rapidis ekspluati ŝian konfuzon kaj ege ŝin
 
-atakis: ”Rigardu: Tio ja tute ne estas bagatelo! ĉu vi akceptadis multe da vizitoj? Ne, do vidu, vi devas do memorfiksi ti-
-
-ujn kelkajn, kiujn vi travis dum semajno. Penu nur rememori!
+atakis: ”Rigardu: Tio ja tute ne estas bagatelo! ĉu vi akceptadis multe da vizitoj? Ne, do vidu, vi devas do memorfiksi tiujn kelkajn, kiujn vi travis dum semajno. Penu nur rememori!
 
 … ”
 
@@ -9245,9 +8719,7 @@ li estis ĉe mi tiun antaŭtagmezon … Li vizitadis min preskaŭ
 
 ”Se li tion asertas,” interrompis ŝi rapide lian parolon ruĝiĝante, ”do pravas certe li kaj ne mi, malsana kaj senfortiĝinta!
 
-Jes, mi rememoras: tiun tagon li preterlasis la viziton. Cetere, tio ja ne gravas, ĉar mi jam priskribis al vi la veran mur-
-
-dinton.”
+Jes, mi rememoras: tiun tagon li preterlasis la viziton. Cetere, tio ja ne gravas, ĉar mi jam priskribis al vi la veran murdinton.”
 
 ”Ho jes, tio gravas,” li kontraŭdiris. ”Mi ja ne povas konvinki vin, ke estis li, kiu donis al vi la baton, sed li tamen povis esti kunkulpulo de tiu fihomo. Pĝíhoda estis komplotinta
 
@@ -9304,9 +8776,7 @@ inter li kaj la maljunulino subite estiĝis interkompreno: ”tamen ne bonvolu f
 
 nia interparolo. Ke por li, tiu ĉi kaj ĉiu alia via plano estus
 
-senutila. ĉu vi komprenas? Ke li stupide, kiel nur la fiuloj povas, daŭros kontesti ĉion, kio atestas kontraŭ li. Ke li por ne-
-
-nia prezo kuraĝus konfesi sian viziton en la banko. Se mi diros al li: Eble la sinjorino donis al vi tiujn valorpaperojn, por ke vi ilin monŝanĝu — li kontestos ankaŭ tion, li devos tion
+senutila. ĉu vi komprenas? Ke li stupide, kiel nur la fiuloj povas, daŭros kontesti ĉion, kio atestas kontraŭ li. Ke li por nenia prezo kuraĝus konfesi sian viziton en la banko. Se mi diros al li: Eble la sinjorino donis al vi tiujn valorpaperojn, por ke vi ilin monŝanĝu — li kontestos ankaŭ tion, li devos tion
 
 kontesti opiniante tion kaptilo; eĉ se oni ne konsideras, kie li
 
@@ -9331,13 +8801,9 @@ praktike la sama.” Kaj kiam la maljunulino fiksis al li siajn
 
 konfuzitajn okulojn, li denove levis la ŝultrojn. ”Tio ja estas
 
-tute klara: Oni vidis lin antaŭ via pordo, li penis vendi la rabitajn valorpaperojn kaj havis sur la manoj gantojn kun ma-
+tute klara: Oni vidis lin antaŭ via pordo, li penis vendi la rabitajn valorpaperojn kaj havis sur la manoj gantojn kun makuloj de via sango. Se li ne estis nepre murdinto, li estis certe almenaŭ kunkulpulo, li certe estis interkonsentinta kun la
 
-kuloj de via sango. Se li ne estis nepre murdinto, li estis certe almenaŭ kunkulpulo, li certe estis interkonsentinta kun la
-
-murdinto. Finfine li fartos same, kvazaŭ li estus rekta murdinto, ĉar ĉiu asizo kredos, ke li sendis sian kunkulpulon ti-
-
-mante iri mem.”
+murdinto. Finfine li fartos same, kvazaŭ li estus rekta murdinto, ĉar ĉiu asizo kredos, ke li sendis sian kunkulpulon timante iri mem.”
 
 La maljunulino ĝisgrize paliĝis de teruro pro la senkompatemo, kiu jam preskaŭ fermis la maŝon ĉirkaŭ la kolo de tiu,
 
@@ -9399,15 +8865,11 @@ la malliberejo li iom post iom forgesis la malbonajn flankojn
 
 de sia lasta ekzisto: despli multe li avidis la vivon. ĉiu unuopa agrablaĵo de la vivo brilis al 1i en lumo preskaŭ fabela.
 
-Se li povus iam eliri sur la straton! Kaj fumi … Li malrapide forgesadis pri la krimo, kiun li faris, ŝajnis al li, ke la afero ne estis tiel malbona, se sinjorino Bednáĝ al li povis pardo-
-
-ni. Lia vivo koncentriĝis je la momento, kiam li forlasos la
+Se li povus iam eliri sur la straton! Kaj fumi … Li malrapide forgesadis pri la krimo, kiun li faris, ŝajnis al li, ke la afero ne estis tiel malbona, se sinjorino Bednáĝ al li povis pardoni. Lia vivo koncentriĝis je la momento, kiam li forlasos la
 
 ĉelon por foriri en la liberon, kiu por malriĉa homo eble estas nigra kiel pano, sed ĉiam ankoraŭ bongusta. Eskapi: — tio
 
-fariĝis lia manio. Li sekvis ĝin certe kaj singarde: Li havis sufiĉe da tempo por bone pripensi ĉiun paŝon. Ju pli oni lin ata-
-
-kis, des pli li fariĝis decida ne kapitulaci kaj procedi racie.
+fariĝis lia manio. Li sekvis ĝin certe kaj singarde: Li havis sufiĉe da tempo por bone pripensi ĉiun paŝon. Ju pli oni lin atakis, des pli li fariĝis decida ne kapitulaci kaj procedi racie.
 
 Estis precipe la malfacilaj, penaj, timoplenaj studoj de la mieno de l’ enketa juĝisto. Tiu estis tute alia ol la sangvina kaj
 
@@ -9426,9 +8888,7 @@ Li ja estis dekoble trafita je mensogo. ĉiuj liaj ellaboritaj
 planoj frakasiĝis kiel ovoŝeloj per du cirkonstancoj: unue, per
 
 
-la sentemperamenta netrapenetreblo de la juĝisto. Kaj poste per tio, ke li ne kapablis diveni, kion la juĝisto ellogis el la maljuna sinjorino. Ekzistis centoj da eblecoj; li havis la mis-
-
-ŝancon, ke li bazis siajn planojn ĉiam sur tiuj, kiuj ne efektiviĝis. En sia senhelpeco li kontestis vere blinde ĉion, eĉ tion kion oni pruvis al li. Li kontestis obstinege la viziton en la
+la sentemperamenta netrapenetreblo de la juĝisto. Kaj poste per tio, ke li ne kapablis diveni, kion la juĝisto ellogis el la maljuna sinjorino. Ekzistis centoj da eblecoj; li havis la misŝancon, ke li bazis siajn planojn ĉiam sur tiuj, kiuj ne efektiviĝis. En sia senhelpeco li kontestis vere blinde ĉion, eĉ tion kion oni pruvis al li. Li kontestis obstinege la viziton en la
 
 banko, li malkonfesis, ke tiu tagon li estis ĉe sinjorino Bednáĝ
 
@@ -9597,9 +9057,7 @@ skribite: Li ŝtelis! Li havas en la mano valorpaperojn, kiujn li
 
 ŝtelis! Mi ne sciis kion mi faras … Nur tion mi sciis, ke mi
 
-devas seniĝi de tio … Antaŭ la banko Union estis cindroveturigistoj envagonantaj ladajn ujojn kun balaaĵo. Mi levis kov-
-
-rilon kaj senigis min de tio. Poste mi iris hejmen. Mi ne kuraĝis viziti sinjorinon Bednáĝ . Mi timis, ke ŝi ekkonos ĉe mi,
+devas seniĝi de tio … Antaŭ la banko Union estis cindroveturigistoj envagonantaj ladajn ujojn kun balaaĵo. Mi levis kovrilon kaj senigis min de tio. Poste mi iris hejmen. Mi ne kuraĝis viziti sinjorinon Bednáĝ . Mi timis, ke ŝi ekkonos ĉe mi,
 
 ke mi volis ŝteli. Tiam oni arestis min … Se tiu homo ne estus
 
@@ -9612,9 +9070,7 @@ min. Tial mi mensogis …”
 
 **XI. **
 
-Kvankam la mensoga historiaĵo, kiun Jan elpensis, igis preskaŭ vomi la juĝistojn kaj la asizanojn, oni ne povis ln-
-
-damni pro pli ol ŝtelo, ĉar sinjorino Bednáĝ ĵuratestis ĉion,
+Kvankam la mensoga historiaĵo, kiun Jan elpensis, igis preskaŭ vomi la juĝistojn kaj la asizanojn, oni ne povis lndamni pro pli ol ŝtelo, ĉar sinjorino Bednáĝ ĵuratestis ĉion,
 
 kion ŝi dum la enketo eldiris. La Justeco ree devis toleri, ke ĝi rolis malindan farson; surpriza estis nur tio, ke nun ĝi estis
 
@@ -9628,9 +9084,7 @@ nenatura aŭ supernatura, kio intermetiĝis en la mekanisman
 
 procedon de la Juro. Kaj li ne sciis certe, ĉu estas tio aŭ tio ĉi, kaj tial li silentis. Cetere, la tribunalo senhezite aplikis por Jan la plejeble altan puntarifon.
 
-Dum la tuta daŭro, kiam Jan pasis la puntempon, li ne suferis konsciencriproĉojn. La puno, eĉ se ĝi estis nur fragmen-
-
-to de tiu, el kiu li eskapis, estis tamen puno. Kun la tuta pezo, krudeco kaj liberiga esenco. Sed poste li suferis pro la puno,
+Dum la tuta daŭro, kiam Jan pasis la puntempon, li ne suferis konsciencriproĉojn. La puno, eĉ se ĝi estis nur fragmento de tiu, el kiu li eskapis, estis tamen puno. Kun la tuta pezo, krudeco kaj liberiga esenco. Sed poste li suferis pro la puno,
 
 li interne ribelis kontraŭ ĝi, persvadante sin, ke sian kulpon
 
@@ -9661,17 +9115,13 @@ homoj, kiuj facilege solvas problemojn, precipe ne depost tiuj
 
 monatoj, kiujn li pasigis en la malliberejo. Do li unue diradis:
 
-”Kio ja! ŝi certe mortis intertempe. Li deziris, ke ŝi estu mortinta, ĉar proksimiĝis momento, kiu lin starigos antaŭ la deci-
-
-don. Post nelonge restos al li nenio ol konsideri ŝian monon
+”Kio ja! ŝi certe mortis intertempe. Li deziris, ke ŝi estu mortinta, ĉar proksimiĝis momento, kiu lin starigos antaŭ la decidon. Post nelonge restos al li nenio ol konsideri ŝian monon
 
 kiel la unusolan monon kiun li povas havi. Alproksimiĝos la
 
 vojdisiro por la decidiĝo de la murdinto. La nebuloj efikis
 
-pereige sur lian organismon, kiu en la malliberejo dekutimigis la frotojn de l’ vivo. Li suferis febrojn kaj tiam li frostotremis en luita ĉambreto, deliris, kaj lia ĉambroposedantino ve-
-
-kiĝadis kaj venadis lin trankviligi.
+pereige sur lian organismon, kiu en la malliberejo dekutimigis la frotojn de l’ vivo. Li suferis febrojn kaj tiam li frostotremis en luita ĉambreto, deliris, kaj lia ĉambroposedantino vekiĝadis kaj venadis lin trankviligi.
 
 Okaze de unu tia trankviligado ŝi restis jam en lia lito: ŝi
 
@@ -9700,9 +9150,7 @@ ke oni min ankoraŭ spionas … ”
 
 scivolemon. Cetere tio estis al li agrabla: restis en li tamen io nesolvita kaj li volis likvidi tion.
 
-Anjo aŭskultis la tutan historiaĵon kaj rimarkis: ”Mi neniam estus kredinta, ke tia virino, kiel la maljuna sinjorino, po-
-
-vas ekzisti.”
+Anjo aŭskultis la tutan historiaĵon kaj rimarkis: ”Mi neniam estus kredinta, ke tia virino, kiel la maljuna sinjorino, povas ekzisti.”
 
 Tio estis ĉio, ĉar ŝi poste vendis la ringon kaj poste aliajn
 
@@ -9773,9 +9221,7 @@ ploru, trovante nenion pli kruela ol la ploro?
 
 Kvietaj viroj, kiuj povas revi pri siaj fianĉinoj sidante en
 
-apogseĝoj kaj de momento al momento aranĝante la kovrilon sur siaj genuoj, malfacile komprenus tian kvanton da fu-
-
-riozado. Mankas eĉ nomo por ĝi, ĉar ĉiuj nomoj, kiujn oni al
+apogseĝoj kaj de momento al momento aranĝante la kovrilon sur siaj genuoj, malfacile komprenus tian kvanton da furiozado. Mankas eĉ nomo por ĝi, ĉar ĉiuj nomoj, kiujn oni al
 
 ĝi donis, ne enhavas la esencon de tiu ĉi brulado, nek la kernon de la flamo.
 
@@ -9800,9 +9246,7 @@ pliperfektiĝas dum miljaroj. Jen medikamento kontraŭ fihometoj fuŝludantaj pe
 
 En sabato, la lastan novembran tagon, la geamantoj estis
 
-forveturantaj per la orienta rapidvagonaro. Malrapide alproksimiĝis la noktomezo. Nuboj kaj lunlumigata pejzaĝo turni-
-
-ĝadis, superŝutata de rapidegantaj fajreroj. Pluvo plaŭdis sur
+forveturantaj per la orienta rapidvagonaro. Malrapide alproksimiĝis la noktomezo. Nuboj kaj lunlumigata pejzaĝo turniĝadis, superŝutata de rapidegantaj fajreroj. Pluvo plaŭdis sur
 
 vitro de la fenestro kaj post nelonge reaperis denove la luno.
 
@@ -9816,9 +9260,7 @@ per unu penso ili ne ekmemoris tion, kio en nuna horo okazas en la patrina domo.
 
 ekvidis. La amo superregis min kaj malbone mi parolis dum
 
-niaj rendevuoj. Tiam la unuan fojon aperis en mia kapo hezitemo. Antaŭe mi neniam cerbumadis, nek timis, sed vi su-
-
-gestiis timon al mi. Vi ĵetis ombron en mian animon kaj samtempe vi vekis la kuraĝon, kiu ripetas: Agu! Ekprenni la ma-
+niaj rendevuoj. Tiam la unuan fojon aperis en mia kapo hezitemo. Antaŭe mi neniam cerbumadis, nek timis, sed vi sugestiis timon al mi. Vi ĵetis ombron en mian animon kaj samtempe vi vekis la kuraĝon, kiu ripetas: Agu! Ekprenni la ma-
 
 
 non de la plej bela knabino, ĉar atendi signifas esti maljuna.
@@ -9861,14 +9303,9 @@ estas, la estro de ŝia intelekto, la estaĵo, kiun ni fidas, okazis kio ajn.
 
 En la kupeo de la vagono ne estis aliaj pasaĝeroj kaj la geamantoj ĉirkaŭprenis sin fervore.
 
-Ili, kiuj eniras ekstazon pro tuŝo de fingroj, geamantoj sufokiĝantaj pro pasio, geamantoj plorantaj pro pasio, neaman-
+Ili, kiuj eniras ekstazon pro tuŝo de fingroj, geamantoj sufokiĝantaj pro pasio, geamantoj plorantaj pro pasio, neamantoj en ĉi tiu soleco, dum nokto, tra kiu la rapidvagonaro skizas estingiĝantan linion, geamantoj, kies kapojn alproksimi-
 
-toj en ĉi tiu soleco, dum nokto, tra kiu la rapidvagonaro skizas estingiĝantan linion, geamantoj, kies kapojn alproksimi-
-
-gas la spirito de la vivanta mondo, geamantoj aŭdantaj voĉojn, kiuj krias de profundo kaj de altaĵoj, ke la amo sen-
-
-
-vualiĝu sian misteron kaj ke la amantino disligu la zonon de
+gas la spirito de la vivanta mondo, geamantoj aŭdantaj voĉojn, kiuj krias de profundo kaj de altaĵoj, ke la amo senvualiĝu sian misteron kaj ke la amantino disligu la zonon de
 
 sia vestaĵo, geamantoj, apenaŭa lernanto kaj apenaŭa lernantino de la instruo, kiu iam skuegis viajn ostojn, ĉu ili estus
 
@@ -9882,9 +9319,7 @@ kvazaŭ parolus buŝo el malproksimo. Nenio povas doni pli
 
 plenan eksciton ol ĉi tiu nokto de geamantoj, kiu rapide pasis
 
-dum volupto, dum la balancoj, skuado kaj saltetoj de la vagono, dum lumis sleloj kaj terurita lumeto de vilaĝo, flugan-
-
-ta preter la fenestro kaj malaperanta.
+dum volupto, dum la balancoj, skuado kaj saltetoj de la vagono, dum lumis sleloj kaj terurita lumeto de vilaĝo, fluganta preter la fenestro kaj malaperanta.
 
 Jam tagiĝis kaj Jonjo ne povis ankoraŭ malproksimigi siajn
 
@@ -9894,15 +9329,11 @@ tago surprizis ilin, kiel surprizas edzo adultan edzinon kaj
 
 deloganton.
 
-Tuj poste la vagonaro eniris stacion kaj bruego malligis iliajn fingrojn. Jonjo aranĝis siajn harojn kaj rigardis en spe-
-
-guleton, kiun ŝi havigis al si ankoraŭ antaŭ forvojaĝo. ŝi aranĝis sian vestaĵon, vidante, ke multo ne plu estos riparebla. La
+Tuj poste la vagonaro eniris stacion kaj bruego malligis iliajn fingrojn. Jonjo aranĝis siajn harojn kaj rigardis en speguleton, kiun ŝi havigis al si ankoraŭ antaŭ forvojaĝo. ŝi aranĝis sian vestaĵon, vidante, ke multo ne plu estos riparebla. La
 
 vestaĵo estis disŝirita kaj ĉifita tro multe.
 
-”Ne koleru,” diris Tomaso kaj tiam ŝi respondis erarparole. Dum unu sola nokto ŝi eble forgesis ĉinujn vortojn, neu-
-
-zatajn en parolo inter geamantoj.
+”Ne koleru,” diris Tomaso kaj tiam ŝi respondis erarparole. Dum unu sola nokto ŝi eble forgesis ĉinujn vortojn, neuzatajn en parolo inter geamantoj.
 
 La vagonaro haltis kaj preter la fenestroj kuretis konduktoroj kaj kelneroj disportantaj manĝaĵojn. Tiu ĉi matenmanĝo
 
@@ -10290,13 +9721,9 @@ mastrinoj en pankorboj sur la urboplaco de Sankta Jakobo.
 ĉar li nenion havis, la mezuro de lia feliĉo estis granda.
 
 
-Sed jen unu grava malhelpaĵo: la malgranda Hanĉjo ne havis ĉe sia disŝirita jako kaj ĉe ĉarpiigita pantalono eĉ unu bu-
+Sed jen unu grava malhelpaĵo: la malgranda Hanĉjo ne havis ĉe sia disŝirita jako kaj ĉe ĉarpiigita pantalono eĉ unu butonon. Jakon kaj pantalonon li ricevis de bonaj homoj, sed vi
 
-tonon. Jakon kaj pantalonon li ricevis de bonaj homoj, sed vi
-
-ja scias, ke ankaŭ la bonaj homoj ne donas sian multvaloraĵon. Tial, kiam li ĝin ricevis de ili donace, ĝi estis jam mul-
-
-te eluzita kaj ĉiuj butonoj estis for. La bonfarantoj, kiuj donis al li la vestaĵon, ne pensis, ke tia malgranda knabo bezonas
+ja scias, ke ankaŭ la bonaj homoj ne donas sian multvaloraĵon. Tial, kiam li ĝin ricevis de ili donace, ĝi estis jam multe eluzita kaj ĉiuj butonoj estis for. La bonfarantoj, kiuj donis al li la vestaĵon, ne pensis, ke tia malgranda knabo bezonas
 
 butonojn. Sufiĉe, ke ili kovris lian nudecon. Ankaŭ Hanĉjo
 
@@ -10343,9 +9770,7 @@ memkonfido, tuta forto. La sopirata butono komencis danci
 
 antaŭ liaj okuloj kun ĉiuj miraklaj ecoj. Precipe kiam li preteriris la butikon de butonfaristo, kie en elmontra ŝranko estis
 
-multaj amasoj da diversaj butonoj. Jen estis unuj por soldatuniformoj, aliaj por civilvestaĵoj. Unuj tute orumitaj kun be-
-
-laj engravuritaj literoj, aliaj por maristoj kun bluetanta brilo
+multaj amasoj da diversaj butonoj. Jen estis unuj por soldatuniformoj, aliaj por civilvestaĵoj. Unuj tute orumitaj kun belaj engravuritaj literoj, aliaj por maristoj kun bluetanta brilo
 
 de maro. Sur iuj estis kvar videblaj truoj, sur aliaj la truoj estis kaŝitaj sub brilanta metala supraĵo. Super ĉiuj brilis vico de grandaj perlamotaj butonoj, kiuj altiris la okulojn de Hanĉjo
 
@@ -10377,9 +9802,7 @@ ke li ekvidis sur la strato knabineton, kiu sur la mantelo havis ĝuste tian bel
 
 butiko. Sed ne nur tion atentis Hanĉjo, li rimarkis ankaŭ, ke
 
-la bela butono nur pendas sur fadeno, kaj ke ĝi baldaŭ deŝiriĝos. Lia koro ektremis ekpensante, ke la knabineto ĝin po-
-
-vus perdi kaj li trovi.
+la bela butono nur pendas sur fadeno, kaj ke ĝi baldaŭ deŝiriĝos. Lia koro ektremis ekpensante, ke la knabineto ĝin povus perdi kaj li trovi.
 
 Jen estus la fino de liaj suferoj. Jam morgaŭ li povus ja havi
 
@@ -10389,9 +9812,7 @@ Tial nerimarkite li turniĝis sekvante ŝin. Kion li tiom deziris, tio ankaŭ ok
 
 de malalta domo, la butono deŝiriĝis kaj restis kuŝanta sur la
 
-pavimo, kaj ŝi ne rimarkis tion. ŝi estis ja tre neatentema knabino, se ni konsideras, ke tio estis la sola butono, kiun ŝi ha-
-
-vis, kaj ke pro ĝia perdo ŝi estis senigita de ĉiu feliĉo, kiu al ĝi estis alligita.
+pavimo, kaj ŝi ne rimarkis tion. ŝi estis ja tre neatentema knabino, se ni konsideras, ke tio estis la sola butono, kiun ŝi havis, kaj ke pro ĝia perdo ŝi estis senigita de ĉiu feliĉo, kiu al ĝi estis alligita.
 
 Hanĉjo ĝojkriis. Singardeme li levis la butonon kaj tenis ĝin
 
@@ -10401,9 +9822,7 @@ kaŝis ĝin en poŝon kaj ĉirkaŭrigardis.
 
 La knabineto eniris nenion rimarkinte.
 
-Hanĉjo malaperis ĉe la plej proksima stratangulo. Atenteme li transportis ĝin hejmen. Li demetis la jakon kaj elprun-
-
-tis kudrilon. Fadenon li eltiris el la ĉifonoj, sur kiuj li dormadis kaj tuj li komencis la alkudradon por esti preta antaŭ krepuskiĝo.
+Hanĉjo malaperis ĉe la plej proksima stratangulo. Atenteme li transportis ĝin hejmen. Li demetis la jakon kaj elpruntis kudrilon. Fadenon li eltiris el la ĉifonoj, sur kiuj li dormadis kaj tuj li komencis la alkudradon por esti preta antaŭ krepuskiĝo.
 
 Sed tiam li ion ekmemoris. Li memoris la knabineton, kiu
 
@@ -10509,17 +9928,13 @@ al mi butonon.”
 
 edzino de la kamentubisto, ”sed mi donos al vi tagmanĝon.”
 
-Kaj ili donis. Ili lokis lin ĉe tablo kaj ili igis lin manĝi plenan teleron da supo. Unuflanke sidis la sinjoro kamentubis-
-
-to — jam lavita kaj pura — sur alia flanko la mastrino kaj kontraŭ li Lida, kiu hieraŭ perdis la butonon.
+Kaj ili donis. Ili lokis lin ĉe tablo kaj ili igis lin manĝi plenan teleron da supo. Unuflanke sidis la sinjoro kamentubisto — jam lavita kaj pura — sur alia flanko la mastrino kaj kontraŭ li Lida, kiu hieraŭ perdis la butonon.
 
 Ili donis al li bonajn kaj afablajn demandojn. Kaj Hanĉjo
 
 respondis. Dum sia tuta vivo li ne parolis tiel multe kiel ĉiokaze. ĉion li rakontis, kiel soleca li estas, kiel li deziris esti feliĉa, kiel li serĉis butonon kaj kiel ĉio finiĝis.
 
-La sinjoro kamentubisto kaj lia edzino ridetis. Lida rigardis lin per seriozaj kaj admirantaj okuloj kaj la supo vaporfu-
-
-mis kaj odoris kiel incenso en preĝejo.
+La sinjoro kamentubisto kaj lia edzino ridetis. Lida rigardis lin per seriozaj kaj admirantaj okuloj kaj la supo vaporfumis kaj odoris kiel incenso en preĝejo.
 
 ”Vi plaĉas al mi, knabo,” diris fine la kamentubisto, ”kaj se
 
@@ -10535,9 +9950,7 @@ eniris ne en la stomakon, sed rekte en la koron.
 
 Hanĉjo lernis esti kamentubisto.
 
-Esti kamentubisto signifas feliĉigi homojn. Sed kamentubisto ne povas partopreni feliĉon pere de butono. ĉar li feli-
-
-ĉon kunportas, li ĝin ne povas ĝui.
+Esti kamentubisto signifas feliĉigi homojn. Sed kamentubisto ne povas partopreni feliĉon pere de butono. ĉar li feliĉon kunportas, li ĝin ne povas ĝui.
 
 Sed Hanĉjo ne rimarkis, ke li estas esceptita el tiu favoro
 
@@ -10575,9 +9988,7 @@ same kiel ĉiu alia kamentubisto, sed li havas poŝojn plenajn
 
 de butonoj kaj li donas ilin al ĉiu, al kies jako ili mankas, ĉar li ne volas porti la feliĉon nur al unuj kaj al aliaj ne.
 
-Esti kamentubisto signifas feliĉigi homojn, kiuj havas butonojn. Kiam ĉiuj homoj havos butonojn, tiam ĉiuj estos feli-
-
-ĉaj.
+Esti kamentubisto signifas feliĉigi homojn, kiuj havas butonojn. Kiam ĉiuj homoj havos butonojn, tiam ĉiuj estos feliĉaj.
 
 1922.
 
@@ -10717,9 +10128,7 @@ punkton, de kiu li estus povinta almenaŭ por momento rigardi ĉion kaj almenaŭ
 
 Unu aferon li sentis per la okuloj kaj ankaŭ per la oreloj en sia laborloko: li venis en teruregan gigantan maŝinon, en kiu
 
-mankas sento kaj vivo, en kiu estas nur terura senĉesa movado, rapido, turnado de radoj kaj radetoj, vagonoj kaj vagone-
-
-toj, materio, materio, materio …
+mankas sento kaj vivo, en kiu estas nur terura senĉesa movado, rapido, turnado de radoj kaj radetoj, vagonoj kaj vagonetoj, materio, materio, materio …
 
 Minaĵo, koakso, kalkŝtono, unu vagono post la alia — centoj da vagonoj tage.
 
@@ -10731,10 +10140,7 @@ ne de tio, kion li vidis, sed de tio, kion li aŭdis. Kaj kvankam
 
 tio ne rajtigis lin fari konkludojn, li kontentiĝis provizore per la konstato: ”ĝi estas grandega uzino”. Li vidis de malproksime, kiam li iradis kaj revenadis de laboro, grandegajn nigrajn
 
-kamentubojn, el kiuj senĉese eliradis fumo kiel funebra flago, li vidis fortikajn turojn de altaj fandfornegoj, tutan seri-
-
-
-on da aervarmigiloj, tubojn por faŭkogasoj, kiuj etendiĝadis
+kamentubojn, el kiuj senĉese eliradis fumo kiel funebra flago, li vidis fortikajn turojn de altaj fandfornegoj, tutan serion da aervarmigiloj, tubojn por faŭkogasoj, kiuj etendiĝadis
 
 malproksimen tra la vastaj kortoj de l’ uzinapartamentoj, li
 
@@ -10762,9 +10168,7 @@ aliaj laboristoj, laborantaj eĉ kelkajn jarojn en unu apartamento, en unu ejo, 
 
 kamentubojn — sed ne sciis al kia parto de la uzino ili apartenas; li vidis fandfornegojn — kaj eĉ konjekton li ne havis pri
 
-ilia laboro, kvankam la tutan tagon li laboris ĉe la transportado de krudmaterialo, plenigante ilian nesatigeblan ardan-
-
-tan buŝegon: li vidis ĉe ĉiu fornego tutan vicon da altaj, rondaj varmigiloj — li konis nek ilian nomon, nek ilian taskon; li
+ilia laboro, kvankam la tutan tagon li laboris ĉe la transportado de krudmaterialo, plenigante ilian nesatigeblan ardantan buŝegon: li vidis ĉe ĉiu fornego tutan vicon da altaj, rondaj varmigiloj — li konis nek ilian nomon, nek ilian taskon; li
 
 vidis grandegajn tubegojn kurantajn tra la tuta uzino — en
 
@@ -10834,9 +10238,7 @@ jaro.
 
 Maroŝ komence eĉ ne konsciis, kian signifon havas la saluto
 
-ĉi tie, antaŭ la akademio, en la studenta grupo. Sed li rimarkas tuj, ke dum kelkaj proksimiĝante ridetas al li amike, ali-
-
-aj malafable rigardas lin, apartiĝante de la ceteraj.
+ĉi tie, antaŭ la akademio, en la studenta grupo. Sed li rimarkas tuj, ke dum kelkaj proksimiĝante ridetas al li amike, aliaj malafable rigardas lin, apartiĝante de la ceteraj.
 
 Sed, jes, baldaŭ li informiĝos pri ĉio.
 
@@ -10867,9 +10269,7 @@ Petráô.”
 
 elektu Jenö Gács, kiu studas la akademion jam la sepan jaron.
 
-Jenö, — kaj li aliras la pli maljunan studenton kun plena vizaĝo kaj rimarkebla ventro, en foruzita nigra surtuto kun fer-
-
-mita veŝto kaj malnova ĉapelo — vi havas bonan buŝon, akceptu tion.”
+Jenö, — kaj li aliras la pli maljunan studenton kun plena vizaĝo kaj rimarkebla ventro, en foruzita nigra surtuto kun fermita veŝto kaj malnova ĉapelo — vi havas bonan buŝon, akceptu tion.”
 
 ”Se nepre devas esti tiel.” ne rifuzas Jenö.
 
@@ -10880,17 +10280,13 @@ lingvoj, ĉiu laŭ sia plaĉo kaj scio. Sur monteto super negranda
 
 valo troviĝas ampleksa gastejo kun verando. ĵus oni kunmetas tie la tablojn kun blankaj tukoj, metante sur ilin florojn. ĉi tien venas la studentoj kaj stare debatas en grupetoj. Eniras
 
-ankaŭ Maroŝ kun samvilaĝanoj kaj du konatoj. Unu el ili estas Mirko Koŝan el la distrikto Turiec, junulo kun tute kafko-
-
-lora nuanco de haŭto kaj okuloj karbe nigraj — alia kun strangforma granda kapo kaj haroj ”erinace” kombitaj. Li nomas sin Jurko Kriepnik kaj estas bonega ŝerculo el ie sub Javorina.
+ankaŭ Maroŝ kun samvilaĝanoj kaj du konatoj. Unu el ili estas Mirko Koŝan el la distrikto Turiec, junulo kun tute kafkolora nuanco de haŭto kaj okuloj karbe nigraj — alia kun strangforma granda kapo kaj haroj ”erinace” kombitaj. Li nomas sin Jurko Kriepnik kaj estas bonega ŝerculo el ie sub Javorina.
 
 Ambaŭ nomitaj balekoj kaj Maroô Plejbás atendas nun, kio
 
 okazos. Ili ne eliris kun la ceteraj balekoj, kiujn gvidis prezidanto Jenö Gács persone.
 
-La vasta halo iom post iom pleniĝas. Pli maljunaj studentoj, plejparte nigre vestitaj, rigardas la alvenintajn jam bale-
-
-kojn. Maroŝ elsentas ian superecon en ilia rigardo.
+La vasta halo iom post iom pleniĝas. Pli maljunaj studentoj, plejparte nigre vestitaj, rigardas la alvenintajn jam balekojn. Maroŝ elsentas ian superecon en ilia rigardo.
 
 ”Nu, por ke vi komprenu, kara poeto,” diras bonkore la
 
@@ -10909,9 +10305,7 @@ kiel hidrargo, kun viglaj okuloj, estas doktoro Krupan. Li bonege prelegas la he
 
 postrestas. Ankaŭ ne malbona homo, sed estas konsilinde
 
-ĝustatempe kolokvii ĉe li. La tria” — li okulsignas al profesoroj — ”tiu estas Gyula Kövess. Verdire, belulo li ne estas. Per-
-
-diĝinta poeto, buŝon li havas rimarkindan kaj ne ŝatas sin
+ĝustatempe kolokvii ĉe li. La tria” — li okulsignas al profesoroj — ”tiu estas Gyula Kövess. Verdire, belulo li ne estas. Perdiĝinta poeto, buŝon li havas rimarkindan kaj ne ŝatas sin
 
 razi. Li estas kvestoro, estro de la konvikto kaj librovendanto. Gardu vin antaŭ li. Li altrudos al vi la tutan bibliotekon kaj kiam vi pastriĝos, vi devos pagi ĝin kun procentoj … YVi havos ankoraŭ feliĉon konatiĝi kun ekzegezisto Hajŭssi kum
 
@@ -10946,9 +10340,7 @@ potencan tenoron, kiu sonas kiel tintado sur vitraj glasoj.
 
 studenton en la ĉefa grupo, ”estas Ârep, li havas la plej belan
 
-bason. Li estas gvidloke en la kantado — kaj ankaŭ en la trinkado” — klarigas volonte ŝtefo al novulo, kies literaturan ta-
-
-lenton li alte taksas.
+bason. Li estas gvidloke en la kantado — kaj ankaŭ en la trinkado” — klarigas volonte ŝtefo al novulo, kies literaturan talenton li alte taksas.
 
 
 Dume oni dividas la rolojn por la solena promocio. La profesoroj flankeniĝas kiel rigardantoj. La kvarjaranoj sidiĝas kiel ekzamena komisiono sur prezidajn lokojn. Post sufiĉe longa
@@ -10957,9 +10349,7 @@ atendado malfermiĝas la pordo kaj — sekvata de la plej facilkredemaj balekoj,
 
 polvo, — eniras fiere la ekzamenestro Jeno Gács.
 
-—Vivu! Vivu! — laŭte salutas la alvenantojn ankaŭ la profesoroj. Eĉ la maljuna pedellus academiae, kiu havas jam tri-
-
-dekkvin semestrojn kaj tarnen ne finis ankoraŭ, entuziasmas:
+—Vivu! Vivu! — laŭte salutas la alvenantojn ankaŭ la profesoroj. Eĉ la maljuna pedellus academiae, kiu havas jam tridekkvin semestrojn kaj tarnen ne finis ankoraŭ, entuziasmas:
 
 Viiivuu!
 
@@ -10975,9 +10365,7 @@ Plejparte la ĉeestantoj sidas ĉe blankaj tabloj. Ruĝa vino jam
 
 ŝprucas en la glasojn kaj ridemo disvastiĝas sur la vizaĝoj.
 
-”Estimataj sinjoroj profesoroj, karaj kolegoj; ŝatataj balekoj,” la prezidanto de la baleka ekzameno Jenö Gács, en dig-
-
-neco responda al lia rolo leviĝas de la seĝo sur plialtigita prezidantara loko kaj komencas:
+”Estimataj sinjoroj profesoroj, karaj kolegoj; ŝatataj balekoj,” la prezidanto de la baleka ekzameno Jenö Gács, en digneco responda al lia rolo leviĝas de la seĝo sur plialtigita prezidantara loko kaj komencas:
 
 ”La konfido de vi ĉiuj kaj mia sesjara funda studado en la
 
@@ -11016,13 +10404,9 @@ viajn honestajn vizaĝojn. Por ke ni sciu, kiun ni bonvenigas
 
 hodiaŭ en niajn vicojn.”
 
-”Bravo, prezidanto. Bravo, bravisimo.” — tondras la aplaŭdo de ĉiuj flankoj, penetrante tra la malfermitaj fenestroj su-
+”Bravo, prezidanto. Bravo, bravisimo.” — tondras la aplaŭdo de ĉiuj flankoj, penetrante tra la malfermitaj fenestroj super silentaj ĝardenoj al la stelplena ĉielo. — ”Li vivu!”
 
-per silentaj ĝardenoj al la stelplena ĉielo. — ”Li vivu!”
-
-”Do venu jam antaŭ nian vizaĝon” — montras Jenö severan mienon, dum ĉiuj, ne esceptante dekanon Mátyáô, eks-
-
-plodas en rido.
+”Do venu jam antaŭ nian vizaĝon” — montras Jenö severan mienon, dum ĉiuj, ne esceptante dekanon Mátyáô, eksplodas en rido.
 
 ”La baleko numero I. La nomo?”
 
@@ -11049,9 +10433,7 @@ nigra kafo.”
 
 ”Bravo! Bravo!” — sonas la aplaŭdo.
 
-”ĉu vi aŭdas?” la prezidanto levas la fingron kaj pligrandigas la okulojn. ”Vi bone respondis. De tiu ĉi momento vi es-
-
-tas civis academicus. Plue — baleko nro 2. — Nomo?
+”ĉu vi aŭdas?” la prezidanto levas la fingron kaj pligrandigas la okulojn. ”Vi bone respondis. De tiu ĉi momento vi estas civis academicus. Plue — baleko nro 2. — Nomo?
 
 ”Jurko Kriepnik.” — firme staras la junulo kaj skuas sian
 
@@ -11246,9 +10628,7 @@ demandis Abd-el-Bahar, donante al la flutistoj signon, ke ili
 
 ĉesigu la muzikon.
 
-—Mi pensas, — respondis ŝtefanik —, ke ankaŭ mi aprobos la konvn de nia gubernatoro kaj de mia ŝatata kon-
-
-silanlo kolonelo Geoffroy. Laghouat estas belege kuŝanta loko, havas taŭgan altecon, idealan atmosferon — sed la mal-
+—Mi pensas, — respondis ŝtefanik —, ke ankaŭ mi aprobos la konvn de nia gubernatoro kaj de mia ŝatata konsilanlo kolonelo Geoffroy. Laghouat estas belege kuŝanta loko, havas taŭgan altecon, idealan atmosferon — sed la mal-
 
 facila transporto malhelpas la efektivigon de la plano …
 
@@ -11286,25 +10666,19 @@ komisiito, neniel povas ŝin helpi. Eble vi povus.
 
 —Sed ankaŭ mia sendo estas oficiala — oponis ŝtefanik.
 
-—Nu, vi vidos. Mi jam prizorgis, ke la bejo kun siaj altranguloj estu forvokita dum la koncerto — kaj ni kun Mada-
-
-me solaj. Cetere —
+—Nu, vi vidos. Mi jam prizorgis, ke la bejo kun siaj altranguloj estu forvokita dum la koncerto — kaj ni kun Madame solaj. Cetere —
 
 La muzikado ĉesis kaj la kolonelo tuj eksilentis. Nur mallaŭte li ankoraŭ aldonis:
 
 —Sed ĝi restu severe nur inter ni!
 
-Post momento la bejo efektive invitis la gastojn por malgranda distro. Li montris al angulo de la verando, kie flan-
-
-keniĝis tapiŝa kurteno kaj vidiĝis ŝtupoj malsupren en ĉambron lumigatan per diskreta ruĝeta lumo.
+Post momento la bejo efektive invitis la gastojn por malgranda distro. Li montris al angulo de la verando, kie flankeniĝis tapiŝa kurteno kaj vidiĝis ŝtupoj malsupren en ĉambron lumigatan per diskreta ruĝeta lumo.
 
 Ili trairis ankoraŭ unu kurtenon kaj troviĝis en sinjorina
 
 buduaro. Tapiŝo apud tapiŝo, remburitaj seĝetoj, ĉe la muroj
 
-tabletoj por nigra kafo, en la angulo fortepiano. En alia angulo granda orumita kaĝo kun multekoloraj kolibroj. De la for-
-
-tepiano sin levis sinjorino vualita ĝis la okuloj kaj ĝoje elkriis renkonte al la venantoj.
+tabletoj por nigra kafo, en la angulo fortepiano. En alia angulo granda orumita kaĝo kun multekoloraj kolibroj. De la fortepiano sin levis sinjorino vualita ĝis la okuloj kaj ĝoje elkriis renkonte al la venantoj.
 
 
 Abd-el-Bahar prezentis al ŝi ŝtefanik-on, dum la kolonelo,
@@ -11341,15 +10715,11 @@ dirante al ŝtefanik kaj la kolonelo:
 
 Apenaŭ la kurteno post ili refefermiĝis, la edzino de la bejo
 
-ekpaŝis al ŝtefanik, fortiris la broditan vualon kaj staris vidal-vide kontraŭ li. Malgraŭ la orientana frapanta kolorigo vi-
-
-diĝis bela vizaĝo, en kiu pleje efikis la okuloj. Grandaj, melankoliaj okuloj!
+ekpaŝis al ŝtefanik, fortiris la broditan vualon kaj staris vidal-vide kontraŭ li. Malgraŭ la orientana frapanta kolorigo vidiĝis bela vizaĝo, en kiu pleje efikis la okuloj. Grandaj, melankoliaj okuloj!
 
 ŝi kunmetis la manojn kaj ekpetis:
 
-—Sinjoro! Ni disponas nur pri kelkaj momentoj. La kolonelo rakontis al mi pri viaj vojaĝoj, pri viaj servoj al Francu-
-
-jo. Mi scias, ke vi estas ĝentilhomo. Kompatinda, humiligita
+—Sinjoro! Ni disponas nur pri kelkaj momentoj. La kolonelo rakontis al mi pri viaj vojaĝoj, pri viaj servoj al Francujo. Mi scias, ke vi estas ĝentilhomo. Kompatinda, humiligita
 
 francino petegas vin: Savu ŝin! Ok jarojn mi sufokiĝas en
 
@@ -11381,9 +10751,7 @@ La sekvintan tagon, je destinita horo, atingis la kolonelo
 
 kun ŝtefanik feliĉe ŝian buduaron. ŝtefanik alportis ankaŭ
 
-fotoaparaton. Enirinte la ĉambron, li poziciis ĝin sur la fenestron kaj eksponinte, li havigis al si la fotografaĵon de la eni-
-
-reja parto de la korto.
+fotoaparaton. Enirinte la ĉambron, li poziciis ĝin sur la fenestron kaj eksponinte, li havigis al si la fotografaĵon de la enireja parto de la korto.
 
 —Madame, do mi ne diras ne. Sed mi mem, ekskuzu min,
 
@@ -11393,10 +10761,7 @@ sekretarion, kiu restis en Alĝero. Se ni kunvenos ankoraŭ, kaj
 
 mi firme kredas tion, ni ambaŭ revenos al Laghouat, eble jam
 
-post duonjaro, kaj tiam ni pritraktos la aferon. Mia sekretario ne riskos tiom kaj havas krom tio la avantaĝon, ke li per-
-
-
-fekte parolas arabe. Tial atendu kaj kredu! Sed, antaŭ ol mi
+post duonjaro, kaj tiam ni pritraktos la aferon. Mia sekretario ne riskos tiom kaj havas krom tio la avantaĝon, ke li perfekte parolas arabe. Tial atendu kaj kredu! Sed, antaŭ ol mi
 
 foriros — ĉu mi povus peti de vi fotoportreton?
 
@@ -11410,9 +10775,7 @@ por mi — rememoraĵo.
 
 Num ŝi deŝiris la diverskolore broditan kaptukon kaj ankaŭ la vestaĵon ĝis la zono. Sur la brusto ekbrilis la arĝentaj
 
-apogiloj kaj ŝi enpaŝis la sunradiojn penetrantajn tra la kradoj de la fenestro. En tiu momento ŝi estis kvazaŭ enkorpi-
-
-ĝinta delogo.
+apogiloj kaj ŝi enpaŝis la sunradiojn penetrantajn tra la kradoj de la fenestro. En tiu momento ŝi estis kvazaŭ enkorpiĝinta delogo.
 
 ŝtefanik malfermis la objekfivon, kunmetis la aparaton,
 
@@ -11462,9 +10825,7 @@ surtuton en sia kabineto, li rapidis en aŭskultejon numero 5,
 lae li prelegis pri kulturhistorio de malnova Egiptujo. Granda ejo kun fenestroj en mallarĝan strateton, masivaj, pezaj
 
 
-muroj vekis en li nenaturan senton, gradigatan per prelegata temo preskaŭ ĝis absoluta sento de tiuj tempoj. En malple-
-
-naj anguloj mortaj dinastioj de faraonoj kvazaŭ estus reviviĝintaj, kvazaŭ estus vekiĝinta kaj ekmoviĝinta tiu tuta anti-
+muroj vekis en li nenaturan senton, gradigatan per prelegata temo preskaŭ ĝis absoluta sento de tiuj tempoj. En malplenaj anguloj mortaj dinastioj de faraonoj kvazaŭ estus reviviĝintaj, kvazaŭ estus vekiĝinta kaj ekmoviĝinta tiu tuta anti-
 
 kva sekretplena mondo de piramidoj, sfinksoj kaj monumentaj kolonaroj, kiu formis unu el la plej malnovaj kaj la plej
 
@@ -11472,9 +10833,7 @@ interesaj kulturoj de l’ mondo. Kaj profesoro Justh scipovis
 
 enigi sin en tiun mondon kvazaŭ vivanta. Sciencoj antaŭ li
 
-ariĝis en buntan mozaikon de unu epoko, tiel intense prezentitan kaj trasentitan, ke post prelego li ofte devis iri prome-
-
-mi, por ke li liberiĝu de malagrablaj vizioj. Sed tiun tagon pro
+ariĝis en buntan mozaikon de unu epoko, tiel intense prezentitan kaj trasentitan, ke post prelego li ofte devis iri promemi, por ke li liberiĝu de malagrablaj vizioj. Sed tiun tagon pro
 
 densa aŭtuna nebulo, kiu pendis jam kelkajn tagojn super
 
@@ -11484,9 +10843,7 @@ Bratislava, en aŭskultejo brulis lumo. Profesoron Justh akceptis junaj vizaĝoj
 
 egipta kulturo je nacioj de Malgranda Azio. Tio estis nur vanaj sciencaj hipotezoj, apogitaj per malfortaj argumentoj, sed
 
-profesoro Justh scipovis paroli flue, sugeste, en fortikaj ampleksaj bildoj. ”Epokoj de granda potenco kaj gloro, alternan-
-
-taj sen ia ajn logiko kun profundaj malprogresoj, epokoj de
+profesoro Justh scipovis paroli flue, sugeste, en fortikaj ampleksaj bildoj. ”Epokoj de granda potenco kaj gloro, alternantaj sen ia ajn logiko kun profundaj malprogresoj, epokoj de
 
 grandaj faraonoj apud epokoj de malgrandaj avidaj princoj,
 
@@ -11521,9 +10878,7 @@ ni ne eraras fatale, se ni fidas al kulturo kaj se ni imagas, ke
 
 Sed se ni eĉ kredas, ke ni pliperfektiĝas, ni devas rekoni, ke
 
-tiu nia perfektiĝado estas tre unuflanka, mi dirus nur teknika, similanta perfektigon de primitiva mitralfusilo ĝis hodi-
-
-aŭa maŝinpafilo. Ni atingis nur pli grandan nombron da pafoj pominute je pli granda distanco pli grandan probablon de
+tiu nia perfektiĝado estas tre unuflanka, mi dirus nur teknika, similanta perfektigon de primitiva mitralfusilo ĝis hodiaŭa maŝinpafilo. Ni atingis nur pli grandan nombron da pafoj pominute je pli granda distanco pli grandan probablon de
 
 trafo, pli grandan aktivecon, sed ni donis al ĉi tiu ilo de morto nenian etikan motivon. i estas nia inventaĵo kontraŭ ni
 
@@ -11556,9 +10911,7 @@ kiel satrapoj kaj tiranoj, foje kiel cezaroj, doĝoj, diversspecaj uzurpantoj ka
 
 tio, kion postulis modo aŭ psikologio de la epoko. Tamen ĉiuj
 
-apogiĝis je la sama kredkonfeso, je la sama bazo: je fizika potenco, je materio, je sia ”mi” … Historio de l’ homaro? i es-
-
-tis nur senĉesa luktado inter ĉi tiuj homoj, havanta plej sensaciajn formojn, eterne ŝangiĝanta monstra fronto de du par-
+apogiĝis je la sama kredkonfeso, je la sama bazo: je fizika potenco, je materio, je sia ”mi” … Historio de l’ homaro? i estis nur senĉesa luktado inter ĉi tiuj homoj, havanta plej sensaciajn formojn, eterne ŝangiĝanta monstra fronto de du par-
 
 tioj, furioza pozicia batalo pri ĉiu peceto da tero, ĉiam komplikiĝanta per novaj batalrimedoj sur ĉiuj agadkampoj de
 
@@ -11572,9 +10925,7 @@ Rigardis lin proksimume tri dekduoj da okuloj, plenaj de freŝa
 
 juneco kaj varma brilo, kiuj kvazaŭ estus volintaj hipnotigi la
 
-vivon mem. ”Bedaŭrinduloj … ” li bedaŭris ilin en spirito. Gejunuloj en plena florado, plenaj de revoj haj esperoj, junula-
-
-ro — ”portanto de l’ mateno”, kiel nomis ĝin poeto — kiu devos eniĝi en barbaran historian bataladon kaj perei en absur-
+vivon mem. ”Bedaŭrinduloj … ” li bedaŭris ilin en spirito. Gejunuloj en plena florado, plenaj de revoj haj esperoj, junularo — ”portanto de l’ mateno”, kiel nomis ĝin poeto — kiu devos eniĝi en barbaran historian bataladon kaj perei en absur-
 
 da fronto de despotoj, kiu devos transpreni tutan per sango
 
@@ -11650,9 +11001,7 @@ kaj kono. Aŭtuna tago kun sia griza densa lumo eĉ pli malprecizigis ĝin, enpr
 
 enplektis ĝin en prelegojn kvazaŭ multkoloran rubandon. Per
 
-sia realeco ĝi ŝiradis regulan fluon de pensoj, incitadis scivolemon kaj forigadis atenton trans masivajn murojn de la fa-
-
-kultato, el nereala mondo en la vivon de la urbo, kiu ilin ĉirkaŭis kiel polipo kaj senvole logis ilin en sian interesosferon.
+sia realeco ĝi ŝiradis regulan fluon de pensoj, incitadis scivolemon kaj forigadis atenton trans masivajn murojn de la fakultato, el nereala mondo en la vivon de la urbo, kiu ilin ĉirkaŭis kiel polipo kaj senvole logis ilin en sian interesosferon.
 
 Tra ilia spirito fulmrapide flugis eroj de momentoj, pasigitaj
 
@@ -11664,17 +11013,11 @@ nigra silueto de la ponto … Li certe ne ensaltus! ”Frenezulo”
 
 pensas en profundo de la animo pli aĝa Jurĉo, rememorinte,
 
-kiamaniere lin atakis Ma˛t pro ia protokolo en la lasta membrokunveno de studenta unuiĝo ”Ôt˙r”. Manjo Tesaĝová rigar-
+kiamaniere lin atakis Ma˛t pro ia protokolo en la lasta membrokunveno de studenta unuiĝo ”Ôt˙r”. Manjo Tesaĝová rigardas ien en la aeron per siaj malseketaj bluaj okuloj. ”Li havis
 
-das ien en la aeron per siaj malseketaj bluaj okuloj. ”Li havis
+belan buŝon” — traflugas ŝian imagon duonmilda, duonmalrespektema arko de liaj lipoj kaj ŝi tremas, pensante, kiel gustus kiso de tiaj lipoj … ”ĉu tio ne estis malfeliĉa amo? … Pro
 
-belan buŝon” — traflugas ŝian imagon duonmilda, duonmalrespektema arko de liaj lipoj kaj ŝi tremas, pensante, kiel gu-
-
-stus kiso de tiaj lipoj … ”ĉu tio ne estis malfeliĉa amo? … Pro
-
-kiu …” esploras en sia spirito Lola Lengyelová. ”Fakte, lastatempe li kondutis iel strange”, juĝas Král, klopodante revivi-
-
-gi en sia memoro la lastan interparolon kun li sur Hurbanplaco. ”Li estis tiam tre pala, havis profundajn okulojn kaj diris
+kiu …” esploras en sia spirito Lola Lengyelová. ”Fakte, lastatempe li kondutis iel strange”, juĝas Král, klopodante revivigi en sia memoro la lastan interparolon kun li sur Hurbanplaco. ”Li estis tiam tre pala, havis profundajn okulojn kaj diris
 
 
 … Kion li fakte diris? … La pensoj kruciĝas kaj super ili ŝvebas teorio de profesoro Justh pri kulturo kaj progreso de l’
@@ -11695,9 +11038,7 @@ Sur la stratoj kuŝas neplena koto. En alteco, super la urbo
 
 oni ie sonoras kaj metala sono, filtrita per malvarma aero,
 
-frostigas. En defluiltuboj zumas akvo, tie — ie eksonas sireno de aŭtomobilo, kiu kvazaŭ algluiĝadus al la tero. Sub pluv-
-
-ombreloj piedfrapas malsekaj homo-ĉifoneroj kaj tegmentoj
+frostigas. En defluiltuboj zumas akvo, tie — ie eksonas sireno de aŭtomobilo, kiu kvazaŭ algluiĝadus al la tero. Sub pluvombreloj piedfrapas malsekaj homo-ĉifoneroj kaj tegmentoj
 
 de grandaj ludomoj malaperas en griza spaco.
 
@@ -11705,9 +11046,7 @@ de grandaj ludomoj malaperas en griza spaco.
 
 Tramoj estas plenaj. Pezaj vagonoj surde bruas en reto de
 
-reloj. Pasaĝeroj elvagoniĝas kaj envagoniĝas, malsekaj, malvarmaj kvazaŭ pajlofasketoj. ”Nu, do! Fine!” … De Hospital-
-
-strato venas Ck tramo. i estas plenega da medicinstudantoj
+reloj. Pasaĝeroj elvagoniĝas kaj envagoniĝas, malsekaj, malvarmaj kvazaŭ pajlofasketoj. ”Nu, do! Fine!” … De Hospitalstrato venas Ck tramo. i estas plenega da medicinstudantoj
 
 envagoniĝintaj antaŭ la ŝtata malsanulejo, tiel, ke la dua aro
 
@@ -11774,24 +11113,18 @@ faris Ma˛t?
 
 La junuloj subite eksilentis, kvazaŭ iu estus metinta al ili
 
-glacian manon sur la koron. Kelkajn frostotremigas abomena imago, kio okazus, se ili hazarde falus en tiun malvarme-
-
-gan elementon kaj devus kun ĝi lukti …
+glacian manon sur la koron. Kelkajn frostotremigas abomena imago, kio okazus, se ili hazarde falus en tiun malvarmegan elementon kaj devus kun ĝi lukti …
 
 La tramo haltis ĉe universitata internulejo Lafranconi. La
 
-fraŭloj elfluis el la vagono, diskuris elaste kiel knaboj, malaperante en pordego de impona novkonstruaĵo. Koridoroj ŝve-
-
-liĝis per juna vivo, ili eksonis, vipitaj per koncizaj frazoj, post
+fraŭloj elfluis el la vagono, diskuris elaste kiel knaboj, malaperante en pordego de impona novkonstruaĵo. Koridoroj ŝveliĝis per juna vivo, ili eksonis, vipitaj per koncizaj frazoj, post
 
 
 kiuj sin metadis obtuzaj frapoj de pordoj kiel ekkriopunktoj.
 
 Manteloj flugis sur koketojn aŭ sur litojn kaj oni jam kuris
 
-suben en universitatan manĝejon, kie juristoj ĵus estis finmanĝantaj tagmanĝon. Momenton estas silento, estas aŭde-
-
-bla nur pli laŭta sorbado de supo kaj tintado de kuleroj. Subite iu el la filozofoj per altigita voĉo ĵetas demandon inter la
+suben en universitatan manĝejon, kie juristoj ĵus estis finmanĝantaj tagmanĝon. Momenton estas silento, estas aŭdebla nur pli laŭta sorbado de supo kaj tintado de kuleroj. Subite iu el la filozofoj per altigita voĉo ĵetas demandon inter la
 
 juristojn:
 
@@ -11893,15 +11226,11 @@ junuloj.
 
 Ili finmanĝis kaj la manĝejo dum momento ŝanĝiĝis je klubejo. ĉe la tabloj formiĝis ekscite debatantaj grupoj, en kiuj
 
-saltadis akraj rimarkoj, estis farataj proponoj kaj gestoj. ”Fakte, ni ne povas tion nur tiel lasi.” ”Oni ja baldaŭ kun ni stra-
-
-tojn balaos.” ”Kio ni estas?” ”ĉu servistinoj, aŭ kio.” ”Kion ni
+saltadis akraj rimarkoj, estis farataj proponoj kaj gestoj. ”Fakte, ni ne povas tion nur tiel lasi.” ”Oni ja baldaŭ kun ni stratojn balaos.” ”Kio ni estas?” ”ĉu servistinoj, aŭ kio.” ”Kion ni
 
 efektive faris al Kalnickë?” ”Kial li nin ĉiam atakas?” sonis de
 
-ĉiuj flankoj en diversaj varioj. Ili estis lastatempe malkontentaj, ofte eĉ nesciante kial. Ondoj, kiujn estigis socia vivo ek-
-
-stere, atingis eĉ universitaton kaj altlerneja junularo nervoze, akre reakciis je iliaj puŝoj. ĉu miro? ”Kio okazos kun ni?
+ĉiuj flankoj en diversaj varioj. Ili estis lastatempe malkontentaj, ofte eĉ nesciante kial. Ondoj, kiujn estigis socia vivo ekstere, atingis eĉ universitaton kaj altlerneja junularo nervoze, akre reakciis je iliaj puŝoj. ĉu miro? ”Kio okazos kun ni?
 
 Kio nin atendas, kiam ni iros en la vivon? Kion ni faros?” Tiaj
 
@@ -11922,9 +11251,7 @@ post la alia preskaŭ ĉiutage. Kvankam ili volas vivi solece kaj
 
 trankvile studi, ili ne kapablas. Instinkte ili sentas, ke nune
 
-decidiĝas ankaŭ ilia sorto kaj silenti estus nekorektebla eraro. Eble ĝuste ilia juneca forto, ilia elano, ilia sopiro je juste-co kaj je pli bona estonteco estas bezonata, por ke la lukta-
-
-do estu decidita je bono de tiuj, kiuj estas al ili plej proksimaj.
+decidiĝas ankaŭ ilia sorto kaj silenti estus nekorektebla eraro. Eble ĝuste ilia juneca forto, ilia elano, ilia sopiro je juste-co kaj je pli bona estonteco estas bezonata, por ke la luktado estu decidita je bono de tiuj, kiuj estas al ili plej proksimaj.
 
 Sed kiuj estas tiuj la plej proksimaj? Kie estas ilia loko — loko de intelektuloj? . Al kiu ili aliĝu, al kiu ili helpu? Ili ne vidis, ili ne sciis.
 
@@ -12021,15 +11348,11 @@ agoj por la nacio loĝanta sur la juvelo en la arĝentkolora maro
 
 kaj teruregaj nehomaj agoj por la nacioj de tropika naturo. La
 
-oficiroj de la armeo kaj de l’ homaro havigis al si riĉecon, siajn jarojn finservis kaj poste revenis en la patrujon por pasi-
-
-gi la reston de la vivo en kvieto kaj trankvilo. El glora, kruela tiraneco restis nur gloraj rememoroj.
+oficiroj de la armeo kaj de l’ homaro havigis al si riĉecon, siajn jarojn finservis kaj poste revenis en la patrujon por pasigi la reston de la vivo en kvieto kaj trankvilo. El glora, kruela tiraneco restis nur gloraj rememoroj.
 
 Posedanto de la soleca dometo super la serpentvojo estas
 
-pli ol sepdekjara, sed eĉ hodiaŭ li estas kvazaŭ el ŝtalo. Li sidas sur ĉevalo kvazaŭ alkreskinta kaj estas fidela partopre-
-
-nanto de la plej riskaj vulpĉasadoj. En la malnova domo oni
+pli ol sepdekjara, sed eĉ hodiaŭ li estas kvazaŭ el ŝtalo. Li sidas sur ĉevalo kvazaŭ alkreskinta kaj estas fidela partoprenanto de la plej riskaj vulpĉasadoj. En la malnova domo oni
 
 hejtas en kameno per lignoŝtipoj kiel decas, kaj ne per fulgema karbo, kiel en la urboj. Agrable estas sidi ĉirkaŭ la kameno
 
@@ -12042,9 +11365,7 @@ eĉ kruela, sed ĉiam justa, ĉiam fidela soldato de l’ Granda
 
 reĝino. Mi alvokigis vilaĝestron en iu hinda vilaĝo, en kiu ni
 
-serĉis insidan murdinton de iu nia soldato. ”Aŭskultu, vilaĝestro, ni scias, ke via filo mortigis anglan soldaton. Ankaŭ tion ni scias, ke li kaŝas sin ĉi tie, en la vilaĝo, li estas via filo. Donu al ni la murdinton, vilaĝestro, por ke li ricevu merititan punon por mortigo de la soldato de l’ Granda reĝino.” La vilaĝ-
-
-estro neis. ”Ne, la murdinto ne estas en la vilaĝo.” — ”ĉu vi
+serĉis insidan murdinton de iu nia soldato. ”Aŭskultu, vilaĝestro, ni scias, ke via filo mortigis anglan soldaton. Ankaŭ tion ni scias, ke li kaŝas sin ĉi tie, en la vilaĝo, li estas via filo. Donu al ni la murdinton, vilaĝestro, por ke li ricevu merititan punon por mortigo de la soldato de l’ Granda reĝino.” La vilaĝestro neis. ”Ne, la murdinto ne estas en la vilaĝo.” — ”ĉu vi
 
 povas ĵuri, ke via filo ne kaŝas sin en la vilaĝo?” — ”Mi povas,
 
@@ -12064,9 +11385,7 @@ ni kunvenigis loĝantaron kaj demandis: ”ĉu estis tiam via filo
 
 de vi nur unu favoron: lasu mian filon kaj punu min. Por unu
 
-kulpo ne postulu du vivojn kaj akceptu mian vivon por plenumi la justecon de l’ Granda reĝino.” — Mi akceptis la pro-
-
-ponon de l’ vilaĝestro kaj plenumis la peton de l’ patro. La
+kulpo ne postulu du vivojn kaj akceptu mian vivon por plenumi la justecon de l’ Granda reĝino.” — Mi akceptis la proponon de l’ vilaĝestro kaj plenumis la peton de l’ patro. La
 
 filon mi liberigis kaj ni pendigis la patron. Ni pendigis lin en
 
@@ -12106,9 +11425,7 @@ suda limo de sia patrujo, al Atlantiko por pasigi la lastajn momentojn de sia ma
 
 estas preskaŭ je dudek jaroj pli juna ol la edzo.
 
-La maljuna sinjoro restas ĉe kameno, la sinjorino min gvidas en ĝardenon. Verda ĝardeneto. Tio ne estas verdo de so-
-
-mero, sed ĉi tie verdiĝas eĉ vintro per aparta vintra verdo. Jen
+La maljuna sinjoro restas ĉe kameno, la sinjorino min gvidas en ĝardenon. Verda ĝardeneto. Tio ne estas verdo de somero, sed ĉi tie verdiĝas eĉ vintro per aparta vintra verdo. Jen
 
 estas fiero de l’ ĝardeno. Monkey tree, simia arbo, unusola
 
@@ -12137,9 +11454,7 @@ vivan kaptaĵon. i ellasas ĝin, la premvundita muso ŝancele
 
 kuras proksimume unu metron, poste ĝi kaptas ĝin denove.
 
-Mi laŭdas ĝian lertecon, mi gratulus al la kato, sed la mastrino kun ekkrio saltas al ĝi kaj volas al ĝi forpreni la bedaŭrin-
-
-dan muson. La kato malaperis kun la muso kaj la sinjorino
+Mi laŭdas ĝian lertecon, mi gratulus al la kato, sed la mastrino kun ekkrio saltas al ĝi kaj volas al ĝi forpreni la bedaŭrindan muson. La kato malaperis kun la muso kaj la sinjorino
 
 ekĝemis. Tiu konata angla virina ĝemo: Poor little creature!
 
@@ -12179,9 +11494,7 @@ Angla virino, angla viro, via eduko, via flegmo …
 
 disciplinon, kruelan, nehoman. Pereu, sed ne malkaŝu, ke vi
 
-suferas. Vane pasigu viajn jarojn, suferu en soleco, en malkompreno, sed montru vin flegma, kvazaŭ nenio estus, kva-
-
-zaŭ ĉio estus en plej bona ordo. Neniu iam eksciu pri via vivdoloro. Neniu aŭdu, de vi vorton pri sufero. Eble ĉe fino de
+suferas. Vane pasigu viajn jarojn, suferu en soleco, en malkompreno, sed montru vin flegma, kvazaŭ nenio estus, kvazaŭ ĉio estus en plej bona ordo. Neniu iam eksciu pri via vivdoloro. Neniu aŭdu, de vi vorton pri sufero. Eble ĉe fino de
 
 la vivo, kiam estas jam ĉio vana, kiam vi jam neniun korekti
 
@@ -12201,9 +11514,7 @@ Kaj la fluo de amaraj vortoj ne ĉesis.
 
 —Niajn virojn oni edukas en Oxford kaj Cambridge. Ili
 
-estas perfektaj gentleman-oj. Kaj tamen, edzeco estas trompiĝo por ĉiu angla knabino. Gentleman-eco de niaj viroj ĉe-
-
-sas tie, kie ĝi devus pleje komenci. Lernejo ne instruas al ili
+estas perfektaj gentleman-oj. Kaj tamen, edzeco estas trompiĝo por ĉiu angla knabino. Gentleman-eco de niaj viroj ĉesas tie, kie ĝi devus pleje komenci. Lernejo ne instruas al ili
 
 tiujn aferojn. Vivo kaj fraŭla, maldelikata praktiko ilin malbonigis. Antaŭ geedziĝo ili konis nur du ekstremojn. Artefaritan
 
@@ -12219,9 +11530,7 @@ al mi pri via junularo, tio estas por ni fremda, malbeninda.
 
 Malrespektataj moroj Francujaj! ĉe ni nur bela, nivelita, disciplinita supraĵo, kaj kio okazas sub la supraĵo, pri tio neniu
 
-zorgas. Ni scipovas suferi kun kunpremitaj dentoj. ĉe ni societaj skandaloj estas maloftaĵo, sed ĉiu konsterniĝus, kiu po-
-
-vus rigardi en nin kaj aŭskultus maloftajn erupciojn de nia
+zorgas. Ni scipovas suferi kun kunpremitaj dentoj. ĉe ni societaj skandaloj estas maloftaĵo, sed ĉiu konsterniĝus, kiu povus rigardi en nin kaj aŭskultus maloftajn erupciojn de nia
 
 aflikto, kiujn ni de tempo al tempo unu al la alia komunikas.
 
@@ -12229,9 +11538,7 @@ Eterne sama kanto de nia hipokriteco kaj surda, blinda indiferenteco de societo.
 
 ne ŝanĝos la staton. Ne, efektive!
 
-Sekvintan tagon frumatene pluvetis. Ne pluvo, nur etaj vaporgutetoj el la Atlantiko. Mi adiaŭis la kolonelon. La malju-
-
-nulo, kiel decas je kompleza gastiganto, vekis min pli ol unu
+Sekvintan tagon frumatene pluvetis. Ne pluvo, nur etaj vaporgutetoj el la Atlantiko. Mi adiaŭis la kolonelon. La maljunulo, kiel decas je kompleza gastiganto, vekis min pli ol unu
 
 horon frue, ol estis bezonate.
 
@@ -12276,9 +11583,7 @@ okupu al vi lokon. Ankoraŭ vorteton … ĉu vi kredas la doktrinon pri migrado 
 
 —Certe, vi ja diris. ĉe vi kontinueco de la vivo fontas el la
 
-senfino antaŭ naskiĝo kaj ne el la individua ekzisto post morto. Sed mi kredas. Kaj mi kredas, kiam ni post cent jaroj renkontiĝos demove, ĉu tie ĉi, ĉu en Kalkuto, ĉu en Yokohamo, ne estos inter ni diferenco de dudekkvin jaroj. Alme-
-
-naŭ ne malfavore por mi. Nu iru. Multe pluvu en la Oriento,
+senfino antaŭ naskiĝo kaj ne el la individua ekzisto post morto. Sed mi kredas. Kaj mi kredas, kiam ni post cent jaroj renkontiĝos demove, ĉu tie ĉi, ĉu en Kalkuto, ĉu en Yokohamo, ne estos inter ni diferenco de dudekkvin jaroj. Almenaŭ ne malfavore por mi. Nu iru. Multe pluvu en la Oriento,
 
 por ke kresku alten, — the green kanabo.
 
@@ -12361,9 +11666,7 @@ dum vintro atendus ilin en la gastejdomo nura vegetado. La
 
 celas la pli skieblajn deklivojn en Germanujo. Glaso da teo,
 
-kiun ili petus, kostus ok kronojn, kaj ili ne pretendus ĝin, sciante, ke ili ĝin ricevos ĉe Bruno Walter post la kvardeka ki-
-
-lometro. Tie ili ankaŭ havas jam postdorse ĉiujn trompemajn
+kiun ili petus, kostus ok kronojn, kaj ili ne pretendus ĝin, sciante, ke ili ĝin ricevos ĉe Bruno Walter post la kvardeka kilometro. Tie ili ankaŭ havas jam postdorse ĉiujn trompemajn
 
 serpentumaĵojn kaj kurbaĵojn de la ŝoseo, ofte nur enhakitajn
 
@@ -12382,9 +11685,7 @@ nun, ke li havas bonan apetiton kaj ke li ne emus foriri el la
 
 mondo, kiu havas prunojn tiel sukoriĉajn kaj bongustajn.
 
-Kaj tamen hodiaŭ posttagmeze ĉio finiĝos. Hodiaŭ posttagmeze li eliros al ekskurso, elektos la plej vivriskajn irejojn, grimpos sur krutaĵojn por montara pinarbusto, sed ŝtono cedos sub lia piedo kaj li falegos en abismon. Certe li ne for-
-
-gesos, ke lia mano tenu freŝe forŝiritan branĉeton de pinarbusto, ĉar tiamaniere evidentos, ke li iĝis viktimo de fatala
+Kaj tamen hodiaŭ posttagmeze ĉio finiĝos. Hodiaŭ posttagmeze li eliros al ekskurso, elektos la plej vivriskajn irejojn, grimpos sur krutaĵojn por montara pinarbusto, sed ŝtono cedos sub lia piedo kaj li falegos en abismon. Certe li ne forgesos, ke lia mano tenu freŝe forŝiritan branĉeton de pinarbusto, ĉar tiamaniere evidentos, ke li iĝis viktimo de fatala
 
 hazardo aŭ troigita riskemo, ne priatentinte, ke li ne scias
 
@@ -12392,9 +11693,7 @@ grimpi, kaj ke li tiel naive suprenpaŝis sur rokan krutaĵon en
 
 lakŝuoj.
 
-Nun Vojtech jam volis forlasi la tablon kaj eliri el la ĉambro, sed ekstere, ankoraŭ fore, aŭdiĝis klaksono de aŭtomo-
-
-bilo. i verve atakis la deklivon sub la gastejdomo kaj la gastejestro, priatentinte la ritmon de la motoro, diris:
+Nun Vojtech jam volis forlasi la tablon kaj eliri el la ĉambro, sed ekstere, ankoraŭ fore, aŭdiĝis klaksono de aŭtomobilo. i verve atakis la deklivon sub la gastejdomo kaj la gastejestro, priatentinte la ritmon de la motoro, diris:
 
 ”Estas konkura.”
 
@@ -12421,9 +11720,7 @@ okulvitroj), li demetis la gantojn.
 
 neordinare.”
 
-La gastejestro jam starigis antaŭ la gaston la menditan botelon, sed tiu palpis en la ĉebrustan poŝon kaj ĵetis sur la ta-
-
-blon plenmanon da elfiŝitaj bankbiletoj.
+La gastejestro jam starigis antaŭ la gaston la menditan botelon, sed tiu palpis en la ĉebrustan poŝon kaj ĵetis sur la tablon plenmanon da elfiŝitaj bankbiletoj.
 
 ”La lasta mono! Ne necesas, ke la homaj vulturoj prirabu
 
@@ -12500,9 +11797,7 @@ bruis, kaj saltinte en la veturilon, grimpis sur la malplenan
 
 sidlokon apud la nekonato.
 
-”Descendu!” avertis lin la maskito. ”La motoro jam funkcias kaj haltos nur sur fundo de krutaĵoj. Kun rompitaj kru-
-
-roj vi ne kapablos plu descendi.”
+”Descendu!” avertis lin la maskito. ”La motoro jam funkcias kaj haltos nur sur fundo de krutaĵoj. Kun rompitaj kruroj vi ne kapablos plu descendi.”
 
 ”Bone,” ekpensis Vojtech kaj io ekplaĉis al li. ”Oni povas
 
@@ -12661,9 +11956,7 @@ Kaj tuj sekve saltis la montrilo al centdudek.
 
 ”Kion nun?” pensis Vojtech en febra volstreĉo, sed eĉ se li
 
-estus sin ĵetinta sur la korpon de la najbaro, tio estus senrezulta. Se li riskus elsalti, li samtiel kaŭzus sian propran mor-
-
-ton, se ne kripligon. ĉiu ajn provo igi la viron voli, ke li haltu, ruiniĝos nun duoble, ĉar se li estis preta mortigi nekona-
+estus sin ĵetinta sur la korpon de la najbaro, tio estus senrezulta. Se li riskus elsalti, li samtiel kaŭzus sian propran morton, se ne kripligon. ĉiu ajn provo igi la viron voli, ke li haltu, ruiniĝos nun duoble, ĉar se li estis preta mortigi nekona-
 
 ton, kial li ne sopirus mortigi Vojtechon?
 
@@ -12887,9 +12180,7 @@ la unua vorto!
 
 akademio
 
-nomo de kelkaj fakaj duagradaj aŭ pli altaj lernejoj, kiuj tamen ne estas organizitaj laŭ universita-
-
-ta tradicio. Ekz. akademioj komercaj, muzikaj, pedagogiaj.
+nomo de kelkaj fakaj duagradaj aŭ pli altaj lernejoj, kiuj tamen ne estas organizitaj laŭ universitata tradicio. Ekz. akademioj komercaj, muzikaj, pedagogiaj.
 
 Alma mater
 
@@ -12957,9 +12248,7 @@ daguerrotipaĵoj primitiva origina formo de fotografaĵoj.
 
 Detva
 
-(elpar. djetva), regiono en mezo de Slovakujo ĉirkaŭ samnoma urbeto (2200 loĝantoj). La Detva-
-
-anoj, loĝantaj en izolejoj sur deklivoj de sia montara regiono, vivas el bredado de brutaro. Detva-
+(elpar. djetva), regiono en mezo de Slovakujo ĉirkaŭ samnoma urbeto (2200 loĝantoj). La Detvaanoj, loĝantaj en izolejoj sur deklivoj de sia montara regiono, vivas el bredado de brutaro. Detva-
 
 anoj estas popolo altkreska, kiu ĝuas en slovaka
 
@@ -13048,9 +12337,7 @@ Husanoj
 
 disĉiploj kaj partianoj de Magistro Jan Hus, reformula pastro, rektoro de universitato en Praha,
 
-bruligita pro herezo laŭ verdikto de eklezia koncilio en Konstanz en j. 1415. La movado Husana pre-
-
-dikis aplikon (iam tre rigoran) de kristanismaj
+bruligita pro herezo laŭ verdikto de eklezia koncilio en Konstanz en j. 1415. La movado Husana predikis aplikon (iam tre rigoran) de kristanismaj
 
 idealoj en praktika vivo kaj samtempe defendis la
 
@@ -13070,9 +12357,7 @@ Jakutoj
 
 indiĝenoj, nomadoj en norda Siberio.
 
-Jan Òiòka el Trocnov (1360-1424) genia ĉ. strategiulo, militista ĉefo de Husanoj, neniam venkita venkinto super enlan-daj kaj fremdlandaj krucmilitistoj. Majstro en atako same kiom en retiriĝo. Li kreis el simplaj kam-
-
-puloj unuan specon de konstanta soldataro tre
+Jan Òiòka el Trocnov (1360-1424) genia ĉ. strategiulo, militista ĉefo de Husanoj, neniam venkita venkinto super enlan-daj kaj fremdlandaj krucmilitistoj. Majstro en atako same kiom en retiriĝo. Li kreis el simplaj kampuloj unuan specon de konstanta soldataro tre
 
 prudente kaj inteligente armitan. Li transformis la
 
@@ -13137,9 +12422,7 @@ luĉanoj
 
 (ĉ. Luâané) ĉe˛oslovaka gento en regiono Luĉo sur
 
-dekstra bordo de rivero Ohĝe en okcidenta Bohemio, ĉirkaŭ la nuna urbo Òatec. Ilia princo Vlas-
-
-tislav estis venkita kaj mortigita de princo Neklan
+dekstra bordo de rivero Ohĝe en okcidenta Bohemio, ĉirkaŭ la nuna urbo Òatec. Ilia princo Vlastislav estis venkita kaj mortigita de princo Neklan
 
 reginta la genton de ĉehoj sidantaj en mezo de la
 
@@ -13155,9 +12438,7 @@ Malá strana
 
 (Malgranda flanko), unu el la malnovaj kaj antikvaj kvarataloj de Praha (laŭ numerado 3-a) sub la
 
-kastelo Hradâany, kun rimarkindaj antikvaj palacoj kaj temploj. i estas kunigita kun la pli moder-
-
-naj kvartaloj sur la dua bordo de rivero per Karloponto. Estas en ĝi butikoj kaj gastejoj malnov-
+kastelo Hradâany, kun rimarkindaj antikvaj palacoj kaj temploj. i estas kunigita kun la pli modernaj kvartaloj sur la dua bordo de rivero per Karloponto. Estas en ĝi butikoj kaj gastejoj malnov-
 
 modaj, la vivo de enloĝantoj en malnovaj, ofte
 
@@ -13175,9 +12456,7 @@ en Turâiansky Sv. Martin kiel centro de klerigaj kaj
 
 sciencaj tendencoj slovakaj. Eddonas librojn kaj
 
-gazetojn, fondis bibliotekon kaj muzeon, organizas sciencan esploradon de slovakaj lingvo kaj et-
-
-nografio.
+gazetojn, fondis bibliotekon kaj muzeon, organizas sciencan esploradon de slovakaj lingvo kaj etnografio.
 
 métier
 
@@ -13185,9 +12464,7 @@ métier
 
 Metodié
 
-slava kristana misiisto veninta kun Cirilo el Konstantinoplo en j. 863 en Grandan Moravion, invi-
-
-titaj de Rastislav, senditaj de Bizanca caro Miąelo
+slava kristana misiisto veninta kun Cirilo el Konstantinoplo en j. 863 en Grandan Moravion, invititaj de Rastislav, senditaj de Bizanca caro Miąelo
 
 III. Predikis la kristanismon per slava lingvo kaj
 
@@ -13205,9 +12482,7 @@ Aŭstri-hungaria. Unu Krono (K) havis 100 helerojn
 
 (filerojn). Kostis tiam tagmeza menuo en simpla
 
-restoracio 60 helerojn, en tre bona 1 Kronon, salajro de komencanta juna oficisto estis ĉ. 60 K mo-
-
-nate. En popola kalkulado oni uzadis tiam ofte ankoraŭ pli malnovan monunuon ”guldeno” = ”flo-
+restoracio 60 helerojn, en tre bona 1 Kronon, salajro de komencanta juna oficisto estis ĉ. 60 K monate. En popola kalkulado oni uzadis tiam ofte ankoraŭ pli malnovan monunuon ”guldeno” = ”flo-
 
 reno”, kiu valoris precize 2 kronojn. ĉe˛oslovakujo
 
@@ -13366,9 +12641,7 @@ sidejo de Matica slovenská.
 
 Ukraino
 
-vasta regiono en suda Rusujo, nune el Sovetiaj respublikoj, 464.000 kv. kilometroj, 30.000.000 loĝan-
-
-toj.
+vasta regiono en suda Rusujo, nune el Sovetiaj respublikoj, 464.000 kv. kilometroj, 30.000.000 loĝantoj.
 
 Venĉjo
 
@@ -13407,9 +12680,7 @@ Weimar
 
 (elparolu vajmar) urbo en suda Germanujo, kie
 
-vivis Goethe (1749-1832). Verko de lia juneco ”Suferoj de juna Werther”, en unua parto aŭtobio-
-
-grafia, priskribas la amon de Werther al juna bela
+vivis Goethe (1749-1832). Verko de lia juneco ”Suferoj de juna Werther”, en unua parto aŭtobiografia, priskribas la amon de Werther al juna bela
 
 edzino kaj finiĝas per memmortigo de Werther,
 
@@ -13440,9 +12711,7 @@ revuon de ĉe˛oslovaka arto, nek esti sistema traktato pri
 
 ĝia historio. Ni provos sur la mallonga spaco disponebla
 
-montri al la legantoj de la Antologio certan epokon kun konciza komentaro pri la aŭtoroj kaj iliaj skoloj. Kelkaj reproduk-
-
-toj donos eblon rigardi la ĉe˛oslovakan kulturon ankaŭ el alia
+montri al la legantoj de la Antologio certan epokon kun konciza komentaro pri la aŭtoroj kaj iliaj skoloj. Kelkaj reproduktoj donos eblon rigardi la ĉe˛oslovakan kulturon ankaŭ el alia
 
 flanko.
 
@@ -13466,16 +12735,11 @@ morta naturo.
 
 Grandan influon sur la ĉeąn pentroarton havis Josef Má-
 
-nes (1820-1871), kies gravecon oni ne povas sufiĉe kaj laŭmerite pritaksi en kelkaj linioj. Li estis artisto, kiu per sia genio venkis la malfekundan pasintecon, eltirinte el ĝi ĉion, kio ka-669
-
-
-pablis pluevolui. Radikante en romantismo, li lasis sin inspiri
+nes (1820-1871), kies gravecon oni ne povas sufiĉe kaj laŭmerite pritaksi en kelkaj linioj. Li estis artisto, kiu per sia genio venkis la malfekundan pasintecon, eltirinte el ĝi ĉion, kio kapablis pluevolui. Radikante en romantismo, li lasis sin inspiri
 
 de ĉeą historio. Vojaĝante, li detale ekkonis la plej belajn
 
-fizikajn kaj psikajn kvalitojn de la ĉe˛oslovaka popolo, la sanan ĉarmecon de la kampisto, la abundan formon kaj kolo-
-
-ran pompon de popola kostumo. En li kuniĝis avantaĝoj de
+fizikajn kaj psikajn kvalitojn de la ĉe˛oslovaka popolo, la sanan ĉarmecon de la kampisto, la abundan formon kaj koloran pompon de popola kostumo. En li kuniĝis avantaĝoj de
 
 perfekta desegnisto kun majstreco de koloroj. Li ilustris bildojn, popolajn kantojn, kreis seriojn da bildoj el prahistoriaj
 
@@ -13513,9 +12777,7 @@ romantika pejzaĝo, privivataj de tritonoj, feinoj, kentaŭroj …
 
 Josef Václav Myslbek (1848-1922) altentiris la ĉeąn skulptarton sur nivelon de arto tutmonda. Sub influo de Josef Má-
 
-nes ekhavas liaj verkoj lirikan karakteron kaj graciecon. Severe stila formo, nobla patoso. Plej konataj verkoj: Sankta Ven-
-
-ceslao en samnoma placo de Praha, Krucifikso; historiaj personoj, portretoj. Edukis kvanton da disĉiploj.
+nes ekhavas liaj verkoj lirikan karakteron kaj graciecon. Severe stila formo, nobla patoso. Plej konataj verkoj: Sankta Venceslao en samnoma placo de Praha, Krucifikso; historiaj personoj, portretoj. Edukis kvanton da disĉiploj.
 
 Mikoláô Aleô (1852-1913) apartenas al t. n. generacio de
 
@@ -13564,9 +12826,7 @@ plaketoj, monumento de Palackë en Praha.
 
 Oldĝich Blaòíâek (1867-), eminenta disĉiplo de Schweiger.
 
-Antonín Slavíâek (1870-1910). Impresionisma pejzaĝopentristo. Jen malproksimaj horizontoj kaj spacoj, jen koloabun-
-
-daj detalaĵoj estas konkerataj per lertega peniko de la majstro, kia ne nur vidas eksteraĵon, sed komprenas ankaŭ la spi-
+Antonín Slavíâek (1870-1910). Impresionisma pejzaĝopentristo. Jen malproksimaj horizontoj kaj spacoj, jen koloabundaj detalaĵoj estas konkerataj per lertega peniko de la majstro, kia ne nur vidas eksteraĵon, sed komprenas ankaŭ la spi-
 
 riton de la pejzaĝo.
 
@@ -13576,9 +12836,7 @@ oleon. Spirita simbolismo, liriko kaj dekoremo. Ripetiĝanta
 
 motivo: Naturo kun nudaj homaj korpoj.
 
-Frantiôek Bílek (1872-), pentristo kaj skulptisto. Verkoj plenaj de mistiko kaj ekstazo kun ĉefa ideo: oferado laŭ ekzem-
-
-plo de Kristo. Motivoj el ĉeą historio religia.
+Frantiôek Bílek (1872-), pentristo kaj skulptisto. Verkoj plenaj de mistiko kaj ekstazo kun ĉefa ideo: oferado laŭ ekzemplo de Kristo. Motivoj el ĉeą historio religia.
 
 Maxmilián Ôvabinskë (1873-). Eminenta fenomeno de ĉeą
 
@@ -13633,17 +12891,13 @@ esprimon: Misteraj vizaĝoj de bibliaj kaj mitologiaj personoj,
 
 primitivisma pejzaĝo, morta naturo.
 
-Jan Ôtursa (1808-1925). Altgrada majstro de ĉeą skulptarto. Li baldaŭ superis la samtempan impresemon kaj stilizan-
-
-tan simbolismon, sciis admirinde reprodukti plastikecon de
+Jan Ôtursa (1808-1925). Altgrada majstro de ĉeą skulptarto. Li baldaŭ superis la samtempan impresemon kaj stilizantan simbolismon, sciis admirinde reprodukti plastikecon de
 
 nuda homa korpo. Multnombraj verkoj, jen intime lirikaj, jen
 
 solene monumentalaj atestas pri tute escepta genio de la aŭtoro, kiu forte influis siajn disĉiplojn.
 
-La pentristo kaj grafikisto Frantiôek Podeôva (1893-), aŭtoro de eminentaj portretoj, de ampleksaj freskoj kaj sgrafi-
-
-toj, pentras plejparte figurojn. Post diversaj fazoj de sia evuluo li transiras al la plej interna: al la hejmo de siaj patroj, kie la tero kaj kruda laboro en la montaro lin inspiras al lia plej
+La pentristo kaj grafikisto Frantiôek Podeôva (1893-), aŭtoro de eminentaj portretoj, de ampleksaj freskoj kaj sgrafitoj, pentras plejparte figurojn. Post diversaj fazoj de sia evuluo li transiras al la plej interna: al la hejmo de siaj patroj, kie la tero kaj kruda laboro en la montaro lin inspiras al lia plej
 
 propra esprimo pentrista.
 
@@ -13651,9 +12905,7 @@ Petr Dillinger (1899-), grafikisto, disĉiplo de Ôvabinskë.
 
 Lignogravuraĵoj, akvafortoj, ilustraĵoj de libroj.
 
-Ludo Fulla (35 jara), avangardisto de slovaka pentrista moderno, fnstruanta la Slovakion de Benka per kolora en-
-
-tuziasmo. Ekspresionisto de dinamika esprimo, tuŝanta futurismon.
+Ludo Fulla (35 jara), avangardisto de slovaka pentrista moderno, fnstruanta la Slovakion de Benka per kolora entuziasmo. Ekspresionisto de dinamika esprimo, tuŝanta futurismon.
 
 Plej juna aŭtoro tie ĉi aperanta estas Koloman Sokol, la
 
@@ -13694,9 +12946,7 @@ Arne Novák, ĉeą literaturo laŭ la birdperspektivo. Tradukis
 
 Vincenc Krouòil. Brno, Barviâ & Novotnë, 1921. 28 p. 21x15 cm.
 
-Jaroslav Vrchlickë, Nokto en Karlùv Tën. Triakta komedio. Tradukita de Miloô Lukáô. (Ludita okaze de la XIII-a Universala kon-
-
-greso en Praha.) Eldonis Loka kongresa komitato de la XIII-a. 1921.
+Jaroslav Vrchlickë, Nokto en Karlùv Tën. Triakta komedio. Tradukita de Miloô Lukáô. (Ludita okaze de la XIII-a Universala kongreso en Praha.) Eldonis Loka kongresa komitato de la XIII-a. 1921.
 
 74 p. 20x13 cm.
 

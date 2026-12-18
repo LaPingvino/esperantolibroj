@@ -171,9 +171,7 @@ La maljunulo, ne rigardinte ĝin, malzorge ŝovis ĝin en la poŝon kaj diris:
 
 —Kvin fojojn mi intencis veni, sed neniam mi havis
 
-tempon. Jen unu afero, jen alia … tute ne eble estis! Cetere, mi mensogas … ĉion mi mensogis. Ne kredu, Bo-
-
-renka, al mi. Mi diris: marde mi redonos al vi la dek rublojn; ankaŭ tion ne kredu. Kredu neniun mian vorton.
+tempon. Jen unu afero, jen alia … tute ne eble estis! Cetere, mi mensogas … ĉion mi mensogis. Ne kredu, Borenka, al mi. Mi diris: marde mi redonos al vi la dek rublojn; ankaŭ tion ne kredu. Kredu neniun mian vorton.
 
 Mi faras nenion … Maldiligenteco, drinkado kaj honto iris sur la strato en tia kostumo, jen estas ĉio … Pardonu al mi, Borenka. Mi trifoje sendis al vi knabineton peti monon kaj mi skribis plendajn leterojn. Mi dankas vin pro la mono, sed ne kredu al la leteroj: mi mensogis. Mi hontas vin rabi, mia anĝelo; mi scias, ke vi havas apenaŭ sufiĉe por vi, ke vi mizere vin nutras, sed tia estas mia senhonteco, ke oni povus montradi min por mono! …
 
@@ -579,9 +577,7 @@ Kiam li trapasis la urban pordegon vestita per antilopa felo, tenante sub la bra
 
 dum ekzistos en Hindujo unu peco da pano por divido, neniu pastro aŭ almozulo suferos malsaton. Purun Dass neniam gustumis viandon, tre malofte fiŝon. Kvin ster-lingoj tute sufiĉis por liaj elspezoj en la tempo, kiam li disponis milionojn. Eĉ en Londono, dum la luksaj feste-noj, li neniam forgesis sian revon pri la ripozo kaj trankvilo: la longajn sablajn vojojn de Hindujo, kovritajn de postsignoj de nudpieduloj, la senĉesan malrapidan mo-vadon, la akran odoron de l’fumo leviĝanta kiel ĉifitaj rubandoj de la fajrujoj sub la figarboj, ĉe kiuj la vojaĝantoj sidiĝas al la vespermanĝo.
 
-Kiam venis la tempo por realigi ĉi tiun revon, la unua ministro preparis ĉion necesan kaj post tri tagoj pli facile estus trovi aerveziketon en la senfundaĵo de Atlan-tiko, ol Purun Dass’on inter la hindaj migruloj, kiuj sen-
-
-ĉese kuniĝas kaj disiĝas sur la ebenaĵoj de Hindujo.
+Kiam venis la tempo por realigi ĉi tiun revon, la unua ministro preparis ĉion necesan kaj post tri tagoj pli facile estus trovi aerveziketon en la senfundaĵo de Atlan-tiko, ol Purun Dass’on inter la hindaj migruloj, kiuj senĉese kuniĝas kaj disiĝas sur la ebenaĵoj de Hindujo.
 
 ĉiuvespere li sternis sian antilopan felon en la loko, kie renkontis lin la krepusko, jen en apudvoja monaęjo de l’migruloj, jen ĉe la argilaj kolonoj de altaro de Kala Pir, kie la ĵogis’oj, nebula sekto de sanktuloj, akceptis lin kiel homon, kiu respektas la kastojn kaj sektojn; jen proksime de malgrandaj hindaj vilaĝoj, kie la infanoj alportis al li nutraĵon, preparitan de iliaj gepatroj; aŭ sur la deklivoj de la paŝtejoj, kie la flamoj de lia fajrujo vekis la dormantajn kamelojn. Tio estis indiferenta por Purun Dass, aŭ pli ĝuste por Purun Bhagat, kiel li nun nomis sin mem. Kia estis la lando, popolo, nutraĵo, estis indiferente por li; sed senkonscie liaj piedoj portis lin al nord-oriento: de sudo al Rohtak, de Rohtak al Karnool, de Karnool al la ruinoj de Samanah; poste li iris laŭlonge de la sekiĝinta fluejo de rivero Eugger, kiu pleniĝas nur kiam pluvas en la montoj, ĝis fine li ekvidis malproksime la linion de Himalajaj montoj.
 
@@ -669,9 +665,7 @@ Ili esploris per siaj dentoj la bastonon, grimacis al la antilopa felo kaj fine 
 
 Ili tiel ekamis la varmegon de l’fajro, ke ili ĉirkaŭis ĝin de ĉiuj flankoj, kaj Purun Bhagat estis devigata forpeli ilin por ĵeti lignon en la fajrujon. Preskaŭ ĉiumatene li trovis grizfelan simion sub sia kovrilo, kaj la tutan tagon unu el membroj de la gento sidis ĉe lia flanko, fikse rigardis la neĝajn suprojn, kun neesprimeble saĝa kaj melankolia mieno.
 
-Post la simioj venis la barasingh, granda cervo, similanta nian ruĝan, sed pli forta. Li volis defroti sur la malvarmaj ŝtonoj de la statuo de Kali la veluron de siaj kornoj; ekvidinte homon sur la sojlo, li haltis senmova. Sed Purun Bhagat restis kvieta kaj trankvila; la reĝa besto malrapide proksimiĝis kaj tuŝetis lian ŝultron per la bu-
-
-ŝego, Purun Bhagat karesis per malvarmeta mano la
+Post la simioj venis la barasingh, granda cervo, similanta nian ruĝan, sed pli forta. Li volis defroti sur la malvarmaj ŝtonoj de la statuo de Kali la veluron de siaj kornoj; ekvidinte homon sur la sojlo, li haltis senmova. Sed Purun Bhagat restis kvieta kaj trankvila; la reĝa besto malrapide proksimiĝis kaj tuŝetis lian ŝultron per la buŝego, Purun Bhagat karesis per malvarmeta mano la
 
 kornetojn de l’besto. La tuŝo trankviligis la tremantan cervon, kiu mallevis la kapon, kaj Purun Bhagat komencis delikate purigi la kornojn. Poste la barasingh alkon-dukis sian inon kaj idon — kvietajn bestojn, kiuj remaĉis la nutraĵon sur la kovrilo de l’sanktulo; nokte la cervo venis sola por ricevi sian porcion da freŝaj nuksoj; liaj okuloj fariĝis verdaj de la rebrilo de l’fajrujo. Fine aperis eĉ la damcervo, la plej timema kaj malgranda de l’gento, kun rekte starantaj, longaj, kvazaŭ kuniklaj oreloj; la silentema mushick-nabha, en sia punktata vesto, ankaŭ volis ekscii, kion signifas la lumo en la sanktejo kaj ĝi enŝovis sian musan nazeton inter la genuojn de Purun Bhagat, proksimiĝante kaj forkurante kune kun la ombroj de la fajrujo. Purun Bhagat nomis ilin ĉiujn ”miaj fratoj” kaj per mallaŭta ”Bhai! Bhai!” elvokis ilin el la arbaro, se ili povis aŭdi lian voĉon. Ankaŭ la nigra himalaja urso, malgaja kaj suspektema Sona, kiu portas sur la mentono blankan signon, ofte pasis tie. ĉar Bhagat ne montris timon, Sona ne montris koleron, sed rigardis lin, pli kaj pli proksimiĝis kaj fine ankaŭ ĝi petis karesojn kaj regalon de pano aŭ beroj. Ofte kiam antaŭ la tagiĝo Bhagat suriris la dentan pinton por vidi, kiel sur la neĝaj suproj eklumiĝas la matenruĝo, li renkontis Sonan, kiu
 
@@ -809,10 +803,7 @@ flirtis en la aero kaj are falis sur la montojn.
 
 De tempo al tempo eksonis sur la paŝtejo plenda kan-to de paŝtisto, disflugis en la aero kaj eksilentis. Post momento la e˛o ripetis la kanton. ŝajnis ke la plendo trafis la ĉielan firmamenton kaj resaltinte eksonis sur la tero.
 
-En la fino de l’urbeto staris malgranda domo, tute kaŝita en hederoj. La domo estis ĉirkaŭita per muro, trans kiu kreskis cipresoj. Interne estis olivaj, figaj, granataj arboj kaj kaktoj. Sur la vojo post la ligna pordeto leviĝis la polvo, brilante en la sunaj radioj. Areto da nudpiedaj homoj iris tie, sekvante maljunulon kun granda, senhara kapo, nur ĉe la tempioj kovrita de arĝentaj bukloj. La areto ĵus foriris de la pordeto al la urbo kaj baldaŭ mal-49
-
-
-aperis post la arboj. La polvo iom post iom falis sur la vojon, kaj post momento en la pura aero tremis nur la sunaj briloj.
+En la fino de l’urbeto staris malgranda domo, tute kaŝita en hederoj. La domo estis ĉirkaŭita per muro, trans kiu kreskis cipresoj. Interne estis olivaj, figaj, granataj arboj kaj kaktoj. Sur la vojo post la ligna pordeto leviĝis la polvo, brilante en la sunaj radioj. Areto da nudpiedaj homoj iris tie, sekvante maljunulon kun granda, senhara kapo, nur ĉe la tempioj kovrita de arĝentaj bukloj. La areto ĵus foriris de la pordeto al la urbo kaj baldaŭ malaperis post la arboj. La polvo iom post iom falis sur la vojon, kaj post momento en la pura aero tremis nur la sunaj briloj.
 
 Antaŭ la domo, sub branĉoriĉa cedro estis pumpilo,
 
@@ -1043,9 +1034,7 @@ Kiam aperis la lumoj, malfermiĝis la fenestroj de l’do-mo de Crocco. Du frati
 
 Fine venis donna Ireno Moscarella, antaŭhistoria fraŭlino, nek malbona, nek gaja, ŝtoniĝinta en la apatio de sia vivo.
 
-Emma Demartino meditis sur la balkono. De du flankoj ludis du orkestroj; jen la marŝon reĝan, jen la him-non de Garibaldi. ŝi pensis. ŝi estis tre kontenta de la feliĉo de Rozino, sed se Karlo Scoppa, studento juristo en Neapolo ne estus malsukcesinta en du ekzamenoj, ŝi estus edziniĝinta antaŭ Rozino. Nun Karlĉjo estis en Neapolo prepariĝante al rea ekzameno. Eble la venonta aŭ-
-
-gusto vidos ilin jam geedzojn. Kia domaĝo perdi tutan
+Emma Demartino meditis sur la balkono. De du flankoj ludis du orkestroj; jen la marŝon reĝan, jen la him-non de Garibaldi. ŝi pensis. ŝi estis tre kontenta de la feliĉo de Rozino, sed se Karlo Scoppa, studento juristo en Neapolo ne estus malsukcesinta en du ekzamenoj, ŝi estus edziniĝinta antaŭ Rozino. Nun Karlĉjo estis en Neapolo prepariĝante al rea ekzameno. Eble la venonta aŭgusto vidos ilin jam geedzojn. Kia domaĝo perdi tutan
 
 
 jaron! ŝi jam estas dudek kvin-jara. Tio faris ŝin medi-tema kaj malkontenta. ŝi estis pala, velkinta, kaj Rozino, ŝia samaĝulino, radiis belecon kaj ĝojon, ĉarme regalis la gastojn per vino kaj kukoj, metante kun fiero la belan arĝenton, la maldikan vitron. ĉion ŝi ricevis de Vinĉjo!
@@ -1758,10 +1747,7 @@ Eĉ la leŭtenanto kaj Gizelo interrompis la murmuretadon kaj prepariĝis al aŭ
 
 preparis ĝin antaŭe, kaj la vekitaj rememoroj aperas tiel rapide, ke miaj vortoj povos malfacile sekvi ilin. — Li frotis la frunton per la mano kaj komencis:
 
-—Kiam mi antaŭ tridek jaroj entombigis mian edzinon, mi iom da tempo vivis tute izolita. Ne eble estis por mi dum la unua jaro de l’doloro plenumi miajn profe-siajn devojn, vivi inter la homoj: mi forlasis la urbon kaj ekloĝis en ĉasista dometo profunde en la arbaro, kvan-95
-
-
-kam jam estis vintro. Maljuna servistino, blanka pudelo, portreto de mia mortinta edzino, ŝia plej amata ka-nario, — jen estis la tuta mia societo. Mi prenis ankaŭ librojn, ĉar mi volis ne nur funebri, sed ankaŭ labori, kaj harmoniumon, la saman sur kiu mi akompanadis la edzinon, kiam ŝi kantis per sia bela alda voĉo pian ”Ave Maria”.
+—Kiam mi antaŭ tridek jaroj entombigis mian edzinon, mi iom da tempo vivis tute izolita. Ne eble estis por mi dum la unua jaro de l’doloro plenumi miajn profe-siajn devojn, vivi inter la homoj: mi forlasis la urbon kaj ekloĝis en ĉasista dometo profunde en la arbaro, kvankam jam estis vintro. Maljuna servistino, blanka pudelo, portreto de mia mortinta edzino, ŝia plej amata ka-nario, — jen estis la tuta mia societo. Mi prenis ankaŭ librojn, ĉar mi volis ne nur funebri, sed ankaŭ labori, kaj harmoniumon, la saman sur kiu mi akompanadis la edzinon, kiam ŝi kantis per sia bela alda voĉo pian ”Ave Maria”.
 
 Johanino estis tre pia — mi ne; tion solan ŝi riproĉis al mi. ”Oh, la tempo venos ankoraŭ, ofte diris ŝi, — kiam signo el alia mondo montros al vi, ke viaj duboj estis pekaj”. — ”Sed tiaj signoj ne ekzistas. Neniam venis sci-igo el la alia mondo”. ”Silentu — diris ŝi metante sian manon sur mian buŝon, — vi ĉagrenas min. Kiam mi aŭdas tiajn viajn vortojn, mi volus morti por aperi antaŭ vi, kiel spirito … kaj mi faros tion”. Kiam post apenaŭ unu-jara geedza feliĉo ŝi kuŝis sur la mortlito, ŝi diris al mi:
 

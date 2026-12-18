@@ -78,9 +78,7 @@ uste tia multflanka kunlaboro ilustras la unikajn eblecojn, kiujn donas la lingv
 Kerstin Rohdin
 
 
-Nun mi rakontos pri mia frato. Mia frato Jonatano Leonkoro, pri li mi volas rakonti. La rakonto estas kvazaŭ fa-
-
-belo, mi opinias, kaj ankaŭ iomete kiel fantom-rakonto, kaj tamen ĝi estas vera. Sed plej verŝajne nur Jonatano kaj mi tion scias.
+Nun mi rakontos pri mia frato. Mia frato Jonatano Leonkoro, pri li mi volas rakonti. La rakonto estas kvazaŭ fabelo, mi opinias, kaj ankaŭ iomete kiel fantom-rakonto, kaj tamen ĝi estas vera. Sed plej verŝajne nur Jonatano kaj mi tion scias.
 
 Jonatano ne nomiĝis Leonkoro dekomence. Lia familia
 
@@ -232,9 +230,7 @@ Estas malfacile, mi ne povas, ne, mi ne povas tion rakonti.
 
 Sed en la gazeto poste estis skribite jene:
 
-”Hieraŭ vespere, tie ĉi en la urbo en la kvartalo Fakelrosen furiozis terura incendio, kiu ĝiscindre forbruligis unu el la malnovaj lignaj domoj tieaj, kaj unu homa vivo perdiĝis. Kiam la fajro ekflamiĝis, dekjara knabo, Karlo Leo-
-
-no, troviĝis sola kaj kuŝante malsana en la lito en loĝejo en la dua etaĝo. Tuj poste venis hejmen lia frato, dek-tri-jara Jonatano Leono, kaj antaŭ ol iu povis lin malhelpi,
+”Hieraŭ vespere, tie ĉi en la urbo en la kvartalo Fakelrosen furiozis terura incendio, kiu ĝiscindre forbruligis unu el la malnovaj lignaj domoj tieaj, kaj unu homa vivo perdiĝis. Kiam la fajro ekflamiĝis, dekjara knabo, Karlo Leono, troviĝis sola kaj kuŝante malsana en la lito en loĝejo en la dua etaĝo. Tuj poste venis hejmen lia frato, dek-tri-jara Jonatano Leono, kaj antaŭ ol iu povis lin malhelpi,
 
 tiu kuregis en la preskaŭ tute fajrovolvitan domon por
 
@@ -259,9 +255,7 @@ Sur alia paĝo de la gazeto estis skribite pIi pri Jonatano. Tio estis skribita 
 
 ĉu vere via nomo ne devus esti Jonatano Leonkoro? ĉu
 
-vi memoras, kiam ni en la historio-libro legis pri iu kuraĝa angla reĝo kun la nomo Rikardo Leonkoro? ĉu vi me-
-
-moras, kiel vi tiam diris: ”Nu, tiel kuraĝa, ke oni estos
+vi memoras, kiam ni en la historio-libro legis pri iu kuraĝa angla reĝo kun la nomo Rikardo Leonkoro? ĉu vi memoras, kiel vi tiam diris: ”Nu, tiel kuraĝa, ke oni estos
 
 priskribita en la historiaj libroj poste, tiel kuraĝa mi neniam povus esti!’ Kara Jonatano, eĉ se ne estos skribite
 
@@ -304,9 +298,7 @@ kaj mi kuŝis kaj plorsopiris al li kaj timis kaj estis malfeliĉa kaj malsana k
 
 Tiam okazis.
 
-Kuŝante tie kaj plorante, kun la vizaĝo kaŝita en la kuseno, mi aŭdis kveradon tute proksime, kaj kiam mi levis la kapon, kolombo sidis sur la fenestrobreto kaj rigardis min per amikaj okuloj. Neĝoblanka kolombo — bone notu — ne tia griza, kiaj estas la kolomboj en la korto! Neĝoblanka kolombo, neniu povus kompreni mian senton, kiam mi ekvidis ĝin. ĉar estis precize kiel en la kanto — ”blanka kolomb’, ho kara, ser-
-
-ĉos ja vin”. Kaj estis kvazaŭ mi denove aŭdis Jonatanon kan-ti: ”Eta Biskot’ alflugos je nokta hor’.” Sed nun estis li, kiu venis al mi anstataŭe.
+Kuŝante tie kaj plorante, kun la vizaĝo kaŝita en la kuseno, mi aŭdis kveradon tute proksime, kaj kiam mi levis la kapon, kolombo sidis sur la fenestrobreto kaj rigardis min per amikaj okuloj. Neĝoblanka kolombo — bone notu — ne tia griza, kiaj estas la kolomboj en la korto! Neĝoblanka kolombo, neniu povus kompreni mian senton, kiam mi ekvidis ĝin. ĉar estis precize kiel en la kanto — ”blanka kolomb’, ho kara, serĉos ja vin”. Kaj estis kvazaŭ mi denove aŭdis Jonatanon kan-ti: ”Eta Biskot’ alflugos je nokta hor’.” Sed nun estis li, kiu venis al mi anstataŭe.
 
 Mi volis ion diri, sed mi ne kapablis. Mi nur kuŝis tie kaj aŭdis kiel la kolombo kveradis, kaj malantaŭ la kverado aŭ meze en la kverado aŭ kiel tion diri, mi aŭdis la voĉon de Jonatano. Sed ĝi ne sonis kiel kutime. Estis nur kiel stranga flustrado en la tuta kuirejo. i ŝonis preskaŭ kiel fantomrakonto,
 
@@ -503,9 +495,7 @@ Ke li povis pensi tion!
 
 ”Jes, sed tion mi ja promesis,” respondis Jonatano. Kaj fak-te estis ekzakte tio, kion li promesis, kiam li sidis ĉe mi hejme en la kuirejo. Sed nun mi vidis, ke li vere pravis, kaj pri tio mi ĝojis.
 
-Ekzistas multe da aferoj, kiujn oni neniam forgesas. Neniam, neniam ajn mi forgesos tiun unuan vesperon en la kui-
-
-rejo en la Rajdisto-bieno; kiel mirige estis, kaj kiel bone mi fartis, kiam mi povis kuŝi kaj paroli kun Jonatano kiel antaŭe.
+Ekzistas multe da aferoj, kiujn oni neniam forgesas. Neniam, neniam ajn mi forgesos tiun unuan vesperon en la kuirejo en la Rajdisto-bieno; kiel mirige estis, kaj kiel bone mi fartis, kiam mi povis kuŝi kaj paroli kun Jonatano kiel antaŭe.
 
 Nun ni denove loĝis en kuirejo, kiel ni ĉiam faris. Sed ĝi ne similis al nia kuirejo hejme en la urbo. La kuirejo en la Rajdisto-bieno certe estis pratempa, mi pensas, kun siaj krudaj
 
@@ -1147,9 +1137,7 @@ manĝis ilin. Nun la tagoj estis varmaj, preskaŭ someraj. Tamen mi devis hejti 
 
 la suno ankoraŭ ne trapenetris la dikajn murojn de nia domo.
 
-Estis al mi malvarme, kiam mi enlitiĝis sur mian dormobenkon, sed mi baldaŭ endormiĝis. Kaj mi sonĝis pri Jona-
-
-tano. La sonĝo estis tiel teruriga, ke ĝi vekis min.
+Estis al mi malvarme, kiam mi enlitiĝis sur mian dormobenkon, sed mi baldaŭ endormiĝis. Kaj mi sonĝis pri Jonatano. La sonĝo estis tiel teruriga, ke ĝi vekis min.
 
 ”Jes, Jonatano,” mi kriis. ”Mi venos,” mi kriis kaj eksaltis de la lito. En la malhelo ĉirkaŭanta min ŝajnis e˛iĝi sovaĝaj krioj, la krioj de Jonatano! Li vokis min en la sonĝo, li bezonis helpon! Tion mi sciis. Mi ankoraŭ aŭdis lin, kaj mi volis elkuri en la malhelan nokton por atingi lin, kie ajn li estus. Sed mi konstatis, kiel neebla tio estas. Kion mi kapablis fari? Neniu estis tiel senpova kiel mi! Mi nur povis eniri mian liton denove, kaj tie mi kuŝis tremante kaj sentis mnfuzita kaj eta kaj timema kaj sola — la plej sola en la mondo.
 
@@ -1214,9 +1202,7 @@ sonis! ĉion ĉi mi ja rakontos al Jonatano, kiam mi renkontos lin. Tiel mi pens
 
 Se mi renkontos lin, mi poste pensis. Sed se ne …
 
-Abrupte mi perdis mian kuraĝon. Mi fariĝis eta mizera fiulo denove. Timema mizerulo tia, kia mi ĉiam estis. Kaj laŭ-
-
-kutime mi tiam sopiris al Fjalaro. Tuj mi devis iri al li. Li estis la sola, kiu iom helpis min, kiam mi estis malgaja kaj timema. Kiel ofte mi staris apud li en la stalfako, kiam mi ne plu havis la forton resti sola! Kiel ofte jam estis konsolo, rigardi en liajn saĝajn okulojn kaj senti lian varmecon kaj la molecon
+Abrupte mi perdis mian kuraĝon. Mi fariĝis eta mizera fiulo denove. Timema mizerulo tia, kia mi ĉiam estis. Kaj laŭkutime mi tiam sopiris al Fjalaro. Tuj mi devis iri al li. Li estis la sola, kiu iom helpis min, kiam mi estis malgaja kaj timema. Kiel ofte mi staris apud li en la stalfako, kiam mi ne plu havis la forton resti sola! Kiel ofte jam estis konsolo, rigardi en liajn saĝajn okulojn kaj senti lian varmecon kaj la molecon
 
 
 de lia nazo. Sen Fjalaro mi ne povus travivi la foreston de Jonatano.
@@ -2830,9 +2816,7 @@ Mi ne komprenis, kial li tiel ĝojis pro la pasvortoj, ĉar li tamen ne trairos 
 
 meze en mia malfeliĉo, ĉar mi kapablis gajigi lin per tia eta informo.
 
-Matiaso eniris la dormoĉambron por ordigi ĝin, kaj Jonatano postkuris lin. Ili mallaŭte interparolis. Mi ne multon aŭ-
-
-dis, nur ke Jonatano diris:
+Matiaso eniris la dormoĉambron por ordigi ĝin, kaj Jonatano postkuris lin. Ili mallaŭte interparolis. Mi ne multon aŭdis, nur ke Jonatano diris:
 
 ”Se mi malsukcesos, vi prizorgu mian fraton, ĉu ne?”
 
@@ -3714,9 +3698,7 @@ Longa kiel la eterno ĝi estis, kaj plena de teruraĵoj. Sed kiam oni komplete e
 Longe, longe ni tiel rampis, kaj kiam ni finfine eliris al la
 
 
-taglumo apud Grimo kaj Fjalaro, ĝisvunde skrapitaj, sangoŝmiritaj kaj trempitaj de malsekeco, preskaŭ mortintaj pro el-
-
-ĉerpiĝo, tiam la nokto jam finiĝis kaj estis mateno. Orvaro etendis siajn brakojn, kvazaŭ li volus ĉirkaŭbraki la teron kaj la ĉielon kaj ĉion, kion li vidas, sed la brakoj falis malsupren.
+taglumo apud Grimo kaj Fjalaro, ĝisvunde skrapitaj, sangoŝmiritaj kaj trempitaj de malsekeco, preskaŭ mortintaj pro elĉerpiĝo, tiam la nokto jam finiĝis kaj estis mateno. Orvaro etendis siajn brakojn, kvazaŭ li volus ĉirkaŭbraki la teron kaj la ĉielon kaj ĉion, kion li vidas, sed la brakoj falis malsupren.
 
 Li jam dormis. Ni ĉiuj tri profunde endormiĝis kaj nenion
 
@@ -4507,10 +4489,7 @@ La krepusko pli kaj pli densiĝis, kaj la montoj pli kaj pli nigriĝis. randaj n
 
 ĝin. Tio memorigis min pri tio, kion mi volis forgesi. Trista, trista ĉio estis, kaj neniam mi denove estos gaja, mi imagis.
 
-Mi pli proksimiĝis al Jonatano. Li sidis senmova, apoganta sntraŭ la montoflanko, kaj lia vizaĝo estis pala. Li as-187
-
-
-pektis kiel fabela princo, sed pala kaj elĉerpita princo li estis.
+Mi pli proksimiĝis al Jonatano. Li sidis senmova, apoganta sntraŭ la montoflanko, kaj lia vizaĝo estis pala. Li aspektis kiel fabela princo, sed pala kaj elĉerpita princo li estis.
 
 Kompatinda Jonatano, ankaŭ vi ne estas gaja, mi rimarkis, ho, se mi nur povus gajigi vin iomete!
 

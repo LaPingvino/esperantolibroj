@@ -41,13 +41,9 @@ kiu okazis en ombro de sankta olivo.
 
 kiel damne ĝi treniĝis. Mi opinias, ke mi eĉ ne bezonus
 
-prezenti resumon, nu, sed por ke ne estu formalaj ekscepcioj — Do, la akuzita Prometeo, ĉi tiea civitano, ve-
+prezenti resumon, nu, sed por ke ne estu formalaj ekscepcioj — Do, la akuzita Prometeo, ĉi tiea civitano, venigite antaŭ la tribunalon tial, ke li inventis fajron kaj
 
-nigite antaŭ la tribunalon tial, ke li inventis fajron kaj
-
-per tio iel — hm, hm — atencis la validan ordon, konfesis, ke: unue, li inventis efektive la fajron; plue, ke li ka-
-
-pablas kiam ajn plaĉas al li, kaŭzi la samon per agado
+per tio iel — hm, hm — atencis la validan ordon, konfesis, ke: unue, li inventis efektive la fajron; plue, ke li kapablas kiam ajn plaĉas al li, kaŭzi la samon per agado
 
 nomata fajroŝtonado; trie, ke li ĉi tiun sekreton, respektive skandalan inventon neniel laŭorde retenis, eĉ ne
 
@@ -85,9 +81,7 @@ mem, ĝi estas nenio alia ol fulmo, kaj fulmo, kiel ĝenerale estas konate, esta
 
 de Zeŭso la Tondroreganto. Bonvolu klarigi al mi, sinjoroj, kiel venas ia tia Prometeo al dia fajro? Kiarajte li ĝin
 
-ekposedis? Kie entute li ĝin prenis? Prometeo volas kredigi al ni, ke simple li ĝin inventis; sed kiaj stultaj el-
-
-turniĝoj, — se ĝi estus tiel sendanĝera, kial ne estus inventinta la fajron iu el ni? Laŭ mia konv, sinjoroj,
+ekposedis? Kie entute li ĝin prenis? Prometeo volas kredigi al ni, ke simple li ĝin inventis; sed kiaj stultaj elturniĝoj, — se ĝi estus tiel sendanĝera, kial ne estus inventinta la fajron iu el ni? Laŭ mia konv, sinjoroj,
 
 Prometeo la fajron simple ŝtelis de niaj dioj. Liaj neado
 
@@ -108,9 +102,7 @@ mungis en pinton de sia mantelo.
 
 havas ion por diri?”
 
-”Mi petas pardonon,” diris Apometeo, ”sed mi ne povas konsenti kun la konkludoj de la estimata sinjoro ko-
-
-lego. Mi mem rigardis, kiam la nomita Prometeo ekflamigis la fajron; kaj mi diros al vi sincere, sinjoroj, ja —
+”Mi petas pardonon,” diris Apometeo, ”sed mi ne povas konsenti kun la konkludoj de la estimata sinjoro kolego. Mi mem rigardis, kiam la nomita Prometeo ekflamigis la fajron; kaj mi diros al vi sincere, sinjoroj, ja —
 
 inter ni — ĝi estas tute nenio. Inventi fajron, tion scius
 
@@ -134,19 +126,13 @@ aron da atestantoj, kiuj depoziciis, ke provante la buban
 
 inventon de Prometeo suferis gravajn brulvundojn, eĉ
 
-en kelkaj kazoj damaĝojn je havaĵo. Sinjoroj, se disvastiĝos kulpe de Prometeo la uzado de fajro, kion bedaŭ-
+en kelkaj kazoj damaĝojn je havaĵo. Sinjoroj, se disvastiĝos kulpe de Prometeo la uzado de fajro, kion bedaŭrinde oni jam ne povas malhelpi, neniu el ni estos sekura
 
-rinde oni jam ne povas malhelpi, neniu el ni estos sekura
-
-pri sia vivo kaj ankaŭ ne pri sia posedaĵo, sed tio, sinjoroj, povas signifi finon de la tuta civilizo. Sufiĉas mini-
-
-muma malsingardo — kaj antaŭ kio haltos tiu malkvieta
+pri sia vivo kaj ankaŭ ne pri sia posedaĵo, sed tio, sinjoroj, povas signifi finon de la tuta civilizo. Sufiĉas minimuma malsingardo — kaj antaŭ kio haltos tiu malkvieta
 
 elemento? Prometeo, sinjoroj, kulpiĝis pro puninda facilanimeco per tio, ke li enmondigis ion tiel malutilan.
 
-Mi formulus lian kulpon kiel krimon de grava korpodifekto kaj endanĝerigado de la publika sekureco. Rila-
-
-te tion mi estas por dumviva puno per mallibero kun
+Mi formulus lian kulpon kiel krimon de grava korpodifekto kaj endanĝerigado de la publika sekureco. Rilate tion mi estas por dumviva puno per mallibero kun
 
 malmola lito kaj katenoj. Mi finparolis, sinjoro prezidanto.”
 
@@ -179,9 +165,7 @@ preskaŭ egalaj al la dioj,” flustris Antimeteo kaj subite li
 
 akre ektondris. ”Mi akuzas Prometeon, ke ĉi tiun diecan
 
-kaj nesupereblan elementon fajron li konfidis al paŝtistoj kaj sklavoj, al kiu ajn, kiu venis; ke li ne transdo-
-
-nis ĝin en kompetentajn manojn, kiuj gardus ĝin kiel
+kaj nesupereblan elementon fajron li konfidis al paŝtistoj kaj sklavoj, al kiu ajn, kiu venis; ke li ne transdonis ĝin en kompetentajn manojn, kiuj gardus ĝin kiel
 
 ŝtatan trezoron kaj per ĝi regus. Mi akuzas Prometeon,
 
@@ -203,9 +187,7 @@ postulas la vorton? Do, laŭ la opinio de la tribunalo la
 
 akuzita Prometeo estas trovita kulpa kaj pro krimo de
 
-blasfemo kaj sakrilegio, kaj pro krimo de grava korpolezo, respektive damaĝo al fremda posedaĵo kaj endanĝe-
-
-rigado de la publika sekureco, kaj pro krimo de perfido.
+blasfemo kaj sakrilegio, kaj pro krimo de grava korpolezo, respektive damaĝo al fremda posedaĵo kaj endanĝerigado de la publika sekureco, kaj pro krimo de perfido.
 
 Sinjoroj, mi proponas ŝarĝi lin per dumviva puno per
 
@@ -220,9 +202,7 @@ mortpunon. Hm.”
 
 ”ĵus mi pripensas tion,” murmuris Ameteo. ”Estus
 
-eble tiel … kondamni Prometeon al tio, ke li estu dumvive alĉenita al roko … eble vulturoj elbekus lian mal-
-
-pian hepaton, ĉu vi bonvolas kompreni?”
+eble tiel … kondamni Prometeon al tio, ke li estu dumvive alĉenita al roko … eble vulturoj elbekus lian malpian hepaton, ĉu vi bonvolas kompreni?”
 
 ”Tio estus ebla,” diris kontentigite Hipometeo. ”Sinjoroj, tio estus foje ekzempla puno je tiaj — hm, krimaj
 
@@ -231,9 +211,7 @@ ekstravagancoj, ĉu? ĉu iu havas ian kontraŭdiron? Do ni
 estus pretaj.”
 
 
-”Kaj kial, paĉjo, vi kondamnis tiun Prometeon al morto?” demandis Hipometeon ĉe vespermanĝo lia filo Epi-
-
-meteo.
+”Kaj kial, paĉjo, vi kondamnis tiun Prometeon al morto?” demandis Hipometeon ĉe vespermanĝo lia filo Epimeteo.
 
 ”Tion vi ne komprenas,” murmuris Hipometeo, dume
 
@@ -245,9 +223,7 @@ la fajro estas bona. — Tio estis pro kaŭzoj de publika
 
 intereso, ĉu vi scias? Kien kondukus, se iu ajn povus senpune veni kun io nova kaj granda, ĉu? Sed io ankoraŭ
 
-mankas al tiu viando — Jen ideo!” ĝoje li ekkriis. ”Rostitan femuron oni devus sali kaj ajli! Jen la ĝusta! Kna-
-
-bo, tio estas ja invento! Vidu, tion tia Prometeo ne malkovrus!”
+mankas al tiu viando — Jen ideo!” ĝoje li ekkriis. ”Rostitan femuron oni devus sali kaj ajli! Jen la ĝusta! Knabo, tio estas ja invento! Vidu, tion tia Prometeo ne malkovrus!”
 
 [1932]
 
@@ -260,9 +236,7 @@ Rájec, kie laŭ la spuroj estis trovita grego da boacoj; la
 
 virinoj dume kolektis en la arbaro oksikokojn kaj nur de
 
-temp’ al tempo estis aŭdebla ilia akresona kriado kaj babilado; la infanoj plej verŝajne padelis malsupre en rive-
-
-reto — cetere kiu kapablus kontroli tiujn gebubojn, ularon friponan kaj lupmoran. Kaj do la maljuna prahomo
+temp’ al tempo estis aŭdebla ilia akresona kriado kaj babilado; la infanoj plej verŝajne padelis malsupre en rivereto — cetere kiu kapablus kontroli tiujn gebubojn, ularon friponan kaj lupmoran. Kaj do la maljuna prahomo
 
 Janeĉek dormetis en tiu malofta silento sub la modera
 
@@ -280,9 +254,7 @@ juna, ekpensis la maljuna Janeĉekino; tiu ventkapulino
 
 tion nur tiel neglekte duonskrapas kaj jam denove kuras
 
-karesi kaj dorloti la infanojn — tia felo, pensas la maljuna Janeĉekino, neniom rezistas, nepre ne, ĝi aŭ sekputri-
-
-ĝas aŭ ŝimiĝas; sed mi ne miksos min en ŝiajn aferojn,
+karesi kaj dorloti la infanojn — tia felo, pensas la maljuna Janeĉekino, neniom rezistas, nepre ne, ĝi aŭ sekputriĝas aŭ ŝimiĝas; sed mi ne miksos min en ŝiajn aferojn,
 
 
 pensas sinjorino Janeĉek, se la filo mem tion ne diros al
@@ -379,9 +351,7 @@ rompiĝas al vi ĉiumomente. Nu ne gravas, diras la filo,
 do oni donas novan kaj prete. Nu jes, sed kien tio kondukas? ĉiumomente novan ĵetlancon! Diru mem, kiu
 
 
-tion iam vidis? Hominjo, tia bone farita silika pinto devis elteni longegajn jarojn! Sed mi diras, miaj vortoj pra-
-
-viĝos: ja foje ili ankoraŭ ŝate revenos al niaj solidaj ŝtonarmiloj! Tial mi kolektas kie ajn mi ion trovas: mal-
+tion iam vidis? Hominjo, tia bone farita silika pinto devis elteni longegajn jarojn! Sed mi diras, miaj vortoj praviĝos: ja foje ili ankoraŭ ŝate revenos al niaj solidaj ŝtonarmiloj! Tial mi kolektas kie ajn mi ion trovas: mal-
 
 novajn sagojn kaj batilojn kaj silikajn tranĉilojn — Kaj
 
@@ -393,9 +363,7 @@ indigno. ”Nu vidu,” aŭdiĝis sinjorino Janeĉek por alkonduki lin al aliaj 
 
 Panjo, diras al mi la bofilino, kial ĝin tiom priskrapadi,
 
-domaĝe pri la laboro; provu foje tani la felon per cindro, tio almenaŭ ne fetoras.” — ”Min vi volas instrui,” ab-
-
-ruptis la maljunulino la forestantan bofilinon, ”mi scias,
+domaĝe pri la laboro; provu foje tani la felon per cindro, tio almenaŭ ne fetoras.” — ”Min vi volas instrui,” abruptis la maljunulino la forestantan bofilinon, ”mi scias,
 
 kion mi scias! De ĉiam la feloj estis nur priskrapataj kaj
 
@@ -444,9 +412,7 @@ La manoj de sinjorino Janeĉek sinkis en la sinon. ”Vi,”
 
 ŝi diris, ”kaj de kie ili prenas ĉi tiujn sensencaĵojn?”
 
-”Nu, laŭdire tio estas nun moderna,” maĉetis sendente la maljunulo. ”Mi petas vin, tie en tiu direkto, kvar ta-
-
-gojn da marŝo de ĉi tie, almigris iu nova gento, tia fremda kanajlaro, kaj ili tion onidire tiel faras. — Vi devas scii,
+”Nu, laŭdire tio estas nun moderna,” maĉetis sendente la maljunulo. ”Mi petas vin, tie en tiu direkto, kvar tagojn da marŝo de ĉi tie, almigris iu nova gento, tia fremda kanajlaro, kaj ili tion onidire tiel faras. — Vi devas scii,
 
 ĉiujn ĉi malsaĝaĵojn la niaj havas de ili. La ostarmilojn
 
@@ -537,9 +503,7 @@ ekstazo, ”ke ĝi ne plu longe daŭros!”
 
 Kiel dum la malnovaj tempoj
 
-Al Eŭpatoro, civitano el Tebo kaj korbisto, kiu sidante sur korteto plektis siajn korbojn, alkuris lia naj-
-
-baro Filagoro kaj vokis jam de malproksime: ”Eŭpatoro,
+Al Eŭpatoro, civitano el Tebo kaj korbisto, kiu sidante sur korteto plektis siajn korbojn, alkuris lia najbaro Filagoro kaj vokis jam de malproksime: ”Eŭpatoro,
 
 Eŭpatoro, lasu viajn korbojn kaj aŭskultu! Okazas teruraj aferoj!”
 
@@ -571,9 +535,7 @@ estas kulpigata?”
 
 ”uste tion oni ne scias,” diris la najbaro. ”Oni diras
 
-tion kaj alion, sed la oficialaj lokoj silentas, ĉar la enketado ne estas ankoraŭ finita. Sed sur la placo estas tu-
-
-multo, io vidinda por vi! Kelkaj krias, ke Nikoma˛io estas senkulpa — ”
+tion kaj alion, sed la oficialaj lokoj silentas, ĉar la enketado ne estas ankoraŭ finita. Sed sur la placo estas tumulto, io vidinda por vi! Kelkaj krias, ke Nikoma˛io estas senkulpa — ”
 
 ”Atendu iom; kiel ili povas krii, ke li estas senkulpa,
 
@@ -694,22 +656,15 @@ pro nenio kaj por nenio? Mi diros al vi, junuloj, kio ĝi
 
 estas: ĝi estas neniu milito, nur la sinjoroj armeestroj kaj
 
-ranguloj faris al si je ŝtataj kostoj ekskurson; kaj ni malnovaj soldatoj, ni buŝmalfermu je tio, kiel iu dando, naz-
-
-viŝulo kaj panjo-fileto kuradas tra la tendaro kaj fanfaronas pri sia ŝildo. Tiela ĝi estas, homido.”
+ranguloj faris al si je ŝtataj kostoj ekskurson; kaj ni malnovaj soldatoj, ni buŝmalfermu je tio, kiel iu dando, nazviŝulo kaj panjo-fileto kuradas tra la tendaro kaj fanfaronas pri sia ŝildo. Tiela ĝi estas, homido.”
 
 ”Vi opinias A˛ilon Peleidon,” diris juna Laomedonto.
 
-”Tiun aŭ iun alian,” deklaris Tersito. ”Kiu havas okulojn en la kapo, scias, kiun ĝi celas. Sinjoroj, tion ja ne-
-
-
-niu kredigos al ni: se temus vere pri tio, ke ni konkeru
+”Tiun aŭ iun alian,” deklaris Tersito. ”Kiu havas okulojn en la kapo, scias, kiun ĝi celas. Sinjoroj, tion ja neniu kredigos al ni: se temus vere pri tio, ke ni konkeru
 
 tiun idiotan Trojon, do ni ĝin jam delonge havus. Nur
 
-ege terni kaj ĝi estus jam ŝutiĝinta. Kial oni ne entreprenas atakon kontraŭ la ĉefa pordego? Vi scias, tian soli-
-
-dan imponan sturmon kun krio, minacoj kaj kantado de
+ege terni kaj ĝi estus jam ŝutiĝinta. Kial oni ne entreprenas atakon kontraŭ la ĉefa pordego? Vi scias, tian solidan imponan sturmon kun krio, minacoj kaj kantado de
 
 militkantoj kaj tuj estus fino de la milito.”
 
@@ -721,9 +676,7 @@ Trojo ne falos.”
 
 Trojanoj estas timeguloj, malbravuloj, skabiuloj kaj kanajlaro. Nur unufoje energie montri al ili, kiuj ni estas,
 
-Grekoj! Vi okulus, kiel ili retiriĝus kaj ĝemaĉus pri kompato! Sufiĉus iam-tiam ekataki la trojajn virinojn iran-
-
-tajn vespere por akvo —”
+Grekoj! Vi okulus, kiel ili retiriĝus kaj ĝemaĉus pri kompato! Sufiĉus iam-tiam ekataki la trojajn virinojn irantajn vespere por akvo —”
 
 ”Ataki virinojn,” ŝultrolevis Hipodamo el Megaro,
 
@@ -731,9 +684,7 @@ tajn vespere por akvo —”
 
 ”Milito estas milito,” ekkriis Tersito kuraĝege. ”Vi, Hipodamo, estas bela patrioto! ĉu vi pensas, ke ni venkos
 
-en la milito per tio, se la moŝta A˛ilo unufoje en kvaronjaro aranĝas publikan interbatiĝon kun tiu blufulo Hek-
-
-toro? Homo, tiuj du estas glate interkonsentintaj kaj ludekzercitaj, vere ĝojinde; iliaj dueloj, tio estas solo-nume-
+en la milito per tio, se la moŝta A˛ilo unufoje en kvaronjaro aranĝas publikan interbatiĝon kun tiu blufulo Hektoro? Homo, tiuj du estas glate interkonsentintaj kaj ludekzercitaj, vere ĝojinde; iliaj dueloj, tio estas solo-nume-
 
 roj, por ke la flavbekuloj pensu, ke tiuj du batalas por ili!
 
@@ -764,9 +715,7 @@ kia heroo. Mi miras pri vi, ke vi tion ne vidas.”
 
 ne parolas; sed la tuta popolo estas sata de tio, kiel tiu
 
-ulo ŝajnigas sin grava. Ekzemple tiu lia spitado en la tendo. Ni vivas en tia historia tempo, kiam temas pri la ho-
-
-noro de nia Helaso; la tuta mondo observas nin — kaj
+ulo ŝajnigas sin grava. Ekzemple tiu lia spitado en la tendo. Ni vivas en tia historia tempo, kiam temas pri la honoro de nia Helaso; la tuta mondo observas nin — kaj
 
 kion faras sinjoro heroo? Li kuŝaĉas en la tendo kaj deklaras, ke li ne batalos. ĉu eble ni ellaboregu anstataŭ li
 
@@ -791,9 +740,7 @@ knabinon li vere amis. Homido, tio ne estos ia komedio.”
 
 inon, ĉu vi ne scias? Memkomprene, da rabitaj juveloj li
 
-havas abundege kaj virinan karnon li avidas kiel virkato. — Jam ĝuste sufiĉe, da tiuj virinoj: pro tiu vagaĉa He-
-
-lena la milito komenciĝis kaj nun denove ĉi tio — ĉu vi
+havas abundege kaj virinan karnon li avidas kiel virkato. — Jam ĝuste sufiĉe, da tiuj virinoj: pro tiu vagaĉa Helena la milito komenciĝis kaj nun denove ĉi tio — ĉu vi
 
 aŭdis, ke Helena en la lasta tempo amrilatas al Hektoro?
 
@@ -819,9 +766,7 @@ legenda trompo kaj iom da ŝm.”
 
 ”Kaj ni,” diris Hipodamo, ”ni Danaoj, Tersito, ni batalas pro nura legendo?”
 
-”Kara Hipodamo,” diris Tersito, ”ŝajnas, ke vi ne komprenas tion. Ni, Helenoj, ni militas unue, por ke la mal-
-
-juna vulpulo Agamemnono amasigu plenajn sakojn da
+”Kara Hipodamo,” diris Tersito, ”ŝajnas, ke vi ne komprenas tion. Ni, Helenoj, ni militas unue, por ke la maljuna vulpulo Agamemnono amasigu plenajn sakojn da
 
 rabaĵo; due tial, por ke la dando A˛ilo kontentigu sian
 
@@ -834,9 +779,7 @@ koruptita foirkantisto, iu Homero aŭ kian nomon havas
 
 tiu vagulo, por kelkaj malpuraj moneroj glorigu la plej
 
-grandajn perfidulojn de la greka nacio kaj ĉe tio senhonorigu aŭ almenaŭ silentigu la verajn, modestajn ofere-
-
-majn heroojn aąjajn, kiaj vi estas. Tiel statas la afero,
+grandajn perfidulojn de la greka nacio kaj ĉe tio senhonorigu aŭ almenaŭ silentigu la verajn, modestajn oferemajn heroojn aąjajn, kiaj vi estas. Tiel statas la afero,
 
 Hipodamo.”
 
@@ -854,9 +797,7 @@ jam delonge ne estus konkerintaj tiun Trojan sterkejon
 
 kaj ne finus kun tiuj mizeruloj kaj stratbuboj en Iliono,
 
-se ni ne estus dum jaroj kaj jaroj perfidataj? ĉu, Eŭpatoro, vi opinias nin, Aąjojn, tiaj malkuraĝuloj kaj hun-
-
-doj, ke ni jam delonge ne estus pretaj kun tiu malpura
+se ni ne estus dum jaroj kaj jaroj perfidataj? ĉu, Eŭpatoro, vi opinias nin, Aąjojn, tiaj malkuraĝuloj kaj hundoj, ke ni jam delonge ne estus pretaj kun tiu malpura
 
 Trojo? ĉu eble Trojanoj estas pli bonaj soldatoj ol ni?
 
@@ -881,13 +822,9 @@ inter ni. Eble vi scias, kiun mi aludas.”
 
 estas en la publika intereso, mi diros al vi teruran aferon.
 
-Antaŭ nelonge mi parolis kun kelkaj bonaj, bravaj Grekoj; kiel patrioto mi parolas pri la milito, pri la malami-
+Antaŭ nelonge mi parolis kun kelkaj bonaj, bravaj Grekoj; kiel patrioto mi parolas pri la milito, pri la malamiko, kaj kia jam estas mia greka malkaŝema karaktero, mi
 
-ko, kaj kia jam estas mia greka malkaŝema karaktero, mi
-
-diras, ke la Trojanoj, niaj mortinsidaj kaj kruelegaj malamikoj, estas hordo da malkuraĝuloj, ŝtelistoj, nenifaru-
-
-loj, ĉifonuloj kaj ratoj kaj ke ilia Priamo estas senila maljunulo kaj ilia Hektoro malbravulo. Vi agnoskos ja, Aą-
+diras, ke la Trojanoj, niaj mortinsidaj kaj kruelegaj malamikoj, estas hordo da malkuraĝuloj, ŝtelistoj, nenifaruloj, ĉifonuloj kaj ratoj kaj ke ilia Priamo estas senila maljunulo kaj ilia Hektoro malbravulo. Vi agnoskos ja, Aą-
 
 joj, ke tio estas vera greka opinio. Kaj jen subite elpaŝas
 
@@ -895,9 +832,7 @@ el la ombro Agamemnono mem — li eĉ ne plu hontas
 
 spioni! — kaj diras: Malrapide, Tersito; la Trojanoj estas
 
-bonaj soldatoj, Priamo estas brava maljuna viro kaj Hektoro estas heroo. Post tio li turniĝis je la kalkano kaj mal-
-
-aperis pli frue, ol mi povis lin laŭmerite rebati. Sinjoroj,
+bonaj soldatoj, Priamo estas brava maljuna viro kaj Hektoro estas heroo. Post tio li turniĝis je la kalkano kaj malaperis pli frue, ol mi povis lin laŭmerite rebati. Sinjoroj,
 
 mi restis kiel brogita. Aj, aj, mi diris al mi, jen de kie la
 
@@ -925,9 +860,7 @@ maldisciplino — mallonge, ĉio estas nura kanajlado kaj
 
 ŝtelado. Kiun ajn vi rigardas, estas perfidulo, koruptito,
 
-fremdulo kaj ŝakrulo. Kaj kiam iu malkovras iliajn artifikojn, ili diras, ke li estas kritikaĉulo, kaj skismiga ele-
-
-mento. Tion havas niulo por tio, ke li volas, konsiderante
+fremdulo kaj ŝakrulo. Kaj kiam iu malkovras iliajn artifikojn, ili diras, ke li estas kritikaĉulo, kaj skismiga elemento. Tion havas niulo por tio, ke li volas, konsiderante
 
 nek dekstron nek maldekstron, servi nur al sia nacio kaj
 
@@ -935,9 +868,7 @@ al ĝia honoro kaj gloro; Jen, kien ni, la antikvaj Grekoj,
 
 finvenis! Mire, ke ni ne sufokiĝas pro ĉiu ĉi ŝlimo! Iam
 
-oni skribos pri nia tempo kiel pri periodo de la plej profunda nacia malhonorigo kaj sklavigo, honto, malgran-
-
-deco kaj perfido, mallibero kaj maldisciplino, malkuraĝo, korupto kaj morala putrado —”
+oni skribos pri nia tempo kiel pri periodo de la plej profunda nacia malhonorigo kaj sklavigo, honto, malgrandeco kaj perfido, mallibero kaj maldisciplino, malkuraĝo, korupto kaj morala putrado —”
 
 ”Iel estis, iel estos,” oscedis Eŭpatoro. ”Kaj mi jam iras
 
@@ -952,9 +883,7 @@ Agatono aŭ pri la saĝo
 
 La Boiotiaj akademianoj invitis el Ateno la filozofon
 
-Agatonon, por ke li prelegu al ili pri filozofio. Kvankam Agatono ne estis eminenta oratoro, tamen la invi-
-
-ton li akceptis, por kontribui laŭ siaj fortoj al propagando de filozofio, kiu laŭ la vortoj de historiisto ”ŝajnis de-
+Agatonon, por ke li prelegu al ili pri filozofio. Kvankam Agatono ne estis eminenta oratoro, tamen la inviton li akceptis, por kontribui laŭ siaj fortoj al propagando de filozofio, kiu laŭ la vortoj de historiisto ”ŝajnis de-
 
 kadenci”. En la difinita tago li alveturis en Boiotion, sed
 
@@ -974,9 +903,7 @@ kaj absorbiĝis de ĝi.
 
 La volvaĵo enhavis ĉiujn fundamentajn problemojn de
 
-la filozofio; ĝi komenciĝis per la teorio de ekkono, difinis la veron, refutis per frakasa kritiko la herezajn opi-
-
-niojn, tio estas ĉiujn filozofiojn de la mondo krom tiu de
+la filozofio; ĝi komenciĝis per la teorio de ekkono, difinis la veron, refutis per frakasa kritiko la herezajn opiniojn, tio estas ĉiujn filozofiojn de la mondo krom tiu de
 
 Agatono, kaj prezentis skizojn de la plej altaj ideoj. Kiam
 
@@ -1019,9 +946,7 @@ saĝaj. Saĝo similas nek al sagaco nek al prudento.”
 
 ”Boiotiaj viroj, en la ordinara vivo vi tiel same atentas
 
-grajnon de papavo, laŭ nia greka dirmaniero, kiel difinon de nocioj, kaj tamen vi ilin precize distingas. Vi di-
-
-ras pri iu, ke li estas sagaca ŝtelisto; sed neniam oni diras ’prudenta ŝtelisto’ aŭ eĉ: ’saĝa ŝtelisto’. Vi laŭdas vian
+grajnon de papavo, laŭ nia greka dirmaniero, kiel difinon de nocioj, kaj tamen vi ilin precize distingas. Vi diras pri iu, ke li estas sagaca ŝtelisto; sed neniam oni diras ’prudenta ŝtelisto’ aŭ eĉ: ’saĝa ŝtelisto’. Vi laŭdas vian
 
 tajloron, ke li havas prudentajn prezojn, sed vi ne diros,
 
@@ -1062,9 +987,7 @@ diras pri iu, ke li estas prudenta. Sed, se mi diras, ke li
 
 estas saĝa, tio, homido, estas alia afero; tio estas, kvazaŭ
 
-mi dirus, ke mi lin ŝatas. Unuvorte, la sagaco estas donaco aŭ talento; la prudento estas eminenta kvalito aŭ for-
-
-to, sed la saĝo estas virto.”
+mi dirus, ke mi lin ŝatas. Unuvorte, la sagaco estas donaco aŭ talento; la prudento estas eminenta kvalito aŭ forto, sed la saĝo estas virto.”
 
 ”Kaj nun mi jam scias, kia diferenco estas inter la tri
 
@@ -1084,9 +1007,7 @@ rebonigo.”
 
 ĉar ĝi tro amas la homojn, por povi ami iun pluan celon;
 
-se ĝi trovas malfortecon aŭ kompatindon ĉe proksimulo, ĝi pardonas ĝin kaj amas ĝin; ĝi kondukas al harmo-
-
-nio.”
+se ĝi trovas malfortecon aŭ kompatindon ĉe proksimulo, ĝi pardonas ĝin kaj amas ĝin; ĝi kondukas al harmonio.”
 
 ”Viroj el Boiotio, ĉu vi aŭdis iam, ke oni donadus nomon ’saĝa’ al homo malfeliĉa? aŭ al farsulo? aŭ al homo
 
@@ -1164,9 +1085,7 @@ sindono al vi, tiel mia konfido al via influo je kleraj rondoj helenaj min stimu
 
 mian koron al vi kiel al mia respektata instruisto kaj spirita gvidanto.
 
-Mi rememoras kiel antaŭ jaroj (kiel longe tio jam ŝajnas al mi!) mi skribis al vi stultan kaj entuziasman lete-
-
-ron super la tombo de A˛ilo; tio estis sur la sojlo de mia
+Mi rememoras kiel antaŭ jaroj (kiel longe tio jam ŝajnas al mi!) mi skribis al vi stultan kaj entuziasman leteron super la tombo de A˛ilo; tio estis sur la sojlo de mia
 
 persa ekspedicio, kaj tiam mi ĵuris, ke mia modelo por
 
@@ -1181,13 +1100,9 @@ Helenoj kontraŭ Darion nur, por ke ni ornamu nin per
 
 laŭro, inda de niaj antaŭuloj, kiujn prikantis la dieca Homero. Mi povas diri, ke al mia idealo mi restis neniom
 
-ŝulda nek apud ˘aironeja nek apud Granikos; sed hodiaŭ mi juĝas multe alie la politikan signifon de miaj tia-
+ŝulda nek apud ˘aironeja nek apud Granikos; sed hodiaŭ mi juĝas multe alie la politikan signifon de miaj tiamaj agoj. Sobra vero estas, ke nia Makedonio, iel-tiel ligita kun Greklando, estis tiam de norde konstante mina-
 
-maj agoj. Sobra vero estas, ke nia Makedonio, iel-tiel ligita kun Greklando, estis tiam de norde konstante mina-
-
-cata de tiuj barbaraj Tracoj; ili povus nin ataki en malkonvena momento, kion poste la Grekoj eluzus por nu-
-
-ligi siajn kontraktojn kaj apartiĝi de Makedonio. Simple
+cata de tiuj barbaraj Tracoj; ili povus nin ataki en malkonvena momento, kion poste la Grekoj eluzus por nuligi siajn kontraktojn kaj apartiĝi de Makedonio. Simple
 
 estis necese humiligi Tracion, por ke Makedonio havu
 
@@ -1213,9 +1128,7 @@ suverena sfero persa. Pli-malpli frue devis inter ni kaj
 
 Persio okazi batalo pri la Egea Maro kaj libera navigado
 
-tra la Pontiaj Markoloj. Feliĉe mi ekatakis pli frue, ol Dario povis sin prepari. Mi pensis, ke mi iras en la postsig-
-
-noj de A˛ilo kaj por la greka gloro estos konkeranta novan Ilionon; sed fakte, kiel mi nun vidas, temis pri nepra
+tra la Pontiaj Markoloj. Feliĉe mi ekatakis pli frue, ol Dario povis sin prepari. Mi pensis, ke mi iras en la postsignoj de A˛ilo kaj por la greka gloro estos konkeranta novan Ilionon; sed fakte, kiel mi nun vidas, temis pri nepra
 
 neceso rebati Persion for de la Egea Maro; kaj mi ĝin
 
@@ -1223,13 +1136,9 @@ forpuŝis, kara instruisto, tiel funde, ke mi okupis tutan
 
 Bitinion, Frigion kaj Kapadokion, elrabis Cilicion kaj ne
 
-haltis ĝis Tarso. Malgranda Azio estis nia. Ne nur la malnova Egea marĉo, sed la tuta norda bordo de Meditera-
+haltis ĝis Tarso. Malgranda Azio estis nia. Ne nur la malnova Egea marĉo, sed la tuta norda bordo de Mediteraneo, aŭ, kiel ni diras, la Egipta Maro estis en nia posedo.
 
-neo, aŭ, kiel ni diras, la Egipta Maro estis en nia posedo.
-
-Vi dirus, mia kara Aristotelo, ke nun estis plene atingita la ĉefa politika kaj strategia celo, nome la fina fori-
-
-go de Persio el la helenaj akvoj. Sed post la konkero de
+Vi dirus, mia kara Aristotelo, ke nun estis plene atingita la ĉefa politika kaj strategia celo, nome la fina forigo de Persio el la helenaj akvoj. Sed post la konkero de
 
 Malgranda Azio ekestis nova situacio; niaj novaj bordoj
 
@@ -1249,9 +1158,7 @@ egiptan posedaĵon for de nia Malgrandazia bazo. Mi do
 
 devis frakasi Darion, estu kiel ajn; mi sukcesis tion apud
 
-Gaŭgamela; kiel vi mem scias, falis en niajn manojn Babilono kaj Suzo, Persepolo kaj Pasargadai. Per tio ni ek-
-
-regis la Persan Golfon; sed por ke ni ĉi tiun novan posedaĵon protektu kontraŭ eblaj invadoj denorde, estis ne-
+Gaŭgamela; kiel vi mem scias, falis en niajn manojn Babilono kaj Suzo, Persepolo kaj Pasargadai. Per tio ni ekregis la Persan Golfon; sed por ke ni ĉi tiun novan posedaĵon protektu kontraŭ eblaj invadoj denorde, estis ne-
 
 cese ekspedicii supren, kontraŭ la Medojn kaj Hirkanojn. Nun nia teritorio vastiĝis de la Kaspia Maro ĝis la
 
@@ -1291,9 +1198,7 @@ en tiu tempo militan ekspedicion en Hindion. Sciu, Gadrosio kaj Ara˛osio estas 
 
 kiel en bastionoj; sed por ke ili estu nekonkerebla bastiono, ili bezonas antaŭteritorion, el kiu oni povas aŭ
 
-ekataki aŭ cedi en la bastionojn. Tiu strategia antaŭkampo estas Hindio ĝis la rivero Hinduso. Estis strategie ne-
-
-cese okupi ĉi tiun teritorion kaj kun ĝi la transriveran
+ekataki aŭ cedi en la bastionojn. Tiu strategia antaŭkampo estas Hindio ĝis la rivero Hinduso. Estis strategie necese okupi ĉi tiun teritorion kaj kun ĝi la transriveran
 
 terenon sur la alia bordo de Hinduso; neniu respondeca soldato aŭ politikisto agus alie; sed kiam ni estis apud
 
@@ -1331,9 +1236,7 @@ la Orientanoj kaj ĉirkaŭigi min per orienta kortego; ĉio
 
 ĉi estas evidentaj politikaj necesoj, kiujn mi plenumas en
 
-la intereso de Granda Makedonio. La cirkonstancoj postulas de mi pluajn kaj pluajn personajn oferojn; mi por-
-
-tas ilin sen kontraŭdiroj, ĉar mi pensas pri la grandeco
+la intereso de Granda Makedonio. La cirkonstancoj postulas de mi pluajn kaj pluajn personajn oferojn; mi portas ilin sen kontraŭdiroj, ĉar mi pensas pri la grandeco
 
 
 kaj forto de mia amata patrio. Mi devas toleri la barbaran lukson de mia potenco kaj brilo; mi edzinigis al mi
@@ -1342,9 +1245,7 @@ tri reĝidinojn de la orientaj regnoj; kaj nun, kara Aristotelo, mi iĝis eĉ di
 
 Jes, mia kara instruisto: mi igis min proklami dio; miaj
 
-bonaj orientaj regatoj adoras min kaj alportas al mi oferdonacojn. Tio estas politika neceso, por ke mi havu kon-
-
-venan aŭtoritaton super la montaraj paŝtistoj kaj kamelpelistoj. Kiel malproksimaj estas la tempoj, kiam vi in-
+bonaj orientaj regatoj adoras min kaj alportas al mi oferdonacojn. Tio estas politika neceso, por ke mi havu konvenan aŭtoritaton super la montaraj paŝtistoj kaj kamelpelistoj. Kiel malproksimaj estas la tempoj, kiam vi in-
 
 struis min uzi racion kaj logikon! Sed la racio mem ordonas akomodi siajn rimedojn al la homa malsaĝo.
 
@@ -1420,18 +1321,14 @@ Ar˛imedo levis la okulojn de la vaksa tabuleto, sur kiu
 
 li vere ion geometrie desegnis, kaj diris: ”Nu, kio?”
 
-”Ar˛imedo,” diris Lucio, ”ni scias, ke sen viaj militmaŝinoj ĉi tiu Sirakuzo estus defendinta sin eĉ ne mona-
-
-ton; tiamaniere ni devis okupi nin pri ĝi dum du jaroj.
+”Ar˛imedo,” diris Lucio, ”ni scias, ke sen viaj militmaŝinoj ĉi tiu Sirakuzo estus defendinta sin eĉ ne monaton; tiamaniere ni devis okupi nin pri ĝi dum du jaroj.
 
 Ne pensu, ni soldatoj scias tion apreci. Brilegaj maŝinoj.
 
 Gratulon.”
 
 
-Ar˛imedo mansvingis. ”Mi petas vin, ĝi estas ja tutsimpla. Ordinaraj ĵetmekanismoj — nu, tia ludilo. Sci-
-
-ence ĝi ne havas konsiderindan valoron.”
+Ar˛imedo mansvingis. ”Mi petas vin, ĝi estas ja tutsimpla. Ordinaraj ĵetmekanismoj — nu, tia ludilo. Science ĝi ne havas konsiderindan valoron.”
 
 ”Sed milite jes,” opiniis Lucio. ”Aŭdu, Ar˛imedo, mi
 
@@ -1465,20 +1362,14 @@ hazarde Grekoj. Kial ni devus iri kun vi?”
 
 Kaj mi diras al vi, ke ĝi estos.”
 
-”Eble,” diris Ar˛imedo forviŝante ion sur la vakstabuleto. ”Sed mi ne konsilus tion al vi, Lucio. Aŭdu, esti ma-
-
-stro de la mondo — iam ĝi kaŭzos al vi teruregan defendadon. Domaĝe pri la laboro, kiun vi havos kun gi.”
+”Eble,” diris Ar˛imedo forviŝante ion sur la vakstabuleto. ”Sed mi ne konsilus tion al vi, Lucio. Aŭdu, esti mastro de la mondo — iam ĝi kaŭzos al vi teruregan defendadon. Domaĝe pri la laboro, kiun vi havos kun gi.”
 
 ”Estas egale; sed ni estos granda regno.”
 
 
-”Granda regno,” murmuris Ar˛imedo. ”Se mi desegnas malgrandan cirklon aŭ grandan cirklon, ĝi estas ta-
+”Granda regno,” murmuris Ar˛imedo. ”Se mi desegnas malgrandan cirklon aŭ grandan cirklon, ĝi estas tamen nur cirklo. Jen, denove limoj, neniam vi estos sen
 
-men nur cirklo. Jen, denove limoj, neniam vi estos sen
-
-limoj, Lucio. ĉu vi pensas, ke granda cirklo estas pli perfekta ol malgranda cirklo? Vi pensas, ke vi estas pli gran-
-
-da geometro, se vi desegnas pli grandan cirklon?”
+limoj, Lucio. ĉu vi pensas, ke granda cirklo estas pli perfekta ol malgranda cirklo? Vi pensas, ke vi estas pli granda geometro, se vi desegnas pli grandan cirklon?”
 
 ”Vi grekoj konstante ludas per argumentoj,” oponis
 
@@ -1581,9 +1472,7 @@ pro sia malgraseco Macer, Sartor nomata Hilla, veterinaro de la dua legio, kaj f
 
 en vinejo de sicilia Greko kaj granda fripono Onokrato,
 
-por komune rememori la grandajn kaj memorindajn milit-eventojn, kies atestantoj ili estis. ĉar estis iom varme-
-
-ge, Onokrato metis por ili tablon surstraten, kaj tie la
+por komune rememori la grandajn kaj memorindajn milit-eventojn, kies atestantoj ili estis. ĉar estis iom varmege, Onokrato metis por ili tablon surstraten, kaj tie la
 
 kvar soldatoj trinkis, laŭte parolante. Kiu mirus, ke baldaŭ amasiĝis ĉirkaŭ ili homoj el tiu strato, metiistoj,
 
@@ -1601,10 +1490,7 @@ tie apud tiu rivero staris kontraŭ ni tridek mil Senonoj.”
 
 estis tie tridek mil, sed apenaŭ dek ok mil, kaj due, vi
 
-estis en la naŭa legio, kiu neniam staris kontraŭ la Senonoj. Tiam vi bivakis en tendaro en Akvitanio kaj ripara-
-
-
-dis niajn botojn, ĉar ĉe vi soldatis nuraj botistaĉoj kaj
+estis en la naŭa legio, kiu neniam staris kontraŭ la Senonoj. Tiam vi bivakis en tendaro en Akvitanio kaj riparadis niajn botojn, ĉar ĉe vi soldatis nuraj botistaĉoj kaj
 
 botflikistoj. Do, kaj nun rakontu plu.”
 
@@ -1614,9 +1500,7 @@ tratruis, fuĝante for de Gergovio. Tiam vi ricevis egan
 
 batadon, vi kaj la kvina legio, kaj vi ĝin meritis.”
 
-”Tiel ne okazis,” diris Lucio, nomata Macer. ”La kvina legio neniam estis apud Gergovio. La kvina legio ri-
-
-cevis sur pantalonon jam apud Bibrakto, kaj de tiu tempo oni plu ne povis ĝin ien sendi, krom al manĝegado.
+”Tiel ne okazis,” diris Lucio, nomata Macer. ”La kvina legio neniam estis apud Gergovio. La kvina legio ricevis sur pantalonon jam apud Bibrakto, kaj de tiu tempo oni plu ne povis ĝin ien sendi, krom al manĝegado.
 
 Tio estis bela legio,” diris Macer, malproksimen forkraĉante.
 
@@ -1645,9 +1529,7 @@ vero nur estas, ke la dua legio, en kiu mi soldatis, batalis apud Aksono; la cet
 ”Ne babilu,” diris Strobo el Gaeto. ”Apud Aksono vi
 
 
-ronkis en rezervo, kaj kiam vi vekiĝis, estis post la batalo. Forbruligi Cenabunon, tion vi sciis, kaj dishaki kelk-
-
-cent civilulojn tial, ĉar ili pendumis tri akaparistojn, tion
+ronkis en rezervo, kaj kiam vi vekiĝis, estis post la batalo. Forbruligi Cenabunon, tion vi sciis, kaj dishaki kelkcent civilulojn tial, ĉar ili pendumis tri akaparistojn, tion
 
 vi ankaŭ kapablis.”
 
@@ -1692,9 +1574,7 @@ cervoj!”
 
 al ni, ke li estis en Britio.”
 
-”Sed ankaŭ vi tie ne estis,” rediris Macer. ”Hej, Onokrato, vinon! Mi diros al vi, ke mi ekkonis sufiĉe da men-
-
-soguloj, kiuj diradis, ke ili estis en Britio, sed mi kredis
+”Sed ankaŭ vi tie ne estis,” rediris Macer. ”Hej, Onokrato, vinon! Mi diros al vi, ke mi ekkonis sufiĉe da mensoguloj, kiuj diradis, ke ili estis en Britio, sed mi kredis
 
 neniun.”
 
@@ -1845,9 +1725,7 @@ pereigi la Sodomanojn kaj Gomoranojn pro iliaj pekoj.
 
 Li mem diris tion al mi.”
 
-Kaj diris Sara: ”Vidu, ĉu mi ne diradis tion jam delonge? Kaj kiam mi rakontis al vi, kio tie okazas, vi an-
-
-koraŭ pledis por ili kaj min alkriadis: ’Silentu, ne miksu
+Kaj diris Sara: ”Vidu, ĉu mi ne diradis tion jam delonge? Kaj kiam mi rakontis al vi, kio tie okazas, vi ankoraŭ pledis por ili kaj min alkriadis: ’Silentu, ne miksu
 
 vin en tion, ĉu tio rilatas vin?’ Nun vi vidas tion, tion jam
 
@@ -1861,9 +1739,7 @@ Eternulo pereigos ankaŭ la edzinon de Lot?”
 
 Kaj respondante Abraham diris: ”uste pri tio temas.
 
-Por tiel diri, je mia insistado la Eternulo konsentis indulgi Sodomon kaj Gomoran, se Li tie trovos kvindek vir-
-
-tulojn. Sed mi primarĉandis tion ĝis dek. Tial mi vokis
+Por tiel diri, je mia insistado la Eternulo konsentis indulgi Sodomon kaj Gomoran, se Li tie trovos kvindek virtulojn. Sed mi primarĉandis tion ĝis dek. Tial mi vokis
 
 vin, por ke ni kune elektu por la Eternulo dek virtulojn.”
 
@@ -1896,9 +1772,7 @@ Kaj respondis Abraham: ”La Eternulo kompatos, se Li
 
 trovos dek virtulojn. Mi pensas, ke ni povus al Li konsili,
 
-kiuj ili estas. Ni konas ja ĉiujn homojn, kiuj loĝas en Sodom kaj Gomora. Kial ni ne helpus al la Eternulo elser-
-
-ĉi dek virtulojn?”
+kiuj ili estas. Ni konas ja ĉiujn homojn, kiuj loĝas en Sodom kaj Gomora. Kial ni ne helpus al la Eternulo elserĉi dek virtulojn?”
 
 Kaj diris Sara: ”Nenio pli facila ol tio. Eĉ dek, eĉ kvindek, eĉ cent virtulojn mi indikos al Li. La Eternulo scias,
 
@@ -2033,9 +1907,7 @@ Kaj diris Abraham: ”Estu. Namuel estas la sepa.”
 
 Post tio Sara diris: ”Atendu, Namuelon ellasu, ĉar li
 
-praktikas la pekon sodoman. Kiu ankoraŭ estas en Sodom? Permesu, ke mi rememoru: Kahat, Salfad, Ita-
-
-mar...”
+praktikas la pekon sodoman. Kiu ankoraŭ estas en Sodom? Permesu, ke mi rememoru: Kahat, Salfad, Itamar...”
 
 Abraham post tio respondis: ”Foriru ĉi tiu ideo de vi.
 
@@ -2097,9 +1969,7 @@ devus foriri de ĉi tie?” Post tio ili respondis al li: ”ĉar la
 
 Eternulo ne volas pereigi la virtulon.”
 
-Lot longe silentis, sed poste li diris: ”Mi petas, sinjoroj, permesu, ke mi foriru kaj diru al miaj bofiloj kaj fi-
-
-linoj, ke ili preparu sin por vojaĝo.” Ili respondis al li:
+Lot longe silentis, sed poste li diris: ”Mi petas, sinjoroj, permesu, ke mi foriru kaj diru al miaj bofiloj kaj filinoj, ke ili preparu sin por vojaĝo.” Ili respondis al li:
 
 ”Faru tiel.”
 
@@ -2250,15 +2120,11 @@ pekaj, la malpiaj kaj idolservantoj ne estas viaj samlandanoj.”
 
 ”Kial ili ne estus, se ili estas Sodomanoj? Vi tion ne
 
-komprenas, ĉar vi ne konas la voĉon de karno kaj argilo. Kio estas Sodom? Vi diras, ke ĝi estas urbo de malvir-
-
-to. Sed kiam la Sodomanoj batalas, ili ne batalas por siaj
+komprenas, ĉar vi ne konas la voĉon de karno kaj argilo. Kio estas Sodom? Vi diras, ke ĝi estas urbo de malvirto. Sed kiam la Sodomanoj batalas, ili ne batalas por siaj
 
 malvirtoj, sed por io pli bona, kio estis aŭ estos; kaj ankaŭ la plej malbona povas morti por ĉiuj. Sodom, tio
 
-estas ni ĉiuj; kaj se mi havas ian valoron antaŭ la Eternulo, Li atribuu ĝin al Sodom kaj ne al mi. Kial mi an-
-
-koraŭ parolas? Diru al la Eternulo: Lot, Via servisto, stariĝos antaŭ la sodomajn virojn kaj defendos ilntraŭ
+estas ni ĉiuj; kaj se mi havas ian valoron antaŭ la Eternulo, Li atribuu ĝin al Sodom kaj ne al mi. Kial mi ankoraŭ parolas? Diru al la Eternulo: Lot, Via servisto, stariĝos antaŭ la sodomajn virojn kaj defendos ilntraŭ
 
 Vi, kvazaŭ Vi estus lia malamiko.”
 
@@ -2392,14 +2258,9 @@ Isaąr volis kontraŭdiri, ke li enlasis ilin nur en la stalon, sed li silentis;
 
 ”Kaj ŝi,” daŭrigis sinjorino Dinah indigne, ”ŝi estas
 
-graveda, volu scii. Pro Sinjoro Kristo, ankoraŭ tio mankis al ni! Jesuo Maria, se ni fariĝus temo por homaj kla-
+graveda, volu scii. Pro Sinjoro Kristo, ankoraŭ tio mankis al ni! Jesuo Maria, se ni fariĝus temo por homaj klaĉoj! Mi petas vin, kie vi perdis la kapon?” Sinjorino Dinah spirkaptis aeron. ”Memkomprene, al iu junulino vi
 
-
-ĉoj! Mi petas vin, kie vi perdis la kapon?” Sinjorino Dinah spirkaptis aeron. ”Memkomprene, al iu junulino vi
-
-ne scias diri ne. Kiam ŝi vin tiel dolĉe alokulis, do vi povis ŝiriĝi pro nura komplezo *. Al mi * vi tion ne farus, Isa-
-
-ąr! Nur sternu al vi, hometoj, tie en la stalo estas abundege da pajlo — Kvazaŭ en la tuta Betlehemo estus sole
+ne scias diri ne. Kiam ŝi vin tiel dolĉe alokulis, do vi povis ŝiriĝi pro nura komplezo *. Al mi * vi tion ne farus, Isaąr! Nur sternu al vi, hometoj, tie en la stalo estas abundege da pajlo — Kvazaŭ en la tuta Betlehemo estus sole
 
 ni, kiuj havas stalon! Kial la Geŝimonoj ne donis al ili faskon da pajlo? ĉar la ŝimonino ne tolerus tion de sia
 
@@ -2462,13 +2323,9 @@ ajn ŝi volas …
 
 Post strange longa kaj senbrua tempo revenis sinjorino Dinah, atenteme piedpinte paŝante. Al Isaąr en la
 
-dormemo ŝajnis, ke kraketas kaj krakas ligno, sed li decidiĝis, ke li eĉ ne moviĝos. Eble estas malvarme al Di-
+dormemo ŝajnis, ke kraketas kaj krakas ligno, sed li decidiĝis, ke li eĉ ne moviĝos. Eble estas malvarme al Dinah, li opiniis, kaj ŝi faras por si fajron.
 
-nah, li opiniis, kaj ŝi faras por si fajron.
-
-Poste Dinah denove silente ŝteleliris. Isaąr malfermetis la okulojn kaj vidis super la flagranta fajro kaldro-
-
-neton kun akvo. Por kio ja, li diris al si mire, sed tuj denove li ekdormis. Li vekiĝis nur, kiam sinjorino Dinah
+Poste Dinah denove silente ŝteleliris. Isaąr malfermetis la okulojn kaj vidis super la flagranta fajro kaldroneton kun akvo. Por kio ja, li diris al si mire, sed tuj denove li ekdormis. Li vekiĝis nur, kiam sinjorino Dinah
 
 per strangaj, fervoraj kaj gravaj paŝetoj kuris kun la fumanta kaldroneto en la korton.
 
@@ -2525,9 +2382,7 @@ Marta kaj Maria
 
 Kaj tiun vesperon eniris Marta al sia najbarino Tamar,
 
-edzino de Jakobo Grünfeld, kiu kuŝis en postakuŝa tempo; kaj vidante, ke la fajro en la kameno estingiĝas, ŝi al-
-
-metis ŝtipojn kaj eksidis ĉe la fajrujo, por ekflamigi la fajron. Kaj kiam ekflagris viglaj flamoj, tiu Marta rigardis
+edzino de Jakobo Grünfeld, kiu kuŝis en postakuŝa tempo; kaj vidante, ke la fajro en la kameno estingiĝas, ŝi almetis ŝtipojn kaj eksidis ĉe la fajrujo, por ekflamigi la fajron. Kaj kiam ekflagris viglaj flamoj, tiu Marta rigardis
 
 en la fajron kaj silentis.
 
@@ -2582,9 +2437,7 @@ mi tiel hontis pro ŝi, kion nur la Majstro devis pensi, tia
 
 frenezeta histeriulino, kaj nun la malpuraj ĉifonoj ĉie, mi
 
-apenaŭ elvortis: ”Majstro, sidiĝu,” kaj kolektas la lavotaĵon; kaj Maria Lin tiras je la mano kaj singultas: ”Majs-
-
-tro, parolu, diru al ni ion, Rabboni —” Konsideru, sinjorino Tamar, ŝi diras al Li Rabboni! Kaj ĉie nura malordo,
+apenaŭ elvortis: ”Majstro, sidiĝu,” kaj kolektas la lavotaĵon; kaj Maria Lin tiras je la mano kaj singultas: ”Majstro, parolu, diru al ni ion, Rabboni —” Konsideru, sinjorino Tamar, ŝi diras al Li Rabboni! Kaj ĉie nura malordo,
 
 vi scias, kiel se oni lavas, eĉ balaite ne estis. Kion Li nur
 
@@ -2659,13 +2512,9 @@ devas iri en foiron, — vi scias, sinjorino Grünfeld, tia
 
 maljuna fraŭlino, kiel mi, ankaŭ iam fariĝas por io bona.
 
-Se nia frato Lazaro almenaŭ estus hejme! Sed kiam Lazaro matene vidis, ke ni estas lavontaj, li diras: ”Knabi-
+Se nia frato Lazaro almenaŭ estus hejme! Sed kiam Lazaro matene vidis, ke ni estas lavontaj, li diras: ”Knabinoj, nenio por mi, mi malaperos; sed vi, Marta, atentu,
 
-noj, nenio por mi, mi malaperos; sed vi, Marta, atentu,
-
-se pretere irus tiu spicisto el Libano, aĉetu por mi brustteon,” sciu, nia Lazaro estas iel malsana je brusto, sinjo-
-
-rino Tamar, tro li malgrasiĝas. Kaj tial mi senĉese pensis, ke Lazaro revenu, dum la Majstro estas ĉi tie, — mi
+se pretere irus tiu spicisto el Libano, aĉetu por mi brustteon,” sciu, nia Lazaro estas iel malsana je brusto, sinjorino Tamar, tro li malgrasiĝas. Kaj tial mi senĉese pensis, ke Lazaro revenu, dum la Majstro estas ĉi tie, — mi
 
 kredas, sinjorino Grünfeld, ke Li resanigus nian Lazaron;
 
@@ -2694,9 +2543,7 @@ tiel bela, kiel ŝi estis iam, sinjorino Tamar; sed ŝi estis tia
 
 belulino, ke — ke mi simple d e v i s al ŝi servi, ĉu vi
 
-scias? Kaj dume ĉiu pensas, ke mi estas malbona, sinjorino Grünfeld, vi tion scias, malbona kaj malfeliĉa viri-
-
-no povas nenion bone kuiri, kaj mi ne estas malbona
+scias? Kaj dume ĉiu pensas, ke mi estas malbona, sinjorino Grünfeld, vi tion scias, malbona kaj malfeliĉa virino povas nenion bone kuiri, kaj mi ne estas malbona
 
 kuiristino. Se Maria estas bela, Marta bone kuiru, nu ĉu
 
@@ -2755,9 +2602,7 @@ volus ion diri. Kaj subite mi vidas — Dio, kiel malgrasa
 
 Li estas! vi scias, nenie Li ion kvalitan manĝas, Li
 
-preskaŭ eĉ ne tuŝis la panon kaj mielon — Kaj jen mi ekpensis: kolombidojn! Mi faros al Li kolombidojn! Mi iri-
-
-gos Marian, ke ŝi alportu ilin el la foiro, kaj dume Li momenton ripozos — ’Manjo,’ mi diras, ’iru por momento
+preskaŭ eĉ ne tuŝis la panon kaj mielon — Kaj jen mi ekpensis: kolombidojn! Mi faros al Li kolombidojn! Mi irigos Marian, ke ŝi alportu ilin el la foiro, kaj dume Li momenton ripozos — ’Manjo,’ mi diras, ’iru por momento
 
 en kuirejon.’ Sed Maria nenion, kvazaŭ ŝi estus blinda
 
@@ -2811,9 +2656,7 @@ vi mi pretigis la supon el la kolombaj tripoj —”
 Marteta.”
 
 
-”Mi ne estas,” krudis Marta. ”Vi devas scii, estis unuafoje, ke mi rostis la kolombidojn ne sufiĉe. Ili estis mal-
-
-molaj: sed mi — ĉio faladis el miaj manoj. Kaj mi tiel ege
+”Mi ne estas,” krudis Marta. ”Vi devas scii, estis unuafoje, ke mi rostis la kolombidojn ne sufiĉe. Ili estis malmolaj: sed mi — ĉio faladis el miaj manoj. Kaj mi tiel ege
 
 kredas Lin, sinjorino Tamar!”
 
@@ -2842,9 +2685,7 @@ Kaj Marta brue mungis la larmojn kaj diris: ”Do montru, sinjorino Grünfeld, m
 
 Lazaro
 
-Ankaŭ en Betanion venis la famo pri tio, ke la Galileano estis kaptita kaj forkondukita en mallibere-
-
-jon.
+Ankaŭ en Betanion venis la famo pri tio, ke la Galileano estis kaptita kaj forkondukita en malliberejon.
 
 Kiam Marta aŭdis tion, ŝi interplektis la manojn kaj el
 
@@ -2973,9 +2814,7 @@ estus e g e danka al Li pro tio, ke Li min … restarigis;
 
 tion pri mi, Marta, ne pensu; sed kiu tion iam ekkonis,
 
-kiel mi, tiu — tiu —” Lazaro ektremis kaj kovris sian vizaĝon. ”Mi petas vin, Marta, nun lasu min; mi rekonsci-
-
-iĝos — mi nur momenton — certe ĝi pasos —”
+kiel mi, tiu — tiu —” Lazaro ektremis kaj kovris sian vizaĝon. ”Mi petas vin, Marta, nun lasu min; mi rekonsciiĝos — mi nur momenton — certe ĝi pasos —”
 
 Marta silente eksidis sur la korto; ŝi rigardis antaŭ sin
 
@@ -3082,9 +2921,7 @@ povrulino suferis, ke tio eĉ ne estas eldirebla. — Do mi
 
 laŭdus tion al li, ke li resanigas malsanulojn. Memkomprene, la fuŝkirurgoj protestas kontraŭ tio, kaj iuj diras,
 
-ke ĝi estas mistifiko kaj fuŝado, kaj volus tion malpermesi al li kaj tiel simile; ekzistas ja diversaj interesoj. Kiu vo-
-
-las helpi al la homoj kaj savi la mondon, ĉiam kolizias
+ke ĝi estas mistifiko kaj fuŝado, kaj volus tion malpermesi al li kaj tiel simile; ekzistas ja diversaj interesoj. Kiu volas helpi al la homoj kaj savi la mondon, ĉiam kolizias
 
 kun ies intereso; ne al ĉiu li povas plaĉi, io alia ne eblas.
 
@@ -3146,9 +2983,7 @@ faruno kostas al li neniom, li ne bezonas alveturigi al si
 
 dioscias de kie lignon, neniaj elspezoj, nenia laboro —
 
-memkomprene, tial la panojn li povas donadi al la homoj senpage, ĉu ne? Kaj li ne atentas, ke per tio la ĉir-
-
-kaŭajn bakistojn li senigas pri honeste meritita profito!
+memkomprene, tial la panojn li povas donadi al la homoj senpage, ĉu ne? Kaj li ne atentas, ke per tio la ĉirkaŭajn bakistojn li senigas pri honeste meritita profito!
 
 Mi diras al vi, nelojala konkurenco ĝi estas, kaj oni devus
 
@@ -3176,9 +3011,7 @@ ili kolektis nur kvar korbojn da paneroj; versimile tiu entrepreno ankaŭ al li 
 
 bakistojn li nepre pereigos. Kaj ĉi tie mi diras al vi, ke li
 
-tion faras nur pro malamikeco al ni bakistoj. La fiŝkomercistoj ja ankaŭ krias, sed tiuj ja ne scias, kiom pos-
-
-tuli por siaj fiŝoj; ĝi jam delonge ne estas tiel honesta
+tion faras nur pro malamikeco al ni bakistoj. La fiŝkomercistoj ja ankaŭ krias, sed tiuj ja ne scias, kiom postuli por siaj fiŝoj; ĝi jam delonge ne estas tiel honesta
 
 metio kiel la bakista.
 
@@ -3277,9 +3110,7 @@ ordonus al ili, ke ili metu siajn tablojn je distanceto pli
 
 malproksimen kaj ĉio estus en ordo. ĉiam estas grave,
 
-kiel oni ion faras. Homo, kiu volas ion en la mondo atingi, neniam devas perdi la kapon kaj devas sin regi, de-
-
-vas ĉiam konservi sangmalvarman kaj sobran menson.
+kiel oni ion faras. Homo, kiu volas ion en la mondo atingi, neniam devas perdi la kapon kaj devas sin regi, devas ĉiam konservi sangmalvarman kaj sobran menson.
 
 Kaj liaj mitingoj — vi scias, Benąnan, neniu instanco
 
@@ -3287,9 +3118,7 @@ Kaj liaj mitingoj — vi scias, Benąnan, neniu instanco
 
 venis en Jerusalemon; vi eĉ imagon ne havas, kiom da
 
-malbona sango ĝi kaŭzis. Li devus altroti piede kaj saluti ie, saluti tie — tiel oni devas tion praktiki, se oni vo-
-
-las havi influon. Mi eĉ aŭdis, ke li igis sin regali de romia
+malbona sango ĝi kaŭzis. Li devus altroti piede kaj saluti ie, saluti tie — tiel oni devas tion praktiki, se oni volas havi influon. Mi eĉ aŭdis, ke li igis sin regali de romia
 
 doganisto, sed tion mi tute ne kredas, tian mallertaĵon
 
@@ -3477,15 +3306,11 @@ la aliaj ol pri tio bona, kion ili predikas. La homoj estas
 
 estas sur la kruco, oferas sian vivon por granda afero;
 
-sed tiu, kiu ĝin trenas al la kruco kaj alnajlas, tiu, Pilato, estas malbona kaj sovaĝa kaj ege malbela je ekrigar-
-
-do. Pilato, nacio estas granda kaj bela afero.”
+sed tiu, kiu ĝin trenas al la kruco kaj alnajlas, tiu, Pilato, estas malbona kaj sovaĝa kaj ege malbela je ekrigardo. Pilato, nacio estas granda kaj bela afero.”
 
 ”Almenaŭ la nia, la Romia,” diris Pilato.
 
-”Kaj ankaŭ la nia,” diris Na˛umo. ”Sed ankaŭ justeco al malriĉuloj estas granda kaj bela afero. Nur bedaŭ-
-
-rinde la homoj preskaŭ sufokiĝas de malamo kaj koleremo pro grandaj kaj belaj aferoj; kaj la aliaj iras foje kun
+”Kaj ankaŭ la nia,” diris Na˛umo. ”Sed ankaŭ justeco al malriĉuloj estas granda kaj bela afero. Nur bedaŭrinde la homoj preskaŭ sufokiĝas de malamo kaj koleremo pro grandaj kaj belaj aferoj; kaj la aliaj iras foje kun
 
 tiu kaj foje kun alia kaj ĉiam helpas krucumi tiun, kies
 
@@ -3533,9 +3358,7 @@ La vespero de Pilato
 
 Tiun tagon Pilato vespermanĝis kun sia adjutanto; li
 
-estis juna leŭtenanto Suza, naskdevena el Kirenaiko. Suza eĉ ne rimarkis, ke la provincestro estas iel silen-
-
-tema, kaj gaje babilis ĝojigita pro tio, ke la unuan fojon
+estis juna leŭtenanto Suza, naskdevena el Kirenaiko. Suza eĉ ne rimarkis, ke la provincestro estas iel silentema, kaj gaje babilis ĝojigita pro tio, ke la unuan fojon
 
 en la vivo li travivis tertremon.
 
@@ -3545,9 +3368,7 @@ la tagmanĝo fariĝis la mallumo, mi kuris eksteren rigardi, kio okazas. Sur la 
 
 ial stumblis aŭ deglitis aŭ io simila — nu, ridinde estis;
 
-je mia animo, ekscelenco, neniam dum mia vivo mi pensus, ke ĉio ĉi estas la tuta tertremo. Kaj antaŭ ol mi pre-
-
-terpasis angulon, jam kontraŭ mi galope kuris iuj civiluloj okulegantaj kaj kriantaj: ’Tomboj malfermiĝas kaj ro-
+je mia animo, ekscelenco, neniam dum mia vivo mi pensus, ke ĉio ĉi estas la tuta tertremo. Kaj antaŭ ol mi preterpasis angulon, jam kontraŭ mi galope kuris iuj civiluloj okulegantaj kaj kriantaj: ’Tomboj malfermiĝas kaj ro-
 
 koj diskrevas!’ Dio helpu, mi diris al mi, ĉu eble tertremo? Homido, mi diras al mi, vi havas bonŝancon! Tio
 
@@ -3578,17 +3399,13 @@ prete.”
 
 ”Tio estus malpermesenda,” opiniis Suza. ”Pro higienaj kaŭzoj aŭ simile.”
 
-”Malpermesi,” murmuris Pilato. ”Vi devus al ili senĉese ion ordonadi aŭ malpermesadi; tio estas malbona po-
-
-litiko, Suza. Nur ne miksiĝi en iliajn aferojn — almenaŭ
+”Malpermesi,” murmuris Pilato. ”Vi devus al ili senĉese ion ordonadi aŭ malpermesadi; tio estas malbona politiko, Suza. Nur ne miksiĝi en iliajn aferojn — almenaŭ
 
 estas trankvilo. Se vi volas vivi kiel brutoj, do vivu! A˛,
 
 Suza, mi jam vidis multajn landojn.”
 
-”Sed tion mi ŝatus scii,” revenis Suza al sia plej granda intereso, ”kio kaŭzas la tertremon. Eble estas subte-
-
-re iaj kavaĵoj, kiuj subite ŝutiĝas. Sed kial ĉe tio malheliĝis la firmamento? Tio estas por mi nekomprenebla. Ja
+”Sed tion mi ŝatus scii,” revenis Suza al sia plej granda intereso, ”kio kaŭzas la tertremon. Eble estas subtere iaj kavaĵoj, kiuj subite ŝutiĝas. Sed kial ĉe tio malheliĝis la firmamento? Tio estas por mi nekomprenebla. Ja
 
 matene estis tia ordinara, hela tago.”
 
@@ -3652,15 +3469,11 @@ buŝklakuloj kaj procesemuloj — Kaj mi dirus al ili:
 
 pro vi kaj via lando. Al ĉifonoj sur bastono oni ne povas
 
-regi; regi oni povas nur al viroj kaj ne al buŝuloj. El homoj, kiaj vi, oni faras soldatojn, kiuj ne subiĝas; el ho-
-
-moj, kiaj vi estas, oni faras naciojn kaj ŝtatojn. Oni diras
+regi; regi oni povas nur al viroj kaj ne al buŝuloj. El homoj, kiaj vi, oni faras soldatojn, kiuj ne subiĝas; el homoj, kiaj vi estas, oni faras naciojn kaj ŝtatojn. Oni diras
 
 al mi, ke tiu via samlandano vivigas mortintojn. Mi petas vin, kion kun mortintoj? Sed vi estas ĉi tie, kaj mi
 
-vidas, ke tiu viro scias vivigi ankaŭ vivantojn: ke li sugestis al vi ion kiel fidelecon kaj honoron kaj — ni Romia-
-
-noj tion nomas Virtus, mi ne scias, kiel ĝi estas nomata
+vidas, ke tiu viro scias vivigi ankaŭ vivantojn: ke li sugestis al vi ion kiel fidelecon kaj honoron kaj — ni Romianoj tion nomas Virtus, mi ne scias, kiel ĝi estas nomata
 
 en via lingvo, Betlehemanoj, sed ĝi estas en vi. Mi pensas, ke tiu homo ankoraŭ sukcesos. Estus domaĝe pri li!”
 
@@ -3683,9 +3496,7 @@ La kredo de Pilato
 
 *(Ev. de sankta Johano, 18., 37-38)*
 
-ĉe vesperiĝo iu viro estimata en la urbo, kaj nomata Jozefo el Arimateo, kiu estis ankaŭ disĉiplo de Kristo, ve-
-
-nis al Pilato kaj petis lin, ke tiu donu al li la korpon de
+ĉe vesperiĝo iu viro estimata en la urbo, kaj nomata Jozefo el Arimateo, kiu estis ankaŭ disĉiplo de Kristo, venis al Pilato kaj petis lin, ke tiu donu al li la korpon de
 
 Jesuo. Pilato konsentis kaj diris: ”Li estis ekzekutita senkulpa.”
 
@@ -3712,9 +3523,7 @@ Barabasojn. Tiu homo parolis pri la vero. Kio estas la
 
 vero?
 
-Vi estas stranga nacio multe parolanta. Vi havas nurnurajn farizeojn, profetojn, savontojn kaj aliajn sekta-
-
-nojn. ĉiu farinto de iu vero, malpermesas ĉiujn aliajn
+Vi estas stranga nacio multe parolanta. Vi havas nurnurajn farizeojn, profetojn, savontojn kaj aliajn sektanojn. ĉiu farinto de iu vero, malpermesas ĉiujn aliajn
 
 verojn. Same, se meblisto, kiu faris novan seĝon, malpermesus sidi sur aliaj seĝoj, kiujn iu ajn faris antaŭ li.
 
@@ -3726,9 +3535,7 @@ estas pli bona, bela kaj komforta ol la ceteraj; sed kial, ĉe
 
 ĉiuj diabloj, homo laca ne povus sidigi sin sur kiu ajn aĉa
 
-anobia aŭ ŝtona seĝo? Estante laca kaj deprimita, li bezonas respiron; kaj vi lin tute perforte tiras for de la si-
-
-dilo, sur kiun li sinkis, por ke li transsidiĝu sur la vian.
+anobia aŭ ŝtona seĝo? Estante laca kaj deprimita, li bezonas respiron; kaj vi lin tute perforte tiras for de la sidilo, sur kiun li sinkis, por ke li transsidiĝu sur la vian.
 
 Mi ne komprenas vin, Jozefo.”
 
@@ -3815,9 +3622,7 @@ apud si kaj post si. Se Arabio devus esti metita sur la
 
 saman lokon, kie estas Poncio, tio ne estus memkomprene ĝusta. Kaj same estas koncerne la verojn. Oni
 
-devus fari la mondon treege granda, ampleksa kaj libera, por ke ĝi entenu ĉiujn efektivajn verojn. Kaj mi pen-
-
-sas, Jozefo, ke ĝi estas tia. Ascendinte tre altan monton,
+devus fari la mondon treege granda, ampleksa kaj libera, por ke ĝi entenu ĉiujn efektivajn verojn. Kaj mi pensas, Jozefo, ke ĝi estas tia. Ascendinte tre altan monton,
 
 vi vidas, ke la aĵoj kunfandiĝas kaj iel egaliĝas al unu
 
@@ -3842,9 +3647,7 @@ kaj dume kulturi sian etan kampon, tio, Jozefo, estas
 
 preskaŭ io kiel diservo. Kaj mi pensas, ke la Patro ĉiela
 
-de tiu koncerna homo vere ie ekzistas, sed ke li tute bone akordiĝas kun Apolono kaj aliaj dioj. Parte ili trape-
-
-netras unu la alian kaj parte ili najbaras. Rigardu, sur la
+de tiu koncerna homo vere ie ekzistas, sed ke li tute bone akordiĝas kun Apolono kaj aliaj dioj. Parte ili trapenetras unu la alian kaj parte ili najbaras. Rigardu, sur la
 
 ĉielo estas ege multe da spaco. Mi ĝojas, ke tie ankaŭ
 
@@ -3872,9 +3675,7 @@ sed la homoj povas ĉiam unuiĝi; pli da vero estas en la
 
 homoj ol en la vortoj. Mi havas pli da kompreno por homoj ol por ties veroj; sed ankaŭ en tio estas kredo, Jozefo
 
-el Arimateo, ankaŭ por tio necesas konservi sin en entuziasmo kaj ekstazo. Mi kredas. Nepre sendube mi kre-
-
-das. Sed kio estas la vero?”
+el Arimateo, ankaŭ por tio necesas konservi sin en entuziasmo kaj ekstazo. Mi kredas. Nepre sendube mi kredas. Sed kio estas la vero?”
 
 [1920]
 
@@ -3937,9 +3738,7 @@ sekve de tio ŝi iom perdis la bataleman pozon, etiĝis kaj
 
 konfuziĝis; ŝiaj buŝanguloj moliĝis pro ploro. ”Tiuj homoj estas tiel sanktaj, Diokleciano,” ŝi elpuŝis el si, ”kaj
 
-tiel bele kredas — Mi scias, se *vi * ilnus — Diokleciano, vi *devas * ilin ekkoni! Vi vidos, ke … ke poste vi ha-
-
-vos pri ili tute alian opinion —”
+tiel bele kredas — Mi scias, se *vi * ilnus — Diokleciano, vi *devas * ilin ekkoni! Vi vidos, ke … ke poste vi havos pri ili tute alian opinion —”
 
 ”Sed mi ne havas ja pri ili malbonan opinion,” kontraŭis Diokleciano milde. ”Mi scias ja, ke tio, kion oni
 
@@ -3947,9 +3746,7 @@ diras pri ili, estas babilaĉo kaj kalumnioj. Tion elpensas
 
 pri ili niaj aŭguristoj — vi scias, konkurenca envio kaj tiel
 
-plu. Mi igis tion enketi kaj aŭdas, ke tiuj kristanoj cetere estas tute bravaj homoj. Tre bonkondutaj kaj ofere-
-
-maj.”
+plu. Mi igis tion enketi kaj aŭdas, ke tiuj kristanoj cetere estas tute bravaj homoj. Tre bonkondutaj kaj oferemaj.”
 
 ”Do kial vi tiom persekutas ilin?” demandis Antonia
 
@@ -4049,9 +3846,7 @@ al mi; nur se mi havus pli da tempo — kaj povus pensi
 
 pri mia animo —” La maljuna imperiestro incitite frapis
 
-per manplato la tablon. ”Sed estas absurde. Politike absolute neeble. Nerealigeble. ĉu estas eble fari Dian Reg-
-
-non? Kiel oni ĝin administru? Per la amo? Per Dia vorto? Mi ja konas la homojn, ĉu? Politike ĝi estas instruo
+per manplato la tablon. ”Sed estas absurde. Politike absolute neeble. Nerealigeble. ĉu estas eble fari Dian Regnon? Kiel oni ĝin administru? Per la amo? Per Dia vorto? Mi ja konas la homojn, ĉu? Politike ĝi estas instruo
 
 tiel nematura kaj nerealigebla, ke — ke — ke ĝi estas preskaŭ puninda.”
 
@@ -4075,10 +3870,7 @@ sklavoj? Mi havas miajn spertojn, Antonjo: eĉ ne unu
 
 jaron, eĉ ne unu monaton oni povus regi laŭ la kristanaj
 
-principoj. Tial la kristanismo neniam enradikiĝos. i povas esti kredo de metiistoj kaj sklavoj, sed neniam, ne-
-
-
-niam ĝi povas esti ŝtata religio. Tio estas nepensebla.
+principoj. Tial la kristanismo neniam enradikiĝos. i povas esti kredo de metiistoj kaj sklavoj, sed neniam, neniam ĝi povas esti ŝtata religio. Tio estas nepensebla.
 
 Sciu, tiuj iliaj opinioj pri posedaĵo, pri proksimulo, pri
 
@@ -4263,17 +4055,11 @@ plej severajn reprezaliojn.
 
 Laŭdire ne, diris la junulo. ĉe ili onidire ne. Li mem
 
-estis kaŝita en pajlo, sed kiam la panjo diris al li, ke laŭdire la Hunnoj rekrutigos la junajn virojn kiel brutpelis-
+estis kaŝita en pajlo, sed kiam la panjo diris al li, ke laŭdire la Hunnoj rekrutigos la junajn virojn kiel brutpelistojn, li nokte fuĝis. Jen ĉio, kion li scias.
 
-tojn, li nokte fuĝis. Jen ĉio, kion li scias.
+La viroj estis malkontentaj. ”Estas ja konate,” deklaris iu, ”ke ili forhakas la manojn de beboj kaj kion ili faras al la virinoj, tio tute ne estas direbla.”
 
-La viroj estis malkontentaj. ”Estas ja konate,” deklaris iu, ”ke ili forhakas la manojn de beboj kaj kion ili fa-
-
-ras al la virinoj, tio tute ne estas direbla.”
-
-Mi ne scias pri io simila, diris la junulo, kvazaŭ senkulpige. Almenaŭ en lia loko tio ne estis laŭdire tiel mal-
-
-bona. Kaj kiom da tiuj Hunnoj estas? Laŭdire ducent,
+Mi ne scias pri io simila, diris la junulo, kvazaŭ senkulpige. Almenaŭ en lia loko tio ne estis laŭdire tiel malbona. Kaj kiom da tiuj Hunnoj estas? Laŭdire ducent,
 
 versimile ne pli.
 
@@ -4398,9 +4184,7 @@ nian brutaron … sendis al ni disenterion … ĉion la kaldronistoj! Vi devis i
 
 vi ne aŭdis, ke la Hunnoj dum marŝo frapas kaldronojn?
 
-ĉiu infano devas kompreni la koneksecon! Ili, la kaldronistoj, ŝarĝis nin per milito … la kaldronistoj estas kul-
-
-paj pri ĉio … Kaj vi,” kriis li kun ŝaŭmo ĉe la buŝo, montrante la fremdan junulon, ”vi estas ankaŭ kaldronisto, vi
+ĉiu infano devas kompreni la koneksecon! Ili, la kaldronistoj, ŝarĝis nin per milito … la kaldronistoj estas kulpaj pri ĉio … Kaj vi,” kriis li kun ŝaŭmo ĉe la buŝo, montrante la fremdan junulon, ”vi estas ankaŭ kaldronisto, vi
 
 estas ligano kaj spiono de la kaldronistoj! Tial vi venis …
 
@@ -4480,9 +4264,7 @@ abeloj kaj odoranta de salvio, timiano kaj mento.
 
 al la sola, kiu povas forturni pezan kaj nerebonigeblan
 
-kulturan katastrofon. Mi scias, ke mi trovos ĉe vi komprenon. Vi estas artisto, patro. Kia pentristo vi estis, an-
-
-taŭ ol estis al vi komisiite preni sur vin la noblan ŝarĝon
+kulturan katastrofon. Mi scias, ke mi trovos ĉe vi komprenon. Vi estas artisto, patro. Kia pentristo vi estis, antaŭ ol estis al vi komisiite preni sur vin la noblan ŝarĝon
 
 de via klerika ofico! Dio pardonu min, sed iam mi bedaŭras ke vi ne restis klinita super la lignaj tabuloj, sur
 
@@ -4490,15 +4272,11 @@ kiuj vi iam sorĉis la plej belajn bizancajn ikonojn.”
 
 Patro Nikeforo anstataŭ respondo refaldis la longajn
 
-manikojn de sia sutano kaj etendis al la suno siajn povrajn, nodajn manetojn, kurbigitajn de podagro kiel pa-
-
-pagaj ungegoj. ”Ne, ne,” li nur diris. ”Kion vi diras, mia
+manikojn de sia sutano kaj etendis al la suno siajn povrajn, nodajn manetojn, kurbigitajn de podagro kiel papagaj ungegoj. ”Ne, ne,” li nur diris. ”Kion vi diras, mia
 
 kara!”
 
-”Estas vere, Nikeforo,” diris Prokopio. (Sankta Dipatrino, kiaj teruraj manoj!) ”Viaj ikonoj estas hodiaŭ ne-
-
-pageblaj. Antaŭ nelonge iu hebreo postulis por via
+”Estas vere, Nikeforo,” diris Prokopio. (Sankta Dipatrino, kiaj teruraj manoj!) ”Viaj ikonoj estas hodiaŭ nepageblaj. Antaŭ nelonge iu hebreo postulis por via
 
 bildeto du mil drakmojn, kaj kiam li ilin ne ricevis, li
 
@@ -4558,9 +4336,7 @@ interesa, tre interesa!” Patro Nikeforo ekregis sian eksciton. ”Desegnaĵo, 
 
 estas la tuta arto.”
 
-”Jen majstro parolas,” flatis rapide Prokopio. ”Mi havas en mia kolekto vian ĉieliron, sed mi diras al vi, pa-
-
-tro, ke ni donus ĝin por neniu Nikaono.”
+”Jen majstro parolas,” flatis rapide Prokopio. ”Mi havas en mia kolekto vian ĉieliron, sed mi diras al vi, patro, ke ni donus ĝin por neniu Nikaono.”
 
 ”Nikaono estis bona pentristo,” diris Nikeforo decide.
 
@@ -4597,9 +4373,7 @@ nomas lin — tiu masonisto el Kandio kun siaj misdesegnitaj figuraĉojl!”
 
 Prokopio.
 
-Patro Nikeforo mansvingis. ”Kial? Vi havas ja vian Papanastasiason! Grandega artisto, vi diras. Do, jen, kom-
-
-poziciaj motivoj! Nu, se liaj mozaikaj figuraĉoj estas ia
+Patro Nikeforo mansvingis. ”Kial? Vi havas ja vian Papanastasiason! Grandega artisto, vi diras. Do, jen, kompoziciaj motivoj! Nu, se liaj mozaikaj figuraĉoj estas ia
 
 arto, mi plu ne scias, kio estas pentroarto. Vi estas ja
 
@@ -4643,9 +4417,7 @@ ke ili malpurigis la freskojn en la kapelo de La plej Sankta Amo?”
 
 propra mano de Stefanides! ĉu vi rememoras la figuron
 
-de sankta Sofia, maldekstre de la benanta Kristo? Prokopio, ĝi estis la plej bela staranta figuro, kiun mi iam vi-
-
-dis. Stefanides, homido, estis majstro, superfluas paroli!”
+de sankta Sofia, maldekstre de la benanta Kristo? Prokopio, ĝi estis la plej bela staranta figuro, kiun mi iam vidis. Stefanides, homido, estis majstro, superfluas paroli!”
 
 Prokopio emfaze klinis sin al la abato: ”Nikeforo,
 
@@ -4704,9 +4476,7 @@ li laŭdis la mozaikojn de tiu via — nu, kiel vi nomas lin?”
 
 ”Papanastasias, patro.”
 
-”Jes. Tiu, kiu faras misdesegnitajn figuraĉojn. La imperiestro havas eĉ ne ideon, kio estas la arto. Kaj Malva-
-
-sias estas laŭ mia opinio same malbona pentristo. Memkomprene, skolo Ravenna. Kaj vidu, tamen ili taskis al li
+”Jes. Tiu, kiu faras misdesegnitajn figuraĉojn. La imperiestro havas eĉ ne ideon, kio estas la arto. Kaj Malvasias estas laŭ mia opinio same malbona pentristo. Memkomprene, skolo Ravenna. Kaj vidu, tamen ili taskis al li
 
 fari la mozaikojn en la kortega kapelo! Ba, ĉe la kortego
 
@@ -4733,9 +4503,7 @@ Prokopio montris per tremanta fingro la antikvan statuon de juna Bak˛o, duone k
 
 rozarbusto. ”Ankaŭ tiu statueto estos frakasita,” li diris.
 
-”Kia peko, kia peko,” flustris Nikeforo fermetante dolore la okulojn. ”Ni nomis la statuon sankta Johano Bap-
-
-tisto, sed ĝi estas vera, perfekta Bak˛o. Horojn, horojn
+”Kia peko, kia peko,” flustris Nikeforo fermetante dolore la okulojn. ”Ni nomis la statuon sankta Johano Baptisto, sed ĝi estas vera, perfekta Bak˛o. Horojn, horojn
 
 mi ĉi tie rigardas ĝin. i estas kvazaŭ preĝo, Prokopio.”
 
@@ -4778,9 +4546,7 @@ bildo, homo. is nun mi ne vidis tiel neeblajn figuraĉojn;
 
 kaj pri tio oni diras kompoziciaj motivoj! Mi diras al vi,
 
-Prokopio, ke malbona desegnaĵo estas peko kaj blasfemo; tio estas kontraŭ Sinjoro Dio. Kaj tion la homoj ado-
-
-ru? Ne, ne! La vero estas, ke adori malbonajn bildojn
+Prokopio, ke malbona desegnaĵo estas peko kaj blasfemo; tio estas kontraŭ Sinjoro Dio. Kaj tion la homoj adoru? Ne, ne! La vero estas, ke adori malbonajn bildojn
 
 estas efektive idolkulto. Mi ne miras, ke kontraŭ tio la
 
@@ -4879,9 +4645,7 @@ padoj estas en la mondo. Oni ne kapablas ilin trairi kaj
 
 oni devus, homo, oni devus. ĉie estas dia kreaĵo kaj irante, kvazaŭ vi preĝus.”
 
-”Mi estis foje eĉ en Bolonjo,” diris la forĝisto enpense, ”sed tio jam estas tre longe. Vi scias ja, *Domine*, for-
-
-ĝisto ne povas kunporti sian tutan laborejon.”
+”Mi estis foje eĉ en Bolonjo,” diris la forĝisto enpense, ”sed tio jam estas tre longe. Vi scias ja, *Domine*, forĝisto ne povas kunporti sian tutan laborejon.”
 
 La mona˛o kapjesis. ”Forĝi la feron,” li diris, ”estas,
 
@@ -4916,9 +4680,7 @@ kaj mishumoraj? Tiaj bonaj homoj, knabego kiel urso kaj
 edzino en benita stato, kio estas kun vi, kio vin deprimas? Al Francisko kreskis la manĝopecoj en la buŝo pro
 
 
-embaraso kaj malĝojo. Per kio mi vin, homoj diaj, gajigos? ĉu mi rakontu al vi ŝercaĵojn el vojaĝoj? ĉu mi kan-
-
-tu kaj saltetu por ĝojigi virinon naskontan?
+embaraso kaj malĝojo. Per kio mi vin, homoj diaj, gajigos? ĉu mi rakontu al vi ŝercaĵojn el vojaĝoj? ĉu mi kantu kaj saltetu por ĝojigi virinon naskontan?
 
 La pordo iomete apertiĝis. Kaj la forĝist-edzino levis
 
@@ -4995,9 +4757,7 @@ turnis sin al ĝi. La hundeto prove movis la voston kaj
 
 jelpis.
 
-”A˛, ci povrulo,” murmuris Francisko kaj volis rigardi alien, sed la hundo vostumas kaj ne ĉesas lin fikse al-
-
-rigardi. ”Nu, kion ci volas?” grumblas frato Francisko
+”A˛, ci povrulo,” murmuris Francisko kaj volis rigardi alien, sed la hundo vostumas kaj ne ĉesas lin fikse alrigardi. ”Nu, kion ci volas?” grumblas frato Francisko
 
 embarase. ”Estas al ci malgaje, frateto, ĉu? Malfacila
 
@@ -5014,9 +4774,7 @@ for,” li persvadas ĝin. ”Ci devis ne fari tion, kamarado. i
 
 estis sankta korpeto de la knabinjo —.” La hundo kuŝas
 
-ĉe la piedoj de la sanktulo kaj plorĝemas. ”ĉesu, mi petas cin,” murmuras Francisko kaj kliniĝas super la hun-
-
-deto. La hundo rigidiĝis pro la plej streĉa atendado.
+ĉe la piedoj de la sanktulo kaj plorĝemas. ”ĉesu, mi petas cin,” murmuras Francisko kaj kliniĝas super la hundeto. La hundo rigidiĝis pro la plej streĉa atendado.
 
 En tiu momento la forĝisto kaj lia edzino eliris sur la
 
@@ -5060,9 +4818,7 @@ virino.
 
 Ofiro
 
-La homoj sur la placo de Sankta Marko apenaŭ turnis la kapon, kiam arestistoj kondukis tiun maljunu-
-
-lon al la doĝo. Li estis tre kaduka kaj malpura, oni dirus,
+La homoj sur la placo de Sankta Marko apenaŭ turnis la kapon, kiam arestistoj kondukis tiun maljunulon al la doĝo. Li estis tre kaduka kaj malpura, oni dirus,
 
 ke li estas iu etŝtelisto el haveno.
 
@@ -5084,9 +4840,7 @@ per siaj birdokuloj. ”Do vi,” li diris fine, ”vi diras, ke vi
 
 laboris sur galero?”
 
-La venigita viro antataŭ respondo nudigis siajn malpurajn maleolojn; ili estis ŝvelintaj de katenoj. ”Kaj dor-
-
-so,” li aldonis, ”nuraj cikatroj, via doĝa ekscelenco. ĉu vi
+La venigita viro antataŭ respondo nudigis siajn malpurajn maleolojn; ili estis ŝvelintaj de katenoj. ”Kaj dorso,” li aldonis, ”nuraj cikatroj, via doĝa ekscelenco. ĉu vi
 
 bonvolas deziri, ke mi ĝin montru al vi —”
 
@@ -5182,9 +4936,7 @@ estas iu ŝtelisto el Kandio aŭ Smirno.”
 
 nomas.”
 
-La Pordenona episkopo skuetis la kapon. ”Tio do konformas. Probable ili estas posteuloj de la Grekoj, alpeli-
-
-taj de martempesto post la konkero de Trojo. Kaj kio
+La Pordenona episkopo skuetis la kapon. ”Tio do konformas. Probable ili estas posteuloj de la Grekoj, alpelitaj de martempesto post la konkero de Trojo. Kaj kio
 
 plue?”
 
@@ -5192,9 +4944,7 @@ plue?”
 
 sur la flugilhavajn azenojn. Tri el ni, nome mi, iu Chico
 
-el Kadizo kaj Manolo Pereira el Coimbay ricevis flugilhavajn ĉevalojn kaj gvidate de tiuj viroj el Ofiro, ni flu-
-
-gis rekte orienten. La vojaĝo daŭris naŭ tagojn. ĉiun
+el Kadizo kaj Manolo Pereira el Coimbay ricevis flugilhavajn ĉevalojn kaj gvidate de tiuj viroj el Ofiro, ni flugis rekte orienten. La vojaĝo daŭris naŭ tagojn. ĉiun
 
 nokton ni descendis, por ke la Pegazoj povu manĝi kaj
 
@@ -5208,9 +4958,7 @@ daŭrigis la maljuna komercisto. ”Ni descendis sur ĝia
 
 bordo. En ĝi estas arĝentaj fiŝoj kun rubenokuloj. Kaj la
 
-sablo de tiu lago, via doĝa ekscelenco, estas nuraj perloj, grandaj kiel siliketoj. Manolo falis teren kaj komen-
-
-cis manrasti la perlojn plenmane; kaj tiam diris al ni iu
+sablo de tiu lago, via doĝa ekscelenco, estas nuraj perloj, grandaj kiel siliketoj. Manolo falis teren kaj komencis manrasti la perlojn plenmane; kaj tiam diris al ni iu
 
 el niaj akompanantoj, ke ĝi estas bonega sablo, el kiu en
 
@@ -5362,9 +5110,7 @@ montaron vi flugis sur flugilhavaj muloj.”
 
 ”Tiel estas, monsinjoro.”
 
-”Hm, ni rigardu. Laŭ arabaj raportoj vivas en la Ofiraj montoj la birdo Grifo, kiu, kiel konate, havas meta-
-
-lan bekon, metalajn ungegojn kaj bronzajn plumtubojn.
+”Hm, ni rigardu. Laŭ arabaj raportoj vivas en la Ofiraj montoj la birdo Grifo, kiu, kiel konate, havas metalan bekon, metalajn ungegojn kaj bronzajn plumtubojn.
 
 ĉu vi aŭdis nenion pri ĝi?”
 
@@ -5386,9 +5132,7 @@ kio, vi fripono, kiaj arboj tie kreskas?”
 
 ”Do vidu, kiel vi mensogas,” diris la episkopo venke.
 
-”Laŭ Bubono el Biskro, kiu estas aŭtoritato en ĉi-aferoj, kreskas en Ofiro granatarboj, kiuj havas karbunko-
-
-lojn anstataŭ kernoj. Vi elpensis, kamarado, malsaĝan
+”Laŭ Bubono el Biskro, kiu estas aŭtoritato en ĉi-aferoj, kreskas en Ofiro granatarboj, kiuj havas karbunkolojn anstataŭ kernoj. Vi elpensis, kamarado, malsaĝan
 
 historion!”
 
@@ -5399,9 +5143,7 @@ monsinjoro, kiel mi, malklera komercisto, povus elpensi
 Ofiron?”
 
 
-”Al mi vi ion rakontos,” mentoris lin la dokta episkopo, ”mi scias pli bone ol vi, ke en la mondo ekzistas Ofi-
-
-ro, lando de oro; sed, kio koncernas vin, vi estas mensogulo kaj fripono. Tio, kion vi diras, kontraŭas al fidindaj
+”Al mi vi ion rakontos,” mentoris lin la dokta episkopo, ”mi scias pli bone ol vi, ke en la mondo ekzistas Ofiro, lando de oro; sed, kio koncernas vin, vi estas mensogulo kaj fripono. Tio, kion vi diras, kontraŭas al fidindaj
 
 fontoj kaj estas do mensoga. Via doĝa ekscelenco, tiu ulo
 
@@ -5438,9 +5180,7 @@ de ĉiam fraŭlineto, kaj Kordelia — vi scias ja: la muŝoj
 
 manĝu min. Vigla kiel lignoŝtipo. Kaj Regan — oni eĉ ne
 
-supozus tion ĉe ŝi: la nazon supren, kiel reĝino, sed egoistino, ĉu vi memoras? En ŝi tio estis de ĉiam. Diru, av-
-
-ino, ĉu mi estis malbona, estante malgranda. Do vidu.
+supozus tion ĉe ŝi: la nazon supren, kiel reĝino, sed egoistino, ĉu vi memoras? En ŝi tio estis de ĉiam. Diru, avino, ĉu mi estis malbona, estante malgranda. Do vidu.
 
 Kiel okazas, ke la homo iĝas malbona? Mi s c i a s , vartistino, ke mi estas malbona. Ne diru, ankaŭ vi tion
 
@@ -5469,9 +5209,7 @@ t i o n tolerus? Kaj ordoni al ili oni ne povis, ba ne! al i l i povis ion ordon
 
 Nokte ili faris vizitojn al la servistinoj — senĉese estis ie
 
-aŭdeble paŝ’, paŝ’, kaj susuro kaj pepado — la duko dormis kiel ligno; mi vekas lin, ĉu vi aŭdas? Kaj li murmu-
-
-ris, lasu ilin kaj dormu. — Imagu, vartistino, kiel estis al
+aŭdeble paŝ’, paŝ’, kaj susuro kaj pepado — la duko dormis kiel ligno; mi vekas lin, ĉu vi aŭdas? Kaj li murmuris, lasu ilin kaj dormu. — Imagu, vartistino, kiel estis al
 
 mi ĉe tio! Ankaŭ vi estis juna, vi scias tion imagi, ĉu?
 
@@ -5491,13 +5229,9 @@ virinoj, ni devas pensi pri la domo kaj ordo. Al ili estas
 
 indiferente, eĉ se ĉi tie estus kvazaŭ en ĉevalejo. Diru,
 
-vartistino, ĉu mi pravis aŭ ne? Do, vidu. Kaj paĉjo morte ofendiĝis. Kion mi devis fari? Mi s c i a s , avino, kio es-
+vartistino, ĉu mi pravis aŭ ne? Do, vidu. Kaj paĉjo morte ofendiĝis. Kion mi devis fari? Mi s c i a s , avino, kio estas mia devo al li, sed kiel virino mi ankaŭ havas devon
 
-tas mia devo al li, sed kiel virino mi ankaŭ havas devon
-
-al mia domo, kion vi pensas? Kaj pro tio paĉjo min malbenis. Kaj la duko — li nur palpebris kaj sendecide sta-
-
-ris. ĉu vi pensas, ke li defendis min? Ne. Li toleris trakti min kiel malbonan, bagateleman, kvereleman virinon.
+al mia domo, kion vi pensas? Kaj pro tio paĉjo min malbenis. Kaj la duko — li nur palpebris kaj sendecide staris. ĉu vi pensas, ke li defendis min? Ne. Li toleris trakti min kiel malbonan, bagateleman, kvereleman virinon.
 
 Vartistino, ĉu vi aŭdas, vartistino, en tiu momento io en
 
@@ -5519,9 +5253,7 @@ avino, ke mi havas amanton, ĉu? Se vi scius, kiel indiferente estas al mi, ke v
 
 amas Edmundon? Mi ne amas; sed mi volas iel venĝi
 
-por tio, ke la duko ne kondutis virece. Simple mi malamas lin. Vartistino, eĉ ne ideon vi havas, kio estas mal-
-
-ami! Tio signifas esti malbona, malbona, plenplene malbona. Kiam oni komencas malami — kvazaŭ oni tute
+por tio, ke la duko ne kondutis virece. Simple mi malamas lin. Vartistino, eĉ ne ideon vi havas, kio estas malami! Tio signifas esti malbona, malbona, plenplene malbona. Kiam oni komencas malami — kvazaŭ oni tute
 
 ŝanĝiĝus. Mi estis tute bona knabino, kaj povis esti el mi
 
@@ -5549,9 +5281,7 @@ aferojn — antaŭe mi tion eĉ ne scietis. Subite ĉio ĉi venis.
 
 Diru, ĉu tio estas m i a kulpo? Mi pravis; ili ne devis peli
 
-min tiel ekstremen. Tion vi ne povas kompreni, vartistino. Iam mi pensas, ke mi povus murdi la dukon, ron-
-
-kanta apud mi. Simple per ĉastranĉilo lin buĉi. Aŭ veneni Regan. Jen, fratinjo, trinku vinon. ĉu vi scias, ke Re-
+min tiel ekstremen. Tion vi ne povas kompreni, vartistino. Iam mi pensas, ke mi povus murdi la dukon, ronkanta apud mi. Simple per ĉastranĉilo lin buĉi. Aŭ veneni Regan. Jen, fratinjo, trinku vinon. ĉu vi scias, ke Re-
 
 gan volas forlogi de mi Edmundon? Ne ĉar ŝi amus lin;
 
@@ -6212,9 +5942,7 @@ malvirtoj kaj makulita de malpuraĵo post viaj surteraj
 
 agoj.”
 
-”Jes,” aŭdiĝis Donjuano. ”Ankoraŭ foje alivesti sin. Padre, ĉiam mi atentis esti vestita konforme al la cirkon-
-
-stancoj.”
+”Jes,” aŭdiĝis Donjuano. ”Ankoraŭ foje alivesti sin. Padre, ĉiam mi atentis esti vestita konforme al la cirkonstancoj.”
 
 ”Mi timas,” diris Padre Jacinto, ”ke ne sufiĉe vi komprenis. Mi demandas vin, ĉu vi volas pente konfesi viajn
 
@@ -6224,9 +5952,7 @@ malvirtojn.”
 
 min. A˛, patro vi ne kredus, kiel ĝi efikas je virinoj.”
 
-”Juano,” morniĝis la bona pastro, ”lasu jam la surterajn aferojn; memoru, ke vi estos parolonta kun via Kre-
-
-into.”
+”Juano,” morniĝis la bona pastro, ”lasu jam la surterajn aferojn; memoru, ke vi estos parolonta kun via Kreinto.”
 
 ”Mi scias,” diris Donjuano ĝentile. ”Ankaŭ mi scias, ke
 
@@ -6241,9 +5967,7 @@ flankiroj.”
 
 ”Mi laŭdas vian rezignacion,” diris pastro Jacinto.
 
-”Sed une, kara filo, bone preparu vin, esploru vian konsciencon kaj veku en vi humilan penton pro viaj malvir-
-
-toj. Dume mi atendos.”
+”Sed une, kara filo, bone preparu vin, esploru vian konsciencon kaj veku en vi humilan penton pro viaj malvirtoj. Dume mi atendos.”
 
 Post tio Donjuano fermis la okulojn kaj esploris sian
 
@@ -6257,9 +5981,7 @@ konfeso ŝajnis esti sincera kaj kompleta; mankis en ĝi
 
 nek mensogo kaj blasfemo, murdo, falsĵuro, fierego, nek
 
-trompo nek perfido — Donjuano estis vere peza pekulo. Kaj subite li eksilentis kvazaŭ laca kaj fermis la oku-
-
-lojn.
+trompo nek perfido — Donjuano estis vere peza pekulo. Kaj subite li eksilentis kvazaŭ laca kaj fermis la okulojn.
 
 ”Ripozu, kara filo,” stimulis lin la paroęstro pacience, ”kaj poste daŭrigu.”
 
@@ -6300,9 +6022,7 @@ kuirpretigus fabojn; de temp’ al tempo ĝi obtuziĝis en
 
 energia admonado, de temp’ al tempo ĝi ektondris en
 
-sovaĝa muĝo; subite elpafiĝis el la ĉambro de la vundita sinjoro Padre Jacinto, punca kiel meleagro, kaj vokan-
-
-te Madonon, fuĝis en preĝejon. Poste estis silente en la
+sovaĝa muĝo; subite elpafiĝis el la ĉambro de la vundita sinjoro Padre Jacinto, punca kiel meleagro, kaj vokante Madonon, fuĝis en preĝejon. Poste estis silente en la
 
 gastejo; nur la afliktita Leporello englitis en la ĉambron
 
@@ -6341,9 +6061,7 @@ li, eĉ ne unu vorton. Kaj ke li havas nenion direndan al
 
 mi. Madono, tiu kanajlo! Se mi konsideras, ke li estas la
 
-plej granda diboĉulo de ambaŭ Kastilioj — nek en Valencio nek en Kadizo onidire iu povas lin egali. Oni di-
-
-ras, ke dum la lastaj jaroj li delogis sescent naŭdek sep
+plej granda diboĉulo de ambaŭ Kastilioj — nek en Valencio nek en Kadizo onidire iu povas lin egali. Oni diras, ke dum la lastaj jaroj li delogis sescent naŭdek sep
 
 knabinojn — el ili cent dek tri foriris en mona˛inejon,
 
@@ -6382,9 +6100,7 @@ Don Ildefonso, S. J., silente meditis. ”Se vi opinias,” li
 
 diris fine, ”mi iros rigardi tiun viron.”
 
-Donjuano dormetis, kiam Don Ildefonso silente enpaŝis la ĉambron kaj mansigne forsendis Leporellon; po-
-
-ste li eksidis sur seĝo ĉe la kapo de la mortanto kaj observis la magran vizaĝon de la agonianta homo.
+Donjuano dormetis, kiam Don Ildefonso silente enpaŝis la ĉambron kaj mansigne forsendis Leporellon; poste li eksidis sur seĝo ĉe la kapo de la mortanto kaj observis la magran vizaĝon de la agonianta homo.
 
 Post ege longa tempo la vundito ekĝemis kaj malfermis la okulojn.
 
@@ -6441,13 +6157,9 @@ vi estis aŭdace kuraĝa, aventurema, fierega kaj afekta,
 
 por venki en vi mem la humiligan senton, ke la aliaj
 
-estas pli bonaj kaj pli virecaj ol vi; sed tio estis mensogo kaj tial vi disipe akumuladis pruvon post pruvo, ne-
+estas pli bonaj kaj pli virecaj ol vi; sed tio estis mensogo kaj tial vi disipe akumuladis pruvon post pruvo, neniu povis vin sekvi, ĉar ĝi estis nur afektata kaj senkerna — vi delogis eĉ ne unu virinon, Donjuano. Vi neniam
 
-niu povis vin sekvi, ĉar ĝi estis nur afektata kaj senkerna — vi delogis eĉ ne unu virinon, Donjuano. Vi neniam
-
-ekkonis la amon, vi nur febre strebis, kiun ajn dezirindan kaj noblan virinon vi renkontis, ravi ŝin per via spi-
-
-rito, via kavalireco, via pasieco, en kiun vi mem prezentis vin al vi — ĉion ĉi vi sciis perfekte, ĉar v i l u d i s tion.
+ekkonis la amon, vi nur febre strebis, kiun ajn dezirindan kaj noblan virinon vi renkontis, ravi ŝin per via spirito, via kavalireco, via pasieco, en kiun vi mem prezentis vin al vi — ĉion ĉi vi sciis perfekte, ĉar v i l u d i s tion.
 
 Kaj kiam venis la momento, kiam sub virino sinkas la
 
@@ -6471,9 +6183,7 @@ tion konfesi eĉ en la sankta konfeso. Do vidu, nun ĝi jam
 
 pasis, sed mi ne rajtas senigi Padre Jacinton de lia pentanto.”
 
-Kaj li venigis la paroęstron; kaj kiam venis patro Jacinto, diris al li Don Ildefonso: ”Rigardu, patro, li kon-
-
-fesis ĉion kaj ploras. Lia pento estas ekster ĉiu dubo humila; eble ni povus lin absolvi.”
+Kaj li venigis la paroęstron; kaj kiam venis patro Jacinto, diris al li Don Ildefonso: ”Rigardu, patro, li konfesis ĉion kaj ploras. Lia pento estas ekster ĉiu dubo humila; eble ni povus lin absolvi.”
 
 [1932]
 
@@ -6484,9 +6194,7 @@ Juna angla aristokrato, Oliver Mendeville restadanta
 
 en Italio por studvojaĝi, ricevis en Florenco raporton,
 
-ke lia patro Sir William forlasis ĉi tiun mondon. Sir Oliver do adiaŭis kun peza koro kaj abundaj larmoj al si-
-
-gnorina Maddalena, ĵurante, ke li revenos kiel eble plej
+ke lia patro Sir William forlasis ĉi tiun mondon. Sir Oliver do adiaŭis kun peza koro kaj abundaj larmoj al signorina Maddalena, ĵurante, ke li revenos kiel eble plej
 
 baldaŭ, kaj ekvojaĝis kun sia servisto en la direkto al
 
@@ -6609,9 +6317,7 @@ kanajlo el la Montekoj, kiu hakvundis grafon Parison?
 
 Onidire pro Julieta. Jes, tiel. Julieta estis edziniĝonta al
 
-grafo Pariso — bona edziĝ-ŝanco, *signore*, tiu Pariso estis ege riĉa kaj bona juna sinjoro — sed Romeo ekobsti-
-
-nis, ke Julietan ricevos li — Tia stulteco, sinjoro,” murmuris Padre. ”Kvazaŭ la riĉaj Kapuletoj povus doni fili-
+grafo Pariso — bona edziĝ-ŝanco, *signore*, tiu Pariso estis ege riĉa kaj bona juna sinjoro — sed Romeo ekobstinis, ke Julietan ricevos li — Tia stulteco, sinjoro,” murmuris Padre. ”Kvazaŭ la riĉaj Kapuletoj povus doni fili-
 
 non al iu el la bankrotintaj Montekoj. Kaj plie la Montekoj estis partianoj de Mantovo, dume Kapuletoj estis
 
@@ -6629,9 +6335,7 @@ la gepatroj volis devigi ŝin edziniĝi al grafo Pariso —”
 
 ”Ili sciis ja kial,” konsentis la maljuna paroęstro. ”Romeo estis *ribaldo * kaj estis partiano de Mantovo.”
 
-”Sed antaŭ la edziniĝo al Pariso pastro Lorenzo havigis al ŝi pulvoron, por ke ŝi falu en ŝajnan morton,” kon-
-
-tinuis Sir Oliver.
+”Sed antaŭ la edziniĝo al Pariso pastro Lorenzo havigis al ŝi pulvoron, por ke ŝi falu en ŝajnan morton,” kontinuis Sir Oliver.
 
 ”Tio estas mensogo,” diris impete Padre Ippolito.
 
@@ -6653,9 +6357,7 @@ dishakis lian ŝultron. Hometo, mortigi iun per glavo ne
 
 ĉiam sukcesas. Nur provu tion, juna sinjoro!”
 
-” *Scusi*,” oponis Sir Oliver, ”mi vidis tion tuj ĉe la premiero sur scenejo. Grafo Pariso estis en duelo vere tra-
-
-pikita kaj mortis surloke. Romeo opiniante, ke Julia estas vere morta, venenis sin en ŝia kripto. Tiel estis, Pa-
+” *Scusi*,” oponis Sir Oliver, ”mi vidis tion tuj ĉe la premiero sur scenejo. Grafo Pariso estis en duelo vere trapikita kaj mortis surloke. Romeo opiniante, ke Julia estas vere morta, venenis sin en ŝia kripto. Tiel estis, Pa-
 
 dre.”
 
@@ -6686,13 +6388,9 @@ jarojn. — Mi scias tion de tiu Lorenzo, juna sinjoro;
 
 memkomprene, mi estis tiam tia *ragazzo*,” montris la
 
-bona pastro proksimume unu ulnon super la tero. ”Julietan oni poste forveturigis al ŝia onklino en Besenza-
+bona pastro proksimume unu ulnon super la tero. ”Julietan oni poste forveturigis al ŝia onklino en Besenzana, por ke ŝi resaniĝu. Tien alveturis al ŝi grafo Pariso, la
 
-na, por ke ŝi resaniĝu. Tien alveturis al ŝi grafo Pariso, la
-
-manon li havis ankoraŭ en bandaĝo kaj vi scias, kiel estas en tia kazo: rezultis el tio kolosa amo. Post tri mona-
-
-toj ili geedziĝis. *Ecco, signore*, tia estas la vivo. Mi mem partoprenis la edziĝfeston kiel akolito en blanka surpli-seto.”
+manon li havis ankoraŭ en bandaĝo kaj vi scias, kiel estas en tia kazo: rezultis el tio kolosa amo. Post tri monatoj ili geedziĝis. *Ecco, signore*, tia estas la vivo. Mi mem partoprenis la edziĝfeston kiel akolito en blanka surpli-seto.”
 
 Sir Oliver sidis iel konsternite. ”Ne koleru, patro,” li
 
@@ -6829,9 +6527,7 @@ vivteni, tiu mortaĉu. Tiu mortaĉu,” ripetis sinjoro Hynek
 
 energie. ”En la nuna tempo, sinjoro bopatro, necesas
 
-fera mano. Nur neniujn almozojn kaj subtenojn. Sibaritigi ilin, tio mankus! Venos ankoraŭ pli malbonaj tem-
-
-poj. Prefere kutimigi la nenihavulojn je iom da mizero.
+fera mano. Nur neniujn almozojn kaj subtenojn. Sibaritigi ilin, tio mankus! Venos ankoraŭ pli malbonaj tempoj. Prefere kutimigi la nenihavulojn je iom da mizero.
 
 Ili manĝaĉu kruston kaj simile. Mi donus al ili nenion,
 
@@ -6862,13 +6558,9 @@ Sinjoro Hynek ekridaĉis. ”Kial ne estu! Devas esti: ĉu
 
 ni havas la pacon por nenio? Ej, sinjoro, kiam estas paco,
 
-memkomprene, io estas preparata. Mi petas vin,” li diris malestime, ”ja tion scias ankaŭ tiu — kiel nur oni no-
+memkomprene, io estas preparata. Mi petas vin,” li diris malestime, ”ja tion scias ankaŭ tiu — kiel nur oni nomas lin? ha, la princo de la paco. La princo de la paco,”
 
-mas lin? ha, la princo de la paco. La princo de la paco,”
-
-kraĉŝprucis sinjoro Ráb. ”Memkomprene, sinjoro, li timas pri sia trono. Oni eĉ ne vidus lin, se li ne estus si-
-
-danta sur trono, kun tri kusenoj sub la postaĵo.”
+kraĉŝprucis sinjoro Ráb. ”Memkomprene, sinjoro, li timas pri sia trono. Oni eĉ ne vidus lin, se li ne estus sidanta sur trono, kun tri kusenoj sub la postaĵo.”
 
 ”ĉu li, Podêbrad?” demandis sinjoro Janek necerte.
 
@@ -6925,9 +6617,7 @@ ni kalikanoj sangis, he! Por ke li vendu nin al Romo sub
 
 papan pantoflon?”
 
-Kaj kial vi tiel incitiĝas, miris la maljuna sinjoro, distre palpebrante. Kie vi, homo, sangis? Via mortinta pa-
-
-tro venis ĉi tien nur kun Zikmundo. — Vere, poste li edziĝis en Prago. Li subskribadis sin Joa˛im Hanes Raab.
+Kaj kial vi tiel incitiĝas, miris la maljuna sinjoro, distre palpebrante. Kie vi, homo, sangis? Via mortinta patro venis ĉi tien nur kun Zikmundo. — Vere, poste li edziĝis en Prago. Li subskribadis sin Joa˛im Hanes Raab.
 
 
 Li estis bona homo, hometo, mi lnis; tute prudenta Germano.
@@ -6969,29 +6659,21 @@ Sinjoro Hynek Ráb konfidence klinis sin trans la tablon. ”Mi havus, sinjoro, 
 
 Alianciĝi kun la Turko kaj Tataro. Tio estus politiko, ĉu?
 
-Al la Tataro lasi Pollandon kaj Germanion, ili tie ĉion ekstermu kaj forbruligu. Des pli bone por ni, ĉu vi kom-
-
-prenas? Kaj al la Turko lasi Hungarion, Aŭstrion kaj la
+Al la Tataro lasi Pollandon kaj Germanion, ili tie ĉion ekstermu kaj forbruligu. Des pli bone por ni, ĉu vi komprenas? Kaj al la Turko lasi Hungarion, Aŭstrion kaj la
 
 papon.”
 
 ”Oni diras,” murmuris la maljuna sinjoro, ”ke la Turko estas kruelulo.”
 
-”uste tial,” diris sinjoro Hynek aprobe. ”Tiu ilin, sinjoro, misfartigus! Nur neniujn ceremoniojn aŭ tiajn kris-
-
-tanajn sentojn! Simple, problemo de potenco. Kaj nia
+”uste tial,” diris sinjoro Hynek aprobe. ”Tiu ilin, sinjoro, misfartigus! Nur neniujn ceremoniojn aŭ tiajn kristanajn sentojn! Simple, problemo de potenco. Kaj nia
 
 nacio, sinjoro — Mi diras, por la nacio neniu ofero estas
 
 sufiĉe granda; sed devas ĝin porti la aliaj, ĉu vi komprenas? Neniun indulgu, kiel diradis nia Òiòka. Kontraŭ ĉiuj
 
-kaj simile. Nur se estus pli da veraj kaj efektivaj nacianoj! Nur denove eksvingi per tiu nia malnova ĉeą bat-
+kaj simile. Nur se estus pli da veraj kaj efektivaj nacianoj! Nur denove eksvingi per tiu nia malnova ĉeą batarmilo —”
 
-armilo —”
-
-Sinjoro Janek Chval el Jankov kapjesis. Mi devas zorgi pri provizoj, li opiniis. Kiu scias, kio okazos. La malju-
-
-na sinjoro Raab estis saĝa homo, kvankam ĝiskerna Germano. Tirolano. Eble sinjoro Hynek havas iom da pru-
+Sinjoro Janek Chval el Jankov kapjesis. Mi devas zorgi pri provizoj, li opiniis. Kiu scias, kio okazos. La maljuna sinjoro Raab estis saĝa homo, kvankam ĝiskerna Germano. Tirolano. Eble sinjoro Hynek havas iom da pru-
 
 dento post li, ekpensis la maljuna sinjoro, kaj en Prago
 
@@ -7019,9 +6701,7 @@ Mlle Claire (de *Comédie Franĉaise*) eĉ ne pepetis; ŝi
 
 sciis, ke la imperiestro de tempo al tempo tiel enpensiĝas kaj ne ŝatas esti ĝenata. Cetere, inter ni, pri kio
 
-paroli kun li? Kion vi volas, tamen nur li estas imperiestro; oni ne sentas sin ĉi tie hejmece, ĉu ne vere? (Mal-
-
-graŭ ĉio li estas nur fremdulo, meditas Mlle Claire, *pas*
+paroli kun li? Kion vi volas, tamen nur li estas imperiestro; oni ne sentas sin ĉi tie hejmece, ĉu ne vere? (Malgraŭ ĉio li estas nur fremdulo, meditas Mlle Claire, *pas*
 
 *très Parisien*.) Sed tie ĉe la kameno li tamen havas sufiĉe belan vizaĝon. (Se li ne estus nur tiel korpulenta.) ( *Là, là, *
 
@@ -7123,10 +6803,7 @@ Antaŭ tri jaroj mi igis lin pafmortigi.”
 
 La imperiestro kapskuis. ”ĉu vi opinias? Tiam, kiel
 
-*Capitano*, mi sentis mian propran povon multe pli forte. Regi, *Madame*, ne estas kiel ordoni. Ordoni sen em-
-
-
-barasoj kaj konsideroj — ne zorgi pri eblaj sekvoj — *Ma-*
+*Capitano*, mi sentis mian propran povon multe pli forte. Regi, *Madame*, ne estas kiel ordoni. Ordoni sen embarasoj kaj konsideroj — ne zorgi pri eblaj sekvoj — *Ma-*
 
 *dame*, tio estis la suverena en la afero, ke ĝi estis nur
 
@@ -7142,9 +6819,7 @@ pli malpli por si mem. ”Ofte mi ekpensas ial: Polio, ja ĝi
 
 estas nur ludo! Oni nomas vin Siro, oni nomas vin Via
 
-Majesto, ĉar ni tion ludas, ni ĉiuj. La soldatoj rigide starantaj — la ministroj kaj ambasadoroj riverencantaj ĝis-
-
-tere — nura ludo. Kaj neniu dume puŝetas alian kubute,
+Majesto, ĉar ni tion ludas, ni ĉiuj. La soldatoj rigide starantaj — la ministroj kaj ambasadoroj riverencantaj ĝistere — nura ludo. Kaj neniu dume puŝetas alian kubute,
 
 neniu eksplodas ride. — Kiel infanoj ni ankaŭ tiel serioze ludis. Tio jam apartenas al la ludo, Madame: mieni
 
@@ -7199,9 +6874,7 @@ Estis silente. ”Ne, ne, ne,” murmuris la imperiestro.
 
 subite ektimas — mi estas ja eta Polio kaj ĉio ĉi estas
 
-n u r t i e l , ĉu? Mon Dieu, sed kiam ĝi krakos! J e n , ĝuste tio, ke oni ne povas esti certa —” La imperiestro le-
-
-vis la okulojn kaj fikse ekrigardis al Mlle Claire. ”Nur
+n u r t i e l , ĉu? Mon Dieu, sed kiam ĝi krakos! J e n , ĝuste tio, ke oni ne povas esti certa —” La imperiestro levis la okulojn kaj fikse ekrigardis al Mlle Claire. ”Nur
 
 rilate virinojn, Madame, nur en la amo oni estas certa,
 
@@ -7233,9 +6906,7 @@ disertacio pri pragmatismo. Redaktoro kaj dramaturgo.
 
 Nesuperebla rakontisto atinganta sian supron en felietonoj kaj vojaĝpriskriboj. Jen ili: *Italaj Folioj*, *Anglaj Folioj*, *Ekskurso en Hispanion*, *Skizoj el Nederlando* (esperantigita) kaj *Vojaĝo Norden*. En *R.U.R., Rossumaj Uni-*
 
-*versal-Robotoj* (esperantigita) li kritikas la maŝinan civilizon kaj emfazas la neceson de humanismo kaj amo, garantianta eternecon de la vivo. El *Vivo de Insektoj*, ko-
-
-media dramo, verko, kie li verdiktas super homa avidado, pri trompaj seksĝuoj kaj militista braveco. *Blanka*
+*versal-Robotoj* (esperantigita) li kritikas la maŝinan civilizon kaj emfazas la neceson de humanismo kaj amo, garantianta eternecon de la vivo. El *Vivo de Insektoj*, komedia dramo, verko, kie li verdiktas super homa avidado, pri trompaj seksĝuoj kaj militista braveco. *Blanka*
 
 *Malsano*, decidege kontraŭdiktatora kaj porpaca, en *Mi-*
 
@@ -7266,13 +6937,9 @@ tra la mondo kaj rigardis ĝin per okuloj de impresiĝema
 
 infano, miris pri ĝi, kaj skribis ĉion, kio tuŝis lian koron.
 
-Kaj estis nenio, kio ne impresus lin. ĉapek estas utopiema, sed restas sur bazo de humila humanismo. Etan ser-
+Kaj estis nenio, kio ne impresus lin. ĉapek estas utopiema, sed restas sur bazo de humila humanismo. Etan servon al la vivo kaj homo li metas super utopiojn, simplan
 
-von al la vivo kaj homo li metas super utopiojn, simplan
-
-amon kaj ordinaran heroecon super kapturnajn konceptojn de frida racio. La stila majstreco de Âapek proksimi-
-
-ĝas pli kaj pli al la rakonta leĝereco kaj kerna simpleco.
+amon kaj ordinaran heroecon super kapturnajn konceptojn de frida racio. La stila majstreco de Âapek proksimiĝas pli kaj pli al la rakonta leĝereco kaj kerna simpleco.
 
 Ankaŭ ĵurnalismon li metis en la servojn de romano kaj
 
@@ -7319,9 +6986,7 @@ el Podêbrady [1420-1471], eminenta diplomato, saĝa politikisto kaj ŝtatulo, l
 
 bona ĉeą reĝo. Lia regado apartenas al la
 
-plej feliĉa tempo en la ĉeą historio. Li ekhavis la ideon krei union de kristanaj re-
-
-gantoj por sekurigi la pacon kaj fronti la
+plej feliĉa tempo en la ĉeą historio. Li ekhavis la ideon krei union de kristanaj regantoj por sekurigi la pacon kaj fronti la
 
 turkan danĝeron. Per tio li fariĝis pioniro
 

@@ -4278,10 +4278,7 @@ Jen estas la signo, kiun mi tuŝas en Via ĉeesto… Jen estas mi —
 
 mi apogita sur la Dia potenco, mi antaŭvidanta kaj sentima… Jen mi potenca alvokas Vin… Venu ĉi tien, obeemaj, en la nomo de Aye, Saraye, Aye, Saraye….
 
-En la sama momento de diversaj flankoj eksonis kvazaŭ malproksimaj trumpetoj. Apud la lampo preterflugis birdo, poste flav-194
-
-
-ruĝa vesto, fine kronita koko, kiu haltis sur la tablo antaŭ la kurteno.
+En la sama momento de diversaj flankoj eksonis kvazaŭ malproksimaj trumpetoj. Apud la lampo preterflugis birdo, poste flavruĝa vesto, fine kronita koko, kiu haltis sur la tablo antaŭ la kurteno.
 
 La ˘aldeano daŭrigis:
 
@@ -4492,9 +4489,7 @@ nokton en la drinkejo ”Sub Verda Stelo” kaj vi vidis lin?…
 
 —Ne sole mi, sed ankaŭ la policisto… Asarhadon venigis la unu-an serviston kaj al ĉiu ordonis ripeti lian rakonton. Ili ripetis fidele ĉiu la sian. Do Phut la tutan nokton amuziĝis en la drinkejo ”Sub Verda Stelo”, ne forlasante ĝin eĉ por unu minuto, kaj samtempe malfrue vespere iris al la templo de Set, de kiu li ne revenis!
 
-—Oh!… — murmuris la Feniciano — en ĉio ĉi sin kaŝas ia granda friponaĵo… Mi devas plej baldaŭ konigi al la estroj de la fenicia komunumo, ke ĉi tiu ˘eto scias esti samtempe en du lokoj. Mi petos lin iri for el mia gastejo… Mi ne amas tiujn, kiuj havas du viza-
-
-ĝojn: unu propran, kaj alian provizan. ĉar tia homo estas aŭ ŝtelisto, aŭ sorĉisto, aŭ konspiranto.
+—Oh!… — murmuris la Feniciano — en ĉio ĉi sin kaŝas ia granda friponaĵo… Mi devas plej baldaŭ konigi al la estroj de la fenicia komunumo, ke ĉi tiu ˘eto scias esti samtempe en du lokoj. Mi petos lin iri for el mia gastejo… Mi ne amas tiujn, kiuj havas du vizaĝojn: unu propran, kaj alian provizan. ĉar tia homo estas aŭ ŝtelisto, aŭ sorĉisto, aŭ konspiranto.
 
 
 ĉar Asarhadon timis tiajn aferojn, li forpelis la sorĉojn per preĝoj al ĉiuj dioj, kiuj ornamis lian drinkejon. Poste li kuris en la urbon, kie li konigis la fakton al la estro de la fenicia komunumo kaj al la estro de la ŝtelistoj. Reveninte hejmen li alvokis la polican dekest-ron kaj diris al li, ke Phut povas esti danĝera homo. Fine li postulis de la Harranano, ke li forlasu la gastejon, ĉar lia ĉeesto alportas neniun profiton, sed nur suspektojn kaj perdojn.

@@ -362,9 +362,7 @@ Tie staris la altaro. Sur tablo kuŝis la kajeroj kun vortaro, gramatiko, versa�
 
 STUDENTAJ JAROJ
 
-Post longa kiso de la patrino la studento forveturis Moskvon. Urbego vasta. Universitato plenega. Brilas la Krem-
-
-laj turoj. Sur stratoj neĝo blanka. Kuras glitveturiloj, tintadas sonoriletoj. Rapidas ĉevaloj longharaj. ĉie vivo gaja, vigla.
+Post longa kiso de la patrino la studento forveturis Moskvon. Urbego vasta. Universitato plenega. Brilas la Kremlaj turoj. Sur stratoj neĝo blanka. Kuras glitveturiloj, tintadas sonoriletoj. Rapidas ĉevaloj longharaj. ĉie vivo gaja, vigla.
 
 Malriĉe loĝis la junulo. Per lecionoj li gajnetis iom. Sed malfacile juna hebreo trovas eĉ okazojn por instrui. Li ankaŭ verketis iom por gazeto, Moskovskie Viedomoŝti. Hejme la gepatroj time zorgis. ”Nur dek naŭ rublojn mi elspezas en monato”, li skribis por ilin trankviligi. Sed kiel li sin nutris!
 
@@ -372,10 +370,7 @@ Konscience li studadis medicinon. Ankaŭ li kliniĝis siavi-ce super korpoj de m
 
 Eĉ tie lin sekvis lia revo. ĉu ne similaj estas ĉiuj homoj, kun samaj organoj, samaj bezonoj, samaj timoj kaj deziroj dum la vivo? ĉu lingvaj aŭ koloraj diferencoj ŝanĝas tion? Malkono inter gentoj devus ĉesi.
 
-Li plenumis tamen la promeson. ”Por pensadi pri la homaro, atendu kelkajn jarojn!” sonis la admono patra. Sed granda malpleno doloris en la koro. Kiel vivi sen celo ideala? Lia penso kompatema serĉis materialon. i sin turnis tiam al la suferoj de la Hebreoj. Legaĵo en ĵurnalo atentigis lin. La cionista revekiĝo lin allogis. Ankaŭ lia gento, kiel ĉiuj, rajtas esti rekonata kaj ŝatata. Kial nur Hebreoj devus kaŝi aŭ prihonti sian naciecon? Ankaŭ ili rajtas havi propran centron de kul-29
-
-
-turo. Nepoj de Moseo staras ĉie dissemitaj. Malfeliĉo premas multajn. Trans la maro blua de la Helenoj kuŝas la antikva Palestino. Laborado, kolektado, volo pacienca kondukos al miraklo. Iam eble staros tie sur la tero de la profetoj nova hejmo de la Hebreoj. Instruejo, kongresejo malfermos siajn por-dojn. Kolonianoj ekloĝos en la ĉirkaŭo. Nur justa povis esti tia plano. La disa popolo regajnu la esperon. Eĉ pli juna, Zamenhof jam verkis versojn en la rusa lingvo. Poemon al Hebreoj li presigis nun en Ruski Jevrej:
+Li plenumis tamen la promeson. ”Por pensadi pri la homaro, atendu kelkajn jarojn!” sonis la admono patra. Sed granda malpleno doloris en la koro. Kiel vivi sen celo ideala? Lia penso kompatema serĉis materialon. i sin turnis tiam al la suferoj de la Hebreoj. Legaĵo en ĵurnalo atentigis lin. La cionista revekiĝo lin allogis. Ankaŭ lia gento, kiel ĉiuj, rajtas esti rekonata kaj ŝatata. Kial nur Hebreoj devus kaŝi aŭ prihonti sian naciecon? Ankaŭ ili rajtas havi propran centron de kulturo. Nepoj de Moseo staras ĉie dissemitaj. Malfeliĉo premas multajn. Trans la maro blua de la Helenoj kuŝas la antikva Palestino. Laborado, kolektado, volo pacienca kondukos al miraklo. Iam eble staros tie sur la tero de la profetoj nova hejmo de la Hebreoj. Instruejo, kongresejo malfermos siajn por-dojn. Kolonianoj ekloĝos en la ĉirkaŭo. Nur justa povis esti tia plano. La disa popolo regajnu la esperon. Eĉ pli juna, Zamenhof jam verkis versojn en la rusa lingvo. Poemon al Hebreoj li presigis nun en Ruski Jevrej:
 
 Al altar’ de libereco, fratoj nun rapidu!
 
@@ -821,9 +816,7 @@ malfortaj, privilegiitaj kaj senprivilegiitaj, neniu humiliĝas, neniu sin ĝena
 
 Rusoj kun Poloj, sed homoj kun homoj …
 
-”Post multaj miljaroj da reciproka surda muteco kaj batalado, nun en Bulonjo fakte komenciĝas en pli granda mezu-
-
-ro la reciproka kompreniĝado kaj fratiĝado de la diverspopolaj membroj de la homaro; kaj unu fojon komenciĝinte, ĝi
+”Post multaj miljaroj da reciproka surda muteco kaj batalado, nun en Bulonjo fakte komenciĝas en pli granda mezuro la reciproka kompreniĝado kaj fratiĝado de la diverspopolaj membroj de la homaro; kaj unu fojon komenciĝinte, ĝi
 
 jam ne haltos, sed irados antaŭen ĉiam pli kaj pli potence, ĝis la lastaj ombroj de la eterna mallumo malaperos por ĉiam.
 
@@ -914,9 +907,7 @@ Ho, semo de Bulonjo, kresku super tomboj!
 
 HOMARANO
 
-Ekstere la Bulonja Kongreso estis antaŭ ĉio festo propaganda. Tamen pri vastiĝo de la lingvo, la kunsidoj ofici-
-
-alaj okazigis interesan diskutadon. Flue kaj facile sonis argumentoj kaj respondoj de la parolantoj. Sur neŭtrala fundamento ĉiu sentis sin egala kaj libera. Kiel ĉiujn kongresanojn tio tre impresis Zamenhofon. Reveninte Varsovion, li kunportis feliĉegan sperton, ne nur lingvan, sed moralan:
+Ekstere la Bulonja Kongreso estis antaŭ ĉio festo propaganda. Tamen pri vastiĝo de la lingvo, la kunsidoj oficialaj okazigis interesan diskutadon. Flue kaj facile sonis argumentoj kaj respondoj de la parolantoj. Sur neŭtrala fundamento ĉiu sentis sin egala kaj libera. Kiel ĉiujn kongresanojn tio tre impresis Zamenhofon. Reveninte Varsovion, li kunportis feliĉegan sperton, ne nur lingvan, sed moralan:
 
 ”Kiu aŭdis la multnombrajn parolojn kaj diskutojn, kiu
 
@@ -1004,9 +995,7 @@ En la unua broŝuro Zamenhof proponis, ke la homaranoj
 
 nomu ĉiujn landojn per neŭtralaj negentaj vortoj, kiel Kana-do, Svisujo, Peruo, Belgujo, aŭ per aldono de sufikso -io al ĉefurbo, kiel Berlinio, Peterburgio, Konstantinoplio. Poste li forigis tiun paragrafon kiel nepraktikan. Ankaŭ li fortranĉis multon el la lasta punkto. En la komenco li proponis eĉ sta-rigon de templo homarana en ĉiu urbo. Aliĝintoj devus:
 
-”… frate kunvenadi tie kun homaranoj de aliaj religioj, ellabori kune kun ili morojn kaj festojn neŭtrale-homajn, kaj ti-amaniere kunhelpi al la iom-post-ioma ellaboriĝo de filozofie pura, sed samtempe bela, poezia, kaj varma, vivo-reguliga religio komunehoma … En la templo homarana oni aŭs-
-
-kultados la verkojn de la grandaj instruintoj de la homaro pri la vivo kaj morto kaj pri la rilato de nia ’mi’ al la universo kaj al la eterneco, filozofie-etikajn interparoladojn, altigajn kaj nobligajn himnojn, k.t.p. ĉi tiu templo devas edukadi la junu-laron kiel batalantojn por la vero, bono, justeco kaj ĉiuhoma frateco, kaj ellaboradi en ili amon al honesta laboro kaj abo-menon por frazisteco kaj por ĉiuj malnoblaj malvirtoj: tiu ĉi templo devus donadi spiritan ripozon al la maljunuloj, kon-solon al la suferantoj, doni la eblon sensarĝigi sian konsci-encon, k.t.p.”
+”… frate kunvenadi tie kun homaranoj de aliaj religioj, ellabori kune kun ili morojn kaj festojn neŭtrale-homajn, kaj ti-amaniere kunhelpi al la iom-post-ioma ellaboriĝo de filozofie pura, sed samtempe bela, poezia, kaj varma, vivo-reguliga religio komunehoma … En la templo homarana oni aŭskultados la verkojn de la grandaj instruintoj de la homaro pri la vivo kaj morto kaj pri la rilato de nia ’mi’ al la universo kaj al la eterneco, filozofie-etikajn interparoladojn, altigajn kaj nobligajn himnojn, k.t.p. ĉi tiu templo devas edukadi la junu-laron kiel batalantojn por la vero, bono, justeco kaj ĉiuhoma frateco, kaj ellaboradi en ili amon al honesta laboro kaj abo-menon por frazisteco kaj por ĉiuj malnoblaj malvirtoj: tiu ĉi templo devus donadi spiritan ripozon al la maljunuloj, kon-solon al la suferantoj, doni la eblon sensarĝigi sian konsci-encon, k.t.p.”
 
 Pli poste Zamenhof nur lasis la proponon pri fondiĝo de
 
@@ -1338,9 +1327,7 @@ nenio estas pli facila, ol ludi fortepianon — oni ja bezonas nur ekfrapi unu k
 
 — ŝajnas, ke nenio estas pli facila. Sed kiam li komencas ludi sian improvizitan kompozicion, ĉiuj kun ridego diskuras, kaj eĉ li mem, aŭdante la ricevatajn de li sovaĝajn sonojn, baldaŭ komencos komprenetadi, ke la afero iel estas ne glata, ke muziko ne konsistas en sola frapado de klavoj. Tiu heroo, kiu kun tia memfida mieno sidiĝis antaŭ la fortepiano, fanfaro-nante ke li ludos pli bone ol ĉiuj, kun honto forkuras kaj jam plu ne montras sin antaŭ la publiko.”1
 
-La frazoj Zamenhofaj estas ofte longaj. Verkistoj pli modernaj havas malan guston. Sed la rakonto fluas vive kaj rapide. Forto sentiĝas. ĉe li, la ripetoj ŝajnas ne sistemaj. Ili pezas, kiel fruktoj de la fervoro. Gente kutima je batoj kaj atakoj, li ŝirmis sin per argumentoj, kaj rebatis kontraŭdirojn jam antaŭe. Sed ĉiam ideo kontraŭ ideo, klarigo kontraŭ an-taŭjuĝo, neniam homo kontraŭ homo. Tamen, eĉ tia neper-
-
-sona batalemo en skribado lin timigis. i ofendis lian noblan 1 Esenco kaj estonteco, 1899 (Fundamenta Krestomatio ).
+La frazoj Zamenhofaj estas ofte longaj. Verkistoj pli modernaj havas malan guston. Sed la rakonto fluas vive kaj rapide. Forto sentiĝas. ĉe li, la ripetoj ŝajnas ne sistemaj. Ili pezas, kiel fruktoj de la fervoro. Gente kutima je batoj kaj atakoj, li ŝirmis sin per argumentoj, kaj rebatis kontraŭdirojn jam antaŭe. Sed ĉiam ideo kontraŭ ideo, klarigo kontraŭ an-taŭjuĝo, neniam homo kontraŭ homo. Tamen, eĉ tia nepersona batalemo en skribado lin timigis. i ofendis lian noblan 1 Esenco kaj estonteco, 1899 (Fundamenta Krestomatio ).
 
 
 amemon kaj ŝajnis al li malhumila. Sur korektita manuskripto de Homaranismo, postmorte trovita, mi rimarkis krajone skri-bitan de lia mano tiun ĉi noton memorigan al si mem: ”Eviti ĉion agresivan!”
@@ -1522,10 +1509,7 @@ Tiam ili devus elekti inter ambaŭ. La dua teksto do forigis tion, kaj nur lasis
 
 Tie kuŝis la plej forta zorgo de Zamenhof: ke homoj ne res-tu en gentaj eklezioj nur pro eksteraj cirkonstancoj. Organizo monda devus esti tia, ke neniu bezonu, malgraŭ sia kredo, algluiĝi al tiu aŭ alia religio, nur ekzemple pro patriotismo, aŭ por ne perfidi siajn samgentanojn.
 
-Homaranismo helpos forigi tiun ĉi devigon al malsincereco. Sed tial ankaŭ la vorto ”liberkreda” ne devas signifi spe-95
-
-
-ciale ateista. ”Liberpensuloj” ofte fariĝis fanatikaj materialis-taj sektuloj. Liberkredano estu ĉiu homo, kiu kredas je neniu el la ekzistantaj religioj. Tia komunumo devus aranĝi neŭtra-lehomajn festojn, morojn, kalendaron, k.t.p., kiuj povus utili pli malfrue por la tuta homaro. Pro la cirkonstancoj en Oriento, tre urĝa estis tiu flanko praktika.1
+Homaranismo helpos forigi tiun ĉi devigon al malsincereco. Sed tial ankaŭ la vorto ”liberkreda” ne devas signifi speciale ateista. ”Liberpensuloj” ofte fariĝis fanatikaj materialis-taj sektuloj. Liberkredano estu ĉiu homo, kiu kredas je neniu el la ekzistantaj religioj. Tia komunumo devus aranĝi neŭtra-lehomajn festojn, morojn, kalendaron, k.t.p., kiuj povus utili pli malfrue por la tuta homaro. Pro la cirkonstancoj en Oriento, tre urĝa estis tiu flanko praktika.1
 
 Oni devas ja memori, ke ĝis la rusa Revolucio 1917, granda parto de Eŭropo havis grekan kalendaron kun diferenco
 
@@ -1791,10 +1775,7 @@ samtempe en la mondo de kredantoj trovos nenian kompensan simpation, verŝajne n
 
 La kvara paĝo nur estis komencita. La skribo estas preskaŭ nelegebla:
 
-”Mia patrino estis religia kredantino, mia patro ateisto. En mia infaneco mi kredis je Dio, kaj je senmorteco de la animo, en tiu formo, en kiu instruas mia denaskiĝa religio. Mi ne memoras tute precize, en kiu jaro de mia vivo mi perdis la religian kredon; sed mi memoras, ke la plej altan gradon de mia nekredado mi atingis ĉirkaŭ la aĝo de 15-16 jaroj. Tio estis ankaŭ la plej turmenta tempo de mia vivo. La tuta vivo perdis en miaj okuloj ĉian sencon kaj valoron. Kun malesti-mo mi rigardis min mem kaj la aliajn homojn, vidante en mi kaj en ili nur sensencan pecon da viando, kiu kreiĝis, oni ne scias pro kio kaj oni ne scias por kio, kiu travivas en la eterneco malpli ol plej malgrandan sekundeton, baldaŭ forputros por ĉiam, kaj dum ĉiuj venontaj senfinaj milionoj kaj mili-110
-
-
-ardoj da jaroj ĝi jam neniam plu reaperos. Por kio mi vivas, por kio mi lernas, por kio mi laboras, por kio mi amas? ĉar estas ja tiel sensenca, senvalora, tiel ridinda …”
+”Mia patrino estis religia kredantino, mia patro ateisto. En mia infaneco mi kredis je Dio, kaj je senmorteco de la animo, en tiu formo, en kiu instruas mia denaskiĝa religio. Mi ne memoras tute precize, en kiu jaro de mia vivo mi perdis la religian kredon; sed mi memoras, ke la plej altan gradon de mia nekredado mi atingis ĉirkaŭ la aĝo de 15-16 jaroj. Tio estis ankaŭ la plej turmenta tempo de mia vivo. La tuta vivo perdis en miaj okuloj ĉian sencon kaj valoron. Kun malesti-mo mi rigardis min mem kaj la aliajn homojn, vidante en mi kaj en ili nur sensencan pecon da viando, kiu kreiĝis, oni ne scias pro kio kaj oni ne scias por kio, kiu travivas en la eterneco malpli ol plej malgrandan sekundeton, baldaŭ forputros por ĉiam, kaj dum ĉiuj venontaj senfinaj milionoj kaj miliardoj da jaroj ĝi jam neniam plu reaperos. Por kio mi vivas, por kio mi lernas, por kio mi laboras, por kio mi amas? ĉar estas ja tiel sensenca, senvalora, tiel ridinda …”
 
 Tie haltas la konfeso. Sur blanka fino de la paĝo nur kuŝis noto pri la sekvo projektita. Post la naŭzo pri vivo kaj pri morto, deksepjare li eksentis ion novan:
 

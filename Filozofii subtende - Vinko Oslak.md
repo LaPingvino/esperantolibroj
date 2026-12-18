@@ -875,15 +875,11 @@ La profesoro ridetis.
 
 ”Se mi diris, ke ni ne transportos librojn, mi pensis pri du aferoj: unue, ke ni ne kunprenos tutan monaęjan bibliotekon; kaj due, ke ni lernos filozofion antaŭ ĉio el la vivo mem, ja ĝuste tiel devis procedi ankaŭ la unuaj grekaj filozofoj, kiuj ne povis akiri librojn. Tamen ne estus saĝe tute eviti librojn.
 
-Ili estas konservitaj interparoloj kun homoj, kiuj multon spertis kaj pripensis. Tial mi tenas en mia vojaĝpakaĵo apud aŭ-
-
-tomapo kaj manlibro por la nepra helpo kvin, ses aliajn librojn, sen kiuj la homaro estus sovaĝa roto.”
+Ili estas konservitaj interparoloj kun homoj, kiuj multon spertis kaj pripensis. Tial mi tenas en mia vojaĝpakaĵo apud aŭtomapo kaj manlibro por la nepra helpo kvin, ses aliajn librojn, sen kiuj la homaro estus sovaĝa roto.”
 
 ”Bonvolu do diri, kiuj estas tiuj kvin, ses libroj, se mi rajtas scivoli,” diris Tanja.
 
-”Oni povus ŝanĝi unu aŭ du titolojn, sed ĉefe mi kunprenas apud la Biblio ankaŭ la penskolekton de Antaŭsokratu-
-
-loj — kaj tiun ĉi libron mi ĵus tenas en miaj manoj — la kolekton de pensoj de la imperiestro Marko Aŭrelio, sentencojn de Konfucio, Bagavadgitaon el hinduisma tradicio, Daode
+”Oni povus ŝanĝi unu aŭ du titolojn, sed ĉefe mi kunprenas apud la Biblio ankaŭ la penskolekton de Antaŭsokratuloj — kaj tiun ĉi libron mi ĵus tenas en miaj manoj — la kolekton de pensoj de la imperiestro Marko Aŭrelio, sentencojn de Konfucio, Bagavadgitaon el hinduisma tradicio, Daode
 
 Jing de Laozi; sentencojn de Budhao — Dammapadao kaj,
 
@@ -1570,17 +1566,13 @@ La sinjorino jam delonge sciis, ke ŝi ne havas ŝancon pra-vi kun la profesoro.
 
 Efektive ne venis tiomaj homoj, ke regus denseco. ĉi tie
 
-kelkiu elementlernejano, tie pensiulo, poŝtisto — kaj nia de-legacio. Ja ne okazis io spektinda: knabo en marista ĉemizo venis el vestiblo de sia loĝbloko, rigardis iomete ĉirkaŭ si, paŝis al plato, plena de vertikale starigitaj domenbriketoj, aran-
-
-ĝitaj laŭ la formo de la urba silueto. De iu flanko ekfulmis fotoaparato. La knabo ekkaŭris kaj per la pinto de sia krajo-no tuŝis la unuan domenbriketon. Estis, kvazaŭ vento blovus trans la tritika kampo kaj tritikaj spikoj laŭvice kliniĝus. En kelkaj sekundoj la unusemajna zorgega laboro de la pacienca lernanto falis en etan optikan miraklon.
+kelkiu elementlernejano, tie pensiulo, poŝtisto — kaj nia de-legacio. Ja ne okazis io spektinda: knabo en marista ĉemizo venis el vestiblo de sia loĝbloko, rigardis iomete ĉirkaŭ si, paŝis al plato, plena de vertikale starigitaj domenbriketoj, aranĝitaj laŭ la formo de la urba silueto. De iu flanko ekfulmis fotoaparato. La knabo ekkaŭris kaj per la pinto de sia krajo-no tuŝis la unuan domenbriketon. Estis, kvazaŭ vento blovus trans la tritika kampo kaj tritikaj spikoj laŭvice kliniĝus. En kelkaj sekundoj la unusemajna zorgega laboro de la pacienca lernanto falis en etan optikan miraklon.
 
 ”ĉiukaze mi respektas la knabon, kiu uzis tutan semajnon
 
 por barakti kun tiuj domenbriketoj, sed tamen, mi ne komprenas, kial ni nepre devis tion vidi?” disraviĝis la sinjorino Majda.
 
-”Antaŭ sekundoj vi ĉeestis al unu el plej konvinkaj argumentoj por la ekzisto de Dio!” senĉirkaŭire proklamis An-
-
-dreo.
+”Antaŭ sekundoj vi ĉeestis al unu el plej konvinkaj argumentoj por la ekzisto de Dio!” senĉirkaŭire proklamis Andreo.
 
 
 ”Por povi tion digesti, mi devas sidiĝi!” malesperiĝis Ade-la.
@@ -1634,10 +1626,7 @@ profesoro. ”Se tiel, ni povas konkludi jene: Dum mi falas kaj vidas, ke mi ne 
 
 ”Jes, bone …” agnoskis Adela.
 
-”Nu, konkludante pri la domenkvadreto antaŭ mi, tio estas jam la dua kialo, ke la falado ne troviĝas en mi, rolanta domenkvadreton. Se vere ekzistus 15.000 da tiaj domenkva-75
-
-
-dretoj, do mi iom post iom fine kolektus 15.000 da argumentoj por la hipotezo, ke mi ne falas el la kaŭzoj en mi mem, sed pro io, kio troviĝas ekster la falanta vico. Do, se ekzistus infinito da tiaj unu post la alia falantaj domenbriketoj, mi kon-kludus, ke ekzistas infinito da argumentoj, ke la unua kaj la vera faliganto staras ekster la vico de la domenbriketoj. La infinito ne forigas kaj ne solvas la problemon, ĝi nur infini-tigas ĝin! Se la falon de unu sola domenbriketo oni malfacile povas kompreni, do la faladon de infinito da ili oni povas kompreni senfine malfacile! Sed per via demando vi pruvis ankoraŭ ion. La fina nombro de la domenbriketoj nepre supozas homojn, kiuj tiujn objektojn produktis, kaj la knabon, kiu ilin starigis kaj fine faligis — dum la senfino da domenbriketoj senpere demonstrus la ekziston de Dio.”
+”Nu, konkludante pri la domenkvadreto antaŭ mi, tio estas jam la dua kialo, ke la falado ne troviĝas en mi, rolanta domenkvadreton. Se vere ekzistus 15.000 da tiaj domenkvadretoj, do mi iom post iom fine kolektus 15.000 da argumentoj por la hipotezo, ke mi ne falas el la kaŭzoj en mi mem, sed pro io, kio troviĝas ekster la falanta vico. Do, se ekzistus infinito da tiaj unu post la alia falantaj domenbriketoj, mi kon-kludus, ke ekzistas infinito da argumentoj, ke la unua kaj la vera faliganto staras ekster la vico de la domenbriketoj. La infinito ne forigas kaj ne solvas la problemon, ĝi nur infini-tigas ĝin! Se la falon de unu sola domenbriketo oni malfacile povas kompreni, do la faladon de infinito da ili oni povas kompreni senfine malfacile! Sed per via demando vi pruvis ankoraŭ ion. La fina nombro de la domenbriketoj nepre supozas homojn, kiuj tiujn objektojn produktis, kaj la knabon, kiu ilin starigis kaj fine faligis — dum la senfino da domenbriketoj senpere demonstrus la ekziston de Dio.”
 
 ”ĉu ne iom tro haste?” pridubis Georgo.
 
@@ -1720,9 +1709,7 @@ lia edzino Majda, ”ĉu la punkto de imitado ne estas ĝuste, trafi la formojn 
 
 ŝercis Georgo.
 
-”Vi bone diris. Aviadilo, kiu provus esti kopio de birdo, estus ege mallerta aparato. La historio de la aviadila evoluo postlasis al ni kelkajn tiuspecajn kuriozaĵojn. Sed sukceson havis nur tiuj modeloj, kiuj ne provis la birdon kopii, sed laŭeble bone laŭesence imiti. Kaj tiel la aviadiloj kun la turni-
-
-ĝanta helico multe pli bone imitas la esencon de la birda flugado, ol tiuj mallertaj kriplaĵoj, kiuj trifoje saltetis duonan metron en alteco kaj poste kolapsis. Se oni bone pripensus ĉiujn grandajn teknikajn solvojn, oni vidus, ke ili ĉiuj sprite imitas la manieron, kiel la saman problemon solvis la naturo.
+”Vi bone diris. Aviadilo, kiu provus esti kopio de birdo, estus ege mallerta aparato. La historio de la aviadila evoluo postlasis al ni kelkajn tiuspecajn kuriozaĵojn. Sed sukceson havis nur tiuj modeloj, kiuj ne provis la birdon kopii, sed laŭeble bone laŭesence imiti. Kaj tiel la aviadiloj kun la turniĝanta helico multe pli bone imitas la esencon de la birda flugado, ol tiuj mallertaj kriplaĵoj, kiuj trifoje saltetis duonan metron en alteco kaj poste kolapsis. Se oni bone pripensus ĉiujn grandajn teknikajn solvojn, oni vidus, ke ili ĉiuj sprite imitas la manieron, kiel la saman problemon solvis la naturo.
 
 Kaj ĉiam, kiam iu volas la naturon senpene kaj senfantazie simple kopii, lia laboro sinkas en malgloron. Ankoraŭ unu ekzemplo. La veturilo ne havas alian taskon ol la ĉevalo, kiu
 
@@ -1815,9 +1802,7 @@ Neniu afero plu estas en ĝusta proporcio, ĉiu objekto estas necerta, same kiel
 
 ”Mi esperas, ke tio ne anoncas detruon de ĉiuj lornoj kaj teleobjektivoj, ektimis pri sia Tessar Duŝan.
 
-”Kompreneble ne. Eĉ la televidilon ni povas senzorge posedi en niaj domoj. Sed tiel, kiel ni nur esceptokaze rigardas tra la lorno, same nur esceptokaze havas sencon spekti tele-vidan programon. Ni ne permesu, ke la maŝineto nin super-
-
-sorĉu. Dum tuta tempo de nia spektado ni devas konscii, ke
+”Kompreneble ne. Eĉ la televidilon ni povas senzorge posedi en niaj domoj. Sed tiel, kiel ni nur esceptokaze rigardas tra la lorno, same nur esceptokaze havas sencon spekti tele-vidan programon. Ni ne permesu, ke la maŝineto nin supersorĉu. Dum tuta tempo de nia spektado ni devas konscii, ke
 
 
 ni spektas tra la objektivo, kiu ne estas parto de ni. Ni mem vidus la saman aferon alimaniere, se ni mem tie troviĝus,”
@@ -2095,9 +2080,7 @@ Georgo kun delico eltrinkis kaj iomete etendis siajn membrojn.
 
 ”Verdire ni pli kaj pli havas impreson, ke en ni agas du
 
-diversspecaj inteligentoj. Unu, kiu jam la simplan nazan mukmembranon ekipas per tremviletoj, kiuj en severa ordo puŝas mukon kaj malutilajn partiklojn el la nazo; kiu precize distingas bonan substancon disde la venena, kiam ili atingas la stomakon kaj provas fari ĉion por eligi la venenan substancon; kiu per du gramoj da superrena glando — per kapacito, kian ne posedas iu ajn generalstabo — aranĝas defendan militon interne de la korpo, ekde la universala defendo per leŭko-citoj, ĝis la plej speciala batalado per kontraŭkorpuskloj, kiujn la korpo produktas por ĉiu atakanto aparte. Ne nur, ke la korpo tuj ’scias’, pri kiu malsano temas, sed ĝi tutfronte unu-ece al ĝi reagas. Se ekzemple oni operacias duodenon, tiu ĉi inteligento de la korpo aŭtomate fermos ĉiujn elirejojn el la stomako, por ke la fluaĵo ne fluu el la vundo kaj ne provoku inflamon de la ventra membrano. Kaj tiu fermiĝo daŭras dum kvar horoj — precize tiom, kiom fibroino bezonas por plene kunglui elirejojn. Se oni perdas sangon, la tempo, bezonata por sangsolidiĝo aŭtomate malplilongiĝas proporcie kun la sangoperdo. En nia korpo do evidente ’iu’ regas kaj mastras, kiu samtempe estas perfekta kemiisto, biologo, militista stra-tego, fizikisto, kibernetikisto, ekonomiisto, energetikisto, eko-logiisto kaj multalio. Ke ĉi tie temas pri alcelita plano, kiun povas programi nur superinteligento, pri tio ne povas plu esti duboj. Tiu ĉi inteligento ankaŭ en plej simplaj vivestaĵoj estas tiel evidenta, ke ni ne havus motivon honti, eĉ se nia me-mo inkarniĝus en la korpo de ne tro impona kaj renoma raŭ-
-
-po! — Kaj tamen tiu ĉi inteligento ne estas nia propra inteligento. Se ĝi estus nia propraĵo, ni havus konscion pri ĉiuj tiuj procesoj. Ni digestus kiel kemiistoj, ni moviĝus kiel fizikistoj, ni batalus kontraŭ mikroboj kiel generaloj …”
+diversspecaj inteligentoj. Unu, kiu jam la simplan nazan mukmembranon ekipas per tremviletoj, kiuj en severa ordo puŝas mukon kaj malutilajn partiklojn el la nazo; kiu precize distingas bonan substancon disde la venena, kiam ili atingas la stomakon kaj provas fari ĉion por eligi la venenan substancon; kiu per du gramoj da superrena glando — per kapacito, kian ne posedas iu ajn generalstabo — aranĝas defendan militon interne de la korpo, ekde la universala defendo per leŭko-citoj, ĝis la plej speciala batalado per kontraŭkorpuskloj, kiujn la korpo produktas por ĉiu atakanto aparte. Ne nur, ke la korpo tuj ’scias’, pri kiu malsano temas, sed ĝi tutfronte unu-ece al ĝi reagas. Se ekzemple oni operacias duodenon, tiu ĉi inteligento de la korpo aŭtomate fermos ĉiujn elirejojn el la stomako, por ke la fluaĵo ne fluu el la vundo kaj ne provoku inflamon de la ventra membrano. Kaj tiu fermiĝo daŭras dum kvar horoj — precize tiom, kiom fibroino bezonas por plene kunglui elirejojn. Se oni perdas sangon, la tempo, bezonata por sangsolidiĝo aŭtomate malplilongiĝas proporcie kun la sangoperdo. En nia korpo do evidente ’iu’ regas kaj mastras, kiu samtempe estas perfekta kemiisto, biologo, militista stra-tego, fizikisto, kibernetikisto, ekonomiisto, energetikisto, eko-logiisto kaj multalio. Ke ĉi tie temas pri alcelita plano, kiun povas programi nur superinteligento, pri tio ne povas plu esti duboj. Tiu ĉi inteligento ankaŭ en plej simplaj vivestaĵoj estas tiel evidenta, ke ni ne havus motivon honti, eĉ se nia me-mo inkarniĝus en la korpo de ne tro impona kaj renoma raŭpo! — Kaj tamen tiu ĉi inteligento ne estas nia propra inteligento. Se ĝi estus nia propraĵo, ni havus konscion pri ĉiuj tiuj procesoj. Ni digestus kiel kemiistoj, ni moviĝus kiel fizikistoj, ni batalus kontraŭ mikroboj kiel generaloj …”
 
 
 ”Kion diri, se temas pri nuraj aŭtomatismoj?” demandis
@@ -2167,10 +2150,7 @@ sed same ankaŭ iu fremda, luprenita volo, iu enkonstruita imperativo, ke endas 
 
 sintagmo, ke la unua vivo aperis dum la longtempa kuniĝado de albumenoj, en epoko de antaŭ milionoj da jaroj, ili provas fari ebla tion, kio cetere ne ŝajnas ebla. Sed la tempo mem ne povas ion fari. Kial? Nia ĉiutaga sperto pruvas, ke ĉiuj procesoj, kiuj iras laŭ propra tendenco, kondukas el ordo al malordo. En la naturo, en la universo, la probableco de la malordo estas senkompare pli granda ol la probableco de la ordo.
 
-Ni prenu simplan ekzemplon. Se infano ĵetus aeren plombliterojn el la presista kompostujo, normala probableco diras, ke ili falos teren sen ajna ordo. Ili nek faros ordigitan alfabe-ton, nek iun sencohavan tekston. Oni povus tiel ĵeti dum mi-104
-
-
-lionoj da jaroj*, sed praktike neniam oni tiamaniere atingus hazarde la frazon: Mi ne ĵetos plu! La dua ekzemplo apartenas al la fizika kampo. Se ni hejtas fornon, ni starigas ĉe la molekuloj iaspecan varmordon. La molekuloj, kiuj konsistigas hejtmaterialon, fornon kaj aeron tuj ĉe la forno, atingas altamplitudan osciladon; aliaj, pli malproksimaj, oscilas malpli alte. La unuaj fariĝas ’varmaj’, la aliaj estas kompare al la unuaj ’malvarmaj’. Negrave, ĉu ni hejtas plu, ĉu ni ĉesas hejti, post certa tempo tiu ordo malordiĝos. Se ni hejtos plu, ĉiuj molekuloj fariĝos proksimume same varmaj, ĉiam pli samgrade; se ni ĉesas hejti, ĉiuj molekuloj iom post iom perdos varmon, do osciladon. La proceso tendencas al malordo. Sed tia proceso ne okazas nur ene de la ĉambro, sed en tuta universo. Fizikistoj parolas pri la termika morto de la universo.
+Ni prenu simplan ekzemplon. Se infano ĵetus aeren plombliterojn el la presista kompostujo, normala probableco diras, ke ili falos teren sen ajna ordo. Ili nek faros ordigitan alfabe-ton, nek iun sencohavan tekston. Oni povus tiel ĵeti dum milionoj da jaroj*, sed praktike neniam oni tiamaniere atingus hazarde la frazon: Mi ne ĵetos plu! La dua ekzemplo apartenas al la fizika kampo. Se ni hejtas fornon, ni starigas ĉe la molekuloj iaspecan varmordon. La molekuloj, kiuj konsistigas hejtmaterialon, fornon kaj aeron tuj ĉe la forno, atingas altamplitudan osciladon; aliaj, pli malproksimaj, oscilas malpli alte. La unuaj fariĝas ’varmaj’, la aliaj estas kompare al la unuaj ’malvarmaj’. Negrave, ĉu ni hejtas plu, ĉu ni ĉesas hejti, post certa tempo tiu ordo malordiĝos. Se ni hejtos plu, ĉiuj molekuloj fariĝos proksimume same varmaj, ĉiam pli samgrade; se ni ĉesas hejti, ĉiuj molekuloj iom post iom perdos varmon, do osciladon. La proceso tendencas al malordo. Sed tia proceso ne okazas nur ene de la ĉambro, sed en tuta universo. Fizikistoj parolas pri la termika morto de la universo.
 
 La tuta universo moviĝas ek de la komenca ordo al la fina malordo. Tiu leĝo havas nomon entropio kaj konsistigas la faman 2-an leĝon pri termodinamiko.”
 
@@ -2265,9 +2245,7 @@ Ekster la planetario ili sentis svarmon en siaj okuloj kaj apenaŭ ion povis vid
 
 ”ĉio, kion vi diris, sonas sufiĉe racie!” ŝin laŭdis la profesoro.
 
-”Sed mi pli entuziasmiĝas pri la modelo de la eterna universo, kiu jen eksplode ekspansias, jen inverse koncentriĝas kaj tiel senfine kaj ne bezonas komencanton kun dia atribu-to por ĝin krei, kion vi opinias?” ŝi rondigis siajn lipojn, ru-
-
-ĝajn kiel post la konsumo de la edena pomo …
+”Sed mi pli entuziasmiĝas pri la modelo de la eterna universo, kiu jen eksplode ekspansias, jen inverse koncentriĝas kaj tiel senfine kaj ne bezonas komencanton kun dia atribu-to por ĝin krei, kion vi opinias?” ŝi rondigis siajn lipojn, ruĝajn kiel post la konsumo de la edena pomo …
 
 
 ”Bona filozofo evoluas nur tie, kie troviĝas bona kontestanto …” rimarkis sinjorino Majda, kiu ne povis sin disponigi al admiro de iu venena lacerto. La profesoro donacis sian rideton ankaŭ al ŝi. Ekregis certagrada streĉo.
@@ -2396,9 +2374,7 @@ volas, ke Dio ekzistu, oni ĉiun teorion, kiu supozas tiun ekziston proklamas ab
 
 ”Sinjoro profesoro, ĉu ne same blinde procedis ankaŭ religiaj homoj, kiam ili ĉiun novan ekkonon prijuĝis nur el la vidpunkto, ĉu tiu nova scio faligas certan biblian rakonton kaj mondpercepton aŭ ne?”
 
-”Bedaŭrinde,” trankvile diris Andreo, ”bedaŭrinde mi devas vmplete pravigi. Dum longa tempo vere tiel estis kaj kelkfoje plue estas. Sed aliflanke same veras, ke ĉe kelkaj sufi-
-
-ĉe kompetentaj mensoj — kaj prefere mi diras sufiĉe kredantaj koroj — neniam estis kverelo inter la kredo kaj scienco, senrigarde, kion tiu scienco asertis pri la mondo. Vera scienco, kiel emis ĉiam denove emfazi granda moderna aŭstrabrita filozofo Karl Popper, starigas nur tiajn hipotezojn, kiujn oni povas principe erarecigi, tio estas per eksperimento aŭ simple revizio refuti. ĉar oni per neniu eksperimento povas refuti la aserton, ke anĝeloj ekzistas, tiu ĉi temo ne povas aparteni al la scienco. i apartenas al la kredo. Tiel kredo kaj scienco, se scienco ne estas nur maskita negativa kredo, neniam povas kolizii! Se ’la scienca socialismo’ koliziis kun religia kredo, tio nur pruvas, ke ĝi mem estis religio kaj neniel scienco. Sed aliflanke estas vero, kaj tiun ĉi fakton oni neni-117
+”Bedaŭrinde,” trankvile diris Andreo, ”bedaŭrinde mi devas vmplete pravigi. Dum longa tempo vere tiel estis kaj kelkfoje plue estas. Sed aliflanke same veras, ke ĉe kelkaj sufiĉe kompetentaj mensoj — kaj prefere mi diras sufiĉe kredantaj koroj — neniam estis kverelo inter la kredo kaj scienco, senrigarde, kion tiu scienco asertis pri la mondo. Vera scienco, kiel emis ĉiam denove emfazi granda moderna aŭstrabrita filozofo Karl Popper, starigas nur tiajn hipotezojn, kiujn oni povas principe erarecigi, tio estas per eksperimento aŭ simple revizio refuti. ĉar oni per neniu eksperimento povas refuti la aserton, ke anĝeloj ekzistas, tiu ĉi temo ne povas aparteni al la scienco. i apartenas al la kredo. Tiel kredo kaj scienco, se scienco ne estas nur maskita negativa kredo, neniam povas kolizii! Se ’la scienca socialismo’ koliziis kun religia kredo, tio nur pruvas, ke ĝi mem estis religio kaj neniel scienco. Sed aliflanke estas vero, kaj tiun ĉi fakton oni neni-117
 
 
 am sufiĉe bedaŭras, ke tro multaj religianoj tremis antaŭ la sciencaj laboratorioj, timante pri sia ’kredo’, same, kiel la unuaj apostoloj tremis en la tanganta boato kaj la Sinjoro poste riproĉis al ili mankon de la kredo.”
@@ -2861,9 +2837,7 @@ simplaj kontraŭecoj, ja cetere la socio povus samtempe kaj samaspekte ekzisti k
 
 ”Pro kio, vi pensas, tamen tiom multaj obstine uzas la nocion ’kontraŭdiro’ tie, kie oni efektive devus paroli pri simpla kontraŭeco?”
 
-”Filozofiaj sistemoj, kiuj elĵetis el si metafizikon, multajn esencajn aferojn ne plu povas klarigi. Tial ili estas devigataj kaŝe enkonduki metafizikon sub alia nomo. Same, kiel fizikistoj dum longa tempo parolis pri flogistono, ĉar ili ne povis el siaj kalkuloj klarigi la fenomenon de brulado, materiis-maj filozofioj bezonas ian similan kategorion, do ili enkondukis la misteran nocion ’kontraŭdiro’, kiu en ilia sistemo sorĉbastone solvas ĉiujn problemojn. Se vi bone legas la doktrinon de Marx, vi vidas, ke ĉio tuj senprobleme klariĝas kaj efektiviĝas pere de la vorto ’kontraŭdiro’. i funkcias precize same kiel flogistono ĉe iamaj alkemiistoj! Se biologo kiel sciencisto devas miri pri la fakto, ke funkcias la vivo, funkcias laŭ la principoj de plej altnivela racieco, lia marksisma kolego ne bezonas plu miri — kaj tamen la kapablo kaj preteco miri estas la baza kvalito de ĉiu filozofo — ja li disponas pri sorĉa nocio ’kontraŭdiro’, kiu tuj ĉion klarigas, almenaŭ lia-opinie klarigas. Li metas fingron sur sian frunton kaj saĝ-
-
-miene diras al si: ’Jen la vivo estas rezulto de la evoluo, kiun lanĉis la interna kontraŭdiro de la substanco … ’ Nu, tiel. Li
+”Filozofiaj sistemoj, kiuj elĵetis el si metafizikon, multajn esencajn aferojn ne plu povas klarigi. Tial ili estas devigataj kaŝe enkonduki metafizikon sub alia nomo. Same, kiel fizikistoj dum longa tempo parolis pri flogistono, ĉar ili ne povis el siaj kalkuloj klarigi la fenomenon de brulado, materiis-maj filozofioj bezonas ian similan kategorion, do ili enkondukis la misteran nocion ’kontraŭdiro’, kiu en ilia sistemo sorĉbastone solvas ĉiujn problemojn. Se vi bone legas la doktrinon de Marx, vi vidas, ke ĉio tuj senprobleme klariĝas kaj efektiviĝas pere de la vorto ’kontraŭdiro’. i funkcias precize same kiel flogistono ĉe iamaj alkemiistoj! Se biologo kiel sciencisto devas miri pri la fakto, ke funkcias la vivo, funkcias laŭ la principoj de plej altnivela racieco, lia marksisma kolego ne bezonas plu miri — kaj tamen la kapablo kaj preteco miri estas la baza kvalito de ĉiu filozofo — ja li disponas pri sorĉa nocio ’kontraŭdiro’, kiu tuj ĉion klarigas, almenaŭ lia-opinie klarigas. Li metas fingron sur sian frunton kaj saĝmiene diras al si: ’Jen la vivo estas rezulto de la evoluo, kiun lanĉis la interna kontraŭdiro de la substanco … ’ Nu, tiel. Li
 
 
 povas sntentigi per klarigo ŝajne sufiĉa, sen bezono, ke li esploru la faktojn kiel vera biologo tion faras.”
@@ -2902,9 +2876,7 @@ oni povas atingi nur per de manipulo pikitaj kaj frapitaj fingroj.
 
 ”ĉiam laŭaspekte,” li kontinuis, ”rabisteco estas unu el limaj homaj situacioj. Sed ĉiuj limaj situacioj estas tre oportu-naj por lerni filozofion. La homo, troviĝanta en ekstremo, estas kiel geometria modelo. Oni komprenas la geometrion
 
-de la monto, kiam oni studas konuson. La homon oni komprenas — ĉiam nur certagrade, kompreneble — kiam oni stu-
-
-das rabiston …”
+de la monto, kiam oni studas konuson. La homon oni komprenas — ĉiam nur certagrade, kompreneble — kiam oni studas rabiston …”
 
 ”Se tiel, do vi opinias, ke la homo laŭ sia esenco estas rabisto?” ektimis Duŝan.
 
@@ -3005,10 +2977,7 @@ Se la knabeto el la memserva vendejo sin same disponus al ĉiuj homoj, kiel li s
 
 ”ĉu vi konas homon, kiu konscie alstrebus por si mem
 
-malbonon? Vidu: niaj filmrakontaj ĝentlemanoj kun maŝinpistoloj ne rifuzis savitecon — nur ili opiniis, ke la mono estas la rimedo por savi la homon, do ili faris ĉirkaŭvojon tra la banka trezorejo; kaj la knabo, kiu ŝtelas, li same ne rifuzas la savitecon, nur li erare opinias, ke li trovos ĝin en la dolĉa gu-145
-
-
-sto de la ĉokolado … Tial mi opinias, ke la malbono estas ne uzi la plej rektan vojon kaj ne uzi la principojn, kiujn ni ap-likas interne de unuopaj grupoj, eĉ rabistaj, en ĉiuj okazoj kaj kun ĉiuj homoj.”
+malbonon? Vidu: niaj filmrakontaj ĝentlemanoj kun maŝinpistoloj ne rifuzis savitecon — nur ili opiniis, ke la mono estas la rimedo por savi la homon, do ili faris ĉirkaŭvojon tra la banka trezorejo; kaj la knabo, kiu ŝtelas, li same ne rifuzas la savitecon, nur li erare opinias, ke li trovos ĝin en la dolĉa gusto de la ĉokolado … Tial mi opinias, ke la malbono estas ne uzi la plej rektan vojon kaj ne uzi la principojn, kiujn ni ap-likas interne de unuopaj grupoj, eĉ rabistaj, en ĉiuj okazoj kaj kun ĉiuj homoj.”
 
 Surstrate odoris fiŝaromo. ĉe iu patricia enirejo katoj aranĝis siajn konfliktojn per laŭtaj krioj. Tra fenestraj vitroj blue radiis televidaj programoj.
 
@@ -3117,9 +3086,7 @@ Adela forte tiris sian remilon, ke aperis aervezikoj, kvazaŭ ŝi remus en sapa 
 
 ”ĉu vere estas tiel malfacile kompreni, kion signifas la nocio progreso, ja la vorto mem diras, ke temas pri movo an-taŭen …”
 
-Neniu respondis. La deira bordo ne plu videblis. La insulo kaŝiĝis en vualo de nebuletoj. La profesoro subite ordonis, ke ili ĉiuj fermu siajn okulojn kaj blinde remu antaŭen. Ili obeis kaj miris pri la instrukcio. Dume la enamiĝantoj en sa-
-
-ĝecon brave tiris siajn remilojn, Andreo turnis la direktilon, tiel ke la boato kelkfoje turniĝis surloke. Nur li plu sciis, kiu direkto kondukas al la insulo. Poste li ordonis denove malfermi okulojn.
+Neniu respondis. La deira bordo ne plu videblis. La insulo kaŝiĝis en vualo de nebuletoj. La profesoro subite ordonis, ke ili ĉiuj fermu siajn okulojn kaj blinde remu antaŭen. Ili obeis kaj miris pri la instrukcio. Dume la enamiĝantoj en saĝecon brave tiris siajn remilojn, Andreo turnis la direktilon, tiel ke la boato kelkfoje turniĝis surloke. Nur li plu sciis, kiu direkto kondukas al la insulo. Poste li ordonis denove malfermi okulojn.
 
 ”Diru al mi, Adela, ĉu ni glitas antaŭen, ĉu malantaŭen?”
 
@@ -3287,9 +3254,7 @@ Finfine li ekparolis:
 
 ”Certe,” konfirmis la profesoro. ”Sed ni devas nin demandi, ĉu estas bone, ke apud la laboro ni dividas kaj disrompas en erojn ankaŭ tiun bazan rilaton al la mondo kaj nia funkcio en
 
-ĝi, kiun ni nomas la senco? Ne estas tiel tragike, se ne ĉiu unuopa homo plu povas mem fari fajron, ĉar tiu tekniko fariĝis por li fremda aŭ ĉar ĝi koncentriĝis en la kapoj de kelkaj specialistoj. Sed estas tragike, se ankaŭ la celo de la fajro fari-
-
-ĝis al ni fremda, se ĝi fuĝas el nia povo kaj nin superkreskas, kiel okazas ĉe la plej moderna atomteknologio.”
+ĝi, kiun ni nomas la senco? Ne estas tiel tragike, se ne ĉiu unuopa homo plu povas mem fari fajron, ĉar tiu tekniko fariĝis por li fremda aŭ ĉar ĝi koncentriĝis en la kapoj de kelkaj specialistoj. Sed estas tragike, se ankaŭ la celo de la fajro fariĝis al ni fremda, se ĝi fuĝas el nia povo kaj nin superkreskas, kiel okazas ĉe la plej moderna atomteknologio.”
 
 ”ĉu vi do ne vidas ion malbonan en la fakto, ke la unuopulo fariĝas scie kaj teknologie ĉiam pli senpova, superregante plu nur eron de la tuta teknologia procedo?” demandis
 
@@ -3342,10 +3307,7 @@ Ili veturis peraŭte translimen, al la itala flanko. Pli ol horo da veturado. Eb
 
 La vico antaŭ la dogana transirejo ne estis ekstreme longa.
 
-Ne estis aĉetokaza tago, dum kiu la tuta nacio invadas la urbon por aĉeti aĵojn, pliparte superfluajn. Antaŭ ili baldaŭ troviĝis ĝis la dogana barilo eble kvin aŭtomobiloj. Tiam ekestis svarmo inter la doganistoj. La oficisto, kiu inspektis aŭtojn, eltiris per sia sperta mano ie elsub la motorkovrilo pakaĵetojn, unu post la alian. La veturilo portis registronumeron el iu sudorienta lando. Ne estis dubo: la doganistoj trovis drogaĉan kontrabandiston. Ili ordonis al la stiristo haltigi la aŭton plenan de malpermesitaj substancoj, sur flankan lokon, po-161
-
-
-licistoj kunprenis la ŝoforon. Nenio escepta, la trafiko kontinuis, estis rutina evento ĉiutaga.
+Ne estis aĉetokaza tago, dum kiu la tuta nacio invadas la urbon por aĉeti aĵojn, pliparte superfluajn. Antaŭ ili baldaŭ troviĝis ĝis la dogana barilo eble kvin aŭtomobiloj. Tiam ekestis svarmo inter la doganistoj. La oficisto, kiu inspektis aŭtojn, eltiris per sia sperta mano ie elsub la motorkovrilo pakaĵetojn, unu post la alian. La veturilo portis registronumeron el iu sudorienta lando. Ne estis dubo: la doganistoj trovis drogaĉan kontrabandiston. Ili ordonis al la stiristo haltigi la aŭton plenan de malpermesitaj substancoj, sur flankan lokon, policistoj kunprenis la ŝoforon. Nenio escepta, la trafiko kontinuis, estis rutina evento ĉiutaga.
 
 ”Kiamaniere la homo povas esti tiel korupta?” bolis en
 
@@ -3564,9 +3526,7 @@ se ĝi ne provokus en nia interno ekstreman reziston kaj naŭzon, ĝi baldaŭ en
 
 ”Sed kial ĝi entute estas allasata? Kial la Reganto de la universo ne haltigas ĝin en la momento, kiam ĝi aperas en la homa animo kiel ideo?” volis scii Duŝan.
 
-”Vi pravas, Dio nin povus facile narkoti per iu gaja substanco el iu hormona glando, kio nin en momento farus sen-perfortemaj kaj reciproke amikaj. Sed tion Li ne faras pro la sama konsekvenceco. Li respektas la regulojn de la ludo. Se la okazado en la homa animo ne ricevus sian sperteblan efek-tivigon en la substanca mondo, nia anima vivo baldaŭ sova-
-
-ĝiĝus en nekontroleblan spiralon de l’ malbono. Malbonon
+”Vi pravas, Dio nin povus facile narkoti per iu gaja substanco el iu hormona glando, kio nin en momento farus sen-perfortemaj kaj reciproke amikaj. Sed tion Li ne faras pro la sama konsekvenceco. Li respektas la regulojn de la ludo. Se la okazado en la homa animo ne ricevus sian sperteblan efek-tivigon en la substanca mondo, nia anima vivo baldaŭ sovaĝiĝus en nekontroleblan spiralon de l’ malbono. Malbonon
 
 oni povas kontroli kaj limigi ĝuste tial, ke ĝi materie efektiviĝas. La murdo finfine ne estas malbono pro la materiaj ŝanĝoj, de ĝi kaŭzitaj, sed pro la interna stato, kiu estiĝas post la murdinspiro. La malbono, kiu el la animo transiras al la materia kampo, fariĝas por la homo videbla kaj kontrolebla
 
@@ -3594,9 +3554,7 @@ oni pro ĝi fine mortas. Finfine estas ankaŭ ĝuste, ke tiu, kiu en sia koro po
 
 murdus, en kiu oni post la tranĉila frapo ne mortus. La malbono silente kancermaniere diskreskus en homaj animoj. Tial mi diras, ke tiu ĉi mondo eĉ en sia plej terura aspekto tamen estas bona.”
 
-La piedo puŝis bremsilon. ĉar la mondo estas konsekvenca, la veturilo haltis, la junaj filozofoj elsaltis kaj kuris al naĝ-
-
-kalsonoj, kiuj sekiĝis sur ŝnuro de la pasinta tago.
+La piedo puŝis bremsilon. ĉar la mondo estas konsekvenca, la veturilo haltis, la junaj filozofoj elsaltis kaj kuris al naĝkalsonoj, kiuj sekiĝis sur ŝnuro de la pasinta tago.
 
 
 XVI
@@ -3675,10 +3633,7 @@ La suno brilis, ne konsiderante grandajn priŝtatajn demandojn. Mevoj kun sia ne
 
 ”Kial verdire ne?” ekscitiĝis Georgo.
 
-”La problemo troviĝas en malproporcio inter la revoluciaj celoj kaj revolucie uzataj rimedoj kaj metodoj. Oni povas kredi, ke la celojn de la revolucio imagas homoj, kiuj suferas sub la vivpezo en la maljusta socia ordo. Oni povas kredi, ke tiuj homoj havas bonan intencon kaj foje multe da scio. Sed revolucion oni ne povas realigi per eta morala kaj intelekta elito el filozofia kabineto. Oni devas akiri kunlaboron de tutaj sociaj tavoloj, de homamasoj. Sed tiujn simplajn homojn oni ne povas inviti al revolucia ago per alte esprimitaj celoj kaj doktrinoj, eĉ se ili estus veraj. Do la programistoj devas siajn celojn traduki al simplaj, finfine primitive simplaj sloganoj, kiujn povus sekvi ankaŭ neinstruitaj homamasoj. Sed tio, kio nun disvastiĝas inter tiel multaj homoj, ne plu estas la origina revolucia doktrino, elpensita de unu aŭ kelkaj filozofie procedintaj elituloj, sed ekstreme simpligita propagando, kiu nek konsideras sian teorian originon nek konkretan veron. Sloganoj ne multe zorgas pri la vero. Kaj ĝuste portan-toj kaj disvastigantoj de sloganoj estas la plej fidelaj soldatoj de revolucio. Se ili en sia ribelo sukcesas, ili tiel kredas rice-178
-
-
-vi konfirmon, ke iliaj sloganoj efektive estis vero. Tiel ili sin prenas kompetentaj gvidi novan ŝtaton, preskribi novajn leĝojn kaj ilin efektivigi. Sed, vi scias, bona eksplodaĵisto ne nepre estas same bona masonisto. Por restarigo de la lando oni bezonas aliajn kapablojn kaj karakterojn ol por realigi revolucion. Sed ne tio estas la ĉefa problemo. Parto da super-venkita antaŭe reginta klaso, per revolucio elĵetita traporde, baldaŭ revenas trafenestre sub masko de amikoj de revolucio.
+”La problemo troviĝas en malproporcio inter la revoluciaj celoj kaj revolucie uzataj rimedoj kaj metodoj. Oni povas kredi, ke la celojn de la revolucio imagas homoj, kiuj suferas sub la vivpezo en la maljusta socia ordo. Oni povas kredi, ke tiuj homoj havas bonan intencon kaj foje multe da scio. Sed revolucion oni ne povas realigi per eta morala kaj intelekta elito el filozofia kabineto. Oni devas akiri kunlaboron de tutaj sociaj tavoloj, de homamasoj. Sed tiujn simplajn homojn oni ne povas inviti al revolucia ago per alte esprimitaj celoj kaj doktrinoj, eĉ se ili estus veraj. Do la programistoj devas siajn celojn traduki al simplaj, finfine primitive simplaj sloganoj, kiujn povus sekvi ankaŭ neinstruitaj homamasoj. Sed tio, kio nun disvastiĝas inter tiel multaj homoj, ne plu estas la origina revolucia doktrino, elpensita de unu aŭ kelkaj filozofie procedintaj elituloj, sed ekstreme simpligita propagando, kiu nek konsideras sian teorian originon nek konkretan veron. Sloganoj ne multe zorgas pri la vero. Kaj ĝuste portan-toj kaj disvastigantoj de sloganoj estas la plej fidelaj soldatoj de revolucio. Se ili en sia ribelo sukcesas, ili tiel kredas ricevi konfirmon, ke iliaj sloganoj efektive estis vero. Tiel ili sin prenas kompetentaj gvidi novan ŝtaton, preskribi novajn leĝojn kaj ilin efektivigi. Sed, vi scias, bona eksplodaĵisto ne nepre estas same bona masonisto. Por restarigo de la lando oni bezonas aliajn kapablojn kaj karakterojn ol por realigi revolucion. Sed ne tio estas la ĉefa problemo. Parto da super-venkita antaŭe reginta klaso, per revolucio elĵetita traporde, baldaŭ revenas trafenestre sub masko de amikoj de revolucio.
 
 Kaj granda parto de la originaj revoluciuloj baldaŭ koruptiĝas kaj mem transprenas la rolon de la iama reganta klaso. Sin-ceraj revoluciuloj baldaŭ iĝas sensignifa minoritato, kiu kutime prizorgas muzeojn de revolucio, dum kondukilojn de
 
@@ -3911,10 +3866,7 @@ Doktrinistoj de la unua germana respubliko kaj ĝia demokratia sistemo tro kredi
 
 ”ĉu do ekzistas ia solvo por tiu ĉi problemo?” aldonis demandon Duŝan.
 
-”Se la pure homa interkonsento, homa leĝo estus nia lasta horizonto, tiam solvo ne ekzistus. Homoj ĉiam povas eĉ demokratirimede forigi bonajn leĝojn kaj proklami fiajn, nuligi demokration kaj starigi tiranion. La solvo troviĝas nur, se super la homa interkonsento kaj leĝo ekzistas ordono, nor-190
-
-
-mo, leĝo, kiel vi bonvolas, kiu absolute starus super homaj aferoj. Tial nur homoj, kiuj baze kredas je ekzisto de tia supera leĝo, povas fondi daŭre funkciantan relative bonan demokration. La kondiĉo estas, ke tiu demokratio ne diskutu pri tiu ĉi baza kaj superhoma leĝo. En momento, kiam par-lamentanoj tuŝas ankaŭ tiun ĉi leĝon, la demokratio perdas sian bazon kaj laŭŝtupe kadukiĝas, ĉu en direkto de anarkio, kio signifas posta oligar˛io, ĉu en direkto de tuja oligar˛io.”
+”Se la pure homa interkonsento, homa leĝo estus nia lasta horizonto, tiam solvo ne ekzistus. Homoj ĉiam povas eĉ demokratirimede forigi bonajn leĝojn kaj proklami fiajn, nuligi demokration kaj starigi tiranion. La solvo troviĝas nur, se super la homa interkonsento kaj leĝo ekzistas ordono, normo, leĝo, kiel vi bonvolas, kiu absolute starus super homaj aferoj. Tial nur homoj, kiuj baze kredas je ekzisto de tia supera leĝo, povas fondi daŭre funkciantan relative bonan demokration. La kondiĉo estas, ke tiu demokratio ne diskutu pri tiu ĉi baza kaj superhoma leĝo. En momento, kiam par-lamentanoj tuŝas ankaŭ tiun ĉi leĝon, la demokratio perdas sian bazon kaj laŭŝtupe kadukiĝas, ĉu en direkto de anarkio, kio signifas posta oligar˛io, ĉu en direkto de tuja oligar˛io.”
 
 ”Se mi vin bone komprenis, povas daŭre funkcii nur tia
 
@@ -3947,9 +3899,7 @@ XVIII.
 
 Ondoj batis kontraŭ rokoj. Fiŝhordoj fuĝis inter ŝtonoj.
 
-Aŭdiĝis mevoj. Sinjorino Majda kaj Adela ludis volanon. Profesoro kaj Georgo ludis ŝakon, Georgo havis avan-
-
-taĝon de unu peono. Duŝan kaj Tanja medite rigardis sablen.
+Aŭdiĝis mevoj. Sinjorino Majda kaj Adela ludis volanon. Profesoro kaj Georgo ludis ŝakon, Georgo havis avantaĝon de unu peono. Duŝan kaj Tanja medite rigardis sablen.
 
 Bloveto de vento, nenio alia.
 

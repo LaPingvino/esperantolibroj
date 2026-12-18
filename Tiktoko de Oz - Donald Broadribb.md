@@ -182,8 +182,6 @@ PAĜO
 25—La Am-Areo . . . . . . . . . . . . . . . . . . . . . . . .
 
 
-ĈAPITRO
-
 La Kohorto de Kaj
 
 “MI rifuzas!” kriis Kaj; “mi rifuzas balai la plankon. Estas
@@ -652,8 +650,6 @@ pafilarbo, kaj ke li tuj iros al ĝi kaj plukos la plej maturan
 kaj grandan musketon kiu kreskas sur la arbo.
 
 
-ĈAPITRO
-
 Unue Ugabuo
 
 TRI tagojn poste la Granda Armeo de Ugabuo grupiĝis
@@ -760,8 +756,6 @@ mallarĝa vojo kondukanta inter la montoj en la belan
 
 Felandon Oz.
 
-
-ĈAPITRO
 
 Magio Mistifikas la Marŝantojn
 
@@ -1259,8 +1253,6 @@ nur ili mem vidis la standardon, sed al Kaj plaĉis vidi
 konkeristo.
 
 
-ĈAPITRO
-
 Betinjo Brave Boatas
 
 LA ondoj batis kaj la fulmo brilis kaj la tondro muĝis kaj
@@ -1383,8 +1375,6 @@ brilantaj inter la altaj arboj. Sed tute neniu homo estis
 
 videbla.
 
-
-ĈAPITRO
 
 La Rozoj Repelas la Rifuĝantojn
 
@@ -1612,8 +1602,6 @@ aŭdiĝis bruplena disrompiĝo de vitro kaj viro falis tra la
 
 tegmenton de la forcejo plump! sur la teron.
 
-
-ĈAPITRO
 
 Vilulo Vokas Veni
 
@@ -2270,8 +2258,6 @@ vespermanĝon—se ni ne plumarŝos. Jen vojo. Ni sekvu
 li forgesis sian nomon kaj devis renomiĝi.
 
 
-ĈAPITRO
-
 La Priplendinda Pozicio de Polikromo
 
 LA pelvo de la Reĝo de Pluvo tropleniĝis kaj akvo verŝiĝis
@@ -2903,8 +2889,6 @@ Se ili montriĝos amikemaj, ili povos helpi nin; se ili estas
 malamikemaj, mi montros al ili la Amo-Magneton.”
 
 
-ĈAPITRO
-
 Tiktoko Trovas Teruran Taskon
 
 DUM Vilulo kaj liaj kunuloj staris grupe ĉe unu flanko,
@@ -3504,8 +3488,6 @@ blovas. Sed tiuj belaj floroj ja estas viaj gekuzoj kaj tuj
 
 respondis vian demandon, kaj mi sciis ke tiel estos.”
 
-
-ĈAPITRO
 
 La Rabio de Rugedo Ruĝe Radias
 
@@ -4134,8 +4116,6 @@ senzorga defio al la potenca Tititi-Huĉu. Kaj kiam oni
 serĉas postenon rekomendoletero estas tre efikoplena.”
 
 
-ĈAPITRO
-
 Tra Terura Tubo
 
 VERŜAJNE Polikromo, kaj eble Reĝino Kaj kaj ŝia
@@ -4665,8 +4645,6 @@ nekonata lando en kiu ili estas, kaj ŝajnis plej bone obei
 la ordonojn.
 
 
-ĈAPITRO
-
 La Fama Fratularo de Feoj
 
 POST nelonga promeno tra tre belaj ĝardenoj ili atingis
@@ -5025,8 +5003,6 @@ Privata Civitano, sed ĉiuj estis sufiĉe belaj por nomiĝi
 palacoj—kaj efektive ili ja estis palacoj.
 
 
-ĈAPITRO
-
 La Senkompara Sinjorino de la Suverenlumo
 
 LA PALACO de la Reĝino de Lumo staris sur malgranda
@@ -5347,8 +5323,6 @@ Kiam ŝi fermis ĝin post si Betinjo estis en mallumo.
 
 La knabino bezonis nur ses momenterojn por endormiĝi.
 
-
-ĈAPITRO
 
 La Jinjino Juste Juĝas
 
@@ -5975,8 +5949,6 @@ buŝo kaj nazo; “saĝa knabineto, tiu Polikromo. Ĉiu tuj
 konstatus ke ŝi estas feino.”
 
 
-ĈAPITRO
-
 La Longorela Aŭskultanto Lernas
 
 DUME Rugedo, la Metala Monarko kaj Reĝo de la
@@ -6404,8 +6376,6 @@ ili marŝu al la buŝo de la tubo, kie ili kaptu la vojaĝantojn
 tuj kiam ili aperos.
 
 
-ĈAPITRO
-
 La Drako Defias Danĝeron
 
 KVANKAM la veturo tra la Tubo estis pli longa, ĉifoje,
@@ -6738,8 +6708,6 @@ Reĝo de la Knomoj jam preskaŭ konkeriĝis.”
 
 Sed Kuoks kapneis. “Ne,” diris li; “mi atendos.”
 
-
-ĈAPITRO
 
 La Kaprica Knomo
 
@@ -7136,8 +7104,6 @@ Fajliloj kaj la Roza Princino, kiuj staradis ekster la enirejo
 
 de la regno de Rugedo, demandis al si pri kio okazis al ili.
 
-
-ĈAPITRO
 
 Tragika Transformo
 
@@ -7756,8 +7722,6 @@ sin kaj kuris el la kaverno, tra la kaverno kaj reen al la
 loko kie kuŝas dormante Kuoks.
 
 
-ĈAPITRO
-
 Lerta Liberigo
 
 LA okuloj de la granda drako estis ankoraŭ ŝlositaj
@@ -8151,8 +8115,6 @@ de la tero—kaj eĉ li forgesis plenigi siajn poŝojn per oro
 
 kaj juveloj antaŭ ol fuĝi de sia antaŭa Regno!
 
-
-ĈAPITRO
 
 Reĝo Kalikot
 
@@ -8561,8 +8523,6 @@ por informi ĉiujn knomojn de la subtera Regno, sciante
 ke ĉiu el ili ĝojos pro la ŝanĝo de Reĝoj.
 
 
-ĈAPITRO
-
 Drako Delikate Demisias
 
 KIAM la ĉefaj knomoj kunvenis antaŭ sia nova Reĝo ili
@@ -8887,8 +8847,6 @@ iu kaŝita inter la arbustoj forkuris de ili. Poste laŭta voĉo
 
 kriis: “Halt!” kaj aŭdiĝis baraktado.
 
-
-ĈAPITRO
 
 Falsmodesta Frato
 
@@ -9420,8 +9378,6 @@ komencis malsekigi la ruĝan poŝtukon, do Vilulo delikate
 
 viŝis ilin per la maniko de sia mantelo.
 
-
-ĈAPITRO
 
 Komplezaj Kisoj
 
@@ -9974,8 +9930,6 @@ takson, Kalikot. Kaj nun ni foriru el ĉi tiu tunelo kaj
 reeniru la mondon.”
 
 
-ĈAPITRO
-
 Rugedo Reformiĝas
 
 ILI ne bezonis multan tempon por reatingi la reĝan
@@ -10182,8 +10136,6 @@ Iom senĝoje, ĉar ĉiuj amis Polikromon kaj sentos ŝian
 
 foreston, ili reeniris la regnon de la Reĝo de la Knomoj.
 
-
-ĈAPITRO
 
 Doroteo Delicas
 
@@ -10707,8 +10659,6 @@ Kaj ŝi subenkuris la ŝtupojn po du por saluti sian
 
 novan amikinon, Betinjon Bobinon.
 
-
-ĈAPITRO
 
 La Am-Areo
 

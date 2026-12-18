@@ -16,9 +16,7 @@ MARIAMNE
 Bertil Nilsson
 
 
-ĉi tiu ekzistas ankaŭ en prevo de UEA (www.uea.org), ĉe via-
-
-landa libroservo aŭ rekte ĉe la eldonejo
+ĉi tiu ekzistas ankaŭ en prevo de UEA (www.uea.org), ĉe vialanda libroservo aŭ rekte ĉe la eldonejo
 
 Al-fab-et-o,
 
@@ -97,10 +95,7 @@ Oni ne certe sciis tion. Oni neniam povis tute certe scii pri la deziro de la Si
 
 Tamen li ne faligis la novajn murojn, kion li povus fari, se li plene malaprobus ĉi tiun templokonstruadon de malbonulo.
 
-Kaj tio eble dependis de tio, ke la malnova templo ne per unu fojo estis malkonstruita, sed nur pecon post peco anstataŭata de la novaj muroj. Tiel ankaŭ estis en la interno, la serva-7
-
-
-do al la Sinjoro povis daŭri nemalhelpate, kvankam iom per-turbata de la konstrulaboro, kompreneble, sed ĝi ne estis in-terrompita. Tion la pastroj kaj la popolo timis plej multe el ĉio, ĉar nenio estas pli necesa ol ĉiun tagon servi al la Sinjoro.
+Kaj tio eble dependis de tio, ke la malnova templo ne per unu fojo estis malkonstruita, sed nur pecon post peco anstataŭata de la novaj muroj. Tiel ankaŭ estis en la interno, la servado al la Sinjoro povis daŭri nemalhelpate, kvankam iom per-turbata de la konstrulaboro, kompreneble, sed ĝi ne estis in-terrompita. Tion la pastroj kaj la popolo timis plej multe el ĉio, ĉar nenio estas pli necesa ol ĉiun tagon servi al la Sinjoro.
 
 Oni devas konfesi, ke Herodo mem aranĝis la aferojn tiel, ke li mem ordonis, ke la konstruprocedo estu tia. Sufiĉe stranga faro, konfesinde, de tiu krima homo kaj profananto de ĉio sankta.
 
@@ -544,9 +539,7 @@ Nur li sidis surĉevale, kaj li rajdis antaŭ la aliaj, antaŭ la gvardio kaj la
 
 Jam longa tempo pasis, dum li ne militis kun ili, kaj ili ŝatis revidi lin ĉe si. Sed lia humoro estis tre morna kaj prema-ta, tion ili rimarkis.
 
-Kiam ili atingis la montojn, ili unuafoje kontaktiĝis kun siaj kunbatalantoj renkontante gardiston en ravino, kiun ili laŭmarŝis. Ili informiĝis, kie estas la trupoj. En valo pli alte ili estis trovitaj, kelkaj fajroj brulis en la valo, ĉar tiel alte estis malvarme en tiu sezono. La oficiro surpriziĝis de la neaten-dita vizito, certe li ja petis aldonajn trupojn, sed ne atendis, ke Herodo mem venos kun ili. Li devis informi pri ĉio, kio okazis ekde la komenciĝo de la bataloj kaj Herodo silente aŭ-
-
-skultis. Poste li faris riproĉojn pri multo farita, kaj kiam la komandanto defendis sin dirante, ke liaj taĉmentoj estis ne-sufiĉaj, li respondis, ke la trupoj certe sufiĉus, se li nur uzus ilin en ĝusta maniero. Li estis malbonhumora kaj montris tion senkaŝe. La komandanto, kiu estis iom aĝa viro kutimiĝinta al li kaj lia foje ĝene varia temperamento, komprenis, ke li
+Kiam ili atingis la montojn, ili unuafoje kontaktiĝis kun siaj kunbatalantoj renkontante gardiston en ravino, kiun ili laŭmarŝis. Ili informiĝis, kie estas la trupoj. En valo pli alte ili estis trovitaj, kelkaj fajroj brulis en la valo, ĉar tiel alte estis malvarme en tiu sezono. La oficiro surpriziĝis de la neaten-dita vizito, certe li ja petis aldonajn trupojn, sed ne atendis, ke Herodo mem venos kun ili. Li devis informi pri ĉio, kio okazis ekde la komenciĝo de la bataloj kaj Herodo silente aŭskultis. Poste li faris riproĉojn pri multo farita, kaj kiam la komandanto defendis sin dirante, ke liaj taĉmentoj estis ne-sufiĉaj, li respondis, ke la trupoj certe sufiĉus, se li nur uzus ilin en ĝusta maniero. Li estis malbonhumora kaj montris tion senkaŝe. La komandanto, kiu estis iom aĝa viro kutimiĝinta al li kaj lia foje ĝene varia temperamento, komprenis, ke li
 
 
 malĝuste prijuĝis pro malbonhumoro. Herodo tiel bone konis la batalojn en la montaro kaj la eblajn malfacilaĵojn en ĝi, ke li ne juĝus tiel, se nenio alia efikus sur lin.

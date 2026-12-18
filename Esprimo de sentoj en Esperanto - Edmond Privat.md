@@ -707,9 +707,7 @@ emon oni konstatas ne nur en ordigo de la vortoj en frazo aŭ en uzo de sufiksoj
 
 La plej konata estas la verbigo de adjektivoj: ”El la maro roko grandegas.” ĉiu sentas la esprimfortan diferencon inter tio kaj ”estas grandega”. Same ”la maro bluas” aŭ ”la kampoj verdas”. lu klopodis klarigi tiun fenomenon asertante, ke verdas similas kvazaŭ agon, kiel brilas aŭ radias. Li ne bezonis tiom klopodi. Certe la impreso estas simila, sed la lingva kaŭzo de la uzo estas antaŭ ĉio la malofteco de la formo kaj pro tio ĝia frapeco.
 
-Ion tute similan vi rimarkos ĉe ”imperiestre” anstataŭ ”kiel imperiestro” por priskribi tonon de ordono, aŭ ”instruista” anstataŭ ”de instruisto” por priskribi prelegon. Ne cerbumu longe por serĉi abstraktajn filozofaĵojn, se mi ekkrios kiel blanka! kiom blanke! aŭ kia blanko! ekvidante la ĉionkovrantan ne-
-
-ĝon je la unua vintra mateno. La plej forta estas la plej nekutima, nenio pli.
+Ion tute similan vi rimarkos ĉe ”imperiestre” anstataŭ ”kiel imperiestro” por priskribi tonon de ordono, aŭ ”instruista” anstataŭ ”de instruisto” por priskribi prelegon. Ne cerbumu longe por serĉi abstraktajn filozofaĵojn, se mi ekkrios kiel blanka! kiom blanke! aŭ kia blanko! ekvidante la ĉionkovrantan neĝon je la unua vintra mateno. La plej forta estas la plej nekutima, nenio pli.
 
 fine, la gramatiko ne ekzistis en ĉielo antaŭ ol naskiĝis homoj. i estas nur konvencio por faciligi — kaj foje malfacili-gi — la studon pri lingvoj. Miljarojn la homoj uzis hakilojn ŝtonajn kaj poste metalajn antaŭ ol lerni, ĉu hakilo estas sub-stantivo kaj haki verbo. Eĉ hodiaŭ la angla lingvo ne diferen-cigas inter vesto kaj vesti (dress).
 

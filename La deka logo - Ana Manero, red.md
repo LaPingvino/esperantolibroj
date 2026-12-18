@@ -779,9 +779,7 @@ Kontraŭ atmosfero malsanece violruĝa siluetis nigraj karbonkombinaĵoj de meza
 
 Mi eliris el la setlejo por sperti la naturan atmosferon de la planedo en ties malmulte manipulita formo. Pro nesufiĉa alkutimiĝo ĝi ja efikis iom ebriige al homa organismo, tamen mi ekŝatis tiun etan vertiĝon. Mi sciis, ke la kolegoj rigardos min kun suspekto, kiam mi revenos al la homa loĝejaro kun rideto feliĉa, eble stulta, sur miaj lipoj. Tamen, mi ne povis rezigni tion. Mi simple devis eliri. Eble ĉi planedo envultis min?
 
-Super mia kapo jen kaj jen scintilis aliaj steloj de nia galaksio — kaj de milionoj da aliaj. Mi atingis malden-sejon inter la hirtaj vivoformoj emerĝantaj el grundo mola, muskeca, spicodora. Al mia vido prezentis sin golfeto kaj strando, al kiu peze plaŭdis plumbe grizaj ondetoj el venena likvaĵo. Friska vento alblovis la gasmiksaĵ-
-
-on propran de ĉi forgesinda gruzero en la universo kaj plenigis per ĝi miajn pulmojn. A˛! Kia stimulo! Kia vertiĝa volupto!
+Super mia kapo jen kaj jen scintilis aliaj steloj de nia galaksio — kaj de milionoj da aliaj. Mi atingis malden-sejon inter la hirtaj vivoformoj emerĝantaj el grundo mola, muskeca, spicodora. Al mia vido prezentis sin golfeto kaj strando, al kiu peze plaŭdis plumbe grizaj ondetoj el venena likvaĵo. Friska vento alblovis la gasmiksaĵon propran de ĉi forgesinda gruzero en la universo kaj plenigis per ĝi miajn pulmojn. A˛! Kia stimulo! Kia vertiĝa volupto!
 
 
 Subite io kontraste interrompis la violruĝan ĉielbrilon.
@@ -863,9 +861,7 @@ Mia dua grupo estis Los Golpes (La Batoj), kiu sukcese ludis kelkajn el miaj kom
 
 ne partoprenis en la dua epoko de la bando, kiun mi devis forlasi por ”soldat-servi”, tuj kiam mi fariĝis 17-jara. Feliĉe, dum la tempo de soldat-servado en la aerarmeo, mi lernis Esperanton.
 
-Poste, reveninte hejmen, mia vivo ”seriozi-
-
-ĝis”, mi dediĉis mian tutan tempon al studado
+Poste, reveninte hejmen, mia vivo ”serioziĝis”, mi dediĉis mian tutan tempon al studado
 
 de kemia inĝenierio, kaj
 

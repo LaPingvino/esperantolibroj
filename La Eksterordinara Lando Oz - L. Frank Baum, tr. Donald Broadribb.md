@@ -8210,9 +8210,7 @@ l i a n d e k s t r a n
 
 kr uron per dekdolaraj, kaj lian
 
-korpon ili plenplenigis per kvin-
-
-d e k d o l a r a j ,
+korpon ili plenplenigis per kvind e k d o l a r a j ,
 
 centdolaraj kaj mildolaraj biletoj tiom ke li apenaŭ povis
 

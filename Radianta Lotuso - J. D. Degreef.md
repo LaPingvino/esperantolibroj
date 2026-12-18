@@ -1025,9 +1025,7 @@ Amèn Hoeï metis la manuskripton antaŭ sin kaj kun demanda rigardo sin turnis 
 
 ”Jes, la enhavon, sed la rilato ankoraŭ ne estas tre klara al mi,” respondis Camphuis pripensante.
 
-”Mi al vi klarigos al kiu konkludo la enhavo nndukis,” rediris la kolŝito. ”Ni trovis la mumion de paraŝi-to, kiu nomiĝis Noeme. La viro solene promesis transporti ’Radiantan Lotuson’ al la tombo de iu faraono kaj por tio li ricevis talenton da arĝento. Li poste bedaŭris tiun promeson, verŝajne ĉar ĝi endanĝerigis lian beati-gon. Parolrompo tamen estis grava krimo por nepurulo kaj tial li serĉis kompromison, konfesante ĉion al la ĉefpastro. ĉi tiu lin liberigis de la promeso, al li pune elpikigis la okulojn kaj devigis lin donaci la talenton da arĝento al la templokaso. Por favorigi la mortintjuĝ-
-
-istojn, oni post lia morto al li kundonis en la torako la skriban liberigon de lia kulpo.
+”Mi al vi klarigos al kiu konkludo la enhavo nndukis,” rediris la kolŝito. ”Ni trovis la mumion de paraŝi-to, kiu nomiĝis Noeme. La viro solene promesis transporti ’Radiantan Lotuson’ al la tombo de iu faraono kaj por tio li ricevis talenton da arĝento. Li poste bedaŭris tiun promeson, verŝajne ĉar ĝi endanĝerigis lian beati-gon. Parolrompo tamen estis grava krimo por nepurulo kaj tial li serĉis kompromison, konfesante ĉion al la ĉefpastro. ĉi tiu lin liberigis de la promeso, al li pune elpikigis la okulojn kaj devigis lin donaci la talenton da arĝento al la templokaso. Por favorigi la mortintjuĝistojn, oni post lia morto al li kundonis en la torako la skriban liberigon de lia kulpo.
 
 ”ĉu ĉi tiu konkludo al vi ŝajnas akceptebla, sinjoro?”
 
@@ -1696,9 +1694,7 @@ Fine li sin okupis pri la enigma aludo de la lamao al la profetaĵo en la Kandsu
 
 Laca pro ĉiuj ĉi demandoj, la inĝeniero fine fermis la okulojn kaj kuŝiĝis sur la flanko, post kio li baldaŭ ekdormis. Horon poste la tuta tendaro estis en profunda dormo. La luno sin kaŝis post nubaron, tamen la plane-do Marso, la ”triumfanto,” al kiu la urbo Kairo ŝuldas sian nomon, elverŝis malfortan brilon sur kaj inter la tendojn.
 
-Estis mallonge post noktmezo, kiam de la malhela maso de la kamelkaravano sin liberigis facilmova ombro, kiu plej singarde ŝteliris al la tendaro, rigardante dekstren kaj maldekstren. La ombro senbrue glitis an-taŭen kaj en la proksimo de la tendoj sin ĵetis genuen. i rampis ĝis la tendo de la inĝeniero kaj momenton aŭ-
-
-skultinte la regulan spiradon, kiu ene sin aŭdigis, la ombro sen brueto malaperis post la kurteno . . .
+Estis mallonge post noktmezo, kiam de la malhela maso de la kamelkaravano sin liberigis facilmova ombro, kiu plej singarde ŝteliris al la tendaro, rigardante dekstren kaj maldekstren. La ombro senbrue glitis an-taŭen kaj en la proksimo de la tendoj sin ĵetis genuen. i rampis ĝis la tendo de la inĝeniero kaj momenton aŭskultinte la regulan spiradon, kiu ene sin aŭdigis, la ombro sen brueto malaperis post la kurteno . . .
 
 Camphuis vekiĝis kun maltrankvila, malplaĉa sento.
 
@@ -2472,10 +2468,7 @@ Camphuis metis manon en sian poŝon kaj ridante aperigis revolveron.
 
 ”ĉu fulmon?” ridis la inĝeniero.
 
-”Jes, tiuj simpluloj ĝin nomas fulmo, ĉar ili ne komprenas la fenomenon. Sed estas fakto, ke estas lamaoj, kies tuŝo sufiĉas por iun paralizi. Supozeble tio estas artifiko, kiu baziĝas sur sugestio, sed laŭ la famo kelkaj el ili pri tio povas montri konsternigajn ekzemplojn. Por ni tiaj aferoj ne estas eksterordinaraj, sed malkleraj indiĝenoj tuj pensas pri supernaturaj povoj. ĉiukaze ankaŭ ni estas senpovaj kontraŭ tiaj artifikoj kaj se ili vin en-170
-
-
-ŝlosos en unu el siaj malbenitaj monaęjoj, vi la karan sunon povos adiaŭi.”
+”Jes, tiuj simpluloj ĝin nomas fulmo, ĉar ili ne komprenas la fenomenon. Sed estas fakto, ke estas lamaoj, kies tuŝo sufiĉas por iun paralizi. Supozeble tio estas artifiko, kiu baziĝas sur sugestio, sed laŭ la famo kelkaj el ili pri tio povas montri konsternigajn ekzemplojn. Por ni tiaj aferoj ne estas eksterordinaraj, sed malkleraj indiĝenoj tuj pensas pri supernaturaj povoj. ĉiukaze ankaŭ ni estas senpovaj kontraŭ tiaj artifikoj kaj se ili vin enŝlosos en unu el siaj malbenitaj monaęjoj, vi la karan sunon povos adiaŭi.”
 
 La doktoro iom post iom incitiĝis, sed subite li sin regis.
 

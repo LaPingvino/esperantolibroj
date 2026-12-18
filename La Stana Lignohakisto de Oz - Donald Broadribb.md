@@ -628,7 +628,6 @@ ke ŝi plu amas min.”
 
 La Koro de la Stana Lignohakisto
 
-ĈAPITRO
 
 L a I m p e r i e s t r o d e l a
 
@@ -1027,7 +1026,6 @@ preparu nian veturon.”
 
 Oni Ĉirkaŭiras
 
-ĈAPITRO
 
 Vut la Vagisto dormis tiun
 
@@ -1472,7 +1470,6 @@ Pajleroj novaj fariĝas miaj.”
 
 La Lonoj de Lonio
 
-ĈAPITRO
 
 Ĉ i r k a ŭ l a v e s p e r o l a
 
@@ -2213,7 +2210,6 @@ li sekvis siajn kamaradojn laŭ la vojo.
 
 S-ino Jup, la Gigantino
 
-ĈAPITRO
 
 Kiam ili atingis la finon de
 
@@ -2818,7 +2814,6 @@ malaperis.
 
 La Magio de Jukuhuo
 
-ĈAPITRO
 
 Vut vidis tre malmulte da
 
@@ -3542,7 +3537,6 @@ bati sian nazon kiam la pordo brufermiĝis.
 
 La Punta Ŝirmvesto
 
-ĈAPITRO
 
 “Nun,” diris la Kanario, per
 
@@ -3835,7 +3829,6 @@ ekster la kastelo, liberaj iri kien ajn ili volis.
 
 La Minaco en la Arbaro
 
-ĈAPITRO
 
 “Rapidu!” kriis Polikromo la
 
@@ -4490,7 +4483,6 @@ glutis lin.”
 
 La Kverelemaj Drakoj
 
-ĈAPITRO
 
 La Verda Simio malsupreniĝis leĝere en la teron iom
 
@@ -4850,7 +4842,6 @@ Verda Simio.
 
 Tomi Hastpaŝ
 
-ĈAPITRO
 
 “Nia plej bona plano,” diris
 
@@ -5332,7 +5323,6 @@ vidis Tomin Hastpaŝon.
 
 La Ranĉo de Zingibra
 
-ĈAPITRO
 
 D u m i l i l a ŭ i r i s p a d o n
 
@@ -5789,7 +5779,6 @@ guston.”
 
 Ozma kaj Doroteo
 
-ĈAPITRO
 
 En sia grandioza palaco
 
@@ -6214,7 +6203,6 @@ karamelplantaro.
 
 La Restaŭro
 
-ĈAPITRO
 
 La Stana Strigo ululis pro
 
@@ -6760,7 +6748,6 @@ eble mi sukcesos.”
 
 La Verda Simio
 
-ĈAPITRO
 
 Nun ili eniris la domon,
 
@@ -6969,7 +6956,6 @@ niaj feamikoj rompis ĉiujn ŝiajn transformojn.”
 
 La Stanulo
 
-ĈAPITRO
 
 Al kaj Ozma kaj Doroteo
 
@@ -7445,7 +7431,6 @@ Al amikoj donas pagon.”
 
 Kapitano Batalant
 
-ĈAPITRO
 
 “Ĉu vi vere estas soldato?”
 
@@ -7725,7 +7710,6 @@ penseme.
 
 La Laborejo de Tu-Tond
 
-ĈAPITRO
 
 Necesis ne pli ol duhora
 
@@ -7981,7 +7965,6 @@ la ordono.
 
 La Stana Lignohakisto Parolas al Si
 
-ĈAPITRO
 
 La Stana Lignohakisto ĵus
 
@@ -8747,7 +8730,6 @@ dancadis sekvante ilin kiam ili rekomencis veturi.
 
 La Nevidebla Lando
 
-ĈAPITRO
 
 Ili trovis sin tiel facile kaj
 
@@ -9638,7 +9620,6 @@ kvazaŭ sunradio.
 
 Tranokte
 
-ĈAPITRO
 
 La Manĝtula Lando estas
 
@@ -9965,7 +9946,6 @@ Manĝto.
 
 La Magio de Polikromo
 
-ĈAPITRO
 
 Dum ĉi tiu mateno, kiu
 
@@ -10417,7 +10397,6 @@ al la domo de Nimi Ami.
 
 Nimi Ami
 
-ĈAPITRO
 
 Estu certa ke tiumomente
 
@@ -10822,7 +10801,6 @@ voĉo:
 
 Tra la Tunelo
 
-ĈAPITRO
 
 Ne pluvis tuj tiam, kvankam
 
@@ -11035,7 +11013,6 @@ per siaj manoj al la malaperinta Polikromo.
 
 La Kurteno Falas
 
-ĈAPITRO
 
 Nu, la cetero de la rakonto
 

@@ -1118,9 +1118,7 @@ Kaj jen li alvenos kaj parolos ŝian lingvon, estas samaĝa
 
 … kaj ne povas esti alia ebleco, li iĝos ŝia edzo …
 
-El lia lando eblis vojaĝi orienten, sed malmultaj kuraĝis. Li jam vizitis tiun orientan landon. Li memoris afa-blajn homojn, kiuj lin akceptis en komforte ekipitaj loĝ-
-
-ejetoj. En malmulta trafiko li vidis saĝan preferon al la multaj etkostaj busoj kaj tramvoj kaj sufiĉon de malnova veturilo. Li admiris la plenan okupitecon kaj la maleston
+El lia lando eblis vojaĝi orienten, sed malmultaj kuraĝis. Li jam vizitis tiun orientan landon. Li memoris afa-blajn homojn, kiuj lin akceptis en komforte ekipitaj loĝejetoj. En malmulta trafiko li vidis saĝan preferon al la multaj etkostaj busoj kaj tramvoj kaj sufiĉon de malnova veturilo. Li admiris la plenan okupitecon kaj la maleston
 
 
 de mizero, la senskandalan gazetaron, en kiu li vidis alvokon al racio, la socikritikajn lirikistojn, kiujn li konsideris pruvo de alta klerecnivelo. Li iom post iom forĝis projekton … pli intime konatiĝi kun la lando kaj, kiu scias … eble edziĝi kaj vivi tie alian vivon …
@@ -1273,9 +1271,7 @@ Neniu filozofio okupis la pensojn de Sofio Petrovna, sed ŝi estis ĝoja ŝanĝi
 
 —ĉar estas sinceraj nur sovaĝuloj kaj bestoj, se civi-lizacio enportis en la vivon tian bezonaĵon, kiel ekzemple virina virto, tie ĉi sincereco estas nekonvena …
 
-Iljlerete pikis sablon per bastono. Lubjanceva aŭskultis lin, multon ŝi ne komprenis, sed lia parolo plaĉis al ŝi. Al ŝi antaŭ ĉio plaĉis, ke kun ŝi, kun ordinara virino, talenta homo parolas pri ”saĝaj aferoj”; poste tre pla-
-
-ĉis al ŝi rigardi, kiel moviĝas la pala, viva kaj ankoraŭ kolereta, juna vizaĝo. Multon ŝi ne komprenis, sed al ŝi estis evidenta tiu ĉi bela kuraĝo de moderna homo, kun kiu ĝi ne meditante kaj neniom hezitante, decidas gravajn demandojn kaj faras definitivajn konkludojn.
+Iljlerete pikis sablon per bastono. Lubjanceva aŭskultis lin, multon ŝi ne komprenis, sed lia parolo plaĉis al ŝi. Al ŝi antaŭ ĉio plaĉis, ke kun ŝi, kun ordinara virino, talenta homo parolas pri ”saĝaj aferoj”; poste tre plaĉis al ŝi rigardi, kiel moviĝas la pala, viva kaj ankoraŭ kolereta, juna vizaĝo. Multon ŝi ne komprenis, sed al ŝi estis evidenta tiu ĉi bela kuraĝo de moderna homo, kun kiu ĝi ne meditante kaj neniom hezitante, decidas gravajn demandojn kaj faras definitivajn konkludojn.
 
 ŝi subite rimarkis, ke ŝi lin admiras, kaj ektimis.
 
@@ -1862,10 +1858,7 @@ Nun mi sentas, ke la morto proksimiĝas! Jes! Mi mortos baldaŭ! Post tempeto mi
 
 Ho, dio, ho dio …!
 
-Tiam mi ellitiĝas. Mi ŝanceliĝas ĉirkaŭe en la ĉambro. Mi ekprenas miajn vestojn. Estas kelkaj uzeblaj ĉifonoj, kuŝantaj en angulo. Tremante pro la malvarmo mi surme-115
-
-
-tas ilin. Kaj mi ŝanceliĝas tra la pordo malsupren laŭ la ŝtupoj.
+Tiam mi ellitiĝas. Mi ŝanceliĝas ĉirkaŭe en la ĉambro. Mi ekprenas miajn vestojn. Estas kelkaj uzeblaj ĉifonoj, kuŝantaj en angulo. Tremante pro la malvarmo mi surmetas ilin. Kaj mi ŝanceliĝas tra la pordo malsupren laŭ la ŝtupoj.
 
 Mi ne havas kolumon. Mi devas teni la manon ĉekole. Oni ridas pri mi, oni mokas min, kraĉas post mi. Apenaŭ mi rimarkas tion.
 

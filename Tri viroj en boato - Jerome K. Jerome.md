@@ -28,9 +28,7 @@ Antaŭvorto
 
 La ĉefa beleco de ĉi tiu libro ne estas tiom en ĝia literatu
 
-ra stilo aŭ en la amplekso kaj utileco de la informoj, kiujn ĝi donas, kiom en ĝia simpla veremo. iaj pagoj rakon-
-
-tas pri okazintaĵojn, kiuj vere okazis. Mi faris nenion alian ol kolorigi ilin; mi ne postulas por tio plian pagon. Georgo kaj
+ra stilo aŭ en la amplekso kaj utileco de la informoj, kiujn ĝi donas, kiom en ĝia simpla veremo. iaj pagoj rakontas pri okazintaĵojn, kiuj vere okazis. Mi faris nenion alian ol kolorigi ilin; mi ne postulas por tio plian pagon. Georgo kaj
 
 Harris kaj Montmorency ne estas poeziaj idealoj, sed objektoj el karno kaj sango — precipe Georgo, kiu pezas ĉirkaŭ
 
@@ -129,9 +127,7 @@ Mi sidis kaj meditis. Kia interesa kazo mi estas, mi pensis,
 
 el medicina vidpunkto, kia valora akiraĵo mi estus por la studentoj! Ne necesus al la studentoj trairi la malsanulejojn, se ili havus min. Ili bezonus nur iri ĉirkaŭ mi kaj post tio ili povus akiri la diplomon.
 
-Poste mi scivolis pri tio, kiom longe mi povos vivi. Mi provis esplori min mem. Mi palpis la pulson. Unue neniun pul-
-
-son mi povis palpi. Poste, tute subite, ĝi ŝajnis ekiri. Mi eltiris mian poŝhorloĝon kaj kontrolis la pulsobatadon. Mi kalkulis, ke ĝi batas cent kvardek sep fojojn ĉiuminute. Mi pro-
+Poste mi scivolis pri tio, kiom longe mi povos vivi. Mi provis esplori min mem. Mi palpis la pulson. Unue neniun pulson mi povis palpi. Poste, tute subite, ĝi ŝajnis ekiri. Mi eltiris mian poŝhorloĝon kaj kontrolis la pulsobatadon. Mi kalkulis, ke ĝi batas cent kvardek sep fojojn ĉiuminute. Mi pro-
 
 vis palpi la koron. Mi ne povis palpi la koron. i ĉesis bati. Mi estis certa, ke ĝi ekzistis en mi la tutan tempon, kaj ke ĝi devas ankaŭ bati, tamen mi ne povis klarigi la aferon. Mi frapetis mian tutan antaŭaĵon, de tio, kion mi nomas mia talio, ĝis la kapo kaj eĉ iomete ĉirkaŭ ambaŭ flankoj kaj iom supren
 
@@ -213,9 +209,7 @@ por gajni vivrimedojn. Ili ne sciis, kompreneble, ke mi estas
 
 malsana.
 
-Ne pilolojn oni donis al mi; vangofrapojn ili donis. Kvankam ŝajnas strange, tiuj vangofrapoj min resanigis — alme-
-
-naŭ por iom da tempo. Mi memoras, kiel tia vangofrapo pli
+Ne pilolojn oni donis al mi; vangofrapojn ili donis. Kvankam ŝajnas strange, tiuj vangofrapoj min resanigis — almenaŭ por iom da tempo. Mi memoras, kiel tia vangofrapo pli
 
 efikis sur mia hepato, kaj igis min rapide iri kaj tuj fari, kion oni volis, sen plia perdo de tempo, ol faras nun tuta skatolo
 
@@ -373,10 +367,7 @@ Oni rapidigis lin supren, apogis lin ĉe la senventa flanko
 
 kaj lasis lin tie.
 
-Dum la sekvantaj kvar tagoj li vivis simplan kaj senriproĉan vivon per sveltkapitanaj biskvitoj (mi volas diri, ke la bis-12
-
-
-kvitoj estis sveltaj, ne la kapitano) kaj sodakvo; kiam alproksimiĝis sabato, li fariĝis aroganta kaj mendis malfortan teon
+Dum la sekvantaj kvar tagoj li vivis simplan kaj senriproĉan vivon per sveltkapitanaj biskvitoj (mi volas diri, ke la biskvitoj estis sveltaj, ne la kapitano) kaj sodakvo; kiam alproksimiĝis sabato, li fariĝis aroganta kaj mendis malfortan teon
 
 kaj sekan rostpanon, kaj lunde li jam regalis sin per kokina
 
@@ -443,9 +434,7 @@ maron?
 
 vendredo.
 
-—Ho, ha … jes, — li respondis, vigliĝante; — nun mi memoras. Mi havis kapdoloron tiun posttagmezon. Kulpis la pe-
-
-klaĵo, vi komprenas. i estis la plej hontinda peklaĵo, kiun mi iam gustumis sur respektinda ŝipo. ĉu vi manĝis iom?
+—Ho, ha … jes, — li respondis, vigliĝante; — nun mi memoras. Mi havis kapdoloron tiun posttagmezon. Kulpis la peklaĵo, vi komprenas. i estis la plej hontinda peklaĵo, kiun mi iam gustumis sur respektinda ŝipo. ĉu vi manĝis iom?
 
 Koncerne min, mi eltrovis bonegan rimedon por eviti la
 
@@ -480,9 +469,7 @@ Harris diris tamen, ke al li la rivero tre plaĉos. Ankaŭ al mi
 
 ĝi tre plaĉis, kaj Harris kaj mi ambaŭ diris, ke la ideo de Georgo estas bona; ni diris tion en tono, kiu iel ŝajnis komprenigi, ke ni surpriziĝis, ke Georgo povas esti tiel inteligenta.
 
-La sola, kiu ne entuziasmiĝis pri la propono, estis Montmorency. Li neniam havas inklinon al rivero, tiu Montmoren-
-
-cy.
+La sola, kiu ne entuziasmiĝis pri la propono, estis Montmorency. Li neniam havas inklinon al rivero, tiu Montmorency.
 
 —Estas bone por vi, — li diras; — tio plaĉas al vi, sed ne al
 
@@ -549,9 +536,7 @@ la tendon, kuiras vespermanĝon kaj manĝas. Poste ni plenigas kaj bruligas gran
 
 nia interparolo, ludas ĉirkaŭ nia boato, elbabilas strangajn
 
-malnovajn rakontojn kaj sekretojn, kantas mallaŭte la malnovan infanan kanton, kiun ĝi kantas jam de jarmiloj — kan-
-
-tos ankoraŭ dum miloj da venontaj jaroj, antaŭ ol ĝia voĉo
+malnovajn rakontojn kaj sekretojn, kantas mallaŭte la malnovan infanan kanton, kiun ĝi kantas jam de jarmiloj — kantos ankoraŭ dum miloj da venontaj jaroj, antaŭ ol ĝia voĉo
 
 fariĝos raŭka kaj maljuna — kanton, pri kiu ni, kiuj jam lernis ŝati ĝian ŝanĝiĝantan vizaĝon, kiuj tiel ofte nestis sur ĝia cedanta sino, iel kredas, ke ni ĝmprenas, kvankam ni ne
 
@@ -569,9 +554,7 @@ la susurantaj arboj, ni endormiĝas sub la grandaj, trankvilaj
 
 steloj kaj sonĝas, ke la mondo jam denove estas juna — juna
 
-kaj ĉarma, kiel ĝi estis antaŭ ol la jarcentoj de ĉagreno kaj zorgo sulkigis ĝian belan vizaĝon, antaŭ ol la pekoj kaj malsa-
-
-ĝaĵoj de ĝiaj infanoj maljunigis ĝian ameman koron — ĉarma,
+kaj ĉarma, kiel ĝi estis antaŭ ol la jarcentoj de ĉagreno kaj zorgo sulkigis ĝian belan vizaĝon, antaŭ ol la pekoj kaj malsaĝaĵoj de ĝiaj infanoj maljunigis ĝian ameman koron — ĉarma,
 
 kia ĝi estis en tiu pasinta tempo, kiam ĝi, nova patrino, vartis nin, siajn infanojn, sur sia profunda brusto — antaŭ ol la artifikoj de la ŝminkita civilizacio delogis nin for de ĝiaj ka-resemaj brakoj kaj la venenitaj mokridoj de artefariteco igis
 
@@ -581,9 +564,7 @@ Harris diris:
 
 —Kion fari, kiam pluvas?
 
-Oni neniam povas entuziasmigi Harris. Nenia poezio troviĝas en Harris — nenia sovaĝa sopiro al la neatingeblo. Har-
-
-ris neniam ploras, mem ne scias kial. Se la okuloj de Harris
+Oni neniam povas entuziasmigi Harris. Nenia poezio troviĝas en Harris — nenia sovaĝa sopiro al la neatingeblo. Harris neniam ploras, mem ne scias kial. Se la okuloj de Harris
 
 pleniĝas de larmoj, vi povas veti, ke Harris ĵus manĝis krudajn cepojn, aŭ ke li ŝutis tro da spicsaŭco sur sian kotleton.
 
@@ -591,9 +572,7 @@ Se vi starus nokte apud la marbordo kun Harris kaj dirus:
 
 —Aŭskultu! ĉu vi ne aŭdas? ĉu tio estas nur la virinoj de
 
-la maro kantantaj profunde sub la ondantaj akvoj, aŭ malĝojaj fantomoj funebre prikantantaj blankajn kadavrojn, te-
-
-natajn de algoj? — Harris kaptus vian brakon kaj dirus:
+la maro kantantaj profunde sub la ondantaj akvoj, aŭ malĝojaj fantomoj funebre prikantantaj blankajn kadavrojn, tenatajn de algoj? — Harris kaptus vian brakon kaj dirus:
 
 —Mi scias, kio estas al vi, maljuna knabo; vi malvarmumas.
 
@@ -622,9 +601,7 @@ Estas vespero. Vi estas malsekega, en la boato troviĝas du
 
 coloj da akvo kaj nenio estas seka. Vi trovas sur la bordo lokon, kiu ne estas same pluvplena kiel aliaj lokoj, kiujn vi jam vidis, kaj vi albordiĝas kaj pene eltiras la tendon kaj du el vi komencas ĝin starigi.
 
-i estas tute malseka kaj peza kaj balanciĝas malfirme, falas sur vin, alkroĉiĝas al via kapo kaj frenezigas vin. Pluvegas konstante la tutan tempon. Starigi tendon estas sufiĉe malfacile eĉ en senpluva vetero; en pluva la laboro fariĝas herku-
-
-lesa. Anstataŭ vin helpi ŝajnas, ke la alia viro simple arlekenas. uste kiam via flanko estas bone fiksita, li tiregas de sia flanko kaj malbonigas ĉion.
+i estas tute malseka kaj peza kaj balanciĝas malfirme, falas sur vin, alkroĉiĝas al via kapo kaj frenezigas vin. Pluvegas konstante la tutan tempon. Starigi tendon estas sufiĉe malfacile eĉ en senpluva vetero; en pluva la laboro fariĝas herkulesa. Anstataŭ vin helpi ŝajnas, ke la alia viro simple arlekenas. uste kiam via flanko estas bone fiksita, li tiregas de sia flanko kaj malbonigas ĉion.
 
 —He! kion vi faraĉas? — vi krias.
 
@@ -690,9 +667,7 @@ liajn mallaŭtajn kriojn de sub via lito. ĉar vi intencas ĉiuokaze vendi vian 
 
 dekstren kaj maldekstren per brakoj kaj kruroj kaj krias plengorĝe la tutan tempon, fine io cedas kaj vi trovas vian kapon
 
-en la freŝa aero. Du futojn for vi malklare rimarkas duonvestitan kanajlon, kiu atendas por vin mortigi, kaj vi vin prepa-
-
-ras por ĝismorta batalo kontraŭ li, kiam vi konstatas, ke tio
+en la freŝa aero. Du futojn for vi malklare rimarkas duonvestitan kanajlon, kiu atendas por vin mortigi, kaj vi vin preparas por ĝismorta batalo kontraŭ li, kiam vi konstatas, ke tio
 
 estas Jim.
 
@@ -708,22 +683,16 @@ Tiam vi ambaŭ laŭtigas la voĉon kaj krias ”Bill!”, la tero sub vi leviĝa
 
 —Movu vin for de mia kapo!
 
-Bill trabatas sian vojon eksteren, kotkovrita, surtretita ruinaĵo, kaj kun nenecese batalema humoro, evidente kredan-
-
-ta, ke la tutan aferon oni okazigis intence.
+Bill trabatas sian vojon eksteren, kotkovrita, surtretita ruinaĵo, kaj kun nenecese batalema humoro, evidente kredanta, ke la tutan aferon oni okazigis intence.
 
 
-La sekvan matenon vi ĉiuj estas mutaj pro severa malvarmumo, kiun vi akiris en la nokto; krome, vi sentas vin kver-
-
-elemaj kaj vi blasfemas unu al alia per raŭkaj flustroj dum la tuta tempo de la matenmanĝo.
+La sekvan matenon vi ĉiuj estas mutaj pro severa malvarmumo, kiun vi akiris en la nokto; krome, vi sentas vin kverelemaj kaj vi blasfemas unu al alia per raŭkaj flustroj dum la tuta tempo de la matenmanĝo.
 
 Ni tial decidis, ke dum helaj noktoj ni tendumos; ke ni eniros hotelojn, gastejojn, kaj trinkejojn kiel respektindaj homoj, kiam pluvos aŭ kiam ni sentos inklinon al ŝanĝo.
 
 Montmorency ĉi tiun kompromison salutis kun forta aprobo. Lin la romantika soleco ne ĝojigas. Donu al li ion bruan;
 
-se ĝi estas iomete vulgara, des pli gaje. Rigardante al Montmorency vi povas kredi, ke li estas anĝelo sendita en la mon-
-
-don pro kaŭzo kaŝita al la homaro en formo de malgranda
+se ĝi estas iomete vulgara, des pli gaje. Rigardante al Montmorency vi povas kredi, ke li estas anĝelo sendita en la mondon pro kaŭzo kaŝita al la homaro en formo de malgranda
 
 vulphundo. Lia mieno kvazaŭ diras: ”Kia malbona mondo
 
@@ -745,17 +714,11 @@ tenas sovaĝan hundon libera, kiu lin enkarcerigis en lia propra barako, kie li 
 
 meti la nazon ekster la pordon; mi eksciis, ke la kardenisto,
 
-sen mia scio, gajnis tridek ŝilingojn, kiam li vetis pri lia rapideco en la mortigo de ratoj; tiam mi komencis pensi, ke su-
+sen mia scio, gajnis tridek ŝilingojn, kiam li vetis pri lia rapideco en la mortigo de ratoj; tiam mi komencis pensi, ke supozeble oni lasos lin resti sur la tero iom pli longe.
 
-pozeble oni lasos lin resti sur la tero iom pli longe.
+Atendi apud stalo kaj kolekti bandon de la plej aĉaj hundoj troveblaj en la urbo kaj marŝi fronte de ili tra la domaĉaroj por batali kontraŭ aliaj aĉaj hundoj, jen ideo de Montmorency pri la vivo; li do, kiel mi jam diris, donis al la propono pri gastejoj kaj trinkejoj kaj hoteloj sian plej emfazan apro-bon.
 
-Atendi apud stalo kaj kolekti bandon de la plej aĉaj hundoj troveblaj en la urbo kaj marŝi fronte de ili tra la domaĉaroj por batali kontraŭ aliaj aĉaj hundoj, jen ideo de Montmo-
-
-rency pri la vivo; li do, kiel mi jam diris, donis al la propono pri gastejoj kaj trinkejoj kaj hoteloj sian plej emfazan apro-bon.
-
-Kiam tiel solviĝis je ĉies kontentiĝo la aranĝoj pri dormado, restis por diskuti nur, kion ni kunprenu; tion ni komen-
-
-cis argumenti, kiam Harris diris, ke li havis jam sufiĉe da ora-torado por unu nokto kaj proponis, ke ni ĉiuj eliru kaj feliĉiĝu.
+Kiam tiel solviĝis je ĉies kontentiĝo la aranĝoj pri dormado, restis por diskuti nur, kion ni kunprenu; tion ni komencis argumenti, kiam Harris diris, ke li havis jam sufiĉe da ora-torado por unu nokto kaj proponis, ke ni ĉiuj eliru kaj feliĉiĝu.
 
 Li diris, ke li trovis ejon apud la placo, kie oni vere povas havigi guton da trinkinda irlanda viskio.
 
@@ -765,9 +728,7 @@ kiam mi konas lin); ĉar mi havis antaŭsenton, ke iomete da
 
 varma viskio kun citrontranĉaĵo bonefikos al mia malsano,
 
-laŭ komuna interkonsento la debato prokrastiĝis ĝis la sekvanta nokto kaj la kunvenintaro surmetis la ĉapelojn kaj eli-
-
-ris.
+laŭ komuna interkonsento la debato prokrastiĝis ĝis la sekvanta nokto kaj la kunvenintaro surmetis la ĉapelojn kaj eliris.
 
 
 ĉapitro III
@@ -786,9 +747,7 @@ kaj prepari niajn planojn. Harris diris:
 
 — Antaŭ ĉio ni devas decidi, kion kunpreni. Nu, J., prenu
 
-paperpeceton kaj skribu. Georgo, prenu katalogon de nutraĵvendistaĵoj, kaj iu donu al mi peceton da krajono kaj mi skri-
-
-bos nian liston.
+paperpeceton kaj skribu. Georgo, prenu katalogon de nutraĵvendistaĵoj, kaj iu donu al mi peceton da krajono kaj mi skribos nian liston.
 
 Jen la kutima Harris — tuj preta alpreni sur sin la tutan
 
@@ -868,9 +827,7 @@ la alia, kaj ordonas al ni deiri. Li prenas la mezurilon kaj re-mezuras kaj trov
 
 unu coloj kaj tri okonoj for de la angulo, penas kalkuli tion en la kapo kaj freneziĝas.
 
-Ni ĉiuj penas kalkuli tion en la kapo kaj ĉiuj alvenas al malsamaj konkludoj kaj mokridas unu la alian. En la ĝenerala tu-
-
-multo la originala numero forgesiĝis kaj onklo Podger devas
+Ni ĉiuj penas kalkuli tion en la kapo kaj ĉiuj alvenas al malsamaj konkludoj kaj mokridas unu la alian. En la ĝenerala tumulto la originala numero forgesiĝis kaj onklo Podger devas
 
 remezuri.
 
@@ -915,9 +872,7 @@ nova truo estas farata; ĉirkaŭ noktomezo la pentraĵo pendas
 
 —Jen, — li diras, peze deiras de la seĝo sur la piedkalojn de
 
-la domlaboristino kaj rigardas kun evidenta fiero sian fuŝlaboron. — Jen, iuj homoj venigus metiiston por fari tian baga-
-
-telaĵon!
+la domlaboristino kaj rigardas kun evidenta fiero sian fuŝlaboron. — Jen, iuj homoj venigus metiiston por fari tian bagatelaĵon!
 
 Harris fariĝos ekzakte tia viro, kiam li estos plenkreska,
 
@@ -962,9 +917,7 @@ simila al la fera krono de la krimulo de la antikva tempo, ŝanĝiĝas kaj sveni
 
 Jen aro da senutilaĵoj, amiko — tuta senutilaĵaro! Forĵetu
 
-ĝin. i tiel pezigas la boaton, ke vi preskaŭ svenas tirante la remilojn. i tiel ŝarĝas ĝin kaj igas ĝian direktadon tiel danĝera, ke vi neniam eĉ momenton estas libera de maltrankvi-
-
-lo kaj zorgemo, neniam akiras momenton por revplena mallaboremo — neniun tempon vi havas por rigardi la ventajn
+ĝin. i tiel pezigas la boaton, ke vi preskaŭ svenas tirante la remilojn. i tiel ŝarĝas ĝin kaj igas ĝian direktadon tiel danĝera, ke vi neniam eĉ momenton estas libera de maltrankvilo kaj zorgemo, neniam akiras momenton por revplena mallaboremo — neniun tempon vi havas por rigardi la ventajn
 
 ombrojn flugantaj malpeze super la malprofundaĵoj, aŭ la
 
@@ -982,9 +935,7 @@ kaj simplaj plezuroj, unu-du amikoj indaj de la nomo, iu por
 
 ami kaj iu por esti amata; kato, hundo, kaj unu-du pipoj, sufiĉe da manĝo kaj sufiĉe da vestoj, kaj iom pli ol sufiĉe da trin-kaĵoj; ĉar soifo estas danĝera.
 
-Tiam vi trovos, ke estas pli facile tiri la boaton, kaj ke ĝi ne tiel emas renversiĝi kaj ke ne multe gravas, eĉ se ĝi renversiĝos; bona, simpla komercaĵo toleros akvon. Vi havos tempon ne nur por labori, sed ankaŭ por pensi; tempon por en-
-
-suĉi la sunbrilon de la vivo, tempon por aŭskulti la ĉielan muzikon, kiun la vento de Dio sonigas el la homaj korkordoj ĉirkaŭ ni — tempon por …
+Tiam vi trovos, ke estas pli facile tiri la boaton, kaj ke ĝi ne tiel emas renversiĝi kaj ke ne multe gravas, eĉ se ĝi renversiĝos; bona, simpla komercaĵo toleros akvon. Vi havos tempon ne nur por labori, sed ankaŭ por pensi; tempon por ensuĉi la sunbrilon de la vivo, tempon por aŭskulti la ĉielan muzikon, kiun la vento de Dio sonigas el la homaj korkordoj ĉirkaŭ ni — tempon por …
 
 Mi pardonpetas, vere. Mi tute forgesis.
 
@@ -1007,9 +958,7 @@ Georgo diris, ke en tiu kazo ĉiu el ni devos kunpreni tapiŝeton, lampon, iom d
 
 dentobroson (por ĉiu), lavvazon, iom da dentopulvoro, ilaron
 
-por sin razi kaj paron da grandaj viŝtukoj por banado. Mi rimarkas, ke homoj ĉiam faras gigantajn preparojn por sinba-
-
-nado, kiam ili estas irontaj ien proksime de akvo, sed ke ili ne multe sin banas, kiam ili estas tie.
+por sin razi kaj paron da grandaj viŝtukoj por banado. Mi rimarkas, ke homoj ĉiam faras gigantajn preparojn por sinbanado, kiam ili estas irontaj ien proksime de akvo, sed ke ili ne multe sin banas, kiam ili estas tie.
 
 Same okazas, kiam mi iras al la marbordo. Kiam mi pripensas la aferon en Londono, mi ĉiam nepre intencas ellitiĝi frue ĉiumatene kaj bani min en la maro antaŭ la matenmanĝo, kaj
 
@@ -1056,9 +1005,7 @@ Mi saltetiras for, vestas min kaj rampas al la domo, kie mi
 
 devas ŝajnigi, ke ĉio ĉi plaĉis al mi.
 
-En la nuna kazo ni ĉiuj parolis, kvazaŭ ni estus farontaj ĉiumatene longan naĝadon. Georgo diris, ke estas agrable ve-
-
-kiĝi en boato en freŝa mateno kaj ensalti en la diafanan riveron. Harris diris, ke nenio donas pli bonan apetiton ol naĝado antaŭ matenmanĝo. Li diris, ke tio ĉiam donas al li bonan
+En la nuna kazo ni ĉiuj parolis, kvazaŭ ni estus farontaj ĉiumatene longan naĝadon. Georgo diris, ke estas agrable vekiĝi en boato en freŝa mateno kaj ensalti en la diafanan riveron. Harris diris, ke nenio donas pli bonan apetiton ol naĝado antaŭ matenmanĝo. Li diris, ke tio ĉiam donas al li bonan
 
 apetiton. Georgo diris, ke se tio igos Harris manĝi pli ol Harris manĝas kutime, li protestos kontraŭ la propono, ke Harris
 
@@ -1108,9 +1055,7 @@ Poste ni priparolis la demandon pri manĝo. Georgo diris:
 
 —Ni komencu per la matenmanĝo — (Georgo estas tiel
 
-praktika). — Nu, por matenmanĝo ni bezonos paton — (Harris diris, ke ĝi estas nedigestebla; sed ni petis lin ne esti azeno kaj Georgo daŭrigis) — tepoton kaj kaserolon, kaj metilal-
-
-koholan forneton.
+praktika). — Nu, por matenmanĝo ni bezonos paton — (Harris diris, ke ĝi estas nedigestebla; sed ni petis lin ne esti azeno kaj Georgo daŭrigis) — tepoton kaj kaserolon, kaj metilalkoholan forneton.
 
 —Ja ne petrolon, — diris Georgo, kun signifoplena rigardo;
 
@@ -1135,9 +1080,7 @@ la lunradioj havis fakte odoron de petrolo.
 
 ĉe Marlow ni penis liberiĝi de ĝi. Ni lasis la boaton apud
 
-la ponto kaj promenis tra la urbo por nin savi de ĝi, sed ĝi nin postsekvis. La tuta urbo pleniĝis de petrolo. Ni pasis la preĝejan korton kaj ŝajnis, kvazaŭ la homojn oni estus enterigin-
-
-taj en petrolo. La ĉefa strato odoraĉis pro petrolo; ni miris, ke homoj povas loĝi tie. Ni marŝis mejlon post mejlo en la direkto de Birmingham; sed senefike, ĉar la kamparo estis trempita
+la ponto kaj promenis tra la urbo por nin savi de ĝi, sed ĝi nin postsekvis. La tuta urbo pleniĝis de petrolo. Ni pasis la preĝejan korton kaj ŝajnis, kvazaŭ la homojn oni estus enterigintaj en petrolo. La ĉefa strato odoraĉis pro petrolo; ni miris, ke homoj povas loĝi tie. Ni marŝis mejlon post mejlo en la direkto de Birmingham; sed senefike, ĉar la kamparo estis trempita
 
 en petrolo.
 
@@ -1157,15 +1100,11 @@ estas sufiĉe malbona. Vi manĝas metilitan pasteĉon kaj metilitan kukon. Tamen
 
 korpo estas pli saniga ol petrolo.
 
-Por la aliaj matenmanĝaĵoj Georgo proponis ovojn kaj lardon, kiuj estas facile kuireblaj, malvarman viandon, teon, bu-
-
-terpanon kaj konfitaĵon. Por lunĉo, li diris, ni povos havi bis-kvitojn, malvarman viandon, buterpanon kaj konfitaĵon —
+Por la aliaj matenmanĝaĵoj Georgo proponis ovojn kaj lardon, kiuj estas facile kuireblaj, malvarman viandon, teon, buterpanon kaj konfitaĵon. Por lunĉo, li diris, ni povos havi bis-kvitojn, malvarman viandon, buterpanon kaj konfitaĵon —
 
 sed neniun fromaĝon. Fromaĝo, same kiel petrolo, tro trudas
 
-sin. i deziras por si la tutan boaton. i trairas la korbegon kaj donas al ĉio alia fromaĝan guston. Vi ne scias, ĉu vi manĝas pomtorton aŭ kolbason, aŭ fragojn kaj kremon. ĉio ŝaj-
-
-nas fromaĝo. Tro da odoro enestas en fromaĝo.
+sin. i deziras por si la tutan boaton. i trairas la korbegon kaj donas al ĉio alia fromaĝan guston. Vi ne scias, ĉu vi manĝas pomtorton aŭ kolbason, aŭ fragojn kaj kremon. ĉio ŝajnas fromaĝo. Tro da odoro enestas en fromaĝo.
 
 Mi memoras pri amiko mia, kiu aĉetis du fromaĝojn en Liverpool. Bonegaj fromaĝoj ili estis, maturaj kaj molaj, kun
 
@@ -1246,9 +1185,7 @@ en la brakojn de la viro post si; ili ĉiuj venas ekflari kaj poste duonsvene fo
 
 la prezdiferencon kaj veturas unuaklase.
 
-El Euston mi portis la fromaĝojn al la domo de mia amiko. Kiam lia edzino eniris la ĉambron, ŝi ĉirkaŭflaris dum mo-
-
-mento. Tiam ŝi diris:
+El Euston mi portis la fromaĝojn al la domo de mia amiko. Kiam lia edzino eniris la ĉambron, ŝi ĉirkaŭflaris dum momento. Tiam ŝi diris:
 
 —Kio estas? Kaŝu nenion!
 
@@ -1332,17 +1269,13 @@ konvinkita, ke Georgo pravis, ĝin rifuzante.
 
 —Temanĝon ni ne bezonos, — diris Georgo (ĉe tio la vizaĝo
 
-de Harris malgajiĝis), — sed ni havos je la sepa bonan, plenan, grandiozan manĝon — ĉefmanĝon, temanĝon kaj ves-
-
-permanĝon kunigintajn.
+de Harris malgajiĝis), — sed ni havos je la sepa bonan, plenan, grandiozan manĝon — ĉefmanĝon, temanĝon kaj vespermanĝon kunigintajn.
 
 Harris pligajiĝis. Georgo proponis pasteĉojn kaj tortojn,
 
 malvarman viandon, tomatojn, fruktojn kaj legomojn. Por
 
-trinki ni kunprenis ian mirindan algluiĝeman miksaĵon faritan de Harris, kiun oni miksas kun akvo kaj nomas limona-
-
-do; multe da teo; botelon da viskio, por la kazo, kiel diris Georgo, ke ni renversiĝus.
+trinki ni kunprenis ian mirindan algluiĝeman miksaĵon faritan de Harris, kiun oni miksas kun akvo kaj nomas limonado; multe da teo; botelon da viskio, por la kazo, kiel diris Georgo, ke ni renversiĝus.
 
 ŝajnis al mi, ke Georgo tro multe aludas al eventuala renversiĝo. Tio ne ŝajnis al mi la taŭga humoro por entrepreni
 
@@ -1383,9 +1316,7 @@ la laboron kaj ke Harris kaj Georgo laboru sub mia direktado, dum mi ĝoje ilin 
 
 lasu al mi fari tion!” ,,Jen sufiĉe simpla!” — fakte ilin instru-ante, kiel oni povus diri. La aplombo de ilia akcepto min incitis. Nenio incitas min pli ol vidi aliajn sidi ĉirkaŭe kaj fari nenion, dum mi laboras.
 
-Foje mi loĝis kun viro, kiu tiamaniere min furiozigis. Li kutimis kuŝi sur la sofo kaj dum horoj rigardi min, dum mi la-
-
-boris, sekvante min per la okuloj, kien ajn mi iris en la ĉambro. Li diris, ke vere gojigas lin vidi, kiel mi fuŝagas. Li diris, ke tio igas lin senti, ke la vivo ne estas vana sonĝo, tra kiu oni gapas kaj oscedas, sed nobla tasko, plena de devoj kaj severa laboro. Li diris, ke nun li ofte scivolas, kiel li povis elteni antaŭ ol li min renkontis, kaj neniam havis iun por rigardi,
+Foje mi loĝis kun viro, kiu tiamaniere min furiozigis. Li kutimis kuŝi sur la sofo kaj dum horoj rigardi min, dum mi laboris, sekvante min per la okuloj, kien ajn mi iris en la ĉambro. Li diris, ke vere gojigas lin vidi, kiel mi fuŝagas. Li diris, ke tio igas lin senti, ke la vivo ne estas vana sonĝo, tra kiu oni gapas kaj oscedas, sed nobla tasko, plena de devoj kaj severa laboro. Li diris, ke nun li ofte scivolas, kiel li povis elteni antaŭ ol li min renkontis, kaj neniam havis iun por rigardi,
 
 dum tiu laboras.
 
@@ -1488,9 +1419,7 @@ Tiam Georgo iris malantaŭ Harris kaj ekvidis ĝin.
 
 Ili sukcesis ĝin forigi, kaj enpakis ĝin en la tekruĉon.
 
-En ĉion kompreneble enmiksiĝis Montmorency. La vivambicio de Montmorency estas malhelpi ĉiujn kaj igi ilin blas-
-
-femi al li. Se li povas enpremiĝi ien, ĝuste kie oni lin ne deziras, kaj fariĝi perfekta ĝenaĵo, furiozigi la homojn kaj igi ilin ĵeti objektojn al lia kapo, tiam li sentas, ke li ne malbone pasigis la tagon.
+En ĉion kompreneble enmiksiĝis Montmorency. La vivambicio de Montmorency estas malhelpi ĉiujn kaj igi ilin blasfemi al li. Se li povas enpremiĝi ien, ĝuste kie oni lin ne deziras, kaj fariĝi perfekta ĝenaĵo, furiozigi la homojn kaj igi ilin ĵeti objektojn al lia kapo, tiam li sentas, ke li ne malbone pasigis la tagon.
 
 Kaŭzi, ke iu falpuŝiĝu kaj lin malbenu senĉese dum horo,
 
@@ -1661,9 +1590,7 @@ super la Mezaj Graflandoj (Londono kaj la Kanalo). La barometro falas.
 
 Mi opinias, ke el ĉiuj sensencaj, incitemaj malsaĝaĵoj, kiuj
 
-nin turmentas, ĉi tiu friponaĵo pri vetera prognozo estas preskaŭ la plej ĉagrena. i prognozas ĝuste tion, kio okazis hie-
-
-raŭ aŭ antaŭhieraŭ kaj ekzakte la malon de tio, kio okazos
+nin turmentas, ĉi tiu friponaĵo pri vetera prognozo estas preskaŭ la plej ĉagrena. i prognozas ĝuste tion, kio okazis hieraŭ aŭ antaŭhieraŭ kaj ekzakte la malon de tio, kio okazos
 
 hodiaŭ.
 
@@ -1671,17 +1598,13 @@ Mi memoras, kiel mia libertempo en la malfrua aŭtuno
 
 estis iun fojon tute fuŝita pro tio, ke ni tro atentis la veteran raporton en la loka ĵurnalo. ”Pluvegojn kun fulmotondroj oni
 
-antaŭdiras por hodiaŭ”, ĝi anoncis iun lundon, kaj ni tial rezignis nian piknikon kaj restis hejme la tutan tagon, atendan-
-
-te la pluvon. Preter la domo homoj pasadis, vojaĝante plejeble gaje en veturiletoj kaj kaleŝoj, la suno brilis kaj eĉ ne unu nubo videblis.
+antaŭdiras por hodiaŭ”, ĝi anoncis iun lundon, kaj ni tial rezignis nian piknikon kaj restis hejme la tutan tagon, atendante la pluvon. Preter la domo homoj pasadis, vojaĝante plejeble gaje en veturiletoj kaj kaleŝoj, la suno brilis kaj eĉ ne unu nubo videblis.
 
 —Ha! — ni diris, rigardante ilin tra la fenestro, — ili revenos tute malsekaj!
 
 Ni ridis en ni, pensante kiel malsekaj ili fariĝos, revenis en la ĉambron, ekbruligis fajron, havigis librojn kaj ordigis niajn specimenojn de algoj kaj kardikonkoj. Je la dekdua, kiam la
 
-suno brilis plenplene en la ĉambron, la varmego fariĝis netolerebla kaj ni scivolis, kiam komenciĝos tiuj pluvegoj kaj in-
-
-termitaj fulmotondroj.
+suno brilis plenplene en la ĉambron, la varmego fariĝis netolerebla kaj ni scivolis, kiam komenciĝos tiuj pluvegoj kaj intermitaj fulmotondroj.
 
 
 —Ha! ili venos en la posttagmezo, vi vidos, — ni diris unu
@@ -1706,9 +1629,7 @@ heliĝanta tago, multe da varmo”, ni nin vestis per malpezaj
 
 vestaĵoj kaj eliris, kaj duonhoron post la ekiro komenciĝis
 
-pluvego kaj leviĝis akre malvarma vento, ambaŭ daŭris senĉese la tutan tagon, ni revenis hejmen plenaj de malvarmu-
-
-mo kaj reŭmatismo kaj enlitiĝis.
+pluvego kaj leviĝis akre malvarma vento, ambaŭ daŭris senĉese la tutan tagon, ni revenis hejmen plenaj de malvarmumo kaj reŭmatismo kaj enlitiĝis.
 
 La vetero estas afero tute preter mia kompreno. Neniam
 
@@ -1744,9 +1665,7 @@ a antaŭtagmeze hieraŭ kaj la alia flanko por la 10-a antaŭtagmeze hodiaŭ; se
 
 Vi devas ĝin ĝustigi laŭ la marnivelo, kaj ŝanĝi al Fahrenheit, kaj eĉ tiam mi ne konas la solvon.
 
-Sed kiu volas antaŭkoni la veteron? i estas sufiĉe malbona, kiam ĝi venas, eĉ sen la malĝojo de la antaŭkono. Nia ŝa-
-
-tata profeto estas la maljunulo, kiu en speciale malbela mateno de iu tago, kiam ni speciale deziras, ke estu bela vetero,
+Sed kiu volas antaŭkoni la veteron? i estas sufiĉe malbona, kiam ĝi venas, eĉ sen la malĝojo de la antaŭkono. Nia ŝatata profeto estas la maljunulo, kiu en speciale malbela mateno de iu tago, kiam ni speciale deziras, ke estu bela vetero,
 
 
 ĉirkaŭrigardas la horizonton per speciale scianta okulo kaj
@@ -1787,9 +1706,7 @@ super Suda Eŭropo”, kaj ”premo pliiĝanta”; do, trovante, ke li ne povas 
 
 kaj foriris.
 
-Poste Harris kaj mi, finmanĝinte la kelkajn manĝaĵojn restintajn sur la tablo, pene portis nian pakaĵaron sur la por-
-
-doŝtupon kaj atendis fiakron.
+Poste Harris kaj mi, finmanĝinte la kelkajn manĝaĵojn restintajn sur la tablo, pene portis nian pakaĵaron sur la pordoŝtupon kaj atendis fiakron.
 
 Kolektita, nia pakajaro ŝajnis granda amaso. Estis valizo kaj
 
@@ -1852,9 +1769,7 @@ kiel al la fianĉo; dum la malpli junaj kaj pli pensemaj inter la popolamaso ink
 
 Fine aperis malplena fiakro (en la strato kutime, kaj kiam
 
-oni ne bezonas ilin, preterpasas malplenaj fiakroj po tri ĉiuminute, rampas ĉirkaŭen kaj malhelpas la iradon), ni enpa-
-
-kis nin kaj niajn apartenaĵojn, elĵetis paron da amikoj de
+oni ne bezonas ilin, preterpasas malplenaj fiakroj po tri ĉiuminute, rampas ĉirkaŭen kaj malhelpas la iradon), ni enpakis nin kaj niajn apartenaĵojn, elĵetis paron da amikoj de
 
 Montmorency, kiuj evidente ĵuris, ke ili lin neniam forlasos,
 
@@ -1883,13 +1798,9 @@ rekurba al Windsor, sed ili estis certaj, ke ĝi ne estas la vagonaro al Kingsto
 
 Poste nia portisto diris, ke li kredas, ke ĝi estas sur la altnivela perono; li diris, ke li kredas, ke li rekonas la vagonaron.
 
-Ni do iris al la altnivela perono, parolis kun la lokomotivestro kaj demandis lin, ĉu li iras al Kingston. Tiu diris, ke li ne povas esti certa, kompreneble, sed li emas kredi, ke jes. ĉiukaze, se li ne estas la 11.05 por Kingston, li diris, ke li estas sufiĉe certa, ke li estas la 9.32 por Virginia Water, aŭ la antaŭ-
+Ni do iris al la altnivela perono, parolis kun la lokomotivestro kaj demandis lin, ĉu li iras al Kingston. Tiu diris, ke li ne povas esti certa, kompreneble, sed li emas kredi, ke jes. ĉiukaze, se li ne estas la 11.05 por Kingston, li diris, ke li estas sufiĉe certa, ke li estas la 9.32 por Virginia Water, aŭ la antaŭtagmeza ekspreso je la 10-a por Isle of Wight, aŭ ie en tiu
 
-tagmeza ekspreso je la 10-a por Isle of Wight, aŭ ie en tiu
-
-direkto, kaj ke ni ĉiuj scios, kiam ni alvenos. Ni ŝovis duonkronon en lian manon kaj petis, ke li estu la 11.05 por Kings-
-
-ton.
+direkto, kaj ke ni ĉiuj scios, kiam ni alvenos. Ni ŝovis duonkronon en lian manon kaj petis, ke li estu la 11.05 por Kingston.
 
 —Sur ĉi tiu fervojo neniu iam scios, — ni diris, — kio vi
 
@@ -1929,9 +1840,7 @@ Instruaj vortoj pri skulptitaj kverkaloj kaj la vivo ĝenerale — La malfeliĉa
 
 Mi forgesas, ke mi direktas — Interesa rezulto — La labirinto de Hampton Court — Harris kiel gvidanto
 
-Estis belega mateno en malfrua printempo aŭ frua somero, nomu ĝin kiel vi volas, kiam la delikata brilo de her-
-
-bo kaj folio ŝanĝiĝas al pli profunda verdo; la jaro ŝajnas kiel bela junulino, tremanta pro nekonataj, vekiĝantaj pulsoj sur
+Estis belega mateno en malfrua printempo aŭ frua somero, nomu ĝin kiel vi volas, kiam la delikata brilo de herbo kaj folio ŝanĝiĝas al pli profunda verdo; la jaro ŝajnas kiel bela junulino, tremanta pro nekonataj, vekiĝantaj pulsoj sur
 
 la sojlo de la viriniĝo.
 
@@ -1956,9 +1865,7 @@ kiel Elizabeto en posta tempo; krom tio, ke li estis pli respektinda ol la bona 
 
 La trinkejojn fervore amis la Virga Reĝino de Anglujo. Ne
 
-troviĝas eĉ unu trinkejo kun ia ĉarmo, en la limo de dek mejloj de Londono, kiun ŝi iam ne vizitis, aŭ restis en ĝi, aŭ tranoktis. Mi nun scivolas, se Harris, ni diru, ŝanĝus sian vivmanieron kaj fariĝus ĉefministro kaj mortus, ĉu oni metus elpen-
-
-daĵojn super la trinkejojn, kiujn li vizitis: ”En ĉi tiu domo Harris trinkis glason da biero”, ”ĉi tie Harris trinkis dufoje malvarman skotan viskion en la somero de 1888”, ”Oni elĵetis
+troviĝas eĉ unu trinkejo kun ia ĉarmo, en la limo de dek mejloj de Londono, kiun ŝi iam ne vizitis, aŭ restis en ĝi, aŭ tranoktis. Mi nun scivolas, se Harris, ni diru, ŝanĝus sian vivmanieron kaj fariĝus ĉefministro kaj mortus, ĉu oni metus elpendaĵojn super la trinkejojn, kiujn li vizitis: ”En ĉi tiu domo Harris trinkis glason da biero”, ”ĉi tie Harris trinkis dufoje malvarman skotan viskion en la somero de 1888”, ”Oni elĵetis
 
 Harris de ĉi tie en ”.
 
@@ -2065,9 +1972,7 @@ Nu, tiu knabo havis la kutimon malsaniĝi ĉirkaŭ du fojojn
 
 la limo de dek mejloj de li troviĝis ia malsano, ĝi kaptis lin kaj kaptis forte. Li malsanis pro bronkito en somermezo kaj pro
 
-fojnofebro je kristnasko. Post sesmonata periodo de senpluvo, lin sternis la reŭmatisma febro; li iris promeni en novem-
-
-bra nebulo kaj revenis kun sunfrapo.
+fojnofebro je kristnasko. Post sesmonata periodo de senpluvo, lin sternis la reŭmatisma febro; li iris promeni en novembra nebulo kaj revenis kun sunfrapo.
 
 lun jaron oni anestezis la kompatindan knabon kaj eltiris
 
@@ -2076,9 +1981,7 @@ lun jaron oni anestezis la kompatindan knabon kaj eltiris
 
 pro dentodoloro, kiu tamen poste fariĝis neŭralgio kaj oreldoloro. Li neniam estis sen malvarmumo, krom unufoje dum
 
-naŭ semajnoj, kiam li havis skarlatinon; li ĉiam havis frostabscesojn. Dum la granda ˛olera paniko de 1871, nia najba-
-
-raro estis rimarkinde ŝirmita kontraŭ la malsano. Estis konata nur unu kazo en la tuta paro˛o: tiu kazo estis la juna Stivvings.
+naŭ semajnoj, kiam li havis skarlatinon; li ĉiam havis frostabscesojn. Dum la granda ˛olera paniko de 1871, nia najbararo estis rimarkinde ŝirmita kontraŭ la malsano. Estis konata nur unu kazo en la tuta paro˛o: tiu kazo estis la juna Stivvings.
 
 Kiam li estis malsana, li devis resti en la lito kaj manĝi kokidaĵon kaj laktovaĵojn kaj varmejajn vinberojn; kuŝante tie,
 
@@ -2107,9 +2010,7 @@ estis vulgaraj ĉiutagaj domaĵoj; la rozkoloraj paŝtistoj kaj flavaj paŝtisti
 
 donis al la infano por suĉi, kiam ĝi ploris.
 
-ĉu same estos estonte? ĉu la alte taksitaj trezoroj de la hodiaŭo ĉiam estos la malmultekostaj bagatelaĵoj de la antaŭ-
-
-hieraŭo? ĉu la vicoj de niaj desegne koloritaj servicoj estos
+ĉu same estos estonte? ĉu la alte taksitaj trezoroj de la hodiaŭo ĉiam estos la malmultekostaj bagatelaĵoj de la antaŭhieraŭo? ĉu la vicoj de niaj desegne koloritaj servicoj estos
 
 ordigitaj super la kamenkadro de la granduloj en la jaro du
 
@@ -2171,9 +2072,7 @@ Mi iom surpriziĝis, sed mi ne koleriĝis. Mi diris, sufiĉe afable:
 
 Ne, post pripenso, mi ne ripetos, kion Harris diris. Eble
 
-kulpis mi, tion mi konfesas; tamen fortan lingvaĵon kaj maldelikatajn esprimojn nenio senkulpigas ĉe viro, kiu estas tiel bone edukita, kiel mi scias, ke Harris estas. Mi estis pensan-ta pri aliaj aferoj kaj forgesis, kiel oni povas facile kompreni, ke mi direktas boaton, kaj la sekvo estis, ke ni pli ol iom kunmiksiĝis kun la bordvojo. Estis malfacile diri, dum momen-
-
-to, kiu estas ni kaj kiu estas la Middlesexa bordo de la rivero; sed post iom da tempo ni eksciis kaj ni apartigis nin.
+kulpis mi, tion mi konfesas; tamen fortan lingvaĵon kaj maldelikatajn esprimojn nenio senkulpigas ĉe viro, kiu estas tiel bone edukita, kiel mi scias, ke Harris estas. Mi estis pensan-ta pri aliaj aferoj kaj forgesis, kiel oni povas facile kompreni, ke mi direktas boaton, kaj la sekvo estis, ke ni pli ol iom kunmiksiĝis kun la bordvojo. Estis malfacile diri, dum momento, kiu estas ni kaj kiu estas la Middlesexa bordo de la rivero; sed post iom da tempo ni eksciis kaj ni apartigis nin.
 
 Harris tamen diris, ke li jam faris sufiĉe por iom da tempo
 
@@ -2185,9 +2084,7 @@ bordas la riveron! Mi ĝin neniam preterpasas sen senti min
 
 pli feliĉa pro la nura vido. Tia matura, hela, ĉarma, malnova
 
-murego: kia ĉarma pentraĵo ĝi estus, kun la likeno rampanta tie kaj la musko kreskanta, kun juna hontiĝema vinberar-
-
-bo rigardanta super la supro al tiu loko, por vidi kio okazas
+murego: kia ĉarma pentraĵo ĝi estus, kun la likeno rampanta tie kaj la musko kreskanta, kun juna hontiĝema vinberarbo rigardanta super la supro al tiu loko, por vidi kio okazas
 
 sur la vivoplena rivero, kaj kun la maljuna kvieta hedero amasiĝanta iom pli malproksime! Troviĝas kvindek nuancoj en
 
@@ -2247,9 +2144,7 @@ Tuj post ilia eniro ilin renkontis kelkajn homojn, kiuj diris, ke ili estas tie 
 
 Ankaŭ diversajn aliajn homojn, kiuj deziris fari finon al la
 
-afero, ili kolektis dum la pluiro, ĝis ili grupigis ĉirkaŭ si ĉiu-jn homojn en la labirinto. Homoj, kiuj jam perdis ĉiujn esperojn, ke ili iam eliros, aŭ ke ili iam revidos siajn hejmon kaj amikojn, kuraĝiĝis ĉe la vido de Harris kaj lia bando kaj aliĝis al la procesio kaj lin benis. Harris diris, ke li kredas, ke entute lin sekvis ne malpli ol dudek homoj; virino kun brakinfa-
-
-no, kiu estis tie la tutan matenon, insiste petis, ke ŝi tenu lian brakon, por ke ŝi ne perdu lin.
+afero, ili kolektis dum la pluiro, ĝis ili grupigis ĉirkaŭ si ĉiu-jn homojn en la labirinto. Homoj, kiuj jam perdis ĉiujn esperojn, ke ili iam eliros, aŭ ke ili iam revidos siajn hejmon kaj amikojn, kuraĝiĝis ĉe la vido de Harris kaj lia bando kaj aliĝis al la procesio kaj lin benis. Harris diris, ke li kredas, ke entute lin sekvis ne malpli ol dudek homoj; virino kun brakinfano, kiu estis tie la tutan matenon, insiste petis, ke ŝi tenu lian brakon, por ke ŝi ne perdu lin.
 
 Harris tiam turnis sin dekstren, sed la vojo ŝajnis longa kaj
 
@@ -2316,9 +2211,7 @@ tempo, ĉar nia estis la sola boato kaj la kluzo estas granda. Mi kredas, ke nen
 
 nur unu boato. i estas, mi supozas, eĉ ne esceptinte la kluzon ĉe Boulter, la plej uzata kluzo sur la rivero.
 
-Kelkfoje mi rigardis ĝin, kiam oni tute ne povis vidi la akvon, nur brilantan plektaĵon de helaj blazonvestoj kaj gajas-
-
-pektaj ĉapoj, impertinentaj ĉapeloj, multkoloraj sunombreloj,
+Kelkfoje mi rigardis ĝin, kiam oni tute ne povis vidi la akvon, nur brilantan plektaĵon de helaj blazonvestoj kaj gajaspektaj ĉapoj, impertinentaj ĉapeloj, multkoloraj sunombreloj,
 
 silkaj tapiŝetoj, manteloj, flirtantaj rubandoj kaj beletaj blankaj vestaĵoj; rigardante malsupren al la kluzo de la kajo vi povas imagi, ke ĝi estas granda skatolo, en kiun oni ĵetis senorde florojn de ĉiaj koloro kaj nuanco, kiuj kuŝas are amasigitaj en ĉielarka amaso.
 
@@ -2331,17 +2224,13 @@ apud la pordegoj, kuŝas longaj linioj de ankoraŭ pliaj boatoj; boatoj proksimi
 
 ornamita per flava, blua, oranĝa, blanka, ruĝa kaj roza koloroj. ĉiuj enloĝantoj de Hampton kaj Moulsey sin vestas por
 
-boatveturado, venas kaj vagas kun siaj hundoj ĉirkaŭ la kluzo, amindumas, fumas kaj rigardas la boatojn; entute la ĉa-
-
-poj kaj jakoj de la viroj, la helaj koloroj de la virinaj vestoj, la ekscititaj hundoj, la moviĝantaj boatoj, la blankaj veloj, la
+boatveturado, venas kaj vagas kun siaj hundoj ĉirkaŭ la kluzo, amindumas, fumas kaj rigardas la boatojn; entute la ĉapoj kaj jakoj de la viroj, la helaj koloroj de la virinaj vestoj, la ekscititaj hundoj, la moviĝantaj boatoj, la blankaj veloj, la
 
 plaĉa pejzaĝo kaj la brilanta akvo, ĉio estas unu el la plej ga-jigaj vidindaĵoj, laŭ mia scio, en la proksimeco de ĉi tiu seninteresa malnova urbo, Londono.
 
 La rivero donas bonan okazon por vestaro. Almenaŭ unu
 
-fojon dum periodo ni viroj povas montri nian guston pri koloroj kaj mi opinias, ke ni prezentiĝas tre elegante, se vi min demandas. Mi ĉiam amas iom da ruĝo en miaj vestaĵoj — ru-
-
-ĝo kaj nigro. Vi scias, ke la koloro de miaj haroj estas ia or-bruno, sufiĉe hela nuanco, oni diris al mi, kaj kun ĝi harmonias belege malhela ruĝo; mi ĉiam kredas, ke kun ĝi bele
+fojon dum periodo ni viroj povas montri nian guston pri koloroj kaj mi opinias, ke ni prezentiĝas tre elegante, se vi min demandas. Mi ĉiam amas iom da ruĝo en miaj vestaĵoj — ruĝo kaj nigro. Vi scias, ke la koloro de miaj haroj estas ia or-bruno, sufiĉe hela nuanco, oni diris al mi, kaj kun ĝi harmonias belege malhela ruĝo; mi ĉiam kredas, ke kun ĝi bele
 
 akordas ankaŭ palblua kravato, paro de tiuj juftaj botoj kaj
 
@@ -2386,9 +2275,7 @@ Ankaŭ junulinoj ne aspektas malbone en boato, se ili estas
 
 bele vestitaj. Nenio estas pli alloga, laŭ mia opinio, ol bongusta porboata kostumo. Sed ”porboata kostumo” — estus bone,
 
-se tion komprenus ĉiuj virinoj — devus esti kostumo portebla en boato kaj ne nur sub vitra ŝirmilo. La vojaĝo tute mal-
-
-boniĝas, se estas en la boato homoj, kiuj la tutan tempon
+se tion komprenus ĉiuj virinoj — devus esti kostumo portebla en boato kaj ne nur sub vitra ŝirmilo. La vojaĝo tute malboniĝas, se estas en la boato homoj, kiuj la tutan tempon
 
 pensas pli pri siaj vestoj ol pri la vojaĝo. Unu fojon mi havis la malfeliĉon partopreni en surakva pikniko kun du tiaspecaj
 
@@ -2405,9 +2292,7 @@ La unua aĉaĵo estis, ke ili opiniis, ke la boato ne estas pura.
 Ni senpolvigis por ili ĉiujn slidlokojn kaj certigis ilin, ke ĝi
 
 
-nun estas pura, sed ili ne kredis al ni. Unu el ili frotis la kusenon per la montrofingro de sia ganto, kaj montris la rezulton al la alia, kaj ili ambaŭ ĝemspiris kaj sidiĝis kun mieno de frutempaj kristanaj martirinoj, kiuj penas konsoli unu la alian antaŭ la brulŝtiparo. Facile povas okazi, ke foje dum la remado oni iomete ŝprucigas akvon, kaj ŝajnas, ke tiujn kostu-
-
-mojn ruinigus unu guto da akvo. La makulo neniam foriĝus
+nun estas pura, sed ili ne kredis al ni. Unu el ili frotis la kusenon per la montrofingro de sia ganto, kaj montris la rezulton al la alia, kaj ili ambaŭ ĝemspiris kaj sidiĝis kun mieno de frutempaj kristanaj martirinoj, kiuj penas konsoli unu la alian antaŭ la brulŝtiparo. Facile povas okazi, ke foje dum la remado oni iomete ŝprucigas akvon, kaj ŝajnas, ke tiujn kostumojn ruinigus unu guto da akvo. La makulo neniam foriĝus
 
 kaj restus sur la vestaĵoj por ĉiam.
 
@@ -2421,9 +2306,7 @@ multe, ju pli forte mi penis tion eviti.
 
 Fine mi rezignis; mi diris, ke mi remos en la antaŭparto.
 
-Ankaŭ la antaŭparta remanto opiniis, ke tiu aranĝo estos bona, kaj ni interŝanĝis lokon. La sinjorinoj senvole eligis ĝem-spirojn de senŝarĝiĝo, kiam ili vidis min foriri, kaj dum mo-
-
-mento fakte gajiĝis. Kompatindaj junulinoj! Prefere ili estus
+Ankaŭ la antaŭparta remanto opiniis, ke tiu aranĝo estos bona, kaj ni interŝanĝis lokon. La sinjorinoj senvole eligis ĝem-spirojn de senŝarĝiĝo, kiam ili vidis min foriri, kaj dum momento fakte gajiĝis. Kompatindaj junulinoj! Prefere ili estus
 
 min tolerintaj. La nova remanto estis gaja, facilkora, ŝtipkapa ulo, kun tiom da sentemo, kiom havas Novlanda hundido.
 
@@ -2454,9 +2337,7 @@ Komence ili ne komprenis lin. Kiam la ideo eniris ilian
 
 menson, ili diris, ke ili timas, ke ili ne scias purigi manĝilaron.
 
-—Ho, mi baldaŭ montros al vi, — li kriis; — tio estas malofta amuzaĵo! Oni kuŝiĝas sur la … — mi volas diri, oni klini-
-
-ĝas super la bordon, vi komprenas, kaj la objektojn oni skuas rapide sub la akvo.
+—Ho, mi baldaŭ montros al vi, — li kriis; — tio estas malofta amuzaĵo! Oni kuŝiĝas sur la … — mi volas diri, oni kliniĝas super la bordon, vi komprenas, kaj la objektojn oni skuas rapide sub la akvo.
 
 
 La pliaĝa fratino diris, ke ŝi timas, ke la vestoj, kiujn ili surhavas, ne taŭĝas por tiu laboro.
@@ -2479,9 +2360,7 @@ iri rigardi la tombon de sinjorino Thomas.
 
 Mi kontraŭstaris. Mi ne scias, ĉu mi estas malĝuste kunmetita, sed mi neniam havis inklinon al tombŝtonoj. Mi scias, ke kiam oni alvenas al vilaĝo aŭ urbo, estas konvene kuregi al la preĝeja korto kaj ĝui la tombojn; tamen tio estas distraĵo,
 
-kiun mi ĉiam rifuzas. Min ne interesas rampi ĉirkaŭe en malhelaj kaj malvarmaj preĝejoj malantaŭ fajfspirantaj maljunu-
-
-loj kaj legi epitafojn. Eĉ ne la vido de peco da krevinta latu-no enfiksita en ŝtonon alportas al mi tion, kion mi nomas vera feliĉo.
+kiun mi ĉiam rifuzas. Min ne interesas rampi ĉirkaŭe en malhelaj kaj malvarmaj preĝejoj malantaŭ fajfspirantaj maljunuloj kaj legi epitafojn. Eĉ ne la vido de peco da krevinta latu-no enfiksita en ŝtonon alportas al mi tion, kion mi nomas vera feliĉo.
 
 Mi konsternas respektindajn sakristianojn per la trankvilo, kiun mi povas montri antaŭ kortuŝaj surskriboj, kaj per
 
@@ -2761,9 +2640,7 @@ ke tian kantadon lian tamen vi devus aŭdi nur unufoje, kaj
 
 poste morti.
 
-—Ho, tio estas agrabla, — diras la dommastrino. — Almenaŭ unu kanton, sinjoro Harris; — kaj Harris leviĝas kaj ali-
-
-ras la fortepianon kun la radianta bonkoreco de grandanima
+—Ho, tio estas agrabla, — diras la dommastrino. — Almenaŭ unu kanton, sinjoro Harris; — kaj Harris leviĝas kaj aliras la fortepianon kun la radianta bonkoreco de grandanima
 
 viro, kiu tuj donos ion al iu.
 
@@ -2782,9 +2659,7 @@ Tiam Harris komencas.
 
 Nu, ĉe komika kanto vi ne atendas belan voĉon. Vi ne
 
-atendas ĝustan aranĝon aŭ elparolon. Vi ne zorgas, se iu, meze de tono, trovante ke li kantas tro alte, perforte malaltigas la voĉon. La taktmezuro vin ne ĝenas. Vi ne zorgas, se iu troviĝas du taktojn antaŭ la akompanaĵo kaj haltas meze de ver-
-
-so por disputi kun la pianisto, kaj poste komencas la strofon
+atendas ĝustan aranĝon aŭ elparolon. Vi ne zorgas, se iu, meze de tono, trovante ke li kantas tro alte, perforte malaltigas la voĉon. La taktmezuro vin ne ĝenas. Vi ne zorgas, se iu troviĝas du taktojn antaŭ la akompanaĵo kaj haltas meze de verso por disputi kun la pianisto, kaj poste komencas la strofon
 
 denove. Sed vortojn vi atendas.
 
@@ -2919,9 +2794,7 @@ Tiam tiuj du junuloj stariĝis, kaj nin demandis, ĉu iam ni
 
 aŭdis sinjoron Slossenn Boschen (kiu ĵus alvenis kaj estis tiam malsupre en la vespermanĝa salono) kanti sian konatan germanan komikan kanton. Neniu el ni aŭdis ĝin, laŭ kio ni
 
-povis memori. La junuloj diris, ke ĝi estas la plej komika kan-to iam verkita kaj ke sinjoron Slossenn Boschen, kiun ili konas tre bone, ili persvados kanti ĝin, se tio plaĉos al ni. Ili diris, ke ĝi estas tiel ridiga, ke foje kiam sinjoro Slossenn Boschen ĝin kantis antaŭ la germana imperiestro, lin (la germa-
-
-nan imperiestron) oni devis forporti al la lito.
+povis memori. La junuloj diris, ke ĝi estas la plej komika kan-to iam verkita kaj ke sinjoron Slossenn Boschen, kiun ili konas tre bone, ili persvados kanti ĝin, se tio plaĉos al ni. Ili diris, ke ĝi estas tiel ridiga, ke foje kiam sinjoro Slossenn Boschen ĝin kantis antaŭ la germana imperiestro, lin (la germanan imperiestron) oni devis forporti al la lito.
 
 Ili diris, ke neniu povas ĝin kanti kiel sinjoro Slossenn Boschen; li estas tiel serioza la tutan tempon, ke oni povas kre-di, ke li deklamas tragedion, kaj tio, kompreneble, faras ĝin
 
@@ -2951,9 +2824,7 @@ fartis multe pli bone. Tamen mi ne deziris, ke mian nescion
 
 divenu la homoj tie; mi do elpensis ion, kio ŝajnis al mi bonega ideo. Mi rigardis la du junajn studentojn kaj ilin sekvis.
 
-Kiam ili subridaĉis, ankaŭ mi subridaĉis; kiam ili ridegis, an-kaŭ mi ridegis; mi ankaŭ aldonis kelkfoje malgrandan subridon tute sola, kvazaŭ vidante pecon de amuzaĵo, kiun la ali-
-
-aj maltrafis. Tion mi konsideris aparte ruza miaflanke.
+Kiam ili subridaĉis, ankaŭ mi subridaĉis; kiam ili ridegis, an-kaŭ mi ridegis; mi ankaŭ aldonis kelkfoje malgrandan subridon tute sola, kvazaŭ vidante pecon de amuzaĵo, kiun la aliaj maltrafis. Tion mi konsideris aparte ruza miaflanke.
 
 Mi rimarkis, dum progresis la kanto, ke multaj aliaj homoj
 
@@ -2995,9 +2866,7 @@ pugnojn, kaj nomis nin ĉio, kion permesis lia scio de la angla lingvo. Li diris
 
 ŝajnas, ke lia kanto tute ne estis komika kanto. i temis pri
 
-junulino, kiu loĝis en la Haremontoj kaj kiu fordonis la vivon por savi la animon de sia amanto; li mortis kaj renkontis ŝian spiriton en la aero; poste, en la fina strofo, li amtrompis ŝian spiriton kaj foriris kun alia spirito — pri la detaloj mi ne estas tute certa, tamen mi scias, ke ĝi estis tre malĝoja. Sinjoro Boschen diris, ke li kantis ĝin foje antaŭ la germana imperiestro, kaj li (la germana imperiestro) ploris kiel malgranda infano. Li (sinjoro Boschen) diris, ke ĝi estas ĝenerale rekona-
-
-ta kiel unu el la plej tragikaj kaj kortuŝaj kantoj en la germa-na lingvo.
+junulino, kiu loĝis en la Haremontoj kaj kiu fordonis la vivon por savi la animon de sia amanto; li mortis kaj renkontis ŝian spiriton en la aero; poste, en la fina strofo, li amtrompis ŝian spiriton kaj foriris kun alia spirito — pri la detaloj mi ne estas tute certa, tamen mi scias, ke ĝi estis tre malĝoja. Sinjoro Boschen diris, ke li kantis ĝin foje antaŭ la germana imperiestro, kaj li (la germana imperiestro) ploris kiel malgranda infano. Li (sinjoro Boschen) diris, ke ĝi estas ĝenerale rekonata kiel unu el la plej tragikaj kaj kortuŝaj kantoj en la germa-na lingvo.
 
 Estis por ni tre malfacila situacio — tre malfacila. ŝajne ne
 
@@ -3040,14 +2909,9 @@ tial ili lasas la riverbordojn al arbaretoj kaj kampoj kaj akvo-provizejoj.
 
 Eĉ Reading, kvankam ĝi faras sian eblon por malbonigi kaj
 
-malpurigi kaj malbeligi tiom de la rivero, kiom ĝi povas atingi, estas sufiĉe bonanima kaj kaŝas la plejparton de sia mal-
+malpurigi kaj malbeligi tiom de la rivero, kiom ĝi povas atingi, estas sufiĉe bonanima kaj kaŝas la plejparton de sia malbela vizaĝo.
 
-bela vizaĝo.
-
-Cezaro kompreneble havis restadejon ĉe Walton — tendaron, aŭ reduton, aŭ ion tian. Cezaro estis konstanta vizitan-
-
-
-to al la rivero. Ankaŭ reĝino Elizabeto vizitis ĉi tie. Tiun virinon vi neniam povas eviti, iru kien iajn vi volas. Ankaŭ Cromwell kaj Bradshaw (ne la hortabelisto, sed tiu, kiu rilatis kun la kapo de reĝo Karlo I) loĝis tie. Entute ili estis feliĉa kom-panio.
+Cezaro kompreneble havis restadejon ĉe Walton — tendaron, aŭ reduton, aŭ ion tian. Cezaro estis konstanta vizitanto al la rivero. Ankaŭ reĝino Elizabeto vizitis ĉi tie. Tiun virinon vi neniam povas eviti, iru kien iajn vi volas. Ankaŭ Cromwell kaj Bradshaw (ne la hortabelisto, sed tiu, kiu rilatis kun la kapo de reĝo Karlo I) loĝis tie. Entute ili estis feliĉa kom-panio.
 
 En preĝejo de Walton troviĝas fera ”brido por riproĉulinoj”. Tiajn objektojn oni uzis en la antikva tempo por bridi la virinajn langojn. Nun oni jam ĉesis provi tion. Mi supozas, ke la fero fariĝis malabunda, kaj nenio alia estus sufiĉe forta.
 
@@ -3082,13 +2946,9 @@ Cezaro transiris. Cezaron oni neniel povis forteni de tiu rive-ro. Tian viron ni
 
 Halliford kaj Shepperton estas ambaŭ beletaj lokoj tie, kie
 
-ili tuŝas la riveron; sed nenio pri unu aŭ la alia estas rimarkinda. Tamen en la preĝeja korto en Shepperton troviĝas tombo, kiu surhavas poemon, kaj mi estis plena de timo, ke Har-
+ili tuŝas la riveron; sed nenio pri unu aŭ la alia estas rimarkinda. Tamen en la preĝeja korto en Shepperton troviĝas tombo, kiu surhavas poemon, kaj mi estis plena de timo, ke Harris eble deziros elboatiĝi kaj tie petoladi. Mi vidis lin turni sopirantajn okulojn al la kajeto, kiam ni alproksimiĝis, sed mi sukcesis per lerta movo skui lian ĉapon en la akvon, kaj li tiel ekscitiĝis ĝin rekaptante kaj tiel indignis pro mia mallerto, ke li tute forgesis pri siaj amataj tomboj.
 
-ris eble deziros elboatiĝi kaj tie petoladi. Mi vidis lin turni sopirantajn okulojn al la kajeto, kiam ni alproksimiĝis, sed mi sukcesis per lerta movo skui lian ĉapon en la akvon, kaj li tiel ekscitiĝis ĝin rekaptante kaj tiel indignis pro mia mallerto, ke li tute forgesis pri siaj amataj tomboj.
-
-ĉe Weybridge Wey (beleta rivereto, navigebla de malgrandaj boatoj ĝis Guildford, kaj kiun esplori mi ĉiam decidiĝadas, sed ankoraŭ neniam esploris), Bourne, kaj Basingstoke-kanalo ĉiuj kune eniras la Tamizon. La kluzo staras ĝuste kon-
-
-traŭ la urbo kaj la unua objekto, kiun ni vidis, kiam tio videb-liĝis, estis la flanela jako de Georgo sur unu el la kluzaj pordoj kaj pli proksima rigardo montris, ke en ĝi estas Georgo.
+ĉe Weybridge Wey (beleta rivereto, navigebla de malgrandaj boatoj ĝis Guildford, kaj kiun esplori mi ĉiam decidiĝadas, sed ankoraŭ neniam esploris), Bourne, kaj Basingstoke-kanalo ĉiuj kune eniras la Tamizon. La kluzo staras ĝuste kontraŭ la urbo kaj la unua objekto, kiun ni vidis, kiam tio videb-liĝis, estis la flanela jako de Georgo sur unu el la kluzaj pordoj kaj pli proksima rigardo montris, ke en ĝi estas Georgo.
 
 Montmorency furioze bojis, mi kriegis, Harris muĝis; Georgo svingis la ĉapelon kaj kriegis returne. La kluzgardisto
 
@@ -3176,9 +3036,7 @@ en la mezo, ĝin faldis kaj zorge demetis en la fundon de la
 
 boato. Harris ĝin levis science kaj enmetis en la manon de
 
-Georgo. Georgo ĝin prenis firme, tenis ĝin for de si kaj komencis ĝin malvolvi kvazaŭ li demetus vindaĵon de nove naski-
-
-ta infano; antaŭ ol li malvolvis dek metrojn, ĝi jam pli similis malbone faritan pordtapiŝeton ol ion alian. Tiel ĉiam es-
+Georgo. Georgo ĝin prenis firme, tenis ĝin for de si kaj komencis ĝin malvolvi kvazaŭ li demetus vindaĵon de nove naskita infano; antaŭ ol li malvolvis dek metrojn, ĝi jam pli similis malbone faritan pordtapiŝeton ol ion alian. Tiel ĉiam es-
 
 tas kaj la samo ĉiam okazas kun ĝi. La viro sur la bordo, kiu
 
@@ -3201,15 +3059,11 @@ Ili sentas sin tiel koleraj unu al la alia, ke ili volonte pendigus unu la alian
 
 kaj la unua viro eligas kriegon kaj freneziĝas, dancas sur la
 
-ŝnuro kaj penas tiri ĝin rekta, kaptas la unuan pecon, kiu venas al lia mano, kaj ĝin tiregas. Tio kompreneble ĝin nur im-
-
-plikas pli ol antaŭe. Tiam la dua viro grimpas el la boato kaj venas por helpi lin, ili baras sian vojon kaj malhelpas unu la alian. Ili ambaŭ prenas la saman pecon de ŝnuro, ĝin tiras en
+ŝnuro kaj penas tiri ĝin rekta, kaptas la unuan pecon, kiu venas al lia mano, kaj ĝin tiregas. Tio kompreneble ĝin nur implikas pli ol antaŭe. Tiam la dua viro grimpas el la boato kaj venas por helpi lin, ili baras sian vojon kaj malhelpas unu la alian. Ili ambaŭ prenas la saman pecon de ŝnuro, ĝin tiras en
 
 kontraŭaj direktoj kaj miras, ke io haltigas ĝin. Fine ili liberi-gas ĝin kaj tiam ili sin turnas kaj trovas, ke la boato jam for-naĝis kaj veturas rekte al la akvobariero.
 
-Tio foje fakte okazis, laŭ mia propra scio. Estis apud Boveney, iun matenon iom ventan. Ni remadis laŭflue, kaj, ĉir-
-
-kaŭirinte la kurbon, ni rimarkis du virojn sur la bordo. Ili estis rigardantaj unu la alian kun la plej konfuzita kaj senhelpe
+Tio foje fakte okazis, laŭ mia propra scio. Estis apud Boveney, iun matenon iom ventan. Ni remadis laŭflue, kaj, ĉirkaŭirinte la kurbon, ni rimarkis du virojn sur la bordo. Ili estis rigardantaj unu la alian kun la plej konfuzita kaj senhelpe
 
 malfeliĉa mieno, kiun mi iam vidis antaŭe aŭ poste sur homa
 
@@ -3263,9 +3117,7 @@ kiuj promenis sur la bordvojeto, ambaŭ enprofundiĝintaj en
 
 ŝajne interesa kaj absorba interparolo. Ili portis inter si hokstangon kaj fiksita al la hokstango estis trenŝnuro, kiu treniĝis post ili kun la fino en la akvo. Neniu boato estis apude, neniu boato estis videbla. Devas esti, ke iam boato estis ligita al tiu trenŝnuro, tio estis certa; sed kio okazis al ĝi, kia terura sorto trafis ĝin kaj tiujn, kiuj restis en ĝi, tio estis kaŝita en mistero. Kio ajn estis la malfeliĉo, ĝi neniel ĝenis la junajn gesinjorojn, kiuj estis trenantaj. Ili havis la hokstangon kaj ili havis la ŝnuron, kaj tio ŝajnis ĉio, kion ili kredis necesa por ilia laboro.
 
-Georgo estis krionta por veki ilin, sed en tiu momento eniris lian menson brila penso kaj li ne kriis. Li anstataŭe prenis la alkroĉilon, klinis sin antaŭen kaj entiris la finon de la trenŝ-
-
-nuro; li faris en ĝi maŝon, metis ĝin ĉirkaŭ sian maston, ordigis la remilojn, iris sidiĝi en la malantaŭo kaj bruligis sian pipon.
+Georgo estis krionta por veki ilin, sed en tiu momento eniris lian menson brila penso kaj li ne kriis. Li anstataŭe prenis la alkroĉilon, klinis sin antaŭen kaj entiris la finon de la trenŝnuro; li faris en ĝi maŝon, metis ĝin ĉirkaŭ sian maston, ordigis la remilojn, iris sidiĝi en la malantaŭo kaj bruligis sian pipon.
 
 Tiuj du gejunuloj trenis tiujn kvar dikkorpajn ulojn kaj pezan boaton ĝis Marlow.
 
@@ -3286,9 +3138,7 @@ La junulino kiel unua revenis el sia surpriziĝo, kaj reveninte, ŝi interplekti
 
 Georgo respondis, ke li ne scias.
 
-Alian ekzemplon de danĝera manko de simpatio inter trenanto kaj trenato vidis Georgo kaj mi foje apud Walton. Oka-
-
-zis tie, kie la bordvojeto grade deklivas malsupren ĝis la akvo, dum ni tendumis sur la kontraŭa bordo kaj observis la mondon ĝenerale, ke baldaŭ aperis malgranda boato trenata rapidege tra la akvo de forta boatĉevalo, sur kiu sidis tre mal-
+Alian ekzemplon de danĝera manko de simpatio inter trenanto kaj trenato vidis Georgo kaj mi foje apud Walton. Okazis tie, kie la bordvojeto grade deklivas malsupren ĝis la akvo, dum ni tendumis sur la kontraŭa bordo kaj observis la mondon ĝenerale, ke baldaŭ aperis malgranda boato trenata rapidege tra la akvo de forta boatĉevalo, sur kiu sidis tre mal-
 
 granda knabo. En la boato kvin viroj kuŝis dise en revemaj kaj ripozemaj pozoj; precipe la direktanto havis trankvilan aspekton.
 
@@ -3307,9 +3157,7 @@ antaŭ ol ili konstatis, kio okazis al ili kaj, konstatinte tion, ili komencis k
 
 Mi ne povas diri, ke mi bedaŭris ilian malfeliĉon. Fakte, mi
 
-nur volas, ke similajn malfeliĉojn renkontu ĉiuj junaj malsaĝuloj, kiuj tiamaniere trenigas siajn boatojn — kaj multaj tion faras. Krom la danĝero, al kiu ili sin submetas, ili estas mem danĝero kaj ĝeno por ĉiu alia boato, kiun ili preterpasas. Ve-turante tiel rapide ili tute ne povas moviĝi el la vojo de iu alia, nek povas iu alia boato moviĝi el ilia vojo. Ilia ŝnuro alkroĉi-
-
-ĝas trans via masto, vin renversas, aŭ ĝi kaptas iun en la boato, kaj aŭ ĵetas tiun en la akvon aŭ tranĉas al li la vizaĝon. La plej bona rimedo estas ne cedi kaj pretiĝi por bati ilin per la malantaŭo de la masto.
+nur volas, ke similajn malfeliĉojn renkontu ĉiuj junaj malsaĝuloj, kiuj tiamaniere trenigas siajn boatojn — kaj multaj tion faras. Krom la danĝero, al kiu ili sin submetas, ili estas mem danĝero kaj ĝeno por ĉiu alia boato, kiun ili preterpasas. Ve-turante tiel rapide ili tute ne povas moviĝi el la vojo de iu alia, nek povas iu alia boato moviĝi el ilia vojo. Ilia ŝnuro alkroĉiĝas trans via masto, vin renversas, aŭ ĝi kaptas iun en la boato, kaj aŭ ĵetas tiun en la akvon aŭ tranĉas al li la vizaĝon. La plej bona rimedo estas ne cedi kaj pretiĝi por bati ilin per la malantaŭo de la masto.
 
 El ĉiuj spertoj rilate al trenado la plej ekscita estas esti trenata de knabinoj. Tian sensacion neniu devus preterlasi. Por
 
@@ -3494,9 +3342,7 @@ La ĉarmaj sonoj alproksimiĝis kaj baldaŭ la boato, en kiu
 
 ili produktiĝis, alflankiĝis.
 
-i enhavis grupon de provincaj plebanoj, boate promenantaj sub la lunlumo. (La luno ne montriĝis, sed tio ne es-
-
-tis ilia kulpo). Neniam en la vivo mi vidis pli allogajn, amindajn homojn. Mi salutis ilin kaj demandis, ĉu ili povas diri al ni la vojon al la kluzo de Wallingford; mi klarigis, ke jam de du horoj mi ĝin serĉas.
+i enhavis grupon de provincaj plebanoj, boate promenantaj sub la lunlumo. (La luno ne montriĝis, sed tio ne estis ilia kulpo). Neniam en la vivo mi vidis pli allogajn, amindajn homojn. Mi salutis ilin kaj demandis, ĉu ili povas diri al ni la vojon al la kluzo de Wallingford; mi klarigis, ke jam de du horoj mi ĝin serĉas.
 
 —La kluzo ĉe Wallingford! — ili respondis. — Dio vin benu,
 
@@ -3582,13 +3428,9 @@ Fine ni sukcesis fiksi ilin kaj tiam bezonis nur aranĝi la kovrilon super ili. 
 
 Kiel li faris tion, mi ne scias, li ne povis mem klarigi; sed en iu aŭ alia mistera metodo li sukcesis, post dek minutoj de su-perhoma penado, tute volviĝi en ĝi. Li estis tiel firme ĉirkaŭvolvita kaj enfaldita kaj surkovrita, ke li ne povis eliĝi. Li kompreneble baraktis freneze por la libereco — la naskorajto de
 
-ĉiu anglo — kaj tion farante (mi eksciis poste) renversis Georgon; tiam ankaŭ Georgo, blasfemante kontraŭ Harris, kom-
+ĉiu anglo — kaj tion farante (mi eksciis poste) renversis Georgon; tiam ankaŭ Georgo, blasfemante kontraŭ Harris, komencis barakti kaj ankaŭ li fariĝis ĉirkaŭvolvita kaj kunfaldita.
 
-encis barakti kaj ankaŭ li fariĝis ĉirkaŭvolvita kaj kunfaldita.
-
-Pri ĉio ĉi mi sciis nenion tiutempe. La aferon mi ne komprenis mem. Oni ordonis, ke mi restu, kie mi estas, kaj aten-
-
-du ĝis la kanvaso venos al mi; Montmorency kaj mi staris tie
+Pri ĉio ĉi mi sciis nenion tiutempe. La aferon mi ne komprenis mem. Oni ordonis, ke mi restu, kie mi estas, kaj atendu ĝis la kanvaso venos al mi; Montmorency kaj mi staris tie
 
 kaj atendis, ambaŭ bonaj kiel oro. Ni povis vidi, ke la kanvaso forte ĵetiĝas kaj skuiĝas, sufiĉe konsiderinde; sed ni supozis, ke tio estas parto de la metodo kaj ne enmiksiĝis.
 
@@ -3635,9 +3477,7 @@ Tiun manĝon ni bezonis.
 
 Dum tridek kvin minutoj neniu sono aŭdeblis tra la longo
 
-kaj larĝo de tiu boato, krom la tintado de tranĉilaro kaj fajen-co kaj la senĉesa muelado de kvar dentaroj. ĉe la fino de tridek kvin minutoj Harris diris ”Ha!” kaj formovis la maldeks-
-
-tran kruron de sub si kaj anstataŭe metis tien la dekstran.
+kaj larĝo de tiu boato, krom la tintado de tranĉilaro kaj fajen-co kaj la senĉesa muelado de kvar dentaroj. ĉe la fino de tridek kvin minutoj Harris diris ”Ha!” kaj formovis la maldekstran kruron de sub si kaj anstataŭe metis tien la dekstran.
 
 Kvin minutojn poste ankaŭ Georgo diris ”Ha!” kaj forĵetis
 
@@ -3667,15 +3507,11 @@ vivon; etendu viajn blankajn flugilojn de tremanta pensado
 
 kaj flugu kiel disimila spirito super la kirlanta mondo sub vi, supren, tra longaj vojoj de flamantaj steloj al la pordoj de la eterneco!”.
 
-Post varmaj spongokukoj ĝi diras ”Estu malsprita kaj senanima, kiel besto sur la kampo — sencerba besto kun malvig-
-
-la okulo, lumigata de neniu radio de fantazio, aŭ espero, aŭ
+Post varmaj spongokukoj ĝi diras ”Estu malsprita kaj senanima, kiel besto sur la kampo — sencerba besto kun malvigla okulo, lumigata de neniu radio de fantazio, aŭ espero, aŭ
 
 timo, aŭ amo, aŭ vivo.” Post brando, trinkita en sufiĉa kvanto, ĝi diras ”Nun, venu, malsaĝulo, ridetaĉu kaj stumblu, por
 
-ke ridu viaj samsortanoj — babiladu malsaĝe, ŝprucigu sensencajn sonojn kaj vidigu, kiel senhelpa naivulo estas la kom-
-
-patinda homaro, kies sprito kaj volo dronas kiel katidoj en
+ke ridu viaj samsortanoj — babiladu malsaĝe, ŝprucigu sensencajn sonojn kaj vidigu, kiel senhelpa naivulo estas la kompatinda homaro, kies sprito kaj volo dronas kiel katidoj en
 
 duoncolo da brando”.
 
@@ -3851,10 +3687,7 @@ granda ĉeesto forrampas hontigitaj niaj malgrandaj malĝojoj.
 
 La pasinta tago estis plena de ĉagreno kaj zorgo kaj nia koro
 
-plena de malbonaj kaj amaraj pensoj, la mondo ŝajnis severa kaj maljusta al ni. Tiam la nokto, simile al granda amople-
-
-
-na patrino, milde metas la manon sur nian febran kapon, levas nian larmomakulitan vizaĝon al sia, ridetas, kaj kvankam
+plena de malbonaj kaj amaraj pensoj, la mondo ŝajnis severa kaj maljusta al ni. Tiam la nokto, simile al granda amoplena patrino, milde metas la manon sur nian febran kapon, levas nian larmomakulitan vizaĝon al sia, ridetas, kaj kvankam
 
 ĝi ne parolas, ni scias, kion ĝi volas diri, ĝi metas nian varman ruĝiĝintan vangon al sia sino kaj la doloro jam estas for.
 
@@ -3880,9 +3713,7 @@ Preterpasante tiun malluman arbaron unu el la rajdantaj
 
 kavaliroj devojiris de siaj kunuloj, vagis malproksimen kaj ne rekuniĝis survoje kun ili; ili, dolore bedaŭrante, rajdis an-taŭen sen li, funebrante pri li kiel pri mortinto.
 
-Atinginte la belan kastelon, al kiu ili vojaĝis, ili restis tie multajn tagojn kaj bone amuziĝis; iun nokton, dum ili sidis en gaja komforto ĉirkaŭ la ŝtipoj brulantaj en la granda salone-go kaj ŝate trinkis sian trinkaĵon, eniris la perdiĝinta kamarado kaj salutis ilin. Liaj vestoj estis ŝiritaj kiel vestoj de almo-zulo kaj multe da kompatindaj vundoj estis sur lia dolĉa kar-
-
-no, sed sur lia vizaĝo radiis granda brilo de profunda ĝojo.
+Atinginte la belan kastelon, al kiu ili vojaĝis, ili restis tie multajn tagojn kaj bone amuziĝis; iun nokton, dum ili sidis en gaja komforto ĉirkaŭ la ŝtipoj brulantaj en la granda salone-go kaj ŝate trinkis sian trinkaĵon, eniris la perdiĝinta kamarado kaj salutis ilin. Liaj vestoj estis ŝiritaj kiel vestoj de almo-zulo kaj multe da kompatindaj vundoj estis sur lia dolĉa karno, sed sur lia vizaĝo radiis granda brilo de profunda ĝojo.
 
 Ili pridemandis lin, demandante, kio okazis al li: kaj li rakontis al ili, kiel li perdis la vojon en la malluma arbaro kaj vagadis multajn tagojn kaj noktojn, ĝis kiam, ŝirita kaj sanganta, li sin sternis sur la tero por morti.
 
@@ -3923,9 +3754,7 @@ pro kiu ni devus ne reekdormi, sed tuj leviĝi kaj vesti nin, ni dormus jam dum 
 
 dormi ĝis la deka. ĉar ne estis ia ajn kaŭzo deviganta nin leviĝi dum pliaj du horoj minimume, kaj ĉar leviĝi je tiu horo
 
-estas plena absurdaĵo, estis nur en akordo kun la natura kontraŭemo de aferoj ĝenerale, ke ni ambaŭ sentis, ke kuŝi pli-
-
-ajn kvin minutojn nin mortigus.
+estas plena absurdaĵo, estis nur en akordo kun la natura kontraŭemo de aferoj ĝenerale, ke ni ambaŭ sentis, ke kuŝi pliajn kvin minutojn nin mortigus.
 
 Georgo diris, ke io simila, sed pli malbona, okazis al li antaŭ ĉirkaŭ dek ok monatoj, kiam li loĝis sola en la domo de
 
@@ -3960,9 +3789,7 @@ estis tute mallume kaj silente: ne estis fajro, ne estis matenmanĝo. Georgo dir
 
 kaj ĉapelon, prenis la ombrelon kaj kuris al la fronta pordo.
 
-La pordo eĉ ne estis malriglita. Blasfemante pri sinjorino Gippings kiel mallaborema maljunulino, kaj opiniante tre strange, ke homoj ne povas leviĝi je deca, respektinda horo, Geor-
-
-go malŝlosis kaj malriglis la pordon kaj kuris eksteren.
+La pordo eĉ ne estis malriglita. Blasfemante pri sinjorino Gippings kiel mallaborema maljunulino, kaj opiniante tre strange, ke homoj ne povas leviĝi je deca, respektinda horo, Georgo malŝlosis kaj malriglis la pordon kaj kuris eksteren.
 
 Li kuregis kvaronmejlon kaj ĉe la fino de tiu distanco eniris lian menson la penso, ke estas strange kaj kurioze, ke tro-viĝas sur la stratoj tiel malmulte da homoj kaj ke nenie la
 
@@ -4018,9 +3845,7 @@ Tiu sinteno kompreneble igis la policanojn pli suspektemaj
 
 ol antaŭe, ili venis kaj elpelis lin kaj demandis, kion li faras tie; kiam li respondis ”Nenion”, ke li nur eliris promeni (estis tiam la kvara matene), ili aspektis kvazaŭ ili ne kredus al li kaj du neuniformitaj policanoj iris kun li al la loĝejo por scii, ĉu vere li loĝas tie, kiel li diris. Ili vidis lin eniri per sia ŝlosilo kaj poste ili postenis kontraŭ la domo kaj ĝin observis.
 
-Enirinte, li decidis bruligi fajron kaj pretigi por si matenmanĝon, nur por pasigi la tempon; sed ŝajne li ne povis pre-
-
-ni ion en la manon, plenkarbujon da karbo aŭ kulereton, sen
+Enirinte, li decidis bruligi fajron kaj pretigi por si matenmanĝon, nur por pasigi la tempon; sed ŝajne li ne povis preni ion en la manon, plenkarbujon da karbo aŭ kulereton, sen
 
 lasi ilin fali, aŭ ne stumbli pro io kaj li morte timis, ke per tia bruo li vekos sinjorinon Gippings, ke ŝi kredos, ke venis ŝte-listoj kaj malfermos la fenestron kaj krios ”Polico!” kaj tiam tiuj du detektivoj enkuregos kaj katenos liajn manojn kaj ma-rŝigos lin al la policejo.
 
@@ -4041,9 +3866,7 @@ Ni sidis ĉirkaŭvolvitaj per niaj lankovriloj, dum Georgo rakontis al mi ĉi ti
 
 de la alkroĉilo, kie li estas, kaj li subite rektiĝis kaj ĵetis tra la boato Montmorency, kiu dormis la dormon de la justulo me-ze sur lia brusto.
 
-Tiam ni levis la kanvason, kaj ĉiuj kvar ŝovis la kapon super la boatrandon, rigardis la akvon kaj frostotremis. Nia in-
-
-tenco en la antaŭa nokto estis, ke ni leviĝos frue en la mateno, forĵetos niajn lankovrilojn kaj ŝalojn kaj, forŝovinte la kanvason, nin ĵetos kun ĝojokrio en la akvon kaj plezuros en Ion-
+Tiam ni levis la kanvason, kaj ĉiuj kvar ŝovis la kapon super la boatrandon, rigardis la akvon kaj frostotremis. Nia intenco en la antaŭa nokto estis, ke ni leviĝos frue en la mateno, forĵetos niajn lankovrilojn kaj ŝalojn kaj, forŝovinte la kanvason, nin ĵetos kun ĝojokrio en la akvon kaj plezuros en Ion-
 
 
 ga dolĉega naĝo. Nun, kiam la mateno jam venis, la ideo iel
@@ -4068,9 +3891,7 @@ Mi pensis, ke tie eble troviĝas subakvaj rokoj aŭ kreskaĵoj. Mi intencis komp
 
 zorge pluen sur branĉon de arbo, kiu kliniĝis al la akvo.
 
-Estis tre malvarme. La vento tranĉis kiel tranĉilo. Mi pensis, ke tamen mi ne ĵetos sur min akvon. Mi reiros en la boa-
-
-ton kaj vestos min; mi min turnis por tion fari; kiam mi min
+Estis tre malvarme. La vento tranĉis kiel tranĉilo. Mi pensis, ke tamen mi ne ĵetos sur min akvon. Mi reiros en la boaton kaj vestos min; mi min turnis por tion fari; kiam mi min
 
 turnis, la malseka branĉo rompiĝis kaj mi kaj la viŝtuko kune
 
@@ -4101,9 +3922,7 @@ Sufiĉe amuza afero okazis tiun matenon dum la vestado.
 
 Mi estis tre malvarma, kiam mi revenis en la boaton, kaj rapidante surmeti ĉemizon, mi senintence ĵetis ĝin en la akvon.
 
-Tio min ege furiozigis, precipe ĉar Georgo ekridegis. lon ridigan mi ne povis vidi kaj tion diris al Georgo kaj li ridis ankoraŭ pli. Mi neniam vidis viron tiom ridanta. Fine mi kole-
-
-riĝis al li kaj atentigis, kia sensenca frenezulo kaj sencerba idioto li estas; sed li ridegis eĉ pli laŭte. Savinte la ĉemizon mi rimarkis, ke ĝi tute ne estas mia ĉemizo, sed ĉemizo de Georgo, kiun mi erare prenis por mia; je tio la ridindo de la afero la unuan fojon frapis min kaj mi ekridis. Ju pli mi rigardis al la malseka ĉemizo de Georgo kaj al Georgo rideganta, des pli
+Tio min ege furiozigis, precipe ĉar Georgo ekridegis. lon ridigan mi ne povis vidi kaj tion diris al Georgo kaj li ridis ankoraŭ pli. Mi neniam vidis viron tiom ridanta. Fine mi koleriĝis al li kaj atentigis, kia sensenca frenezulo kaj sencerba idioto li estas; sed li ridegis eĉ pli laŭte. Savinte la ĉemizon mi rimarkis, ke ĝi tute ne estas mia ĉemizo, sed ĉemizo de Georgo, kiun mi erare prenis por mia; je tio la ridindo de la afero la unuan fojon frapis min kaj mi ekridis. Ju pli mi rigardis al la malseka ĉemizo de Georgo kaj al Georgo rideganta, des pli
 
 mi amuziĝis, kaj mi tiel ridis, ke mi faligis la ĉemizon ankoraŭfoje en la akvon.
 
@@ -4181,9 +4000,7 @@ kiu estis ĝin profunde studinta.
 
 Estas bela somera mateno, — sunplena, milda, kaj kvieta.
 
-Tamen tra la aero kuras la vibrado de alprokisimiĝantaj taskoj. Reĝo Johano dormis en Duncroft House, kaj la tutan ant-
-
-aŭan tagon en la urbeto Staines e˛is la tintego de armitaj viroj kaj klakado de grandaj ĉevaloj sur ĝiaj malglataj ŝtonoj, la krioj de kapitanoj, la minacaj blasfemoj, malafablaj ŝercoj de barbhavaj pafarkistoj, halebardistoj, pikarmilistoj kaj fremdaj lancistoj parolantaj stranglingve.
+Tamen tra la aero kuras la vibrado de alprokisimiĝantaj taskoj. Reĝo Johano dormis en Duncroft House, kaj la tutan antaŭan tagon en la urbeto Staines e˛is la tintego de armitaj viroj kaj klakado de grandaj ĉevaloj sur ĝiaj malglataj ŝtonoj, la krioj de kapitanoj, la minacaj blasfemoj, malafablaj ŝercoj de barbhavaj pafarkistoj, halebardistoj, pikarmilistoj kaj fremdaj lancistoj parolantaj stranglingve.
 
 Jam rajde eniris gaje vestitaj rotoj de kavaliroj kaj eskviroj, tute malpuraj de la vojaĝo kaj polvokovritaj. La tutan vesperon la pordoj de la timemaj urbanoj devis esti rapide malfermataj por enlasi arojn de krudaj soldatoj, por kiuj oni devis
 
@@ -4216,15 +4033,11 @@ super la loko, kie ni staras, estis granda kriado kaj bruado de multaj laboristo
 
 Nun, jen! de sur la vojo serpentumanta laŭ la riverbordo ĉe
 
-Staines venas al ni, ridante kaj interparolante per sonora gorĝa baso, deko da fortegaj halebardistoj — partianoj de la ba-
-
-ronoj ili estas — kaj haltas je cent kelk metroj super ni, sur la kontraŭa bordo, apogas sin sur siajn armilojn kaj atendas.
+Staines venas al ni, ridante kaj interparolante per sonora gorĝa baso, deko da fortegaj halebardistoj — partianoj de la baronoj ili estas — kaj haltas je cent kelk metroj super ni, sur la kontraŭa bordo, apogas sin sur siajn armilojn kaj atendas.
 
 Tiel, de horo al horo, marŝas antaŭen sur la vojo ĉiam novaj aroj kaj bandoj de armitaj viroj, kies kaskoj kaj brustkira-soj rebrilas la Iongajn malaltajn liniojn de la matena sunlumo,
 
-ĝis, tiel malproksime, kiel povas atingi la okulo, la vojo ŝajnas densa de brilanta ŝtalo kaj saltetantaj ĉevaloj. Kriantaj rajdi-stoj galopas de aro al aro, malgrandaj standardoj flirtas malvigle en la varma venteto, de tempo al tempo la movado pli-
-
-iĝas, jam la vicoj ambaŭflanke cedas lokon kaj iu granda barono sur sia militĉevalo, kun sia gvardio de eskviroj ĉirkaŭ si, pasas antaŭen por posteni fronte de siaj servutuloj kaj vasa-loj.
+ĝis, tiel malproksime, kiel povas atingi la okulo, la vojo ŝajnas densa de brilanta ŝtalo kaj saltetantaj ĉevaloj. Kriantaj rajdi-stoj galopas de aro al aro, malgrandaj standardoj flirtas malvigle en la varma venteto, de tempo al tempo la movado pliiĝas, jam la vicoj ambaŭflanke cedas lokon kaj iu granda barono sur sia militĉevalo, kun sia gvardio de eskviroj ĉirkaŭ si, pasas antaŭen por posteni fronte de siaj servutuloj kaj vasa-loj.
 
 Sur la deklivoj de la Cooper-monteto, ĝuste kontraŭe, kolektiĝas la mirantaj kamparanoj kaj scivolemaj urbanoj, kiuj
 
@@ -4239,9 +4052,7 @@ boatoj, kiuj kuŝas pretaj por porti reĝon Johanon tien, kie la sortoplena ĉar
 
 Estas tagmezo kaj ni kaj la tuta popolo jam atendis pacience multajn horojn, famo disbruiĝis, ke la elturniĝema Johano
 
-ankoraŭ unu fojon sin savis el la manoj de la baronoj kaj elŝteliĝis el Duncroft House, sekvata de siaj dungitoj, kaj bal-
-
-daŭ faros alian laboron anstataŭ subskribi ĉarton por la libereco de sia popolo.
+ankoraŭ unu fojon sin savis el la manoj de la baronoj kaj elŝteliĝis el Duncroft House, sekvata de siaj dungitoj, kaj baldaŭ faros alian laboron anstataŭ subskribi ĉarton por la libereco de sia popolo.
 
 Ne tiel! ĉifoje lin tenis fera preno kaj vane li turniĝis kaj
 
@@ -4313,9 +4124,7 @@ Ni iris al la Magna Carta-insulo kaj rigardis la ŝtonon, kiu
 
 staras tie en la dometo kaj sur kiu laŭdire la granda ĉarto estis subskribita; tamen pri tio, ĉu ĝi vere estis subsikribita tie, aŭ, kiel aliaj diras, sur la alia bordo ĉe Runningmede, mi ne volas diri ion definitivan. Koncerne mian propran opinion, tamen, mi emas taksi alte la popularan insulo-teorion. Certe, se mi estus unu el la tiamaj baronoj, mi insiste konsilus al miaj kunuloj, ke tian elturniĝeman individuon, kia estis reĝo Johano, ili irigu sur la insulon, kie estis malpli da ebleco por sur-prizatakoj kaj ruzaĵoj.
 
-Ruino de malnova abatejo troviĝas sur la bieno de Ankerwyke House, kiu estas proksima al Piknika Pinto, kaj oni di-
-
-ras, ke en la proksimeco de la bieno de ĉi tiu malnova abatejo Henriko VIII atendis kaj renkontis Anne BoIeyn. Li ŝin ren-kontadis ankaŭ ĉe Hever Castle en la graflando Kent kaj ankaŭ ie apud St. Albans. Por la popolo de Anglujo en tiu tem-
+Ruino de malnova abatejo troviĝas sur la bieno de Ankerwyke House, kiu estas proksima al Piknika Pinto, kaj oni diras, ke en la proksimeco de la bieno de ĉi tiu malnova abatejo Henriko VIII atendis kaj renkontis Anne BoIeyn. Li ŝin ren-kontadis ankaŭ ĉe Hever Castle en la graflando Kent kaj ankaŭ ie apud St. Albans. Por la popolo de Anglujo en tiu tem-
 
 po sendube estis malfacile trovi lokon, kie ĉi tiuj senpripensaj gejunuloj ne amindumis.
 
@@ -4335,9 +4144,7 @@ Vi restas tie kelkan tempon kaj poste vi diras:
 
 —Estas tre mallume. Kial vi ne lumigas la gason?
 
-Johano Edvardo diras, ”Ho!” li tion ne rimarkis; Emily diras, ke ne plaĉas al paĉjo, ke oni lumigas la gason posttagme-
-
-ze,
+Johano Edvardo diras, ”Ho!” li tion ne rimarkis; Emily diras, ke ne plaĉas al paĉjo, ke oni lumigas la gason posttagmeze,
 
 Vi rakontas al ili unu-du novaĵojn, kaj donas al ili viajn opiniojn pri la irlanda demando; sed ŝajne tio ilin ne interesas.
 
@@ -4407,9 +4214,7 @@ Ouseley” pitoreska trinkejo, kiaj la plejmultaj riveraj trinkejoj estas, kaj e
 
 tiel diras Harris; pri tia afero vi povas kredi la vorton de Harris. Malnova Windsor estas fama loko en sia speco. Edvardo
 
-la Konfesanto havis palacon ĉi tie, kaj ĉi tie la grandan grafon Godwin la tiutempa juĝado juĝis kulpa pri instigo mor-
-
-tigi la fraton de la reĝo. La grafo Godwin rompis pecon de
+la Konfesanto havis palacon ĉi tie, kaj ĉi tie la grandan grafon Godwin la tiutempa juĝado juĝis kulpa pri instigo mortigi la fraton de la reĝo. La grafo Godwin rompis pecon de
 
 pano kaj tenis ĝin en la mano.
 
@@ -4534,17 +4339,13 @@ Harris parolis tute bonkore kaj prudente.
 
 La homoj ĉe ”Biendomo” ne donis al ni la eblon paroli. La
 
-hotelestrino nin renkontis sur la pordoŝtupo kun la saluto, ke ni estas la dekkvara grupo, kiun ŝi malakceptis dum la pasintaj unu kaj duona horoj. Niajn mildajn aludojn al staloj, bilardĉambro aŭ karbejoj, ŝi forridis malestime: ĉiujn tiujn lo-
-
-ketojn oni kaptis jam de longe.
+hotelestrino nin renkontis sur la pordoŝtupo kun la saluto, ke ni estas la dekkvara grupo, kiun ŝi malakceptis dum la pasintaj unu kaj duona horoj. Niajn mildajn aludojn al staloj, bilardĉambro aŭ karbejoj, ŝi forridis malestime: ĉiujn tiujn loketojn oni kaptis jam de longe.
 
 ĉu ŝi scias pri loko en la tuta vilaĝo, kiu nin ŝirmos por la
 
 hodiaŭa nokto?
 
-—Nu, se kruda vivmaniero nin ne ofendos — ŝi ne rekomendas ĝin — tamen estas malgranda biervendejo duonme-
-
-jlon laŭlonge de la Etonvojo…
+—Nu, se kruda vivmaniero nin ne ofendos — ŝi ne rekomendas ĝin — tamen estas malgranda biervendejo duonmejlon laŭlonge de la Etonvojo…
 
 Ni ne restis por aŭdi pli; ni prenis la korbegon kaj la valizojn, la paltojn kaj lankovrilojn kaj la pakaĵojn kaj kuris. La distanco ŝajnis pli mejlo ol duonmejlo, sed fine ni alvenis kaj kuregis, spirblovante, en la trinkejon.
 
@@ -4557,19 +4358,13 @@ estis en la trinkejo, tamen kredis, ke eble ni sukcesos ĉe la
 
 nutraĵvendisto, plej proksime al ”Cervo”, kaj ni reiris.
 
-La domo de la nutraĵvendisto estis plena. Tiam maljunulino, kiun ni renkontis en la butiko, ĝentile kondukis nin kvaronmejlon al sia amikino, kiu kelkfoje luigas ĉambrojn al sin-
-
-joroj.
+La domo de la nutraĵvendisto estis plena. Tiam maljunulino, kiun ni renkontis en la butiko, ĝentile kondukis nin kvaronmejlon al sia amikino, kiu kelkfoje luigas ĉambrojn al sinjoroj.
 
 ĉi tiu maljunulino iris tre malrapide kaj jam forpasis dudek
 
-minutoj antaŭ ol ni venis al ŝia amikino. ŝi gajigis nin dumvoje pentrante, dum ni trenadis nin antaŭen, la diversajn do-
+minutoj antaŭ ol ni venis al ŝia amikino. ŝi gajigis nin dumvoje pentrante, dum ni trenadis nin antaŭen, la diversajn dolorojn, kiujn ŝi sentas en la dorso.
 
-lorojn, kiujn ŝi sentas en la dorso.
-
-La ĉambroj de ŝia amikino estis jam luitaj. Tie oni nin rekomendis al n-ro 27. N-ro 27 estis plena kaj sendis nin al n-
-
-ro 32, kaj n-ro 32 estis plena.
+La ĉambroj de ŝia amikino estis jam luitaj. Tie oni nin rekomendis al n-ro 27. N-ro 27 estis plena kaj sendis nin al nro 32, kaj n-ro 32 estis plena.
 
 Tiam ni reiris sur la ŝoseon kaj Harris sidiĝis sur la korbego kaj diris, ke li ne iros plu. Li diris, ke ĝi aspektas kvieta loko, kaj ke tie li volas morti. Li petis Georgon kaj min, ke ni kisu liaparte lian patrinon kaj diru al ĉiuj liaj parencoj, ke li pardonis al ili kaj mortis feliĉa.
 
@@ -4609,9 +4404,7 @@ Ni revenu tamen al nia nuna vojaĝo; okazis nenio ekscita
 
 kaj ni trenis malrapide antaŭen ĝis iom malsupre de Monkeyinsulo, kie ni albordiĝis kaj lunĉis. Por la lunĉo ni nin dediĉis al malvarma bovaĵo kaj tiam trovis, ke ni forgesis kunporti
 
-mustardon. Mi kredas, ke neniam en la vivo, antaŭe aŭ poste, mi sentis tiel fortegan deziron por mustardo, kiel mi sen-
-
-tis tiam. Kutime mustardon mi ne tre ŝatas kaj entute mi nur
+mustardon. Mi kredas, ke neniam en la vivo, antaŭe aŭ poste, mi sentis tiel fortegan deziron por mustardo, kiel mi sentis tiam. Kutime mustardon mi ne tre ŝatas kaj entute mi nur
 
 malofte prenas ĝin ĉe la manĝo, sed tiam por ĝi mi volonte
 
@@ -4706,15 +4499,11 @@ malrapide traveturis la majestan etendaĵon preter la kluzoj de Boulter kaj Cook
 
 sian beletan veston de printempo kaj leviĝis ĉe la vando de la akvo, en unu longa harmonio de kunmiksitaj nuancoj de fe-ina verdo. En sia neinterrompita belo tio estas verŝajne la plej ĉarma etendaĵo de la tuta rivero, ni haltis kaj malrapide tiris nian boaton preter ĝia profunda trankvilo.
 
-Ni haltis en flankakvo, tuj malsupre de Cookham, kaj manĝis la temanĝon; kiam ni nin trovis preter la kluzo, estis jam vespero. Leviĝis sufiĉe forta vento — favora al ni, je nia miro; ĉar ĝenerale sur la rivero la vento blovas ĉiam rekte al vi, kien ajn vi iras. i blovas rekte al vi en la mateno, kiam vi komencas unutagan vojaĝon, kaj vi remas longan distancon, pens-
-
-ante kiel facile estos reveni, ĉar vi povos uzi la velon. Poste, post la temanĝo, la vento tute ŝanĝas direkton kaj vi devas
+Ni haltis en flankakvo, tuj malsupre de Cookham, kaj manĝis la temanĝon; kiam ni nin trovis preter la kluzo, estis jam vespero. Leviĝis sufiĉe forta vento — favora al ni, je nia miro; ĉar ĝenerale sur la rivero la vento blovas ĉiam rekte al vi, kien ajn vi iras. i blovas rekte al vi en la mateno, kiam vi komencas unutagan vojaĝon, kaj vi remas longan distancon, pensante kiel facile estos reveni, ĉar vi povos uzi la velon. Poste, post la temanĝo, la vento tute ŝanĝas direkton kaj vi devas
 
 forte remi kontraŭ ĝi dum la tuta revena vojaĝo.
 
-Kiam vi tute forgesas kunpreni la velon, tiam la vento blovas favore al vi en ambaŭ direktoj. Sed jen! ĉi tiu mondo es-
-
-tas nur provado kaj homo naskiĝis por suferoj, kiel birdoj por flugado supren.
+Kiam vi tute forgesas kunpreni la velon, tiam la vento blovas favore al vi en ambaŭ direktoj. Sed jen! ĉi tiu mondo estas nur provado kaj homo naskiĝis por suferoj, kiel birdoj por flugado supren.
 
 ĉi tiun vesperon, tamen, evidente oni eraris, kaj metis la
 
@@ -4768,9 +4557,7 @@ kun tiu prameto, kie fiŝkaptis tiuj tri maljunuloj. Unue ni ne sciis, kio okazi
 ni venis en la proksimecon de homaj estaĵoj, kaj ke ĉi tiuj estas koleraj kaj malkontentaj.
 
 
-Harris mallevis la velon kaj tiam ni vidis, kio okazis. Tiuj tri maljunajn sinjorojn ni estis faligintaj de iliaj seĝoj en ĝeneralan amason sur la fundo de la prameto, kaj nun ili malrapide kaj pene sin apartigis unu de la alla kaj deprenis de si fiŝ-
-
-ojn; dum ili laboris, ili malbenis nin — ne per ordinara supraĵa malbenado, sed per longaj, zorge elpensitaj, ĉionam-
+Harris mallevis la velon kaj tiam ni vidis, kio okazis. Tiuj tri maljunajn sinjorojn ni estis faligintaj de iliaj seĝoj en ĝeneralan amason sur la fundo de la prameto, kaj nun ili malrapide kaj pene sin apartigis unu de la alla kaj deprenis de si fiŝojn; dum ili laboris, ili malbenis nin — ne per ordinara supraĵa malbenado, sed per longaj, zorge elpensitaj, ĉionam-
 
 pleksaj malbenoj, kiuj havis rilaton al nia tuta vivo kaj foriris en la malproksiman estontecon, entenis ĉiujn niajn parencojn
 
@@ -4807,9 +4594,7 @@ vulphundo ĉe la ŝtatservista Magazeno — Nia foriro el Marlow
 
 hundo — Stranga malapero de Harris kaj pasteĉo
 
-Marlow estas unu el la plej plaĉaj riverlokoj, kiujn mi konas. i estas brumova, vigla urbeto; entute ne tre pi-
-
-toreska, tio estas vera, tamen tie oni povas trovi multajn kuriozajn loketojn kaj angulojn — ankoraŭ starantajn arkaĵojn
+Marlow estas unu el la plej plaĉaj riverlokoj, kiujn mi konas. i estas brumova, vigla urbeto; entute ne tre pitoreska, tio estas vera, tamen tie oni povas trovi multajn kuriozajn loketojn kaj angulojn — ankoraŭ starantajn arkaĵojn
 
 de la ponto de la tempo, super kiu nia fantazio reiras al la
 
@@ -4817,9 +4602,7 @@ tagoj, kiam la feŭda bieno ĉe Marlow agnoskis la saksan Algar kiel sia estro, 
 
 Troviĝas ankaŭ en ĝia ĉirkaŭaĵo bela kamparo, se post la
 
-boatveturado vi emas promeni, dum la rivero mem ĉi tie havas sian plej belan aspekton. is Cookham, preter la Quarry-
-
-arbaretoj kaj herbejoj, troviĝas belega etendaĵo. Karaj maljunaj Quarry-arbaretoj! kun viaj mallarĝaj, grimpantaj vojetoj
+boatveturado vi emas promeni, dum la rivero mem ĉi tie havas sian plej belan aspekton. is Cookham, preter la Quarryarbaretoj kaj herbejoj, troviĝas belega etendaĵo. Karaj maljunaj Quarry-arbaretoj! kun viaj mallarĝaj, grimpantaj vojetoj
 
 kaj malgrandaj serpentumantaj maldensejoj, kiel plenaj vi
 
@@ -4888,13 +4671,9 @@ Severa fratularo, pasiganta severan vivon en tiu ĉarma loko, kiun Dio faris tie
 
 de la riverherbo, la muziko de la kuranta vento — ne instruis al ili pli veran signifon de la vivo. Tie ili aŭskultis tra la longaj tagoj en silento, atendante voĉon el la ĉielo; la tutan tagon kaj tra la solena nokto ĝi parolis al ili per miriadaj tonoj kaj ili ne aŭdis ĝin.
 
-De Medmenham ĝis la ĉarma kluzo de Hambledon la rivero estas plena de trankvila beleco, sed post kiam ĝi preter-
+De Medmenham ĝis la ĉarma kluzo de Hambledon la rivero estas plena de trankvila beleco, sed post kiam ĝi preterpasis Greenlands, la iom teraspekta riverborda restadejo de
 
-pasis Greenlands, la iom teraspekta riverborda restadejo de
-
-mia gazetvendisto — kvieta modesta maljunulo, kiun oni povas ofte renkonti en tiu regiono, en la someraj monatoj, rem-
-
-anta antaŭen en facila forta maniero, aŭ babilanta bonhumore kun maljuna kluzgardisto, dum li trapasas la kluzon — ĝis
+mia gazetvendisto — kvieta modesta maljunulo, kiun oni povas ofte renkonti en tiu regiono, en la someraj monatoj, remanta antaŭen en facila forta maniero, aŭ babilanta bonhumore kun maljuna kluzgardisto, dum li trapasas la kluzon — ĝis
 
 malproksime preter Henley, ĝi estas iom nudaspekta kaj seninteresa.
 
@@ -4924,9 +4703,7 @@ rimarkeblan plibonigon en la tumultemo de la vulphunda
 
 naturo.,
 
-Mi memoras, ke mi iun tagon estis en la vestiblo de la Haymarket-magazeno, kaj tute ĉirkaŭ mi estis hundoj, atendan-
-
-taj la revenon de siaj posedantoj, kiuj butikumis interne. Estis tie dogo, unu-du ŝafhundoj kaj hundo sanktbernarda, kel-
+Mi memoras, ke mi iun tagon estis en la vestiblo de la Haymarket-magazeno, kaj tute ĉirkaŭ mi estis hundoj, atendantaj la revenon de siaj posedantoj, kiuj butikumis interne. Estis tie dogo, unu-du ŝafhundoj kaj hundo sanktbernarda, kel-
 
 kaj reporthundoj kaj novlandaj hundoj, aprohundo, franca
 
@@ -4959,10 +4736,7 @@ Fosĉjo revenis al sia loko, prenis la dagon ĉe la orelo kaj penis tiun forĵet
 
 al tiu kara eta vulphundo ĝui propran seninterrompan batalon kun samintenca jorkŝira hundaĉo.
 
-Kiu konas la hundan naturon, tiun oni ne bezonas informi, ke jam ĉiuj aliaj hundoj en la ĉambro interbatalis, kvazaŭ de la batalo dependus ilia kameno kaj hejmo. La grandaj hun-155
-
-
-doj batalis unu kontraŭ la alia, sen distingo; la malgrandaj
+Kiu konas la hundan naturon, tiun oni ne bezonas informi, ke jam ĉiuj aliaj hundoj en la ĉambro interbatalis, kvazaŭ de la batalo dependus ilia kameno kaj hejmo. La grandaj hundoj batalis unu kontraŭ la alia, sen distingo; la malgrandaj
 
 hundoj interbatalis inter si kaj la liberan tempon plenigis
 
@@ -5082,9 +4856,7 @@ Multajn butikojn ni vizitis, ĉe ĉiu uzante ĉi tiun principon;
 
 la sekvo estis, kiam ni finis, ke ni havis ĉirkaŭ ni la plej belan aron de buboj, kiun la koro povas deziri; nia fina marŝado
 
-Iaŭlonge de la mezo de la ĉefstrato ĝis la rivero sendube estis la plej impona spektaklo, kiun Marlow de tre longa tem-
-
-po vidis.
+Iaŭlonge de la mezo de la ĉefstrato ĝis la rivero sendube estis la plej impona spektaklo, kiun Marlow de tre longa tempo vidis.
 
 La ordo de la procesio estis jena:
 
@@ -5129,9 +4901,7 @@ Kiam ni informis lin, ke ĝi estas duremila kanoto, li ŝajnis
 
 iom surprizita.
 
-Tiun matenon nin multe ĝenis vaporŝalupoj. Estis tuj antaŭ la Henley-semajno, kaj ili alvenadis are; kelkaj iris solaj, aliaj trenis domboatojn. Vaporŝalupojn ni malamas: mi supozas, ke ilin malamas ĉiu remulo. Mi neniam vidas vaporŝalu-
-
-pon sen senti, ke mi ŝatus tromplogi ĝin al soleca parto de la rivero, kaj tie, en silento kaj soleco, ĝin sufoki.
+Tiun matenon nin multe ĝenis vaporŝalupoj. Estis tuj antaŭ la Henley-semajno, kaj ili alvenadis are; kelkaj iris solaj, aliaj trenis domboatojn. Vaporŝalupojn ni malamas: mi supozas, ke ilin malamas ĉiu remulo. Mi neniam vidas vaporŝalupon sen senti, ke mi ŝatus tromplogi ĝin al soleca parto de la rivero, kaj tie, en silento kaj soleco, ĝin sufoki.
 
 Estas en valporŝalupo ia bruema aroganteco, kiu lerte scias
 
@@ -5146,17 +4916,13 @@ Ili devis fajfi, por ke ni nin forigu el ilia vojo. Se mi povas diri, sen ŝajni
 
 ĝeno, prokrasto kaj ĉagreno al la vaporŝalupoj, kiujn ni renkontis, ol la tuta cetera boataro sur la rivero.
 
-—Vaporŝalupo alvenas! — unu el ni krias, vidante la malamikon en la malproksimo — kaj post momento ĉio estas pre-
-
-ta por ĝia akcepto. Mi prenas la ŝnurojn, Harris kaj Georgo
+—Vaporŝalupo alvenas! — unu el ni krias, vidante la malamikon en la malproksimo — kaj post momento ĉio estas preta por ĝia akcepto. Mi prenas la ŝnurojn, Harris kaj Georgo
 
 sidiĝas apud mi, ĉiu kun la dorso al la ŝalupo, kaj la boato
 
 kviete drivas al la rivermezo.
 
-Antaŭen venas la ŝalupo, fajfanta, kaj antaŭen iras ni, drivantaj. Je la distanco de ĉirkaŭ cent metroj, ĝi komencas faj-
-
-fadi freneze, la homoj kliniĝas super la rando kaj brukrias al ni; sed ni neniam aŭdas ilin! Harris rakontas al ni anekdoton
+Antaŭen venas la ŝalupo, fajfanta, kaj antaŭen iras ni, drivantaj. Je la distanco de ĉirkaŭ cent metroj, ĝi komencas fajfadi freneze, la homoj kliniĝas super la rando kaj brukrias al ni; sed ni neniam aŭdas ilin! Harris rakontas al ni anekdoton
 
 pri la patrino kaj Georgo kaj mi eĉ por mondoj ne maltrafus
 
@@ -5174,9 +4940,7 @@ Georgo respondas:
 
 —Nu, ĉu vi scias, mi pensis, ke mi aŭdas ion!
 
-ĉe tio ni nerve ekscitiĝas kaj konfuziĝas kaj ne scias kiamaniere forigi la boaton el la vojo, la homoj en la ŝalupo ko-
-
-lektiĝas kaj instruas al ni:
+ĉe tio ni nerve ekscitiĝas kaj konfuziĝas kaj ne scias kiamaniere forigi la boaton el la vojo, la homoj en la ŝalupo kolektiĝas kaj instruas al ni:
 
 —Tiru per via dekstra — vi, idioto! malantaŭen per via maldekstra. Ne, ne vi — la alia — lasu la ŝnurojn, ĉu vi ne povas?
 
@@ -5194,9 +4958,7 @@ Maljunaj sinjorinoj, ne alkutimiĝintaj al la rivero, ĉiam timetas la vaporŝal
 
 Staines al Windsor — etendaĵo de akvo, kie eksterordinare
 
-abundas ĉi tiuj meąnikaj monstraĵoj — kun grupo enhavanta tri sinjorinojn de tiu speco. Estis tre ekscite. ĉe la unua vido de ĉiu vaporŝalupo, kiu videbliĝis, ili nepre albordiĝis kaj sidi-
-
-ĝis sur la bordo, ĝis ĝi denove malaperis el la vido. Ili diris, ke ili tre bedaŭras, tamen al la propra familio ili havas la devon ne meti sin en danĝeron.
+abundas ĉi tiuj meąnikaj monstraĵoj — kun grupo enhavanta tri sinjorinojn de tiu speco. Estis tre ekscite. ĉe la unua vido de ĉiu vaporŝalupo, kiu videbliĝis, ili nepre albordiĝis kaj sidiĝis sur la bordo, ĝis ĝi denove malaperis el la vido. Ili diris, ke ili tre bedaŭras, tamen al la propra familio ili havas la devon ne meti sin en danĝeron.
 
 ĉe la Hamilton-kluzo ni trovis, ke mankas al ni akvo; ni do
 
@@ -5381,9 +5143,7 @@ El la mezo de la tero, kiel ŝajnis al ni, leviĝis la pasteĉo —
 
 tre kunmiksita kaj difektita; kaj post ĝi grimpis Harris — ĉifi-ta, malpura kaj malseka.
 
-Li estis sidanta, sen scii tion, ĝuste sur la rando de malgranda kanaleto, kiun la longa herbo kaŝis de lia vido; klini-
-
-ĝinte iom malantaŭen, li falis en la kavaĵon kune kun la pasteĉo.
+Li estis sidanta, sen scii tion, ĝuste sur la rando de malgranda kanaleto, kiun la longa herbo kaŝis de lia vido; kliniĝinte iom malantaŭen, li falis en la kavaĵon kune kun la pasteĉo.
 
 Li diris, ke neniam en la vivo li estis tiel surprizita, kiel
 
@@ -5462,9 +5222,7 @@ estas tre serena, silenta, kaj soleca. Nur malmultaj homoj,
 
 escepte de unu-du paroj de geamantoj, laŭiras ĝiajn bordojn,
 
-kiam krepuskiĝas. La laboriston kaj la lordon oni jam postlasis ĉe Henley kaj la malgajigan, malpuran Reading oni an-
-
-koraŭ ne atingis. i estas tiu parto de la rivero, kie oni volonte revas pri pasintaj tagoj, malaperintaj figuroj kaj vizaĝoj kaj pri tio, kio estus povinta esti, sed ne estis, la infero ĝin prenu!
+kiam krepuskiĝas. La laboriston kaj la lordon oni jam postlasis ĉe Henley kaj la malgajigan, malpuran Reading oni ankoraŭ ne atingis. i estas tiu parto de la rivero, kie oni volonte revas pri pasintaj tagoj, malaperintaj figuroj kaj vizaĝoj kaj pri tio, kio estus povinta esti, sed ne estis, la infero ĝin prenu!
 
 Ni albordiĝis ĉe Sonning kaj promenis en la vilaĝo. i estas la plej fe-simila anguleto sur la tuta rivero. i similas pli al teatra vilaĝo ol al vilaĝo konstruita per brikoj kaj mortero.
 
@@ -5491,9 +5249,7 @@ ke li montros al ni, kio estas farebla, kiam temas pri kuirado ĉe la rivero, ka
 
 stufaĵon.
 
-Tio ŝajnis rava ideo. Georgo kolektis lignon kaj bruligis fajron, dum Harris kaj mi komencis senŝeligi terpomojn. Mi ne-
-
-niam estus kredinta, ke senŝeligado de terpomoj estas tia entrepreno. La laboro montriĝis la plej granda afero en sia spe-
+Tio ŝajnis rava ideo. Georgo kolektis lignon kaj bruligis fajron, dum Harris kaj mi komencis senŝeligi terpomojn. Mi neniam estus kredinta, ke senŝeligado de terpomoj estas tia entrepreno. La laboro montriĝis la plej granda afero en sia spe-
 
 co, en kiun mi iam enmiksiĝis. Ni komencis gaje, mi povus
 
@@ -5512,9 +5268,7 @@ ni strikis. Ni diris, ke ni bezonos la reston de la vespero por skrapi nin mem.
 
 Neniam mi vidis ion, kio povas tiel malpurigi la homon kiel
 
-terpomskrapado. Nur malfacile oni povas kredi, ke la terpomskrapaĵoj, en kiuj staris Harris kaj mi, duonkovritaj, ve-
-
-nis de kvar terpomoj. Tio montras al vi, kio povas rezulti el
+terpomskrapado. Nur malfacile oni povas kredi, ke la terpomskrapaĵoj, en kiuj staris Harris kaj mi, duonkovritaj, venis de kvar terpomoj. Tio montras al vi, kio povas rezulti el
 
 ŝparemo kaj zorgemo.
 
@@ -5526,9 +5280,7 @@ kun ŝeloj. Ni enmetis ankaŭ brasikon kaj ĉirkaŭ kvin litrojn
 
 da pizoj. Georgo kirlis la tuton kaj poste diris, ke ŝajne restas ankoraŭ multe da loko, ni do traserĉis ambaŭ korbegojn, elprenis ĉiujn pecetojn kaj restaĵojn kaj aldonis ilin al la stufaĵo.
 
-Restis duono da porkaĵa pasteĉo kaj iom da malvarma bolkuirita lardo kaj ankaŭ ilin ni enmetis. Poste Georgo trovis du-
-
-onskatolon da salma konservaĵo kaj li ĵetis ĝin en la poton.
+Restis duono da porkaĵa pasteĉo kaj iom da malvarma bolkuirita lardo kaj ankaŭ ilin ni enmetis. Poste Georgo trovis duonskatolon da salma konservaĵo kaj li ĵetis ĝin en la poton.
 
 Li diris, ke tio estas la avantaĝo de irlanda stufaĵo: vi liberiĝas de tiom da superfluaĵoj. Mi aperigis duon da krevintaj
 
@@ -5536,13 +5288,9 @@ ovoj kaj ankaŭ ilin ni enmetis. Georgo diris, ke ili densigos la viandsaŭcon.
 
 La aliajn ingrediencojn mi forgesis, tamen mi scias, ke ni
 
-malŝparis nenion; mi memoras, ke antaŭ la fino Montmorency, kiu la tutan tempon montris grandan intereson pri la aga-
+malŝparis nenion; mi memoras, ke antaŭ la fino Montmorency, kiu la tutan tempon montris grandan intereson pri la agado, foriris malrapide kun serioza kaj pensema mieno kaj reaperis post kelkaj minutoj kun mortinta akvorato en la buŝo,
 
-do, foriris malrapide kun serioza kaj pensema mieno kaj reaperis post kelkaj minutoj kun mortinta akvorato en la buŝo,
-
-kiun li evidente deziris donaci kiel sian kontribuon al la manĝo; mi ne povas diri, ĉu sarkasme aŭ pro ĝenerala deziro kun-
-
-helpi.
+kiun li evidente deziris donaci kiel sian kontribuon al la manĝo; mi ne povas diri, ĉu sarkasme aŭ pro ĝenerala deziro kunhelpi.
 
 Ni diskutis, ĉu la raton ni enmetu aŭ ne. Harris diris, ke li
 
@@ -5565,9 +5313,7 @@ neniun manĝon mi ĝuis pli. Estis en ĝi io ege freŝa kaj pikanta. La palato t
 
 tero.
 
-Krome ĝi estis nutra. Kiel diris Georgo, estis en ĝi bona materialo. La pizoj kaj terpomoj povus esti iom pli molaj, sed ni ĉiuj havas bonajn dentojn, do tio ne gravis: kaj koncerne la viandsaŭcon, ĝi estis poemo — eble iom tro spica por malfor-
-
-ta stomako, tamen nutra.
+Krome ĝi estis nutra. Kiel diris Georgo, estis en ĝi bona materialo. La pizoj kaj terpomoj povus esti iom pli molaj, sed ni ĉiuj havas bonajn dentojn, do tio ne gravis: kaj koncerne la viandsaŭcon, ĝi estis poemo — eble iom tro spica por malforta stomako, tamen nutra.
 
 Ni finis per teo kaj ĉeriza torto. Dum la tetrinkado Montmorency interbatalis kun la kaserolo kaj forte malvenkis.
 
@@ -5627,13 +5373,9 @@ ululi senĉese tra la tuta prezentado. Justan ŝancon li ne ricevis.
 
 kriis indigne, ĵetante al li boton.
 
-—Kial vi tiel Iudas, kiam li blekegas? — Harris kutimis respondi, kaptante la boton. — Lasu lin. Li ne povas ne bleke-
+—Kial vi tiel Iudas, kiam li blekegas? — Harris kutimis respondi, kaptante la boton. — Lasu lin. Li ne povas ne blekegi. Li havas muzikeman orelon, kaj via ludado igas lin blekegi.
 
-gi. Li havas muzikeman orelon, kaj via ludado igas lin blekegi.
-
-Georgo decidis prokrasti la studadon de la banĝo ĝis li revenis hejmen. Tamen eĉ tie li ne trovis multe da ŝanco. Sin-
-
-jorino P. kutimis supreniri kaj diri, ke ŝi tre bedaŭras — ŝi
+Georgo decidis prokrasti la studadon de la banĝo ĝis li revenis hejmen. Tamen eĉ tie li ne trovis multe da ŝanco. Sinjorino P. kutimis supreniri kaj diri, ke ŝi tre bedaŭras — ŝi
 
 mem ŝatis lin aŭskulti — sed la sinjorino supre troviĝas en tre delikata stato kaj la kuracisto timas, ke ĝi eble malutilas al la infano.
 
@@ -5647,9 +5389,7 @@ manko de simpatio flanke de la mondo, kontraŭ kiu li devis
 
 batali; post kelka tempo li tute malesperiĝis kaj anoncis la
 
-instrumenton por vendo je tre rabatita prezo — ”la posedanto ne plu bezonas ĝin” — kaj komencis anstataŭe lerni lud-
-
-kartajn artifikojn.
+instrumenton por vendo je tre rabatita prezo — ”la posedanto ne plu bezonas ĝin” — kaj komencis anstataŭe lerni ludkartajn artifikojn.
 
 Estas senkuraĝiga laboro lerni ludi muzikinstrumenton.
 
@@ -5664,9 +5404,7 @@ la aferon forte kontraŭstaris kaj parolis tute sensente pri la temo.
 
 Mia amiko kutimis leviĝi frue en la mateno por ekzerci, tamen li devis rezigni tiun planon pro sia fratino. ŝi estis iom piema kaj ŝi diris, ke tiel komenci la tagon ŝajnas terure.
 
-Li anstataŭe tenis sin veka nokte kaj ludis, post kiam la familio jam enlitiĝis, sed eĉ tio ne utilis, ĉar tio havigis al la domo malbonan reputacion. Survoje hejmen malfrue la pre-terpasantoj haltis ekstere por aŭskulti kaj la sekvantan mate-
-
-non disfamiĝis tra la urbo, ke terura murdo okazis la antaŭan
+Li anstataŭe tenis sin veka nokte kaj ludis, post kiam la familio jam enlitiĝis, sed eĉ tio ne utilis, ĉar tio havigis al la domo malbonan reputacion. Survoje hejmen malfrue la pre-terpasantoj haltis ekstere por aŭskulti kaj la sekvantan matenon disfamiĝis tra la urbo, ke terura murdo okazis la antaŭan
 
 nokton ĉe sinjoro Jefferson; ili rakontis, kiel ili aŭdis la plor-kriojn de la viktimo kaj la brutalajn malbenojn kaj blasfemojn de la murdanto, sekvatajn de peto por kompato kaj la lastan
 
@@ -5680,9 +5418,7 @@ zorgoj, kaj emociis lian patrinon preskaŭ ĝis larmoj.
 
 ŝi diris, ke tio memorigas ŝin pri la kompatinda patro (la
 
-kompatindulon englutis ŝarko, dum li sin banis ĉe la marbordo de Nova Gvineo — sed ŝi ne povis klarigi, kia estis la in-
-
-terrilato).
+kompatindulon englutis ŝarko, dum li sin banis ĉe la marbordo de Nova Gvineo — sed ŝi ne povis klarigi, kia estis la interrilato).
 
 Poste oni konstruis por li malgrandan barakon en la fundo de la ĝardeno, je kvaronmejlo de la domo, kaj devigis lin
 
@@ -5730,13 +5466,9 @@ de la insulo kaj nin transportos.
 
 — li gruntis, remante reen al la insulo.
 
-Henley preparis sin por boatfesto kaj estis plena de movado. En la urbo ni renkontis multajn konatojn niajn kaj en ilia agrabla kunesto la tempo forpasis sufiĉe rapide; estis tial preskaŭ la dekunua antaŭ ol ni komencis nian kvarmejlan mar-
+Henley preparis sin por boatfesto kaj estis plena de movado. En la urbo ni renkontis multajn konatojn niajn kaj en ilia agrabla kunesto la tempo forpasis sufiĉe rapide; estis tial preskaŭ la dekunua antaŭ ol ni komencis nian kvarmejlan marŝon al nia hejmo, kiel ni jam lernis nomi nian boateton.
 
-ŝon al nia hejmo, kiel ni jam lernis nomi nian boateton.
-
-Estis malgaja nokto, iom malvarma, kaj falis maldensa pluvo; trene marŝante tra la mallumaj, silentaj kampoj, mallaŭ-
-
-te interparolante kaj scivolante, ĉu ni iras la ĝustan vojon aŭ ne, ni pensis pri la komforta boato kun la hela lumo radianta tra la streĉita kanvaso; pri Harris kaj Montmorency, pri la viskio kaj ni deziris, ke ni estu tie.
+Estis malgaja nokto, iom malvarma, kaj falis maldensa pluvo; trene marŝante tra la mallumaj, silentaj kampoj, mallaŭte interparolante kaj scivolante, ĉu ni iras la ĝustan vojon aŭ ne, ni pensis pri la komforta boato kun la hela lumo radianta tra la streĉita kanvaso; pri Harris kaj Montmorency, pri la viskio kaj ni deziris, ke ni estu tie.
 
 Ni imagis bildon pri ni mem denove en la boato, lacaj kaj
 
@@ -5746,9 +5478,7 @@ grandajn pantranĉaĵojn; ni povis aŭdi la gajan klakadon de
 
 niaj tranĉiloj, la ridantajn voĉojn plenigantaj la tutan lokon kaj superfluantaj tra la aperturo en la nokton. Ni rapidis an-taŭen por realigi la vizion.
 
-Ni trafis fine la bordvojeton kaj tio nin feliĉiĝis; ĉar antaŭe ni ne estis tro certaj, ĉu ni marŝas al la rivero aŭ for de ĝi, kaj kiam vi estas laca kaj deziras enlitiĝi, tiaj malcertaĵoj vin maltrankviligas. Ni preterpasis Shiplake, kiam la horloĝo sonoris kvaronon antaŭ la dekdua; tiam Georgo diris, enpensi-
-
-ĝinte:
+Ni trafis fine la bordvojeton kaj tio nin feliĉiĝis; ĉar antaŭe ni ne estis tro certaj, ĉu ni marŝas al la rivero aŭ for de ĝi, kaj kiam vi estas laca kaj deziras enlitiĝi, tiaj malcertaĵoj vin maltrankviligas. Ni preterpasis Shiplake, kiam la horloĝo sonoris kvaronon antaŭ la dekdua; tiam Georgo diris, enpensiĝinte:
 
 —Vi hazarde memoras, kiu el la insuloj ĝi estas, ĉu?
 
@@ -5768,9 +5498,7 @@ Ni kuris esperplene al la tria, kaj brukriis.
 
 Neniu respondo!
 
-La situacio jam estis serioza. Estis post noktmezo. La hoteloj ĉe Shiplake kaj Henley sendube estis plenplenaj; ni ne po-
-
-vis ĉirkaŭvagi, vekante la dometanojn kaj domokupantojn
+La situacio jam estis serioza. Estis post noktmezo. La hoteloj ĉe Shiplake kaj Henley sendube estis plenplenaj; ni ne povis ĉirkaŭvagi, vekante la dometanojn kaj domokupantojn
 
 meze de la nokto por informiĝi, ĉu ili luas ĉambrojn! Georgo
 
@@ -5790,10 +5518,7 @@ kvara insulo, sed ni ne havis pli bonan feliĉon. La pluvo jam
 
 falis rapide kaj evidente intencis daŭri. Ni estis tute malsekaj, malvarmaj kaj malfeliĉaj. Ni scivolis, ĉu vere estas nur kvar
 
-insuloj, aŭ ĉu pli; aŭ ĉu ni entute estas proksime de la insuloj; aŭ ĉu ni estas ie ajn en la limo de unu mejlo de tie, kie ni devus esti, aŭ tute en la malĝusta parto de la rivero; ĉio ŝaj-178
-
-
-nis tiel stranga kaj alia en la mallumo. Ni komprenis la suferojn de la bubetoj en la arbareto.
+insuloj, aŭ ĉu pli; aŭ ĉu ni entute estas proksime de la insuloj; aŭ ĉu ni estas ie ajn en la limo de unu mejlo de tie, kie ni devus esti, aŭ tute en la malĝusta parto de la rivero; ĉio ŝajnis tiel stranga kaj alia en la mallumo. Ni komprenis la suferojn de la bubetoj en la arbareto.
 
 uste kiam ni jam tute malesperiĝis — jes, mi scias, ke tiam
 
@@ -5871,9 +5596,7 @@ poste ni trinkus viskion, se ni estus povintaj trovi la viskion, sed ni ne povis
 
 Tiun nokton mi dormus bone kaj mi estus dorminta eĉ pli
 
-bone, se Harris ne estus tie. Mi nebule memoras, ke minimume dek du fojojn dum la nokto min vekis Harris, ĉirkaŭva-
-
-ganta en la boato kun lantemo kaj serĉanta siajn vestojn. ŝajnas, ke pri siaj vestoj li estis maltrankvila la tutan nokton.
+bone, se Harris ne estus tie. Mi nebule memoras, ke minimume dek du fojojn dum la nokto min vekis Harris, ĉirkaŭvaganta en la boato kun lantemo kaj serĉanta siajn vestojn. ŝajnas, ke pri siaj vestoj li estis maltrankvila la tutan nokton.
 
 Dufoje li ellitigis Georgon kaj min por vidi, ĉu ni kuŝas sur
 
@@ -6013,9 +5736,7 @@ Mi rimarkas, ke plej multaj malnovaj riveruloj estas same
 
 sindetenemaj, ĉiufoje kiam forta remado estas necesa. Vi povas ĉiam distingi malnovan riverulon per la maniero, en kiu
 
-li sin sternas sur la kusenoj sur la fundo de la boato kaj kuraĝiĝas la remantojn, rakontante al ili anekdotojn pri la mirin-
-
-daj faroj, kiujn li färis lastjare.
+li sin sternas sur la kusenoj sur la fundo de la boato kaj kuraĝiĝas la remantojn, rakontante al ili anekdotojn pri la mirindaj faroj, kiujn li färis lastjare.
 
 —ĉu vi nomas tion malfacila laboro! — li diras malrapide,
 
@@ -6153,9 +5874,7 @@ Ili diris, ke ili estas pretaj, kaj la knabo sur la kajeto prenis hokstangon kaj
 
 Kio tiam sekvis, tion Georgo ne povas rakonti detale. Li
 
-konfuze memoras, ke tuj post la ekiro li ricevis fortegan frapon sur la dorso, donitan de tenilparto de la remilo de nume-
-
-ro kvin, kaj samtempe lia propra benko ŝajne magie malaperis sub li kaj lasis lin sidanta sur la tabuloj. Li ankaŭ rimarkis, kiel kuriozan cirkonstancon, ke numero du kuŝis en la sama
+konfuze memoras, ke tuj post la ekiro li ricevis fortegan frapon sur la dorso, donitan de tenilparto de la remilo de numero kvin, kaj samtempe lia propra benko ŝajne magie malaperis sub li kaj lasis lin sidanta sur la tabuloj. Li ankaŭ rimarkis, kiel kuriozan cirkonstancon, ke numero du kuŝis en la sama
 
 momento sur la dorso ĉe la fundo de la boato, kun la kruroj
 
@@ -6204,9 +5923,7 @@ atingas kaj preterpasas, tio lin ne ĉagrenas; fakte ili ĉiuj lin atingas kaj p
 
 kontraŭ ambicio kaj memfiero.
 
-Simpla praktika remado de la irigu-la-boaton-antaŭenspeco ne estas arto tre malfacile akirebla, sed la viro bezonas multe da ekzercado por senti sin senĝena, kiam li remas preter junulinoj. enas la novulon la ”takto”. — Estas rimarkin-
-
-de, — li diras, kiam la dudekan fojon en kvin minutoj li malimplikas siajn remilojn de viaj; — mi fartas tre bone, kiam mi estas sola!
+Simpla praktika remado de la irigu-la-boaton-antaŭenspeco ne estas arto tre malfacile akirebla, sed la viro bezonas multe da ekzercado por senti sin senĝena, kiam li remas preter junulinoj. enas la novulon la ”takto”. — Estas rimarkinde, — li diras, kiam la dudekan fojon en kvin minutoj li malimplikas siajn remilojn de viaj; — mi fartas tre bone, kiam mi estas sola!
 
 Rigardi du novulojn penantaj observi la takton unu kun la
 
@@ -6332,9 +6049,7 @@ Mi rimarkis kun feliĉo, ke ili ankoraŭ havis sufiĉe da decosento por aspekti 
 
 li estas konato ilia. Ili diris, ke ili esperas, ke li ne konsideros ilin kapablaj tiel insulti iun alian ol propran personan amikon.
 
-Kompreneble tio, ke ili erare prenis lin por amiko, ilin senkulpigis. Mi memoras, ke Harris foje rakontis al mi pri travi-
-
-vaĵo, kiun li havis, dum li sin banis ĉe Bulonjo. ĉirkaŭnaĝante apud la marbordo, li subite sentis, ke iu lin prenas ĉe la nuko de malantaŭe kaj perforte puŝas sub la akvon. Li baraktis furioze, sed tiu, kiu lin tenis, ŝajnis kompleta Herkulo laŭ for-to kaj ĉiuj liaj penadoj sin savi estis vanaj. Li jam ĉesis piedbati kaj penis pensi pri solenaj aferoj, kiam la kaptinto lin liberigis.
+Kompreneble tio, ke ili erare prenis lin por amiko, ilin senkulpigis. Mi memoras, ke Harris foje rakontis al mi pri travivaĵo, kiun li havis, dum li sin banis ĉe Bulonjo. ĉirkaŭnaĝante apud la marbordo, li subite sentis, ke iu lin prenas ĉe la nuko de malantaŭe kaj perforte puŝas sub la akvon. Li baraktis furioze, sed tiu, kiu lin tenis, ŝajnis kompleta Herkulo laŭ for-to kaj ĉiuj liaj penadoj sin savi estis vanaj. Li jam ĉesis piedbati kaj penis pensi pri solenaj aferoj, kiam la kaptinto lin liberigis.
 
 Li stariĝis sur la piedoj kaj serĉis per la okuloj tiun, kiu volis lin murdi. La murdisto staris apude, gaje ridanta, sed tuj kiam li vidis la vizaĝon de Harris eliĝanta el la akvo, li saltis malantaŭen kaj ŝajnis tre maltrankvila.
 
@@ -6356,9 +6071,7 @@ ventoplenan tagon ni decidis provi tiun sporton. Tiam ni libertempis en Yarmouth
 
 Yare. Ni luis velboaton ĉe la boatejo apud la ponto kaj ekiris.
 
-—Estas iom ŝtorma tago, — la viro diris al ni, kiam ni ekveturis: — prefere faldu unu refon kaj lofu, tuj kiam vi tra-
-
-pasis la kurbon.
+—Estas iom ŝtorma tago, — la viro diris al ni, kiam ni ekveturis: — prefere faldu unu refon kaj lofu, tuj kiam vi trapasis la kurbon.
 
 Ni diris, ke tion ni nepre faros, kaj foriris de li kun gaja
 
@@ -6430,9 +6143,7 @@ alprenis kaj sukcesis ĉirkaŭbraki la boatrandon kaj lasis la
 
 boaton rapidi laŭvole.
 
-La boato veturis kontraŭ la fluo ĉirkaŭ unu mejlon kun rapideco, kun kiu neniam mi de tiam velveturis kaj neniam vo-
-
-las ankoraŭfoje. Tiam ĉe kurbiĝoo ĝi kliniĝis flanken, ĝis la
+La boato veturis kontraŭ la fluo ĉirkaŭ unu mejlon kun rapideco, kun kiu neniam mi de tiam velveturis kaj neniam volas ankoraŭfoje. Tiam ĉe kurbiĝoo ĝi kliniĝis flanken, ĝis la
 
 duono de la velo estis sub la akvo. Mirakle ĝi rektiĝis kaj flugis al longa malalta tavolo de mola ŝlimo.
 
@@ -6455,9 +6166,7 @@ tri horoj, antaŭ ol iu aperis. Tio estis maljuna fiŝkaptisto, kiu fine, kun tr
 
 Kunkalkulante la trinkmonon al la viro, kiu nin revenigis,
 
-pagon por la rompitaj remiloj kaj tion, ke ni estis en la boato kvar horojn kaj duonon, tiu velveturado kostis al ni la poŝ-
-
-monon de sufiĉe konsiderinda nombro da semajnoj. Sed ni
+pagon por la rompitaj remiloj kaj tion, ke ni estis en la boato kvar horojn kaj duonon, tiu velveturado kostis al ni la poŝmonon de sufiĉe konsiderinda nombro da semajnoj. Sed ni
 
 akiris sperton, kaj oni diras, ke tio estas malmultekosta je ia ajn prezo.
 
@@ -6527,9 +6236,7 @@ La ŝalupo de miaj amikoj nin lasis iom sub la groto kaj tiam
 
 Harris volis argumenti, ke la vico remi estas mia. Tio ŝajnis al mi plej absurda. Ni interkonsentis en la mateno, ke mi venigu la boaton ĝis tri mejloj preter Reading. Nu, jen ni estis dek mejlojn preter Reading! Sendube nun denove estis ilia vico.
 
-Tamen mi povis igi nek Georgon nek Harris rigardi la aferon laŭ la ĝusta vidpunkto; do, por ŝpari disputadon mi pre-
-
-nis la remilojn. Mi ankoraŭ ne remis unu minuton, kiam Georgo rimarkis ion nigran flosanta sur la akvo kaj ni aliris ĝin.
+Tamen mi povis igi nek Georgon nek Harris rigardi la aferon laŭ la ĝusta vidpunkto; do, por ŝpari disputadon mi prenis la remilojn. Mi ankoraŭ ne remis unu minuton, kiam Georgo rimarkis ion nigran flosanta sur la akvo kaj ni aliris ĝin.
 
 
 Je nia alproksimiĝo Georgo klinis sin antaŭen kaj prenis ĝin.
@@ -6569,9 +6276,7 @@ Ses ŝilingoj ĉiusemajne ne kuntenas tre firme la korpon kaj
 
 animon. Havante inter ili nur tiel malfortan ligilon, ili deziras disiĝi unu de la alia; iun tagon, mi supozas, la doloro kaj enua monotoneco de ŝia vivo staris antaŭ ŝiaj okuloj pli klare ol
 
-ordinare kaj la mokanta fantomo ŝin timigis. ŝi la lastan fojon petis siajn amikojn, sed ĉe la malvarma muro de ilia res-
-
-pektindeco la voĉo de la pekinta elpelito falis ne atentita; tiam ŝi iris vidi sian infanon — tenis ĝin en la brakoj kaj kisis ĝin en laca, malvigla maniero kaj sen montri apartan emocion ŝi
+ordinare kaj la mokanta fantomo ŝin timigis. ŝi la lastan fojon petis siajn amikojn, sed ĉe la malvarma muro de ilia respektindeco la voĉo de la pekinta elpelito falis ne atentita; tiam ŝi iris vidi sian infanon — tenis ĝin en la brakoj kaj kisis ĝin en laca, malvigla maniero kaj sen montri apartan emocion ŝi
 
 metis en ĝian manon unupencan skatolon da ĉokolado, kiun
 
@@ -6600,9 +6305,7 @@ helpu al ŝi! kaj al ĉiuj aliaj pekintoj, se estas ankoraŭ aliaj.
 
 Goring sur la maldekstra bordo kaj Streatley sur la dekstra
 
-estas ambaŭ kune aŭ aparte ĉarmaj lokoj por kelktaga restado. La etendaĵoj ĝis Pangbourne tentas al sunplena velvetu-
-
-rado aŭ subluna remado kaj la ĉirkaŭa kamparo estas plena
+estas ambaŭ kune aŭ aparte ĉarmaj lokoj por kelktaga restado. La etendaĵoj ĝis Pangbourne tentas al sunplena velveturado aŭ subluna remado kaj la ĉirkaŭa kamparo estas plena
 
 de beleco. Ni intencis rapidi por atingi Wallingford la saman
 
@@ -6740,9 +6443,7 @@ krom kelkdekon da leŭciskoj kaj ezoketoj; mi ĝuste volis rezigni, kiam subite 
 
 Mi kredis, ke venas ankoraŭ etulo kaj mi penis ĝin altiri. Pendigu min, se mi povis movi la kanon! Mi bezonis duonhoron
 
-— duonhoron, sinjoro! — por alterigi tiun fiŝon; ĉiumomente mi kredis, ke la ŝnureto tuj rompiĝos! Fine mi ĝin eligis kaj kion vi pensas, ke ĝi estis? Sturgo! kvardekfunta sturgo! kaptita per ŝnureto, sinjoro! Jes, ne mirinde, ke vi aspektas surprizita — mi prenos ankoraŭ tri da skota, trinkejestro, mi pe-
-
-tas.
+— duonhoron, sinjoro! — por alterigi tiun fiŝon; ĉiumomente mi kredis, ke la ŝnureto tuj rompiĝos! Fine mi ĝin eligis kaj kion vi pensas, ke ĝi estis? Sturgo! kvardekfunta sturgo! kaptita per ŝnureto, sinjoro! Jes, ne mirinde, ke vi aspektas surprizita — mi prenos ankoraŭ tri da skota, trinkejestro, mi petas.
 
 Tiam li rakontas pri la miro de ĉiu, kiu vidis ĝin; pri tio,
 
@@ -6782,9 +6483,7 @@ dum du fiŝoj kalkuliĝus kiel tridek, tri kvardek, kaj tiel plu.
 
 i estas plano simpla kaj facile funkciebla, kaj en la lasta
 
-tempo oni priparolis ĝian eventualan uzon flanke de la fiŝkaptistaro ĝenerale. Fakte, antaŭ du jaroj ĝian alprenon reko-
-
-mendis la komitato de la Tamiza Fiŝkaptista Asocio, sed kelkaj el la pli malnovaj anoj kontraŭstaris. Ili diris, ke la ideon ili konsideros, se la nombro estos duobligita kaj ĉiu fiŝo kalkuliĝos kiel dudek.
+tempo oni priparolis ĝian eventualan uzon flanke de la fiŝkaptistaro ĝenerale. Fakte, antaŭ du jaroj ĝian alprenon rekomendis la komitato de la Tamiza Fiŝkaptista Asocio, sed kelkaj el la pli malnovaj anoj kontraŭstaris. Ili diris, ke la ideon ili konsideros, se la nombro estos duobligita kaj ĉiu fiŝo kalkuliĝos kiel dudek.
 
 
 Se iam sur la rivero vi havos liberan vesperon, mi konsilus
@@ -6801,9 +6500,7 @@ pipargilo kaj de tiam ni ne vidis lin — Georgo kaj mi, do, kaj la hundo, lasit
 
 iom da ripozo kaj aliaj aferoj.
 
-Ni eniris la saloneton kaj sidiĝis. Estis tie maljunulo, fumanta longan argilan pipon, kaj nature ni komencis interba-
-
-bili.
+Ni eniris la saloneton kaj sidiĝis. Estis tie maljunulo, fumanta longan argilan pipon, kaj nature ni komencis interbabili.
 
 Li informis nin, ke estis hodiaŭ bela tago, kaj ni informis
 
@@ -6961,17 +6658,13 @@ Ni foriris de Streatley frue en la sekvanta mateno, remis
 
 ĝis Culham kaj dormis sub kanvaso en la flankakvo tie.
 
-La rivero ne estas speciale interesa inter Streatley kaj Wallingford. De Cleve vi havas etendaĵon de ses kaj duona mej-
-
-loj sen kluzo. Mi kredas, ke tio estas la plej longa kontinua
+La rivero ne estas speciale interesa inter Streatley kaj Wallingford. De Cleve vi havas etendaĵon de ses kaj duona mejloj sen kluzo. Mi kredas, ke tio estas la plej longa kontinua
 
 etendaĵo ie super Teddington kaj la Oksforda klubo ĝin uzas
 
 por ekzerca remado.
 
-Kiel ajn kontentiga ĉi tiu foresto de kluzoj estas por la remuloj, ĝi tamen estas bedaŭrindaĵo por la nura plezurserĉan-
-
-to.
+Kiel ajn kontentiga ĉi tiu foresto de kluzoj estas por la remuloj, ĝi tamen estas bedaŭrindaĵo por la nura plezurserĉanto.
 
 Rilate min, mi ŝatetas kluzojn. Ili agrable rompas la unutonecon de la remado. Mi ŝatas sidi en boato kaj malrapide
 
@@ -6998,17 +6691,13 @@ estas agrablaj homoj por interbabilo, dum vi preterpasas. Tie
 
 vi renkontas aliajn boatojn, kaj oni interklaĉas pri riveraj aferoj. La Tamizo ne estus tia feinejo, kia ĝi estas, sen siaj flor-vestitaj kluzoj.
 
-Parolante pri kluzoj, mi memoras pri akcidento, kiu preskaŭ trafis Georgon kaj min iun someran matenon ĉe Hamp-
-
-ton Court.
+Parolante pri kluzoj, mi memoras pri akcidento, kiu preskaŭ trafis Georgon kaj min iun someran matenon ĉe Hampton Court.
 
 Estis belega tago kaj la kluzo estis plenplena; kiel kutime
 
 okazas ĉe la rivero, spekulacia fotisto estis fotanta nin ĉiujn, dum ni kuŝis sur la leviĝanta akvo.
 
-Unue mi ne komprenis, kio okazas, kaj mi estis treege surprizita, kiam mi rimarkis Georgon rapide glatigi la pantalo-
-
-non, ĉifi la harojn kaj surmeti la ĉapon diboĉule sur la malan-taŭon de la kapo, kaj tiam alpreni mienon de kunmiksitaj
+Unue mi ne komprenis, kio okazas, kaj mi estis treege surprizita, kiam mi rimarkis Georgon rapide glatigi la pantalonon, ĉifi la harojn kaj surmeti la ĉapon diboĉule sur la malan-taŭon de la kapo, kaj tiam alpreni mienon de kunmiksitaj
 
 afablo kaj malĝojo, sidiĝi en gracia pozo kaj peni kaŝi la piedojn.
 
@@ -7041,9 +6730,7 @@ iun malantaŭe krii:
 
 Mi ne povis min turni por vidi, kio okazas, kaj kies nazon
 
-oni devas rigardi. Mi ŝtele rigardis flanken al la nazo de Georgo! i estis en ordo — almenaŭ ĝi havis nenian malbona-
-
-ĵon, kiun oni povus aliigi. Mi strabis malsupren al la propra, kaj ankaŭ tio ŝajnis ĉio, kion oni povis esperi.
+oni devas rigardi. Mi ŝtele rigardis flanken al la nazo de Georgo! i estis en ordo — almenaŭ ĝi havis nenian malbonaĵon, kiun oni povus aliigi. Mi strabis malsupren al la propra, kaj ankaŭ tio ŝajnis ĉio, kion oni povis esperi.
 
 —Rigardu vian nazon, stulta azeno! — venis ankoraŭfoje
 
@@ -7130,9 +6817,7 @@ brita tempo; tiam ĝi nomiĝis Caer Doren, ”La civito sur la
 
 akvo”. Poste la romianoj starigis tie grandan tendejon kaj la
 
-fortikaĵoj, kiuj ĝin ĉirkaŭis, ŝajnas nun malaltaj, egalaj montetoj. En la saksa tempo ĝi estis la ĉefurbo de Wessex. i estas tre malnova kaj iam estis tre forta kaj granda. Nun ĝi si-
-
-das, deflankiĝinta de la moviĝanta mondo, duondormas kaj
+fortikaĵoj, kiuj ĝin ĉirkaŭis, ŝajnas nun malaltaj, egalaj montetoj. En la saksa tempo ĝi estis la ĉefurbo de Wessex. i estas tre malnova kaj iam estis tre forta kaj granda. Nun ĝi sidas, deflankiĝinta de la moviĝanta mondo, duondormas kaj
 
 sonĝas.
 
@@ -7140,13 +6825,9 @@ sonĝas.
 
 estas abunda kaj belega. Se vi tranoktas sur la tero en Clifton, vi ne povas fari pli bone ol gasti ĉe ”Barley Mow”. Mi dirus,
 
-ke ĝi estas, senescepte, la plej kurioza, plej malnovmoda gastejo sur la rivero. i staras dekstre de la ponto, tute for de la vilaĝo. iaj malaltaj gabloj, pajlotegita tegmento kaj latisfenestroj donas al ĝi fe-libran aspekton, dum interne ĝi aspek-
+ke ĝi estas, senescepte, la plej kurioza, plej malnovmoda gastejo sur la rivero. i staras dekstre de la ponto, tute for de la vilaĝo. iaj malaltaj gabloj, pajlotegita tegmento kaj latisfenestroj donas al ĝi fe-libran aspekton, dum interne ĝi aspektas eĉ pli pratempa.
 
-tas eĉ pli pratempa.
-
-i ne estus taŭga restadejo por heroino de moderna romano. Heroino de moderna romano ĉiam estas ”diine altsta-
-
-tura”, kaj ĉiam ”rektiĝas ĝis sia plena alto”. En ”Barley” ŝi fra-pus la kapon al la plafono ĉiufoje, kiam ŝi tion farus.
+i ne estus taŭga restadejo por heroino de moderna romano. Heroino de moderna romano ĉiam estas ”diine altstatura”, kaj ĉiam ”rektiĝas ĝis sia plena alto”. En ”Barley” ŝi fra-pus la kapon al la plafono ĉiufoje, kiam ŝi tion farus.
 
 Ankaŭ por gastigi ebriulon ĝi estus netaŭga domo. Troviĝas tro multe de tiaj surprizoj, kiaj neatendataj ŝtupoj kon-dukantaj malsupren en ĉi tiun ĉambron kaj supren en tiun;
 
@@ -7166,9 +6847,7 @@ kiom oni sopiras en lanuga lito. Je duono post la oka ni jam
 
 finis la matenmanĝon kaj trapasis la Clifton-kluzon.
 
-De Clifton ĝis Culham la riverbordoj estas plataj, monotonaj kaj seninteresaj, sed post kiam vi trapasis la Culham-klu-
-
-zon — la plej malvarman kaj plej profundan kluzon sur la
+De Clifton ĝis Culham la riverbordoj estas plataj, monotonaj kaj seninteresaj, sed post kiam vi trapasis la Culham-kluzon — la plej malvarman kaj plej profundan kluzon sur la
 
 rivero — la pejzaĝo pliboniĝas.
 
@@ -7189,9 +6868,7 @@ tago, la 21-an de ; en la preĝejo de Sankta Helena estas registrite, ke W. Lee,
 
 krom nur tri”. Se vi faros kalkulon vi trovos, ke la nombro de la familio de Sinjoro W. Lee estis cent naŭdek sep. Sinjoro W.
 
-Lee — kvinfoje urbestro de Abingdon — estis sendube bonfaranto al sia generacio, sed mi esperas, ke ne troviĝas mul-
-
-taj de lia speco en ĉi tiu jam tro plena deknaŭa jarcento.
+Lee — kvinfoje urbestro de Abingdon — estis sendube bonfaranto al sia generacio, sed mi esperas, ke ne troviĝas multaj de lia speco en ĉi tiu jam tro plena deknaŭa jarcento.
 
 De Abingdon ĝis Nuneham Courtenay estas ĉarma etendaĵo. La Nuneham-parko estas treege vizitinda. in rigardi
 
@@ -7225,17 +6902,13 @@ rivero, kiun mi konas. Vi devas naskiĝi sur tiu peco de akvo
 
 por ĝmpreni. Mi traveturis ĝin jam sufiĉe ofte, tamen mi
 
-ankoraŭ ne sukcesis scipovi ĝin. Viro, kiu povas remi laŭ rekta vojo de Oksfordo al Iffley, povas sendube ankaŭ loĝi opor-
-
-tune sub unu tegmento kun la edzino, la bopatrino, la plejaĝa
+ankoraŭ ne sukcesis scipovi ĝin. Viro, kiu povas remi laŭ rekta vojo de Oksfordo al Iffley, povas sendube ankaŭ loĝi oportune sub unu tegmento kun la edzino, la bopatrino, la plejaĝa
 
 fratino kaj la maljuna servistino, kiu estis kun la familio, kiam li estis infaneto.
 
 Unue la fluo vin pelas sur la dekstran bordon, poste sur la
 
-maldekstran, tiam ĝi portas vin al la mezo, turnas vin trifoje, reportas vin almonte kaj ĉiam finas la ludon penante fra-
-
-kasi vntraŭ kolegia boato.
+maldekstran, tiam ĝi portas vin al la mezo, turnas vin trifoje, reportas vin almonte kaj ĉiam finas la ludon penante frakasi vntraŭ kolegia boato.
 
 Sekve de tio ni kompreneble malhelpis la iradon de multaj aliaj boatoj en la daŭro de la mejlo kaj ili nian, kaj sekve de tio, estiĝis kompreneble multe da forta lingvaĵo.
 
@@ -7291,9 +6964,7 @@ unuan tagon havis dek unu batalojn kaj la duan dek kvar kaj
 
 evidente kredis, ke li trafis en la ĉielon.
 
-Inter homoj denaske tro malfortaj aŭ denaske tro mallaboremaj por ĝui kontraŭfluan laboradon, laŭ via prefero, es-
-
-tas kutimo lupreni boaton ĉe Oksfordo kaj remi alvale. Por la
+Inter homoj denaske tro malfortaj aŭ denaske tro mallaboremaj por ĝui kontraŭfluan laboradon, laŭ via prefero, estas kutimo lupreni boaton ĉe Oksfordo kaj remi alvale. Por la
 
 energiuloj tamen la kontraŭflua veturado estas preferinda.
 
@@ -7310,9 +6981,7 @@ ili estas kompletigitaj per ĉiuj necesaj aranĝoj — aŭ per preskaŭ ĉiuj �
 
 Tamen ili ne estas ornamaj. Boato luprenita sur la rivero
 
-super Marlow ne estas boato, per kiu vi povas brili kaj paradi. La luprenita riverboato tre baldaŭ ĉesigas tiaspecan sen-
-
-sencaĵon flanke de siaj okupantoj. Jen ĝia ĉefa, oni povas diri,
+super Marlow ne estas boato, per kiu vi povas brili kaj paradi. La luprenita riverboato tre baldaŭ ĉesigas tiaspecan sensencaĵon flanke de siaj okupantoj. Jen ĝia ĉefa, oni povas diri,
 
 ĝia sola rekomendo.
 
@@ -7344,9 +7013,7 @@ Mia propra penso, kiam mi unue vidis la objekton, estis, ke
 
 ĝi estas ia romia restaĵo, — restaĵo de kio, mi ne scias, eble de ĉerko.
 
-En la proksimeco de supra Tamizo abundas romiaj restaĵoj, kaj mia diveno ŝajnis al mi tre probabla; tamen nia seri-
-
-oza junulo, kiu estis ioma geologo, ridindigis mian teorion pri romia restaĵo kaj diris, ke eĉ al la plej malalta intelekto (en kies kategorion, li ŝajnis bedaŭri, li ne povas konscience en-vicigi mian) estas klare, ke tio, kion la knabo trovis, estas
+En la proksimeco de supra Tamizo abundas romiaj restaĵoj, kaj mia diveno ŝajnis al mi tre probabla; tamen nia serioza junulo, kiu estis ioma geologo, ridindigis mian teorion pri romia restaĵo kaj diris, ke eĉ al la plej malalta intelekto (en kies kategorion, li ŝajnis bedaŭri, li ne povas konscience en-vicigi mian) estas klare, ke tio, kion la knabo trovis, estas
 
 fosilio de baleno; li atentigis nin pri la diversaj atestaĵoj pru-vantaj, ke ĝi sendube apartenas al la antaŭglacia epoko.
 
@@ -7407,9 +7074,7 @@ trans la malprofundaĵojn, ĵetanta diamantojn de la muelilradoj, transdonanta k
 
 pontojn, heliganta iun malgrandan urbeton, ĉarmiganta ĉiun
 
-vojeton kaj herbejon, kuŝanta implikita inter la junkoj, rigardanta ridante el ĉiu golfeto, gaje lumetanta sur multe da malproksimaj veloj, balzamanta la aeron per helo — estas ora fe-
-
-rivereto.
+vojeton kaj herbejon, kuŝanta implikita inter la junkoj, rigardanta ridante el ĉiu golfeto, gaje lumetanta sur multe da malproksimaj veloj, balzamanta la aeron per helo — estas ora ferivereto.
 
 Sed rivero — malvarma kaj laca, kun senĉesaj pluvgutoj falantaj sur ĝian brunan kaj malviglan akvon, kun sono, kvazaŭ
 
@@ -7420,9 +7085,7 @@ tute mallumaj kaj silentaj, vualitaj per siaj vapornebuloj, staras simile al fan
 
 fantomoj de amikoj preterlasitaj — estas fantomvizitata rivero tra la lando de vanaj bedaŭroj.
 
-Sunlumo estas la vivsango de la naturo. Patrino Tero rigardis al ni per tiel malviglaj, senanimaj okuloj, kiam la sunlumo formortis el ĝi. Ni fariĝas malgajaj, estante tiam kun ŝi; ŝi ŝajnas ne koni nin, nek amis nin. ŝi estas kiel vidvino, kiu per-
-
-dis la edzon, kiun ŝi amis kaj ŝiaj infanoj tuŝas ŝian manon kaj rigardas supren al ŝi en la okulojn, sed ne ricevas rideton.
+Sunlumo estas la vivsango de la naturo. Patrino Tero rigardis al ni per tiel malviglaj, senanimaj okuloj, kiam la sunlumo formortis el ĝi. Ni fariĝas malgajaj, estante tiam kun ŝi; ŝi ŝajnas ne koni nin, nek amis nin. ŝi estas kiel vidvino, kiu perdis la edzon, kiun ŝi amis kaj ŝiaj infanoj tuŝas ŝian manon kaj rigardas supren al ŝi en la okulojn, sed ne ricevas rideton.
 
 Dum tiu tuta tago ni remadis tra la pluvo kaj tio estis melankolia laboro. Komence ni ŝajnigis, ke ni ĝin ĝuas. Ni diris, ke tio estas ŝanĝo, kaj ke ni ŝatas vidi la riveron sub ĝiaj diversaj aspektoj. Ni diris, ke ni ne povas esperi, ke estos ĉiam sunbrilo, nek deziri tion. Ni diris unu al la alia, ke la naturo estas belega, eĉ kun siaj larmoj.
 
@@ -7436,9 +7099,7 @@ Georgo estis pli serioza kaj ne forlasis la ombrelon.
 
 Ni suprenmetis la kovrilon antaŭ ol ni lunĉis kaj lasis ĝin
 
-supre la tutan posttagmezon lasante nur malgrandan malfermaĵon en la antaŭo, ĉe kiu unu el ni povis padeli kaj obser-
-
-vi. Tiamaniere ni veturis naŭ mejlojn kaj haltis por la nokto
+supre la tutan posttagmezon lasante nur malgrandan malfermaĵon en la antaŭo, ĉe kiu unu el ni povis padeli kaj observi. Tiamaniere ni veturis naŭ mejlojn kaj haltis por la nokto
 
 iom malsupre de la Day-kluzo.
 
@@ -7537,9 +7198,7 @@ infano kaj la hundo ululis, ĝis mi kredis, ke certe rompiĝos aŭ lia koro aŭ 
 
 Georgo deziris ludi ankoraŭ strofon. Li opiniis, ke kiam li
 
-pli bone akordiĝos kun la muziko kaj povos ĵeti pli da ”sinforlaso” por tiel diri, en sian ludadon, ĝi eble ne ŝajnos tiel malĝoja. La sento de la plimulto tamen estis kontraŭ la eksperi-
-
-mento.
+pli bone akordiĝos kun la muziko kaj povos ĵeti pli da ”sinforlaso” por tiel diri, en sian ludadon, ĝi eble ne ŝajnos tiel malĝoja. La sento de la plimulto tamen estis kontraŭ la eksperimento.
 
 ĉar ne estis farebla io alia, ni enlitiĝis — tio estas, ni senvestiĝis, kaj nin ĵetiĝadis laŭ la fundo de la boato dum ĉirkaŭ tri-kvar horoj. Post tio ni sukcesis spasme dormi ĝis la kvina matene, kiam ni ĉiuj leviĝis kaj manĝis la matenmanĝon.
 
@@ -7598,18 +7257,14 @@ scio, baldaŭ post la kvina, kaj demetus nin en Londono sufiĉe
 
 frue por ebligi al ni manĝi kotleton kaj poste iri al la ejo men-ciita de vi.
 
-Neniu parolis. Ni interrigardis kaj ĉiu ŝajnis vidi la proprajn malnoblajn kaj kulpajn pensojn respegulataj en la viza-
-
-ĝo de la aliaj. En silento ni eltiris kaj traserĉis la valizojn. Ni rigardis laŭlonge de la rivero supren kaj ni rigardis malsupren; nenio homa estis videbla!
+Neniu parolis. Ni interrigardis kaj ĉiu ŝajnis vidi la proprajn malnoblajn kaj kulpajn pensojn respegulataj en la vizaĝo de la aliaj. En silento ni eltiris kaj traserĉis la valizojn. Ni rigardis laŭlonge de la rivero supren kaj ni rigardis malsupren; nenio homa estis videbla!
 
 Dudek minutojn poste, oni povis vidi tri figurojn, sekvatajn de hontema hundo, ŝtele elrampi el la boatejo ĉe ”Cigno”
 
 
 survoje al la stacidomo, vestitajn per la jena nek bela nek parada kostumo:
 
-Nigraj ledaj ŝuoj, malpuraj; flanelaj vestaĵoj por boatveturado, tre malpuraj; bruna felta ĉapelo, tre batita; pluvmante-
-
-lo, tre malseka; ombrelo.
+Nigraj ledaj ŝuoj, malpuraj; flanelaj vestaĵoj por boatveturado, tre malpuraj; bruna felta ĉapelo, tre batita; pluvmantelo, tre malseka; ombrelo.
 
 Ni trompis la boatiston ĉe Pangbourne. Ni ne kuraĝis informi lin, ke ni forkuras de la pluvo. Ni lasis la boaton kaj ĝian tutan enhavon sub lia gardo, kun la instrukcio, ke ĝi estu preta por ni je la naŭa la sekvantan matenon. Se, ni diris — se
 
@@ -7618,9 +7273,7 @@ okazos io neatendita, por malebligi nian revenon, ni skribos
 al li.
 
 
-Ni atingis Paddington je la sepa kaj veturis rekte al la restoracio, kiun mi antaŭe priskribis, kie ni manĝis etan man-
-
-ĝon, lasis Montmorency kune kun la propono, ke vespermanĝo estu preta je duono post la deka, kaj poste ni pluiris ĝis
+Ni atingis Paddington je la sepa kaj veturis rekte al la restoracio, kiun mi antaŭe priskribis, kie ni manĝis etan manĝon, lasis Montmorency kune kun la propono, ke vespermanĝo estu preta je duono post la deka, kaj poste ni pluiris ĝis
 
 Leicester Square.
 

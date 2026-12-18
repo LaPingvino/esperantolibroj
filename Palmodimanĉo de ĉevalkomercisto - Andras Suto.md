@@ -234,9 +234,7 @@ kun honesta ĉevalkomercisto.
 
 Mia mastro, sinjoro Kolhaas ne amikas kun
 
-ĉevalŝtelistoj. Antaŭ Dio kaj homo mi atestas, ke li ne simpatiis kun la ribelantaj ser-
-
-vutuloj, nek kun Tomaso Münzer. Sinjoro
+ĉevalŝtelistoj. Antaŭ Dio kaj homo mi atestas, ke li ne simpatiis kun la ribelantaj servutuloj, nek kun Tomaso Münzer. Sinjoro
 
 Kolhaas adeptas al la leĝa ordo kaj admonadis al nenio alia ol al toleremo. Pli milda kaj
 
@@ -244,9 +242,7 @@ pacema ol li, estis nur nia Sinjor’ Kristo, ankaŭ via mastro bone scias tion,
 
 delonga kliento, same kiel la barona moŝto
 
-Venceslao de Tronka. Sinjoro Mikelo Kolhaas obeas nur al la vortoj de lia pastra moŝ-
-
-to, doktoro Marteno Luther, kaj ĉiufoje li
+Venceslao de Tronka. Sinjoro Mikelo Kolhaas obeas nur al la vortoj de lia pastra moŝto, doktoro Marteno Luther, kaj ĉiufoje li
 
 prenis ties partion, se tiu Münzer atakis kaj
 
@@ -257,9 +253,7 @@ eĉ Azenviando.
 KASTELSOLDULO Kaj Nagelschmidt?
 
 
-Mi petas vin, lasu min en paco! Baldaŭ hejmenvenos sinjoro Kolhaas kaj li, ja tiel ko-
-
-lombanima, eĉ regalos vin per glaso da vino
+Mi petas vin, lasu min en paco! Baldaŭ hejmenvenos sinjoro Kolhaas kaj li, ja tiel kolombanima, eĉ regalos vin per glaso da vino
 
 — rekompence por via impertinento. Se iu
 
@@ -267,9 +261,7 @@ lombanima, eĉ regalos vin per glaso da vino
 
 jen tia estas mia mastro. Se vi volas koni lin,
 
-legu la Biblion! Kaj se vi volus koni la Biblion: ĵetu unusolan rigardon al la vivo de Mi-
-
-kelo Kolhaas! Li estas la enkorpigita Dekalogo kaj ties observo en unu persono.
+legu la Biblion! Kaj se vi volus koni la Biblion: ĵetu unusolan rigardon al la vivo de Mikelo Kolhaas! Li estas la enkorpigita Dekalogo kaj ties observo en unu persono.
 
 KASTELSOLDULO Se tiel, mi do iras. Por esti vartistino, vi tro-saĝiĝis …
 
@@ -357,9 +349,7 @@ mi la eksservutula pasio, kriis ankaŭ lastfoje sinjoro Günther. Kvankam eĉ mi
 ĉevalkomercis.
 
 
-Bedaŭrinde, li diras la veron. Sinjoro Kolhaas havas apud vi palmodimanĉan odo-
-
-ron …
+Bedaŭrinde, li diras la veron. Sinjoro Kolhaas havas apud vi palmodimanĉan odoron …
 
 NAGELSCHMIDT Vi uzas la vortojn de ŝia moŝto Elinjo. ŝi ka-rakterizas la naturon de Mikelo kiel palmodimanĉan. Ankaŭ al tiu pedikulo vi e˛is
 
@@ -496,15 +486,11 @@ prijuĝi, por diri nur ekzemplon, denove li
 
 frapis la kapon al la kastelkomandanto, sed
 
-liajn vortojn mi orele atestadas, vi mem aŭdis ilin, enpaŝante. Li incitas per ili la regan-
-
-tan potencon — kontraŭ si mem kaj ankaŭ
+liajn vortojn mi orele atestadas, vi mem aŭdis ilin, enpaŝante. Li incitas per ili la regantan potencon — kontraŭ si mem kaj ankaŭ
 
 kontraŭ ni, li ja estas amiko de la domo. Ne
 
-estu tiel tolerema al li, mi petegas vin! Toleremo estas kulpo … Ankaŭ la tolerema bo-
-
-neco estas kulpo … (For)
+estu tiel tolerema al li, mi petegas vin! Toleremo estas kulpo … Ankaŭ la tolerema boneco estas kulpo … (For)
 
 NAGELSCHMIDT Kulpo!
 
@@ -546,9 +532,7 @@ homo. Oni devas mortbati ĉiujn kiel rabiajn
 
 hundojn; se vi ne mortbatos lin, li disbatos
 
-vian kapon kaj la tutan landon. ĉi tie ne paroleblas pri pacienco, nek pri indulgo; ni tra-
-
-vivas la epokon de glavo kaj kolero, ne tiun
+vian kapon kaj la tutan landon. ĉi tie ne paroleblas pri pacienco, nek pri indulgo; ni travivas la epokon de glavo kaj kolero, ne tiun
 
 de pardono. Kiu verŝas sian sangon por la
 
@@ -662,13 +646,9 @@ malestimis la kamparanojn; por kiuj li ja tradukis la Biblion nacilingven, se ne
 
 kamparanoj? Eĉ kiam li turnis sntraŭ
 
-ili, li defendis iliajn interesojn, nian reformitan kredon. Se tiam Luther — male al Mün-
+ili, li defendis iliajn interesojn, nian reformitan kredon. Se tiam Luther — male al Münzer — ne gajnus al si la apogon de la feŭdularo, ĉi tiu deviĝus apogi sin sur la armefor-
 
-zer — ne gajnus al si la apogon de la feŭdularo, ĉi tiu deviĝus apogi sin sur la armefor-
-
-toj de la papo kaj nia nacia afero estus definitive perdita. Tiukaze vi nun sidus en la pri-
-
-zono de la papistoj.
+toj de la papo kaj nia nacia afero estus definitive perdita. Tiukaze vi nun sidus en la prizono de la papistoj.
 
 NAGELSCHMIDT Estas liberaj, kiuj sidas en malliberejo. ĉar ili faris, kion ili devis fari. Ni estas sklavoj, Mikelo: sklavoj de la malbona konscienco.
 
@@ -715,9 +695,7 @@ kion patro portis el la foiro? Nu, fermu la
 okulojn!
 
 
-(Enportas la lignan ĉevaleton, lasitan en la antaŭĉambro, sidigas Henrikon sur ĝin.) Nu, ga-
-
-lopo!
+(Enportas la lignan ĉevaleton, lasitan en la antaŭĉambro, sidigas Henrikon sur ĝin.) Nu, galopo!
 
 
 Hip-hop, ne foras Berlino …
@@ -853,9 +831,7 @@ Ankaŭ aliformaj, mi diris. ŝiaj okuloj estas
 
 kiel la lagetoj en ˘eŝbon, ĉe la multpopola
 
-pordego. ŝiaj haroj estas kiel aro da kaprinoj, deirantaj sur la deklivo de la monto Gi-
-
-lead. ŝiaj dentoj estas aro da ŝafinoj, kiuj elvenas al la lavejo; ĉiuj estas en paroj, kaj ne
+pordego. ŝiaj haroj estas kiel aro da kaprinoj, deirantaj sur la deklivo de la monto Gilead. ŝiaj dentoj estas aro da ŝafinoj, kiuj elvenas al la lavejo; ĉiuj estas en paroj, kaj ne
 
 mankas eĉ unu el ili. Kaj la kapo, la formo de
 
@@ -875,9 +851,7 @@ tiam ja estas terura kiel batalantaj taĉmentoj
 ŝultroj, ŝia staturo?
 
 
-Poste mi tiel parolis: Kiel belaj estas ŝiaj paŝoj en sandaloj, ho filino de princo! La svin-
-
-gado de viaj femuroj estas kiel ĉenringoj …
+Poste mi tiel parolis: Kiel belaj estas ŝiaj paŝoj en sandaloj, ho filino de princo! La svingado de viaj femuroj estas kiel ĉenringoj …
 
 
 ĉu tiuj de la majstro aŭ de ŝulamit?
@@ -946,9 +920,7 @@ forkuru, mia Mikelo kaj rigardu, kio okazis
 
 al Nagelschmidt.
 
-(Ili longe ridas. Kolhaas liberigas sin el ŝia brakumo kaj estas elironta. En ĉi tiu momento ko-
-
-menciĝas ekstere senindulga frapbruado, laŭta
+(Ili longe ridas. Kolhaas liberigas sin el ŝia brakumo kaj estas elironta. En ĉi tiu momento komenciĝas ekstere senindulga frapbruado, laŭta
 
 intervoĉado. Oni frapas sur pordo kaj fenestro.
 
@@ -1096,9 +1068,7 @@ via moŝto troviĝas tie.
 Kie tie?
 
 
-En la kastelo de Tronka. Retenita. Li estis veninta kun du nigraj ĉevaloj el Lejpcigo. ĉe-
-
-valoj kun sonoriletoj.
+En la kastelo de Tronka. Retenita. Li estis veninta kun du nigraj ĉevaloj el Lejpcigo. ĉevaloj kun sonoriletoj.
 
 
 uste.
@@ -1156,9 +1126,7 @@ kulpas prie …
 
 Bedaŭrinde.
 
-NAGELSCHMIDT Bedaŭrinde. Li eĉ bedaŭras vin. Pro nura be-daŭro li enrompas la pordon. El ofica konvinkiĝo. Ke la Dio de la larmanta ekzekutis-
-
-to! Dio mia, kiam vi pendumos la larmantajn ekzekutistojn?! Honestajn ekzekutistojn
+NAGELSCHMIDT Bedaŭrinde. Li eĉ bedaŭras vin. Pro nura be-daŭro li enrompas la pordon. El ofica konvinkiĝo. Ke la Dio de la larmanta ekzekutisto! Dio mia, kiam vi pendumos la larmantajn ekzekutistojn?! Honestajn ekzekutistojn
 
 sendu al ni, Sinjoro …
 
@@ -1172,9 +1140,7 @@ NAGELSCHMIDT Tiam benu min, Sinjoro, per la trankvilo de Kolhaas!
 
 ĉu vi bonvolas vidi, kiel ventkapa li estas?
 
-Mi petas la pasleteron, via moŝto, aŭ la elaĉeton, kontante kvindek groŝojn. Alie la ĉe-
-
-valoj restos retenitaj. Tiuj belegaj ĉevaloj.
+Mi petas la pasleteron, via moŝto, aŭ la elaĉeton, kontante kvindek groŝojn. Alie la ĉevaloj restos retenitaj. Tiuj belegaj ĉevaloj.
 
 
 Sed tion mi ja ne lasos …
@@ -1265,16 +1231,12 @@ mano. Servas al imperiestraj interesoj kaj
 frapantaj piedoj. Latronoj de Tronka.
 
 
-Venceslao de Tronka eĉ image ne egalas registaron, nek imperian asembleon. La prin-
-
-co elektisto volas rekvietiĝon …
+Venceslao de Tronka eĉ image ne egalas registaron, nek imperian asembleon. La princo elektisto volas rekvietiĝon …
 
 NAGELSCHMIDT Rekvietiĝon!
 
 
-Finiĝu tiuj multaj arbarbruloj. Ankaŭ Münzer devus tiutempe konsciiĝi pri tio. Li elba-
-
-talis por si kvindekmil pendumilojn. La animo de via propra frato sidas en la ĉielo. Kiun
+Finiĝu tiuj multaj arbarbruloj. Ankaŭ Münzer devus tiutempe konsciiĝi pri tio. Li elbatalis por si kvindekmil pendumilojn. La animo de via propra frato sidas en la ĉielo. Kiun
 
 li elaĉetis per tio?
 
@@ -1289,15 +1251,11 @@ NAGELSCHMIDT Ne egalmezure.
 
 Vi kriadis ”egaleco”. Oni egaligis vian domon
 
-kun la tersurfaco. Nun vi volus kompreneble: ĉiuj kunhavu vian ofendon. Vi estas ego-
-
-isto, Karolo, la homoj jam senspiriĝis en la
+kun la tersurfaco. Nun vi volus kompreneble: ĉiuj kunhavu vian ofendon. Vi estas egoisto, Karolo, la homoj jam senspiriĝis en la
 
 religiaj disputoj, ribeloj kaj sepultado de
 
-mortintoj. Ili volas vivi: labori, eduki infanojn, viziti foirojn; post tiom da tumultoj re-
-
-preni spiron, anstataŭ armilojn, forĝi dompordojn … fenestrokradojn. Trasidi almenaŭ
+mortintoj. Ili volas vivi: labori, eduki infanojn, viziti foirojn; post tiom da tumultoj repreni spiron, anstataŭ armilojn, forĝi dompordojn … fenestrokradojn. Trasidi almenaŭ
 
 unu Kristnaskon pace. Vidu, apenaŭ ni reformis nian kredon, jam novaj reformatoroj
 
@@ -1310,17 +1268,13 @@ NAGELSCHMIDT Ne supozu, ke mi venis por enkonduki pacon sur la teron; mi venis p
 pacon, sed glavon …
 
 
-Jes. Diris Kristo. Sed Nagelschmidt ne konfuzu sin kun la filo de Dio. Remetu vian gla-
-
-von; ĉar ĉiuj, kiuj glavon prenas, per glavo
+Jes. Diris Kristo. Sed Nagelschmidt ne konfuzu sin kun la filo de Dio. Remetu vian glavon; ĉar ĉiuj, kiuj glavon prenas, per glavo
 
 pereos. Ankaŭ tion diris Li. ĉu mi povas peti
 
 ion de vi? Domaĝu, se eblas, la bonan famon
 
-de mia domo! Vi frapas la flankon al tribunala servisto; nature, vi fuĝas al mi. Ne mis-
-
-komprenu min: venu kiel en propran hejmon. Sed ĉiu tribunala servisto frapita sur-
+de mia domo! Vi frapas la flankon al tribunala servisto; nature, vi fuĝas al mi. Ne miskomprenu min: venu kiel en propran hejmon. Sed ĉiu tribunala servisto frapita sur-
 
 buŝe rakontas al sia estro: la amiko de Mikelo Kolhaas faris tion. Vin oni persekutas kaj
 
@@ -1767,9 +1721,7 @@ mian edzon.
 
 KASTELSOLDULO Mian saluton al lia moŝto. (Rapide for.) NAGELSCHMIDT (Ridante aperas.) Bone vi timigis lin, Elinjo.
 
-Se li scius, ke Mikelo reĵetus sur lin nur panon. Ne koleru. Mi promesas: mi ne plu fa-
-
-ras leĝon por mi. ĉi tiu estis mia lasta indigno.
+Se li scius, ke Mikelo reĵetus sur lin nur panon. Ne koleru. Mi promesas: mi ne plu faras leĝon por mi. ĉi tiu estis mia lasta indigno.
 
 
 Kion vi refoje fifaris?
@@ -1850,9 +1802,7 @@ Via hundvenena pasio estas ĉizita al vi sur la
 
 vizaĝo.
 
-NAGELSCHMIDT Proksime al nia reganto mi alprenos mian plej mildan fizionomion. Mi kondutos laŭeble plej fie: pie kaj humile. Serioze mi pre-
-
-paras min por la vojo, Elinjo. Anstataŭ skermado mi ekzercis min ankaŭ hodiaŭ en la
+NAGELSCHMIDT Proksime al nia reganto mi alprenos mian plej mildan fizionomion. Mi kondutos laŭeble plej fie: pie kaj humile. Serioze mi preparas min por la vojo, Elinjo. Anstataŭ skermado mi ekzercis min ankaŭ hodiaŭ en la
 
 fideleco al la imperiestro.
 
@@ -1868,9 +1818,7 @@ fost’ …
 (Kolhaas venas kun Francisko Müller.)
 
 
-Elinjo! Nia savanto, sinjoro Francisko Müller, la plej dokta jurdoktoro de Brandenbur-
-
-go …
+Elinjo! Nia savanto, sinjoro Francisko Müller, la plej dokta jurdoktoro de Brandenburgo …
 
 
 Francisko!
@@ -1907,9 +1855,7 @@ oportune kaj rakontu iom … Dio mia …
 kiom da jaroj ni ne vidis unu la alian?
 
 
-Pasis precize ok jaroj, ekde kiam vi, kvankam afable kaj per molaj vortoj, tamen rifu-
-
-zis min, ĉar — kiel dirite — ĉi tiu fripono
+Pasis precize ok jaroj, ekde kiam vi, kvankam afable kaj per molaj vortoj, tamen rifuzis min, ĉar — kiel dirite — ĉi tiu fripono
 
 estas reĝo Salomono …
 
@@ -1931,9 +1877,7 @@ mi iam estis obsedito. Lasu veni al mi la infanojn, la venĝon, la ĵaluzon, la 
 
 veni al mi la junulojn, la aĝulojn kaj la vidvinojn; la amon kaj la ŝtelitajn azenojn, la
 
-venĝon, la funebron, la marodistojn kaj envultistinojn, la falsajn profetojn, la perseku-
-
-tatojn kaj persekutantojn, la trompantojn
+venĝon, la funebron, la marodistojn kaj envultistinojn, la falsajn profetojn, la persekutatojn kaj persekutantojn, la trompantojn
 
 kaj trompitojn, la sinjoron kaj lian serviston,
 
@@ -1967,9 +1911,7 @@ Terure.
 
 Kiel senkulpigi la homon, se liaj kulpoj ne
 
-estas registritaj? La socio samas kiel … anserhepato en fritpleto! Ne atentata, ĝi mis-
-
-brulas.
+estas registritaj? La socio samas kiel … anserhepato en fritpleto! Ne atentata, ĝi misbrulas.
 
 
 Lasu veni al mi … Antaŭ tribunalon. La samon diras Nagelschmidt.
@@ -1989,9 +1931,7 @@ de pli supre: lasu humilrampi al mi sinjoron
 
 Kallheim, kiu mem estas nur plilongigo de la
 
-plej supera mano. En kiun li, ni esperas, Elinjo povos meti la plendon de la brava ĉeval-
-
-komercisto. Nia amiko Mikelo malsereniĝis.
+plej supera mano. En kiun li, ni esperas, Elinjo povos meti la plendon de la brava ĉevalkomercisto. Nia amiko Mikelo malsereniĝis.
 
 
 Kio malbona, kara?
@@ -2007,9 +1947,7 @@ sorton havos Mikelo, se viaj registristoj metos sub akuzon la tutan homaron, la 
 anserhepaton?
 
 
-Absolvo, memkompreneble. Kun li ni rekomencos la Edenajn tagojn. Kaj mi, kiel Luci-
-
-fero envios lin plu pro la beleco de Eva. (Ili
+Absolvo, memkompreneble. Kun li ni rekomencos la Edenajn tagojn. Kaj mi, kiel Lucifero envios lin plu pro la beleco de Eva. (Ili
 
 ridas.)
 
@@ -2031,9 +1969,7 @@ Kaj de tiam li vomas sangon.
 
 Tion nur fine. La drama knalo konserviĝu
 
-por tiam. Ankaŭ la mizero, kiel en greka dramo, devas esti redaktata. Alimaniere ĝi res-
-
-tas senefika. Do oni postulis senrajte pasleteron de via servisto … (Herse envenas.) …
+por tiam. Ankaŭ la mizero, kiel en greka dramo, devas esti redaktata. Alimaniere ĝi restas senefika. Do oni postulis senrajte pasleteron de via servisto … (Herse envenas.) …
 
 kvankam la Dresdena ĉefnotariejo … jes …
 
@@ -2070,9 +2006,7 @@ pagis la kvindek groŝojn al la doganisto?
 ĉu la ĉevalojn? En karceron? En stalon.
 
 
-En karceron. La princo elektisto estas ŝateganto de ĉevaloj. Do ni devas igi lin ekdoma-
-
-ĝi la ĉevalojn. ĉu oni batis la ĉevalojn?
+En karceron. La princo elektisto estas ŝateganto de ĉevaloj. Do ni devas igi lin ekdomaĝi la ĉevalojn. ĉu oni batis la ĉevalojn?
 
 
 Min oni batis!
@@ -2158,9 +2092,7 @@ Skribe mi pruvis la malpravecon de la postulo de l’ kastelmastro. ĉi tiun par
 
 proceso mi gajnis. Prezo de ses miaj ĉevaloj
 
-elspeziĝis por tio. La barona moŝto Venceslao igis min voki, por transpreni la du ni-
-
-grajn ĉevalojn. El la porkejo.
+elspeziĝis por tio. La barona moŝto Venceslao igis min voki, por transpreni la du nigrajn ĉevalojn. El la porkejo.
 
 
 (Rapide skribas.) El la porkejo …
@@ -2176,9 +2108,7 @@ nuraj ostoj kaj haŭto. Mia postulo en la dua
 
 parto de la proceso estis: estu redonita al mi,
 
-kio estis forprenita. En la Dresdena prokurejo oni dormigis mian apelacion en la tirkes-
-
-to.
+kio estis forprenita. En la Dresdena prokurejo oni dormigis mian apelacion en la tirkesto.
 
 
 Ne dormigis. Oni false prijuĝis ĝin. La ofico,
@@ -2198,9 +2128,7 @@ Oni dormigis ĝin!
 
 Du parencoj de barono Venceslao intermikis
 
-sin en mian aferon. Sinjoro Hinz, la trinkverŝisto de la reganto kaj sinjoro Kunz, kor-
-
-tega ĉambristo. (ĉi tion Müller ne skribas.
+sin en mian aferon. Sinjoro Hinz, la trinkverŝisto de la reganto kaj sinjoro Kunz, kortega ĉambristo. (ĉi tion Müller ne skribas.
 
 Ankaŭ poste: nur kion li konsideras ĝusta.) Tiel
 
@@ -2223,15 +2151,11 @@ homon? Kalumnio, insinuo — krias la murdinto kaj oni frapas la buŝon al la ka
 Vi tro forvagis …
 
 
-Kion asertas sinjoro Venceslao? Oni ne trabatis la serviston, sed dum la fuĝo li fraka-
-
-siĝis. Miaj ĉevaloj estis bone tenataj, sed estante harfenda, mi lasis ilin al la furaĝado far
+Kion asertas sinjoro Venceslao? Oni ne trabatis la serviston, sed dum la fuĝo li frakasiĝis. Miaj ĉevaloj estis bone tenataj, sed estante harfenda, mi lasis ilin al la furaĝado far
 
 la kastelmastro, tiel do mi ne postulaĉu. Kaj
 
-vidante tiom da mensogoj mi petis provincestran protekton en Brandenburgo, kance-
-
-liero Kallheim, la bofrato de la Tronkaano
+vidante tiom da mensogoj mi petis provincestran protekton en Brandenburgo, kanceliero Kallheim, la bofrato de la Tronkaano
 
 mesaĝis al mi: anstataŭ senutila procesado
 
@@ -2245,9 +2169,7 @@ honesto, se necesas, atestos doktoro Luther?
 
 Mikelon Kolhaas en karceron? Nun mi jam
 
-trudiĝas, eĉ se ĝi daŭros ĝis vivofino, reiniciati la proceson. Mi daŭrigus ĝin eĉ, se te-
-
-mus ne pri du altvaloraj rajdĉevaloj, sed pri
+trudiĝas, eĉ se ĝi daŭros ĝis vivofino, reiniciati la proceson. Mi daŭrigus ĝin eĉ, se temus ne pri du altvaloraj rajdĉevaloj, sed pri
 
 fava kataĉo.
 
@@ -2258,9 +2180,7 @@ Tio restu inter ni.
 Kio restu?
 
 
-La kato. ĉi tiu troigita pretendo de jurosento ĉe vi, simila al ora pesilo. Alivorte: la ka-
-
-tideca naiveco.
+La kato. ĉi tiu troigita pretendo de jurosento ĉe vi, simila al ora pesilo. Alivorte: la katideca naiveco.
 
 
 Jurosento … ĉu naiveco?
@@ -2390,9 +2310,7 @@ mi mem. Sufiĉas al mi la plorinda ekzemplo
 
 de la Münzer-anoj. Mi volas vidi feliĉaj mian
 
-filon, mian edzinon, kaj mia tuta aspiro estas plezuriĝi pri miaj ĉevalidoj anstataŭ pro-
-
-cesadi. Mi sentas min bone inter miaj fruktarboj kaj sur foirplacoj, kaj kune kun nia
+filon, mian edzinon, kaj mia tuta aspiro estas plezuriĝi pri miaj ĉevalidoj anstataŭ procesadi. Mi sentas min bone inter miaj fruktarboj kaj sur foirplacoj, kaj kune kun nia
 
 Sinjor’ Kristo mi diras al la ofenditoj: petu,
 
@@ -2421,9 +2339,7 @@ Kaj ke li venigos min antaŭ la vizaĝon de la
 reganto.
 
 
-Ni renkontos nin ĉe la ĉefpordego de Berlino en la interkonsentita tempo. Nun mi de-
-
-vas for. Al Mikelo mi dankas por la devizo
+Ni renkontos nin ĉe la ĉefpordego de Berlino en la interkonsentita tempo. Nun mi devas for. Al Mikelo mi dankas por la devizo
 
 de mia tuta jura agado: frapu kaj estos malfermite al vi … En paco kaj ĝojo ni revidu
 
@@ -2446,9 +2362,7 @@ Sabate je la naŭa matene.
 
 Eble eĉ la imperiestro ĉeestos. Aŭdu, en kiel
 
-altan sferon leviĝis nia afero! (Legas.) Al Karolo, pro Dia graco elektita Romia imperies-
-
-tro, ĉiama pliiganto de la imperio, reĝo de
+altan sferon leviĝis nia afero! (Legas.) Al Karolo, pro Dia graco elektita Romia imperiestro, ĉiama pliiganto de la imperio, reĝo de
 
 Germanio, Hispanio, de ambaŭ Sicilioj, Jerusalemo, Hungario, Dalmatio, Kroatio kaj
 
@@ -2513,9 +2427,7 @@ amas. ĉi tie ni sidis kun Henriko, atendis vin
 
 ĉiun vesperon. Kiel du statuoj ni nur rigardis
 
-la vojon. La patrinstatuo eĉ kantis. Mi muzikigis la sesan verson de la tria ĉapitro. Hen-
-
-riko ridis pri mi. Vi okulserĉas la fumkolonon, li diris, kaj mi mian patron. (Zumkan-
+la vojon. La patrinstatuo eĉ kantis. Mi muzikigis la sesan verson de la tria ĉapitro. Henriko ridis pri mi. Vi okulserĉas la fumkolonon, li diris, kaj mi mian patron. (Zumkan-
 
 tas.) Kiu estas li, kiu venas el la dezerto, kiel
 
@@ -2614,9 +2526,7 @@ Kantu ankaŭ vi la hejmenvokan kanton!
 Mi ne konas ĝin.
 
 
-(zumkante) Kiu estas ŝi, kiu venas el la dezerto, kiel kolono de fumo? ĉu Berlino mal-
-
-proksimas?
+(zumkante) Kiu estas ŝi, kiu venas el la dezerto, kiel kolono de fumo? ĉu Berlino malproksimas?
 
 
 Tre malproksimas. Sed semajno jam forpasis. Via patrino devas alveni.
@@ -2659,9 +2569,7 @@ Mi forgesis, ke ĉio okazas nur laŭvice.
 ĉu ĉio?
 
 
-Vidu, mi refoje eraris. Ne ĉio. ĉar la malfeliĉo — venas are. Miaj ĉevaloj estis forpreni-
-
-taj, Herse trabatita kaj neniu volas restarigi
+Vidu, mi refoje eraris. Ne ĉio. ĉar la malfeliĉo — venas are. Miaj ĉevaloj estis forprenitaj, Herse trabatita kaj neniu volas restarigi
 
 la justecon. Estas bona nur, kio venas laŭvice.
 
@@ -2697,9 +2605,7 @@ Ne … por tio, kion vi diris.
 
 Se vi kreskos granda, mi klarigos al vi. Por
 
-tiam ĉio silentiĝos ĉirkaŭ ni. Plenkreskos ankaŭ la ĉevalidoj, libere ni iros-venos al gran-
-
-daj foiroj. Tribunalaj servistoj ne frapos sur
+tiam ĉio silentiĝos ĉirkaŭ ni. Plenkreskos ankaŭ la ĉevalidoj, libere ni iros-venos al grandaj foiroj. Tribunalaj servistoj ne frapos sur
 
 
 pordoj, ili verŝajne retiriĝos kultivi teron. Se
@@ -2787,9 +2693,7 @@ persone transdoni la peticion al la reganto.
 
 Sed tiom opis la petantoj, ke antaŭ la Brandenburga pordego la korpogardistoj ektimis
 
-kaj komencis lance repuŝadi la amason. Elinjo, la kompatinda, proksimiĝis sensuspek-
-
-te, svingante sian Lejpcigan tukon laŭinterkonsente en unu mano kaj kun la peticio en
+kaj komencis lance repuŝadi la amason. Elinjo, la kompatinda, proksimiĝis sensuspekte, svingante sian Lejpcigan tukon laŭinterkonsente en unu mano kaj kun la peticio en
 
 la alia al la reganto, kiu ne povis rimarki ŝin,
 
@@ -2800,9 +2704,7 @@ sinjoro Müller la estro de la korpogardo estis anstataŭigita per aliulo, kiu n
 
 pri la interkonsento. ĉi tiu havas la kutimon
 
-nenion permesi al la popolo ĉe festaj amasiĝoj, nur entusiasman jubiladon aŭ kanta-
-
-don, ankaŭ tion nur kun vizaĝoj turnitaj
+nenion permesi al la popolo ĉe festaj amasiĝoj, nur entusiasman jubiladon aŭ kantadon, ankaŭ tion nur kun vizaĝoj turnitaj
 
 kontraŭflanken, por ke iu, eble fivirino ne
 
@@ -2938,9 +2840,7 @@ Kiom vi donos por ĉi tiu domo?
 
 Por amo al Dio, sinjoro najbaro … Ne ekkoleru min … vi estas ekster via menso … pala,
 
-kaj viaj manoj tremas … Maria! Maria, glason da akvo al sinjoro Kolhaas! Kien vi in-
-
-tencas transloĝiĝi? ĉu vi ne volas forvagi en
+kaj viaj manoj tremas … Maria! Maria, glason da akvo al sinjoro Kolhaas! Kien vi intencas transloĝiĝi? ĉu vi ne volas forvagi en
 
 la mondon?! Almenaŭ vi diru, kio okazis! ĉu
 
@@ -2967,9 +2867,7 @@ la Berlina Korpogardo, la Dresdena Tribunalo, sinjoro Hinz kaj sinjoro Kunz, Sak
 
 Brandenburgo kaj kontraŭ la tuta imperio.
 
-Kaj kial? Por ajne magra rekompenco, sinjoro Mann, por guteto da fido, kiun mi po-
-
-vas anticipi al Saksio; por fajrero da kredo,
+Kaj kial? Por ajne magra rekompenco, sinjoro Mann, por guteto da fido, kiun mi povas anticipi al Saksio; por fajrero da kredo,
 
 kiu retenas min fariĝi bandito.
 
@@ -3049,9 +2947,7 @@ eblas pacienco?
 Kie malaperis la malnova, milda Kolhaas?
 
 
-Kie li malaperis? ĉu min vi demandas? (reage al la denova frapado) Enen, putoroj! An-
-
-kaŭ mi jam liberas en la agado.
+Kie li malaperis? ĉu min vi demandas? (reage al la denova frapado) Enen, putoroj! Ankaŭ mi jam liberas en la agado.
 
 
 Vi ne liberas. Vi havas familion! Vi havas honoron.
@@ -3133,13 +3029,9 @@ Tiun de Elinjo Li akceptis. Li forgesis la anĝelon, kiu ĝustatempe retenus mia
 NAGELSCHMIDT Aliulan kulpon ne prenu sur vin, Mikelo!
 
 
-Li ne havis por mi savanĝelon. Eble Li pravis. La Di-Sinjoro, se ekzistas en Li kompa-
+Li ne havis por mi savanĝelon. Eble Li pravis. La Di-Sinjoro, se ekzistas en Li kompato, same ne povas toleri, ke anstataŭ armitaj
 
-to, same ne povas toleri, ke anstataŭ armitaj
-
-viroj ni serĉu la veron per armeo de peticiantaj virinoj, pri kies ŝajno ni finfine kon-
-
-tentiĝus.
+viroj ni serĉu la veron per armeo de peticiantaj virinoj, pri kies ŝajno ni finfine kontentiĝus.
 
 
 (Venas kun Herse. ŝi premas la pendujon en la
@@ -3151,9 +3043,7 @@ eksplodas en laŭtan ploron.)
 
 Ni elfalis, Maria, el la graco de Dio. Sed eĉ el
 
-Lia intenco. (Ie el la ĝardeno aŭdiĝas la kanto de Henriko: ”Kiu estas ŝi, kiu venas el la de-
-
-zerto …) Kiu estas ŝi, kiu venas el la dezerto
+Lia intenco. (Ie el la ĝardeno aŭdiĝas la kanto de Henriko: ”Kiu estas ŝi, kiu venas el la dezerto …) Kiu estas ŝi, kiu venas el la dezerto
 
 kiel kolono de fumo? Kiu? (De ekstere aŭdiĝas orgenado indikanta la finon de la diservo.
 
@@ -3249,9 +3139,7 @@ Kiu ne vidis? Kiu ne admiris ŝin? Kiun ŝi ne
 delektis?
 
 
-Jes ja, ni vidis ŝin. Sed kiu atentis al nia gastiganto? ĉu li alfajrumis almenaŭ unufoje pre-
-
-terfuĝantan sovaĝbeston?
+Jes ja, ni vidis ŝin. Sed kiu atentis al nia gastiganto? ĉu li alfajrumis almenaŭ unufoje preterfuĝantan sovaĝbeston?
 
 HINZ
 
@@ -3295,9 +3183,7 @@ La postsekvon de la interkonatiĝo. La aferon
 plej gravan.
 
 
-Sed kiom pli bela estus, amikoj, ĉi tiu renkonteto, se ni ĉiuj havus iometon da ĉi-spe-
-
-caj postsekvoj. Kie estas, Venceslao, la knabinoj de la pasinta fojo?
+Sed kiom pli bela estus, amikoj, ĉi tiu renkonteto, se ni ĉiuj havus iometon da ĉi-specaj postsekvoj. Kie estas, Venceslao, la knabinoj de la pasinta fojo?
 
 
 (entuziasme) La knabinoj!
@@ -3429,9 +3315,7 @@ ANTONIA
 (en, ektime) Mi preĝis ĝuste …
 
 
-Nur gluteton … Buŝpleneton … Belega fianĉino de Jesuo. (karesas ŝin, post kio la aliaj ĵe-
-
-tas sin sur ŝin. Ili deŝiras ŝian vestaĵon, kisadas
+Nur gluteton … Buŝpleneton … Belega fianĉino de Jesuo. (karesas ŝin, post kio la aliaj ĵetas sin sur ŝin. Ili deŝiras ŝian vestaĵon, kisadas
 
 ŝian kolon, ŝultrojn, malferminte perforte ŝian
 
@@ -3507,9 +3391,7 @@ apartenas al la deĵorantaj oreloj.
 Mi esperas: nek sinjoro prokuroro Eibenmeyer.
 
 
-Kies oreloj deĵoras inter ni, sole Dio kapablus diri. Eble ĝuste tiu, kiu diras tion pri ali-
-
-ulo. Aŭ ĝuste tiu, al kiu li diras tion. Aŭ ambaŭ. Aŭ nek unu, nek alia, sed iu forestanta
+Kies oreloj deĵoras inter ni, sole Dio kapablus diri. Eble ĝuste tiu, kiu diras tion pri aliulo. Aŭ ĝuste tiu, al kiu li diras tion. Aŭ ambaŭ. Aŭ nek unu, nek alia, sed iu forestanta
 
 tria. Eble via plej bona aŭ tia konsiderata
 
@@ -3545,13 +3427,9 @@ restituu al mi en dudekkvar horoj du miajn
 
 konfiskitajn ĉevalojn, kvindek groŝojn ŝtelitajn el mia poŝo, la alproprigitajn mantelon,
 
-ĉapelon kaj vojaĝsakon de mia servisto Herse Hutten kaj ankaŭ la entenatajn propra-
+ĉapelon kaj vojaĝsakon de mia servisto Herse Hutten kaj ankaŭ la entenatajn propraĵojn, nome: unu, tio estas unu pecon da argila pipo, dekdu groŝojn, fajroŝtonon, tindron
 
-ĵojn, nome: unu, tio estas unu pecon da argila pipo, dekdu groŝojn, fajroŝtonon, tindron
-
-kaj pippurigilon, en kontraŭa kazo mi bruligos vian kastelon, ebenigos ĝin kun viaj te-
-
-roj, kaj vin kune kun via amiko Günther,
+kaj pippurigilon, en kontraŭa kazo mi bruligos vian kastelon, ebenigos ĝin kun viaj teroj, kaj vin kune kun via amiko Günther,
 
 inde distranĉitajn manĝigos per viaj korpajanimaj proksimuloj, la porkoj. Dato en
 
@@ -3647,16 +3525,12 @@ barona moŝto.
 (senespere) Komandanto!
 
 
-Ankaŭ je la gardistoj ne kalkulu. Ili jam dormas — aliloke en la transmondo. La koman-
-
-danto same.
+Ankaŭ je la gardistoj ne kalkulu. Ili jam dormas — aliloke en la transmondo. La komandanto same.
 
 
 Ne forgesu, Sinjoro ĉevalkomercisto, ke ĉiuj
 
-bienuloj de la ĉirkaŭaĵo kontraktis pri reciproka helpo. Ni havas armitajn taĉmen-
-
-tojn …
+bienuloj de la ĉirkaŭaĵo kontraktis pri reciproka helpo. Ni havas armitajn taĉmentojn …
 
 
 Havis.
@@ -3698,9 +3572,7 @@ Kaj mia familio? La domanoj?
 
 Kiel tio kutime okazas. Kiu kian bonŝancon
 
-havis. Sinjoro Zauner trankviliĝu, Dresdenon ni ne tuŝis. ĉu iu ankoraŭ intencas inte-
-
-resiĝi pri sia bonfarto?
+havis. Sinjoro Zauner trankviliĝu, Dresdenon ni ne tuŝis. ĉu iu ankoraŭ intencas interesiĝi pri sia bonfarto?
 
 
 Kun ordinaraj servutuloj ribelantaj, banditoj
@@ -3712,9 +3584,7 @@ Jassen mi havas arsenalon, soldularon.
 
 Je mia servo. Mi pli bone pagas, sinjoro. Mi
 
-monigis ĉion mian. Samkiel sinjorido Venceslao senigis min je ĉio. Je mia paca inten-
-
-co kaj patrino de miaj infanoj.
+monigis ĉion mian. Samkiel sinjorido Venceslao senigis min je ĉio. Je mia paca intenco kaj patrino de miaj infanoj.
 
 
 Mia patro sciiĝos prie.
@@ -3796,9 +3666,7 @@ Ili ne havas tiel grandajn funebron kaj perdon, kiel mi. Per kiuj ili terenlukti
 
 min. Ankaŭ perdo estas armilo, se vi ne scius
 
-tion … Sed de kie vi scius. Neniam oni prenis ion de vi. Eĉ kion vi kunŝteladis: per ali-
-
-ulaj manoj vi akaparis. Per tiuj de tribunalaj
+tion … Sed de kie vi scius. Neniam oni prenis ion de vi. Eĉ kion vi kunŝteladis: per aliulaj manoj vi akaparis. Per tiuj de tribunalaj
 
 servistoj miajn ĉevalojn … Per mensogo
 
@@ -3810,9 +3678,7 @@ Dio mian paciencon …
 Anstataŭ du mi donos dekdu ĉevalojn …
 
 
-ĉu vi proponas marĉandon? Dum la intertraktado perdiĝis ĉio mia. Dum la observa-
-
-do de la leĝoj. Dum la laŭdado de la superularo. Dum la humilaj peticiadoj kaj espera-
+ĉu vi proponas marĉandon? Dum la intertraktado perdiĝis ĉio mia. Dum la observado de la leĝoj. Dum la laŭdado de la superularo. Dum la humilaj peticiadoj kaj espera-
 
 doj. Nun mi mem prenas la leĝon en la manon, la leĝon, kiu devus gardi min. Miajn
 
@@ -3834,15 +3700,11 @@ Kiu jen, estis mensogo.
 
 instancoj. Sur mia facilkredemo! (Fumo saltleviĝas el la kastela korto.) Bela incensa fumo,
 
-ĉu ne? Fumo de miaj peticioj. De la atendatoj. De la petskribo, kiun oni elbatis per lan-
-
-co el la mano de mia Elinjo. Elinjo! Kiu pardonos al mi, ke mi ĵetis ŝin inter la lancojn
+ĉu ne? Fumo de miaj peticioj. De la atendatoj. De la petskribo, kiun oni elbatis per lanco el la mano de mia Elinjo. Elinjo! Kiu pardonos al mi, ke mi ĵetis ŝin inter la lancojn
 
 de korpogardistoj?! Kaj kion ja mi komencus
 
-kun la pardono? Kion mi komencos, Tronkaano? Genuen, fripono! Mi aŭdu vian las-
-
-tan preĝon!
+kun la pardono? Kion mi komencos, Tronkaano? Genuen, fripono! Mi aŭdu vian lastan preĝon!
 
 
 Indulgon, Kolhaas! Ankaŭ vi estas en la
@@ -3960,9 +3822,7 @@ ricevi laŭleĝan rekompencon pere de la superularo?
 Mi provis, via pastra moŝto …
 
 
-Hezite kaj senpacience, kun anticipa malfido, intermiksante oficiston kun provinces-
-
-tro, identigante tribunalajn servistojn misgvidantajn vian aferon kun la ekzistanta hie-
+Hezite kaj senpacience, kun anticipa malfido, intermiksante oficiston kun provincestro, identigante tribunalajn servistojn misgvidantajn vian aferon kun la ekzistanta hie-
 
 rar˛io. ĉu jam enkapiĝis al vi, kiel longan
 
@@ -3975,13 +3835,9 @@ akuzi la teran superularon en la ĉielo, se tiu
 
 ĉi ĝis hodiaŭ nenion sciis pri via bagatela
 
-plendo? Sinjoro, ĉi tiun homon kun la sangogutantaj manoj neniam mi vidis, des mal-
+plendo? Sinjoro, ĉi tiun homon kun la sangogutantaj manoj neniam mi vidis, des malpli mi mistraktis lin. Tion povos diri la superularo antaŭ la trono de Dio. Kaj ĝi pravos.
 
-pli mi mistraktis lin. Tion povos diri la superularo antaŭ la trono de Dio. Kaj ĝi pravos.
-
-Anstataŭ proprajuĝado kial vi ne pli humilis kaj diligentis en la serĉado? Kaj kion ko-
-
-munan havas via afero, viaj ĉevaloj, la vojaĝsako de via servisto kun la servutula armeo
+Anstataŭ proprajuĝado kial vi ne pli humilis kaj diligentis en la serĉado? Kaj kion komunan havas via afero, viaj ĉevaloj, la vojaĝsako de via servisto kun la servutula armeo
 
 sekvanta viajn spurojn, ree ribelanta post
 
@@ -4087,9 +3943,7 @@ Mikelo, ke vi demetos la glavon, kiu estas la
 
 armilo de rabado kaj sangosoifo. Vi demetos
 
-ĝin nun, kaj la koleron demetos ankaŭ barono Venceslao. Per la lasta deziro de via edzi-
-
-no la Sinjoro alparolas vin: pardonu al viaj
+ĝin nun, kaj la koleron demetos ankaŭ barono Venceslao. Per la lasta deziro de via edzino la Sinjoro alparolas vin: pardonu al viaj
 
 ŝuldantoj …
 
@@ -4113,17 +3967,13 @@ la reganta princo. Ne mi venigis ĝntraŭ
 vi. Kvankam mi devus tion fari. ĉu vi ne donos al mi la manon, Kolhaas?
 
 
-Antaŭ multaj jaroj oni asignis antaŭ la imperian asembleon en Worms homon, flamani-
-
-man viron, kiu per sia kuraĝo renversis la
+Antaŭ multaj jaroj oni asignis antaŭ la imperian asembleon en Worms homon, flamaniman viron, kiu per sia kuraĝo renversis la
 
 mondon. Oni venigis lin antaŭ rigorajn kaj
 
 malamikemajn juĝistojn, por ke li retiru
 
-siajn instruojn antaŭ la imperiestro. De unusola gesto lia dependis lia vivo aŭ morto sur-
-
-ŝtipara, li tamen diris: Mi ne povas kaj volas
+siajn instruojn antaŭ la imperiestro. De unusola gesto lia dependis lia vivo aŭ morto surŝtipara, li tamen diris: Mi ne povas kaj volas
 
 ion ajn retiri, ĉar nek konsilindas, nek salutindas ion ajn fari kontraŭ nia konscienco. Mi
 
@@ -4131,9 +3981,7 @@ malhavas la intencon kompari min kun viro,
 
 antaŭ kiu nun mi staras, kiun dekomence mi
 
-akceptis en mian koron, kun Marteno Luther. Mi ne havas instruojn; mi povis doni ne-
-
-nion grandan, valoran al la homoj, kies retiron iu ajn postulus de mi. Sed kiom nesigni-
+akceptis en mian koron, kun Marteno Luther. Mi ne havas instruojn; mi povis doni nenion grandan, valoran al la homoj, kies retiron iu ajn postulus de mi. Sed kiom nesigni-
 
 fa estas mia persono: tiom terura kaj neriparebla estas mia perdo. Vi certe pravas: ĉio ĉi
 
@@ -4149,9 +3997,7 @@ ankaŭ la universalaj juro kaj vero sensenciĝas, kiujn ni devus ne serĉi, post
 
 infano ĉielarkon, sed ili devus troviĝi ĉie, kie
 
-ili estas anoncitaj. La anoncita kaj ne realigita vero, la Dresdena kaj Brandenburga kon-
-
-stitucioj, sinjoro, pli naŭzigas, ol la aperta
+ili estas anoncitaj. La anoncita kaj ne realigita vero, la Dresdena kaj Brandenburga konstitucioj, sinjoro, pli naŭzigas, ol la aperta
 
 mensogo, ĉar ili efikas kiel lognutraĵo; la
 
@@ -4212,9 +4058,7 @@ Ni, princo elektisto de Saksio, konsiderante,
 
 ke Marteno Luther antaŭ ni pledis por li,
 
-persone ekzamenis la plendon de la ĉevalkomercisto Mikelo Kolhaas, kiun ni trovis per-
-
-fekte prava. Sekve: ni ordonas la redebaton
+persone ekzamenis la plendon de la ĉevalkomercisto Mikelo Kolhaas, kiun ni trovis perfekte prava. Sekve: ni ordonas la redebaton
 
 de lia proceso kaj la punon de ĉiuj, kiuj malobeis la leĝojn de la paca komercado kaj nia
 
@@ -4222,9 +4066,7 @@ de lia proceso kaj la punon de ĉiuj, kiuj malobeis la leĝojn de la paca komerc
 
 garantias liberan vojon al Mikelo Kolhaas al
 
-Dresdeno, kaj ni amnestias lian tutan taĉmenton. Ni kondiĉigas, ke nomita ĉevalko-
-
-mercisto en tri tagoj post la ricevo de jena
+Dresdeno, kaj ni amnestias lian tutan taĉmenton. Ni kondiĉigas, ke nomita ĉevalkomercisto en tri tagoj post la ricevo de jena
 
 dispono demetos kaj demetigos la armilon,
 
@@ -4237,9 +4079,7 @@ mi? Kio okazos kun ĝi, via pastra moŝto?
 
 Petu, kaj estos donite al vi … Frapu, kaj estos
 
-malfermite al vi. Kolhaas, demetu la armilon! (Kolhaas frapĵetas sian glavon en la tra-
-
-bon.)
+malfermite al vi. Kolhaas, demetu la armilon! (Kolhaas frapĵetas sian glavon en la trabon.)
 
 NAGELSCHMIDT (kriante) Mikelo! Vi trompis min! Vi perfidis min!
 
@@ -4300,9 +4140,7 @@ Venceslao de Tronka! ĉu ĉeestas?
 
 Kolhaas, Mikelo, ĉevalkomercisto. (Kolhaas
 
-stariĝas.) Jes. Bonvolu resti staranta. Ni devas aŭskulti la verdikton de la princo elektis-
-
-to kaj la imperiestro. Prokurora moŝto Zauner …
+stariĝas.) Jes. Bonvolu resti staranta. Ni devas aŭskulti la verdikton de la princo elektisto kaj la imperiestro. Prokurora moŝto Zauner …
 
 
 Mikelo Kolhaas, jen venis la tago, kiu ĵetos
@@ -4311,13 +4149,9 @@ plenan lumon sur vian veron. Post kiam mi
 
 garantiis al vi liberan foriron el Tronka, detalon post detalo mi ekzamenis vian celon,
 
-kiu puŝis vin tien. Ni konstatis, ke vndukis nek rabista intenco, nek servutula pa-
+kiu puŝis vin tien. Ni konstatis, ke vndukis nek rabista intenco, nek servutula pasio de la renverso de nia paca sociordo, sed
 
-sio de la renverso de nia paca sociordo, sed
-
-ekskluzive la reakiro de viaj pokaj proprietaĵoj, eroj de via vero. La superularon desti-
-
-nitan de Dio, sian regnestron honoras tiu,
+ekskluzive la reakiro de viaj pokaj proprietaĵoj, eroj de via vero. La superularon destinitan de Dio, sian regnestron honoras tiu,
 
 kiu restas fidela al ties proklamitaj veroj. Je
 
@@ -4331,9 +4165,7 @@ estu redonitaj viaj senjuste enkasigitaj kvindek groŝoj kaj la manteloj, ĉapel
 
 de via servisto nomata Herse kun la personaj objektoj trovitaj en ĝi, nome: argila pipo,
 
-tindro, fajroŝtono, dekdu groŝoj kaj unu pippurigilo kun osta tenilo. Dato en Branden-
-
-burgo. Princo elektisto Frederiko … Kiu,
+tindro, fajroŝtono, dekdu groŝoj kaj unu pippurigilo kun osta tenilo. Dato en Brandenburgo. Princo elektisto Frederiko … Kiu,
 
 signe de sia favoro, dezirus komuniki sian
 
@@ -4360,9 +4192,7 @@ reĝo de Germanio, Hispanio, ambaŭ Sicilioj,
 
 Jerusalemo, Hungario, Dalmatio, Kroatio kaj
 
-tiel plu, arkiduko de Aŭstrio, grafo de Habsburgo, Flandrio kaj Tirolo signas proprama-
-
-ne la suban kompletigan decidon en la procesafero, klarigita per la justa mano de la
+tiel plu, arkiduko de Aŭstrio, grafo de Habsburgo, Flandrio kaj Tirolo signas propramane la suban kompletigan decidon en la procesafero, klarigita per la justa mano de la
 
 Brandenburga princo elektisto: vergo kaj
 
@@ -4380,10 +4210,7 @@ de la leĝo ofendas la Personon de la Plej Supera Leĝdonanto, estu kondamnita b
 
 Venceslao de Tronka al dujara prizona puno.
 
-(Silento de konsterniĝo. En tiu momento eksonas kornoj, poste aŭdiĝas kanonpafo. El la ne-
-
-
-videblaj anguloj de la placo miksiĝas en la
+(Silento de konsterniĝo. En tiu momento eksonas kornoj, poste aŭdiĝas kanonpafo. El la nevideblaj anguloj de la placo miksiĝas en la
 
 bruon la sonorado de la sonoriletoj de la ĉevaloj de Kolhaas. Tribunala servisto transdonas al
 
@@ -4414,9 +4241,7 @@ Nagelschmidt, kvazaŭ finreplike al ĉiuj iliaj disputoj.) Vivu la imperiestro! 
 
 senmovas.) Eĉ se malfrue … Li alportis mian
 
-palmodimanĉon. ĉu vi aŭdas, Karolo? Venceslao de Tronka estu juĝita al dujara prizo-
-
-na puno. (Ebrie li gustumas la vorton.) Juĝita
+palmodimanĉon. ĉu vi aŭdas, Karolo? Venceslao de Tronka estu juĝita al dujara prizona puno. (Ebrie li gustumas la vorton.) Juĝita
 
 … Juĝita … Elinjo sendas ombron da konsolo
 
@@ -4439,9 +4264,7 @@ NAGELSCHMIDT ŝi aŭdas certe.
 
 Kiel povas tiom distiĝi homo kaj kvitiĝo unu
 
-de la alia? Mi dankas vin, Karolo, ke vi stariĝis apud mi … Almenaŭ ĉi solan torĉan vor-
-
-ton — juĝita! — ni povis reakiri azile.
+de la alia? Mi dankas vin, Karolo, ke vi stariĝis apud mi … Almenaŭ ĉi solan torĉan vorton — juĝita! — ni povis reakiri azile.
 
 NAGELSCHMIDT Malmulta.
 
@@ -4526,9 +4349,7 @@ Gardo!
 
 Mikelo Kolhaas, loĝanta en Kolhaasenbrück,
 
-naskita la dekduan de en Schwerin, estas kondamnita en ĉi tiu tago al mor-
-
-to per ŝnuro. Dato kiel supre, propramana
+naskita la dekduan de en Schwerin, estas kondamnita en ĉi tiu tago al morto per ŝnuro. Dato kiel supre, propramana
 
 subskribo de la imperiestro.
 
@@ -4544,9 +4365,7 @@ hiena fetoro, kaj per ĉiuj siaj ruzaj cedoj ili
 
 nur kamuflas siajn finajn celojn. Sinjoro
 
-Müller! Vi pruntis vian langon al la malnobla verdikto — elŝiru al vi la langon. Vi prun-
-
-tis al ĝi vian voĉon — tratranĉu al vi la gorĝon!
+Müller! Vi pruntis vian langon al la malnobla verdikto — elŝiru al vi la langon. Vi pruntis al ĝi vian voĉon — tratranĉu al vi la gorĝon!
 
 
 La voĉo estis mia — la decido tiu de la imperiestro, Mikelo. Pardonu min.
@@ -4570,9 +4389,7 @@ trudo de la cirkonstancoj rezultas, ke …
 
 Estu la potenco facila al vi! Ripozu trankvile!
 
-(Müller eliras. Sur la scenejo restas nur la koncernitoj de la pendumado. Armita gardisto, ek-
-
-zekutisto, konfidito por la kontrolo de la ekzekuto ktp. Dum la pendumilo estas surloke stari-
+(Müller eliras. Sur la scenejo restas nur la koncernitoj de la pendumado. Armita gardisto, ekzekutisto, konfidito por la kontrolo de la ekzekuto ktp. Dum la pendumilo estas surloke stari-
 
 gata, Nagelschmidt rigardas Mikelon senespere, kun malpleniĝinta rigardo.)
 
@@ -4581,9 +4398,7 @@ Vi plenkreskigos Henrikon, ĉu ne? (Li pendigas la amuleton ĉirkaŭ la kolon de
 
 disputo de ni ambaŭ finiĝis. La ekzekutisto
 
-punkton metas post ĝi. La malgrandan piceon transplantu el la angulo de nia ĝarde-
-
-no al Schwerin. Mi plantis ĝin laŭ la deziro
+punkton metas post ĝi. La malgrandan piceon transplantu el la angulo de nia ĝardeno al Schwerin. Mi plantis ĝin laŭ la deziro
 
 de Elinjo, ĉe la naskiĝo de nia infano. Atentu, ne lezu ĝiajn radikojn. Akvumadu ĝin,
 
@@ -4593,9 +4408,7 @@ Kvazaŭ vi uzus la viŝtukon de Jesuo. Sur kiu
 
 konserviĝis liaj trajtoj. Ni estus bezonintaj
 
-lian paciencon — unu al la alia en la komuna danĝero. (Nagelschmidt viŝas al si la lar-
-
-mojn.) Henriko ne vidu viajn larmojn. ĉu vi
+lian paciencon — unu al la alia en la komuna danĝero. (Nagelschmidt viŝas al si la larmojn.) Henriko ne vidu viajn larmojn. ĉu vi
 
 opinias, ke firmiĝos tiu malgranda piceo en
 
@@ -4610,9 +4423,7 @@ NAGELSCHMIDT Kiu kondukas al Tomaso Münzer.
 
 Tiu konvenas. Plej mallongas. Kondukas hejmen.
 
-(La ekzekutisto haltas antaŭ Kolhaas. Tamburado, poste silento. De fore aŭdiĝas la sonorile-
-
-toj de la du nigraj ĉevaloj. Eksonas sonoriloj
+(La ekzekutisto haltas antaŭ Kolhaas. Tamburado, poste silento. De fore aŭdiĝas la sonoriletoj de la du nigraj ĉevaloj. Eksonas sonoriloj
 
 honore al la imperiestro. La scenejo laŭgrade
 

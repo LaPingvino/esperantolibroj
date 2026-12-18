@@ -1062,10 +1062,7 @@ kaj fakte, tio ne estis justa. Sed … kiam fine li kaptis ŝin, malgraŭ ŝia b
 
 Pli poste ili ludis alian ludon kaj Scrooge petegis la fantomon, ke ili restu duonhoron plu!!
 
-Estis ludo nomata ”Jes kaj ne,” en kiu la nevo de Scrooge pensis pri io, kaj la aliaj devis diveni, pri kio li pensis. Sed li povis respondi iliajn demandojn nur per ”Jes ”aŭ ”Ne”. Post multaj demandoj ili eltrovis, ke li pensas pri estaĵo, viva estaĵo, iom malagrabla estaĵo, sovaĝa estaĵo, estaĵo, kiu kelkfoje blekas kaj murmuras, kiu kelkfoje parolas, kiu loĝas en Lon-50
-
-
-dono, kiu promenas en la stratoj, kiu ne estas elmontrata kaj ne estas kondukata de iu, kiu ne loĝas en bestejo, kiu ne estas mortigata en buĉejo, kiu ne estas ĉevalo, nek azeno, nek bovino, nek bovo, nek tiigro, nek hundo, nek porko, nek kato, nek urso! ĉe ĉiu nova demando la nevo ekridegis denove, kaj tio lin tiel amuzis, ke li leviĝis por piedfrapi! Fine la diketa fratino kriis:
+Estis ludo nomata ”Jes kaj ne,” en kiu la nevo de Scrooge pensis pri io, kaj la aliaj devis diveni, pri kio li pensis. Sed li povis respondi iliajn demandojn nur per ”Jes ”aŭ ”Ne”. Post multaj demandoj ili eltrovis, ke li pensas pri estaĵo, viva estaĵo, iom malagrabla estaĵo, sovaĝa estaĵo, estaĵo, kiu kelkfoje blekas kaj murmuras, kiu kelkfoje parolas, kiu loĝas en Londono, kiu promenas en la stratoj, kiu ne estas elmontrata kaj ne estas kondukata de iu, kiu ne loĝas en bestejo, kiu ne estas mortigata en buĉejo, kiu ne estas ĉevalo, nek azeno, nek bovino, nek bovo, nek tiigro, nek hundo, nek porko, nek kato, nek urso! ĉe ĉiu nova demando la nevo ekridegis denove, kaj tio lin tiel amuzis, ke li leviĝis por piedfrapi! Fine la diketa fratino kriis:
 
 ”Mi eltrovis! Mi scias kio estas! Mi konas tion!”
 

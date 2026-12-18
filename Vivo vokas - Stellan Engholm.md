@@ -183,9 +183,7 @@ pri varbado de gazetabonantoj — jen tasko por Eriko. Tiel li
 ricevas ion por fari kaj por la kunvenoj kaj por la intertempoj.
 
 
-Jern volas, ke li zorgu ankaŭ pri sia mensa evoluo. La laborista kleriga asocio havas multe da studgrupoj. Kunvenoj oka-
-
-zas en ĉiuj vesperoj krom sabate kaj dimanĉe. Neniu persono kapablas partopreni en ĉiuj, sed Jern diras, ke Eriko devas partopreni almenaŭ en du, eble tri.
+Jern volas, ke li zorgu ankaŭ pri sia mensa evoluo. La laborista kleriga asocio havas multe da studgrupoj. Kunvenoj okazas en ĉiuj vesperoj krom sabate kaj dimanĉe. Neniu persono kapablas partopreni en ĉiuj, sed Jern diras, ke Eriko devas partopreni almenaŭ en du, eble tri.
 
 Li apartenas ankaŭ al la esperanta klubo. i kunvenas dufoje monate. Eriko ne ĉiam partoprenas, tamen ofte. Hejme li konstante kaj sisteme dediĉas iom da tempo al lernado
 
@@ -213,9 +211,7 @@ respondis Eriko indiferente. Pri kio mi parolu?
 
 —ĉu tio estis pli bona? demandis Eriko same indiferente.
 
-—Jes. Tiam mi almenaŭ sentis, ke mi havas ian homan rilaton kun vi. Nun vi estas kvazaŭ pensionloĝanto ĉe neaten-
-
-tinda mastrino.
+—Jes. Tiam mi almenaŭ sentis, ke mi havas ian homan rilaton kun vi. Nun vi estas kvazaŭ pensionloĝanto ĉe neatentinda mastrino.
 
 —Kiu tamen akurate pagas al vi. Tio ne ĉiam okazis antaŭe.
 
@@ -261,9 +257,7 @@ Tamen Ejnar estis al ŝi pli malĝentila ol afabla, kaj li eĉ ne parolis kun ŝ
 lin pro liaj kvalitoj. Li tro amuzas sin, postkuras knabinojn,
 
 
-ŝatas alkoholon, malbone zorgas pri mono, malbone kondutas al mi. Sed tiujn aferojn mi povas kompreni, mi povas par-
-
-doni lin kaj poste konduti al li kiel al homo simila al mi mem.
+ŝatas alkoholon, malbone zorgas pri mono, malbone kondutas al mi. Sed tiujn aferojn mi povas kompreni, mi povas pardoni lin kaj poste konduti al li kiel al homo simila al mi mem.
 
 Sed Eriko! Li estas bonkonduta, donas akurate la pagon,
 
@@ -402,9 +396,7 @@ Dum la aŭtuno Ajna renkontis siajn amikojn nur en klubaj kunvenoj. Eĉ tiujn ŝ
 
 ŝia laboro en la inĝeniera familio restis nemulte da tempo por ŝi mem en la vesperoj. Du vesperojn en ĉiu semajno ŝi instruis esperanton al komencantoj.
 
-Estis vespero en la fino de novembro, en tempo kun densaj nuboj kaj duonhelaj tagoj, kiam la okuloj laciĝas pro ĉia-ma lampolumo. Survoje al klubkunveno Ajna trovis akompa-
-
-non kun Alda.
+Estis vespero en la fino de novembro, en tempo kun densaj nuboj kaj duonhelaj tagoj, kiam la okuloj laciĝas pro ĉia-ma lampolumo. Survoje al klubkunveno Ajna trovis akompanon kun Alda.
 
 —Vi aspektas laca, diris Alda.
 
@@ -571,9 +563,7 @@ povas kompreni la krudkondutajn kaj simplanimajn homojn
 
 en laborista loĝejo en Torento.”
 
-Iom post iom malaperis tiu sento de fremdeco. Li kontentige konatiĝis kun antaŭe nekonataj aferoj, kiuj komence ĝe-
-
-nis lin. Sed restis kaj plifortiĝis la impreso, kiun lasis en li la medio de lia infanaĝo.
+Iom post iom malaperis tiu sento de fremdeco. Li kontentige konatiĝis kun antaŭe nekonataj aferoj, kiuj komence ĝenis lin. Sed restis kaj plifortiĝis la impreso, kiun lasis en li la medio de lia infanaĝo.
 
 Sidante en la bela, moderna apartamento, li ofte ekvidis
 
@@ -659,9 +649,7 @@ transdoni ĝin nun.
 
 —Eble, sed mi tamen volas. Mi rapide revenos.
 
-Kiam li denove estis sur la strato, li duonkuris sur la senhoma vojo, ĝoja pro baldaŭa renkonto kun Alekso kaj sam-
-
-tempe kun sento de malĝojo.
+Kiam li denove estis sur la strato, li duonkuris sur la senhoma vojo, ĝoja pro baldaŭa renkonto kun Alekso kaj samtempe kun sento de malĝojo.
 
 Alekso kaj lia edzino estis ambaŭ hejme. ĉiuj preparoj por
 
@@ -841,9 +829,7 @@ En la hejmo li ne parolis pri tio antaŭe. Kiam Eriko eksciis
 
 pri la ŝanĝo, li fariĝis malkontenta.
 
-—Vi devus pli bone pripensi tian aferon, li diris. Kiel forĝisto vi havus sekuran pozicion, kaj forĝado estas bona labo-
-
-ro. Se tio pli plaĉus al vi, vi povus daŭrigi kiel mekanikisto de iu speco. Estas bonaj metioj kaj bona pago. Kaj tiaj homoj
+—Vi devus pli bone pripensi tian aferon, li diris. Kiel forĝisto vi havus sekuran pozicion, kaj forĝado estas bona laboro. Se tio pli plaĉus al vi, vi povus daŭrigi kiel mekanikisto de iu speco. Estas bonaj metioj kaj bona pago. Kaj tiaj homoj
 
 estas solidaj homoj.
 
@@ -1094,9 +1080,7 @@ tagon li faros meblojn same belajn kiel estas tiuj milkronaj
 
 kompletoj.
 
-En ŝia admiro por la edzo ŝi komencis eltrovi ankaŭ propran kapablon. Por ne postresti la edzon ŝi komencis fervo-
-
-re triki kaj mankudri. Malmulte ŝi okupis sin pri tiaj laboroj antaŭe, kaj la unuaj rezultoj ne estis tre sukcesaj. Sed Rudo admiris ŝiajn kreaĵojn. Iom post iom ŝiaj produktoj fariĝis pli bonaj, kaj ŝi jam parolis pri kudromaŝino. Per tia elspezo oni akirus ŝuldon, sed verŝajne tamen estus gajno. Kaj Rudo komplimentis ŝian prudenton kaj diris, ke kompreneble jes.
+En ŝia admiro por la edzo ŝi komencis eltrovi ankaŭ propran kapablon. Por ne postresti la edzon ŝi komencis fervore triki kaj mankudri. Malmulte ŝi okupis sin pri tiaj laboroj antaŭe, kaj la unuaj rezultoj ne estis tre sukcesaj. Sed Rudo admiris ŝiajn kreaĵojn. Iom post iom ŝiaj produktoj fariĝis pli bonaj, kaj ŝi jam parolis pri kudromaŝino. Per tia elspezo oni akirus ŝuldon, sed verŝajne tamen estus gajno. Kaj Rudo komplimentis ŝian prudenton kaj diris, ke kompreneble jes.
 
 Johano malmulte atentis pri ŝiaj burĝonantaj sinjorinaj
 
@@ -1245,9 +1229,7 @@ atento al siaj najbaroj. Sed kiam ili foje faris paŭzeton, ili estis kvazaŭ un
 
 buterpanoj al patroj aŭ parencoj. Ankaŭ multaj virinoj laboris ĉe la jam pretaj domoj aŭ alportis al la siaj ion por trinki kaj manĝi kaj sidis en ripozanta rondo aŭ staris babilante kun laborantoj
 
-Venis multaj tiaj vesperoj. Post taga laborfino Johano rapide kuris hejmen, glutis iom da manĝaĵo kaj poste per bici-
-
-klo rapidis al la konstruo. Multajn kubmetrojn da tero ili forigis por la subdoma kelo. Neniam antaŭe Johano imagis, ke
+Venis multaj tiaj vesperoj. Post taga laborfino Johano rapide kuris hejmen, glutis iom da manĝaĵo kaj poste per biciklo rapidis al la konstruo. Multajn kubmetrojn da tero ili forigis por la subdoma kelo. Neniam antaŭe Johano imagis, ke
 
 tiom enhavas unu kubmetro, kaj ke tiom da kubmetroj estas
 
@@ -1379,9 +1361,7 @@ ni trovas en multaj aliaj kazoj, se ni ne studas unuflankan
 
 priskribon de la faktoj.
 
-Troviĝas mankoj ĉe superuloj, troviĝas mankoj ĉe laboristoj. Ni komencas kompreni tion. Tial malaperas la klasdi-
-
-ferencoj. En kunveno, en sportloko, en amuzejo, en grupo de
+Troviĝas mankoj ĉe superuloj, troviĝas mankoj ĉe laboristoj. Ni komencas kompreni tion. Tial malaperas la klasdiferencoj. En kunveno, en sportloko, en amuzejo, en grupo de
 
 delegitoj aŭ deputitoj estas ofte malfacile diri, ĉu iu estas laboristo aŭ tiel nomata altklasulo. Kaj ankoraŭ pli: oni respektas unu la alian. Kaj tio estas bona. Tio efektive estas rea-ligo de niaj ideoj, kvankam sen tia bruo, kiu iam estis por ni la ĉefa afero …
 
@@ -1788,9 +1768,7 @@ Ajna jam rakontis ĉion gravan en la rilato inter ŝi kaj avino.
 
 Sed iel ŝi implikis sin mem en la rakonto, kaj io pelis ŝin ankoraŭ diri ion. En ŝi sufoke premas sento, kiu ĉiam restis preskaŭ tute kaŝita.
 
-Malrapide kaj hezite venas tremantaj vortoj pri senpatreco, pri manko de kompreno, pri soleco kaj sopiroj. En la ron-
-
-do de la kamaradoj estis vivo pli feliĉa, konsolo por senhejmulino. Sed tamen restis vundo, vundo kiu fermiĝis kaj cika-
+Malrapide kaj hezite venas tremantaj vortoj pri senpatreco, pri manko de kompreno, pri soleco kaj sopiroj. En la rondo de la kamaradoj estis vivo pli feliĉa, konsolo por senhejmulino. Sed tamen restis vundo, vundo kiu fermiĝis kaj cika-
 
 triĝis sed tamen restis kaj doloris, doloris …
 
@@ -1833,9 +1811,7 @@ diris. Nun ŝi kuraĝis denove rigardi lin, kaj ŝi longe rigardis en liajn okul
 
 ŝi demandis lin, sed li nenion diris, kaj ŝi ankoraŭ serĉis en sia memoro.
 
-—Estis en tiu vespero ĉe Alda, kiam ni revenis de skiekskurso kaj ni disputis pri mia ĉapo kaj mi demandis vian opi-
-
-nion! ĉu vi jam tiam …
+—Estis en tiu vespero ĉe Alda, kiam ni revenis de skiekskurso kaj ni disputis pri mia ĉapo kaj mi demandis vian opinion! ĉu vi jam tiam …
 
 —Jam la unuan fojon, kiam ni estis kune, mi ekamis vin, li
 
@@ -1978,9 +1954,7 @@ fumnubaĵo en la nordo ankoraŭ atestas pri ĝia ekzisto.
 
 Jen staras lernejo en verdaĵo de fruktarboj kaj bedoj, jen
 
-estas bontemplana kunvenejo, jen iu sekta preĝejo, jen vendejoj privataj kaj kooperativaj. ĉe la vojkruciĝoj staras anonc-tabuloj. Nun antaŭ somermezo superregas sur ili grandaj afi-
-
-ŝoj pri danco kaj amuziĝo en diversaj lokoj, sed troviĝas ankaŭ aliaj informoj, kiuj atestas, ke tie ĉi ekzistas multaj diversaj unuiĝoj, same kiel en Torento.
+estas bontemplana kunvenejo, jen iu sekta preĝejo, jen vendejoj privataj kaj kooperativaj. ĉe la vojkruciĝoj staras anonc-tabuloj. Nun antaŭ somermezo superregas sur ili grandaj afiŝoj pri danco kaj amuziĝo en diversaj lokoj, sed troviĝas ankaŭ aliaj informoj, kiuj atestas, ke tie ĉi ekzistas multaj diversaj unuiĝoj, same kiel en Torento.
 
 La nemultaj homoj, kiujn ili vidas, ne tre diferencas en sia
 
@@ -2019,9 +1993,7 @@ sed li estis sola kaj neniam antaŭe renkontis esperantiston.
 
 Dume venas la preĝejvizitantoj. Estas multe da homoj, kaj
 
-preskaŭ ĉiuj havas trajton de memstaro kaj samtempe humilo, kvazaŭ ili bone konus sian propran valoron, sed samtem-
-
-pe rilatigus ĝin al la forpaso de la generacioj, kiuj nun ripozas en la silenta loko meze inter iliaj bienoj, rilatigus ĝin al la eksterkomprenaj aferoj, antaŭ kiuj ili medite silentadas en la malnova templo, en kiu same kolektiĝis antaŭ jarcentoj iliaj
+preskaŭ ĉiuj havas trajton de memstaro kaj samtempe humilo, kvazaŭ ili bone konus sian propran valoron, sed samtempe rilatigus ĝin al la forpaso de la generacioj, kiuj nun ripozas en la silenta loko meze inter iliaj bienoj, rilatigus ĝin al la eksterkomprenaj aferoj, antaŭ kiuj ili medite silentadas en la malnova templo, en kiu same kolektiĝis antaŭ jarcentoj iliaj
 
 prapatroj.
 
@@ -2072,9 +2044,7 @@ Ilia antaŭtimo malaperis, kiam ili renkontis la gepatrojn.
 
 Gustavo klarigis, kiuj estas liaj gastoj, kaj kial li kunprenis ilin.
 
-La kvar ĝenite proksimiĝis kaj mansalutis, la knaboj kun dorsoklino kaj la knabinoj kun genuflekso, kiel malgrandaj infa-
-
-noj.
+La kvar ĝenite proksimiĝis kaj mansalutis, la knaboj kun dorsoklino kaj la knabinoj kun genuflekso, kiel malgrandaj infanoj.
 
 Kafon ili tuj ricevis. Kune kun ili trinkis ankaŭ la gepatroj, ĉar estis ilia ordinara kafotempo. Dume tiuj faris diversajn
 
@@ -2311,9 +2281,7 @@ rilato al sia laboro estas kiel semo, kiu falas en teron malfe-kundan kaj neniam
 tute kiel Adamo en la ĝardeno, ni ne scias en kies arbaro kaj ne scias bone eĉ kie ni estas, kaj tamen estas tute bone. —
 
 
-Ili daŭrigis suden kaj ekvidis la unuajn densejojn de prunelarbustoj. Arne, kiu printempe vidis ilin en florado eks-
-
-ter la ĉefurbo, provis per vortoj pentri ilian belon.
+Ili daŭrigis suden kaj ekvidis la unuajn densejojn de prunelarbustoj. Arne, kiu printempe vidis ilin en florado ekster la ĉefurbo, provis per vortoj pentri ilian belon.
 
 Ili renkontis la unuajn kverkojn. Tiuj estis rimarkindaj nur
 
@@ -2379,9 +2347,7 @@ metis fundamenton por tutpopola memregado. Jen urbo, kie
 
 oni elektis tiun reĝon, kiu kreis veran ŝtaton el la landopartoj, kaj kie oni poste decidis pri la reformacio. Kaj jen kuŝas la modernaj urboj, kun miloj kaj dekmiloj da altkvalitaj laboristoj en modernaj grandfabrikoj, kies produktoj iras al ĉiuj partoj de la mondo
 
-Tiel ili travagis dum multaj tagoj la landon ĉirkaŭ Meza lago, zigzage en direktoj kaj zigzage en tempo. Multe, kio antaŭe estis por ili nebulaj imagoj el lernolibroj kaj gazetoj, kaj kio antaŭ jarcentoj malaperis en la fluo de la tempo, fa-riĝis kvazaŭ ankoraŭ vivanta kun juna, freŝa vivo kaj kun ri-
-
-lato al ili mem.
+Tiel ili travagis dum multaj tagoj la landon ĉirkaŭ Meza lago, zigzage en direktoj kaj zigzage en tempo. Multe, kio antaŭe estis por ili nebulaj imagoj el lernolibroj kaj gazetoj, kaj kio antaŭ jarcentoj malaperis en la fluo de la tempo, fa-riĝis kvazaŭ ankoraŭ vivanta kun juna, freŝa vivo kaj kun rilato al ili mem.
 
 Iam Johano parolis kun junulo pri kelkaj historiaj aferoj en
 
@@ -2462,9 +2428,7 @@ eliro en la kamparon ili ankoraŭfoje haltis kaj sendis kelkajn lastajn rigardoj
 
 la plej alta punkto en la malgranda urbo kun ĝiaj malgrandaj
 
-domoj, impona kaj solida kaj tamen tre malpeza. Kiam ili longe rigardas ĝin, kun drivantaj someraj nuboj super ĝi kaj hi-
-
-rundoj kaj monedoj velantaj en la alto ĉirkaŭ ĝia turo, iom
+domoj, impona kaj solida kaj tamen tre malpeza. Kiam ili longe rigardas ĝin, kun drivantaj someraj nuboj super ĝi kaj hirundoj kaj monedoj velantaj en la alto ĉirkaŭ ĝia turo, iom
 
 post iom ŝajnas al ili, ke la granda konstruaĵo kvazaŭ leviĝas kaj ŝvebas.
 
@@ -2614,9 +2578,7 @@ poste ŝi rigardis ilin malkontente, skuis la ŝultrojn kaj decide metis ilin en
 
 Duonkuŝante kiel en la tendo ili trinkis kafon kaj manĝis
 
-buterpanojn. Sed kvankam estis agrable tiel kuŝi, neniu havis emon resti tie pli longe ol necese. Eltrinkinte sian tason Brita tuj prenis tolaĵon el ŝranko kaj kun helpo de Alda aran-
-
-ĝis litojn por la knaboj en la ĉambro de Arne kaj en sia ĉambro por si kaj Alda, kaj ili senprokraste iris dormi.
+buterpanojn. Sed kvankam estis agrable tiel kuŝi, neniu havis emon resti tie pli longe ol necese. Eltrinkinte sian tason Brita tuj prenis tolaĵon el ŝranko kaj kun helpo de Alda aranĝis litojn por la knaboj en la ĉambro de Arne kaj en sia ĉambro por si kaj Alda, kaj ili senprokraste iris dormi.
 
 
 V.
@@ -2787,10 +2749,7 @@ mi povus perforte reteni vin, sed kiel ni povus poste vivi
 
 kune?
 
-Eriko iris en la ĉambron kaj fermis la pordon. Johano restis ĉe la patrino, kiu sidigis sin sur la sofon kaj kun mieno de aflikto balancis la korpon tien kaj reen. Iom post iom ŝi ŝaj-93
-
-
-nis trankviliĝi. ŝi rigardis Johanon kvazaŭ atendante, ke li parolos.
+Eriko iris en la ĉambron kaj fermis la pordon. Johano restis ĉe la patrino, kiu sidigis sin sur la sofon kaj kun mieno de aflikto balancis la korpon tien kaj reen. Iom post iom ŝi ŝajnis trankviliĝi. ŝi rigardis Johanon kvazaŭ atendante, ke li parolos.
 
 —ĉu vi longe sciis tion? ŝi demandis, kiam ŝia atendo restis vana.
 
@@ -3215,13 +3174,9 @@ Alda. Mi memoras, kiam li estis kun ni ĉe Perkolago … Cetere, paĉjo, ĉu Joh
 
 La patro residigis sin en la brakseĝon, rigardis ilin kaj enreviĝis.
 
-—Vi pravas, li diris post ioma silento. Oni kuras de vidpunkto al vidpunkto, oni kaŝludas kun si mem. La ago de Eri-
+—Vi pravas, li diris post ioma silento. Oni kuras de vidpunkto al vidpunkto, oni kaŝludas kun si mem. La ago de Eriko estas heroa kaj admirinda. Malgraŭ tio la afero ne estas tiel memkomprenebla . .
 
-ko estas heroa kaj admirinda. Malgraŭ tio la afero ne estas tiel memkomprenebla . .
-
-La malnovaj ideoj pri libero kaj individua memstaro dronas en la nuntempa fluo de potencavido. Kaj tamen ili an-
-
-koraŭ estas same junaj kaj belaj kiel antaŭ tridek jaroj, nur pli revosimilaj. Havu mian benon, infanoj, vi estas proksimaj al
+La malnovaj ideoj pri libero kaj individua memstaro dronas en la nuntempa fluo de potencavido. Kaj tamen ili ankoraŭ estas same junaj kaj belaj kiel antaŭ tridek jaroj, nur pli revosimilaj. Havu mian benon, infanoj, vi estas proksimaj al
 
 mia koro. Ho, se mi denove havus nur dudek jarojn …
 
@@ -3237,9 +3192,7 @@ hejmen. ŝi tuj eniris al ili.
 
 —Via voĉo sonas kiel en pasinta tempo, kaj mi aŭdas vortojn, kiujn mi delonge ne aŭdis de vi, ŝi diris ridetante kaj kun hela ekbrilo en la okuloj. Pri kio temas?
 
-—Pri tio, ke ni devus vivi laŭ nia plej sankta sopiro kaj fari el nia ekzisto ion belegan, subliman. Sed anstataŭ tio ni vendas aĉajn gazetojn de ĉiuj specoj kaj kvazaŭ tra funelo en-
-
-verŝas en la homajn cerbojn ĉiujn spiritajn malsanojn de la
+—Pri tio, ke ni devus vivi laŭ nia plej sankta sopiro kaj fari el nia ekzisto ion belegan, subliman. Sed anstataŭ tio ni vendas aĉajn gazetojn de ĉiuj specoj kaj kvazaŭ tra funelo enverŝas en la homajn cerbojn ĉiujn spiritajn malsanojn de la
 
 nuntempo. Fi, kia vivo!
 
@@ -3281,9 +3234,7 @@ prenis la manon de la edzino.
 
 —Tiam estis tiel, ŝi daŭrigis. La pli multaj estis kiel ni. Sed nun, nun la pli multaj estas defendemaj kaj bonaj patriotoj.
 
-Se ili tiel evoluos, ili post nemultaj jaroj predikos militarismon en la nomo de la laboristaro … Kaj ni aliaj, jam malpli multaj, sidas kiel izoluloj kun dika tavolo de cindro super la ardo, kaj la ardo ne sufiĉas por varmigi eĉ nian propran animon. Vi pravas, amiko, false kaj malbone ni vivis kaj vivas, ni — tio estas la proletaro en ĉiuj landoj Malbone ni uzis la evangelion de niaj apostoloj, kaj por la nuna generacio nia iama simbolo, Danko* kun sia flamanta koro, estas nur ridinda fabe-
-
-lo.
+Se ili tiel evoluos, ili post nemultaj jaroj predikos militarismon en la nomo de la laboristaro … Kaj ni aliaj, jam malpli multaj, sidas kiel izoluloj kun dika tavolo de cindro super la ardo, kaj la ardo ne sufiĉas por varmigi eĉ nian propran animon. Vi pravas, amiko, false kaj malbone ni vivis kaj vivas, ni — tio estas la proletaro en ĉiuj landoj Malbone ni uzis la evangelion de niaj apostoloj, kaj por la nuna generacio nia iama simbolo, Danko* kun sia flamanta koro, estas nur ridinda fabelo.
 
 —Kio tiel vibrigis vian internon? demandis la edzo.
 
@@ -3540,9 +3491,7 @@ momento oni povis kredi lin stulta, sed ju pli oni rigardis lin, des pli oni kom
 
 malrapideco signifas nur trankvilan konsideron.
 
-Tamen nek Johano nek Ajna ĝojis pro lia vizito. En ili troviĝis ankoraŭ tiuj sentoj, kiuj regis ilin antaŭ la alveno de Gustavo. Ili preferus paroli inter si aŭ solaj kune silenti. Gustavo nenion sciis pri iliaj sentoj. Li rigardis ilin kun infana atendo en siaj helbluaj okuloj, kiuj similis al tiuj de la patro, kun lumbrilo de vastaj kaj trankvilaj kampoj. Kaj li veturis dekkvin kilometrojn por babili kun Johano. Estis malfacile klari-
-
-gi al li, ke li venis en nekonvena momento
+Tamen nek Johano nek Ajna ĝojis pro lia vizito. En ili troviĝis ankoraŭ tiuj sentoj, kiuj regis ilin antaŭ la alveno de Gustavo. Ili preferus paroli inter si aŭ solaj kune silenti. Gustavo nenion sciis pri iliaj sentoj. Li rigardis ilin kun infana atendo en siaj helbluaj okuloj, kiuj similis al tiuj de la patro, kun lumbrilo de vastaj kaj trankvilaj kampoj. Kaj li veturis dekkvin kilometrojn por babili kun Johano. Estis malfacile klarigi al li, ke li venis en nekonvena momento
 
 Johano direktis al li en esperanto kelkajn demandojn pri lia
 
@@ -3859,9 +3808,7 @@ sperto ili ne estis tro malfacilaj, ĉar li faris ilin en simpla maniero kaj el 
 
 Post la manĝo en la vesperoj li tuj prenas la biciklon kaj
 
-rapidas al la hejmo de Rudo. Tie li fidele restas en la kelĉambro kiel mezepoka alkemia sorĉanto en sia laboratorio. Metode kaj zorge li laboras, sed tamen preskaŭ ekstaze. Li for-
-
-gesas la tagan laboron, la hejmon kaj ĉion, kio ordinare ligas liajn pensojn, eĉ la amikojn li forgesas. Dum tuta monato li
+rapidas al la hejmo de Rudo. Tie li fidele restas en la kelĉambro kiel mezepoka alkemia sorĉanto en sia laboratorio. Metode kaj zorge li laboras, sed tamen preskaŭ ekstaze. Li forgesas la tagan laboron, la hejmon kaj ĉion, kio ordinare ligas liajn pensojn, eĉ la amikojn li forgesas. Dum tuta monato li
 
 nur unu fojon renkontas Aldan, kaj Ajna kaj ŝia ĉagreno forglitas el lia konscio. Plenigas lin forta ĝojo de ludo kaj kreado kaj iu animvibriga sento de granda atendo, kvazaŭ li estus kreanta sian propran estonton.
 
@@ -3900,9 +3847,7 @@ kontraŭ kutimo tuŝis tiun temon. Estas sensence spekuli pri
 
 tio.
 
-Kiel sentas Ajna, li povas nur imagi. Nur unu fojon li renkontis ŝin post ŝia vizito, en klubkunveno. Ili interkomprene rigardis unu la alian, kaj li vidis, ke ŝi suferas, sed ili inter-
-
-ŝanĝis nur kelkajn sensignifajn vortojn. Eble ŝi volas esti sola en sia doloro, pensis Johano.
+Kiel sentas Ajna, li povas nur imagi. Nur unu fojon li renkontis ŝin post ŝia vizito, en klubkunveno. Ili interkomprene rigardis unu la alian, kaj li vidis, ke ŝi suferas, sed ili interŝanĝis nur kelkajn sensignifajn vortojn. Eble ŝi volas esti sola en sia doloro, pensis Johano.
 
 Kaj jen la skribtablo. Li jam laboras kun certa rutino. Li ne bezonas plene atenti pri ĉiuj detaletoj en la manmovoj. Eble
 
@@ -3951,9 +3896,7 @@ Post la kafo Johano faris longan promenon. Tute sola li iris
 la samajn vojojn, kiujn li antaŭe iris kune kun Alda, tute sola en mallumo kaj nebula pluveto.
 
 
-Sed post du tagoj li trovis sur iu tabulo maŝinskribitan afiŝeton, kiu forviŝis la sentojn, kiujn postlasis la tro fervo-
-
-ra lignaĵado. En la vespero li iris al Alda.
+Sed post du tagoj li trovis sur iu tabulo maŝinskribitan afiŝeton, kiu forviŝis la sentojn, kiujn postlasis la tro fervora lignaĵado. En la vespero li iris al Alda.
 
 ŝi ekĝojis, kiam li venis, kaj akceptis lin kun mola afablo.
 
@@ -3994,9 +3937,7 @@ membro.
 
 Ajna kaj Johano aspektis, kvazaŭ tio estus por ili nekredebla.
 
-—Vi kredis, ke mi estas onklino, kiu nur staras apud la forno aŭ sidas en la teksostablo? Estas agrable, ke ni nun ren-
-
-kontiĝas en komuna intereso. Cetere mi ne vidis vin dum
+—Vi kredis, ke mi estas onklino, kiu nur staras apud la forno aŭ sidas en la teksostablo? Estas agrable, ke ni nun renkontiĝas en komuna intereso. Cetere mi ne vidis vin dum
 
 almenaŭ unu jaro. ĉu vi neniam plu vizitos nin?
 
@@ -4088,9 +4029,7 @@ la estonto. Ni ĉiam pensis, ke junaj generacioj iros kun ni kaj daŭrigos nian 
 
 bonaj aferoj en la mondo. Sed kie estas la junaj? En ĉiuj niaj studgrupoj vi du estas la solaj sub dudek. Ankaŭ tiuj inter
 
-dudek kaj tridek estas ege malgranda parto de nia membraro. Kaj ni ĉiuj kune estas preskaŭ sensignifa parto de la loĝantaro en nia distrikto. Nia movado havas brilan staton ekono-
-
-mie kaj laŭ amplekso. Sed kio okazos, se venos tempo, kiam
+dudek kaj tridek estas ege malgranda parto de nia membraro. Kaj ni ĉiuj kune estas preskaŭ sensignifa parto de la loĝantaro en nia distrikto. Nia movado havas brilan staton ekonomie kaj laŭ amplekso. Sed kio okazos, se venos tempo, kiam
 
 la membroj estos nuraj varaĉetantoj, kiuj nenian imagon
 
@@ -4403,9 +4342,7 @@ Post momenta silento li kun komprenoŝajniga mieno kapklinetis al ŝi kaj aldoni
 
 —Mi kredas, ke mi divenis. Vi estas pardoninda, knabino.
 
-Tamen mi esperas, ke vi denove laboros. Provu foje doni almenaŭ iomete da tempo al nia afero! Imagu, kiom oferas Eri-
-
-ko! Por esti solidaraj kun li, ni devus labori centoble pli multe ol ni nun faras.
+Tamen mi esperas, ke vi denove laboros. Provu foje doni almenaŭ iomete da tempo al nia afero! Imagu, kiom oferas Eriko! Por esti solidaraj kun li, ni devus labori centoble pli multe ol ni nun faras.
 
 
 Kiel freŝa, paca rifuĝejo estas ŝia malgranda ĉambro, hela
@@ -4511,9 +4448,7 @@ ekrido.
 
 pentraĵojn.
 
-Sed Ajna savis la bonan paŝtiston al la nova hejmo. Branting trovis sian honorlokon malsupre en la salono, sed la paŝ-
-
-tiston Ajna kunprenis al sia ĉambro, kie ĝi estis la sola orna-majo krom malgranda desegno, kiun Arne faris. i iom frapis la envenanton. Tian bildon li ne atendus en tia ĉambro.
+Sed Ajna savis la bonan paŝtiston al la nova hejmo. Branting trovis sian honorlokon malsupre en la salono, sed la paŝtiston Ajna kunprenis al sia ĉambro, kie ĝi estis la sola orna-majo krom malgranda desegno, kiun Arne faris. i iom frapis la envenanton. Tian bildon li ne atendus en tia ĉambro.
 
 Sed ridinda ĝi ne aspektis.
 
@@ -4651,9 +4586,7 @@ karto. Kontraŭe al ordinara arbara tereno tute mankis tie ĉi
 
 Travaginte la lokon ili paŭzis sur la okcidenta deklivo de tia altaĵeto. Ili rompis iom da piceaj branĉoj por povi sidi sur la ankoraŭ malvarma, iom malseka tero kaj malfermis siajn dor-sosakojn.
 
-Estis unu el tiuj fruprintempaj vesperoj, kiam la subiranta suno pentras la pinojn per ia purpura lumo, kiu vekas sen-
-
-ton de korŝira sopiro. Ne estas la milda melankolio, kiun
+Estis unu el tiuj fruprintempaj vesperoj, kiam la subiranta suno pentras la pinojn per ia purpura lumo, kiu vekas senton de korŝira sopiro. Ne estas la milda melankolio, kiun
 
 vekas la klara, kvazaŭ velkinta sunbrilo en silenta oktobra
 
@@ -4670,9 +4603,7 @@ Tiu tuta sopiro de la katenita vivo estas pentrata de la vespera suno, kaj rigar
 
 la formiĝon de granda ideo, kiu atendas burĝoniĝon kaj floradon.
 
-Ili sidis tie kaj manĝis siajn buterpanojn, trinkis sian kafon, rigardis la kartojn kaj iomete babilis. Ne estis varme, sed la varmo de la suno estis almenaŭ sentebla, kiam ĝi tuŝis la vizaĝon. Manĝinte ili restis ankoraŭ iom sidantaj por ĝui la su-
-
-non, sed jam ĝia forto malfortigis kaj la koloroj ŝanĝiĝis. Unue
+Ili sidis tie kaj manĝis siajn buterpanojn, trinkis sian kafon, rigardis la kartojn kaj iomete babilis. Ne estis varme, sed la varmo de la suno estis almenaŭ sentebla, kiam ĝi tuŝis la vizaĝon. Manĝinte ili restis ankoraŭ iom sidantaj por ĝui la sunon, sed jam ĝia forto malfortigis kaj la koloroj ŝanĝiĝis. Unue
 
 ĝi fariĝis ruĝeta, poste venis iom post iom tiu viola nuanco.
 
@@ -4757,9 +4688,7 @@ trankvila. Sed premis ŝin granda malĝojo en la vesperoj. En
 
 la tagoj ŝi devis ĉion kaŝi kaj aspekti, se ne gaja, almenaŭ ne turmentita.
 
-ŝi ne havis multe da entuziasmo por siaj studoj, sed ŝi kutimiĝis al ili kiel aliaj homoj al diversaj manieroj por tempo-
-
-pasigo, kaj ŝi fartis pli bone, kiam ŝi sentis sin okupita.
+ŝi ne havis multe da entuziasmo por siaj studoj, sed ŝi kutimiĝis al ili kiel aliaj homoj al diversaj manieroj por tempopasigo, kaj ŝi fartis pli bone, kiam ŝi sentis sin okupita.
 
 La inĝeniero jen kaj jen demandis pri ŝiaj progresoj, foje
 
@@ -4932,9 +4861,7 @@ kaj estas tra malfrue ripari tion nun. Sed vi estas brava knabino, kaj mi ĝojas
 
 Pli kaj pli frue venis la suno en ŝian ĉambron. La aero fariĝis milda. Kiam ŝi vekiĝis en la fruhora kvieto, ŝi malfermis la fenestron, kaj la matenfreŝa aero portis al ŝi la unuajn deli-katajn odorojn de frua printempo.
 
-La migrobirdoj revenas post sia vintra restado en malproksima sudo. En la lastaj tagoj de marto aperas la sturnoj, kaj iliaj flutotonoj vekas imagojn pri verdo kaj varmo. Iom poste eksonas la tonkaskadoj de la fringoj. Iun matenon prome-
-
-nas motacilo sur la korto, kaj post ankoraŭ iom da tempo
+La migrobirdoj revenas post sia vintra restado en malproksima sudo. En la lastaj tagoj de marto aperas la sturnoj, kaj iliaj flutotonoj vekas imagojn pri verdo kaj varmo. Iom poste eksonas la tonkaskadoj de la fringoj. Iun matenon promenas motacilo sur la korto, kaj post ankoraŭ iom da tempo
 
 salutas ŝin la modesta klara voĉo de la blankanigra muŝkaptulo.
 
@@ -5018,9 +4945,7 @@ kune kun mi. ĉu ne ĝenos vin homaj rigardoj kaj diroj?
 
 —Ili ne ĝenos. Ni iru!
 
-Li cedis al ŝia propono, kaj ili ekiris. Ili silentis, sed la silento ĝenis nek lin nek ŝin. En sia laca, nebuleca mensostato Eriko ekmiris pri ŝi. ŝi ne premas sin al li kiel iam por serĉi rifu-
-
-ĝejon, kaj ŝi ankaŭ ne estas kiel junulino plena de arda amsopiro. ŝi eĉ ne multe atentas pri li, ŝajnas nur amike iri kune kun li. ŝi estas tre trankvila kaj kvazaŭ plena de silenta ĝojo, kaj iel ŝi donas impreson de memstara kaj libera homo.
+Li cedis al ŝia propono, kaj ili ekiris. Ili silentis, sed la silento ĝenis nek lin nek ŝin. En sia laca, nebuleca mensostato Eriko ekmiris pri ŝi. ŝi ne premas sin al li kiel iam por serĉi rifuĝejon, kaj ŝi ankaŭ ne estas kiel junulino plena de arda amsopiro. ŝi eĉ ne multe atentas pri li, ŝajnas nur amike iri kune kun li. ŝi estas tre trankvila kaj kvazaŭ plena de silenta ĝojo, kaj iel ŝi donas impreson de memstara kaj libera homo.
 
 —Vi ŝanĝiĝis dum mia foresto, li diris.
 
@@ -5310,10 +5235,7 @@ havas. En la milito li estis.
 
 Kaj ŝi faris multajn demandojn pri la milito kaj pri Hispanujo, sed Eriko tiel mallonge respondis, ke ŝi fine devis lasi tion.
 
-—Nu, mi komprenas, ke estas malfacile rakonti pri memoroj el milito, ŝi diris. Mi legis, ke partoprenintoj de milito ne povas facile rakonti pri la teruraj aferoj, precipe ne tuj. Sed nun vi povas danki Dion, ke vi revenis, kaj alian fojon vi estos pli saĝa. Faru kiel Rudo kaj mi: aĉetu pecon da tero, kon-168
-
-
-struu domon, edziĝu kun bona kaj taŭga knabino! Tiam vi
+—Nu, mi komprenas, ke estas malfacile rakonti pri memoroj el milito, ŝi diris. Mi legis, ke partoprenintoj de milito ne povas facile rakonti pri la teruraj aferoj, precipe ne tuj. Sed nun vi povas danki Dion, ke vi revenis, kaj alian fojon vi estos pli saĝa. Faru kiel Rudo kaj mi: aĉetu pecon da tero, konstruu domon, edziĝu kun bona kaj taŭga knabino! Tiam vi
 
 havos ion por fari en la liberaj horoj, kaj ne bezonos okupi vin pri strangaj ideoj. Tiam vi havos kontenton kaj ĝojon en via
 
@@ -5525,9 +5447,7 @@ sola homo mi rigardis ĉirkaŭ mi kaj vidis, kiel homoj sekvas
 
 siajn imagojn kaj pro siaj imagoj suferas kaj suferigas, mortigas kaj mortas. Mi vidis soldatojn kaj mi vidis civilulojn brave kaj eĉ fiere elteni suferojn, terurojn kaj eĉ morton. Ili vidis nur siajn imagojn, kaj ili apartenis al la granda amaso.
 
-Sed mi estis sola, kaj mi vidis nur malsatajn homojn, vunditajn kaj disŝiritajn homojn, senhejmajn homojn, skeletosi-
-
-milajn infanojn, senfine da homoj en mizero. ”Tio estas la
+Sed mi estis sola, kaj mi vidis nur malsatajn homojn, vunditajn kaj disŝiritajn homojn, senhejmajn homojn, skeletosimilajn infanojn, senfine da homoj en mizero. ”Tio estas la
 
 ofero por la feliĉo de la estonto, de la estontaj homoj,” diris mia lernitaĵo. ”Tio estas viktimoj por imago,” respondis miaj pensoj, pensoj de simpla, sola homo.
 
@@ -5536,9 +5456,7 @@ Oni diris pri la mortigitoj en la mondmilito, ke ili malgraŭ
 ĉio ne vane falis: post ili venos eterna paco. Pasis de tiu tumulto nur dudek jaroj, sed jam la nuna situacio pli promesas eternan mortigon ol eternan pacon.
 
 
-Cetere — se mi estus homo estonta, mi hontus akcepti feliĉon, kiu baziĝus sur mortigo de centmiloj kaj milionoj da ho-
-
-moj dum longa ĉeno de ĉiam militoplenaj jarcentoj. Kelkaj
+Cetere — se mi estus homo estonta, mi hontus akcepti feliĉon, kiu baziĝus sur mortigo de centmiloj kaj milionoj da homoj dum longa ĉeno de ĉiam militoplenaj jarcentoj. Kelkaj
 
 malmultaj el ili certe libervole oferis sin por kontraŭstari
 
@@ -5585,9 +5503,7 @@ devas diri, ke ni ŝuldas dankon al ili. Kaj se venos novaj sinjoroj por servuti
 
 Estas afero senespera. Kion mi povas fari? Nur repreni
 
-mian lokon inter laborantaj homoj kaj kiel ili akiri mian ĉiutagan panon, eble fari ian sensignifan laboron por la komuna bono, iom pensadi en miaj liberaj horoj. Por grandaj vor-
-
-toj kaj idolaj imagoj mi apenaŭ havos uzon plu. Ne estas faci-le adapti sin al la mondo, kia ĝi estas, sed ŝajne tio estas la sola vojo, se oni ne volas kapitulaci.
+mian lokon inter laborantaj homoj kaj kiel ili akiri mian ĉiutagan panon, eble fari ian sensignifan laboron por la komuna bono, iom pensadi en miaj liberaj horoj. Por grandaj vortoj kaj idolaj imagoj mi apenaŭ havos uzon plu. Ne estas faci-le adapti sin al la mondo, kia ĝi estas, sed ŝajne tio estas la sola vojo, se oni ne volas kapitulaci.
 
 Li levis la kapon kaj rigardis ŝin, kvazaŭ li atendus de ŝi ian komenton. ŝi estis serioza ĝis malgajo, sed la serena trankvilo same kiel antaŭe estis la plej grava trajto en ŝia vizaĝo kaj en ŝia tuta teniĝo.
 
@@ -5635,9 +5551,7 @@ Sed vi helpas min elteni. ĉu vi tiel kondutas nur pro tio, ke vi similas al Kri
 
 —Antaŭ unu jaro, ŝi diris, mi amis ne vin, sed la batalanton kaj la heroon, kiun mi vidis en vi, kaj mi amis, eble tio estis la ĉefa afero, la kuneston kun viro.
 
-En tiu ĉi momento vi aspektas kiel infano, kiel knabo netuŝita de malbono. ĉu vi memoras, kiel la bona paŝtisto diris al la homoj: ”Se vi ne fariĝos kiel infanoj, vi ne eniros la regnon ĉielan.” Nun mi vidas infanon en via vizaĝo, infano-
-
-homon, vidas vin, kia vi plej interne estas, kaj tiun knabon mi amas, kun tiu knabo mi volas vivi kune. Se mi nur povus por
+En tiu ĉi momento vi aspektas kiel infano, kiel knabo netuŝita de malbono. ĉu vi memoras, kiel la bona paŝtisto diris al la homoj: ”Se vi ne fariĝos kiel infanoj, vi ne eniros la regnon ĉielan.” Nun mi vidas infanon en via vizaĝo, infanohomon, vidas vin, kia vi plej interne estas, kaj tiun knabon mi amas, kun tiu knabo mi volas vivi kune. Se mi nur povus por
 
 ĉiam ellogi tiun knabon al la lumo por forigi el via vizaĝo tiun maskon de malmola forto kaj pezaj pensoj.
 
@@ -5645,9 +5559,7 @@ homon, vidas vin, kia vi plej interne estas, kaj tiun knabon mi amas, kun tiu kn
 
 Sed ŝi rigardis lin, kaj en ŝiaj okuloj aperis vibra brilo, deli-kata kaj plena de junaj revoj kiel la violkoloraj vesperoj de printempiĝo, hela kiel la lumvibro en la blua ĉielo de somera tago
 
-—Sed foje vi montros vin al mi kiel nun. Kaj kiam via vizaĝo estos malmola kaj malhela, mi tamen scios, ke alie aspek-
-
-tas vi mem, mi povos vin vidi, kvankam aliaj okuloj ne vidos.
+—Sed foje vi montros vin al mi kiel nun. Kaj kiam via vizaĝo estos malmola kaj malhela, mi tamen scios, ke alie aspektas vi mem, mi povos vin vidi, kvankam aliaj okuloj ne vidos.
 
 
 www.omnibus.se/

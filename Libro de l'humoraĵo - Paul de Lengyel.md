@@ -2248,10 +2248,7 @@ LAŬVORTE
 
 Leŭtenanto Pavliĉek (AL SIA SERVANTO): lru al sinjoro ĉefleŭtenanto Preŝkules, kaj diru al li, ke hodiaŭ vespere mi atendos lin por trinki tason da teo, — kaj se li diros, ke li venos, alportu 50 cigaredojn.
 
-La servanto (AL ĈEFLEŬTENANTO PREŜKULES): Sinjoro leŭtenanto Pavliĉek tre volonte atendos vin hodiaŭ vespe-109
-
-
-re por trinki tason da teo, — kaj se vi venos, alportu
+La servanto (AL ĈEFLEŬTENANTO PREŜKULES): Sinjoro leŭtenanto Pavliĉek tre volonte atendos vin hodiaŭ vespere por trinki tason da teo, — kaj se vi venos, alportu
 
 cigaredojn.
 

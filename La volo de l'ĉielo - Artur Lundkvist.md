@@ -29,9 +29,7 @@ kun afabla permeso de
 sinjorino Maria Wine
 
 
-Li jam revenis al Karakorum, longe atendata, longe survoje, antaŭita de mesaĝoj pri la venkoj okcidente kaj se-
-
-nelĉerpa fluo de militpredo.
+Li jam revenis al Karakorum, longe atendata, longe survoje, antaŭita de mesaĝoj pri la venkoj okcidente kaj senelĉerpa fluo de militpredo.
 
 Tiel longe kaj tiel diste for li estis ke la neeldirita demando leviĝis, ĉu li iam revenos, ĉu la militiro ne kondukos lin ĉiam pli distance for, ĝis li fine atingos trans la limojn de la mondo.
 
@@ -75,10 +73,7 @@ la ˘ano, sufiĉas por li ke li troviĝas en sia propra tempo, la tempo de la ˘
 
 Iujn fojojn li eble imagas al si la tempon kvazaŭ etendiĝadon en spaco, similan al nesupervidebla ebenaĵo, kie li mem sin trovas meze, en la nuno, en tiu tago kiu ĝuste nun regas, dum cetere la tempo sin etendas sen difinita limo malantaŭen al la pasinteco de lia familio kaj antaŭen al la estonteco de liaj posteuloj.
 
-Se li plu primeditus la tempon kiel pason li certe ĝin imagus kiel kuron super senlimaj vastoj, nerompatan rajdon sur-4
-
-
-ĉevale dum kiu la mondo aperas kaj estiĝas, samtempe fortiriĝante kaj malaperante retren.
+Se li plu primeditus la tempon kiel pason li certe ĝin imagus kiel kuron super senlimaj vastoj, nerompatan rajdon surĉevale dum kiu la mondo aperas kaj estiĝas, samtempe fortiriĝante kaj malaperante retren.
 
 Li, la ˘ano, kiel neniu alia el sia familio spertis kiel la mondo vastiĝis: dum vastiĝis liaj konkeroj kaj penetroj ankaŭ la mondo estiĝis por li kaj senhalte kreskis.
 
@@ -163,9 +158,7 @@ En ĉiuj direktoj krom norde troviĝis popoloj kiuj estis sennombraj simile al s
 
 Tiuj estis popoloj kiuj posedis historion, iliaj monumentoj kaj kronikoj sin etendis longe malantaŭen, longe trans homo-memoron kaj migrolegendojn, jes, trans la ekzistantaj regnoj kaj popoloj troviĝis atestaĵoj pri eĉ pli malnovaj regnoj kaj gentoj, sinkintaj en la teron, tavolitaj unu sur aliajn.
 
-La tempospaco malantaŭen aperis pli grandega ol la penso povus ampleksi, kaj kial do la tempospaco antaŭen ne po-
-
-vus esti same aŭ eĉ pli ampleksa?
+La tempospaco malantaŭen aperis pli grandega ol la penso povus ampleksi, kaj kial do la tempospaco antaŭen ne povus esti same aŭ eĉ pli ampleksa?
 
 Tamen li aŭdis famojn ke tiuj fremdaj popoloj ofte opiniis
 
@@ -176,9 +169,7 @@ Sed por li, la ˘ano, tiu parolo ne validis, li estis certa ke li
 
 sin trovas en la mezo de la mondo kaj tempo, certa ke lia imperio longe restos, laŭ la volo de la Eterna Blua ĉielo.
 
-Nun li jam revenis kaj enrajdas Karakorum fronte de sia armeo kaj sia nesupervidebla akompanantaro el sklavoj kaj mi-
-
-litkaptitoj, metiistoj kaj instruituloj, transportkaravanoj kaj ĉevalgregoj.
+Nun li jam revenis kaj enrajdas Karakorum fronte de sia armeo kaj sia nesupervidebla akompanantaro el sklavoj kaj militkaptitoj, metiistoj kaj instruituloj, transportkaravanoj kaj ĉevalgregoj.
 
 Li rajdas kelkpaŝe antaŭ la aliaj komandantoj, liaj elektitaj ąnoj kaj orkhonoj, li sidas sur sia blanka batalĉevalo kun
 
@@ -203,9 +194,7 @@ larĝiĝis, fariĝis tiel larĝa kiel longa, preskaŭ kvadrata, kaj la okuloj en
 
 Kiam li lante forlasas la ĉevaldorson por iri al la granda
 
-blanka regentotendo oni povas rimarki ke li lamas, iom trenas unu piedon, lia malnova koksvundo ĉiam pli sin memo-
-
-rigas.
+blanka regentotendo oni povas rimarki ke li lamas, iom trenas unu piedon, lia malnova koksvundo ĉiam pli sin memorigas.
 
 La ˘ano eniras la tendon kaj kaptas per unu rigardo ke ĉio
 
@@ -217,9 +206,7 @@ nun kiam li ekripozas post la vojaĝo.
 
 Liaj komandantoj kaj aliaj elstaraj viroj sekvas lin en la jurton, unu post alia, post deca atendo, kaj eksidas sur la ĉir-kaŭaj benkoj, ĉiu laŭ siaj rango kaj digno, ĉiuj silentaj, atendante parolon de la ˘ano.
 
-Sed tio malfruas, li sidas profundiĝante en pensoj, senmova, kun la okuloj kaŝitaj en la profundaj haŭtfaltoj kaj la ar-
-
-ĝentoringoj en la oreloj de tempo al tempo ekglimantaj, li
+Sed tio malfruas, li sidas profundiĝante en pensoj, senmova, kun la okuloj kaŝitaj en la profundaj haŭtfaltoj kaj la arĝentoringoj en la oreloj de tempo al tempo ekglimantaj, li
 
 povus ŝajni dormanta se li ne havus la sidan pozicion, kaj
 
@@ -346,9 +333,7 @@ La purŝvabritan spacon plenigis kojnoformaj birdovicoj
 
 survoje norden, lorlantaj kaj trumpetantaj, la bestoj tiriĝis antaŭen en rotoj, venis el la arbaroj kaj kolektiĝis sur la ebenaĵoj, cervoj ŝajnante makulitaj de neĝo faris altajn kapriolojn, ursoj alpretis kaj frapis brutojn, la marmotoj fosis siajn kavojn entere kaj sidis tie fajfante.
 
-La greso ŝosis preskaŭ de unu tago al la venonta, se iu ekdormonte kuŝiĝis sur ĝi ĝi ŝajnis al li pli alten kreskinta kiam li vekiĝis, brutoj kaj ĉevaloj samkiel multaj specoj de sovaĝ-
-
-bestoj sin paŝtis per dentoj kaj langoj, ĉiu laŭ sia specio, la ŝafinoj naskis ŝafidojn kaj rapide grasiĝis, la lakto abundis el plenaj mamoj.
+La greso ŝosis preskaŭ de unu tago al la venonta, se iu ekdormonte kuŝiĝis sur ĝi ĝi ŝajnis al li pli alten kreskinta kiam li vekiĝis, brutoj kaj ĉevaloj samkiel multaj specoj de sovaĝbestoj sin paŝtis per dentoj kaj langoj, ĉiu laŭ sia specio, la ŝafinoj naskis ŝafidojn kaj rapide grasiĝis, la lakto abundis el plenaj mamoj.
 
 La floroj elburĝonis kiel fajro en multaj koloroj, luktis inter si por spaco, alten sin pafis unu preter alian, tutaj kampoj kun ĉielbluaj narcisoj kaj violeaj hiacintoj, peonioj kaj papavoj kiuj disvolvis siajn ruĝajn kapojn en densaj amasiĝoj,
 
@@ -365,14 +350,9 @@ Ankaŭ la kaprinoj estis melkataj, ili havis skuetiĝantajn, ni-gramakulajn mamo
 
 knabinetoj komencis lerni melki ilin, la ŝvelpufaj mampintoj ŝprucis preskaŭ elmeme, sed la knaboj ludis kun la ŝafoj, dis-gambis super ili aŭ rajdis kun suprentiritaj kruroj, penis ilin direkti tenante ilin ĉe la oreloj, aŭ instruis al la virŝafoj kor-nobati, staris antaŭ ili kun alturnita postaĵo kaj lasis sin alfra-pi tiel ke ili ridante flugis super la grundo.
 
-Timuĝin mezis inter infano kaj adolto, li alterne partoprenis en ludoj kaj laboroj, rajdis la plej kontraŭstrebajn virŝa-18
+Timuĝin mezis inter infano kaj adolto, li alterne partoprenis en ludoj kaj laboroj, rajdis la plej kontraŭstrebajn virŝafojn kaj luktis kun ili, alestis kiam la ĉevalinoj estis melkataj kaj partoprenis la batadon de la grandaj ledosakoj kun ĉevallakto por igi ĝin fermenti, kunhelpis kolekti la ekskrementojn de la brutaro en korboj kaj en la sunbrilo sekigi ilin en hejtaĵon.
 
-
-fojn kaj luktis kun ili, alestis kiam la ĉevalinoj estis melkataj kaj partoprenis la batadon de la grandaj ledosakoj kun ĉevallakto por igi ĝin fermenti, kunhelpis kolekti la ekskrementojn de la brutaro en korboj kaj en la sunbrilo sekigi ilin en hejtaĵon.
-
-Li rigardis la fekundigojn de bovinoj kaj ĉevalinoj, la naskojn de bovidoj kaj ĉevalidoj, li partoprenis tirante la elmontriĝantajn postkrurojn kiam la nasko estis malfacila, kaptis ŝafojn kaj ilin ligis kiam la lano estis tranĉota, vadis en la inunda akvo kaj eltiris fiŝojn per maŝo aŭ digis malprofundajn akvogolfetojn kiuj poste estis ĉerpataj ĝis la fiŝoj baraktis en la malalta akvotavolo kaj povis kaptiĝi per la manoj, li lertis maŝkapti marmotojn, ŝteliĝis al iliaj terkavetoj kaj tiris la ma-
-
-ŝon kiam kapo sin elŝovis.
+Li rigardis la fekundigojn de bovinoj kaj ĉevalinoj, la naskojn de bovidoj kaj ĉevalidoj, li partoprenis tirante la elmontriĝantajn postkrurojn kiam la nasko estis malfacila, kaptis ŝafojn kaj ilin ligis kiam la lano estis tranĉota, vadis en la inunda akvo kaj eltiris fiŝojn per maŝo aŭ digis malprofundajn akvogolfetojn kiuj poste estis ĉerpataj ĝis la fiŝoj baraktis en la malalta akvotavolo kaj povis kaptiĝi per la manoj, li lertis maŝkapti marmotojn, ŝteliĝis al iliaj terkavetoj kaj tiris la maŝon kiam kapo sin elŝovis.
 
 Timuĝin ja estis filo de laąno kaj povis pli liberi ol la aliaj knaboj, li jam havis propran ĉevalon kaj forgalopis sur ĝi tra la ebenaĵo, li enspiris la preterblovantan aeron kaj levis laŭtajn vokojn pro ĝojo, neniam li erarvojis eĉ se li estis distance for de la ordua vido, eĉ ne bezonis li rimarki spurojn kaj direktojn, malgraŭe li sciis kiel reveni.
 
@@ -394,9 +374,7 @@ La klano apartenis al la fama Burĉikuno-tribo, la Grizokulaj, kiuj povis respur
 
 Aŭdan kiu nomiĝis la Griza kaj similis al lupo, kaj Sali kiu nomiĝis la Kaprica ĉar lia menso estis enigme maltrankvila
 
-simile al montriveroj en la degela sezono, kaj Jeke-Nidun kun la Granda Okulo, li kiu vidis pli ol iu ajn alia, kaj la saĝa Burĝidigat-Merken kun sia belega edzino Mongolajna, kaj Tor-
-
-koldaj la riĉa, la mastro super la plej grandaj gregoj, kaj Kabuląno kiu ensturmis en Kataj kaj tiris ilian imperiestron ĉe la barbo, bravaĵo kiun la katajoj ne povis privenĝi aliel ol igi perfidulon lin veneni,
+simile al montriveroj en la degela sezono, kaj Jeke-Nidun kun la Granda Okulo, li kiu vidis pli ol iu ajn alia, kaj la saĝa Burĝidigat-Merken kun sia belega edzino Mongolajna, kaj Torkoldaj la riĉa, la mastro super la plej grandaj gregoj, kaj Kabuląno kiu ensturmis en Kataj kaj tiris ilian imperiestron ĉe la barbo, bravaĵo kiun la katajoj ne povis privenĝi aliel ol igi perfidulon lin veneni,
 
 kaj jen la bardoj fine atingis ĝis Jesugaj-Bagatur, la nun
 
@@ -432,9 +410,7 @@ La aliaj duonfratoj estis malpli reputataj, preskaŭ ekster
 
 kalkulado, ĉar malgraŭ ke Jesugaj patris ankaŭ ilin iliaj patri-noj pli malalte rangis kiel edzinoj aŭ kromedzinoj, tial la statuso de tiuj duonfratoj estis malcerta kaj tute ne respektata, ili ne malofte montris mornan kaj neprekalkuleblan karakte-ron, malicon kaj insidemon, ili volonte helpis sin per ruzo kaj trompaj trukoj, kaj pro tio ili estis punataj per batado kaj el-peliteco de la ceteraj Jesugaj-filoj,
 
-kaj foje kiam ili kune fiŝkaptis, Timuĝin malkovris neordinare grandan kaj grandiozan fiŝon kiu staris en malprofun-
-
-da akvo kun etenditaj orobrilaj naĝiloj kaj korale ruĝaj brankoj kiuj moviĝis ĉe ĉiu spiro, Timuĝin mallaŭte fajfante ŝtel-paŝis tra la akvo kun la koro forte batanta pro ekscito, li etendis sian vergon kun la maŝo kaj mallevis ĝin tre singarde an-taŭ la fiŝo, tiris ĝin malantaŭen ĉirkaŭ la kapo kaj la brankoj, ektiris kaj sentis la inerton, la baraktantan pezon de la fiŝo kiam ĝi arkfluge traaeris,
+kaj foje kiam ili kune fiŝkaptis, Timuĝin malkovris neordinare grandan kaj grandiozan fiŝon kiu staris en malprofunda akvo kun etenditaj orobrilaj naĝiloj kaj korale ruĝaj brankoj kiuj moviĝis ĉe ĉiu spiro, Timuĝin mallaŭte fajfante ŝtel-paŝis tra la akvo kun la koro forte batanta pro ekscito, li etendis sian vergon kun la maŝo kaj mallevis ĝin tre singarde an-taŭ la fiŝo, tiris ĝin malantaŭen ĉirkaŭ la kapo kaj la brankoj, ektiris kaj sentis la inerton, la baraktantan pezon de la fiŝo kiam ĝi arkfluge traaeris,
 
 sed la fiŝo elglitis la maŝon kaj falis sur la greson, kaj an-taŭ ol Timuĝin ĝin atingis la insida duonfrato Ossgin salte sin
 
@@ -453,15 +429,11 @@ kaj Timuĝin diris ke li ŝin akompanos kaj fiŝkaptos kun ŝi
 
 se ŝi volas, kaj ŝi respondis ke li bonvolu tion fari, ŝi jam trovis bonan lokon kien neniuj aliaj kutimas veni, kaj ili rajdis unu apud la alia tra la greso kiu svingiĝis kontraŭ la ventrojn de la ĉevaloj, ili ankaŭ ne ĉirkaŭvojis pro la altaj strioj el floroj kiuj sendis siajn ruĝajn, flavajn kaj bluajn rebrilojn kontraŭ iliajn vizaĝojn,
 
-Timuĝin neniam estis timida antaŭ virinoj, li malkaŝe rigardis al ili en la okulojn kaj sentis nenian konfuziĝon, li sciis al kio ili utilas sed ankoraŭ neniun elprovis laŭ la maniero de viroj, tio okazos iam en la futuro, kaj nun li akompanis Djuma, la junan virinon kiu trofrue perdis sian edzon, ili alvenis al valeto kaj jen ĝi estis: akvofluo kiu glitris en la greso, ne vera rojo, nur unu el tiuj okazaj fluoj kiuj ekestis dum la printempo kaj troviĝis tie dum mallonge ĝis ili denove sekiĝos, sed tre verŝajne povus tie troviĝi fiŝoj, fiŝoj kiujn obsedis la emo sekvi ĉiujn fluajn akvojn kontraŭflue, tute ĝis ili plaŭ-
-
-dante pelis sin antaŭen en tiel malabunda akvo ke la dorso el-pintis superakve kaj nepris al ili renaĝi,
+Timuĝin neniam estis timida antaŭ virinoj, li malkaŝe rigardis al ili en la okulojn kaj sentis nenian konfuziĝon, li sciis al kio ili utilas sed ankoraŭ neniun elprovis laŭ la maniero de viroj, tio okazos iam en la futuro, kaj nun li akompanis Djuma, la junan virinon kiu trofrue perdis sian edzon, ili alvenis al valeto kaj jen ĝi estis: akvofluo kiu glitris en la greso, ne vera rojo, nur unu el tiuj okazaj fluoj kiuj ekestis dum la printempo kaj troviĝis tie dum mallonge ĝis ili denove sekiĝos, sed tre verŝajne povus tie troviĝi fiŝoj, fiŝoj kiujn obsedis la emo sekvi ĉiujn fluajn akvojn kontraŭflue, tute ĝis ili plaŭdante pelis sin antaŭen en tiel malabunda akvo ke la dorso el-pintis superakve kaj nepris al ili renaĝi,
 
 ili descendis la ĉevalojn kaj ĉe iliaj piedoj la akvofluo faris apertaĵon tra la greso, Djuma kunportis neniajn rimedojn por la fiŝkaptado krom oblonga korbo de maldensa plekto, Timuĝin scivolis kiamaniere ŝi fiŝkaptos kaj ŝi donis al li longan rigardon, ak enigman ak petolan, ŝi senceremonie komencis
 
-sin malvesti, ne hezitis, ŝi jam havis viron kaj ne estas knabino, kaj tie ŝi staris nuda en la greso, paŝis en la akvon kun la korbo en la mano kaj montris al Timuĝin kiel ŝi kutimas fiŝ-
-
-kapti,
+sin malvesti, ne hezitis, ŝi jam havis viron kaj ne estas knabino, kaj tie ŝi staris nuda en la greso, paŝis en la akvon kun la korbo en la mano kaj montris al Timuĝin kiel ŝi kutimas fiŝkapti,
 
 ŝi ekkuŝis en la akvofluo tiel ke ŝia korpo digis ĝin, krom unuflanke kie ŝi tenis la korbon tiel ke la akvo trairis ĝin, kaj la fiŝoj venis, baraktis kontraŭ ŝia korpo kaj serĉis vojon laŭ
 
@@ -499,10 +471,7 @@ naŭ plej altrangaj armeestroj.
 
 Apude staras la standardo de la ˘ano kun paro da potencaj blankaj poefagaj kornoj super kvar nigraj ĉevalvostoj: la forto unuigita kun la rapideco kaj turnita al la kvar mondodirektoj.
 
-La triboflago estas nur unu, starigita antaŭ la regentotendo kaj en neniu alia loko, dum la standardoj estas multaj, starigitaj antaŭ la jurtoj de ĉiuj plej altrangaj subĉefoj, kie ili laŭ difinita rangordo ĉirkaŭas la grandan malferman spacon an-28
-
-
-taŭ la jurto de la ˘ano, ĉiuj turnitaj suden kvazaŭ respekte al la suno kaj eble ŝirme kontraŭ la plej severaj ventoj.
+La triboflago estas nur unu, starigita antaŭ la regentotendo kaj en neniu alia loko, dum la standardoj estas multaj, starigitaj antaŭ la jurtoj de ĉiuj plej altrangaj subĉefoj, kie ili laŭ difinita rangordo ĉirkaŭas la grandan malferman spacon antaŭ la jurto de la ˘ano, ĉiuj turnitaj suden kvazaŭ respekte al la suno kaj eble ŝirme kontraŭ la plej severaj ventoj.
 
 Meze sur la loko brulas du fajroj tage kaj nokte, kun gardistoj fronte, kaj ĉiu fremdulo kondukata ĝis antaŭ la ˘ano
 
@@ -608,18 +577,13 @@ iliaj jurtoj fariĝas ĉiam pli lukse ekipitaj, pompegaj kaj kom-fortaj, multaj 
 
 Ili trinkas eksterlandajn vinojn kaj preferas rarajn pladojn al kumiso kaj ŝafviando, ili sin ĉirkaŭas per belaj nenifaruli-noj kiuj arte staplas la harojn sur la kapo kaj sin ornamas per longaj, lakitaj ungoj, ili odoras pli forte ol printempaj florbu-kedoj kaj pli inklinas al rafinitaj korpaj ludoj ol generi infanojn.
 
-La ˘ano ankaŭ vidas la kreskantan komercadon, la amasiĝon de logaj objektoj, de pli malpli senutilaj aferoj, ĝis minacas formiĝi ververaj bazaroj samkiel fore ĉe la islamanoj, malgraŭ ke nur interŝanĝa komerco estas permesita kaj ĉia mar-
-
-ĉandado riskigas konfiskon kaj proskripcion.
+La ˘ano ankaŭ vidas la kreskantan komercadon, la amasiĝon de logaj objektoj, de pli malpli senutilaj aferoj, ĝis minacas formiĝi ververaj bazaroj samkiel fore ĉe la islamanoj, malgraŭ ke nur interŝanĝa komerco estas permesita kaj ĉia marĉandado riskigas konfiskon kaj proskripcion.
 
 La pastroj kaj mona˛oj kaj la diversaj specoj de sanktuloj
 
 ĉiam pli multiĝas ĉar ŝirmataj dum ili mem tenas pacon inter si, eĉ, ili estas malŝarĝitaj je ĉiuj impostoj: la ˘ano rekonas ilin en la svarmo kaj kapablas ilin distingi, mornajn nest-orianojn en longaj nigraj vestoj, islamanojn en vastaj turbanoj kaj ĉemizosimilaj blankaj vestoj, lamaojn en siaj altaj ti-betaj ĉapeloj, katajajn buddhanojn en fajroflavaj manteloj, kun razitaj kapoj, kaj taoistojn kun siaj ĝistaliaj, maldensha-raj barboj.
 
-La diversaj sanktejoj malĉesas kreski plurloke en Karakorum, grizaj lignokirkoj de la nestorianoj kun spajro kaj kru-co, moskeoj de la islamanoj kun malhelbluaj kupoloj kaj alt-kolaj, blankfarbitaj minaretoj, buddhotemploj kun siaj pom-
-
-
-paj portaloj kaj orumitaj skulptaĵoj, lamaismaj monaęjoj kun siaj rotaciantaj paperradoj kaj sonoriloj kiuj tintadas enven-te.
+La diversaj sanktejoj malĉesas kreski plurloke en Karakorum, grizaj lignokirkoj de la nestorianoj kun spajro kaj kru-co, moskeoj de la islamanoj kun malhelbluaj kupoloj kaj alt-kolaj, blankfarbitaj minaretoj, buddhotemploj kun siaj pompaj portaloj kaj orumitaj skulptaĵoj, lamaismaj monaęjoj kun siaj rotaciantaj paperradoj kaj sonoriloj kiuj tintadas enven-te.
 
 Fojon post fojo, kiam li vidas ĉiujn tiujn templojn kaj pastrojn la ˘ano vekiĝas al renova pripenso, elprovas ene en si ĉu li agas ĝuste donante al ili tiun liberon, ŝajne je la kosto de Tengri, la Eterna Blua ĉielo, sed li tamen plue restas ĉe sia konv ke ĉiu kredo estu respektata, ĉiuj dioj kaj instruoj estu konsiderataj egalvaloraj, li ja ankaŭ tre bone scias ke tio estas saĝa politiko.
 
@@ -642,9 +606,7 @@ La planko estas stamfata dura kun pajlo aŭ sekiĝinta greso, antaŭ ol ĝi esta
 
 ĉirkaŭ la muroj estas fiksitaj kaprokornoj en konvena alto: tie estos pendigitaj vestoj apud pafarkoj kaj sagujoj, manĝo-vazoj kaj sekigitaj viandpecoj, dum maldekstre en la jurto la grandaj argilkruĉoj staras formetite kun siaj provizoj kaj la tinoj el elkavitaj arbotrunkoj plenigitaj per lakto aŭ kumiso.
 
-Tia ekde antikve estas la jurto de la mongolo, tiel ĝi daŭre estas elrektigata kaj ekipata, kaj ĉiufoje kiam la ˘ano vidas tion ĝi donas al li sekurigan senton, same kiam li vidas la ongoton, la feltidolon, kiu estas pendigita super la lito por supervidi laboron kaj ripozon, aŭ kiam li vidas homojn elpaŝi el la jurtoj por verŝi sian trinkaĵoferon al la suno, la vento kaj la mondodirektoj: tiel la mondo tamen daŭras spit al ĉiuj ŝan-
-
-ĝoj!
+Tia ekde antikve estas la jurto de la mongolo, tiel ĝi daŭre estas elrektigata kaj ekipata, kaj ĉiufoje kiam la ˘ano vidas tion ĝi donas al li sekurigan senton, same kiam li vidas la ongoton, la feltidolon, kiu estas pendigita super la lito por supervidi laboron kaj ripozon, aŭ kiam li vidas homojn elpaŝi el la jurtoj por verŝi sian trinkaĵoferon al la suno, la vento kaj la mondodirektoj: tiel la mondo tamen daŭras spit al ĉiuj ŝanĝoj!
 
 La ˘ano antaŭenrajdas inter budoj kaj magazenoj, kie fojno kaj pajlo, milio kaj rizo estas tenataj en grandaj provizoj, aŭ inter staploj de arbotrunkoj kaj ferbloketoj, haŭtoj kaj lan-pakoj, aŭ inter tendoaltaj krestoj de amasiĝinta sterko, kiu konsistigas la precipan hejtaĵon kaj nutras la fajrojn en ĉiuj jurtoj kaj domoj de la urbo.
 
@@ -761,9 +723,7 @@ sed ankoraŭ ne la merkitoj venis por venĝi sin, sed la malamikaj kaj insidaj t
 
 kontraŭstaro estus senŝanca, nur fuĝo eblis, Timuĝin kaj
 
-liaj tri fratoj kun iliaj plej proksimaj duonfratoj sukcesis surĉevale eskapi supren sur arbarozajn montdeklivojn, serĉan-
-
-te al si vojon inter rokfendegoj kaj profundaj ravinoj, inter klifoj kaj ŝtonblokoj,
+liaj tri fratoj kun iliaj plej proksimaj duonfratoj sukcesis surĉevale eskapi supren sur arbarozajn montdeklivojn, serĉante al si vojon inter rokfendegoj kaj profundaj ravinoj, inter klifoj kaj ŝtonblokoj,
 
 ĝis ili ĉe la alveno de mallumo sin kaŝis en groto, krom Ti-muĝin kiu sola pluiris supren sur la monton kaj malgraŭ sia elĉerpita ĉevalo sukcesis eviti ke la persekutantoj lin atingu, sed li ne kunportis provianton kaj povis trovi nenion manĝeblan, tial la malsato baldaŭ devigis lin fari klopodon trairi la vicojn de la tajĝigutoj,
 
@@ -777,9 +737,7 @@ poste li kuris kiompove rapide tra la arbaro kun la peza
 
 kango sur la ŝultroj kaj kun la etenditaj brakoj, kiuj frapis kontraŭ arbotrunkojn kaj riskis fiksiĝi en la veproj, li direktis sin reen al la rivero kiun ili pasis kaj ĝin ĝisvenis antaŭ ol la persekutantoj lin atingis,
 
-li paŝis en la riveron, vadis tra la zono de kanoj kaj mergis sin en la fridetan akvon, tiel ke li ripozis kun la dorso kaj la kango kontraŭ la fundo kaj tenis nur la vizaĝon super la akvosurfaco, la persekutantoj cirkumrajdis sur la bordoj kaj ser-
-
-ĉis lin, iliaj hundoj perdis la spurojn apud la rivero kaj la bataluloj ŝajnis nedecidemaj,
+li paŝis en la riveron, vadis tra la zono de kanoj kaj mergis sin en la fridetan akvon, tiel ke li ripozis kun la dorso kaj la kango kontraŭ la fundo kaj tenis nur la vizaĝon super la akvosurfaco, la persekutantoj cirkumrajdis sur la bordoj kaj serĉis lin, iliaj hundoj perdis la spurojn apud la rivero kaj la bataluloj ŝajnis nedecidemaj,
 
 sed kiam Timuĝin sekvis ilin per la rigardo, nesingarde kun malfermitaj okuloj, li subite renkontis la rigardon de unu el la persekutantoj, li komprenis ke li estas malkovrita kaj ke la fuĝo al nenio utilis, sed post mallonga hezito la viro fortur-nis la kapon kaj pluiris kun la aliaj ne perfidante lin,
 
@@ -844,9 +802,7 @@ profundan spiron, sidante en sia ĝispieda vesto el blanka felto kun alta baktag
 
 ŝi atendis la foriron, streĉita kaj fervora antaŭ tio kio okazos, enuanta pri tiu festeno kiu estis precipe por la viroj kaj preskaŭ ne koncernis ŝin, nur igis ŝin senti sin eksterulo, bru-le senpacienca nun post sia longa atendado kaj preskaŭ ofendita,
 
-sed la momento ĉiam plu sin alvenigis, kaj tuj kiam ŝi aŭdis ke la forveturo alnunas, ke la gastoj pretas eksidi la ĉevalojn, tiam ŝi elfuĝis el la jurto rapide kiel mustelo malgraŭ ke la longa vestaĵo malhelpis al ŝi kuregi kaj la tintado de la ar-
-
-ĝentmoneroj kaj la rebriletoj en spegulpecetoj tuj perfidis kie ŝi estas,
+sed la momento ĉiam plu sin alvenigis, kaj tuj kiam ŝi aŭdis ke la forveturo alnunas, ke la gastoj pretas eksidi la ĉevalojn, tiam ŝi elfuĝis el la jurto rapide kiel mustelo malgraŭ ke la longa vestaĵo malhelpis al ŝi kuregi kaj la tintado de la arĝentmoneroj kaj la rebriletoj en spegulpecetoj tuj perfidis kie ŝi estas,
 
 Timuĝin ekkuradis post ŝi, inter la jurtojn, inter virinoj kaj servistinoj kiuj laŭ la moro sin metis en la vojon kaj faris sian plejeblon por lin malhelpi, vokante kaj ridante, sed nenio povis haltigi la junanąnon, li atingis sian nuptulinon kaj ŝin
 
@@ -871,9 +827,7 @@ Timuĝin ne petis helpon, nur forrajdis kun la redonacoj
 
 kiujn li ricevis kaj kunportis siajn impresojn, siajn sekretajn pensojn: Togril certe estas supermezure riĉa kun signifa potenco, avara kaj ruza, sed ankaŭ pigra kaj komfortema, malju-na vulpo kiu nenion riskus sen plani en ĉio nur sian propran avantaĝon,
 
-kaj lia urbo al Timuĝin pli malplaĉis ol allogis, enfermita kaj sufoka kun siaj domoj kaj fortikaĵoj, kun sensenca superabundo, ekscesoj kaj malvirtoj, febligitaj viroj ornamitaj preskaŭ kiel iliaj putinaj virinoj kaj ĉirkaŭataj de artefarita bonodoro, kun akvo malŝparata por senutilaj ĝardenoj kaj flora-
-
-masoj, kun muroj eble nepenetreblaj sed kredeble venkeblaj
+kaj lia urbo al Timuĝin pli malplaĉis ol allogis, enfermita kaj sufoka kun siaj domoj kaj fortikaĵoj, kun sensenca superabundo, ekscesoj kaj malvirtoj, febligitaj viroj ornamitaj preskaŭ kiel iliaj putinaj virinoj kaj ĉirkaŭataj de artefarita bonodoro, kun akvo malŝparata por senutilaj ĝardenoj kaj floramasoj, kun muroj eble nepenetreblaj sed kredeble venkeblaj
 
 alimaniere.
 
@@ -941,9 +895,7 @@ Aŭtuniĝis iujare kiam Timuĝin survojis al novaj paŝtejoj en vallongejo, li r
 
 la junaąno komencis senti sin false sekura en sia forto kaj jam vidis sian vivcelon antaŭ si: unuigi ĉiujn mongolojn sub sia rego kaj certigi sian rajton pri tiu parto de la altebeno kaj la rivervaloj kiujn li konas.
 
-Tiam subite revenis kelkaj elsenditaj gvatantoj sur anhelantaj ĉevaloj kaj sciigis al laąno ke malamika armeo ape-
-
-ris kaj proksimiĝas kun granda rapido, tio estas tajĝigutoj gvidataj de Targutaj, la malnova malamiko kaj kaptinto de
+Tiam subite revenis kelkaj elsenditaj gvatantoj sur anhelantaj ĉevaloj kaj sciigis al laąno ke malamika armeo aperis kaj proksimiĝas kun granda rapido, tio estas tajĝigutoj gvidataj de Targutaj, la malnova malamiko kaj kaptinto de
 
 Timuĝin, kaj ilia nombro estis taksata je tridek mil,
 
@@ -1006,9 +958,7 @@ nerimarkite li kondukis siajn trupojn ĝis Orkhon kaj ĉirkaŭis la tendejon de 
 
 tagoj kaj noktoj: tiam la kontraŭstaro rompiĝis, la trupoj kapitulacis, la Wang-˘ano kaj lia filo fuĝis, ankaŭ Djamuga estis venkita kaj senpardone persekutata, laąnoj kaj ĉefuloj de la merkitoj kaj najmanoj estis kaptitaj kaj mortigitaj.
 
-Tio estis la turno super ĉiuj turnoj en la kariero de Timuĝin, la potenco de la karajtoj estis rompita, iliaj urboj kaj paŝ-
-
-tejoj kuŝis malfermaj por la konkerado de la mongoloj, la juna ąno rapide proksimiĝis al la celo unuigi ĉiujn mongolojn kaj ĉiujn gentojn sur la altebeno sub unu solan regon.
+Tio estis la turno super ĉiuj turnoj en la kariero de Timuĝin, la potenco de la karajtoj estis rompita, iliaj urboj kaj paŝtejoj kuŝis malfermaj por la konkerado de la mongoloj, la juna ąno rapide proksimiĝis al la celo unuigi ĉiujn mongolojn kaj ĉiujn gentojn sur la altebeno sub unu solan regon.
 
 
 Ekster Karakorum disvastas la dezerto, la arda altebeno,
@@ -1019,9 +969,7 @@ La sablo kuŝas en strioj kaj linioj, konstante ŝanĝiĝanta kaj migranta, supr
 
 kiel tuĉo.
 
-Tuj kiam la ˘ano venis ekster Karakorum kaj vidas la dezertovaston antaŭ si li viviĝas kaj galopigas la ĉevalon, li spertas la eternan ĝojon rajdi, senti la ĉevalon sub si kaj ĉirkaŭ-
-
-premi la vivantan korpon inter siaj femuroj, kvazaŭ fariĝante parto de la besto sur kiu li rajdas, dum li sensas la ventotiron ĉirkaŭ si kaj antaŭensturmas senobstakle, havante nur la ebenaĵon antaŭ si kaj la spacon super si.
+Tuj kiam la ˘ano venis ekster Karakorum kaj vidas la dezertovaston antaŭ si li viviĝas kaj galopigas la ĉevalon, li spertas la eternan ĝojon rajdi, senti la ĉevalon sub si kaj ĉirkaŭpremi la vivantan korpon inter siaj femuroj, kvazaŭ fariĝante parto de la besto sur kiu li rajdas, dum li sensas la ventotiron ĉirkaŭ si kaj antaŭensturmas senobstakle, havante nur la ebenaĵon antaŭ si kaj la spacon super si.
 
 La urbo, tiu giganta orduo, baldaŭ estas kvazaŭ glutita de
 
@@ -1044,9 +992,7 @@ Se li renkontas kelkajn virojn celantajn kapti libervagajn
 
 Kelkfoje li ĝisvenas kelkajn jurtojn, eble okaze starigitajn sur la ebenaĵo, aŭ malgrandan orduon kiu ekloĝis tie, kaj distance li vidas la jurtojn blanke palajn kiel vesponestoj aŭ nigrajn kiel ŝtonblokoj, subtilaj strioj de blua fumo suprenkirliĝas tra la fumaperturoj kaj puŝeto de la fumo atingas liajn naztruojn, akra kaj ekscita en la dezertaero.
 
-Se li tiam alrajdas li eble estas rekonita kiel la ˘ano aŭ eble ne, sed la gastamo samas, simpla kaj senhezita, li deseliĝas kaj eniras jurton por ripozi dum kelkioma tempo, aŭ li restas sidanta sur la ĉevalo kaj virino alvenas kaj regalas al li bovleton kun kumiso aŭ nigra teo kun aldonita ranca butero, alia virino venas kun malgranda ligna pleto kun fromaĝkubetoj, ki-
-
-ujn li unu post alia fingropinte pinĉoprenas kaj levas al la buŝo, kaj eble alpaŝas oldulo kun fluto el kano aŭ osto, prenas ĝin per siaj malhelaj, sulkaj manoj kaj ekblovas melodi-on, krudan kaj klaran kiel verda junko en fluanta akvo.
+Se li tiam alrajdas li eble estas rekonita kiel la ˘ano aŭ eble ne, sed la gastamo samas, simpla kaj senhezita, li deseliĝas kaj eniras jurton por ripozi dum kelkioma tempo, aŭ li restas sidanta sur la ĉevalo kaj virino alvenas kaj regalas al li bovleton kun kumiso aŭ nigra teo kun aldonita ranca butero, alia virino venas kun malgranda ligna pleto kun fromaĝkubetoj, kiujn li unu post alia fingropinte pinĉoprenas kaj levas al la buŝo, kaj eble alpaŝas oldulo kun fluto el kano aŭ osto, prenas ĝin per siaj malhelaj, sulkaj manoj kaj ekblovas melodi-on, krudan kaj klaran kiel verda junko en fluanta akvo.
 
 Preskaŭ ĉiutage la ˘ano elsorbas rekreiĝon kaj novan forton el siaj rajdoj for de Karakorum, eksteren sur la dezerte-benon, enen en la liberan mondon de la nomadoj kiu ĉiam
 
@@ -1083,9 +1029,7 @@ Tio ne multe lncernas, ĉar li diras al si ke nenia aĝo estas fiksita kaj neŝa
 
 Sed nemortema li eĉ dum momento ne kredas sin, eĉ ne lia
 
-senlima potenco atingas tion ke ĝi ampleksas ankaŭ la propran vivon, kaj ke neniu alia konas sekreton kiu povas kon-
-
-servi la vivon, tion li zorge certigis al si.
+senlima potenco atingas tion ke ĝi ampleksas ankaŭ la propran vivon, kaj ke neniu alia konas sekreton kiu povas konservi la vivon, tion li zorge certigis al si.
 
 Li scias ke li ĉiam pli sin proksimigas al la nombrolimo de siaj tagoj kaj li faras al si neniajn falsajn imagojn, ŝamanojn kaj ĉarlatanojn kiuj klopodas kredigi al li ion alian li ne aprezas: mongolo scias kiel renkonti la morton, ajne kiam alvenas
 
@@ -1214,10 +1158,7 @@ Kiam la ˘ano tiel estas surprizita de fulmotondro li renkontas tion kiel elprov
 
 nur elteni, nenion similan al batalo potenco kontraŭ potenco, sed atakon kie nenia defendo eblas, kie forto, kuraĝo, furiozo nenion signifas.
 
-Ankaŭ la ˘ano, la reganto de la mondo, estas devigita descendi de sia ĉevalo kiel ĉiuj aliaj kaj kuŝiĝi sur la grundo sim-67
-
-
-ile al mortinto, sternita kun la vizaĝo kontraŭ la grundo, distance de la ĉevalo, kiu sekvas la ekzemplon de sia mastro kaj ankaŭ kuŝiĝas kun la kapo etendita antaŭen, dum tremoj tiriĝas tra la haŭto kvazaŭ ĝi malvarmus.
+Ankaŭ la ˘ano, la reganto de la mondo, estas devigita descendi de sia ĉevalo kiel ĉiuj aliaj kaj kuŝiĝi sur la grundo simile al mortinto, sternita kun la vizaĝo kontraŭ la grundo, distance de la ĉevalo, kiu sekvas la ekzemplon de sia mastro kaj ankaŭ kuŝiĝas kun la kapo etendita antaŭen, dum tremoj tiriĝas tra la haŭto kvazaŭ ĝi malvarmus.
 
 La fulmotondro antaŭenruliĝas super la ebenaĵo kiel falegantaj montoj, tondroj kiuj sekvas unu aliajn seninterrompe, en ondoj kiuj rompiĝas unu super alia, krakegoj kiuj tremigas la grundon kaj kvazaŭ falas foren kiel rompiĝantaj turoj, dum la fulmoj tratranĉas el ĉiuj direktoj, plantas siajn blindigajn flamojn simile arbojn ronde ĉirkaŭe, disfendas ĉielon kaj teron, branĉiĝas kiel flagrantaj radikoj, lekas kiel ardigitaj ser-pentolangoj ankaŭ supren el la grundo.
 
@@ -1320,9 +1261,7 @@ super ĉiująnoj estis tiam supoze tridektrijara, sperta kaj
 
 prezorgema batalulo kiu frue lernis ke batalojn oni gajnas ne per violenta sturmado kaj sovaĝa furiozo, sed per planado kaj ekipiteco, taktiko kaj strategio, kaj kiel ˘ano de ĉiuj mongoloj li devas ĝisekstreme apliki tiun scion por konservi sian batal-forton kaj firmigi sian potencon.
 
-Kio antaŭe estis loze kuntenataj rajdistohordoj devis kunforĝiĝi en plane formitajn armeojn, kie malpli grandaj unu-
-
-oj konsistigis pli grandajn, memdecidajn ĝis certa limo sed trans ĝi absolute suborditajn sub la komuna agado, sub la
+Kio antaŭe estis loze kuntenataj rajdistohordoj devis kunforĝiĝi en plane formitajn armeojn, kie malpli grandaj unuoj konsistigis pli grandajn, memdecidajn ĝis certa limo sed trans ĝi absolute suborditajn sub la komuna agado, sub la
 
 sola volo kiu eliris de la ˘ano kaj penetris tra la tuta vico de komandantoj ĝis ĉiu unuopa batalulo.
 
@@ -1481,9 +1420,7 @@ Sub Jassa, tiu leĝo kiun li estas establanta por la futuro, la regado de la mon
 
 kaj sana alternado inter ŝargo kaj ellasiĝo, inter violento kaj volupto, inter necesa ripozo kaj same necesa sturmasalto.
 
-Tia estas la konv de la ˘ano, samtempe ricevita heredo kaj konfirmita sperto, tamen ne sen kontraŭdiroj kaj he-
-
-zitoj kiuj sin montris ĉiam pli nete dum la imperio kreskis kaj la mondo sin vastigis.
+Tia estas la konv de la ˘ano, samtempe ricevita heredo kaj konfirmita sperto, tamen ne sen kontraŭdiroj kaj hezitoj kiuj sin montris ĉiam pli nete dum la imperio kreskis kaj la mondo sin vastigis.
 
 Ofte dum siaj ĉiutagaj rajdoj la ˘ano pensas pri Jassa, rigardas en sin mem kaj ĝisatendas ke la vortoj elfontiĝu, ke ili kuŝu pretaj sur la lango por elparoli, la ĝustaj vortoj kun tiu forto kiu ilin portos antaŭen dum multaj generacioj kaj ne
 
@@ -1723,10 +1660,7 @@ Kin-regnon kaj Chung-tu, la imperiestran ĉefurbon.
 
 De siaj gardoturoj la katajoj povis vidi la tri armeojn proksimiĝi el malsamaj direktoj tra la altebeno, komence videblaj kiel grandegaj nuboj el polvo, disvastigante sin kiel gigantaj drakoj, sed la mesaĝoj tiam sendataj al la imperiestro estis malfavore ricevataj, li ne lasis sin ĝeni dum sia pentrado sur silkoŝtofo aŭ en siaj tre ceremoniaj ĉaspartioj, kiom koncernis lin kaj la Oran Regnon kelkaj barbarhordoj proksimiĝantaj?
 
-La sekretaj partianoj de la mongoloj inter la limgardistaro malfermis unu el la pordegoj en la granda muro por la armeo de la ˘ano, kiu enmarŝis renkontante nenian grandan kontraŭstaron kaj sin dividis en malsamajn taĉmentojn por ventumilforme disvastiĝi en la landon, ili atakis la imperiestrajn trupojn en pereigaj kuratakoj, antaŭensturmis super la pied-92
-
-
-soldatoj kaj falĉis ilin per sagosvarmoj, depafitaj dum plena galopo, la fortikigitaj urboj submetiĝis aŭ estis enfermitaj, la kamparo estis prirabata, la vilaĝoj brulis, la rikoltoj estis dis-tretitaj, bestoj kaj homoj mortigitaj, en la riveroj flosis kadavroj kaj la akvo ruĝiĝis pro sango.
+La sekretaj partianoj de la mongoloj inter la limgardistaro malfermis unu el la pordegoj en la granda muro por la armeo de la ˘ano, kiu enmarŝis renkontante nenian grandan kontraŭstaron kaj sin dividis en malsamajn taĉmentojn por ventumilforme disvastiĝi en la landon, ili atakis la imperiestrajn trupojn en pereigaj kuratakoj, antaŭensturmis super la piedsoldatoj kaj falĉis ilin per sagosvarmoj, depafitaj dum plena galopo, la fortikigitaj urboj submetiĝis aŭ estis enfermitaj, la kamparo estis prirabata, la vilaĝoj brulis, la rikoltoj estis dis-tretitaj, bestoj kaj homoj mortigitaj, en la riveroj flosis kadavroj kaj la akvo ruĝiĝis pro sango.
 
 La soldataroj de la ˘ano penetris ĝis antaŭ la ĉefurbo, kie la imperiestro Wai Wang estis kaptita de paniko kaj volis fuĝi, sed estis devigita resti kaj flaminspiri la siajn al rezisto, la ˘a-no cirkumrajdis kun sia gvardio sur grandkreskaj, nigraj ĉevaloj kaj inspektis el ekstere la imponajn fortikaĵojn, la altajn murojn kaj batalturojn, la akvoplenajn ĉirkaŭfosojn kaj ma-sivajn defendkonstruojn kun iliaj ŝtonĵetaj katapultoj kaj fajroŝprucaj tuboj.
 
@@ -1807,9 +1741,7 @@ ili ankaŭ ĉiam estis okupataj portadi ĉion imageblan, unuope aŭ pluraj kune,
 
 vinon en felsakoj, buĉitajn bestokorpojn kaj vivantajn anima-lojn kun kunligitaj kruroj, faskojn da birdoj, vazojn kun or-fiŝoj en akvo kaj vazojn kun nur akvo, ŝarĝojn el branĉoj kaj verdaj kreskaĵoj, kaj multaj portis inter si malgrandajn dome-tojn en kiuj sidis unu aŭ pluraj homoj, ŝirmataj per sobpendanta ŝtofo,
 
-viroj kiuj portadis kun preskaŭ nudaj, ŝvitbrilaj korpoj kaj razitaj kapoj, virinoj kiuj portadis kun nudigitaj torsoj kaj balanciĝantaj mamoj, fojfoje kun la ventro ŝvelinta de feto naskiĝonta, la pejzaĝo mem estis elformita por portistoj, kon-
-
-struita aŭ elfosita far homaj manoj kun terasoj el agroj unuj super aliaj kaj ŝtuparoj en la grundo kie la portistoj sor- aŭ sobtretadis kun siaj ŝarĝoj de tio kio estis rikoltita supre aŭ sube, kun la fumoj de la kabanoj sinuantaj supren kiel longaj ŝnuroj de teraso al teraso,
+viroj kiuj portadis kun preskaŭ nudaj, ŝvitbrilaj korpoj kaj razitaj kapoj, virinoj kiuj portadis kun nudigitaj torsoj kaj balanciĝantaj mamoj, fojfoje kun la ventro ŝvelinta de feto naskiĝonta, la pejzaĝo mem estis elformita por portistoj, konstruita aŭ elfosita far homaj manoj kun terasoj el agroj unuj super aliaj kaj ŝtuparoj en la grundo kie la portistoj sor- aŭ sobtretadis kun siaj ŝarĝoj de tio kio estis rikoltita supre aŭ sube, kun la fumoj de la kabanoj sinuantaj supren kiel longaj ŝnuroj de teraso al teraso,
 
 sed aliloke la grundo estis eltrivita, tro malalta kaj tial mi-nacata de inundoj kiuj ŝanĝis la pejzaĝon en malprofundajn
 
@@ -1921,9 +1853,7 @@ liuto, enfermita en sia propra jurto, li drinkis eĉ pli, ĉar ju pli malsobra l
 
 Li tiom raviĝis de sia propra muziko, li pleniĝis de tia feliĉo ke li ne povis sin teni ene en la jurto, li stumbladis eksteren por ludi sub la nokta ĉielo, por la luno kaj la steloj.
 
-Li faris dancopaŝojn por si mem laŭ la muziko kaj sin sentis feliĉega, sed subite li falstumblis kaj falis vizaĝantaŭe, kun la liuto en ĉirkaŭbrako, kaj li aŭdis frakasan sonon, restis ku-
-
-ŝanta simile al mortinto kie li falis kaj ne povis tute kompreni la misfortunon kiu okazis.
+Li faris dancopaŝojn por si mem laŭ la muziko kaj sin sentis feliĉega, sed subite li falstumblis kaj falis vizaĝantaŭe, kun la liuto en ĉirkaŭbrako, kaj li aŭdis frakasan sonon, restis kuŝanta simile al mortinto kie li falis kaj ne povis tute kompreni la misfortunon kiu okazis.
 
 Venonttage li ŝteliris pala kaj tremanta en la jurton de la
 
@@ -1962,9 +1892,7 @@ La ˘ano signas al li komenci, tino enhavanta fumante varmegan sangon alportiĝa
 
 poste la sorĉisto bruligas fajron sur la grundo, kaj ĝi brulas kun rare verdebluaj flamoj.
 
-La sorĉisto ekkaŭras antaŭ la hundoj, rigardas gape al iliaj flaveflamaj okuloj kaj rapidritme batadas tambureton in-
-
-ter la genuoj, la hundoj iom ĝemas kaj rampante ekkuŝas sur la grundo.
+La sorĉisto ekkaŭras antaŭ la hundoj, rigardas gape al iliaj flaveflamaj okuloj kaj rapidritme batadas tambureton inter la genuoj, la hundoj iom ĝemas kaj rampante ekkuŝas sur la grundo.
 
 Poste ili ekstaras rigidkrure, la haroj hirtas sur iliaj dorsoj, la sorĉisto tamburas ĉiam pli sovaĝe kaj raŭke vokas funde en la gorĝo, la hundoj proksimiĝas al la bluverda fajro kaj lante enpaŝas la flamojn.
 
@@ -2254,9 +2182,7 @@ La ŝaho de Kharasm estis ŝanceliĝa kaj hezita en siaj decidoj, li ne tute fid
 
 mongoloj atakos kaj li movis sin nervoze inter diversaj urboj, dum li samtempe en sia sinbloviteco subtaksis la adversulon en danĝera maniero.
 
-Bukhara kaj Samarkand falis kun timiga rapido ĉe la atako de la mongoloj, la muroj certe ne povis esti sturmitaj kiom ajn ili estis premataj per sieĝaj maŝinoj kaj mortmaltimaj rajda-takoj, sed la trupoj samkiel la loĝantaro en tiuj urboj estis forte dissplitita en sia defendovolo kaj nur manke lojalaj al la ŝaho, la turka garnizono en Bukhara elbreĉis kaj lasis la urbon okupi la mongoloj, kiuj mortigis aŭ forpelis la loĝantaron, bruligis kaj rabis, dum en Samarkand la loĝantoj elmar-
-
-ŝis kaj estis mortigitaj, post kio la enfermita garnizono estis devigita kapitulaci kaj la urbo estis detruita.
+Bukhara kaj Samarkand falis kun timiga rapido ĉe la atako de la mongoloj, la muroj certe ne povis esti sturmitaj kiom ajn ili estis premataj per sieĝaj maŝinoj kaj mortmaltimaj rajda-takoj, sed la trupoj samkiel la loĝantaro en tiuj urboj estis forte dissplitita en sia defendovolo kaj nur manke lojalaj al la ŝaho, la turka garnizono en Bukhara elbreĉis kaj lasis la urbon okupi la mongoloj, kiuj mortigis aŭ forpelis la loĝantaron, bruligis kaj rabis, dum en Samarkand la loĝantoj elmarŝis kaj estis mortigitaj, post kio la enfermita garnizono estis devigita kapitulaci kaj la urbo estis detruita.
 
 Same okazis al la ceteraj urboj en Kharasm, la ˘ano prezentis al ili sian ultimaton: nenio estu detruita kaj la vivoj de la loĝantaro estu ŝparitaj se ili libervole sin transdonos kaj submetos al lia regado, ĉar tia estas la volo de la ĉielo kaj se oni ĝin spitas la sekvoj estos teruraj, sed la aplombaj urboj fidis sian forton kaj rezistis, eltenis pli malpli longajn sieĝojn, tamen unu post alia cedis antaŭ la senindulgaj mongoloj kaj estis nivelitaj ĝisgrunde.
 
@@ -2277,9 +2203,7 @@ kion fari, li povis nur meti ilin antaŭ la elekto inter senkondiĉa submetiĝo 
 
 La kolero de la ˘ano tute aparte validis por la ŝaho Muhammed, kiu perfidis siajn interkonsentojn, montris sin trompa kaj malestima, kiu oferis urbon post urbo en senŝan-ca kontraŭstaro kaj malgraŭ sia prifanfaronata kuraĝo nur
 
-fuĝis de loko al loko ne partoprenante en la defendo: sentaŭga regento kaj malestiminda adversulo, kiu meritis neni-
-
-on krom esti ĉasata kiel besto kaj mortigita.
+fuĝis de loko al loko ne partoprenante en la defendo: sentaŭga regento kaj malestiminda adversulo, kiu meritis nenion krom esti ĉasata kiel besto kaj mortigita.
 
 La ˘ano apartigis iujn el siaj plej reputataj armeestroj kiuj kun sia trupoforto ekmarŝis por ĉasi la ŝahon, persekuti lin kroze-kruce tra lia propra regno, frakasis ĉian kontraŭstaron en sia vojo, okupis aŭ ĉirkaŭiris la urbojn, ĝis la ŝaho estis nur terurita fuĝanto ĉasata sur insulon en la Kaspia Maro, kie li mizeraĉe mortis, sola kaj paŭpera.
 
@@ -2423,9 +2347,7 @@ La ĉefulo ofte enrigardas la portseĝon, demandas la oldulon ĉu li ion deziras
 
 minca, tiel sekiĝinta ke neniam li ŝvitas eĉ guton, kaj li konsumas nenion krom iom da akvo kaj rizo.
 
-Lia eltenforto tamen sin montras neatendite granda, neniam li plendas pri la vojaĝo kaj ne ŝajnas tre laciĝinta, nek el-
-
-ĉerpita de la dezertvarmego aŭ portseĝa skuado, la ĉefulo
+Lia eltenforto tamen sin montras neatendite granda, neniam li plendas pri la vojaĝo kaj ne ŝajnas tre laciĝinta, nek elĉerpita de la dezertvarmego aŭ portseĝa skuado, la ĉefulo
 
 tamen fojon post fojo timas ke la oldulo jam mortis kaj postlasis nur sian elsekiĝintan korpon, ĉar li ne sin movas nek malfermas la okulojn, li devas paroli al li kaj trankviliĝi de lia respondo.
 
@@ -2461,9 +2383,7 @@ La oldulo: Via deziro ne ebligis al mi elekton, ho ˘ano, ĉar mia instruo diras
 
 La ˘ano: ĉu en tio konsistas via saĝo, nenion kontraŭstari kaj nenion havi por diri?
 
-La oldulo: Vi min ĝuste komprenis, ho ˘ano, ion kontraŭstari kondukas nur al antagonismoj kaj konfliktoj, el kiuj venas nenio bona, sed kiu ne kontraŭstaras tiu ĉirkaŭas kaj su-pervenkas tion, al kio li cedas, ĉar tio pro mankanta kontraŭ-
-
-staro perdas sian forton.
+La oldulo: Vi min ĝuste komprenis, ho ˘ano, ion kontraŭstari kondukas nur al antagonismoj kaj konfliktoj, el kiuj venas nenio bona, sed kiu ne kontraŭstaras tiu ĉirkaŭas kaj su-pervenkas tion, al kio li cedas, ĉar tio pro mankanta kontraŭstaro perdas sian forton.
 
 Kaj mi havas nenion por diri al vi ĉar neniu ilumino povas
 
@@ -2693,10 +2613,7 @@ malgranda restanta trupo premiĝis al la riverborda roko, kie troviĝis neniu eb
 
 Djelal-ed-Din lastmomente spronis sian ĉevalon, elsaltigis
 
-ĝin en la abismon, lia vesto enaere dispetalis kiel blanka floro kaj sin sternis ĉirkaŭ li kiam li trafis la akvon, li eskapis la danĝerajn rokojn en la rivero kaj naĝante atingis la alian bor-don kun sia ĉevalo, tie li denove surseliĝis por fuĝo en Panĝabon, la ˘ano siaparte haltigis sian ĉevalon ĉe la krutaĵo kaj vidis kiel eskapis la princo, kion ajn pensante li lasis tion oka-145
-
-
-zi, ne sendis svarmon da sagoj post li kaj maltujis ordoni per-sekutadon,
+ĝin en la abismon, lia vesto enaere dispetalis kiel blanka floro kaj sin sternis ĉirkaŭ li kiam li trafis la akvon, li eskapis la danĝerajn rokojn en la rivero kaj naĝante atingis la alian bor-don kun sia ĉevalo, tie li denove surseliĝis por fuĝo en Panĝabon, la ˘ano siaparte haltigis sian ĉevalon ĉe la krutaĵo kaj vidis kiel eskapis la princo, kion ajn pensante li lasis tion okazi, ne sendis svarmon da sagoj post li kaj maltujis ordoni per-sekutadon,
 
 la ˘ano atingis turnpunkton, gajnis tiun venkon, kiun li alstrebis en tiu direkto, kaj sturminte la urbon Peŝavar iom pli supre apud la rivero li komencis retiri sin, eble li jam satis je konkeroj kaj eble liaj venkoj jam komencis ekgusti amare,
 
@@ -2717,9 +2634,7 @@ la vivo nur hezite revenis al la urbo, maldensa popoliĝo de metiistoj kaj malri
 
 oni povis envidi en kortojn kie arboj ankoraŭ staris verdaj ĉirkaŭ elsekiĝintaj fontanoj kaj la tegaĵo el blua fajenco lumis kiel peco de sobfalinta ĉielo,
 
-la ˘ano enrajdis la urbon, tra la ruinigitaj kaj forlasitaj palacoj, la profanitaj moskeoj kaj haloj de erudicio, sovaĝiĝintaj katoj siblante elsaltis antaŭ li, amaso da blankaj pavoj rezidis en la salonoj kaj ŝriis kun etenditaj koloj aŭ sidis vice supr-enflugintaj ĝis sur la supro de fulgomuaritaj muroj, maljunuloj ŝajnis dormi kie ili sidis klinitaj super malfermitaj Koranoj grandaj kiel ŝutroj kaj rande nigrigitaj de brulo, la oraj turoj kaj la spacbluaj kupoloj staris skvame destegitaj kaj fendiĝintaj kvazaŭ ili aĝiĝis centojn da jaroj dum tiu kurta tempo, kaj korvoj cirkumflugadis inter ili, raŭke grakantaj kaj mavaŭ-
-
-guraj,
+la ˘ano enrajdis la urbon, tra la ruinigitaj kaj forlasitaj palacoj, la profanitaj moskeoj kaj haloj de erudicio, sovaĝiĝintaj katoj siblante elsaltis antaŭ li, amaso da blankaj pavoj rezidis en la salonoj kaj ŝriis kun etenditaj koloj aŭ sidis vice supr-enflugintaj ĝis sur la supro de fulgomuaritaj muroj, maljunuloj ŝajnis dormi kie ili sidis klinitaj super malfermitaj Koranoj grandaj kiel ŝutroj kaj rande nigrigitaj de brulo, la oraj turoj kaj la spacbluaj kupoloj staris skvame destegitaj kaj fendiĝintaj kvazaŭ ili aĝiĝis centojn da jaroj dum tiu kurta tempo, kaj korvoj cirkumflugadis inter ili, raŭke grakantaj kaj mavaŭguraj,
 
 pordegoj el artaj ferforĝaĵoj kuŝis ŝovitaj flanken, vandoj el vuale aĵura marmoro faŭkis per malhelaj truoj, rathordoj malaperis intense raslante en la angulojn, el la pompo de la haloj restis nenio krom mizeraj spuroj, stumpigitaj ornamoj,
 
@@ -2738,9 +2653,7 @@ kaj la ˘ano rigardis kun bonvolo tiujn simplajn donacojn,
 
 li surpaŝis ŝtuparon kaj parolis al la popolo, klarigis al ili ke ilia urbo same kiel multaj aliaj urboj renkontis sian sorton sekve de la orgojlo kaj malprudento de ilia regento, ili ribelis kontraŭ la volo de la ĉielo kaj la ˘ano estis tiu rimedo al kiu estis konsentite okupi la Kharasmo-regnon, forpeli la ŝahon kaj liajn sukcedontojn, kaj pro tio la popolo devis suferi kun siaj mastroj ĝis ĉiu kontraŭstaro estis rompita,
 
-sed nun nova epoko jam komenciĝis, ili ĉiuj eniris la regnon de la ˘ano kaj li konsideras ilin siaj infanoj, ĉiuj kiuj estis sen perfido ne plu devas timi, iliaj urboj estos rekonstruitaj, iliaj landoj denove floros, viroj el iliaj propraj vicoj estos elektitaj estri laŭ la justa kaj neatencebla leĝo de la ˘ano, parolo kiu ne igis la homamason laŭte jubili, sed male klini sin kiel la greso pro la vento kaj lante susuri pro komenci-
-
-ĝanta espero,
+sed nun nova epoko jam komenciĝis, ili ĉiuj eniris la regnon de la ˘ano kaj li konsideras ilin siaj infanoj, ĉiuj kiuj estis sen perfido ne plu devas timi, iliaj urboj estos rekonstruitaj, iliaj landoj denove floros, viroj el iliaj propraj vicoj estos elektitaj estri laŭ la justa kaj neatencebla leĝo de la ˘ano, parolo kiu ne igis la homamason laŭte jubili, sed male klini sin kiel la greso pro la vento kaj lante susuri pro komenciĝanta espero,
 
 kaj la ˘ano elrajdis el Samarkand, for de tiu urbo por ĉiam, kaj li lasis alvokon disiri per siaj plej rapidaj kurieroj ĉiudirek-ten: kolektiĝo al kurultajo, renkontiĝo kaj interkonsiliĝo inter ĉiująnoj kaj orkhonoj en lia imperio, la lokon li difinis kiam li rajdis orienten laŭ Syr-Darja, la rivero kiu tiris sian verdozonon tra la lando,
 
@@ -2751,9 +2664,7 @@ kaj la ˘ano elrajdis el Samarkand, for de tiu urbo por ĉiam, kaj li lasis alvo
 
 sed freŝa, la valo havis abundan spacon por dekmiloj da jurtoj, por trupoj kaj ĉevalgregoj,
 
-ili komencis kolektiĝi tien el ĉiuj anguloj de la mondo, la brilaj armeestroj, la famaj batalantoj, la jam longe fidelaj bataluloj de la ˘ano, liaj propraj gloraj filoj kaj parencoj, la subąnoj super foraj triboj kaj limregionoj, senditoj kaj sciabundaj viroj de Katajo kaj Koreio, Tibeto kaj Karakataj, Mezopo-tamio kaj la regionoj ĉirkaŭ la Nigra kaj Kaspia maroj, arba-ro el standardoj, flagoj kaj vimploj, grandegaj vicoj de kibitkoj kiuj venis super altebenaĵoj kaj montpasejoj, kun ruĝ-
-
-pentritaj radoj kaj silksubŝtofitaj jurtoj, la tirbovoj havis oru-mitajn kornojn aŭ estis ornamitaj per buntaj rubandoj, la ĉevaloj reglimis kiel speguloj kaj portis arĝentgarnitajn selojn, la ĉefuloj kaj la armeestroj venis en orbroditaj vestoj, en zi-belmanteloj kaj lupfelaj manteloj, kun silkĉemizoj sube kaj gemoj kiuj sparkis ĉirkaŭ la kolo kaj sur la fingroj, akompanataj de laktoblankaj kameloj de Korasan, duonsovaĝaj ĉevalgregoj de la montvaloj, poefagaj bovoj de Tibeto kun ruĝaj
+ili komencis kolektiĝi tien el ĉiuj anguloj de la mondo, la brilaj armeestroj, la famaj batalantoj, la jam longe fidelaj bataluloj de la ˘ano, liaj propraj gloraj filoj kaj parencoj, la subąnoj super foraj triboj kaj limregionoj, senditoj kaj sciabundaj viroj de Katajo kaj Koreio, Tibeto kaj Karakataj, Mezopo-tamio kaj la regionoj ĉirkaŭ la Nigra kaj Kaspia maroj, arba-ro el standardoj, flagoj kaj vimploj, grandegaj vicoj de kibitkoj kiuj venis super altebenaĵoj kaj montpasejoj, kun ruĝpentritaj radoj kaj silksubŝtofitaj jurtoj, la tirbovoj havis oru-mitajn kornojn aŭ estis ornamitaj per buntaj rubandoj, la ĉevaloj reglimis kiel speguloj kaj portis arĝentgarnitajn selojn, la ĉefuloj kaj la armeestroj venis en orbroditaj vestoj, en zi-belmanteloj kaj lupfelaj manteloj, kun silkĉemizoj sube kaj gemoj kiuj sparkis ĉirkaŭ la kolo kaj sur la fingroj, akompanataj de laktoblankaj kameloj de Korasan, duonsovaĝaj ĉevalgregoj de la montvaloj, poefagaj bovoj de Tibeto kun ruĝaj
 
 okuloj kaj feloj kiuj pendis ĉirkaŭ ili simile al longharaj, treniĝantaj ŝaloj kaj la larĝaj brustoj anhelantaj pro la tro densa aero de la malaltejo,
 
@@ -2778,9 +2689,7 @@ sammomente alvenis sagokuriero kun la informo ke Djutji
 
 subite malsaniĝis kaj tial ne povis sin prezenti, la ˘ano hezi-teme nuligis sian ordonon kaj sendis la tre konfidatan orkho-non Subutaj por esplori la aferon,
 
-la kurultajo daŭradis, raportoj estis diritaj de komandantoj de diversaj regionoj, la orkhono Djebe kun Subutaj estis komisiita kapti la fuĝantan ŝahon Muhammed kaj poste daŭ-
-
-rigi per konkerekspedicioj ĉirkaŭ la Kaspia Maro, tra la Aralaj stepoj ĝis Ukrainio kaj Krim, kie Djutji kunigu sin kun ili en la penetro enen en Ruslando, el oriente Mukali en Kataj
+la kurultajo daŭradis, raportoj estis diritaj de komandantoj de diversaj regionoj, la orkhono Djebe kun Subutaj estis komisiita kapti la fuĝantan ŝahon Muhammed kaj poste daŭrigi per konkerekspedicioj ĉirkaŭ la Kaspia Maro, tra la Aralaj stepoj ĝis Ukrainio kaj Krim, kie Djutji kunigu sin kun ili en la penetro enen en Ruslando, el oriente Mukali en Kataj
 
 sendis anstataŭanton kaj mem falis je tiu sama tempo en la
 
@@ -2801,14 +2710,10 @@ La ˘ano tamen en rimarkinda maniero prokrastis la reiron al Karakorum, restis e
 
 Kataj-regnoj kiuj baldaŭ devas efektiviĝi.
 
-Dume li serĉis konsilojn kaj apogon de erudiciuloj, profundiĝis en diversaj problemoj en alia maniero ol antaŭe, fari-
-
-ĝis inklina al fundaj interparoloj kaj diskutoj, dediĉis sin al pripensado kaj superrigardo post la multa kaj violenta oka-zado, sed ankaŭ kun sia kutima efikeco zorgis pri la plukonstruado de la karavanvojoj, de la kuriera servo kaj pri la pro-gresanta transportado de militpredo, tributoj kaj komercaĵoj orienten ale al Karakorum, al la nuklelando de la mongolimperio.
+Dume li serĉis konsilojn kaj apogon de erudiciuloj, profundiĝis en diversaj problemoj en alia maniero ol antaŭe, fariĝis inklina al fundaj interparoloj kaj diskutoj, dediĉis sin al pripensado kaj superrigardo post la multa kaj violenta oka-zado, sed ankaŭ kun sia kutima efikeco zorgis pri la plukonstruado de la karavanvojoj, de la kuriera servo kaj pri la pro-gresanta transportado de militpredo, tributoj kaj komercaĵoj orienten ale al Karakorum, al la nuklelando de la mongolimperio.
 
 
-Eble la malrapida marŝo reen por la ˘ano signifis la idealan nomadvivon kaj li adheris al ĝi kiel eble plej longe, antaŭ-
-
-sentante ke ĝi estas la lasta moratorio antaŭ ol la regtaskoj denove urĝos post la hejmreveno, jes, antaŭ ol la aĝiĝo grave sentiĝos kaj la ĝojo de la sensoj obtuziĝos, siaparte li jam fariĝis pli modera rilate ĝuojn, li kontraŭstaris la allogon de ebriigaj trinkaĵoj kaj inter ĉiuj belaj virinoj li sin tenis precipe al sia akompana favoratino, la merkitino Khulan, kiu havis sian propran grandioze ekipitan jurton tiratan sur kibit-ko de dek paroj da laktoblankaj bovoj.
+Eble la malrapida marŝo reen por la ˘ano signifis la idealan nomadvivon kaj li adheris al ĝi kiel eble plej longe, antaŭsentante ke ĝi estas la lasta moratorio antaŭ ol la regtaskoj denove urĝos post la hejmreveno, jes, antaŭ ol la aĝiĝo grave sentiĝos kaj la ĝojo de la sensoj obtuziĝos, siaparte li jam fariĝis pli modera rilate ĝuojn, li kontraŭstaris la allogon de ebriigaj trinkaĵoj kaj inter ĉiuj belaj virinoj li sin tenis precipe al sia akompana favoratino, la merkitino Khulan, kiu havis sian propran grandioze ekipitan jurton tiratan sur kibit-ko de dek paroj da laktoblankaj bovoj.
 
 Renkontis lin dum la reiro la nepoj Hulagu kaj Kubilaj, kiuj tiam havis dekunu kaj naŭ jarojn de aĝo, ili estis filoj de Tuli kiu estis alte en favoro ĉe li kaj li trovis ilin nekutime vigla-mensaj kaj lernemaj, donis al li grandan plezuron paroli kun ili, li instruis ilin arkpafi kaj batalludi, rakontis al ili pri siaj travivaĵoj kaj ŝanĝiĝis de severa ˘ano al joviala avo.
 
@@ -2832,9 +2737,7 @@ tamburado de ĉevalhufoj kontraŭ la grundo, raslado de
 
 sekiĝinta greso, raslado de sablo, krepitado de ŝtonsplitoj, krepitado de salkrustoj, sufoka polvo, bruliga suno, suno kiu lante migras trans la ĉielo dum la rajdo kontinuas kvazaŭ sur sama loko, kuro kiu kondukas al nenie, ŝtormvento kiu senmovas, tago kiu lante sin turnas de sia komenco ĝis sia fino simile al bestokorpo kiu rostiĝas super fajro,
 
-ĉevalŝanĝo, fojon post fojo ĉevalŝanĝo, la anhelanta ŝvitdronigita rajdbesto ŝanĝita kontraŭ alia, kelkaj kurtaj inter-rompoj, strio da sekigita viando por maĉi aŭ kazeo por dis-
-
-solvi en akvon, se akvo troviĝas, kaj konstante la akvo gustas je urino kaj la buŝo sentiĝas amara kiel absinto, rajdante, rajdante, tagon post tago, la noktoj estas ens en plumbopezan dormon, simile falon en senfundajn abismojn, aŭ pludaŭran rajdon en la imago, rajdadon kiu ne povas ĉesi, ne
+ĉevalŝanĝo, fojon post fojo ĉevalŝanĝo, la anhelanta ŝvitdronigita rajdbesto ŝanĝita kontraŭ alia, kelkaj kurtaj inter-rompoj, strio da sekigita viando por maĉi aŭ kazeo por dissolvi en akvon, se akvo troviĝas, kaj konstante la akvo gustas je urino kaj la buŝo sentiĝas amara kiel absinto, rajdante, rajdante, tagon post tago, la noktoj estas ens en plumbopezan dormon, simile falon en senfundajn abismojn, aŭ pludaŭran rajdon en la imago, rajdadon kiu ne povas ĉesi, ne
 
 finiĝi,
 
@@ -3044,9 +2947,7 @@ enkrustitaj pecoj el vitro kaj riveroj kiel mallarĝaj serpentan-taj fadenoj, bl
 
 Sur la vastoj malrapide tiriĝas malhelaj makuloj simile al
 
-ombroj de nuboj, povas esti gregoj aŭ homgrupoj, eble rajdantaroj, ili preskaŭ nenion signifas je tiu distanco, moviĝas tiel malrapide ke daŭras tutajn tagojn malkovri iliajn movi-
-
-ĝojn.
+ombroj de nuboj, povas esti gregoj aŭ homgrupoj, eble rajdantaroj, ili preskaŭ nenion signifas je tiu distanco, moviĝas tiel malrapide ke daŭras tutajn tagojn malkovri iliajn moviĝojn.
 
 Plej fore la mondo malaperas en lumanta brilo kiu devas
 
@@ -3087,9 +2988,7 @@ La ˘ano sentas heziton, havas duonintencon reiri kaj forrajdi de tiu minaco en 
 
 ĝi, spitema kolero ekregas lin: la ˘ano permesas al nenio timigi sin kaj neniam cedas!
 
-uste tiam la urbo en la spaco komencas fendiĝi kun potencaj krakegoj, fendoj ekdisas zigzage kiel nigraj fulmoj, profundaj abismoj sin malfermas kaj la urbo komencas disfale-
-
-gi.
+uste tiam la urbo en la spaco komencas fendiĝi kun potencaj krakegoj, fendoj ekdisas zigzage kiel nigraj fulmoj, profundaj abismoj sin malfermas kaj la urbo komencas disfalegi.
 
 Blokoj kvazaŭ formitaj el ŝtoniĝinta neĝo falas unuj sur
 
@@ -3230,10 +3129,7 @@ Ili disrompas la oldan kredon de la mongoloj kaj provas
 
 ĝin anstataŭigi per novaj, fremdaj elpensoj, kaj la sekvo estas ke multaj ŝanceliĝas kaj ne scias al kio sin tenadi, kelkaj eĉ priridas niajn magiojn kaj revelaciojn, esprimas sin moke kaj rifuze pri ili.
 
-Tio ne povos daŭri sen tio ke la vivfundamento de la mongoloj ŝanceliĝos, tia senkredo kaj misvago minacas nian po-
-
-
-polon en ĝia plejinterna esenco, apertas la vojon al disfalo kaj degenero, al kio vi, ho ˘ano, ne povas rilati indiferente, via interveno kontraŭ la fremdaj misdoktrinoj estas necesa, kaj en la nomo de ĉiuj ŝamanoj mi vin admonas ke vi ekzilu aŭ
+Tio ne povos daŭri sen tio ke la vivfundamento de la mongoloj ŝanceliĝos, tia senkredo kaj misvago minacas nian popolon en ĝia plejinterna esenco, apertas la vojon al disfalo kaj degenero, al kio vi, ho ˘ano, ne povas rilati indiferente, via interveno kontraŭ la fremdaj misdoktrinoj estas necesa, kaj en la nomo de ĉiuj ŝamanoj mi vin admonas ke vi ekzilu aŭ
 
 ekzekutu iliajn predikantojn.
 
@@ -3261,9 +3157,7 @@ ruĝpentritaj kolonoj kaj gigantaj, skulptitaj lotusfloroj, ruĝaj
 
 aŭ blankaj, kaj iliaj Buddhostatuoj estas skulptitaj el potencaj trunkoj de cedroligno, orumitaj, rekte starantaj kun la ne-sondebla plenlunvizaĝo ridanta supre sub la plafono aŭ ster-nite kuŝantaj, dormantaj sub mallevitaj palpebroj.
 
-La lamaaj pastroj el Tibeto konstruis siajn templojn en terasoj kvazaŭ ili estus elrektigitaj sur montdeklivoj, la preĝ-
-
-turniloj rotacias tie kun flirtantaj paperrubandoj, la fandita butero brulas en pelvetoj tage kaj nokte, la pastroj svarmas kiel abeloj ĉe abelujo, altaj kvazaŭ ili iradus sur stilzoj en siaj
+La lamaaj pastroj el Tibeto konstruis siajn templojn en terasoj kvazaŭ ili estus elrektigitaj sur montdeklivoj, la preĝturniloj rotacias tie kun flirtantaj paperrubandoj, la fandita butero brulas en pelvetoj tage kaj nokte, la pastroj svarmas kiel abeloj ĉe abelujo, altaj kvazaŭ ili iradus sur stilzoj en siaj
 
 ĝispiedaj vestoj kaj konuse eltiritaj ĉapeloj, superŝutitaj per magiaj signoj, serpentoj kaj drakoj, disradie dornaj sunoj, duonlunoj kaj stelfiguroj.
 
@@ -3284,9 +3178,7 @@ La nestorianoj havas pli fragilajn sonorilojn kiujn ne eblas kompari kun la peza
 
 La islamanoj rezignas pri aliaj sonefektoj krom la homvoĉo, de iliaj altaj minaretoj leviĝas la voĉo de la muezino ĉiujn matenojn kaj vesperojn, penetra kaj tirata, proklamante en la lingvo de la profeto mem ke Allah estas granda kaj neniu dio estas krom Allah.
 
-La buddhanoj martelas siajn pendantajn gongojn el bronzo, tondranta resonado kvazaŭ ambicianta veki la dorman-
-
-tajn diojn mem, kaj la lamaoj blovas en obtuzaj bronzluroj aŭ poefagaj kornoj, longajn blekantajn sonojn kiuj altiĝas kaj refalas, sin tordas kvazaŭ en spiralo kaj penetras ĉiujn kontraŭojn, dum la taoistoj male utiligas la silenton, ke ĝi parolu por ili, aŭ igas etajn arĝentsonorilojn klingi en la vento, delikate kaj tintileske.
+La buddhanoj martelas siajn pendantajn gongojn el bronzo, tondranta resonado kvazaŭ ambicianta veki la dormantajn diojn mem, kaj la lamaoj blovas en obtuzaj bronzluroj aŭ poefagaj kornoj, longajn blekantajn sonojn kiuj altiĝas kaj refalas, sin tordas kvazaŭ en spiralo kaj penetras ĉiujn kontraŭojn, dum la taoistoj male utiligas la silenton, ke ĝi parolu por ili, aŭ igas etajn arĝentsonorilojn klingi en la vento, delikate kaj tintileske.
 
 La ˘ano ekzilis ĉiujn tiujn kirkojn kaj templojn al la periferio de la urbo, nur kiam li hazarde rajdpasas tie nepras al li vidi tiujn vantajn konstruaĵojn kaj elmeti sin al la tondrado kaj tintado kaj vokado de ili, sed ankaŭ distance liaj oreloj estas sentemaj kiel tiuj de tigro por tiuj ĝenaj sonoj, li vidas ankaŭ ke la turoj kaj spajroj superas la regentojurton en alto, sentas miskontenton pri tio sed tamen rezignas interveni.
 
@@ -3451,10 +3343,7 @@ Tiun rajton preni akompanis la devo doni, kaj kiu multon
 
 prenis havis devon multon doni, tio ĉiam estis neskribita leĝo, kaj kiu ricevis donacojn donis eĉ pli valorajn donacojn rekompence, tiamaniere ne tro amasiĝis posedaĵoj, ili ne restis ĉe unu aŭ alia, sed migris inter homoj, kaj tio inter la mongoloj okazis anstataŭ komercado.
 
-Sed vi mem, saĝa Je-liu, tre favoras komercadon kaj diversspecan traktadon, ĉar ĉiam ankoraŭ vi ja estas katajo, kaj nun mi volas aŭdi kion vi havas por diri pri tiu afero, ĉu la komer-183
-
-
-cado estu permesata disvastiĝi interne de la mongola imperio kaj komenci forpuŝi la malnovan moron?
+Sed vi mem, saĝa Je-liu, tre favoras komercadon kaj diversspecan traktadon, ĉar ĉiam ankoraŭ vi ja estas katajo, kaj nun mi volas aŭdi kion vi havas por diri pri tiu afero, ĉu la komercado estu permesata disvastiĝi interne de la mongola imperio kaj komenci forpuŝi la malnovan moron?
 
 Je-liu respondas: Ho ˘ano, la mongola moro estis perfekta
 
@@ -3604,9 +3493,7 @@ estas tre altkreska, neniu en la regentojurto lin atingas pli ol
 
 ĝis mezbruste, lia ĝispieda vesto estas pompa kaj lumas kiel peco da sunbrilo en flavo kaj ruĝo, kun enteksitaj drakoj kaj stelfiguroj.
 
-Li komencas montrante al la ˘ano du rimarkindajn objektojn: unu estas ronda globo, la alia estas vitra kaliko kun ar-
-
-ĝentea likvaĵo, la globo estas blankegriza kaj aspektas tute modesta, sed kiam la ˘ano ĝin prenas en la mano ĝi estas tiel
+Li komencas montrante al la ˘ano du rimarkindajn objektojn: unu estas ronda globo, la alia estas vitra kaliko kun arĝentea likvaĵo, la globo estas blankegriza kaj aspektas tute modesta, sed kiam la ˘ano ĝin prenas en la mano ĝi estas tiel
 
 
 malpeza ke li perpleksiĝas, jes, senpeza preskaŭ kiel se ĝi estus el plumoj.
@@ -3649,9 +3536,7 @@ La tibetano nenion obĵetas kontraŭ tiu postulo, li nur rimarkigas ke la Kin-re
 
 pasi antaŭ ol lia spirito trovos la filon de Mukali tie, li tial petas permeson ripeti la provon se ĝi ne sukcesos unuafoje.
 
-Li kuŝiĝas kaj endormigas sin, kuŝas tie senmova kaj spiras preskaŭ nerimarkeble, la ˘ano kaj ties homoj lin obser-
-
-vas tre atente, pasas horoj kaj la viro neniajn signojn montras de vekiĝo.
+Li kuŝiĝas kaj endormigas sin, kuŝas tie senmova kaj spiras preskaŭ nerimarkeble, la ˘ano kaj ties homoj lin observas tre atente, pasas horoj kaj la viro neniajn signojn montras de vekiĝo.
 
 Kiam tio finfine okazas estas tute kvazaŭ li vekiĝus el ordinara dormo, li frotas al si la okulojn, ĉirkaŭrigardas, eksidas kaj diras: Eble tio daŭris longan tempon, mi mem ne scias,
 
@@ -3719,9 +3604,7 @@ floroj de fore, sen ke ili perdis eĉ sian odoron,
 
 en iu mateno la ebeno povas esti ŝutita de cignoj, tiel dense ke ili nur malfacile povas disetendi la flugilojn kaj leviĝi fluge, iujfoje eĉ la tero mem vidiĝas malfermiĝi kaj peni naski oni ne scias kion, sed tio kio similis vaginon refermas sin denove sen tio ke io okazis,
 
-sablo aŭ akvo povas mezuri la tempon, ankaŭ en la malhelo dum la nokto, se vazo havanta truon en sia fundo perme-
-
-sas lantan forfluadon,
+sablo aŭ akvo povas mezuri la tempon, ankaŭ en la malhelo dum la nokto, se vazo havanta truon en sia fundo permesas lantan forfluadon,
 
 viro povas ami blankan kaj nigran ĉevalojn same, ili fariĝas por li kiel tago kaj nokto, ambaŭ same nemalhaveblaj,
 
@@ -3923,9 +3806,7 @@ Tial la problemo estas kiel ili plej bone povos kunlabori,
 
 kiuj povas submeti sin al unu el ili kaj kiu tiu estus en tia kazo, jen kion decidos iliaj malsamaj temperamentoj kaj karakte-roj, ne nur leĝo kaj saĝo.
 
-Djutji, via plej olda filo, ho ˘ano, havas sombran humoron, suspektemas kaj estas rankora, plej ene li malcertas pri si kaj devas konvinki sin pri sia valoro farante konstante aŭ-
-
-dacajn prodaĵojn, malgraŭ sia kuraĝo li ne estas ŝatata armeestro, li ne komprenas ĝuste, kiel favorigi al si siajn batalulojn, li facile ekflamas pro kolero kaj perdas la sinregon: Djutji tial ŝajnas al mi ne tre rekomendinda kiel plej altaąno kaj konservanto de la konkordo en la imperio.
+Djutji, via plej olda filo, ho ˘ano, havas sombran humoron, suspektemas kaj estas rankora, plej ene li malcertas pri si kaj devas konvinki sin pri sia valoro farante konstante aŭdacajn prodaĵojn, malgraŭ sia kuraĝo li ne estas ŝatata armeestro, li ne komprenas ĝuste, kiel favorigi al si siajn batalulojn, li facile ekflamas pro kolero kaj perdas la sinregon: Djutji tial ŝajnas al mi ne tre rekomendinda kiel plej altaąno kaj konservanto de la konkordo en la imperio.
 
 La ˘ano kapklinas konsente kun preskaŭ fermitaj okuloj
 
@@ -4028,10 +3909,7 @@ La ˘ano: Mi alstrebis unuigi ĉiujn mongolojn kaj enigi ilin en potencan regnon
 
 tio alportis potencon kaj forton, obeon sub justaj leĝoj, sub Jassa, kaj eblecon de florado kaj kresko.
 
-Je-liu: Tio certe jes estas granda faro, ho ˘ano, sed pripen-su ke ĝi ankaŭ postulis grandegan prezon, ĝi kostis al sennombraj el viaj mongoloj kaj ceteraj soldatoj la vivon, viaj armeoj trasuferis nekredeblajn mizerojn kaj ŝtrapacojn, kaj tamen tio estas neniaĵo kompare al tio kion ĝi kostis al la ven-212
-
-
-kitaj popoloj, sennombrajn vivojn, neimageblajn suferojn,
+Je-liu: Tio certe jes estas granda faro, ho ˘ano, sed pripen-su ke ĝi ankaŭ postulis grandegan prezon, ĝi kostis al sennombraj el viaj mongoloj kaj ceteraj soldatoj la vivon, viaj armeoj trasuferis nekredeblajn mizerojn kaj ŝtrapacojn, kaj tamen tio estas neniaĵo kompare al tio kion ĝi kostis al la venkitaj popoloj, sennombrajn vivojn, neimageblajn suferojn,
 
 ruinigitajn urbojn, vandalitajn landojn!
 
@@ -4343,9 +4221,7 @@ elstarajn okulojn, longajn buŝojn kiuj fendiĝas en trompa,
 
 raŭke klukanta rido,
 
-ili venas lante flugantaj per kurbigitaj flugiloj, flagre eksidas kvazaŭ en nevidebla arbo, ĉirkaŭkrifas nevideblajn branĉojn, sidadas tie kaj ridas, klinas sin antaŭen kaj ridas kvazaŭ ili vomus, multiĝas pli kaj pli, giganta arbobranĉaro plenfar-
-
-ĉita de birdoj, kaj ili suprenvenas rampante ĉirkaŭ li, birdoj kiuj grimpas simile al lacertoj, scendas kaj pendas oblikve aŭ kapmalsupren, ridante per siaj abomenaj vizaĝetoj, sulkozaj kiel fetoj, nefinitaj kvazaŭ elprenitaj el la utero pretempe, nude ruĝaj kvazaŭ senhaŭtigitaj aŭ brogitaj,
+ili venas lante flugantaj per kurbigitaj flugiloj, flagre eksidas kvazaŭ en nevidebla arbo, ĉirkaŭkrifas nevideblajn branĉojn, sidadas tie kaj ridas, klinas sin antaŭen kaj ridas kvazaŭ ili vomus, multiĝas pli kaj pli, giganta arbobranĉaro plenfarĉita de birdoj, kaj ili suprenvenas rampante ĉirkaŭ li, birdoj kiuj grimpas simile al lacertoj, scendas kaj pendas oblikve aŭ kapmalsupren, ridante per siaj abomenaj vizaĝetoj, sulkozaj kiel fetoj, nefinitaj kvazaŭ elprenitaj el la utero pretempe, nude ruĝaj kvazaŭ senhaŭtigitaj aŭ brogitaj,
 
 sed kiam kulminas la neeltenivo la birdoj pro io timiĝas kaj komencas forfuĝi, flugilfrapas kaj forflugas ŝrik-ridante, oldu-linaĉe, en naŭza fetoro de putra karno, kaj nun li aŭdas tam-buradon kontraŭ la grundo, obtuza tamburado kiu rapide
 
@@ -4366,9 +4242,7 @@ kaj nun estas kapoj kiuj ruliĝadas sur la grundo, forturbantaj kiel velkaj foli
 
 dezertiga, forbalaa,
 
-kaj la ridoj transiĝas en fajron kiu ridas, dancantajn flamojn kiuj ridas, saltas pro ridado kaj faras longajn kapriolojn, antaŭenflugas super la mondo, venas ŝtorme super la ebenaĵoj, superpasas la montojn, eltrinkas lagojn kaj riverojn, konsumas kaj karbigas arbarojn en urĝo, postlasas brulantajn urbojn ĉiudirekte, gregoj el ĉevaloj kaj brutoj kuregas antaŭ-
-
-en brulante, kunfalas kaj nigriĝas, ŝtonblokoj brulas ardante kaj fendiĝas, la jurtoj brulas kaj estingiĝas kiel kandeloj aŭ
+kaj la ridoj transiĝas en fajron kiu ridas, dancantajn flamojn kiuj ridas, saltas pro ridado kaj faras longajn kapriolojn, antaŭenflugas super la mondo, venas ŝtorme super la ebenaĵoj, superpasas la montojn, eltrinkas lagojn kaj riverojn, konsumas kaj karbigas arbarojn en urĝo, postlasas brulantajn urbojn ĉiudirekte, gregoj el ĉevaloj kaj brutoj kuregas antaŭen brulante, kunfalas kaj nigriĝas, ŝtonblokoj brulas ardante kaj fendiĝas, la jurtoj brulas kaj estingiĝas kiel kandeloj aŭ
 
 
 sobvelkas nigriĝante kiel floroj, fajro kiu ridas la lastan ridon, flamoj en ridanta danco super la mondo -
@@ -4394,9 +4268,7 @@ La ˘ano plue decidas ke la perfida reĝo de Hsia estu ekzekutita kiam li alveno
 
 ˘ano estu sekreta ĝis kiam tio estos plenumita, por ke la kontraŭstaro de la malamiko ne ekflamu denove.
 
-La milito kontraŭ la Kin-regno daŭru senrompe, ĝis la totala konkero kaj submeto de la lando, Tuli puŝu sin tra Ho-
-
-nan kaj renkontu la armeojn de Boru venantajn de norde en
+La milito kontraŭ la Kin-regno daŭru senrompe, ĝis la totala konkero kaj submeto de la lando, Tuli puŝu sin tra Honan kaj renkontu la armeojn de Boru venantajn de norde en
 
 frakasa ĉirkaŭpinĉa movo, post tio estos tempo decidi kiel agi kontraŭ la Sung-regno sude, plej grave estas ke la malamikoj de la ˘ano ne estu regalataj per spirpaŭzo pro lia forpaso.
 
@@ -4417,13 +4289,9 @@ hermetiĝas kaj pluroble da gardistoj postenas antaŭ la jurto tagojn kaj noktoj
 Estas aŭgusto en la jaro de la Porko, tiu bestosigno en kiu la ˘ano naskiĝis kvin dekdujarajn ciklojn pli frue, la kristanaro tiam skribas Anno Domini 1227.
 
 
-La reĝo de Hsia ĉeestiĝas kun sia akompanantaro en la lagro de la mongoloj, la akcepto estas ceremonia sed la vi-
+La reĝo de Hsia ĉeestiĝas kun sia akompanantaro en la lagro de la mongoloj, la akcepto estas ceremonia sed la vizitantoj ne estas kondukataj al la blanka jurto de la ˘ano kun la levita standardo, sed al alia, ornamita por festeno.
 
-zitantoj ne estas kondukataj al la blanka jurto de la ˘ano kun la levita standardo, sed al alia, ornamita por festeno.
-
-La gastoj sidiĝas ĉe primetitaj tabloj, la solena etoso komencas leĝeriĝi kiam ili malplenigas la unuajn pokalojn atendante la ˘anon, sed tiam la mongolaj komandantoj ĉiuj samtempe elingas siajn glavojn kaj morthakas la Hsia-reĝon kaj lian tutan akompanantaron, tiel kiel decidis la ˘ano antaŭ-
-
-morte.
+La gastoj sidiĝas ĉe primetitaj tabloj, la solena etoso komencas leĝeriĝi kiam ili malplenigas la unuajn pokalojn atendante la ˘anon, sed tiam la mongolaj komandantoj ĉiuj samtempe elingas siajn glavojn kaj morthakas la Hsia-reĝon kaj lian tutan akompanantaron, tiel kiel decidis la ˘ano antaŭmorte.
 
 Poste la ekmarŝo plenumiĝas haste, la reiro al Karakorum,
 
@@ -4674,9 +4542,7 @@ kunveno dum kiu la partoprenantoj kunlabore kaj organizite ĉasas.
 NG: ”ekbruligi”.
 
 
-cirkumprefikso signifanta ”disen kaj ĉirkaŭen, zigzage, disdi-
-
-rekte, tien maltien”. Cirkum- kovras unu el la sencoj
+cirkumprefikso signifanta ”disen kaj ĉirkaŭen, zigzage, disdirekte, tien maltien”. Cirkum- kovras unu el la sencoj
 
 kiujn Karolo Piĉ atribuas al ob-. Kp LT pĝ 237.
 
@@ -4933,9 +4799,7 @@ NG: ”malpace skuiĝadi”.
 
 -umi
 
-LT: ”... 6) kovri -e: kreskumi (dense kreskumitaj deklivoj), blovumi (blovumitaj vojoj — blovumitaj neĝe, sa-
-
-ble ks.), verdumi (printempe la tombo hele verdumiĝis), amumi (uzi ŝin ame), lumumi (ilumini).”
+LT: ”... 6) kovri -e: kreskumi (dense kreskumitaj deklivoj), blovumi (blovumitaj vojoj — blovumitaj neĝe, sable ks.), verdumi (printempe la tombo hele verdumiĝis), amumi (uzi ŝin ame), lumumi (ilumini).”
 
 vandali
 

@@ -665,7 +665,6 @@ li ke li gardu ĝin.
 
 La Alveno de Reĝo Rinkit
 
-ĈAPITRO
 
 Kelkajn tagojn poste,
 
@@ -1294,7 +1293,6 @@ tranĉilon kaj forkon kaj komencis manĝi.
 
 La Batalistoj el la Nordo
 
-ĈAPITRO
 
 Al Reĝo Rinkit tiom
 
@@ -1740,7 +1738,6 @@ oceana atako kaj konkero.
 
 La Dizertita Insulo
 
-ĈAPITRO
 
 Dum tiu tuta terura
 
@@ -2335,7 +2332,6 @@ salutantaj la krespuskon de nova tago.
 
 La Tri Perloj
 
-ĈAPITRO
 
 Post kiam Reĝo Rinkit kaj Princo Ingo
 
@@ -3245,7 +3241,6 @@ escepte de kelkaj falintaj arboj.
 
 La Magia Boato
 
-ĈAPITRO
 
 Princo Ingo ellitiĝis kun
 
@@ -3988,7 +3983,6 @@ povi savi miajn patron kaj patrinon kaj popolon.”
 
 La Ĝemelaj Insuloj
 
-ĈAPITRO
 
 La Insulo Regoso estis
 
@@ -4691,7 +4685,6 @@ Regoso.
 
 Rinkit Grave Eraras
 
-ĈAPITRO
 
 La dika Reĝo rajdis sian
 
@@ -5298,7 +5291,6 @@ de Gilgado.
 
 Donaco por Zella
 
-ĈAPITRO
 
 Nu, okazis, tiun matenon
 
@@ -5737,7 +5729,6 @@ matene.”
 
 La Ruzeco de Reĝino Koro
 
-ĈAPITRO
 
 Estu certa ke al la Reĝino
 
@@ -6292,7 +6283,6 @@ da eksterordinaraj povoj.
 
 Zella Iras al Koregoso
 
-ĈAPITRO
 
 La arbaro en kiu loĝis
 
@@ -6534,7 +6524,6 @@ pordo de la palaco de Reĝino Koro.
 
 La Ekscitiĝo de Bilbilo la Kapro
 
-ĈAPITRO
 
 Nia rakonto nun devas
 
@@ -6706,11 +6695,8 @@ pordegojn de la korto tute malfermaj, Bilbilo trarapidis sen malgrandigi sian ra
 
 Zella Savas la Princon
 
-ĈAPITRO
 
-La fia Reĝino de Koregoso estis tre malbon-
-
-humora ĉimatene, ĉar
+La fia Reĝino de Koregoso estis tre malbonhumora ĉimatene, ĉar
 
 unu el ŝiaj sklavestroj
 
@@ -7209,7 +7195,6 @@ fari.
 
 La Eskapo
 
-ĈAPITRO
 
 “Nia eraro,” diris Rinkit,
 
@@ -7902,7 +7887,6 @@ Reĝinon de Pingario!”
 
 La Fuĝo de la Regantoj
 
-ĈAPITRO
 
 Nu ŝajnas ke kiam
 
@@ -8095,7 +8079,6 @@ nian popolon al Pingario.”
 
 Nikoroĉjo Rifuzas Kronon
 
-ĈAPITRO
 
 Preskaŭ
 
@@ -8439,7 +8422,6 @@ la kvardek elektitaj remistoj de Reĝino Koro.
 
 La Reĝo de la Knomoj
 
-ĈAPITRO
 
 La Regno de la Knomoj
 
@@ -8919,7 +8901,6 @@ bordo de la oceano kie ili estis lasintaj sian boaton.
 
 Ingo Transdonas Sian Palruĝan Perlon
 
-ĈAPITRO
 
 La Blanka Perlo gvidis
 
@@ -10054,7 +10035,6 @@ reveno de Ingo.
 
 Rinkit Subridas
 
-ĈAPITRO
 
 Ni nun rakontos kio
 
@@ -10465,7 +10445,6 @@ knabo ankoraŭ vivas!”
 
 Doroteo Venas Savi
 
-ĈAPITRO
 
 Unu tagon kiam Doroteo
 
@@ -10678,7 +10657,6 @@ malantaŭ si.
 
 La Sorĉisto Trovas Sorĉaĵon
 
-ĈAPITRO
 
 Post kiam Kalikoto malsukcesis
 
@@ -11044,7 +11022,6 @@ ilin sekure al la Smeralda Urbo.
 
 La Bankedo de Ozma
 
-ĈAPITRO
 
 Ozma vidis en sia Magia
 
@@ -11380,7 +11357,6 @@ La Pingaria ben’.”
 
 La Perla Regno
 
-ĈAPITRO
 
 Domaĝe la fama Birdotimigilo—la plej populara
 
@@ -11601,7 +11577,6 @@ Saĝulo scias tiun veron.”
 
 La Kaptita Reĝo
 
-ĈAPITRO
 
 Unu matenon, ĝuste dum
 

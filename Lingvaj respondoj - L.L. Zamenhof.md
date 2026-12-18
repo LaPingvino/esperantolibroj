@@ -114,9 +114,7 @@ supersignoj. Tio ĉi sekve estas ne demando de permeso aŭ
 
 malpermeso, sed simple demando de gusto. Sed, se vi deziras
 
-anstataŭigi la supersignon en «ĉ» kaj «ŝ», vi nepre devas anstataŭigi ĝin ankaŭ en «ĵ», «˛» kaj «ĝ», ĉar ĉiu el la ambaŭ skribmanieroj aparte estas permesita en nia lingvo, sed uzado de ia skribmaniero miksita estus jam arbitraĵo kaj kondukus aląoso. — Se vi volas skribi per «h» anstataŭ supersig-
-
-noj, vi povas tion fari, ne bezonante demandi ies permeson;
+anstataŭigi la supersignon en «ĉ» kaj «ŝ», vi nepre devas anstataŭigi ĝin ankaŭ en «ĵ», «˛» kaj «ĝ», ĉar ĉiu el la ambaŭ skribmanieroj aparte estas permesita en nia lingvo, sed uzado de ia skribmaniero miksita estus jam arbitraĵo kaj kondukus aląoso. — Se vi volas skribi per «h» anstataŭ supersignoj, vi povas tion fari, ne bezonante demandi ies permeson;
 
 sed se vi volas uzi skribmanieron miksitan, aŭ — tiom pli —
 
@@ -196,9 +194,7 @@ kiun la akcentoj en «anímo», «proksíme» k. c. fortimigis de
 nia lingvo, kvankam per si mem la lingvo al li tre plaĉis. Kiel ajn bela tiu ĉi opinio ŝajnas en la teorio, ĝi tamen post pli atenta pripenso baldaŭ montriĝus al ĉiu kiel bela … sofismo.
 
 
-Ni rigardu atente, en kio propre kuŝas la kulpo de la konstan-ta akcento, kaj kia grava kaŭzo devigas nin aŭ doni malfacilan kaj konfuzan malregulecon al la akcento, aŭ forigi sila-
-
-bojn en diversaj vortoj, por ke la akcento fariĝu «pli natura».
+Ni rigardu atente, en kio propre kuŝas la kulpo de la konstan-ta akcento, kaj kia grava kaŭzo devigas nin aŭ doni malfacilan kaj konfuzan malregulecon al la akcento, aŭ forigi silabojn en diversaj vortoj, por ke la akcento fariĝu «pli natura».
 
 ĉu vortoj kiel ekzemple «proksima», «titolo» estas pli malfacile ellerneblaj kaj memoreblaj, ol «titolo», «proksima»? Ne, neniu dubos, ke ellerni unu akcenton por ĉiuj vortoj estas mil fojojn pli facile, ol memori por ĉiu vorto apartan akcenton.
 
@@ -234,9 +230,7 @@ kalkuliĝi kun ĝi? Se ni povus tion fari sen ia malutilo, jes, kial do ne kalku
 
 memori apartan akcenton por ĉiu aparta vorto), — kion ni
 
-tiam devas preferi? Ni forte dubas, ĉu troviĝos iu, kiu konsilus solvi la demandon alie ol ni ĝin solvis! Por ne devigi la lernantojn memori apartajn akcentojn por ĉiu vorto, oni eble konsilos al ni transformi grandan parton da vortoj en nia lingvo tiel, ke ili konsentigu en si la regulon pri la akcento konstanta kun la akcento kutima (ekzemple. «titlo» anstataŭ «titolo», «amo» aŭ «ano» anstataŭ «animo», «proksa» aŭ «proma» aŭ «propa» anstataŭ «proksima» k. c.); sed ne parolan-
-
-te jam pri la malbonsoneco, malklaraĵoj, k.t.p., kiuj tiam naskiĝus, kaj supozante, ke eĉ la lingvo mem nenion de tio suferus, ni forte dubas, ĉu iu serioze konsilus enkonduki tian grandan rompadon en nian aferon … sen ia eĉ la plej malgranda kaŭzo! Sen ia eĉ la plej malgranda kaŭzo: ĉar ni ser-
+tiam devas preferi? Ni forte dubas, ĉu troviĝos iu, kiu konsilus solvi la demandon alie ol ni ĝin solvis! Por ne devigi la lernantojn memori apartajn akcentojn por ĉiu vorto, oni eble konsilos al ni transformi grandan parton da vortoj en nia lingvo tiel, ke ili konsentigu en si la regulon pri la akcento konstanta kun la akcento kutima (ekzemple. «titlo» anstataŭ «titolo», «amo» aŭ «ano» anstataŭ «animo», «proksa» aŭ «proma» aŭ «propa» anstataŭ «proksima» k. c.); sed ne parolante jam pri la malbonsoneco, malklaraĵoj, k.t.p., kiuj tiam naskiĝus, kaj supozante, ke eĉ la lingvo mem nenion de tio suferus, ni forte dubas, ĉu iu serioze konsilus enkonduki tian grandan rompadon en nian aferon … sen ia eĉ la plej malgranda kaŭzo! Sen ia eĉ la plej malgranda kaŭzo: ĉar ni ser-
 
 ĉis kaj serĉis kaj ne povis trovi en la konstanta antaŭlasta akcento ian eĉ la plej malgrandan maloportunecon por la memoro, nek por la buŝo, nek por la orelo. Kontraŭ nia regulo
 
@@ -263,9 +257,7 @@ laŭdus lin, aŭ ĉu vi eĉ iom povus lin pravigi? ĉiuj lingvoj naturaj havas g
 
 — ĉu ni ankaŭ devas sekvi tiun ĉi «leĝon naturan» kaj intence fari nian lingvon malregula kaj malfacila?
 
-Eĉ se ni tute ne scius la esencon de la akcento, eĉ tiam estus la plej nature, se anstataŭ tro filozofie fosi en teorioj ni dirus al ni praktike: la ceteraj lingvoj havas akcenton malregulan kaj malfacilan, kiun ili jam ŝangi ne povas; ni havas ankoraŭ liberan elekton kaj povas sen la plej malgranda malu-
-
-tilo havi akcenton facilan kaj regulan; sekve ni devas elekti la lastan, tute ne rompante al ni la kapon, pro kia kaŭzo la lingvoj kreitaj blinde tiun ĉi oportunaĵon ne havas; ĉar estus ridinde imiti kun malutilo al ni mem iajn misteraĵojn, se ni ne komprenas ilian sencon kaj celon. Sed se ni rigardos pli pro-funde, ni baldaŭ vidos, ke la «leĝo de la akcento» eĉ ne estas ia misteraĵo, kaj tio, en kio ni serĉis ian leĝon naturan, estas simpla okazaĵo, kiu kun la esenco kaj spirito de la lingvoj havas nenion komunan. La lingvo de ĉiu nacio kreiĝis tiam,
+Eĉ se ni tute ne scius la esencon de la akcento, eĉ tiam estus la plej nature, se anstataŭ tro filozofie fosi en teorioj ni dirus al ni praktike: la ceteraj lingvoj havas akcenton malregulan kaj malfacilan, kiun ili jam ŝangi ne povas; ni havas ankoraŭ liberan elekton kaj povas sen la plej malgranda malutilo havi akcenton facilan kaj regulan; sekve ni devas elekti la lastan, tute ne rompante al ni la kapon, pro kia kaŭzo la lingvoj kreitaj blinde tiun ĉi oportunaĵon ne havas; ĉar estus ridinde imiti kun malutilo al ni mem iajn misteraĵojn, se ni ne komprenas ilian sencon kaj celon. Sed se ni rigardos pli pro-funde, ni baldaŭ vidos, ke la «leĝo de la akcento» eĉ ne estas ia misteraĵo, kaj tio, en kio ni serĉis ian leĝon naturan, estas simpla okazaĵo, kiu kun la esenco kaj spirito de la lingvoj havas nenion komunan. La lingvo de ĉiu nacio kreiĝis tiam,
 
 kiam la nacio ne sciis ankoraŭ skribi kaj la lingvo transiradis de unu homo al alia nur per la orelo; la orelo de Johano aŭ
 
@@ -295,9 +287,7 @@ neniu dubos; se ni povas ĝin fari, ni devas ĝin fari, se eĉ neniu el la blind
 
 tiom pli ni jam ne povas dubi, ke en lingvo arta, por kiu facileco estas tre grava, oni devis sen ia eĉ minuta ŝanceliĝo akcepti la akcenton konstantan, eĉ se la demando estus levita antaŭ la kreiĝo de la lingvo. Sed se nun, kiam la lingvo estas jam kreita kaj uzata, ni volus fari en ĝi grandan rompadon
 
-por … sen ia kaŭzo kaj celo … doni al ĝi maloportunaĵon anstataŭ oportunaĵo — tio ĉi estus jam facilanimeco nepardone-
-
-bla!
+por … sen ia kaŭzo kaj celo … doni al ĝi maloportunaĵon anstataŭ oportunaĵo — tio ĉi estus jam facilanimeco nepardonebla!
 
 El diversaj faritaj teoriaj proponoj ni analizis nur unu — la ŝajne plej bonan, kaj ni montris, ke tio, kio en la teorio ŝajnas tre bona kaj trovas aprobantojn, en la praktiko ofte havas nenian signifon. El la diritaĵo ni faras la konkludon: proponante aŭ enkondukante (private) ian ŝanĝon en nia lingvo, neniam
 
@@ -350,9 +340,7 @@ vorto «Esperanto» (sole aŭ kun aliaj vortoj) klare diferencigas nian lingvon 
 
 afero mem kaj ke ĝi estas tre oportuna, mi baldaŭ tute ĉesis uzadi mian pseŭdonimon, kaj ĝi restis nur kiel nomo por la
 
-afero mem. La nomo «Esperanto» estas per si mem tute senlogika; sed en sensignifa kondiĉa nomo kial ni bezonas logi-
-
-kon?
+afero mem. La nomo «Esperanto» estas per si mem tute senlogika; sed en sensignifa kondiĉa nomo kial ni bezonas logikon?
 
 La Esperantisto, 1890, p.
 
@@ -370,9 +358,7 @@ Kelkaj samideanoj forte malaprobas la uzadon de vortoj kun
 
 pseŭdosufiksoj «cio», «toro» k. t. p (ekzemple: «civilizacio»,
 
-«redaktoro» k.t.p.); ili diras, ke de tiaj vortoj ni devas preni nur la radikan formon (ekzemple: «civiliz», «redakt») kaj ĉiujn devenajn formojn uzi nur kun sufikso aŭ finiĝo pure Esperanta (ekzemple: «civilizo», «redaktejo», «redaktisto» an-
-
-stataŭ «civilizacio», «redakcio», «redaktoro»). Kompreneble, se tia vorto kiel ekzemple «redaktejo», estus tute identa kun la vorto «redakcio» kaj povus ĝin perfekte anstataŭi, certe
+«redaktoro» k.t.p.); ili diras, ke de tiaj vortoj ni devas preni nur la radikan formon (ekzemple: «civiliz», «redakt») kaj ĉiujn devenajn formojn uzi nur kun sufikso aŭ finiĝo pure Esperanta (ekzemple: «civilizo», «redaktejo», «redaktisto» anstataŭ «civilizacio», «redakcio», «redaktoro»). Kompreneble, se tia vorto kiel ekzemple «redaktejo», estus tute identa kun la vorto «redakcio» kaj povus ĝin perfekte anstataŭi, certe
 
 neniu el ni plendus, se la vorto «redakcio» baldaŭ malaperus el nia lingvo; sed se iu diras, ke la formoj pseŭdosufiksaj estas kontraŭ-Esperantaj, aŭ ke ili prezentas malaprobindan en-kondukon de novaj vortoj, mi opinias, ke li eraras. Tiaj formoj, kiel ekzemple «redakcio», «civilizacio» estas nek kontraŭ-Esperantaj, nek novaj, ĉar laŭ la §15 de nia gramatiko ili plene apartenas al nia lingvo jam de la unua momento de ĝia naskiĝo. Ni povas esperi, ke pli aŭ malpli frue la pseŭdosufiksaj vortoj «fremdaj» fariĝos arąismoj kaj cedos sian lokon al
 
@@ -390,10 +376,7 @@ Pri la prefikso «re»
 
 ĉi tiu prefikso montras revenon al la loko aŭ al la stato, de kiu oni iris. Sekve:
 
-1. — Se A donis ion al B, kaj la donita objekto estas denove ĉe A, ni diras, ke B redonis ĝin, A reprenis ĝin, la objekto re-25
-
-
-venis al A. Spegulo reĵetas la radiojn, kiuj falas sur ĝin. La pilko resaltis de la tero.
+1. — Se A donis ion al B, kaj la donita objekto estas denove ĉe A, ni diras, ke B redonis ĝin, A reprenis ĝin, la objekto revenis al A. Spegulo reĵetas la radiojn, kiuj falas sur ĝin. La pilko resaltis de la tero.
 
 En ĉi tiuj okazoj re montras revenon al la punkto de deiro.
 
@@ -464,10 +447,7 @@ verbaj vortoj kun «aĵ», 99 estas tute klaraj, kial do ni devas senbezone kate
 
 aŭ «ataĵo» en ĉiuj aliaj okazoj? Por kio uzi ekzemple la longajn formojn «estantaĵo», «kreskantaĵo», aŭ «sendataĵo»,
 
-«kraĉataĵo», k.t.p., se ni egale klare povas esprimi tion saman per la pli mallongaj «estaĵo», «kreskaĵo», «sendaĵo», «kraĉaĵo» k t p., pri kies senco povas ekzisti nenia dubo? Sekve se vi volas klarigi la signifon de «aĵ» kun verbaj radikoj, tiam anstataŭ diri, ke «aĵ» kun verbo signifas nur «io, kio faras», aŭ nur «io, kio estas farata», mi konsilas al vi diri: «aĵ» kun verbo signifas «ion, kio enhavas en si la ideon de la donita verbo»; ĉu tiu ĉi ideo estas aktiva aŭ pasiva — tion ĉi la sufikso «aĵ» tute ne devas montri al ni, ĉar tion ĉi montras la senco de la vorto mem aŭ — en okazo de speciala neceseco — la aldono de la sufikso de aktiveco aŭ pasiveco. Tiu ĉi «speciala neceseco» tamen aperas nur tre malofte, ĉar eĉ ĉe tiuj verboj, kiuj povas doni egale bone aĵon aktivan kaj pasivan, la senco de la aĵo estas facile komprenebla el la kunteksto; ekzem-29
-
-
-ple se mi diros «mi donas tion ĉi al vi kiel garantiaĵon de mia reveno», neniu ja povas dubi, ke ni parolas ne pri garantiat-aĵo, sed pri garantiantaĵo. Vian opinion, ke ofte (kiam povas ekzisti nenia dubo) ni povas eĉ forĵeti la «aĵ» kaj uzi simple nur la substantivan finiĝon «o», — mi trovas tute prava; sed en la plimulto da okazoj inter «o» kaj «aĵo» estas granda diferenco.
+«kraĉataĵo», k.t.p., se ni egale klare povas esprimi tion saman per la pli mallongaj «estaĵo», «kreskaĵo», «sendaĵo», «kraĉaĵo» k t p., pri kies senco povas ekzisti nenia dubo? Sekve se vi volas klarigi la signifon de «aĵ» kun verbaj radikoj, tiam anstataŭ diri, ke «aĵ» kun verbo signifas nur «io, kio faras», aŭ nur «io, kio estas farata», mi konsilas al vi diri: «aĵ» kun verbo signifas «ion, kio enhavas en si la ideon de la donita verbo»; ĉu tiu ĉi ideo estas aktiva aŭ pasiva — tion ĉi la sufikso «aĵ» tute ne devas montri al ni, ĉar tion ĉi montras la senco de la vorto mem aŭ — en okazo de speciala neceseco — la aldono de la sufikso de aktiveco aŭ pasiveco. Tiu ĉi «speciala neceseco» tamen aperas nur tre malofte, ĉar eĉ ĉe tiuj verboj, kiuj povas doni egale bone aĵon aktivan kaj pasivan, la senco de la aĵo estas facile komprenebla el la kunteksto; ekzemple se mi diros «mi donas tion ĉi al vi kiel garantiaĵon de mia reveno», neniu ja povas dubi, ke ni parolas ne pri garantiat-aĵo, sed pri garantiantaĵo. Vian opinion, ke ofte (kiam povas ekzisti nenia dubo) ni povas eĉ forĵeti la «aĵ» kaj uzi simple nur la substantivan finiĝon «o», — mi trovas tute prava; sed en la plimulto da okazoj inter «o» kaj «aĵo» estas granda diferenco.
 
 P. S. — Per stranga renkontiĝo de la cirkonstancoj mi ĵus ricevis leteron, kiu prezentas bonan ilustraĵon al tio, kion mi supre diris pri tro granda logikeco. Mia korespondanto skribas (iom ŝerce), ke la esprimo «Parolo de X en la kunveno Y»
 
@@ -527,17 +507,13 @@ malklaraĵon; sed en tiuj okazoj, kie malkompreniĝo povas
 
 aperi, ni devas ĝin eviti ne per senbezona katenado de la sen-co de «ig» (kio estus tiel same neoportuna, kiel la katenado de «aĵ», pri kiu mi parolis en la respondo 11, sed per precizigo de nia frazo mem. Ekzemple, ni ne povas diri «sciigi amikon novaĵon», sed ni povas diri «sciigi amikon pri novaĵo» aŭ
 
-«sciigi novaĵon al amiko»; ambaŭ frazoj estas tute regulaj kaj ambaŭ estas tute klaraj, — kial do ni devas demandi nin, kiu el la diritaj frazoj estas la sole bona? En frazo, en kiu la verbo kun «ig» havas du komplementojn, la akuzativo kaj prepozicio montras tute klare la rilaton inter la ambaŭ komple-
-
-mentoj; frazo, kiu havas nur unu komplementon, estas ordinare ankaŭ tute klara, ĉar la forestado de le dua komplemen-
+«sciigi novaĵon al amiko»; ambaŭ frazoj estas tute regulaj kaj ambaŭ estas tute klaraj, — kial do ni devas demandi nin, kiu el la diritaj frazoj estas la sole bona? En frazo, en kiu la verbo kun «ig» havas du komplementojn, la akuzativo kaj prepozicio montras tute klare la rilaton inter la ambaŭ komplementoj; frazo, kiu havas nur unu komplementon, estas ordinare ankaŭ tute klara, ĉar la forestado de le dua komplemen-
 
 to per si mem jam montras la sencon de la frazo (ekzemple,
 
 se mi, sen plua precizigo per «al», diros «mi manĝigas mian
 
-ĉevalon», neniu dubos pri la Senco de la frazo); fine en tiuj tre maloftaj okazoj, kiam ni efektive povas timi malkompreniĝon, ni ja tute ne bezonas aktivigi aŭ pasivigi la sencon de la sufikso «ig», sed ni povas tute bone kaj regule aktivigi aŭ pasivigi la verbon, dirante «manĝantigi» kaj «manĝatigi». La sufikso «ig» per si mem havas sencon tute difinitan (= fari, lasi, kaŭzi); ĝi fariĝas neklara nur tiam, kiam ni krom ĝia propra senco nepre volas altrudi al ĝi ian sencon aldonan, kiun ĝi per si mem ne havas kaj ne devas havi kaj kiu (en okazo de efektiva neceseco) devas esti esprimata per alia rimedo (ekzem-
-
-ple, sencon de aktivigado aŭ pasivigado, de daŭrigado aŭ momentigado k.t.p.).
+ĉevalon», neniu dubos pri la Senco de la frazo); fine en tiuj tre maloftaj okazoj, kiam ni efektive povas timi malkompreniĝon, ni ja tute ne bezonas aktivigi aŭ pasivigi la sencon de la sufikso «ig», sed ni povas tute bone kaj regule aktivigi aŭ pasivigi la verbon, dirante «manĝantigi» kaj «manĝatigi». La sufikso «ig» per si mem havas sencon tute difinitan (= fari, lasi, kaŭzi); ĝi fariĝas neklara nur tiam, kiam ni krom ĝia propra senco nepre volas altrudi al ĝi ian sencon aldonan, kiun ĝi per si mem ne havas kaj ne devas havi kaj kiu (en okazo de efektiva neceseco) devas esti esprimata per alia rimedo (ekzemple, sencon de aktivigado aŭ pasivigado, de daŭrigado aŭ momentigado k.t.p.).
 
 Respondo 13, La Revuo, 1907, Aprilo
 
@@ -572,9 +548,7 @@ Leksikologio. Vortaroj
 
 Pri plena vortarego
 
-Efektive, ni ekstreme bezonas plenan vortaregon, kiu enhavus ne sole ĉiujn vortojn de la ordinara vivo, sed ankaŭ ĉiujn vortojn teknikajn de ĉiuj sciencoj, artoj kaj metioj, ĉiujn nomojn geografiajn, historiajn, personajn k.t.p.; nia Lingva Komitato farus al ni tre grandan servon, se ĝi per komuna labo-ro de ĉiuj siaj membroj pretigus tian vortaregon. Sed eldoni tian vortaregon kun karaktero oficiale fiksita la Lingva Komitato nun ne povas kaj longe ankoraŭ ne povos, ĉar tia labo-
-
-ro estas ne sole tre malfacila kaj la kompetenta esploro kaj fikso de ĉiuj el la senlima multego da vortoj postulas multe-ge da tempo kaj fortoj, sed tia laboro estus eĉ rekte maluti-la. Se tian grandampleksan fiksitan vortaregon, kiun povas
+Efektive, ni ekstreme bezonas plenan vortaregon, kiu enhavus ne sole ĉiujn vortojn de la ordinara vivo, sed ankaŭ ĉiujn vortojn teknikajn de ĉiuj sciencoj, artoj kaj metioj, ĉiujn nomojn geografiajn, historiajn, personajn k.t.p.; nia Lingva Komitato farus al ni tre grandan servon, se ĝi per komuna labo-ro de ĉiuj siaj membroj pretigus tian vortaregon. Sed eldoni tian vortaregon kun karaktero oficiale fiksita la Lingva Komitato nun ne povas kaj longe ankoraŭ ne povos, ĉar tia laboro estas ne sole tre malfacila kaj la kompetenta esploro kaj fikso de ĉiuj el la senlima multego da vortoj postulas multe-ge da tempo kaj fortoj, sed tia laboro estus eĉ rekte maluti-la. Se tian grandampleksan fiksitan vortaregon, kiun povas
 
 krei nur tre longa kaj ĉiuflanka uzado kaj elprovado, ni volus pretigi teorie kaj «en rapideco», ni tre danĝere enkatenigus nian lingvon, ni malpermesus al ĝi libere kaj sane disvolviĝi; ni perforte altrudus al la lingvo multajn formojn kaj vortojn, kiuj al tiu aŭ alia kunlaboranto de la vortaro pro nesufiĉa el-provo en la unua momento ŝajnis bonaj, sed kiuj poste en la
 
@@ -660,9 +634,7 @@ landon «Meksikio» (kiel Alĝero-Alĝerio, Tuniso-Tunisio
 
 k.t.p.). — Nun restas la demando pri la landoj Eŭropaj. Pli aŭ malpli frue venos eble la tempo, kiam ĉiuj Eŭropaj landoj ricevos nomojn neŭtrale geografiajn; sed tiel longe, kiel ni uzas por ili nomojn de gentoj, ni devas ĉiam uzi tiujn nomojn kun la sufikso «uj». Estas vero, ke ekzistas tri Eŭropaj regnoj, por kiuj la sufikso «uj» estas ne tute logika (Aŭstrujo, Belgujo kaj Svisujo), kaj se la Akademio trovus necesa anstataŭigi en ili la «uj» per «i», mi tion ne malkonsilus; sed fari propravole escepton por tiuj tri regnoj mi al niaj verkistoj ne konsilus, ĉar la Esperantistoj jam tro forte alkutimiĝis al la ĝisnunaj, neni-om ĝenantaj nomoj de tiuj tre gravaj kaj ofte citataj regnoj, kaj por fari rompon en tiu alkutimiĝo mi ne vidas ian gravan neceson. ĉar la tuta esenco de lingvo estas bazita antaŭ ĉio sur interkonsento, tial komuna ĝisnuna uzado devas ludi en
 
-lingvo pli gravan rolon, ol seke teoria logikeco; oferi la unuan al la dua mi konsilus nur en tia okazo, se nia Lingva Ko-
-
-mitato tion postulus.
+lingvo pli gravan rolon, ol seke teoria logikeco; oferi la unuan al la dua mi konsilus nur en tia okazo, se nia Lingva Komitato tion postulus.
 
 Respondo 47, Oficiala Gazeto, III, 1911, p.
 
@@ -829,9 +801,7 @@ la senco de direkto koncernas ne la substantivon aŭ la pronomon, pri kiu ni par
 
 antaŭ mi manĝilaron», komprenante sub tio: «oni metis antaŭ mi sur la tablon manĝilaron». En tiaj okazoj oni povas
 
-egale bone uzi la nominativon aŭ la akuzativon, kaj ŝajnas al mi, ke decidi, ke oni en tiuj okazoj uzu ekskluzive nur la nominativon aŭ nur la akuzativon, ni ne bezonas. Se iam la libereco en tiu ĉi rilato fariĝos por ni tro ĝenanta, kaj la vivo mem ne decidos iom post iom tiun ĉi demandon, tiam ni proponos al la Lingva Komitato, ke ĝi donu al ni por tiu ĉi de-
-
-mando ian ekskluzivigan decidon. — Post «sidiĝi» ni povas
+egale bone uzi la nominativon aŭ la akuzativon, kaj ŝajnas al mi, ke decidi, ke oni en tiuj okazoj uzu ekskluzive nur la nominativon aŭ nur la akuzativon, ni ne bezonas. Se iam la libereco en tiu ĉi rilato fariĝos por ni tro ĝenanta, kaj la vivo mem ne decidos iom post iom tiun ĉi demandon, tiam ni proponos al la Lingva Komitato, ke ĝi donu al ni por tiu ĉi demando ian ekskluzivigan decidon. — Post «sidiĝi» ni povas
 
 egale bone uzi la akuzativon kaj la nominativon, depende de
 
@@ -861,9 +831,7 @@ post iom per la uzado akceptis jam decidon pli difinitan.
 
 La adjektivo difinas la substantivon aŭ la pronomon havantan sencon de substantivo (responde la demandon kia) kaj
 
-la adverbo difinas la verbon (responde la demandon kiel). Tial ni diras: «la vetero estas bona», «li kantas bone». Tamen en la okazoj, kie la difino apartenas precize nek al substantivo aŭ pronomo, nek al verbo, ni ofte ne povas decide diri, kian demandon (kia aŭ kiel) nia difino devas respondi kaj kian formon ni devas uzi. En ĉiu alia lingvo tiu ĉi duba demando es-
-
-tas decidata per la sankcio de l’ uzado, — en nia lingvo ni
+la adverbo difinas la verbon (responde la demandon kiel). Tial ni diras: «la vetero estas bona», «li kantas bone». Tamen en la okazoj, kie la difino apartenas precize nek al substantivo aŭ pronomo, nek al verbo, ni ofte ne povas decide diri, kian demandon (kia aŭ kiel) nia difino devas respondi kaj kian formon ni devas uzi. En ĉiu alia lingvo tiu ĉi duba demando estas decidata per la sankcio de l’ uzado, — en nia lingvo ni
 
 konsilas uzadi en tiuj okazoj ĉiam la adverbon; ekzemple:
 
@@ -917,9 +885,7 @@ La esprimo «reunuigi l’ homaron» estas efektive nebona, ĉar
 apostrofi la artikolon oni povas nur post prepozicio, kiu finiĝas per vokalo. Sed la neobservado de tiu ĉi regulo, kiu estis donita ne en la gramatiko, sed nur en la «Ekzercaro» (§27),
 
 
-estas ne eraro, sed nur peko kontraŭ boneco de la stilo. Sekve en prozo tiu ĉi regulo devas esti observata, sed en versoj, kie pro «licentia poetica» oni ofte permesas al si deflankiĝojn de la ordinara stilo, la neobservado de la supre donita regulo (aŭ pli ĝuste konsilo) ne estas eraro. En versoj ni devas nomi «eraro» nur deflankiĝojn de la gramatiko (ekzemple la apostrofadon de adjektivo, uzadon de diversaj kontraŭgramatikaj for-
-
-moj k.t.p., kio estas tre ofte renkontata ĉe la komencantaj esperantaj versistoj) .
+estas ne eraro, sed nur peko kontraŭ boneco de la stilo. Sekve en prozo tiu ĉi regulo devas esti observata, sed en versoj, kie pro «licentia poetica» oni ofte permesas al si deflankiĝojn de la ordinara stilo, la neobservado de la supre donita regulo (aŭ pli ĝuste konsilo) ne estas eraro. En versoj ni devas nomi «eraro» nur deflankiĝojn de la gramatiko (ekzemple la apostrofadon de adjektivo, uzadon de diversaj kontraŭgramatikaj formoj k.t.p., kio estas tre ofte renkontata ĉe la komencantaj esperantaj versistoj) .
 
 Respondo 4, La Revuo, 1906, Decembro
 
@@ -1018,9 +984,7 @@ Kiam ni parolas pri homo, ne montrante la sekson, tiam estus regule uzi la prono
 
 vorto «infano»), kaj se vi tiel agos, vi estos gramatike tute prava. Sed ĉar la vorto «ĝi» (uzata speciale por «bestoj» aŭ
 
-«senvivaĵoj») enhavas en si ion malaltigan (kaj ankaŭ kontraŭkutiman) kaj por la ideo de «homo» ĝi estus iom malag-
-
-rabla, tial mi konsilus al vi fari tiel, kiel oni faras en la aliaj lingvoj, kaj uzi por «homo» la pronomon «li». Nomi tion ĉi
+«senvivaĵoj») enhavas en si ion malaltigan (kaj ankaŭ kontraŭkutiman) kaj por la ideo de «homo» ĝi estus iom malagrabla, tial mi konsilus al vi fari tiel, kiel oni faras en la aliaj lingvoj, kaj uzi por «homo» la pronomon «li». Nomi tion ĉi
 
 kontraŭgramatika ni ne povas; ĉar, se ni ĉiam farus diferencon inter «homo» kaj «homino», tiam ni devus por la unua
 
@@ -1239,9 +1203,7 @@ montras, ke io min okupis kaj la okupiteco ankoraŭ daŭras. La senco de «okupi
 
 teni en posedo; per la formo «mi estas okupita» ni esprimas
 
-samtempe ambaŭ nuancojn, dum la formo «mi estas okupata» esprimus nur la unuan nuancon. Cetere pri la vorto «oku-
-
-pi» mi devas ripeti tion, kion mi diris pri multaj aliaj lingvaj
+samtempe ambaŭ nuancojn, dum la formo «mi estas okupata» esprimus nur la unuan nuancon. Cetere pri la vorto «okupi» mi devas ripeti tion, kion mi diris pri multaj aliaj lingvaj
 
 
 demandoj: ĉiufoje, kiam la logiko ne donas al ni respondon
@@ -1310,10 +1272,7 @@ Respondo 50, Oficiala Gazeto, IV, 191:1, p.1
 
 Pri la infinitivo en kelkaj specialaj okazoj
 
-Kiel ni diras «mi vidis lin sana» (= «ke li estas sana») tiel laŭ mia opinio ni povas ankaŭ diri «mi vidis lin kuri» (= «ke li kuras»), «mi aŭdis lin paroli» (= «ke li parolas»); sed la esprimojn «li faris ĉion sen ridi» aŭ «li restis du tagojn sen manĝi» mi ne konsilus al vi uzi. Prepozicion antaŭ verbo mi kon-73
-
-
-silus uzi nur en okazo de neceseco, se alie ni ne povas bone esprimi nian penson. Sed anstataŭ «sen ridi» aŭ «sen manĝi»
+Kiel ni diras «mi vidis lin sana» (= «ke li estas sana») tiel laŭ mia opinio ni povas ankaŭ diri «mi vidis lin kuri» (= «ke li kuras»), «mi aŭdis lin paroli» (= «ke li parolas»); sed la esprimojn «li faris ĉion sen ridi» aŭ «li restis du tagojn sen manĝi» mi ne konsilus al vi uzi. Prepozicion antaŭ verbo mi konsilus uzi nur en okazo de neceseco, se alie ni ne povas bone esprimi nian penson. Sed anstataŭ «sen ridi» aŭ «sen manĝi»
 
 ni povas ja tre bone diri «sen rido», «sen manĝo» aŭ «neniom ridante», «nenion manĝante».
 
@@ -1395,9 +1354,7 @@ Pri adverbo prepozicia
 
 Kiam la senco tion postulas, ni tre bone povas uzi adverbon
 
-en la senco de prepozicio; pri la formo, en kiu ni devas tion fari, mi ne konsilus kateni nin per ia unu regulo por ĉiuj okazoj, sed mi konsilus konformiĝi ĉiufoje al la specialaj bezonoj de la frazo. Ekzemple, se la adverbo devenas de verbo transira (kiu postulas akuzativon), tiam ankaŭ la adverbo-prepozicio konservas tiun saman econ kaj estas uzata kun la akuzativo (ekzemple, «koncerne tion» = kio koncernas tion, «rila-
-
-te tion» = kio rilatas tion); se la adverbo anstataŭas vorton, kiu povas ligiĝi kun substantivo nur per ia prepozicio, tiam ankaŭ la adverbo akceptas post si ti un prepozicion (ekzemple, «kaŭze de tio» = pro la kaŭzo de tio, «responde al via
+en la senco de prepozicio; pri la formo, en kiu ni devas tion fari, mi ne konsilus kateni nin per ia unu regulo por ĉiuj okazoj, sed mi konsilus konformiĝi ĉiufoje al la specialaj bezonoj de la frazo. Ekzemple, se la adverbo devenas de verbo transira (kiu postulas akuzativon), tiam ankaŭ la adverbo-prepozicio konservas tiun saman econ kaj estas uzata kun la akuzativo (ekzemple, «koncerne tion» = kio koncernas tion, «rilate tion» = kio rilatas tion); se la adverbo anstataŭas vorton, kiu povas ligiĝi kun substantivo nur per ia prepozicio, tiam ankaŭ la adverbo akceptas post si ti un prepozicion (ekzemple, «kaŭze de tio» = pro la kaŭzo de tio, «responde al via
 
 demando» = kiel respondo al via demando); se la adverbo
 
@@ -1667,9 +1624,7 @@ romanoj; sed tio ĉi venas ne de tio, ke la stilo en Esperanto estas slava, sed 
 
 Esperanto. La vera stilo Esperanta estas nek slava, nek germa-na, nek romana, ĝi estas — aŭ almenaŭ devas esti — nur stilo simpla kaj logika.
 
-Tamen ĉio devas esti en ĝusta mezuro. Ankaŭ en Esperanto troviĝas diversaj (ne multaj) idiotismoj, kaj tute malprave kelkaj Esperantistoj ilntraŭbatalas, ĉar lingvo absolute logika kaj tute sen idiotismoj estus lingvo senviva kaj tro peza; sed kvankam kelkaj el la Esperantaj idiotismoj estas prenitaj ankaŭ el la lingvoj slavaj (dum aliaj estas prenitaj el aliaj lingvoj), ili tamen estas ne slavismoj, sed esperantismoj, ĉar ili fari-
-
-ĝis parto de la lingvo.
+Tamen ĉio devas esti en ĝusta mezuro. Ankaŭ en Esperanto troviĝas diversaj (ne multaj) idiotismoj, kaj tute malprave kelkaj Esperantistoj ilntraŭbatalas, ĉar lingvo absolute logika kaj tute sen idiotismoj estus lingvo senviva kaj tro peza; sed kvankam kelkaj el la Esperantaj idiotismoj estas prenitaj ankaŭ el la lingvoj slavaj (dum aliaj estas prenitaj el aliaj lingvoj), ili tamen estas ne slavismoj, sed esperantismoj, ĉar ili fariĝis parto de la lingvo.
 
 La stilo Esperanta ne imitas blinde la stilojn de aliaj lingvoj, sed havas sian karakteron tute specialan kaj memstaran, kiu
 
@@ -1743,9 +1698,7 @@ Pri propaganda artikolo
 
 La zorge ellaborita granda artikolo «Esenco kaj estonteco de la ideo de lingvo internacia» (presita en la «Fundamenta Kre-stomatio» paĝo 268) estas verkita ne de S-ro L. de Beaufront, sed de alia persono, kiu deziras resti anonima. S-ro de Beaufront nur legis eltiron el tiu ĉi artikolo, (tradukitan de li en lingvon francan) en la kongreso de l’ «Association Franĉaise pour l’Avancement des Sciences» en 1900. Li diris tion ĉi an-kaŭ siatempe en la gazeto «L’Espérantiste», kiam li represis tie diversajn partojn de tiu artikolo. Sekve se vi diras, ke al la esperantismo konvertis vin nur tiu artikolo, dum ĉiuj aliaj
 
-ĝistiamaj propagandaj artikoloj vin ne povis konvinki, vi ŝul-das vian konverton al la dirita persono anonima. Atentan legadon de tiu artikolo ni varmege rekomendas al ĉiu Esperant-
-
-isto, kiu havas iajn dubojn pri la certa estonteco de nia afe-ro aŭ kiu timas iajn venontajn konkurantojn de Esperanto.
+ĝistiamaj propagandaj artikoloj vin ne povis konvinki, vi ŝul-das vian konverton al la dirita persono anonima. Atentan legadon de tiu artikolo ni varmege rekomendas al ĉiu Esperantisto, kiu havas iajn dubojn pri la certa estonteco de nia afe-ro aŭ kiu timas iajn venontajn konkurantojn de Esperanto.
 
 Respondo 5, La Revuo, 1906, Decembro
 
@@ -1791,9 +1744,7 @@ dediĉis tutan mian vivon, aperis ĉe mi — estas ridinde ĝin diri
 
 Mi naskiĝis en Bjelostoko, gubernio de Grodno. Tiu ĉi loko
 
-de mia naskiĝo kaj de miaj infanaj jaroj donis la direkton al ĉiuj miaj estontaj celadoj. En Bjelostoko la loĝantaro konsistas el kvar diversaj elementoj: rusoj, poloj, germanoj kaj hebreoj; ĉiu el tiuj ĉi elementoj parolas apartan lingvon kaj ne-amike rilatas la aliajn elementojn. En tia urbo pli ol ie la im-presema naturo sentas la multepezan malfeliĉon de diverslingveco kaj konvinkiĝas ĉe ĉiu paŝo, ke la diverseco de lingvoj estas la sola, aŭ almenaŭ la ĉefa kaŭzo, kiu disigas la ho-man familion kaj dividas ĝin en malamikaj partoj. Oni edu-
-
-kadis min kiel idealiston; oni min instruis, ke ĉiuj homoj estas fratoj, kaj dume sur la strato kaj sur la korto, ĉio ĉe ĉiu paŝo igis min senti, ke homoj ne ekzistas: ekzistas sole rusoj, poloj, germanoj, hebreoj k.t.p. Tio ĉi ĉiam forte turmentis
+de mia naskiĝo kaj de miaj infanaj jaroj donis la direkton al ĉiuj miaj estontaj celadoj. En Bjelostoko la loĝantaro konsistas el kvar diversaj elementoj: rusoj, poloj, germanoj kaj hebreoj; ĉiu el tiuj ĉi elementoj parolas apartan lingvon kaj ne-amike rilatas la aliajn elementojn. En tia urbo pli ol ie la im-presema naturo sentas la multepezan malfeliĉon de diverslingveco kaj konvinkiĝas ĉe ĉiu paŝo, ke la diverseco de lingvoj estas la sola, aŭ almenaŭ la ĉefa kaŭzo, kiu disigas la ho-man familion kaj dividas ĝin en malamikaj partoj. Oni edukadis min kiel idealiston; oni min instruis, ke ĉiuj homoj estas fratoj, kaj dume sur la strato kaj sur la korto, ĉio ĉe ĉiu paŝo igis min senti, ke homoj ne ekzistas: ekzistas sole rusoj, poloj, germanoj, hebreoj k.t.p. Tio ĉi ĉiam forte turmentis
 
 mian infanan animon, kvankam multaj eble ridetos pri tiu ĉi
 
@@ -1923,10 +1874,7 @@ kun mia laboro. Mi pretigis la manuskripton de mia unua
 
 broŝuro (”D-ro Esperanto. Lingvo internacia. Antaŭparolo kaj plena lernolibro”) kaj komencis serĉi eldonanton. Sed tie ĉi mi la unuan fojon renkontis la maldolĉan praktikon de la vivo,
 
-la financan demandon, kun kiu mi poste ankoraŭ multe devis kaj devas forte batali. Dum du jaroj mi vane serĉis eldo-106
-
-
-nanton. Kiam mi jam trovis unu, li dum duonjaro pretigis
+la financan demandon, kun kiu mi poste ankoraŭ multe devis kaj devas forte batali. Dum du jaroj mi vane serĉis eldonanton. Kiam mi jam trovis unu, li dum duonjaro pretigis
 
 
 julio de la jaro 1887. Mi estis tre ekscitita antaŭ tio ĉi; mi sentis, ke mi staras antaŭ Rubikono kaj ke de la tago, kiam aperos mia broŝuro, mi jam ne havos la eblon reiri; mi sciis, kia sorto atendas kuraciston, kiu dependas de la publiko, se tiu ĉi publiko vidas en li fantaziulon, homon, kiu sin okupas je

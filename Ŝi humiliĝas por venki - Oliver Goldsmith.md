@@ -1891,9 +1891,7 @@ Jes, ŝi certe diris, ke ŝi gardos ĝin zorge; ŝi ankaŭ demandis, kiamaniere 
 (foriras la servisto)
 
 
-Ha! ha! ha! la juvelujo tamen estos bone zorgata. Sed, inter kia nekomprenebla kreitaĵaro ni nin trovas tie ĉi! Tiu kelneristineto ankaŭ, malgraŭ ĉio, strange kirliĝas en mia kapo, kaj tute forpelas la absurda-
-
-ĵojn de la ceteranoj. Mia ŝi estos, jes, aŭ mi multe eraras.
+Ha! ha! ha! la juvelujo tamen estos bone zorgata. Sed, inter kia nekomprenebla kreitaĵaro ni nin trovas tie ĉi! Tiu kelneristineto ankaŭ, malgraŭ ĉio, strange kirliĝas en mia kapo, kaj tute forpelas la absurdaĵojn de la ceteranoj. Mia ŝi estos, jes, aŭ mi multe eraras.
 
 (venas Hastings)
 
@@ -2346,10 +2344,7 @@ Sinjoro Marlow, ni neniam kuraĝigis vian eraron, sed ni trovis, ke estis tro ma
 (venas servisto)
 
 
-Mia mastrino deziras vin pretigi tuj, fraŭlino. La ĉevalojn oni jungas nun. Viaj ĉa-108
-
-
-pelo kaj vestaĵo estas en la apuda ĉambro.
+Mia mastrino deziras vin pretigi tuj, fraŭlino. La ĉevalojn oni jungas nun. Viaj ĉapelo kaj vestaĵo estas en la apuda ĉambro.
 
 Ni devas veturi tridek mejlojn antaŭ la ta-giĝo.
 

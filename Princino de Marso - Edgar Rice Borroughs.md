@@ -1687,10 +1687,7 @@ Evidente ni estis vojaĝintaj ĉirkle, sed ne eblis juĝi, laŭ kiu direkto, eĉ
 
 Frumatene mi vekigis, sentante grandan korpon sur mi. Malferminte miajn okulojn, mi vidis mian karan beston, Ula, ameme premanta sin al mia korpo. La fidela besto estis sekvinta min sur tiu senvoja dezertaĵo por partopreni nian sorton, kia ajn ĝi estos. Metinte miajn brakojn ĉirkaŭ ĝia kolo mi premis mian vangon al ĝia, kaj ne hontis pri tio, nek pri la larmoj, kiuj venis el miaj okuloj, kiam mi pensis pri ĝia amo al mi. Baldaŭ poste Deja Toris kaj Solla vekigis, kaj ni decidis tuj rapidi por atingi la montaron.
 
-Ni apenaŭ vojaĝis duon da kilometroj, kiam mia toato komencis lampaŝi laŭ plej kompatinda maniero, malgraŭ tio, ke de post la hieraŭa posttagmezo ni ne penis devigi la bestojn al pli rapida irmaniero ol simpla marŝado. Subite ĝi ŝanceliĝis flanken kaj falis forte sur la te-159
-
-
-ron. Deja Toris kaj mi ĵetiĝis sur la molan muskon, kaj eĉ ne kontuziĝis; sed la kompatinda besto ne povis leviĝi, eĉ sen nia pezo. Solla diris, ke la malvarmo de la nokto, kun ripozo, sendube revivigos ĝin, do ni decidis ne mortigi ĝin, malgraŭ mia unua intenco, kiam mi kredis, ke estus kruele lasi ĝin por morti pro malsato kaj soifo. For-preninte la garnaĵojn, kiujn mi terenĵetis apud ĝi, ni lasis la kompatindan beston al ĝia sorto, kaj rapidis an-taŭen kiel eble plej bone kun unu toato. Solla kaj mi marŝis, postulinte, ke Deja Toris rajdu kontraŭ sia volo.
+Ni apenaŭ vojaĝis duon da kilometroj, kiam mia toato komencis lampaŝi laŭ plej kompatinda maniero, malgraŭ tio, ke de post la hieraŭa posttagmezo ni ne penis devigi la bestojn al pli rapida irmaniero ol simpla marŝado. Subite ĝi ŝanceliĝis flanken kaj falis forte sur la teron. Deja Toris kaj mi ĵetiĝis sur la molan muskon, kaj eĉ ne kontuziĝis; sed la kompatinda besto ne povis leviĝi, eĉ sen nia pezo. Solla diris, ke la malvarmo de la nokto, kun ripozo, sendube revivigos ĝin, do ni decidis ne mortigi ĝin, malgraŭ mia unua intenco, kiam mi kredis, ke estus kruele lasi ĝin por morti pro malsato kaj soifo. For-preninte la garnaĵojn, kiujn mi terenĵetis apud ĝi, ni lasis la kompatindan beston al ĝia sorto, kaj rapidis an-taŭen kiel eble plej bone kun unu toato. Solla kaj mi marŝis, postulinte, ke Deja Toris rajdu kontraŭ sia volo.
 
 Tiel ni progresis ĝis distanco de du kilometroj for de la celata montaro, kiam Deja Toris, de sia surtoata alto kriis, ke ŝi vidas grandan aron da rajdantaj viroj unuope venantaj tra pasejo inter iuj pli malproksimaj montoj.
 
@@ -1700,9 +1697,7 @@ Sendube, mi pensis, ili estas militistoj de Tark, sendi-taj por kapti nin, kaj n
 
 Ni povis vidi ilin, dum ili venis el la pasejo, dum momento antaŭ ol ili perdiĝis de nia vido, post eĝo, eĝo por ni amika, ĉar alie, sen ties baro, ili certe devus vidi nin.
 
-Kiam la lasta militisto venis antaŭ nia vido li haltis, kaj konsterne al ni metis sian malgrandan sed fortan binoklon al la okuloj, kaj esploris la tutan marfundon. Evidente li estis ĉefulo, ĉar inter la verdaj homoj tia ofte troviĝas lasta post iu marŝantaro. Kiam lia binoklo direkti-
-
-ĝis al nia loko, niaj koroj preskaŭ ĉesis bati, kaj mi povis senti la malvarman ŝviton veni el ĉiu poro de mia korpo.
+Kiam la lasta militisto venis antaŭ nia vido li haltis, kaj konsterne al ni metis sian malgrandan sed fortan binoklon al la okuloj, kaj esploris la tutan marfundon. Evidente li estis ĉefulo, ĉar inter la verdaj homoj tia ofte troviĝas lasta post iu marŝantaro. Kiam lia binoklo direktiĝis al nia loko, niaj koroj preskaŭ ĉesis bati, kaj mi povis senti la malvarman ŝviton veni el ĉiu poro de mia korpo.
 
 Baldaŭ ĝi direktigis rekte al ni, kaj haltis. La streĉo al niaj nervoj atingis preskaŭ rompan punkton, kaj mi dubas, ĉu ni spiris dum la momentoj, kiam la binoklo restis sur ni. Li lasis ĝin fali, kaj ni vidis, ke li krias ordonon al la militistoj pasintaj malantaŭ la eĝon. Li ne atendis, tamen, por ke ili aliĝu al li: turninte sian toaton, li kuregis freneze, sed rekte al ni.
 
@@ -2190,9 +2185,7 @@ Strange ŝajnus al mia popolo kiel ankaŭ al via, se dum interbatalo la Princino
 
 Deja Toris, post kelkaj pluaj vortoj, turnis sin kaj forlasis la ĉambron, ankoraŭ sekvata de siaj gardistoj.
 
-Kaj tiel la konstruaĵo de mia sonĝo pri feliĉo rompiĝis frakase, falis sur la teron de la realeco. La virino, por kiu mi volis doni mian vivon, de kies lipoj mi eĉ lastatempe aŭdis deklaron pri amo al mi, jam facilanime forgesis pri mia ekzisto kaj ridete donis sin al la filo de tiu plej granda malamiko de sia popolo. Malgraŭ tio, ke tion mi aŭdis per miaj propraj oreloj, mi ne povis kredi. Necesis trovi ŝian ĉambraron kaj devigi ŝin ripeti la kruelan veron, antaŭ ol mi konvinkiĝos. Mi forlasis mian postenon, kaj rapidis laŭ la koridoro post la tapetoj al la pordo, tra kiu ŝi forlasis la ĉambron. Trairinte ĝin mi trovis labirin-ton de serpentantaj koridoroj. Trakurinte plurajn unu post la alia, mi baldaŭ komplete perdiĝis. Anhelante mi staris apud flanka muro, kiam mi aŭdis proksimajn vo-
-
-ĉojn, ŝajne venantajn de la kontraŭa flanko de la vando.
+Kaj tiel la konstruaĵo de mia sonĝo pri feliĉo rompiĝis frakase, falis sur la teron de la realeco. La virino, por kiu mi volis doni mian vivon, de kies lipoj mi eĉ lastatempe aŭdis deklaron pri amo al mi, jam facilanime forgesis pri mia ekzisto kaj ridete donis sin al la filo de tiu plej granda malamiko de sia popolo. Malgraŭ tio, ke tion mi aŭdis per miaj propraj oreloj, mi ne povis kredi. Necesis trovi ŝian ĉambraron kaj devigi ŝin ripeti la kruelan veron, antaŭ ol mi konvinkiĝos. Mi forlasis mian postenon, kaj rapidis laŭ la koridoro post la tapetoj al la pordo, tra kiu ŝi forlasis la ĉambron. Trairinte ĝin mi trovis labirin-ton de serpentantaj koridoroj. Trakurinte plurajn unu post la alia, mi baldaŭ komplete perdiĝis. Anhelante mi staris apud flanka muro, kiam mi aŭdis proksimajn voĉojn, ŝajne venantajn de la kontraŭa flanko de la vando.
 
 Baldaŭ mi aŭdis la voĉon de Deja Toris; mi ne povis aŭskulti la vortojn, sed sciis certe, ke la parolo venas de ŝi.
 
@@ -2479,10 +2472,7 @@ Konstatinte la favoran sintenon de la militistoj al Tars Tarkas kiel ankaŭ al m
 
 Li faris parolon al la konsilantaro. ”Johano Carter faris proponon, kiun mi plene aprobas. Mi klarigos koncize. Deja Toris, Princino de Heliumio, kiu estis kaptitino de ni, nun estas tenata de la jedako de Zodanga, al kies filo ŝi devos edziniĝi por savi sian landon el la detruontaj armeoj de Zodanga. Johano Carter sugestas, ke ni sav-kaptu ŝin, kaj redonu ŝin al Heliumio. La kapteblaj valoraĵoj de Zodanga estas ja allogaj; cetere, ofte mi pensis, ke se ni estus aliancanoj kun la popolo de Heliumio ni povus garantii por ni sufiĉe da nutraĵo por multe pli-igi nian elkovadon, kaj tiel iĝi nepre superregantaj inter la verdaj homoj de tuta Barsumo. Kion vi opinias?”
 
-Jen estis preteksto por batalo kaj militrabo, kaj ili leviĝis al la logaĵo kiel truto al falsmuso. Post duonhoro du-230
-
-
-dek rajdantoj disiris transen al mortintaj maroj por kun-voki la hordojn por la ekspedicio. Post tri tagoj ni ekmarŝis al Zodanga centmilope. En la unua vico mi rajdis, flanke de la eminenta Tars Tarkas, kun mia amata Ula.
+Jen estis preteksto por batalo kaj militrabo, kaj ili leviĝis al la logaĵo kiel truto al falsmuso. Post duonhoro dudek rajdantoj disiris transen al mortintaj maroj por kun-voki la hordojn por la ekspedicio. Post tri tagoj ni ekmarŝis al Zodanga centmilope. En la unua vico mi rajdis, flanke de la eminenta Tars Tarkas, kun mia amata Ula.
 
 Ni marŝis nur en la nokto, aranĝante por loĝi dum la tagoj en forlasitaj civitoj, kie ĉiuj, ankaŭ la bestoj, restis endome dum la tagaj horoj. Dumvoje Tars Tarkas, pro sia ŝtatestra kapablo, varbis ankoraŭ kvindek mil militistojn el diversaj hordoj, tiel ke fine, dek tagojn post nia ekiro, ni haltis noktomeze ekster la granda muro de la civito de Zodanga kiel armeo nombranta cent kvindek mil. La batala potenco de tia hordo egalis al tiu de ruĝ-
 
@@ -2512,9 +2502,7 @@ LA MILITRABADO EN ZODANGA
 
 La pordego apud mia starloko svinge malfermiĝis, kaj miaj kvindek Tarkanoj, kondukataj de Tars Tarkas mem, enrajdis sur siaj grandegaj toatoj. Mi gvidis ilin ĝis la palaca muro, kiun mi transsaltis sufiĉe facile. Eĉ interne tamen mi malfacile povis malfermi la muran porde-gon, sed fine mi ĝoje vidis mian eskorton eniri, kaj rajdi sur la ĝardenojn de la jedako de Zodanga.
 
-Kiam ni alproksimiĝis al la palaco, mi povis vidi la fenestregojn de la unua etaĝo en la brile lumigata aŭdiencejo de Tan Kosis. Nobeloj kun siaj virinoj plenigis la grandegan salonon, kvazaŭ okazas grava socia kunveno. Ekster la palaco gvardianoj nenie estis videblaj, ver-
-
-ŝajne pro la opinio, ke la civitaj kaj palacaj muroj estas nekapteblaj. Facile, do, mi povis alproksimiĝi kaj enrigardi.
+Kiam ni alproksimiĝis al la palaco, mi povis vidi la fenestregojn de la unua etaĝo en la brile lumigata aŭdiencejo de Tan Kosis. Nobeloj kun siaj virinoj plenigis la grandegan salonon, kvazaŭ okazas grava socia kunveno. Ekster la palaco gvardianoj nenie estis videblaj, verŝajne pro la opinio, ke la civitaj kaj palacaj muroj estas nekapteblaj. Facile, do, mi povis alproksimiĝi kaj enrigardi.
 
 ĉe unu fino de la ĉambro, sur grandegaj tronoj in-krustitaj per diamantoj, sidis Tan Kosis kaj lia kunre-gantino, ĉirkaŭataj de oficiroj kaj ŝtatranguloj. Antaŭ ili soldatoj flankis la navon, kaj dum mi rigardis, ĉe la malproksima fino, eniris procesio, kiu fine aliris ĝis la tronoj.
 
@@ -2720,10 +2708,7 @@ Li ne atendis por min demandi, kaj tuj pluraj gvardianoj kuregis al la plej prok
 
 Kisinte dekfoje mian amatinon, kaj ordoninte al Ula, kiu volis sekvi min, ke ĝi restu kaj gardu ŝin, mi saltis, laŭ mia malnova facilmoveco kaj forteco, al la altaj remparoj de la palaco. Post momento mi estis vojaĝanta al la celo de ĉiuj esperoj de Barsumo.
 
-Mi devis flugi malalte por akiri sufiĉan aeron por spiri, sed mi elektis rektan vojon super la fundo de la mortinta maro, kaj tiel devis esti nur unu-du metrojn super la tero. Mi veturis laŭ rapideco preskaŭ malsaniga. La vizaĝo de Deja Toris restis ĉiam antaŭ mi. Mi konsciis, ke se ne renoviĝos la aerprovizo, ŝi falos en la finan komaon antaŭ la morto. Forĵetinte al la ventoj ĉian ornamaĵon, ĉian superfluaĵon, ĉion krom motoro kaj kompaso, kaj forlasinte ĉian singardemon, mi kuŝis surventre laŭ-
-
-
-longe de la ferdeko, kun unu mano sur la gvidilo kaj la alia pusanta la rapidumilon al ĝia plejalto.
+Mi devis flugi malalte por akiri sufiĉan aeron por spiri, sed mi elektis rektan vojon super la fundo de la mortinta maro, kaj tiel devis esti nur unu-du metrojn super la tero. Mi veturis laŭ rapideco preskaŭ malsaniga. La vizaĝo de Deja Toris restis ĉiam antaŭ mi. Mi konsciis, ke se ne renoviĝos la aerprovizo, ŝi falos en la finan komaon antaŭ la morto. Forĵetinte al la ventoj ĉian ornamaĵon, ĉian superfluaĵon, ĉion krom motoro kaj kompaso, kaj forlasinte ĉian singardemon, mi kuŝis surventre laŭlonge de la ferdeko, kun unu mano sur la gvidilo kaj la alia pusanta la rapidumilon al ĝia plejalto.
 
 Unu horon antaŭ la mallumiĝo mi subite vidis la grandajn murojn de la atmosfera fabrikejo altantaj an-taŭ mi. Mi subite frapiĝis al la tero kaj trovis min antaŭ la pordeto, kiu detenas la vivrimedojn de la loĝantaro de tuta planedo. Apud la pordo granda aro da viroj estis la-borintaj por penetri la muregon, sed apenaŭ ili sukcesis fari cikatron sur la siliksimila surfaco, kaj nun ili plejparte kuŝis en la lasta dormo, nevekeblaj eĉ de aero. Kelkaj ankoraŭ estis konsciaj, kaj mi parolis al unu el ili.
 

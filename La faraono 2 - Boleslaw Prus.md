@@ -67,9 +67,7 @@ kreis … Kies spiro estas la eterna vivo kaj plenigas la mondon videblan kaj ne
 
 Kaj kiam la pordo fermiĝis, la pastro prenis Ramzeson je la
 
-mano. En la krepusko, inter grandegaj kolonoj de la vestiblo, li kondukis lin al la destinita por li ĉambro. Tio estis malgranda ĉelo, lumigata per peĉa torĉo. Sur la ŝtona planko ku-
-
-ŝis fasko de seka herbo, en angulo staris kruĉo kun akvo kaj
+mano. En la krepusko, inter grandegaj kolonoj de la vestiblo, li kondukis lin al la destinita por li ĉambro. Tio estis malgranda ĉelo, lumigata per peĉa torĉo. Sur la ŝtona planko kuŝis fasko de seka herbo, en angulo staris kruĉo kun akvo kaj
 
 apude hordea pano.
 
@@ -118,9 +116,7 @@ eniron en la templon.
 
 Li iris tien. ĉe la pordo regis mallumo, kaj ie malproksime
 
-brulis kelke da lampoj, kvazaŭ flugantaj en la aero. Post momento li ekvidis inter la eniro kaj la lumoj tutan densan ar-
-
-baron de dikaj kolonoj, kies suproj disfluis en la mallumo. Pli
+brulis kelke da lampoj, kvazaŭ flugantaj en la aero. Post momento li ekvidis inter la eniro kaj la lumoj tutan densan arbaron de dikaj kolonoj, kies suproj disfluis en la mallumo. Pli
 
 
 profunde, eble kelkcenton da paŝoj de li, oni povis vidi malklare la grandegajn piedojn de la sidanta diino kaj ŝiajn ma
@@ -155,9 +151,7 @@ La voĉoj en la komenco malklaraj, fariĝis pli kaj pli fortaj, kaj oni povis ja
 
 trinkas kaj kolektas riĉaĵojn … Ili efektive plenumas siajn devojn, eĉ nokte … Sed, ĉu tio utilos la statuon? …
 
-La princo ofte vidis, kiel la loĝantoj de fremda nomeso ĵetis koton sur la statuojn de la dioj de la limoj, kaj kiel la soldatoj de eksterlandaj regimentoj pafis en ilin el arkoj aŭ ŝton-
-
-ĵetiloj. Se tio ne ofendas la diojn, kredeble indiferentaj estas por ili la preĝoj kaj procesioj.
+La princo ofte vidis, kiel la loĝantoj de fremda nomeso ĵetis koton sur la statuojn de la dioj de la limoj, kaj kiel la soldatoj de eksterlandaj regimentoj pafis en ilin el arkoj aŭ ŝtonĵetiloj. Se tio ne ofendas la diojn, kredeble indiferentaj estas por ili la preĝoj kaj procesioj.
 
 1 Aŭtentika
 
@@ -277,9 +271,7 @@ Ramzes jam havis sufiĉe kaj ne pli frue ol post kelke da
 
 tagoj konsentis viziti la medicinan lernejon.
 
-Tio estis samtempe hospitalo, aŭ pli ĝuste granda ĝardeno, plena de arboj kaj bonodoraj herboj. La malsanuloj pasi-
-
-gis la tutajn tagojn en libera aero kaj suno, sur litoj, kiuj anstataŭ matracoj havis streĉitan tolon.
+Tio estis samtempe hospitalo, aŭ pli ĝuste granda ĝardeno, plena de arboj kaj bonodoraj herboj. La malsanuloj pasigis la tutajn tagojn en libera aero kaj suno, sur litoj, kiuj anstataŭ matracoj havis streĉitan tolon.
 
 Kiam la princo eniris, regis tie plej granda agado. Kelkaj
 
@@ -520,9 +512,7 @@ La melodia kaj trankvila voĉo de Pentuer frapis la princon.
 
 Li ie aŭdis jam ĉi tiun voĉon, en iaj neordinaraj cirkonstancoj … Sed kiam kaj kie? …
 
-En ĉiu okazo la pastro agrable impresis lin. Se li povus forgesi la kriojn de la homo, kiun oni surverŝis per bolanta pe-
-
-ĉo! …
+En ĉiu okazo la pastro agrable impresis lin. Se li povus forgesi la kriojn de la homo, kiun oni surverŝis per bolanta peĉo! …
 
 —Ni povas komenci — diris Mefres.
 
@@ -576,9 +566,7 @@ skribistojn kaj nomar˛ojn? Ah, Mefres kaj Mentezufis diris al li pri tio … Ce
 
 jaroj, kiam regis la plej glora kaj plej pia dinastio XIX, teba, kaj kio ĝi estas nun …
 
-Kiam la unua faraono de tiu dinastio, Ramen-pehuti Ramessu, prenis en sian manon la direktilon de la regno, la en-
-
-spezoj de la ŝtata trezorejo en greno, brutoj, biero feloj, me-taloj kaj diversaj produktoj atingis cent tridek mil talentojn.
+Kiam la unua faraono de tiu dinastio, Ramen-pehuti Ramessu, prenis en sian manon la direktilon de la regno, la enspezoj de la ŝtata trezorejo en greno, brutoj, biero feloj, me-taloj kaj diversaj produktoj atingis cent tridek mil talentojn.
 
 Se ekzistus nacio, kiu povus ŝanĝi al ni ĉion ĉi je oro, la faraono havus ĉiujare cent tridek tri mil minojn1 da oro. Kaj ĉar unu soldato povas porti sur la dorso 26 minojn da ŝarĝo, do
 
@@ -774,9 +762,7 @@ Sed ĉu oni diris al vi kial? … ĉar ekmankis kamparanoj, kiuj
 
 per la sitelo kaj plugilo batalis kontraŭ la dezerto, de la mateno ĝis la nokto. Fine, ĉu vi scias, kial ekmankis tiuj ĉi diaj laboristoj? … Kie ili malaperis? kio forpelis ilin el la lando? …
 
-La eksterlandaj militoj. Niaj militistoj venkadis la malamikojn, niaj faraonoj eternigis siajn nomojn ĝis la bordoj de Eŭ-
-
-frato, kaj niaj kamparanoj kvazaŭ brutoj portis post ili — nutraĵon, akvon kaj aliajn ŝarĝojn kaj miloj mortis survoje.
+La eksterlandaj militoj. Niaj militistoj venkadis la malamikojn, niaj faraonoj eternigis siajn nomojn ĝis la bordoj de Eŭfrato, kaj niaj kamparanoj kvazaŭ brutoj portis post ili — nutraĵon, akvon kaj aliajn ŝarĝojn kaj miloj mortis survoje.
 
 Pro tiuj ostoj, disĵetitaj sur la orientaj dezertoj, la okcidentaj sabloj englutis niajn terojn, kaj nun necesa estas grande-ga laboro de multaj generacioj por eltiri la nigran egiptan
 
@@ -794,10 +780,7 @@ laboro por elterigi Egipton kaj redoni al ĝi la riĉaĵojn, kiujn manĝegis la 
 
 ĉi planon? …
 
-Li ree iris dekkelkon da paŝoj antaŭen kaj post li la atentaj aŭskultantoj. De la tempo, kiam ekzistis Egipto, neniu an-24
-
-
-koraŭ desegnis tiel klare la malfeliĉojn de la lando, kvankam ĉiuj konis ilin.
+Li ree iris dekkelkon da paŝoj antaŭen kaj post li la atentaj aŭskultantoj. De la tempo, kiam ekzistis Egipto, neniu ankoraŭ desegnis tiel klare la malfeliĉojn de la lando, kvankam ĉiuj konis ilin.
 
 —En la tempoj de la XIX-a dinastio Egipto posedis ok milionojn da loĝantoj. Se ĉiu tiama viro, virino, maljunulo kaj infano ĵetus sur tiun ĉi placon unu fazeolon, ili formus tian figuron …
 
@@ -817,9 +800,7 @@ diversaj koloroj.
 
 —Vi vidas figuron, kiu ankaŭ havas tridek paŝojn da larĝo,
 
-sed nur kvardek da longo. Kial? i enhavas nur ses kvadratojn, ĉar la nuna Egipto ne posedas plu ok, sed nur ses mili-
-
-onojn da loĝantoj … Atentu ankaŭ, ke dum la antaŭa figuro
+sed nur kvardek da longo. Kial? i enhavas nur ses kvadratojn, ĉar la nuna Egipto ne posedas plu ok, sed nur ses milionojn da loĝantoj … Atentu ankaŭ, ke dum la antaŭa figuro
 
 konsistis ekskluzive el ruĝa fazeolo, en ĉi tiu estas grandegaj strioj de nigraj, flavaj kaj blankaj grajnoj. ĉar same kiel en nia armeo, en nia popolo troviĝas multaj eksterlanduloj: nigraj
 
@@ -1009,9 +990,7 @@ daŭrigis meze de la kolera silento de la pastroj:
 
 la oficistoj vojaĝas sur ĉevaloj aŭ en portiloj … Ili trinkas vinon kaj nur bonan vinon …
 
-Li ekfrapis la manojn kaj ree fariĝis movado. La kamparanoj komencis doni al la oficistoj: sakojn da greno, korbojn da fruktoj, vinon, bestojn … ĉi tiujn objektojn la oficistoj, kiel antaŭe, metis ĉe la trono, sed en multe malpli granda kvanto. Sur la reĝa etaĝo ne estis plu monteto da produktoj. Kon-
-
-traŭe la etaĝo de la oficistoj estis superŝutita …
+Li ekfrapis la manojn kaj ree fariĝis movado. La kamparanoj komencis doni al la oficistoj: sakojn da greno, korbojn da fruktoj, vinon, bestojn … ĉi tiujn objektojn la oficistoj, kiel antaŭe, metis ĉe la trono, sed en multe malpli granda kvanto. Sur la reĝa etaĝo ne estis plu monteto da produktoj. Kontraŭe la etaĝo de la oficistoj estis superŝutita …
 
 —Jen estas la nuna Egipto — diris Pentuer. — Mizeraj kamparanoj, riĉaj skribistoj, la trezorejo ne tiel plena kiel antaŭe.
 
@@ -1116,9 +1095,7 @@ realeco posedas neniajn multvalorajn ecojn: ĝi estas flava,
 
 peza; ne rustas, jen ĉio. Sed la homo ne povas sin vesti per
 
-oro, nek kvietigi la malsaton, aŭ soifon … Se mi posedus amason da oro, grandan kiel piramido, mi estus ĉe ĝi same mize-
-
-ra, kiel Libiano, erarvaganta en la okcidenta dezerto, kiam li ne havas daktilojn, nek akvon.
+oro, nek kvietigi la malsaton, aŭ soifon … Se mi posedus amason da oro, grandan kiel piramido, mi estus ĉe ĝi same mizera, kiel Libiano, erarvaganta en la okcidenta dezerto, kiam li ne havas daktilojn, nek akvon.
 
 Kaj rigardu, por peceto de tiu ĉi senutila aĵo Feniciano prenas pecon da tero, kiu povas nutri kaj vesti tridek du homojn, kaj krom tio li prenas ankaŭ ilin! … Dum tri jaroj li eksplua-tas la estaĵojn, kiuj scias kulturi, semi kaj rikolti, fari farunon kaj bieron, teksi vestojn, konstrui domojn, fabriki meblojn …
 
@@ -1151,13 +1128,9 @@ Pentuer ripozis momenton, poste li turnis sin al la princo.
 
 —De kelke da monatoj, — diris li — kun maltrankvilo vi
 
-demandas, dia servisto Ramzes: kial malĝrandiĝis la enspezoj de lia sankteco? La saĝo de la dioj montris al vi, ke malgrandiĝis ne nur la trezoroj, sed ankaŭ la armeo, kaj ke am-
+demandas, dia servisto Ramzes: kial malĝrandiĝis la enspezoj de lia sankteco? La saĝo de la dioj montris al vi, ke malgrandiĝis ne nur la trezoroj, sed ankaŭ la armeo, kaj ke ambaŭ ĉi tiuj fontoj de la reĝa potenco malgrandiĝados senĉese. Kaj tio finiĝos per plena ruino de la ŝtato, aŭ la ĉielo sendos al Egipto monar˛on, kiu haltigos la fluon de la malfeliĉoj, kiuj de kelke da jarcentoj superverŝas la patrujon.
 
-baŭ ĉi tiuj fontoj de la reĝa potenco malgrandiĝados senĉese. Kaj tio finiĝos per plena ruino de la ŝtato, aŭ la ĉielo sendos al Egipto monar˛on, kiu haltigos la fluon de la malfeliĉoj, kiuj de kelke da jarcentoj superverŝas la patrujon.
-
-La trezorejo de la faraonoj estis plena, kiam ni havis multe da tero kaj da loĝantoj. Oni do devas forŝiri de la dezerto la fruktodonajn terojn, kiujn ĝi englutis, kaj liberigi la popolon de la ŝarĝoj, kiuj malfortigas kaj malgrandigas la loĝan-
-
-taron.
+La trezorejo de la faraonoj estis plena, kiam ni havis multe da tero kaj da loĝantoj. Oni do devas forŝiri de la dezerto la fruktodonajn terojn, kiujn ĝi englutis, kaj liberigi la popolon de la ŝarĝoj, kiuj malfortigas kaj malgrandigas la loĝantaron.
 
 La pastroj ree komencis maltrankviliĝi de timo, ke Pentuer ne parolu duan fojon pri la skribistoj.
 
@@ -1170,9 +1143,7 @@ Memoru fine, ke Egipto portas sur sia brusto venenan serpenton …
 
 La ĉeestantoj aŭskultis kun atento kaj timo.
 
-—ĉi tiu serpento, kiu suĉas la sangon de la popolo, la riĉaĵojn de la nomar˛oj, la potencon de la faraono, estas Feni-
-
-cianoj! …
+—ĉi tiu serpento, kiu suĉas la sangon de la popolo, la riĉaĵojn de la nomar˛oj, la potencon de la faraono, estas Fenicianoj! …
 
 —For ilin! … — kriis la ĉeestantoj. — Oni devas nuligi ĉiujn ŝuldojn … Oni ne enlasu plu iliajn komercistojn kaj ŝipojn
 
@@ -1217,9 +1188,7 @@ grandegon de la malfeliĉoj, kaŭzataj de ĉi tiu popolo al la ŝta-to. La terur
 
 bankiero reprenis la ŝuldojn! …
 
-Sed la fakto, ke la princo sin trovis implikita kun la malhonesteco de Fenicianoj, alkondukis al stranga rezultato: Ram-
-
-zes ne volis pensi pri ili, kaj kiom da fojoj ekflamis en li kolero kontraŭ ĉi tiuj homoj, tiom da fojoj estingis ĝin la sento de la honto. ĉu li ne estis parte ilia kunulo?
+Sed la fakto, ke la princo sin trovis implikita kun la malhonesteco de Fenicianoj, alkondukis al stranga rezultato: Ramzes ne volis pensi pri ili, kaj kiom da fojoj ekflamis en li kolero kontraŭ ĉi tiuj homoj, tiom da fojoj estingis ĝin la sento de la honto. ĉu li ne estis parte ilia kunulo?
 
 Kontraŭe, la princo bone komprenis la gravecon de la malgrandiĝo de la teritorio kaj loĝantaro, kaj pri tio li precipe insistis en siaj meditoj.
 
@@ -1330,9 +1299,7 @@ la kelon kaj ĝemas per ĉiuj fortoj; por tio oni donas al mi ne malbonan manĝo
 
 metante fingron sur la lipojn. — Memoru, princo, kion vi promesis al mi, kaj pensu pri nia bolanta peĉo, kion vi volas …
 
-La rakonto ree ekscitis la princon. Li iom trankviliĝis, eksciinte, ke oni ne mortigis en la templo homon, sed samtem-
-
-pe revekiĝis en li ĉiuj antaŭaj suspektoj kontraŭ la pastroj …
+La rakonto ree ekscitis la princon. Li iom trankviliĝis, eksciinte, ke oni ne mortigis en la templo homon, sed samtempe revekiĝis en li ĉiuj antaŭaj suspektoj kontraŭ la pastroj …
 
 Ke ili trompas la simplulojn, pri tio li sciis. Li ja memoris de sia tempo en la lernejo, la procesion de la sankta bovo
 
@@ -1421,9 +1388,7 @@ La ĉirkaŭaĵo, kvankam ebena kaj unuforme distranĉita de
 
 la kanala reto, estis interesa. En la nomeso Habu vivis alia
 
-loĝantaro: ne enlandaj Egiptanoj, sed posteuloj de la batalemaj Hiksosoj, kiuj iam invadis Egipton kaj regis ĝin dum kel-
-
-ke da jarcentoj.
+loĝantaro: ne enlandaj Egiptanoj, sed posteuloj de la batalemaj Hiksosoj, kiuj iam invadis Egipton kaj regis ĝin dum kelke da jarcentoj.
 
 La veraj Egiptanoj malestimis ĉi tiun restaĵon de la forpelitaj venkintoj, sed Ramzes rigardis ilin kun plezuro. Ili estis viroj altaj, kun fiera mieno kaj vira energio en la vizaĝo. An-taŭ la princo kaj la oficiroj ili ne faladis sur la vizaĝon kiel Egiptanoj, rigardis la altrangulojn sen malbonvolo, sed ankaŭ sen timo. Ili ne havis ankaŭ dorsojn, kovritajn de cikatroj de la bastonoj; la skribistoj respektis ilin, sciante, ke batata Hiksos redonas la batojn kaj iafoje mortigas la persekutanton. Fi-ne Hiksosoj posedis la favoron de la faraono, ĉar ĉi tiu popolo liveris la plej bonajn militistojn.
 
@@ -1706,9 +1671,7 @@ Sed la bankiero kovris sian vizaĝon kaj ekploris.
 
 havon, vendu min kaj mian familion … Prenu ĉion, eĉ nian
 
-vivon … Sed cent talentoj … Kie mi trovus hodiaŭ tian riĉaĵon? … Nek en Egipto, nek en Fenicio … — diris li, ploregan-
-
-te.
+vivon … Sed cent talentoj … Kie mi trovus hodiaŭ tian riĉaĵon? … Nek en Egipto, nek en Fenicio … — diris li, ploregante.
 
 —ĉu Set ekposedis vin, Dagon! — ekridis la kronprinco. —
 
@@ -1774,9 +1737,7 @@ Hiram balancis la kapon.
 
 —La avo de via ekscelenco — diris li post pripenso — la
 
-eterne vivanta Ramesses-sa-Ptah honoris min per sia amikeco; mi konas ankaŭ lian sanktecon vian patron (li vivu eter-
-
-ne!) kaj mi eĉ provos prezenti al li mian respekton, se oni al-lasos min …
+eterne vivanta Ramesses-sa-Ptah honoris min per sia amikeco; mi konas ankaŭ lian sanktecon vian patron (li vivu eterne!) kaj mi eĉ provos prezenti al li mian respekton, se oni al-lasos min …
 
 —Kiel tia dubo? … — interrompis la princo.
 
@@ -1786,9 +1747,7 @@ aliajn ne allasas al la persono de la faraono, sed tio estas indiferenta … Via
 
 —Mi aŭskultas vin.
 
-—Kion tio signifas — diris malrapide Hiram — kion tio signifas, ke la kronprinco kaj vic-reĝo devas prunti cent talen-
-
-tojn, kiam al lia ŝtato oni ŝuldas pli ol cent mil talentojn? …
+—Kion tio signifas — diris malrapide Hiram — kion tio signifas, ke la kronprinco kaj vic-reĝo devas prunti cent talentojn, kiam al lia ŝtato oni ŝuldas pli ol cent mil talentojn? …
 
 —Kiu?
 
@@ -1800,9 +1759,7 @@ Ramzes mordis la lipojn; sur lia vivplena vizaĝo oni vidis
 
 senfortan koleron. Li mallevis la okulojn kaj silentis.
 
-—Tio do estas vera! … — eksopiris subite Hiram, fikse rigardante la vic-reĝon. — Tio do estas vera? … Malfeliĉa Feni-
-
-cio, sed ankaŭ Egipto …
+—Tio do estas vera! … — eksopiris subite Hiram, fikse rigardante la vic-reĝon. — Tio do estas vera? … Malfeliĉa Fenicio, sed ankaŭ Egipto …
 
 —Kion vi diras, via nobleco? — demandis la princo, sulkigante la brovojn. — Mi ne komprenas viajn plendojn …
 
@@ -1836,9 +1793,7 @@ tablon per la pugno. — Mi ne amas, kiam oni sin amuzas je
 
 mia kosto …
 
-—Mi diros, se via ekscelenco donos al mi grandan promeson, ke vi tion perfidos al neniu. Kvankam … mi ne povas kre-
-
-di, ke al vi, la kronprinco, oni ne sciigis …
+—Mi diros, se via ekscelenco donos al mi grandan promeson, ke vi tion perfidos al neniu. Kvankam … mi ne povas kredi, ke al vi, la kronprinco, oni ne sciigis …
 
 —Vi ne fidas al mi ? — demandis la princo kun miro.
 
@@ -1883,9 +1838,7 @@ La sango alfluis al la vizaĝo de la kronprinco.
 
 —Kun kiu ? … Kiuj pastroj? …
 
-—Kun la ĉefpastroąldea, Beroes, rajtigita de la reĝo Assar — respondis Hiram. — Kaj kiu de via flanko? … Mi ne po-
-
-vas diri tute certe, sed ŝajnas al mi, ke liaj ekscelencoj Herhor kaj Mefres kaj la sankta profeto Pentuer.
+—Kun la ĉefpastroąldea, Beroes, rajtigita de la reĝo Assar — respondis Hiram. — Kaj kiu de via flanko? … Mi ne povas diri tute certe, sed ŝajnas al mi, ke liaj ekscelencoj Herhor kaj Mefres kaj la sankta profeto Pentuer.
 
 La princo paliĝis.
 
@@ -1924,9 +1877,7 @@ Post momento de interna batalo li diris laŭte:
 
 —La pruvo estos — respondis Hiram. — En unu el la plej
 
-proksimaj tagoj venos Pi-Bast’on granda asiria sinjoro, Sargon, amiko de la reĝo Assar. Li veturas sub preteksto de pil-
-
-grimado al la templo de Astoret, li oferos donacojn al vi, princo, kaj al lia sankteco, kaj poste vi faros la traktaton … En la realeco vi nur sigelos tion, kion decidis la pastroj por la ruino de Fenicio kaj eble eĉ por via propra malfeliĉo …
+proksimaj tagoj venos Pi-Bast’on granda asiria sinjoro, Sargon, amiko de la reĝo Assar. Li veturas sub preteksto de pilgrimado al la templo de Astoret, li oferos donacojn al vi, princo, kaj al lia sankteco, kaj poste vi faros la traktaton … En la realeco vi nur sigelos tion, kion decidis la pastroj por la ruino de Fenicio kaj eble eĉ por via propra malfeliĉo …
 
 —Neniam! — diris la princo. — Kian kompenson Asirio
 
@@ -2101,9 +2052,7 @@ brulas batalo pri la vivo kaj morto. Pro kio? … Kompreneble,
 
 pro la influo kaj trezoroj. Hiram diris veron, ke se Fenicianoj forlasus Egipton, ĉiuj bienoj de la faraono, eĉ de la nomar˛oj kaj aristokrataro transirus en la manojn de la pastroj.
 
-Ramzes neniam amis la pastrojn kaj de longe sciis kaj vidis, ke la pli granda parto de Egipto apartenas al la pastroj, ke iliaj urboj estas la plej riĉaj, kampoj plej bone kulturataj, lo-
-
-ĝantaro kontenta. Li komprenis ankaŭ, ke la duono de iliaj
+Ramzes neniam amis la pastrojn kaj de longe sciis kaj vidis, ke la pli granda parto de Egipto apartenas al la pastroj, ke iliaj urboj estas la plej riĉaj, kampoj plej bone kulturataj, loĝantaro kontenta. Li komprenis ankaŭ, ke la duono de iliaj
 
 trezoroj savus la faraonon el la senĉesaj klopodoj kaj relevus lian povon.
 
@@ -2134,9 +2083,7 @@ akiri novajn tributojn.
 
 La princo apogis la kubutojn sur la tablo kaj kalkulis:
 
-”Oni ŝuldas al ni — pensis li — cent mil talentojn da tributoj … Hiram pensas, ke rabinte Babilonon kaj Ninivon, ni ko-
-
-lektus ducent mil, kune tricent mil per unu fojo. Per tia sumo oni povas pagi la kostojn de plej granda milito, kaj restos kiel profito kelkcento da miloj da sklavoj kaj cent mil talentoj da jara tributo de la venkitaj popoloj. Poste — finis la princo ni reguligus niajn kalkulojn kun la pastroj! …
+”Oni ŝuldas al ni — pensis li — cent mil talentojn da tributoj … Hiram pensas, ke rabinte Babilonon kaj Ninivon, ni kolektus ducent mil, kune tricent mil per unu fojo. Per tia sumo oni povas pagi la kostojn de plej granda milito, kaj restos kiel profito kelkcento da miloj da sklavoj kaj cent mil talentoj da jara tributo de la venkitaj popoloj. Poste — finis la princo ni reguligus niajn kalkulojn kun la pastroj! …
 
 Ramzes brulis de febro. Tamen venis al li konsidero:
 
@@ -2161,9 +2108,7 @@ princo. — Kaj kion li volas montri al mi en la templo de Astoret? … Ni vidos
 
 VI
 
-Hiram plenumis la promeson. ĉiutage en la princan palacon en Pi-Bast venis amasoj da sklavoj kaj longaj vi-
-
-coj da azenoj, portantaj: tritikon, hordeon, sekigitan viandon, teksaĵojn kaj vinon. Oron kaj multekostajn ŝtonojn alportis
+Hiram plenumis la promeson. ĉiutage en la princan palacon en Pi-Bast venis amasoj da sklavoj kaj longaj vicoj da azenoj, portantaj: tritikon, hordeon, sekigitan viandon, teksaĵojn kaj vinon. Oron kaj multekostajn ŝtonojn alportis
 
 feniciaj komercistoj sub kontrolo de la oficistoj de Hiram.
 
@@ -2183,17 +2128,13 @@ Festeno sekvis festenon, amuzaĵo amuzaĵon, malgraŭ la
 
 senhalte kreskanta varmego. La vic-reĝo, vidante la ĝeneralan
 
-ĝojon, mem estis kontenta. ĉagrenis lin nur unu cirkonstanco: la konduto de Mefres kaj de aliaj pastroj. La princo pen-
-
-sis, ke ĉi tiuj altranguloj riproĉos lin, ke li prenis tiel grandan prunton de Hiram, malgraŭ la admonoj ricevitaj en la templo.
+ĝojon, mem estis kontenta. ĉagrenis lin nur unu cirkonstanco: la konduto de Mefres kaj de aliaj pastroj. La princo pensis, ke ĉi tiuj altranguloj riproĉos lin, ke li prenis tiel grandan prunton de Hiram, malgraŭ la admonoj ricevitaj en la templo.
 
 Dume la sanktaj pastroj silentis kaj eĉ ne montris sin ĉe ia
 
 kortego.
 
-—Kion tio signifas — diris li foje al Tutmozis — ke la pastroj ne riproĉas nin? Tian lukson, kiel nun, ni neniam perme-
-
-sis al ni. La muziko sonas de la mateno ĝis la nokto, kaj ni
+—Kion tio signifas — diris li foje al Tutmozis — ke la pastroj ne riproĉas nin? Tian lukson, kiel nun, ni neniam permesis al ni. La muziko sonas de la mateno ĝis la nokto, kaj ni
 
 trinkas de la leviĝo de la suno kaj ekdormas kun virinoj en la brakoj aŭ kun kruĉo sub la kapo …
 
@@ -2228,9 +2169,7 @@ En lia juna animo, sub influo de la konstantaj intrigoj aŭ
 
 suspektoj pri intrigoj, komencis naskiĝi instinkto de la hipo-kriteco. Ramzes sentis, ke la pastroj tute ne suspektas, pri kio li parolis kun Hiram kaj kiajn planojn li ŝpinis en sia kapo. Por tiuj ĉi blindigitaj homoj sufiĉis, ke li amuziĝas, kaj ili konkludis, ke la regado restos en iliaj manoj.
 
-—La dioj tiel malklarigis ilian prudenton — diris al si Ramzes — ke ili eĉ ne demandas: kial Hiram donis al mi tiel grandan prunton? … Eble la ruza Feniciano sukcesis dormigi ili-
-
-ajn suspektemajn korojn? … Tiom pli bone! … Tiom pli bone!
+—La dioj tiel malklarigis ilian prudenton — diris al si Ramzes — ke ili eĉ ne demandas: kial Hiram donis al mi tiel grandan prunton? … Eble la ruza Feniciano sukcesis dormigi iliajn suspektemajn korojn? … Tiom pli bone! … Tiom pli bone!
 
 …
 
@@ -2316,9 +2255,7 @@ Hiram mallaŭte ridis.
 
 ĉu ne mirigis lin, ke neniu patrino, kies infanojn oni bruligis, ploris?
 
-—Vere li miris pro la indiferenteco de la virinoj, ĉiam pretaj verŝi larmojn eĉ super mortinta kokino. Tio pruvas gran-
-
-dan kruelecon de via popolo.
+—Vere li miris pro la indiferenteco de la virinoj, ĉiam pretaj verŝi larmojn eĉ super mortinta kokino. Tio pruvas grandan kruelecon de via popolo.
 
 La maljuna Feniciano balancis la kapon.
 
@@ -2406,13 +2343,9 @@ Pasis jam kelke da horoj post la subiro de la suno, sed la
 
 nokto estis luma, ĉar leviĝis la luno. La terura taga varmego cedis al la malvarmeto; en la pura aero ne estis plu la griza polvo, kiu tage venenis la spiradon kaj pikis la okulojn. Sur la blua ĉielo tie ĉi kaj tie brilis la steloj, kies lumo disfluis en la radioj de la luno.
 
-En la stratoj ĉesis la movado, sed la tegmentoj de ĉiuj domoj estis plenaj de amuziĝantaj homoj. ŝajnis, ke Pi-Bast es-
+En la stratoj ĉesis la movado, sed la tegmentoj de ĉiuj domoj estis plenaj de amuziĝantaj homoj. ŝajnis, ke Pi-Bast estas unu salono plenigita per muziko, kanto, rido kaj sonoj de pokaloj.
 
-tas unu salono plenigita per muziko, kanto, rido kaj sonoj de pokaloj.
-
-La princo kaj Feniciano iris rapide, ekster la urbon, elektante malpli lumigitajn stratojn. Malgraŭ tio, la homoj fes-
-
-tenantaj sur la terasoj, iafoje rimarkis ilin kaj invitis aŭ ŝutis florojn sur iliajn kapojn.
+La princo kaj Feniciano iris rapide, ekster la urbon, elektante malpli lumigitajn stratojn. Malgraŭ tio, la homoj festenantaj sur la terasoj, iafoje rimarkis ilin kaj invitis aŭ ŝutis florojn sur iliajn kapojn.
 
 —Noktaj vaguloj! — oni kriis de la tegmentoj. — Se vi ne
 
@@ -2434,9 +2367,7 @@ teraso 400 paŝojn longa, kiu kuŝis sur muro kelke da metroj
 
 alta, nigre kolorigita. ĉe la orienta flanko estis perono, al kiu kondukis du larĝaj ŝtuparoj. ĉe la aliaj flankoj staris turetoj, dek ĉe ĉiu; inter ĉiuj du turetoj estis kvin fenestroj.
 
-Proksimumie en la mezo de la teraso leviĝis konstruaĵo ankaŭ kvadrata, kies flankoj estis ducent paŝojn longaj. i ha-
-
-vis nur unu ŝtuparon, turojn ĉe la anguloj kaj estis de purpura koloro.
+Proksimumie en la mezo de la teraso leviĝis konstruaĵo ankaŭ kvadrata, kies flankoj estis ducent paŝojn longaj. i havis nur unu ŝtuparon, turojn ĉe la anguloj kaj estis de purpura koloro.
 
 
 Sur la plata tegmento de ĉi tiu konstruaĵo staris denove
@@ -2455,13 +2386,9 @@ sfinksoj, aŭ asiriaj flugilaj bovoj kun homaj kapoj.
 
 La vic-reĝo kun plezuro rigardis la konstruaĵon, kiu en la
 
-lumo de la luno, sur la fono de la folioriĉaj kreskaĵoj havis ĉarman aspekton. i estis konstruita en la stiloąldea kaj tute diferencis de la egiptaj temploj, unue per la sistemo de la etaĝoj, due per la vertikalaj muroj. ĉe Egiptanoj ĉiu grava kon-
+lumo de la luno, sur la fono de la folioriĉaj kreskaĵoj havis ĉarman aspekton. i estis konstruita en la stiloąldea kaj tute diferencis de la egiptaj temploj, unue per la sistemo de la etaĝoj, due per la vertikalaj muroj. ĉe Egiptanoj ĉiu grava konstruaĵo havis deklivajn murojn, kvazaŭ kuniĝantajn supren.
 
-struaĵo havis deklivajn murojn, kvazaŭ kuniĝantajn supren.
-
-La ĝardeno ne estis malplena. En diversaj punktoj oni vidis malgrandajn domojn kaj palacojn, brilis lumoj, sonis kan-
-
-toj kaj muziko. Inter la arboj, de tempo al tempo glitis ombro de ama paro.
+La ĝardeno ne estis malplena. En diversaj punktoj oni vidis malgrandajn domojn kaj palacojn, brilis lumoj, sonis kantoj kaj muziko. Inter la arboj, de tempo al tempo glitis ombro de ama paro.
 
 Subite proksimiĝis al ili maljuna pastro; li interparolis kel-ke da vortoj kun Hiram kaj profunde sin klininte antaŭ la
 
@@ -2510,13 +2437,9 @@ Li ridis, sed li estis malĝoja. Oni ne scias kial li kompatis ĉi tiun nekonata
 
 tombon.
 
-—Mi imagas Tutmozison, se oni nomus lin pastrino de Astoret! … Kompatinda, li devus morti, antaŭ ol unu lampo for-
+—Mi imagas Tutmozison, se oni nomus lin pastrino de Astoret! … Kompatinda, li devus morti, antaŭ ol unu lampo forbrulus antaŭ la diino …
 
-brulus antaŭ la diino …
-
-En la sama momento antaŭ la palaco eksonis fluto kaj ludis melankolian melodion, kiun akompanis voĉoj de kantan-
-
-taj virinoj.
+En la sama momento antaŭ la palaco eksonis fluto kaj ludis melankolian melodion, kiun akompanis voĉoj de kantantaj virinoj.
 
 
 —Ahaa! … Ahaa! … — kantis la virinoj, kvazaŭ lulante infanon.
@@ -2599,9 +2522,7 @@ eniro staris flugilaj figuroj de homoj kun bovaj kapoj, sur kies vizaĝoj regis 
 
 barbojn, plektitajn en malgrandajn harligojn.
 
-La interno de la templo estis nigra, kiel la plej nigra nokto; en la mallumon penetris nur blankaj strioj de la luna lu-
-
-mo, eniranta tra mallarĝaj, sed altaj fenestroj.
+La interno de la templo estis nigra, kiel la plej nigra nokto; en la mallumon penetris nur blankaj strioj de la luna lumo, eniranta tra mallarĝaj, sed altaj fenestroj.
 
 En la mezo brulis du lampoj, antaŭ la statuo de la diino
 
@@ -2644,9 +2565,7 @@ La princo sin turnis posten kaj ŝtoniĝis. Kelke da paŝoj de
 
 li, en la luma strio staris belega homo, tute simila al li. La samaj okuloj, — vizaĝo, junula barbo, la sama kresko, movoj kaj vestoj …
 
-Unu momenton la princo pensis, ke li staras antaŭ ia grandega spegulo, kian ne posedis eĉ la faraono. Sed tuj li kon-
-
-vinkiĝis, ke lia samulo ne estas bildo, sed vivanta homo.
+Unu momenton la princo pensis, ke li staras antaŭ ia grandega spegulo, kian ne posedis eĉ la faraono. Sed tuj li konvinkiĝis, ke lia samulo ne estas bildo, sed vivanta homo.
 
 En ĉi tiu momento li eksentis kison sur la kolo. Li ree sin
 
@@ -2726,9 +2645,7 @@ serpenton …
 
 —La kolero de la dioj estas pli terura …
 
-ŝi elŝiris sin kaj malaperis en la ombroj de la templo. Ramzes sin ĵetis post ŝi, sed subite li haltis. La tutan templon, inter la altaro kaj li, plenigis grandega fajra flamo, en kiu komencis sin montri monstraj figuroj: grandegaj vespertoj, ram-
-
-paĵoj kun homaj vizaĝoj, ombroj …
+ŝi elŝiris sin kaj malaperis en la ombroj de la templo. Ramzes sin ĵetis post ŝi, sed subite li haltis. La tutan templon, inter la altaro kaj li, plenigis grandega fajra flamo, en kiu komencis sin montri monstraj figuroj: grandegaj vespertoj, rampaĵoj kun homaj vizaĝoj, ombroj …
 
 La flamo iris rekte al li tra la tuta larĝo de la konstruaĵo.
 
@@ -2851,9 +2768,7 @@ Kaj li ree profundiĝis en medito, kiu eĉ komencis maltrankviligi Tutmozison.
 
 ”Jes, ili estas saĝaj! — pensis Ramzes. — Ke ili trompas la
 
-popolon eĉ per malspritaj rimedoj, pri tio mi sciis. La kompatinda sankta Apis! … Kiom da pikoj li ricevas dum la pro-
-
-cesio, kiam la kamparanoj kuŝas antaŭ li sur la ventroj … Sed ke ili trompas min, al tio mi ne kredus … La voĉoj de dioj, nevideblaj manoj, homo martirata per bolanta peĉo, tio estis
+popolon eĉ per malspritaj rimedoj, pri tio mi sciis. La kompatinda sankta Apis! … Kiom da pikoj li ricevas dum la procesio, kiam la kamparanoj kuŝas antaŭ li sur la ventroj … Sed ke ili trompas min, al tio mi ne kredus … La voĉoj de dioj, nevideblaj manoj, homo martirata per bolanta peĉo, tio estis
 
 nur antaŭludoj! … Poste venis la kanto de Pentuer: pri la malgrandiĝo de la loĝantaro kaj teritorio, pri la oficistoj, Fenicianoj, kaj ĉio por fari al mi la militon abomena …”
 
@@ -3005,9 +2920,7 @@ en Pi-Bast, sed en ĉiu urbo naskiĝis modo trakuri la stratojn kun torĉoj, muz
 
 ĉar Egiptanoj havis grandan inklinon al diboĉoj, ĉiu, kiu ajn vivis, amuziĝis.
 
-Dum la tuta ĉeesto de Ramzes en la templo de Hator, Fenicianoj, kvazaŭ kaptitaj de panika timo, pasigis la tagojn pre-
-
-ĝante kaj rifuzis la krediton al ĉiuj. Sed post la interparolado de Hiram kun la vic-reĝo la pieco kaj singardemo subite forlasis Fenicianojn; kaj ili komencis pruntedoni al la egiptaj sinjoroj pli malavare, ol iam ajn.
+Dum la tuta ĉeesto de Ramzes en la templo de Hator, Fenicianoj, kvazaŭ kaptitaj de panika timo, pasigis la tagojn preĝante kaj rifuzis la krediton al ĉiuj. Sed post la interparolado de Hiram kun la vic-reĝo la pieco kaj singardemo subite forlasis Fenicianojn; kaj ili komencis pruntedoni al la egiptaj sinjoroj pli malavare, ol iam ajn.
 
 La plej aĝaj homoj ne memoris iam en Malsupra Egipto
 
@@ -3057,9 +2970,7 @@ Jen kial de dek tagoj, preskaŭ ĉiuvespere, li venis en la ĝar-denojn de la di
 
 Foje vespere, trinkinte multe da vino dum la festeno en sia
 
-palaco, Ramzes elglitis kun firma decido. Li diris al si, ke hodiaŭ li eniros en la loĝejon de Kama, kaj ŝiaj adorantoj kan-
-
-tu sub ŝiaj fenestroj.
+palaco, Ramzes elglitis kun firma decido. Li diris al si, ke hodiaŭ li eniros en la loĝejon de Kama, kaj ŝiaj adorantoj kantu sub ŝiaj fenestroj.
 
 Li paŝis rapide tra la urbo, sed en la ĝardenoj apartenantaj al la templo li malrapidigis la paŝojn, ĉar ree li eksentis honton.
 
@@ -3093,9 +3004,7 @@ kaskojn.
 
 Inter la bestoj maltrankvilaj kaj preskaŭ sovaĝaj, iris kaj
 
-revenis kelkdeko da homoj, kiajn Ramzes vidis neniam antaŭe. Unuj portis longajn vestojn el maldelikata drapo, lon-
-
-gajn barbojn, pintajn ĉapojn kun kufoj sur la oreloj; aliaj mallongajn surtutojn kaj pantalonojn, kelkaj botojn kun tibiingoj.
+revenis kelkdeko da homoj, kiajn Ramzes vidis neniam antaŭe. Unuj portis longajn vestojn el maldelikata drapo, longajn barbojn, pintajn ĉapojn kun kufoj sur la oreloj; aliaj mallongajn surtutojn kaj pantalonojn, kelkaj botojn kun tibiingoj.
 
 ĉiuj estis armitaj per glavoj, arkoj kaj lancoj.
 
@@ -3186,9 +3095,7 @@ ke tio estis nur ludoj. Nur hodiaŭ mi scias, kio estas la mala-mo, kiam mi ekvi
 
 —Bagatelo Fenicianoj! … — daŭrigis la princo kvazaŭ al si
 
-mem. — Feniciano, Filistino, Saŝu, Libiano, eĉ Etiopiano, estas kvazaŭ membroj de nia familio. Kiam ili ne pagas tribu-
-
-tojn, ni koleras kontraŭ ili, kiam ili pagis, ni forgesas …
+mem. — Feniciano, Filistino, Saŝu, Libiano, eĉ Etiopiano, estas kvazaŭ membroj de nia familio. Kiam ili ne pagas tributojn, ni koleras kontraŭ ili, kiam ili pagis, ni forgesas …
 
 Sed Asiriano estas io fremda, tiel malamika, ke … Mi ne
 
@@ -3360,10 +3267,7 @@ Kiam ŝi foriris, nova fluo de pensoj ekregis lin.
 
 estas homo, ili povas doni lin al mi kiel multvaloran donacon, kaj mi farus miraklojn, kiajn oni eble neniam vidis en Egipto. La faraono loĝas en Memfiso kaj samtempe montras sin
 
-en Teboj aŭ Tanis! … La faraono marŝas kun la armeo Babilonon, Asirianoj tien kolektas la ĉefajn fortojn, kaj samtem-
-
-
-pe la faraono kun alia armeo prenas Ninivon … Mi pensas, ke
+en Teboj aŭ Tanis! … La faraono marŝas kun la armeo Babilonon, Asirianoj tien kolektas la ĉefajn fortojn, kaj samtempe la faraono kun alia armeo prenas Ninivon … Mi pensas, ke
 
 Asirianoj estus tre mirigitaj per tia okazo …
 
@@ -3399,17 +3303,13 @@ leteron:
 
 ”De la alveno de Asirianoj en la urbon Pi-Bast la kronprinco estas ekscitita, kaj lia kortego havas batalemajn inklinojn.
 
-Ili trinkas kaj ludas ostojn kiel antaŭe, sed ĉiuj forĵetis delikatajn vestojn kaj perukojn kaj malgraŭ la terura varmego por-
-
-tas soldatajn kufojn kaj kamizolojn.
+Ili trinkas kaj ludas ostojn kiel antaŭe, sed ĉiuj forĵetis delikatajn vestojn kaj perukojn kaj malgraŭ la terura varmego portas soldatajn kufojn kaj kamizolojn.
 
 Mi timas, ke tia arma preteco povas ofendi la noblan Sargonon.”
 
 Herhor tuj respondis:
 
-”Ne malutilas, ke nia viriniĝinta nobelularo ekamis la militajn aferojn, en la tempo kiam venis Asirianoj: ili havos pli bonan opinion pri ni. La plej nobla vic-reĝo, inspirita kredeble de la dioj, divenis, ke ĝuste nun oni devas sonorigi la glavojn, kiam ni havas ĉe ni la senditojn de tiel batalema popo-
-
-lo.
+”Ne malutilas, ke nia viriniĝinta nobelularo ekamis la militajn aferojn, en la tempo kiam venis Asirianoj: ili havos pli bonan opinion pri ni. La plej nobla vic-reĝo, inspirita kredeble de la dioj, divenis, ke ĝuste nun oni devas sonorigi la glavojn, kiam ni havas ĉe ni la senditojn de tiel batalema popolo.
 
 Mi estas certa, ke tiu ĉi brava konduto de nia junularo igos
 
@@ -3515,9 +3415,7 @@ Dume en la areno spektaklo sekvis spektaklon. Aperis unuj
 
 post aliaj: gimnastikistoj, dresistoj de serpentoj, dancistoj, ĵonglistoj kaj arlekenoj; ĉiujn akceptis la publiko per laŭtaj krioj.
 
-Sed la vicreĝo estis malgaja. En lia animo revekiĝis la pasioj, dormigitaj por unu momento: malamo al Asirianoj kaj ĵa-
-
-luzo pro Kama.
+Sed la vicreĝo estis malgaja. En lia animo revekiĝis la pasioj, dormigitaj por unu momento: malamo al Asirianoj kaj ĵaluzo pro Kama.
 
 
 ”Kiel povas ĉi tiu virino — pensis li — amindumi tiun ĉi
@@ -3685,9 +3583,7 @@ La ĝardeno de Astarte estis preskaŭ malplena, precipe ĉirkaŭ la domo de la p
 
 ĝi apenaŭ kelke da lumoj.
 
-Kiam la princo nekuraĝe ekfrapis, la pastrino mem malfermis al li. En la malluma vestiblo ŝi kisis liajn manojn, mur-
-
-muretante, ke ŝi estus mortinta, se li tiam en la cirko estus vundita de la furioza besto.
+Kiam la princo nekuraĝe ekfrapis, la pastrino mem malfermis al li. En la malluma vestiblo ŝi kisis liajn manojn, murmuretante, ke ŝi estus mortinta, se li tiam en la cirko estus vundita de la furioza besto.
 
 —Sed nun vi devas esti trankvila, de la momento kiam savis min via amanto …
 
@@ -3721,9 +3617,7 @@ malbenon? … Vi, pastrino, kiu gardas la fajron ĉe la altaro de Astarte kaj su
 
 —Aŭskultu min, sinjoro — respondis ŝi, viŝante la larmojn
 
-— kaj kondamnu, se mi tion meritas. Sargon volas min preni kiel edzinon kiel unuan edzinon. Laŭ nia regularo, pastri-
-
-no en tre esceptaj okazoj povas fariĝi edzino, sed nur de viro de reĝa sango. Sargon estas boparenco de la reĝo Assar …
+— kaj kondamnu, se mi tion meritas. Sargon volas min preni kiel edzinon kiel unuan edzinon. Laŭ nia regularo, pastrino en tre esceptaj okazoj povas fariĝi edzino, sed nur de viro de reĝa sango. Sargon estas boparenco de la reĝo Assar …
 
 —Kaj vi edziniĝos kun li? …
 
@@ -4018,9 +3912,7 @@ Li bruligis parfumojn antaŭ la statuo de Amon kaj ornamis
 
 ĝin per freŝaj floroj. Poste li sidiĝis ĉe la fenestro.
 
-En la korto blekis paro da ĉevaloj, jungitaj al skulptita kaleŝo. En alia loko aro da homoj kun lancoj kaj retoj trankvi-
-
-ligis ĉashundojn, kiuj brulis de deziro kuri al la ĉaso. Antaŭ la grenejo skribisto akceptis grenon de terkulturistoj, antaŭ la stalo alia skribisto akceptis kalkulojn de estro de paŝtistoj.
+En la korto blekis paro da ĉevaloj, jungitaj al skulptita kaleŝo. En alia loko aro da homoj kun lancoj kaj retoj trankviligis ĉashundojn, kiuj brulis de deziro kuri al la ĉaso. Antaŭ la grenejo skribisto akceptis grenon de terkulturistoj, antaŭ la stalo alia skribisto akceptis kalkulojn de estro de paŝtistoj.
 
 En malproksimo oni vidis olivan arbaron, altaĵon kovritan
 
@@ -4053,9 +3945,7 @@ terdomo. Kaj kiel bele mi kalkulis al li: kiom da kokinaj ovoj li ricevos por se
 
 Li ekrigardis ree en la angulon. La figuro kovrita per la vualo ree eksopiris.
 
-—Mi dezirus scii, — diris al si la skribisto — kial mia amiko Amon malpermesis al mi tuŝi ĉi tiun malgrandan objek-
-
-ton, kiu staras tie en la angulo? Estas vero, ke por tia riĉaĵo li havis rajton meti kondiĉojn, sed mi ne farus tion al li. ĉar se la tuta palaco estas mia propraĵo, se mi povas uzi ĉion en ĝi, kial mi ne povus tuŝi tion?
+—Mi dezirus scii, — diris al si la skribisto — kial mia amiko Amon malpermesis al mi tuŝi ĉi tiun malgrandan objekton, kiu staras tie en la angulo? Estas vero, ke por tia riĉaĵo li havis rajton meti kondiĉojn, sed mi ne farus tion al li. ĉar se la tuta palaco estas mia propraĵo, se mi povas uzi ĉion en ĝi, kial mi ne povus tuŝi tion?
 
 Oni diras tiel: malpermesite estas tuŝi! Sed estas permesite vidi!
 
@@ -4211,9 +4101,7 @@ mi sufokus vin, se vi fariĝus amatino …
 
 —Kies? …
 
-—ĉu mi scias? … Verŝajne de ambaŭ: de la maljuna Asiriano kaj de la princido, al kiu mi frakasos la kapon, se li vagados ĉi tie … Princo! … Li havas ĉiujn virinojn de la tuta Egip-to … kaj li deziras ankoraŭ fremdajn pastrinojn … La pastri-
-
-noj estas por la pastroj, ne por la fremduloj …
+—ĉu mi scias? … Verŝajne de ambaŭ: de la maljuna Asiriano kaj de la princido, al kiu mi frakasos la kapon, se li vagados ĉi tie … Princo! … Li havas ĉiujn virinojn de la tuta Egip-to … kaj li deziras ankoraŭ fremdajn pastrinojn … La pastrinoj estas por la pastroj, ne por la fremduloj …
 
 —Kaj vi, ĉu vi ne estas fremda por ni? — diris ŝi fiere.
 
@@ -4233,9 +4121,7 @@ Io sorĉa devis esti en ŝia tuŝo, ĉar la Greko tuj trankviliĝis kaj komencis
 
 —Aŭskultu, Kama. Baldaŭ en Sebenika golfo albordiĝos
 
-ŝipo, direktata de mia frato. Penu aranĝi, ke la ĉefpastro sen-du vin en la urbon Pi-uto, de kie ni fine forkuros en la nordan Grekujon, en tian lokon, kiu ne vidis ankoraŭ Fenicia-
-
-nojn …
+ŝipo, direktata de mia frato. Penu aranĝi, ke la ĉefpastro sen-du vin en la urbon Pi-uto, de kie ni fine forkuros en la nordan Grekujon, en tian lokon, kiu ne vidis ankoraŭ Fenicianojn …
 
 —i ekvidos ilin, se mi kaŝos min tien — interrompis la
 
@@ -4371,17 +4257,13 @@ de sia templo! … Kama apartenos al mi … Ili tro bezonas min
 
 … Ili ne volos altiri sur sin mian koleron …”
 
-Post kelke da tagoj venis al la princo la sankta pastro Mentezufis, la helpanto de la nobla Herhor en la milita ministre-jo. Ramzes, rigardante la palan vizaĝon kaj mallevitajn oku-
-
-lojn de la profeto, divenis, ke ankaŭ li jam scias pri la Fenicianino. Eble eĉ de sia pastra vidpunkto li volos riproĉi lin. Sed Mentezufis ĉi tiun fojon ne tuŝis la korajn aferojn de la princo.
+Post kelke da tagoj venis al la princo la sankta pastro Mentezufis, la helpanto de la nobla Herhor en la milita ministre-jo. Ramzes, rigardante la palan vizaĝon kaj mallevitajn okulojn de la profeto, divenis, ke ankaŭ li jam scias pri la Fenicianino. Eble eĉ de sia pastra vidpunkto li volos riproĉi lin. Sed Mentezufis ĉi tiun fojon ne tuŝis la korajn aferojn de la princo.
 
 Kun oficiala mieno salutinte la princon, la profeto sidiĝis
 
 sur la montrita al li loko kaj diris:
 
-—El la memfisa palaco de la sinjoro de la eterneco oni sciigis al mi, ke en la lasta tempo venis Pi-Baston la grandaąl-
-
-dea pastro Istubar, la kortega astrologo kaj konsilisto de la nobla reĝo Assar.
+—El la memfisa palaco de la sinjoro de la eterneco oni sciigis al mi, ke en la lasta tempo venis Pi-Baston la grandaąldea pastro Istubar, la kortega astrologo kaj konsilisto de la nobla reĝo Assar.
 
 La princo volis suflori al Mentezufis la celon de la vojaĝo
 
@@ -4605,9 +4487,7 @@ dek jaroj la malbonaj steloj ŝanĝiĝos, li maturiĝos kaj frakasos Asirion. De
 
 Nur ne ridindigu sin nia juna homo per siaj noktaj promenoj al la fenicia pastrino! … Se oni vidus lin en la ĝardeno de Astarte, la popolo povus kredi, ke la kronprinco klinas sian
 
-orelon al la fenicia kredo … Malsupra Egipto estas jam preskaŭ preta forlasi la malnovajn diojn … Kia miksaĵo de naci-
-
-oj! …”
+orelon al la fenicia kredo … Malsupra Egipto estas jam preskaŭ preta forlasi la malnovajn diojn … Kia miksaĵo de nacioj! …”
 
 Post kelke da tagoj la nobla Sargon oficiale sciigis al la
 
@@ -4644,9 +4524,7 @@ Kama, aŭskultante liajn opiniojn, de rido mordis la lipojn,
 
 kaj li daŭrigis:
 
-—Sed se vi veturos kun mi Ninivon, vi fariĝos granda sinjorino. Mi donos al vi palacon, portilon, servistinojn kaj sklavojn. Dum unu monato vi verŝos sur vin pli multe da parfu-
-
-moj, ol vi oferas ĉi tie dum la tuta jaro al la diino. Kaj kiu scias
+—Sed se vi veturos kun mi Ninivon, vi fariĝos granda sinjorino. Mi donos al vi palacon, portilon, servistinojn kaj sklavojn. Dum unu monato vi verŝos sur vin pli multe da parfumoj, ol vi oferas ĉi tie dum la tuta jaro al la diino. Kaj kiu scias
 
 — konkludis li — eble vi plaĉos al la reĝo Assar, kaj li volos preni vin en sian haremon? En tia okazo vi estus feliĉa, kaj mi rericevus ĉion, kion mi elspezos por vi.
 
@@ -4848,9 +4726,7 @@ plej diversaj skulptitaj ĉevaloj. Sargon forpuŝis unu muron de la modelo, kaj 
 
 objektoj. Plej grandan miregon kaŭzis la aŭdienca salono, kie estis malgrandaj figuroj, prezentantaj la reĝon sur alta trono, liajn korteganojn, soldatojn kaj tributanojn, kiuj honoris lin.
 
-La tuta modelo havis la longon de du homoj, kaj alton preskaŭ de homa kresko. Egiptanoj murmuretis, ke ĉi tiu dona-
-
-co de la reĝo Assar valoras cent kvindek talentojn.
+La tuta modelo havis la longon de du homoj, kaj alton preskaŭ de homa kresko. Egiptanoj murmuretis, ke ĉi tiu donaco de la reĝo Assar valoras cent kvindek talentojn.
 
 Kiam oni forportis la pakaĵojn, la vic-reĝo invitis ambaŭ
 
@@ -4906,9 +4782,7 @@ Tiu aŭ alia el la junaj sinjoroj kuraĝis demandi la kronprincon: kion li pensa
 
 —Estas klare — daŭrigis murmureti la sinjoroj — ke la dinastio estas sub la povo de la pastroj, ĝi ne konfidas al la aristokrataro, kaj Egipton minacas grandaj malfeliĉoj …
 
-La mallaŭta kolero rapide aliiĝis en mallaŭtajn interkonsiliĝojn, kiuj eĉ similis konspiron. Sed kvankam tre multaj per-
-
-sonoj partoprenis en ĝi, la tro memfida aŭ blindigita pastraro sciis nenion; Sargon, kvankam li antaŭsentis malamon,
+La mallaŭta kolero rapide aliiĝis en mallaŭtajn interkonsiliĝojn, kiuj eĉ similis konspiron. Sed kvankam tre multaj personoj partoprenis en ĝi, la tro memfida aŭ blindigita pastraro sciis nenion; Sargon, kvankam li antaŭsentis malamon,
 
 opiniis tion ne grava.
 
@@ -4943,9 +4817,7 @@ La princo ekmiris.
 
 Ili eliris en apartan ĉambron.
 
-—ĉu vi scias, sinjoro — diris la ekscitita pastro — kio okazis, eble antaŭ unu horo. Lian ekscelencon Sargonon iuj ju-
-
-nuloj atakis kaj batis per bastonoj …
+—ĉu vi scias, sinjoro — diris la ekscitita pastro — kio okazis, eble antaŭ unu horo. Lian ekscelencon Sargonon iuj junuloj atakis kaj batis per bastonoj …
 
 —Kiuj? … Kie? …
 
@@ -5090,9 +4962,7 @@ La trankvila Istubar tradukis ĉion al la princo, vorton post
 
 vorto. La princo respondis kun vere reĝa memrespekto:
 
-—Vi eraris, Sargon. Se ne tio, ke vi mem konfesis vian kulpon, mi tuj ordonus kalkuli sur via dorso kvindek bastonba-
-
-tojn, por ke vi memoru, ke tiaj kiel mi, ne atakas are unu homon, nek nokte.
+—Vi eraris, Sargon. Se ne tio, ke vi mem konfesis vian kulpon, mi tuj ordonus kalkuli sur via dorso kvindek bastonbatojn, por ke vi memoru, ke tiaj kiel mi, ne atakas are unu homon, nek nokte.
 
 Istubar ne finis ankoraŭ la tradukon de la respondo, kiam
 
@@ -5112,9 +4982,7 @@ La princo daŭrigis:
 
 al Istubar.
 
-—Sed kvankam la malbela ago ne estis farita per mia kulpo, nek de miaj korteganoj, tamen mi sentas la devon kvie-
-
-tigi vian koleron kontraŭ la urbo, en kiu oni akceptis vin tiel malrespekte. Jen kial mi persone vizitis vian dormoĉambron,
+—Sed kvankam la malbela ago ne estis farita per mia kulpo, nek de miaj korteganoj, tamen mi sentas la devon kvietigi vian koleron kontraŭ la urbo, en kiu oni akceptis vin tiel malrespekte. Jen kial mi persone vizitis vian dormoĉambron,
 
 jen kial mi malfermas por vi mian domon en ĉiu tempo, kiam
 
@@ -5282,9 +5150,7 @@ respondis Mentezufis.
 
 —Faru tion, via honoro.
 
-Efektive, en la sekvinta tago ambaŭ pastroj, kun tre seriozaj mienoj, venis al la kronprinco, petante pri intima inter-
-
-parolado.
+Efektive, en la sekvinta tago ambaŭ pastroj, kun tre seriozaj mienoj, venis al la kronprinco, petante pri intima interparolado.
 
 —Kio okazis? — demandis la princo — ĉu ree Sargon faris
 
@@ -5378,9 +5244,7 @@ ekscelenco opinias utila por la ŝtato? … Kie ni devas serĉi
 
 konsilojn? …
 
-—Kaj por kio servas la plej alta konsilantaro? … — demandis Ramzes, ŝajnigante nun koleron. — Vi diras, ke ĝi konsis-
-
-tas sole el saĝuloj … Ili do prenu sur sian respondecon traktaton, kiun mi opinias malhonoro kaj pereo de Egipto …
+—Kaj por kio servas la plej alta konsilantaro? … — demandis Ramzes, ŝajnigante nun koleron. — Vi diras, ke ĝi konsistas sole el saĝuloj … Ili do prenu sur sian respondecon traktaton, kiun mi opinias malhonoro kaj pereo de Egipto …
 
 —De kie vi scias, princo, — respondis Mentezufis — ke ĝuste tiel ne agis via dia patro? …
 
@@ -5446,9 +5310,7 @@ potencon … Kaj ĉion ĉi detruos la pastroj, per kelke da arĝentaj ladoj, kov
 
 Aŭskultinte la plendojn de la princo, Tutmozis leviĝis de la
 
-seĝo, atente trarigardis la najbarajn ĉambrojn, ĉu iu ne aŭskultas ilin, poste ree sidiĝis apud Ramzes kaj komencis mur-
-
-mureti:
+seĝo, atente trarigardis la najbarajn ĉambrojn, ĉu iu ne aŭskultas ilin, poste ree sidiĝis apud Ramzes kaj komencis murmureti:
 
 —Kuraĝon, sinjoro! Laŭ miaj scioj, la tuta aristokrataro,
 
@@ -5559,9 +5421,7 @@ Aliflanke Ramzes ne suspektis, ke la pastroj, eĉ farante tiel malhonoran trakta
 
 Ne, ili ne estis perfiduloj, sed maldiligentaj altranguloj. Al ili plaĉas la paco, ĉar la milito pligrandigus la povon de la faraono, kaj ilin ĝi devigus fari grandajn elspezojn.
 
-Kaj tial la juna princo, malgraŭ la manko de sperto, komprenis, ke li devas esti singarda, ne rapidi, neniun kondam-
-
-ni, sed ankaŭ al neniu tro konfidi. Li jam decidis militon kontraŭ Asirio, ne tial ke deziris ĝin la nobeluloj kaj Fenicianoj, sed ĉar Egipto bezonis trezorojn kaj sklavojn.
+Kaj tial la juna princo, malgraŭ la manko de sperto, komprenis, ke li devas esti singarda, ne rapidi, neniun kondamni, sed ankaŭ al neniu tro konfidi. Li jam decidis militon kontraŭ Asirio, ne tial ke deziris ĝin la nobeluloj kaj Fenicianoj, sed ĉar Egipto bezonis trezorojn kaj sklavojn.
 
 Sed decidinte la militon, li volis agi prudente. Li volis iom post iom konvinki la pastrojn, kaj nur en okazo de ilia kontraŭstaro, frakasi ilin per la armeo kaj nobelularo.
 
@@ -5633,9 +5493,7 @@ prezon … Ili rabos la vunditojn kaj mortintojn de ambaŭ kontraŭuloj … Ili 
 
 —Kiu instruis al vi tiom da saĝo? … — ekridetis la princo.
 
-—ĉu mi ne aŭdas, kiel mia patro, niaj parencoj kaj konatoj murmuretas pri tio, time ĉirkaŭrigardante, ĉu oni ne aŭs-
-
-kultas ilin? Fine, ĉu mi mem ne konas Fenicianojn? Antaŭ vi,
+—ĉu mi ne aŭdas, kiel mia patro, niaj parencoj kaj konatoj murmuretas pri tio, time ĉirkaŭrigardante, ĉu oni ne aŭskultas ilin? Fine, ĉu mi mem ne konas Fenicianojn? Antaŭ vi,
 
 sinjoro, ili kuŝas sur la ventroj, vi ne vidas iliajn malsincerajn rigardojn, sed mi ofte vidas iliajn okulojn, verdajn de avideco aŭ flavajn de kolero.
 
@@ -5678,9 +5536,7 @@ En la palaceto de la pastrino estis lumo, sed neniu servisto atendis en la vesti
 
 kiam mi estis venonta. Hodiaŭ ĉu ŝi antaŭsentas min, aŭ akceptas amanton, pli feliĉan ol mi? …”
 
-Li suriris la ŝtuparon, haltis antaŭ la ĉambro de la Fenicianino kaj subite forpuŝis la kurtenon. En la ĉambro estis Ka-
-
-ma kaj Hiram kaj murmuretis pri io.
+Li suriris la ŝtuparon, haltis antaŭ la ĉambro de la Fenicianino kaj subite forpuŝis la kurtenon. En la ĉambro estis Kama kaj Hiram kaj murmuretis pri io.
 
 —Oh! … mi venas ne ĝustatempe … — ekiridis la princo. —
 
@@ -5711,9 +5567,7 @@ Hiram paliĝis kaj diris humile:
 
 —Per kio ni meritis la koleron de nia sinjoro kaj protektanto? …
 
-—Mi volas scii la veron — diris la princo, sidiĝante kaj minace rigardante Hiramon. — Mi volas scii: kiu aranĝis la ata-
-
-kon kontraŭ la asiria ambasadoro kaj miksis en ĉi tiun krimon la homon, kiu tiel similas min, kiel mia dekstra mano la maldekstran.
+—Mi volas scii la veron — diris la princo, sidiĝante kaj minace rigardante Hiramon. — Mi volas scii: kiu aranĝis la atakon kontraŭ la asiria ambasadoro kaj miksis en ĉi tiun krimon la homon, kiu tiel similas min, kiel mia dekstra mano la maldekstran.
 
 —Vi vidas, Kama — respondis la konsternita Hiram — mi
 
@@ -5742,9 +5596,7 @@ Hiram klinis la kapon kaj metis la manon sur la koron.
 
 li similas vin, sinjoro … Ni pensis, ke lia mizera persono povos esti utila en okazo de malfeliĉo …
 
-—Kaj li estis utila! … — interrompis la princo. — Kie li estas? Mi volas vidi ĉi tiun bonegan kantiston … ĉi tiun vivan-
-
-tan mian bildon …
+—Kaj li estis utila! … — interrompis la princo. — Kie li estas? Mi volas vidi ĉi tiun bonegan kantiston … ĉi tiun vivantan mian bildon …
 
 Hiram disetendis la manojn.
 
@@ -5896,9 +5748,7 @@ Unuvorte, la ĉirkaŭaĵo trankviliĝis, la ĝardenoj, ĉirkaŭantaj la templon 
 
 En tiu tempo la princo Ramzes, libera de la amuzoj kaj ŝtataj devoj, sin ekokupis per sia amo al Kama. Foje li sekrete
 
-interkonsiliĝis kun Hiram, kiu en lia nomo oferis al la templo de Astarte dek du talentojn en oro, belege skulptitan ma-
-
-lakitan statueton de la diino, kvindek bovinojn kaj cent kvindek mezurojn da tritiko. Tio estis tiel malavara donaco, ke la ĉefpastro de la templo venis mem al la vic-reĝo, por fali an-taŭ li sur la ventron kaj danki pro la favoro, kiun, kiel li diris, neniam, neniam forgesos la popoloj amantaj la diinon Astarte.
+interkonsiliĝis kun Hiram, kiu en lia nomo oferis al la templo de Astarte dek du talentojn en oro, belege skulptitan malakitan statueton de la diino, kvindek bovinojn kaj cent kvindek mezurojn da tritiko. Tio estis tiel malavara donaco, ke la ĉefpastro de la templo venis mem al la vic-reĝo, por fali an-taŭ li sur la ventron kaj danki pro la favoro, kiun, kiel li diris, neniam, neniam forgesos la popoloj amantaj la diinon Astarte.
 
 Fininte la aferon kun la templo, la princo alvokis al si la
 
@@ -5920,9 +5770,7 @@ La pastrino vojaĝis nokte en ŝipeto, por eviti la someran varmegon kaj por ŝi
 
 apudbordaj arbetaĵoj subite elnaĝis ŝipoj, kondukataj de Grekoj kaj ˘etoj, ĉirkaŭis la ŝipeton de la pastrino kaj forkaptis Kaman. La atako estis tiel rapida, ke la feniciaj remistoj tute ne kontraŭstaris; al la pastrino oni verŝajne ŝtopis la buŝon, ĉar ŝi eĉ ne havis tempon ekkrii.
 
-Plenuminte ĉi tiun malpian agon, la ˘etoj kaj Grekoj malaperis en la arbetaĵoj por atingi poste la maron. Por garan-
-
-tii sntraŭ la persekuto, ili renversis la ŝipeton de la templo de Astarte.
+Plenuminte ĉi tiun malpian agon, la ˘etoj kaj Grekoj malaperis en la arbetaĵoj por atingi poste la maron. Por garantii sntraŭ la persekuto, ili renversis la ŝipeton de la templo de Astarte.
 
 En Pi-Bast ekbolis kvazaŭ en poto: la tuta loĝantaro parolis
 
@@ -6245,9 +6093,7 @@ La princo komencis paŝi en la ĉambro.
 
 Sara.
 
-—Konforme al la ordono, Sara iris kun la infano en la ĉambron de la servistoj. Tie iu virino, de kompato, cedis al ŝi fre-
-
-ŝan maton, sed Sara ne kuŝiĝis kaj sidis la tutan nokton kun
+—Konforme al la ordono, Sara iris kun la infano en la ĉambron de la servistoj. Tie iu virino, de kompato, cedis al ŝi freŝan maton, sed Sara ne kuŝiĝis kaj sidis la tutan nokton kun
 
 la infano sur la genuoj.
 
@@ -6326,9 +6172,7 @@ La princo senbrue elglitis el la ĉambro kaj vizitis la Fenicianinon nur post ke
 
 Sed ree li trovis ŝin en malbona humoro.
 
-—Mi petegas vin, sinjoro — ekkriis ŝi — zorgu iom pli multe pri mi! … La servistoj jam komencas malŝati min, la solda-
-
-toj rigardas min nekonfide kaj mi timas, ke iu ne venenu
+—Mi petegas vin, sinjoro — ekkriis ŝi — zorgu iom pli multe pri mi! … La servistoj jam komencas malŝati min, la soldatoj rigardas min nekonfide kaj mi timas, ke iu ne venenu
 
 miajn manĝaĵojn en la kuirejo …
 
@@ -6465,9 +6309,7 @@ povas alvoki la servistojn? … Kaj nokte, ĉu mi ne aŭdas murmuretojn post la 
 
 —Malbenitaj! … Malbenitaj! … — kriis ŝi kun ploro. — ĉiuj
 
-vi diras, ke ŝajnas al mi … Tamen antaŭhieraŭ, en mian dormoĉambron ia krima mano ĵetis vualon, kiun mi portis duo-
-
-non da tago, antaŭ ol mi rimarkis, ke ĝi ne estas la mia, ke
+vi diras, ke ŝajnas al mi … Tamen antaŭhieraŭ, en mian dormoĉambron ia krima mano ĵetis vualon, kiun mi portis duonon da tago, antaŭ ol mi rimarkis, ke ĝi ne estas la mia, ke
 
 tian mi neniam posedis …
 
@@ -6730,9 +6572,7 @@ diris:
 
 —Vere, mia instruisto estis prava, avertante mntraŭ la
 
-virinoj. Vi estas kiel matura persiko por la okuloj de la homo, kies langon sekigis la soifo … Sed nur ŝajne … ĉar ve al malsaĝulo, kiu kuraĝos dismordi la belan frukton: anstataŭ re-
-
-freŝiga dolĉo li trovos neston de vespoj kiuj vundos al li ne nur la lipojn, sed ankaŭ la koron.
+virinoj. Vi estas kiel matura persiko por la okuloj de la homo, kies langon sekigis la soifo … Sed nur ŝajne … ĉar ve al malsaĝulo, kiu kuraĝos dismordi la belan frukton: anstataŭ refreŝiga dolĉo li trovos neston de vespoj kiuj vundos al li ne nur la lipojn, sed ankaŭ la koron.
 
 —Vi jam plendas? … Eĉ tiun ĉi honton mi devas suferi, mi
 
@@ -6795,10 +6635,7 @@ infanoj akton pri la rezigno de la havo, por ke ili poste ne
 
 procesu kun miaj infanoj.”
 
-Satni alvokis siajn infanojn supren kaj ordonis al ili subskribi la akton pri la cedo. La infanoj obeis. Sed kiam la prin-191
-
-
-co, ekscitita per la longa kontraŭstaro, volis proksimiĝi al
+Satni alvokis siajn infanojn supren kaj ordonis al ili subskribi la akton pri la cedo. La infanoj obeis. Sed kiam la princo, ekscitita per la longa kontraŭstaro, volis proksimiĝi al
 
 Thubui, ŝi ree detenis lin …
 
@@ -6996,9 +6833,7 @@ intermetis la princo.
 
 mizera — respondis Mentezufis. — Kaj se ili neniam restas sen rimedoj, tio estas la merito de ilia modera vivo.
 
-—En tia okazo do la statuoj trinkas la vinon, ĉiutage alportatan en la templojn, kaj la ŝtonaj dioj ornamas siajn virinojn per oro kaj juveloj — mokis la princo. — Sed ni lasu vian mo-deron! … La pastra kolegio ne tial dispelis dudek mil solda-
-
-tojn kaj malfermas la pordegojn de Egipto al banditoj ne por
+—En tia okazo do la statuoj trinkas la vinon, ĉiutage alportatan en la templojn, kaj la ŝtonaj dioj ornamas siajn virinojn per oro kaj juveloj — mokis la princo. — Sed ni lasu vian mo-deron! … La pastra kolegio ne tial dispelis dudek mil soldatojn kaj malfermas la pordegojn de Egipto al banditoj ne por
 
 plenigi la trezorejon de la faraono …
 
@@ -7154,9 +6989,7 @@ princo.
 
 —Aaa! … — siblis Tutmozis. — Tio estis superflua …
 
-—Ne grave … ne grave … — daŭrigis Ramzes. Sendu tuj kuristojn al la regimentoj, por ke morgaŭ matene ĉiuj ĉefoj kun-venu al la milita konsila kunsido. Ordonu ekbruligi la alar-
-
-majn signalojn, por ke ĉiuj armeoj de Malsupra Egipto marŝu
+—Ne grave … ne grave … — daŭrigis Ramzes. Sendu tuj kuristojn al la regimentoj, por ke morgaŭ matene ĉiuj ĉefoj kun-venu al la milita konsila kunsido. Ordonu ekbruligi la alarmajn signalojn, por ke ĉiuj armeoj de Malsupra Egipto marŝu
 
 al la okcidenta limo. Iru al la nomar˛o kaj ordonu al li, ke li sciigu al la aliaj la neceson kolekti nutraĵon, vestojn kaj armilojn.
 
@@ -7304,9 +7137,7 @@ la soldatoj marŝantaj okcidenten, por ricevi la benon de la
 
 pastroj kaj refreŝigi la povon de siaj amuletoj, kiuj posedis la econ malfortigi la frapojn de la malamikoj.
 
-Iafoje tondris en la templo, kaj nokte fulmis super la pilonoj. Tio estis la signo, ke la bona dio favore aŭskultis ies pre-
-
-ĝojn, aŭ ke li parolas kun la pastroj.
+Iafoje tondris en la templo, kaj nokte fulmis super la pilonoj. Tio estis la signo, ke la bona dio favore aŭskultis ies preĝojn, aŭ ke li parolas kun la pastroj.
 
 Kiam post la finita soleno la tri ĉefpastroj, Sem, Mefres kaj Mentezufis kunvenis por intima interparolado, la situacio
 
@@ -7327,9 +7158,7 @@ En la popolo oni murmuretis, ke kiam la faraono venkinte revenos el Ninivo, li d
 
 kaj por multaj jaroj liberigos Egipton de la impostoj.
 
-La aristokrataro pensis, ke la nova faraono, antaŭ ĉio, forprenos de la pastroj kaj redonos al la nobelularo ĉiujn bie-
-
-nojn, kiuj fariĝis propraĵo de la temploj, kiel repago de ŝuldoj.
+La aristokrataro pensis, ke la nova faraono, antaŭ ĉio, forprenos de la pastroj kaj redonos al la nobelularo ĉiujn bienojn, kiuj fariĝis propraĵo de la temploj, kiel repago de ŝuldoj.
 
 Oni parolis ankaŭ, ke la estonta faraono regos absolute, sen
 
@@ -7349,9 +7178,7 @@ kaj faranton de mirakloj, Beroeson en la templo de Set. Post
 
 du monatoj Oso˛or, edzigante sian filinon, donacis al ŝi riĉajn juvelojn kaj aĉetis al la novaj geedzoj grandan bienon. ĉar
 
-Oso˛or ne havis grandajn enspezojn, oni suspektis, ke la pastro aŭskultis la interparoladon de Beroes kun la egiptaj alt-
-
-ranguloj, vendis poste la sekreton de la traktato al Fenicianoj kaj ricevis de ili grandan riĉaĵon.
+Oso˛or ne havis grandajn enspezojn, oni suspektis, ke la pastro aŭskultis la interparoladon de Beroes kun la egiptaj altranguloj, vendis poste la sekreton de la traktato al Fenicianoj kaj ricevis de ili grandan riĉaĵon.
 
 Aŭskultinte ĉion, la ĉefpastro Sem diris:
 
@@ -7426,9 +7253,7 @@ Sem. — La kolegio devas ekscii pri ĉiuj agoj de la princo, per simpla raporto
 
 —Mi ankaŭ estas kontraŭ la plendo — diris Mentezufis.
 
-La ĉefpastro, vidante, ke li havas kontraŭ si du voĉojn, devis cedi kun sia postulo pri plendo. Sed li ekmemoris la mal-
-
-respekton kaj kaŝis la malamikecon en sia koro.
+La ĉefpastro, vidante, ke li havas kontraŭ si du voĉojn, devis cedi kun sia postulo pri plendo. Sed li ekmemoris la malrespekton kaj kaŝis la malamikecon en sia koro.
 
 
 XVI
@@ -7567,9 +7392,7 @@ povus rimarki.
 
 —Makulo … jes, estas makuloj … — diris ŝi al si, plena de
 
-timo. — Du … tri … Ho Astarte, vi ja ne volos tiamaniere puni vian pastrinon! … Pli bona estus la morto … Sed kia malsaĝaĵo! … Kiam mi frotas la frunton per la fingroj, la makuloj fari-
-
-ĝas pli ruĝaj … Sendube io ekmordis min, aŭ mi ŝmiris min
+timo. — Du … tri … Ho Astarte, vi ja ne volos tiamaniere puni vian pastrinon! … Pli bona estus la morto … Sed kia malsaĝaĵo! … Kiam mi frotas la frunton per la fingroj, la makuloj fariĝas pli ruĝaj … Sendube io ekmordis min, aŭ mi ŝmiris min
 
 per malpura oleo … Mi lavos min kaj morgaŭ la makuloj ne
 
@@ -7810,14 +7633,10 @@ Ili ambaŭ sin banis, surmetis kamizolojn kaj duonkirasojn
 
 kaj sidiĝis sur la ĉevalojn, kiuj sin ŝiris el la manoj de la ĉevalistoj.
 
-Tuj la kronprinco kun malgranda sekvantaro forlasis la urbon, preterpasante sur la vojo la kolonojn de la armeo, mal-
-
-diligente marŝantajn. Nilo vaste disverŝis siajn akvojn, kaj la princo volis vidi persone la transiradon de la kanaloj kaj ri-veraj transirejoj.
+Tuj la kronprinco kun malgranda sekvantaro forlasis la urbon, preterpasante sur la vojo la kolonojn de la armeo, maldiligente marŝantajn. Nilo vaste disverŝis siajn akvojn, kaj la princo volis vidi persone la transiradon de la kanaloj kaj ri-veraj transirejoj.
 
 
-Kiam la suno leviĝis, la lasta milita veturilo estis jam malproksime de la urbo, kaj la nobla nomar˛o de Pi-Bast paro-
-
-lis al siaj servistoj:
+Kiam la suno leviĝis, la lasta milita veturilo estis jam malproksime de la urbo, kaj la nobla nomar˛o de Pi-Bast parolis al siaj servistoj:
 
 —Nun mi iras dormi, kaj ve al tiu, kiu vekos min antaŭ la
 
@@ -8299,9 +8118,7 @@ lin en la sankta ĉambro, apud la statuo de la dio.
 
 La policestro lasis la agentojn ĉe la pordego, prenis je la
 
-ŝultro la homon vestitan per la sako, haj kondukata de pastro iris en la sanktan ĉambron. Mefres kaj Sem estis en ĉef-
-
-pastraj vestoj, kun arĝentaj ladoj sur la brustoj.
+ŝultro la homon vestitan per la sako, haj kondukata de pastro iris en la sanktan ĉambron. Mefres kaj Sem estis en ĉefpastraj vestoj, kun arĝentaj ladoj sur la brustoj.
 
 Li falis antaŭ ili sur la plankon kaj diris:
 
@@ -8401,9 +8218,7 @@ pezas senkompare pli granda krimo: li similas la kronprincon.
 
 — Tie, kie la kronprinco vizitas idolistajn templojn kaj ŝtelas el ili virinojn, kie la lando estas minacata de danĝera milito, kaj la pastra povo — de ribelo, tie Likon povas esti utila …
 
-En la sekvinta tagmezo la ĉefpastro Sem, nomar˛o kaj policestro venis en la malliberejon de Sara. La malfeliĉa ne man-
-
-ĝis de kelke da tagoj kaj estis tiel malforta, ke kiam ŝi ekvidis la altrangulojn, ŝi ne leviĝis de la benko.
+En la sekvinta tagmezo la ĉefpastro Sem, nomar˛o kaj policestro venis en la malliberejon de Sara. La malfeliĉa ne manĝis de kelke da tagoj kaj estis tiel malforta, ke kiam ŝi ekvidis la altrangulojn, ŝi ne leviĝis de la benko.
 
 —Sara — diris la nomar˛o, kiun ŝi konis antaŭe — ni alportas al vi bonan novaĵon.
 
@@ -8515,9 +8330,7 @@ Tio estas oazo, kvazaŭ insulo en la mezo de la sabla oceano.
 
 Tiaj oazoj en la tempo de la faraonoj estis tre multenombraj, eble kelkdeko. Ili formis ĉenon de insuloj en la dezerto, ĉe la okcidenta limo de Egipto. Ili estis en interspaco de dek, dek kvin, dudek geografiaj mejloj de Nilo, kaj okupis dekkelkon aŭ kelkdekon da kvadrataj kilometroj.
 
-Kantataj de la arabaj poetoj, la oazoj, en la realeco, neniam estis vestibloj de la paradizo. Iliaj lagoj estas plej ofte mar-
-
-ĉoj; el la subteraj fontoj fluas varma akvo, iafoje malbonodora kaj abomene sala; la kreskaĵoj ne povas esti eĉ komparataj
+Kantataj de la arabaj poetoj, la oazoj, en la realeco, neniam estis vestibloj de la paradizo. Iliaj lagoj estas plej ofte marĉoj; el la subteraj fontoj fluas varma akvo, iafoje malbonodora kaj abomene sala; la kreskaĵoj ne povas esti eĉ komparataj
 
 kun la egiptaj. Tamen ĉi tiuj rifuĝejoj ŝajnis paradizo al la vo-jaĝantoj en la dezerto, kiuj trovadis en ĝi iom da verdaĵo por la okulo, iom da malvarmeto, malsekeco kaj daktiloj.
 
@@ -8550,10 +8363,7 @@ Tia stato de la aferoj daŭris ĉirkaŭ cent okdek jarojn; la
 
 lastan militon kontraŭ Libianoj kondukis Ramzes III, kiu detranĉis grandan amason da manoj al la falintaj malamikoj kaj
 
-alportis Egipton dek tri mil sklavojn. De tiu tempo neniu timis atakon de Libio, kaj nur ĉe la fino de la regado de Ram-
-
-
-zes XII-a la stranga politiko de la pastroj ree ekflamigis en tiu lando la fajron de la batalo.
+alportis Egipton dek tri mil sklavojn. De tiu tempo neniu timis atakon de Libio, kaj nur ĉe la fino de la regado de Ramzes XII-a la stranga politiko de la pastroj ree ekflamigis en tiu lando la fajron de la batalo.
 
 i eksplodis en jenaj cirkonstancoj:
 
@@ -8577,9 +8387,7 @@ tiaj bagateloj, kiam tion postulis la ŝtata racio.
 
 Cetere, en la realeco, la dispelo de la libiaj dungitoj donis grandajn utilojn.
 
-Unue: Sargon kaj liaj kunuloj subskribis kaj ĵuris provizoran traktaton kun Egipto por dek jaroj, dum kiuj, laŭ la pro-
-
-fetaĵo de laąldeaj pastroj, devis pendi malbonaj sortoj super la sankta tero.
+Unue: Sargon kaj liaj kunuloj subskribis kaj ĵuris provizoran traktaton kun Egipto por dek jaroj, dum kiuj, laŭ la profetaĵo de laąldeaj pastroj, devis pendi malbonaj sortoj super la sankta tero.
 
 Due, la dispelo de dudek mil homoj el la armeo alportis al
 
@@ -8676,10 +8484,7 @@ sur la bordoj de Sodaj Lagoj.
 
 Tio estis tre bona antaŭsigno por la barbaroj, ĉar la vitrofarejo estis grava fonto de enspezoj de la faraona trezorejo.
 
-Musavasa faris la saman eraron, kiel la plej alta pastra kolegio: li ne divenis la militan genion de Ramzes. Kaj okazis io eksterordinara — antaŭ ol la unua korpuso atingis la ĉir-242
-
-
-kaŭaĵojn de Sodaj Lagoj, jam estis en tiu loko la dufoje pli
+Musavasa faris la saman eraron, kiel la plej alta pastra kolegio: li ne divenis la militan genion de Ramzes. Kaj okazis io eksterordinara — antaŭ ol la unua korpuso atingis la ĉirkaŭaĵojn de Sodaj Lagoj, jam estis en tiu loko la dufoje pli
 
 granda armeo de la kronprinco.
 
@@ -8763,18 +8568,14 @@ La milita ludo komenciĝis.
 
 Antaŭ ĉio, Ramzes per siaj agentoj disvastigis en multaj
 
-apudlimaj kamparoj famon, ke Libianoj proksimiĝas en grandegaj amasoj, ke ili ĉion detruados kaj mortigados. La teru-
-
-rita loĝantaro komencis forkuri al la okcidento kaj falis sur la
+apudlimaj kamparoj famon, ke Libianoj proksimiĝas en grandegaj amasoj, ke ili ĉion detruados kaj mortigados. La terurita loĝantaro komencis forkuri al la okcidento kaj falis sur la
 
 
 egiptajn regimentojn. Tiam Ramzes prenis la virojn por la
 
 portado de ŝarĝoj post la armeo, kaj la virinojn kaj infanojn li sendis en la internon de la lando.
 
-Poste, la ĉefa generalo ekspedis spionojn al la proksimiĝantaj Libianoj, por ekscii ilian nombron kaj ordon. La spio-
-
-noj baldaŭ revenis, alportante precizajn informojn pri la loko de la malamika armeo kaj tre troigitajn pri ilia nombro. Ili
+Poste, la ĉefa generalo ekspedis spionojn al la proksimiĝantaj Libianoj, por ekscii ilian nombron kaj ordon. La spionoj baldaŭ revenis, alportante precizajn informojn pri la loko de la malamika armeo kaj tre troigitajn pri ilia nombro. Ili
 
 certigis ankaŭ erare, kvankam kun plena konv, ke en la
 
@@ -8809,15 +8610,11 @@ marĉaj lagoj, plenaj de maldolĉe-sala akvo. Kreskis tie mizeraj arbetoj kaj he
 
 flankoj superstaris disŝiritaj kalkaj altaĵoj, aŭ grandegaj sablaĵoj, en kiuj oni povis droni.
 
-La tuta pejzaĝo kun flavaj kaj blankaj koloroj havis malvivan aspekton, kiun pligrandigis ankoraŭ la varmego kaj silen-
-
-to. Neniu birdo kantis tie, kaj se ie eksonis murmureto, tio
+La tuta pejzaĝo kun flavaj kaj blankaj koloroj havis malvivan aspekton, kiun pligrandigis ankoraŭ la varmego kaj silento. Neniu birdo kantis tie, kaj se ie eksonis murmureto, tio
 
 estis la sono de rulfalanta ŝtono.
 
-Proksimumie en la mezo de la valo estis du grupoj de konstruaĵoj, unu kelke da kilometroj de la alia; tio estis: oriente malgranda fortikaĵo, okcidente vitrofarejoj, por kiuj la libiaj komercistoj liveris hejtaĵon. Pro la militaj maltrankviloj am-baŭ lokoj estis forlasitaj de la loĝantoj. La korpuso de Teęn-na devis okupi ambaŭ lokojn, kiuj faris por Musuvasa la vo-
-
-jon al Egipto tute sendanĝera.
+Proksimumie en la mezo de la valo estis du grupoj de konstruaĵoj, unu kelke da kilometroj de la alia; tio estis: oriente malgranda fortikaĵo, okcidente vitrofarejoj, por kiuj la libiaj komercistoj liveris hejtaĵon. Pro la militaj maltrankviloj am-baŭ lokoj estis forlasitaj de la loĝantoj. La korpuso de Teęn-na devis okupi ambaŭ lokojn, kiuj faris por Musuvasa la vojon al Egipto tute sendanĝera.
 
 La Libianoj marŝis malrapide antaŭen de la urbo Glaucus
 
@@ -8950,9 +8747,7 @@ Pentuer levis alten sian brilantan talismanon kaj faris per
 
 Estis ĉirkaŭ la tagmezo.
 
-Ramzes iom post iom forskuis la unuajn impresojn kaj komencis pli atente rigardi ĉirkaŭe. Li vidis sian stabon, la taĉ-
-
-menton de lancistoj kaj hakilistoj sub la komando de maljunaj oficiroj, fine ŝtonĵetistojn, maldiligente surirantajn la ŝtonegon … Kaj li estis certa, ke ĉiu el ili ne nur ne deziras perei, sed eĉ ne volus batali kaj sin movi en la terura varmego.
+Ramzes iom post iom forskuis la unuajn impresojn kaj komencis pli atente rigardi ĉirkaŭe. Li vidis sian stabon, la taĉmenton de lancistoj kaj hakilistoj sub la komando de maljunaj oficiroj, fine ŝtonĵetistojn, maldiligente surirantajn la ŝtonegon … Kaj li estis certa, ke ĉiu el ili ne nur ne deziras perei, sed eĉ ne volus batali kaj sin movi en la terura varmego.
 
 Subite de la supro de iu monteto eksonis grandega voĉo,
 
@@ -8962,9 +8757,7 @@ pli potenca ol leona bleko:
 
 … La dioj estas kun vi! …
 
-Al la supernatura voĉo respondis du aliaj, ne malpli potencaj: longa krio de egipta armeo kaj grandega tumulto de Li-
-
-bianoj …
+Al la supernatura voĉo respondis du aliaj, ne malpli potencaj: longa krio de egipta armeo kaj grandega tumulto de Libianoj …
 
 La princo, ne bezonante plu sin kaŝi, suriris monteton, de
 
@@ -8977,9 +8770,7 @@ kaj kelkcenton da paŝoj de ili la libia taĉmento, svarmanta en polva nebulo. E
 
 tumulto kaj krioj.
 
-Dume la egiptaj ŝtonĵetistoj sendis en ĉiu minuto po kelke da ŝtonoj, trankvile, orde, kvazaŭ dum la ekzercoj. La de-
-
-kestroj montris al siaj malgrandaj taĉmentoj la malamikojn,
+Dume la egiptaj ŝtonĵetistoj sendis en ĉiu minuto po kelke da ŝtonoj, trankvile, orde, kvazaŭ dum la ekzercoj. La dekestroj montris al siaj malgrandaj taĉmentoj la malamikojn,
 
 kiujn ili devis trafi; la soldatoj dum kelke da minutoj superŝutis ilin per plumbaj kugloj kaj ŝtonoj. La princo vidis, ke post ĉiu tia pluvego la libia areto diskuris, kaj tre ofte unu homo restis kuŝanta.
 
@@ -9069,10 +8860,7 @@ princo al la stabo.
 
 —Ili ne timas hodiaŭ la bastonon — murmuris maljuna oficiro.
 
-La interspaco inter la Libianoj kaj la polva nubo de la flanko de la Egiptanoj pli kaj pli malgrandiĝis; sed la barbaroj staris senmovaj, kaj post iliaj linioj aperis alia polva nubo. Sen-254
-
-
-dube ia rezervo plifortigis la centran kolonon, kiun minacis
+La interspaco inter la Libianoj kaj la polva nubo de la flanko de la Egiptanoj pli kaj pli malgrandiĝis; sed la barbaroj staris senmovaj, kaj post iliaj linioj aperis alia polva nubo. Sendube ia rezervo plifortigis la centran kolonon, kiun minacis
 
 la plej forta atako.
 
@@ -9096,9 +8884,7 @@ si preskaŭ ĉiujn libiajn fortojn. Nombre ambaŭ partioj estis
 
 egalaj, la princo ne dubis pri la venko, sed antaŭ tiel brava kontraŭulo li timis grandajn perdojn.
 
-Cetere, la batalo havas siajn kapricojn. Tiuj, kiuj jam foriris al la atako, ne estas plu sub la influo de la ĉefa estro. Li ne posedas ilin plu; li havas nur la rezervan regimenton kaj plenmanon da kavaliroj. Se do unu el la egiptaj kolonoj estus rompita, aŭ se la malamiko ricevus neatendatajn helpajn batali-
-
-onojn! …
+Cetere, la batalo havas siajn kapricojn. Tiuj, kiuj jam foriris al la atako, ne estas plu sub la influo de la ĉefa estro. Li ne posedas ilin plu; li havas nur la rezervan regimenton kaj plenmanon da kavaliroj. Se do unu el la egiptaj kolonoj estus rompita, aŭ se la malamiko ricevus neatendatajn helpajn batalionojn! …
 
 La princo frotis la frunton: nun li eksentis la tutan respondecon de la ĉefa militestro. Li estis kiel ostludanto, kiu metinte ĉion en la ludon, jam ĵetis la ostojn kaj demandas, kiel ili falos?
 
@@ -9308,9 +9094,7 @@ La brava Patroklo, de la varmego, kiel li mem diris, aŭ de
 
 la varmigaj trinkaĵoj, kiel opiniis aliaj, apenaŭ sidis sur la ĉevalo. Li frotis la larmajn okulojn kaj sin turnis al la kaptitoj:
 
-—Favaj hundoj! — kriis li — kiuj levis pekajn manojn kontraŭ la armeo de lia sankteco (la vermoj vin manĝu!), vi pe-
-
-reos, kiel pedikoj sub la ungo de pia Egiptano, se vi ne respondos tuj: kie sin kaŝis via ĉefo, la lepro manĝu lian nazon kaj trinku liajn pusajn okulojn! …
+—Favaj hundoj! — kriis li — kiuj levis pekajn manojn kontraŭ la armeo de lia sankteco (la vermoj vin manĝu!), vi pereos, kiel pedikoj sub la ungo de pia Egiptano, se vi ne respondos tuj: kie sin kaŝis via ĉefo, la lepro manĝu lian nazon kaj trinku liajn pusajn okulojn! …
 
 En la sama momento proksimiĝis la kronprinco. La generalo salutis lin kun respekto, sed ne interrompis la esploron:
 
@@ -9626,17 +9410,13 @@ pendigis de malespero, ke oni detruis lian kanalon — respondis la pastro.
 
 —Vi savis mian bienon kaj la Hebreinon Saran, de la popolamaso, kiu volis mortigi ŝin per ŝtonoj? …
 
-—Mi — respondis Pentuer. — Kaj vi baldaŭ post tio liberigis el la malliberejo la senkulpajn kamparanojn kaj ne perme-
-
-sis al Dagon turmenti vian popolon per novaj impostoj. Pro
+—Mi — respondis Pentuer. — Kaj vi baldaŭ post tio liberigis el la malliberejo la senkulpajn kamparanojn kaj ne permesis al Dagon turmenti vian popolon per novaj impostoj. Pro
 
 tiu ĉi popolo — daŭrigis la pastro per laŭta voĉo — pro la
 
 kompato, kiun vi ĉiam havis por ĝi, hodiaŭ ankoraŭ mi benas
 
-vin … Eble nur vi sola estos savita ĉi tie, sed memoru … memoru, ke savas vin la premegata egipta popolo, kiu sian sa-
-
-von atendas de vi! …
+vin … Eble nur vi sola estos savita ĉi tie, sed memoru … memoru, ke savas vin la premegata egipta popolo, kiu sian savon atendas de vi! …
 
 Subite ĉio mallumiĝis, de la sudo ekpluvis varmega sablo
 
@@ -9669,9 +9449,7 @@ kontraŭ la malbonaj spiritoj … Sed li ne estas ĉi tie! …
 
 Tifono blovis jam duonon da horo kun nekomprenebla
 
-forto. Fariĝis preskaŭ nokto. Dum momentoj la vento malfortiĝis, la nigraj nuboj disiĝis kaj oni vidis sur la ĉielo la sangan sunon, kaj sur la tero la teruran lumon de flavruĝa kol-
-
-oro.
+forto. Fariĝis preskaŭ nokto. Dum momentoj la vento malfortiĝis, la nigraj nuboj disiĝis kaj oni vidis sur la ĉielo la sangan sunon, kaj sur la tero la teruran lumon de flavruĝa koloro.
 
 Sed tuj la vento potenciĝis, varmega, sufoka; densiĝis la
 
@@ -9726,9 +9504,7 @@ Efektive, de la ĉielo falis kelke da malvarmaj gutoj, poste
 
 pli kaj pli multe, fine ekfalis pluvego, akompanata de tondroj.
 
-Inter la soldatoj de Ramzes kaj iliaj kaptitoj ekregis freneza ĝojo. Ne atentante la fulmojn kaj tondrojn, la homoj, an-
-
-taŭ unu momento bruligataj de la varmego kaj soifantaj, nun
+Inter la soldatoj de Ramzes kaj iliaj kaptitoj ekregis freneza ĝojo. Ne atentante la fulmojn kaj tondrojn, la homoj, antaŭ unu momento bruligataj de la varmego kaj soifantaj, nun
 
 kuris sub la pluvaj riveroj kvazaŭ infanoj. En la mallumo ili lavis sin kaj la ĉevalojn, kolektis akvon en la ĉapojn kaj ledajn sakojn, kaj, antaŭ ĉio, trinkis, trinkis! …
 
@@ -9759,9 +9535,7 @@ Kiam fulmo eklumigis la dezerton, oni vidis homon, forkurantan sur ĉevalo. —
 
 —Ligu la kanajlojn! … — kriis la princo — kaj mortigu, se
 
-iu kontraŭstaros … Ve al vi, Teęnna, se la fripono alkondukos kontraŭ ni viajn fratojn! … Vi pereos en teruraj turmen-
-
-toj, vi kaj la viaj …
+iu kontraŭstaros … Ve al vi, Teęnna, se la fripono alkondukos kontraŭ ni viajn fratojn! … Vi pereos en teruraj turmentoj, vi kaj la viaj …
 
 Malgraŭ la pluvo, tondroj kaj mallumo, la soldatoj de Ramzes rapide ligis la Libianojn, kiuj cetere tute ne kontraŭstaris.
 
@@ -9940,9 +9714,7 @@ kamparanoj unu tagon por la ripozo. Fine, vi povas donaci al
 
 ĉiu familio almenaŭ unu mezuron da tero, kies rikolto apartenus nur al ili kaj servus por nutri ilin. Alie, ili daŭrigos sin nutri per lotuso, papiruso kaj mortintaj fiŝoj, kaj fine via popolo pereos … Sed se vi estos favora por ĝi, ĝi releviĝos.
 
-—Kaj vere mi faros tiel! — ekkriis la princo. — Bona mastro ne permesas, ke lia brutaro mortu de malsato, faru labo-
-
-ron, kiu superas ĝiajn fortojn aŭ maljuste ricevu batojn … Tio devas aliiĝi! …
+—Kaj vere mi faros tiel! — ekkriis la princo. — Bona mastro ne permesas, ke lia brutaro mortu de malsato, faru laboron, kiu superas ĝiajn fortojn aŭ maljuste ricevu batojn … Tio devas aliiĝi! …
 
 Pentuer haltis.
 
@@ -10079,9 +9851,7 @@ al mi templon. Eĉ ofte sur iliaj malglataj muroj mi vidis hie-roglifojn, skribi
 
 —En tio via ekscelenco havas pruvon, ke niaj temploj estis konstruataj laŭ plano, kiun desegnis la dioj mem — diris
 
-la pastro. — Kaj kiel malgranda kerno, ĵetita en la teron, naskas la palmon, kies kapo sin kaŝas en la nuboj, tiel la bildo de ŝtonego, leono, eĉ lotuso, semita en la koron de pia faraono, naskas aleojn de sfinksoj, templojn kaj iliajn potencajn kolonojn. Tio estas faroj diaj, ne homaj, kaj feliĉa estas la monar˛o, kiu rigardante ĉirkaŭ si, scias en la teraj objektoj malkovri la dian penson kaj kompreneble prezenti ĝin al la pos-
-
-teuloj.
+la pastro. — Kaj kiel malgranda kerno, ĵetita en la teron, naskas la palmon, kies kapo sin kaŝas en la nuboj, tiel la bildo de ŝtonego, leono, eĉ lotuso, semita en la koron de pia faraono, naskas aleojn de sfinksoj, templojn kaj iliajn potencajn kolonojn. Tio estas faroj diaj, ne homaj, kaj feliĉa estas la monar˛o, kiu rigardante ĉirkaŭ si, scias en la teraj objektoj malkovri la dian penson kaj kompreneble prezenti ĝin al la posteuloj.
 
 —Sed tia monar˛o devas havi povon kaj grandan riĉaĵon
 
@@ -10167,9 +9937,7 @@ Sed Patroklo ne havis konsilanton, li do daŭrigis:
 
 —De tiu momento mi perdis por ĉiam la konfidon de la
 
-fremdaj kaj de la niaj … Fine ankaŭ nia armeo perdos la disciplinon, kiam ĝi komprenos, ke en ĝian fronton englitis per-
-
-fiduloj …
+fremdaj kaj de la niaj … Fine ankaŭ nia armeo perdos la disciplinon, kiam ĝi komprenos, ke en ĝian fronton englitis perfiduloj …
 
 —Mizera dungito — respondis malvarme Mentezufis — vi
 
@@ -10198,9 +9966,7 @@ pensos, ke tio estas io alia! … — respondis la senkonscia Gre-ko. Sed vidant
 
 —ĉu efektive … — demandis Ramzes la pastron — ĉu efektive vi ordonis, sankta viro, mortigi la kaptitojn, spite mia promeso, ke ili ricevos la pardonon? …
 
-—Via ekscelenco ne estis en la tendaro — respondis Mentezufis — do la respondeco pri tiu ĉi ago ne falas sur vin. Mi devas obei niajn militajn leĝojn, kiuj ordonas ekstermi la perfidajn soldatojn. La militistoj, kiuj antaŭe servis lian sanktecon kaj poste kuniĝis kun la malamikoj, devas esti tuj morti-
-
-gataj — jen la leĝo.
+—Via ekscelenco ne estis en la tendaro — respondis Mentezufis — do la respondeco pri tiu ĉi ago ne falas sur vin. Mi devas obei niajn militajn leĝojn, kiuj ordonas ekstermi la perfidajn soldatojn. La militistoj, kiuj antaŭe servis lian sanktecon kaj poste kuniĝis kun la malamikoj, devas esti tuj mortigataj — jen la leĝo.
 
 —Kaj se mi estus ĉi tie? …
 
@@ -10378,9 +10144,7 @@ ke la senarmila bando, proksimiĝanta al la intermonto, senĉese kreskas.
 
 Laŭ la ordono de la kronprinco, multenombraj taĉmentoj
 
-de rajdistoj esploris la ĉirkaŭaĵon en ĉiuj direktoj: ĉu ie ne kaŝas sin malamika armeo? Eĉ la pastroj, kunpreninte malgrandan kapelon de Amon, suriris la supron de la plej prok-
-
-sima altaĵo kaj diservis tie. Reveninte en la tendaron, ili certigis la princon, ke, vere, proksimiĝas kelkmila bando de senarmilaj Libianoj, sed armeo estas nenie, en almenaŭ trimejla radio.
+de rajdistoj esploris la ĉirkaŭaĵon en ĉiuj direktoj: ĉu ie ne kaŝas sin malamika armeo? Eĉ la pastroj, kunpreninte malgrandan kapelon de Amon, suriris la supron de la plej proksima altaĵo kaj diservis tie. Reveninte en la tendaron, ili certigis la princon, ke, vere, proksimiĝas kelkmila bando de senarmilaj Libianoj, sed armeo estas nenie, en almenaŭ trimejla radio.
 
 La princo komencis ridi la raporton.
 
@@ -10396,9 +10160,7 @@ Amon kaj komencis preĝi. Kaj kiam la princo, lavinte sin, demetis la sandalojn 
 
 diris al li, ke li rigardu la muron.
 
-Post momento komenciĝis piaj kantoj, dum kiuj sur la interna muro de la kesto aperis luma rondo. Baldaŭ la hela ko-
-
-loro malklariĝis: la princo ekvidis sablan ebenaĵon, sur ĝi ŝtonegojn, kaj apud ili postenojn de la Azianoj! …
+Post momento komenciĝis piaj kantoj, dum kiuj sur la interna muro de la kesto aperis luma rondo. Baldaŭ la hela koloro malklariĝis: la princo ekvidis sablan ebenaĵon, sur ĝi ŝtonegojn, kaj apud ili postenojn de la Azianoj! …
 
 La pastroj komencis kanti pli laŭte kaj la bildo aliiĝis. Estis videbla alia loko en la dezerto, kaj sur ĝi homoj, ne pli grandaj ol formikoj. Iliaj movoj, vestoj, eĉ vizaĝoj estis tiel klare videblaj, ke la princo povus ilin priskribi! …
 
@@ -10411,9 +10173,7 @@ lin:
 —Nun, erpatre, ĉu vi kredas la potencon de la egiptaj dioj?
 
 
-—Vere — respondis la princo — vi estas tiel grandaj saĝuloj, ke la tuta mondo devus respektegi vin kaj fari al vi oferojn. Se vi same scias vidi la estontecon, nenio povas kon-
-
-traŭstari al vi.
+—Vere — respondis la princo — vi estas tiel grandaj saĝuloj, ke la tuta mondo devus respektegi vin kaj fari al vi oferojn. Se vi same scias vidi la estontecon, nenio povas kontraŭstari al vi.
 
 Post tiuj ĉi vortoj de la princo, unu el la pastroj eniris en la kapelon, komencis preĝi kaj baldaŭ eksonis de tie voĉo, parolanta:
 
@@ -10530,9 +10290,7 @@ Forlasinte la kunvenon, la princo demandis Mentezufison:
 
 — Sed li faris tiel grandajn servojn al Egipto, ke oni devas
 
-certigi al li eternan vivon ekster la tombo. Se do via ekscelenco permesos, ankoraŭ hodiaŭ ni sendos la korpon de la bra-
-
-va viro Memfison, por fari el ĝi mumion kaj transporti ĝin en
+certigi al li eternan vivon ekster la tombo. Se do via ekscelenco permesos, ankoraŭ hodiaŭ ni sendos la korpon de la brava viro Memfison, por fari el ĝi mumion kaj transporti ĝin en
 
 ĝian eternan loĝejon, inter la reĝajn tombojn en Teboj.
 
@@ -10561,9 +10319,7 @@ Je la naŭa horo matene antaŭ la tendo de la kronprinco
 
 haltis lia orita milita ĉaro. La ĉevaloj, ornamitaj per strutaj flugiloj, tiel saltis, ke ĉiun devis teni du ĉevalistoj.
 
-Ramzes eliris el la tendo, sidiĝis en la ĉaron kaj mem prenis la kondukilojn; la lokon de la veturigisto okupis ĉe lia flanko lia konsilanto, la pastro Pentuer. Unu el la generaloj malfermis super la princo grandan verdan ombrelon; ĉe la flan-
-
-koj kaj post la ĉaro iris la grekaj oficiroj en oritaj armaĵoj. Iom malantaŭe sekvis malgranda gvardia taĉmento, kaj en ĝia me-zo Teęnna, la filo de la libia ĉefo Musavasa.
+Ramzes eliris el la tendo, sidiĝis en la ĉaron kaj mem prenis la kondukilojn; la lokon de la veturigisto okupis ĉe lia flanko lia konsilanto, la pastro Pentuer. Unu el la generaloj malfermis super la princo grandan verdan ombrelon; ĉe la flankoj kaj post la ĉaro iris la grekaj oficiroj en oritaj armaĵoj. Iom malantaŭe sekvis malgranda gvardia taĉmento, kaj en ĝia me-zo Teęnna, la filo de la libia ĉefo Musavasa.
 
 Kelkcenton da paŝoj de la Egiptanoj, ĉe la eliro el la glaŭka intermonto, staris la malĝoja amaso de la Libianoj, petegantaj ta pardonon de la venkinto.
 
@@ -10582,9 +10338,7 @@ diris al Musavasa:
 
 —ĉu vi ne pensas, ke en la nuna momento ni agos pli prudente, konfidante al la rapideco de niaj ĉevaloj, ol al la pardono de la faraona filo? … Li estas, oni diras, rabia leono, kiu eĉ karesante deŝiras la haŭton; kaj ni estas kiel ŝafidoj, forŝiritaj de la mametoj de la patrino …
 
-—Faru, kiel vi volas — respondis Musavasa — vi havas antaŭ vi la tutan dezerton. Sed min la popolo sendis, por ke mi pagu niajn kulpojn, kaj, antaŭ ĉio, mi havas mian filon Te-
-
-ęnnan, sur kiun la princo disverŝos sian koleron, se mi ne
+—Faru, kiel vi volas — respondis Musavasa — vi havas antaŭ vi la tutan dezerton. Sed min la popolo sendis, por ke mi pagu niajn kulpojn, kaj, antaŭ ĉio, mi havas mian filon Teęnnan, sur kiun la princo disverŝos sian koleron, se mi ne
 
 sukcesos ricevi lian pardonon per miaj petegoj.
 
@@ -10627,9 +10381,7 @@ Dume Pentuer, staranta sur la princa ĉaro, murmuretis al
 
 sia sinjoro:
 
-—Via vizaĝo montru al ili nek severecon, nek ĝojon. Prefere estu trankvila, kiel la dio Amon, kiu malestimas siajn ma-
-
-lamikojn kaj ne ĝojas pro malgravaj triumfoj …
+—Via vizaĝo montru al ili nek severecon, nek ĝojon. Prefere estu trankvila, kiel la dio Amon, kiu malestimas siajn malamikojn kaj ne ĝojas pro malgravaj triumfoj …
 
 Fine la pentofarantaj Libianoj haltis antaŭ la princo, kiu de la ĉaro rigardis ilin, kiel severa hipopotamo anasidojn, kiuj nenien povas sin kaŝi de ĝia forto.
 
@@ -10700,9 +10452,7 @@ donacis al vi saĝon, indan de la membro de la plej alta kolegio.
 
 Eksonis trumpetoj kaj tamburoj kaj oni komencis la triumfan marŝon.
 
-En la fronto paŝis nudaj sklavoj kun la donacoj, kondukataj de eminentaj Libianoj. Oni portis orajn kaj arĝentajn di-
-
-ojn, skatolojn kun parfumoj, emajlitajn vazojn, teksaĵojn, meblojn, fine orajn pladojn, ŝarĝitajn per rubenoj, safiroj kaj smeraldoj. La sklavoj, portantaj ilin, havis razitajn kapojn kaj buŝojn, ligitajn per tukoj, por ke iu ne ŝtelu multekostan juvelon.
+En la fronto paŝis nudaj sklavoj kun la donacoj, kondukataj de eminentaj Libianoj. Oni portis orajn kaj arĝentajn diojn, skatolojn kun parfumoj, emajlitajn vazojn, teksaĵojn, meblojn, fine orajn pladojn, ŝarĝitajn per rubenoj, safiroj kaj smeraldoj. La sklavoj, portantaj ilin, havis razitajn kapojn kaj buŝojn, ligitajn per tukoj, por ke iu ne ŝtelu multekostan juvelon.
 
 La princo Ramzes apogis ambaŭ manojn sur la rando de la
 
@@ -10941,13 +10691,9 @@ silentoj, ke oni povis aŭdi la erojn, falantajn en la sablohor-loĝo.
 
 La princo rekonsciiĝis.
 
-—Klarigu al mi — diris li — sankta patro — se tio ne apartenas al la grandaj misteroj, kia diferenco estas inter la bruligado de la mortinto kaj farado de mumio? Kvankam mi aŭ-
+—Klarigu al mi — diris li — sankta patro — se tio ne apartenas al la grandaj misteroj, kia diferenco estas inter la bruligado de la mortinto kaj farado de mumio? Kvankam mi aŭdis ion pri tio en la lernejo, sed mi ne komprenas ĉi tiun pro-blemon, kiun Grekoj opinias tiel grava.
 
-dis ion pri tio en la lernejo, sed mi ne komprenas ĉi tiun pro-blemon, kiun Grekoj opinias tiel grava.
-
-—Ni opinias ĝin ankoraŭ pli grava, la plej grava — respondis la pastro. — Pri tio atestas niaj urboj de la mortintoj, kiuj okupas la tutan teron de la okcidenta dezerto. Pri tio atestas ankaŭ niaj piramidoj, tomboj de la faraonoj de la antikva ŝta-to, kaj la mnemonioj, grandegaj tomboj, elhakitaj en la ŝto-
-
-negoj, por la reĝoj de la nuna epoko. La enterigo kaj la tombo estas grava afero, la plej grava homa afero. En la korpa
+—Ni opinias ĝin ankoraŭ pli grava, la plej grava — respondis la pastro. — Pri tio atestas niaj urboj de la mortintoj, kiuj okupas la tutan teron de la okcidenta dezerto. Pri tio atestas ankaŭ niaj piramidoj, tomboj de la faraonoj de la antikva ŝta-to, kaj la mnemonioj, grandegaj tomboj, elhakitaj en la ŝtonegoj, por la reĝoj de la nuna epoko. La enterigo kaj la tombo estas grava afero, la plej grava homa afero. En la korpa
 
 
 formo ni vivas kvindek aŭ cent jarojn, niaj ombroj daŭras
@@ -11090,9 +10836,7 @@ lia ombro vivas kaj sin montras al la homoj. En niaj libroj oni notis milojn da 
 aliaj promenis en la loĝejo, laboris en la ĝardeno, aŭ ĉasis sur la montoj kun la ombroj de siaj hundoj kaj katoj. Aliaj timigis la homojn, detruis ilian havon, suĉis ilian sangon, eĉ logis al diboĉo … Sed estis ankaŭ bonaj ombroj: de patrinoj,
 
 
-gardantaj siajn infanojn; de soldatoj, avertantaj pri malamikaj embuskoj; de pastroj, kiuj malkovris al ni gravajn sekre-
-
-tojn … Ankoraŭ dum la 18-a dinastio la ombro de ˘eopso
+gardantaj siajn infanojn; de soldatoj, avertantaj pri malamikaj embuskoj; de pastroj, kiuj malkovris al ni gravajn sekretojn … Ankoraŭ dum la 18-a dinastio la ombro de ˘eopso
 
 (kiu terure premegis la popolon, konstruante la piramidon
 
@@ -11137,9 +10881,7 @@ Ne tre edifita per tia konkludo el la leciono, la sankta Mentezufis adiaŭis la 
 
 mortigis mian filon? … Tiel malgrandan infanon! … Kiam mi
 
-portis lin, li ridis kaj etendis al mi la manetojn! … Nekomprenebla afero, ke la homa koro povas enhavi tiom da mal-
-
-nobleco! Se Likon atencus mian vivon, mi komprenus, eĉ pardonus … Sed mortigi infanon …
+portis lin, li ridis kaj etendis al mi la manetojn! … Nekomprenebla afero, ke la homa koro povas enhavi tiom da malnobleco! Se Likon atencus mian vivon, mi komprenus, eĉ pardonus … Sed mortigi infanon …
 
 —ĉu oni rakontis al vi pri la sindono de Sara? — demandis Tutmozis.
 
@@ -11282,9 +11024,7 @@ Feliĉiginte tiel sian popolon, la estro de ĉio, kio ajn estas sub la suno prom
 
 patro kaj dio, la sankta faraono Ramzes! …”
 
-La sinjoro de la eterneco bonkore ridetis kaj per sia delikata, preskaŭ diafana mano tuŝetis la frizitan kapon de la bra-
-
-va knabo. Tiam la infano reale fariĝis princo, kvankam lia
+La sinjoro de la eterneco bonkore ridetis kaj per sia delikata, preskaŭ diafana mano tuŝetis la frizitan kapon de la brava knabo. Tiam la infano reale fariĝis princo, kvankam lia
 
 sankteco daŭrigis enigme rideti.
 
@@ -11303,9 +11043,7 @@ Antaŭ la vespero lia sankteco akceptis la viziton de la reĝino Nikotris, la pa
 
 dancojn kaj aŭskultis koncerton. Poste li ree iris sin bani, kaj purigita penetris en la kapelon de Oziriso, por senvestigi kaj kuŝigi en la liton la miraklan dion. Farinte tion, li sigelis la pordon de la kapelo kaj ĉirkaŭita de pastra procesio, iris en sian dormoĉambron.
 
-La pastroj ĝis la leviĝo de la suno en apuda ĉambro mallaŭte preĝis al la animo de la faraono, kiu dum la dormo es-
-
-tas inter la dioj. Tiam ili prezentis al ĝi petojn pri sukcesa plenumo de kurantaj ŝtataj aferoj, pri protekto de la limoj de Egipto kaj de la reĝaj tomboj, por ke neniu ŝtelisto kuraĝu
+La pastroj ĝis la leviĝo de la suno en apuda ĉambro mallaŭte preĝis al la animo de la faraono, kiu dum la dormo estas inter la dioj. Tiam ili prezentis al ĝi petojn pri sukcesa plenumo de kurantaj ŝtataj aferoj, pri protekto de la limoj de Egipto kaj de la reĝaj tomboj, por ke neniu ŝtelisto kuraĝu
 
 eniri tien kaj interrompi la eternan ripozon de la glorplenaj potenculoj. Sed la pastraj preĝoj, verŝajne de la nokta laciĝo, ne ĉiam estis efikaj: la embarasoj de la ŝtato kreskis, kaj oni ŝtelis en la sanktaj tomboj ne nur multekostajn objektojn, sed eĉ mumiojn de la faraonoj.
 
@@ -11319,9 +11057,7 @@ nuboj, la steloj falis pli multenombre ol ordinare, aŭ transflugis super la ter
 
 La sinjoro aŭskultis la raporton de la astrologoj, en okazo
 
-de ia eksterordinara fenomeno trankviligis ilin pri la sendanĝereco de la mondo kaj ordonis noti ĉiujn observojn en spe-
-
-cialaj tabeloj, kiujn oni ĉiumonate sendis al la pastroj de la templo de Sfinkso, la plej grandaj saĝuloj, kiujn posedis Egipto. Ili faris konkludojn el la tabeloj, sed la plej gravajn ili komunikis al neniu, eble nur al siająldeaj kolegoj en Babilono.
+de ia eksterordinara fenomeno trankviligis ilin pri la sendanĝereco de la mondo kaj ordonis noti ĉiujn observojn en specialaj tabeloj, kiujn oni ĉiumonate sendis al la pastroj de la templo de Sfinkso, la plej grandaj saĝuloj, kiujn posedis Egipto. Ili faris konkludojn el la tabeloj, sed la plej gravajn ili komunikis al neniu, eble nur al siająldeaj kolegoj en Babilono.
 
 Post noktomezo la faraono jam povis dormi ĝis la matena
 
@@ -11605,9 +11341,7 @@ La preĝoj de unuj kaj de aliaj, kvazaŭ du akcipitraj aroj,
 
 interbatalis super la tero kaj falis sur la dezerton. Amon eĉ ne rimarkis ilin.
 
-Kaj kien ajn la faraono turnis sian lacan pupilon, ĉie li vidis la samon. La kamparanoj preĝis pri la ripozo kaj pri mal-
-
-grandigo de la impostoj; la skribistoj — ke kresku la impostoj kaj neniam finiĝu la laboro. La pastroj petis Amonon pri longa vivo por Ramzes XII-a kaj pri ekstermo de Fenicianoj, kiuj malbonigis al ili la financajn operaciojn; la nomar˛oj alvokis la dion, por ke li konservu Fenicianojn kaj plej baldaŭ permesu suriri la tronon al Ramzes XIII-a, ĉar li metos bridon sur la absolutismon de la pastroj. La leonoj, ŝakaloj kaj hienoj spi-regis de malsato kaj de dezirego de freŝa sango; la cervoj, ka-preoloj kaj leporoj kun timo forlasis la kaŝejojn, sonĝante
+Kaj kien ajn la faraono turnis sian lacan pupilon, ĉie li vidis la samon. La kamparanoj preĝis pri la ripozo kaj pri malgrandigo de la impostoj; la skribistoj — ke kresku la impostoj kaj neniam finiĝu la laboro. La pastroj petis Amonon pri longa vivo por Ramzes XII-a kaj pri ekstermo de Fenicianoj, kiuj malbonigis al ili la financajn operaciojn; la nomar˛oj alvokis la dion, por ke li konservu Fenicianojn kaj plej baldaŭ permesu suriri la tronon al Ramzes XIII-a, ĉar li metos bridon sur la absolutismon de la pastroj. La leonoj, ŝakaloj kaj hienoj spi-regis de malsato kaj de dezirego de freŝa sango; la cervoj, ka-preoloj kaj leporoj kun timo forlasis la kaŝejojn, sonĝante
 
 konservi sian mizeran vivon ankoraŭ unu tagon. La sperto
 
@@ -11721,9 +11455,7 @@ XXIV
 
 tri regimentoj devis marŝi Libion kaj resti garnizone en la urboj, la resto de la egipta armeo kun la kronprinco devis reveni hejmen.
 
-La armeo akceptis la ordonon per ĝojaj krioj, ĉar la kelktaga restado en la dezerto jam komencis esti peza por ili. Mal-
-
-graŭ la transportoj el Egipto kaj el la venkita Libio, oni ne havis tro multe da nutraĵo; la akvo en la putoj, rapide elfosi-taj, jam estis elĉerpita; la suna fajro bruligis la korpon, la flavruĝa sablo pikis la pulmojn kaj okulojn. La soldatoj komencis malsaniĝi je disenterio kaj je inflamo de la palpebroj.
+La armeo akceptis la ordonon per ĝojaj krioj, ĉar la kelktaga restado en la dezerto jam komencis esti peza por ili. Malgraŭ la transportoj el Egipto kaj el la venkita Libio, oni ne havis tro multe da nutraĵo; la akvo en la putoj, rapide elfosi-taj, jam estis elĉerpita; la suna fajro bruligis la korpon, la flavruĝa sablo pikis la pulmojn kaj okulojn. La soldatoj komencis malsaniĝi je disenterio kaj je inflamo de la palpebroj.
 
 Ramzes ordonis kunmeti la tendojn. Tri regimentojn de
 
@@ -11746,9 +11478,7 @@ diris:
 
 La pastro klinis la kapon.
 
-La princo lasis al Mentezufis la superan komandon, petante lin, ke li en nenio ŝanĝu la donitajn ordonojn, ne interkonsiliĝinte kun la civilaj generaloj. Kaj li mem, preninte Pentueron, Tutmozison kaj dudek plej bonajn aziajn rajdistojn, ra-
-
-pide ektrotis al Memfiso.
+La princo lasis al Mentezufis la superan komandon, petante lin, ke li en nenio ŝanĝu la donitajn ordonojn, ne interkonsiliĝinte kun la civilaj generaloj. Kaj li mem, preninte Pentueron, Tutmozison kaj dudek plej bonajn aziajn rajdistojn, rapide ektrotis al Memfiso.
 
 Post kvin horoj ili atingis la mezon de la vojo, kaj kiel diris Mentezufis, ili trovis tie freŝajn ĉevalojn kaj novan sekvantaron. La Azianoj restis tie, la princo kun siaj du kunuloj kaj kun la nova eskorto, post mallonga ripozo, ekveturis antaŭen.
 
@@ -11779,9 +11509,7 @@ ekbrilis la vico de la piramidoj, ĝis fine ĉio fandiĝis en pala krepusko.
 
 Kiam falis la nokto, la vojaĝantoj atingis la grandegan landon de la mortintoj, kiu sur la maldekstra bordo de la rivero sur la altaĵoj okupis spacon da kelkdeko da kilometroj.
 
-Tie dum la Antikva ŝtato oni enterigis por eterne Egiptanojn: la reĝojn en grandegaj piramidoj, la princojn kaj al-
-
-trangulojn en malpli grandaj, la simplulojn en terdomoj. Tie
+Tie dum la Antikva ŝtato oni enterigis por eterne Egiptanojn: la reĝojn en grandegaj piramidoj, la princojn kaj altrangulojn en malpli grandaj, la simplulojn en terdomoj. Tie
 
 ripozis milionoj da mumioj ne nur de homoj, sed ankaŭ de
 
@@ -11805,9 +11533,7 @@ tia sakrilego? … Nur la malvirtaj Tebanoj (sekiĝu iliaj brakoj!) maltrankvili
 
 —Kion signifas la fajroj tie, norde? — intermetis la princo.
 
-—Sendube, sinjoro, vi venas de malproksime, se vi ne scias tion — oni respondis. — Morgaŭ ja revenas nia kronprin-
-
-co kun la venka armeo … Granda militestro! … En unu batalo li rompis la mizerajn Libianojn … La popolo eliris el Mem-
+—Sendube, sinjoro, vi venas de malproksime, se vi ne scias tion — oni respondis. — Morgaŭ ja revenas nia kronprinco kun la venka armeo … Granda militestro! … En unu batalo li rompis la mizerajn Libianojn … La popolo eliris el Mem-
 
 
 fiso, por solene saluti lin … Tridek mil kapoj … Kia krio leviĝos! …
@@ -11820,9 +11546,7 @@ La ĉevaloj estis lacaj kaj oni devis halti. La princo sendis
 
 kelke da rajdistoj mendi ŝipojn sur la rivero, kaj la reston de la sekvantaro li haltigis apud aro de palmoj, kiuj tiam kreskis inter la piramidoj kaj la sfinkso.
 
-La piramidoj formas nordan finon de la grandega tombejo. Sur ebenaĵo, kies supraĵo ne superas unu kvadratan kilo-
-
-metron, kovrita de kreskaĵoj de la dezerto, dense staras multenombraj tomboj kaj malgrandaj piramidoj, kiujn superas la
+La piramidoj formas nordan finon de la grandega tombejo. Sur ebenaĵo, kies supraĵo ne superas unu kvadratan kilometron, kovrita de kreskaĵoj de la dezerto, dense staras multenombraj tomboj kaj malgrandaj piramidoj, kiujn superas la
 
 tri plej grandaj piramidoj: de ˘eops, Kefren kaj Mikerin, fine Sfinkso. La interspaco inter la kolosaj konstruaĵoj atingas apenaŭ kelkcenton da paŝoj. La tri piramidoj staras en unu vico, de la nord-oriento al la sud-okcidento; oriente de ĉi tiu linio, plej proksime de Nilo kuŝas Sfinkso, ĉe kies piedoj sin etendis la subtera templo de Horus.
 
@@ -11902,10 +11626,7 @@ Ramzeson malagrable impresis ĉi tiu eksplodo.
 
 —Mia sankta patro — diris li post momento — alie prezentis al mi ĉi tiujn aferojn. Kiam ni estis ĉi tie antaŭ kvin jaroj, la dia sinjoro rakontis al mi la jenan historion:
 
-”Dum la regado de la faraono Tutmozis, venis etiopiaj senditoj por difini la sumon de la pagotaj tributoj. Tio estis mal-humila popolo! Ili diris, ke unu perdita milito signifas neni-on, ĉar en la dua la sorto povas esti favora por ili, kaj kelke da monatoj ili marĉandis pri la tributo. Vane la saĝa reĝo, volante delikate klarigi al ili, montris al ili niajn ŝoseojn kaj kanalojn. Ili respondis, ke en sia lando ili havas la akvon senpage, kie ili volas. Vane oni malkovris al ili la trezorejojn de la temploj, ili diris, ke ilia tero kaŝas pli multe da oro kaj multekostaj ŝtonoj, ol la tuta Egipto. Vane la sinjoro ekzercis an-taŭ ili siajn armeojn, ili respondis, ke Etiopianoj estas pli mul-336
-
-
-tenombraj, ol la soldatoj de lia sankteco. Tiam la faraono alkondukis ilin en ĉi tiun lokon, kie ni staras kaj montris al ili la piramidojn. La etiopiaj senditoj ĉirkaŭiris ilin, legis la sur-skribojn kaj … en la sekvinta tago subskribis la traktaton, kian oni postulis de ili.” — ĉar mi ne komprenis la historion, —
+”Dum la regado de la faraono Tutmozis, venis etiopiaj senditoj por difini la sumon de la pagotaj tributoj. Tio estis mal-humila popolo! Ili diris, ke unu perdita milito signifas neni-on, ĉar en la dua la sorto povas esti favora por ili, kaj kelke da monatoj ili marĉandis pri la tributo. Vane la saĝa reĝo, volante delikate klarigi al ili, montris al ili niajn ŝoseojn kaj kanalojn. Ili respondis, ke en sia lando ili havas la akvon senpage, kie ili volas. Vane oni malkovris al ili la trezorejojn de la temploj, ili diris, ke ilia tero kaŝas pli multe da oro kaj multekostaj ŝtonoj, ol la tuta Egipto. Vane la sinjoro ekzercis an-taŭ ili siajn armeojn, ili respondis, ke Etiopianoj estas pli multenombraj, ol la soldatoj de lia sankteco. Tiam la faraono alkondukis ilin en ĉi tiun lokon, kie ni staras kaj montris al ili la piramidojn. La etiopiaj senditoj ĉirkaŭiris ilin, legis la sur-skribojn kaj … en la sekvinta tago subskribis la traktaton, kian oni postulis de ili.” — ĉar mi ne komprenis la historion, —
 
 daŭrigis Ramzes — mia sankta patro klarigis ĝin al mi. ”Filo
 
@@ -11915,9 +11636,7 @@ piramidon, li kunmetus malgrandan amaseton da ŝtonoj kaj
 
 post kelke da horoj li forlasus la laboron, demandinte sin
 
-mem: por kio ĝi servos al mi? Dek, cent aŭ mil homoj amasigus iom pli multe da ŝtonoj, kunŝutus ilin senorde kaj for-
-
-lasus la laboron post kelke da tagoj. ĉar por kio servus la laboro? Sed kiam egipta faraono, kiam la egipta ŝtato decidas
+mem: por kio ĝi servos al mi? Dek, cent aŭ mil homoj amasigus iom pli multe da ŝtonoj, kunŝutus ilin senorde kaj forlasus la laboron post kelke da tagoj. ĉar por kio servus la laboro? Sed kiam egipta faraono, kiam la egipta ŝtato decidas
 
 amasigi ŝtonojn, ĝi kunpelas milojn da homoj kaj konstruas
 
@@ -11935,9 +11654,7 @@ volo de la faraono, kiu amasigis monton da ŝtonoj nur tial, ke tiel plaĉis al 
 
 — demandis subite Pentuer.
 
-—Ne — respondis la princo sen ŝanceliĝo. — Kiam la faraonoj jam unu fojon montris sian potencon, ili povas esti kom-
-
-patemaj. Se nur oni ne provus kontraŭstari iliajn ordonojn …
+—Ne — respondis la princo sen ŝanceliĝo. — Kiam la faraonoj jam unu fojon montris sian potencon, ili povas esti kompatemaj. Se nur oni ne provus kontraŭstari iliajn ordonojn …
 
 —Kaj ĉi tiu junulo havas apenaŭ dudek tri jarojn! — diris
 
@@ -11986,9 +11703,7 @@ Antaŭ ili malrapide, de la fundo de la nokto eliĝis stranga
 
 ombro. Tio estis konstruaĵo kvindek paŝojn longa, tri etaĝojn alta, havanta ĉe la flanko kvinetaĝan turon de neordinara formo.
 
-—Kaj Sfinkso — diris la incitita princo — pure pastra verko! … ĉiufoje, kiam mi vidis ĝin, tage aŭ nokte, ĉiam turmen-
-
-tis min la demando: kio tio estas kaj por kio? … La piramidojn mi komprenas. La potenca faraono volis montri sian forton,
+—Kaj Sfinkso — diris la incitita princo — pure pastra verko! … ĉiufoje, kiam mi vidis ĝin, tage aŭ nokte, ĉiam turmentis min la demando: kio tio estas kaj por kio? … La piramidojn mi komprenas. La potenca faraono volis montri sian forton,
 
 aŭ eble, kio estas pli prudenta, li volis garantii al si eternan vivon en trankvilo, kiun neniu ŝtelisto aŭ malamiko povus rompi. Sed ĉi tiu Sfinkso! … Sendube tio estas nia sankta pastra-ro, kiu havas tre grandan kaj saĝan kapon, kaj sube leonajn
 

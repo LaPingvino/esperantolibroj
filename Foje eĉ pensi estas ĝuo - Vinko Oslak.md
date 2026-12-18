@@ -324,10 +324,7 @@ kaj de la homaro entute, ne estas pure hazarda ariĝo de neligitaj kaj sensencaj
 
 ĝardeno (edeno) de vera *naiveco*, do de tia homo, kia li estis naskita, en la urbon, kiu estos lasita desur la ĉielo kaj en tiu ĉi historio ĝi nomiĝas Nova Jerusalemo, la urbo de la perfekta kultureco, sed precipe pere de sufe-rado akirita saviteco. Ne nur pri tio. Vere sciense pensas nur tiu, kiu sub la ŝajna kaoteco de la mondo vidas ĝian kosmecon, ĝian ordon. Kaj arte postkreas vere nur tiu, kiu tiun ĉi ordon sentas kaj ĝin montras kaj demonstras, kiel ĝin demonstras la vivo mem. Ili ambaŭ, la scienco kaj la arto, nur vera scienco kaj nur aŭtenta arto, ne estas io alia ol la malkovrado, demonstrado, klarigado, scenigado kaj imitado de tiu pli profunda ordo de la mondo, de la homo kaj de la tuta homaro. Ili ambaŭ, la scienco kaj la arto, malpli cetere ol la kredo kaj filozofio, sed simile kiel arkeologio kaj paleontologio, defosas seg-menton post segmento de la unuavide kaosaj hazardaj tavoloj kaj malkovras antaŭ la supraĵa homo la pli pro-fundajn tavolojn de la ordo kaj senco, la ordo en la kozoj kaj la sencon en la homa vivo.
 
-Tiel la filozofio min instruas pliprofundigi kaj plilarĝigi mian spektadon en la spaco; pliprogundigi kaj plilarĝigi la rigardon en la tempo; ĉe la lernado el la historio, priskribanta la jam postlasitan vojon, kaj ĉe la lega-42
-
-
-do kaj pripensado de la profetoj, kiuj anoncas la vojon estonte.
+Tiel la filozofio min instruas pliprofundigi kaj plilarĝigi mian spektadon en la spaco; pliprogundigi kaj plilarĝigi la rigardon en la tempo; ĉe la lernado el la historio, priskribanta la jam postlasitan vojon, kaj ĉe la legado kaj pripensado de la profetoj, kiuj anoncas la vojon estonte.
 
 La filozofio instruas min mezuri kaj pesi. Ke mi sciu mezuri kaj pesi inter la tuto kaj ĝia parto, inter la eterno kaj io portempa, inter io esenca kaj io kontingenta, inter io centra kaj io efemera, inter la pezo de la tago kaj la savita facilo de la eterno. Ke mi sciu, kiom valoras la mono — ne en ekvivalento kun aliaj valutoj aŭ kun la oro aŭ kun la nacia riĉeco aŭ kun la mezuro de la ĉiutaga pano kaj aliaj bonaĵoj, sed en la proporcio kun tio, per kio ni aĉetos nian eternecon. Por ke mi sciu, kiom valoras kariera pozicio aŭ honoro aŭ titolo inter la homoj —
 
@@ -1191,9 +1188,7 @@ unu piedon levi de la tero kaj disponigi sin al la pligrandiĝanta labilo de la 
 
 Ne nur, ke oni ne povus marŝi, ke oni estus por ĉiam fiksita sur la sama loko, se oni vere (se oni povus, sed oni ne povas!) starus ambaŭpiede sur la firma grundo; envere per ambaŭ piedoj sur la tero oni eĉ stari ne povus.
 
-Ankaŭ kiam oni staras, oni nevideble, nur por propra sentivo registreble, movas piedojn sur la sama loko, serĉante tiel sian ekvilibron. Se oni troviĝas en tramo, kiu senĉese bremsas kaj akcelas, tiam oni movas siajn piedojn surloke pli forte kaj videble. Sindisponigo al la sen-
-
-ĉesaj etaj momentoj de nestabileco kaj necerteco en malgrandaj dimensioj pridonacas la homon per stabilo kaj certeco en granda dimensio. Tial tiuj, kiuj ĉie serĉas kaj postulas ekvilibron kaj certecon, falos, dum la aliaj, kiuj kredas je la saĝeco de necerteco, restos rekte sur siaj piedoj.
+Ankaŭ kiam oni staras, oni nevideble, nur por propra sentivo registreble, movas piedojn sur la sama loko, serĉante tiel sian ekvilibron. Se oni troviĝas en tramo, kiu senĉese bremsas kaj akcelas, tiam oni movas siajn piedojn surloke pli forte kaj videble. Sindisponigo al la senĉesaj etaj momentoj de nestabileco kaj necerteco en malgrandaj dimensioj pridonacas la homon per stabilo kaj certeco en granda dimensio. Tial tiuj, kiuj ĉie serĉas kaj postulas ekvilibron kaj certecon, falos, dum la aliaj, kiuj kredas je la saĝeco de necerteco, restos rekte sur siaj piedoj.
 
 
 Malantaŭ ĉio troviĝas la mono. Tio en la plej multaj okazoj estas vera. Sed pli signifoplena vero estas, ke antaŭ ĉio troviĝas Dio . . .

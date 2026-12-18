@@ -93,17 +93,13 @@ I. EN BERTRAMKA
 
 Silenta somera vespero…
 
-Sufoka, sed bonodora aero penetras tra malfermitaj fenestroj en teretaĝan ĉambron, en kiu apud la fortepiano si-
-
-das pli ol tridekjara viro de malgranda, pli multe ŝvelinta, ol korpulenta talio.
+Sufoka, sed bonodora aero penetras tra malfermitaj fenestroj en teretaĝan ĉambron, en kiu apud la fortepiano sidas pli ol tridekjara viro de malgranda, pli multe ŝvelinta, ol korpulenta talio.
 
 Dum du tagoj kaj du noktoj li ne estas elirinta el sia laborĉambro. Laŭ sia kutimo li estas laborinta kun streĉo de ĉiuj siaj fortoj.
 
 Vane klopodis la dommastro ellogi lin sub la liberan ĉielon
 
-en la freŝan, sanigan aeron en la ombroplenan ĝardenon, kuŝantan laŭlonge la vinberejo Bertramka antaŭ la fortikaĵpor-
-
-dego de Oujezd en la silenta valeto inter la okcidenta dekli-vo de l’altaĵo Mrázovka kaj la orienta deklivo de l’monteto
+en la freŝan, sanigan aeron en la ombroplenan ĝardenon, kuŝantan laŭlonge la vinberejo Bertramka antaŭ la fortikaĵpordego de Oujezd en la silenta valeto inter la okcidenta dekli-vo de l’altaĵo Mrázovka kaj la orienta deklivo de l’monteto
 
 super la tombejo de Malá Strana**1**.
 
@@ -130,9 +126,7 @@ Lia spirito eĉ tie ĉi, kie ŝajne estis nenia impulso al la spirita laboro, fe
 
 Li klopodis pri la afero treege grava, pri finigo de l’nova
 
-opero, kiun li ĵus kun granda entuziasmo komencis komponi. La genia spirito havis komprenon por nenio, sole por me-
-
-lodioj de siaj herooj — ĉio cetera — eĉ la plej kara amuzo,
+opero, kiun li ĵus kun granda entuziasmo komencis komponi. La genia spirito havis komprenon por nenio, sole por melodioj de siaj herooj — ĉio cetera — eĉ la plej kara amuzo,
 
 ludo sur bilardo, cedis tute en malproksimon…
 
@@ -185,9 +179,7 @@ tonoj de l’kanto najtingala momenton aŭskultis, malrapide
 
 stariĝis kaj alproksimiĝinte al la malfermita fenestro, rigardis senpense en la ruĝetan malplenon.
 
-Poste li turnis sin malrapide — senpense malfermis la pordon, senpense malsupreniris en la ĝardenon kaj iris malrap-
-
-ide unue sur la vojetoj surŝutitaj de la flava sablo, poste sur **7**
+Poste li turnis sin malrapide — senpense malfermis la pordon, senpense malsupreniris en la ĝardenon kaj iris malrapide unue sur la vojetoj surŝutitaj de la flava sablo, poste sur **7**
 
 
 *e* LIBRO
@@ -304,9 +296,7 @@ Silueto de l’knabino malproksimiĝas pli kaj pli, ŝia kanto
 
 malaperas, ĝis fine mortas…
 
-Mozart staras ankoraŭ sur la sama loko senmove kiel statuo. Sed en lia animo estas lume — la animpremiteco, la se-
-
-nespero estas tute forpelitaj.
+Mozart staras ankoraŭ sur la sama loko senmove kiel statuo. Sed en lia animo estas lume — la animpremiteco, la senespero estas tute forpelitaj.
 
 Antaŭ lia spirita rigardo vidiĝas klara, ĝojiga perspektivo; ĉar kie simplaj knabinoj kantas tiajn kantojn, kian li ĵus aŭdis, tie oni devas havi komprenon por natura muziko, pri kiu li ĉiam revas — tie estas neeble, ke lia verko — —
 
@@ -385,9 +375,7 @@ La viro en la veturilo aŭdinte la vorton ”rekviemo” diritan
 
 per konata voĉo elrigardis el la veturilo.
 
-”Mi tre petas, sinjoro Mozart — kio okazos kun la rekviemo?” turnis sin la nigre vestita nekonato al la glora kompo-
-
-nisto.
+”Mi tre petas, sinjoro Mozart — kio okazos kun la rekviemo?” turnis sin la nigre vestita nekonato al la glora komponisto.
 
 ”Ah — pardonu!” respondis Mozart. ”is nun malgraŭ plej
 
@@ -430,9 +418,7 @@ Tuj post la unua ekskuo de la veturilo ekparolis la edzino
 
 de Mozart, dirante:
 
-”Domaĝe, kara Wolfgang, ke pro amasiĝo de neprokrasteblaj laboroj estis al vi neeble komponi la menditan rekvie-
-
-mon. La honorario estas vere granda kaj la mendinto eble
+”Domaĝe, kara Wolfgang, ke pro amasiĝo de neprokrasteblaj laboroj estis al vi neeble komponi la menditan rekviemon. La honorario estas vere granda kaj la mendinto eble
 
 mendus ankoraŭ novan verkon…”
 
@@ -632,9 +618,7 @@ sole la sekvo de l’malsane ekscitita fantazio kaj ke ĉiuj ĉi kaj 1 Parko de 
 
 *e* LIBRO
 
-similaj pensoj denove forlasos lin, kiam li almenaŭ iom resaniĝos; sed Mozart ploris maldolĉe kaj parolis kelke da tute deliraj frazoj, kiuj atentigis lian edzinon pri la minacanta dan-
-
-ĝero.
+similaj pensoj denove forlasos lin, kiam li almenaŭ iom resaniĝos; sed Mozart ploris maldolĉe kaj parolis kelke da tute deliraj frazoj, kiuj atentigis lian edzinon pri la minacanta danĝero.
 
 Reveninte kun la edzo hejmen ŝi senprokraste venigis la
 
@@ -673,9 +657,7 @@ l’amikeco” por la loĝio framasona, kies ano li estis kaj la favora akcepto 
 
 Nerezisteble li sopiris denove labori.
 
-Li insiste petis sian edzinon, ke ŝi redonu al li la partituron de la formetita rekviemo kaj la edzino opiniante, ke la danĝero pasis, plenumis lian peton. Sed apenaŭ Mozart komen-
-
-cis denove labori, apenaŭ li denove enprofundiĝis en la laboron kaj en la pensojn tiel seriozajn, verajn kaj malĝojajn, kiaj sekvas la komponadon de la rekviemo, atakis lin denove la
+Li insiste petis sian edzinon, ke ŝi redonu al li la partituron de la formetita rekviemo kaj la edzino opiniante, ke la danĝero pasis, plenumis lian peton. Sed apenaŭ Mozart komencis denove labori, apenaŭ li denove enprofundiĝis en la laboron kaj en la pensojn tiel seriozajn, verajn kaj malĝojajn, kiaj sekvas la komponadon de la rekviemo, atakis lin denove la
 
 animaj kaj korpaj doloroj kun duobla forteco.
 
@@ -685,9 +667,7 @@ En kvin tagoj falis Mozart en la liton, ne leviĝis plu de ĝi kaj senĉese esti
 
 Dume, kiam Mozart kun ŝvelintaj manoj kaj piedoj, nepovante sin movi, kuŝis en la morta lito, oni raportis al li, ke li estas elektita kapelestro ĉe la katedrala preĝejo de la sankta Stefano en Vieno. Tiun oficon, kun kiu jam de longe estis kunigita granda salajro kaj samtempe ankoraŭ tiel grandaj flankaj enspezoj, donis al li la magistrato de Vieno.
 
-Baldaŭ direktoroj de l’multaj teatroj, al kiuj la brila akcepto de la ”Sorĉa fluto” malfermis la okulojn, komencis aspiri la favoron de la glora komponisto konkurante inter si kaj pro-ponante sumojn, kiujn Mozart mem postulus por siaj laboroj. Samtempe ricevis Mozart el Breslau kaj Amsterdam skri-
-
-bajn proponojn, ke li faru por granda honorario periodajn
+Baldaŭ direktoroj de l’multaj teatroj, al kiuj la brila akcepto de la ”Sorĉa fluto” malfermis la okulojn, komencis aspiri la favoron de la glora komponisto konkurante inter si kaj pro-ponante sumojn, kiujn Mozart mem postulus por siaj laboroj. Samtempe ricevis Mozart el Breslau kaj Amsterdam skribajn proponojn, ke li faru por granda honorario periodajn
 
 verkojn de diversaj specoj.
 
@@ -918,9 +898,7 @@ iu envii la larmojn de l’ĝojo?”
 
 ”Mi ne envias la larmojn de l’ĝojo, sed la larmojn entute.
 
-Mi neniam ploris de ĝojo kaj mi timas — se iam la feliĉo deturnos sin de mi, ke mi ne povos plori, ke mi ne trovos kon-
-
-solon en la larmoj…”
+Mi neniam ploris de ĝojo kaj mi timas — se iam la feliĉo deturnos sin de mi, ke mi ne povos plori, ke mi ne trovos konsolon en la larmoj…”
 
 ”ĉu eble turmentas vin ia sensenca antaŭsento?”
 
@@ -1135,9 +1113,7 @@ La negranda ŝparaĵo kaj la malgranda heredaĵo de l’gepatroj, kiuj mortis du
 
 ĉio tiel simpla — tiel ordinara —
 
-Ankaŭ nun kiel antaŭe ŝi streĉis ĉiujn siajn fortojn; laborante dum tagoj kaj dum noktoj kun la diligenteco nelacige-
-
-bla, ŝi sukcesis almenaŭ defendi sntraŭ la morto de mal-sato — —
+Ankaŭ nun kiel antaŭe ŝi streĉis ĉiujn siajn fortojn; laborante dum tagoj kaj dum noktoj kun la diligenteco nelacigebla, ŝi sukcesis almenaŭ defendi sntraŭ la morto de mal-sato — —
 
 Oni ne miru pro tio, ke ŝi iom post iom vendis ĉion, kio
 
@@ -1195,9 +1171,7 @@ Kvankam ŝi kondutis dum tio iom mallerte, sed tamen vestis sin sufiĉe rapide k
 
 Kaj denove ŝi restis nedecidite kaj enprofundiĝinta la pensoj senmove stari, fikse rigardante la senfinan malplenon.
 
-La feliĉaj kaj dolĉaj rememoroj, kiuj antaŭ la momento trakuradis ŝian animon, donis la lokon al la rememoroj pli mal-
-
-ĝojaj kaj maldolĉaj, eĉ doloraj. ŝia pala, zorgoplena, sed ĝis nun ankoraŭ ĉarma vizaĝo vidigis melankolion.
+La feliĉaj kaj dolĉaj rememoroj, kiuj antaŭ la momento trakuradis ŝian animon, donis la lokon al la rememoroj pli malĝojaj kaj maldolĉaj, eĉ doloraj. ŝia pala, zorgoplena, sed ĝis nun ankoraŭ ĉarma vizaĝo vidigis melankolion.
 
 Subite ŝi estis interrompita en la enprofundiĝo.
 
@@ -1386,9 +1360,7 @@ Humile ekmovis la mona˛ino jese la kapon, vestis sin, kov-
 
 ris la vizaĝon per la vualo kaj konante la straton kaj la domon ŝi ekiris.
 
-Post dudek minutoj ŝi estis antaŭ la celo — en dezerta flanka strato antaŭ ekstremaĵa, malluma domo kun alta, kurbi-
-
-ĝanta tegmento. Per la fero surforĝita pordego kun antikva
+Post dudek minutoj ŝi estis antaŭ la celo — en dezerta flanka strato antaŭ ekstremaĵa, malluma domo kun alta, kurbiĝanta tegmento. Per la fero surforĝita pordego kun antikva
 
 fera martelo estas tute malfermita; sed la malgranda, mallarĝa korto ĉirkaŭata de la altaj apudaj konstruaĵoj estas dezerta, malafabla kaj en la ruĝeta vespera duonlumo preskaŭ
 
@@ -1408,9 +1380,7 @@ Momenton ŝi haltis, kvazaŭ ŝi volus ekspiri. Sed tuj poste
 
 — mallaŭte kaj singarde, kvazaŭ ŝi timus interrompi iun.
 
-Post la momento ekbruetis interne la riglilo, la pordo malfermiĝis kaj post ĝi aperis dekdujara blondhara knabino. Ek-
-
-vidinte la mona˛inon ŝi ekmurmuris ion kvazaŭ saluton kaj
+Post la momento ekbruetis interne la riglilo, la pordo malfermiĝis kaj post ĝi aperis dekdujara blondhara knabino. Ekvidinte la mona˛inon ŝi ekmurmuris ion kvazaŭ saluton kaj
 
 cedis; la mona˛ino eniris poste malkuraĝe kaj senbrue kiel
 
@@ -1496,9 +1466,7 @@ En la ĵus reganta flaveta duonlumo, kiam la krepusko estas venkata de modere fl
 
 en la salono posedas ian monaęje poezian aspekton — funebre malĝojan, malafablan, preskaŭ frostosentigan.
 
-Post momento la mona˛ino levis la kapon, kvazaŭ ia neatendita penso estus trakurinta ŝian animon kaj per unu ek-
-
-movo de la dekstra mano levis la densan vualon de la vizaĝo.
+Post momento la mona˛ino levis la kapon, kvazaŭ ia neatendita penso estus trakurinta ŝian animon kaj per unu ekmovo de la dekstra mano levis la densan vualon de la vizaĝo.
 
 ŝi estas knabino ĉirkaŭe dudek kvinjara kun neesprimebla
 
@@ -1595,9 +1563,7 @@ antaŭ kiu ĵus preĝas la genuanta mona˛ino. La mona˛ino
 
 komprenas tion kaj senvole, eĉ kontraŭ ŝia volo altrudas al ŝi la demandoj: ”Kiu mortis? Kiamaniere? ĉu li estis juna, maljuna, malfeliĉa?”…
 
-Sed ŝi mem ne respondas tiujn demandojn, ŝia animo estante de neniu vorto interrompata dum kelke da minutoj de-
-
-nove enprofundiĝas ankoraŭ pli en la preĝon.
+Sed ŝi mem ne respondas tiujn demandojn, ŝia animo estante de neniu vorto interrompata dum kelke da minutoj denove enprofundiĝas ankoraŭ pli en la preĝon.
 
 Subite estis aŭdataj el la apuda salono denove vortoj kaj
 
@@ -1632,9 +1598,7 @@ Jen ŝi ekpensas, ke ŝi genuas antaŭ la kadavro de juna knabino, jen denove, k
 
 kiu mortis de la marasmo; sed tuj denove laŭ la aŭditaj frag-mentoj ŝi opinias, ke ĝi estas virino en la plena, viva forto, kiun trafis ia granda malfeliĉo…
 
-Foje ŝi eĉ levis la rigardon kvazaŭ alforĝitan al unu punkto de la pupitro por rigardi en la ĉerkon; sed la ĉerko estis tro alte sur la katafalko — ŝi vidas nenion krom la antaŭo de la ĉerko: oritajn lignajn ”ungegojn” kaj sur ambaŭ flankoj ar-
-
-ĝentajn rondojn — kaj ŝia rigardo fiksas denove sur la sama
+Foje ŝi eĉ levis la rigardon kvazaŭ alforĝitan al unu punkto de la pupitro por rigardi en la ĉerkon; sed la ĉerko estis tro alte sur la katafalko — ŝi vidas nenion krom la antaŭo de la ĉerko: oritajn lignajn ”ungegojn” kaj sur ambaŭ flankoj arĝentajn rondojn — kaj ŝia rigardo fiksas denove sur la sama
 
 punkto, sur kiu ĝi estis antaŭe fiksita…
 
@@ -1688,9 +1652,7 @@ intermetis la pli malmola voĉo iel admone. ”ŝia konduto ŝajnis al mi ĉiam 
 
 *e* LIBRO
 
-nekomprenebla kompato…Ah, kara, karega onklinjo!” ŝi ĝemis karesante miajn vangojn. ”Ne koleru pro tio, ke mi alve-
-
-turas — mi alveturas lastafoje! Mi plu ne tedos vin — neniam!
+nekomprenebla kompato…Ah, kara, karega onklinjo!” ŝi ĝemis karesante miajn vangojn. ”Ne koleru pro tio, ke mi alveturas — mi alveturas lastafoje! Mi plu ne tedos vin — neniam!
 
 — ĉu vi komprenas?… Postmorgaŭ matene alveturos la patro
 
@@ -2049,9 +2011,7 @@ ne komprenis la kialon; ia dolĉa melankolio ekregis ŝin sim-
 
 ile kiel la feliĉan homon, kies animon trakuras la penso, ke li ne estas izolita kun sia ĝojo kaj feliĉo…
 
-Subite ŝajnas al ŝi, ke en la malantaŭo de la belega ĝardeno vidiĝas ĉiam pli granda perspektivo — kaj plej malproksi-
-
-me — ŝi vidis konatan, tre konatan pejzaĝon: simplan vilaĝon kun ia simpla preĝejeto kaj ne malproksime belan bienon.
+Subite ŝajnas al ŝi, ke en la malantaŭo de la belega ĝardeno vidiĝas ĉiam pli granda perspektivo — kaj plej malproksime — ŝi vidis konatan, tre konatan pejzaĝon: simplan vilaĝon kun ia simpla preĝejeto kaj ne malproksime belan bienon.
 
 Senvole ŝi eksvingis la dekstran manon kaj levis la vualon.
 
@@ -2261,9 +2221,7 @@ Sed tamen — kiel ofte okazas en la vivo — ambaŭ amikinoj en la unua tempo i
 
 *e* LIBRO
 
-La bedaŭrinda, malfeliĉa Berto restis tute sola kun sia doloro. Kvankam la gepatroj kaj la aliaj homoj klopodis per ĉiuj fortoj revenigi la knabinon, iam tiel freŝan kaj sopirantan je la vivo, denove al la vivo, tamen ilia penado estis vana. ŝi aŭ-
-
-skultis trankvile ĉiun kaj ĉiam maldolĉe ridetante nee ekskuis la kapon…
+La bedaŭrinda, malfeliĉa Berto restis tute sola kun sia doloro. Kvankam la gepatroj kaj la aliaj homoj klopodis per ĉiuj fortoj revenigi la knabinon, iam tiel freŝan kaj sopirantan je la vivo, denove al la vivo, tamen ilia penado estis vana. ŝi aŭskultis trankvile ĉiun kaj ĉiam maldolĉe ridetante nee ekskuis la kapon…
 
 Kaj malrapide, sed tiom pli firme maturiĝis en ŝia animo la
 
@@ -2308,9 +2266,7 @@ Sed ŝi treege konsterniĝis rekoninte, ke ŝi ne trovas sin genuanta kaj ne hav
 
 Rekonsciiĝinte ŝi stariĝis kaj denove genuis, kiel autaŭe; ŝi denove kunmetis la manojn kaj komencis preĝi.
 
-Dum kelke da momentoj regis profunda silento, interrompata sole periode de modera ekkrako de iu vakskandelo. Sub-
-
-ite la vento ekstere denove leviĝis kaj ekfajfinte, kvazaŭ ie proksime la muŝo estus ekpepinta, longe kaj surde ekbruis,
+Dum kelke da momentoj regis profunda silento, interrompata sole periode de modera ekkrako de iu vakskandelo. Subite la vento ekstere denove leviĝis kaj ekfajfinte, kvazaŭ ie proksime la muŝo estus ekpepinta, longe kaj surde ekbruis,
 
 kiel en la malproksimo perdiĝas la ekblekego de l’sovaĝa besto…
 
@@ -2374,9 +2330,7 @@ En la salono regas tamen profunda silento; ekstere la vento
 
 silentiĝis kaj la vakskandeloj brulas rekte kiel antaŭe.
 
-Sed jen denove ekfulmo kaj tuj poste jam bruanta ekkrako de la fulmotondro. La fratino Magdaleno cedis, poste mal-
-
-rapide proksimiĝas al la pupitro kaj jam volas genui, kiam la tomba silento denove estas interrompita.
+Sed jen denove ekfulmo kaj tuj poste jam bruanta ekkrako de la fulmotondro. La fratino Magdaleno cedis, poste malrapide proksimiĝas al la pupitro kaj jam volas genui, kiam la tomba silento denove estas interrompita.
 
 Rekte antaŭ la mona˛ino eksonis modera ekkrako — kredeble la ĉerko…
 
@@ -2407,9 +2361,7 @@ atakas la pluvo tiel forte la fenestrojn, ke la gutoj tamburas, kvazaŭ ili fala
 
 — sur viaj senbrilaj okuloj — sur via glacimalvarma mano!…
 
-Eble vi amis — arde, flame, pasie, freneze… Ah — jes, jes! Preskaŭ ŝajnas al mi, kvazaŭ mi envius vin… Morti, kiam vi estis eltrinkinta la pokalon da amo ĝis la fundo — morti en kel-ke da momentoj kaj mallonge post tiam, kiam vi estis eltur-
-
-ninta sin el la ĉirkaŭpreno de la plej amata viro — oh, kiel enviinda estas tiu sorto rilate la sorton, kiam la vivo treniĝas en la turmentoj animaj, kiam la korpa forto malrapide mortas, ĝis fine la homo pereas — de senfortiĝo…”
+Eble vi amis — arde, flame, pasie, freneze… Ah — jes, jes! Preskaŭ ŝajnas al mi, kvazaŭ mi envius vin… Morti, kiam vi estis eltrinkinta la pokalon da amo ĝis la fundo — morti en kel-ke da momentoj kaj mallonge post tiam, kiam vi estis elturninta sin el la ĉirkaŭpreno de la plej amata viro — oh, kiel enviinda estas tiu sorto rilate la sorton, kiam la vivo treniĝas en la turmentoj animaj, kiam la korpa forto malrapide mortas, ĝis fine la homo pereas — de senfortiĝo…”
 
 Subite ŝi mem interrompis sin en la pekaj pensoj. ŝi ekpensis pri la postmorto. Senvole ŝi ektremis kaj cedis…
 
@@ -2442,9 +2394,7 @@ La gazo sur unu flanko de la ĉerko falis — sed la vizaĝo de
 
 la kadavro estas ankoraŭ kovrita per la blanka gazo — la letero kuŝas sur la koro…
 
-Estas videble, ke la vesto ĉirkaŭ la koro estis forte sangmakulita; — sed la mona˛ino rimarkis sole kelke da malgran-
-
-daj makuloj ĉirkaŭ la letero metita sur la koro — aŭ pro tio, ke la makuloj estis kretitaj aŭ pro tio, ke la vesto estis en la ĉerko lerte faldita, por ke la makuloj ne estu videblaj.
+Estas videble, ke la vesto ĉirkaŭ la koro estis forte sangmakulita; — sed la mona˛ino rimarkis sole kelke da malgrandaj makuloj ĉirkaŭ la letero metita sur la koro — aŭ pro tio, ke la makuloj estis kretitaj aŭ pro tio, ke la vesto estis en la ĉerko lerte faldita, por ke la makuloj ne estu videblaj.
 
 Kaj denove ŝi staris momenton senmove, kvazaŭ en embarasoj, ĉu forigi ankaŭ la gazon de la vizaĝo aŭ preni la leteron.
 
@@ -2866,9 +2816,7 @@ Post momento li sin turnis.
 
 Lia rigardo fiksis hazarde sur la portreto de l’melankolia
 
-juna viro sur la kontraŭa muro kaj lia vizaĝo vidigis maldolĉon, kiam laŭ la kutimo de l’homoj-izoluloj li komencis, du-
-
-onlaŭte kaj fragmente paroli al la bildo:
+juna viro sur la kontraŭa muro kaj lia vizaĝo vidigis maldolĉon, kiam laŭ la kutimo de l’homoj-izoluloj li komencis, duonlaŭte kaj fragmente paroli al la bildo:
 
 ”Nu, jen ci vidas, knabo, jen ci vidas!… Preskaŭ mi ĝojas en tiuj maldolĉaj momentoj, ĉar ci ne estas atestanto de ĉio ĉi —
 
@@ -2907,9 +2855,7 @@ viro, kies honoro ne estis ˛imero…
 
 Kaj ke la senmezura animdoloro faligis cin antaŭtempe en
 
-la tombon, ke la trompita amo, la abomena perfido de l’malfidela edzino… Ne, ne! Laŭ cia karaktero ci ne povis fari alimaniere. Estante en cia situacio mi sendube farus tion sam-
-
-an. Unu premo de risorto de l’revolvero — kaj en la momento
+la tombon, ke la trompita amo, la abomena perfido de l’malfidela edzino… Ne, ne! Laŭ cia karaktero ci ne povis fari alimaniere. Estante en cia situacio mi sendube farus tion saman. Unu premo de risorto de l’revolvero — kaj en la momento
 
 la netolerebla sufero estus finita…”
 
@@ -3159,9 +3105,7 @@ mi havis halucinacion — aŭ ke la sentoj min trompis — aŭ kio do. Kiam mi p
 
 mokis min. Li diris, ke tio estis neniu nigra sinjorino, sed iu virinaĉo kolektanta sekajn branĉojn aŭ fungojn aŭ fragojn…
 
-Sed tio ne povas esti! En la ĉirkaŭaĵo de nia ĉasdomo mi neniam vidis iun virinaĉon… Kiam mi diris tion al sinjoro Flo-
-
-riano, li rediris, ke mi povas konvinkiĝi, Li diris, ke — ironte denove en la arbaron — mi prenu kun mi iun hundon… ”
+Sed tio ne povas esti! En la ĉirkaŭaĵo de nia ĉasdomo mi neniam vidis iun virinaĉon… Kiam mi diris tion al sinjoro Floriano, li rediris, ke mi povas konvinkiĝi, Li diris, ke — ironte denove en la arbaron — mi prenu kun mi iun hundon… ”
 
 ”Kaj ĉu ci konvinkiĝis?” intermetis la sinjoro patro preskaŭ scivole.
 
@@ -3288,9 +3232,7 @@ preninte la knabaĉon je la mano, trenis lin al la fenestro, rigardanta la korto
 
 ankaŭ la nigran sinjorinon je kvin cent paŝoj…”
 
-”Dianon kaj Vulkanon havas sinjoro Floriano!” kontraŭdiris ŝanceliĝe Kiĉjo esperante, ke la sinjoro patro tamen mo-
-
-liĝos.
+”Dianon kaj Vulkanon havas sinjoro Floriano!” kontraŭdiris ŝanceliĝe Kiĉjo esperante, ke la sinjoro patro tamen moliĝos.
 
 ”Senĉenigu Neron!” ordonis la sinjoro patro.
 
@@ -3368,9 +3310,7 @@ Oh, kia pena leviĝado de la brusteto kaj kia malfacila, fajfanta spirado!. — 
 
 En tiu momento post la pordo de l’koridoro, el kiu antaŭ
 
-kelka tempo estis ŝanceliĝe alveninta la dormema Kiĉjo, eksonis surda sono, kvazaŭ iu en la mallumo singarde palpan-
-
-ta homo estus kunpuŝiĝinta kun io.
+kelka tempo estis ŝanceliĝe alveninta la dormema Kiĉjo, eksonis surda sono, kvazaŭ iu en la mallumo singarde palpanta homo estus kunpuŝiĝinta kun io.
 
 **91**
 
@@ -3491,9 +3431,7 @@ parolon per la vortoj:
 
 ”Mi falis de la roka balkono!” konfesis fine kun la vira hon-to la sinjoro Floriano.
 
-”Sed tio tamen estas ne klarigebla!” kontraŭdiris la arbaristo. ”Dum la momentoj, kiam ekfulmas, estas ekstere pre-
-
-skaŭ tiel lume, kiel dum la tago. Kaj vi, viro tiel singarda, lerta, kiu ankaŭ en la tuta mallumo…”
+”Sed tio tamen estas ne klarigebla!” kontraŭdiris la arbaristo. ”Dum la momentoj, kiam ekfulmas, estas ekstere preskaŭ tiel lume, kiel dum la tago. Kaj vi, viro tiel singarda, lerta, kiu ankaŭ en la tuta mallumo…”
 
 Tiel parolante li proponis per gesto al li la seĝon, mem starante.
 
@@ -3686,9 +3624,7 @@ la kadavro de mia filo kaj apud lia tombo, kaj kontraŭe ke ĉe la simpla ekpens
 
 Li turnis sin rapide de la lito kaj ŝtelirante denove al la tablo en la antaŭo li meditis:
 
-”Sed tiaj estas preskaŭ ĉiuj homoj,” li ekpensis. ”Nian spiritan staton aŭ la humoron ni scias kompreni almenaŭ malk-
-
-lare, sed la ĉefa kaj propra kaŭzo tamen restas por ni enigmo..
+”Sed tiaj estas preskaŭ ĉiuj homoj,” li ekpensis. ”Nian spiritan staton aŭ la humoron ni scias kompreni almenaŭ malklare, sed la ĉefa kaj propra kaŭzo tamen restas por ni enigmo..
 
 Sen la bonega filo, kun kiu dum longaj tempoj mi kune ĝuis
 
@@ -3913,9 +3849,7 @@ ankaŭ anĝino… Nu, ni vidos!”
 
 ”Kompreneble — tian impreson faras ĉiam la sinjoro Floriano en la unuaj momentoj.”
 
-”Sed en kelke da minutoj mi konvinkiĝis,” daŭrigis la kuracisto, ke li estas viro inteligenta. Li komunikis al mi la simptomojn de l’malsano kun tiel detala ĝusteco, ke mi tuj reko-
-
-nis difteriton aŭ anĝinon.”
+”Sed en kelke da minutoj mi konvinkiĝis,” daŭrigis la kuracisto, ke li estas viro inteligenta. Li komunikis al mi la simptomojn de l’malsano kun tiel detala ĝusteco, ke mi tuj rekonis difteriton aŭ anĝinon.”
 
 ”Volu ne miri, sinjoro doktoro!” klarigis Podhradskë. ”En
 
@@ -4532,9 +4466,7 @@ ankaŭ mi mem —”
 
 ”ĉu vi ankaŭ —?” intermetis kompate la arbaristo.
 
-”Via filo, sinjoro arbaristo, mortis antaŭ duonjaro,” respondis interrompe la gasto, ”kaj mia filo antaŭ kelke da ta-
-
-goj… Mia filo, leĝosciencisto kaj leŭtenanto en la rezervo,
+”Via filo, sinjoro arbaristo, mortis antaŭ duonjaro,” respondis interrompe la gasto, ”kaj mia filo antaŭ kelke da tagoj… Mia filo, leĝosciencisto kaj leŭtenanto en la rezervo,
 
 knabo sanega, ankaŭ memmortigis sin. Li sin venenis.”
 
@@ -4565,9 +4497,7 @@ Kontraŭe la junularo; precipe la nuna juna generacio — ”
 
 ”Kompreneble kaj el la motivoj tute naturaj!” komencis
 
-klarigi la doktoro. ”La modernaj eltrovoj en la sciencoj de ĉiuj fakoj kaj de ili mireginde ŝanĝita la ĝenerala vivo edukis generacion tute novan, kies esencon ni maljunuloj tute ne komprenas, nek scias klarigi ĉiujn simptomojn, motivojn kaj ce-
-
-lojn.
+klarigi la doktoro. ”La modernaj eltrovoj en la sciencoj de ĉiuj fakoj kaj de ili mireginde ŝanĝita la ĝenerala vivo edukis generacion tute novan, kies esencon ni maljunuloj tute ne komprenas, nek scias klarigi ĉiujn simptomojn, motivojn kaj celojn.
 
 Dum nia juneco la tute ne antaŭsentitaj progresoj en la nemultaj fakoj ĵus en la pasintaj du aŭ tri dekjaroj havigas al la juna kaj la plej juna generacioj tute novajn, pli klarajn kaj pli profundajn perspektivojn de la vivo, ol kiaj vidiĝis antaŭ la duoncentjaro al ni…
 
@@ -4590,9 +4520,7 @@ tas tiel ekscitataj de l’diversaj disonancoj kiel la vivemaj kaj la agemon sop
 
 Kaj sole ĉi tiuj disonancoj estas laŭ mia opinio la ĉefa fonto de l’febra, por ni maljunuloj malvarmiĝantaj, aŭ jam malvarmiĝintaj, tute nekomprenebla malkontentiĝo de l’juna generacio.
 
-La spirita horizonto de tiu generacio estas nature pli larĝa kaj pli klara, ol estis la nia. Sed tamen la ĝisnuna senpotenco en la realigo de l’planoj de la vivo ekscitas la junajn spiri-tojn je la mistere dolora malkontentemo, kiu kvankam similas la dolĉe turmentantan pesimismon de l’pli malnova tem-
-
-po, sed diferencas de ĝi per la netrankviligebla maldolĉo…”
+La spirita horizonto de tiu generacio estas nature pli larĝa kaj pli klara, ol estis la nia. Sed tamen la ĝisnuna senpotenco en la realigo de l’planoj de la vivo ekscitas la junajn spiri-tojn je la mistere dolora malkontentemo, kiu kvankam similas la dolĉe turmentantan pesimismon de l’pli malnova tempo, sed diferencas de ĝi per la netrankviligebla maldolĉo…”
 
 ”Sed pardonu,” ĉesigis la doktoro mem sian klarigon, ”ĉio
 
@@ -4623,9 +4551,7 @@ La kulturo kaj la ideoj pri la mondo, kiujn la pli maljuna
 
 generacio restigis al la generacioj juna kaj la plej justa, ne kontentigas plu. La junaj kaj la plej junaj spiritoj sopiras la spiritan regeneracion, la moralan, etikan, eventuale ankaŭ la religian regeneracion — la sociajn, politikajn kaj artajn refor-mojn…
 
-Unuvorte, la malnova mondo kun siaj ideoj, eraroj kaj antaŭjuĝoj naskas antipation, kontraŭstaron kaj varman netran-
-
-kviligeblan sopiron, faligi senkompate ĉiujn idolistajn preĝejojn, kiujn aŭ la spirita miopeco aŭ la malvirta krimeco de l’malnova mondo estis konstruintaj por la idoloj de dubebla
+Unuvorte, la malnova mondo kun siaj ideoj, eraroj kaj antaŭjuĝoj naskas antipation, kontraŭstaron kaj varman netrankviligeblan sopiron, faligi senkompate ĉiujn idolistajn preĝejojn, kiujn aŭ la spirita miopeco aŭ la malvirta krimeco de l’malnova mondo estis konstruintaj por la idoloj de dubebla
 
 valoro…
 
@@ -4789,9 +4715,7 @@ Alirinte singarde en la mallumo ĝis la tablo kaj stariginte
 
 sur ĝin la estingitan lampon, li iris singarde en la mallumo de l’tablo al la forno, kie sur la breto kuŝis la alumetoj.
 
-La alumeto en la mano de l’arbaristo ekflamis sole momenton, sed tamen ĉe tiu mallonga ekflamo ekvidis Podhrad-
-
-skë malklaran silueton de l’homa staturo apud la pordo.
+La alumeto en la mano de l’arbaristo ekflamis sole momenton, sed tamen ĉe tiu mallonga ekflamo ekvidis Podhradskë malklaran silueton de l’homa staturo apud la pordo.
 
 ”Kio estas tio? Iu estas ĉi tie?” deglitis al li de l’lipoj kun la modera ekmiro, sed sentime.
 
@@ -4877,9 +4801,7 @@ La arbaristo respondis decide:
 
 ”Kaj se eĉ li estus ĉi tie — laŭ kia rajto ci kuraĝas transpaŝi la sojlon de tiu ĉi domo?”
 
-”Pardonu!” ekĝemis dolore la edzino de Václav. ”Mi alvenas kun la dispremita koro, malfeliĉa, pentofaranta Mag-
-
-daleno, por ke mi sur genuoj petu de Václav pardonon de mia
+”Pardonu!” ekĝemis dolore la edzino de Václav. ”Mi alvenas kun la dispremita koro, malfeliĉa, pentofaranta Magdaleno, por ke mi sur genuoj petu de Václav pardonon de mia
 
 peko…”
 
@@ -4941,9 +4863,7 @@ La muta peto de l’ĉarma pentofarantino, kiel ŝajnis, tamen
 
 senarmigis lin.
 
-La mieno de l’pasiemo, kiun vidigis lia brune ruĝiĝinta vizaĝo, jam jam transiĝis en la mienon de l’eldevigita kompa-
-
-to.
+La mieno de l’pasiemo, kiun vidigis lia brune ruĝiĝinta vizaĝo, jam jam transiĝis en la mienon de l’eldevigita kompato.
 
 Senvole li cedis rapide, sed tuj poste, ŝajne senkaŭze, denove ekflamis lia kolero.
 
@@ -5002,9 +4922,7 @@ fojon la sincera konfeso estos tamen malfacila al ŝi… Parolu!”
 
 Evelino pene ŝanceliris al la seĝo kaj falinte sur ĝin, kovris la vizaĝon per la ambaŭ manoj.
 
-”Aŭdu, Evelino,” ekparolis li post kelke da sekundoj pli paciĝeme. ”ĉiu, kiu nun vidus cin tiel dispremita, apenaŭ rezistus kompaton. Sed mi estas kaj restos koncerne cin la seve-
-
-ra kaj justa juĝanto.”
+”Aŭdu, Evelino,” ekparolis li post kelke da sekundoj pli paciĝeme. ”ĉiu, kiu nun vidus cin tiel dispremita, apenaŭ rezistus kompaton. Sed mi estas kaj restos koncerne cin la severa kaj justa juĝanto.”
 
 ”Mi ne scias — mankas al mi la vortoj.,” komencis Evelino
 
@@ -5173,9 +5091,7 @@ plej delogaj situacioj, kion unuj nomas virto, la aliaj heroeco.
 
 Sed ili ne estas pravaj.
 
-La devoj de l’spirito kaj la koro estis ĉe la edzinoj kaj pa-trinoj, kiuj sukcesis tion fari, jam de longe dispremitaj de la devoj konveniencaj**11**. Ilia iama amo estis jam longe estingiĝinta, aŭ ĝian lokon estis okupinta — la malamo. Tiuj do po-
-
-vas facile rezisti…
+La devoj de l’spirito kaj la koro estis ĉe la edzinoj kaj pa-trinoj, kiuj sukcesis tion fari, jam de longe dispremitaj de la devoj konveniencaj**11**. Ilia iama amo estis jam longe estingiĝinta, aŭ ĝian lokon estis okupinta — la malamo. Tiuj do povas facile rezisti…
 
 Sed ĉe mi, patro, estis tute male. Mi amis la viron de mia
 
@@ -5183,9 +5099,7 @@ unua amo kaj ankaŭ estante edzino de via filo amas lin kun
 
 la tuta ardo de mia koro — ”
 
-”Kaj pro tio ci oferis,” intermetis moke la arbaristo, ”la leĝan edzon kaj cian propran infanon, por ke ci povu trankvi-
-
-ligi cian voluptemon —?”
+”Kaj pro tio ci oferis,” intermetis moke la arbaristo, ”la leĝan edzon kaj cian propran infanon, por ke ci povu trankviligi cian voluptemon —?”
 
 ”Ah, patro, patro — ne ŝiru mian dispremitan koron per la
 
@@ -5206,9 +5120,7 @@ ron esperante, ke mi savos tiun viron de la pereo, kaj dume
 
 ”Kiam la amataĉo forpuŝis kaj forĵetis cin,” intermetis la arbaristo kun la mallaŭtigata moka rido, ”ci alvenas, por denove ruze enŝteliĝi en la koron de l’trompita, perfidita edzo —”
 
-”Ne, ne, patro!” defendis sin Evelino ĉim pli pasie kaj tamen kun la kortuŝanta konv. ”Mi alvenas, por fari since-
-
-ran konfeson al mia edzo, por peti sur la genuoj pardonon de mia granda peko kaj ankaŭ permeson, ke mi povu denove
+”Ne, ne, patro!” defendis sin Evelino ĉim pli pasie kaj tamen kun la kortuŝanta konv. ”Mi alvenas, por fari sinceran konfeson al mia edzo, por peti sur la genuoj pardonon de mia granda peko kaj ankaŭ permeson, ke mi povu denove
 
 fariĝi patrino de lia kaj mia ido… Kaj kredu, patro, se ansta-taŭ vi aŭskultus min via filo Václav —”
 

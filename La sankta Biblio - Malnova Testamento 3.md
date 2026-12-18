@@ -34,9 +34,7 @@ kalikoj kvarcent dek, da aliaj vazoj mil. 11 La nombro de ĉiuj vazoj oraj kaj a
 
 ĉapitro
 
-1 Jen estas la loĝantoj de la lando, kiuj iris el la forkaptitoj, kiujn forkondukis en Babelon Nebukadnecar, reĝo de Babel, kaj kiuj revenis en Jerusalemon kaj en Judujon, ĉiu en sian urbon, 2 kiuj venis kun Zerubabel, Jeŝua, Neęmja, Seraja, Reelaja, Mordeąj, Bil-
-
-ŝan, Miŝpar, Bigvaj, Re˛um, Baana. La nombro de la viroj de la popolo Izraela estis: 3 de la idoj de Paroŝ, du mil cent sepdek du, 4 de la idoj de ŝefatja, tricent sepdek du, 5 de la idoj de Ara˛, sepcent sepdek kvin, 6 de la idoj de Paąt-Moab, el la idoj de Jeŝua kaj Joab, du mil okcent dek du, 7 de la idoj de Elam, mil ducent kvindek kvar, 8 de la idoj de Zatu, naŭcent kvardek kvin, 9 de la idoj de Zakaj, sepcent sesdek, 10 de la idoj de Bani, sescent kvardek du, 11 de la idoj de Bebaj, sescent dudek tri, 12 de la idoj de Azgad, mil ducent dudek du, 13 de la idoj de Adonikam, sescent sesdek ses, 14 de la idoj de Bigvaj, du mil kvindek ses, 15 de la idoj de Adin, kvarcent kvindek kvar, 16 de la idoj de Ater, el la domo de ˘izkija, naŭdek ok,
+1 Jen estas la loĝantoj de la lando, kiuj iris el la forkaptitoj, kiujn forkondukis en Babelon Nebukadnecar, reĝo de Babel, kaj kiuj revenis en Jerusalemon kaj en Judujon, ĉiu en sian urbon, 2 kiuj venis kun Zerubabel, Jeŝua, Neęmja, Seraja, Reelaja, Mordeąj, Bilŝan, Miŝpar, Bigvaj, Re˛um, Baana. La nombro de la viroj de la popolo Izraela estis: 3 de la idoj de Paroŝ, du mil cent sepdek du, 4 de la idoj de ŝefatja, tricent sepdek du, 5 de la idoj de Ara˛, sepcent sepdek kvin, 6 de la idoj de Paąt-Moab, el la idoj de Jeŝua kaj Joab, du mil okcent dek du, 7 de la idoj de Elam, mil ducent kvindek kvar, 8 de la idoj de Zatu, naŭcent kvardek kvin, 9 de la idoj de Zakaj, sepcent sesdek, 10 de la idoj de Bani, sescent kvardek du, 11 de la idoj de Bebaj, sescent dudek tri, 12 de la idoj de Azgad, mil ducent dudek du, 13 de la idoj de Adonikam, sescent sesdek ses, 14 de la idoj de Bigvaj, du mil kvindek ses, 15 de la idoj de Adin, kvarcent kvindek kvar, 16 de la idoj de Ater, el la domo de ˘izkija, naŭdek ok,
 
 de la idoj de Becaj, tricent dudek tri, 18 de la idoj de Jora, cent dek du, 19 de la idoj de ˘aŝum, ducent dudek tri, 20 de la idoj de Gibar, naŭdek kvin, 21 de la idoj de Bet-Leęm, cent dudek tri, 22 de la
 
@@ -53,9 +51,7 @@ sep, 39 de la idoj de ˘arim, mil dek sep. 40 De la Levidoj: de la idoj de Jeŝu
 
 povis montri sian patrodomon kaj devenon, ĉu ili devenas de Izrael: 60 la idoj de Delaja, la idoj de Tobija, la idoj de Nekoda, sescent kvindek du. 61 Kaj el la pastridoj: la idoj de ˘abaja, la idoj de Hakoc, la idoj de Barzilaj, kiu prenis al si edzinon el la filinoj de Barzilaj, la Gileadano, kaj estis nomata per ilia nomo. 62 Ili serĉis siajn dokumentojn genealogiajn, sed ĉi tiuj ne troviĝis; tial ili estis eligitaj el la listo de la pastroj. 63 Kaj la regionestro diris al ili, ke ili ne manĝu el la plejsanktaĵo, ĝis aperos pastro kun la signoj de lumo kaj de justo. 64 La tuta komunumo kune konsistis el kvardek du mil
 
-tricent sesdek homoj, 65 krom iliaj sklavoj kaj sklavinoj, kies nombro estis sep mil tricent tridek sep, kaj al tio estis ducent kantistoj kaj kantistinoj. 66 Da ĉevaloj ili havis sepcent tridek ses; da muloj ili havis ducent kvardek kvin; 67 da kameloj ili havis kvarcent tridek kvin; da azenoj ses mil sepcent dudek. 68 Kelkaj el la ĉefoj de patrodomoj, veninte al la domo de la Eternulo en Jerusalem, faris memvolan oferon por la domo de Dio, por restarigi ĝin sur ĝia funda-
-
-mento. 69 Laŭ sia povo ili donis en la trezorejon de la laboroj: da oro sesdek unu mil darkemonojn, da arĝento kvin mil min’ojn, kaj da
+tricent sesdek homoj, 65 krom iliaj sklavoj kaj sklavinoj, kies nombro estis sep mil tricent tridek sep, kaj al tio estis ducent kantistoj kaj kantistinoj. 66 Da ĉevaloj ili havis sepcent tridek ses; da muloj ili havis ducent kvardek kvin; 67 da kameloj ili havis kvarcent tridek kvin; da azenoj ses mil sepcent dudek. 68 Kelkaj el la ĉefoj de patrodomoj, veninte al la domo de la Eternulo en Jerusalem, faris memvolan oferon por la domo de Dio, por restarigi ĝin sur ĝia fundamento. 69 Laŭ sia povo ili donis en la trezorejon de la laboroj: da oro sesdek unu mil darkemonojn, da arĝento kvin mil min’ojn, kaj da
 
 pastraj vestoj cent. 70 Kaj ekloĝis la pastroj kaj la Levidoj kaj la po-polanoj kaj la kantistoj kaj la pordegistoj kaj la Netinoj en siaj urboj, kaj la tuta Izrael en siaj urboj.
 
@@ -75,9 +71,7 @@ la sonoj de la ĝojkriado kaj la sonoj de la popola plorado; ĉar la popolo krii
 
 ĉapitro
 
-1 Kiam la malamikoj de Jehuda kaj Benjamen aŭdis, ke la revenintoj el la kaptiteco konstruas templon al la Eternulo, Dio de Izrael, 2 tiam ili venis al Zerubabel kaj al la ĉefoj de la patrodomoj, kaj diris al ili: Ni ankaŭ deziras konstrui kun vi, ĉar simile al vi ni ankaŭ ser-
-
-ĉas vian Dion, kaj al Li ni alportas oferojn de post la tempo de Esar-
+1 Kiam la malamikoj de Jehuda kaj Benjamen aŭdis, ke la revenintoj el la kaptiteco konstruas templon al la Eternulo, Dio de Izrael, 2 tiam ili venis al Zerubabel kaj al la ĉefoj de la patrodomoj, kaj diris al ili: Ni ankaŭ deziras konstrui kun vi, ĉar simile al vi ni ankaŭ serĉas vian Dion, kaj al Li ni alportas oferojn de post la tempo de Esar-
 
 ˘adon, reĝo de Asirio, kiu venigis nin ĉi tien. 3 Sed Zerubabel kaj Jeŝua kaj la aliaj ĉefoj de patrodomoj de Izrael diris al ili: Ne estas bone, ke vi kune kun ni konstruu domon por nia Dio; ni solaj konstruos por la Eternulo, Dio de Izrael, kiel ordonis al ni la reĝo Ciro, reĝo de Persujo. 4 Tiam la popolo de la lando komencis malfortigadi la manojn de la Juda popolo kaj malhelpadi al ĝi en la konstruado.
 
@@ -109,10 +103,7 @@ kun ili estis la profetoj de Dio, kiuj fortigadis ilin. 3 En tiu tempo venis al 
 
 6 Jen la enhavo de la letero, kiun sendis Tatnaj, la estro de la
 
-transrivera regiono, kaj ŝetar-Boznaj, kun siaj kunuloj la Afarseąnoj, kiuj estis en la transrivera regiono, al la reĝo Dario; 7 la raporto, kiun ili sendis al li, havis la sekvantan tekston: Al la reĝo Dario plenan pacon. 8 Estu sciate al la reĝo, ke ni iris en la Judan landon, al la domo de la granda Dio; ĝi estas konstruata el grandaj ŝtonoj, kaj trabojn oni enmetas en la murojn, kaj la laboro estas farata vigle kaj sukcesas en iliaj manoj. 9 Tiam ni demandis tiujn plenaĝulojn, kaj diris al ili: Kiu donis al vi la permeson konstrui ĉi tiun domon kaj starigi ĉi tiujn murojn? 10 Kaj krom tio ni demandis pri iliaj nomoj, por raporti al vi, kaj skribi la nomojn de tiuj homoj, kiuj estas iliaj ĉefoj. 11 Per la sekvantaj vortoj ili respondis al ni kaj diris: Ni estas servantoj de Dio de la ĉielo kaj de la tero, kaj ni konstru-884
-
-
-as la domon, kiu estis konstruita antaŭ multe da jaroj, kaj granda reĝo de Izrael konstruis ĝin kaj finis ĝin. 12 Sed kiam niaj patroj kolerigis Dion de la ĉielo, Li transdonis ilin en la manon de Nebukadnecar, reĝo de Babel, la ˘aldeo; kaj tiun domon li detruis, kaj la popolon li transloĝigis en Babelon. 13 Sed en la unua jaro de Ciro, reĝo de Babel, la reĝo Ciro donis permeson rekonstrui ĉi tiun domon de Dio. 14 Eĉ la vazojn de la domo de Dio, la orajn kaj arĝentajn, kiujn Nebukadnecar elportis el la templo de Jerusalem kaj
+transrivera regiono, kaj ŝetar-Boznaj, kun siaj kunuloj la Afarseąnoj, kiuj estis en la transrivera regiono, al la reĝo Dario; 7 la raporto, kiun ili sendis al li, havis la sekvantan tekston: Al la reĝo Dario plenan pacon. 8 Estu sciate al la reĝo, ke ni iris en la Judan landon, al la domo de la granda Dio; ĝi estas konstruata el grandaj ŝtonoj, kaj trabojn oni enmetas en la murojn, kaj la laboro estas farata vigle kaj sukcesas en iliaj manoj. 9 Tiam ni demandis tiujn plenaĝulojn, kaj diris al ili: Kiu donis al vi la permeson konstrui ĉi tiun domon kaj starigi ĉi tiujn murojn? 10 Kaj krom tio ni demandis pri iliaj nomoj, por raporti al vi, kaj skribi la nomojn de tiuj homoj, kiuj estas iliaj ĉefoj. 11 Per la sekvantaj vortoj ili respondis al ni kaj diris: Ni estas servantoj de Dio de la ĉielo kaj de la tero, kaj ni konstruas la domon, kiu estis konstruita antaŭ multe da jaroj, kaj granda reĝo de Izrael konstruis ĝin kaj finis ĝin. 12 Sed kiam niaj patroj kolerigis Dion de la ĉielo, Li transdonis ilin en la manon de Nebukadnecar, reĝo de Babel, la ˘aldeo; kaj tiun domon li detruis, kaj la popolon li transloĝigis en Babelon. 13 Sed en la unua jaro de Ciro, reĝo de Babel, la reĝo Ciro donis permeson rekonstrui ĉi tiun domon de Dio. 14 Eĉ la vazojn de la domo de Dio, la orajn kaj arĝentajn, kiujn Nebukadnecar elportis el la templo de Jerusalem kaj
 
 forportis en la templon de Babel, ilin la reĝo Ciro elportis el la templo de Babel, kaj oni transdonis ilin al ŝeŝbacar, kiun li starigis kiel regionestron; 15 kaj li diris al li: Prenu ĉi tiujn vazojn, iru, kaj forpor-tu ilin en la templon de Jerusalem, kaj la domo de Dio estu konstruata sur sia loko. 16 Tiam venis tiu ŝeŝbacar kaj metis la fundamenton por la domo de Dio en Jerusalem; kaj de tiu tempo ĝis nun ĝi
 
@@ -127,9 +118,7 @@ meta, la reĝa kastelo en la Meda lando, unu skribrulaĵon, en kiu
 estis skribita la sekvanta pormemoraĵo: 3 En la unua jaro de la reĝo Ciro, la reĝo Ciro donis ordonon: Pri la domo de Dio en Jerusalem, estu konstruata domo, loko, kie oni alportas oferojn, kaj fortikaj fundamentoj por ĝi estu starigitaj; la alto de la domo estu sesdek ulnoj, ĝia larĝo estu sesdek ulnoj. 4 Da vicoj el grandaj ŝtonoj estu tri, kaj unu vico el ligno; la elspezoj estu donataj el la reĝa domo.
 
 
-Ankaŭ la vazojn de la domo de Dio, orajn kaj arĝentajn, kiujn Nebukadnecar elportis el la templo de Jerusalem kaj forportis en Ba-
-
-belon, oni redonu, kaj ili iru en la templon de Jerusalem sur sian lokon kaj estu lokitaj en la domo de Dio. 6 Tial Tatnaj, la estro de la transrivera regiono, ŝetar-Boznaj, kaj iliaj kunuloj, la Afarseą-
+Ankaŭ la vazojn de la domo de Dio, orajn kaj arĝentajn, kiujn Nebukadnecar elportis el la templo de Jerusalem kaj forportis en Babelon, oni redonu, kaj ili iru en la templon de Jerusalem sur sian lokon kaj estu lokitaj en la domo de Dio. 6 Tial Tatnaj, la estro de la transrivera regiono, ŝetar-Boznaj, kaj iliaj kunuloj, la Afarseą-
 
 noj, kiuj estas en la transrivera regiono, foriĝu de tie; 7 permesu al ili labori ĉe la domo de Dio; la regionestro de Judujo kaj la plejaĝuloj de la Judoj konstruu tiun domon de Dio sur ĝia loko. 8 Kaj de mi estas donata ordono pri tio, kio devas esti farata al la plejaĝuloj de la Judoj por la konstruado de tiu domo: el la apartenaĵo de la reĝo, el la transriveraj impostoj oni tuj donu la elspezojn al tiuj homoj, por ke la laborado ne haltu. 9 Kaj tiom estos necese da bovoj, ŝafoj, aŭ ŝafidoj por bruloferoj por Dio de la ĉielo, da tritiko, salo, vino, oleo, kiel diros la pastroj en Jerusalem, oni donadu al ili ĉiutage sen halto, 10 por ke ili alportadu agrablodoran oferon al la Dio de la ĉie-lo, kaj por ke ili preĝu pri la vivo de la reĝo kaj de liaj infanoj. 11 De mi estas donata la ordono, ke se iu homo ŝanĝos ĉi tiun decidon,
 
@@ -169,9 +158,7 @@ aŭ depagojn. 25 Kaj vi, Ezra, laŭ la saĝo, kiun via Dio donis al vi, starigu 
 
 1 Jen estas la ĉefoj de patrodomoj kun ilia genealogio, kiuj iris kun mi el Babel en la tempo de reĝado de la reĝo Arta˛ŝast: 2 el la idoj de Pineąs: Gerŝom; el la idoj de Itamar: Daniel; el la idoj de David:
 
-˘atuŝ; 3 el la idoj de ŝeąnja: el la idoj de Paroŝ: Zeąrja, kaj kun li la familianoj, viroj en la nombro de cent kvindek; 4 el la idoj de Paąt-Moab: Eljehoenaj, filo de Zera˛ja, kaj kun li ducent virseksu-
-
-loj; 5 el la idoj de ŝeąnja: la filo de Jaąziel, kaj kun li tricent virseksuloj; 6 el la idoj de Adin: Ebed, filo de Jonatan, kaj kun li kvindek virseksuloj; 7 el la idoj de Elam: Jeŝaja, filo de Atalja, kaj kun li sepdek virseksuloj; 8 el la idoj de ŝefatja: Zebadja, filo de Miąel, kaj kun li okdek virseksuloj; 9 el la idoj de Joab: Obadja, filo de Je˛iel, kaj kun li ducent dek ok virseksuloj; 10 el la idoj de ŝelomit: la filo de Josifja, kaj kun li cent sesdek virseksuloj; 11 el la idoj de Bebaj: Zeąrja, filo de Bebaj, kaj kun li dudek ok virseksuloj; 12 el la idoj de Azgad: Joąnan, filo de Hakatan, kaj kun li cent dek virseksuloj; 13 el la idoj de Adonikam la lastaj, kaj jen estas iliaj nomoj: Elifelet, Jeiel, kaj ŝemaja, kaj kun ili sesdek virseksuloj; 14 el la idoj de Bigvaj: Utaj kaj Zakur, kaj kun ili sepdek virseksuloj. 15 Kaj mi kolektis ilin ĉe la rivero, kiu enfluas en Ahavan, kaj ni restis tie tri tagojn; kaj kiam mi pririgardis la popolon kaj la pastrojn, mi el la idoj de Levi trovis tie neniun. 16 Tiam mi sendis Eliezeron, Arielon, ŝema-jan, Elnatanon, Jaribon, Elnatanon, Natanon, Zeąrjan, kaj Meŝu-
+˘atuŝ; 3 el la idoj de ŝeąnja: el la idoj de Paroŝ: Zeąrja, kaj kun li la familianoj, viroj en la nombro de cent kvindek; 4 el la idoj de Paąt-Moab: Eljehoenaj, filo de Zera˛ja, kaj kun li ducent virseksuloj; 5 el la idoj de ŝeąnja: la filo de Jaąziel, kaj kun li tricent virseksuloj; 6 el la idoj de Adin: Ebed, filo de Jonatan, kaj kun li kvindek virseksuloj; 7 el la idoj de Elam: Jeŝaja, filo de Atalja, kaj kun li sepdek virseksuloj; 8 el la idoj de ŝefatja: Zebadja, filo de Miąel, kaj kun li okdek virseksuloj; 9 el la idoj de Joab: Obadja, filo de Je˛iel, kaj kun li ducent dek ok virseksuloj; 10 el la idoj de ŝelomit: la filo de Josifja, kaj kun li cent sesdek virseksuloj; 11 el la idoj de Bebaj: Zeąrja, filo de Bebaj, kaj kun li dudek ok virseksuloj; 12 el la idoj de Azgad: Joąnan, filo de Hakatan, kaj kun li cent dek virseksuloj; 13 el la idoj de Adonikam la lastaj, kaj jen estas iliaj nomoj: Elifelet, Jeiel, kaj ŝemaja, kaj kun ili sesdek virseksuloj; 14 el la idoj de Bigvaj: Utaj kaj Zakur, kaj kun ili sepdek virseksuloj. 15 Kaj mi kolektis ilin ĉe la rivero, kiu enfluas en Ahavan, kaj ni restis tie tri tagojn; kaj kiam mi pririgardis la popolon kaj la pastrojn, mi el la idoj de Levi trovis tie neniun. 16 Tiam mi sendis Eliezeron, Arielon, ŝema-jan, Elnatanon, Jaribon, Elnatanon, Natanon, Zeąrjan, kaj Meŝu-
 
 lamon, la ĉefojn, kaj Jojaribon kaj Elnatanon, la scienculojn; 17 kaj mi donis al ili komision al Ido, la ĉefo en la loko Kasifja, kaj mi donis al ili instrukcion pri tio, kion ili devas diri al Ido, kaj al liaj fratoj, la Netinoj, en la loko Kasifja, por venigi al ni servistojn por la domo de nia Dio. 18 Kaj ili venigis al ni, ĉar super ni estis la favora mano de nia Dio, homon saĝan el la idoj de Ma˛li, filo de Levi, filo de Izrael, kaj ŝerebjan kun liaj filoj kaj fratoj, dek ok homojn, 19 kaj
 
@@ -252,9 +239,7 @@ kiun Mi elektis, por loĝigi tie Mian nomon. 10 Ili estas ja Viaj servantoj, kaj
 
 ĉapitro
 
-1 En la monato Nisan, en la dudeka jaro de la reĝo Arta˛ŝast, antaŭ li staris vino. Kaj mi prenis la vinon kaj donis al la reĝo; kaj ĝis tiam mi ne estis malgaja antaŭ li. 2 Kaj la reĝo diris al mi: Kial vi aspektas malbone, kvankam vi ne estas malsana? tio certe estas do-
-
-loro de koro. Kaj mi forte ektimis, 3 kaj mi diris al la reĝo: La reĝo vivu eterne; kiel mi povas ne aspekti malbone, kiam la urbo, kiu
+1 En la monato Nisan, en la dudeka jaro de la reĝo Arta˛ŝast, antaŭ li staris vino. Kaj mi prenis la vinon kaj donis al la reĝo; kaj ĝis tiam mi ne estis malgaja antaŭ li. 2 Kaj la reĝo diris al mi: Kial vi aspektas malbone, kvankam vi ne estas malsana? tio certe estas doloro de koro. Kaj mi forte ektimis, 3 kaj mi diris al la reĝo: La reĝo vivu eterne; kiel mi povas ne aspekti malbone, kiam la urbo, kiu
 
 estas la tomboloko de miaj patroj, estas dezertigita, kaj ĝiaj pordegoj estas forbruligitaj per fajro? 4 Kaj la reĝo diris al mi: Kion do vi deziras? Tiam mi preĝis al Dio de la ĉielo, 5 kaj diris al la reĝo: Se al la reĝo plaĉas, kaj se via sklavo havas vian favoron, permesu al mi veturi en Judujon, en la urbon, kie troviĝas la tomboj de miaj
 
@@ -269,9 +254,7 @@ bono de la Izraelidoj. 11 Kaj mi venis en Jerusalemon. Kaj restinte tie dum tri 
 
 estis kun mi; mi al neniu ion diris pri tio, kion mia Dio inspiris al mi fari por Jerusalem; neniu besto estis kun mi, krom tiu, sur kiu mi rajdis. 13 Kaj mi trarajdis nokte tra la Pordego de la Valo, al la Fonto de la Drako kaj al la Pordego de Sterko; mi rigardis la muregojn de Jerusalem, kiel detruitaj ili estas, kaj ĝiajn pordegojn, kiel ili estas forbruligitaj per fajro. 14 Kaj mi alrajdis al la Pordego de la Fonto kaj al la Reĝa Lageto; sed tie ne estis sufiĉe da spaco, ke povu trairi la besto, kiu estis sub mi. 15 Kaj mi leviĝis nokte laŭ la torento kaj pririgardis la muregon, kaj, trarajdinte denove tra la Pordego de la Valo, mi revenis. 16 Kaj la estroj ne sciis, kien mi iris kaj kion mi faras; nek al la Judoj, nek al la pastroj, nek al la eminentuloj, nek al la estroj, nek al la ceteraj plenumantoj de la laboroj mi ion diris ĝis nun. 17 Kaj mi diris al ili: Vi vidas la mizeron, en kiu ni troviĝas, kiel Jerusalem estas dezertigita kaj ĝiaj pordegoj estas forbruligitaj per fajro; ni iru kaj konstruu la muregon de Jerusalem, ke ni ne estu plu en malhonoro. 18 Kaj mi rakontis al ili pri la mano de mia Dio, kiu favore estis super mi, ankaŭ la vortojn de la reĝo, kiujn li diris al mi.
 
-Kaj ili diris: Ni leviĝu kaj konstruu; kaj iliaj manoj fortiĝis por la bono. 19 Kiam tion aŭdis Sanbalat, la ˘oronano, kaj Tobija, la sklavo Amonida, kaj Geŝem, la Arabo, ili ridis pri ni kaj rigardis nin malestime, kaj diris: Kio estas tiu afero, kiun vi faras? ĉu ne kontraŭ la reĝo vi ribelas? 20 Kaj mi respondis al ili, kaj diris al ili: Dio de la ĉielo donos al ni sukceson, kaj ni, Liaj servantoj, leviĝos kaj konstruos; sed vi havas nenian parton nek rajton nek memoron en Jerusa-
-
-lem.
+Kaj ili diris: Ni leviĝu kaj konstruu; kaj iliaj manoj fortiĝis por la bono. 19 Kiam tion aŭdis Sanbalat, la ˘oronano, kaj Tobija, la sklavo Amonida, kaj Geŝem, la Arabo, ili ridis pri ni kaj rigardis nin malestime, kaj diris: Kio estas tiu afero, kiun vi faras? ĉu ne kontraŭ la reĝo vi ribelas? 20 Kaj mi respondis al ili, kaj diris al ili: Dio de la ĉielo donos al ni sukceson, kaj ni, Liaj servantoj, leviĝos kaj konstruos; sed vi havas nenian parton nek rajton nek memoron en Jerusalem.
 
 ĉapitro
 
@@ -394,9 +377,7 @@ de la idoj de Paŝ˛ur, mil ducent kvardek sep, 42 de la idoj de ˘arim, mil dek
 
 du mil tricent sesdek homoj, 67 krom iliaj sklavoj kaj sklavinoj, kies nombro estis sep mil tricent tridek sep, kaj al tio estis ducent kvardek kvin kantistoj kaj kantistinoj. 68 Da ĉevaloj ili havis sepcent tridek ses; da muloj ili havis ducent kvardek kvin; 69 da kameloj ili havis kvarcent tridek kvin; da azenoj ses mil sepcent dudek. 70 Kelkaj el la ĉefoj de patrodomoj donis por la laboroj: la regionestro donis por la trezorejo: mil darkemonojn da oro, kvindek aspergajn
 
-kalikojn, kvincent tridek pastrajn vestojn. 71 El la ĉefoj de patrodomoj, kelkaj donis en la trezorejon de la laboroj dudek mil darkemonojn da oro kaj du mil ducent min’ojn da arĝento. 72 Kaj kion do-
-
-nis la ceteraj el la popolo, tio estis: dudek mil darkemonoj da oro kaj du mil min’oj da arĝento kaj sesdek sep pastraj vestoj. 73 Kaj ekloĝis la pastroj kaj la Levidoj kaj la pordegistoj kaj la kantistoj kaj la po-polanoj kaj la Netinoj kaj la tuta Izrael en siaj urboj.
+kalikojn, kvincent tridek pastrajn vestojn. 71 El la ĉefoj de patrodomoj, kelkaj donis en la trezorejon de la laboroj dudek mil darkemonojn da oro kaj du mil ducent min’ojn da arĝento. 72 Kaj kion donis la ceteraj el la popolo, tio estis: dudek mil darkemonoj da oro kaj du mil min’oj da arĝento kaj sesdek sep pastraj vestoj. 73 Kaj ekloĝis la pastroj kaj la Levidoj kaj la pordegistoj kaj la kantistoj kaj la po-polanoj kaj la Netinoj kaj la tuta Izrael en siaj urboj.
 
 Kiam venis la sepa monato, la Izraelidoj estis jam en siaj urboj.
 
@@ -481,9 +462,7 @@ en ˘acar-ŝual, en Beer-ŝeba kaj ĝiaj ĉirkaŭaĵoj, 28 en Ciklag, en
 
 Me˛ona kaj ĝiaj ĉirkaŭaĵoj, 29 en En-Rimon, en Corea, en Jarmut,
 
-30 en Zanoa˛, en Adulam, kaj iliaj vilaĝoj, en La˛iŝ kaj sur ĝiaj kampoj, en Azeka kaj ĝiaj ĉirkaŭaĵoj. Ili starigis siajn tendojn de Beerŝeba ĝis la valo Hinom. 31 Kaj la idoj de Benjamen loĝis komencante de Geba, en Mi˛maŝ, en Aja, en Bet-El kaj ĝiaj ĉirkaŭaĵoj, 32 en Anatot, en Nob, en Ananja, 33 en ˘acor, en Rama, en Gitaim, 34 en ˘a-
-
-did, en Ceboim, en Nebalat, 35 en Lod, en Ono, en la Valo de ĉarpentistoj. 36 Kaj el la Levidoj parto el Judujo loĝis en la regiono de Benjamen.
+30 en Zanoa˛, en Adulam, kaj iliaj vilaĝoj, en La˛iŝ kaj sur ĝiaj kampoj, en Azeka kaj ĝiaj ĉirkaŭaĵoj. Ili starigis siajn tendojn de Beerŝeba ĝis la valo Hinom. 31 Kaj la idoj de Benjamen loĝis komencante de Geba, en Mi˛maŝ, en Aja, en Bet-El kaj ĝiaj ĉirkaŭaĵoj, 32 en Anatot, en Nob, en Ananja, 33 en ˘acor, en Rama, en Gitaim, 34 en ˘adid, en Ceboim, en Nebalat, 35 en Lod, en Ono, en la Valo de ĉarpentistoj. 36 Kaj el la Levidoj parto el Judujo loĝis en la regiono de Benjamen.
 
 ĉapitro
 
@@ -509,9 +488,7 @@ enskribitaj en la libron de kroniko ĝis la tempo de Joąnan, filo de Eljaŝib. 
 
 deĵoris en la provizejoj ĉe la pordegoj. 26 Ili estis en la tempo de Jojakim, filo de Jeŝua, filo de Jocadak, kaj en la tempo de Neęmja, la regionestro, kaj de Ezra, la pastro-skribisto.
 
-27 ĉe la inaŭguro de la murego de Jerusalem oni serĉis la Levidojn el ĉiuj iliaj lokoj, por venigi ilin en Jerusalemon, por fari inaŭ-
-
-guron kaj ĝojan feston, kun glorhimnoj kaj kantoj, kun cimbaloj, ps-alteroj, kaj harpoj. 28 Kaj kunvenis la idoj de kantistoj el la regiono ĉirkaŭ Jerusalem kaj el la vilaĝoj de la Netofaanoj, 29 el Bet-Gilgal, de la kampoj de Geba kaj Azmavet; ĉar la kantistoj konstruis al si vilaĝojn en la ĉirkaŭaĵo de Jerusalem. 30 Kaj purigis sin la pastroj kaj la Levidoj, kaj ili purigis la popolon, la pordegojn, kaj la muregon.
+27 ĉe la inaŭguro de la murego de Jerusalem oni serĉis la Levidojn el ĉiuj iliaj lokoj, por venigi ilin en Jerusalemon, por fari inaŭguron kaj ĝojan feston, kun glorhimnoj kaj kantoj, kun cimbaloj, ps-alteroj, kaj harpoj. 28 Kaj kunvenis la idoj de kantistoj el la regiono ĉirkaŭ Jerusalem kaj el la vilaĝoj de la Netofaanoj, 29 el Bet-Gilgal, de la kampoj de Geba kaj Azmavet; ĉar la kantistoj konstruis al si vilaĝojn en la ĉirkaŭaĵo de Jerusalem. 30 Kaj purigis sin la pastroj kaj la Levidoj, kaj ili purigis la popolon, la pordegojn, kaj la muregon.
 
 31 Tiam mi suprenirigis la estrojn de Judujo sur la muregon, kaj mi starigis du grandajn ˛orojn kaj procesiojn. Unu sur la dekstra flanko de la murego, ĉe la Pordego de Sterko. 32 Kaj post ili iris Hoŝaja, kaj duono de la estroj de Judujo, 33 kaj Azarja, Ezra, Meŝulam, 34 Jehuda, Benjamen, ŝemaja, kaj Jeremia. 35 El la pastridoj kun trumpetoj: Zeąrja, filo de Jonatan, filo de ŝemaja, filo de Matanja, filo de Miąja, filo de Zakur, filo de Asaf; 36 kaj liaj fratoj: ŝemaja, Azarel, Milalaj, Gilalaj, Maaj, Netanel, Jehuda, ˘anani, kun muzikaj instrumentoj de David, la homo de Dio; kaj antaŭ ili estis Ezra, la skribisto. 37 Apud la Pordego de la Fonto, kontraŭ ĝi, ili iris sur la ŝtupoj de la urbo de David supren sur la muregon al la domo de David, kaj
 
@@ -544,10 +521,7 @@ kaj la servadon al Li.
 
 15 En tiu tempo mi vidis en Judujo, ke oni tretas vinpremilojn en
 
-sabato kaj portas garbojn kaj ŝarĝas sur azenoj, ankaŭ vinon, vinberojn, figojn, kaj ĉiaspecan ŝarĝon, kaj veturigas tion en Jerusalemon en tago sabata. Kaj mi faris al ili riproĉon en la tago, kiam ili vendis manĝaĵon. 16 Ankaŭ Tiranoj loĝis tie, kaj ili alveturigadis fiŝojn kaj ĉiaspecajn komercaĵojn, kaj vendadis en sabato al la lo-921
-
-
-ĝantoj de Judujo kaj de Jerusalem. 17 Kaj mi faris mallaŭdon al la eminentuloj de la Judoj, kaj diris al ili: Kial vi faras tian malbonon kaj malsanktigas la tagon sabatan? 18 Tiel agis ja viaj patroj, kaj pro tio nia Dio venigis sur nin kaj sur ĉi tiun urbon ĉi tiun tutan malfeliĉon! Kaj vi pligrandigas la koleron kontraŭ Izrael, malsanktigante la sabaton! 19 Kiam ĉe la pordegoj de Jerusalem fariĝis krepusko, antaŭ sabato, mi ordonis ŝlosi la pordojn kaj ne malfermi ilin ĝis post sabato. Kaj kelkajn el miaj servantoj mi starigis ĉe la pordegoj, por ke oni ne enportu ŝarĝon en la tago sabata. 20 Kaj la komercistoj kaj vendistoj de ĉiaspeca vendeblaĵo noktis ekstere de Jerusalem
+sabato kaj portas garbojn kaj ŝarĝas sur azenoj, ankaŭ vinon, vinberojn, figojn, kaj ĉiaspecan ŝarĝon, kaj veturigas tion en Jerusalemon en tago sabata. Kaj mi faris al ili riproĉon en la tago, kiam ili vendis manĝaĵon. 16 Ankaŭ Tiranoj loĝis tie, kaj ili alveturigadis fiŝojn kaj ĉiaspecajn komercaĵojn, kaj vendadis en sabato al la loĝantoj de Judujo kaj de Jerusalem. 17 Kaj mi faris mallaŭdon al la eminentuloj de la Judoj, kaj diris al ili: Kial vi faras tian malbonon kaj malsanktigas la tagon sabatan? 18 Tiel agis ja viaj patroj, kaj pro tio nia Dio venigis sur nin kaj sur ĉi tiun urbon ĉi tiun tutan malfeliĉon! Kaj vi pligrandigas la koleron kontraŭ Izrael, malsanktigante la sabaton! 19 Kiam ĉe la pordegoj de Jerusalem fariĝis krepusko, antaŭ sabato, mi ordonis ŝlosi la pordojn kaj ne malfermi ilin ĝis post sabato. Kaj kelkajn el miaj servantoj mi starigis ĉe la pordegoj, por ke oni ne enportu ŝarĝon en la tago sabata. 20 Kaj la komercistoj kaj vendistoj de ĉiaspeca vendeblaĵo noktis ekstere de Jerusalem
 
 unu fojon kaj duan fojon. 21 Kaj mi faris al ili riproĉon, kaj diris al ili: Kial vi noktas apud la murego? se vi faros tion duan fojon, mi metos la manon sur vin. De tiu tempo ili ne venadis en sabato.
 
@@ -586,9 +560,7 @@ la rajton rigardi la vizaĝon de la reĝo kaj okupis la unuan lokon en la regno)
 
 eŭnukoj? 16 Tiam diris Memuąn antaŭ la reĝo kaj la princoj: La
 
-reĝino Vaŝti estas kulpa, ne sole kontraŭ la reĝo, sed kontraŭ ĉiuj princoj, kaj kontraŭ ĉiuj popoloj, kiuj troviĝas en ĉiuj landoj de la reĝo Aąŝveroŝ; 17 ĉar la ago de la reĝino fariĝos konata al ĉiuj virinoj tiel, ke ili malrespektos siajn edzojn, dirante: La reĝo Aąŝveroŝ ordonis venigi al li la reĝinon Vaŝti, kaj ŝi ne iris. 18 Nun la Persaj kaj Medaj princedzinoj, kiuj aŭdis pri la ago de la reĝino, parolos tiel same al ĉiuj princoj de la reĝo; kaj estos sufiĉe da malhonoro kaj da ĉagreno. 19 Se al la reĝo plaĉas, oni elirigu ordonon de la reĝo, kaj oni enskribu ĝin kiel nemalobeeblan leĝon de Persujo kaj Medujo, ke la reĝino Vaŝti ne venu plu antaŭ la reĝon Aąŝ-
-
-veroŝ; kaj ŝian reĝinecon la reĝo transdonu al alia virino, kiu estas pli bona ol ŝi. 20 Kiam la ordono, kiun la reĝo faris, estos aŭdita en lia tuta regno, kiel ajn granda ĝi estas, tiam ĉiuj virinoj respektos siajn edzojn, de la grandaj ĝis la malgrandaj. 21 La parolo plaĉis al la reĝo kaj al la princoj, kaj la reĝo agis konforme al la parolo de Memuąn. 22 Kaj li sendis leterojn en ĉiujn landojn de la reĝo, en
+reĝino Vaŝti estas kulpa, ne sole kontraŭ la reĝo, sed kontraŭ ĉiuj princoj, kaj kontraŭ ĉiuj popoloj, kiuj troviĝas en ĉiuj landoj de la reĝo Aąŝveroŝ; 17 ĉar la ago de la reĝino fariĝos konata al ĉiuj virinoj tiel, ke ili malrespektos siajn edzojn, dirante: La reĝo Aąŝveroŝ ordonis venigi al li la reĝinon Vaŝti, kaj ŝi ne iris. 18 Nun la Persaj kaj Medaj princedzinoj, kiuj aŭdis pri la ago de la reĝino, parolos tiel same al ĉiuj princoj de la reĝo; kaj estos sufiĉe da malhonoro kaj da ĉagreno. 19 Se al la reĝo plaĉas, oni elirigu ordonon de la reĝo, kaj oni enskribu ĝin kiel nemalobeeblan leĝon de Persujo kaj Medujo, ke la reĝino Vaŝti ne venu plu antaŭ la reĝon Aąŝveroŝ; kaj ŝian reĝinecon la reĝo transdonu al alia virino, kiu estas pli bona ol ŝi. 20 Kiam la ordono, kiun la reĝo faris, estos aŭdita en lia tuta regno, kiel ajn granda ĝi estas, tiam ĉiuj virinoj respektos siajn edzojn, de la grandaj ĝis la malgrandaj. 21 La parolo plaĉis al la reĝo kaj al la princoj, kaj la reĝo agis konforme al la parolo de Memuąn. 22 Kaj li sendis leterojn en ĉiujn landojn de la reĝo, en
 
 ĉiun landon laŭ ĝia skribmaniero kaj al ĉiu popolo en ĝia lingvo, ke ĉiu viro estu ĉefo en sia domo kaj postulu paroladon en la lingvo de lia popolo.
 
@@ -627,9 +599,7 @@ diris al la reĝino Ester, kaj Ester diris tion al la reĝo en la nomo de Morde�
 
 filon de Hamedata, la Agagidon, altigis lin kaj starigis lian seĝon super ĉiuj princoj, kiuj estis ĉe li. 2 Kaj ĉiuj servantoj de la reĝo, kiuj estis ĉe la pordego de la reĝo, klinadis sin kaj ĵetadis sin vizaĝaltere antaŭ Haman, ĉar tiel ordonis pri li la reĝo. Sed Mordeąj sin ne klinadis kaj ne ĵetadis sin vizaĝaltere. 3 La servantoj de la reĝo, kiuj estis ĉe la pordego de la reĝo, diris al Mordeąj: Kial vi malobeas la ordonon de la reĝo? 4 ĉar ili diradis tion al li ĉiutage kaj li ne obeis ilin, tial ili raportis tion al Haman, por vidi, ĉu la vortoj de Mordeąj konservos sian forton; ĉar li diris al ili, ke li estas Judo.
 
-Kiam Haman vidis, ke Mordeąj ne klinas sin kaj ne ĵetas sin vizaĝaltere antaŭ li, tiam Haman pleniĝis de kolero. 6 Sed li trovis nesufi-
-
-ĉa meti la manon sur Mordeąjon; ĉar oni diris al li, el kiu popolo Mordeąj estas, tial Haman ekintencis ekstermi ĉiujn Judojn, kiuj
+Kiam Haman vidis, ke Mordeąj ne klinas sin kaj ne ĵetas sin vizaĝaltere antaŭ li, tiam Haman pleniĝis de kolero. 6 Sed li trovis nesufiĉa meti la manon sur Mordeąjon; ĉar oni diris al li, el kiu popolo Mordeąj estas, tial Haman ekintencis ekstermi ĉiujn Judojn, kiuj
 
 estis en la tuta regno de Aąŝveroŝ, la popolon de Mordeąj. 7 En
 
@@ -22666,9 +22636,7 @@ sciencon pli ol ĉiuj, kiuj estis antaŭ mi en Jerusalem; kaj mia koro penetris 
 
 1 Mi diris en mia koro: Lasu, mi elprovos vin per ĝojo, kaj vi ĝuu bonon; sed jen ankaŭ ĉi tio estas vantaĵo. 2 Pri la rido mi diris: i estas sensencaĵo! kaj pri la ĝojo: Kion ĝi havigas? 3 Mi serĉis en mia koro, kiel plezurigi mian korpon per vino, kaj, dum mia koro min
 
-gvidas per saĝeco, sekvi ankaŭ malsaĝecon, ĝis mi ekvidos, kio estas bona por la homidoj, kion ili povus fari sub la ĉielo en la kalku-litaj tagoj de sia vivo. 4 Mi entreprenis grandajn farojn: mi konstruis al mi domojn, mi plantis al mi vinberejojn; 5 mi aranĝis al mi ĝardenojn kaj arbaretojn, kaj plantis en ili ĉiafruktajn arbojn; 6 mi aran-
-
-ĝis al mi akvujojn, por akvumi el ili arbaretojn, kiuj kreskigas arbojn; 7 mi akiris al mi sklavojn kaj sklavinojn, kaj domanojn mi havis; ankaŭ da bruto granda kaj malgranda mi havis pli multe, ol ĉiuj, kiuj estis antaŭ mi en Jerusalem; 8 mi kolektis al mi ankaŭ arĝenton kaj oron, kaj juvelojn de reĝoj kaj landoj; mi havigis al mi kantistojn kaj kantistinojn, kaj plezurojn de homidoj, kaj multajn amantinojn.
+gvidas per saĝeco, sekvi ankaŭ malsaĝecon, ĝis mi ekvidos, kio estas bona por la homidoj, kion ili povus fari sub la ĉielo en la kalku-litaj tagoj de sia vivo. 4 Mi entreprenis grandajn farojn: mi konstruis al mi domojn, mi plantis al mi vinberejojn; 5 mi aranĝis al mi ĝardenojn kaj arbaretojn, kaj plantis en ili ĉiafruktajn arbojn; 6 mi aranĝis al mi akvujojn, por akvumi el ili arbaretojn, kiuj kreskigas arbojn; 7 mi akiris al mi sklavojn kaj sklavinojn, kaj domanojn mi havis; ankaŭ da bruto granda kaj malgranda mi havis pli multe, ol ĉiuj, kiuj estis antaŭ mi en Jerusalem; 8 mi kolektis al mi ankaŭ arĝenton kaj oron, kaj juvelojn de reĝoj kaj landoj; mi havigis al mi kantistojn kaj kantistinojn, kaj plezurojn de homidoj, kaj multajn amantinojn.
 
 9 Kaj mi pligrandigis kaj plimultigis ĉion pli ol ĉiuj, kiuj estis antaŭ mi en Jerusalem, kaj mia saĝeco restis kun mi. 10 Kaj ĉion, kion postulis miaj okuloj, mi ne rifuzis al ili; mi fortenis mian koron de nenia ĝojo, ĉar mia koro ĝojis pri ĉiuj miaj laboroj; kaj ĉi tio estis mia rekompenco por ĉiuj miaj laboroj. 11 Kaj mi ekrigardis ĉiujn
 
@@ -22729,9 +22697,7 @@ ventaĵo. 5 Malsaĝulo kunmetas siajn manojn, kaj formanĝas sian
 
 korpon. 6 Pli bone estas plenmano da trankvilanimeco, ol ambaŭmano da penado kaj ventaĵo.
 
-7 Kaj denove mi turniĝis, kaj vidis vantaĵon sub la suno: 8 jen estas solulo, kaj neniun alian li havas; nek filon nek fraton li havas; kaj tamen ne havas finon lia laborado, kaj lia okulo ne povas satiĝi de riĉeco; por kiu do mi laboras kaj senigas mian animon de ĝuado? ĉi tio ankaŭ estas vantaĵo kaj malbona afero. 9 Pli bone estas al du ol al unu, ĉar ili havas bonan rekompencon por sia laborado. 10 ĉar se ili falos, unu levos la alian; sed ve al solulo, se li falos, kaj se ne estas alia, kiu lin levus. 11 Ankaŭ se du kuŝiĝas, estas al ili varme; sed unu—kiel li varmiĝos? 12 Kaj se iu montros sin pli forta kontraŭ unu, tiam ambaŭ kontraŭstaros lin; eĉ fadeno triopigita ne baldaŭ dis-
-
-ŝiriĝos.
+7 Kaj denove mi turniĝis, kaj vidis vantaĵon sub la suno: 8 jen estas solulo, kaj neniun alian li havas; nek filon nek fraton li havas; kaj tamen ne havas finon lia laborado, kaj lia okulo ne povas satiĝi de riĉeco; por kiu do mi laboras kaj senigas mian animon de ĝuado? ĉi tio ankaŭ estas vantaĵo kaj malbona afero. 9 Pli bone estas al du ol al unu, ĉar ili havas bonan rekompencon por sia laborado. 10 ĉar se ili falos, unu levos la alian; sed ve al solulo, se li falos, kaj se ne estas alia, kiu lin levus. 11 Ankaŭ se du kuŝiĝas, estas al ili varme; sed unu—kiel li varmiĝos? 12 Kaj se iu montros sin pli forta kontraŭ unu, tiam ambaŭ kontraŭstaros lin; eĉ fadeno triopigita ne baldaŭ disŝiriĝos.
 
 13 Pli bona estas knabo malriĉa sed saĝa, ol reĝo maljuna sed
 

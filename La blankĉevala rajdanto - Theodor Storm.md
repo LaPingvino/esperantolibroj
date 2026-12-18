@@ -17,9 +17,7 @@ Tradukis en la germana Heino Heitmüller
 Lingve reviziita en 2001
 
 
-Tion, kion mi intencas rakonti, mi eksciis antaŭ pli ol duona jarcento en la domo de mia praavino, la maljuna se-
-
-natan-edzino Feddersen, dum mi, sidante apud sia fotelo,
+Tion, kion mi intencas rakonti, mi eksciis antaŭ pli ol duona jarcento en la domo de mia praavino, la maljuna senatan-edzino Feddersen, dum mi, sidante apud sia fotelo,
 
 okupis min per legado de revuo, blukartone bindita. Mi ne
 
@@ -52,9 +50,7 @@ dezerta krepusko. Oni ne povis diferencigi ĉielon kaj teron;
 
 kovris preterflugantaj nigraj nuboj. Estis malvarmege. Miaj
 
-rigidaj manoj apenaŭ povis teni la kondukilon kaj mi komprenis la kornikojn kaj mevojn, kiuj senĉese grakante kaj kri-
-
-ante lasis landenpeli sin de la ŝtormo. Jam noktiĝis; kaj mi ne plu povis klare vidi la hufojn de mia ĉevalo. Neniu homo renkontis min. Krom la kriado de la birdoj, preskaŭ tuŝetantaj
+rigidaj manoj apenaŭ povis teni la kondukilon kaj mi komprenis la kornikojn kaj mevojn, kiuj senĉese grakante kaj kriante lasis landenpeli sin de la ŝtormo. Jam noktiĝis; kaj mi ne plu povis klare vidi la hufojn de mia ĉevalo. Neniu homo renkontis min. Krom la kriado de la birdoj, preskaŭ tuŝetantaj
 
 min kaj mian fidelan ĉevalinon per siaj longaj flugiloj, kaj la furiozado de ŝtormo kaj akvo, mi nenion aŭdis. Mi ne mal-konfesas, ke mi kelkfoje deziris esti en sekura loĝejo.
 
@@ -69,9 +65,7 @@ la allogaj memkulturitaj Perinette- kaj Grand Richard-pomoj,
 
 ankoraŭ gustumotaj, mi estis forrajdinta posttagmeze. Li el la dompordo ankoraŭ postvokis min: ”Rajdu! Atinginte la maron, vi certe revenos; via ĉambro restos rezervita por vi!”
 
-Kaj efektive dum momento, kiam nigra nubaro kaŭzis mallumegon ĉirkau mi, kaj samtempe la kriegantaj blovegoj mi-
-
-nacis malsuprenpremi min kun mia ĉevalino for de la digo,
+Kaj efektive dum momento, kiam nigra nubaro kaŭzis mallumegon ĉirkau mi, kaj samtempe la kriegantaj blovegoj minacis malsuprenpremi min kun mia ĉevalino for de la digo,
 
 mi pensis: ”Ne estu malsaĝulo! Returnrajdu kaj sidigu vin ĉe
 
@@ -130,9 +124,7 @@ tablo staranta sub la fenestroj. Punĉujo staris sur ĝi, kaj rimarkinde belstat
 
 Mi salutis kaj petis permeson sidi ĉe ili, kion oni permesis
 
-komplezeme. — Vi gardostaras ĉi tie, — mi diris, alparolante tiun viron, — estas malbonega vetero, la digoj estas en dan-
-
-ĝero!
+komplezeme. — Vi gardostaras ĉi tie, — mi diris, alparolante tiun viron, — estas malbonega vetero, la digoj estas en danĝero!
 
 —Certe, — li respondis, — sed ni — ĉi tie ĉe la okcidenta
 
@@ -140,9 +132,7 @@ flanko — nun opinias esti ekster danĝero; sed transe, ĉe la alia flanko, ne 
 
 — li aldonis, — certe sentis la samon; sed ni devas resti ĉi tie ankoraŭ dum kelkaj horoj. Ekstere ni postenigis fidindajn virojn, kiuj raportos al ni. — Kaj antaŭ ol mi povis fari mendon ĉe la mastro, vaporanta glaso jam estis alŝovita al mi.
 
-Mi baldaŭ eksciis, ke mia afabla najbaro estas la digografo. Ni interparolis kaj mi komencis rakonti al li mian stran-
-
-gan travivaĵon sur la digo. Li fariĝis atentema kaj mi subite
+Mi baldaŭ eksciis, ke mia afabla najbaro estas la digografo. Ni interparolis kaj mi komencis rakonti al li mian strangan travivaĵon sur la digo. Li fariĝis atentema kaj mi subite
 
 rimarkis, ke ĉiu ĉirkaŭa interparolo silentiĝis. — La blankĉevala rajdanto! — kriis iu el la ĉeestantaro kaj la ceteraj mo-viĝis pro timo.
 
@@ -249,9 +239,7 @@ al vi!”
 
 Sed la dua libro estis malgranda holandlingva gramatiko;
 
-kaj, ĉar la vintro daŭris ankoraŭ longe, ĝi — kiam fine ekfloris la grosarbetaĵoj — estis akcelinta la knabon tiom, ke li preskaŭ tute komprenis la Eŭklidon, kiu tiutempe estis multe le-
-
-gata.
+kaj, ĉar la vintro daŭris ankoraŭ longe, ĝi — kiam fine ekfloris la grosarbetaĵoj — estis akcelinta la knabon tiom, ke li preskaŭ tute komprenis la Eŭklidon, kiu tiutempe estis multe legata.
 
 —Ne estas nekonata al mi, sinjoro, — interrompis sin la
 
@@ -263,9 +251,7 @@ aferon pri Hauke Haien — tiel nomiĝis la knabo. Vi certe ankaŭ scias ke, se 
 
 —La patro, konvinkita, ke la knabo interesas sin nek pri
 
-bovinoj, nek pri ŝafoj, kaj apenaŭ rimarkas la florantajn fabojn, kiuj signifas ĝojon por ĉiu marskano, kaj plie pripensan-te, ke la bieneto certe prosperos per kamparano kaj juna hel-
-
-panto, sed ne per duonscienculo kaj servisto, kaj krome, ke
+bovinoj, nek pri ŝafoj, kaj apenaŭ rimarkas la florantajn fabojn, kiuj signifas ĝojon por ĉiu marskano, kaj plie pripensan-te, ke la bieneto certe prosperos per kamparano kaj juna helpanto, sed ne per duonscienculo kaj servisto, kaj krome, ke
 
 li mem ankaŭ ne sufiĉe sukcesis, li sendis sian grandan knabon al la digo, por ke li transportu teron per puŝĉaro, kune
 
@@ -284,9 +270,7 @@ la digo. Nur kiam la akvo superlavis liajn piedojn kaj ŝprucigis ŝaumon en lia
 
 restis sidanta. Li aŭdis nek la plaŭdegadon de la akvo, nek la kriadon de la mevoj kaj bordbirdoj ĉirkaŭ- aŭ superflugantaj
 
-kaj preskaŭ tuŝetantaj lin per siaj flugiloj. Li ankaŭ ne rimarkis la nokton, disvastiĝantan super la vasta, sovaĝa akvodezerto. Li vidis nur la muĝantan randon de la akvo, konstan-
-
-te frapantan, ĉe halto de la fluso, la saman lokon kaj videble forlavantan la herbkovrajon de la kruta digo.
+kaj preskaŭ tuŝetantaj lin per siaj flugiloj. Li ankaŭ ne rimarkis la nokton, disvastiĝantan super la vasta, sovaĝa akvodezerto. Li vidis nur la muĝantan randon de la akvo, konstante frapantan, ĉe halto de la fluso, la saman lokon kaj videble forlavantan la herbkovrajon de la kruta digo.
 
 Post longa fiksa rigardado li kelkfoje malrapide kapjesis, aŭ
 
@@ -346,9 +330,7 @@ eble iom pli; sed — la digoj estas aliformigotaj.”
 La patro rigardis lin kaj kelkfoje glutis; poste li eliris, ne sciante kion respondi.
 
 
-Ankaŭ, kiam je la fino de oktobro la diga laboro estis finita, la vojo al la digo ĉiam restis la plej interesa tempopa-
-
-sigilo por Hauke Haien. La tagon de ĉiuj sanktuloj, ĉirkaŭ kiu kutime bruegas la ekvinoksaj ŝtormoj kaj pri kiu oni diras ke
+Ankaŭ, kiam je la fino de oktobro la diga laboro estis finita, la vojo al la digo ĉiam restis la plej interesa tempopasigilo por Hauke Haien. La tagon de ĉiuj sanktuloj, ĉirkaŭ kiu kutime bruegas la ekvinoksaj ŝtormoj kaj pri kiu oni diras ke
 
 Frislando rajtas priplendi ĝin, tiun li sopiratendis, kiel la infanoj Kristnaskon. Kiam saltfluso* minacis, tiam oni povis esti certa, ke li kuŝas tute sola malproksime sur la digo, malgraŭ
 
@@ -381,13 +363,9 @@ digo ankoraŭ pli malproksimen — kie li antaŭe neniam estis,
 
 Watten*.
 
-En februaro, post longdaŭra frosto, oni trovis kadavrojn albordiĝintajn. Malproksime sur la ĉemara rando de la glaci-
+En februaro, post longdaŭra frosto, oni trovis kadavrojn albordiĝintajn. Malproksime sur la ĉemara rando de la glaciiĝintaj Watten ili troviĝis. Juna virino, kiu ĉeestis, kiam oni alportis ilin en la vilaĝon, staris parolema antaŭ la maljuna
 
-iĝintaj Watten ili troviĝis. Juna virino, kiu ĉeestis, kiam oni alportis ilin en la vilaĝon, staris parolema antaŭ la maljuna
-
-Haien. ”Ne opiniu, ke ili aspektis kiel homoj — ne, kiel mardiabloj! Tiel grandaj kapoj!” ŝi diris, manmontrante konfor-
-
-man distancon. ”Nigregaj kaj brilaj kiel freŝbakita pano! Kaj
+Haien. ”Ne opiniu, ke ili aspektis kiel homoj — ne, kiel mardiabloj! Tiel grandaj kapoj!” ŝi diris, manmontrante konforman distancon. ”Nigregaj kaj brilaj kiel freŝbakita pano! Kaj
 
 kraboj jam mordis ilin, kaj la infanoj, vidante ilin, laŭte kriis!”
 
@@ -450,9 +428,7 @@ sed Hauke estis nek naivegulo nek malsaĝulo. —
 
 ĉar mi ne respondis, li volis daŭrigi; sed la ceteraj gastoj,
 
-ĝis nun atente aŭskultintaj, kaj nur per tabakfumo plenigintaj la malaltan ĉambron, subite moviĝis. Unue kelkaj, sed bal-
-
-daŭ preskaŭ ĉiuj turnis sin al la fenestroj. Ekstere — oni povis tion vidi tra la nekovritaj fenestroj — la ŝtormo pelis la nubojn, kaj lumo kaj mallumo alterniĝisąose. Sed ankaŭ al
+ĝis nun atente aŭskultintaj, kaj nur per tabakfumo plenigintaj la malaltan ĉambron, subite moviĝis. Unue kelkaj, sed baldaŭ preskaŭ ĉiuj turnis sin al la fenestroj. Ekstere — oni povis tion vidi tra la nekovritaj fenestroj — la ŝtormo pelis la nubojn, kaj lumo kaj mallumo alterniĝisąose. Sed ankaŭ al
 
 mi ŝajnis, kvazaŭ mi estus vidinta la maldikegan rajdanton
 
@@ -489,9 +465,7 @@ kaj sunumis sin en la printempa sunbrilo. En la pasinta tago
 
 li supre sur la seklando* estis pleniginta siajn poŝojn per sili-koj; kaj kiam dum malfluso la Watten estis sen akvo, kaj la
 
-malgrandaj grizaj vadbirdoj** kriante transflugis ilin, tiam li subite elpoŝigis ŝtoneton kaj ĵetis ĝin al la birdoj. Li tion ekzercis jam kiel bubeto kaj tial preskaŭ ĉiufoje unu birdo restis morttrafita sur la ŝlimejo. Sed preskaŭ same ofte ne estis eble al li preni ĝin de tie. Hauke jam intencis kunpreni la katon kaj dresi ĝin kiel ĉashundon. Sed jen kaj jen troviĝis an-
-
-kaŭ firmaj lokoj kaj sablejoj. Tiuokaze li iris por preni mem
+malgrandaj grizaj vadbirdoj** kriante transflugis ilin, tiam li subite elpoŝigis ŝtoneton kaj ĵetis ĝin al la birdoj. Li tion ekzercis jam kiel bubeto kaj tial preskaŭ ĉiufoje unu birdo restis morttrafita sur la ŝlimejo. Sed preskaŭ same ofte ne estis eble al li preni ĝin de tie. Hauke jam intencis kunpreni la katon kaj dresi ĝin kiel ĉashundon. Sed jen kaj jen troviĝis ankaŭ firmaj lokoj kaj sablejoj. Tiuokaze li iris por preni mem
 
 sian akiraĵon. Se la kato dum lia reveno ankoraŭ sidis antaŭ
 
@@ -628,9 +602,7 @@ moneron, li diris: ”Vi asertas, ke Hauke mortbatis la beston,
 
 kaj mi scias, ke vi ne mensogas, sed jen estas krontalero de
 
-Kristiano IV-a. Aĉetu tanitan felon de ŝafido por viaj malvarmaj kruroj, kaj kiam nia katino naskos idojn, vi elektu la plej grandan; ambaŭ objektoj kune certe do kompensos la kadukan angoran katon. Kaj nun prenu la bestaĉon kaj pro mi por-
-
-tu ĝin al la senfeligisto en la urbo! Silentu, ke ĝi kuŝis sur mia honesta tablo!”
+Kristiano IV-a. Aĉetu tanitan felon de ŝafido por viaj malvarmaj kruroj, kaj kiam nia katino naskos idojn, vi elektu la plej grandan; ambaŭ objektoj kune certe do kompensos la kadukan angoran katon. Kaj nun prenu la bestaĉon kaj pro mi portu ĝin al la senfeligisto en la urbo! Silentu, ke ĝi kuŝis sur mia honesta tablo!”
 
 Dum ĉi tiu parolo la virino jam estis preninta la taleron kaj
 
@@ -752,15 +724,11 @@ ni pli urge bezonas du akrevidajn okulojn ol du fortajn brakojn!” Dum tio ŝi 
 
 La postan tagon Tede Haien kun sia filo eniris la vastan
 
-ĉambron de la digografo. La muroj estis kovritaj per glazuritaj kaheloj, sur kiuj jen ŝipo kun plenblovitaj veloj aŭ fiŝ-
-
-hokanto ĉe riverbordo, jen bovo, maĉante kuŝanta antaŭ farmodomo, plezurigis la rigardanton. ĉi tiun solidan tapeton
+ĉambron de la digografo. La muroj estis kovritaj per glazuritaj kaheloj, sur kiuj jen ŝipo kun plenblovitaj veloj aŭ fiŝhokanto ĉe riverbordo, jen bovo, maĉante kuŝanta antaŭ farmodomo, plezurigis la rigardanton. ĉi tiun solidan tapeton
 
 interrompis grandega alkovo kun pordoj, nun fermitaj, kaj
 
-murŝranko, en kiu tra du vitropordoj estis videblaj porcelankaj arĝentaĵoj. Apud la pordo, komunikanta kun la apuda vi-
-
-zitĉambro, estis malantaŭ vitro metita en la muro holanda
+murŝranko, en kiu tra du vitropordoj estis videblaj porcelankaj arĝentaĵoj. Apud la pordo, komunikanta kun la apuda vizitĉambro, estis malantaŭ vitro metita en la muro holanda
 
 murhorloĝo.
 
@@ -799,9 +767,7 @@ kuŝanta antaŭ si kaj batis, kvazaŭ karese, la ostojn de la ana-so. ”i estis
 
 vortojn, ”ke la fibubo faris al vi malutilon en la stalo.”
 
-”Jes, Tede, certe sufiĉe da ĝi! La dikulo ne trinkigis la bovidojn sed kuŝis ebria en la fojnejo. La brutaro pro soifo blekis la tutan nokton, tiel ke mi pro tio devis dormi ĝis tagme-
-
-zo. Tiel la mastrumado ne povas funkcii!”
+”Jes, Tede, certe sufiĉe da ĝi! La dikulo ne trinkigis la bovidojn sed kuŝis ebria en la fojnejo. La brutaro pro soifo blekis la tutan nokton, tiel ke mi pro tio devis dormi ĝis tagmezo. Tiel la mastrumado ne povas funkcii!”
 
 ”Ne, digografo, pri tio ne timu je mia filo!”
 
@@ -809,9 +775,7 @@ Hauke staris, la minojn en la poŝoj, ĉe la pordfosto. Levante la kapon, li rig
 
 La digografo rigardis lin kaj kapbalancis. ”Ne, ne, Tede,”
 
-kaj, turnante sin al la patro, ”via Hauke ne ĝenos mian noktan ripozon. La instruisto jam antaŭe diris al mi, ke li pli volonte sidas antaŭ sia kalkultabuleto ol antaŭ glaso da bran-
-
-do.”
+kaj, turnante sin al la patro, ”via Hauke ne ĝenos mian noktan ripozon. La instruisto jam antaŭe diris al mi, ke li pli volonte sidas antaŭ sia kalkultabuleto ol antaŭ glaso da brando.”
 
 Hauke ne atentis la laŭdon, ĉar Elke eniris la ĉambron kaj
 
@@ -833,9 +797,7 @@ Tede Haien, mi ja apartenas al la tria generacio?”
 
 ”Ja, ne estu ofendita, digografo, nur estas popoldiro!” kaj
 
-la maldika Tede Haien iom malice rigardis la maljunan eminentulon. Sed tiu diris senĉagrene: ”Tede Haien, ne lasu kre-
-
-digi al vi tiajn sensencaĵojn de maljunaj virinoj! Vi ne estas informita pri mia filino; en kalkulado ŝi treege superas min.
+la maldika Tede Haien iom malice rigardis la maljunan eminentulon. Sed tiu diris senĉagrene: ”Tede Haien, ne lasu kredigi al vi tiajn sensencaĵojn de maljunaj virinoj! Vi ne estas informita pri mia filino; en kalkulado ŝi treege superas min.
 
 Mi nur volas diri, ke via Hauke multon profitos, kiel sur la
 
@@ -843,13 +805,9 @@ kampo, tiel ankaŭ en mia ĉambro kun plumo aŭ grifelo.”
 
 ”Jes, jes, digografo, vi estas tute prava,” diris la maljuna
 
-Haien, kaj komencis rezervi al si en la dungokontrakto kelkajn favorojn, kiujn ne pripensis lia filo hieraŭ vespere. Laŭ-
+Haien, kaj komencis rezervi al si en la dungokontrakto kelkajn favorojn, kiujn ne pripensis lia filo hieraŭ vespere. Laŭkontrakte tiu ricevu en aŭtuno, krom la tolĉemizoj, ankaŭ ok
 
-kontrakte tiu ricevu en aŭtuno, krom la tolĉemizoj, ankaŭ ok
-
-parojn da lanŝtrumpoj kiel altigon de sia salajro. En printempo la patro ricevu sian filon dum ok tagoj por sia propra la-
-
-boro. Krom tiuj li petis kelkajn alianj favorojn. La digografo kompleze konsentis je ĉio. Li opiniis, ke Hauke Haien estos
+parojn da lanŝtrumpoj kiel altigon de sia salajro. En printempo la patro ricevu sian filon dum ok tagoj por sia propra laboro. Krom tiuj li petis kelkajn alianj favorojn. La digografo kompleze konsentis je ĉio. Li opiniis, ke Hauke Haien estos
 
 kapabla subservisto.
 
@@ -866,13 +824,9 @@ signifis por li la mondo. Eble tiom pli, ĉar supera prudento ne helpis lin, kaj
 
 ne ŝatis lin; tio estis la ĉefservisto Ole Peters, diligenta laboristo kaj babilema homo. Al li estis pli agrabla la mallaborema, malsaĝa, sed forta subservisto, kiun li povis ŝarĝi per
 
-plensako da aveno kaj ordoni laŭplaĉe. Tiamaniere li ne povis estri la ankoraŭ pli malparoleman sed spirite lin supe-
+plensako da aveno kaj ordoni laŭplaĉe. Tiamaniere li ne povis estri la ankoraŭ pli malparoleman sed spirite lin superantan Hauke. Tiu kutimis strange rigardi lin. Malgraŭ tio Ole Peters kuraĝis elekti por li tiajn laborojn, kiuj endanĝerigis lian ankoraŭ ne sufiĉe fortikan korpon. Sed kiam la ĉefservisto diris: ”Se vi estus vidinta la dikan Nis — tiu povis labori!”, Hauke komencis sian laboron per ĉiuj fortoj kaj plenumis ĝin,
 
-rantan Hauke. Tiu kutimis strange rigardi lin. Malgraŭ tio Ole Peters kuraĝis elekti por li tiajn laborojn, kiuj endanĝerigis lian ankoraŭ ne sufiĉe fortikan korpon. Sed kiam la ĉefservisto diris: ”Se vi estus vidinta la dikan Nis — tiu povis labori!”, Hauke komencis sian laboron per ĉiuj fortoj kaj plenumis ĝin,
-
-kvankam penplene. Estis bonŝanco, ke Elke mem aŭ ŝia patro subtenis lin. Oni rajtas demandi, kio kelkfoje kunligas homojn, al ŝi tute fremdajn. Eble ĉar ili ambaŭ estis naturdoti-
-
-taj kalkulantoj. Krom tio la knabino ne povis permesi, ke ŝia
+kvankam penplene. Estis bonŝanco, ke Elke mem aŭ ŝia patro subtenis lin. Oni rajtas demandi, kio kelkfoje kunligas homojn, al ŝi tute fremdajn. Eble ĉar ili ambaŭ estis naturdotitaj kalkulantoj. Krom tio la knabino ne povis permesi, ke ŝia
 
 kamarado per la kruda laboro kampuliĝu.
 
@@ -895,13 +849,9 @@ diris la dommastro, ”eniru kaj pruvu nun, ke vi povas kalkuli!”
 
 Elke rapidis en la stalon kaj diris tion al la ĉefservisto, ĵus okupata pendigi al ĝia loko la hodiaŭ uzitan jungilaron.
 
-Ole Peters batis bridon kontraŭ foston, kvazaŭ li volus dispecigi la bridon. ”La diablo prenu la malbenitan skribservis-
+Ole Peters batis bridon kontraŭ foston, kvazaŭ li volus dispecigi la bridon. ”La diablo prenu la malbenitan skribserviston!” ŝi ankoraŭ aŭdis la vortojn, antaŭ ol ŝi fermis la stalpordon. ”Nu?” demandis la patro, kiam ŝi eniris la ĉambron.
 
-ton!” ŝi ankoraŭ aŭdis la vortojn, antaŭ ol ŝi fermis la stalpordon. ”Nu?” demandis la patro, kiam ŝi eniris la ĉambron.
-
-”Ole jam volis tion fari!” diris la filino, mordetante siajn lipojn. ŝi eksidis kontraŭe de Hauke sur krude skulptita lignoseĝo. Tiajn seĝojn oni tiutempe mem fabrikis dum longaj vin-
-
-trovesperoj. ŝi prenis el tirkesto blankan ŝtrumpon kun ruĝa
+”Ole jam volis tion fari!” diris la filino, mordetante siajn lipojn. ŝi eksidis kontraŭe de Hauke sur krude skulptita lignoseĝo. Tiajn seĝojn oni tiutempe mem fabrikis dum longaj vintrovesperoj. ŝi prenis el tirkesto blankan ŝtrumpon kun ruĝa
 
 birdodesegnaĵo, je kiu ŝi nun daŭrigis triki. La longkruraj figuroj ŝajnis esti ardeoj aŭ cikonioj. Hauke sidis kontraŭe, prime-ditante sian kalkuladon. La digografo ripozis en sia fotelo,
 
@@ -995,9 +945,7 @@ dika junulino estu punata; notu, Hauke! Pasintsomere la knabino forkaptis de mi 
 
 ”Granda lutro!” spiregante kriis la patro. ”Mi ja povas diferencigi inter dika Vollina kaj lutro! Ne, ne, estis kvar anasoj, Hauke! Sed tion, pri kio vi antaŭe parolis, mi ne rimarkis.
 
-En printempo la sinjoro supera digografo kaj mi kune pririgardis la digon, post kiam ni ĉi tie en mia domo matenman-
-
-ĝis. Sed ni ne rimarkis ion malordan. Vi ambaŭ” — kaj li kelkfoje kapbalancis signifoplene al Hauke kaj al sia filino —
+En printempo la sinjoro supera digografo kaj mi kune pririgardis la digon, post kiam ni ĉi tie en mia domo matenmanĝis. Sed ni ne rimarkis ion malordan. Vi ambaŭ” — kaj li kelkfoje kapbalancis signifoplene al Hauke kaj al sia filino —
 
 ”danku al Dio, ke vi ne estas digografo. Oni havas nur du
 
@@ -1020,9 +968,7 @@ spiriton, tiuj serĉis mirigite kaj indignite la kaŭzon.
 
 Kaj Ole, la ĉefservisto, ne preterlasis kiel eble plej disvastigi tiun kaŭzon kaj per tio krei malsimpation al Hauke kaj ties
 
-certe kunkulpa patro. Sed la aliaj, kiuj plenumis siajn pridigajn aferojn laŭorde aŭ kiuj mem sentis sin respondecaj, ri-
-
-dis kaj ĝojis, ke la junulo aktivigis la maljunulon. Ili diris:
+certe kunkulpa patro. Sed la aliaj, kiuj plenumis siajn pridigajn aferojn laŭorde aŭ kiuj mem sentis sin respondecaj, ridis kaj ĝojis, ke la junulo aktivigis la maljunulon. Ili diris:
 
 ”Nur estas bedaŭrinde, ke la bubo ne havas sub la piedoj sufiĉan terposedaĵon; aliokaze li povus fariĝi tia digografo, kiaj ili estis en la pasintaj tempoj; sed la malmultaj kampoj de lia patro tion ne ebligas.”
 
@@ -1140,9 +1086,7 @@ pastro, nutrintaj sin dum la somero sur la vilaĝaj kampoj, ĵus revenis el la k
 
 ”Morgaŭ estos bona vetero,” diris unu el la junuloj kaj komencis vigle paŝi tien kaj reen, ”sed malvarme, malvarme!”
 
-Dua junulo, ne plu vidante flugantan kolombon, eniris la domon kaj haltis apud la ĉambropordo, por kasaŭskulti la dis-
-
-putadon. Ankaŭ la subservisto de la digografo aliris. ”Aŭskultu, Hauke,” li diris, ”nun ili disputas pri vi!” Klare estis aŭdebla la knarvoĉo de Ole Peters: ”Subservistoj kaj knaboj ne
+Dua junulo, ne plu vidante flugantan kolombon, eniris la domon kaj haltis apud la ĉambropordo, por kasaŭskulti la disputadon. Ankaŭ la subservisto de la digografo aliris. ”Aŭskultu, Hauke,” li diris, ”nun ili disputas pri vi!” Klare estis aŭdebla la knarvoĉo de Ole Peters: ”Subservistoj kaj knaboj ne
 
 estas indaj partopreni!”
 
@@ -1175,9 +1119,7 @@ diris Jes Hansen. Jes, kamparon, kriis Ole Peters, tiom, ke oni povas fortranspo
 
 kriis: Silentu, mi volas klarigi la aferon. Kiu estas la plej eminenta viro en la vilaĝo? Ili silentis kaj ŝajnis pripensis. Poste iu diris: Tiu certe estas la digografo! La ceteraj kriis: Nu do, pro ni la digografo! Kaj kiu estas la digografo? denove demandis Ole Hensen; sed akre pripensu ĉifoje! — Subite iu mallaŭte ridetis; nun alia, ĝis fine estis aŭdebla laŭta ridado. — Nu do, voku lin, diris Ole Hensen, ĉar vi ja ne volas malakcepti
 
-la digografon! Mi opinias, ke ili ridas ankoraŭ nun; sed la voĉo de Ole Peters ne plu estis aŭdebla.” Per tio la junulo fin-
-
-raportis.
+la digografon! Mi opinias, ke ili ridas ankoraŭ nun; sed la voĉo de Ole Peters ne plu estis aŭdebla.” Per tio la junulo finraportis.
 
 Preskaŭ sammomente en la domo oni brumalfermis la
 
@@ -1298,9 +1240,7 @@ premis sin en la homamason kaj ree laŭdis siajn brandon kaj
 
 mielkukon.
 
-Fine la suno malleviĝis malantaŭ la digon, postlasante ardan, ruĝviolan brilon. Kelkfoje nigraj kornikoj, dum momen-
-
-to aspektantaj kvazaŭ orumitaj, preterflugis. Vesperkrepuskis.
+Fine la suno malleviĝis malantaŭ la digon, postlasante ardan, ruĝviolan brilon. Kelkfoje nigraj kornikoj, dum momento aspektantaj kvazaŭ orumitaj, preterflugis. Vesperkrepuskis.
 
 Sur la kampoj la nigra homamaso pli kaj pli alproksimiĝis al
 
@@ -1335,9 +1275,7 @@ kiu estis ordiganta sian manikon, kaj ŝiaj malhelaj brovoj kva-zaŭ kolertremet
 
 La brakoj de Hauke fariĝis kvazaŭ ŝtalaj. Li iom klinis sin,
 
-kelkfoje movante la globon en la mano. Nun li ĵetis, kaj ambaŭpartie regis morta silento. ĉies okuloj rigardis la flugan-
-
-tan globon. Oni povis aŭdi la zumadon, kun kiu ĝi rapidis tra
+kelkfoje movante la globon en la mano. Nun li ĵetis, kaj ambaŭpartie regis morta silento. ĉies okuloj rigardis la flugantan globon. Oni povis aŭdi la zumadon, kun kiu ĝi rapidis tra
 
 la aero. Subite, jam malproksime de la ĵetloko, ĝvris la
 
@@ -1378,9 +1316,7 @@ Poste, kiam li ne plu bezonis timi atingi ŝin survoje, li iris la saman vojon, 
 
 Tie lin jam ĉirkaŭbruis la babilado kaj kriado de tiuj, kiuj premis sin en la koridoro aŭ antaŭ la domo; kaj la akra sono de
 
-violonoj kaj klarnetoj. Neatentite li enpremis sin en la gildoĉambron. i estis malgranda kaj tiel plena, ke oni apenaŭ po-
-
-vis atingi unu paŝon antaŭ si. Silente li staris ĉe la pordfosto, rigardante la vigle moviĝantan svarmon. La homoj ŝajnis al li
+violonoj kaj klarnetoj. Neatentite li enpremis sin en la gildoĉambron. i estis malgranda kaj tiel plena, ke oni apenaŭ povis atingi unu paŝon antaŭ si. Silente li staris ĉe la pordfosto, rigardante la vigle moviĝantan svarmon. La homoj ŝajnis al li
 
 malsaĝuloj. Li ankaŭ estis certa pri tio, ke neniu plu memoras pri la posttagmeza konkurso kaj pri la venkinto. ĉiu nur
 
@@ -1392,10 +1328,7 @@ plenumos sian promeson; ĉu ŝi ne dancos preter li kun Ole
 
 Peters. Li preskaŭ kriis ĉe la nura penso. Tiuokaze — ja, kion fari? Sed ŝajnis, ke ŝi ne dancas; kaj fine ankaŭ ĉi tiu danco finiĝis. Alia, dupaŝo ĵus modiĝinta ĉi tie, sekvis. Kvazaŭ furioze la muziko ekludis. La junuloj rapidegis al siaj knabinoj,
 
-tiel ke la kandellumoj ĉe la muroj flagris. Hauke preskaŭ elartikigis sian kolon por vidi la parojn. Kaj jen — en la tria paro estis Ole Peters; sed kiu estas lia dancantino? Larĝŝultra marskjunulo, staranta antaŭ ŝi, kovris ŝian vizaĝon. La danco daŭris kaj Ole kun sia dancantino eliĝis el la svarmo. ”Vollina! Vollina Harders!” kriis Hauke preskaŭ laŭte, por tuj pos-te trankviliĝe ĝemi. Sed kie estas Elke? ĉu ŝi ne havas dancan-45
-
-
-ton aŭ rifuzas ĉiujn, ne volante danci kun Ole? La muziko
+tiel ke la kandellumoj ĉe la muroj flagris. Hauke preskaŭ elartikigis sian kolon por vidi la parojn. Kaj jen — en la tria paro estis Ole Peters; sed kiu estas lia dancantino? Larĝŝultra marskjunulo, staranta antaŭ ŝi, kovris ŝian vizaĝon. La danco daŭris kaj Ole kun sia dancantino eliĝis el la svarmo. ”Vollina! Vollina Harders!” kriis Hauke preskaŭ laŭte, por tuj pos-te trankviliĝe ĝemi. Sed kie estas Elke? ĉu ŝi ne havas dancanton aŭ rifuzas ĉiujn, ne volante danci kun Ole? La muziko
 
 reeksonis kaj nova danco komenciĝis; sed denove li ne vidis
 
@@ -1484,9 +1417,7 @@ Li portis ĝin dum jaroj; ja, la ringo eĉ devis migri en novan veŝtpoŝon, ĉa
 pensis iri rekte al la estro, ĉar lia patro ankaŭ estas bienulo samgenta. Sed, pli trankvila, li opiniis, ke la maljuna digografo priridus sian subserviston, kaj pro tio li kaj la filino de la digografo plue vivis unu apud la alia, ankaŭ ŝi en knabina sin-reteno; kaj tamen ambaŭ, kvazaŭ ili ĉiam irus mano en mano.
 
 
-Unu jaron post tiu vintrofesto, Ole Peters eksiĝis el sia servo kaj edzinigis Vollinan Harders. Hauke pravis. La patro fari-
-
-ĝis maljun-alimentulo, kaj anstataŭ la dika filino nun la vigla bofilo rajdis la flavan ĉevalinon sur la paŝtejon kaj, kiel oni diris, returne ĉiam tuŝante la digeskarpon. Hauke fariĝis ĉefservisto, kaj iu pli juna ekokupis lian oficon. Unue la digogra-fo ne emis avancigi fin. ”Subservisto estas pli utila,” li murmuris, ”mi bezonas lin pro miaj libroj.” Sed Elke riproĉis: ”Patro, tiuokaze ankaŭ Hauke foriros.” Nun la maljunulo timis,
+Unu jaron post tiu vintrofesto, Ole Peters eksiĝis el sia servo kaj edzinigis Vollinan Harders. Hauke pravis. La patro fariĝis maljun-alimentulo, kaj anstataŭ la dika filino nun la vigla bofilo rajdis la flavan ĉevalinon sur la paŝtejon kaj, kiel oni diris, returne ĉiam tuŝante la digeskarpon. Hauke fariĝis ĉefservisto, kaj iu pli juna ekokupis lian oficon. Unue la digogra-fo ne emis avancigi fin. ”Subservisto estas pli utila,” li murmuris, ”mi bezonas lin pro miaj libroj.” Sed Elke riproĉis: ”Patro, tiuokaze ankaŭ Hauke foriros.” Nun la maljunulo timis,
 
 kaj Hauke farigis ĉefservisto. Malgraŭ tio li, kiel antaŭe, helpis en la pridiga administrado.
 
@@ -1546,9 +1477,7 @@ fenestro-kovrilojn ĉe la antaŭa flanko de la domo. Sed iom
 post iom la nokto venis, kaj silento regis la vastegan ebenaĵon.
 
 
-Kun la helpo de Elke Hauke eksiĝis el la servo de la maljuna digografo, kvankam li ne ĝustatempe estis maldun-
-
-ginta sin; kaj du novaj servistoj nun estis en la domo.
+Kun la helpo de Elke Hauke eksiĝis el la servo de la maljuna digografo, kvankam li ne ĝustatempe estis maldunginta sin; kaj du novaj servistoj nun estis en la domo.
 
 Post kelkaj monatoj Tede Haien mortis; sed antaŭe li vokis
 
@@ -1595,17 +1524,13 @@ heredaĵon.
 
 La tagon post la enterigo Elke eniris lian domon. ”Dankon,
 
-ke vi rigardas ĉe mi!” salutante alvokis ŝin Hauke. Sed ŝi respondis: ”Mi ne venis por rigardi, mi iom volas ordigi, por ke vi loĝu komforte en via domo. Via patro pro siaj kalkulado kaj desegnado ne multe atentis ordon kaj krom tio la morto kaŭ-
-
-zas malordon.”
+ke vi rigardas ĉe mi!” salutante alvokis ŝin Hauke. Sed ŝi respondis: ”Mi ne venis por rigardi, mi iom volas ordigi, por ke vi loĝu komforte en via domo. Via patro pro siaj kalkulado kaj desegnado ne multe atentis ordon kaj krom tio la morto kaŭzas malordon.”
 
 El siaj grizaj okuloj konfidoplene rigardante ŝin, li diris: ”Ja, do ordigu, ankaŭ mi tion ŝatas!”
 
 Kaj poste ŝi ordigis. Senpolviginte la desegnotabulon, ŝi
 
-portis ĝin al la subtegmento. Liniotirilojn, krajonon kaj kreton ŝi zorgeme enŝlosis en ŝranko. Nun ŝi vokis la junan ser-
-
-vistinon kaj kun ŝia helpo ŝi transportis la tutan meblaron de la ĉambro en alian kaj starigis ĝin pli konvene, tiel ke ŝajnis, kvazaŭ ĉi tiu ĉambro nun estas pli luma kaj granda. Ridetante
+portis ĝin al la subtegmento. Liniotirilojn, krajonon kaj kreton ŝi zorgeme enŝlosis en ŝranko. Nun ŝi vokis la junan servistinon kaj kun ŝia helpo ŝi transportis la tutan meblaron de la ĉambro en alian kaj starigis ĝin pli konvene, tiel ke ŝajnis, kvazaŭ ĉi tiu ĉambro nun estas pli luma kaj granda. Ridetante
 
 Elke diris: ”Tion fari, nur ni virinoj estas kapablaj”, kaj Hau-ke, malgraŭ sia funebro pro la patro, feliĉe estis rigardinta kaj ankaŭ helpinta laŭbezone.
 
@@ -1710,9 +1635,7 @@ kiam mi oportune eksidis en lia fotelo.
 
 scias! Do …
 
-—Hauke estis ekposedinta sian patran heredaĵon. La maljuna Antje Wohlers mortis. ŝia kampo estis pliampleksigin-
-
-ta ĝin. Sed post la morto, aŭ pli ĝuste post la lastaj vortoj de la patro, io kreskis en li, kies ĝermon li portis en si jam de sia junaĝo. Li senĉese revis pri tio, ke li estu la taŭga viro, kiam oni bezonos novan digografon. Lia patro, la la plej prudenta
+—Hauke estis ekposedinta sian patran heredaĵon. La maljuna Antje Wohlers mortis. ŝia kampo estis pliampleksiginta ĝin. Sed post la morto, aŭ pli ĝuste post la lastaj vortoj de la patro, io kreskis en li, kies ĝermon li portis en si jam de sia junaĝo. Li senĉese revis pri tio, ke li estu la taŭga viro, kiam oni bezonos novan digografon. Lia patro, la la plej prudenta
 
 viro en la vilaĝo, aldonis al la heredaĵo tiun vorton kiel lastan donacon. La kampo de Wohlers, por kiu li ankaŭ dankis al li,
 
@@ -1721,9 +1644,7 @@ estu la unua ŝtupo al tiu rango; ĉar eĉ kun la nova kampo lia
 terposedaĵo ne sufiĉos, por ke li fariĝu digografo. Sed lia patro vivis tre modeste, kaj per tio, kion li ŝparis, li fariĝis estro de sia nova posedaĵo. Tion li ankaŭ certe povos. Li povos eĉ
 
 
-pli multe; ĉar la fortoj de lia patro jam estis konsumitaj; sed li estos kapabla laboregi ankoraŭ longe. Nur per ĉi tiu vojo li povos realigi sian revon; ĉar pro la nova spirito, kiun li portis en la administradon de sia estinta estro, li ne havis amikojn en la vilaĝo, kaj Ole Peters, lia malnova kontraŭulo, an-
-
-taŭ nelonge estis ricevinta heredaĵon kaj fariĝis bonhava.
+pli multe; ĉar la fortoj de lia patro jam estis konsumitaj; sed li estos kapabla laboregi ankoraŭ longe. Nur per ĉi tiu vojo li povos realigi sian revon; ĉar pro la nova spirito, kiun li portis en la administradon de sia estinta estro, li ne havis amikojn en la vilaĝo, kaj Ole Peters, lia malnova kontraŭulo, antaŭ nelonge estis ricevinta heredaĵon kaj fariĝis bonhava.
 
 Multe da vizaĝoj pasis antaŭ lia interna vido kaj ĉiuj rigardis lin malamike. Kolerego kontraŭ tiuj homoj kaptis lin. Kvazaŭ
 
@@ -1751,9 +1672,7 @@ ektremis, sed premis ĝnfidoplene. ĉu sento de soleco
 
 regis ŝin, ĉar ŝiaj okuloj ĉiutage vidis la kadukan patron? —
 
-Hauke ne pensis demandi ŝin pri tio; sed lia spiro haltis, kiam li nun elpoŝigis sian oran ringon. ŝovante ĝin sur la ringofingron de la mallarĝa mano, li tremante demandis: ”ĉu vi kon-
-
-sentas?”
+Hauke ne pensis demandi ŝin pri tio; sed lia spiro haltis, kiam li nun elpoŝigis sian oran ringon. ŝovante ĝin sur la ringofingron de la mallarĝa mano, li tremante demandis: ”ĉu vi konsentas?”
 
 Kontraŭe ĉe la tablo sidis la edzino de la pastro. ŝi subite
 
@@ -1783,9 +1702,7 @@ knabino en alia okazo certe laŭte krius.
 
 Dume la edzino de la pastro senĉese estis rigardinta la
 
-okulojn de Elke, fajre ardantajn sub la punta bordero de la orŝtofa kufeto. Sed pro la plilaŭtiĝanta bruo ĉe la tablo ŝi ne-
-
-nion estis kompreninta. Ankaŭ al sia najbaro ŝi ne plu turnis
+okulojn de Elke, fajre ardantajn sub la punta bordero de la orŝtofa kufeto. Sed pro la plilaŭtiĝanta bruo ĉe la tablo ŝi nenion estis kompreninta. Ankaŭ al sia najbaro ŝi ne plu turnis
 
 sin, ĉar ĝermantajn geedzecojn — ankaŭ ĉi tie ŝajne unu ĝermis — ŝi ne ĝenis pro la honorario ricevota de la edzo por la
 
@@ -1816,9 +1733,7 @@ Favore revivigu Vi!
 
 Estis la familia tombo de la antaŭa digografo Volkerts Tedsen.
 
-Nun estis fosita nova tombo por ties filo, la nun mortinta digografo Tede Volkerts. De malsupre de la marsko jam alprok-
-
-simiĝis la enteriga procesio; multe da veturiloj el ĉiuj vilaĝoj de la paro˛o. Sur la antaŭa staris la peza ĉerko. Ambaŭ bril-nigraj ĉevaloj el la digografa stalo jam suprentiris ĝin sur la sabla deklivo al la seklando. Vostoj kaj kolharoj flirtis en la
+Nun estis fosita nova tombo por ties filo, la nun mortinta digografo Tede Volkerts. De malsupre de la marsko jam alproksimiĝis la enteriga procesio; multe da veturiloj el ĉiuj vilaĝoj de la paro˛o. Sur la antaŭa staris la peza ĉerko. Ambaŭ bril-nigraj ĉevaloj el la digografa stalo jam suprentiris ĝin sur la sabla deklivo al la seklando. Vostoj kaj kolharoj flirtis en la
 
 
 akra printempa vento. La tombejo ĉirkaŭ la preĝejo ĝis la
@@ -1870,10 +1785,7 @@ Hauke Haien sidis en la logoĉambro, apud Ole Peters kaj aliaj
 
 malpli bonhavaj bienuloj.
 
-Post la manĝo oni prenis la blankajn argilpipojn el la angulo kaj bruligis ilin. Elke donis kafon al la gastoj; ĉar ankaŭ je tio oni hodiaŭ ne ŝparis. En la loĝoĉambro, ĉe la pupitro de la ĵus enterigito, staris la supera digografo, interparolante kun la pastro kaj la blankhara digorajtigito Jeve Manners. ”Sinjoroj,” diris la unua, ”la estintan digografon ni enterigis kun ho-60
-
-
-noroj, sed kiu estu la nova? Mi opinias, ke vi, Manners, estas inda!”
+Post la manĝo oni prenis la blankajn argilpipojn el la angulo kaj bruligis ilin. Elke donis kafon al la gastoj; ĉar ankaŭ je tio oni hodiaŭ ne ŝparis. En la loĝoĉambro, ĉe la pupitro de la ĵus enterigito, staris la supera digografo, interparolante kun la pastro kaj la blankhara digorajtigito Jeve Manners. ”Sinjoroj,” diris la unua, ”la estintan digografon ni enterigis kun honoroj, sed kiu estu la nova? Mi opinias, ke vi, Manners, estas inda!”
 
 La maljuna Manners ridetante levis la nigran velurĉapeton
 
@@ -1956,15 +1868,11 @@ Turnante sin al la supera digografo, ŝi aldonis: ”Bonvolu pardoni, via moŝto
 
 La tri viroj rigardis unu la alian. La pastro ridis, la maljuna rajtigito nur diris: ”Hm, hm!”, dum la supera digografo,
 
-kvazaŭ antaŭ grava decido, frotis sian frunton. ”Ja, kara fraŭlino,” li fine diris, ”sed kiaj estas ĉi tie en la poldero la edze-caj havaĵo-rajtoj? Mi devas konfesi, ke mi momente ne pre-
-
-cize estas informita en tiu konfuzaĵo!”
+kvazaŭ antaŭ grava decido, frotis sian frunton. ”Ja, kara fraŭlino,” li fine diris, ”sed kiaj estas ĉi tie en la poldero la edze-caj havaĵo-rajtoj? Mi devas konfesi, ke mi momente ne precize estas informita en tiu konfuzaĵo!”
 
 ”Ankaŭ ne estas necese por via moŝto,” daŭrigis la filino de
 
-la digografo, ”mi transdonos mian posedaĵon antaŭ la geedziĝo al mia fianĉo. Mi ankaŭ estas iom fiera pri tio,” ŝi aldonis ridetante, ”mi volas edziniĝi al la plej riĉa viro en la vila-
-
-ĝo!”
+la digografo, ”mi transdonos mian posedaĵon antaŭ la geedziĝo al mia fianĉo. Mi ankaŭ estas iom fiera pri tio,” ŝi aldonis ridetante, ”mi volas edziniĝi al la plej riĉa viro en la vilaĝo!”
 
 ”Nu, Manners,” diris la pastro, ”mi opinias, ke ankaŭ vi kiel
 
@@ -1978,9 +1886,7 @@ Sed la supera digografo etendis la manon al la junulino.
 
 ”Vere kaj prudente vi parolis, Elke Volkerts, mi dankas vin
 
-pro viaj klarigoj kaj esperas ankaŭ estonte kaj ĉe pli gajaj okazoj ol hodiaŭ esti gasto en via domo; sed — ke tiel juna fraŭ-
-
-lino faris digografon, tio estas la mirinda en la afero!”
+pro viaj klarigoj kaj esperas ankaŭ estonte kaj ĉe pli gajaj okazoj ol hodiaŭ esti gasto en via domo; sed — ke tiel juna fraŭlino faris digografon, tio estas la mirinda en la afero!”
 
 ”Via moŝto,” respondis Elke, ankoraŭfoje rigardante la
 
@@ -2063,9 +1969,7 @@ pensas? Viaj okuloj rigardas tiel malproksimen!”
 
 ”Estas nenio, Elke, vi ja pravas!”
 
-Li foriris; sed li estis irinta nur mallonge, kiam la kluzoriparo jam estis forgesita. Alia plano, nur duone finpripensita, kiun li estis kunportinta kun si jam dum jaroj sed kiu pro ur-
-
-ĝaj administraj devoj ne povis esti realigata, denove kaptis lin, eĉ pli forte ol iam antaŭe, kvazaŭ ĝi subite estus ricevinta
+Li foriris; sed li estis irinta nur mallonge, kiam la kluzoriparo jam estis forgesita. Alia plano, nur duone finpripensita, kiun li estis kunportinta kun si jam dum jaroj sed kiu pro urĝaj administraj devoj ne povis esti realigata, denove kaptis lin, eĉ pli forte ol iam antaŭe, kvazaŭ ĝi subite estus ricevinta
 
 flugilojn.
 
@@ -2206,9 +2110,7 @@ nun ekstaris. Malrapide mankaresante lian vangon, ŝi diris:
 
 havas!”
 
-Kaj vere, estis sufiĉe da laboro por ambaŭ; sed la plej granda ŝarĝo kuŝis sur la ŝultroj de la edzo. Dimanĉe posttagme-
-
-ze, ofte ankaŭ post laborfino, Hauke sidis kune kun kapabla
+Kaj vere, estis sufiĉe da laboro por ambaŭ; sed la plej granda ŝarĝo kuŝis sur la ŝultroj de la edzo. Dimanĉe posttagmeze, ofte ankaŭ post laborfino, Hauke sidis kune kun kapabla
 
 termezuristo enprofundiĝinte en kalkulado, skizoj kaj desegnaĵoj. Estante sola, li faris la samon, kaj ofte li laboris ĝis post noktmezo. Poste li steliris en la kornunan dormoĉambron, ĉar
 
@@ -2216,9 +2118,7 @@ la mucidaj alkovoj en la loĝoĉambro ne estis plu uzataj. Lia
 
 edzino, por ke li fine ripozu, ŝajnigis dormi, kvankam ŝi atendis lin kun tremanta koro. Tiam li kisis ŝian frunton, flustran-te karesan vorton. Poste li mem kuŝigis sin, sed ofte ekdormis nur je la unua kokokrio.
 
-En vintra ventego li suriris la digon, kun krajono kaj papero en la mano. Kaj li desegnis kaj notis, dum ventpuŝego for-
-
-pelis lian ĉapon kaj la longa, hela hararo ĉirkaŭflirtis lian var-megan vizaĝon. Se la glacio ne baris la vojon, li kun servisto boatveturis en la Watten-maron, tie per sondoplumbo kaj
+En vintra ventego li suriris la digon, kun krajono kaj papero en la mano. Kaj li desegnis kaj notis, dum ventpuŝego forpelis lian ĉapon kaj la longa, hela hararo ĉirkaŭflirtis lian var-megan vizaĝon. Se la glacio ne baris la vojon, li kun servisto boatveturis en la Watten-maron, tie per sondoplumbo kaj
 
 stango sondante la martorentojn.
 
@@ -2331,9 +2231,7 @@ dek torfamasoj fariĝas tuta vilaĝo. Ne, vidu! Nun ĝi saltas —
 
 Dum kelkaj momentoj ambaŭ staris silentaj fikse rigardante, kio malklare estis videbla.
 
-La luno staris alte sur la ĉielo, heligante la vastan Wattenmaron, kiu ĉe komenciĝanta fluso ĵus kovris la brilantan ŝli-
-
-mejon. Nur la mallaŭta plaŭdado de la akvo, sed nenia bestokrio estis aŭdebla en la vasta regiono. Ankaŭ en la marsko
+La luno staris alte sur la ĉielo, heligante la vastan Wattenmaron, kiu ĉe komenciĝanta fluso ĵus kovris la brilantan ŝlimejon. Nur la mallaŭta plaŭdado de la akvo, sed nenia bestokrio estis aŭdebla en la vasta regiono. Ankaŭ en la marsko
 
 malantaŭ la digo estis silento; bovinoj kaj bovidoj ankoraŭ
 
@@ -2387,9 +2285,7 @@ Ne plu parolante, ili malrapide atingis la domon de sia
 estro.
 
 
-La postan vesperon, kiam je la sama horo la ĉefservisto sidis sur granda ŝtono antaŭ la stalpordo, la junulo vipo-
-
-klakante aliris.
+La postan vesperon, kiam je la sama horo la ĉefservisto sidis sur granda ŝtono antaŭ la stalpordo, la junulo vipoklakante aliris.
 
 ”Tio ja sonas strange!” diris tiu.
 
@@ -2704,15 +2600,11 @@ digon; tiuokaze ni certe eĉ ne povos plenumi nian propran
 
 laboron!”
 
-”ĉi jare vi ankoraŭ povos plenumi vian laboron sen rapidigo,” diris Hauke, ”ĉar tiel baldaŭ la digokonstruo ne ko-
-
-menciĝos!”
+”ĉi jare vi ankoraŭ povos plenumi vian laboron sen rapidigo,” diris Hauke, ”ĉar tiel baldaŭ la digokonstruo ne komenciĝos!”
 
 Nur malmultaj konsentis.
 
-”Sed via profilo!” diris tria. ”La ĉemara flanko estos tro larĝa; de kie ni prenos la materialon? Kiam la digo estos fn-
-
-struita?”
+”Sed via profilo!” diris tria. ”La ĉemara flanko estos tro larĝa; de kie ni prenos la materialon? Kiam la digo estos fnstruita?”
 
 
 ”Se ne ĉi tiun jaron, do la venontan; tio dependas de ni
@@ -2776,9 +2668,7 @@ argilo; por la interno sufiĉos sablo. — Sed unue ni bezonas
 
 termezuriston, kiu signu per stangoj la novan digolinion. Tiu, kiu helpis al mi ellabori la projekton, certe estas la plej kompetenta. Plie ni devas mendi ĉe kelkaj veturilfaristoj unuĉevalajn renverseblajn ĉarojn kun forkotimonoj, por alporti
 
-argilon kaj alian materialon. Por kovri la supron kaj la landflankon de la nova digo kaj por flushaltigi Priehl-on, ni bezonos multe da pajlo. Mi momente ne povas diri, kiom da cen-
-
-toj da plenĉaroj estos necesaj; eble pli multe ol ni ĉi tie en la marsko povos liveri! — Ni nun decidu, kiamaniere ni havigu
+argilon kaj alian materialon. Por kovri la supron kaj la landflankon de la nova digo kaj por flushaltigi Priehl-on, ni bezonos multe da pajlo. Mi momente ne povas diri, kiom da centoj da plenĉaroj estos necesaj; eble pli multe ol ni ĉi tie en la marsko povos liveri! — Ni nun decidu, kiamaniere ni havigu
 
 ĉi ĉion kaj kiel ni ĉion aranĝu. Ankaŭ la novan kluzon ni pli
 
@@ -2828,9 +2718,7 @@ gastejo. Li volis prezenti al ili planon pri la disdonado de la laboroj kaj kost
 
 riparkostojn por la malnovaj instalaĵoj, tiuokaze ankaŭ la last-nomitaj posedantoj devos plenumi la devojn laŭparte. ĉi tiu
 
-plano estis por Hauke peniga laboro, kaj se la supera digografo ne estus disponiginta, krom digosendito, ankaŭ digoskri-
-
-biston por lia helpo, li ne tiel rapide estus fininta ĝin, kvankam nuntempe li ree laboris en la nokton. Kiam li poste, lacega, enlitiĝis, lia edzino ne atendis lin kiel antaŭe en ŝajnigita dormo. Ankaŭ ŝi plenumis multe da laboro, tiom ke nok-
+plano estis por Hauke peniga laboro, kaj se la supera digografo ne estus disponiginta, krom digosendito, ankaŭ digoskribiston por lia helpo, li ne tiel rapide estus fininta ĝin, kvankam nuntempe li ree laboris en la nokton. Kiam li poste, lacega, enlitiĝis, lia edzino ne atendis lin kiel antaŭe en ŝajnigita dormo. Ankaŭ ŝi plenumis multe da laboro, tiom ke nok-
 
 te ŝi ripozis en profunda dormo.
 
@@ -2838,10 +2726,7 @@ Hauke estis laŭtleginta sian planon, kaj nun li ree disfaldis
 
 sur la tablo la skizojn kaj skribaĵojn, elmetitajn ĉi tie por en-rigardo jam dum tri tagoj. la ĉeestis seriozaj viroj admirantaj kun estimo la eksterordinaran diligentecon. Post trankvila
 
-pripensado ili aprobis la prudentajn instrukciojn de la digografo. Sed aliaj, kies partoj je la interdigota grundo estis ven-ditaj de ili mem aŭ de iliaj patroj aŭ aliaj antaŭuloj, plendis pri tio, ke ankaŭ ili devos kunpagi la kostojn por la nova pol-89
-
-
-dero. lii ne pripensis, ke la nova digo malgrandigos la kostojn por la malnova. Kelkaj, kiuj posedis en la nova poldero multe da partoj, deziris vendi ilin je malalta prezo; ĉar, kiel ili diris, ili ne povos porti la troajn kostojn. Sed Ole Peters, kun kolerega vizaĝo apogante sntraŭ pordfosto, kriis: ”Pripensu, antaŭ ol vi fidas al nia digografo; li estas ruzulo. Li jam posedis la plej multajn partojn, kiam li ankoraŭ aĉetis miajn.
+pripensado ili aprobis la prudentajn instrukciojn de la digografo. Sed aliaj, kies partoj je la interdigota grundo estis ven-ditaj de ili mem aŭ de iliaj patroj aŭ aliaj antaŭuloj, plendis pri tio, ke ankaŭ ili devos kunpagi la kostojn por la nova poldero. lii ne pripensis, ke la nova digo malgrandigos la kostojn por la malnova. Kelkaj, kiuj posedis en la nova poldero multe da partoj, deziris vendi ilin je malalta prezo; ĉar, kiel ili diris, ili ne povos porti la troajn kostojn. Sed Ole Peters, kun kolerega vizaĝo apogante sntraŭ pordfosto, kriis: ”Pripensu, antaŭ ol vi fidas al nia digografo; li estas ruzulo. Li jam posedis la plej multajn partojn, kiam li ankoraŭ aĉetis miajn.
 
 Poste li decidis, interdigi la novan polderon!”
 
@@ -2874,9 +2759,7 @@ sekvonta monato laboru per kvar anstataŭ tri jungoparoj.
 
 Fine, kiam la pentekostaj sonorilegoj sonoris, la laboro komenciĝis. Senĉese la ĉaroj veturis de la eksterdiga grundo al
 
-la digolinio, por tie faligi la argilon. La sama nombro da ĉaroj samtempe veturis returne, por esti reŝarĝataj. ĉe la digo-
-
-linio staris viroj kun ŝoveliloj kaj fosiloj por ŝoveli la al-veturigitan teron al la ĝusta loko kaj ebenigi ĝin. Grandegajn plenĉarojn da pajlo oni alveturigis kaj deĉarigis. Ne nur por
+la digolinio, por tie faligi la argilon. La sama nombro da ĉaroj samtempe veturis returne, por esti reŝarĝataj. ĉe la digolinio staris viroj kun ŝoveliloj kaj fosiloj por ŝoveli la al-veturigitan teron al la ĝusta loko kaj ebenigi ĝin. Grandegajn plenĉarojn da pajlo oni alveturigis kaj deĉarigis. Ne nur por
 
 kovri la malpezan materialon, kiel sablon kaj sablan teron,
 
@@ -2886,15 +2769,11 @@ iom post iom kelkaj digopartoj estis finitaj kaj kovritaj per
 
 pecoj da herbkovraĵo, oni kelkloke kovris la lastajn per firma pajla volo pro ŝirmo kontraŭ la mordetantaj ondoj. Dungitaj
 
-kontrolistoj iris tien kaj reen. Kiam ŝtormis, ili staris kun buŝoj malfermitaj kaj kriis siajn ordonojn tra ŝtormo kaj ondo-
-
-muĝado. Inter ili rajdis la digografo sur sia blanka ĉevalo,
+kontrolistoj iris tien kaj reen. Kiam ŝtormis, ili staris kun buŝoj malfermitaj kaj kriis siajn ordonojn tra ŝtormo kaj ondomuĝado. Inter ili rajdis la digografo sur sia blanka ĉevalo,
 
 kiun li nun ĉiam uzis. La besto kun sia rajdanto kvazaŭ flugis tien kaj alien, kiam li rapide kaj koncize donis siajn instrukciojn aŭ laŭdis laboriston aŭ, kiel ankaŭ okazis, senkompate
 
-maldungis mallaboremulon aŭ mallertulon. ”Estas neeviteble,” li diris tiuokaze, ”via mallaboremo ne malutilu nian di-
-
-gon!” Jam de malproksime, kiam li suprertrajdis el la poldero, ili aŭdis la spiregadon de lia ĉevalo, kaj aŭdante la vokon:
+maldungis mallaboremulon aŭ mallertulon. ”Estas neeviteble,” li diris tiuokaze, ”via mallaboremo ne malutilu nian digon!” Jam de malproksime, kiam li suprertrajdis el la poldero, ili aŭdis la spiregadon de lia ĉevalo, kaj aŭdante la vokon:
 
 ”Atentu, la blankĉevala rajdanto venas!” ĉiu rapidigis sian laboron.
 
@@ -2905,13 +2784,9 @@ tiam Hauke rajdis laŭlonge de la nun forlasitaj laborejoj. Per siaj akrevidaj o
 
 laboro estu farata, ili nur rigardis lin, senĝene plu maĉante.
 
-Konsenton aŭ ilian opinion li ne aŭdis. Iam, je la sama tempo — jam estis malfrue — li vidis ĉe iu digoloko eksterordi-
+Konsenton aŭ ilian opinion li ne aŭdis. Iam, je la sama tempo — jam estis malfrue — li vidis ĉe iu digoloko eksterordinare zorgan laboron. Rajdinte al la plej proksima aro da matenmanĝantoj kaj saltinte de sia ĉevalo, li gaje demandis: ”Kiu laboris tiel laŭdinde?” Sed timeme kaj malamike ili rigardis
 
-nare zorgan laboron. Rajdinte al la plej proksima aro da matenmanĝantoj kaj saltinte de sia ĉevalo, li gaje demandis: ”Kiu laboris tiel laŭdinde?” Sed timeme kaj malamike ili rigardis
-
-lin kaj nur malrapide kaj kvazaŭ kontraŭvole diris kelkajn nomojn. La viro, al kiu li transdonis sian ĉevalon, trankvile staranta kiel ŝafido, tenis ĝin per ambaŭ manoj. Timolene li ri-
-
-gardis la belajn okulojn de la besto, per kiuj ĝi, kiel kutime, rigardis sian estron.
+lin kaj nur malrapide kaj kvazaŭ kontraŭvole diris kelkajn nomojn. La viro, al kiu li transdonis sian ĉevalon, trankvile staranta kiel ŝafido, tenis ĝin per ambaŭ manoj. Timolene li rigardis la belajn okulojn de la besto, per kiuj ĝi, kiel kutime, rigardis sian estron.
 
 ”Nu, Marten!” vokis Hauke. ”Kial vi staras kvazaŭ ŝtoniĝinta?”
 
@@ -2923,9 +2798,7 @@ Ridante Hauke mem prenis la ĉevalon ĉe la kondukilo. Tuj
 
 ĝi karese frotis la kapon ĉe lia ŝultro. Kelkaj el la laboristoj time rigardis ĉevalon kaj rajdanton. Aliaj, kvazaŭ tio ne kon-cernus ilin, neparolante plu manĝis. De tempo al tempo ili
 
-suprenĵetis panpecetojn al la mevoj, jam konantaj la manĝolokon, kaj per siaj elegante mallarĝaj flugiloj preskaŭ tuŝetantaj iliajn kapojn. La digografo dum momentoj kvazaŭ sen-
-
-pense rigardis la almozpetantajn birdojn, kiel ili kaptis la alĵetitajn panpecetojn. Poste li surĉevaliĝis kaj forrajdis, ne returnante sin al la laboristoj. Kelkaj vortoj, nur nun laŭtigitaj de ili, ŝajnis esti al li moko. ”Kio tio estas?” li diris al si mem,
+suprenĵetis panpecetojn al la mevoj, jam konantaj la manĝolokon, kaj per siaj elegante mallarĝaj flugiloj preskaŭ tuŝetantaj iliajn kapojn. La digografo dum momentoj kvazaŭ senpense rigardis la almozpetantajn birdojn, kiel ili kaptis la alĵetitajn panpecetojn. Poste li surĉevaliĝis kaj forrajdis, ne returnante sin al la laboristoj. Kelkaj vortoj, nur nun laŭtigitaj de ili, ŝajnis esti al li moko. ”Kio tio estas?” li diris al si mem,
 
 ”ĉu Elke pravas dirante, ke ĉiuj estas kontraŭ mi? ĉu ankaŭ
 
@@ -2933,9 +2806,7 @@ tiuj dungitoj kaj malriĉuloi, el kiuj multaj per la nova digo
 
 fariĝos bonhavaj?” — Li spronis sian ĉevalon, ke ĝi kvazaŭ
 
-furioze rapidis malsupren en la polderon. Pri la mistera brilo, per kiu lia eksa subservisto ĉirkaŭis la blankĉevalan raj-
-
-danton, li mem ja nenion sciis; sed se la homoj nur estus vidintaj lin! La okuloj ardis en la maldika vizaĝo; la mantelo flirtis, kaj la blanka ĉevalo kvazaŭ fajreris! —
+furioze rapidis malsupren en la polderon. Pri la mistera brilo, per kiu lia eksa subservisto ĉirkaŭis la blankĉevalan rajdanton, li mem ja nenion sciis; sed se la homoj nur estus vidintaj lin! La okuloj ardis en la maldika vizaĝo; la mantelo flirtis, kaj la blanka ĉevalo kvazaŭ fajreris! —
 
 Somero kaj aŭtuno pasis. is fino de novembro oni laboris; tiam frosto kaj neĝo ĉesigis la laboron, ankoraŭ ne finitan.
 
@@ -2947,9 +2818,7 @@ Tial la akvo povis, same kiel dum la lastaj tri jardekoj, senbare eniri la polde
 
 petante lin pro ŝirmo, ĝis la printempa suno ebligos ĝian finkonstruon.
 
-Dume en la digografa domo ĝojiga okazontaĵo estis preparinta sin; kaj en la naŭa jaro post la geedziĝo infano naski-
-
-ĝis. Ruĝhaŭta ĝi estis kaj pezis sep funtojn, kiel ĝenerale nov-naskitoj apartenantaj al la ina sekso. Nur ĝia kriado sonis
+Dume en la digografa domo ĝojiga okazontaĵo estis preparinta sin; kaj en la naŭa jaro post la geedziĝo infano naskiĝis. Ruĝhaŭta ĝi estis kaj pezis sep funtojn, kiel ĝenerale nov-naskitoj apartenantaj al la ina sekso. Nur ĝia kriado sonis
 
 strange kaj ne plaĉis al la akuŝistino. Plej danĝere estis, ke Elke la trian tagon malsaniĝis je forta akuŝa febro. ŝi deliris kaj konis nek sian edzon nek sian maljunan helpantinon. La
 
@@ -3017,9 +2886,7 @@ Hauke nenion sciis pri tio. Li vivis dum tiuj tagoj nur por
 
 sia edzino; eĉ la infanon li ne atentis.
 
-La maljuna kuracisto ree venis, venis ĉiutage; ofte eĉ dufoje. Tiam li restis la tutan nokton, ree skribis recepton kaj la servisto Iven Johns rapidege rajdis al la apoteko. Poste li fari-
-
-ĝis pli afabla. Li intime kapjesis al la digografo: ”Ni sukcesos, sukcesos, per Dia helpo!”
+La maljuna kuracisto ree venis, venis ĉiutage; ofte eĉ dufoje. Tiam li restis la tutan nokton, ree skribis recepton kaj la servisto Iven Johns rapidege rajdis al la apoteko. Poste li fariĝis pli afabla. Li intime kapjesis al la digografo: ”Ni sukcesos, sukcesos, per Dia helpo!”
 
 Kaj iutage — ĉu lia arto venkis la malsanon, aŭ Dio helpis
 
@@ -3096,9 +2963,7 @@ jam estis fnstruita. La Disinjoro ŝajnis favori la novan fa-raĵon. Ankaŭ Elke
 sur sia blanka ĉevalo. ”Vi tamen fariĝis brava besto,” ŝi tiam diris, karesfrapante la brilan kolon de la ĉevalo. Se ŝi portis la infanon, Hauke tuj deĉevaliĝis kaj lasis la etulinon danci sur liaj brakoj. Se tiam la blanka ĉevalo per siaj brunaj okuloj rigardis la infaneton, li diris, ekzemple: ”Venu, ankaŭ vi havu
 
 
-la honoron!” Kaj sidiginte la malgrandan Wienke — tiun nomon ĝi ricevis — en la selon, li ĉirkaŭkondukis la blankan ĉe-
-
-valon. Ankaŭ la maljuna frakseno kelkfoje havis la honoron,
+la honoron!” Kaj sidiginte la malgrandan Wienke — tiun nomon ĝi ricevis — en la selon, li ĉirkaŭkondukis la blankan ĉevalon. Ankaŭ la maljuna frakseno kelkfoje havis la honoron,
 
 balanci sur elasta branĉo la etan infanon. La patrino kun ridantaj okuloj staris en la dompordo, sed la infano ne ridis.
 
@@ -3112,9 +2977,7 @@ tiam karesis la buklojn de la dika bubeto kaj poste sekrete
 
 premis al sia koro sian silenteman infanon.
 
-Komence de oktobro la nova kluzo jam staris en la ĉefdigo, kiu havis malkrutan ĉemaran deklivon kaj toleris la nor-
-
-malan fluson je dekkvin futoj. De ĝia nordokcidenta angulo
+Komence de oktobro la nova kluzo jam staris en la ĉefdigo, kiu havis malkrutan ĉemaran deklivon kaj toleris la normalan fluson je dekkvin futoj. De ĝia nordokcidenta angulo
 
 oni povis libere rigardi preter Jevershallig al la Watten-maro; sed la tieaj ventoj blovis pli akre; la haroj flirtis, kaj kiu volis rigardi malproksimen, devis firme teni sian ĉapon.
 
@@ -3144,9 +3007,7 @@ kaj de sur sia blanka ĉevalo rigardis malsupren en la fendegon, kiel oni ŝovel
 
 Blovis forte, kaj li rimarkis, ke la akvorando suprenrampas la digon kaj la ondoj sin levas ankoraŭ pli alten. Li ankaŭ vidis, ke la laboristoj gutegas kaj apenaŭ povas spiri ĉe la peniga laboro kontraŭ la vento kaj la malvarma pluvo superfluanta
 
-ilin. ”Persistu, laboristoj, persistu!” li kriis malsupren. ”Nur ankoraŭ unu futon pli alte, tiam ĝi sufiĉos kontraŭ ĉi tiu fluso!” Kaj malgraŭ la bruegado de la malbonega vetero oni povis aŭdi la bruon de la laboristoj. La klakado de la renversi-
-
-taj argilamasoj, la brukrakado de la ĉaroj kaj la siblegado de la pajlo daŭris senĉese. Intermiksite aŭdiĝis de tempo al tempo la ĝemetado de malgranda flava hundo kiu, frostsuferanta
+ilin. ”Persistu, laboristoj, persistu!” li kriis malsupren. ”Nur ankoraŭ unu futon pli alte, tiam ĝi sufiĉos kontraŭ ĉi tiu fluso!” Kaj malgraŭ la bruegado de la malbonega vetero oni povis aŭdi la bruon de la laboristoj. La klakado de la renversitaj argilamasoj, la brukrakado de la ĉaroj kaj la siblegado de la pajlo daŭris senĉese. Intermiksite aŭdiĝis de tempo al tempo la ĝemetado de malgranda flava hundo kiu, frostsuferanta
 
 kaj senestra, estis puŝpelata inter homoj kaj veturiloj. Sed
 
@@ -3180,9 +3041,7 @@ Manners. Sed, turninte sin, li vidis, ke nur estas amiko de la maljunulo. ”Gar
 
 amikojn inter la laboristoj; ne ekscitiĝu pro la hundo!”
 
-La vento fajfis kaj la pluvo plaŭdis. La laboristoj parte estis metintaj la fosilojn en la argilon, parte forĵetintaj ilin. Hauke klinis sin al la maljunulo. ”Harke Jens, ĉu vi bonvolas teni mian blankan ĉevalon?” Kaj apenaŭ tiu estis preninta la kondukilon, Hauke saltis en la fendegon kaj tenis la plendkri-
-
-antan besteton sur la brako. Preskaŭ sammomente li jam ree
+La vento fajfis kaj la pluvo plaŭdis. La laboristoj parte estis metintaj la fosilojn en la argilon, parte forĵetintaj ilin. Hauke klinis sin al la maljunulo. ”Harke Jens, ĉu vi bonvolas teni mian blankan ĉevalon?” Kaj apenaŭ tiu estis preninta la kondukilon, Hauke saltis en la fendegon kaj tenis la plendkriantan besteton sur la brako. Preskaŭ sammomente li jam ree
 
 sidis en la selo kaj regalopis sur la digon. Severe rigardante la virojn, starantajn ĉe la ĉaroj, li kriis: ”Kiu faris tion? Kiu ĵetis malsupren la beston?”
 
@@ -3260,9 +3119,7 @@ homa mano.
 
 Post kelkaj semajnoj venis kun la supera digografo la komisaroj, por kontroli la novan digon. En la digografa domo
 
-oni aranĝis grandan, solenan manĝon — la unuan post la funebra manĝo pro la maljuna Tede Volkerts. ĉiuj digorajtigi-
-
-toj kaj la plej eminentaj interesitoj estis invititaj. Post la manĝo oni pretigis ĉiujn veturilojn de la gastoj kaj de la digograĵo.
+oni aranĝis grandan, solenan manĝon — la unuan post la funebra manĝo pro la maljuna Tede Volkerts. ĉiuj digorajtigitoj kaj la plej eminentaj interesitoj estis invititaj. Post la manĝo oni pretigis ĉiujn veturilojn de la gastoj kaj de la digograĵo.
 
 La supera digografo levis sinjorinon Elke en la kariolon, antaŭ kiu hufbatis la bruna ĉevalo de la digografo. Saltinte en
 
@@ -3310,9 +3167,7 @@ De nun li vivis solece por siaj devoj kiel bienmastro kaj
 
 digografo, kaj por tiuj, kiuj estis parencaj al li. La malnovaj amikoj ne plu vivis; kaj gajni novajn, li ne emis. Sed sub lia tegmento regis paco, ankaŭ ne ĝenata de la silenta infanino.
 
-Tiu nur malmulton diris. Persista demandado, eco de inteligentaj infanoj, aŭdiĝis nur malofte kaj nur tia, ke la respon-
-
-do estis malfacila por la demandito. Sed ŝia ĉarma, iom stulta vizaĝo, preskaŭ ĉiam montris kontentecon. Du kunludan-
+Tiu nur malmulton diris. Persista demandado, eco de inteligentaj infanoj, aŭdiĝis nur malofte kaj nur tia, ke la respondo estis malfacila por la demandito. Sed ŝia ĉarma, iom stulta vizaĝo, preskaŭ ĉiam montris kontentecon. Du kunludan-
 
 tojn ŝi havis, kaj tio sufiĉis por ŝi. Kiam ŝi promenis, ĉiam la savita, flava hundeto saltetis ĉirkaŭ ŝi, kaj kiam la hundo sin montris, ankaŭ la malgranda Wienke ne plu estis malproksime. La dua kamarado estis mevo. La hundon oni nomis Perlo kaj la mevon Klaus.
 
@@ -3417,9 +3272,7 @@ Kiam Hauke aŭ Elke okaze vidis la strangan ’kvarfolion’, ili
 
 dorloteme rigardis sian infanon; sed, post kiam ili sin turnis, sur iliaj vizaĝoj nur restis doloro, kiun ĉiu portis sola; ĉar la suferĉesiga vorto ĝis nun ne estis eldirita.
 
-Iun someran antaŭtagmezon, kiam Wienke kun la kadukulino kaj ambaŭ bestoj sidis sur granda ŝtono antaŭ la garbe-
-
-ja pordo, ŝiaj gepatroj — la digografo posttirante sian blankan ĉevalon — preteriris. Li volis rajdi al la digo kaj mem estis preninta la ĉevalon de la paŝtejo. Lia edzino estis akom-
+Iun someran antaŭtagmezon, kiam Wienke kun la kadukulino kaj ambaŭ bestoj sidis sur granda ŝtono antaŭ la garbeja pordo, ŝiaj gepatroj — la digografo posttirante sian blankan ĉevalon — preteriris. Li volis rajdi al la digo kaj mem estis preninta la ĉevalon de la paŝtejo. Lia edzino estis akom-
 
 paninta lin sur la teraltaĵo. La suno varme brilis. Estis preskaŭ sufoke kaj kelkfoje ventekblovo venis de sudoriente. Eble al la infano fariĝis malagrable sur ŝia loko. ”Wienke volas kuniri!” ŝi kriis, forigante la mevon de la sino kaj kaptante la manon de la patro.
 
@@ -3491,9 +3344,7 @@ Returnante sian ĉevalon, li diris: ”Nun ni volas iri hejmen al la patrino!”
 
 La infano spiris profunde; sed nur atinginte la hejmon, ŝi
 
-levis la kapeton de la patra brusto. Kiam poste Elke estis demetinta de ŝi la tuketon kaj kapuĉon, ŝi restis senmove sta-
-
-ranta antaŭ la patrino.
+levis la kapeton de la patra brusto. Kiam poste Elke estis demetinta de ŝi la tuketon kaj kapuĉon, ŝi restis senmove staranta antaŭ la patrino.
 
 ”Nu, Wienke,” diris ĉi tiu, delikate skuante ŝin, ”ĉu vi ŝatas la grandan akvon?”
 
@@ -3598,9 +3449,7 @@ kreaĵoj estas monstroj kaj ne povas fariĝi ĉielanoj!”
 
 ”Ne ĉielanoj” — ripetis la infano, kaj profunda ĝemo, kvazaŭ ŝi estus kompreninta, levis la malgrandan bruston.
 
-”Trin Jans!” vokis basa voĉo de ĉe la kuireja pordo. La maljunulino tremetis. Estis la digografo Hauke Haien, kiu tie staris, apogante sntraŭ fosto. ”Kion vi rakontas al la infa-
-
-no? ĉu mi ne ordonis, ke vi konservu viajn fabelojn por vi
+”Trin Jans!” vokis basa voĉo de ĉe la kuireja pordo. La maljunulino tremetis. Estis la digografo Hauke Haien, kiu tie staris, apogante sntraŭ fosto. ”Kion vi rakontas al la infano? ĉu mi ne ordonis, ke vi konservu viajn fabelojn por vi
 
 mem, aŭ rakontu ilin al anseroj kaj kokoj?”
 
@@ -3664,9 +3513,7 @@ Li levis ŝin sur la brakon kaj metis ŝiajn rigidajn manetojn
 
 en unu el siaj langantoj.
 
-”Do, mia Wienke,” — sed la infano ne komprenis liajn koregajn vortojn — ”do, varmigu vin ĉe mi! Vi ja estas nia infa-
-
-no, nia sola! Vi amas nin —!” La voĉo de la viro subite silentis; sed la etulino karese premis sian kapeton en lian malgla-
+”Do, mia Wienke,” — sed la infano ne komprenis liajn koregajn vortojn — ”do, varmigu vin ĉe mi! Vi ja estas nia infano, nia sola! Vi amas nin —!” La voĉo de la viro subite silentis; sed la etulino karese premis sian kapeton en lian malgla-
 
 tan barbon.
 
@@ -3679,9 +3526,7 @@ kaptis la digografon; mortmalsana li estis. Ankaŭ kiam li
 
 estis resaniĝinta pro la prizorgo kaj flego de Elke, li ne plu estis sama kiel antaŭe. La korpa malvigleco influis ankaŭ lian spiriton.
 
-Elke kun zorgo rimarkis, ke li estas ĉiam facile kontentigebla. Tamen, fine de marto, io devigis lin sursalti sian blankan ĉevalon kaj denove rajdi laŭlonge de sia digo. Estis posttagmeze; la suno, antaŭe brilinta, jam delonge kaŝis sin post ne-
-
-bulaĵo.
+Elke kun zorgo rimarkis, ke li estas ĉiam facile kontentigebla. Tamen, fine de marto, io devigis lin sursalti sian blankan ĉevalon kaj denove rajdi laŭlonge de sia digo. Estis posttagmeze; la suno, antaŭe brilinta, jam delonge kaŝis sin post nebulaĵo.
 
 En la vintro kelkfoje oni estis spertinta superakviĝon, sed
 
@@ -3716,9 +3561,7 @@ Ankoraŭfoje li rajdis ĝis la plej ekstrema nordokcidenta angulo kaj returne, s
 
 internan maltrankvilon, kiu ĉiam pli sovaĝe tumultis en ti.
 
-Se denove venus fluso — tia, kia okazis en 1665, kiu englutis multege da havaĵo kaj homoj, se venus tia, kiaj jam kelk-
-
-foje venis — — —! Frostotremo skuis la rajdanton. La malnova digo — ĝi certe ne kontraŭstarus! Kion fari? Nur unu
+Se denove venus fluso — tia, kia okazis en 1665, kiu englutis multege da havaĵo kaj homoj, se venus tia, kiaj jam kelkfoje venis — — —! Frostotremo skuis la rajdanton. La malnova digo — ĝi certe ne kontraŭstarus! Kion fari? Nur unu
 
 rimedo ekzistus, por eble savi la malnovan polderon, havaĵon
 
@@ -3767,9 +3610,7 @@ la tablon.
 
 detruis!”
 
-”Multon? — Nu ja, kelkcent pecojn da herbkovraĵo kaj tavolon da pajlo ni bezonos; ankaŭ mi hodiaŭ posttagmeze es-
-
-tis tie!”
+”Multon? — Nu ja, kelkcent pecojn da herbkovraĵo kaj tavolon da pajlo ni bezonos; ankaŭ mi hodiaŭ posttagmeze estis tie!”
 
 ”Tiel malmultekosta la riparo ne estos, Ole,” respondis la
 
@@ -3848,9 +3689,7 @@ li devis esti tie, li ordonis, ke oni reenstaligu la ĉevalon, jam selitan. Kaj 
 
 antaŭ liaj okuloj. Kaj tamen lia mano ne plu povis tuŝi ĝin, kaj al neniu, eĉ ne al sia edzino, li povis paroli pri tio.
 
-Septembro venis. Iun nokton furiozis mezforta nordokcidenta ŝtormo. La postan malserenan antaŭtagmezon, je tem-
-
-po de malfluso, Hauke surrajdis la digon. Subite li ektimis.
+Septembro venis. Iun nokton furiozis mezforta nordokcidenta ŝtormo. La postan malserenan antaŭtagmezon, je tempo de malfluso, Hauke surrajdis la digon. Subite li ektimis.
 
 Rigardante la Watten li denove kaj pli klaran kaj pli profundan vidis la fantoman novan fluejon de Priehl. Kiom ajn li
 
@@ -3873,9 +3712,7 @@ Li liberigis sin por eviti pliajn demandojn de la amata edzino. Li foriris al st
 
 gastiganto, la instruisto, — estis la jaro 1756. ĉi tie oni neniam forgesos ĝin. Morto eniris la domon de Hauke Haien.
 
-Estis je la fino de septembro. En la garbeja ĉambreto, disponigita al ŝi, kuŝis la preskaŭ naŭdek-jara Trin Jans en ago-
-
-nio. Laŭ ŝia deziro oni duone rektigis ŝin en la kusenoj. Tra la malgrandaj fenestroj enkadrigitaj per plumbo ŝi rigardis malproksimen. Tie certe kuŝis, sub la ĉielo, malpli densa aertavo-lo super pli densa; ĉar estis alta marhorizonto, kaj la fatamorgano en ĉi tiu momento levis la maron kiel trembrilan
+Estis je la fino de septembro. En la garbeja ĉambreto, disponigita al ŝi, kuŝis la preskaŭ naŭdek-jara Trin Jans en agonio. Laŭ ŝia deziro oni duone rektigis ŝin en la kusenoj. Tra la malgrandaj fenestroj enkadrigitaj per plumbo ŝi rigardis malproksimen. Tie certe kuŝis, sub la ĉielo, malpli densa aertavo-lo super pli densa; ĉar estis alta marhorizonto, kaj la fatamorgano en ĉi tiu momento levis la maron kiel trembrilan
 
 arĝentostrion super la randon de la digo, ke ĝi blindige briletis en la ĉambreton. Ankaŭ la suda pinto de Jeversand estis
 
@@ -3889,9 +3726,7 @@ firmtenante sin per unu mano je tiu de la patro, staranta apude. ĵus la morto p
 
 ”Mortas!” ripetis la infano kaj ŝajnis profundiĝi en malklara meditado.
 
-Sed la maljunulino ankoraŭfoje movis siajn lipojn. Etendante la ostajn brakojn kontraŭ la mar-morgano ekstere bri-
-
-letanta, ŝi vokis akrasone, kvazaŭ alarmkrion: ”Jins, Jins, hel-pu min, helpu min! Vi ja estas super la akvo! Dio indulgu la
+Sed la maljunulino ankoraŭfoje movis siajn lipojn. Etendante la ostajn brakojn kontraŭ la mar-morgano ekstere briletanta, ŝi vokis akrasone, kvazaŭ alarmkrion: ”Jins, Jins, hel-pu min, helpu min! Vi ja estas super la akvo! Dio indulgu la
 
 aliajn!
 
@@ -4260,9 +4095,7 @@ Malfermante la okulojn, li forskuis ĉiajn revojn. Li haltis ĉe la malnova digo
 Kvazaŭ senpense Hauke rigardis. Estis diluvo por engluti
 
 
-beston kaj homon! — Lumbrileto ree trafis liajn okulojn. Estis la sama, kiun li antaŭe rimarkis. Ankoraŭ lumis el lia do-
-
-mo. Kaj kiam li nun kuraĝigita rigardis malsupren en la polderon, li vidis, ke malantaŭ la kapturniĝa kirlakvo, kiu sin
+beston kaj homon! — Lumbrileto ree trafis liajn okulojn. Estis la sama, kiun li antaŭe rimarkis. Ankoraŭ lumis el lia domo. Kaj kiam li nun kuraĝigita rigardis malsupren en la polderon, li vidis, ke malantaŭ la kapturniĝa kirlakvo, kiu sin
 
 ĵetas muĝante malsupren, superakvita estas nur strio, larĝa
 

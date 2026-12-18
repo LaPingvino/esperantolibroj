@@ -324,9 +324,7 @@ kiam li bonege scias, ke mi tute ne toleras tabakan fu-mon? ŝajnas al mi, ke li
 
 La somero estis varmega, kaj ĉiun tagon aperis ĉiam pli da muŝoj. Ili faladis en lakton, en supon, en la inkujon, zumadis, flugadis kaj tedis ĉiujn. Nia malgranda muŝeto jam fariĝis granda muŝo kaj kelkajn fojojn riskis perei. La unuan fojon ĝi enigis siajn piedetojn en konfitaĵon, tiel ke ĝi apenaŭ sukcesis eliĝi, alian fojon pro duondormo ĝi surflugis brulantan lampon kaj preskaŭ ekbruligis siajn flugiletojn; trian fojon ĝi preskaŭ estis dispremita inter fenestraj kadroj, — unuvorte, la okazintaĵoj estis sufiĉe multaj.
 
-—Kio estas tio? La vivo fariĝas neebla pro tiuj ĉi muŝoj! plendis la kuiristino; — kvazaŭ frenezaj ili ĉien eni-
-
-ĝadas . . . Necesas ilin ekstermi.
+—Kio estas tio? La vivo fariĝas neebla pro tiuj ĉi muŝoj! plendis la kuiristino; — kvazaŭ frenezaj ili ĉien eniĝadas . . . Necesas ilin ekstermi.
 
 Eĉ nia muŝo komencis opinii, ke aperis tro multaj muŝoj, precipe en la kuirejo. ĉiuvespere la plafono estis kovrita kvazaŭ per viva moviĝanta reto, kaj kiam oni alportis provizaĵon, la muŝoj sin ĵetis sur ĝin, kiel viva amaso, puŝadis unu la alian kaj treege intermalpaciĝis. La plej bonaj pecoj estis akirataj nur de la plej lertaj kaj for-taj, kaj al la ceteraj restis nur manĝrestaĵoj. Paŭlinjo estis prava.
 

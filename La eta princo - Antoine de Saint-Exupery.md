@@ -234,9 +234,7 @@ grandaj planedoj kiel Tero,
 
 Jupitero, Marso kaj Venuso,
 
-kiuj ricevis efektivajn nomojn, kelkaj estas tiel mal-
-
-grandaj, ke oni tre malfacile povas vidi ilin per lorno. Kiam astronomo
+kiuj ricevis efektivajn nomojn, kelkaj estas tiel malgrandaj, ke oni tre malfacile povas vidi ilin per lorno. Kiam astronomo
 
 altrovas unu el ili, li atribuas al ĝi certan
 
@@ -374,9 +372,7 @@ Mi ne scias. Mi tiam estis tre okupata, provante malŝraŭbi tro streĉitan bolt
 
 La eta princo neniam rezignis
 
-pri jam metita demando. Mi malpacienciĝis pro mia bolto kaj re-
-
-spondis senpripensaĵon:
+pri jam metita demando. Mi malpacienciĝis pro mia bolto kaj respondis senpripensaĵon:
 
 ”Dornoj havas nenian utilon.
 
@@ -494,9 +490,7 @@ la floro.
 
 ”Pardonu al mi…”
 
-”Mi neniel timas tigrojn, sed ja abomenas trablovojn. ĉu vi ne havas vent-
-
-ŝirmilon por mi?”
+”Mi neniel timas tigrojn, sed ja abomenas trablovojn. ĉu vi ne havas ventŝirmilon por mi?”
 
 ”Abomeni trablovojn estas por planto
 
@@ -742,23 +736,15 @@ Efektive, por malmodestuloj la aliaj homoj estas admirantoj.
 
 ”ĉu vere?” diris la eta princo, kiu ne komprenis.
 
-”Klapfrapu viajn manojn unu kontraŭ la alia,” konsilis la malmo-
+”Klapfrapu viajn manojn unu kontraŭ la alia,” konsilis la malmodestulo.
 
-destulo.
-
-La eta princo kunfrapis siajn manojn. La mal-
-
-modestulo modeste salutis, levante sian ĉape-
+La eta princo kunfrapis siajn manojn. La malmodestulo modeste salutis, levante sian ĉape-
 
 lon.
 
-”Tio ja estas pli amuza ol la vizito ĉe la re-
+”Tio ja estas pli amuza ol la vizito ĉe la reĝo,” pensis la eta princo.
 
-ĝo,” pensis la eta princo.
-
-Kaj li denove kunfrapis siajn manojn. La malmode-
-
-stulo denove salutis, levante
+Kaj li denove kunfrapis siajn manojn. La malmodestulo denove salutis, levante
 
 sian ĉapelon.
 
@@ -1783,10 +1769,7 @@ Li denove ridis.
 
 ”Kion vi volas diri?”
 
-”Homoj havas stelojn, kiuj ne estas samaj. Por tiuj, kiuj vojaĝas, steloj estas gvidantoj. Por aliaj ili estas nur malgrandaj lu-79
-
-
-moj. Por aliaj, kiuj estas sciencistoj, ili estas problemoj. Por mia negocisto ili estis oro. Sed ĉiuj tiuj steloj silentas. Vi mem havos stelojn, kiajn neniu alia havas…”
+”Homoj havas stelojn, kiuj ne estas samaj. Por tiuj, kiuj vojaĝas, steloj estas gvidantoj. Por aliaj ili estas nur malgrandaj lumoj. Por aliaj, kiuj estas sciencistoj, ili estas problemoj. Por mia negocisto ili estis oro. Sed ĉiuj tiuj steloj silentas. Vi mem havos stelojn, kiajn neniu alia havas…”
 
 ”Kion vi volas diri?”
 

@@ -518,7 +518,6 @@ komencis la longan flugon.
 
 La Falko
 
-ĈAPITRO
 
 Eĉ falko devas alte flugi por
 
@@ -755,7 +754,6 @@ La pasero timoplene pepis kaj forflugis.
 
 Du Malbonuloj
 
-ĈAPITRO
 
 Kiki turnis sin kaj vidis
 
@@ -1355,7 +1353,6 @@ atentindaj.”
 
 Kunkomplotantoj
 
-ĈAPITRO
 
 Kiki Aru malmulton sciis pri
 
@@ -1507,7 +1504,6 @@ ovo tuŝas Knomon, li poreterne ruiniĝas.”
 
 Feliĉa Angulo de Oz
 
-ĈAPITRO
 
 Ne ekzistas alia lando egale
 
@@ -1951,7 +1947,6 @@ preparojn por la veturo.
 
 Naskiĝtagaj Donacoj por Ozma
 
-ĈAPITRO
 
 Kiam K ap’tano Vilĉjo kaj
 
@@ -1967,9 +1962,7 @@ F l o r o n , D o r o t e o d e n o v e
 
 demandis al si kion ŝi povos
 
-doni al Ozma por ŝia naskiĝtago. Ŝi renkontis la Miks-
-
-ĉifonan Knabinon kaj diris:
+doni al Ozma por ŝia naskiĝtago. Ŝi renkontis la Miksĉifonan Knabinon kaj diris:
 
 “Kion vi donos al Ozma
 
@@ -2470,9 +2463,7 @@ multegaj simioj.”
 
 “Nu, vi kaj mi iros tien, kaj ni akiros kelkajn el la
 
-grandaj simioj, kaj vi malgrandigos ilin—ĝis ok centimetroj da alteco—per via magio, kaj ni metos la simi-
-
-etojn en korbon kaj portos ilin hejmen kun ni. Post tio
+grandaj simioj, kaj vi malgrandigos ilin—ĝis ok centimetroj da alteco—per via magio, kaj ni metos la simietojn en korbon kaj portos ilin hejmen kun ni. Post tio
 
 vi trejnos ilin danci—ĉisupre en via ĉambro, kie neniu
 
@@ -2565,7 +2556,6 @@ tagoj.”
 
 La Arbaro de Gugu
 
-ĈAPITRO
 
 En la centra okcidenta parto
 
@@ -2831,7 +2821,6 @@ bezonis multan tempon por atingi la teron.
 
 La Le-Sim-Agoj Minacas
 
-ĈAPITRO
 
 Estis konfliktoj en la
 
@@ -3282,7 +3271,6 @@ en arbon, ĉar li mensogas kaj mi ne povas fidi lin.”
 
 La Insulo de la Magia Floro
 
-ĈAPITRO
 
 La Vitra K ato estis bona
 
@@ -3755,7 +3743,6 @@ kunligi ilin.
 
 Firme Fiksitaj
 
-ĈAPITRO
 
 La taglumo preskaŭ jam
 
@@ -4128,7 +4115,6 @@ ne rapidos, mi ne scias kio okazos al ni!”
 
 La Bestoj de la Arbaro de Gugu
 
-ĈAPITRO
 
 Belega kungrupiĝo de sovaĝaj
 
@@ -4454,7 +4440,6 @@ respondi, mi aŭskultos vin.”
 
 Kiki Uzas Sian Magion
 
-ĈAPITRO
 
 Nun fariĝis granda sonkonfuzo kiam ĉiuj bestoj
 
@@ -4910,7 +4895,6 @@ estis antaŭe, tion mi ne povas memori.”
 
 Perdiĝas la Nigra Valizo
 
-ĈAPITRO
 
 Kiki Aru, en la formo de la
 
@@ -5481,7 +5465,6 @@ lin ĉi tien, kie ni ĉiuj rerenkontiĝos post unu horo.”
 
 La Sorĉisto Lernas la Magian Vorton
 
-ĈAPITRO
 
 Nu, la Ansero estis la transformita maljuna Rugedo, kiu
 
@@ -5991,7 +5974,6 @@ mi supozas ke ili ankoraŭ staras en la arbaro.”
 
 La Soleca Anaso
 
-ĈAPITRO
 
 Trot kaj Kap’tano Vilĉjo staris
 
@@ -6572,7 +6554,6 @@ gracie fornaĝis.
 
 La Vitra Kato Trovas la Nigran Valizon
 
-ĈAPITRO
 
 Kiam Kiki Aru transformis
 
@@ -7100,7 +7081,6 @@ en la Smeralda Urbo.”
 
 Rimarkinda Veturo
 
-ĈAPITRO
 
 “Komprenu,” klarigis la Vitra
 
@@ -7580,7 +7560,6 @@ valizon kaj komencis fari siajn preparojn.
 
 La Magio de la Sorĉisto
 
-ĈAPITRO
 
 Li unue starigis malgrandan
 
@@ -7861,7 +7840,6 @@ Vilĉjon.”
 
 Doroteo kaj la Burdoj
 
-ĈAPITRO
 
 Doroteo multe malfeliĉis kaj
 
@@ -8209,7 +8187,6 @@ al Ozma, por ke ŝi sciu kiom bone vi kondutis.”
 
 Problemo por la Simioj
 
-ĈAPITRO
 
 “Nun,” diris la Sorĉisto, “ni
 
@@ -8588,7 +8565,6 @@ kiel normale. Sed ŝi ŝajnigis ne vidi ilin, kaj ili pasis
 
 La Kolegio de Atletaj Artoj
 
-ĈAPITRO
 
 D o r o t e o k a j ŝ i a j a m i k o j
 
@@ -8787,7 +8763,6 @@ Ozma.
 
 La Naskiĝtaga Festo de Ozma
 
-ĈAPITRO
 
 Ŝajnas strange ke feino havas
 
@@ -9310,7 +9285,6 @@ ilin.
 
 La Fonto de Forgeso
 
-ĈAPITRO
 
 La matenon post la naskiĝtaga festo, dum la Sorĉisto kaj
 

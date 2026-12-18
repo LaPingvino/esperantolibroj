@@ -63,10 +63,7 @@ Ili foriris laŭ la randoj de la kampoj, kaj Kristoforo baldaŭ tre vigliĝis. L
 
 La tero de Kristoforo estis en sufiĉe bona stato. La drenfosoj estis plejparte refositaj, kaj la abundaj grenkampoj atestis pri sindona laboro. Tiam kaj tiam la ĉefo diris laŭdan vorton por vigligi Kristoforon. Estis bone konate, ke Kristoforo ne kaŝis sian lumon. kiam li faris siajn promenadojn kaj iu akompanis lin. Kaj la laŭdo de la ĉefo plie inspiris lin.
 
-Nun li benis la ĉefon per tuta prelego pri drenado, humspecoj, sterko, kulturado, grenspecoj kaj terfruktoj. Li eĉ ŝaj-5
-
-
-nis koni iom da kemio. Plie li prezentis sian paroladon kun granda varmo, kvazaŭ tiuj aferoj estus lia plej granda feliĉo.
+Nun li benis la ĉefon per tuta prelego pri drenado, humspecoj, sterko, kulturado, grenspecoj kaj terfruktoj. Li eĉ ŝajnis koni iom da kemio. Plie li prezentis sian paroladon kun granda varmo, kvazaŭ tiuj aferoj estus lia plej granda feliĉo.
 
 La ĉefo estis preskaŭ imponita, kaj deziris, ke lia administranto havu same bonajn teoriajn konojn pri agrikulturo. Sed samtempe li devis rideti. ĉiu sciis, ke tiuj dimanĉaj promenoj de Kristoforo estas lia ĉefa laboro sur la kampoj. Dum aliaj tagoj oni malofte vidis lin tie.
 
@@ -207,10 +204,7 @@ La edzino mezuris lin per rigardo, kiu ne esprimis simpation. Sed ankaŭ abomeno
 
 Sed pro tiu rigardo malaperis la penspeza mieno de Kristoforo, gaja rideto lumigis lian vizaĝon, kaj liaj okuloj briletis kiel ĉe bubeto. Kvankam li ne diris tion, estis klare skribite en lia tuta aspekto: ”uste tiel devas esti. Vi faras la vian, mi la mian, kaj unu ne miksas sin en la aferojn de la alia. Tiam oni povas vivi feliĉe sur la tero.”
 
-—Mi cerbumadis pri la novkonstruado, de kiam la arbarĉefo babilis siajn stultaĵojn. uste nun eklumiĝis en mia ka-12
-
-
-po, kaj mi rapidas fari desegnon, dum mia spirito estas en konvena stato.
+—Mi cerbumadis pri la novkonstruado, de kiam la arbarĉefo babilis siajn stultaĵojn. uste nun eklumiĝis en mia kapo, kaj mi rapidas fari desegnon, dum mia spirito estas en konvena stato.
 
 —Tiel, — diris Kajsa ne ŝanĝante la mienon. — Faru laŭplaĉe. ĉu vi volas rekonstrui ankaŭ la bovinstalon? i pli bezonas riparon ol ĉio alia.
 
@@ -765,9 +759,7 @@ Ankaŭ eksterdome ŝi faris plibonigojn, kaj la malfortaj
 
 kontraŭstaroj de Kajsa estis tute senrezultaj. Tamen Selma tute ne montris regemon aŭ troan memstarecon. ŝi nur faris sian devon, kaj ĝin ŝi faris bone.
 
-La brako de Kajsa resaniĝis malrapide, sed fine ĝi estis bo-na. Nek Kajsa nek Kristoforo diris al Selma, ke oni ne bezonas ŝin plu. ŝi mem ŝatis la domon, sed ŝi ne volis resti nur pro tio, ke la aliaj ne volas paroli pri maldungo. Do ŝi mem demandis, ĉu ne estas tempo por ŝi forlasi la lokon, ĉar laŭ-
-
-vide ili ne bezonas ŝin plu.
+La brako de Kajsa resaniĝis malrapide, sed fine ĝi estis bo-na. Nek Kajsa nek Kristoforo diris al Selma, ke oni ne bezonas ŝin plu. ŝi mem ŝatis la domon, sed ŝi ne volis resti nur pro tio, ke la aliaj ne volas paroli pri maldungo. Do ŝi mem demandis, ĉu ne estas tempo por ŝi forlasi la lokon, ĉar laŭvide ili ne bezonas ŝin plu.
 
 Kajsa ŝajnis nedecidema, sed post momento ŝi diris:
 
@@ -2369,9 +2361,7 @@ Tiam li fine povis elspiri kaj senti sin kiel libera homo, li restis en Novponto
 Sed meze en tiu eta ĝojo li sentis ankaŭ malbonhumoron. Ne pro la perdita mono, sed pro lia estinta stulto. Neniam li pensis pri tio antaŭe, sed nun li ektrovis, ke li estis stulta, nepar-doneble stulta. Li eĉ komparis sin kun Kampe, kiu ĵus finis siajn tagojn. Verdire estis granda diferenco inter ili, tamen ekzistis io komuna.
 
 
-Kampe rapide malfortiĝis dum la lastaj jaroj. Kiam la mobilizvoko sonis kaj li staris en la malnova rondo ekster la po-
-
-ŝtejo, li ankoraŭ konservis sian kuraĝon, kaj oni ne povis rimarki grandan ŝanĝon. Sed poste li rapide maljuniĝis.
+Kampe rapide malfortiĝis dum la lastaj jaroj. Kiam la mobilizvoko sonis kaj li staris en la malnova rondo ekster la poŝtejo, li ankoraŭ konservis sian kuraĝon, kaj oni ne povis rimarki grandan ŝanĝon. Sed poste li rapide maljuniĝis.
 
 La malpuraĵo kreskis en la ĉambro, kaj li mem aspektis kiel viva ĉifonamaso. Li malgrasiĝis kaj kliniĝis, la brilo de la okuloj estingiĝis kaj la antaŭe tiel bela barbo fariĝis simila al sekiĝinta junipero. Antaŭe li neniam parolis pri la edzino, sed ŝajne li nun perdis la kontrolon pri si mem. Tuj kiam iu provis paroli kun li, li komencis eligi senfinan litanion pri ŝi. ŝi estas malbenita simio, ĝuste tio, kaj pro mono ŝi edziniĝis al li. Kial ŝi alie edziniĝu al viro, kiu estas preskaŭ maljunulo?
 
@@ -2813,10 +2803,7 @@ ne scias, tio verŝajne ne tre gravas. Se mi povis fariĝi kulturisto je aĝo de
 En la tago antaŭ la somera festo Ingrid sendis Eskilon kaj El-san, la knabinon de la leteroj, por rigardi la kampojn, ĉar nun ŝi volis esti sola kaj purigi kaj ornami por la festo. Poste ŝi purigis plankojn kaj meblojn, balais la korton, hakis betulojn kaj alportis florojn kaj foliojn.
 
 
-En la festotago Montan kun edzino kaj Niko venis al Novponto. La malnova grandĉambro estis tiel ornamita kaj pu-174
-
-
-ra kaj tiel plena de odoro de floroj kaj folioj, ke neniu rimarkis, kiel kaduka kaj malnova ĝi envere estas. Meze en la ĉambro staris la manĝotablo kiel en pasintaj tempoj, kaj post kiam oni pasigis la antaŭtagmezon rigardante porkojn en la porkejo kaj grenon sur la kampoj kaj cetere per ripozo sur la freŝa herbo, Ingrid vokis por manĝo.
+En la festotago Montan kun edzino kaj Niko venis al Novponto. La malnova grandĉambro estis tiel ornamita kaj pura kaj tiel plena de odoro de floroj kaj folioj, ke neniu rimarkis, kiel kaduka kaj malnova ĝi envere estas. Meze en la ĉambro staris la manĝotablo kiel en pasintaj tempoj, kaj post kiam oni pasigis la antaŭtagmezon rigardante porkojn en la porkejo kaj grenon sur la kampoj kaj cetere per ripozo sur la freŝa herbo, Ingrid vokis por manĝo.
 
 Niko estis griza sed cetere ronda kaj brila kiel antaŭe, kaj liajn gajajn ŝercojn kaj viglan babiladon nek la malsatojaroj nek la maljuneco povis silentigi. Ankaŭ Montan estis iom aĝa, sed la respondeco da gvidanto kaj la bona manĝaĵo de Maria estis doninta al li aspekton de modesta digno, kiu bo-ne anstataŭis la stangecan kaj senteniĝan figuron de pli fruaj jaroj. Sed malgraŭ ĉiuj ŝanĝoj, tamen ekzistis io, je kio la tempo kaj ĉiuj novaj aferoj ne povis efiki, nome liaj sentoj por Maria kaj la infanoj. La uzineto estis bona, sed kio estis ĝi kompare kun Maria kaj la infanoj! Sidante kun forko survoje al la buŝo, li tiam kaj tiam sendis al ŝi karese observantan rigardon, kiu estis same humila kaj plena de amo kiel antaŭ dudek kvin jaroj, kiam li petis pardonon por siaj malbonaj kutimoj.
 

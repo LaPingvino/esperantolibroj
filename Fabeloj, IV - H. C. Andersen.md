@@ -55,9 +55,7 @@ Kaj la unutaga muŝo dancis kaj suprenflugis en la aeron,
 
 ”Kompatinda malgranda muŝeto!” diris la kverko, ”tio estis ja tro mallonga vivo!”
 
-Kaj ĉiutage ripetiĝadis la sama dancado, la sama interparolado, la sama respondo kaj la sama endormiĝo; tio ripeti-
-
-ĝadis en ĉiuj generacioj de la unutagaj muŝoj, kaj ĉiuj ili estis tiel same feliĉaj, tiel same ĝojaj. La kverko travivis maldor-me sian printempan matenon, sian someran tagmezon kaj
+Kaj ĉiutage ripetiĝadis la sama dancado, la sama interparolado, la sama respondo kaj la sama endormiĝo; tio ripetiĝadis en ĉiuj generacioj de la unutagaj muŝoj, kaj ĉiuj ili estis tiel same feliĉaj, tiel same ĝojaj. La kverko travivis maldor-me sian printempan matenon, sian someran tagmezon kaj
 
 sian aŭtunan vesperon, sed nun alproksimiĝis ĝia tempo de
 
@@ -315,9 +313,7 @@ Seruro gardas kontraŭ ŝtelo,
 ĉar tio estas ĝia celo.
 
 
-”Permesu al mi nun kokokrii!” diris la koko. ”La longa legado lacigas! Oni bezonas iom spiri!” Kaj ĝi kokokriis tiel laŭ-
-
-te, kiel latuna trumpeto, kaj estis plezuro tion aŭdi — por la koko mem. ”Pluen!”
+”Permesu al mi nun kokokrii!” diris la koko. ”La longa legado lacigas! Oni bezonas iom spiri!” Kaj ĝi kokokriis tiel laŭte, kiel latuna trumpeto, kaj estis plezuro tion aŭdi — por la koko mem. ”Pluen!”
 
 T. Tajloro.
 
@@ -366,16 +362,12 @@ loko de ĝia agado estas nia propra lando. La fabelo en la daŭro de mil jaroj e
 
 La unua cikonia paro, kiu ĝin rakontis kaj kiu mem ludas
 
-rolon en ĝi, havis somerloĝejon sur unu traba domo en Jutlando, ne malproksime de Skagen. Ankoraŭ en la nuna tem-
-
-po tie troviĝas grandega marĉejo, kiel oni povas vidi el la priskribo de la distrikto. En tiu priskribo estas dirite, ke tie an-taŭe estis mara fundo, kiu tamen poste leviĝis. Kelkmejlan spacon okupas tiu marĉejo, ĉirkaŭita ĉiuflanke de malsekaj
+rolon en ĝi, havis somerloĝejon sur unu traba domo en Jutlando, ne malproksime de Skagen. Ankoraŭ en la nuna tempo tie troviĝas grandega marĉejo, kiel oni povas vidi el la priskribo de la distrikto. En tiu priskribo estas dirite, ke tie an-taŭe estis mara fundo, kiu tamen poste leviĝis. Kelkmejlan spacon okupas tiu marĉejo, ĉirkaŭita ĉiuflanke de malsekaj
 
 
 herbejoj kaj ŝanceliĝanta marĉa tero, kiu produktas nur malmulte da beroj kaj kelke da kriplaj arboj. Preskaŭ ĉiam super
 
-ĝi ŝvebas densa nebulo, kaj antaŭ ne tre longa tempo tie ekzistis ankoraŭ lupoj. i efektive meritis la nomon ”Sovaĝa marĉejo”, kaj oni povas imagi al si, kiel senvoja, plena de marĉoj kaj lagoj ĝi estis antaŭ mil jaroj. Koncerne la detalaĵojn oni jam tiam vidis tion, kion oni vidas nun: la trunkoj de la kanoj havis la saman altecon, la samajn longajn foliojn kaj violbru-najn plumformajn floraĵojn, kiujn ili havas nun; la betulo staris kun blanka ŝelo kaj blankaj, libere pendantaj folioj, kiel nun, kaj koncerne la vivantajn estaĵojn, kiuj tien venadis, la muŝo portis sian krepan veston laŭ la sama fasono, kiel nun, la koloro de la cikonio estis blanka kun nigra kaj kun ruĝaj ŝtrumpoj; sed la homoj en tiu tempo havis alian vestofasonon ol nun. Tamen kiu ajn el ili, ĉu li estis servutulo, ĉu libera ĉasisto, kuraĝis iri sur la marĉejon, tiu havis la saman sorton kiel nun, ili venis, enfalis kaj malleviĝis malsupren al la mar-
-
-ĉeja reĝo, kiel oni nomis tiun, kiu regis malsupre en la granda marĉeja regno. Oni efektive povis lin nomi marĉeja reĝo, sed al ni ŝajnis pli bone uzi la esprimon marĉa reĝo; kaj tiel ankaŭ nomis lin la cikonioj. Pri lia regado oni sciis tre malmulte, sed tio eble estas la plej bona.
+ĝi ŝvebas densa nebulo, kaj antaŭ ne tre longa tempo tie ekzistis ankoraŭ lupoj. i efektive meritis la nomon ”Sovaĝa marĉejo”, kaj oni povas imagi al si, kiel senvoja, plena de marĉoj kaj lagoj ĝi estis antaŭ mil jaroj. Koncerne la detalaĵojn oni jam tiam vidis tion, kion oni vidas nun: la trunkoj de la kanoj havis la saman altecon, la samajn longajn foliojn kaj violbru-najn plumformajn floraĵojn, kiujn ili havas nun; la betulo staris kun blanka ŝelo kaj blankaj, libere pendantaj folioj, kiel nun, kaj koncerne la vivantajn estaĵojn, kiuj tien venadis, la muŝo portis sian krepan veston laŭ la sama fasono, kiel nun, la koloro de la cikonio estis blanka kun nigra kaj kun ruĝaj ŝtrumpoj; sed la homoj en tiu tempo havis alian vestofasonon ol nun. Tamen kiu ajn el ili, ĉu li estis servutulo, ĉu libera ĉasisto, kuraĝis iri sur la marĉejon, tiu havis la saman sorton kiel nun, ili venis, enfalis kaj malleviĝis malsupren al la marĉeja reĝo, kiel oni nomis tiun, kiu regis malsupre en la granda marĉeja regno. Oni efektive povis lin nomi marĉeja reĝo, sed al ni ŝajnis pli bone uzi la esprimon marĉa reĝo; kaj tiel ankaŭ nomis lin la cikonioj. Pri lia regado oni sciis tre malmulte, sed tio eble estas la plej bona.
 
 Proksime de la marĉejo, tute apude de la Limfjordo, staris la supre dirita traba domo kun masonita kelo, turo kaj tri etaĝoj. Sed sur la tegmento konstruis sian neston la cikonio, la cikonia patrino kuŝis sur la ovoj kaj estis tute certa, ke ŝi feliĉe elkovos.
 
@@ -420,9 +412,7 @@ Tio povas fari malutilon al la ovoj! La princino iel sin savos, ŝi facile ricev
 
 Pasis longa tempo.
 
-Unu tagon la cikonio ekvidis, ke el la profundo kreskis ver-da trunketo, kaj kiam ĝi atingis la nivelon de la akvo, elkreskis el ĝi folio, kiu fariĝis ĉiam pli kaj pli larĝa. Tute apud ĝi formiĝis burĝono, kaj kiam unu matenon la cikonio flugis super ĝi, la burĝono malfermiĝis sub la agado de la varmegaj sunradioj, kaj en ĝia mezo kuŝis ĉarma infano, malgranda knabi-
-
-neto, tiel pura, kvazaŭ ŝi ĵus eliris el bano. ŝi estis tiel forte simila al la Egipta princino, ke la cikonio komence pensis, ke tio estas ŝi, kiu denove fariĝis malgranda; sed post pli longa pripensado la cikonio tamen trovis, ke estas pli kredeble, ke tio estas infano de ŝi kaj de la marĉa reĝo. Tial ĝi kuŝis en akvolilio.
+Unu tagon la cikonio ekvidis, ke el la profundo kreskis ver-da trunketo, kaj kiam ĝi atingis la nivelon de la akvo, elkreskis el ĝi folio, kiu fariĝis ĉiam pli kaj pli larĝa. Tute apud ĝi formiĝis burĝono, kaj kiam unu matenon la cikonio flugis super ĝi, la burĝono malfermiĝis sub la agado de la varmegaj sunradioj, kaj en ĝia mezo kuŝis ĉarma infano, malgranda knabineto, tiel pura, kvazaŭ ŝi ĵus eliris el bano. ŝi estis tiel forte simila al la Egipta princino, ke la cikonio komence pensis, ke tio estas ŝi, kiu denove fariĝis malgranda; sed post pli longa pripensado la cikonio tamen trovis, ke estas pli kredeble, ke tio estas infano de ŝi kaj de la marĉa reĝo. Tial ĝi kuŝis en akvolilio.
 
 ”ĉi tie ĝi ne povas resti!” pensis la cikonio, ”en mia nesto ni jam sen tio estas en tro granda nombro, sed jen venas al mi en la kapon ideo! La vikingedzino ne havas infanon, kaj jam ofte ŝi deziris havi tion. Oni diras ja pri mi, ke mi alportas la malgrandajn infanojn, nun mi efektive unu fojon tion faros!
 
@@ -445,9 +435,7 @@ Kian ĝojon havis vikingedzino, kiam matene post la vekiĝo
 
 Fine ĝi endormiĝis de la plorado, kaj kiam ĝi tiel kuŝis, ĝi aspektis tre ĉarme. Al la vikingedzino estis tiel ĝoje kaj bone en la koro, ŝi antaŭsentis, ke nun ankaŭ ĝia edzo kun ĉiuj siaj militistoj venos tiel same neatendite, kiel la infano, kaj tial ŝi kaj la tuta domanaro havis tre multe da laborado, por ĉion meti en bonan ordon. La longaj diverskoloraj tapiŝoj, kiujn ŝi mem faris kun siaj servistinoj, kaj en kiujn ŝi enteksis la bildojn de siaj ĉefaj dioj, de Odin, de Thor kaj de Freia, estis nun pendigitaj kiel murornamaĵoj; la servutuloj devis frotpurigi la ŝildojn, kiuj servis por la sama celo, sur la benkojn oni metis kusenojn, kaj sur la fajrejo meze de la ĉambrego oni amasigis sekan brullignon, por ke oni povu tuj fari fajron. La vikingedzino mem forte laboris, tiel ke vespere ŝi estis tre laca kaj bone dormis.
 
-Kiam matene ŝi vekiĝis, ŝi forte ektimiĝis, ĉar la malgranda infano malaperis sen postesignoj. ŝi saltleviĝis, ekbruligis pecon da ligno kaj rigardis ĉirkaŭen, kaj jen ŝi ekvidis, ke sur la pieda parto de la lito kuŝis ne la malgranda infano, sed granda malbela rano. ia aspekto elvokis ĉe ŝi grandan abo-menon, ŝi kaptis pezan bastonon kaj volis mortigi la ranon, sed ĉi tiu rigardis sin per tiel neordinare malgajaj okuloj, ke la koro ne permesis al ŝi ekbati. Ankoraŭ unu fojon ŝi rigardis ĉiuflanken, la rano kvakis tiel timeme, kvazaŭ ĝi volus elpetegi de ŝi kompaton; ŝi ektremis kaj kuris de sia lito al la fenestro, kiun ŝi ekpuŝe malfermis. En la sama momento levi-
-
-ĝis la suno, ĵetis siajn radiojn rekte sur la grandan ranon en la lito, kaj subite montriĝis, ke la larĝa buŝo de la monstro kuntiriĝis kaj fariĝis malgranda kaj ruĝa, la membroj ricevis plej ĉarman formon, kaj jen tie kuŝis denove ŝia propra malgranda bela infano anstataŭ malbela rano.
+Kiam matene ŝi vekiĝis, ŝi forte ektimiĝis, ĉar la malgranda infano malaperis sen postesignoj. ŝi saltleviĝis, ekbruligis pecon da ligno kaj rigardis ĉirkaŭen, kaj jen ŝi ekvidis, ke sur la pieda parto de la lito kuŝis ne la malgranda infano, sed granda malbela rano. ia aspekto elvokis ĉe ŝi grandan abo-menon, ŝi kaptis pezan bastonon kaj volis mortigi la ranon, sed ĉi tiu rigardis sin per tiel neordinare malgajaj okuloj, ke la koro ne permesis al ŝi ekbati. Ankoraŭ unu fojon ŝi rigardis ĉiuflanken, la rano kvakis tiel timeme, kvazaŭ ĝi volus elpetegi de ŝi kompaton; ŝi ektremis kaj kuris de sia lito al la fenestro, kiun ŝi ekpuŝe malfermis. En la sama momento leviĝis la suno, ĵetis siajn radiojn rekte sur la grandan ranon en la lito, kaj subite montriĝis, ke la larĝa buŝo de la monstro kuntiriĝis kaj fariĝis malgranda kaj ruĝa, la membroj ricevis plej ĉarman formon, kaj jen tie kuŝis denove ŝia propra malgranda bela infano anstataŭ malbela rano.
 
 ”Kio tio estas!” ŝi diris; ”ĉu mi havis malbonan sonĝon? Tio estas ja mia propra plej ĉarma elfa infano, ĝi, kiu kuŝas tie antaŭ mi!” Kaj ŝi kisis ĝin kaj alpremis ĝin al sia koro, sed la infano gratis kaj mordis kiel sovaĝa kateto.
 
@@ -534,9 +522,7 @@ Ili ambaŭ ploris, sed cikonia patro, kiu okaze estis aŭskultanto de tiu rakont
 
 ”Por rompi al si la bekon!” diris la cikonia patrino. ”Bele vi tiam aspektus! Antaŭ ĉio pensu pri vi mem kaj pri via familio; ĉio alia vin ne devas interesi!”
 
-”Mi tamen morgaŭ sidiĝos sur la rando de la nefermita kupolo, kiam ĉiuj scienculoj kaj saĝuloj kolektiĝos, por konsiliĝi pri la stato de la malsanulo; eble tiamaniere ili pli alproksimi-
-
-ĝos al la vero.”
+”Mi tamen morgaŭ sidiĝos sur la rando de la nefermita kupolo, kiam ĉiuj scienculoj kaj saĝuloj kolektiĝos, por konsiliĝi pri la stato de la malsanulo; eble tiamaniere ili pli alproksimiĝos al la vero.”
 
 Kaj la scienculoj kaj saĝuloj kunvenis kaj parolis multe tre multe, multvorte kaj edife, kion la cikonio tute ne povis kompreni, — kaj por la malsanulo aŭ por lia filino en la marĉejo
 
@@ -637,9 +623,7 @@ al vi, en la jaroj, kiam mi venis ĉi tien kelke da tagoj antaŭ vi, por ripari 
 
 ”Pri tio vi pensas malpli ol pri la plumvestoj kaj pri via marĉeja princino. Vi devus prefere tuj malsupreniri al ŝi kaj resti en la marĉo. En rilato al via propra familio vi estas malbona patro, tion mi jam diris al vi, kiam mi la unuan fojon ko-vis. Ke nur la sovaĝa vikinga knabinaĉo ne pafu al ni aŭ al niaj infanoj sagon en la flugilojn! ŝi ne scias ja, kion ŝi faras. Ni vivas ja ĉi tie de pli longatempe ol ŝi, tion ŝi devus pripensi!
 
-Ni neniam forgesas nian devon, ni donas ĉiujare nian imposton, plumon, ovon kaj birdidon, kiel la justeco kaj leĝo postulas. ĉu vi pensas, ke tiam, kiam ŝi estas ekstere, mi kura-
-
-ĝas iri malsupren, kiel antaŭe kaj kiel mi faradis en Egiptujo, kie mi komunikiĝadis kun la homoj tute familiare kaj enrigar-dadis en pladojn kaj potojn? Ne, mi sidas ĉi tie supre kaj koleras pri ŝi, tiu knabinaĉo! Kaj mi koleras ankaŭ pri vi! Vi devis tiam trankvile lasi ŝin en la akvolilio, tiam ŝi nun ne estus ĉi tie!”
+Ni neniam forgesas nian devon, ni donas ĉiujare nian imposton, plumon, ovon kaj birdidon, kiel la justeco kaj leĝo postulas. ĉu vi pensas, ke tiam, kiam ŝi estas ekstere, mi kuraĝas iri malsupren, kiel antaŭe kaj kiel mi faradis en Egiptujo, kie mi komunikiĝadis kun la homoj tute familiare kaj enrigar-dadis en pladojn kaj potojn? Ne, mi sidas ĉi tie supre kaj koleras pri ŝi, tiu knabinaĉo! Kaj mi koleras ankaŭ pri vi! Vi devis tiam trankvile lasi ŝin en la akvolilio, tiam ŝi nun ne estus ĉi tie!”
 
 ”Vi estas multe pli estiminda ol via parolo!” diris la cikonia patro; ”mi konas vin pli bone, ol vi mem vnas!”
 
@@ -732,9 +716,7 @@ Kaj li parolis pri la sopirado de la kreitaĵo, kaj dum lia parolado haltis la �
 
 Pacience ŝi lasis sin levi sur la dorson de la ĉevalo kaj sidis tie kiel somnambulino, kiu ne vekiĝis kaj tamen ne vagas. La Kristana viro kunligis du branĉojn tiel, ke ili formis krucon, kiun li tenis rekte en la mano, kaj poste ili ekrajdis tra la arbaro, kie la denseco fariĝis ĉiam pli granda, la vojo ĉiam pli mallarĝa, kie la vojo fine eĉ tute ĉesiĝis. La prunelarbo baris al ili la vojon kiel bartrabo, kiun oni devis ĉirkaŭrajdi; el la fonto fariĝis ne fluanta rivereto, sed staranta marĉo, kiun oni ankaŭ devis ĉirkaŭrajdi. Forton kaj freŝecon elspiradis la pura arbara aero, kaj ne malpli granda forto fluis el la mildaj vortoj, kiuj sonadis en kredo kaj en Kristana amo, plenaj de kora deziro konduki al lumo kaj vivo ŝin, kiu estis jam venkita de la unua impreso.
 
-La guto da pluvo, kiel oni diras, kavigas la malmolan ŝtonon, la ondoj de la maro iom post iom rondigas la angulecan pecon da roko, la roso de la Dia favorkoreco, kiu nun la unuan fojon falis sur la malgrandan Helgan, kavigis la malmo-
-
-laĵon, rondigis la akraĵon. Estas vero, ke tuj oni tion ne povis rimarki, ŝi mem tion ne konsciis; ankaŭ la ĝermo en la tero ĉe la refreŝiga malsekeco kaj la varma radio de la suno ne scias ja, ke ĝi kaŝas en si kreskaĵon kaj floron.
+La guto da pluvo, kiel oni diras, kavigas la malmolan ŝtonon, la ondoj de la maro iom post iom rondigas la angulecan pecon da roko, la roso de la Dia favorkoreco, kiu nun la unuan fojon falis sur la malgrandan Helgan, kavigis la malmolaĵon, rondigis la akraĵon. Estas vero, ke tuj oni tion ne povis rimarki, ŝi mem tion ne konsciis; ankaŭ la ĝermo en la tero ĉe la refreŝiga malsekeco kaj la varma radio de la suno ne scias ja, ke ĝi kaŝas en si kreskaĵon kaj floron.
 
 Kiel la kantado de la patrino nerimarkeble restas en la
 
@@ -852,9 +834,7 @@ Kaj la cikonia patro ekklakis per la beko kaj ekflugis kun la cignoj al la vikin
 
 Tie ĉiuj ankoraŭ kuŝis en profunda dormo; nur malfrue en
 
-la nokto la vikingedzino endormiĝis. ŝi kuŝis en granda timego pri la malgranda Helga, kiu jam de tri tagoj malaperis kun la Kristana pastro. ŝi videble helpis al li saviĝi, ĉar la ĉevalo, kiu nun forestis el la stalo, estis ŝia. Per kia potenco ĉio ĉi tio plenumiĝis! La vikingedzino ekpensis pri la mirakloj, kiuj fariĝadis per Kristo kaj per tiuj, kiuj kredis je li kaj lin sekvis. La ŝanĝiĝantaj pensoj en ŝia sonĝo akceptis la formon de realaj bildoj. ŝajnis al ŝi, ke ŝi sendorme kaj meditante sidas ankoraŭ sur sia lito, dum ekstere sur la lando kuŝas densa mallumo. Aperis ventego, ŝi aŭdis la ruliĝadon de la maro okcidente kaj oriente, de la Norda maro kaj de la akvoj de Kate-gat. La grandega serpento, kiu ĉirkaŭtenis la teron en la profundo de la maro, konvulsie kuntiriĝis. Alproksimiĝis la nokto de la dioj, Ragnarok, kiel la idolanoj nomis la tagon de la lasta juĝo, kiam ĉio devis perei, eĉ la altaj dioj. La korno sonis laŭ-
-
-tege, kaj trans la ĉielarkon rajdis la dioj, vestitaj per ŝtalo, por batali la lastan batalon; antaŭ ili flugis la flugilhavaj ŝildisti-noj, kaj en la fino de la vico estis la figuroj de la mortintaj gigantoj. La tuta aero ĉirkaŭ ili lumis en la brilo de la nord-lumo, sed la mallumo fine venkis. Tio estis terura momento.
+la nokto la vikingedzino endormiĝis. ŝi kuŝis en granda timego pri la malgranda Helga, kiu jam de tri tagoj malaperis kun la Kristana pastro. ŝi videble helpis al li saviĝi, ĉar la ĉevalo, kiu nun forestis el la stalo, estis ŝia. Per kia potenco ĉio ĉi tio plenumiĝis! La vikingedzino ekpensis pri la mirakloj, kiuj fariĝadis per Kristo kaj per tiuj, kiuj kredis je li kaj lin sekvis. La ŝanĝiĝantaj pensoj en ŝia sonĝo akceptis la formon de realaj bildoj. ŝajnis al ŝi, ke ŝi sendorme kaj meditante sidas ankoraŭ sur sia lito, dum ekstere sur la lando kuŝas densa mallumo. Aperis ventego, ŝi aŭdis la ruliĝadon de la maro okcidente kaj oriente, de la Norda maro kaj de la akvoj de Kate-gat. La grandega serpento, kiu ĉirkaŭtenis la teron en la profundo de la maro, konvulsie kuntiriĝis. Alproksimiĝis la nokto de la dioj, Ragnarok, kiel la idolanoj nomis la tagon de la lasta juĝo, kiam ĉio devis perei, eĉ la altaj dioj. La korno sonis laŭtege, kaj trans la ĉielarkon rajdis la dioj, vestitaj per ŝtalo, por batali la lastan batalon; antaŭ ili flugis la flugilhavaj ŝildisti-noj, kaj en la fino de la vico estis la figuroj de la mortintaj gigantoj. La tuta aero ĉirkaŭ ili lumis en la brilo de la nord-lumo, sed la mallumo fine venkis. Tio estis terura momento.
 
 Kaj tute apude de la terurita vikingedzino sidis sur la tero la malgranda Helga en sia malbela formo de rano; ŝi ankaŭ
 
@@ -1203,9 +1183,7 @@ venki ankaŭ Dion!” En la malhumileco kaj malsaĝeco de sia
 koro li konstruigis eksterordinaran ŝipon, per kiu li povis veturi en la aero; ĝi estis kolorriĉa kiel vosto de pavo kaj ŝajnis esti garnita per mil okuloj, sed ĉiu okulo estis tubaperturo de pafilo. Meze en la ŝipo sidis la princo, li bezonis nur alpremi risorton, tiam miloj da kugloj flugis al sia celo, kaj la pafiloj tuj denove ŝargiĝis. Cent fortaj agloj estis aljungitaj al la ŝipo, kaj ĝi leviĝis renkonte al la suno. Profunde malsupre kuŝis la tero; en la komenco ĝi kun siaj montoj kaj arbaroj faris impreson de replugita kampo, kie la verdaĵo elvidiĝas el la ren-versitaj terpecoj, poste ĝi similis al plata geografia karto, kaj baldaŭ ĝi tute kovriĝis per nebulo kaj nuboj. ĉiam pli kaj pli alten flugis la agloj. Tiam Dio sendis unu solan el siaj sennombraj anĝeloj, kaj la malbona princo ekpafis kontraŭ lin per unu fojo el ĉiuj siaj mil pafiloj. Sed la kugloj resaltis kiel hajlo de la lumantaj flugiloj de la anĝelo; unu guto da sango, nur unu sola guto elŝprucis el blanka flugila plumo kaj falis sur la ŝipon, en kiu sidis la princo. Kun bruliga ardo ĝi eniris en la ŝipon, pezege premis ĝin malsupren kaj puŝis ĝin kun
 
 
-terura rapideco al la tero. La fortaj flugiloj de la agloj frakasiĝis, la vento bruis ĉirkaŭ la kapo de la princo, kaj la nuboj ĉirkaŭe, kiuj kolektiĝis el la fumo de la cindrigitaj urboj, formis minacantajn bildojn; jen ili similis al mejle grandaj kan-kroj, kiuj etendis kontraŭ lin siajn fortajn pinĉilojn, jen al ruliĝantaj rokpecoj kaj fajrokraĉantaj drakoj. Duone mortinta la princo kuŝis en la ŝipo, kiu fine pendiĝis inter la densaj bran-
-
-ĉoj de arbaro.
+terura rapideco al la tero. La fortaj flugiloj de la agloj frakasiĝis, la vento bruis ĉirkaŭ la kapo de la princo, kaj la nuboj ĉirkaŭe, kiuj kolektiĝis el la fumo de la cindrigitaj urboj, formis minacantajn bildojn; jen ili similis al mejle grandaj kan-kroj, kiuj etendis kontraŭ lin siajn fortajn pinĉilojn, jen al ruliĝantaj rokpecoj kaj fajrokraĉantaj drakoj. Duone mortinta la princo kuŝis en la ŝipo, kiu fine pendiĝis inter la densaj branĉoj de arbaro.
 
 ”Mi volas venki Dion!” li diris, ”mi tion ĵuris, mia volo plenumiĝu!” En la daŭro de sep jaroj li konstruigis artoplenajn flugmaŝinojn kaj forĝigis fulmajn radiojn el plej malmola ŝta-lo, ĉar li volis krevigi la fortikaĵon de la ĉielo. El ĉiuj siaj landoj li kolektis grandajn armeojn, kiuj, kiam ili estis starigitaj en vicoj, homo apud homo, kovris la spacon de multe da mejloj. Ili suriris sur la maŝinojn, la reĝo mem jam alproksimiĝis al sia, sed tiam Dio subite sendis svarmon da kuloj, unu solan malgrandan svarmon. i ĉirkaŭsvarmis la reĝon kaj pikis al li la vizaĝon kaj la manojn. Plena de kolero li eltiris ˛ŝian glavon, sed li batis nur la malplenan aeron, la kulojn li ne povis trafi. Tiam li ordonis alporti multekostajn tapiŝojn kaj envolvis sin, kaj neniu pikilo de kulo povis penetri tra ĝi. Sed unu sola kulo sidiĝis sur la interna flanko de tapiŝo; ĝi enrampis en la orelon de la princo kaj tie pikis lin. Tio brulis kiel fajro, la veneno penetris en la cerbon, li forĵetis de si la ta-piŝojn, disŝiris siajn vestojn kaj dancis nude antaŭ la krudaj sovaĝaj soldatoj, kiuj nun mokis la frenezan princon, kiu volis ataki la regnon de Dio kaj estis venkita jam de unu malgranda kulo.
 
@@ -1277,10 +1255,7 @@ Mi revenis, mi ofte revenadis, trans Funen kaj la akvon de Belto, kaj mi ripozis
 
 Estis frua sezono, kelkaj havis ovojn, aliaj havis jam idojn. Ha, kiel ili flugadis, kiel ili kriadis! Oni aŭdis frapojn de hakilo, unu post la alia. La arbaro estis elhakota, Valdemaro Doe volis konstrui multekostan ŝipon, militan ŝipon, triferdekulon, kiun la reĝo certe aĉetos, kaj tial la arbaro estis elhakata, la rekonilo de la maristoj, la loĝejo de la birdoj. Kun timego flugadis tien kaj reen alaŭdfalko, kies neston oni detruis; la maraglo kaj ĉiuj arbaraj birdoj devis forlasi sian hejmon, flugadis senplane kaj kriadis de timo kaj kolero; mi komprenis bo-ne ilian malĝojon kaj iliajn vortojn. La kornikoj kaj monedoj kriis moke tute laŭte: ”For el la nesto! For el la nesto! For, for!”
 
-Meze de la arbaro apud grupo de laboristoj staris Valdemaro Doe kun siaj tri filinoj, kaj ĉiuj ridis pri la sovaĝa ang-78
-
-
-ora kriado de la birdoj. Nur la plej juna filino, Anno-Doroteo, sentis kompaton en sia koro, kaj kiam oni volis faligi ankaŭ duone velksekiĝintan arbon, sur kies nudaj branĉoj havis sian neston la nigra cikonio, kies idoj scivole rigardis el la nesto, ŝi petis por ĝi, ŝi petis kun larmoj en la okuloj, kaj tial oni permesis, ke la arbo kun la nesto de la nigra cikonio restu. Tio cetere estis nur malgrava afero.
+Meze de la arbaro apud grupo de laboristoj staris Valdemaro Doe kun siaj tri filinoj, kaj ĉiuj ridis pri la sovaĝa angora kriado de la birdoj. Nur la plej juna filino, Anno-Doroteo, sentis kompaton en sia koro, kaj kiam oni volis faligi ankaŭ duone velksekiĝintan arbon, sur kies nudaj branĉoj havis sian neston la nigra cikonio, kies idoj scivole rigardis el la nesto, ŝi petis por ĝi, ŝi petis kun larmoj en la okuloj, kaj tial oni permesis, ke la arbo kun la nesto de la nigra cikonio restu. Tio cetere estis nur malgrava afero.
 
 Oni hakis, oni segis, — oni konstruis triferdekulon. La lulilo de la konstruisto estis starinta nur en malgrava kabano, sed nobelaj moroj kaj nobelaj manieroj lin distingis. La frunto kaj la okuloj atestis pri lia saĝeco kaj lia kapableco, kaj Valdemaro Doe volonte aŭskultadis, kiam li rakontis. Ankaŭ la malgranda Ido volonte aŭskultadis, la plej aĝa, dekkvinjara filino; kaj dum li estis konstruanta ŝipon por la patro, li konstruis por si mem ?merkastelon, en kiu li kaj la malgranda Ido sidis kiel edzo kaj edzino, kaj tio efektive fariĝus, se nur la kastelo estus konstruita el ŝtonoj kaj ĉirkaŭita de remparoj kaj fosoj, ĝardenoj kaj arbaroj. Sed ĉe sia tuta saĝeco la majstro tamen estis nur malriĉa birdo, kaj kion havas por fari la pasero en la rondo de la gruoj? Hu-u-u! Mi forflugis, kaj li ankaŭ forflugis, ĉar oni ne permesis al li resti, kaj la malgranda Ido paciĝis kun tio, ĉar ŝi devis paciĝi.
 
@@ -1352,9 +1327,7 @@ Vidu la alęmian glason! Io brilas en ĝi! i estas ardanta, pura kaj peza! Per t
 
 En malfrua tempo de la jaro, en la mallongaj tagoj, kiam en tiun regionon venas la nebulo kun sia vualo kaj ŝprucigas el
 
-ĝi malsekajn gutojn sur la ruĝajn berojn kaj senfoliajn branĉojn, mi venis en plej bona humoro, blovis iomete, blovbalais la ĉielon kaj derompis la velksekiĝintajn kaj putrantajn bran-
-
-ĉojn. Tio ne estas granda laboro, sed oni devas ĝin fari. En alia maniero estis balaate ankaŭ en la kastelo Borreby ĉe Valdemaro Doe. Lia malamiko Ove Ramel el Basnas aĉetis per aŭkcio la kastelon kaj la tutan meblaron. Mi tamburis sur la kre-84
+ĝi malsekajn gutojn sur la ruĝajn berojn kaj senfoliajn branĉojn, mi venis en plej bona humoro, blovis iomete, blovbalais la ĉielon kaj derompis la velksekiĝintajn kaj putrantajn branĉojn. Tio ne estas granda laboro, sed oni devas ĝin fari. En alia maniero estis balaate ankaŭ en la kastelo Borreby ĉe Valdemaro Doe. Lia malamiko Ove Ramel el Basnas aĉetis per aŭkcio la kastelon kaj la tutan meblaron. Mi tamburis sur la kre-84
 
 
 vintaj fenestraj vitroj, frapis per la ruiniĝintaj pordoj, fajfis tra la fendoj kaj truoj: Hu-u! Mi volis forpreni de sinjoro Ove la deziron resti ĉi tie. Ido kaj Anno-Doroteo ploris per sangaj larmoj; Johanino staris rigida kaj pala kaj mordis al si la fingron, ke ĝi sangis. Jes, tio multe povis helpi! Ove Ramel volis permesi al sinjoro Doe, ke li restu dum sia tuta vivo en la kastelo, sed li ne ricevis dankon pro sia propono. Mi aŭskultis.
@@ -1625,10 +1598,7 @@ En la mondo ĉio iras supren kaj malsupren, malsupren kaj
 
 denove supren! Nun mi ne povas leviĝi pli alten!” diris la turgardisto Ole. ”Supren kaj malsupren, malsupren kaj denove supren, tio estas la sorto de la plejmulto. En efektiveco ni fine ĉiuj fariĝas turgardistoj kaj rigardas la vivon kaj la aferojn de supre.”
 
-Tiel parolis sur la turo Ole, mia amiko, la maljuna gardisto vigla, parolema homo, kiu ŝajne ĉion eldiradis kaj tamen tre multe kaŝis en sia koro. Li estis infano de bonaj homoj; kelkaj asertis, ke li estas filo de konferenca konsilano. Li estis studinta, li estis helpanto de instruisto, helpanto de sakristiano, sed kion tio povis helpi! Tiam li loĝis ĉe la sakristiano kaj devis havi en la domo ĉion senpage. Tiam li estis, kiel oni diras, ankoraŭ juna kaj eleganta: li postulis, ke liaj botoj estu polurataj, sed la sakristiano volis, ke ili estu nur ŝmirataj, kaj pro tio ili malpaciĝis. Unu parolis pri avareco, la alia parolis pri vanteco, la ciro fariĝis nigra kaŭzo de malamo, kaj tial ili disiĝis. Sed tion, kion li postulis de la sakristiano, li postulis ankaŭ de la mondo, ciron, kaj li regule ricevadis ankaŭ nur ŝmiraĵon. Tial li iom post iom apartiĝis de ĉiuj homoj kaj fariĝis ermito; sed ermitejon kun la necesaj vivrimedoj oni en granda urbo povas trovi nur sur la preĝeja turo; tien li leviĝis kaj fumadis sian pipon solece. Li rigardadis malsupren kaj rigardadis supren, meditadis ĉe tio, kaj li rakontis siamanie-100
-
-
-re pri tio, kion li vidis kaj kion li ne vidis, kion li legis en libroj kaj en si mem. Mi ofte pruntis al li legaĵon, bonajn librojn, kaj laŭ la personoj, kun kiuj oni havas interrilatojn, estas difinata la propra valoro de homo. Li, kiel li diris, ne estis amanto de la anglaj romanoj pri guvernantinoj kaj ankaŭ ne de la fran-caj romanoj, kiuj estas preparitaj el vento kaj sekvinberaj trunketoj, ne, li volis havi biografiojn, librojn pri la mirindaĵoj de la naturo. Mi vizitadis lin almenaŭ unu fojon ĉiujare, ordinare tuj post la Nova Jaro. Li tiam havis ĉiam tion aŭ alian, kun kio kunligiĝis liaj pensoj ĉe la renoviĝo de la jaro.
+Tiel parolis sur la turo Ole, mia amiko, la maljuna gardisto vigla, parolema homo, kiu ŝajne ĉion eldiradis kaj tamen tre multe kaŝis en sia koro. Li estis infano de bonaj homoj; kelkaj asertis, ke li estas filo de konferenca konsilano. Li estis studinta, li estis helpanto de instruisto, helpanto de sakristiano, sed kion tio povis helpi! Tiam li loĝis ĉe la sakristiano kaj devis havi en la domo ĉion senpage. Tiam li estis, kiel oni diras, ankoraŭ juna kaj eleganta: li postulis, ke liaj botoj estu polurataj, sed la sakristiano volis, ke ili estu nur ŝmirataj, kaj pro tio ili malpaciĝis. Unu parolis pri avareco, la alia parolis pri vanteco, la ciro fariĝis nigra kaŭzo de malamo, kaj tial ili disiĝis. Sed tion, kion li postulis de la sakristiano, li postulis ankaŭ de la mondo, ciron, kaj li regule ricevadis ankaŭ nur ŝmiraĵon. Tial li iom post iom apartiĝis de ĉiuj homoj kaj fariĝis ermito; sed ermitejon kun la necesaj vivrimedoj oni en granda urbo povas trovi nur sur la preĝeja turo; tien li leviĝis kaj fumadis sian pipon solece. Li rigardadis malsupren kaj rigardadis supren, meditadis ĉe tio, kaj li rakontis siamaniere pri tio, kion li vidis kaj kion li ne vidis, kion li legis en libroj kaj en si mem. Mi ofte pruntis al li legaĵon, bonajn librojn, kaj laŭ la personoj, kun kiuj oni havas interrilatojn, estas difinata la propra valoro de homo. Li, kiel li diris, ne estis amanto de la anglaj romanoj pri guvernantinoj kaj ankaŭ ne de la fran-caj romanoj, kiuj estas preparitaj el vento kaj sekvinberaj trunketoj, ne, li volis havi biografiojn, librojn pri la mirindaĵoj de la naturo. Mi vizitadis lin almenaŭ unu fojon ĉiujare, ordinare tuj post la Nova Jaro. Li tiam havis ĉiam tion aŭ alian, kun kio kunligiĝis liaj pensoj ĉe la renoviĝo de la jaro.
 
 Mi rakontos pri du vizitoj, kaj, kiom mi povos, mi uzos liajn proprajn vortojn.
 
@@ -1658,10 +1628,7 @@ La veturado de la sorĉistinoj sur balaila bastono estas su-fiĉe konata, ĝi ok
 
 okupi sin per ili. Ili ne volas, ke la homoj ion sciiĝu pri ilia Amagera veturo sur anseraj plumoj. Mi havas parencinon,
 
-kiu estas fiŝistino kaj, kiel ŝi diras, liveras la insultajn vortojn al tri estimataj gazetoj. ŝi estis tie mem kiel invitita gasto, sed oni ŝin elportis, ĉar ŝi mem ne atribuas grandan valoron al la ansera plumo kaj ankaŭ ne povoscias rajdi; ŝi tion rakontis al mi. Duono de tio, kion ŝi rakontas, estas mensogo, sed la dua duono jam sufiĉas. Kiam ŝi estis tie, komenciĝis la soleno per kantado; ĉiu el la gastoj tenis antaŭ si skribitan sian propran kanton, kaj ĉiu kantis sian, ĉar ĝi estis la plej bona. Poste ili ekmarŝis per malgrandaj anaroj; la procesion malfermis tiuj, kiuj havis la destinon agadi per la buŝo; ili formis la grandajn sonorilojn, al kiuj ili kutimis ĉion alpendigi. Poste iris la malgrandaj tamburistoj, kiuj eltamburas ĉion el la familioj. Tie estis farata konateco kun tiuj, kiuj skribas, ne donante sian nomon, tio estas kie ŝmiraĵo estas prezentata sub la nomo de ciro. Tie estis la ekzekutisto kaj lia servisto, kaj la servisto estis la plej akra kaj plej batema, alie oni lin ne estimus; tie estis la honesta balaaĵisto, kiu fosas en la balaaĵbareloj kaj ilin ren-versas kaj pri ĉio diras ”bone, tre bone, bonege!” Meze de la komuna gajeco subite rapide elkreskis trunko, arbo, grandega floro, granda fungo, tuta tegmento. Tio estis la fremdlabora kolono de la estimata kunvenintaro, ĝi portis ĉion, kion ĝi donis al la mondo en la malnova jaro. Fajreroj simile al fajraj flamoj ŝprucis el ĝi; tio estis ĉiuj fremdaj pensoj kaj ideoj, per kiuj ili estis ornamintaj siajn verkojn kaj kiuj nun denove elŝiriĝis kaj eksplodis kiel artaj fajraĵoj. Estis tre gaje, diris mia parencino. Cetere ŝi aldonis ankoraŭ multe da aliaj aferoj, kiuj estis tre mordantaj kaj tamen sufiĉe interesaj; sed mi tion ne ripetos, oni devas aparteni al la bonaj homoj, ne al la rezo-103
-
-
-nistoj. Vi tamen komprenos, ke se oni estas informita pri la tiea festo tiel bone kiel mi, estas tre alloge observi dum ĉiu Novjara nokto la flugon de la sovaĝa armeo. Se en iu jaro mi ne trovas tie kelkajn, kompense montriĝas aliaj novaj. Sed en ĉi tiu jaro mi tute forgesis observi la gastojn. Mi ruliĝis kun la rulaĵo, kun la silikoj, mi ruliĝis tra milionoj da jaroj, mi vidis, kiel la rokoj supre en la nordaj landoj kun krakego falas, mi vidis, kiel ili naĝas sur glaciegoj, longe antaŭ ol estas konstruita la arkeo de Noa, mi vidis, kiel ili falas sur la fundon kaj denove leviĝas sur rifo, sur tiu, kiu elstariĝis el la akvo kaj diris: ”Mia nomo estu Zelando!” Mi vidis, kiel ili fariĝas ko-vejo de birdoj, kiujn ni hodiaŭ plu ne konas, mi vidis ilin kiel loĝejon de sovaĝaj hetmanoj, kies nomoj malaperis. Nur mal-multaj, en kiuj la hakilo engravuris siajn runojn, fariĝis objekto de tempokalkulo; sed ĉe ĉiuj tiuj meditoj mi forgesis la tempon kaj horon. Tiam subite falis tri aŭ kvar belegaj falste-loj, ili eklumis, miaj pensoj ricevis alian direkton. Vi scias ja, kio estas falstelo? Tion la scienculoj ordinare ne scias. Mi havas mian propran opinion pri tio, mi tion klarigas tiamanie-re: Ofte oni silente eldiras dankon kaj benon sur iun, kiu faris ion belan kaj bonan; ofte la danko estas sensona, sed ĝi ne falas sur la teron. Mi prezentas do al mi, ke la sunlumo ĝin levas kaj la sunradio alportas ĝin sur la kapon de la bonfarinto. Se tuta popolo dum longa tempo esprimas sian dankon,
+kiu estas fiŝistino kaj, kiel ŝi diras, liveras la insultajn vortojn al tri estimataj gazetoj. ŝi estis tie mem kiel invitita gasto, sed oni ŝin elportis, ĉar ŝi mem ne atribuas grandan valoron al la ansera plumo kaj ankaŭ ne povoscias rajdi; ŝi tion rakontis al mi. Duono de tio, kion ŝi rakontas, estas mensogo, sed la dua duono jam sufiĉas. Kiam ŝi estis tie, komenciĝis la soleno per kantado; ĉiu el la gastoj tenis antaŭ si skribitan sian propran kanton, kaj ĉiu kantis sian, ĉar ĝi estis la plej bona. Poste ili ekmarŝis per malgrandaj anaroj; la procesion malfermis tiuj, kiuj havis la destinon agadi per la buŝo; ili formis la grandajn sonorilojn, al kiuj ili kutimis ĉion alpendigi. Poste iris la malgrandaj tamburistoj, kiuj eltamburas ĉion el la familioj. Tie estis farata konateco kun tiuj, kiuj skribas, ne donante sian nomon, tio estas kie ŝmiraĵo estas prezentata sub la nomo de ciro. Tie estis la ekzekutisto kaj lia servisto, kaj la servisto estis la plej akra kaj plej batema, alie oni lin ne estimus; tie estis la honesta balaaĵisto, kiu fosas en la balaaĵbareloj kaj ilin ren-versas kaj pri ĉio diras ”bone, tre bone, bonege!” Meze de la komuna gajeco subite rapide elkreskis trunko, arbo, grandega floro, granda fungo, tuta tegmento. Tio estis la fremdlabora kolono de la estimata kunvenintaro, ĝi portis ĉion, kion ĝi donis al la mondo en la malnova jaro. Fajreroj simile al fajraj flamoj ŝprucis el ĝi; tio estis ĉiuj fremdaj pensoj kaj ideoj, per kiuj ili estis ornamintaj siajn verkojn kaj kiuj nun denove elŝiriĝis kaj eksplodis kiel artaj fajraĵoj. Estis tre gaje, diris mia parencino. Cetere ŝi aldonis ankoraŭ multe da aliaj aferoj, kiuj estis tre mordantaj kaj tamen sufiĉe interesaj; sed mi tion ne ripetos, oni devas aparteni al la bonaj homoj, ne al la rezonistoj. Vi tamen komprenos, ke se oni estas informita pri la tiea festo tiel bone kiel mi, estas tre alloge observi dum ĉiu Novjara nokto la flugon de la sovaĝa armeo. Se en iu jaro mi ne trovas tie kelkajn, kompense montriĝas aliaj novaj. Sed en ĉi tiu jaro mi tute forgesis observi la gastojn. Mi ruliĝis kun la rulaĵo, kun la silikoj, mi ruliĝis tra milionoj da jaroj, mi vidis, kiel la rokoj supre en la nordaj landoj kun krakego falas, mi vidis, kiel ili naĝas sur glaciegoj, longe antaŭ ol estas konstruita la arkeo de Noa, mi vidis, kiel ili falas sur la fundon kaj denove leviĝas sur rifo, sur tiu, kiu elstariĝis el la akvo kaj diris: ”Mia nomo estu Zelando!” Mi vidis, kiel ili fariĝas ko-vejo de birdoj, kiujn ni hodiaŭ plu ne konas, mi vidis ilin kiel loĝejon de sovaĝaj hetmanoj, kies nomoj malaperis. Nur mal-multaj, en kiuj la hakilo engravuris siajn runojn, fariĝis objekto de tempokalkulo; sed ĉe ĉiuj tiuj meditoj mi forgesis la tempon kaj horon. Tiam subite falis tri aŭ kvar belegaj falste-loj, ili eklumis, miaj pensoj ricevis alian direkton. Vi scias ja, kio estas falstelo? Tion la scienculoj ordinare ne scias. Mi havas mian propran opinion pri tio, mi tion klarigas tiamanie-re: Ofte oni silente eldiras dankon kaj benon sur iun, kiu faris ion belan kaj bonan; ofte la danko estas sensona, sed ĝi ne falas sur la teron. Mi prezentas do al mi, ke la sunlumo ĝin levas kaj la sunradio alportas ĝin sur la kapon de la bonfarinto. Se tuta popolo dum longa tempo esprimas sian dankon,
 
 tiam la danko venas en la formo de plena bukedo kaj falas en la formo de falstelo sur la tombon de la bonfarinto. Kiam mi vidas falstelon, precipe en la Novjara nokto, estas por mi vera
 
@@ -1721,10 +1688,7 @@ Kiel vivis la knabo de Anneto? Jes, kiel li povis vivi? Lia sorto estis: ”neni
 
 De la tero la sorto ĵetis lin sur la maron. Li iris en servadon sur mizeran ŝipeton, tie li sidadis ĉe la direktilo, dum la ŝipisto drinkis. Malpura kaj malbela li estis, malvarma kaj manĝegema; oni povus pensi, ke li neniam estis sata, kaj tia li efektive neniam estis.
 
-Estis malfrua sezono, regis kruda, malseka, ventega vetero. La vento tranĉis glacie tra la dikaj vestoj, precipe sur la maro, kaj malgraŭ tio sur la libera maro naĝis mizera ŝipeto kun nur du homoj, oni povis preskaŭ diri, ke nur kun unu kaj duono da homoj; tio estis la ŝipisto kaj lia servisto. Dum la tuta tago estis nur speco de krepusko, nun fariĝis pli mallume, estis akra malvarmo. La ŝipisto trinkis glaseton da brando, por varmigi interne. Li elprenis la botelon kaj ankaŭ la glaseton, supre ĝi estis sendifekta, sed la piedo estis derom-109
-
-
-pita kaj anstataŭigita per blue farbita ligna ŝtipo. Glaseto da brando, pensis la ŝipisto, efikas bone, sed du efikas pli bone.
+Estis malfrua sezono, regis kruda, malseka, ventega vetero. La vento tranĉis glacie tra la dikaj vestoj, precipe sur la maro, kaj malgraŭ tio sur la libera maro naĝis mizera ŝipeto kun nur du homoj, oni povis preskaŭ diri, ke nur kun unu kaj duono da homoj; tio estis la ŝipisto kaj lia servisto. Dum la tuta tago estis nur speco de krepusko, nun fariĝis pli mallume, estis akra malvarmo. La ŝipisto trinkis glaseton da brando, por varmigi interne. Li elprenis la botelon kaj ankaŭ la glaseton, supre ĝi estis sendifekta, sed la piedo estis derompita kaj anstataŭigita per blue farbita ligna ŝtipo. Glaseto da brando, pensis la ŝipisto, efikas bone, sed du efikas pli bone.
 
 La ŝipservisto sidis ĉe la direktilo, li tenis ĝin ĉirkaŭprenite per siaj malmolaj malpuraj manoj. Malbela li estis, liaj haroj estis hirtaj, lia kresko estis malalta-dika, preskaŭ kripla; li estis filo de la taglaboristo, sed en la preĝeja libro li estis enskribita kiel filo de Anneto.
 
@@ -1983,16 +1947,12 @@ La ĉarmaj kantoj de la bona humoro kaj spriteco! Ni plektas al vi florkronon el
 
 2.
 
-i estas efektive peco da perlovico, la distanco inter Kopenhago kaj Korsĝr,” diris la avino, kiu aŭdis la voĉlega-
-
-don de tio, kio estas skribita supre. ”Almenaŭ por mi ĝi estas perlovico kaj fariĝis tia antaŭ pli ol kvardek jaroj,” ŝi diris.
+i estas efektive peco da perlovico, la distanco inter Kopenhago kaj Korsĝr,” diris la avino, kiu aŭdis la voĉlegadon de tio, kio estas skribita supre. ”Almenaŭ por mi ĝi estas perlovico kaj fariĝis tia antaŭ pli ol kvardek jaroj,” ŝi diris.
 
 ”Tiam ni ne havis vapormaŝinojn; por traveturi tiun vojon, ni uzis tiom da tagoj, kiom da horoj vi nun uzas. Tio estis en la jaro 1815; tiam mi havis la aĝon de dudek unu jaroj; tio estas bela aĝo, kvankam en la tridekaj jaroj oni ankaŭ havas ankoraŭ ĉarman aĝon, ho tiel benitan! En la tempo de mia juneco veturi al Kopenhago estis pli granda maloftaĵo ol nun, al tiu urbo super ĉiuj urboj, kia ĝi estis en niaj okuloj. Miaj gepatroj volis post dudek jaroj denove fari tie viziton, kaj mi
 
 
-estis veturonta kun ili. La vojaĝon ni priparolis jam dum jaroj, kaj nun ĝi devis efektiviĝi! ŝajnis al mi, kvazaŭ komenciĝas tute nova vivo, kaj en certa rilato por mi efektive kmenci-
-
-ĝis nova vivo.
+estis veturonta kun ili. La vojaĝon ni priparolis jam dum jaroj, kaj nun ĝi devis efektiviĝi! ŝajnis al mi, kvazaŭ komenciĝas tute nova vivo, kaj en certa rilato por mi efektive kmenciĝis nova vivo.
 
 Oni kudris, oni pakis, kaj kiam ni efektive devis jam ekveturi, kiom multe da bonaj amikoj venis por diri al ni adiaŭ!
 
@@ -2013,9 +1973,7 @@ La sekvantan matenon ni devis frue leviĝi; ni havis antaŭ
 
 ni ĝis Slagelse malbonan vojon kun maloportunaj montoj kaj kun multe da truoj, kaj transe de tiu urbo kredeble ankaŭ ne estis multe pli bone; kaj tamen ni tre volis alveni en la Kankrejo sufiĉe frue, ke ni povu ankoraŭ dum la tago iri al Soro kaj viziti Emilon de Moller, kiel ni lin nomis. Tio estis via avo, mia formortinta edzo, la preposto; li estis tiam studento en Soro kaj ĵus trapasis sian duan ekzamenon.
 
-Post tagmezo ni alvenis en la Kankrejo; ĝi estis tiam multe vizitata loko, la plej bona gastejo sur la tuta vojo, kaj plej ĉarma regiono, kiel vi ĉiuj devas konfesi, ĝi estas ankoraŭ nun. Brava mastrino tie regis, sinjorino Plambek, ĉio en la domo brilis kaj fulmis de pureco. Sur la muro pendis sub vitro kaj en kadro letero de Baggesen al ŝi, ĝi certe meritis, ke oni ĝin rigardu. Por mi ĝi estis granda rimarkindaĵo. Poste ni iris al Soro kaj trovis tie Emilon. Vi povas kredi, ke li tre ĝojis, kiam li vidis nin, kaj por ni estis ne malpli granda ĝojo vidi lin; li estis tiel bona kaj atentema! Kun li ni pririgardis la preĝejon kun la tombo de Absalon kaj kun la ĉerko de Holberg; ni pririgardis la malnovajn surskribojn de la mona˛oj kaj trans-
-
-ŝipiĝis trans la lagon al ”Parnaso”. Tio estis la plej bela vespero, kiun mi memoras. Mi estis tute konvinkita, ke se oni ie en la mondo povas verki poeziaĵon, tio devas esti en Soro, en tiu paco, en tiu belegeco de la naturo. Poste ni iris malsupren laŭ la tiel nomata vojo de la filozofoj, la bela soleca vojo laŭlonge
+Post tagmezo ni alvenis en la Kankrejo; ĝi estis tiam multe vizitata loko, la plej bona gastejo sur la tuta vojo, kaj plej ĉarma regiono, kiel vi ĉiuj devas konfesi, ĝi estas ankoraŭ nun. Brava mastrino tie regis, sinjorino Plambek, ĉio en la domo brilis kaj fulmis de pureco. Sur la muro pendis sub vitro kaj en kadro letero de Baggesen al ŝi, ĝi certe meritis, ke oni ĝin rigardu. Por mi ĝi estis granda rimarkindaĵo. Poste ni iris al Soro kaj trovis tie Emilon. Vi povas kredi, ke li tre ĝojis, kiam li vidis nin, kaj por ni estis ne malpli granda ĝojo vidi lin; li estis tiel bona kaj atentema! Kun li ni pririgardis la preĝejon kun la tombo de Absalon kaj kun la ĉerko de Holberg; ni pririgardis la malnovajn surskribojn de la mona˛oj kaj transŝipiĝis trans la lagon al ”Parnaso”. Tio estis la plej bela vespero, kiun mi memoras. Mi estis tute konvinkita, ke se oni ie en la mondo povas verki poeziaĵon, tio devas esti en Soro, en tiu paco, en tiu belegeco de la naturo. Poste ni iris malsupren laŭ la tiel nomata vojo de la filozofoj, la bela soleca vojo laŭlonge
 
 
 de la marbordo ĝis la Kankrejo ĉe la granda landvojo. Emilo restis kaj manĝis kun ni, miaj gepatroj trovis, ke li fariĝis tre saĝa kaj aspektas tre bone. Li promesis al ni, ke post kvin tagoj li estos ĉe sia familio en Kopenhago kaj kune kun ni; tio estis ja la festo de Pentekosto. La horoj en Soro kaj en la Kankrejo apartenas al la plej belaj en mia vivo.
@@ -2216,10 +2174,7 @@ aliaj vivantaj estaĵoj. La kokinoj, la anasoj kaj la tuta loĝantaro de la najb
 
 ĝi aperas, oni aŭdas, kio estas vera trumpetisto! Se ĝi venus ĉi tien, se ĝi formanĝus min kune kun la folioj kaj trunketo, se mi transirus en ĝian korpon, ho, tio estus feliĉa morto!”
 
-pensis la kukumo. ĉirkaŭ la nokto leviĝis terura ventego; la kokinoj, kokidoj kaj eĉ la koko enrampis ien, por trovi rifuĝon. Kun granda bruo falis la tabulo inter la kortoj; la tego-loj falis malsupren, sed la ventkoko sidis firme, ĝi eĉ ne tur-141
-
-
-nis sin, ĝi tion ne povis fari, kaj tamen ĝi estis juna, freôe fandita, sed singardema kaj solida. Jam depost sia naskiĝo ĝi tenis sin serioze kaj pripenseme, ĝi per nenio similis al la flirtantaj birdoj sub la ĉielo, al la paseroj kaj hirundoj, ĝi males-timis ilin, ”tiujn pepantajn birdojn, malgrandajn per sia amplekso kaj malgravajn.” La kolomboj, ĝi diris, estas eĉ grandaj, blankaj kaj briletantaj kiel perlamoto, en kelkaj rilatoj aspektas kiel speco de ventkoko, sed ili estas dikaj kaj malsaĝaj, ĉiuj iliaj pensoj estas direktitaj nur al plenigado de sia korpo, en la interrilatoj ili estas tute enuigaj. La migrantaj birdoj faris al ĝi sian viziton, rakontis pri fremdaj landoj, pri aeraj karavanoj, rakontis terurajn historiojn pri rabobirdoj; la unuan fojon tio estis nova kaj interesa, sed poste la ventkoko rimarkis ke ili sin ripetas, ke ili rakontas ĉiam tion saman, kaj tio estas enuiga. Ili estis enuigaj kaj ĉio estis enuiga. Neniu taŭgis por kompanio, ĉiu estis sengusta kaj triviala.
+pensis la kukumo. ĉirkaŭ la nokto leviĝis terura ventego; la kokinoj, kokidoj kaj eĉ la koko enrampis ien, por trovi rifuĝon. Kun granda bruo falis la tabulo inter la kortoj; la tego-loj falis malsupren, sed la ventkoko sidis firme, ĝi eĉ ne turnis sin, ĝi tion ne povis fari, kaj tamen ĝi estis juna, freôe fandita, sed singardema kaj solida. Jam depost sia naskiĝo ĝi tenis sin serioze kaj pripenseme, ĝi per nenio similis al la flirtantaj birdoj sub la ĉielo, al la paseroj kaj hirundoj, ĝi males-timis ilin, ”tiujn pepantajn birdojn, malgrandajn per sia amplekso kaj malgravajn.” La kolomboj, ĝi diris, estas eĉ grandaj, blankaj kaj briletantaj kiel perlamoto, en kelkaj rilatoj aspektas kiel speco de ventkoko, sed ili estas dikaj kaj malsaĝaj, ĉiuj iliaj pensoj estas direktitaj nur al plenigado de sia korpo, en la interrilatoj ili estas tute enuigaj. La migrantaj birdoj faris al ĝi sian viziton, rakontis pri fremdaj landoj, pri aeraj karavanoj, rakontis terurajn historiojn pri rabobirdoj; la unuan fojon tio estis nova kaj interesa, sed poste la ventkoko rimarkis ke ili sin ripetas, ke ili rakontas ĉiam tion saman, kaj tio estas enuiga. Ili estis enuigaj kaj ĉio estis enuiga. Neniu taŭgis por kompanio, ĉiu estis sengusta kaj triviala.
 
 ”La mondo estas tute sentaŭga!” ĝi diris. ”ĉie babilaĵo kaj klaĉaĵo!”
 
@@ -2442,9 +2397,7 @@ Kiel festo pasadis al ili la tagoj.
 
 ”Vi ne dubas ja pri transmorta vivo?” demandis la juna edzino, kaj ŝi sentis, kvazaŭ la unuan fojon trairas ombro la su-nan regnon de ŝiaj pensoj.
 
-”La kredo tion promesas, la pastroj tion asertas!” respondis la juna viro; ”sed ĝuste en mia tuta feliĉo mi sentas kaj komprenas, ke postuli alian vivon post ĉi tiu, daŭrigatan feli-
-
-ĉon, estas fiereco, penso de aroganteco. ĉu jam en nia surtera ekzistado ne estas donite al ni tiom multe, ke ni povas kaj devas esti kontentaj?”
+”La kredo tion promesas, la pastroj tion asertas!” respondis la juna viro; ”sed ĝuste en mia tuta feliĉo mi sentas kaj komprenas, ke postuli alian vivon post ĉi tiu, daŭrigatan feliĉon, estas fiereco, penso de aroganteco. ĉu jam en nia surtera ekzistado ne estas donite al ni tiom multe, ke ni povas kaj devas esti kontentaj?”
 
 ”Jes, al ni tio estas donita,” diris la juna edzino, ”sed al kiom multaj miloj da homoj ĉi tiu vivo fariĝis malfacila elprovado, kiom multe da homoj estas ĵetitaj en ĉi tiun mondon kvazaŭ nur por malriĉeco, malhonoro, malsano kaj malfeliĉo! Ne, se ne ekzistus alia vivo post ĉi tiu surtera, tiam ĉio ĉi tie estus disdividita tro malegale, tiam Dio ne estus la justulo.”
 
@@ -2518,10 +2471,7 @@ La vento kaj la mara nebulo baldaŭ aerdifektas la alplektitajn pecojn da ligno.
 
 Ili plu ne parolis kaj iris per firmaj paŝoj al sia domo inter la dunoj. Subite de unu el ili, kie la marborda aveno ne havis la forton por reteni la sablon, leviĝis io simila al forta fuma kolono. Tio estis ekpuŝo de vento, kiu frapis la dunon kaj turnis supren la delikatajn sablajn partojn. Sekvis ankoraŭ unu ventpuŝo, kaj ĉiuj sur ŝnuro pendantaj fiŝoj ekbatiĝis al la muro de la domo, kaj ĉio denove estis silenta; la suno brulis varmege.
 
-La geedzoj iris en sian domon kaj baldaŭ demetis de si siajn dimanĉajn vestojn. Poste ili rapide iris trans la dunojn, kiuj staris kvazaŭ grandegaj subite en sia moviĝado rigidi-158
-
-
-ĝintaj ondoj el sablo. La blue-verdaj akraj trunketoj de la sabla herbo kaj sabla aveno prezentis sur la blanka sablo alme-naŭ kelkan kolordiversecon. Venis ankaŭ kelkaj el la najbaroj, ili helpis al si reciproke tiri la boatojn pli alten sur la sablon; la vento fariĝis pli forta, fariĝis akre malvarme, kaj kiam ili iris returne trans la dunojn, la sablo kaj malgrandaj ŝtonetoj saltadis al ili en la vizaĝon. La altaj ondoj estis kovritaj de blanka ŝaŭmo, kaj la vento debatadis ilian dorson, tiel ke la ŝaŭmo ŝprucis malproksimen ĉirkaŭen.
+La geedzoj iris en sian domon kaj baldaŭ demetis de si siajn dimanĉajn vestojn. Poste ili rapide iris trans la dunojn, kiuj staris kvazaŭ grandegaj subite en sia moviĝado rigidiĝintaj ondoj el sablo. La blue-verdaj akraj trunketoj de la sabla herbo kaj sabla aveno prezentis sur la blanka sablo alme-naŭ kelkan kolordiversecon. Venis ankaŭ kelkaj el la najbaroj, ili helpis al si reciproke tiri la boatojn pli alten sur la sablon; la vento fariĝis pli forta, fariĝis akre malvarme, kaj kiam ili iris returne trans la dunojn, la sablo kaj malgrandaj ŝtonetoj saltadis al ili en la vizaĝon. La altaj ondoj estis kovritaj de blanka ŝaŭmo, kaj la vento debatadis ilian dorson, tiel ke la ŝaŭmo ŝprucis malproksimen ĉirkaŭen.
 
 Fariĝis vespero, ĉiam pli laŭtiĝanta bruo plenigis la aeron, kriante, plorĝemante kiel armeo da senesperaj spiritoj; ĝi su-personis la ruliĝadon de la maro, kvankam la domo de la fiŝistoj staris tute apud la marbordo. La sablo vipis la fenestrajn vitrojn, kaj de tempo al tempo venis puŝego, kvazaŭ io intencis disskui la domon ĝis la fundamento. Estis mallumege, tamen ĉirkaŭ noktomezo devis leviĝi la luno.
 
@@ -2674,9 +2624,7 @@ teron; nur en la lasta tago, en kiu la ŝipo staris sur ankro ĉe
 
 tiu bordo, oni permesis al li eliri sur la teron. Oni devis fari aĉetojn, kaj li estis komisiita porti la aĉetaĵojn sur la ŝipon.
 
-Jen Georgo staris en siaj mizeraj vestoj, kiuj aspektis, kvazaŭ ili estus lavitaj en marĉeto kaj sekigitaj en kamentubo. La unuan fojon li, loĝanto de la dunoj, vidis grandan urbon. Kiel altaj estis la domoj, kiel mallarĝaj kaj plenaj de homaj svarmoj estis la stratoj! Unuj puŝis ĉi tien, aliaj tien; estis vera kirligo de urbanoj kaj vilaĝanoj, mona˛oj kaj soldatoj. ĉie aŭdiĝis bruo kaj krioj, sonado de tintiloj de multe da azenoj kaj muloj, kaj en tiun tutan bruon senĉese ensonadis la preĝejaj sonoriloj. Sur unu flanko sonis kanto kaj muziko, sur alia flanko oni aŭdis marteladon kaj frapadon, ĉar ĉiu meti-isto havis sian stablon en la pordo aŭ sur la trotuaro. Al tio la suno brulis tiel varmege, la aero estis tiel peza, oni havis la senton, kvazaŭ oni troviĝus en forno, en kiu ĉie svarmis kaj zumis skaraboj, abeloj kaj muŝoj; Georgo ne sciis, kiel li iras aŭ kiel li staras. Jen subite li ekvidis rekte antaŭ si la potencan portalon de la katedralo, kandeloj lumis el la duone mallumaj arkaĵoj, kaj odoro de incensoj plenigis la tutan ĉirkaŭ-
-
-aĵon. Eĉ la plej malriĉa almozulo en ĉifonoj kuraĝis supreniri la altan ŝtuparon kaj eniri. La ŝipano, kiun Georgo akompanis, direktis sin en la mezon de la preĝejo, kaj Georgo troviĝis nun en la templo. Kolorriĉaj pentraĵoj brilis el ora ka-draĵo. La Dipatrino kun la infano Jesuo staris sur la altaro inter floroj kaj kandeloj; pastroj en ornato kantis, kaj belaj riĉe vestitaj ˛orknaboj svingis arĝentajn incensilojn. Kian belegecon, kian lukson oni povis tie vidi! Tio trapenetris la animon de Georgo, tio prenis lin tutan sub sian potencon. La
+Jen Georgo staris en siaj mizeraj vestoj, kiuj aspektis, kvazaŭ ili estus lavitaj en marĉeto kaj sekigitaj en kamentubo. La unuan fojon li, loĝanto de la dunoj, vidis grandan urbon. Kiel altaj estis la domoj, kiel mallarĝaj kaj plenaj de homaj svarmoj estis la stratoj! Unuj puŝis ĉi tien, aliaj tien; estis vera kirligo de urbanoj kaj vilaĝanoj, mona˛oj kaj soldatoj. ĉie aŭdiĝis bruo kaj krioj, sonado de tintiloj de multe da azenoj kaj muloj, kaj en tiun tutan bruon senĉese ensonadis la preĝejaj sonoriloj. Sur unu flanko sonis kanto kaj muziko, sur alia flanko oni aŭdis marteladon kaj frapadon, ĉar ĉiu meti-isto havis sian stablon en la pordo aŭ sur la trotuaro. Al tio la suno brulis tiel varmege, la aero estis tiel peza, oni havis la senton, kvazaŭ oni troviĝus en forno, en kiu ĉie svarmis kaj zumis skaraboj, abeloj kaj muŝoj; Georgo ne sciis, kiel li iras aŭ kiel li staras. Jen subite li ekvidis rekte antaŭ si la potencan portalon de la katedralo, kandeloj lumis el la duone mallumaj arkaĵoj, kaj odoro de incensoj plenigis la tutan ĉirkaŭaĵon. Eĉ la plej malriĉa almozulo en ĉifonoj kuraĝis supreniri la altan ŝtuparon kaj eniri. La ŝipano, kiun Georgo akompanis, direktis sin en la mezon de la preĝejo, kaj Georgo troviĝis nun en la templo. Kolorriĉaj pentraĵoj brilis el ora ka-draĵo. La Dipatrino kun la infano Jesuo staris sur la altaro inter floroj kaj kandeloj; pastroj en ornato kantis, kaj belaj riĉe vestitaj ˛orknaboj svingis arĝentajn incensilojn. Kian belegecon, kian lukson oni povis tie vidi! Tio trapenetris la animon de Georgo, tio prenis lin tutan sub sian potencon. La
 
 preĝejo kaj la kredo de liaj gepatroj faris sur li neordinaran
 
@@ -2693,9 +2641,7 @@ La vintro, kiu nun sekvis, estis tre akra. Neĝaj ventegoj blovis super la tero 
 
 regis bruliga sunvarmego; kaj tamen kiam ĉi tie iam estis frosta klara tago kaj Georgo vidis, kiel la cignoj en grandaj amasoj flugas trans la maron, al li ŝajnis, ke oni ĉi tie spiras la plej bonan aeron kaj ankaŭ la somero ĉi tie estas la plej bela. En siaj pensoj li tiam vidis, kiel la erikejo floras kaj estas plena de maturaj sukaj beroj, li vidis, kiel floras la tilioj kaj la siringarbeto apud tiu malnova kastelo; tien li tamen devas iri ankoraŭ unu fojon.
 
-Blovis la unuaj printempaj ventetoj, la fiŝkaptado komenciĝis, Georgo helpis. Dum la lasta jaro li alte elkreskis kaj fari-
-
-ĝis lerta en ĉiuj siaj moviĝoj. Li estis plena de vivo, li povosciis naĝi kaj fari ĉiaspecajn turniĝojn kaj moviĝojn en la akvo simile al fiŝo. Ofte oni lin avertis, ke li gardu sntraŭ la skom-braj sablorifoj, ke ili kaptas la plej bonan naĝanton, tiras lin sub la akvon, formanĝas lin, kaj tiam venas lia fino; sed tio ne estis la sorto de Georgo.
+Blovis la unuaj printempaj ventetoj, la fiŝkaptado komenciĝis, Georgo helpis. Dum la lasta jaro li alte elkreskis kaj fariĝis lerta en ĉiuj siaj moviĝoj. Li estis plena de vivo, li povosciis naĝi kaj fari ĉiaspecajn turniĝojn kaj moviĝojn en la akvo simile al fiŝo. Ofte oni lin avertis, ke li gardu sntraŭ la skom-braj sablorifoj, ke ili kaptas la plej bonan naĝanton, tiras lin sub la akvon, formanĝas lin, kaj tiam venas lia fino; sed tio ne estis la sorto de Georgo.
 
 La plej proksimaj najbaroj en la dunoj havis knabon, nomatan Morten, kun kiu Georgo estis en amikaj interrilatoj.
 
@@ -2720,9 +2666,7 @@ malleviĝis; li ne diris eĉ unu vorton, formanĝis sian tagmanĝon kaj iris al 
 
 Ambaŭ ili estis junaj kaj sanaj, bone elkreskintaj kaj kun fortaj membroj, sed Georgo estis pli lerta.
 
-En Norvegujo la vilaĝanoj transiras en la paŝtistajn dometojn kaj lasas siajn brutojn paŝtiĝi sur la altaĵoj; sur la okcidenta bordo de Jutlando oni starigis meze de la dunoj kabanojn, kiuj estas aranĝitaj el ŝiprompaĵoj kaj kovritaj per erikeja torfo kaj per tavolo da eriko. ĉirkaŭe ĉe la muroj estas aranĝitaj dormolokoj, kaj ĉi tie jam frue en printempo dormas kaj loĝas la fiŝkaptistoj. ĉiu havas servistinon, kies laboro konsistas en tio, ke ili provizas la fis˛okojn per logaĵo, la fiŝ-
-
-kaptistojn ĉe ilia albordiĝo ili akceptas kun varma biero kaj havigas al ili manĝaĵon, kiam ili lace revenas hejmen. Tiuj servistinoj ankaŭ trenas la fiŝojn el la boatoj, tranĉmalfermas ilin kaj ĝenerale havas multe da laboro.
+En Norvegujo la vilaĝanoj transiras en la paŝtistajn dometojn kaj lasas siajn brutojn paŝtiĝi sur la altaĵoj; sur la okcidenta bordo de Jutlando oni starigis meze de la dunoj kabanojn, kiuj estas aranĝitaj el ŝiprompaĵoj kaj kovritaj per erikeja torfo kaj per tavolo da eriko. ĉirkaŭe ĉe la muroj estas aranĝitaj dormolokoj, kaj ĉi tie jam frue en printempo dormas kaj loĝas la fiŝkaptistoj. ĉiu havas servistinon, kies laboro konsistas en tio, ke ili provizas la fis˛okojn per logaĵo, la fiŝkaptistojn ĉe ilia albordiĝo ili akceptas kun varma biero kaj havigas al ili manĝaĵon, kiam ili lace revenas hejmen. Tiuj servistinoj ankaŭ trenas la fiŝojn el la boatoj, tranĉmalfermas ilin kaj ĝenerale havas multe da laboro.
 
 Georgo, lia patro, kelke da aliaj fiŝkaptistoj kaj iliaj servistinoj loĝis en la sama ĉambro. Morten loĝis en la apuda ĉambro.
 
@@ -2852,10 +2796,7 @@ sur la tero, sed nur tiam, kiam la ventego kvietiĝis. i sonas tiel, kvazaŭ cen
 
 sian. Oni staras ĉiam sur sia propra grundo, sur la grundo de la hejmo, eĉ en fremda lando.
 
-Kiel atente li aŭskultadis la profundan ruliĝadon! Kiel forte ondiĝadis en liaj pensoj la rememoroj! Esti libera, libera, feliĉe libera, se eĉ sen plandoj ĉe la ŝuoj kaj kun flikita ĉemizo el maldelikataj fadenoj! De tempo al tempo ĉiam denove ekfla-181
-
-
-madis en li la malnova fajro de juneco, kaj per kunpremita pugno li batadis la muron.
+Kiel atente li aŭskultadis la profundan ruliĝadon! Kiel forte ondiĝadis en liaj pensoj la rememoroj! Esti libera, libera, feliĉe libera, se eĉ sen plandoj ĉe la ŝuoj kaj kun flikita ĉemizo el maldelikataj fadenoj! De tempo al tempo ĉiam denove ekflamadis en li la malnova fajro de juneco, kaj per kunpremita pugno li batadis la muron.
 
 Semajnoj, monatoj, tuta jaro pasis, kaj oni kaptis faman fri-ponon, Niels-ŝteliston aŭ la ĉevalvendiston, kiel la popolo lin nomis, — kaj tiam venis la pli bona tempo, tiam montriĝis, kian grandan maljustaĵon oni faris al Georgo.
 
@@ -2863,9 +2804,7 @@ Norde de la Ringkjobinga golfo en unu drinkejo, en la
 
 posttagmezo antaŭ la forvojaĝo de Georgo kaj la okazinta
 
-hommortigo, renkontiĝis Niels-ŝtelisto kaj Morten. Oni trinkis kelke da glasoj, ne tiom multe por tro eksciti al iu la kapon, tamen sufiĉe por meti en moviĝadon la babileman buŝon de Morten. Li parolis laŭte, fanfaronis, rakontis, ke li aĉetis al si domon kaj intencas edziĝi; kaj kiam Niels demandis, ĉu li havas por tio sufiĉe da mono, Morten fiere frapis la po-
-
-ŝon kaj diris:
+hommortigo, renkontiĝis Niels-ŝtelisto kaj Morten. Oni trinkis kelke da glasoj, ne tiom multe por tro eksciti al iu la kapon, tamen sufiĉe por meti en moviĝadon la babileman buŝon de Morten. Li parolis laŭte, fanfaronis, rakontis, ke li aĉetis al si domon kaj intencas edziĝi; kaj kiam Niels demandis, ĉu li havas por tio sufiĉe da mono, Morten fiere frapis la poŝon kaj diris:
 
 ”La mono estas tie, kie ĝi devas esti!”
 
@@ -2881,17 +2820,13 @@ regali homon nur per la maldolĉa kaliko da suferoj, des pli tion ne povas fari 
 
 Tio povis esti nomata vojaĝo! Tio povis esti nomata denove bone spiri, el la malvarma mallibereja aero veni en la varman sunlumon! La erikejo estis kovrita de floranta eriko, floroj vidiĝis abunde unu apud la alia, kaj la knabo-paŝtisto sidis sur la tombo de giganto kaj blovis per sia fluto, kiun li eltranĉis al si el ŝafa osto. Montriĝis la Fatamorgano, tiu belega aera fenomeno de la dezertoj, kun ŝvebantaj ĝardenoj kaj naĝantaj arbaroj, kaj samtempe ankaŭ tiu mirinda aera ondo, kiu estas konata sub la nomo ”Lokemann, kiu pelas sian ŝafaron.”
 
-Oni vojaĝis supren de Limfjord ĝis Skagen, el kie elmigris la viroj kun la longaj barboj, la Longobardoj, kiam en la tempo de granda malsato sub la reĝo Snio oni volis mortigi ĉiu-jn maljunulojn kaj infanojn, sed oni aprobis la proponon de unu nobla virino, nomata Gambaruk, kiu tie posedis bienojn, kaj kiu proponis, ke prefere la junaj homoj elmigru el la lando. Pri tio Georgo sciis, tiel instruita li estis; kaj kvankam li ne konis la landon de la Longobardoj transe de la altaj Alpoj, li tamen sciis, kiel tie supozeble aspektas, ĉar li mem en sia kna-ba aĝo estis ja en la sudo, en la lando de la Hispanoj. Li memoris la tieajn amasojn da fruktoj, la ruga^jn granatajn floraĵojn, la zumadon, murmuradon kaj sonoradon de la abe-
-
-lujoj de la grandaj urboj; plej bele tamen estas en la hejma lando, kaj la hejmo de Georgo estis Danujo.
+Oni vojaĝis supren de Limfjord ĝis Skagen, el kie elmigris la viroj kun la longaj barboj, la Longobardoj, kiam en la tempo de granda malsato sub la reĝo Snio oni volis mortigi ĉiu-jn maljunulojn kaj infanojn, sed oni aprobis la proponon de unu nobla virino, nomata Gambaruk, kiu tie posedis bienojn, kaj kiu proponis, ke prefere la junaj homoj elmigru el la lando. Pri tio Georgo sciis, tiel instruita li estis; kaj kvankam li ne konis la landon de la Longobardoj transe de la altaj Alpoj, li tamen sciis, kiel tie supozeble aspektas, ĉar li mem en sia kna-ba aĝo estis ja en la sudo, en la lando de la Hispanoj. Li memoris la tieajn amasojn da fruktoj, la ruga^jn granatajn floraĵojn, la zumadon, murmuradon kaj sonoradon de la abelujoj de la grandaj urboj; plej bele tamen estas en la hejma lando, kaj la hejmo de Georgo estis Danujo.
 
 Fine ili atingis ”Vendilskaga”n, kiel Skagen estas nomata en malnovaj Norvegaj kaj Islandaj skriboj. Sur la spaco de mejloj, nur en tiu aŭ alia loko interrompate de dunoj kaj plugteraj kampoj, etendiĝas kaj jam tiam etendiĝis la malnova Skagen kun sia okcidenta kaj orienta urbo ĝis la lumturo proksime de
 
 ”Grenen”. Domoj kaj bienetoj troviĝis, kiel ankoraŭ nun, disĵetite inter kunkunblovitaj sablaj montetoj, kiuj ofte ŝanĝas sian formon. De ĉiuj flankoj al la okulo prezentiĝas vera dezerto, kie la vento plensence ruliĝas en la sablo kaj kie mevoj, maraj hirundoj kaj sovaĝaj cignoj tiom multe krias, ke la oreloj doloras. Unu mejlon sudokcidente de ”Grenen” troviĝas
 
-”La Monteto” aŭ Malnova Skagen, kaj tie loĝis la komercisto Bronne, tie de nun devis vivi Georgo. La domo estis gudrita, la flankaj konstruaĵoj anstataŭ tegmento havis sur si ren-versitan boaton, porkostaloj estis konstruitaj el ŝiprompaĵoj, barilo tie ne ekzistis, ĉar por kio oni ĝin bezonus! Sed sur ŝnuroj pendis en longaj vicoj, unu vico super la alia, tranĉ-
-
-malfermitaj fiŝoj, por ke ili sekiĝu en la vento. La tuta bordo estis ankoraŭ kovrita de putrantaj haringoj, la reto ja apenaŭ estis ĵetita en la akvon, oni jam tiradis plenajn ĉarojn da haringoj sur la teron; estis tro multe da ili, oni ĵetadis ilin returne en la maron, aŭ oni lasadis ilin kuŝi kaj putri.
+”La Monteto” aŭ Malnova Skagen, kaj tie loĝis la komercisto Bronne, tie de nun devis vivi Georgo. La domo estis gudrita, la flankaj konstruaĵoj anstataŭ tegmento havis sur si ren-versitan boaton, porkostaloj estis konstruitaj el ŝiprompaĵoj, barilo tie ne ekzistis, ĉar por kio oni ĝin bezonus! Sed sur ŝnuroj pendis en longaj vicoj, unu vico super la alia, tranĉmalfermitaj fiŝoj, por ke ili sekiĝu en la vento. La tuta bordo estis ankoraŭ kovrita de putrantaj haringoj, la reto ja apenaŭ estis ĵetita en la akvon, oni jam tiradis plenajn ĉarojn da haringoj sur la teron; estis tro multe da ili, oni ĵetadis ilin returne en la maron, aŭ oni lasadis ilin kuŝi kaj putri.
 
 
 La edzino kaj la filino de la komercisto kaj eĉ ĉiuj domanoj
@@ -3232,10 +3167,7 @@ Scioj estis instruataj al li sub la konstantaj komandoj: ”Marŝ’!”
 
 ”Halt’!” ”Front’!” El tio jam povis io fariĝi.
 
-La malnova sonorilo certe estis venonta iam en fandofornon, sed kio el ĝi fariĝos? Nu, tion oni neniel povis antaŭdi-ri, kaj tiel same oni neniel povis antaŭdiri, kio iam elvenos kaj elsonos el la sonorilo en la juna brusto. i havis en si meta-207
-
-
-lon, kiu laŭte eksonoris, kiu eksonoris malproksimen en la mondon. Ju pli malvaste fariĝis inter la lernejaj muroj kaj ju pli laŭtege tondris la komando ”Marŝ’!” ”Halt’!” ”Front’!”, des pli fortaj sonoj eliĝis el la brusto de la junulo, kaj li kantis tion, kio vivis en li, en la rondeto de siaj kamaradoj, kaj la tonoj sonis trans la limojn de la lando. Sed ne por tia celo li ricevis senpagan lernadon, vestojn kaj manĝadon. Li havis la nume-ron de la najleto, kiu devis esti en la granda horloĝa meą-
+La malnova sonorilo certe estis venonta iam en fandofornon, sed kio el ĝi fariĝos? Nu, tion oni neniel povis antaŭdi-ri, kaj tiel same oni neniel povis antaŭdiri, kio iam elvenos kaj elsonos el la sonorilo en la juna brusto. i havis en si metalon, kiu laŭte eksonoris, kiu eksonoris malproksimen en la mondon. Ju pli malvaste fariĝis inter la lernejaj muroj kaj ju pli laŭtege tondris la komando ”Marŝ’!” ”Halt’!” ”Front’!”, des pli fortaj sonoj eliĝis el la brusto de la junulo, kaj li kantis tion, kio vivis en li, en la rondeto de siaj kamaradoj, kaj la tonoj sonis trans la limojn de la lando. Sed ne por tia celo li ricevis senpagan lernadon, vestojn kaj manĝadon. Li havis la nume-ron de la najleto, kiu devis esti en la granda horloĝa meą-
 
 nismo, al kiu ni ĉiuj devas aparteni por nia propra palpebla profito. Kiel malmulte ni mem nmprenas! Kiel do la aliaj, eĉ la plej bonaj homoj, povus nmpreni! Sed ĝuste per la premo kreiĝas la multekosta ŝtono. La premo tie estis; ĉu iam en la daŭro de la tempo la mondo ekkonos la juvelon?
 
@@ -3500,9 +3432,7 @@ Nia skarabo dume troviĝis denove sur la landvojo; sur folio de brasiko ĝi tran
 
 ĝi elflugis el lia mano, kaj, ĉar ĝiaj flugiloj elsekiĝis, ĝi flugis sufiĉe grandan distancon kaj atingis la oranĝerion, kie unu fenestro estis so^vita supren, kaj tial la skarabo tre oportune povis englitigi sin kaj sin enfosi en la freŝan sterkon. ĉi tie estas belege kaj bonguste!” ĝi ekkriis.
 
-Baldaŭ ĝi endormiĝis kaj sonĝis, ke la ĉevalo de la imperiestro pereis kaj sinjoro la sterkskarabo ricevis ĝiajn orajn hufumojn kaj la promeson, ke ĝi ricevos ankoraŭ du. Kiel agrabla, kiel ĝojiga estas tia sonĝo! Kiam la skarabo vekiĝis, ĝi elrampis kaj rigardis ĉirkaŭen. Kia lukso estis ĉi tie en la oran-
-
-ĝerio! Grandaj ventumilformaj palmoj staris gracie kaj alte, la suno faris ilin kvazaŭ travideblaj, kaj sub ili kreskis abundo da verdaĵo kaj lumis floroj ruĝaj kiel fajro, flavaj kiel sukceno kaj blankaj kiel freŝe falinta neĝo.
+Baldaŭ ĝi endormiĝis kaj sonĝis, ke la ĉevalo de la imperiestro pereis kaj sinjoro la sterkskarabo ricevis ĝiajn orajn hufumojn kaj la promeson, ke ĝi ricevos ankoraŭ du. Kiel agrabla, kiel ĝojiga estas tia sonĝo! Kiam la skarabo vekiĝis, ĝi elrampis kaj rigardis ĉirkaŭen. Kia lukso estis ĉi tie en la oranĝerio! Grandaj ventumilformaj palmoj staris gracie kaj alte, la suno faris ilin kvazaŭ travideblaj, kaj sub ili kreskis abundo da verdaĵo kaj lumis floroj ruĝaj kiel fajro, flavaj kiel sukceno kaj blankaj kiel freŝe falinta neĝo.
 
 ”i estas nekomparebla beleco! Kiel delikatan guston tio
 
@@ -3512,10 +3442,7 @@ diris la skarabo. ”i estas bonega manĝprovizejo. ĉi tie certe loĝas membroj
 
 Subite ia mano ĉirkaŭis la skarabon; ĝi estis kunpremita kaj turnata tien kaj reen.
 
-La malgranda filo de la ĝardenisto kaj unu el liaj kamaradoj troviĝis en la oranĝerio, ili vidis skarabon kaj volis amu-223
-
-
-ziĝi per ĝi. Oni volvis ĝin en vinberan folion kaj metis en varman pantalonan poŝon. i turniĝadis tien kaj reen, sed ricevis pro tio fortan premon per la mano de la knabo, kiu rapide iris kun ĝi al granda lageto en la fino de la ĝardeno. ĉi tie la skarabo estis metita en malnovan rompitan lignan ŝuon,
+La malgranda filo de la ĝardenisto kaj unu el liaj kamaradoj troviĝis en la oranĝerio, ili vidis skarabon kaj volis amuziĝi per ĝi. Oni volvis ĝin en vinberan folion kaj metis en varman pantalonan poŝon. i turniĝadis tien kaj reen, sed ricevis pro tio fortan premon per la mano de la knabo, kiu rapide iris kun ĝi al granda lageto en la fino de la ĝardeno. ĉi tie la skarabo estis metita en malnovan rompitan lignan ŝuon,
 
 kies supra parto defalis. La knabo starigis en ĝi stangeton kiel maston kaj alligis al ĉi tiu per lana fadeno la skarabon. i devis prezenti ŝipiston kaj forŝipiĝi.
 
@@ -3688,9 +3615,7 @@ Tio estis bela interŝanĝo!”
 
 ”Jes, sed la bovinon mi denove interŝanĝis kontraŭ ŝafo!”
 
-”Tio certe estas ankaŭ pli bona!” diris la virino. ”Vi agas ĉiam pripensite. Por ŝafo ni havas tute sufiĉe da herbo. Nun ni povas havi ŝafan lakton, ŝafan fromaĝon kaj lanajn ŝtrumpojn, eĉ lanajn noktajn jakojn. Tion bovino ne donas; ĝi perdas siajn harojn! Vi estas tre pripensema kaj prudenta ho-
-
-mo!”
+”Tio certe estas ankaŭ pli bona!” diris la virino. ”Vi agas ĉiam pripensite. Por ŝafo ni havas tute sufiĉe da herbo. Nun ni povas havi ŝafan lakton, ŝafan fromaĝon kaj lanajn ŝtrumpojn, eĉ lanajn noktajn jakojn. Tion bovino ne donas; ĝi perdas siajn harojn! Vi estas tre pripensema kaj prudenta homo!”
 
 ”Sed la ŝafon mi interŝanĝis kontraŭ ansero!”
 

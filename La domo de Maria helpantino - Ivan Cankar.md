@@ -46,9 +46,7 @@ Mallaŭte fermiĝis la granda fera pordo; en la krepuska
 
 koridoro, sur la malvarmaj muroj por momento ekbrilis la aŭtuna suno. Malantaŭ vitra pordo, en la pordista budo,
 
-brulis ruĝeta lampo kun alta, trankvila flamo; super la lampo estis fiksita sur la muro krucifikso kun nuda, plene sang-
-
-kovrita korpo de la krucumita Kristo, kiu ne ankoraŭ klinis
+brulis ruĝeta lampo kun alta, trankvila flamo; super la lampo estis fiksita sur la muro krucifikso kun nuda, plene sangkovrita korpo de la krucumita Kristo, kiu ne ankoraŭ klinis
 
 sian kapon kaj rigardis per grandaj kvietaj okuloj. Manjo ektremis en la patrina sino kaj faris krucsignon.
 
@@ -66,9 +64,7 @@ sankta Agnesa.”
 
 Ili kontinuis la iradon; Manjo ĉirkaŭprenis sian patrinon
 
-ĉirkaŭkole kaj apogiĝis per sia korpo sur ŝia brusto. La koridoroj estis malplenaj, malhelaj, la paŝoj e˛is en granda dis-
-
-tanco ĉirkaŭ si, kvazaŭ venus kaj forirus nevideblaj homoj. La
+ĉirkaŭkole kaj apogiĝis per sia korpo sur ŝia brusto. La koridoroj estis malplenaj, malhelaj, la paŝoj e˛is en granda distanco ĉirkaŭ si, kvazaŭ venus kaj forirus nevideblaj homoj. La
 
 altaj fenestroj estis malhele kolorigitaj, se ili haltis, ili aŭdis malantaŭe voĉojn, ĝemajn, muĝajn, kvazaŭ rozaria preĝado
 
@@ -129,9 +125,7 @@ fenestro antaŭ harmoniumo. ŝia kapo estis klinita, la vizaĝo
 
 kvazaŭ el marmoro, ankaŭ ŝiaj lipoj estis tute blankaj, eĉ pli
 
-blankaj ol la hela tolaĵo de la kufflugiloj. ŝiaj okuloj estis duone fermitaj, trankvilaj kiel la tuta vizaĝo kaj kiel la duon-
-
-krepusko tie sube. ŝia mano tuŝis klavon kaj soleca voĉo, kvazaŭ el fora distanco, luliĝis en la aero, ĝi falis laŭgrade, ĝi
+blankaj ol la hela tolaĵo de la kufflugiloj. ŝiaj okuloj estis duone fermitaj, trankvilaj kiel la tuta vizaĝo kaj kiel la duonkrepusko tie sube. ŝia mano tuŝis klavon kaj soleca voĉo, kvazaŭ el fora distanco, luliĝis en la aero, ĝi falis laŭgrade, ĝi
 
 perdiĝis tie sube en la mallumo. El la mallumo briletis la lustro; alte pendis la arĝenta lustro de arĝentaj ĉenoj, ĝi lumigis
 
@@ -143,9 +137,7 @@ mantelo; ŝi staris sur la terglobo, brile blanka piedo vidiĝis
 
 elsub la ore bordita mantelo. Kaj ŝia piedo staris sur la plata
 
-kapo de granda verda serpento, kiu tordiĝis ĉirkaŭ la terglobo, ĝin trifoje serpentumis en terura kaj naŭzeca serpen-
-
-taĵo.
+kapo de granda verda serpento, kiu tordiĝis ĉirkaŭ la terglobo, ĝin trifoje serpentumis en terura kaj naŭzeca serpentaĵo.
 
 Kaj la piedo ripozis sur la platforma kapo de granda verda serpento, kiu meandris ĉirkaŭ la terglobo, trifoje ĝin ĉirkaŭprenante en terura, naŭza rondo. De la manoj de Dipatrino fluis, de ĉiuj dek fingroj, radioj de mizerikordo sur la
 
@@ -266,9 +258,7 @@ En tiu momento larĝa, ruĝa, petola vizaĝo sin turnis rekte al Manjo.
 
 Manjo ektimis. Tiu knabino, kiu ŝin alparolis per akra
 
-voĉo, sidis sur malalta seĝeto, per manoj ŝi apogis sin je apogiloj, kiajn havas riĉaj apogseĝoj; ŝi lulis sian seĝeton de mal-
-
-dekstre al dekstre, tre forte kaj tre rapide, kaj tiamaniere ŝi
+voĉo, sidis sur malalta seĝeto, per manoj ŝi apogis sin je apogiloj, kiajn havas riĉaj apogseĝoj; ŝi lulis sian seĝeton de maldekstre al dekstre, tre forte kaj tre rapide, kaj tiamaniere ŝi
 
 movis sin antaŭen, sen tuŝi la plankon per siaj malsanaj piedoj, kaŝitaj en pezaj pantofloj. ŝi proksimiĝis al la lito kaj
 
@@ -347,9 +337,7 @@ nazo kiel tranĉilo, okuloj ardaj, haroj nigraj; etendiĝis la mano, osteca, mal
 
 fermiĝis.
 
-Ili strarigis demandojn al Manjo, sed ŝi ne respondis abunde; ŝi sidis firme rekte, kun kunpremitaj brovoj, atentaj oku-
-
-loj, rigidaj, ŝiaj etaj fingroj estis enfositaj sub litkovrilo — kvazaŭ ŝi rigardus en okulojn de dektri malamikoj …
+Ili strarigis demandojn al Manjo, sed ŝi ne respondis abunde; ŝi sidis firme rekte, kun kunpremitaj brovoj, atentaj okuloj, rigidaj, ŝiaj etaj fingroj estis enfositaj sub litkovrilo — kvazaŭ ŝi rigardus en okulojn de dektri malamikoj …
 
 Ekregis krepusko, nur alte sub la plafono brilis sunradioj.
 
@@ -515,9 +503,7 @@ Sed ŝia litkovrilo skuiĝis abrupte, sur ŝiaj vangoj fluis larmoj, ŝi ne povi
 
 De la dua fenestro io ekmurmuris, Antonia leviĝis en sia
 
-lito kaj aŭskultis kun kliniĝinta korpo. ŝi leviĝis, lante tramarŝis la ĉambron, en blanka ĉemizo ĝis genuoj, kun etendi-
-
-taj brakoj, kun klinita kapo, vaste apertaj okuloj. ŝi atingis
+lito kaj aŭskultis kun kliniĝinta korpo. ŝi leviĝis, lante tramarŝis la ĉambron, en blanka ĉemizo ĝis genuoj, kun etenditaj brakoj, kun klinita kapo, vaste apertaj okuloj. ŝi atingis
 
 sian liton, ŝi palpis per sia mano sur kuseno, litkovrilo, ŝi tuŝis la hararon de Manjo.
 
@@ -578,9 +564,7 @@ apenaŭ rigardis ĉirkaŭen en la ĉambro kaj kapjesis. ŝi paŝis
 
 al la lito, kie kuŝis Katinjo, la malsana Katinjo; ŝi kliniĝis tute proksime al ŝiaj lipoj kaj ili flustris, ĝis venis krepusko; neniu aŭdis unu solan vorton kaj neniu atentis pri ili ambaŭ. ŝi kunportis ion envolvitan en paperon, sed Aloiza, kiu foje turnis
 
-tien sian rigardon, neniam vidis, ke Katinjo ion de tio manĝus. La patrino, kiam ŝi adiaŭis, havis ruĝajn okulojn, kaj Ka-
-
-tinjo turnis sin al la vando kaj parolis kun neniu. ŝi havis malbelan vizaĝon, grandan nazon, premitan kiel negrulino,
+tien sian rigardon, neniam vidis, ke Katinjo ion de tio manĝus. La patrino, kiam ŝi adiaŭis, havis ruĝajn okulojn, kaj Katinjo turnis sin al la vando kaj parolis kun neniu. ŝi havis malbelan vizaĝon, grandan nazon, premitan kiel negrulino,
 
 dikajn lipojn, etajn okulojn kaj taŭzajn, cindrokolorajn
 
@@ -792,9 +776,7 @@ La damo sidis sur la seĝo, granda, dika, potenca. ŝiaj etaj
 
 okuloj kuris en la profundaj kavoj, elfositaj en la pasto. Kun
 
-dezira, preskaŭ petanta rigardo ŝi serĉis la rigardon de fratulino Cecilia, ŝi gapis al ĝi, ŝia vizaĝo transformiĝis al ronde-
-
-caj faldoj, la submentono tremetis, tremetis ŝia tuta ega korpo.
+dezira, preskaŭ petanta rigardo ŝi serĉis la rigardon de fratulino Cecilia, ŝi gapis al ĝi, ŝia vizaĝo transformiĝis al rondecaj faldoj, la submentono tremetis, tremetis ŝia tuta ega korpo.
 
 ”Tiaj ili estas, jen vidu … ili venas al povrulinoj kvazaŭ
 
@@ -802,17 +784,13 @@ sankta Nikolao … ŝi ŝuldas al mi por la viando eĉ de la pasinta jaro, de la
 
 malnovan viandvendejon, nu, en tiu tempo …”
 
-Fratulino Cecilia silente ekridis, riverencis kaj iris al la pordo. La damo sidis sur la seĝo, dika, potenca, ŝi ridetis, rigar-
-
-dante kun peto en la ĉambro. Sed neniu atentis pri ŝi, la
+Fratulino Cecilia silente ekridis, riverencis kaj iris al la pordo. La damo sidis sur la seĝo, dika, potenca, ŝi ridetis, rigardante kun peto en la ĉambro. Sed neniu atentis pri ŝi, la
 
 infanoj manĝis kaj ridis.
 
 Venis aliaj homoj, pli kaj pli multaj. La patrinoj staris ĉe la
 
-litoj, enuaj malgajaj vizaĝoj. Manjo kuŝis, ĉekusene ŝia patrino; ŝi kunportis por ŝi kukojn kaj bakitan viandon. ŝi deman-
-
-dis, sed Manjo estis perdita en siaj pensoj kaj rigardis ĉirkaŭ
+litoj, enuaj malgajaj vizaĝoj. Manjo kuŝis, ĉekusene ŝia patrino; ŝi kunportis por ŝi kukojn kaj bakitan viandon. ŝi demandis, sed Manjo estis perdita en siaj pensoj kaj rigardis ĉirkaŭ
 
 si en la ĉambro.
 
@@ -849,9 +827,7 @@ Li paŝis al Tina kaj tenere ekridetis.
 
 ”Kio pri vi, Tina?”
 
-Lia trankvila rigardo eksidis sur ŝiajn harojn, sur ŝian vizaĝon, lante ĝi glitis al ŝia duonburĝoninta brusto, sur ŝia kor-
-
-po, manoj, maldikaj mortaj gamboj, kunpremitaj sub ŝia jupo.
+Lia trankvila rigardo eksidis sur ŝiajn harojn, sur ŝian vizaĝon, lante ĝi glitis al ŝia duonburĝoninta brusto, sur ŝia korpo, manoj, maldikaj mortaj gamboj, kunpremitaj sub ŝia jupo.
 
 Tina tremetis, ŝi malfacile spiris. Li turnis sin kaj revenis al
 
@@ -963,9 +939,7 @@ morte kuŝis sur ŝia korpo …
 
 ”La sesa!”
 
-Fermiĝis la pordo post la vivo kaj okazis, kvazaŭ plene malfermiĝus la fenestroj kaj en la ĉambron ekbrilus nova nema-
-
-kulita lumo. Kvazaŭ malfermiĝus la fenestroj kaj en la ĉambron enspiriĝus la printempa aero por elpeli la sufokan aeron
+Fermiĝis la pordo post la vivo kaj okazis, kvazaŭ plene malfermiĝus la fenestroj kaj en la ĉambron ekbrilus nova nemakulita lumo. Kvazaŭ malfermiĝus la fenestroj kaj en la ĉambron enspiriĝus la printempa aero por elpeli la sufokan aeron
 
 de la vivo. La vandoj denove estis virge blankaj, super la
 
@@ -1108,9 +1082,7 @@ rozario de Brigita atingis preskaŭ ŝiajn piedojn.
 
 Strange e˛is en la galerio — bruo de la seĝoj, pena spirado, obtuzaj paŝoj. Estis duonkrepusko; nur de fore, tie fine de
 
-la koridoro, brilis lumo. De vandoj, el la mallumo streĉrigardis la sanktulaj vizaĝoj, nigris sango sur blankaj, nudaj kor-
-
-poj, ili rigardis la malican vizaĝon de la torturisto …
+la koridoro, brilis lumo. De vandoj, el la mallumo streĉrigardis la sanktulaj vizaĝoj, nigris sango sur blankaj, nudaj korpoj, ili rigardis la malican vizaĝon de la torturisto …
 
 
 Eksonoris kloŝo en kapeleto, fratulino Cecilia turniĝis.
@@ -1170,9 +1142,7 @@ klinitaj. Ili haltis meze de la kapelo antaŭ la alta podesto, ili kantis tirita
 
 kvazaŭ ĝemado, morbida suspirado e˛is de la muroj.
 
-Manjo tremis de stranga terursento. Tio estis mondo plena de teruraj, sanktaj misteroj; ŝiaj okuloj estis mirinde kla-
-
-raj, kvazaŭ senkorpaj, kaj ili vidis tion, kio estis senkorpa kaj vivis ĉie ĉirkaŭe sian nekonatan vivon; ŝi aŭdis sonojn, al-venintajn el nekonataj pejzaĝoj, plendantajn kaj suspirantajn …
+Manjo tremis de stranga terursento. Tio estis mondo plena de teruraj, sanktaj misteroj; ŝiaj okuloj estis mirinde klaraj, kvazaŭ senkorpaj, kaj ili vidis tion, kio estis senkorpa kaj vivis ĉie ĉirkaŭe sian nekonatan vivon; ŝi aŭdis sonojn, al-venintajn el nekonataj pejzaĝoj, plendantajn kaj suspirantajn …
 
 ŝi tremis, ŝi sentis doloron en sia kapo, ŝi kliniĝis kaj la
 
@@ -1180,9 +1150,7 @@ frunto tuŝis fridan muron. Fratulino Cecilia paŝis al ŝi, ŝi karesis per sia
 
 altajn, ĝojajn kaj solenajn kantojn antaŭ la ĉefaltaro.
 
-Ili estis lacaj, kiam ili revenis en sian ĉambron kaj ili ekkuŝis aŭ ili apogiĝis je la seĝoj, kun la manoj trankvile surge-
-
-nue. Malhela tago estis ekstere, la ĉielo estis malpura kaj malafabla, preskaŭ oni devus fari lumon. Sur la alta tablo antaŭ
+Ili estis lacaj, kiam ili revenis en sian ĉambron kaj ili ekkuŝis aŭ ili apogiĝis je la seĝoj, kun la manoj trankvile surgenue. Malhela tago estis ekstere, la ĉielo estis malpura kaj malafabla, preskaŭ oni devus fari lumon. Sur la alta tablo antaŭ
 
 la kripo apenaŭ brulis ”la animo” sur la oleo en la glaso; svelta flava flameto senĉese lulis; ĝi mortadis, sed ĝi ne povis morti. La morto estis en la ejo, ĉiuj ĝin sentis, sed ĝi ne estis trista kaj ĝi neniel estis terura; ili konis ĝin same kiel fratulinon Anastasia, fratulino inspektoro, kiu foje venis en la ĉambron
 
@@ -1319,9 +1287,7 @@ kaj Agnesa vekis en mi kompaton, sed Tina aŭdis nenion …
 
 Kaj dum la tuta vojo aŭdiĝis ĝemado kaj mallaŭta plorado,
 
-infanoj, Dio nmpatu. Oni enterigis ŝin kaj aŭdiĝis plorado, dum oni ŝutis pezan teron sur la ĉerkon. Poste ni reve-
-
-nis kaj dume daŭre pluvis, frapetis sur la fenestreton. Mi
+infanoj, Dio nmpatu. Oni enterigis ŝin kaj aŭdiĝis plorado, dum oni ŝutis pezan teron sur la ĉerkon. Poste ni revenis kaj dume daŭre pluvis, frapetis sur la fenestreton. Mi
 
 aŭskultis kaj jen, ekstere antaŭ la fenestreto io suspiris, frapis kaj petis, dum la tuta vojo. ŝia eta animo akompanis nin;
 
@@ -1360,9 +1326,7 @@ estis tute torditaj kaj ŝi plenis je vundoj. Ni endormiĝis kaj
 
 estis mallumo … Tiam mi ektimis kaj vekiĝis. Aŭdiĝis tiel
 
-laŭta rido, per tiu eta kloŝo, kaj dufoje aŭdiĝis la voko: ’Minka! Minka!’ — Mi pensis, ke mi nur ĵus ekdormis kaj ke Ro-
-
-salia min vokas, kiu ne povas dormi, sed vidu, jam tagiĝis. Mi
+laŭta rido, per tiu eta kloŝo, kaj dufoje aŭdiĝis la voko: ’Minka! Minka!’ — Mi pensis, ke mi nur ĵus ekdormis kaj ke Rosalia min vokas, kiu ne povas dormi, sed vidu, jam tagiĝis. Mi
 
 rigardis el mia lito ĉirkaŭen kaj ekmiris. Tuj sub mi, angule de
 
@@ -1716,9 +1680,7 @@ trankvile, nenio montriĝis.
 
 En ĝi aperis melankolia sento, naskiĝinta el nekomprenebla sopiro. Kiam tiu apero fariĝis tro forta, bolŝaŭmis el ĝia
 
-brusto, ĝi klinis sin profunde, dancis sur la ŝtupeto kaj pepkantis. Manjo alrigardis ĝin per siaj grandaj okuloj. Kio oka-
-
-zas en ĝia koro? i rigardas kiel homo, nur paroli ĝi ne povas.
+brusto, ĝi klinis sin profunde, dancis sur la ŝtupeto kaj pepkantis. Manjo alrigardis ĝin per siaj grandaj okuloj. Kio okazas en ĝia koro? i rigardas kiel homo, nur paroli ĝi ne povas.
 
 Al ŝi ŝajnis, ke ĝi eĉ pensas kiel homo, ke ĝi ĉion aŭdas kaj
 
@@ -1835,9 +1797,7 @@ Sentis la eta kanario ion tenebran, tial ĝi foje estis iomete
 
 melankolia. La tuta veo venas de ekstere, sed kiam ĝi venas
 
-kaj en kia formo, neniu scias. Tie ekstere kaŝiĝas teruraj miraĵoj, subite io povas malfermi la pordon kaj aperas … Forte-
-
-gaj nigraj manoj etendiĝas ĝis la litoj, en la kaĝon; neniu voĉo
+kaj en kia formo, neniu scias. Tie ekstere kaŝiĝas teruraj miraĵoj, subite io povas malfermi la pordon kaj aperas … Fortegaj nigraj manoj etendiĝas ĝis la litoj, en la kaĝon; neniu voĉo
 
 aŭdiĝas de ie ajn; la okuloj streĉe rigardas en frida angoro, ili ne povas peti …
 
@@ -1851,15 +1811,11 @@ haroj, kaj se ĝi eltiris haron, ĝi kunportis ĝin tuj en la kaĝon.
 
 Foje ĝi marŝetis en la tuta ĉambro, de lito al lito ĝi marŝis,
 
-agrable amuziĝante, iomete kolerante, ĝi dum mallonga tempo kantis, bekpikis paneron, sed fine ĝi trovis blankan fade-
-
-non aŭ ĝi eltiris el la kuseno molan plumeton kaj revenis en
+agrable amuziĝante, iomete kolerante, ĝi dum mallonga tempo kantis, bekpikis paneron, sed fine ĝi trovis blankan fadenon aŭ ĝi eltiris el la kuseno molan plumeton kaj revenis en
 
 la kaĝon. i metis fadenon, plumeton en la angulon, iomete
 
-pripensis, sed ĝi ne povis tiri la penson ĝis konkludo. i saltis sur la plej altan ŝtupeton, frotis la fadenon inter siaj pie-
-
-doj kaj ekkantis longan kaj belan kanton.
+pripensis, sed ĝi ne povis tiri la penson ĝis konkludo. i saltis sur la plej altan ŝtupeton, frotis la fadenon inter siaj piedoj kaj ekkantis longan kaj belan kanton.
 
 La knabinoj rigardis al ĝi per kontenta kaj amplena rigardo, nuraj patrinecaj vizaĝoj.
 
@@ -1906,9 +1862,7 @@ volus sin defendi, sed ŝi povis levi sian malsanan manon nur
 
 rigardas, ĉu vi tion ne trovas en ordo?”
 
-Katinjo rigardis, kvazaŭ la patro volus ŝin frapi per sia pugno kaj ŝi daŭre tenis la manon antaŭ la vizaĝo. Fratulino Ce-
-
-cilia venis, ŝi staris apud la pordo, kun vizaĝo ruĝa pro maltrankvilo; ili ambaŭ rigardis same, timeme kaj scivole, la fra-
+Katinjo rigardis, kvazaŭ la patro volus ŝin frapi per sia pugno kaj ŝi daŭre tenis la manon antaŭ la vizaĝo. Fratulino Cecilia venis, ŝi staris apud la pordo, kun vizaĝo ruĝa pro maltrankvilo; ili ambaŭ rigardis same, timeme kaj scivole, la fra-
 
 tulino kaj la kanario.
 
@@ -1949,9 +1903,7 @@ kolero.
 
 ion, kiam ŝi venas? … Jen, prenu kaj manĝu, estas bongusta!”
 
-Li kunportis biskotojn kaj ili odoris je brando. Katinjo abomeniĝis, kiam ŝi vidis ilin, sed ŝi tremis de timo kaj ŝi man-
-
-ĝis.
+Li kunportis biskotojn kaj ili odoris je brando. Katinjo abomeniĝis, kiam ŝi vidis ilin, sed ŝi tremis de timo kaj ŝi manĝis.
 
 Poste li rigardis ĉirkaŭ si en la ĉambro. Etaj, timiĝintaj vizaĝoj streĉokulis al li, neniu voĉo aŭdiĝis. Kaj li vaste ekridis.
 
@@ -2151,15 +2103,11 @@ i proksimiĝis al Aloiza, ŝi forpelis ĝin per frapa manmovo
 
 kaj la knabinoj ridis, kiam ĝi falruliĝis kaj poste balancante
 
-kaj trampante foriris per malfacilaj movoj. i atingis la fenestron, rigardis supren kaj saltetis. iaj flugiloj estis tro mal-
-
-fortaj, ĝi penis kaj falis; apenaŭ du spanojn alten ĝi povis salti, eĉ la randon de la lito ĝi ne atingis. i kuris tien reen sub la
+kaj trampante foriris per malfacilaj movoj. i atingis la fenestron, rigardis supren kaj saltetis. iaj flugiloj estis tro malfortaj, ĝi penis kaj falis; apenaŭ du spanojn alten ĝi povis salti, eĉ la randon de la lito ĝi ne atingis. i kuris tien reen sub la
 
 fenestro laŭ ĝia tuta larĝo, ĝi saltis tie kaj aliloke, sed nenie la fenestro estis pli malalta.
 
-i vekis kompaton en Rezinjo, ŝi levis ĝin sur la fenestrobreton. i tuj eksaltis, koliziis kape kontraŭ la fenestro, efek-
-
-tive per sia tuta eta, mallerta korpo. i frapis tien, sed io ĝin puŝis reen, ĝi falis sur la breton. i tuj leviĝis, marŝis sur la breto iomete antaŭen, eksaltis kaj denove koliziis. Kaj denove io ĝin puŝis reen, denove ĝi renversiĝis kaj denove ĝi leviĝis. i haltis meze de la breto, vidis eksteren — tie troviĝis
+i vekis kompaton en Rezinjo, ŝi levis ĝin sur la fenestrobreton. i tuj eksaltis, koliziis kape kontraŭ la fenestro, efektive per sia tuta eta, mallerta korpo. i frapis tien, sed io ĝin puŝis reen, ĝi falis sur la breton. i tuj leviĝis, marŝis sur la breto iomete antaŭen, eksaltis kaj denove koliziis. Kaj denove io ĝin puŝis reen, denove ĝi renversiĝis kaj denove ĝi leviĝis. i haltis meze de la breto, vidis eksteren — tie troviĝis
 
 ĉielo kaj nigraj domoj, ĝi vidis pinton de nuda arbo. Kaj la
 
@@ -2246,13 +2194,9 @@ hieraŭ la vangoj estis glataj, hodiaŭ ili estas krispiĝintaj,
 
 kiu povus pensi pri tio, ke pasis tagoj, ke pasis jaroj.
 
-La vintro ekstere estis akra kaj malamika; la ĉielo estis moroza kaj oni povis vidi, ke eĉ la nuboj estis malvarmaj, naĝ-
+La vintro ekstere estis akra kaj malamika; la ĉielo estis moroza kaj oni povis vidi, ke eĉ la nuboj estis malvarmaj, naĝantaj sub ĝi. Sur la nudajn branĉojn ekstere eksidis prujno, la
 
-antaj sub ĝi. Sur la nudajn branĉojn ekstere eksidis prujno, la
-
-fenestroj estis frumatene kovritaj per glaciaj floroj. Sendenta kaj malafabla aĝulino estis la vintro ekstere, avara olduli-
-
-no, grumblema, marŝanta per longaj paŝoj sur seka neĝo, raslante per rozario.
+fenestroj estis frumatene kovritaj per glaciaj floroj. Sendenta kaj malafabla aĝulino estis la vintro ekstere, avara oldulino, grumblema, marŝanta per longaj paŝoj sur seka neĝo, raslante per rozario.
 
 Sed alia ĝi estis en la ĉambro; ĝi estis la panjo, sidanta ĉe
 
@@ -2305,9 +2249,7 @@ juneco; sur iliaj vangoj, ĉirkaŭ la okuloj kaj lipoj vidiĝis olde-ca, malsana
 
 de simio; elsub la kovrilo etendiĝis la gambo: osto, envolvita
 
-en maldensan flavetan haŭton. Super la litoj altaj mortaj vandoj — tiaj vandoj, pensis Tina, troviĝas en malliberejoj, van-
-
-doj, sur kiuj estas skribita la sufero kaj la povreco de la homoj, kiuj al ili rigardis. ĉiuj suspiroj restis daŭre sur ili, ĉiuj pezaj pensoj restis tie; kaj kiam estas nokto kaj silento, tiam denove
+en maldensan flavetan haŭton. Super la litoj altaj mortaj vandoj — tiaj vandoj, pensis Tina, troviĝas en malliberejoj, vandoj, sur kiuj estas skribita la sufero kaj la povreco de la homoj, kiuj al ili rigardis. ĉiuj suspiroj restis daŭre sur ili, ĉiuj pezaj pensoj restis tie; kaj kiam estas nokto kaj silento, tiam denove
 
 aŭdiĝas la sopiroj, vekiĝas la malnova suferado kaj plendas
 
@@ -2352,9 +2294,7 @@ Estis antaŭ multe da tempo. ŝi grimpis sur la ŝtuparo, malrapide, ŝia malsan
 
 mano ŝi premis botelon kaj en la botelo troviĝis prunbrando.
 
-Ponardeto profundiĝis en ŝian vundon, ŝi ekkriis, Dio kompatu, la botelo troviĝis frakasita sur planko. En tiu momen-
-
-to la doloro ĉesis, ĉio ĉesis, kiel morto ĉio disfluis en ŝia kor-po. ŝi kaŝis sin ĉe la ŝtuparo kaj atendis ĝis la nokto. Kaj kiam krepuskiĝis, ŝi preĝis — ŝi pensis, nun venos, Dio scias de kie,
+Ponardeto profundiĝis en ŝian vundon, ŝi ekkriis, Dio kompatu, la botelo troviĝis frakasita sur planko. En tiu momento la doloro ĉesis, ĉio ĉesis, kiel morto ĉio disfluis en ŝia kor-po. ŝi kaŝis sin ĉe la ŝtuparo kaj atendis ĝis la nokto. Kaj kiam krepuskiĝis, ŝi preĝis — ŝi pensis, nun venos, Dio scias de kie,
 
 la kompata mano, venos probable la Dia anĝelo mem, kiel
 
@@ -2363,9 +2303,7 @@ okazis en la rakonto, kaj prenos ŝin kun si. Estis malvarme,
 
 jam anoncis sin la nokto. La koridoro estis senluma, nur ĉe la
 
-fenestro, kiu kun morna okulo rigardis sur la malvastan korton, troviĝis io blanka. Tio pli kaj pli lumis, ŝajnis, ke ĝi movi-
-
-ĝas, sendas signalojn. ŝi sentis angoron, ŝia kapo falis inter la genuojn, ŝia korpo skuiĝis. ŝi rampis al la pordo, ŝi aŭskultis,
+fenestro, kiu kun morna okulo rigardis sur la malvastan korton, troviĝis io blanka. Tio pli kaj pli lumis, ŝajnis, ke ĝi moviĝas, sendas signalojn. ŝi sentis angoron, ŝia kapo falis inter la genuojn, ŝia korpo skuiĝis. ŝi rampis al la pordo, ŝi aŭskultis,
 
 ŝia mano timeme puŝis sur la kln. La pordo malfermiĝis
 
@@ -2408,9 +2346,7 @@ la kaptuko rigardas afablaj okuloj. Plektitan korbon ŝi havas
 
 en sia mano, blanktuke kovritan, kaj en la korbo troviĝas
 
-kukoj; bele odoras, kvazaŭ el dolĉaĵejo. ŝi venas pli proksimen kaj rigardas kaj kliniĝas. ŝi malkovras la korbon kaj pre-
-
-nas el ĝi … ĉu ne venas ŝi de tie efektive? Io moviĝis, io montriĝis ĉe la muro, ĝi lulas, pendolas, sed ne alproksimiĝas …
+kukoj; bele odoras, kvazaŭ el dolĉaĵejo. ŝi venas pli proksimen kaj rigardas kaj kliniĝas. ŝi malkovras la korbon kaj prenas el ĝi … ĉu ne venas ŝi de tie efektive? Io moviĝis, io montriĝis ĉe la muro, ĝi lulas, pendolas, sed ne alproksimiĝas …
 
 Afabla oldulino, volvita en varman pelton, venu proksimen!
 
@@ -2459,9 +2395,7 @@ fenestroj, kvazaŭ mortoavidaj okuloj de malsanulo, mortanta
 
 sur la sterkamaso. Dio sciu, kiam tio okazis kaj en kiu mondo …
 
-Susuris ĉe la lito apud la fenestro; Manjo suspiris en dormo kaj svingis per sia mano. Tina ektremis pro frosto, ŝi kuŝi-
-
-ĝis kaj kovris sin ĝis la kolo. Tuj la kapkuseno denove fariĝis
+Susuris ĉe la lito apud la fenestro; Manjo suspiris en dormo kaj svingis per sia mano. Tina ektremis pro frosto, ŝi kuŝiĝis kaj kovris sin ĝis la kolo. Tuj la kapkuseno denove fariĝis
 
 varmega kaj malmola, pensoj venis, dormo ne estis …
 
@@ -2483,10 +2417,7 @@ gambojn nek sin mem, li ne rigardas antaŭen, ne rigardas
 
 reen, li estas gaje perdita kvazaŭ birdo en la aero, portata de
 
-la suda vento translanden; sed subite li vekiĝas, probable krepuskiĝis, eble la ĉielo nubiĝis; en lian koron falas peza pen-
-
-
-so, li rememoras pri si, pri sia trista vivo, pri sia malbela
+la suda vento translanden; sed subite li vekiĝas, probable krepuskiĝis, eble la ĉielo nubiĝis; en lian koron falas peza penso, li rememoras pri si, pri sia trista vivo, pri sia malbela
 
 pasinto, pri silenta estonto; li rigardas returnen — kaj jen, li
 
@@ -2553,9 +2484,7 @@ mortintoj kaj ilia tuta agado ŝajnis al ŝi abomena kaj ridinda.
 
 ŝiaj okuloj rigardis en alian direkton, aliloke promenis ŝiaj
 
-pensoj, kaj se ŝi parolis, ŝiaj vortoj estis strangaj kaj nekompreneblaj; ili venis el aliaj lokoj, elsub alia ĉielo. Kaj la mortintoj sentis, ke viva koro troviĝas inter ili … Tiel ili rigardis ŝin per malkontentaj rigardoj, ŝi ŝajnis al ili ridinda kaj abomena, apenaŭ en ili moviĝis kompato. ”Se ne plaĉas al vi, bon-
-
-volu foriri; iru eksteren, kie estas nudaj arboj kaj neĝo kaj kie estas homoj, kiuj havas malicajn okulojn kaj manojn danĝerajn kaj malicajn. Iru eksteren, kie estas la vivo, pereu!”
+pensoj, kaj se ŝi parolis, ŝiaj vortoj estis strangaj kaj nekompreneblaj; ili venis el aliaj lokoj, elsub alia ĉielo. Kaj la mortintoj sentis, ke viva koro troviĝas inter ili … Tiel ili rigardis ŝin per malkontentaj rigardoj, ŝi ŝajnis al ili ridinda kaj abomena, apenaŭ en ili moviĝis kompato. ”Se ne plaĉas al vi, bonvolu foriri; iru eksteren, kie estas nudaj arboj kaj neĝo kaj kie estas homoj, kiuj havas malicajn okulojn kaj manojn danĝerajn kaj malicajn. Iru eksteren, kie estas la vivo, pereu!”
 
 … Sed la anarkiisto ne konsideris tion; aŭdiĝis frapado
 
@@ -2670,9 +2599,7 @@ viva, fortega sopiro, ekĝermis en abunda riĉeco la revoj kiel
 
 floroj en sovaĝa ĝardeno … Sur la benko, sub la kaŝtanarbo,
 
-sidis fraŭlo kaj fraŭlino, kap-ĉe-kape, man-en-mane kaj silentis. Sed jen, la imago viviĝis! La okuloj, kiuj antaŭe reve rigardis en la sunplenan pejzaĝon tie sube, ekhavis ideon, ekfla-
-
-mis, timemaj, sopirantaj rigardoj serĉis unu la alian, ili sin
+sidis fraŭlo kaj fraŭlino, kap-ĉe-kape, man-en-mane kaj silentis. Sed jen, la imago viviĝis! La okuloj, kiuj antaŭe reve rigardis en la sunplenan pejzaĝon tie sube, ekhavis ideon, ekflamis, timemaj, sopirantaj rigardoj serĉis unu la alian, ili sin
 
 finfine trovis; la vangoj ruĝiĝis, la mano moviĝis, kuŝanta en
 
@@ -2688,10 +2615,7 @@ jam ĝi tuŝis ŝian varmegan vangon; kaj ŝi emis klini la kapon,
 
 emis premi al ĝi sian frunton, lipojn, ŝi premus ĝin al sia brusto …
 
-Fratulino Cecilia staris ĉe la pordo, ŝiaj okuloj estis seriozaj kaj tristaj; en la koridoro eksonis, la gastoj adiaŭis. ŝi haltis, transfrunte glitkuris ombro de la vivo, kiu pasis. ŝi rigar-
-
-
-dis al Tina kaj antaŭsentis, ke la vivo etendis sian teruran
+Fratulino Cecilia staris ĉe la pordo, ŝiaj okuloj estis seriozaj kaj tristaj; en la koridoro eksonis, la gastoj adiaŭis. ŝi haltis, transfrunte glitkuris ombro de la vivo, kiu pasis. ŝi rigardis al Tina kaj antaŭsentis, ke la vivo etendis sian teruran
 
 manon por kapti ŝin. Ankaŭ Manjo rimarkis tiun manon kaj
 
@@ -2701,9 +2625,7 @@ kontraŭ la fenestro …
 
 Tina kiel en spegulo vidis sin mem kaj sian vivon. Tuj kiam
 
-iomete komencis brili la suno kaj nur pretere pasis la printempo, kaj jam ĉio en ŝi maturiĝis, ŝia koro sentis ĉion kaj ŝiaj okuloj vidis ĉion. Li venis foje kun siaj fratinoj kaj kun ili venis juna knabino; per unu sola rigardo Tina mezuris ŝian kor-
-
-pon, ŝian vizaĝon, ŝian veston kaj vidis, ke ŝi estas bela virino; ŝia vizaĝo estis plena de lumo kaj ĝojo, ŝia korpo kreskis
+iomete komencis brili la suno kaj nur pretere pasis la printempo, kaj jam ĉio en ŝi maturiĝis, ŝia koro sentis ĉion kaj ŝiaj okuloj vidis ĉion. Li venis foje kun siaj fratinoj kaj kun ili venis juna knabino; per unu sola rigardo Tina mezuris ŝian korpon, ŝian vizaĝon, ŝian veston kaj vidis, ke ŝi estas bela virino; ŝia vizaĝo estis plena de lumo kaj ĝojo, ŝia korpo kreskis
 
 en abunda juneco sub la mallarĝa, streĉita vesto … Tiam li ne
 
@@ -2721,9 +2643,7 @@ pekeca vekiĝis en ŝi. ŝi palpis per siaj manoj sian korpon,
 
 siajn povrajn, maldikajn, strange torditajn kaj kuntiritajn
 
-gambojn, la koksojn, la apenaŭ burĝonitajn mamojn. ŝi ekhavis emon sin grati, per tranĉilo tranĉi tiujn de Dio damni-
-
-tajn gambojn, mamojn, ankoraŭ duone infanajn, perdiĝintaj
+gambojn, la koksojn, la apenaŭ burĝonitajn mamojn. ŝi ekhavis emon sin grati, per tranĉilo tranĉi tiujn de Dio damnitajn gambojn, mamojn, ankoraŭ duone infanajn, perdiĝintaj
 
 sub la bluzo, sub la antaŭtuko, sur la vizaĝo, kiu estis kruda
 
@@ -2733,9 +2653,7 @@ La mortejo estas eterna. Jes, ekstere troviĝas la vivo, kie ne
 
 ekzistas tiuj altaj mallarĝaj ŝtuparoj, malhela korto, ĉirkaŭe
 
-tute masonita, sed troviĝas ĝardenoj kaj herbejoj, jes kaŝtanarboj, benko sub la arbo, kie sidas fraŭlo kaj fraŭlino man-en-
-
-mane, kap-ĉe-kape. Sed la pordo tien estas ŝlosita por ĉiam.
+tute masonita, sed troviĝas ĝardenoj kaj herbejoj, jes kaŝtanarboj, benko sub la arbo, kie sidas fraŭlo kaj fraŭlino man-enmane, kap-ĉe-kape. Sed la pordo tien estas ŝlosita por ĉiam.
 
 
 ŝi estis preta genuiĝi antaŭ la granda fera pordo, kripla kaj
@@ -2754,9 +2672,7 @@ manoj, skui la feran pordegon, sed ĝi neniam malfermiĝus.
 
 Kondamnita por ĉiam, la mortejo estas eterna!
 
-ŝi fosis ungojn en sian karnon, ekĝemis, kaj ŝia ĝemo similis al kontrolita krio … Manjo moviĝis en la lito, ion nekom-
-
-preneblan murmuris, aŭdis en sia dormo krion kaj tuj ŝajnis
+ŝi fosis ungojn en sian karnon, ekĝemis, kaj ŝia ĝemo similis al kontrolita krio … Manjo moviĝis en la lito, ion nekompreneblan murmuris, aŭdis en sia dormo krion kaj tuj ŝajnis
 
 al ŝi, ke ŝi troviĝas en la hospitalo kiel foje, ke ŝi kuŝas tie kiel nuda infano, en kies karnon oni tranĉas per akra tranĉilo …
 
@@ -2907,9 +2823,7 @@ fine ŝia rigardo haltis ĉe la pantofloj.
 
 ”Do aĉetu al mi aliajn … Kial vi sekve venis?”
 
-”ĉu viaj gamboj ne pliboniĝis?” La damo turnis sin al fratulino Cecilia: ”Kio do pri la gamboj? ĉu ili neniam pliboni-
-
-ĝos? Kion diras la kuracisto?”
+”ĉu viaj gamboj ne pliboniĝis?” La damo turnis sin al fratulino Cecilia: ”Kio do pri la gamboj? ĉu ili neniam pliboniĝos? Kion diras la kuracisto?”
 
 De ĉiuj litoj malbonhumoraj okuloj sin turnis al la damo.
 
@@ -2938,9 +2852,7 @@ pordo post la sinjoro, post la damo, ŝiaj ruĝaj lipoj malestime
 
 ŝveliĝis, ŝiaj brovoj kunpremiĝis.
 
-ŝi vidis hejmon, kiu estis bela, vere pli bela ol tiu ĉi granda ĉambro kun nudaj vandoj kaj dekkvar litoj. Tie sur la van-
-
-doj troviĝis buntaj tapetoj, bildoj en oraj kadroj pendis ĉirkaŭe. Sur la planko kuŝis tapiŝoj kaj oni sidis sur larĝaj, rem-
+ŝi vidis hejmon, kiu estis bela, vere pli bela ol tiu ĉi granda ĉambro kun nudaj vandoj kaj dekkvar litoj. Tie sur la vandoj troviĝis buntaj tapetoj, bildoj en oraj kadroj pendis ĉirkaŭe. Sur la planko kuŝis tapiŝoj kaj oni sidis sur larĝaj, rem-
 
 buritaj seĝoj, oni kuŝis sur molaj sofoj kaj kvieta dormiga
 
@@ -3116,9 +3028,7 @@ okuloj, eksonis surstrate muziko kaj la patrino rapide paŝis al
 
 la fenestro …
 
-En la tempo de kristnasko kaj de pasko ili venis, sed Aloiza ne volis iri kun ili; se oni volus ŝin kunirigi perforte, ŝi kro-
-
-ĉus sin al la lito per ambaŭ manoj, ŝi mordus per siaj fortaj
+En la tempo de kristnasko kaj de pasko ili venis, sed Aloiza ne volis iri kun ili; se oni volus ŝin kunirigi perforte, ŝi kroĉus sin al la lito per ambaŭ manoj, ŝi mordus per siaj fortaj
 
 dentoj kaj ŝi batus ĉirkaŭ si per siaj pugnoj. Okaze de festotagoj ŝi ricevis kukojn kaj dolĉaĵojn, oranĝojn, paskoovojn; ŝi
 
@@ -3147,9 +3057,7 @@ invitis …
 
 Sed la hejmo de Brigita ne estis bela. i troviĝis tie ie en la
 
-antaŭurbo, kie la domoj, apenaŭ finmasonitaj, jam estas malnovaj kaj splenaj. Ili loĝis en la teretaĝo, en du humidaj ĉam-
-
-broj, kie ĉio estis malhela, frida, malafabla. Nur proksime al
+antaŭurbo, kie la domoj, apenaŭ finmasonitaj, jam estas malnovaj kaj splenaj. Ili loĝis en la teretaĝo, en du humidaj ĉambroj, kie ĉio estis malhela, frida, malafabla. Nur proksime al
 
 vespero ekbrilis iomete da suno, sed ĝi tuj malaperis malantaŭ la alta tegmento, ja la korto estis malvasta kaj ĉiuflanke
 
@@ -3161,9 +3069,7 @@ vespere por dormi, sed antaŭ ol ili endormiĝis, ili ludis kartojn, ili laŭte 
 
 vunditan per tranĉilo. Kvin viroj estis, ĉiuj laboristoj; unu el
 
-ili havis kun si amatinon kaj infanon, sed la infano estis malsana kaj baldaŭ mortis. La patrino de Brigita estis bela kaj for-
-
-tika virino; ŝi ne laboris multe; ŝi sidis ĉe la tablo kaj gaje
+ili havis kun si amatinon kaj infanon, sed la infano estis malsana kaj baldaŭ mortis. La patrino de Brigita estis bela kaj fortika virino; ŝi ne laboris multe; ŝi sidis ĉe la tablo kaj gaje
 
 interparolis, posttagmeze ŝi dormis. La patro estis magra, palhaŭta kaj timema, li paŝis kun klinita kapo kaj malmulte
 
@@ -3280,9 +3186,7 @@ frato, li estas dekovrita kaj ŝvitoplena, lia duonaperta buŝo
 
 haste malfacile spiras; nun li ekĝemis, li ekscitiĝis en la dormo. ĉe la tablo sidas la patrino kaj kudras, ŝia kapo kliniĝas
 
-profunde; ŝia mano moviĝas rapide, la kudrilo enpikas egalritme, senĉese. Sed nun haltis la mano, la okuloj streĉe rigar-
-
-das kaj nenion vidas, trankvile gutas larmoj senĉese, jam ili
+profunde; ŝia mano moviĝas rapide, la kudrilo enpikas egalritme, senĉese. Sed nun haltis la mano, la okuloj streĉe rigardas kaj nenion vidas, trankvile gutas larmoj senĉese, jam ili
 
 fosis du sulkojn sur ŝiaj vangoj … Malproksime tio ĉi estis, ne
 
@@ -3295,9 +3199,7 @@ Dio nur scias de kie, venus la sonoj de la vunditoj, perditoj …
 
 Sed antaŭ tio foje hejme estis gaje kaj feste. Venis al ili juna
 
-kaj bele vestita viro; gaja li estis ĉiam kaj laŭtvoĉa, primavero venis kun li en la domon. La patrino tute ŝanĝiĝis; ŝiaj oku-
-
-loj ridis kiel antaŭe neniam, ŝi vestis sin bele, hejme ŝi portis belajn ŝuetojn kun maŝo, puntan antaŭtukon, kaj kiam ŝi foriris dehejme kaj ŝin akompanis la juna sinjoro, ŝi portis surkape ĉapelon kun floraj kaj silkaj rubandoj, sur la manoj ŝi
+kaj bele vestita viro; gaja li estis ĉiam kaj laŭtvoĉa, primavero venis kun li en la domon. La patrino tute ŝanĝiĝis; ŝiaj okuloj ridis kiel antaŭe neniam, ŝi vestis sin bele, hejme ŝi portis belajn ŝuetojn kun maŝo, puntan antaŭtukon, kaj kiam ŝi foriris dehejme kaj ŝin akompanis la juna sinjoro, ŝi portis surkape ĉapelon kun floraj kaj silkaj rubandoj, sur la manoj ŝi
 
 portis gantojn, ĉirkaŭ sia manradiko ŝi portis orumitan braceleton. En dimanĉaj vesperoj staris vinboteloj sur la tablo kaj
 
@@ -3346,9 +3248,7 @@ pasko — kvazaŭ tio jam estus morgaŭ, ŝajnas al mi. Poste ni
 
 ne restos plu ĉi tie, Manjo. Ni transloĝiĝos en alian loĝejon,
 
-ni aranĝos al ni tute novan meblaron. Mi jam scias, kiel aranĝi al ni loĝejon, mi jam ĉion bone pripensis … ” Kaj la patri-
-
-no rakontis, kiamaniere ŝi planas aranĝi la loĝejon. ĉion ŝi
+ni aranĝos al ni tute novan meblaron. Mi jam scias, kiel aranĝi al ni loĝejon, mi jam ĉion bone pripensis … ” Kaj la patrino rakontis, kiamaniere ŝi planas aranĝi la loĝejon. ĉion ŝi
 
 jam vidis tiel klare antaŭ si, kvazaŭ ŝi jam promenus en bele
 
@@ -3370,9 +3270,7 @@ akompanis lin kaj kiam ŝi revenis, ŝi daŭre ploris; ankaŭ Manjo estis plena 
 
 skribi; sed neniam li skribis kaj neniam li revenis. La unuan
 
-nokton post lia adiaŭo la patrino laboris ĉe la tablo; ŝiaj larmoj glitis silente, ŝi eĉ ne eksopiris. Sed subite ŝi ploris laŭ-
-
-te. ”Neniam plu li venos, neniam plu!” — Kaj vere li ne venis.
+nokton post lia adiaŭo la patrino laboris ĉe la tablo; ŝiaj larmoj glitis silente, ŝi eĉ ne eksopiris. Sed subite ŝi ploris laŭte. ”Neniam plu li venos, neniam plu!” — Kaj vere li ne venis.
 
 La patrino malĝojiĝis, sed en sia koro ŝi ĉiam pensis, ke li
 
@@ -3445,9 +3343,7 @@ en la gajan eternon. Ili estis fieraj kaj rigardis venkkonscie,
 
 kiuj sciis, ke ili troviĝas en Li kaj ke ili fariĝis parto de Li, ĉar ili estis skurĝitaj kaj per dornkrono kronitaj …
 
-Tiel ili festis sian feston, kiam la Homo komencis sian glorhavan vojon. Ne ekzistis en tiu nokto povra koro, kiu ne ek-
-
-tremetus gaje; apenaŭ ĝi komprenis la ĝojon, kiu ŝaŭmleviĝis
+Tiel ili festis sian feston, kiam la Homo komencis sian glorhavan vojon. Ne ekzistis en tiu nokto povra koro, kiu ne ektremetus gaje; apenaŭ ĝi komprenis la ĝojon, kiu ŝaŭmleviĝis
 
 ĝispinten; apenaŭ ekkonsciis la malrespektito kaj la malakceptito kaj al ĉiu el ili estis kvazaŭ en sonĝoj, kiam li aŭdis la
 
@@ -3477,9 +3373,7 @@ La kripo jam estis preparita. Antaŭ ĝi brulis kandelo en
 
 ruĝa glaso, sed sur la kripo mem kaj super ĝi troviĝis etaj
 
-buntaj kandeletoj, brulantaj per sveltaj altaj flamoj. La orkolora anĝelo, pendanta de la plafono, brilis en stranga flirt-
-
-anta kaj tremetanta lumo kaj brilis ankaŭ la granda stelo,
+buntaj kandeletoj, brulantaj per sveltaj altaj flamoj. La orkolora anĝelo, pendanta de la plafono, brilis en stranga flirtanta kaj tremetanta lumo kaj brilis ankaŭ la granda stelo,
 
 troviĝanta super la betlehema stalo.
 
@@ -3521,9 +3415,7 @@ granda distanco, estis kiel la sono de tiuj sonĝoj, kiuj venis el la ĉielo; se
 
 ili vekiĝis. Fratulino Cecilia faris lumon; ili rapide sin vestis, ankoraŭ duondorme kaj silente, poste la procesio ekmarŝis al
 
-la kapelo tra la longa kaj malhela koridoro. Lace, peze spirante, senvorte serpentis la nokta procesio, kelkie ekbrilis dor-
-
-mema lampeto, lumigante povrajn etajn korpojn, malakceptitajn, kondamnitajn; kaj el tiuj etaj vizaĝoj, tro frue maturaj, jam sulkigitaj, rigardis okuloj, plenaj de gaja atendado, plenaj de rekono. Jam sereniĝis fore: tie estis la lumo kaj Kristo
+la kapelo tra la longa kaj malhela koridoro. Lace, peze spirante, senvorte serpentis la nokta procesio, kelkie ekbrilis dormema lampeto, lumigante povrajn etajn korpojn, malakceptitajn, kondamnitajn; kaj el tiuj etaj vizaĝoj, tro frue maturaj, jam sulkigitaj, rigardis okuloj, plenaj de gaja atendado, plenaj de rekono. Jam sereniĝis fore: tie estis la lumo kaj Kristo
 
 estis tie, al kiu ili marŝis …
 
@@ -3541,9 +3433,7 @@ ekstera neĝo, de la ĉielo, sennuba kaj senkolora, plena de
 
 blankaj steloj. Baldaŭ eksilentis en la koridoro, malproksime
 
-jam pasis la procesio, nur el granda distanco plu aŭdiĝis tintado de arĝentaj sonoriletoj, aŭdiĝis obtuzaj kristnaskaj kan-
-
-toj. Dolĉa kaj mistera zumo venis kvazaŭ el katakomboj, el
+jam pasis la procesio, nur el granda distanco plu aŭdiĝis tintado de arĝentaj sonoriletoj, aŭdiĝis obtuzaj kristnaskaj kantoj. Dolĉa kaj mistera zumo venis kvazaŭ el katakomboj, el
 
 subteraj, belege lumigitaj temploj, en kiuj blanke vestitaj virgulinoj kantas gloron al la nove naskita Savanto …
 
@@ -3580,17 +3470,13 @@ prenas la sanktan hostion. La patrina sango troviĝas en tiu ĉi
 
 pano …”
 
-Hejme, nature, ne troviĝas kripo, same ne kristnaska arbeto, ne lumoj, ne ĝojo. Nur infanoj troviĝas en la domo, la pat-
-
-ro sidas en gastejo, la patrino vagadas, Dio scias, kie. Kaj la infanoj kunpremiĝis en angulo, ili ne sentas timon, ili babilas
+Hejme, nature, ne troviĝas kripo, same ne kristnaska arbeto, ne lumoj, ne ĝojo. Nur infanoj troviĝas en la domo, la patro sidas en gastejo, la patrino vagadas, Dio scias, kie. Kaj la infanoj kunpremiĝis en angulo, ili ne sentas timon, ili babilas
 
 pri kristnasko kaj pri kukoj, pri kripo kaj kristnaska arbeto.
 
 Kvazaŭ ili ne vidus, kiel ekstere jam brilas, kiel ĉie bruliĝas
 
-ĉiaspecaj lumoj, kiel jam aŭdiĝas kantoj de oriento ĝis okcidento. Ili skuiĝas de frosto, sed la okuloj rigardas ien mal-
-
-proksimen, varme estas en la animoj, kiuj revas. Horoj pasas,
+ĉiaspecaj lumoj, kiel jam aŭdiĝas kantoj de oriento ĝis okcidento. Ili skuiĝas de frosto, sed la okuloj rigardas ien malproksimen, varme estas en la animoj, kiuj revas. Horoj pasas,
 
 mallumo estas, infanoj atendas la patrinon kaj ili sentas varmon pro ĝoja atendado. Kie vagadas la patrino, kiu estus
 
@@ -3753,9 +3639,7 @@ patro, ŝi emis premi lin al si, iamaniere malpli grandan kaj pli
 
 povran, ŝi nutrus lin, la laman, ŝi rakontus al li belajn fabelojn kaj ŝi endormigus lin …
 
-Venis la patrino de Manjo kaj kunportis envolvitan donacon en ambaŭ siaj manoj. Ekridetis Manjo, vidanta la paka-
-
-ĵon. Bonaj kaj dolĉaj aĵoj troviĝis ene, estis en ordo, ke la patrino ilin kunportis kaj estis dece fari tiel. Sed sur la vizaĝo de la patrino, en ŝiaj maltrankvilaj okuloj, legiĝis ŝia vivo. Venis ŝi de tie, kie regas frosto kaj vento; sed ŝi pensis senĉese:
+Venis la patrino de Manjo kaj kunportis envolvitan donacon en ambaŭ siaj manoj. Ekridetis Manjo, vidanta la pakaĵon. Bonaj kaj dolĉaj aĵoj troviĝis ene, estis en ordo, ke la patrino ilin kunportis kaj estis dece fari tiel. Sed sur la vizaĝo de la patrino, en ŝiaj maltrankvilaj okuloj, legiĝis ŝia vivo. Venis ŝi de tie, kie regas frosto kaj vento; sed ŝi pensis senĉese:
 
 ”Kion mi kunportu por la infano, povra, malsana?” ŝi zorgegis kaj laboris, probable dum la tuta nokto, la lampo brulis
 
@@ -3785,24 +3669,18 @@ kaj venis al mi …” La patro gapis, liaj genuoj tremetis kiel
 
 vergeto kaj li surgenuis apud ŝia lito …
 
-Senĉese ili venadis, longa procesio ili estis. Ili venis al Paŭla, la juda knabino, estante vestitaj feste, envolvitaj en var-
-
-majn peltojn. Sur iliaj vizaĝoj, en iliaj vortoj, mem en la spiro de iliaj brustoj, en freŝa aero, spiranta el iliaj vestoj, ili kun-89
+Senĉese ili venadis, longa procesio ili estis. Ili venis al Paŭla, la juda knabino, estante vestitaj feste, envolvitaj en varmajn peltojn. Sur iliaj vizaĝoj, en iliaj vortoj, mem en la spiro de iliaj brustoj, en freŝa aero, spiranta el iliaj vestoj, ili kun-89
 
 
 portis la spiron de vivo, la vivon, kiu ekzistas tie ekstere kaj
 
-en ili mem, tedan kaj malican, kiun ili nun maskis en karnevalan surtuton de etaj kaj malpuraj gajaĵoj, de eta kaj subni-
-
-vela feliĉo, por ne devi rigardi ĝian abomenan kaj teruran
+en ili mem, tedan kaj malican, kiun ili nun maskis en karnevalan surtuton de etaj kaj malpuraj gajaĵoj, de eta kaj subnivela feliĉo, por ne devi rigardi ĝian abomenan kaj teruran
 
 nudecon, por ne perei de angoro. Ili venis kiel malpura homo
 
 en templon, kiel almozulo en burĝan salonon. En ilia koro
 
-tamen, de zorgoj turmentita, de la ĉiutaga negocado malpurigita, troviĝis mizerikordo, tiel ridinda, senkonscie men-
-
-soga, kiel estas mensoga la mizerikordo de la paŝtistoj almozuloj al la novnaskita Savanto …
+tamen, de zorgoj turmentita, de la ĉiutaga negocado malpurigita, troviĝis mizerikordo, tiel ridinda, senkonscie mensoga, kiel estas mensoga la mizerikordo de la paŝtistoj almozuloj al la novnaskita Savanto …
 
 Ili venis al Aloiza kaj Aloiza ilin salutis per sia gajega rido.
 
@@ -3851,9 +3729,7 @@ La sankta tago estis, naskiĝis la Savanto. Kaj okazis io mirinda. En la stalo d
 
 de ĉiuj trezoroj mastro. Kaj al li venis en longvica procesio, de ĉiuj direktoj, paŝtistoj, kabanuloj, servistoj, ŝarĝitaj per pekoj kaj per pezo de la vivo, kaj ili kunportis por li donacojn, al la mastro de ĉiuj trezoroj. Venis ankaŭ tri reĝoj el orienta lando riverenci antaŭ li, dum li kuŝis en la betlehema stalo en sia
 
-kripo. Vidis ili stelon kaj ili eksopiris — granda, apenaŭ konscia, duone komprenita sopiro leviĝis kiel suda vento kaj ek-
-
-ondis sur la tuta Dia tero.
+kripo. Vidis ili stelon kaj ili eksopiris — granda, apenaŭ konscia, duone komprenita sopiro leviĝis kiel suda vento kaj ekondis sur la tuta Dia tero.
 
 
 VIII
@@ -3884,9 +3760,7 @@ kaj solena, Antonia ektimis. Legis ŝi en tiu voĉo silentajn pensojn kaj eksent
 
 solena voĉo.
 
-Proksimiĝis paŝoj kaj Antonia retiriĝis de la fenestro angulen kaj premiĝis ĉe la muro. Konis ŝi la paŝojn proksimi-
-
-ĝantajn.
+Proksimiĝis paŝoj kaj Antonia retiriĝis de la fenestro angulen kaj premiĝis ĉe la muro. Konis ŝi la paŝojn proksimiĝantajn.
 
 ”Venis la patro, Antonia, por ke vi iru kun li!”
 
@@ -3911,9 +3785,7 @@ malforta kaj malsana.
 
 Rememoris ŝi pri lumoj el malproksima pasinto — brilis
 
-kiel la vivo, estinta iam, en duone forgesita pasinto, kaj estonta iam, ĉar la koro sopiras al ĝi. Rememoris ŝi ankaŭ pri viza-
-
-ĝoj el tiu tempo, neklare, unu similis al la alia; unu sola vizaĝo distingiĝis, tiel mola kaj amoplena, kiel la voĉo de fratulino
+kiel la vivo, estinta iam, en duone forgesita pasinto, kaj estonta iam, ĉar la koro sopiras al ĝi. Rememoris ŝi ankaŭ pri vizaĝoj el tiu tempo, neklare, unu similis al la alia; unu sola vizaĝo distingiĝis, tiel mola kaj amoplena, kiel la voĉo de fratulino
 
 Cecilia, kiam ŝi rakontis fabelojn. Sed la patrino mortis — en
 
@@ -3935,9 +3807,7 @@ foje, en duone forgesita pasinto kaj estos ĝi iam …
 
 Sed meze de ĉio ĉi estas mallumo, estas la vivo, estas la
 
-hejmo. Venis ŝi el sunplena regiono en la valon, kie regas krepusko, kie en tiu krepusko vivas homoj, ĉiuj malicaj kaj mal-
-
-puraj. Sed venas la tempo, kiam ŝi reiros al sia sunplena loko,
+hejmo. Venis ŝi el sunplena regiono en la valon, kie regas krepusko, kie en tiu krepusko vivas homoj, ĉiuj malicaj kaj malpuraj. Sed venas la tempo, kiam ŝi reiros al sia sunplena loko,
 
 kiu ŝin salutis el malproksimo, kiam ŝi staris ĉe la fenestro kaj la suno brilis …
 
@@ -3950,9 +3820,7 @@ afabla, glata kaj mola, speciale, kiam li parolis kun virinoj.
 
 Tiam li ankaŭ ridis, per eta hi-hi-eca ridado, kiun Antonia
 
-timis, sen scii, kial. ”Sinjoro konsulisto” oni titolis la patron kaj tiu ”konsulisto” sonis ĉiam tiel timeme kaj peteme, la longa ”iii” tremetis kaj meandris, jes, verdire surgenuis kaj klinis sian humilan dorson … La patro vere estis eminenta sin-
-
-joro, havanta la rajton disdoni gracojn kaj afablojn. Nur malmultaj gastoj estis, antaŭ kiuj kliniĝus li mem — kaj tiam tre-
+timis, sen scii, kial. ”Sinjoro konsulisto” oni titolis la patron kaj tiu ”konsulisto” sonis ĉiam tiel timeme kaj peteme, la longa ”iii” tremetis kaj meandris, jes, verdire surgenuis kaj klinis sian humilan dorson … La patro vere estis eminenta sinjoro, havanta la rajton disdoni gracojn kaj afablojn. Nur malmultaj gastoj estis, antaŭ kiuj kliniĝus li mem — kaj tiam tre-
 
 metis kaj meandris ankaŭ lia voĉo mem, same humile kaj
 
@@ -4070,9 +3938,7 @@ siajn gambojn al ŝiaj. Antonia sentis, ke la amo de Lucia iĝis
 
 pli kaj pli arda kaj sovaĝe senbrida. ŝi ne rakontis plu, nur
 
-tute ŝi brulis kaj tremetis, dum ili estis kune, ne dirante vortojn. Somere estis, arda suno brilis ekstere kaj Lucia kurte-
-
-nombrigis la fenestron. ŝi premis sin ĉirkaŭbrake al Antonia
+tute ŝi brulis kaj tremetis, dum ili estis kune, ne dirante vortojn. Somere estis, arda suno brilis ekstere kaj Lucia kurtenombrigis la fenestron. ŝi premis sin ĉirkaŭbrake al Antonia
 
 kaj petis: ”Varme estas, Antonia, demetu viajn vestojn!” Antonia sentis kompaton pri ŝi, ja ŝia voĉo tremetis kaj ŝajnis tiel timema. ”Senvestigu vin mem, tiel estas pli bele … por ke mi
 
@@ -4134,9 +4000,7 @@ voĉo kaj ŝi kompatis pri Maria. Sed Lucia estis senkonsidera.
 
 emas fari plu!” ŝi parolis pli kaj pli laŭte, same kiel ŝia patro, kiam li kriis: ”Vi finis vian aferon! Marŝ’! Marŝ’!” —”Nur vian
 
-manon al mi donu, Lucia, kisu min ankoraŭ unufoje!” —”Neniam plu!” — Antonia teruriĝis, de tiu momento ŝi timis an-
-
-taŭ Lucia kaj ne plu ŝi agrable fartis en ŝia ĉirkaŭpreno. Maria malrapide paŝis kontraŭ la pordo kaj Antonia sentis, kva-
+manon al mi donu, Lucia, kisu min ankoraŭ unufoje!” —”Neniam plu!” — Antonia teruriĝis, de tiu momento ŝi timis antaŭ Lucia kaj ne plu ŝi agrable fartis en ŝia ĉirkaŭpreno. Maria malrapide paŝis kontraŭ la pordo kaj Antonia sentis, kva-
 
 zaŭ ŝi vidus, kiel ŝi turnas sin sojle kaj ankoraŭfoje alrigardas per sia longdaŭra peta rigardo. ”Eble ŝi nur ŝercis; ŝi ekridos
 
@@ -4210,9 +4074,7 @@ deksesjara knabeto!” — La patrino frapfermis la pordon kaj
 
 la patro komencis ridi …
 
-Venadis kiel gasto amiko de la patro. Kiam li venis unuafoje, li rimarkis la ĉeeston de Antonia; li paŝis al ŝi kaj kare-
-
-sis ŝin vange; lia mano estis glata kaj malvarma kiel fiŝo. ”Antonia, kompatinda!” li diris, sed ankaŭ lia voĉo estis glata,
+Venadis kiel gasto amiko de la patro. Kiam li venis unuafoje, li rimarkis la ĉeeston de Antonia; li paŝis al ŝi kaj karesis ŝin vange; lia mano estis glata kaj malvarma kiel fiŝo. ”Antonia, kompatinda!” li diris, sed ankaŭ lia voĉo estis glata,
 
 glita kiel fiŝo. Poste li venis ofte, eĉ se la patro ne estis hejme.
 
@@ -4352,9 +4214,7 @@ pri la hejmo, pri najbaroj, pri tuta tiu malproksima mondo;
 ĉio, pri kio ŝi parolis, estis trista kaj malgrandformata kaj
 
 
-ridinda, tiel ke Manjo ne aŭskultis atente kaj nur fojfoje ridetis, kvazaŭ kompate. Apenaŭ ŝi konsciis, ke temas pri kompa-
-
-to; prenis ŝi foje la manon de la patrino kaj ĝin premis per
+ridinda, tiel ke Manjo ne aŭskultis atente kaj nur fojfoje ridetis, kvazaŭ kompate. Apenaŭ ŝi konsciis, ke temas pri kompato; prenis ŝi foje la manon de la patrino kaj ĝin premis per
 
 ambaŭ siaj maldikaj ostecaj manoj, tirante la patrinon al si —
 
@@ -4384,9 +4244,7 @@ Manjo ekmiris; nur iomete ŝi ridetis kaj skuis sian kapon,
 
 ĉar la haroj daŭre falis sur ŝian frunton kaj tiklis ŝiajn vangojn. Vidis ŝi la patrinon kaj pensis, kial glitas larmoj sur ŝiaj vangoj; sed jen, pro ŝi ili glitas! …
 
-La patrino ploris, sed Manjo ne estis trista kaj ŝi ne suferis. Kio estas sufero? Tie malproksime ĝi estas, ekstere, pro-
-
-funde el la valo ĝi zumas. Foje ŝi ĝemspiris, turniĝante en la
+La patrino ploris, sed Manjo ne estis trista kaj ŝi ne suferis. Kio estas sufero? Tie malproksime ĝi estas, ekstere, profunde el la valo ĝi zumas. Foje ŝi ĝemspiris, turniĝante en la
 
 lito, sed ŝi mem ne aŭdis sian ĝemspiron kaj ne sentis ĝin. ŝi
 
@@ -4399,9 +4257,7 @@ emis rigardi. Venis la patrino; Manjo aŭdis ŝiajn paŝojn, sed
 
 ŝi ne levis la palpebrojn. Kaj kiam la patrino paŝis al la lito, ŝi ekploris laŭte. ”Manjo! Manjo!” Kial do ploras la patrino?
 
-Malfermis ŝi iom post iom siajn okulojn, ŝi ekridis kaj etendis la manon. ”ĉu vi ankoraŭ konas min, Manjo?” Kiel infa-
-
-naspekta estas la patrino! Kiel infana vizaĝo estas ŝia vizaĝo,
+Malfermis ŝi iom post iom siajn okulojn, ŝi ekridis kaj etendis la manon. ”ĉu vi ankoraŭ konas min, Manjo?” Kiel infanaspekta estas la patrino! Kiel infana vizaĝo estas ŝia vizaĝo,
 
 plena de larmoj kaj timiĝinta. Kial ŝi ne konus la patrinon?
 
@@ -4434,9 +4290,7 @@ post tio, kiam ŝi venis, ŝi rimarkis ĝin kaj rapide alkutimiĝis,
 kvazaŭ temus pri amikino, najbarino. Jes, en la ĉambro ĝi
 
 
-estis, olda estiminda panjo, paŝante silente kiel fratulino Cecilia, ĝi paŝis jen al tiu, jen al jena lito kaj ĝia vizaĝo estis afabla. Sidis ĝi dumnokte en la angulo, sur la malalta seĝo, kal-
-
-kulante globetojn de sia rozario kaj dormetis … ĉiuj sciis, ke
+estis, olda estiminda panjo, paŝante silente kiel fratulino Cecilia, ĝi paŝis jen al tiu, jen al jena lito kaj ĝia vizaĝo estis afabla. Sidis ĝi dumnokte en la angulo, sur la malalta seĝo, kalkulante globetojn de sia rozario kaj dormetis … ĉiuj sciis, ke
 
 ĝi troviĝas en la ĉambro kaj ne atentis pri ĝi, ankaŭ ili malofte pri ĝi parolis, ĉar ili nek antaŭ ĝi sentis timon, nek amon. Tie
 
@@ -4456,9 +4310,7 @@ siajn vundojn, ŝi palpe tuŝis sian malsanan korpon plorante
 
 … En tiu tempo la vizaĝo de Morto estis pli fremda kaj pli
 
-terura ol post tio, ne ankoraŭ ĝi estis afabla oldulino, enhejmiĝinta en la ĉambro — sed en tiu vespero ĝi vokis ŝin. Tris-
-
-ta ŝi estis kaj ŝi ne komprenis kaj ankaŭ ne pensis pri tio, de
+terura ol post tio, ne ankoraŭ ĝi estis afabla oldulino, enhejmiĝinta en la ĉambro — sed en tiu vespero ĝi vokis ŝin. Trista ŝi estis kaj ŝi ne komprenis kaj ankaŭ ne pensis pri tio, de
 
 kie venas la tristo …
 
@@ -4516,9 +4368,7 @@ domoj, tra polvoplena urbo. Adiaŭ, polvoplena urbo, adiaŭ
 
 sinjorino grafino! Estu laŭdata Jesuo Kristo! … Jen ek en fervojvagonojn; jam hurlas la trajno, jam ekkrakis, skuiĝis la
 
-vagono … Adiaŭ, urbo, adiaŭ valo, adiaŭ vivo! La trajno skandas, egalritme, obtuze, estas frapado kiel tiktakado de nevi-
-
-debla giganta horloĝo. Ek al fenestro, infanoj! Jen ekstraordinare granda urbo tie sube, kun sennombre multaj sveltaj al-
+vagono … Adiaŭ, urbo, adiaŭ valo, adiaŭ vivo! La trajno skandas, egalritme, obtuze, estas frapado kiel tiktakado de nevidebla giganta horloĝo. Ek al fenestro, infanoj! Jen ekstraordinare granda urbo tie sube, kun sennombre multaj sveltaj al-
 
 taj fabrikkamentuboj — la urbo estis kaj jam pasis, ĝi sinkis.
 
@@ -4552,9 +4402,7 @@ En iliaj koroj estis firma kredo, atendanta realiĝon. Kiam ili
 
 dumvespere flustris, sonĝis kun vaste apertaj okuloj, strangaj,
 
-helaj kaj dolĉaj fabeloj transplektis la someran hejmon, troviĝinta sub la vera suno, meze de la vasta ĝardeno. Noktpro-
-
-funde ili flustris pri la fabelo, kiu efektiviĝas, sonĝis ili dum-dorme ĝis la mateno pri mirinda verdkreskaĵo, altaj arboj,
+helaj kaj dolĉaj fabeloj transplektis la someran hejmon, troviĝinta sub la vera suno, meze de la vasta ĝardeno. Noktprofunde ili flustris pri la fabelo, kiu efektiviĝas, sonĝis ili dum-dorme ĝis la mateno pri mirinda verdkreskaĵo, altaj arboj,
 
 balacantaj envente, pri floroj, revantaj. Kaj de la arboj pendis
 
@@ -4587,9 +4435,7 @@ probable … Nur ĝis dimanĉo ni plu atendos, kaj se ŝi ne mortos, ni iros.”
 
 ”ĉu mi ne iros kun vi?” —”Kompreneble, ke vi kuniros!”
 
-Kaj dum la suno brilis tiel gaje kaj varme, Manjo ĉirkaŭrigardis en la ĉambro kaj vidis ĉiujn okulojn direktitaj al ŝi. Ob-
-
-servis ili ŝian vizaĝon, ŝiajn maldikajn manojn, ŝiajn bruligitajn lipojn, subaŭskultis ili, kiamaniere ŝi ĉasis sian spiron. Kaj ĉiuj okuloj ŝin petis: ”Jen, Manjo, mortu!” Ja ekstere brilis la
+Kaj dum la suno brilis tiel gaje kaj varme, Manjo ĉirkaŭrigardis en la ĉambro kaj vidis ĉiujn okulojn direktitaj al ŝi. Observis ili ŝian vizaĝon, ŝiajn maldikajn manojn, ŝiajn bruligitajn lipojn, subaŭskultis ili, kiamaniere ŝi ĉasis sian spiron. Kaj ĉiuj okuloj ŝin petis: ”Jen, Manjo, mortu!” Ja ekstere brilis la
 
 suno kaj invitis, ĉiuj koroj leviĝis al ĝi.
 
@@ -4638,9 +4484,7 @@ fratulino Cecilia turnis sian rigardon, malforta sopranvoĉo
 
 leviĝis el la lito. ŝi klinis sin kaj aŭskultis; ŝiaj okuloj lace malfermiĝis kaj maltrankvile ekbrilis, ŝiaj lipoj komencis flustri
 
-ion nekompreneblan. ”Jes, Manjo, vi kunvenos!” Kaj fratulino Cecilia iris kaj kunportis al ŝi festtagan veston. Manjo ekri-
-
-detis; ŝia kredo estis firma kaj fortega; ne trairis ŝin timsento, nur ŝi miris, ĉar ne troviĝis la festtaga vesto sur la lito kaj ĉar la aliaj knabinoj sin aranĝis tiel senvoĉe kaj kontrabande-ce, kvazaŭ ili volus ŝin trompi kaj lasi sola … Eksusuris ekstere, ekkrakis kiel ĉarradoj sur la ŝtonpavimita vojo … Ek
+ion nekompreneblan. ”Jes, Manjo, vi kunvenos!” Kaj fratulino Cecilia iris kaj kunportis al ŝi festtagan veston. Manjo ekridetis; ŝia kredo estis firma kaj fortega; ne trairis ŝin timsento, nur ŝi miris, ĉar ne troviĝis la festtaga vesto sur la lito kaj ĉar la aliaj knabinoj sin aranĝis tiel senvoĉe kaj kontrabande-ce, kvazaŭ ili volus ŝin trompi kaj lasi sola … Eksusuris ekstere, ekkrakis kiel ĉarradoj sur la ŝtonpavimita vojo … Ek
 
 survojen, ek survojen! La suno jam apenaŭ povas atendi, la
 
@@ -4692,21 +4536,13 @@ Ivan Cankar
 
 *V Oŝlak*
 
-La genio de slovena literaturo ne estas proza, ne estas drama, eĉ ne estas pripense esea, ĝi estas lirika. ĉu do stran-
+La genio de slovena literaturo ne estas proza, ne estas drama, eĉ ne estas pripense esea, ĝi estas lirika. ĉu do strange, ke la ĉefa klasikulo de la slovena prozo estas verkisto, kiu
 
-ge, ke la ĉefa klasikulo de la slovena prozo estas verkisto, kiu
+efektive pli poeziis ol prozis, pli metaforis kaj ritmis ol eposis kaj rakontis? Ne nur tio. Ivan Cankar komencis sian literaturan karieron kiel poeto, lia *Erotika*, aperinta en la jaro 1899 ĉe la sama eldonisto Schwentner, kiel poste preskaŭ ĉiuj
 
-efektive pli poeziis ol prozis, pli metaforis kaj ritmis ol eposis kaj rakontis? Ne nur tio. Ivan Cankar komencis sian lite-
+liaj prozaj verkoj, estis kolekto de poeziaĵoj, talentitaj poeziaĵoj, tamen por postuloj de la aŭtoro ne sufiĉe talentitaj, ja li aspiris geniecon aŭ li volis retiriĝi — kaj li retiriĝis poete, vid-inte, ke li ne povos konkurenci kun sia samtempulo kaj literatura samskolano (moderno) Oton Òupanâiâ (1878-1949).
 
-raturan karieron kiel poeto, lia *Erotika*, aperinta en la jaro 1899 ĉe la sama eldonisto Schwentner, kiel poste preskaŭ ĉiuj
-
-liaj prozaj verkoj, estis kolekto de poeziaĵoj, talentitaj poeziaĵoj, tamen por postuloj de la aŭtoro ne sufiĉe talentitaj, ja li aspiris geniecon aŭ li volis retiriĝi — kaj li retiriĝis poete, vid-inte, ke li ne povos konkurenci kun sia samtempulo kaj lite-
-
-ratura samskolano (moderno) Oton Òupanâiâ (1878-1949).
-
-Estiĝis iaspeca neformulita interkonsento: Òupanâiâ, kiu neniam eksperimentis proze, fariĝis laŭ la prijuĝo de la litera-
-
-turhistorio la dua plej granda slovena poeto post Preôeren
+Estiĝis iaspeca neformulita interkonsento: Òupanâiâ, kiu neniam eksperimentis proze, fariĝis laŭ la prijuĝo de la literaturhistorio la dua plej granda slovena poeto post Preôeren
 
 (1800-1849), dum Cankar, kiu eksperimentis poezie, fariĝis
 
@@ -4729,9 +4565,7 @@ evoluu rapsodia rakonta tekniko, skribita per amorfa karbo
 
 de epiko. Sub gigantaj premoj — inter tri grandaj popoloj, iliaj
 
-lingvoj kaj kulturoj (germana, itala, hungara), sed eĉ pli decide, ilia politika, militista kaj ekonomia povo — la sama kar-
-
-bo, kiu en normalaj cirkonstancoj fariĝas amorfa grafito por
+lingvoj kaj kulturoj (germana, itala, hungara), sed eĉ pli decide, ilia politika, militista kaj ekonomia povo — la sama karbo, kiu en normalaj cirkonstancoj fariĝas amorfa grafito por
 
 produkti prozajn krajonojn, estiĝis laŭ la konata fizika leĝo
 
@@ -4757,9 +4591,7 @@ kie li enskribis teknikan studadon, kiun li poste neglektis, ĉar
 
 li sin tute dediĉis al verkado. En Vieno li kelkfoje ŝanĝis loĝejon kaj okaze serĉis sian estontan fianĉinon jen ĉe tiu, jen ĉe
 
-iu alia filino de sia ĉambromastrino. En Ottakring, tiam proletaria kvartalo de Vieno, li konatiĝis kun la ”laborista de-
-
-mando” kaj fariĝis laŭ sia konv socialdemokrato. En tiu
+iu alia filino de sia ĉambromastrino. En Ottakring, tiam proletaria kvartalo de Vieno, li konatiĝis kun la ”laborista demando” kaj fariĝis laŭ sia konv socialdemokrato. En tiu
 
 senco li en la jaro 1907 eĉ kandidatis ĉe la tutregnaj balotoj
 
@@ -4779,27 +4611,19 @@ plej gravaj verkoj de germanaj kaj tutmondaj klasikuloj. Lia
 
 tiama mondpercepto estis miksaĵo de iaspeca niĉeismo (laŭ
 
-F. Nietzsche, 1844-1900) kaj vulgara marksismo, kiu tiam disvastiĝis ĉe la socialdemokratoj en formo de maldikaj broŝu-
+F. Nietzsche, 1844-1900) kaj vulgara marksismo, kiu tiam disvastiĝis ĉe la socialdemokratoj en formo de maldikaj broŝuroj. Nur post la jaro 1910, kiam Cankar revenis al sia patrujo
 
-roj. Nur post la jaro 1910, kiam Cankar revenis al sia patrujo
-
-kaj stabiliĝis en Labako, li revenis ankaŭ al sia katolika kredo, kvankam certajn elementojn de socialdemokratio li neni-
-
-am forlasis. La aŭtoroj, kiuj lin plej forte inspiris, estis apud Biblio: Dostojevski, Emerson, Nietzsche, Gogolj, Tolstoj,
+kaj stabiliĝis en Labako, li revenis ankaŭ al sia katolika kredo, kvankam certajn elementojn de socialdemokratio li neniam forlasis. La aŭtoroj, kiuj lin plej forte inspiris, estis apud Biblio: Dostojevski, Emerson, Nietzsche, Gogolj, Tolstoj,
 
 Heine, Ibsen, Verlain, Baudelaire, Maeterlinck.
 
-Tamen tiu mondpercepta orientiĝo priskribas nur la eksteran flankon de Ivan Cankar. En sia spirita strukturo li esen-
-
-ce ligiĝis al bibliaj fontoj. Lia obsedo estis paska kredo je
+Tamen tiu mondpercepta orientiĝo priskribas nur la eksteran flankon de Ivan Cankar. En sia spirita strukturo li esence ligiĝis al bibliaj fontoj. Lia obsedo estis paska kredo je
 
 resurekto, kiun li projekciis ankaŭ al sia popolo kaj en la tempo de sia socialdemokratia engaĝiĝo al la proletaria klaso.
 
 Komunistoj poste miskomprene proklamis lian novelon *Ser-*
 
-*visto Bartolomeo kaj lia rajto* (1907) — tradukita en Esperanton de Franjo Modrijan — poeziigo de la Komunista manifesto de Marx kaj Engels. Efektive tio estis multe pli socialdemo-
-
-kratigo de la kristana evangelio. Ne nur liaj motivoj kaj eĉ
+*visto Bartolomeo kaj lia rajto* (1907) — tradukita en Esperanton de Franjo Modrijan — poeziigo de la Komunista manifesto de Marx kaj Engels. Efektive tio estis multe pli socialdemokratigo de la kristana evangelio. Ne nur liaj motivoj kaj eĉ
 
 unuopaj titoloj (ekz. Resurekto kaj renaskiĝo …), eĉ la lingvo
 
@@ -4824,17 +4648,13 @@ samtempe kritikis la katolikan devojiĝon sub la formo de klerikalismo — sed e
 
 de liberalismo. Kiel sociale sentema homo li tuj vidis, al kiaj
 
-konsekvencoj por etbienuloj kaj proletarioj kondukas la senbrida profitavido de liberalisma burĝaro. Liberalismon li mal-
-
-akceptis ankaŭ el nacia motivo, ja ĝi estis ligita kun programo
+konsekvencoj por etbienuloj kaj proletarioj kondukas la senbrida profitavido de liberalisma burĝaro. Liberalismon li malakceptis ankaŭ el nacia motivo, ja ĝi estis ligita kun programo
 
 de germanigo de la slovena popolo — kaj Cankar bone prijuĝis, ke la katolika eklezio efektive estis la lasta kaj plej firma ŝirmilo kontraŭ la germaniga ondo.
 
 Komunistoj en sia historiografio senĉese ripetis la epizodon pri la jam menciita poemkolekto *Erotika*. La tiama laba-ka episkopo Bonaventura Jegliĉ kolektis ĉiujn disponeblajn
 
-ekzemplerojn de tiu ĉi libro kaj ilin forbruligis. Tiu ago certe ne honorigas la tiaman kulturan nivelon de slovena kato-
-
-likismo. Sed komunistoj forgesis diri la tutan veron: episkopo Bonaventuro Jegliĉ ĉiujn ekzemplerojn de tiu ĉi tiam vere
+ekzemplerojn de tiu ĉi libro kaj ilin forbruligis. Tiu ago certe ne honorigas la tiaman kulturan nivelon de slovena katolikismo. Sed komunistoj forgesis diri la tutan veron: episkopo Bonaventuro Jegliĉ ĉiujn ekzemplerojn de tiu ĉi tiam vere
 
 provoka libro private aĉetis kaj el sia poŝo pagis, kontraste al
 
@@ -4930,9 +4750,7 @@ stato, kiun pentris la verkisto — eĉ la priskribita mizero daŭre
 
 ekzistas, kvankam ne ĝuste en la nomita instituto. Nuntempe la tuta mondo transformiĝas al malsanulejo, en kiu junaj
 
-homoj, malsataj je vera amo kaj inklino, mortaĉas, eĉ se materie sategaj, eĉ se materie priluksigitaj, tamen spirite malple-
-
-naj kaj forlasitaj, de la spirita ftizo de nia epoko …
+homoj, malsataj je vera amo kaj inklino, mortaĉas, eĉ se materie sategaj, eĉ se materie priluksigitaj, tamen spirite malplenaj kaj forlasitaj, de la spirita ftizo de nia epoko …
 
 Ankoraŭ rimarko pri la traduko. Ivan Cankar estas aŭtoro
 
@@ -5116,9 +4934,7 @@ ktp.
 
 Kvankam li literature kaj intelekte formiĝis en Vieno, kvankam la ĉefa parto de liaj literaturaj motivoj kaj medioj same
 
-troviĝas en Vieno, la historio de la aŭstra literaturo ne konscias pri tio, ke Ivan Cankar ne estis nur la ĉefa slovena pro-
-
-za klasikulo, sed li efektive apartenas ankaŭ al la aŭstra literaturhistorio. Eĉ la fakto, ke li ne verkis germane, sed slove-
+troviĝas en Vieno, la historio de la aŭstra literaturo ne konscias pri tio, ke Ivan Cankar ne estis nur la ĉefa slovena proza klasikulo, sed li efektive apartenas ankaŭ al la aŭstra literaturhistorio. Eĉ la fakto, ke li ne verkis germane, sed slove-
 
 ne, tion ne neas, ja la slovena lingvo same estas unu el la
 

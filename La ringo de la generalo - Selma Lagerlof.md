@@ -55,9 +55,7 @@ Povas esti ke tiu kaj tiu, dum la homoj estis kolektitaj ĉir-kaŭ la tombo kaj 
 
 Inter la multaj, kiuj okupiĝis pri tiuj pensoj, estis ankaŭ terkulturisto el Mellomstuga en Olsbyn, kiu nomiĝis Bård Bårdsson. Li tute ne estis el tiuj, kiuj faris al si grizajn harojn pri la ringo. Kontraŭe. Kiam iu parolis pri la ringo, li diris, ke li havas tiel bonan bienon, ke li ne bezonas envii la generalon, se li estus kunpreninta eĉ buŝelon da oro en la ĉerko.
 
-Starante en la tombejo li kiel multaj aliaj ekpensis pri la rimarkinda afero, ke la tombo estas malfermita. Sed li ne ek-
-
-ĝojis pro tio. Li maltrankviliĝis. ”La kapitano espereble lasos fermi ĝin jam hodiaŭ posttagmeze,” li pensis. ”Estas multaj, kiuj sopiras la ringon.”
+Starante en la tombejo li kiel multaj aliaj ekpensis pri la rimarkinda afero, ke la tombo estas malfermita. Sed li ne ekĝojis pro tio. Li maltrankviliĝis. ”La kapitano espereble lasos fermi ĝin jam hodiaŭ posttagmeze,” li pensis. ”Estas multaj, kiuj sopiras la ringon.”
 
 Estis ja afero, kiu tute ne koncernis lin, sed iel fariĝis por li pli kaj pli viva la penso, ke povus esti danĝere lasi la tombon nefermita dum la nokto. Estis nun en aŭgusto, la noktoj estis mallumaj, kaj se oni ne fermus ĝin jam en tiu ĉi tago, ŝtelisto povus kaŝiri en ĝin kaj preni la trezoron.
 
@@ -884,9 +882,7 @@ Certe ŝi aŭdis ĉion, kion oni kriis al ŝi, sed ŝi nek respondis nek ploris 
 
 Vere oni aŭdis iun kaj alian voĉon kiu defendis ŝin aŭ almenaŭ provis silentigi spritulojn kaj kriulojn.
 
-Ne nur pro la fino de la longa atendo sed ankaŭ pro Marit Eriksdotter oni ĝojis, kiam malfermiĝis la pordoj de la ju-
-
-ĝejo kaj la afero komenciĝis. En solena procesio venis unue la juĝoservisto, la prokuroro kaj la kaptitoj, kiuj estis liberaj sen katenoj kaj ligoj, kvankam ĉiu estis gardata de du soldatoj. Poste oni vidis la sakristianon, la preposton, la skabenojn, la skribiston kaj la juĝiston. Post tiuj iris la sinjoroj kaj kelkaj bienuloj, kiuj havis tiel grandan reputacion, ke oni permesis al ili esti interne de la gardovico.
+Ne nur pro la fino de la longa atendo sed ankaŭ pro Marit Eriksdotter oni ĝojis, kiam malfermiĝis la pordoj de la juĝejo kaj la afero komenciĝis. En solena procesio venis unue la juĝoservisto, la prokuroro kaj la kaptitoj, kiuj estis liberaj sen katenoj kaj ligoj, kvankam ĉiu estis gardata de du soldatoj. Poste oni vidis la sakristianon, la preposton, la skabenojn, la skribiston kaj la juĝiston. Post tiuj iris la sinjoroj kaj kelkaj bienuloj, kiuj havis tiel grandan reputacion, ke oni permesis al ili esti interne de la gardovico.
 
 La prokuroro kaj la kaptitoj stariĝis, sin laŭ la maldekstra flanko de la juĝejo, la juĝisto kaj la skabenoj iris dekstren, la sinjoroj restis en la mezo. La skribisto prenis lokon ĉe la tablo kun siaj paperruloj. La granda tamburo ankoraŭ staris sola meze sur la loko. Nenio kaŝis ĝin.
 

@@ -112,9 +112,7 @@ Kiel ofte en la vivo prudentaj homoj eraris kaj tiuj kaj multaj aliaj donki˛oto
 
 Tamen ankoraŭ en 1924 Kålmån Kalocsay, kiu iĝis unu el
 
-la plej grandaj esperantaj verkistoj, veis pri la sorto de ”poeto sen popolo”. (En Amara horo, Streĉita kordo, p. 34.) Nuntempe esperanta verkisto certas almenaŭ, ke ekzistas publiko. Se unu eldonejo ne akceptas lian verkon, eble ĝi plaĉos al alia. Ekzistas gazetoj, en kiuj aperas seriozaj recenzoj kaj eĉ jam ekzistas en pluraj landoj, kaj internacie sub la aŭ-
-
-spicioj de UEA ekzamenoj, kiuj postulas fakan studadon de esperantaj verkoj. Sed la situacio de esperanta verkisto restas aparta kaj malavantaĝa.
+la plej grandaj esperantaj verkistoj, veis pri la sorto de ”poeto sen popolo”. (En Amara horo, Streĉita kordo, p. 34.) Nuntempe esperanta verkisto certas almenaŭ, ke ekzistas publiko. Se unu eldonejo ne akceptas lian verkon, eble ĝi plaĉos al alia. Ekzistas gazetoj, en kiuj aperas seriozaj recenzoj kaj eĉ jam ekzistas en pluraj landoj, kaj internacie sub la aŭspicioj de UEA ekzamenoj, kiuj postulas fakan studadon de esperantaj verkoj. Sed la situacio de esperanta verkisto restas aparta kaj malavantaĝa.
 
 Esperantistoj ĝenerale, kaj verkistoj speciale, ofte riskis multon kaj foje viktimiĝis, eĉ ĝis koncentreja pordego aŭ ek-zekuta fosto sub diktatoraj reĝimoj. Malmulte gravas la politika koloro de la reĝimo. Sub iu ajn subprema sistemo tiu, kiu ebligas senperajn kontaktojn kun aliaj landoj, kaj tiu, kiu kapablas verki sindediĉe kaj sendepende, estas homoj iom danĝeraj. (Detaloj pri suferoj kaj foje eĉ martiriĝo de esperantistoj sub totalismaj reĝimoj troviĝas en La danĝera lingvo de Ulrich Lins (1973) kaj en Esperanto en perspektivo.) Sed eĉ en landoj tre liberaj, tie kie nacilingva verkado portas prestiĝon, esperanta verkado ŝajnas ofte io tiel ekscentra, ke la verkisto sentas sin iom malhelpita kariere. Tiajn stultajn antaŭjuĝojn oni povas venki, se estas tempo por adekvataj klarigoj. Sed iu elektokomitato por posteno kutime ne disponas tempon por diskuti tian flankan aferon.
 
@@ -321,19 +319,13 @@ gyi (kiu pasigis grandan parton de sia vivo en Svedio) kaj Imre Baranyai (”Emb
 
 Inter alilandaj poetoj, kiuj verkis pli-malpli sub la influo de la budapeŝta skolo, kelkaj el la plej menciindaj estas G.E.
 
-Maura, kiu en 1979 finfine demetis sian maskon de panamano kaj aperis kiel la alifake eminentega esperantisto Gaston Waringhien; N. Kurzens, poeto malmulte verkinta, sed forte, pri malgajaj sentoj; la unua meritplena poetino, Hilda Dresen; grava kaj ege individueca poeto E. Miąlski, tre konscia pri la dialektiko de kontraŭoj, inter tiuj de viro kaj virino; kaj la franco Raymond Schwartz, humura kaj satira poeto kun versoj kaloĉaje poluritaj: poeto de vortludoj, fiŝercoj, komentoj pri homaj absurdaĵoj. Liaj kolektoj, Verdkata testamen-31
-
-
-to, La stranga butiko, La ĝoja podio kaj Kun siaspeca spico! donis multan plezuron al legantoj, inkluzive multajn, kiuj ne kapablus ĝui pli seriozajn verkojn; kaj liaj plej bonaj verkoj estas vere piroteknikaj virtuozaĵoj.
+Maura, kiu en 1979 finfine demetis sian maskon de panamano kaj aperis kiel la alifake eminentega esperantisto Gaston Waringhien; N. Kurzens, poeto malmulte verkinta, sed forte, pri malgajaj sentoj; la unua meritplena poetino, Hilda Dresen; grava kaj ege individueca poeto E. Miąlski, tre konscia pri la dialektiko de kontraŭoj, inter tiuj de viro kaj virino; kaj la franco Raymond Schwartz, humura kaj satira poeto kun versoj kaloĉaje poluritaj: poeto de vortludoj, fiŝercoj, komentoj pri homaj absurdaĵoj. Liaj kolektoj, Verdkata testamento, La stranga butiko, La ĝoja podio kaj Kun siaspeca spico! donis multan plezuron al legantoj, inkluzive multajn, kiuj ne kapablus ĝui pli seriozajn verkojn; kaj liaj plej bonaj verkoj estas vere piroteknikaj virtuozaĵoj.
 
 Longe daŭris la budapeŝta skolo kaj ĝia influo restas granda. Sed en 1952 aperis grava libro, Kvaropo, kiu signalis la debuton de la tielnomita ”skota skolo”, kiu mem en tiu volumo konfesis sian ŝuldon al Budapeŝto. La nova kvaropo konsistis el William Auld, John Dinwoodie, John Francis kaj Reto Rossetti.
 
 William Auld estas ĝis nun kredeble la sola poeto, kiu povus rivali kun Kalocsay por la titolo de la plej granda esperanta poeto. Lia parto en Kvaropo jam montris grandan diverse-con de temoj kaj rimedoj: de amuza, virtuoza onomatopea mimiko de ebrio, ĝis fortaj bildoj pri seksaj turmentoj kaj mondakuza realisma portreto pri la mizera, nehomiga vivo de laboristedzino en aĉa kvartalo. Sekvis lia ĉefverko La infana raso; kaj poemaroj Unufingraj melodioj kaj Humuroj. Auld ĉiam havas ion por diri kaj ĉiam aplikas severe elpensitajn rimedojn.
 
-John Dinwoodie estas kredeble ĝis nun la plej bona religia poeto en esperanto, kun kristala klareco kaj granda sincereco artlerte esprimitaj. Liaj karitato kaj kompato, ankaŭ la te-nereco de liaj ampoemoj, pensigas ofte pri Baghy. John Francis prezentis sin en Kvaropo per longa poemo pri la evoluo kaj malapero de la kosmo, kun bildoj sciencfikciecaj bele aranĝitaj en fluaj kvarversoj. Liaj mallongaj poemoj restas neko-lektitaj. Reto Rossetti miksas frivolajn aŭ satiretajn poemojn kun elverŝoj de fortaj emocioj: li povas vortludi same pirotek-nike kiel Schwartz, sed ankaŭ verki tenere pri amo aŭ ama-32
-
-
-re pri sufero. Rossetti ĝenerale brile kaj elegante trafas ĝuste tion, kion li kredeble celas. Liaj celoj estas kutime relative malgrandskalaj, sed en la dua kolekto, Pinta krajono, aperis La jubilea eposo, versa skizo pri la historio de la esperanto-movado, kiu, eĉ sen muziko kaj scenoj de la prezentado en 1955
+John Dinwoodie estas kredeble ĝis nun la plej bona religia poeto en esperanto, kun kristala klareco kaj granda sincereco artlerte esprimitaj. Liaj karitato kaj kompato, ankaŭ la te-nereco de liaj ampoemoj, pensigas ofte pri Baghy. John Francis prezentis sin en Kvaropo per longa poemo pri la evoluo kaj malapero de la kosmo, kun bildoj sciencfikciecaj bele aranĝitaj en fluaj kvarversoj. Liaj mallongaj poemoj restas neko-lektitaj. Reto Rossetti miksas frivolajn aŭ satiretajn poemojn kun elverŝoj de fortaj emocioj: li povas vortludi same pirotek-nike kiel Schwartz, sed ankaŭ verki tenere pri amo aŭ amare pri sufero. Rossetti ĝenerale brile kaj elegante trafas ĝuste tion, kion li kredeble celas. Liaj celoj estas kutime relative malgrandskalaj, sed en la dua kolekto, Pinta krajono, aperis La jubilea eposo, versa skizo pri la historio de la esperanto-movado, kiu, eĉ sen muziko kaj scenoj de la prezentado en 1955
 
 en Bolonjo, restas interesa, varia kaj kulture valora; kaj ege individueca filozofia poemserio Mestizo de la mondo.
 
@@ -462,9 +454,7 @@ Eĉ sen tiu grandskala verko Baghy restus ĝis nun la plej profesieca kaj grava 
 
 specimeno de unuakta dramo estas 1:11 trovebla en Ora du-opo, 1966.
 
-Kelkaj drametoj iom meritaj de aliaj verkistoj ankaŭ kaŝiĝas ĝis nun en gazetoj. Esperanto kredeble jam liveris sufi-
-
-ĉajn bonajn specimenojn por antologio de drametoj, simil-skala al 33 rakontoj; kaj mi suspektas, ke tia antologio, same lerte redaktita, konatigus plurajn valorajn, preskaŭ forgesitajn verkojn.
+Kelkaj drametoj iom meritaj de aliaj verkistoj ankaŭ kaŝiĝas ĝis nun en gazetoj. Esperanto kredeble jam liveris sufiĉajn bonajn specimenojn por antologio de drametoj, simil-skala al 33 rakontoj; kaj mi suspektas, ke tia antologio, same lerte redaktita, konatigus plurajn valorajn, preskaŭ forgesitajn verkojn.
 
 Inter esperantaj unuaktaĵoj, kiujn oni trovas jam en volumoj, kredeble per multo la plej valora estas Kvazaŭ birdoj konstruas de William Auld; tion oni trovas en lia poemaro Unufingraj melodioj, 1960.
 

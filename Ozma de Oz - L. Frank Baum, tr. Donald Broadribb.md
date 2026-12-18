@@ -1893,13 +1893,9 @@ la Re-ĝo de la Kno-moj, ki-u per si-aj ma-gi-aj ar-toj
 
 a-li-for-mig-is i-li-n kaj me-tis i-li-n en si-a-n sub-tera-n pa-la-co-n por or-na-mi la ĉam-broj-n.
 
-“Pos-te la Re-ĝo de Ev be-daŭ-ris si-a-n fi-a-n ago-n, kaj vo-lis re-pre-ni si-aj-n ed-zi-no-n kaj in-fa-
+“Pos-te la Re-ĝo de Ev be-daŭ-ris si-a-n fi-a-n ago-n, kaj vo-lis re-pre-ni si-aj-n ed-zi-no-n kaj in-fanoj-n de la Re-ĝo de la Kno-moj, sed sen-suk-ce-se.
 
-noj-n de la Re-ĝo de la Kno-moj, sed sen-suk-ce-se.
-
-Do, pro mal-es-pe-ro, li ŝlo-sis mi-n en ĉi ti-u-n roko-n, ĵe-tis la ŝlo-si-lo-n en la o-ce-a-no-n, kaj pos-
-
-te en-sal-tis kaj dro-nis.”
+Do, pro mal-es-pe-ro, li ŝlo-sis mi-n en ĉi ti-u-n roko-n, ĵe-tis la ŝlo-si-lo-n en la o-ce-a-no-n, kaj poste en-sal-tis kaj dro-nis.”
 
 “Vera misfortuno!” krietis Doroteo.
 
@@ -2209,9 +2205,7 @@ mi-a mal-no-va mas-tro, Re-ĝo E-vol-do, ku-ti-mis
 
 kun-por-ti vi-p-on, ki-am li e-li-ris mar-ŝi, por es-tri la
 
-u-loj-n. Tuj ki-am mi fa-ri-ĝis la Ra-du-loj pro-vis super-ve-tu-ri mi-n, kaj ba-ti mi-n per si-aj ka-poj; sed i-
-
-li bal-daŭ tro-vis ke mi kon-stru-iĝ-is el tro so-li-da mate-ri-a-lo kaj i-li ne po-vis da-ma-ĝi mi-n.”
+u-loj-n. Tuj ki-am mi fa-ri-ĝis la Ra-du-loj pro-vis super-ve-tu-ri mi-n, kaj ba-ti mi-n per si-aj ka-poj; sed ili bal-daŭ tro-vis ke mi kon-stru-iĝ-is el tro so-li-da mate-ri-a-lo kaj i-li ne po-vis da-ma-ĝi mi-n.”
 
 “Vi ŝajnas tre fortike konstruita,” diris Doroteo. “Kiu
 
@@ -2248,9 +2242,7 @@ dro-nis.”
 
 “Sin-jo-ro Tin-ker,” pludiris Tiktoko, “fa-ris ti-om
 
-al-ta-n ŝtu-pa-re-to-n ke li po-vis a-po-gi ĝi-a-n fi-naĵo-n per la lu-no, dum li sta-ris sur la plej al-ta ŝtu-pe-
-
-to kaj plu-kis la ste-le-tojn por me-ti i-li-n en la pintoj-n de la kro-no de la re-ĝo. Sed ki-am li a-tin-gis la
+al-ta-n ŝtu-pa-re-to-n ke li po-vis a-po-gi ĝi-a-n fi-naĵo-n per la lu-no, dum li sta-ris sur la plej al-ta ŝtu-peto kaj plu-kis la ste-le-tojn por me-ti i-li-n en la pintoj-n de la kro-no de la re-ĝo. Sed ki-am li a-tin-gis la
 
 lun-on Sin-jo-ro Tin-ker tro-vis ĝin ti-om be-la ke li
 
@@ -2274,9 +2266,7 @@ ma-ŝi-na-ĵoj mi es-tas.”
 
 “Mi povas imagi,” diris Doroteo, fervore.
 
-“Kaj nun,” pludiris la maŝino, “mi de-vas ĉe-si paro-li kaj ko-men-ci de-no-ve pen-si por tr-ovi ri-me-do-
-
-n es-ka-pi de ĉi ti-u ro-ko.” Do li turnis sin duone, por
+“Kaj nun,” pludiris la maŝino, “mi de-vas ĉe-si paro-li kaj ko-men-ci de-no-ve pen-si por tr-ovi ri-me-don es-ka-pi de ĉi ti-u ro-ko.” Do li turnis sin duone, por
 
 
 Ozma de Oz
@@ -2340,9 +2330,7 @@ turnis sin al la maŝino kaj demandis tre fervortone: “Ĉu
 
 vi konas la Landon Oz, Tiktoko?”
 
-“Ne; sed mi aŭ-dis pri ĝi,” diris la kuprulo. “Ĉar ĝin a-par-ti-gas de ĉi ti-u Lan-do Ev nur lar-ĝa de-zer-
-
-to.”
+“Ne; sed mi aŭ-dis pri ĝi,” diris la kuprulo. “Ĉar ĝin a-par-ti-gas de ĉi ti-u Lan-do Ev nur lar-ĝa de-zerto.”
 
 Doroteo kunfrapis siajn manojn ĝojoplene.
 
@@ -2358,9 +2346,7 @@ Tiktoko.
 
 “Li estis Reĝo kiam mi foriris,” deklaris Doroteo.
 
-“Mi sci-as,” diris Tiktoko, “sed o-ka-zis re-vo-lu-cio en la Lan-do Oz, kaj la Bir-do-ti-mi-gi-lo-n de-tro-
-
-ni-gis sol-da-ti-no no-mi-ta Ge-ne-ra-lo Zin-gi-bra.
+“Mi sci-as,” diris Tiktoko, “sed o-ka-zis re-vo-lu-cio en la Lan-do Oz, kaj la Bir-do-ti-mi-gi-lo-n de-troni-gis sol-da-ti-no no-mi-ta Ge-ne-ra-lo Zin-gi-bra.
 
 Kaj pos-te Zin-gi-bra-n de-tro-ni-gis kna-bi-ne-to nomi-ta Oz-ma, ki-u es-tis la ve-ra he-re-dan-ti-no de la
 
@@ -2551,15 +2537,11 @@ Radulo. “Mi estas terure feroca persono.”
 
 “Ri-la-te al ti-o,” respondis Tiktoko, “mi es-tas nur
 
-ma-ŝi-no, kaj nek po-vas mal-ĝo-ji nek ĝo-ji, ne-grave ki-o o-ka-zas. Sed vi e-ra-ras kre-dan-te vi-n te-
-
-ru-ra aŭ fe-ro-ca.”
+ma-ŝi-no, kaj nek po-vas mal-ĝo-ji nek ĝo-ji, ne-grave ki-o o-ka-zas. Sed vi e-ra-ras kre-dan-te vi-n teru-ra aŭ fe-ro-ca.”
 
 “Kial?” demandis la Radulo.
 
-“Ĉar ne-ni-u a-li-a kre-das ti-o-n. Vi-aj ra-doj maleb-li-gas ke vi da-ma-ĝu i-u-n. Vi ne ha-vas pug-noj-
-
-n kaj ne po-vas gra-ti aŭ eĉ el-ti-ri ha-roj-n. Kaj vi
+“Ĉar ne-ni-u a-li-a kre-das ti-o-n. Vi-aj ra-doj maleb-li-gas ke vi da-ma-ĝu i-u-n. Vi ne ha-vas pug-nojn kaj ne po-vas gra-ti aŭ eĉ el-ti-ri ha-roj-n. Kaj vi
 
 
 Ozma de Oz
@@ -2619,9 +2601,7 @@ Ozma de Oz
 
 ple-naj, kaj vi am-as ĝe-ni vi-aj-n ti-man-toj-n. Kaj
 
-vi es-tas an-kaŭ of-te mal-ĝen-ti-laj kaj ma-la-grablaj. Sed se vi stre-bos ku-ra-ci ti-uj-n mis-oj-n mi in-
-
-for-mos al ne-ni-u pri vi-a sen-po-vo.”
+vi es-tas an-kaŭ of-te mal-ĝen-ti-laj kaj ma-la-grablaj. Sed se vi stre-bos ku-ra-ci ti-uj-n mis-oj-n mi infor-mos al ne-ni-u pri vi-a sen-po-vo.”
 
 “Mi strebos, kompreneble,” respondis la Radulo,
 
@@ -3814,9 +3794,7 @@ kompatas vin.”
 
 Birdotimigilo.
 
-“Sed jes, mi ha-vas,” protestis Tiktoko. “O-ni metis en mi-n la Pli-bo-ni-gi-ta-n Kom-bi-ni-ta-n Ŝta-
-
-la-n Cerbo-n in-ven-ti-ta-n de Smith & Tin-ker. Ĝi
+“Sed jes, mi ha-vas,” protestis Tiktoko. “O-ni metis en mi-n la Pli-bo-ni-gi-ta-n Kom-bi-ni-ta-n Ŝtala-n Cerbo-n in-ven-ti-ta-n de Smith & Tin-ker. Ĝi
 
 ka-pa-bli-gas mi-n pen-si. Ki-a-n cer-bo-n o-ni me-
 
@@ -3855,9 +3833,7 @@ havas cerbon kiun oni ne bezonas streĉi, dum mi havas
 
 bonegan koron kiu konstante batas en mia brusto.”
 
-“Mi gra-tu-las vi-n,” respondis Tiktoko. “Mi ne-e-vite-ble es-tas mal-pli va-lo-ra ol vi ĉar mi es-tas nur ma-
-
-ŝi-no. Ki-am mi es-tas stre-ĉi-ta mi ple-nu-mas mi-aj-n
+“Mi gra-tu-las vi-n,” respondis Tiktoko. “Mi ne-e-vite-ble es-tas mal-pli va-lo-ra ol vi ĉar mi es-tas nur maŝi-no. Ki-am mi es-tas stre-ĉi-ta mi ple-nu-mas mi-aj-n
 
 tas-koj-n per a-ga-do pre-ci-ze re-ga-ta de la funk-ci-ado de mi-a me-ka-nis-mo. Vi ne po-vas i-ma-gi ki-om
 
@@ -4512,9 +4488,7 @@ bedaŭris ŝian foriron), Ozma diris al Tiktoko:
 
 “Ĉu vi akompanos nin?”
 
-“Mi es-tas skla-vo de la kna-bi-no Do-ro-te-o, kiu sa-vis mi-n el kar-ce-ro,” respondis la maŝino. “Ki-
-
-e-n ŝi i-ros mi i-ros.”
+“Mi es-tas skla-vo de la kna-bi-no Do-ro-te-o, kiu sa-vis mi-n el kar-ce-ro,” respondis la maŝino. “Kie-n ŝi i-ros mi i-ros.”
 
 “Nu, mi iros kun miaj amikoj, kompreneble,” diris
 
@@ -5042,9 +5016,7 @@ kaj farus el mi pordotapiŝeton.”
 
 “Ti-u fe-ra gi-gan-to es-tas ve-ra bo-nu-lo,” diris
 
-Tiktoko, “li la-bo-ras fi-de-le ki-el hor-lo-ĝo. Li-n faris por la Re-ĝo de la Kno-moj Smith & Tin-ker, ki-
-
-uj fa-ris mi-n, kaj li-a tas-ko es-tas ma-leb-li-gi ke oni tro-vu la sub-te-ra-n pa-la-co-n. Ve-re be-la ar-ta-
+Tiktoko, “li la-bo-ras fi-de-le ki-el hor-lo-ĝo. Li-n faris por la Re-ĝo de la Kno-moj Smith & Tin-ker, kiuj fa-ris mi-n, kaj li-a tas-ko es-tas ma-leb-li-gi ke oni tro-vu la sub-te-ra-n pa-la-co-n. Ve-re be-la ar-ta-
 
 ĵo, ĉu ne?”
 
@@ -5425,9 +5397,7 @@ duontime.
 
 “I-li es-tas rok-fe-oj, kaj ser-vas la Re-ĝo-n de la
 
-Kno-moj,” respondis la maŝino. “Sed i-li ne da-maĝos ni-n. Vi de-vos vo-ki la Re-ĝon, ĉar sen li vi ne-
-
-ni-am tro-vos la e-ni-re-jon de la pa-la-co.”
+Kno-moj,” respondis la maŝino. “Sed i-li ne da-maĝos ni-n. Vi de-vos vo-ki la Re-ĝon, ĉar sen li vi neni-am tro-vos la e-ni-re-jon de la pa-la-co.”
 
 “*Vi* voku,” diris Doroteo al Ozma.
 
@@ -8851,9 +8821,7 @@ Ozma de Oz
 
 misfunkciado.”
 
-“Mi kelk-foj-e de-zi-ras,” diris Tiktoko, “es-ti pleni-gi-ta per paj-lo, ki-el vi. Es-tas du-ra sor-to kon-
-
-si-sti el ku-pro.”
+“Mi kelk-foj-e de-zi-ras,” diris Tiktoko, “es-ti pleni-gi-ta per paj-lo, ki-el vi. Es-tas du-ra sor-to konsi-sti el ku-pro.”
 
 “Mi ne havas kialon plendi pri mia stato,”
 

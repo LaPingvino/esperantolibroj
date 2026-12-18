@@ -21,15 +21,11 @@ Juĝistoj
 
 ĉapitro
 
-1 Post la morto de Josuo la Izraelidoj demandis la Eternulon, dirante: Kiu el ni plej antaŭe devas iri kontraŭ la Kanaanidojn, por mi-
-
-liti kontraŭ ili? 2 Kaj la Eternulo diris: Jehuda iros; jen Mi transdonas la landon en liajn manojn. 3 Tiam Jehuda diris al sia frato Sim-
+1 Post la morto de Josuo la Izraelidoj demandis la Eternulon, dirante: Kiu el ni plej antaŭe devas iri kontraŭ la Kanaanidojn, por militi kontraŭ ili? 2 Kaj la Eternulo diris: Jehuda iros; jen Mi transdonas la landon en liajn manojn. 3 Tiam Jehuda diris al sia frato Sim-
 
 eon: Iru kun mi en mian sorton, kaj ni militos kontraŭ la Kanaanidoj; kaj mi ankaŭ iros kun vi en vian sorton. Kaj Simeon iris kun li.
 
-4 Kaj Jehuda iris, kaj la Eternulo transdonis en liajn manojn la Kanaanidojn kaj la Perizidojn; kaj ili batis el ili en Bezek dek mil ho-
-
-mojn. 5 Kaj ili renkontis Adoni-Bezekon en Bezek kaj batalis kontraŭ li kaj venkobatis la Kanaanidojn kaj la Perizidojn. 6 Kaj Adoni-
+4 Kaj Jehuda iris, kaj la Eternulo transdonis en liajn manojn la Kanaanidojn kaj la Perizidojn; kaj ili batis el ili en Bezek dek mil homojn. 5 Kaj ili renkontis Adoni-Bezekon en Bezek kaj batalis kontraŭ li kaj venkobatis la Kanaanidojn kaj la Perizidojn. 6 Kaj Adoni-
 
 Bezek forkuris; sed ili postkuris lin kaj kaptis lin kaj dehakis la dikfingrojn de liaj manoj kaj piedoj. 7 Kaj Adoni-Bezek diris: Sepdek
 
@@ -41,9 +37,7 @@ oni venigis lin en Jerusalemon, kaj li mortis tie.
 
 8 Kaj la Jehudaidoj militis kontraŭ Jerusalem kaj prenis ĝin kaj
 
-venkobatis ĝin per glavo, kaj la urbon ili forbruligis. 9 Poste la Jehudaidoj iris, por militi kontraŭ la Kanaanidoj, kiuj loĝis sur la mon-
-
-to kaj en la suda regiono kaj sur la malaltaĵo. 10 Kaj Jehuda iris al la
+venkobatis ĝin per glavo, kaj la urbon ili forbruligis. 9 Poste la Jehudaidoj iris, por militi kontraŭ la Kanaanidoj, kiuj loĝis sur la monto kaj en la suda regiono kaj sur la malaltaĵo. 10 Kaj Jehuda iris al la
 
 Kanaanidoj, kiuj loĝis en ˘ebron (la nomo de ˘ebron antaŭe estis
 
@@ -56,13 +50,9 @@ estis Kirjat-Sefer). 12 Kaj Kaleb diris: Kiu venkobatos Kirjat-Seferon
 
 kaj prenos ĝin, al tiu mi donos mian filinon A˛sa kiel edzinon. 13 Kaj
 
-prenis ĝin Otniel, filo de Kenaz, la pli juna frato de Kaleb; kaj li donis al li sian filinon A˛sa kiel edzinon. 14 Kaj kiam ŝi venis, ŝi insti-
+prenis ĝin Otniel, filo de Kenaz, la pli juna frato de Kaleb; kaj li donis al li sian filinon A˛sa kiel edzinon. 14 Kaj kiam ŝi venis, ŝi instigis lin peti de ŝia patro kampon. Kaj ŝi malsupreniĝis de la azeno;
 
-gis lin peti de ŝia patro kampon. Kaj ŝi malsupreniĝis de la azeno;
-
-kaj Kaleb diris al ŝi: Kio estas al vi? 15 Kaj ŝi diris al li: Donu al mi be-non; ĉar vi donis al mi teron sudflankan, tial donu al mi ankaŭ akvofontojn. Kaj Kaleb donis al ŝi fontojn suprajn kaj fontojn malsu-
-
-prajn.
+kaj Kaleb diris al ŝi: Kio estas al vi? 15 Kaj ŝi diris al li: Donu al mi be-non; ĉar vi donis al mi teron sudflankan, tial donu al mi ankaŭ akvofontojn. Kaj Kaleb donis al ŝi fontojn suprajn kaj fontojn malsuprajn.
 
 16 Kaj la idoj de la Kenido, bofrato de Moseo, iris el la urbo de
 
@@ -123,9 +113,7 @@ de la lando; ĉar ili ne forpelis ilin.
 
 33 Naftali ne forpelis la loĝantojn de Bet-ŝemeŝ, nek la loĝantojn
 
-de Bet-Anat; kaj li loĝis meze de la Kanaanidoj, loĝantoj de la lando; kaj la loĝantoj de Bet-ŝemeŝ kaj de Bet-Anat fariĝis liaj tributu-
-
-loj.
+de Bet-Anat; kaj li loĝis meze de la Kanaanidoj, loĝantoj de la lando; kaj la loĝantoj de Bet-ŝemeŝ kaj de Bet-Anat fariĝis liaj tributuloj.
 
 34 Kaj la Amoridoj premis la Danidojn sur la monton, ne permesante al ili malsupreniri en la valon. 35 Kaj la Amoridoj plue loĝis sur
 
@@ -154,9 +142,7 @@ oferojn al la Eternulo.
 
 hereda parto, por ekposedi la landon. 7 Kaj la popolo servis al la
 
-Eternulo dum la tuta vivo de Josuo, kaj dum la tuta vivo de la plejaĝuloj, kiuj vivis longe post Josuo, kaj kiuj vidis ĉiujn grandajn fa-
-
-rojn de la Eternulo, kiujn Li faris al Izrael. 8 Kaj mortis Josuo, filo de Nun, servanto de la Eternulo, en la aĝo de cent dek jaroj. 9 Kaj oni
+Eternulo dum la tuta vivo de Josuo, kaj dum la tuta vivo de la plejaĝuloj, kiuj vivis longe post Josuo, kaj kiuj vidis ĉiujn grandajn farojn de la Eternulo, kiujn Li faris al Izrael. 8 Kaj mortis Josuo, filo de Nun, servanto de la Eternulo, en la aĝo de cent dek jaroj. 9 Kaj oni
 
 enterigis lin inter la limoj de lia posedaĵo en Timnat-˘eres, sur la
 
@@ -232,9 +218,7 @@ Eternulo; kaj la Eternulo fortigis Eglonon, reĝon de Moab, kontraŭ
 
 Izrael, pro tio, ke ili faris malbonon antaŭ la okuloj de la Eternulo.
 
-13 Kaj li aligis al si la Amonidojn kaj Amalekidojn, kaj iris kaj venkobatis Izraelon, kaj ili ekposedis la urbon de Palmoj. 14 Kaj la Izra-
-
-elidoj servis al Eglon, reĝo de Moab, dum dek ok jaroj. 15 Kaj la Izraelidoj ekkriis al la Eternulo, kaj la Eternulo aperigis por ili savanton, Ehudon, filon de Gera, Benjamenidon, maldekstramanulon. Kaj la
+13 Kaj li aligis al si la Amonidojn kaj Amalekidojn, kaj iris kaj venkobatis Izraelon, kaj ili ekposedis la urbon de Palmoj. 14 Kaj la Izraelidoj servis al Eglon, reĝo de Moab, dum dek ok jaroj. 15 Kaj la Izraelidoj ekkriis al la Eternulo, kaj la Eternulo aperigis por ili savanton, Ehudon, filon de Gera, Benjamenidon, maldekstramanulon. Kaj la
 
 Izraelidoj sendis per li donacojn al Eglon, reĝo de Moab. 16 Kaj
 
@@ -261,9 +245,7 @@ fermis post si la pordon de la ĉambreto, kaj ŝlosis ĝin. 24 Kiam li
 
 eliris, la servantoj de la reĝo venis, kaj vidis, ke la pordo de la ĉambreto estas ŝlosita, kaj ili diris: Certe pro natura bezono li estas en
 
-la malvarmeta ĉambreto. 25 Kaj ili atendis longe, sed neniu malfermis la pordon de la ĉambreto; tiam ili prenis la ŝlosilon kaj malŝlo-
-
-sis, kaj ili vidis, ke ilia sinjoro kuŝas malviva sur la tero. 26 Kaj dum ili staris konsternitaj, Ehud forkuris, kaj li preterpasis la idolojn kaj forkuris al Seira. 27 Kaj kiam li alvenis, li ektrumpetis per korno sur
+la malvarmeta ĉambreto. 25 Kaj ili atendis longe, sed neniu malfermis la pordon de la ĉambreto; tiam ili prenis la ŝlosilon kaj malŝlosis, kaj ili vidis, ke ilia sinjoro kuŝas malviva sur la tero. 26 Kaj dum ili staris konsternitaj, Ehud forkuris, kaj li preterpasis la idolojn kaj forkuris al Seira. 27 Kaj kiam li alvenis, li ektrumpetis per korno sur
 
 la monto de Efraim, kaj la Izraelidoj malsupreniris kun li de la monto, kaj li estis antaŭ ili. 28 Kaj li diris al ili: Kuru post mi; ĉar la Eternulo transdonis viajn malamikojn, la Moabidojn, en viajn manojn.
 
@@ -281,9 +263,7 @@ la Filiŝtoj per bova bastono; kaj li ankaŭ savis Izraelon.
 
 ĉapitro
 
-1 Kaj la Izraelidoj denove faris malbonon antaŭ la okuloj de la Eternulo, kiam Ehud mortis. 2 Kaj la Eternulo transdonis ilin en la ma-
-
-nojn de Jabin, Kanaana reĝo, kiu reĝis en ˘acor; lia militistestro
+1 Kaj la Izraelidoj denove faris malbonon antaŭ la okuloj de la Eternulo, kiam Ehud mortis. 2 Kaj la Eternulo transdonis ilin en la manojn de Jabin, Kanaana reĝo, kiu reĝis en ˘acor; lia militistestro
 
 estis Sisera, kiu loĝis en ˘aroŝet-Goim. 3 Kaj la Izraelidoj ekkriis al
 
@@ -292,9 +272,7 @@ la Eternulo; ĉar tiu havis naŭcent ferajn ĉarojn, kaj li forte premis
 la Izraelidojn dum dudek jaroj.
 
 
-4 Debora, profetino, edzino de Lapidot, estis en tiu tempo juĝistino de la Izraelidoj; 5 ŝi sidadis sub la palmo de Debora, inter Ra-
-
-ma kaj Bet-El, sur la monto de Efraim; kaj la Izraelidoj venadis al
+4 Debora, profetino, edzino de Lapidot, estis en tiu tempo juĝistino de la Izraelidoj; 5 ŝi sidadis sub la palmo de Debora, inter Rama kaj Bet-El, sur la monto de Efraim; kaj la Izraelidoj venadis al
 
 ŝi por juĝo. 6 Kaj ŝi sendis kaj alvokigis Barakon, filon de Abinoam,
 
@@ -572,9 +550,7 @@ sep jaroj. 2 Kaj la mano de Midjan forte premis Izraelon. Kontraŭ la
 
 Midjanidoj la Izraelidoj faris al si la fendegojn en la montoj kaj la
 
-kavernojn kaj la fortikaĵojn. 3 Kaj kiam la Izraelidoj semis, tiam venadis la Midjanidoj kaj la Amalekidoj kaj la orientanoj, kaj ataka-
-
-dis ilin, 4 kaj stariĝadis tendare kontraŭ ili, kaj ekstermadis la produktojn de la tero sur la tuta spaco ĝis Gaza, kaj ne restigadis por-
+kavernojn kaj la fortikaĵojn. 3 Kaj kiam la Izraelidoj semis, tiam venadis la Midjanidoj kaj la Amalekidoj kaj la orientanoj, kaj atakadis ilin, 4 kaj stariĝadis tendare kontraŭ ili, kaj ekstermadis la produktojn de la tero sur la tuta spaco ĝis Gaza, kaj ne restigadis por-
 
 vivaĵon ĉe la Izraelidoj, nek ŝafon, nek bovon, nek azenon. 5 ĉar ili
 
@@ -598,9 +574,7 @@ vi loĝas; sed vi ne obeis Mian voĉon. 11 Kaj venis anĝelo de la Eternulo, kaj
 
 la Abiezrido; lia filo Gideon estis draŝanta tritikon en vinpremejo,
 
-por kaŝi antaŭ la Midjanidoj. 12 Kaj aperis al li la anĝelo de la Eternulo, kaj diris al li: La Eternulo estas kun vi, brava heroo! 13 Kaj Gi-
-
-deon diris al li: Mia sinjoro! se la Eternulo estas kun ni, tiam kial
+por kaŝi antaŭ la Midjanidoj. 12 Kaj aperis al li la anĝelo de la Eternulo, kaj diris al li: La Eternulo estas kun vi, brava heroo! 13 Kaj Gideon diris al li: Mia sinjoro! se la Eternulo estas kun ni, tiam kial
 
 trafis nin ĉio ĉi tio? kaj kie estas ĉiuj Liaj mirakloj, pri kiuj rakontis al ni niaj patroj, dirante: La Eternulo elkondukis ja nin el Egiptujo?
 
@@ -620,9 +594,7 @@ kaj alportos mian oferaĵon kaj metos antaŭ Vin. Kaj Li diris: Mi
 
 restos, ĝis vi revenos. 19 Kaj Gideon venis, kaj pretigis kapridon kaj
 
-macojn el efo da faruno; la viandon li metis en korbon kaj la brogaĵon li enverŝis en poton, kaj alportis al Li sub la kverkon kaj pro-
-
-ponis. 20 Kaj la anĝelo de Dio diris al li: Prenu la viandon kaj la macojn kaj metu sur ĉi tiun rokon, kaj la brogaĵon elverŝu. Kaj li faris
+macojn el efo da faruno; la viandon li metis en korbon kaj la brogaĵon li enverŝis en poton, kaj alportis al Li sub la kverkon kaj proponis. 20 Kaj la anĝelo de Dio diris al li: Prenu la viandon kaj la macojn kaj metu sur ĉi tiun rokon, kaj la brogaĵon elverŝu. Kaj li faris
 
 tiel. 21 Kaj la anĝelo de la Eternulo etendis la finon de la bastono, kiu estis en lia mano, kaj ektuŝis la viandon kaj la macojn; kaj tiam eliris
 
@@ -644,9 +616,7 @@ via patro, kaj alian bovon sepjaran, kaj detruu la altaron de Baal, kiu
 
 estas ĉe via patro, kaj la sanktan stangon, kiu estas apud ĝi, dehaku; 26 kaj konstruu altaron al la Eternulo, via Dio, sur la supro de ĉi
 
-tiu roko, laŭ la reguloj, kaj prenu la duan bovon, kaj alportu bruloferon sur la ligno de la sankta stango, kiun vi dehakos. 27 Kaj Gi-
-
-deon prenis dek homojn el siaj servantoj, kaj faris, kiel diris al li la
+tiu roko, laŭ la reguloj, kaj prenu la duan bovon, kaj alportu bruloferon sur la ligno de la sankta stango, kiun vi dehakos. 27 Kaj Gideon prenis dek homojn el siaj servantoj, kaj faris, kiel diris al li la
 
 Eternulo; sed ĉar li timis la domanojn de sia patro kaj la urbanojn,
 
@@ -669,9 +639,7 @@ estas dio, li mem batalu por si pro tio, ke oni detruis lian altaron.
 
 kune, kaj transiris kaj stariĝis tendare en la valo Jizreel. 34 Kaj la spirito de la Eternulo venis sur Gideonon, kaj li ekblovis per trumpeto; kaj la familio de la Abiezridoj kolektiĝis, por sekvi lin. 35 Kaj li
 
-sendis senditojn al la tuta Manase, kaj ankaŭ ili sekvis lin; kaj li sendis senditojn al Aŝer kaj al Zebulun kaj al Naftali, kaj ili eliris ren-
-
-konte. 36 Kaj Gideon diris al Dio: Se Vi intencas helpi per mia mano
+sendis senditojn al la tuta Manase, kaj ankaŭ ili sekvis lin; kaj li sendis senditojn al Aŝer kaj al Zebulun kaj al Naftali, kaj ili eliris renkonte. 36 Kaj Gideon diris al Dio: Se Vi intencas helpi per mia mano
 
 Izraelon, kiel Vi diris, 37 en tia okazo jen mi metas sur la draŝejon
 
@@ -720,9 +688,7 @@ tricent homoj; la tuta cetera popolo kliniĝis sur siaj genuoj, por trinki la ak
 
 kiuj lektrinkis, Mi helpos vin, kaj Mi transdonos la Midjanidojn en
 
-viajn manojn; kaj la tuta popolo foriru ĉiu al sia loko. 8 Kaj ili prenis al si la manĝotaĵon de la popolo, kaj iliajn trumpetojn; kaj ĉiu-
-
-jn Izraelidojn li forsendis ĉiun al lia tendo, kaj la tricent homojn li
+viajn manojn; kaj la tuta popolo foriru ĉiu al sia loko. 8 Kaj ili prenis al si la manĝotaĵon de la popolo, kaj iliajn trumpetojn; kaj ĉiujn Izraelidojn li forsendis ĉiun al lia tendo, kaj la tricent homojn li
 
 retenis. La tendaro de Midjan estis malsupre de li en la valo.
 
@@ -732,9 +698,7 @@ tendaron; ĉar Mi transdonas ĝin en viajn manojn. 10 Sed se vi timas
 
 malsupreniri, tiam iru vi kun via junulo Pura al la tendaro, 11 kaj
 
-aŭskultu, kion oni parolas; tiam fortiĝos viaj manoj, kaj vi iros malsupren en la tendaron. Kaj li iris kun sia junulo Pura al la unua ar-
-
-mita taĉmenteto de la tendaro. 12 La Midjanidoj kaj la Amalekidoj
+aŭskultu, kion oni parolas; tiam fortiĝos viaj manoj, kaj vi iros malsupren en la tendaron. Kaj li iris kun sia junulo Pura al la unua armita taĉmenteto de la tendaro. 12 La Midjanidoj kaj la Amalekidoj
 
 kaj ĉiuj orientanoj kuŝis en la valo en tia multego, kiel akridoj; kaj
 
@@ -766,9 +730,7 @@ pro Gideon!
 
 19 Kaj venis Gideon, kaj la cent homoj, kiuj estis kun li, al la rando
 
-de la tendaro en la komenco de la meza noktogardo, kiam ĵus stariĝis la gardistoj; kaj ili ekblovis per la trumpetoj, kaj rompis la kru-
-
-ĉojn, kiujn ili havis en la manoj. 20 Tiam ekblovis la tri taĉmentoj per
+de la tendaro en la komenco de la meza noktogardo, kiam ĵus stariĝis la gardistoj; kaj ili ekblovis per la trumpetoj, kaj rompis la kruĉojn, kiujn ili havis en la manoj. 20 Tiam ekblovis la tri taĉmentoj per
 
 la trumpetoj kaj rompis la kruĉojn, kaj ili tenis en la maldekstra
 
@@ -830,9 +792,7 @@ la loĝantoj de Sukot. 9 Kaj li diris ankaŭ al la loĝantoj de Penuel jene: Kia
 
 10 Kaj Zeba˛ kaj Calmuna estis en Karkor, kaj kun ili estis ilia
 
-militistaro, ĉirkaŭ dek kvin mil, ĉiuj, kiuj restis el la tuta militistaro de la orientanoj; la nombro de la falintoj estis cent dudek mil ho-
-
-moj, kiuj povis eltiri glavon. 11 Kaj Gideon iris laŭ la vojo de la tendoloĝantoj orienten de Noba˛ kaj Jogbeha, kaj venkobatis la ten-
+militistaro, ĉirkaŭ dek kvin mil, ĉiuj, kiuj restis el la tuta militistaro de la orientanoj; la nombro de la falintoj estis cent dudek mil homoj, kiuj povis eltiri glavon. 11 Kaj Gideon iris laŭ la vojo de la tendoloĝantoj orienten de Noba˛ kaj Jogbeha, kaj venkobatis la ten-
 
 daron, kiam la tendaro opiniis sin tute eksterdanĝera. 12 Kaj Zeba˛
 
@@ -894,9 +854,7 @@ Izrael.
 
 ĉapitro
 
-1 Abimele˛, filo de Jerubaal, iris en ŝeęmon, al la fratoj de sia patrino, kaj ekparolis al ili kaj al la tuta familio de la domo de sia pa-
-
-trinpatro jene: 2 Diru al la oreloj de ĉiuj loĝantoj de ŝeęm: Kio estas pli bona al vi, ĉu ke regu vin sepdek homoj, ĉiuj filoj de Jerubaal,
+1 Abimele˛, filo de Jerubaal, iris en ŝeęmon, al la fratoj de sia patrino, kaj ekparolis al ili kaj al la tuta familio de la domo de sia patrinpatro jene: 2 Diru al la oreloj de ĉiuj loĝantoj de ŝeęm: Kio estas pli bona al vi, ĉu ke regu vin sepdek homoj, ĉiuj filoj de Jerubaal,
 
 aŭ ke regu vin unu homo? memoru ankaŭ, ke mi estas via osto kaj
 
@@ -904,15 +862,11 @@ via karno. 3 Kaj la fratoj de lia patrino diris pri li al la oreloj de ĉiuj lo�
 
 per ili homojn mallaboremajn kaj facilanimajn, kaj ili sekvis lin.
 
-Kaj li venis en la domon de sia patro en Ofra, kaj mortigis siajn fratojn, la filojn de Jerubaal, sepdek homojn, sur unu ŝtono; restis Jo-
-
-tam, la plej juna filo de Jerubaal, ĉar li kaŝiĝis.
+Kaj li venis en la domon de sia patro en Ofra, kaj mortigis siajn fratojn, la filojn de Jerubaal, sepdek homojn, sur unu ŝtono; restis Jotam, la plej juna filo de Jerubaal, ĉar li kaŝiĝis.
 
 6 Kaj kolektiĝis ĉiuj loĝantoj de ŝeęm kaj la tuta domo de Milo,
 
-kaj ili iris kaj faris Abimele˛on reĝo, ĉe la kverko, kiu staras en ŝeęm. 7 Kaj oni diris pri tio al Jotam, kaj li iris kaj stariĝis sur la su-
-
-pro de la monto Gerizim, kaj laŭte ekkriis, kaj diris al ili: Aŭskultu
+kaj ili iris kaj faris Abimele˛on reĝo, ĉe la kverko, kiu staras en ŝeęm. 7 Kaj oni diris pri tio al Jotam, kaj li iris kaj stariĝis sur la supro de la monto Gerizim, kaj laŭte ekkriis, kaj diris al ili: Aŭskultu
 
 min, loĝantoj de ŝeęm, kaj aŭskultos vin Dio. 8 Iris la arboj, por
 
@@ -947,9 +901,7 @@ kaj Abimele˛on, filon de lia sklavino, vi reĝigis super la loĝantoj de
 
 ŝeęm, pro tio, ke li estas via frato. 19 Se ĝuste kaj juste vi agis nun
 
-rilate Jerubaalon kaj lian domon, tiam ĝoju pri Abimele˛, kaj li ankaŭ ĝoju pri vi. 20 Sed se ne, tiam eliru fajro el Abimele˛ kaj forbru-
-
-ligu la loĝantojn de ŝeęm kaj la domon de Milo; kaj fajro eliru el
+rilate Jerubaalon kaj lian domon, tiam ĝoju pri Abimele˛, kaj li ankaŭ ĝoju pri vi. 20 Sed se ne, tiam eliru fajro el Abimele˛ kaj forbruligu la loĝantojn de ŝeęm kaj la domon de Milo; kaj fajro eliru el
 
 la loĝantoj de ŝeęm kaj el la domo de Milo kaj forbruligu Abimele˛on. 21 Kaj Jotam forkuris kaj forsavis sin kaj iris en Beeron kaj
 
@@ -971,9 +923,7 @@ ili prirabadis ĉiun, kiu pasis preter ili sur la vojo. Kaj oni diris tion al Ab
 
 26 Kaj venis Gaal, filo de Ebed, kun siaj fratoj, kaj ili iris tra ŝeęm; kaj fidis lin la loĝantoj de ŝeęm. 27 Kaj ili eliris sur la kampon
 
-kaj ŝirkolektis siajn vinberojn kaj elpremis ilin kaj faris feston kaj iris en la domon de sia dio kaj manĝis kaj drinkis kaj malbenis Abimele˛on. 28 Kaj Gaal, filo de Ebed, diris: Kiu estas Abimele˛, kaj kio estas ŝeęm, ke ni servu al li? li estas ja filo de Jerubaal, kaj Zebul es-
-
-tas lia oficisto. Servu al la homoj de ˘amor, patro de ŝeęm, sed al
+kaj ŝirkolektis siajn vinberojn kaj elpremis ilin kaj faris feston kaj iris en la domon de sia dio kaj manĝis kaj drinkis kaj malbenis Abimele˛on. 28 Kaj Gaal, filo de Ebed, diris: Kiu estas Abimele˛, kaj kio estas ŝeęm, ke ni servu al li? li estas ja filo de Jerubaal, kaj Zebul estas lia oficisto. Servu al la homoj de ˘amor, patro de ŝeęm, sed al
 
 
 tiu kial ni servu? 29 Se iu donus ĉi tiun popolon en miajn manojn,
@@ -994,15 +944,11 @@ tiam faru al li, kion via mano povos.
 
 34 Kaj Abimele˛, kaj la tuta popolo, kiu estis kun li, leviĝis en la
 
-nokto, kaj faris apud ŝeęm embuskon el kvar taĉmentoj. 35 Kaj Gaal, filo de Ebed, eliris kaj stariĝis ĉe la pordego de la urbo; kaj Abi-
-
-mele˛, kaj la popolo, kiu estis kun li, leviĝis el la embusko. 36 Kiam
+nokto, kaj faris apud ŝeęm embuskon el kvar taĉmentoj. 35 Kaj Gaal, filo de Ebed, eliris kaj stariĝis ĉe la pordego de la urbo; kaj Abimele˛, kaj la popolo, kiu estis kun li, leviĝis el la embusko. 36 Kiam
 
 Gaal ekvidis la popolon, li diris al Zebul: Jen popolo malsupreniras
 
-de la suproj de la montoj. Sed Zebul diris al li: La ombro de la montoj ŝajnas al vi homoj. 37 Kaj Gaal parolis plue, kaj diris: Jen popo-
-
-lo malsupreniras de la altaĵo, kaj unu taĉmento venas laŭ la vojo de
+de la suproj de la montoj. Sed Zebul diris al li: La ombro de la montoj ŝajnas al vi homoj. 37 Kaj Gaal parolis plue, kaj diris: Jen popolo malsupreniras de la altaĵo, kaj unu taĉmento venas laŭ la vojo de
 
 la kverko de sorĉistoj. 38 Tiam Zebul diris al li: Kie nun estas via
 
@@ -1012,9 +958,7 @@ popolo, kiun vi malŝatis; nun eliru, kaj batalu kontraŭ ĝi. 39 Kaj Gaal
 
 eliris, havante post si la loĝantojn de ŝeęm, kaj ekbatalis kontraŭ
 
-Abimele˛. 40 Kaj Abimeleękpelis lin, kaj li forkuris, kaj falis multe da mortigitoj ĝis la pordego mem. 41 Kaj Abimele˛ restis en Aru-
-
-ma; kaj Zebul elpelis Gaalon kaj liajn fratojn, ke ili ne loĝu en ŝeęm. 42 En la sekvanta tago la popolo eliris sur la kampon. Kaj oni
+Abimele˛. 40 Kaj Abimeleękpelis lin, kaj li forkuris, kaj falis multe da mortigitoj ĝis la pordego mem. 41 Kaj Abimele˛ restis en Aruma; kaj Zebul elpelis Gaalon kaj liajn fratojn, ke ili ne loĝu en ŝeęm. 42 En la sekvanta tago la popolo eliris sur la kampon. Kaj oni
 
 diris tion al Abimele˛. 43 Kaj li prenis sian militistaron kaj dividis ĝin en tri taĉmentojn kaj faris embuskon sur la kampo. Kiam li vidis, ke
 
@@ -1032,9 +976,7 @@ la fortikaĵon de la dio Berit. 47 Kaj oni diris al Abimele˛, ke kolektiĝis ĉ
 
 ĝin kaj metis ĝin sur sian ŝultron, kaj diris al la homoj, kiuj estis kun li: Kion vi vidis, ke mi faris, tion rapide faru kiel mi. 49 Kaj ankaŭ ĉiuj el la tuta popolo dehakis branĉojn kaj iris post Abimele˛ kaj almetis
 
-al la fortikaĵo kaj ekbruligis per ili la fortikaĵon per fajro; kaj mortis ankaŭ ĉiuj homoj de la turo de ŝeęm, ĉirkaŭ mil viroj kaj viri-
-
-noj.
+al la fortikaĵo kaj ekbruligis per ili la fortikaĵon per fajro; kaj mortis ankaŭ ĉiuj homoj de la turo de ŝeęm, ĉirkaŭ mil viroj kaj virinoj.
 
 50 Kaj Abimele˛ iris al Tebec kaj sieĝis Tebecon kaj prenis ĝin.
 
@@ -1081,9 +1023,7 @@ Sirio kaj al la dioj de Cidon kaj al la dioj de Moab kaj al la dioj de
 
 la Amonidoj kaj al la dioj de la Filiŝtoj; kaj ili forlasis la Eternulon, kaj ne servadis al Li. 7 Tiam ekflamis la kolero de la Eternulo kontraŭ Izrael, kaj Li transdonis ilin en la manojn de la Filiŝtoj kaj en
 
-la manojn de la Amonidoj. 8 Kaj ili premadis kaj turmentadis la Izraelidojn de tiu jaro dum dek ok jaroj, ĉiujn Izraelidojn, kiuj estis tran-
-
-se de Jordan en la lando de la Amoridoj, kiu estas en Gilead. 9 Kaj
+la manojn de la Amonidoj. 8 Kaj ili premadis kaj turmentadis la Izraelidojn de tiu jaro dum dek ok jaroj, ĉiujn Izraelidojn, kiuj estis transe de Jordan en la lando de la Amoridoj, kiu estas en Gilead. 9 Kaj
 
 la Amonidoj transiris Jordanon, por militi ankaŭ kontraŭ Jehuda kaj
 
@@ -1108,9 +1048,7 @@ forigis el inter si la fremdajn diojn, kaj ekservis al la Eternulo; kaj
 
 Li eksentis kompaton pro la suferado de Izrael.
 
-17 Kaj kolektiĝis la Amonidoj kaj stariĝis tendare en Gilead; kolektiĝis ankaŭ la Izraelidoj kaj stariĝis tendare en Micpa. 18 Kaj la es-
-
-troj de Gilead diris unuj al la aliaj: Kiu komencos batalon kontraŭ
+17 Kaj kolektiĝis la Amonidoj kaj stariĝis tendare en Gilead; kolektiĝis ankaŭ la Izraelidoj kaj stariĝis tendare en Micpa. 18 Kaj la estroj de Gilead diris unuj al la aliaj: Kiu komencos batalon kontraŭ
 
 la Amonidoj, tiu estos estro de ĉiuj loĝantoj de Gilead.
 
@@ -1171,9 +1109,7 @@ Arnon, sed ne eniris en la limojn de Moab, ĉar Arnon estas la limo
 
 de Moab. 19 Kaj Izrael sendis senditojn al Si˛on, reĝo de la Amoridoj, reĝo de ˘eŝbon, kaj Izrael diris al li: Permesu al ni trairi vian
 
-landon ĝis mia loko; 20 sed Si˛on ne volis, ke Izrael trairu liajn limojn; kaj Si˛on kolektis sian tutan popolon, kaj ili stariĝis tenda-
-
-re en Jahac kaj batalis kontraŭ Izrael. 21 Kaj la Eternulo, Dio de Izrael, transdonis Si˛onon kaj lian tutan popolon en la manojn de Izra-
+landon ĝis mia loko; 20 sed Si˛on ne volis, ke Izrael trairu liajn limojn; kaj Si˛on kolektis sian tutan popolon, kaj ili stariĝis tendare en Jahac kaj batalis kontraŭ Izrael. 21 Kaj la Eternulo, Dio de Izrael, transdonis Si˛onon kaj lian tutan popolon en la manojn de Izra-
 
 el, kiu venkobatis ilin; kaj Izrael ekposedis la tutan landon de la
 
@@ -1185,9 +1121,7 @@ antaŭ Lia popolo Izrael; kaj vi volas preni ĝian posedaĵon? 24 Tion,
 
 kion posedigas al vi Kemoŝ, via dio, tion posedu; sed ĉiun, kiun la
 
-Eternulo, nia Dio, forpelis de antaŭ ni, tiun ni heredos. 25 ĉu vi estas pli bona ol Balak, filo de Cipor kaj reĝo de Moab? ĉu tiu malpa-
-
-cis kun Izrael aŭ militis kontraŭ li? 26 De la tempo, kiam Izrael ekloĝis en ˘eŝbon kaj en ĝiaj dependaĵoj kaj en Aroer kaj en ĝiaj de-
+Eternulo, nia Dio, forpelis de antaŭ ni, tiun ni heredos. 25 ĉu vi estas pli bona ol Balak, filo de Cipor kaj reĝo de Moab? ĉu tiu malpacis kun Izrael aŭ militis kontraŭ li? 26 De la tempo, kiam Izrael ekloĝis en ˘eŝbon kaj en ĝiaj dependaĵoj kaj en Aroer kaj en ĝiaj de-
 
 pendaĵoj, kaj en ĉiuj urboj, kiuj estas apud Arnon, pasis jam tricent
 
@@ -1205,9 +1139,7 @@ li.
 
 Gileadon kaj la regionon de Manase, kaj li trairis Micpan Gileadan,
 
-kaj de Micpa Gileada li iris al la Amonidoj. 30 Kaj Jifta˛ faris sanktan promeson al la Eternulo, kaj diris: Se Vi transdonos la Amoni-
-
-dojn en miajn manojn, 31 tiam tiu, kiu eliros el la pordo de mia domo renkonte al mi, kiam mi feliĉe revenos de la Amonidoj—tiu
+kaj de Micpa Gileada li iris al la Amonidoj. 30 Kaj Jifta˛ faris sanktan promeson al la Eternulo, kaj diris: Se Vi transdonos la Amonidojn en miajn manojn, 31 tiam tiu, kiu eliros el la pordo de mia domo renkonte al mi, kiam mi feliĉe revenos de la Amonidoj—tiu
 
 apartenu al la Eternulo, kaj mi oferos lin kiel bruloferon. 32 Kaj Jifta˛ venis al la Amonidoj, por batali kontraŭ ili; kaj la Eternulo
 
@@ -1221,9 +1153,7 @@ venkobato; kaj la Amonidoj humiliĝis antaŭ la Izraelidoj.
 
 renkonte al li kun tamburinoj kaj danco; kaj ŝi estis lia sola infano;
 
-krom ŝi li havis neniun filon nek filinon. 35 Kiam li ekvidis ŝin, li disŝiris siajn vestojn, kaj diris: Ho ve, mia filino! kiel forte vi min kli-
-
-nis, vi min malĝojigis! mi malfermis mian buŝon antaŭ la Eternulo, kaj mi ne povas repreni la faron. 36 Kaj ŝi diris al li: Mia patro!
+krom ŝi li havis neniun filon nek filinon. 35 Kiam li ekvidis ŝin, li disŝiris siajn vestojn, kaj diris: Ho ve, mia filino! kiel forte vi min klinis, vi min malĝojigis! mi malfermis mian buŝon antaŭ la Eternulo, kaj mi ne povas repreni la faron. 36 Kaj ŝi diris al li: Mia patro!
 
 vi malfermis vian buŝon antaŭ la Eternulo; agu do kun mi tiel, kiel
 
@@ -1258,9 +1188,7 @@ kriis al vi, sed vi ne savis min el ilia mano. 3 Kiam mi vidis, ke vi ne
 
 savas, mi elmetis al risko mian animon kaj iris kontraŭ la Amonidojn, kaj la Eternulo transdonis ilin en miajn manojn. Kial do vi
 
-venis hodiaŭ al mi, por malpaci kontraŭ mi? 4 Kaj Jifta˛ kolektis ĉiujn loĝantojn de Gilead kaj batalis kontraŭ la Efraimidoj. Kaj la loĝ-
-
-antoj de Gilead venkobatis la Efraimidojn; ĉar ĉi tiuj diris: Vi estas
+venis hodiaŭ al mi, por malpaci kontraŭ mi? 4 Kaj Jifta˛ kolektis ĉiujn loĝantojn de Gilead kaj batalis kontraŭ la Efraimidoj. Kaj la loĝantoj de Gilead venkobatis la Efraimidojn; ĉar ĉi tiuj diris: Vi estas
 
 forkurintoj el Efraim, Gilead estas ja meze de Efraim kaj meze de
 
@@ -1287,9 +1215,7 @@ juĝisto de Izrael dum dek jaroj. 12 Kaj mortis Elon, la Zebulunido,
 
 kaj oni enterigis lin en Ajalon, en la lando de Zebulun.
 
-13 Kaj post li estis juĝisto de Izrael Abdon, filo de Hilel, Piratonano. 14 Li havis kvardek filojn kaj tridek nepojn, kiuj rajdadis sur sep-
-
-dek junaj azenoj. Kaj li estis juĝisto de Izrael dum ok jaroj. 15 Kaj
+13 Kaj post li estis juĝisto de Izrael Abdon, filo de Hilel, Piratonano. 14 Li havis kvardek filojn kaj tridek nepojn, kiuj rajdadis sur sepdek junaj azenoj. Kaj li estis juĝisto de Izrael dum ok jaroj. 15 Kaj
 
 mortis Abdon, filo de Hilel, la Piratonano, kaj oni enterigis lin en
 
@@ -1313,9 +1239,7 @@ vin, kaj ne trinku vinon nek ebriigaĵon, kaj manĝu nenion malpuran; 5 ĉar jen
 
 lian kapon, ĉar konsekrita al Dio estos la knabo de el la ventro; kaj
 
-li komencos savadi Izraelon el la manoj de la Filiŝtoj. 6 Kaj la virino iris, kaj diris al sia edzo jene: Dia homo venis al mi, kaj lia aspek-
-
-to estis kiel la aspekto de anĝelo de Dio, tre respektinda; kaj mi ne
+li komencos savadi Izraelon el la manoj de la Filiŝtoj. 6 Kaj la virino iris, kaj diris al sia edzo jene: Dia homo venis al mi, kaj lia aspekto estis kiel la aspekto de anĝelo de Dio, tre respektinda; kaj mi ne
 
 demandis lin, de kie li estas, kaj sian nomon li ne diris al mi. 7 Kaj
 
@@ -1357,9 +1281,7 @@ Eternulo. 17 Kaj Manoa˛ diris al la anĝelo de la Eternulo: Kia estas
 
 via nomo? ke ni povu honori vin, kiam plenumiĝos via vorto. 18 Sed
 
-la anĝelo de la Eternulo diris al li: Por kio vi demandas pri mia nomo? ĝi estas neordinara. 19 Kaj Manoa˛ prenis kapridon kaj faruno-
-
-feron kaj oferlevis tion sur roko al la Eternulo. Kaj Li faris miraklon,
+la anĝelo de la Eternulo diris al li: Por kio vi demandas pri mia nomo? ĝi estas neordinara. 19 Kaj Manoa˛ prenis kapridon kaj farunoferon kaj oferlevis tion sur roko al la Eternulo. Kaj Li faris miraklon,
 
 kaj Manoa˛ kaj lia edzino tion vidis: 20 kiam la flamo leviĝis de la
 
@@ -1390,9 +1312,7 @@ kaj Eŝtaol.
 
 de la Filiŝtoj. 2 Kaj li iris kaj sciigis tion al sia patro kaj al sia patrino, kaj diris: Mi vidis en Timna virinon el la filinoj de la Filiŝtoj; nun prenu ŝin al mi kiel edzinon. 3 Kaj lia patro kaj lia patrino diris al li: ĉu ne troviĝas virino inter la filinoj de viaj fratoj kaj en nia tuta popolo, ke vi iras preni edzinon el la necirkumciditaj Filiŝtoj? Sed ŝimŝon diris al sia patro: ŝin prenu por mi, ĉar ŝi plaĉas al mi. 4 Kaj lia
 
-patro kaj lia patrino ne sciis, ke tio estas de la Eternulo, ĉar Li serĉis pretekston kontraŭ la Filiŝtoj; en tiu tempo la Filiŝtoj regis su-
-
-per Izrael.
+patro kaj lia patrino ne sciis, ke tio estas de la Eternulo, ĉar Li serĉis pretekston kontraŭ la Filiŝtoj; en tiu tempo la Filiŝtoj regis super Izrael.
 
 5 Kaj ŝimŝon kun sia patro kaj kun sia patrino iris en Timnan;
 
@@ -1445,9 +1365,7 @@ Se vi ne plugus per mia bovidino,
 
 Vi ne trovus la solvon de mia enigmo.
 
-19 Kaj venis sur lin la spirito de la Eternulo, kaj li iris en Aŝkelonon kaj mortigis tie tridek homojn kaj prenis iliajn vestojn kaj do-
-
-nis la kompletojn de iliaj vestoj al la solvintoj de la enigmo. Sed ekflamis lia kolero, kaj li foriris en la domon de sia patro. 20 Kaj la ed-
+19 Kaj venis sur lin la spirito de la Eternulo, kaj li iris en Aŝkelonon kaj mortigis tie tridek homojn kaj prenis iliajn vestojn kaj donis la kompletojn de iliaj vestoj al la solvintoj de la enigmo. Sed ekflamis lia kolero, kaj li foriris en la domon de sia patro. 20 Kaj la ed-
 
 zino de ŝimŝon fariĝis edzino de lia festena kompaniulo, kiu kompaniis al li.
 
@@ -1461,9 +1379,7 @@ edzino en la internan ĉambron. Sed ŝia patro ne permesis al li eniri.
 
 al via amiko. Jen ŝia pli juna fratino estas ja pli bela ol ŝi; ŝi fariĝu via, anstataŭ tiu. 3 Sed ŝimŝon diris al ili: ĉi tiun fojon mi estos senkulpa antaŭ la Filiŝtoj, se mi faros al ili malbonon. 4 Kaj ŝimŝon iris,
 
-kaj kaptis tricent vulpojn kaj prenis torĉojn, kaj turnis voston al vosto kaj alligis po unu torĉo meze inter ĉiuj du vostoj. 5 Kaj li ekbru-
-
-ligis per fajro la torĉojn kaj pelis ilin sur la grenkampojn de la Filiŝtoj kaj forbruligis la garbojn kaj la vinberĝardenojn kaj la olivar-
+kaj kaptis tricent vulpojn kaj prenis torĉojn, kaj turnis voston al vosto kaj alligis po unu torĉo meze inter ĉiuj du vostoj. 5 Kaj li ekbruligis per fajro la torĉojn kaj pelis ilin sur la grenkampojn de la Filiŝtoj kaj forbruligis la garbojn kaj la vinberĝardenojn kaj la olivar-
 
 bojn. 6 Kaj la Filiŝtoj diris: Kiu tion faris? Kaj oni respondis: ŝimŝon, bofilo de la Timnaano; ĉar ĉi tiu prenis lian edzinon kaj fordonis ŝin
 
@@ -1537,9 +1453,7 @@ embuskuloj sidis ĉe ŝi en alia ĉambro, ŝi diris al li: Filiŝtoj iras al vi,
 
 nun diru al mi, per kio oni povas vin ligi. 11 Kaj li diris al ŝi: Se oni min ligos per novaj ŝnuroj, kiuj ne estis uzitaj por laboro, tiam mi
 
-senfortiĝos kaj fariĝos kiel la aliaj homoj. 12 Tiam Delila prenis novajn ŝnurojn kaj ligis lin per ili, kaj diris al li: Filiŝtoj iras al vi, ŝim-
-
-ŝon! Dume la embuskuloj sidis en alia ĉambro. Kaj li deŝiris ilin de
+senfortiĝos kaj fariĝos kiel la aliaj homoj. 12 Tiam Delila prenis novajn ŝnurojn kaj ligis lin per ili, kaj diris al li: Filiŝtoj iras al vi, ŝimŝon! Dume la embuskuloj sidis en alia ĉambro. Kaj li deŝiris ilin de
 
 siaj brakoj kiel fadenon. 13 Kaj Delila diris al ŝimŝon: is nun vi
 
@@ -1550,9 +1464,7 @@ interteksan najlon kune kun la ŝpinaĵo. 15 Tiam ŝi diris al li: Kial vi
 
 diras, ke vi amas min, dum tamen via koro ne estas kun mi? jam tri
 
-fojojn vi trompis min, kaj ne diris al mi, en kio konsistas via granda forto. 16 Kaj ĉar ŝi tedadis lin per siaj vortoj ĉiutage kaj turmen-
-
-tadis lin, lia animo morte laciĝis. 17 Kaj li malkaŝis al ŝi sian tutan
+fojojn vi trompis min, kaj ne diris al mi, en kio konsistas via granda forto. 16 Kaj ĉar ŝi tedadis lin per siaj vortoj ĉiutage kaj turmentadis lin, lia animo morte laciĝis. 17 Kaj li malkaŝis al ŝi sian tutan
 
 koron, kaj diris al ŝi: Tondilo ne tuŝis mian kapon, ĉar mi estas konsekrita al Dio de el la ventro de mia patrino. Se oni tondos miajn
 
@@ -1677,9 +1589,7 @@ kiun ni iras. 6 Kaj la pastro diris al ili: Iru en paco; laŭ la Eternulo
 estas via vojo, kiun vi iras.
 
 
-7 Kaj tiuj kvin viroj ekiris kaj venis en Laiŝon, kaj vidis la popolon, ke ĝi tie loĝas senzorge, laŭ la maniero de la Cidonanoj, tran-
-
-kvile kaj fide, kaj neniu per io ofendas ilin en la lando aŭ regas super ili, kaj de la Cidonanoj ili estas malproksime kaj kun neniu ili
+7 Kaj tiuj kvin viroj ekiris kaj venis en Laiŝon, kaj vidis la popolon, ke ĝi tie loĝas senzorge, laŭ la maniero de la Cidonanoj, trankvile kaj fide, kaj neniu per io ofendas ilin en la lando aŭ regas super ili, kaj de la Cidonanoj ili estas malproksime kaj kun neniu ili
 
 havas ian aferon. 8 Kaj ili venis al siaj fratoj en Corean kaj Eŝtaolon;
 
@@ -1691,9 +1601,7 @@ estas vasta; Dio transdonas ĝin en viajn manojn; tio estas loko, kie
 
 mankas nenio, kio estas sur la tero.
 
-11 Kaj elmoviĝis el tie el la tribo de la Danidoj, el Corea kaj Eŝtaol, sescent viroj, zonitaj per bataliloj. 12 Kaj ili iris, kaj stariĝis tendare en Kirjat-Jearim, en la regiono de Jehuda. Tial oni ĝis nun no-
-
-mas tiun lokon Tendaro de Dan; ĝi estas post Kirjat-Jearim. 13 Kaj
+11 Kaj elmoviĝis el tie el la tribo de la Danidoj, el Corea kaj Eŝtaol, sescent viroj, zonitaj per bataliloj. 12 Kaj ili iris, kaj stariĝis tendare en Kirjat-Jearim, en la regiono de Jehuda. Tial oni ĝis nun nomas tiun lokon Tendaro de Dan; ĝi estas post Kirjat-Jearim. 13 Kaj
 
 ili iris de tie sur la monton de Efraim kaj venis al la domo de Mią.
 
@@ -1722,9 +1630,7 @@ kaj iris, kaj sendis la infanojn kaj la brutojn kaj la pakaĵojn antaŭ sin.
 
 22 Kiam ili malproksimiĝis de la domo de Mią, la homoj, kiuj estis en la domoj najbaraj de Mią, kun krio kolektiĝis kaj kuris post
 
-la Danidoj. 23 Kaj ili kriis al la Danidoj; kaj ĉi tiuj turnis siajn vizaĝojn, kaj diris al Mią: Kio estas al vi, ke vi faras krion? 24 Kaj li di-
-
-ris: Miajn diojn, kiujn mi faris, vi forprenis, kaj ankaŭ la pastron, kaj vi foriris; kaj kio ankoraŭ estas al mi? kial do vi demandas, kio estas al mi? 25 Kaj la Danidoj diris al li: Ne aŭdigu vian voĉon antaŭ
+la Danidoj. 23 Kaj ili kriis al la Danidoj; kaj ĉi tiuj turnis siajn vizaĝojn, kaj diris al Mią: Kio estas al vi, ke vi faras krion? 24 Kaj li diris: Miajn diojn, kiujn mi faris, vi forprenis, kaj ankaŭ la pastron, kaj vi foriris; kaj kio ankoraŭ estas al mi? kial do vi demandas, kio estas al mi? 25 Kaj la Danidoj diris al li: Ne aŭdigu vian voĉon antaŭ
 
 ni, ĉar alie atakos vleraj homoj kaj vi pereigos vian animon kaj
 
@@ -1820,9 +1726,7 @@ strato. 21 Kaj li envenigis lin en sian domon, kaj li donis manĝaĵon
 
 al la azenoj; kaj ili lavis siajn piedojn kaj manĝis kaj trinkis. 22 Dum
 
-ili ĝojigadis sian koron, jen la loĝantoj de la urbo, homoj malmoralaj, ĉirkaŭis la domon, frapis je la pordo, kaj diris al la maljuna do-
-
-momastro jene: Elirigu la homon, kiu venis en vian domon, ke ni lin
+ili ĝojigadis sian koron, jen la loĝantoj de la urbo, homoj malmoralaj, ĉirkaŭis la domon, frapis je la pordo, kaj diris al la maljuna domomastro jene: Elirigu la homon, kiu venis en vian domon, ke ni lin
 
 ekkonu. 23 Tiam eliris al ili la domomastro, kaj diris al ili: Ne, miaj
 
@@ -1888,15 +1792,11 @@ Izrael. 11 Kaj kolektiĝis kontraŭ la urbo ĉiuj Izraelidoj unuanime, kiel
 
 unu homo.
 
-12 Kaj la triboj de Izrael sendis homojn al ĉiuj familioj de Benjamen, por diri: Kio estas la malbonaĵo, kiu estas farita ĉe vi? 13 Eli-
-
-gu do nun la kanajlajn homojn, kiuj estas en Gibea, kaj ni mortigos
+12 Kaj la triboj de Izrael sendis homojn al ĉiuj familioj de Benjamen, por diri: Kio estas la malbonaĵo, kiu estas farita ĉe vi? 13 Eligu do nun la kanajlajn homojn, kiuj estas en Gibea, kaj ni mortigos
 
 ilin kaj ekstermos la malbonon el Izrael. Sed la Benjamenidoj ne
 
-volis obei la voĉon de siaj fratoj, la Izraelidoj. 14 Kaj la Benjamenidoj kolektiĝis el la urboj en Gibea, por eliri milite kontraŭ la Izra-
-
-elidojn. 15 Kaj la nombro de la Benjamenidoj el la urboj en tiu tago
+volis obei la voĉon de siaj fratoj, la Izraelidoj. 14 Kaj la Benjamenidoj kolektiĝis el la urboj en Gibea, por eliri milite kontraŭ la Izraelidojn. 15 Kaj la nombro de la Benjamenidoj el la urboj en tiu tago
 
 estis dudek ses mil homoj pretaj eltiri glavon; krom tio el la loĝantoj
 
@@ -1910,9 +1810,7 @@ popolo estis sepcent homoj plej taŭgaj, maldekstruloj; ĉiu el ili povis
 
 kvarcent mil homoj pretaj eltiri glavon; ĉiuj ili estis batalkapablaj.
 
-18 Kaj ili leviĝis kaj iris en Bet-Elon kaj demandis Dion, kaj la Izraelidoj diris: Kiu el ni devas iri antaŭe milite kontraŭ la Benjameni-
-
-dojn? Kaj la Eternulo diris: Jehuda antaŭe. 19 Kaj la Izraelidoj leviĝis
+18 Kaj ili leviĝis kaj iris en Bet-Elon kaj demandis Dion, kaj la Izraelidoj diris: Kiu el ni devas iri antaŭe milite kontraŭ la Benjamenidojn? Kaj la Eternulo diris: Jehuda antaŭe. 19 Kaj la Izraelidoj leviĝis
 
 matene kaj eksieĝis Gibean. 20 Kaj la Izraelidoj eliris milite kontraŭ
 
@@ -2007,9 +1905,7 @@ kaj restis tie ĝis la vespero antaŭ Dio, kaj levis sian voĉon kaj forte
 
 ploris, 3 kaj diris: Kial, ho Eternulo, Dio de Izrael, fariĝis tio en Izra-el, ke malaperis nun el Izrael unu tribo? 4 La morgaŭan tagon la popolo leviĝis frue kaj konstruis tie altaron kaj oferis bruloferojn kaj
 
-pacoferojn. 5 Kaj la Izraelidoj diris: Kiu homo el ĉiuj triboj de Izrael ne venis kun la komunumo al la Eternulo? ĉar estis farita gran-
-
-da ĵuro pri tiuj, kiuj ne venis al la Eternulo en Micpan, ke ili estos
+pacoferojn. 5 Kaj la Izraelidoj diris: Kiu homo el ĉiuj triboj de Izrael ne venis kun la komunumo al la Eternulo? ĉar estis farita granda ĵuro pri tiuj, kiuj ne venis al la Eternulo en Micpan, ke ili estos
 
 mortigitaj. 6 Kaj la Izraelidoj ekpentis pri siaj fratoj la Benjamenidoj, kaj diris: Forhakita estas hodiaŭ unu tribo el Izrael! 7 kion ni
 
@@ -2033,14 +1929,9 @@ kiuj ne ekkonis kuŝejon de viro; kaj ili venigis ilin en la tendaron en
 
 13 Kaj la tuta komunumo sendis, por paroli kun la Benjamenidoj,
 
-kiuj estis ĉe la roko Rimon, kaj anonci al ili pacon. 14 Tiam la Benjamenidoj revenis, kaj oni donis al ili la virinojn, kiuj restis vivaj el la virinoj de Jabeŝ en Gilead; sed ne estis sufiĉe por ili. 15 Kaj la po-503
+kiuj estis ĉe la roko Rimon, kaj anonci al ili pacon. 14 Tiam la Benjamenidoj revenis, kaj oni donis al ili la virinojn, kiuj restis vivaj el la virinoj de Jabeŝ en Gilead; sed ne estis sufiĉe por ili. 15 Kaj la popolo bedaŭris pri Benjamen, ĉar la Eternulo faris fendon en la triboj de Izrael.
 
-
-polo bedaŭris pri Benjamen, ĉar la Eternulo faris fendon en la triboj de Izrael.
-
-16 Kaj la plejaĝuloj de la komunumo diris: Kion ni faru al la restintoj koncerne edzinojn? ekstermitaj estas ja la virinoj de Benj-
-
-amen. 17 Kaj ili diris: La restintoj el la Benjamenidoj bezonas ja heredontojn, por ke ne malaperu tribo el Izrael; 18 kaj ni ne povas doni
+16 Kaj la plejaĝuloj de la komunumo diris: Kion ni faru al la restintoj koncerne edzinojn? ekstermitaj estas ja la virinoj de Benjamen. 17 Kaj ili diris: La restintoj el la Benjamenidoj bezonas ja heredontojn, por ke ne malaperu tribo el Izrael; 18 kaj ni ne povas doni
 
 al ili edzinojn el niaj filinoj, ĉar la Izraelidoj ĵuris, dirante: Malbenita estu tiu, kiu donos edzinon al Benjamenido. 19 Sed ili diris: Jen
 
@@ -2106,9 +1997,7 @@ Sed ili levis sian voĉon kaj ploris plue. Kaj Orpa kisis sian bopatrinon, sed R
 
 Sed Rut diris: Ne petegu min, ke mi vin forlasu, aŭ ke mi returnu
 
-min kaj ĉesu sekvi vin; ĉar kien vi iros, mi ankaŭ iros, kaj kie vi noktos, mi ankaŭ noktos; via popolo estos mia popolo, kaj via Dio es-
-
-tos mia Dio. 17 Sur la loko, kie vi mortos, mi ankaŭ mortos, kaj tie
+min kaj ĉesu sekvi vin; ĉar kien vi iros, mi ankaŭ iros, kaj kie vi noktos, mi ankaŭ noktos; via popolo estos mia popolo, kaj via Dio estos mia Dio. 17 Sur la loko, kie vi mortos, mi ankaŭ mortos, kaj tie
 
 oni min enterigos. La Eternulo faru al mi tion kaj pli, se io krom la
 
@@ -2122,9 +2011,7 @@ Kaj ŝi respondis al ili: Ne nomu min Naomi, nomu min Mara; ĉar
 
 la Plejpotenculo faris al mi maldolĉegon; 21 kun pleneco mi foriris,
 
-sed la Eternulo revenigis min malplena; kial do vi nomus min Naomi, konsiderante, ke la Eternulo atestis kontraŭ mi kaj la Plejpo-
-
-tenculo afliktis min? 22 Tiel Naomi revenis, kaj kun ŝi ankaŭ Rut, la
+sed la Eternulo revenigis min malplena; kial do vi nomus min Naomi, konsiderante, ke la Eternulo atestis kontraŭ mi kaj la Plejpotenculo afliktis min? 22 Tiel Naomi revenis, kaj kun ŝi ankaŭ Rut, la
 
 Moabidino, ŝia bofilino, kiu revenis el la lando de Moab; kaj ili venis en Bet-Leęmon je la komenco de la rikolto de hordeo.
 
@@ -2146,15 +2033,11 @@ kaj diris: ŝi estas Moaba knabino, kiu revenis kun Naomi el la lando de Moab; 7
 
 la garboj, post la rikoltistoj; kaj ŝi restis ĉi tie de la mateno ĝis nun; ŝi ĵus sidiĝis en la dometo por iomete da tempo. 8 Kaj Boaz diris al
 
-Rut: ĉu vi aŭdas, mia filino? ne iru kolekti sur la kampo de iu fremdulo, kaj ankaŭ ne foriru de ĉi tie, sed restu ĉi tie kun miaj junuli-
-
-noj; 9 rimarku la kampon, kie ili rikoltas, kaj sekvu ilin; mi jam ordonis al la servistoj, ke ili ne malhelpu vin; kaj kiam vi soifos, iru al la vazaro, kaj trinku el tio, el kio la servistaro ĉerpas. 10 ŝi ĵetis sin vizaĝaltere, kaj diris al li: Kial do mi trovis favoron en viaj okuloj,
+Rut: ĉu vi aŭdas, mia filino? ne iru kolekti sur la kampo de iu fremdulo, kaj ankaŭ ne foriru de ĉi tie, sed restu ĉi tie kun miaj junulinoj; 9 rimarku la kampon, kie ili rikoltas, kaj sekvu ilin; mi jam ordonis al la servistoj, ke ili ne malhelpu vin; kaj kiam vi soifos, iru al la vazaro, kaj trinku el tio, el kio la servistaro ĉerpas. 10 ŝi ĵetis sin vizaĝaltere, kaj diris al li: Kial do mi trovis favoron en viaj okuloj,
 
 ke vi atentas min, kvankam mi estas fremdulino? 11 Kaj Boaz respondis kaj diris al ŝi: Jam estas rakontita al mi ĉio, kion vi faris al
 
-via bopatrino post la morto de via edzo: ke vi forlasis viajn gepatrojn kaj vian naskiĝlandon, kaj iris al popolo, kiun vi ne konis hie-
-
-raŭ nek antaŭhieraŭ. 12 La Eternulo rekompencu vin pro ĉi tiu faro,
+via bopatrino post la morto de via edzo: ke vi forlasis viajn gepatrojn kaj vian naskiĝlandon, kaj iris al popolo, kiun vi ne konis hieraŭ nek antaŭhieraŭ. 12 La Eternulo rekompencu vin pro ĉi tiu faro,
 
 kaj via rekompenco estu plena de la Eternulo, Dio de Izrael, sub
 
@@ -2194,9 +2077,7 @@ estu benata de la Eternulo, kiu ne fortiris Sian favoron for de la vivantoj kaj 
 
 nia parenco, unu el niaj savantoj. 21 Kaj Rut, la Moabidino, diris: Li
 
-ankaŭ diris al mi: Restu kune kun miaj servistoj, ĝis ili finos la tutan rikolton, kiu apartenas al mi. 22 Naomi respondis al sia bofili-
-
-no Rut: Estos bone por vi, mia filino, ke vi ĉiam iru kun liaj junulinoj, ĉar eble oni hontigus vin, se vi irus aliloken. 23 Kaj ŝi kuniĝis
+ankaŭ diris al mi: Restu kune kun miaj servistoj, ĝis ili finos la tutan rikolton, kiu apartenas al mi. 22 Naomi respondis al sia bofilino Rut: Estos bone por vi, mia filino, ke vi ĉiam iru kun liaj junulinoj, ĉar eble oni hontigus vin, se vi irus aliloken. 23 Kaj ŝi kuniĝis
 
 kun la junulinoj de Boaz, por kolekti, ĝis la fino de la rikolto de
 
@@ -2216,9 +2097,7 @@ dum ĉi tiu nokto en la draŝejo; 3 lavu do vin kaj oleu vin kaj vestu
 
 vin per viaj plej bonaj vestoj, kaj iru en la draŝejon; ne vidigu vin al
 
-la viro, antaŭ ol li finos manĝi kaj trinki; 4 kaj kiam li kuŝiĝos, rimarku la lokon, kie li kuŝas, iru tien, malkovru la piedparton de la kuŝe-
-
-jo, kaj kuŝiĝu; kaj li diros al vi, kion vi devos fari. 5 Rut respondis al ŝi: Kion vi diras al mi, tion mi faros. 6 Kaj ŝi iris en la draŝejon, kaj faris tion, kion ŝia bopatrino ordonis al ŝi. 7 Kiam Boaz estis manĝinta kaj trinkinta kaj gajiĝis, li iris por kuŝiĝi malantaŭ grenama-
+la viro, antaŭ ol li finos manĝi kaj trinki; 4 kaj kiam li kuŝiĝos, rimarku la lokon, kie li kuŝas, iru tien, malkovru la piedparton de la kuŝejo, kaj kuŝiĝu; kaj li diros al vi, kion vi devos fari. 5 Rut respondis al ŝi: Kion vi diras al mi, tion mi faros. 6 Kaj ŝi iris en la draŝejon, kaj faris tion, kion ŝia bopatrino ordonis al ŝi. 7 Kiam Boaz estis manĝinta kaj trinkinta kaj gajiĝis, li iris por kuŝiĝi malantaŭ grenama-
 
 so; kaj ŝi venis kviete, kaj malkovris la piedparton de la kuŝejo, kaj
 
@@ -2240,9 +2119,7 @@ volos vin elaĉeti, tiam mi vin elaĉetos, kiel la Eternulo vivas. Kuŝu
 
 ĝis la tagiĝo. 14 Kaj ŝi kuŝis ĉe liaj piedoj ĝis la tagiĝo; sed ŝi leviĝis, antaŭ ol oni povis rekoni unu la alian. Kaj li diris: Mi ne volas, ke
 
-iu sciiĝu, ke ĉi tiu virino estis en mia draŝejo. 15 Kaj li diris: Alportu la ŝalon, kiun vi havas sur vi, kaj tenu ĝin. ŝi ĝin tenis, kaj li en-
-
-mezuris en ĝin ses mezurilojn da hordeo kaj metis ĝin sur ŝin, kaj
+iu sciiĝu, ke ĉi tiu virino estis en mia draŝejo. 15 Kaj li diris: Alportu la ŝalon, kiun vi havas sur vi, kaj tenu ĝin. ŝi ĝin tenis, kaj li enmezuris en ĝin ses mezurilojn da hordeo kaj metis ĝin sur ŝin, kaj
 
 ŝi iris en la urbon. 16 Kiam ŝi alvenis al sia bopatrino, ĉi tiu demandis: Kiel la afero iras ĉe vi, mia filino? Kaj ŝi rakontis al ŝi ĉion, kion la viro faris al ŝi. 17 Kaj ŝi diris plue: La ses mezurilojn da hordeo li ankaŭ donis al mi; ĉar li diris al mi: Ne revenu malplena al via bopatrino. 18 Kaj ĉi tiu diris: Restu, mia filino, ĝis vi sciiĝos, kiel la afero finiĝis; ĉar tiu homo ne ripozos, ĝis la afero estos finita hodiaŭ.
 
@@ -2261,9 +2138,7 @@ loĝantoj kaj en la ĉeesto de la plejaĝuloj de mia popolo. Se vi volas
 
 elaĉeti, aĉetu nun; sed se vi ne volas elaĉeti, diru al mi, por ke mi
 
-sciu; ĉar ne ekzistas iu alia por aĉeti, krom vi, kaj mi estas via postproksimulo. Tiu diris: Mi volas elaĉeti. 5 Tiam Boaz diris: Samtem-
-
-pe, kiam vi aĉetos la kampon el la mano de Naomi kaj de Rut, la
+sciu; ĉar ne ekzistas iu alia por aĉeti, krom vi, kaj mi estas via postproksimulo. Tiu diris: Mi volas elaĉeti. 5 Tiam Boaz diris: Samtempe, kiam vi aĉetos la kampon el la mano de Naomi kaj de Rut, la
 
 Moabidino, edzino de la mortinto, vi ankaŭ prenos sur vin la devon
 
@@ -2271,9 +2146,7 @@ restarigi la nomon de la mortinto al lia heredaĵo. 6 Kaj la parenco
 
 diris: Mi ne povas elaĉeti al mi, por ke mi ne pereigu mian propran
 
-heredaĵon; elaĉetu al vi mian aĉetotaĵon, ĉar vere mi ne povas elaĉeti. 7 Sed de la antikva tempo ekzistis kutimo en Izrael, pri elaĉeta-
-
-do kaj ŝanĝado, por firmigi ĉion: oni detiras sian ŝuon kaj donas ĝin
+heredaĵon; elaĉetu al vi mian aĉetotaĵon, ĉar vere mi ne povas elaĉeti. 7 Sed de la antikva tempo ekzistis kutimo en Izrael, pri elaĉetado kaj ŝanĝado, por firmigi ĉion: oni detiras sian ŝuon kaj donas ĝin
 
 al sia proksimulo; kaj tio estas la atesto en Izrael. 8 La parenco diris al Boaz: Elaĉetu al vi; kaj li detiris sian ŝuon. 9 Kaj Boaz diris al la plejaĝuloj kaj al la popolamaso: Hodiaŭ vi estas atestantoj, ke mi
 
@@ -2283,9 +2156,7 @@ Kiljon kaj Ma˛lon; 10 kaj ankaŭ Ruton, la Moabidinon, la edzinon
 
 de Ma˛lon, mi akiris al mi kiel edzinon, por restarigi la nomon de
 
-la mortinto al lia heredaĵo, por ke la nomo de la mortinto ne estingiĝu inter liaj fratoj kaj ĉe la pordego de lia loko; vi estas atestan-
-
-toj hodiaŭ. 11 Kaj la tuta ĉeestantaro, kiu troviĝis ĉe la pordego, kiel
+la mortinto al lia heredaĵo, por ke la nomo de la mortinto ne estingiĝu inter liaj fratoj kaj ĉe la pordego de lia loko; vi estas atestantoj hodiaŭ. 11 Kaj la tuta ĉeestantaro, kiu troviĝis ĉe la pordego, kiel
 
 ankaŭ la plejaĝuloj, respondis: Ni estas atestantoj; la Eternulo faru,
 
@@ -2306,9 +2177,7 @@ virinoj diris al Naomi: Benata estu la Eternulo, kiu ne lasis vin sen
 
 parenco hodiaŭ, kaj li estu fama en Izrael; 15 kaj li estu al vi ĝojiganto, kaj prizorganto de via maljuneco; ĉar via bofilino, kiu amas vin
 
-kaj kiu estas al vi pli bona ol sep filoj, naskis lin. 16 Kaj Naomi prenis la infanon kaj metis ĝin sur sian bruston kaj fariĝis ĝia vartisti-
-
-no. 17 Kaj la najbarinoj donis al li nomon, dirante: Filo naskiĝis al
+kaj kiu estas al vi pli bona ol sep filoj, naskis lin. 16 Kaj Naomi prenis la infanon kaj metis ĝin sur sian bruston kaj fariĝis ĝia vartistino. 17 Kaj la najbarinoj donis al li nomon, dirante: Filo naskiĝis al
 
 Naomi; kaj ili nomis lin Obed. Li estas la patro de Jiŝaj, patro de
 
@@ -2333,9 +2202,7 @@ la nomo de la dua estis Penina. Penina havis infanojn, sed ˘ana ne
 
 havis infanojn. 3 Tiu viro ĉiujare iradis el sia urbo, por adorkliniĝi
 
-kaj fari oferon al la Eternulo Cebaot en ŝilo; kaj tie ˘ofni kaj Pineąs, du filoj de Eli, estis pastroj de la Eternulo. 4 Unu tagon Elka-
-
-na faris oferon, kaj li donis al sia edzino Penina kaj al ĉiuj ŝiaj filoj kaj filinoj partojn; 5 kaj al ˘ana li kun malĝojo donis unu parton, ĉar
+kaj fari oferon al la Eternulo Cebaot en ŝilo; kaj tie ˘ofni kaj Pineąs, du filoj de Eli, estis pastroj de la Eternulo. 4 Unu tagon Elkana faris oferon, kaj li donis al sia edzino Penina kaj al ĉiuj ŝiaj filoj kaj filinoj partojn; 5 kaj al ˘ana li kun malĝojo donis unu parton, ĉar
 
 ˘anan li amis, sed la Eternulo ŝlosis ŝian uteron. 6 Kaj ŝia konkurantino afliktis ŝin kaj tre incitis ŝin kaŭze de tio, ke la Eternulo ŝlosis ŝian uteron. 7 Tiel estis farate ĉiujare; kiam ŝi iradis al la domo
 
@@ -2343,9 +2210,7 @@ de la Eternulo, la konkurantino tiel incitadis ŝin, ke ŝi ploris kaj ne
 
 manĝis. 8 Kaj ŝia edzo Elkana diris al ŝi: ˘ana, kial vi ploras? kaj kial vi ne manĝas? kaj kial tiel afliktiĝas via koro? ĉu mi ne estas por vi
 
-pli bona ol dek filoj? 9 Kaj ˘ana leviĝis, manĝinte en ŝilo kaj trinkinte. Kaj la pastro Eli sidis sur seĝo ĉe la fosto de la templo de la Eter-
-
-nulo. 10 Kaj ŝi estis tre malĝoja, kaj preĝis al la Eternulo, kaj forte
+pli bona ol dek filoj? 9 Kaj ˘ana leviĝis, manĝinte en ŝilo kaj trinkinte. Kaj la pastro Eli sidis sur seĝo ĉe la fosto de la templo de la Eternulo. 10 Kaj ŝi estis tre malĝoja, kaj preĝis al la Eternulo, kaj forte
 
 ploris. 11 Kaj ŝi faris sanktan promeson, kaj diris: Ho Eternulo Cebaot! se Vi rigardos la suferon de Via sklavino kaj rememoros min
 
@@ -2378,9 +2243,7 @@ reiris kaj venis al sia domo en Rama. Kaj Elkana ekkonis sian edzinon ˘ana, kaj
 
 gravediĝis kaj naskis filon, kaj ŝi donis al li la nomon Samuel, ĉar:
 
-De la Eternulo mi lin elpetis. 21 La viro Elkana kun sia tuta domanaro iris, por oferi al la Eternulo la ĉiujaran oferon kaj sian prome-
-
-sitaĵon. 22 Sed ˘ana ne iris, sed ŝi diris al sia edzo: Kiam la knabo
+De la Eternulo mi lin elpetis. 21 La viro Elkana kun sia tuta domanaro iris, por oferi al la Eternulo la ĉiujaran oferon kaj sian promesitaĵon. 22 Sed ˘ana ne iris, sed ŝi diris al sia edzo: Kiam la knabo
 
 estos demamigita, tiam mi venigos lin, ke li aperu antaŭ la Eternulo
 
@@ -2530,9 +2393,7 @@ filojn kaj du filinojn; kaj la knabo Samuel kreskis antaŭ la Eternulo.
 
 22 Eli estis tre maljuna; li aŭdis ĉion, kiel agas liaj filoj kun ĉiuj
 
-Izraelidoj, kaj ke ili kuŝas kun la virinoj, kiuj kolektiĝas antaŭ la por-do de la tabernaklo de kunveno. 23 Kaj li diris al ili: Kial vi faras tiajn agojn? ĉar mi aŭdas pri viaj malbonaj agoj de ĉi tiu tuta popo-
-
-lo. 24 Ne, miaj infanoj, ne bona estas la famo, kiun mi aŭdas; vi devojigas la popolon de la Eternulo. 25 Se pekas homo kontraŭ homo,
+Izraelidoj, kaj ke ili kuŝas kun la virinoj, kiuj kolektiĝas antaŭ la por-do de la tabernaklo de kunveno. 23 Kaj li diris al ili: Kial vi faras tiajn agojn? ĉar mi aŭdas pri viaj malbonaj agoj de ĉi tiu tuta popolo. 24 Ne, miaj infanoj, ne bona estas la famo, kiun mi aŭdas; vi devojigas la popolon de la Eternulo. 25 Se pekas homo kontraŭ homo,
 
 povas defendi lin Dio; sed se homo pekas kontraŭ la Eternulo, tiam
 
@@ -2546,9 +2407,7 @@ Egiptujo, en la domo de Faraono; 28 kaj Mi elektis lin el ĉiuj triboj
 
 de Izrael kiel pastron por Mi, ke li oferu sur Mia altaro, ke li fumigu incenson, ke li portu efodon antaŭ Mi; kaj Mi donis al la domo
 
-de via patro ĉiujn fajroferojn de la Izraelidoj. 29 Kial do vi piedpremas Mian buĉoferon kaj farunoferon, kiujn Mi starigis por la loĝe-
-
-jo? vi honoras viajn filojn pli ol Min, por grasigi vin per la unuaj
+de via patro ĉiujn fajroferojn de la Izraelidoj. 29 Kial do vi piedpremas Mian buĉoferon kaj farunoferon, kiujn Mi starigis por la loĝejo? vi honoras viajn filojn pli ol Min, por grasigi vin per la unuaj
 
 partoj de ĉiuj oferdonoj de Mia popolo Izrael. 30 Tial la Eternulo,
 
@@ -2564,9 +2423,7 @@ bonoj, kiuj estos farataj al Izrael; kaj neniam estos maljunulo en via
 
 domo. 33 Sed Mi neniun ekstermos ĉe vi de antaŭ Mia altaro, por
 
-ke viaj okuloj konsumiĝu kaj via animo turmentiĝu; ĉiu, kiu naskiĝas en via domo, mortos en la vira aĝo. 34 Kaj jen estas por vi la pru-
-
-vosigno, kiu plenumiĝos sur viaj du filoj, sur ˘ofni kaj Pineąs: en
+ke viaj okuloj konsumiĝu kaj via animo turmentiĝu; ĉiu, kiu naskiĝas en via domo, mortos en la vira aĝo. 34 Kaj jen estas por vi la pruvosigno, kiu plenumiĝos sur viaj du filoj, sur ˘ofni kaj Pineąs: en
 
 unu tago ili ambaŭ mortos. 35 Kaj Mi starigos por Mi pastron fidelan, kiu agados laŭ Mia koro kaj laŭ Mia animo; kaj Mi konstruos
 
@@ -2582,9 +2439,7 @@ min aliĝi al ia el la pastraĵoj, por ke mi povu manĝi pecon da pano.
 
 1 La knabo Samuel servadis al la Eternulo antaŭ Eli; kaj la vorto de
 
-la Eternulo estis grandpreza en tiu tempo; ne aperadis ofte profetaj vizioj. 2 En tiu tempo unu fojon Eli kuŝis sur sia loko (lia vida-
-
-do komencis malakriĝi, ke li ne povis vidi); 3 kaj la lucerno de Dio
+la Eternulo estis grandpreza en tiu tempo; ne aperadis ofte profetaj vizioj. 2 En tiu tempo unu fojon Eli kuŝis sur sia loko (lia vidado komencis malakriĝi, ke li ne povis vidi); 3 kaj la lucerno de Dio
 
 ankoraŭ ne estingiĝis, kaj Samuel kuŝis en la templo de la Eternulo, kie estis la kesto de Dio; 4 tiam la Eternulo vokis Samuelon, kaj
 
@@ -2603,9 +2458,7 @@ la vorto de la Eternulo. 8 Kaj la Eternulo denove vokis Samuelon la
 trian fojon; kaj li leviĝis kaj iris al Eli, kaj diris: Jen mi estas, kiel vi vokis min. Tiam Eli komprenis, ke la Eternulo vokis la knabon. 9 Kaj
 
 
-Eli diris al Samuel: Iru, kuŝiĝu; kaj se vi estos vokata, tiam diru: Parolu, ho Eternulo, ĉar Via sklavo aŭskultas. Kaj Samuel iris kaj kuŝi-
-
-ĝis sur sia loko. 10 Kaj venis la Eternulo kaj stariĝis, kaj vokis kiel la antaŭajn fojojn: Samuel, Samuel! Kaj Samuel diris: Parolu, ĉar Via
+Eli diris al Samuel: Iru, kuŝiĝu; kaj se vi estos vokata, tiam diru: Parolu, ho Eternulo, ĉar Via sklavo aŭskultas. Kaj Samuel iris kaj kuŝiĝis sur sia loko. 10 Kaj venis la Eternulo kaj stariĝis, kaj vokis kiel la antaŭajn fojojn: Samuel, Samuel! Kaj Samuel diris: Parolu, ĉar Via
 
 sklavo aŭskultas. 11 Tiam la Eternulo diris al Samuel: Jen Mi faros
 
@@ -2619,17 +2472,11 @@ domon por ĉiam pro la krimo, ke li sciis, ke liaj filoj venigas malbenon sur si
 
 Eli, ke neniam pekliberiĝos la krimo de la domo de Eli per buĉofero
 
-nek per farunofero. 15 Kaj Samuel kuŝis ĝis la mateno; poste li malfermis la pordojn de la domo de la Eternulo. Sed Samuel timis ra-
+nek per farunofero. 15 Kaj Samuel kuŝis ĝis la mateno; poste li malfermis la pordojn de la domo de la Eternulo. Sed Samuel timis raporti pri la vizio al Eli. 16 Kaj Eli vokis Samuelon, kaj diris: Samuel,
 
-porti pri la vizio al Eli. 16 Kaj Eli vokis Samuelon, kaj diris: Samuel,
+mia filo! Kaj ĉi tiu diris: Jen mi estas. 17 Kaj tiu diris: Kia estas la afero, pri kiu Li parolis al vi? mi petas, ne kaŝu antaŭ mi; tion kaj ankoraŭ pli faru al vi Dio, se vi kaŝos antaŭ mi ion el ĉio, kion Li diris al vi. 18 Kaj Samuel rakontis al li ĉion, kaj nenion kaŝis antaŭ li.
 
-mia filo! Kaj ĉi tiu diris: Jen mi estas. 17 Kaj tiu diris: Kia estas la afero, pri kiu Li parolis al vi? mi petas, ne kaŝu antaŭ mi; tion kaj ankoraŭ pli faru al vi Dio, se vi kaŝos antaŭ mi ion el ĉio, kion Li di-
-
-ris al vi. 18 Kaj Samuel rakontis al li ĉion, kaj nenion kaŝis antaŭ li.
-
-Kaj li diris: Li estas la Eternulo; Li faru tion, kio plaĉas al Li. 19 Kaj Samuel kreskis, kaj la Eternulo estis kun li; kaj neniun el Liaj vortoj li faligis sur la teron. 20 Kaj eksciis la tuta Izrael, de Dan ĝis Beerŝeba, ke Samuel fariĝis fidinda profeto de la Eternulo. 21 Kaj la Eter-
-
-nulo plue aperadis en ŝilo, post kiam la Eternulo revelaciis Sin al
+Kaj li diris: Li estas la Eternulo; Li faru tion, kio plaĉas al Li. 19 Kaj Samuel kreskis, kaj la Eternulo estis kun li; kaj neniun el Liaj vortoj li faligis sur la teron. 20 Kaj eksciis la tuta Izrael, de Dan ĝis Beerŝeba, ke Samuel fariĝis fidinda profeto de la Eternulo. 21 Kaj la Eternulo plue aperadis en ŝilo, post kiam la Eternulo revelaciis Sin al
 
 Samuel en ŝilo per la parolo de la Eternulo.
 
@@ -2660,15 +2507,11 @@ venis en la tendaron, tiam la tuta Izrael faris tian grandan kriadon,
 
 ke la tero ekbruis. 6 Kiam la Filiŝtoj aŭdis la laŭtan kriadon, ili diris; Kion signifas ĉi tiu granda kaj forta kriado en la tendaro de la
 
-Hebreoj? Kaj ili eksciis, ke la kesto de la Eternulo venis en la tendaron. 7 Kaj la Filiŝtoj ektimis, ĉar ili diris: Venis Dio en la tendar-
-
-on. Kaj ili diris: Ve al ni! ĉar ne estis tiel antaŭe. 8 Ve al ni! kiu savos nntraŭ la manoj de tiuj fortaj dioj? tio estas tiuj dioj, kiuj
+Hebreoj? Kaj ili eksciis, ke la kesto de la Eternulo venis en la tendaron. 7 Kaj la Filiŝtoj ektimis, ĉar ili diris: Venis Dio en la tendaron. Kaj ili diris: Ve al ni! ĉar ne estis tiel antaŭe. 8 Ve al ni! kiu savos nntraŭ la manoj de tiuj fortaj dioj? tio estas tiuj dioj, kiuj
 
 frapis la Egiptojn per ĉiaj frapoj en la dezerto. 9 Estu kuraĝaj kaj
 
-viraj, ho Filiŝtoj, por ke vi ne fariĝu sklavoj al la Hebreoj, kiel ili estis sklavoj al vi; estu viroj kaj batalu. 10 Kaj la Filiŝtoj batalis, kaj la Izraelidoj estis venkobatitaj, kaj ili forkuris ĉiu al sia tendo; kaj la venkobato estis tre granda, kaj falis el la Izraelidoj tridek mil piediran-
-
-toj. 11 Kaj la kesto de Dio estis prenita, kaj la du filoj de Eli, ˘ofni
+viraj, ho Filiŝtoj, por ke vi ne fariĝu sklavoj al la Hebreoj, kiel ili estis sklavoj al vi; estu viroj kaj batalu. 10 Kaj la Filiŝtoj batalis, kaj la Izraelidoj estis venkobatitaj, kaj ili forkuris ĉiu al sia tendo; kaj la venkobato estis tre granda, kaj falis el la Izraelidoj tridek mil piedirantoj. 11 Kaj la kesto de Dio estis prenita, kaj la du filoj de Eli, ˘ofni
 
 kaj Pineąs, mortis. 12 Unu Benjamenido kuris el la militistaro kaj
 
@@ -2752,9 +2595,7 @@ malgrandajn, tiel ankaŭ la grandajn, kaj aperis sur ili tuberoj.
 
 Tiam ili forsendis la keston de Dio en Ekronon. Sed kiam la kesto
 
-de Dio venis en Ekronon, la Ekronanoj ekkriis, dirante: Oni alportis al ni la keston de la Dio de Izrael, por mortigi nin kaj nian po-
-
-polon. 11 Ili sendis kaj kunvenigis ĉiujn estrojn de la Filiŝtoj, kaj diris: Forsendu la keston de la Dio de Izrael, ke ĝi revenu sur sian lokon
+de Dio venis en Ekronon, la Ekronanoj ekkriis, dirante: Oni alportis al ni la keston de la Dio de Izrael, por mortigi nin kaj nian popolon. 11 Ili sendis kaj kunvenigis ĉiujn estrojn de la Filiŝtoj, kaj diris: Forsendu la keston de la Dio de Izrael, ke ĝi revenu sur sian lokon
 
 kaj ne mortigu nin kaj nian popolon; ĉar en la tuta urbo estis morta
 
@@ -2781,9 +2622,7 @@ kiuj ruinigis la landon, kaj faru honoron al la Dio de Izrael; tiam Li
 
 eble malplipezigos Sian manon sur vi kaj sur viaj dioj kaj sur via
 
-lando. 6 Kial vi obstinigus vian koron, kiel obstinigis sian koron Faraono kaj la Egiptoj? kiam Li montris sur ili Sian forton, ili ja forli-
-
-berigis ilin, ke ili iru. 7 Nun faru novan ĉaron, kaj prenu du suĉigantajn bovinojn, kiuj ankoraŭ ne havis sur si jugon, kaj jungu la bo-
+lando. 6 Kial vi obstinigus vian koron, kiel obstinigis sian koron Faraono kaj la Egiptoj? kiam Li montris sur ili Sian forton, ili ja forliberigis ilin, ke ili iru. 7 Nun faru novan ĉaron, kaj prenu du suĉigantajn bovinojn, kiuj ankoraŭ ne havis sur si jugon, kaj jungu la bo-
 
 vinojn al la ĉaro, kaj iliajn idojn forkonduku de ili hejmen. 8 Kaj
 
@@ -2818,9 +2657,7 @@ objektojn, kaj ili metis tion sur la grandan ŝtonon; kaj la loĝantoj de
 
 Bet-ŝemeŝ faris bruloferojn kaj buĉis buĉoferojn al la Eternulo en
 
-tiu tago. 16 Kaj la kvin estroj de la Filiŝtoj vidis, kaj reiris en Ekronon en la sama tago. 17 Kaj jen estas la oraj tuberoj, kiujn la Filiŝ-
-
-toj donis kiel prokulpan oferon al la Eternulo: unu pro Aŝdod, unu
+tiu tago. 16 Kaj la kvin estroj de la Filiŝtoj vidis, kaj reiris en Ekronon en la sama tago. 17 Kaj jen estas la oraj tuberoj, kiujn la Filiŝtoj donis kiel prokulpan oferon al la Eternulo: unu pro Aŝdod, unu
 
 pro Gaza, unu pro Aŝkelon, unu pro Gat, unu pro Ekron. 18 La oraj
 
@@ -2865,9 +2702,7 @@ la Izraelidoj forigis la Baalojn kaj la Aŝtarojn, kaj komencis servadi al la Et
 
 5 Kaj Samuel diris: Kunvenigu la tutan Izraelon en Micpan, kaj
 
-mi preĝos por vi al la Eternulo. 6 Kaj ili kunvenis en Micpan, kaj ĉerpis akvon kaj verŝis antaŭ la Eternulo, kaj fastis en tiu tago, kaj di-
-
-ris tie: Ni pekis antaŭ la Eternulo. Kaj Samuel juĝis la Izraelidojn en
+mi preĝos por vi al la Eternulo. 6 Kaj ili kunvenis en Micpan, kaj ĉerpis akvon kaj verŝis antaŭ la Eternulo, kaj fastis en tiu tago, kaj diris tie: Ni pekis antaŭ la Eternulo. Kaj Samuel juĝis la Izraelidojn en
 
 Micpa. 7 Kiam la Filiŝtoj aŭdis, ke la Izraelidoj kolektiĝis en Micpa,
 
@@ -2934,16 +2769,11 @@ al siaj servantoj. 16 Kaj viajn servantojn kaj servantinojn kaj viajn
 
 plej bonajn junulojn kaj viajn azenojn li prenos, kaj uzos por siaj
 
-laboroj. 17 El viaj ŝafoj li prenos dekonon, kaj vi fariĝos por li sklavoj. 18 Tiam vi ekkrios pro via reĝo, kiun vi elektis al vi, sed la Eter-
-
-
-nulo tiam ne aŭskultos vin. 19 Sed la popolo ne volis obei la voĉon
+laboroj. 17 El viaj ŝafoj li prenos dekonon, kaj vi fariĝos por li sklavoj. 18 Tiam vi ekkrios pro via reĝo, kiun vi elektis al vi, sed la Eternulo tiam ne aŭskultos vin. 19 Sed la popolo ne volis obei la voĉon
 
 de Samuel kaj diris; Ne, reĝo estu super ni; 20 kaj ni ankaŭ estu kiel
 
-ĉiuj popoloj, kaj nia reĝo juĝadu nin kaj iradu antaŭ ni kaj kondukadu niajn militojn. 21 Kaj Samuel aŭskultis ĉiujn vortojn de la po-
-
-polo, kaj raportis ilin al la Eternulo. 22 Kaj la Eternulo diris al Samuel: Obeu ilian voĉon, kaj starigu super ili reĝon. Kaj Samuel diris
+ĉiuj popoloj, kaj nia reĝo juĝadu nin kaj iradu antaŭ ni kaj kondukadu niajn militojn. 21 Kaj Samuel aŭskultis ĉiujn vortojn de la popolo, kaj raportis ilin al la Eternulo. 22 Kaj la Eternulo diris al Samuel: Obeu ilian voĉon, kaj starigu super ili reĝon. Kaj Samuel diris
 
 al la viroj de Izrael: Iru ĉiu en sian urbon.
 
@@ -2975,9 +2805,7 @@ Saul diris al sia junulo: Bone vi diris; ni iru. Kaj ili iris en la urbon, en ki
 
 hodiaŭ la popolo alportas buĉoferon sur la altaĵo. 13 Kiam vi eniros
 
-en la urbon, vi tuj trovos lin, antaŭ ol li iros sur la altaĵon, por manĝi; ĉar la popolo ne manĝas antaŭ lia veno, ĉar li benas la buĉofe-
-
-ron, kaj nur poste manĝas la invititoj. Iru do, ĉar nun vi lin trovos.
+en la urbon, vi tuj trovos lin, antaŭ ol li iros sur la altaĵon, por manĝi; ĉar la popolo ne manĝas antaŭ lia veno, ĉar li benas la buĉoferon, kaj nur poste manĝas la invititoj. Iru do, ĉar nun vi lin trovos.
 
 14 Kaj ili iris supren en la urbon. Apenaŭ ili venis en la mezon de la
 
@@ -3001,9 +2829,7 @@ kaj mi diros al vi ĉion, kio estas en via koro. 20 Kaj pri la azeninoj,
 
 kiuj perdiĝis ĉe vi antaŭ tri tagoj, ne zorgu, ĉar ili estas trovitaj. Kaj al kiu apartenos ĉio plej bona en Izrael? ĉu ne al vi kaj al la tuta
 
-domo de via patro? 21 Saul respondis kaj diris: Mi estas ja Benjamenido, el la plej malgrandaj triboj de Izrael, kaj mia familio es-
-
-tas la plej malgranda el ĉiuj familioj de la tribo de Benjamen; kial
+domo de via patro? 21 Saul respondis kaj diris: Mi estas ja Benjamenido, el la plej malgrandaj triboj de Izrael, kaj mia familio estas la plej malgranda el ĉiuj familioj de la tribo de Benjamen; kial
 
 
 do vi diris al mi tiajn vortojn? 22 Tiam Samuel prenis Saulon kaj lian
@@ -3040,9 +2866,7 @@ al Saul: Diru al la junulo, ke li iru antaŭen (kaj tiu iris antaŭen); kaj vi h
 
 1 Tiam Samuel prenis kruĉeton kun oleo kaj verŝis sur lian kapon,
 
-kaj kisis lin, kaj diris: Vidu, la Eternulo sanktoleis vin kiel ĉefon super Sia heredaĵo. 2 Kiam vi hodiaŭ foriros de mi, vi trovos ĉe la tom-
-
-bo de Raęl, en la regiono de Benjamen, en Celca˛, du homojn, kiuj
+kaj kisis lin, kaj diris: Vidu, la Eternulo sanktoleis vin kiel ĉefon super Sia heredaĵo. 2 Kiam vi hodiaŭ foriros de mi, vi trovos ĉe la tombo de Raęl, en la regiono de Benjamen, en Celca˛, du homojn, kiuj
 
 diros al vi: Estas trovitaj la azeninoj, kiujn vi iris serĉi, kaj jen via patro ĉesis pensi pri la azeninoj, kaj estas maltrankvila pri vi, dirante: Kion mi faru koncerne mian filon? 3 Kaj kiam vi foriros de tie
 
@@ -3061,9 +2885,7 @@ irantaj malsupren de la altaĵo, kaj antaŭ ili psalteron, tamburinon,
 
 fluton, kaj harpon, kaj ili profetas. 6 Kaj penetros vin la spirito de la Eternulo, kaj vi ekprofetos kune kun ili, kaj vi fariĝos alia homo.
 
-Kiam plenumiĝos super vi ĉi tiuj antaŭsignoj, tiam faru, kion bontrovos via mano, ĉar Dio estas kun vi. 8 Kaj vi iros antaŭ mi en Gil-
-
-galon; poste mi venos al vi, por fari bruloferojn, por buĉi pacoferojn. Sep tagojn atendu, ĝis mi venos al vi, kaj sciigos al vi, kion vi
+Kiam plenumiĝos super vi ĉi tiuj antaŭsignoj, tiam faru, kion bontrovos via mano, ĉar Dio estas kun vi. 8 Kaj vi iros antaŭ mi en Gilgalon; poste mi venos al vi, por fari bruloferojn, por buĉi pacoferojn. Sep tagojn atendu, ĝis mi venos al vi, kaj sciigos al vi, kion vi
 
 devas fari. 9 Kaj kiam li turnis siajn ŝultrojn, por foriri de Samuel,
 
@@ -3113,9 +2935,7 @@ la popolo, kaj de la ŝultroj supren li estis pli alta ol la tuta popolo.
 
 elektis? ĉar ne ekzistas simila al li en la tuta popolo. Kaj la tuta popolo ekkriis, kaj diris: Vivu la reĝo!
 
-25 Kaj Samuel klarigis al la popolo la rajtojn de la reĝado, kaj skribis tion en libron kaj metis antaŭ la Eternulon. Kaj Samuel foriri-
-
-gis la tutan popolon ĉiun al lia domo. 26 Kaj Saul ankaŭ iris al sia
+25 Kaj Samuel klarigis al la popolo la rajtojn de la reĝado, kaj skribis tion en libron kaj metis antaŭ la Eternulon. Kaj Samuel foririgis la tutan popolon ĉiun al lia domo. 26 Kaj Saul ankaŭ iris al sia
 
 domo en Gibean; kaj iris kun li la militistoj, kies koron Dio ektuŝis.
 
@@ -3125,9 +2945,7 @@ aŭdas.
 
 ĉapitro
 
-1 Venis Naąŝ la Amonido, kaj stariĝis tendare antaŭ Jabeŝ en Gilead. Kaj ĉiuj loĝantoj de Jabeŝ diris al Naąŝ: Faru kun ni interli-
-
-gon, kaj ni servos al vi. 2 Sed Naąŝ la Amonido diris al ili: Mi faros kun la kondiĉo, ke al ĉiuj el vi mi elpikos la dekstran okulon kaj
+1 Venis Naąŝ la Amonido, kaj stariĝis tendare antaŭ Jabeŝ en Gilead. Kaj ĉiuj loĝantoj de Jabeŝ diris al Naąŝ: Faru kun ni interligon, kaj ni servos al vi. 2 Sed Naąŝ la Amonido diris al ili: Mi faros kun la kondiĉo, ke al ĉiuj el vi mi elpikos la dekstran okulon kaj
 
 per tio metos malhonoron sur la tutan Izraelon. 3 Tiam diris al li la
 
@@ -3136,9 +2954,7 @@ plejaĝuloj de Jabeŝ: Donu al ni tempon de sep tagoj, por ke ni sendu
 senditojn en ĉiujn regionojn de Izrael; kaj se neniu nin helpos, tiam
 
 
-ni eliros al vi. 4 Kaj venis la senditoj en Gibean de Saul kaj diris tiujn vortojn al la oreloj de la popolo, kaj la tuta popolo laŭte ekplo-
-
-ris. 5 Sed jen Saul venas de la kampo malantaŭ la bovoj. Kaj Saul
+ni eliros al vi. 4 Kaj venis la senditoj en Gibean de Saul kaj diris tiujn vortojn al la oreloj de la popolo, kaj la tuta popolo laŭte ekploris. 5 Sed jen Saul venas de la kampo malantaŭ la bovoj. Kaj Saul
 
 diris: Kio estas al la popolo, ke ili ploras? Kaj oni transdiris al li la vortojn de la loĝantoj de Jabeŝ. 6 Kaj la spirito de Dio penetris Saulon, kiam li aŭdis tiujn vortojn, kaj forte ekflamis lia kolero. 7 Kaj li prenis paron da bovoj kaj dishakis ilin, kaj dissendis la partojn per
 
@@ -3154,9 +2970,7 @@ mil, kaj la nombro de la Jehudaidoj estis tridek mil. 9 Kaj ili diris al
 
 la venintaj senditoj: Tiel diru al la loĝantoj de Jabeŝ en Gilead: Morgaŭ venos al vi helpo, kiam la suno brilos varmege. Kaj la senditoj
 
-venis kaj raportis al la loĝantoj de Jabeŝ, kaj tiuj ĝojis. 10 Kaj la loĝantoj de Jabeŝ diris: Morgaŭ ni eliros al vi, por ke vi agu kun ni, kiel plaĉos al vi. 11 En la sekvanta tago Saul dividis la popolon en tri taĉ-
-
-mentojn, kaj ili eniris en la tendaron dum la matena gardotempo,
+venis kaj raportis al la loĝantoj de Jabeŝ, kaj tiuj ĝojis. 10 Kaj la loĝantoj de Jabeŝ diris: Morgaŭ ni eliros al vi, por ke vi agu kun ni, kiel plaĉos al vi. 11 En la sekvanta tago Saul dividis la popolon en tri taĉmentojn, kaj ili eniris en la tendaron dum la matena gardotempo,
 
 kaj venkobatis la Amonidojn, antaŭ ol la tago fariĝis varma; la restintoj diskuris tiel, ke ne restis eĉ du kune. 12 Kaj la popolo diris al Samuel: Kiuj estas tiuj, kiuj diris: ĉu Saul reĝos super ni? Donu tiujn homojn, ke ni ilin mortigu. 13 Sed Saul diris: Neniun oni devas
 
@@ -3181,9 +2995,7 @@ reĝo iras antaŭ vi, kaj mi maljuniĝis kaj griziĝis, kaj miaj filoj estas
 
 kies bovon mi prenis? kaj kies azenon mi prenis? kaj kontraŭ kiu mi
 
-agis maljuste? kaj kiun mi premis? kaj el kies mano mi prenis subaĉeton, por ke mi kovru miajn okulojn koncerne lin? kaj mi repa-
-
-gos al vi. 4 Sed ili diris: Vi faris al ni nenian perfortaĵon nek maljustaĵon, kaj vi nenion prenis el ies mano. 5 Kaj li diris al ili: La Eter-
+agis maljuste? kaj kiun mi premis? kaj el kies mano mi prenis subaĉeton, por ke mi kovru miajn okulojn koncerne lin? kaj mi repagos al vi. 4 Sed ili diris: Vi faris al ni nenian perfortaĵon nek maljustaĵon, kaj vi nenion prenis el ies mano. 5 Kaj li diris al ili: La Eter-
 
 nulo estas atestanto antaŭ vi, kaj Lia sanktoleito estas atestanto
 
@@ -3232,9 +3044,7 @@ granda estas via malbono, kiun vi faris antaŭ la Eternulo, petante
 
 por vi reĝon. 18 Kaj Samuel ekvokis al la Eternulo, kaj la Eternulo
 
-donis tondrojn kaj pluvon en tiu tago; kaj forte ektimis la tuta popolo la Eternulon kaj Samuelon. 19 Kaj la tuta popolo diris al Sam-
-
-uel: Preĝu por viaj sklavoj al la Eternulo, via Dio, por ke ni ne mortu; ĉar al ĉiuj niaj pekoj ni aldonis ankoraŭ malbonagon per tio, ke
+donis tondrojn kaj pluvon en tiu tago; kaj forte ektimis la tuta popolo la Eternulon kaj Samuelon. 19 Kaj la tuta popolo diris al Samuel: Preĝu por viaj sklavoj al la Eternulo, via Dio, por ke ni ne mortu; ĉar al ĉiuj niaj pekoj ni aldonis ankoraŭ malbonagon per tio, ke
 
 ni petis por ni reĝon. 20 Sed Samuel diris al la popolo: Ne timu; vi
 
@@ -3366,9 +3176,7 @@ kaj ni klarigos al vi aferon. Tiam Jonatan diris al sia armilportisto:
 
 Sekvu min, ĉar la Eternulo transdonis ilin en la manojn de Izrael.
 
-13 Kaj Jonatan ekgrimpis per siaj manoj kaj piedoj, kaj lia armilportisto post li. Tiam ili ekfalis antaŭ Jonatan, kaj lia armilportisto mor-
-
-tigis ilin post li. 14 La unua mortigo, kiun faris Jonatan kaj lia armilportisto, estis ĉirkaŭ dudek homoj, sur la spaco de ĉirkaŭ duonta-
+13 Kaj Jonatan ekgrimpis per siaj manoj kaj piedoj, kaj lia armilportisto post li. Tiam ili ekfalis antaŭ Jonatan, kaj lia armilportisto mortigis ilin post li. 14 La unua mortigo, kiun faris Jonatan kaj lia armilportisto, estis ĉirkaŭ dudek homoj, sur la spaco de ĉirkaŭ duonta-
 
 ga plugado. 15 Tiam fariĝis teruro en la tendaro, sur la kampo, kaj
 
@@ -3379,13 +3187,9 @@ gardostarantoj de Saul en Gibea de Benjamen ekvidis, ke la amaso
 
 disŝutiĝis kaj kuras en diversajn flankojn.
 
-17 Tiam Saul diris al la homoj, kiuj estis ĉe li: Esploru kaj rigardu, kiu foriris de ni. Kaj oni esploris, kaj montriĝis, ke forestas Jo-
+17 Tiam Saul diris al la homoj, kiuj estis ĉe li: Esploru kaj rigardu, kiu foriris de ni. Kaj oni esploris, kaj montriĝis, ke forestas Jonatan kaj lia armilportisto. 18 Kaj Saul diris al A˛ija: Venigu la keston de Dio; ĉar la kesto de Dio estis en tiu tago kun la Izraelidoj.
 
-natan kaj lia armilportisto. 18 Kaj Saul diris al A˛ija: Venigu la keston de Dio; ĉar la kesto de Dio estis en tiu tago kun la Izraelidoj.
-
-Kaj dum Saul parolis ankoraŭ kun la pastro, la tumulto en la tendaro de la Filiŝtoj fariĝis ankoraŭ pli granda. Kaj Saul diris al la pa-
-
-stro: Retiru vian manon. 20 Kaj kolektiĝis Saul kaj la tuta popolo, kiu
+Kaj dum Saul parolis ankoraŭ kun la pastro, la tumulto en la tendaro de la Filiŝtoj fariĝis ankoraŭ pli granda. Kaj Saul diris al la pastro: Retiru vian manon. 20 Kaj kolektiĝis Saul kaj la tuta popolo, kiu
 
 estis kun li, kaj ili venis al la batalejo, kaj jen ili ekvidis, ke la glavo de ĉiu frapas lian proksimulon kaj la konfuzo estas tre granda. 21 Kaj
 
@@ -3393,13 +3197,9 @@ la Hebreoj, kiuj estis kun la Filiŝtoj antaŭe kaj venis kune kun ili en
 
 tendaro ĉirkaŭen, ili ankaŭ aliĝis al la Izraelidoj, kiuj estis kun Saul
 
-kaj Jonatan. 22 Kaj ĉiuj Izraelidoj, kiuj sin kaŝis sur la monto de Efraim, aŭdis, ke la Filiŝtoj forkuras, kaj ili ankaŭ aliĝis kontraŭ ili ba-
+kaj Jonatan. 22 Kaj ĉiuj Izraelidoj, kiuj sin kaŝis sur la monto de Efraim, aŭdis, ke la Filiŝtoj forkuras, kaj ili ankaŭ aliĝis kontraŭ ili batale. 23 Kaj la Eternulo helpis en tiu tago Izraelon; la batalo daŭris
 
-tale. 23 Kaj la Eternulo helpis en tiu tago Izraelon; la batalo daŭris
-
-ĝis Bet-Aven. 24 La Izraelidoj estis lacaj en tiu tago; sed Saul ĵurligis la popolon, dirante: Malbenita estu tiu, kiu manĝos panon an-
-
-taŭ la vespero, antaŭ ol mi venĝos al miaj malamikoj. Kaj la tuta
+ĝis Bet-Aven. 24 La Izraelidoj estis lacaj en tiu tago; sed Saul ĵurligis la popolon, dirante: Malbenita estu tiu, kiu manĝos panon antaŭ la vespero, antaŭ ol mi venĝos al miaj malamikoj. Kaj la tuta
 
 popolo ne gustumis panon. 25 Kaj ĉiuj venis en arbaron; kaj tie estis mielo sur la tero. 26 Kiam la popolo venis en la arbaron, ili vidis,
 
@@ -3411,9 +3211,7 @@ mano, kaj trempis ĝin en la mielĉelaro, kaj almetis sian manon al
 
 la buŝo, kaj liaj okuloj revigliĝis. 28 Tiam unu el la popolo ekparolis, kaj diris: Via patro ĵurligis la popolon, dirante: Malbenita estu
 
-tiu, kiu ion manĝos hodiaŭ; kaj la popolo laciĝis. 29 Tiam Jonatan diris: Mia patro malgajigis la landon; rigardu, kiel revigliĝis miaj oku-
-
-loj, kiam mi gustumis iom el ĉi tiu mielo. 30 Se la popolo manĝus
+tiu, kiu ion manĝos hodiaŭ; kaj la popolo laciĝis. 29 Tiam Jonatan diris: Mia patro malgajigis la landon; rigardu, kiel revigliĝis miaj okuloj, kiam mi gustumis iom el ĉi tiu mielo. 30 Se la popolo manĝus
 
 
 hodiaŭ el la militakiraĵo, kion ĝi prenis de siaj malamikoj kaj kion
@@ -3452,9 +3250,7 @@ mia filo, li estos mortigita. Sed neniu el la tuta popolo respondis al
 
 li. 40 Tiam li diris al ĉiuj Izraelidoj: Vi estos sur unu flanko, kaj mi
 
-kun mia filo Jonatan estos sur la dua flanko. Kaj la popolo respondis al Saul: Faru tion, kio plaĉas al vi. 41 Kaj Saul diris al la Eternu-
-
-lo, Dio de Izrael: Montru, kiu estas prava. Tiam estis trafitaj Jonatan kaj Saul, sed la popolo eliris senkulpa. 42 Tiam Saul diris: Lotu
+kun mia filo Jonatan estos sur la dua flanko. Kaj la popolo respondis al Saul: Faru tion, kio plaĉas al vi. 41 Kaj Saul diris al la Eternulo, Dio de Izrael: Montru, kiu estas prava. Tiam estis trafitaj Jonatan kaj Saul, sed la popolo eliris senkulpa. 42 Tiam Saul diris: Lotu
 
 inter mi kaj mia filo Jonatan. Kaj trafita estis Jonatan. 43 Tiam Saul
 
@@ -3489,9 +3285,7 @@ el la manoj de liaj rabantoj.
 
 kaj la nomo de la pli juna estis Miąl. 50 Kaj la nomo de la edzino
 
-de Saul estis A˛inoam, filino de A˛imaac; kaj la nomo de lia militestro estis Abner, filo de Ner kaj onklo de Saul. 51 Kiŝ estis la pa-
-
-tro de Saul; kaj Ner, patro de Abner, estis filo de Abiel.
+de Saul estis A˛inoam, filino de A˛imaac; kaj la nomo de lia militestro estis Abner, filo de Ner kaj onklo de Saul. 51 Kiŝ estis la patro de Saul; kaj Ner, patro de Abner, estis filo de Abiel.
 
 52 Forta estis la milito kontraŭ la Filiŝtoj dum la tuta vivo de Saul.
 
@@ -3514,9 +3308,7 @@ kion li havas; ne indulgu lin, sed mortigu la virojn kaj virinojn, infanojn kaj 
 
 4 Tiam Saul faris alvokon al la popolo, kaj li kalkulis ilin en Telaim, tie estis ducent mil piedirantoj kaj dek mil viroj el Jehuda. 5 Kaj Saul venis al la urbo de Amalek kaj faris batalon ĉe la torento. 6 Kaj
 
-Saul diris al la Kenidoj: Iru, deturnu vin kaj foriĝu el inter la Amalekidoj, por ke mi ne ekstermu vin kune kun ili; vi faris ja favor-
-
-koraĵon al ĉiuj Izraelidoj, kiam ili iris el Egiptujo. Kaj la Kenidoj foriris el inter la Amalekidoj. 7 Kaj Saul venkobatis Amalekon de ˘avila
+Saul diris al la Kenidoj: Iru, deturnu vin kaj foriĝu el inter la Amalekidoj, por ke mi ne ekstermu vin kune kun ili; vi faris ja favorkoraĵon al ĉiuj Izraelidoj, kiam ili iris el Egiptujo. Kaj la Kenidoj foriris el inter la Amalekidoj. 7 Kaj Saul venkobatis Amalekon de ˘avila
 
 ĝis ŝur, kiu estas antaŭ Egiptujo. 8 Kaj li kaptis Agagon, reĝon de
 
@@ -3534,22 +3326,16 @@ dum la tuta nokto. 12 Kaj Samuel leviĝis frue matene, por iri renkonte al Saul.
 
 starigis al si monumenton kaj poste turnis sin kaj foriris kaj venis
 
-en Gilgalon. 13 Kiam Samuel venis al Saul, Saul diris al li: Estu benita de la Eternulo; mi plenumis la diron de la Eternulo. 14 Sed Sam-
+en Gilgalon. 13 Kiam Samuel venis al Saul, Saul diris al li: Estu benita de la Eternulo; mi plenumis la diron de la Eternulo. 14 Sed Samuel diris: Kion do signifas tiu voĉo de ŝafoj en miaj oreloj, kaj la voĉo de bovoj, kiun mi aŭdas? 15 Kaj Saul respondis: De la Amalekidoj
 
-uel diris: Kion do signifas tiu voĉo de ŝafoj en miaj oreloj, kaj la voĉo de bovoj, kiun mi aŭdas? 15 Kaj Saul respondis: De la Amalekidoj
-
-oni venigis ilin, ĉar la popolo indulgis la plej bonajn ŝafojn kaj bovojn, por buĉoferi ilin al la Eternulo, via Dio; la ceterajn ni ekster-
-
-mis. 16 Sed Samuel diris al Saul: Permesu, mi diros al vi, kion parolis
+oni venigis ilin, ĉar la popolo indulgis la plej bonajn ŝafojn kaj bovojn, por buĉoferi ilin al la Eternulo, via Dio; la ceterajn ni ekstermis. 16 Sed Samuel diris al Saul: Permesu, mi diros al vi, kion parolis
 
 al mi la Eternulo en ĉi tiu nokto. Kaj tiu respondis al li: Diru. 17 Kaj
 
 Samuel diris: ĉu vi ne estis malgranda en viaj okuloj, kaj tamen vi
 
 
-fariĝis estro de la triboj de Izrael, kaj la Eternulo sanktoleis vin reĝo super Izrael? 18 Kaj la Eternulo vojirigis vin, kaj diris: Iru kaj ekstermu la pekulojn la Amalekidojn, kaj militu kontraŭ ili, ĝis vi tute ekstermos ilin. 19 Kial do vi ne obeis la voĉon de la Eternulo, sed di-
-
-rektiĝis al militakiraĵo kaj faris la malbonon antaŭ la okuloj de la
+fariĝis estro de la triboj de Izrael, kaj la Eternulo sanktoleis vin reĝo super Izrael? 18 Kaj la Eternulo vojirigis vin, kaj diris: Iru kaj ekstermu la pekulojn la Amalekidojn, kaj militu kontraŭ ili, ĝis vi tute ekstermos ilin. 19 Kial do vi ne obeis la voĉon de la Eternulo, sed direktiĝis al militakiraĵo kaj faris la malbonon antaŭ la okuloj de la
 
 Eternulo? 20 Kaj Saul diris al Samuel: Mi obeis la voĉon de la Eternulo, kaj mi iris la vojon, sur kiun sendis min la Eternulo, kaj mi
 
@@ -3585,9 +3371,7 @@ Samuel deturnis sin por iri, li kaptis lin je la rando de lia vesto, kaj
 
 hodiaŭ la regnon de Izrael, kaj transdonis ĝin al via proksimulo, kiu
 
-estas pli bona ol vi. 29 Kaj la Potenculo de Izrael ne ŝanĝos Sian decidon kaj ne pentos; ĉar Li ne estas homo, ke Li pentu. 30 Kaj tiu di-
-
-ris: Mi pekis; sed nun, mi vin petas, faru al mi honoron antaŭ la
+estas pli bona ol vi. 29 Kaj la Potenculo de Izrael ne ŝanĝos Sian decidon kaj ne pentos; ĉar Li ne estas homo, ke Li pentu. 30 Kaj tiu diris: Mi pekis; sed nun, mi vin petas, faru al mi honoron antaŭ la
 
 plejaĝuloj de mia popolo kaj antaŭ Izrael, reiru kun mi, por ke mi
 
@@ -3600,9 +3384,7 @@ Saul, kaj Saul adorkliniĝis antaŭ la Eternulo.
 
 kaj venis al li Agag en katenoj, kaj Agag diris: Ho, alproksimiĝas la
 
-maldolĉeco de la morto. 33 Kaj Samuel diris: Kiel via glavo seninfanigis virinojn, via patrino fariĝos seninfana inter la virinoj. Kaj Sam-
-
-uel dishakis Agagon antaŭ la Eternulo en Gilgal.
+maldolĉeco de la morto. 33 Kaj Samuel diris: Kiel via glavo seninfanigis virinojn, via patrino fariĝos seninfana inter la virinoj. Kaj Samuel dishakis Agagon antaŭ la Eternulo en Gilgal.
 
 34 Kaj Samuel foriris en la direkto al Rama, kaj Saul iris al sia domo en Gibea de Saul. 35 Kaj Samuel ne plu vidis Saulon ĝis la tago
 
@@ -3669,9 +3451,7 @@ nia sinjoro diru al siaj servantoj, ke ili elserĉu homon, kiu povoscias
 
 ludi harpon; kaj kiam atakos vin la malbona spirito, sendita de Dio,
 
-li ekludos per sia mano, kaj tiam fariĝos al vi bone. 17 Kaj Saul diris al siaj servantoj: Elserĉu al mi homon, kiu bone ludas, kaj veni-
-
-gu lin al mi. 18 Tiam unu el la junuloj respondis kaj diris: ĉe Jiŝaj la
+li ekludos per sia mano, kaj tiam fariĝos al vi bone. 17 Kaj Saul diris al siaj servantoj: Elserĉu al mi homon, kiu bone ludas, kaj venigu lin al mi. 18 Tiam unu el la junuloj respondis kaj diris: ĉe Jiŝaj la
 
 Bet-Leęmano mi vidis filon, kiu povoscias ludi, kaj li estas fortulo kaj militkapablulo kaj prudenta en siaj paroloj kaj belaspekta, kaj
 
@@ -3681,9 +3461,7 @@ kapridon, kaj li sendis tion per sia filo David al Saul. 21 Kaj David
 
 venis al Saul, kaj ekservis antaŭ li; kaj ĉi tiu tre ekamis lin, kaj li
 
-fariĝis lia armilportisto. 22 Kaj Saul sendis al Jiŝaj, por diri: Mi petas, David restu ĉe mi, ĉar li plaĉas al mi. 23 Kaj ĉiufoje, kiam la spi-
-
-rito, sendita de Dio, atakis Saulon, David prenadis la harpon kaj ludadis per sia mano; tiam al Saul fariĝadis pli facile kaj bone, kaj la
+fariĝis lia armilportisto. 22 Kaj Saul sendis al Jiŝaj, por diri: Mi petas, David restu ĉe mi, ĉar li plaĉas al mi. 23 Kaj ĉiufoje, kiam la spirito, sendita de Dio, atakis Saulon, David prenadis la harpon kaj ludadis per sia mano; tiam al Saul fariĝadis pli facile kaj bone, kaj la
 
 malbona spirito foriĝadis de li.
 
@@ -3705,9 +3483,7 @@ kvin mil sikloj da kupro. 6 Kaj kupraj armaĵetoj estis sur liaj piedoj,
 
 kaj kupra ŝildo sur liaj ŝultroj. 7 La tenilo de lia lanco estis kiel rultrabo de teksisto, kaj la fero de lia lanco havis la pezon de sescent
 
-sikloj da fero; kaj antaŭ li iris ŝildoportisto. 8 Kaj li stariĝis, kaj ekkriis al la taĉmentoj de Izrael, kaj diris al ili: Por kio vi eliris bata-le? ĉu mi ne estas Filiŝto, kaj vi sklavoj de Saul? elektu inter vi viron, kaj li malsupreniru al mi. 9 Se li povos batali kun mi kaj ven-
-
-kos min, tiam ni estos viaj sklavoj; sed se mi lin venkos kaj batos,
+sikloj da fero; kaj antaŭ li iris ŝildoportisto. 8 Kaj li stariĝis, kaj ekkriis al la taĉmentoj de Izrael, kaj diris al ili: Por kio vi eliris bata-le? ĉu mi ne estas Filiŝto, kaj vi sklavoj de Saul? elektu inter vi viron, kaj li malsupreniru al mi. 9 Se li povos batali kun mi kaj venkos min, tiam ni estos viaj sklavoj; sed se mi lin venkos kaj batos,
 
 tiam vi estos niaj sklavoj kaj vi servos al ni. 10 Kaj la Filiŝto diris: Mi hontigos hodiaŭ la taĉmentojn de Izrael; donu al mi viron, ke ni
 
@@ -3722,9 +3498,7 @@ nomo estis Jiŝaj kaj kiu havis ok filojn; kaj tiu viro en la tempo de
 
 Saul estis jam maljuna, profundaĝa inter la viroj. 13 La tri plej maljunaj filoj de Jiŝaj iris, sekvante Saulon, en la militon; la nomoj de liaj tri filoj, kiuj iris en la militon, estis: Eliab, la unuenaskito, kaj la dua post li Abinadab, kaj la tria ŝama. 14 David estis la plej juna; kaj la
 
-tri plej maljunaj iris post Saul. 15 Sed David venadis al Saul kaj reiradis de li, por paŝti la ŝafojn de sia patro en Bet-Leęm. 16 La Fi-
-
-liŝto eliradis matene kaj vespere, kaj stariĝadis dum kvardek tagoj.
+tri plej maljunaj iris post Saul. 15 Sed David venadis al Saul kaj reiradis de li, por paŝti la ŝafojn de sia patro en Bet-Leęm. 16 La Filiŝto eliradis matene kaj vespere, kaj stariĝadis dum kvardek tagoj.
 
 17 Kaj Jiŝaj diris al sia filo David: Prenu por viaj fratoj ĉi tiun efon
 
@@ -3740,9 +3514,7 @@ fronton kontraŭ fronto. 22 David lasis la vazojn, kiujn li portis, ĉe la
 
 gardisto de ilaroj, kuris al la fronto, kaj demandis pri la farto de siaj fratoj. 23 Dum li parolis kun ili, jen la grandegulo, Goljat la Filiŝto
 
-estis lia nomo, el Gat, eliris el la vicoj de la Filiŝtoj kaj komencis paroli kiel antaŭe; kaj David tion aŭdis. 24 Kaj ĉiuj Izraelidoj, ekvidinte tiun viron, forkuris de li kaj tre timis. 25 Kaj la Izraelidoj diris: ĉu vi vidis tiun viron, kiu tiel sin levas? por moki Izraelon li sin levas; kiu lin venkobatos, tiun la reĝo riĉigos per granda riĉeco, kaj sian filinon li donos al li, kaj la domon de lia patro li faros libera en Izrael. 26 Tiam David diris al la homoj, kiuj staris apud li: Kio estos fa-
-
-rita al la homo, kiu venkobatos tiun Filiŝton kaj deprenos de Izrael la malhonoron? ĉar kiu estas tiu necirkumcidita Filiŝto, ke li mo-
+estis lia nomo, el Gat, eliris el la vicoj de la Filiŝtoj kaj komencis paroli kiel antaŭe; kaj David tion aŭdis. 24 Kaj ĉiuj Izraelidoj, ekvidinte tiun viron, forkuris de li kaj tre timis. 25 Kaj la Izraelidoj diris: ĉu vi vidis tiun viron, kiu tiel sin levas? por moki Izraelon li sin levas; kiu lin venkobatos, tiun la reĝo riĉigos per granda riĉeco, kaj sian filinon li donos al li, kaj la domon de lia patro li faros libera en Izrael. 26 Tiam David diris al la homoj, kiuj staris apud li: Kio estos farita al la homo, kiu venkobatos tiun Filiŝton kaj deprenos de Izrael la malhonoron? ĉar kiu estas tiu necirkumcidita Filiŝto, ke li mo-
 
 kas la militistaron de la vivanta Dio? 27 Kaj la popolo diris al li kiel
 
@@ -3785,9 +3557,7 @@ siaj vestoj, kaj metis kupran kaskon sur lian kapon, kaj vestis lin per
 
 kiraso. 39 Kaj David zonis lian glavon supre de siaj vestoj, kaj provis iri, ĉar li ne kutimis; sed David diris al Saul: Mi ne povas iri en
 
-ĉi tio, ĉar mi ne kutimis. Kaj David demetis tion de si. 40 Kaj li prenis sian bastonon en sian manon, kaj elektis al si kvin glatajn ŝto-
-
-nojn el la torento, kaj metis ilin en la paŝtistan vazon, kiun li havis,
+ĉi tio, ĉar mi ne kutimis. Kaj David demetis tion de si. 40 Kaj li prenis sian bastonon en sian manon, kaj elektis al si kvin glatajn ŝtonojn el la torento, kaj metis ilin en la paŝtistan vazon, kiun li havis,
 
 kaj en la saketon, kaj kun la ĵetilo en la mano li iris al la Filiŝto.
 
@@ -3858,9 +3628,7 @@ Saul prenis lin en tiu tago, kaj ne lasis lin reiri al la domo de sia patro. 3 K
 
 sian animon. 4 Kaj Jonatan deprenis la tunikon, kiu estis sur li, kaj
 
-donis ĝin al David, ankaŭ siajn militajn vestojn, inkluzive sian glavon, sian pafarkon, kaj sian zonon. 5 Kaj David iradis ĉien, kien sen-
-
-dis lin Saul, kaj agadis prudente; kaj Saul faris lin estro de la militistoj, kaj tio plaĉis al la tuta popolo kaj ankaŭ al la servantoj de
+donis ĝin al David, ankaŭ siajn militajn vestojn, inkluzive sian glavon, sian pafarkon, kaj sian zonon. 5 Kaj David iradis ĉien, kien sendis lin Saul, kaj agadis prudente; kaj Saul faris lin estro de la militistoj, kaj tio plaĉis al la tuta popolo kaj ankaŭ al la servantoj de
 
 Saul.
 
@@ -3908,13 +3676,9 @@ David sekrete, kaj diru: Jen la reĝo vin favoras, kaj ĉiuj liaj servantoj vin 
 
 Saul diris tiujn vortojn al David; sed David diris: ĉu vi opinias, ke
 
-estas afero facila boparenciĝi kun la reĝo? mi estas ja homo malriĉa kaj ne eminenta. 24 Kaj la servantoj de Saul raportis al li, diran-
+estas afero facila boparenciĝi kun la reĝo? mi estas ja homo malriĉa kaj ne eminenta. 24 Kaj la servantoj de Saul raportis al li, dirante: Tiajn vortojn diris David. 25 Tiam Saul diris: Tiamaniere diru al
 
-te: Tiajn vortojn diris David. 25 Tiam Saul diris: Tiamaniere diru al
-
-David: La reĝo ne deziras alian edziĝan donacon krom cent prepucioj de Filiŝtoj, por venĝi al la malamikoj de la reĝo. Kaj Saul espe-
-
-ris faligi Davidon per la manoj de la Filiŝtoj. 26 Kaj liaj servantoj diris al David tiujn vortojn, kaj al David plaĉis la afero, ke li boparenciĝos
+David: La reĝo ne deziras alian edziĝan donacon krom cent prepucioj de Filiŝtoj, por venĝi al la malamikoj de la reĝo. Kaj Saul esperis faligi Davidon per la manoj de la Filiŝtoj. 26 Kaj liaj servantoj diris al David tiujn vortojn, kaj al David plaĉis la afero, ke li boparenciĝos
 
 kun la reĝo. Kaj antaŭ ol venis la destinita tempo, 27 David leviĝis
 
@@ -3993,9 +3757,7 @@ mortigos.
 
 18 Dume David forkuris kaj saviĝis, kaj venis al Samuel en Raman, kaj rakontis al li ĉion, kion faris al li Saul. Kaj li kaj Samuel iris kaj restis en Najot. 19 Kaj oni raportis al Saul, dirante: Jen David
 
-estas nun en Najot, en la regiono de Rama. 20 Tiam Saul sendis senditojn, por preni Davidon. Sed ili ekvidis aron da profetoj, kiuj es-
-
-tis profetantaj, kaj Samuelon, kiu staris super ili; kaj venis sur la
+estas nun en Najot, en la regiono de Rama. 20 Tiam Saul sendis senditojn, por preni Davidon. Sed ili ekvidis aron da profetoj, kiuj estis profetantaj, kaj Samuelon, kiu staris super ili; kaj venis sur la
 
 senditojn de Saul la spirito de Dio, kaj ili ankaŭ ekprofetis. 21 Kiam
 
@@ -4025,9 +3787,7 @@ li diris al si: Jonatan ne devas scii ĉi tion, por ke li ne afliktiĝu; vere, k
 
 morgaŭ estos monatkomenco, kaj mi devas sidi kun la reĝo ĉe la
 
-tagmanĝo; permesu, ke mi foriru kaj kaŝu min sur la kampo ĝis vespero de la tria tago. 6 Se via patro demandos pri mi, tiam diru: Da-
-
-vid forte petis min, ke li kuru al sia urbo Bet-Leęm, ĉar tie estas
+tagmanĝo; permesu, ke mi foriru kaj kaŝu min sur la kampo ĝis vespero de la tria tago. 6 Se via patro demandos pri mi, tiam diru: David forte petis min, ke li kuru al sia urbo Bet-Leęm, ĉar tie estas
 
 
 ĉiujara oferado de la tuta familio. 7 Se li diros: Bone, tiam estos paco
@@ -4042,9 +3802,7 @@ sur mi ian kulpon, tiam mortigu min vi; sed por kio vi venigus min
 
 al via patro? 9 Sed Jonatan diris: Neniam tio fariĝu al vi, ke mi scius, ke mia patro decidis malbonon kontraŭ vi, kaj mi ne sciigus tion
 
-al vi. 10 Kaj David diris al Jonatan: Kiu diros al mi, se via patro donos al vi respondon kruelan? 11 Jonatan diris al David: Venu, ni eli-
-
-ros sur la kampon. Kaj ambaŭ eliris sur la kampon.
+al vi. 10 Kaj David diris al Jonatan: Kiu diros al mi, se via patro donos al vi respondon kruelan? 11 Jonatan diris al David: Venu, ni eliros sur la kampon. Kaj ambaŭ eliris sur la kampon.
 
 12 Tiam Jonatan diris al David: La Eternulo, Dio de Izrael, se mi
 
@@ -4056,13 +3814,9 @@ oreloj— 13 tiam la Eternulo punu kaj repunu Jonatanon. Sed se al
 
 mia patro plaĉos io malbona kontraŭ vi, tion mi ankaŭ malkaŝos al
 
-viaj oreloj, kaj mi forliberigos vin, ke vi iru en paco; kaj la Eternulo estu kun vi, kiel Li estis kun mia patro. 14 Kaj se mi ankoraŭ vi-
+viaj oreloj, kaj mi forliberigos vin, ke vi iru en paco; kaj la Eternulo estu kun vi, kiel Li estis kun mia patro. 14 Kaj se mi ankoraŭ vivos, ĉu vi ne agos kun mi favorkore, ke mi ne mortu? 15 Kaj vian favorkorecon ne fortiru de mia domo eterne, eĉ ne tiam, kiam la Eter-
 
-vos, ĉu vi ne agos kun mi favorkore, ke mi ne mortu? 15 Kaj vian favorkorecon ne fortiru de mia domo eterne, eĉ ne tiam, kiam la Eter-
-
-nulo ekstermos ĉiujn malamikojn de David de sur la tero. 16 Tiamaniere faris Jonatan interligon kun la domo de David, se la Eternu-
-
-lo punos la malamikojn de David. 17 Kaj Jonatan plue ĵuris al David
+nulo ekstermos ĉiujn malamikojn de David de sur la tero. 16 Tiamaniere faris Jonatan interligon kun la domo de David, se la Eternulo punos la malamikojn de David. 17 Kaj Jonatan plue ĵuris al David
 
 pri sia amo al li, ĉar li amis lin kiel sian animon. 18 Kaj Jonatan diris al li: Morgaŭ estos komenco de monato, kaj oni demandos pri
 
@@ -4167,9 +3921,7 @@ de propono, kiuj estis forprenitaj de antaŭ la Eternulo, por meti
 
 varman panon post la formeto de tiuj. 7 Tie unu el la servantoj de
 
-Saul estis enŝlosita en tiu tago antaŭ la Eternulo; lia nomo estis Doeg la Edomido, la ĉefa el la paŝtistoj de Saul. 8 Kaj David diris al A˛i-
-
-mele˛: ĉu vi ne havas sub via mano lancon aŭ glavon? ĉar nek mian
+Saul estis enŝlosita en tiu tago antaŭ la Eternulo; lia nomo estis Doeg la Edomido, la ĉefa el la paŝtistoj de Saul. 8 Kaj David diris al A˛imele˛: ĉu vi ne havas sub via mano lancon aŭ glavon? ĉar nek mian
 
 glavon, nek miajn aliajn batalilojn mi prenis kun mi, ĉar la afero de
 
@@ -4228,9 +3980,7 @@ tiam sidis en Gibea sub la tamarisko sur la altaĵo, kaj lia lanco estis en lia 
 
 al ĉiuj el vi la filo de Jiŝaj donos kampojn kaj vinberĝardenojn? ĉu
 
-vin ĉiujn li faros milestroj kaj centestroj? 8 ĉar vi ĉiuj faris konspiron kontraŭ mi, kaj neniu sciigis al miaj oreloj, ke mia filo faris in-
-
-terligon kun la filo de Jiŝaj, kaj neniu el vi kompatas min kaj sciigis
+vin ĉiujn li faros milestroj kaj centestroj? 8 ĉar vi ĉiuj faris konspiron kontraŭ mi, kaj neniu sciigis al miaj oreloj, ke mia filo faris interligon kun la filo de Jiŝaj, kaj neniu el vi kompatas min kaj sciigis
 
 al miaj oreloj, ke mia filo instigis mian sklavon kontraŭ mi, por fari
 
@@ -4257,9 +4007,7 @@ neniel mi tion farus! la reĝu ne kulpigu pri tio sian sklavon, nek la
 
 tutan domon de mia patro; ĉar via sklavo sciis pri ĉio ĉi tio nenion
 
-malgrandan nek grandan. 16 Sed la reĝo diris: Vi devas morti, A˛imele˛, vi kaj la tuta domo de via patro. 17 Kaj la reĝo diris al la kuri-
-
-stoj, kiuj staris apud li: Turnu vin kaj mortigu la pastrojn de la Eternulo, ĉar ili estas en interkonsento kun David; ili sciis, ke li estas
+malgrandan nek grandan. 16 Sed la reĝo diris: Vi devas morti, A˛imele˛, vi kaj la tuta domo de via patro. 17 Kaj la reĝo diris al la kuristoj, kiuj staris apud li: Turnu vin kaj mortigu la pastrojn de la Eternulo, ĉar ili estas en interkonsento kun David; ili sciis, ke li estas
 
 forkurinto, kaj tamen ili ne raportis al mi. Sed la servantoj de la reĝo
 
@@ -4291,14 +4039,9 @@ mi.
 
 ĉapitro
 
-1 Oni raportis al David la sciigon: Jen la Filiŝtoj militas kontraŭ Keila kaj prirabas la draŝejojn. 2 Tiam David demandis la Eternulon, dirante: ĉu mi iru kaj frapu tiujn Filiŝtojn? Kaj la Eternulo diris al David: Iru kaj frapu la Filiŝtojn, kaj savu Keilan. 3 Sed la viroj de Da-
+1 Oni raportis al David la sciigon: Jen la Filiŝtoj militas kontraŭ Keila kaj prirabas la draŝejojn. 2 Tiam David demandis la Eternulon, dirante: ĉu mi iru kaj frapu tiujn Filiŝtojn? Kaj la Eternulo diris al David: Iru kaj frapu la Filiŝtojn, kaj savu Keilan. 3 Sed la viroj de David diris al li: Jen ĉi tie en Judujo ni timas; kiel do estos, kiam ni iros al Keila, al la taĉmentoj de la Filiŝtoj? 4 Tiam David denove demandis la Eternulon, kaj la Eternulo respondis al li, dirante: Leviĝu, iru
 
-
-vid diris al li: Jen ĉi tie en Judujo ni timas; kiel do estos, kiam ni iros al Keila, al la taĉmentoj de la Filiŝtoj? 4 Tiam David denove demandis la Eternulon, kaj la Eternulo respondis al li, dirante: Leviĝu, iru
-
-al Keila, ĉar Mi transdonos la Filiŝtojn en viajn manojn. 5 Kaj David kun siaj viroj iris al Keila kaj batalis kontraŭ la Filiŝtoj kaj for-
-
-pelis iliajn brutojn kaj frapis ilin per granda frapo; tiamaniere David savis la loĝantojn de Keila.
+al Keila, ĉar Mi transdonos la Filiŝtojn en viajn manojn. 5 Kaj David kun siaj viroj iris al Keila kaj batalis kontraŭ la Filiŝtoj kaj forpelis iliajn brutojn kaj frapis ilin per granda frapo; tiamaniere David savis la loĝantojn de Keila.
 
 6 Kiam Ebjatar, filo de A˛imele˛, forkuris al David en Keilan, li
 
@@ -4310,9 +4053,7 @@ estas enŝlosita, enirinte en urbon, kiu havas pordojn kaj riglilojn.
 
 Kaj Saul kunvokigis la tutan popolon por milito, por iri al Keila, por
 
-sieĝi Davidon kaj liajn virojn. 9 Kiam David eksciis, ke Saul intencas malbonon kontraŭ li, li diris al la pastro Ebjatar: Donu la efo-
-
-don. 10 Kaj David diris: Ho Eternulo, Dio de Izrael, Via sklavo aŭdis, ke Saul intencas veni al Keila, por pereigi la urbon pro mi. 11 ĉu
+sieĝi Davidon kaj liajn virojn. 9 Kiam David eksciis, ke Saul intencas malbonon kontraŭ li, li diris al la pastro Ebjatar: Donu la efodon. 10 Kaj David diris: Ho Eternulo, Dio de Izrael, Via sklavo aŭdis, ke Saul intencas veni al Keila, por pereigi la urbon pro mi. 11 ĉu
 
 transdonos min la loĝantoj de Keila en lian manon? ĉu venos ĉi tien
 
@@ -4330,9 +4071,7 @@ siaj viroj, ĉirkaŭ sescent homoj, kaj eliris el Keila, kaj iris, kien ili povi
 
 sur la monto en la dezerto Zif. Saul ĉiam serĉis lin, sed Dio ne transdonis lin en lian manon. 15 David vidis, ke Saul eliris, por serĉi lian
 
-animon; kaj David estis en la dezerto Zif, inter arbetaĵoj. 16 Kaj leviĝis Jonatan, filo de Saul, kaj iris al David en la arbetaĵojn, kaj kura-
-
-ĝigis lin per la nomo de Dio, 17 kaj diris al li: Ne timu, ĉar ne atingos
+animon; kaj David estis en la dezerto Zif, inter arbetaĵoj. 16 Kaj leviĝis Jonatan, filo de Saul, kaj iris al David en la arbetaĵojn, kaj kuraĝigis lin per la nomo de Dio, 17 kaj diris al li: Ne timu, ĉar ne atingos
 
 
 vin la mano de mia patro Saul; kaj vi reĝos super Izrael, kaj mi estos la dua post vi, kaj eĉ mia patro Saul tion bone scias. 18 Kaj ili
@@ -4411,18 +4150,13 @@ mi diris: Mi ne etendos mian manon kontraŭ mian sinjoron, ĉar li
 
 estas sanktoleito de la Eternulo. 11 Mia patro, rigardu kaj vidu la
 
-anguleton de via vesto en mia mano; el tio, ke mi detranĉis la anguleton de via vesto, sed ne mortigis vin, sciu kaj vidu, ke mi ne ha-
-
-vas malbonon nek krimon en mia mano kaj mi ne pekis kontraŭ vi;
+anguleton de via vesto en mia mano; el tio, ke mi detranĉis la anguleton de via vesto, sed ne mortigis vin, sciu kaj vidu, ke mi ne havas malbonon nek krimon en mia mano kaj mi ne pekis kontraŭ vi;
 
 sed vi postkuras mian animon, por preni ĝin. 12 La Eternulo juĝu
 
 inter mi kaj vi, kaj la Eternulo venĝu al vi pro mi; sed mia mano ne
 
-estos sur vi. 13 Kiel diras antikva proverbo: De malpiuloj eliras malpiaĵo; sed mia mano ne estos sur vi. 14 Post kiu eliris la reĝo de Izra-
-
-
-el? kiun vi postkuras? malvivan hundon, unu pulon. 15 La Eternulo estu juĝanto kaj juĝu inter mi kaj vi, kaj Li rigardu kaj prizorgu
+estos sur vi. 13 Kiel diras antikva proverbo: De malpiuloj eliras malpiaĵo; sed mia mano ne estos sur vi. 14 Post kiu eliris la reĝo de Izrael? kiun vi postkuras? malvivan hundon, unu pulon. 15 La Eternulo estu juĝanto kaj juĝu inter mi kaj vi, kaj Li rigardu kaj prizorgu
 
 mian proceson kaj defendu mntraŭ via mano. 16 Kaj kiam David finis la paroladon de tiuj vortoj al Saul, Saul diris: ĉu tio estas
 
@@ -4469,17 +4203,13 @@ mia nomo, 6 kaj diru: Feliĉon al vi! paco estu al vi, paco al via domo,
 
 kaj paco al ĉio, kio apartenas al vi. 7 Mi aŭdis, ke oni tondas al vi la
 
-ŝafojn. Nu, viaj paŝtistoj estis kun ni, kaj ni ne ofendis ilin, kaj nenio perdiĝis ĉe ili dum la tuta tempo, kiun ili estis en Karmel. 8 De-
-
-mandu viajn junulojn, kaj ili diros al vi; tial miaj junuloj akiru vian
+ŝafojn. Nu, viaj paŝtistoj estis kun ni, kaj ni ne ofendis ilin, kaj nenio perdiĝis ĉe ili dum la tuta tempo, kiun ili estis en Karmel. 8 Demandu viajn junulojn, kaj ili diros al vi; tial miaj junuloj akiru vian
 
 favoron, tiom pli, ke ni venis al festa tago; donu afable, kion trovos
 
 via mano, al viaj sklavoj kaj al via filo David. 9 Kaj la servantoj de
 
-David iris, kaj diris al Nabal ĉiujn tiujn vortojn en la nomo de David, kaj haltis. 10 Sed Nabal respondis al la servantoj de David, dir-
-
-ante: Kiu estas David? kaj kiu estas la filo de Jiŝaj? nun estas multe
+David iris, kaj diris al Nabal ĉiujn tiujn vortojn en la nomo de David, kaj haltis. 10 Sed Nabal respondis al la servantoj de David, dirante: Kiu estas David? kaj kiu estas la filo de Jiŝaj? nun estas multe
 
 da tiaj servantoj, kiuj foriĝis de siaj sinjoroj. 11 ĉu mi prenu mian
 
@@ -4487,9 +4217,7 @@ panon kaj mian akvon, kaj mian viandon, kiun mi buĉigis por miaj
 
 tondantoj, kaj mi donu tion al homoj, pri kiuj mi ne scias, de kie ili
 
-estas? 12 Kaj la servantoj de David ekiris returne sian vojon, kaj revenis kaj raportis al li ĉiujn tiujn vortojn. 13 Tiam David diris al siaj homoj: Zonu ĉiu sian glavon! Kaj ili zonis ĉiu sian glavon, kaj an-kaŭ David zonis sian glavon; kaj iris kun David ĉirkaŭ kvarcent vi-
-
-roj, kaj ducent restis ĉe la armilaro. 14 Sed al Abigail, edzino de Nabal, unu el la servantoj raportis, dirante: Jen David sendis senditojn
+estas? 12 Kaj la servantoj de David ekiris returne sian vojon, kaj revenis kaj raportis al li ĉiujn tiujn vortojn. 13 Tiam David diris al siaj homoj: Zonu ĉiu sian glavon! Kaj ili zonis ĉiu sian glavon, kaj an-kaŭ David zonis sian glavon; kaj iris kun David ĉirkaŭ kvarcent viroj, kaj ducent restis ĉe la armilaro. 14 Sed al Abigail, edzino de Nabal, unu el la servantoj raportis, dirante: Jen David sendis senditojn
 
 el la dezerto, por deziri feliĉon al nia sinjoro, sed li forofendis ilin; 15 kaj tiuj homoj estis tre bonaj por ni, kaj ili ne ofendis nin, kaj
 
@@ -4506,9 +4234,7 @@ prenis ducent panojn kaj du felsakojn da vino kaj kvin pretigitajn
 
 ŝi diris al siaj servantoj: Iru antaŭ mi, jen mi venas post vi. Sed al sia edzo Nabal ŝi nenion diris. 20 Dum ŝi estis rajdanta sur la azeno kaj
 
-malleviĝanta al la bazo de la monto, jen David kun siaj homoj malleviĝas renkonte al ŝi, kaj ŝi renkontiĝis kun ili. 21 Dume David es-
-
-tis dirinta: Nur vane mi gardis la apartenaĵon de tiu homo en la
+malleviĝanta al la bazo de la monto, jen David kun siaj homoj malleviĝas renkonte al ŝi, kaj ŝi renkontiĝis kun ili. 21 Dume David estis dirinta: Nur vane mi gardis la apartenaĵon de tiu homo en la
 
 dezerto, ke nenio perdiĝis el lia havo; li repagis al mi malbonon pro
 
@@ -4530,9 +4256,7 @@ kiel vivas la Eternulo kaj kiel vivas via animo, la Eternulo retenas
 
 vin, ke vi ne falu en sangon kaj ke vi ne helpu vin per via propra
 
-mano; nun estu kiel Nabal viaj malamikoj, kaj tiuj, kiuj deziras malbonon al mia sinjoro. 27 Kaj jen ĉi tiu benaĵo, kiun via sklavino al-
-
-portis al mia sinjoro; ĝi estu donita al la servantoj, kiuj sekvas mian
+mano; nun estu kiel Nabal viaj malamikoj, kaj tiuj, kiuj deziras malbonon al mia sinjoro. 27 Kaj jen ĉi tiu benaĵo, kiun via sklavino alportis al mia sinjoro; ĝi estu donita al la servantoj, kiuj sekvas mian
 
 sinjoron. 28 Pardonu, mi petas, la krimon de via sklavino, ĉar la Eternulo aranĝos al mia sinjoro domon fidindan, pro tio, ke mia sinjoro
 
@@ -4617,9 +4341,7 @@ lia lanco estas enfiksita en la tero apud lia kaploko, kaj Abner kaj la
 
 popolo kuŝas ĉirkaŭe. 8 Tiam Abiŝaj diris al David: Dio transdonis
 
-hodiaŭ vian malamikon en viajn manojn; nun permesu, ke mi trapiku lin per la lanco al la tero unu fojon; duan fojon mi tion ne fa-
-
-ros al li. 9 Sed David diris al Abiŝaj: Ne pereigu lin; ĉar kiu povas
+hodiaŭ vian malamikon en viajn manojn; nun permesu, ke mi trapiku lin per la lanco al la tero unu fojon; duan fojon mi tion ne faros al li. 9 Sed David diris al Abiŝaj: Ne pereigu lin; ĉar kiu povas
 
 senpune etendi sian manon kontraŭ la sanktoleiton de la Eternulo? 10 Kaj David diris: Mi ĵuras per la Eternulo, ke nur la Eternulo
 
@@ -4659,9 +4381,7 @@ Kaj li diris plue: Kial mia sinjoro persekutas sian sklavon? kion mi
 
 faris? kaj kia malbono estas en mia mano? 19 Nun mia sinjoro la
 
-reĝo volu aŭskulti la vortojn de sia sklavo: se la Eternulo incitas vntraŭ mi, ekodoru farunofero; sed se homoj, tiam ili estu malbenitaj antaŭ la Eternulo; ĉar ili elpelis min nun, ke mi ne partopre-
-
-nu en la heredaĵo de la Eternulo, kaj ili diras: Iru, servu al aliaj dioj.
+reĝo volu aŭskulti la vortojn de sia sklavo: se la Eternulo incitas vntraŭ mi, ekodoru farunofero; sed se homoj, tiam ili estu malbenitaj antaŭ la Eternulo; ĉar ili elpelis min nun, ke mi ne partoprenu en la heredaĵo de la Eternulo, kaj ili diras: Iru, servu al aliaj dioj.
 
 20 Nun mia sango ne falu sur la teron malproksime de la vizaĝo de
 
@@ -4692,9 +4412,7 @@ reiris al sia loko.
 
 ĉapitro
 
-1 Tamen David diris al si mem: Mi povas enfali iun tagon en la manon de Saul; estas por mi nenio pli bona, ol ke mi forkuru en la lan-
-
-don de la Filiŝtoj, por ke Saul ĉesu serĉi min plu en la regionoj de
+1 Tamen David diris al si mem: Mi povas enfali iun tagon en la manon de Saul; estas por mi nenio pli bona, ol ke mi forkuru en la landon de la Filiŝtoj, por ke Saul ĉesu serĉi min plu en la regionoj de
 
 Izrael, kaj por ke mi saviĝu kontraŭ lia mano. 2 Kaj David leviĝis kaj
 
@@ -4720,9 +4438,7 @@ Filiŝtoj, estis unu jaro kaj kvar monatoj. 8 Kaj David kun siaj viroj iris kaj 
 
 en tiu lando de antikva tempo ĝis ŝur kaj ĝis la lando Egipta. 9 Kiam
 
-David venkobatis la landon, li lasis la vivon nek al viroj nek al virinoj, sed prenis ŝafojn kaj bovojn kaj azenojn kaj kamelojn kaj ve-
-
-stojn, kaj reiris kaj venis al A˛iŝ. 10 Kiam A˛iŝ demandis: ĉu vi ne
+David venkobatis la landon, li lasis la vivon nek al viroj nek al virinoj, sed prenis ŝafojn kaj bovojn kaj azenojn kaj kamelojn kaj vestojn, kaj reiris kaj venis al A˛iŝ. 10 Kiam A˛iŝ demandis: ĉu vi ne
 
 faris hodiaŭ atakon? David respondis: Sur la sudan regionon de Jehuda, sur la sudan regionon de la Jera˛meelidoj, kaj sur la sudan
 
@@ -4746,13 +4462,9 @@ en la militon, vi kaj viaj viroj. 2 Kaj David diris al A˛iŝ: Tial vi ekscios, 
 
 ĉiam mia kapogardisto.
 
-3 Dume Samuel mortis, kaj ĉiuj Izraelidoj lin priploris, kaj enterigis lin en Rama, en lia urbo. Kaj Saul estis eksterminta el la lan-
+3 Dume Samuel mortis, kaj ĉiuj Izraelidoj lin priploris, kaj enterigis lin en Rama, en lia urbo. Kaj Saul estis eksterminta el la lando ĉiujn sorĉistojn kaj aŭguristojn. 4 Kiam la Filiŝtoj kolektiĝis, kaj
 
-do ĉiujn sorĉistojn kaj aŭguristojn. 4 Kiam la Filiŝtoj kolektiĝis, kaj
-
-venis kaj stariĝis tendare en ŝunem, tiam Saul kolektis ĉiujn Izraelidojn, kaj ili stariĝis tendare en Gilboa. 5 Kiam Saul ekvidis la ten-
-
-daron de la Filiŝtoj, li ektimis, kaj lia koro forte ektremis. 6 Kaj Saul petis konsilon ĉe la Eternulo, sed la Eternulo ne respondis al li per
+venis kaj stariĝis tendare en ŝunem, tiam Saul kolektis ĉiujn Izraelidojn, kaj ili stariĝis tendare en Gilboa. 5 Kiam Saul ekvidis la tendaron de la Filiŝtoj, li ektimis, kaj lia koro forte ektremis. 6 Kaj Saul petis konsilon ĉe la Eternulo, sed la Eternulo ne respondis al li per
 
 sonĝoj, nek per la signoj de lumo, nek per profetoj. 7 Tiam Saul diris
 
@@ -4775,13 +4487,9 @@ afero. 11 Kaj la virino diris: Kiun mi elvoku al vi? Kaj li diris: Samuelon elvo
 
 laŭta voĉo; kaj la virino diris al Saul: Kial vi min trompis? vi estas
 
-ja Saul. 13 Sed la reĝo diris al ŝi: Ne timu; kion vi vidis? Kaj la virino diris al Saul: Iun dian mi vidis leviĝantan el la tero. 14 Kaj li di-
+ja Saul. 13 Sed la reĝo diris al ŝi: Ne timu; kion vi vidis? Kaj la virino diris al Saul: Iun dian mi vidis leviĝantan el la tero. 14 Kaj li diris al ŝi: Kia estas lia aspekto? Kaj ŝi diris: Leviĝas viro maljuna, kaj li estas vestita per pastra tuniko. Tiam Saul komprenis, ke tio estas
 
-ris al ŝi: Kia estas lia aspekto? Kaj ŝi diris: Leviĝas viro maljuna, kaj li estas vestita per pastra tuniko. Tiam Saul komprenis, ke tio estas
-
-Samuel; kaj li klinis sin kun la vizaĝo ĝis la tero, kaj faris adorsaluton. 15 Tiam Samuel diris al Saul: Kial vi maltrankviligis min, elvo-
-
-kante min supren? Kaj Saul respondis: Mi estas en tre premita stato;
+Samuel; kaj li klinis sin kun la vizaĝo ĝis la tero, kaj faris adorsaluton. 15 Tiam Samuel diris al Saul: Kial vi maltrankviligis min, elvokante min supren? Kaj Saul respondis: Mi estas en tre premita stato;
 
 la Filiŝtoj militas kontraŭ mi, kaj Dio forturnis Sin de mi kaj jam ne
 
@@ -4850,9 +4558,7 @@ Saul frapis milojn,
 
 Kaj David dekmilojn?
 
-6 Tiam A˛iŝ alvokis Davidon, kaj diris al li: Kiel vivas la Eternulo, vi estas honesta, kaj plaĉas al mi via agado kun mi en la tenda-
-
-ro; mi ne trovis en vi malbonon de post la tago de via veno al mi ĝis
+6 Tiam A˛iŝ alvokis Davidon, kaj diris al li: Kiel vivas la Eternulo, vi estas honesta, kaj plaĉas al mi via agado kun mi en la tendaro; mi ne trovis en vi malbonon de post la tago de via veno al mi ĝis
 
 hodiaŭ; sed al la estroj vi ne plaĉas. 7 Reiru do nun kaj iru en paco,
 
@@ -4870,9 +4576,7 @@ lumon, foriru. 11 Kaj David, li mem kaj liaj viroj, leviĝis frue, por iri maten
 
 ĉapitro
 
-1 Kiam David kaj liaj viroj venis en Ciklagon en la tria tago, la Amalekidoj estis atakintaj la sudan regionon kaj Ciklagon, venkobatin-
-
-taj Ciklagon kaj forbruligintaj ĝin per fajro. 2 Ili prenis en malliberecon la virinojn, kiuj estis tie, de la malgrandaj ĝis la grandaj; ili ne-
+1 Kiam David kaj liaj viroj venis en Ciklagon en la tria tago, la Amalekidoj estis atakintaj la sudan regionon kaj Ciklagon, venkobatintaj Ciklagon kaj forbruligintaj ĝin per fajro. 2 Ili prenis en malliberecon la virinojn, kiuj estis tie, de la malgrandaj ĝis la grandaj; ili ne-
 
 niun mortigis, sed forkondukis, kaj iris sian vojon. 3 Kiam David
 
@@ -4907,9 +4611,7 @@ panon kaj ne trinkis akvon. 13 Kaj David diris al li: Kies vi estas? kaj
 
 de kie vi estas? Kaj li respondis: Mi estas Egipta junulo, mi estas
 
-sklavo de unu Amalekido; sed mia sinjoro forlasis min, ĉar mi malsaniĝis antaŭ tri tagoj. 14 Ni atakis la sudan regionon de la Kereti-
-
-doj kaj la regionon de Jehuda kaj la sudan regionon de Kaleb, kaj
+sklavo de unu Amalekido; sed mia sinjoro forlasis min, ĉar mi malsaniĝis antaŭ tri tagoj. 14 Ni atakis la sudan regionon de la Keretidoj kaj la regionon de Jehuda kaj la sudan regionon de Kaleb, kaj
 
 Ciklagon ni forbruligis per fajro. 15 Tiam David diris al li: ĉu vi kondukos min al tiu amaso? Kaj li respondis: ĵuru al mi per Dio, ke vi
 
@@ -4993,9 +4695,7 @@ Samuel – Libro dua
 
 Amalek, kaj David estis en Ciklag de du tagoj, 2 okazis, ke en la tria
 
-tago iu viro venis el la tendaro, de Saul, kaj liaj vestoj estis disŝiritaj kaj terpolvo estis sur lia kapo; kaj kiam li alvenis al David, li ĵe-
-
-tis sin sur la teron kaj adorkliniĝis. 3 Kaj David diris al li: De kie vi venas? Kaj tiu diris al li: El la tendaro de la Izraelidoj mi forsavis
+tago iu viro venis el la tendaro, de Saul, kaj liaj vestoj estis disŝiritaj kaj terpolvo estis sur lia kapo; kaj kiam li alvenis al David, li ĵetis sin sur la teron kaj adorkliniĝis. 3 Kaj David diris al li: De kie vi venas? Kaj tiu diris al li: El la tendaro de la Izraelidoj mi forsavis
 
 min. 4 Kaj David diris al li: Kiel estis la afero? diru al mi, mi petas.
 
@@ -5032,9 +4732,7 @@ sanktoleiton de la Eternulo? 15 Kaj David alvokis unu el la servantoj, kaj diris
 
 mortis. 16 Kaj David diris al li: Via sango estu sur via kapo; ĉar via
 
-buŝo atestas kontraŭ vi per tio, ke vi diris: Mi mortigis la sanktoleiton de la Eternulo. 17 Kaj David eldiris la sekvantan funebran paro-
-
-lon pri Saul kaj pri lia filo Jonatan 18 (kaj li ordonis instrui al la Judoj la uzadon de pafarko, kiel estas skribite en la libro de la Justulo):
+buŝo atestas kontraŭ vi per tio, ke vi diris: Mi mortigis la sanktoleiton de la Eternulo. 17 Kaj David eldiris la sekvantan funebran parolon pri Saul kaj pri lia filo Jonatan 18 (kaj li ordonis instrui al la Judoj la uzadon de pafarko, kiel estas skribite en la libro de la Justulo):
 
 19 La beleco de Izrael estas mortigita sur viaj altaĵoj!
 
@@ -5109,9 +4807,7 @@ la urboj de ˘ebron. 4 Tiam venis la viroj de Jehuda kaj sanktoleis tie
 
 Davidon kiel reĝon super la domo de Jehuda.
 
-Kiam oni sciigis al David, ke la loĝantoj de Jabeŝ en Gilead enterigis Saulon, 5 David sendis senditojn al la loĝantoj de Jabeŝ en Gi-
-
-lead, kaj dirigis al ili: Estu benataj de la Eternulo pro tio, ke vi faris tiun favorkoraĵon al via sinjoro, al Saul, kaj enterigis lin; 6 nun
+Kiam oni sciigis al David, ke la loĝantoj de Jabeŝ en Gilead enterigis Saulon, 5 David sendis senditojn al la loĝantoj de Jabeŝ en Gilead, kaj dirigis al ili: Estu benataj de la Eternulo pro tio, ke vi faris tiun favorkoraĵon al via sinjoro, al Saul, kaj enterigis lin; 6 nun
 
 la Eternulo faru al vi favorkoraĵon kaj justaĵon; kaj mi ankaŭ repagos al vi tiun bonaĵon, kiun vi faris; 7 nun fortiĝu viaj manoj, kaj estu kuraĝaj; ĉar mortis via sinjoro Saul, sed jam min sanktoleis la Judoj
 
@@ -5136,9 +4832,7 @@ Izrael, kaj du jarojn li reĝis. Nur la domo de Jehuda sekvis Davidon.
 
 Saul, eliris el Maąnaim en Gibeonon. 13 Kaj Joab, filo de Ceruja,
 
-kun la servantoj de David, eliris kaj renkontiĝis kun ili ĉe la akvejo de Gibeon; kaj sidiĝis unuj ĉe unu flanko de la akvejo, kaj la ali-
-
-aj ĉe la dua flanko de la akvejo. 14 Kaj Abner diris al Joab: La junuloj leviĝu, kaj amuziĝu antaŭ ni. Kaj Joab diris: Ili leviĝu. 15 Kaj levi-
+kun la servantoj de David, eliris kaj renkontiĝis kun ili ĉe la akvejo de Gibeon; kaj sidiĝis unuj ĉe unu flanko de la akvejo, kaj la aliaj ĉe la dua flanko de la akvejo. 14 Kaj Abner diris al Joab: La junuloj leviĝu, kaj amuziĝu antaŭ ni. Kaj Joab diris: Ili leviĝu. 15 Kaj levi-
 
 ĝis kaj eliris dek du de la flanko de Benjamen kaj de Iŝ-Boŝet, filo
 
@@ -5160,9 +4854,7 @@ sekvis Abneron. 20 Abner turniĝis malantaŭen, kaj diris: ĉu vi estas
 
 Asahel? Kaj tiu respondis: Mi. 21 Tiam Abner diris al li: Flankeniĝu
 
-dekstren aŭ maldekstren, kaj kaptu al vi unu el la junuloj, kaj prenu al vi liajn armilojn. Sed Asahel ne volis cedi de li. 22 Abner de-
-
-nove diris al Asahel: Forcedu de mi; por kio mi batu vin sur la teron? kaj kiel mi poste montros mian vizaĝon al via frato Joab? 23 Sed
+dekstren aŭ maldekstren, kaj kaptu al vi unu el la junuloj, kaj prenu al vi liajn armilojn. Sed Asahel ne volis cedi de li. 22 Abner denove diris al Asahel: Forcedu de mi; por kio mi batu vin sur la teron? kaj kiel mi poste montros mian vizaĝon al via frato Joab? 23 Sed
 
 tiu ne volis foriĝi. Tiam Abner ekbatis lin per la malantaŭa fino de
 
@@ -5200,9 +4892,7 @@ de David. Sed David fariĝadis ĉiam pli forta, kaj la domo de Saul
 
 fariĝadis ĉiam pli malforta.
 
-2 Al David naskiĝis filoj en ˘ebron. Lia unuenaskito estis Amnon, de A˛inoam, la Jizreelanino; 3 lia dua filo estis Kilab, de Abi-
-
-gail, edzino de Nabal, la Karmelanino; la tria, Abŝalom, de Maaą,
+2 Al David naskiĝis filoj en ˘ebron. Lia unuenaskito estis Amnon, de A˛inoam, la Jizreelanino; 3 lia dua filo estis Kilab, de Abigail, edzino de Nabal, la Karmelanino; la tria, Abŝalom, de Maaą,
 
 
 filino de Talmaj, reĝo de Geŝur; 4 la kvara, Adonija, filo de ˘agit; la
@@ -5227,9 +4917,7 @@ transdonis vin en la manon de David? kaj vi riproĉas al mi hodiaŭ
 
 krimon pro la virino! 9 Tiel kaj pli Dio punu Abneron, se mi ne agos
 
-konforme al tio, kiel la Eternulo ĵuris al David; 10 por forpreni la regnon de la domo de Saul, kaj starigi la tronon de David super Izra-
-
-el kaj Jehuda, de Dan ĝis Beer-ŝeba. 11 Kaj li ne povis plu respondi
+konforme al tio, kiel la Eternulo ĵuris al David; 10 por forpreni la regnon de la domo de Saul, kaj starigi la tronon de David super Izrael kaj Jehuda, de Dan ĝis Beer-ŝeba. 11 Kaj li ne povis plu respondi
 
 al Abner eĉ unu vorton, ĉar li timis lin.
 
@@ -5239,9 +4927,7 @@ kiu apartenas la lando? faru vian interligon kun mi, kaj tiam mia
 
 mano estos kun vi, por turni al vi la tutan Izraelon. 13 Kaj tiu diris:
 
-Bone, mi faros kun vi interligon; nur unu aferon mi petos de vi, nome: vi ne vidos mian vizaĝon, se vi antaŭe ne alkondukos al mi Mi-
-
-ąlon, filinon de Saul, kiam vi venos, por vidi mian vizaĝon. 14 Kaj
+Bone, mi faros kun vi interligon; nur unu aferon mi petos de vi, nome: vi ne vidos mian vizaĝon, se vi antaŭe ne alkondukos al mi Miąlon, filinon de Saul, kiam vi venos, por vidi mian vizaĝon. 14 Kaj
 
 David sendis senditojn al Iŝ-Boŝet, filo de Saul, por diri: Donu mian
 
@@ -5319,9 +5005,7 @@ kaj tio plaĉis al ĝi, tiel same, kiel ĉio, kion faris la reĝo, plaĉis al la
 
 Kaj la reĝo diris al siaj servantoj: ĉu vi ne scias, ke princo kaj grandulo falis hodiaŭ en Izrael? 39 Sed mi hodiaŭ estas ankoraŭ malforta
 
-kaj apenaŭ sanktoleita kiel reĝo, kaj tiuj homoj, la filoj de Ceruja, estas pli fortaj ol mi; la Eternulo repagu al la malbonaganto konfor-
-
-me al lia malbonago.
+kaj apenaŭ sanktoleita kiel reĝo, kaj tiuj homoj, la filoj de Ceruja, estas pli fortaj ol mi; la Eternulo repagu al la malbonaganto konforme al lia malbonago.
 
 ĉapitro
 
@@ -5329,18 +5013,13 @@ me al lia malbonago.
 
 manoj malleviĝis kaj la tuta Izrael konsterniĝis. 2 Du viroj taĉmentestroj estis ĉe la filo de Saul; la nomo de unu estis Baana, kaj la
 
-nomo de la dua Reąb, filoj de Rimon, Beerotano, el la Benjamenidoj; ĉar Beerot ankaŭ estis kalkulata kiel apartenaĵo de la Benjame-
-
-
-nidoj. 3 Sed la Beerotanoj forkuris en Gitaimon kaj loĝis tie kiel
+nomo de la dua Reąb, filoj de Rimon, Beerotano, el la Benjamenidoj; ĉar Beerot ankaŭ estis kalkulata kiel apartenaĵo de la Benjamenidoj. 3 Sed la Beerotanoj forkuris en Gitaimon kaj loĝis tie kiel
 
 fremduloj ĝis nun.
 
 4 De Jonatan, filo de Saul, restis filo, kiu havis malsanajn piedojn.
 
-Li havis la aĝon de kvin jaroj, kiam venis la sciigo pri Saul kaj Jonatan el Jizreel; kiam lia vartistino prenis lin kaj ekkuris, kaj ŝi rapi-
-
-dis forkuri, li falis kaj fariĝis lama. Lia nomo estis Mefiboŝet.
+Li havis la aĝon de kvin jaroj, kiam venis la sciigo pri Saul kaj Jonatan el Jizreel; kiam lia vartistino prenis lin kaj ekkuris, kaj ŝi rapidis forkuri, li falis kaj fariĝis lama. Lia nomo estis Mefiboŝet.
 
 5 Reąb kaj Baana, filoj de Rimon, la Beerotano, iris kaj venis en
 
@@ -5354,9 +5033,7 @@ lia frato Baana forkuris. 7 Kiam ili eniris en la domon, li kuŝis sur sia lito 
 
 Saul, via malamiko, kiu serĉis vian animon; la Eternulo donis al nia
 
-sinjoro, la reĝo, venĝon hodiaŭ pro Saul kaj pro lia idaro. 9 Sed David respondis al Reąb kaj al lia frato Baana, filoj de Rimon, la Bee-
-
-rotano, kaj diris al ili: Kiel vivas la Eternulo, kiu savis mian animon
+sinjoro, la reĝo, venĝon hodiaŭ pro Saul kaj pro lia idaro. 9 Sed David respondis al Reąb kaj al lia frato Baana, filoj de Rimon, la Beerotano, kaj diris al ili: Kiel vivas la Eternulo, kiu savis mian animon
 
 el ĉiuj malfeliĉoj, 10 se tiun, kiu sciigis al mi, ke Saul mortis, kaj kiu pensis, ke li estas agrabla sciiganto, mi kaptis kaj mortigis en Ciklag,
 
@@ -5401,9 +5078,7 @@ tio estas, la urbon de David. 8 Kaj David diris en tiu tago: ĉiu, kiu
 
 frapas la Jebusidojn, ekstermu la akvotubojn, kaj la blindulojn kaj
 
-la lamulojn, kiujn malamas la animo de David. Tial oni diras: Blindulo kaj lamulo ne venos en la domon. 9 Kaj David ekloĝis en la for-
-
-tikaĵo, kaj donis al ĝi la nomon: Urbo de David. Kaj David konstruis
+la lamulojn, kiujn malamas la animo de David. Tial oni diras: Blindulo kaj lamulo ne venos en la domon. 9 Kaj David ekloĝis en la fortikaĵo, kaj donis al ĝi la nomon: Urbo de David. Kaj David konstruis
 
 ĉirkaŭe, komencante de Milo kaj internen. 10 Kaj David fariĝadis
 
@@ -5413,9 +5088,7 @@ tikaĵo, kaj donis al ĝi la nomon: Urbo de David. Kaj David konstruis
 
 arbojn, kaj ĉarpentistojn kaj masonistojn; kaj ili konstruis domon
 
-al David. 12 Kaj David konsciis, ke la Eternulo fortikigis lin kiel reĝon super Izrael, kaj ke Li altigis lian regnon pro Sia popolo Izra-
-
-el.
+al David. 12 Kaj David konsciis, ke la Eternulo fortikigis lin kiel reĝon super Izrael, kaj ke Li altigis lian regnon pro Sia popolo Izrael.
 
 13 Kaj David prenis ankoraŭ kromvirinojn kaj edzinojn el Jerusalem post sia veno el ˘ebron. Kaj naskiĝis al David ankoraŭ filoj kaj
 
@@ -5464,9 +5137,7 @@ Kaj David, kaj la tuta popolo, kiu estis kun li, leviĝis kaj iris el Baale-Jehu
 
 la nomo de la Eternulo Cebaot, kiu sidas sur la keruboj. 3 Kaj oni
 
-veturigis la keston de Dio sur nova veturilo, kaj prenis ĝin el la domo de Abinadab, kiu estis en Gibea. Kaj Uza kaj A˛jo, filoj de Abi-
-
-nadab, kondukis la novan veturilon. 4 Kaj oni prenis ĝin el la domo
+veturigis la keston de Dio sur nova veturilo, kaj prenis ĝin el la domo de Abinadab, kiu estis en Gibea. Kaj Uza kaj A˛jo, filoj de Abinadab, kondukis la novan veturilon. 4 Kaj oni prenis ĝin el la domo
 
 
 de Abinadab en Gibea kun la kesto de Dio, kaj A˛jo iris antaŭ la
@@ -5489,9 +5160,7 @@ mi la kesto de la Eternulo? 10 Kaj David ne volis transportigi al si la
 
 keston de la Eternulo en la urbon de David, kaj David direktis ĝin
 
-en la domon de Obed-Edom, la Gatano. 11 Kaj la kesto de la Eternulo restis en la domo de Obed-Edom, la Gatano, dum tri mona-
-
-toj; kaj la Eternulo benis Obed-Edomon kaj lian tutan domon. 12 Kaj
+en la domon de Obed-Edom, la Gatano. 11 Kaj la kesto de la Eternulo restis en la domo de Obed-Edom, la Gatano, dum tri monatoj; kaj la Eternulo benis Obed-Edomon kaj lian tutan domon. 12 Kaj
 
 oni sciigis al la reĝo David, dirante: La Eternulo benis la domon de
 
@@ -5513,22 +5182,15 @@ vidis, ke la reĝo David saltas kaj dancas antaŭ la Eternulo, ŝi ekmalestimis 
 
 kaj metis ĝin sur ĝian lokon meze de la tendo, kiun David starigis
 
-por ĝi; kaj David alportis antaŭ la Eternulo bruloferojn kaj pacoferojn. 18 Kiam David finis la oferadon de la bruloferoj kaj de la pa-
-
-
-coferoj, li benis la popolon en la nomo de la Eternulo Cebaot. 19 Kaj
+por ĝi; kaj David alportis antaŭ la Eternulo bruloferojn kaj pacoferojn. 18 Kiam David finis la oferadon de la bruloferoj kaj de la pacoferoj, li benis la popolon en la nomo de la Eternulo Cebaot. 19 Kaj
 
 li disdonis al la tuta popolo, al la tuta amaso de la Izraelidoj, kiel al la viroj, tiel ankaŭ al la virinoj, al ĉiu po unu bulo da pano, po unu
 
-porcio da viando, kaj po unu peniko da sekvinberoj. Kaj la tuta popolo iris ĉiu al sia domo. 20 Kiam David revenis, por beni sian do-
-
-mon, Miąl, filino de Saul, eliris renkonte al David, kaj diris: Kiel
+porcio da viando, kaj po unu peniko da sekvinberoj. Kaj la tuta popolo iris ĉiu al sia domo. 20 Kiam David revenis, por beni sian domon, Miąl, filino de Saul, eliris renkonte al David, kaj diris: Kiel
 
 majesta estis hodiaŭ la reĝo de Izrael, kiu elmontris sin hodiaŭ antaŭ la okuloj de la sklavinoj de siaj servantoj, kiel sin elmontras iu
 
-el la publikaj dancistoj! 21 Sed David diris al Miąl: Antaŭ la Eternulo, kiu preferis min antaŭ via patro kaj antaŭ lia tuta domo, or-
-
-donante al mi esti estro super la popolo de la Eternulo, super Izrael,
+el la publikaj dancistoj! 21 Sed David diris al Miąl: Antaŭ la Eternulo, kiu preferis min antaŭ via patro kaj antaŭ lia tuta domo, ordonante al mi esti estro super la popolo de la Eternulo, super Izrael,
 
 antaŭ la Eternulo mi ludis. 22 Kaj mi senvalorigos min ankoraŭ pli
 
@@ -5554,9 +5216,7 @@ sed Mi migradis en tendo kaj en tabernaklo. 7 Kien ajn Mi iris kun
 
 ĉiuj Izraelidoj, ĉu Mi diris eĉ unu vorton al iu el la triboj de Izrael,
 
-al kiu Mi ordonis paŝti Mian popolon Izrael, dirante: Kial vi ne konstruis por Mi cedrolignan domon? 8 Kaj nun diru jenon al Mia ser-
-
-vanto David: Tiele diras la Eternulo Cebaot: Mi prenis vin el ŝafejo, de ŝafoj, por ke vi estu estro super Mia popolo Izrael; 9 kaj Mi
+al kiu Mi ordonis paŝti Mian popolon Izrael, dirante: Kial vi ne konstruis por Mi cedrolignan domon? 8 Kaj nun diru jenon al Mia servanto David: Tiele diras la Eternulo Cebaot: Mi prenis vin el ŝafejo, de ŝafoj, por ke vi estu estro super Mia popolo Izrael; 9 kaj Mi
 
 estis kun vi ĉie, kien vi iris; kaj Mi ekstermis ĉiujn viajn malamikojn
 
@@ -5568,9 +5228,7 @@ kaj Mi plantis ĝin, ke ĝi loĝu trankvile sur sia loko kaj ne tremu plu;
 
 kaj malbonuloj ne plu premos ĝin, kiel antaŭe; 11 kaj de post tiu
 
-tempo, kiam Mi starigis juĝistojn super Mia popolo Izrael kaj donis al vi trankvilecon rilate ĉiujn viajn malamikojn, la Eternulo scii-
-
-gis al vi, ke domon konstruos al vi la Eternulo. 12 Kiam finiĝos viaj
+tempo, kiam Mi starigis juĝistojn super Mia popolo Izrael kaj donis al vi trankvilecon rilate ĉiujn viajn malamikojn, la Eternulo sciigis al vi, ke domon konstruos al vi la Eternulo. 12 Kiam finiĝos viaj
 
 tagoj kaj vi kuŝiĝos kun viaj patroj, Mi starigos post vi vian idon, kiu
 
@@ -5653,10 +5311,7 @@ mezuron por restigi vivaj. Kaj la Moabidoj submetiĝis al David kaj
 
 alportis tributojn. 3 Kaj David venkobatis Hadadezeron, filon de
 
-Re˛ob, reĝon de Coba, kiam tiu iris, por restarigi sian regadon super la rivero Eŭfrato. 4 Kaj David venkoprenis de li mil sepcent raj-
-
-
-dantojn kaj dudek mil piedirantojn; kaj David lamigis ĉiujn ĉarĉevalojn, sed restigis el ili por cent ĉaroj. 5 La Sirianoj Damaskaj ve-
+Re˛ob, reĝon de Coba, kiam tiu iris, por restarigi sian regadon super la rivero Eŭfrato. 4 Kaj David venkoprenis de li mil sepcent rajdantojn kaj dudek mil piedirantojn; kaj David lamigis ĉiujn ĉarĉevalojn, sed restigis el ili por cent ĉaroj. 5 La Sirianoj Damaskaj ve-
 
 nis, por helpi al Hadadezer, reĝo de Coba; sed David venkobatis el
 
@@ -5664,15 +5319,11 @@ la Sirianoj dudek du mil homojn. 6 Kaj David restigis garnizonojn
 
 en la Damaska Sirio, kaj la Sirianoj submetiĝis al David kaj alportis tributojn. Kaj la Eternulo helpis al David ĉie, kien li iris. 7 Kaj
 
-David prenis la orajn ŝildojn, kiujn havis sur si la servantoj de Hadadezer, kaj alportis ilin en Jerusalemon. 8 Kaj el Beta˛ kaj el Bero-
-
-taj, urboj de Hadadezer, la reĝo David prenis tre multe da kupro.
+David prenis la orajn ŝildojn, kiujn havis sur si la servantoj de Hadadezer, kaj alportis ilin en Jerusalemon. 8 Kaj el Beta˛ kaj el Berotaj, urboj de Hadadezer, la reĝo David prenis tre multe da kupro.
 
 Kiam Toi, reĝo de ˘amat, aŭdis, ke David venkobatis la tutan militistaron de Hadadezer, 10 tiam Toi sendis sian filon Joram al la reĝo
 
-David, por saluti lin, kaj gratuli lin pro tio, ke li militis kontraŭ Hadadezer kaj venkobatis lin (ĉar Toi estis en milito kontraŭ Hadade-
-
-zer); kaj li havis en siaj manoj vazojn arĝentajn kaj vazojn orajn kaj
+David, por saluti lin, kaj gratuli lin pro tio, ke li militis kontraŭ Hadadezer kaj venkobatis lin (ĉar Toi estis en milito kontraŭ Hadadezer); kaj li havis en siaj manoj vazojn arĝentajn kaj vazojn orajn kaj
 
 vazojn kuprajn. 11 Ilin ankaŭ la reĝo David dediĉis al la Eternulo,
 
@@ -5746,15 +5397,11 @@ fariĝis reĝos anstataŭ li. 2 Tiam David diris: Mi estas favorkora al
 
 koncerne min. Kaj David sendis, por konsoli lin per siaj servantoj
 
-pri lia patro. Kaj la servantoj de David venis en la landon de la Amonidoj. 3 Sed la eminentuloj de la Amonidoj diris al sia sinjoro ˘a-
-
-nun: ĉu efektive David deziras honori vian patron antaŭ vi, ke li
+pri lia patro. Kaj la servantoj de David venis en la landon de la Amonidoj. 3 Sed la eminentuloj de la Amonidoj diris al sia sinjoro ˘anun: ĉu efektive David deziras honori vian patron antaŭ vi, ke li
 
 sendis al vi konsolantojn? ĉu ne por pristudi la urbon, esplorrigardi kaj ruinigi ĝin, David sendis al vi siajn servantojn? 4 Tiam ˘anun
 
-prenis la servantojn de David, kaj forrazis al ili duonon de la barbo, kaj detranĉis iliajn vestojn ĝis duono, ĝis la lumboj, kaj foriri-
-
-gis ilin. 5 Kiam oni tion raportis al David, li sendis al ili renkonte, ĉar tiuj homoj tre hontis. Kaj la reĝo diris: Restu en Jeri˛o, ĝis rekreskos viaj barboj, kaj tiam revenu. 6 Kiam la Amonidoj vidis, ke ili
+prenis la servantojn de David, kaj forrazis al ili duonon de la barbo, kaj detranĉis iliajn vestojn ĝis duono, ĝis la lumboj, kaj foririgis ilin. 5 Kiam oni tion raportis al David, li sendis al ili renkonte, ĉar tiuj homoj tre hontis. Kaj la reĝo diris: Restu en Jeri˛o, ĝis rekreskos viaj barboj, kaj tiam revenu. 6 Kiam la Amonidoj vidis, ke ili
 
 indignigis Davidon, tiam la Amonidoj sendis kaj dungis Sirianojn
 
@@ -5770,9 +5417,7 @@ de Maaą estis aparte, sur la kampo. 9 Kiam Joab vidis, ke li havos
 
 kontraŭ si batalon antaŭe kaj malantaŭe, li faris elekton el ĉiuj plejbravuloj en Izrael kaj batalaranĝis ilntraŭ la Sirianoj; 10 kaj la
 
-ceteran parton de la popolo li komisiis al sia frato Abiŝaj, kaj batalaranĝis ilntraŭ la Amonidoj. 11 Kaj li diris: Se la Sirianoj super-
-
-fortos min, tiam vi donos al mi helpon; sed se la Amonidoj superfortos vin, tiam mi iros, por helpi vin. 12 Estu kuraĝa, kaj ni tenu nin
+ceteran parton de la popolo li komisiis al sia frato Abiŝaj, kaj batalaranĝis ilntraŭ la Amonidoj. 11 Kaj li diris: Se la Sirianoj superfortos min, tiam vi donos al mi helpon; sed se la Amonidoj superfortos vin, tiam mi iros, por helpi vin. 12 Estu kuraĝa, kaj ni tenu nin
 
 forte por nia popolo kaj por la urboj de nia Dio; kaj la Eternulo faru
 
@@ -5801,9 +5446,7 @@ kvardek mil rajdantojn; ankaŭ ŝoba˛on, la militestron, li frapis, kaj
 
 tiu mortis tie. 19 Kiam ĉiuj reĝoj, kiuj servis Hadadezeron, vidis, ke
 
-ili estas venkobatitaj de la Izraelidoj, ili faris pacon kun la Izraelidoj kaj submetiĝis al ili. Kaj la Sirianoj timis helpi plu al la Amoni-
-
-doj.
+ili estas venkobatitaj de la Izraelidoj, ili faris pacon kun la Izraelidoj kaj submetiĝis al ili. Kaj la Sirianoj timis helpi plu al la Amonidoj.
 
 ĉapitro
 
@@ -5813,13 +5456,9 @@ Jerusalem.
 
 2 Okazis, ke vespere David leviĝis de sia kuŝejo kaj ekpromenis
 
-sur la tegmento de la reĝa domo; kaj li ekvidis de la tegmento virinon, kiu sin lavis; kaj la virino estis tre belaspekta. 3 Kaj David sen-
+sur la tegmento de la reĝa domo; kaj li ekvidis de la tegmento virinon, kiu sin lavis; kaj la virino estis tre belaspekta. 3 Kaj David sendis, por demandi pri la virino; kaj oni diris al li, ke ŝi estas Bat-ŝeba, filino de Eliam, kaj edzino de Urija, la ˘etido. 4 Tiam David sendis
 
-dis, por demandi pri la virino; kaj oni diris al li, ke ŝi estas Bat-ŝeba, filino de Eliam, kaj edzino de Urija, la ˘etido. 4 Tiam David sendis
-
-senditojn, por preni ŝin; kaj ŝi venis al li, kaj li kuŝis kun ŝi; kiam ŝi repuriĝis de sia malpureco, ŝi revenis en sian domon. 5 Kaj la virino gravediĝis, kaj ŝi sendis, por sciigi Davidon, dirante: Mi gravedi-
-
-ĝis. 6 Tiam David sendis al Joab, por diri: Sendu al mi Urijan, la
+senditojn, por preni ŝin; kaj ŝi venis al li, kaj li kuŝis kun ŝi; kiam ŝi repuriĝis de sia malpureco, ŝi revenis en sian domon. 5 Kaj la virino gravediĝis, kaj ŝi sendis, por sciigi Davidon, dirante: Mi gravediĝis. 6 Tiam David sendis al Joab, por diri: Sendu al mi Urijan, la
 
 ˘etidon. Kaj Joab sendis Urijan al David. 7 Kiam Urija venis al li,
 
@@ -5849,9 +5488,7 @@ mi forliberigos vin. Kaj Urija restis en Jerusalem tiun tagon kaj la
 
 sekvantan. 13 Kaj David invitis lin, ke li manĝu kaj trinku ĉe li, kaj
 
-ebriigis lin. Vespere li eliris, por dormi sur sia kuŝejo kun la servantoj de sia sinjoro, sed en sian domon li ne iris. 14 Matene David skri-
-
-bis leteron al Joab, kaj sendis ĝin per Urija. 15 Kaj en la letero li skribis jenon: Metu Urijan en la fronton de la plej forta batalo, kaj deturniĝu de li, ke li estu frapita kaj mortu. 16 Tial, kiam Joab sieĝis la urbon, li metis Urijan sur la lokon, pri kiu li sciis, ke tie estas la plej fortaj viroj. 17 Kiam la loĝantoj de la urbo eliris kaj ekbatalis kontraŭ Joab, falis kelka nombro el la servantoj de David; kaj mortis ankaŭ
+ebriigis lin. Vespere li eliris, por dormi sur sia kuŝejo kun la servantoj de sia sinjoro, sed en sian domon li ne iris. 14 Matene David skribis leteron al Joab, kaj sendis ĝin per Urija. 15 Kaj en la letero li skribis jenon: Metu Urijan en la fronton de la plej forta batalo, kaj deturniĝu de li, ke li estu frapita kaj mortu. 16 Tial, kiam Joab sieĝis la urbon, li metis Urijan sur la lokon, pri kiu li sciis, ke tie estas la plej fortaj viroj. 17 Kiam la loĝantoj de la urbo eliris kaj ekbatalis kontraŭ Joab, falis kelka nombro el la servantoj de David; kaj mortis ankaŭ
 
 Urija, la ˘etido. 18 Joab sendis kaj raportigis al David ĉiujn cirkonstancojn de la batalo. 19 Kaj al la sendito li donis jenan ordonon:
 
@@ -5901,13 +5538,9 @@ preparis ĝin por la homo, kiu venis al li. 5 Tiam forte ekflamis la
 
 kolero de David kontraŭ tiu homo, kaj li diris al Natan: Mi ĵuras per
 
-la Eternulo, ke morti devas la homo, kiu tion faris; 6 kaj pro la ŝafeto li repagu kvaroble, pro tio, ke li faris tion kaj ke li agis senkom-
+la Eternulo, ke morti devas la homo, kiu tion faris; 6 kaj pro la ŝafeto li repagu kvaroble, pro tio, ke li faris tion kaj ke li agis senkompate.
 
-pate.
-
-7 Tiam Natan diris al David: Vi estas tiu homo. Tiele diris la Eternulo, Dio de Izrael: Mi sanktoleis vin reĝo super Izrael, kaj Mi sa-
-
-vis vin el la mano de Saul, 8 kaj Mi donis al vi la domon de via sinjoro kaj la edzinojn de via sinjoro sur vian sinon, kaj Mi donis al vi
+7 Tiam Natan diris al David: Vi estas tiu homo. Tiele diris la Eternulo, Dio de Izrael: Mi sanktoleis vin reĝo super Izrael, kaj Mi savis vin el la mano de Saul, 8 kaj Mi donis al vi la domon de via sinjoro kaj la edzinojn de via sinjoro sur vian sinon, kaj Mi donis al vi
 
 la domon de Izrael kaj Jehuda; kaj se tio ne sufiĉus, Mi aldonus ankoraŭ tion kaj alian. 9 Kial do vi malŝatis la vorton de la Eternulo,
 
@@ -5917,9 +5550,7 @@ per glavo, kaj lian edzinon vi prenis al vi kiel edzinon, post kiam vi
 
 lin mortigis per glavo de la Amonidoj. 10 Nun ne malaperos el via
 
-domo la glavo eterne, pro tio, ke vi malŝatis Min, kaj prenis la edzinon de Urija, la ˘etido, ke ŝi estu via edzino. 11 Tiele diris la Eter-
-
-nulo: Jen Mi venigos sur vin malbonon el via domo; kaj Mi prenos
+domo la glavo eterne, pro tio, ke vi malŝatis Min, kaj prenis la edzinon de Urija, la ˘etido, ke ŝi estu via edzino. 11 Tiele diris la Eternulo: Jen Mi venigos sur vin malbonon el via domo; kaj Mi prenos
 
 viajn edzinojn antaŭ viaj okuloj, kaj fordonos al via konkuranto, kaj
 
@@ -5935,9 +5566,7 @@ tiu faro incitis la malamikojn de la Eternulo, tial la filo, kiu naskiĝis al vi
 
 Kaj la Eternulo frapis la infanon, kiun la edzino de Urija naskis
 
-al David, kaj ĝi danĝere malsaniĝis. 16 Kaj David ekpreĝis al la Eternulo pri la infano; kaj David fastis, kaj li eniris, kaj pasigis la nok-
-
-ton sur la tero. 17 Kaj ekinsistis super li la plejaĝuloj de lia domo, por igi lin leviĝi de la tero; sed li ne volis, kaj li ne manĝis kun ili. 18 En la sepa tago la infano mortis. Kaj la servantoj de David timis sciigi
+al David, kaj ĝi danĝere malsaniĝis. 16 Kaj David ekpreĝis al la Eternulo pri la infano; kaj David fastis, kaj li eniris, kaj pasigis la nokton sur la tero. 17 Kaj ekinsistis super li la plejaĝuloj de lia domo, por igi lin leviĝi de la tero; sed li ne volis, kaj li ne manĝis kun ili. 18 En la sepa tago la infano mortis. Kaj la servantoj de David timis sciigi
 
 al li, ke la infano mortis; ĉar ili pensis: Jen dum la infano ankoraŭ
 
@@ -6038,9 +5667,7 @@ tian malnoblaĵon. 13 Kien mi irus kun mia malhonoro? kaj vi fariĝus
 
 kiel iu el la malnobluloj en Izrael. Parolu kun la reĝo, mi petas; kaj
 
-li ne rifuzos min al vi. 14 Sed li ne volis obei ŝiajn vortojn, kaj kaptis ŝin kaj perfortis ŝin kaj kuŝis kun ŝi. 15 Post tio Amnon ekmala-
-
-mis ŝin per tre granda malamo; pli granda estis la malamo, kiun li
+li ne rifuzos min al vi. 14 Sed li ne volis obei ŝiajn vortojn, kaj kaptis ŝin kaj perfortis ŝin kaj kuŝis kun ŝi. 15 Post tio Amnon ekmalamis ŝin per tre granda malamo; pli granda estis la malamo, kiun li
 
 eksentis al ŝi, ol la amo, kiun li antaŭe havis por ŝi. Kaj Amnon diris al ŝi: Leviĝu, foriru. 16 Kaj ŝi diris al li: Se vi forpelas min, tiam ĉi tiu granda malbono estas pli granda, ol la alia, kiun vi faris al mi.
 
@@ -6088,9 +5715,7 @@ Abŝalom faris al Amnon, kiel ordonis Abŝalom. Tiam leviĝis ĉiuj
 
 filoj de la reĝo, kaj sidiĝis ĉiu sur sia mulo kaj forkuris. 30 Kiam ili
 
-estis ankoraŭ sur la vojo, al David venis la famo, ke Abŝalom mortigis ĉiujn filojn de la reĝo kaj neniu el ili restis. 31 La reĝo leviĝis, kaj disŝiris siajn vestojn, kaj kuŝiĝis sur la tero; kaj ĉiuj liaj servantoj staris kun disŝiritaj vestoj. 32 Tiam ekparolis Jonadab, filo de ŝi-
-
-mea, frato de David, kaj diris: Mia sinjoro ne diru, ke ĉiuj junuloj
+estis ankoraŭ sur la vojo, al David venis la famo, ke Abŝalom mortigis ĉiujn filojn de la reĝo kaj neniu el ili restis. 31 La reĝo leviĝis, kaj disŝiris siajn vestojn, kaj kuŝiĝis sur la tero; kaj ĉiuj liaj servantoj staris kun disŝiritaj vestoj. 32 Tiam ekparolis Jonadab, filo de ŝimea, frato de David, kaj diris: Mia sinjoro ne diru, ke ĉiuj junuloj
 
 filoj de la reĝo estas mortigitaj; ĉar nur Amnon sola mortis; ĉar ĉe
 
@@ -6119,9 +5744,7 @@ morto de Amnon.
 
 1 Joab, filo de Ceruja, rimarkis, ke la koro de la reĝo plifavoriĝis por
 
-Abŝalom. 2 Kaj Joab sendis en Tekoan kaj venigis de tie saĝan virinon, kaj diris al ŝi: ŝajnigu vin funebranta kaj metu sur vin fune-
-
-brajn vestojn, kaj ne ŝmiru vin per oleo, kaj estu kiel virino,kiu jam
+Abŝalom. 2 Kaj Joab sendis en Tekoan kaj venigis de tie saĝan virinon, kaj diris al ŝi: ŝajnigu vin funebranta kaj metu sur vin funebrajn vestojn, kaj ne ŝmiru vin per oleo, kaj estu kiel virino,kiu jam
 
 de longe funebras pro mortinto; 3 kaj venu al la reĝo kaj diru al li
 
@@ -6160,9 +5783,7 @@ pripensas, ke forpuŝito ne estu forpuŝata ankaŭ de Li. 15 Nur nun
 
 mi venis, por diri tion al la reĝo, mia sinjoro, ĉar la popolo min timigis; sed via sklavino diris al si: Mi provos paroli al la reĝo; eble
 
-la reĝo plenumos la vorton de sia sklavino; 16 eble la reĝo aŭskultos, por savi sian sklavinon el la mano de tiu homo, kiu volas eks-
-
-termi min kaj mian filon kune el la heredaĵo de Dio. 17 Kaj via sklavino diris al si: La vorto de mia sinjoro la reĝo donos trankvilecon;
+la reĝo plenumos la vorton de sia sklavino; 16 eble la reĝo aŭskultos, por savi sian sklavinon el la mano de tiu homo, kiu volas ekstermi min kaj mian filon kune el la heredaĵo de Dio. 17 Kaj via sklavino diris al si: La vorto de mia sinjoro la reĝo donos trankvilecon;
 
 ĉar kiel anĝelo de Dio, tiel estas mia sinjoro la reĝo, por distingi la
 
@@ -6196,9 +5817,7 @@ reĝo diris: Li reiru en sian domon, sed mian vizaĝon li ne vidu. Kaj
 
 Abŝalom revenis en sian domon, sed la vizaĝon de la reĝo li ne vidis.
 
-25 En la tuta Izrael estis neniu homo tiel famege bela, kiel Abŝalom: de la plando de lia piedo ĝis lia verto estis en li nenia mallaŭ-
-
-dindaĵo. 26 Kaj kiam li tondis sian kapon (li tondadis ĉiujare, ĉar la
+25 En la tuta Izrael estis neniu homo tiel famege bela, kiel Abŝalom: de la plando de lia piedo ĝis lia verto estis en li nenia mallaŭdindaĵo. 26 Kaj kiam li tondis sian kapon (li tondadis ĉiujare, ĉar la
 
 
 haroj fariĝis por li tro pezaj, kaj estis necese tondi), la haroj de lia
@@ -6211,9 +5830,7 @@ tri filoj, kaj unu filino, kies nomo estis Tamar; ŝi estis virino belaspekta.
 
 li ne vidis. 29 Kaj Abŝalom sendis al Joab, por sendi lin al la reĝo; sed tiu ne volis veni al li. Li sendis ankoraŭ duan fojon, sed tiu ne volis veni. 30 Tiam li diris al siaj servantoj: Rigardu la kampoparton de
 
-Joab apud mia; li havas tie hordeon; iru, kaj forbruligu ĝin per fajro. Kaj la servantoj de Abŝalom forbruligis la kampoparton per faj-
-
-ro. 31 Tiam Joab leviĝis, kaj venis al Abŝalom en la domon, kaj diris al li: Kial viaj servantoj forbruligis per fajro mian kampoparton?
+Joab apud mia; li havas tie hordeon; iru, kaj forbruligu ĝin per fajro. Kaj la servantoj de Abŝalom forbruligis la kampoparton per fajro. 31 Tiam Joab leviĝis, kaj venis al Abŝalom en la domon, kaj diris al li: Kial viaj servantoj forbruligis per fajro mian kampoparton?
 
 32 Abŝalom respondis al Joab: Jen mi sendis al vi, por diri al vi: Venu
 
@@ -6341,9 +5958,7 @@ al Dio; kaj jen renkonte al li iras ˘uŝaj, la Arkano; lia vesto estas
 
 disŝirita, kaj tero estas sur lia kapo. 33 Kaj David diris al li: Se vi iros kun mi, vi estos por mi ŝarĝo; 34 sed se vi reiros en la urbon, kaj diros al Abŝalom: Mi estos via sklavo, ho reĝo; kiel mi estis la sklavo
 
-de via patro delonge, tiel mi de nun estos via sklavo—tiam vi detruos por mi la konsilon de A˛itofel. 35 Tie estos kun vi la pastroj Ca-
-
-dok kaj Ebjatar; kaj ĉion, kion vi aŭdos en la domo de la reĝo, diru
+de via patro delonge, tiel mi de nun estos via sklavo—tiam vi detruos por mi la konsilon de A˛itofel. 35 Tie estos kun vi la pastroj Cadok kaj Ebjatar; kaj ĉion, kion vi aŭdos en la domo de la reĝo, diru
 
 al la pastroj Cadok kaj Ebjatar. 36 Jen tie estas kun ili iliaj du filoj, A˛imaac ĉe Cadok, kaj Jonatan ĉe Ebjatar; per ili vi transsendos al
 
@@ -6406,9 +6021,7 @@ A˛itofel kun li. 16 Kiam ˘uŝaj, la Arkano, amiko de David, venis al
 
 Abŝalom, li diris al Abŝalom: Vivu la reĝo! vivu la reĝo! 17 Kaj Abŝalom diris al ˘uŝaj: Tia estas via amo al via amiko! kial vi ne iris kun
 
-via amiko? 18 Sed ˘uŝaj respondis al Abŝalom: Ne, sed kiun elektis la Eternulo kaj ĉi tiu popolo kaj ĉiuj Izraelidoj, al tiu mi aparte-
-
-nos, kaj kun li mi restos. 19 Due, kiun mi servos? ĉu ne lian filon?
+via amiko? 18 Sed ˘uŝaj respondis al Abŝalom: Ne, sed kiun elektis la Eternulo kaj ĉi tiu popolo kaj ĉiuj Izraelidoj, al tiu mi apartenos, kaj kun li mi restos. 19 Due, kiun mi servos? ĉu ne lian filon?
 
 kiel mi servis vian patron, tiel mi estos al vi. 20 Tiam Abŝalom diris
 
@@ -6466,9 +6079,7 @@ Dan ĝis Beer-ŝeba, tian multegon, kiel la sablo apud la maro, kaj vi
 
 persone iru meze de ili. 12 Kaj ni atakos lin, en kiu ajn loko li troviĝos, kaj ni surfalos sur lin, kiel falas la roso sur la teron; kaj el li, kun ĉiuj viroj, kiuj estas kun li, ne restos eĉ unu. 13 Kaj se li enfer-miĝos en urbo, tiam la tuta Izrael ĉirkaŭigos tiun urbon per ŝnuroj,
 
-kaj trenos ĝin en la riveron, ĝis ne restos tie eĉ ŝtoneto. 14 Tiam diris Abŝalom kaj ĉiuj Izraelidoj: La konsilo de ˘uŝaj, la Arkano, es-
-
-tas pli bona, ol la konsilo de A˛itofel. Sed la Eternulo decidis detrui
+kaj trenos ĝin en la riveron, ĝis ne restos tie eĉ ŝtoneto. 14 Tiam diris Abŝalom kaj ĉiuj Izraelidoj: La konsilo de ˘uŝaj, la Arkano, estas pli bona, ol la konsilo de A˛itofel. Sed la Eternulo decidis detrui
 
 la bonan konsilon de A˛itofel, por ke la Eternulo venigu malfeliĉon
 
@@ -6482,9 +6093,7 @@ A˛imaac staris apud En-Rogel; servantino iris kaj sciigis al ili, por
 
 ke ili iru kaj sciigu al la reĝo David, ĉar ili ne devis sin montri kaj
 
-veni en la urbon. 18 Sed ilin ekvidis iu junulo, kaj raportis al Abŝalom; dume ili ambaŭ rapide iris, kaj venis en Ba˛urimon en la do-
-
-mon de unu homo, sur kies korto troviĝis puto, kaj ili malsupreniris tien. 19 Kaj lia edzino prenis kaj sternis kovrotukon super la
+veni en la urbon. 18 Sed ilin ekvidis iu junulo, kaj raportis al Abŝalom; dume ili ambaŭ rapide iris, kaj venis en Ba˛urimon en la domon de unu homo, sur kies korto troviĝis puto, kaj ili malsupreniris tien. 19 Kaj lia edzino prenis kaj sternis kovrotukon super la
 
 aperturo de la puto kaj ŝutis sur ĝin grion, por ke oni nenion rimarku. 20 Kiam la servantoj de Abŝalom venis al la virino en la domon,
 
@@ -6501,9 +6110,7 @@ li selis azenon, leviĝis kaj iris al sia domo, en sian urbon, faris ordonojn pr
 
 en la tombo de lia patro.
 
-24 Dume David venis en Maąnaimon, kaj Abŝalom transiris Jordanon, li kaj ĉiuj viroj de Izrael kun li. 25 Kaj Amasan Abŝalom sta-
-
-rigis super la militistaro anstataŭ Joab; Amasa estis filo de viro, kies
+24 Dume David venis en Maąnaimon, kaj Abŝalom transiris Jordanon, li kaj ĉiuj viroj de Izrael kun li. 25 Kaj Amasan Abŝalom starigis super la militistaro anstataŭ Joab; Amasa estis filo de viro, kies
 
 nomo estis Jitra, el Jizreel, kaj kiu envenis al Abigail, filino de Naąŝ, fratino de Ceruja, patrino de Joab. 26 Kaj Izrael kaj Abŝalom stariĝis
 
@@ -6519,9 +6126,7 @@ argilajn vazojn, kaj tritikon kaj hordeon kaj farunon kaj rostitajn
 
 grajnojn, kaj fabojn kaj lentojn, ankaŭ rostitajn, 29 kaj mielon kaj
 
-buteron kaj ŝafojn kaj fromaĝojn; ili alportis al David, kaj al la popolo, kiu estis kun li, por manĝi; ĉar ili diris: La popolo estas mal-
-
-sata kaj laca kaj soifa en la dezerto.
+buteron kaj ŝafojn kaj fromaĝojn; ili alportis al David, kaj al la popolo, kiu estis kun li, por manĝi; ĉar ili diris: La popolo estas malsata kaj laca kaj soifa en la dezerto.
 
 ĉapitro
 
@@ -6546,9 +6151,7 @@ diris al ili: Kion vi deziras, tion mi faros. Kaj la reĝo stariĝis apud la
 
 pordego, kaj la tuta popolo eliris laŭ centoj kaj miloj. 5 Kaj la reĝo
 
-ordonis al Joab kaj al Abiŝaj kaj al Itaj: Estu singardaj kun la junulo Abŝalom. Kaj la tuta popolo aŭdis, kiel la reĝo ordonis al ĉiuj es-
-
-troj koncerne Abŝalomon. 6 Kaj la popolo eliris sur la kampon kontraŭ Izraelon, kaj fariĝis batalo en la arbaro de Efraim. 7 Kaj la po-
+ordonis al Joab kaj al Abiŝaj kaj al Itaj: Estu singardaj kun la junulo Abŝalom. Kaj la tuta popolo aŭdis, kiel la reĝo ordonis al ĉiuj estroj koncerne Abŝalomon. 6 Kaj la popolo eliris sur la kampon kontraŭ Izraelon, kaj fariĝis batalo en la arbaro de Efraim. 7 Kaj la po-
 
 polo Izraela estis tie venkobatita de la servantoj de David, kaj tie
 
@@ -6601,9 +6204,7 @@ diris al li: Ne bona sciiganto vi estos hodiaŭ; vi sciigos en alia tago,
 
 kaj hodiaŭ ne sciigu, ĉar mortis la filo de la reĝo. 21 Kaj Joab diris al Etiopo: Iru, diru al la reĝo, kion vi vidis. La Etiopo adorkliniĝis an-taŭ Joab kaj ekkuris. 22 Tamen A˛imaac, filo de Cadok, parolis plue,
 
-kaj diris al Joab: Kio ajn estos, permesu ankaŭ al mi kuri post la Etiopo. Sed Joab diris: Por kio vi kuros, mia filo? venu, la sciigo ne es-
-
-tos agrabla. 23 Kaj li diris: Kio ajn estos, mi kuros. Kaj tiu diris al li: Kuru. Kaj A˛imaac ekkuris laŭ la vojo de la ebenaĵo, kaj kurantaŭiĝis antaŭ la Etiopon.
+kaj diris al Joab: Kio ajn estos, permesu ankaŭ al mi kuri post la Etiopo. Sed Joab diris: Por kio vi kuros, mia filo? venu, la sciigo ne estos agrabla. 23 Kaj li diris: Kio ajn estos, mi kuros. Kaj tiu diris al li: Kuru. Kaj A˛imaac ekkuris laŭ la vojo de la ebenaĵo, kaj kurantaŭiĝis antaŭ la Etiopon.
 
 24 David sidis inter la du pordegoj; kaj la gardostaranto iradis sur
 
@@ -6615,9 +6216,7 @@ kaj raportis al la reĝo. Kaj la reĝo diris: Se li estas sola, tiam bona
 
 sciigo estas en lia buŝo. Kaj dum tiu ĉiam pli alproksimiĝadis, 26 la
 
-gardostaranto ekvidis, ke ankoraŭ alia viro kuras; kaj la gardostaranto ekkriis al la pordegisto, kaj diris: Jen ankoraŭ iu viro sola ku-
-
-ras. Kaj la reĝo diris: Ankaŭ ĉi tiu havas bonan sciigon. 27 La gardostaranto diris: Mi vidas la kuradon de la unua, ĝi estas kiel la ku-
+gardostaranto ekvidis, ke ankoraŭ alia viro kuras; kaj la gardostaranto ekkriis al la pordegisto, kaj diris: Jen ankoraŭ iu viro sola kuras. Kaj la reĝo diris: Ankaŭ ĉi tiu havas bonan sciigon. 27 La gardostaranto diris: Mi vidas la kuradon de la unua, ĝi estas kiel la ku-
 
 rado de A˛imaac, filo de Cadok. Kaj la reĝo diris: Li estas bona homo, kun bona sciigo li venas. 28 Kaj A˛imaac ekkriis, kaj diris: Paco
 
@@ -6651,9 +6250,7 @@ vi, Abŝalom, mia filo, mia filo!
 
 Kaj la triumfo en tiu tago fariĝis funebro por la tuta popolo; ĉar la
 
-popolo aŭdis en tiu tago, ke la reĝo malĝojas pri sia filo. 3 Kaj la popolo kvazaŭ ŝtelmaniere iris en tiu tago en la urbon, kiel ŝtelmanie-
-
-re iras homoj hontigitaj per tio, ke ili forkuris el batalo. 4 Kaj la reĝo kovris sian vizaĝon, kaj la reĝo kriadis laŭte: Mia filo Abŝalom, Abŝalom, mia filo, mia filo! 5 Tiam Joab venis al la reĝo en la domon,
+popolo aŭdis en tiu tago, ke la reĝo malĝojas pri sia filo. 3 Kaj la popolo kvazaŭ ŝtelmaniere iris en tiu tago en la urbon, kiel ŝtelmaniere iras homoj hontigitaj per tio, ke ili forkuris el batalo. 4 Kaj la reĝo kovris sian vizaĝon, kaj la reĝo kriadis laŭte: Mia filo Abŝalom, Abŝalom, mia filo, mia filo! 5 Tiam Joab venis al la reĝo en la domon,
 
 kaj diris: Vi malhonoris hodiaŭ la vizaĝon de ĉiuj viaj servantoj, kiuj
 
@@ -6807,9 +6404,7 @@ la vortoj de la Izraelidoj.
 
 1 Troviĝis tie viro malbonaga, kies nomo estis ŝeba, filo de Bi˛ri,
 
-Benjamenido; li ekblovis per trumpeto, kaj diris: Ni ne havas parton en David, ni en havas heredaĵon en la filo de Jiŝaj: iru, Izraeli-
-
-doj, ĉiu en sian tendon. 2 Kaj ĉiuj Izraelidoj foriris de David, kaj sekvis ŝeban, filon de Bi˛ri; sed la Judoj restis fidelaj al sia reĝo, de
+Benjamenido; li ekblovis per trumpeto, kaj diris: Ni ne havas parton en David, ni en havas heredaĵon en la filo de Jiŝaj: iru, Izraelidoj, ĉiu en sian tendon. 2 Kaj ĉiuj Izraelidoj foriris de David, kaj sekvis ŝeban, filon de Bi˛ri; sed la Judoj restis fidelaj al sia reĝo, de
 
 Jordan ĝis Jerusalem.
 
@@ -6897,9 +6492,7 @@ Jairano, estis pastro ĉe David.
 
 Kaj David faris demandon ĉe la Eternulo; kaj la Eternulo respondis:
 
-Tio estas pro Saul kaj pro la sangavida domo, pro tio, ke li mortigis la Gibeonanojn. 2 Tiam la reĝo alvokis la Gibeonanojn, kaj pa-
-
-rolis kun ili. (Kaj la Gibeonanoj estis ne el la Izraelidoj, sed el la
+Tio estas pro Saul kaj pro la sangavida domo, pro tio, ke li mortigis la Gibeonanojn. 2 Tiam la reĝo alvokis la Gibeonanojn, kaj parolis kun ili. (Kaj la Gibeonanoj estis ne el la Izraelidoj, sed el la
 
 restaĵoj de la Amoridoj; kaj la Izraelidoj ĵuris al ili, sed Saul penis
 
@@ -6921,13 +6514,9 @@ la elektito de la Eternulo. Kaj la reĝo diris: Mi donos. 7 Sed la reĝo
 
 indulgis Mefiboŝeton, filon de Jonatan, filo de Saul, pro la ĵuro antaŭ la Eternulo, kiu ekzistis inter ili, inter David kaj Jonatan, filo de Saul. 8 Kaj la reĝo prenis Armonin kaj Mefiboŝeton, la du filojn de
 
-Ricpa, filino de Aja, kiujn ŝi naskis al Saul, kaj la kvin filojn de Miąl, filino de Saul, kiujn ŝi naskis al Adriel, filo de Barzilaj, la Me˛o-
+Ricpa, filino de Aja, kiujn ŝi naskis al Saul, kaj la kvin filojn de Miąl, filino de Saul, kiujn ŝi naskis al Adriel, filo de Barzilaj, la Me˛olatano. 9 Kaj li transdonis ilin en la manojn de la Gibeonanoj, kaj ĉi
 
-latano. 9 Kaj li transdonis ilin en la manojn de la Gibeonanoj, kaj ĉi
-
-tiuj pendigis ilin sur la monto antaŭ la Eternulo. Tiel ili falis sepope kune; ili estis mortigitaj en la unuaj tagoj de la rikolto, en la kom-
-
-enco de la rikolto de hordeo. 10 Tiam Ricpa, filino de Aja, prenis
+tiuj pendigis ilin sur la monto antaŭ la Eternulo. Tiel ili falis sepope kune; ili estis mortigitaj en la unuaj tagoj de la rikolto, en la komenco de la rikolto de hordeo. 10 Tiam Ricpa, filino de Aja, prenis
 
 sakon, kaj etendis ĝin super si ĉe la roko, de la komenco de la rikolto ĝis ekpluvis sur ilin el la ĉielo; kaj ŝi ne permesis, ke la birdoj de la ĉielo ripozu sur ili tage, nek la kampaj bestoj nokte. 11 Oni raportis al David, kion faris Ricpa, filino de Aja kaj kromvirino de Saul.
 
@@ -6942,9 +6531,7 @@ Kiŝ; kaj oni faris ĉion, kion ordonis la reĝo. Post tio Dio repaciĝis
 
 kun la tero.
 
-15 Estis denove milito inter la Filiŝtoj kaj la Izraelidoj. Kaj iris David kune kun siaj servantoj, kaj batalis kontraŭ la Filiŝtoj. Kaj Da-
-
-vid laciĝis. 16 Jiŝbi-benob, el la infanoj de giganto, li, kies lanco havis la pezon de tricent sikloj da kupro, kaj kiu estis zonita per nova
+15 Estis denove milito inter la Filiŝtoj kaj la Izraelidoj. Kaj iris David kune kun siaj servantoj, kaj batalis kontraŭ la Filiŝtoj. Kaj David laciĝis. 16 Jiŝbi-benob, el la infanoj de giganto, li, kies lanco havis la pezon de tricent sikloj da kupro, kaj kiu estis zonita per nova
 
 glavo, intencis mortigi Davidon. 17 Sed venis kun helpo Abiŝaj, filo
 
@@ -6960,9 +6547,7 @@ ke ne estingiĝu la lucerno de Izrael.
 
 de Jaare-Orgim, Bet-Leęmano, mortigis Goljaton, la Gatanon, ĉe
 
-kiu la tenilo de lia lanco estis kiel rultrabo de teksisto. 20 Kaj denove estis milito en Gat; tie estis viro tre altkreska, kiu havis sur la manoj kaj sur la piedoj po ses fingroj, sume dudek kvar; li ankaŭ na-
-
-skiĝis al la giganto. 21 Kiam li insultis Izraelon, lin mortigis Jonatan, filo de ŝimea, frato de David. 22 Tiuj kvar naskiĝis al la giganto en
+kiu la tenilo de lia lanco estis kiel rultrabo de teksisto. 20 Kaj denove estis milito en Gat; tie estis viro tre altkreska, kiu havis sur la manoj kaj sur la piedoj po ses fingroj, sume dudek kvar; li ankaŭ naskiĝis al la giganto. 21 Kiam li insultis Izraelon, lin mortigis Jonatan, filo de ŝimea, frato de David. 22 Tiuj kvar naskiĝis al la giganto en
 
 Gat, kaj ili falis de la mano de David kaj de la mano de liaj servantoj.
 
@@ -7270,17 +6855,13 @@ Kiam ili mokis la Filiŝtojn kaj kolektiĝis tie por batalo kaj la Izraelidoj el
 
 tiu tago, kaj la popolo returniĝis post li nur por rabakiri. 11 Post li
 
-estis ŝama, filo de Age, la Hararano. Kiam la Filiŝtoj kolektiĝis amase en loko, kie estis kampoparto plena de lentoj, kaj la popolo for-
-
-kuris de la Filiŝtoj, 12 tiam li stariĝis en la mezo de la kampoparto,
+estis ŝama, filo de Age, la Hararano. Kiam la Filiŝtoj kolektiĝis amase en loko, kie estis kampoparto plena de lentoj, kaj la popolo forkuris de la Filiŝtoj, 12 tiam li stariĝis en la mezo de la kampoparto,
 
 kaj savis ĝin kaj venkobatis la Filiŝtojn; kaj la Eternulo donis grandan helpon. 13 Kaj iris tri el la tridek ĉefoj, kaj venis dum la rikoltado al David en la kavernon Adulam; kaj la amaso de la Filiŝtoj staris
 
 tendare en la valo Refaim. 14 David tiam estis en fortikaĵo, kaj la
 
-garnizono de la Filiŝtoj estis tiam en Bet-Leęm. 15 Kaj David esprimis deziron kaj diris: Kiu trinkigus al mi akvon el la puto Bet-Le-
-
-ęma, kiu estas apud la pordego? 16 Tiam tiuj tri herooj trarompe
+garnizono de la Filiŝtoj estis tiam en Bet-Leęm. 15 Kaj David esprimis deziron kaj diris: Kiu trinkigus al mi akvon el la puto Bet-Leęma, kiu estas apud la pordego? 16 Tiam tiuj tri herooj trarompe
 
 penetris en la tendaron de la Filiŝtoj, ĉerpis akvon el la puto Bet-
 
@@ -7300,9 +6881,7 @@ de la Egipto, kaj mortigis lin per lia propra lanco. 22 Tion faris Benaja, filo 
 
 23 Inter la tridek li estis plej honorata, sed en la trion li ne eniris. Kaj David faris lin lia korpogardistestro.
 
-24 Asahel, frato de Joab, estis inter la tridek; Eląnan, filo de Dodo, el Bet-Leęm, 25 ŝama el ˘arod, Elika el ˘arod, 26 ˘elec, la Palt-
-
-ido, Ira, filo de Ikeŝ, la Tekoaano, 27 Abiezer la Anatotano, Mebunaj, la ˘uŝaido, 28 Calmon, la A˛o˛ido, Maharaj, la Netofaano,
+24 Asahel, frato de Joab, estis inter la tridek; Eląnan, filo de Dodo, el Bet-Leęm, 25 ŝama el ˘arod, Elika el ˘arod, 26 ˘elec, la Paltido, Ira, filo de Ikeŝ, la Tekoaano, 27 Abiezer la Anatotano, Mebunaj, la ˘uŝaido, 28 Calmon, la A˛o˛ido, Maharaj, la Netofaano,
 
 
 ˘eleb, filo de Baana, la Netofaano, Itaj, filo de Ribaj, el Gibea de la
@@ -7353,9 +6932,7 @@ glavon, kaj da Jehudaidoj kvincent mil viroj.
 
 10 Kaj ekbatis la koro de David, post kiam li kalkuligis la popolon. Kaj David diris al la Eternulo: Mi forte pekis per tio, kion mi
 
-faris; kaj nun, ho Eternulo, pardonu do la malbonagon de Via sklavo; ĉar mi agis tre malsaĝe. 11 David leviĝis matene, kaj la Eternu-
-
-lo parolis al la profeto Gad, la viziisto de David, dirante: 12 Iru kaj
+faris; kaj nun, ho Eternulo, pardonu do la malbonagon de Via sklavo; ĉar mi agis tre malsaĝe. 11 David leviĝis matene, kaj la Eternulo parolis al la profeto Gad, la viziisto de David, dirante: 12 Iru kaj
 
 diru al David: Tiele diris la Eternulo: Tri punojn Mi proponas al vi;
 
@@ -7371,9 +6948,7 @@ decidu, kion mi respondu al mia Sendinto. 14 Tiam David diris al
 
 Gad: Estas al mi tre malfacile; sed ni falu en la manon de la Eternulo, ĉar granda estas Lia kompatemeco; nur mi ne falu en manon
 
-homan. 15 Kaj la Eternulo venigis peston sur Izraelon, de tiu mateno ĝis la difinita tempo; kaj mortis el la popolo de Dan ĝis Beer-
-
-ŝeba sepdek mil homoj. 16 Kaj la anĝelo etendis sian manon kontraŭ
+homan. 15 Kaj la Eternulo venigis peston sur Izraelon, de tiu mateno ĝis la difinita tempo; kaj mortis el la popolo de Dan ĝis Beerŝeba sepdek mil homoj. 16 Kaj la anĝelo etendis sian manon kontraŭ
 
 Jerusalemon, por pereigi ĝin; sed la Eternulo bedaŭris la malbonon,
 
@@ -7461,9 +7036,7 @@ David, kaj diru al li: Mia sinjoro, ho reĝo, vi ĵuris ja al via servantino, di
 
 trono; kial do Adonija fariĝis reĝo? 14 Dum vi ankoraŭ estos parolanta tie kun la reĝo, mi venos post vi kaj kompletigos viajn vortojn.
 
-15 Kaj Bat-ŝeba venis al la reĝo en la ĉambron; la reĝo estis tre maljuna, kaj la ŝunemanino Abiŝag servis al la reĝo. 16 Bat-ŝeba salu-
-
-tis kaj adorkliniĝis antaŭ la reĝo; kaj la reĝo diris: Kio estas al vi?
+15 Kaj Bat-ŝeba venis al la reĝo en la ĉambron; la reĝo estis tre maljuna, kaj la ŝunemanino Abiŝag servis al la reĝo. 16 Bat-ŝeba salutis kaj adorkliniĝis antaŭ la reĝo; kaj la reĝo diris: Kio estas al vi?
 
 Kaj ŝi diris al li: Mia sinjoro, vi ĵuris al via servantino per la Eternulo, via Dio: Via filo Salomono reĝos post mi, kaj li sidos sur mia trono.
 
@@ -7504,13 +7077,9 @@ mia sinjoro la reĝo David eterne! 32 Kaj la reĝo David diris: Voku al
 
 mi la pastron Cadok kaj la profeton Natan, kaj Benajan, filon de
 
-Jehojada. Kaj ili venis antaŭ la reĝon. 33 Kaj la reĝo diris al ili: Prenu kun vi la servantojn de via sinjoro, kaj rajdigu mian filon Salo-
+Jehojada. Kaj ili venis antaŭ la reĝon. 33 Kaj la reĝo diris al ili: Prenu kun vi la servantojn de via sinjoro, kaj rajdigu mian filon Salomono sur mia mulo kaj venigu lin en Gi˛onon. 34 Kaj tie la pastro
 
-mono sur mia mulo kaj venigu lin en Gi˛onon. 34 Kaj tie la pastro
-
-Cadok kaj la profeto Natan lin sanktoleu reĝo super Izrael; kaj blovu per trumpeto, kaj proklamu: Vivu la reĝo Salomono! 35 Poste re-
-
-venu, sekvante lin, kaj li venu kaj sidiĝu sur mia trono; kaj li reĝos
+Cadok kaj la profeto Natan lin sanktoleu reĝo super Izrael; kaj blovu per trumpeto, kaj proklamu: Vivu la reĝo Salomono! 35 Poste revenu, sekvante lin, kaj li venu kaj sidiĝu sur mia trono; kaj li reĝos
 
 anstataŭ mi, al li mi ordonas esti estro de Izrael kaj Jehuda. 36 Tiam
 
@@ -7522,9 +7091,7 @@ tronon pli granda, ol la trono de mia sinjoro, la reĝo David. 38 Kaj
 
 iris la pastro Cadok kaj la profeto Natan, kaj Benaja, filo de Jehojada, kaj la Keretidoj kaj la Peletidoj, kaj ili rajdigis Salomonon sur
 
-la mulo de la reĝo David kaj kondukis lin en Gi˛onon. 39 Kaj la pastro Cadok prenis la kornon kun oleo el la tabernaklo kaj sankto-
-
-leis Salomonon; kaj oni ekblovis per trumpeto, kaj la tuta popolo
+la mulo de la reĝo David kaj kondukis lin en Gi˛onon. 39 Kaj la pastro Cadok prenis la kornon kun oleo el la tabernaklo kaj sanktoleis Salomonon; kaj oni ekblovis per trumpeto, kaj la tuta popolo
 
 diris: Vivu la reĝo Salomono! 40 Kaj la tuta popolo ekiris post li, kaj
 
@@ -7552,9 +7119,7 @@ reĝo: Benata estu la Eternulo, Dio de Izrael, kiu donis hodiaŭ sidanton sur mi
 
 Salomonon, kaj li leviĝis kaj iris kaj ekkaptis la kornojn de la altaro. 51 Kaj oni raportis al Salomono jene: Jen Adonija timas la reĝon
 
-Salomono, kaj li tenas la kornojn de la altaro, dirante: La reĝo Salomono ĵuru al mi hodiaŭ, ke li ne mortigos sian servanton per gla-
-
-vo. 52 Kaj Salomono diris: Se li estos homo brava, tiam eĉ unu el liaj
+Salomono, kaj li tenas la kornojn de la altaro, dirante: La reĝo Salomono ĵuru al mi hodiaŭ, ke li ne mortigos sian servanton per glavo. 52 Kaj Salomono diris: Se li estos homo brava, tiam eĉ unu el liaj
 
 haroj ne falos teren; sed se en li troviĝos malbono, tiam li mortos.
 
@@ -7568,9 +7133,7 @@ li: Iru en vian domon.
 
 al sia filo Salomono jene: 2 Mi foriras la vojon de la tuta mondo; sed
 
-vi tenu vin forte kaj estu viro. 3 Kaj observu la ordonojn de la Eternulo, via Dio, irante laŭ Liaj vojoj, plenumante Liajn leĝojn, ordo-
-
-nojn, decidojn, kaj regulojn, kiel estas skribite en la instruo de Moseo, por ke vi estu saĝa en ĉio, kion vi faros, kaj kien ajn vi vin tur-
+vi tenu vin forte kaj estu viro. 3 Kaj observu la ordonojn de la Eternulo, via Dio, irante laŭ Liaj vojoj, plenumante Liajn leĝojn, ordonojn, decidojn, kaj regulojn, kiel estas skribite en la instruo de Moseo, por ke vi estu saĝa en ĉio, kion vi faros, kaj kien ajn vi vin tur-
 
 nos; 4 por ke la Eternulo plenumu Sian vorton, kiun Li diris pri mi,
 
@@ -7610,18 +7173,14 @@ jaroj: en ˘ebron li reĝis sep jarojn, kaj en Jerusalem li reĝis tridek
 
 tri jarojn.
 
-12 Kaj Salomono sidis sur la trono de sia patro David, kaj lia reĝado tre fortikiĝis. 13 Adonija, filo de ˘agit, venis al Bat-ŝeba, pa-
-
-trino de Salomono. ŝi diris: ĉu kun paco vi venas? Kaj li respondis:
+12 Kaj Salomono sidis sur la trono de sia patro David, kaj lia reĝado tre fortikiĝis. 13 Adonija, filo de ˘agit, venis al Bat-ŝeba, patrino de Salomono. ŝi diris: ĉu kun paco vi venas? Kaj li respondis:
 
 Kun paco. 14 Kaj li diris: Mi havas aferon al vi. ŝi respondis: Parolu. 15 Kaj li diris: Vi scias, ke la regno apartenis al mi, kaj al mi ĉiuj Izraelidoj turnis sian vizaĝon, ke mi reĝu; sed la reĝado deturniĝis
 
 
 kaj transiris al mia frato, ĉar de la Eternulo ĝi estis destinita al li.
 
-Nun unu peton mi petas de vi, ne rifuzu al mi. Kaj ŝi diris al li: Parolu. 17 Kaj li diris: Diru, mi petas, al la reĝo Salomono (ĉar li ne ri-
-
-fuzos al vi), ke li donu al mi la ŝunemaninon Abiŝag kiel edzinon.
+Nun unu peton mi petas de vi, ne rifuzu al mi. Kaj ŝi diris al li: Parolu. 17 Kaj li diris: Diru, mi petas, al la reĝo Salomono (ĉar li ne rifuzos al vi), ke li donu al mi la ŝunemaninon Abiŝag kiel edzinon.
 
 18 Kaj Bat-ŝeba diris: Bone, mi parolos pri vi kun la reĝo. 19 Kaj Batŝeba venis al la reĝo Salomono, por paroli al li pri Adonija. La reĝo
 
@@ -7643,13 +7202,9 @@ Eternulo; kontraŭ sia vivo Adonija diris tiujn vortojn. 24 Nun, kiel
 
 vivas la Eternulo, kiu mnfirmis kaj min sidigis sur la trono de
 
-mia patro David kaj kiu aranĝis al mi domon laŭ Sia promeso, hodiaŭ Adonija estos mortigita. 25 Kaj la reĝo Salomono sendis Bena-
+mia patro David kaj kiu aranĝis al mi domon laŭ Sia promeso, hodiaŭ Adonija estos mortigita. 25 Kaj la reĝo Salomono sendis Benajan, filon de Jehojada, kaj ĉi tiu frapis lin, kaj li mortis. 26 Kaj al la pastro Ebjatar la reĝo diris: Iru en Anatoton, sur vian kampon; vi
 
-jan, filon de Jehojada, kaj ĉi tiu frapis lin, kaj li mortis. 26 Kaj al la pastro Ebjatar la reĝo diris: Iru en Anatoton, sur vian kampon; vi
-
-meritas la morton, sed mi nun ne mortigos vin, ĉar vi portis la keston de la Sinjoro, la Eternulo, antaŭ mia patro David, kaj ĉar vi su-
-
-feris ĉion, kion suferis mia patro. 27 Kaj Salomono forigis Ebjataron,
+meritas la morton, sed mi nun ne mortigos vin, ĉar vi portis la keston de la Sinjoro, la Eternulo, antaŭ mia patro David, kaj ĉar vi suferis ĉion, kion suferis mia patro. 27 Kaj Salomono forigis Ebjataron,
 
 ke li ne estu plu pastro al la Eternulo; por ke plenumiĝu la vorto de
 
@@ -7681,9 +7236,7 @@ al lia trono estu paco por eterne de la Eternulo. 34 Tiam Benaja, filo
 
 de Jehojada, iris kaj frapis lin kaj mortigis lin, kaj oni enterigis lin
 
-en lia domo en la dezerto. 35 Kaj la reĝo starigis Benajan, filon de Jehojada, anstataŭ li kiel militestron, kaj la pastron Cadok la reĝo sta-
-
-rigis anstataŭ Ebjatar. 36 Kaj la reĝo sendis por voki ŝimein, kaj li
+en lia domo en la dezerto. 35 Kaj la reĝo starigis Benajan, filon de Jehojada, anstataŭ li kiel militestron, kaj la pastron Cadok la reĝo starigis anstataŭ Ebjatar. 36 Kaj la reĝo sendis por voki ŝimein, kaj li
 
 diris al li: Konstruu al vi domon en Jerusalem, kaj loĝu tie kaj neniam eliru el tie; 37 se iun tagon vi eliros kaj transiros la torenton
 
@@ -7708,9 +7261,7 @@ vi nepre mortos; kaj vi diris al mi: Bona estas tio, kion mi aŭdis.
 
 Kial do vi ne observis la ĵuron per la Eternulo, kaj la ordonon, kiun
 
-mi faris al vi? 44 Kaj la reĝo diris al ŝimei: Vi scias la tutan malbonon, kiun via koro scias kaj kiun vi faris al mia patro David; la Eter-
-
-nulo repagu vian malbonon sur via kapo. 45 Sed la reĝo Salomono
+mi faris al vi? 44 Kaj la reĝo diris al ŝimei: Vi scias la tutan malbonon, kiun via koro scias kaj kiun vi faris al mia patro David; la Eternulo repagu vian malbonon sur via kapo. 45 Sed la reĝo Salomono
 
 estu benata, kaj la trono de David staru forte antaŭ la Eternulo eterne. 46 Kaj la reĝo ordonis al Benaja, filo de Jehojada, kaj ĉi tiu iris kaj frapis tiun, kaj tiu mortis. Kaj la regno fortikiĝis en la manoj de Salomono.
 
@@ -7769,9 +7320,7 @@ iradis via patro David, Mi longigos vian vivon. 15 Kaj Salomono vekiĝis, kaj vi
 
 stariĝis antaŭ la kesto de interligo de la Eternulo kaj alportis bruloferojn kaj faris pacoferojn, kaj li faris festenon por ĉiuj siaj servantoj.
 
-16 Tiam venis du virinoj malĉastistinoj al la reĝo kaj stariĝis antaŭ li. 17 Kaj unu el la virinoj diris: Ho mia sinjoro! mi kaj ĉi tiu vi-
-
-rino loĝas en unu domo; kaj mi naskis, loĝante kun ŝi en la sama
+16 Tiam venis du virinoj malĉastistinoj al la reĝo kaj stariĝis antaŭ li. 17 Kaj unu el la virinoj diris: Ho mia sinjoro! mi kaj ĉi tiu virino loĝas en unu domo; kaj mi naskis, loĝante kun ŝi en la sama
 
 domo. 18 En la tria tago post mia nasko naskis ankaŭ ĉi tiu virino;
 
@@ -7823,9 +7372,7 @@ liveradis provizaĵojn al la reĝo kaj al lia domo; unu monaton en jaro
 ĉiu el ili devis liveri provizaĵojn. 8 Kaj jen estas iliaj nomoj: Ben-˘ur,
 
 
-sur la monto de Efraim; 9 Ben-Deker, en Makac kaj ŝaalbim kaj Betŝemeŝ kaj Elon-Bet-˘anan; 10 Ben-˘esed, en Arubot; al li aparte-
-
-nis So˛o kaj la tuta regiono ˘efer; 11 Ben-Abinadab, super la tuta
+sur la monto de Efraim; 9 Ben-Deker, en Makac kaj ŝaalbim kaj Betŝemeŝ kaj Elon-Bet-˘anan; 10 Ben-˘esed, en Arubot; al li apartenis So˛o kaj la tuta regiono ˘efer; 11 Ben-Abinadab, super la tuta
 
 regiono Dor; Tafat, filino de Salomono, estis lia edzino; 12 Baana,
 
@@ -7847,9 +7394,7 @@ Basmaton, filinon de Salomono, kiel edzinon; 16 Baana, filo de ˘uŝaj, en la re
 
 la regiono de Isaąr; 18 ŝimei, filo de Ela, en la regiono de Benjamen; 19 Geber, filo de Uri, en la regiono Gilead, en la lando de Si-
 
-˛on, reĝo de la Amoridoj, kaj de Og, reĝo de Baŝan. Unu administranto estis en tiu tuta lando. 20 Jehuda kaj Izrael estis grandnom-
-
-braj kiel la sablo ĉe la maro; ili manĝis kaj trinkis kaj estis gajaj.
+˛on, reĝo de la Amoridoj, kaj de Og, reĝo de Baŝan. Unu administranto estis en tiu tuta lando. 20 Jehuda kaj Izrael estis grandnombraj kiel la sablo ĉe la maro; ili manĝis kaj trinkis kaj estis gajaj.
 
 21 Salomono regis super ĉiuj regnoj, de la Rivero ĝis la lando Filiŝta kaj ĝis la limo de Egiptujo; ili alportadis donacojn kaj servadis
 
@@ -7903,9 +7448,7 @@ aŭdis, ke oni lin sanktoleis reĝo anstataŭ lia patro; ĉar ˘iram estis
 
 amiko de David en la tuta tempo. 2 Kaj Salomono sendis al ˘iram,
 
-por diri: 3 Vi scias pri mia patro David, ke li ne povis konstrui domon al la nomo de la Eternulo, lia Dio, pro la militantoj, kiuj lin ĉir-
-
-kaŭis, ĝis la Eternulo metis ilin sub la plandojn de liaj piedoj. 4 Sed
+por diri: 3 Vi scias pri mia patro David, ke li ne povis konstrui domon al la nomo de la Eternulo, lia Dio, pro la militantoj, kiuj lin ĉirkaŭis, ĝis la Eternulo metis ilin sub la plandojn de liaj piedoj. 4 Sed
 
 nun la Eternulo, mia Dio, donis al mi ripozon ĉirkaŭe; ne ekzistas
 
@@ -7932,13 +7475,9 @@ arboj cipresaj. 9 Miaj servantoj malsuprenigos ilin de Lebanon al la
 
 maro, kaj mi flosos ilin sur la maro ĝis la loko, pri kiu vi sciigos al
 
-mi, kaj tie mi ilin disigos, kaj vi prenigos. Kaj vi plenumu mian deziron, kaj donu manĝaĵon por mia domo. 10 Kaj ˘iram donis al Sa-
+mi, kaj tie mi ilin disigos, kaj vi prenigos. Kaj vi plenumu mian deziron, kaj donu manĝaĵon por mia domo. 10 Kaj ˘iram donis al Salomono lignon cedran kaj lignon cipresan, kiom li nur volis. 11 Kaj
 
-lomono lignon cedran kaj lignon cipresan, kiom li nur volis. 11 Kaj
-
-Salomono donis al ˘iram dudek mil kor’ojn da tritiko kiel manĝaĵon por lia domo kaj dudek kor’ojn da plej pura oleo. Tiom Sa-
-
-lomono donadis al ˘iram ĉiujare. 12 Kaj la Eternulo donis saĝon
+Salomono donis al ˘iram dudek mil kor’ojn da tritiko kiel manĝaĵon por lia domo kaj dudek kor’ojn da plej pura oleo. Tiom Salomono donadis al ˘iram ĉiujare. 12 Kaj la Eternulo donis saĝon
 
 al Salomono, kiel Li promesis al li. Kaj estis paco inter ˘iram kaj
 
@@ -7948,9 +7487,7 @@ Salomono, kaj ili ambaŭ faris inter si interligon.
 
 estis tridek mil viroj. 14 Kaj li sendis ilin sur Lebanonon, po dek mil
 
-ĉiumonate, alterne; unu monaton ili estis sur Lebanon kaj du monatojn en sia domo. Adoniram administris tiun imposton. 15 Kaj Sa-
-
-lomono havis sepdek mil ŝarĝoportistojn kaj okdek mil montajn
+ĉiumonate, alterne; unu monaton ili estis sur Lebanon kaj du monatojn en sia domo. Adoniram administris tiun imposton. 15 Kaj Salomono havis sepdek mil ŝarĝoportistojn kaj okdek mil montajn
 
 ŝtonhakistojn, 16 krom la tri mil tricent oficistoj, kiujn Salomono
 
@@ -7965,9 +7502,7 @@ konstruistoj de ˘iram kaj la Gebalanoj, kaj pretigis lignon kaj ŝtonojn, por k
 
 ĉapitro
 
-1 En la jaro kvarcent-okdeka post la eliro de la Izraelidoj el la lando Egipta, en la kvara jaro de la reĝado de Salomono, en la mona-
-
-to Ziv, tio estas la dua monato, oni komencis konstrui la domon por
+1 En la jaro kvarcent-okdeka post la eliro de la Izraelidoj el la lando Egipta, en la kvara jaro de la reĝado de Salomono, en la monato Ziv, tio estas la dua monato, oni komencis konstrui la domon por
 
 la Eternulo. 2 Kaj la domo, kiun la reĝo Salomono konstruis por la
 
@@ -8007,9 +7542,7 @@ cedra ligno.
 
 domon, kiun vi konstruas: se vi irados laŭ Miaj leĝoj kaj plenumados Miajn instrukciojn kaj observados ĉiujn Miajn ordonojn, por
 
-agadi laŭ ili, tiam Mi plenumos Mian promeson pri vi, kiun Mi eldiris al via patro David, 13 kaj Mi loĝos inter la Izraelidoj kaj ne for-
-
-lasos Mian popolon Izrael.
+agadi laŭ ili, tiam Mi plenumos Mian promeson pri vi, kiun Mi eldiris al via patro David, 13 kaj Mi loĝos inter la Izraelidoj kaj ne forlasos Mian popolon Izrael.
 
 
 14 Kaj Salomono konstruis la domon kaj finis ĝin. 15 Kaj li konstruis la murojn de la domo interne el cedraj tabuloj; de la planko
@@ -8018,21 +7551,15 @@ de la domo ĝis la plafono li kovris interne per ligno, kaj li kovris la
 
 plankon de la domo per cipresaj tabuloj. 16 Kaj li konstruis en la
 
-distanco de dudek ulnoj de la rando de la domo cedrotabulan muron de la planko ĝis la plafono, kaj li konstruis tion interne por in-
-
-terna sanktejo, la plejsanktejo. 17 Kvardek ulnojn da longo havis la
+distanco de dudek ulnoj de la rando de la domo cedrotabulan muron de la planko ĝis la plafono, kaj li konstruis tion interne por interna sanktejo, la plejsanktejo. 17 Kvardek ulnojn da longo havis la
 
 domo, tio estas la antaŭa parto de la templo. 18 Sur la cedroj interne de la domo estis skulptitaj tuberoj kaj floroj; ĉio estis cedra, oni
 
 vidis nenian ŝtonon. 19 La plejsanktejon li aranĝis en la domo por
 
-tio, ke oni starigu tie la keston de interligo de la Eternulo. 20 La internon de la plejsanktejo, kiu havis la longon de dudek ulnoj, la lar-
+tio, ke oni starigu tie la keston de interligo de la Eternulo. 20 La internon de la plejsanktejo, kiu havis la longon de dudek ulnoj, la larĝon de dudek ulnoj, kaj la alton de dudek ulnoj, li tegis per pura
 
-ĝon de dudek ulnoj, kaj la alton de dudek ulnoj, li tegis per pura
-
-oro, kaj ankaŭ la cedran altaron li tegis. 21 Kaj Salomono tegis la domon interne per pura oro, kaj li tiris orajn ĉenojn antaŭ la plejsank-
-
-tejo kaj tegis ĝin per oro. 22 Kaj la tutan domon li tegis per oro, absolute la tutan domon, kaj la tutan altaron antaŭ la plejsanktejo li
+oro, kaj ankaŭ la cedran altaron li tegis. 21 Kaj Salomono tegis la domon interne per pura oro, kaj li tiris orajn ĉenojn antaŭ la plejsanktejo kaj tegis ĝin per oro. 22 Kaj la tutan domon li tegis per oro, absolute la tutan domon, kaj la tutan altaron antaŭ la plejsanktejo li
 
 tegis per oro. 23 Kaj li faris en la plejsanktejo du kerubojn el oleastra ligno, havantajn la alton de dek ulnoj. 24 Kvin ulnojn havis unu flugilo de kerubo, kaj kvin ulnojn la dua flugilo de kerubo; dek ulnoj
 
@@ -8044,9 +7571,7 @@ la kerubojn meze de la interna parto de la domo; kaj la flugiloj de
 
 la keruboj estis etenditaj, kaj la flugilo de unu kerubo estis altuŝanta
 
-la muron, kaj la flugilo de la dua kerubo estis altuŝanta la duan muron; sed la flugiloj, kiuj estis direktitaj en la mezon de la domo, es-
-
-tis altuŝantaj unu la alian. 28 Kaj li tegis la kerubojn per oro. 29 Kaj
+la muron, kaj la flugilo de la dua kerubo estis altuŝanta la duan muron; sed la flugiloj, kiuj estis direktitaj en la mezon de la domo, estis altuŝantaj unu la alian. 28 Kaj li tegis la kerubojn per oro. 29 Kaj
 
 sur ĉiuj muroj de la domo ĉirkaŭe li faris skulptitajn figurojn de
 
@@ -8095,9 +7620,7 @@ li faris, havantan la longon de kvindek ulnoj kaj la larĝon de tridek
 
 ulnoj; kaj ankoraŭ ĉambron antaŭ ili kaj kolonojn kaj sojlon antaŭ
 
-ili. 7 Kaj tronan salonon, por tie juĝi, juĝan salonon li faris, kaj ĉiujn plankojn li kovris per cedro. 8 Lia domo, en kiu li loĝis, en la mal-
-
-antaŭa korto post la salono, estis aranĝita tiel same. Kaj li faris ankaŭ domon, similan al tiu salono, por la filino de Faraono, kiun
+ili. 7 Kaj tronan salonon, por tie juĝi, juĝan salonon li faris, kaj ĉiujn plankojn li kovris per cedro. 8 Lia domo, en kiu li loĝis, en la malantaŭa korto post la salono, estis aranĝita tiel same. Kaj li faris ankaŭ domon, similan al tiu salono, por la filino de Faraono, kiun
 
 Salomono prenis. 9 ĉio ĉi tio estis farita el multekostaj ŝtonoj, ĉirkaŭhakitaj laŭmezure, segitaj per segilo, interne kaj ekstere, de la
 
@@ -8136,9 +7659,7 @@ super la konveksaĵo, kiu estis apud la reto; kaj sur la dua kapitelo
 la salono de la templo; kaj li starigis la dekstran kolonon kaj donis
 
 
-al ĝi la nomon Ja˛in; kaj li starigis la maldekstran kolonon kaj donis al ĝi la nomon Boaz. 22 Sur la suproj de la kolonoj estis skulp-
-
-taĵo en formo de lilio. Tiel estis finita la laboro de la kolonoj. 23 Kaj li faris maron fanditan, havantan dek ulnojn de rando ĝis rando,
+al ĝi la nomon Ja˛in; kaj li starigis la maldekstran kolonon kaj donis al ĝi la nomon Boaz. 22 Sur la suproj de la kolonoj estis skulptaĵo en formo de lilio. Tiel estis finita la laboro de la kolonoj. 23 Kaj li faris maron fanditan, havantan dek ulnojn de rando ĝis rando,
 
 tute rondan, havantan la alton de kvin ulnoj; kaj ŝnuro de tridek
 
@@ -8150,9 +7671,7 @@ en du vicoj; la tuberoj estis fanditaj kune kun ĝi. 25 i staris sur dek
 
 du bovoj; tri kun la vizaĝo norden, tri kun la vizaĝo okcidenten, tri
 
-kun la vizaĝo suden, kaj tri kun la vizaĝo orienten; kaj la maro estis sur ili supre, kaj ĉiuj iliaj malantaŭaj partoj estis turnitaj inter-
-
-nen. 26 i havis la dikon de manlarĝo; kaj ĝia rando, farita laŭ la
+kun la vizaĝo suden, kaj tri kun la vizaĝo orienten; kaj la maro estis sur ili supre, kaj ĉiuj iliaj malantaŭaj partoj estis turnitaj internen. 26 i havis la dikon de manlarĝo; kaj ĝia rando, farita laŭ la
 
 maniero de rando de kaliko, estis simila al disvolviĝinta lilio. i
 
@@ -8178,9 +7697,7 @@ la aperturo estis skulptaĵoj; sed ĝiaj muretoj estis kvarangulaj, ne
 
 rondaj. 32 Kaj la kvar radoj estis sub la muretoj, kaj la aksoj de la
 
-radoj estis en la bazaĵo; la alto de ĉiu rado estis unu ulno kaj duono. 33 La aranĝo de la radoj estis kiel la aranĝo de radoj de veturi-
-
-lo; iliaj aksoj kaj aksingoj kaj radradioj kaj radrondoj, ĉio estis fandita. 34 Kaj la kvar ŝultretoj ĉe la kvar anguloj de ĉiu bazaĵo elstaris
+radoj estis en la bazaĵo; la alto de ĉiu rado estis unu ulno kaj duono. 33 La aranĝo de la radoj estis kiel la aranĝo de radoj de veturilo; iliaj aksoj kaj aksingoj kaj radradioj kaj radrondoj, ĉio estis fandita. 34 Kaj la kvar ŝultretoj ĉe la kvar anguloj de ĉiu bazaĵo elstaris
 
 
 el la bazaĵo mem. 35 Supre de la bazaĵo estis rondaĵo, havanta la
@@ -8213,13 +7730,9 @@ la dek du bovojn sub la maro; 45 kaj la kaldronojn kaj la ŝovelilojn
 
 kaj la aspergajn kalikojn. Kaj ĉiuj vazoj de la templo, kiujn ˘uram
 
-faris al la reĝo Salomono por la domo de la Eternulo, estis el polurita kupro. 46 En la ĉirkaŭaĵo de Jordan la reĝo fandigis ilin en arg-
+faris al la reĝo Salomono por la domo de la Eternulo, estis el polurita kupro. 46 En la ĉirkaŭaĵo de Jordan la reĝo fandigis ilin en argila tero, inter Sukot kaj Cartan. 47 Kaj Salomono metis ĉiujn vazojn
 
-ila tero, inter Sukot kaj Cartan. 47 Kaj Salomono metis ĉiujn vazojn
-
-sur ilian lokon. Pro la tre granda multo la pezo de la kupro ne estis kalkulita. 48 Kaj Salomono faris ĉiujn vazojn, kiuj estas en la do-
-
-mo de la Eternulo: la oran altaron, kaj la oran tablon, sur kiu estas
+sur ilian lokon. Pro la tre granda multo la pezo de la kupro ne estis kalkulita. 48 Kaj Salomono faris ĉiujn vazojn, kiuj estas en la domo de la Eternulo: la oran altaron, kaj la oran tablon, sur kiu estas
 
 la pano de propono; 49 kaj la kandelabrojn, kvin dekstre kaj kvin
 
@@ -8319,9 +7832,7 @@ sia tuta koro; 24 Vi plenumis al Via servanto David, mia patro, kion
 
 Vi promesis al li; Vi parolis per Via buŝo, kaj Vi plenumis per Via
 
-mano, kiel ni nun vidas. 25 Nun, ho Eternulo, Dio de Izrael, plenumu al Via servanto David, mia patro, kion Vi promesis al li, diran-
-
-te: Ne mankos ĉe vi antaŭ Mi viro, sidanta sur la trono de Izrael, se
+mano, kiel ni nun vidas. 25 Nun, ho Eternulo, Dio de Izrael, plenumu al Via servanto David, mia patro, kion Vi promesis al li, dirante: Ne mankos ĉe vi antaŭ Mi viro, sidanta sur la trono de Izrael, se
 
 viaj filoj nur observados sian vojon, por iradi antaŭ Mi, kiel vi iradis antaŭ Mi. 26 Nun, ho Dio de Izrael, veriĝu Via vorto, kiun Vi
 
@@ -8345,9 +7856,7 @@ estos; por aŭskulti la preĝon, kiun Via servanto faros sur ĉi tiu loko.
 
 en la ĉielo; kaj kiam Vi aŭskultos, Vi pardonu. 31 Kiam iu pekos kontraŭ sia proksimulo, kaj oni postulos de li ĵuron, ke li ĵuru, kaj la ĵuro estos farata antaŭ Via altaro en ĉi tiu domo: 32 tiam aŭskultu en la
 
-ĉielo, kaj faru juĝon pri Viaj servantoj, kondamnante la manbonagulon, metante lian konduton sur lian kapon, kaj montrante la pra-
-
-vecon de la virtulo, rekompencante lin laŭ lia virteco. 33 Se Via popolo Izrael estos frapita de malamiko pro tio, ke ĝi pekis antaŭ Vi,
+ĉielo, kaj faru juĝon pri Viaj servantoj, kondamnante la manbonagulon, metante lian konduton sur lian kapon, kaj montrante la pravecon de la virtulo, rekompencante lin laŭ lia virteco. 33 Se Via popolo Izrael estos frapita de malamiko pro tio, ke ĝi pekis antaŭ Vi,
 
 sed ili sin returnos al Vi kaj gloros Vian nomon kaj preĝos kaj petegos al Vi en ĉi tiu domo: 34 tiam aŭskultu en la ĉielo, kaj pardonu
 
@@ -8380,13 +7889,9 @@ tuta konduto, kiel Vi konas lian koron (ĉar Vi sola konas la koron
 
 de ĉiuj homidoj); 40 por ke ili Vin timu dum la tuta tempo, kiun ili
 
-vivas sur la tero, kiun Vi donis al niaj patroj. 41 Ankaŭ koncerne aligentulon, kiu ne estas el Via popolo Izrael, sed venos el malprok-
+vivas sur la tero, kiun Vi donis al niaj patroj. 41 Ankaŭ koncerne aligentulon, kiu ne estas el Via popolo Izrael, sed venos el malproksima lando pro Via nomo 42 (ĉar ili aŭdos pri Via granda nomo kaj
 
-sima lando pro Via nomo 42 (ĉar ili aŭdos pri Via granda nomo kaj
-
-pri Via forta mano kaj pri Via etendita brako), kaj li venos kaj preĝos en ĉi tiu domo: 43 Vi aŭskultu en la ĉielo, en la loko de Via loĝa-
-
-do, kaj faru ĉion, pri kio vokos al Vi la aligentulo; por ke ĉiuj popoloj de la tero konu Vian nomon, por ke ili timu Vin, kiel Via popolo
+pri Via forta mano kaj pri Via etendita brako), kaj li venos kaj preĝos en ĉi tiu domo: 43 Vi aŭskultu en la ĉielo, en la loko de Via loĝado, kaj faru ĉion, pri kio vokos al Vi la aligentulo; por ke ĉiuj popoloj de la tero konu Vian nomon, por ke ili timu Vin, kiel Via popolo
 
 Izrael, kaj por ke ili sciu, ke per Via nomo estas nomata ĉi tiu domo,
 
@@ -8501,9 +8006,7 @@ vi viro sur la trono de Izrael. 6 Sed se vi kaj viaj filoj deturnos vin de Mi, k
 
 tiam Mi ekstermos Izraelon de la lando, kiun Mi donis al li; kaj ĉi
 
-tiun domon, kiun Mi sanktigis por Mia nomo, Mi forpuŝos de antaŭ Mia vizaĝo; kaj Izrael fariĝos proverbo kaj moko inter ĉiuj po-
-
-poloj. 8 Kaj pri ĉi tiu domo, kiu estas tre alta, ĉiu preteriranto miregos kaj fajfos; kaj oni diros: Pro kio la Eternulo agis tiele kun ĉi tiu lando kaj kun ĉi tiu domo? 9 Kaj oni respondos: Pro tio, ke ili forlasis la Eternulon, ilian Dion, kiu elkondukis iliajn patrojn el la lan-
+tiun domon, kiun Mi sanktigis por Mia nomo, Mi forpuŝos de antaŭ Mia vizaĝo; kaj Izrael fariĝos proverbo kaj moko inter ĉiuj popoloj. 8 Kaj pri ĉi tiu domo, kiu estas tre alta, ĉiu preteriranto miregos kaj fajfos; kaj oni diros: Pro kio la Eternulo agis tiele kun ĉi tiu lando kaj kun ĉi tiu domo? 9 Kaj oni respondos: Pro tio, ke ili forlasis la Eternulon, ilian Dion, kiu elkondukis iliajn patrojn el la lan-
 
 do Egipta, kaj ili aliĝis al aliaj dioj kaj adorkliniĝis al ili kaj servis al ili—pro tio la Eternulo venigis sur ilin ĉi tiun tutan malbonon.
 
@@ -8511,9 +8014,7 @@ do Egipta, kaj ili aliĝis al aliaj dioj kaj adorkliniĝis al ili kaj servis al 
 
 domojn, la domon de la Eternulo kaj la reĝan domon 11 (por kiuj
 
-˘iram, la reĝo de Tiro, liveris al Salomono cedrajn arbojn kaj cipresajn arbojn kaj oron laŭ lia tuta deziro), la reĝo Salomono tiam do-
-
-nis al ˘iram dudek urbojn en la lando Galilea. 12 Kaj ˘iram eliris el
+˘iram, la reĝo de Tiro, liveris al Salomono cedrajn arbojn kaj cipresajn arbojn kaj oron laŭ lia tuta deziro), la reĝo Salomono tiam donis al ˘iram dudek urbojn en la lando Galilea. 12 Kaj ˘iram eliris el
 
 Tiro, por rigardi la urbojn, kiujn donis al li Salomono; kaj ili ne plaĉis al li. 13 Kaj li diris: Kio estas tiuj urboj, kiujn vi donis al mi, mia frato? Kaj li donis al ili la nomon lando Kabul ĝis la nuna tago. 14 Kaj
 
@@ -8546,9 +8047,7 @@ laboristojn; ili estis militistoj, liaj servantoj, liaj eminentuloj, liaj milite
 
 regis la popolon, kiu faris la laborojn. 24 La filino de Faraono transiris el la urbo de David en sian domon, kiun li konstruis por ŝi; tiam
 
-li konstruis Milon. 25 Kaj Salomono alportadis tri fojojn en jaro bruloferojn kaj pacoferojn sur la altaron, kiun li konstruis al la Eternu-
-
-lo, kaj incensadis ĉe ĝi antaŭ la Eternulo. Kaj li fnstruis la domon.
+li konstruis Milon. 25 Kaj Salomono alportadis tri fojojn en jaro bruloferojn kaj pacoferojn sur la altaron, kiun li konstruis al la Eternulo, kaj incensadis ĉe ĝi antaŭ la Eternulo. Kaj li fnstruis la domon.
 
 26 Kaj ŝiparon faris la reĝo Salomono en Ecjon-Geber, kiu troviĝas apud Elat, sur la bordo de la Ruĝa Maro, en la lando de Edom.
 
@@ -8562,9 +8061,7 @@ Salomono.
 
 ĉapitro
 
-1 Kiam la reĝino de ŝeba aŭdis la famon pri Salomono kaj pri la domo de la Eternulo, ŝi venis, por elprovi lin per enigmoj. 2 Kaj ŝi ve-
-
-nis Jerusalemon kun tre granda akompanantaro, kun kameloj, portantaj aromaĵojn, tre multe da oro, kaj multekostajn ŝtonojn. Kaj ŝi
+1 Kiam la reĝino de ŝeba aŭdis la famon pri Salomono kaj pri la domo de la Eternulo, ŝi venis, por elprovi lin per enigmoj. 2 Kaj ŝi venis Jerusalemon kun tre granda akompanantaro, kun kameloj, portantaj aromaĵojn, tre multe da oro, kaj multekostajn ŝtonojn. Kaj ŝi
 
 venis al Salomono, kaj parolis kun li pri ĉio, kion ŝi havis en sia
 
@@ -8573,9 +8070,7 @@ koro. 3 Kaj Salomono solvis al ŝi ĉiujn ŝiajn demandojn; kaj estis
 
 nenio, kion la reĝo ne scius kaj kion li ne solvus al ŝi. 4 Kaj la reĝino de ŝeba vidis la tutan saĝecon de Salomono, kaj la domon, kiun li
 
-konstruis, 5 kaj la manĝaĵon ĉe lia tablo kaj la loĝejon de liaj sklavoj kaj la oficojn de liaj servantoj kaj iliajn vestojn kaj liajn vin-
-
-verŝistojn, kaj liajn bruloferojn, kiujn li oferadis en la domo de la
+konstruis, 5 kaj la manĝaĵon ĉe lia tablo kaj la loĝejon de liaj sklavoj kaj la oficojn de liaj servantoj kaj iliajn vestojn kaj liajn vinverŝistojn, kaj liajn bruloferojn, kiujn li oferadis en la domo de la
 
 Eternulo; kaj ŝi estis tute ravita. 6 Kaj ŝi diris al la reĝo: Vera estas tio, kion mi aŭdis en mia lando pri viaj aferoj kaj pri via saĝeco;
 
@@ -8620,9 +8115,7 @@ da oro estis uzitaj por ĉiu el tiuj ŝildoj); kaj la reĝo metis ilin en la arb
 
 supron havis la trono malantaŭe, kaj brakapogojn ambaŭflanke de
 
-la sidloko, kaj du leonojn, starantajn apud la brakapogoj. 20 Kaj ankoraŭ dek du leonoj tie staris sur la ses ŝtupoj ambaŭflanke; ne ek-
-
-zistis io simila en iu ajn regno. 21 Kaj ĉiuj trinkvazoj de la reĝo Salomono estis el oro, kaj ĉiuj vazoj de la Lebanona arbardomo estis
+la sidloko, kaj du leonojn, starantajn apud la brakapogoj. 20 Kaj ankoraŭ dek du leonoj tie staris sur la ses ŝtupoj ambaŭflanke; ne ekzistis io simila en iu ajn regno. 21 Kaj ĉiuj trinkvazoj de la reĝo Salomono estis el oro, kaj ĉiuj vazoj de la Lebanona arbardomo estis
 
 el pura oro; nenio estis el arĝento; en la tempo de Salomono ĝi estis rigardata kiel senvalora. 22 ĉar Tarŝiŝan ŝiparon la reĝo havis sur
 
@@ -8659,15 +8152,11 @@ sepcent kaj da kromvirinoj tricent; kaj liaj edzinoj forklinis lian koron. 4 En 
 
 lian koron al aliaj dioj, kaj lia koro ne estis tiel plene fordonita al la Eternulo, lia Dio, kiel la koro de lia patro David. 5 Kaj Salomono
 
-sekvis Aŝtaron, diaĵon de la Cidonanoj, kaj Milkomon, abomenindaĵon de la Amonidoj. 6 Kaj Salomono faris malbonon antaŭ la oku-
-
-loj de la Eternulo, kaj ne sekvis plene la Eternulon, kiel lia patro
+sekvis Aŝtaron, diaĵon de la Cidonanoj, kaj Milkomon, abomenindaĵon de la Amonidoj. 6 Kaj Salomono faris malbonon antaŭ la okuloj de la Eternulo, kaj ne sekvis plene la Eternulon, kiel lia patro
 
 David. 7 Tiam Salomono konstruis altaĵon al Kemoŝ, abomenindaĵo
 
-de la Moabidoj, sur la monto, kiu estas antaŭ Jerusalem, kaj al Mole˛, abomenindaĵo de la Amonidoj. 8 Kaj tiel li faris por ĉiuj siaj ali-
-
-gentaj edzinoj, kiuj incensadis kaj alportadis oferojn al siaj dioj.
+de la Moabidoj, sur la monto, kiu estas antaŭ Jerusalem, kaj al Mole˛, abomenindaĵo de la Amonidoj. 8 Kaj tiel li faris por ĉiuj siaj aligentaj edzinoj, kiuj incensadis kaj alportadis oferojn al siaj dioj.
 
 9 Kaj la Eternulo ekkoleris Salomonon pro tio, ke li forklinis sian
 
@@ -8757,9 +8246,7 @@ tion, kio plaĉas al Mi, kaj Miajn leĝojn kaj Miajn regulojn, kiel lia
 
 patro David. 34 Mi ne prenos la tutan regnon el liaj manoj, sed Mi
 
-faros, ke li restos reganto dum sia tuta vivo, pro Mia servanto David, kiun Mi elektis kaj kiu observis Miajn ordonojn kaj Miajn le-
-
-ĝojn. 35 Sed Mi prenos la regnon el la manoj de lia filo, kaj Mi donos el ĝi al vi dek tribojn; 36 kaj al lia filo Mi donos unu tribon, por
+faros, ke li restos reganto dum sia tuta vivo, pro Mia servanto David, kiun Mi elektis kaj kiu observis Miajn ordonojn kaj Miajn leĝojn. 35 Sed Mi prenos la regnon el la manoj de lia filo, kaj Mi donos el ĝi al vi dek tribojn; 36 kaj al lia filo Mi donos unu tribon, por
 
 ke restu lumilo por ĉiam al Mia servanto David antaŭ Mi en Jerusalem, en la urbo, kiun Mi elektis al Mi, por meti tien Mian nomon.
 
@@ -8767,9 +8254,7 @@ ke restu lumilo por ĉiam al Mia servanto David antaŭ Mi en Jerusalem, en la ur
 
 vi estos reĝo super Izrael. 38 Kaj se vi obeos ĉion, kion Mi ordonos
 
-al vi, kaj iros laŭ Miaj vojoj, kaj faros tion, kio plaĉas al Mi, observante Miajn leĝojn kaj Miajn ordonojn, kiel faris Mia servanto Da-
-
-vid, tiam Mi estos kun vi, kaj konstruos al vi domon fidindan, kiel
+al vi, kaj iros laŭ Miaj vojoj, kaj faros tion, kio plaĉas al Mi, observante Miajn leĝojn kaj Miajn ordonojn, kiel faris Mia servanto David, tiam Mi estos kun vi, kaj konstruos al vi domon fidindan, kiel
 
 Mi konstruis al David, kaj Mi donos al vi Izraelon. 39 Kaj per tio Mi
 
@@ -8805,9 +8290,7 @@ beam, dirante: 4 Via patro tro pezigis nian jugon; nun deprenu iom
 
 de la malfacilaj laboroj de via patro, kaj de lia peza jugo, kiun li metis sur nin, kaj tiam ni servados al vi. 5 Kaj li diris al ili: Iru, kaj post tri tagoj revenu al mi. Kaj la popolo disiris. 6 Kaj la reĝo Reąbeam
 
-konsiliĝis kun la maljunuloj, kiuj staradis antaŭ lia patro Salomono dum lia vivo, kaj li diris: Kiel vi konsilas respondi al ĉi tiu popo-
-
-lo? 7 Kaj ili diris al li jene: Se hodiaŭ vi estos servanto al ĉi tiu popolo kaj komplezos al ili kaj kontentigos ilin kaj parolos al ili bonajn
+konsiliĝis kun la maljunuloj, kiuj staradis antaŭ lia patro Salomono dum lia vivo, kaj li diris: Kiel vi konsilas respondi al ĉi tiu popolo? 7 Kaj ili diris al li jene: Se hodiaŭ vi estos servanto al ĉi tiu popolo kaj komplezos al ili kaj kontentigos ilin kaj parolos al ili bonajn
 
 vortojn, ili estos al vi servantoj por ĉiam. 8 Sed li ne atentis la konsilon de la maljunuloj, kiun ili donis al li, kaj li konsiliĝis kun la junuloj, kiuj elkreskis kune kun li kaj staris antaŭ li. 9 Kaj li diris al ili: Kion vi konsilas, ke ni respondu al ĉi tiu popolo, kiu diris al mi jene:
 
@@ -8822,9 +8305,7 @@ per peza jugo, mi ankoraŭ plipezigos vian jugon; mia patro vin punadis per vipo
 
 kaj la tuta popolo venis al Reąbeam en la tria tago, kiel la reĝo
 
-ordonis, dirante: Revenu al mi en la tria tago. 13 Kaj la reĝo respondis al la popolo malafable, kaj ne atentis la konsilon de la maljunu-
-
-loj, kiun ili donis; 14 kaj li parolis al ili laŭ la konsilo de la junuloj, dirante: Mia patro pezigis vian jugon, sed mi ankoraŭ pli pezigos
+ordonis, dirante: Revenu al mi en la tria tago. 13 Kaj la reĝo respondis al la popolo malafable, kaj ne atentis la konsilon de la maljunuloj, kiun ili donis; 14 kaj li parolis al ili laŭ la konsilo de la junuloj, dirante: Mia patro pezigis vian jugon, sed mi ankoraŭ pli pezigos
 
 vian jugon; mia patro vin punadis per vipoj, sed mi vin punados per
 
@@ -8858,9 +8339,7 @@ domo de Jehuda kaj el la tribo de Benjamen cent okdek mil elektitajn militistojn
 
 la regnon al Reąbeam, filo de Salomono. 22 Sed aperis vorto de Dio
 
-al ŝemaja, homo de Dio, dirante: 23 Diru al Reąbeam, filo de Salomono, reĝo de Judujo, kaj al la tuta domo de Jehuda kaj de Benj-
-
-amen kaj al la cetera popolo jene: 24 Tiele diras la Eternulo: Ne iru
+al ŝemaja, homo de Dio, dirante: 23 Diru al Reąbeam, filo de Salomono, reĝo de Judujo, kaj al la tuta domo de Jehuda kaj de Benjamen kaj al la cetera popolo jene: 24 Tiele diras la Eternulo: Ne iru
 
 
 kaj ne militu kontraŭ viaj fratoj, la Izraelidoj; reiru ĉiu al sia domo,
@@ -8893,9 +8372,7 @@ feston por la Izraelidoj, kaj suriris sur la altaron, por incensi.
 
 1 Kaj jen homo de Dio venis el Judujo laŭ ordono de la Eternulo en
 
-Bet-Elon, kiam Jerobeam staris sur la altaro, por incensi. 2 Kaj li vokis al la altaro laŭ ordono de la Eternulo kaj diris: Ho altaro, alta-
-
-ro! tiele diras la Eternulo: Jen en la domo de David naskiĝos filo,
+Bet-Elon, kiam Jerobeam staris sur la altaro, por incensi. 2 Kaj li vokis al la altaro laŭ ordono de la Eternulo kaj diris: Ho altaro, altaro! tiele diras la Eternulo: Jen en la domo de David naskiĝos filo,
 
 
 kies nomo estos Joŝija, kaj li buĉos sur vi la pastrojn de la altaĵoj, in-censantajn sur vi, kaj homaj ostoj estos bruligitaj sur vi. 3 Kaj li donis en tiu tago signon, dirante: ĉi tio estas la signo, ke tion parolis
@@ -8964,9 +8441,7 @@ pasis homoj, kaj vidis la kadavron kuŝantan sur la vojo, kaj la leonon staranta
 
 kiu loĝis la maljuna profeto. 26 Kiam tion aŭdis la profeto, kiu revenigis lin de la vojo, li diris: Tio estas la homo de Dio, kiu malobeis
 
-la buŝon de la Eternulo; la Eternulo transdonis lin al leono, kiu disŝiris kaj mortigis lnforme al la vorto de la Eternulo, kiun Li di-
-
-ris al li. 27 Kaj li diris al siaj filoj jene: Selu al mi la azenon. Kaj ili selis. 28 Kaj li iris kaj trovis lian kadavron kuŝantan sur la vojo, kaj
+la buŝon de la Eternulo; la Eternulo transdonis lin al leono, kiu disŝiris kaj mortigis lnforme al la vorto de la Eternulo, kiun Li diris al li. 27 Kaj li diris al siaj filoj jene: Selu al mi la azenon. Kaj ili selis. 28 Kaj li iris kaj trovis lian kadavron kuŝantan sur la vojo, kaj
 
 la azenon kaj la leonon starantajn apud la kadavro; la leono ne
 
@@ -9027,9 +8502,7 @@ ne estis kiel Mia servanto David, kiu observis Miajn ordonojn kaj
 
 sekvis Min per sia tuta koro, farante nur tion, kio plaĉas al Mi; 9 kaj
 
-vi agis pli malbone, ol ĉiuj, kiuj estis antaŭ vi, kaj vi iris kaj faris al vi aliajn diojn kaj idolojn, por kolerigi Min, kaj Min vi ĵetis malantaŭ vian dorson: 10 tial Mi venigos malbonon sur la domon de Jerobeam, kaj Mi ekstermos ĉe Jerobeam ĉiun virseksulon, mallibe-
-
-rulon kaj liberulon en Izrael, kaj Mi elbalaos la domon de Jerobeam,
+vi agis pli malbone, ol ĉiuj, kiuj estis antaŭ vi, kaj vi iris kaj faris al vi aliajn diojn kaj idolojn, por kolerigi Min, kaj Min vi ĵetis malantaŭ vian dorson: 10 tial Mi venigos malbonon sur la domon de Jerobeam, kaj Mi ekstermos ĉe Jerobeam ĉiun virseksulon, malliberulon kaj liberulon en Izrael, kaj Mi elbalaos la domon de Jerobeam,
 
 kiel on elbalaas malpuraĵon, ĉion ĝis la fino. 11 Kiu mortos ĉe Jerobeam en la urbo, tiun formanĝos la hundoj, kaj kiu mortos sur la
 
@@ -9043,9 +8516,7 @@ Izrael. 14 Kaj la Eternulo starigos al Si super Izrael reĝon, kiu ekstermos la 
 
 frapos Izraelon, similigante lin al kano, kiu ŝanceliĝas en la akvo, kaj
 
-Li elŝiros la Izraelidojn el tiu bona tero, kiun Li donis al iliaj patroj, kaj Li disblovos ilin trans la Riveron pro tio, ke ili faris siajn sanktajn stangojn, kolerigante la Eternulon. 16 Kaj Li transdonos Izraelon pro la pekoj de Jerobeam, per kiuj li pekis kaj per kiuj li peki-
-
-gis Izraelon. 17 Kaj leviĝis la edzino de Jerobeam kaj foriris kaj venis en Tircan. Apenaŭ ŝi paŝis sur la sojlon de la domo, la knabo
+Li elŝiros la Izraelidojn el tiu bona tero, kiun Li donis al iliaj patroj, kaj Li disblovos ilin trans la Riveron pro tio, ke ili faris siajn sanktajn stangojn, kolerigante la Eternulon. 16 Kaj Li transdonos Izraelon pro la pekoj de Jerobeam, per kiuj li pekis kaj per kiuj li pekigis Izraelon. 17 Kaj leviĝis la edzino de Jerobeam kaj foriris kaj venis en Tircan. Apenaŭ ŝi paŝis sur la sojlon de la domo, la knabo
 
 mortis. 18 Kaj oni enterigis lin, kaj ĉiuj Izraelidoj priploris lin, konforme al la vorto de la Eternulo, kiun Li diris per Sia servanto, la
 
@@ -9053,9 +8524,7 @@ profeto A˛ija. 19 La cetera historio de Jerobeam, kiel li militis kaj kiel li r
 
 ekdormis kun siaj patroj. Kaj anstataŭ li ekreĝis lia filo Nadab.
 
-21 Reąbeam, filo de Salomono, reĝis en Judujo. La aĝon de kvardek unu jaroj havis Reąbeam, kiam li fariĝis reĝo; kaj dek sep ja-
-
-rojn li reĝis en Jerusalem, la urbo, kiun la Eternulo elektis inter ĉiuj
+21 Reąbeam, filo de Salomono, reĝis en Judujo. La aĝon de kvardek unu jaroj havis Reąbeam, kiam li fariĝis reĝo; kaj dek sep jarojn li reĝis en Jerusalem, la urbo, kiun la Eternulo elektis inter ĉiuj
 
 triboj de Izrael, por estigi tie Sian nomon. La nomo de lia patrino
 
@@ -9077,9 +8546,7 @@ ilin en la manojn de la estroj de korpogardistoj, kiuj gardadis la enirejon de l
 
 de la Eternulo, la korpogardistoj ilin portis, kaj poste returne portis ilin en la ĉambron de la korpogardistoj. 29 La cetera historio de
 
-Reąbeam, kaj ĉio, kion li faris, estas priskribitaj en la libro de kroniko de la reĝoj de Judujo. 30 Kaj inter Reąbeam kaj Jerobeam es-
-
-tis milito dum ilia tuta vivo. 31 Kaj Reąbeam ekdormis kun siaj patroj, kaj oni enterigis lin kun liaj patroj en la urbo de David. La no-
+Reąbeam, kaj ĉio, kion li faris, estas priskribitaj en la libro de kroniko de la reĝoj de Judujo. 30 Kaj inter Reąbeam kaj Jerobeam estis milito dum ilia tuta vivo. 31 Kaj Reąbeam ekdormis kun siaj patroj, kaj oni enterigis lin kun liaj patroj en la urbo de David. La no-
 
 mo de lia patrino estis Naama, Amonidino. Kaj anstataŭ li ekreĝis
 
@@ -9096,13 +8563,9 @@ sia patro, kiujn ĉi tiu faris antaŭ li; kaj lia koro ne estis plene fordonita 
 
 David la Eternulo, lia Dio, donis al li lumilon en Jerusalem, starigante lian filon post li kaj subtenante Jerusalemon; 5 pro tio, ke David
 
-faradis tion, kio plaĉas al la Eternulo, kaj dum sia tuta vivo ne forkliniĝis de ĉio, kion Li ordonis al li, krom la afero kun Urija, la ˘eti-
+faradis tion, kio plaĉas al la Eternulo, kaj dum sia tuta vivo ne forkliniĝis de ĉio, kion Li ordonis al li, krom la afero kun Urija, la ˘etido. 6 Kaj milito estis inter Reąbeam kaj Jerobeam dum lia tuta vivo.
 
-do. 6 Kaj milito estis inter Reąbeam kaj Jerobeam dum lia tuta vivo.
-
-7 La cetera historio de Abijam, kaj ĉio, kion li faris, estas priskribitaj en la libro de kroniko de la reĝoj de Judujo. Kaj milito estis in-
-
-ter Abijam kaj Jerobeam. 8 Kaj Abijam ekdormis kun siaj patroj, kaj
+7 La cetera historio de Abijam, kaj ĉio, kion li faris, estas priskribitaj en la libro de kroniko de la reĝoj de Judujo. Kaj milito estis inter Abijam kaj Jerobeam. 8 Kaj Abijam ekdormis kun siaj patroj, kaj
 
 oni enterigis lin en la urbo de David. Kaj anstataŭ li ekreĝis lia filo
 
@@ -9127,13 +8590,9 @@ vivo. 17 Kaj Baaŝa, reĝo de Izrael, iris kontraŭ Judujon, kaj li konstruis Ra
 
 18 Tiam Asa prenis la tutan arĝenton kaj oron, kiu restis en la trezorejo de la domo de la Eternulo kaj en la trezorejo de la reĝa domo,
 
-kaj donis tion en la manojn de siaj servantoj; kaj la reĝo Asa sendis ilin al Ben-Hadad, filo de Tabrimon, filo de ˘ezjon, reĝo de Si-
+kaj donis tion en la manojn de siaj servantoj; kaj la reĝo Asa sendis ilin al Ben-Hadad, filo de Tabrimon, filo de ˘ezjon, reĝo de Sirio, kiu loĝis en Damasko, kaj dirigis al li: 19 Estas interligo inter mi kaj vi, inter mia patro kaj via patro; jen mi sendas al vi donacon, arĝenton kaj oron; neniigu vian interligon kun Baaŝa, reĝo de Izrael,
 
-rio, kiu loĝis en Damasko, kaj dirigis al li: 19 Estas interligo inter mi kaj vi, inter mia patro kaj via patro; jen mi sendas al vi donacon, arĝenton kaj oron; neniigu vian interligon kun Baaŝa, reĝo de Izrael,
-
-por ke li foriru de mi. 20 Kaj Ben-Hadad obeis la reĝon Asa, kaj sendis siajn militestrojn kontraŭ la urbojn de Izrael kaj venkobatis Ijo-
-
-non kaj Danon kaj Abel-Bet-Maaąn kaj la tutan Kineroton, la tutan landon de Naftali. 21 Kiam Baaŝa tion aŭdis, li ĉesis konstrui Ra-
+por ke li foriru de mi. 20 Kaj Ben-Hadad obeis la reĝon Asa, kaj sendis siajn militestrojn kontraŭ la urbojn de Izrael kaj venkobatis Ijonon kaj Danon kaj Abel-Bet-Maaąn kaj la tutan Kineroton, la tutan landon de Naftali. 21 Kiam Baaŝa tion aŭdis, li ĉesis konstrui Ra-
 
 man kaj restis en Tirca. 22 Tiam la reĝo Asa kunvokis ĉiujn Judojn,
 
@@ -9165,10 +8624,7 @@ Izraelidoj sieĝis Gibetonon. 28 Kaj Baaŝa mortigis lin en la tria jaro
 
 de Asa, reĝo de Judujo, kaj ekreĝis anstataŭ li. 29 Kaj kiam li fariĝis
 
-reĝo, li mortigis la tutan domon de Jerobeam; li ne restigis ĉe Jerobeam eĉ unu animon, ĝis li tute lin ekstermis, konforme al la vor-
-
-
-to de la Eternulo, kiun Li diris per Sia servanto A˛ija, la ŝiloano;
+reĝo, li mortigis la tutan domon de Jerobeam; li ne restigis ĉe Jerobeam eĉ unu animon, ĝis li tute lin ekstermis, konforme al la vorto de la Eternulo, kiun Li diris per Sia servanto A˛ija, la ŝiloano;
 
 pro la pekoj de Jerobeam, per kiuj li pekis kaj per kiuj li pekigis Izraelon, pro la incito, per kiu li kolerigis la Eternulon, Dion de Izrael.
 
@@ -9243,17 +8699,13 @@ kun la tuta Izrael foriris de Gibeton kaj eksieĝis Tircan. 18 Kiam Zimri vidis,
 
 siaj pekoj, per kiuj li pekis, farante malbonon antaŭ la okuloj de la
 
-Eternulo, irante laŭ la vojo de Jerobeam kaj en lia peko, kiun li faris, pekigante Izraelon. 20 La cetera historio de Zimri, kaj lia konspi-
-
-ro, kiun li faris, estas priskribitaj en la libro de kroniko de la reĝoj
+Eternulo, irante laŭ la vojo de Jerobeam kaj en lia peko, kiun li faris, pekigante Izraelon. 20 La cetera historio de Zimri, kaj lia konspiro, kiun li faris, estas priskribitaj en la libro de kroniko de la reĝoj
 
 de Izrael.
 
 21 Tiam la popolo Izraela dividiĝis en du partojn: duono de la
 
-popolo aliĝis al Tibni, filo de Ginat, por reĝigi lin, kaj la dua duono aliĝis al Omri. 22 Kaj la popolo, kiu aliĝis al Omri, venkis tiun po-
-
-polon, kiu aliĝis al Tibni, filo de Ginat; kaj Tibni mortis, kaj ekreĝis
+popolo aliĝis al Tibni, filo de Ginat, por reĝigi lin, kaj la dua duono aliĝis al Omri. 22 Kaj la popolo, kiu aliĝis al Omri, venkis tiun popolon, kiu aliĝis al Tibni, filo de Ginat; kaj Tibni mortis, kaj ekreĝis
 
 
 Omri. 23 En la tridek-unua jaro de Asa, reĝo de Judujo, Omri ekreĝis
@@ -9280,13 +8732,9 @@ Samario dudek du jarojn. 30 Kaj Aąb, filo de Omri, faris malbonon
 
 antaŭ la okuloj de la Eternulo, pli ol ĉiuj, kiuj estis antaŭ li. 31 Ne
 
-sufiĉis al li, ke li iris en la pekoj de Jerobeam, filo de Nebat; li prenis al si kiel edzinon Izebelon, filinon de Etbaal, reĝo de la Cidona-
+sufiĉis al li, ke li iris en la pekoj de Jerobeam, filo de Nebat; li prenis al si kiel edzinon Izebelon, filinon de Etbaal, reĝo de la Cidonanoj, kaj li iris kaj servis al Baal kaj adorkliniĝis al li. 32 Kaj li starigis altaron al Baal en la domo de Baal, kiun li konstruis en Samario.
 
-noj, kaj li iris kaj servis al Baal kaj adorkliniĝis al li. 32 Kaj li starigis altaron al Baal en la domo de Baal, kiun li konstruis en Samario.
-
-Kaj Aąb faris sanktajn stangojn, kaj Aąb faris pli da incitado kontraŭ la Eternulo, Dio de Izrael, ol ĉiuj reĝoj de Izrael, kiuj estis an-
-
-taŭ li. 34 En lia tempo ˘iel, Bet-Elano, konstruis Jeri˛on. Kun perdo de sia unuenaskito Abiram li fondis ĝin, kaj kun perdo de sia plej
+Kaj Aąb faris sanktajn stangojn, kaj Aąb faris pli da incitado kontraŭ la Eternulo, Dio de Izrael, ol ĉiuj reĝoj de Izrael, kiuj estis antaŭ li. 34 En lia tempo ˘iel, Bet-Elano, konstruis Jeri˛on. Kun perdo de sia unuenaskito Abiram li fondis ĝin, kaj kun perdo de sia plej
 
 juna filo Segub li starigis ĝiajn pordegojn, konforme al la vorto de
 
@@ -9301,9 +8749,7 @@ vivas la Eternulo, Dio de Izrael, antaŭ kiu mi staras, ne estos en ĉi
 
 tiuj jaroj roso nek pluvo, krom en la okazo, se mi tion diros. 2 Kaj
 
-aperis la vorto de la Eternulo al li, dirante: 3 Foriru de ĉi tie, kaj direktu vin orienten, kaj kaŝu vin ĉe la torento Kerit, kiu estas oriente de Jordan. 4 El tiu torento vi trinkados, kaj al la korvoj Mi ordo-
-
-nis, ke ili tie vin nutru. 5 Kaj li iris kaj faris, kiel ordonis la Eternu-lo; li iris kaj restis ĉe la torento Kerit, kiu estas oriente de Jordan.
+aperis la vorto de la Eternulo al li, dirante: 3 Foriru de ĉi tie, kaj direktu vin orienten, kaj kaŝu vin ĉe la torento Kerit, kiu estas oriente de Jordan. 4 El tiu torento vi trinkados, kaj al la korvoj Mi ordonis, ke ili tie vin nutru. 5 Kaj li iris kaj faris, kiel ordonis la Eternu-lo; li iris kaj restis ĉe la torento Kerit, kiu estas oriente de Jordan.
 
 Kaj la korvoj alportadis al li panon kaj viandon matene kaj panon
 
@@ -9325,9 +8771,7 @@ oleo en la kruĉo; jen mi kolektis du pecojn da ligno, kaj mi iros kaj
 
 pretigos tion por mi kaj por mia filo, kaj ni tion manĝos kaj mortos. 13 Kaj Elija diris al ŝi: Ne timu, iru kaj faru, kiel vi diris; tamen antaŭe faru al mi el tio malgrandan bakitaĵon kaj alportu al mi; kaj
 
-por vi kaj por via filo vi faros poste. 14 ĉar tiele diras la Eternulo, Dio de Izrael: La faruno en la vazo ne konsumiĝos, kaj la oleo en la kruĉo ne mankos, ĝis la tago, kiam la Eternulo donos pluvon sur la te-
-
-ron. 15 Kaj ŝi iris kaj faris, kiel ordonis Elija; kaj manĝis ŝi kaj li kaj ŝia domo dum kelka tempo. 16 La faruno en la vazo ne konsumiĝis,
+por vi kaj por via filo vi faros poste. 14 ĉar tiele diras la Eternulo, Dio de Izrael: La faruno en la vazo ne konsumiĝos, kaj la oleo en la kruĉo ne mankos, ĝis la tago, kiam la Eternulo donos pluvon sur la teron. 15 Kaj ŝi iris kaj faris, kiel ordonis Elija; kaj manĝis ŝi kaj li kaj ŝia domo dum kelka tempo. 16 La faruno en la vazo ne konsumiĝis,
 
 
 kaj la oleo en la kruĉo ne mankis, konforme al la vorto de la Eternulo, kiun Li diris per Elija. 17 Post tiu okazintaĵo malsaniĝis la filo
@@ -9364,9 +8808,7 @@ tria jaro, dirante: Iru, montru vin al Aąb, kaj Mi donos pluvon sur
 
 la teron. 2 Kaj Elija iris, por montri sin al Aąb. La malsato estis forta en Samario. 3 Aąb vokis Obadjan, kiu estis lia palacestro. (Obadja estis tre diotima; 4 kiam Izebel ekstermis la profetojn de la Eternulo, Obadja prenis cent profetojn kaj kaŝis ilin en kavernoj po
 
-kvindek homoj kaj nutradis ilin per pano kaj akvo.) 5 Kaj Aąb diris al Obadja: Iru tra la lando al ĉiuj akvaj fontoj kaj al ĉiuj toren-
-
-toj; eble ni trovos herbon, por ke ni povu konservi la vivon al la ĉevaloj kaj muloj kaj ne ekstermiĝu al ni ĉiuj brutoj. 6 Kaj ili dividis inter si la landon, por trairi ĝin: Aąb iris aparte laŭ unu direkto, kaj
+kvindek homoj kaj nutradis ilin per pano kaj akvo.) 5 Kaj Aąb diris al Obadja: Iru tra la lando al ĉiuj akvaj fontoj kaj al ĉiuj torentoj; eble ni trovos herbon, por ke ni povu konservi la vivon al la ĉevaloj kaj muloj kaj ne ekstermiĝu al ni ĉiuj brutoj. 6 Kaj ili dividis inter si la landon, por trairi ĝin: Aąb iris aparte laŭ unu direkto, kaj
 
 Obadja iris aparte laŭ alia direkto. 7 Kiam Obadja estis sur la vojo,
 
@@ -9423,9 +8865,7 @@ sed fajron ili ne submetu; kaj mi pretigos la duan bovon kaj metos
 
 sur la lignon, kaj fajron mi ne submetos. 24 Kaj voku al la nomo de
 
-via dio, kaj mi vokos al la nomo de la Eternulo; kaj tiu Dio, kiu respondos per fajro, estu konfesata kiel Dio. Kaj la tuta popolo re-
-
-spondis kaj diris: Bone. 25 Kaj Elija diris al la profetoj de Baal: Elektu al vi unu el la bovoj kaj pretigu antaŭe, ĉar vi estas multaj; kaj voku
+via dio, kaj mi vokos al la nomo de la Eternulo; kaj tiu Dio, kiu respondos per fajro, estu konfesata kiel Dio. Kaj la tuta popolo respondis kaj diris: Bone. 25 Kaj Elija diris al la profetoj de Baal: Elektu al vi unu el la bovoj kaj pretigu antaŭe, ĉar vi estas multaj; kaj voku
 
 al la nomo de via dio, sed fajron ne submetu. 26 Kaj ili prenis la
 
@@ -9437,9 +8877,7 @@ ili faris. 27 Kiam fariĝis tagmezo, Elija mokis ilin, kaj diris: Kriu per laŭt
 
 foriris, aŭ eble li vojaĝas; eble li dormas, li do vekiĝos. 28 Kaj ili kriis per laŭta voĉo, kaj pikis sin laŭ sia kutimo per glavoj kaj lancoj, ĝis
 
-sango verŝiĝis sur ili. 29 Kiam pasis la tagmezo, ili ĉiam ankoraŭ faradis la ceremoniojn, ĝis venis la tempo, kiam oni faras la faruno-
-
-ferojn; sed estis nenia voĉo, nenia respondo, nenia atento. 30 Tiam
+sango verŝiĝis sur ili. 29 Kiam pasis la tagmezo, ili ĉiam ankoraŭ faradis la ceremoniojn, ĝis venis la tempo, kiam oni faras la farunoferojn; sed estis nenia voĉo, nenia respondo, nenia atento. 30 Tiam
 
 Elija diris al la tuta popolo: Aliru al mi. Kaj la tuta popolo aliris al
 
@@ -9456,9 +8894,7 @@ metis ĝin sur la lignon. 34 Kaj li diris: Plenigu kvar sitelojn per akvo, kaj o
 
 Ripetu. Kaj oni ripetis. Kaj li diris: Faru same la trian fojon. Kaj oni
 
-faris same la trian fojon. 35 Kaj la akvo verŝiĝis ĉirkaŭen de la altaro, kaj ankaŭ la tuta foso pleniĝis de akvo. 36 Kaj kiam venis la tem-
-
-po, kiam oni faras farunoferon, la profeto Elija aliris, kaj diris: Ho
+faris same la trian fojon. 35 Kaj la akvo verŝiĝis ĉirkaŭen de la altaro, kaj ankaŭ la tuta foso pleniĝis de akvo. 36 Kaj kiam venis la tempo, kiam oni faras farunoferon, la profeto Elija aliris, kaj diris: Ho
 
 Eternulo, Dio de Abraham, Isaak, kaj Izrael! hodiaŭ oni eksciu, ke
 
@@ -9495,9 +8931,7 @@ ekveturis kaj direktis sin al Jizreel. 46 Kaj la mano de la Eternulo estis super
 
 ĉapitro
 
-1 Aąb rakontis al Izebel ĉion, kion faris Elija, kaj tion, ke li mortigis ĉiujn profetojn per glavo. 2 Tiam Izebel sendis senditon al Eli-
-
-ja, por diri: La dioj faru al mi tion kaj pli, se mi morgaŭ en ĉi tiu
+1 Aąb rakontis al Izebel ĉion, kion faris Elija, kaj tion, ke li mortigis ĉiujn profetojn per glavo. 2 Tiam Izebel sendis senditon al Elija, por diri: La dioj faru al mi tion kaj pli, se mi morgaŭ en ĉi tiu
 
 tempo ne faros kun via animo, kiel estas farite kun la animo de ĉiu
 
@@ -9521,9 +8955,7 @@ Dio. 9 Kaj tie li eniris en kavernon kaj tradormis tie. Kaj jen aperis
 
 al li vorto de la Eternulo, kaj diris al li: Kion vi faras ĉi tie, Elija?
 
-Kaj li respondis: Mi fervoris pro la Eternulo, Dio Cebaot, ĉar la Izraelidoj forlasis Vian interligon, detruis Viajn altarojn, kaj mortigis Vi-
-
-ajn profetojn per glavo; mi sola restis, sed oni serĉas mian animon,
+Kaj li respondis: Mi fervoris pro la Eternulo, Dio Cebaot, ĉar la Izraelidoj forlasis Vian interligon, detruis Viajn altarojn, kaj mortigis Viajn profetojn per glavo; mi sola restis, sed oni serĉas mian animon,
 
 por forpreni ĝin. 11 Kaj Li diris: Eliru kaj stariĝu sur la monto antaŭ
 
@@ -9542,17 +8974,13 @@ venteto. 13 Kiam Elija tion ekaŭdis, li kovris sian vizaĝon per sia
 
 mantelo, kaj eliris kaj stariĝis ĉe la enirejo de la kaverno. Kaj jen
 
-aperis al li voĉo, kaj diris: Kion vi faras ĉi tie, Elija? 14 Kaj li respondis: Mi fervoris pro la Eternulo, Dio Cebaot, ĉar la Izraelidoj forlasis Vian interligon, detruis Viajn altarojn, kaj mortigis Viajn profe-
-
-tojn per glavo; mi sola restis, sed oni serĉas mian animon, por forpreni ĝin. 15 Kaj la Eternulo diris al li: Iru returne vian vojon tra la
+aperis al li voĉo, kaj diris: Kion vi faras ĉi tie, Elija? 14 Kaj li respondis: Mi fervoris pro la Eternulo, Dio Cebaot, ĉar la Izraelidoj forlasis Vian interligon, detruis Viajn altarojn, kaj mortigis Viajn profetojn per glavo; mi sola restis, sed oni serĉas mian animon, por forpreni ĝin. 15 Kaj la Eternulo diris al li: Iru returne vian vojon tra la
 
 dezerto al Damasko; kiam vi venos, sanktoleu ˘azaelon kiel reĝon
 
 super Sirio; 16 kaj Jehun, filon de Nimŝi, sanktoleu kiel reĝon super
 
-Izrael; kaj Eliŝan, filon de ŝafat, el Abel-Me˛ola, sanktoleu kiel profeton anstataŭ vi. 17 Kaj estos, ke kiu saviĝos de la glavo de ˘aza-
-
-el, tiun mortigos Jehu; kaj kiu saviĝos de la glavo de Jehu, tiun mortigos Eliŝa. 18 Mi restigos el Izrael sep mil, ĉiujn, kies genuoj ne flek-siĝis antaŭ Baal kaj kies buŝo ne kisis lin. 19 Kaj li foriris de tie, kaj trovis Eliŝan, filon de ŝafat, kiu estis pluganta; dek du bovoparoj
+Izrael; kaj Eliŝan, filon de ŝafat, el Abel-Me˛ola, sanktoleu kiel profeton anstataŭ vi. 17 Kaj estos, ke kiu saviĝos de la glavo de ˘azael, tiun mortigos Jehu; kaj kiu saviĝos de la glavo de Jehu, tiun mortigos Eliŝa. 18 Mi restigos el Izrael sep mil, ĉiujn, kies genuoj ne flek-siĝis antaŭ Baal kaj kies buŝo ne kisis lin. 19 Kaj li foriris de tie, kaj trovis Eliŝan, filon de ŝafat, kiu estis pluganta; dek du bovoparoj
 
 estis antaŭ li, kaj li mem estis ĉe la dek-dua. Kaj Elija aliris al li kaj ĵetis al li sian mantelon. 20 Kaj tiu forlasis la brutojn kaj ekkuris al
 
@@ -9581,9 +9009,7 @@ kaj ĉio, kion mi havas. 5 La senditoj venis denove, kaj diris: Tiele
 
 diras Ben-Hadad: ĉar mi sendis al vi, por diri, ke vian arĝenton kaj
 
-vian oron kaj viajn edzinojn kaj viajn filojn vi donu al mi, 6 tial morgaŭ en ĉi tiu tempo mi sendos miajn servantojn al vi, por ke ili tra-
-
-serĉu vian domon kaj la domojn de viaj servantoj, kaj por ke ĉion,
+vian oron kaj viajn edzinojn kaj viajn filojn vi donu al mi, 6 tial morgaŭ en ĉi tiu tempo mi sendos miajn servantojn al vi, por ke ili traserĉu vian domon kaj la domojn de viaj servantoj, kaj por ke ĉion,
 
 kio estas kara al vi, ili prenu en siajn manojn kaj forportu. 7 Tiam
 
@@ -9622,9 +9048,7 @@ sep mil. 16 Ili eliris en tagmezo, kiam Ben-Hadad drinkis ebria en la
 
 tendoj, li kaj la reĝoj, la tridek du reĝoj, kiuj helpis lin. 17 Antaŭe
 
-eliris la junuloj de la regionestroj. Ben-Hadad sendis, kaj oni raportis al li, dirante: Viroj eliris el Samario. 18 Tiam li diris: Se por paco ili eliris, kaptu ilin vivajn; kaj se ili eliris por milito, ankaŭ kaptu ilin vivajn. 19 Tiuj eliris el la urbo, la junuloj de la regionestroj, kaj la militistaro post ili. 20 Kaj ili batis ĉiu sian renkontiton; kaj la Sirianoj forkuris, kaj la Izraelidoj ilin postkuris. Kaj Ben-Hadad, reĝo de Sirio, savis sin sur ĉevalo kun la rajdistoj. 21 Tiam eliris la reĝo de Izra-el kaj venkobatis la ĉevalojn kaj la ĉarojn, kaj li faris inter la Siria-
-
-noj grandan buĉon. 22 Kaj aliris la profeto al la reĝo de Izrael, kaj
+eliris la junuloj de la regionestroj. Ben-Hadad sendis, kaj oni raportis al li, dirante: Viroj eliris el Samario. 18 Tiam li diris: Se por paco ili eliris, kaptu ilin vivajn; kaj se ili eliris por milito, ankaŭ kaptu ilin vivajn. 19 Tiuj eliris el la urbo, la junuloj de la regionestroj, kaj la militistaro post ili. 20 Kaj ili batis ĉiu sian renkontiton; kaj la Sirianoj forkuris, kaj la Izraelidoj ilin postkuris. Kaj Ben-Hadad, reĝo de Sirio, savis sin sur ĉevalo kun la rajdistoj. 21 Tiam eliris la reĝo de Izra-el kaj venkobatis la ĉevalojn kaj la ĉarojn, kaj li faris inter la Sirianoj grandan buĉon. 22 Kaj aliris la profeto al la reĝo de Izrael, kaj
 
 diris al li: Iru, fortigu vin, atendu kaj rigardu, kion vi devas fari; ĉar post paso de unu jaro la reĝo de Sirio iros kontraŭ vin.
 
@@ -9655,9 +9079,7 @@ estas Dio de valoj, Mi transdonos tiun tutan grandan amason en
 vian manon, por ke vi sciu, ke Mi estas la Eternulo. 29 Kaj staris tendare unuj kontraŭ la aliaj dum sep tagoj. En la sepa tago komenciĝis
 
 
-la batalo; kaj la Izraelidoj mortigis el la Sirianoj cent mil piedirantojn en unu tago. 30 La ceteraj forkuris en la urbon Afek. Kaj la mu-
-
-rego falis sur la restintajn dudek sep mil. Kaj Ben-Hadad kuris kaj
+la batalo; kaj la Izraelidoj mortigis el la Sirianoj cent mil piedirantojn en unu tago. 30 La ceteraj forkuris en la urbon Afek. Kaj la murego falis sur la restintajn dudek sep mil. Kaj Ben-Hadad kuris kaj
 
 venis en la urbon, en plej internan ĉambron de unu domo. 31 Kaj liaj
 
@@ -9673,9 +9095,7 @@ tiu diris: ĉu li vivas ankoraŭ? li estas mia frato. 33 La homoj prenis
 
 tion kiel bonan signon, kaj rapidis certiĝi, ĉu tio estas pri li, kaj ili diris: Via frato Ben-Hadad. Kaj li diris: Iru, venigu lin. Tiam eliris al li Ben-Hadad, kaj li sidigis lin sur la ĉaro. 34 Kaj tiu diris al li: La
 
-urbojn, kiujn mia patro prenis de via patro, mi redonos; kaj vi povas aranĝi al vi stratojn en Damasko, kiel mia patro aranĝis en Sa-
-
-mario. (Kaj Aąb diris:) Kaj mi forliberigos vin kun jena interligo.
+urbojn, kiujn mia patro prenis de via patro, mi redonos; kaj vi povas aranĝi al vi stratojn en Damasko, kiel mia patro aranĝis en Samario. (Kaj Aąb diris:) Kaj mi forliberigos vin kun jena interligo.
 
 Kaj li faris kun li interligon kaj forliberigis lin.
 
@@ -9691,13 +9111,9 @@ leono kaj mortigis lin. 37 Li trovis alian homon, kaj diris: Batu min.
 
 Kaj la homo lin batis tiel, ke li vundis lin per la batado. 38 Tiam la
 
-profeto iris kaj stariĝis antaŭ la reĝo sur la vojo kaj kovris per kovrotuko siajn okulojn. 39 Kiam la reĝo iris pretere, li ekkriis al la reĝo, kaj diris: Via servanto eliris en batalon, kaj jen unu homo sin deturnis kaj alkondukis al mi alian homon, kaj diris: Gardu ĉi tiun ho-
+profeto iris kaj stariĝis antaŭ la reĝo sur la vojo kaj kovris per kovrotuko siajn okulojn. 39 Kiam la reĝo iris pretere, li ekkriis al la reĝo, kaj diris: Via servanto eliris en batalon, kaj jen unu homo sin deturnis kaj alkondukis al mi alian homon, kaj diris: Gardu ĉi tiun homon; se li malaperos, tiam via animo anstataŭos lian animon, aŭ vi
 
-mon; se li malaperos, tiam via animo anstataŭos lian animon, aŭ vi
-
-devos pese pagi kikaron da arĝento. 40 Dum via servanto estis faranta tion kaj alion, tiu malaperis. Kaj la reĝo de Izrael diris al li: Tio estas via verdikto, vi mem decidis. 41 Tiam li rapide forprenis la kovrotukon de siaj okuloj, kaj la reĝo rekonis lin, ke li estas el la pro-
-
-fetoj. 42 Kaj li diris al li: Tiele diras la Eternulo: Pro tio, ke vi forlasis el la mano la homon, kiun Mi kondamnis, via animo anstataŭos
+devos pese pagi kikaron da arĝento. 40 Dum via servanto estis faranta tion kaj alion, tiu malaperis. Kaj la reĝo de Izrael diris al li: Tio estas via verdikto, vi mem decidis. 41 Tiam li rapide forprenis la kovrotukon de siaj okuloj, kaj la reĝo rekonis lin, ke li estas el la profetoj. 42 Kaj li diris al li: Tiele diras la Eternulo: Pro tio, ke vi forlasis el la mano la homon, kiun Mi kondamnis, via animo anstataŭos
 
 lian animon kaj via popolo lian popolon. 43 Kaj la reĝo de Izrael iris
 
@@ -9739,9 +9155,7 @@ Aąb kaj sigelis per lia sigelilo, kaj ŝi sendis la leterojn al la plejaĝuloj 
 
 sur la ĉefa loko inter la popolo; 10 kaj sidigu apud li du homojn malvirtajn, kaj ili atestu kontraŭ li kaj diru: Vi blasfemis kontraŭ Dio kaj la reĝo; kaj oni elkonduku lin, kaj priĵetu lin per ŝtonoj, ke li mortu. 11 Kaj la viroj de lia urbo, la plejaĝuloj kaj la eminentuloj, kiuj
 
-loĝis en lia urbo, faris kiel ordonis al ili Izebel, kiel estis skribite en la leteroj, kiujn ŝi sendis al ili. 12 Ili proklamis faston kaj sidigis Naboton sur la ĉefa loko inter la popolo. 13 Kaj venis du homoj malvirtaj kaj sidiĝis apud li, kaj la malvirtaj homoj atestis kontraŭ Na-
-
-bot antaŭ la popolo, dirante: Nabot blasfemis kontraŭ Dio kaj la
+loĝis en lia urbo, faris kiel ordonis al ili Izebel, kiel estis skribite en la leteroj, kiujn ŝi sendis al ili. 12 Ili proklamis faston kaj sidigis Naboton sur la ĉefa loko inter la popolo. 13 Kaj venis du homoj malvirtaj kaj sidiĝis apud li, kaj la malvirtaj homoj atestis kontraŭ Nabot antaŭ la popolo, dirante: Nabot blasfemis kontraŭ Dio kaj la
 
 reĝo. Kaj oni elkondukis lin ekster la urbon kaj priĵetis lin per ŝtonoj, kaj li mortis. 14 Kaj oni sendis al Izebel, por diri: Nabot estas
 
@@ -9772,17 +9186,13 @@ sur vin malbonon, kaj forbalaos la postesignojn post vi, kaj Mi ekstermos ĉe A�
 
 Izrael. 22 Kaj Mi agos kun via domo, kiel kun la domo de Jerobeam,
 
-filo de Nebat, kaj kiel kun la domo de Baaŝa, filo de A˛ija, pro la incito, per kiu vi Min incitis kaj pekigis Izraelon. 23 Kaj ankaŭ pri Ize-
-
-bel parolis la Eternulo, dirante: La hundoj formanĝos Izebelon apud
+filo de Nebat, kaj kiel kun la domo de Baaŝa, filo de A˛ija, pro la incito, per kiu vi Min incitis kaj pekigis Izraelon. 23 Kaj ankaŭ pri Izebel parolis la Eternulo, dirante: La hundoj formanĝos Izebelon apud
 
 la murego de Jizreel. 24 Kiu mortos ĉe Aąb en la urbo, tiun manĝos
 
 la hundoj; kaj kiu mortos sur la kampo, tiun manĝos la birdoj de la
 
-ĉielo. (25 Estis neniu tia, kiel Aąb, kiu fordonis sin al farado de malbono antaŭ la okuloj de la Eternulo, al kio instigis lin lia edzino Ize-
-
-bel. 26 Li fariĝis tre abomeninda, sekvante la idolojn, konforme al
+ĉielo. (25 Estis neniu tia, kiel Aąb, kiu fordonis sin al farado de malbono antaŭ la okuloj de la Eternulo, al kio instigis lin lia edzino Izebel. 26 Li fariĝis tre abomeninda, sekvante la idolojn, konforme al
 
 ĉio, kion faradis la Amoridoj, kiujn la Eternulo forpelis de antaŭ la
 
@@ -9802,9 +9212,7 @@ vivo; dum la vivo de lia filo Mi venigos la malbonon sur lian domon.
 
 1 Pasis tri jaroj, kaj estis nenia milito inter Sirio kaj Izrael. 2 En la tria jaro Jehoŝafat, reĝo de Judujo, venis al la reĝo de Izrael. 3 La reĝo
 
-de Izrael diris al siaj servantoj: ĉu vi scias, ke Ramot en Gilead apartenas al ni? kaj ni ne zorgas preni ĝin el la manoj de la reĝo de Si-
-
-rio! 4 Kaj li diris al Jehoŝafat: ĉu vi iros kun mi milite kontraŭ Ramoton en Gilead? Kaj Jehoŝafat diris al la reĝo de Izrael: Mi estas kiel
+de Izrael diris al siaj servantoj: ĉu vi scias, ke Ramot en Gilead apartenas al ni? kaj ni ne zorgas preni ĝin el la manoj de la reĝo de Sirio! 4 Kaj li diris al Jehoŝafat: ĉu vi iros kun mi milite kontraŭ Ramoton en Gilead? Kaj Jehoŝafat diris al la reĝo de Izrael: Mi estas kiel
 
 vi, mia popolo kiel via popolo, miaj ĉevaloj kiel viaj ĉevaloj. 5 Kaj Jehoŝafat diris al la reĝo de Izrael: Demandu hodiaŭ la vorton de la
 
@@ -9815,9 +9223,7 @@ kvarcent homojn, kaj diris al ili: ĉu mi iru milite kontraŭ Ramoton
 en Gilead, aŭ mi tion ne faru? Kaj ili respondis: Iru, la Sinjoro ĝin
 
 
-transdonos en la manon de la reĝo. 7 Sed Jehoŝafat diris: ĉu ne troviĝas ĉi tie ankoraŭ iu profeto de la Eternulo, kiun ni povus deman-
-
-di? 8 Kaj la reĝo de Izrael diris al Jehoŝafat: Ekzistas ankoraŭ unu
+transdonos en la manon de la reĝo. 7 Sed Jehoŝafat diris: ĉu ne troviĝas ĉi tie ankoraŭ iu profeto de la Eternulo, kiun ni povus demandi? 8 Kaj la reĝo de Izrael diris al Jehoŝafat: Ekzistas ankoraŭ unu
 
 homo, per kiu ni povas demandi la Eternulon, sed mi lin malamas,
 
@@ -9825,9 +9231,7 @@ homo, per kiu ni povas demandi la Eternulon, sed mi lin malamas,
 
 filo de Jimla. Sed Jehoŝafat diris: La reĝo ne parolu tiel. 9 Tiam la
 
-reĝo de Izrael alvokis unu korteganon, kaj diris: Venigu rapide Miąjan, filon de Jimla. 10 La reĝo de Izrael, kaj Jehoŝafat, reĝo de Ju-
-
-dujo, sidis ĉiu sur sia seĝo, vestitaj per siaj vestoj, sur placo antaŭ
+reĝo de Izrael alvokis unu korteganon, kaj diris: Venigu rapide Miąjan, filon de Jimla. 10 La reĝo de Izrael, kaj Jehoŝafat, reĝo de Judujo, sidis ĉiu sur sia seĝo, vestitaj per siaj vestoj, sur placo antaŭ
 
 la pordego de Samario, kaj ĉiuj profetoj profetadis antaŭ ili. 11 Kaj
 
@@ -9841,9 +9245,7 @@ al li: Jen la vortoj de la profetoj unuanime antaŭdiras bonon al la
 
 reĝo; estu do via vorto simila al la vorto de ĉiu el ili, kaj antaŭdiru
 
-bonon. 14 Sed Miąja diris: Kiel vivas la Eternulo: kion diros la Eternulo al mi, tion mi diros. 15 Kaj kiam li venis al la reĝo, la reĝo di-
-
-ris al li: Miąja! ĉu ni iru milite kontraŭ Ramoton en Gilead, aŭ ni
+bonon. 14 Sed Miąja diris: Kiel vivas la Eternulo: kion diros la Eternulo al mi, tion mi diros. 15 Kaj kiam li venis al la reĝo, la reĝo diris al li: Miąja! ĉu ni iru milite kontraŭ Ramoton en Gilead, aŭ ni
 
 tion ne faru? Kaj tiu respondis al li: Iru kaj sukcesu, kaj la Eternulo ĝin transdonos en la manon de la reĝo. 16 Kaj la reĝo diris al li:
 
@@ -9884,9 +9286,7 @@ nutru lin per mizera pano kaj mizera akvo, ĝis mi revenos en paco.
 
 per mi la Eternulo. Kaj li diris: Aŭskultu, ĉiuj popoloj.
 
-29 Kaj la reĝo de Izrael, kaj Jehoŝafat, reĝo de Judujo, iris al Ramot en Gilead. 30 Kaj la reĝo de Izrael diris al Jehoŝafat: Mi alives-
-
-tos min kaj iros en la batalon; sed vi surmetu viajn vestojn. Kaj la
+29 Kaj la reĝo de Izrael, kaj Jehoŝafat, reĝo de Judujo, iris al Ramot en Gilead. 30 Kaj la reĝo de Izrael diris al Jehoŝafat: Mi alivestos min kaj iros en la batalon; sed vi surmetu viajn vestojn. Kaj la
 
 reĝo de Izrael alivestis sin kaj iris en la batalon. 31 La reĝo de Sirio
 
@@ -9898,18 +9298,13 @@ Izrael. 32 Kiam la ĉarestroj ekvidis Jehoŝafaton, ili pensis, ke tio certe est
 
 Jehoŝafat ekkriis. 33 Kiam la ĉarestroj vidis, ke tio ne estas la reĝo de Izrael, ili forturnis sin de li. 34 Kaj unu viro sen ia celo streĉis la pafarkon, kaj pafe trafis la reĝon de Izrael inter la artikoj de la kiraso.
 
-Tiam ĉi tiu diris al sia veturiganto: Turnu vian manon, kaj elveturigu min el la militistaro, ĉar mi estas vundita. 35 Sed la batalo pli-
-
-
-fortiĝis en tiu tago, kaj la reĝo staris sur la ĉaro kontraŭ la Sirianoj, kaj li mortis vespere. Kaj la sango el la vundo fluis en la mezon de
+Tiam ĉi tiu diris al sia veturiganto: Turnu vian manon, kaj elveturigu min el la militistaro, ĉar mi estas vundita. 35 Sed la batalo plifortiĝis en tiu tago, kaj la reĝo staris sur la ĉaro kontraŭ la Sirianoj, kaj li mortis vespere. Kaj la sango el la vundo fluis en la mezon de
 
 la ĉaro. 36 Post la subiro de la suno tra la militistaro ekkuris voko:
 
 ĉiu en sian urbon, ĉiu en sian landon. 37 La reĝo mortis, kaj oni
 
-venigis lin en Samarion. 38 Kaj oni lavis la ĉaron ĉe la lageto de Samario, kaj la hundoj lekis lian sangon kaj malĉastistinoj lavis, kon-
-
-forme al la vorto de la Eternulo, kiun Li diris. 39 La cetera historio
+venigis lin en Samarion. 38 Kaj oni lavis la ĉaron ĉe la lageto de Samario, kaj la hundoj lekis lian sangon kaj malĉastistinoj lavis, konforme al la vorto de la Eternulo, kiun Li diris. 39 La cetera historio
 
 de Aąb, kaj ĉio, kion li faris, kaj la ebura domo, kiun li konstruis,
 
@@ -9937,9 +9332,7 @@ reĝo. 48 Jehoŝafat faris Tarŝiŝajn ŝipojn, kiuj devis iri Ofiron, por
 
 preni oron; sed ili ne iris, ĉar la ŝipoj rompiĝis en Ecjon-Geber.
 
-Tiam Aązja, filo de Aąb, diris al Jehoŝafat: Permesu, ke miaj servantoj iru kun viaj servantoj sur la ŝipoj; sed Jehoŝafat ne konsen-
-
-tis. 50 Jehoŝafat ekdormis kun siaj patroj, kaj oni enterigis lin kun liaj patroj en la urbo de lia patro David. Kaj anstataŭ li ekreĝis lia filo
+Tiam Aązja, filo de Aąb, diris al Jehoŝafat: Permesu, ke miaj servantoj iru kun viaj servantoj sur la ŝipoj; sed Jehoŝafat ne konsentis. 50 Jehoŝafat ekdormis kun siaj patroj, kaj oni enterigis lin kun liaj patroj en la urbo de lia patro David. Kaj anstataŭ li ekreĝis lia filo
 
 Jehoram.
 
@@ -9967,9 +9360,7 @@ li sendis senditojn, kaj diris al ili: Iru, demandu Baal-Zebubon, la
 
 dion de Ekron, ĉu mi resaniĝos de ĉi tiu malsano. 3 Sed anĝelo de
 
-la Eternulo diris al Elija, la Teŝebano: Leviĝu, iru renkonte al la senditoj de la reĝo de Samario, kaj diru al ili: ĉu ne ekzistas Dio en Izra-
-
-el, ke vi iras demandi Baal-Zebubon, la dion de Ekron? 4 Pro tio tiele diras la Eternulo: De la lito, sur kiu vi kuŝiĝis, vi ne deiros, sed vi mortos. Kaj Elija foriris. 5 Kiam la senditoj revenis al li, li diris al ili: Kial vi revenis? 6 Kaj ili respondis al li: Viro venis renkonte al ni, kaj diris al ni: Iru, revenu al la reĝo, kiu sendis vin, kaj diru al li: Tiele diras la Eternulo: ĉu ne ekzistas Dio en Izrael, ke vi sendas demandi
+la Eternulo diris al Elija, la Teŝebano: Leviĝu, iru renkonte al la senditoj de la reĝo de Samario, kaj diru al ili: ĉu ne ekzistas Dio en Izrael, ke vi iras demandi Baal-Zebubon, la dion de Ekron? 4 Pro tio tiele diras la Eternulo: De la lito, sur kiu vi kuŝiĝis, vi ne deiros, sed vi mortos. Kaj Elija foriris. 5 Kiam la senditoj revenis al li, li diris al ili: Kial vi revenis? 6 Kaj ili respondis al li: Viro venis renkonte al ni, kaj diris al ni: Iru, revenu al la reĝo, kiu sendis vin, kaj diru al li: Tiele diras la Eternulo: ĉu ne ekzistas Dio en Izrael, ke vi sendas demandi
 
 Baal-Zebubon, la dion de Ekron? pro tio, de la lito, sur kiu vi kuŝiĝis, vi ne deiros, sed vi mortos. 7 Kaj li diris al ili: Kia estas la aspekto de la viro, kiu venis renkonte al vi kaj diris al vi tiujn vortojn? 8 Ili respondis al li: Li estas homo kovrita de haroj, kaj ledan zonon li havas ĉirkaŭ siaj lumboj. Tiam li diris: Tio estas Elija, la Teŝebano.
 
@@ -9988,15 +9379,11 @@ li: Ho homo de Dio! tiele diras la reĝo: Malsupreniru rapide. 12 Kaj
 
 Elija respondis kaj diris al ili: Se mi estas homo de Dio, tiam venu
 
-fajro el la ĉielo kaj ekstermu vin kaj vian kvindekon. Kaj venis fajro de Dio el la ĉielo kaj mortigis lin kaj lian kvindekon. 13 Kaj li de-
-
-nove sendis triafoje kvindekestron kun lia kvindeko. Kaj la tria kvindekestro iris, kaj venis kaj fleksis siajn genuojn antaŭ Elija, kaj ek-
+fajro el la ĉielo kaj ekstermu vin kaj vian kvindekon. Kaj venis fajro de Dio el la ĉielo kaj mortigis lin kaj lian kvindekon. 13 Kaj li denove sendis triafoje kvindekestron kun lia kvindeko. Kaj la tria kvindekestro iris, kaj venis kaj fleksis siajn genuojn antaŭ Elija, kaj ek-
 
 petegis lin kaj diris al li: Ho homo de Dio! mia animo kaj la animo
 
-de ĉi tiuj kvindek viaj servantoj havu do ian valoron antaŭ viaj okuloj. 14 Jen venis fajro el la ĉielo kaj ekstermis la du antaŭajn kvinde-
-
-kestrojn kaj iliajn kvindekojn; nun mia animo havu ian valoron antaŭ viaj okuloj. 15 Tiam anĝelo de la Eternulo diris al Elija: Iru kun
+de ĉi tiuj kvindek viaj servantoj havu do ian valoron antaŭ viaj okuloj. 14 Jen venis fajro el la ĉielo kaj ekstermis la du antaŭajn kvindekestrojn kaj iliajn kvindekojn; nun mia animo havu ian valoron antaŭ viaj okuloj. 15 Tiam anĝelo de la Eternulo diris al Elija: Iru kun
 
 li, ne timu lin. Kaj li leviĝis, kaj iris kun li al la reĝo. 16 Kaj li ekparolis al li: Tiele diras la Eternulo: Pro tio, ke vi sendis senditojn, por demandi Baal-Zebubon, la dion de Ekron, kvazaŭ ne ekzistus Dio
 
@@ -10038,15 +9425,11 @@ akvon, kaj ĝi dividiĝis duflanken, kaj ili ambaŭ trapasis sur sekaĵo.
 
 tiam ne estos. 11 Dum ili estis irantaj kaj parolantaj, subite aperis
 
-fajra ĉaro kaj fajraj ĉevaloj kaj disigis ilin; kaj Elija en ventego suprenflugis en la ĉielon. 12 Eliŝa vidis, kaj ekkriis: Mia patro, mia pa-
-
-tro, ĉaro de Izrael kaj liaj rajdistoj! Kaj li ne plu lin vidis. Kaj li kaptis siajn vestojn kaj disŝiris ilin en du pecojn. 13 Kaj li levis la mantelon de Elija, kiu defalis de li, kaj reiris kaj stariĝis sur la bordo de Jordan. 14 Kaj li prenis la mantelon de Elija, kiu defalis de li, kaj frapis la akvon, kaj diris: Kie estas la Eternulo, Dio de Elija? Kaj li frapis
+fajra ĉaro kaj fajraj ĉevaloj kaj disigis ilin; kaj Elija en ventego suprenflugis en la ĉielon. 12 Eliŝa vidis, kaj ekkriis: Mia patro, mia patro, ĉaro de Izrael kaj liaj rajdistoj! Kaj li ne plu lin vidis. Kaj li kaptis siajn vestojn kaj disŝiris ilin en du pecojn. 13 Kaj li levis la mantelon de Elija, kiu defalis de li, kaj reiris kaj stariĝis sur la bordo de Jordan. 14 Kaj li prenis la mantelon de Elija, kiu defalis de li, kaj frapis la akvon, kaj diris: Kie estas la Eternulo, Dio de Elija? Kaj li frapis
 
 la akvon, kaj ĝi dividiĝis duflanken, kaj Eliŝa trapasis. 15 Kiam la
 
-profetidoj, kiuj estis kontraŭe en Jeri˛o, lin ekvidis, ili diris: La spirito de Elija transiris sur Eliŝan. Kaj ili iris al li renkonte kaj adorkliniĝis antaŭ li ĝis la tero. 16 Kaj ili diris al li: Jen kun viaj servantoj troviĝas kvindek homoj, viroj fortaj; ili iru kaj serĉu vian sinj-
-
-oron; eble la spirito de la Eternulo forportis lin kaj ĵetis lin sur unu
+profetidoj, kiuj estis kontraŭe en Jeri˛o, lin ekvidis, ili diris: La spirito de Elija transiris sur Eliŝan. Kaj ili iris al li renkonte kaj adorkliniĝis antaŭ li ĝis la tero. 16 Kaj ili diris al li: Jen kun viaj servantoj troviĝas kvindek homoj, viroj fortaj; ili iru kaj serĉu vian sinjoron; eble la spirito de la Eternulo forportis lin kaj ĵetis lin sur unu
 
 
 el la montoj aŭ en unu el la valoj. Sed li diris: Ne sendu. 17 Tamen
@@ -10116,9 +9499,7 @@ la reĝo de Izrael, kaj diris: Estas ĉi tie Eliŝa, filo de ŝafat, kiu verŝad
 
 la vorton de la Eternulo. Kaj iris al li la reĝo de Izrael kaj Jehoŝafat
 
-kaj la reĝo de Edom. 13 Kaj Eliŝa diris al la reĝo de Izrael: Kio komuna estas inter mi kaj vi? iru al la profetoj de via patro kaj al la pro-
-
-fetoj de via patrino. Sed la reĝo de Izrael diris al li: Ne, ĉar la Eternulo vokis ĉi tiujn tri reĝojn, por transdoni ilin en la manojn de
+kaj la reĝo de Edom. 13 Kaj Eliŝa diris al la reĝo de Izrael: Kio komuna estas inter mi kaj vi? iru al la profetoj de via patro kaj al la profetoj de via patrino. Sed la reĝo de Izrael diris al li: Ne, ĉar la Eternulo vokis ĉi tiujn tri reĝojn, por transdoni ilin en la manojn de
 
 Moab. 14 Tiam Eliŝa diris: Mi ĵuras per la Eternulo Cebaot, antaŭ kiu
 
@@ -10130,9 +9511,7 @@ Kaj kiam la muzikisto ludis, estis sur li la mano de la Eternulo. 16 Kaj
 
 li diris: Tiele diras la Eternulo: Faru en ĉi tiu valo multajn fosojn.
 
-ĉar tiele diras la Eternulo: Vi ne vidos venton kaj vi ne vidos pluvon, kaj tamen ĉi tiu valo pleniĝos de akvo, kaj vi trs, kaj an-
-
-kaŭ viaj apartenantoj kaj viaj brutoj. 18 Sed ĉi tio ne sufiĉos al la
+ĉar tiele diras la Eternulo: Vi ne vidos venton kaj vi ne vidos pluvon, kaj tamen ĉi tiu valo pleniĝos de akvo, kaj vi trs, kaj ankaŭ viaj apartenantoj kaj viaj brutoj. 18 Sed ĉi tio ne sufiĉos al la
 
 Eternulo; Li transdonos ankaŭ Moabon en viajn manojn. 19 Kaj vi
 
@@ -10182,9 +9561,7 @@ du infanojn kiel sklavojn por si. 2 Kaj Eliŝa diris al ŝi: Kion mi povas fari 
 
 Via servantino havas en la domo nenion, krom kruĉeto kun oleo.
 
-Tiam li diris: Iru, petu al vi vazojn ekstere, de ĉiuj viaj najbaroj, vazojn malplenajn, kolektu ne malmulte. 4 Kaj venu kaj ŝlosu la por-
-
-don post vi kaj post viaj filoj, kaj enverŝu en ĉiujn tiujn vazojn, kaj,
+Tiam li diris: Iru, petu al vi vazojn ekstere, de ĉiuj viaj najbaroj, vazojn malplenajn, kolektu ne malmulte. 4 Kaj venu kaj ŝlosu la pordon post vi kaj post viaj filoj, kaj enverŝu en ĉiujn tiujn vazojn, kaj,
 
 pleniginte, forstarigu ilin. 5 Kaj ŝi iris de li kaj ŝlosis la pordon post si kaj post siaj filoj. Ili alportadis al ŝi, kaj ŝi verŝadis. 6 Kiam la vazoj estis plenaj, ŝi diris al sia filo: Alportu al mi ankoraŭ vazon. Sed
 
@@ -10379,9 +9756,7 @@ forestis, kiam la homo returnis sin de sia ĉaro renkonte al vi. ĉu nun
 
 estas la tempo, por preni arĝenton aŭ preni vestojn aŭ olivarbojn,
 
-vinberĝardenojn, ŝafojn, bovojn, sklavojn, aŭ sklavinojn? 27 La lepro de Naaman aliĝu do al vi kaj al via idaro por eterne. Kaj tiu for-
-
-iris de li, leprokovrita kiel neĝo.
+vinberĝardenojn, ŝafojn, bovojn, sklavojn, aŭ sklavinojn? 27 La lepro de Naaman aliĝu do al vi kaj al via idaro por eterne. Kaj tiu foriris de li, leprokovrita kiel neĝo.
 
 ĉapitro
 
@@ -10418,9 +9793,7 @@ tien ĉevalojn kaj ĉarojn kaj grandan militistaron. Ili venis en nokto kaj ĉir
 
 matene leviĝis kaj eliris, jen militistaro ĉirkaŭas la urbon kun ĉevaloj kaj ĉaroj. Kaj lia servanto diris al li: Ho ve, mia sinjoro! kion ni
 
-faros? 16 Sed li diris: Ne timu; ĉar pli multaj estas tiuj, kiuj estas kun ni, ol tiuj, kiuj estas kun ili. 17 Kaj Eliŝa ekpreĝis kaj diris: Ho Eternulo, malfermu liajn okulojn, por ke li vidu. Kaj la Eternulo malfermis la okulojn de la junulo, kaj li ekvidis, ke la tuta monto estas ple-
-
-na de fajraj ĉevaloj kaj ĉaroj ĉirkaŭ Eliŝa. 18 La Sirianoj venis al li.
+faros? 16 Sed li diris: Ne timu; ĉar pli multaj estas tiuj, kiuj estas kun ni, ol tiuj, kiuj estas kun ili. 17 Kaj Eliŝa ekpreĝis kaj diris: Ho Eternulo, malfermu liajn okulojn, por ke li vidu. Kaj la Eternulo malfermis la okulojn de la junulo, kaj li ekvidis, ke la tuta monto estas plena de fajraj ĉevaloj kaj ĉaroj ĉirkaŭ Eliŝa. 18 La Sirianoj venis al li.
 
 Tiam Eliŝa ekpreĝis al la Eternulo kaj diris: Frapu ĉi tiun popolon
 
@@ -10438,9 +9811,7 @@ pafarko? metu antaŭ ilin panon kaj akvon; ili manĝu kaj trinku, kaj
 
 ili iru al sia sinjoro. 23 Kaj li faris por ili grandan tagmanĝon, kaj ili manĝis kaj trinkis, kaj poste li ilin forliberigis, kaj ili iris al sia sinjoro. Ne venis plu taĉmentoj de Sirianoj en la landon de Izrael.
 
-24 Post tio Ben-Hadad, reĝo de Sirio, kolektis sian tutan militistaron, kaj iris kaj eksieĝis Samarion. 25 Estis granda malsato en Sa-
-
-mario. Kaj ili sieĝis ĝin tiel longe, ĝis kapo de azeno ricevis la prezon de okdek sikloj, kaj kvarono de kab’o da sterko de kolomboj la
+24 Post tio Ben-Hadad, reĝo de Sirio, kolektis sian tutan militistaron, kaj iris kaj eksieĝis Samarion. 25 Estis granda malsato en Samario. Kaj ili sieĝis ĝin tiel longe, ĝis kapo de azeno ricevis la prezon de okdek sikloj, kaj kvarono de kab’o da sterko de kolomboj la
 
 prezon de kvin sikloj. 26 Unu fojon la reĝo de Izrael iris sur la murego, kaj iu virino ekkriis al li, dirante: Helpu, mia sinjoro, ho reĝo!
 
@@ -10518,9 +9889,7 @@ venu kaj sciigu al la domo de la reĝo. 10 Kaj ili venis, kaj vokis al la
 
 pordegistoj de la urbo, kaj raportis al ili, dirante: Ni venis en la tendaron de la Sirianoj, kaj ni konvinkiĝis, ke tie estas neniu homo nek
 
-voĉo de homo, sed nur ĉevaloj alligitaj kaj azenoj alligitaj kaj tendoj en sia ordinara stato. 11 Kaj la pordegistoj vokis kaj raportis in-
-
-ternen, en la domon de la reĝo. 12 Tiam la reĝo leviĝis en la nokto,
+voĉo de homo, sed nur ĉevaloj alligitaj kaj azenoj alligitaj kaj tendoj en sia ordinara stato. 11 Kaj la pordegistoj vokis kaj raportis internen, en la domon de la reĝo. 12 Tiam la reĝo leviĝis en la nokto,
 
 kaj diris al siaj servantoj: Mi diros al vi, kion faris al ni la Sirianoj.
 
@@ -10533,9 +9902,7 @@ sendu kaj vidu. 14 Kaj oni prenis du ĉarojn kun ĉevaloj; kaj la reĝo
 sendis post la militistaro de la Sirianoj, dirante: Iru kaj rigardu.
 
 
-Kaj ili iris post ili ĝis Jordan, kaj vidis, ke la tuta vojo estas plena de vestoj kaj uzataĵoj, kiujn la Sirianoj ĵetis ĉe sia rapidado. Kaj la senditoj revenis kaj raportis al la reĝo. 16 Tiam la popolo eliris, kaj disrabis la tendaron de la Sirianoj. Kaj la prezo de mezuro da delika-
-
-ta faruno fariĝis unu siklo, kaj de du mezuroj da hordeo unu siklo,
+Kaj ili iris post ili ĝis Jordan, kaj vidis, ke la tuta vojo estas plena de vestoj kaj uzataĵoj, kiujn la Sirianoj ĵetis ĉe sia rapidado. Kaj la senditoj revenis kaj raportis al la reĝo. 16 Tiam la popolo eliris, kaj disrabis la tendaron de la Sirianoj. Kaj la prezo de mezuro da delikata faruno fariĝis unu siklo, kaj de du mezuroj da hordeo unu siklo,
 
 konforme al la vorto de la Eternulo. 17 La reĝo donis al la altrangulo, sur kies brako li sin apogadis, postenon ĉe la pordego; kaj la
 
@@ -10620,9 +9987,7 @@ Jehoŝafat, reĝo de Judujo, ekreĝis Jehoram, filo de Jehoŝafat, reĝo
 
 de Judujo. 17 Li havis la aĝon de tridek du jaroj, kiam li fariĝis reĝo,
 
-kaj ok jarojn li reĝis en Jerusalem. 18 Li iradis laŭ la vojo de la reĝoj de Izrael, kiel faris la domo de Aąb, ĉar filino de Aąb estis lia edzino, kaj li faradis malbonon antaŭ la Eternulo. 19 Tamen la Eternulo ne volis pereigi Judujon, pro Sia servanto David, ĉar Li prome-
-
-sis al li doni lumilon al li kaj al liaj filoj por ĉiam. 20 En lia tempo la Edomidoj defalis de Judujo kaj starigis super si reĝon. 21 Joram iris
+kaj ok jarojn li reĝis en Jerusalem. 18 Li iradis laŭ la vojo de la reĝoj de Izrael, kiel faris la domo de Aąb, ĉar filino de Aąb estis lia edzino, kaj li faradis malbonon antaŭ la Eternulo. 19 Tamen la Eternulo ne volis pereigi Judujon, pro Sia servanto David, ĉar Li promesis al li doni lumilon al li kaj al liaj filoj por ĉiam. 20 En lia tempo la Edomidoj defalis de Judujo kaj starigis super si reĝon. 21 Joram iris
 
 Cairon kune kun ĉiuj siaj ĉaroj; kaj li leviĝis nokte, kaj venkobatis
 
@@ -10644,9 +10009,7 @@ Jerusalem. La nomo de lia patrino estis Atalja, filino de Omri, reĝo
 
 de Izrael. 27 Kaj li iradis laŭ la vojo de la domo de Aąb, kaj faradis
 
-malbonon antaŭ la Eternulo, kiel la domo de Aąb, ĉar li estis boparenco de la domo de Aąb. 28 Li iris kun Joram, filo de Aąb, mi-
-
-lite kontraŭ ˘azaelon, reĝon de Sirio, al Ramot en Gilead; kaj la
+malbonon antaŭ la Eternulo, kiel la domo de Aąb, ĉar li estis boparenco de la domo de Aąb. 28 Li iris kun Joram, filo de Aąb, milite kontraŭ ˘azaelon, reĝon de Sirio, al Ramot en Gilead; kaj la
 
 Sirianoj vundis Joramon. 29 Kaj la reĝo Joram revenis, por kuraci sin
 
@@ -10669,9 +10032,7 @@ iru en Ramoton en Gilead. 2 Kiam vi venos tien, elserĉu tie Jehun,
 
 filon de Jehoŝafat, filo de Nimŝi, kaj aliru kaj starigu lin el meze de
 
-liaj fratoj kaj enkonduku lin en la plej internan ĉambron. 3 Kaj prenu la vazon kun la oleo kaj verŝu sur lian kapon, kaj diru: Tiele di-
-
-ras la Eternulo: Mi sanktoleis vin reĝo super Izrael. Poste malfermu
+liaj fratoj kaj enkonduku lin en la plej internan ĉambron. 3 Kaj prenu la vazon kun la oleo kaj verŝu sur lian kapon, kaj diru: Tiele diras la Eternulo: Mi sanktoleis vin reĝo super Izrael. Poste malfermu
 
 la pordon kaj forkuru, ne prokrastu. 4 Kaj iris la junulo, la junulo la
 
@@ -10683,13 +10044,9 @@ diras la Eternulo, Dio de Izrael: Mi sanktoleis vin reĝo super la popolo de la 
 
 sinjoro Aąb, por ke Mi venĝu la sangon de Miaj servantoj, la profetoj, kaj la sangon de ĉiuj servantoj de la Eternulo, verŝitajn de la
 
-mano de Izebel. 8 Kaj pereos la tuta domo de Aąb; kaj Mi ekstermos ĉe Aąb ĉiun virseksulon, malliberulon kaj liberulon en Izra-
+mano de Izebel. 8 Kaj pereos la tuta domo de Aąb; kaj Mi ekstermos ĉe Aąb ĉiun virseksulon, malliberulon kaj liberulon en Izrael. 9 Kaj mi faros al la domo de Aąb kiel al la domo de Jerobeam,
 
-el. 9 Kaj mi faros al la domo de Aąb kiel al la domo de Jerobeam,
-
-filo de Nebat, kaj kiel al la domo de Baaŝa, filo de A˛ija. 10 Kaj Izebelon manĝos la hundoj sur la kampo en Jizreel, kaj neniu enteri-
-
-gos ŝin. Kaj li malfermis la pordon kaj forkuris. 11 Kiam Jehu eliris
+filo de Nebat, kaj kiel al la domo de Baaŝa, filo de A˛ija. 10 Kaj Izebelon manĝos la hundoj sur la kampo en Jizreel, kaj neniu enterigos ŝin. Kaj li malfermis la pordon kaj forkuris. 11 Kiam Jehu eliris
 
 al la servantoj de sia sinjoro, ili diris al li: ĉu ĉio estas en ordo? por kio venis al vi tiu frenezulo? Li respondis al ili: Vi konas ja tiun homon kaj lian parolon. 12 Ili diris: Ne vero, tamen diru al ni. Kaj li
 
@@ -10722,9 +10079,7 @@ al ili, sed ne revenis. 19 Tiam li sendis duan rajdanton, kaj ĉi tiu venis al i
 
 respondis: La ordo ne estas via afero, turnu vin kaj sekvu min. 20 La
 
-gardostaranto raportis, dirante: Li venis al ili, sed ne revenis; la kondukado estas kiel kondukado de Jehu, filo de Nimŝi, ĉar li kondu-
-
-kas rapidege. 21 Tiam Joram diris: Oni jungu! Kaj oni jungis lian
+gardostaranto raportis, dirante: Li venis al ili, sed ne revenis; la kondukado estas kiel kondukado de Jehu, filo de Nimŝi, ĉar li kondukas rapidege. 21 Tiam Joram diris: Oni jungu! Kaj oni jungis lian
 
 ĉaron. Kaj eliris Joram, reĝo de Izrael, kaj Aązja, reĝo de Judujo,
 
@@ -10771,9 +10126,7 @@ okulojn kaj beligis sian kapon kaj ekrigardis tra la fenestro. 31 Kiam
 
 Jehu eniris en la pordegon, ŝi diris: ĉu nun estos paco, ho Zimri,
 
-mortiginto de sia sinjoro? 32 Tiam li levis sian vizaĝon al la fenestro, kaj diris: Kiu estas kun mi? kiu? Kaj ekrigardis al li du aŭ tri korteganoj. 33 Kaj li diris: Elĵetu ŝin! Kaj ili ŝin elĵetis. Kaj ŝia sango ŝpru-cis sur la muron kaj sur la ĉevalojn, kaj oni dispremis ŝin per la pie-
-
-doj. 34 Li eniris kaj manĝis kaj trinkis, kaj diris: Rigardu, kie estas tiu malbenitino, kaj enterigu ŝin, ĉar ŝi estas reĝidino. 35 Kaj oni iris, por enterigi ŝin, sed oni trovis nenion de ŝi krom la kranio, la piedoj, kaj
+mortiginto de sia sinjoro? 32 Tiam li levis sian vizaĝon al la fenestro, kaj diris: Kiu estas kun mi? kiu? Kaj ekrigardis al li du aŭ tri korteganoj. 33 Kaj li diris: Elĵetu ŝin! Kaj ili ŝin elĵetis. Kaj ŝia sango ŝpru-cis sur la muron kaj sur la ĉevalojn, kaj oni dispremis ŝin per la piedoj. 34 Li eniris kaj manĝis kaj trinkis, kaj diris: Rigardu, kie estas tiu malbenitino, kaj enterigu ŝin, ĉar ŝi estas reĝidino. 35 Kaj oni iris, por enterigi ŝin, sed oni trovis nenion de ŝi krom la kranio, la piedoj, kaj
 
 la manplatoj. 36 Oni revenis kaj raportis al li. Tiam li diris: Tio estas la vorto de la Eternulo, kiun Li diris per Sia servanto Elija, la
 
@@ -10792,9 +10145,7 @@ tero sur la kampo de Jizreel, tiel, ke neniu povos diri: Tio estas Izebel.
 
 sendis en Samarion al la estroj de Jizreel, la plejaĝuloj, kaj la filedukistoj de Aąb, kun la sekvanta enhavo: 2 Kiam ĉi tiu letero venos
 
-al vi, ĉe kiuj troviĝas la filoj de via sinjoro kaj sub kies administrado troviĝas la ĉaroj kaj la ĉevaloj kaj la fortikigita urbo kaj la bata-
-
-liloj: 3 tiam rigardu, kiu estas la plej bona kaj plej digna el la filoj de via sinjoro, kaj sidigu lin sur la trono de lia patro kaj batalu pro la
+al vi, ĉe kiuj troviĝas la filoj de via sinjoro kaj sub kies administrado troviĝas la ĉaroj kaj la ĉevaloj kaj la fortikigita urbo kaj la bataliloj: 3 tiam rigardu, kiu estas la plej bona kaj plej digna el la filoj de via sinjoro, kaj sidigu lin sur la trono de lia patro kaj batalu pro la
 
 domo de via sinjoro. 4 Sed ili tre forte ektimis, kaj diris: Jen la du
 
@@ -10818,15 +10169,11 @@ sendis al li en Jizreelon. 8 Kaj venis la sendito, kaj diris al li jene: Oni alp
 
 stariĝis, kaj diris al la tuta popolo: Vi estas senkulpaj; estas mi, kiu
 
-faris konspiron kontraŭ mia sinjoro kaj mortigis lin; sed kiu mortigis ĉiujn ĉi tiujn? 10 Sciu do nun, ke el la vortoj de la Eternulo ne-
-
-nio falis teren, el tio, kion la Eternulo diris pri la domo de Aąb; la
+faris konspiron kontraŭ mia sinjoro kaj mortigis lin; sed kiu mortigis ĉiujn ĉi tiujn? 10 Sciu do nun, ke el la vortoj de la Eternulo nenio falis teren, el tio, kion la Eternulo diris pri la domo de Aąb; la
 
 Eternulo faris tion, kion Li diris per Sia servanto Elija. 11 Kaj Jehu
 
-mortigis ĉiujn restintojn el la domo de Aąb en Jizreel kaj ĉiujn liajn altrangulojn kaj liajn konatojn kaj liajn pastrojn, ĝis restis ne-
-
-niu saviĝinto. 12 Kaj li leviĝis, kaj iris kaj direktis sin al Samario.
+mortigis ĉiujn restintojn el la domo de Aąb en Jizreel kaj ĉiujn liajn altrangulojn kaj liajn konatojn kaj liajn pastrojn, ĝis restis neniu saviĝinto. 12 Kaj li leviĝis, kaj iris kaj direktis sin al Samario.
 
 
 Kiam li estis survoje ĉe la domo de la paŝtistoj, 13 Jehu renkontis la
@@ -10863,9 +10210,7 @@ la domo de Baal pleniĝis de rando ĝis rando. 22 Kaj li diris al la estro de la
 
 elportis vestojn por ili. 23 Kaj Jehu kun Jehonadab, filo de Reąb,
 
-eniris en la domon de Baal, kaj li diris al la servantoj de Baal: Esploru kaj rigardu, ĉu ne estas ĉi tie kun vi iu el la servantoj de la Eter-
-
-nulo, ĉar ĉi tie devas esti sole nur servantoj de Baal. 24 Ili eniris, por
+eniris en la domon de Baal, kaj li diris al la servantoj de Baal: Esploru kaj rigardu, ĉu ne estas ĉi tie kun vi iu el la servantoj de la Eternulo, ĉar ĉi tie devas esti sole nur servantoj de Baal. 24 Ili eniris, por
 
 
 fari buĉoferojn kaj bruloferojn. Dume Jehu starigis ekstere okdek
@@ -10902,9 +10247,7 @@ pekoj de Jerobeam, per kiuj li pekigis Izraelon.
 
 32 En tiu tempo la Eternulo komencis faradi dehakojn en Izrael,
 
-kaj ˘azael venkobatis ilin ĉe ĉiuj limoj de Izrael: 33 oriente de Jordan la tutan landon de Gilead, de la Gadidoj, Rubenidoj, kaj Mana-
-
-seidoj, komencante de Aroer, kiu estas ĉe la torento Arnon, Gileadon kaj Baŝanon. 34 La cetera historio de Jehu, kaj ĉio, kion li faris,
+kaj ˘azael venkobatis ilin ĉe ĉiuj limoj de Izrael: 33 oriente de Jordan la tutan landon de Gilead, de la Gadidoj, Rubenidoj, kaj Manaseidoj, komencante de Aroer, kiu estas ĉe la torento Arnon, Gileadon kaj Baŝanon. 34 La cetera historio de Jehu, kaj ĉio, kion li faris,
 
 kaj lia tuta potenco estas priskribitaj en la libro de kroniko de la
 
@@ -10958,13 +10301,9 @@ reĝidon kaj metis sur lin la kronon kaj la ateston; kaj oni proklamis
 
 lin reĝo kaj sanktoleis lin, kaj oni aplaŭdis kaj kriis: Vivu la reĝo!
 
-Kiam Atalja aŭdis la bruon de la kuranta popolo, ŝi iris al la popolo en la domon de la Eternulo. 14 Kaj ŝi ekvidis, ke jen la reĝo sta-
+Kiam Atalja aŭdis la bruon de la kuranta popolo, ŝi iris al la popolo en la domon de la Eternulo. 14 Kaj ŝi ekvidis, ke jen la reĝo staras ĉe la kolono, laŭ la moro, kaj la eminentuloj kaj la trumpetistoj
 
-ras ĉe la kolono, laŭ la moro, kaj la eminentuloj kaj la trumpetistoj
-
-apud la reĝo, kaj la tuta popolo de la lando ĝojas, kaj oni trumpetas. Tiam Atalja disŝiris siajn vestojn, kaj ekkriis: Konspiro, konspi-
-
-ro! 15 Kaj la pastro Jehojada ordonis al la centestroj, la estroj de la
+apud la reĝo, kaj la tuta popolo de la lando ĝojas, kaj oni trumpetas. Tiam Atalja disŝiris siajn vestojn, kaj ekkriis: Konspiro, konspiro! 15 Kaj la pastro Jehojada ordonis al la centestroj, la estroj de la
 
 militistaro, kaj diris al ili: Elkonduku ŝin ekster la vicojn, kaj ĉiun,
 
@@ -10980,9 +10319,7 @@ popolo, ke ĝi estu popolo de la Eternulo; kaj inter la reĝo kaj la popolo. 18 
 
 ĝin detruis; kaj liajn altarojn kaj liajn bildojn ili tute disrompis; kaj Matanon, la pastron de Baal, ili mortigis antaŭ la altaroj. Kaj la pastro starigis oficistaron en la domo de la Eternulo. 19 Kaj li prenis la
 
-centestrojn kaj la korpogardistojn kaj la kuristojn kaj la tutan popolon de la lando, kaj ili kondukis la reĝon el la domo de la Eter-
-
-nulo, kaj ili venis per la pordego de la kuristoj en la reĝan domon;
+centestrojn kaj la korpogardistojn kaj la kuristojn kaj la tutan popolon de la lando, kaj ili kondukis la reĝon el la domo de la Eternulo, kaj ili venis per la pordego de la kuristoj en la reĝan domon;
 
 kaj li sidiĝis sur la trono de la reĝoj. 20 Kaj la tuta popolo de la lando ĝojis, kaj la urbo estis trankvila. Sed Ataljan oni mortigis per
 
@@ -11007,9 +10344,7 @@ oni alportas en la domon de la Eternulo, la monon de pasantoj, la
 
 monon, kiun oni donas laŭtakse por sia animo, la tutan monon, kiun iu donas propradezire, por enporti en la domon de la Eternulo,
 
-5 la pastroj prenu al si, ĉiu de sia konato, kaj ili rebonigu la difektojn en la domo, ĉie, kie troviĝos ia difekto. 6 Sed ĉar ĝis la dudek-
-
-tria jaro de la reĝo Jehoaŝ la pastroj ne rebonigis la difektojn en la
+5 la pastroj prenu al si, ĉiu de sia konato, kaj ili rebonigu la difektojn en la domo, ĉie, kie troviĝos ia difekto. 6 Sed ĉar ĝis la dudektria jaro de la reĝo Jehoaŝ la pastroj ne rebonigis la difektojn en la
 
 domo, 7 la reĝo Jehoaŝ alvokis la pastron Jehojada kaj la aliajn pastrojn, kaj diris al ili: Kial vi ne rebonigas la difektojn de la domo? ne prenu do de nun monon de viaj konatoj, sed donu ĝin por rebonigo de la domo. 8 Kaj la pastroj konsentis ne preni plu monon de la
 
@@ -11029,9 +10364,7 @@ la domo de la Eternulo. 11 Kaj ili donadis la kalkulitan monon en la
 
 manojn de la oficistoj laborgvidantoj en la domo de la Eternulo; kaj
 
-ĉi tiuj elspezadis ĝin por la ĉarpentistoj kaj konstruistoj, kiuj laboris en la domo de la Eternulo, 12 kaj por la masonistoj kaj la ŝton-
-
-hakistoj, kaj por aĉeti lignon kaj hakitajn ŝtonojn, por rebonigi la difektojn en la domo de la Eternulo, kaj por ĉio, kio devis esti elspe-
+ĉi tiuj elspezadis ĝin por la ĉarpentistoj kaj konstruistoj, kiuj laboris en la domo de la Eternulo, 12 kaj por la masonistoj kaj la ŝtonhakistoj, kaj por aĉeti lignon kaj hakitajn ŝtonojn, por rebonigi la difektojn en la domo de la Eternulo, kaj por ĉio, kio devis esti elspe-
 
 zata por la rebonigo de la domo. 13 Tamen oni ne faris por la domo
 
@@ -11078,9 +10411,7 @@ servantoj, frapis lin, kaj li mortis. Kaj oni enterigis lin kun liaj patroj en l
 
 1 En la dudek-tria jaro de Joaŝ, filo de Aązja, reĝo de Judujo, Jehoaąz, filo de Jehu, fariĝis reĝo super Izrael en Samario por la daŭro
 
-de dek sep jaroj. 2 Li agadis malbone antaŭ la Eternulo, kaj sekvadis la pekojn de Jerobeam, filo de Nebat, per kiuj li pekigis Izrae-
-
-lon; li ne deturnis sin de ili. 3 Kaj ekflamis la kolero de la Eternulo
+de dek sep jaroj. 2 Li agadis malbone antaŭ la Eternulo, kaj sekvadis la pekojn de Jerobeam, filo de Nebat, per kiuj li pekigis Izraelon; li ne deturnis sin de ili. 3 Kaj ekflamis la kolero de la Eternulo
 
 kontraŭ la Izraelidoj, kaj Li transdonis ilin en la manon de ˘azael,
 
@@ -11099,9 +10430,7 @@ sankta stango restis en Samario.) 7 Al Jehoaąz ne restis pli ol kvindek rajdist
 
 Sirio pereigis ilin kaj faris ilin kiel polvo piedpremata. 8 La cetera
 
-historio de Jehoaąz, kaj ĉio, kion li faris, kaj lia forto estas priskribitaj en la libro de kroniko de la reĝoj de Izrael. 9 Kaj Jehoaąz ek-
-
-dormis kun siaj patroj, kaj oni enterigis lin en Samario. Kaj anstataŭ li ekreĝis lia filo Joaŝ.
+historio de Jehoaąz, kaj ĉio, kion li faris, kaj lia forto estas priskribitaj en la libro de kroniko de la reĝoj de Izrael. 9 Kaj Jehoaąz ekdormis kun siaj patroj, kaj oni enterigis lin en Samario. Kaj anstataŭ li ekreĝis lia filo Joaŝ.
 
 10 En la tridek-sepa jaro de Joaŝ, reĝo de Judujo, Jehoaŝ, filo de
 
@@ -11132,9 +10461,7 @@ frapi kvin aŭ ses fojojn, tiam vi venkobatus la Sirianojn ĝis plena
 
 pereo; sed nun vi nur tri fojojn batos la Sirianojn.
 
-20 Eliŝa mortis, kaj oni enterigis lin. Kaj militistaroj de Moab venis en la landon en la komenco de la jaro. 21 Okazis, ke, enterigan-
-
-te iun homon, oni ekvidis la militistaron, kaj oni ĵetis la homon en
+20 Eliŝa mortis, kaj oni enterigis lin. Kaj militistaroj de Moab venis en la landon en la komenco de la jaro. 21 Okazis, ke, enterigante iun homon, oni ekvidis la militistaron, kaj oni ĵetis la homon en
 
 la tombon de Eliŝa. Kiam tiu homo tien falis kaj kuntuŝiĝis kun la
 
@@ -11184,9 +10511,7 @@ la nuna tago.
 
 8 En tiu tempo Amacja sendis senditojn al Jehoaŝ, filo de Jehoaąz, filo de Jehu, reĝo de Izrael, por diri: Venu, ni komparu niajn
 
-fortojn. 9 Tiam Jehoaŝ, reĝo de Izrael, sendis al Amacja, reĝo de Judujo, por diri: La prunelo sur Lebanon sendis al la cedro sur Leba-
-
-non, por diri: Donu vian filinon al mia filo kiel edzinon. Sed preteriris sovaĝa besto de Lebanon kaj dispremis per la piedoj la prune-
+fortojn. 9 Tiam Jehoaŝ, reĝo de Izrael, sendis al Amacja, reĝo de Judujo, por diri: La prunelo sur Lebanon sendis al la cedro sur Lebanon, por diri: Donu vian filinon al mia filo kiel edzinon. Sed preteriris sovaĝa besto de Lebanon kaj dispremis per la piedoj la prune-
 
 lon. 10 Vi venkobatis la Edomidojn, kaj via koro fieriĝis. Tenu vian
 
@@ -11217,13 +10542,9 @@ la Eternulo kaj en la trezorejoj de la reĝa domo, kaj ankaŭ garantiulojn, kaj 
 
 Jehoaŝ, filo de Jehoaąz, reĝo de Izrael, ankoraŭ dek kvin jarojn.
 
-La cetera historio de Amacja estas priskribita en la libro de kroniko de la reĝoj de Judujo. 19 Oni faris kontraŭ li konspiron en Jeru-
+La cetera historio de Amacja estas priskribita en la libro de kroniko de la reĝoj de Judujo. 19 Oni faris kontraŭ li konspiron en Jerusalem, kaj li forkuris en Lahiŝon. Sed oni sendis post li en Lahiŝon,
 
-salem, kaj li forkuris en Lahiŝon. Sed oni sendis post li en Lahiŝon,
-
-kaj tie oni lin mortigis. 20 Kaj oni venigis lin sur ĉevaloj, kaj oni enterigis lin kun liaj patroj en la urbo de David. 21 Kaj la tuta Juda po-
-
-polo prenis Azarjan, kiu havis la aĝon de dek ses jaroj, kaj faris lin
+kaj tie oni lin mortigis. 20 Kaj oni venigis lin sur ĉevaloj, kaj oni enterigis lin kun liaj patroj en la urbo de David. 21 Kaj la tuta Juda popolo prenis Azarjan, kiu havis la aĝon de dek ses jaroj, kaj faris lin
 
 reĝo anstataŭ lia patro Amacja. 22 Li prikonstruis Elaton kaj revenigis ĝin al Judujo, post kiam la reĝo ekdormis kun siaj patroj.
 
@@ -11254,9 +10575,7 @@ Izrael. Kaj anstataŭ li ekreĝis lia filo Zeąrja.
 
 ĉapitro
 
-1 En la dudek-sepa jaro de Jerobeam, reĝo de Izrael, ekreĝis Azarja, filo de Amacja, reĝo de Judujo. 2 Li havis la aĝon de dek ses ja-
-
-roj, kiam li fariĝis reĝo, kaj kvindek du jarojn li reĝis en Jerusalem.
+1 En la dudek-sepa jaro de Jerobeam, reĝo de Izrael, ekreĝis Azarja, filo de Amacja, reĝo de Judujo. 2 Li havis la aĝon de dek ses jaroj, kiam li fariĝis reĝo, kaj kvindek du jarojn li reĝis en Jerusalem.
 
 La nomo de lia patrino estis Je˛olja, el Jerusalem. 3 Li agadis bone
 
@@ -11268,9 +10587,7 @@ incensadis sur la altaĵoj. 5 La Eternulo frapis la reĝon, kaj li fariĝis
 
 lepra ĝis la tago de sia morto, kaj li loĝis en izolita domo. Kaj Jotam,
 
-filo de la reĝo, estis ĉefo de la domo kaj regis la popolon de la lando. 6 La cetera historio de Azarja, kaj ĉio, kion li faris, estas priskribitaj en la libro de kroniko de la reĝoj de Judujo. 7 Kaj Azarja ekdor-
-
-mis kun siaj patroj, kaj oni enterigis lin kun liaj patroj en la urbo de
+filo de la reĝo, estis ĉefo de la domo kaj regis la popolon de la lando. 6 La cetera historio de Azarja, kaj ĉio, kion li faris, estas priskribitaj en la libro de kroniko de la reĝoj de Judujo. 7 Kaj Azarja ekdormis kun siaj patroj, kaj oni enterigis lin kun liaj patroj en la urbo de
 
 David. Kaj anstataŭ li ekreĝis lia filo Jotam.
 
@@ -11288,14 +10605,10 @@ de la Eternulo, kiun Li diris al Jehu, nome: Viaj filoj sidos sur la trono de Iz
 
 13 ŝalum, filo de Jabeŝ, fariĝis reĝo en la tridek-naŭa jaro de Uzija, reĝo de Judujo. Kaj li reĝis unu monaton en Samario. 14 Kaj iris
 
-Menaęm, filo de Gadi, el Tirca, kaj venis en Samarion kaj frapis ŝalumon, filon de Jabeŝ, en Samario, kaj mortigis lin kaj ekreĝis an-
-
-stataŭ li. 15 La cetera historio de ŝalum, kaj lia konspiro, kiun li faris, estas priskribitaj en la libro de kroniko de la reĝoj de Izrael.
+Menaęm, filo de Gadi, el Tirca, kaj venis en Samarion kaj frapis ŝalumon, filon de Jabeŝ, en Samario, kaj mortigis lin kaj ekreĝis anstataŭ li. 15 La cetera historio de ŝalum, kaj lia konspiro, kiun li faris, estas priskribitaj en la libro de kroniko de la reĝoj de Izrael.
 
 
-Tiam Menaęm frapis Tifsa˛on, kaj ĉion, kio estis en ĝi, kaj ĝian regionon, komencante de Tirca, pro tio, ke ĝi ne malfermis al li la por-
-
-degon. Kaj li mortigis ĉiujn ĝiajn gravedulinojn, disfendinte ilin.
+Tiam Menaęm frapis Tifsa˛on, kaj ĉion, kio estis en ĝi, kaj ĝian regionon, komencante de Tirca, pro tio, ke ĝi ne malfermis al li la pordegon. Kaj li mortigis ĉiujn ĝiajn gravedulinojn, disfendinte ilin.
 
 17 En la tridek-naŭa jaro de Azarja, reĝo de Judujo, Menaęm,
 
@@ -11317,9 +10630,7 @@ la reĝoj de Izrael. 22 Menaęm ekdormis kun siaj patroj; kaj anstataŭ li ekre�
 
 23 En la kvindeka jaro de Azarja, reĝo de Judujo, Peka˛ja, filo de
 
-Menaęm, fariĝis reĝo super Izrael en Samario, kaj li reĝis du jarojn. 24 Li faradis malbonon antaŭ la okuloj de la Eternulo; li ne de-
-
-turnis sin de la pekoj de Jerobeam, filo de Nebat, per kiuj li pekigis Izraelon. 25 Kaj faris kontraŭ li konspiron Peka˛, filo de Remal-
+Menaęm, fariĝis reĝo super Izrael en Samario, kaj li reĝis du jarojn. 24 Li faradis malbonon antaŭ la okuloj de la Eternulo; li ne deturnis sin de la pekoj de Jerobeam, filo de Nebat, per kiuj li pekigis Izraelon. 25 Kaj faris kontraŭ li konspiron Peka˛, filo de Remal-
 
 ja, lia altrangulo, kaj frapis lin en Samario, en la salono de la reĝa
 
@@ -11349,9 +10660,7 @@ Uzija. 31 La cetera historio de Peka˛, kaj ĉio, kion li faris, estas priskribi
 
 Jotam, filo de Uzija, reĝo de Judujo. 33 Li havis la aĝon de dudek
 
-kvin jaroj, kiam li fariĝis reĝo, kaj dek ses jarojn li reĝis en Jerusalem. La nomo de lia patrino estis Jeruŝa, filino de Cadok. 34 Li aga-
-
-dis bone antaŭ la Eternulo; li agadis tiel same, kiel agadis lia patro
+kvin jaroj, kiam li fariĝis reĝo, kaj dek ses jarojn li reĝis en Jerusalem. La nomo de lia patrino estis Jeruŝa, filino de Cadok. 34 Li agadis bone antaŭ la Eternulo; li agadis tiel same, kiel agadis lia patro
 
 Uzija. 35 Sed la altaĵoj ne estis senfunkciigitaj; la popolo ĉiam ankoraŭ oferadis kaj incensadis sur la altaĵoj. Li konstruis la supran
 
@@ -11383,9 +10692,7 @@ de antaŭ la Izraelidoj. 4 Li oferadis kaj incensadis sur la altaĵoj kaj
 
 sur la montetoj kaj sub ĉiu verda arbo. 5 Tiam Recin, reĝo de Sirio,
 
-kaj Peka˛, filo de Remalja, reĝo de Izrael, iris milite kontraŭ Jerusalemon; ili sieĝis Aązon, sed ne povis venkopreni. 6 En tiu tem-
-
-po Recin, reĝo de Sirio, revenigis Elaton al Sirio kaj elpelis la Judojn
+kaj Peka˛, filo de Remalja, reĝo de Izrael, iris milite kontraŭ Jerusalemon; ili sieĝis Aązon, sed ne povis venkopreni. 6 En tiu tempo Recin, reĝo de Sirio, revenigis Elaton al Sirio kaj elpelis la Judojn
 
 el Elat; la Sirianoj eniris Elaton kaj ekloĝis tie ĝis la nuna tago.
 
@@ -11456,9 +10763,7 @@ lia filo ˘izkija.
 
 1 En la dek-dua jaro de Aąz, reĝo de Judujo, Hoŝea, filo de Ela,
 
-fariĝis reĝo en Samario super Izrael, kaj li reĝis naŭ jarojn. 2 Li faradis malbonon antaŭ la Eternulo, sed ne tiel, kiel la reĝoj de Izra-
-
-el, kiuj estis antaŭ li. 3 Kontraŭ lin iris ŝalmaneser, reĝo de Asirio,
+fariĝis reĝo en Samario super Izrael, kaj li reĝis naŭ jarojn. 2 Li faradis malbonon antaŭ la Eternulo, sed ne tiel, kiel la reĝoj de Izrael, kiuj estis antaŭ li. 3 Kontraŭ lin iris ŝalmaneser, reĝo de Asirio,
 
 kaj Hoŝea fariĝis lia servanto kaj donadis al li tributon. 4 Kiam la
 
@@ -11466,9 +10771,7 @@ reĝo de Asirio rimarkis ĉe Hoŝea perfidon, ĉar li sendis senditojn al
 
 So, reĝo de Egiptujo, kaj ne liveris tributon al la reĝo de Asirio, kiel
 
-ĉiujare, tiam la reĝo de Asirio kaptis lin kaj metis lin en malliberejon. 5 Kaj la reĝo de Asirio iris kontraŭ la tutan landon, venis al Sa-
-
-mario, kaj sieĝis ĝin dum tri jaroj. 6 En la naŭa jaro de Hoŝea la reĝo
+ĉiujare, tiam la reĝo de Asirio kaptis lin kaj metis lin en malliberejon. 5 Kaj la reĝo de Asirio iris kontraŭ la tutan landon, venis al Samario, kaj sieĝis ĝin dum tri jaroj. 6 En la naŭa jaro de Hoŝea la reĝo
 
 de Asirio venkoprenis Samarion, kaj transkondukis la Izraelidojn en
 
@@ -11477,9 +10780,7 @@ Asirion, kaj loĝigis ilin en ˘ala˛, kaj en ˘abor, ĉe la rivero Gozan,
 kaj en la urboj de la Medoj. 7 ĉar la Izraelidoj pekis kontraŭ la Eternulo, ilia Dio, kiu elkondukis ilin el la lando Egipta, el sub la mano
 
 
-de Faraono, reĝo de Egiptujo, kaj ili adoradis aliajn diojn, 8 kaj agadis laŭ la leĝoj de la nacioj, kiujn la Eternulo forpelis antaŭ la Izra-
-
-elidoj, kaj laŭ tio, kiel agadis la reĝoj de Izrael; 9 kaj la Izraelidoj
+de Faraono, reĝo de Egiptujo, kaj ili adoradis aliajn diojn, 8 kaj agadis laŭ la leĝoj de la nacioj, kiujn la Eternulo forpelis antaŭ la Izraelidoj, kaj laŭ tio, kiel agadis la reĝoj de Izrael; 9 kaj la Izraelidoj
 
 blasfemadis per malkonvenaj vortoj kontraŭ la Eternulo, ilia Dio,
 
@@ -11550,9 +10851,7 @@ faris ankaŭ siajn diojn, kaj starigis ilin en la domoj de la altaĵoj, kiujn ko
 
 ˘amatanoj faris Aŝiman; 31 la Avaanoj faris Nibązon kaj Tartakon;
 
-kaj la Sefarvaimanoj bruligadis siajn infanojn per fajro al Adramele˛ kaj Anamele˛, la dioj de Sefarvaim. 32 Ili timis ankaŭ la Eternu-
-
-lon, kaj starigis al si el sia mezo pastrojn por la altaĵoj, kaj tiuj servadis por ili en la domoj de la altaĵoj. 33 La Eternulon ili timis, kaj
+kaj la Sefarvaimanoj bruligadis siajn infanojn per fajro al Adramele˛ kaj Anamele˛, la dioj de Sefarvaim. 32 Ili timis ankaŭ la Eternulon, kaj starigis al si el sia mezo pastrojn por la altaĵoj, kaj tiuj servadis por ili en la domoj de la altaĵoj. 33 La Eternulon ili timis, kaj
 
 
 al siaj dioj ili servis, laŭ la moro de tiuj popoloj, el kiuj oni transkondukis ilin. 34 is la nuna tempo ili agas laŭ la moroj antikvaj: ili ne
@@ -11563,9 +10862,7 @@ la instruo kaj ordono, kiujn la Eternulo donis al la filoj de Jakob, al
 
 kiu Li donis la nomon Izrael, 35 kun kiuj la Eternulo faris interligon
 
-kaj ordonis al ili, dirante: Ne timu aliajn diojn, ne adorkliniĝu antaŭ ili, ne servu al ili, kaj ne faru al ili oferojn; 36 sed nur la Eternulon, kiu elkondukis vin el la lando Egipta per granda forto kaj eten-
-
-dita brako, Lin timu, antaŭ Li adorkliniĝu, kaj al Li faru oferojn;
+kaj ordonis al ili, dirante: Ne timu aliajn diojn, ne adorkliniĝu antaŭ ili, ne servu al ili, kaj ne faru al ili oferojn; 36 sed nur la Eternulon, kiu elkondukis vin el la lando Egipta per granda forto kaj etendita brako, Lin timu, antaŭ Li adorkliniĝu, kaj al Li faru oferojn;
 
 kaj la leĝojn kaj la decidojn kaj la instruon kaj la ordonojn, kiujn Li
 
@@ -11583,9 +10880,7 @@ sed ankaŭ al siaj idoloj ili servis, ankaŭ iliaj infanoj kaj la infanoj de ili
 
 ĉapitro
 
-1 En la tria jaro de Hoŝea, filo de Ela, reĝo de Izrael, ekreĝis ˘izkija, filo de Aąz, reĝo de Judujo. 2 Li havis la aĝon de dudek kvin ja-
-
-roj, kiam li fariĝis reĝo, kaj dudek naŭ jarojn li reĝis en Jerusalem.
+1 En la tria jaro de Hoŝea, filo de Ela, reĝo de Izrael, ekreĝis ˘izkija, filo de Aąz, reĝo de Judujo. 2 Li havis la aĝon de dudek kvin jaroj, kiam li fariĝis reĝo, kaj dudek naŭ jarojn li reĝis en Jerusalem.
 
 La nomo de lia patrino estis Abi, filino de Zeąrja. 3 Li agadis bone
 
@@ -11647,9 +10942,7 @@ de ˘ilkija, la palacestro, kaj ŝebna, la skribisto, kaj Joa˛, filo de
 
 Asaf, la kronikisto. 19 Kaj Rabŝake diris al ili: Diru al ˘izkija: Tiele
 
-diras la granda reĝo, la reĝo de Asirio: Kio estas la fido, kiun vi fidas? 20 Vi diris nur buŝan babiladon; por milito oni bezonas konsi-
-
-lon kaj forton. Nun kiun vi fidas, ke vi ribelis kontraŭ mi? 21 Jen vi
+diras la granda reĝo, la reĝo de Asirio: Kio estas la fido, kiun vi fidas? 20 Vi diris nur buŝan babiladon; por milito oni bezonas konsilon kaj forton. Nun kiun vi fidas, ke vi ribelis kontraŭ mi? 21 Jen vi
 
 fidas la apogon de Egiptujo, tiu kano rompita, kiu, se iu sin apogas
 
@@ -11661,9 +10954,7 @@ de Egiptujo, por ĉiuj, kiuj fidas lin. 22 Eble vi diros al mi: La Eternulon, ni
 
 adorkliniĝu en Jerusalem. 23 Nun provu konkuri kun mia sinjoro, la
 
-reĝo de Asirio; mi donos al vi du mil ĉevalojn—ĉu vi povas trovi rajdantojn por ili? 24 Kiel vi povas forigi estron, unu el la plej mal-
-
-grandaj servantoj de mia sinjoro, kaj fidi Egiptujon pro la ĉaroj kaj
+reĝo de Asirio; mi donos al vi du mil ĉevalojn—ĉu vi povas trovi rajdantojn por ili? 24 Kiel vi povas forigi estron, unu el la plej malgrandaj servantoj de mia sinjoro, kaj fidi Egiptujon pro la ĉaroj kaj
 
 rajdistoj? 25 Cetere, ĉu sen la volo de la Eternulo mi iris kontraŭ ĉi
 
@@ -11721,9 +11012,7 @@ kaj ŝebna, la skribisto, kaj Joa˛, filo de Asaf, la kronikisto, venis al
 
 ĉapitro
 
-1 Kiam la reĝo ˘izkija tion aŭdis, li disŝiris siajn vestojn kaj ĉirkaŭkovris sin per sako, kaj iris en la domon de la Eternulo. 2 Kaj li sen-
-
-dis Eljakimon, la palacestron, kaj ŝebnan, la skribiston, kaj la plejaĝulojn el la pastroj, ĉirkaŭkovritajn per sakoj, al la profeto Jesaja,
+1 Kiam la reĝo ˘izkija tion aŭdis, li disŝiris siajn vestojn kaj ĉirkaŭkovris sin per sako, kaj iris en la domon de la Eternulo. 2 Kaj li sendis Eljakimon, la palacestron, kaj ŝebnan, la skribiston, kaj la plejaĝulojn el la pastroj, ĉirkaŭkovritajn per sakoj, al la profeto Jesaja,
 
 filo de Amoc. 3 Kaj ili diris al li: Tiele diras ˘izkija: ĉi tiu tago estas tago de malfeliĉo, de puno, kaj de malhonoro; ĉar infanoj atingis la
 
@@ -11733,9 +11022,7 @@ Eternulo, via Dio, ĉiujn vortojn de Rabŝake, kiun sendis la reĝo de
 
 Asirio, lia sinjoro, por blasfemi la vivantan Dion, kaj punos pro la
 
-vortoj, kiujn aŭdis la Eternulo, via Dio. Levu do preĝon por la restintoj, kiuj ankoraŭ ekzistas. 5 Kaj la servantoj de la reĝo ˘izkija ve-
-
-nis al Jesaja. 6 Kaj Jesaja diris al ili: Tiele parolu al via sinjoro: Tiele diras la Eternulo: Ne timu la vortojn, kiujn vi aŭdis kaj per kiuj blasfemis Min la servantoj de la reĝo de Asirio. 7 Jen Mi metos en lin
+vortoj, kiujn aŭdis la Eternulo, via Dio. Levu do preĝon por la restintoj, kiuj ankoraŭ ekzistas. 5 Kaj la servantoj de la reĝo ˘izkija venis al Jesaja. 6 Kaj Jesaja diris al ili: Tiele parolu al via sinjoro: Tiele diras la Eternulo: Ne timu la vortojn, kiujn vi aŭdis kaj per kiuj blasfemis Min la servantoj de la reĝo de Asirio. 7 Jen Mi metos en lin
 
 spiriton, ke, aŭdinte sciigon, li reiros en sian landon, kaj Mi faligos
 
@@ -11787,17 +11074,11 @@ reĝo de Asirio, Mi aŭdis. 21 Jen estas tio, kion diris pri li la Eternulo: Mal
 
 vi la kapon la filino de Jerusalem. 22 Kiun vi blasfemis kaj insultis?
 
-kaj kontraŭ kiun vi laŭtigis voĉon kaj alte levis viajn okulojn? Kontraŭ la Sanktulon de Izrael! 23 Per viaj servantoj vi blasfemis la Sinj-
+kaj kontraŭ kiun vi laŭtigis voĉon kaj alte levis viajn okulojn? Kontraŭ la Sanktulon de Izrael! 23 Per viaj servantoj vi blasfemis la Sinjoron, kaj vi diris: Kun mia multo da ĉaroj mi supreniris sur la supron de montoj, sur la randon de Lebanon, kaj mi dehakis ĝiajn al-
 
-oron, kaj vi diris: Kun mia multo da ĉaroj mi supreniris sur la supron de montoj, sur la randon de Lebanon, kaj mi dehakis ĝiajn al-
+tajn cedrojn, ĝiajn plej bonajn cipresojn, kaj mi atingis ĝian plej altan pinton, ĝian ĝardensimilan arbaron. 24 Mi fosis kaj trinkis fremdan akvon, kaj mi sekigos per la plandoj de miaj piedoj ĉiujn riverojn de Egiptujo. 25 ĉu vi ne aŭdis, ke Mi jam delonge tion decidis,
 
-tajn cedrojn, ĝiajn plej bonajn cipresojn, kaj mi atingis ĝian plej altan pinton, ĝian ĝardensimilan arbaron. 24 Mi fosis kaj trinkis frem-
-
-dan akvon, kaj mi sekigos per la plandoj de miaj piedoj ĉiujn riverojn de Egiptujo. 25 ĉu vi ne aŭdis, ke Mi jam delonge tion decidis,
-
-de tempo antikva tion destinis? nun Mi tion plenumis, ke la fortikigitaj urboj fariĝis amaso da ruinŝtonoj. 26 Kaj iliaj loĝantoj senfor-
-
-tigitaj ektremis kaj kovriĝis per honto; ili fariĝis kiel herbo de kampo, kiel malgrava verdaĵo, kiel musko sur tegmentoj, kaj kiel sun-
+de tempo antikva tion destinis? nun Mi tion plenumis, ke la fortikigitaj urboj fariĝis amaso da ruinŝtonoj. 26 Kaj iliaj loĝantoj senfortigitaj ektremis kaj kovriĝis per honto; ili fariĝis kiel herbo de kampo, kiel malgrava verdaĵo, kiel musko sur tegmentoj, kaj kiel sun-
 
 bruligita greno antaŭ la spikiĝo. 27 Sed vian sidon kaj vian eliron kaj
 
@@ -11807,9 +11088,7 @@ vi koleris kontraŭ Mi kaj via aroganteco venis al Miaj oreloj, Mi metos Mian ri
 
 buŝon, kaj Mi reirigos vin per la sama vojo, per kiu vi venis. 29 Kaj
 
-jen estas por vi la pruvosigno: vi manĝos en ĉi tiu jaro grenon memsemiĝintan, en la dua jaro grenon sovaĝan, sed en la tria jaro vi se-
-
-mos kaj rikoltos kaj plantos vinberĝardenojn kaj manĝos iliajn fruktojn. 30 Kaj la restaĵo de la domo de Jehuda denove enradikiĝos mal-
+jen estas por vi la pruvosigno: vi manĝos en ĉi tiu jaro grenon memsemiĝintan, en la dua jaro grenon sovaĝan, sed en la tria jaro vi semos kaj rikoltos kaj plantos vinberĝardenojn kaj manĝos iliajn fruktojn. 30 Kaj la restaĵo de la domo de Jehuda denove enradikiĝos mal-
 
 supre kaj donos fruktojn supre. 31 ĉar el Jerusalem devenos restaĵo,
 
@@ -11853,15 +11132,11 @@ en la tria tago vi iros en la domon de la Eternulo. 6 Kaj Mi aldonos
 
 al via vivo dek kvin jarojn; kaj kontraŭ la mano de la reĝo de Asirio Mi savos vin kaj ĉi tiun urbon, kaj Mi defendos ĉi tiun urbon pro
 
-Mi kaj pro Mia servanto David. 7 Kaj Jesaja diris: Oni alportu dispremitan figon. Kaj oni alportis kaj metis sur la ŝvelaĵon, kaj li re-
-
-saniĝis. 8 Kaj ˘izkija diris al Jesaja: Kia estas la signo, ke la Eternulo min resanigos kaj mi iros en la tria tago en la domon de la Eternulo? 9 Jesaja respondis: Tio estos por vi la pruvosigno de la Eternulo, ke la Eternulo plenumos tion, kion Li diris: ĉu la hormontra om-
+Mi kaj pro Mia servanto David. 7 Kaj Jesaja diris: Oni alportu dispremitan figon. Kaj oni alportis kaj metis sur la ŝvelaĵon, kaj li resaniĝis. 8 Kaj ˘izkija diris al Jesaja: Kia estas la signo, ke la Eternulo min resanigos kaj mi iros en la tria tago en la domon de la Eternulo? 9 Jesaja respondis: Tio estos por vi la pruvosigno de la Eternulo, ke la Eternulo plenumos tion, kion Li diris: ĉu la hormontra om-
 
 bro iru antaŭen je dek gradoj, aŭ ĉu ĝi iru returne je dek gradoj?
 
-Kaj ˘izkija diris: Facile estas por la ombro iri antaŭen je dek gradoj; ne, la ombro iru returne je dek gradoj. 11 Tiam la profeto Jesa-
-
-ja vokis al la Eternulo, kaj Li retiris la hormontran ombron malantaŭen je dek gradoj sur la hormontrilo de Aąz, sur kiu ĝi malsupri-
+Kaj ˘izkija diris: Facile estas por la ombro iri antaŭen je dek gradoj; ne, la ombro iru returne je dek gradoj. 11 Tiam la profeto Jesaja vokis al la Eternulo, kaj Li retiris la hormontran ombron malantaŭen je dek gradoj sur la hormontrilo de Aąz, sur kiu ĝi malsupri-
 
 ĝis.
 
@@ -11871,9 +11146,7 @@ sendis leterojn kaj donacojn al ˘izkija; ĉar li aŭdis, ke ˘izkija estis
 
 malsana. 13 Kaj ˘izkija elaŭdis ilin, kaj montris al ili sian tutan trezorejon, la arĝenton kaj la oron kaj la aromaĵojn kaj la karan oleon
 
-kaj sian armilejon, kaj ĉion, kio troviĝis en liaj trezorejoj; estis nenio, kion ˘izkija ne montrus al ili en sia domo kaj en sia tuta po-
-
-sedaĵo. 14 Kaj venis la profeto Jesaja al la reĝo ˘izkija, kaj diris al li: Kion parolis tiuj homoj? kaj de kie ili venis al vi? Kaj ˘izkija diris:
+kaj sian armilejon, kaj ĉion, kio troviĝis en liaj trezorejoj; estis nenio, kion ˘izkija ne montrus al ili en sia domo kaj en sia tuta posedaĵo. 14 Kaj venis la profeto Jesaja al la reĝo ˘izkija, kaj diris al li: Kion parolis tiuj homoj? kaj de kie ili venis al vi? Kaj ˘izkija diris:
 
 El lando malproksima ili venis, el Babel. 15 Kaj li diris: Kion ili vidis en via domo? Kaj ˘izkija respondis: ĉion, kio estas en mia domo,
 
@@ -11887,9 +11160,7 @@ patroj ĝis la nuna tago, estos forportata en Babelon; nenio restos,
 
 diras la Eternulo. 18 Kaj el viaj filoj, kiuj devenos de vi, kiujn vi nas-kigos, oni prenos; kaj ili estos korteganoj en la palaco de la reĝo de
 
-Babel. 19 Kaj ˘izkija diris al Jesaja: Bona estas la vorto de la Eternulo, kiun vi diris. Kaj li diris plue: Estu nur paco kaj vero en mia tem-
-
-po. 20 La cetera historio de ˘izkija, kaj lia tuta forto, kaj kiel li faris la lageton kaj la akvotubon kaj enkondukis la akvon en la urbon, ĉio
+Babel. 19 Kaj ˘izkija diris al Jesaja: Bona estas la vorto de la Eternulo, kiun vi diris. Kaj li diris plue: Estu nur paco kaj vero en mia tempo. 20 La cetera historio de ˘izkija, kaj lia tuta forto, kaj kiel li faris la lageton kaj la akvotubon kaj enkondukis la akvon en la urbon, ĉio
 
 estas priskribita en la libro de kroniko de la reĝoj de Judujo. 21 Kaj
 
@@ -11951,9 +11222,7 @@ Aąb, kaj Mi elviŝos Jerusalemon tiel, kiel oni elviŝas pladon, elviŝos
 
 kaj renversos. 14 Kaj Mi forpuŝos la restaĵon de Mia heredaĵo, kaj Mi
 
-transdonos ilin en la manojn de iliaj malamikoj, kaj ili fariĝos kaptaĵo kaj rabaĵo por ĉiuj siaj malamikoj; 15 pro tio, ke ili faradis mal-
-
-bonon antaŭ Miaj okuloj kaj incitadis Min, de post la tago, kiam iliaj
+transdonos ilin en la manojn de iliaj malamikoj, kaj ili fariĝos kaptaĵo kaj rabaĵo por ĉiuj siaj malamikoj; 15 pro tio, ke ili faradis malbonon antaŭ Miaj okuloj kaj incitadis Min, de post la tago, kiam iliaj
 
 patroj eliris el Egiptujo, ĝis la nuna tago. 16 Ankaŭ da senkulpa sango Manase elverŝis tre multe, ĝis li plenigis Jerusalemon de unu
 
@@ -11969,17 +11238,13 @@ domo, en la ĝardeno de Uza. Kaj anstataŭ li ekreĝis lia filo Amon.
 
 19 La aĝon de dudek du jaroj havis Amon, kiam li fariĝis reĝo, kaj
 
-du jarojn li reĝis en Jerusalem. La nomo de lia patrino estis Meŝulemet, filino de ˘aruc, el Jotba. 20 Li agadis malbone antaŭ la Eter-
-
-nulo, kiel agadis lia patro Manase. 21 Li iradis laŭ tute la sama vojo,
+du jarojn li reĝis en Jerusalem. La nomo de lia patrino estis Meŝulemet, filino de ˘aruc, el Jotba. 20 Li agadis malbone antaŭ la Eternulo, kiel agadis lia patro Manase. 21 Li iradis laŭ tute la sama vojo,
 
 laŭ kiu iradis lia patro, kaj li servadis al la idoloj, al kiuj servadis lia patro, kaj adorkliniĝadis antaŭ ili. 22 Li forlasis la Eternulon, Dion
 
 de liaj patroj, kaj ne iradis laŭ la vojo de la Eternulo. 23 Kaj la servantoj de Amon konspiris kontraŭ li, kaj mortigis la reĝon en lia
 
-domo. 24 Sed la popolo de la lando mortigis ĉiujn, kiuj faris konspiron kontraŭ la reĝo Amon; kaj la popolo de la lando faris reĝo an-
-
-stataŭ li lian filon Joŝija. 25 La cetera historio de Amon, kion li faris, estas priskribita en la libro de kroniko de la reĝoj de Judujo.
+domo. 24 Sed la popolo de la lando mortigis ĉiujn, kiuj faris konspiron kontraŭ la reĝo Amon; kaj la popolo de la lando faris reĝo anstataŭ li lian filon Joŝija. 25 La cetera historio de Amon, kion li faris, estas priskribita en la libro de kroniko de la reĝoj de Judujo.
 
 Kaj oni enterigis lin en lia tombo, en la ĝardeno de Uza. Kaj anstataŭ li ekreĝis lia filo Joŝija.
 
@@ -12006,15 +11271,11 @@ kiu estis alportita en la domon de la Eternulo kaj kiun kolektis de
 
 la popolo la pordogardistoj, 5 kaj oni transdonu ĝin en la manojn
 
-de la laborplenumantoj, kiuj havis komision en la domo de la Eternulo, por ke ĉi tiuj donu ĝin al la laborantoj en la domo de la Eter-
-
-nulo, por rebonigi la difektojn en la domo, 6 al la ĉarpentistoj kaj
+de la laborplenumantoj, kiuj havis komision en la domo de la Eternulo, por ke ĉi tiuj donu ĝin al la laborantoj en la domo de la Eternulo, por rebonigi la difektojn en la domo, 6 al la ĉarpentistoj kaj
 
 konstruistoj kaj masonistoj, kaj por aĉeti lignon kaj ĉirkaŭhakitajn
 
-ŝtonojn por la rebonigo de la domo; 7 sed oni ne postulu de ili kalkulan raporton pri la mono, transdonita en iliajn manojn, ĉar ili de-
-
-vas labori konfidate. 8 Kaj la ĉefpastro ˘ilkija diris al la skribisto ŝafan: Libron de la instruo mi trovis en la domo de la Eternulo. Kaj
+ŝtonojn por la rebonigo de la domo; 7 sed oni ne postulu de ili kalkulan raporton pri la mono, transdonita en iliajn manojn, ĉar ili devas labori konfidate. 8 Kaj la ĉefpastro ˘ilkija diris al la skribisto ŝafan: Libron de la instruo mi trovis en la domo de la Eternulo. Kaj
 
 ˘ilkija donis la libron al ŝafan, kaj li ĝin legis. 9 Kaj la skribisto ŝafan venis al la reĝo kaj alportis al la reĝo respondon, kaj diris: Viaj
 
@@ -12028,9 +11289,7 @@ pastro ˘ilkija. Kaj ŝafan legis ĝin antaŭ la reĝo. 11 Kiam la reĝo aŭdis 
 
 al A˛bor, filo de Miąja, kaj al la skribisto ŝafan, kaj al Asaja, servanto de la reĝo, dirante: 13 Iru, demandu la Eternulon por mi kaj
 
-por la popolo kaj por la tuta Judujo koncerne la vortojn de tiu trovita libro; ĉar granda estas la kolero de la Eternulo, ekflaminta kon-
-
-traŭ ni pro tio, ke niaj patroj ne obeis la vortojn de tiu libro, por plenumi ĉion, kio estas skribita por ni. 14 Kaj iris la pastro ˘ilkija kaj
+por la popolo kaj por la tuta Judujo koncerne la vortojn de tiu trovita libro; ĉar granda estas la kolero de la Eternulo, ekflaminta kontraŭ ni pro tio, ke niaj patroj ne obeis la vortojn de tiu libro, por plenumi ĉion, kio estas skribita por ni. 14 Kaj iris la pastro ˘ilkija kaj
 
 A˛ikam kaj A˛bor kaj ŝafan kaj Asaja al la profetino ˘ulda, edzino de ŝalum, filo de Tikva, filo de ˘arąs, la vestogardisto (ŝi loĝis
 
@@ -12038,9 +11297,7 @@ en Jerusalem, en la dua parto); kaj ili parolis kun ŝi. 15 Kaj ŝi diris al ili
 
 sur ĉi tiun lokon kaj sur ĝiajn loĝantojn, ĉiujn vortojn de la libro,
 
-kiun legis la reĝo de Judujo. 17 Pro tio, ke ili Min forlasis kaj incensis al aliaj dioj, kolerigante Min per ĉiuj faroj de siaj manoj, ekfla-
-
-mis Mia kolero kontraŭ ĉi tiu loko kaj ne estingiĝos. 18 Sed koncerne
+kiun legis la reĝo de Judujo. 17 Pro tio, ke ili Min forlasis kaj incensis al aliaj dioj, kolerigante Min per ĉiuj faroj de siaj manoj, ekflamis Mia kolero kontraŭ ĉi tiu loko kaj ne estingiĝos. 18 Sed koncerne
 
 la reĝon de Judujo, kiu sendis vin, por demandi la Eternulon, diru
 
@@ -12082,17 +11339,13 @@ de la ĉielo; kaj oni forbruligis ilin ekster Jerusalem sur la kampo
 
 Kidron, kaj oni forportis ilian cindron en Bet-Elon. 5 Kaj li forigis la
 
-idolpastrojn, kiujn starigis la reĝoj de Judujo, por incensi sur la altaĵoj en la urboj de Judujo kaj en la ĉirkaŭaĵo de Jerusalem, kaj ti-
-
-ujn, kiuj incensadis al Baal, al la suno, al la luno, al la stelaroj, kaj al la tuta armeo de la ĉielo. 6 Kaj li elportigis la sanktan stangon el
+idolpastrojn, kiujn starigis la reĝoj de Judujo, por incensi sur la altaĵoj en la urboj de Judujo kaj en la ĉirkaŭaĵo de Jerusalem, kaj tiujn, kiuj incensadis al Baal, al la suno, al la luno, al la stelaroj, kaj al la tuta armeo de la ĉielo. 6 Kaj li elportigis la sanktan stangon el
 
 la domo de la Eternulo ekster Jerusalemon al la torento Kidron; kaj
 
 oni forbruligis ĝin ĉe la torento Kidron kaj disfrotis ĝin ĝis cindreco, kaj oni ĵetis la cindron sur la tombejon de la simpla popolo. 7 Kaj
 
-li detruis la domojn de malĉastistoj, kiuj estis ĉe la domo de la Eternulo kaj en kiuj la virinoj teksadis tendojn por Aŝtar. 8 Kaj li veni-
-
-gis ĉiujn pastrojn el la urboj de Judujo, kaj malpurigis la altaĵojn, sur kiuj la pastroj incensadis, de Geba ĝis Beer-ŝeba; kaj li detruis la
+li detruis la domojn de malĉastistoj, kiuj estis ĉe la domo de la Eternulo kaj en kiuj la virinoj teksadis tendojn por Aŝtar. 8 Kaj li venigis ĉiujn pastrojn el la urboj de Judujo, kaj malpurigis la altaĵojn, sur kiuj la pastroj incensadis, de Geba ĝis Beer-ŝeba; kaj li detruis la
 
 altaĵojn ĉe la pordegoj; tiun, kiu estis antaŭ la pordego de la urbestro Josuo, kaj tiun, kiu estis maldekstre ĉe la enirado en la urbon.
 
@@ -12117,9 +11370,7 @@ la reĝo detruis, kaj li kuris de tie kaj ĵetis ilian cindron en la torenton Ki
 
 de la monto de pereo, kaj kiujn aranĝis Salomono, reĝo de Izrael,
 
-por Aŝtar, abomenindaĵo de la Cidonanoj, kaj por Kemoŝ, abomenindaĵo de la Moabidoj, kaj por Milkom, abomenindaĵo de la Amo-
-
-nidoj, la reĝo malpurigis. 14 Kaj li disrompis la statuojn kaj dehakis
+por Aŝtar, abomenindaĵo de la Cidonanoj, kaj por Kemoŝ, abomenindaĵo de la Moabidoj, kaj por Milkom, abomenindaĵo de la Amonidoj, la reĝo malpurigis. 14 Kaj li disrompis la statuojn kaj dehakis
 
 la sanktajn stangojn, kaj plenigis ilian lokon per ostoj de homoj.
 
@@ -12133,9 +11384,7 @@ ostojn el la tomboj kaj forbruligis ilin sur la altaro kaj malpurigis
 
 ĝin, konforme al la vorto de la Eternulo, kiun proklamis tiu homo
 
-de Dio, kiu antaŭdiris tiun fariĝon. 17 Kaj li diris: Kio estas tiu monumento, kiun mi vidas? Kaj la loĝantoj de la urbo diris al li: Tio es-
-
-tas la tombo de la homo de Dio, kiu venis el Judujo, kaj antaŭdiris
+de Dio, kiu antaŭdiris tiun fariĝon. 17 Kaj li diris: Kio estas tiu monumento, kiun mi vidas? Kaj la loĝantoj de la urbo diris al li: Tio estas la tombo de la homo de Dio, kiu venis el Judujo, kaj antaŭdiris
 
 tiujn farojn, kiujn vi faris koncerne la altaron de Bet-El. 18 Kaj li
 
@@ -12154,9 +11403,7 @@ juĝadis Izraelon, kaj en la tuta tempo de la reĝoj de Izrael kaj de la
 
 reĝoj de Judujo; 23 nur en la dek-oka jaro de la reĝo Joŝija estis farita tiu Pasko al la Eternulo en Jerusalem. 24 Kaj la aŭguristojn kaj
 
-la sorĉistojn kaj la domajn diojn kaj la idolojn kaj ĉiujn abomenindaĵojn, kiuj montriĝis en la Juda lando kaj en Jerusalem, Joŝija ek-
-
-stermis, por plenumi la vortojn de la instruo, skribitajn en la libro,
+la sorĉistojn kaj la domajn diojn kaj la idolojn kaj ĉiujn abomenindaĵojn, kiuj montriĝis en la Juda lando kaj en Jerusalem, Joŝija ekstermis, por plenumi la vortojn de la instruo, skribitajn en la libro,
 
 kiun la pastro ˘ilkija trovis en la domo de la Eternulo. 25 Ne estis
 
@@ -12168,9 +11415,7 @@ instruo de Moseo; kaj post li ne aperis simila al li. 26 Tamen la Eternulo ne de
 
 kolero ekflamis kontraŭ Judujo pro ĉiuj incitoj, per kiuj incitis Lin
 
-Manase. 27 Kaj la Eternulo diris: Ankaŭ Judujon Mi forigos de antaŭ Mia vizaĝo, kiel Mi forigis Izraelon, kaj Mi forpuŝos ĉi tiun ur-
-
-bon, kiun Mi elektis, Jerusalemon, kaj la domon, pri kiu Mi diris, ke
+Manase. 27 Kaj la Eternulo diris: Ankaŭ Judujon Mi forigos de antaŭ Mia vizaĝo, kiel Mi forigis Izraelon, kaj Mi forpuŝos ĉi tiun urbon, kiun Mi elektis, Jerusalemon, kaj la domon, pri kiu Mi diris, ke
 
 Mia nomo tie estos. 28 La cetera historio de Joŝija, kaj ĉio, kion li
 
@@ -12178,9 +11423,7 @@ faris, estas priskribitaj en la libro de kroniko de la reĝoj de Judujo.
 
 29 En lia tempo Faraono Ne˛o, reĝo de Egiptujo, iris kontraŭ la reĝon de Asirio al la rivero Eŭfrato. La reĝo Joŝija iris renkonte al li,
 
-kaj ĉi tiu mortigis lin en Megido, kiam li ekvidis lin. 30 Kaj liaj servantoj forveturigis lin mortintan el Megido kaj venigis lin en Jeru-
-
-salemon kaj enterigis lin en lia tombo. Kaj la popolo de la lando
+kaj ĉi tiu mortigis lin en Megido, kiam li ekvidis lin. 30 Kaj liaj servantoj forveturigis lin mortintan el Megido kaj venigis lin en Jerusalemon kaj enterigis lin en lia tombo. Kaj la popolo de la lando
 
 prenis Jehoaązon, filon de Joŝija, kaj sanktoleis lin kaj faris lin reĝo
 
@@ -12192,9 +11435,7 @@ kaj tri monatojn li reĝis en Jerusalem. La nomo de lia patrino estis
 
 ˘amutal, filino de Jeremia, el Libna. 32 Li agadis malbone antaŭ la
 
-Eternulo, tiel same kiel agadis liaj patroj. 33 Kaj Faraono Ne˛o malliberigis lin en Ribla en la lando ˘amat, por ke li ne reĝu en Jeru-
-
-salem, kaj li metis sur la landon monpunon de cent kikaroj da arĝento kaj unu kikaro da oro. 34 Kaj Faraono Ne˛o ekreĝigis Eljaki-
+Eternulo, tiel same kiel agadis liaj patroj. 33 Kaj Faraono Ne˛o malliberigis lin en Ribla en la lando ˘amat, por ke li ne reĝu en Jerusalem, kaj li metis sur la landon monpunon de cent kikaroj da arĝento kaj unu kikaro da oro. 34 Kaj Faraono Ne˛o ekreĝigis Eljaki-
 
 mon, filon de Joŝija, anstataŭ lia patro Joŝija, kaj ŝanĝis lian nomon
 
@@ -12210,9 +11451,7 @@ popolo de la lando, por doni al Faraono Ne˛o.
 
 36 La aĝon de dudek kvin jaroj havis Jehojakim, kiam li fariĝis
 
-reĝo, kaj dek unu jarojn li reĝis en Jerusalem. La nomo de lia patrino estis Zebuda, filino de Pedaja, el Ruma. 37 Li agadis malbone an-
-
-taŭ la Eternulo, tiel same, kiel agadis liaj patroj.
+reĝo, kaj dek unu jarojn li reĝis en Jerusalem. La nomo de lia patrino estis Zebuda, filino de Pedaja, el Ruma. 37 Li agadis malbone antaŭ la Eternulo, tiel same, kiel agadis liaj patroj.
 
 ĉapitro
 
@@ -12261,9 +11500,7 @@ de la domo de la Eternulo kaj la trezorojn de la reĝa domo, kaj li
 
 disrompis ĉiujn orajn vazojn, kiujn Salomono, reĝo de Izrael, faris
 
-en la templo de la Eternulo, kiel diris la Eternulo. 14 Kaj li forkondukis ĉiujn Jerusalemanojn, ĉiujn eminentulojn, ĉiujn fortajn militi-
-
-stojn— dek mil estis forkondukitaj—kaj ĉiujn artistojn kaj ĉiujn forĝistojn; restis neniu krom la malriĉa popolo de la lando. 15 Kaj li
+en la templo de la Eternulo, kiel diris la Eternulo. 14 Kaj li forkondukis ĉiujn Jerusalemanojn, ĉiujn eminentulojn, ĉiujn fortajn militistojn— dek mil estis forkondukitaj—kaj ĉiujn artistojn kaj ĉiujn forĝistojn; restis neniu krom la malriĉa popolo de la lando. 15 Kaj li
 
 forkondukis Jehoja˛inon en Babelon; kaj la patrinon de la reĝo kaj
 
@@ -12304,9 +11541,7 @@ la malsato tiel fortiĝis en la urbo, ke la popolo de la lando ne havis
 
 panon, 4 tiam oni faris enrompon en la urbon; kaj ĉiuj militistoj forkuris en la nokto laŭ la vojo de la pordego inter la du muregoj apud
 
-la ĝardeno de la reĝo, kaj foriris laŭ la vojo al la stepo. Kaj la ˘aldeoj staris ĉirkaŭ la urbo. 5 Kaj la militistaro de la ˘aldeoj postku-
-
-ris la reĝon kaj kuratingis lin sur la stepo de Jeri˛o, kaj lia tuta militistaro diskuris for de li. 6 Kaj ili kaptis la reĝon kaj forkondukis lin al la reĝo de Babel en Riblan, kaj oni faris pri li juĝon. 7 La filojn de Cidkija oni buĉis antaŭ liaj okuloj, kaj al Cidkija oni blindigis liajn
+la ĝardeno de la reĝo, kaj foriris laŭ la vojo al la stepo. Kaj la ˘aldeoj staris ĉirkaŭ la urbo. 5 Kaj la militistaro de la ˘aldeoj postkuris la reĝon kaj kuratingis lin sur la stepo de Jeri˛o, kaj lia tuta militistaro diskuris for de li. 6 Kaj ili kaptis la reĝon kaj forkondukis lin al la reĝo de Babel en Riblan, kaj oni faris pri li juĝon. 7 La filojn de Cidkija oni buĉis antaŭ liaj okuloj, kaj al Cidkija oni blindigis liajn
 
 okulojn, kaj oni ligis lin per kupraj katenoj kaj forkondukis lin en
 
@@ -12326,9 +11561,7 @@ de la korpogardistoj. 11 La ceteran popolon, kiu restis en la urbo, kaj
 
 la transkurintojn, kiuj transkuris al la reĝo de Babel, kaj la ceteran
 
-popolamason forkondukis Nebuzaradan, la estro de la korpogardistoj. 12 Sed iom el la malriĉuloj de la lando la estro de la korpogardi-
-
-stoj restigis, ke ili estu vinberistoj kaj terkultivistoj. 13 La kuprajn
+popolamason forkondukis Nebuzaradan, la estro de la korpogardistoj. 12 Sed iom el la malriĉuloj de la lando la estro de la korpogardistoj restigis, ke ili estu vinberistoj kaj terkultivistoj. 13 La kuprajn
 
 kolonojn, kiuj estis en la domo de la Eternulo, kaj la bazaĵojn kaj la
 
@@ -12359,9 +11592,7 @@ kvin virojn el la adjutantoj de la reĝo, kiuj troviĝis en la urbo, kaj la skri
 
 troviĝis en la urbo. 20 Ilin prenis Nebuzaradan, la estro de la korpogardistoj, kaj forkondukis al la reĝo de Babel en Riblan. 21 Kaj la
 
-reĝo de Babel frapis ilin kaj mortigis ilin en Ribla, en la lando ˘amat. Tiamaniere Jehuda estis elhejmigita el sia lando. 22 Super la po-
-
-polo, kiu restis en la Juda lando kaj kiun restigis Nebukadnecar,
+reĝo de Babel frapis ilin kaj mortigis ilin en Ribla, en la lando ˘amat. Tiamaniere Jehuda estis elhejmigita el sia lando. 22 Super la popolo, kiu restis en la Juda lando kaj kiun restigis Nebukadnecar,
 
 reĝo de Babel, li estrigis super ili Gedaljan, filon de A˛ikam, filo de
 
@@ -12378,9 +11609,7 @@ homoj. 24 Kaj Gedalja ĵuris al ili kaj al iliaj homoj, kaj diris al ili: Ne tim
 
 de Babel, kaj estos al vi bone. 25 Sed en la sepa monato venis Iŝmael,
 
-filo de Netanja, filo de Eliŝama, el la reĝa idaro, kune kun dek viroj, kaj ili frapis Gedaljan, kaj li mortis, ankaŭ la Judojn kaj la ˘al-
-
-deojn, kiuj estis kun li en Micpa. 26 Tiam leviĝis la tuta popolo, de
+filo de Netanja, filo de Eliŝama, el la reĝa idaro, kune kun dek viroj, kaj ili frapis Gedaljan, kaj li mortis, ankaŭ la Judojn kaj la ˘aldeojn, kiuj estis kun li en Micpa. 26 Tiam leviĝis la tuta popolo, de
 
 la malgrandaj ĝis la grandaj, kaj ankaŭ la militestroj, kaj ili foriris
 
@@ -12388,9 +11617,7 @@ en Egiptujon, ĉar ili timis la ˘aldeojn.
 
 27 En la tridek-sepa jaro post la elpatrujigo de Jehoja˛in, reĝo de
 
-Judujo, en la dek-dua monato, en la dudek-sepa tago de la monato, Evil-Meroda˛, reĝo de Babel, en la jaro de sia reĝiĝo levis la ka-
-
-pon de Jehoja˛in, reĝo de Judujo, el la malliberejo; 28 kaj li parolis
+Judujo, en la dek-dua monato, en la dudek-sepa tago de la monato, Evil-Meroda˛, reĝo de Babel, en la jaro de sia reĝiĝo levis la kapon de Jehoja˛in, reĝo de Judujo, el la malliberejo; 28 kaj li parolis
 
 kun li afable, kaj starigis lian tronon pli alte ol la tronoj de la aliaj reĝoj, kiuj estis ĉe li en Babel; 29 kaj li ŝanĝis liajn vestojn de malliberejo; kaj li manĝadis ĉiam ĉe li dum sia tuta vivo; 30 kaj liaj vivrimedoj, vivrimedoj konstantaj, estis donataj al li de la reĝo ĉiutage
 
@@ -12419,9 +11646,7 @@ Kuŝ: Seba, ˘avila, Sabta, Raama, kaj Sabteą. La filoj de Raama:
 
 esti potenculo sur la tero. 11 Micraim naskigis la Ludidojn, la Anamidojn, la Lehabidojn, la Naftu˛idojn, 12 la Patrusidojn, la Kaslu-
 
-˛idojn (de kiuj devenas la Filiŝtoj), kaj la Kaftoridojn. 13 De Kanaan naskiĝis Cidon, lia unuenaskito, kaj ˘et, 14 la Jebusidoj, la Amo-
-
-ridoj, la Girgaŝidoj, 15 la ˘ividoj, la Arkidoj, la Sinidoj, 16 la Arvadidoj, la Cemaridoj, la ˘amatidoj.
+˛idojn (de kiuj devenas la Filiŝtoj), kaj la Kaftoridojn. 13 De Kanaan naskiĝis Cidon, lia unuenaskito, kaj ˘et, 14 la Jebusidoj, la Amoridoj, la Girgaŝidoj, 15 la ˘ividoj, la Arkidoj, la Sinidoj, 16 la Arvadidoj, la Cemaridoj, la ˘amatidoj.
 
 17 La filoj de ŝem: Elam, Aŝur, Arpa˛ŝad, Lud, Aram, Uc, ˘ul,
 
@@ -12473,17 +11698,13 @@ nomo de lia urbo estis Dinhaba. 44 Kaj Bela mortis, kaj anstataŭ li
 
 ekreĝis Jobab, filo de Zera˛, el Bocra. 45 Kaj Joab mortis, kaj anstataŭ li ekreĝis ˘uŝam, el la lando de la Temanidoj. 46 Kaj ˘uŝam
 
-mortis, kaj anstataŭ li ekreĝis Hadad, filo de Bedad, kiu venkobatis la Midjanidojn sur la kampo de Moab; la nomo de lia urbo es-
-
-tis Avit. 47 Kaj Hadad mortis, kaj anstataŭ li ekreĝis Samla el Masreka. 48 Kaj Samla mortis, kaj anstataŭ li ekreĝis ŝaul el Re˛obot ĉe
+mortis, kaj anstataŭ li ekreĝis Hadad, filo de Bedad, kiu venkobatis la Midjanidojn sur la kampo de Moab; la nomo de lia urbo estis Avit. 47 Kaj Hadad mortis, kaj anstataŭ li ekreĝis Samla el Masreka. 48 Kaj Samla mortis, kaj anstataŭ li ekreĝis ŝaul el Re˛obot ĉe
 
 la Rivero. 49 Kaj ŝaul mortis, kaj anstataŭ li ekreĝis Baal-˘anan, filo
 
 de A˛bor. 50 Kaj Baal-˘anan mortis, kaj anstataŭ li ekreĝis Hadad;
 
-la nomo de lia urbo estis Pai; la nomo de lia edzino estis Mehetabel, filino de Matred, filino de Me-Zahab. 51 Kaj Hadad mortis. Ti-
-
-am la ĉefoj de Edom estis: ĉefo Timna, ĉefo Alva, ĉefo Jetet, 52 ĉefo
+la nomo de lia urbo estis Pai; la nomo de lia edzino estis Mehetabel, filino de Matred, filino de Me-Zahab. 51 Kaj Hadad mortis. Tiam la ĉefoj de Edom estis: ĉefo Timna, ĉefo Alva, ĉefo Jetet, 52 ĉefo
 
 Oholibama, ĉefo Ela, ĉefo Pinon, 53 ĉefo Kenaz, ĉefo Teman, ĉefo
 
@@ -12554,9 +11775,7 @@ de Apaim estis Jiŝei. La filo de Jiŝei estis ŝeŝan. La filo de ŝeŝan estis
 
 Jeter mortis sen infanoj. 33 La filoj de Jonatan estis: Pelet kaj Zaza.
 
-Tio estis la idoj de Jera˛meel. 34 ŝeŝan ne havis filojn, sed nur filinojn. ŝeŝan havis sklavon Egipton, kies nomo estis Jarą; 35 kaj ŝe-
-
-ŝan donis sian filinon kiel edzinon al sia sklavo Jarą, kaj ŝi naskis
+Tio estis la idoj de Jera˛meel. 34 ŝeŝan ne havis filojn, sed nur filinojn. ŝeŝan havis sklavon Egipton, kies nomo estis Jarą; 35 kaj ŝeŝan donis sian filinon kiel edzinon al sia sklavo Jarą, kaj ŝi naskis
 
 al li Atajon. 36 Ataj naskigis Natanon; kaj Natan naskigis Zabadon.
 
@@ -12572,22 +11791,15 @@ Meŝa, kiu estis la fondinto de Zif; kaj la filoj de Mareŝa, fondinto de
 
 ˘ebron. 43 La filoj de ˘ebron: Kora˛, Tapua˛, Rekem, kaj ŝema.
 
-ŝema naskigis Raąmon, fondinton de Jorkeam; kaj Rekem naskigis ŝamajon. 45 La filo de ŝamaj estis Maon; kaj Maon estis la fon-
+ŝema naskigis Raąmon, fondinton de Jorkeam; kaj Rekem naskigis ŝamajon. 45 La filo de ŝamaj estis Maon; kaj Maon estis la fondinto de Bet-Cur. 46 Kaj Efa, kromvirino de Kaleb, naskis ˘aranon,
 
-
-dinto de Bet-Cur. 46 Kaj Efa, kromvirino de Kaleb, naskis ˘aranon,
-
-Mocan, kaj Gazezon; kaj ˘aran naskigis Gazezon. 47 La filoj de Jedaj estis: Regem, Jotam, Geŝan, Pelet, Efa, kaj ŝaaf. 48 Maaą, krom-
-
-virino de Kaleb, naskis ŝeberon kaj Tirąnan. 49 ŝi naskis ankaŭ
+Mocan, kaj Gazezon; kaj ˘aran naskigis Gazezon. 47 La filoj de Jedaj estis: Regem, Jotam, Geŝan, Pelet, Efa, kaj ŝaaf. 48 Maaą, kromvirino de Kaleb, naskis ŝeberon kaj Tirąnan. 49 ŝi naskis ankaŭ
 
 ŝaafon, la fondinton de Madmana, ŝevan, la fondinton de Ma˛bena
 
 kaj la fondinton de Gibea. La filino de Kaleb estis A˛sa. 50 Tio estis
 
-la idoj de Kaleb: la filo de ˘ur, unuenaskito de Efrata: ŝobal, fondinto de Kirjat-Jearim, 51 Salma, fondinto de Bet-Leęm, ˘aref, fon-
-
-dinto de Bet-Gader. 52 ŝobal, fondinto de Kirjat-Jearim, havis la
+la idoj de Kaleb: la filo de ˘ur, unuenaskito de Efrata: ŝobal, fondinto de Kirjat-Jearim, 51 Salma, fondinto de Bet-Leęm, ˘aref, fondinto de Bet-Gader. 52 ŝobal, fondinto de Kirjat-Jearim, havis la
 
 filojn: Haroe, duono de la Menu˛ot. 53 La familioj de Kirjat-Jearim
 
@@ -12595,9 +11807,7 @@ estis: la Jetridoj, la Putidoj, la ŝumatidoj, la Miŝraidoj. De ĉi tiuj
 
 devenis la Coreaidoj kaj la Eŝtaolidoj. 54 La idoj de Salma: la Bet-
 
-Leęmanoj, la Netofaanoj, la Atrotanoj de la domo de Joab, la duono de la Manaątanoj, la Coreanoj; 55 kaj la familioj de la skribi-
-
-stoj, kiuj loĝis en Jabec, la Tiratidoj, ŝimeatidoj, kaj Suątidoj; tio
+Leęmanoj, la Netofaanoj, la Atrotanoj de la domo de Joab, la duono de la Manaątanoj, la Coreanoj; 55 kaj la familioj de la skribistoj, kiuj loĝis en Jabec, la Tiratidoj, ŝimeatidoj, kaj Suątidoj; tio
 
 estis la Kenidoj, kiuj devenis de ˘amat, la fondinto de Bet-Reąb.
 
@@ -12624,9 +11834,7 @@ la filo de ĉi tiu: Asa; la filo de ĉi tiu: Jehoŝafat; 11 la filo de ĉi tiu: 
 
 ŝelomit; 20 ankaŭ ĉi tiuj kvin: ˘aŝuba, Ohel, Bere˛ja, ˘asadja, kaj
 
-Juŝab-˘esed. 21 La idoj de ˘ananja: Pelatja kaj Jeŝaja; la filoj de Refaja, la filoj de Arnan, la filoj de Obadja, la filoj de ŝeąnja. 22 La filo de ŝeąnja estis ŝemaja; la filoj de ŝemaja: ˘atuŝ, Jigal, Baria˛, Nearja, kaj ŝafat—ses. 23 La filoj de Nearja: Eljoenaj, ˘izkija, kaj Azri-
-
-kam—tri. 24 La filoj de Eljoenaj: Hodavja, Eljaŝib, Pelaja, Akub, Joą-
+Juŝab-˘esed. 21 La idoj de ˘ananja: Pelatja kaj Jeŝaja; la filoj de Refaja, la filoj de Arnan, la filoj de Obadja, la filoj de ŝeąnja. 22 La filo de ŝeąnja estis ŝemaja; la filoj de ŝemaja: ˘atuŝ, Jigal, Baria˛, Nearja, kaj ŝafat—ses. 23 La filoj de Nearja: Eljoenaj, ˘izkija, kaj Azrikam—tri. 24 La filoj de Eljoenaj: Hodavja, Eljaŝib, Pelaja, Akub, Joą-
 
 nan, Delaja, kaj Anani—sep.
 
@@ -12638,15 +11846,11 @@ Reaja, filo de ŝobal, naskigis Jaąton; Jaąt naskigis A˛umajon kaj
 
 Lahadon; tio estas la familioj de la Coreaidoj. 3 Kaj jen estas la domanaro de Etam: Jizreel, Jiŝma, Jidbaŝ; la nomo de ilia fratino estis
 
-Haclelponi; 4 kaj Penuel, la fondinto de Gedor, kaj Ezer, la fondinto de ˘uŝa. Tio estas la idoj de ˘ur, unuenaskito de Efrata, pose-
-
-danto de Bet-Leęm. 5 Aŝ˛ur, fondinto de Tekoa, havis du edzinojn:
+Haclelponi; 4 kaj Penuel, la fondinto de Gedor, kaj Ezer, la fondinto de ˘uŝa. Tio estas la idoj de ˘ur, unuenaskito de Efrata, posedanto de Bet-Leęm. 5 Aŝ˛ur, fondinto de Tekoa, havis du edzinojn:
 
 ˘ela kaj Naara. 6 Naara naskis al li A˛uzamon, ˘eferon, Temnin,
 
-kaj Aąŝtarin; tio estas la filoj de Naara; 7 la filoj de ˘ela estis: Ceret, Coąr, kaj Etnan. 8 Koc naskigis Anubon, Cobeban, kaj la fami-
-
-liojn de Aąręl, filo de Harum. 9 Jabec estis la plej estimata inter
+kaj Aąŝtarin; tio estas la filoj de Naara; 7 la filoj de ˘ela estis: Ceret, Coąr, kaj Etnan. 8 Koc naskigis Anubon, Cobeban, kaj la familiojn de Aąręl, filo de Harum. 9 Jabec estis la plej estimata inter
 
 siaj fratoj. Lia patrino donis al li la nomon Jabec, ĉar ŝi diris: En malĝojo mi naskis. 10 Kaj Jabec vokis al Dio de Izrael, dirante: Ho, se Vi
 
@@ -12662,13 +11866,9 @@ Te˛inan, fondinton de la urbo Naąŝ; tio estas la loĝantoj de Reą.
 
 13 La filoj de Kenaz estis: Otniel kaj Seraja; la filo de Otniel estis ˘a-tat. 14 Meonotaj naskigis Ofran, kaj Seraja naskigis Joabon, fondinton de la Valo de ĉarpentistoj; ĉar ili estis ĉarpentistoj. 15 La filoj de Kaleb, filo de Jefune: Iru, Ela, kaj Naam; la filo de Ela estis Kenaz.
 
-16 La filoj de Jehalelel: Zif, Zifa, Tirja, kaj Asarel. 17 La filoj de Ezra: Jeter, Mered, Efer, kaj Jalon. ŝi naskis Mirjamon, ŝamajon, kaj Jiŝba˛on, la patron de Eŝtemoa; 18 dum lia edzino la Judino naskis Je-
+16 La filoj de Jehalelel: Zif, Zifa, Tirja, kaj Asarel. 17 La filoj de Ezra: Jeter, Mered, Efer, kaj Jalon. ŝi naskis Mirjamon, ŝamajon, kaj Jiŝba˛on, la patron de Eŝtemoa; 18 dum lia edzino la Judino naskis Jeredon, fondinton de Gedor, ˘eberon, fondinton de So˛o, kaj Jekutielon, fondinton de Zanoa˛. Tiuj estis la filoj de Bitja, filino de Fa-
 
-redon, fondinton de Gedor, ˘eberon, fondinton de So˛o, kaj Jekutielon, fondinton de Zanoa˛. Tiuj estis la filoj de Bitja, filino de Fa-
-
-raono, kiun prenis Mered. 19 La filoj de la edzino de Hodija, fratino de Naąm: la patro de Kejla, la Garmano, kaj Eŝtemoa, la Ma-
-
-aątano. 20 La filoj de ŝimon: Amnon, Rina, Ben-˘anan, kaj Tilon;
+raono, kiun prenis Mered. 19 La filoj de la edzino de Hodija, fratino de Naąm: la patro de Kejla, la Garmano, kaj Eŝtemoa, la Maaątano. 20 La filoj de ŝimon: Amnon, Rina, Ben-˘anan, kaj Tilon;
 
 la filoj de Jiŝei: Zoęt kaj Ben-Zoęt. 21 La filoj de ŝela, filo de Jehuda: Er, patro de Leą, kaj Lada, patro de Mareŝa, kaj la familioj de
 
@@ -12749,9 +11949,7 @@ Ja˛do, filo de Buz; 15 A˛i, filo de Abdiel, filo de Guni, estis ĉefo de
 
 ilia patrodomo. 16 Kaj ili loĝis en Gilead en Baŝan kaj ĝiaj filinurboj,
 
-kaj sur ĉiuj kampoj de ŝaron, ĝis iliaj finoj. 17 ĉiuj ili estis genealogie enskribitaj en la tempo de Jotam, reĝo de Judujo, kaj en la tem-
-
-po de Jerobeam, reĝo de Izrael.
+kaj sur ĉiuj kampoj de ŝaron, ĝis iliaj finoj. 17 ĉiuj ili estis genealogie enskribitaj en la tempo de Jotam, reĝo de Judujo, kaj en la tempo de Jerobeam, reĝo de Izrael.
 
 18 La idoj de Ruben kaj la Gadidoj kaj la duontribo de Manase
 
@@ -12786,9 +11984,7 @@ nuna tago.
 
 ĉapitro
 
-1 La filoj de Levi: Gerŝon, Kehat, kaj Merari. 2 La filoj de Kehat: Amram, Jichar, ˘ebron, kaj Uziel. 3 La infanoj de Amram: Aaron, Mo-
-
-seo, kaj Mirjam; kaj la filoj de Aaron: Nadab, Abihu, Eleazar, kaj
+1 La filoj de Levi: Gerŝon, Kehat, kaj Merari. 2 La filoj de Kehat: Amram, Jichar, ˘ebron, kaj Uziel. 3 La infanoj de Amram: Aaron, Moseo, kaj Mirjam; kaj la filoj de Aaron: Nadab, Abihu, Eleazar, kaj
 
 Itamar. 4 Eleazar naskigis Pineąson, Pineąs naskigis Abiŝuan,
 
@@ -12809,9 +12005,7 @@ Amarja naskigis A˛itubon, 12 A˛itub naskigis Cadokon, Cadok naskigis ŝalumon,
 
 Jerusalemanojn per Nebukadnecar.
 
-16 La filoj de Levi: Gerŝon, Kehat, kaj Merari. 17 Jen estas la nomoj de la filoj de Gerŝon: Libni kaj ŝimei. 18 La filoj de Kehat: Am-
-
-ram, Jichar, ˘ebron, kaj Uziel. 19 La filoj de Merari: Ma˛li kaj Muŝi.
+16 La filoj de Levi: Gerŝon, Kehat, kaj Merari. 17 Jen estas la nomoj de la filoj de Gerŝon: Libni kaj ŝimei. 18 La filoj de Kehat: Amram, Jichar, ˘ebron, kaj Uziel. 19 La filoj de Merari: Ma˛li kaj Muŝi.
 
 Kaj jen estas la familioj de Levi laŭ iliaj patrodomoj: 20 la idoj de
 
@@ -12846,9 +12040,7 @@ de Merari, filo de Levi. 48 Kaj iliaj fratoj, la Levidoj, estis destinitaj por �
 
 49 Aaron kaj liaj filoj incensadis sur la altaro de bruloferoj kaj sur
 
-la altaro de incensado; ili estis destinitaj por ĉiuj servoj en la plejsanktejo, kaj por pekliberigi Izraelon, konforme al ĉio, kion ordo-
-
-nis Moseo, servanto de Dio. 50 Kaj jen estas la idoj de Aaron: lia filo:
+la altaro de incensado; ili estis destinitaj por ĉiuj servoj en la plejsanktejo, kaj por pekliberigi Izraelon, konforme al ĉio, kion ordonis Moseo, servanto de Dio. 50 Kaj jen estas la idoj de Aaron: lia filo:
 
 Eleazar; lia filo: Pineąs; lia filo: Abiŝua; 51 lia filo: Buki; lia filo: Uzi; lia filo: Zera˛ja; 52 lia filo: Merajot; lia filo: Amarja; lia filo: A˛itub; 53 lia filo: Cadok; lia filo: A˛imaac.
 
@@ -12885,19 +12077,13 @@ tribo de la Simeonidoj, kaj de la tribo de la Benjamenidoj tiujn urbojn, kiujn i
 
 Kehat oni donis urbojn, apartenontajn al ili, de la tribo Efraim.
 
-Kaj oni donis al ili la urbojn de rifuĝo: ŝeęmon kaj ĝiajn antaŭurbojn, sur la monto de Efraim, Gezeron kaj ĝiajn antaŭurbojn, 68 Jok-
+Kaj oni donis al ili la urbojn de rifuĝo: ŝeęmon kaj ĝiajn antaŭurbojn, sur la monto de Efraim, Gezeron kaj ĝiajn antaŭurbojn, 68 Jokmeamon kaj ĝiajn antaŭurbojn, Bet-˘oronon kaj ĝiajn antaŭurbojn, 69 Ajalonon kaj ĝiajn antaŭurbojn, Gat-Rimonon kaj ĝiajn an-
 
-meamon kaj ĝiajn antaŭurbojn, Bet-˘oronon kaj ĝiajn antaŭurbojn, 69 Ajalonon kaj ĝiajn antaŭurbojn, Gat-Rimonon kaj ĝiajn an-
-
-taŭurbojn; 70 kaj de la duontribo de Manase: Aneron kaj ĝiajn antaŭurbojn, Bileamon kaj ĝiajn antaŭurbojn. Tio estis por la restin-
-
-taj familoj de la Kehatidoj. 71 Al la idoj de Gerŝon oni donis de la
+taŭurbojn; 70 kaj de la duontribo de Manase: Aneron kaj ĝiajn antaŭurbojn, Bileamon kaj ĝiajn antaŭurbojn. Tio estis por la restintaj familoj de la Kehatidoj. 71 Al la idoj de Gerŝon oni donis de la
 
 familioj de la duontribo de Manase: Golanon en Baŝan kaj ĝiajn
 
-antaŭurbojn, kaj Aŝtaroton kaj ĝiajn antaŭurbojn; 72 de la tribo Isaąr: Kedeŝon kaj ĝiajn antaŭurbojn, Dabraton kaj ĝiajn antaŭur-
-
-bojn, 73 Ramaton kaj ĝiajn antaŭurbojn, kaj Anemon kaj ĝiajn antaŭurbojn; 74 de la tribo Aŝer: Maŝalon kaj ĝiajn antaŭurbojn, Ab-
+antaŭurbojn, kaj Aŝtaroton kaj ĝiajn antaŭurbojn; 72 de la tribo Isaąr: Kedeŝon kaj ĝiajn antaŭurbojn, Dabraton kaj ĝiajn antaŭurbojn, 73 Ramaton kaj ĝiajn antaŭurbojn, kaj Anemon kaj ĝiajn antaŭurbojn; 74 de la tribo Aŝer: Maŝalon kaj ĝiajn antaŭurbojn, Ab-
 
 donon kaj ĝiajn antaŭurbojn, 75 ˘ukokon kaj ĝiajn antaŭurbojn, kaj
 
@@ -12913,10 +12099,7 @@ oriente de Jordan, oni donis de la tribo de Ruben: Beceron en la
 
 dezerto kaj ĝiajn antaŭurbojn, Jahacon kaj ĝiajn antaŭurbojn,
 
-Kedemeton kaj ĝiajn antaŭurbojn, kaj Mefaaton kaj ĝiajn antaŭurbojn; 80 kaj de la tribo Gad: Ramoton en Gilead kaj ĝiajn antaŭur-
-
-
-bojn, Maąnaimon kaj ĝiajn antaŭurbojn, 81 ˘eŝbonon kaj ĝiajn
+Kedemeton kaj ĝiajn antaŭurbojn, kaj Mefaaton kaj ĝiajn antaŭurbojn; 80 kaj de la tribo Gad: Ramoton en Gilead kaj ĝiajn antaŭurbojn, Maąnaimon kaj ĝiajn antaŭurbojn, 81 ˘eŝbonon kaj ĝiajn
 
 antaŭurbojn, kaj Jazeron kaj ĝiajn antaŭurbojn.
 
@@ -12973,13 +12156,9 @@ indiĝenoj de la lando, kiam ili iris, por forpreni iliajn brutojn. 22 Kaj ilia 
 
 konsoli lin. 23 Kaj li envenis al sia edzino, kaj ŝi gravediĝis kaj naskis filon, kaj donis al li la nomon Beria, ĉar malfeliĉo okazis en lia do-mo. 24 Lia filino estis ŝeera. ŝi konstruis Bet-˘oronon, la malsupran
 
-kaj la supran, kaj Uzen-ŝeeran. 25 Kaj lia filo estis Refa˛, lia filo estis Reŝef, lia filo estis Tela˛, lia filo estis Taąn, 26 lia filo estis Ladan, lia filo estis Amihud, lia filo estis Eliŝama, 27 lia filo estis Nun, lia filo estis Josuo. 28 Ilia posedaĵo kaj loĝloko estis Bet-El kaj ĝiaj filinurboj, oriente Naaran, okcidente Gezer kun ĝiaj filinurboj, kaj ŝe-
+kaj la supran, kaj Uzen-ŝeeran. 25 Kaj lia filo estis Refa˛, lia filo estis Reŝef, lia filo estis Tela˛, lia filo estis Taąn, 26 lia filo estis Ladan, lia filo estis Amihud, lia filo estis Eliŝama, 27 lia filo estis Nun, lia filo estis Josuo. 28 Ilia posedaĵo kaj loĝloko estis Bet-El kaj ĝiaj filinurboj, oriente Naaran, okcidente Gezer kun ĝiaj filinurboj, kaj ŝeęm kun ĝiaj filinurboj, ĝis Aza kun ĝiaj filinurboj; 29 ĉe la flanko de
 
-ęm kun ĝiaj filinurboj, ĝis Aza kun ĝiaj filinurboj; 29 ĉe la flanko de
-
-la Manaseidoj: Bet-ŝean kun ĝiaj filinurboj, Taana˛ kun ĝiaj filinurboj, Megido kun ĝiaj filinurboj, Dor kun ĝiaj filinurboj. En tiuj lo-
-
-koj loĝis la idoj de Jozef, filo de Izrael.
+la Manaseidoj: Bet-ŝean kun ĝiaj filinurboj, Taana˛ kun ĝiaj filinurboj, Megido kun ĝiaj filinurboj, Dor kun ĝiaj filinurboj. En tiuj lokoj loĝis la idoj de Jozef, filo de Izrael.
 
 30 La filoj de Aŝer: Jimna, Jiŝva, Jiŝvi, Beria; ilia fratino estis Sera˛.
 
@@ -13031,15 +12210,11 @@ la fondinto de Gibeon—la nomo de lia edzino estis Maaą— 30 kaj
 
 lia unuenaskita filo Abdon, Cur, Kiŝ, Baal, Nadab, 31 Gedor, A˛jo,
 
-kaj Zeęr. 32 Miklot naskigis ŝiman. Ankaŭ ili apud siaj fratoj enloĝiĝis en Jerusalem kun siaj fratoj. 33 Ner naskigis Kiŝon, Kiŝ nas-
-
-kigis Saulon, Saul naskigis Jonatanon, Malki-ŝuan, Abinadabon, kaj
+kaj Zeęr. 32 Miklot naskigis ŝiman. Ankaŭ ili apud siaj fratoj enloĝiĝis en Jerusalem kun siaj fratoj. 33 Ner naskigis Kiŝon, Kiŝ naskigis Saulon, Saul naskigis Jonatanon, Malki-ŝuan, Abinadabon, kaj
 
 Eŝbaalon. 34 La filo de Jonatan estis Merib-Baal, kaj Merib-Baal naskigis Miąn. 35 La filoj de Mią estis Piton, Mele˛, Taarea, kaj
 
-Aąz. 36 Aąz naskigis Jehoadan; Jehoada naskigis Alemeton, Azmaveton, kaj Zimrin; Zimri naskigis Mocan. 37 Moca naskigis Bine-
-
-an; lia filo estis Rafa, lia filo estis Eleasa, lia filo estis Acel. 38 Acel havis ses filojn; jen estas iliaj nomoj: Azrikam, Bo˛ru, Iŝmael, ŝearja,
+Aąz. 36 Aąz naskigis Jehoadan; Jehoada naskigis Alemeton, Azmaveton, kaj Zimrin; Zimri naskigis Mocan. 37 Moca naskigis Binean; lia filo estis Rafa, lia filo estis Eleasa, lia filo estis Acel. 38 Acel havis ses filojn; jen estas iliaj nomoj: Azrikam, Bo˛ru, Iŝmael, ŝearja,
 
 Obadja, kaj ˘anan. ĉiuj ĉi tiuj estis la filoj de Acel. 39 La filoj de lia frato Eŝek: lia unuenaskito estis Ulam, la dua estis Jeuŝ, kaj la tria
 
@@ -13064,9 +12239,7 @@ filo de Imri, filo de Bani, el la idoj de Perec, filo de Jehuda; 5 kaj el la ŝi
 
 de Meŝulam, filo de Hodavja, filo de Hasenua, 8 kaj Jibneja, filo de
 
-Jeroąm, Ela, filo de Uzi, filo de Mi˛ri, kaj Meŝulam, filo de ŝefatja, filo de Reuel, filo de Jibnija; 9 kaj iliaj fratoj laŭ sia deveno, naŭ-
-
-cent kvindek ses. ĉiuj ĉi tiuj estis ĉefoj de patrodomoj en siaj patrodomoj.
+Jeroąm, Ela, filo de Uzi, filo de Mi˛ri, kaj Meŝulam, filo de ŝefatja, filo de Reuel, filo de Jibnija; 9 kaj iliaj fratoj laŭ sia deveno, naŭcent kvindek ses. ĉiuj ĉi tiuj estis ĉefoj de patrodomoj en siaj patrodomoj.
 
 10 Kaj el la pastroj: Jedaja, Jehojarib, Ja˛in; 11 Azarja, filo de ˘ilkija, filo de Meŝulam, filo de Cadok, filo de Merajot, filo de A˛itub,
 
@@ -13086,9 +12259,7 @@ de Asa, filo de Elkana, kiu loĝis en la vilaĝoj de la Netofaanoj. 17 Kaj
 
 la pordegistoj: ŝalum, Akub, Talmon, A˛iman, kaj iliaj fratoj; ŝalum
 
-estis la ĉefo. 18 Kaj ĝis nun ĉe la reĝa pordego, oriente, ili estas pordegistoj el la anaro de la Levidoj. 19 ŝalum, filo de Kore, filo de Eb-
-
-jasaf, filo de Kora˛, kaj liaj fratoj el lia patrodomo, la Kora˛idoj, laŭ sia ofico estis gardistoj de la sojloj de la tabernaklo, kiel iliaj patroj ĉe la restejo de la Eternulo estis gardistoj de la eniro. 20 Pineąs, filo de Eleazar, en la antaŭa tempo estis ilia estro, kaj la Eternulo estis
+estis la ĉefo. 18 Kaj ĝis nun ĉe la reĝa pordego, oriente, ili estas pordegistoj el la anaro de la Levidoj. 19 ŝalum, filo de Kore, filo de Ebjasaf, filo de Kora˛, kaj liaj fratoj el lia patrodomo, la Kora˛idoj, laŭ sia ofico estis gardistoj de la sojloj de la tabernaklo, kiel iliaj patroj ĉe la restejo de la Eternulo estis gardistoj de la eniro. 20 Pineąs, filo de Eleazar, en la antaŭa tempo estis ilia estro, kaj la Eternulo estis
 
 kun li. 21 Zeąrja, filo de Meŝelemja, estis pordisto ĉe la tabernaklo
 
@@ -13163,9 +12334,7 @@ mortis. 6 Tiamaniere mortis Saul kaj liaj tri filoj, kaj lia tuta domo
 
 kune mortis. 7 Kiam ĉiuj Izraelidoj, kiuj estis en la valo, vidis, ke oni forkuras kaj ke Saul kaj liaj filoj mortis, tiam ili forlasis siajn urbojn kaj forkuris; kaj venis la Filiŝtoj kaj enloĝiĝis en ili.
 
-8 En la sekvanta tago venis la Filiŝtoj, por senvestigi la mortigitojn, kaj ili trovis Saulon kaj liajn filojn falintajn sur la monto Gil-
-
-boa. 9 Kaj ili senvestigis lin kaj prenis lian kapon kaj liajn armilojn
+8 En la sekvanta tago venis la Filiŝtoj, por senvestigi la mortigitojn, kaj ili trovis Saulon kaj liajn filojn falintajn sur la monto Gilboa. 9 Kaj ili senvestigis lin kaj prenis lian kapon kaj liajn armilojn
 
 kaj sendis en la landon de la Filiŝtoj ĉirkaŭen, por anonci al iliaj
 
@@ -13175,9 +12344,7 @@ siaj dioj, kaj lian kranion ili alfiksis en la domo de Dagon. 11 Kiam
 
 la tuta Jabeŝ en Gilead aŭdis pri ĉio, kion faris la Filiŝtoj al Saul,
 
-tiam leviĝis ĉiuj kuraĝuloj, kaj prenis la korpon de Saul kaj la korpojn de liaj filoj kaj alportis lin en Jabeŝon, kaj enterigis iliajn ostojn sub la kverko en Jabeŝ, kaj fastis dum sep tagoj. 13 Tiamaniere mortis Saul pro siaj malbonagoj, kiujn li faris antaŭ la Eternulo, ne ple-
-
-numante la vorton de la Eternulo; ankaŭ pro tio, ke li turnis sin al
+tiam leviĝis ĉiuj kuraĝuloj, kaj prenis la korpon de Saul kaj la korpojn de liaj filoj kaj alportis lin en Jabeŝon, kaj enterigis iliajn ostojn sub la kverko en Jabeŝ, kaj fastis dum sep tagoj. 13 Tiamaniere mortis Saul pro siaj malbonagoj, kiujn li faris antaŭ la Eternulo, ne plenumante la vorton de la Eternulo; ankaŭ pro tio, ke li turnis sin al
 
 antaŭdiristino, por demandi, 14 sed ne demandis la Eternulon. Pro
 
@@ -13204,9 +12371,7 @@ venis al la reĝo en ˘ebronon, kaj David faris kun ili interligon en
 
 al David: Vi ne eniros ĉi tien. Sed David venkoprenis la fortikaĵon
 
-Cion, tio estas, la urbon de David. 6 Kaj David diris: Kiu la unua venkobatos la Jebusidojn, tiu estos ĉefo kaj estro. Kaj la unua supren-
-
-iris Joab, filo de Ceruja, kaj li fariĝis ĉefo. 7 Kaj David ekloĝis en tiu fortikaĵo; pro tio oni donis al ĝi la nomon: Urbo de David. 8 Kaj li
+Cion, tio estas, la urbon de David. 6 Kaj David diris: Kiu la unua venkobatos la Jebusidojn, tiu estos ĉefo kaj estro. Kaj la unua supreniris Joab, filo de Ceruja, kaj li fariĝis ĉefo. 7 Kaj David ekloĝis en tiu fortikaĵo; pro tio oni donis al ĝi la nomon: Urbo de David. 8 Kaj li
 
 ĉirkaŭkonstruis la urbon ĉiuflanke, de Milo en la tuta ĉirkaŭo; kaj
 
@@ -13235,9 +12400,7 @@ en la valo Refaim. 16 David tiam estis en la fortikaĵo, kaj la garnizono
 
 de la Filiŝtoj estis tiam en Bet-Leęm. 17 Kaj David esprimis deziron
 
-kaj diris: Kiu trinkigus al mi akvon el la puto Bet-Leęma, kiu estas apud la pordego? 18 Tiam tiuj tri trarompe penetris en la tenda-
-
-ron de la Filiŝtoj, ĉerpis akvon el la puto Bet-Leęma, kiu estis apud
+kaj diris: Kiu trinkigus al mi akvon el la puto Bet-Leęma, kiu estas apud la pordego? 18 Tiam tiuj tri trarompe penetris en la tendaron de la Filiŝtoj, ĉerpis akvon el la puto Bet-Leęma, kiu estis apud
 
 la pordego, prenis kaj alportis al David. Sed David ne volis trinki
 
@@ -13267,9 +12430,7 @@ Ira, filo de Ikeŝ, la Tekoaano, Abiezer, la Anatotano, 29 Sibąj, la
 
 ˘uŝaido, Ilaj, la A˛o˛ido, 30 Maharaj, la Netofaano, ˘eled, filo de
 
-Baana, la Netofaano, 31 Itaj, filo de Ribaj, el Gibea de la Benjamenidoj, Benaja, la Piratonano, 32 ˘uraj, el Naąle-Gaaŝ, Abiel, la Ar-
-
-batano, 33 Azmavet, la Ba˛urimano, Elja˛ba, la ŝaalbonano; 34 el la
+Baana, la Netofaano, 31 Itaj, filo de Ribaj, el Gibea de la Benjamenidoj, Benaja, la Piratonano, 32 ˘uraj, el Naąle-Gaaŝ, Abiel, la Arbatano, 33 Azmavet, la Ba˛urimano, Elja˛ba, la ŝaalbonano; 34 el la
 
 
 filoj de Haŝem, la Gizonano: Jonatan, filo de ŝage, la Hararano,
@@ -13298,13 +12459,9 @@ la Gibeaano, Jeziel kaj Pelet, filoj de Azmavet, Beraą, kaj Jehu, la
 
 Anatotano, 4 Jiŝmaja, la Gibeonano, heroo el tridek kaj super tridek,
 
-Jeremia, Jaąziel, Joąnan, kaj Jozabad, la Gederaano, 5 Eluzaj, Jerimot, Bealja, ŝemarja, kaj ŝefatja, la ˘arufano, 6 Elkana, Jiŝija, Aza-
+Jeremia, Jaąziel, Joąnan, kaj Jozabad, la Gederaano, 5 Eluzaj, Jerimot, Bealja, ŝemarja, kaj ŝefatja, la ˘arufano, 6 Elkana, Jiŝija, Azarel, Joezer, kaj Jaŝobeam, la Kora˛idoj, 7 Joela kaj Zebadja, filoj de
 
-rel, Joezer, kaj Jaŝobeam, la Kora˛idoj, 7 Joela kaj Zebadja, filoj de
-
-Jeroąm, el Gedor. 8 El la Gadidoj apartiĝis al David en la fortikigitan lokon en la dezerto kuraĝaj militistoj, kapablaj batalistoj, armi-
-
-taj per ŝildo kaj lanco; iliaj vizaĝoj estis kiel vizaĝo de leono, kaj
+Jeroąm, el Gedor. 8 El la Gadidoj apartiĝis al David en la fortikigitan lokon en la dezerto kuraĝaj militistoj, kapablaj batalistoj, armitaj per ŝildo kaj lanco; iliaj vizaĝoj estis kiel vizaĝo de leono, kaj
 
 rapidkuraj ili estis, kiel gazeloj sur la montoj: 9 Ezer estis la ĉefo,
 
@@ -13381,9 +12538,7 @@ reĝo super la tuta Izrael; ankaŭ ĉiuj ceteraj Izraelidoj estis unuanimaj, por
 
 manĝis kaj trinkis; ĉar iliaj fratoj pretigis por ili; 40 ankaŭ tiuj, kiuj estis proksime de ili, ĝis Isaąr, Zebulun, kaj Naftali, alportadis al
 
-ili sur azenoj, kameloj, muloj, kaj bovoj manĝaĵon el faruno, premitajn figojn, sekvinberojn, vinon, oleon, bovojn, kaj ŝafojn en gran-
-
-da kvanto; ĉar estis ĝojo en Izrael.
+ili sur azenoj, kameloj, muloj, kaj bovoj manĝaĵon el faruno, premitajn figojn, sekvinberojn, vinon, oleon, bovojn, kaj ŝafojn en granda kvanto; ĉar estis ĝojo en Izrael.
 
 ĉapitro
 
@@ -13426,9 +12581,7 @@ pro tio, ke la Eternulo frapis Uzan, kaj li donis al tiu loko la nomon
 
 Perec-Uza, ĝis la nuna tago. 12 Kaj David ektimis Dion en tiu tago,
 
-kaj diris: Kiamaniere mi enportos al mi la keston de Dio? 13 Kaj David ne transportigis la keston al si, en la urbon de David, sed li di-
-
-rektis ĝin en la domon de Obed-Edom, la Gatano. 14 Kaj la kesto de
+kaj diris: Kiamaniere mi enportos al mi la keston de Dio? 13 Kaj David ne transportigis la keston al si, en la urbon de David, sed li direktis ĝin en la domon de Obed-Edom, la Gatano. 14 Kaj la kesto de
 
 Dio restis kun la familio de Obed-Edom en lia domo dum tri monatoj; kaj la Eternulo benis la domon de Obed-Edom, kaj ĉion, kio
 
@@ -13483,9 +12636,7 @@ fama en ĉiuj landoj; kaj la Eternulo faris lin timata de ĉiuj nacioj.
 
 1 Li konstruis al si domojn en la urbo de David, kaj pretigis lokon
 
-por la kesto de Dio, kaj etendis tendon super ĝi. 2 Tiam David diris: Neniu portu la keston de Dio krom la Levidoj; ĉar ilin la Eter-
-
-nulo elektis, por ke ili portu la keston de Dio kaj servu al Li eterne.
+por la kesto de Dio, kaj etendis tendon super ĝi. 2 Tiam David diris: Neniu portu la keston de Dio krom la Levidoj; ĉar ilin la Eternulo elektis, por ke ili portu la keston de Dio kaj servu al Li eterne.
 
 
 3 Kaj David kunvenigis ĉiujn Izraelidojn en Jerusalemon, por porti
@@ -13504,15 +12655,11 @@ estro Eliel kaj liaj fratoj, okdek; 10 el la idoj de Uziel: la estro Aminadab ka
 
 Cadok kaj Ebjatar, kaj la Levidojn Uriel, Asaja, Joel, ŝemaja, Eliel,
 
-kaj Aminadab; 12 kaj li diris al ili: Vi, ĉefoj de patrodomoj de la Levidoj, sanktigu vin kaj viajn fratojn, kaj alportu la keston de la Eter-
-
-nulo, Dio de Izrael, sur la lokon, kiun mi pretigis por ĝi; 13 ĉar antaŭe, kiam ne vi tion faris, la Eternulo, nia Dio, frapis nin pro tio,
+kaj Aminadab; 12 kaj li diris al ili: Vi, ĉefoj de patrodomoj de la Levidoj, sanktigu vin kaj viajn fratojn, kaj alportu la keston de la Eternulo, Dio de Izrael, sur la lokon, kiun mi pretigis por ĝi; 13 ĉar antaŭe, kiam ne vi tion faris, la Eternulo, nia Dio, frapis nin pro tio,
 
 ke ni serĉis Lin ne tiel, kiel oni devas. 14 Kaj sanktigis sin la pastroj kaj la Levidoj, por porti la keston de la Eternulo, Dio de Izrael. 15 Kaj la idoj de Levi ekportis la keston de Dio, kiel ordonis Moseo laŭ la
 
-vorto de la Eternulo, sur siaj ŝultroj, per stangoj sur ili. 16 Kaj David diris al la estroj de la Levidoj, ke ili starigu siajn fratojn la kantistojn kun muzikaj instrumentoj, psalteroj, harpoj, kaj laŭtaj cimb-
-
-aloj, por ke alte aŭdiĝu la sonoj de ĝojo. 17 Kaj la Levidoj starigis
+vorto de la Eternulo, sur siaj ŝultroj, per stangoj sur ili. 16 Kaj David diris al la estroj de la Levidoj, ke ili starigu siajn fratojn la kantistojn kun muzikaj instrumentoj, psalteroj, harpoj, kaj laŭtaj cimbaloj, por ke alte aŭdiĝu la sonoj de ĝojo. 17 Kaj la Levidoj starigis
 
 Hemanon, filon de Joel, kaj el liaj fratoj Asafon, filon de Bere˛ja, kaj
 
@@ -13547,9 +12694,7 @@ David estis vestita per tuniko el delikata tolo, ankaŭ ĉiuj Levidoj,
 
 kiuj portis la keston, la kantistoj, kaj Kenanja, la estro de aranĝado
 
-de la ˛oroj; David ankaŭ havis sur si linan efodon. 28 Kaj ĉiuj Izraelidoj akompanis la keston de interligo de la Eternulo, kun ĝojkri-
-
-oj, kun sonado de korno, kun trumpetoj, laŭtaj cimbaloj, psalteroj,
+de la ˛oroj; David ankaŭ havis sur si linan efodon. 28 Kaj ĉiuj Izraelidoj akompanis la keston de interligo de la Eternulo, kun ĝojkrioj, kun sonado de korno, kun trumpetoj, laŭtaj cimbaloj, psalteroj,
 
 kaj harpoj. 29 Kiam la kesto de interligo de la Eternulo venis al la
 
@@ -13561,9 +12706,7 @@ en sia koro.
 
 ĉapitro
 
-1 Kaj oni alportis la keston de Dio, kaj metis ĝin interne de la tendo, kiun David starigis por ĝi; kaj oni alportis bruloferojn kaj paco-
-
-ferojn antaŭ Dion. 2 Kiam David finis la oferadon de la bruloferoj
+1 Kaj oni alportis la keston de Dio, kaj metis ĝin interne de la tendo, kiun David starigis por ĝi; kaj oni alportis bruloferojn kaj pacoferojn antaŭ Dion. 2 Kiam David finis la oferadon de la bruloferoj
 
 kaj de la pacoferoj, li benis la popolon en la nomo de la Eternulo.
 
@@ -13574,9 +12717,7 @@ unu peniko da sekvinberoj.
 4 Kaj li starigis antaŭ la kesto de la Eternulo el la Levidoj servantojn, por kantadi gloron, dankon, kaj laŭdon al la Eternulo, Dio de
 
 
-Izrael: 5 la ĉefo estis Asaf, la dua estis Zeąrja, poste Jeiel, ŝemiramot, Je˛iel, Matitja, Eliab, Benaja, Obed-Edom, kaj Jeiel, kun psal-
-
-teroj kaj harpoj, kaj Asaf sonigadis per cimbaloj; 6 Benaja kaj Jaąziel, la pastroj, estis kun trumpetoj ĉiam antaŭ la kesto de inter-
+Izrael: 5 la ĉefo estis Asaf, la dua estis Zeąrja, poste Jeiel, ŝemiramot, Je˛iel, Matitja, Eliab, Benaja, Obed-Edom, kaj Jeiel, kun psalteroj kaj harpoj, kaj Asaf sonigadis per cimbaloj; 6 Benaja kaj Jaąziel, la pastroj, estis kun trumpetoj ĉiam antaŭ la kesto de inter-
 
 ligo de Dio.
 
@@ -13732,9 +12873,7 @@ eterna estas Lia favorkoreco; 42 kun ili estis Heman kaj Jedutun, kun
 
 trumpetoj kaj cimbaloj kaj aliaj instrumentoj por kantado antaŭ
 
-Dio; kaj la filoj de Jedutun estis ĉe la pordego. 43 Kaj la tuta popolo disiris ĉiu en sian domon; kaj David iris returne, por beni sian do-
-
-mon.
+Dio; kaj la filoj de Jedutun estis ĉe la pordego. 43 Kaj la tuta popolo disiris ĉiu en sian domon; kaj David iris returne, por beni sian domon.
 
 ĉapitro
 
@@ -13752,15 +12891,11 @@ vorton al iu el la juĝistoj de Izrael, al kiuj Mi ordonis paŝti Mian
 
 popolon, dirante: Kial vi ne konstruis por Mi cedrolignan domon?
 
-7 Kaj nun diru jenon al Mia servanto David: Tiele diras la Eternulo Cebaot: Mi prenis vin de ŝafejo, de ŝafoj, por ke vi estu estro su-
-
-per Mia popolo Izrael; 8 kaj Mi estis kun vi ĉie, kien vi iris; kaj Mi
+7 Kaj nun diru jenon al Mia servanto David: Tiele diras la Eternulo Cebaot: Mi prenis vin de ŝafejo, de ŝafoj, por ke vi estu estro super Mia popolo Izrael; 8 kaj Mi estis kun vi ĉie, kien vi iris; kaj Mi
 
 ekstermis ĉiujn viajn malamikojn antaŭ vi, kaj Mi faris al vi nomon,
 
-egalan al la nomoj de la potenculoj sur la tero; 9 kaj Mi aranĝis lokon por Mia popolo Izrael, kaj Mi plantis ĝin tiel, ke ĝi loĝu trankvi-
-
-le sur sia loko kaj ne plu tremu; kaj malbonuloj ne plu senfortigos
+egalan al la nomoj de la potenculoj sur la tero; 9 kaj Mi aranĝis lokon por Mia popolo Izrael, kaj Mi plantis ĝin tiel, ke ĝi loĝu trankvile sur sia loko kaj ne plu tremu; kaj malbonuloj ne plu senfortigos
 
 ĝin, kiel antaŭe; 10 kaj de post tiu tempo, kiam Mi starigis juĝistojn
 
@@ -13782,10 +12917,7 @@ tuta vizio, Natan parolis al David.
 
 16 Kaj venis la reĝo David kaj sidiĝis antaŭ la Eternulo, kaj diris:
 
-Kiu estas mi, ho Dio Eternulo, kaj kio estas mia domo, ke Vi venigis min ĝis ĉi tie? 17 Sed eĉ tio estis nesufiĉa antaŭ Vi, ho Dio, kaj Vi parolis pri la domo de Via servanto eĉ por la malproksima eston-784
-
-
-teco, kaj Vi rigardis min kiel homon alte starantan, ho Dio Eternulo.
+Kiu estas mi, ho Dio Eternulo, kaj kio estas mia domo, ke Vi venigis min ĝis ĉi tie? 17 Sed eĉ tio estis nesufiĉa antaŭ Vi, ho Dio, kaj Vi parolis pri la domo de Via servanto eĉ por la malproksima estonteco, kaj Vi rigardis min kiel homon alte starantan, ho Dio Eternulo.
 
 18 Kion pli David povas diri al Vi, por honori Vian servanton? Vi
 
@@ -13805,9 +12937,7 @@ timindaĵoj, forpelante naciojn antaŭ Via popolo, kiun Vi liberigis el
 
 Egiptujo? 22 Vi faris Vian popolon Izrael Via popolo por eterne; kaj
 
-Vi, ho Eternulo, faris Vin Dio por ĝi. 23 Kaj nun, ho Eternulo, la vorto, kiun Vi diris pri Via servanto kaj pri lia domo, veriĝu por eter-
-
-ne, kaj Vi agu tiel, kiel Vi diris. 24 Kaj Via nomo estu vera kaj granda por eterne, por ke oni diru: La Eternulo Cebaot, Dio de Izrael,
+Vi, ho Eternulo, faris Vin Dio por ĝi. 23 Kaj nun, ho Eternulo, la vorto, kiun Vi diris pri Via servanto kaj pri lia domo, veriĝu por eterne, kaj Vi agu tiel, kiel Vi diris. 24 Kaj Via nomo estu vera kaj granda por eterne, por ke oni diru: La Eternulo Cebaot, Dio de Izrael,
 
 estas Dio al Izrael; kaj la domo de Via servanto David estu fortika
 
@@ -13838,9 +12968,7 @@ super la rivero Eŭfrato. 4 Kaj David venkoprenis de li mil ĉarojn kaj
 
 sep mil rajdantojn kaj dudek mil piedirantojn; kaj David lamigis
 
-ĉiujn ĉarĉevalojn, sed restigis el ili por cent ĉaroj. 5 La Sirianoj Damaskaj venis, por helpi al Hadarezer, reĝo de Coba; sed David ven-
-
-kobatis el la Sirianoj dudek du mil homojn. 6 Kaj David restigis garnizonojn en la Damaska Sirio, kaj la Sirianoj submetiĝis al David kaj
+ĉiujn ĉarĉevalojn, sed restigis el ili por cent ĉaroj. 5 La Sirianoj Damaskaj venis, por helpi al Hadarezer, reĝo de Coba; sed David venkobatis el la Sirianoj dudek du mil homojn. 6 Kaj David restigis garnizonojn en la Damaska Sirio, kaj la Sirianoj submetiĝis al David kaj
 
 alportis tributojn. Kaj la Eternulo helpis al David ĉie, kien li iris.
 
@@ -13913,9 +13041,7 @@ Medba. Kaj la Amonidoj kolektiĝis el siaj urboj kaj venis al la milito. 8 Kiam 
 
 da kuraĝuloj. 9 Kaj la Amonidoj eliris, kaj batalaranĝiĝis antaŭ la
 
-enirejo de la urbo; kaj la reĝoj venintaj aranĝiĝis aparte, sur la kampo. 10 Kiam Joab vidis, ke li havos kontraŭ si batalon antaŭe kaj ma-
-
-lantaŭe, li faris elekton el ĉiuj plejbravuloj en Izrael kaj batalaranĝis ilntraŭ la Sirianoj; 11 la ceteran parton de la popolo li komisiis
+enirejo de la urbo; kaj la reĝoj venintaj aranĝiĝis aparte, sur la kampo. 10 Kiam Joab vidis, ke li havos kontraŭ si batalon antaŭe kaj malantaŭe, li faris elekton el ĉiuj plejbravuloj en Izrael kaj batalaranĝis ilntraŭ la Sirianoj; 11 la ceteran parton de la popolo li komisiis
 
 al sia frato Abiŝaj, kaj ili batalaranĝis sntraŭ la Amonidoj. 12 Kaj li diris: Se la Sirianoj superfortos min, tiam vi donos al mi helpon;
 
@@ -13930,9 +13056,7 @@ la popolo, kiu estis kun li, komencis la batalon kontraŭ la Sirianoj,
 
 kaj ĉi tiuj forkuris antaŭ li. 15 Kiam la Amonidoj vidis, ke la Sirianoj
 
-forkuris, ili ankaŭ forkuris antaŭ lia frato Abiŝaj, kaj foriris en la urbon. Kaj Joab venis Jerusalemon. 16 Vidante, ke ili estas venkobatitaj de la Izraelidoj, la Sirianoj sendis senditojn kaj elirigis la Siria-
-
-nojn transriverajn; kaj ŝofa˛, la militestro de Hadarezer, ilndukis. 17 Kiam tio estis raportita al David, li kolektis ĉiujn Izraeli-
+forkuris, ili ankaŭ forkuris antaŭ lia frato Abiŝaj, kaj foriris en la urbon. Kaj Joab venis Jerusalemon. 16 Vidante, ke ili estas venkobatitaj de la Izraelidoj, la Sirianoj sendis senditojn kaj elirigis la Sirianojn transriverajn; kaj ŝofa˛, la militestro de Hadarezer, ilndukis. 17 Kiam tio estis raportita al David, li kolektis ĉiujn Izraeli-
 
 dojn, transiris Jordanon, venis al ili, kaj batalaranĝiĝis kontraŭ ili;
 
@@ -13962,13 +13086,9 @@ David kun la tuta popolo revenis Jerusalemon.
 
 4 Post tio komenciĝis milito en Gezer, kontraŭ la Filiŝtoj; tiam
 
-Sibąj, la ˘uŝaido, mortigis Sipajon, unu el la infanoj de la giganto. Kaj ili humiliĝis. 5 Kaj denove estis milito kun la Filiŝtoj; kaj El-
+Sibąj, la ˘uŝaido, mortigis Sipajon, unu el la infanoj de la giganto. Kaj ili humiliĝis. 5 Kaj denove estis milito kun la Filiŝtoj; kaj Eląnan, filo de Jair, mortigis La˛min, fraton de Goljat, la Gatano, ĉe
 
-ąnan, filo de Jair, mortigis La˛min, fraton de Goljat, la Gatano, ĉe
-
-kiu la tenilo de lia lanco estis kiel rultrabo de teksisto. 6 Kaj denove estis milito en Gat; tie estis viro tre altkreska, kiu havis po ses fingroj, sume dudek kvar; li ankaŭ naskiĝis al la giganto. 7 Kiam li in-
-
-sultis Izraelon, lin mortigis Jonatan, filo de ŝimea, frato de David.
+kiu la tenilo de lia lanco estis kiel rultrabo de teksisto. 6 Kaj denove estis milito en Gat; tie estis viro tre altkreska, kiu havis po ses fingroj, sume dudek kvar; li ankaŭ naskiĝis al la giganto. 7 Kiam li insultis Izraelon, lin mortigis Jonatan, filo de ŝimea, frato de David.
 
 8 Tiuj naskiĝis al la giganto en Gat, kaj ili falis de la mano de David
 
@@ -13976,9 +13096,7 @@ kaj de la manoj de liaj servantoj.
 
 ĉapitro
 
-1 Satano leviĝis kontraŭ Izraelon kaj instigis Davidon kalkuli Izraelon. 2 Kaj David diris al Joab kaj al la estroj de la popolo: Iru, kal-
-
-kulu la Izraelidojn, de Beer-ŝeba ĝis Dan, kaj raportu al mi, por ke
+1 Satano leviĝis kontraŭ Izraelon kaj instigis Davidon kalkuli Izraelon. 2 Kaj David diris al Joab kaj al la estroj de la popolo: Iru, kalkulu la Izraelidojn, de Beer-ŝeba ĝis Dan, kaj raportu al mi, por ke
 
 mi sciu ilian nombron. 3 Joab diris: La Eternulo multigu Sian popolon centoble; ili ĉiuj, ho reĝo, mia sinjoro, estas ja servantoj por mia
 
@@ -13994,9 +13112,7 @@ eltiri glavon. 6 La Levidojn kaj la Benjamenidojn li ne kalkulis inter
 
 ili, ĉar antipatia estis al Joab la vorto de la reĝo. 7 Kaj tiu afero mal-plaĉis al Dio, kaj Li frapis Izraelon. 8 Tiam David diris al Dio: Mi
 
-forte pekis, farante tiun aferon. Sed nun, pardonu do la malbonagon de Via servanto; ĉar mi agis tre malsaĝe. 9 Kaj la Eternulo pa-
-
-rolis al Gad, la viziisto de David, dirante: 10 Iru kaj diru al David:
+forte pekis, farante tiun aferon. Sed nun, pardonu do la malbonagon de Via servanto; ĉar mi agis tre malsaĝe. 9 Kaj la Eternulo parolis al Gad, la viziisto de David, dirante: 10 Iru kaj diru al David:
 
 Tiele diras la Eternulo: Tri punojn Mi proponas al vi; elektu al vi
 
@@ -14023,9 +13139,7 @@ Izraelidoj sepdek mil homoj. 15 Kaj Dio sendis anĝelon al Jerusalem,
 
 por fari en ĝi ekstermon. Sed kiam li komencis la ekstermadon, la
 
-Eternulo rigardis, kaj bedaŭris la malbonon, kaj diris al la anĝeloekstermanto: Sufiĉe! nun haltigu vian manon! La anĝelo de la Eter-
-
-nulo staris tiam apud la draŝejo de Ornan, la Jebusido. 16 David levis
+Eternulo rigardis, kaj bedaŭris la malbonon, kaj diris al la anĝeloekstermanto: Sufiĉe! nun haltigu vian manon! La anĝelo de la Eternulo staris tiam apud la draŝejo de Ornan, la Jebusido. 16 David levis
 
 siajn okulojn, kaj ekvidis la anĝelon de la Eternulo, starantan inter
 
@@ -14050,9 +13164,7 @@ por ĝia plena prezo donu ĝin al mi, por ke ĉesiĝu la pesto inter la
 
 popolo. 23 Kaj Ornan diris al David: Prenu al vi; mia sinjoro la reĝo
 
-faru tion, kio plaĉas al li; vidu, mi fordonas la bovojn por bruloferoj, la draŝilojn por ligno, kaj la tritikon por farunofero; ĉion mi for-
-
-donas. 24 Sed la reĝo David diris al Ornan: Ne; mi volas aĉeti pro
+faru tion, kio plaĉas al li; vidu, mi fordonas la bovojn por bruloferoj, la draŝilojn por ligno, kaj la tritikon por farunofero; ĉion mi fordonas. 24 Sed la reĝo David diris al Ornan: Ne; mi volas aĉeti pro
 
 plena prezo; ĉar mi ne oferportos vian propraĵon al la Eternulo, kaj
 
@@ -14066,9 +13178,7 @@ la Eternulo; kaj Li respondis al li per fajro el la ĉielo sur la altaron
 
 de la brulofero. 27 Kaj la Eternulo ordonis al la anĝelo, ke li remetu sian glavon en ĝian ingon.
 
-28 En tiu tempo, vidante, ke la Eternulo respondis al li sur la draŝejo de Ornan, la Jebusido, David alportis tie oferon. 29 La taberna-
-
-klo de la Eternulo, kiun faris Moseo en la dezerto, kaj la altaro de
+28 En tiu tempo, vidante, ke la Eternulo respondis al li sur la draŝejo de Ornan, la Jebusido, David alportis tie oferon. 29 La tabernaklo de la Eternulo, kiun faris Moseo en la dezerto, kaj la altaro de
 
 bruloferoj, estis en tiu tempo sur altaĵo en Gibeon. 30 Sed David ne
 
@@ -14101,9 +13211,7 @@ devas esti granda, por ke Lia nomo kaj gloro estu konata en ĉiuj landoj. Tial m
 
 morto.
 
-6 Kaj li alvokis sian filon Salomono, kaj testamentis al li, ke li konstruu domon por la Eternulo, Dio de Izrael. 7 Kaj David diris al Sa-
-
-lomono: Mia filo, mi havis la intencon konstrui domon al la nomo
+6 Kaj li alvokis sian filon Salomono, kaj testamentis al li, ke li konstruu domon por la Eternulo, Dio de Izrael. 7 Kaj David diris al Salomono: Mia filo, mi havis la intencon konstrui domon al la nomo
 
 de la Eternulo, mia Dio; 8 sed aperis pri mi vorto de la Eternulo,
 
@@ -14113,15 +13221,11 @@ vi ne devas konstrui domon al Mia nomo; ĉar multe da sango vi
 
 verŝis antaŭ Mi sur la teron. 9 Jen filo naskiĝos al vi; li estos homo
 
-de paco, kaj Mi donos al li pacon en rilato al ĉiuj liaj malamikoj ĉirkaŭe; Salomono estos lia nomo, kaj pacon kaj trankvilecon Mi do-
-
-nos al Izrael en lia tempo. 10 Li konstruos domon al Mia nomo; li
+de paco, kaj Mi donos al li pacon en rilato al ĉiuj liaj malamikoj ĉirkaŭe; Salomono estos lia nomo, kaj pacon kaj trankvilecon Mi donos al Izrael en lia tempo. 10 Li konstruos domon al Mia nomo; li
 
 estos al Mi filo, kaj Mi estos al li patro; kaj Mi fortikigos la tronon
 
-de lia reĝado super Izrael por ĉiam. 11 Nun, ho mia filo, la Eternulo estu kun vi, por ke vi sukcesu kaj konstruu la domon de la Eter-
-
-nulo, via Dio, kiel Li diris pri vi. 12 La Eternulo donu al vi saĝon kaj
+de lia reĝado super Izrael por ĉiam. 11 Nun, ho mia filo, la Eternulo estu kun vi, por ke vi sukcesu kaj konstruu la domon de la Eternulo, via Dio, kiel Li diris pri vi. 12 La Eternulo donu al vi saĝon kaj
 
 kompetentecon, kaj Li faru vin ordonanto super Izrael, por ke vi
 
@@ -14133,9 +13237,7 @@ de la Eternulo cent mil kikarojn da oro, kaj milionon da kikaroj da
 
 arĝento, kaj kupron kaj feron en nekalkulebla kvanto, ĉar estas multe da ĝi; ankaŭ lignon kaj ŝtonojn mi pretigis; kaj vi povas aldoni al
 
-tio. 15 Vi havas multe da farontoj de la laboroj, masonistojn kaj ĉarpentistojn kaj kompetentulojn pri ĉiaj aferoj. 16 La oro, arĝento, ku-
-
-pro, kaj fero estas en nekalkulebla kvanto; leviĝu kaj faru, kaj la
+tio. 15 Vi havas multe da farontoj de la laboroj, masonistojn kaj ĉarpentistojn kaj kompetentulojn pri ĉiaj aferoj. 16 La oro, arĝento, kupro, kaj fero estas en nekalkulebla kvanto; leviĝu kaj faru, kaj la
 
 Eternulo estu kun vi. 17 Kaj David ordonis al ĉiuj estroj de Izrael, ke
 
@@ -14166,17 +13268,13 @@ glorantoj de la Eternulo per instrumentoj, kiujn mi faris por glorado. 6 Kaj Dav
 
 Kehat, kaj Merari. 7 La Gerŝonidoj: Ladan kaj ŝimei. 8 La filoj de
 
-Ladan: la ĉefo Je˛iel, Zetam, kaj Joel— tri. 9 La filoj de ŝimei: ŝelomit, ˘aziel, kaj Haran—tri. Tio estas la ĉefoj de patrodomoj de La-
-
-dan. 10 Kaj la filoj de ŝimei: Jaąt, Zina, Jeuŝ, kaj Beria. Tio estas la
+Ladan: la ĉefo Je˛iel, Zetam, kaj Joel— tri. 9 La filoj de ŝimei: ŝelomit, ˘aziel, kaj Haran—tri. Tio estas la ĉefoj de patrodomoj de Ladan. 10 Kaj la filoj de ŝimei: Jaąt, Zina, Jeuŝ, kaj Beria. Tio estas la
 
 filoj de ŝimei—kvar. 11 Jaąt estis la ĉefo, Zina estis la dua; Jeuŝ kaj
 
 Beria havis nemulte da infanoj, tial ili ĉe la kalkulado prezentis unu
 
-patrodomon. 12 La filoj de Kehat: Amram, Jichar, ˘ebron, kaj Uziel—kvar. 13 La filoj de Amram: Aaron kaj Moseo. Aaron estis apar-
-
-tigita kaj sanktigita por la plejsanktejo, li kaj liaj idoj por ĉiam, por incensadi antaŭ la Eternulo, por servadi al Li kaj por benadi en Lia
+patrodomon. 12 La filoj de Kehat: Amram, Jichar, ˘ebron, kaj Uziel—kvar. 13 La filoj de Amram: Aaron kaj Moseo. Aaron estis apartigita kaj sanktigita por la plejsanktejo, li kaj liaj idoj por ĉiam, por incensadi antaŭ la Eternulo, por servadi al Li kaj por benadi en Lia
 
 
 nomo eterne. 14 Moseo estis homo de Dio, kaj liaj idoj estis alkalkulitaj al la tribo de Levi. 15 La filoj de Moseo: Gerŝom kaj Eliezer.
@@ -14197,23 +13295,17 @@ laŭkapa nombro, kiuj faradis la laboron de servado en la domo de
 
 la Eternulo, komencante de la aĝo de dudek jaroj kaj plue. 25 ĉar
 
-David diris: La Eternulo, Dio de Izrael, donis ripozon al Sia popolo; kaj Li enloĝiĝis en Jerusalem por ĉiam. 26 Kaj la Levidoj ne be-
-
-zonis portadi la tabernaklon kaj ĉiujn ĝiajn vazojn por la servado en
+David diris: La Eternulo, Dio de Izrael, donis ripozon al Sia popolo; kaj Li enloĝiĝis en Jerusalem por ĉiam. 26 Kaj la Levidoj ne bezonis portadi la tabernaklon kaj ĉiujn ĝiajn vazojn por la servado en
 
 ĝi. 27 Laŭ la lastaj ordonoj de David estis kalkulitaj la Levidoj, havantaj la aĝon de dudek jaroj kaj pli. 28 Ilia ofico estis helpi al la
 
-Aaronidoj ĉe la servado en la domo de la Eternulo, zorgi pri la kortoj, pri la ĉambroj, pri la pureco de ĉio sankta, kaj plenumi la labo-
-
-ron en la domo de Dio; 29 zorgi pri la pano de propono, pri la faruno
+Aaronidoj ĉe la servado en la domo de la Eternulo, zorgi pri la kortoj, pri la ĉambroj, pri la pureco de ĉio sankta, kaj plenumi la laboron en la domo de Dio; 29 zorgi pri la pano de propono, pri la faruno
 
 por farunoferoj, pri la macoj, pri la patoj, pri la rostado, kaj pri ĉia
 
 mezurado kaj pesado; 30 stari ĉiumatene, por kanti laŭdon kaj gloron al la Eternulo, tiel same ankaŭ vespere; 31 fari ĉiujn bruloferojn
 
-al la Eternulo en la sabatoj, monatkomencoj, kaj festoj, laŭ ilia nombro, laŭ la preskribo pri ili, ĉiam antaŭ la Eternulo; 32 servi por deĵo-
-
-rado ĉe la tabernaklo de kunveno, ĉe la sanktaĵoj, kaj apud siaj fratoj la Aaronidoj ĉe la servado en la domo de la Eternulo.
+al la Eternulo en la sabatoj, monatkomencoj, kaj festoj, laŭ ilia nombro, laŭ la preskribo pri ili, ĉiam antaŭ la Eternulo; 32 servi por deĵorado ĉe la tabernaklo de kunveno, ĉe la sanktaĵoj, kaj apud siaj fratoj la Aaronidoj ĉe la servado en la domo de la Eternulo.
 
 
 ĉapitro
@@ -14250,9 +13342,7 @@ sepa por Hakoc, la oka por Abija, 11 la naŭa por Jeŝua, la deka por
 
 ŝeąnja, 12 la dek-unua por Eljaŝib, la dek-dua por Jakim, 13 la dektria por ˘upa, la dek-kvara por Jeŝebab, 14 la dek-kvina por Bilga,
 
-la dek-sesa por Imer, 15 la dek-sepa por ˘ezir, la dek-oka por Hapicec, 16 la dek-naŭa por Peta˛ja, la dudeka por Jeęzkel, 17 la du-
-
-dek-unua por Ja˛in, la dudek-dua por Gamul, 18 la dudek-tria por
+la dek-sesa por Imer, 15 la dek-sepa por ˘ezir, la dek-oka por Hapicec, 16 la dek-naŭa por Peta˛ja, la dudeka por Jeęzkel, 17 la dudek-unua por Ja˛in, la dudek-dua por Gamul, 18 la dudek-tria por
 
 Delaja, la dudek-kvara por Maazja. 19 Tio estis ilia ordo ĉe ilia servado, por iri en la domon de la Eternulo laŭ la preskribo donita per
 
@@ -14327,9 +13417,7 @@ la dudek-kvara por Romamti-Ezer; liaj filoj kaj fratoj estis dek du.
 
 1 La klasoj de la pordegistoj: el la Kora˛idoj: Meŝelemja, filo de Kore, el la filoj de Asaf. 2 Meŝelemja havis filojn: la unuenaskito estis
 
-Zeąrja, la dua estis Jediael, la tria estis Zebadja, la kvara estis Jatniel; 3 la kvina estis Elam, la sesa estis Jehoąnan, la sepa estis El-
-
-jehoenaj. 4 Obed-Edom havis filojn: ŝemaja estis la unuenaskito, Jehozabad la dua, Joa˛ la tria, Saąr la kvara, Netanel la kvina, 5 Ami-
+Zeąrja, la dua estis Jediael, la tria estis Zebadja, la kvara estis Jatniel; 3 la kvina estis Elam, la sesa estis Jehoąnan, la sepa estis Eljehoenaj. 4 Obed-Edom havis filojn: ŝemaja estis la unuenaskito, Jehozabad la dua, Joa˛ la tria, Saąr la kvara, Netanel la kvina, 5 Ami-
 
 el la sesa, Isaąr la sepa, Peultaj la oka; ĉar benis lin Dio. 6 Al lia filo ŝemaja naskiĝis filoj, kiuj regis en siaj patrodomoj, ĉar ili estis bravaj homoj. 7 La filoj de ŝemaja: Otni, Refael, Obed, Elzabad, liaj
 
@@ -14363,9 +13451,7 @@ Merariidoj.
 
 kaj super la trezoroj de la sanktaĵoj. 21 El la idoj de Ladan, idoj de
 
-la Gerŝonido Ladan, ĉefoj de patrodomoj de la Gerŝonido Ladan estis la Je˛ielidoj. 22 La Je˛ielidoj: Zetam, kaj Joel, lia frato, estis super la trezoroj de la domo de la Eternulo. 23 El la Amramidoj, Jicha-
-
-ridoj, ˘ebronidoj, kaj Uzielidoj, 24 ŝebuel, ido de Gerŝom, filo de
+la Gerŝonido Ladan, ĉefoj de patrodomoj de la Gerŝonido Ladan estis la Je˛ielidoj. 22 La Je˛ielidoj: Zetam, kaj Joel, lia frato, estis super la trezoroj de la domo de la Eternulo. 23 El la Amramidoj, Jicharidoj, ˘ebronidoj, kaj Uzielidoj, 24 ŝebuel, ido de Gerŝom, filo de
 
 Moseo, estis estro super la trezoroj. 25 Lia frato Eliezer havis filon
 
@@ -14442,9 +13528,7 @@ Jehudaidoj: Elihu, el la fratoj de David; de la Isaąridoj: Omri, filo
 
 de Miąel; 19 de la Zebulunidoj: Jiŝmaja, filo de Obadja; de la Naftaliidoj: Jerimot, filo de Azriel; 20 de la Efraimidoj: Hoŝea, filo de
 
-Azazja; de la duontribo de Manase: Joel, filo de Pedaja; 21 de la duontribo de Manase en Gilead: Jido, filo de Zeąrja; de la Benjame-
-
-nidoj: Jaasiel, filo de Abner; 22 de la Danidoj: Azarel, filo de Jeroąm. Tio estis la estroj de la triboj de Izrael. 23 Sed David ne faris
+Azazja; de la duontribo de Manase: Joel, filo de Pedaja; 21 de la duontribo de Manase en Gilead: Jido, filo de Zeąrja; de la Benjamenidoj: Jaasiel, filo de Abner; 22 de la Danidoj: Azarel, filo de Jeroąm. Tio estis la estroj de la triboj de Izrael. 23 Sed David ne faris
 
 
 kalkulon de tiuj, kiuj havis la aĝon de malpli ol dudek jaroj; ĉar la
@@ -14471,9 +13555,7 @@ en la vinberĝardenoj estis Zabdi, la ŝefamano. 28 Super la olivarboj
 
 kaj super la sikomoroj, kiuj estis en la valo, estis Baal-˘anan, la Gederano; super la provizoj de oleo estis Joaŝ. 29 Super la bovoj, kiuj
 
-paŝtiĝis en ŝaron, estis ŝitraj, la ŝaronano; super la bovoj en la valoj estis ŝafat, filo de Adlaj. 30 Super la kameloj estis Obil, la Iŝma-
-
-elido; super la azeninoj estis Je˛deja, la Meronotano. 31 Super la
+paŝtiĝis en ŝaron, estis ŝitraj, la ŝaronano; super la bovoj en la valoj estis ŝafat, filo de Adlaj. 30 Super la kameloj estis Obil, la Iŝmaelido; super la azeninoj estis Je˛deja, la Meronotano. 31 Super la
 
 ŝafoj estis Jaziz, la Hagarido. ĉiuj ĉi tiuj estis estroj super la havaĵoj, kiujn posedis la reĝo David.
 
@@ -14492,9 +13574,7 @@ de la triboj, la estrojn de la apartaĵoj, kiuj servis al la reĝo, la milestroj
 brutoj de la reĝo kaj de liaj filoj, ankaŭ la korteganojn, heroojn, kaj
 
 
-ĉiujn distingitojn. 2 Kaj la reĝo David stariĝis sur siaj piedoj, kaj diris: Aŭskultu min, ho miaj fratoj kaj mia popolo! Mi intencis kon-
-
-strui domon de ripozo por la kesto de interligo de la Eternulo kaj
+ĉiujn distingitojn. 2 Kaj la reĝo David stariĝis sur siaj piedoj, kaj diris: Aŭskultu min, ho miaj fratoj kaj mia popolo! Mi intencis konstrui domon de ripozo por la kesto de interligo de la Eternulo kaj
 
 por piedbenketo por nia Dio, kaj mi preparis min, por konstrui.
 
@@ -14516,9 +13596,7 @@ Eternulo super Izrael. 6 Kaj Li diris al mi: Via filo Salomono, li konstruos Mia
 
 filon, kaj Mi estos al li patro. 7 Kaj Mi fortikigos lian regnon por
 
-ĉiam, se li persistos en la plenumado de Miaj ordonoj kaj preskriboj kiel ĝis nun. 8 Kaj nun antaŭ la okuloj de la tuta Izrael, la komu-
-
-numo de la Eternulo, kaj antaŭ la oreloj de nia Dio: observu kaj
+ĉiam, se li persistos en la plenumado de Miaj ordonoj kaj preskriboj kiel ĝis nun. 8 Kaj nun antaŭ la okuloj de la tuta Izrael, la komunumo de la Eternulo, kaj antaŭ la oreloj de nia Dio: observu kaj
 
 atentu ĉiujn ordonojn de la Eternulo, via Dio, por ke vi posedu ĉi
 
@@ -14550,9 +13628,7 @@ Eternulo; 14 ankaŭ la oron, laŭ la pezo de la oro por ĉiuj objektoj de
 
 servado, kaj la pezon de ĉiuj arĝentaj objektoj de servado; 15 ankaŭ
 
-la pezon de la oraj kandelabroj kaj de iliaj oraj lucernoj, montrante aparte la pezon de ĉiu kandelabro kaj de ĝiaj lucernoj, kaj la pe-
-
-zon de la arĝentaj kandelabroj, de ĉiu kandelabro kaj de ĝiaj lucernoj, laŭ la destino de ĉiu kandelabro. 16 Li donis ankaŭ la pezon de
+la pezon de la oraj kandelabroj kaj de iliaj oraj lucernoj, montrante aparte la pezon de ĉiu kandelabro kaj de ĝiaj lucernoj, kaj la pezon de la arĝentaj kandelabroj, de ĉiu kandelabro kaj de ĝiaj lucernoj, laŭ la destino de ĉiu kandelabro. 16 Li donis ankaŭ la pezon de
 
 la oro por la tabloj de propono, por ĉiu tablo aparte, kaj de la arĝento por la tabloj arĝentaj; 17 ankaŭ por la forkoj, aspergaj kalikoj,
 
@@ -14579,9 +13655,7 @@ lerteco en ĉiu laboro; kaj la estroj kaj la tuta popolo plenumos ĉiujn viajn v
 
 1 Kaj la reĝo David diris al la tuta komunumo: Mia filo Salomono,
 
-la sola, kiun elektis la Eternulo, estas juna kaj neforta, kaj la laboro estas granda; ĉar ne por homo estas la loĝejo, sed por Dio la Eter-
-
-nulo. 2 Mi preparis per mia tuta forto por la domo de mia Dio oron
+la sola, kiun elektis la Eternulo, estas juna kaj neforta, kaj la laboro estas granda; ĉar ne por homo estas la loĝejo, sed por Dio la Eternulo. 2 Mi preparis per mia tuta forto por la domo de mia Dio oron
 
 por la oraj objektoj, arĝenton por la arĝentaj, kupron por la kupraj,
 
@@ -14623,9 +13697,7 @@ grandeco, potenco, majesto, venko, kaj gloro, ĉar ĉio en la ĉielo kaj
 
 sur la tero estas Via; al Vi, ho Eternulo, apartenas la reĝado, kaj Vi
 
-estas alte super ĉiuj estroj. 12 Riĉeco kaj honoro venas de Vi; Vi regas super ĉio; en Via mano estas forto kaj potenco; Via mano po-
-
-vas ĉion grandigi kaj fortikigi. 13 Kaj nun, ho nia Dio, ni dankas Vin,
+estas alte super ĉiuj estroj. 12 Riĉeco kaj honoro venas de Vi; Vi regas super ĉio; en Via mano estas forto kaj potenco; Via mano povas ĉion grandigi kaj fortikigi. 13 Kaj nun, ho nia Dio, ni dankas Vin,
 
 kaj ni gloras Vian majestan nomon. 14 ĉar kiu estas mi, kaj kio estas mia popolo, ke mi havis la forton, por oferi tiom? de Vi estas ĉio,
 
@@ -14655,9 +13727,7 @@ David diris al la tuta komunumo: Benu la Eternulon, vian Dion. Kaj
 
 la tuta komunumo benis la Eternulon, Dion de iliaj patroj; kaj ili
 
-kliniĝis kun adoro antaŭ la Eternulo kaj antaŭ la reĝo. 21 Kaj ili faris buĉoferojn al la Eternulo. Kaj en la sekvanta tago ili alportis brul-
-
-oferojn al la Eternulo: mil bovojn, mil virŝafojn, mil ŝafidojn, kune
+kliniĝis kun adoro antaŭ la Eternulo kaj antaŭ la reĝo. 21 Kaj ili faris buĉoferojn al la Eternulo. Kaj en la sekvanta tago ili alportis bruloferojn al la Eternulo: mil bovojn, mil virŝafojn, mil ŝafidojn, kune
 
 kun iliaj verŝoferoj, kaj multe da oferoj por la tuta Izrael. 22 Kaj ili
 
@@ -14686,9 +13756,7 @@ sep jarojn, kaj en Jerusalem li reĝis tridek tri jarojn. 38 Kaj li mortis en bo
 
 ekreĝis lia filo Salomono. 29 La historio de la reĝo David, la antaŭa
 
-kaj la posta, estas priskribita en la kroniko de la antaŭvidisto Samuel, en la kroniko de la profeto Natan, kaj en la kroniko de la viziis-
-
-to Gad; 30 lia tuta reĝado, lia potenco, kaj la tempo, kiun travivis li
+kaj la posta, estas priskribita en la kroniko de la antaŭvidisto Samuel, en la kroniko de la profeto Natan, kaj en la kroniko de la viziisto Gad; 30 lia tuta reĝado, lia potenco, kaj la tempo, kiun travivis li
 
 kaj Izrael kaj ĉiuj regnoj de la landoj.
 
@@ -14731,10 +13799,7 @@ donu al mi nun saĝecon kaj sciadon, por ke mi povosciu eliradi kaj
 
 eniradi antaŭ tiu popolo; ĉar kiu povas regi tiun Vian grandan popolon? 11 Tiam Dio diris al Salomono: Pro tio, ke ĉi tio estis en via
 
-koro, kaj vi ne petis riĉecon, nek havaĵojn, nek gloron, nek la animon de viaj malamikoj, kaj eĉ longan vivon vi ne petis, sed vi pe-
-
-
-tis por vi saĝecon kaj sciadon, por regi Mian popolon, super kiu Mi
+koro, kaj vi ne petis riĉecon, nek havaĵojn, nek gloron, nek la animon de viaj malamikoj, kaj eĉ longan vivon vi ne petis, sed vi petis por vi saĝecon kaj sciadon, por regi Mian popolon, super kiu Mi
 
 faris vin reĝo: 12 pro tio saĝeco kaj sciado estas donataj al vi; sed
 
@@ -14752,9 +13817,7 @@ de ĉaroj kaj ĉe la reĝo en Jerusalem. 15 Kaj la reĝo atingis tion, ke la
 
 arĝento kaj oro estis en Jerusalem kiel ŝtonoj, kaj la cedroj estis en
 
-tiel granda kvanto, kiel la sikomoroj sur la malaltaj lokoj. 16 La ĉevalojn al Salomono oni venigadis el Egiptujo; kaj societo de komer-
-
-cistoj de la reĝo aĉetadis ilin amase laŭ difinita prezo. 17 Ili liveradis el Egiptujo ĉiun ĉaron pro sescent sikloj da arĝento, kaj ĉiun ĉe-
+tiel granda kvanto, kiel la sikomoroj sur la malaltaj lokoj. 16 La ĉevalojn al Salomono oni venigadis el Egiptujo; kaj societo de komercistoj de la reĝo aĉetadis ilin amase laŭ difinita prezo. 17 Ili liveradis el Egiptujo ĉiun ĉaron pro sescent sikloj da arĝento, kaj ĉiun ĉe-
 
 valon pro cent kvindek; tiel same ili estis liverataj per iliaj manoj al
 
@@ -14831,9 +13894,7 @@ per flosoj sur la maro ĝis Jafo; kaj vi venigos tion en Jerusalemon.
 
 Izrael post la kalkulado, kiun aranĝis lia patro David; kaj troviĝis da
 
-ili cent kvindek tri mil sescent. 18 Kaj li faris el ili sepdek mil portistojn, okdek mil montajn ŝtonhakistojn, kaj tri mil sescent kontro-
-
-listojn, por devigadi la popolon labori.
+ili cent kvindek tri mil sescent. 18 Kaj li faris el ili sepdek mil portistojn, okdek mil montajn ŝtonhakistojn, kaj tri mil sescent kontrolistojn, por devigadi la popolon labori.
 
 ĉapitro
 
@@ -14841,9 +13902,7 @@ listojn, por devigadi la popolon labori.
 
 sur la loko, kiun David pretigis, sur la loko de la draŝejo de Ornan,
 
-la Jebusido. 2 Li komencis konstrui en la dua tago de la dua monato, en la kvara jaro de sia reĝado. 3 Kaj jene Salomono faris la fun-
-
-damenton, por konstrui la domon de Dio: la longo estis laŭ la antaŭa ulnomezuro sesdek ulnoj, kaj la larĝo dudek ulnoj; 4 la porti-
+la Jebusido. 2 Li komencis konstrui en la dua tago de la dua monato, en la kvara jaro de sia reĝado. 3 Kaj jene Salomono faris la fundamenton, por konstrui la domon de Dio: la longo estis laŭ la antaŭa ulnomezuro sesdek ulnoj, kaj la larĝo dudek ulnoj; 4 la porti-
 
 ko laŭlonge de la domo havis simile al la larĝo de la domo dudek
 
@@ -14855,9 +13914,7 @@ pura oro kaj faris sur ĝi palmornamojn kaj ĉenornamojn. 6 Kaj li
 
 garnis la domon per multekostaj ŝtonoj por beleco; la oro estis oro
 
-Parvaima. 7 Kaj li kovris la domon, la trabojn, la sojlojn, ĝiajn murojn, kaj ĝiajn pordojn per oro, kaj li skulptigis kerubojn sur la mu-
-
-roj. 8 Kaj li faris la plejsanktejon; ĝia longo, konforme al la larĝo de
+Parvaima. 7 Kaj li kovris la domon, la trabojn, la sojlojn, ĝiajn murojn, kaj ĝiajn pordojn per oro, kaj li skulptigis kerubojn sur la muroj. 8 Kaj li faris la plejsanktejon; ĝia longo, konforme al la larĝo de
 
 la domo, estis dudek ulnoj, kaj ĝia larĝo estis dudek ulnoj; kaj li tegis ĝin per bona oro en la kvanto de sescent kikaroj. 9 Por la najloj
 
@@ -14867,9 +13924,7 @@ oro. 10 Kaj en la plejsanktejo li faris du kerubojn artiste faritajn kaj
 
 tegis ilin per oro. 11 La flugiloj de la keruboj havis la longon de dudek ulnoj; unu flugilo, havanta kvin ulnojn, tuŝiĝis kun la muro de
 
-la domo, kaj la dua flugilo, havanta kvin ulnojn, tuŝiĝis kun la flugilo de la dua kerubo. 12 Ankaŭ ĉe la dua kerubo unu flugilo, havan-
-
-ta kvin ulnojn, tuŝiĝis kun la muro de la domo, kaj la dua flugilo,
+la domo, kaj la dua flugilo, havanta kvin ulnojn, tuŝiĝis kun la flugilo de la dua kerubo. 12 Ankaŭ ĉe la dua kerubo unu flugilo, havanta kvin ulnojn, tuŝiĝis kun la muro de la domo, kaj la dua flugilo,
 
 havanta kvin ulnojn, tuŝiĝis kun la flugilo de la alia kerubo. 13 La
 
@@ -14877,9 +13932,7 @@ flugiloj de tiuj keruboj estis etenditaj sur la spaco de dudek ulnoj;
 
 ili staris sur siaj piedoj, kaj iliaj vizaĝoj estis turnitaj al la domo.
 
-Kaj li faris la kurtenon el ŝtofo blua, purpura, kaj ruĝa, kaj el bisino; kaj li faris sur ĝi kerubojn. 15 Kaj li faris antaŭ la domo du ko-
-
-lonojn, havantajn la longon de tridek kvin ulnoj, kaj la kapitelo supre havis kvin ulnojn. 16 Kaj li faris ĉenojn en la plejsanktejo kaj
+Kaj li faris la kurtenon el ŝtofo blua, purpura, kaj ruĝa, kaj el bisino; kaj li faris sur ĝi kerubojn. 15 Kaj li faris antaŭ la domo du kolonojn, havantajn la longon de tridek kvin ulnoj, kaj la kapitelo supre havis kvin ulnojn. 16 Kaj li faris ĉenojn en la plejsanktejo kaj
 
 metis ilin sur la supron de la kolonoj; kaj li faris cent granatojn kaj
 
@@ -14995,9 +14048,7 @@ fratoj—en bisinaj vestoj, kun cimbaloj, psalteroj, kaj harpoj, staris
 oriente de la altaro, kaj kun ili cent dudek pastroj, trumpetantaj per
 
 
-trumpetoj; 13 kaj ili estis kvazaŭ unu, la trumpetantoj kaj la kantantoj; kaj oni aŭdis kvazaŭ unu voĉon, laŭdantan kaj dankantan an-
-
-taŭ la Eternulo; kaj kiam ektondris la voĉo de la trumpetoj kaj cimbaloj kaj aliaj muzikaj instrumentoj, kaj de la glorkantado al la Eter-
+trumpetoj; 13 kaj ili estis kvazaŭ unu, la trumpetantoj kaj la kantantoj; kaj oni aŭdis kvazaŭ unu voĉon, laŭdantan kaj dankantan antaŭ la Eternulo; kaj kiam ektondris la voĉo de la trumpetoj kaj cimbaloj kaj aliaj muzikaj instrumentoj, kaj de la glorkantado al la Eter-
 
 nulo, ke Li estas bona kaj ke Lia favorkoreco estas eterna: tiam la
 
@@ -15015,15 +14066,11 @@ Via restado eterna. 3 Kaj la reĝo turnis sian vizaĝon kaj benis la tutan komun
 
 4 Kaj li diris: Benata estu la Eternulo, Dio de Izrael, kiu parolis per
 
-Sia buŝo al mia patro David, kaj nun plenumis per Sia mano, dirante: 5 De post la tago, kiam Mi elkondukis Mian popolon el la lan-
-
-do Egipta, Mi elektis neniun urbon inter ĉiuj triboj de Izrael, por
+Sia buŝo al mia patro David, kaj nun plenumis per Sia mano, dirante: 5 De post la tago, kiam Mi elkondukis Mian popolon el la lando Egipta, Mi elektis neniun urbon inter ĉiuj triboj de Izrael, por
 
 konstrui domon, en kiu estus Mia nomo; kaj Mi ne elektis homon,
 
-ke li estu reganto super Mia popolo Izrael. 6 Sed Mi elektis Jerusalemon, ke Mia nomo tie estu; kaj Mi elektis Davidon, ke li estu su-
-
-per Mia popolo Izrael. 7 Mia patro David havis la intencon konstrui
+ke li estu reganto super Mia popolo Izrael. 6 Sed Mi elektis Jerusalemon, ke Mia nomo tie estu; kaj Mi elektis Davidon, ke li estu super Mia popolo Izrael. 7 Mia patro David havis la intencon konstrui
 
 domon al la nomo de la Eternulo, Dio de Izrael. 8 Sed la Eternulo
 
@@ -15052,9 +14099,7 @@ komunumo de Izrael, etendis siajn manojn al la ĉielo), 14 kaj li parolis: Ho Et
 
 ĉielo nek sur la tero; Vi konservas la interligon kaj la favorkorecon
 
-al Viaj servantoj, kiuj iradas antaŭ Vi per sia tuta koro; 15 Vi plenumis al Via servanto David, mia patro, kion Vi promesis al li; Vi pa-
-
-rolis per Via buŝo, kaj Vi plenumis per Via mano, kiel ni nun vidas.
+al Viaj servantoj, kiuj iradas antaŭ Vi per sia tuta koro; 15 Vi plenumis al Via servanto David, mia patro, kion Vi promesis al li; Vi parolis per Via buŝo, kaj Vi plenumis per Via mano, kiel ni nun vidas.
 
 16 Nun, ho Eternulo, Dio de Izrael, plenumu plue al Via servanto
 
@@ -15136,9 +14181,7 @@ nomo estas nomata ĉi tiu domo, kiun mi konstruis. 34 Kiam Via popolo eliros mil
 
 ilin sendos, kaj ili preĝos al Vi, turninte sin al ĉi tiu urbo, kiun Vi
 
-elektis, kaj al la domo, kiun mi konstruis al Via nomo: 35 tiam aŭskultu el la ĉielo ilian preĝon kaj ilian petegon, kaj defendu ilian afe-
-
-ron. 36 Se ili pekos antaŭ Vi (ĉar ne ekzistas homo, kiu ne pekus), kaj
+elektis, kaj al la domo, kiun mi konstruis al Via nomo: 35 tiam aŭskultu el la ĉielo ilian preĝon kaj ilian petegon, kaj defendu ilian aferon. 36 Se ili pekos antaŭ Vi (ĉar ne ekzistas homo, kiu ne pekus), kaj
 
 Vi ekkoleros kontraŭ ili kaj transdonos ilin al malamiko, kaj iliaj
 
@@ -15154,9 +14197,7 @@ konstruis al Via nomo: 39 tiam aŭskultu el la ĉielo, el la loko de Via
 
 loĝado, ilian preĝon kaj ilian petegon, defendu ilian aferon, kaj pardonu al Via popolo tion, per kio ili pekis antaŭ Vi. 40 Nun, ho mia
 
-Dio, Viaj okuloj estu nefermitaj kaj Viaj oreloj estu atentaj al la preĝo sur ĉi tiu loko. 41 Kaj nun leviĝu, ho Dio Eternulo, en Vian ripo-
-
-zejon, Vi kaj la arkeo de Via potenco. Viaj pastroj, ho Dio Eternulo, vestiĝu per savo, kaj Viaj fideluloj ĝuu bonon. 42 Ho Dio Eternu-
+Dio, Viaj okuloj estu nefermitaj kaj Viaj oreloj estu atentaj al la preĝo sur ĉi tiu loko. 41 Kaj nun leviĝu, ho Dio Eternulo, en Vian ripozejon, Vi kaj la arkeo de Via potenco. Viaj pastroj, ho Dio Eternulo, vestiĝu per savo, kaj Viaj fideluloj ĝuu bonon. 42 Ho Dio Eternu-
 
 lo, ne forturnu la vizaĝon de Via sanktoleito; memoru la favorkorecon koncerne Davidon, Vian servanton.
 
@@ -15243,9 +14284,7 @@ Dion de siaj patroj, kiu elkondukis ilin el la lando Egipta, kaj ili aliĝis al 
 
 ĉapitro
 
-1 Post paso de la dudek jaroj, dum kiuj Salomono konstruis la domon de la Eternulo kaj sian domon, 2 kaj post kiam Salomono kon-
-
-struis ankaŭ la urbojn, kiujn ˘iram donis al Salomono, kaj li enloĝigis tie la Izraelidojn,
+1 Post paso de la dudek jaroj, dum kiuj Salomono konstruis la domon de la Eternulo kaj sian domon, 2 kaj post kiam Salomono konstruis ankaŭ la urbojn, kiujn ˘iram donis al Salomono, kaj li enloĝigis tie la Izraelidojn,
 
 3 Salomono iris kontraŭ ˘amat-Coban kaj venkoprenis ĝin. 4 Kaj
 
@@ -15254,15 +14293,11 @@ li konstruis Tadmoron en la dezerto, kaj ĉiujn urbojn de provizoj,
 
 kiujn li konstruis en ˘amat. 5 Li ankaŭ konstruis Bet-˘oronon la
 
-supran kaj Bet-˘oronon la malsupran, urbojn fortikigitajn kun muregoj, pordoj, kaj rigliloj, 6 kaj Baalaton, kaj ĉiujn urbojn de provi-
-
-zoj, kiujn Salomono havis, kaj ĉiujn urbojn por la ĉaroj kaj la urbojn
+supran kaj Bet-˘oronon la malsupran, urbojn fortikigitajn kun muregoj, pordoj, kaj rigliloj, 6 kaj Baalaton, kaj ĉiujn urbojn de provizoj, kiujn Salomono havis, kaj ĉiujn urbojn por la ĉaroj kaj la urbojn
 
 por la rajdistoj, kaj ĉion, kion Salomono deziris konstrui en Jerusalem kaj sur Lebanon kaj en la tuta lando de sia regado. 7 Koncerne
 
-la tutan popolon, kiu restis el la ˘etidoj, Amoridoj, Perizidoj, ˘ividoj, kaj Jebusidoj, kiuj ne estis el la Izraelidoj: 8 el iliaj infanoj, kiuj restis post ili en la lando kaj kiujn la Izraelidoj ne ekstermis, Salomono faris tributulojn ĝis la nuna tago. 9 Sed el la Izraelidoj Salo-
-
-mono ne faris servantojn por liaj laboroj, ĉar ili estis militistoj, estroj de liaj korpogardistoj, estroj super liaj ĉaroj kaj super liaj rajdistoj. 10 La nombro de la ĉefaj oficistoj, kiujn havis la reĝo Salomo-
+la tutan popolon, kiu restis el la ˘etidoj, Amoridoj, Perizidoj, ˘ividoj, kaj Jebusidoj, kiuj ne estis el la Izraelidoj: 8 el iliaj infanoj, kiuj restis post ili en la lando kaj kiujn la Izraelidoj ne ekstermis, Salomono faris tributulojn ĝis la nuna tago. 9 Sed el la Izraelidoj Salomono ne faris servantojn por liaj laboroj, ĉar ili estis militistoj, estroj de liaj korpogardistoj, estroj super liaj ĉaroj kaj super liaj rajdistoj. 10 La nombro de la ĉefaj oficistoj, kiujn havis la reĝo Salomo-
 
 no, estis ducent kvindek. 11 La filinon de Faraono elkondukis Salomono el la urbo de David en la domon, kiun li konstruis por ŝi; ĉar
 
@@ -15270,9 +14305,7 @@ li diris: Virino ne devas loĝi ĉe mi en la domo de David, reĝo de
 
 Izrael, ĉar ĝi estas sankta pro tio, ke en ĝin eniris la kesto de la Eternulo.
 
-12 Tiam Salomono komencis alportadi bruloferojn al la Eternulo sur tiun altaron de la Eternulo, kiun li konstruis antaŭ la porti-
-
-ko, 13 por oferadi laŭ la ordo de ĉiu tago, konforme al la ordono de
+12 Tiam Salomono komencis alportadi bruloferojn al la Eternulo sur tiun altaron de la Eternulo, kiun li konstruis antaŭ la portiko, 13 por oferadi laŭ la ordo de ĉiu tago, konforme al la ordono de
 
 Moseo pri la sabatoj, la monatkomencoj, kaj la festoj, kiuj estis tri
 
@@ -15297,9 +14330,7 @@ tuta preta.
 
 bordo de la maro, en la lando de Edom. 18 Kaj ˘iram sendis al li per
 
-siaj servantoj ŝipojn, kaj servistojn, kiuj konis la maron; kaj ili veturis kun la servantoj de Salomono en Ofiron, kaj prenis de tie kvar-
-
-cent kvindek kikarojn da oro kaj venigis al la reĝo Salomono.
+siaj servantoj ŝipojn, kaj servistojn, kiuj konis la maron; kaj ili veturis kun la servantoj de Salomono en Ofiron, kaj prenis de tie kvarcent kvindek kikarojn da oro kaj venigis al la reĝo Salomono.
 
 ĉapitro
 
@@ -15322,9 +14353,7 @@ la reĝo: Vera estas tio, kion mi aŭdis en mia lando pri viaj aferoj kaj
 
 pri via saĝeco; 6 mi ne kredis iliajn vortojn, ĝis mi venis kaj ĝis miaj
 
-okuloj ekvidis; sed nun mi vidas, ke oni ne rakontis al mi eĉ duonon de via granda saĝeco: vi superas la famon, kiun mi aŭdis. 7 Feli-
-
-ĉaj estas viaj homoj, kaj feliĉaj estas viaj servantoj, kiuj ĉiam staras
+okuloj ekvidis; sed nun mi vidas, ke oni ne rakontis al mi eĉ duonon de via granda saĝeco: vi superas la famon, kiun mi aŭdis. 7 Feliĉaj estas viaj homoj, kaj feliĉaj estas viaj servantoj, kiuj ĉiam staras
 
 antaŭ vi kaj aŭdas vian saĝecon. 8 Benata estu la Eternulo, via Dio,
 
@@ -15378,9 +14407,7 @@ oron, arĝenton, eburon, simiojn, kaj pavojn. 22 Tiel la reĝo Salomono superis 
 
 reĝoj de la tero penis vidi Salomonon, por aŭdi lian saĝecon, kiun
 
-Dio enmetis en lian koron. 24 Kaj ili alportadis ĉiu sian donacon: vazojn arĝentajn, vazojn orajn, vestojn, batalilojn, aromaĵojn, ĉeva-
-
-lojn, kaj mulojn, ĉiujare. 25 Kaj Salomono havis kvar mil ĉevalstalojn, ĉarojn, kaj dek du mil rajdistojn; kaj li lokis ilin en la urboj de ĉaroj kaj ĉe la reĝo en Jerusalem. 26 Li regis super ĉiuj reĝoj, de la
+Dio enmetis en lian koron. 24 Kaj ili alportadis ĉiu sian donacon: vazojn arĝentajn, vazojn orajn, vestojn, batalilojn, aromaĵojn, ĉevalojn, kaj mulojn, ĉiujare. 25 Kaj Salomono havis kvar mil ĉevalstalojn, ĉarojn, kaj dek du mil rajdistojn; kaj li lokis ilin en la urboj de ĉaroj kaj ĉe la reĝo en Jerusalem. 26 Li regis super ĉiuj reĝoj, de la
 
 Rivero ĝis la lando Filiŝta kaj ĝis la limo de Egiptujo. 27 Kaj la reĝo
 
@@ -15479,9 +14506,7 @@ Reąbeam, filo de Salomono, reĝo de Judujo, kaj al ĉiuj Izraelidoj
 
 en la lando de Jehuda kaj de Benjamen jene: 4 Tiele diras la Eternulo: Ne iru kaj ne militu kontraŭ viaj fratoj; reiru ĉiu al sia domo, ĉar
 
-de Mi estas farita ĉi tiu afero. Kaj ili obeis la vortojn de la Eternulo, kaj rifuzis iri kontraŭ Jerobeamon. 5 Reąbeam loĝis en Jerusa-
-
-lem, kaj li konstruis fortikaĵojn en la urboj de Judujo. 6 Li prikonstruis Bet-Leęmon, Etamon, Tekoan, 7 Bet-Curon, So˛on, Adula-
+de Mi estas farita ĉi tiu afero. Kaj ili obeis la vortojn de la Eternulo, kaj rifuzis iri kontraŭ Jerobeamon. 5 Reąbeam loĝis en Jerusalem, kaj li konstruis fortikaĵojn en la urboj de Judujo. 6 Li prikonstruis Bet-Leęmon, Etamon, Tekoan, 7 Bet-Curon, So˛on, Adula-
 
 mon, 8 Gaton, Mareŝan, Zifon, 9 Adoraimon, La˛iŝon, Azekan,
 
@@ -15521,23 +14546,17 @@ Reąbeam starigis Abijan, filon de Maaą, kiel ĉefon, kiel princon
 
 inter siaj fratoj, intencante fari lin reĝo. 23 Li agadis prudente; li
 
-dissendis ĉiujn siajn filojn en ĉiujn regionojn de Jehuda kaj de Benjamen, en ĉiujn fortikigitajn urbojn; li donis al ili grandajn vivrime-
-
-dojn kaj prenis por ili multe da edzinoj.
+dissendis ĉiujn siajn filojn en ĉiujn regionojn de Jehuda kaj de Benjamen, en ĉiujn fortikigitajn urbojn; li donis al ili grandajn vivrimedojn kaj prenis por ili multe da edzinoj.
 
 ĉapitro
 
 1 Kiam fortikiĝis la regno de Reąbeam kaj li fariĝis forta, li forlasis la instruon de la Eternulo, kaj kun li la tuta Izrael. 2 En la kvina
 
-jaro de la reĝo Reąbeam iris ŝiŝak, reĝo de Egiptujo, kontraŭ Jerusalemon (ĉar ili pekis kontraŭ la Eternulo) 3 kun mil ducent ĉa-
-
-roj kaj sesdek mil rajdistoj; sennombra estis la popolo, kiu venis kun
+jaro de la reĝo Reąbeam iris ŝiŝak, reĝo de Egiptujo, kontraŭ Jerusalemon (ĉar ili pekis kontraŭ la Eternulo) 3 kun mil ducent ĉaroj kaj sesdek mil rajdistoj; sennombra estis la popolo, kiu venis kun
 
 li el Egiptujo: la Luboj, Sukioj, kaj Etiopoj. 4 Kaj li venkoprenis la
 
-fortikigitajn urbojn de Judujo kaj aliris ĝis Jerusalem. 5 Tiam la profeto ŝemaja venis al Reąbeam, kaj al la estroj de Judujo, kiuj kolek-
-
-tiĝis en Jerusalem pro ŝiŝak, kaj li diris al ili: Tiele diras la Eternulo: Vi forlasis Min, tial ankaŭ Mi forlasas vin en la manojn de ŝiŝak.
+fortikigitajn urbojn de Judujo kaj aliris ĝis Jerusalem. 5 Tiam la profeto ŝemaja venis al Reąbeam, kaj al la estroj de Judujo, kiuj kolektiĝis en Jerusalem pro ŝiŝak, kaj li diris al ili: Tiele diras la Eternulo: Vi forlasis Min, tial ankaŭ Mi forlasas vin en la manojn de ŝiŝak.
 
 6 Tiam humiliĝis la estroj de Izrael kaj la reĝo, kaj diris: Justa estas
 
@@ -15550,9 +14569,7 @@ sur Jerusalemon per ŝiŝak; 8 tamen ili estos liaj subuloj, por ke ili
 
 eksciu, kio estas servado al Mi kaj servado al teraj regnoj. 9 Kaj ŝiŝak, reĝo de Egiptujo, iris kontraŭ Jerusalemon, kaj li forprenis la
 
-trezorojn de la domo de la Eternulo kaj la trezorojn de la reĝa domo, ĉion li prenis; li prenis ankaŭ la orajn ŝildojn, kiujn faris Salo-
-
-mono. 10 Kaj la reĝo Reąbeam faris anstataŭ ili ŝildojn kuprajn, kaj
+trezorojn de la domo de la Eternulo kaj la trezorojn de la reĝa domo, ĉion li prenis; li prenis ankaŭ la orajn ŝildojn, kiujn faris Salomono. 10 Kaj la reĝo Reąbeam faris anstataŭ ili ŝildojn kuprajn, kaj
 
 transdonis ilin en la manojn de la estroj de korpogardistoj, kiuj gardadis la enirejon de la reĝa domo. 11 Kaj ĉiufoje, kiam la reĝo iris en
 
@@ -15586,10 +14603,7 @@ filo Abija.
 
 ĉapitro
 
-1 En la dek-oka jaro de la reĝo Jerobeam ekreĝis Abija super Judujo. 2 Tri jarojn li reĝis en Jerusalem. La nomo de lia patrino estis Mi-
-
-
-ąja, filino de Uriel, el Gibea. Milito estis inter Abija kaj Jerobeam.
+1 En la dek-oka jaro de la reĝo Jerobeam ekreĝis Abija super Judujo. 2 Tri jarojn li reĝis en Jerusalem. La nomo de lia patrino estis Miąja, filino de Uriel, el Gibea. Milito estis inter Abija kaj Jerobeam.
 
 3 Abija eliris en la militon kun anaro da bonaj militistoj, konsistanta
 
@@ -15631,9 +14645,7 @@ plenumas la preskribon de la Eternulo, nia Dio, kaj vi forlasis Lin.
 
 laŭtesonaj trumpetoj, por trumpetegi kontraŭ vi. Ho Izraelidoj, ne
 
-militu kontraŭ la Eternulo, Dio de viaj patroj, ĉar vi ne havos sukceson. 13 Dume Jerobeam ĉirkaŭirigis embuskon, kiu aperis malan-
-
-taŭ ili; tiamaniere estis militistoj antaŭ la Judoj kaj embusko malantaŭ ili. 14 La Judoj sin returnis, kaj ekvidis, ke ili havas batalon an-
+militu kontraŭ la Eternulo, Dio de viaj patroj, ĉar vi ne havos sukceson. 13 Dume Jerobeam ĉirkaŭirigis embuskon, kiu aperis malantaŭ ili; tiamaniere estis militistoj antaŭ la Judoj kaj embusko malantaŭ ili. 14 La Judoj sin returnis, kaj ekvidis, ke ili havas batalon an-
 
 
 taŭe kaj malantaŭe. Tiam ili ekkriis al la Eternulo, kaj la pastroj ektrumpetis per la trumpetoj. 15 Kaj la Judoj laŭte ekbruis; kaj kiam la
@@ -15646,9 +14658,7 @@ transdonis ilin en la manojn de ĉi tiuj. 17 Kaj Abija kaj lia popolo
 
 faris inter ili grandan baton; kaj falis mortigitoj el Izrael kvincent
 
-mil viroj elektitaj. 18 Tiam humiliĝis la Izraelidoj, kaj fortiĝis la Judoj, ĉar ili apogis sin sur la Eternulo, Dio de iliaj patroj. 19 Kaj Abi-
-
-ja persekutis Jerobeamon, kaj prenis de li urbojn: Bet-Elon kun ĝiaj
+mil viroj elektitaj. 18 Tiam humiliĝis la Izraelidoj, kaj fortiĝis la Judoj, ĉar ili apogis sin sur la Eternulo, Dio de iliaj patroj. 19 Kaj Abija persekutis Jerobeamon, kaj prenis de li urbojn: Bet-Elon kun ĝiaj
 
 filinurboj, Jeŝanan kun ĝiaj filinurboj, kaj Efrainon kun ĝiaj filinurboj. 20 Kaj Jerobeam ne plu refortiĝis en la tempo de Abija. Kaj la
 
@@ -15666,18 +14676,14 @@ estis trankvila dum dek jaroj. 2 Asa agadis bone kaj juste antaŭ la
 
 Eternulo, sia Dio. 3 Li forigis la altarojn de fremdaj dioj kaj la altaĵojn, li disbatis la statuojn, kaj dehakis la sanktajn stangojn. 4 Kaj
 
-li ordonis al la Judoj turni sin al la Eternulo, Dio de iliaj patroj, por plenumi la instruon kaj la ordonojn. 5 Li forigis el ĉiuj urboj de Judujo la altaĵojn kaj la kolonojn de la suno. Kaj la regno estis trankvila sub li. 6 Li konstruis urbojn fortikigitajn en Judujo; la lando es-
-
-tis trankvila, kaj li ne havis militon en tiuj jaroj, ĉar la Eternulo donis al li ripozon. 7 Kaj li diris al la Judoj: Ni prikonstruu ĉi tiujn urbojn, ni ĉirkaŭigu ilin per muregoj kaj turoj, pordoj, kaj rigliloj. La
+li ordonis al la Judoj turni sin al la Eternulo, Dio de iliaj patroj, por plenumi la instruon kaj la ordonojn. 5 Li forigis el ĉiuj urboj de Judujo la altaĵojn kaj la kolonojn de la suno. Kaj la regno estis trankvila sub li. 6 Li konstruis urbojn fortikigitajn en Judujo; la lando estis trankvila, kaj li ne havis militon en tiuj jaroj, ĉar la Eternulo donis al li ripozon. 7 Kaj li diris al la Judoj: Ni prikonstruu ĉi tiujn urbojn, ni ĉirkaŭigu ilin per muregoj kaj turoj, pordoj, kaj rigliloj. La
 
 
 lando estas ankoraŭ nia, ĉar ni turnis nin al la Eternulo, nia Dio; ni
 
 turnis nin, kaj Li donis al ni trankvilecon ĉirkaŭe. Kaj ili konstruis,
 
-kaj la afero iris sukcese. 8 Kaj Asa havis militistaron: da viroj armitaj per ŝildo kaj lanco el la Jehudaidoj tricent mil, kaj el la Benjame-
-
-nidoj da viroj portantaj manŝildon kaj pafantaj per pafarko estis
+kaj la afero iris sukcese. 8 Kaj Asa havis militistaron: da viroj armitaj per ŝildo kaj lanco el la Jehudaidoj tricent mil, kaj el la Benjamenidoj da viroj portantaj manŝildon kaj pafantaj per pafarko estis
 
 ducent okdek mil; ĉiuj ili estis bravaj militistoj. 9 Eliris kontraŭ ilin Zera˛, la Etiopo, kun militistaro de unu miliono kaj kun tricent
 
@@ -15716,9 +14722,7 @@ kaj Benjamenidoj: la Eternulo estas kun vi, kiam vi estas kun Li; kaj
 se vi Lin serĉos, vi Lin trovos, sed se vi Lin forlasos, Li forlasos vin.
 
 
-3 Dum longa tempo Izrael estos sen la vera Dio, sen instruanta pastro, kaj sen instruo; 4 sed en sia mizero ili returnos sin al la Eternulo, Dio de Izrael; kaj ili serĉos Lin kaj Li trovigos Sin al ili. 5 En tiu tempo ne havos pacon la eliranto nek la eniranto, ĉar grandaj tumul-
-
-toj estos ĉe ĉiuj loĝantoj de la landoj. 6 Nacio disbatos nacion kaj
+3 Dum longa tempo Izrael estos sen la vera Dio, sen instruanta pastro, kaj sen instruo; 4 sed en sia mizero ili returnos sin al la Eternulo, Dio de Izrael; kaj ili serĉos Lin kaj Li trovigos Sin al ili. 5 En tiu tempo ne havos pacon la eliranto nek la eniranto, ĉar grandaj tumultoj estos ĉe ĉiuj loĝantoj de la landoj. 6 Nacio disbatos nacion kaj
 
 urbo urbon, ĉar Dio konfuzos ilin per diversaj malfeliĉoj. 7 Sed vi
 
@@ -15728,9 +14732,7 @@ pro viaj faroj. 8 Kiam Asa aŭdis tiujn vortojn kaj la profetaĵon de la
 
 profeto Oded, li kuraĝiĝis, kaj elĵetis la abomenindaĵojn el la tuta
 
-lando de Jehuda kaj de Benjamen, kaj el la urboj, kiujn li venkoprenis sur la monto de Efraim; kaj li renovigis la altaron de la Eternu-
-
-lo, starantan antaŭ la portiko de la Eternulo. 9 Kaj li kunvenigis ĉiujn Jehudaidojn kaj Benjamenidojn, kaj la kun ili loĝantajn enmi-
+lando de Jehuda kaj de Benjamen, kaj el la urboj, kiujn li venkoprenis sur la monto de Efraim; kaj li renovigis la altaron de la Eternulo, starantan antaŭ la portiko de la Eternulo. 9 Kaj li kunvenigis ĉiujn Jehudaidojn kaj Benjamenidojn, kaj la kun ili loĝantajn enmi-
 
 grintojn el la tribo de Efraim, de Manase, kaj de Simeon; ĉar ili en
 
@@ -15838,9 +14840,7 @@ Efraim, kiujn venkoprenis lia patro Asa. 3 Kaj la Eternulo estis kun
 
 Jehoŝafat, ĉar li iradis laŭ la antaŭaj vojoj de sia patro David kaj ne
 
-turnis sin al la Baaloj, 4 sed nur la Dion de sia patro li serĉis kaj Liajn ordonojn li sekvis, ne simile al la agado de Izrael. 5 Kaj la Eter-
-
-nulo fortikigis la regnon en lia mano, kaj ĉiuj Judoj donacis donacojn al Jehoŝafat, kaj li havis multe da riĉeco kaj da honoro. 6 Lia
+turnis sin al la Baaloj, 4 sed nur la Dion de sia patro li serĉis kaj Liajn ordonojn li sekvis, ne simile al la agado de Izrael. 5 Kaj la Eternulo fortikigis la regnon en lia mano, kaj ĉiuj Judoj donacis donacojn al Jehoŝafat, kaj li havis multe da riĉeco kaj da honoro. 6 Lia
 
 koro altiĝis sur la vojoj de la Eternulo; li ankaŭ forigis la altaĵojn kaj la sanktajn stangojn el Judujo. 7 En la tria jaro de lia reĝado li sendis siajn eminentulojn Ben-˘ail, Obadja, Zeąrja, Netanel, kaj Miąja, ke ili instruu en la urboj de Judujo; 8 kaj kun ili la Levidojn
 
@@ -15900,9 +14900,7 @@ kvarcent homojn, kaj diris al ili: ĉu ni iru milite kontraŭ Ramoton
 
 en Gilead, aŭ mi tion ne faru? Kaj ili respondis: Iru, kaj Dio ĝin
 
-transdonos en la manon de la reĝo. 6 Sed Jehoŝafat diris: ĉu ne troviĝas ĉi tie ankoraŭ iu profeto de la Eternulo, kiun ni povus deman-
-
-di? 7 Kaj la reĝo de Izrael diris al Jehoŝafat: Ekzistas ankoraŭ unu
+transdonos en la manon de la reĝo. 6 Sed Jehoŝafat diris: ĉu ne troviĝas ĉi tie ankoraŭ iu profeto de la Eternulo, kiun ni povus demandi? 7 Kaj la reĝo de Izrael diris al Jehoŝafat: Ekzistas ankoraŭ unu
 
 homo, per kiu ni povas demandi la Eternulon, sed mi lin malamas,
 
@@ -15930,9 +14928,7 @@ vivas la Eternulo: kion mia Dio diros al mi, tion mi diros. 14 Kaj kiam
 
 li venis al la reĝo, la reĝo diris al li: Miąja! ĉu ni iru milite kontraŭ Ramoton en Gilead, aŭ ni tion ne faru? Kaj tiu diris: Iru kaj sukcesu, kaj ili estos transdonitaj en vian manon. 15 Tiam la reĝo diris al
 
-li: Multfoje mi vin ĵurligas, ke vi parolu al mi nur la veron en la nomo de la Eternulo. 16 Kaj tiu diris: Mi vidis ĉiujn Izraelidojn disĵe-
-
-titaj sur la montoj, kiel ŝafoj, kiuj ne havas paŝtiston; kaj la Eternulo diris: Ili ne havas estron, ili reiru pace ĉiu al sia domo. 17 Kaj la reĝo de Izrael diris al Jehoŝafat: ĉu mi ne diris al vi, ke li profetos pri mi ne bonon, sed nur malbonon? 18 Sed Miąja diris: Tial aŭskultu la
+li: Multfoje mi vin ĵurligas, ke vi parolu al mi nur la veron en la nomo de la Eternulo. 16 Kaj tiu diris: Mi vidis ĉiujn Izraelidojn disĵetitaj sur la montoj, kiel ŝafoj, kiuj ne havas paŝtiston; kaj la Eternulo diris: Ili ne havas estron, ili reiru pace ĉiu al sia domo. 17 Kaj la reĝo de Izrael diris al Jehoŝafat: ĉu mi ne diris al vi, ke li profetos pri mi ne bonon, sed nur malbonon? 18 Sed Miąja diris: Tial aŭskultu la
 
 vorton de la Eternulo: mi vidis la Eternulon, sidantan sur Sia trono, kaj la tuta armeo de la ĉielo staris dekstre kaj maldekstre de Li.
 
@@ -15968,9 +14964,7 @@ nutru lin per mizera pano kaj mizera akvo, ĝis mi revenos en paco.
 
 per mi la Eternulo. Kaj li diris: Aŭskultu, ĉiuj popoloj.
 
-28 Kaj la reĝo de Izrael, kaj Jehoŝafat, reĝo de Judujo, iris al Ramot en Gilead. 29 Kaj la reĝo de Izrael diris al Jehoŝafat: Mi alives-
-
-tos min kaj iros en la batalon, sed vi surmetu viajn vestojn. Kaj la
+28 Kaj la reĝo de Izrael, kaj Jehoŝafat, reĝo de Judujo, iris al Ramot en Gilead. 29 Kaj la reĝo de Izrael diris al Jehoŝafat: Mi alivestos min kaj iros en la batalon, sed vi surmetu viajn vestojn. Kaj la
 
 reĝo de Izrael alivestis sin, kaj ili iris en la batalon. 30 Kaj la reĝo de Sirio ordonis al siaj ĉarestroj jene: Batalu ne kontraŭ iu malgranda
 
@@ -15989,25 +14983,17 @@ vian manon kaj elveturigu min el la militistaro, ĉar mi estas vundita.
 
 ĉapitro
 
-1 Jehoŝafat, reĝo de Judujo, revenis bonstate en sian hejmon, en Jerusalemon. 2 Kaj eliris renkonte al li Jehu, filo de ˘anani, la viziis-
+1 Jehoŝafat, reĝo de Judujo, revenis bonstate en sian hejmon, en Jerusalemon. 2 Kaj eliris renkonte al li Jehu, filo de ˘anani, la viziisto, kaj diris al la reĝo Jehoŝafat: ĉu oni devas helpi al malvirtulo? vi
 
-to, kaj diris al la reĝo Jehoŝafat: ĉu oni devas helpi al malvirtulo? vi
+amas la malamikojn de la Eternulo, kaj pro tio estas sur vi la kolero de la Eternulo. 3 Tamen bonaĵoj estas trovitaj en vi, ĉar vi ekstermis la sanktajn stangojn el la lando kaj direktis vian koron al la serĉado de Dio.
 
-amas la malamikojn de la Eternulo, kaj pro tio estas sur vi la kolero de la Eternulo. 3 Tamen bonaĵoj estas trovitaj en vi, ĉar vi ekster-
-
-mis la sanktajn stangojn el la lando kaj direktis vian koron al la serĉado de Dio.
-
-4 Kaj Jehoŝafat loĝis en Jerusalem. Kaj denove li iris al la popolo, de Beer-ŝeba ĝis la monto de Efraim, kaj revenigis ilin al la Eter-
-
-nulo, Dio de iliaj patroj. 5 Li starigis juĝistojn en la lando, en ĉiuj fortikigitaj urboj de Judujo, en ĉiu urbo aparte. 6 Kaj li diris al la juĝistoj: Rigardu, kion vi faras, ĉar ne por homo vi juĝas, sed por la
+4 Kaj Jehoŝafat loĝis en Jerusalem. Kaj denove li iris al la popolo, de Beer-ŝeba ĝis la monto de Efraim, kaj revenigis ilin al la Eternulo, Dio de iliaj patroj. 5 Li starigis juĝistojn en la lando, en ĉiuj fortikigitaj urboj de Judujo, en ĉiu urbo aparte. 6 Kaj li diris al la juĝistoj: Rigardu, kion vi faras, ĉar ne por homo vi juĝas, sed por la
 
 Eternulo; Li estos kun vi en la aferoj de juĝado. 7 Estu do en vi timo
 
 antaŭ la Eternulo, agadu singarde; ĉar ĉe la Eternulo, nia Dio, ne
 
-ekzistas maljusteco, nek personfavorado, nek akceptado de subaĉetoj. 8 Ankaŭ en Jerusalem Jehoŝafat starigis virojn el la Levidoj, pas-
-
-troj, kaj ĉefoj de patrodomoj de Izrael, por juĝado antaŭ la Eternulo
+ekzistas maljusteco, nek personfavorado, nek akceptado de subaĉetoj. 8 Ankaŭ en Jerusalem Jehoŝafat starigis virojn el la Levidoj, pastroj, kaj ĉefoj de patrodomoj de Izrael, por juĝado antaŭ la Eternulo
 
 kaj por juĝaj disputoj. Kaj ili revenis al Jerusalem. 9 Kaj li ordonis al ili jene: Tiele agu en timo antaŭ la Eternulo, en fideleco kaj kun
 
@@ -16025,13 +15011,9 @@ vin forte kaj agadu, kaj la Eternulo estos kun la bonulo.
 
 1 Post tio la Moabidoj kaj la Amonidoj, kaj kun ili ankaŭ najbaroj de
 
-la Amonidoj, iris milite kontraŭ Jehoŝafaton. 2 Kaj oni venis kaj raportis al Jehoŝafat, dirante: Venis kontraŭ vin granda multo da ho-
+la Amonidoj, iris milite kontraŭ Jehoŝafaton. 2 Kaj oni venis kaj raportis al Jehoŝafat, dirante: Venis kontraŭ vin granda multo da homoj de trans la maro, el Sirio; kaj jen ili nun estas en ˘acacon-Tamar, tio estas en En-Gedi. 3 Jehoŝafat ektimis, kaj decidis turni sin
 
-moj de trans la maro, el Sirio; kaj jen ili nun estas en ˘acacon-Tamar, tio estas en En-Gedi. 3 Jehoŝafat ektimis, kaj decidis turni sin
-
-al la Eternulo. Kaj li proklamis faston en la tuta Judujo. 4 Kaj kunvenis la Judoj, por peti la Eternulon; el ĉiuj urboj de Judujo ili ve-
-
-nis, por peti la Eternulon. 5 Jehoŝafat stariĝis inter la komunumo de
+al la Eternulo. Kaj li proklamis faston en la tuta Judujo. 4 Kaj kunvenis la Judoj, por peti la Eternulon; el ĉiuj urboj de Judujo ili venis, por peti la Eternulon. 5 Jehoŝafat stariĝis inter la komunumo de
 
 Judujo kaj Jerusalem en la domo de la Eternulo, antaŭ la nova korto.
 
@@ -16057,10 +15039,7 @@ helpos. 10 Kaj nun jen la Amonidoj kaj la Moabidoj kaj la loĝantoj
 
 de la monto Seir, tra kies lando Vi ne permesis al la Izraelidoj iri,
 
-kiam ili iris el la lando Egipta, sed ili devis iri preter kaj ne ekstermi ilin— 11 jen ili repagas al ni, venante, por elpeli nin el Via here-
-
-
-daĵo, kiun Vi donis al ni. 12 Ho nia Dio, ĉu Vi ne juĝos ilin? ĉar ni ne
+kiam ili iris el la lando Egipta, sed ili devis iri preter kaj ne ekstermi ilin— 11 jen ili repagas al ni, venante, por elpeli nin el Via heredaĵo, kiun Vi donis al ni. 12 Ho nia Dio, ĉu Vi ne juĝos ilin? ĉar ni ne
 
 havas forton kontraŭ ĉi tiu granda homamaso, kiu venis kontraŭ
 
@@ -16072,9 +15051,7 @@ Jeiel, filo de Matanja, Levido el la idoj de Asaf, aperis la spirito de
 
 la Eternulo meze de la komunumo; 15 kaj li diris: Aŭskultu, ĉiuj Judoj kaj loĝantoj de Jerusalem kaj reĝo Jehoŝafat! Tiele diras al vi la
 
-Eternulo: Ne timu kaj ne sentu teruron antaŭ ĉi tiu granda homamaso, ĉar la milito estas ne kontraŭ vi, sed kontraŭ Dio. 16 Mor-
-
-gaŭ malsupreniru sur ilin: jen ili supreniras sur la altaĵon de Cic, kaj
+Eternulo: Ne timu kaj ne sentu teruron antaŭ ĉi tiu granda homamaso, ĉar la milito estas ne kontraŭ vi, sed kontraŭ Dio. 16 Morgaŭ malsupreniru sur ilin: jen ili supreniras sur la altaĵon de Cic, kaj
 
 vi trovos ilin en la fino de la valo, antaŭ la dezerto Jeruel. 17 Ne vi
 
@@ -16098,18 +15075,14 @@ kredu je Liaj profetoj, kaj vi havos sukceson. 21 Kaj li konsiliĝis kun
 
 la popolo, kaj li starigis kantistojn al la Eternulo, ke ili glorkantu en sankta ornamo, irante antaŭ la armitoj, kaj parolu: Gloru la Eternulon, ĉar eterna estas Lia favorkoreco. 22 Kaj en la tempo, kiam ili
 
-komencis ĝojkrii kaj glorkanti, la Eternulo starigis embuskon kontraŭ la Amonidoj, Moabidoj, kaj Seiranoj, kiuj venis kontraŭ Judu-
-
-jon, kaj ili estis batitaj. 23 Kaj stariĝis la Amonidoj kaj Moabidoj kontraŭ la loĝantoj de la monto Seir, por pereigi kaj ekstermi; kaj kiam
+komencis ĝojkrii kaj glorkanti, la Eternulo starigis embuskon kontraŭ la Amonidoj, Moabidoj, kaj Seiranoj, kiuj venis kontraŭ Judujon, kaj ili estis batitaj. 23 Kaj stariĝis la Amonidoj kaj Moabidoj kontraŭ la loĝantoj de la monto Seir, por pereigi kaj ekstermi; kaj kiam
 
 
 ili finis kun la loĝantoj de Seir, ili komencis ekstermi unu la alian.
 
 24 Kiam la Judoj venis sur la observejon en la dezerto kaj turnis sin
 
-al la homamaso, ili ekvidis kadavrojn, kiuj falis sur la teron, kaj neniu saviĝis. 25 Kaj venis Jehoŝafat kaj lia popolo, por preni la mili-
-
-takiraĵon; kaj ili trovis ĉe ili multe da havaĵo, vestoj, kaj multekostaj objektoj, kaj prenis al si tiom, ke ili ne povis porti. Kaj dum tri
+al la homamaso, ili ekvidis kadavrojn, kiuj falis sur la teron, kaj neniu saviĝis. 25 Kaj venis Jehoŝafat kaj lia popolo, por preni la militakiraĵon; kaj ili trovis ĉe ili multe da havaĵo, vestoj, kaj multekostaj objektoj, kaj prenis al si tiom, ke ili ne povis porti. Kaj dum tri
 
 tagoj ili forprenadis la militakiraĵon, ĉar estis tre multe da ĝi. 26 En
 
@@ -16121,9 +15094,7 @@ iris returne, por reiri kun ĝojo en Jerusalemon; ĉar la Eternulo donis al ili 
 
 timo antaŭ Dio venis sur ĉiujn regnojn de la landoj, kiam ili aŭdis,
 
-ke la Eternulo militis kontraŭ la malamikoj de Izrael. 30 Kaj trankviliĝis la regno de Jehoŝafat; kaj lia Dio donis al li trankvilecon ĉir-
-
-kaŭe.
+ke la Eternulo militis kontraŭ la malamikoj de Izrael. 30 Kaj trankviliĝis la regno de Jehoŝafat; kaj lia Dio donis al li trankvilecon ĉirkaŭe.
 
 31 Jehoŝafat reĝis super Judujo; la aĝon de tridek kvin jaroj li havis, kiam li fariĝis reĝo, kaj dudek kvin jarojn li reĝis en Jerusalem.
 
@@ -16154,9 +15125,7 @@ aferojn. Kaj la ŝipoj rompiĝis kaj ne povis iri en Tarŝiŝon.
 
 patroj en la urbo de David. Kaj anstataŭ li ekreĝis lia filo Jehoram.
 
-2 Li havis fratojn, filojn de Jehoŝafat: Azarja, Je˛iel, Zeąrja, Azarjahu, Miąel, kaj ŝefatja. ĉiuj ili estis filoj de Jehoŝafat, reĝo de Ju-
-
-dujo. 3 Ilia patro donis al ili multe da donacoj, arĝenton, oron, multekostaĵojn, kaj fortikigitajn urbojn en Judujo; sed la regnon li do-
+2 Li havis fratojn, filojn de Jehoŝafat: Azarja, Je˛iel, Zeąrja, Azarjahu, Miąel, kaj ŝefatja. ĉiuj ili estis filoj de Jehoŝafat, reĝo de Judujo. 3 Ilia patro donis al ili multe da donacoj, arĝenton, oron, multekostaĵojn, kaj fortikigitajn urbojn en Judujo; sed la regnon li do-
 
 nis al Jehoram, ĉar li estis la unuenaskito. 4 Kiam Jehoram estriĝis
 
@@ -16180,9 +15149,7 @@ nuna tago. En la sama tempo ankaŭ Libna defalis de li, ĉar li forlasis
 
 la Eternulon, Dion de liaj patroj. 11 Li ankaŭ aranĝis altaĵojn sur la
 
-montoj de Judujo, li malĉastigis la loĝantojn de Jerusalem kaj delogis Judujon. 12 Kaj venis al li letero de la profeto Elija, en kiu es-
-
-tis skribite: Tiele diras la Eternulo, Dio de via patro David: Pro tio,
+montoj de Judujo, li malĉastigis la loĝantojn de Jerusalem kaj delogis Judujon. 12 Kaj venis al li letero de la profeto Elija, en kiu estis skribite: Tiele diras la Eternulo, Dio de via patro David: Pro tio,
 
 ke vi ne iradis laŭ la vojoj de via patro Jehoŝafat, kaj laŭ la vojoj de
 
@@ -16201,9 +15168,7 @@ kiu troviĝis en la reĝa domo, ankaŭ liajn filojn kaj liajn edzinojn; kaj
 
 restis ĉe li neniu filo, krom lia plej juna filo Jehoaąz. 18 Kaj post ĉio ĉi tio la Eternulo frapis liajn internaĵojn per nesanigebla malsano.
 
-19 Kaj tio daŭris de tago al tago; kaj kiam finiĝis du jaroj, liaj internaĵoj eliris de li kune kun lia malsano, kaj li mortis en grandaj do-
-
-loroj; kaj lia popolo ne faris al li brulon, kiel la bruloj por liaj patroj.
+19 Kaj tio daŭris de tago al tago; kaj kiam finiĝis du jaroj, liaj internaĵoj eliris de li kune kun lia malsano, kaj li mortis en grandaj doloroj; kaj lia popolo ne faris al li brulon, kiel la bruloj por liaj patroj.
 
 20 La aĝon de tridek du jaroj li havis, kiam li fariĝis reĝo, kaj ok jarojn li reĝis en Jerusalem; li foriris ne estimata, kaj oni enterigis lin en la urbo de David, sed ne en la tomboj de la reĝoj.
 
@@ -16230,9 +15195,7 @@ kontraŭ ˘azaelon, reĝon de Sirio, al Ramot en Gilead. Kaj la Sirianoj vundis 
 
 la vundoj, kiujn oni faris al li en Ramot, kiam li batalis kontraŭ ˘azael, reĝo de Sirio. Kaj Azarja, filo de Jehoram, reĝo de Judujo, iris
 
-por viziti Jehoramon, filon de Aąb, en Jizreel, ĉar ĉi tiu estis malsana. 7 Sed de Dio estis destinita pereo por Aązja per tio, ke li ve-
-
-nis al Jehoram: post sia veno li eliris kun Jehoram kontraŭ Jehun,
+por viziti Jehoramon, filon de Aąb, en Jizreel, ĉar ĉi tiu estis malsana. 7 Sed de Dio estis destinita pereo por Aązja per tio, ke li venis al Jehoram: post sia veno li eliris kun Jehoram kontraŭ Jehun,
 
 filon de Nimŝi, kiun la Eternulo sanktoleis, por ekstermi la domon
 
@@ -16269,9 +15232,7 @@ ri; 2 kaj ili rondiris en Judujo kaj kolektis la Levidojn el ĉiuj urboj de Judu
 
 reĝo. Kaj Jehojada diris al ili: Jen la filo de la reĝo devas reĝi, kiel
 
-diris la Eternulo pri la filoj de David. 4 Jenon vi devas fari: tiu triono de vi, kiu venas en sabato, el la pastroj kaj el la Levidoj, estu por-
-
-degistoj ĉe la sojloj, 5 triono en la reĝa domo, kaj triono ĉe la Pordego de la Fundamento; la tuta popolo estu sur la kortoj de la domo
+diris la Eternulo pri la filoj de David. 4 Jenon vi devas fari: tiu triono de vi, kiu venas en sabato, el la pastroj kaj el la Levidoj, estu pordegistoj ĉe la sojloj, 5 triono en la reĝa domo, kaj triono ĉe la Pordego de la Fundamento; la tuta popolo estu sur la kortoj de la domo
 
 de la Eternulo. 6 Neniu eniru en la domon de la Eternulo, krom la
 
@@ -16316,9 +15277,7 @@ enirejo de la Pordego de ĉevaloj al la reĝa domo, kaj tie oni ŝin mortigis.
 
 16 Kaj Jehojada faris interligon inter li, la tuta popolo, kaj la reĝo,
 
-ke ili estu popolo de la Eternulo. 17 Kaj la tuta popolo iris en la domon de Baal kaj ĝin detruis; kaj liajn altarojn kaj bildojn ili disrom-
-
-pis, kaj Matanon, la pastron de Baal, ili mortigis antaŭ la altaroj.
+ke ili estu popolo de la Eternulo. 17 Kaj la tuta popolo iris en la domon de Baal kaj ĝin detruis; kaj liajn altarojn kaj bildojn ili disrompis, kaj Matanon, la pastron de Baal, ili mortigis antaŭ la altaroj.
 
 Kaj Jehojada komisiis la oficojn en la domo de la Eternulo al la pastroj Levidoj, kiujn destinis David por la domo de la Eternulo, por
 
@@ -16326,15 +15285,11 @@ faradi bruloferojn al la Eternulo, kiel estas skribite en la instruo de
 
 Moseo, kun ĝojo kaj kantoj, laŭ la preskribo de David. 19 Kaj li starigis la pordegistojn ĉe la pordegoj de la domo de la Eternulo, por
 
-ke neniu povu eniri, kiu pro io estas malpura. 20 Kaj li prenis la centestrojn kaj la potenculojn kaj la regantojn de la popolo kaj la tu-
-
-tan popolon de la lando, kaj li kondukis la reĝon el la domo de la
+ke neniu povu eniri, kiu pro io estas malpura. 20 Kaj li prenis la centestrojn kaj la potenculojn kaj la regantojn de la popolo kaj la tutan popolon de la lando, kaj li kondukis la reĝon el la domo de la
 
 Eternulo; kaj ili trairis tra la supra pordego en la reĝan domon, kaj
 
-ili sidigis la reĝon sur la regna trono. 21 Kaj la tuta popolo de la lando ĝojis, kaj la urbo estis trankvila. Sed Ataljan oni mortigis per gla-
-
-vo.
+ili sidigis la reĝon sur la regna trono. 21 Kaj la tuta popolo de la lando ĝojis, kaj la urbo estis trankvila. Sed Ataljan oni mortigis per glavo.
 
 
 ĉapitro
@@ -16355,28 +15310,19 @@ monon por riparadi la domon de via Dio ĉiujare; kaj rapidu kun tiu
 
 afero. Sed la Levidoj ne rapidis. 6 Tiam la reĝo alvokis Jehojadan,
 
-ilian ĉefon, kaj diris al li: Kial vi ne postulas de la Levidoj, ke ili alportadu el Judujo kaj Jerusalem la imposton, kiun Moseo, la servanto de la Eternulo, kaj la komunumo de Izrael starigis por la taber-
-
-naklo de la interligo? 7 ĉar la malpia Atalja kaj ŝiaj filoj ruinigis la
+ilian ĉefon, kaj diris al li: Kial vi ne postulas de la Levidoj, ke ili alportadu el Judujo kaj Jerusalem la imposton, kiun Moseo, la servanto de la Eternulo, kaj la komunumo de Izrael starigis por la tabernaklo de la interligo? 7 ĉar la malpia Atalja kaj ŝiaj filoj ruinigis la
 
 domon de Dio; kaj ĉion, kio estis sanktigita por la domo de la Eternulo, ili uzis por la Baaloj. 8 Kaj la reĝo ordonis, kaj oni faris unu
 
-keston kaj starigis ĝin ĉe la pordego de la domo de la Eternulo, ekstere. 9 Kaj oni proklamis en Judujo kaj en Jerusalem, ke oni alpor-
-
-tadu al la Eternulo la imposton, kiun Moseo, servanto de Dio, starigis por la Izraelidoj en la dezerto. 10 Kaj ekĝojis ĉiuj estroj kaj la
+keston kaj starigis ĝin ĉe la pordego de la domo de la Eternulo, ekstere. 9 Kaj oni proklamis en Judujo kaj en Jerusalem, ke oni alportadu al la Eternulo la imposton, kiun Moseo, servanto de Dio, starigis por la Izraelidoj en la dezerto. 10 Kaj ekĝojis ĉiuj estroj kaj la
 
 tuta popolo, kaj ili alportis kaj ĵetis en la keston, ĝis ĝi pleniĝis. 11 Kaj ĉiufoje, kiam oni alportis la keston per la Levidoj en la reĝan ofice-jon, kaj oni vidis, ke estas multe da mono, venis skribisto de la reĝo
 
-kaj komisiito de la ĉefpastro, kaj ili malplenigis la keston, kaj poste oni reportis ĝin kaj restarigis sur ĝia loko. Tiel oni faradis ĉiuta-
-
-ge, kaj oni kolektis multe da mono. 12 Kaj la reĝo kaj Jehojada donadis ĝin al la farantoj de la laboroj en la domo de la Eternulo, kaj
+kaj komisiito de la ĉefpastro, kaj ili malplenigis la keston, kaj poste oni reportis ĝin kaj restarigis sur ĝia loko. Tiel oni faradis ĉiutage, kaj oni kolektis multe da mono. 12 Kaj la reĝo kaj Jehojada donadis ĝin al la farantoj de la laboroj en la domo de la Eternulo, kaj
 
 oni dungis ŝtonhakistojn kaj ĉarpentistojn, por renovigi la domon
 
-de la Eternulo, ankaŭ feraĵistojn kaj kupraĵistojn, por ripari la domon de la Eternulo. 13 Kaj la laboristoj laboris, kaj la afero antaŭe-
-
-
-niris per iliaj manoj; kaj oni metis la domon de Dio en bonan staton, kaj oni ĝin fortikigis. 14 Kiam ili finis, ili alportis la restintan monon al la reĝo kaj al Jehojada; el tio oni faris vazojn por la domo de
+de la Eternulo, ankaŭ feraĵistojn kaj kupraĵistojn, por ripari la domon de la Eternulo. 13 Kaj la laboristoj laboris, kaj la afero antaŭeniris per iliaj manoj; kaj oni metis la domon de Dio en bonan staton, kaj oni ĝin fortikigis. 14 Kiam ili finis, ili alportis la restintan monon al la reĝo kaj al Jehojada; el tio oni faris vazojn por la domo de
 
 la Eternulo, vazojn por la servado kaj por la bruloferoj, kalikojn kaj
 
@@ -16435,9 +15381,7 @@ mortigis, ĉar tiel estas skribite en la instruo, en la libro de Moseo,
 
 kie la Eternulo ordonis, dirante: Ne devas morti patroj pro la infanoj, kaj infanoj ne devas morti pro la patroj, sed ĉiu devas morti pro
 
-sia peko. 5 Amacja kunvenigis la Judojn, kaj starigis ilin laŭ patrodomoj, laŭ milestroj kaj centestroj, ĉiujn Jehudaidojn kaj Benjame-
-
-nidojn; kaj li kalkulis ilin, la havantajn la aĝon de dudek jaroj kaj pli, kaj li trovis, ke ili prezentas la nombron de tricent mil viroj elektitaj, povantaj iri en militon kaj teni lancon kaj ŝildon. 6 Kaj li dungis
+sia peko. 5 Amacja kunvenigis la Judojn, kaj starigis ilin laŭ patrodomoj, laŭ milestroj kaj centestroj, ĉiujn Jehudaidojn kaj Benjamenidojn; kaj li kalkulis ilin, la havantajn la aĝon de dudek jaroj kaj pli, kaj li trovis, ke ili prezentas la nombron de tricent mil viroj elektitaj, povantaj iri en militon kaj teni lancon kaj ŝildon. 6 Kaj li dungis
 
 de Izrael cent mil bravajn militistojn pro cent kikaroj da arĝento.
 
@@ -16456,9 +15400,7 @@ Dio respondis: La Eternulo povas doni al vi pli ol tio. 10 Tiam Amacja apartigis
 
 reiris al sia loko kun kolero. 11 Kaj Amacja havis la kuraĝon kaj kondukis sian popolon kaj iris en la Valon de Salo; kaj li mortigis el la
 
-Seiranoj dek mil; 12 kaj dek mil vivantajn la Judoj prenis en kaptitecon kaj kondukis ilin sur la supron de roko, kaj ĵetis ilin malsup-
-
-ren de la supro de la roko tiel, ke ĉiuj dishakiĝis. 13 Sed la militistoj, kiujn Amacja sendis returne, por ke ili ne iru kun li en la militon,
+Seiranoj dek mil; 12 kaj dek mil vivantajn la Judoj prenis en kaptitecon kaj kondukis ilin sur la supron de roko, kaj ĵetis ilin malsupren de la supro de la roko tiel, ke ĉiuj dishakiĝis. 13 Sed la militistoj, kiujn Amacja sendis returne, por ke ili ne iru kun li en la militon,
 
 kuris en la urbojn de Judujo, de Samario ĝis Bet-˘oron, kaj mortigis tie tri mil homojn, kaj kaptis multe da rabakiraĵo.
 
@@ -16476,9 +15418,7 @@ Jehoaąz, filo de Jehu, reĝo de Izrael, por diri: Venu, ni komparu
 
 niajn fortojn. 18 Tiam Joaŝ, reĝo de Izrael, sendis al Amacja, reĝo de
 
-Judujo, por diri: La prunelo sur Lebanon sendis al la cedro sur Lebanon, por diri: Donu vian filinon al mia filo kiel edzinon. Sed pre-
-
-teriris sovaĝa besto de Lebanon kaj dispremis per la piedoj la prunelon. 19 Vi diras al vi: Jen mi venkobatis la Edomidojn; kaj via koro
+Judujo, por diri: La prunelo sur Lebanon sendis al la cedro sur Lebanon, por diri: Donu vian filinon al mia filo kiel edzinon. Sed preteriris sovaĝa besto de Lebanon kaj dispremis per la piedoj la prunelon. 19 Vi diras al vi: Jen mi venkobatis la Edomidojn; kaj via koro
 
 fieriĝis kaj serĉas gloron. Sidu nun hejme; kial vi volas entrepreni
 
@@ -16567,13 +15507,9 @@ lancojn, kaskojn, kirasojn, pafarkojn, kaj ŝtonojn por ŝtonĵetiloj.
 
 Kaj li faris en Jerusalem maŝinojn, elpensitajn de specialistoj, por ke
 
-ili troviĝu sur la turoj kaj sur la anguloj, por ĵetadi sagojn kaj grandajn ŝtonojn. Kaj lia nomo fariĝis fama malproksime, ĉar li mirin-
+ili troviĝu sur la turoj kaj sur la anguloj, por ĵetadi sagojn kaj grandajn ŝtonojn. Kaj lia nomo fariĝis fama malproksime, ĉar li mirinde aranĝis al si helpon, ĝis li fariĝis potenca.
 
-de aranĝis al si helpon, ĝis li fariĝis potenca.
-
-16 Sed kiam li fariĝis potenca, lia koro fieriĝis tiel, ke li malboniĝis. Li krimis kontraŭ la Eternulo, lia Dio, kaj li eniris en la temp-
-
-lon de la Eternulo, por incensi sur la altaro de incensado. 17 Kaj
+16 Sed kiam li fariĝis potenca, lia koro fieriĝis tiel, ke li malboniĝis. Li krimis kontraŭ la Eternulo, lia Dio, kaj li eniris en la templon de la Eternulo, por incensi sur la altaro de incensado. 17 Kaj
 
 eniris post li la pastro Azarja, kaj kun li okdek pastroj de la Eternulo, kuraĝuloj; 18 kaj ili stariĝis kontraŭ la reĝo Uzija, kaj diris al li: Ne vi, Uzija, devas incensi al la Eternulo, sed incensi devas la pastroj,
 
@@ -16589,9 +15525,7 @@ ke li havas lepron sur la frunto. Kaj ili rapide elkondukis lin de tie,
 
 kaj ankaŭ li mem rapidis eliri, ĉar la Eternulo lin frapis. 21 Kaj la reĝo Uzija restis lepra ĝis la tago de sia morto, kaj li loĝis en izolita domo de leprulo; ĉar li estis forigita for de la domo de la Eternulo. Kaj lia
 
-filo Jotam estis ĉefo de la reĝa domo kaj regis la popolon de la lando. 22 La ceteran historion de Uzija, la unuan kaj kaj la lastan, pri-
-
-skribis la profeto Jesaja, filo de Amoc. 23 Kaj Uzija ekdormis kun siaj
+filo Jotam estis ĉefo de la reĝa domo kaj regis la popolon de la lando. 22 La ceteran historion de Uzija, la unuan kaj kaj la lastan, priskribis la profeto Jesaja, filo de Amoc. 23 Kaj Uzija ekdormis kun siaj
 
 patroj, kaj oni enterigis lin kun liaj patroj sur la kampo de la tomboj de la reĝoj; ĉar oni diris: Li estas leprulo. Kaj anstataŭ li ekreĝis lia filo Jotam.
 
@@ -16620,9 +15554,7 @@ jaro kaj en la tria. 6 Jotam fariĝis potenca, ĉar li bone aranĝis siajn
 
 vojojn antaŭ la Eternulo, sia Dio. 7 La cetera historio de Jotam, ĉiuj
 
-liaj militoj kaj liaj vojoj, estas priskribitaj en la libro de la reĝoj de Izrael kaj Judujo. 8 La aĝon de dudek kvin jaroj li havis, kiam li fariĝis reĝo, kaj dek ses jarojn li reĝis en Jerusalem. 9 Kaj Jotam ekdor-
-
-mis kun siaj patroj, kaj oni enterigis lin en la urbo de David. Kaj
+liaj militoj kaj liaj vojoj, estas priskribitaj en la libro de la reĝoj de Izrael kaj Judujo. 8 La aĝon de dudek kvin jaroj li havis, kiam li fariĝis reĝo, kaj dek ses jarojn li reĝis en Jerusalem. 9 Kaj Jotam ekdormis kun siaj patroj, kaj oni enterigis lin en la urbo de David. Kaj
 
 anstataŭ li ekreĝis lia filo Aąz.
 
@@ -16642,25 +15574,19 @@ da kaptitoj kaj forkondukis en Damaskon. Ankaŭ en la manon de
 
 la reĝo de Izrael li estis transdonita, kaj ĉi tiu faris al li grandan baton. 9 Peka˛, filo de Remalja, mortigis el la Judoj cent dudek mil en
 
-unu tago, kiuj ĉiuj estis homoj bravaj—pro tio, ke ili forlasis la Eternulon, Dion de iliaj patroj. 7 Kaj Zi˛ri, fortulo el la Efraimidoj, mor-
-
-tigis Maasejan, filon de la reĝo, kaj Azrikamon, la palacestron, kaj
+unu tago, kiuj ĉiuj estis homoj bravaj—pro tio, ke ili forlasis la Eternulon, Dion de iliaj patroj. 7 Kaj Zi˛ri, fortulo el la Efraimidoj, mortigis Maasejan, filon de la reĝo, kaj Azrikamon, la palacestron, kaj
 
 Elkanan, la duan post la reĝo. 8 Kaj la Izraelidoj forkaptis de siaj
 
 fratoj ducent mil virinojn, filojn, kaj filinojn, kaj ankaŭ multe da
 
-rabaĵo ili prenis de ili kaj venigis la rabaĵon en Samarion. 9 Tie estis profeto de la Eternulo kun la nomo Oded. Li eliris antaŭ la mi-
-
-litistaron, kiu venis al Samario, kaj diris al ili: Jen pro la kolero de
+rabaĵo ili prenis de ili kaj venigis la rabaĵon en Samarion. 9 Tie estis profeto de la Eternulo kun la nomo Oded. Li eliris antaŭ la militistaron, kiu venis al Samario, kaj diris al ili: Jen pro la kolero de
 
 la Eternulo, Dio de viaj patroj, kontraŭ la Judoj, Li transdonis ilin
 
 en viajn manojn, kaj vi mortigis ilin kun tia furiozo, ke tio atingis la
 
-ĉielon. 10 Nun la loĝantojn de Judujo kaj Jerusalem vi intencas subigi al vi kiel sklavojn kaj sklavinojn. Sed per tio vi fariĝos ja kulpaj antaŭ la Eternulo, via Dio. 11 Aŭskultu do min, kaj redonu la kaptitojn, kiujn vi prenis el viaj fratoj, ĉar ekscitiĝis kontraŭ vi la flamo de kolero de la Eternulo. 12 Tiam leviĝis kelkaj el la ĉefoj de la Efraimidoj, Azarja, filo de Jehoąnan, Bere˛ja, filo de Meŝilemot, Je˛iz-
-
-kija, filo de ŝalum, kaj Amasa, filo de ˘adlaj, kontraŭ tiuj, kiuj venis el la militistaro, 13 kaj diris al ili: Ne konduku ĉi tien la kaptitojn, ĉar novan nian kulpon antaŭ la Eternulo vi intencas aldoni al niaj
+ĉielon. 10 Nun la loĝantojn de Judujo kaj Jerusalem vi intencas subigi al vi kiel sklavojn kaj sklavinojn. Sed per tio vi fariĝos ja kulpaj antaŭ la Eternulo, via Dio. 11 Aŭskultu do min, kaj redonu la kaptitojn, kiujn vi prenis el viaj fratoj, ĉar ekscitiĝis kontraŭ vi la flamo de kolero de la Eternulo. 12 Tiam leviĝis kelkaj el la ĉefoj de la Efraimidoj, Azarja, filo de Jehoąnan, Bere˛ja, filo de Meŝilemot, Je˛izkija, filo de ŝalum, kaj Amasa, filo de ˘adlaj, kontraŭ tiuj, kiuj venis el la militistaro, 13 kaj diris al ili: Ne konduku ĉi tien la kaptitojn, ĉar novan nian kulpon antaŭ la Eternulo vi intencas aldoni al niaj
 
 pekoj kaj kulpoj; granda estas nia kulpo kaj la flama kolero kontraŭ
 
@@ -16686,9 +15612,7 @@ humiligis Judujon pro Aąz, reĝo de Izrael, kiu malĉastigis Judujon
 
 kaj krimis antaŭ la Eternulo. 20 Kaj venis kontraŭ lin Tiglat-Pileser,
 
-reĝo de Asirio, kaj premis lin, anstataŭ subteni lin; 21 ĉar Aąz prirabis la domon de la Eternulo kaj la reĝan domon kaj la eminentu-
-
-lojn, kaj donis al la reĝo de Asirio, tamen tio ne helpis al li. 22 En la tempo de sia mizero li plue krimis kontraŭ la Eternulo, li, la reĝo
+reĝo de Asirio, kaj premis lin, anstataŭ subteni lin; 21 ĉar Aąz prirabis la domon de la Eternulo kaj la reĝan domon kaj la eminentulojn, kaj donis al la reĝo de Asirio, tamen tio ne helpis al li. 22 En la tempo de sia mizero li plue krimis kontraŭ la Eternulo, li, la reĝo
 
 Aąz. 23 Kaj li alportadis oferojn al la dioj de la Damaskanoj, kiuj
 
@@ -16698,9 +15622,7 @@ kaj disbatis la vazojn de la domo de Dio, kaj li ŝlosis la pordojn de
 
 la domo de la Eternulo, kaj faris al si altarojn en ĉiuj anguloj de Jerusalem. 25 Kaj en ĉiuj urboj de Judujo li faris altaĵojn, por incensi
 
-al aliaj dioj, kaj li kolerigis la Eternulon, Dion de liaj patroj. 26 Lia cetera historio kaj lia tuta konduto, la antaŭa kaj la lasta, estas priskribitaj en la libro de la reĝoj de Judujo kaj Izrael. 27 Kaj Aąz ekdormis kun sian patroj, kaj oni enterigis lin en la urbo, en Jerusa-
-
-lem; ĉar oni ne metis lin en la tombojn de la reĝoj de Izrael. Kaj
+al aliaj dioj, kaj li kolerigis la Eternulon, Dion de liaj patroj. 26 Lia cetera historio kaj lia tuta konduto, la antaŭa kaj la lasta, estas priskribitaj en la libro de la reĝoj de Judujo kaj Izrael. 27 Kaj Aąz ekdormis kun sian patroj, kaj oni enterigis lin en la urbo, en Jerusalem; ĉar oni ne metis lin en la tombojn de la reĝoj de Izrael. Kaj
 
 anstataŭ li ekreĝis lia filoj ˘izkija.
 
@@ -16716,9 +15638,7 @@ kaj riparis ilin. 4 Kaj li venigis la pastrojn kaj la Levidojn, kolektis ilin su
 
 vi sanktigu vin, kaj sanktigu la domon de la Eternulo, Dio de viaj
 
-patroj, kaj elĵetu la malpuraĵon el la sanktejo. 6 ĉar niaj patroj krimis, agadis malbone antaŭ la Eternulo, nia Dio, forlasis Lin, fortur-
-
-nis sian vizaĝon de la loĝejo de la Eternulo, kaj turnis al ĝi sian dorson. 7 Ili ankaŭ ŝlosis la pordojn de la portiko, estingis la lucernojn,
+patroj, kaj elĵetu la malpuraĵon el la sanktejo. 6 ĉar niaj patroj krimis, agadis malbone antaŭ la Eternulo, nia Dio, forlasis Lin, forturnis sian vizaĝon de la loĝejo de la Eternulo, kaj turnis al ĝi sian dorson. 7 Ili ankaŭ ŝlosis la pordojn de la portiko, estingis la lucernojn,
 
 incensojn ili ne incensis, kaj bruloferojn ili ne faris en la sanktejo al Dio de Izrael. 8 Kaj ekkoleris la Eternulo kontraŭ Judujo kaj Jerusalem; kaj Li elmetis ilin al teruro, ruinigo, kaj mokado, kiel vi vidas
 
@@ -16880,9 +15800,7 @@ sian koron, por turni sin al Dio, la Eternulo, Dio de liaj patroj, kvankam ne ko
 
 Jerusalem, faris la feston de macoj dum sep tagoj en granda ĝojo;
 
-kaj ĉiutage la Levidoj kaj la pastroj glorkantis al la Eternulo per instrumentoj, difinitaj por glorado de la Eternulo. 22 Kaj ˘izkija pa-
-
-rolis afable al ĉiuj Levidoj, kiuj distingiĝis en la servado al la Eternulo. Kaj oni manĝis la festan manĝaĵon dum sep tagoj, alportan-
+kaj ĉiutage la Levidoj kaj la pastroj glorkantis al la Eternulo per instrumentoj, difinitaj por glorado de la Eternulo. 22 Kaj ˘izkija parolis afable al ĉiuj Levidoj, kiuj distingiĝis en la servado al la Eternulo. Kaj oni manĝis la festan manĝaĵon dum sep tagoj, alportan-
 
 te pacoferojn, kaj dankante la Eternulon, Dion de iliaj patroj. 23 Kaj
 
@@ -16913,9 +15831,7 @@ ekstermo. Kaj reiris ĉiuj Izraelidoj ĉiu al sia posedaĵo, al siaj urboj.
 2 Kaj ˘izkija starigis la grupojn de la pastroj kaj de la Levidoj laŭ ilia
 
 
-ordo, ĉiun laŭ ĝia destino, la pastrojn kaj la Levidojn por la bruloferoj kaj por la pacoferoj, por servado, por laŭdkantado kaj glorkan-
-
-tado, ĉe la pordegoj de la tendaro de la Eternulo. 3 Kaj la reĝo destinis parton el sia havaĵo por bruloferoj: por la bruloferoj matenaj
+ordo, ĉiun laŭ ĝia destino, la pastrojn kaj la Levidojn por la bruloferoj kaj por la pacoferoj, por servado, por laŭdkantado kaj glorkantado, ĉe la pordegoj de la tendaro de la Eternulo. 3 Kaj la reĝo destinis parton el sia havaĵo por bruloferoj: por la bruloferoj matenaj
 
 kaj vesperaj, por la bruloferoj sabataj, monatkomencaj, kaj festaj,
 
@@ -16933,13 +15849,9 @@ Izraelidoj kaj la Judoj, kiuj loĝis en la urboj de Judujo, ankaŭ alportis deko
 
 la Eternulo, ilia Dio; kaj ili amasigis grandajn amasojn. 7 En la tria
 
-monato oni komencis la aranĝadon de la amasoj, kaj en la sepa monato oni finis. 8 Kiam ˘izkija kaj la estroj venis kaj ekvidis la ama-
+monato oni komencis la aranĝadon de la amasoj, kaj en la sepa monato oni finis. 8 Kiam ˘izkija kaj la estroj venis kaj ekvidis la amasojn, ili benis la Eternulon kaj Lian popolon Izrael. 9 Kaj ˘izkija demandis la pastrojn kaj la Levidojn pri la amasoj. 10 Kaj respondis al
 
-sojn, ili benis la Eternulon kaj Lian popolon Izrael. 9 Kaj ˘izkija demandis la pastrojn kaj la Levidojn pri la amasoj. 10 Kaj respondis al
-
-li Azarja, la ĉefpastro, el la domo de Cadok, kaj diris: De la momento, kiam oni komencis portadi la donojn en la domon de la Eternu-
-
-lo, oni manĝis kaj satiĝis, kaj restis ankoraŭ multe; ĉar la Eternulo
+li Azarja, la ĉefpastro, el la domo de Cadok, kaj diris: De la momento, kiam oni komencis portadi la donojn en la domon de la Eternulo, oni manĝis kaj satiĝis, kaj restis ankoraŭ multe; ĉar la Eternulo
 
 benis Sian popolon; el la restaĵo kolektiĝis ĉi tiu amasego. 11 Kaj
 
@@ -16957,9 +15869,7 @@ oficistoj apud Konanja kaj lia frato ŝimei, laŭ ordono de la reĝo ˘izkija, k
 
 Levido pordegisto ĉe la flanko orienta, estis super la memvolaj donoj al Dio, super la oferdonoj, alportataj al la Eternulo, kaj super la
 
-plejsanktaĵoj. 15 Liaj helpantoj estis Eden, Minjamin, Jeŝua, ŝemaja, Amarja, kaj ŝeąnja, en la urboj de la pastroj, por fidele disdo-
-
-nadi al siaj fratoj laŭgrupe, al la grandaj kaj al la malgrandaj
+plejsanktaĵoj. 15 Liaj helpantoj estis Eden, Minjamin, Jeŝua, ŝemaja, Amarja, kaj ŝeąnja, en la urboj de la pastroj, por fidele disdonadi al siaj fratoj laŭgrupe, al la grandaj kaj al la malgrandaj
 
 (krom la registritaj virseksuloj, havantaj la aĝon de tri jaroj kaj pli,
 
@@ -16967,9 +15877,7 @@ de ĉiuj, kiuj iradis ĉiutage en la domon de la Eternulo laŭ siaj oficoj kaj g
 
 filoj, kaj filinoj, al la tuta komunumo, por ke ili fidele dediĉu sin al
 
-la sanktaj aferoj. 19 Kaj por la Aaronidoj, la pastroj, sur la antaŭurbaj kampoj de iliaj urboj, de ĉiu urbo, la nomitaj viroj estis destini-
-
-taj, por doni partojn al ĉiu virseksulo inter la pastroj kaj al ĉiu registrito inter la Levidoj. 20 Tion faris ˘izkija en la tuta Judujo, kaj li agadis bone, juste, kaj vere antaŭ la Eternulo, lia Dio. 21 Kaj en ĉiuj
+la sanktaj aferoj. 19 Kaj por la Aaronidoj, la pastroj, sur la antaŭurbaj kampoj de iliaj urboj, de ĉiu urbo, la nomitaj viroj estis destinitaj, por doni partojn al ĉiu virseksulo inter la pastroj kaj al ĉiu registrito inter la Levidoj. 20 Tion faris ˘izkija en la tuta Judujo, kaj li agadis bone, juste, kaj vere antaŭ la Eternulo, lia Dio. 21 Kaj en ĉiuj
 
 faroj, kiujn li entreprenis koncerne la servadon en la domo de Dio,
 
@@ -17010,9 +15918,7 @@ por batali en niaj bataloj. Kaj la popolo vigliĝis de la vortoj de ˘izkija, re
 
 ˘izkija, reĝo de Judujo, kaj al ĉiuj Judoj en Jerusalem, por diri:
 
-Tiele diras Sanęrib, reĝo de Asirio: Kion vi fidas, loĝante en la fortikaĵo de Jerusalem? 11 ˘izkija trompis vin, por mortigi vin de mal-
-
-sato kaj soifo, se li diras al vi: La Eternulo, nia Dio, savos nin el la
+Tiele diras Sanęrib, reĝo de Asirio: Kion vi fidas, loĝante en la fortikaĵo de Jerusalem? 11 ˘izkija trompis vin, por mortigi vin de malsato kaj soifo, se li diras al vi: La Eternulo, nia Dio, savos nin el la
 
 mano de la reĝo de Asirio. 12 Li mem, ˘izkija, forigis ja Liajn altaĵojn
 
@@ -17024,23 +15930,15 @@ de la nacioj de la landoj povis savi ilian landon el mia mano? 14 Kiu
 
 el ĉiuj dioj de tiuj nacioj, kiujn miaj patroj ekstermis, povis savi sian popolon el mia mano, ke via Dio povus savi vin el mia mano?
 
-˘izkija do ne trompu vin kaj ne logu vin tiamaniere, kaj vi ne kredu al li. Se neniu dio de iu ajn nacio kaj regno povis savis sian po-
+˘izkija do ne trompu vin kaj ne logu vin tiamaniere, kaj vi ne kredu al li. Se neniu dio de iu ajn nacio kaj regno povis savis sian popolon el mia mano kaj el la mano de miaj patroj, ankaŭ viaj dioj ne
 
-polon el mia mano kaj el la mano de miaj patroj, ankaŭ viaj dioj ne
+savos vin el mia mano. 16 Kaj ankoraŭ pli liaj servantoj parolis kontraŭ Dio, la Eternulo, kaj kontraŭ Lia servanto ˘izkija. 17 Kaj leterojn li skribis, por insulti la Eternulon, Dion de Izrael, kaj dirante
 
-savos vin el mia mano. 16 Kaj ankoraŭ pli liaj servantoj parolis kontraŭ Dio, la Eternulo, kaj kontraŭ Lia servanto ˘izkija. 17 Kaj lete-
-
-rojn li skribis, por insulti la Eternulon, Dion de Izrael, kaj dirante
-
-pri Li tiele: Kiel la dioj de la nacioj de la landoj ne savis sian popolon el mia mano, tiel ankaŭ la Dio de ˘izkija ne savos Sian popo-
-
-lon el mia mano. 18 Kaj ili kriis per laŭta voĉo en la Juda lingvo al
+pri Li tiele: Kiel la dioj de la nacioj de la landoj ne savis sian popolon el mia mano, tiel ankaŭ la Dio de ˘izkija ne savos Sian popolon el mia mano. 18 Kaj ili kriis per laŭta voĉo en la Juda lingvo al
 
 la popolo Jerusalema, kiu estis sur la murego, por timigi ĝin kaj
 
-senkuraĝigi ĝin, por ke ili povu venkopreni la urbon. 19 Kaj ili parolis pri Dio de Jerusalem tiel, kiel pri la dioj de la popoloj de la tero, faritaĵo de homaj manoj. 20 Sed la reĝo ˘izkija, kaj la profeto Jesaja, filo de Amoc, ekpreĝis pri tio kaj kriis al la ĉielo. 21 Kaj la Eter-
-
-nulo sendis anĝelon, kaj li ekstermis ĉiujn fortulojn kaj eminentulojn kaj estrojn en la tendaro de la reĝo de Asirio. Kaj ĉi tiu revenis
+senkuraĝigi ĝin, por ke ili povu venkopreni la urbon. 19 Kaj ili parolis pri Dio de Jerusalem tiel, kiel pri la dioj de la popoloj de la tero, faritaĵo de homaj manoj. 20 Sed la reĝo ˘izkija, kaj la profeto Jesaja, filo de Amoc, ekpreĝis pri tio kaj kriis al la ĉielo. 21 Kaj la Eternulo sendis anĝelon, kaj li ekstermis ĉiujn fortulojn kaj eminentulojn kaj estrojn en la tendaro de la reĝo de Asirio. Kaj ĉi tiu revenis
 
 kun honto en sian landon; kaj kiam li eniris en la domon de sia dio,
 
@@ -17068,10 +15966,7 @@ produktaĵoj: greno, mosto, oleo, kaj stalojn por ĉiaspecaj brutoj, kaj
 
 ŝafejojn por la ŝafoj. 29 Kaj urbojn li konstruis al si. Kaj da ŝafoj kaj bovoj li havis multe, ĉar Dio donis al li tre grandan havaĵon. 30 Li,
 
-˘izkija, ŝtopkovris la supran fonton de Gi˛on kaj direktis ĝin malsupren al la okcidenta flanko de la urbo de David. Kaj ˘izkija ha-
-
-
-vis sukceson en ĉiu sia faro. 31 Nur kiam la senditoj de la princoj de
+˘izkija, ŝtopkovris la supran fonton de Gi˛on kaj direktis ĝin malsupren al la okcidenta flanko de la urbo de David. Kaj ˘izkija havis sukceson en ĉiu sia faro. 31 Nur kiam la senditoj de la princoj de
 
 Babel estis senditaj al li, por demandi lin pri la signomiraklo, kiu
 
@@ -17097,9 +15992,7 @@ la Eternulo, simile al la abomenindaĵoj de la nacioj, kiujn la Eternulo forpeli
 
 kiujn detruis lia patro ˘izkija; kaj li starigis altarojn al la Baaloj, faris sanktajn stangojn, kaj adorkliniĝis antaŭ la tuta armeo de la ĉielo
 
-kaj servis al ĝi. 4 Li konstruis ankaŭ altarojn en la domo de la Eternulo, pri kiu la Eternulo diris: En Jerusalem estos Mia nomo eter-
-
-ne. 5 Li konstruis altarojn al la tuta armeo de la ĉielo, sur la du kortoj de la domo de la Eternulo. 6 Li ankaŭ trairigis siajn filojn tra fajro
+kaj servis al ĝi. 4 Li konstruis ankaŭ altarojn en la domo de la Eternulo, pri kiu la Eternulo diris: En Jerusalem estos Mia nomo eterne. 5 Li konstruis altarojn al la tuta armeo de la ĉielo, sur la du kortoj de la domo de la Eternulo. 6 Li ankaŭ trairigis siajn filojn tra fajro
 
 en la valo de la filo de Hinom, li esploradis la estontecon, aŭguradis, sorĉadis, starigis antaŭdiristojn kaj magiistojn; li multe agadis
 
@@ -17114,9 +16007,7 @@ eterne; 8 kaj Mi ne plu foririgos la piedon de Izrael de sur la tero,
 kiun Mi destinis por viaj patroj, se ili nur observos por plenumi
 
 
-ĉion, kion Mi ordonis al ili, la tutan instruon, leĝojn, kaj preskribojn, donitajn per Moseo. 9 Manase delogis la Judojn kaj la loĝan-
-
-tojn de Jerusalem en tia grado, ke ili agadis pli malbone, ol tiuj nacioj, kiujn la Eternulo ekstermis antaŭ la Izraelidoj. 10 La Eternulo
+ĉion, kion Mi ordonis al ili, la tutan instruon, leĝojn, kaj preskribojn, donitajn per Moseo. 9 Manase delogis la Judojn kaj la loĝantojn de Jerusalem en tia grado, ke ili agadis pli malbone, ol tiuj nacioj, kiujn la Eternulo ekstermis antaŭ la Izraelidoj. 10 La Eternulo
 
 parolis al Manase kaj al lia popolo, sed ili ne aŭskultis. 11 Kaj la Eternulo venigis sur ilin la militestrojn de la reĝo de Asirio; kaj ili malliberigis Manasen per katenoj, ligis lin per ĉenoj, kaj forkondukis lin
 
@@ -17202,9 +16093,7 @@ ili revenis en Jerusalemon. 10 Kaj ili donis tion en la manojn de la
 
 laborplenumantoj, kiuj havis komision en la domo de la Eternulo;
 
-kaj ĉi tiuj donis al tiuj, kiuj laboris en la domo de la Eternulo, rebonigante kaj riparante la domon. 11 Ili donis al la ĉarpentistoj kaj kon-
-
-struistoj, por aĉeti ĉirkaŭhakitajn ŝtonojn kaj lignon por kunteniloj
+kaj ĉi tiuj donis al tiuj, kiuj laboris en la domo de la Eternulo, rebonigante kaj riparante la domon. 11 Ili donis al la ĉarpentistoj kaj konstruistoj, por aĉeti ĉirkaŭhakitajn ŝtonojn kaj lignon por kunteniloj
 
 kaj traboj por la domoj, kiujn ruinigis la reĝoj de Judujo. 12 Tiuj homoj plenumadis la laboron honeste; oficon de observistoj super ili
 
@@ -17214,9 +16103,7 @@ havis Jaąt kaj Obadja, Levidoj el la Merariidoj, kaj Zeąrja kaj Meŝulam el la
 
 Kiam ili elprenis la arĝenton, kiu estis alportita en la domon de la
 
-Eternulo, la pastro ˘ilkija trovis la libron de instruo de la Eternulo, donitan per Moseo. 15 Kaj ˘ilkija ekparolis kaj diris al la skribi-
-
-sto ŝafan: Libron de la instruo mi trovis en la domo de la Eternulo; kaj ˘ilkija donis la libron al ŝafan. 16 Kaj ŝafan alportis la libron al la reĝo, kaj li ankaŭ raportis al la reĝo jene: ĉion, kio estas komisiita al viaj servantoj, ili faras. 17 Oni elŝutis la arĝenton, trovitan en la domo de la Eternulo, kaj donis ĝin en la manojn de la oficistoj kaj
+Eternulo, la pastro ˘ilkija trovis la libron de instruo de la Eternulo, donitan per Moseo. 15 Kaj ˘ilkija ekparolis kaj diris al la skribisto ŝafan: Libron de la instruo mi trovis en la domo de la Eternulo; kaj ˘ilkija donis la libron al ŝafan. 16 Kaj ŝafan alportis la libron al la reĝo, kaj li ankaŭ raportis al la reĝo jene: ĉion, kio estas komisiita al viaj servantoj, ili faras. 17 Oni elŝutis la arĝenton, trovitan en la domo de la Eternulo, kaj donis ĝin en la manojn de la oficistoj kaj
 
 de la laboristoj. 18 Kaj la skribisto ŝafan raportis al la reĝo, dirante: Libron donis al mi la pastro ˘ilkija. Kaj ŝafan legis el ĝi antaŭ la
 
@@ -17235,9 +16122,7 @@ ne observis la vorton de la Eternulo, por plenumi ĉion, kio estas
 
 skribita en ĉi tiu libro. 22 Kaj iris ˘ilkija, kaj tiuj, kiuj estis ĉe la reĝo, al la profetino ˘ulda, edzino de ŝalum, filo de Tokhat, filo de ˘asra,
 
-la vestogardisto (ŝi loĝis en Jerusalem, en la dua parto); kaj ili parolis kun ŝi pri tio. 23 Kaj ŝi diris al ili: Tiele diras la Eternulo, Dio de Izrael: Diru al la homo, kiu sendis vin al mi: 24 Tiele diras la Eternulo: Jen Mi venigos malfeliĉon sur ĉi tiun lokon kaj sur ĝiajn lo-
-
-ĝantojn, ĉiujn malbenojn, skribitajn en la libro, kiun oni legis antaŭ la reĝo de Judujo. 25 Pro tio, ke ili Min forlasis kaj incensis al aliaj dioj, kolerigante Min per ĉiuj faroj de siaj manoj, ekflamis Mia kolero kontraŭ ĉi tiu loko, kaj ĝi ne estingiĝos. 26 Kaj koncerne la reĝon
+la vestogardisto (ŝi loĝis en Jerusalem, en la dua parto); kaj ili parolis kun ŝi pri tio. 23 Kaj ŝi diris al ili: Tiele diras la Eternulo, Dio de Izrael: Diru al la homo, kiu sendis vin al mi: 24 Tiele diras la Eternulo: Jen Mi venigos malfeliĉon sur ĉi tiun lokon kaj sur ĝiajn loĝantojn, ĉiujn malbenojn, skribitajn en la libro, kiun oni legis antaŭ la reĝo de Judujo. 25 Pro tio, ke ili Min forlasis kaj incensis al aliaj dioj, kolerigante Min per ĉiuj faroj de siaj manoj, ekflamis Mia kolero kontraŭ ĉi tiu loko, kaj ĝi ne estingiĝos. 26 Kaj koncerne la reĝon
 
 de Judujo, kiu sendis vin, por demandi la Eternulon, diru al li jene:
 
@@ -17276,9 +16161,7 @@ Dio, Dio de iliaj patroj. 33 Kaj Joŝija forigis ĉiujn abomenindaĵojn el
 
 ĉapitro
 
-1 Joŝija faris en Jerusalem Paskon al la Eternulo, kaj oni buĉis la Paskon en la dek-kvara tago de la unua monato. 2 Li starigis la pas-
-
-trojn sur iliaj postenoj kaj vigligis ilin por la servado en la domo de
+1 Joŝija faris en Jerusalem Paskon al la Eternulo, kaj oni buĉis la Paskon en la dek-kvara tago de la unua monato. 2 Li starigis la pastrojn sur iliaj postenoj kaj vigligis ilin por la servado en la domo de
 
 la Eternulo. 3 Kaj li diris al la Levidoj, la instruantoj de la tuta Izra-el, konsekritaj al la Eternulo: Metu la sanktan keston en la domon,
 
@@ -17336,9 +16219,7 @@ kian faris Joŝija, kaj la pastroj, kaj la Levidoj, kaj ĉiuj Judoj kaj Izraelid
 
 Egiptujo, eliris milite kontraŭ Karkemiŝon ĉe Eŭfrato. Kaj eliris kontraŭ lin Joŝija. 21 Kaj tiu sendis al li senditojn, por diri: Kio estas inter mi kaj vi, ho reĝo de Judujo? ne kontraŭ vin mi nun iras, sed
 
-tien, kie mi havas militon. Kaj Dio diris, ke mi rapidu; ne kontraŭstaru al Dio, kiu estas kun mi, por ke Li vin ne pereigu. 22 Sed Joŝi-
-
-ja ne forturnis sin de li, sed alivestis sin por batali kontraŭ li; li ne obeis la vortojn de Ne˛o el la buŝo de Dio, sed li iris en la valon
+tien, kie mi havas militon. Kaj Dio diris, ke mi rapidu; ne kontraŭstaru al Dio, kiu estas kun mi, por ke Li vin ne pereigu. 22 Sed Joŝija ne forturnis sin de li, sed alivestis sin por batali kontraŭ li; li ne obeis la vortojn de Ne˛o el la buŝo de Dio, sed li iris en la valon
 
 Megido, por batali. 23 La pafistoj pafis sur la reĝon Joŝija; kaj la reĝo diris al siaj servantoj: Forkonduku min, ĉar mi estas grave vundita.
 
@@ -17375,9 +16256,7 @@ antaŭ la Eternulo, lia Dio. 6 Kontraŭ lin iris Nebukadnecar, reĝo de
 Babel, kaj ligis lin per ĉenoj, por forkonduki lin en Babelon. 7 Kaj
 
 
-parton el la vazoj de la domo de la Eternulo Nebukadnecar transportis en Babelon kaj metis ilin en sian templon en Babel. 8 La ce-
-
-tera historio de Jehojakim, kaj liaj abomenindaĵoj, kiujn li faris kaj
+parton el la vazoj de la domo de la Eternulo Nebukadnecar transportis en Babelon kaj metis ilin en sian templon en Babel. 8 La cetera historio de Jehojakim, kaj liaj abomenindaĵoj, kiujn li faris kaj
 
 kiujn oni trovis pri li, estas priskribitaj en la libro de la reĝoj de Izrael kaj Judujo. Kaj anstataŭ li ekreĝis lia filo Jehoja˛in.
 
@@ -17397,9 +16276,7 @@ la Eternulo, lia Dio. Li ne humiliĝis antaŭ Jeremia, kiu profetis laŭ
 
 la vortoj de la Eternulo. 13 Li defalis ankaŭ de la reĝo Nebukadnecar, kiu ĵurigis lin per Dio; li malmoligis sian nukon kaj obstinigis
 
-sian koron, ne konvertante sin al la Eternulo, Dio de Izrael. 14 Ankaŭ ĉiuj estroj de la pastroj kaj de la popolo tre multe pekadis, sim-
-
-ile al ĉiuj abomenindaĵoj de la nacioj, kaj ili malpurigis la domon de
+sian koron, ne konvertante sin al la Eternulo, Dio de Izrael. 14 Ankaŭ ĉiuj estroj de la pastroj kaj de la popolo tre multe pekadis, simile al ĉiuj abomenindaĵoj de la nacioj, kaj ili malpurigis la domon de
 
 la Eternulo, kiun Li sanktigis en Jerusalem. 15 La Eternulo, Dio de
 
@@ -17411,15 +16288,11 @@ kolero de la Eternulo leviĝis kontraŭ Lian popolon tiel, ke saniĝo
 
 fariĝis ne ebla. 17 Kaj Li venigis sur ilin la reĝon de la ˘aldeoj, kaj
 
-ĉi tiu mortigis iliajn junulojn per glavo en la domo de ilia sanktejo; li ne kompatis junulon nek junulinon, nek maljunulon nek gri-
-
-zulon: ĉio estis transdonita en lian manon. 18 Kaj ĉiujn objektojn el
+ĉi tiu mortigis iliajn junulojn per glavo en la domo de ilia sanktejo; li ne kompatis junulon nek junulinon, nek maljunulon nek grizulon: ĉio estis transdonita en lian manon. 18 Kaj ĉiujn objektojn el
 
 la domo de Dio, la grandajn kaj la malgrandajn, kaj la trezorojn de
 
-la domo de la Eternulo, kaj la trezorojn de la reĝo kaj de liaj altranguloj, ĉion li transportis en Babelon. 19 Kaj ili forbruligis la do-
-
-mon de Dio kaj detruis la muregojn de Jerusalem, kaj ĉiujn ĝiajn
+la domo de la Eternulo, kaj la trezorojn de la reĝo kaj de liaj altranguloj, ĉion li transportis en Babelon. 19 Kaj ili forbruligis la domon de Dio kaj detruis la muregojn de Jerusalem, kaj ĉiujn ĝiajn
 
 palacojn ili forbruligis per fajro, kaj ĉiujn ĝiajn plej karajn objektojn ili neniigis. 20 Kaj tiujn, kiuj restis de la glavo, li forkondukis en Babelon, kaj ili fariĝis sklavoj por li kaj por liaj filoj, ĝis venis la regado de la Persoj; 21 por ke plenumiĝu la vorto de la Eternulo, dirita
 

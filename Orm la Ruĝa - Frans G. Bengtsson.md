@@ -61,9 +61,7 @@ multaj restis tie.
 
 Nun razitoj komencis veni al Skanio, kaj de la lando de la saksoj kaj de Anglolando, por prediki la kristanan instruon. Ili havis
 
-multon pri kio rakonti, kaj komence homoj estis scivolemaj kaj volonte aŭskultis; kaj al virinoj ŝajnis amuze esti trempitaj de la frem-
-
-duloj kaj ricevi blankan ĉemizon donace. Sed baldaŭ ekmankis ĉemizoj al la fremduloj; kaj homoj ĉesis aŭskulti iliajn predikojn, kiuj
+multon pri kio rakonti, kaj komence homoj estis scivolemaj kaj volonte aŭskultis; kaj al virinoj ŝajnis amuze esti trempitaj de la fremduloj kaj ricevi blankan ĉemizon donace. Sed baldaŭ ekmankis ĉemizoj al la fremduloj; kaj homoj ĉesis aŭskulti iliajn predikojn, kiuj
 
 ŝajnis lacigaj kaj ne tre kredindaj; cetere ili parolis en balbuta lingvaĵo, kiun ili lernis en Hedeby aŭ sur la okcidentaj insuloj, kaj tial
 
@@ -76,9 +74,7 @@ parolis pri paco kaj kiuj antaŭ ĉio brulis pro perfortemo kontraŭ la
 
 dioj, de tempo al tempo estis kaptitaj de religiaj homoj kaj pendigitaj en sanktaj fraksenoj kaj penetritaj de sagoj kaj donacitaj al la
 
-birdoj de Odin. Sed aliajn, kiuj venis norden en la arbarojn de Geingio, kie nur malmulte da religio estis, tiujn oni bonvenigis kaj kon-
-
-dukis ligitajn al foiroj en Smolando kaj ŝanĝis ilin por bovoj kaj kastoraj feloj. Kiel sklavoj de la smolandanoj kelkaj kreskigis la harojn
+birdoj de Odin. Sed aliajn, kiuj venis norden en la arbarojn de Geingio, kie nur malmulte da religio estis, tiujn oni bonvenigis kaj kondukis ligitajn al foiroj en Smolando kaj ŝanĝis ilin por bovoj kaj kastoraj feloj. Kiel sklavoj de la smolandanoj kelkaj kreskigis la harojn
 
 kaj sentis malkontenton pri Jehovah kaj meritis la manĝon; sed la
 
@@ -121,9 +117,7 @@ Cork, sendis al li kiel amikan donacon, ke ĉiuj lasu sin kristanigi; kaj
 
 malgraŭ tio, ke tia parolo de homo, kiu mem devenis de Odin, ŝajnis stranga, multaj lin obeis, ĉar li longe regis kun bona fortuno kaj
 
-tial havis aŭtoritaton en la lando. Tiujn, kiuj perfortis kontraŭ pastroj, li juĝis per plej severaj punoj; kaj en Skanio la nombro de pas-
-
-troj kreskis, kaj preĝejojn oni konstruis sur la ebenaĵo; kaj oni ĉesis
+tial havis aŭtoritaton en la lando. Tiujn, kiuj perfortis kontraŭ pastroj, li juĝis per plej severaj punoj; kaj en Skanio la nombro de pastroj kreskis, kaj preĝejojn oni konstruis sur la ebenaĵo; kaj oni ĉesis
 
 sin turni al la malnovaj dioj krom ĉe surmaraj krizoj kaj brutmalsanoj.
 
@@ -143,9 +137,7 @@ por ĉasi urobovojn en la vastaj arbaroj, sed malofte por aliaj celoj.
 
 Post tiam la urobovoj malaperis, kaj kun ili malaperis la vizitoj de
 
-reĝoj; kaj se nun iu reĝo incitiĝis pro ilia malobeemo aŭ malabunda imposto kaj minacis, ke li venos, li kutime tiun respondon rice-
-
-vis, ke neniaj urobovoj estis videblaj en la regiono, sed ke ili informos lin, kiam tiaj sin montros, kaj amike akceptos lin tiam. Tial jam
+reĝoj; kaj se nun iu reĝo incitiĝis pro ilia malobeemo aŭ malabunda imposto kaj minacis, ke li venos, li kutime tiun respondon ricevis, ke neniaj urobovoj estis videblaj en la regiono, sed ke ili informos lin, kiam tiaj sin montros, kaj amike akceptos lin tiam. Tial jam
 
 longe estis proverbo ĉe la loĝantoj apud la limo, ke al ili neniu reĝo
 
@@ -179,17 +171,13 @@ manoj malplenaj ili revenis de ekspedicioj sensukcesaj. Kornojn oni
 
 blovis en la nokto, kiam albordiĝintan aron oni rimarkis, kaj vokis
 
-najbarojn por helpo; kaj kelkfoje hejmaj homoj en bona vilaĝo povis mem preni unu aŭ du ŝipojn de fremduloj nesingardaj, kaj po-
-
-sedi belan predon por montri al forestintoj de la vilaĝo, kiam la
+najbarojn por helpo; kaj kelkfoje hejmaj homoj en bona vilaĝo povis mem preni unu aŭ du ŝipojn de fremduloj nesingardaj, kaj posedi belan predon por montri al forestintoj de la vilaĝo, kiam la
 
 longŝipoj venis hejmen por vintra ripozo.
 
 Sed al riĉaj kaj fieraj viroj, kiuj propran ŝipon posedis, estis ĝene
 
-havi najbarojn proksime al si, kaj ili preferis loĝi izole, ĉar, eĉ estante sur la maro, ili siajn bienojn defendigis per bonaj viroj hejme restantaj. En la regiono de Kullen sin trovis multaj tiaj grandbienuloj; al la riĉaj kamparanoj tie gluiĝis la famo, ke ili estas pli fieraj ol tiuj en aliaj lokoj. Estante hejme ili volonte kverelis inter si, malgraŭ tio, ke vasta spaco estis inter la bienoj; sed ili ofte forestis, ĉar de infaneco ili rigardadis super la maron, kaj ĉiu el ili ĝnsideris sia propra paŝtejo, kie ĉiuj, kiujn li renkontas, kulpas mem pro tiu mal-
-
-bonŝanco.
+havi najbarojn proksime al si, kaj ili preferis loĝi izole, ĉar, eĉ estante sur la maro, ili siajn bienojn defendigis per bonaj viroj hejme restantaj. En la regiono de Kullen sin trovis multaj tiaj grandbienuloj; al la riĉaj kamparanoj tie gluiĝis la famo, ke ili estas pli fieraj ol tiuj en aliaj lokoj. Estante hejme ili volonte kverelis inter si, malgraŭ tio, ke vasta spaco estis inter la bienoj; sed ili ofte forestis, ĉar de infaneco ili rigardadis super la maron, kaj ĉiu el ili ĝnsideris sia propra paŝtejo, kie ĉiuj, kiujn li renkontas, kulpas mem pro tiu malbonŝanco.
 
 Loĝis tie bienulo nomata Toste, viro kun bona reputacio kaj
 
@@ -224,9 +212,7 @@ Toste foje diris, ke nenian antaŭsignon li povas rimarki de tio, ke ŝi
 
 mildiĝos kun la jaroj, kiel ordinare okazas al viroj; sed ŝi estis bona
 
-mastrino de domo kaj bone zorgis pri la bieno, dum Toste forestadis. ŝi jam naskis al li kvin filojn kaj tri filinojn, sed al la filoj bon-
-
-ŝanco ne estis. La unue naskita jam frue pereis dum festo de geedziĝo, kiam li, gaja pro biero, volis montri, ke li povas rajdi sur
+mastrino de domo kaj bone zorgis pri la bieno, dum Toste forestadis. ŝi jam naskis al li kvin filojn kaj tri filinojn, sed al la filoj bonŝanco ne estis. La unue naskita jam frue pereis dum festo de geedziĝo, kiam li, gaja pro biero, volis montri, ke li povas rajdi sur
 
 bovo; la post tiu naskitan la ondoj kaptis dum ŝtormo dum lia unua
 
@@ -239,9 +225,7 @@ la edzinojn de du najbaroj, dum iliaj edzoj estis ekster lando, kaj per
 
 tio kaŭzis grandan malordon kaj multan mokon kaj ankaŭ grandajn
 
-elspezojn al Toste, kiam revenis la edzoj. Post tio li fariĝis melankolia kaj hontema antaŭ homoj kaj mortigis viron, kiu tro multe ŝer-
-
-cis pri lia braveco, kaj post tio fuĝis el la lando. Kuris la famo, ke li sin aligis al svedaj komercistoj kaj iris orienten kun ili por ne renkonti homojn, kiuj scias pri liaj ĉagrenoj; sed post tio oni nenion
+elspezojn al Toste, kiam revenis la edzoj. Post tio li fariĝis melankolia kaj hontema antaŭ homoj kaj mortigis viron, kiu tro multe ŝercis pri lia braveco, kaj post tio fuĝis el la lando. Kuris la famo, ke li sin aligis al svedaj komercistoj kaj iris orienten kun ili por ne renkonti homojn, kiuj scias pri liaj ĉagrenoj; sed post tio oni nenion
 
 aŭdis pri li. Åsa sonĝis pri nigra ĉevalo kun sango sur la ŝultroj, kaj
 
@@ -319,9 +303,7 @@ Kun lia kreskado la ĉagrenoj de Åsa plimultiĝis. Estis ŝia espero, ke li far
 
 diris al Toste, ke li montras signojn, ke li fariĝos granda kaj forta kaj ke li jam estas tiel saĝa en siaj paroloj, ke ŝajnas, ke en ĉio li similas sian patrinon; sed ŝi estis plena de timo pro ĉiuj danĝeroj, kiuj lin
 
-renkontos sur la vojoj de viroj. Ofte ŝi parolis kun li pri la malbonsortoj de liaj fratoj kaj promesigis lin, ke li evitu bovojn, estu sing-
-
-arda sur ŝipoj kaj neniam kuŝu kun la edzinoj de aliaj viroj; sed krom
+renkontos sur la vojoj de viroj. Ofte ŝi parolis kun li pri la malbonsortoj de liaj fratoj kaj promesigis lin, ke li evitu bovojn, estu singarda sur ŝipoj kaj neniam kuŝu kun la edzinoj de aliaj viroj; sed krom
 
 tio multaj aliaj aferoj povus okazi al li, kaj ŝi ne sciis, kion fari (tiel ke ŝi sin trovis en granda embaraso). Kiam li havis dek ses jarojn kaj
 
@@ -335,9 +317,7 @@ virinheroon, ŝi eksplodis per tia furiozo, ke Toste ektimis kaj lasis ŝin kaj 
 
 En tiu aŭtuno Toste kaj Odd malfrue revenis kaj estis perdintaj tiom el la ŝipanaro, ke la restintoj apenaŭ sufiĉis por la remiloj;
 
-sed ili tamen estis kontentaj kaj havis multon por rakonti. En Limerick la gajno estis malgranda, ĉar la ejraj reĝoj en Munster jam far-
-
-iĝis tiel potencaj, ke al la vikingoj tie restis preskaŭ nur defendi sin mem; sed amikoj de Toste, kiuj estis tie kun siaj ŝipoj, demandis lin,
+sed ili tamen estis kontentaj kaj havis multon por rakonti. En Limerick la gajno estis malgranda, ĉar la ejraj reĝoj en Munster jam fariĝis tiel potencaj, ke al la vikingoj tie restis preskaŭ nur defendi sin mem; sed amikoj de Toste, kiuj estis tie kun siaj ŝipoj, demandis lin,
 
 ĉu li volas partopreni atakon kontraŭ somermeza foiro, kiu okazas
 
@@ -366,9 +346,7 @@ kaj multaj riĉaĵoj en la ŝipo. Tiel ili sukcesis neatakite ĉirkaŭiri Skagen
 
 ŝarĝitajn ŝipojn hejmenvelantajn.
 
-Post kiam la ŝipanaro ricevis sian parton de la predo, restis multe al Toste; kaj, pesinte sian arĝenton en sia kamero, li diris, ke vo-
-
-jaĝo tia, kia tiu ĉi, povas esti bona fino de liaj ekspedicioj, kaj estontece li intencas resti hejme, tiom pli ĉar lia korpo komencas rigidiĝi,
+Post kiam la ŝipanaro ricevis sian parton de la predo, restis multe al Toste; kaj, pesinte sian arĝenton en sia kamero, li diris, ke vojaĝo tia, kia tiu ĉi, povas esti bona fino de liaj ekspedicioj, kaj estontece li intencas resti hejme, tiom pli ĉar lia korpo komencas rigidiĝi,
 
 kaj Odd nun povas prizorgi ĉion tiel bone kiel li mem kaj cetere
 
@@ -400,9 +378,7 @@ Post kiam ŝi foriris por prizorgi la bieron, diris Odd, ke eble
 
 Sven Ratnazo elektis la smolandanojn kiel la pli bonan alternativon,
 
-se ĉiuj virinoj en tiu familio faris tiom da bruo kiel ŝi; kaj Toste diris, ke li ne volas tutplene kontraŭdiri tion, sed ke ŝi estas multma-
-
-niere brava virino kaj ke li ne volas pli ol necese ŝin inciti; kaj ankaŭ Odd ne devas tion fari.
+se ĉiuj virinoj en tiu familio faris tiom da bruo kiel ŝi; kaj Toste diris, ke li ne volas tutplene kontraŭdiri tion, sed ke ŝi estas multmaniere brava virino kaj ke li ne volas pli ol necese ŝin inciti; kaj ankaŭ Odd ne devas tion fari.
 
 En tiu vintro ĉiuj rimarkis, ke Åsa iam-tiam iris pala kaj premata
 
@@ -453,17 +429,13 @@ sonĝoj kaj neniam havis timojn pro tiaj aferoj.
 
 sonĝon, tiam ĝi eble tamen estas averto; kaj ni jam perdis sufiĉe da
 
-filoj. Tial mi ne kontraŭdiros al vi en tio ĉi; kaj Orm povos resti hejme dum tiu ĉi somero, se li mem konsentas. Al mi nun estas la sen-
-
-to, ke mi bone povas vojaĝi ankoraŭ unu fojon; tiel eble estos plej
+filoj. Tial mi ne kontraŭdiros al vi en tio ĉi; kaj Orm povos resti hejme dum tiu ĉi somero, se li mem konsentas. Al mi nun estas la sento, ke mi bone povas vojaĝi ankoraŭ unu fojon; tiel eble estos plej
 
 bone por ni ĉiuj.
 
 Odd konsentis kun Toste, ĉar li multajn fojojn rimarkis, ke la
 
-sonĝoj de Åsa realiĝis. Orm ne estis kontenta pri tio, kion oni decidis, sed li havis la kutimon sin submeti al la deziroj de Åsa en gra-
-
-vaj aferoj; kaj post tio nenio pli estis parolata pri tio.
+sonĝoj de Åsa realiĝis. Orm ne estis kontenta pri tio, kion oni decidis, sed li havis la kutimon sin submeti al la deziroj de Åsa en gravaj aferoj; kaj post tio nenio pli estis parolata pri tio.
 
 Kiam la printempo jam venis, kaj sufiĉe da viroj el la interno de
 
@@ -492,9 +464,7 @@ En la kvardeka jaro de la regado de Harald Bludenta, ses some
 
 rojn antaŭ la militiro de la Jomsvikingoj al Norvegujo, tri ŝipoj
 
-kun novaj veloj kaj bone ekipitaj per viroj forlasis Lister kaj sin direktis suden por rabi inter la vendoj. La ĉefulo nomiĝis Krok. Li es-
-
-tis homo malhela, alta, osteca kaj tre forta; lia reputacio en la regiono estis granda, ĉar li facile elpensis sentimajn planojn kaj kutimis
+kun novaj veloj kaj bone ekipitaj per viroj forlasis Lister kaj sin direktis suden por rabi inter la vendoj. La ĉefulo nomiĝis Krok. Li estis homo malhela, alta, osteca kaj tre forta; lia reputacio en la regiono estis granda, ĉar li facile elpensis sentimajn planojn kaj kutimis
 
 moki homojn, kiujn frapis malsukcesoj, kaj klarigi kiel pli bone li
 
@@ -521,9 +491,7 @@ kaj kelkaj ŝafofelaj peltaĵoj. Ili sin returnis kaj remis malsupren laŭ
 
 la rivero kaj faris provon ĉe alia loko pli okcidente; sed ankaŭ tiu
 
-vilaĝo sin bone defendis; kaj post akra lukto, en kiu ili denove suferis homperdojn, la viroj de Krok akiris kelkajn fumaĵitajn porko-
-
-duonojn, difektan kirasĉemizon kaj kolĉenon el malgrandaj eluzitaj arĝentomoneroj.
+vilaĝo sin bone defendis; kaj post akra lukto, en kiu ili denove suferis homperdojn, la viroj de Krok akiris kelkajn fumaĵitajn porkoduonojn, difektan kirasĉemizon kaj kolĉenon el malgrandaj eluzitaj arĝentomoneroj.
 
 Ili siajn mortintojn enterigis ĉe la bordo kaj interkonsiliĝis; kaj al
 
@@ -535,21 +503,15 @@ kunŝipanojn. Por hazarda kaj okaza malsukceso, li diris, oni ĉiam estu
 
 preta; vera vikingo ne rezignas pro unu aŭ alia bagatelo; la vendoj
 
-komencas fariĝi pli malfacile venkeblaj ol antaŭe, kaj li nun volas prezenti bonan proponon, kiu alportos profiton al ĉiuj. Oni provu ata-
-
-kon sur Bornholmo, ĉar ĝiaj riĉaĵoj estas bone konataj al ĉiuj, kaj malmultaj luktokapablaj homoj restas sur la insulo, ĉar ili lastatempe de
+komencas fariĝi pli malfacile venkeblaj ol antaŭe, kaj li nun volas prezenti bonan proponon, kiu alportos profiton al ĉiuj. Oni provu atakon sur Bornholmo, ĉar ĝiaj riĉaĵoj estas bone konataj al ĉiuj, kaj malmultaj luktokapablaj homoj restas sur la insulo, ĉar ili lastatempe de
 
 tie iris al Anglolando. Albordiĝo tie donos per malmulta peno abundan profiton el oro kaj ankaŭ el murtapiŝoj kaj belaj armiloj.
 
-Ili trovis tion bona parolo kaj retrovis sian fidon; ili levis la velojn kaj direktis la ŝipojn al Bornholmo kaj venis tien en frua mate-
-
-no, kaj ili remis laŭ la orienta bordo en senvento kaj leviĝanta nebulo por serĉi oportunan albordiĝejon. Ili remadis proksime unu al
+Ili trovis tion bona parolo kaj retrovis sian fidon; ili levis la velojn kaj direktis la ŝipojn al Bornholmo kaj venis tien en frua mateno, kaj ili remis laŭ la orienta bordo en senvento kaj leviĝanta nebulo por serĉi oportunan albordiĝejon. Ili remadis proksime unu al
 
 alia kaj bonhumoro regis inter ili, sed ili sin tenis silentaj por klopodi al nerimarkita albordiĝo. Tiam ili antaŭ si aŭdis sonon de grincan-taj remilteniloj kaj regule trempataj remilplatoj kaj videtis tra la
 
-nebulo solan longŝipon venantan el malantaŭ terlango kaj proksimiĝantan de rekte antaŭe kun nebremsata remado. ĉiuj siajn oku-
-
-lojn direktis al la ŝipo, kiu estis granda kaj bela, kun ruĝa drakokapo kaj dudek paroj da remiloj, kaj ili ĝojis, ke ĝi estas sola; kaj Krok ordonis, ke ĉiuj ŝipanoj, kiuj ne remas, prenu siajn armilojn kaj ek-17
+nebulo solan longŝipon venantan el malantaŭ terlango kaj proksimiĝantan de rekte antaŭe kun nebremsata remado. ĉiuj siajn okulojn direktis al la ŝipo, kiu estis granda kaj bela, kun ruĝa drakokapo kaj dudek paroj da remiloj, kaj ili ĝojis, ke ĝi estas sola; kaj Krok ordonis, ke ĉiuj ŝipanoj, kiuj ne remas, prenu siajn armilojn kaj ek-17
 
 
 staru pretaj, ĉar jen multo estos gajnebla. Sed la sola ŝipo proksimiĝis, kvazaŭ ĝiaj ŝipanoj nenion rimarkus; kaj korpulenta viro en
@@ -570,9 +532,7 @@ Tiam Krok nenion pli diris, sed cedis vojon kaj ripozigis la remilojn dum la fre
 
 la ŝipoj de Krok. Ili vidis altstaturan junan viron en blua mantelo kaj
 
-kun blondaj lanugoj sur la mentono, kiu estis sin levinta de sia ripozloko apud la direktilisto en la fremda ŝipo, kaj kiu staris kun lan-
-
-co en mano rigardante ilin per duonfermitaj okuloj kaj post tio vaste
+kun blondaj lanugoj sur la mentono, kiu estis sin levinta de sia ripozloko apud la direktilisto en la fremda ŝipo, kaj kiu staris kun lanco en mano rigardante ilin per duonfermitaj okuloj kaj post tio vaste
 
 oscedis; poste li formetis la lancon kaj reripozis; kaj la viroj de Krok komprenis, ke li estas Björn Olofsson, nomata Styrbjörn, forpelita
 
@@ -582,9 +542,7 @@ nevo de la reĝo en Upsalo, kiu malofte cedas pro ŝtormo kaj neniam pro lukto, 
 
 kaj liaj ŝipanoj estis malfacile retrovi la bonhumoron.
 
-Ili remis ĝis la orientaj insuletoj, kie ne loĝas homoj, kaj albordiĝis tie, boligis nutraĵojn kaj longe interkonsiliĝis; multaj nun opi-
-
-niis, ke ili prefere reveladu hejmen pro tio, ke la malbonŝanco ilin
+Ili remis ĝis la orientaj insuletoj, kie ne loĝas homoj, kaj albordiĝis tie, boligis nutraĵojn kaj longe interkonsiliĝis; multaj nun opiniis, ke ili prefere reveladu hejmen pro tio, ke la malbonŝanco ilin
 
 akompanis eĉ ĝis Bornholmo. ĉar kiam Styrbjörn remadas laŭ tiu
 
@@ -705,9 +663,7 @@ homojn. Sed tri ŝipoj bone ekipitaj per viroj, kiujn ne kuraĝis ataki
 
 eĉ Styrbjörn, altrudus al si respekton eĉ tie; cetere estas en ĉi tiu
 
-sezono la plimulto de la vikingoj de tiu regiono jam irintaj okcidenten; krom tio venos baldaŭ senlunaj noktoj. Kio mankas en nutraĵ-
-
-provizo, estos facile havigebla tuj post trapaso de la Sundo.
+sezono la plimulto de la vikingoj de tiu regiono jam irintaj okcidenten; krom tio venos baldaŭ senlunaj noktoj. Kio mankas en nutraĵprovizo, estos facile havigebla tuj post trapaso de la Sundo.
 
 Nun ĉiuj denove havis bonan humoron kaj opiniis la planon
 
@@ -936,13 +892,9 @@ Leviĝis nun multa interkonsiliĝo pri tio. Kelkaj opiniis, ke al la
 
 postulo de Orm mankas modero kaj ke li devus esti kontenta je tio,
 
-ke li la vivon ricevis donace; sed aliaj diris, ke memfido ne estas malvirto ĉe junulo kaj ke oni devas montri respekton al homo kun bon-
+ke li la vivon ricevis donace; sed aliaj diris, ke memfido ne estas malvirto ĉe junulo kaj ke oni devas montri respekton al homo kun bonŝanco; kaj Toke ridis kaj demandis, ĉu vere troviĝas multaj viroj, kiuj
 
-ŝanco; kaj Toke ridis kaj demandis, ĉu vere troviĝas multaj viroj, kiuj
-
-inter tri ŝipanaroj sentas timon antaŭ junulo kun glavo. Viro portanta la nomon Kalv, kiu kontraŭis la postulon de Orm, volis inter-
-
-batali kun Toke pro ties vortoj; kaj Toke deklaris, ke li volas, tuj post kiam li finmanĝis la bongustan pecon de reno, kiun li ĝuste nun
+inter tri ŝipanaroj sentas timon antaŭ junulo kun glavo. Viro portanta la nomon Kalv, kiu kontraŭis la postulon de Orm, volis interbatali kun Toke pro ties vortoj; kaj Toke deklaris, ke li volas, tuj post kiam li finmanĝis la bongustan pecon de reno, kiun li ĝuste nun
 
 maĉas. Sed Krok malpermesis ĉian interbatalon pro tia afero, kaj
 
@@ -965,9 +917,7 @@ Post tio li lavis sian vundon sur la frunto kaj fortrempis la sangon el siaj har
 
 feraj stangetoj; ĝi ne multe ŝirmos, li diris, sed li ĝin trovis ĉe la vendoj kaj neniun pli bonan povas proponi. Kontraŭ hakilo, li diris, ĝi
 
-malmulte taŭgas, sed tamen estos pli bona ol nenio. Orm ĝin provis, kaj oni trovis, ke ĝi konvenos al lia kapo, kiam malaperos la ŝve-
-
-laĵo. Orm dankis al Toke; kaj nun ambaŭ sciis, ke ili estos amikoj.
+malmulte taŭgas, sed tamen estos pli bona ol nenio. Orm ĝin provis, kaj oni trovis, ke ĝi konvenos al lia kapo, kiam malaperos la ŝvelaĵo. Orm dankis al Toke; kaj nun ambaŭ sciis, ke ili estos amikoj.
 
 Ili ĉirkaŭvelis Skagen pelataj de bona vento kaj tie oferis laŭ
 
@@ -1005,9 +955,7 @@ por la dioj ekzistas oferoj, kaj kontraŭ magio magio, sed en okazo
 
 de malbonŝanco oni nenion povas kontraŭmeti.
 
-Toke diris, ke li ne scias, ĉu li siaparte havas grandan bonŝancon krom en tio, ke lia fiŝkapta bonŝanco ĉiam estis bona. El kvere-
-
-loj kun aliaj viroj li sin ĉiam eltiris sukcese, sed tio eble pli dependas de forteco kaj lerteco ol de bonŝanco.
+Toke diris, ke li ne scias, ĉu li siaparte havas grandan bonŝancon krom en tio, ke lia fiŝkapta bonŝanco ĉiam estis bona. El kvereloj kun aliaj viroj li sin ĉiam eltiris sukcese, sed tio eble pli dependas de forteco kaj lerteco ol de bonŝanco.
 
 —Sed nun, li diris, mi havas scivolemon, ĉu mi dum ĉi tiu vojaĝo havos bonan orobonŝancon kaj virinobonŝancon; ĉar multon
 
@@ -1033,9 +981,7 @@ maloftaj fiŝistkabanoj nenio estis videbla; ili pasis terlangojn, kie
 
 estis starigitaj altaj krucoj, kaj tiam ili komprenis, ke ili jam atingis la landon de la kristanoj kaj la frankajn bordojn. ĉar la kleraj ŝipanoj havis scion, ke la granda imperiestro Karlo, prapatro de ĉiuj impe-riestroj, la unua starigis tiajn krucojn, ke ili fortimigu normanajn
 
-marveturantojn de la lando; sed la dioj de la normanoj estis pli fortaj ol la liaj. Kontraŭ minacaj puŝventoj kaj por tranoktadoj ili tro-
-
-vis ŝirmon en golfoj kaj markoloj, kaj ili vidis akvojn pli salajn kaj pli verdajn ol tiujn, kiujn ili jam antaŭe konis, sin levi kaj mallevi ĉe
+marveturantojn de la lando; sed la dioj de la normanoj estis pli fortaj ol la liaj. Kontraŭ minacaj puŝventoj kaj por tranoktadoj ili trovis ŝirmon en golfoj kaj markoloj, kaj ili vidis akvojn pli salajn kaj pli verdajn ol tiujn, kiujn ili jam antaŭe konis, sin levi kaj mallevi ĉe
 
 fluso kaj malfluso. Neniujn ŝipojn ili vidis kaj neniujn homojn, sed
 
@@ -1057,23 +1003,17 @@ en batalo unu kontraŭ la alia pri siaj limlandoj, kaj kiam io tia plenumiĝas, 
 
 normanoj.
 
-Tial ili restis ĉe la franka flanko; sed ili nun sin tenis je pli granda distanco de la bordo ol antaŭe kaj akre observadis en ĉiuj direk-
-
-toj; ĉar ili nun atingis tiun landon, kiun normanoj konkeris de la
+Tial ili restis ĉe la franka flanko; sed ili nun sin tenis je pli granda distanco de la bordo ol antaŭe kaj akre observadis en ĉiuj direktoj; ĉar ili nun atingis tiun landon, kiun normanoj konkeris de la
 
 reĝo de Frankoregno; kaj certe tie oni povis vidi iun kaj alian malnovan krucon ĉe terlangoj kaj riverbuŝoj, sed pli ofte palisojn, sur
 
 kiuj barbaj kapoj estis metitaj kiel signoj, ke la mastroj de la lando
 
-ne volonte akceptos marveturantojn de la hejmlando ĉe ĉi tiuj bordoj. Krok kaj liaj ŝipanoj opiniis, ke tia nekomplezo kontraŭ sam-
-
-gentanoj grande hontigas tiujn homojn, kiuj kun riĉaĵoj sidas en ĉi
+ne volonte akceptos marveturantojn de la hejmlando ĉe ĉi tiuj bordoj. Krok kaj liaj ŝipanoj opiniis, ke tia nekomplezo kontraŭ samgentanoj grande hontigas tiujn homojn, kiuj kun riĉaĵoj sidas en ĉi
 
 tiu lando, sed kion oni povas atendi, ili diris, de homoj, kiuj venis de Skanio kaj Selando; kaj ili demandis al Orm, ĉu li havas parencojn
 
-en ĉi tiu lando. Orm respondis, ke li tion ne kredas, ĉar liaj parencoj ĉiam veladis al Irlando; sed la metado de kapoj sur palisojn es-
-
-tas afero, kiun li revoku en memoron reveninte hejmen, ĉar tio povos sin montri utila por la ŝafbredado. Pri tio ĉiuj ridis kaj opiniis,
+en ĉi tiu lando. Orm respondis, ke li tion ne kredas, ĉar liaj parencoj ĉiam veladis al Irlando; sed la metado de kapoj sur palisojn estas afero, kiun li revoku en memoron reveninte hejmen, ĉar tio povos sin montri utila por la ŝafbredado. Pri tio ĉiuj ridis kaj opiniis,
 
 ke li scias bone respondi.
 
@@ -1101,9 +1041,7 @@ maston de la plej antaŭa ŝipo longan ŝildon kun la pinto turnita
 
 supren kiel signon, ke ili proksimiĝas kiel amikoj; kaj la ŝipanoj de
 
-Krok parolis kun ili je distanco de lancoĵeto, dum ili klopodis reciproke pritaksi sian forton. La fremduloj diris, ke ili havas sian origi-
-
-non en Jutlando kaj estas survoje hejmen post longdaŭra ekspedicio. Kun sep ŝipoj ili antaŭan someron prirabis Bretonlandon kaj
+Krok parolis kun ili je distanco de lancoĵeto, dum ili klopodis reciproke pritaksi sian forton. La fremduloj diris, ke ili havas sian originon en Jutlando kaj estas survoje hejmen post longdaŭra ekspedicio. Kun sep ŝipoj ili antaŭan someron prirabis Bretonlandon kaj
 
 post tio fore en la sudo; poste ili travintris sur insulo antaŭ la river-buŝo de Loaro kaj ankaŭ ekspediciis laŭ la rivero; sed post tio severa
 
@@ -1120,9 +1058,7 @@ oni devas kalkuli, kiel ajn foren oni iras; sed tiu, kiun trafas la bonŝanco tr
 
 povas ricevi kompenson pro peno.
 
-Krok demandis, ĉu ili havas vinon aŭ bonan bieron por interŝanĝo kontraŭ lardo kaj sekigita fiŝo; kaj samtempe li provis prok-
-
-simiĝi al ili, ĉar lin obsedis severa tento riski atakon kontraŭ ili kaj per tio tuj ricevi bonan profiton. Sed la ĉefulo tuj metis siajn ŝipojn
+Krok demandis, ĉu ili havas vinon aŭ bonan bieron por interŝanĝo kontraŭ lardo kaj sekigita fiŝo; kaj samtempe li provis proksimiĝi al ili, ĉar lin obsedis severa tento riski atakon kontraŭ ili kaj per tio tuj ricevi bonan profiton. Sed la ĉefulo tuj metis siajn ŝipojn
 
 unu apud alia kun la pruoj direktitaj kontraŭ Krok, kaj respondis, ke
 
@@ -1144,9 +1080,7 @@ plu montris; sed la alia venis al la surfaco je malgranda distanco de
 
 la ŝipoj kaj submergiĝis denove, kiam lanco estis ĵetita post li de tiuj, kiujn li forlasis. Vokoj aŭdiĝis de la jutaj ŝipoj, sed kiam la ŝipanoj
 
-de Krok demandis, kio estas, ili nenian respondon ricevis. Nun krepusko komencis veni, kaj post mallonga replikinterŝanĝo la frem-
-
-duloj daŭrigis sian remadon, antaŭ ol Krok decidis pri atako. Toke,
+de Krok demandis, kio estas, ili nenian respondon ricevis. Nun krepusko komencis veni, kaj post mallonga replikinterŝanĝo la fremduloj daŭrigis sian remadon, antaŭ ol Krok decidis pri atako. Toke,
 
 kiu sidis ĉe sia baborda remilo proksime al Orm en la ŝipo de Krok,
 
@@ -1210,9 +1144,7 @@ kaj trinki; kaj avide li manĝis fabojn kaj fiŝon, sed salan lardon li
 
 forpuŝis kun timego. Krok diris, ke li povos taŭgi kiel remisto, kaj je
 
-la fino de la vojaĝo li povos esti vendita por bela sumo. Berse, daŭrigis Krok, eble kun sia saĝo povos lmpreni kaj eltrovi, ĉu li ha-
-
-vas utilajn informojn pri la terpartoj, de kie li venas.
+la fino de la vojaĝo li povos esti vendita por bela sumo. Berse, daŭrigis Krok, eble kun sia saĝo povos lmpreni kaj eltrovi, ĉu li havas utilajn informojn pri la terpartoj, de kie li venas.
 
 Dum la sekvantaj tagoj Berse ofte kune sidis kun la fremdulo,
 
@@ -1220,15 +1152,11 @@ dum ili interparolis kiel eble bone. Berse estis trankvila kaj pacienca
 
 homo, manĝemulo kaj kompetenta en versfarado, kiu enŝipiĝis pro
 
-tio, ke li volis eviti sian kvereleman edzinon; li havis bonan kapablon kompreni kaj multe da scioj, kaj iom post iom li sukcesis kom-
-
-preni ĉiam pli el tio, kion diris la fremdulo. Kaj tion li sciigis al Krok kaj la aliaj.
+tio, ke li volis eviti sian kvereleman edzinon; li havis bonan kapablon kompreni kaj multe da scioj, kaj iom post iom li sukcesis kompreni ĉiam pli el tio, kion diris la fremdulo. Kaj tion li sciigis al Krok kaj la aliaj.
 
 —Li ne estas freneza malgraŭ tio, ke tiel sajnas, diris Berse, li
 
-ankaŭ ne estas juto, kaj tion oni ja nete vidas. Sed li diras, ke li estas judo. i estas popolo el oriento, kiu mortigis viron, kiun la krist-
-
-anoj opinias dio. Tiu mortigo okazis antaŭ longe; sed la kristanoj
+ankaŭ ne estas juto, kaj tion oni ja nete vidas. Sed li diras, ke li estas judo. i estas popolo el oriento, kiu mortigis viron, kiun la kristanoj opinias dio. Tiu mortigo okazis antaŭ longe; sed la kristanoj
 
 ĉiam plu tenas grandan malamon kontraŭ la judoj pro tio kaj volonte ilin mortigas kaj ne akceptas repaciĝon aŭ punpagon. Tial plej
 
@@ -1458,9 +1386,7 @@ kapablo, ke tiu risko estas negranda; ĉar la grafo de Kastilio apenaŭ havas e�
 
 fari damaĝon al ili, li bezonos konsiderindan tempon. Antaŭe, li
 
-diris, la grafo de Kastilio estis potenca, sed nun li estas tre subpremita de la kalifo kaj devas pagi imposton al li; ĉar, ekster imperies-
-
-tro Otto en Germanlando kaj imperiestro Bazilio en Konstantinopolo, neniu en la mondo estas potenca kiel la kalifo en Kordovo.
+diris, la grafo de Kastilio estis potenca, sed nun li estas tre subpremita de la kalifo kaj devas pagi imposton al li; ĉar, ekster imperiestro Otto en Germanlando kaj imperiestro Bazilio en Konstantinopolo, neniu en la mondo estas potenca kiel la kalifo en Kordovo.
 
 Multe ridis pri tio la ŝipanoj kaj diris, ke parolas la judo laŭ sia malmulta kompreno, sed ke li estas nesufiĉe informita pri tiuj aferoj. ĉu
 
@@ -1470,9 +1396,7 @@ li ne scias, ke reĝo Harald estas plej potenca el ĉiuj?
 
 Orm ankoraŭ estis laca pro sia marmalsano kaj ne havis bonan
 
-apetiton kaj pensis, ke li eble fariĝos serioze malsana, ĉar li ofte havis timojn pri sia sano. Li baldaŭ ekdormis apud fajro kaj bone dor-
-
-mis; sed dum la nokto, kiam silentiĝis la bivako, vekis lin Toke. Tiu
+apetiton kaj pensis, ke li eble fariĝos serioze malsana, ĉar li ofte havis timojn pri sia sano. Li baldaŭ ekdormis apud fajro kaj bone dormis; sed dum la nokto, kiam silentiĝis la bivako, vekis lin Toke. Tiu
 
 ploris kaj diris, ke Orm estas lia sola amiko, kaj li volas kanti por li kanzoneton, kiu ĵus venis al li en la memoron; ĝi temas pri du ur-sidoj, li diris, kaj kiam li estis infano, lia patrino ĝin instruis al li, kaj
 
@@ -1550,9 +1474,7 @@ nur pro liaj ruĝaj haroj, sed ankaŭ ĉar li sin montris homo, kiu povas renkon
 
 Post kelkaj tagoj venis favora vento, kaj la ŝipoj debordiĝis. Ili
 
-sin tenis distance de la bordo por eviti danĝerajn fluojn kaj sin direktis okcidenten laŭ la bordo de la regno de Ramiro kaj ĉirkaŭve-
-
-lis la terlangon, kiu situas plej okcidente. Ili nun remis suden laŭ
+sin tenis distance de la bordo por eviti danĝerajn fluojn kaj sin direktis okcidenten laŭ la bordo de la regno de Ramiro kaj ĉirkaŭvelis la terlangon, kiu situas plej okcidente. Ili nun remis suden laŭ
 
 kruta kaj distranĉita bordo kaj poste tra arkipelago, kiun trovis la
 
@@ -1571,9 +1493,7 @@ tenas ĉe si tie. i situas en tia roka kaj malfacile alirebla regiono,
 
 diris Salaman, ke la soldataro de la kalifo, kiu je pli granda parto
 
-konsistas el rajdantoj, neniam venis proksime al ĝi. Tial ĝi estas bona rifuĝejo por rabistoj kaj tenas grandajn riĉaĵojn. i estas konstru-
-
-ita el kverkaj trunkoj kaj ŝirmata de tera remparo kun palisoj, kaj la
+konsistas el rajdantoj, neniam venis proksime al ĝi. Tial ĝi estas bona rifuĝejo por rabistoj kaj tenas grandajn riĉaĵojn. i estas konstruita el kverkaj trunkoj kaj ŝirmata de tera remparo kun palisoj, kaj la
 
 nombro de defendantoj estas ne pli ol ducent. Pro tio, ke ĝi situas
 
@@ -1724,9 +1644,7 @@ sed la pli multaj sekvis la fuĝantojn ĝis la granda kastela domo en
 
 la mezo, kie fuĝantoj plenigis la enirejon. La persekutantoj envenis
 
-kun ili, antaŭ ol povis esti fermita la pordego, kaj en la domo okazis denove batalo, kiam vidis la fuĝantoj, ke kontraŭstaro estas ne-
-
-cesa. La granda homo kun plektita barbo kuraĝe luktis kaj faligis du
+kun ili, antaŭ ol povis esti fermita la pordego, kaj en la domo okazis denove batalo, kiam vidis la fuĝantoj, ke kontraŭstaro estas necesa. La granda homo kun plektita barbo kuraĝe luktis kaj faligis du
 
 virojn, kiuj iris kontraŭ li; sed li estis premita en angulon, ricevis
 
@@ -1741,9 +1659,7 @@ Salaman eklamentis pri tio, ke glitis for de li la plena venĝo kaj
 
 ke ne li mem frapis sian malamikon; kaj la restantaj kristanoj ĉesis
 
-sin defendi, kiam falis ilia ĉefo. Oni lasis vivi kelkajn el ili, ĉar povos ili esti utilaj; kaj la venkintoj abunde prenis manĝaĵojn kaj trinkaĵojn, kaj bieron kaj vinon. Post tio predo estis serĉata en la fortikaĵo; kaj kvereloj leviĝis pri tiuj virinoj, kiuj sin kaŝis en anguletoj kaj estis trovitaj tie, ĉar dum longa tempo la ŝipanoj ne havis virinojn. ĉio de la predo estis kolektita sur unu loko — moneroj, orna-
-
-maĵoj, armiloj, vestoj, tapiŝoj, kirasoj, kuiriloj, rajdiloj, jungiloj, arĝentopladoj kaj pli —; kaj kiam ĉio estis kolektita, ili vidis, ke tie
+sin defendi, kiam falis ilia ĉefo. Oni lasis vivi kelkajn el ili, ĉar povos ili esti utilaj; kaj la venkintoj abunde prenis manĝaĵojn kaj trinkaĵojn, kaj bieron kaj vinon. Post tio predo estis serĉata en la fortikaĵo; kaj kvereloj leviĝis pri tiuj virinoj, kiuj sin kaŝis en anguletoj kaj estis trovitaj tie, ĉar dum longa tempo la ŝipanoj ne havis virinojn. ĉio de la predo estis kolektita sur unu loko — moneroj, ornamaĵoj, armiloj, vestoj, tapiŝoj, kirasoj, kuiriloj, rajdiloj, jungiloj, arĝentopladoj kaj pli —; kaj kiam ĉio estis kolektita, ili vidis, ke tie
 
 estas pli ol iu povis imagi; ĉar ĉi tie, diris Salaman, troviĝas multjara rabitaĵo prenita ĉe la andaluzoj. Krok, kiu denove povis stari sur la
 
@@ -1812,16 +1728,12 @@ la knabino, post kiam li ŝin ligis al si, tiel ke ŝi ne forkuru aŭ estu
 
 ŝtelita, dum li dormas.
 
-La postan matenon ili ekdividis la predon, kaj tio ne estis facila. ĉiu havu egalan parton; sed Krok kaj Berse kaj la stiristoj kaj an-
-
-koraŭ iuj havu trioble; kaj malgraŭ tio, ke oni taskis al la plej saĝaj
+La postan matenon ili ekdividis la predon, kaj tio ne estis facila. ĉiu havu egalan parton; sed Krok kaj Berse kaj la stiristoj kaj ankoraŭ iuj havu trioble; kaj malgraŭ tio, ke oni taskis al la plej saĝaj
 
 ĉion dividi juste, estis malfacile ĉiujn kontentigi. Berse diris, ke ĉar
 
 
-grandparte pro Toke estis konkerita la fortikaĵo, ankaŭ li devas ricevi trioble; kaj ĉiuj trovis tion justa. Sed Toke mem diris, ke ln-tentigos unuobla parto, se anstataŭe estos al li permesate sian kna-
-
-binon preni sur la ŝipon kaj ŝin tie reteni sen ĝeno.
+grandparte pro Toke estis konkerita la fortikaĵo, ankaŭ li devas ricevi trioble; kaj ĉiuj trovis tion justa. Sed Toke mem diris, ke ln-tentigos unuobla parto, se anstataŭe estos al li permesate sian knabinon preni sur la ŝipon kaj ŝin tie reteni sen ĝeno.
 
 —ĉar volonte mi ŝin kunportos hejmen, li diris, malgraŭ tio, ke
 
@@ -1849,9 +1761,7 @@ tiu pli malpezigos la ŝipon, ol pezigos ĝin ŝi; kaj post tia dispono mi
 
 La knabino sin tenis per unu mano je la vangobarbo de Toke kaj
 
-fariĝis ruĝa kaj baraktis per la kruroj kaj la alian manon metis antaŭ la okulojn, sed ĝin denove forprenis kaj ŝajnis ĝoja esti tiel pri-
-
-gapata; kaj ĉiuj opiniis, ke la propono de Toke estis lerte elpensita.
+fariĝis ruĝa kaj baraktis per la kruroj kaj la alian manon metis antaŭ la okulojn, sed ĝin denove forprenis kaj ŝajnis ĝoja esti tiel prigapata; kaj ĉiuj opiniis, ke la propono de Toke estis lerte elpensita.
 
 Sed malgraŭ la beleco de la knabino neniu volis lukti kontraŭ li, ĉar
 
@@ -1973,9 +1883,7 @@ preskaŭ renversiĝis; kaj malgraŭ tio, ke multaj estis frapitaj kaj falis en l
 
 li trafis, ne plu havis ion por diri; sed baldaŭ li vidis, ke la superforto de la malamikoj estas tro granda. Li tiam forĵetis la ŝildon kaj kuris
 
-laŭ la ŝiprando kaj svingis sian hakilon per ambaŭ manoj kaj dishakis du el la ĉenoj, kiuj fiksis la ŝipojn unu al alia; sed falinta malami-ko kaptis unu el liaj kruroj, kaj en tiu sama momento li ricevis lan-
-
-copikon inter la ŝultroj kaj falis antaŭen en la malamikan ŝipon, kie
+laŭ la ŝiprando kaj svingis sian hakilon per ambaŭ manoj kaj dishakis du el la ĉenoj, kiuj fiksis la ŝipojn unu al alia; sed falinta malami-ko kaptis unu el liaj kruroj, kaj en tiu sama momento li ricevis lancopikon inter la ŝultroj kaj falis antaŭen en la malamikan ŝipon, kie
 
 multaj sin ĵetis sur lin, kaj li estis kaptita kaj ligita.
 
@@ -2014,9 +1922,7 @@ malvasta. Baldaŭ kaj Toke kaj Orm estis tute sen fortoj kaj preskaŭ
 
 dronis; unu el la malamikaj ŝipoj postsekvis ilin, kaj nenion ili povis fari, sed ili estis levitaj el la akvo kaj ligitaj.
 
-Nun la fremduloj estis venkintaj kaj remis al la bordo por ekzameni sian gajnon kaj enterigi siajn mortintojn. La mortintajn ŝip-
-
-anojn de Krok ili ĵetis en la maron, kaj ili komencis serĉfosadi en la
+Nun la fremduloj estis venkintaj kaj remis al la bordo por ekzameni sian gajnon kaj enterigi siajn mortintojn. La mortintajn ŝipanojn de Krok ili ĵetis en la maron, kaj ili komencis serĉfosadi en la
 
 ŝarĝo; la kaptitoj estis kondukitaj sur la bordon kaj eksidis sur la
 
@@ -2069,9 +1975,7 @@ Orm kaj Krok, tamen ekzistas ankaŭ por vi la konsolo, ke ĉe la bankedo de la d
 
 Nun aŭdiĝis krioj, kaj multa vokado ekbruis en la ŝipo, ĉar la
 
-fremduloj trovis la junulinon en ŝia kaŝejo. Ili ŝin venigis sur la bordon, kaj ŝajnis, ke fariĝos kverelo pri tio, al kiu ŝi apartenos, ĉar multaj viroj ŝin tiris, dum ili akre grakadis kaj tremigis la nigrajn bar-
-
-bojn. Toke diris:
+fremduloj trovis la junulinon en ŝia kaŝejo. Ili ŝin venigis sur la bordon, kaj ŝajnis, ke fariĝos kverelo pri tio, al kiu ŝi apartenos, ĉar multaj viroj ŝin tiris, dum ili akre grakadis kaj tremigis la nigrajn barbojn. Toke diris:
 
 —Pri la birdino luktas la kornikoj, kiam la akcipitro sidas kun
 
@@ -2083,9 +1987,7 @@ grasa homo kun parte griza barbo kaj ororingoj en la oreloj; li portis ruĝan ma
 
 blanka tenilo. Li ŝin rigardis kaj karesis sian barbon; poste li ŝin alparolis, kaj oni povis rimarki, ke ili povas unu la alian kompreni. La
 
-knabino havis iom por diri, kaj plurfoje ŝi fingromontris en la direkto al la kaptitoj; sed ĉe iuj el liaj demandoj, kiam ankaŭ li fingro-
-
-montris al ili, ŝi disetendis la manojn kaj skuis la kapon. La ĉefulo
+knabino havis iom por diri, kaj plurfoje ŝi fingromontris en la direkto al la kaptitoj; sed ĉe iuj el liaj demandoj, kiam ankaŭ li fingromontris al ili, ŝi disetendis la manojn kaj skuis la kapon. La ĉefulo
 
 de la fremduloj kapklinis; post tio li donis al ŝi ordonon, je kiu ŝajnis, ke ŝi preferus ĝin ne obei, ĉar ŝi etendis la manojn al la ĉielo kaj vokis; sed kiam li kun severa voĉo ŝin denove alparolis, ŝi fariĝis
 
@@ -2159,26 +2061,17 @@ En tiu ŝipo multaj remistoj mortis, kiam la ŝipo de Berse ĝin
 
 ramis, kaj la kaptitoj devis ilin anstataŭi. Ili kutimis je remado, kaj
 
-la laboro ŝajnis al ili komence ne tro peza, ĉar ĉi tie sidis ĉe ĉiu remilo du remistoj. Sed ili devis remi preskaŭ nudaj, kio komence ŝaj-
+la laboro ŝajnis al ili komence ne tro peza, ĉar ĉi tie sidis ĉe ĉiu remilo du remistoj. Sed ili devis remi preskaŭ nudaj, kio komence ŝajnis al ili granda honto, kaj ĉiu havis unu kruron katenita al ĉeno.
 
-
-nis al ili granda honto, kaj ĉiu havis unu kruron katenita al ĉeno.
-
-Kompare kun la aliaj ilia haŭto komence estis tre blanka; iliaj dorsoj brulvundiĝis de la suno, kaj ĉiu sunleviĝo portis al ili plian tur-
-
-menton. Sed post kelka tempo ili hardiĝis kaj forgesis kalkuli tagojn
+Kompare kun la aliaj ilia haŭto komence estis tre blanka; iliaj dorsoj brulvundiĝis de la suno, kaj ĉiu sunleviĝo portis al ili plian turmenton. Sed post kelka tempo ili hardiĝis kaj forgesis kalkuli tagojn
 
 kaj sciis nenion krom remi kaj dormi kaj senti malsaton kaj soifon
 
 kaj ricevi trinkaĵon kaj nutri sin kaj post tio denove remi. Fine ili
 
-akiris tian kapablon, ke ili povis, lacaj pro pli ol ordinare peza penado, ekdormi ĉe la remilo kaj tamen remi kiel la aliaj, ne perdan-
+akiris tian kapablon, ke ili povis, lacaj pro pli ol ordinare peza penado, ekdormi ĉe la remilo kaj tamen remi kiel la aliaj, ne perdante la ritmon kaj ne altirante la vipon de la pelisto. Tiam ili jam estis plentaŭgaj remsklavoj.
 
-te la ritmon kaj ne altirante la vipon de la pelisto. Tiam ili jam estis plentaŭgaj remsklavoj.
-
-Ili remis en varmego kaj en torenta pluvo, kelktempe en agrabla malvarmeto, sed neniam en malvarmo. Ili estis sklavoj de la ka-
-
-lifo, sed ili ne multe sciis, kien ili remas kaj al kio servas iliaj penoj.
+Ili remis en varmego kaj en torenta pluvo, kelktempe en agrabla malvarmeto, sed neniam en malvarmo. Ili estis sklavoj de la kalifo, sed ili ne multe sciis, kien ili remas kaj al kio servas iliaj penoj.
 
 Ili remis laŭ krutaj bordoj kaj riĉaj malaltaj landoj kaj kun granda
 
@@ -2243,9 +2136,7 @@ ricevi sangan ŝaŭmon en la barbo kaj fali malantaŭen sur la benko
 
 kun konvulsioj en la korpo kaj morti kaj esti ĵetitaj en la maron; sed
 
-li sciis, ke eblas elekti inter nur du aferoj: remi tiel longe kiel la aliaj remas, eĉ se li remos ĝismorte, aŭ altiri al si la vipon de la pelisto. Li kutimis diri, ke konstante li elektis la unuan, kvankam ĝi ne es-
-
-tis tre alstrebinda; ĉar unu fojon tuj en la komenco li spertis la vipon, kaj post tio li sciis, ke se tio ankoraŭfoje okazos, tiam furiozo
+li sciis, ke eblas elekti inter nur du aferoj: remi tiel longe kiel la aliaj remas, eĉ se li remos ĝismorte, aŭ altiri al si la vipon de la pelisto. Li kutimis diri, ke konstante li elektis la unuan, kvankam ĝi ne estis tre alstrebinda; ĉar unu fojon tuj en la komenco li spertis la vipon, kaj post tio li sciis, ke se tio ankoraŭfoje okazos, tiam furiozo
 
 posedos lin, kaj lia morto estos certa.
 
@@ -2258,9 +2149,7 @@ multe rimarkis lacecon. Lia forteco ĉiam pli kreskis, kaj li devis zorgi, ke li
 kiel bastoneton en siaj manoj, ĉar rompita remilo kaŭzis severan
 
 
-admonon per la vipo. Dum la tuta tempo kiel remsklavo de la kalifo li remis babordan remilon; el tio venis tio stranga, ke li dekstra-
-
-mana eksidis ĉe la remilo kaj ĝin forlasis maldekstramana. Dum sia
+admonon per la vipo. Dum la tuta tempo kiel remsklavo de la kalifo li remis babordan remilon; el tio venis tio stranga, ke li dekstramana eksidis ĉe la remilo kaj ĝin forlasis maldekstramana. Dum sia
 
 tuta vivo post tio li manovris kaj kuleron kaj glavon per sia maldekstra mano, nur ĵetante lancojn li estis ĉiam plu dekstramana. Tiu
 
@@ -2272,9 +2161,7 @@ Sed ankaŭ tria signo, krom la kreskado de liaj barbo kaj forto,
 
 atentigis al li, kiel pasas la tempo dum la penado ĉe la remilo; tio
 
-estis, ke li iom komencis kompreni el la lingvo de fremduloj, komence unu aŭ alian vorton, poste ĉiam pli. Kelkaj sklavoj venis el fo-
-
-raj landoj sude kaj oriente kaj parolis lingvojn similajn al bojaĉo de
+estis, ke li iom komencis kompreni el la lingvo de fremduloj, komence unu aŭ alian vorton, poste ĉiam pli. Kelkaj sklavoj venis el foraj landoj sude kaj oriente kaj parolis lingvojn similajn al bojaĉo de
 
 hundoj, kiujn komprenis neniuj krom ili mem; aliaj estis kaptitoj el
 
@@ -2356,9 +2243,7 @@ kaj malofte respondis alparolon de tiuj samlandanoj, kiuj sidis plej
 
 proksime al li; kaj malgraŭ tio, ke li per sia granda forto facile povus prizorgi la remadon, li remis kvazaŭ duone dormanta kaj ŝajnis
 
-konstante absorbita en pensoj pri io alia. Okazis, ke li fariĝis malrapida, ke lia remilo perdis la ritmon; tiam li ricevis akrajn vipofra-
-
-pojn de la pelisto. Neniu lin aŭdis ĉe tiuj okazoj lamenti, eĉ ne lin
+konstante absorbita en pensoj pri io alia. Okazis, ke li fariĝis malrapida, ke lia remilo perdis la ritmon; tiam li ricevis akrajn vipofrapojn de la pelisto. Neniu lin aŭdis ĉe tiuj okazoj lamenti, eĉ ne lin
 
 aŭdis murmuri malbenon; li forte prenis la remilon kaj retrovis la
 
@@ -2370,15 +2255,11 @@ La kamarado de Krok ĉe la remilo portis la nomon Gunne; li
 
 plendis pri tio, ke multaj vipofrapoj trafis lin pro Krok; sed Krok
 
-malmulte respondis al tiuj plendoj. Sed fine je iu okazo, kiam la pelisto jam forte frapis ilin ambaŭ, kaj la lamentado kaj kolero de Gun-
-
-ne estis pli granda ol kutime, Krok rigardis al li tiel, kvazaŭ li nur
+malmulte respondis al tiuj plendoj. Sed fine je iu okazo, kiam la pelisto jam forte frapis ilin ambaŭ, kaj la lamentado kaj kolero de Gunne estis pli granda ol kutime, Krok rigardis al li tiel, kvazaŭ li nur
 
 nun lin rimarkus, kaj diris:
 
-—Paciencu, Gunne, ĉar ne longe vi havos ĝenon pro mi. Mi estas ĉefulo kaj ne adaptita al tio ĉi, sed restas al mi unu aferon prizo-
-
-rgi, se sufiĉos por ĝi mia bonŝanco.
+—Paciencu, Gunne, ĉar ne longe vi havos ĝenon pro mi. Mi estas ĉefulo kaj ne adaptita al tio ĉi, sed restas al mi unu aferon prizorgi, se sufiĉos por ĝi mia bonŝanco.
 
 Post tio li nenion pli diris, kaj kion prizorgi li intencas, pri tio
 
@@ -2429,9 +2310,7 @@ de fero. Per tia estus eble rompi ĉeneron en la piedkateno; tio devus
 
 okazi en malluma nokto, kiam la ŝipo ripozas en haveno kaj ĉiuj
 
-dormas krom la noktgardistoj; viro post viro ricevu la feron kaj silente rompu la katenojn. Kiam ĉiuj normanoj jam estus liberaj, re-
-
-stus nur strangolado de la noktgardistoj sen bruo en la mallumo kaj
+dormas krom la noktgardistoj; viro post viro ricevu la feron kaj silente rompu la katenojn. Kiam ĉiuj normanoj jam estus liberaj, restus nur strangolado de la noktgardistoj sen bruo en la mallumo kaj
 
 prenado de iliaj armiloj; veninte sur la teron ili certe trovos pluan
 
@@ -2453,9 +2332,7 @@ Li ankaŭ venis en interparolon kun Krok kaj rakontis al tiu pri
 
 sia plano; sed Krok distrite aŭskultis kaj malmulte respondis.
 
-Iom da tempo poste la ŝipo estis tirita sur la grundon en ŝipriparejo de la kalifo por esti skrapata kaj peĉata; multaj el la sklavoj, duope katenitaj, estis okupataj per tiu laboro, kaj la normanoj, kiuj ha-
-
-vis bonan kapablon en ŝipripara metio, estis inter ili. Armitaj gardistoj staris ĉirkaŭ ili, kaj la pelisto ĉirkaŭiris kun sia vipo kaj rapidigis la laboron; du gardistoj kun arkoj kaj glavoj lin ĉie akompanis por lin
+Iom da tempo poste la ŝipo estis tirita sur la grundon en ŝipriparejo de la kalifo por esti skrapata kaj peĉata; multaj el la sklavoj, duope katenitaj, estis okupataj per tiu laboro, kaj la normanoj, kiuj havis bonan kapablon en ŝipripara metio, estis inter ili. Armitaj gardistoj staris ĉirkaŭ ili, kaj la pelisto ĉirkaŭiris kun sia vipo kaj rapidigis la laboron; du gardistoj kun arkoj kaj glavoj lin ĉie akompanis por lin
 
 ŝirmi. Proksime al la ŝipo peĉo estis varmigata en granda kaldrono, kaj
 
@@ -2468,9 +2345,7 @@ sklavoj venis portante sian kamaradon, kiu falis dum la laboro kaj
 
 vundis sian piedon, tiel ke li ne povis stari per ĝi; li estis sidigita kaj ricevis por trinki, kaj la pelisto venis por vidi, kio okazas. La vundito kuŝis sur la grundo kaj ĝemis, kaj la pelisto, kiu estis suspektema, lin vipofrapis por vidi, ĉu li povas ekstari. Sed la vundito restis kuŝan-ta, kaj ĉiu en la proksimeco tenis sian rigardon al li.
 
-Krok staris malmultpaŝe malantaŭe, ĉe la alia flanko de la barelo; li sin movis pli proksimen kaj tiris post si Gunne, kaj lia apa-
-
-tio jam subite malaperis. Kiam li estis sufiĉe proksima kaj vidis, ke
+Krok staris malmultpaŝe malantaŭe, ĉe la alia flanko de la barelo; li sin movis pli proksimen kaj tiris post si Gunne, kaj lia apatio jam subite malaperis. Kiam li estis sufiĉe proksima kaj vidis, ke
 
 la kateno estas sufiĉe longa, li faris alsalton kaj kaptis la peliston je la zono kaj la nuko kaj lin svingis en la aeron. Tiu laŭte muĝis, kaj
 
@@ -2541,9 +2416,7 @@ piedĉeno; kelkaj larmoj tiam fluis sur liaj vangoj, sed ŝajnis, ke ilin
 
 kaŭzis plejparte lia kolero. Kaj la ŝipestro kaj la pelisto venis lin vidi; li tuj komencis ilin superŝuti per minacoj kaj insultoj aplikante al ili multajn nomojn neniam ĝis tiam aŭditajn, kaj ĉiuj remistoj kredis,
 
-ke li tuj estos severe vipata. Sed la ŝipestro kaj la pelisto nur karesis al si la barbon kaj alprenis penseman mienon kaj zorge legis do-
-
-kumenton, kiun la soldatoj alportis; je kelkaj linioj ili kapjesis, je aliaj ili kapneis kaj pripenseme parolis inter si, dum la novulo kriis al ili
+ke li tuj estos severe vipata. Sed la ŝipestro kaj la pelisto nur karesis al si la barbon kaj alprenis penseman mienon kaj zorge legis dokumenton, kiun la soldatoj alportis; je kelkaj linioj ili kapjesis, je aliaj ili kapneis kaj pripenseme parolis inter si, dum la novulo kriis al ili
 
 
 kaj ilin nomis putinfiloj, lardomanĝantoj kaj koitantoj kun azeninoj.
@@ -2586,9 +2459,7 @@ se iu el ni estas pli bona, supozeble ne vi estas tiu.
 
 —Vi malbone parolas, respondis la noveveninto, sed ŝajnas, ke
 
-vi havas bonan prudenton. Konsente, ke vi estas de altranga familio en via propra tribo, sed kun mi vi ne povas konkuri; ĉar patrin-
-
-linie mi devenas de tiu sama tribo, al kiu apartenis la Profeto, paco
+vi havas bonan prudenton. Konsente, ke vi estas de altranga familio en via propra tribo, sed kun mi vi ne povas konkuri; ĉar patrinlinie mi devenas de tiu sama tribo, al kiu apartenis la Profeto, paco
 
 
 restu ĉe li. Kaj sciu, ke mia lingvo estas tiu de Allah mem, dum la diabloj elpensis la aliajn por malhelpi al la vera instruo. Tial ni ne estas egaluloj, vi kaj mi. Mia nomo estas Khalid, filo de Yazid; mia patro
@@ -2628,15 +2499,11 @@ Certiĝinte ke la knabino bonvolas al li, li faris riĉajn donacojn
 
 al ŝia servistino kaj pere de ŝi sendis mesaĝojn. Post tio la vicestro
 
-forveturis por raporti al la kalifo pri sia oficado, kaj la knabino sendis al Khalid ruĝan floron. Tiam Khalid sin transvestis en maljunu-
-
-linon; kaj helpate de la sklavino li envenis al la knabino kaj plurajn
+forveturis por raporti al la kalifo pri sia oficado, kaj la knabino sendis al Khalid ruĝan floron. Tiam Khalid sin transvestis en maljunulinon; kaj helpate de la sklavino li envenis al la knabino kaj plurajn
 
 fojojn amorĝuis kun ŝi. Sed unu tagon en la urbo ŝia frato alkuris
 
-kontraŭ li kun glavo, kaj en la lukto tiu, pro la batallerteco de Khalid, estis vundita. Post tio la vicestro revenis hejmen, kaj Khalid es-
-
-tis arestita kaj kondukita antaŭ lin.
+kontraŭ li kun glavo, kaj en la lukto tiu, pro la batallerteco de Khalid, estis vundita. Post tio la vicestro revenis hejmen, kaj Khalid estis arestita kaj kondukita antaŭ lin.
 
 ĉe tiuj vortoj Khalid malheliĝis pro furiozo; li kun malamo kraĉis kaj kriis malbenojn pri la vicestro. Post tio li daŭrigis:
 
@@ -2673,9 +2540,7 @@ Feliĉa, kun ruĝa most’ sur barb’ kaj pokalo plena,
 
 li estus per laŭd’ de l’ vin’ garninta klerlumon.
 
-Tion recitinte Khalid ekploris kaj diris, ke pro tiuj versoj li estis kondamnita al remado. ĉar la kalifo, kiu estas vartanto de la ĝu-
-
-sta instruo kaj anstataŭanto de la Profeto sur la tero, decidis, ke ĉiu, kiu insultas la Profeton aŭ mallaŭdas lian instruon, estu severe pu-nata; kaj la venĝavida vicestro nun trovis ĉi tiun manieron plej bona
+Tion recitinte Khalid ekploris kaj diris, ke pro tiuj versoj li estis kondamnita al remado. ĉar la kalifo, kiu estas vartanto de la ĝusta instruo kaj anstataŭanto de la Profeto sur la tero, decidis, ke ĉiu, kiu insultas la Profeton aŭ mallaŭdas lian instruon, estu severe pu-nata; kaj la venĝavida vicestro nun trovis ĉi tiun manieron plej bona
 
 por, sub ŝajno de justeco, sin venĝi kontraŭ li.
 
@@ -2687,9 +2552,7 @@ vipo; ili scias, ke oni ne senpune uzas perforton kontraŭ parenco de
 
 la Profeto.
 
-Orm demandis, kiam vivis la Profeto, kaj Khalid diris, ke li vivis antaŭ tricent kvindek jaroj. Orm tiam diris, ke vere estis tiu Pro-
-
-feto potenca homo, se li ankoraŭ povas protekti siajn parencojn kaj
+Orm demandis, kiam vivis la Profeto, kaj Khalid diris, ke li vivis antaŭ tricent kvindek jaroj. Orm tiam diris, ke vere estis tiu Profeto potenca homo, se li ankoraŭ povas protekti siajn parencojn kaj
 
 ankoraŭ decidi, kion trinku lia popolo. Neniu viro hejme en Skanio
 
@@ -2714,9 +2577,7 @@ la ekspedicio de Krok kaj kiel li mem ekvojaĝis kaj pri tio, kio poste okazis. 
 
 —Multo de tio ĉi okazis pro nia renkonto kun tiu judo Salaman.
 
-Eble li estis homo kun bonŝanco, ĉar li estis liberigita el sia kaptiteco; kaj dum li estis kun ni, ĉio okazis bone al ni. Li diris, ke li estas potenca homo en urbo nomata Toledo, kie li estas forĝisto de ar-
-
-ĝento kaj plej elstara inter poetoj.
+Eble li estis homo kun bonŝanco, ĉar li estis liberigita el sia kaptiteco; kaj dum li estis kun ni, ĉio okazis bone al ni. Li diris, ke li estas potenca homo en urbo nomata Toledo, kie li estas forĝisto de arĝento kaj plej elstara inter poetoj.
 
 Khalid diris, ke li bone konas lin, ĉar liaj arĝentaĵoj estas vaste
 
@@ -2730,9 +2591,7 @@ el la nordo kanti poemon de li; kaj en ĝi li priskribis, kiel li falis en la ma
 
 li sin poste liberigis kaj gvidis sovaĝajn rabistojn kontraŭ lia fortikaĵo kaj sturmis ĝin kaj mortigis la limgrafon kaj metis lian kapon sur
 
-palison al la kornikoj kaj portis hejmen liajn trezorojn. En sia simpleco ĝi estis taŭge kompilita peco, sed sen tiu moleco en la tono uza-
-
-ta de bonaj poetoj en Malago.
+palison al la kornikoj kaj portis hejmen liajn trezorojn. En sia simpleco ĝi estis taŭge kompilita peco, sed sen tiu moleco en la tono uzata de bonaj poetoj en Malago.
 
 —Abunde li sin laŭdas, diris Orm, kaj se li povis tiom plenumi
 
@@ -2746,10 +2605,7 @@ havas bonan reputacion ĉe la kalifo malgraŭ tio, ke li ne sin tenas al
 
 la ĝusta instruo. Orm nun komencis senti esperon, sed menciis nenion al siaj samlandanoj pri tio, kion sciigis al li Khalid. Finiĝis tiel, ke Khalid promesis sendi mesaĝon kaj saluton al Salaman en Toledo, tuj kiam li mem liberiĝos.
 
-Kiam la tagoj pasis sen tio, ke liberiĝo okazis al Khalid, tiu fariĝis ĉiam pli maltrankvila kaj multe furiozis kontraŭ siaj indiferen-
-
-
-taj parencoj; li ankaŭ komencis elpensi grandan poemon pri la pereigaj efikoj de vino, pri kiu li esperis, ke iu ĝin povos surpaperigi en iu haveno kaj sendi ĝin al la kalifo, tiel ke liaj veraj pensoj pri tiu
+Kiam la tagoj pasis sen tio, ke liberiĝo okazis al Khalid, tiu fariĝis ĉiam pli maltrankvila kaj multe furiozis kontraŭ siaj indiferentaj parencoj; li ankaŭ komencis elpensi grandan poemon pri la pereigaj efikoj de vino, pri kiu li esperis, ke iu ĝin povos surpaperigi en iu haveno kaj sendi ĝin al la kalifo, tiel ke liaj veraj pensoj pri tiu
 
 temo fariĝu konataj; sed kiam li venis al la tasko laŭde prikanti akvon kaj citronan sukon kiel ion pli preferindan ol vino, lia versfara
 
@@ -2771,13 +2627,9 @@ turniĝo en lia kapo pro ĝojo, kaj la demandojn de Orm li ne aŭdis.
 
 Unu estis oficisto kun granda kapvesto kaj ĝispieda kaftano: li transdonis al la ŝipestro leteron, kiun tiu tuŝis per sia frunto kaj poste kun respekto legis; la alia ŝajnis parenco de Khalid, ĉar tuj kiam tiu estis malligita de la ĉeno, ili brakumis kaj ploris kaj interŝanĝis kisojn kaj babilis tre rapide samtempe. La du aliaj viroj estis servistoj, kiuj portis vestojn kaj korbojn; ili vestis Khalid per bela vesto kaj proponis al li manĝon. Orm lin vokis por lin memorigi pri la promeso; sed
 
-Khalid jam riproĉis al sia parenco pro tio, ke tiu forgesis venigi barbiron, kaj nenion aŭdis. Poste Khalid kun sia societo forlasis la ŝi-
+Khalid jam riproĉis al sia parenco pro tio, ke tiu forgesis venigi barbiron, kaj nenion aŭdis. Poste Khalid kun sia societo forlasis la ŝipon, kaj la ŝipestro kaj la ŝipanoj lin respekte salutis, kiam li foriris; li fiere kapklinis kaj ŝajnis, kvazaŭ li apenaŭ iun vidus, kaj li malaperis brakenbrake kun sia parenco.
 
-pon, kaj la ŝipestro kaj la ŝipanoj lin respekte salutis, kiam li foriris; li fiere kapklinis kaj ŝajnis, kvazaŭ li apenaŭ iun vidus, kaj li malaperis brakenbrake kun sia parenco.
-
-Orm pro tio fariĝis melankolia; ĉar Khalid estis por li bona societo, kaj eble tiu nun en sia libereco sin sentas tro altranga por me-
-
-mori, kion li promesis. Alian viron oni lokis apud Orm, grasan komerciston, kiu pesis per falsaj peziloj; tiu baldaŭ laciĝis kaj taŭgis al ne multe, kaj kiam de tempo al tempo la vipo lin trafis, li multe ĝe-73
+Orm pro tio fariĝis melankolia; ĉar Khalid estis por li bona societo, kaj eble tiu nun en sia libereco sin sentas tro altranga por memori, kion li promesis. Alian viron oni lokis apud Orm, grasan komerciston, kiu pesis per falsaj peziloj; tiu baldaŭ laciĝis kaj taŭgis al ne multe, kaj kiam de tempo al tempo la vipo lin trafis, li multe ĝe-73
 
 
 madis kaj murmuris piajn litaniojn por si mem. Li donis al Orm
@@ -2816,18 +2668,14 @@ konas la judon Salaman; sed la soldatestro sciis nur tion, ke li laŭ siaj ordon
 
 Ili venis al la urbo de la kalifo kaj vidis ĝin etendiĝi ambaŭflanke
 
-de la rivero kun dense situantaj domoj kaj blankaj palacoj kaj palmĝardenoj kaj turoj. Ili miris pro ĝia grandeco kaj beleco, kiuj supe-
-
-ris ĉion, kion ili antaŭe kredis; kaj ĝia riĉeco ŝajnis al ili tiel granda,
+de la rivero kun dense situantaj domoj kaj blankaj palacoj kaj palmĝardenoj kaj turoj. Ili miris pro ĝia grandeco kaj beleco, kiuj superis ĉion, kion ili antaŭe kredis; kaj ĝia riĉeco ŝajnis al ili tiel granda,
 
 
 ke ĝi povus sufiĉi por abunda prirabado de marvojaĝantoj de la tuta
 
 dana regno.
 
-Ili estis kondukataj en la urbon kaj scivoleme rigardis la multecon da homoj; la viroj plendis pri tio, ke nemultaj virinoj estas vide-
-
-blaj kaj ke nemulte estas videbla de tiuj, kiuj troviĝas en la stratoj,
+Ili estis kondukataj en la urbon kaj scivoleme rigardis la multecon da homoj; la viroj plendis pri tio, ke nemultaj virinoj estas videblaj kaj ke nemulte estas videbla de tiuj, kiuj troviĝas en la stratoj,
 
 ĉar ĉiam ili estas kovritaj kaj vualitaj.
 
@@ -2882,9 +2730,7 @@ kiam malkontento regas en la lando.
 
 Sed antaŭ ilia aliĝo al la gvardio, li diris, ili nun estos liaj gastoj
 
-por sin iom refreŝigi post siaj penoj; kaj ĉe li ili restis dum kvin tagoj kaj same bonfartis, kiel herooj ĉe la tablo de Odin. Multajn fran-
-
-daĵojn ili manĝis, kaj trinkaĵoj estis portataj al ili, tuj kiam ili tion deziris; muzikistoj ludis por ili, kaj ili ĉiun vesperon fariĝis gajaj pro vino, ĉar al Salaman neniu profeto malpermesis tiun trinkaĵon. Sed
+por sin iom refreŝigi post siaj penoj; kaj ĉe li ili restis dum kvin tagoj kaj same bonfartis, kiel herooj ĉe la tablo de Odin. Multajn frandaĵojn ili manĝis, kaj trinkaĵoj estis portataj al ili, tuj kiam ili tion deziris; muzikistoj ludis por ili, kaj ili ĉiun vesperon fariĝis gajaj pro vino, ĉar al Salaman neniu profeto malpermesis tiun trinkaĵon. Sed
 
 Orm kaj la aliaj ĉiam gardis per okulo Toke, ke li ne tro drinku kaj
 
@@ -2937,9 +2783,7 @@ kvar sklavoj, kaj malantaŭ ĝi iris du sklavinoj kaj du nigraj viroj kun
 
 glavoj.
 
-Salaman haltis kaj Orm kaj Toke same; la portseĝo estis mallevita kaj la sklavinoj alkuris kaj ekstaris respekte ĉeflanke, kiam vua-
-
-lita virino elpaŝis. Salaman ŝin profunde salutis tri fojojn kun siaj
+Salaman haltis kaj Orm kaj Toke same; la portseĝo estis mallevita kaj la sklavinoj alkuris kaj ekstaris respekte ĉeflanke, kiam vualita virino elpaŝis. Salaman ŝin profunde salutis tri fojojn kun siaj
 
 manoj kontraŭ sia frunto kaj Orm kaj Toke komprenis, ke ŝi devas
 
@@ -3059,9 +2903,7 @@ sidus ĉe la remiloj kaj nenion atendus krom morton. Nun ni volonte
 
 ekservos al via mastro kaj lin asistos kontraŭ liaj malamikoj. Sed
 
-estas rimarkinde, ke vi havis potencon lin persvadi favore al nia liberiĝo; ĉar ekde la tempo de la Lodbrok-filoj, ni normanaj marve-
-
-turantoj estas, ĉu ne, konsiderataj malamikoj ĉi tie.
+estas rimarkinde, ke vi havis potencon lin persvadi favore al nia liberiĝo; ĉar ekde la tempo de la Lodbrok-filoj, ni normanaj marveturantoj estas, ĉu ne, konsiderataj malamikoj ĉi tie.
 
 —Tiun servon vi faris al mia mastro Almansur, ke vi konkeris la
 
@@ -3093,9 +2935,7 @@ al la manoj. Salaman rigardis la glavojn kaj diris:
 
 —Tiuj estas forĝitaj en Toledo, kie troviĝas la plej kompetentaj
 
-forĝistoj kaj por arĝento kaj por ŝtalo. Ankoraŭ oni tie forĝas la glavojn rektaj, kiel oni faris en la epoko de la gotaj reĝoj, antaŭ ol ve-
-
-nis la servantoj de la Profeto al ĉi tiu lando. Kaj pli bonajn glavojn
+forĝistoj kaj por arĝento kaj por ŝtalo. Ankoraŭ oni tie forĝas la glavojn rektaj, kiel oni faris en la epoko de la gotaj reĝoj, antaŭ ol venis la servantoj de la Profeto al ĉi tiu lando. Kaj pli bonajn glavojn
 
 neniu forĝas.
 
@@ -3139,9 +2979,7 @@ Ili revenis kun Salaman al lia domo, kaj ĉiuj havis multon por
 
 diri laŭde al Subaida kaj pri ŝiaj bonaj donacoj. Salaman diris, ke li
 
-ŝnas jam pli ol unu jaron; ĉar plurajn fojojn li al ŝi vendis juvelojn, kaj li tuj vidis, ke ŝi estas tiu sama knabino, kiun akiris Toke en la fortikaĵo de la malica limgrafo, malgraŭ ke ŝia beleco de tiam fari-
-
-ĝis pli granda. Toke diris:
+ŝnas jam pli ol unu jaron; ĉar plurajn fojojn li al ŝi vendis juvelojn, kaj li tuj vidis, ke ŝi estas tiu sama knabino, kiun akiris Toke en la fortikaĵo de la malica limgrafo, malgraŭ ke ŝia beleco de tiam fariĝis pli granda. Toke diris:
 
 —ŝi estas bela kaj bonkora kaj tenas en bona memoro tiun, kiun
 
@@ -3168,9 +3006,7 @@ Hiŝam kaj estantan nun kalifo. Kaj por administri la regnon dum
 ties infaneco Haŝam enoficigis la plej talentan el siaj oficistoj kune
 
 
-kun sia favorata edzino, la patrino de la infano, kaj tiuj trovis la potencon dolĉa kaj restigis la junan kalifon enfermita en kastelo, pre-
-
-tendante, ke li estas tro pia por sin miksi en mondajn aferojn. Kaj
+kun sia favorata edzino, la patrino de la infano, kaj tiuj trovis la potencon dolĉa kaj restigis la junan kalifon enfermita en kastelo, pretendante, ke li estas tro pia por sin miksi en mondajn aferojn. Kaj
 
 dum sia regado de la regno tiu oficisto plurfoje venkadis kontraŭ la
 
@@ -3202,9 +3038,7 @@ apud la limo de la frankoj. Por ĉiuj tiuj li estas granda teruro, tiel ke ili o
 
 potenca kaj venkanta, kaj en ĉiuj entreprenoj li spertis sukceson, kaj
 
-tamen ni ĉiuj scias, ke konstante li estas turmentata de granda timego. ĉar li perfortis kontraŭ la kalifo, kiu estas la ombro de la Profe-
-
-to, kaj de tiu li ŝtelis la potencon; kaj pro tio li timas la koleron de Allah, kaj li ne havas pacon en sia animo. ĉiun jaron li klopodas
+tamen ni ĉiuj scias, ke konstante li estas turmentata de granda timego. ĉar li perfortis kontraŭ la kalifo, kiu estas la ombro de la Profeto, kaj de tiu li ŝtelis la potencon; kaj pro tio li timas la koleron de Allah, kaj li ne havas pacon en sia animo. ĉiun jaron li klopodas
 
 malkolerigi Allah per nova marŝo kontraŭ la kristanoj; kaj tial li ne
 
@@ -3213,9 +3047,7 @@ akceptas tributon de ĉiuj kristanaj princoj samtempe kaj nur dum
 
 mallonga tempo de ĉiu; ĉar kelkajn li ĉiam volas disponi al si, por ke
 
-li povu ilin kun fervoro plagi per glavo. El ĉiuj militestroj, kiuj naskiĝis en ĉi tiu lando, li estas la plej granda; kaj solenan ĵuron li faris, ke li mortu militante kun sia vizaĝo turnita kontraŭ la adoran-
-
-toj de pluraj dioj, kiuj kredas, ke la filo de Jozefo estis dio. Malmulte li atentas pri poezio kaj muziko, kaj malprospere estas por poetoj
+li povu ilin kun fervoro plagi per glavo. El ĉiuj militestroj, kiuj naskiĝis en ĉi tiu lando, li estas la plej granda; kaj solenan ĵuron li faris, ke li mortu militante kun sia vizaĝo turnita kontraŭ la adorantoj de pluraj dioj, kiuj kredas, ke la filo de Jozefo estis dio. Malmulte li atentas pri poezio kaj muziko, kaj malprospere estas por poetoj
 
 nun, kompare kun la tempo de Haŝam la Erudicia; sed ripozante li
 
@@ -3227,9 +3059,7 @@ prosperu kaj ĉion bonan ĝuu, ĉar por arĝentisto li vere estas bona
 
 mastro.
 
-Tion kaj pli Salaman rakontis al Orm, kaj Orm ĝin ripetis al Toke kaj la aliaj; kaj ĉiuj akordis pri tio, ke tiu Almansur devas esti rimarkinda regnestro. Sed lian timon antaŭ Allah estis por ili malfa-
-
-cile kompreni, ĉar por normanoj estis timo antaŭ la dioj nekonata.
+Tion kaj pli Salaman rakontis al Orm, kaj Orm ĝin ripetis al Toke kaj la aliaj; kaj ĉiuj akordis pri tio, ke tiu Almansur devas esti rimarkinda regnestro. Sed lian timon antaŭ Allah estis por ili malfacile kompreni, ĉar por normanoj estis timo antaŭ la dioj nekonata.
 
 Antaŭ ol venis la horo, kiam ili forlasu la domon de la judo, li
 
@@ -3243,9 +3073,7 @@ al li.
 
 Toke diris, ke sin kaŝas en tio nenia danĝero; kaj ke alia afero
 
-nun plej multe okupas al li la pensojn, nome kiel trovi bonan nomon por lia glavo. ĉar glavo tia, kia estas lia, certe estas forĝaĵo sa-
-
-me bona kiel la glavo Gram, kiu apartenis al Sigurd, aŭ Mimming,
+nun plej multe okupas al li la pensojn, nome kiel trovi bonan nomon por lia glavo. ĉar glavo tia, kia estas lia, certe estas forĝaĵo same bona kiel la glavo Gram, kiu apartenis al Sigurd, aŭ Mimming,
 
 kiu apartenis al Didrik, aŭ Skofnung, kiun portis Rolf Krake; kaj tial
 
@@ -3275,9 +3103,7 @@ Jakobo.
 
 Orm ekservis ĉe la gvardio en Kordovo en la oka jaro de la re
 
-gado de la kalifo Hiŝam; tio estis tri jarojn antaŭ la militekspedicio de Bue Dika kaj Vagn Åkesson al Norvegujo. Kaj tie li ser-
-
-vis dum kvar jaroj.
+gado de la kalifo Hiŝam; tio estis tri jarojn antaŭ la militekspedicio de Bue Dika kaj Vagn Åkesson al Norvegujo. Kaj tie li servis dum kvar jaroj.
 
 La viroj en la gvardio ĝuis grandan reputacion kaj estis pli bonege vestitaj ol aliaj. Iliaj maŝkirasoj estis malpezaj kaj maldikaj sed pli delikate forĝitaj kaj pli bone harditaj ol ĉiuj kirasforĝaĵoj iam
 
@@ -3316,9 +3142,7 @@ malfacile renkonti lian rigardon pli ol mallonge. Li zorge ekzamenis la virojn, 
 
 komprenas nian lingvon?
 
-La kolonelo elmontris Orm kaj diris, ke tiu komprenas la araban, sed la aliaj malmulton aŭ nenion komprenas kaj ke tiuj konsi-
-
-deras Orm sia ĉefulo.
+La kolonelo elmontris Orm kaj diris, ke tiu komprenas la araban, sed la aliaj malmulton aŭ nenion komprenas kaj ke tiuj konsideras Orm sia ĉefulo.
 
 Almansur diris al Orm:
 
@@ -3345,9 +3169,7 @@ portas vian nomon. ĉu via reĝo estas amiko de la frankoj?
 
 Orm ridetis kaj respondis:
 
-—Li estis amiko de ili, kiam li suferis ĝenojn en sia propra lando. Sed kiam bonŝanco favoras lin, li bruligas iliajn urbojn, en Fran-
-
-klando kaj en Sakslando. Kaj bonŝanco multe lin favoras.
+—Li estis amiko de ili, kiam li suferis ĝenojn en sia propra lando. Sed kiam bonŝanco favoras lin, li bruligas iliajn urbojn, en Franklando kaj en Sakslando. Kaj bonŝanco multe lin favoras.
 
 —Povas esti, ke li estas bona reĝo, diris Almansur. Kiu estas via
 
@@ -3357,9 +3179,7 @@ dio?
 
 Orm. Miaj dioj estas la dioj de mia popolo, kaj ili estas konsiderataj fortaj, same kiel ni. Ili estas multaj; sed kelkaj el ili estas aĝaj, tiel ke malmultaj sncernas pri ili krom la bardoj. Thor estas la no-mo de la plej forta; li estas ruĝa kiel mi kaj estas konsiderata amiko
 
-de ĉiuj homoj. Sed Odin nomiĝas la plej saĝa; li estas dio de bataluloj, kaj oni diras, ke dank’ al li ni normanoj estas la plej lertaj ba-
-
-talantoj. Sed ĉu iu el ili ion faris por mi, tion mi ne scias; kaj certe estas, ke mi malmulton faris por ili. Kaj ili ŝajnas al mi sin trovi malproksime de ĉi tiu lando.
+de ĉiuj homoj. Sed Odin nomiĝas la plej saĝa; li estas dio de bataluloj, kaj oni diras, ke dank’ al li ni normanoj estas la plej lertaj batalantoj. Sed ĉu iu el ili ion faris por mi, tion mi ne scias; kaj certe estas, ke mi malmulton faris por ili. Kaj ili ŝajnas al mi sin trovi malproksime de ĉi tiu lando.
 
 —Nun nete aŭskultu, pagano, kion mi diras, diris Almansur:
 
@@ -3367,15 +3187,11 @@ Nenia dio ekzistas krom Allah. Ne diru, ke ili estas multaj, kaj ne
 
 diru, ke ili estas tri; estos favore al vi en la tago de juĝo, se ne tiel vi parolas. Allah estas unu, Eterna, Altsitua; kaj Muąmmad estas lia
 
-profeto. Jen la vero, ĝin vi kredu. Kiam mi militas kontraŭ la kristanoj, mi ĝin faras por Allah kaj la Profeto; kaj malbone estus, se ba-
-
-talantoj en mia armeo ne farus al ili honoron. Tial vi kaj viaj samlandanoj ekde nun ne alvoku dion alian krom la ĝustan.
+profeto. Jen la vero, ĝin vi kredu. Kiam mi militas kontraŭ la kristanoj, mi ĝin faras por Allah kaj la Profeto; kaj malbone estus, se batalantoj en mia armeo ne farus al ili honoron. Tial vi kaj viaj samlandanoj ekde nun ne alvoku dion alian krom la ĝustan.
 
 Orm respondis:
 
-—Estas kutimo ĉe ni normanoj, ne sen neceso alvoki niajn diojn; ĉar ni ne volas ilin tedi per krioj. Estante en ĉi tiu lando neni-
-
-an dion ni alvokis de tiam, kiam ni donis oferaĵon al la mardio por
+—Estas kutimo ĉe ni normanoj, ne sen neceso alvoki niajn diojn; ĉar ni ne volas ilin tedi per krioj. Estante en ĉi tiu lando nenian dion ni alvokis de tiam, kiam ni donis oferaĵon al la mardio por
 
 
 sukcesa hejmeniro; kaj tiun fojon ĝi estis al nenia utilo, ĉar tuj poste venis viaj ŝipoj, kaj ni, kiuj ĉi tie staras, estis kaptitaj. Povas esti, ke niaj dioj malmulte potencas en ĉi tiu lando; kaj tial, sinjoro, mi volonte estos plaĉa al vi, tenante min al via dio ĉi tie ĉe vi. Kaj la aliajn mi demandos, se vi volas, kion ili pensas pri tiu afero.
@@ -3384,9 +3200,7 @@ Almansur jese klinis la kapon; kaj Orm diris al siaj samlandanoj:
 
 —Li diras, ke ni devas nin teni al lia dio. Li havas nur unu, kaj
 
-ĝi nomiĝas Allah kaj malŝatas aliajn diojn. Mi kredas, ke lia dio estas forta en ĉi tiu lando, sed niaj dioj estas malfortaj tiel malprok-
-
-sime de la hejmlando. Ni akiros pli bonan reputacion agante en tio
+ĝi nomiĝas Allah kaj malŝatas aliajn diojn. Mi kredas, ke lia dio estas forta en ĉi tiu lando, sed niaj dioj estas malfortaj tiel malproksime de la hejmlando. Ni akiros pli bonan reputacion agante en tio
 
 laŭ la kutimo ĉi tie, kaj ni estus senprudentaj agante kontraŭ la volo
 
@@ -3440,9 +3254,7 @@ la kristanoj, estis al ili malpermesite tion ĝui malgraŭ tio, ke ili je
 
 ambaŭ forte sopiris; kaj tiun malpermeson, kiu ŝajnis al ili pli stulta ol io ajn antaŭe aŭdita, ili malofte kuraĝis malobei, ĉar Almansur
 
-estis tre severa pri tiuj aferoj. Preĝoj al Allah kaj sinklinoj por la Profeto ŝajnis al ili tro ofte okazi, ĉar matene kaj vespere dum la militiroj la tuta armeo de Almansur sin fleksis surgenue turnante viza-
-
-ĝon en tiu direkto, kie laŭdire situas la urbo de la Profeto, kaj ĉiu
+estis tre severa pri tiuj aferoj. Preĝoj al Allah kaj sinklinoj por la Profeto ŝajnis al ili tro ofte okazi, ĉar matene kaj vespere dum la militiroj la tuta armeo de Almansur sin fleksis surgenue turnante vizaĝon en tiu direkto, kie laŭdire situas la urbo de la Profeto, kaj ĉiu
 
 devis plurajn fojojn sin klini kun frunto ĝis la tero. Tio ŝajnis al ili nedeca por viroj kaj inda nur je rido, kaj neniam ili povis sin tute al
 
@@ -3503,9 +3315,7 @@ la granda miraklofaranto, kuŝis en tombo. En la dekdua jaro de la
 
 kalifo Hiŝam, kiu jaro estis la kvara jaro de servado de Orm kaj liaj
 
-kunuloj ĉe Almansur, tiu lasta en la aŭtuno kolektis pli grandan armeon ol iam antaŭe kaj marŝis nordokcidenten tra la Malplena Lan-
-
-do, kiu estis la malnova limregiono inter la andaluzoj kaj la asturiaj
+kunuloj ĉe Almansur, tiu lasta en la aŭtuno kolektis pli grandan armeon ol iam antaŭe kaj marŝis nordokcidenten tra la Malplena Lando, kiu estis la malnova limregiono inter la andaluzoj kaj la asturiaj
 
 kristanoj.
 
@@ -3523,9 +3333,7 @@ granda bruo naskiĝis, kun batalvokoj kaj helpokrioj. Almansur urĝe
 
 forlasis sian tendon, kun helmo kaj glavo, sed sen maŝkiraso, por
 
-vidi, kio okazas; Orm kaj du el liaj kunuloj, Halle kaj Rapp la Unuokula, gardostaris en tiu vespero antaŭ la tendopordo. Venis sam-
-
-momente kun plej eble granda rapido kelkaj rajdantaj malamikoj
+vidi, kio okazas; Orm kaj du el liaj kunuloj, Halle kaj Rapp la Unuokula, gardostaris en tiu vespero antaŭ la tendopordo. Venis sammomente kun plej eble granda rapido kelkaj rajdantaj malamikoj
 
 kontraŭ la tendon; kaj kiam ili vidis Almansur, ili lin rekonis pro lia
 
@@ -3656,9 +3464,7 @@ Almansur jam alvenis surĉevale kaj haltis kaj rigardis tion; li
 
 alvokis Orm kaj diris:
 
-—Al vi kaj al viaj kunuloj Allah donis grandan forton, estu laŭdata lia nomo! Kaj ŝajnas al mi, ke vi kaj viaj kunuloj estas konve-
-
-naj homoj por movi ĉi tiun sonorilon sur ŝipon kaj ĝin transporti al
+—Al vi kaj al viaj kunuloj Allah donis grandan forton, estu laŭdata lia nomo! Kaj ŝajnas al mi, ke vi kaj viaj kunuloj estas konvenaj homoj por movi ĉi tiun sonorilon sur ŝipon kaj ĝin transporti al
 
 Kordovo; ĉar neniuj aliaj povas ĝin manipuli.
 
@@ -3670,9 +3476,7 @@ oficistoj el la kancelario de Almansur estis kunsenditaj por kontroli
 
 la vojaĝon.
 
-ŝnurojn oni nun fiksis al la platformo, kaj kun sonorilo kaj tirantoj Orm kaj liaj kunuloj ekiris; kelkaj sklavoj tiris, aliaj manipu-
-
-lis la rultrabojn. Estis ĝena marŝo, ĉar plejparte la vojo deklivis malsupren, kaj iujn fojojn la sonorilo ekruliĝis sen reguligo, tiel ke en la komenco du tri sklavoj ŝanĝantaj rultrabojn frakasiĝis. Sed Orm
+ŝnurojn oni nun fiksis al la platformo, kaj kun sonorilo kaj tirantoj Orm kaj liaj kunuloj ekiris; kelkaj sklavoj tiris, aliaj manipulis la rultrabojn. Estis ĝena marŝo, ĉar plejparte la vojo deklivis malsupren, kaj iujn fojojn la sonorilo ekruliĝis sen reguligo, tiel ke en la komenco du tri sklavoj ŝanĝantaj rultrabojn frakasiĝis. Sed Orm
 
 fiksigis tirŝnurojn al la malantaŭo de la platformo, tiel ke ili povis
 
@@ -3734,9 +3538,7 @@ venĝo al ni ĉiuj, sed plej multe al mi, kiu estas ĉefulo post li. Kuru
 
 ĝis malantaŭ la budo, vi du, tiel ke neniu fuĝu laŭ tiu direkto.
 
-Ambaŭ gablaj flankoj havis pordojn; Orm eniris la plej proksiman kaj trovis interne la ses virojn kaj la komerciston. Tiu lasta ek-
-
-kaŭris inter kelkaj sakoj, kiam li vidis Orm kun nuda glavo, sed la
+Ambaŭ gablaj flankoj havis pordojn; Orm eniris la plej proksiman kaj trovis interne la ses virojn kaj la komerciston. Tiu lasta ekkaŭris inter kelkaj sakoj, kiam li vidis Orm kun nuda glavo, sed la
 
 ses ŝipanoj eltiris siajn armilojn kaj kriis demandojn. La budo estis
 
@@ -3781,9 +3583,7 @@ Ili rapidis al la ŝipo kaj rakontis al la aliaj pri tio, kio okazis; la
 
 estas venĝita, kaj ili komprenis, ke nun urĝas la foriro de la lando;
 
-ili ĉiuj kunlaboris en la tasko rapidigi la remistojn. Orm mem staris ĉe la stirilo kaj gvatis en la mallumon; la du skribistoj de Alman-
-
-sur, kiuj ne sciis, kio okazis, ripetis demandojn al li, sed malmultajn
+ili ĉiuj kunlaboris en la tasko rapidigi la remistojn. Orm mem staris ĉe la stirilo kaj gvatis en la mallumon; la du skribistoj de Almansur, kiuj ne sciis, kio okazis, ripetis demandojn al li, sed malmultajn
 
 respondojn ricevis; fine la ŝipo forlasis sukcese la golfon kaj ricevis
 
@@ -3798,9 +3598,7 @@ surterigis la du skribistojn kaj sendis per ili mesaĝon al Almansur.
 
 al li de ni ĉiuj, ke estis nia fato tia, ke ni devis mortigi ses el liaj viroj, ĉar ni ŝuldis venĝon al Krok, nia ĉefulo; kaj la vivoj de ses ne
 
-estas tro multe kompare kun lia. Ni prenas la ŝipon kaj ĝiajn sklavojn, kaj tiun perdon Almansur certe preskaŭ ne rimarkos; kaj an-
-
-kaŭ la sonorilon ni prenas, ĉar ĝi donas stabilecon al la ŝipo, kaj
+estas tro multe kompare kun lia. Ni prenas la ŝipon kaj ĝiajn sklavojn, kaj tiun perdon Almansur certe preskaŭ ne rimarkos; kaj ankaŭ la sonorilon ni prenas, ĉar ĝi donas stabilecon al la ŝipo, kaj
 
 danĝeraj maroj estas antaŭ ni. Ni ĉiuj pensas, ke li por ni estis bona
 
@@ -3871,9 +3669,7 @@ kaj la remistoj ekaŭskultis, tiel ke la remado ekiris pli bone. Orm
 
 lasis siajn ŝipanojn interŝanĝe frapi la ritmon; ili eltrovis, ke se ili frapas per lignoklabo volvita per ledo, ili elbatas la plej belan son-oron, kaj tio ilin tre plezurigis.
 
-Sed baldaŭ vento denove favoris ilin, kaj remado ne plu necesis; la vento ĉiam pli kreskis kaj fariĝis ŝtormo, tiel ke danĝero lev-
-
-iĝis. Tiam Rikanlupo diris, ke jen tio, kion ili atendu komencinte la
+Sed baldaŭ vento denove favoris ilin, kaj remado ne plu necesis; la vento ĉiam pli kreskis kaj fariĝis ŝtormo, tiel ke danĝero leviĝis. Tiam Rikanlupo diris, ke jen tio, kion ili atendu komencinte la
 
 vojaĝon sen oferaĵoj al la maruloj. Iuj kontraŭdiris memorigante pri
 
@@ -4037,9 +3833,7 @@ Orm respondis al la maljunulo:
 
 sed ĉu reĝo Harald ankoraŭ vivas mi ne scias, ĉar jam longe ni estas for de hejme. Sed niaj manteloj kaj vestoj estas hispanaj, ĉar ni
 
-venas de Andaluzio, kie ni servis gravan sinjoron nomatan Almansur. Kaj nia snorilo nomiĝas Jakobo, kaj ĝi venas de preĝejo en As-
-
-turio, kie sin trovas la tombo de la apostolo Jakobo, kaj ĝi estis la
+venas de Andaluzio, kie ni servis gravan sinjoron nomatan Almansur. Kaj nia snorilo nomiĝas Jakobo, kaj ĝi venas de preĝejo en Asturio, kie sin trovas la tombo de la apostolo Jakobo, kaj ĝi estis la
 
 plej granda el ĉiuj sonoriloj tie, sed rakonti pri tio, kial ĝi estas en nia ŝipo, estus nun tro daŭra afero. Pri Kristo ni havas konon; sed tie, de
 
@@ -4111,9 +3905,7 @@ Orm kaj la aliaj; kaj granda danĝero de piratoj ne ekzistis en tiu sezono, kiam
 
 severa en la vintra vetero, tiel ke eble velkos la sklavoj, kaj tial povus esti avantaĝe fari provon ilin vendi laŭeble plej frue. Por tio ili povus aŭ iri al Limerick, kie estis bone konata la patro de Orm, aŭ iri al
 
-Cork, kie Olof kun la Gemoj de longe havas la plej grandan sklavkomercon. Ili informiĝis de la mona˛oj, kiu alternativo estus pre-
-
-ferinda.
+Cork, kie Olof kun la Gemoj de longe havas la plej grandan sklavkomercon. Ili informiĝis de la mona˛oj, kiu alternativo estus preferinda.
 
 Kiam komprenis la mona˛oj iliajn demandojn, tiuj parolis inter si kaj ridetis; post tio ilia parolanto diris:
 
@@ -4348,9 +4140,7 @@ ricevis fortan venton kaj bonan vojaĝon. ĉiuj suferis pro la aŭtunmalvarmo ma
 
 longe Orm kaj liaj ŝipanoj restadis en la sudo, ke malvarma vetero
 
-pli ol antaŭe tranĉis al ili la haŭton. Sed tamen ĉiuj montris bonhumoron, kiam la hejmlando tiel alproksimis, kaj timis nur mar-
-
-vojaĝajn samlandanojn, kiajn ili ĉiam rigardoserĉis. ĉar la mona˛oj
+pli ol antaŭe tranĉis al ili la haŭton. Sed tamen ĉiuj montris bonhumoron, kiam la hejmlando tiel alproksimis, kaj timis nur marvojaĝajn samlandanojn, kiajn ili ĉiam rigardoserĉis. ĉar la mona˛oj
 
 diris, ke danaj vikingoj nun pli nombre ol iam antaŭe ariĝis ĉirkaŭ
 
@@ -4382,9 +4172,7 @@ ponto; ili povis vidi la reĝan loĝejon, kiu situis iom distance de la
 
 bordo, ĉirkaŭitan de remparo el tero kaj palisaro. Kelkaj kabanoj
 
-situis apud la pontoj, kaj homoj eliris el ili kaj prigapis Orm kaj liajn ŝipanojn, kiuj aperis kvazaŭ fremduloj. Ili nun portis la sonori-
-
-lon sur la teron, kun la platformo kaj la ruliloj, kiujn ili uzis en Asturio; pluraj scivoluloj de la pli proksimaj kabanoj ariĝis por rigar-
+situis apud la pontoj, kaj homoj eliris el ili kaj prigapis Orm kaj liajn ŝipanojn, kiuj aperis kvazaŭ fremduloj. Ili nun portis la sonorilon sur la teron, kun la platformo kaj la ruliloj, kiujn ili uzis en Asturio; pluraj scivoluloj de la pli proksimaj kabanoj ariĝis por rigar-
 
 di tian mirandaĵon kaj aŭdi, de kie venas tiuj fremduloj; al Orm kaj
 
@@ -4400,9 +4188,7 @@ kaj portis arĝentokrucon sur la brusto kaj teruron en sia vizaĝo; kun
 
 peza spirado li atingis la kabanojn kaj disetendis la brakojn.
 
-—Hirudojn! Hirudojn! li kriis. ĉu neniu kompatema homo troviĝas havanta hirudojn. Mi bezonas sangosuĉajn hirudojn tuj, sa-
-
-najn kaj fortajn!
+—Hirudojn! Hirudojn! li kriis. ĉu neniu kompatema homo troviĝas havanta hirudojn. Mi bezonas sangosuĉajn hirudojn tuj, sanajn kaj fortajn!
 
 Oni povis aŭdi, ke li estas eksterlandano, sed lia lango kuris
 
@@ -4437,9 +4223,7 @@ Worms.
 
 malsaniĝis niaj hirudoj. Jen kuraco pli bona ol hirudoj. Sed nun rapidu, rapidu! Malfrui estas danĝere, ĉar turmentas lia doloro.
 
-La sklavoj nun trenis la sonorilon ĝis la reĝoloĝejo, kaj la pastro instigis la ŝipanojn ilin peli per ĉia potenco. Li konstante babi-
-
-ladis, kvazaŭ li estus perdinta prudenton, kaj viŝis al si la okulojn kaj turnis la vizaĝon kontraŭ la ĉielon kaj alvokadis pastrolingve. Orm
+La sklavoj nun trenis la sonorilon ĝis la reĝoloĝejo, kaj la pastro instigis la ŝipanojn ilin peli per ĉia potenco. Li konstante babiladis, kvazaŭ li estus perdinta prudenton, kaj viŝis al si la okulojn kaj turnis la vizaĝon kontraŭ la ĉielon kaj alvokadis pastrolingve. Orm
 
 kaj la aliaj komprenis, ke havas la reĝo dentdoloron, sed neniel ili
 
@@ -4551,22 +4335,16 @@ tagoj de sia maljunaĝo, sin tenadis kun siaj virinoj kaj trezorkestoj.
 
 i estis alta lignodomo kun vastaj spacoj; sed ordinare ĝi ne plu
 
-estis tiom homfarĉita kiel antaŭe. ĉar post oftaj admonoj de episkopo Poppo, ke reĝo Harald en ĉio penu vivi kristanan vivon, tiu for-
+estis tiom homfarĉita kiel antaŭe. ĉar post oftaj admonoj de episkopo Poppo, ke reĝo Harald en ĉio penu vivi kristanan vivon, tiu forpuŝis la pli multajn el siaj virinoj kaj retenis nur iujn el la pli junaj; tiaj el la pli maljunaj, kiuj naskis al li infanojn, nun loĝis en aliaj
 
-puŝis la pli multajn el siaj virinoj kaj retenis nur iujn el la pli junaj; tiaj el la pli maljunaj, kiuj naskis al li infanojn, nun loĝis en aliaj
-
-domoj. Sed en ĉi tiu mateno estis vivoplene ĉirkaŭ la domo, kaj multaj homoj ĉirkaŭkuris tie en timo kaj urĝo, kaj viroj kaj virinoj. Mul-
-
-taj haltis kaj vidis la venantojn kaj demandis, kio tio povas esti; sed
+domoj. Sed en ĉi tiu mateno estis vivoplene ĉirkaŭ la domo, kaj multaj homoj ĉirkaŭkuris tie en timo kaj urĝo, kaj viroj kaj virinoj. Multaj haltis kaj vidis la venantojn kaj demandis, kio tio povas esti; sed
 
 frato Matthias interrompis sian kantadon kaj fervore preterkuris
 
 ĉiujn en la kameron de la reĝo, kaj Orm kaj Toke lin sekvis.
 
 
-—Frato Willibald, frato Willibald, li vokis, ankoraŭ troviĝas balzamo en Gilead! Reĝa moŝto, ĝoju kaj laŭdu Dion, ĉar miraklo oka-
-
-zis por vi, kaj baldaŭ via doloro estos elpelata. Mi estas kiel Saul, filo de Kiŝ; ĉar mi eliris serĉi hirudojn kaj trovis sanktan objekton.
+—Frato Willibald, frato Willibald, li vokis, ankoraŭ troviĝas balzamo en Gilead! Reĝa moŝto, ĝoju kaj laŭdu Dion, ĉar miraklo okazis por vi, kaj baldaŭ via doloro estos elpelata. Mi estas kiel Saul, filo de Kiŝ; ĉar mi eliris serĉi hirudojn kaj trovis sanktan objekton.
 
 Kaj dum nun la ŝipanoj de Orm kun granda malfacilo portis la
 
@@ -4578,9 +4356,7 @@ respekton, kaj ili ĉiuj lin rigardis kun scivolemo; ĉar dum tiom da
 
 tempo, kiom ili memoris, ili aŭdis rakontojn pri li, kaj estis mirinde por ili nun lin vidi turmentata kaj mizera.
 
-Lia lito staris ĉe la mallonga muro renkonte al la pordo. i estis firme ĉarpentita kaj alta kaj plena de kusenegoj kaj feloj; ĝia spa-
-
-co estis tia, ke tri aŭ kvar povus kuŝi sen puŝado. Reĝo Harald sidis
+Lia lito staris ĉe la mallonga muro renkonte al la pordo. i estis firme ĉarpentita kaj alta kaj plena de kusenegoj kaj feloj; ĝia spaco estis tia, ke tri aŭ kvar povus kuŝi sen puŝado. Reĝo Harald sidis
 
 sur ĝia rando kun kusenegoj ĉirkaŭ si; surkape li portis trikitan flavan lanoĉapon, kaj li estis volvita en longa peltaĵo el lutrofeloj. Sur
 
@@ -4690,9 +4466,7 @@ kaj eĉ kvankam la relikvo estas potenca, tamen ankaŭ la aliaj ingrediencoj mer
 
 Nun jam pasis iom da tempo, kaj la doloro videble malpli maltrankviligis reĝon Harald. Li direktis sian rigardon al Orm kaj Toke
 
-kaj evidente trovis stranga tion, ke li vidas fremdulojn en eksterlandaj batalkostumoj; ĉar ili portis la ruĝajn mantelojn kaj la ornami-
-
-tajn ŝildojn de Almansur, kaj iliaj helmoj havis nazoŝirmilojn kaj
+kaj evidente trovis stranga tion, ke li vidas fremdulojn en eksterlandaj batalkostumoj; ĉar ili portis la ruĝajn mantelojn kaj la ornamitajn ŝildojn de Almansur, kaj iliaj helmoj havis nazoŝirmilojn kaj
 
 kovris nukon kaj vangojn. Li faris signon, ke ili proksimiĝu.
 
@@ -4739,10 +4513,7 @@ Per siaj blankaj dentoj ŝi donis al li rapidan rideton, sed tuj revenis ŝia me
 
 —Vi vidas, ho fremdulo, kiu parolas mian lingvon, kion akiris al
 
-mi mia beleco, ŝi diris per sia mola voĉo. Jen mi sidas, andaluza virino de kelbita familio, kiel sklavino inter la paganoj de plej ekstre-
-
-
-ma mallumo, senhonte malvualita, kaj frotas la putrajn piedfingrojn
+mi mia beleco, ŝi diris per sia mola voĉo. Jen mi sidas, andaluza virino de kelbita familio, kiel sklavino inter la paganoj de plej ekstrema mallumo, senhonte malvualita, kaj frotas la putrajn piedfingrojn
 
 de ĉi tiu Bludentulo. Nenio troviĝas en ĉi tiu lando krom mallumo
 
@@ -4750,9 +4521,7 @@ kaj malvarmo, feloj kaj pedikoj, kaj nutraĵo, kiun la hundoj de Sevilo elvomus.
 
 mi mia beleco.
 
-—Por tio, kio nun okupas vin, vi ŝajnas al mi tro bona, diris amike Toke; vi devus esti kapabla trovi viron, kiu povus ion alian pro-
-
-poni ol piedfingrojn.
+—Por tio, kio nun okupas vin, vi ŝajnas al mi tro bona, diris amike Toke; vi devus esti kapabla trovi viron, kiu povus ion alian proponi ol piedfingrojn.
 
 ŝi denove sune ridetis kontraŭ li, malgraŭ tio, ke ĵus venis larmoj al ŝi en la okulojn; sed reĝo Harald nun sin movis kaj diris kun
 
@@ -4762,9 +4531,7 @@ kolero:
 
 —Mi estas Toke, filo de Griz-Gulle, de Lister, li respondis; kaj
 
-mia glavo kaj mia babilkapablo estas ĉio, kion mi posedas. Kaj neniel malrespekti vin mi intencis parolante kun via virino. ŝi min de-
-
-mandis pri la sonorilo, kaj mi ŝin respondis; kaj ŝi diris, ke laŭ ŝia
+mia glavo kaj mia babilkapablo estas ĉio, kion mi posedas. Kaj neniel malrespekti vin mi intencis parolante kun via virino. ŝi min demandis pri la sonorilo, kaj mi ŝin respondis; kaj ŝi diris, ke laŭ ŝia
 
 kredo ĝi estas donaco same bona kiel ŝi mem, kaj ke ĝi estos al vi
 
@@ -4837,9 +4604,7 @@ lian buŝon kaj komencis tuj poste kanti kun frato Matthias, dum
 
 ĉiuj en la kamero atendante en granda espero alrigardis. Bluiĝis al
 
-la reĝo la vizaĝo pro la forteco de la kuracilo, sed malgraŭ tio li tenis sian buŝon fermita; kaj kiam estis kantitaj tri strofoj, li obee el-
-
-sputis la miksaĵon, kaj daŭre kantante frato Willibald enŝovis novan kulerplenon.
+la reĝo la vizaĝo pro la forteco de la kuracilo, sed malgraŭ tio li tenis sian buŝon fermita; kaj kiam estis kantitaj tri strofoj, li obee elsputis la miksaĵon, kaj daŭre kantante frato Willibald enŝovis novan kulerplenon.
 
 ĉiuj spektantoj poste akordis pri tio, ke nur mallongan tempon
 
@@ -4906,9 +4671,7 @@ kaj reĝo Harald diris:
 
 —Malmultas jam poetoj, kaj plej malofte oni nuntempe vidas
 
-tiajn, kiuj scipovas fari strofojn sen longdaŭra grublado. Al mi multaj venis kun ”drapoj” kaj ”flokoj”, kaj estis ĉagrene ilin vidi sidan-
-
-taj kun nazo pendanta en bieron kaj nekapablaj elpremi poemon,
+tiajn, kiuj scipovas fari strofojn sen longdaŭra grublado. Al mi multaj venis kun ”drapoj” kaj ”flokoj”, kaj estis ĉagrene ilin vidi sidantaj kun nazo pendanta en bieron kaj nekapablaj elpremi poemon,
 
 post kiam ili eldiris la kunportitan. Mi plej multe ŝatas tiujn, el kiuj verŝiĝas la versoj facile, tiel ke ili povas ĉiutage subteni ĝojon en la halo; kaj ŝajnas al mi, Toke de Lister, ke vi estas pli lerta ol aliaj, kiujn mi aŭskultis de tiam, kiam mi gastigis Einar Tostogajon kaj Vigfus Viga-Glumsson. Vi ambaŭ restos ĉe mi dum la julo, kaj ankaŭ
 
@@ -4995,9 +4758,7 @@ la festenhalo ili ne pli ol necese unu la alian altostis.
 
 En la tago antaŭ julo leviĝis neĝoŝtormo, sed poste sereniĝis kaj
 
-fariĝis malvarme, kaj en la mateno de la jultago mem, kiam la pastroj kantadis meson de Kristnasko kaj la reĝbienon envolvis bon-
-
-odora vaporo, kiun dispelis la preparoj en la kuirdomo, alvenis
+fariĝis malvarme, kaj en la mateno de la jultago mem, kiam la pastroj kantadis meson de Kristnasko kaj la reĝbienon envolvis bonodora vaporo, kiun dispelis la preparoj en la kuirdomo, alvenis
 
 longŝipo de sude kaj sin direktis kun ŝtormŝirita velo kaj glacikovritaj remiloj al la pontoj. Reĝo Harald sidis aŭskultante la meson, kaj
 
@@ -5067,9 +4828,7 @@ kiam mi nur mian filon povis vidi trans la tablo.
 
 —ĉu la Dubarbulo estas ĉi tie? demandis Styrbjörn kaj ĉirkaŭrigardis. Kun li mi volonte parolos.
 
-—Estas lia espero, ke li vidos min morti pro multa biertrinkado, diris reĝo Harald; tial li ĉeestas. Sed se mi mortos dum julfeste-
-
-no, la kaŭzo estos tiu, ke min trafis enuo pro liaj malicaj mienoj. Vi
+—Estas lia espero, ke li vidos min morti pro multa biertrinkado, diris reĝo Harald; tial li ĉeestas. Sed se mi mortos dum julfesteno, la kaŭzo estos tiu, ke min trafis enuo pro liaj malicaj mienoj. Vi
 
 havos parolon kun li en konvena tempo; sed unu aferon mi volas
 
@@ -5149,9 +4908,7 @@ kaj mizera veterbonŝanco.
 
 Tial lin ĉirkaŭis teruro, kiu superis tiun de la aliaj ĉefuloj, kvazaŭ loĝus en li iom el la potenco kaj danĝero de la dioj mem; iuj
 
-kredis, ke li verŝajne iam, kiam lia forto estos plena, iros al Miklagordo kaj eksidos kiel imperiestro tie kaj ĉirkaŭvelados la teran ron-
-
-don kun multnombregaj ŝiparoj.
+kredis, ke li verŝajne iam, kiam lia forto estos plena, iros al Miklagordo kaj eksidos kiel imperiestro tie kaj ĉirkaŭvelados la teran rondon kun multnombregaj ŝiparoj.
 
 Sed aliaj diris, ke ili povas vidi en liaj okuloj, ke li mortos juna
 
@@ -5159,13 +4916,9 @@ kaj en mizero.
 
 Nun ĉio estis preta por julfesteno en la granda halo de reĝo Harald, kaj ĉiuj viroj sidiĝis sur la benkoj tie. Neniuj virinoj kunsidis ĉe tiel granda drinkadkunveno; ĉar estas jam sufiĉe malfacile, opiniis
 
-reĝo Harald, teni pacon inter viroj solaj por si, kaj multe pli malfacile estus, se ili dum sia ebrio demonstrus sian bravecon antaŭ vi-
+reĝo Harald, teni pacon inter viroj solaj por si, kaj multe pli malfacile estus, se ili dum sia ebrio demonstrus sian bravecon antaŭ virinoj. Post kiam ĉiu ricevis sidlokon, la stalisto de la reĝo proklamis, ke regas en la halo la paco de Kristo kaj reĝo Harald kaj ke neniu eĝa
 
-rinoj. Post kiam ĉiu ricevis sidlokon, la stalisto de la reĝo proklamis, ke regas en la halo la paco de Kristo kaj reĝo Harald kaj ke neniu eĝa
-
-fero estu uzata krom nur por tranĉi la nutraĵon: hakvundo kaj pikvundo, kaj ĉiu sanganta vundo, kiun kaŭzis iu viro al alia per bier-
-
-sitelo aŭ osto, lignotelero, lignokulero aŭ pugno estu kalkulata kiel
+fero estu uzata krom nur por tranĉi la nutraĵon: hakvundo kaj pikvundo, kaj ĉiu sanganta vundo, kiun kaŭzis iu viro al alia per biersitelo aŭ osto, lignotelero, lignokulero aŭ pugno estu kalkulata kiel
 
 plena mortigo kaj kiel malrespekto kontraŭ Kristo kaj nekompensebla ago, kaj ĉirkaŭ la kolo de la kulpanto ŝtono estu ligita, kaj li
 
@@ -5177,9 +4930,7 @@ oni pensis, ke ili povas sin bridi eĉ drinkinte.
 
 La halo estis konstruita tia, ke sescent povu esti en ĝi sen puŝado, kaj en ĝia mezo staris la tablo de reĝo Harald mem, kie sidis la
 
-tridek plej honorataj altranguloj. La tabloj por la aliaj staris transverse en la halo ĉe ĝiaj ambaŭ ekstremoj. Ses ĉeflokoj estis ĉe la tab-
-
-lo de reĝo Harald, ĉe ĉiu flanko tri. Dekstre de reĝo Harald sidis
+tridek plej honorataj altranguloj. La tabloj por la aliaj staris transverse en la halo ĉe ĝiaj ambaŭ ekstremoj. Ses ĉeflokoj estis ĉe la tablo de reĝo Harald, ĉe ĉiu flanko tri. Dekstre de reĝo Harald sidis
 
 
 Styrbjörn kaj maldekstre episkopo Poppo; meze kontraŭe sidis reĝo
@@ -5200,9 +4951,7 @@ povus kaŭzi ĉagrenojn pro la biero. Meze kontraŭ ili trans la tablo
 
 sidis ĉefuloj el la akompanantaro de reĝo Sven.
 
-Nun la episkopo laŭtlegis preĝon, kiun mallongigi petis lin reĝo Harald, kaj post tio tri tostoj estis proklamitaj: je la gloro de Kristo, bonŝanco de reĝo Harald kaj reveno de la suno. Ankaŭ la nek-
-
-ristanoj partoprenis la toston por Kristo, ĉar ĝi estis la unua tosto,
+Nun la episkopo laŭtlegis preĝon, kiun mallongigi petis lin reĝo Harald, kaj post tio tri tostoj estis proklamitaj: je la gloro de Kristo, bonŝanco de reĝo Harald kaj reveno de la suno. Ankaŭ la nekristanoj partoprenis la toston por Kristo, ĉar ĝi estis la unua tosto,
 
 kaj ili soifis bieron, sed iuj el ili faris martelosignon super la tr-kruĉo kaj murmuris la nomon de Thor antaŭ ol trinki. Kiam estis
 
@@ -5230,9 +4979,7 @@ diri, ke eĉ se tio ne sufiĉas por la tuta julo, ĝi tamen konsistigas ioman gu
 
 bovoj. La kuirejaj homoj venis duope en longa vico portantaj inter
 
-si grandajn vaporantajn kaldronojn, aliaj portis trogojn kun sangokolbasoj. Kuirejaj knaboj kun longaj forkaj stangoj sekvis; post ki-
-
-am la kaldronoj estis metitaj apud la tabloj, ili ŝovis la stangojn en
+si grandajn vaporantajn kaldronojn, aliaj portis trogojn kun sangokolbasoj. Kuirejaj knaboj kun longaj forkaj stangoj sekvis; post kiam la kaldronoj estis metitaj apud la tabloj, ili ŝovis la stangojn en
 
 la brogaĵon kaj kaptis grandajn pecojn, kiujn ili vice kaj orde metis
 
@@ -5322,9 +5069,7 @@ Toke miksiĝis en la interparolon kaj diris, ke tio, kion rakontis la
 
 bornholmano, estas mirinda kaj certe estas aŭskultinda rakonto; ĉar
 
-li mem konsideris longajn harojn pli malutilaj ol utilaj por bataluloj. Thorkel Höge sidis pikpurigante la dentojn en tiu kortega ma-
-
-niero, kiu fariĝis kutima inter vojaĝintaj altranguloj, forturnante la
+li mem konsideris longajn harojn pli malutilaj ol utilaj por bataluloj. Thorkel Höge sidis pikpurigante la dentojn en tiu kortega maniero, kiu fariĝis kutima inter vojaĝintaj altranguloj, forturnante la
 
 buŝon kaj kovrante ĝin per la mano; li aŭdis ĉi tiun konversacion kaj
 
@@ -5338,9 +5083,7 @@ havi utilon por saĝa viro, kaj li esperas, ke ĉiuj en la halo havu eblecon aŭ
 
 Reĝo Sven nun estis en bona humoro, kvankam li komence estis malkompleza vidinte Styrbjörn; li sin klinis malantaŭen en sia
 
-ĉefloko kaj rodis porkopiedon kaj elkraĉis ostetojn sur la plankopajlon, dum li kun kontento vidis kiel reĝo Harald, kiu parolis kun Styr-
-
-björn pri virinoj, ankoraŭ ĉiam manĝis kaj trinkis pli ol iu alia. Li
+ĉefloko kaj rodis porkopiedon kaj elkraĉis ostetojn sur la plankopajlon, dum li kun kontento vidis kiel reĝo Harald, kiu parolis kun Styrbjörn pri virinoj, ankoraŭ ĉiam manĝis kaj trinkis pli ol iu alia. Li
 
 aŭskultis tion, kion oni diris pri longaj haroj kaj ekparolis pri tio kaj opiniis, ke prudenta batalulo devas pensi ankaŭ pri sia barbo; ĉar
 
@@ -5360,9 +5103,7 @@ Sed reĝo Sven diris, ke tion oni rakontu al virinoj kaj infanoj, se ili
 
 havas paciencon aŭskulti; kaj inter li kaj la episkopo leviĝis kverelo pri tio. Tiam diris reĝo Harald:
 
-—Tempo restas por multaj rakonti ĉe festeno kiel tiu ĉi, kiu daŭros dum ses tagoj; kaj malmultaj aferoj estas pli ĝuaj ol aŭskulti bo-
-
-najn rakontojn, post kiam oni manĝis ĝis satiĝo kaj kiam ankoraŭ
+—Tempo restas por multaj rakonti ĉe festeno kiel tiu ĉi, kiu daŭros dum ses tagoj; kaj malmultaj aferoj estas pli ĝuaj ol aŭskulti bonajn rakontojn, post kiam oni manĝis ĝis satiĝo kaj kiam ankoraŭ
 
 estas biero en la kruĉo. ĉar tiel oni facile pasigas la horojn inter la
 
@@ -5424,9 +5165,7 @@ baldaŭ ĉiuj jam forgesis sian koleron kaj sidis senpovaj pro rido ĉe
 
 iliaj artifikoj. Kaj tiel finiĝis la unua festentago.
 
-En la sekvanta tago, kiam oni jam manĝis, kaj la torĉoj estis enportitaj, rakontis Sigurd Buesson pri tio, kion li travivis ĉe Hjörung-
-
-avåg, kaj kiel utilis liaj longaj haroj. ĉiuj bone konis tiun batalekskurson: kiel Jomsvikingoj kaj viroj de Bornholmo kaj Skanio elvela-
+En la sekvanta tago, kiam oni jam manĝis, kaj la torĉoj estis enportitaj, rakontis Sigurd Buesson pri tio, kion li travivis ĉe Hjörungavåg, kaj kiel utilis liaj longaj haroj. ĉiuj bone konis tiun batalekskurson: kiel Jomsvikingoj kaj viroj de Bornholmo kaj Skanio elvela-
 
 dis kun granda ŝiparo sub la filoj de Strutharald kaj Bue Dika kaj
 
@@ -5482,9 +5221,7 @@ Post tio li nomadis ĉiujn, kies nomojn li sciis, laŭ la vico, en kiu
 
 ili sidis sur la trunko; kaj ĉiuj en la halo atente aŭskultis, ĉar multaj el tiuj, kiujn li menciis, estis konataj viroj, kaj iliaj parencoj estis inter la aŭskultantoj.
 
-—Venis nun viro kun hakilo, daŭrigis Sigurd Buesson, kaj li haltis antaŭ Vagn kaj diris: ”ĉu vi scias, kiu mi estas”? Vagn lin rigar-
-
-dis, sed ne montris atenton pri li kaj nenion respondis, ĉar li estis tre laca. La alia diris: ”Mi estas Thorkel Leira, kaj eble vi memoras la
+—Venis nun viro kun hakilo, daŭrigis Sigurd Buesson, kaj li haltis antaŭ Vagn kaj diris: ”ĉu vi scias, kiu mi estas”? Vagn lin rigardis, sed ne montris atenton pri li kaj nenion respondis, ĉar li estis tre laca. La alia diris: ”Mi estas Thorkel Leira, kaj eble vi memoras la
 
 promeson, kiun vi faris, ke vi min mortigos kaj enlitiĝos kun mia
 
@@ -5521,9 +5258,7 @@ streĉitaj, kaj levis sian bierkruĉon kaj profunde trinkis. Diris reĝo
 
 Harald:
 
-—Mi vidas, ke restas al vi la kapo, kaj la klukado pruvas, ke senmanka estas via gorĝo; sed el via situacio sur la trunko estas malfa-
-
-cile konjekti, kiel vi povis savi tiujn du, kian ajn longon havis viaj
+—Mi vidas, ke restas al vi la kapo, kaj la klukado pruvas, ke senmanka estas via gorĝo; sed el via situacio sur la trunko estas malfacile konjekti, kiel vi povis savi tiujn du, kian ajn longon havis viaj
 
 haroj. ĉi tiun rakonton mi nomas bona, kaj ne plu atendigu nin pri
 
@@ -5564,9 +5299,7 @@ komenciĝu tiaj aferoj? Tiakaze mi prefere ne prokrastu la aferon de
 
 Vagn.” Tion dirante, li levis la hakilon kaj kuris kontraŭ lin, kiu sidis ĉe la fino de la trunko. Sed unu el la ŝipanoj de Vagn, Skarde,
 
-sidis kvara antaŭ Vagn; kaj ŝajnis al li maljuste, ke Vagn estu hakita antaŭ sia ordo en vico. Tial li sin ĵetis antaŭen, kiam Thorkel pre-
-
-terkuris, kaj Thorkel falis antaŭen super li, rekte antaŭ Vagn. Vagn
+sidis kvara antaŭ Vagn; kaj ŝajnis al li maljuste, ke Vagn estu hakita antaŭ sia ordo en vico. Tial li sin ĵetis antaŭen, kiam Thorkel preterkuris, kaj Thorkel falis antaŭen super li, rekte antaŭ Vagn. Vagn
 
 sin klinis kaj kaptis la hakilon; kaj nenia laco estis rimarkebla ĉe li, kiam li hakis ĝin en la kapon de Thorkel. ”Jen la duono de la promeso”, diris Vagn; ”kaj ne mortis ankoraŭ ĉiuj Jomsvikingoj.” Nun la
 
@@ -5609,9 +5342,7 @@ ke li sen neceso vendas malkare.
 
 pensojn, diris Toke al Sigurd; kaj ĝi estas la trezorkesto de via patro
 
-Bue, kiun li prenis kun si en la maron. ĉu vi sukcesis ĝin suprenlevi antaŭ ol vi forlasis Norvegujon, aŭ ĉu iu alia ĝin levis? Se ĝi an-
-
-koraŭ kuŝas sur la marfundo, mi scias, kion fari, se venos mi al Norvegujo: mi serĉus per graplo la keston; ĉar la arĝento de Bue valo-
+Bue, kiun li prenis kun si en la maron. ĉu vi sukcesis ĝin suprenlevi antaŭ ol vi forlasis Norvegujon, aŭ ĉu iu alia ĝin levis? Se ĝi ankoraŭ kuŝas sur la marfundo, mi scias, kion fari, se venos mi al Norvegujo: mi serĉus per graplo la keston; ĉar la arĝento de Bue valo-
 
 rus la penon.
 
@@ -5635,18 +5366,14 @@ plej brava viro povus deziri al si ĉion alian prefere ol senti ĉirkaŭ si la b
 
 Per tio tiu vespero finiĝis; kaj en la sekvanta vespero reĝo Harald deziris aŭdi pri la aventuroj de Styrbjörn inter vendoj kaj kuroj.
 
-Styrbjörn diris, ke li mem ne estas kompetenta rakontanto; sed islandano en lia akompanantaro ekparolis. Li nomiĝis Björn Ås-
-
-brandsson kaj estis fama batalulo kaj ankaŭ granda poeto samkiel
+Styrbjörn diris, ke li mem ne estas kompetenta rakontanto; sed islandano en lia akompanantaro ekparolis. Li nomiĝis Björn Åsbrandsson kaj estis fama batalulo kaj ankaŭ granda poeto samkiel
 
 ĉiuj vojagantaj viroj de Islando; kaj malgraŭ tio, ke li nun estis iom
 
 ebria, li komence kun granda lerteco eldiris versojn al reĝo Harald
 
 
-en metro nomata toeglago. i estis la plej moderna kaj plej malfacila versmetro ĉe islandaj poetoj, kaj la versoj estis tiel arte kompi-
-
-litaj, ke malmulto estis komprenebla el ilia enhavo. ĉiuj aŭskultis
+en metro nomata toeglago. i estis la plej moderna kaj plej malfacila versmetro ĉe islandaj poetoj, kaj la versoj estis tiel arte kompilitaj, ke malmulto estis komprenebla el ilia enhavo. ĉiuj aŭskultis
 
 kun saĝa mieno, ĉar nekompreno de poezio donis malbonan reputacion; kaj reĝo Harald laŭdis la versojn kaj donis al la poeto oran
 
@@ -5686,9 +5413,7 @@ lordos tuj
 
 sur Erik-bordoj.
 
-Per laŭta jubilo oni salutis tion; kaj multaj eksaltis de siaj sidlokoj kaj tostis por la bonŝanco de Styrbjörn. Styrbjörn alvenigis mul-
-
-tekostan trinkpokalon kaj ĝin donis al la poeto kaj diris:
+Per laŭta jubilo oni salutis tion; kaj multaj eksaltis de siaj sidlokoj kaj tostis por la bonŝanco de Styrbjörn. Styrbjörn alvenigis multekostan trinkpokalon kaj ĝin donis al la poeto kaj diris:
 
 —ĉi tio ne estas plena poetrekompenco por vi; pli vi ricevos,
 
@@ -5708,9 +5433,7 @@ Ivar Vidfamne Upsalo estis prirabita. Jarlo Sibbe de la Malgrandinsuloj estis eb
 
 ne tute sana, kaj estus pli bone morti inter bataluloj ol kiel bovino
 
-sur pajlo. Reĝo Harald diris, ke li siaparte estas tro maljuna por militekskursi; kaj siajn proprajn virojn li bezonas hejme por regi mal-
-
-trankvilulojn; sed li nenion kontraŭdiros, li diris, se Sven volas helpi al Styrbjörn per ŝipoj kaj ŝipanoj.
+sur pajlo. Reĝo Harald diris, ke li siaparte estas tro maljuna por militekskursi; kaj siajn proprajn virojn li bezonas hejme por regi maltrankvilulojn; sed li nenion kontraŭdiros, li diris, se Sven volas helpi al Styrbjörn per ŝipoj kaj ŝipanoj.
 
 Reĝo Sven kraĉis pensmiene kaj trinkis gluton kaj ludis per sia
 
@@ -5739,9 +5462,7 @@ patro; kaj oni povis rimarki, ke multaj el liaj viroj deziras kuniri al
 
 Upsalo. Tiam Styrbjörn diris:
 
-—Min ĝojigas vidi, ke vi ambaŭ havas fervoron havigi al mi helpon; kaj por mi estos plej avantaĝe ke vi, Harald, decidu, kion sen-
-
-du Sven, kaj ke vi, Sven, diru, kioman helpon donu via patro.
+—Min ĝojigas vidi, ke vi ambaŭ havas fervoron havigi al mi helpon; kaj por mi estos plej avantaĝe ke vi, Harald, decidu, kion sendu Sven, kaj ke vi, Sven, diru, kioman helpon donu via patro.
 
 ĉe tio multaj ekridis kaj la konkordo ree pliboniĝis; kaj fine estis
 
@@ -5812,9 +5533,7 @@ dum aliaj rakontas.
 
 estas same eltenema kiel tiu de la pli multaj. Sed tamen sin trovas
 
-en tiu afero malfacilaĵo por mi. Mi ne povas paroli ne trinkante multe da biero, ĉar sekeco ekestas en mia gorĝo; kaj ĉi tiu rakonto es-
-
-tos longa. Kvar vesperojn jam mi estis sukcesa, tiel ke neebria kaj
+en tiu afero malfacilaĵo por mi. Mi ne povas paroli ne trinkante multe da biero, ĉar sekeco ekestas en mia gorĝo; kaj ĉi tiu rakonto estos longa. Kvar vesperojn jam mi estis sukcesa, tiel ke neebria kaj
 
 pacema mi forlasis la tablon de la reĝo, kaj tamen estis malfacile
 
@@ -5851,9 +5570,7 @@ per mano kaj zorge ilin ekzamenis; kaj ambaŭ tenis la opinion, ke
 
 ili neniam vidis pli bonajn glavojn. Post tio la glavoj pasis ĉirkaŭ la
 
-tablo, ĉar multaj scivolemis pri tiaj armiloj; kaj Orm sidis maltrankvila, ĝis ili revenis, ĉar li sin sentis soleca kaj duone nuda sen Blu-
-
-lango.
+tablo, ĉar multaj scivolemis pri tiaj armiloj; kaj Orm sidis maltrankvila, ĝis ili revenis, ĉar li sin sentis soleca kaj duone nuda sen Blulango.
 
 Oblikve kontraŭ Orm kaj Toke sidis du fratoj, kiuj nomiĝis Sigtrygg kaj Dyre kaj apartenis al la sekvantaro de reĝo Sven; Sigtrygg
 
@@ -5865,18 +5582,14 @@ fortika kaj portis larĝan kaj senbride kreskintan barbon, kiu atingis
 
 la glavoj venis al li, li zorge ilin ekzamenis kaj kapklinis kaj aspektis, kvazaŭ estus por li malfacile ilin transdoni.
 
-Reĝo Sven, kiu ŝatis aŭskulti rakontojn pri foraj landoj, nun instigis Toke daŭrigi; kaj Toke, kiu diligente ĝuis bieron dum sia ripoz-
-
-paŭzo, diris, ke li estas preta daŭrigi, tuj kiam la viroj kontraŭ li ĉesos prigapi lian glavon kaj tiun de Orm. Tiam Sigtrygg kaj Dyre
+Reĝo Sven, kiu ŝatis aŭskulti rakontojn pri foraj landoj, nun instigis Toke daŭrigi; kaj Toke, kiu diligente ĝuis bieron dum sia ripozpaŭzo, diris, ke li estas preta daŭrigi, tuj kiam la viroj kontraŭ li ĉesos prigapi lian glavon kaj tiun de Orm. Tiam Sigtrygg kaj Dyre
 
 
 transdonis la glavojn, nenion dirante, kaj Toke rekomencis sian rakonton.
 
 Li nun rakontis pri Almansur kaj ties potenco kaj riĉaĵoj, kiel ili
 
-ekservis en lia gvardio kaj devis partopreni la adoradon de lia Profeto per sinklinoj kaj abnegacioj kaj pri la militiroj, kiujn ili par-
-
-toprenis, kaj pri la predo, kiun ili akiris. Li venis al ilia marŝo tra la Malplena Lando kontraŭ la tombon de Sankta Jakobo kaj rakontis,
+ekservis en lia gvardio kaj devis partopreni la adoradon de lia Profeto per sinklinoj kaj abnegacioj kaj pri la militiroj, kiujn ili partoprenis, kaj pri la predo, kiun ili akiris. Li venis al ilia marŝo tra la Malplena Lando kontraŭ la tombon de Sankta Jakobo kaj rakontis,
 
 kiel Orm savis la vivon de Almansur kaj ricevis danke la grandan
 
@@ -5888,9 +5601,7 @@ orĉenon. Tiam reĝo Harald diris:
 
 glavoj inter armiloj, tiam ĝi estas vidinda.
 
-—Mi ankoraŭ ĝin posedas, respondis Orm, kaj intencas ĝin posedi ĉiam; kaj ĉiam ŝajnis al mi plej saĝe ĝin kiel eble malplej mon-
-
-tri; ĉar sufiĉe bona ĝi estas por veki deziron ĉe ĉiuj krom reĝoj kaj
+—Mi ankoraŭ ĝin posedas, respondis Orm, kaj intencas ĝin posedi ĉiam; kaj ĉiam ŝajnis al mi plej saĝe ĝin kiel eble malplej montri; ĉar sufiĉe bona ĝi estas por veki deziron ĉe ĉiuj krom reĝoj kaj
 
 plej altrangaj granduloj. Sed estus malbonkondute, se mi rifuzus ĝin
 
@@ -5921,9 +5632,7 @@ havis verdan.
 
 Kiam Styrbjörn ricevis la ĉenon en sian manon, li diris, ke ĝi
 
-vere estas forĝaĵo de Vaulunder, sed ke li kredas, ke same belaj ornamaĵoj troviĝas en la kestoj de lia onklo; kaj reĝo Sven opiniis, ki-
-
-am ĝi venis al li, ke ĝi estas trezoro tia, por kiu batalulo volonte verŝus sian sangon, kaj reĝofilinoj fordonus sian virgecon.
+vere estas forĝaĵo de Vaulunder, sed ke li kredas, ke same belaj ornamaĵoj troviĝas en la kestoj de lia onklo; kaj reĝo Sven opiniis, kiam ĝi venis al li, ke ĝi estas trezoro tia, por kiu batalulo volonte verŝus sian sangon, kaj reĝofilinoj fordonus sian virgecon.
 
 Post kiam Thorkel Höge ekzamenis la ĉenon kaj ĝin laŭdis kiel
 
@@ -5951,9 +5660,7 @@ kaj la ĉenon mi postulas kiel rekompencon.
 
 deliro, diris Orm; ĉar neniam mi vin vidis antaŭ ĉi tiu festeno, kaj
 
-tial ne eblas, ke vi havas kverelkaŭzon kontraŭ mi. Kaj nun, li daŭrigis kun komenciĝanta malpacienco, vi agas plej saĝe, se vi sidas si-
-
-lenta kaj vin tenas kvieta, antaŭ ol mi petas permeson de reĝo Harald tordi al vi la nazon. Mi estas pacemulo, kaj ne volonte tuŝas tian
+tial ne eblas, ke vi havas kverelkaŭzon kontraŭ mi. Kaj nun, li daŭrigis kun komenciĝanta malpacienco, vi agas plej saĝe, se vi sidas silenta kaj vin tenas kvieta, antaŭ ol mi petas permeson de reĝo Harald tordi al vi la nazon. Mi estas pacemulo, kaj ne volonte tuŝas tian
 
 nazon kiel la vian; sed ŝajnas al mi, ke vi bezonas riproĉon eĉ de la
 
@@ -5983,9 +5690,7 @@ Harald regu en la halo.
 
 —Reĝa mastro, diris Sigtrygg, mi diros kiel ĉio estas, kaj vi trovos, ke mia rajto havas bazon. Antaŭ sep jaroj mi suferis damaĝon,
 
-kaj nun mi aŭdis, ke ĉi tiuj du personoj parte kaŭzis ĝin. En tiu somero mi hejmenvojis de la sudlandoj kun kvar ŝipoj, Bork Hvens-
-
-ke kaj Silverpalle kaj Faravid Svensson kaj mi; ni tiam renkontis tri
+kaj nun mi aŭdis, ke ĉi tiuj du personoj parte kaŭzis ĝin. En tiu somero mi hejmenvojis de la sudlandoj kun kvar ŝipoj, Bork Hvenske kaj Silverpalle kaj Faravid Svensson kaj mi; ni tiam renkontis tri
 
 ŝipojn kaj parolis kun ili, kaj el la rakonto de Toke mi nun scias, kiuj estis la ŝipoj. Kaj en mia ŝipo estis sklavo de Hispanujo, nigrahara
 
@@ -6025,9 +5730,7 @@ longe. Sed nun ni komence aŭskultu, kion diras reĝo Harald pri ĉi
 
 tio.
 
-ĉiuj en la halo ĝojis pro tio, ke sin prezentas ebleco de interlukto; ĉar lukto inter du tiaj viroj, kiaj Orm kaj Sigtrygg, estos cer-
-
-te vidinda. Reĝo Sven kaj Styrbjörn esprimis, ke tio estos bonvena
+ĉiuj en la halo ĝojis pro tio, ke sin prezentas ebleco de interlukto; ĉar lukto inter du tiaj viroj, kiaj Orm kaj Sigtrygg, estos certe vidinda. Reĝo Sven kaj Styrbjörn esprimis, ke tio estos bonvena
 
 interrompo en la juldrinkado; sed reĝo Harald sidis pensema karesante la barbon kaj aspektis hezitema. Fine li diris:
 
@@ -6064,13 +5767,9 @@ kaj nenio por mi estas pli danĝera ol de varmo kaj biero iri al vespera malvarm
 
 kaj ne havas kutimon je vintra malvarmo. Kaj ne estas juste, ke mi
 
-pro tiu Sigtrygg suferu tusadon dum la resto de la vintro; ĉar tusado ordinare dum longa tempo sin kroĉas al mi, kaj ofte mia patri-
+pro tiu Sigtrygg suferu tusadon dum la resto de la vintro; ĉar tusado ordinare dum longa tempo sin kroĉas al mi, kaj ofte mia patrino diris, ke tusado kaj reŭmatismo kaŭzos mian morton, se ne mi
 
-no diris, ke tusado kaj reŭmatismo kaŭzos mian morton, se ne mi
-
-min zorge gardos. Kaj se mi rajtus decidi, reĝa mastro, mi juĝus preferinde, ke la lukto okazu ĉi tie en la domo, antaŭ via tablo, kie es-
-
-tas sufiĉa spaco. Kaj tiel vi mem povus vidi la lukton sen ĉia ĝeno.
+min zorge gardos. Kaj se mi rajtus decidi, reĝa mastro, mi juĝus preferinde, ke la lukto okazu ĉi tie en la domo, antaŭ via tablo, kie estas sufiĉa spaco. Kaj tiel vi mem povus vidi la lukton sen ĉia ĝeno.
 
 Multaj ridis pro la timo de Orm; sed Sigtrygg ne plu ridis, sed
 
@@ -6092,9 +5791,7 @@ vero, ke nun je mia aĝo estas preferinde por mi rigardi la lukton de
 
 mia sidloko. Kaj bone estas, ke la episkopo estas en sia lito, ĉar li opo-nus tion ĉi. Sed laŭ mia penso la paco en la halo ne estos rompita de
 
-tio, kion mi mem permesas; kaj mi ne kredas, ke Kriston ofendos duelo, se ni ĉion aranĝos laŭ leĝo kaj moro. Tial Orm kaj Sigtrygg luk-
-
-tu tie ĉi en la ĉambro antaŭ mia tablo per glavo kaj ŝildo, helmo kaj
+tio, kion mi mem permesas; kaj mi ne kredas, ke Kriston ofendos duelo, se ni ĉion aranĝos laŭ leĝo kaj moro. Tial Orm kaj Sigtrygg luktu tie ĉi en la ĉambro antaŭ mia tablo per glavo kaj ŝildo, helmo kaj
 
 maŝkiraso; kaj neniu donu al ili asiston en io alia ol en la sinvestado
 
@@ -6177,15 +5874,11 @@ fervoron vidi la batalon; kaj kiam li hazarde sin turnis kaj vidis iujn
 el siaj virinoj malfermeti pordon kaj enrigardi, tiam li ordonis, ke liaj virinoj kaj filinoj envenu kaj rigardu; ĉar estus senkompate, li opiniis, rifuzi al ili tian spektaklon. Li cedis al iuj el ili sidspacon sur la ĉefbenko ĉe sia flanko kaj sur la malplena loko de la episkopo; kaj
 
 
-du el la plej belaj filinoj ricevis sidlokon apud Styrbjörn kaj ne plendis pri manka spaco; ili karesiĝeme ridis, kiam li ilin regalis per bie-
-
-ro, kaj ili brave trinkis. Al tiuj virinoj, kiuj ne trovis spacon sur la ĉefbenko, alia benko estis metita malantaŭ la tablo, kie la ĉefbenko ne ĝenis la vidon.
+du el la plej belaj filinoj ricevis sidlokon apud Styrbjörn kaj ne plendis pri manka spaco; ili karesiĝeme ridis, kiam li ilin regalis per biero, kaj ili brave trinkis. Al tiuj virinoj, kiuj ne trovis spacon sur la ĉefbenko, alia benko estis metita malantaŭ la tablo, kie la ĉefbenko ne ĝenis la vidon.
 
 Stalĉefo Hallbjörn ordonis blovadon de korno kaj silenton kaj
 
-proklamis, ke neniu moviĝadu dum la lukto kaj ke neniu rajtas kriadi konsilojn al la batalantoj aŭ ĵeti objektojn sur la batalejon. Am-
-
-baŭ nun estis pretaj kaj eniris la batalspacon unu kontraŭ la alia; kaj
+proklamis, ke neniu moviĝadu dum la lukto kaj ke neniu rajtas kriadi konsilojn al la batalantoj aŭ ĵeti objektojn sur la batalejon. Ambaŭ nun estis pretaj kaj eniris la batalspacon unu kontraŭ la alia; kaj
 
 kiam oni vidis Orm teni la glavon en sia maldekstra mano, aŭdiĝis
 
@@ -6232,9 +5925,7 @@ ke sango fluas de unu femuro.
 
 —Li rabis tempon, diris Toke; sed nun li finpisis.
 
-Nun ĉies okuloj sin direktis al la lukto, kies finon Sigtrygg ŝajnis urĝe alstrebi. Li kolere atakis kaj provis trafi la krurojn kaj vi-
-
-zaĝon de Orm kaj la fingrojn de lia glavmano. Orm sin sukcese defendis kontraŭ la hakoj, sed ŝajnis, ke li mem ne multon faras, kaj
+Nun ĉies okuloj sin direktis al la lukto, kies finon Sigtrygg ŝajnis urĝe alstrebi. Li kolere atakis kaj provis trafi la krurojn kaj vizaĝon de Orm kaj la fingrojn de lia glavmano. Orm sin sukcese defendis kontraŭ la hakoj, sed ŝajnis, ke li mem ne multon faras, kaj
 
 rimarkeble la ŝildo de Sigtrygg lin ĝenis. i estis pli granda ol lia kaj konsistis el rezistema ligno kovrita de alnajlita dika ledo, kaj nur la
 
@@ -6250,17 +5941,13 @@ Sango fluis sur la vango de Orm post la unua frapo sur la helmo, kaj li ankaŭ e
 
 mano; Sigtrygg ankoraŭ estis nevundita. Orm nenion respondis, sed
 
-cedis futon post futo malantaŭen laŭlonge de unu transversa tablo. Sigtrygg kaŭris malantaŭ sia ŝildo kaj sin ĵetis antaŭen kaj flan-
-
-ken kaj atakis ĉiam pli intense, kaj por la plimulto lia venko ŝajnis
+cedis futon post futo malantaŭen laŭlonge de unu transversa tablo. Sigtrygg kaŭris malantaŭ sia ŝildo kaj sin ĵetis antaŭen kaj flanken kaj atakis ĉiam pli intense, kaj por la plimulto lia venko ŝajnis
 
 proksima.
 
 Subite Orm faris salton antaŭen kaj deturnis la hakon de Sigtrygg per la glavo kaj per sia tuta forto puŝis sian ŝildon kontraŭ
 
-lian, tiel ke la ŝirmilpikilo penetris tra ledo kaj ligno kaj firme fiksiĝis. Li premegis la ŝildojn suben tiel forte, ke la ŝildoteniloj de am-baŭ rompiĝis, kaj ambaŭ nun retropaŝis kaj ekhavis spacon por ata-
-
-ki per la glavoj, kaj ili samtempe hakis. La hako de Sigtrygg trafis la
+lian, tiel ke la ŝirmilpikilo penetris tra ledo kaj ligno kaj firme fiksiĝis. Li premegis la ŝildojn suben tiel forte, ke la ŝildoteniloj de am-baŭ rompiĝis, kaj ambaŭ nun retropaŝis kaj ekhavis spacon por ataki per la glavoj, kaj ili samtempe hakis. La hako de Sigtrygg trafis la
 
 flankon de Orm kaj faris truon en la maŝkiraso kaj profundan vundon; sed la hako de Orm trafis la kolon; kaj laŭta krio sonis en la
 
@@ -6295,9 +5982,7 @@ oni eĉ ĉe reĝo Harald ne ĉiujare tiel bone celebras julon.
 
 Sed Orm kaj Toke devis kuŝi en litoj kun siaj vundoj kaj havis
 
-malmultan komforton dum kelka tempo malgraŭ tio, ke frato Willibald ilin prizorgis per siaj plej efikaj ungventoj. ŝvelaĵo ekestis en la vundo de Toke, tiel ke li de tempo al tempo deliris kaj fariĝis dan-
-
-ĝera kaj kvar viroj devis lin teni, kiam la vundo estis prizorgata; kaj
+malmultan komforton dum kelka tempo malgraŭ tio, ke frato Willibald ilin prizorgis per siaj plej efikaj ungventoj. ŝvelaĵo ekestis en la vundo de Toke, tiel ke li de tempo al tempo deliris kaj fariĝis danĝera kaj kvar viroj devis lin teni, kiam la vundo estis prizorgata; kaj
 
 Orm, al kiu estis dishakitaj du ripoj kaj kiu perdis multe da sango,
 
@@ -6305,9 +5990,7 @@ sin sentis dolora kaj senfortega kaj ordinaran apetiton ne havis. Li
 
 tion konsideris malbona signo kaj fariĝis pezhumora.
 
-Reĝo Harald disponigis al ili bonan kameron kun varmo venanta el masonita fajrujo kaj kun fojno en la litoj anstataŭ pajlo. Mul-
-
-taj el la subuloj de la reĝo kaj de Styrbjörn venis tien la unuan tagon
+Reĝo Harald disponigis al ili bonan kameron kun varmo venanta el masonita fajrujo kaj kun fojno en la litoj anstataŭ pajlo. Multaj el la subuloj de la reĝo kaj de Styrbjörn venis tien la unuan tagon
 
 por babili pri la lukto kaj ŝerci pri la kolero de reĝo Sven, kaj la kamero estis plena de viroj kaj bruo, ĝis frato Willibald per akra voĉo
 
@@ -6331,9 +6014,7 @@ siaj propraj ŝipanoj; li mem ilin vizitis en ilia kamero kaj diris, ke ili bone
 
 vundetoj frotante la fojnon.
 
-—Kaj mi vin vidu sur Bornholmo, kiam la gruoj ekflugos, li diris; ĉar por tiel bravaj viroj mi havas spacon en la pruo de mia pro-
-
-pra ŝipo.
+—Kaj mi vin vidu sur Bornholmo, kiam la gruoj ekflugos, li diris; ĉar por tiel bravaj viroj mi havas spacon en la pruo de mia propra ŝipo.
 
 Li foriris ne atendante respondon, fervore okupata de urĝaj aferoj; kaj jen ĉio, kion ili parolis kun Styrbjörn. Ili dum kelka tempo
 
@@ -6376,9 +6057,7 @@ Kiu unua enŝovis sian kapon, estis la juna maŭra virino, kiun ili
 
 vidis, kiam ili unuafoje alpaŝis reĝon Harald; Toke laŭte vokis, kiam
 
-li ŝin ekvidis kaj ŝin petis proksimiĝi. Kun kruĉo kaj kulero ŝi envenis kaj eksidis ĉe Toke kaj komencis lin nutri; kaj kun ŝi alia enve-
-
-nis, kiu eksidis ĉe Orm. Estis juna virino, alta, belkreska kaj palhaŭta, kun grizaj okuloj kaj granda bela buŝo; ŝi havis malhelajn harojn
+li ŝin ekvidis kaj ŝin petis proksimiĝi. Kun kruĉo kaj kulero ŝi envenis kaj eksidis ĉe Toke kaj komencis lin nutri; kaj kun ŝi alia envenis, kiu eksidis ĉe Orm. Estis juna virino, alta, belkreska kaj palhaŭta, kun grizaj okuloj kaj granda bela buŝo; ŝi havis malhelajn harojn
 
 kaj sukcenan ligilon ĉirkaŭ ili. Orm antaŭe ne ŝin vidis, sed estis
 
@@ -6466,9 +6145,7 @@ konjekto, diris Ylva; ne tia, kia vi aspektas, eĉ se vi havus kvlĉenojn. Kial 
 
 kolĉenon aŭ ne?
 
-—Estas malbona ago al malsanulo lmpari kun smolandano, diris Orm. Miaj gepatroj ambaŭ devenas de respektindaj fami-
-
-lioj; kaj Sven Ratnazo en Geingio estis duonfrato de la patro de mia
+—Estas malbona ago al malsanulo lmpari kun smolandano, diris Orm. Miaj gepatroj ambaŭ devenas de respektindaj familioj; kaj Sven Ratnazo en Geingio estis duonfrato de la patro de mia
 
 avino, kaj lia avino apartenis al la familio de Vidfamne. Kaj nur pro
 
@@ -6494,9 +6171,7 @@ bone kiel iu alia.
 
 farita, tiel ke mi estos kontenta, tiam mi montros al vi la kolĉenon.
 
-Nun regis maltrankvilo ĉe la lito de Toke. Li kapablis sidi kaj estis bonhumora pro la supo kaj la proksimo de virino. Ili interparo-
-
-lis en ŝia lingvo, kaj tion Toke faris stumble; sed des pli brave li uzis siajn manojn kaj klopodis ŝin tiri al si. ŝi sin defendis kaj lin frapis sur la fingrojn per la kulero, sed ŝi ne sin fortiris pli ol necese kaj ne
+Nun regis maltrankvilo ĉe la lito de Toke. Li kapablis sidi kaj estis bonhumora pro la supo kaj la proksimo de virino. Ili interparolis en ŝia lingvo, kaj tion Toke faris stumble; sed des pli brave li uzis siajn manojn kaj klopodis ŝin tiri al si. ŝi sin defendis kaj lin frapis sur la fingrojn per la kulero, sed ŝi ne sin fortiris pli ol necese kaj ne
 
 
 aspektis malĝoja; kaj Toke laŭdis ŝiajn belaĵojn kiom li kapablis kaj
@@ -6517,9 +6192,7 @@ posedi, kion ĉiuj volas palpi. Sed de mi li nenion aŭdos, ĉar li havas
 
 tro da virinoj konsidere al sia aĝo, kaj ŝi, kompatindulino, sentas
 
-malmultan komforton ĉe ni kaj ofte ploras kaj estas malfacile konsolebla, ĉar ŝi malmulte komprenas, kion ni diras. Tial ne ŝin mal-
-
-helpu petoli kun tiu, kun kiu ŝi povas paroli kaj kiu aspektas brava
+malmultan komforton ĉe ni kaj ofte ploras kaj estas malfacile konsolebla, ĉar ŝi malmulte komprenas, kion ni diras. Tial ne ŝin malhelpu petoli kun tiu, kun kiu ŝi povas paroli kaj kiu aspektas brava
 
 viro.
 
@@ -6566,9 +6239,7 @@ Toke diris, ke li havas bonan esperon pri la afero, se li nur serioze klopodos.
 
 estus sana kaj persista. Maljuna reĝo ne multe taŭgas por virino kiel
 
-ŝi, kaj oni rigore ŝin gardas ekde tiam, kiam ŝi venis ĉi tien. ŝi nomiĝas Mirah kaj venas de Rhonda kaj de nobla familio; norduloj al-
-
-venintaj dum nokto ŝin rabis kaj forportis ŝin kaj multajn aliajn kaj
+ŝi, kaj oni rigore ŝin gardas ekde tiam, kiam ŝi venis ĉi tien. ŝi nomiĝas Mirah kaj venas de Rhonda kaj de nobla familio; norduloj alvenintaj dum nokto ŝin rabis kaj forportis ŝin kaj multajn aliajn kaj
 
 ŝin vendis al la reĝo en Cork. Kaj tiu ŝin donis kiel amikdonacon al
 
@@ -6599,9 +6270,7 @@ rekoni, ke li komforte kuŝas. Kaŭzis al ŝi penon trakombi liajn harojn, kiuj 
 
 pacienco ilin disigis, tiel ke li pensis, ke li neniam estis pli bone kom-bata. ŝi nun familiare babilis kun li, kvazaŭ ili jam longe estus amikoj; kaj Orm sentis, ke li havas bonan komforton havante ŝin ĉe si.
 
-—Kredeble ankoraŭ unu fojon viaj kapoj estos malsekigitaj, antaŭ ol vi staros sanaj, ŝi diris, ĉar la episkopo kaj liaj subuloj ŝatas bapti tiujn, kiuj estas malsanaj, kaj estas rimarkinde, ke ili ne jam sin trudis al vi. Tion ili faris al mia patro, kiam li estis severe malsana kaj kredis, ke li ne resaniĝos. Al la plimulto ŝajnas dum la vintro preferinde akcepti la bapton en la lito kiel malsanuloj; ĉar tiam la pas-
-
-troj verŝas akvon nur sur la kapon, alie oni devas trempiĝi tuta en
+—Kredeble ankoraŭ unu fojon viaj kapoj estos malsekigitaj, antaŭ ol vi staros sanaj, ŝi diris, ĉar la episkopo kaj liaj subuloj ŝatas bapti tiujn, kiuj estas malsanaj, kaj estas rimarkinde, ke ili ne jam sin trudis al vi. Tion ili faris al mia patro, kiam li estis severe malsana kaj kredis, ke li ne resaniĝos. Al la plimulto ŝajnas dum la vintro preferinde akcepti la bapton en la lito kiel malsanuloj; ĉar tiam la pastroj verŝas akvon nur sur la kapon, alie oni devas trempiĝi tuta en
 
 la maro, kaj malmultaj tion ŝatas, kiam la akvo estas glacie malvarma. Ankaŭ al la pastroj tio estas ĝena; iliaj vizaĝoj bluiĝas, kiam ili
 
@@ -6703,9 +6372,7 @@ Li malligis sian kamizolon ĉe la kolo kaj eltiris la kolĉenon kaj
 
 —Pendigu ĝin ĉirkaŭ via kolo.
 
-ŝi tion faris. La kolĉeno estis longa kaj pendis ĝis sur la mamringoj de ŝia korsaĵo, kaj ŝi urĝe apogis la ŝildon sur la ĉemuran ben-
-
-kon kaj sin spegulis.
+ŝi tion faris. La kolĉeno estis longa kaj pendis ĝis sur la mamringoj de ŝia korsaĵo, kaj ŝi urĝe apogis la ŝildon sur la ĉemuran benkon kaj sin spegulis.
 
 —ia longo sufiĉas por ĝin porti duobla ĉirkaŭ la kolo, ŝi diris
 
@@ -6732,9 +6399,7 @@ pli simpla ornamaĵo ol ĉi tiu.
 
 Vidfamne donas valorajn amikdonacojn aŭ neniujn.
 
-Ankaŭ Mirah volis provi la kolĉenon, sed Toke ordonis al ŝi reveni al li kaj lasi la ornamaĵon; kaj li jam atingis tian potencon su-
-
-per ŝi, ke ŝi obeis. Ylva diris:
+Ankaŭ Mirah volis provi la kolĉenon, sed Toke ordonis al ŝi reveni al li kaj lasi la ornamaĵon; kaj li jam atingis tian potencon super ŝi, ke ŝi obeis. Ylva diris:
 
 —Eble mi devas ĝin kaŝi sub la kamizolo, mi kiel vi; ĉar miaj
 
@@ -6791,9 +6456,7 @@ diris Toke, sed neniu povas riproĉi, kiam malsanuloj tion faras pro
 
 neceso. Kaj ankaŭ estus malbonkondute malpurigi la kameron per
 
-grasulo kiel vi, kiu supozeble enhavas multe da sango; sed mi pensis jene, ke se mi povos vin alfiksi al la muro per ĉi tiu lanco, la sang-elfluo eble ne estos abunda. Tio ne estos facila ago por viro kuŝan-
-
-ta en lito, sed mi faros mian plejbonon; kaj mi ĝin faros nun, tuj
+grasulo kiel vi, kiu supozeble enhavas multe da sango; sed mi pensis jene, ke se mi povos vin alfiksi al la muro per ĉi tiu lanco, la sang-elfluo eble ne estos abunda. Tio ne estos facila ago por viro kuŝanta en lito, sed mi faros mian plejbonon; kaj mi ĝin faros nun, tuj
 
 kiam vi malfermos la buŝon por elbabilaĉi tion, kion ni petis malhavi.
 
@@ -6851,9 +6514,7 @@ neniu episkopo kaj neniu patriarko povus planti en mi tian kredon.
 
 Kiel oni povus enlasi normanojn en la ĉielregnon? Kun maldecaj
 
-vortoj vi etendus viajn manojn kontraŭ sanktajn virgulinojn, vi elgorĝus batalkriojn kontraŭ serafojn kaj ar˛ianĝelojn kaj krie alvo-
-
-kus bieron antaŭ la vizaĝo de Dio mem. Ne, ne, mi scias pri kio mi
+vortoj vi etendus viajn manojn kontraŭ sanktajn virgulinojn, vi elgorĝus batalkriojn kontraŭ serafojn kaj ar˛ianĝelojn kaj krie alvokus bieron antaŭ la vizaĝo de Dio mem. Ne, ne, mi scias pri kio mi
 
 parolas: sole nur la infero estas ĝusta loko por vi, ĉu vi estos baptitaj aŭ ne, estu laŭdata la ĉiopova dum eterneco de la eternecoj,
 
@@ -6881,9 +6542,7 @@ sendos multajn de via propra speco en la inferon, antaŭ ol vi mem
 
 iros tien, tiel kiel mi vidis vin fari nun dum la julfesteno. Lupo disŝi-ru lupon, tiel ke mildiĝos la sorto de la ŝafidoj de Dio.
 
-Post lia foriro Toke diris, ke laŭ lia penso la malgranda viro freneziĝis pro la bato sur la kapon, kiam la reĝo frapis lin per la kru-
-
-co, ĉar la plimulto de lia kriado ne estas komprenebla; kaj Orm konsentis pri tio. Sed ambaŭ rekonis, ke li estas fervora en kuracado kaj
+Post lia foriro Toke diris, ke laŭ lia penso la malgranda viro freneziĝis pro la bato sur la kapon, kiam la reĝo frapis lin per la kruco, ĉar la plimulto de lia kriado ne estas komprenebla; kaj Orm konsentis pri tio. Sed ambaŭ rekonis, ke li estas fervora en kuracado kaj
 
 tre diligente ilin flegis.
 
@@ -6928,9 +6587,7 @@ mntentigi. Kaj reĝofilinoj agas aliel ol aliaj kiel edzinoj, tiel ke ili eĉ ma
 
 ŝnuron al lia kolringo, kaj lin pendigis en la arbo malgraŭ tio, ke li estis granda reĝo, kaj ŝin asistis ĉe la ŝnuro nur unu servistino. Tial vi zorge pripensu, antaŭ ol vi faros provon kun mi.
 
-ŝi sin klinis antaŭen kaj karesis lian frunton kaj pinĉis al li orelon kaj ridetante rigardis al li en la okulojn; kaj tiam Orm sin sen-
-
-tis pli sana, ol li faris dum longa tempo.
+ŝi sin klinis antaŭen kaj karesis lian frunton kaj pinĉis al li orelon kaj ridetante rigardis al li en la okulojn; kaj tiam Orm sin sentis pli sana, ol li faris dum longa tempo.
 
 
 Sed post tio ŝi serioziĝis kaj aspektis pensema kaj diris, ke tio ĉi
@@ -6992,17 +6649,13 @@ Gyda, filino de altrangulo, li decidis ŝin akiri, kaj ĉar li volis pliigi sian
 
 kaj diris, ke Tönne ne sufiĉe taŭgas kiel bofilo malgraŭ tio, ke la
 
-knabino tenis alian opinion. Nu, Gyda kaj Tönne ne lasis fali la manojn malĝojante pri la kontraŭemo de la maljunulo, sed baldaŭ tro-
-
-vis elturnon kaj renkontiĝis en la arbaro, kiam ŝi kolektis nuksojn
+knabino tenis alian opinion. Nu, Gyda kaj Tönne ne lasis fali la manojn malĝojante pri la kontraŭemo de la maljunulo, sed baldaŭ trovis elturnon kaj renkontiĝis en la arbaro, kiam ŝi kolektis nuksojn
 
 kun la servistinoj; kaj pro tio ŝi fariĝis graveda, kaj Tönne dufoje
 
 interbatalis kun ŝia frato, tiel ke ambaŭ portis cikatrojn ĝis morto.
 
-Post kiam ŝi naskis ĝemelojn, la maljunulo ekopiniis, ke kontraŭbarakto estos vana; kaj ili geedziĝis kaj ĉiam vivis en akordo kaj ri-
-
-cevis ankoraŭ sep infanojn; kaj ĉiuj en la ĉirkaŭaĵo laŭdis la prudenton kaj bonŝancon de mia avo, tiel ke lia reputacio multe grandiĝis,
+Post kiam ŝi naskis ĝemelojn, la maljunulo ekopiniis, ke kontraŭbarakto estos vana; kaj ili geedziĝis kaj ĉiam vivis en akordo kaj ricevis ankoraŭ sep infanojn; kaj ĉiuj en la ĉirkaŭaĵo laŭdis la prudenton kaj bonŝancon de mia avo, tiel ke lia reputacio multe grandiĝis,
 
 plej multe kiam li ricevis riĉan heredaĵon post la maljunulo Glum.
 
@@ -7031,9 +6684,7 @@ fino. Reĝo Harald nun estis vigla kaj bonhumora kaj tre okupita per
 
 la ekipado de ŝipoj; ĉar li intencis iri al Skanör por kolekti la haringo-imposton kaj sendi al Styrbjörn la ŝipojn, kiujn li promesis al
 
-li. Orm lin alpaŝis kaj eldiris sian aferon. Reĝo Harald nenian malamikecon montris pro lia postulo, sed tuj demandis, kian bonsta-
-
-ton li havas, kuraĝante pensi pri tiel altranga edzino. Orm klarigis,
+li. Orm lin alpaŝis kaj eldiris sian aferon. Reĝo Harald nenian malamikecon montris pro lia postulo, sed tuj demandis, kian bonstaton li havas, kuraĝante pensi pri tiel altranga edzino. Orm klarigis,
 
 kia estas lia stato koncerne parencojn kaj devenon kaj propraĵon de
 
@@ -7069,10 +6720,7 @@ tia, kiel tiu ĉi.
 
 —Sed povas ja esti, ke la tuta heredaĵo estos mia, kiam mi venos hejmen, li diris. Mia patro komencis maljuniĝi jam antaŭ sep
 
-jaroj; kaj mia frato Odd pasigis ĉiujn somerojn sur Irlando kaj havis nenian inklinon eksidi hejme. Kaj mi aŭdis, ke dum la lastaj ja-
-
-
-roj estis malfavoraj konjunkturoj por mia popolo sur Irlando, post
+jaroj; kaj mia frato Odd pasigis ĉiujn somerojn sur Irlando kaj havis nenian inklinon eksidi hejme. Kaj mi aŭdis, ke dum la lastaj jaroj estis malfavoraj konjunkturoj por mia popolo sur Irlando, post
 
 kiam reĝo Brian kaptis la potencon tie.
 
@@ -7196,9 +6844,7 @@ Kiam estis forirpreta la ŝiparo, reĝo Harald igis la episkopon
 
 beni ĉiujn ŝipojn; sed li ne volis, ke li akompanu dum la vojaĝo pro
 
-la manka veterbonŝanco, kiu karakterizas ĉiujn pastrojn. La episkopo volis veturi al Skanio por tie inspektadi siajn pastrojn kaj pre-
-
-ĝejojn kaj nombri la konvertitojn, sed reĝo Harald diris, ke tio prokrastiĝu ĝis ŝipoj sekvan fojon iros tien; li mem intencis neniam
+la manka veterbonŝanco, kiu karakterizas ĉiujn pastrojn. La episkopo volis veturi al Skanio por tie inspektadi siajn pastrojn kaj preĝejojn kaj nombri la konvertitojn, sed reĝo Harald diris, ke tio prokrastiĝu ĝis ŝipoj sekvan fojon iros tien; li mem intencis neniam
 
 akompanigi sin per episkopo sur la maro, eĉ ne per ordinara pastro.
 
@@ -7242,9 +6888,7 @@ Estis bela printempa mateno kun serena ĉielo kaj milda vento,
 
 kaj reĝo Harald estis gajhumora. Li zorge ekzamenis la ŝipon kaj
 
-rimarkis ĝian fremdan konstruon; li havis konojn pri ĉio kaj komprenis tabulmuntadon kaj remiltenilojn same bone kiel ŝipkonstru-
-
-isto kaj vidis plurajn aferojn, kiujn li trovis menciindaj.
+rimarkis ĝian fremdan konstruon; li havis konojn pri ĉio kaj komprenis tabulmuntadon kaj remiltenilojn same bone kiel ŝipkonstruisto kaj vidis plurajn aferojn, kiujn li trovis menciindaj.
 
 Dume Toke, klinita sub granda kesto, venis sur la ŝipon. Vidante reĝon Harald li surpriziĝis kaj metinte la keston sur la ferdekon,
 
@@ -7316,17 +6960,13 @@ prem’ Bludenta?
 
 Li alpaŝis la keston kaj ĝin malfermis kaj elprenis la enhavon,
 
-kiu estis la maŭra virino. ŝi estis elĉerpita kaj mizera, ĉar estis malvaste kaj sufoke en la kesto, kaj en ĝi ŝi kuŝis dum kelka tempo. Ki-
-
-am Toke ŝin starigis, ŝi refalis pro malforteco kaj kuŝis spireganta kaj tremanta kaj aspektis duone mortinta, ĝis li denove helpis al ŝi ekstari. ŝi komencis plori kaj ĉirkaŭrigardis.
+kiu estis la maŭra virino. ŝi estis elĉerpita kaj mizera, ĉar estis malvaste kaj sufoke en la kesto, kaj en ĝi ŝi kuŝis dum kelka tempo. Kiam Toke ŝin starigis, ŝi refalis pro malforteco kaj kuŝis spireganta kaj tremanta kaj aspektis duone mortinta, ĝis li denove helpis al ŝi ekstari. ŝi komencis plori kaj ĉirkaŭrigardis.
 
 —Vi ne plu bezonas timi, diris Toke. Li estas longe for.
 
 Pala kaj grandokula ŝi sidis rigardante la ŝipon kaj la virojn nenion dirante; kaj ankaŭ la viroj ĉe la remiloj aspektis grandokulaj kaj
 
-sin demandis, kion ĉi tio signifas. Sed tiu, kiu sidis plej pala kaj rigardis plej vastokule, estis Orm, kvazaŭ lin frapus granda malfortu-
-
-no.
+sin demandis, kion ĉi tio signifas. Sed tiu, kiu sidis plej pala kaj rigardis plej vastokule, estis Orm, kvazaŭ lin frapus granda malfortuno.
 
 La ŝipestro Åke staris pensema kaj gratis al si la barbon.
 
@@ -7397,9 +7037,7 @@ antikvuloj kutimis diri, ke longe oni provu viron; kaj en ĉi tiu frenezaĵo, ki
 
 —Io troviĝas ĉe vi, kio ne estas ĉefuleca, diris Toke, kaj tio estas via ofendiĝemo. Multaj min laŭdus pro tio, ke mi sola ŝtelis la
 
-virinon, neniun alian ĝenante per la afero; sed tia vi estas, ke vi opinias, ke mi montris al vi malrespekton pro tio, ke mi ne ĉion mal-
-
-kaŝis al vi dekomence. Amikecon, kiu ne koleriĝas pro tia afero, mi
+virinon, neniun alian ĝenante per la afero; sed tia vi estas, ke vi opinias, ke mi montris al vi malrespekton pro tio, ke mi ne ĉion malkaŝis al vi dekomence. Amikecon, kiu ne koleriĝas pro tia afero, mi
 
 taksas plej alte.
 
@@ -7551,9 +7189,7 @@ Estis nun krepusko kaj la vento forte blovis, sed laŭ Orm ne
 
 estis konsilinde resti en tiu loko. ĉar, li diris, baldaŭ venos tumulte
 
-duonkantono da selandanoj por rekapti la propraĵon de reĝo Harald. Tial ili nun devas elprovi sian bonŝancon sur la maro, en mal-
-
-lumo kaj severa vetero kaj kun tro malmulte da brakoj, pro tiu okazintaĵo, kies sekvojn ili certe longe rimarkos.
+duonkantono da selandanoj por rekapti la propraĵon de reĝo Harald. Tial ili nun devas elprovi sian bonŝancon sur la maro, en mallumo kaj severa vetero kaj kun tro malmulte da brakoj, pro tiu okazintaĵo, kies sekvojn ili certe longe rimarkos.
 
 Nun ili sin urĝis kaj transportis sur la ŝipon nutraĵkeston kaj
 
@@ -7586,9 +7222,7 @@ tio ĉi povas min helpi.
 
 La virino viŝis al si la larmojn kaj lin alpaŝis. ŝi mallaŭte ĝemis,
 
-kiam ŝi vidis kiel granda estas la vundo, sed montris kapablon prizorgante ĝin. Plej multe ŝi dezirus havi vinon por lavado kaj arane-
-
-aĵon por surmeto, sed manke de ili ŝi helpis sin per akvo kaj graminoj kaj maĉita pano, kaj post tio ŝi forte bandaĝis per strioj, kiu-
+kiam ŝi vidis kiel granda estas la vundo, sed montris kapablon prizorgante ĝin. Plej multe ŝi dezirus havi vinon por lavado kaj araneaĵon por surmeto, sed manke de ili ŝi helpis sin per akvo kaj graminoj kaj maĉita pano, kaj post tio ŝi forte bandaĝis per strioj, kiu-
 
 jn ŝi ŝiris de sia ĉemizo.
 
@@ -7600,9 +7234,7 @@ Estis rimarkeble en lia voĉo, ke lia kolero al Toke malkreskis.
 
 Ili nun forbordiĝis kun sep remantoj kaj kun Toke ĉe la direktilo; kaj eliri el la golfo kaj ĉirkaŭremi la terlangon estis peno pli
 
-severa ol Orm iam spertis, post kiam li sidis remsklavo. Li tenis lancon preta por marki la unuan el la kaptitoj, kiu ne montrus diligen-
-
-ton; kaj kiam remilo glitis en akvovalo, kiu antaŭis ondon, kaj la
+severa ol Orm iam spertis, post kiam li sidis remsklavo. Li tenis lancon preta por marki la unuan el la kaptitoj, kiu ne montrus diligenton; kaj kiam remilo glitis en akvovalo, kiu antaŭis ondon, kaj la
 
 remanto falis surdorse, tiam ĉi lasta rapide eksidis kaj rekaptis la
 
@@ -7703,9 +7335,7 @@ frapis per la flugiloj kaj klakigis la bekon.
 
 Post tio ili pasis tra barila kradpordo. Orm diris:
 
-—Zorge fermu la pordon; ĉar mia patrino afliktiĝas, kiam la ŝafoj elkuras, kaj la vespermanĝo fariĝas malpli bongusta, kiam ŝi ko-
-
-leras.
+—Zorge fermu la pordon; ĉar mia patrino afliktiĝas, kiam la ŝafoj elkuras, kaj la vespermanĝo fariĝas malpli bongusta, kiam ŝi koleras.
 
 Hundoj ekbojis, kaj domanoj staris gvatante ĉe la pordo, kiam
 
@@ -7773,13 +7403,9 @@ li; sed kiam li ekpensis pri Ylva, lia humoro ŝanĝiĝis kaj la vido de
 
 Toke kaj lia virino lin malplej multe ĝojigis. Mirah nun tagon post
 
-tago ĉiam pli beliĝis kaj ridis kaj kantis; ŝi kaj Toke sentis tian komforton kune, ke ili malmulte rimarkis la ĉagrenojn de aliaj. Åsa kre-
+tago ĉiam pli beliĝis kaj ridis kaj kantis; ŝi kaj Toke sentis tian komforton kune, ke ili malmulte rimarkis la ĉagrenojn de aliaj. Åsa kredis, ke ili ricevos belajn infanojn kune, kaj Mirah sune ridetis kaj
 
-dis, ke ili ricevos belajn infanojn kune, kaj Mirah sune ridetis kaj
-
-diris, ke ili faras kiom eblas por tion akceli. Åsa diris, ke ŝi nun intencas serĉi edzinon al Orm kiel eble plej frue, sed Orm kun mor-
-
-na mieno respondis, ke urĝo ne necesas.
+diris, ke ili faras kiom eblas por tion akceli. Åsa diris, ke ŝi nun intencas serĉi edzinon al Orm kiel eble plej frue, sed Orm kun morna mieno respondis, ke urĝo ne necesas.
 
 Pro la stato de la aferoj Toke ne povis daŭrigi sian hejmreiron
 
@@ -7908,9 +7534,7 @@ de Kullen, kun granda kaj bone homekipita ŝipo; lin Thorkel ekkonis dum la julf
 
 Jam post ne longe Orm tediĝis sidante hejme, regante super
 
-bovinoj kaj servistoj; kaj estis al li malfacile dum longa tempo senti komforton kune kun Åsa malgraŭ tio, ke ŝi ĉiam bonvolis al li. An-
-
-taŭ ŝi li daŭre estis nur duonkreskinta knabo, kaj ŝi konstante lin
+bovinoj kaj servistoj; kaj estis al li malfacile dum longa tempo senti komforton kune kun Åsa malgraŭ tio, ke ŝi ĉiam bonvolis al li. Antaŭ ŝi li daŭre estis nur duonkreskinta knabo, kaj ŝi konstante lin
 
 superŝutis per bonaj konsiloj, kvazaŭ li mem havus malmulte da
 
@@ -8004,9 +7628,7 @@ por interparolo.
 
 —Mi konas vian fraton Sigvalde, diris Jostein; sed mi aŭdis multajn diri, ke vi, Thorkel, ne estas tia kiel li.
 
-Nun oni decidis, ke ili renkontiĝu sur la insulo por interparolo, sur la strando sub la krutaĵo, videble de la ŝipoj: Jostein kaj Gud-
-
-mund, ĉiu kun tri ŝipanoj en akompano, kaj Thorkel kun kvin, ĉiuj
+Nun oni decidis, ke ili renkontiĝu sur la insulo por interparolo, sur la strando sub la krutaĵo, videble de la ŝipoj: Jostein kaj Gudmund, ĉiu kun tri ŝipanoj en akompano, kaj Thorkel kun kvin, ĉiuj
 
 portantaj glavojn, sed sen ĵetarmiloj. Tiel okazis; kaj de la ŝipoj oni
 
@@ -8025,9 +7647,7 @@ estos konvena horo por maltrankviligi sin pro la humoro de reĝo
 
 Erik. Ili faris interkonsenton pri tio, kiaj estu potenco kaj gvidado
 
-dum la ekspedicio, kaj kiel ili dividos inter si la predon, por ke neniuj kvereloj leviĝu; kaj Gudmund diris, ke lardo kaj babilado kaŭ-
-
-zas fortan soifon kaj laŭdis la bieron de Thorkel. Thorkel skuis la
+dum la ekspedicio, kaj kiel ili dividos inter si la predon, por ke neniuj kvereloj leviĝu; kaj Gudmund diris, ke lardo kaj babilado kaŭzas fortan soifon kaj laŭdis la bieron de Thorkel. Thorkel skuis la
 
 kapon kaj diris, ke certe nenian pli bongustan li povas regali nun,
 
@@ -8136,9 +7756,7 @@ ilia bivako, ĝis nur la riverbranĉoj dividis la du batalantarojn. Sed
 
 nun estis por li malfacile atingi la normanojn malantaŭ la rivero, kaj
 
-por ili lin atingi same malfacile. La fluso alvenis kaj plenigis la riverbranĉon ĝisrande; ne pli larĝa ĝi estis, ol ke eblis interŝanĝi ĵetlancojn kaj alvokojn, sed ŝajnis, ke ne pli ol tio povos okazi, kaj la ba-
-
-talantaroj atendante staris unu kontraŭ la alia en ludanta printempa
+por ili lin atingi same malfacile. La fluso alvenis kaj plenigis la riverbranĉon ĝisrande; ne pli larĝa ĝi estis, ol ke eblis interŝanĝi ĵetlancojn kaj alvokojn, sed ŝajnis, ke ne pli ol tio povos okazi, kaj la batalantaroj atendante staris unu kontraŭ la alia en ludanta printempa
 
 vetero.
 
@@ -8212,9 +7830,7 @@ normanoj tuj post la alveno rapide formaciiĝis laŭ la riverrando, ĉiu
 
 ŝipanaro aparte, kaj poste eligis batalvokojn kaj antaŭenkuris antaŭataj de siaj ŝipĉefuloj. Svarmoj da lancoj falis sur ilin kaj kaŭzis, ke multaj falis kaj restis kuŝantaj, sed la aliaj kuris antaŭen, ĝis ili staris ŝildon kontraŭ ŝildo kun la malamikoj. Nun ekestis forta lukto
 
-kun laŭta bruo; kaj dekstre kaj maldekstre la normanoj estis haltigitaj kaj puŝataj. Sed Thorkel Höge kaj tiuj du ŝipĉefuloj, kiuj es-
-
-tis al li plej proksimaj — Orm estis nun el ili, kaj la alia estis Faravid Svensson, fama ĉefulo el Selando, kiun reĝo Harald juĝis senprotek-ta en tuta Danlando, kaj kiu estis kun Styrbjörn apud Fyris — iris
+kun laŭta bruo; kaj dekstre kaj maldekstre la normanoj estis haltigitaj kaj puŝataj. Sed Thorkel Höge kaj tiuj du ŝipĉefuloj, kiuj estis al li plej proksimaj — Orm estis nun el ili, kaj la alia estis Faravid Svensson, fama ĉefulo el Selando, kiun reĝo Harald juĝis senprotek-ta en tuta Danlando, kaj kiu estis kun Styrbjörn apud Fyris — iris
 
 kontraŭ la ŝirmilaron de Byrhtnoth mem kaj ĝin rompis. Thorkel
 
@@ -8249,9 +7865,7 @@ Ili plubatalis, ĝis ĉiuj tie kuŝis, kune kun multaj kontraŭuloj,
 
 ĉirkaŭ la korpo de sia mastro. Ilia kuraĝo estis tre laŭdata inter la
 
-normanoj; sed tiu batalo ĉe Maeldun, tri semajnojn antaŭ pentekosto en tiu jaro 991, estis granda malvenko por reĝo Ethelred kaj fa-
-
-tala por lia regno; kaj vaste ĉirkaŭe la lando nun estis malfermita
+normanoj; sed tiu batalo ĉe Maeldun, tri semajnojn antaŭ pentekosto en tiu jaro 991, estis granda malvenko por reĝo Ethelred kaj fatala por lia regno; kaj vaste ĉirkaŭe la lando nun estis malfermita
 
 por la penetro de la fremduloj.
 
@@ -8308,9 +7922,7 @@ cedos antaŭ tiu vido. Iuj akordis kun li, ĉar lia reputacio pro saĝo
 
 estis granda; sed Gudmund kaj Thorkel opiniis tion tro malnobla kaj
 
-ne volis aprobi. Prefere, diris Thorkel, ili provu ruzon: li havas bonan konon pri pastroj kaj scias kiel konduti kontraŭ ili por ilin de-
-
-vigi al sia volo.
+ne volis aprobi. Prefere, diris Thorkel, ili provu ruzon: li havas bonan konon pri pastroj kaj scias kiel konduti kontraŭ ili por ilin devigi al sia volo.
 
 Li malfiksigis grandan krucon, kiu sin trovis super la altaro en
 
@@ -8351,9 +7963,7 @@ gardante la bivakon; kaj li volis, ke kurackapablaj homoj venu kaj
 
 prizorgu lian vundon. Ankaŭ Orm alpaŝis lin ĉe la fajro, kie li sidis
 
-trinkante varman bieron kun pendanta rompita brako; multaj palpis la brakon, sed neniu povis kompreni, kiel oni prefere ĝin splin-
-
-tu.
+trinkante varman bieron kun pendanta rompita brako; multaj palpis la brakon, sed neniu povis kompreni, kiel oni prefere ĝin splintu.
 
 Thorkel malbele mienis pro la palpado kaj diris, ke nun ili ĉesigu la kuracajn artifikojn kaj anstataŭe vindu kaj apogu lian brakon
 
@@ -8380,9 +7990,7 @@ pli da aferoj ol la plimulto kaj sukcesis en ĉio. Sed post kiam mi revenis de l
 
 ĉenon, mian fianĉinon kaj tiun viron, kun kiu mi min sentis plej
 
-komforta; kaj en bataloj nun estas tiel, ke tuj kiam mi eltiras la glavon, trafas min damaĝo. Kaj kiam mi konsilas elfumi preĝejan tu-
-
-ron, eĉ ne tio estas sukcesa.
+komforta; kaj en bataloj nun estas tiel, ke tuj kiam mi eltiras la glavon, trafas min damaĝo. Kaj kiam mi konsilas elfumi preĝejan turon, eĉ ne tio estas sukcesa.
 
 Thorkel tenis la opinion, ke li vidis virojn pli fatalfrapitajn ol
 
@@ -8433,9 +8041,7 @@ Meze en la sama tago Gudmund revenis de ekspedicio en la landon.
 
 Li estis altkreska kaj gajhumora viro kun vizaĝo stria de cikatroj
 
-kaŭzitaj de ungoj de urso; ebria kaj babilema li nun enrajdis la bivakon kun kara skarlata mantelo pendanta de la ŝultroj kaj du pe-
-
-zaj arĝentaj zonoj ĉirkaŭ la talio kaj larĝa rideto en sia flava barbo.
+kaŭzitaj de ungoj de urso; ebria kaj babilema li nun enrajdis la bivakon kun kara skarlata mantelo pendanta de la ŝultroj kaj du pezaj arĝentaj zonoj ĉirkaŭ la talio kaj larĝa rideto en sia flava barbo.
 
 Tio ĉi, li kriis tuj kiam li vidis Thorkel, estas lando laŭ lia ŝato kaj gusto kun riĉaĵoj superantaj ĉian komprenon; kaj dum ĉiuj vivota-goj li dankos al Thorkel, ke tiu lin logis tien. Naŭ vilaĝojn kaj unu
 
@@ -8497,9 +8103,7 @@ nomis episkopo de la tombo de Sankta Edmund, ekparolis antaŭ
 
 Thorkel kaj Gudmund kaj aliaj, kiuj alvenis por aŭskulti. Li diris, ke
 
-la tempoj estas malbonaj kaj ke estas malĝojo por Kristo kaj lia eklezio, ke la homoj ne komprenas vivi pace unuj kun la aliaj en tolere-
-
-mo kaj amo. Tamen estas nun ĉi tie en Anglolando tiel prospere, ke
+la tempoj estas malbonaj kaj ke estas malĝojo por Kristo kaj lia eklezio, ke la homoj ne komprenas vivi pace unuj kun la aliaj en toleremo kaj amo. Tamen estas nun ĉi tie en Anglolando tiel prospere, ke
 
 la lando havas reĝon, kiu plenkore amas la pacon malgraŭ sia granda potenco kaj tiuj legioj da batalantoj, kiujn li povus kunvoki, kaj
 
@@ -8618,9 +8222,7 @@ urbo, kie nun restis nur kelkaj vunditoj de liaj ŝipanoj kaj du tri maljunulino
 Estis tre videble, ke la malgranda pastro estis malsatega; sed
 
 
-kiam viando kaj biero staris antaŭ li, li dum kelka tempo sidis senmova antaŭ plado kaj kruĉo kaj rigardis kun indigna mieno la nu-
-
-traĵon. Post tio li suspiris kaj ion murmuris por si mem kaj signis
+kiam viando kaj biero staris antaŭ li, li dum kelka tempo sidis senmova antaŭ plado kaj kruĉo kaj rigardis kun indigna mieno la nutraĵon. Post tio li suspiris kaj ion murmuris por si mem kaj signis
 
 krucon super la nutraĵo kaj komencis avide manĝi. Orm plenigis
 
@@ -8630,9 +8232,7 @@ La bongusta biero ne kapablis mildigi lian mienon, kaj nenia favoro koloris lian
 
 de Orm, kaj baldaŭ li parolis kun fervoro.
 
-Li sin forsavis el Danlando kun episkopo Poppo, kiam la malica kaj nekristana reĝo Sven proksimiĝis al Jellinge por pereigi ĉiu-
-
-jn servantojn de Dio tie; kaj la episkopo sidis malforta kaj kaduka ĉe
+Li sin forsavis el Danlando kun episkopo Poppo, kiam la malica kaj nekristana reĝo Sven proksimiĝis al Jellinge por pereigi ĉiujn servantojn de Dio tie; kaj la episkopo sidis malforta kaj kaduka ĉe
 
 la abato de Westminster kaj funebris sian vanigitan laboron inter la
 
@@ -8646,9 +8246,7 @@ kruco kaj sufero de Kristo laŭte proklami antaŭ kiu ajn volanta lin
 
 aŭskulti, eĉ se tiu estus la ĉefepiskopo mem de Bremeno.
 
-Kun fulmaj okuloj li malplenigis sian kruĉon kaj ŝmacis kaj diris, ke biero pli utilas ol viando por tiu, kiu longe malsatis. Orm en-
-
-verŝis pli al li, kaj li daŭrigis sian rakonton.
+Kun fulmaj okuloj li malplenigis sian kruĉon kaj ŝmacis kaj diris, ke biero pli utilas ol viando por tiu, kiu longe malsatis. Orm enverŝis pli al li, kaj li daŭrigis sian rakonton.
 
 Kiam episkopo Poppo aŭdis, ke danaj vikingoj alteriĝis sur la
 
@@ -8714,13 +8312,9 @@ denove eksidis.
 
 —Estas mi, al kiu ŝi sin edzinigos, li diris kviete. Kie ŝi estas?
 
-Sed al tiu demando Orm ricevis nenian respondon en tiu vespero; ĉar frato Willibald malrapide mallevis la kapon kaj ĝin apo-
+Sed al tiu demando Orm ricevis nenian respondon en tiu vespero; ĉar frato Willibald malrapide mallevis la kapon kaj ĝin apogante sur siaj brakoj ekdormis. Orm klopodis lin veki, sed tio ne
 
-gante sur siaj brakoj ekdormis. Orm klopodis lin veki, sed tio ne
-
-naskis sukceson, kaj fine li lin portis al la dormobenko kaj lin metis tie kaj lvris. Kun miro li rimarkis, ke li ŝatas tiun malgran-
-
-dan kolereman pastron; sed sidante dum longa tempo sola ĉe sia
+naskis sukceson, kaj fine li lin portis al la dormobenko kaj lin metis tie kaj lvris. Kun miro li rimarkis, ke li ŝatas tiun malgrandan kolereman pastron; sed sidante dum longa tempo sola ĉe sia
 
 biero en dormemo, lia malpacienco kreskis tro, kaj li alpaŝis la benkon kaj forte skuis la dormanton.
 
@@ -8744,10 +8338,7 @@ Ylva ekpensadis pri vojaĝo norden al sia fratino Gunhild, kiu estas
 
 edzino de la dana jarlo Palling en Northumberland. La episkopo ne
 
-volis, ke ŝi entreprenu tian danĝeran vojaĝon, sed preferis, ke ŝi edziniĝu al altrangulo en la lando, kiun elekti li povus helpi. Sed aŭ-
-
-
-dante tian parolon ŝi paliĝis pro kolero kaj ekinsultis kiun ajn, eĉ la
+volis, ke ŝi entreprenu tian danĝeran vojaĝon, sed preferis, ke ŝi edziniĝu al altrangulo en la lando, kiun elekti li povus helpi. Sed aŭdante tian parolon ŝi paliĝis pro kolero kaj ekinsultis kiun ajn, eĉ la
 
 episkopon mem.
 
@@ -8828,9 +8419,7 @@ Hejme ĉirkaŭ Bråviken multaj diras, ke apenaŭ aliaj ilin superas ol
 
 ostrogotoj; kaj estus bone, se ni povus elprovi la aferon. Kaj inter la
 
-miaj estas berserkoj de Åland, kiuj komencas diri, ke ĉi tiu ekspedicio donas al ili bonan predon kaj plej bonan bieron, sed nur mal-
-
-multan batalon; kaj tio estas por ili nekutima, ili diras.
+miaj estas berserkoj de Åland, kiuj komencas diri, ke ĉi tiu ekspedicio donas al ili bonan predon kaj plej bonan bieron, sed nur malmultan batalon; kaj tio estas por ili nekutima, ili diras.
 
 Thorkel diris, ke li estis kun norvegoj kaj ne maldeziras ilin renkonti denove, se nur lia brako estos taŭga; ĉar jen estas akirebla kaj
 
@@ -8846,9 +8435,7 @@ larĝaj randaĵoj, kiam li ne sin trovis en batalo, ĉar la helmo lin frotvundis
 
 saĝo, rimarkeblas tio nun. Vin, Thorkel kaj Gudmund, la piulo povas forlogi per sia ruzo, sed ne min; ĉar mi estas saĝa samkiel li. Por
 
-li kaj lia reĝo estus bone, se ili povus bataligi nntraŭ la norvego kaj ni nin pereigus reciproke; tiel li sin liberigus de ni kaj ne be-
-
-zonus malŝpari arĝenton por la restintoj. Sed tiel ne okazos, se mi
+li kaj lia reĝo estus bone, se ili povus bataligi nntraŭ la norvego kaj ni nin pereigus reciproke; tiel li sin liberigus de ni kaj ne bezonus malŝpari arĝenton por la restintoj. Sed tiel ne okazos, se mi
 
 rajtos decidi.
 
@@ -8912,9 +8499,7 @@ via malamo al ni normanoj, kaj mi neniam ekscius ŝian respondon.
 
 Kaj tial mi nun sidas ne sciante kion fari, tiel ke manĝemo kaj dormemo svenas.
 
-—ĉu vi intencas min reteni kiel kaptito tie ĉi? demandis indigne frato Willibald. Tamen oni ofte diras ĉe vi, ke via fidelo al prome-
-
-soj estas tiel granda kiel via vireca kuraĝo; kaj ĉiuj ni, kiuj estis en la turo, ricevis promeson iri kien ajn ni volas. Sed tion vi eble forgesis?
+—ĉu vi intencas min reteni kiel kaptito tie ĉi? demandis indigne frato Willibald. Tamen oni ofte diras ĉe vi, ke via fidelo al promesoj estas tiel granda kiel via vireca kuraĝo; kaj ĉiuj ni, kiuj estis en la turo, ricevis promeson iri kien ajn ni volas. Sed tion vi eble forgesis?
 
 Orm malĝoje rigardis antaŭen kaj diris, ke li ne facile forgesas
 
@@ -8953,9 +8538,7 @@ Willibald, kaj estas ĝi, kiu donas tian firmecon al via inklino.
 
 —Unu fojon ŝi donis al mi por trinki, diris Orm, kaj neniam plu;
 
-kaj tio okazis, kiam mi la unuan fojon ŝin vidis kaj ĝi estis viandbrogaĵo. Sed preskaŭ nenion el ĝi mi glutis, ĉar ŝi koleriĝis kaj forĵe-
-
-tis de si kruĉon kaj brogaĵon. Kaj vi mem ordonis, ke tiu brogaĵo estu
+kaj tio okazis, kiam mi la unuan fojon ŝin vidis kaj ĝi estis viandbrogaĵo. Sed preskaŭ nenion el ĝi mi glutis, ĉar ŝi koleriĝis kaj forĵetis de si kruĉon kaj brogaĵon. Kaj vi mem ordonis, ke tiu brogaĵo estu
 
 kuirita por mi.
 
@@ -8989,9 +8572,7 @@ vi ne povas.
 
 aŭskultas, kiam mi plendas pro bagateloj, pri kiuj li opinias, ke mi
 
-ilin eltenu; kaj mi mem vidis la sanktan piulon episkopo Poppo, kiam ni fuĝis trans la maro, fervore alvoki kaj Dion kaj Sanktan Pet-
-
-ron por ricevi helpon kontraŭ sia marmalsano sen resulto. Sed kiam
+ilin eltenu; kaj mi mem vidis la sanktan piulon episkopo Poppo, kiam ni fuĝis trans la maro, fervore alvoki kaj Dion kaj Sanktan Petron por ricevi helpon kontraŭ sia marmalsano sen resulto. Sed kiam
 
 mi estis kun la aliaj en la turo tie ĉi, kaj nin minacis malsato kaj soifo kaj glavoj de paganoj, kaj ni alvokis Dion en nia krizo, tiam Li nin
 
@@ -9048,17 +8629,13 @@ profeton du fojojn tage, kaj kelkfoje tri. Kaj tiujn preĝojn mi ankoraŭ scias,
 
 Frato Willibald etendis la brakojn supren pro teruro.
 
-—En la nomo de Dio Patro, kaj de la Filo, kaj de la Sankta Spirito! li kriis. Nin gardu de la agoj de la diablo kaj la ruzaĵoj de Mu-
-
-ąmmad, la malbenito. Via stato estas pli terura ol tiu de iu alia, ĉar
+—En la nomo de Dio Patro, kaj de la Filo, kaj de la Sankta Spirito! li kriis. Nin gardu de la agoj de la diablo kaj la ruzaĵoj de Muąmmad, la malbenito. Via stato estas pli terura ol tiu de iu alia, ĉar
 
 aŭskulti Muąmmad estas pli terura ol ĉio. ĉu vi ankoraŭ estas kaptita de liaj instruoj.
 
 —Mi tenis min je ili dum mi estis ĉe Almansur, ĉar li ordonis
 
-tion, diris Orm; ĉar li estis viro, kiun kontraŭdiri ne estis konsilinde. De tiam mi nenian Dion havas, kaj eble tial malbonoj min tra-
-
-fis.
+tion, diris Orm; ĉar li estis viro, kiun kontraŭdiri ne estis konsilinde. De tiam mi nenian Dion havas, kaj eble tial malbonoj min trafis.
 
 —Estas rimarkinde, ke episkopo Poppo ne eksciis tion, kiam vi
 
@@ -9082,9 +8659,7 @@ Nun Orm faris demandojn pri la diablo, kaj frato Willibald lin
 
 fervore instruis pri tiu.
 
-—ŝajnas, ke mia stato estas tiu, diris Orm, ke mi nesciante incitis la diablon per tio, ke mi ne plu tenas min al Allah kaj la Profe-
-
-to; kaj el tio devenas miaj misfortunoj.
+—ŝajnas, ke mia stato estas tiu, diris Orm, ke mi nesciante incitis la diablon per tio, ke mi ne plu tenas min al Allah kaj la Profeto; kaj el tio devenas miaj misfortunoj.
 
 —Tiel estas, diris la malgranda pastro; kaj estas bone por vi, ke
 
@@ -9159,9 +8734,7 @@ tempo la ludistoj de la episkopo ludis antaŭ li tiel bele, ke larmoj
 
 ruliĝis al li sur la barbon. Post tio la episkopo komencis persvadi lin
 
-kun sia plej milda voĉo kaj per vortoj, kiujn li zorgeme elektis. Gudmund aŭskultis kaj kapjesis kaj rekonis, ke multo estas ĉe la krist-
-
-anoj, kion li ŝatas.
+kun sia plej milda voĉo kaj per vortoj, kiujn li zorgeme elektis. Gudmund aŭskultis kaj kapjesis kaj rekonis, ke multo estas ĉe la kristanoj, kion li ŝatas.
 
 —Vi estas bona homo, li diris al la episkopo; vi estas gastama kaj
 
@@ -9181,17 +8754,13 @@ El sub sia kamizolo li elprenis la malgrandan oran krucon kaj
 
 ĝin tenis antaŭ la episkopo.
 
-—in mi trovis en domo de riĉulo; al du viroj ĝi kaŭzis vivperdon, kaj pli belan ludilon mi neniam vidis. Mi ĝin donos al mia fi-
-
-leto, kiam mi revenos hejmen. Folke li nomiĝas, kaj la virinoj lin
+—in mi trovis en domo de riĉulo; al du viroj ĝi kaŭzis vivperdon, kaj pli belan ludilon mi neniam vidis. Mi ĝin donos al mia fileto, kiam mi revenos hejmen. Folke li nomiĝas, kaj la virinoj lin
 
 nomas Filbyter. Li estas kuraĝa bravuleto kaj tre alte taksas arĝenton kaj oron kaj kion li prenas, tion li firme tenas. Kontraŭ ĉi tiu
 
 kruco li etendos ambaŭ siajn manojn. Kaj se vi povas enmeti bonŝancon en ĝin estas bone; ĉar mi volas, ke li estu riĉa kaj potenca,
 
-tiel ke li povos sidi honorata hejme en la bieno kaj vidi siajn rikoltaĵojn prosperi kaj siajn brutojn grasaj kaj ne bezonos sin ŝovi tien-
-
-reen sur la maro por akiri sian panon kaj mistraktiĝi inter fremduloj
+tiel ke li povos sidi honorata hejme en la bieno kaj vidi siajn rikoltaĵojn prosperi kaj siajn brutojn grasaj kaj ne bezonos sin ŝovi tienreen sur la maro por akiri sian panon kaj mistraktiĝi inter fremduloj
 
 kaj ties armiloj.
 
@@ -9262,9 +8831,7 @@ frato Willibald, kiun li firme tenis je la brako, kaj kun du pordogardistoj, kiu
 
 ĝenata.
 
-—Sankta episkopo, li diris, mi estas Orm, filo de Toste, de Kullen en Skanio, unu el la ŝipĉefuloj de Thorkel Höge. Mi volas bapt-
-
-iĝi kaj akompani vin al Londono.
+—Sankta episkopo, li diris, mi estas Orm, filo de Toste, de Kullen en Skanio, unu el la ŝipĉefuloj de Thorkel Höge. Mi volas baptiĝi kaj akompani vin al Londono.
 
 La episkopo surprizite lin algapis, kaj komence aspektis kvazaŭ
 
@@ -9280,9 +8847,7 @@ Frato Willibald petis la episkopon pardoni, ke li partoprenas en
 
 tiu entrudo; ĝi ne okazis pro lia propra volo, sed pro tio, ke li estis
 
-devigita de barbara forto kaj furiozo kaj trenata preter la pordogardistoj malgraŭ tio, ke li aŭdis, ke grava kaj privata konversacio daŭ-
-
-ras.
+devigita de barbara forto kaj furiozo kaj trenata preter la pordogardistoj malgraŭ tio, ke li aŭdis, ke grava kaj privata konversacio daŭras.
 
 La episkopo amike petis lin ne pensi pri tio. Li montris al Gudmund, kiu nun, helpite de unu lasta kruĉeto da spicvino, sidante
 
@@ -9380,9 +8945,7 @@ donaco.
 
 heredaĵon en ĉi tiu lando; li donis kvin bovojn kaj unu barelon da
 
-biero kaj dudek funtojn da vakso al la eklezio. Sed en antikvaj skriboj oni povas legi pri viroj altrangaj, kiuj donis dek markojn da ar-
-
-ĝento, kaj krom tio konstruigis preĝejon; sed tiam ili lasis sin bapti
+biero kaj dudek funtojn da vakso al la eklezio. Sed en antikvaj skriboj oni povas legi pri viroj altrangaj, kiuj donis dek markojn da arĝento, kaj krom tio konstruigis preĝejon; sed tiam ili lasis sin bapti
 
 kun sia tuta domanaro.
 
@@ -9427,9 +8990,7 @@ la episkopo kaj reiris al sia loĝejo kun frato Willibald. Antaŭ la episkopo ti
 
 —Kio kaŭzas al vi tian plezuron? demandis Orm.
 
-—Multon vi faras por meti la manojn sur la filinon de reĝo Harald, respondis la malgranda pastro. Kaj ŝajnas al mi, ke vi tion bo-
-
-ne faras.
+—Multon vi faras por meti la manojn sur la filinon de reĝo Harald, respondis la malgranda pastro. Kaj ŝajnas al mi, ke vi tion bone faras.
 
 —Se ĉio iros bone, ne mankos al vi rekompenco, diris Orm; ĉar
 
@@ -9443,9 +9004,7 @@ kelka tempo malgraŭ tio, ke li grumblis pro la ĝeno.
 
 se vi lasos vin bapti.
 
-Je tio Gudmund tuj plene vekiĝis; kaj post kelka tempo ili akordiĝis pri kvardek kvin markoj plus unu funto da spicaĵoj de tiu spe-
-
-co, kiun la episkopo havis en sia vino.
+Je tio Gudmund tuj plene vekiĝis; kaj post kelka tempo ili akordiĝis pri kvardek kvin markoj plus unu funto da spicaĵoj de tiu speco, kiun la episkopo havis en sia vino.
 
 3.
 
@@ -9462,17 +9021,13 @@ partopreni kaj vidi la pesadon de la arĝento de la reĝo, tiel ke ĉio
 
 okazu ĝuste kaj juste.
 
-Al Thorkel tio ŝajnis konvena kaj li diris, ke volonte li mem partoprenus, se lia brako estus pli funkcianta. Sed Jostein diris, ke sufi-
-
-ĉas, ke unu el la tri gvidantoj foriras; ĉar tio ĉiam povas logi la malamikon ataki, kaj ili ne devas malfortigi sin en la bivako, antaŭ ol la
+Al Thorkel tio ŝajnis konvena kaj li diris, ke volonte li mem partoprenus, se lia brako estus pli funkcianta. Sed Jostein diris, ke sufiĉas, ke unu el la tri gvidantoj foriras; ĉar tio ĉiam povas logi la malamikon ataki, kaj ili ne devas malfortigi sin en la bivako, antaŭ ol la
 
 arĝento estas en iliaj manoj.
 
 Pro la bela vetero la episkopoj ne kontraŭis veturi marvoje, se
 
-ili nur povus sin senti sekuraj kontraŭ marrabistoj; kaj fine oni decidis, ke Gudmund kaj Orm, ĉiu el ili kun sia ŝipo, velu al Westmin-
-
-ster kun la episkopoj. Tie ili agu diligente por rapidigi la arĝentotransdonon; kaj se la reĝo sin trovas tie, ili lin danku pro la donaco
+ili nur povus sin senti sekuraj kontraŭ marrabistoj; kaj fine oni decidis, ke Gudmund kaj Orm, ĉiu el ili kun sia ŝipo, velu al Westminster kun la episkopoj. Tie ili agu diligente por rapidigi la arĝentotransdonon; kaj se la reĝo sin trovas tie, ili lin danku pro la donaco
 
 kaj diru, ke ili intencas denove rabadi, pli ol antaŭe, se ĝi prokrastiĝos.
 
@@ -9513,9 +9068,7 @@ similajn aferojn. Post tio neniu kontraŭdiris.
 
 —Mi ja scias, ke inter vi troviĝas homoj, kiuj estis baptitaj jam
 
-hejme en Skanio, daŭrigis Orm, kaj kiuj eble ricevis ĉemizon aŭ kamizolon pro la ĝeno aŭ malgrandan kruceton, kiun pendigi per ru-
-
-bando ĉirkaŭ la kolo; kaj okazas, ke oni aŭdas tiajn homojn diri, ke
+hejme en Skanio, daŭrigis Orm, kaj kiuj eble ricevis ĉemizon aŭ kamizolon pro la ĝeno aŭ malgrandan kruceton, kiun pendigi per rubando ĉirkaŭ la kolo; kaj okazas, ke oni aŭdas tiajn homojn diri, ke
 
 ne estas rimarkebla granda utilo de la bapto. Sed tiuj baptoj estis
 
@@ -9546,9 +9099,7 @@ Gudmund kaj Orm dividis inter si la piulojn, tiel ke la pli maljuna episkopo kun
 
 kaj la episkopo de Londono suriris tiun de Orm; lin akompanis ankaŭ frato Willibald. La episkopoj benis la ŝipojn kaj eldiris preĝojn
 
-por bona vojaĝo kaj starigis siajn standardojn; kaj poste la ŝipoj elhaveniĝis kaj ricevis favoran venton kaj belan veteron, tiel ke la ŝi-
-
-panoj kun kreskanta respekto rigardis la episkopojn, kaj ili sin direktis en la riveron Tamizo kun la fluso. Tie ili tranoktis malantaŭ la
+por bona vojaĝo kaj starigis siajn standardojn; kaj poste la ŝipoj elhaveniĝis kaj ricevis favoran venton kaj belan veteron, tiel ke la ŝipanoj kun kreskanta respekto rigardis la episkopojn, kaj ili sin direktis en la riveron Tamizo kun la fluso. Tie ili tranoktis malantaŭ la
 
 riverbuŝo; kaj en la posta mateno, en hela sunleviĝo, ili komencis
 
@@ -9595,9 +9146,7 @@ al Rapp, ke tiu aldirektu kaj alflankiĝu al la plej proksima ŝipo, el kiu plej
 
 portis siajn ornatojn, kaj levinte siajn bastonojn ili kriis al ĉiuj, ke oni sin tenu kvietaj. Orm kontraŭvole obeis, kaj ankaŭ Gudmund opiniis, ke tio estas malfacile eltenebla. Nun la episkopoj ekparolis aŭtoritate al siaj samlandanoj, tiel ke tiuj baldaŭ ekkomprenis, ke la
 
-sanktuloj vere estas ekleziuloj kaj ne kaptitoj aŭ trompvestitaj rabistoj. La ŝipoj nun estis tralasitaj, kaj nenio okazis krom akra kve-
-
-relo inter la ŝipanaroj, kiam ili preterremis.
+sanktuloj vere estas ekleziuloj kaj ne kaptitoj aŭ trompvestitaj rabistoj. La ŝipoj nun estis tralasitaj, kaj nenio okazis krom akra kverelo inter la ŝipanaroj, kiam ili preterremis.
 
 Orm staris kun lanco en la mano kaj rigardis la gardoŝipojn ankoraŭ pala pro kolero.
 
@@ -9623,9 +9172,7 @@ urbo estis tiel granda, ke oni de la rivero ne povis vidi ĝian limon;
 
 kaj la pastroj diris, ke laŭ la opinio de la instruituloj pli ol tridek mil homoj vivas en tiu urbo. Multaj el la ŝipanoj ne facile povis kompreni, kiel ĉiuj homoj povas trovi per kio sin vivteni en tia homdenso,
 
-sen kampoj kaj sen bovinoj. Sed la saĝuloj povis rakonti, ke tiaj urboloĝantoj estas malicaj kaj trompemaj homoj, kiuj kapablas trom-
-
-pe akiri abundan vivtenon de honestaj kamparanoj, sed mem evitante iam ajn preni en la mano plugilon aŭ klabon por ĉeni bovinon.
+sen kampoj kaj sen bovinoj. Sed la saĝuloj povis rakonti, ke tiaj urboloĝantoj estas malicaj kaj trompemaj homoj, kiuj kapablas trompe akiri abundan vivtenon de honestaj kamparanoj, sed mem evitante iam ajn preni en la mano plugilon aŭ klabon por ĉeni bovinon.
 
 Tial estas bone, diris la saĝuloj, ke aŭdacaj marveturantoj de tempo al tempo vizitas tiajn homojn kaj forprenas de ili tion, kion ili
 
@@ -9639,17 +9186,13 @@ Sed Orm kaj Rapp la Unuokula diris, ke ili vidis urbojn pli grandajn kaj ke tiu 
 
 Ili nun alvenis la grandan ponton konstruitan de grandegaj
 
-trunkoj, kaj sub kiu la plej grandaj ŝipoj povis esti remataj kun mallevita masto. Tie multaj homoj ekvidinte ilin alkuris, kaj multaj ar-
-
-mitaj viroj, kiuj laŭte kriadis pri paganoj kaj diabloj; sed ili ĉiuj ekju-bilis aŭdinte sian episkopon per laŭta voĉo krii, ke ĉio statas bone
+trunkoj, kaj sub kiu la plej grandaj ŝipoj povis esti remataj kun mallevita masto. Tie multaj homoj ekvidinte ilin alkuris, kaj multaj armitaj viroj, kiuj laŭte kriadis pri paganoj kaj diabloj; sed ili ĉiuj ekju-bilis aŭdinte sian episkopon per laŭta voĉo krii, ke ĉio statas bone
 
 kaj ke akordo pri paco estis akirita kun la alvenintoj de la maro. Kiam la ŝipoj proksimiĝis, homoj staris dense ĉie sur la ponto por ilin
 
 vidi de proksime; kaj kiam la ŝipanoj ekvidis kelkajn belajn junulinojn, ili fervore kriis al ili, ke ili kaptu la okazon kaj saltu en la ŝipojn; ĉar jen sin proponas edziniĝoj favoraj, arĝento kaj gajeco kaj
 
-bravaj viroj, kaj abundas pastroj, kiuj povas ilin beni tuj en plej bonkvalita kristana maniero. Kaj iuj el la junulinoj gaje ridetis kaj re-
-
-spondis, ke ili tre inklinus provi, sed ke la alteco por salto estas troa; post tio ilin tuj kaptis je la haroj seriozaj parencoj, kiuj al ili promesis vipadon sur nuda haŭto pro tia lasciva klaĉado kun paganoj.
+bravaj viroj, kaj abundas pastroj, kiuj povas ilin beni tuj en plej bonkvalita kristana maniero. Kaj iuj el la junulinoj gaje ridetis kaj respondis, ke ili tre inklinus provi, sed ke la alteco por salto estas troa; post tio ilin tuj kaptis je la haroj seriozaj parencoj, kiuj al ili promesis vipadon sur nuda haŭto pro tia lasciva klaĉado kun paganoj.
 
 Frato Willibald skuis sian kapon kaj diris, ke nuntempe la junularo komencas degeneri ankaŭ ĉe la kristanoj. Kaj ankaŭ Rapp ĉe la
 
@@ -9660,9 +9203,7 @@ malgaje opiniis, ke virinoj ĉiam similas inter si senutile babilante.
 
 —Ili devus teni fermita la buŝon, li diris, kaj salti tuj laŭ admono.
 
-Ili nun proksimiĝis al Westminster kaj komencis vidi altajn turojn sin suprenetendi el sub la arboj. La episkopoj denove sin ves-
-
-tis en plena ornato; kaj la pastroj ilin akompanantaj post tio ekkantis malnovan himnon, kiun Sankta Columbanus kutimis kanti bap-
+Ili nun proksimiĝis al Westminster kaj komencis vidi altajn turojn sin suprenetendi el sub la arboj. La episkopoj denove sin vestis en plena ornato; kaj la pastroj ilin akompanantaj post tio ekkantis malnovan himnon, kiun Sankta Columbanus kutimis kanti bap-
 
 tante paganojn:
 
@@ -9891,9 +9432,7 @@ Sed estas vero, ke ĉe ŝi tiajn aferojn kaŭzas senpripenso pli ol malica volo.
 
 —ĉu ambaŭ mortis? demandis Orm.
 
-—Ili saniĝis malgraŭ tio, ke iliaj vundoj estis severaj, diris la episkopo. Mi mem asistis preĝante por ili. Mi tiam estis laca kaj mals-
-
-ana kaj peze sentis la ŝarĝon havi tian protektatinon kiel ŝi; mi multe
+—Ili saniĝis malgraŭ tio, ke iliaj vundoj estis severaj, diris la episkopo. Mi mem asistis preĝante por ili. Mi tiam estis laca kaj malsana kaj peze sentis la ŝarĝon havi tian protektatinon kiel ŝi; mi multe
 
 admonis ŝin kaj petis ŝin, ke ŝi sin edzinigu al iu el tiuj du pro tio, ke ili tiel fervore luktis pro ŝi kaj estas de altranga deveno. Mi diris al ŝi, ke mi pli kviete mortos, kiam ŝi estos edzino. Sed tiam ŝi fariĝis
 
@@ -9975,9 +9514,7 @@ feliĉe ridis al Orm trans la ŝultro de la episkopo.
 
 —Orm! ŝi diris. Mi vidis la ŝipojn veni kun viroj de hejmloke.
 
-Kaj en unu mi vidis ruĝan barbon apud la stiristo. Kaj tiam mi ekploris. ĉar aspektis kiel vi; kaj tamen ne povus esti vi. Kaj la olduli-
-
-naĉo ne volis ellasi min.
+Kaj en unu mi vidis ruĝan barbon apud la stiristo. Kaj tiam mi ekploris. ĉar aspektis kiel vi; kaj tamen ne povus esti vi. Kaj la oldulinaĉo ne volis ellasi min.
 
 ŝi metis la vizaĝon kontraŭ la brakon de la episkopo kaj skuiĝis
 
@@ -9999,9 +9536,7 @@ fremduloj, sed Dio estis bona kontraŭ vi. Nun eksidu ĉi tie surla
 
 benko, kaj vi ricevos varman vinon kun mielo. Willibald tujvenigos
 
-ĝin, kun multe da mielo; kaj belajn kandelojn ankaŭ. Kaj vi gustumos mirindajn nuksokernojn de la Sudlando, kiuj nomiĝas migda-
-
-loj kaj kiujn mi ricevis de mia frato la abato. Vi manĝu tiom, kiom
+ĝin, kun multe da mielo; kaj belajn kandelojn ankaŭ. Kaj vi gustumos mirindajn nuksokernojn de la Sudlando, kiuj nomiĝas migdaloj kaj kiujn mi ricevis de mia frato la abato. Vi manĝu tiom, kiom
 
 vi volas.
 
@@ -10017,9 +9552,7 @@ la sanktuloj povas sin trovi multaj same ĝojaj kiel mi nun.
 
 Brulantaj vakskandeloj estis enportitaj, tre belaj kaj tre lumaj;
 
-kaj frato Willibald venis kun la varma vino. Li ĝin verŝis en trinkpokalojn el verda vitro severvoĉe deklarante, ke ĝi devas trinkiĝi rap-
-
-ide, por ke oni povu ĝui ĝiajn plenajn forton kaj bonguston; kaj neniu kuraĝis malobei al li en tiaj aferoj.
+kaj frato Willibald venis kun la varma vino. Li ĝin verŝis en trinkpokalojn el verda vitro severvoĉe deklarante, ke ĝi devas trinkiĝi rapide, por ke oni povu ĝui ĝiajn plenajn forton kaj bonguston; kaj neniu kuraĝis malobei al li en tiaj aferoj.
 
 Orm diris:
 
@@ -10104,9 +9637,7 @@ Malpeziginte tiel la koron Ylva fariĝis eĉ pli feliĉa; kaj subite ŝi
 
 ĉirkaŭbrakis al la episkopo la kolon kaj enŝtopis migdalojn en lian
 
-buŝon kaj komencis petadi lin, ke li nun tuj diru benojn kaj ilin geedzigu. La episkopo pro teruriĝo misglutis migdalon kaj gestis for-
-
-puŝe per ambaŭ manoj.
+buŝon kaj komencis petadi lin, ke li nun tuj diru benojn kaj ilin geedzigu. La episkopo pro teruriĝo misglutis migdalon kaj gestis forpuŝe per ambaŭ manoj.
 
 —Mi opinias kiel ŝi, diris Orm. Dio mem helpis al nia rekuniĝo,
 
@@ -10131,9 +9662,7 @@ vere estas senhonto vidi junulinon tiel brula de deziro. ĉu vi lernis
 
 absolute neniom da hontemo?
 
-—Ne, respondis Ylva decidvoĉe. Mia patro instruis al mi multon, sed pri hontemo li malmulton sciis. Sed kiel mia deziro edzin-
-
-iĝi povas esti io malbona?
+—Ne, respondis Ylva decidvoĉe. Mia patro instruis al mi multon, sed pri hontemo li malmulton sciis. Sed kiel mia deziro edziniĝi povas esti io malbona?
 
 Orm elprenis el sia zono ses ormonerojn el tiuj, kiujn li portis
 
@@ -10186,9 +9715,7 @@ La episkopo nun sendis por venigi la abaton kaj du kanikojn,
 
 kaj ili volonte venis por lin helpi kaj por vidi la fremdan ĉefulon.
 
-Vestiĝinte per sia ornato la episkopo trempis la manon en konsekrita akvo kaj signis krucon sur Orm, sur lia frunto kaj brusto kaj ma-
-
-noj, dum li eldiris benojn.
+Vestiĝinte per sia ornato la episkopo trempis la manon en konsekrita akvo kaj signis krucon sur Orm, sur lia frunto kaj brusto kaj manoj, dum li eldiris benojn.
 
 —Mi jam kutimiĝas, diris Orm post la benado; ĉar tio ĉi ne estis tiel malfacila, kiel kiam la alia min aspergis per balailo.
 
@@ -10218,10 +9745,7 @@ certe ne abunde posedas. Sed se bezone, mi helpos al ŝi memori tiun
 
 ordonon.
 
-Kiam ĉio estis preta kaj ĉiuj deziris al ili bonan feliĉon kaj multajn infanojn, la episkopo komencis maltrankviligi sin pri ilia nup-
-
-
-tonokto. ĉar en la monaęjo io tia ne povus okazi, eĉ ne en ĝia gastigejo; kaj li sciis pri neniu loko en la urbo, kie ili povus loĝi.
+Kiam ĉio estis preta kaj ĉiuj deziris al ili bonan feliĉon kaj multajn infanojn, la episkopo komencis maltrankviligi sin pri ilia nuptonokto. ĉar en la monaęjo io tia ne povus okazi, eĉ ne en ĝia gastigejo; kaj li sciis pri neniu loko en la urbo, kie ili povus loĝi.
 
 —Mi iros kun Orm, diris senzorge Ylva. Kio taŭgas al li, tio taŭgas al mi.
 
@@ -10302,9 +9826,7 @@ pagita, reĝo Ethelred subite per granda forto frapis sian sceptron
 
 sur la brakapogilon de la trono, kaj ĉiuj en la halo skuiĝis.
 
-—Vidu, li diris al la ĉefepiskopo, kiu sidis apud li sur pli malalta seĝo: kvar muŝojn unufrape; kaj tamen tio ĉi estas malbona fra-
-
-pilo.
+—Vidu, li diris al la ĉefepiskopo, kiu sidis apud li sur pli malalta seĝo: kvar muŝojn unufrape; kaj tamen tio ĉi estas malbona frapilo.
 
 La ĉefepiskopo diris, ke li ne kredas, ke multaj reĝoj povas tion
 
@@ -10321,9 +9843,7 @@ kontraktiĝis. La ĉefepiskopo respondis, ke tio certe estas ŝarĝo, sed
 
 sendube la plej eble bona; kaj la reĝo kapjesis.
 
-—Kaj estas bona afero, diris la ĉefepiskopo, dolĉa por ĉiuj kristanoj kaj tre plaĉa por Dio, ke niaj piaj senditoj sukcesis varbi gran-
-
-dajn militĉefulojn kaj multajn virojn por Kristo; kaj pro tio ni ĉiuj
+—Kaj estas bona afero, diris la ĉefepiskopo, dolĉa por ĉiuj kristanoj kaj tre plaĉa por Dio, ke niaj piaj senditoj sukcesis varbi grandajn militĉefulojn kaj multajn virojn por Kristo; kaj pro tio ni ĉiuj
 
 ĝoju.
 
@@ -10353,9 +9873,7 @@ Reĝo Ethelred malheliĝis aŭdinte tion.
 
 manko. Sed mia frato, reĝo Hugo de Franklando, sendis al mi du
 
-ursojn, kiuj povas danci je granda amuziĝo, kaj ilin mi volonte montrus al vi. Sed nun statas tiel malbone, ke mia plej kompetenta ur-
-
-sodresisto eliris kun Byrhtnoth kaj malaperis en la batalo. Kaj ne
+ursojn, kiuj povas danci je granda amuziĝo, kaj ilin mi volonte montrus al vi. Sed nun statas tiel malbone, ke mia plej kompetenta ursodresisto eliris kun Byrhtnoth kaj malaperis en la batalo. Kaj ne
 
 
 malgrandan perdon mi per tio suferis; ĉar nun ili malmulte dancas
@@ -10370,9 +9888,7 @@ Reĝo Ethelred gratis al si la barbon kaj rigardis la ĉefepiskopon.
 
 —Estas granda sumo, diris la ĉefepiskopo, kaj eĉ ne la potenca
 
-reĝo Ethelred tenas tiom en siaj kestoj nun. Tial oni devas dissendi kolektantojn al ĉiuj partoj de la lando por kolekti kiom estas be-
-
-zonata. Tio povas daŭri du monatojn, eble tri.
+reĝo Ethelred tenas tiom en siaj kestoj nun. Tial oni devas dissendi kolektantojn al ĉiuj partoj de la lando por kolekti kiom estas bezonata. Tio povas daŭri du monatojn, eble tri.
 
 Gudmund skuis pro tio la kapon.
 
@@ -10386,9 +9902,7 @@ ke li tamen diros laŭ sia kapablo.
 
 —Ne estas bagatelo, li diris, atendigi la ĉefulojn kaj la ŝipanojn
 
-tiel longe je tio, kio estas promesita al ili. ĉar ili estas viroj kun ŝanĝiĝema humoro kaj malmulta pio, kaj povas okazi, ke ili baldaŭ sen-
-
-pacienciĝos sidante nenifaraj en atendo, havinte tian prosperon kaj
+tiel longe je tio, kio estas promesita al ili. ĉar ili estas viroj kun ŝanĝiĝema humoro kaj malmulta pio, kaj povas okazi, ke ili baldaŭ senpacienciĝos sidante nenifaraj en atendo, havinte tian prosperon kaj
 
 sciante, ke abunda rabotaĵo troviĝas ĉiudirekte. Tiu Gudmund, kiun vi jen vidas, estas milda kaj gaja dum ĉio marŝas laŭ lia volo; sed
 
@@ -10447,9 +9961,7 @@ rekompenci pro tio; kaj ricevinte la mian mi donos al vi kvin markojn.
 
 modesta malgraŭ via saĝo. Se vi estus ordinara ĉefuleto kun kvin aŭ
 
-ses ŝipoj, kaj sen granda famo, tiam vi povus doni al mi kvin markojn pro tia servo. Sed al persono tiel fama kiel vi, vaste trans la li-
-
-moj de Sveoregno, tio ne decas, kaj ankaŭ ne decas al mi ĝin akcepti.
+ses ŝipoj, kaj sen granda famo, tiam vi povus doni al mi kvin markojn pro tia servo. Sed al persono tiel fama kiel vi, vaste trans la limoj de Sveoregno, tio ne decas, kaj ankaŭ ne decas al mi ĝin akcepti.
 
 ĉar tio malpliigus vian reputacion.
 
@@ -10621,9 +10133,7 @@ al hordo de senokupaj viroj, kiuj kun lango ekster buŝo postkuras
 
 volas pace esti kun ŝi nun. Kaj tion ankaŭ ŝi volas.
 
-Gudmund rekonis, ke kiu ajn viro povus duonfreneziĝi nur rigardante al Ylva, eĉ dum nur mallonga tempo. Kaj post ĝusta pri-
-
-pensado, li diris, ankaŭ li mem preferus hejmenveli al Bråviken nun,
+Gudmund rekonis, ke kiu ajn viro povus duonfreneziĝi nur rigardante al Ylva, eĉ dum nur mallonga tempo. Kaj post ĝusta pripensado, li diris, ankaŭ li mem preferus hejmenveli al Bråviken nun,
 
 ĉar la abundo da arĝento en la ŝipo kaŭzas timan senton en li. Sed
 
@@ -10635,9 +10145,7 @@ ariĝas ĉirkaŭ iliaj riĉaĵoj kaj ebriiginte ilin serĉadas arĝenton en pan-
 
 ĝustatempe povas trovi miajn ŝipanojn.
 
-Ili iris adiaŭi reĝon Ethelred kaj la ĉefepiskopon kaj vidis la ursojn danci tre mirinde sur iliaj postaj piedoj. Poste ili blovigis kor-
-
-nojn, kaj la ŝipanoj eksidis ĉe la remiloj, kie multaj komence mallertadis pro laco kaj ebrio. Ili rapide moviĝis laŭ la direkto de la fluo, kaj ĉi tiun fojon la gardoŝipoj ne blokadis al ili la vojon malgraŭ tio, ke la ŝipanaroj transkriis multajn bonajn konsilojn. La nokton ili
+Ili iris adiaŭi reĝon Ethelred kaj la ĉefepiskopon kaj vidis la ursojn danci tre mirinde sur iliaj postaj piedoj. Poste ili blovigis kornojn, kaj la ŝipanoj eksidis ĉe la remiloj, kie multaj komence mallertadis pro laco kaj ebrio. Ili rapide moviĝis laŭ la direkto de la fluo, kaj ĉi tiun fojon la gardoŝipoj ne blokadis al ili la vojon malgraŭ tio, ke la ŝipanaroj transkriis multajn bonajn konsilojn. La nokton ili
 
 pasigis malantaŭ la riverbuŝo; kaj tie Gudmund kaj Orm disiris kaj
 
@@ -10645,17 +10153,13 @@ sin direktis ĉiu laŭ sia direkto.
 
 Ylva bone eltenis la ondadon; sed ŝi tamen deziris, ke la vojaĝo
 
-ne daŭru longe, ĉar estis por ŝi malvaste en la ŝipo. Orm ŝnsolis, dirante ke la vetero ordinare estas plejeble bona en ĉi tiu sezo-
-
-no kaj apenaŭ kaŭzos malfruon.
+ne daŭru longe, ĉar estis por ŝi malvaste en la ŝipo. Orm ŝnsolis, dirante ke la vetero ordinare estas plejeble bona en ĉi tiu sezono kaj apenaŭ kaŭzos malfruon.
 
 —Kaj cetere ni nur havas nian aferon sur la ŝtondeklivo apud
 
 Jellinge, li diris, kaj tio ne multe plilongigas la vojon.
 
-Ylva dubis, ĉu estas prudente preni la kolĉenon nun, kiam neniu scias kiel statas la aferoj en Jutlando kaj eĉ ne kiu sidas en Jel-
-
-linge. Sed Orm diris, ke li volas tion fari nun tuj.
+Ylva dubis, ĉu estas prudente preni la kolĉenon nun, kiam neniu scias kiel statas la aferoj en Jutlando kaj eĉ ne kiu sidas en Jellinge. Sed Orm diris, ke li volas tion fari nun tuj.
 
 Kaj kiu ajn okupas Jellinge nun, li diris, ĉu estas reĝo Sven aŭ
 
@@ -10787,9 +10291,7 @@ krio de kolero li malrektiĝis sur la ĉevalo kaj glitis sur la grundon.
 
 La aliaj en la akompano urĝiĝis zorgante pri reĝo Sven, kaj Orm
 
-kaj liaj ŝipanoj atingis la ŝipon, spiregantaj sed sen vundoj. Orm kriis al la remantoj, ke ili tuj ekiru, dum li kaj la aliaj elvadis kaj estis tirataj en la ŝipon; kaj ili jam formovis sin je kelka distanco, kiam raj-
-
-dantoj fariĝis videblaj sur la strando. Jam komenciĝis blovi denove
+kaj liaj ŝipanoj atingis la ŝipon, spiregantaj sed sen vundoj. Orm kriis al la remantoj, ke ili tuj ekiru, dum li kaj la aliaj elvadis kaj estis tirataj en la ŝipon; kaj ili jam formovis sin je kelka distanco, kiam rajdantoj fariĝis videblaj sur la strando. Jam komenciĝis blovi denove
 
 en la krepusko, kaj nun la vento blovis de ĝusta direkto, kaj ili rapide moviĝis for, pelataj kaj de remiloj kaj de velo.
 

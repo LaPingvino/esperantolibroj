@@ -86,9 +86,7 @@ Plurfoje oni diskutis ĉe ni pri kialoj, pro kiuj la intereso de fremdlando pri 
 
 kvankam ĝia nivelo ne estas malalta kaj la temoj ofte ĝenerale interesaj. Estis esprimitaj diversaj hipotezoj pri tio. Certe kialo la plej komprenebln estas, ke la grandaj nacioj ĝenerale
 
-ne havas intereson pri literaturaj eprimoj de la nacioj malgrandaj kaj mezaj. Sed krom tiu ĉi ĝenerala kialo estas supo-
-
-zata ekzisto de kelkaj specialaj kaŭzoj enestantaj en la karaktero de ĉe˛oslovaka literaturo mem. Estu tie ĉi diritaj la ĉefaj, pri kiuj oni iam parolis.
+ne havas intereson pri literaturaj eprimoj de la nacioj malgrandaj kaj mezaj. Sed krom tiu ĉi ĝenerala kialo estas supozata ekzisto de kelkaj specialaj kaŭzoj enestantaj en la karaktero de ĉe˛oslovaka literaturo mem. Estu tie ĉi diritaj la ĉefaj, pri kiuj oni iam parolis.
 
 La ĉe˛oslovaka literaturo atingis sian plej altan nivelon en
 
@@ -109,9 +107,7 @@ la nacia konscio, ideo nacia kaj nacionala tro enestas en ĝi,
 
 por povi veki resonon sufiĉe grandan inter la alinacianoj.
 
-Malbona organizo de lihro-komerco en ĉe˛oslovaka teritorio, malgranda entreprenemo de la eldonistoj, el kiuj rezul-
-
-tas nesufiĉa propagando de la valoraj verkoj.
+Malbona organizo de lihro-komerco en ĉe˛oslovaka teritorio, malgranda entreprenemo de la eldonistoj, el kiuj rezultas nesufiĉa propagando de la valoraj verkoj.
 
 ĉiun el tiuj argumentoj oni povas refuti: Eĉ la plej subtilajn aŭ sublimajn lirikaĵojn oni sukcesis traduki, la bona meznivelo devus ĝuste pro sia mezeco allogi vastan rondon legantan, ĉiuj literaturoj estas apogiloj en la nacia batalo por ekzisto, bona varo per si mem kreas bonan vendanton. Sed estu
 
@@ -162,9 +158,7 @@ poemoj estas en nia literaturo tre gravaj. Sed ĝuste pro tio ili bezonus specia
 
 Sur teritorio de nia ŝtato aperis kaj daŭre aperas multaj
 
-gravaj verkoj literaturaj ankaŭ en germana kaj hungara lingvoj. Precipe en Bohemio naskiĝis kaj en Praha verkis kaj ver-
-
-kas areto de tre eminentaj germanaj verkistoj. El tiu literaturo ni ne volis fari antologion, ĉar ĝiaj verkoj apartenas en literaturan sferon de koncernaj lingvoj.
+gravaj verkoj literaturaj ankaŭ en germana kaj hungara lingvoj. Precipe en Bohemio naskiĝis kaj en Praha verkis kaj verkas areto de tre eminentaj germanaj verkistoj. El tiu literaturo ni ne volis fari antologion, ĉar ĝiaj verkoj apartenas en literaturan sferon de koncernaj lingvoj.
 
 La traduko d.e tiu ĉi antologio estas laboro kolektiva. La
 
@@ -173,9 +167,7 @@ tekstojn de ni elektitajn tradukadis areto de laborantoj spertaj
 
 kaj bonvolaj. Preskaŭ ĉiuj tradukaĵoj estas tie ĉi presitaj unu-an fojon. Represitaj estas tre malmultaj, plejparte el ”La Progreso”. La tradukaĵojn ni redaktis, ĉar ni klopodis veni al unu-formeco de la traduka lingvaĵo.
 
-Kiel bildan ornamon de la libro ni ne uzis fotojn de verkistoj, sed reproduktaĵojn de ĉe˛oslovakaj pentristaj kaj skulp-
-
-tistaj verkoj. Sur finon de la libro ni metis informan artikolon pri ili.
+Kiel bildan ornamon de la libro ni ne uzis fotojn de verkistoj, sed reproduktaĵojn de ĉe˛oslovakaj pentristaj kaj skulptistaj verkoj. Sur finon de la libro ni metis informan artikolon pri ili.
 
 Al eldonisto de AELA ni esprimas nian sinceran dankon
 
@@ -280,17 +272,13 @@ konservis al ni la vojon de sia evoluo ekde la unuaj skribitaj dokumentoj de la 
 
 Lingvo ĉe˛oslovaka ni nomas aron da dialektoj, per kiuj
 
-parolas ĉe˛oj kaj slovakoj en sia teritorio en ĉe˛oslovaka respubliko t. e. en Bohemio, Moravi-Silezio, Slovakujo, de montaroj Ôumava (Böhmerwald), bohemia Stĝedohoĝí kaj Krko-
-
-noŝe (Riesengebirge) al sudoriento, ĝis trans la karpatajn Beskidojn al Vihorlat, kie ĝi najbaras kun la lingvaj teritorioj rusa kaj hungara. Krom tiu ĉi kontinua teritorio ekzistas lingvaj insuloj en fremdlando. La kontinua teritorio de la ĉe˛o-
+parolas ĉe˛oj kaj slovakoj en sia teritorio en ĉe˛oslovaka respubliko t. e. en Bohemio, Moravi-Silezio, Slovakujo, de montaroj Ôumava (Böhmerwald), bohemia Stĝedohoĝí kaj Krkonoŝe (Riesengebirge) al sudoriento, ĝis trans la karpatajn Beskidojn al Vihorlat, kie ĝi najbaras kun la lingvaj teritorioj rusa kaj hungara. Krom tiu ĉi kontinua teritorio ekzistas lingvaj insuloj en fremdlando. La kontinua teritorio de la ĉe˛o-
 
 slovaka lingvo estis iam pli ampleksa, ĉar ĝi najbaris norde
 
 senpere kun la luzaci- serba kaj sude kun la slovena lingvoj.
 
-Tiu ĉi kunligo estis interrompita per germana disvastiĝo orienten, kiu havis kiel sekvon la germanigon de slavoj en Alpo-
-
-regiono jam en la 8-a jarcento, kaj parte ankaŭ per la ekposedo de hungariaj ebenaĵoj fare de la hungaroj kaj per la hun-
+Tiu ĉi kunligo estis interrompita per germana disvastiĝo orienten, kiu havis kiel sekvon la germanigon de slavoj en Alporegiono jam en la 8-a jarcento, kaj parte ankaŭ per la ekposedo de hungariaj ebenaĵoj fare de la hungaroj kaj per la hun-
 
 garigo de la suda parto del’ slovakoj. ĉe˛oslovakaj kolonioj
 
@@ -304,9 +292,7 @@ Polujo, Bulgarujo; sed precipe estas ili en Ameriko (pli ol
 
 8oo.ooo). Laŭ la lasta popolsumigo en ĉe˛oslovakujo (I. XII.
 
-1930) oni kalkulis el la tuta nombro: 14.479.000 ĉe˛oslovakujaj ŝtatanoj 9.688.000 ĉe˛oslovakojn (t. e. 66,9%); se ni al-kalkulas al tio la proksimuman nombron de ĉehoj kaj slova-
-
-koj ekster limoj de nia patrujo (ĉirkaŭ 1,500.000), ni povas
+1930) oni kalkulis el la tuta nombro: 14.479.000 ĉe˛oslovakujaj ŝtatanoj 9.688.000 ĉe˛oslovakojn (t. e. 66,9%); se ni al-kalkulas al tio la proksimuman nombron de ĉehoj kaj slovakoj ekster limoj de nia patrujo (ĉirkaŭ 1,500.000), ni povas
 
 hodiaŭ taksi la nombron de slavoj parolantaj per la lingvo
 
@@ -316,13 +302,9 @@ Kiel la dialektoj de aliaj lingvaj tutoj, ankaŭ la dialektoj
 
 ĉe˛oslovakaj ne estas komplete identaj. Alimaniere parolas
 
-simpla Prahaano, alimaniere ĉe˛o el ˘odujo (ĉe sudokcidenta limo de Bohemio) aŭ el la regiono sub la montaro Krko-
+simpla Prahaano, alimaniere ĉe˛o el ˘odujo (ĉe sudokcidenta limo de Bohemio) aŭ el la regiono sub la montaro Krkonoŝe, alimaniere Moraviano el la centra tipa regiono Haná,
 
-noŝe, alimaniere Moraviano el la centra tipa regiono Haná,
-
-alimaniere slovako el la apud-morava aŭ apud-danuba ebenaĵo en la ĉirkaŭaĵo de Bratislava, alimaniere indiĝeno el me-
-
-za Slovakujo en la ĉirkaŭaĵo de Turĉiansky Sv. Martin, alimaniere orienta slovako el la ĉirkaŭaĵo de Koŝice aŭ Preŝov. Sed, kvankam dialektoj ĉe˛oslovakaj havas reciproke pli malpli
+alimaniere slovako el la apud-morava aŭ apud-danuba ebenaĵo en la ĉirkaŭaĵo de Bratislava, alimaniere indiĝeno el meza Slovakujo en la ĉirkaŭaĵo de Turĉiansky Sv. Martin, alimaniere orienta slovako el la ĉirkaŭaĵo de Koŝice aŭ Preŝov. Sed, kvankam dialektoj ĉe˛oslovakaj havas reciproke pli malpli
 
 grandajn diferencojn, laŭ kiuj estas eble dividi ilin en pli malpli grandajn grupojn, tiuj dialektoj havas vicon de komunaj
 
@@ -332,9 +314,7 @@ Dialektojn ĉe˛oslovakajn oni povas plej bone dividi je la
 
 ĉeąj en Bohemio kaj okcidenta kaj oentra Moravio kaj en
 
-Silezio, kaj je la slovakaj en orienta Moravio kaj en Slovakujo. El tiuj dialektoj la plej signifaj estas: la dialekto centrobohemia, per kiu oni parolas en centra Bohemio en granda cir-
-
-klo ĉirkaŭ Praha kaj kiu fariĝis bazo de la literatura ĉeą ling-vo; la dialekto centro-slovaka (ekz. dialekto de kultura centro slovaka en Turĉiansky Sv. Martin), kiu fariĝis bazo de la slovaka literatura lingvo.
+Silezio, kaj je la slovakaj en orienta Moravio kaj en Slovakujo. El tiuj dialektoj la plej signifaj estas: la dialekto centrobohemia, per kiu oni parolas en centra Bohemio en granda cirklo ĉirkaŭ Praha kaj kiu fariĝis bazo de la literatura ĉeą ling-vo; la dialekto centro-slovaka (ekz. dialekto de kultura centro slovaka en Turĉiansky Sv. Martin), kiu fariĝis bazo de la slovaka literatura lingvo.
 
 La unueco kaj kontinueco de la dialektoj slovakaj kun la
 
@@ -365,18 +345,14 @@ hipotezoj de tiuj ĉi esplorantoj estis komplete refutitaj de
 
 ĉe˛oslovaka lingvo.
 
-La lingvo ĉe˛oslovaka, tiamaniere komprenata, estas, preciz-esprime, nur lingvo abstrakta; ĝiaj konkretaj reprezentan-
-
-toj estas du literaturaj lingvoj, kiuj evoluis sur la teritorio de la ĉe˛oslovaka nacio: literatura lingvo ĉeha kaj literatura lingvo slovaka.
+La lingvo ĉe˛oslovaka, tiamaniere komprenata, estas, preciz-esprime, nur lingvo abstrakta; ĝiaj konkretaj reprezentantoj estas du literaturaj lingvoj, kiuj evoluis sur la teritorio de la ĉe˛oslovaka nacio: literatura lingvo ĉeha kaj literatura lingvo slovaka.
 
 
 LITERATURA ĈE˘A LINGVO
 
 i estas lingvo tre antikva. ia historia epoko komenciĝas
 
-en la 9-a jarcento, kiam la unuan fojon aperas dokumentoj pri la ekzisto de la ĉeą lingvo kiel ĉe˛ismoj (”bo-
-
-hemismoj”) en tekstoj eklezi-slavaj (en fragmentoj de Kijev
+en la 9-a jarcento, kiam la unuan fojon aperas dokumentoj pri la ekzisto de la ĉeą lingvo kiel ĉe˛ismoj (”bohemismoj”) en tekstoj eklezi-slavaj (en fragmentoj de Kijev
 
 kaj de Praha kaj en la legendo pri sankta Venceslao) kaj kiel
 
@@ -398,19 +374,13 @@ de evoluo de la ĉeą lingvo: 1. Epoko de la unua florado en la
 
 dua duono de la I4-a jarcento precipe dum reĝoj Karolo IV
 
-kaj Venceslao IV; — 2. Epoko de fiksado de l’ literatura formo en la I5-a jarcento pro la influo de Majstro Jan Hus kaj de la religie reforma literaturo. Tiu lingvo ĝojige floradis en la i6-a jareento ĝis malfeliĉa katastrofo komenciĝinta per la perdi-
+kaj Venceslao IV; — 2. Epoko de fiksado de l’ literatura formo en la I5-a jarcento pro la influo de Majstro Jan Hus kaj de la religie reforma literaturo. Tiu lingvo ĝojige floradis en la i6-a jareento ĝis malfeliĉa katastrofo komenciĝinta per la perdita batalo sur ”Blanka Montoc” (Bíla hora) en I620. Post la
 
-ta batalo sur ”Blanka Montoc” (Bíla hora) en I620. Post la
-
-tridekjara milito la lingvo degeneris en la 17-a kaj 18-a jarcentoj. — 3. Novĉeą renesanco de la lingvo en la epoko de Jo-
-
-zefo II-a kaj de la kleruleco, en la fino de la 18-a jarcento kaj en la epoko de l’ romantismo, en unua duono de la 19-a jarcento.
+tridekjara milito la lingvo degeneris en la 17-a kaj 18-a jarcentoj. — 3. Novĉeą renesanco de la lingvo en la epoko de Jozefo II-a kaj de la kleruleco, en la fino de la 18-a jarcento kaj en la epoko de l’ romantismo, en unua duono de la 19-a jarcento.
 
 Per la kristanismo finiĝis la antaŭhistoria epoko de la ĉeą
 
-lingvo, kaj komenciĝas ĝia antikva epoko daŭrinta proksimume ĝis la fino de la I4-a aŭ la komenco de la 15-a jarcento. La unua parto de la antikva epoko, pli ampleksa laŭ la tempospaco sed malpli fruktoplena, povas esti nomata epoko pre-
-
-para; ĝi finiĝas per la 13-a jarcento, dum la regado de la lastaj Premislidoj. La lingvo venas sub la influon de du pli progresintaj kulturoj eŭropaj, la latina kaj la germana, jam de
+lingvo, kaj komenciĝas ĝia antikva epoko daŭrinta proksimume ĝis la fino de la I4-a aŭ la komenco de la 15-a jarcento. La unua parto de la antikva epoko, pli ampleksa laŭ la tempospaco sed malpli fruktoplena, povas esti nomata epoko prepara; ĝi finiĝas per la 13-a jarcento, dum la regado de la lastaj Premislidoj. La lingvo venas sub la influon de du pli progresintaj kulturoj eŭropaj, la latina kaj la germana, jam de
 
 komenco de la 9-a jarcento, sed precipe post la malsukceso
 
@@ -445,9 +415,7 @@ sakramento), trojice (l.: trinitas, triunuo), prozĝetelnost (l.: providentia, p
 
 Por la unuaj lingvaj memoraĵoj de tiu ĉi prepara epoko
 
-estas rimarkinda ilia aspekto ortografia: ilia ortografio noma-ta simpla, estas nura imito de la ortografio latina, malatentante la signadon de tiuj ĉeąj specialaj sonoj, por kiuj ne ek-
-
-zistis modeloj en la latina skribo. Tiel oni ekz. skribis: cas (por elparoli âas, tempo), dete (por djetje, infanoj) k. s. El tiu ĉi lingva epoko, precipe memorindaj kaj ĝis nun vivantaj estas
+estas rimarkinda ilia aspekto ortografia: ilia ortografio noma-ta simpla, estas nura imito de la ortografio latina, malatentante la signadon de tiuj ĉeąj specialaj sonoj, por kiuj ne ekzistis modeloj en la latina skribo. Tiel oni ekz. skribis: cas (por elparoli âas, tempo), dete (por djetje, infanoj) k. s. El tiu ĉi lingva epoko, precipe memorindaj kaj ĝis nun vivantaj estas
 
 du majestaj patriotaj kantoj religiaj: ”Eternulo, kompatu nin”
 
@@ -461,9 +429,7 @@ La plej grava epoko de la lingvo kaj literaturo malnovĉeą
 
 estas la jarcento 14-a, tempo de Luksemburganoj Johano kaj
 
-Karolo IV. kaj parte ankaŭ Venceslao IV. La lingvo tiam kreskas batalante kontraŭ fremda elemento (koloniigado germa-
-
-na en Bohemio), sonas pli riĉe en poezio (en ampleksa eposo pri Aleksandro Granda kaj en Kroniko de Dalimil; ĉ. j.
+Karolo IV. kaj parte ankaŭ Venceslao IV. La lingvo tiam kreskas batalante kontraŭ fremda elemento (koloniigado germana en Bohemio), sonas pli riĉe en poezio (en ampleksa eposo pri Aleksandro Granda kaj en Kroniko de Dalimil; ĉ. j.
 
 1310), en legendoj (inter kiuj la plej bela estas Legendo pri
 
@@ -497,9 +463,7 @@ Tiuj ĉi kaj aliaj ŝanĝoj de la ĉeą lingvo ne okazis sur la tuta teritorio d
 
 Ankaŭ laŭ la vidmaniero ortografia ŝanĝiĝas, en la XII. jc.,
 
-la stato de la malnova ĉeą lingvo. Anstataŭ la primitiva ortografio simpla, venas ortografio zeŭgma, klopodanta esprir-
-
-ni la specialajn ĉeąjn sonojn per liter-grupo, simile kiel ĝi
+la stato de la malnova ĉeą lingvo. Anstataŭ la primitiva ortografio simpla, venas ortografio zeŭgma, klopodanta esprirni la specialajn ĉeąjn sonojn per liter-grupo, simile kiel ĝi
 
 estas ĝis nun en la pola aŭ hungara. Ekz. anstataŭ ĉ oni akribas cz, chz, anstataŭ ŝ sz k. s. Ekz. czas, chzas, âas (tempo).
 
@@ -517,15 +481,11 @@ kaj 18. jarcentoj, ĝis la komencoj de la nacia lingva renesanco, en la lasta tr
 
 Hus alportis al la ĉeą literatura lingvo refreŝiĝon el vivaj
 
-fontoj popolaj, donis per siaj verkoj modelon por la ĉeą prozo, konvene igis la lingvon konstanta sur la bazo de la dialek-ta centrobohemia kaj sprite korektis ĝian ortografion. Ansta-
-
-taŭ la malnova ortografio zeŭgma li enkondukis ortografion
+fontoj popolaj, donis per siaj verkoj modelon por la ĉeą prozo, konvene igis la lingvon konstanta sur la bazo de la dialek-ta centrobohemia kaj sprite korektis ĝian ortografion. Anstataŭ la malnova ortografio zeŭgma li enkondukis ortografion
 
 diakritikan, t. e. li anstataŭigis la zeŭgmojn per literoj supersignitaj, per linietoj kaj punktoj. Ekz. chzazz, czass = cas, rec, pis, delo (= tempo; lingvo, skribu, verko).
 
-La husana movado, el kiu maturiĝis ankaŭ la granda pensulo Petr Chelâickë (1390-146o), kaj la nacia konscio, forti-
-
-ĝinta tiom mirige pro la husanismo, helpadis al la disvastiĝo
+La husana movado, el kiu maturiĝis ankaŭ la granda pensulo Petr Chelâickë (1390-146o), kaj la nacia konscio, fortiĝinta tiom mirige pro la husanismo, helpadis al la disvastiĝo
 
 de la ĉeą lingve kaj al la pligrandigo de ĝia respekto en la
 
@@ -548,9 +508,7 @@ klera episkopo de la Unuiĝo Jan Blahoslav (1523-1571). La
 
 plej ŝatata verko de la Unuiĝo estis la fama ses-voluma Biblio de Kralice (1579-1593); ĝia brila lingvo, el kiu spiras la efektiva spirito de la ĉeą lingvo, kulminigas la unuecon de
 
-la literatura lingvo sur la teritorio ĉeą kaj slovaka kaj ĝi fariĝas, ankoraŭ en fino de la 18-a kaj komenco de la 19-a jarcen-
-
-toj, bazo por la novĉeą lingvo literatura. Per la Biblio de Kralice estis fiksita ankaŭ la tiel nomita ortografio de Fratoj, nomata ankaŭ laŭ la Biblio ortografio de Kralice. i estas la iom ŝanĝita ortografio de Hus, parte malbonigita, parte malmulte transformita. Laŭ ĝi ekz. la silaboj ñe, Ð/e, Ðee — laŭ
+la literatura lingvo sur la teritorio ĉeą kaj slovaka kaj ĝi fariĝas, ankoraŭ en fino de la 18-a kaj komenco de la 19-a jarcentoj, bazo por la novĉeą lingvo literatura. Per la Biblio de Kralice estis fiksita ankaŭ la tiel nomita ortografio de Fratoj, nomata ankaŭ laŭ la Biblio ortografio de Kralice. i estas la iom ŝanĝita ortografio de Hus, parte malbonigita, parte malmulte transformita. Laŭ ĝi ekz. la silaboj ñe, Ð/e, Ðee — laŭ
 
 ortografio Husa ne, de, te — estas signataj kiel en la nuna
 
@@ -563,9 +521,7 @@ la ĉeą teritorio, venas la plej granda katastrofo por la ĉeąj
 nacio kaj lingvo. Tuj en la komenco de la tridekjara milito, en la j. 1620, en batalo sur ”Blanka Monto” (Bílá hora) apud Praha, estis tute venkita la armeo de la ĉe˛oj ribelintaj kontraŭ
 
 
-la habsburga imperiestro Ferdinando. De tiu malvenko komenciĝas la dekadenco kaj persekutado de la ĉeą lingvo ku-
-
-nigita kun la persekutado de la riĉa kaj valorega nekatolika
+la habsburga imperiestro Ferdinando. De tiu malvenko komenciĝas la dekadenco kaj persekutado de la ĉeą lingvo kunigita kun la persekutado de la riĉa kaj valorega nekatolika
 
 literaturo ĉeą. Tiu persekutado pliintensiĝis en la 18-a jarcento. La lingvo ĉeą cedas iom post iom el la delegitaroj kaj
 
@@ -585,23 +541,17 @@ levas sin la figuro de Jan Amos Komenskë (Johannes Amos
 
 Comenius, 1592-1670), unu el la plej eminentaj spiritoj de la
 
-samtempa homaro. Komenskë verkis ankaŭ ampleksan verkon Trezoro de la lingvo ĉeą (Poklad jazyka âeského) vidi-
-
-ganta la gramatikan, vortaran kaj frazeologian riĉecon de la
+samtempa homaro. Komenskë verkis ankaŭ ampleksan verkon Trezoro de la lingvo ĉeą (Poklad jazyka âeského) vidiganta la gramatikan, vortaran kaj frazeologian riĉecon de la
 
 ĉeą lingvo; sed tiu verko forbrulis kiel manuskripto, dum
 
 tragika vaga pilgrimado de la maljuniĝinta scienculo, en la
 
-pola urbo Leszno (j. 1656). Komenskë perdis tie per tiu brulo sian tutan havaĵon, grandan bibliotekon kaj areton da ma-
-
-nuskriptoj, sed pleje li bedaŭris la perdon neripareblan de la
+pola urbo Leszno (j. 1656). Komenskë perdis tie per tiu brulo sian tutan havaĵon, grandan bibliotekon kaj areton da manuskriptoj, sed pleje li bedaŭris la perdon neripareblan de la
 
 ”Trezoro de la lingvo ĉeą”.
 
-Nur la klerula epoko, en la fino de la 18-a jarcento, alportis al la ĉeąj landoj liherigon de la premoj kulturaj, eklezia kaj parte ankaŭ nacia, forigis de la popolo la socian subpremon kaj preparis grundon por la ĉeą nacia kaj lingva rene-
-
-sanco. Tiam komenciĝas en Bohemio denove serioza esplorado scienca, kio videblas ankaŭ en la ĉeą lingvistiko. Estas
+Nur la klerula epoko, en la fino de la 18-a jarcento, alportis al la ĉeąj landoj liherigon de la premoj kulturaj, eklezia kaj parte ankaŭ nacia, forigis de la popolo la socian subpremon kaj preparis grundon por la ĉeą nacia kaj lingva renesanco. Tiam komenciĝas en Bohemio denove serioza esplorado scienca, kio videblas ankaŭ en la ĉeą lingvistiko. Estas
 
 nature, ke la unua klopodado de la ĉeąj patriotoj estis dediĉita al la lingvo; aperas ”defendoj” de la ĉeą lingvo, estas eldonataj malnovaj ĉeąj libroj, estas fondataj gazetoj, estas
 
@@ -617,9 +567,7 @@ estis Josef Dobrovskë (1753-1829). Tiu ĉi patriarko de la slava kaj ĉeą filo
 
 la ĉeą lingvo kaj en ĝian evoluon kaj akravide li montris la
 
-lingvon de la Fratoj kaj nedifektitan parolon popolan kiel ĉefajn fontojn de renaskiĝanta lingvo novĉeą. La ĉeą deno-
-
-ve iom post iom eniras en la lernejojn kaj estas kreataj societoj por ĝia kulturado. Per tradukoj el fremdaj literaturoj kaj fervora kulturado de sciencoj estas multigataj frazeologio kaj vortaro. Jam tuj ĉe komenco de studoj pri la ĉeą lingvo aperas verko tre eminenta en sia tempo : ”Vortaro de la lingvo
+lingvon de la Fratoj kaj nedifektitan parolon popolan kiel ĉefajn fontojn de renaskiĝanta lingvo novĉeą. La ĉeą denove iom post iom eniras en la lernejojn kaj estas kreataj societoj por ĝia kulturado. Per tradukoj el fremdaj literaturoj kaj fervora kulturado de sciencoj estas multigataj frazeologio kaj vortaro. Jam tuj ĉe komenco de studoj pri la ĉeą lingvo aperas verko tre eminenta en sia tempo : ”Vortaro de la lingvo
 
 ĉeą” (Slovník jazyka âeského) de la senlaca patrioto Josef
 
@@ -639,9 +587,7 @@ lingve, en la lastan etapon de sia luktado por kultura kaj arta
 
 memstariĝo kaj politika kaj nacia liberiĝo. La dua duono de
 
-la 19-a kaj unuaj jaroj de la 20-a jarcentoj estas tre signifa periodo en la nacia vivo. Tiam la ĉiuflanka florado de literaturoj beletristika kaj scienca, kunigita kun tendencaro al nacia ĉeą kulturo kaj arto, nutras spirite ankaŭ la nacian mo-
-
-vadon politikan kaj preparas tiamaniere la grundon por nacia revolucio kaj memstareco. Tiu ĉi signifoplena epoko estas
+la 19-a kaj unuaj jaroj de la 20-a jarcentoj estas tre signifa periodo en la nacia vivo. Tiam la ĉiuflanka florado de literaturoj beletristika kaj scienca, kunigita kun tendencaro al nacia ĉeą kulturo kaj arto, nutras spirite ankaŭ la nacian movadon politikan kaj preparas tiamaniere la grundon por nacia revolucio kaj memstareco. Tiu ĉi signifoplena epoko estas
 
 karakterizata ne sole per intensa kaj ampleksa disvastiĝo de
 
@@ -670,17 +616,11 @@ Bernolák oni trovas en ĉeąj literaturaĵoj en Slovakujo nekonsciajn koncedojn
 
 al la popola lingvo slovaka. Konscian provon enkonduki la
 
-slovakan kiel lingvon literaturan faris Anton Bernolák. Li fariĝis fondinto kaj leĝdoninto de la literatura slovaka lingvo per latine verkitaj traktaĵoj filologiaj kaj gramatikaj kaj per ampleksa ”Vortaro slovaka-ĉeą-latina-germana-hungara” (Slo-
+slovakan kiel lingvon literaturan faris Anton Bernolák. Li fariĝis fondinto kaj leĝdoninto de la literatura slovaka lingvo per latine verkitaj traktaĵoj filologiaj kaj gramatikaj kaj per ampleksa ”Vortaro slovaka-ĉeą-latina-germana-hungara” (Slowar Slowenskí Âesko-Latinsko-Ñemecko-Uherskí) en Buda
 
-war Slowenskí Âesko-Latinsko-Ñemecko-Uherskí) en Buda
+(Budapest) en j. 1825-1827. La slovaka lingvo de Bernolák baziĝis sur dialekto okcident-slovaka kaj ne transvivis unu generacion.
 
-(Budapest) en j. 1825-1827. La slovaka lingvo de Bernolák baziĝis sur dialekto okcident-slovaka kaj ne transvivis unu ge-
-
-neracion.
-
-Male, la provo de L. Ôt˙r kaj liaj amikoj, en la mezo de la 19-a jarcento, sukcesis. Ili uzis kiel bazon de la literatura slovaka lingvo la dialekton centro-slovakan. La lingvo de Ôt˙r nas-
-
-kiĝis en j. 1844, kvankam decidite pri ĝi estis jam pli frue,
+Male, la provo de L. Ôt˙r kaj liaj amikoj, en la mezo de la 19-a jarcento, sukcesis. Ili uzis kiel bazon de la literatura slovaka lingvo la dialekton centro-slovakan. La lingvo de Ôt˙r naskiĝis en j. 1844, kvankam decidite pri ĝi estis jam pli frue,
 
 precipe en la konata kunveno de Ôt˙r, Hodòa kaj Hurban en
 
@@ -708,9 +648,7 @@ Depost tempo de Ôt˙r ĝis la tagoj hodiaŭaj, la literatura slovaka lingvo tra
 
 Ôt˙r estis ja tuj ĉe la komenco akceptita principe preskaŭ ĝenerale, sed ortografia unueco ne ekzistis. Baldaŭ aŭdiĝis voĉoj kontraŭ la fonetika ortografio de ŝt˙r kaj kontraŭ kelkaj dia-lektaj formoj de lia lingvo. Precipe M. M. Hodòa akre kritikis la Ôt˙ran ortografion kaj esprimis novajn normojn, kiuj poste unuecigis kaj kontentigis ĉiujn slovakojn. Tiel jam en la j.
 
-1851 en Bratislava interkonsentis la slovakaj verkistoj katolikaj kaj protestantaj pri adaptiĝo al la literatura slovaka ling-vo kaj al ĝia ortografio laŭ la normoj de Hodòa. Laŭ la principoj de tiu interkonsento verkis M. Hattala ”Mallongan gra-
-
-matikon slovakan” (en Bratislava 1852), alproksimigante la
+1851 en Bratislava interkonsentis la slovakaj verkistoj katolikaj kaj protestantaj pri adaptiĝo al la literatura slovaka ling-vo kaj al ĝia ortografio laŭ la normoj de Hodòa. Laŭ la principoj de tiu interkonsento verkis M. Hattala ”Mallongan gramatikon slovakan” (en Bratislava 1852), alproksimigante la
 
 slovakan al la ĉeą. Tiu ĉi gramatiko, aprobita de la societo
 
@@ -731,9 +669,7 @@ inter la limoj de la ĉe˛oslovaka respubliko malfermis por la
 
 literaturoj ĉeą kaj slovaka, kaj por la kulturado de ambaŭ
 
-literaturaj formoj de la nacia lingvo, novajn eblojn kaj horizontojn neatentatajn antaŭ la renverso. Tri ĉe˛oslovakaj uni-
-
-versitatoj (en Praha, Brno, Bratislava), vico de sciencistaj so-cietoj en Praha, Brno, Bratislava, Turĉiansky Sv. Martin organizis, ofte laŭ la sama plano, esploradon de la ĉe˛oslovaka
+literaturaj formoj de la nacia lingvo, novajn eblojn kaj horizontojn neatentatajn antaŭ la renverso. Tri ĉe˛oslovakaj universitatoj (en Praha, Brno, Bratislava), vico de sciencistaj so-cietoj en Praha, Brno, Bratislava, Turĉiansky Sv. Martin organizis, ofte laŭ la sama plano, esploradon de la ĉe˛oslovaka
 
 lingvo kaj de ambaŭ ĝiaj literaturaj formoj. Kiel por la ĉe˛o,
 
@@ -746,9 +682,7 @@ En la ĉe˛oslovaka respubliko neniam iros la evoluo de la
 
 du literaturaj lingvoj kontraŭ si, sed iliaj vojoj estos paralelaj, apud si. La samaj pro siaj komunaj bazo kaj evoluo, siaspe-caj ĉiu el ili ambaŭ per koloro kaj karaktereco de sia aparta
 
-genteco, la literaturaj lingvoj ĉeą kaj slovaka estos instrumentoj de la komuna nacia kulturo ĉe˛o-slovaka kaj ĝiaj re-
-
-prezentantoj inter kaj ekster la limoj de sia teritorio.
+genteco, la literaturaj lingvoj ĉeą kaj slovaka estos instrumentoj de la komuna nacia kulturo ĉe˛o-slovaka kaj ĝiaj reprezentantoj inter kaj ekster la limoj de sia teritorio.
 
 Stan. Kamarët.
 
@@ -765,9 +699,7 @@ LA SENCO DE LA ĈE˘OSLOVAKA NACIO
 
 Nia nacia renaskiĝo, pri kiu ni klopodas jam de cent jaroj iom konscie, estis tuj en sia komenco spirita batalo
 
-kontraŭ premo kontraŭreformacia, ĝi estis daŭrigo de tendenco kaj idearo reformaj, por kiuj Hus prenis morton mar-
-
-tiran.
+kontraŭ premo kontraŭreformacia, ĝi estis daŭrigo de tendenco kaj idearo reformaj, por kiuj Hus prenis morton martiran.
 
 Per renaskiĝo (laŭ la latinida vorto renesanco) ni komprenas inaŭguron de nova epoko en la sama senco, en kiu oni
 
@@ -788,9 +720,7 @@ Nia renesanco, nia renaskiĝo (denova naskiĝo, vekiĝo, resurekcio ktp.) staris
 
 ĝi kontraŭstaris ĝin jam duan fojon, ĉar, per la historia okazado, nia unua reformacia provo estis haltigita, stagnigita,
 
-malebligita per sistema tendencaro kontraŭreforma kaj kontraŭrenaskiga. Do, tute nature, nia renovigita renaskiĝo liga-
-
-dis nin al nia reformacio, ĝi estas, post provo unua, provo
+malebligita per sistema tendencaro kontraŭreforma kaj kontraŭrenaskiga. Do, tute nature, nia renovigita renaskiĝo ligadis nin al nia reformacio, ĝi estas, post provo unua, provo
 
 dua.
 
@@ -808,9 +738,7 @@ kontraŭreformacia, laboras por la nacio pastro katolika kaj
 
 evangelia. Inter la unuaj vekantoj estas longa vico de pastroj
 
-— ĉiuj klopodas por spirita progreso kaj libereco kontraŭ premo kontraŭreformacia. Mi klarigis jam en ”La ĉeą proble-
-
-mo”, kial ĝuste la pastroj estis la unuaj vekantoj.
+— ĉiuj klopodas por spirita progreso kaj libereco kontraŭ premo kontraŭreformacia. Mi klarigis jam en ”La ĉeą problemo”, kial ĝuste la pastroj estis la unuaj vekantoj.
 
 Posteuloj de Fratoj (sekvantoj de Hus ankaŭ laŭ la konfesio Kollár, Ôafaĝík, Palackë) verkis al ni la unuan nacian programon renaskiĝan. Precipe Palackë, patro de la nacio, la
 
@@ -823,9 +751,7 @@ klopodado nacia, klopodado renaskiĝa.
 
 Havlíâek skribis al tiu ĉi, se mi povas diri, evangelio renaskiĝa epistolojn (de Kutná Hora), Smetana tuŝas jam la
 
-estontan evoluon postreformacian — de Dobrovskë ĝis Palackë, Havlíâek kaj Smetana daŭre estas seninterrompa kons-
-
-cia celado por esti ligita al la spirita heredaĵo de la pastroj-reformatoroj kaj por daŭrigi ilian spiriton.
+estontan evoluon postreformacian — de Dobrovskë ĝis Palackë, Havlíâek kaj Smetana daŭre estas seninterrompa konscia celado por esti ligita al la spirita heredaĵo de la pastroj-reformatoroj kaj por daŭrigi ilian spiriton.
 
 Ne la personoj de la vekantoj, nek ilia profesio kaj konfesio aperigas ilin kiel daŭrigantojn de la reformatoroj, sed ĉefe ilia doktrinaro ligas ilin kaj nin al tiuj ĉi niaj antaŭuloj: la idealo humaneca, la ideo fundamenta kaj baza, estranta ĉiun
 
@@ -842,9 +768,7 @@ En nia nacia klopodado estas granda manko de interna
 
 vivo, de vivo spirita; la konscio pri tio, ke nia renaskiĝa programo devas esti daŭrigo de tradicioj reformaciaj, estas malforta. Certe estas simptomoj mirigaj, ke en nia prihistoria
 
-scienco oni ne progresis super la klarigon de la ĉeą reformacio donita de Palackë; ke ni ne havas ankoraŭ skribitan his-
-
-torion de nia evoluo laŭ eklezioj, nek historion de kontraŭrejo, ke fremdlando prilaboras multe la verkon de la vivo de
+scienco oni ne progresis super la klarigon de la ĉeą reformacio donita de Palackë; ke ni ne havas ankoraŭ skribitan historion de nia evoluo laŭ eklezioj, nek historion de kontraŭrejo, ke fremdlando prilaboras multe la verkon de la vivo de
 
 Hus; ke la traktado pri la monumento de Hus ankaŭ iraĉas —
 
@@ -872,9 +796,7 @@ tute kontraŭa: dueco, disigo, neveremeco de pensado kaj farado: kie do estas la
 
 klerikalismo, haltigita de la tendencaro renaskiĝa, forte reviviĝis en la lastaj jaroj kaj, ĝuste dum nia tempo, sisteme sin organizas. La pastraro katolika, kiu en la pli maljuna epoko
 
-estis decide progresema kaj, en koncepto de nia historio, konsentis kun Dobrovskë, Kollár, Palackë, la pastraro, kiu ho-
-
-noradis ankaŭ Huson, kiel ni ankoraŭ vidas ĉe Tĝebízskë, tiu
+estis decide progresema kaj, en koncepto de nia historio, konsentis kun Dobrovskë, Kollár, Palackë, la pastraro, kiu honoradis ankaŭ Huson, kiel ni ankoraŭ vidas ĉe Tĝebízskë, tiu
 
 pastraro nun jam, krom sensignifaj esceptoj, daŭrigas ĉiam
 
@@ -887,9 +809,7 @@ politike, la renaskiĝo de spirito kontraŭreforma.
 
 Kiu almenaŭ el malproksimo sekvas nian literaturan kaj
 
-spiritan vivon ĝenerale, tiu devis tion ekkoni; sed li devis samtempe ekkoni, ke tiun ĉi kontraŭreforman kaj kontraŭrenaskiĝan tendencaron precipe la novĉe˛ismo, principe libera-
-
-lisxna, kontraŭstaras nur malvigle: kion tio signifas?
+spiritan vivon ĝenerale, tiu devis tion ekkoni; sed li devis samtempe ekkoni, ke tiun ĉi kontraŭreforman kaj kontraŭrenaskiĝan tendencaron precipe la novĉe˛ismo, principe liberalisxna, kontraŭstaras nur malvigle: kion tio signifas?
 
 Tio estas grava problemo nuntempa, tio estas grava problemo nacia. Pri ĝi mi volus hodiaŭ paroli.* Mi ne serĉos la
 
@@ -938,10 +858,7 @@ La plimulto da homoj eble ne atentos tiujn ĉi delikatajn
 
 diferencojn; sed tio ĉi ne estas nur diferencoj laŭnociaj, ili estas samtempe diferencoj laŭ vivaranĝo kaj laŭ nacieco. Nia
 
-nacia, ĉeą idealo humaneca ne estas identa kun la humanismo revolucia;* el nescio pri tiu ĉi diferenco sekvas nia neka-
-
-
-pableco ĝuste ligi nin al nia propra estinteco kaj daŭrigi ĝin en spirito efektive ĉeą.
+nacia, ĉeą idealo humaneca ne estas identa kun la humanismo revolucia;* el nescio pri tiu ĉi diferenco sekvas nia nekapableco ĝuste ligi nin al nia propra estinteco kaj daŭrigi ĝin en spirito efektive ĉeą.
 
 La humaneca idealo ĉeą havas sian historian kaj objektan fundamenton en nia reformacio, ne en la franca revolucio;
 
@@ -2937,9 +2854,7 @@ EL PRIVATA KORESPONDAĴO
 
 Mia animo estas multfoje kiel lago: facila venteto ondi
 
-gas ĝin kaj la malkvietaj ondoj ne povas reglatiĝi. Penso penson ĉasas kiel nubetoj dum tempesto, unu pli malga-
-
-jiga ol alia, ĝis tuta firmamento tegiĝas per pezaj nuboj — el kiuj nek pluvas nek tondro frapas, en kiuj nur muĝas kaj fulmas, kiujn uragana vento nur ludeme pelas tien-ien, sed ne
+gas ĝin kaj la malkvietaj ondoj ne povas reglatiĝi. Penso penson ĉasas kiel nubetoj dum tempesto, unu pli malgajiga ol alia, ĝis tuta firmamento tegiĝas per pezaj nuboj — el kiuj nek pluvas nek tondro frapas, en kiuj nur muĝas kaj fulmas, kiujn uragana vento nur ludeme pelas tien-ien, sed ne
 
 disigas ilin kaj ne reheligas la ĉielon … Mi legis foje poemon, kiu al mi tre ekplaĉis. Aŭdu:
 
@@ -2988,9 +2903,7 @@ ankoraŭ duone knabino kaj duone infano — ĝi ne estis plenforma, ronda, mi an
 
 arbon, aŭ irante el lernejo levi la jupon al genuoj kaj vadi tra akvo; nek ĝenis min rajde eksidi sur ĉevalon kaj kurpeli ĝin
 
-sur herbejo. — Tio estis tempo, kiam min ankoraŭ ĝojigis novaj ŝuoj, vesto aŭ rubandoj kaj mi ne povis ĝispacienci di-
-
-manĉon, kiam estis permesate surpreni ilin en preĝejon. Mi
+sur herbejo. — Tio estis tempo, kiam min ankoraŭ ĝojigis novaj ŝuoj, vesto aŭ rubandoj kaj mi ne povis ĝispacienci dimanĉon, kiam estis permesate surpreni ilin en preĝejon. Mi
 
 ankoraŭ ne hontis, se la patrino en ĉeesto de homoj donis al
 
@@ -3037,9 +2950,7 @@ naivaj, kiuj al mi ĉiuj restis en la memoro, sed neniu en la
 
 koro.
 
-Sed mi komencis paroladon, kvazau mi estus ano de Akademio kaj havus taskon skribi mian biografion, ne ekpensan-
-
-te, ke mi vin per tiaj infanecaj rememoraĵoj enuigas. Pardonu, sed tia estas jam la afero ĉe mi, ke rememoro pri mia junaĝo,
+Sed mi komencis paroladon, kvazau mi estus ano de Akademio kaj havus taskon skribi mian biografion, ne ekpensante, ke mi vin per tiaj infanecaj rememoraĵoj enuigas. Pardonu, sed tia estas jam la afero ĉe mi, ke rememoro pri mia junaĝo,
 
 kvankam ĝiaj okazaĵoj estis nur bagatelaj, ĉiam min varme
 
@@ -3176,17 +3087,13 @@ Dion, kaj iliaj infanoj estis pli bonedukitaj ol la infanoj de la plej riĉaj fa
 
 Sinjorino Kubásek malsekigis ĉiam la monon per larmoj kaj
 
-sinjoro Kubásek fanfaronis, kien ajn li venis, kiel bravajn infanojn donis al li Dio. Ke ili estas bravaj liamerite, tion li neniam mencietis, sed li ne povis kudrefermi la buŝon de prudentaj homoj, kaj tiuj ofte prezentis al li sur plado tiun ĉi bongustan rostaĵon; ekzemple la maljuna preĝeja ˛orestro Putyn-
-
-ka. Putynka estis famkonata kiel severa grumblulo, kiu laŭdis
+sinjoro Kubásek fanfaronis, kien ajn li venis, kiel bravajn infanojn donis al li Dio. Ke ili estas bravaj liamerite, tion li neniam mencietis, sed li ne povis kudrefermi la buŝon de prudentaj homoj, kaj tiuj ofte prezentis al li sur plado tiun ĉi bongustan rostaĵon; ekzemple la maljuna preĝeja ˛orestro Putynka. Putynka estis famkonata kiel severa grumblulo, kiu laŭdis
 
 nur por unu groŝo, se oni jam meritis laŭdon por tuta guldeno. ĉe li estis Kubásek registrita en ora libro, precipe pro tio, ke li frapis la tamburojn tiel bone, kiel neniu en la urbo.
 
 Kubásek nombris la paŭzojn harprecize kaj ekfrapetis ĉiam
 
-ĝustatempe, eĉ se li havis en tuta Kredo nur unu solan okonan noton. Kaj kiel li vibrigis la tamburojn en la komencfan-
-
-faroj! Putynka mem ne sukcesis ion similan, kvankam li ofte
+ĝustatempe, eĉ se li havis en tuta Kredo nur unu solan okonan noton. Kaj kiel li vibrigis la tamburojn en la komencfanfaroj! Putynka mem ne sukcesis ion similan, kvankam li ofte
 
 ekzercis tion. Ja jes, la tajloraj manoj! Facilaj kiel plumero kaj elastaj kiel kordo! Multaj el la muzikistoj estus volintaj frapi la tamburojn, sed oni ne povis ellogi permeson de Putynka.
 
@@ -3211,9 +3118,7 @@ kaj pro tio kreskis sur lia malfekunda vivokampo abundege
 da artemizio. La majstrino povus al ni rakonti pri tio histori-aĵojn. ŝia plej peza riproĉo estis enhavita en la sentenco: Pro kudrilo vi forbruligas kandelon!
 
 
-Tiu ĉi diraĵo, unuavide senkulpa kaj ne tro enhava, signifis por Kubásek tre malgajan okazintaĵon. Ne bonvolu indig-
-
-ni, se mi ĝin rakontos. Eble vi legis jam pli grandajn naivaĵojn ol estas tiu, kiun vi aŭdos de mi. Nu kaj krome —: saĝa homo
+Tiu ĉi diraĵo, unuavide senkulpa kaj ne tro enhava, signifis por Kubásek tre malgajan okazintaĵon. Ne bonvolu indigni, se mi ĝin rakontos. Eble vi legis jam pli grandajn naivaĵojn ol estas tiu, kiun vi aŭdos de mi. Nu kaj krome —: saĝa homo
 
 legas kiel Kubásek siajn kronikojn; tamen li ne legas nur por
 
@@ -3293,9 +3198,7 @@ li povos ĝin gladi. Kubásek pro la kelktaga laboro estis ja laca, ankaŭ la ho
 
 Kubásek iom vespermanĝis, kaj maĉante ankoraŭ panon
 
-en la buŝo, elserĉis sian kudrilon, traigis fadenon kaj eklaboris. La edzinon li sendis en la gastejon Ruĝa bovo por fortiga kruĉo da biero. La unuan kaj la duan fadenon li feliĉe el-
-
-kudris; kiam li estis traiganta la trian, okazis io, kio al li jam longe ne okazis: Lia kudrilo elfalis el lia mano.
+en la buŝo, elserĉis sian kudrilon, traigis fadenon kaj eklaboris. La edzinon li sendis en la gastejon Ruĝa bovo por fortiga kruĉo da biero. La unuan kaj la duan fadenon li feliĉe elkudris; kiam li estis traiganta la trian, okazis io, kio al li jam longe ne okazis: Lia kudrilo elfalis el lia mano.
 
 La pia majstro ekblasfemis en la animo kaj komencis ĝin
 
@@ -3388,9 +3291,7 @@ ambaŭ najbarinoj por demandi pri li. La majstro ne estis tie
 
 kaj ili diris, ke ili lin ne aŭdis iri supren.
 
-Sinjorino Kubásek elkuris antaŭ Koráb sur la straton, rigardis ĉiudirekten. Ekstere estis jam mallumo kaj pluvo prepa-
-
-riĝis; de nenie oni aŭdis paŝojn. La majstroedzino eksentis
+Sinjorino Kubásek elkuris antaŭ Koráb sur la straton, rigardis ĉiudirekten. Ekstere estis jam mallumo kaj pluvo prepariĝis; de nenie oni aŭdis paŝojn. La majstroedzino eksentis
 
 angoron pri la edzo. Tion ĉi ankoraŭ neniam li faris dum la
 
@@ -3452,16 +3353,12 @@ dimanĉo!”
 
 ”Prave, pentekosta dimanĉo! Kaj mi hodiaŭ ne taŭgas plu
 
-al laboro kaj mi ne elkudros la vesteton por la knabo de Òivna, kvankam mi sankte promesis, ke tio estos. Mi estas ma-
-
-linda viro, ke mi ne plenumis la promesvorton, kaj eĉ al Òivna, kiu jam tiom da bono faris al mi: kaj Venĉjo ĝojatendas la novan vesteton kiel dian kompaton. Ho, pri tio mia kapo neniam forgesos.”
+al laboro kaj mi ne elkudros la vesteton por la knabo de Òivna, kvankam mi sankte promesis, ke tio estos. Mi estas malinda viro, ke mi ne plenumis la promesvorton, kaj eĉ al Òivna, kiu jam tiom da bono faris al mi: kaj Venĉjo ĝojatendas la novan vesteton kiel dian kompaton. Ho, pri tio mia kapo neniam forgesos.”
 
 ”Lasu do tiajn ideojn! Neeblo estas neeblo. Mi jam ĉion
 
 
-pravigos ĉe Òivna. Venu, maljuna, hodiaŭ vi ne povas plu labori; tiom da noktoj vi ne dormis, vi ripozos. Venu, kaj mor-
-
-gaŭ vi estos ree vigla kiel lojta fiŝeto. Venĉjo havos vesteton por alia festotago.”
+pravigos ĉe Òivna. Venu, maljuna, hodiaŭ vi ne povas plu labori; tiom da noktoj vi ne dormis, vi ripozos. Venu, kaj morgaŭ vi estos ree vigla kiel lojta fiŝeto. Venĉjo havos vesteton por alia festotago.”
 
 Kubásek lasis sin forkonduki. Hejme li eltrinkis la bieron
 
@@ -3850,9 +3747,7 @@ Memkompreneble, po krejceroj kaj groŝoj por ligno, butero
 
 kaj graso la mono malrapide kolektiĝas, precipe se oni devas
 
-ĉiam aldonadi iom da salo kaj kumino; sed rekompence alfluas kontantaj groŝoj kaj dugroŝajn ŝuldojn oni laŭorde partop-
-
-agas. Sinjorino Horáâek havis ja favorantinojn ankaŭ inter
+ĉiam aldonadi iom da salo kaj kumino; sed rekompence alfluas kontantaj groŝoj kaj dugroŝajn ŝuldojn oni laŭorde partopagas. Sinjorino Horáâek havis ja favorantinojn ankaŭ inter
 
 oficist-edzinoj kaj ili laŭdis ŝian bongustan buteron. Ili aĉetadis da ĝi multe, ĉar ili pagadis nur je la unua tago de ĉiu monato.
 
@@ -3962,9 +3857,7 @@ La patrino ĉesigis la negocadon. Ili fartis post nelonga tempo mizere kaj Horá
 
 instruhorojn li ne kapablis kaj ankaŭ neniu lin volis kiel hej-minstruiston. Volonte li ĉirkaŭrigardus pri ia posteneto, sed
 
-li ne povis tuj decidiĝi. La emo al pluaj studoj ja ne malhelpis lin, la juroscienco estis ja sufiĉe nebongusta nutraĵo kaj li vizitis la kolegion nur, se li enuis. En la komenco de la juros-ciencaj studoj li decidiĝis verki unu epigramon en ĉiu preleg-
-
-horo, kiun li ĉeestos. Li komencis verki en antikva distiko, sed kiam li estis leginta sian unuan epigramon, li vidis, ke lia hek-sametro havas sep piedojn; li tre ĝojis pro sia nova verso kaj decidiĝis verki ekskluzive en heptametroj. Kiam poste li meditis pri sia eksiĝo el la kolegio, li kalkulis ankaŭ la heptame-trojn kaj iIi estis ok.
+li ne povis tuj decidiĝi. La emo al pluaj studoj ja ne malhelpis lin, la juroscienco estis ja sufiĉe nebongusta nutraĵo kaj li vizitis la kolegion nur, se li enuis. En la komenco de la juros-ciencaj studoj li decidiĝis verki unu epigramon en ĉiu preleghoro, kiun li ĉeestos. Li komencis verki en antikva distiko, sed kiam li estis leginta sian unuan epigramon, li vidis, ke lia hek-sametro havas sep piedojn; li tre ĝojis pro sia nova verso kaj decidiĝis verki ekskluzive en heptametroj. Kiam poste li meditis pri sia eksiĝo el la kolegio, li kalkulis ankaŭ la heptame-trojn kaj iIi estis ok.
 
 La ĉefa ĝeno estis lia amo. Knabino bela kaj vere aminda
 
@@ -4005,9 +3898,7 @@ sia antipatio li laboris diligente kaj lia ĉefo baldaŭ tute fidis al li; li ko
 
 Prezentis sian ankaŭ okazo, ke li igu dankema al si filon de la ĉefo. Foje tiu ĉi atendis lin, kiam li estis eliranta.
 
-”Sinjoro Horáâek, se vi ne helpos min, mi devos min dronigi kaj fari malhonoron al la patro por eviti propran malhon-
-
-oron. Mi havas ŝuldon, kiun mi nepre devas repagi hodiaŭ.
+”Sinjoro Horáâek, se vi ne helpos min, mi devos min dronigi kaj fari malhonoron al la patro por eviti propran malhonoron. Mi havas ŝuldon, kiun mi nepre devas repagi hodiaŭ.
 
 Mian monon mi ricevos nur postmorgaŭ kaj nun mi estas
 
@@ -4054,9 +3945,7 @@ je la kutima horo en la apotekon iel enpense.
 
 Grizluma kaj sobra tago kliniĝis al fino.
 
-Vibre deflugis dum absoluta senvento la unuopaj neĝeroj al tero jam de frua mateno: sed antaŭ la vespero ekblo-
-
-vis pli forta nordvento kaj de la nuboj komencis ŝutfali la neĝo en tutaj plenmanoj.
+Vibre deflugis dum absoluta senvento la unuopaj neĝeroj al tero jam de frua mateno: sed antaŭ la vespero ekblovis pli forta nordvento kaj de la nuboj komencis ŝutfali la neĝo en tutaj plenmanoj.
 
 Mi rigardis en la neĝblovadon, ĝis min, — enuigitan — la
 
@@ -4077,9 +3966,7 @@ vintraj vesperoj kaj ankoraŭ pli longaj noktoj, kiam dum
 kompleta izoliteco mia fantazio pli forte senbridiĝis, mi estis nepriskribeble malgaja.
 
 
-Kompreni mian tiaman staton estas tamen eble ne malfacile. Mi loĝis ja tute sola en simpla, malgranda teretaĝa ĉam-
-
-breto. Krom tabula lito apud unu muro, malgranda tableto
+Kompreni mian tiaman staton estas tamen eble ne malfacile. Mi loĝis ja tute sola en simpla, malgranda teretaĝa ĉambreto. Krom tabula lito apud unu muro, malgranda tableto
 
 sub la fenestreto — kontraŭ dika kverka pordo — unu seĝo,
 
@@ -4093,9 +3980,7 @@ pejzaĝon, atestis pri ia eksterordinareco.
 
 i estis kradita kaj mi — malliberulo.
 
-Kompreneble malliberulo, al kiu la konscienco faris neniajn riproĉojn — malliberulo politika kaj, plie, ŝafido depre-
-
-nanta politikajn pekojn de siaj kolegoj ĵurnalistoj; sed ĉio ĉi tamen nenion helpas, se oni scias, kun kia senekzempla enuo
+Kompreneble malliberulo, al kiu la konscienco faris neniajn riproĉojn — malliberulo politika kaj, plie, ŝafido deprenanta politikajn pekojn de siaj kolegoj ĵurnalistoj; sed ĉio ĉi tamen nenion helpas, se oni scias, kun kia senekzempla enuo
 
 oni pasigis ĉi tie iom pli ol kvaronjaron, kaj estas konvinkita, ke oni simile agrable devos ankoraŭ vivi tempon preskaŭ trioble tiom longan.
 
@@ -4314,9 +4199,7 @@ mi troviĝas — en kiaj cirkonstancoj mi ekdormis kaj en kiaj
 
 mi vekiĝas.
 
-Sendube proksimiĝis la noktomezo kaj en la urbo oni sonore invitis al meznokta meso. La neĝblovado estis intertem-
-
-pe jam ĉesinta kaj la firmamento heliĝis. La luno, preskaŭ en
+Sendube proksimiĝis la noktomezo kaj en la urbo oni sonore invitis al meznokta meso. La neĝblovado estis intertempe jam ĉesinta kaj la firmamento heliĝis. La luno, preskaŭ en
 
 sia pleno, ĵetis abundan brilon en la ĉelon kaj la siblanta ven-to estis evidenta pruvo, ke ekstere regas kreviga frosto. Sed
 
@@ -4417,9 +4300,7 @@ Mi ekridis kaj tamen mi estis — mi konfesas tion — iel ĝenata.
 
 La neklarigebleco de la stranga aperaĵo ekscitis ne nur
 
-mian scivolon, sed ankaŭ la malsane senteman fantazion. Venis al mi multaj ideoj, kiujn mi tamen tuj resendis en la reg-
-
-non de fantomoj kaj superstiĉoj; sed tamen mi sentis nur kiel
+mian scivolon, sed ankaŭ la malsane senteman fantazion. Venis al mi multaj ideoj, kiujn mi tamen tuj resendis en la regnon de fantomoj kaj superstiĉoj; sed tamen mi sentis nur kiel
 
 homo, en kies animon malgraŭ ĉiu rezisto enŝteliĝas io, kio
 
@@ -4442,13 +4323,9 @@ Jen mi rimarkas, ke la punkto ŝanĝis sian direkton kaj anstataŭ malsupreniĝi
 
 direkto al la fenestreto super la tablo. Ne deturnante miajn
 
-okulojn de ĝi mi eksaltis sur la tablon kaj ekbruligis alumeton. Kaj nur nun mi rimarkis tute klare, ke ĝi estis malgran-
+okulojn de ĝi mi eksaltis sur la tablon kaj ekbruligis alumeton. Kaj nur nun mi rimarkis tute klare, ke ĝi estis malgranda flaveta araneeto rampanta rapidege laŭ longa oblikva araneaĵo de la plafono al la kradfenestreto.
 
-da flaveta araneeto rampanta rapidege laŭ longa oblikva araneaĵo de la plafono al la kradfenestreto.
-
-Estas nature, ke mi komencis ridi el tuta animo. Sed la araneeto malaperis kaj mian atentemon kaptis la neĝkovrita pej-
-
-zaĝo en plena lunbrilo.
+Estas nature, ke mi komencis ridi el tuta animo. Sed la araneeto malaperis kaj mian atentemon kaptis la neĝkovrita pejzaĝo en plena lunbrilo.
 
 Mia rigardo rondflugis ĉirkaŭe sur la pejzaĝo kaj forvagis
 
@@ -4474,9 +4351,7 @@ en mortdanĝero. Mi vokis, kriis kaj kriegis — sed en silentan
 
 kaj samtempe lunhelan nokton . .
 
-Minuto pasis post minuto. Mi desaltis de la tablo kaj frapegis kaj piedbatis sur la pezan kverkan pordon — mi frape-
-
-gis kaj bategis per kio ajn, kio venis en miajn manojn, sur la murojn dekstren kaj maldekstren … Sed nenio helpis …
+Minuto pasis post minuto. Mi desaltis de la tablo kaj frapegis kaj piedbatis sur la pezan kverkan pordon — mi frapegis kaj bategis per kio ajn, kio venis en miajn manojn, sur la murojn dekstren kaj maldekstren … Sed nenio helpis …
 
 
 ĉirkaŭe nenio aŭdiĝas krom sibla vento — eĉ la bruo de
@@ -4592,9 +4467,7 @@ pereos mia hund’ — la pens’ pri morto.
 
 ONKLINO ROZI
 
-Kiam mi venis el la gimnazio en Hradec post la maturekzameno al Praha, mi unue penis trovi la parencojn, ki-
-
-ujn mi ĝis nun ne konis, poste kelkajn familiojn, al kiuj mi ricevis rekomendajn leterojn de du el miaj gimnaziaj profesoroj aŭ de la familioj, en kiuj mi en Hradec instruis.
+Kiam mi venis el la gimnazio en Hradec post la maturekzameno al Praha, mi unue penis trovi la parencojn, kiujn mi ĝis nun ne konis, poste kelkajn familiojn, al kiuj mi ricevis rekomendajn leterojn de du el miaj gimnaziaj profesoroj aŭ de la familioj, en kiuj mi en Hradec instruis.
 
 Estante malriĉa, nekonata en Praha, premata de timo pro
 
@@ -4620,9 +4493,7 @@ kuirejo en malvarman koridoron, ŝi diris per profunda aldo:
 
 Frotante per la ŝuplandoj sur pajla mato, mi elbuŝigis post
 
-la finita atentigo tute nekuraĝan ”mankison”, kiu post la antaŭa kuraĝa ”komplimento”, per kiu mi volis plej favore pre-
-
-zenti min, sonis tre modeste.
+la finita atentigo tute nekuraĝan ”mankison”, kiu post la antaŭa kuraĝa ”komplimento”, per kiu mi volis plej favore prezenti min, sonis tre modeste.
 
 ”Nu, jam sufiĉe, venu plue” ŝi diris denove tiel severe, kiam
 
@@ -4654,10 +4525,7 @@ dume nerimarkite viŝis per la rando de la ĉamaro.
 
 ”Kiom vi volis de li” anoncis sin ŝia virineca scivolemo kaj
 
-speciala ekrido — la nepriskribebla ekrideto de virinoj sentataj, ke oni timas ilin kaj ke ili ekhavas superecon; la ekrideto, kiu konfuzas min kaj enpelas ruĝon de embaraso sur la vang-121
-
-
-ojn, ŝviton sur la frunton kaj malsekon en la okulojn; rideto
+speciala ekrido — la nepriskribebla ekrideto de virinoj sentataj, ke oni timas ilin kaj ke ili ekhavas superecon; la ekrideto, kiu konfuzas min kaj enpelas ruĝon de embaraso sur la vangojn, ŝviton sur la frunton kaj malsekon en la okulojn; rideto
 
 duone bonvola, duone moka, aperis sur ŝiaj maldikaj, velkantaj
 
@@ -4685,9 +4553,7 @@ Hradec, ĉe kiu mi loĝis, pri miaj fratinoj (ŝi eĉ ne sciis, ke la pli aĝa a
 
 konis laŭnome kaj fine ŝi turnis la parolon al mi, kion mi intencas studi, ke mi devas nomi ŝin ”onklino” kaj tuj ŝi donis
 
-al mi sian manon, por ke mi promesu tion al ŝi. Mi transmetis la ĉapelon en la maldekstran manon kaj premis ŝian ma-
-
-non tiel malkuraĝe, kie al la profesoro-matematikisto, kiam
+al mi sian manon, por ke mi promesu tion al ŝi. Mi transmetis la ĉapelon en la maldekstran manon kaj premis ŝian manon tiel malkuraĝe, kie al la profesoro-matematikisto, kiam
 
 mi adiaŭis lin. Neniam mi estis amiko de la matematiko kaj
 
@@ -4696,9 +4562,7 @@ mi havis tiam, dum la unua kaj lasta manpremoj, ian ridindan timon, ke li ankora
 
 ion, kion mi ne scios. Sed li ne demandis. Nur iom li detiris
 
-la lipojn kaj pli forte ekspiris, — ĝuste, ĝuste tiel, kiel nun la fraŭlino Rozi, mia onklino. Eble li atendis, ke mi dankos al li, sed mi pro la emharaso vere eĉ ne povis. Eble ankaŭ ŝi atendis ion jes, certe, mi sentis facilan ektiron de ŝia mano supren en la direkto al mia vizaĝo — sed mi tute simple liberla-
-
-sis tiun mallarĝan manon kaj transmetis la ĉapelon ree en la
+la lipojn kaj pli forte ekspiris, — ĝuste, ĝuste tiel, kiel nun la fraŭlino Rozi, mia onklino. Eble li atendis, ke mi dankos al li, sed mi pro la emharaso vere eĉ ne povis. Eble ankaŭ ŝi atendis ion jes, certe, mi sentis facilan ektiron de ŝia mano supren en la direkto al mia vizaĝo — sed mi tute simple liberlasis tiun mallarĝan manon kaj transmetis la ĉapelon ree en la
 
 dekstran manon.
 
@@ -4724,9 +4588,7 @@ faris ŝin pli juna kaj kiu ne malkvietigis min plu; male, laŭ kiu mi ekkonis, 
 
 ”Jes” mi respondis sincere kaj la odoro de brasiko el la kuirejo ĉi tien enblovita, aperigis tuj poste sur miaj lipoj dankan ekrideton.
 
-Kiam la onklino eliris kaj mi soliĝis, mi ekstaris kaj rigardis pli detale la tutan ĉambron. i estis kvadratforma kaj hej-mece aranĝita. Kontraŭ la pordo kuireja staris ĉe la muro ka-
-
-napo kaj antaŭ ĝi tablo tegita per vakstolo. Super la kanapo
+Kiam la onklino eliris kaj mi soliĝis, mi ekstaris kaj rigardis pli detale la tutan ĉambron. i estis kvadratforma kaj hej-mece aranĝita. Kontraŭ la pordo kuireja staris ĉe la muro kanapo kaj antaŭ ĝi tablo tegita per vakstolo. Super la kanapo
 
 pendis deklive spegulo kaj ĉirkaŭ ĝi bildoj; maldekstre de la
 
@@ -4735,15 +4597,11 @@ kuireja pordo estis du fenestroj en la korton kaj kontraŭ ili
 
 pordo al la dua ĉambro. ĉe unu el la fenestroj staris kudrotableto kaj super ĝi pendis daguerrotipaĵoj kaj fotografaĵoj en brunaj premitaj kadroj, bonguste dislokitaj. Mi alpaŝis pli
 
-proksimen kaj observis ilin. Jen estis la onklo arbaristo ankoraŭ kiel arbarista lernanto, maldika (kiel li ŝanĝiĝis de tiu tempo!), apud li la onklino el Hradec en silka kvadratdeseg-nita vesto kun krinolino kaj en mola ŝalo metita trans la ŝul-
-
-trojn, kaj meze plej verŝajne la onklo-profesoro. Jes, certe! La onklino el Hradec diradis ja, ke ŝi memoras lin kiel malfortan, altan studenton. Li preskaŭ similas la profesoronmatema-tikiston en Hradec. La matematikistoj estas ja ĉiuj tiel alten tiriĝintaj, maldikaj, kun maldensa barbo kaj ĉirkaŭ la maldikaj lipoj kun mokrido, dum kiu la lipanguletoj suprentiriĝas.
+proksimen kaj observis ilin. Jen estis la onklo arbaristo ankoraŭ kiel arbarista lernanto, maldika (kiel li ŝanĝiĝis de tiu tempo!), apud li la onklino el Hradec en silka kvadratdeseg-nita vesto kun krinolino kaj en mola ŝalo metita trans la ŝultrojn, kaj meze plej verŝajne la onklo-profesoro. Jes, certe! La onklino el Hradec diradis ja, ke ŝi memoras lin kiel malfortan, altan studenton. Li preskaŭ similas la profesoronmatema-tikiston en Hradec. La matematikistoj estas ja ĉiuj tiel alten tiriĝintaj, maldikaj, kun maldensa barbo kaj ĉirkaŭ la maldikaj lipoj kun mokrido, dum kiu la lipanguletoj suprentiriĝas.
 
 Tio sole ĉagrenas min, ke la onklo estas ankaŭ matematikisto
 
-— eble li volos persvadi min, ke ankaŭ mi studu matematikon, sed mi montros al li la maturecan ateston. — Mi ekpal-
-
-pis la brustpoŝon, ĉu mi ne forgesis ĝin. Ne, ĝi estis tie. Li vidos: religio, latina, greka kaj ĉeha lingvoj-eminente, ĉiuj
+— eble li volos persvadi min, ke ankaŭ mi studu matematikon, sed mi montros al li la maturecan ateston. — Mi ekpalpis la brustpoŝon, ĉu mi ne forgesis ĝin. Ne, ĝi estis tie. Li vidos: religio, latina, greka kaj ĉeha lingvoj-eminente, ĉiuj
 
 ceteraj objektoj-laŭdinde, kaj nur fiziko kaj matematiko-bone, kaj tio eĉ nur por ke oni min ne senigu de la eminentigo.
 
@@ -4849,9 +4707,7 @@ Hráâek, kun kiu mi loĝis ĉe la onklino en Hradec, diradis pri
 
 ŝiaj supoj. Eble tio ekplaĉos al la onklo. ”Tie ni havadis supojn, en kiuj nur tie kaj tie ĉi naĝadis grasrondaĵoj. Kiam ni serĉadis ilin sur la telero, ni diradis ĉiam: ”Rari nantes in gur-gite vasto.” Mi ekridis kaj observis la onklon. ŝajnis al mi, ke li ne sukcesos resti serioza ĉe la uzo de tiu ĉi citaĵo el Vergi-lo.
 
-Sed la onklo rigardis min severe de sub la okulvitroj, ekgrimacis ree, ekgrakis kaj kraĉis malproksimen al la planko kva-
-
-zaŭ pro naŭzo. Mi fiaskis, eksilentis kaj kliniĝis super la teleron.
+Sed la onklo rigardis min severe de sub la okulvitroj, ekgrimacis ree, ekgrakis kaj kraĉis malproksimen al la planko kvazaŭ pro naŭzo. Mi fiaskis, eksilentis kaj kliniĝis super la teleron.
 
 Kiam mi finmanĝis, estis varmege al mi. Mi sentis, kiel la
 
@@ -4890,9 +4746,7 @@ ne kapablis reteni la larmojn. Mi ekstaris kaj serĉis en la ĉamaro, kiun mi pe
 
 La onklo estas sensenta.
 
-Jen eniris la onklino alportante viandon kun sauco. Mi perdis tute la apetiton. La glutaĵoj en mia buŝo kreskis kaj pre-
-
-fere mi estus forkurinta. Se ankaŭ la pluaj tagmanĝoj estos
+Jen eniris la onklino alportante viandon kun sauco. Mi perdis tute la apetiton. La glutaĵoj en mia buŝo kreskis kaj prefere mi estus forkurinta. Se ankaŭ la pluaj tagmanĝoj estos
 
 tiaj, tio etos teruraj momemtoj, mi pensis kaj sentis korpreme mian malfeliĉon.
 
@@ -4934,16 +4788,11 @@ CORDATUS BOHEMUS
 
 Forta bruo kaŭzita de la subita ekstaro de ĉiuj studentoj in
 
-terrompis la fluon de pensoj de Vek. Ankaŭ la juna filozofo stariĝis kiel ĉiuj kaj fiksis kiel ĉiuj siajn okulojn je la profesoro, kiu paŝis de la pordo al la podio kaj de tie ĉi al la katedro. Tio estis eksjezuito, pastro Stanislav Vydra, fama ma-
-
-tematikisto. Li venis en nigra sutano pastra, kiun li vestis
+terrompis la fluon de pensoj de Vek. Ankaŭ la juna filozofo stariĝis kiel ĉiuj kaj fiksis kiel ĉiuj siajn okulojn je la profesoro, kiu paŝis de la pordo al la podio kaj de tie ĉi al la katedro. Tio estis eksjezuito, pastro Stanislav Vydra, fama matematikisto. Li venis en nigra sutano pastra, kiun li vestis
 
 ĉiam, kiam ajn li iris prelegi en la kolegion.
 
-Li estis homo eĉ ne kvindekjara, de staturo ne tre alta, maldika, de alta, kalva frunto, vizaĝo esprimplena. Sur ĝi ĉiuj jam de malproksimete rimarkis la ne malgrandan nazon iom longan kaj bele kurbitan. Sed kiu rigardis de proksime la eksje-
-
-
-zuiton, tiun kaptis liaj grandaj, malhelaj okuloj, en kiuj brilis akra spirito, malfalsa afableco kaj severeco.
+Li estis homo eĉ ne kvindekjara, de staturo ne tre alta, maldika, de alta, kalva frunto, vizaĝo esprimplena. Sur ĝi ĉiuj jam de malproksimete rimarkis la ne malgrandan nazon iom longan kaj bele kurbitan. Sed kiu rigardis de proksime la eksjezuiton, tiun kaptis liaj grandaj, malhelaj okuloj, en kiuj brilis akra spirito, malfalsa afableco kaj severeco.
 
 Riverencinte al la studentoj, li ne sidiĝis ĉe la katedro, ne
 
@@ -5004,10 +4853,7 @@ skribi kaj nur atentis, penante sekvi la majstron kaj kompreni lin. Nun, kiam Vy
 
 videblan lokon, en la vidon de Vydra! Kial li tie restis malan-taŭe, kie estas eble sin kaŝi!
 
-La instruanto de Paŭlina ruĝiĝis. La rigardo de Vydra haltis ĝuste sur li, jam li elektas lin. Jes, afable ridetante mansig-nas al li la profesoro veni al la tabulo. Li leviĝis, iris, ŝajnan-132
-
-
-te al si mem viktimo. Ankoraŭ neniam li estis ĉe tabulo. Kiel
+La instruanto de Paŭlina ruĝiĝis. La rigardo de Vydra haltis ĝuste sur li, jam li elektas lin. Jes, afable ridetante mansig-nas al li la profesoro veni al la tabulo. Li leviĝis, iris, ŝajnante al si mem viktimo. Ankoraŭ neniam li estis ĉe tabulo. Kiel
 
 tio finiĝos!
 
@@ -5077,9 +4923,7 @@ absceso. Tiel estas, kaj hodiaŭ estas ĝuste la datreveno tricent-sesdek-tria. 
 
 en la historio egalan al li. Kvankam Hanibalo estis granda
 
-armeestro et non est infitiandum, Hannibalem tanto praestitisse ceteros imperatores prudentia, quanto populus Rom-
-
-anus antecedat fortitudine cunctas nationes, kiel skribas Cornelius Nepos, sed vere pli granda ol Hanibalo estis Òiòka, kiu estante blinda je ambaŭ okuloj, estis neniam, eĉ unu fojon ne, venkita, dum Hanibalo, ankaŭ blinda, sed nur je unu okulo,
+armeestro et non est infitiandum, Hannibalem tanto praestitisse ceteros imperatores prudentia, quanto populus Romanus antecedat fortitudine cunctas nationes, kiel skribas Cornelius Nepos, sed vere pli granda ol Hanibalo estis Òiòka, kiu estante blinda je ambaŭ okuloj, estis neniam, eĉ unu fojon ne, venkita, dum Hanibalo, ankaŭ blinda, sed nur je unu okulo,
 
 certe akiris multajn venkojn, sed estis ankaŭ plene venkita,
 
@@ -5220,9 +5064,7 @@ MIAJ INFANOJ
 
 Posttagmeze mi sidas ĉe malfermita fenestro kaj uzante la
 
-trankvilon, kiam la infanoj ne estas hejme, mi legas Marlitte. Kvankam mi enprofundiĝis en la romanon, mi subite in-
-
-terrompas la legadon, formetas la libron kaj kliniĝante el la
+trankvilon, kiam la infanoj ne estas hejme, mi legas Marlitte. Kvankam mi enprofundiĝis en la romanon, mi subite interrompas la legadon, formetas la libron kaj kliniĝante el la
 
 fenestro, mi rigardas ĉiudirekten. Malgraŭ enprofundiĝo, mi
 
@@ -5230,9 +5072,7 @@ ekaŭdis en la bruo de pluraj viraj voĉoj sur la strato la dolĉan voĉeton de 
 
 neatendinte.
 
-Mi ne eraris: jen, tie, la infanoj kun Marinjo revenas hejmen de la promeno. Ivaĉjo babilas pri io kaj kiam ili prok-
-
-simiĝas al la domo, mi jam distingas la vortojn: … ”taj mi ne
+Mi ne eraris: jen, tie, la infanoj kun Marinjo revenas hejmen de la promeno. Ivaĉjo babilas pri io kaj kiam ili proksimiĝas al la domo, mi jam distingas la vortojn: … ”taj mi ne
 
 plu tusas — — cu ne Majo? Mi jam povas manzi terpomojn
 
@@ -5335,9 +5175,7 @@ Kiam mi diris tion al la infanoj, mia Elenjo ne bezonis pli:
 
 ŝi ekploris, kortuŝe ĝemante, tute alimaniere ol ŝi kutime ploras, se okazas io kontraŭ ŝia volo.
 
-Vane mi pens ŝin ĝojigi, ke la pasereto fartas ja bone, nenio ĝin doloras, neniu povas ĝin malbone trakti k.s. ŝia dolo-
-
-rigita koreto tre estis trankviligehla.
+Vane mi pens ŝin ĝojigi, ke la pasereto fartas ja bone, nenio ĝin doloras, neniu povas ĝin malbone trakti k.s. ŝia dolorigita koreto tre estis trankviligehla.
 
 Ivaĉjo ne konceptis tion ankoraŭ, nur embarasite li rigardis jen Elenjon, jen min, jen la mortintan pasereton.
 
@@ -5406,9 +5244,7 @@ Tio kortuŝis min ĝis ploro.
 
 prenante lin sur la brakojn.
 
-Sed li rapidis sin liberigi. Lin okupis la deziro ripari la faritan eraron, kiu laŭvere estis eraro de la patrino. Li malsu-
-
-prenpaŝetis la ŝtuparon por serĉi la elĵetitan fungon kaj baldaŭ mi ekaŭdis lian agrablan voĉeton: li plendis al iu, ke li
+Sed li rapidis sin liberigi. Lin okupis la deziro ripari la faritan eraron, kiu laŭvere estis eraro de la patrino. Li malsuprenpaŝetis la ŝtuparon por serĉi la elĵetitan fungon kaj baldaŭ mi ekaŭdis lian agrablan voĉeton: li plendis al iu, ke li
 
 difektis la fungeton kaj panjo manfrapis lin pro tio.
 
@@ -6878,9 +6714,7 @@ La patro nun montris al ŝi kaj diris mallonge: ”Tio estas do via patrino.”
 
 Kaj ĉu vi mem pentris ŝian portreton?”
 
-”Mi ne pentris ĉi tiun drapiraĵon. Mi alportis ĝin el forlasita domo, en kiu mortis iu maljuna viro. Li ne havis heredan-
-
-tojn kaj ŝuldis al mi iom da mono. Mi prenis la drapiraĵon en
+”Mi ne pentris ĉi tiun drapiraĵon. Mi alportis ĝin el forlasita domo, en kiu mortis iu maljuna viro. Li ne havis heredantojn kaj ŝuldis al mi iom da mono. Mi prenis la drapiraĵon en
 
 konsento kun la oficoj. Cetere mi ne diris al vi, ke via patri-no mortis.”
 
@@ -6900,9 +6734,7 @@ via patrino mem kaj ne portreto.”
 
 Mi malesperis kaj estis kapabla fari ĉian frenezaĵon. Mi tiam
 
-faris la unuan kaj la lastan fojon en mia vivo versojn. Mia tiama animstato senkulpigas de ĉio. Ne estis sufiĉa unu ridin-
-
-daĵo, mi kronis ĝin per alia. Mi nome recitis laŭtvoĉe, kion mi kompilis kaj estis eĉ larme kortuŝita. Dum tio mi fiksis la okulojn sur la drapiraĵon, ĉar mia poemo kantis tiun ĉi pentritan knabinon — la solan, kiun mi entute konis. Jen ekmovis sin
+faris la unuan kaj la lastan fojon en mia vivo versojn. Mia tiama animstato senkulpigas de ĉio. Ne estis sufiĉa unu ridindaĵo, mi kronis ĝin per alia. Mi nome recitis laŭtvoĉe, kion mi kompilis kaj estis eĉ larme kortuŝita. Dum tio mi fiksis la okulojn sur la drapiraĵon, ĉar mia poemo kantis tiun ĉi pentritan knabinon — la solan, kiun mi entute konis. Jen ekmovis sin
 
 subite la bildo, la knabino laŭte ekridis.
 
@@ -6918,9 +6750,7 @@ mi!”
 
 Mi forgesis la faritan ofendon kaj ekprenis la manon, kiu
 
-estis mola kiel la plumoj de tiu pavo, kiun la knabino ĵus kalumniis. Sammomente mi estis levita de la planko per ia mist-
-
-era forto kaj staris ĉe la flanko de la knabino sub la floranta peonio. La pentrita horizonto komencis profundiĝi kaj estis
+estis mola kiel la plumoj de tiu pavo, kiun la knabino ĵus kalumniis. Sammomente mi estis levita de la planko per ia mistera forto kaj staris ĉe la flanko de la knabino sub la floranta peonio. La pentrita horizonto komencis profundiĝi kaj estis
 
 al mi, kvazaŭ mi estus falanta en abismon. Mi sentis kapturnon. Sed tio baldaŭ pasis. Mi aŭdis kanti la birdojn kaj la akvo en lageto ekondiĝis. ĉio spiris veran vivon. La knabino kondukis min en la palacon kaj dumvoje diris al mi, ke ŝi nomas
 
@@ -6972,9 +6802,7 @@ rigardis tiun klopodon, tiun hastadon, tiun konstantan hipokritecon kaj mensogoj
 
 oni diras — kvazaŭ mi estus bakita el alia pasto. Mi estis forgesanta, kiel facile estis por mi eviti ĉion ĉi, ĉar mi ne havis propran intereson je la tera mondo kaj ĉar mia propra mi
 
-venis en neuiujn rilaton kaj cirkonstancojn kun la ceteraj homoj. Mia memfiero estis punita. Mi ridis konstante la vante-
-
-con de aliaj, kaj mia propra vanteco min pereigis. Nome, foje.
+venis en neuiujn rilaton kaj cirkonstancojn kun la ceteraj homoj. Mia memfiero estis punita. Mi ridis konstante la vantecon de aliaj, kaj mia propra vanteco min pereigis. Nome, foje.
 
 kiam mi rigardis tra la fenestro kaj vartis vin, min kaptis la ideo montri al vi la straton, en kiu mi vivis. Jen mi vidas ĝuste ĉe nia domo junan knabinon konversacianta kun juna viro. Li
 
@@ -7657,9 +7485,7 @@ de l’ eta Linjo.
 
 ”Kara Maria”, li diris, eksidis al ŝi kaj prenis ŝin je mano ”ĉu vi pardonos al via urso? Vintro estis por li, li eniris en sian kuŝejon kaj dormis.”
 
-Al Maria ŝajnis, ke aperis nova, ĝis nun nesentita, malzorgita feliĉo. Eĉ en la unuaj tagoj de sia edzeco ŝi ne estis ani-me tiel proksima al Karlo, kiel hodiaŭ post ekscita kaj emo-
-
-cia sceno. Hodiaŭ ŝi vidis sian edzon pasie emociitan, ŝi eksentis la tutan pezon de lia kolero, pripensis lian volon, forton kaj samtempe ankaŭ la purecon kaj ardon de lia amo. Kaj
+Al Maria ŝajnis, ke aperis nova, ĝis nun nesentita, malzorgita feliĉo. Eĉ en la unuaj tagoj de sia edzeco ŝi ne estis ani-me tiel proksima al Karlo, kiel hodiaŭ post ekscita kaj emocia sceno. Hodiaŭ ŝi vidis sian edzon pasie emociitan, ŝi eksentis la tutan pezon de lia kolero, pripensis lian volon, forton kaj samtempe ankaŭ la purecon kaj ardon de lia amo. Kaj
 
 ŝiaj sinceraj vortoj, ŝia konfeso venkis. ŝi ja por li valoras pli multon ol greno, plugiloj, amasoj da fojno! Kiel eklarmis liaj
 
@@ -7700,9 +7526,7 @@ kutimiĝis al tio kaj fariĝis oportunema. Virino neklera, kun
 
 nesentema koro, facile kutimiĝas al la neglektado de la edzo,
 
-multaj eĉ ĝojas pri sia libereco — sed virino kun pli profunda animo, virino ambicia, virino de delikataj nervoj ne elte-
-
-nas longe la stultan cinismon de la edzo kaj senpripense serĉas ian trankviligon.
+multaj eĉ ĝojas pri sia libereco — sed virino kun pli profunda animo, virino ambicia, virino de delikataj nervoj ne eltenas longe la stultan cinismon de la edzo kaj senpripense serĉas ian trankviligon.
 
 ”Sed nun vi estas tute mia”, ŝi diris kaj metis ambaŭ manojn sur liajn fortajn ŝultrojn. ŝia vizaĝo ekflamis pro beleco, pro feliĉtriumfo.
 
@@ -7722,13 +7546,9 @@ vizaĝo.
 
 ”Eĉ amindumi vi scipovas! Dio mia — mi estas feliĉa, Karlo! Ni jam neniam fremdiĝos, neniam ĉesos nia amo. ĉu vi
 
-remoras je la vortoj de mia patro, kiam vi prezentis al li Rudopolskë-n, kaj ’ĉu vi lin bezonas?’ li diris kaj lia vizaĝo nub-kovriĝis. Ofte mi cerbumadis pri liaj vortoj. Hodiaŭ mi kon-
+remoras je la vortoj de mia patro, kiam vi prezentis al li Rudopolskë-n, kaj ’ĉu vi lin bezonas?’ li diris kaj lia vizaĝo nub-kovriĝis. Ofte mi cerbumadis pri liaj vortoj. Hodiaŭ mi konfesas, ke ni lin bezonis; en mi estis io subpremita, neevoluita. Mi klopodis kapti vin, mi volis nomi vin la mia, per tuta
 
-fesas, ke ni lin bezonis; en mi estis io subpremita, neevoluita. Mi klopodis kapti vin, mi volis nomi vin la mia, per tuta
-
-animo mi sopiris, ke vi estu la mia — sed mankis al mi organo, mankis forto. La amo kaj la vivo flugis kun mi kiel balo-
-
-no — mi ne rimarkis, ĉu kaj kiel mi flugas. Mi etendis la manon — ĉie silente, dezerte. .
+animo mi sopiris, ke vi estu la mia — sed mankis al mi organo, mankis forto. La amo kaj la vivo flugis kun mi kiel balono — mi ne rimarkis, ĉu kaj kiel mi flugas. Mi etendis la manon — ĉie silente, dezerte. .
 
 
 Tio estis la mondo, la homoj kun kiuj mi naĝas en la sama
@@ -9758,9 +9578,7 @@ por ke li ŝin pli bone vidu. Li ankoraŭ ne konfesis al ŝi, ke li ŝin volonte
 
 —Kian, puran vizaĝon ŝi havas — li pensis. Profileton! Rozkoloran nuancon de virga freŝa juneco… ŝi duonfermas la
 
-palpebrojn kaj el la nigraj grandaj okuloj restas nur mallarĝeta, hela, brilanta strieto, rubandeto. Kvazaŭ ŝi timus de tiuj fortaj tonoj de l’ muziko… Orelringoj oraj, similaj al frosti-
-
-ĝinta guto, kiel ili tremas, kiel ili tremas, se ŝi ekmovas tiun ĉarman, belan kapeton. Kia pureco! Dio! Kaj li fumas cigaredon. ĉu ŝi tiel sopiras, tiel sentas, kiel mi? ĉu ŝin ĉio tiel pelas al mi, kiel min al ŝi? Se mi malkaŝus ĉion, ĉu fortiĝus ĉe ŝi la amo, ĉu ŝi rigardus min tiel, kiel mi nune rigardas ŝin? Ne.
+palpebrojn kaj el la nigraj grandaj okuloj restas nur mallarĝeta, hela, brilanta strieto, rubandeto. Kvazaŭ ŝi timus de tiuj fortaj tonoj de l’ muziko… Orelringoj oraj, similaj al frostiĝinta guto, kiel ili tremas, kiel ili tremas, se ŝi ekmovas tiun ĉarman, belan kapeton. Kia pureco! Dio! Kaj li fumas cigaredon. ĉu ŝi tiel sopiras, tiel sentas, kiel mi? ĉu ŝin ĉio tiel pelas al mi, kiel min al ŝi? Se mi malkaŝus ĉion, ĉu fortiĝus ĉe ŝi la amo, ĉu ŝi rigardus min tiel, kiel mi nune rigardas ŝin? Ne.
 
 Mi neniom malkaŝos. Mi atendos, ĉu ŝi ion konfesos. Ne. Mi
 
@@ -10034,10 +9852,7 @@ ja vere, ke la kompatinda Tureâek ne estus forkurinta eĉ antaŭ unu ”rempara
 
 terurajn aferojn pri la nigra kelaro, kien laŭdire provoso Masslinger — maljuna, ruĝhara serĝento servinta proksimume kvardek jarojn — arestis ĉiun, kiun oni kaptis en la fosaĵo, kvankam neniu povis paroli laŭ propra sperto.
 
-Sed tamen estis momentoj, kiam viviĝis la morta, griza vizaĝo de Tureâek. Okazis tiel, kiam iu el ni rakontis pri libro, kiun li ricevis kaj tralegis. Tiam aŭskultis Tureâek plej atente, en lia vizaĝo kvazaŭ lumiĝus, liaj okuloj rapide palpebru-
-
-
-mis, lipoj ektremis, ĉiu vejneto ludis en lia vizaĝo. Kaj kiam estis elĉerpita la ĝenerala atento kaj la nekonstantaj pensoj
+Sed tamen estis momentoj, kiam viviĝis la morta, griza vizaĝo de Tureâek. Okazis tiel, kiam iu el ni rakontis pri libro, kiun li ricevis kaj tralegis. Tiam aŭskultis Tureâek plej atente, en lia vizaĝo kvazaŭ lumiĝus, liaj okuloj rapide palpebrumis, lipoj ektremis, ĉiu vejneto ludis en lia vizaĝo. Kaj kiam estis elĉerpita la ĝenerala atento kaj la nekonstantaj pensoj
 
 knabaj turnis sin al alia direkto, tenis sin sola Tureâek ĉe la rakontanto kaj avide eligis el si:
 
@@ -10059,17 +9874,13 @@ plori li ne sciis laŭ infana maniero. La bubaĉo ĝehák, la plej granda senta�
 
 ”Kiel Tureâek, tiel ploras pavianoj!”
 
-ĉu li vidis iam plori pavianon, ne estas konstatite. Pavianon vidi li povis, ĉar en la Malgranda Placo ofte starigis me-
-
-naĝerio sian tendon, kiam ajn ĝi oniris en la remparon de nia
+ĉu li vidis iam plori pavianon, ne estas konstatite. Pavianon vidi li povis, ĉar en la Malgranda Placo ofte starigis menaĝerio sian tendon, kiam ajn ĝi oniris en la remparon de nia
 
 citadelo. ĝehák estis aĉega bubo, sed iom da vero estis en tiu komparo. Al ni ĉiuj ceteraj ĝehák iel malfermis la okulojn, ni poste estus ŝatintaj vidi ploron de Tureâek, sed Tureâek des
 
 pli forte sin gardis.
 
-Sed iam tamen Tureâek denove ekploris. Esti, posttagmeza instruado, jam alproksimiĝis la kvara horo, kiam ektumul-
-
-tis io en la pli malantaŭaj benkoj, kie sidis Tureâek.
+Sed iam tamen Tureâek denove ekploris. Esti, posttagmeza instruado, jam alproksimiĝis la kvara horo, kiam ektumultis io en la pli malantaŭaj benkoj, kie sidis Tureâek.
 
 ”Kion vi tie faraĉas?” ekkriis la sinjoro instruisto.
 
@@ -10108,9 +9919,7 @@ perdos ĝin. ĉar ĉio, kio estis alportita de iu en la lernejon
 
 krom la instruaj helpiloj, estis konfiskita, se ĝi estis kaptita.
 
-Tureâek sciis tion kaj lia maldika vizaĝo nun denove tute ekploris, ne plu pro malsato, sed pro tiu senpova infana male-
-
-spero antaŭ la ĉiopovo de la instruisto. Li ne manĝis — kaj li estos senigita de trezoro, kiun li certe longe sopiris.
+Tureâek sciis tion kaj lia maldika vizaĝo nun denove tute ekploris, ne plu pro malsato, sed pro tiu senpova infana malespero antaŭ la ĉiopovo de la instruisto. Li ne manĝis — kaj li estos senigita de trezoro, kiun li certe longe sopiris.
 
 Ni nun vere vidis, ke li plora, kiel paviano, sed neniu el ni
 
@@ -10143,10 +9952,7 @@ liaj okuloj estis superfluitaj de larmoj, kiujn Tureâek tiel ŝparadis. Kaj kun
 
 La instruisto ekrigardis lin. Certe li kompatis la knabon en
 
-tiu momento. Eble eĉ la libro mem metis lin en alian humoron. Estis libro bonega, nenia ”Babinskë, estro de la rabi-
-
-
-literoj, kiu enhavis tre pipritajn detalojn pri la petolaĵoj de Eulenspiegel, kun krudaj, tre kompreneblaj lignogravuraĵoj.
+tiu momento. Eble eĉ la libro mem metis lin en alian humoron. Estis libro bonega, nenia ”Babinskë, estro de la rabiliteroj, kiu enhavis tre pipritajn detalojn pri la petolaĵoj de Eulenspiegel, kun krudaj, tre kompreneblaj lignogravuraĵoj.
 
 Li tiel dum momento rigardis la infanon, li foliumis la libron, fermis ĝin, metis sur la katedron kaj diris:
 
@@ -10617,9 +10423,7 @@ Oni skribis la jaron 1827. La veturilo ruliĝis tra la stratoj; la gaja krietado
 
 Subite ekpuŝo. La omnibuso haltis. Ili estis ”ĉe la elefanto”, ĉe la fino de ilia vojaĝo. La maljuna viro rigardis post la foriranta familio. La malgranda silentema knabo memorigis al li iun
 
-konatan, tre konatan kaj bonan, kiu estis nun morta. La maljunulo observis longtempe enpense la aeron post li kaj pos-
-
-te per pezaj paŝoj foriris en la prezentitan al li ĉambron.
+konatan, tre konatan kaj bonan, kiu estis nun morta. La maljunulo observis longtempe enpense la aeron post li kaj poste per pezaj paŝoj foriris en la prezentitan al li ĉambron.
 
 
 Estis malserena, pluva mateno.
@@ -10659,13 +10463,9 @@ Io alia, malproksima de literaturo cent mejlojn, gvidis liajn
 
 paŝojn kaj ardigis liajn pensojn. Venadis rememoroj kaj ĉiu
 
-havis sian doloron … malbonan, silenteman, maljunulan doloron. Tiu pri kiu li rememoris observante la stratojn kun mi-
+havis sian doloron … malbonan, silenteman, maljunulan doloron. Tiu pri kiu li rememoris observante la stratojn kun mieno de malamikeco, estis lia filo, tiom simila al la knabo el la omnibuso. La fino de ĉi tiu filo vekis malamon kontraŭ la poeto en la koro de la patro. Ho, li estis bela knabo, blondhara, gracia knabo kun bluaj, revaj okuloj. En la karesemon al la
 
-eno de malamikeco, estis lia filo, tiom simila al la knabo el la omnibuso. La fino de ĉi tiu filo vekis malamon kontraŭ la poeto en la koro de la patro. Ho, li estis bela knabo, blondhara, gracia knabo kun bluaj, revaj okuloj. En la karesemon al la
-
-stranga kaj malmulte komprenata infano kunfluis ĉiu ambezono de la severa soldata prokuroro. Rememoro pri la mor-
-
-tinto venigis lin al Weimar. Kaj nun, kiam li rememoris pri la
+stranga kaj malmulte komprenata infano kunfluis ĉiu ambezono de la severa soldata prokuroro. Rememoro pri la mortinto venigis lin al Weimar. Kaj nun, kiam li rememoris pri la
 
 
 knabo ripozanta en nefama kampara tombejo, pri la lasta el
@@ -11949,9 +11749,7 @@ Kriehuber disŝiris la koverton, solene elprenis duonfolion
 
 de plenlitografita papero kaj legis, ke oni supozas, ke malamika divizio estis okupinta Pĝíbram-on kaj sendas nun sian
 
-brigadon kontraŭ nin marŝantajn kontraŭ ĝin. Ke nia pafista bataliono staras maldekstraflanke, ke ĉi tiun flankon de-
-
-fendas la unua kompanio komandata de leŭtenanto Machan,
+brigadon kontraŭ nin marŝantajn kontraŭ ĝin. Ke nia pafista bataliono staras maldekstraflanke, ke ĉi tiun flankon defendas la unua kompanio komandata de leŭtenanto Machan,
 
 kiu devas peni, okupi iun rokon, kiu laŭ la strategia vidpunkto estras la tutan regionon (leŭtenanto Machan, la filozofo,
 
@@ -11988,9 +11786,7 @@ ridado, pipa kaj cigara fumoj, svarmado de malhelbluaj figuroj, inter kiujn miks
 La sinjoroj estis grupigitaj ĉirkaŭ la generalo, maldika nervema patrono, kiun lia tuta brigado nomis la konfuzulo.
 
 
-”Malamiko en la forto de unu divizio estis okupinta Pĝíbramon kaj elsendis unu brigadon kaj tiel plu”, eksplikis la gene-
-
-ralo per raŭka voĉo, dishakante ĉiun vorton en du aŭ tri partojn, kaj finis atentigante pri la ĉeesto de la princa moŝto,
+”Malamiko en la forto de unu divizio estis okupinta Pĝíbramon kaj elsendis unu brigadon kaj tiel plu”, eksplikis la generalo per raŭka voĉo, dishakante ĉiun vorton en du aŭ tri partojn, kaj finis atentigante pri la ĉeesto de la princa moŝto,
 
 marŝalo arkiduko Albrecht, same kiel de la ĉefstabestro barono Beck.
 
@@ -12094,9 +11890,7 @@ Infera bruego; ĉe Hradec Králové en la plej penega batalo
 
 certe ne estis pli granda bruego.
 
-La malamiko, evidente konsternita, retiriĝis. Sed ne longtempe. La ĉenoj de ĝiaj vicoj plifortiĝis, plidensiĝis kaj ek-
-
-marŝis antaŭen.
+La malamiko, evidente konsternita, retiriĝis. Sed ne longtempe. La ĉenoj de ĝiaj vicoj plifortiĝis, plidensiĝis kaj ekmarŝis antaŭen.
 
 Machan trankvile rigardis la paf-ekbrilojn, trembrilojn de
 
@@ -12147,19 +11941,13 @@ Dudek sputegantaj pafilegoj ne povus fari pli grandan bruegon. Subita trumpetado
 
 La arbareton engalopis Kriehuber senspira. Li saltis de sur
 
-la ĉevalo, ĉirkaŭbrakis Machanon: ”Filozofo, filozofo!” li elpuŝis el si kaj longtempe ne kapablis diri ion pluan. Poste li elpoŝigis cigaron. ”Tio estas specialaĵo, prenu ĝin! Kaj ĉu vi scias, ke ni venkis, kaj ĉu vi scias, ke okaze de milito ni am-baŭ havus jam certa la Maria Terezia-ordenon?! M-a-r-i-a-T-
-
-e-r-e-z-i-a-n!”
+la ĉevalo, ĉirkaŭbrakis Machanon: ”Filozofo, filozofo!” li elpuŝis el si kaj longtempe ne kapablis diri ion pluan. Poste li elpoŝigis cigaron. ”Tio estas specialaĵo, prenu ĝin! Kaj ĉu vi scias, ke ni venkis, kaj ĉu vi scias, ke okaze de milito ni am-baŭ havus jam certa la Maria Terezia-ordenon?! M-a-r-i-a-Te-r-e-z-i-a-n!”
 
 Machan rakontis al li pri la vizitoj de Albrecht kaj Beck.
 
-”Vidu, kiel feliĉa vi estas! Malbenita knabo, vi faros karieron! Ni ambaŭ, filozofo, ni ambaŭ! Maria Terezia estus cer-
+”Vidu, kiel feliĉa vi estas! Malbenita knabo, vi faros karieron! Ni ambaŭ, filozofo, ni ambaŭ! Maria Terezia estus certa al ni! Kia feliĉo, kia feliĉo! Verku poemon pri tio!”
 
-ta al ni! Kia feliĉo, kia feliĉo! Verku poemon pri tio!”
-
-Kaj li rakontis: ”La malamiko koncentris siajn trupojn kontraŭ la arbareto, pri kiu li konjektis laŭ la pafado, ke ĝi estas eksterordinare forte okupita. La niaj repuŝis poste la malfo-rigitan flankon, ili premis ankaŭ la malamikan mezon kaj ek-
-
-atakis ĝin en la dorso.”
+Kaj li rakontis: ”La malamiko koncentris siajn trupojn kontraŭ la arbareto, pri kiu li konjektis laŭ la pafado, ke ĝi estas eksterordinare forte okupita. La niaj repuŝis poste la malfo-rigitan flankon, ili premis ankaŭ la malamikan mezon kaj ekatakis ĝin en la dorso.”
 
 
 Dum la returna marŝo alrajdis Kriehuberon la maldika generalo. Donante al li la manon li dankis lin eksterordinare
@@ -12172,9 +11960,7 @@ li, pri kio miregis ĉiuj, kiuj konis la avarecon de Kriehuber. Kaj longe kaj la
 
 kiel la marŝalo rajdis al li kaj diris: ”Bone tiel!” kaj kiel barono Beck diris al li: ”Restu ĉi tie kaj plimultigu la taĉmenton en la arbareto!”
 
-Kompreneble, ke ankaŭ lia leŭtenanto Machan estas bonega homo, kiu scias plenumi ordonojn. Ili ambaŭ havus la Ma-
-
-riaTerezia-ordenon, se tio estus okazinta en milito.
+Kompreneble, ke ankaŭ lia leŭtenanto Machan estas bonega homo, kiu scias plenumi ordonojn. Ili ambaŭ havus la MariaTerezia-ordenon, se tio estus okazinta en milito.
 
 Kaj poste vespere ebriegiĝis la bona Kriehuber ĝis muteco
 
@@ -12209,9 +11995,7 @@ li finludis ŝakpartion kaj kiu ĉiam havis alian opinion ol lia ĉiuvespera kun
 
 lokan tombejon. ”Se vi, same kiel mi, estus vidinta jam mortadi tiom da homoj, kiuj estis mortigitaj senkulpe, sole pro la homa profitemo … ”
 
-Oni disputadis eble jam duonan horon kun malsama sukceso kaj kun varia aprobo de la ceteraj klubanoj; la helppro-
-
-fesoso Lepaĝdefendis la vidpunkton, ke la homa societo ne
+Oni disputadis eble jam duonan horon kun malsama sukceso kaj kun varia aprobo de la ceteraj klubanoj; la helpprofesoso Lepaĝdefendis la vidpunkton, ke la homa societo ne
 
 rajtas aldoni al unu murdo aŭ al kelkaj tiaj krimoj ankoraŭ
 
@@ -12225,32 +12009,23 @@ estas necese simple detrui ĝin, ja en la intereso de la homa
 
 societo estus oportune, ekstermi la tutan genton de la murdisto, ĉar la emo al sangaj krimoj estas heredebla.
 
-La ceteraj sciis, ke doktoro Stepka intence troigas por inciti la kolereman Lepaĝal ankoraŭ pli akraj esprimoj kaj logi-
-
-kaj eraroj, kiuj gajigis la ceterajn klubanojn, kaj ili ridis do senĉese. Lepaĝfine kuraĝis eĉ aserti, ke verdire kulpo ne ekzistas kaj ke do ne ekzistu ankaŭ puno, ke la krimo estas simple malfeliĉo kaj nenio plu.
+La ceteraj sciis, ke doktoro Stepka intence troigas por inciti la kolereman Lepaĝal ankoraŭ pli akraj esprimoj kaj logikaj eraroj, kiuj gajigis la ceterajn klubanojn, kaj ili ridis do senĉese. Lepaĝfine kuraĝis eĉ aserti, ke verdire kulpo ne ekzistas kaj ke do ne ekzistu ankaŭ puno, ke la krimo estas simple malfeliĉo kaj nenio plu.
 
 En la sama momento okazis io neatendita. ĉe la supra tablorando, kie ĉiutage sidis maljuna apotekisto, pensiulo de
 
 apoteko, kiun eble jam de dudek jaroj gvidis lia filo, falis en-kadrigita gazeto, kun bruo simila al ekkrako de kanvergo, kaj
 
-malantaŭ ĝi aperis la maljuna, pergamena vizaĝo de la apotekisto kaj liaj okuloj pligrandigataj per dikaj okulvitroj. Ku-300
-
-
-time li ne miksiĝis en la klubajn disputojn kaj li eble unusola legadis la gazetojn elmetitajn en la klubejo. Sed kiam ajn li aŭdiĝis, ĉiam li parolis aferorilate. ĉe lia unua vorto ĉiuj eksilentis kaj aŭskultis.
+malantaŭ ĝi aperis la maljuna, pergamena vizaĝo de la apotekisto kaj liaj okuloj pligrandigataj per dikaj okulvitroj. Kutime li ne miksiĝis en la klubajn disputojn kaj li eble unusola legadis la gazetojn elmetitajn en la klubejo. Sed kiam ajn li aŭdiĝis, ĉiam li parolis aferorilate. ĉe lia unua vorto ĉiuj eksilentis kaj aŭskultis.
 
 Kiel ĉiam, la apotekisto ekparolis sen enkonduko:
 
 ”Kiam mia patro fine de la kvindekaj jaroj sendis min en la
 
-mondon, por ke mi akiru spertojn, mia unua vojaĝo kondukis min al Ruslando, kie la frato de mia onklo estis staba ku-
-
-racisto kaj estro de la garnizona malsanulejo en la fortikaĵo K-o en la rusa Polujo. Kiel la onklo bonvenis min, kiel li plaĉis al mi, estas aparta afero. Certe estas, ke dum la deĵoro li estis efektiva tirano, antaŭ kiu ĉiuj tremis, kaj ke eĉ al mi mem ne estis agrable dum lia ĉeesto. Kaj mi konfesas, ke retenis
+mondon, por ke mi akiru spertojn, mia unua vojaĝo kondukis min al Ruslando, kie la frato de mia onklo estis staba kuracisto kaj estro de la garnizona malsanulejo en la fortikaĵo K-o en la rusa Polujo. Kiel la onklo bonvenis min, kiel li plaĉis al mi, estas aparta afero. Certe estas, ke dum la deĵoro li estis efektiva tirano, antaŭ kiu ĉiuj tremis, kaj ke eĉ al mi mem ne estis agrable dum lia ĉeesto. Kaj mi konfesas, ke retenis
 
 min tiam en K-o, dum tutaj dekkvar tagoj, nur unu kruelaĵo.
 
-En la fortikaĵa malsanulejo kuŝis deliktulo kondamnita al pafmorto, ĉefserĝento Lemaninskë. Li alpafis kolonelon per pi-
-
-stolo kaj poste li pafvundis sin mem. Li vendis sian horloĝon, aĉetis dutuban pistolon, kuraĝigis sin per brando kaj, kiam la kolonelo enpaŝis la batalion-kancelarion, li alpafis lin, trapafis liajn tendenojn inter la polekso kaj montrofingro. La kolonelo, kune kun sia adjutanto, fuĝis kaj kaŝis sin post baraĵoj,
+En la fortikaĵa malsanulejo kuŝis deliktulo kondamnita al pafmorto, ĉefserĝento Lemaninskë. Li alpafis kolonelon per pistolo kaj poste li pafvundis sin mem. Li vendis sian horloĝon, aĉetis dutuban pistolon, kuraĝigis sin per brando kaj, kiam la kolonelo enpaŝis la batalion-kancelarion, li alpafis lin, trapafis liajn tendenojn inter la polekso kaj montrofingro. La kolonelo, kune kun sia adjutanto, fuĝis kaj kaŝis sin post baraĵoj,
 
 kvankam la ĉefserĝento havis en la pistolo ankoraŭ unusolan
 
@@ -12271,13 +12046,9 @@ pulvo kaj plumbo kaj tuj venontan tagon li estis mortpafota.
 
 Sed kiam li estis rekondukata al la kazemato, li saltis sur la pavimon tra la koridora fenestro kaj rompis ambaŭ siajn krurojn. Duonan jaron daŭris, ĝis ili resanigis liajn krurojn, sed Lemaninskë komencis sputegi sangon. Tio estis lia malnova
 
-malsano; dum manovroj li akiris ie ftizon kaj estis komandita en la batalionkacelarion, por provi, ĉu lia malsano plibo-
+malsano; dum manovroj li akiris ie ftizon kaj estis komandita en la batalionkacelarion, por provi, ĉu lia malsano pliboniĝos.
 
-niĝos.
-
-i ne pliboniĝis kaj, laŭ la ordono de la kolonelo, Lemaninskë estis sendota hejmen de la regimento. uste tial li al-
-
-pafis la kolonelon, kiun li kulpigis ankaŭ pri sia malsano, ĉar dum ekzerco ŝvitoplena li devis travadi riveron laŭ lia ordono. Kiam do aperis la sango, kontente ekspiris precipe la ok
+i ne pliboniĝis kaj, laŭ la ordono de la kolonelo, Lemaninskë estis sendota hejmen de la regimento. uste tial li alpafis la kolonelon, kiun li kulpigis ankaŭ pri sia malsano, ĉar dum ekzerco ŝvitoplena li devis travadi riveron laŭ lia ordono. Kiam do aperis la sango, kontente ekspiris precipe la ok
 
 pafistoj de la bataliono, kiuj estis komanditaj fari la lastan servon al sia kamarado. Sed kiu en la regimento konjektis, ke
 
@@ -12289,9 +12060,7 @@ natura morto, tiu eraris.
 
 li estus generalo. Lemaninskë estis kuracata laŭ ĉiuj eblaj metodoj, oni verŝis vinon en lin, incitis lian stomakon per arse-niko, mallonge dirite pri li komenciĝis obstina lukto kun la
 
-morto, el kies brakoj oni nepre volis lin elŝiri, por povi transdoni lin al la morto. ĉio okazis laŭ la ordono de la nova kolonelo, al kiu oni devis ĉiutage raporti pri la farto de la ĉefserĝento. La kompatindulo ĉiam pli kadukiĝis kaj ne plu es-
-
-tis tro malproksime de la lasta elspiro, kiam subite lia sansta-to favore ŝanĝiĝis. Kaj ĝuste mia onklo estis tiu, kiu trovis la efikan rimedon, ke — laŭ la ordono ripetata preskaŭ ĉiutage
+morto, el kies brakoj oni nepre volis lin elŝiri, por povi transdoni lin al la morto. ĉio okazis laŭ la ordono de la nova kolonelo, al kiu oni devis ĉiutage raporti pri la farto de la ĉefserĝento. La kompatindulo ĉiam pli kadukiĝis kaj ne plu estis tro malproksime de la lasta elspiro, kiam subite lia sansta-to favore ŝanĝiĝis. Kaj ĝuste mia onklo estis tiu, kiu trovis la efikan rimedon, ke — laŭ la ordono ripetata preskaŭ ĉiutage
 
 
 — oni sukcesis restarigi Lemaninskën, tiom, ke li kapablu iri
@@ -12316,9 +12085,7 @@ korton, ĝuste al la angulo ĉirkaŭita de la ligna tabultegaĵo. Du soldatoj ku
 
 vespero, estis la freŝaj, blankaj segligneroj, kiujn soldatoj ŝutis en la kortangulon ĉirkaiŭitan de la lignaj tabuloj.
 
-Kaj la venontan tagon frumatene oni mortpafis Lemaninskën. Mi vidis la okazaĵon kaj ĝis mia morto neniam mi for-
-
-gesos. La korto estis malgranda kaj, kiel ĉie en la fortikaĵaj soldatkonstruaĵoj, ĉirkaŭata de altaj muroj, nur unu flanko
+Kaj la venontan tagon frumatene oni mortpafis Lemaninskën. Mi vidis la okazaĵon kaj ĝis mia morto neniam mi forgesos. La korto estis malgranda kaj, kiel ĉie en la fortikaĵaj soldatkonstruaĵoj, ĉirkaŭata de altaj muroj, nur unu flanko
 
 estis malfermita. Trans la muro, kiu en tiu direkto estis malpli alta kaj ekipita per pordego, estis videbla la fortikaĵa remparo kun kruda kornico kaj granda ŝtonŝildo, sur kiu la cara
 
@@ -12328,13 +12095,9 @@ kun ventmuelejo: estis tiel klare, ke la turniĝantaj muelejaj
 
 brakoj estis bone videblaj. En la korto staris en grupoj oficiroj parolante duonlaŭte, en unu angulo ariĝis serĝentoj de la
 
-bataliono, ĉe kiu servis la deliktulo, sed ĉiuj plejeble malproksimiĝis de la angulo ĉirkaŭata de la ligna tabultegaĵo. Ekblovetis freŝa venteto, la leviĝanta suno ekridetis per eta rebri-lo sur la flavetverda rempara herbo kaj malantaŭ la rempa-
+bataliono, ĉe kiu servis la deliktulo, sed ĉiuj plejeble malproksimiĝis de la angulo ĉirkaŭata de la ligna tabultegaĵo. Ekblovetis freŝa venteto, la leviĝanta suno ekridetis per eta rebri-lo sur la flavetverda rempara herbo kaj malantaŭ la remparo longsone ekkantis suprenfluganta alaŭdo. El la lunforma
 
-ro longsone ekkantis suprenfluganta alaŭdo. El la lunforma
-
-fortikaĵeto ĉirkaŭanta la remparon ekaŭdiĝis en la sama momento tamburo, frapoj de soldataj paŝoj kaj samtempe ekso-
-
-nis funebra sonorileto. La pordego malfermiĝis kaj en la korton enmarŝis la kompanio de Lemaninskë, en kies frunto raj-
+fortikaĵeto ĉirkaŭanta la remparon ekaŭdiĝis en la sama momento tamburo, frapoj de soldataj paŝoj kaj samtempe eksonis funebra sonorileto. La pordego malfermiĝis kaj en la korton enmarŝis la kompanio de Lemaninskë, en kies frunto raj-
 
 dis oficiro: La oficiroj salutis, eksonis du komandoj kaj la
 
@@ -12363,9 +12126,7 @@ lin antaŭ la kompanio kaj laŭtlegis la verdikton al li. Dum tio li spiregis ti
 
 Kiam ili tralegis la verdikton, eksalutis la provoso kaj post
 
-li ankaŭ la kondamnito kaj la gardistoj starigis sin flanken. La kondamnita ĉefserĝento staris nun inter la provoso kaj la pastro, kiuj apogis lin ambaŭflanke kaj estis evidente, ke li klopodas stari rekte kaj luktas kun nenio alia, krom kun sia malsano, sia korpa mizero, ĉe ĉiu spiro li malfermadis kaj refer-
-
-madis la lipojn.
+li ankaŭ la kondamnito kaj la gardistoj starigis sin flanken. La kondamnita ĉefserĝento staris nun inter la provoso kaj la pastro, kiuj apogis lin ambaŭflanke kaj estis evidente, ke li klopodas stari rekte kaj luktas kun nenio alia, krom kun sia malsano, sia korpa mizero, ĉe ĉiu spiro li malfermadis kaj refermadis la lipojn.
 
 La surĉevala oficiro demandis la deliktulon, ĉu li havas ian
 
@@ -12495,9 +12256,7 @@ silente, ĝis subite la helpprofesoro Lepaĝekkriis:
 
 ”Tio ne pruvas ja, ke la mortpuno estas justa!”
 
-La maljuna apotekisto ĝuste estis surmetanta la okulvitrojn. Dum la ekkrio de la profesoro liaj manoj haltis senpe-
-
-re apud la vizaĝo kaj la apotekisto mallonge ekrigardis la profesoron, preskaŭ li enpikis siajn okulojn en lin, poste li levis la gazeton de sur la tablo kaj denove li malaperis malantaŭ ĝi.
+La maljuna apotekisto ĝuste estis surmetanta la okulvitrojn. Dum la ekkrio de la profesoro liaj manoj haltis senpere apud la vizaĝo kaj la apotekisto mallonge ekrigardis la profesoron, preskaŭ li enpikis siajn okulojn en lin, poste li levis la gazeton de sur la tablo kaj denove li malaperis malantaŭ ĝi.
 
 I.epaĝen sia disputavideco eĉ ne komprenis, kion la apotekisto volis pruvi.
 
@@ -12980,17 +12739,13 @@ panbuleto, kiun la mastrino bakis por ili por la vojaĝo, kaj
 
 alpaŝas malrapide al la demandanto.
 
-”Kiom kostas la bovoj?” … Li plaŭdfrapas mane iliajn dorsojn. ”Hehej! kial vi etendas vin al fremda posedaĵo?”, li ek-
-
-krias subite la bovon, kiu etendis sin al la fojno de la malgrasa bovimo. ”Prefere prenu el la via … Paŭĉjo, donu al ili el la trifolio. ĵetu ankaŭ al la bovino tufon da ĝi, por ke ĝi ne enviu.
+”Kiom kostas la bovoj?” … Li plaŭdfrapas mane iliajn dorsojn. ”Hehej! kial vi etendas vin al fremda posedaĵo?”, li ekkrias subite la bovon, kiu etendis sin al la fojno de la malgrasa bovimo. ”Prefere prenu el la via … Paŭĉjo, donu al ili el la trifolio. ĵetu ankaŭ al la bovino tufon da ĝi, por ke ĝi ne enviu.
 
 Kiom kostas la bovoj, bofrato? Nur 95o kronojn, nenion pli.”
 
 ”Nur?”, moke diras la aĉetanto. I.i malsuprentiras la ĉapelon ĝis la okuloj, sed lia rigardo ŝateme, akre fiksiĝas al la koloj de la bovoj. ”ĉu ne mil kronojn? Tio estas pli ronda su-mo”, li diras sarkasme, sed la akran, trapenetran rigardon li ne forprenas de la bovoj. Kaj Mojòík, ekrimarkante tiun rigardon, ekpensas ruze: ”Vi ja estas la mia!”
 
-La aĉetanto rigardas la kapojn, pripalpadas la dorsojn, rigardas la dentojn, krurojn kaj ĉion, kio rigardeblas. Li mallaŭ-
-
-das ilin, kiel li nur scias — dum Mojòík laŭdas, kiel li scias —
+La aĉetanto rigardas la kapojn, pripalpadas la dorsojn, rigardas la dentojn, krurojn kaj ĉion, kio rigardeblas. Li mallaŭdas ilin, kiel li nur scias — dum Mojòík laŭdas, kiel li scias —
 
 kaj fiere malantaŭĵetante la kapon li foriras. Mojòík ekridetas kaj iras al la filo, sidanta sur la fasko antaŭ la bovoj kaj amu-zanta sin tie, ŝercante kun la konatuloj.
 
@@ -12999,9 +12754,7 @@ Ankaŭ li iras matenmanĝi. Li detranĉas peceton da lardo,
 
 salas kaj paprikas ĝin kaj kviete, malrapide, ne manĝegante,
 
-kvankam li estas malsata, li metas en la buŝon. Eĉ unu peceton li ne manĝis tute, kiam alpaŝis ree aĉetantoj. Mojòík la-
-
-sas la matenmanĝon kaj iras marĉandi, laŭdi. Lia buŝo estas
+kvankam li estas malsata, li metas en la buŝon. Eĉ unu peceton li ne manĝis tute, kiam alpaŝis ree aĉetantoj. Mojòík lasas la matenmanĝon kaj iras marĉandi, laŭdi. Lia buŝo estas
 
 plena de flataj vortoj, kaj la etaj, ridetantaj okuloj de temp’ al tempo flankenrigardas, kie staras la altstatura unua aĉetanto, kvazaŭ li alien rigardus, sed li observas kaj aŭskultas la marĉandon de Mojòík. ”Vi ja vidas, ke ili estas junaj, belaj kaj fortaj. Irigu ilin, por vidi kiel bele ili iras, kiel rekte ili metas la krurojn. Eĉ ne unu falĉas per ili, nek la maleoloj kunfra-piĝas al ili. Kaj fortaj ili estas! Kiom mi eluzadis ilin en la pasinta somero, ho, ho! Vi eĉ ne imagus, kion ĉion mi laboris kun ili! Kaj junetaj ili estas kiel kokidoj; ili kreskos kiel elefantoj…
 
@@ -13089,9 +12842,7 @@ kaj kunfermis la dentojn. Li trudis ĝin al mi ree, kaj mi ree
 
 rifuzis. Tiam li altiĝis kvazaŭ fantomo: la soldataj medaloj
 
-ŝprucis en flamoj sur lia brusto, la okuloj kvazaŭ volis elsalti el la kapo kaj sub la hirtiĝintaj lipharoj kriegis lia giganta buŝo: ”Vi fumos, jes, jes, jes fumos! …” La vipbato de la kanver-go trais mian tutan korpon; kaj poste alia sur la manojn, alia sur la vizaĝon, unu-du, kiel frapis lia malsaĝa mano, trudpen-se, senmedite. Fine mi prenis la pipon en la buŝon. ”Anko-
-
-raŭ… ankoraŭ …” elĵetadis liaj lipoj. Mi glutadis la fumon kun larmoj; estis svene al mi. Kaj super mia eta korpo, baraktan-ta en spasmo dolora, ridis la patro sonore, gaje, triumfe. De
+ŝprucis en flamoj sur lia brusto, la okuloj kvazaŭ volis elsalti el la kapo kaj sub la hirtiĝintaj lipharoj kriegis lia giganta buŝo: ”Vi fumos, jes, jes, jes fumos! …” La vipbato de la kanver-go trais mian tutan korpon; kaj poste alia sur la manojn, alia sur la vizaĝon, unu-du, kiel frapis lia malsaĝa mano, trudpen-se, senmedite. Fine mi prenis la pipon en la buŝon. ”Ankoraŭ… ankoraŭ …” elĵetadis liaj lipoj. Mi glutadis la fumon kun larmoj; estis svene al mi. Kaj super mia eta korpo, baraktan-ta en spasmo dolora, ridis la patro sonore, gaje, triumfe. De
 
 tiu tempo mi lin evitadis pro instinkto kiel besto, al kiu oni misfaris. Kaj li torturadis min denove pro nenio, senkonscia
 
@@ -13110,9 +12861,7 @@ forruliĝis.
 
 Kaj tamen ŝi neniam pledis por mi nek kompatis min.
 
-Kiam ŝi revenis kaj mi estis kuŝanta kun batita korpo kaj ĉirkaŭbandaĝita kapo, ŝi venis kaj flustris mallaŭte kaj sen emo-
-
-cio: ”Neesploreblaj estas la vojoj de Dio!” ŝiaj bluaj okuloj, eliĝintaj, gigantaj, okuloj profetinaj, min verŝajne eĉ ne vidis: ili estis kvazaŭ plenigitaj de eterneco. .
+Kiam ŝi revenis kaj mi estis kuŝanta kun batita korpo kaj ĉirkaŭbandaĝita kapo, ŝi venis kaj flustris mallaŭte kaj sen emocio: ”Neesploreblaj estas la vojoj de Dio!” ŝiaj bluaj okuloj, eliĝintaj, gigantaj, okuloj profetinaj, min verŝajne eĉ ne vidis: ili estis kvazaŭ plenigitaj de eterneco. .
 
 Sen la scio de la patro vizitadis la patrinon konfesprenanto.
 
@@ -13126,9 +12875,7 @@ estas senmezura en la ĉielon. Li parolis kun tremeta voĉo kaj
 
 volis, ke mi daŭre preĝu por la patro. Li rakontis al mi pri
 
-peko kaj punoj, li bruligadis antaŭ mi la fajron de la purgatorio kaj la fajran ardon de la sep inferaj zonoj. Iam li sen-
-
-vestigis min kaj frapis mian korpon per malgranda skurĝo,
+peko kaj punoj, li bruligadis antaŭ mi la fajron de la purgatorio kaj la fajran ardon de la sep inferaj zonoj. Iam li senvestigis min kaj frapis mian korpon per malgranda skurĝo,
 
 poste li forviŝis la sangon de miaj vundoj kaj nomis min ”Oferito Dia”. Post lia foriro mi restis ŝtoniĝinta kaj mi preĝis malespere, por ke oni min akceptu en la ĉielo.
 
@@ -13147,9 +12894,7 @@ la samaj; dum la ĉeesto de la patro mi revis pri la vivo de preĝoj, religia te
 
 Tio pelegis min de la unuaj revoj al la duaj, sen ĉeso, sen
 
-korpardono, regule kiel horloĝo, kvazaŭ du Voloj ĵetadus inter si mian kranion en vanta ludo. Mi povis neniam halti, ne-
-
-nie ekteni, mi fumadis tiujn halucinaciigajn opiajn cigaredojn de sonĝoj senĉese, preskaŭ en senkonscio.
+korpardono, regule kiel horloĝo, kvazaŭ du Voloj ĵetadus inter si mian kranion en vanta ludo. Mi povis neniam halti, nenie ekteni, mi fumadis tiujn halucinaciigajn opiajn cigaredojn de sonĝoj senĉese, preskaŭ en senkonscio.
 
 Kiam ili donis min en gimnazion, tio estis por mi ankoraŭ
 
@@ -13192,9 +12937,7 @@ komenciĝis denove, vipe pelante min de sensacoj al sensacoj,
 
 de revoj pri vivo al revoj pri senvivigo. Konfuzita, malespera pro doloro, mi serĉadis fremdajn vizaĝojn kaj fremdajn his-toriojn. Mi vivis en kluboj kaj ludejoj, mi partoprenis en ban-kedoj, kie oni post la noktomezo disbatas pokalojn, spegulojn
 
-kaj lustrojn. Mi estis ĉe dueloj kaj en strataj tumultoj mi serĉadis aventuron de morto. Kaj mi revenadis poste al mi, an-
-
-koraŭ pli soifanta, ankoraŭ pli nepersistema. Eble tial, ĉar mi ekkonis la malfirmecon de mia Mi, tiun eternan vivon kvazaŭ
+kaj lustrojn. Mi estis ĉe dueloj kaj en strataj tumultoj mi serĉadis aventuron de morto. Kaj mi revenadis poste al mi, ankoraŭ pli soifanta, ankoraŭ pli nepersistema. Eble tial, ĉar mi ekkonis la malfirmecon de mia Mi, tiun eternan vivon kvazaŭ
 
 sur ondoj, unu fojon en la alto, poste sendita en abismon, mi
 
@@ -13204,17 +12947,13 @@ kaj mirinda, kiel mia animo estas bela kaj mirinda.
 
 i estis tio, kio min tiris al la virinoj.
 
-Kaj mi havis feliĉon, feliĉon, se tiu ĉi vorto validas por homo kiel mi: amis min vendistinoj el butikoj kaj majestaj sin-
-
-jorinoj kun surpentritaj ungoj. Mi konis virinojn-florojn, kiuj brodas ĉielajn liliojn per manoj odorantaj de rezedo, kaj la
+Kaj mi havis feliĉon, feliĉon, se tiu ĉi vorto validas por homo kiel mi: amis min vendistinoj el butikoj kaj majestaj sinjorinoj kun surpentritaj ungoj. Mi konis virinojn-florojn, kiuj brodas ĉielajn liliojn per manoj odorantaj de rezedo, kaj la
 
 aliajn, kiuj frapetas, dum ekmateniĝas, sur pordojn hotelajn,
 
 ĉe flanko de amanto. Iujn mi forlasis sen tuŝeto kaj iujn post momento de volupto: ĉar la sekreto de unuj estis malardo; kaj
 
-de la aliaj, fajro. Mi malfermis iliajn animojn kvazaŭ ĉambrojn: kaj kiam aperis al mi iliaj unukoloraj muroj, mi foĝe-
-
-tis la ŝlosilojn kaj mi fuĝis al mi mem.
+de la aliaj, fajro. Mi malfermis iliajn animojn kvazaŭ ĉambrojn: kaj kiam aperis al mi iliaj unukoloraj muroj, mi foĝetis la ŝlosilojn kaj mi fuĝis al mi mem.
 
 Nun nur mi vidas la tutan sencelon de mia malespero; mi
 
@@ -13222,9 +12961,7 @@ estas alia ol la ceteraj, du voĉoj parolas en mi, duopa sopiro ludas per mia ko
 
 poreterne bruligitan de la duopa volo en mia animo.
 
-Kaj se io restis en mia vipita, turmentita korpo, tio estas: mi volus forgesi mian malĝojon, mian angoron, mian malespe-ron en la vizaĝkoloro de virino, — de virino, kiu eble ne estas el tiu ĉi mondo. ĉar kie mi trovos estaĵon, kiu estas sam-
-
-tempe fajro kaj glacio, samtempe vero kaj mensogo, samtempe doloro kaj samtempe volupto korpa kiel mia animo?
+Kaj se io restis en mia vipita, turmentita korpo, tio estas: mi volus forgesi mian malĝojon, mian angoron, mian malespe-ron en la vizaĝkoloro de virino, — de virino, kiu eble ne estas el tiu ĉi mondo. ĉar kie mi trovos estaĵon, kiu estas samtempe fajro kaj glacio, samtempe vero kaj mensogo, samtempe doloro kaj samtempe volupto korpa kiel mia animo?
 
 
 *(Stan. Kamaryt)*
@@ -13271,13 +13008,9 @@ kie mi, sidante sur benko, rigardis al Hradĉany. i estis pli
 
 gaja, pli hela ol alifoje, kaj la lazuro super ĝi ŝajnis al mi blua kiel cejano, ĉar mi estis satmanĝinta kaj sattrinkinta, kaj miaj pupiloj estis senigitaj de la nebulaĵo, kiu antaŭe eĉ la plej belajn aferojn kolorigis grize. La kafo, kiun mi matene trinkis, inundis ĉiujn miajn sensojn kiel mirakla suko. Mi eksentis
 
-forton de el radikoj kaj por tiu momento revenis al mi la konscio, ke mi estas juna floranta pomarbo. Peco da pano supe-
+forton de el radikoj kaj por tiu momento revenis al mi la konscio, ke mi estas juna floranta pomarbo. Peco da pano superis miajn melankoliojn, kaj mi rektigis la falegantan branĉaron. Se tiumomente estus post la rivero eksoninta: Kontraŭ
 
-ris miajn melankoliojn, kaj mi rektigis la falegantan branĉaron. Se tiumomente estus post la rivero eksoninta: Kontraŭ
-
-ilin!, mi tuj estus serĉinta ŝtonon kaj kurinta kun la demonstraciantoj. Mi ne demandus, kial kaj kontraŭ kiun. Kaj se ti-
-
-umomente estus brulintaj la Malnovurbaj Muelejoj, mi estus
+ilin!, mi tuj estus serĉinta ŝtonon kaj kurinta kun la demonstraciantoj. Mi ne demandus, kial kaj kontraŭ kiun. Kaj se tiumomente estus brulintaj la Malnovurbaj Muelejoj, mi estus
 
 la unua penetrinta en la fajron kaj vivriske elportinta malnovajn seĝojn. Mi estis sata, jen estis ĉio. Glaso da konjako, ĝu-eme eltrinkita post nekutime bona matenmanĝo, blankarde
 
@@ -13304,9 +13037,7 @@ forfloradis siringoj. Eĉ ne ekpensinte pri parkogardisto, mi tuj avide ekatakis
 
 Unue ili ne volis preni, ĉar mi estis kadukvestita, tamen poste ili lasis sin alidecidigi kaj prenis de mi unu post la alia, alfla-rante al ĝi kiel grandaj fraŭlinoj. Nur uni el ili forkuris de mi kaj eligis kontraŭ mi la langon. Sed tiun mi kuratingis, kaj kiel satisfakcion ŝi donis al mi beletan ruĝon sur siaj vangoj. An-kaŭ mi ruĝiĝis kaj sento de varmo, rememoro pri infanaĝo,
 
-ekbrulis en mi sub la blanka firmamento. Mi ekemis stratbube petoli. En la strato Jeâná mi haltis ĉe domangulo kaj mor-
-
-tigis muŝon, kiu eksidis sur afiŝo de ia Artekspozicio. La afiŝo prezentis nudan virinon kaj la muŝon mi alplaŭdis ĝuste me-ze de la mamoj. Iu alrigardis mian stratbubaĵon kaj mi rediris al li: ”Sinjoro, mi murdas nur pro galantaj motivoj. Mi ne toleras, ke sinjorinoj estu ĝenataj de muŝoj.” Kaj en tiu ĉi stato, kiu igis ĉion forgesi, mi eniris por tagmanĝi en restoraci-on en Vinohrady, strato de Havlíâek, ne rememorinte, ke hej-
+ekbrulis en mi sub la blanka firmamento. Mi ekemis stratbube petoli. En la strato Jeâná mi haltis ĉe domangulo kaj mortigis muŝon, kiu eksidis sur afiŝo de ia Artekspozicio. La afiŝo prezentis nudan virinon kaj la muŝon mi alplaŭdis ĝuste me-ze de la mamoj. Iu alrigardis mian stratbubaĵon kaj mi rediris al li: ”Sinjoro, mi murdas nur pro galantaj motivoj. Mi ne toleras, ke sinjorinoj estu ĝenataj de muŝoj.” Kaj en tiu ĉi stato, kiu igis ĉion forgesi, mi eniris por tagmanĝi en restoraci-on en Vinohrady, strato de Havlíâek, ne rememorinte, ke hej-
 
 me en la tirkesto mi lasis la guldenon.
 
@@ -13327,9 +13058,7 @@ po kvardek krejceroj kaj societo de etoficistoj, mi vekis atenton. Mi havis turm
 
 Ne sciante helpon, mi elkuris senĉapele antaŭ la gastejon
 
-kaj staris tie longe kun la malforta espero, ke mi ekvidos konatulon kaj prenos prunton de li. Sed vidante neniun, mi de-
-
-nove revenis en la gastejon, kie oni jam komencis priatenti
+kaj staris tie longe kun la malforta espero, ke mi ekvidos konatulon kaj prenos prunton de li. Sed vidante neniun, mi denove revenis en la gastejon, kie oni jam komencis priatenti
 
 min. Post momento mi ree elkuris eksteren kaj tiel mi ripetadis mian malesperan eksperimenton kelkfoje kun espero
 
@@ -13365,9 +13094,7 @@ unu kvaronhoro mi alportas vi la monon. Se vi volas, mi lasos al vi tie ĉi mian
 
 ŝi alsaltis al la pendhoko kaj deŝiris mian ĉapelon malsupren. ”Nu, tio ja estus helpo por mi!” ŝi ekkriaĉis. ”Tia ĉifono!
 
-Tio ne taŭgas eĉ sub la gladilon. Se vi per tio ĉi spekulaciis kontraŭ min, do vi estas bela fripono. Diru, sinjorino,” ŝi turniĝis al la gastejestrino, ”kiel mi traktu lin. Li ja estas sentaŭ-
-
-gulo, tio evidentiĝas jam laŭ lia rigardo! Li manĝegas kaj trinkas ĝissate kaj poste mienas kiel martiro!”
+Tio ne taŭgas eĉ sub la gladilon. Se vi per tio ĉi spekulaciis kontraŭ min, do vi estas bela fripono. Diru, sinjorino,” ŝi turniĝis al la gastejestrino, ”kiel mi traktu lin. Li ja estas sentaŭgulo, tio evidentiĝas jam laŭ lia rigardo! Li manĝegas kaj trinkas ĝissate kaj poste mienas kiel martiro!”
 
 ”Iru kun li al la policejo,” eksiblis la gastejestrino.
 
@@ -13420,9 +13147,7 @@ turnis inter la fingroj la guldenon kiel ardan karberon. ”ĉiuj diras tion. ĉ
 
 sentas tion, ke mi estas malbona persono. Sed tio estas jam
 
-de tiu pripalpado. ĉiu-ĉiu pripalpas min kaj mi ofende kondutas al mi mem kiel al hundo, se mi ne povas ofende kon-
-
-duti al homoj. Vi hazarde venis en la mezon de tiu kolero kaj
+de tiu pripalpado. ĉiu-ĉiu pripalpas min kaj mi ofende kondutas al mi mem kiel al hundo, se mi ne povas ofende konduti al homoj. Vi hazarde venis en la mezon de tiu kolero kaj
 
 mi —” ŝi ekhezitis.
 
@@ -13437,9 +13162,7 @@ malŝarĝon, ĉu? Vi mordita mordis: ĉu ne vere?”
 
 embarasa rideto.
 
-Ni staris momenton, ridetante unu al alia. ŝi ĉirkaŭrigardis en mia loĝejo kaj ĝia evidenta malriĉeco frapis ŝiajn oku-
-
-lojn.
+Ni staris momenton, ridetante unu al alia. ŝi ĉirkaŭrigardis en mia loĝejo kaj ĝia evidenta malriĉeco frapis ŝiajn okulojn.
 
 ”Vi estas sen laboro? Kion vi faras? ŝi demandis min subite.
 
@@ -13449,9 +13172,7 @@ lojn.
 
 pensis, ke vi estas sentaŭgulo.”
 
-”Nu, kompreneble sentaŭgulo. Tion vi divenis…” mi ekridis, kaj ŝi komencis de malproksime kompreni la interligite-
-
-con de ĉiuj tiuj amaraĵoj, kiujn devas gustumi ĉiu juna ambicia homo, kiu perfidis la arbarojn kaj iris por konkeradi ridetojn de granda urbo. ŝi prezentis al mi la manon.
+”Nu, kompreneble sentaŭgulo. Tion vi divenis…” mi ekridis, kaj ŝi komencis de malproksime kompreni la interligitecon de ĉiuj tiuj amaraĵoj, kiujn devas gustumi ĉiu juna ambicia homo, kiu perfidis la arbarojn kaj iris por konkeradi ridetojn de granda urbo. ŝi prezentis al mi la manon.
 
 ”Diru al mi, ke vi ne koleras,” ŝi ekpetis kaj premis miajn
 
@@ -13486,9 +13207,7 @@ Nokte antaŭ la dekdua ŝi frapis mian pordon. Ankaŭ poste
 
 iutage ŝi ne venis kaj mi ricevis de ŝi leteron el la Novurba
 
-Malliberejo. Oni malliberigis ŝin, ŝi morde vundis la restoraciestron. Mi forvojaĝis al kamparo kaj reveninte mi ne retro-
-
-vis ŝin plu.
+Malliberejo. Oni malliberigis ŝin, ŝi morde vundis la restoraciestron. Mi forvojaĝis al kamparo kaj reveninte mi ne retrovis ŝin plu.
 
 
 *(T. Pumpr.)*
@@ -13502,9 +13221,7 @@ PRI LA HOMO NESCIANTA,
 
 KIAM LI NASKIIS
 
-Mi opinias, ke mi jam unufoje skribis tion, ke en unu afero okupis nia familio dum kelkaj jardekoj la unuan lo-
-
-kon antaŭ ĉiuj familioj en malnova Brázdim: en nombro de
+Mi opinias, ke mi jam unufoje skribis tion, ke en unu afero okupis nia familio dum kelkaj jardekoj la unuan lokon antaŭ ĉiuj familioj en malnova Brázdim: en nombro de
 
 infanoj. Eble ne pro tio, ke en aliaj familioj estus estinta manko de tiuj utilaj kreaĵoj. Ankaŭ aliloke estis sufiĉe da infanoj, sed tiom, kiom ĉe ni, estis nenie. Eĉ se iu estis mortinta; sed tio okazis malofte; la patro diradis duonŝerce-duonserioze, ke eĉ se oni nin batus per draŝiloj, tamen nenio okazus al ni. Eĉ se la pli elkreskintaj foriris en la mondon, en nia kabano estis ĉiam multaj infanoj, terure multaj.
 
@@ -13621,9 +13338,7 @@ Nome, diversaj amikoj komencis min esploradi, kiam do mi
 
 naskiĝis kaj demandadis ĉiam pli insiste kaj kun fervoro inda
 
-je pli bona afero. Certe mi naskiĝis, sed kiam, tion mi ne sci-as. La tagon post la edziĝfesto demandis min ankaŭ mia edzino, kiam mi naskiĝis. Mi hontis — en la tago post la edziĝ-
-
-festo — ke mi ne scias tian memkompreneblan aferon, do mi
+je pli bona afero. Certe mi naskiĝis, sed kiam, tion mi ne sci-as. La tagon post la edziĝfesto demandis min ankaŭ mia edzino, kiam mi naskiĝis. Mi hontis — en la tago post la edziĝfesto — ke mi ne scias tian memkompreneblan aferon, do mi
 
 diris al ŝi jaron kaj tagon, kiajn la salivo portis al mi sur la
 
@@ -13634,13 +13349,9 @@ jam dum longa vico de jaroj kiel mia festotago. Sed vero tio
 
 ne estas. Cetere al mi ĉiam sufiĉis la konscio, ke mi naskiĝis; kiam tio estis, pri tio mi neniam cerbumadis. Sed kiam al mi
 
-la amikoj tiel insiste metadis tiun demandon, komencis ankaŭ min interesi la tago kaj jaro de mia naskiĝo, ĉar mi opi-
+la amikoj tiel insiste metadis tiun demandon, komencis ankaŭ min interesi la tago kaj jaro de mia naskiĝo, ĉar mi opiniis, ke la amikoj intencas donaci al mi ion kaj ke estus faci-lanime senigi sin de tiu donaceto. Kaj ĉar ne estas malbona
 
-niis, ke la amikoj intencas donaci al mi ion kaj ke estus faci-lanime senigi sin de tiu donaceto. Kaj ĉar ne estas malbona
-
-ago primensogi la edzinon, sed estas abomene trompi amikojn, mi decidis radikalan agon. Mi skribis al la sinjoro pa-
-
-roęstro en Sluhy kaj petis lin respektplene, alsendi eltiron el la matrikulo, kiutage kaj kiujare mi naskiĝis; mi scias nek la tagon nek jaron, sed tio devas esti inter 1860 kaj 1870 de la
+ago primensogi la edzinon, sed estas abomene trompi amikojn, mi decidis radikalan agon. Mi skribis al la sinjoro paroęstro en Sluhy kaj petis lin respektplene, alsendi eltiron el la matrikulo, kiutage kaj kiujare mi naskiĝis; mi scias nek la tagon nek jaron, sed tio devas esti inter 1860 kaj 1870 de la
 
 pasinta jarcento. Kun batanta koro mi atendis la respondon
 
@@ -13717,13 +13428,9 @@ tro rigardas min!” — ”Ho, ne timu, naivuleto. ŝi ja estas bona.
 
 Sciu, la mielon — tiun ni ricevis de ŝi.” — ”Sed kiam ŝi …”
 
-Sed tiam vokis baptopanjo Skarabinjon. Ili iris en la antaŭĉambron kaj Lampirĉjo rapide sekvis ilin. ”Baptopanjo, vi ha-
+Sed tiam vokis baptopanjo Skarabinjon. Ili iris en la antaŭĉambron kaj Lampirĉjo rapide sekvis ilin. ”Baptopanjo, vi havas ankoraŭ ion?” — ”Mi havas. Vi ja estas nunjare la lastan
 
-vas ankoraŭ ion?” — ”Mi havas. Vi ja estas nunjare la lastan
-
-fojon tie ĉi kaj venos denove nur somere.” — ”Kion do vi havas?” — ”Atendu! Vi miros. Venu, vi helpos nin.” — Kaj Lam-
-
-pirĉjo promesis, ke li helpos. Kaj ili iris, sed ne al la ŝranko.
+fojon tie ĉi kaj venos denove nur somere.” — ”Kion do vi havas?” — ”Atendu! Vi miros. Venu, vi helpos nin.” — Kaj Lampirĉjo promesis, ke li helpos. Kaj ili iris, sed ne al la ŝranko.
 
 Tie malantaŭe en la korto ili havis ankoraŭ provizejon, kaj en tiu provizejo — ho, tie baptopanjo havis tutan vinberon, tiel
 
@@ -13739,10 +13446,7 @@ marteleton, elpuŝis pedunklon, enpuŝis kraneton, kaj baptopanjo jam tenis kris
 
 ĝin el la krano. Kaj baptopaĉjo plenigis, ke tio ruĝis kaj saltis.
 
-Kaj mun tostis unue panjo, poste Janinka, post tio baptopanjo, post ŝi paĉjo, poste baptopaĉjo, kaj ankaŭ al Lampir-
-
-
-ĉjo kaj Skarabinjo ili donis, sed nur leketi. Kaj ĉiuj ege ĝin laŭdis, tiel dolĉa ĝi estis! — Nur ĝi ŝajnis al ili tro forta. Kaj baptopanjo do diris: ”Skarabinjo, rapide kuru al la herbejo
+Kaj mun tostis unue panjo, poste Janinka, post tio baptopanjo, post ŝi paĉjo, poste baptopaĉjo, kaj ankaŭ al Lampirĉjo kaj Skarabinjo ili donis, sed nur leketi. Kaj ĉiuj ege ĝin laŭdis, tiel dolĉa ĝi estis! — Nur ĝi ŝajnis al ili tro forta. Kaj baptopanjo do diris: ”Skarabinjo, rapide kuru al la herbejo
 
 kun kruĉo por roso.” Kaj Skarabinjo rapide kuris al la herbejo, kun kruĉo por roso.
 
@@ -13764,9 +13468,7 @@ La suno estis jam alte sur la firmamento kaj baptopanjo
 
 estis jam tute limigita. ŝi vokis kaj ploris, flugis kaj kuris, rigardis kaj demandis, sed ĉie nenio, pri baptopaĉjo neniu sciis.
 
-Tiam ŝi kuris al la paĉjo de Janinka. Ankaŭ li nenion sciis, sed konsilis, ke baptopanjo nur ne ploru, ke baptopaĉjo estis obeema, kaj obeemajn lampirojn prizorgas Dio, tiel ke nenio povas okazi al ili, kaj eĉ se io okazas al ili, ke estas bone tiel, ĉar Dio tiel deziris kaj ke ne decas, ke lampiroj tre ploru kaj plen-du. Baptopanjo iru nur hejmen kaj trankvile atendu. Kaj bap-
-
-topanjo iris hejmen, kaj kiam ŝi revenas, jen venas baptopaĉjo al ŝi renkonte. Kiom ŝi ĝojis!
+Tiam ŝi kuris al la paĉjo de Janinka. Ankaŭ li nenion sciis, sed konsilis, ke baptopanjo nur ne ploru, ke baptopaĉjo estis obeema, kaj obeemajn lampirojn prizorgas Dio, tiel ke nenio povas okazi al ili, kaj eĉ se io okazas al ili, ke estas bone tiel, ĉar Dio tiel deziris kaj ke ne decas, ke lampiroj tre ploru kaj plen-du. Baptopanjo iru nur hejmen kaj trankvile atendu. Kaj baptopanjo iris hejmen, kaj kiam ŝi revenas, jen venas baptopaĉjo al ŝi renkonte. Kiom ŝi ĝojis!
 
 Kaj tiel ili babilis kaj ĝojis, ke tio jam pasis: Sed Skarabin-jo dume ekploris: ”Kio okazis al vi?” demandis ŝin Lampirĉjo.
 
@@ -13831,15 +13533,11 @@ obei! Ni vidos. Sed espereble vi invitos min, kiam vi flugos la unuan fojon, ke 
 
 Kaj tiel restis. Jam ili leviĝis kaj sin vestis por foriri. ”Ho ve, denove la vintro!” plendis panjo. — ”Nu, la bona Dio aranĝos,
 
-ke ree estos somero kaj ni revidos nin,” konsolis ŝin baptopanjo. Kaj komencis adiaŭado. Ili bele interkisiĝis kaj konfi-
-
-dis sis al Dio. Jam estis preskaŭ malvarmete. Ili do rapidis.
+ke ree estos somero kaj ni revidos nin,” konsolis ŝin baptopanjo. Kaj komencis adiaŭado. Ili bele interkisiĝis kaj konfidis sis al Dio. Jam estis preskaŭ malvarmete. Ili do rapidis.
 
 Janinka al la arbaro en erikejon, Lampirĉjo kun paĉjo kaj panjo al la deklivo, tien, sub juniperon. Ili estis jam meze de la herbejo, kiam Lampirĉjo ankoraŭfoje rerigardis. Janinka jam
 
-estia for, baptopatro kun Skarabinjo staris antaŭ la kabaneto sub kverko kaj rigardis al ili. — ”Adiaŭ, baptopanjo, je revido nur somere!” ekkriis Lampirĉjo. Kaj ili ne plu estis vide-
-
-blaj.
+estia for, baptopatro kun Skarabinjo staris antaŭ la kabaneto sub kverko kaj rigardis al ili. — ”Adiaŭ, baptopanjo, je revido nur somere!” ekkriis Lampirĉjo. Kaj ili ne plu estis videblaj.
 
 Jam dumvoje diris paĉjo: ”Ne, nenion ni prokrastu! Povus
 
@@ -13847,9 +13545,7 @@ subite veni malvarmo kaj ni fartus malbone. Ni tuj devas eklabori.” Kaj ili tu
 
 farunon, ankaŭ iom da lento kaj poste ankoraŭ eron da butero. Poste ili tuj komencis transporti lignon. Ili ĝin havis en korteto bele ordigita sur sunluma loko. Ili ĝin do transportis en la kuirejon, kiom da ĝi ili povis, kaj krome ankoraŭ plenan antaŭĉambron ĝis la pordo. Poste paĉjo grimpis sur ŝtupeta-ro, tra fenestreto al la subtegmento. Tie estis multe da seka, peceta musko. Per ĝi li bone kovris la plafonon, por ke ili ne sentu malvarmon de supre, la reston li ĵetis malsupren kaj la
 
-tegmento-fenestreton li alnajlis. Pasintjare ĝin la gento trarompis kaj mire, ke ĝi (la vento) la tutan tegmenton ne disŝi-
-
-ris. Kiel feliĉe, ke ne estis tre kruela vintro! Kaj nun ili ĉirkaŭiris la kabaneton kaj kie estis ia trueto, ili bone ĝin kalfatris, tiel ke nenie povis trapenetri vento. Poste ili fermis la pordon per kroĉanso, enpuŝis kroĉhoketon, kaj la tutan pordon kovris per ligno, por ke ĝi ne ĝenu en la ejo. Laste, post ĉio, ili ŝtopis la fenestrojn en la kuirejo kaj en la ĉambro per musko, kaj kovris ilin bone per lignotabuloj. Da lumo ili havis tre
+tegmento-fenestreton li alnajlis. Pasintjare ĝin la gento trarompis kaj mire, ke ĝi (la vento) la tutan tegmenton ne disŝiris. Kiel feliĉe, ke ne estis tre kruela vintro! Kaj nun ili ĉirkaŭiris la kabaneton kaj kie estis ia trueto, ili bone ĝin kalfatris, tiel ke nenie povis trapenetri vento. Poste ili fermis la pordon per kroĉanso, enpuŝis kroĉhoketon, kaj la tutan pordon kovris per ligno, por ke ĝi ne ĝenu en la ejo. Laste, post ĉio, ili ŝtopis la fenestrojn en la kuirejo kaj en la ĉambro per musko, kaj kovris ilin bone per lignotabuloj. Da lumo ili havis tre
 
 sufiĉe. Kaj nun frostu! Ekstere jam bruegis!
 

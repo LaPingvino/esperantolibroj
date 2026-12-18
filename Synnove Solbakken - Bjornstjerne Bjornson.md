@@ -381,16 +381,11 @@ Tri pensoj neniam estis disigeblaj de la festa sonorado: . . . puraj, novaj vest
 5 Saluto tre kutima en la nordiaj landoj.
 
 
-Kaj kiam nun venas la dimanĉo, en kiu la sonoriloj sonoradas pri lia feliĉo kaj li en tute novaj, eble iom tro vastaj vestoj, flanke de sia patro la unuan fojon fiere paŝas al la preĝejo . . . tiam, jes, tiam estas ĝojo kaj feliĉo en iliaj tonoj! Ili malfermas al li la pordon al ĉio, kion li nun vidos. Kaj kiam sur la vojo hejmen la sonoriltonoj bruas super lia kapo, kiu ankoraŭ estas peza kaj s-pa de la kantoj, la meso, la prediko . . . kio flanken ŝovi-
-
-ĝas de tio, kion li samtempe suĉis en sin per la okuloj; la altartabulo, la regionaj vestoj, la multaj homoj . . . tiam ekvolbiĝas por ĉiam kupolo super ĉi tiuj multspecaj im-presoj kaj la eta preĝejo, kiun li de nun portas en sia koro, estas inaŭgurita.
+Kaj kiam nun venas la dimanĉo, en kiu la sonoriloj sonoradas pri lia feliĉo kaj li en tute novaj, eble iom tro vastaj vestoj, flanke de sia patro la unuan fojon fiere paŝas al la preĝejo . . . tiam, jes, tiam estas ĝojo kaj feliĉo en iliaj tonoj! Ili malfermas al li la pordon al ĉio, kion li nun vidos. Kaj kiam sur la vojo hejmen la sonoriltonoj bruas super lia kapo, kiu ankoraŭ estas peza kaj s-pa de la kantoj, la meso, la prediko . . . kio flanken ŝoviĝas de tio, kion li samtempe suĉis en sin per la okuloj; la altartabulo, la regionaj vestoj, la multaj homoj . . . tiam ekvolbiĝas por ĉiam kupolo super ĉi tiuj multspecaj im-presoj kaj la eta preĝejo, kiun li de nun portas en sia koro, estas inaŭgurita.
 
 Iom pli aĝa, li devas paŝti la brutaron en la montaro.
 
-Sed kiam li, kun sia bestaro profunde sub si, en la bela, rosplena dimanĉmateno sidas sur la rokoj, kaj se tiam la muĝantaj tonoj de la preĝejsonoriloj superondante la sonoradon de lia brutaro, penetras al li, tiam sopiro kap-tas lian koron. ĉar kun tiuj tonoj venas de malsupre serenaj, agrablaj, tentaj pensoj . . . pensoj pri la konatoj, kiujn oni renkontas en la preĝejo, pri la ĝojo, kiam oni estas tie . . . pri la eĉ pli granda ĝojo post la reveno pro la bonaj manĝaĵoj hejme, pri la gefratoj kaj gepatroj, pri la gajaj ludoj sur la verda herbejo en la serenaj dimanĉvesperoj; kaj la eta koro iĝas ribela en la brusto. Tamen fine ĉiam revenas la penso, ke estas la preĝejaj sonori-22
-
-
-loj, kiuj sonoradas. Li meditas kaj fine trovas en la memoro verson el iu psalmo. Li kantas la verson kaj sendas karesan rigardon valen, aldonas mallongan preĝon, ek-staras, estas feliĉa kaj blovas sian kornon tiel, ke eąs vaste en la montaro.
+Sed kiam li, kun sia bestaro profunde sub si, en la bela, rosplena dimanĉmateno sidas sur la rokoj, kaj se tiam la muĝantaj tonoj de la preĝejsonoriloj superondante la sonoradon de lia brutaro, penetras al li, tiam sopiro kap-tas lian koron. ĉar kun tiuj tonoj venas de malsupre serenaj, agrablaj, tentaj pensoj . . . pensoj pri la konatoj, kiujn oni renkontas en la preĝejo, pri la ĝojo, kiam oni estas tie . . . pri la eĉ pli granda ĝojo post la reveno pro la bonaj manĝaĵoj hejme, pri la gefratoj kaj gepatroj, pri la gajaj ludoj sur la verda herbejo en la serenaj dimanĉvesperoj; kaj la eta koro iĝas ribela en la brusto. Tamen fine ĉiam revenas la penso, ke estas la preĝejaj sonoriloj, kiuj sonoradas. Li meditas kaj fine trovas en la memoro verson el iu psalmo. Li kantas la verson kaj sendas karesan rigardon valen, aldonas mallongan preĝon, ek-staras, estas feliĉa kaj blovas sian kornon tiel, ke eąs vaste en la montaro.
 
 ĉi tie en la silentaj montvaloj la preĝejo ankoraŭ havas specialan lingvon por ĉiu aĝo, sian specialan aspekton por ĉiu okulo. Multo eble leviĝis inter la preĝejo kaj la matura viro, sed nenio povas superi ĝin. En netuŝebla perfekteco ĝi staras antaŭ la konfirmoto; kun levita fingro, duone admonante, duone logante, antaŭ la junulo, kiu faris sian elekton; forte kaj larĝŝultre super la zorgoj de la viro; vaste kaj milde super la laca blankharulo.
 
@@ -1107,9 +1102,7 @@ Nun eklumiĝis al li. Li nun tre klare vidis, kiel ŝi ron-diris sur Solbakken, 
 
 La ideo, ke ŝi povus timi lin, tiel tuŝis lin, ke li unuan fojon en sia vivo donis al ŝi kison.
 
-Nun ŝi tre ŝanĝiĝis. La plorado subite ĉesis, ŝiaj okuloj estis maltrankvilaj. ŝi provis rideti, rigardis antaŭ sin kaj fine levis la okulojn al li, sed nun ŝi vere ridetis. Ili ne plu parolis, sed iliaj manoj renkontiĝis . . . neniu kuraĝis premi. ŝi returnis sin kaj sekigis la okulojn kaj la viza-
-
-ĝon, glatigis la harojn, ĉar ili iom malordiĝis. Li sidis kaj rigardis ŝin, dume li pensis. — Se ŝi estas pli delikata ol la aliaj knabinoj en la valo kaj estu traktata alie, oni kon-sideru tion.
+Nun ŝi tre ŝanĝiĝis. La plorado subite ĉesis, ŝiaj okuloj estis maltrankvilaj. ŝi provis rideti, rigardis antaŭ sin kaj fine levis la okulojn al li, sed nun ŝi vere ridetis. Ili ne plu parolis, sed iliaj manoj renkontiĝis . . . neniu kuraĝis premi. ŝi returnis sin kaj sekigis la okulojn kaj la vizaĝon, glatigis la harojn, ĉar ili iom malordiĝis. Li sidis kaj rigardis ŝin, dume li pensis. — Se ŝi estas pli delikata ol la aliaj knabinoj en la valo kaj estu traktata alie, oni kon-sideru tion.
 
 Li akompanis ŝin al la paŝtejo, kiu troviĝis ne malproksime. Volonte li irus kun ŝi manenmane, sed lin regis stranga sento; tiu kaŭzis, ke li apenaŭ kuraĝis tuŝi ŝin.
 
@@ -2615,9 +2608,7 @@ Sed li ridetis al ŝi.
 
 —ĉio ordiĝas laŭ la volo de Dio; ĉu vi ne diris tiel an-taŭ momento? Kaj li ekpaŝis al la preĝejo. La aliaj sekvis.
 
-Estis interpremado antaŭ la pordo. Ili vidis, ke ĝi estas ankoraŭ fermita. uste kiam ili aliris por esplori la kaŭzon, ĝi malfermiĝis. La homoj eniris. Sed kelkaj revenis, kaj ili disigis la alpaŝantojn. Apogitaj al la muro staris du personoj kaj interparolis. Unu de ili estis alta kaj larĝ-
-
-ŝultra, havis helajn, sed hirtajn harojn kaj platnazon.
+Estis interpremado antaŭ la pordo. Ili vidis, ke ĝi estas ankoraŭ fermita. uste kiam ili aliris por esplori la kaŭzon, ĝi malfermiĝis. La homoj eniris. Sed kelkaj revenis, kaj ili disigis la alpaŝantojn. Apogitaj al la muro staris du personoj kaj interparolis. Unu de ili estis alta kaj larĝŝultra, havis helajn, sed hirtajn harojn kaj platnazon.
 
 Estis Knut Nordhaŭg, kiu, kiam li vidis la alvenantajn Granlien-anojn, ĉesis paroli, iom ĝeniĝis, sed tamen restis sur sia loko.
 

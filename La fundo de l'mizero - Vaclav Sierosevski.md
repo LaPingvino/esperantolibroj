@@ -954,9 +954,7 @@ Ni povus kapti kaj fumaĵi fiŝojn por la tuta vintro …
 
 —Kaj mi? Miaj piedoj estas ankoraŭ pli malbonaj, tamen vi postulas, ke mi iru. Se oni agus ĉiam tiamaniere, oni putriĝus viva … Oni putriĝus, antaŭ ol la karno defalos …
 
-—Kial tiom diskutadi! Li iros, li devas iri … i estas laboro por la viroj, kaj se vi iras, li ankaŭ devas iri — kriis kolere Mergenj. — Alie ni ne donos al Anka eĉ unu peceton da manĝaĵo. ŝi estas sana, ŝi venis ĉi tien memvole. La nutraĵon la komunumo sendas por la malsanuloj, ni ne donos nian pro-
-
-praĵon.
+—Kial tiom diskutadi! Li iros, li devas iri … i estas laboro por la viroj, kaj se vi iras, li ankaŭ devas iri — kriis kolere Mergenj. — Alie ni ne donos al Anka eĉ unu peceton da manĝaĵo. ŝi estas sana, ŝi venis ĉi tien memvole. La nutraĵon la komunumo sendas por la malsanuloj, ni ne donos nian propraĵon.
 
 Gregorio sidis konsternita.
 
@@ -1479,9 +1477,7 @@ Poste vi rampos tra marĉo. i ne estas profunda, vi devos iri sur la vojo, kie i
 
 —Dio estas nia espero! — diris Anka.
 
-Blovis facila vento, sed kiam la suno leviĝis pli alte kaj komencis varmigi, la vento fariĝis ventego. De la klara ĉielo ondoj de furioza aero falis sur la senmovan teron, sur la ŝanceliĝantajn lagojn. Ili tiel forte premegis la malgrandajn akvujojn, ke la ondoj ebeniĝis, kvankam pli profunde la akvo tremis kaj bolis. La pli grandaj akvujoj, kovritaj per grandegaj sulkoj kaj ondoj, skuataj ĝis la fundo, furiozaj, volis salti trans la bordojn, sed sub la potenca mano de la ventego ili ne povis levi-
-
-ĝi, ili do batis la marĉan teron, kiel turmentata malliberulo batas la muron per la kapo. Nur la akvaj grandeguloj, kies bordoj malaperis en la blua malproksimo, levis alte siajn dorsojn kaj respondis la atakon de la aera oceano per surdiganta kriego. Le senfortaj arbaroj kliniĝis kiel herboj, la herboj kuŝis plate, senmove. La ventego kaptis de la brusto de la lagoj ŝaŭmajn ĉifonojn, plenmanojn da akva polvo, miksis ilin kaj pelis antaŭen; sur tiu nubo la suno pentris kadukajn ĉiel-arkajn figurojn.
+Blovis facila vento, sed kiam la suno leviĝis pli alte kaj komencis varmigi, la vento fariĝis ventego. De la klara ĉielo ondoj de furioza aero falis sur la senmovan teron, sur la ŝanceliĝantajn lagojn. Ili tiel forte premegis la malgrandajn akvujojn, ke la ondoj ebeniĝis, kvankam pli profunde la akvo tremis kaj bolis. La pli grandaj akvujoj, kovritaj per grandegaj sulkoj kaj ondoj, skuataj ĝis la fundo, furiozaj, volis salti trans la bordojn, sed sub la potenca mano de la ventego ili ne povis leviĝi, ili do batis la marĉan teron, kiel turmentata malliberulo batas la muron per la kapo. Nur la akvaj grandeguloj, kies bordoj malaperis en la blua malproksimo, levis alte siajn dorsojn kaj respondis la atakon de la aera oceano per surdiganta kriego. Le senfortaj arbaroj kliniĝis kiel herboj, la herboj kuŝis plate, senmove. La ventego kaptis de la brusto de la lagoj ŝaŭmajn ĉifonojn, plenmanojn da akva polvo, miksis ilin kaj pelis antaŭen; sur tiu nubo la suno pentris kadukajn ĉiel-arkajn figurojn.
 
 La virino kaj infano malfacile rampis tra ĉi tiuj koloraj fantomoj, kiuj kovris al ili la mondon. Jen larĝa rubando de la ĉielarko aperis sur la vojo kaj tremis, kvazaŭ skuata de nevi-debla mano, jen ŝanceliĝanta hela makulo kovris arbarojn, arbetaĵojn kaj lagojn.
 
@@ -2250,9 +2246,7 @@ Sovaĝa ĝojo ekbrilis en ŝiaj okuloj kaj ŝi revenis en la jurton. ŝi atente 
 
 —Savu!… Brulas!… Malfermu!…
 
-Fluo, Biterąj, eĉ Kutuja˛sit elkuris el la jurto. — Kie brulas? Kio brulas? — ripetis ili sensence, kvankam tute proksime de ili staris la flama amaso. En ĝia interno bruis akraj voĉoj de doloro kaj malespero, plendaj blekoj de la brutoj kaj la terura batalo pro la vivo. Fine Fluo rimarkis la baritan pordon, saltis al ĝi. Kvankam la flamoj, kvazaŭ serpentoj, volvis sin ĉirkaŭ liaj nudaj brakoj, li forpuŝis la trabon kaj malfermis la pordon. En la sama momento granda kapo de bovino aperis, sed la bruto ne povis jam eliri, falis kaj ĝia korpo ŝtopis la pordon. Fluo penis ŝin eltiri; li batis, ŝiris ŝin, sed la malfeli-
-
-ĉa besto ne povis leviĝi, ĝi nur tremis kaj blekis. Subite, kvazaŭ puŝita eksteren, la bovino ĵetis sin antaŭen kaj ŝia brusto ekbatis la kadron de la pordo. La duone forbrulinta muro ŝanceliĝis kaj ĝiaj traboj falis sur Fluon kaj la bovinon. Amaso da brulaĵoj kovris ilin. Nur la piedoj de la malfeliĉulo, liaj vunditaj piedoj restis liberaj. Li penis leviĝi kaj liberiĝi el la terura kaptilo. Mergenj rapidis al li kaj, forgesinte pri la danĝero, komencis disĵeti la brulantan lignon.
+Fluo, Biterąj, eĉ Kutuja˛sit elkuris el la jurto. — Kie brulas? Kio brulas? — ripetis ili sensence, kvankam tute proksime de ili staris la flama amaso. En ĝia interno bruis akraj voĉoj de doloro kaj malespero, plendaj blekoj de la brutoj kaj la terura batalo pro la vivo. Fine Fluo rimarkis la baritan pordon, saltis al ĝi. Kvankam la flamoj, kvazaŭ serpentoj, volvis sin ĉirkaŭ liaj nudaj brakoj, li forpuŝis la trabon kaj malfermis la pordon. En la sama momento granda kapo de bovino aperis, sed la bruto ne povis jam eliri, falis kaj ĝia korpo ŝtopis la pordon. Fluo penis ŝin eltiri; li batis, ŝiris ŝin, sed la malfeliĉa besto ne povis leviĝi, ĝi nur tremis kaj blekis. Subite, kvazaŭ puŝita eksteren, la bovino ĵetis sin antaŭen kaj ŝia brusto ekbatis la kadron de la pordo. La duone forbrulinta muro ŝanceliĝis kaj ĝiaj traboj falis sur Fluon kaj la bovinon. Amaso da brulaĵoj kovris ilin. Nur la piedoj de la malfeliĉulo, liaj vunditaj piedoj restis liberaj. Li penis leviĝi kaj liberiĝi el la terura kaptilo. Mergenj rapidis al li kaj, forgesinte pri la danĝero, komencis disĵeti la brulantan lignon.
 
 Subite la vento ekblovis pli forte, el la interno de la domo elflugis nuboj de nigra fumo kaj sangaj flamoj, kiel multpikila lango de grandega drako, ĉirkaŭis Mergenjon; samtempe la tuta konstruaĵo, jam kliniĝinta al ŝi, ŝanceliĝis kaj disfalis. La ĉefa trabo de la tegmento trafis ŝian bruston, renversis ŝin kaj premegis al la tero. Furioze ĝemegante ŝi tordiĝis en la brulanta lignaro. Fine ŝi silentiĝis.
 

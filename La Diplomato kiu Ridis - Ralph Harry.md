@@ -150,9 +150,7 @@ kiu povas distranĉi torton tiel ke ĉiu ĉeestanto kredas ke ŝi ricevas la ple
 
 sed neniam memoras ŝian aĝon. Ambasadoroj, precipe se ili ne havas
 
-instrukciojn de siaj registaroj, devas certigi ke ili konservas la povon elekti taŭgan respondon. El tio fontas la klarigo de la diferenco inter diplo-
-
-mato kaj “ĝentlemanino” aŭ damo:
+instrukciojn de siaj registaroj, devas certigi ke ili konservas la povon elekti taŭgan respondon. El tio fontas la klarigo de la diferenco inter diplomato kaj “ĝentlemanino” aŭ damo:
 
 Se diplomato diras “Jes”, tio signifas “Eble”. Se li diras “Eble” la signifo estas “Ne”. Se li diras “Ne” li ne estas diplomato. Se damo diras “Ne”
 
@@ -186,9 +184,7 @@ Kompreneble la diplomatio estas pli ol simpla ĝentileco. Oni ordonis
 
 al juna servisto en hotelo ke, se li hazarde eniros ĉambron en kiu troviĝas
 
-gastino senvesta tute nuda, li ne nur diru ĝentile: “Senkulpigu min, Sinjorino”, sed ke li devos uzi la diplomation kaj diri: “Senkulpigu min, Sin-
-
-joro”! Unu tagon li malfermis pordon kaj ektrovis nudan paron.
+gastino senvesta tute nuda, li ne nur diru ĝentile: “Senkulpigu min, Sinjorino”, sed ke li devos uzi la diplomation kaj diri: “Senkulpigu min, Sinjoro”! Unu tagon li malfermis pordon kaj ektrovis nudan paron.
 
 Memorante sian edukadon li diris laŭtavoĉe: “Pardonu min sinjoroj”.
 
@@ -226,9 +222,7 @@ solvis tiklan problemon majstre. Je unu el liaj bankedoj servisto enportis,
 
 por ĝin elmontri antaŭ ol servi, belan anason. Bedaŭrinde, li glitis kaj
 
-falis, kaj la anaso flugplonĝis al la planko. Sen eĉ eta embaraso, Talleyrand riproĉegis la malfeliĉan serviston: “Mallerta fuŝulo”, li diris, “For-
-
-prenu tiun malpuraĵon kaj distranĉu la alian anason”. Kelkaj personoj
+falis, kaj la anaso flugplonĝis al la planko. Sen eĉ eta embaraso, Talleyrand riproĉegis la malfeliĉan serviston: “Mallerta fuŝulo”, li diris, “Forprenu tiun malpuraĵon kaj distranĉu la alian anason”. Kelkaj personoj
 
 diris ke Talleyrand ruze aranĝis tiun trukon por montri kiom da riĉaĵoj li
 
@@ -388,13 +382,9 @@ de la ŝtatestro, kaj estas akompanata de membroj de sia stabo, kiuj de
 
 tempo al tempo estas invitataj al la Palaco.
 
-Je mia unua posteno, en Otavo, la ĉefurbo de Kanado, mi ricevis inviton ludi tenison ĉe la Ĝenerala Guberniestro, la Grafo de Athlone. La sek-
+Je mia unua posteno, en Otavo, la ĉefurbo de Kanado, mi ricevis inviton ludi tenison ĉe la Ĝenerala Guberniestro, la Grafo de Athlone. La sekretario de Lia Moŝto informis min ke mi estos kunludanto de Ŝia Moŝto
 
-retario de Lia Moŝto informis min ke mi estos kunludanto de Ŝia Moŝto
-
-Princino Alice, la edzino de la Grafo. Mi respondis ke estos honoro. La sekretario daŭrigis ke la Princino (a) amas venki, kaj (b) preferas ke ŝia part-
-
-nero ne “ŝtelu” ŝiajn batojn. Mi respondis ke, kvankam mi estas
+Princino Alice, la edzino de la Grafo. Mi respondis ke estos honoro. La sekretario daŭrigis ke la Princino (a) amas venki, kaj (b) preferas ke ŝia partnero ne “ŝtelu” ŝiajn batojn. Mi respondis ke, kvankam mi estas
 
 Aŭstraliano, mi ne estas tre lerta tenisludanto kaj ke mi ne povus garantii
 
@@ -418,9 +408,7 @@ direktado de la Milito. En la Citadelo mi atendis ĝis Kavaliro William
 
 venis el la ĉambro kie li parolis kun Churchill.
 
-La Alta Komisiito rakontis al mi ke li diskutis kun Churchill la signifon de la eniro de Usono en la militon, je tempo kiam la Brita Komunreg-
-
-naro kaj Sovetunio nur tre malfacile daŭrigis la batalon kontraŭ Hitler.
+La Alta Komisiito rakontis al mi ke li diskutis kun Churchill la signifon de la eniro de Usono en la militon, je tempo kiam la Brita Komunregnaro kaj Sovetunio nur tre malfacile daŭrigis la batalon kontraŭ Hitler.
 
 Tiam post medito Churchill subite diris: “Pearl Harbour (Perlhaveno)
 
@@ -455,9 +443,7 @@ scias multon pri internaciaj aferoj. Post unu-du jaroj, je la fino de simila
 
 vizito li diris: “Truman lernis multon post kiam li fariĝis Prezidento”.
 
-En 1948 Truman, kiu heredis la prezidentecon de Franklin D. Roosevelt, kandidatiĝis por dua deĵorperiodo. Ĉiuj ĵurnalistoj, opinienketistoj, kaj aliaj spertuloj antaŭanoncis venkon por la Respublik-Partia kandidato Thomas E. Dewey. Kiel sekretario en la Ambasado mi preparis rap-
-
-orton al Kanbero, antaŭvidante Respublik-Partian registaron. Je nia
+En 1948 Truman, kiu heredis la prezidentecon de Franklin D. Roosevelt, kandidatiĝis por dua deĵorperiodo. Ĉiuj ĵurnalistoj, opinienketistoj, kaj aliaj spertuloj antaŭanoncis venkon por la Respublik-Partia kandidato Thomas E. Dewey. Kiel sekretario en la Ambasado mi preparis raporton al Kanbero, antaŭvidante Respublik-Partian registaron. Je nia
 
 surprizo, la Aŭstralia Ambasadoro, Norman Makin, rifuzis subskribi la
 
@@ -476,9 +462,7 @@ Post konversacio kun la Prezidento pri alia afero, li demandis al Truman
 
 atendas sukceson—kaj Makin lin kredis.
 
-Harry Truman ofte surprizis homojn kiuj ne konis liajn kvalitojn. Vizitanta Franca politikisto kiu vizitis Truman en lia hejmurbo, Independ-
-
-ence, Missouri, miris kiam Truman memoris ke tiu Franco faris antaŭan
+Harry Truman ofte surprizis homojn kiuj ne konis liajn kvalitojn. Vizitanta Franca politikisto kiu vizitis Truman en lia hejmurbo, Independence, Missouri, miris kiam Truman memoris ke tiu Franco faris antaŭan
 
 viziton al Independence, kiam li estis studento, ke li loĝis en specifa
 
@@ -489,9 +473,7 @@ provizis al Truman bone indeksitan dosieron. La vere interesa aspekto de
 
 la afero kuŝis en tio ke nenio troviĝis en tiu dosiero pri la antaŭa vizito de la Franco!
 
-La malkaŝemo de Truman foje preskaŭ kaŭzis al mi embarason diplomatian. La Prezidenton ege ĉagrenis ke kritikisto faris malestimajn rima-
-
-rkojn pri koncerto de lia pianista filino Margaret. Ambasadoro Makin kaj
+La malkaŝemo de Truman foje preskaŭ kaŭzis al mi embarason diplomatian. La Prezidenton ege ĉagrenis ke kritikisto faris malestimajn rimarkojn pri koncerto de lia pianista filino Margaret. Ambasadoro Makin kaj
 
 mi vojaĝis el Nov-Jorko al Vaŝingtono per la Fervojo Pennsylvania, kun
 
@@ -613,9 +595,7 @@ Mi akceptis la instruan taskon.
 
 Post mia deĵorperiodo en Ĝenevo mi iris al Singapuro kiel reprezentanto (“Komisiito”) de Aŭstralio. Singapuro en 1956 ankoraŭ ne estis
 
-sendependa kaj oni traktadis diplomatie kun la Ĉefministro, David Marshall, kiu priskribis la proponojn de la Britoj por sendependeco kiel “krist-
-
-naskan pudingon kun saŭco el arseniko”. La nova konstitucio por
+sendependa kaj oni traktadis diplomatie kun la Ĉefministro, David Marshall, kiu priskribis la proponojn de la Britoj por sendependeco kiel “kristnaskan pudingon kun saŭco el arseniko”. La nova konstitucio por
 
 sendependa Malajzio estis verkata de grupo kiu inkluzivis faman Aŭstralianon, la antaŭan Ĝeneralan Guberniestron, Kavaliron William [Vilĉjo]
 
@@ -627,9 +607,7 @@ estis kritikita, ĉar li antaŭe estis aktiva politikisto—Premiero de Nova
 
 Sud-Kimrio. Estis skandaleto kiam la Prezidanto de la Parlamento—de la
 
-Ĉambro de Deputitoj—Archie Cameron, rifuzis iri al la Rezidejo en Yarralumla, en Kanbero, ĉar li malaprobis la enoficigon de McKell. En Sin-
-
-gapuro Kavaliro kaj Kavaliredzino McKell loĝis kun mi kaj mia edzino en
+Ĉambro de Deputitoj—Archie Cameron, rifuzis iri al la Rezidejo en Yarralumla, en Kanbero, ĉar li malaprobis la enoficigon de McKell. En Singapuro Kavaliro kaj Kavaliredzino McKell loĝis kun mi kaj mia edzino en
 
 la oficiala Aŭstralia rezidejo, Glencaird.
 
@@ -837,9 +815,7 @@ Diplomatoj almenaŭ scias pri sia loko en la vicolisto. Je la funebraj
 
 ceremonioj pri la morto de Elizabeta, Reĝino de la Belgoj, la ĉefoficisto pri diplomatiaj ceremonioj vicigis la misiĉefojn en taŭga ordo, sed sciiĝis ke ili rigardas malĝustadirekten. Mankis tempo ĉar la ceremonia promenado
 
-estis tuj komenciĝonta, sed estis neniu konfuzo. La Dojeno de la Diplomata Korpuso faris U-turniĝon kaj la aliaj ambasadoroj inversigis sin ful-
-
-morapide, senerare konservante sian vicordon.
+estis tuj komenciĝonta, sed estis neniu konfuzo. La Dojeno de la Diplomata Korpuso faris U-turniĝon kaj la aliaj ambasadoroj inversigis sin fulmorapide, senerare konservante sian vicordon.
 
 
 ***pioniroj de la diplomatio***
@@ -971,15 +947,11 @@ Aŭstralia armeo kontraŭ la Turkoj sur la duoninsulo Gallipoli, li studis la
 
 juron kaj faris karieron en la informa servo de la armeo kaj poste kiel ĉefo
 
-de la nova Departemento pri Eksterlandaj Aferoj. La Nacia Registaro apogis sin sur konsiloj fare de li kaj de la Departemento, kvankam la ĉefmin-
-
-istro dependis ankaŭ de S-ro S.M. Bruce (poste Lordo Bruce), la Alta
+de la nova Departemento pri Eksterlandaj Aferoj. La Nacia Registaro apogis sin sur konsiloj fare de li kaj de la Departemento, kvankam la ĉefministro dependis ankaŭ de S-ro S.M. Bruce (poste Lordo Bruce), la Alta
 
 Komisiito de Aŭstralio en Londono.
 
-Post kelkaj jaroj Hodgson deĵoris kiel Alta Komisiito en Otavo, Reprezentanto de Aŭstralio ĉe Unuiĝintaj Nacioj en Nov-Jorko kaj ambasa-
-
-doro en Francio. En Nov-Jorko li tre ĝuis vortbataletojn kun la Sovetiaj
+Post kelkaj jaroj Hodgson deĵoris kiel Alta Komisiito en Otavo, Reprezentanto de Aŭstralio ĉe Unuiĝintaj Nacioj en Nov-Jorko kaj ambasadoro en Francio. En Nov-Jorko li tre ĝuis vortbataletojn kun la Sovetiaj
 
 reprezentantoj. Unu tagon Andrei Gromyko konstante interrompis Hodgson per falsaj plendoj pri proceduraj punktoj. Fine, kiam la horo de lunĉo
 
@@ -1155,9 +1127,7 @@ apud Sidnejo.
 
 Kiam la edzino de la Alta Komisiito lanĉis la ŝipon “Taronga Parko”,
 
-en la haveno Sankta Johano, Nova Brunsviko, oni pentris grandegan kanguruon sur la flankon de la ŝipo, kun ŝipeto en la “poŝo”. La ĵurnaloj rap-
-
-ortis, kaj en la urbo Toronto la bestoĝardeno memorigis, ke ĝi ŝuldas al
+en la haveno Sankta Johano, Nova Brunsviko, oni pentris grandegan kanguruon sur la flankon de la ŝipo, kun ŝipeto en la “poŝo”. La ĵurnaloj raportis, kaj en la urbo Toronto la bestoĝardeno memorigis, ke ĝi ŝuldas al
 
 Taronga Parko ursidon kiun ĝi ne povis sendi pro la manko de ŝipoj dum
 
@@ -1315,17 +1285,13 @@ politiko.
 
 R.G. Casey, aliflanke, kiu komencis sian karieron kiel diplomato,
 
-poste eniris la parlamenton, foriris de la politika scenejo por fariĝi Ministro en la Legacio en Vaŝingtono, poste Brita Ŝtatministro en la Mezori-
-
-ento, kaj fine revenis al Kanbero kaj fariĝis Ministro pri Eksterlandaj
+poste eniris la parlamenton, foriris de la politika scenejo por fariĝi Ministro en la Legacio en Vaŝingtono, poste Brita Ŝtatministro en la Mezoriento, kaj fine revenis al Kanbero kaj fariĝis Ministro pri Eksterlandaj
 
 Aferoj, kaj poste Ĝenerala Guberniestro kaj Lordo.
 
 Kiam mi deĵoris kiel Ĝenerala Konsulo en Svislando, Casey venis al
 
-Ĝenevo por Azia Konferenco malfrue en . Kiam li estis forironta al Aŭstralio mi kondukis lin al Zuriko por kapti la aviadilon. Prizor-
-
-gis nin agento de la Brita Fluglinio, kiu organizis bonegan lunĉon, kaj
+Ĝenevo por Azia Konferenco malfrue en . Kiam li estis forironta al Aŭstralio mi kondukis lin al Zuriko por kapti la aviadilon. Prizorgis nin agento de la Brita Fluglinio, kiu organizis bonegan lunĉon, kaj
 
 interesis Casey-n, diplomita inĝeniero, kiam li ŝanĝis la movdirekton de
 
@@ -1358,9 +1324,7 @@ ekspluatis la okazon por turmenteti la Ministron. Li ne respondis al mia
 
 demando.
 
-Kavaliro Garfield Barwick kunportis al la Departemento pri Eksterlandaj Aferoj en 1961 la lerton de juristo por majstri siajn konsildokumen-
-
-tojn, kaj grandan kapablon rilate la luktadon en la Kabineto por la celoj
+Kavaliro Garfield Barwick kunportis al la Departemento pri Eksterlandaj Aferoj en 1961 la lerton de juristo por majstri siajn konsildokumentojn, kaj grandan kapablon rilate la luktadon en la Kabineto por la celoj
 
 kaj projektoj de la Departemento.
 
@@ -1396,9 +1360,7 @@ Ekstrema Oriento de U.N., komisiono en kiu Aŭstralio, kune kun Usono
 
 kaj Granda Britio, ĝis tiam estis nur bonvola eksterregiona ano. Per plena
 
-diplomatia preparado ni estis aranĝintaj ke la Komisiono formale akceptos Aŭstralion dum kunveno en Filipinoj. Kun Allan Fleming, supera ofi-
-
-cisto de la Komerca Departemento, mi estis sendita antaŭe al Manilo, kie
+diplomatia preparado ni estis aranĝintaj ke la Komisiono formale akceptos Aŭstralion dum kunveno en Filipinoj. Kun Allan Fleming, supera oficisto de la Komerca Departemento, mi estis sendita antaŭe al Manilo, kie
 
 Kavaliro Garfield aliĝis al ni post saluto al Ŝia Reĝina Moŝto Elizabeth II,
 
@@ -1467,9 +1429,7 @@ lando, kaj ankaŭ montru la ampleksan fonon de la projekto. Li instrukciis
 
 ke Aŭstralio koncentru sin je vere signifaj programoj por la ekonomia
 
-evoluo kaj ne frivole elspezetu monon per multaj, politike motivitaj, malgrandaj donacoj. En li partoprenis en kunveno de la Kon-
-
-sulta Komitato de la Plano de Kolombo (Helpo por Sud- kaj Sudorient-
+evoluo kaj ne frivole elspezetu monon per multaj, politike motivitaj, malgrandaj donacoj. En li partoprenis en kunveno de la Konsulta Komitato de la Plano de Kolombo (Helpo por Sud- kaj Sudorient-
 
 Azio) en la Domo Lancaster en Londono. Li apenaŭ eniris la konstruaĵon
 
@@ -1560,9 +1520,7 @@ la trajnon tuj poste. La Aŭstraliaj ĵurnalistoj kiuj lin akompanis deziris la 
 
 aranĝi ricevi kopion de la paĝoj tajpitaj laŭ la stenografiaj notoj, unu
 
-paĝon post alia, kiam la raportistoj elvenis el la Ĉambro. Mi havis respondecon kontroli kaj aprobi la tekston kiel korektan. Historiistoj eble obser-
-
-vos ke la frazoj de Curtin en Otavo estis malpli longaj ol normale.
+paĝon post alia, kiam la raportistoj elvenis el la Ĉambro. Mi havis respondecon kontroli kaj aprobi la tekston kiel korektan. Historiistoj eble observos ke la frazoj de Curtin en Otavo estis malpli longaj ol normale.
 
 Kiam Ĉefministro Ben Chifley iris al Vaŝingtono post la Dua Mondmilito por intertrakti kun la Usonanoj pri finaranĝoj de la kontoj de
 
@@ -1627,9 +1585,7 @@ kiuj estos en la reĝina “sekvantaro”, estis membroj de la organiza komitato
 
 reĝaj vizitoj. Li antaŭvidis ĉiun paŝon kaj ĉiun momenton. Se Ŝia Reĝina
 
-Moŝto venos de la dua ĝis la tera etaĝo, li anticipis eventualan malfunkcion de la lifto kaj ukazis ke ŝi malsupreniru laŭ la ŝtuparo. Kiam mi pro-
-
-ponis provizi Aŭstralian ŝaŭmvinon por la festo, la vizitspertulo insistis
+Moŝto venos de la dua ĝis la tera etaĝo, li anticipis eventualan malfunkcion de la lifto kaj ukazis ke ŝi malsupreniru laŭ la ŝtuparo. Kiam mi proponis provizi Aŭstralian ŝaŭmvinon por la festo, la vizitspertulo insistis
 
 ke estu ankaŭ “vera” Franca ĉampano sur unu tablo, por la okazo se eventuale la gastoj ne ŝatos kolonian ŝaŭmaĵon. Fakte, ĉiu guto de la Aŭstralia
 
@@ -1728,9 +1684,7 @@ demandu al ŝi ĉu ŝi havas infanojn. Certe ŝi ne daŭrigos la konversacion
 
 kaj vi povos vin turni al via maldekstra najbarino. Demandu al ŝi same ĉu
 
-ŝi estas edzino. Se ŝi jesas, demandu ĉu ŝi havas infanojn. Se ŝi jesas denove, vi devas demandi kiu estas la patro. Tio estos la fino de tiu konversa-
-
-cio. Fine parolu al la virino trans la tablo. Se ŝi estas edzino kaj se ŝi ne havas infanojn, vi demandos kiel ŝi evitas gravediĝon. Tio finos tiun
+ŝi estas edzino. Se ŝi jesas, demandu ĉu ŝi havas infanojn. Se ŝi jesas denove, vi devas demandi kiu estas la patro. Tio estos la fino de tiu konversacio. Fine parolu al la virino trans la tablo. Se ŝi estas edzino kaj se ŝi ne havas infanojn, vi demandos kiel ŝi evitas gravediĝon. Tio finos tiun
 
 interparoladon kaj vi povos senĝene ĝissate manĝi kaj trinki.
 
@@ -1778,9 +1732,7 @@ Unu el la plej gravaj devoj de diplomato estas prizorgi la ŝtatanojn de sia
 
 propra lando kiuj loĝas en tiu lando aŭ kiuj vizitas ĝin, por helpi ilin rilate iliajn laŭleĝajn entreprenojn kaj por doni helpan manon se ili havas malfacilaĵojn.
 
-Dum la Dua Mondmilito, multaj pilotoj de la Aŭstralia Reĝa Flugarmeo, deĵorantaj en Kanado por la Komunregnara Trejnada Plano, edz-
-
-iĝis kun surlokaj fraŭlinoj. Poste ili foriris al Eŭropo por militado kaj fine hejmen. Neeviteble ili petis al la Altkomisiitejo en Otavo aranĝi por iliaj
+Dum la Dua Mondmilito, multaj pilotoj de la Aŭstralia Reĝa Flugarmeo, deĵorantaj en Kanado por la Komunregnara Trejnada Plano, edziĝis kun surlokaj fraŭlinoj. Poste ili foriris al Eŭropo por militado kaj fine hejmen. Neeviteble ili petis al la Altkomisiitejo en Otavo aranĝi por iliaj
 
 edzinoj transporton al Aŭstralio. Ne estis pasaĝerŝipoj dum la Milito, kaj
 
@@ -1841,9 +1793,7 @@ Otavo.
 
 Mi estis renkontanta kontingenton da edzinoj en la stacidomo kiam
 
-aŭtomobiloj komencis hupi per siaj kornoj, sonoriloj tintegis, homoj kriadis, kaj la sonorilego de la Preĝejo Notre Dame eksonoris. La informa-
-
-gentejo Asociata Gazetaro ĵus anoncis la kapitulacon de Germanio en
+aŭtomobiloj komencis hupi per siaj kornoj, sonoriloj tintegis, homoj kriadis, kaj la sonorilego de la Preĝejo Notre Dame eksonoris. La informagentejo Asociata Gazetaro ĵus anoncis la kapitulacon de Germanio en
 
 Rheims. Mi apenaŭ havis sufiĉan tempon intertrakti kun la Usona Konsulejo kaj Migra Servo de Kanado pograndan vizon por mia haremo, kiam
 
@@ -1904,9 +1854,7 @@ novan ludilon, kaj ambaŭ aĉetis po unu por siaj infanoj. La ludilo estis
 
 se oni donas helpan ekpuŝon. La du patroj decidis provi la ludilon sur la
 
-savŝtuparo de la konstruaĵo. La Kirlulo funkciis bonege, kaj ili ludis kontente dum iom da tempo. Sed, kiam ili penis reeniri la oficejon de la dele-
-
-gitaro, ili trovis ke la pordoj de la ŝtuparŝakto malfermeblas nur de
+savŝtuparo de la konstruaĵo. La Kirlulo funkciis bonege, kaj ili ludis kontente dum iom da tempo. Sed, kiam ili penis reeniri la oficejon de la delegitaro, ili trovis ke la pordoj de la ŝtuparŝakto malfermeblas nur de
 
 ekstere kaj ne havas kljn. Ankaŭ la ŝakto estis sonizolita. La delegitoj
 
@@ -2192,9 +2140,7 @@ daŭris pli ol du horojn kun kvin pladoj, inkluzive de omaroj kaj anasidoj!
 
 ***diplomatiaj vendistoj***
 
-Diplomatoj ne pasigas sian tutan tempon en stria pantalono partoprenante en koktelfestoj aŭ eĉ intertraktante kun Departementoj pri Ekster-
-
-landaj Aferoj rilate politikajn problemojn. Multe da ilia energio estas
+Diplomatoj ne pasigas sian tutan tempon en stria pantalono partoprenante en koktelfestoj aŭ eĉ intertraktante kun Departementoj pri Eksterlandaj Aferoj rilate politikajn problemojn. Multe da ilia energio estas
 
 dediĉata al la praktika tasko antaŭenigi la vendadon de la produktaĵoj de
 
@@ -2232,9 +2178,7 @@ erarojn.
 
 Feliĉige la Kanadanoj ne sciis pri tiuj eraregoj, kaj multe interesiĝis
 
-pri la “Anzakaj Novaĵoj”. Ni ricevis kelkajn amuzajn leterojn de admirantoj. Unu aŭskultanto, priparolante la enkondukon al la programo, komen-
-
-tis kiel mirige S-ro Harry imitas la voĉon de la kanguruo!
+pri la “Anzakaj Novaĵoj”. Ni ricevis kelkajn amuzajn leterojn de admirantoj. Unu aŭskultanto, priparolante la enkondukon al la programo, komentis kiel mirige S-ro Harry imitas la voĉon de la kanguruo!
 
 La Aŭstralia Ambasado en Vaŝingtono trovis Usonanojn tre malprecizaj pri geografio. Unu suda belulino, al kiu oni ne jam prezentis min,
 
@@ -2249,9 +2193,7 @@ sudo”. “Ĉu vi estas el Teksaso?” ŝi persistis. “Ne”, mi daŭrigis, p
 
 “Mi estas el loko multe pli suda ol Teksaso”. “Sed estas nenio sude de Teksaso!” ŝi findiris, ankoraŭ nekomprenante.
 
-En Singapuro Aŭstralia komerco estis sufiĉe grava por necesigi apartan reprezentanton de la Departemento pri Komerco, sed la politikaj ofi-
-
-cistoj de la Komisiitejo respondecis pri programoj de ekonomia helpo. La
+En Singapuro Aŭstralia komerco estis sufiĉe grava por necesigi apartan reprezentanton de la Departemento pri Komerco, sed la politikaj oficistoj de la Komisiitejo respondecis pri programoj de ekonomia helpo. La
 
 Komisiito pri Komerco reciproke petis politikan helpon por specialaj vendkampanjoj. Unu tia kampanjo konsistis el eksponludo de bilardoj fare de
 
@@ -2340,9 +2282,7 @@ kvanto farita el troaĵo da pormanĝaj vinberoj kreskigitaj en oranĝerioj aŭ
 
 forcejoj de Wavre. Flandraparolantaj Belgoj apud la marbordo tradicie
 
-importis vinojn el Bordeaŭ, kaj Francparolantaj Valonoj aĉetadis el Burgonjo. Unu vesperon, por stimuli vendadon de Aŭstraliaj vinoj, mi parto-
-
-prenis en bankedo al kiu membroj de la diplomatia korpuso estis invititaj.
+importis vinojn el Bordeaŭ, kaj Francparolantaj Valonoj aĉetadis el Burgonjo. Unu vesperon, por stimuli vendadon de Aŭstraliaj vinoj, mi partoprenis en bankedo al kiu membroj de la diplomatia korpuso estis invititaj.
 
 Maldekstre de mi sidis la Konsilisto de la Franca Ambasado. Li demandis
 
@@ -2361,9 +2301,7 @@ la Aŭstralia ambasadoro. La provizo de Aŭstraliaj vinoj elĉerpiĝis, kaj li
 propradecide servis nin per vino St. Emilion…
 
 
-En Otavo estis majstra petolisto en la oficejo de la Brita Altkomisiitejo. Tiu estis Joe Garner, poste Kavaliro Savile Garner. Lia plej emi-
-
-nenta viktimo estis lia propra Alta Komisiito, Malcolm Macdonald.
+En Otavo estis majstra petolisto en la oficejo de la Brita Altkomisiitejo. Tiu estis Joe Garner, poste Kavaliro Savile Garner. Lia plej eminenta viktimo estis lia propra Alta Komisiito, Malcolm Macdonald.
 
 Macdonald tre ŝatis vojaĝi al foraj anguloj de Kanado kaj estis verkinta
 
@@ -2371,9 +2309,7 @@ libron “Malsupren Norde”, pri la riveroj de la Nord-Okcidenta Teritorio.
 
 Jozeĉjo aranĝis kun la sekretario de Macdonald, Marjorie Gordon (kiu
 
-poste edziniĝis kun la Aŭstralia Ĝeneral-konsulo en Nov-Jorko kaj patronis kolegion en la Universitato de Melburno) ŝajnige transsendi tele-
-
-fonkomunikaĵon el eksterlande. Marjorie faris la kutimajn sonojn kiuj
+poste edziniĝis kun la Aŭstralia Ĝeneral-konsulo en Nov-Jorko kaj patronis kolegion en la Universitato de Melburno) ŝajnige transsendi telefonkomunikaĵon el eksterlande. Marjorie faris la kutimajn sonojn kiuj
 
 akompanis internacian telefonkomunikaĵon en tiuj tempoj. “Ĉi tie Macdonald”, respondis la Alta Komisiito. “Whitehall (la sidejo de la Brita
 
@@ -2438,9 +2374,7 @@ Pluraj delegitaroj traserĉis siajn maparojn kaj *La Jarlibron por*
 
 En la lastaj kvardekaj jaraj Usono suferis plagon de “piramidaj
 
-kluboj”, speco de ĉenletero. La fina rezulto, laŭpretende, estis gajegaj festoj kiuj kunvenigis multajn homojn tute ne reciproke konatajn. La pirami-
-
-doj, onidire, frakasis ĉiujn sociajn barilojn kaj inhibiciojn. Ŝercemulo
+kluboj”, speco de ĉenletero. La fina rezulto, laŭpretende, estis gajegaj festoj kiuj kunvenigis multajn homojn tute ne reciproke konatajn. La piramidoj, onidire, frakasis ĉiujn sociajn barilojn kaj inhibiciojn. Ŝercemulo
 
 
 sado en Vaŝingtono:
@@ -2510,9 +2444,7 @@ ornamita per la nigraj literoj KGB!
 
 La Diplomataro en Kanbero en la fruaj tagoj de tiu artefarita ĉefurbo,
 
-devis krei multe da sia propra amuzo, ĉar mankis regulaj dramoj kaj koncertoj. En 1950 oni organizis “ornitologian balon” en la foirhalo de Quean-
-
-beyan, urbeto en Nova Sud-Kimrio, proksime al Kanbero, por adiaŭi
+devis krei multe da sia propra amuzo, ĉar mankis regulaj dramoj kaj koncertoj. En 1950 oni organizis “ornitologian balon” en la foirhalo de Queanbeyan, urbeto en Nova Sud-Kimrio, proksime al Kanbero, por adiaŭi
 
 Britan birdobservantan diplomaton Godfrey Bass. La ornitologiaj kapornamaĵoj estis strangaj kaj mirindaj. La postan jaron balo estis organizita
 
@@ -2589,9 +2521,7 @@ Unu el la problemoj de la diplomatio estas manko de komuna lingvo. Oni
 
 kelkfoje pretendas ke la Angla estas la internacia lingvo. Dum la Dua
 
-Mondmilito, “Basic English” (simpla Angla kun limigita vortaro, kompilita de Charles K. Ogden) havis kelkajn subtenantojn kaj donis al ĝi impul-
-
-son Winston Churchill. Sed Baza Angla devis esti lernita, eĉ de parolantoj
+Mondmilito, “Basic English” (simpla Angla kun limigita vortaro, kompilita de Charles K. Ogden) havis kelkajn subtenantojn kaj donis al ĝi impulson Winston Churchill. Sed Baza Angla devis esti lernita, eĉ de parolantoj
 
 de la norma Angla lingvo, preskaŭ kiel aparta lingvo, kaj ĝi estis ofte
 
@@ -2635,9 +2565,7 @@ La nura persono al kiu li donis tiun informaĵon estas la “Auditor General”
 
 (Ĉef-Kontrolisto de Kontoj). En la Kanada elparolmaniero “Ottawa Journal” tre similas al “Auditor General” en la Aŭstralia!
 
-Angloj kaj Nordamerikanoj kelkfoje rigardas la Aŭstralian kiel formon de la Londona “cockney”, ĉefe pro la fakto ke en la Aŭstralia oni pro-
-
-noncas la sonon “ej” kiel “aj”. Fakte estas multaj diferencoj, sed tio estas
+Angloj kaj Nordamerikanoj kelkfoje rigardas la Aŭstralian kiel formon de la Londona “cockney”, ĉefe pro la fakto ke en la Aŭstralia oni prononcas la sonon “ej” kiel “aj”. Fakte estas multaj diferencoj, sed tio estas
 
 ĉefa trajto de “Strine” (la Aŭstraliana dialekto).
 
@@ -2673,9 +2601,7 @@ kiu studis en la Angla lernejo en Bonno, estis prenita viziti la avon,
 
 farmiston. Estis varmega tago kaj Mikelo petis trinkaĵon. Lia avo montris
 
-al li akvocisternon, klarigante ke ĝi enhavas puran “rainwater” (pluvakvon). Je lia surprizo Mikelo rifuzis trinki eĉ guton, malgraŭ sia evi-
-
-denta soifego. Feliĉe estis limonado en la fridujo. Kiam li reiris hejmen,
+al li akvocisternon, klarigante ke ĝi enhavas puran “rainwater” (pluvakvon). Je lia surprizo Mikelo rifuzis trinki eĉ guton, malgraŭ sia evidenta soifego. Feliĉe estis limonado en la fridujo. Kiam li reiris hejmen,
 
 Mikelo, priskribante la ekskurson, diris: “Kaj, Paĉjo, Avĉjo havas grandan
 
@@ -2981,9 +2907,7 @@ diplomatiajn sakojn. “Estas pakaĵo da dokumentoj ĉi tie por vi el la diploma
 
 Mia edzino havis talenton por la solvo de komunikilaj problemoj laŭ
 
-diplomatiaj metodoj. Kiam ni estis en Singapuro, ŝi deziris viziti Honkongon, kiu havis bonan reputacion inter la virinoj kiel bonaĉetejo. Mi mal-
-
-fidis la teorion ke ju pli oni elspezas en Honkongo des pli oni ŝparas.
+diplomatiaj metodoj. Kiam ni estis en Singapuro, ŝi deziris viziti Honkongon, kiu havis bonan reputacion inter la virinoj kiel bonaĉetejo. Mi malfidis la teorion ke ju pli oni elspezas en Honkongo des pli oni ŝparas.
 
 Tamen mi diris ke mi konsentus iri al Honkongo se ni povus aranĝi senkostan transporton. La postan vesperon dum bankedo ŝi informiĝis de sia
 
@@ -3150,10 +3074,7 @@ sintezaj. Tio kreis problemon por la Ŝtat-Departemento. Se ĝi sendus la
 
 kronon tia kia ĝi estas, oni eble asertus ke Usono anstataŭigis la veran per
 
-falsaĵo. Do, preciza kopio estis farita per veraj gemoj. La Hungaraj spertuloj sciis ke la originala krono kiun la Usonaj soldatoj prenis havis sinte-
-
-
-zajn ŝtonojn, sed ili ne povis protesti kontraŭ la anstataŭigo, ĉar oni eble
+falsaĵo. Do, preciza kopio estis farita per veraj gemoj. La Hungaraj spertuloj sciis ke la originala krono kiun la Usonaj soldatoj prenis havis sintezajn ŝtonojn, sed ili ne povis protesti kontraŭ la anstataŭigo, ĉar oni eble
 
 dirus ke la Hungara popolo estis mokata en la pasinteco. Do la Hungara
 

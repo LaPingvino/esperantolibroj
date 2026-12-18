@@ -5791,7 +5791,6 @@ Sur la papero estis skribita: *Aferoj, kiuj bezonas* *klarigojn*.
 
 3. Kiu portis la skarlatan kimonon?
 
-H E R C U L E P O I R O T S I D A S K A J P E N S A S
 
 4. Kiu estis la viro aŭ virino kaŝvestita per Wagon Lit uniformo?
 
@@ -5885,7 +5884,6 @@ La du viroj ĝentile atendis dum S-ro Bouc penege pensis.
 
 “Efektive,” diris Poirot, “ŝi pikis lin en la mallumo, ne sciante ke li estas jam senviva, sed iel deduktis ke li havas horloĝeton en la poŝo, elprenis ĝin, nevidante malantaŭen ŝovis la montrilojn, kaj faris al ĝi la necesan difekton.”
 
-H E R C U L E P O I R O T S I D A S K A J P E N S A S
 
 S-ro Bouc malafable rigardis lin. “Ĉu vi povas mem fari pli bonan sugeston?” li demandis.
 
@@ -6037,7 +6035,6 @@ Elena, ĝi estu *Helena*. Tiu ĉeflitero H estus facile aliigebla en ĉeflitero 
 
 “Helena,” ekkriis S-ro Bouc. “Tio estas ideo.”
 
-H E R C U L E P O I R O T S I D A S K A J P E N S A S
 
 “Certe ĝi estas ideo! Mi ĉirkaŭrigardas por trovi ian konfirmon, eĉ etan, de mia ideo — kaj mi trovas ĝin.
 
@@ -6195,7 +6192,6 @@ sinjorino grafino.”
 
 “Mi estas kontenta, ke vi tiel facile konsentas pri la fakto, sinjorino. Ĉu vi nun diros al mi kial vi tion faris, kaj kial vi aliigis vian antaŭnomon en via pasporto?”
 
-H E R C U L E P O I R O T S I D A S K A J P E N S A S
 
 “Tion mi faris”, interrompis la grafo.
 
@@ -6270,7 +6266,6 @@ Poirot serioze rigardis ŝin. “Se vi volas, ke mi kredu al vi — kaj mi ne di
 
 “Kio estis ŝia familia nomo?”
 
-H E R C U L E P O I R O T S I D A S K A J P E N S A S
 
 “Sonas absurde, sed mi ne povas memori ĝin — ni
 
@@ -6387,7 +6382,6 @@ malkomfortigis lin.
 
 “Vi vere havas nenian ideon?”
 
-H E R C U L E P O I R O T S I D A S K A J P E N S A S
 
 “Absolute nenian.”
 
@@ -6494,7 +6488,6 @@ duan fojon,” diris Poirot. “Sed mi opinias, ke vi ankoraŭ
 
 povos doni al ni iom da informo.”
 
-H E R C U L E P O I R O T S I D A S K A J P E N S A S
 
 “Vere? Mi pensas, ke ne.”
 
@@ -6629,7 +6622,6 @@ pro defio. La ondoj de ŝia hararo for de ŝia vizaĝo, kaj ŝia aspekto, sugest
 
 “Vi deziris vidi min?”
 
-H E R C U L E P O I R O T S I D A S K A J P E N S A S
 
 “Mi volis demandi al vi, fraŭlino, kial vi mensogis al ni hodiaŭ matene?”
 
@@ -6742,7 +6734,6 @@ guvernistino? Mi jam mense decidis, ke *se* Mary Debenham iel rilatis al la afer
 
 “Jes, sed Grafino Andrenyi priskribis tute malsimilan personon.”
 
-H E R C U L E P O I R O T S I D A S K A J P E N S A S
 
 “Precize. Alta, mezaĝa virino kun ruĝaj haroj —
 
@@ -6851,7 +6842,6 @@ Lia voĉo dolĉigis. Larmoj venis en liajn okulojn. Tiam li abrupte turnis sin, 
 
 “Mia kapo turniĝas,” ĝemis S-ro Bouc.
 
-H E R C U L E P O I R O T S I D A S K A J P E N S A S
 
 La servisto simpatie enkondukis Greta Ohlsson, kiu tre ploris. Ŝi falsidiĝis sur la seĝon kontraŭ Poirot, kaj daŭris plori en granda poŝtuko.
 
@@ -6934,7 +6924,6 @@ via aspekto. Mi klinas min antaŭ vi.”
 
 “Mi ne povas,” diris S-ro Hardman. “Mi ne intencas diri ion. Mi povas nur admiri. Kio rilate al la du aliaj, pri kiuj vi ĝis nun ne faris divenaĵon? La maljuna usonanino kaj la servistino? Mi supozas,ke ili estas la solaj senkulpuloj en la trajno?”
 
-H E R C U L E P O I R O T S I D A S K A J P E N S A S
 
 “Krom se,” diris Poirot ridetante, “ni povas aldoni ilin al nia kolekto kiel — ni diru — dommastrinon kaj kuiristinon en la domanaro Armstrong.”
 
@@ -7231,7 +7220,6 @@ Estis aliaj infanoj ŝtelitaj antaŭ ol Daisy — povus esti aliaj estonte. La p
 
 Ŝia voĉo estis mirinda en tiu homplena loko — tiu malalta, emocia, korŝira voĉo, kiu vibrigis ofte aŭdantaron en New York.
 
-H E R C U L E P O I R O T S I D A S K A J P E N S A S
 
 Poirot rigardis sian amikon.
 

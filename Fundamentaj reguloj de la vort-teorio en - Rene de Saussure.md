@@ -896,10 +896,7 @@ Fine, la sama sufikso povas esti jen pleonasma, jen ne pleonasma laŭ la ideo, k
 
 1. Sufiksoj il kaj ad. La ago kaj la ilo per kiu oni faras la agon estas ideoj inversaj. Ekzemple, la vorto tranĉ'o montras agon, dum la vorto martel'o montras ilon; reciproke tranĉ'il'o estas ilo, kaj martel'ad'o estas ago.
 
-Nu, kion signifas la vortoj: tranĉ'il'ad'o kaj martel'ad'il'o? La unua signifas: ‹ago (karakterizata per) tranĉilo›, t. e.: tranĉ'o, kaj la dua signifas: ‹ilo (karakteriza-55
-
-
-ta per) martelado›, t. e. martel'o. Sekve: tranĉilado =
+Nu, kion signifas la vortoj: tranĉ'il'ad'o kaj martel'ad'il'o? La unua signifas: ‹ago (karakterizata per) tranĉilo›, t. e.: tranĉ'o, kaj la dua signifas: ‹ilo (karakterizata per) martelado›, t. e. martel'o. Sekve: tranĉilado =
 
 tranĉo, kaj marteladilo = martelo. Alivorte sufikso verba ad nuligas la sufikson substantivan il, kaj reciproke: il + ad = 0, kaj ad + il = 0.
 

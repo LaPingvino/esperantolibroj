@@ -357,9 +357,7 @@ strikte sekvis grupoj de studantoj, kun manikoj refaldi-taj, krudaj salikstangoj
 
 Borembukk, vidante, ke ĉi tie oni fakte devas halti, ellasis la kolumon de sinjoro Gerzson kaj kaptinte per ambaŭ manoj la buĉhakilegon tiel forte li batis al Aaron, ke se li ne forsaltas, li estus dishakita ĉe la talio; sed la studanto replikis per bastonego kaj tiel bonŝancis bati sur la ungojn de la labanco, ke tiu tuj lasis fali la buĉilegon el la manoj. Responde la labanco kun besta rabio kaj kun nuraj manoj alsaltis la junulon, kaj kvankam ĉi tiu celtrafis ankaŭ ĉi-foje lian verton per la fusto tiel, ke
 
-ĝi kurbiĝis proe kaj la labanca kapo ŝveliĝis kiel pufpaneto; tamen kvazaŭ la afero ne koncernus lin, li kaptis la stangon de Aaron, volante ĝin eltordi; sed siaparte Aaron bone enfiksis ĝin per ambaŭ manoj. Tiel ili puŝ-
-
-tiradis sin reciproke tien-reen kelkan tempon, ĝis ambaŭ laciĝis. Tiam ili komencis pafi fulmojn el la okuloj unu kontraŭ la alia.
+ĝi kurbiĝis proe kaj la labanca kapo ŝveliĝis kiel pufpaneto; tamen kvazaŭ la afero ne koncernus lin, li kaptis la stangon de Aaron, volante ĝin eltordi; sed siaparte Aaron bone enfiksis ĝin per ambaŭ manoj. Tiel ili puŝtiradis sin reciproke tien-reen kelkan tempon, ĝis ambaŭ laciĝis. Tiam ili komencis pafi fulmojn el la okuloj unu kontraŭ la alia.
 
 —Nu studanto, — ekparolis dentogrince la labanco, —
 

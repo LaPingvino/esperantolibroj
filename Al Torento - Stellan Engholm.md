@@ -1252,9 +1252,7 @@ povas vivi nur de pano. Oni devas adaptiĝi al la cirkonstancoj. ĉar mia edzino
 
 Pro tio ni aĉetos ĝin. Kelkafoje ni povas inviti amikojn por kelkhora kunesto. Kaj tiel plu. ĉion ĉi ni ne povus nur per mia salajro, aŭ almenaŭ nur post longa tempo. Verdire estas ja malgrandaĵoj. Sed iel la homoj bezonas tiajn malgrandaĵojn, kiuj tamen donas iom da lumo al la vivo. —
 
-Tiu ĉi mallonga kaj ne tre grava interparolo donis novan nutraĵon al la pensoj de Karlo, kaj li komencis rigardi la ur-banojn en iel alia maniero ol antaŭe. Ili ne nur laboras, manĝas, dormas kaj kuras sur la stratoj sed ili havas sentojn, pensojn kaj dezirojn kiel aliaj homoj. Kaj ĉiu el tiuj centmiloj da ombroj sur la bulvardoj portas sian propran sorton, sian ŝar-
-
-ĝon da malfeliĉoj kaj zorgoj, eble ankaŭ iom da ĝojo kaj feliĉo. Eterne, senĉese fluanta torento el homsortoj. Ili do ne estas nuraj ombroj. Tamen, ĉu ne ombroj unu al la alia?
+Tiu ĉi mallonga kaj ne tre grava interparolo donis novan nutraĵon al la pensoj de Karlo, kaj li komencis rigardi la ur-banojn en iel alia maniero ol antaŭe. Ili ne nur laboras, manĝas, dormas kaj kuras sur la stratoj sed ili havas sentojn, pensojn kaj dezirojn kiel aliaj homoj. Kaj ĉiu el tiuj centmiloj da ombroj sur la bulvardoj portas sian propran sorton, sian ŝarĝon da malfeliĉoj kaj zorgoj, eble ankaŭ iom da ĝojo kaj feliĉo. Eterne, senĉese fluanta torento el homsortoj. Ili do ne estas nuraj ombroj. Tamen, ĉu ne ombroj unu al la alia?
 
 
 Kara Enjo!

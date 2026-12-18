@@ -283,9 +283,7 @@ Jen kion mi spertis rilate la lingvan politikon de EU-administracio inter 1994 k
 
 rilate la fondaĵon pri helpo al transiraj landoj PHARE:
 
-Se vi volas prezenti projekton kaj peti monon por makroprojektoj de PHARE Democracy Programme, vi povas rice-
-
-vi formularojn en tri lingvoj kaj prepari la projekton en unu el la tri: la angla, la franca aŭ la germana — antaŭ ne longe oni enkondukis ankaŭ la rusan. Sed se oni aprobas al vi la projekton kaj decidas kunfinanci ĝin, vi ricevos el Bruselo leteron en la angla kun klara frazo, ke ekde nun oni kores-pondos kaj rilatos nur en la angla. Kompreneble, ankaŭ la kontrakto estos nur en la angla lingvo. Por mikro-projektoj eblas prezenti petskribon en la loka nacia lingvo, kaj oni ne sendas ĝin al Bruselo, sed al la ĉefurbo de la propra lando, kie landa komisiono reprezentanta EU-on decidas, kion financi.
+Se vi volas prezenti projekton kaj peti monon por makroprojektoj de PHARE Democracy Programme, vi povas ricevi formularojn en tri lingvoj kaj prepari la projekton en unu el la tri: la angla, la franca aŭ la germana — antaŭ ne longe oni enkondukis ankaŭ la rusan. Sed se oni aprobas al vi la projekton kaj decidas kunfinanci ĝin, vi ricevos el Bruselo leteron en la angla kun klara frazo, ke ekde nun oni kores-pondos kaj rilatos nur en la angla. Kompreneble, ankaŭ la kontrakto estos nur en la angla lingvo. Por mikro-projektoj eblas prezenti petskribon en la loka nacia lingvo, kaj oni ne sendas ĝin al Bruselo, sed al la ĉefurbo de la propra lando, kie landa komisiono reprezentanta EU-on decidas, kion financi.
 
 Sed ekde la momento, kiam la projekto estas akceptita, oni
 
@@ -509,10 +507,7 @@ Laŭ la emocia vidpunkto estas inverse. La plej profundaj
 
 kaj intimaj identecoj, sekve la plej valoraj estas tiuj, kiuj estas al homo la plej proksimaj. Teritorie tio estas la lok-regiona. Por li la loka aparteno estas multe pli valora ol la nacia
 
-— kaj tion li daŭre konfirmas al la kunlokuloj per sia lokdia-lekta parolado. Nur kiam homo troviĝas en societo kun homoj de aliaj regionoj aŭ en publika loko, li sentas sian ŝtatnacian apartenon kaj klopodas uzi la nacian lingvon. Sed en tiaj cirkonstancoj li troviĝas malofte (3-4% de sia paroltempo), sekve la identeca valoro de lia naciaparteno estas multe malpli granda. La tuteŭropa identeco estas la plej abstrakta kaj for de la ĉiutaga vivo de eŭropano kaj el identeca emocia vid-40
-
-
-punkto la plej malvalora. Li ja troviĝas en situacioj, kiam li sentas sian eŭropan identecon nur tiam, kiam li kunestas kun homoj el pluraj nacioj de Eŭropo.
+— kaj tion li daŭre konfirmas al la kunlokuloj per sia lokdia-lekta parolado. Nur kiam homo troviĝas en societo kun homoj de aliaj regionoj aŭ en publika loko, li sentas sian ŝtatnacian apartenon kaj klopodas uzi la nacian lingvon. Sed en tiaj cirkonstancoj li troviĝas malofte (3-4% de sia paroltempo), sekve la identeca valoro de lia naciaparteno estas multe malpli granda. La tuteŭropa identeco estas la plej abstrakta kaj for de la ĉiutaga vivo de eŭropano kaj el identeca emocia vidpunkto la plej malvalora. Li ja troviĝas en situacioj, kiam li sentas sian eŭropan identecon nur tiam, kiam li kunestas kun homoj el pluraj nacioj de Eŭropo.
 
 Tion konfirmas ankaŭ la fenomeno de sporta jubilado.
 
@@ -564,10 +559,7 @@ Post la falo de la opozicio KAPITALISMO-KOMUNISMO komencas kreski nova opozicio:
 
 RISMA ŜTATO.
 
-La postkomunismaj landoj kun la escepto de ĉehio, Pollando, Hungario, Slovenio, Slovakio, Estonio kaj Kroatio estas escepte subevoluintaj landoj kun nacia jara pokapa enspe-zo sub 2000 dolaroj jare. Faliginte la komunismon, ili ĉiuj ekesperis pri rapidega riĉiĝo kaj ke nur post kelkaj jaroj iliaj civitanoj havos altajn salajrojn, aŭtojn kaj riĉajn loĝejojn, li-44
-
-
-beran pasporton kaj sufiĉan monon por vojaĝi tra la mondo.
+La postkomunismaj landoj kun la escepto de ĉehio, Pollando, Hungario, Slovenio, Slovakio, Estonio kaj Kroatio estas escepte subevoluintaj landoj kun nacia jara pokapa enspe-zo sub 2000 dolaroj jare. Faliginte la komunismon, ili ĉiuj ekesperis pri rapidega riĉiĝo kaj ke nur post kelkaj jaroj iliaj civitanoj havos altajn salajrojn, aŭtojn kaj riĉajn loĝejojn, liberan pasporton kaj sufiĉan monon por vojaĝi tra la mondo.
 
 Kompreneble, ke tio ne eblas. Anstataŭ tio iliaj ekonomioj daŭre agonias. La riĉa landaro de Okcidento nek povas nek volas helpi. Interne, ene de siaj landoj ili organiziĝis kun alta solidareco kaj sociaj solvoj, dum sur la internacia merkato restis (kaj ili subtenas ĝin) tro liberalisma, ekspluata, primi-tiva, imperiisma ekonomia ordo, kiu ebligas al riĉaj ankoraŭ pli riĉiĝi kaj al la malriĉaj ankoraŭ pli malriĉiĝi.
 
@@ -616,10 +608,7 @@ de fortaj naciismoj kaj iredentismoj, kresko de malamo al fremduloj, nesolvitaj 
 
 **homa vizaĝo! **
 
-Por esti eŭropano necesas ankaŭ plej grava signo de tiu identeco: la eŭropa lingvo. Nuntempe la eŭropa burokrataro ankoraŭ ne konscias kiom grava estas tiu fakto. i vidas lingvon nur kiel komunikilon kaj por tio sufiĉas, ke oni per forto de ekonomio iom post iom altrudu la anglan. i ne konscias, ke same grava kiel komunikilo estas la rolo de lingvo kiel identeca signo! Kaj por tiu celo eŭropa lingvo devas esti neŭtrala rilate al ĉiuj eŭropaj nacioj. ĉiuj devas senti ĝin kiel ion, kion ne trudas iu alia, kiel ion, kio egale apartenas al ĉiuj eŭropanoj kaj kion ĉiuj egale devas lerni! Tiu neŭtrala unuiga norma eŭropa lingvo povus esti iu ajn neeŭropa lingvo! Sed estas tute nenecese serĉi ĝin ekster Eŭropo! Kiel indonezia-48
-
-
-noj kreis artefaritan lingvon bazitan je iliaj tradicioj de malaj-zia kaj hindia lingvoj kaj historio kaj je islama religio, tiel Eŭropo jam havas lingvon plane faritan kaj multe pli flekse-blan ol iu ajn ĝisnuna, lingvon kiu ekestis sur eŭropaj tradicioj de la latina, greka kaj interinfluoj de ĉiuj ĉefaj tri lingvo-grupoj: la ĝermana, la latinida kaj la slava. Tio estas sendube la centjara Esperanto!
+Por esti eŭropano necesas ankaŭ plej grava signo de tiu identeco: la eŭropa lingvo. Nuntempe la eŭropa burokrataro ankoraŭ ne konscias kiom grava estas tiu fakto. i vidas lingvon nur kiel komunikilon kaj por tio sufiĉas, ke oni per forto de ekonomio iom post iom altrudu la anglan. i ne konscias, ke same grava kiel komunikilo estas la rolo de lingvo kiel identeca signo! Kaj por tiu celo eŭropa lingvo devas esti neŭtrala rilate al ĉiuj eŭropaj nacioj. ĉiuj devas senti ĝin kiel ion, kion ne trudas iu alia, kiel ion, kio egale apartenas al ĉiuj eŭropanoj kaj kion ĉiuj egale devas lerni! Tiu neŭtrala unuiga norma eŭropa lingvo povus esti iu ajn neeŭropa lingvo! Sed estas tute nenecese serĉi ĝin ekster Eŭropo! Kiel indonezianoj kreis artefaritan lingvon bazitan je iliaj tradicioj de malaj-zia kaj hindia lingvoj kaj historio kaj je islama religio, tiel Eŭropo jam havas lingvon plane faritan kaj multe pli flekse-blan ol iu ajn ĝisnuna, lingvon kiu ekestis sur eŭropaj tradicioj de la latina, greka kaj interinfluoj de ĉiuj ĉefaj tri lingvo-grupoj: la ĝermana, la latinida kaj la slava. Tio estas sendube la centjara Esperanto!
 
 Se Eŭropo ne konscios baldaŭ, ke necesos kontraŭ la viruso de purismo batali per rimedoj por primara eŭropa konscio povas esti, ke ĝia belega ideo ne travivos sian infanan aĝon!
 
@@ -697,10 +686,7 @@ Tial efektive kreskis kaj evoluis socio kun sia idearo, per kiu
 
 Post ses jaroj da restado en Slovenio, skribante eĉ nur kelkli-nian leteron al oficiala instanco mi ne estas certa pri la ĝusteco de la frazoj. Mi devas ĉiam telefoni al slovena konato por peti lian kontrolon.
 
-Foje, post mia sesjara vivado en Slovenio mi preparis libron por la Maribora Popoluniversitato — diversaj referaĵoj pri virinoj. Unu el la referaĵoj de germana aŭtoro estis tradu-55
-
-
-kita de mi el la germana al la slovena. Unue lingve ĝntrolis kaj korektis mia amiko, slovena verkisto kaj tradukisto, poste tion faris lektorino de la Popoluniversitato ankoraŭfoje.
+Foje, post mia sesjara vivado en Slovenio mi preparis libron por la Maribora Popoluniversitato — diversaj referaĵoj pri virinoj. Unu el la referaĵoj de germana aŭtoro estis tradukita de mi el la germana al la slovena. Unue lingve ĝntrolis kaj korektis mia amiko, slovena verkisto kaj tradukisto, poste tion faris lektorino de la Popoluniversitato ankoraŭfoje.
 
 Kaj fine la direktorino de la Popoluniversitato konstatis (sen scii, ke mi estis la tradukinto), ke tiu traduko havas multajn neklaraĵojn kaj ne estas en la spirito de la slovena lingvo.
 

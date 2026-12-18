@@ -26,10 +26,7 @@ Dum ses tagoj, matene kaj vespere aperis tiu anonco en la gazetoj, sed la libris
 
 —ĉu kvar? Estas nur malmulte. Nu, eble estas iu tre bona inter ili. Ni vidos.
 
-ŝi metis, helpate de la maljuna, kalva libristo, la leterojn en brunledan sakon, kiu maldekstre estis fiksita al la antaŭa flanko de ŝia selo kaj trotis kviete tra la silenta vilaĝeto al la larĝa, polva vojo. ĉi tie, en la radsulko, ŝi ekpikis sian ĉevalon per la sprono kaj galopis laŭlonge de la vojo, la rajdbastonon elegante kun la banto sur la nuko de la gracia besto, tre trankvila, kantetante laŭtakte de la galopiro. Hodiaŭ ŝi iom malfruis: eble paĉjo jam sidas ĉetable kaj tion ŝi ne tre ŝatus. Barono d’Hain-3
-
-
-quart nepre deziris, ke lia filino kun la du servistoj lin atendu en la manĝsalono, kiam li venas por tagmanĝi.
+ŝi metis, helpate de la maljuna, kalva libristo, la leterojn en brunledan sakon, kiu maldekstre estis fiksita al la antaŭa flanko de ŝia selo kaj trotis kviete tra la silenta vilaĝeto al la larĝa, polva vojo. ĉi tie, en la radsulko, ŝi ekpikis sian ĉevalon per la sprono kaj galopis laŭlonge de la vojo, la rajdbastonon elegante kun la banto sur la nuko de la gracia besto, tre trankvila, kantetante laŭtakte de la galopiro. Hodiaŭ ŝi iom malfruis: eble paĉjo jam sidas ĉetable kaj tion ŝi ne tre ŝatus. Barono d’Hainquart nepre deziris, ke lia filino kun la du servistoj lin atendu en la manĝsalono, kiam li venas por tagmanĝi.
 
 —Nu, ni momenton elportu malkontentan mienon, ŝi diris al si, tamen la leterojn mi antaŭe devis ricevpeti.
 
@@ -320,10 +317,7 @@ LA EKZAMENO
 
 Dekkvar tagojn antaŭ la foriro de Eugène Longeois al Nederlando apopleksio atakis por la dua fojo la maljunan grafon Hektor de Verd’Ile en lia malnova malgaja-kaduka bieno ”Manoir de Nemur”. Li sidis en sia brakseĝo antaŭ la malfermita fenestro el vitroj en plumbo de la antaŭe tiel belega ”Kemenade”, la restadejo por la virinaj anoj de sia prageneracio. Li sidis tute sola apud la tablo, sur kiu kuŝis kelkaj libroj kaj en la atingdistan-co de lia dekstra mano staris sonorilo. Li rigardis de sur la alteco, sur kiu situis lia bieno, trans la sunaj iomete deklivaj kampoj, el kiuj li eĉ ne unu kvadratan metron povis nomi sia propraĵo. La fino estis — ĉiurilate — tre proksima. Grafo de Verd’Ile ne plu posedis teron, ne plu monon, eĉ ne plu … domon. La ”Manoir de Nemur”
 
-iama propraĵo de la posteuloj de la fiera duko de Nemur, kiu vivis dum la tirana, fanatika Louis XI, antaŭe multe hipotekita, nun estis vendita! De Verd’Ile havis multajn ŝuldojn kaj nur pro favoro de la nova posedanto, la daŭre malsana grafo en tiu malnova kastelo povis ĝisaten-di la morton. Unu servisto kaj unu malsaĝa, kampara servistino promesis — kompate — resti ĉe li ĝis lia mor-20
-
-
-to. Tiu ĉi estis tre proksima kaj de Verd’Ile ĝojis pro tio.
+iama propraĵo de la posteuloj de la fiera duko de Nemur, kiu vivis dum la tirana, fanatika Louis XI, antaŭe multe hipotekita, nun estis vendita! De Verd’Ile havis multajn ŝuldojn kaj nur pro favoro de la nova posedanto, la daŭre malsana grafo en tiu malnova kastelo povis ĝisaten-di la morton. Unu servisto kaj unu malsaĝa, kampara servistino promesis — kompate — resti ĉe li ĝis lia morto. Tiu ĉi estis tre proksima kaj de Verd’Ile ĝojis pro tio.
 
 Nur sian dekstran brakon li ankoraŭ povis movi. Sed la zorgo ankoraŭ vivis, la zorgo por lia pli juna filo George. Kia estos lia sorto, se eĉ ne plu estas mono por viv-teni, male, nur ŝuldoj?
 
@@ -470,10 +464,7 @@ Kiam Longeois ĝis tie sekvis sian estontan mastron, li vidis starantaj en vico 
 
 —Frits, rakontu al la novulo, kiel oni laŭ mia ordono devas prizorgi la aferojn.
 
-Frits, monotone recitis siajn instrukciojn kaj Clement ilin tradukis por li en la francan lingvon. Longeois plenmire aŭskultis; se li tiujn ordonojn devos plenumi laŭvorte, tiam li ne estos rajdservisto, sed sklavo en unifor-31
-
-
-mo. Tiu ”sinjoro barono” estas frenezulo, aroganta frenezulo kaj li havis la konvn, ke lia mortinta patro, la pur-sanga nobelo, aŭdinte, tiujn ordonojn ekridegus.
+Frits, monotone recitis siajn instrukciojn kaj Clement ilin tradukis por li en la francan lingvon. Longeois plenmire aŭskultis; se li tiujn ordonojn devos plenumi laŭvorte, tiam li ne estos rajdservisto, sed sklavo en uniformo. Tiu ”sinjoro barono” estas frenezulo, aroganta frenezulo kaj li havis la konvn, ke lia mortinta patro, la pur-sanga nobelo, aŭdinte, tiujn ordonojn ekridegus.
 
 —ĉu vi bone aŭdis tiujn ordonojn? demandis d’Hainquart.
 
@@ -1005,9 +996,7 @@ Eugène forlasis la ĉambron kaj kiam li venis en la marmora halo, Clement stari
 
 —Pro kio ne hodiaŭ? Estis hodiaŭ tago kiel ĉiuj aliaj.
 
-—Ne vere. Mi ne ŝatus, ke hodiaŭ la nobelino tre laciĝus kaj tio certe okazos pro Reginald II … Eĉ al vi ĝi kaŭ-
-
-zas multan penon.
+—Ne vere. Mi ne ŝatus, ke hodiaŭ la nobelino tre laciĝus kaj tio certe okazos pro Reginald II … Eĉ al vi ĝi kaŭzas multan penon.
 
 Eugène koleriĝis kaj diris:
 
@@ -1094,9 +1083,7 @@ Longeois estis tre lerta rajdisto. Jam estante sesjara knabo li saltigis sian ĉ
 
 Ili trotis seninterrompe pli ol tri kvaronhorojn, neparolante eĉ unu vorton, ĉar ili bezonis ĉiun atenton por regi siajn ĉevalojn.
 
-Reginald II precipe estis ĝenema. Se ĝi ne povis iri laŭplaĉe ĝi ĵetis la kapon laŭeble plej alten por per tio trafi sian rajdantinon, sed apenaŭ Eugène vidis tiun ĉi dan-
-
-ĝeran kutimon, li haltigis la ĉevalojn, prenis el sia poŝo mallarĝan rimenon kaj ĝin fiksis al la mentonrimeno kaj al la brustjungilaro.
+Reginald II precipe estis ĝenema. Se ĝi ne povis iri laŭplaĉe ĝi ĵetis la kapon laŭeble plej alten por per tio trafi sian rajdantinon, sed apenaŭ Eugène vidis tiun ĉi danĝeran kutimon, li haltigis la ĉevalojn, prenis el sia poŝo mallarĝan rimenon kaj ĝin fiksis al la mentonrimeno kaj al la brustjungilaro.
 
 —Nu, li diris, nun vi almenaŭ estas antaŭgardita por danĝera kontakta. Jen la erikejo!
 
@@ -1453,9 +1440,7 @@ Intertempe Clement metis la ripozseĝon sub la pen-dantaj branĉoj de la saliko.
 
 subteretaĝo. Li nun estas mastro, ĝis kiam ”sinjoro” Eu-gène revenos. Tiel li titolis nuntempe Longeois. ĉar tagon post tago kreskis en li la envio. Oni lasttempe por li aparte pretigas la tablon. La tagmanĝon Jonjo portas en granda fermita lada tortskatolo al la pavilono, kie la sinjoro havas en la ŝranko sian propran servicon. Kaj al kio li dankas tiujn privilegiojn? Al sia sinjora aspekto kaj siaj francaj manieroj. Homo, kiu restas malgranda kaj malbela kaj kiu havas kriplaĵon, ĉiam estas malpli favorata ol aliaj. Li — Dirk — sufiĉe povas trakti ĉevalojn kaj aŭtomobilon, por anstaŭigi Eugène. Certe pro tio la barono ne bezonis dungi novan stalserviston. Sep jarojn li jam estis sur la bieno, li venis kiel dek-kvar jara knabo, je unu guldeno posemajne kaj la manĝo. ĉu fakte ne li devus loĝi en la pavilono? Kial li devas kuŝi en la subtegmentejo super la aŭtomobilejo en tia malnova spiralfera liteto? Li subite vekiĝis el sia envia meditado per blanka makulo, kiu ŝovis en la malproksimo laŭlonge de la florantaj rododendroj. Li eksidis en rekta pozo. ĉu tiu estas fremdulo? ĉu sinjoro Debloux? ĉu tiu intencas te-nisi? Ne, estis fraŭlino. Eble, iu, kiu perdis la vojon. Ne estus la unua fojo en ĉi tiu grandega parko. Kiel knabo li mem iam perdis la vojon en ĝi. Li volis eksalti kaj kuri ĉirkaŭ la granda gazono al la avelarbetoj, kiam li en la malrapide moviĝanta figuro, rekonis fraŭlinon Maleine.
 
-He, kien ŝi iros? Li stariĝis, prenis la sarkilon el la gardejo kaj ŝteliris laŭlonge de la alceoj al la densa arbetaĵo ĉe la barilo ĉirkaŭ la laŭbo. De ĉi tie li povis vidi kien fraŭ-
-
-lino Maleine iras. Oni ne dirus, ke ŝia piedo estis rompiĝinta. Nun ŝi estas ĉe la pavilono. Kio nun? ĉu ŝi eniras?
+He, kien ŝi iros? Li stariĝis, prenis la sarkilon el la gardejo kaj ŝteliris laŭlonge de la alceoj al la densa arbetaĵo ĉe la barilo ĉirkaŭ la laŭbo. De ĉi tie li povis vidi kien fraŭlino Maleine iras. Oni ne dirus, ke ŝia piedo estis rompiĝinta. Nun ŝi estas ĉe la pavilono. Kio nun? ĉu ŝi eniras?
 
 Dirk ekkuris. Li devis vidi, kion ŝi tie faros. Bona ideo lia, kunpreni tiun ilon. Se ŝi vidus lin, li farus kvazaŭ li rastas la vojeton, ĉirkaŭ la pavilono. Li eĉ povus genui tuj antaŭ la fenestro kaj fari kvazaŭ li eltiras la herbaĵon el la ŝtonetvojo. Maleine surhavis robon krepsilkan kun siringviola banto sur la brusto. ŝi venas inspekti, diris Dirk al si mem, dum li kuŝante sur siaj genuoj antaŭ la fenestro, singarde spionis en la ĉambron. Maleine staris en la mezo de la ĉambro kaj ĉirkaŭrigardis. ŝi tie staris je la unua fojo depost ok monatoj. Estis la devo de Netje zorgi, ke ĉio restu pura kaj Eugène neniam pri tio plendis. Malgraŭ tio, ŝajnis, ke io ne plaĉis al Maleine. ŝi
 
@@ -3176,10 +3161,7 @@ La aferoj entute sufiĉe bone disvolviĝis laŭ la opinio de d’Hainquart. Male
 
 ĝi iam ĉe li ekzistis — certe forgesos per alia amatino.
 
-Longeois kompreneble nur monon avidis kaj pri tio li malsukcesis pro la apero de la alia fripono. Sinjoro Debloux tute ne havas kialojn por malesperi. Se per la klaĉado de la ruĝa stalknabo io atingis la publikon, la tempo baldaŭ dissciigos la malon. Sed Dirk per silentado povas nur profiti, ĉar nun li loĝas en la malgranda pavi-174
-
-
-lono kaj perlaboras la saman salajron kiel antaŭe Eugè-
+Longeois kompreneble nur monon avidis kaj pri tio li malsukcesis pro la apero de la alia fripono. Sinjoro Debloux tute ne havas kialojn por malesperi. Se per la klaĉado de la ruĝa stalknabo io atingis la publikon, la tempo baldaŭ dissciigos la malon. Sed Dirk per silentado povas nur profiti, ĉar nun li loĝas en la malgranda pavilono kaj perlaboras la saman salajron kiel antaŭe Eugè-
 
 ne Longeois. Li ĝuas la judas’an rekompencon kaj la cetera servistaro timas, krom la baronon plej multe laman Dirk. Neniu tamen, escepte la barono kaj la eksadministranto sciis, kie estas Maleine. La unua tre longe serĉis kaj korespondis, antaŭ ol decidi. Li preferis sendi Maleine al Anglujo aŭ al Skandinavio, sed tie li ne konis la ĉirkaŭaĵon, en kiu Maleine estus akceptata.
 
@@ -3409,17 +3391,13 @@ maljunan daktilvendiston en grandan, blankan domon de granda urbo. Sinjoro sidis
 
 La daktilvendisto malrapide resaniĝis kaj kiam mi vizitis lin en lia dometo en Manjar mi diris al li, kiam li ree plendis pri sia mizero: ”Ne estu malkvieta, vi ricevos heredaĵon de pli ol kvar milionoj. Oni donos tion al vi en granda, blanka domo.” Mia antaŭdiro realiĝis. Pro danko pri tio kion mi diris, mia patro ricevis grandan sakon da mono, sed tion li en mallonga tempo forludis kaj for-drinkis. Mi ricevis tri multekostajn silkajn vestojn, kiujn mi ankoraŭ havas. En tiuj mi devas danci … ĉu mi ankaŭ al vi antaŭdiru la estonton? ŝi demandis. Tiam sidiĝu ĉe mi.
 
-La juna oficiro obeis kaj kiam li sidis apud Madrua, ĉio estis por li kiel sonĝo. La blua ombro de la granitrokoj, en kiuj la lumstrioj tranĉas kiel ardaj glavoj; ĉi tiu juna knabino kun sia tipa dialekto; la emajlblua ĉielo super li, la grandega kakto kontraŭ li, kiu, kiel fasko da akre-pintaj segiloj staras inter la rokoj; la ŝvit-malseketaj manoj de la fremda knabino, kiuj tenas lian dekstran manon ĝis super la pulso, ŝia malantaŭapoganta kapo kun la duonfermitaj palpebroj, ĉio estis tiel nereala, preskaŭ ensorĉiga. Li sentis sin malpli trankvila ol antaŭ kelkaj horoj, kiam li estis en vivdanĝero pro la lanco de la karavanestro. Lia patrino ofte rakontis al li pri arabaj virinoj, kiuj posedas la talenton por klarvidi, kiuj jam antaŭdiris al ŝi, ke ŝi forlasos Alĝerion kaj iros al Francujo, por tie edziniĝi kun riĉa grafo. Tiu, kiu al ŝi antaŭ-
-
-diris, ke ŝi ne malproksime de la marbordo loĝos en kastelo kaj naskos du filojn, estis mzabitanino, deveninta el oazo ĉe la limo de la Saharo malriĉa knabino, kiel ĉi tiu Madrua. Lia patrino ĉiam fidis la antaŭdiron de klar-vidulino, sed George, kies okcidenta civilizado malakor-diĝas kontraŭ ĉia superstiĉo, ĉiam malserioze pri ĝi parolis. Sed, strange, ĉiu mokemo nun malaperis. Li sentis, ke io grava estas okazonta.
+La juna oficiro obeis kaj kiam li sidis apud Madrua, ĉio estis por li kiel sonĝo. La blua ombro de la granitrokoj, en kiuj la lumstrioj tranĉas kiel ardaj glavoj; ĉi tiu juna knabino kun sia tipa dialekto; la emajlblua ĉielo super li, la grandega kakto kontraŭ li, kiu, kiel fasko da akre-pintaj segiloj staras inter la rokoj; la ŝvit-malseketaj manoj de la fremda knabino, kiuj tenas lian dekstran manon ĝis super la pulso, ŝia malantaŭapoganta kapo kun la duonfermitaj palpebroj, ĉio estis tiel nereala, preskaŭ ensorĉiga. Li sentis sin malpli trankvila ol antaŭ kelkaj horoj, kiam li estis en vivdanĝero pro la lanco de la karavanestro. Lia patrino ofte rakontis al li pri arabaj virinoj, kiuj posedas la talenton por klarvidi, kiuj jam antaŭdiris al ŝi, ke ŝi forlasos Alĝerion kaj iros al Francujo, por tie edziniĝi kun riĉa grafo. Tiu, kiu al ŝi antaŭdiris, ke ŝi ne malproksime de la marbordo loĝos en kastelo kaj naskos du filojn, estis mzabitanino, deveninta el oazo ĉe la limo de la Saharo malriĉa knabino, kiel ĉi tiu Madrua. Lia patrino ĉiam fidis la antaŭdiron de klar-vidulino, sed George, kies okcidenta civilizado malakor-diĝas kontraŭ ĉia superstiĉo, ĉiam malserioze pri ĝi parolis. Sed, strange, ĉiu mokemo nun malaperis. Li sentis, ke io grava estas okazonta.
 
 Malforte kaj monotone sonis ŝia voĉo:
 
 —Mi vidas landon en nebulo. Tio estas via estonto.
 
-ĉio aspektas malplena kaj griza, kaj mi distingas neniun fiksan formon. Tamen estas multa kaj plenmova, timige-maltrankvila vivo en tiu nepenetrebla nebulo, estas kiel ĉeborda ondmovado, super kiu pendas densa nebul-nubo. La tuto ŝajnas al mi … esti via animo. Ne, nun mi vidas. i proksimiĝas, ĉiam pli kaj pli proksimen … ruĝa lumpunkto, ĝi flamiĝas, ruĝa kampfajro. Supre flugas birdo en tre vastaj rondoj. Estas bela, forta besto, juna aglo. Mi rekonas en tiu birdo ion homan; estas kvazaŭ mi ĝin tenas per nevidebla fadeno per ambaŭ miaj manoj. i flugas en ĉiam pli malvastaj rondoj super la fajro, ĉiam pli malvaste, ĉiam pli malalte. i volas eviti la fajron, kiu ĝin rezisteble altiras. La ardo de la fajro estingiĝas, la ruĝaj flamoj flaviĝas, blankiĝas. Ili prenas la figuron de virino. Tiu virino volas sin liberigi el la flamoj, sed ŝi ne povas, ĉar oni ŝin prigardas. La lignaj flankoj de la brulamaso estas muregoj kiel tiuj de la fortikaĵo ĉe la rando de la granda alfo-dezerto. Mi vidas fosaĵon, pon-ton, turĉambron, maljunan virinon, kiu klinas sian viza-
-
-ĝon super tiu de la alia. La juna virino etendas siajn brakojn al la birdo, kiu senkonscia falas je granda distanco de la estingiĝanta fajro. Tie ĝi restas kuŝanta … La nebulo malrapide leviĝas … mi vidas la sunon, mi vidas … la dezerton. El la senviva birdo reviviĝas homa figuro, juna viro, sur ĉevalo kun ĉaspafilo flanke de sia selo, juna virino sidas malantaŭ li sur la ĉevalo … mi vidas … ŝi dum momento profunde ĝemis kaj kiel sufereganta ŝi senmove surdorse kuŝadis.
+ĉio aspektas malplena kaj griza, kaj mi distingas neniun fiksan formon. Tamen estas multa kaj plenmova, timige-maltrankvila vivo en tiu nepenetrebla nebulo, estas kiel ĉeborda ondmovado, super kiu pendas densa nebul-nubo. La tuto ŝajnas al mi … esti via animo. Ne, nun mi vidas. i proksimiĝas, ĉiam pli kaj pli proksimen … ruĝa lumpunkto, ĝi flamiĝas, ruĝa kampfajro. Supre flugas birdo en tre vastaj rondoj. Estas bela, forta besto, juna aglo. Mi rekonas en tiu birdo ion homan; estas kvazaŭ mi ĝin tenas per nevidebla fadeno per ambaŭ miaj manoj. i flugas en ĉiam pli malvastaj rondoj super la fajro, ĉiam pli malvaste, ĉiam pli malalte. i volas eviti la fajron, kiu ĝin rezisteble altiras. La ardo de la fajro estingiĝas, la ruĝaj flamoj flaviĝas, blankiĝas. Ili prenas la figuron de virino. Tiu virino volas sin liberigi el la flamoj, sed ŝi ne povas, ĉar oni ŝin prigardas. La lignaj flankoj de la brulamaso estas muregoj kiel tiuj de la fortikaĵo ĉe la rando de la granda alfo-dezerto. Mi vidas fosaĵon, pon-ton, turĉambron, maljunan virinon, kiu klinas sian vizaĝon super tiu de la alia. La juna virino etendas siajn brakojn al la birdo, kiu senkonscia falas je granda distanco de la estingiĝanta fajro. Tie ĝi restas kuŝanta … La nebulo malrapide leviĝas … mi vidas la sunon, mi vidas … la dezerton. El la senviva birdo reviviĝas homa figuro, juna viro, sur ĉevalo kun ĉaspafilo flanke de sia selo, juna virino sidas malantaŭ li sur la ĉevalo … mi vidas … ŝi dum momento profunde ĝemis kaj kiel sufereganta ŝi senmove surdorse kuŝadis.
 
 George de Verd’Ile liberigis sian manon el ŝia, kaj atendis. Daŭris kelkan tempon, antaŭ ol ŝi malfermis la okulojn kaj rekonsciiĝis. ŝi rigardis ĉirkaŭen kaj poste demandis:
 
@@ -3980,10 +3958,7 @@ Grafo George de Verd’Ile kun siaj soldatoj, estis ĉir-kaŭata kaj sieĝata ka
 
 —Rapidu, sinjoro, telegrafpetu helpon, post dek minutoj ĉiuj dratoj estos detranĉitaj.
 
-Tio estis ĉio, kion ŝi povis diri. ŝi pro ellaciĝo svenis, ĉar la tutan vojon de Ain-Mel ĝis la fortikaĵo ŝi iris pie-de. La komandanto febre-rapideme aranĝis ĉion, metis la kanonojn en batalstato, sendis parton de la soldatoj en la tranĉeojn, fositajn antaŭ la fortikaĵo por kontraŭstari la unuan atakon de la armitaj Beduenoj. Ke oni sendos helpon al li, pri tio li ne dubis. La tempo do alportos venkon. Li nur persistu! Tri tagojn kaj tri noktojn daŭris la atako. La malamiko pruviĝis bonege armita. Eĉ mangrenadojn oni ĵetis en la fortikaĵon, sed kvankam jam tridek tri soldatoj mortis, kvankam li devis rapidegi de unu minacanta loko al alia, kaj dum tri tagoj kaj tri noktoj ne povis eĉ unu minuton ripozi, la juna komandanto tamen ne rezignis. Madrua estis restinta en la fortikaĵo. Kien iris la komandanto, ankaŭ ŝi tien iris. ŝi al-224
-
-
-portis panon kaj akvon por la soldatoj kaj kiam la komandanto negrave vundiĝis ĉe la maldekstra brako, ŝi bandaĝis la vundon, sidigis lin en la ombron de muro kaj lavfreŝigis lian kapon per freŝa akvo. En tiu momento diskrevis grenado super iliaj kapoj. Madrua surdorsen-falis kaj restis senmova. George genuis apud ŝi. Peco da fero penetris en ŝian dekstran tempion.
+Tio estis ĉio, kion ŝi povis diri. ŝi pro ellaciĝo svenis, ĉar la tutan vojon de Ain-Mel ĝis la fortikaĵo ŝi iris pie-de. La komandanto febre-rapideme aranĝis ĉion, metis la kanonojn en batalstato, sendis parton de la soldatoj en la tranĉeojn, fositajn antaŭ la fortikaĵo por kontraŭstari la unuan atakon de la armitaj Beduenoj. Ke oni sendos helpon al li, pri tio li ne dubis. La tempo do alportos venkon. Li nur persistu! Tri tagojn kaj tri noktojn daŭris la atako. La malamiko pruviĝis bonege armita. Eĉ mangrenadojn oni ĵetis en la fortikaĵon, sed kvankam jam tridek tri soldatoj mortis, kvankam li devis rapidegi de unu minacanta loko al alia, kaj dum tri tagoj kaj tri noktoj ne povis eĉ unu minuton ripozi, la juna komandanto tamen ne rezignis. Madrua estis restinta en la fortikaĵo. Kien iris la komandanto, ankaŭ ŝi tien iris. ŝi alportis panon kaj akvon por la soldatoj kaj kiam la komandanto negrave vundiĝis ĉe la maldekstra brako, ŝi bandaĝis la vundon, sidigis lin en la ombron de muro kaj lavfreŝigis lian kapon per freŝa akvo. En tiu momento diskrevis grenado super iliaj kapoj. Madrua surdorsen-falis kaj restis senmova. George genuis apud ŝi. Peco da fero penetris en ŝian dekstran tempion.
 
 En la rapidvagonaro Paris-Lyon-Marseille Maleine d’Hainquart veturis al la sudo de Francujo, kie ŝi intencis enŝipiĝi al Alĝerio. Ankaŭ la nederlandaj gazetoj komunikis pri la atako de la franca fortikaĵo kaj citis la nomon de la kuraĝa defendanto: grafo George de Verd’Ile, la lasta ido el malnova franca nobela generacio, kiu — be-daŭrinde — ŝajnis esti kondamnita je formorto.
 

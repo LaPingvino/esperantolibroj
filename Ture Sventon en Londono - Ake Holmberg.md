@@ -630,10 +630,7 @@ Lordo Hubardo kraĉotusis kaj deklaris, ke ekzistas bone-ga bakejo-butiko en la 
 
 Lordo Hubardo petis, ke Sventon kaj Omaro sekvu lin al la supra etaĝo, por ke li montru al ili iliajn ĉambrojn. Lordo Hubardo, Sventon, Omaro, Maria, Diko kaj Fraŭlino Poli ansero-vice supreniris la ŝtuparon. Omaro diris, ke tio estas por li granda honoro. La lordo asertis, ke la ĉokoladumitaj keksoj honeste dirite estas bongustaj. Fraŭlino Poli stariĝis je la post-kruroj kaj lekis la fingropintojn de Maria kaj poste tiujn de Diko.
 
-Sventon kaj Omaro ricevis ĉiu sian malvarman kaj malsekan ĉambron kun kurteno de malseka nebulo ekster la duo-ne fermitaj fenestroj. Omaro riverencis respektplene kaj di-31
-
-
-ris, ke la ĉambro estos netakseble utila al liaj bronkoj, en kiuj li jam havis la plezuron senti mildigon.
+Sventon kaj Omaro ricevis ĉiu sian malvarman kaj malsekan ĉambron kun kurteno de malseka nebulo ekster la duo-ne fermitaj fenestroj. Omaro riverencis respektplene kaj diris, ke la ĉambro estos netakseble utila al liaj bronkoj, en kiuj li jam havis la plezuron senti mildigon.
 
 —Ni tuj komencas, diris Sventon kaj pli similis al akcipitro ol iam. La nura maniero aranĝi efikan gardon de la domo estas ŝanĝi vestojn. Bonvolu demeti tiun kvadratitan kostumon!
 

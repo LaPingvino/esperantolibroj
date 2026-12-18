@@ -193,10 +193,7 @@ Je la dua posttagmeze mi ekiris kun la intenco nepre vidi Fidelon kaj eldemandi 
 
 —Mi deziras paroli kun via hundeto, — mi respondis.
 
-La knabineto estis malsaĝa! Mi tuj sciis, ke ŝi estas malsaĝa! La hundaĉo samtempe alkuris bojante; mi tuj kaptis ĝin, sed la abomenulo preskaŭ mordis mian nazon, kaj mi forĵetis ĝin. Tamen mi ekvidis en angulo ĝian kuŝkorbon. He! jen mi bezonas nur ĝin! Mi iris al la korbo, manmiksis ĝian pajlon kaj, je eksterordinara plezuro mia, mi eltiris malgrandan faskon da paperetoj. La abo-18
-
-
-mena hundaĉo, vidante ĉion ĉi, komencis mordi mian tibion, kaj poste, kiam ĝi ekvidis, ke mi prenas la pape-retojn, ĝi komencis krieti kaj karesiĝi, sed mi diris:
+La knabineto estis malsaĝa! Mi tuj sciis, ke ŝi estas malsaĝa! La hundaĉo samtempe alkuris bojante; mi tuj kaptis ĝin, sed la abomenulo preskaŭ mordis mian nazon, kaj mi forĵetis ĝin. Tamen mi ekvidis en angulo ĝian kuŝkorbon. He! jen mi bezonas nur ĝin! Mi iris al la korbo, manmiksis ĝian pajlon kaj, je eksterordinara plezuro mia, mi eltiris malgrandan faskon da paperetoj. La abomena hundaĉo, vidante ĉion ĉi, komencis mordi mian tibion, kaj poste, kiam ĝi ekvidis, ke mi prenas la pape-retojn, ĝi komencis krieti kaj karesiĝi, sed mi diris:
 
 —Ne, kolombineto, adiaŭ! — kaj ĵetis min por forku-ri.
 

@@ -573,9 +573,7 @@ Kaj ili manĝis senĝene. Haĉjo, kiu trovis la tegmenton tre bongusta, deŝiris
 
 ŝi prenis la infanojn per la mano kaj kondukis ilin en la dometon. Bona manĝaĵo estis tie preparita: lakto, dolĉaj kukoj, pomoj kaj nuksoj. Poste oni sternis blankan litaĵon; Haĉjo kaj Grenjo kuŝiĝis en du litoj kaj pensis, ke ili estas en la ĉie-lo.
 
-La maljunulino nur ŝajnigis bonecon. ŝi estis malica sorĉistino, kiu embuskis al infanoj kaj konstruis la panan domon por logi ilin. ĉiun infanon, kiun ŝi kaptis, ŝi mortigis, kuiris kaj manĝis. Tio estis ŝia festo. La sorĉistinoj havas ruĝajn okulojn kaj ne povas vidi malproksimen, sed ili havas senteman flara-don, kiel la bestoj, kaj sentas, kiam la homoj venas. Kiam Ha-
-
-ĉjo kaj Grenjo proksimiĝis, ŝi malice ekridis kaj diris:
+La maljunulino nur ŝajnigis bonecon. ŝi estis malica sorĉistino, kiu embuskis al infanoj kaj konstruis la panan domon por logi ilin. ĉiun infanon, kiun ŝi kaptis, ŝi mortigis, kuiris kaj manĝis. Tio estis ŝia festo. La sorĉistinoj havas ruĝajn okulojn kaj ne povas vidi malproksimen, sed ili havas senteman flara-don, kiel la bestoj, kaj sentas, kiam la homoj venas. Kiam Haĉjo kaj Grenjo proksimiĝis, ŝi malice ekridis kaj diris:
 
 ”Ili jam estas miaj. Ili ne forkuros, ne, ne!” Frumatene, an-taŭ ol la infanoj vekiĝis, ŝi jam estis sur la piedoj kaj rigardante la belajn rozvangajn infanojn en la litoj, ŝi murmuris al si:
 

@@ -89,9 +89,7 @@ La popolo de Praha havis sensacion, kiu plenigadis
 
 ĝiajn scivolajn okulojn kaj sentojn per emociaj kaj akraj
 
-imagoj. Sub dike presitaj titoloj nigris en la ĵurnaloj konciza priskribo de la okazaĵo. Evidente la tagmezaj ĵur-
-
-naloj estis sciigitaj pri la okazaĵo nur malfrue kaj kapablis publikigi nur plej gravajn sciindaĵojn. Nur *La Tag-*
+imagoj. Sub dike presitaj titoloj nigris en la ĵurnaloj konciza priskribo de la okazaĵo. Evidente la tagmezaj ĵurnaloj estis sciigitaj pri la okazaĵo nur malfrue kaj kapablis publikigi nur plej gravajn sciindaĵojn. Nur *La Tag-*
 
 *mezo* pruvis sian aktualemon kaj dediĉis al la trovaĵo konsiderindan parton de la unua paĝo:
 
@@ -226,9 +224,7 @@ ke la raportistoj revenis en la redaktejojn nur malfrue,
 preskaŭ je noktomezo, kiam policaj esploroj por la hodiaŭa tago estis finitaj.
 
 
-Kontraŭ ĉiuj atendoj de la esplororganoj estis konfirmitaj la vortoj de Karolina Votëpková, kiu rekonis la kadav-
-
-ron de sia filino.
+Kontraŭ ĉiuj atendoj de la esplororganoj estis konfirmitaj la vortoj de Karolina Votëpková, kiu rekonis la kadavron de sia filino.
 
 La tombisto de Koôíĝe, Zeman, kiu plenumas ĉi tiun
 
@@ -236,17 +232,13 @@ servon jam pli ol dudek jarojn kaj kontraŭ kiu ĝis nun ne
 
 okazis plendoj, estis tre surprizita, kiam ĉe la tombeja
 
-pordego antaŭ la dometo, en kiu li loĝas, haltis veturilo akompanata de policanoj kaj de senfina arego da ho-
-
-moj.
+pordego antaŭ la dometo, en kiu li loĝas, haltis veturilo akompanata de policanoj kaj de senfina arego da homoj.
 
 Kiam oni sciigis lin, ke Mario Votëpková estis trovita
 
 apud la kruco, li demandis iom konsternita, kial oni mokas lin. Mario Votëpková kuŝas de post la hieraŭa tago
 
-en ĉerko en la kadavrejo tiel, kiel oni alveturigis ŝin. Hieraŭ vespere li estis mem ĉe la ĉerko por estingi la kan-
-
-delojn; li faras tion ĉiam por malebligi brulegon. Poste
+en ĉerko en la kadavrejo tiel, kiel oni alveturigis ŝin. Hieraŭ vespere li estis mem ĉe la ĉerko por estingi la kandelojn; li faras tion ĉiam por malebligi brulegon. Poste
 
 li ŝlosis la kadavrejon kaj pendigis la ŝlosilon super sia
 
@@ -263,9 +255,7 @@ La ĉerko, kuŝanta meze de la malgranda ejo sur malalta portilo, estis malfermi
 
 apogita ĉe la muro. La vestoj kaj la ĉemizo de la mortintino estis metitaj trans la ĉerkon, kiu estis malplena.
 
-La tombisto Zeman apogis sin je la pordo kaj per tremanta mano li levis poŝtukon al la frunto por forviŝi ŝvi-
-
-ton, kiu aperis sur lia frunto. Li sentis esplorrigardojn de
+La tombisto Zeman apogis sin je la pordo kaj per tremanta mano li levis poŝtukon al la frunto por forviŝi ŝviton, kiu aperis sur lia frunto. Li sentis esplorrigardojn de
 
 la ĉeestantoj, kiuj demandis lin pri klarigo.
 
@@ -297,9 +287,7 @@ al la tombejo, staris senkonsile antaŭ la kurbiĝinta pordego.
 
 Sed en la kriza momento ekrio de Votëpková, kiu komencis plendi, direktis la atenton de la amaso aliflanken.
 
-La premo al la pordego ĉesis kaj unu el la policanoj kapablis eliri el la tombejo por denove inviti la esplororga-
-
-nojn kaj pliajn policanojn, ĉar la homamaso kondutis
+La premo al la pordego ĉesis kaj unu el la policanoj kapablis eliri el la tombejo por denove inviti la esplororganojn kaj pliajn policanojn, ĉar la homamaso kondutis
 
 terurige.
 
@@ -374,9 +362,7 @@ Zeman ripetis, kion li diris jam antaŭe. Proksimume
 
 je la sesa vespere li estingis en la kadevrejo la kandelojn,
 
-kiujn la patrino de la mortintino ekbruligis tie, partopreninte la transporton. Li pendigis poste la ŝlosilon su-
-
-per sia tablo kaj deprenis ĝin nur hodiaŭ, kiam venis la
+kiujn la patrino de la mortintino ekbruligis tie, partopreninte la transporton. Li pendigis poste la ŝlosilon super sia tablo kaj deprenis ĝin nur hodiaŭ, kiam venis la
 
 polico. Je la demando, ĉu iu havas ankoraŭ alian ŝlosilon, li respondis:
 
@@ -508,9 +494,7 @@ plej malgranda postsigno, kiu ebligus diveni, kiel la mortintino eliĝis el la k
 
 planko estis nenio trovebla.
 
-Post mallonga interkonsiliĝo de la komisiono, oni deklaris la tombiston arestita. ŝajnas, ke li atendis tion, ĉar li trankviliĝis kaj nur klinis la kapon. Li sidiĝis sur ben-keto staranta ne malproksime kaj apud li eksidis poli-
-
-cano.
+Post mallonga interkonsiliĝo de la komisiono, oni deklaris la tombiston arestita. ŝajnas, ke li atendis tion, ĉar li trankviliĝis kaj nur klinis la kapon. Li sidiĝis sur ben-keto staranta ne malproksime kaj apud li eksidis policano.
 
 De la tombeja pordego eksonis bruo kaj unuopaj voĉoj, precipe virinaj, tranĉe sonis tra la aero. Oni kriis:
 
@@ -534,26 +518,20 @@ malŝlosis la kadavrejon per hokŝlosilo kaj forportis la
 
 kadavron. La sekcado eble helpos klarigi, kial li faris
 
-tion. Oni decidis sekci la kadavron ĉi tie en la kadavrejo mem, ĉar transporto de la kadavro povus eble rezul-
-
-tigi novan tumulton.
+tion. Oni decidis sekci la kadavron ĉi tie en la kadavrejo mem, ĉar transporto de la kadavro povus eble rezultigi novan tumulton.
 
 La tombejo restis fermita kaj ĉe ĝia pordego, same kiel
 
 
 ĉe la kadavrejo, oni postenis po forta polica gardistaro.
 
-Zeman akompanata de kelkaj policanoj, kiuj penege liberigis al li vojon tra la minacanta homamaso, estis kon-
-
-dukita al atendanta aŭtomobilo kaj veturigita al Praha.
+Zeman akompanata de kelkaj policanoj, kiuj penege liberigis al li vojon tra la minacanta homamaso, estis kondukita al atendanta aŭtomobilo kaj veturigita al Praha.
 
 La suno konsiderinde malleviĝis jam super Motol,
 
 kiam fine alveturis la juĝkuracistoj. Kun ili venis ankaŭ
 
-la kuracisto N., kiu estis kuracinta la junulinon Votëpková, la kuracisto R., kiun oni venigis matene al la ka-
-
-davro, kuŝanta apud la kruco, kaj fine junulo ne multe
+la kuracisto N., kiu estis kuracinta la junulinon Votëpková, la kuracisto R., kiun oni venigis matene al la kadavro, kuŝanta apud la kruco, kaj fine junulo ne multe
 
 pli ol dudekjara, iom pala kaj malgaja.
 
@@ -583,9 +561,7 @@ Li raportis, ke Mario Votëpková kuŝis proksimume
 
 unu semajnon malsana je influenco. Kvankam la kuracisto kaj ŝia fianĉo severe malpermesis al ŝi eliri, tamen
 
-dimanĉe, kiam ŝia fianĉo Kovaĝík deĵoris en la malsanulejo, estante studanto de medicino, ŝi eliris iom prome-
-
-ni. Tuj dimanĉe vespere ŝi ekfebregis, matene venigita
+dimanĉe, kiam ŝia fianĉo Kovaĝík deĵoris en la malsanulejo, estante studanto de medicino, ŝi eliris iom promeni. Tuj dimanĉe vespere ŝi ekfebregis, matene venigita
 
 kuracisto konstatis akutan pulminflamon kaj posttagmeze Mario Votëpková elspiris la lastan fojon. ĉe ŝia
 
@@ -593,9 +569,7 @@ lito, dum la mallonga, sed kruela batalo de ŝia korpo pri
 
 vivo, ĉeestis ankaŭ Kovaĝík, kiu same kiel doktoro N.
 
-konstatis la morton. Marde vespere oni veturigis la mortan knabinon al la kadavrejo; merkrede matene oni tro-
-
-vis ŝin apud la kruco.
+konstatis la morton. Marde vespere oni veturigis la mortan knabinon al la kadavrejo; merkrede matene oni trovis ŝin apud la kruco.
 
 Medicinstudanto Kovaĝík invitita deklaris la samon.
 
@@ -617,9 +591,7 @@ senĝene esprimis siajn dubojn, doktoro R. venigis du
 
 policanojn, kiujn li invitis matene, ke ili ekpalpu la trovitan korpon.
 
-Ili ambaŭ jesis, ke la trovita korpo estis ankoraŭ varma. La knabino neniel aspektis kvazaŭ morta, sed kva-
-
-zaŭ dormanta.
+Ili ambaŭ jesis, ke la trovita korpo estis ankoraŭ varma. La knabino neniel aspektis kvazaŭ morta, sed kvazaŭ dormanta.
 
 Profesoro Prokop ne kapablis reteni dubeman ekskuon de la kapo post la deklaro de la du policanoj.
 
@@ -681,9 +653,7 @@ vestis.”
 
 ”Kompreneble.”
 
-”Tion mi volis aŭdi. Nun permesos vi, sinjoro profesoro. ĉu vi volas aserti, ke kadavro post dudek kvar ho-
-
-roj kapablas ankoraŭ sangi?”
+”Tion mi volis aŭdi. Nun permesos vi, sinjoro profesoro. ĉu vi volas aserti, ke kadavro post dudek kvar horoj kapablas ankoraŭ sangi?”
 
 ”Lasu ŝercojn! Tiucele ni ne venis ĉi tien.”
 
@@ -709,9 +679,7 @@ deprenis la kovrilon kaj ordonis, ke oni levu la veston,
 
 kiu estis metita sur la kadavron.
 
-En la brilo de lampoj ŝajnis, ke kuŝas tie svelta, delikate modelita korpo de juna knabino, kiu ekdormis an-
-
-taŭ nelonge.
+En la brilo de lampoj ŝajnis, ke kuŝas tie svelta, delikate modelita korpo de juna knabino, kiu ekdormis antaŭ nelonge.
 
 Profesoro Prokop klinis sin super la ĉerkon kaj rigardis la knabinajn piedojn. Surprizita li rektigis sin.
 
@@ -780,9 +748,7 @@ kvazaŭ viva barilo. Ankaŭ la policanoj, kiam la homamaso iom trankviliĝis, fo
 
 estis eble. ĉiuj rigardis la du altajn, mallarĝajn fenestrojn de la kadavrejo, kiuj brilis en la densiĝantan mallumon.
 
-Sed baldaŭ malfermiĝis rapide la pordo de la kadavrejo, tra ĝi elŝprucis lumstriego kaj tuj poste eliris pro-
-
-fesoro Prokop, kiu — evidente emociita — ekpromenis
+Sed baldaŭ malfermiĝis rapide la pordo de la kadavrejo, tra ĝi elŝprucis lumstriego kaj tuj poste eliris profesoro Prokop, kiu — evidente emociita — ekpromenis
 
 laŭlonge de la tomboj. Unu el la ĉeestantaj kuracistoj
 
@@ -827,9 +793,7 @@ La aŭtomobilo revenis tre baldaŭ kaj tuj oni ekprovis
 
 revivigi la knabinon.
 
-Nek oksigeno, nek injektoj vekis la knabinon. Profesoro Prokop faris la lastan provon, arte ekmovigi la ko-
-
-ron. Li malfermis la bruston de la knabino, sed la koro
+Nek oksigeno, nek injektoj vekis la knabinon. Profesoro Prokop faris la lastan provon, arte ekmovigi la koron. Li malfermis la bruston de la knabino, sed la koro
 
 estis kvieta kaj senmova. La koron oni ne vekis plu.
 
@@ -873,9 +837,7 @@ Profesoro Prokop mallaŭte fajfetadis, sed ne plu ridetis, kiel antaŭ la sekcad
 
 estis diskutemaj. Nur la polica komisaro Kubásek,
 
-ĉeestinta la sekcadon, traserĉadis la kadavrejon kaj ŝajnis, ke por ekscii ion, li estus ŝatinta enigi sian malgran-
-
-dan statureton en ĉiun truon, kiun li trovis. La kovrilon
+ĉeestinta la sekcadon, traserĉadis la kadavrejon kaj ŝajnis, ke por ekscii ion, li estus ŝatinta enigi sian malgrandan statureton en ĉiun truon, kiun li trovis. La kovrilon
 
 de la ĉerko li observis tre atente.
 
@@ -999,9 +961,7 @@ Komisaro Kubásek alpaŝis la medicinstudanton Kovaĝík, kiu ankoraŭ ĉiam ate
 
 de la sekcado.
 
-”Bone, ke vi restis ĉi tie, almenaŭ ni ne estas devigataj serĉi vin. Vi veturos afable kun mi en la polican di-
-
-rekcion, estos necese priparoli kelkion kaj plej bone estos, se ni priparolos tion tuj.”
+”Bone, ke vi restis ĉi tie, almenaŭ ni ne estas devigataj serĉi vin. Vi veturos afable kun mi en la polican direkcion, estos necese priparoli kelkion kaj plej bone estos, se ni priparolos tion tuj.”
 
 Kovaĝík ne pripensante longe konsentis, sed rimarkinte la subrigardojn de kelkaj ĉeestantoj, li haltis kaj diris al la komisaro:
 
@@ -1044,18 +1004,14 @@ La komisaro prenis lin denove je la ŝultro kaj devigis
 
 lin kuniri plu.
 
-”Mi povas kontraŭe diri al vi: Se vi estus en mia haŭto, vi ankaŭ ridetus. Tamen venu, oni observas nin. An-
-
-kaŭ antaŭ la pordego oni bruas.”
+”Mi povas kontraŭe diri al vi: Se vi estus en mia haŭto, vi ankaŭ ridetus. Tamen venu, oni observas nin. Ankaŭ antaŭ la pordego oni bruas.”
 
 Kiam la aŭtomobiloj estis ekveturantaj el la tombejo
 
 kaj oni rimarkis en unu el ili Kovaĝíkon sidanta apud la
 
 
-komisaro, la bruo pligrandiĝis kaj la restinta, sed ankoraŭ konsiderinde grandnombra homamaso ariĝis ĉir-
-
-kaŭ la aŭtomobilo.
+komisaro, la bruo pligrandiĝis kaj la restinta, sed ankoraŭ konsiderinde grandnombra homamaso ariĝis ĉirkaŭ la aŭtomobilo.
 
 ”Ankaŭ Kovaĝíkon oni arestis. Rigardu! Ankaŭ Kovaĝík.”
 
@@ -1075,9 +1031,7 @@ malfrue por serĉi informojn je propra risko, kiam la esplororganoj kaj kuracist
 
 La seniluziigita publiko atendis nur ĝis tagmezo, kiam
 
-la tagmezĵurnaloj publikigis kelkajn detalojn pri la sekcado kaj kompensis, kion la matenĵurnaloj nur malvo-
-
-lonte diris nekomplete.
+la tagmezĵurnaloj publikigis kelkajn detalojn pri la sekcado kaj kompensis, kion la matenĵurnaloj nur malvolonte diris nekomplete.
 
 Granda parto da tagmezĵurnaloj primokis antaŭ ĉio la
 
@@ -1106,9 +1060,7 @@ unua paĝo ĝi havis surskribon:
 
 Esence la asertoj de *La Tagmezo* estis efektiva vero kaj ankaŭ la negativa rezulto de la sekcado estis jam publikigita tute certe. La reciproke kontraŭaj asertoj de la
 
-kuracistoj estis komparataj kaj per dikaj literoj estis presita la demando de doktoro R. al profesoro Prokop: ”Sin-
-
-joro profesoro, ĉu vi volas aserti, ke mortinto post dudek
+kuracistoj estis komparataj kaj per dikaj literoj estis presita la demando de doktoro R. al profesoro Prokop: ”Sinjoro profesoro, ĉu vi volas aserti, ke mortinto post dudek
 
 kvar horoj ankoraŭ kapablas sangi?”
 
@@ -1117,9 +1069,7 @@ Por ke estu nepre nedubinde, ke ĉi tiu demando efektive estis prononcita, la re
 malantaŭ la muro apud la kadavrejo. Sed li menciis ankaŭ, kion li eksciis private.
 
 
-Super la kvieta ŝtonrompejo kantis merlo kaj arboj delikate susuris per sia unua verdaĵo sur deklivo. La firma-
-
-mento estis pura kiel fenestro antaŭ festotagoj.
+Super la kvieta ŝtonrompejo kantis merlo kaj arboj delikate susuris per sia unua verdaĵo sur deklivo. La firmamento estis pura kiel fenestro antaŭ festotagoj.
 
 
 Supre sur la rando de la ŝtonrompejo kuŝis pala junulo, kaj rigardis trans la ŝtonminejon malsupren al ligna
@@ -1150,18 +1100,13 @@ Li transpaŝis la ŝoseon kaj ekmarŝis trans herbejon al
 
 la kontraŭa deklivo, al la kolonio Václavka.
 
-Kiam li estis malaperinta post domoj, la alia alproksimiĝis singarde al la ligna barilo, kiu ĉirkaŭis ian korte-
-
-
-ton ĉirkaŭ la budo, sed la hundoj komencis boji tiel furioze, ke li — timante allogi iun el la proksima brikfarejo
+Kiam li estis malaperinta post domoj, la alia alproksimiĝis singarde al la ligna barilo, kiu ĉirkaŭis ian korteton ĉirkaŭ la budo, sed la hundoj komencis boji tiel furioze, ke li — timante allogi iun el la proksima brikfarejo
 
 — rapide foriris norden kaj laŭlonge de legomĝardeno
 
 li eniris kampojn.
 
-ĉi tie dekstre de la vojo kondukanta al la tombejo kreskis nova kolonio Ladronka. La unuaj proksimaj dome-
-
-toj staris ankoraŭ nude konstruitaj el brikoj sen stukaĵo,
+ĉi tie dekstre de la vojo kondukanta al la tombejo kreskis nova kolonio Ladronka. La unuaj proksimaj dometoj staris ankoraŭ nude konstruitaj el brikoj sen stukaĵo,
 
 la postaj sub la monteto, kiu apartigis ilin de la ŝoseo al
 
@@ -1200,9 +1145,7 @@ malpli firme.
 
 Ili rigardis sin reciproke scivoleme kaj embarase kaj
 
-estus ŝatintaj rideti, sed la rido forflugis de ili. Unu rigardis en la okulojn de la alia, sed ili rimarkis, ke iu pendigis kurtenojn en la fenestroj kaj ke ne plu estis eble ri-
-
-gardi internen.
+estus ŝatintaj rideti, sed la rido forflugis de ili. Unu rigardis en la okulojn de la alia, sed ili rimarkis, ke iu pendigis kurtenojn en la fenestroj kaj ke ne plu estis eble rigardi internen.
 
 ”Mia dorso doloras jam hodiaŭ.”
 
@@ -1279,9 +1222,7 @@ prenis lin je la mano kaj tiris lin post si.
 
 ”Ne faru, kvazaŭ vi hontus.”
 
-ŝi kondukis lin sur brika trotuareto al la domo, malfermis la pordon kaj enkondukis lin en la halon. Scivo-
-
-le li ĉirkaŭrigardis la trankvilan, vastan ejon.
+ŝi kondukis lin sur brika trotuareto al la domo, malfermis la pordon kaj enkondukis lin en la halon. Scivole li ĉirkaŭrigardis la trankvilan, vastan ejon.
 
 ”Bele vi loĝas ĉi tie.”
 
@@ -1402,9 +1343,7 @@ ne parolis multe al la publiko, kiu tamen ankoraŭ hodiaŭ sendormigas multajn h
 
 tiam laŭ la publika opinio. ĉi tiu opinio ne estas tute
 
-prava, tamen multo ankoraŭ estas esplorota. Por la kuracistaro estis granda feliĉo, ke unue oni serĉis la kulpu-
-
-lon. ĉiu demandis: Kiu faris tion? Por ke li povu esti punata! Sed eble multe pli grave estis demandi: Kion ĉion
+prava, tamen multo ankoraŭ estas esplorota. Por la kuracistaro estis granda feliĉo, ke unue oni serĉis la kulpulon. ĉiu demandis: Kiu faris tion? Por ke li povu esti punata! Sed eble multe pli grave estis demandi: Kion ĉion
 
 li faris? Mi konjektas, ke sur tiu ĉi vojo oni pli facile estus povintaj trovi la farinton.”
 
@@ -1476,9 +1415,7 @@ Kovaĝík skuis nee la kapon.
 
 ekscios.”
 
-Li ekstaris kaj emociita li komencis paŝadi tra la ĉambro. ŝi observis lin kelkan tempon kaj atendis, ĝis li hal-
-
-tos antaŭ ŝi. Li faris tion, kiel jam kelkfoje pli frue, dum
+Li ekstaris kaj emociita li komencis paŝadi tra la ĉambro. ŝi observis lin kelkan tempon kaj atendis, ĝis li haltos antaŭ ŝi. Li faris tion, kiel jam kelkfoje pli frue, dum
 
 li venadis por ripetadi kun ŝi matematikon, kiu dum la
 
@@ -1511,9 +1448,7 @@ estas ni ĝis nun. Kaj tiu mano ne povas esti tro malproksime de ĉi tie.”
 
 ”Kaj kiel mi povus helpi vin?”
 
-”Mi opinias, ke tre facile; du okulparoj vidas pli multe ol unu. ĉiuj cirkonstancoj atestas, ke la delikton efek-
-
-tivigis iu, kiu bone konas la cirkonstancojn en la tombejo. Kompreneble, eniri la tombejon povas ĉiu, sed la
+”Mi opinias, ke tre facile; du okulparoj vidas pli multe ol unu. ĉiuj cirkonstancoj atestas, ke la delikton efektivigis iu, kiu bone konas la cirkonstancojn en la tombejo. Kompreneble, eniri la tombejon povas ĉiu, sed la
 
 tombisto diris al mi, ke fremdaj personoj venas ĉi tien
 
@@ -1539,9 +1474,7 @@ fidas min; oni arestis ja nin ambaŭ.”
 
 La rememoro pri Mario Votëpková ekinfluis ambaŭ
 
-junajn homojn. Kovaĝík eksilentis kaj Míla same enpensiĝinta embarase frotis per la mano la tablorandon. Pos-
-
-te, kvazaŭ en interkonsento, ili ekrigardis sin reciproke.
+junajn homojn. Kovaĝík eksilentis kaj Míla same enpensiĝinta embarase frotis per la mano la tablorandon. Poste, kvazaŭ en interkonsento, ili ekrigardis sin reciproke.
 
 
 ”ĉu vi amis ŝin?”
@@ -1857,9 +1790,7 @@ kaj tiel liaj manoj pruviĝis, esti pli firmaj, ol li mem konsciis.
 
 sin al liaj brakoj kaj kruroj.
 
-La muziko estis vento kaj ili estis du folioj sur akvosupraĵo. Kvazaŭ de akvo ili estis forportataj, poste ili re-
-
-venadis subkonscie por miri renkontante unu la alian
+La muziko estis vento kaj ili estis du folioj sur akvosupraĵo. Kvazaŭ de akvo ili estis forportataj, poste ili revenadis subkonscie por miri renkontante unu la alian
 
 senpere vizaĝon al vizaĝo. Iliaj pensoj fermis la okulojn
 
@@ -2002,9 +1933,7 @@ kiu kondukis vin sur nian forlasitan vojon.”
 
 Míla pretigis por manĝo malgrandan tablon en la
 
-manĝoĉambro kaj post nelonge malgranda elektra samovaro liveris al ili bolantan akvon por teo. La interpa-
-
-rolo pritemis la tempon antaŭ unu-du jaroj. Horálek
+manĝoĉambro kaj post nelonge malgranda elektra samovaro liveris al ili bolantan akvon por teo. La interparolo pritemis la tempon antaŭ unu-du jaroj. Horálek
 
 estis sufiĉe delikatsenta por ne ĝeni Kovaĝíkon per tro
 
@@ -2014,9 +1943,7 @@ vortoj. Konkrete Horálek klarigis nur sian neatenditan
 
 alvenon. Hora aĉetis loĝion la por hodiaŭa prezento en
 
-la Nacia Teatro kaj invitis ilin. ĉar ili estis nur tri, Horálek invitis Kovaĝíkon. ĉi tiu hezitis, sed kiam li eksen-
-
-tis, ke Míla per la piedo premas lian piedon, kaj kiam ĉi
+la Nacia Teatro kaj invitis ilin. ĉar ili estis nur tri, Horálek invitis Kovaĝíkon. ĉi tiu hezitis, sed kiam li eksentis, ke Míla per la piedo premas lian piedon, kaj kiam ĉi
 
 tiu premo daŭre pligrandiĝadis, li akceptis la inviton.
 
@@ -2045,9 +1972,7 @@ kolorajn kaj ŝminkitajn kernojn, la ŝeloj — aŭtomobiloj
 
 — reveturadis en kurba linio kaj ilia vico kreskis.
 
-Kovaĝík, kvazaŭ nigra guto, estis malaperanta en svarmantaj voĉoj kaj korpoj, en varma aero tro plena de el-
-
-spiroj kaj parfumoj de ĉiuj nuancoj. Kelkfoje li salutis,
+Kovaĝík, kvazaŭ nigra guto, estis malaperanta en svarmantaj voĉoj kaj korpoj, en varma aero tro plena de elspiroj kaj parfumoj de ĉiuj nuancoj. Kelkfoje li salutis,
 
 sed la riverego de homoj fluanta internen ne permesis
 
@@ -2102,9 +2027,7 @@ alridetoj, per kiuj Míla ligadis siajn konatojn. Kaj estis
 
 konsiderinda serio da ili. De tempo al tempo eksonis
 
-interĵetita vorto: *Colorado*. i estis devizo, elvokanta ekzaltitan ekrideton aŭ pli rapidajn ekmovojn de okulha-
-
-roj.
+interĵetita vorto: *Colorado*. i estis devizo, elvokanta ekzaltitan ekrideton aŭ pli rapidajn ekmovojn de okulharoj.
 
 Míla kapjesadis ĉi tiun devizon, mem ne prononcante ĝin.
 
@@ -2122,9 +2045,7 @@ povis nei, ke la nudaj brakoj, ŝultroj, la dorso profunde
 
 nudigita kaj precipe la riska dekolto, elmetanta al ĉies
 
-rigardoj du embarasitajn mamojn, malgraŭ ilia etformeco kaj delikateco, efikis sufiĉe incitige. is nun li ne ha-
-
-vis okazon por pritaksi la mallongecon de la jupo de
+rigardoj du embarasitajn mamojn, malgraŭ ilia etformeco kaj delikateco, efikis sufiĉe incitige. is nun li ne havis okazon por pritaksi la mallongecon de la jupo de
 
 Míla, sed sincere admirantaj rigardoj de la viroj, kiuj
 
@@ -2175,9 +2096,7 @@ nur la okuloj ekscitiĝante, sed estis ankoraŭ io sub la
 
 okuloj, kio ektremigadis kaj maltrankviligadis.
 
-La sensignifa interparolo ne postulis, ke Kovaĝík dediĉu sian tutan atentemon al ĝi, tial li amuziĝis obser-
-
-vante kelkajn virojn, kiujn li elektis tiucele. Lia observo
+La sensignifa interparolo ne postulis, ke Kovaĝík dediĉu sian tutan atentemon al ĝi, tial li amuziĝis observante kelkajn virojn, kiujn li elektis tiucele. Lia observo
 
 finiĝis per konkludo, ke estus nur nature, se ĉi tiuj bone
 
@@ -2190,15 +2109,11 @@ froston oni sentis ektuŝi la dorson. ŝia voĉo penetris tra
 
 la aero super la seĝoj kvazaŭ damaskena glavo brilanta,
 
-elasta kaj senriproĉa tiel, ke eĉ bedaŭri oni devis la senmankecon, kiu memorigis perfektan motoron de aero-
-
-plano ĝoje bruanta alte super ni, ĝuste tiel alte por kompreni kaj nerefuteble koncepti, kiel perfekte ni estas glu-
+elasta kaj senriproĉa tiel, ke eĉ bedaŭri oni devis la senmankecon, kiu memorigis perfektan motoron de aeroplano ĝoje bruanta alte super ni, ĝuste tiel alte por kompreni kaj nerefuteble koncepti, kiel perfekte ni estas glu-
 
 itaj sur la tero.
 
-Aplaŭdo, multe da aplaŭdo kaj poste ankoraŭ aplaŭdo. Mazetti ŝanĝiĝis en birdon, kiu balanciĝas sur ver-
-
-geto ĉiam riverencante.
+Aplaŭdo, multe da aplaŭdo kaj poste ankoraŭ aplaŭdo. Mazetti ŝanĝiĝis en birdon, kiu balanciĝas sur vergeto ĉiam riverencante.
 
 La pordisto preskaŭ rompiĝadis riverencante. La aŭtomobilpordetoj klakadis kaj la aŭtomobiloj forstartadis
 
@@ -2208,9 +2123,7 @@ Apogita al la ŝultroj de sia edzo Míla kun fermetitaj
 
 okuloj kantetis duonlaŭte kanton, en kiu Colorado rimiĝis je Eldorado.
 
-Hora rigardis returne, li sidis apud Kovaĝík sur la antaŭa seĝo, ekridetis al Míla kaj kriis tra tubeto al la ŝo-
-
-foro:
+Hora rigardis returne, li sidis apud Kovaĝík sur la antaŭa seĝo, ekridetis al Míla kaj kriis tra tubeto al la ŝoforo:
 
 ”Colorado!”
 
@@ -2235,9 +2148,7 @@ tiam promeninta sola sur la trotuaro kaj salutis ilin profunde riverencante.
 
 Senvorte ili sekvis lin kelkajn paŝojn kaj haltis antaŭ
 
-granda pordego. La viro sonorigis kaj post nelonge malfermiĝis en la granda pordego malgranda pordeto, lum-
-
-strio elŝprucis sur la trotuaron. Ili eniris, Hora kiel unua.
+granda pordego. La viro sonorigis kaj post nelonge malfermiĝis en la granda pordego malgranda pordeto, lumstrio elŝprucis sur la trotuaron. Ili eniris, Hora kiel unua.
 
 La pordisto en livreo fermis la pordeton kaj gvidis ilin
 
@@ -2245,9 +2156,7 @@ tra koridoro, kiu neniel diferencis de aliaj koridoroj de
 
 ordinaraj ludomoj en Praha. Tamen ili ne turnis sin maldekstren al la ŝtuparo, sed la pordisto denove malfermis
 
-malgrandan pordeton en pordego kondukanta al ĝardeno. Li estingis lumon en la koridoro kaj gvidis la mal-
-
-grandan societon tra la ĝardeno. En la mallumo ne estis konstateble, kiel vasta ĝi estas, nur la maldensaj su-
+malgrandan pordeton en pordego kondukanta al ĝardeno. Li estingis lumon en la koridoro kaj gvidis la malgrandan societon tra la ĝardeno. En la mallumo ne estis konstateble, kiel vasta ĝi estas, nur la maldensaj su-
 
 proj de aliaj arboj reflektiĝis malhele sur la pli hela tono
 
@@ -2264,9 +2173,7 @@ malfermiĝis, la alvenantoj ekaŭdis obtuzan, flatan muzikon.
 
 Ili eniris kaj malaperis en luksa, moderna mondo. La
 
-koridoro vastiĝis al larĝa ejo antaŭ vestejoj, ĝi estis ornamita nur per blanka marmoro kaj per grandaj vene-
-
-ciaj speguloj. Belaj junulinoj deprenis la mantelojn.
+koridoro vastiĝis al larĝa ejo antaŭ vestejoj, ĝi estis ornamita nur per blanka marmoro kaj per grandaj veneciaj speguloj. Belaj junulinoj deprenis la mantelojn.
 
 Míla, ordiganle sian tualeton antaŭ spegulo, rigardis
 
@@ -2325,9 +2232,7 @@ Sed tio estis nur kadro de la interno. La cirkla vico da
 
 loĝioj ne estis komplete fermita kaj en la interspacon de
 
-ĉi tiu rondaĵo estis enigita malgranda scenejo. ia verda kurteno disfaldiĝis kaj brilaj pendaĵoj ŝanĝante kolo-
-
-rojn malaperadis unu post la alia kvazaŭ aeriĝante. Sur
+ĉi tiu rondaĵo estis enigita malgranda scenejo. ia verda kurteno disfaldiĝis kaj brilaj pendaĵoj ŝanĝante kolorojn malaperadis unu post la alia kvazaŭ aeriĝante. Sur
 
 la scenejo komenciĝis orientala mimika sceno de duonnudaj virinoj.
 
@@ -2435,9 +2340,7 @@ alproksimiĝis al la nigrulaj muzikantoj, neniam li preterlasis la okazon por ob
 
 Post kelke da minutoj li ne dubis plu, ke ĉi tiuj viroj,
 
-vidigantaj grandajn blankajn dentojn kaj sekvantaj volupte per malfermegitaj okuloj la duonnudajn blankuli-
-
-nojn, estas evidentaj sadistoj.
+vidigantaj grandajn blankajn dentojn kaj sekvantaj volupte per malfermegitaj okuloj la duonnudajn blankulinojn, estas evidentaj sadistoj.
 
 Paŭzoj inter dancoj estis onoj de sekundoj, la nigruloj estis tro emociitaj por laciĝi.
 
@@ -2447,26 +2350,19 @@ flagelantecan atmosferon malpli rapide ol la aliaj, kiuj
 
 venis serĉante ĝin.
 
-Li analizis la medion, forgesante la fajran temperamenton de Míla, kiu intertempe per plenaj glutoj trin-
-
-kis la emocion, havante la okulojn vitrecaj kaj la buŝon
+Li analizis la medion, forgesante la fajran temperamenton de Míla, kiu intertempe per plenaj glutoj trinkis la emocion, havante la okulojn vitrecaj kaj la buŝon
 
 kvazaŭ iom ŝirita, malseketa kaj tremetanta.
 
 Se ĉi tiu societo estus reprezentonta la plej noblan
 
-klason de la blanka raso, ne estus necese paroli pri venko de la nigruloj. Kovaĝík foliumis spirite aventurajn ro-
-
-
-manojn priskribantajn malproksiman estontecon, kiam
+klason de la blanka raso, ne estus necese paroli pri venko de la nigruloj. Kovaĝík foliumis spirite aventurajn romanojn priskribantajn malproksiman estontecon, kiam
 
 la blanka raso estos subigita al la nigra aŭ flava.
 
 Jen, tio estas la hodiaŭo. Perversaj nigruloj ekscitigas
 
-niajn virinojn ĝis sensenseco, la viroj plenŝvititaj saltetas, kiel preskribas al ili abomena nigrula melodio, an-
-
-stataŭ kapofrapi kaj elĵeti la nigrulojn el la pordo, frakasinte antaŭe je iliaj kapoj la karikaturajn kaj malĉastajn
+niajn virinojn ĝis sensenseco, la viroj plenŝvititaj saltetas, kiel preskribas al ili abomena nigrula melodio, anstataŭ kapofrapi kaj elĵeti la nigrulojn el la pordo, frakasinte antaŭe je iliaj kapoj la karikaturajn kaj malĉastajn
 
 instrumentojn.
 
@@ -2482,9 +2378,7 @@ ekkaptis lin kaj animala ĝojo iom post iom plenigis lin.
 
 Poste ekvidinte sin en spegulo, li diris al si: fi, kaj bedaŭris, ke ne estas permesite ĉi tie kraĉi. Li konsciiĝis, ke li faras efektive nenion alian, ol ĉiuj ceteraj, kiuj venas ĉi tien por la sama celo.
 
-Forgesi ĉion, tiel nomatan ĉiutagan, anstataŭigi homecon per besteco. ĉi tie reviviĝadis longe kaj longe for-
-
-gesitaj kaj venkitaj inklinoj, militaj brulaĵoj, el la milito rezultanta putrado de la vivo, ĉu publika, ĉu privata, dekadenco de la arto kaj ĝiaj disigaj tendencoj, dekadenco de etiko, dekadenco de erotiko, perverso, simple ĉi tie
+Forgesi ĉion, tiel nomatan ĉiutagan, anstataŭigi homecon per besteco. ĉi tie reviviĝadis longe kaj longe forgesitaj kaj venkitaj inklinoj, militaj brulaĵoj, el la milito rezultanta putrado de la vivo, ĉu publika, ĉu privata, dekadenco de la arto kaj ĝiaj disigaj tendencoj, dekadenco de etiko, dekadenco de erotiko, perverso, simple ĉi tie
 
 
 disiĝadis la fundo sub la piedoj kaj la falo povis havi nur
@@ -2560,9 +2454,7 @@ Enprofundiĝinta en sin mem Míla petis pri pokalo da
 
 ĉampana vino, poste ŝi ekbruligis cigaredon kaj kun
 
-vitrecaj okuloj ŝi pensis pri io, ne atentante la ĉeestantojn. Ankaŭ Kovaĝík preferis ĉampanan vinon kaj rim-
-
-arkinte, ke Hora estas tute absorbita de observado de
+vitrecaj okuloj ŝi pensis pri io, ne atentante la ĉeestantojn. Ankaŭ Kovaĝík preferis ĉampanan vinon kaj rimarkinte, ke Hora estas tute absorbita de observado de
 
 Inka, li iris en la loĝion al Horálek.
 
@@ -2787,9 +2679,7 @@ li restis delikatsenta.
 
 Antaŭstreĉante tre malproksimen la manon li prezentis sin:
 
-”Mi estas leŭtenanto Mandelinka. Mi ne sukcesas resti nerimarkata. Eĉ se mi ne havas uniformon, ĉiuj reko-
-
-nas min. Nenie mi kapablas kaŝi min.”
+”Mi estas leŭtenanto Mandelinka. Mi ne sukcesas resti nerimarkata. Eĉ se mi ne havas uniformon, ĉiuj rekonas min. Nenie mi kapablas kaŝi min.”
 
 Kvankam ĉi tio estis tute senrilata al la aserto kaj Mandelinka mem trudiĝis en la saloneton por forkonduki Mílan al danco, tamen Kovaĝík aprobe ekskuis lian
 
@@ -2838,9 +2728,7 @@ vidis la scenon.
 
 Kovaĝík deklaris do fiere, ke li divenis la ruzaĵon, kiu
 
-estis infane primitiva. Lin interesis pli multe la dancistino, ol la furioza ˘ino kaj tiamaniere, kiam — dum dan-
-
-co, kiu prezentis forkuron — la nuda knabino estis pelata de la ˘ino al la bambua barilo, li ne koncentris sian
+estis infane primitiva. Lin interesis pli multe la dancistino, ol la furioza ˘ino kaj tiamaniere, kiam — dum danco, kiu prezentis forkuron — la nuda knabino estis pelata de la ˘ino al la bambua barilo, li ne koncentris sian
 
 atenton al la ˘ino, kiu lerte logis al si la scivolon de la
 
@@ -2914,9 +2802,7 @@ partoj de la homa korpo, estinte apartigitaj de la trunko — mi petas, atentu b
 
 moŝto! Dum mi ĉeestas, nenio okazos al vi.”
 
-”Mi daŭrigas. Via dubema rido, sinjoroj, estas tre konvena al mi. ĉu vi volas eble dubi pri mondkonata sci-
-
-enculo, kia estas Kravkov, la rusa profesoro? ĉu vi volas
+”Mi daŭrigas. Via dubema rido, sinjoroj, estas tre konvena al mi. ĉu vi volas eble dubi pri mondkonata scienculo, kia estas Kravkov, la rusa profesoro? ĉu vi volas
 
 eble dubi, ke en munęna patologia instituto vivas profesoro Dormanns? Do, por ke mi ne tro streĉu vin. La
 
@@ -2986,9 +2872,7 @@ tiuj ŝanĝoj sur mortaj korpopartoj fizike-kemian karakteron.”
 
 ”Per aliaj vortoj, por ke ankaŭ ni komprenu tion?”
 
-”La vivo de korpopartoj estas obligata per fizika-kemia procedo. Se post tiel nomata morto, kiel ni kom-
-
-prenas ĝin, vivas parto de korpo, kial ne povus vivi la
+”La vivo de korpopartoj estas obligata per fizika-kemia procedo. Se post tiel nomata morto, kiel ni komprenas ĝin, vivas parto de korpo, kial ne povus vivi la
 
 tuta korpo? Sed kie do finiĝas la vivo kaj komenciĝas la
 
@@ -3019,13 +2903,9 @@ kiun tamen neniu trinkis. Li turnis sin al Kovaĝík:
 
 ”Mi konjektas, ke vi ne dubas pri miaj simpatioj. La
 
-sinjorina moŝto rakontis iom pri la afero, dum ni veturis hodiaŭ al la teatro. Kaj fiere ŝi menciis, ke ŝi parto-
+sinjorina moŝto rakontis iom pri la afero, dum ni veturis hodiaŭ al la teatro. Kaj fiere ŝi menciis, ke ŝi partoprenas viajn esplorojn. Certe ŝi faris tion nur konvinkita, ke vi ne ĉagreniĝos pro ĉi tiu malkaŝo, ĉar ŝi sciis, ke
 
-prenas viajn esplorojn. Certe ŝi faris tion nur konvinkita, ke vi ne ĉagreniĝos pro ĉi tiu malkaŝo, ĉar ŝi sciis, ke
-
-ankaŭ ni tre ŝatos helpi vin, kiom ni kapablos, se vi honorigos nin per via konfido. Jen mia mano, sinjoro Ko-
-
-vaĝík.”
+ankaŭ ni tre ŝatos helpi vin, kiom ni kapablos, se vi honorigos nin per via konfido. Jen mia mano, sinjoro Kovaĝík.”
 
 Vole-nevole devis Kovaĝík akcepti la proponitan manon kaj same ankaŭ la manon de Horálek. Mandelinkan
 
@@ -3033,9 +2913,7 @@ oni rigardis ĝenerale knabo kaj ankaŭ nun li restis nekonsiderata.
 
 Sinjorino Míla iris ankoraŭfoje danci kun Mandelinka, sed baldaŭ ŝi revenis asertante, ke ŝi estas jam laca.
 
-Lacaj sentis sin fine ĉiuj. Ili foriris do kaj estinte ellasitaj dum ceremonioj jam bone konataj, ili venis al prok-
-
-sima stratangulo, kie atendis luaŭtomobiloj. Kovaĝík
+Lacaj sentis sin fine ĉiuj. Ili foriris do kaj estinte ellasitaj dum ceremonioj jam bone konataj, ili venis al proksima stratangulo, kie atendis luaŭtomobiloj. Kovaĝík
 
 dankis por proponita akompano hejmen asertante, ke li
 
@@ -3061,9 +2939,7 @@ Delikata maja pluvo ŝutiĝis el nuboj sur kampojn en la
 
 ĉirkaŭaĵo de Koôíĝe, la tero sur la kampa vojo ŝanĝiĝis en
 
-ŝmiran koton, kiu gluiĝis al ŝuoj kvazaŭ tera pesilo. Kovaĝík, malseka de la kapo ĝis la kalkanoj, vadis tra la ko-
-
-to, ne povante malsupreniri sur la deklivo, kie liaj piedoj
+ŝmiran koton, kiu gluiĝis al ŝuoj kvazaŭ tera pesilo. Kovaĝík, malseka de la kapo ĝis la kalkanoj, vadis tra la koto, ne povante malsupreniri sur la deklivo, kie liaj piedoj
 
 glitadis kvazaŭ sur glitvojeto.
 
@@ -3138,9 +3014,7 @@ ofte viztiantaj ĝin. Li skribis do liston de la koncernaj
 
 homoj kaj observis el ili unu post alia. Ili estis forstrekataj en la listo sufiĉe rapide.
 
-Se estis ĝusta lia premiso, ke la kulpulo estas el la ĉirkaŭaĵo, li ne plu povis esti malproksima de li. Li ne ser-
-
-ĉis do kulpulon, male li konstatadis nekulpulojn. Tia
+Se estis ĝusta lia premiso, ke la kulpulo estas el la ĉirkaŭaĵo, li ne plu povis esti malproksima de li. Li ne serĉis do kulpulon, male li konstatadis nekulpulojn. Tia
 
 procedo eble estis konsiderinde longdaŭra, tion Kovaĝík
 
@@ -3226,9 +3100,7 @@ Eta ekrideto saltis trans la lipojn de Hora.
 
 ”Vi ekkomprenos min tre baldaŭ. Mi esplorserĉis ĉie
 
-tie ĉi en sufiĉe vasta ĉirkaŭaĵo, sed ĝis nun ni ne sukcesis ekinterrilati kun tiel nomata Vaôek. Tio estas la tom-
-
-beja helpanto, kiu tuj la alian tagon post trovo de la kadavro estis arestita, tamen denove liberlasita, ĉar li pru-
+tie ĉi en sufiĉe vasta ĉirkaŭaĵo, sed ĝis nun ni ne sukcesis ekinterrilati kun tiel nomata Vaôek. Tio estas la tombeja helpanto, kiu tuj la alian tagon post trovo de la kadavro estis arestita, tamen denove liberlasita, ĉar li pru-
 
 vis sian alibion.”
 
@@ -3257,9 +3129,7 @@ ankaŭ nepre neniun pruvon, kiu parolus por lia senkulpeco.”
 
 ”Mi sukcesis konstati per alia persono, ke Vaôek,
 
-kvankam li helpadis — kaj ne nur unufoje — en Malvazinky, tamen neniam dormis tie. ĉiun fojon li iris hej-
-
-men, sed ĝuste tiun nokton, kiam okazis la mistera afero, li dormis tie la unuan fojon. De post tiu tempo li dor-
+kvankam li helpadis — kaj ne nur unufoje — en Malvazinky, tamen neniam dormis tie. ĉiun fojon li iris hejmen, sed ĝuste tiun nokton, kiam okazis la mistera afero, li dormis tie la unuan fojon. De post tiu tempo li dor-
 
 mis tie kelkfoje. ĉu tio ne ŝajnas iom stranga al vi?”
 
@@ -3367,10 +3237,7 @@ kien ajn li iros. Mi atentigas, ke, kiom mi vidis, Vaôek
 
 ĉiam iradis trans la kampon al Václavka, kutime rekte
 
-trans la herbejon, estus do tre malfacile postiri lin; li vidas bone, kiu sekvas lin. Vidu, ĝuste ĉi tiaj detaloj, efek-
-
-
-tive negravaj, metataj unu apud la alian, atentigas pri
+trans la herbejon, estus do tre malfacile postiri lin; li vidas bone, kiu sekvas lin. Vidu, ĝuste ĉi tiaj detaloj, efektive negravaj, metataj unu apud la alian, atentigas pri
 
 Vaôek.”
 
@@ -3435,22 +3302,15 @@ hundon de Horálek, kiu kondutas malbone, sed povus
 
 helpi ilin, se ĝi kamaradiĝus kun la ceteraj hundoj de Vaôek. Ili decidis, ke la ĝardenista helpanto, kiu prilaboras
 
-la ĝardenojn de Hora kaj Horálek, venontan tagon forkondukos la hundon. Krome ili interkonsentis, ke ili ko-
-
-mencos gardestari super la ŝtonrompejo troviĝanta
+la ĝardenojn de Hora kaj Horálek, venontan tagon forkondukos la hundon. Krome ili interkonsentis, ke ili komencos gardestari super la ŝtonrompejo troviĝanta
 
 apud la budo de Vaôek laŭeble tuj, kiam ĉesos pluvi kaj
 
-la tero iom sekiĝos. Tiel zorgema kaj delikata estis Kovaĝík, kiu timis, ke iu el la gardantoj ne rikoltu nazkata-
-
-ron kaj ne malebligu pluan gardadon pro tio.
+la tero iom sekiĝos. Tiel zorgema kaj delikata estis Kovaĝík, kiu timis, ke iu el la gardantoj ne rikoltu nazkataron kaj ne malebligu pluan gardadon pro tio.
 
 Gardadon posttagmeze, vespere kaj nokte ĝis proksimume la dekunua horo transprenis laŭprincipe Kovaĝík
 
-kaj la ceteraj estis iel prizorgontaj la antaŭtagmezan gardadon, dum Kovaĝík studis por la rigora ekzameno; laŭ-
-
-
-eble ili estis anstataŭontaj lin ankaŭ vespere. La programo estis antaŭfiksota ĉiutage.
+kaj la ceteraj estis iel prizorgontaj la antaŭtagmezan gardadon, dum Kovaĝík studis por la rigora ekzameno; laŭeble ili estis anstataŭontaj lin ankaŭ vespere. La programo estis antaŭfiksota ĉiutage.
 
 La interkonsiliĝo finiĝis sufiĉe gaje kaj estis konfirmita
 
@@ -3500,9 +3360,7 @@ kaj matene li pardonpetos vin.”
 
 ”Mi ne iros, mi ne emas.”
 
-La suno malleviĝis malantaŭ Æepy kaj varmeta, agrabla vespero iom post iom malaperis en malheliĝanta fir-
-
-mamento kviete kaj delikate kvazaŭ vaporo super poto.
+La suno malleviĝis malantaŭ Æepy kaj varmeta, agrabla vespero iom post iom malaperis en malheliĝanta firmamento kviete kaj delikate kvazaŭ vaporo super poto.
 
 Pro krepusko ne estis eble legi plu kaj la alveno de Míla
 
@@ -3524,9 +3382,7 @@ strato al Motol, plue maldekstre al nova kolonio ”Na
 
 Cibulkách” ĝis Vidoul, al parto de la soldata ekzercejo en
 
-Motol. Pli malproksiman perspektivon malhelpis monteto super la brikfarejo de Beâka. Dekstre ruĝetis Blan-
-
-ka Monto pro vesperiĝo.
+Motol. Pli malproksiman perspektivon malhelpis monteto super la brikfarejo de Beâka. Dekstre ruĝetis Blanka Monto pro vesperiĝo.
 
 ”Bele estas ĉi tie.”
 
@@ -3555,13 +3411,9 @@ turnis la kapon al Kovaĝík:
 
 ”Poste mi povas nur bedaŭri, ĉar mi volis resti ĉi tie pli
 
-longe. Antaŭhieraŭ Vaôek foriris posttagmeze kaj revenis sur la strato de la urbo proksimume je la deka ves-
+longe. Antaŭhieraŭ Vaôek foriris posttagmeze kaj revenis sur la strato de la urbo proksimume je la deka vespere. Li lumigis lampon nur por mallonga tempo kaj
 
-pere. Li lumigis lampon nur por mallonga tempo kaj
-
-baldaŭ enlitiĝis. Hodiaŭ li forestis la tutan nokton kaj revenis nur je la deka matene; ŝajnas, ke li dormis ĝis ves-
-
-pere, nur tagmeze li nutris la hundojn, sed cetere li ne
+baldaŭ enlitiĝis. Hodiaŭ li forestis la tutan nokton kaj revenis nur je la deka matene; ŝajnas, ke li dormis ĝis vespere, nur tagmeze li nutris la hundojn, sed cetere li ne
 
 montriĝis.”
 
@@ -3619,9 +3471,7 @@ komprenige.
 
 ”Mi imagas, ke viaj loĝejoj estas duobla vilao, bonege konstruita. Tre moderna.”
 
-Míla hezitis respondi kaj meditis evidente, ĉu la lasta vorto de Kovaĝík ne estas intenca aludo. Kolere ŝi ek-
-
-movis la kapon:
+Míla hezitis respondi kaj meditis evidente, ĉu la lasta vorto de Kovaĝík ne estas intenca aludo. Kolere ŝi ekmovis la kapon:
 
 ”Unuobla vilao kun du enirejoj.”
 
@@ -3749,9 +3599,7 @@ vi komprenu tion: Hora gajnis grandajn sumojn en la
 
 borso, kiam tio estis ankoraŭ ebla. Nun la negocoj ne
 
-estas plu tiel profitdonaj. Kiam komenciĝis pli malgrasaj jaroj kaj oni bezonis ankaŭ iajn fakajn sciojn, ne sufi-
-
-ĉis plu la ruzeco de Hora kaj liaj societaj interrilatoj, kiuj fine estis limigitaj, kiam malsukcesis la spekulacio kun
+estas plu tiel profitdonaj. Kiam komenciĝis pli malgrasaj jaroj kaj oni bezonis ankaŭ iajn fakajn sciojn, ne sufiĉis plu la ruzeco de Hora kaj liaj societaj interrilatoj, kiuj fine estis limigitaj, kiam malsukcesis la spekulacio kun
 
 la franko kaj kelkaj kapoj kaj ventroj fariĝis ĝiaj viktimoj
 
@@ -3776,9 +3624,7 @@ por enspezi ilin —”
 
 ”— atendu, ni ne kapablas egaligi niajn iom pli altajn
 
-elspezojn. Mi ne scias, kiel mi diru ĉi tiun delikatan aferon, por ke vi bone komprenu min. Nu, mia edzo rice-
-
-vas akonto-pagojn je sia salajro ne dubante, ke la situacio en la borso denove pliboniĝos kaj li regajnos la tu-
+elspezojn. Mi ne scias, kiel mi diru ĉi tiun delikatan aferon, por ke vi bone komprenu min. Nu, mia edzo ricevas akonto-pagojn je sia salajro ne dubante, ke la situacio en la borso denove pliboniĝos kaj li regajnos la tu-
 
 tan sumon.”
 
@@ -3925,9 +3771,7 @@ kaj montras al ĝi ion, kion li tenas en la mano. Ho ne, lia
 
 mano estas malplena. La hundo sidas kviete kaj rigardas
 
-ĉiam en la sama direkto. Vaôek ĉirkaŭiras ĝin kaj la hundo rigardas ĉiam samdirekten. Tio estas stranga; rigar-
-
-du mem!”
+ĉiam en la sama direkto. Vaôek ĉirkaŭiras ĝin kaj la hundo rigardas ĉiam samdirekten. Tio estas stranga; rigardu mem!”
 
 ”Vaôek ekpuŝis la hundon, ĝi falis flanken kaj restis
 
@@ -3968,9 +3812,7 @@ en la barejo.”
 
 Vaôek, ĉar ili ne havas hundmarkojn.”
 
-”Pri tio mi ankaŭ pensis, sed mi konstatis, ke li enregistrigis ĉiujn hundojn ĉe la impostejo kaj la vian vi do-
-
-nacis al li kun la marko.”
+”Pri tio mi ankaŭ pensis, sed mi konstatis, ke li enregistrigis ĉiujn hundojn ĉe la impostejo kaj la vian vi donacis al li kun la marko.”
 
 ”Mi parolis jam pri tio; tion faris la servistino, sed mi
 
@@ -4095,9 +3937,7 @@ de la arbareto super la strato al Motol. ĉu vi volas?”
 
 ”Do iru, sed estu singarda.”
 
-Tuj poste Kovaĝík komencis gliti malsupren sur la glataj surfacoj de la ŝtonrompejo. Antaŭ ol li atingis pli ebe-
-
-nan fundon, li havis ambaŭ manplatojn frotvunditaj. Li
+Tuj poste Kovaĝík komencis gliti malsupren sur la glataj surfacoj de la ŝtonrompejo. Antaŭ ol li atingis pli ebenan fundon, li havis ambaŭ manplatojn frotvunditaj. Li
 
 haltis iom, esplorante, ĉu Vaôek aŭdis lin, poste li rampis singarde sur la tero al la baraĵo. Nerimarkita li atingis
 
@@ -4115,9 +3955,7 @@ de Kovaĝík, ĉi tie — ne atentante Kovaĝíkon — ĝi eltiris
 
 el amasiĝinta formetajo malnovan balailon, alportis ĝin
 
-al Vaôek kaj metis ĝin apud liaj piedoj. La hundo denove eksidis antaŭ Vaôek kaj rigida ĝi atendis plian ordo-
-
-non.
+al Vaôek kaj metis ĝin apud liaj piedoj. La hundo denove eksidis antaŭ Vaôek kaj rigida ĝi atendis plian ordonon.
 
 Super la ŝtonrompejo liberiĝis ŝtonoj kaj komencis
 
@@ -4135,9 +3973,7 @@ Kovaĝík ne atendis plu ekkoninte jam pli frue, ke la
 
 ŝtonojn deĵetis Míla, kiu ne konis bone la irvojeton super la ŝtonrompejo. Li transkuris la distancon de la budo
 
-ĝis angulo de la ŝtonrompejo ĝustatempe, antaŭ ol Vaôek eliris el la budo; tiam jam ĉiuj hundoj ĉe la budo bo-
-
-jadis.
+ĝis angulo de la ŝtonrompejo ĝustatempe, antaŭ ol Vaôek eliris el la budo; tiam jam ĉiuj hundoj ĉe la budo bojadis.
 
 Míla ne estis sur la destinita loko. Li devis do rapidi
 
@@ -4258,9 +4094,7 @@ La hundo eligis eĉ ne unu sonon, nur senpere ĉe la kuŝantoj ĝi ekmuĝis. Sed
 
 al Vaôek kun la hundo blanka konuso da lumo el elektra lampeto.
 
-La lampeton tenis Míla tiel, ke la hundo kaj Vaôek silente kaj embarase staris en la mezo, nur la hundo mur-
-
-muris.
+La lampeton tenis Míla tiel, ke la hundo kaj Vaôek silente kaj embarase staris en la mezo, nur la hundo murmuris.
 
 Kaj sur la tero etendiĝis en la blankan lumkonuson du
 
@@ -4297,9 +4131,7 @@ Li turnis la kapon por respondi, sed iliaj lipoj ektuŝiĝis. Míla ne retiriĝi
 
 kolo ŝi tenis pli firme lian kapon.
 
-Ili kuŝis unu apud la alia kaj unu kontraŭ la alia, atendante singarde, simile kiel du katoj, reciproke sin en-
-
-mordintaj, kiuj kuŝas unu kontraŭ la alia kaj timas ekmoviĝi, por ke unu ne eksentu la ungegojn de la alia.
+Ili kuŝis unu apud la alia kaj unu kontraŭ la alia, atendante singarde, simile kiel du katoj, reciproke sin enmordintaj, kiuj kuŝas unu kontraŭ la alia kaj timas ekmoviĝi, por ke unu ne eksentu la ungegojn de la alia.
 
 Li aŭdis la emocian batadon de ŝia koro.
 
@@ -4375,9 +4207,7 @@ studegis por la rigora ekzameno. La budo de Vaôek,
 
 kvankam ĝi neniel ŝanĝiĝis, ne ĝenis lin en la studado.
 
-La vivo en ĝi kaj ĉirkaŭ ĝi simpliĝis, Vaôek alvenadis, foriradis kaj laboradis en la tombejoj de Koôíĝe aŭ Malva-
-
-zinky kvazaŭ maŝino. La eksperimentoj — se li faris iajn
+La vivo en ĝi kaj ĉirkaŭ ĝi simpliĝis, Vaôek alvenadis, foriradis kaj laboradis en la tombejoj de Koôíĝe aŭ Malvazinky kvazaŭ maŝino. La eksperimentoj — se li faris iajn
 
 — okazis en la budo. La esploroj de Kovaĝík restis en la
 
@@ -4396,15 +4226,11 @@ de la malfruo. Ankaŭ ne estis eble, ke li estus reveninta
 
 antaŭtempe, ĉar li forveturis nur hieraŭ vespere al Vieno.
 
-Kvankam li iel timis la alvenon de Míla, tamen li fariĝis senpacienca. Li rigardis la poŝhorloĝon. Estis duo-
-
-no post la oka. La krepusko estis komenciĝonta.
+Kvankam li iel timis la alvenon de Míla, tamen li fariĝis senpacienca. Li rigardis la poŝhorloĝon. Estis duono post la oka. La krepusko estis komenciĝonta.
 
 Gardi la budon ne estis necese, Vaôek foriris dum frua
 
-posttagmezo al la tombejo en Koôíĝe kaj revenis proksimume je la sesa. Post netuta duonhoro li foriris verŝaj-
-
-ne al Malvazinky. Li portis malgrandan paketon. Laŭ ĉi
+posttagmezo al la tombejo en Koôíĝe kaj revenis proksimume je la sesa. Post netuta duonhoro li foriris verŝajne al Malvazinky. Li portis malgrandan paketon. Laŭ ĉi
 
 tiu cirkonstanco Kovaĝík konkludis, ke Vaôek pasigos la
 
@@ -4414,9 +4240,7 @@ Malheliĝis, kaj la studlibroj ne estis plu legeblaj. Kovaĝík fermis ilin kaj 
 
 ŝi ne venis.
 
-Lian meditadon interrompis paŝoj el direkto de la ŝoseo, ĉar iu rapide supreniris la deklivon. Singarde li ek-
-
-prenis libron, li ne povis fidi al Vaôek. Sed aperis Míla,
+Lian meditadon interrompis paŝoj el direkto de la ŝoseo, ĉar iu rapide supreniris la deklivon. Singarde li ekprenis libron, li ne povis fidi al Vaôek. Sed aperis Míla,
 
 emociita kaj sen ĉapelo; ŝiaj okuloj kaj vangoj brulis.
 
@@ -4433,9 +4257,7 @@ Li rigardis ŝin surprizita kaj ekvidis, kiel senlaŭte eliĝas el ŝiaj okuloj 
 
 malrapide falas sur ŝiajn genuojn. ŝi ploris sen skuoj,
 
-rigida, pala, nur ŝiaj larmoj malkaŝis ŝian ploron. Amare kaj necedeme ŝi majstris sin, ŝiaj larmoj aperadis mal-
-
-pli ofte, ĝis fine ili ĉesis flui. Tio estis Míla, kiel li ne konis ŝin ankoraŭ.
+rigida, pala, nur ŝiaj larmoj malkaŝis ŝian ploron. Amare kaj necedeme ŝi majstris sin, ŝiaj larmoj aperadis malpli ofte, ĝis fine ili ĉesis flui. Tio estis Míla, kiel li ne konis ŝin ankoraŭ.
 
 ŝi levis siajn okulojn al li kaj ekridetis.
 
@@ -4519,13 +4341,9 @@ estas edziniĝonta kun iu monsakulo. Tio ne plaĉis al mi
 
 kaj mi ne demandis pri tio. Oni prijuĝis do maljuste sinjoron Horálek.”
 
-”Iom da vero enhavas ĉi tiu via parolo, sed estas necese kompletigi ĝin. La monsakulo estis Hora. La gepa-
+”Iom da vero enhavas ĉi tiu via parolo, sed estas necese kompletigi ĝin. La monsakulo estis Hora. La gepatroj insistegis, ke mi edziniĝu kun li, kaj ili estus eble eĉ sukcesintaj. Sed okazis afero, kiu per unufojo disŝiris la
 
-troj insistegis, ke mi edziniĝu kun li, kaj ili estus eble eĉ sukcesintaj. Sed okazis afero, kiu per unufojo disŝiris la
-
-reton ĵetitan sur min. Miaj gepatroj vidis sin jam ĉirkaŭitaj de komfortego, en kiu la brilego de milionulo prilu-
-
-mis ankaŭ ilin. Ni ne estis tro riĉaj, tamen nia havaĵo ne
+reton ĵetitan sur min. Miaj gepatroj vidis sin jam ĉirkaŭitaj de komfortego, en kiu la brilego de milionulo prilumis ankaŭ ilin. Ni ne estis tro riĉaj, tamen nia havaĵo ne
 
 estis tro malgranda, sed tia, ke — ĉe iom da laboro — ĝi
 
@@ -4541,9 +4359,7 @@ klopodis doni min al li jam antaŭ la edziĝo. Hora disĵetadis monon kvazaŭ fr
 
 aranĝataj ekskursoj kaj ĝis matene estis diboĉate en plej
 
-malbona senco de la vorto kaj la diboĉintoj estis veturigataj per aŭtomobilo antaŭtagmeze hejmen. La ruĝa aŭ-
-
-tomobilo de Hora fariĝis famega, ĉar kiam ajn antaŭtagmeze ĝi haltis ie, ĉiam eliris el ĝi per frako aŭ smokingo
+malbona senco de la vorto kaj la diboĉintoj estis veturigataj per aŭtomobilo antaŭtagmeze hejmen. La ruĝa aŭtomobilo de Hora fariĝis famega, ĉar kiam ajn antaŭtagmeze ĝi haltis ie, ĉiam eliris el ĝi per frako aŭ smokingo
 
 vestitaj figuraĉoj, kiujn oni devis apogi. Eble ne estas
 
@@ -4596,9 +4412,7 @@ estis peko, sed kredu min, mi amis mian edzon; li estis
 
 estis lia peko. Mi supozis, ke estante kompaniano de
 
-bone prosperanta bankentrepreno, li havas ankaŭ konvenajn enspezojn; oni parolis ja multon pri brilegaj pro-
-
-fitoj de la firmo, mi malŝparis senbride. Tiel mi kondukis la edzon tien, kie Hora volis havi lin. Kiam Hora ek-
+bone prosperanta bankentrepreno, li havas ankaŭ konvenajn enspezojn; oni parolis ja multon pri brilegaj profitoj de la firmo, mi malŝparis senbride. Tiel mi kondukis la edzon tien, kie Hora volis havi lin. Kiam Hora ek-
 
 konis, ke estas oportuna momento, li venis kaj minacis
 
@@ -4637,9 +4451,7 @@ al vi, kial. Estas li, kiu sendis mian edzon al Vieno, por
 
 ke mi estu sola. Proksime al nia loĝejo okazis hodiaŭ
 
-akcidento; laboristo falis de trabaro kaj mortis. La servistino scivole rapidis rigardi, kio okazis. Tion uzis tiu ka-
-
-najlo kaj venis al mi. Mi ne sciis, ke li estas hejme, aliokaze mi estus enŝlosinta min, mi supozis, ke li estas en
+akcidento; laboristo falis de trabaro kaj mortis. La servistino scivole rapidis rigardi, kio okazis. Tion uzis tiu kanajlo kaj venis al mi. Mi ne sciis, ke li estas hejme, aliokaze mi estus enŝlosinta min, mi supozis, ke li estas en
 
 la kontoro, kiam mia edzo forveturis. Li ŝlosis la pordon
 
@@ -4679,9 +4491,7 @@ trompoj koncerne la firmon, sed koncerne klientojn. Li
 
 aldonis, ke li estas preta helpi mian edzon, se mi estos
 
-prudenta. Li intence forsendis mian edzon por povi sendube certiĝi pri la afero kaj por — kiel li diris — inter-
-
-konsenti kun mi.
+prudenta. Li intence forsendis mian edzon por povi sendube certiĝi pri la afero kaj por — kiel li diris — interkonsenti kun mi.
 
 Mi submetiĝis al lia volo.
 
@@ -4744,9 +4554,7 @@ povi rigardi trans la muron. Subite Kovaĝík kaptis Mílan
 
 je la mano kaj tiregis ŝin teren. Per la manplato li kovris ŝian buŝon timante, ke ŝi ekkrios. ŝi tremis timigite.
 
-Poste ili aŭskultis timante eĉ ekspiri pli profunde. Malantaŭ la muro estis aŭdeblaj senbruaj paŝoj kaj la por-
-
-do de la kadavrejo kelkfoje ekknaris. Kaŝita de monumento, Kovaĝík kuraĝis fine ekrigardi trans la muron.
+Poste ili aŭskultis timante eĉ ekspiri pli profunde. Malantaŭ la muro estis aŭdeblaj senbruaj paŝoj kaj la pordo de la kadavrejo kelkfoje ekknaris. Kaŝita de monumento, Kovaĝík kuraĝis fine ekrigardi trans la muron.
 
 Sur libera spaco antaŭ la kadavrejo li ekvidis blanketan korpon kuŝanta sur ĉerkportilo. Flanke kuŝis hundo
 
@@ -4756,9 +4564,7 @@ eliris el la kadavrejo, li ne atendis plu kaj kaŝis sin timan-te, ke Vaôek pov
 
 heligita de luno.
 
-Kovaĝík donis signon al Míla kaj ili ambaŭ foriris singarde kaj neaŭdeble. Malrekte ili atingis la vojon kondu-
-
-kantan de la tombejo.
+Kovaĝík donis signon al Míla kaj ili ambaŭ foriris singarde kaj neaŭdeble. Malrekte ili atingis la vojon kondukantan de la tombejo.
 
 ”Jarĉjo, kio estis tio? Iu iris tie? Mi rememoras, ke oni
 
@@ -4846,9 +4652,7 @@ kuregis sur ĉiuj kvar al la pordego, trans kiun li facile
 rampis kaj malaperis sur la vojo al Koôíĝe.
 
 
-Poste ankaŭ Vaôek elkuris el la kadavrejo kaj, atinginte la pordegon, transrampis ĝin kaj malaperis en la nok-
-
-to.
+Poste ankaŭ Vaôek elkuris el la kadavrejo kaj, atinginte la pordegon, transrampis ĝin kaj malaperis en la nokto.
 
 La unua penso, kiu elŝiris Kovaĝíkon el la teruro de ĉi
 
@@ -4862,19 +4666,13 @@ hundo en la vilao de Horálek restarigis Kovaĝíkon okupiĝanta ĝis tiam pri l
 
 paŝojn en la kampon por aŭdi pli bone.
 
-En la duobla vilao, kiu estis eĉ ne okcent paŝojn malproksime de tie, la fenestroj estis ankoraŭ lumigitaj. Evi-
+En la duobla vilao, kiu estis eĉ ne okcent paŝojn malproksime de tie, la fenestroj estis ankoraŭ lumigitaj. Evidente oni atendis Mílan. Poste li vidis, kiel fariĝis lume
 
-dente oni atendis Mílan. Poste li vidis, kiel fariĝis lume
-
-en la ĝardeno kaj en la korto; nome oni lumigis la elektran lampon super la dua — malantaŭa — enirejo. La bo-
-
-jado kaj blekegado apud la vilao terurige pligrandiĝadis.
+en la ĝardeno kaj en la korto; nome oni lumigis la elektran lampon super la dua — malantaŭa — enirejo. La bojado kaj blekegado apud la vilao terurige pligrandiĝadis.
 
 Sed poste Kovaĝík vidis ombron en la unua etaĝo de la
 
-duonvilao loĝata de Horálek, kaj tuj poste serion da sinsekvaj rapidaj ekfulmoj. Baldaŭ eksonis ankaŭ pistol-
-
-pafoj.
+duonvilao loĝata de Horálek, kaj tuj poste serion da sinsekvaj rapidaj ekfulmoj. Baldaŭ eksonis ankaŭ pistolpafoj.
 
 La blekegado tuj ĉesis. Kovaĝík rimarkis lumojn, kiuj
 
@@ -5060,15 +4858,11 @@ jenon:
 *vaste aresti kaj enkarcerigas simple ĉiun, kiu hieraŭ posttagmeze eĉ nur malproksime preterpasis la tombejon.” *
 
 
-Jen la sciigoj de unu ĵurnalo, sed aperis ankaŭ pli akraj, esprimantaj senrespekte sian kondamnantan vid-
-
-punkton kontraŭ la polico, kiu silentiginte la okazaĵon el
+Jen la sciigoj de unu ĵurnalo, sed aperis ankaŭ pli akraj, esprimantaj senrespekte sian kondamnantan vidpunkton kontraŭ la polico, kiu silentiginte la okazaĵon el
 
 la fino de aprilo, ebligis al nekonata krimulo daŭrigi siajn krimojn.
 
-Plej grandan konfuzon rezultigis la okazaĵo kompreneble en Koôíĝe, kie en la proksimaj kolonioj oni seku-
-
-rigis familiajn dometojn per barikadoj kaj hundojn oni
+Plej grandan konfuzon rezultigis la okazaĵo kompreneble en Koôíĝe, kie en la proksimaj kolonioj oni sekurigis familiajn dometojn per barikadoj kaj hundojn oni
 
 kaŝis en tolaĵlavejoj, por ke ili ne fariĝu viktimoj de iu
 
@@ -5099,9 +4893,7 @@ policaj esploroj post kelkaj tagoj ekhaltis en senelirejo.
 
 La kuracistaro saĝe ekdisputis, ĉar nun dum sekcado
 
-oni konstatis nur, ke la mortinto unufoje mortis pro akcidento kaj la duan fojon li estis mortpafita. La sola ne-
-
-disputeble konstatita cirkonstanco estis, ke ĉi tiun fojon
+oni konstatis nur, ke la mortinto unufoje mortis pro akcidento kaj la duan fojon li estis mortpafita. La sola nedisputeble konstatita cirkonstanco estis, ke ĉi tiun fojon
 
 li nepre estas morta.
 
@@ -5111,9 +4903,7 @@ Kristalvitraj flakonoj, manflegaj instrumentoj el masiva arĝento kaj vico da di
 
 parfumoj kaj pudroj sur la tualettablo estis anstataŭigitaj
 
-per simplaj boteletoj da medikamentoj, kiuj per sia odoro tuj forpelis delikatajn novaĵojn de unuaj parizaj par-
-
-fumeksportejoj.
+per simplaj boteletoj da medikamentoj, kiuj per sia odoro tuj forpelis delikatajn novaĵojn de unuaj parizaj parfumeksportejoj.
 
 Sur tabureto apud la lito staris porcelana plado da
 
@@ -5166,9 +4956,7 @@ mozaiko de junaĝo de ĉi tiu dorlotata kaj rafinita, sed
 
 malfeliĉa virino.
 
-Samgrade, kiel la bildo fariĝis pli klara kaj ĝiaj detaloj desegniĝis pli plastike, ankaŭ la koro de Kovaĝík ple-
-
-niĝis de kompato kaj malĝojo.
+Samgrade, kiel la bildo fariĝis pli klara kaj ĝiaj detaloj desegniĝis pli plastike, ankaŭ la koro de Kovaĝík pleniĝis de kompato kaj malĝojo.
 
 La estonta kuracisto eksciis pri malsanoj, pri kiuj oni
 
@@ -5180,9 +4968,7 @@ El la ekkrioj kaj febraj paroloj Kovaĝík eksciis ankaŭ
 
 kelkajn detalojn, kiuj ĝis nun ne estis klaraj al li.
 
-Ekzemple la personeco de la edzo de Míla. Observante ian pasivecon de Horálek rilate al Hora, li mem ima-
-
-gis, ke ĉi tiuj du viroj estis interkonsentintaj jam antaŭ
+Ekzemple la personeco de la edzo de Míla. Observante ian pasivecon de Horálek rilate al Hora, li mem imagis, ke ĉi tiuj du viroj estis interkonsentintaj jam antaŭ
 
 la edziniĝo de Míla. Sed li eksciis, ke tiurilate li maljuste prijuĝus la edzon de Míla.
 
@@ -5221,9 +5007,7 @@ la edzon pri la vera stato de lia edzeco. Li ne kredis, ke
 
 ne estus rimarkintaj tion homoj, kiuj interrilatis kun
 
-Míla kaj malŝparante — plejparte tute senutile — la tempon havis sufiĉe da tempo por observi kaj klaĉi. Laŭŝaj-
-
-ne subtenis ĉi tiuj homoj la intencojn de Hora, kiu havis oron kaj multe da oro, kiujn li sciis disĵetadi.
+Míla kaj malŝparante — plejparte tute senutile — la tempon havis sufiĉe da tempo por observi kaj klaĉi. Laŭŝajne subtenis ĉi tiuj homoj la intencojn de Hora, kiu havis oron kaj multe da oro, kiujn li sciis disĵetadi.
 
 ’ĉu ne laboris ĉi tiuj konatoj, ĉu ne laboris ĉi tiu rondo da parazitoj kvazaŭ alpelantoj?’ ekmeditis Kovaĝík.
 
@@ -5247,9 +5031,7 @@ abomeno pri aliaj.
 
 ĉirkaŭis nun sian disimbolon — la oran bovidon — kaj
 
-senpacience malsekiĝadis pro konscio pri ruĝeta, elasta kaj varma karno de virino dum la unua seksa burĝo-
-
-nado, je kiu povis apogi sin la menciita besto malhoneste uzurpante ŝin, rondo de manoj, kiuj paro post paro
+senpacience malsekiĝadis pro konscio pri ruĝeta, elasta kaj varma karno de virino dum la unua seksa burĝonado, je kiu povis apogi sin la menciita besto malhoneste uzurpante ŝin, rondo de manoj, kiuj paro post paro
 
 imagis jam sian kanajlan rikolton, ĝis la ora besto estis
 
@@ -5261,9 +5043,7 @@ satigita kaj ĵetos al ili sian viktimon same senzorge, kiel
 
 mano al mano kaj fine plilongigus la rondon, kie en malvirto foriĝadis la seksa diferenco?’
 
-Li rememoris pri sia amiko medicinstudanto, kiu levante la montrofingron kaj suprentirante la brovojn ku-
-
-time asertis: ’ĉio turniĝas ĉirkaŭ la mono kaj ĉiu mono
+Li rememoris pri sia amiko medicinstudanto, kiu levante la montrofingron kaj suprentirante la brovojn kutime asertis: ’ĉio turniĝas ĉirkaŭ la mono kaj ĉiu mono
 
 turniĝas ĉirkaŭ la volupto.’
 
@@ -5428,9 +5208,7 @@ mi kaj ŝirmu min.”
 
 Doktoro Nesveda jesis, ke sinjorino Horálková estas
 
-iurilate prava, kaj li mem opiniis, ke verŝajne estos ankoraŭ necese, ke eĉ plu ĉeestu kuracisto kaj, pro la bo-
-
-naj rilatoj de Kovaĝík al la familio Horálek, li eĉ mem ŝatus, se Kovaĝík restus ĉe la malsanulino. La helpo de la
+iurilate prava, kaj li mem opiniis, ke verŝajne estos ankoraŭ necese, ke eĉ plu ĉeestu kuracisto kaj, pro la bonaj rilatoj de Kovaĝík al la familio Horálek, li eĉ mem ŝatus, se Kovaĝík restus ĉe la malsanulino. La helpo de la
 
 servistino ne estos senvalora, se ĝi estos kontrolata.
 
@@ -5481,9 +5259,7 @@ svenis survoje el teatro.
 
 ”Kelkfoje ankaŭ la ĵurnaloj skribas prudente.”
 
-Posttagmeze venis en la vilaon du sinjoroj por esplori la okazaĵon. Kovaĝík ekspedis ilin tre rapide, atentig-
-
-inte ilin pri la stato de la malsanulino.
+Posttagmeze venis en la vilaon du sinjoroj por esplori la okazaĵon. Kovaĝík ekspedis ilin tre rapide, atentiginte ilin pri la stato de la malsanulino.
 
 La servistino alportis jam al li ankaŭ la aĵojn, por kiuj
 
@@ -5513,9 +5289,7 @@ laciĝadis. La febro ne malaltiĝis, sed subitaj spasmoj,
 
 kiuj atakis la malsanulinon, maloftiĝis kaj Míla je noktomezo denove iom ekdormis. Ankaŭ Kovaĝík, venkita
 
-de laciĝo, ekdormis sur seĝo, sed vekis lin rido. Míla ridis. Li supozis, ke denove ŝi deliras kaj preparis do no-
-
-van kompreson, sed ŝi kontraŭstaris.
+de laciĝo, ekdormis sur seĝo, sed vekis lin rido. Míla ridis. Li supozis, ke denove ŝi deliras kaj preparis do novan kompreson, sed ŝi kontraŭstaris.
 
 ”Ne, mi sentas min pli bone, tamen se vi vidus vin en
 
@@ -5590,9 +5364,7 @@ memkompreneble, ke Kovaĝík restos ankaŭ plu ĉe ili,
 
 almenaŭ kelkajn tagojn, dum Míla ne estos jam tute
 
-ekster danĝero. Li mem dormos malsupre en la manĝoĉambro kaj kune kun Kovaĝík kaj la servistino li ekdeĵo-
-
-ros ĉe ŝi. Sed tiurilate Míla kategorie kontraŭdiris, ke lia
+ekster danĝero. Li mem dormos malsupre en la manĝoĉambro kaj kune kun Kovaĝík kaj la servistino li ekdeĵoros ĉe ŝi. Sed tiurilate Míla kategorie kontraŭdiris, ke lia
 
 ĉeesto ne utilus ŝin, ke li venu al ŝi nur, kiam ŝi fartos
 
@@ -5653,9 +5425,7 @@ antaŭ si. Tio estis Vaôek kaj la unuan fojon ili reciproke
 
 enrigardis siajn okulojn. Vaôek forturnis la kapon. Tiam
 
-denove Kovaĝík ekmeditis, ke li vidis lin jam ie, sed neniel li kapablis rememori, kie. Tamen li kredis, ke li ren-
-
-kontiĝis jam kun Vaôek ie en Praha.
+denove Kovaĝík ekmeditis, ke li vidis lin jam ie, sed neniel li kapablis rememori, kie. Tamen li kredis, ke li renkontiĝis jam kun Vaôek ie en Praha.
 
 Li iris ĝis la tombejo, kie gardis iu fremda homo; la
 
@@ -5665,9 +5435,7 @@ forgesi la renkontiĝon kun Vaôek, ĉiam pripensante, kie
 
 li jam vidis lin.
 
-Varma junia posttagmezo alportis trankvilon en kampojn kaj tra malfermitaj fenestroj enflugis iom da ride-
-
-to kaj ripozo en la dormoĉambron de Míla.
+Varma junia posttagmezo alportis trankvilon en kampojn kaj tra malfermitaj fenestroj enflugis iom da rideto kaj ripozo en la dormoĉambron de Míla.
 
 Apogita de kusenoj ŝi duonsidis. ŝiaj vakskoloraj brakoj estis nur flava ombro de ŝiaj iamaj tiel viglaj, ruĝetaj
 
@@ -5684,9 +5452,7 @@ Ili interparolis. Ia kvieta lumeto brilis en la okuloj de
 
 Míla kaj la interparolo kun la edzo evidente ĝojigis ŝin.
 
-Jam antaŭtagmeze Kovaĝík kaj doktoro Nesveda povis konstati, ke la krizo estis venkita. La febraj statoj ri-
-
-markeble pliboniĝis, tamen oni konsciis, ke danĝero de
+Jam antaŭtagmeze Kovaĝík kaj doktoro Nesveda povis konstati, ke la krizo estis venkita. La febraj statoj rimarkeble pliboniĝis, tamen oni konsciis, ke danĝero de
 
 komplikaĵoj neniel estas forigita. Nesveda timis rapidan
 
@@ -5694,9 +5460,7 @@ ftizon kaj konsilis, ke la geedzoj forvojaĝu kiel eble plej
 
 baldaŭ al iu banloko.
 
-La reveninta trankvilo estis bona signo, ke Míla resaniĝos, se estos obeataj ĉiuj konsiloj, per kiuj la du flegan-
-
-toj bonsence superŝutis ŝin.
+La reveninta trankvilo estis bona signo, ke Míla resaniĝos, se estos obeataj ĉiuj konsiloj, per kiuj la du flegantoj bonsence superŝutis ŝin.
 
 La servistino venis en la dormoĉambron kaj anoncis,
 
@@ -5708,9 +5472,7 @@ Scivola rigardo de Kovaĝík renkontis trankvilan kaj
 
 seriozan rigardon de Míla. ŝi diris poste al sia edzo:
 
-”Iru kaj senkulpigu min, ke mi kapablas akcepti neniun, antaŭ ol mi fariĝos iom pli forta kaj, ke li eĉ ne re-
-
-konus min.”
+”Iru kaj senkulpigu min, ke mi kapablas akcepti neniun, antaŭ ol mi fariĝos iom pli forta kaj, ke li eĉ ne rekonus min.”
 
 Kiam li foriris, ŝi diris al Kovaĝík:
 
@@ -5825,9 +5587,7 @@ observos nun Vaôekon pli bone. Kovaĝík ne plenumis ĉi
 
 tiun promeson, kiun li donis al si, li falis en rondon de
 
-siaj amikoj, kiujn li konsiderinde malzorgis dum la lasta tempo. is nun li povis preteksti la venontan ekzame-
-
-non, sed nun li ne kapablis rezisti, ili venis por kunpreni lin.
+siaj amikoj, kiujn li konsiderinde malzorgis dum la lasta tempo. is nun li povis preteksti la venontan ekzamenon, sed nun li ne kapablis rezisti, ili venis por kunpreni lin.
 
 Tiel pasis tri tagoj kvazaŭ tri horoj.
 
@@ -6185,9 +5945,7 @@ kaj dum la tuta vojo al la budo vigle gestadis per manoj.
 
 Male Vaôek iris apud li sufiĉe flegme.
 
-Apud la barejo Vaôek transprenis la hundojn kaj eniris. En la barejo ekestis nepriskribebla bruego. La hun-
-
-doj en la barejo ekatakis la novalvenintojn kaj Vaôek
+Apud la barejo Vaôek transprenis la hundojn kaj eniris. En la barejo ekestis nepriskribebla bruego. La hundoj en la barejo ekatakis la novalvenintojn kaj Vaôek
 
 devis multe penegi por trankviligi siajn subulojn. La dogojn li lasis alĉenigitaj, nur buŝkorbojn li deprenis de ili.
 
@@ -6290,13 +6048,9 @@ de Koôíĝe. ŝajnas, ke fine la tiel nomata sensacio de Koôíĝe estos klarig
 
 mem konis lin; ankaŭ ni nomis lin Vaôek. Tial li ŝajnis al
 
-mi tiel konata kaj tial li forturnis la kapon, kiam mi renkontis lin apud la brikfarejo. Pli frue li estis ĉiam glatra-
+mi tiel konata kaj tial li forturnis la kapon, kiam mi renkontis lin apud la brikfarejo. Pli frue li estis ĉiam glatrazita, sed nun li portis barbon ĉe la tempioj; tio erarigis
 
-zita, sed nun li portis barbon ĉe la tempioj; tio erarigis
-
-min. Bona bubo li estis kaj gaja, kiam bonhumora, aliokaze li estis malafablulo kaj dum tutaj tagoj ja eĉ semaj-
-
-noj neniu vidis lin. Kiu scias, kie ĉie li restadis. La polico en Praha ankaŭ ekspiros; la solvo de la problemo falis
+min. Bona bubo li estis kaj gaja, kiam bonhumora, aliokaze li estis malafablulo kaj dum tutaj tagoj ja eĉ semajnoj neniu vidis lin. Kiu scias, kie ĉie li restadis. La polico en Praha ankaŭ ekspiros; la solvo de la problemo falis
 
 al ĝi ĝuste en la manojn.”
 
@@ -6380,9 +6134,7 @@ tiel ruze por Hora.
 
 Ankaŭ Míla estis kontenta pri la rezulto kaj tuj ŝi sonorigis, ke la servistino portu manĝaĵojn sur la tablon.
 
-Tagmanĝi duope estis agrable al ili ambaŭ. Ili interparolis intime kaj gaje. Kovaĝík menciis siajn spertojn aki-
-
-ritajn ĉe la ekzamenoj kaj Míla volonte transiris en alian sferon, kiu malfermiĝis antaŭ ŝi en gajaj kaj seriozaj
+Tagmanĝi duope estis agrable al ili ambaŭ. Ili interparolis intime kaj gaje. Kovaĝík menciis siajn spertojn akiritajn ĉe la ekzamenoj kaj Míla volonte transiris en alian sferon, kiu malfermiĝis antaŭ ŝi en gajaj kaj seriozaj
 
 situacioj, rezultantaj el la studenta vivo antaŭ kaj dum
 
@@ -6409,15 +6161,11 @@ li.”
 
 ne komprenas tion bone. Pri ĉio li interkonsiliĝis nur
 
-kun Hora, kiu ĉiam ĉeestis, ja eĉ dum elekto de vojaĝnecesaĵoj li konsilis al li. ĉu vi povas imagi, ke Hora ĉees-
-
-tis eĉ dum nia adiaŭo? Nur kiam mia edzo jam forveturis, mi rememoris, ke li eĉ ne kisis min por adiaŭi. Mia
+kun Hora, kiu ĉiam ĉeestis, ja eĉ dum elekto de vojaĝnecesaĵoj li konsilis al li. ĉu vi povas imagi, ke Hora ĉeestis eĉ dum nia adiaŭo? Nur kiam mia edzo jam forveturis, mi rememoris, ke li eĉ ne kisis min por adiaŭi. Mia
 
 dio, kiel forgesema mi estas, la ĉefaĵon mi ne diris al vi.
 
-La edzo rekte rekomendis min al ŝirmo de Hora. Li diris, ke mi ankoraŭ ne estas sana kaj nek doktoro Nesve-
-
-da nek vi havas tiom da tempo por povi pli ofte viziti
+La edzo rekte rekomendis min al ŝirmo de Hora. Li diris, ke mi ankoraŭ ne estas sana kaj nek doktoro Nesveda nek vi havas tiom da tempo por povi pli ofte viziti
 
 min. Pro lia rapidemo mi eĉ ne respondis tion. Mi ne
 
@@ -6568,9 +6316,7 @@ Verdire mi estas kulpa pri mia miriga forgesemo. Kaj
 
 nun mi ne scias, kion mi diru ĉe la polico. Mallonge: Mi
 
-ne kapablas rememori, kie mi aĉetis la dogojn, kiuj frutempe helpis al Vaôek en la alian mondon. Nun la esti-
-
-mata komisiono intencas dedukti iajn konkludojn el la
+ne kapablas rememori, kie mi aĉetis la dogojn, kiuj frutempe helpis al Vaôek en la alian mondon. Nun la estimata komisiono intencas dedukti iajn konkludojn el la
 
 afero. ĉu eble vi rememoras afable la nomon de la homo, kiu kondukis la hundojn ĉi tien?”
 
@@ -6595,9 +6341,7 @@ revenon de mia edzo, li promesis reveni, kiel eble plej
 
 baldaŭ.”
 
-”Tio estas vero, tiel estis destinite, sed hodiaŭ posttagmeze mi ricevis telegramon, ke lia reveturo el Vieno ver-
-
-ŝajne prokrastiĝos je kelke da tagoj.”
+”Tio estas vero, tiel estis destinite, sed hodiaŭ posttagmeze mi ricevis telegramon, ke lia reveturo el Vieno verŝajne prokrastiĝos je kelke da tagoj.”
 
 ”Malgraŭ tio mi atendos lin.”
 
@@ -6613,9 +6357,7 @@ Li adiaŭis kaj Kovaĝík scivola akompanis lin al la halo.
 
 da banknotoj.
 
-”Mi volas de vi nenion, kio povus malutili vin. Mi proponas al vi dudek mil, se tuj post la doktoriĝo vi entre-
-
-prenos vojaĝon eksterlanden. Ne demandu min, mi petas, pri la motivoj de mia propono.”
+”Mi volas de vi nenion, kio povus malutili vin. Mi proponas al vi dudek mil, se tuj post la doktoriĝo vi entreprenos vojaĝon eksterlanden. Ne demandu min, mi petas, pri la motivoj de mia propono.”
 
 
 La surprizo, kiu aperis sur la vizaĝo de Kovaĝík, ne
@@ -6634,9 +6376,7 @@ de tiel granda donaco.”
 
 Li enpoŝigis la monon kaj foriris.
 
-En la manĝoĉambro atendis la emociita Míla kun demando en la okuloj. Li diris al ŝi pri la proponita dona-
-
-co de Hora; ankaŭ ŝi ne komprenis tion.
+En la manĝoĉambro atendis la emociita Míla kun demando en la okuloj. Li diris al ŝi pri la proponita donaco de Hora; ankaŭ ŝi ne komprenis tion.
 
 ”Eble …”
 
@@ -6763,17 +6503,13 @@ daŭrigis, kvazaŭ tio estus vera.”
 
 demandoj, kiujn oni faris al mi, la polico supozas, ke
 
-Hora ludis gravan rolon en la tuta afero de Vaôek-Polavskë. Vi scias, ke mi ne ŝatas lin, tamen mi klopodis pli-
-
-faciligi lian pozicion. Ne pro li mem, sed por ebligi sindefendon al via edzo.”
+Hora ludis gravan rolon en la tuta afero de Vaôek-Polavskë. Vi scias, ke mi ne ŝatas lin, tamen mi klopodis plifaciligi lian pozicion. Ne pro li mem, sed por ebligi sindefendon al via edzo.”
 
 ”Do mia edzo ankaŭ!”
 
 Tro malfrue Kovaĝík bedaŭris, ke li parolperfidis sin.
 
-”Dirinte ’demandesploro’ mi uzis malĝustan esprimon. Vi ne dubas, ke la polico vidas kulpulon en ĉiu es-
-
-plorata homo.”
+”Dirinte ’demandesploro’ mi uzis malĝustan esprimon. Vi ne dubas, ke la polico vidas kulpulon en ĉiu esplorata homo.”
 
 ”Mi konjektas, ke mia edzo timas arestiĝon.”
 
@@ -6826,9 +6562,7 @@ Pro malgrandaj ejoj estas necese ripeti prelegojn,
 
 kiujn frekventas proksimume sescent aŭskultantoj. Estas efektive miregige, en kiaj kondiĉoj oni devas science
 
-labori ĉe ni. Mi ripetas, ke temas pri laboroj de tutmonda signifo. Sed niaj scienculoj estis ĉiam modestaj, zor-
-
-gante pli multe pri sia scienco, ol pri reklamo. Sed bona
+labori ĉe ni. Mi ripetas, ke temas pri laboroj de tutmonda signifo. Sed niaj scienculoj estis ĉiam modestaj, zorgante pli multe pri sia scienco, ol pri reklamo. Sed bona
 
 ejo kaj konvenaj laborkondiĉoj certe ne estas personaj
 
@@ -6854,9 +6588,7 @@ atentas tion, kion la polico diros pri li.”
 
 ”Nepre! Docento ŝafaĝík laboris kun li tiom, kiom da
 
-siaj esploroj konfidis Polavskë al li. Sed la eksperimentojn en Koôíĝe li entreprenis je propra risko, ĉar ili supe-
-
-ris la tiel nomatajn leĝajn limojn. Ôafaĝík rakontis al mi
+siaj esploroj konfidis Polavskë al li. Sed la eksperimentojn en Koôíĝe li entreprenis je propra risko, ĉar ili superis la tiel nomatajn leĝajn limojn. Ôafaĝík rakontis al mi
 
 multon interesan pri Polavskë, pro kies malfeliĉa morto suferis la scienco nekompenseblan perdon eble por
 
@@ -6891,9 +6623,7 @@ Ni posedas la kadavron de tiu hundo, al vi mi povas diri
 
 tion. Docento ŝafaĝík donis akre efikan venenon al ĝi,
 
-kiu postlasas neniujn karakterizajn signojn kaj nur mortigas. Al neniu venis la ideo, sekci la hundon, kaj oni or-
-
-donis nur ĝian forigon. ĉi tiu por ni tre grava dokumento kostis nin nur dudek kronojn, por ke la senfeligisto
+kiu postlasas neniujn karakterizajn signojn kaj nur mortigas. Al neniu venis la ideo, sekci la hundon, kaj oni ordonis nur ĝian forigon. ĉi tiu por ni tre grava dokumento kostis nin nur dudek kronojn, por ke la senfeligisto
 
 liveru la kadavron al ni. Mi konjektas, ke ni faris ion punindan, sed ni ne havas tiurilatajn spertojn.
 
@@ -6907,9 +6637,7 @@ Vaôek ne perdu la regon super la rabia besto, kiu krome
 
 estis vundita. Sed la mortvundita Vaôek havis ankoraŭ
 
-tiom da forto por forigi ĉiujn postsignojn de sia eksperimento. Nur poste verŝajne ekatakegis lin ambaŭ hun-
-
-doj, kiam li estis malfortigita pro sangoperdo kaj ne kapablis plu defendi sin. Nur la kadavro de unu hundo
+tiom da forto por forigi ĉiujn postsignojn de sia eksperimento. Nur poste verŝajne ekatakegis lin ambaŭ hundoj, kiam li estis malfortigita pro sangoperdo kaj ne kapablis plu defendi sin. Nur la kadavro de unu hundo
 
 estas en niaj manoj. Vaôek estis tute disŝiregita, tiel ke
 
@@ -6918,17 +6646,13 @@ dum la sekcado oni trovis nenion. Tamen docento ŝafaĝík havas kelkajn supozoj
 partopreni la sekcadon.
 
 
-Hodiaŭ posttagmeze ni daŭrigos la esplorojn. Ni posedas treege valoran gvidilon: kelkajn notojn fluge skri-
-
-bitajn de Vaôek sur kovrilo de ia publikaĵo dum ia eksperimento ĉe docento ŝafaĝík. Vaôek forgesis forigi ilin:
+Hodiaŭ posttagmeze ni daŭrigos la esplorojn. Ni posedas treege valoran gvidilon: kelkajn notojn fluge skribitajn de Vaôek sur kovrilo de ia publikaĵo dum ia eksperimento ĉe docento ŝafaĝík. Vaôek forgesis forigi ilin:
 
 por ni ili povas esti gvidlumo.”
 
 ”Mi ne komprenas sufiĉe bone. Kion do celis Vaôek?”
 
-”Pramalnovan klopodon de la tuta homaro: malproksimigi morton. Li iris sian vojon, sed apogante sin je re-
-
-zultoj de sciencaj esploroj kaj studoj de personoj, kiujn
+”Pramalnovan klopodon de la tuta homaro: malproksimigi morton. Li iris sian vojon, sed apogante sin je rezultoj de sciencaj esploroj kaj studoj de personoj, kiujn
 
 vi certe konas. ĉu vi ne rememoras pri eksperimentoj de
 
@@ -6958,9 +6682,7 @@ serĉis en la menciitaj eksperimentoj de Steinach, estas
 
 tute forigita de rezultoj de pliaj esploroj.
 
-Vi ne atentis eble gazetan sciigon, ke profesoro Wilhelm en Santiago en ĉilio pruvis, ke per plijuniga ope-
-
-racio plimultiĝis la ruĝaj sangoglobetoj t. n. eritrociloj.
+Vi ne atentis eble gazetan sciigon, ke profesoro Wilhelm en Santiago en ĉilio pruvis, ke per plijuniga operacio plimultiĝis la ruĝaj sangoglobetoj t. n. eritrociloj.
 
 
 Samtempe estis ege plibonigita la stato de nervĉeloj. El
@@ -6999,9 +6721,7 @@ En diversaj korpopartoj maljuniĝas, tio estas plidensiĝas, diversaj substancoj
 
 partoj. Sed ĉi tiun maldensiĝon sekvas pli granda densiĝo.
 
-Ne estis senbazaj la avertoj, ke la plijunigaj eksperimentoj de Steinach kaj Voronov rezultigos rapidan ka-
-
-dukiĝon.
+Ne estis senbazaj la avertoj, ke la plijunigaj eksperimentoj de Steinach kaj Voronov rezultigos rapidan kadukiĝon.
 
 Laŭ profesoro N. estas nun tasko de la scienco pruvi,
 
@@ -7023,9 +6743,7 @@ Tio signifus: La vivaj substancoj portas en si la tendencon je absoluta kvieto.
 
 Pri ĉi tiu limo inter la vivo kaj morto laboris Polavskë.
 
-Ôafaĝík apogante sin nun je la rezultoj de la agado de Polavskë en Koôíĝe ne hezitas deklari, ke Vaôek treege an-
-
-taŭis nin; li atingis tion, kion eble ni ne atingos eĉ post
+Ôafaĝík apogante sin nun je la rezultoj de la agado de Polavskë en Koôíĝe ne hezitas deklari, ke Vaôek treege antaŭis nin; li atingis tion, kion eble ni ne atingos eĉ post
 
 jaroj.
 
@@ -7041,9 +6759,7 @@ tagmanĝos kun mi. Rigardu la horloĝon, vi havas sufiĉe
 
 da tempo, vi diris, ĝis la dua.”
 
-Ili tagmanĝis amike babilante kaj, kiam Kovaĝík adiaŭis, ŝi petis lin manglatigante la refaldaĵojn de lia surtu-
-
-to:
+Ili tagmanĝis amike babilante kaj, kiam Kovaĝík adiaŭis, ŝi petis lin manglatigante la refaldaĵojn de lia surtuto:
 
 ”Dum la lastaj tagoj estas iel strange al mi, ĉiam mi
 
@@ -7080,9 +6796,7 @@ en koverto:
 
 venis hejmen ebria, la unuan fojon dum mia edzeco.
 
-Post via doktorigo dediĉu iom da tempo al mi, mi atendos ĉe la telefonĉelo apud la ’Stavovské’ (Nobela) teat-
-
-ro.”
+Post via doktorigo dediĉu iom da tempo al mi, mi atendos ĉe la telefonĉelo apud la ’Stavovské’ (Nobela) teatro.”
 
 
 Sed antaŭ la doktorigo li vane ĉirkaŭrigardis, ĉu li povos bonvenigi Mílan; eble ŝi malfruis.
@@ -7128,9 +6842,7 @@ la leĝo. La somertaga varmego eltiradis el la premegita
 
 homamaso parfumojn kaj odorojn de ĉiuj nuancoj kaj
 
-prezoj, odorojn de legomvendistinoj same kiel parfumojn Coty, Houbigant ktp.; estis virinoj kaj denove pre-
-
-cipe virinoj, kiuj antaŭ duonhoro batserĉis kaj premokupis la lokojn.
+prezoj, odorojn de legomvendistinoj same kiel parfumojn Coty, Houbigant ktp.; estis virinoj kaj denove precipe virinoj, kiuj antaŭ duonhoro batserĉis kaj premokupis la lokojn.
 
 La ĵurnalista benko estis plene okupita kaj ĉirkaŭ ĝi
 
@@ -7189,14 +6901,9 @@ Hora & Ko., estas akuzata pro insida murdo efektivigita je sia kompaniano Karlo 
 
 akuzo — pro malhonestaj kialoj.
 
-La akuzo vaste priskribis la murdmanieron. Hora starigis ŝtupetaron el la ĝardeno al la fenestro de la dormo-
+La akuzo vaste priskribis la murdmanieron. Hora starigis ŝtupetaron el la ĝardeno al la fenestro de la dormoĉambro de Horálek kaj trapafinte du fenestrovitrojn li
 
-
-ĉambro de Horálek kaj trapafinte du fenestrovitrojn li
-
-inside mortpafis sian kompanianon Horálek per du pafoj en la bruston, el kiuj unu trafis la koron. Post la mur-
-
-do li mem akuzis sin ĉe la komisarejo en Koôíĝe.
+inside mortpafis sian kompanianon Horálek per du pafoj en la bruston, el kiuj unu trafis la koron. Post la murdo li mem akuzis sin ĉe la komisarejo en Koôíĝe.
 
 Kiel motivon la akuzo indikis klopodon de la akuzito,
 
@@ -7214,9 +6921,7 @@ ja rifuzia eĉ kiun ajn klarigon.
 
 Fine estis priskribita provo de sinmortigo farita de la
 
-akuzito, kiam li eksciis pri la morto de sinjorino Horálková. Dum sia demandesploro li salte alpaŝis la fenest-
-
-ron kaj, frakasinte per la mano la fenestran vitron, li
+akuzito, kiam li eksciis pri la morto de sinjorino Horálková. Dum sia demandesploro li salte alpaŝis la fenestron kaj, frakasinte per la mano la fenestran vitron, li
 
 volis malsuprensalti tra la fenestro, kio tamen estis malebligita de la ĉeestintoj.
 
@@ -7239,9 +6944,7 @@ la efektivigo de la juĝata ago, Hora turnis sin al la asizanoj:
 
 La emocio ne nur en la publiko, sed ankaŭ en la benkoj de asizanoj pligrandiĝis, kiam Hora ne respondis la
 
-ceterajn demandojn. Al la prezidanto ne estis disponebla alia vojo, ol komenci demandesploron de la atestan-
-
-toj.
+ceterajn demandojn. Al la prezidanto ne estis disponebla alia vojo, ol komenci demandesploron de la atestantoj.
 
 La prokuristo Boroviâka klarigis unue la rilaton de la
 
@@ -7319,9 +7022,7 @@ mano, kvazaŭ ŝi devus fali.
 
 ”Ni invitis vin ĉi tien, por ke vi diru al ni pri iu miskompreno, kiu okazis posttagmeze unu tagon antaŭ tiu
 
-abomena nokto. Jam ĉe la polico vi diris siatempe multon, mi havas tion notita ĉi tie, sed pro ordo mi deman-
-
-das vin ankoraŭfoje. Tiam venis al vi posttagmeze sinjoro Hora, jen ĉi tiu sinjoro. ĉu vi konas lin?”
+abomena nokto. Jam ĉe la polico vi diris siatempe multon, mi havas tion notita ĉi tie, sed pro ordo mi demandas vin ankoraŭfoje. Tiam venis al vi posttagmeze sinjoro Hora, jen ĉi tiu sinjoro. ĉu vi konas lin?”
 
 ”Jes, mi petas.”
 
@@ -7447,9 +7148,7 @@ La aŭskultantaro ekzumis.
 
 ”Jes. ŝi kombis iom la hararon kaj poste mi helpis ŝin
 
-surmeti la veston. ŝi surmetis la ruĝetan, tian mallongan, kiu estis jen sur la brusto kaj sur la dorso dekolti-
-
-ta. ŝi diris al mi: ’Hodiaŭ mi devas esti bela.’ Longan
+surmeti la veston. ŝi surmetis la ruĝetan, tian mallongan, kiu estis jen sur la brusto kaj sur la dorso dekoltita. ŝi diris al mi: ’Hodiaŭ mi devas esti bela.’ Longan
 
 
 tempon ŝi staris antaŭ la spegulo kaj rigardis sin. Dum
@@ -7503,9 +7202,7 @@ por venigi kuraciston per telefono. La loĝantoj de Klikovka sciigis per telefon
 
 Hora.”
 
-”Bone, ni demandos ŝin pri tio. Atestantino, via demandesploro estas finita, tamen restu ĉi tie por la oka-
-
-zo, ke ni bezonos vin ankoraŭ.”
+”Bone, ni demandos ŝin pri tio. Atestantino, via demandesploro estas finita, tamen restu ĉi tie por la okazo, ke ni bezonos vin ankoraŭ.”
 
 Poste estis demandata Boòena Beránková, la kuiristino de Horálek. ŝi konfirmis la deklarojn de Bartoôková.
 
@@ -7593,9 +7290,7 @@ grava por klarigi la hodiaŭan problemon. ĉu eble okazis kelkfoje disputoj inte
 
 Horálek klopodis plenumi ĉiujn dezirojn de sia edzino.”
 
-”Unu atestanto antaŭ vi menciis, kiajn grandajn ŝuldojn havis Horálek. ĉu ĉi tiuj ŝuldoj, sumiĝantaj je du-
-
-cent mil kronoj, rezultis el la hejma mastrumo, aŭ ĉu
+”Unu atestanto antaŭ vi menciis, kiajn grandajn ŝuldojn havis Horálek. ĉu ĉi tiuj ŝuldoj, sumiĝantaj je ducent mil kronoj, rezultis el la hejma mastrumo, aŭ ĉu
 
 eble tio estis privataj elspezoj de sinjoro Horálek? Temas
 
@@ -7718,9 +7413,7 @@ pruvos certe vian aserton.”
 
 ”Se mi klarigu la agadon de sinjoro Hora, mi devas
 
-reiri al la tempo antaŭ la edziniĝo de sinjorino Horálková. Personoj, kiuj estis proksimaj al sinjorino Horál-
-
-ková, certe scias ankoraŭ, ke antaŭ pli ol unu jaro ŝi estis fianĉino de sinjoro Hora. Li estas kulpa, ke ne efek-
+reiri al la tempo antaŭ la edziniĝo de sinjorino Horálková. Personoj, kiuj estis proksimaj al sinjorino Horálková, certe scias ankoraŭ, ke antaŭ pli ol unu jaro ŝi estis fianĉino de sinjoro Hora. Li estas kulpa, ke ne efek-
 
 tiviĝis la edziĝo. Inside sinjoro Hora poste sukcesis subŝovi sinjoron Horálek kiel novan svatanton, kiu ankaŭ —
 
@@ -7751,9 +7444,7 @@ honoron de sia edzo antaŭ la publiko kaj oferis sin
 
 mem.”
 
-La emocio, kiun rezultigis ĉi tiuj vortoj, estis tuj ĉesigita, kiam Hora leviĝinte de la benko de akuzitoj per kel-
-
-ke da paŝoj alproksimiĝis al Kovaĝík. Starante kontraŭ
+La emocio, kiun rezultigis ĉi tiuj vortoj, estis tuj ĉesigita, kiam Hora leviĝinte de la benko de akuzitoj per kelke da paŝoj alproksimiĝis al Kovaĝík. Starante kontraŭ
 
 Kovaĝík li alparolis lin emocie:
 
@@ -7771,10 +7462,7 @@ financa ruinigo vi devigadis lian edzinon, ke ŝi — kontraŭ sia tuta personec
 
 nun diras vi, kiu eluzis trompan manipulacion de Horá-
 
-lek kun fremdaj valorpaperoj por — dum Horálek forvojaĝis laŭ via ordono pro negocaj aferoj — devigi sinjori-
-
-
-non Horálková per minaco, ke vi denuncos ŝian edzon,
+lek kun fremdaj valorpaperoj por — dum Horálek forvojaĝis laŭ via ordono pro negocaj aferoj — devigi sinjorinon Horálková per minaco, ke vi denuncos ŝian edzon,
 
 ke ŝi denove plenumu vian deziraĉon.”
 
@@ -7786,9 +7474,7 @@ Post ĉi tiuj vortoj diris Hora emocie, sed klare:
 
 ”Horálek mortpafis sin mem.”
 
-La silento estis rompita simile, kiel la glacio en printempo per elbordiĝanta akvo. Vane la prezidanto admo-
-
-negis al silento, lia voĉo ne estis aŭdebla kaj restis al li
+La silento estis rompita simile, kiel la glacio en printempo per elbordiĝanta akvo. Vane la prezidanto admonegis al silento, lia voĉo ne estis aŭdebla kaj restis al li
 
 neniu alia rimedo, ol interrompi la kunsidon dum dek
 
@@ -7893,17 +7579,13 @@ atestantoj, via pistolo, kiun vi mem transdonis kaj el kiu
 
 estis elpafitaj du pafoj; kugloj trovitaj en la korpo de la
 
-murdito kongruas kun tiuj, kiuj estis trovitaj en via pistolo, kaj la atestantoj priskribas tute konforme viajn ri-
-
-latojn al sinjorino Horálková. ĉu vi ne preferus tamen
+murdito kongruas kun tiuj, kiuj estis trovitaj en via pistolo, kaj la atestantoj priskribas tute konforme viajn rilatojn al sinjorino Horálková. ĉu vi ne preferus tamen
 
 diri la veron al ni?”
 
 ”Mi dirus, sed vi ne kredos min.”
 
-”Kia naiva parolo. Sinjoro doktoro, mi finos provizore vian demandesploron, sed restu afable ĉi tie. Akuzi-
-
-to, diru al ni ĉion, kiel tio okazis; ni ŝatus scii ankaŭ la
+”Kia naiva parolo. Sinjoro doktoro, mi finos provizore vian demandesploron, sed restu afable ĉi tie. Akuzito, diru al ni ĉion, kiel tio okazis; ni ŝatus scii ankaŭ la
 
 
 motivojn de via ago, eble, ke vi diros ion, kio mildigas
@@ -7922,9 +7604,7 @@ vin, vi estus nenion rakontontaj al mi, mi demandis vin
 
 pri nenio.”
 
-”Trankviligu vin per tio, ke vi diros la veron. Se vi diros mildigantajn cirkonstancojn, la asiza tribunalo kon-
-
-sideros ilin.”
+”Trankviligu vin per tio, ke vi diros la veron. Se vi diros mildigantajn cirkonstancojn, la asiza tribunalo konsideros ilin.”
 
 ”Mi petas nur, ke estu ebligite al mi finparoli ĉion,
 
@@ -7973,9 +7653,7 @@ estas kulpigita, ke vi mortpafis lin. ĉu vi volas diri al ni, ke lia edzino est
 
 estas Horálek.”
 
-”La lastan fojon mi admonas al silento kaj invitas sinjoron inspektiston, kiu staras ĉe la dua pordo, ke li el-
-
-konduku la sinjorinon, kiu ridis. Temas pri la sinjorino
+”La lastan fojon mi admonas al silento kaj invitas sinjoron inspektiston, kiu staras ĉe la dua pordo, ke li elkonduku la sinjorinon, kiu ridis. Temas pri la sinjorino
 
 en ruĝa, silka ĉapelo.”
 
@@ -8009,17 +7687,13 @@ Kiam Horálek revenis el Vieno kaj trovis sian edzinon
 
 grave malsana, li petis sinjoron doktoron, ke li restu ĉe
 
-ŝi ankoraŭ plu. Post kelke da tagoj malvarmiĝis la amikaj rilatoj de la geedzoj al sinjoro doktoro, pli ĝuste di-
-
-rite la rilato de la edzo; ĉu ne, sinjoro doktoro?
+ŝi ankoraŭ plu. Post kelke da tagoj malvarmiĝis la amikaj rilatoj de la geedzoj al sinjoro doktoro, pli ĝuste dirite la rilato de la edzo; ĉu ne, sinjoro doktoro?
 
 La edzino de Horálek en ia ekdeziro pri sincereco
 
 konfesis ion al sia edzo, mallonge dirite, ke ŝi ne estis en
 
-la teatro, kiel estis menciite en la gazetoj, sed ke ŝi promenis kun sinjoro doktoro Kovaĝík. Sinjoro doktoro ra-
-
-kontis tion jam ĉi tie.
+la teatro, kiel estis menciite en la gazetoj, sed ke ŝi promenis kun sinjoro doktoro Kovaĝík. Sinjoro doktoro rakontis tion jam ĉi tie.
 
 Li aludis nur, sed ne rakontis ĝis la fino, kio okazis
 
@@ -8027,10 +7701,7 @@ dum tiu malfrua vespero aŭ pli ĝuste dirite dum la nokto.
 
 Ambaŭ ili fariĝis atestantoj de eksperimento farita de
 
-Polavskë por redoni vivon al laboristo, mortigita pro akcidento dum domkonstruo. Ili observis Polavskën rigar-
-
-
-dante trans la tombejan muron. Sinjoro doktoro forkondukis mian edzinon en kampon kaj li mem iris reen al la
+Polavskë por redoni vivon al laboristo, mortigita pro akcidento dum domkonstruo. Ili observis Polavskën rigardante trans la tombejan muron. Sinjoro doktoro forkondukis mian edzinon en kampon kaj li mem iris reen al la
 
 tombejo. Timeman virinon li lasis sola en kampo kaj,
 
@@ -8062,9 +7733,7 @@ ambaŭ, kio estas komprenebla, ĉar Hora estis eĉ arestita
 
 pro suspekto de ia partopreno.
 
-Mi devas mencii, ke ĝuste laŭ instigo de sinjoro doktoro Kovaĝík estis organizita ia observa deĵoro koncer-
-
-ne Polavskë kaj ke ni alternis gardante lin.
+Mi devas mencii, ke ĝuste laŭ instigo de sinjoro doktoro Kovaĝík estis organizita ia observa deĵoro koncerne Polavskë kaj ke ni alternis gardante lin.
 
 Koncerne ĉiujn menciitajn aferojn mi apogas min je
 
@@ -8082,9 +7751,7 @@ Rekte ili ekatakis Polavskën, ke ili konas lian agadon
 
 en Koôíĝe kaj denuncos lin.
 
-Komence Polavskë estis konsternita, sed laŭ niaj demandoj li konkludis baldaŭ, ke liaj eksperimentoj inte-
-
-resas nin pli multe, ol ke ni volus denunci lin ĉe la aŭtoritatoj. Li petis, ke ni lasu al li ankoraŭ kelke da tagoj
+Komence Polavskë estis konsternita, sed laŭ niaj demandoj li konkludis baldaŭ, ke liaj eksperimentoj interesas nin pli multe, ol ke ni volus denunci lin ĉe la aŭtoritatoj. Li petis, ke ni lasu al li ankoraŭ kelke da tagoj
 
 por eksperimentoj, kiuj neniel koncernos homajn kadavrojn, ĉar por ĉi tiu lasta eksperimento, kiun li ŝatus
 
@@ -8094,9 +7761,7 @@ Lerte li vekis nian scivolon farinte kelkajn aludojn pri
 
 la nova eksperimento, ke Hora tuj volis konsenti prokraston.
 
-Polavskë estis tre inteligenta homo, en la scienco kuraĝulo, tamen homo de bona kerno. Vidante, ke lia se-
-
-kreto estas malkaŝita, li ne hezitis klarigi al ni multajn el siaj eksperimentoj kaj simple dirite li fiere rakontis al ni
+Polavskë estis tre inteligenta homo, en la scienco kuraĝulo, tamen homo de bona kerno. Vidante, ke lia sekreto estas malkaŝita, li ne hezitis klarigi al ni multajn el siaj eksperimentoj kaj simple dirite li fiere rakontis al ni
 
 pri rezultoj de siaj sciencaj esploroj.
 
@@ -8135,13 +7800,9 @@ Polavskë uzis hundojn por siaj eksperimentoj. Li dungigis sin en tombejo por eb
 
 sukcesis efektivigi kelkajn, al la publiko estas konataj
 
-nur du: revivigo de la junulino fine de aprilo kaj revivigo de la laboristo, kiu poste estis mortpafita, kiam li, ha-
+nur du: revivigo de la junulino fine de aprilo kaj revivigo de la laboristo, kiu poste estis mortpafita, kiam li, havante en si la vivon de hundo, alkuris budon, al kiu la
 
-vante en si la vivon de hundo, alkuris budon, al kiu la
-
-koncerna hundo estis kutimiĝinta. Per tio estas klarigita la bojado kaj ululado kaj la stranga konduto de la re-
-
-vivigita laboristo.
+koncerna hundo estis kutimiĝinta. Per tio estas klarigita la bojado kaj ululado kaj la stranga konduto de la revivigita laboristo.
 
 La lasta eksperimento de Polavskë estis klarigonta, ĉu
 
@@ -8238,15 +7899,11 @@ Miskomprenoj, kiuj limis kelkfoje kun sensencaĵoj,
 
 estis klarigataj kompreneble per influo de vino, ĉar ni
 
-kuraĝis elprovi nian ŝanĝon nur tie, kie ne estas konsiderata ĉiu vorto, sed ĝia mona fundo. Ni renkontis kel-
-
-kajn konatojn kaj mi, vokita de sinjorino bone konata en
+kuraĝis elprovi nian ŝanĝon nur tie, kie ne estas konsiderata ĉiu vorto, sed ĝia mona fundo. Ni renkontis kelkajn konatojn kaj mi, vokita de sinjorino bone konata en
 
 certa ĉi tiea societo, estis eĉ honorita de konfido, transpreni iajn fakturojn de ŝia kudristino. Mi certigis ŝin, ke
 
-temas pri eraro kaj petis ŝin, ke venontan tagon ŝi sendu al mi neniujn fakturojn. Nur kiam ŝi diris al mi kel-
-
-ke da neatenditaj vortoj, kiujn mi ne intencis akcepti je
+temas pri eraro kaj petis ŝin, ke venontan tagon ŝi sendu al mi neniujn fakturojn. Nur kiam ŝi diris al mi kelke da neatenditaj vortoj, kiujn mi ne intencis akcepti je
 
 konto de Hora, mi revenis al Hora kaj tiu insultis min. Li
 
@@ -8270,9 +7927,7 @@ Hora. Ni entreprenis ja en Motol jam kelke de provoj kaj
 
 kiel Polavskë antaŭvidis, la manskribo — estante nur
 
-formo de esprimo de la vivo — ne estis transplantita same, kiel la memoro, malamo kaj, kion mi speciale akcen-
-
-tas, same kiel animstato, kiun oni nomas inklino, simpatio.
+formo de esprimo de la vivo — ne estis transplantita same, kiel la memoro, malamo kaj, kion mi speciale akcentas, same kiel animstato, kiun oni nomas inklino, simpatio.
 
 
 Certe vi havas ĉi tie ion, kion skribis Hora en la antaŭa
@@ -8395,9 +8050,7 @@ Hora kaj male mi atentigis lin, ke por Horálek li trinkas
 
 iom tro rapide kaj tro multe.
 
-En sia kuraĝo li proponis al mi konvinki min, kompreneble je mia konto, kiel li diris. Tion mi komprene-
-
-ble ne permesis, male mi minacis, ke tuj mi forlasos lin.
+En sia kuraĝo li proponis al mi konvinki min, kompreneble je mia konto, kiel li diris. Tion mi kompreneble ne permesis, male mi minacis, ke tuj mi forlasos lin.
 
 Sed li mokridis min, ke tiel mi nepre perdus la veton.
 
@@ -8410,15 +8063,11 @@ menciitan junan sinjorinon kaj supozis, ke mi opinias lin
 
 babilaĉulo, kiurilate li estis prava.
 
-Fine por ne inciti lin ankoraŭ pli multe kaj male ĝojatendante — kial mi neu tion — ke je lia konto mi rice-
-
-vos kelke da kapofrapoj, mi faris, kiel li konsilis al mi.
+Fine por ne inciti lin ankoraŭ pli multe kaj male ĝojatendante — kial mi neu tion — ke je lia konto mi ricevos kelke da kapofrapoj, mi faris, kiel li konsilis al mi.
 
 Kiam venis la menciita sinjorino, je mia plej granda
 
-surprizo ŝi ne donis kapofrapon al mi, male laŭ ŝia konduto mi ekkonis, ke ŝi ne renkontiĝas kun Hora la unu-
-
-an fojon, ĉar ŝi supozis kompreneble, ke mi estas Hora.
+surprizo ŝi ne donis kapofrapon al mi, male laŭ ŝia konduto mi ekkonis, ke ŝi ne renkontiĝas kun Hora la unuan fojon, ĉar ŝi supozis kompreneble, ke mi estas Hora.
 
 ŝi traktis min kvazaŭ malgranda knabineto maljunan
 
@@ -8434,9 +8083,7 @@ kion mi konsideras grava por klarigi mian pli postan
 
 konduton.
 
-Mi certigis ŝin ĝentile, sed malvarme, ke ploro ne helpos ŝin. ŝi volis esti trudema kaj tiam okazis io neaten-
-
-dita:
+Mi certigis ŝin ĝentile, sed malvarme, ke ploro ne helpos ŝin. ŝi volis esti trudema kaj tiam okazis io neatendita:
 
 Kvankam mi iris al la menciita kunveno plena de abomeno kaj malŝato, mi rimarkis je mia surprizo, ke miaj
 
@@ -8471,9 +8118,7 @@ mi ne kapablas formeti la manojn; emociita mi frotis
 
 mian frunton.
 
-Kaj tiam subite eknaŭzis min ĉi tiu frunto. Mi fortiregis la manon, la saman manon, kiu antaŭ nelonge naŭ-
-
-zis min.
+Kaj tiam subite eknaŭzis min ĉi tiu frunto. Mi fortiregis la manon, la saman manon, kiu antaŭ nelonge naŭzis min.
 
 Tiel iom post iom tute konfuziĝinta, mi staris senkonsila pro abomeno koncerne ĉiun parton de mia nova
 
@@ -8557,9 +8202,7 @@ Hora misuzos mian korpon. Mi demandis kelneron, sed
 
 ĉi tiu klarigis al mi mian eraron. Hora foriris, sed en
 
-mian orelon li flustris, ke li kunprenis junulinon. Ili forveturis per aŭtomobilo, kiun Hora mendis dum mia for-
-
-esto. Bedaŭrinde li ne sciis la numeron, sed eble la pordisto scios, kien ili forveturis.
+mian orelon li flustris, ke li kunprenis junulinon. Ili forveturis per aŭtomobilo, kiun Hora mendis dum mia foresto. Bedaŭrinde li ne sciis la numeron, sed eble la pordisto scios, kien ili forveturis.
 
 La pordisto palpebrumaĉis kaj diskrete li sciigis al mi
 
@@ -8691,9 +8334,7 @@ prezentontaj nin jam je la oka en Motol, kie Vaôek atendis nin.
 
 Tuj kiam Hora eliris, mi aliĝis.
 
-Li vort-atakis min: ’ĉu vi ne povis razi vin? Vi malhonorigas min. ĉu vi ne alkutimiĝis ŝanĝi matene la ves-
-
-ton? ĉu vi opinias, ke mi toleros, ke vi malhonorigu min
+Li vort-atakis min: ’ĉu vi ne povis razi vin? Vi malhonorigas min. ĉu vi ne alkutimiĝis ŝanĝi matene la veston? ĉu vi opinias, ke mi toleros, ke vi malhonorigu min
 
 en tiel detruita vesto?’
 
@@ -8832,9 +8473,7 @@ Li deziris prilabori la saman materialon.
 
 Ankaŭ tiun vesperon Hora kondutis prudente, sed
 
-nur ĉar mi observis lin ĉiam kaj eĉ por momento ne foriris de li. Li faris ĉion eblan por forkuri, ja li plendis eĉ pri miaj bonaj kaj konservitaj vivofortoj; sed nenio helpis lin. Mi kondukis lin en mian hejmon kaj, mi konfe-
-
-sas, mi mem ne kapablis ekdormi.
+nur ĉar mi observis lin ĉiam kaj eĉ por momento ne foriris de li. Li faris ĉion eblan por forkuri, ja li plendis eĉ pri miaj bonaj kaj konservitaj vivofortoj; sed nenio helpis lin. Mi kondukis lin en mian hejmon kaj, mi konfesas, mi mem ne kapablis ekdormi.
 
 Mi rememoris pri kelkio kaj timis pri mia edzino. ŝi
 
@@ -8844,9 +8483,7 @@ gaja. Mallonge, dum la tuta nokto mi ne fermis eĉ okulon.
 
 Matene mi eliris kiel unua, estis belega tago, do mi
 
-promenis. Fine eliris ankaŭ Hora kaj mi instigis lin rapidi, por ke ni denove ne venu tro malfrue. Kiam ni prok-
-
-simiĝis al la brikfarejo, ni ekvidis malsupre aron da homoj, maldekstre de la barejo, en kiu staris la budo de
+promenis. Fine eliris ankaŭ Hora kaj mi instigis lin rapidi, por ke ni denove ne venu tro malfrue. Kiam ni proksimiĝis al la brikfarejo, ni ekvidis malsupre aron da homoj, maldekstre de la barejo, en kiu staris la budo de
 
 Polavskë. Mi ekpensis: Kio okazis tie? Ni plirapidigis
 
@@ -8895,9 +8532,7 @@ trankviliĝi. Neniu ĝenis min, oni permesis al neniu eniri
 
 mian ĉambron, mi havis do necesan trankvilon. Hora
 
-posttagmeze ne montriĝis plu kaj proksimume je la kvina li telefonis, ke li volas diri ion al mi, ke mi venu hej-
-
-men, proksimume je la sepa vespere.
+posttagmeze ne montriĝis plu kaj proksimume je la kvina li telefonis, ke li volas diri ion al mi, ke mi venu hejmen, proksimume je la sepa vespere.
 
 Mi estis konsternita kaj eĉ scivola mi ne estis, kion li
 
@@ -8922,9 +8557,7 @@ do en danĝero.
 
 La afero estas stranga kaj mi timas, ke vi ne komprenas min. Ni iradis ja kun mia edzino tre ofte danci, ni
 
-vizitis societojn kaj mi ne estis ĵaluza. Nun kvazaŭ freneze mi amis mian edzinon, mi sopiris ŝin, mi volis po-
-
-sedi ŝin. Mi meditis, kiel mi kondutus nun al ŝi, kiel mi
+vizitis societojn kaj mi ne estis ĵaluza. Nun kvazaŭ freneze mi amis mian edzinon, mi sopiris ŝin, mi volis posedi ŝin. Mi meditis, kiel mi kondutus nun al ŝi, kiel mi
 
 estimus ĉiun momenton de ŝia ĉeesto. Mi sopiris tiel freneze mian edzinon, kiu — se mi rigardis miajn fremdajn
 
@@ -8936,9 +8569,7 @@ Mi fuĝis hejmen, sed la hejmo ne apartenis plu al mi,
 
 mi estis eksigita el ĝi kaj ne sciis por kiom longe.
 
-Je tagmezo venis la polico al mi. Kiel mi eksciis pli poste, sendis ĝin al mi mia edzino kaj sinjoro doktoro Ko-
-
-vaĝík; fine tio ne estas tiel grava. Oni demandis min, kie
+Je tagmezo venis la polico al mi. Kiel mi eksciis pli poste, sendis ĝin al mi mia edzino kaj sinjoro doktoro Kovaĝík; fine tio ne estas tiel grava. Oni demandis min, kie
 
 mi aĉetis la hundojn, kiujn mi donacis al Polavskë. Kompreneble oni demandis min, kial mi donacis ilin al li.
 
@@ -9027,9 +8658,7 @@ Perdinte prudenton mi petis lin, ke li iru kun mi en la
 
 apudan ĉambron. Mi volis forigi lin iamaniere kaj supozis, ke tio estos facila afero. Fine tamen li plenumis mian
 
-ripetitan peton kaj akompanis min en la apudan ĉambron, kie mi proponis al li monon por vojaĝo eksterlan-
-
-den. Eble mi diris al li ’por studvojaĝo’, mi ne rememoras plu, mia kapo turniĝis. Sinjoro doktoro rifuzis.
+ripetitan peton kaj akompanis min en la apudan ĉambron, kie mi proponis al li monon por vojaĝo eksterlanden. Eble mi diris al li ’por studvojaĝo’, mi ne rememoras plu, mia kapo turniĝis. Sinjoro doktoro rifuzis.
 
 ŝanceliĝante mi eliris el mia propra domo kaj reakirinte iom da prudento mi telegrafis al Hora, ĉar mi sciis,
 
@@ -9054,9 +8683,7 @@ mi telegrafe revenigis lin.
 
 Male mi klarigis al li la gravecon de la situacio koncerne min, ke estos necese klarigi ion, ke mi ne toleros, ke
 
-li loĝu plu en mia domo, ke mi ne intencas ludi ian komedion en lia korpo. Mi diris al li tutan serion da malag-
-
-rablaĵoj. Klare mi esprimis, ke mi ne toleros, ke li vivu
+li loĝu plu en mia domo, ke mi ne intencas ludi ian komedion en lia korpo. Mi diris al li tutan serion da malagrablaĵoj. Klare mi esprimis, ke mi ne toleros, ke li vivu
 
 kun mia edzino kaj akiru ŝin sub la masko de mia korpo. Eble, ke mi kriis.
 
@@ -9081,9 +8708,7 @@ lin rekte.
 Li forlasis min atentigante, ke mi ne faru sensencaĵojn
 
 
-kaj klopodu alkutimiĝi al mia nova situacio, ke li ne forgesas min, ja eĉ pripensas, kiel fari mian situacion tole-
-
-rebla.
+kaj klopodu alkutimiĝi al mia nova situacio, ke li ne forgesas min, ja eĉ pripensas, kiel fari mian situacion tolerebla.
 
 Li aludis arogante, ke verŝajne li ne kapablos redoni
 
@@ -9093,9 +8718,7 @@ iajn antipatiojn kontraŭ mi. Li diris, ke ni devas trankvile
 
 atendi ian pluan intervenon, kiu eble venos.
 
-Li lasis min hejme kaj forveturis al Praha. Mi ne manĝis, mi ne havis apetiton. Mi meditis pri mia nova situa-
-
-cio kaj klopodis trovi ian elirejon.
+Li lasis min hejme kaj forveturis al Praha. Mi ne manĝis, mi ne havis apetiton. Mi meditis pri mia nova situacio kaj klopodis trovi ian elirejon.
 
 Mi ekpensis, ke ni povus likvidi la kompanion, ĉiu el
 
@@ -9197,9 +8820,7 @@ kiel mi povis tiel longe ne atenti ĝin. Okazas jam tiel.
 
 Kompreneble de post tiu momento mi estis tuj konvinkita, ke Hora estis en Vieno por havigi monon al si,
 
-respektive, ke li kaŝis sian havaĵon transportinte ĝin aliloken, por ke mi ne plu povu malhelpi lin kaj li estu ĉiu-
-
-flanken libera. Li kapablis legitimi sin per la necesaj dokumentoj, la subskribo estis la lia. Multon li havis certe
+respektive, ke li kaŝis sian havaĵon transportinte ĝin aliloken, por ke mi ne plu povu malhelpi lin kaj li estu ĉiuflanken libera. Li kapablis legitimi sin per la necesaj dokumentoj, la subskribo estis la lia. Multon li havis certe
 
 deponita ankaŭ en devizoj. Simple li faris ordon, por ke
 
@@ -9226,9 +8847,7 @@ aĵojn al si — kaj mi vidis kun teruro, ke li havigas al si
 
 vojaĝnecesaĵojn. Sur Pĝíkopy li postulis, ke mi ne malhelpu lin plu, ĉar ekzistas aferoj, kiujn mi ne bezonas
 
-vidi. Li aldonis, ke temas pri ia delikataĵo, pri iu sinjorino, kiel li diris. Mi protestis, ke li dubindigu mian no-
-
-mon per siaj dubindaj erotikaĵoj. Mi postulis, ke li atendu, ĝis li ree estos en sia korpo.
+vidi. Li aldonis, ke temas pri ia delikataĵo, pri iu sinjorino, kiel li diris. Mi protestis, ke li dubindigu mian nomon per siaj dubindaj erotikaĵoj. Mi postulis, ke li atendu, ĝis li ree estos en sia korpo.
 
 Li skuis la ŝultrojn: ’ĉu mi scias, kiel vi mastrumas
 
@@ -9306,9 +8925,7 @@ ili aĉetis tie silkan tolaĵon kaj aliajn virinajn necesaĵojn; senpove mi riga
 
 parvenua intimeco kaj kompreneble kvazaŭ li estus aĉetanta tiajn aĵojn jam kelkan fojon kun mia edzino.
 
-Li konsilis ŝin kliniĝinte familiare al ŝi kaj en unu momento ŝi eĉ frapis lin, ke li ne parolu tro multe. Mi ri-
-
-markis, kiel li rigardas en ŝian dekoltaĵon per rigardo de
+Li konsilis ŝin kliniĝinte familiare al ŝi kaj en unu momento ŝi eĉ frapis lin, ke li ne parolu tro multe. Mi rimarkis, kiel li rigardas en ŝian dekoltaĵon per rigardo de
 
 posedanto. Mi rimarkis, kiel li elektis por ŝi helverdan
 
@@ -9382,9 +8999,7 @@ malforta, nur tial verŝajne ŝi ne permesis al li dormi supre.
 
 Mi ekdormis poste sur kanapo estante tute elĉerpita.
 
-Estis dimanĉo. Bruego de aŭtomobilo vekis min; mi elkuris sur balkonon, sed ekvidis nur polvon post la aŭto-
-
-mobilo.
+Estis dimanĉo. Bruego de aŭtomobilo vekis min; mi elkuris sur balkonon, sed ekvidis nur polvon post la aŭtomobilo.
 
 Mi ne sciis, kien ili forveturis; la servistino ne sciis
 
@@ -9450,9 +9065,7 @@ Ili eliris el la manĝoĉambro, estingis la lumon kaj post
 
 nelonge eklumiĝis la dormoĉambro en la unua etaĝo.
 
-Mi alportis ŝtupetaron el la korto kaj ankoraŭ ĝustatempe mi estis suprenŝtupinta. Mia edzino ŝanĝis le ve-
-
-ston kaj li staris flanke apud la pordo. Tio estis ŝia kutimo; ŝi ne permesis al mi, ke mi ektuŝu ŝin, antaŭ ol ŝi
+Mi alportis ŝtupetaron el la korto kaj ankoraŭ ĝustatempe mi estis suprenŝtupinta. Mia edzino ŝanĝis le veston kaj li staris flanke apud la pordo. Tio estis ŝia kutimo; ŝi ne permesis al mi, ke mi ektuŝu ŝin, antaŭ ol ŝi
 
 estis fininta sian noktotualeton. Mi ekvidis piĵamon,
 

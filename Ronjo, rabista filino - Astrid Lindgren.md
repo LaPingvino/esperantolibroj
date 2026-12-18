@@ -978,9 +978,7 @@ kaj la rabistoj fartis malbone pro malsufiĉa ekzerciĝo. Ili fariĝis malkvieta
 
 en funelon, se vi ne povas amikiĝi.”
 
-Tiam ili silentis, kaj Loviso devigis ilin al utila laboro pri purigado de la kokinejo, la kaprinejo kaj la ŝafejo. Tiun laboron ili abomenis, sed neniu rajtis rifuzi, krom Kalva Petro kaj tiuj, kiuj momente gardostaris ĉe la Lupokaptilo kaj ĉe la Faŭ-
-
-ko de l’infero.
+Tiam ili silentis, kaj Loviso devigis ilin al utila laboro pri purigado de la kokinejo, la kaprinejo kaj la ŝafejo. Tiun laboron ili abomenis, sed neniu rajtis rifuzi, krom Kalva Petro kaj tiuj, kiuj momente gardostaris ĉe la Lupokaptilo kaj ĉe la Faŭko de l’infero.
 
 Ankaŭ Matiso faris sian plejeblon por doni okupon al la rabistoj. Li kunprenis ilin al alkoĉasado. Kun ĵetlancoj kaj arbalestoj ili iris en la aŭtunan arbaron kaj Kalva Petro ridetis kontente, kiam ili trenis hejmen kvar faligitajn viralkojn.
 
@@ -1238,10 +1236,7 @@ Kaj pri tio kulpis la neĝo. Ronjo sentis pli kaj pli da indigno pro ĝi, kaj la
 
 Kaj la mallaboremaj rabistoj sopiris la printempon, kiam la rabista vivo denove komenciĝos. La longan atendadon ili pasigis ŝovelante ĉiam pli da neĝo kaj farante skiojn kaj prizor-gante siajn armilojn kaj striglante siajn ĉevalojn kaj ludante per ĵetkuboj kaj dancante rabistajn dancojn kaj kantante rabistajn kantojn kiel ili ĉiam faris.
 
-Ronjo partoprenis en la kubĵetado kaj kantado kaj dancado kun ili, sed ŝi tre sopiris la printempon same kiel la rabistoj kaj sian arbaron en printempa vesto. Tiam ŝi finfine renkon-55
-
-
-tos Birkon, parolos kun li kaj ekscios, ĉu li vere volas esti ŝia frato, kiel li promesis en la blovanta neĝo.
+Ronjo partoprenis en la kubĵetado kaj kantado kaj dancado kun ili, sed ŝi tre sopiris la printempon same kiel la rabistoj kaj sian arbaron en printempa vesto. Tiam ŝi finfine renkontos Birkon, parolos kun li kaj ekscios, ĉu li vere volas esti ŝia frato, kiel li promesis en la blovanta neĝo.
 
 Sed la atendado estis malfacila kaj Ronjo abomenis esti en-fermita. ŝi fariĝis malkvieta kaj la tempo sentiĝis longa. Tial ŝi unu tagon malsupreniris en la subterajn kelajn volbejojn, kiujn ŝi ne vizitis de longa tempo. Malnovajn karcerojn ŝi ne ŝatis. Estis tie tuta vico de tiaj ĉeloj, elhakitaj el la roko. Kalva Petro ja asertis, ke neniu kaptito sidis tie de post tempo nememorebla, kiam potenculoj kaj reĝetoj regis la Matiskastelon, longe antaŭ ol ĝi fariĝis rabista kastelo. Sed kiam Ronjo eniris la mucidan malvarmon sub la volboj, ŝi tamen sentis, kvazaŭ en la muroj restas iom de la ĝemado kaj lamentado de la mortintaj kaptitoj, kaj ŝi sentis korpremon. Per sia kornlampo ŝi lumigis la kavernojn, kie la kompatindaj mizeruloj iam sidis sen ajna espero revidi la sunon. Dum momento ŝi staris senmova, funebrante pro la kruelaĵoj okazintaj en la Matiskastelo. Poste ŝi kun frosttremeto kuntiris la lupan pel-ton ĉirkaŭ ŝi kaj paŝis laŭ la subtera koridoro, kiu preter la karceroj pluiris sub la tuta kastelo. ĉi tie ŝi iam iris kun Kalva Petro. Li montris al ŝi, kion faris la fulmotondro tiun nokton, kiam ŝi naskiĝis. i ne nur fendis la Faŭkon de l’infero.
 
@@ -1525,9 +1520,7 @@ En la vespero Loviso regalis per kokina supo por repaciĝi kun siaj rabistoj. Il
 Sed kiam la potenca odoro de la kokinsupo ŝvebis super la tablo, la rabistoj ĉesis paŭti. Kaj tuj post la manĝo ili kantis kaj dancis laŭ sia kutimo, nur iom malpli verve ol ordinare. Precipe Knoto kaj Klipeto detenis sin de ĉiuj altegaj saltoj.
 
 
-Kaj fine venis la printempo kiel krio de ĝojo super la arbaroj ĉirkaŭ la Matiskastelo. Degelis la neĝo. i torentis laŭ ĉiuj montdeklivoj kaj fluis en la riveron. Kaj la rivero muĝis kaj ŝaŭmis kaj kantis per ĉiuj siaj torentoj kaj kaskadoj sovaĝan printempan kanton sen fino. Ronjo aŭdis ĝin dum la tuta tago kaj eĉ en la noktaj sonĝoj. Pasis la longa terura vintro. La Lupokaptilo estis senneĝa de longe. Tie nun fluis mu-
-
-ĝanta rivereto kaj la akvo plaŭdis ĉirkaŭ la ĉevalaj hufoj, kiam Matiso kaj liaj rabistoj en frua mateno rajdis tra la mallarĝa pasejo. Rajdante ili kantis kaj fajfis, hej! nun finfine rekomenciĝos la glora rabista vivo!
+Kaj fine venis la printempo kiel krio de ĝojo super la arbaroj ĉirkaŭ la Matiskastelo. Degelis la neĝo. i torentis laŭ ĉiuj montdeklivoj kaj fluis en la riveron. Kaj la rivero muĝis kaj ŝaŭmis kaj kantis per ĉiuj siaj torentoj kaj kaskadoj sovaĝan printempan kanton sen fino. Ronjo aŭdis ĝin dum la tuta tago kaj eĉ en la noktaj sonĝoj. Pasis la longa terura vintro. La Lupokaptilo estis senneĝa de longe. Tie nun fluis muĝanta rivereto kaj la akvo plaŭdis ĉirkaŭ la ĉevalaj hufoj, kiam Matiso kaj liaj rabistoj en frua mateno rajdis tra la mallarĝa pasejo. Rajdante ili kantis kaj fajfis, hej! nun finfine rekomenciĝos la glora rabista vivo!
 
 Kaj finfine Ronjo povis reveni al sia tiel sopirata arbaro.
 
@@ -1745,9 +1738,7 @@ Longe ŝi sidis tie kaj tenis lian manon. ŝi ne verŝis larmojn.
 Sed interne ŝi ploris tre malgaje.
 
 
-Sturko havis vundofebron dum tri tagoj. Li estis tre malsana kaj kußis senkonscia. Loviso konis multajn kuracme-
-
-todojn kaj prizorgis lin kiel patrino per siaj herboj kaj paku-moj, kaj je surprizo de ĉiuj li ellitiĝis la kvaran tagon, malforta en la kruroj, sed sufiĉe vigla. La sago estis trafinta koltende-non, kaj dum la resaniĝo ĝi pli kaj pli kuntiriĝis. Pro tio la kapo de Sturko iom kliniĝis, kio donis al li iom malgajan aspekton, sed tamen li estis same vigla kaj ŝercema kiel ĉiam.
+Sturko havis vundofebron dum tri tagoj. Li estis tre malsana kaj kußis senkonscia. Loviso konis multajn kuracmetodojn kaj prizorgis lin kiel patrino per siaj herboj kaj paku-moj, kaj je surprizo de ĉiuj li ellitiĝis la kvaran tagon, malforta en la kruroj, sed sufiĉe vigla. La sago estis trafinta koltende-non, kaj dum la resaniĝo ĝi pli kaj pli kuntiriĝis. Pro tio la kapo de Sturko iom kliniĝis, kio donis al li iom malgajan aspekton, sed tamen li estis same vigla kaj ŝercema kiel ĉiam.
 
 ĉiuj rabistoj ĝojis, ke li travivis, kaj se ili vokis lin ”tordkapu-lo,” kiam ili volis ion de li, tio estis nur ŝerco. Kaj Sturko ne fariĝis malĝoja.
 
@@ -2279,10 +2270,7 @@ Ronjo diris.
 
 ”Kie do?”
 
-”De la saniga fonto de Loviso. En la arbaro apud la Lupokaptilo. Hieraŭ ŝi sendis Sturkon tien por havigi sanigan ak-98
-
-
-von. Kalva Petro devas havi ĝin por sia stomako. Sed Sturko estis persekutata de kelkaj sovaĝaj harpioj kaj revenis hejmen sen sitelo. in Sturko devas rehavigi hodiaŭ, tion kontrolos Loviso, kredu min. Sed se mi rapidas, mi eble venos pli frue.”
+”De la saniga fonto de Loviso. En la arbaro apud la Lupokaptilo. Hieraŭ ŝi sendis Sturkon tien por havigi sanigan akvon. Kalva Petro devas havi ĝin por sia stomako. Sed Sturko estis persekutata de kelkaj sovaĝaj harpioj kaj revenis hejmen sen sitelo. in Sturko devas rehavigi hodiaŭ, tion kontrolos Loviso, kredu min. Sed se mi rapidas, mi eble venos pli frue.”
 
 Kaj ili ambaŭ rapidis. Per facilaj piedoj ili kuris la longan vojon tra la arbaro kaj havigis, kion ili deziris. Daŭris iom da tempo antaŭ ol ili revenis al sia groto, Ronjo kun sitelo, Birk kun sia arbalesto kaj aliaj aĵoj el la kaŝejo. Li starigis ĉion sur la platŝtonon antaŭ la groto por montri al Ronjo, kion li havas. Jen unu hakilo, unu akrigilo, malgranda kaserolo, fiŝkaptiloj, maŝkaptiloj por kapti arbarbirdojn, sagoj por la arbalesto, unu mallonga ĵetlanco, ĉio nur objektoj necesaj por tiu, kiu vivas en la arbaro.
 

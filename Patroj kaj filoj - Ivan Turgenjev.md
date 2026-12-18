@@ -15,9 +15,7 @@ Kazimierz Bein
 
 Nu, Petro? Vi vidas ankoraŭ nenion?” demandis la 20-an
 
-de majo de l’jaro 1859a viro ĉirkaŭ kvardekjara, en palto, kovrita de polvo kaj en pantalono el kvadratita ŝtofo, elirante sen ĉapo sur la malaltan peronon de gastejo ĉe la ŝo-
-
-seo N. La demandita servisto estis plenvanga junulo kun senkolora lanugo sur la mentono kaj kun malgrandaj senbrilaj
+de majo de l’jaro 1859a viro ĉirkaŭ kvardekjara, en palto, kovrita de polvo kaj en pantalono el kvadratita ŝtofo, elirante sen ĉapo sur la malaltan peronon de gastejo ĉe la ŝoseo N. La demandita servisto estis plenvanga junulo kun senkolora lanugo sur la mentono kaj kun malgrandaj senbrilaj
 
 okuloj.
 
@@ -44,9 +42,7 @@ l’jaro 1812a, duonklera, vulgara, sed ne malbona homo, pur-
 1 Proksimume unu hektaro.
 
 
-sanga ruso, griziĝis en la uniformo. Li komandis unue brigadon, poste divizion, vivis kon-stante en la provinco, kie li ludis sufiĉe gravan rolon dank’al sia rango. Nikolao Petroviĉ naskiĝis en la sudo de Rusujo, same kiel lia pli aĝa frato Paŭ-
-
-lo, pri kiu ni parolos poste; li estis edukata hejme ĝis la aĝo de dek kvar jaroj, ĉirkaŭata de malkaraj guvernistoj, de ad-jutantoj kun senceremoniaj, sed servutaj manieroj kaj de aliaj personoj de la regimento kaj stabo. Lia patrino, naskita fraŭlino Koliazin, nomata, kiel knabino, Agato, kaj kiel genera-
+sanga ruso, griziĝis en la uniformo. Li komandis unue brigadon, poste divizion, vivis kon-stante en la provinco, kie li ludis sufiĉe gravan rolon dank’al sia rango. Nikolao Petroviĉ naskiĝis en la sudo de Rusujo, same kiel lia pli aĝa frato Paŭlo, pri kiu ni parolos poste; li estis edukata hejme ĝis la aĝo de dek kvar jaroj, ĉirkaŭata de malkaraj guvernistoj, de ad-jutantoj kun senceremoniaj, sed servutaj manieroj kaj de aliaj personoj de la regimento kaj stabo. Lia patrino, naskita fraŭlino Koliazin, nomata, kiel knabino, Agato, kaj kiel genera-
 
 ledzino — Agatokleo Kuzminiŝna Kirsanov, diferencis en
 
@@ -54,9 +50,7 @@ nenio de la tiamaj edzinoj de l’superaj oficiroj, portis luksajn kufojn kaj br
 
 — unuvorte vivis plene por sia plezuro.
 
-Kvankam Nikolao Petroviĉ tute ne posedis famon de kuraĝulo kaj eĉ estis nomata timulo, oni destinis lin, kiel filon de generalo, por la milita servado, same kiel lian fraton Paŭlon: sed li rompis al si la kruron en la tago mem, en kiu venis la sciigo pri lia akcepto en la armeon, kaj pasiginte du monatojn en la lito, lamis la tutan vivon. Devigita forlasi la revojn pri milita kariero por sia filo, la patro decidis destini lin por la civila servado. La generalo veturigis lin Peterburgon, kiam li atingis la deknaŭan jaron, por ke li studu en la universitato. En la sama jaro lia frato ricevis la oficiran rangon en gvardia regimento. La du junuloj prenis komunan loĝejon kaj vi-
-
-vis tie sub ne tro severa gardo de frato de la patrino, alta oficisto. Ilia patro revenis al sia divizio kaj al sia edzino, kaj nur malofte sendis al la filoj grandajn foliojn de griza papero, kovritajn per larĝa skribo de lerta skribista mano. En la fino
+Kvankam Nikolao Petroviĉ tute ne posedis famon de kuraĝulo kaj eĉ estis nomata timulo, oni destinis lin, kiel filon de generalo, por la milita servado, same kiel lian fraton Paŭlon: sed li rompis al si la kruron en la tago mem, en kiu venis la sciigo pri lia akcepto en la armeon, kaj pasiginte du monatojn en la lito, lamis la tutan vivon. Devigita forlasi la revojn pri milita kariero por sia filo, la patro decidis destini lin por la civila servado. La generalo veturigis lin Peterburgon, kiam li atingis la deknaŭan jaron, por ke li studu en la universitato. En la sama jaro lia frato ricevis la oficiran rangon en gvardia regimento. La du junuloj prenis komunan loĝejon kaj vivis tie sub ne tro severa gardo de frato de la patrino, alta oficisto. Ilia patro revenis al sia divizio kaj al sia edzino, kaj nur malofte sendis al la filoj grandajn foliojn de griza papero, kovritajn per larĝa skribo de lerta skribista mano. En la fino
 
 
 de ĉiu letero oni ĉiam povis legi la vortojn: ”Petro Kirsanov, generalomajoro”, ĉirkaŭitajn per spiraloj. En la jaro 1835a
@@ -96,9 +90,7 @@ Nikolao Petroviĉ mallevis la kapon kaj komencis rigardi la
 
 malnovajn ŝtupojn de la perono: granda, multkolora kokido
 
-grave promenis sur ili, forte frapante per siaj grandaj flavaj piedoj; malpura kato neamike rigardis ĝin, kun grimaco kaŭrante sur la balustrado. La suno estis bruliga: el la duonmalluma vestiblo de la gastejo flugis odoro de varma sekala pa-
-
-no. Ekmeditis nia Nikolao Petroviĉ. ”Mia filo … licenciato …
+grave promenis sur ili, forte frapante per siaj grandaj flavaj piedoj; malpura kato neamike rigardis ĝin, kun grimaco kaŭrante sur la balustrado. La suno estis bruliga: el la duonmalluma vestiblo de la gastejo flugis odoro de varma sekala pano. Ekmeditis nia Nikolao Petroviĉ. ”Mia filo … licenciato …
 
 Arkaŝa…” senĉese turniĝis en lia kapo; li penis pensi pri io alia, sed la samaj pensoj revenis kaj revenis. Li rememoris la mortintan edzinon… ”ŝi ne ĝisvivis!” murmuretis li malgaje
 
@@ -380,9 +372,7 @@ La regiono, kiun ili trapasis, ne povis esti nomata pentrinda. Kampoj, kampoj se
 
 iom sin levante, jen mallevante; tie ĉi kaj tie oni vidis malgrandajn arbarojn, serpentis intermontoj, kovritaj de maldensaj kaj malaltaj arbetoj, rememorigante al ilia okulo la
 
-propran bildon sur la malnovaj planoj de l’tempoj de la imperiestrino Katerino. Oni renkontis ankaŭ riveretojn kun de-
-
-ŝiritaj bordoj, kaj malgrandajn lagetojn kun difektitaj akvo-baroj; vilaĝojn kun malaltaj kabanoj, kovritaj per nigraj pajlaj tegmentoj, ofte duone forŝiritaj; mizerajn garbejojn, por draŝi la grenon, plektitajn el vergoj kun oscedantaj pordegoj apud dezertaj draŝejoj; jen masonitajn preĝejojn kun defalanta stukaĵo, jen lignajn kun kliniĝintaj krucoj kaj ruinigitaj tombejoj.
+propran bildon sur la malnovaj planoj de l’tempoj de la imperiestrino Katerino. Oni renkontis ankaŭ riveretojn kun deŝiritaj bordoj, kaj malgrandajn lagetojn kun difektitaj akvo-baroj; vilaĝojn kun malaltaj kabanoj, kovritaj per nigraj pajlaj tegmentoj, ofte duone forŝiritaj; mizerajn garbejojn, por draŝi la grenon, plektitajn el vergoj kun oscedantaj pordegoj apud dezertaj draŝejoj; jen masonitajn preĝejojn kun defalanta stukaĵo, jen lignajn kun kliniĝintaj krucoj kaj ruinigitaj tombejoj.
 
 Io kunpremis iom post iom la koron de Arkadio. Kvazaŭ intence ĉiuj renkontataj kamparanoj havis mizeran aspekton
 
@@ -506,9 +496,7 @@ Paŭlo Petroviĉ eltiris el la poŝo de la pantalono sian belan manon kun longaj
 
 bela de la neĝa blanka manumo, butonumita per granda
 
-opalo, kaj etendis ĝin al la nevo. Plenuminte antaŭe la eŭropan ”shake hands”, li trifoje, ruse, kisis lin, tio estas trifoje tu-
-
-ŝetis liajn vangojn per siaj parfumitaj lipharoj kaj diris:
+opalo, kaj etendis ĝin al la nevo. Plenuminte antaŭe la eŭropan ”shake hands”, li trifoje, ruse, kisis lin, tio estas trifoje tuŝetis liajn vangojn per siaj parfumitaj lipharoj kaj diris:
 
 ”Bonvenon al vi!”
 
@@ -567,9 +555,7 @@ Bedaŭrinde, neniun li povas ĉarmi ĉi tie. Mi senĉese rigardis lin: kiajn kol
 
 ”Eble. Sed, vere, li estas tre bona homo.”
 
-”Bela ekzemplero por arkeologo! Kaj via patro estas brava homo. Li senbezone legas versaĵojn kaj ne estas tre sper-
-
-ta en la terkulturado, sed li estas bonulo.”
+”Bela ekzemplero por arkeologo! Kaj via patro estas brava homo. Li senbezone legas versaĵojn kaj ne estas tre sperta en la terkulturado, sed li estas bonulo.”
 
 ”Mia patro estas orkora homo.”
 
@@ -584,9 +570,7 @@ angla lavvazo, sed la pordo ne fermiĝas. Tamen oni ne devas
 
 malŝati la anglajn lavvazojn, tio estas la progreso!”
 
-Bazarov foriris kaj Arkadion ekregis ĝoja sento. Dolĉe estas ekdormi en la patra domo sur konata lito, sub kovrilo, kiu estis kudrita de amataj manoj, eble de la manoj de la vartistino, de tiuj manoj, karesaj, bonaj, senlacaj. Arkadio reme-
-
-moris Jegorovnan, eksopiris kaj deziris al ŝi la ĉielan feliĉon
+Bazarov foriris kaj Arkadion ekregis ĝoja sento. Dolĉe estas ekdormi en la patra domo sur konata lito, sub kovrilo, kiu estis kudrita de amataj manoj, eble de la manoj de la vartistino, de tiuj manoj, karesaj, bonaj, senlacaj. Arkadio rememoris Jegorovnan, eksopiris kaj deziris al ŝi la ĉielan feliĉon
 
 … Por si mem li ne preĝis. Ambaŭ amikoj baldaŭ ekdormis,
 
@@ -667,9 +651,7 @@ Nikolao Petroviĉ konfuzite ekrigardis la filon.
 
 Arkadio mallevis la okulojn.
 
-”Pardonu, kara patro, eble mia demando ŝajnos al vi nekonvena”, komencis li, ”sed vi mem per via hieraŭa malkaŝe-
-
-mo ekscitas min al malkaŝemo … ĉu vi ne koleros?…”
+”Pardonu, kara patro, eble mia demando ŝajnos al vi nekonvena”, komencis li, ”sed vi mem per via hieraŭa malkaŝemo ekscitas min al malkaŝemo … ĉu vi ne koleros?…”
 
 ”Parolu!”
 
@@ -683,9 +665,7 @@ Nikolao Petroviĉ sin iom deturnis.
 
 Arkadio rapide turnis la okulojn al la patro.
 
-”Senkaŭze ŝi hontas. Unue, vi ja konas mian pensmanieron (al Arkadio agrable estis diri ĉi tiujn vortojn), kaj due, mi tute ne volas eĉ en plej malgranda bagatelo ĝeni vian vivon, viajn kutimojn. Krom tio, mi estas certa, ke vi ne povis fari malbonan elekton; se vi permesis al ŝi vivi sub la sama tegmento, sekve ŝi meritas tion; en ĉiu okazo, filo ne estas ju-
-
-ĝanto de sia patro kaj precipe de tia patro, kia, kiel vi, neniam kaj en nenio ĝenis mian liberecon.”
+”Senkaŭze ŝi hontas. Unue, vi ja konas mian pensmanieron (al Arkadio agrable estis diri ĉi tiujn vortojn), kaj due, mi tute ne volas eĉ en plej malgranda bagatelo ĝeni vian vivon, viajn kutimojn. Krom tio, mi estas certa, ke vi ne povis fari malbonan elekton; se vi permesis al ŝi vivi sub la sama tegmento, sekve ŝi meritas tion; en ĉiu okazo, filo ne estas juĝanto de sia patro kaj precipe de tia patro, kia, kiel vi, neniam kaj en nenio ĝenis mian liberecon.”
 
 La voĉo de Arkadio en la komenco tremis: li sentis sin
 
@@ -845,9 +825,7 @@ Petroviĉ trinkis sian kakaon, kaj subite li levis la kapon.
 
 Efektive, en la ĝardeno iris Bazarov, transpaŝante la florbedojn. Lia tola palto kaj pantalono estis malpurigitaj de ko-to; marĉa kroĉa vegetaĵo serpente ĉirkaŭis la supron de lia
 
-malnova, ronda ĉapelo; en la dekstra mano li tenis malgrandan sakon; en la sako moviĝis io vivanta. Li rapide proksi-
-
-miĝis al la teraso, iom klinis la kapon kaj diris:
+malnova, ronda ĉapelo; en la dekstra mano li tenis malgrandan sakon; en la sako moviĝis io vivanta. Li rapide proksimiĝis al la teraso, iom klinis la kapon kaj diris:
 
 
 ”Bonan tagon, sinjoroj; pardonu, ke mi venas malfrue; mi
@@ -1033,13 +1011,9 @@ Paŭlo Petroviĉ Kirsanov estis komence edukata en la pa
 
 tra domo, same kiel lia pli juna frato, Nikolao, poste en
 
-la Instituto de l’paĝioj. De la plej junaj jaroj li estis rimarkin-de bela; li estis memfida, iom ŝercema kaj iel kokete kolere-ma — li ne povis ne plaĉi. Li komencis aperi ĉie, kiam li fariĝis oficiro. ĉie oni akceptis lin kun malfermitaj brakoj, li estis dorlotata, trouzis sian sukceson, faris diversajn freneza-
+la Instituto de l’paĝioj. De la plej junaj jaroj li estis rimarkin-de bela; li estis memfida, iom ŝercema kaj iel kokete kolere-ma — li ne povis ne plaĉi. Li komencis aperi ĉie, kiam li fariĝis oficiro. ĉie oni akceptis lin kun malfermitaj brakoj, li estis dorlotata, trouzis sian sukceson, faris diversajn frenezaĵojn, sed eĉ tio ne malutilis lin. La virinoj perdis la kapon pro l’amo al li, la viroj nomis lin afektulo, sed sekrete enviis lin.
 
-ĵojn, sed eĉ tio ne malutilis lin. La virinoj perdis la kapon pro l’amo al li, la viroj nomis lin afektulo, sed sekrete enviis lin.
-
-Li loĝis, kiel ni jam diris, kune kun la frato, kiun li amis sincere, kvankam li tute ne similis lin. Nikolao Petroviĉ iom lamis, havis malgrandan vizaĝon kun agrablaj, sed iom malĝojaj trajtoj, malgrandajn nigrajn okulojn, kaj molajn mal-
-
-densajn harojn; li ne estis diligenta, sed volonte legis kaj evitis la societon. Paŭlo Petroviĉ neniun vesperon pasigis hejme, estis fama per siaj kuraĝo kaj korpa lerteco (li estis la unua, kiu enkondukis la modon de la gimnastikaj ekzercoj inter la
+Li loĝis, kiel ni jam diris, kune kun la frato, kiun li amis sincere, kvankam li tute ne similis lin. Nikolao Petroviĉ iom lamis, havis malgrandan vizaĝon kun agrablaj, sed iom malĝojaj trajtoj, malgrandajn nigrajn okulojn, kaj molajn maldensajn harojn; li ne estis diligenta, sed volonte legis kaj evitis la societon. Paŭlo Petroviĉ neniun vesperon pasigis hejme, estis fama per siaj kuraĝo kaj korpa lerteco (li estis la unua, kiu enkondukis la modon de la gimnastikaj ekzercoj inter la
 
 eleganta junularo) kaj tralegis ne pli multe, ol kvar, kvin fran-cajn librojn. Dudekok-jara li jam estis kapitano; brila karie-ro estis malfermita al li. Subite ĉio ŝanĝiĝis.
 
@@ -1047,9 +1021,7 @@ Oni memoras ankoraŭ hodiaŭ en Peterburgo la princinon
 
 R. En la tempo, pri kiu ni parolas, ŝi sin montris iafoje en la peterburga societo. ŝi havis bone edukitan kaj bonmanieran
 
-edzon, sed iom malsaĝan, kaj ne havis infanojn. ŝi subite forvojaĝadis eksterlandon, subite revenadis Rusujon, entute vi-
-
-vis strangan vivon. ŝi havis famon de senpripensa koketulino, kun fervoro sin donis al ĉiuj plezuroj, dancis ĝis falo, ridis kaj ŝercis kun junuloj, kiujn ŝi akceptis antaŭ la tagmanĝo en la duonlumo de sia salono, kaj nokte ŝi ploris kaj preĝis, ne povante ie ajn trovi trankvilon. Ofte ĝis la mateno ŝi kuris en sia ĉambro, malespere tordante la manojn, aŭ sidis,
+edzon, sed iom malsaĝan, kaj ne havis infanojn. ŝi subite forvojaĝadis eksterlandon, subite revenadis Rusujon, entute vivis strangan vivon. ŝi havis famon de senpripensa koketulino, kun fervoro sin donis al ĉiuj plezuroj, dancis ĝis falo, ridis kaj ŝercis kun junuloj, kiujn ŝi akceptis antaŭ la tagmanĝo en la duonlumo de sia salono, kaj nokte ŝi ploris kaj preĝis, ne povante ie ajn trovi trankvilon. Ofte ĝis la mateno ŝi kuris en sia ĉambro, malespere tordante la manojn, aŭ sidis,
 
 pala kaj tremanta antaŭ psalmaro. Venis la tago, kaj jen subite ŝi ree fariĝis eleganta sinjorino, ree faris vizitojn, ridis, babilis kaj sin ĵetis renkonte al ĉio, kio povis doni al ŝi plej malgrandan distraĵon. ŝia korpo estis admirinde gracia; ŝia
 
@@ -1070,9 +1042,7 @@ leterojn, kiuj povus veki la suspekton de ŝia edzo, ŝi skribis al homo, preska
 
 malĝojon: ŝi ne ridis kaj ne ŝercis plu kun tiu, kiun ŝi elektis, aŭskultis kaj rigardis lin kvazaŭ kun miro. Iafoje, plej ofte subite, ĉi tiu miro fariĝis malvarma teruro; ŝia vizaĝo prenis senvivan sovaĝan esprimon; ŝi sin ŝlosis en la dormoĉambro
 
-kaj la ĉambristino, almetinte la orelon al la seruro, povis aŭdi ŝiajn haltigatajn ploregojn. Pli ol unu fojon, revenante hejmen de amkunveno, Kirsanov sentis en la koro la mordantan maldolĉon, kiu naskiĝas post definitiva malsukceso. ”Ki-
-
-on plu mi deziras?” demandis li sin mem, kaj lia koro ĉiam
+kaj la ĉambristino, almetinte la orelon al la seruro, povis aŭdi ŝiajn haltigatajn ploregojn. Pli ol unu fojon, revenante hejmen de amkunveno, Kirsanov sentis en la koro la mordantan maldolĉon, kiu naskiĝas post definitiva malsukceso. ”Kion plu mi deziras?” demandis li sin mem, kaj lia koro ĉiam
 
 sopiris al io. Foje li donacis al ŝi ringon kun ŝtono, sur kiu estis gravurita sfinkso.
 
@@ -1082,18 +1052,13 @@ sopiris al io. Foje li donacis al ŝi ringon kun ŝtono, sur kiu estis gravurita
 
 ”Mi?” demandis ŝi kaj malrapide levis al li enigman rigardon. ”ĉu vi scias, ke tio tre flatas min?” aldonis ŝi kun delikata rideto, kaj ŝiaj okuloj rigardis same strange.
 
-Paŭlo Petroviĉ suferis eĉ tiam, kiam la princino R. lin amis; sed kiam ŝi fariĝis malvarma por li, kaj tio okazis baldaŭ, li preskaŭ freneziĝis. ĵaluzo manĝegis lin, li ne lasis ŝin trankvila, kaj ĉie sekvis ŝin; lia senĉesa persekuto ŝin tedis kaj ŝi forveturis eksterlandon. Paŭlo Petroviĉ eksiĝis el la armeo malgraŭ la petoj de la amikoj, malgraŭ la admonoj de la superuloj, kaj forveturis por sekvi la princinon; kvar jarojn li pasigis en fremdaj landoj jen sekvante ŝin, jen forlasante ŝin kun la intenco ne plu ŝin revidi. Li hontis antaŭ si mem, li indignis pro la propra malforteco … sed nenio helpis. ŝia bildo, ĉi tiu nekomprenebla, preskaŭ sensenca, sed ĉarma bildo tro profunde eniĝis en lian koron. En Badeno iliaj rilatoj rekomenci-38
-
-
-ĝis preskaŭ kiel antaŭe. Antaŭvidante neeviteblan disiĝon, li deziris almenaŭ resti ŝia amiko, kvazaŭ amikeco kun tia virino estus ebla … ŝi sekrete forlasis Badenon, kaj de tiu tem-po ĉiam evitis Paŭlon. Li revenis Rusujon, penis ekvivi la an-taŭan vivon, sed ne povis reveni sur la iaman vojon. Kvazaŭ
+Paŭlo Petroviĉ suferis eĉ tiam, kiam la princino R. lin amis; sed kiam ŝi fariĝis malvarma por li, kaj tio okazis baldaŭ, li preskaŭ freneziĝis. ĵaluzo manĝegis lin, li ne lasis ŝin trankvila, kaj ĉie sekvis ŝin; lia senĉesa persekuto ŝin tedis kaj ŝi forveturis eksterlandon. Paŭlo Petroviĉ eksiĝis el la armeo malgraŭ la petoj de la amikoj, malgraŭ la admonoj de la superuloj, kaj forveturis por sekvi la princinon; kvar jarojn li pasigis en fremdaj landoj jen sekvante ŝin, jen forlasante ŝin kun la intenco ne plu ŝin revidi. Li hontis antaŭ si mem, li indignis pro la propra malforteco … sed nenio helpis. ŝia bildo, ĉi tiu nekomprenebla, preskaŭ sensenca, sed ĉarma bildo tro profunde eniĝis en lian koron. En Badeno iliaj rilatoj rekomenciĝis preskaŭ kiel antaŭe. Antaŭvidante neeviteblan disiĝon, li deziris almenaŭ resti ŝia amiko, kvazaŭ amikeco kun tia virino estus ebla … ŝi sekrete forlasis Badenon, kaj de tiu tem-po ĉiam evitis Paŭlon. Li revenis Rusujon, penis ekvivi la an-taŭan vivon, sed ne povis reveni sur la iaman vojon. Kvazaŭ
 
 venenita li vagis de loko al loko; li ankoraŭ faris vizitojn, konservis ĉiujn kutimojn de eleganta sinjoro; li povis sin glori per du, tri novaj venkoj; sed li esperis plu nenion de si mem, de aliaj, kaj nenion entreprenis. Li maljuniĝis, griziĝis; bezono fariĝis por li sidi vespere en la klubo, kie, manĝata de la galo kaj enuo, li indiferente disputis en societo de fraŭloj, — ĉio ĉi, kiel oni scias, estas malbona signo. Pri edziĝo li kompreneble ne pensis. Dek jaroj pasis tiamaniere, unutone, senfrukte kaj rapide, terure rapide. Nenie la tempo kuras tiel rapide, kiel en Rusujo; en la malliberejo, oni diras, ĝi kuras ankoraŭ pli rapide. Foje, dum tagmanĝo en la klubo Paŭlo Petroviĉ
 
 eksciis pri la morto de la princino R. ŝi mortis en Parizo en stato proksima de frenezo. Li leviĝis de la tablo kaj longe paŝis en la ĉambroj de la klubo, haltante kvazaŭ ŝtonigita apud la tabloj de la kartludantoj, sed ne revenis hejmen pli frue, ol ordinare. Post iom da tempo li ricevis paketon, adresitan al lia nomo: en ĝi estis la ringo, kiun li donis al la princino. ŝi trastrekis la sfinkson per krucforma linio kaj petis, ke oni diru al li, ke la kruco estas la solvo de la enigmo.
 
-Tio okazis en la komenco de la jaro 1848a, en la sama tempo, kiam Nikolao Petroviĉ, perdinte la edzinon, venis Peter-
-
-burgon. Paŭlo Petroviĉ preskaŭ ne vidis la fraton de la tempo, kiam Nikolao Petroviĉ ekloĝis en la kamparo: la edziĝo
+Tio okazis en la komenco de la jaro 1848a, en la sama tempo, kiam Nikolao Petroviĉ, perdinte la edzinon, venis Peterburgon. Paŭlo Petroviĉ preskaŭ ne vidis la fraton de la tempo, kiam Nikolao Petroviĉ ekloĝis en la kamparo: la edziĝo
 
 de la lasta koincidis kun la unuaj tagoj de la rilatoj de Paŭlo Petroviĉ kun la princino. Reveninte de la fremdaj landoj, li
 
@@ -1177,9 +1142,7 @@ bloj de Paŭlo Petroviĉ kaj ĉiam petis de li konsilon. ”Mi estas homo mola, 
 
 Paŭlo Petroviĉ, responde al tiaj vortoj, nur deturnis sin, sed li ne senigis la fraton de la iluzio.
 
-Lasinte Nikolaon Petroviĉ en la kabineto, li iris en la koridoron, kiu apartigis la antaŭan parton de l’domo de la pos-
-
-ta, kaj atinginte malaltan pordon, haltis ŝanceliĝante, tordis la lipharojn kaj ekfrapis.
+Lasinte Nikolaon Petroviĉ en la kabineto, li iris en la koridoron, kiu apartigis la antaŭan parton de l’domo de la posta, kaj atinginte malaltan pordon, haltis ŝanceliĝante, tordis la lipharojn kaj ekfrapis.
 
 ”Kiu estas tie? Eniru!” eksonis la voĉo de Feniĉka.
 
@@ -1247,9 +1210,7 @@ kun ruĝa rubando pendis ligita al la aŭreolo sur la brusto de la sanktulo. Sur
 
 konfitaĵoj, preparitaj en la pasinta jaro kaj zorge fermitaj; sur iliaj paperaj kovriloj Feniĉka propramane skribis per grandaj literoj: ”grosoj.” Nikolao Petroviĉ tre amis tiun ĉi konfitaĵon.
 
-Sub la plafono, sur longa ŝnureto pendis kaĝo kun mallongvosta fringelo; ŝi senĉese pepis kaj saltis kaj la kaĝo senĉese balanciĝis kaj tremis: kanabaj grajnoj kun malforta bruo falis sur la plankon. Inter la du fenestroj super malgranda komodo pendis malbonaj fotografaj portretoj de Nikolao Pet-
-
-roviĉ en diversaj pozoj faritaj de trapasanta artisto; apude pendis malsukcesa fotografaĵo de Feniĉka mem: senokula
+Sub la plafono, sur longa ŝnureto pendis kaĝo kun mallongvosta fringelo; ŝi senĉese pepis kaj saltis kaj la kaĝo senĉese balanciĝis kaj tremis: kanabaj grajnoj kun malforta bruo falis sur la plankon. Inter la du fenestroj super malgranda komodo pendis malbonaj fotografaj portretoj de Nikolao Petroviĉ en diversaj pozoj faritaj de trapasanta artisto; apude pendis malsukcesa fotografaĵo de Feniĉka mem: senokula
 
 vizaĝo nenature ridis en nigra kadro — nenion plu oni povis
 
@@ -1322,18 +1283,14 @@ sian frunton. ”Tion oni devis pri frue … Bonan tagon, grasulo”, diris li s
 
 ĉarma estis la esprimo de ŝiaj okuloj, kiam ŝi rigardis de malsupre kaj ridis karese kaj naive.
 
-Nikolao Petroviĉ koniĝis kun Feniĉka en la sekvanta maniero. Foje, antaŭ tri jaroj, li estis devigita pasigi la nokton en gastejo en malproksima distrikta urbo. Lin surprizis agrable la pureco de la ĉambro, kiun oni donis al li, la freŝeco de la lita tolaĵo: ”ĉu la mastrino estas germanino?” pensis li; sed li eraris. La mastrino estis rusino, virino kvindekjara, pure vestita, kun inteligenta dolĉa vizaĝo kaj serioza parolmaniero. Li parolis kun ŝi, trinkante teon; ŝi tre plaĉis al li. Nikolao Petroviĉ tiam ĵus transloĝiĝis en sian novan domon, kaj ne de-
-
-zirante havi servutulojn, kiel servistojn, serĉis dungatojn. La mastrino, siaflanke, plendis pri la malgranda kvanto de la
+Nikolao Petroviĉ koniĝis kun Feniĉka en la sekvanta maniero. Foje, antaŭ tri jaroj, li estis devigita pasigi la nokton en gastejo en malproksima distrikta urbo. Lin surprizis agrable la pureco de la ĉambro, kiun oni donis al li, la freŝeco de la lita tolaĵo: ”ĉu la mastrino estas germanino?” pensis li; sed li eraris. La mastrino estis rusino, virino kvindekjara, pure vestita, kun inteligenta dolĉa vizaĝo kaj serioza parolmaniero. Li parolis kun ŝi, trinkante teon; ŝi tre plaĉis al li. Nikolao Petroviĉ tiam ĵus transloĝiĝis en sian novan domon, kaj ne dezirante havi servutulojn, kiel servistojn, serĉis dungatojn. La mastrino, siaflanke, plendis pri la malgranda kvanto de la
 
 gastoj, pri la malfacilaj tempoj; li proponis al ŝi plenumi en lia domo la rolon de l’ekonomino; ŝi konsentis. ŝia edzo mortis antaŭ longe, lasinte al ŝi unu filinon Feniĉkan. Post du semajnoj Arina Saviŝna, tia oni nomis la novan ekonominon,
 
 
 venis kun la filino en Marinon kaj ekloĝis en la flankdomo.
 
-La elekto de Nikolao Petroviĉ estis sukcesa. Arina enkondukis ordon en la domon. Pri Feniĉka, kiu estis tiam jam dek-
-
-sepjara, neniu parolis kaj ne multaj ŝin vidis: ŝi vivis senbrue, modeste, kaj nur dum la dimanĉoj en la paroą preĝejo Nikolao Petroviĉ rimarkis la delikatan profilon de ŝia blanka
+La elekto de Nikolao Petroviĉ estis sukcesa. Arina enkondukis ordon en la domon. Pri Feniĉka, kiu estis tiam jam deksepjara, neniu parolis kaj ne multaj ŝin vidis: ŝi vivis senbrue, modeste, kaj nur dum la dimanĉoj en la paroą preĝejo Nikolao Petroviĉ rimarkis la delikatan profilon de ŝia blanka
 
 vizaĝo. Tiel pasis pli ol unu jaro.
 
@@ -1358,17 +1315,13 @@ estis konfuzita en lia ĉeesto. Subite ŝia patrino Arina mortis pro ˛olero. Ki
 
 ”Bone, bone. Donu al mi Mitjan, mi lin iom balancos.”
 
-Nikolao Petroviĉ komencis levi la filon preskaŭ ĝis la plafono, je granda plezuro de la etulo kaj je ne malgranda mal-
-
-trankvilo de la patrino, kiu ĉe ĉiu lia suprenflugo, etendis siajn manojn al liaj nudiĝintaj piedetoj.
+Nikolao Petroviĉ komencis levi la filon preskaŭ ĝis la plafono, je granda plezuro de la etulo kaj je ne malgranda maltrankvilo de la patrino, kiu ĉe ĉiu lia suprenflugo, etendis siajn manojn al liaj nudiĝintaj piedetoj.
 
 Paŭlo Petroviĉ revenis en sian elegantan kabineton, kies
 
 muroj estis tapetitaj per bela papero de sovaĝa koloro, kun
 
-armiloj, pendigitaj sur multkolora persa tapigo, kun nuksarbaj mebloj, kovritaj per malhele verda drapo, kun libroŝran-
-
-ko renaissance el maljuna nigra kverko, kun bronzaj statuetoj sur belega skribotablo, kun fajrujo … Li sin ĵetis sur la kanapon, krucis la manojn sub la kapo kaj restis senmova,
+armiloj, pendigitaj sur multkolora persa tapigo, kun nuksarbaj mebloj, kovritaj per malhele verda drapo, kun libroŝranko renaissance el maljuna nigra kverko, kun bronzaj statuetoj sur belega skribotablo, kun fajrujo … Li sin ĵetis sur la kanapon, krucis la manojn sub la kapo kaj restis senmova,
 
 preskaŭ kun malespero rigardante la plafonon. ĉu tial, ke li
 
@@ -1378,9 +1331,7 @@ deziris kaŝi de la muroj tion, kion oni povis legi sur lia vizaĝo, aŭ pro ali
 
 ĉapitro IX
 
-En la sama tago Bazarov koniĝis kun Feniĉka. Li promenis kun Arkadio en la ĝardeno kaj klarigis al li, kial kel-
-
-kaj arboj, precipe la junaj kverkoj, ne radikis.
+En la sama tago Bazarov koniĝis kun Feniĉka. Li promenis kun Arkadio en la ĝardeno kaj klarigis al li, kial kelkaj arboj, precipe la junaj kverkoj, ne radikis.
 
 ”Oni devas planti ĉi tie pli da arĝentaj poploj kaj abioj kaj tilioj, se vi volas, submetinte fruktodonan teron. Jen la laŭbo bele kreskas”, aldonis li, ”ĉar la akacio kaj siringo estas bonuloj, ili ne bezonas zorgojn. Halt! iu estas tie.”
 
@@ -1581,9 +1532,7 @@ malsaĝa, ĉiam kun sulkigita frunto, homo, kies tuta merito
 konsistis en tio, ke li havis ĝentilajn manierojn, sciis silabi kaj ofte purigis per broso sian surtuton— eĉ li ridetis kaj sereniĝis, kiam Bazarov turnis sian atenton al li; la buboj de la korto kuris post la ”doktoro”, kiel hundidoj. Sole la maljunulo
 
 
-Prokofiĉ ne amis lin, kun malgaja mieno servis lin ĉe la manĝotablo, nomis lin ”senfeligisto”, ”vagulo”, kaj asertis, ke Bazarov kun siaj vangharoj estas vera porko en arbetaro. Pro-
-
-kofiĉ, laŭ sia maniero, estis aristokrato ne malpli ol Paŭlo Petroviĉ.
+Prokofiĉ ne amis lin, kun malgaja mieno servis lin ĉe la manĝotablo, nomis lin ”senfeligisto”, ”vagulo”, kaj asertis, ke Bazarov kun siaj vangharoj estas vera porko en arbetaro. Prokofiĉ, laŭ sia maniero, estis aristokrato ne malpli ol Paŭlo Petroviĉ.
 
 Venis la plej belaj tagoj de l’jaro — la unuaj tagoj de junio.
 
@@ -1634,9 +1583,7 @@ klera.”
 
 ”Jes”, diris Nikolao Petroviĉ”, li estas memama. ŝajnas, ke
 
-tio estas neevitebla; sed jen kion mi absolute ne povas kompreni. ŝajnas al mi, ke mi faras ĉion, por ne resti malantaŭe de la tempo: mi aranĝis moderne miajn rilatojn kun la kamparanoj, mi fondis farmbienon, en la tuta gubernio oni no-
-
-mas min ruulo; mi legas, mi lernas, entute mi penas esti sur la nivelo de la moderna tempo, — kaj ili diras, ke mia kanto estas kantita. Jes, frato, mi mem komencas pensi, ke ĝi estas kantita.”
+tio estas neevitebla; sed jen kion mi absolute ne povas kompreni. ŝajnas al mi, ke mi faras ĉion, por ne resti malantaŭe de la tempo: mi aranĝis moderne miajn rilatojn kun la kamparanoj, mi fondis farmbienon, en la tuta gubernio oni nomas min ruulo; mi legas, mi lernas, entute mi penas esti sur la nivelo de la moderna tempo, — kaj ili diras, ke mia kanto estas kantita. Jes, frato, mi mem komencas pensi, ke ĝi estas kantita.”
 
 1 Materio kaj forto.
 
@@ -1647,9 +1594,7 @@ mas min ruulo; mi legas, mi lernas, entute mi penas esti sur la nivelo de la mod
 
 Tio estis ’ciganoj’ … Subite Arkadio proksimiĝas al mi kaj
 
-silente, kun karesa kompato delikate, kvazaŭ de infano, prenis mian libron kaj metis antaŭ mi alian, germanan … ekri-
-
-detis kaj foriris, kunprenante la libron de Puŝkin.”
+silente, kun karesa kompato delikate, kvazaŭ de infano, prenis mian libron kaj metis antaŭ mi alian, germanan … ekridetis kaj foriris, kunprenante la libron de Puŝkin.”
 
 ”Jen kio! Kaj kian libron li donis al vi!”
 
@@ -1742,9 +1687,7 @@ Anglujo kaj subtenas ĝin.”
 
 kion vi volas pruvi per tio?”
 
-”Estimata sinjoro, mi volas pruvi per tio (Paŭlo Petroviĉ elparolis la lastan vorton laŭ la popola dirmaniero; kiam li koleris, li faris tion intence, kvankam li bone sciis, ke tio estas kontraŭ la reguloj de la gramatiko. Tiu ĉi stranga kutimo estos heredaĵo de la tempoj de Aleksandro I. La tiamaj altranguloj, en la maloftaj okazoj, kiam ili parolis la gepatran lingvon, uzis kelkajn tiajn popolajn vortojn, kvazaŭ por kompre-
-
-nigi, ke ili estas pursangaj rusoj, sed samtempe altranguloj, al kiuj estas permesite malŝati la regulojn, faritajn por la ler-nantoj) — mi volas pruvi per tio, ke sen la sento de la memestimo — en la aristokrato ĉi tiu sento estas tre forta — ekzistas nenia firma fundamento por la socia … bien public … por
+”Estimata sinjoro, mi volas pruvi per tio (Paŭlo Petroviĉ elparolis la lastan vorton laŭ la popola dirmaniero; kiam li koleris, li faris tion intence, kvankam li bone sciis, ke tio estas kontraŭ la reguloj de la gramatiko. Tiu ĉi stranga kutimo estos heredaĵo de la tempoj de Aleksandro I. La tiamaj altranguloj, en la maloftaj okazoj, kiam ili parolis la gepatran lingvon, uzis kelkajn tiajn popolajn vortojn, kvazaŭ por komprenigi, ke ili estas pursangaj rusoj, sed samtempe altranguloj, al kiuj estas permesite malŝati la regulojn, faritajn por la ler-nantoj) — mi volas pruvi per tio, ke sen la sento de la memestimo — en la aristokrato ĉi tiu sento estas tre forta — ekzistas nenia firma fundamento por la socia … bien public … por
 
 la socia konstruaĵo. La individuo, estimata sinjoro, jen la ĉefa afero; la homa individuo devas esti fortika, kiel ŝtonego, ĉar sur ĝi ĉion oni konstruas. Mi tre bone scias, ekzemple, ke vi trovas ridindaj miajn kutimojn, mian kostumon, mian amon
 
@@ -2150,9 +2093,7 @@ verŝis kelke da larmoj … sed la maljunuloj pli libere ekspiris.
 
 La urbo M., kien veturis niaj amikoj, estis administrata de
 
-guberniestro, ankoraŭ juna homo, progresema kaj despota, kiel tio ofte okazas en Rusujo. En la unua jaro de sia administrado, li sukcesis malpaciĝi ne sole kun la marŝalo de la nobelaro, eks-subkapitano, gvardia ĉevaledukisto kaj tre gas-tama homo, sed ankaŭ kun la propraj oficistoj. La malkon-
-
-sentoj atingis fine tian gradon, ke la ministro en Peterburgo trovis necesa sendi konfidaton kun la komisio esplori ĉion en la urbo mem. La registaro elektis por ĉi tiu rolo Mateon Iljiĉ Koliazin, filon de tiu Koliazin, kiu iam estis zorganto de l’fratoj Kirsanov. Ankaŭ li apartenis al la ”junaj”, tio estas, li antaŭ nelonge atingis la aĝon de kvardek jaroj, sed li jam
+guberniestro, ankoraŭ juna homo, progresema kaj despota, kiel tio ofte okazas en Rusujo. En la unua jaro de sia administrado, li sukcesis malpaciĝi ne sole kun la marŝalo de la nobelaro, eks-subkapitano, gvardia ĉevaledukisto kaj tre gas-tama homo, sed ankaŭ kun la propraj oficistoj. La malkonsentoj atingis fine tian gradon, ke la ministro en Peterburgo trovis necesa sendi konfidaton kun la komisio esplori ĉion en la urbo mem. La registaro elektis por ĉi tiu rolo Mateon Iljiĉ Koliazin, filon de tiu Koliazin, kiu iam estis zorganto de l’fratoj Kirsanov. Ankaŭ li apartenis al la ”junaj”, tio estas, li antaŭ nelonge atingis la aĝon de kvardek jaroj, sed li jam
 
 celis al alta ŝtata posteno kaj portis ordenan stelon sur ĉiu flanko de l’brusto. Unu el ili, estas vere, estis eksterlanda, malmulte ŝatata. Same, kiel la guberniestro, kiun li devis juĝi, li estis rigardata kiel progresulo, kaj kvankam li jam estis altrangulo, li ne similis al aliaj altranguloj. Li havis pri si mem plej altan opinion; lia memamo estis senlima, sed liaj manieroj estis simplaj, li rigardis aprobe, aŭskultis sen severeco kaj tiel bonkore ridis, ke en la unua tempo li eĉ akiris reputacion de ”bona knabo.” En gravaj okazoj li tamen sciis uzi feran manon.
 
@@ -2198,9 +2139,7 @@ estas hodiaŭ?” Al li oni plej respekte respondas: ”Vendredo, via ekscelenco
 
 Mateo Iljiĉ kun tuta sia liberalismo estis tamen tia altrangulo.
 
-”Mi konsilas al vi, mia amiko, fari viziton al la guberniestro”, diris li al Arkadio. ”Vi komprenas: mi konsilas tion al vi ne tial, ke mi restas fidela al la antikvaj tradicioj, ordonantaj sin klini antaŭ la ŝtataj povoj, ne; sed simple tial, ke la guberniestro estas homo comme il faut2; krom tio, sendube vi de-
-
-ziras koniĝi kun ĉi tiea societo … Vi ne estas urso, mi esperas? Postmorgaŭ la guberniestro donos grandan balon.”
+”Mi konsilas al vi, mia amiko, fari viziton al la guberniestro”, diris li al Arkadio. ”Vi komprenas: mi konsilas tion al vi ne tial, ke mi restas fidela al la antikvaj tradicioj, ordonantaj sin klini antaŭ la ŝtataj povoj, ne; sed simple tial, ke la guberniestro estas homo comme il faut2; krom tio, sendube vi deziras koniĝi kun ĉi tiea societo … Vi ne estas urso, mi esperas? Postmorgaŭ la guberniestro donos grandan balon.”
 
 ”Vi estos tie?” demandis Arkadio.
 
@@ -2270,9 +2209,7 @@ alia — per slavaj literoj) … Mi esperas, ke vi ne venas de la guberniestro?�
 
 ”Sitnikov, Kirsanov”, murmuris Bazarov, ne haltante.
 
-”Mi estas ĉarmita”, komencis Sitnikov, paŝante kun la flanko antaŭen, ridetante kaj rapide detirante siajn tro elegantajn gantojn, ”Mi multe aŭdis … Mi estas malnova konato de Eŭ-
-
-geno Vasiliĉ, mi eĉ povas diri: lia lernanto. Al li mi ŝuldas mian renaskiĝon.”
+”Mi estas ĉarmita”, komencis Sitnikov, paŝante kun la flanko antaŭen, ridetante kaj rapide detirante siajn tro elegantajn gantojn, ”Mi multe aŭdis … Mi estas malnova konato de Eŭgeno Vasiliĉ, mi eĉ povas diri: lia lernanto. Al li mi ŝuldas mian renaskiĝon.”
 
 Arkadio ekrigardis la lernanton de Bazarov. Maltrankvila
 
@@ -2338,9 +2275,7 @@ iru.”
 
 La malgranda nobela domo laŭ la moskva gusto, en kiu
 
-loĝis Eŭdoksio Kukŝin, staris en unu el la ĵus forbrulintaj stratoj de l’urbo M.; kiel oni scias, niaj guberniaj urboj brulas ĉiun kvinan jaron. ĉe la pordo, super malrekte najli-ta vizitkarto, pendis la ŝnuro de la sonorilo … En la antaŭ-
-
-ĉambro iris renkonte al la venintoj virino en kufo — io meza inter servistino kaj akompanantino; klara signo de la progresemaj ideoj de la mastrino! Sitnikov demandis, ĉu Eŭdoksio
+loĝis Eŭdoksio Kukŝin, staris en unu el la ĵus forbrulintaj stratoj de l’urbo M.; kiel oni scias, niaj guberniaj urboj brulas ĉiun kvinan jaron. ĉe la pordo, super malrekte najli-ta vizitkarto, pendis la ŝnuro de la sonorilo … En la antaŭĉambro iris renkonte al la venintoj virino en kufo — io meza inter servistino kaj akompanantino; klara signo de la progresemaj ideoj de la mastrino! Sitnikov demandis, ĉu Eŭdoksio
 
 Nikitiŝna estas hejme?
 
@@ -2383,9 +2318,7 @@ nelerte; ŝi, sendube, rigardis sin mem kiel bonkoran kaj simplan estaĵon, kaj 
 
 ĵetis sur apogseĝon kaj levis supren la piedojn, ”sed donu al ni ankaŭ matenmanĝon. Ni estas terure malsataj, ne forgesu regali nin per botelo da ĉampano.”
 
-”Sibarito”, diris Eŭdoksio kaj ekridis. (Kiam ŝi ridis, ŝia supra dentkarno malkovriĝis super la dentoj). ”ĉu ne vere, Ba-
-
-zarov, li estas sibarito?”
+”Sibarito”, diris Eŭdoksio kaj ekridis. (Kiam ŝi ridis, ŝia supra dentkarno malkovriĝis super la dentoj). ”ĉu ne vere, Bazarov, li estas sibarito?”
 
 ”Mi amas la komforton de la vivo”, respondis Sitnikov kun
 
@@ -2588,9 +2521,7 @@ Arkadio fine ne povis plu tion toleri.
 
 ”Sinjoroj, tio komencas simili frenezulejon”, diris li laŭte.
 
-Bazarov, kiu nur de tempo al tempo metis en la interparolon ŝercan vorton — li sin okupis pli fervore per la ĉam-
-
-pano — laŭte oscedis, leviĝis kaj ne adiaŭante la mastrinon, eliris kun Arkadio. Sitnikov salte leviĝis, por sekvi ilin.
+Bazarov, kiu nur de tempo al tempo metis en la interparolon ŝercan vorton — li sin okupis pli fervore per la ĉampano — laŭte oscedis, leviĝis kaj ne adiaŭante la mastrinon, eliris kun Arkadio. Sitnikov salte leviĝis, por sekvi ilin.
 
 ”Do? Do?” demandis li, servutule kurante jen de unu flanko, jen de la alia. ”Mi ja diris al vi: rimarkinda persono! Jen virino, kiajn ni bezonas! ŝi estas, en sia speco, fenomeno de la plej alta moraleco.”
 
@@ -2652,9 +2583,7 @@ Ankaŭ Bazarov turnis sian atenton al sinjorino Odincov.
 
 Kiam la kvadrilo estis finita, Sitnikov kondukis Arkadion
 
-al sinjorino Odincov; sed permesite estas dubi, ĉu li vere konis ŝin intime: li baldaŭ konfuziĝis dum sia parolado, kaj ŝi iom mire lin rigardis. Tamen ŝia vizaĝo prenis amikan esprimon, kiam ŝi aŭdis la familian nomon de Arkadio. ŝi deman-
-
-dis lin, ĉu li estas filo de Nikolao Petroviĉ?
+al sinjorino Odincov; sed permesite estas dubi, ĉu li vere konis ŝin intime: li baldaŭ konfuziĝis dum sia parolado, kaj ŝi iom mire lin rigardis. Tamen ŝia vizaĝo prenis amikan esprimon, kiam ŝi aŭdis la familian nomon de Arkadio. ŝi demandis lin, ĉu li estas filo de Nikolao Petroviĉ?
 
 ”Jes”, respondis li.
 
@@ -2762,18 +2691,14 @@ La cinismo de Bazarov malagrable impresis Arkadion, sed
 
 ”Tial, ke, laŭ miaj observoj, el la virinoj pensas libere nur la malbelaj.”
 
-La interparolo ĉesis ĉe tiuj ĉi vortoj. Ambaŭ junuloj forveturis tuj post la vespermanĝo. Sinjorino Kukŝin nerve kole-
-
-re, ne sen timo, sekvis ilin per rido: ŝia memamo estis profunde vundita per tio, ke neniu el ambaŭ turnis sian atenton al ŝi. ŝi restis en la balo pli longe ol ĉiuj, kaj matene en la kvara horo ŝi dancis kun Sitnikov polkon-mazurkon laŭ la
+La interparolo ĉesis ĉe tiuj ĉi vortoj. Ambaŭ junuloj forveturis tuj post la vespermanĝo. Sinjorino Kukŝin nerve kolere, ne sen timo, sekvis ilin per rido: ŝia memamo estis profunde vundita per tio, ke neniu el ambaŭ turnis sian atenton al ŝi. ŝi restis en la balo pli longe ol ĉiuj, kaj matene en la kvara horo ŝi dancis kun Sitnikov polkon-mazurkon laŭ la
 
 pariza maniero. Per tiu edifa spektaklo finiĝis la festo de la guberniestro.
 
 
 ĉapitro XV
 
-Ni vidu, al kia klaso de l’sudbestoj apartenas ĉi tiu persono”, diris en la sekvinta tago Bazarov al Arkadio, su-
-
-prenirante sur la ŝtuparo de la hotelo, kie loĝis sinjorino
+Ni vidu, al kia klaso de l’sudbestoj apartenas ĉi tiu persono”, diris en la sekvinta tago Bazarov al Arkadio, suprenirante sur la ŝtuparo de la hotelo, kie loĝis sinjorino
 
 Odincov. ”Mia nazo sentas, ke tie ĉi io ne estas en ordo.”
 
@@ -2803,9 +2728,7 @@ li siajn helajn okulojn.
 
 Anna Sergeevna Odincov estis filino de Sergej Nikolaiĉ
 
-Loktev, konata belulo, aferisto kaj kartludanto, kiu brilis kaj bruis dek kvin jarojn en Peterburgo kaj Moskvo kaj finis per tio, ke li sin plene ruinigis kaj estis devigita translokiĝi en la kamparon, kie li baldaŭ mortis, lasinte malgrandan heredaĵon al siaj du filinoj: Anna — dudekjara kaj Katerino — dek-
-
-dujara. Ilia patrino, apartenanta al la malriĉiĝinta familio de l’princo K., mortis en Peterburgo, kiam ŝia edzo ĝuis ankoraŭ plenan prosperon. La situacio de Anna post la morto de l’patro, estis tre malfacila. Brila eduko, kiun ŝi ricevis en Peterburgo, ne preparis ŝin al la zorgoj de la mastrumado, al la
+Loktev, konata belulo, aferisto kaj kartludanto, kiu brilis kaj bruis dek kvin jarojn en Peterburgo kaj Moskvo kaj finis per tio, ke li sin plene ruinigis kaj estis devigita translokiĝi en la kamparon, kie li baldaŭ mortis, lasinte malgrandan heredaĵon al siaj du filinoj: Anna — dudekjara kaj Katerino — dekdujara. Ilia patrino, apartenanta al la malriĉiĝinta familio de l’princo K., mortis en Peterburgo, kiam ŝia edzo ĝuis ankoraŭ plenan prosperon. La situacio de Anna post la morto de l’patro, estis tre malfacila. Brila eduko, kiun ŝi ricevis en Peterburgo, ne preparis ŝin al la zorgoj de la mastrumado, al la
 
 vivo en provinca angulo. ŝi konis absolute neniun en la tuta ĉirkaŭaĵo kaj de neniu povis peti konsilon. ŝia patro penis
 
@@ -2815,9 +2738,7 @@ ekloĝinte en la domo de la nevino, okupis ĉiujn plej belajn
 
 ĉambrojn, murmuris de la mateno ĝis la vespero, kaj eĉ en la
 
-ĝardeno promenis ne alie, ol akompanata de sia sola servutulo, malgaja lakeo en malnova flava livreo kun blua pasamen-
-
-to kaj en triangula ĉapelo. Anna pacience toleris ĉiujn kapricojn de la onklino kaj, ŝajnas, iom paciĝis kun la penso vel-ki en la provinca angulo … Sed la sorto ion alian destinis al ŝi. Okaze ekvidis ŝin iu Odincov, tre riĉa homo, kvardekses-jara, strangulo, hipohondriulo, dika kaj peza, cetere ne mal-saĝa kaj ne malbona; li enamiĝis kaj petis ŝian manon. ŝi
+ĝardeno promenis ne alie, ol akompanata de sia sola servutulo, malgaja lakeo en malnova flava livreo kun blua pasamento kaj en triangula ĉapelo. Anna pacience toleris ĉiujn kapricojn de la onklino kaj, ŝajnas, iom paciĝis kun la penso vel-ki en la provinca angulo … Sed la sorto ion alian destinis al ŝi. Okaze ekvidis ŝin iu Odincov, tre riĉa homo, kvardekses-jara, strangulo, hipohondriulo, dika kaj peza, cetere ne mal-saĝa kaj ne malbona; li enamiĝis kaj petis ŝian manon. ŝi
 
 konsentis esti lia edzino; li vivis kun ŝi ne pli multe ol ses
 
@@ -2929,9 +2850,7 @@ vilaĝo, kies kamentuboj superstaris la pajlajn tegmentojn. La sinjora domo esti
 
 — ĝi estas konata de ni sub la nomo de Aleksandra stilo. ĉi
 
-tiu domo ankaŭ estis flave kolorita kaj havis verdan tegmenton, blankajn kolonojn kaj frontonon kun blazono. La guber-
-
-nia ar˛itekto konstruis la domon kaj la preĝejon kun la apro-bo de la mortinta Odincov, kiu malamis ĉiujn vantajn kaj
+tiu domo ankaŭ estis flave kolorita kaj havis verdan tegmenton, blankajn kolonojn kaj frontonon kun blazono. La gubernia ar˛itekto konstruis la domon kaj la preĝejon kun la apro-bo de la mortinta Odincov, kiu malamis ĉiujn vantajn kaj
 
 modemajn novaĵojn, kiaj li nomis ilin. La domon ĉirkaŭis la
 
@@ -2979,9 +2898,7 @@ vizaĝo; ŝajnis, ke li neamike rigardas la gastojn.
 
 ”Kredeble tio estas li mem”, murmuretis Bazarov al Arkadio kaj farante grimacon per la nazo, li aldonis: ”ĉu ne pli bone estus forkuri!”
 
-Sed en la sama momento eniris la mastrino. ŝi portis malpezan bareĝan veston; la haroj, glate kombitaj post la ore-
-
-lojn, donis knabinan aspekton al ŝia pura kaj freŝa vizaĝo.
+Sed en la sama momento eniris la mastrino. ŝi portis malpezan bareĝan veston; la haroj, glate kombitaj post la orelojn, donis knabinan aspekton al ŝia pura kaj freŝa vizaĝo.
 
 ”Mi dankas vin, ke vi plenumis la parolon”, komencis ŝi,
 
@@ -3124,9 +3041,7 @@ flava ŝalo, kovranta preskaŭ tutan ŝian malgrasan korpon. La princidino amis 
 
 plilaŭtigante la voĉon.
 
-”Ree ĉi tiu hundo estas tie ĉi”, murmuris responde la maljunulino. Rimarkinte, ke la hundo faras du sendecidajn pa-
-
-sojn al ŝi, ŝi ekkriis: ”For, for!”
+”Ree ĉi tiu hundo estas tie ĉi”, murmuris responde la maljunulino. Rimarkinte, ke la hundo faras du sendecidajn pasojn al ŝi, ŝi ekkriis: ”For, for!”
 
 Katja alvokis la hundon kaj malfermis la pordon.
 
@@ -3343,9 +3258,7 @@ sinjorino Odincov en Bazarov, sento, kiu lin turmentis kaj
 
 kolerigis kaj kiun li tuj neus kun malestima rido kaj cinika insulto, se iu farus eĉ plej malgrandan aludon al la ebleco de tio, kio fariĝis en li. Bazarov estis granda amanto de l’virinoj kaj de la virina beleco, sed la amon en la ideala senco aŭ romantika, kia li nomis ĝin, li opiniis sensencaĵo, nepardonebla malsaĝo, la kavalirajn sentojn — kripleco aŭ malsano. Pli ol unu fojon li esprimis sian miron, kial oni ne metis en frenezulejon la kavaliron Toggenburg kun ĉiuj trubaduroj. ”Se
 
-virino plaĉas al vi”, diradis li, ”penu atingi la celon; se ŝi rifuzas, iru vian vojon, la tero estas sufiĉe granda.” Sinjorino Odincov plaĉis al li: la famoj, kurantaj pri ŝi, la libereco kaj sendependeco de ŝiaj opinioj, ŝia senduba prefero al li, tio ŝajnis favora, por li; tamen li baldaŭ komprenis, ke li ”ne atingos la celon”, sed sin deturni de ŝi li ne havis la forton; li rimarkis tion kun granda miro. Lia sango bolis, kiam li reme-
-
-moris ŝin; li facile ekregus sian sangon, sed io alia naskiĝis en li, kion li ne volis allasi, kion li ĉiam mokis, kio ribeligis lian tutan fierecon. En la interparoloj kun Anna Sergeevna li ankoraŭ pli forte ol antaŭe montris sian indiferentecon al tio romantika; sed restante sola kun ŝi, li kun indigno konstatis romantikulon en si mem. Tiam li iris en la arbaron kaj paŝis en ĝi per grandaj paŝoj, rompante la renkontatajn branĉojn
+virino plaĉas al vi”, diradis li, ”penu atingi la celon; se ŝi rifuzas, iru vian vojon, la tero estas sufiĉe granda.” Sinjorino Odincov plaĉis al li: la famoj, kurantaj pri ŝi, la libereco kaj sendependeco de ŝiaj opinioj, ŝia senduba prefero al li, tio ŝajnis favora, por li; tamen li baldaŭ komprenis, ke li ”ne atingos la celon”, sed sin deturni de ŝi li ne havis la forton; li rimarkis tion kun granda miro. Lia sango bolis, kiam li rememoris ŝin; li facile ekregus sian sangon, sed io alia naskiĝis en li, kion li ne volis allasi, kion li ĉiam mokis, kio ribeligis lian tutan fierecon. En la interparoloj kun Anna Sergeevna li ankoraŭ pli forte ol antaŭe montris sian indiferentecon al tio romantika; sed restante sola kun ŝi, li kun indigno konstatis romantikulon en si mem. Tiam li iris en la arbaron kaj paŝis en ĝi per grandaj paŝoj, rompante la renkontatajn branĉojn
 
 kaj insultante duonvoĉe sin kaj ŝin; aŭ li grimpis sur fojnama-son kaj obstine fermante la okulojn, devigis sin dormi kaj,
 
@@ -3411,9 +3324,7 @@ Elirinte el la domo, li per ambaŭ manoj ŝovis sian ĉapon
 
 Vespere en la sama tago sinjorino Odincov sidis en sia
 
-ĉambro kun Bazarov. Arkadio paŝis en la salono kaj aŭskultis la ludon de Katja. La princidino supreniris en sian ĉam-
-
-bron; ŝi ĝenerale malamis la gastojn, kaj precipe ĉi tiujn ”novajn senŝuulojn”, kiaj ŝi nomis ilin. En la paradaj ĉambroj ŝi nur koleretis; sed en sia ĉambro, antaŭ sia ĉambristino, ŝi
+ĉambro kun Bazarov. Arkadio paŝis en la salono kaj aŭskultis la ludon de Katja. La princidino supreniris en sian ĉambron; ŝi ĝenerale malamis la gastojn, kaj precipe ĉi tiujn ”novajn senŝuulojn”, kiaj ŝi nomis ilin. En la paradaj ĉambroj ŝi nur koleretis; sed en sia ĉambro, antaŭ sia ĉambristino, ŝi
 
 iafoje verŝis tiajn insultojn, ke la kufo kun la garnaĵo saltis sur ŝia kapo. Sinjorino Odincov sciis ĉion ĉi.
 
@@ -3558,9 +3469,7 @@ Sinjorino Odincov ree ekridetis.
 
 Bazarov leviĝis. La lampo malforte lumis en la mezo de la
 
-mallumiĝinta, bonodora, izolita ĉambro. La kurteno, de tempo al tempo balanciĝanta, enlasis internen la ekscitantan fre-
-
-ŝecon de la nokto, — ekstere estis aŭdebla ĝia mistera murmureto. Sinjorino Odincov estis tute senmova, sed sekreta
+mallumiĝinta, bonodora, izolita ĉambro. La kurteno, de tempo al tempo balanciĝanta, enlasis internen la ekscitantan freŝecon de la nokto, — ekstere estis aŭdebla ĝia mistera murmureto. Sinjorino Odincov estis tute senmova, sed sekreta
 
 
 ekscito ekregis ŝin iom post iom. Bazarov sentis la samon. Li komprenis subite, ke li estas sola kun juna, bela virino…
@@ -3671,9 +3580,7 @@ Bazarov leviĝis.
 
 ŝiaj okuloj haltis sur Bazarov; ŝajnis, ke ŝi atente rigardas lin.
 
-Li trapaŝis la ĉambron, poste subite proksimiĝis al ŝi, rapide diris ”adiaŭ”, premis ŝian manon tiel, ke ŝi preskaŭ ek-
-
-kriis, kaj eliris. ŝi levis siajn kungluiĝintajn fingrojn al la lipoj, blovis sur ilin, kaj rapide salte leviĝinte de la seĝo, sin direktis per rapidaj paŝoj al la pordo, kvazaŭ dezirante revoki Eŭgenon… La ĉambristino eniris kun karafo sur arĝenta pleto. Sinjorino Odincov haltis, ordonis al ŝi foriri, ree sidiĝis kaj komencis mediti. ŝia harligo malligiĝis kaj falis sur ŝian ŝultron, kvazaŭ nigra serpento. La lampo longe ankoraŭ brilis en la
+Li trapaŝis la ĉambron, poste subite proksimiĝis al ŝi, rapide diris ”adiaŭ”, premis ŝian manon tiel, ke ŝi preskaŭ ekkriis, kaj eliris. ŝi levis siajn kungluiĝintajn fingrojn al la lipoj, blovis sur ilin, kaj rapide salte leviĝinte de la seĝo, sin direktis per rapidaj paŝoj al la pordo, kvazaŭ dezirante revoki Eŭgenon… La ĉambristino eniris kun karafo sur arĝenta pleto. Sinjorino Odincov haltis, ordonis al ŝi foriri, ree sidiĝis kaj komencis mediti. ŝia harligo malligiĝis kaj falis sur ŝian ŝultron, kvazaŭ nigra serpento. La lampo longe ankoraŭ brilis en la
 
 
 ĉambro de Anna Sergeevna kaj longe ŝi restis senmova, kondukante de tempo al tempo la fingrojn sur la manoj, kiujn
@@ -3732,9 +3639,7 @@ seĝo, sur kiu ŝi sidis hieraŭ. Ankaŭ Bazarov okupis sian hie-raŭan lokon.
 
 ”Kia estas la titolo de la libro?” komencis ŝi post mallonga silento.
 
-”Pelouse et Frémy: Notions générales …” respondis Bazarov. ”Mi povas ankaŭ rekomendi al vi: Ganot. Traité élémen-
-
-taire de physique experimentale1. En la lasta verko la desegnaĵoj estas pli klaraj kaj entute la lernolibro . .
+”Pelouse et Frémy: Notions générales …” respondis Bazarov. ”Mi povas ankaŭ rekomendi al vi: Ganot. Traité élémentaire de physique experimentale1. En la lasta verko la desegnaĵoj estas pli klaraj kaj entute la lernolibro . .
 
 ”Eŭgeno Vasiliĉ, pardonu al mi. Sed mi invitis vin tien ne
 
@@ -3892,9 +3797,7 @@ kaj ĉu ŝi ne suspektis ion … ”Mi estas kulpa”, diris ŝi voĉe,
 
 ”Ne”, decidis ŝi fine. ”Dio scias, kien tio alkondukus; oni ne povas ŝerci kun tio; tamen la trankvileco estas la plej bona afero en la mondo.”
 
-ŝia trankvileco ne estis skuita; sed ŝi malĝojiĝis kaj eĉ verŝis kelke da larmoj, mem ne sciante kial; certe ne la ricevita ofendo estis la kaŭzo. ŝi ne sentis sin ofendita; ĝustadire ŝi sentis sin kulpa. Sub la influo de diversaj malklaraj sentoj; de la konscio pri la pasanta vivo, de deziro de io nova, ŝi devigis sin iri ĝis certa limo, devigis sin rigardi trans ĝin kaj ekvidis tie eĉ ne senfundaĵon, sed malplenon … aŭ abomena-
-
-ĵon.
+ŝia trankvileco ne estis skuita; sed ŝi malĝojiĝis kaj eĉ verŝis kelke da larmoj, mem ne sciante kial; certe ne la ricevita ofendo estis la kaŭzo. ŝi ne sentis sin ofendita; ĝustadire ŝi sentis sin kulpa. Sub la influo de diversaj malklaraj sentoj; de la konscio pri la pasanta vivo, de deziro de io nova, ŝi devigis sin iri ĝis certa limo, devigis sin rigardi trans ĝin kaj ekvidis tie eĉ ne senfundaĵon, sed malplenon … aŭ abomenaĵon.
 
 
 ĉapitro XIX
@@ -3957,9 +3860,7 @@ Malfacile estas esprimi per vortoj, kiel la juna progresulo
 
 enkuris en la ĉambron, kvazaŭ koturno. Decidinte, kun sia
 
-kutima trudemo, veturi en la bienon al la virino, kiun li apenaŭ konis, kiu neniam lin invitis, sed ĉe kiu, laŭ la kolektitaj de li sciigoj, gastis tiel inteligentaj kaj proksimaj homoj, li tamen tremis ĝis la medolo de l’ostoj kaj anstataŭ diri la antaŭe pre-paritajn senkulpiĝojn kaj salutojn, li balbutis ian sensenca-
-
-ĵon, ke Eŭdoksio Kukŝin sendis lin por ekscii pri la farto de Anna Sergeevna, kaj ke Arkadio, ankaŭ ĉiam parolis pri ŝi
+kutima trudemo, veturi en la bienon al la virino, kiun li apenaŭ konis, kiu neniam lin invitis, sed ĉe kiu, laŭ la kolektitaj de li sciigoj, gastis tiel inteligentaj kaj proksimaj homoj, li tamen tremis ĝis la medolo de l’ostoj kaj anstataŭ diri la antaŭe pre-paritajn senkulpiĝojn kaj salutojn, li balbutis ian sensencaĵon, ke Eŭdoksio Kukŝin sendis lin por ekscii pri la farto de Anna Sergeevna, kaj ke Arkadio, ankaŭ ĉiam parolis pri ŝi
 
 kun plej grandaj laŭdoj … ĉe tiuj ĉi vortoj li implikiĝis kaj tiel konfuziĝis, ke li okupis lokon sur sia propra ĉapelo. Tamen, ĉar neniu forpelis lin kaj Anna Sergeevna eĉ prezentis lin al la fratino kaj princidino, li baldaŭ retrovis la egalpezon kaj komencis babili. La apero de homa malsaĝo estas ofte utila
 
@@ -3969,9 +3870,7 @@ ol ordinare.
 
 ”Mi povas nun ripeti al vi”, diris, kuŝante en la lito, Arkadio al Bazarov, kiu ankaŭ senvestigis sin: ”Kial vi estas tiel malĝoja? Sendube, vi plenumis ian sanktan devon?”
 
-De iom da tempo inter la junuloj regis la pseŭdo-indiferenta mokado, kiu ĉiam estas signo de sekreta nekontente-
-
-co aŭ de neesprimitaj suspektoj.
+De iom da tempo inter la junuloj regis la pseŭdo-indiferenta mokado, kiu ĉiam estas signo de sekreta nekontenteco aŭ de neesprimitaj suspektoj.
 
 ”Morgaŭ mi veturos al la patro”, diris Bazarov.
 
@@ -4474,9 +4373,7 @@ kupron aŭ kolofonon — ne eble estis distingi; krom tio la
 
 muŝoj estis forte tedaj. Ordinare juna knabo, korta servisto, forpelis ilin per granda verda branĉeto, sed tiun ĉi fojon Vasilij Ivanoviĉ forsendis lin, timante la malaprobon de la junaj progresuloj. Arina Vlasievna trovis tempon por sin feste vesti; ŝi surmetis altan kufon kun silkaj rubandoj kaj bluan galon kun surpentritaj floroj. ŝi ree ekploris, rigardante Enjugan, sed la edzo ne bezonis admoni ŝin: ŝi mem tuj viŝis la
 
-larmojn por ne makuli la galon. Manĝis nur la junuloj; la ge-mastroj jam antaŭ longe tagmanĝis. Servis Fedka, kiun forte ĝenis la botoj, helpis lin ĝiba virino kun vira vizaĝo, nomita Anfisuŝka, kiu administris la provizejon, la hejmajn birdojn kaj estis samtempe lavistino. Vasilij Ivanoviĉ dum la tuta tagmanĝo promenis en la ĉambro kaj kun perfekte feliĉa, eĉ ra-
-
-dianta vizaĝo parolis pri la danĝeroj, kiujn li antaŭvidis de la politiko de Napoleono kaj de la komplikita itala problemo.
+larmojn por ne makuli la galon. Manĝis nur la junuloj; la ge-mastroj jam antaŭ longe tagmanĝis. Servis Fedka, kiun forte ĝenis la botoj, helpis lin ĝiba virino kun vira vizaĝo, nomita Anfisuŝka, kiu administris la provizejon, la hejmajn birdojn kaj estis samtempe lavistino. Vasilij Ivanoviĉ dum la tuta tagmanĝo promenis en la ĉambro kaj kun perfekte feliĉa, eĉ radianta vizaĝo parolis pri la danĝeroj, kiujn li antaŭvidis de la politiko de Napoleono kaj de la komplikita itala problemo.
 
 Arina Vlasievna ne vidis Arkadion, ne regalis lin; apogante
 
@@ -4530,9 +4427,7 @@ kredis je ĉiuspecaj aŭguraĵoj, signoj, kontraŭsorĉoj kaj sonĝoj; ŝi kredi
 
 sankta salo, baldaŭa fino de la mondo, ŝi kredis, ke se en la tago de Pasko dum la nokta diservo la kandeloj ne estingiĝas, la poligono donos bonan rikolton, kaj ke la fungo ne kreskas plu, kiam ĝin vidis homa okulo; ŝi kredis, ke la diablo amas resti tie, kie estas multe da akvo, ke ĉiu hebreo havas sur la brusto sangan makulon; ŝi timis la musojn, viperojn, ranojn, paserojn, hirudojn, malvarman akvon, trablovon, ĉevalojn,
 
-karpojn, flavruĝajn homojn kaj nigrajn katojn kaj opiniis la grilojn kaj hundojn malpuraj estaĵoj; ŝi manĝis nek bovidaĵon, nek kolombojn, nek kankrojn, nek fromaĝon, nek aspa-
-
-ragojn, nek heliantajn tuberojn, nek leporojn, nek akvomelonojn, ĉar distranĉita akvomelono rememorigas la kapon de
+karpojn, flavruĝajn homojn kaj nigrajn katojn kaj opiniis la grilojn kaj hundojn malpuraj estaĵoj; ŝi manĝis nek bovidaĵon, nek kolombojn, nek kankrojn, nek fromaĝon, nek asparagojn, nek heliantajn tuberojn, nek leporojn, nek akvomelonojn, ĉar distranĉita akvomelono rememorigas la kapon de
 
 Johano Baptisto; pri la ostroj ŝi parolis ne alie ol kun tremo; 1 Rim. de trad: Duonfrenezaj vagantaj antaŭdiristoj.
 
@@ -4765,9 +4660,7 @@ brakon sub la kapon.
 
 ”Mi pensas: feliĉe vivas miaj gepatroj en la mondo! Mia
 
-patro, jam sesdekjara homo, klopodas, diskutas pri ”paliativaj rimedoj”, kuracas, ludas grandaniman kun la kampara-
-
-noj, — unuvorte ĝuas; ankaŭ mia patrino estas feliĉa: ŝia tago estas tiel plenigita de diversaj okupoj, de ’oh!’ kaj ’ah!’ ke ŝi ne havas tempon pripensi; kaj mi…”
+patro, jam sesdekjara homo, klopodas, diskutas pri ”paliativaj rimedoj”, kuracas, ludas grandaniman kun la kamparanoj, — unuvorte ĝuas; ankaŭ mia patrino estas feliĉa: ŝia tago estas tiel plenigita de diversaj okupoj, de ’oh!’ kaj ’ah!’ ke ŝi ne havas tempon pripensi; kaj mi…”
 
 ”Kaj vi?”
 
@@ -4800,9 +4693,7 @@ Trenu ĝin, amiko, trenul Ne atentu tion, ke ĝi kontraŭstaras, profitu tion, k
 
 Bazarov levis la kapon.
 
-”Nur per tio mi min gloras. Se mi mem ne rompis min, virinaĉo ne faros tion. Amen! Finite! Unu vorton plu vi ne aŭ-
-
-dos de mi pri tio.”
+”Nur per tio mi min gloras. Se mi mem ne rompis min, virinaĉo ne faros tion. Amen! Finite! Unu vorton plu vi ne aŭdos de mi pri tio.”
 
 Ambaŭ amikoj kuŝis silente dum kelke da minutoj.
 
@@ -5083,9 +4974,7 @@ iafoje dispremis ilin. Li sidiĝis ĉe la kartotablo kun esprimo de modera plezu
 
 Arina Vlasievna oni tute ne sciis kalkuli per arĝenta mono).
 
-ŝi sidis apud la filo (ŝi ne kartludis), kiel antaŭe apogis la mentonon sur la pugno kaj leviĝis nur por ordoni alporti ian frandaĵon. ŝi timis karesi la filon, kaj li ne kuraĝigis ŝin al tio; aliflanke ankaŭ Vasilij Ivanoviĉ konsilis al ŝi ne ”maltrankviligi”, lin: ”La junaj homoj ne amas tion”, ripetis li al ŝi. Superflue estas priskribi, kia estis la tagmanĝo en tiu tago; Timofeiĉ persone galopis frumatene por aĉeti ian specialan viandon; la inspektisto de la laboroj veturis en alian lokon, ser-
-
-ĉante lojtojn, perĉojn kaj kankrojn; sole por la fungoj la kamparaninoj ricevis kvardek du kuprajn kopekojn.
+ŝi sidis apud la filo (ŝi ne kartludis), kiel antaŭe apogis la mentonon sur la pugno kaj leviĝis nur por ordoni alporti ian frandaĵon. ŝi timis karesi la filon, kaj li ne kuraĝigis ŝin al tio; aliflanke ankaŭ Vasilij Ivanoviĉ konsilis al ŝi ne ”maltrankviligi”, lin: ”La junaj homoj ne amas tion”, ripetis li al ŝi. Superflue estas priskribi, kia estis la tagmanĝo en tiu tago; Timofeiĉ persone galopis frumatene por aĉeti ian specialan viandon; la inspektisto de la laboroj veturis en alian lokon, serĉante lojtojn, perĉojn kaj kankrojn; sole por la fungoj la kamparaninoj ricevis kvardek du kuprajn kopekojn.
 
 La okuloj de Arina Vlasievna esprimis ne sole sindonemon
 
@@ -5120,9 +5009,7 @@ Bazarov nur levis la ŝultrojn.
 
 ”Ne!” diris li en la sekvinta tago al Arkadio, ”mi forveturos de ĉi tie morgaŭ. Mi enuas ĉi tie; mi volas labori, kaj mi povas fari nenion. Mi revenos al vi, mi lasis tie ĉiujn miajn preparaĵojn. ĉe vi oni povas almenaŭ esti sola, kiam oni deziras. ĉi tie mia patro ripetas: ”Mia kabineto estas al via dispono, neniu malhelpos vin”, kaj li ne foriras de mi eĉ unu
 
-paŝon. Kaj mi sentus riproĉojn de la konscienco, se mi fermus mian pordon antaŭ lia nazo. Ankaŭ la patrino … Mi aŭ-
-
-das, kiel ŝi sopiras post la muro, kaj kiam mi eliras al ŝi, mi ne scias, kion al ŝi diri.”
+paŝon. Kaj mi sentus riproĉojn de la konscienco, se mi fermus mian pordon antaŭ lia nazo. Ankaŭ la patrino … Mi aŭdas, kiel ŝi sopiras post la muro, kaj kiam mi eliras al ŝi, mi ne scias, kion al ŝi diri.”
 
 ”ŝi forte ĉagreniĝos”, respondis Arkadio, ”ankaŭ via patro.”
 
@@ -5150,9 +5037,7 @@ bona signo. Tamen mi forveturos.”
 
 ”Kiel vi komunikos al ili la novaĵon? Ne facila estos la afe-ro. Ili ĉiam diskutas pri tio, kion ni faros post du semajnoj.”
 
-”Ne facila estas la afero. La diablo instigis min hodiaŭ inciti mian patron: antaŭ kelke da tagoj li ordonis vipi kamp-
-
-aranon — kaj li tre bone faris; jes, jes, ne rigardu min kun tia teruro, ĉar la kamparano estas plej granda ŝtelisto kaj drinkulo; sed mia patro tute ne supozis, ke mi scias pri la afero.
+”Ne facila estas la afero. La diablo instigis min hodiaŭ inciti mian patron: antaŭ kelke da tagoj li ordonis vipi kamparanon — kaj li tre bone faris; jes, jes, ne rigardu min kun tia teruro, ĉar la kamparano estas plej granda ŝtelisto kaj drinkulo; sed mia patro tute ne supozis, ke mi scias pri la afero.
 
 Li forte konfuziĝis, kaj nun mi estos devigita ĉagreni lin … Ne grave. Baldaŭ cikatriĝos la vundo!”
 
@@ -5288,9 +5173,7 @@ atendis ilin. Ili devis resti sufiĉe longe kaj kun sufiĉe malsaĝaj mienoj en 
 
 parolado kaj de ŝiaj movoj, ŝi ne tre ekĝojis. Ili rapidis konigi al ŝi, ke ili haltis en Nikolskoje, pasante en la urbon kaj ke post tri, kvar horoj ili daŭrigos la vojon. ŝi respondis nur per mallaŭta: ”ah”, petis Arkadion, ke li salutu sian patron en ŝia nomo kaj sendis serviston por peti la onklinon malsupreniri. La princidino venis tre dorma, kio donis ankoraŭ pli kole-ran esprimon al ŝia sulkiĝinta, maljuna vizaĝo. Katja estis
 
-malsaneta kaj ne forlasis sian ĉambron. Arkadio subite eksentis, ke li almenaŭ same forte deziras vidi Katjan, kiel sinjorinon Odincov mem. Kvar horoj pasis en sensignifa inter-
-
-parolo pri indiferentaj aferoj; Anna Sergeevna aŭskultis kaj parolis sen rideto. Nur en la momento de la adiaŭo la antaŭa amikeco kvazaŭ vekiĝis en ŝia koro.
+malsaneta kaj ne forlasis sian ĉambron. Arkadio subite eksentis, ke li almenaŭ same forte deziras vidi Katjan, kiel sinjorinon Odincov mem. Kvar horoj pasis en sensignifa interparolo pri indiferentaj aferoj; Anna Sergeevna aŭskultis kaj parolis sen rideto. Nur en la momento de la adiaŭo la antaŭa amikeco kvazaŭ vekiĝis en ŝia koro.
 
 ”Mi havas nun atakon de malgaja humoro”, diris ŝi, ”sed vi
 
@@ -5313,9 +5196,7 @@ La ĝenerala gaja ekscito infektis ankaŭ la servistojn. Dunjaŝa kuris tien kaj
 
 sonoris en la senmova aero; sed ekster la komenca koloraturo la klera lakeo sukcesis ludi nenion: la naturo rifuzis al li la muzikan talenton, kiel ĉiujn aliajn talentojn.
 
-Dume la vivo en Marino ruliĝis ne senskue, kaj la kompatinda Nikolao Petroviĉ havis multe da ĉagrenoj. La farmbie-
-
-no liveris pli kaj pli multe da ili — mizeraj, vulgaraj ĉagrenoj!
+Dume la vivo en Marino ruliĝis ne senskue, kaj la kompatinda Nikolao Petroviĉ havis multe da ĉagrenoj. La farmbieno liveris pli kaj pli multe da ili — mizeraj, vulgaraj ĉagrenoj!
 
 La dungitaj laboristoj fariĝis netolereblaj. Unuj postulis regu-ligon de la konto aŭ pligrandigon de la salajro; aliaj foriradis, post kiam ili ricevis antaŭpagon; la ĉevaloj malsaniĝis; la jun-gaĵo difektiĝis ĉiuminute; la laboroj estis plenumataj malzor-ge; draŝmaŝino, venigita el Moskvo, estis tro peza por esti
 
@@ -5324,9 +5205,7 @@ uzata; duono de la bestejo forbrulis, ĉar maljuna servistino, duonblinda, iris 
 poste, ke la malfeliĉo okazis tial, ke la mastro havis fantazi-ajn ideojn prepari neniam ankoraŭ ekzistintajn fromaĝojn
 
 
-kaj aliajn laktaĵojn. La intendanto fariĝis subite maldiligen-ta kaj eĉ komencis grasiĝi, kiel grasiĝas ĉiu ruso, kiu estas nutrata per ”libera pano.” Vidante de malproksime Nikolaon Petroviĉ, li ordinare penis montri sian fervoron kaj ĵetis spliton je preterkuranta porkido aŭ minacis duonnudan knabon; la ceteran tempon li plejparte dormis. La farmkamparanoj ne pagis ĝustatempe la farmpagon, ŝtelis lignon; pre-
-
-skaŭ ĉiunokte la gardistoj kaptis, iafoje post batalo, ĉevalojn, sin paŝtantajn sur la herbejoj de la bieno. Nikolao Petroviĉ fiksis monpunon por tio, sed la afero ordinare finiĝis per tio, ke la arestitaj ĉevaloj, nutrite dum du, tri tagoj en la stalo de Nikolao Petroviĉ, revenis al la kamparanoj. Por kroni laąo-son, la kamparanoj komencis malpaci unu kun alia: fratoj
+kaj aliajn laktaĵojn. La intendanto fariĝis subite maldiligen-ta kaj eĉ komencis grasiĝi, kiel grasiĝas ĉiu ruso, kiu estas nutrata per ”libera pano.” Vidante de malproksime Nikolaon Petroviĉ, li ordinare penis montri sian fervoron kaj ĵetis spliton je preterkuranta porkido aŭ minacis duonnudan knabon; la ceteran tempon li plejparte dormis. La farmkamparanoj ne pagis ĝustatempe la farmpagon, ŝtelis lignon; preskaŭ ĉiunokte la gardistoj kaptis, iafoje post batalo, ĉevalojn, sin paŝtantajn sur la herbejoj de la bieno. Nikolao Petroviĉ fiksis monpunon por tio, sed la afero ordinare finiĝis per tio, ke la arestitaj ĉevaloj, nutrite dum du, tri tagoj en la stalo de Nikolao Petroviĉ, revenis al la kamparanoj. Por kroni laąo-son, la kamparanoj komencis malpaci unu kun alia: fratoj
 
 postulis dividon, iliaj edzinoj ne povis plu vivi kune sub la sama tegmento; subite ekbolis pugnobatalo, sonis ĝenerala
 
@@ -5371,9 +5250,7 @@ ekbrilis la alta tegmento de la konata domo. ”Kion mi faras!”
 
 trakuris tra lia kapo. ”Sed mi ne povas reveni!” La ĉevaltrio akorde kuris; la veturigisto kriis kaj fajfis. Jen la ponto jam ekbruis sub la hufoj kaj radoj, jen la aleo de la tonditaj abioj
 
-… Roza virina vesto briletas en la malhela verdaĵo, juna vizaĝo rigardas de sub la malpeza franko de ombrelo … Li re-
-
-konis Katjan, ankaŭ ŝi rekonis lin. Arkadio, ordonis haltigi la galopantajn ĉevalojn, saltis el la kaleŝo kaj proksimiĝis al ŝi.
+… Roza virina vesto briletas en la malhela verdaĵo, juna vizaĝo rigardas de sub la malpeza franko de ombrelo … Li rekonis Katjan, ankaŭ ŝi rekonis lin. Arkadio, ordonis haltigi la galopantajn ĉevalojn, saltis el la kaleŝo kaj proksimiĝis al ŝi.
 
 ”Tio estas vi!” diris ŝi kaj malrapide ruĝiĝis. ”Ni iru al mia fratino, ŝi estas ĉi tie, en la ĝardeno; estos agrable al ŝi revidi vin.”
 
@@ -5411,10 +5288,7 @@ flankiris.
 
 Cetere, li iafoje petis permeson ĉeesti la eksperimentojn de Bazarov kaj foje li eĉ proksimigis sian parfumitan kaj zorge lavitan vizaĝon al la mikroskopo: li volis vidi, kiel diafana infuzorio glutas verdan polveron, kiel ĝi turnas kaj returnas
 
-ĝin per iaj rapidmovaj pugnetoj, kiuj estis fiksitaj en ĝia gorĝo. Multe pli ofte ol la frato vizitis Bazarovon Nikolao Petroviĉ; li venus ĉiutage por ”lerni”, kiel li nomis tion, sed la zor-181
-
-
-goj pri la bieno vokis lin aliloken. Li ne ĝenis la junan esplo-ranton de la naturo: li sidiĝis ie en angulo de
+ĝin per iaj rapidmovaj pugnetoj, kiuj estis fiksitaj en ĝia gorĝo. Multe pli ofte ol la frato vizitis Bazarovon Nikolao Petroviĉ; li venus ĉiutage por ”lerni”, kiel li nomis tion, sed la zorgoj pri la bieno vokis lin aliloken. Li ne ĝenis la junan esplo-ranton de la naturo: li sidiĝis ie en angulo de
 
 l’ĉambro kaj rigardis atente, iafoje permesante al si singardan demandon. Dum la tag- kaj vespermanĝoj, li penis direkti la
 
@@ -5753,9 +5627,7 @@ sango respondis Bazarov. ”Vi estas tute prava. Vi tute ne bezonas ofendi min. 
 
 povas resti ĝentilhomo. Mi akceptas vian provokon kiel ĝentilhomo.”
 
-”Perfekte”, respondis Paŭlo Petroviĉ kaj starigis la bastonon en angulo. ”Restas diri kelke da vortoj pri la kondiĉoj de nia duelo, sed antaŭe mi dezirus ekscii, ĉu vi opinias form-ale necesa ŝajnigi malpacan disputon, kiu povas esti pretek-
-
-sto al mia provoko?”
+”Perfekte”, respondis Paŭlo Petroviĉ kaj starigis la bastonon en angulo. ”Restas diri kelke da vortoj pri la kondiĉoj de nia duelo, sed antaŭe mi dezirus ekscii, ĉu vi opinias form-ale necesa ŝajnigi malpacan disputon, kiu povas esti preteksto al mia provoko?”
 
 ”Ne, ni lasu la formalaĵojn.”
 
@@ -5994,9 +5866,7 @@ mallevante la vunditon sur la herbon. ”Ni rigardu, kio estas?”
 
 Li prenis sian naztukon, viŝis la sangon, palpis ĉirkaŭ la vundo … La osto estas sendifekta — murmuris li tra la dentoj —
 
-la kuglo eniĝis ne profunde, nur unu muskolo, vastus externus, estas tuŝita. Post tri semajnoj li povos danci! … Tamen li svenis! Ah, ĉi tiuj nervaj homoj! Kiel maldika estas lia haŭ-
-
-to.”
+la kuglo eniĝis ne profunde, nur unu muskolo, vastus externus, estas tuŝita. Post tri semajnoj li povos danci! … Tamen li svenis! Ah, ĉi tiuj nervaj homoj! Kiel maldika estas lia haŭto.”
 
 ”Mortigita?” eksonis post lia dorso la tremanta voĉo de
 
@@ -6007,9 +5877,7 @@ Bazarov sin turnis.
 
 ”Iru, alportu akvon plej rapide, amiko, li vivos pli longe ol ni.”
 
-Sed la perfektigita servisto, ŝajne, ne komprenis liajn vortojn kaj restis senmova. Paŭlo Petroviĉ iom post iom malfer-
-
-mis la okulojn. ”Li agonias!” murmuretis Petro kaj faris la
+Sed la perfektigita servisto, ŝajne, ne komprenis liajn vortojn kaj restis senmova. Paŭlo Petroviĉ iom post iom malfermis la okulojn. ”Li agonias!” murmuretis Petro kaj faris la
 
 signon de l’kruco.
 
@@ -6056,9 +5924,7 @@ kiu kelke da minutoj antaŭ la duelo pelis preter Bazarov la
 
 ĉevalojn, kaj revenante sur la sama vojo, rimarkis la sinjorojn, demetis la ĉapon kaj flankiris.
 
-”Kiu povas scii!” respondis Bazarov, ”plej kredeble li pensas pri nenio. La rusa kamparano estas la sama mistera ne-
-
-konato, pri kiu tiel multe skribis sinjorino Radcliffe. Kiu povas kompreni lin! Li mem sin ne komprenas.”
+”Kiu povas scii!” respondis Bazarov, ”plej kredeble li pensas pri nenio. La rusa kamparano estas la sama mistera nekonato, pri kiu tiel multe skribis sinjorino Radcliffe. Kiu povas kompreni lin! Li mem sin ne komprenas.”
 
 ”Jen kia estas via opinio!” komencis Paŭlo Petroviĉ kaj subite ekkriis: ”Rigardu, kian malsaĝaĵon faris via Petro! Mia frato galopas tien ĉi!”
 
@@ -6099,9 +5965,7 @@ manĝo.
 
 Antaŭ la nokto li iom ekfebris kaj havis kapdoloron. Venis
 
-kuracisto el la urbo. (Nikolao Petroviĉ ne obeis la postulon de l’frato, kaj Bazarov mem ne deziris tion; li sidis la tutan tagon flava de la kolero en sia ĉambro kaj nur por plej mallonga tempo venadis al la malsanulo; dufoje li renkontis Fe-
-
-niĉkan, sed ŝi forkuris de li kun teruro). La nova kuracisto konsilis refreŝigan trinkaĵon kaj jesigis la aserton de Bazarov, ke neniu danĝero minacas. Nikolao Petroviĉ diris al li, ke lia frato sin vundis mem pro nesingardemo; la kuracisto respondis: ”hm!” sed ricevinte 25 rublojn en arĝenta mono, aldonis:
+kuracisto el la urbo. (Nikolao Petroviĉ ne obeis la postulon de l’frato, kaj Bazarov mem ne deziris tion; li sidis la tutan tagon flava de la kolero en sia ĉambro kaj nur por plej mallonga tempo venadis al la malsanulo; dufoje li renkontis Feniĉkan, sed ŝi forkuris de li kun teruro). La nova kuracisto konsilis refreŝigan trinkaĵon kaj jesigis la aserton de Bazarov, ke neniu danĝero minacas. Nikolao Petroviĉ diris al li, ke lia frato sin vundis mem pro nesingardemo; la kuracisto respondis: ”hm!” sed ricevinte 25 rublojn en arĝenta mono, aldonis:
 
 ”Vere, tio ofte okazas, jes.”
 
@@ -6286,17 +6150,13 @@ fraton! Por neniu en la mondo perfidu lin, aŭskultu nenies
 
 parolojn! Pripensu, kio povas esti pli terura ol ami kaj ne esti amata! Neniam forlasu mian malfeliĉan Nikolaon.”
 
-Sekiĝis la larmoj de Feniĉka kaj pasis ŝia timo — tiel granda estis ŝia miro. Sed kion ŝi sentis, kiam Paŭlo Petroviĉ, Paŭ-
-
-lo Petroviĉ mem alpremis ŝian manon al siaj lipoj kaj tiel tenis ĝin, ne kisante, sed nur konvulsie sopirante de tempo al tempo …
+Sekiĝis la larmoj de Feniĉka kaj pasis ŝia timo — tiel granda estis ŝia miro. Sed kion ŝi sentis, kiam Paŭlo Petroviĉ, Paŭlo Petroviĉ mem alpremis ŝian manon al siaj lipoj kaj tiel tenis ĝin, ne kisante, sed nur konvulsie sopirante de tempo al tempo …
 
 ”Granda Dio!” diris ŝi al si, ”ĉu tio ne estas atako de la malsano?”
 
 En tiu momento dolore tremis en li lia tuta perdita vivo.
 
-La ŝtuparo ekkrakis sub rapidaj paŝoj … Li forpuŝis Feniĉkan kaj ĵetis sian kapon sur la kusenon. La pordo mal-
-
-fermiĝis, kaj gaja, freŝa, ruĝvanga aperis Nikolao Petroviĉ.
+La ŝtuparo ekkrakis sub rapidaj paŝoj … Li forpuŝis Feniĉkan kaj ĵetis sian kapon sur la kusenon. La pordo malfermiĝis, kaj gaja, freŝa, ruĝvanga aperis Nikolao Petroviĉ.
 
 Mitja same freŝa kaj ruĝvanga, kiel la patro, saltis sole en ĉemizo sur lia brusto, alkroĉante siajn nudajn piedetojn al la grandaj butonoj de lia palto.
 
@@ -6352,9 +6212,7 @@ Nikolao Petroviĉ sin ĵetis por ĉirkaŭpreni la fraton.
 
 ”Pli singarde, pli singarde”, interrompis lin Paŭlo Petroviĉ.
 
-”Kompatu la piedon de via prudenta frato, kiu en sia kvindeka jaro duelis, kvazaŭ sub-leŭtenanto. Do la afero estas de-
-
-cidita: Feniĉka estos mia belle-soeur1”.
+”Kompatu la piedon de via prudenta frato, kiu en sia kvindeka jaro duelis, kvazaŭ sub-leŭtenanto. Do la afero estas decidita: Feniĉka estos mia belle-soeur1”.
 
 ”Mia kara Paŭlo! Sed kion diros Arkadio?”
 
@@ -6449,9 +6307,7 @@ Malnovaj restaĵoj! pensis Arkadio, se Bazarov aŭdus tion!
 
 ”Kiu ŝanĝos min? Vi!”
 
-”Kiu? Mia fratino, Porfiro Platoniĉ, kun kiu vi plu ne disputas; la onklino, kiun antaŭhieraŭ vi akompanis en la pre-
-
-ĝejon.”
+”Kiu? Mia fratino, Porfiro Platoniĉ, kun kiu vi plu ne disputas; la onklino, kiun antaŭhieraŭ vi akompanis en la preĝejon.”
 
 ”Mi ja ne povis rifuzi! Kio koncernas vian fratinon, ŝi mem, vi scias, en multaj aferoj konsentis kun Eŭgeno.”
 
@@ -6748,9 +6604,7 @@ estu ekscitita, tio estas al mi tute indiferenta. Romantikulo dirus: mi sentas, 
 
 ”Eŭgeno …”
 
-”Mia kara, la malfeliĉo ne estas tiel granda; kio ne tedas en la vivo! Kaj nun, ĉu ni ne devus adiaui unu la alian? De l’momento, kiam mi venis ĉi tien, mi sentas min abomene, kvazaŭ mi legus leterojn de Gogol al la edzino de la gubernies-
-
-tro de Kaluga. Mi ne ordonis maljungi la ĉevalojn.”
+”Mia kara, la malfeliĉo ne estas tiel granda; kio ne tedas en la vivo! Kaj nun, ĉu ni ne devus adiaui unu la alian? De l’momento, kiam mi venis ĉi tien, mi sentas min abomene, kvazaŭ mi legus leterojn de Gogol al la edzino de la guberniestro de Kaluga. Mi ne ordonis maljungi la ĉevalojn.”
 
 ”Kion vi diras! Tio estas ne ebla!”
 
@@ -6940,9 +6794,7 @@ ni vivis, ni estas lacaj; ni ambaŭ — kial ne diri tion — ni am-baŭ estas i
 
 ”Tion diras en vi … la fratino?” diris Bazarov kun akcento.
 
-”Kompreneble … sed kial ni staras? Ni iru. Kia stranga interparolo, ĉu ne vere? Kaj ĉu mi povis supozi, ke mi tiel parolos kun vi? Vi scias, ke mi vin timas … kaj samtempe mi kon-
-
-fidas al vi, ĉar en la realeco vi estas tre bona.”
+”Kompreneble … sed kial ni staras? Ni iru. Kia stranga interparolo, ĉu ne vere? Kaj ĉu mi povis supozi, ke mi tiel parolos kun vi? Vi scias, ke mi vin timas … kaj samtempe mi konfidas al vi, ĉar en la realeco vi estas tre bona.”
 
 ”Unue, mi tute ne estas bona; due, mi fariĝis por vi tute
 
@@ -7171,9 +7023,7 @@ pri la progreso, esperante, ke la temo estos agrabla por la filo; sed Bazarov re
 
 Iafoje Bazarov iris en la vilaĝon kaj kiel ordinare, kun mokoj, komencis interparolon kun kamparano: ”Nu”, diris li al
 
-li, ”prezentu al mi viajn opiniojn, amiko, pri la vivo; en vi, oni diras, estas la tuta forto kaj estonteco de Rusujo, de vi komenciĝos nova epoko de la historio, vi donos al ni nian veran lingvon kaj la leĝojn.” La kamparano aŭ respondis neni-
-
-on, aŭ diris vortojn, en la speco de jenaj: ”Ni povas … efektive, ĉar … tio dependas …”
+li, ”prezentu al mi viajn opiniojn, amiko, pri la vivo; en vi, oni diras, estas la tuta forto kaj estonteco de Rusujo, de vi komenciĝos nova epoko de la historio, vi donos al ni nian veran lingvon kaj la leĝojn.” La kamparano aŭ respondis nenion, aŭ diris vortojn, en la speco de jenaj: ”Ni povas … efektive, ĉar … tio dependas …”
 
 ”Vi klarigu al mi, kio estas via mir”, interrompis lin Bazarov, ”kaj ĉu ĝi estas la sama mir, kiu staras sur tri fiŝoj!”
 
@@ -7820,9 +7670,7 @@ malgranda kampara tombejo. Kiel preskaŭ ĉiuj niaj tombejoj,
 ĝi havas malĝojan aspekton; la kavojn, ĝin ĉirkaŭantajn, jam Ionge plenigas malbonaj herboj; la grizaj lignaj krucoj kliniĝis kaj putras sub siaj tegmentoj, iam koloritaj; la ŝtonaj
 
 
-platoj ĉiuj estas depuŝitaj, kvazaŭ iu puŝis ilin de malsupre; du, tri senfoliaj arboj donas apenaŭ iom da ombro; ŝafoj sen-pune vagas sur la tomboj … Sed inter ili estas unu, kiun tuŝas neniu homo, kiun piedpremas neniu besto; nur la birdoj sidiĝas sur ĝi kaj kantas ĉe la naskiĝo de la tago. Fera barilo ĝin ĉirkaŭas; du junaj abioj estas plantitaj ĉe ambaŭ ĝiaj ekstremoj: Eŭgeno Bazarov estas enterigita en ĉi tiu tombo. Al ĝi, el la proksima vilaĝo, ofte venas du kadukaj maljunuloj: edzo kun sia edzino. Subtenante unu la alian, ili iras per pezaj pa-
-
-ŝoj; ili proksimigas al la barilo, falas sur la genuojn, longe maldolĉe ploras, kaj Ionge, silente rigardas la mutan ŝtonon, sub kiu kuŝas ilia filo; ili interŝanĝas kelke da vortoj, viŝas la polvon de la ŝtono, ordigas la branĉojn de abio, ree preĝas, kaj ne povas forlasi ĉi tiun lokon, kie ili estas kvazaŭ pli proksime de sia filo, pli proksime de la rememoro pri li … ĉu ili-aj preĝoj, iliaj larmoj restos senfruktaj? ĉu la amo, la sankta, sindonema amo ne estas ĉiopova? Ho, ne! Kiel ajn pasia, pe-ka, ribela koro sin kaŝas en la tombo, la floroj, kreskantaj sur
+platoj ĉiuj estas depuŝitaj, kvazaŭ iu puŝis ilin de malsupre; du, tri senfoliaj arboj donas apenaŭ iom da ombro; ŝafoj sen-pune vagas sur la tomboj … Sed inter ili estas unu, kiun tuŝas neniu homo, kiun piedpremas neniu besto; nur la birdoj sidiĝas sur ĝi kaj kantas ĉe la naskiĝo de la tago. Fera barilo ĝin ĉirkaŭas; du junaj abioj estas plantitaj ĉe ambaŭ ĝiaj ekstremoj: Eŭgeno Bazarov estas enterigita en ĉi tiu tombo. Al ĝi, el la proksima vilaĝo, ofte venas du kadukaj maljunuloj: edzo kun sia edzino. Subtenante unu la alian, ili iras per pezaj paŝoj; ili proksimigas al la barilo, falas sur la genuojn, longe maldolĉe ploras, kaj Ionge, silente rigardas la mutan ŝtonon, sub kiu kuŝas ilia filo; ili interŝanĝas kelke da vortoj, viŝas la polvon de la ŝtono, ordigas la branĉojn de abio, ree preĝas, kaj ne povas forlasi ĉi tiun lokon, kie ili estas kvazaŭ pli proksime de sia filo, pli proksime de la rememoro pri li … ĉu ili-aj preĝoj, iliaj larmoj restos senfruktaj? ĉu la amo, la sankta, sindonema amo ne estas ĉiopova? Ho, ne! Kiel ajn pasia, pe-ka, ribela koro sin kaŝas en la tombo, la floroj, kreskantaj sur
 
 ĝi, pace rigardas nin per siaj senpekaj okuloj; ne sole pri la eterna trankvilo ili parolas al ni, pri la granda trankvilo de la
 
