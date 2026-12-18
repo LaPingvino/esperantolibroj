@@ -608,7 +608,7 @@ satif sans préposition, quand aucune amphibologie
 n’est à craindre.
 
 
-15. Les mots „étrangers�s c.-à-d. ceux que la plupart
+15. Les mots „étrangers” c.-à-d. ceux que la plupart
 
 des langues ont empruntés à la même source, ne
 
@@ -1058,9 +1058,9 @@ A) Das Alphabet
 
 ࡃ
 
-Anmerkung: ĝ lautet wie das englische g in „gentleman�s; ĵ — wie das
+Anmerkung: ĝ lautet wie das englische g in „gentleman”; ĵ — wie das
 
-französische „j�s in „journal�s; u — wie das kurze „u�s in „glauben�s (wird nur nach einem Vokal gebraucht). Bei mangelnden Typen im Druck
+französische „j” in „journal”; u — wie das kurze „u” in „glauben” (wird nur nach einem Vokal gebraucht). Bei mangelnden Typen im Druck
 
 ersetzt man ĉ, ĝ, ĥ, ĵ, ŝ, ŭ durch ch, gh, hh, jh, sh, u
 
@@ -1262,7 +1262,7 @@ Negation ne weggela¬en; z.B. mi nenioń vidís, ich
 
 habe Nichts geehen.
 
-13. Auf die Frage „wohin�s nehmen die Wörter die
+13. Auf die Frage „wohin” nehmen die Wörter die
 
 Im Briefwechel mit olchen Peronen, die der
 
@@ -1297,7 +1297,7 @@ Die Klarheit leidet keineswegs
 
 darunter, da doch daselbe in allen Sprachen
 
-gechieht, nämlich, da�s man in olchen Fällen eine
+gechieht, nämlich, daÃs man in olchen Fällen eine
 
 beliebige Präpoition gebraucht, wenn ie nur einmal
 
@@ -1357,21 +1357,21 @@ A) АЗБУКА
 
 Ĭĭ
 
-�sр�gмчаніе I. Буква h про�gзнос�gтся какъ h въ языкахъ
+Примчаніе I. Буква h произносится какъ h въ языкахъ
 
-н мецкомъ, лат�gнскомъ �g друг�gхъ; буква ŭ (которая употребля-ется
+н мецкомъ, латинскомъ и другихъ; буква ŭ (которая употребля-ется
 
-толкьо посл гласной), про�gзнос�gтся какъ корокое u въ н -мецкомъ
+толкьо посл гласной), произносится какъ корокое u въ н -мецкомъ
 
-слов kaufen �gл�g въ лат�gнскомъ laudo. Л�gца, не знаю-щія н�gкакой
+слов kaufen или въ латинскомъ laudo. Лица, не знаю-щія никакой
 
-другой азбук�g кром
+другой азбуки кром
 
 русской, могутъ на первыхъ порахъ
 
-про�gзнос�gть h какъ русское х, а ŭ какъ русское у.
+произносить h какъ русское х, а ŭ какъ русское у.
 
-�sр�gмчаніе II. Т�gпографі�g, не �gм ющія буквъ ĉ, ĝ, ĥ, ĵ, ŝ, ŭ,
+Примчаніе II. Типографіи, не им ющія буквъ ĉ, ĝ, ĥ, ĵ, ŝ, ŭ,
 
 могутъ на первыхъ порахъ употреблять ch, gh, hh, jh, sh, u.
 
@@ -1392,34 +1392,34 @@ B) ЧАСТИ РЧИ
 
 опредленный
 
-(la), од�gнаковый для всхъ
+(la), одинаковый для всхъ
 
 родовъ,
 
-падежей �g ч�gселъ.
+падежей и чиселъ.
 
-�sр�gмчаніе. Употребленіе члена такое же, какъ въ языкахъ
+Примчаніе. Употребленіе члена такое же, какъ въ языкахъ
 
-н мецкомъ, французскомъ �g друг�gхъ. Л�gца, для которыхъ
+н мецкомъ, французскомъ и другихъ. Лица, для которыхъ
 
 
-употребленіе члена представляетъ трудност�g, могутъ совершенно
+употребленіе члена представляетъ трудности, могутъ совершенно
 
 его не употреблять.
 
-2. Существ�gтельное всегда оканч�gвается на o. Для
+2. Существительное всегда оканчивается на o. Для
 
 образованія
 
 множественнаго
 
-ч�gсла
+числа
 
-пр�gбавляется
+прибавляется
 
-окончаніе j. �sадежей есть только два: �gмен�gтельнаго
+окончаніе j. Падежей есть только два: именительнаго
 
-пр�gбавленіемъ
+прибавленіемъ
 
 окончанія
 
@@ -1427,37 +1427,37 @@ n.
 
 Остальные
 
-падеж�g
+падежи
 
-выражаются помощью предлоговъ: для род�gтельнаго —
+выражаются помощью предлоговъ: для родительнаго —
 
-de (отъ), для дательнаго — al (къ), для твор�gтельнаго —
+de (отъ), для дательнаго — al (къ), для творительнаго —
 
-per (посредствомъ) �gл�g другіе предлог�g соотвт-ственно
+per (посредствомъ) или другіе предлоги соотвт-ственно
 
-смыслу. (�sр�gмры: patr| o отецъ, al patr| o отцу, patr| o| n
+смыслу. (Примры: patr| o отецъ, al patr| o отцу, patr| o| n
 
-отца (в�gн�gт. пад.), por patr| o| j для отцовъ, patr| o| j| n
+отца (винит. пад.), por patr| o| j для отцовъ, patr| o| j| n
 
-отцовъ, (в�gн�gт. пад.).
+отцовъ, (винит. пад.).
 
-3. �sр�gлагательное всегда оканч�gвается на a. �sадеж�g �g
+3. Прилагательное всегда оканчивается на a. Падежи и
 
-ч�gсла какъ у существ�gтельнаго. Сравн�g-тельная степень
+числа какъ у существительнаго. Сравни-тельная степень
 
 образуется помощью слова pli (бо-ле), а превосходная —
 
-plej (на�gболе); слово „чмъ�s перевод�gтся ol. (�sр�gм.: pli
+plej (наиболе); слово „чмъ” переводится ol. (Прим.: pli
 
 blank| a ol neĝ| o бле сха; mi hav| as la plej bon| a| n
 
-patr|in| o| n я �gмю самую лучшую мать).
+patr|in| o| n я имю самую лучшую мать).
 
-4. Ч�gсл�gтельныя кол�gчественныя (не скло-няются):
+4. Числительныя количественныя (не скло-няются):
 
-unu (1), du (2), tri (3), kvar (4), kvin (5) ses (6), sep (7), ok (8), naŭ (9), dek (10), cent (100), mil (1000). Десятк�g �g сотн�g
+unu (1), du (2), tri (3), kvar (4), kvin (5) ses (6), sep (7), ok (8), naŭ (9), dek (10), cent (100), mil (1000). Десятки и сотни
 
-образуются простымъ сліяніемъ ч�gсл�gтельныхъ. Для
+образуются простымъ сліяніемъ числительныхъ. Для
 
 образованія
 
@@ -1467,139 +1467,139 @@ unu (1), du (2), tri (3), kvar (4), kvin (5) ses (6), sep (7), ok (8), naŭ (9),
 
 окончаніе
 
-пр�gлагательнаго; для множ�g-тельныхъ — бставка obl,
+прилагательнаго; для множи-тельныхъ — бставка obl,
 
-дла дробныхъ — on, для соб�gрательныхь — op, для
+дла дробныхъ — on, для собирательныхь — op, для
 
-раздл�gтельныя — слово po. Кром того могутъ быть
+раздлительныя — слово po. Кром того могутъ быть
 
-ч�gсл�gтельныя существ�g-тельныя �g нарчныя. (�sр�g-
+числительныя существи-тельныя и нарчныя. (При-
 
 мры: Kvin| cent tri| dek tri = 533; kvar| a четвертый; unu| o
 
-ед�gн�gца; du| e во вторыхъ; tri| obl| a тройной, kvar| on| o
+единица; du| e во вторыхъ; tri| obl| a тройной, kvar| on| o
 
-четверть; du| op| e вдвоемъ; po kvin по пят�g).
+четверть; du| op| e вдвоемъ; po kvin по пяти).
 
-5. Мсто�gменія л�gчныя: mi (я), vi (вы, ты), li (онъ), ŝi
+5. Мстоименія личныя: mi (я), vi (вы, ты), li (онъ), ŝi
 
-(она), ĝi (оно; о вешье �gл�g о ж�gво-тномъ), si (себя), ni
+(она), ĝi (оно; о вешье или о живо-тномъ), si (себя), ni
 
-(мы), ili (он�g, он), oni (бес-л�gчное множественнаго
+(мы), ili (они, он), oni (бес-личное множественнаго
 
-ч�gсла); пр�gтяжательныя образуются пр�gбавленіемъ
+числа); притяжательныя образуются прибавленіемъ
 
-окончанія пр�gлагательнаго. Склоненіе какъ у сущес-
+окончанія прилагательнаго. Склоненіе какъ у сущес-
 
-тв�gтельныхъ (�sр�gмры: mi| n меня (в�gн�gт.); mi| a мой).
+твительныхъ (Примры: mi| n меня (винит.); mi| a мой).
 
-6. Глаголъ по л�gцамъ �g ч�gсламъ не �gзмнается
+6. Глаголъ по лицамъ и числамъ не измнается
 
-(напр�gм.: mi far| as я длаю, la patr| o far| as отецъ длаетъ,
+(наприм.: mi far| as я длаю, la patr| o far| as отецъ длаетъ,
 
-ili far| as он�g длаютъ). Формы глагола:
+ili far| as они длаютъ). Формы глагола:
 
-a) Настоящее время пр�gн�gмаетъ окончаніе as
+a) Настоящее время принимаетъ окончаніе as
 
-(напр�gмръ: mi far| as я длаю).
+(напримръ: mi far| as я длаю).
 
-b) �sрошедшее — is (li far|is онъ длатъ).
+b) Прошедшее — is (li far|is онъ длатъ).
 
-c) Будущее — os (ili far| os он�g будутъ длать).
+c) Будущее — os (ili far| os они будутъ длать).
 
 ĉ) Условное наклоненіе — us (ŝi far| us она бы длала).
 
-d) �sовел�gтельное наклоненіе — u (far| u длай, д-
+d) Повелительное наклоненіе — u (far| u длай, д-
 
 лайте).
 
 e) Неопредленное наклоненіе — i (far|i д-лать).
 
-�sр�gчастія (�g депр�gчастія)
+Причастія (и депричастія)
 
-f) Дйств�gт. залога настоящаго времен�g — ant (far|
+f) Дйствит. залога настоящаго времени — ant (far|
 
 ant| a длающій, far| ant| e длая).
 
-g) Дйствут. залога прошедш. времен�g — int (far|int| a
+g) Дйствут. залога прошедш. времени — int (far|int| a
 
 славшій).
 
-ĝ) Дйств�gт. залога будущ. времен�g — ont (far| ont| a
+ĝ) Дйствит. залога будущ. времени — ont (far| ont| a
 
 который сдлаетъ).
 
-h) Страдат. залога настоящ. времен�g — at (far| at| a
+h) Страдат. залога настоящ. времени — at (far| at| a
 
 сдлаемый).
 
-ĥ) Страдат. залога прошедш. времен�g — it (far|it| a
+ĥ) Страдат. залога прошедш. времени — it (far|it| a
 
 сдланный).
 
-i) Страдат. залога будущ. времен�g — ot (far| ot| a
+i) Страдат. залога будущ. времени — ot (far| ot| a
 
-�gмющій быть сдланнымъ).
+имющій быть сдланнымъ).
 
 Вс формы страдательнаго залога образуются по-
 
-мощью соотвтственной формы глагола est (быть) �g
+мощью соотвтственной формы глагола est (быть) и
 
-пр�gчастія страдательнаго залога дан-наго глагола;
+причастія страдательнаго залога дан-наго глагола;
 
-предлогъ пр�g этомъ употре-бляется de (�sр�gмръ: ŝi est|
+предлогъ при этомъ употре-бляется de (Примръ: ŝi est|
 
-as am| at| a de ĉiu| j она люб�gма всм�g).
+as am| at| a de ĉiu| j она любима всми).
 
-7. Нарчія оканч�gваются на e. Степен�g сравненія какъ у
+7. Нарчія оканчиваются на e. Степени сравненія какъ у
 
-пр�gлагательныхъ (�sр�gмръ: mi| a frat| o pli bon| e kant| as
+прилагательныхъ (Примръ: mi| a frat| o pli bon| e kant| as
 
 ol mi мой братъ лучше меня поетъ).
 
-8. �sредлог�g вс требуютъ �gмен�gтельнаго падежа.
+8. Предлоги вс требуютъ именительнаго падежа.
 
-C) ОБЩІЯ �sРАВИЛА.
+C) ОБЩІЯ ПРАВИЛА.
 
-9. Каждое слово ч�gтается такъ, какъ оно на-п�gсано.
+9. Каждое слово читается такъ, какъ оно на-писано.
 
-10. Удареніе всегда наход�gтся на предпосл-днемъ
+10. Удареніе всегда находится на предпосл-днемъ
 
 слов.
 
-11. Сложныя слова образуются простымъ сліяп�gемъ
+11. Сложныя слова образуются простымъ сліяпиемъ
 
-словъ (главное на конц), которыя п�gшутся вмст, но
+словъ (главное на конц), которыя пишутся вмст, но
 
 отдляются
 
 другъ отъ друга черточкой1.). Грам-
 
-мат�gческія окончанія разсматр�gваются также какъ
+матическія окончанія разсматриваются также какъ
 
 самостоятельныя
 
 слова
 
-(�sр�gмръ:
+(Примръ:
 
 vapor|ŝip|
 
 o,
 
-пароходъ — �gзъ vapor паръ, ŝip корабль, o окончаніе
+пароходъ — изъ vapor паръ, ŝip корабль, o окончаніе
 
-существ�gтельныхъ).
+существительныхъ).
 
-12. �sр�g другомъ отр�gцательномъ слов отр�g-цаніе ne
+12. При другомъ отрицательномъ слов отри-цаніе ne
 
-опускается (�sр�gмръ: mi neniam vid|is я н�gкогда не
+опускается (Примръ: mi neniam vid|is я никогда не
 
-в�gдалъ).
+видалъ).
 
-13. На вопросъ „куда�s слова пр�gн�gмаютъ окончаніе
+13. На вопросъ „куда” слова принимаютъ окончаніе
 
-в�gн�gтельнаго падежа (�sр�gмры: tie тамъ — tie| n туда;
+винительнаго падежа (Примры: tie тамъ — tie| n туда;
 
 Varsovi| o| n въ Варшаву).
 
@@ -1611,29 +1611,29 @@ Varsovi| o| n въ Варшаву).
 
 .
 
-14. Каждый предлогъ �gмтъ опредленное постоянное
+14. Каждый предлогъ имтъ опредленное постоянное
 
-значеніе; есл�g же нужно употреб�gть предлогъ, а прямой
+значеніе; если же нужно употребить предлогъ, а прямой
 
-смыслъ не указываетъ, какой �gменно, то употребляется
+смыслъ не указываетъ, какой именно, то употребляется
 
 предлогъ je, который самостоятельнаго значенія не
 
-�gметъ (�sр�gмры: ĝoj|i je tio радоваться этому; rid|i je tio
+иметъ (Примры: ĝoj|i je tio радоваться этому; rid|i je tio
 
-смяться надъ эт�gмъ; enu| o je la patr| uj| o тоска по
+смяться надъ этимъ; enu| o je la patr| uj| o тоска по
 
-род�gн �g т. д.).
+родин и т. д.).
 
 Ясность отъ этофо не страдаетъ, потому что во всхъ
 
-языкахъ въ эт�gхъ случаяхъ употреб-ляется какой
+языкахъ въ этихъ случаяхъ употреб-ляется какой
 
-угодно предлогъ, л�gшь бы обычай далъ ему санкцію; въ
+угодно предлогъ, лишь бы обычай далъ ему санкцію; въ
 
 междунатодномъ же язык санкція на вс подобные
 
-случа�g дана одному предлогу je.
+случаи дана одному предлогу je.
 
 Вмсто
 
@@ -1645,29 +1645,29 @@ je
 
 также
 
-употреб�gть
+употребить
 
-в�gн�gтельный падежъ.
+винительный падежъ.
 
-15. Такъ называемыя "�gностранныя" слова, т.е. такія,
+15. Такъ называемыя "иностранныя" слова, т.е. такія,
 
-которыя больш�gнствомъ языковъ взяты �gзъ одного
+которыя большинствомъ языковъ взяты изъ одного
 
-чужого �gсточн�gка, употребляются въ международномъ
+чужого источника, употребляются въ международномъ
 
-язык безъ �gзмненія, пр�gн�gмая только орографію этого
+язык безъ измненія, принимая только орографію этого
 
-языка; но пр�g разл�gчныхъ словахъ одного корня лучше
+языка; но при различныхъ словахъ одного корня лучше
 
-употреблять безъ �gзмненія толкьо основное слово, а
+употреблять безъ измненія толкьо основное слово, а
 
-другія образовать по прав�gламъ международнаго языка
+другія образовать по правиламъ международнаго языка
 
-(�sр�gмръ: театръ — teatr| o, но театральный — teatr| a).
+(Примръ: театръ — teatr| o, но театральный — teatr| a).
 
-16. Окончанія существ�gтельнаго �g члена могутъ быть
+16. Окончанія существительнаго и члена могутъ быть
 
-опущены �g замнены апострофомъ (�sр�gмры: dom’ вм.
+опущены и замнены апострофомъ (Примры: dom’ вм.
 
 dom| o; de l’mond| o вм. de la mond| o.
 
@@ -1933,13 +1933,13 @@ ALFABETO
 
 ÊË
 
-Þ�s
+ÞÃs
 
 ĝç
 
 ö÷
 
-Ğ�s
+ĞÄs
 
 Įį
 
@@ -2052,9 +2052,9 @@ patro estas tajloro.
 
 patro père | father | Vater | отецъ | ojciec.
 
-o marque le substantif | ending of nouns (substantive) | bezeichnet das Substantiv | означаетъ существ�g-тельное | oznacza rzeczownik.
+o marque le substantif | ending of nouns (substantive) | bezeichnet das Substantiv | означаетъ существи-тельное | oznacza rzeczownik.
 
-kaj et | and | und | �g | i.
+kaj et | and | und | и | i.
 
 frato frère | brother | Bruder | братъ | brat.
 
@@ -2068,7 +2068,7 @@ bezeichnet das Präsens | означаетъ настоящее время гл�
 
 oznacza czas teraźniejszy.
 
-besto animal | beast | thier | ж�gвотное | zwierzę.
+besto animal | beast | thier | животное | zwierzę.
 
 rozo rose | rose | rose | роза | roźa.
 
@@ -2077,15 +2077,15 @@ floro fleur |flower | blume |цвтъ, цвтокъ | kwiat.
 kolombo pigeon | dove | taube | голубь | Gołąb’.
 
 
-birdo oiseau | bird |Vogel | nт�gца | ptak.
+birdo oiseau | bird |Vogel | nтица | ptak.
 
 la article défini (le, la, les) | the | bestimmter Artikel (der, die, das) | членъ
 
-опред ленный (по русск�g не перевод�gтся) | przedimek określny
+опред ленный (по русски не переводится) | przedimek określny
 
 (nie tłómaczy się).
 
-aparteni appartenir | belong | gehören | пр�gнадлежатъ | należeć.
+aparteni appartenir | belong | gehören | принадлежатъ | należeć.
 
 al à | to | zu (ersetzt zugleich den Dativ) | къ (зам няетъ также
 
@@ -2093,13 +2093,13 @@ al à | to | zu (ersetzt zugleich den Dativ) | къ (зам няетъ такж�
 
 suno soleil | sun | sonne | солнце | słońce.
 
-brili briller | shine | Glänzen | бл�gстать | błyszczeć.
+brili briller | shine | Glänzen | блистать | błyszczeć.
 
 sana sain, en santé | well, healthy | Gesund | здоровый | zdrowy.
 
 a marque l’adjectif | termination of adjectives | bezeichnet das Adjektiv |
 
-означаетъ пр�gлагательное | oznacza przymiotnik.
+означаетъ прилагательное | oznacza przymiotnik.
 
 tajloro tailleur | tailor | schneider | nортной | krawiec.
 
@@ -2117,7 +2117,7 @@ kaj plumo. — Jen estas pomo. — Jen estas la pomo, kiun
 
 mi trovis. — Sur la tero kuŝas ŝtono.
 
-infano enfant | child | kind | д�gтя | dziecię.
+infano enfant | child | kind | дитя | dziecię.
 
 ne non, ne, ne... pas | no, not | nicht, nein | не, нтъ | nie.
 
@@ -2131,11 +2131,11 @@ plori pleurer | mourn, weep | weinen | nлакать | płakać.
 
 ĉielo ciel | heaven | himmel | небо | niebo.
 
-blua bleu | blue | blau | с�gній | niebieski.
+blua bleu | blue | blau | синій | niebieski.
 
 kie où | where | wo | гд | Gdzie.
 
-libro livre | book | buch | кн�gга | księga, książka.
+libro livre | book | buch | книга | księga, książka.
 
 krajono crayon | pencil | bleistift | карандашъ | ołówek.
 
@@ -2157,13 +2157,13 @@ kiu qui lequel, laquelle | who, which | wer, welcher | кто, который | 
 
 n marque l’accusatif ou complement direct | ending of the objective |
 
-bezeichnet den Accusativ | означаетъ в�gн�gтельный падежъ |
+bezeichnet den Accusativ | означаетъ винительный падежъ |
 
 oznacza przypadek czwarty.
 
 mi je, moi | I |ich | я | ja.
 
-trovi trouver | find | finden | наход�gть | znajdować.
+trovi trouver | find | finden | находить | znajdować.
 
 is marque le passé | ending of past tense in verbs | bezeichnet die
 
@@ -2185,29 +2185,29 @@ kun leono estas danĝere. — Kiu kuraĝas rajdi sur
 
 leono? — Mi parolas pri leono.
 
-forta fort | strong | stark, kräftig | с�gльный | silny, mocny.
+forta fort | strong | stark, kräftig | сильный | silny, mocny.
 
 dento dent | tooth | zahn | зубъ | ząb.
 
 j marque le pluriel | sign of the plural | bezeichnet die Mehrzahl |
 
-означаетъ множественное ч�gсло | oznacza liczbę mnogą.
+означаетъ множественное число | oznacza liczbę mnogą.
 
 de de | of, from |von; ersetzt auch den Genitiv | отъ; замняетъ также
 
-род�gтельный падежъ | od; zastępuje też przypadek drugi.
+родительный падежъ | od; zastępuje też przypadek drugi.
 
 akra aigu | sharp | scharf | острый | ostry.
 
 doni donner | Give | Geben | давать | dawać.
 
-u marque l’impératif | ending of the imperative in verbs | bezeichnet den Imperativ | означаетъ повел�gтельное наклоненіе | oznacza tryb
+u marque l’impératif | ending of the imperative in verbs | bezeichnet den Imperativ | означаетъ повелительное наклоненіе | oznacza tryb
 
 rozkazujący.
 
 mano main | hand | hand | рука | ręka.
 
-vidi voir | see | sehen | в�gдть | widzieć.
+vidi voir | see | sehen | видть | widzieć.
 
 resti rester | remain | bleiben | остваваться | pozostawać.
 
@@ -2221,14 +2221,14 @@ e marque l’adverbe | ending of adverbs | endung des Adverbs | окончані
 
 kuraĝa courageux | courageous, daring | kühn, dreist | смлый | smialy.
 
-rajdi aller à cheval | ride | reiten | зд�gть верхомъ | jeździć konno.
+rajdi aller à cheval | ride | reiten | здить верхомъ | jeździć konno.
 
 i marque l’infinitif | termination of the intinitive in verbs | bezeichnet den Intinitiv | означаетъ неопредленное наклоненіе | oznacza tryb
 
 bezokoliczny słowa.
 
 
-paroli parler | speak | sprechen | говор�gть | mówić.
+paroli parler | speak | sprechen | говорить | mówić.
 
 pri sur, touchant, de | concerning, about |von, über | о, объ | o.
 
@@ -2256,11 +2256,11 @@ diri dire | say | sagen | сказать | powiadać.
 
 ke que | that (conj.) | dass | что | że.
 
-diligenta diligent, assidu | diligent | fleissig | nр�gлежный | pilny.
+diligenta diligent, assidu | diligent | fleissig | nрилежный | pilny.
 
-ami aimer | love | lieben | люб�gть | lubić, kochać.
+ami aimer | love | lieben | любить | lubić, kochać.
 
-veni venir | come | kommen | nр�gход�gть | przychodzić.
+veni venir | come | kommen | nриходить | przychodzić.
 
 kune ensemble | together | zusammen | вм ст | razem, wraz.
 
@@ -2268,9 +2268,9 @@ filo fils | son | sohn | сынъ | syn.
 
 stari être debout | stand | stehen | стоять | stać.
 
-apud auprès de | near by | neben, an | nр�g, возл | przy, obok.
+apud auprès de | near by | neben, an | nри, возл | przy, obok.
 
-pura pur, propre | clean, pure | rein | ч�gстый | czysty.
+pura pur, propre | clean, pure | rein | чистый | czysty.
 
 koni connaître | know, recognise | kennen | знать (быть знакомымъ) |
 
@@ -2328,15 +2328,15 @@ agrabla agréable | agreeable | angenehm | nріятный | przyjemny.
 
 akvo eau | water | wasser | вода | woda.
 
-ĉar car, parce que | for | weil, da, denn | �gбо, такъ какъ | albowiem, ponieważ.
+ĉar car, parce que | for | weil, da, denn | ибо, такъ какъ | albowiem, ponieważ.
 
-ili ils, elles | they | sie (Mehrzahl) | он�g, он | oni, one.
+ili ils, elles | they | sie (Mehrzahl) | они, он | oni, one.
 
 voli vouloir | wish, will | wollen | xот ть | chcieć.
 
-trinki boire | drink | trinken | n�gть | pić.
+trinki boire | drink | trinken | nить | pić.
 
-knabo garçon | boy | knabe | мальч�gкъ | chłopiec.
+knabo garçon | boy | knabe | мальчикъ | chłopiec.
 
 for loin, hors | forth, out | fort | nрочь | precz.
 
@@ -2350,11 +2350,11 @@ aŭdi entendre | hear | hören | слышать | słyszeć.
 
 orelo oreille | ear | ohr | ухо | ucho.
 
-lerni apprendre | learn | lernen | уч�gться | uczyć się.
+lerni apprendre | learn | lernen | учиться | uczyć się.
 
 tial c’est pourquoi | therefore | darum, deshalb | nотому | dla tego.
 
-bati battre | beat | schlagen | б�gть | bić.
+bati battre | beat | schlagen | бить | bić.
 
 ricevi recevoir, obtenir | obtain, get, receive | bekommen, erhalten |
 
@@ -2364,22 +2364,22 @@ avo grand-père | Grandfather | Grossvater | д дъ, ддушка | dziad,
 
 dziadek.
 
-iri aller | Go | Gehen | �gдт�g |iść.
+iri aller | Go | Gehen | идти |iść.
 
 nun maintenant | now | jetzt | теперь | teraz.
 
 onklo oncle | uncle | onkel | дядя | wuj, stryj.
 
-legi lire | read | lesen | ч�gтать | czytać.
+legi lire | read | lesen | читать | czytać.
 
 sed mais | but | aber, sondern | но, а | lecz.
 
 li il, lui | he | er | онъ | on.
 
-skribi écrire | write | schreiben | n�gсать | pisać.
+skribi écrire | write | schreiben | nисать | pisać.
 
 
-letero lettre, épître | letter | brief | n�gсьмо | list.
+letero lettre, épître | letter | brief | nисьмо | list.
 
 § 10.
 
@@ -2425,7 +2425,7 @@ juna jeune |young | jung | молодой | młody.
 
 fraŭlo homme non marié | bachelor | unverheiratheter Herr | xолостой
 
-господ�gнъ | kawaler.
+господинъ | kawaler.
 
 in marque le féminin; ex.: patro père — patrino mère | ending offeminine words; e.g. patro father — patrino mother | bezeichnet das weibliche
 
@@ -2433,7 +2433,7 @@ Geschlecht; z.B. patro Vater — patrino Mutter; fianĉo Bräutigam —
 
 fianĉino Braut | означаетъ женскійполъ; напр. patro отецъ —
 
-patrino мать; fianĉo жен�gхъ — fianĉino невста | oznacza płeć
+patrino мать; fianĉo женихъ — fianĉino невста | oznacza płeć
 
 żeńską; np. patro ojciec — patrino matka; koko kogut — kokino
 
@@ -2449,9 +2449,9 @@ mia mon | my | mein | мой | mój.
 
 amiko ami | friend | freund | другъ | przyjaciel.
 
-bela beau | beautiful | schön, hübsch | крас�gвый, прекрасный | piękny, ładny.
+bela beau | beautiful | schön, hübsch | красивый, прекрасный | piękny, ładny.
 
-historio histoire | history, story | Geschichte | �gсторія | historja.
+historio histoire | history, story | Geschichte | исторія | historja.
 
 obstina entêté, obstiné | obstinate | eigensinnig | упрямый | uparty.
 
@@ -2461,7 +2461,7 @@ vi vous, toi, tu |you |Ihr, du, Sie | вы, ты | wy, ty.
 
 tago jour | day | tag | день | dzień.
 
-sinjoro monsieur | sir, Mr. | herr | господ�gнъ | pan.
+sinjoro monsieur | sir, Mr. | herr | господинъ | pan.
 
 mateno matin | morning | morgen | утро | poranek.
 
@@ -2491,17 +2491,17 @@ pli plus | more | mehr | бол е, больше | więcej.
 
 lakto lait | milk | milch | молоко | mleko.
 
-nutri nourrir | nourish | nähren | n�gтать | karmić, pożywiać.
+nutri nourrir | nourish | nähren | nитать | karmić, pożywiać.
 
 ol que (dans une comparaison) | than | als | ч мъ | niź.
 
-vino vin |vine | wein | в�gно | wino.
+vino vin |vine | wein | вино | wino.
 
-havi avoir | have | haben | �gм ть | mieć.
+havi avoir | have | haben | им ть | mieć.
 
 freŝa frais, récent | fresh | frisch | св жій | świeźy.
 
-erari errer | err, mistake | irren | ош�gбаться, блуждать | błądzić, mylić się.
+erari errer | err, mistake | irren | ошибаться, блуждать | błądzić, mylić się.
 
 mal marque les contraires; ex. bona bon — malbona mauvais; estimi
 
@@ -2511,15 +2511,15 @@ malbona evil; estimi esteem — malestimi despise | bezeichnet einen
 
 geraden Gegensatz; z.B. bona gut — malbona schlecht; estimi —
 
-schätzen — malestimi verachten | прямо прот�gвоположно; напр.
+schätzen — malestimi verachten | прямо противоположно; напр.
 
 bona хорошій — malbona дурной; estimi уважать — malestimi
 
-през�gрать | oznacza preciwieństwo;np. bona dobry — malbona zły;
+презирать | oznacza preciwieństwo;np. bona dobry — malbona zły;
 
 estimi poważać — malestimi gardzić.
 
-el de, d’entre, é-, ex- | from, out from | aus | �gзъ | z.
+el de, d’entre, é-, ex- | from, out from | aus | изъ | z.
 
 ĉiu chacun | each, every one | jedermann | всякій, каждый | wszystek,
 
@@ -2528,7 +2528,7 @@ każdy.
 ĉiuj tous | all | alle | вс | wszyscy.
 
 
-plej le plus | most | am meisten | на�gболе | najwięcej.
+plej le plus | most | am meisten | наиболе | najwięcej.
 
 tiel ainsi, de cette manière | thus, so | so | такъ | tak.
 
@@ -2562,7 +2562,7 @@ trovi.
 
 feino fée | fairy | Fee | фея | wieszczka.
 
-unu un | one | ein, eins | од�gнъ | jeden.
+unu un | one | ein, eins | одинъ | jeden.
 
 vidvo veuf | widower | Wittwer | вдовецъ | wdowiec.
 
@@ -2572,7 +2572,7 @@ simila semblable | like, similar | ähnlich | похожій | podobny.
 
 karaktero caractère | character | Charakter | характеръ | charakter.
 
-vizaĝo visage | face | Gesicht | л�gцо | twarz.
+vizaĝo visage | face | Gesicht | лицо | twarz.
 
 povi pouvoir | be able, can | können | мочь | módz.
 
@@ -2582,11 +2582,11 @@ ambaŭ l’un et l’autre | both | beide | оба | obaj.
 
 fiera fier, orgueilleux | proud | stolz | гордый | dumny.
 
-oni on | one, people, they | man | безл�gчное мсто�gменіе
+oni on | one, people, they | man | безличное мстоименіе
 
-множественнаго ч�gсла | zaimek nieosobisty liczby mnogiej.
+множественнаго числа | zaimek nieosobisty liczby mnogiej.
 
-vivi vivre | live | leben | ж�gть | żyć.
+vivi vivre | live | leben | жить | żyć.
 
 plena plein | full, complete | voll | полный | pełny.
 
@@ -2600,9 +2600,9 @@ goodness; viro man — vireco manliness; virino woman — virineco
 
 womanliness | Eigenschaft; z.B. bona gut — boneco Güte; virino
 
-Weib — virineco Weiblichkeit | качество �gл�g состояніе; напр. bona
+Weib — virineco Weiblichkeit | качество или состояніе; напр. bona
 
-добрый — boneco доброта; virino женщ�gна — virineco
+добрый — boneco доброта; virino женщина — virineco
 
 женственность | przymiot; np. bona dobry — boneco dobroć;
 
@@ -2663,11 +2663,11 @@ fari faire | do | thun, machen | длать | robić.
 
 nur seulement, ne... que | only (adv.) | nur | только | tylko.
 
-promeni se promener | walk, promenade | spazieren | прогул�gваться |
+promeni se promener | walk, promenade | spazieren | прогуливаться |
 
 spacerować.
 
-tri trois | three | drei | тр�g | trzy.
+tri trois | three | drei | три | trzy.
 
 hundo chien | dog | Hund | песъ, собака | pies.
 
@@ -2677,7 +2677,7 @@ dek dix | ten | zehn | десять | dziesięć.
 
 fingro doigt | finger | Finger | палецъ | palec.
 
-alia autre | other | ander | �gной | inny.
+alia autre | other | ander | иной | inny.
 
 kvin cinq | five | fünf | пять | pięć.
 
@@ -2695,7 +2695,7 @@ naŭ neuf (9) | nine | neun | девять | dziewięć.
 
 ses six | six | sechs | шесть | sześć.
 
-minuto minute | minute | Minute | м�gнута | minuta.
+minuto minute | minute | Minute | минута | minuta.
 
 horo heure | hour | Stunde | часъ | godzina.
 
@@ -2721,7 +2721,7 @@ semajno semaine | week | Woche | педля | tydzień.
 
 Dio Dieu | God | Gott | Богъ | Bóg.
 
-elekti hoisir | choose | wählen | выб�gрать | wybierać.
+elekti hoisir | choose | wählen | выбирать | wybierać.
 
 ĝi cela, il, elle | it | es, dieses | оно, это | ono, to.
 
@@ -2729,7 +2729,7 @@ sankta saint | holy | heilig | святой, священный | święty.
 
 krei créer | create | schaffen, erschaffen | создавать | stwarzać.
 
-dato date | date | Datum | ч�gсло (мсяца) | data.
+dato date | date | Datum | число (мсяца) | data.
 
 Marto Mars | March | März | Мартъ | Marzec.
 
@@ -2737,9 +2737,9 @@ naski enfanter, faire naître | bear, produce | gebären | рождать | rodz
 
 it marque le participe passé passif | ending of past part. pass. in verbs |
 
-bezeichnet das Participium perfecti passivi | означаетъ пр�gчастіе
+bezeichnet das Participium perfecti passivi | означаетъ причастіе
 
-прошедшаго времен�g страдат. залога | oznacza imiesłów bierny
+прошедшаго времени страдат. залога | oznacza imiesłów bierny
 
 czasu przeszłego.
 
@@ -2771,21 +2771,21 @@ reinigen; bruli brennen (selbst) — bruligi brennen (etwas) | длать
 
 чмъ
 
-н�gбудь, застав�gть длать; напр. pura ч�gстый —purigi
+нибудь, заставить длать; напр. pura чистый —purigi
 
-ч�gст�gть; bruli горть — bruligi жеть | robić czemś; np. pura
+чистить; bruli горть — bruligi жеть | robić czemś; np. pura
 
 czysty — purigi czyścić; bruli palić się — bruligi palić.
 
 ordinara ordinaire | ordinary | gewöhnlich | обыкновенный | zwyczajny.
 
-persono personne | person | Person | особа, л�gцо | osoba.
+persono personne | person | Person | особа, лицо | osoba.
 
 tiu celui-là | that | jener | тотъ | tamten.
 
 ĉi ce qui est le plus près; ex. tiu celui-là — tiu ĉi celui-ci | denotes proximity; e. g. tiu that — tiu ĉi this; tie there — tie ĉi here | nächste Hinweisung; z. B. tiu jener — tiu ĉi dieser; tie dort — tie ĉi hier |
 
-бл�gжайшее указаніе; напр. tiu тотъ — tiu ĉi этотъ; tie тамъ — tie ĉi
+ближайшее указаніе; напр. tiu тотъ — tiu ĉi этотъ; tie тамъ — tie ĉi
 
 здсь | wskazanie najbliższe; np. tiu tamten — tiu ĉi ten; tie tam — tie ĉi tu.
 
@@ -2801,9 +2801,9 @@ eine
 
 Vergösserung oder Steigerung; z.B. pordo Thür — pordego Thor;
 
-varma warm — varmega heiss | означаетъ увел�gченіе �gл�g
+varma warm — varmega heiss | означаетъ увеличеніе или
 
-ус�gленіе степен�g; напр. mano рука — manego руч�gще; varma
+усиленіе степени; напр. mano рука — manego ручище; varma
 
 теплый — varmega горячій | oznacza zwiększenie lub wzmocnienie
 
@@ -2820,17 +2820,17 @@ tempo temps (durée) | time | Zeit | время | czas.
 
 teruro terreur, effroi | terror | Schrecken | ужасъ | przerażenie.
 
-kontraŭ contre | against | gegen | прот�gвъ | przeciw.
+kontraŭ contre | against | gegen | противъ | przeciw.
 
 devi devoir | ought, must | müssen | долженствовать | musieć.
 
-kuiri faire cuire | cook | kochen | вар�gть | gotować.
+kuiri faire cuire | cook | kochen | варить | gotować.
 
 ej marque le lieu spécialement affecté à... ex. preĝi prier — preĝejo église; kuiri faire cuire — kuirejo cuisine | place of an action; e.g. kuiri
 
-cook — kuirejo kitchen | Ort für...; z.B. kuiri kochen — kuirejo Küche; preĝi beten — preĝejo Kirche | мсто для...; напр. kuiri вар�gть —
+cook — kuirejo kitchen | Ort für...; z.B. kuiri kochen — kuirejo Küche; preĝi beten — preĝejo Kirche | мсто для...; напр. kuiri варить —
 
-kuirejo кухня; preĝi мол�gться — preĝejo церковь | miejsce dla...; np.
+kuirejo кухня; preĝi молиться — preĝejo церковь | miejsce dla...; np.
 
 kuiri gotować — kuirejo kuchnia; preĝi modlić się — preĝejo kościół.
 
@@ -2842,9 +2842,9 @@ denotes duration of action; e.g. danco dance — dancado dancing |
 
 bezeichnet die Dauer der Thätigkeit; z.B. danco der Tanz — dancado
 
-das Tanzen | означаетъ продолж�gтельность дйствія: напр. iri
+das Tanzen | означаетъ продолжительность дйствія: напр. iri
 
-�gдт�g — iradi ход�gть, хаж�gвать | oznacza trwanie czynności; np. iri
+идти — iradi ходить, хаживать | oznacza trwanie czynności; np. iri
 
 iść — iradi chodzić.
 
@@ -2856,7 +2856,7 @@ inter entre, parmi | between, among | zwischen | между | między.
 
 afero affaire | affair | Sache, Angelegenheit | дло | sprawa.
 
-feliĉa heureux | happy | glücklich | счастл�gвый | szczęśliwy.
+feliĉa heureux | happy | glücklich | счастливый | szczęśliwy.
 
 fojo fois | time (e. g. three times etc.) | Mal | разъ | raz.
 
@@ -2864,19 +2864,19 @@ fojo fois | time (e. g. three times etc.) | Mal | разъ | raz.
 
 tre très | very | sehr | очень | bardzo.
 
-proksima proche, près de | near | nahe | бл�gзкій | blizki.
+proksima proche, près de | near | nahe | близкій | blizki.
 
 loko place, lieu | place | Ort | мсто | miejsce.
 
-porti porter | pack, carry | tragen | нос�gть | nosić.
+porti porter | pack, carry | tragen | носить | nosić.
 
 n marque l’accusatif et le lieu ou où l’on va | ending of the objective, also marks direction towards | bezeichnet den Accusativ, auch die
 
-Richtung | означаетъ в�gн�gт. падежъ, а также направленіе |
+Richtung | означаетъ винит. падежъ, а также направленіе |
 
 oznacza przypadek czwarty, również kierunek.
 
-kruĉo cruche | pitcher | Krug | кувш�gнъ | dzban.
+kruĉo cruche | pitcher | Krug | кувшинъ | dzban.
 
 § 14.
 
@@ -2928,7 +2928,7 @@ on marque les nombres fractionnaires; ex. kvar quatre — kvarono le quart
 
 Bruchzahlwort; z.B. kvar vier — kvarono Viertel | означаетъ
 
-ч�gсл�gтельное дробное; напр. kvar четыре — kvarono четверть |
+числительное дробное; напр. kvar четыре — kvarono четверть |
 
 liczebnik ułamkowy; np. kvar cztery — kvarono ćwierć.
 
@@ -2936,7 +2936,7 @@ da de (après les mots marquant mesure, poids, nombre) | is used instead of de a
 
 nach Mass, Gewicht u. drgl bezeichnenden Wörtern | замняетъ
 
-род�gтельный падежъ посл словъ, означающ�gхъ мру, всъ �g т. д |
+родительный падежъ посл словъ, означающихъ мру, всъ и т. д |
 
 zastępuje przypadek drugi po słowach oznaczających miarę, wagę i. t.
 
@@ -2944,40 +2944,40 @@ p.
 
 urbo ville | town | Stadt | городъ | miasto.
 
-loĝi habiter, loger | lodge | wohnen | ж�gть, кварт�gровать | mieszkać.
+loĝi habiter, loger | lodge | wohnen | жить, квартировать | mieszkać.
 
 ant marque le participe actif | ending of pres. part. act. in verbs |
 
-bezeichnet das Participium praes. act | означаетъ пр�gчасіе насто-
+bezeichnet das Participium praes. act | означаетъ причасіе насто-
 
-ящаго времен�g дйств. залога | oznacza imieslów czynny czasu
+ящаго времени дйств. залога | oznacza imieslów czynny czasu
 
 teraźniejsz.
 
 
 aĉeti acheter | buy | kaufen | покупать | kupować.
 
-aŭ ou | or | oder | �gл�g | albo, lub.
+aŭ ou | or | oder | или | albo, lub.
 
 kulero cuillère | spoon | Löffel | ложка | łyżka.
 
-forko fourchette | fork | Gabel | в�gлы, в�gлка | widły, widelec.
+forko fourchette | fork | Gabel | вилы, вилка | widły, widelec.
 
 re de nouveau, de retour | again, back | wieder, zurück | снова, назадъ |
 
 znowu, napowrót.
 
-mono argent (monnaie) | money | Geld | деньг�g | pieniądze.
+mono argent (monnaie) | money | Geld | деньги | pieniądze.
 
-prunti prêter | lend, borrow | leihen, borgen | взаймы давать �gл�g брать |
+prunti prêter | lend, borrow | leihen, borgen | взаймы давать или брать |
 
 pożyczać.
 
-danki remercier | thank | danken | благодар�gть | dziękować.
+danki remercier | thank | danken | благодарить | dziękować.
 
 por pour | for | für | для, за | dla, za.
 
-peti prier | request, beg | bitten | прос�gть | prosić.
+peti prier | request, beg | bitten | просить | prosić.
 
 ankaŭ aussi | also | auch | также | także.
 
@@ -2993,17 +2993,17 @@ obl marque l’adjectif numéral multiplicatif; ex. du deux — duobla double |
 
 Vervielfachungszahlwort; z.B. du zwei — duobla zweifach |
 
-означаетъ ч�gсл�gтельное множ�gтельное; напр. du два — duobla
+означаетъ числительное множительное; напр. du два — duobla
 
 двойной | oznacza liczebnik wieloraki; np. du dwa — duobla
 
 podwójny.
 
-pagi payer | pay | zahlen | плат�gть | płacić.
+pagi payer | pay | zahlen | платить | płacić.
 
 ŝtofo étoffe | stuff, matter, goods | Stoff | вещество, матерія | materja, materjał.
 
-kosti coûter | cost | kosten | сто�gть | kosztować.
+kosti coûter | cost | kosten | стоить | kosztować.
 
 ĉiam toujours | always | immer | всегда | zawsze.
 
@@ -3013,7 +3013,7 @@ together |
 
 Sammelzahlwort; z.B. du zwei — duope selbander, zwei zusammen |
 
-означаетъ ч�gсл�gтельное соб�gрательное; напр. du два — duope
+означаетъ числительное собирательное; напр. du два — duope
 
 вдвоемъ | oznacza liczebnik zbiorowy; np. du dwa — duope we
 
@@ -3025,9 +3025,9 @@ venki vaincre | conquer | siegen | побждать | zwyciężać.
 
 ataki attaquer | attack | angreifen | нападать | atakować.
 
-paĝo page (d’un livre) | page | Seite (Buch-) | стран�gц | stronica.
+paĝo page (d’un livre) | page | Seite (Buch-) | страниц | stronica.
 
-se si | if | wenn | есл�g | jeźeli.
+se si | if | wenn | если | jeźeli.
 
 fini finir | end, finish | enden, beendigen | кончать | kończyć.
 
@@ -3063,11 +3063,11 @@ knabino). "Mi faras al vi donacon," daŭrigis la feino, "ke ĉe ĉiu vorto, kiun
 
 multekosta ŝtono."
 
-fonto source | fountain | Quelle | �gсточн�gкъ | żródło.
+fonto source | fountain | Quelle | источникъ | żródło.
 
 riĉa riche | rich | reich | богатый | bogaty.
 
-viro homme (sexe) | man | Mann | мужч�gна, мужъ | mężczyzna, mąż.
+viro homme (sexe) | man | Mann | мужчина, мужъ | mężczyzna, mąż.
 
 volonte volontiers | willingly | gern | охотно | chętnie.
 
@@ -3089,7 +3089,7 @@ trankvila tranquille | quiet | ruhig | спокойный | spokojny.
 
 soifi avoir soif | thirst | dursten | жаждать | pragnąć.
 
-donaci faire cadeau | make a present | schenken | дар�gть | darować.
+donaci faire cadeau | make a present | schenken | дарить | darować.
 
 preni prendre | take | nehmen | брать | brać.
 
@@ -3097,9 +3097,9 @@ formo forme | form | Form | форма | forma, kształt.
 
 vilaĝo village | village | Dorf | деревня | wieś.
 
-ĝentila gentil, poli | polite, gentle | höflich | вжл�gвый | grzeczny.
+ĝentila gentil, poli | polite, gentle | höflich | вжливый | grzeczny.
 
-ĉe chez | at | bei | у, пр�g | u, przy.
+ĉe chez | at | bei | у, при | u, przy.
 
 
 § 16.
@@ -3140,7 +3140,7 @@ il instrument; ex. tondi tondre — tondilo ciseaux; pafi tirer (coup de feu) �
 
 Werkzeug; z.B. tondi scheeren — tondilo Scheere; pafi schieesen —
 
-pafilo Flinte | орудіе; напр. tondi стр�gчь — tondilo ножн�gцы; pafi
+pafilo Flinte | орудіе; напр. tondi стричь — tondilo ножницы; pafi
 
 стрлять — pafilo ружье | narzędzie; np. tondi strzydz — tondilo
 
@@ -3156,11 +3156,11 @@ voli vouloir | wish, will | wollen | хотть | chcieć.
 
 fidela fidèle | faithful | treu | врный | wierny.
 
-vero vérité | true | Wahrheit | �gст�gна | prawda.
+vero vérité | true | Wahrheit | истина | prawda.
 
-vintro hiver | winter | Winter | з�gма | zima.
+vintro hiver | winter | Winter | зима | zima.
 
-hejti chauffer, faire du feu | heat (vb.) | heizen | топ�gть (печку) | palić (w piecu).
+hejti chauffer, faire du feu | heat (vb.) | heizen | топить (печку) | palić (w piecu).
 
 forno fourneau, poële, four | stove | Ofen | печь, печка | piec.
 
@@ -3204,24 +3204,24 @@ frue de bonne heure | early | früh | рано | rano, wcześnie.
 
 pardoni pardonner | forgive | verzeihen | прощать | przebaczać.
 
-longa long | long | lang | долгій, дл�gнный | długi.
+longa long | long | lang | долгій, длинный | długi.
 
 salti sauter, bondir | leap, jump | springen | прыгать | skakać.
 
 perlo perle | pearl | Perle | жемчугъ | perła.
 
-granda grand | great, tall | gross | большой, вел�gкій | wielki, duźy.
+granda grand | great, tall | gross | большой, великій | wielki, duźy.
 
 diamanto diamant | diamond | Diamant | алмазъ | djament.
 
-miri s’étonner, admirer | wonder | sich wundern | уд�gвляться | dziwić się.
+miri s’étonner, admirer | wonder | sich wundern | удивляться | dziwić się.
 
 ŝajni sembler | seem | scheinen | казаться | wydawać się.
 
 nomi nommer, appeler | name, nominate | nennen | называть | naźywać.
 
 
-naiva naïf | naïve | naiv | на�gвный | naiwny.
+naiva naïf | naïve | naiv | наивный | naiwny.
 
 okazi avoir lieu, arriver | happen | vorfallen | случаться | zdarzać się.
 
@@ -3275,7 +3275,7 @@ kuri courir | run | laufen | бгать | biegać, lecieć.
 
 vespero soir | evening | Abend | вечеръ | wieczór.
 
-ĉu est-ce que | whether | ob | л�g, разв | czy.
+ĉu est-ce que | whether | ob | ли, разв | czy.
 
 edzo mari, époux | married person, husband | Gemahl | супругъ |
 
@@ -3289,7 +3289,7 @@ vesti vêtir, habiller | clothe | ankleiden | одвать | odziewać, ubierać
 
 mem même (moi-, toi-, etc.) | self | selbst | самъ | sam.
 
-zorgi avoir soin | care, be anxious | sorgen | забот�gться | troszczyć się.
+zorgi avoir soin | care, be anxious | sorgen | заботиться | troszczyć się.
 
 gardi garder | guard | hüten | стеречь, беречь | strzedz.
 
@@ -3301,7 +3301,7 @@ towarzyszyć.
 
 ĝis jusqu’à | up to, until | bis | до | do, aż.
 
-serĉi chercher | search | suchen | �gскать | szukać.
+serĉi chercher | search | suchen | искать | szukać.
 
 pupo poupée | doll | Puppe | кукла | lalka.
 
@@ -3340,7 +3340,7 @@ parolos, eliros el via buŝo aŭ serpento aŭ rano."
 
 us marque le conditionnel (ou le subjonctif) | ending of conditional in verbs | bezeichnet den Konditionalis (oder Konjunktiv) | означаетъ
 
-условное наклоненіе (�gл�g сослагательное) | oznacza tryb
+условное наклоненіе (или сослагательное) | oznacza tryb
 
 warunkowy.
 
@@ -3364,13 +3364,13 @@ arbaro Wald; ŝtupo Stufe — ŝtuparo Treppe, Leiter | собраніе
 
 данныхъ предметовъ; напр. arbo дерево — arbaro л съ; ŝtupo
 
-ступень — ŝtuparo л ст�gнца | zbiór danych przedmiotów; np. arbo
+ступень — ŝtuparo л стинца | zbiór danych przedmiotów; np. arbo
 
 drzewo — arbaro las; ŝtupo szczebel — ŝtuparo drabina.
 
-princo prince | prince | Fürst, Prinz | пр�gнцъ, князь | książe.
+princo prince | prince | Fürst, Prinz | принцъ, князь | książe.
 
-certa certain | certain, sure | sicher, gewiss | в рный, �gзв стный |
+certa certain | certain, sure | sicher, gewiss | в рный, изв стный |
 
 pewny.
 
@@ -3378,9 +3378,9 @@ speciala spécial | special | speciell | спеціальный | specjalny.
 
 opinio opinion | opinion | Meinung | мн ніе | opinja.
 
-koleri se fâcher | be angry | zürnen | серд�gться | gniewać się.
+koleri se fâcher | be angry | zürnen | сердиться | gniewać się.
 
-servi servir | serve | dienen | служ�gть | słuźyć.
+servi servir | serve | dienen | служить | słuźyć.
 
 em qui a le penchant, l’habitude; ex. babili babiller — babilema babillard |
 
@@ -3388,7 +3388,7 @@ inclined to; e.g. babili chatter — babilema talkative | geneigt,
 
 gewohnt; z.B. babili plaudern — babilema geschwätzig | склонный,
 
-�gм ющій | skłonny, przyzwyczajony; np. babili paplać — babilema
+им ющій | skłonny, przyzwyczajony; np. babili paplać — babilema
 
 gadula.
 
@@ -3440,7 +3440,7 @@ Morti pro la patrujo estas agrable. — La infano ne ĉesas
 
 petoli.
 
-sidi être assis | sit | sitzen | с�gд ть | siedzieć.
+sidi être assis | sit | sitzen | сид ть | siedzieć.
 
 silenti se taire | be silent | schweigen | молчать | milczeć.
 
@@ -3456,9 +3456,9 @@ morgaŭ demain | to-morrow | morgen | завтра | jutro.
 
 dimanĉo dimanche | Sunday | Sonntag | воскресенье | niedziela.
 
-vendredo vendredi | Friday | Freitag | патн�gца | piątek.
+vendredo vendredi | Friday | Freitag | патница | piątek.
 
-lundo lundi | Monday | Montag | понед льн�gкъ | poniedziałek.
+lundo lundi | Monday | Montag | понед льникъ | poniedziałek.
 
 viziti visiter | visit | besuchen | пос щать | odwiedzać.
 
@@ -3472,14 +3472,14 @@ timi craindre | fear | fürchten | бояться | obawiać się.
 
 dormi dormir | sleep | schlafen | спать | spać.
 
-veki réveiller, éveiller | wake, arouse | wecken | буд�gть | budzić.
+veki réveiller, éveiller | wake, arouse | wecken | будить | budzić.
 
 scii savoir | know | wissen | знать | wiedzieć.
 
 
 leciono leçon | lesson | Lektion | урокъ | lekcya.
 
-instrui instruire, enseigner | instruct, teach | lehren | уч�gть | uczyć.
+instrui instruire, enseigner | instruct, teach | lehren | учить | uczyć.
 
 puni punir | punish | strafen | наказывать | karać.
 
@@ -3493,7 +3493,7 @@ spegulo miroir | looking-glass | Spiegel | зеркало | zwierciadło.
 
 kara cher | dear | theuer | дорогой | drogi.
 
-ordoni ordonner | order, command | befehlen | пр�gказывать |
+ordoni ordonner | order, command | befehlen | приказывать |
 
 rozkazywać.
 
@@ -3505,11 +3505,11 @@ gaja gai | gay, glad | lustig | веселый | wesoły.
 
 danci danser | dance | tanzen | танцовать | tańczyć.
 
-morti mourir | die | sterben | ум�gрать | umierać.
+morti mourir | die | sterben | умирать | umierać.
 
 petoli faire le polisson, faire des bêtises | be mischievous | mutthwillig sein
 
-| шал�gть | swawolić.
+| шалить | swawolić.
 
 uj qui porte, qui contient, qui est peuplé de; ex. pomo pomme — pomujo pommier; cigaro cigare — cigarujo porte-cigares; Turko Turc —
 
@@ -3521,13 +3521,13 @@ wird,... Früchte tragende Pflanze, von... bevölkertes Land); z. B.
 
 cigaro Cigarre — cigarujo Cigarrenbüchse; pomo Apfel — pomujo
 
-Apfelbaum; Turko Türke — Turkujo Türkei | вм ст�gтель, нос�gтель
+Apfelbaum; Turko Türke — Turkujo Türkei | вм ститель, носитель
 
-(т. е. вещь, въ которой хран�gться...; растеніе несущее... �gл�g
+(т. е. вещь, въ которой храниться...; растеніе несущее... или
 
-страна, заселенная...); напр. cigaro с�gгара — cigarujo портъ-
+страна, заселенная...); напр. cigaro сигара — cigarujo портъ-
 
-с�gгаръ; pomo яблоко — pomujo яблоня; Turko Турокъ — Turkujo
+сигаръ; pomo яблоко — pomujo яблоня; Turko Турокъ — Turkujo
 
 Турція | zawierający, noszący (t. j. przedmiot, w którym się coś
 
@@ -3569,7 +3569,7 @@ forpelis min el la domo".
 
 rimarki remarquer | remark | merken, bemerken | зам чать | postrzegać, zauwaźać.
 
-krii crier | cry | schreien | кр�gчать | krzyczeć.
+krii crier | cry | schreien | кричать | krzyczeć.
 
 nu eh bien! | well! | nu!, nun | ну! | no!.
 
@@ -3585,29 +3585,29 @@ bezeichnet eine anfangende oder momentane Handlung; z. B. kanti
 
 singen — ekkanti einen Gesang anstimmen; krii schreien — ekkrii
 
-aufschreien | начало �gл�g мгновенность; напр. kanti п ть —
+aufschreien | начало или мгновенность; напр. kanti п ть —
 
-ekkanti зап ть; krii кр�gчать — ekkrii вскр�gкнуть | oznacza
+ekkanti зап ть; krii кричать — ekkrii вскрикнуть | oznacza
 
 początek lub chwilowość; np. kanti śpiewać — ekkanti zaśpiewać; krii
 
 krzyczeć — ekkrii krzyknąć.
 
-kulpa coupable | blameable | schuldig | в�gноватый | winny.
+kulpa coupable | blameable | schuldig | виноватый | winny.
 
 kaŝi cacher | hide (vb.) | verbergen | прятать | chować.
 
 reĝo roi | king | König | король, царь | król.
 
-ĉasi chasser (vénerie) | hunt | jagen, Jagd machen | охот�gться | polować.
+ĉasi chasser (vénerie) | hunt | jagen, Jagd machen | охотиться | polować.
 
-demandi demander, questionner | demand, ask | fragen | спраш�gвать |
+demandi demander, questionner | demand, ask | fragen | спрашивать |
 
 pytać.
 
-sola seul | only, alone | einzig, allein | ед�gнственный | jedyny.
+sola seul | only, alone | einzig, allein | единственный | jedyny.
 
-pro à cause de, pour | for the sake of | wegen | рад�g | dla.
+pro à cause de, pour | for the sake of | wegen | ради | dla.
 
 ho oh! | oh! | o! och! | о! охъ! | o! och!.
 
@@ -3652,25 +3652,25 @@ atendite. — Homo, kiun oni devas juĝi, estas juĝoto.
 
 flui couler | flow | fliessen | течь | płynąć, cieknąć.
 
-movi mouvoir | move | bewegen | дв�gгать | ruszać.
+movi mouvoir | move | bewegen | двигать | ruszać.
 
-strato rue | street | Strasse | ул�gца | ulica.
+strato rue | street | Strasse | улица | ulica.
 
 fali tomber | fall | fallen | падать | padać.
 
 at marque le participe présent passif | ending of pres. part. pass. in verbs |
 
-bezeichnet das Participium praes. passivi | означаеть пр�gчастіе
+bezeichnet das Participium praes. passivi | означаеть причастіе
 
-настоящаго времен�g страд. залога | oznacza imiesłów bierny czasu
+настоящаго времени страд. залога | oznacza imiesłów bierny czasu
 
 teraźniejszego.
 
-peki pécher | sin | sündigen | гр ш�gть | grzeszyć.
+peki pécher | sin | sündigen | гр шить | grzeszyć.
 
 int marque le participe passé du verbe actif | ending of past part. act. in verbs | bezeichnet das Participium perfecti activi | означаетъ
 
-пр�gчастіе прошедшаго времен�g д йств�gт. залога | oznacza
+причастіе прошедшаго времени д йствит. залога | oznacza
 
 imiesłów czynny czasu przeszłego.
 
@@ -3678,27 +3678,27 @@ intenci se proposer de | intend | beabsichtigen | нам реваться |
 
 zamierzać.
 
-levi lever | lift, raise | aufheben | подн�gмать | podnosić.
+levi lever | lift, raise | aufheben | поднимать | podnosić.
 
 riproĉi reprocher | reproach | vorwerfen | упрекать | zarzucać.
 
-meriti mériter | merit | verdienen | заслыж�gвать | zasługiwać.
+meriti mériter | merit | verdienen | заслыживать | zasługiwać.
 
 mensogi mentir | tell a lie | lügen | лгать | kłamać.
 
-pasi passer | pass | vergehen | проход�gть | przechodzić.
+pasi passer | pass | vergehen | проходить | przechodzić.
 
-neniam ne... jamais | never | niemals | н�gкогда | nigdy.
+neniam ne... jamais | never | niemals | никогда | nigdy.
 
-ont marque le participe futur d’un verbe actif | ending of fut. part. act. in verbs | bezeichnet das Participium fut. act | означаетъ пр�gчастіе
+ont marque le participe futur d’un verbe actif | ending of fut. part. act. in verbs | bezeichnet das Participium fut. act | означаетъ причастіе
 
-будущаго времен�g д йств�gт. залога | oznacza imiesłów czynny
+будущаго времени д йствит. залога | oznacza imiesłów czynny
 
 czasu przyszłego.
 
-neniu personne | nobody | Niemand | н�gкто | nikt.
+neniu personne | nobody | Niemand | никто | nikt.
 
-atendi attendre | wait, expect | warten, erwarten | ждать, ож�gдать |
+atendi attendre | wait, expect | warten, erwarten | ждать, ожидать |
 
 czekać.
 
@@ -3712,25 +3712,25 @@ grava grave, important | important | wichtig | важный | ważny.
 
 pasero passereau | sparrow | Sperling | воробей | wróbel.
 
-kapti attraper | catch | fangen | лов�gть | chwytać.
+kapti attraper | catch | fangen | ловить | chwytać.
 
 aglo aigle | eagle | Adler | орелъ | orzeł.
 
-ot marque le participe futur d’un verbe passif | ending of fut. part. pass. in verbs | bezeichnet das Participium fut. pass | означаетъ пр�gчастіе
+ot marque le participe futur d’un verbe passif | ending of fut. part. pass. in verbs | bezeichnet das Participium fut. pass | означаетъ причастіе
 
-будущ. времен�g страд. залога | oznacza imiesłów bierny czasu
+будущ. времени страд. залога | oznacza imiesłów bierny czasu
 
 przyszłego.
 
 soldato soldat | soldier | Soldat | солдатъ | żolnierz.
 
-konduki conduire | conduct | führen | вест�g | prowadzić.
+konduki conduire | conduct | führen | вести | prowadzić.
 
 aresti arrêter | arrest | verhaften | арестовать | aresztować.
 
 tra à travers | through | durch | черезъ, сквозь | przez (wskroś).
 
-juĝi juger | judge | richten, urtheilen | суд�gть | sądzić.
+juĝi juger | judge | richten, urtheilen | судить | sądzić.
 
 § 23.
 
@@ -3763,7 +3763,7 @@ kelke quelque | some | mancher, einige | н который, н сколько |
 
 niektóry, kilka.
 
-aventuro aventure | adventure | Abenteuer | пр�gключеніе | przygoda.
+aventuro aventure | adventure | Abenteuer | приключеніе | przygoda.
 
 konsideri considérer | consider | betrachten, erwägen | соображать |
 
@@ -3773,7 +3773,7 @@ inda mérite, qui mérite, est digne | worthy, valuable | würdig, werth |
 
 достойный | godny, wart.
 
-doto dot | dowry | Mitgift | пр�gданое | posag.
+doto dot | dowry | Mitgift | приданое | posag.
 
 palaco palais | palace | Schloss (Gebäude) | дворецъ | pałac.
 
@@ -3781,21 +3781,21 @@ iĝ se faire, devenir...; ex. pala pâle — paliĝi pâlir; sidi être assis �
 
 pala blass — paliĝi erblassen; sidi sitzen — sidiĝi sich setzen |
 
-д латься ч мъ н�gбудь, застав�gть себя; напр. pala б дный —
+д латься ч мъ нибудь, заставить себя; напр. pala б дный —
 
-paliĝi бл дн ть; sidi с�gд ть — sidiĝi с сть | stawać się czemś; np.
+paliĝi бл дн ть; sidi сид ть — sidiĝi с сть | stawać się czemś; np.
 
 pala blady — paliĝi blednąć; sidi siedzieć — sidiĝi usiąść.
 
 je se traduit par différentes prépositions | can be rendered by various prepositions | kann durch verschiedene Präpositionen übersetzt
 
-werden | можетъ быть переведено разл�gчным предлогам�g | może
+werden | можетъ быть переведено различным предлогами | może
 
 być przetłomaczone za pomocą różnych przyimków.
 
 propra propre (à soi) | own (one’s own) | eigen | собственный | własny.
 
-akcepti accepter | accept | annehmen | пр�gн�gмать | przyjmować.
+akcepti accepter | accept | annehmen | принимать | przyjmować.
 
 baldaŭ bientôt | soon | bald | сейчасъ, скоро | zaraz.
 
@@ -3884,7 +3884,7 @@ tra la fenestro, kiu sin trovas apud la pordo, la vaporo
 
 iras sur la korton.
 
-inviti inviter | invite | einladen | пр�gглашать | zapraszać.
+inviti inviter | invite | einladen | приглашать | zapraszać.
 
 komerci commercer | trade | handeln, Handel treiben | торговать |
 
@@ -3900,11 +3900,11 @@ einer gewissen Eigenschaft, oder aus einem gewissen Stoffe; z. B.
 
 malnova alt — malnovaĵo altes Zeug; frukto Frucht — fruktaĵo etwas
 
-aus Früchten bereitetes | н что съ даннымъ качествомъ �gл�g �gзъ
+aus Früchten bereitetes | н что съ даннымъ качествомъ или изъ
 
-даннаго матеріала; напр. molа мягкій — molaĵо мяк�gшъ; fruktо
+даннаго матеріала; напр. molа мягкій — molaĵо мякишъ; fruktо
 
-плодъ — fruktaĵо н что пр�gготовленное �gзъ плодовъ | oznacza
+плодъ — fruktaĵо н что приготовленное изъ плодовъ | oznacza
 
 przedmiot posiadający pewną własność albo zrobiony z pewnego
 
@@ -3914,7 +3914,7 @@ fruktaĵo coś zrobineego z owoców.
 
 sekvi suivre | follow | folgen | сл довать | nastąpić.
 
-konstrui construire | construct, build | bauen | стро�gть | budować.
+konstrui construire | construct, build | bauen | строить | budować.
 
 ŝuldi devoir (dette) | owe | schulden | быть должнымъ | być dłużnym.
 
@@ -3926,7 +3926,7 @@ lerta adroit, habile | skilful | geschickt, gewandt | ловкій | zręczny.
 
 projekto projet | project | Entwurf | проектъ | projekt.
 
-inĝeniero ingénieur | engineer | Ingenieur | �gнженеръ | inżynier.
+inĝeniero ingénieur | engineer | Ingenieur | инженеръ | inżynier.
 
 fero fer | iron | Eisen | жел зо | żelazo.
 
@@ -3934,17 +3934,17 @@ vojo route, voie | way, road | Weg | дорога | droga.
 
 agi agir | act | handeln, verfahren | поступать | postępować.
 
-pastro prêtre, pasteur | priest, pastor | Priester | жрецъ, священн�gкъ |
+pastro prêtre, pasteur | priest, pastor | Priester | жрецъ, священникъ |
 
 kapłan.
 
-kameno cheminée | fire-place | Kamin | кам�gнъ | kominek.
+kameno cheminée | fire-place | Kamin | каминъ | kominek.
 
 poto pot | pot | Topf | горшокъ | garnek.
 
 kaldrono chaudron | kettle | Kessel | котелъ | kocioł.
 
-boli bouillir | boil | sieden | к�gп ть | kipieć, wrzeć.
+boli bouillir | boil | sieden | кип ть | kipieć, wrzeć.
 
 vaporo vapeur | steam | Dampf | паръ | para.
 
@@ -4014,7 +4014,7 @@ laugh — rideti smile | bezeichnet eine Verkleinerung oder
 
 Schwächung; z. B. muro Wand — mureto Wändchen; ridi lachen —
 
-rideti lächeln | означаетъ уменьшеніе �gл�g ослабленіе степен�g;
+rideti lächeln | означаетъ уменьшеніе или ослабленіе степени;
 
 напр. muro ст на — mureto ст нка; ridi см яться — rideti
 
@@ -4025,7 +4025,7 @@ rideti lächeln | означаетъ уменьшеніе �gл�g ослабле�
 meti mettre | put, place | hinthun | д ть; класть | podziać.
 
 
-kanapo canapé | sofa, lounge | Kanapee | д�gванъ | kanapa.
+kanapo canapé | sofa, lounge | Kanapee | диванъ | kanapa.
 
 muso souris | mouse | Maus | мышь | mysź.
 
@@ -4041,11 +4041,11 @@ teo thé | tea | Thee | чай | herbata.
 
 sukero sucre | sugar | Zucker | сахаръ | cukier.
 
-kremo crème | cream | Schmant, Sahne | сл�gвк�g | śmietana.
+kremo crème | cream | Schmant, Sahne | сливки | śmietana.
 
-interne à l’intérieur, dedans | within | innerhalb | внутр�g | wewnątrz.
+interne à l’intérieur, dedans | within | innerhalb | внутри | wewnątrz.
 
-fianĉo fiancé | betrothed person | Bräutigam | жен�gхъ | narzeczony.
+fianĉo fiancé | betrothed person | Bräutigam | женихъ | narzeczony.
 
 hirundo hirondelle | swallow | Schwalbe | ласточка | jaskółka.
 
@@ -4053,9 +4053,9 @@ trans au delà | across | jenseit | черезъ, надъ | przez.
 
 rivero rivière, fleuve | river | Fluss | р ка | rzeka.
 
-estro chef | chief | Vorsteher | начальн�gкъ | zwierzchnik.
+estro chef | chief | Vorsteher | начальникъ | zwierzchnik.
 
-atenta attentif | attentive | aufmerksam | вн�gмательный | uważny.
+atenta attentif | attentive | aufmerksam | внимательный | uważny.
 
 kvankam quoique | although | obgleich | хотя | chociaź.
 
@@ -4063,7 +4063,7 @@ dubi douter | doubt | zweifeln | сомн ваться | wątpić.
 
 estimi estimer | esteem | schätzen, achten | уважать | szanować.
 
-fi fi donc! | fie! | pfui! | ф�g, тьфу | fe!.
+fi fi donc! | fie! | pfui! | фи, тьфу | fe!.
 
 abomeno abomination | abomination | Abscheu | отвращеніе | odraza.
 
@@ -4071,7 +4071,7 @@ rapida rapide, vite | quick, rapid | schnell | быстрый | prędki.
 
 § 27.
 
-La artikolo „la�s estas uzata tiam, kiam ni parolas pri
+La artikolo „la” estas uzata tiam, kiam ni parolas pri
 
 personoj aŭ objektoj konataj. Ĝia uzado estas tia sama
 
@@ -4083,7 +4083,7 @@ scias alian lingvon krom sia propra), povas en la unua
 
 tempo tute ne uzi la artikolon, ĉar ĝi estas oportuna sed
 
-ne necesa. Anstataŭ „la�s oni povas ankaŭ diri „l’�s (sed
+ne necesa. Anstataŭ „la” oni povas ankaŭ diri „l’” (sed
 
 nur post prepozicio, kiu finiĝas per vokalo). — Vortoj
 
@@ -4123,13 +4123,13 @@ objekto objet | object | Gegenstand | предметъ | przedmiot.
 
 tia tel | such | solcher | такой | taki.
 
-kompreni comprendre | understand | verstehen | пон�gмать | rozumieć.
+kompreni comprendre | understand | verstehen | понимать | rozumieć.
 
-ekzemplo exemple | example | Beispiel | пр�gм ръ | przykład.
+ekzemplo exemple | example | Beispiel | прим ръ | przykład.
 
-polo Polonais | Pole | Pole | �sолякъ | Polak.
+polo Polonais | Pole | Pole | Полякъ | Polak.
 
-necesa nécessaire | necessary | nothwendig | необход�gмый | niezbędny.
+necesa nécessaire | necessary | nothwendig | необходимый | niezbędny.
 
 prepozicio préposition | preposition | Vorwort | предлогъ | przyimek.
 
@@ -4149,17 +4149,17 @@ klara clair | clear | klar | ясный | jasny.
 
 postuli exiger, requérir | require, claim | fordern | требовать | żądać.
 
-gramatiko grammaire | grammar | Grammatik | граммат�gка | gramatyka.
+gramatiko grammaire | grammar | Grammatik | грамматика | gramatyka.
 
 nacio nation | nation | Nation | нація, народъ | naród, nacja.
 
-diversa divers | various, diverse | verschieden | разл�gчный | różny.
+diversa divers | various, diverse | verschieden | различный | różny.
 
 ŝipo navire | ship | Schiff | корабль | okręt.
 
 matenmanĝi déjeuner | breakfast | frühstücken | завтракать | śniadać.
 
-aboni abonner | subscribe | abonniren | подп�gсываться | prenumerować.
+aboni abonner | subscribe | abonniren | подписываться | prenumerować.
 
 
 § 28.
@@ -4206,33 +4206,33 @@ renkontis nek lin, nek lian fraton (aŭ mi ne renkontis
 
 lin, nek lian fraton).
 
-nominativo nominatif | nominative | Nominativ | �gмен�gтельный падежъ
+nominativo nominatif | nominative | Nominativ | именительный падежъ
 
 | pierwszy przypadek.
 
-iam jamais, un jour | at any time, ever | irgend wann | когда-н�gбудь |
+iam jamais, un jour | at any time, ever | irgend wann | когда-нибудь |
 
 kiedyś.
 
-akuzativo accusatif | accusative | Accusativ | в�gн�gтельный падежъ |
+akuzativo accusatif | accusative | Accusativ | винительный падежъ |
 
 czwarty przypadek.
 
 tie là-bas, là, y | there | dort | тамъ | tam.
 
-dependi dépendre | depend | abhängen | зав�gс ть | zależeć.
+dependi dépendre | depend | abhängen | завис ть | zależeć.
 
-kaŭzo cause | cause | Ursache | пр�gч�gна | przyczyna.
+kaŭzo cause | cause | Ursache | причина | przyczyna.
 
 esprimi exprimer | express | ausdrücken | выражать | wyrażać.
 
 direkti diriger | direct | richten | направлять | kierować.
 
-celi viser | aim | zielen | ц л�gться | celować.
+celi viser | aim | zielen | ц литься | celować.
 
-egala égal | equal | gleich | од�gнаковый | jednakowy.
+egala égal | equal | gleich | одинаковый | jednakowy.
 
-ia quelconque | of any kind | irgend welcher | какой-н�gбудь | jakiś.
+ia quelconque | of any kind | irgend welcher | какой-нибудь | jakiś.
 
 veturi aller, partir | journey, travel | fahren | хать | jechać.
 
@@ -4250,9 +4250,9 @@ dekstra droit, droite | right-hand | recht | правый | prawy.
 
 neniel nullement, en aucune façon | nohow | keineswegs, auf keine Weise |
 
-н�gкакъ | w żaden sposób.
+никакъ | w żaden sposób.
 
-nek—nek ni — ni | neither — nor | weder — noch | н�g — н�g | ani — ani.
+nek—nek ni — ni | neither — nor | weder — noch | ни — ни | ani — ani.
 
 § 29.
 
@@ -4260,9 +4260,9 @@ Se ni bezonas uzi prepozicion kaj la senco ne montras
 
 al ni, kian prepozicion uzi, tiam ni povas uzi la
 
-komunan prepozicion „je�s. Sed estas bone uzadi la
+komunan prepozicion „je”. Sed estas bone uzadi la
 
-vorton „je�s kiel eble pli malofte. Anstataŭ la vorto „je�s
+vorton „je” kiel eble pli malofte. Anstataŭ la vorto „je”
 
 ni povas ankaŭ uzi akuzativon sen prepozicio. — Mi
 
@@ -4280,17 +4280,17 @@ pri ia verbo ne scias, ĉu ĝi postulas post si la akuzativon
 
 (t. e. ĉu ĝi estas aktiva) aŭ ne, ni povas ĉiam uzi la
 
-akuzativon. Ekzemple, ni povas diri „obei al la patro�s
+akuzativon. Ekzemple, ni povas diri „obei al la patro”
 
-kaj „obei la patron�s (anstataŭ „obei je la patro�s). Sed ni
+kaj „obei la patron” (anstataŭ „obei je la patro”). Sed ni
 
 ne uzas la akuzativon tiam, kiam la klareco de la senco
 
 tion ĉi malpermesas; ekzemple: ni povas diri „pardoni
 
-al la malamiko�s kaj „pardoni la malamikon�s , sed ni
+al la malamiko” kaj „pardoni la malamikon” , sed ni
 
-devas diri ĉiam „pardoni al la malamiko lian kulpon�s .
+devas diri ĉiam „pardoni al la malamiko lian kulpon” .
 
 senco sens, acception | sense | Sinn | смыслъ | sens, znaczenie.
 
@@ -4306,11 +4306,11 @@ lasta dernier | last, latest | letzt | посл дній | ostatni.
 
 sopiri soupirer | sigh, long for | sich sehnen | тосковать | tęsknić.
 
-regulo règle | rule | Regel | прав�gло | prawidło.
+regulo règle | rule | Regel | правило | prawidło.
 
 verbo verbe | verb | Zeitwort | глаголъ | czasownik.
 
-obei obéir | obey | gehorchen | пов�gноваться | być posłusznym.
+obei obéir | obey | gehorchen | повиноваться | być posłusznym.
 
 permesi permettre | permit, allow | erlauben | позволять | pozwalać.
 
@@ -4322,7 +4322,7 @@ vortojn ni konsilas bone ellerni, ĉar el ili ĉiu povas jam
 
 fari al si grandan serion da aliaj pronomoj kaj adverboj.
 
-Se ni aldonas al ili la literon „k�s, ni ricevas vortojn
+Se ni aldonas al ili la literon „k”, ni ricevas vortojn
 
 demandajn aŭ rilatajn: kia, kial, kiam, kie, kiel, kies, kio,
 
@@ -4330,15 +4330,15 @@ kiom, kiu. Se ni aldonas la literon „t?, ni ricevas vortojn
 
 montrajn: tia, tial, tiam, tie, tiel, ties, tio, tiom, tiu.
 
-Aldonante la literon „ĉ�s, ni ricevas vortojn komunajn:
+Aldonante la literon „ĉ”, ni ricevas vortojn komunajn:
 
 ĉia, ĉial, ĉiam, ĉie, ĉiel, ĉies, ĉio, ĉiom, ĉiu. Aldonante la
 
-prefikson „nen�s, ni ricevas vortojn neajn: nenia, nenial,
+prefikson „nen”, ni ricevas vortojn neajn: nenia, nenial,
 
 neniam, nenie, neniel, nenies, nenio, neniom, neniu.
 
-Aldonante al la vortoj montraj la vorton „ĉi�s, ni ricevas
+Aldonante al la vortoj montraj la vorton „ĉi”, ni ricevas
 
 montron
 
@@ -4356,7 +4356,7 @@ malproksima), tiu ĉi (aŭ ĉi tiu) (pli proksima); tie
 
 (malproksime), tie ĉi aŭ ĉi tie (proksime). Aldonante al
 
-la vortoj demandaj la vorton „ajn�s, ni ricevas vortojn
+la vortoj demandaj la vorton „ajn”, ni ricevas vortojn
 
 sendiferencajn: kia ajn, kial ajn, kiam ajn, kie ajn, kiel
 
@@ -4370,37 +4370,37 @@ ekzemple: tiama, ĉiama, kioma, tiea, ĉi-tiea, tieulo,
 
 tiamulo k. t. p. (= kaj tiel plu).
 
-ia quelconque, quelque | of any kind | irgend welcher | какой-н�gбудь |
+ia quelconque, quelque | of any kind | irgend welcher | какой-нибудь |
 
 jakiś.
 
 ial pour une raison quelconque | for any cause | irgend warum | почемы-
 
-н�gбудь | dla jakiejś przyczyny.
+нибудь | dla jakiejś przyczyny.
 
-iam jamais, un jour | at any time, ever | irgend wann, einst | когда-н�gбудь
+iam jamais, un jour | at any time, ever | irgend wann, einst | когда-нибудь
 
 | kiedyś.
 
-ie quelque part | any where | irgend wo | гд -н�gбудь | gdzieś.
+ie quelque part | any where | irgend wo | гд -нибудь | gdzieś.
 
-iel d’une manière quelconque | anyhow | irgend wie | какъ-н�gбудь | jakoś.
+iel d’une manière quelconque | anyhow | irgend wie | какъ-нибудь | jakoś.
 
-ies de quelqu’un | anyone’s | irgend jemandes | чей-н�gбудь | czyjś.
+ies de quelqu’un | anyone’s | irgend jemandes | чей-нибудь | czyjś.
 
-io quelque chose | anything | etwas | что-н�gбудъ | coś.
+io quelque chose | anything | etwas | что-нибудъ | coś.
 
 iom quelque peu | any quantity | ein wenig, irgend wie viel | сколько-
 
-н�gбудь | ilekolwiek.
+нибудь | ilekolwiek.
 
-iu quelqu’un | any one | jemand | кто-н�gбудь | ktoś.
+iu quelqu’un | any one | jemand | кто-нибудь | ktoś.
 
 konsili conseiller | advise, counsel | rathen | сов товать | radzić.
 
 serio série | series | Reihe | рядъ, серія | serya.
 
-pronomo pronom | pronoun | Fürwort | м сто�gменіе | zaimek.
+pronomo pronom | pronoun | Fürwort | м стоименіе | zaimek.
 
 adverbo adverbe | adverb | Nebenwort | нар чіе | przysłówek.
 
@@ -4410,17 +4410,17 @@ litera.
 
 rilati concerner; avoir rapport à | be related to | sich beziehen |
 
-относ�gться | odnosić się.
+относиться | odnosić się.
 
-prefikso préfixe | prefix | Präfix | пр�gставка | przybranka.
+prefikso préfixe | prefix | Präfix | приставка | przybranka.
 
-ajn que ce soit | ever | auch nur | бы-н�g | kolwiek, bądź.
+ajn que ce soit | ever | auch nur | бы-ни | kolwiek, bądź.
 
-diferenci différer (v. n.) | differ | sich unterscheiden | разл�gчаться | różnic się.
+diferenci différer (v. n.) | differ | sich unterscheiden | различаться | różnic się.
 
 helpi aider | help | helfen | помогать | pomagać.
 
-sufikso suffixe | suffix | Suffix | цуфф�gксъ | przyrostek.
+sufikso suffixe | suffix | Suffix | цуффиксъ | przyrostek.
 
 § 31.
 
@@ -4477,7 +4477,7 @@ vangharoj.
 
 humoro humeur | humor | Laune | расположеніе духа | humor.
 
-fermi fermer | shut | schliessen, zumachen | зап�gрать | zamykać.
+fermi fermer | shut | schliessen, zumachen | запирать | zamykać.
 
 korpo corps | body | Körper | т ло | ciało.
 
@@ -4491,11 +4491,11 @@ um suffixe peu employé, et qui reçoit différents sens aisément suggérés pa
 
 this syllable has no fixed meaning | Suffix von verschiedener
 
-Bedeutung | суфф�gксъ безъ постояннаго значенія | przyrostek nie
+Bedeutung | суффиксъ безъ постояннаго значенія | przyrostek nie
 
 mający stlałego znaczenia.
 
-(plenumi accomplir | fulfil, accomplish | erfüllen | �gсполнять |
+(plenumi accomplir | fulfil, accomplish | erfüllen | исполнять |
 
 spełniać.)
 
@@ -4519,7 +4519,7 @@ maker; maro sea — maristo sailor | sich mit etwas beschäftigend; z. B.
 
 boto Stiefel — botisto Schuster; maro Meer — maristo Seeman |
 
-зан�gмающійся; напр. boto сапогъ — botisto сапожн�gкъ; maro
+занимающійся; напр. boto сапогъ — botisto сапожникъ; maro
 
 море — maristo морякъ | zajmujący się; np. boto but — botisto
 
@@ -4533,7 +4533,7 @@ telero assiette | plate | Teller | тарелка | talerz.
 
 tero terre | earth | Erde | земля | ziemia.
 
-kesto caisse, coffre | chest, box | Kiste, Kasten, Lade | ящ�gкъ | skrzynia.
+kesto caisse, coffre | chest, box | Kiste, Kasten, Lade | ящикъ | skrzynia.
 
 lipo lèvre | lip | Lippe | губа | warga.
 
@@ -4582,7 +4582,7 @@ multe (aŭ multo) da birdoj. — Kelkaj homoj sentas sin la
 
 plej feliĉaj, kiam ili vidas la suferojn de siaj najbaroj. —
 
-En la ĉambro sidis nur kelke da homoj. — „Da�s post ia
+En la ĉambro sidis nur kelke da homoj. — „Da” post ia
 
 vorto montras, ke tiu ĉi vorto havas signifon de
 
@@ -4594,17 +4594,17 @@ maniero manière, façon | manner | Manier, Weise, Art | способъ, ман�
 
 sposób, manjera.
 
-okupi occuper | occupy | einnehmen, beschäftigen | зан�gмать | zajmować.
+okupi occuper | occupy | einnehmen, beschäftigen | занимать | zajmować.
 
-meĥaniko mécanique | mechanics | Mechanik | механ�gка | mechanika.
+meĥaniko mécanique | mechanics | Mechanik | механика | mechanika.
 
-ĥemio chimie | chemistry | Chemie | х�gмія | chemia.
+ĥemio chimie | chemistry | Chemie | химія | chemia.
 
-diplomatio diplomatie | diplomacy | Diplomatie | д�gпломатія | dy-
+diplomatio diplomatie | diplomacy | Diplomatie | дипломатія | dy-
 
 plomacja.
 
-fiziko phyique | phyics | Phyik | ф�gз�gка | fizyka.
+fiziko phyique | phyics | Phyik | физика | fizyka.
 
 scienco science | science | Wissenschaft | наука | nauka.
 
@@ -4636,7 +4636,7 @@ suferi souffrir, endurer | suffer | leiden | страдать | cierpieć.
 
 najbaro voisin | neighbour | Nachbar | сос дъ | sąsiad.
 
-mezuri mesurer | measure | messen | м р�gть | mierzyć.
+mezuri mesurer | measure | messen | м рить | mierzyć.
 
 § 33.
 
@@ -4684,19 +4684,19 @@ Lia duonpatrino estas mia bofratino. — Mi havas bovon
 
 kaj bovinon. — La juna vidvino fariĝis denove fianĉino.
 
-mezo milieu | middle | Mitte | сред�gна | środek.
+mezo milieu | middle | Mitte | средина | środek.
 
-kreski croître | grow, increase | wachsen | рост�g | rosnąć.
+kreski croître | grow, increase | wachsen | рости | rosnąć.
 
 dika gros | thick, fat | dick | толстый | gruby.
 
-larĝa large | broad | breit | ш�gрокій | szeroki.
+larĝa large | broad | breit | широкій | szeroki.
 
-lumi luire | light | leuchten | св т�gть | świecić.
+lumi luire | light | leuchten | св тить | świecić.
 
 mola mou | soft | weich | мягкій | miękki.
 
-turmenti tourmenter | torment | quälen, martern | муч�gть | męczyć.
+turmenti tourmenter | torment | quälen, martern | мучить | męczyć.
 
 senti ressentir, éprouver | feel, perceive | fühlen | чувствовать | czuć.
 
@@ -4707,11 +4707,11 @@ nobla noble | noble | edel | благородный | szlachetny.
 rekta droit, direct | straight | gerade | прямой | prosty.
 
 
-kurba courbe, tortueux | curved | krumm | кр�gвой | krzywy.
+kurba courbe, tortueux | curved | krumm | кривой | krzywy.
 
-kredi croire | believe | glauben | в р�gть | wierzyć.
+kredi croire | believe | glauben | в рить | wierzyć.
 
-renversi renverser | upset | umwerfen, umstürzen | опрок�gдывать |
+renversi renverser | upset | umwerfen, umstürzen | опрокидывать |
 
 przewracać.
 
@@ -4723,7 +4723,7 @@ koko coq | cock | Hahn | п тухъ | kogut.
 
 nepo petit-fils | grandson | Enkel | внукъ | wnuk.
 
-nevo neveu | nephew | Neffe | племянн�gкъ | siostrzeniec, bratanek.
+nevo neveu | nephew | Neffe | племянникъ | siostrzeniec, bratanek.
 
 bo marque la parenté résultant du mariage; ex. patro père — bopatro
 
@@ -4735,11 +4735,11 @@ Schwiegervater; frato Bruder — bofrato Schwager | пріобр тенный
 
 бракомъ; напр. patro отецъ — bopatro тесть, сверкорь; frato
 
-братъ — bofrato шур�gнъ, зять, деверь, | nabyty przez małżeństwo;
+братъ — bofrato шуринъ, зять, деверь, | nabyty przez małżeństwo;
 
 np. patro ojciec — bopatro teść; frato brat — bofrato szwagier.
 
-duonpatro beau-père | step-father | Stiefvater | отч�gмъ | ojczym.
+duonpatro beau-père | step-father | Stiefvater | отчимъ | ojczym.
 
 bovo bœuf | ox | Ochs | быкъ | byk.
 
@@ -4803,7 +4803,7 @@ tiri tirer | draw, pull, drag | ziehen | тянуть | ciągnąć.
 
 botelo bouteille | bottle | Flasche | бутылка | butelka.
 
-ŝlosi fermer à clef | lock, fasten | schliessen | зап�gрать на ключъ |
+ŝlosi fermer à clef | lock, fasten | schliessen | запирать на ключъ |
 
 zamykać na klucz.
 
@@ -4811,27 +4811,27 @@ kombi peigner | comb | kämmen | чесать | czesać.
 
 somero été | summer | Sommer | л то | lato.
 
-gliti glisser | sakte | gleiten, glitschen | скольз�gть, кататься | ślizgać się.
+gliti glisser | sakte | gleiten, glitschen | скользить, кататься | ślizgać się.
 
 frosto gelée | frost | Frost | морозъ | mróz.
 
 vetero temps (température) | weather | Wetter | погода | pogoda.
 
-haki hacher, abattre | hew, chop | hauen, hacken | руб�gть | rąbać.
+haki hacher, abattre | hew, chop | hauen, hacken | рубить | rąbać.
 
-segi scier | saw | sägen | п�gл�gть | piłować.
+segi scier | saw | sägen | пилить | piłować.
 
 fosi creuser | dig | graben | копать | kopać.
 
-kudri coudre | sew | nähen | ш�gть | szyć.
+kudri coudre | sew | nähen | шить | szyć.
 
-tondi tondre | clip, shear | scheeren | стр�gчь | strzydz.
+tondi tondre | clip, shear | scheeren | стричь | strzydz.
 
 sonori tinter | give out a sound (as a bell) | klingen | звен ть | brzęczeć, dzwonić.
 
-fajfi siffler | whistle | pfeifen | св�gстать | świstać.
+fajfi siffler | whistle | pfeifen | свистать | świstać.
 
-encre | ink | Tinte | черн�gла | atrament.
+encre | ink | Tinte | чернила | atrament.
 
 sablo sable | sand | Sand | песокъ | piasek.
 
@@ -4858,19 +4858,19 @@ tamen pourtant, néanmoins | however, nevertheless | doch, jedoch |
 
 однако | jednak.
 
-vasta vaste, étendu | wide, vast | weit, geräumig | обш�gрный, просторный
+vasta vaste, étendu | wide, vast | weit, geräumig | обширный, просторный
 
 | obszerny.
 
 herbo herbe | grass | Gras | трава | trawa.
 
-paŝti paître | pasture, feed animals | weiden lassen | паст�g | paść.
+paŝti paître | pasture, feed animals | weiden lassen | пасти | paść.
 
 bruto brute, bétail | brute | Vieh | скотъ | bydło.
 
 precipe principalement, surtout | particularly | besonders, vorzüglich |
 
-пре�gмущественно | szczególnie.
+преимущественно | szczególnie.
 
 lano laine | wool | Wolle | шерсть | wełna.
 
@@ -4918,19 +4918,19 @@ naĝantaj folioj kaj diversaj aliaj kreskaĵoj. — Mi vivas
 
 kun li en granda amikeco.
 
-kuko gâteau | cаке | Kuchen | п�gрогъ | pieroźek.
+kuko gâteau | cаке | Kuchen | пирогъ | pieroźek.
 
-konfiti confire | preserve with sugar | einmachen (mit Zucker) | вар�gть въ
+konfiti confire | preserve with sugar | einmachen (mit Zucker) | варить въ
 
 сахар | smażyć w cukrze.
 
-fluida liquide | fluid | flüssig | ж�gдкій | płynny.
+fluida liquide | fluid | flüssig | жидкій | płynny.
 
 suspekti suspecter, soupçonner | suspect | verdächtigen | подозр вать |
 
 podejrzewać.
 
-acida aigre | sour | sauer | к�gслый | kwaśny.
+acida aigre | sour | sauer | кислый | kwaśny.
 
 vinagro vinaigre | vinegar | Essig | уксусъ | ocet.
 
@@ -4942,7 +4942,7 @@ gusto goût | taste | Geschmack | вкусъ | smak, gust.
 
 alta haut | high | hoch | высокій | wysoki.
 
-naturo nature | nature | Natur | пр�gрода | przyroda.
+naturo nature | nature | Natur | природа | przyroda.
 
 paki empaqueter, emballer | pack, put ut | packen, einpacken |
 
@@ -4958,11 +4958,11 @@ tolo toile | linen | Leinwand | полотно | płótno.
 
 glacio glace | ice | Eis | ледъ | lód.
 
-frandi goûter par friandise | dainty | naschen | лаком�gться | złakomić się.
+frandi goûter par friandise | dainty | naschen | лакомиться | złakomić się.
 
 heroo héros | hero, champion | Held | герой | bohater.
 
-plaĉi plaire | please | gefallen | нрав�gться | podobać się.
+plaĉi plaire | please | gefallen | нравиться | podobać się.
 
 lago lac | lake | See (der) | озеро | jezioro.
 
@@ -4970,7 +4970,7 @@ kovri couvrir | cover | verdecken, verhüllen | закрывать | zakrywać.
 
 naĝi nager | swim | schwimmen | плавать | pływać.
 
-folio feuille | leaf | Blatt, Bogen | л�gстъ | liść, arkusz.
+folio feuille | leaf | Blatt, Bogen | листъ | liść, arkusz.
 
 § 36.
 
@@ -5017,7 +5017,7 @@ ge les deux sexes réunis; ex. patro père — gepatroj les parents (père et m�
 
 gemastroj Wirth und Wirthin | обоего пола, напр. patro отецъ —
 
-gepatroj род�gтел�g; mastro хозя�gнъ — gemastroj хозя�gнъ съ
+gepatroj родители; mastro хозяинъ — gemastroj хозяинъ съ
 
 хозяйкой | obojej płci, np. patro ojciec — gepatroj rodzice; mastro
 
@@ -5027,7 +5027,7 @@ gratuli féliciter | congratulate | gratuliren | поздравлать | winszo
 
 altaro autel | altar | Altar | алтарь | ołtarz.
 
-kuraci traiter (une maladie) | cure, heal | kuriren, heilen | л ч�gть | leczyć.
+kuraci traiter (une maladie) | cure, heal | kuriren, heilen | л чить | leczyć.
 
 doktoro docteur | doctor | Doctor | докторъ | doktór.
 
@@ -5039,9 +5039,9 @@ Izraelido Israëlite | descendant, young one; e. g. bovo ox — bovido calf
 
 | Kind, Nachkomme; z. B. bovo Ochs — bovido Kalb; Izraelo Israel —
 
-Izraelido Israelit | д�gтя, потомокъ; напр. bovo быкъ — bovido
+Izraelido Israelit | дитя, потомокъ; напр. bovo быкъ — bovido
 
-теленокъ; Izraelo Изра�gль — Izraelido Изра�gльтян�gнъ | dziecię,
+теленокъ; Izraelo Израиль — Izraelido Израильтянинъ | dziecię,
 
 potomek; np. bovo byk — bovido cielę; Izraelo Izrael — Izraelido
 
@@ -5108,39 +5108,39 @@ inhabitant, member; e. g. Nov-Jorko New York — Nov-Jorkano New
 Yorker | Mitglied, Einwohner, Anhänger; z. B. regno Staat — regnano
 
 
-Bürger; Varsoviano Warschauer | членъ, ж�gтель, пр�gверженец;
+Bürger; Varsoviano Warschauer | членъ, житель, приверженец;
 
-напр. regno роцударство — regnano граждан�gнъ; Varsoviano
+напр. regno роцударство — regnano гражданинъ; Varsoviano
 
-Варшавян�gнъ | członek, mieszkaniec, zwolennik; np. regno
+Варшавянинъ | członek, mieszkaniec, zwolennik; np. regno
 
 państwo — regnano obywatel; Varsoviano Warszawianin.
 
 regno l’Etat | kingdom | Staat | государство | państwo.
 
-vilaĝano paysan | caountryman | Bauer | крестьян�gнъ | wieśniak.
+vilaĝano paysan | caountryman | Bauer | крестьянинъ | wieśniak.
 
-provinco province | province | Provinz | область, пров�gнція | prowincya.
+provinco province | province | Provinz | область, провинція | prowincya.
 
 severa sévère | severe | streng | строгій | surowy, srogi, ostry.
 
-justo juste | just, righteous | gerecht | справедл�gвый | sprawiedliwy.
+justo juste | just, righteous | gerecht | справедливый | sprawiedliwy.
 
-polico police | police | Polizei | пол�gція | policya.
+polico police | police | Polizei | полиція | policya.
 
 sufiĉe suffisant | enough | genug | довольно, достаточно | dosyć,
 
 dostatecznie.
 
-Kristo Christ | Christ | Christus | Хр�gстосъ | Chrystus.
+Kristo Christ | Christ | Christus | Христосъ | Chrystus.
 
 Franco Français | Frenchman | Franzose | Французъ | Francuz.
 
-konfesi avouer | confess | bekennen, gestehen | пр�gзнавать,
+konfesi avouer | confess | bekennen, gestehen | признавать,
 
-�gспов дывать | przyznawać.
+испов дывать | przyznawać.
 
-religio religion | religion | Religion | в ра, рел�gгія | religia.
+religio religion | religion | Religion | в ра, религія | religia.
 
 regimento regiment | regiment | Regiment | полкъ | półk.
 
@@ -5156,15 +5156,15 @@ droni se noyer | drown | ertrinken | тонуть | tonąć.
 
 verki composer, faire des ouvrages (littér.) | work (literary) | verfassen |
 
-соч�gнять | tworzyć, pisać.
+сочинять | tworzyć, pisać.
 
 ul qui est caractérisé par telle ou telle qualité; ex. bela beau — belulo bel homme | person noted for...; e. g. avara covetous — avarulo miser,
 
 covetous person | Person, die sich durch... unterscheidet; z. B. juna
 
-jung — junulo Jüngling | особа, отл�gчающаяся даннымъ
+jung — junulo Jüngling | особа, отличающаяся даннымъ
 
-качествомъ; напр. bela крас�gвый — belulo красавецъ | człowiek,
+качествомъ; напр. bela красивый — belulo красавецъ | człowiek,
 
 posiadający dany przymiot; np. riĉa bogaty — riĉulo bogacz.
 
@@ -5172,7 +5172,7 @@ eĉ même, jusqu’à | even | sogar | даже | nawet.
 
 ombro ombre | shadow | Schatten | т нь | cień.
 
-preĝi prier (Dieu) | pray | beten | мол�gться | modlić się.
+preĝi prier (Dieu) | pray | beten | молиться | modlić się.
 
 virga virginal | virginal | jungfräulich | д вственный | dziewiczy.
 
@@ -5232,9 +5232,9 @@ nj après les 1-6 premières lettres d’un prénom masculin (nj — féminin) l
 
 männlichen (nj — weiblichen) Eigennamens beigefügt, verwandelt
 
-diesen in esewort | пр�gставленное къ первымъ 1-6 буквамъ
+diesen in esewort | приставленное къ первымъ 1-6 буквамъ
 
-�gмен�g собственнаго мужескаго (nj — женскаго) пола,
+имени собственнаго мужескаго (nj — женскаго) пола,
 
 превращаетъ его въ ласкательное | dodane do pierwszych 1-6 liter
 
@@ -5295,7 +5295,7 @@ broso brosse | brush | Bürste | щетка | szczotka.
 
 ruĝa rouge | red | roth | красный | czerwony.
 
-honti avoir honte | be ashamed | sich schämen | стыд�gться | wstydzić się.
+honti avoir honte | be ashamed | sich schämen | стыдиться | wstydzić się.
 
 solena solennel | solemn | feierlich | торжественный | uroczysty.
 
@@ -5307,7 +5307,7 @@ relo rail | rail | Schiene | рельса | szyna.
 
 rado roue | wheel | Rad | колесо | koło (od woza i t. p.).
 
-pendi pendre, être suspendu | hang | hängen (v. n.) | в�gс ть | wisieć.
+pendi pendre, être suspendu | hang | hängen (v. n.) | вис ть | wisieć.
 
 ĉapo bonnet | bonnet | Mütze | шапка | czapka.
 
@@ -5369,7 +5369,7 @@ portas sub la brako. — La rusoj loĝas en Rusujo kaj la
 
 germanoj en Germanujo.
 
-surprizi surprendre | surprise | überraschen | д лать сюрпр�gзъ | robić niespodzianki.
+surprizi surprendre | surprise | überraschen | д лать сюрпризъ | robić niespodzianki.
 
 laca las, fatigué | weary | müde | усталый | zmęczony.
 
@@ -5383,11 +5383,11 @@ fulmo éclair | lightning | Blitz | молнія | błyskawica.
 
 bani baigner | bath | baden | купать | kąpać.
 
-magazeno magazin | store | Kaufladen | лавка, магаз�gнъ | sklep, magazyn.
+magazeno magazin | store | Kaufladen | лавка, магазинъ | sklep, magazyn.
 
 vendi vendre | sell | verkaufen | продавать | sprzedawać.
 
-cigaro cigare | cigar | Cigarre | с�gгара | cygaro.
+cigaro cigare | cigar | Cigarre | сигара | cygaro.
 
 tubo tuyau | tube | Röhre | труба | rura.
 
@@ -5399,15 +5399,15 @@ candle — kandelingo candle-stick | Gegenstand, in den etwas
 
 eingestellt, eingesetzt wird; z. B. kandelo Kerze — kandelingo
 
-Leuchter | вещь, въ которую вставляется, всаж�gвается; напр.
+Leuchter | вещь, въ которую вставляется, всаживается; напр.
 
-kandelo св ча — kandelingo подсв чн�gкъ | przedmiot, w który się
+kandelo св ча — kandelingo подсв чникъ | przedmiot, w który się
 
 coś wsadza, wstawia; np kandelo świeca — kandelingo lichtarz.
 
 skatolo boîte | small box, case | Büchse, Schachtel | коробка | pudełko.
 
-pantalono pantalon | pantaloons, trowsers | Hosen | брюк�g | spodnie.
+pantalono pantalon | pantaloons, trowsers | Hosen | брюки | spodnie.
 
 surtuto redingote | over-coat | Rock | сюртукъ | surdut.
 
@@ -5467,25 +5467,25 @@ vitro verre (matière) | glass (substance) | Glas | стекло | szkło.
 
 rompi rompre, casser | break | brechen | ломать | łamać.
 
-laŭdi louer, vanter | praise | loben | хвал�gть | chwalić.
+laŭdi louer, vanter | praise | loben | хвалить | chwalić.
 
 memori se souvenir, se rappeler | remember | im Gedächtniss behalten,
 
-sich erinnern | помн�gть | pamiętać.
+sich erinnern | помнить | pamiętać.
 
 ŝpari ménager, épargner | be sparing | sparen | сберегать | oszczędzać.
 
-bagatelo bagatelle | trifle, toy | Kleinigkeit | мелочь, безд л�gца |
+bagatelo bagatelle | trifle, toy | Kleinigkeit | мелочь, безд лица |
 
 drobnostka.
 
-venĝi se venger | revenge | rächen | мст�gть | mścić się.
+venĝi se venger | revenge | rächen | мстить | mścić się.
 
 eksciti exciter, émouvoir | excite | erregen | возбуждать | wzbudzać.
 
 er marque l’unité; ex. sablo sable — sablero un grain de sable | one of many objects of the same kind; e. g. sablo sand — sablero grain of sand | ein einziges; z. B. sablo Sand — sablero Sandkörnchen | отд льная
 
-ед�gн�gца; напр. sablo песокъ — sablero песч�gнка | oddzielna
+единица; напр. sablo песокъ — sablero песчинка | oddzielna
 
 jednostka; np. sablo piasek — sablero ziarnko piasku.
 
@@ -5571,7 +5571,7 @@ sanigista,
 
 sanigilista, sanilista, malsanulista k. t. p.
 
-atingi atteindre | attain, reach | erlangen, erreichen | дост�gгать | dosięgać.
+atingi atteindre | attain, reach | erlangen, erreichen | достигать | dosięgać.
 
 rezultato résultat | result | Ergebniss | резултатъ | rezultat.
 
@@ -5579,11 +5579,11 @@ rezultato résultat | result | Ergebniss | резултатъ | rezultat.
 
 peco morceau | piece | Stück | кусокъ | kawał.
 
-moŝto titre commun | universal title | allgemeiner Titel | общій т�gтулъ |
+moŝto titre commun | universal title | allgemeiner Titel | общій титулъ |
 
 Mość.
 
-episkopo évêque | bishop | Bischof | еп�gскопъ | biskup.
+episkopo évêque | bishop | Bischof | епископъ | biskup.
 
 grafo comte | earl, count | Graf | графъ | hrabia.
 
@@ -5639,15 +5639,15 @@ Wörtern
 
 zusammengesetzt, deren jedes besonders zu suchen ist.
 
-Все, что нап�gсано на международномъ язык Эсперанто, можно
+Все, что написано на международномъ язык Эсперанто, можно
 
-пон�gмать съ помощью этого словаря. Слова составляющія вм ст
+понимать съ помощью этого словаря. Слова составляющія вм ст
 
-одно понятіе, п�gшутся вм ст , но отд ляются другъ отъ друга
+одно понятіе, пишутся вм ст , но отд ляются другъ отъ друга
 
-черточкой; такъ напр�gм ръ слово "fratínó", составляя одно
+черточкой; такъ наприм ръ слово "fratínó", составляя одно
 
-понятіе, сложено �gзъ трехъ словъ, �gзъ которыхъ каждое надо �gскатъ
+понятіе, сложено изъ трехъ словъ, изъ которыхъ каждое надо искатъ
 
 отд льно.
 
@@ -5664,7 +5664,7 @@ a marque l’adjectif; ex. hom´ homme — homá humain | termination of
 
 adjectives; e. g. hom´ man — homá human | bezeichnet das Adjektiv;
 
-z. B. hom´ Mensch — homá menschlich | означаетъ пр�gла-
+z. B. hom´ Mensch — homá menschlich | означаетъ прила-
 
 гательное; напр. hom´ челов къ — homá челов ческій | oznacza
 
@@ -5678,11 +5678,11 @@ abiśapin | fir | Tanne | ель | jodła.
 
 abomenábomination | abomination | Abscheu | отвращеніе | odraza.
 
-abonábonner | subscribe | abonniren | подп�gсываться | prenumerować.
+abonábonner | subscribe | abonniren | подписываться | prenumerować.
 
-ablativáblatif | ablative | Ablativ | твор�gтельный падежъ | narzędnik.
+ablativáblatif | ablative | Ablativ | творительный падежъ | narzędnik.
 
-abrikotábricot | apricot | Aprikose | абр�gкосъ | morela.
+abrikotábricot | apricot | Aprikose | абрикосъ | morela.
 
 abscesábcès | abscess | Geschwür, Eiterbeule | нарывъ | wrzód.
 
@@ -5694,7 +5694,7 @@ aĉetácheter | buy | kaufen | покупать | kupować.
 
 subáĉetćorrompre | corrupt | bestechen | подкупать | przekupyvać.
 
-acidáigre | sour | sauer | к�gслый | kwaśny.
+acidáigre | sour | sauer | кислый | kwaśny.
 
 ad´ marque durée dans l’action; ex. pafćoup de fusil — pafád´ fusillade |
 
@@ -5702,19 +5702,19 @@ denotes duration of action; e. g. danc´ dance — dancád´ dancing |
 
 bezeichnet die Dauer der Tätigkeit; z. B. danc´ der Tanz — dancád´
 
-das Tanzen | означаетъ продолж�gтельность дйствія; напр. ir´
+das Tanzen | означаетъ продолжительность дйствія; напр. ir´
 
-�gдт�g — irád´ ход�gть, хаж�gвать | oznacza trwanie czynności; np. iríść — irádćhodzić.
+идти — irád´ ходить, хаживать | oznacza trwanie czynności; np. iríść — irádćhodzić.
 
 adiaŭ adieu | good-by | lebe wohl | прощай | bądź zdrów.
 
-adjektivádjectif | adjective | Eigenschaftswort | �gмя пр�gлагательное |
+adjektivádjectif | adjective | Eigenschaftswort | имя прилагательное |
 
 przymiotnik.
 
 administrádmininistrer | administer | verwalten | управлять | zarządzać.
 
-admirádmirer | admire | bewundern | д�gв�gться | podziwiać.
+admirádmirer | admire | bewundern | дивиться | podziwiać.
 
 admonéxhorter | exhort | ermahnen | ув щевать | upominać.
 
@@ -5729,7 +5729,7 @@ adverbádverbe | adverb | Nebenwort | нар чіе | przysłówek.
 aeráir | air | Luft | воздухъ | powietrze.
 
 
-aerúmáérer | expose to the air | lüften | пров тр�gвать |
+aerúmáérer | expose to the air | lüften | пров тривать |
 
 przewietrzać.
 
@@ -5737,7 +5737,7 @@ afabláffable | affable | freundlich | ласковый | uprzejmy.
 
 maláfabl´ grogneur | surly | mürrisch | угрюмый | mrukliwy.
 
-afektáffectionner | affect | affectiren | жеман�gться | afektować.
+afektáffectionner | affect | affectiren | жеманиться | afektować.
 
 aferáffaire | affair | Sache, Angelegenheit | д ло | sprawa.
 
@@ -5745,13 +5745,13 @@ agágir | act | handeln, verfahren | поступать | postępować.
 
 aĝ´ âge | age | Alter | в къ, возрастъ | wiek.
 
-agacágacement | setting on edge | Stumpfwerden der Zähne | оском�gна |
+agacágacement | setting on edge | Stumpfwerden der Zähne | оскомина |
 
 drętwość.
 
 agláigle | eagle | Adler | орелъ | orzeł.
 
-agordáccorder | tune | stimmen | настра�gвать | nastrajać.
+agordáccorder | tune | stimmen | настраивать | nastrajać.
 
 agrablágreable | agreeable | angenehm | пріятный | przyjemny.
 
@@ -5765,11 +5765,11 @@ Stoffe; z. B. malńovált — malńováĵáltes Zeug, frukt´ Frucht —
 
 fruktáĵétwas aus Früchten bereitetes | н что съ данымъ
 
-качествомъ �gл�g �gзъ даннаго матеріала; нпр. mol´ мягкій —
+качествомъ или изъ даннаго матеріала; нпр. mol´ мягкій —
 
-moláĵ´ мяк�gшъ; frukt´ плодъ — fruktáĵ´ н что пр�gготовленное
+moláĵ´ мякишъ; frukt´ плодъ — fruktáĵ´ н что приготовленное
 
-�gзъ плодовъ | oznacza przedmiot posiadajacy pewną własność albo
+изъ плодовъ | oznacza przedmiot posiadajacy pewną własność albo
 
 zrobiony z pewnego materjału; np. malńovśtary — malńováĵśtarzyzna; fruktówoc — fruktáĵćoś zrobionego z owoców.
 
@@ -5779,7 +5779,7 @@ ajn que ce soit; ex. kiu qui — kiu ajn qui que ce soit | ever; e.g. kiu who �
 
 kiu ajn whoever | auch nur; z. B. kiu wer — kiu ajn wer auch nur | бы
 
-н�g; напр. kiu кто — kiu ajn кто бы н�g | kolwiek, bądź; np. kiu kto —
+ни; напр. kiu кто — kiu ajn кто бы ни | kolwiek, bądź; np. kiu kto —
 
 kiu ajn ktokolwiek, ktobądź.
 
@@ -5791,7 +5791,7 @@ przyspieszać.
 
 akcentáccent | accent | Accent | удареніе | akcent.
 
-akceptáccepter | accept | annehmen | пр�gн�gмать | przyjmować.
+akceptáccepter | accept | annehmen | принимать | przyjmować.
 
 akcipitráutour | hawk | Habicht | ястребъ | jastrząb.
 
@@ -5812,13 +5812,13 @@ aksáxe | axle | Achse | ось | oś.
 
 akuŝáccoucher | lie in | niederkommen, entbunden werden |
 
-разр ш�gтся отъ бремен�g | powić.
+разр шится отъ бремени | powić.
 
 akuŝístínśage-femme | midwife | Hebamme | акушерка |
 
 akuszerka.
 
-akuzativáccusatif | accusative | Accusativ | в�gн�gтельный падежъ |
+akuzativáccusatif | accusative | Accusativ | винительный падежъ |
 
 biernik.
 
@@ -5830,9 +5830,9 @@ al à | to | zu (ersetzt zugleich den Dativ) | къ (зам няетъ такж�
 
 alaŭdálouette | lark | Lerche | жаворонокъ | skowronek.
 
-alcionálcyon | halcyon | Eisvogel | з�gмородокъ | zimorodek.
+alcionálcyon | halcyon | Eisvogel | зимородокъ | zimorodek.
 
-aliáutre | other | ander | �gной | inny.
+aliáutre | other | ander | иной | inny.
 
 alk´ élan | elk | Elennthier | лось | łoś.
 
@@ -5842,7 +5842,7 @@ almenaŭ au moins | at least | wenigstens | по крайней м р
 
 przynajmniej.
 
-almozáumône | alms | Almosen | м�gлостыня | jałmużna.
+almozáumône | alms | Almosen | милостыня | jałmużna.
 
 alnáune | alder | Erle | ольха | olsza.
 
@@ -5858,11 +5858,11 @@ zmianiać się kolejno.
 
 alud´ faire allusion | allude | anspielen | намекать | dawać przytyk.
 
-alumetállumette | match | Zündhölzchen | сп�gчка | zapałka.
+alumetállumette | match | Zündhölzchen | спичка | zapałka.
 
 alunálun | alum | Alaun | квасцы | ałun.
 
-amáimer | love | lieben | люб�gть | kochać, lubić.
+amáimer | love | lieben | любить | kochać, lubić.
 
 amasámas, foule | crowd, mass | Haufen, Menge | куча, толпа | kupa,
 
@@ -5874,17 +5874,17 @@ ambosénclume | anvil | Amboss | наковальня | kowadło.
 
 amelámidon | starch | Stärkemehl | крахмалъ | krochmal.
 
-amfibiámphibie | amphibium | Amphibie | земноводное ж�gвотное | płaz.
+amfibiámphibie | amphibium | Amphibie | земноводное животное | płaz.
 
 amikámi | friend | Freund | друг | przyjaciel.
 
-amíndúmćourtiser | court, make love | den Hof machen | любезн�gчать
+amíndúmćourtiser | court, make love | den Hof machen | любезничать
 
 | umizgać się.
 
 amoniakámmoniac | ammoniac | Ammoniak, Salmiak | нашатырный
 
-сп�gртъ | amoniak.
+спиртъ | amoniak.
 
 amplekséxtension | extension | Umfang | объемъ | objętość.
 
@@ -5897,11 +5897,11 @@ inhabitant, member; e. g. Nov-Jork New York — Nov-JorkánŃew
 Yorker | Mitglied, Einwohner, Anhänger; z. B. regnŚtaat — regnán´
 
 
-Bürger; Varsovián´ Warschauer | членъ, ж�gтель, пр�gверженец;
+Bürger; Varsovián´ Warschauer | членъ, житель, приверженец;
 
-напр. regn´ роцударство — regnán´ граждан�gнъ; Varsovián´
+напр. regn´ роцударство — regnán´ гражданинъ; Varsovián´
 
-Варшавян�gнъ | członek, mieszkaniec, zwolennik; np. regn´
+Варшавянинъ | członek, mieszkaniec, zwolennik; np. regn´
 
 państwo — regnánóbywatel; Varsovián´ Warszawianin.
 
@@ -5915,13 +5915,13 @@ molánasćanard à duvet | eider-duck | Eider-ente | гага | miękopiór.
 
 anĝelánge | angel | Engel | ангелъ | anioł.
 
-angilánguille | eel | Aal | угорь (ж�gвотное) | węgorz.
+angilánguille | eel | Aal | угорь (животное) | węgorz.
 
 angulángle | corner, angle | Winkel | душа | kąt.
 
 anim´ âme | soul | Seele | душа | dusza.
 
-anizánis | anise | Anis | ан�gцъ | anyż.
+anizánis | anise | Anis | аницъ | anyż.
 
 ankaŭ aussi | also | auch | также | także.
 
@@ -5939,15 +5939,15 @@ anstataŭi remplacer | replace | ersetzen | зам сто | zastępować.
 
 ant´ marque le participe présent actif | ending of pres. part. act. in verbs |
 
-bezeichnet das Participium pres. act | означаетъ пр�gчастіе настоя-
+bezeichnet das Participium pres. act | означаетъ причастіе настоя-
 
-щаго времен�g д йст. залога | oznacza imiesłów czynny czasu
+щаго времени д йст. залога | oznacza imiesłów czynny czasu
 
 teraźniejszego.
 
 antaŭ devant | before | vor | предъ | przed.
 
-antaŭ´tuk´ tablier, devantier | apron | Schürze | передн�gкъ | fartuch.
+antaŭ´tuk´ tablier, devantier | apron | Schürze | передникъ | fartuch.
 
 antikvántique | antique | alt, altethümlich | древній | starożytny.
 
@@ -5961,17 +5961,17 @@ apart´ qui est à part, separé | separate | besonder, abgesondert | особы
 
 osobny.
 
-apartenáppartenir | belong | gehören | пр�gнадлежатъ | należeć.
+apartenáppartenir | belong | gehören | принадлежатъ | należeć.
 
 apenaŭ à peine | scarcely | kaum | едва | ledwie.
 
 aper´ paraître, apparaître | appear | erscheinen | являться | zjawiać się.
 
-maláper´ disparaître | dissappear | verschwinden | �gсчезать | znikać.
+maláper´ disparaître | dissappear | verschwinden | исчезать | znikać.
 
-aplaŭdápplaudir | applaud | applaudiren | аплод�gровать | oklaskiwać.
+aplaŭdápplaudir | applaud | applaudiren | аплодировать | oklaskiwać.
 
-apogáppuyer | lean | anlehnen | оп�gрать | opierać.
+apogáppuyer | lean | anlehnen | опирать | opierać.
 
 
 aprśanglier | wild boar | Eber | боровъ, вепрь, кабанъ | wieprz.
@@ -5980,7 +5980,7 @@ AprilÁvril | April | April | Апр ль | Kwiecień.
 
 aprobápprouver | approve | billigen, gut heissen | одобрять | aprobować.
 
-apud auprès de | near by | neben, an | возл , пр�g | przy, obok.
+apud auprès de | near by | neben, an | возл , при | przy, obok.
 
 arúne réunion de certains objets; ex. arbárbre — arbár´ forêt | a
 
@@ -5992,7 +5992,7 @@ Sammlung gewisser Gegenstände; z. B. arb´ Baum — arbár´ Wald;
 
 предметовъ; напр. arb´ дерево — arbár´ л съ, ŝtup´ ступень —
 
-ŝtupár´ л стн�gца | oznacza zbiór danych przedmiotów; np. arb´
+ŝtupár´ л стница | oznacza zbiór danych przedmiotów; np. arb´
 
 drzewo — arbárĺas; ŝtupśzczebel, stopień — ŝtupár´ drabina,
 
@@ -6000,21 +6000,21 @@ schody.
 
 araneáraignée | spider | Spinne | паукъ | pająk.
 
-aranĝárranger | arrange | einrichten | устро�gвать | urządzać.
+aranĝárranger | arrange | einrichten | устроивать | urządzać.
 
 arbárbre | tree | Baum | дерево | drzewo.
 
 arbétáĵárbrisseau, buisson | shrub, bush | Strauch | кыстъ | krzak.
 
-arbitrárbitraire | arbitrary | willkürlich | про�gзвольный | samowolny.
+arbitrárbitraire | arbitrary | willkürlich | произвольный | samowolny.
 
 arĉárchet | bow (fiddle) | Violinbogen | смычекъ | smyczek.
 
 arde´ héron | heron | Reiher | цапля | czapla.
 
-ardezárdoise | slate | Schiefer | асп�gдъ (м�gнералъ) | łupek.
+ardezárdoise | slate | Schiefer | аспидъ (минералъ) | łupek.
 
-arenárène | wrestling-place | Arena, Rennbahn | арена, р�gстал�gще |
+arenárène | wrestling-place | Arena, Rennbahn | арена, ристалище |
 
 arena.
 
@@ -6022,11 +6022,11 @@ arestárrêter | arrest | verhaften | арестовать | aresztować.
 
 arĝentárgent (métal) | silver | Silber | серебро | srebro.
 
-argilárgile | clay | Thon | гл�gна | glina.
+argilárgile | clay | Thon | глина | glina.
 
 argumentárgumenter | argue | beweisen | доказывать | dowodzić.
 
-arĥitekturárchitecture | architecture | Architectur | ар�gхтектура |
+arĥitekturárchitecture | architecture | Architectur | арихтектура |
 
 architektura.
 
@@ -6034,7 +6034,7 @@ arkárc | arch, bow | Bogen | дуга | łuk.
 
 arkáĵ´ voûte | vault | Gewölbe | сводъ | sklepiente.
 
-arlekenárlequin | harlequin | Hanswurst | арлек�gнъ, шутъ | błazen,
+arlekenárlequin | harlequin | Hanswurst | арлекинъ, шутъ | błazen,
 
 arlekin.
 
@@ -6046,7 +6046,7 @@ arogantárrogant | arrogant | anmassend, hochmüthig | наглый,
 
 arsenikársenic | arsenic | Arsenik | мышьякъL | arszenik.
 
-artárt | art | Kunst | �gскусство | sztuka, kunszt.
+artárt | art | Kunst | искусство | sztuka, kunszt.
 
 artifikártifice | artifice | Kniff | уловка | fortel.
 
@@ -6054,7 +6054,7 @@ artikárticulation | joint | Gelenk | суставъ | staw.
 
 artikolárticle | article | Artikel | статья, членъ | artykuł.
 
-artiŝokártichaut | artichoke | Artischoke | арт�gшокъ | karczoch.
+artiŝokártichaut | artichoke | Artischoke | артишокъ | karczoch.
 
 artrit´ goutte | gout | Gicht | ломота въ суставахъ | artretyzm.
 
@@ -6069,7 +6069,7 @@ asás | ace | Ass (Kartsp.) | тузъ | as.
 
 asekurássurer | insure | assecuriren | страховать | asekurować.
 
-asignássigner | assign | anweissen | ас�gгновать | asygnować, przekazać.
+asignássigner | assign | anweissen | асигновать | asygnować, przekazać.
 
 asparagásperge | asparagus | Spargel | спаржа | szparag.
 
@@ -6077,9 +6077,9 @@ aspidáspic | asp, adder | Natter | аспудъ (змй) | żmija.
 
 at´ marque le participe présent passif | ending of pres. part. pass. in verbs |
 
-bezeichnet das Participium praes. passivi | означаеть пр�gчастіе
+bezeichnet das Participium praes. passivi | означаеть причастіе
 
-настоящаго времен�g страдат. залога | oznacza imiesłów bierny
+настоящаго времени страдат. залога | oznacza imiesłów bierny
 
 czasu teraźniejszego.
 
@@ -6089,23 +6089,23 @@ atencáttenter | attempt | einen Anschlag (Attentat) machen |
 
 покушаться | robić zamach.
 
-atendáttendre | wait, expect | warten, erwarten | ждать, ож�gдать |
+atendáttendre | wait, expect | warten, erwarten | ждать, ожидать |
 
 czekać.
 
-atentáttentif | attentive | aufmerksam | вн�gмательный | uważny.
+atentáttentif | attentive | aufmerksam | внимательный | uważny.
 
 atest´ témoigner | attest, affirm | zeugen, bezeugen, bescheinigen |
 
-св�gд тельствовать | świadczyć.
+свид тельствовать | świadczyć.
 
-atingátteindre | attain, reach | erlangen, erreichen | дост�gгать | dosięgać.
+atingátteindre | attain, reach | erlangen, erreichen | достигать | dosięgać.
 
 atripl´ patte d’oie | chenopodium | Melde | лебеда | łoboda.
 
 atutátout | trump | Trumpf | козырь | kozera.
 
-aŭ ou | or | oder | �gл�g | albo, lub.
+aŭ ou | or | oder | или | albo, lub.
 
 aŭdéntendre | hear | hören | слышать | słyszeć.
 
@@ -6125,7 +6125,7 @@ orzech laskowy.
 
 avenávoine | oats | Hafer | овесъ | owies.
 
-aventuráventure | adventure | Abenteuer | пр�gлюченіе | przygoda.
+aventuráventure | adventure | Abenteuer | прилюченіе | przygoda.
 
 avertávertir, prévenir | warn | warnen | предостерегать | przestrzegać.
 
@@ -6142,31 +6142,31 @@ B
 
 babil´ babiller | chatter | schwatzen, plaudern | болтать | paplać.
 
-bagatel´ bagatelle | trifle, toy | Kleinigkeit | мелочь, безд л�gца |
+bagatel´ bagatelle | trifle, toy | Kleinigkeit | мелочь, безд лица |
 
 drobnostka.
 
 bajonet´ baïonnette | bayonet | Bajonett | штыкъ | bagnet.
 
-bakćuire | bake | backen | печь, �gспекать | piec, wypiekać.
+bakćuire | bake | backen | печь, испекать | piec, wypiekać.
 
-bala´ balayer | sweep | fegen | мест�g, заметать | zamiatać.
+bala´ balayer | sweep | fegen | мести, заметать | zamiatać.
 
 balanc´ balancer | balance, swing | schaukeln | качать | huśtać, kołysać.
 
-balbut´ bégayer, balbutier | stammer | stottern, stammeln | за�gкаться |
+balbut´ bégayer, balbutier | stammer | stottern, stammeln | заикаться |
 
 jąkać się.
 
-baldaken´ baldaquin | canopy | Baldachin | балдах�gнъ | baldachin.
+baldaken´ baldaquin | canopy | Baldachin | балдахинъ | baldachin.
 
 baldaŭ bientôt | soon | bald | сейчасъ, скоро | zaraz.
 
-balen´ baleine | whale | Wallfisch | к�gтъ | wieloryb.
+balen´ baleine | whale | Wallfisch | китъ | wieloryb.
 
-balenóst´ baleine | whale-bone | Fischbein | к�gтовый усъ | fiszbin.
+balenóst´ baleine | whale-bone | Fischbein | китовый усъ | fiszbin.
 
-balustrad´ garde-fou, balustrade | balustrade | Geländar | пер�gла | poręcz.
+balustrad´ garde-fou, balustrade | balustrade | Geländar | перила | poręcz.
 
 bambu´ bambou | bamboo | Bambus | бамбукъ | bambus.
 
@@ -6176,11 +6176,11 @@ band´ bande, troupe | band | Bande, Rotte | банда, шайка | banda, zgr
 
 bantńœud | loop | Schleife | бантъ | pętlica.
 
-bapt´ baptiser | baptise | taufen | крест�gть | chrzcić.
+bapt´ baptiser | baptise | taufen | крестить | chrzcić.
 
 baptánćompère | god-father | Gevatter | кумъ | kum.
 
-baptó´fil´ filleul | god-son | Taufsohn | крестный сынъ, крестн�gкъ |
+baptó´fil´ filleul | god-son | Taufsohn | крестный сынъ, крестникъ |
 
 chrześniak.
 
@@ -6196,7 +6196,7 @@ barakt´ gigotler; piétiner | sprawl, trip | zappeln | барахтаться |
 
 barb´ barbe | beard | Bart | борода | broda.
 
-barbir´ barbier | barber | Barbier | цырульн�gкъ, фельдшеръ | felczer.
+barbir´ barbier | barber | Barbier | цырульникъ, фельдшеръ | felczer.
 
 barĉśoupe de betteraves | red-beet-soup | Beetensuppe | борщъ | barszcz.
 
@@ -6213,7 +6213,7 @@ bastion´ bastion | bulwark | Bollwerk | бастіонъ | baszta, warownia.
 
 baston´ bâton | stick | Stock | палка | kij, laska.
 
-bat´ battre | beat | schlagen | б�gть | bić.
+bat´ battre | beat | schlagen | бить | bić.
 
 batalćombattre | fight | kämpfen | бороться | walczyć.
 
@@ -6227,7 +6227,7 @@ bedaŭrŕegretter | pity, regret | bedauern | жал ть | żałować.
 
 bek´ bec | beak | Schnabel | клювъ | dziób.
 
-bel´ beau | beautiful | schön, hübsch | крас�gвый | piękny.
+bel´ beau | beautiful | schön, hübsch | красивый | piękny.
 
 beladon´ belladonne | belladonna | Tollkirsche | сонная одурь | pokrzyk, wilcza jagoda.
 
@@ -6237,31 +6237,31 @@ benk´ banc | bench | Bank (zum Sitzen) | скамья | ławka.
 
 ber´ baie | berry | Beere | ягода | jagoda.
 
-bestánimal | beast | Thier | ж�gвотное | zwierzę.
+bestánimal | beast | Thier | животное | zwierzę.
 
-bet´ betterave | red beet | Runkelrübe | свеклов�gца | ćwikła, burak.
+bet´ betterave | red beet | Runkelrübe | свекловица | ćwikła, burak.
 
 betul´ bouleau | birch (tree) | Birke | березя | brzoza.
 
 bezonávoir besoin de | need, want | brauchen | нуждаться | potrzebować.
 
-bien´ bien | goods, estate | Gut, Landgut | �gм ніе | posiadłość ziemska, majątek.
+bien´ bien | goods, estate | Gut, Landgut | им ніе | posiadłość ziemska, majątek.
 
-bier´ bière | beer | Bier | п�gво | piwo.
+bier´ bière | beer | Bier | пиво | piwo.
 
 bindŕelier | bind (books) | binden (Bücher) | переплетать | oprawiać.
 
-birdóiseau | bird | Vogel | пт�gца | ptak.
+birdóiseau | bird | Vogel | птица | ptak.
 
-biskvit´ biscuit | biscuit | Zwieback | б�gскв�gтъ | sucharek.
+biskvit´ biscuit | biscuit | Zwieback | бисквитъ | sucharek.
 
-bismut´ bismuth | bismuth | Bismuth | в�gсмутъ | bismut.
+bismut´ bismuth | bismuth | Bismuth | висмутъ | bismut.
 
 blank´ blanc | white | weiss | б лый | biały.
 
 blat´ blatte (ins) | scab | Schabe | тараканъ | karaczan.
 
-blek´ beugler, hennir etc | cry (of beasts) | blöken, wiehern etc | мычать, блеять, ржать �g т. п | beczeć, rżeć.
+blek´ beugler, hennir etc | cry (of beasts) | blöken, wiehern etc | мычать, блеять, ржать и т. п | beczeć, rżeć.
 
 blindáveugle | blind | blind | сл пой | ślepy.
 
@@ -6269,7 +6269,7 @@ blond´ blond | fair | blond | русый, б локурый | blondyn, płowy.
 
 blovśouffler | blow | blasen, wehen | дуть | dąć, dmuchać.
 
-blu´ bleu | blue | blau | с�gній | niebieski.
+blu´ bleu | blue | blau | синій | niebieski.
 
 bo´ marque la parenté resultant du mariage; ex. patr´ père — bo´patr´
 
@@ -6277,11 +6277,11 @@ beau-père | relation by marriage; e. g. patrín´ mother — bo´patrín´
 
 mother-in-law | durch Heirath (eigene oder fremde) erworben; z. B.
 
-patr´ Vater — bo´patrŚchwiegervater; frat´ Bruder — bo´fratŚchwager | пріобр тенный бракомъ (свомъ �gл�g чуж�gмъ); напр.
+patr´ Vater — bo´patrŚchwiegervater; frat´ Bruder — bo´fratŚchwager | пріобр тенный бракомъ (свомъ или чужимъ); напр.
 
 patr´ отецъ — bo´patr´ тесть, сверкорь; frat´ братъ — bo´frat´
 
-шур�gнъ, зять, деверь | nabyty przez małżeństwo (własne lub obce);
+шуринъ, зять, деверь | nabyty przez małżeństwo (własne lub obce);
 
 np. patrójciec — bo´patr´ teść; frat´ brat — bo´fratśzwagier.
 
@@ -6294,13 +6294,13 @@ boben´ bobine | spool, bobin | Spule | катушка | cewka, szpulka.
 
 bojáboyer | bark (dog’s) | bellen | лаять | szczekać.
 
-bol´ bouillir | boil (vb.) | sieden | к�gп ть | kipić, wrzeć.
+bol´ bouillir | boil (vb.) | sieden | кип ть | kipić, wrzeć.
 
 bombon´ bonbon | dainties | Bonbon | конфектъ | cukierek.
 
 bon´ bon | good | gut | хорош й, добрый | dobry.
 
-bor´ percer | bore (vb.) | bohren | бурав�gть | wiercić, świdrować.
+bor´ percer | bore (vb.) | bohren | буравить | wiercić, świdrować.
 
 boraks´ borax | borax | Borax | бура | boraks.
 
@@ -6308,7 +6308,7 @@ bord´ bord, rivage | shore | Ufer | берегъ | brzeg.
 
 border´ border | border | säumen, besäumen | обрубать (кайма) | obrębiać, bramować.
 
-bors´ bourse | bourse, exchange | Börse (der Kaufleute) | б�gржа | giełda.
+bors´ bourse | bourse, exchange | Börse (der Kaufleute) | биржа | giełda.
 
 bot´ botte | boot | Stiefel | сапогъ | but.
 
@@ -6320,7 +6320,7 @@ brak´ bras | arm | Arm | рука, объятія | ramię.
 
 bram´ brême | bream | Brassen | лещъ | leszcz.
 
-branśon | bran | Kleie | отруб�g | otręby.
+branśon | bran | Kleie | отруби | otręby.
 
 branĉ´ branche | branch | Zweig | в твь | gałaź.
 
@@ -6336,15 +6336,15 @@ bret´ tablette | tablet, shelf | Wandbrett, Regal | полка | półka.
 
 brid´ bride | bridle | Zaum | узда | uzda.
 
-brik´ brique | brick | Ziegel | к�gрп�gчъ | cegła.
+brik´ brique | brick | Ziegel | кирпичъ | cegła.
 
-bril´ briller | shine | glänzen | бл�gсать | błyszczeć.
+bril´ briller | shine | glänzen | блисать | błyszczeć.
 
-briliant´ brillant | brilliant | Brillantstein | бр�gліантъ | brylant.
+briliant´ brillant | brilliant | Brillantstein | бриліантъ | brylant.
 
-brod´ broder | stitch, embroider | sticken | выш�gвать | haftować.
+brod´ broder | stitch, embroider | sticken | вышивать | haftować.
 
-brog´ échauder | scald | brühen | обвар�gвать к�gпяткомъ | parzyć.
+brog´ échauder | scald | brühen | обваривать кипяткомъ | parzyć.
 
 bronz´ bronze | bronze | Bronze | бронза | bronz.
 
@@ -6369,7 +6369,7 @@ brust´ poitrine | breast | Brust | грудь | pierś.
 brut´ brute, bétail | brute | Vieh | скотъ | bydło.
 
 
-bub´ polisson | wicked boy | Bube | мальч�gшка | ulicznik.
+bub´ polisson | wicked boy | Bube | мальчишка | ulicznik.
 
 bubal´ buffle | buff, buffle | Büffel | буйволъ | bawół.
 
@@ -6389,7 +6389,7 @@ bukl´ boucle | buckle, lock | Locke | локонъ | lok, pukiel.
 
 bul´ boule, motte | clod | Kloss | комъ, клецка | bryla, kluska.
 
-bulbóignon | bulb | Zwiebel | лукков�gца | cebula.
+bulbóignon | bulb | Zwiebel | лукковица | cebula.
 
 buljon´ bouillon | broth | Bouillon | бульонъ | buljon.
 
@@ -6397,7 +6397,7 @@ bulk´ pain blanc | manchet loaf | Semmel | булка | bułka.
 
 burd´ bourdon | humblebee | Hummel | шмель | trzmiel.
 
-burĝ´ bourgeois | burgher | Bürger (nicht adeliger) | м щан�gнъ |
+burĝ´ bourgeois | burgher | Bürger (nicht adeliger) | м щанинъ |
 
 mieszczanin.
 
@@ -6405,23 +6405,23 @@ burĝon´ bourgeon | bud | Knospe | почка (растеній) | pączek.
 
 buŝ´ bouche | mouth | Mund | ротъ | usta.
 
-buŝúm´ muselière | mouth-basket | Maulkorb | намордн�gкъ |
+buŝúm´ muselière | mouth-basket | Maulkorb | намордникъ |
 
 kaganiec.
 
-buŝel´ boisseau | bushel | Scheffel | четвер�gкъ | korzec.
+buŝel´ boisseau | bushel | Scheffel | четверикъ | korzec.
 
 buter´ beurre | butter | Butter | масло (коровье) | masło.
 
 butik´ boutique | shop, hall | Laden, Krambude | лавка (торговая) | sklep.
 
-buton´ bouton | button | Knopf | пугов�gца | guzik.
+buton´ bouton | button | Knopf | пуговица | guzik.
 
-butonúm´ boutonner | button | zuknöpfen | застег�gвать | zapinać.
+butonúm´ boutonner | button | zuknöpfen | застегивать | zapinać.
 
 C, Ĉ
 
-ĉagrenćhagriner | disappoint | verdriessen | пр�gч�gнять досаду |
+ĉagrenćhagriner | disappoint | verdriessen | причинять досаду |
 
 martwić.
 
@@ -6444,35 +6444,35 @@ szampan.
 
 ĉapelćhapeau | hat | Hut | шляпа | kapelusz.
 
-ĉapitrćhapitre | chapter | Kapitel | глава (кн�gг�g) | rozdział.
+ĉapitrćhapitre | chapter | Kapitel | глава (книги) | rozdział.
 
-ĉar car, parce que | for | weil, denn, da | �gбо, такъ какъ | albowiem, ponieważ.
+ĉar car, parce que | for | weil, denn, da | ибо, такъ какъ | albowiem, ponieważ.
 
 ĉarlatanćharlatan | charlatan | Charlatan | шарлатанъ | szalbierz.
 
-ĉarmćharmant | charm | anmuthig | м�gлый | nadobny.
+ĉarmćharmant | charm | anmuthig | милый | nadobny.
 
-ĉarnirćharnier | hing | Charnier | шарн�gръ | nit, wycięcie.
+ĉarnirćharnier | hing | Charnier | шарниръ | nit, wycięcie.
 
-ĉarpentćharpenter | do carpenter’s work | zimmern | плотн�gчать |
+ĉarpentćharpenter | do carpenter’s work | zimmern | плотничать |
 
 ciosać.
 
-ĉarpentístćharpentier | carpenter | Zimmermann | плотн�gкъ |
+ĉarpentístćharpentier | carpenter | Zimmermann | плотникъ |
 
 cieśla.
 
 ĉarpićharpie | lint for a wound | Charpie | корпія | skubanka.
 
-ĉasćhasser (vénerie) | hunt | jagen, Jagd machen | охот�gться | polować.
+ĉasćhasser (vénerie) | hunt | jagen, Jagd machen | охотиться | polować.
 
-ĉasáĵ´ gibier | game, venison | Wild | д�gчь | zwierzyna.
+ĉasáĵ´ gibier | game, venison | Wild | дичь | zwierzyna.
 
 ĉastćhaste | chaste | züchtig, keusch | ц ломудренный | niepokalany,
 
 czysty.
 
-ĉe chez | at | bei | у, пр�g | u, przy.
+ĉe chez | at | bei | у, при | u, przy.
 
 cedćéder | yield, give up | abtreten, weichen | уступать | ustępować.
 
@@ -6480,9 +6480,9 @@ cedrćèdre | cedar | Ceder | кедръ | cedr.
 
 ĉef´ principal | chief | Haupt, Chef | глава, главный | szef, główny.
 
-cejanáubifoin, bluet | corn-flower | Kornblume | вас�gлекъ | bławatek.
+cejanáubifoin, bluet | corn-flower | Kornblume | василекъ | bławatek.
 
-cel´ viser | aim | zielen | ц л�gться | celować.
+cel´ viser | aim | zielen | ц литься | celować.
 
 ĉelćeilule | cell | Zelle | ячея, ячейка, келья | cela, komórka.
 
@@ -6496,7 +6496,7 @@ cent cent | hundred | hundert | сто | sto.
 
 cerbćerveau | brain | Gehirn | мозгъ | mózg.
 
-ĉerizćerise | cherry | Kirsche | в�gшня | wiśnia.
+ĉerizćerise | cherry | Kirsche | вишня | wiśnia.
 
 ĉerkćercueil | coffin | Sarg | гробъ | trumna.
 
@@ -6504,7 +6504,7 @@ cerbćerveau | brain | Gehirn | мозгъ | mózg.
 
 certćertain | certain, sure | sicher, bekannt, gewiss | в рный,
 
-�gзв стный | pewny, znany.
+изв стный | pewny, znany.
 
 certígássurer | assure | versichern | увѣрять | zapewniać.
 
@@ -6526,7 +6526,7 @@ ci tu, toi, | thou | du | ты | ty.
 
 ciá ton, ta | thy, thine | dein | твой | twój.
 
-ĉi ce qui est le plus près; ex. tiu celui-là — tiu ĉi celui-ci | denotes proximity; e. g. tiu that — tiu ĉi this; tie there — tie ĉi here | die nächste Hinweisung; z. B. tiu jener — tiu ĉi dieser; tie dort — tie ĉi hier | бл�gжайшее указаніе; напр. tiu тотъ— tiu ĉi этотъ; tie тамъ —
+ĉi ce qui est le plus près; ex. tiu celui-là — tiu ĉi celui-ci | denotes proximity; e. g. tiu that — tiu ĉi this; tie there — tie ĉi here | die nächste Hinweisung; z. B. tiu jener — tiu ĉi dieser; tie dort — tie ĉi hier | ближайшее указаніе; напр. tiu тотъ— tiu ĉi этотъ; tie тамъ —
 
 tie ĉi зд ць | określenie najbliższe; np. tiu tamten — tiu ĉi ten; tie tam — tie ĉi tu.
 
@@ -6538,7 +6538,7 @@ tie ĉi зд ць | określenie najbliższe; np. tiu tamten — tiu ĉi ten; tie
 
 ĉiel de chaque (toute) manière | in every manner | auf jede Weise |
 
-всяческ�g | wszelkim sposobem.
+всячески | wszelkim sposobem.
 
 ĉielćiel | heaven | Himmel | небо | niebo.
 
@@ -6552,41 +6552,41 @@ tie ĉi зд ць | określenie najbliższe; np. tiu tamten — tiu ĉi ten; tie
 
 miętosić.
 
-ciferćhiffre | cipher | Ziffer | ц�gфра | cyfra.
+ciferćhiffre | cipher | Ziffer | цифра | cyfra.
 
-cifer´platćadran | dial | Zifferblatt | ц�gферблатъ | tarcza zegarowa.
+cifer´platćadran | dial | Zifferblatt | циферблатъ | tarcza zegarowa.
 
 ĉifonćhiffon | rag | Lappen, Lumpen | лоскутъ | szmata.
 
-cigarćigare | cigar | Cigarre | с�gгара | cygaro.
+cigarćigare | cigar | Cigarre | сигара | cygaro.
 
-cigaredćigarette | cigarette | Cigarette | пап�gроса | papieros.
+cigaredćigarette | cigarette | Cigarette | папироса | papieros.
 
 cignćygne | swan | Schwan | лебедь | łabędź.
 
-ĉikanćancaner | chicane | Klatschereien machen | сплетн�gчать |
+ĉikanćancaner | chicane | Klatschereien machen | сплетничать |
 
 rozsiewac plotki.
 
 cikatrćouture, cicatrice | scar, cicatrice | Narbe | рубецъ | blizna.
 
-cikonićigogne | stork | Storch | а�gстъ | bocian.
+cikonićigogne | stork | Storch | аистъ | bocian.
 
-cikorićhicorée | chicory | Cichorie | ц�gкорія | cykorya.
+cikorićhicorée | chicory | Cichorie | цикорія | cykorya.
 
 cim´ punaise | bug | Wanze | клопъ | pluskwa.
 
-cimbalćymbale | cymbal | Cymbel | к�gмвалы | cymbały.
+cimbalćymbale | cymbal | Cymbel | кимвалы | cymbały.
 
-cinabrćinabre | cinnabar | Zinnober | к�gноварь | cynober.
+cinabrćinabre | cinnabar | Zinnober | киноварь | cynober.
 
-cinamćannelle | cinnamon | Zimmt | кор�gца | cynamon.
+cinamćannelle | cinnamon | Zimmt | корица | cynamon.
 
 cindrćendre | ash, cinder | Asche | пепелъ | popiół.
 
 ĉio tout | evervthing | alles | все | wszystko.
 
-cipresćyprès | cypress | Cypresse | к�gпар�gсъ | cyprys.
+cipresćyprès | cypress | Cypresse | кипарисъ | cyprys.
 
 cirćirage | shoe-polish | Wichse | вакса | szuwaks.
 
@@ -6605,15 +6605,15 @@ cirćirage | shoe-polish | Wichse | вакса | szuwaks.
 ĉirkaŭ´man´ bracelet | bracelet | Armband | браслетъ | bransoletka.
 
 
-ĉirkaŭ´prenémbrasser | embrace | umarmen | обн�gмать |
+ĉirkaŭ´prenémbrasser | embrace | umarmen | обнимать |
 
 obejmować, ściskać.
 
-ĉirkaŭśkribćirconscrire | circumscribe | umschreibcn | оп�gсывать |
+ĉirkaŭśkribćirconscrire | circumscribe | umschreibcn | описывать |
 
 opisywać.
 
-cirkelćercle, compas | circle, compass | Zirkel (Instrument) | ц�gркуль |
+cirkelćercle, compas | circle, compass | Zirkel (Instrument) | циркуль |
 
 cyrkiel.
 
@@ -6621,13 +6621,13 @@ cirkonstancćirkonstance | circumstance | Umstand | обстоятельство
 
 okoliczność.
 
-cirkulerćirculaire | circular | Cirkular | ц�gркуляръ | okólnik.
+cirkulerćirculaire | circular | Cirkular | циркуляръ | okólnik.
 
-citćiter | cite | citiren | ц�gт�gровать | przytaczać, cytować.
+citćiter | cite | citiren | цитировать | przytaczać, cytować.
 
-citrćithare | guitar | Zither | ц�gтра | cytra.
+citrćithare | guitar | Zither | цитра | cytra.
 
-citronćitron | lemon | Citrone | л�gмонъ | cytryna.
+citronćitron | lemon | Citrone | лимонъ | cytryna.
 
 ĉiu chacun | each, every one | jedermann | всякій, каждый | wszystek,
 
@@ -6639,7 +6639,7 @@ civilizćiviliser, éclaircir | civilize, clear up | aufklären | просвща
 
 oświecać.
 
-ĉizćreuser avec le ciseau | chisel | meisseln | долб�gть | dłutować.
+ĉizćreuser avec le ciseau | chisel | meisseln | долбить | dłutować.
 
 ĉjáprès les 1-5 premières lettres d’un prénom masculin lui donne un
 
@@ -6665,9 +6665,9 @@ Miĥael´
 
 —
 
-Mi´ĉj´;Aleksandr´ —Ale´ĉj´ | пр�gставленное къ первымъ 1-5
+Mi´ĉj´;Aleksandr´ —Ale´ĉj´ | приставленное къ первымъ 1-5
 
-буквамъ �gмен�g собственнаго мужскаго пола, превращаетъ его
+буквамъ имени собственнаго мужскаго пола, превращаетъ его
 
 въ ласкательное; напр. Miĥael´ —Mi´ĉj´;Aleksandr´ —Ale´ĉj´ |
 
@@ -6680,7 +6680,7 @@ zmienia je w pieszczotliwe; np. Miĥael´ —Mi´ĉj´;Aleksandr´ —Ale´ĉj´
 col´ pouce | inch | Zoll (Mass) | люймъ | cal.
 
 
-ĉu est-ce que | whether | ob | л�g, разв | czy.
+ĉu est-ce que | whether | ob | ли, разв | czy.
 
 D
 
@@ -6692,9 +6692,9 @@ Mass, Gewicht u. drgl. bezeichnenden Wörtern); z. B. kilogramó da
 
 viandó ein Kilogramm Fleisch; glasó da teó ein Glass Thee | посл
 
-словъ, означающ�gхъ мру, всъ �g т. д.) замняетъ под�gтельный
+словъ, означающихъ мру, всъ и т. д.) замняетъ подительный
 
-падежъ; напр. kilogramó da viandó к�gлограмъ мяса; glasó da
+падежъ; напр. kilogramó da viandó килограмъ мяса; glasó da
 
 teó стаканъ чаю | zastępuje przypadek drugi (po słowach
 
@@ -6702,9 +6702,9 @@ oznaczających miarę, wagę i. t. p.); np. kilogramó da viandó
 
 kilogram mięsa; glasó da teó szklanka herbaty.
 
-daktil´ datte | date (fruit) | Dattel | ф�gн�gкъ | daktyl.
+daktil´ datte | date (fruit) | Dattel | финикъ | daktyl.
 
-damó´j jeu de dames | draughts | Damenspiel | шашк�g (�gгра) | warcaby.
+damó´j jeu de dames | draughts | Damenspiel | шашки (игра) | warcaby.
 
 damask´ damas | damask | Damast | камча | adamaszek.
 
@@ -6714,9 +6714,9 @@ dand´ petit-maître | dandy | Stutzer | франтъ | fircyk, elegant.
 
 danĝer´ danger | danger | Gefahr | онасность | niebezpieczeństwo.
 
-dankŕemercier | thank | danken | благодар�gть | dziękować.
+dankŕemercier | thank | danken | благодарить | dziękować.
 
-dat´ date | date | Datum | ч�gсло (мсяца) | data.
+dat´ date | date | Datum | число (мсяца) | data.
 
 dativ´ datif | dative | Dativ | дательный падежъ | celownik.
 
@@ -6728,7 +6728,7 @@ daŭrígćontinuer | continue | fortsetzen | продолжать | dalej ciągn
 
 de de | of, from | von; ersetzt auch den Genitiv | отъ; замняетъ также
 
-род�gтельный падежъ | od; zastępuje też dopełniacz.
+родительный падежъ | od; zastępuje też dopełniacz.
 
 dec´ être dû, être convenable | be due, become | gebühren | надлежать |
 
@@ -6739,13 +6739,13 @@ decid´ décider | decide | entscheiden, beschliessen | р шать | rozstrzyga
 
 Decembr´ Décemhre | December | December | Декабрь | Grudzień.
 
-deĉifr´ déchiffrer | decipher | entziffern | деш�gфр�gровать | wyczytać, rozwiązać.
+deĉifr´ déchiffrer | decipher | entziffern | дешифрировать | wyczytać, rozwiązać.
 
 dediĉ´ vouer, dédier | dedicate | widmen | посвящать | poświęcać,
 
 dedykować.
 
-defend´ défendre | defend | vertheidigen | защ�gщать | bronić.
+defend´ défendre | defend | vertheidigen | защищать | bronić.
 
 degel´ dégeler (se) | thaw | aufthauen | таять | odwilgnąć.
 
@@ -6753,7 +6753,7 @@ degener´ dégénérer | degenerate | ausarten | вырождаться | wyradz
 
 degrad´ dégrader | degrade | degradiren | разжаловать | degradowac.
 
-deĵor´ être de service | be waiter | den Dienst haben | дежур�gть |
+deĵor´ être de service | be waiter | den Dienst haben | дежурить |
 
 deżurować.
 
@@ -6769,34 +6769,34 @@ dekstr´ droit, droite | right-hand | recht | правый | prawy.
 
 maldekstr´ gauche | left | link | двый | lewy.
 
-delfen´ dauphin | dolphin | Delphin | делф�gнъ | delfin.
+delfen´ dauphin | dolphin | Delphin | делфинъ | delfin.
 
 delikat´ délicat | delicate, fine | fein, zart | нжный | delikatny.
 
-delir´ être en délire, rêver | be light-headed, rave | irre reden | бред�gть |
+delir´ être en délire, rêver | be light-headed, rave | irre reden | бредить |
 
 majaczyć.
 
-demand´ demander, questionner | demand, ask | fragen | спраш�gвать |
+demand´ demander, questionner | demand, ask | fragen | спрашивать |
 
 pytać.
 
 demon´ démon | demon | Dämon | демонъ | demon.
 
-denar´ denier | denier, penny | Denar | д�gнарій | denar.
+denar´ denier | denier, penny | Denar | динарій | denar.
 
 
 dens´ épais, dense | dense | dicht | густой | gęsty.
 
 dent´ dent | tooth | Zahn | зубъ | ząb.
 
-denunc´ denoncer | denounce | denunciren | донос�gть | denuncyować.
+denunc´ denoncer | denounce | denunciren | доносить | denuncyować.
 
 des d’autant plus | the (the... the — ju... des ) | desto, um so | тмъ | tem.
 
 deput´ députer | depute | abordnen | отряжать, отправлять | wyprawiać.
 
-desegn´ dessiner | design, purpose | zeichnen | черт�gть | kreślić, rysować.
+desegn´ dessiner | design, purpose | zeichnen | чертить | kreślić, rysować.
 
 detal´ détaillé | detail | ausführlich | подробхыйi | szczegółowy.
 
@@ -6804,11 +6804,11 @@ detru´ détruire | destroy | zerstören | разрушать | burzyd, niszczy�
 
 dev´ devoir | ought, must | sollen | долженствовать | musieć.
 
-devígńécessiter | necessitate, compel | nöthigen, zwingen | пр�gнуждать
+devígńécessiter | necessitate, compel | nöthigen, zwingen | принуждать
 
 | pzymuszać.
 
-deviz´ devise | device | Devise | дев�gзъ | dewiza.
+deviz´ devise | device | Devise | девизъ | dewiza.
 
 dezert´ désert | desert | Wüste | пустыня | pustynia.
 
@@ -6820,7 +6820,7 @@ diabl´ diable | devil | Teufel | дяволъ, чертъ | djabeł.
 
 diamant´ diamant | diamond | Diamant | алмазъ | dyament.
 
-diboĉ´ débaucher, crapuler | debauch, revel, riot | schwelgen | кут�gть |
+diboĉ´ débaucher, crapuler | debauch, revel, riot | schwelgen | кутить |
 
 hulać.
 
@@ -6830,20 +6830,20 @@ difekténdommager, détériorer | damage, injure | beschädigen, verletzen |
 
 повреждать | uszkadzać.
 
-diferenc´ différer (v. n.) | differ | sich unterscheiden | разл�gчаться | różnic się.
+diferenc´ différer (v. n.) | differ | sich unterscheiden | различаться | różnic się.
 
 
 difin´ définir, déterminer | define | bestimmen | опредлять | wyznaczać, określać.
 
-dig´ digue | embank | Damm | плот�gна | tama.
+dig´ digue | embank | Damm | плотина | tama.
 
-digest´ digérer | digest | verdauen | перевар�gвать (о желудк) | trawić.
+digest´ digérer | digest | verdauen | переваривать (о желудк) | trawić.
 
 dik´ gros | thick | dick | толстый | gruby.
 
-dikt´ dicter | dictate | dictiren | д�gктовать | dyktować.
+dikt´ dicter | dictate | dictiren | диктовать | dyktować.
 
-diligent´ diligent, assidu | diligent | fleissig | пр�gлежный | pilny.
+diligent´ diligent, assidu | diligent | fleissig | прилежный | pilny.
 
 dimanĉ´ dimanche | Sunday | Sonntag | воскресенье | niedziela.
 
@@ -6869,7 +6869,7 @@ disígśéparer, désunir | separate, disunite | trennen | разобщать |
 
 rozłączać.
 
-diskontéscompter | discount | discontiren | дусконт�gровать, уч�gтывать
+diskontéscompter | discount | discontiren | дусконтировать, учитывать
 
 | dyskontować.
 
@@ -6877,22 +6877,22 @@ dispon´ disposer | dispose | verfügen, disponiren | располагать |
 
 rozporządzać.
 
-disput´ disputer | dispute | streiten, disputiren | спор�gть | sprzeczać się.
+disput´ disputer | dispute | streiten, disputiren | спорить | sprzeczać się.
 
-distil´ distiller | distill | destilliren | д�gст�gлл�gровать | destylować.
+distil´ distiller | distill | destilliren | дистиллировать | destylować.
 
-disting´ distinguer | distinguish | auszeichnen | отл�gчать | odznaczać.
+disting´ distinguer | distinguish | auszeichnen | отличать | odznaczać.
 
 
-distr´ distraire | distract | zerstreuen | разс�gвать | rozpraszać, roztargać.
+distr´ distraire | distract | zerstreuen | разсивать | rozpraszać, roztargać.
 
 distrikt´ district | district | Bezirk | округь | okrąg.
 
 diven´ deviner | divine, guess | errathen | угадывать | odgadywać.
 
-divers´ divers | various, diverse | verschieden | разл�gчный | różny.
+divers´ divers | various, diverse | verschieden | различный | różny.
 
-divid´ diviser, partager | divide | theilen | дл�gть | dzielić.
+divid´ diviser, partager | divide | theilen | длить | dzielić.
 
 do donc | then, indeed, however | doch, also | же | więc.
 
@@ -6900,54 +6900,54 @@ dolĉ´ doux | sweet | süss | сладкій | słodki.
 
 dolor´ faire mal, causer de la douleur | sorrow | schmerzen | болть
 
-(пр�gч�gнять боль) | boleć, dolegać.
+(причинять боль) | boleć, dolegać.
 
 dom´ maison | house | Haus | домъ | dom.
 
 domaĝ´ dommage | pity (it is a pity) | Schade (es ist) | жаль | szkoda.
 
-domen´ domino | domino | Domino | дом�gно | domino.
+domen´ domino | domino | Domino | домино | domino.
 
 don´ donner | give | geben | давать | dawać.
 
-al´donájouter | add to | zugeben, beilegen | пр�gбавлять | dodawać.
+al´donájouter | add to | zugeben, beilegen | прибавлять | dodawać.
 
 donac´ faire cadeau, donner en présent | make a present | schenken |
 
-дар�gть | darować.
+дарить | darować.
 
 dorlot´ gâter, dorloter | spoil | hätscheln | баловать | pieścić.
 
 dorm´ dormir | sleep | schlafen | спать | spać.
 
-dorn´ épine | thorn | Dorn | ш�gпъ | cierń.
+dorn´ épine | thorn | Dorn | шипъ | cierń.
 
-dors´ dos | back | Rücken | сп�gна | grzbiet.
+dors´ dos | back | Rücken | спина | grzbiet.
 
-dot´ doter | endow | ausstatten | надлять (пр�gднымъ) | wyposażyć.
+dot´ doter | endow | ausstatten | надлять (приднымъ) | wyposażyć.
 
-dotó dot | dowry | Mitgift | пр�gданое | posag.
+dotó dot | dowry | Mitgift | приданое | posag.
 
 drak´ dragon | dragon, drake | Drache | драконъ | smok.
 
 
 drap´ drap | woollen goods | Tuch (wollenes Gewebe) | сукно | sukno.
 
-drapir´ draper | cover with cloth | drapiren | драп�gровать | drapować.
+drapir´ draper | cover with cloth | drapiren | драпировать | drapować.
 
-draŝ´ battre (le blé) | thrash | dreschen | молот�gть | młócić.
+draŝ´ battre (le blé) | thrash | dreschen | молотить | młócić.
 
-dres´ dresser | dress, make straight | dressiren, abrichten | дресс�gровать |
+dres´ dresser | dress, make straight | dressiren, abrichten | дрессировать |
 
 tresować.
 
-drink´ boire, ivrogner | drink, tipple | saufen, zechen | п�gть (сп�gртные
+drink´ boire, ivrogner | drink, tipple | saufen, zechen | пить (спиртные
 
-нап�gтк�g) | pić (wódkę i t. p.).
+напитки) | pić (wódkę i t. p.).
 
-drinkéjćabaret, taverne | inn, tavern | Schenke | ш�gнокъ | szynkownia.
+drinkéjćabaret, taverne | inn, tavern | Schenke | шинокъ | szynkownia.
 
-drog´ drogue | drug | Drogue | москат�gльный товаръ | towary
+drog´ drogue | drug | Drogue | москатильный товаръ | towary
 
 aptekarskie.
 
@@ -6967,9 +6967,9 @@ dumé cependant | meanwhile, during | unterdessen | меьду тмъ |
 
 tymczasem.
 
-dungĺouer, embaucher | hire | dingen | нан�gмать | najmować.
+dungĺouer, embaucher | hire | dingen | нанимать | najmować.
 
-duón´patr´ beau-père | step-father | Stiefvater | отч�gмъ | ojczym.
+duón´patr´ beau-père | step-father | Stiefvater | отчимъ | ojczym.
 
 E
 
@@ -6996,9 +6996,9 @@ homme — viréc´ virilité | denotes qualites; e. g. bon´ good — bonéc´
 
 goodness | Eigenschaft; z. B. bon´ gut — bonéc´ Güte; virín´ Weib —
 
-virínéc´ Weiblichkeit | качество �gл�g состояніе; напр. bon´
+virínéc´ Weiblichkeit | качество или состояніе; напр. bon´
 
-добрый — bonéc´ доброта; virín´ женщ�gна — virínéc´
+добрый — bonéc´ доброта; virín´ женщина — virínéc´
 
 женственность | przymiot jako oddzielne pojęcie; np. bon´ dobry —
 
@@ -7008,11 +7008,11 @@ ecá qualitatif | qualitative | qualitativ | качественный | jakości
 
 eĉ même (adv.) jusqu’à | even (adv.) | sogar | даже | nawet.
 
-edif´ édifier | edify | erbauen (z. B. durch eine Predigt) | наз�gдать |
+edif´ édifier | edify | erbauen (z. B. durch eine Predigt) | назидать |
 
 budować.
 
-eduk´ élever (éducation) | educate | erziehen | восп�gтывать |
+eduk´ élever (éducation) | educate | erziehen | воспитывать |
 
 wychowywać.
 
@@ -7020,11 +7020,11 @@ edz´ mari, époux | married person, husband | Gemahl | супругъ |
 
 małżonek.
 
-edzíĝśe marier | marry | heirathen | жен�gться | żenić się.
+edzíĝśe marier | marry | heirathen | жениться | żenić się.
 
 edzéc´ mariage | marriage, matrimony | Ehe | бракъ | małżeństwo.
 
-efektivéffectif, réel | real, actual | wirklich | дйств�gтельный |
+efektivéffectif, réel | real, actual | wirklich | дйствительный |
 
 rzeczywisty.
 
@@ -7038,15 +7038,15 @@ degree; e. g, varm´ warm — varmég´ hot | bezeichnet eine
 
 Vergrösserung oder Steigerung; z. B. pord´ Thür — pordég´ Thor;
 
-varm´ warm — varmég´ heiss | означаетъ увел�gченіе �gл�g ус�gленіе
+varm´ warm — varmég´ heiss | означаетъ увеличеніе или усиленіе
 
-степен�g; напр. man´ рука — manég´ руч�gще; varm´ теплый —
+степени; напр. man´ рука — manég´ ручище; varm´ теплый —
 
 varmég´ горячій | oznacza zwiększenie lub wzmocnienie stopnia;
 
 np. manŕęka — manég´ łapa; varmćiepły — varmég´ gorący.
 
-egal´ égal, qui ne diffère pas | equal | gleich | од�gнаковый | jednakowy.
+egal´ égal, qui ne diffère pas | equal | gleich | одинаковый | jednakowy.
 
 
 eĥ´ écho | echo | Echo | эхо | odgłos.
@@ -7060,7 +7060,7 @@ occurs; e. g. kuirćook — kuiréj´ kitchen | Ort für...; z. B. kuir´
 kochen — kuiréj´ Küche; preĝ´ beten — preĝéj´ Kirche | мсто для...;
 
 
-напр. kuir´ вар�gть — kuiréj´ кухня; preĝ´ мол�gться — preĝéj´
+напр. kuir´ варить — kuiréj´ кухня; preĝ´ молиться — preĝéj´
 
 церковь | miejsce dla...; np. kuir´ gotować — kuiréj´ kuchnia; preĝ´
 
@@ -7070,9 +7070,9 @@ ekíndique une action qui commence ou qui est momentanée; ex. kantćhanter — 
 
 | denotes sudden or momentary action; e. g. krićry — ek´krićry out
 
-| bezeichnet eine anfangende oder momentane Handlung; z. B. kantśingen — ek´kantéinen Gesang anstimmen; kriśchreien — ek´kriáufschreien | начало �gл�g мгновенность; напр. kant´ пть —
+| bezeichnet eine anfangende oder momentane Handlung; z. B. kantśingen — ek´kantéinen Gesang anstimmen; kriśchreien — ek´kriáufschreien | начало или мгновенность; напр. kant´ пть —
 
-ek´kant´ запвать; kri´ кр�gчать — ek´kri´ вскр�gкнуть | oznacza
+ek´kant´ запвать; kri´ кричать — ek´kri´ вскрикнуть | oznacza
 
 początek lub chwilownść; np. kant´ śpiewać — ek´kantźaśpiewać;
 
@@ -7080,7 +7080,7 @@ kri´ krzyczeć — ek´kri´ krzyknąć.
 
 eks´ qui fut, ex- | ex-, late | ehemalig, verabschiedet, abgedankt | бывшій, отставной | były, dymisyonowany.
 
-ekscelencéxcellence | excellence | Excellenz | �sревосход�gтельство |
+ekscelencéxcellence | excellence | Excellenz | Превосходительство |
 
 Ekscelencya.
 
@@ -7088,13 +7088,13 @@ ekscitéxciter, émouvoir | excite | erregen | возбуждать | wzbudzać.
 
 ekskurséxcursion | excursion | Ausflug | экскурсія | wycieczka.
 
-ekspedéxpédier | expedité | expediren, versenden | експед�gровать |
+ekspedéxpédier | expedité | expediren, versenden | експедировать |
 
 ekspedyować.
 
 eksplod´ faire explosion | explode | explodiren | взрывать,
 
-эксплод�gровать | wybuchać.
+эксплодировать | wybuchać.
 
 ekspoziciéxposition | exposition | Ausstelluug | выставка | wystawa.
 
@@ -7102,7 +7102,7 @@ ekster hors, en dehors de | outside, besides | ausser, ausserhalb | вн |
 
 zewnątrz.
 
-eksterméxterminer | exterminate | ausrotten, vertilgen | �gстреблять |
+eksterméxterminer | exterminate | ausrotten, vertilgen | истреблять |
 
 wytępiać.
 
@@ -7125,15 +7125,15 @@ ausserordentlich | экстренный | nadzwyczajny.
 
 ekstreméxtrême | extreme | äusserst | крайній | skrajny, ostateczny.
 
-ekzamen´ éprouver, examiner | try, examine | prüfen | �gспытывать |
+ekzamen´ éprouver, examiner | try, examine | prüfen | испытывать |
 
 egzaminować.
 
-ekzekutéxécuter | execute | hinrichten | казн�gть | tracić, wykonywać
+ekzekutéxécuter | execute | hinrichten | казнить | tracić, wykonywać
 
 wyrok.
 
-ekzempléxemple | example | Beispiel | пр�gмръ | przykład.
+ekzempléxemple | example | Beispiel | примръ | przykład.
 
 ekzempleréxemplaire | exemplar | Exemplar | экземпляръ | egzemplarz.
 
@@ -7145,23 +7145,23 @@ wyganiać.
 
 ekzistéxister | exist | bestehen, da sein | существовать | istnieć.
 
-el de, d’entre, é-, ex- | from, out from | aus | �gзъ | z.
+el de, d’entre, é-, ex- | from, out from | aus | изъ | z.
 
-elast´ élastique | elastic, elastical | elastisch | эласт�gчный | sprężysty, elastyczny.
+elast´ élastique | elastic, elastical | elastisch | эластичный | sprężysty, elastyczny.
 
 elefant´ éléphant | elephant | Elephant | слонъ | słoń.
 
-elekt´ hoisir | choose | wählen | выб�gрать | wybierać.
+elekt´ hoisir | choose | wählen | выбирать | wybierać.
 
-elokvent´ éloquent | eloquent | beredt | кранорч�gвый | krasomówny.
+elokvent´ éloquent | eloquent | beredt | кранорчивый | krasomówny.
 
 em´ qui a le penchant, l’habitude; ex. babil´ babiller — babilém´ babillard |
 
 inclined to; e. g. babilćhatter — babilém´ talkative | geneigt,
 
-gewohnt | склонный, �gмющій пр�gвычку; напр. babil´ болтать —
+gewohnt | склонный, имющій привычку; напр. babil´ болтать —
 
-babilém´ болтл�gвый | skłonny, przyzwyczajony; np. babil´ paplać —
+babilém´ болтливый | skłonny, przyzwyczajony; np. babil´ paplać —
 
 babilém´ gaduła.
 
@@ -7184,7 +7184,7 @@ en en, dans | in (when followed by the accusative — into) | in, ein- | въ | 
 
 enigm´ énigme | puzzle | Räthsel | загадка | zagadka.
 
-entreprenéntreprendre | undertake | unternehmen | предпр�gн�gмать |
+entreprenéntreprendre | undertake | unternehmen | предпринимать |
 
 przedsiębrać.
 
@@ -7194,11 +7194,11 @@ zapał.
 
 enuś’ennuyer | annoy, weary | sich langweilen | скучать | nudzić się.
 
-enviénvier | envy | beneiden | зав�gдовать | zazdrościć.
+enviénvier | envy | beneiden | завидовать | zazdrościć.
 
-episkop´ évêque | bishop | Bischof | еп�gскопъ, архіерей | biskup.
+episkop´ évêque | bishop | Bischof | епископъ, архіерей | biskup.
 
-ĉefépiskopárchevêque | archbishop | Erzbischof | архіеп�gскопъ |
+ĉefépiskopárchevêque | archbishop | Erzbischof | архіепископъ |
 
 arcybiskup.
 
@@ -7214,24 +7214,24 @@ many objects of the same kind; e. g. sablśand — sablér´ grain of
 
 sand | ein einziges; z. B. sablŚand — sablérŚandkörnchen |
 
-отдльная ед�gн�gца; напр. sabl´ песокъ — sablér´ песч�gнка |
+отдльная единица; напр. sabl´ песокъ — sablér´ песчинка |
 
 oddzielna jednostka; np. sabl´ piasek — sablérźiarnko piasku.
 
-erarérrer | err, mistake | irren | ош�gбаться, блуждать | błądzić, mylić się.
+erarérrer | err, mistake | irren | ошибаться, блуждать | błądzić, mylić się.
 
 erinac´ hérisson | hedgehog | Igel | ежъ | jeż.
 
 ermen´ hermine | ermine | Hermelin | горностай | gronostaj.
 
-ermitérmite, solitaire | hermit, solitary | Einsiedler | отшельн�gкъ |
+ermitérmite, solitaire | hermit, solitary | Einsiedler | отшельникъ |
 
 pustelnik.
 
 
-erp´ herser | harrow | eggen | борон�gть | bronować.
+erp´ herser | harrow | eggen | боронить | bronować.
 
-esceptéxcepter | except | ausschliessen, ausnehmen | �gсключать |
+esceptéxcepter | except | ausschliessen, ausnehmen | исключать |
 
 wykluczać.
 
@@ -7245,7 +7245,7 @@ malésper´ désespérer | despair | verzweifeln | отчаясаться | rozp
 
 esploréxplorer, rechercher | explore | forschen, untersuchen |
 
-�gзслдовать | badać.
+изслдовать | badać.
 
 espriméxprimer | express (vb.) | ausdrücken | выражать | wyrażać.
 
@@ -7253,13 +7253,13 @@ est´ être (verbe) | be | sein | быть | być.
 
 estiméstimer | esteem | schätzen | уважать | poważać.
 
-esting´ éteindre | extinguish | löschen | гас�gть | gasić.
+esting´ éteindre | extinguish | löschen | гасить | gasić.
 
 estrćhef; ex. ŝipńavire — ŝipéstrćapitaine | chief, boss; e.g. ŝipśhip —
 
-ŝipéstrćaptain | Vorsteher | начальн�gкъ; напр. ŝip´ корабль —
+ŝipéstrćaptain | Vorsteher | начальникъ; напр. ŝip´ корабль —
 
-ŝipéstr´ кап�gтанъ | wódz, zwierzchnik.
+ŝipéstr´ капитанъ | wódz, zwierzchnik.
 
 estrár´ gouvernement | government | Obrigkeit | начальство |
 
@@ -7273,7 +7273,7 @@ ridŕire — ridétśourire | denotes diminution of degree; e. g. ridĺaugh — 
 
 Schwächung; z. B. mur´ Wand — murét´ Wändchen; ridĺachen —
 
-ridétĺächeln | означаетъ уменьшеніе �gл�g ослабленіе степен�g;
+ridétĺächeln | означаетъ уменьшеніе или ослабленіе степени;
 
 напр. mur´ стна — murét´ стнка; rid´ смяться — ridét´
 
@@ -7286,15 +7286,15 @@ etaĝ´ étage | stage, story (of a house) | Stockwerk, Etage | этажъ | pi�
 
 etat´ état | condition | Etat | штатъ | etat.
 
-etend´ étendre | extend | dehnen, strecken, ausbreiten | прост�gрать |
+etend´ étendre | extend | dehnen, strecken, ausbreiten | простирать |
 
 rospościerać.
 
-ster´ éther | ether | Aether | эф�gръ | eter.
+ster´ éther | ether | Aether | эфиръ | eter.
 
 etern´ éternel | eternal | ewig | вчный | wieczny.
 
-evit´ éviter | avoid | meiden, ausweichen | �gзбгать | unikać.
+evit´ éviter | avoid | meiden, ausweichen | избгать | unikać.
 
 ezok´ brochet | pike (fish) | Hecht | щука | szczupak.
 
@@ -7306,13 +7306,13 @@ fabelćonte | tale, story | Mährchen | сказка | bajka.
 
 fabl´ fable | fable | Fabel | басня | baśń.
 
-fabrik´ fabrique | fabric | Fabrik | фабр�gка | fabryka.
+fabrik´ fabrique | fabric | Fabrik | фабрика | fabryka.
 
 facet´ facette | facet | Facette | грань | grań.
 
 facil´ facile | easy | leicht | легкій | łatwy, lekki.
 
-faden´ fil | thread | Fadan (zum Nähen etc.) | н�gть | nić.
+faden´ fil | thread | Fadan (zum Nähen etc.) | нить | nić.
 
 metal´faden´ fil de métal | thread, wire | Draht | проволока | drut.
 
@@ -7320,9 +7320,9 @@ fag´ hêtre | beech-tree | Buche | букъ | buk.
 
 fajenc´ faïence | delft ware | Fayence | фаянсъ | fajans.
 
-fajfśiffler | whistle | pfeifen | св�gстать | świstać.
+fajfśiffler | whistle | pfeifen | свистать | świstać.
 
-fajlĺimer | file | feilen | п�gл�gть | piłować.
+fajlĺimer | file | feilen | пилить | piłować.
 
 fajr´ feu | fire | Feuer | огонь | ogień.
 
@@ -7339,21 +7339,21 @@ falét´ broncher | stumble | stolpern | спотыкаться | potknąć się
 
 falbal´ falbala | furbelow | Falbel | фалбала | falbana.
 
-falĉ´ faucher | mow, cut grass | mähen | кос�gть | kosić.
+falĉ´ faucher | mow, cut grass | mähen | косить | kosić.
 
 falĉíl´ faux | scythe | Sense | коса (для травы) | kosa.
 
-fald´ plier | fold | falten | складывать (въ складк�g) | fałdować.
+fald´ plier | fold | falten | складывать (въ складки) | fałdować.
 
 falk´ faucon | falcon | Falke | соколъ | sokół.
 
-fals´ falsifier | falsify | fälschen | фальш�gв�gть, поддлывать | fałszować.
+fals´ falsifier | falsify | fälschen | фальшивить, поддлывать | fałszować.
 
 fam´ bruit | fame, rumour | Gerücht | молва | pogłoska.
 
 famili´ famille | family | Familie | семейство | rodzina.
 
-fand´ fondre | melt, cast | giessen, schmelzen | топ�gть, растоплять |
+fand´ fondre | melt, cast | giessen, schmelzen | топить, растоплять |
 
 roztapiać.
 
@@ -7361,7 +7361,7 @@ fanfaronśe vanter, faire le glorieur | boast, brag | prahlen | хвастать
 
 przechwalać się.
 
-fantomśpectre, fantôme | vision, ghost | Gespenst | пр�gв�gдніе | widmo, upiór.
+fantomśpectre, fantôme | vision, ghost | Gespenst | привидніе | widmo, upiór.
 
 far´ faire | do | thun, machen | длать | robić, czynić.
 
@@ -7371,7 +7371,7 @@ faring´ pharynx | throat | Schlund | глотка | gardziel.
 
 farmáffermer | farm | pachten | арендовать | dzierżawić.
 
-fartśe porter (santé) | be (well or unwell) | sich (wohl oder nicht wohl) befinden | пож�gвать | mieć się.
+fartśe porter (santé) | be (well or unwell) | sich (wohl oder nicht wohl) befinden | поживать | mieć się.
 
 fartó état | state | Zustand | состояніе | stan.
 
@@ -7382,7 +7382,7 @@ fask´ touffe, faisceau | bundle | Büschel, Bündel | пукъ, пучекъ | 
 
 fason´ façon | fashion, cut | Façon | фасонъ | fason.
 
-fast´ jeûner | fast (vb.) | fasten | пост�gться | pościć.
+fast´ jeûner | fast (vb.) | fasten | поститься | pościć.
 
 faŭk´ gueule | jaw | Rachen | звъ | paszcza.
 
@@ -7394,15 +7394,15 @@ fazan´ faisan | pheasant | Fasan | фазанъ | baźant.
 
 feín´ fée | fairy | Fee | фея | wieszczka.
 
-febr´ fièvre | fever | Fieber | л�gхорадка | febra.
+febr´ fièvre | fever | Fieber | лихорадка | febra.
 
 Februar´ Février | February | Februar | Февраль | Luty.
 
-feĉĺie | yeast | Hefen | дрожж�g | droźdźe.
+feĉĺie | yeast | Hefen | дрожжи | droźdźe.
 
 fel´ peau, fourrure | hide, fleece | Fell | шкура, мхъ | skora.
 
-feliĉ´ heureux | happy | glücklich | счастл�gвый | szczęśliwy.
+feliĉ´ heureux | happy | glücklich | счастливый | szczęśliwy.
 
 felt´ feutre | felt | Filz | войлокъ | pilśń.
 
@@ -7422,12 +7422,12 @@ fer´vojćhemin de fer | railway | Eisenbahn | желзхая дорога | dro
 
 ferdek´ pont, tillac | deck | Verdeck | палуба | pokład.
 
-ferm´ fermer | shut | schliessen, zumachen | зап�gрать | zamykać.
+ferm´ fermer | shut | schliessen, zumachen | запирать | zamykać.
 
 
 mal´fermóuvrir | open | öffnen | отворять | otwierać.
 
-ferment´ fermenter | ferment | gähren | брод�gть, пр�gход�gть въ
+ferment´ fermenter | ferment | gähren | бродить, приходить въ
 
 броженіе | fermentować.
 
@@ -7435,9 +7435,9 @@ fervorźèle, ferveur | zeal, ardour | Eifer | усердіе | gorliwość.
 
 fest´ fêter | feast | feiern | празднозать | świętować.
 
-festen´ banqueter | feast, banquet | schmausen | п�gровать | ucztować.
+festen´ banqueter | feast, banquet | schmausen | пировать | ucztować.
 
-fianĉ´ fiancé | betrothed person | Bräutigam | жен�gхъ | narzeczony.
+fianĉ´ fiancé | betrothed person | Bräutigam | женихъ | narzeczony.
 
 fibr´ fibre | fibre | Faser | волокно | włókno.
 
@@ -7449,15 +7449,15 @@ fidel´ fidèle | faithful | treu | врный | wierny.
 
 fier´ fier, orgueilleux | proud | stolz | гордый | dumny.
 
-fig´ figue | fig | Feige | ф�gга | figa.
+fig´ figue | fig | Feige | фига | figa.
 
-figur´ figurer | figure, represent | abbilden | �gзображать | odmalować, wyobraźać.
+figur´ figurer | figure, represent | abbilden | изображать | odmalować, wyobraźać.
 
 fil´ fils | son | Sohn | сынъ | syn.
 
-filik´ fougère | fern | Farrnkraut | папоротн�gкъ | paproć.
+filik´ fougère | fern | Farrnkraut | папоротникъ | paproć.
 
-filtrćouler, filtrer | strain, filter | seihen | цд�gть | cedzić.
+filtrćouler, filtrer | strain, filter | seihen | цдить | cedzić.
 
 fin´ finir | end | enden, beendigen | кончать | kończyć.
 
@@ -7465,20 +7465,20 @@ fingr´ doigt | finger | Finger | палецъ | palec.
 
 firm´ ferme, compacte | firm | fest | плотный | staly, mocny.
 
-firmó raison (de commerce), enseigne | firm | Firma | ф�gрма | firma.
+firmó raison (de commerce), enseigne | firm | Firma | фирма | firma.
 
 fiŝ´ poisson | fish | Fisch | рыба | ryba.
 
-fiŝóle´ huile de poisson | fish-oil | Thran | рыбій ж�gръ | tran.
+fiŝóle´ huile de poisson | fish-oil | Thran | рыбій жиръ | tran.
 
 
-fistul´ fistule | fistula | Fistel | ф�gстула | fistuła.
+fistul´ fistule | fistula | Fistel | фистула | fistuła.
 
 flag´ bannière | flag | Flagge | флагъ | bandera, flaga.
 
 flam´ flamme | flame | Flamme | пламя | płomień.
 
-flan´ flan | flawn | Fladen | бл�gнъ | placek.
+flan´ flan | flawn | Fladen | блинъ | placek.
 
 flanel´ flanelle | flannel | Flanell | фланель | flanela.
 
@@ -7486,11 +7486,11 @@ flankćôté | side | Seite | сторона | strona.
 
 flar´ flairer, sentir | smell (vb.) | riechen, schnupfen | нюхать | wąchać.
 
-flat´ flatter | flatter | schmeicheln | льст�gть | pochlebiać.
+flat´ flatter | flatter | schmeicheln | льстить | pochlebiać.
 
 flav´ jaune | yellow | gelb | желтый | źółty.
 
-flegśoigner | nourish | warten, pflegen | ухаж�gвать | pielęgnować.
+flegśoigner | nourish | warten, pflegen | ухаживать | pielęgnować.
 
 flegm´ flegme | phlegm | Phlegma | флегма | flegma.
 
@@ -7498,13 +7498,13 @@ fleks´ fléchir, ployer | bend | biegen | гнуть | giąć.
 
 flikŕapiécer, refaire | patch, repair | ausflicken, einen Flick auflegen |
 
-поч�gнять | łatać.
+починять | łatać.
 
 flirt´ voltiger, voleter | flirt, flutter | flattern | порхать | trzepotać.
 
 flok´ flocon | flake, fluck | Flocke | клокъ, хлопокъ | kosmyk, kłaczet.
 
-flor´ fleurir | flourish | blühen | цвст�g | kwitnąć.
+flor´ fleurir | flourish | blühen | цвсти | kwitnąć.
 
 floró fleur | flower, bloom | Blume | цвтокъ | kwiat.
 
@@ -7521,7 +7521,7 @@ flug´ voler (avec des ailes) | fly (vb.) | fliegen | летать | latać.
 
 flugíláile | wing | Flügel | крыло | skrzydło.
 
-fluidĺiquide | fluid | flüssig | ж�gдкій | płynny.
+fluidĺiquide | fluid | flüssig | жидкій | płynny.
 
 flut´ flûte | flute | Flöte | флейта | flet.
 
@@ -7535,11 +7535,11 @@ fokćhien de mer, phoque | seal (animal) | Seehund | тюлень | foka, pies m
 
 fokus´ foyer | focus | Fokus | фокусъ | ognisko.
 
-foli´ feuille | leaf | Blatt, Bogen (Papier) | л�gстъ | liść, arkusz.
+foli´ feuille | leaf | Blatt, Bogen (Papier) | листъ | liść, arkusz.
 
 fond´ fonder | found | gründen | основысать | zakładać.
 
-fontśource | fountain | Quelle | �gсточн�gкъ | żródło.
+fontśource | fountain | Quelle | источникъ | żródło.
 
 fontan´ fontaine (jaillissante) | fountain, wellspring | Springbrunnen |
 
@@ -7551,7 +7551,7 @@ forĝ´ forger | forge | schmieden | ковать | kuć.
 
 forgesóublier | forget | vergessen | забывать | zapominać.
 
-fork´ fourchette | fork | Gabel | в�gлы, в�gлка | widły, widelec.
+fork´ fourchette | fork | Gabel | вилы, вилка | widły, widelec.
 
 form´ forme | form | Form | форма | forma, kształt.
 
@@ -7563,7 +7563,7 @@ for´permes´ donner congé | give furlough | beurlauben | увольнять в
 
 отпускъ | dać urlop.
 
-fort´ fort | strong | stark, kräftig | с�gльный | silny.
+fort´ fort | strong | stark, kräftig | сильный | silny.
 
 
 fortepianćlavecin | piano-forte | Clavier | рояль | fortepian.
@@ -7582,11 +7582,11 @@ fosfor´ phosphore | phosphorus | Phosphor | фосфоръ | fosfor.
 
 fost´ poteau | post, stake | Pfosten | косякъ | przywój.
 
-frag´ fraise | strawberry | Erdbeere | землян�gка | poziomka.
+frag´ fraise | strawberry | Erdbeere | земляника | poziomka.
 
 fragment´ fragment | fragment | Bruchstück | отрывокъ | urywek.
 
-fraj´ frai (des poissons) | spawn | Laich | �gкра | ikra.
+fraj´ frai (des poissons) | spawn | Laich | икра | ikra.
 
 frak´ frac | dress-coat | Frack | фракъ | frak.
 
@@ -7598,9 +7598,9 @@ fraksen´ frêne | ash | Esche | ясень | jesion.
 
 framason´ franc-maçon | freemason | Freimaurer | масонъ | mason, wolny mularz.
 
-framb´ framboise | raspberry | Himbeere | мал�gна | malina.
+framb´ framboise | raspberry | Himbeere | малина | malina.
 
-frand´ goûter par friandise | junket | naschen | лаком�gться | złakomić się.
+frand´ goûter par friandise | junket | naschen | лакомиться | złakomić się.
 
 franĝ´ frange | fringe | Franse | бахрома | frędzla.
 
@@ -7612,7 +7612,7 @@ frat´ frère | brother | Bruder | братъ | brat.
 
 fraŭl´ homme non marié | bachelor | unverheiratheter Herr | холостой
 
-господ�gнъ | kawaler.
+господинъ | kawaler.
 
 
 fraŭlín´ demoiselle, mademoiselle | miss | Fräulein | барышня | panna.
@@ -7623,15 +7623,15 @@ frenez´ fou | crazy | wahnsinnig | цумашедшій | obłąkany.
 
 freŝ´ frais, récent | fresh | frisch | свжій | świeźy.
 
-fring´ pinson | finch | Finke | зябл�gкъ | zięba.
+fring´ pinson | finch | Finke | зябликъ | zięba.
 
-fringelśerin (oiseau) | siskin | Zeisig | ч�gжъ | czyźyk.
+fringelśerin (oiseau) | siskin | Zeisig | чижъ | czyźyk.
 
-fripon´ fripon, coquin | rogue, knave | Spitzbube, Schelm | мошенн�gкъ |
+fripon´ fripon, coquin | rogue, knave | Spitzbube, Schelm | мошенникъ |
 
 szelma.
 
-friz´ friser | friz, frizzle | frisiren | пр�gчесывать | uczesać, trefić.
+friz´ friser | friz, frizzle | frisiren | причесывать | uczesać, trefić.
 
 fromaĝ´ fromage | cheese | Käse | сыръ | ser.
 
@@ -7657,7 +7657,7 @@ fulm´ éclair | lightning | Blitz | молнія | błyskawica.
 
 fum´ fumée | smoke | Rauch | дымъ | dym.
 
-fumí fumer | smoke, fume | rauchen | кур�gть | palić.
+fumí fumer | smoke, fume | rauchen | курить | palić.
 
 fund´ fond | bottom | Boden, Grund | дно | dno.
 
@@ -7670,7 +7670,7 @@ funebrá funèbre | funeral | Trauer-, Leichen- | траурный | źałobny.
 
 funeléntonnoir | funnel, mill-hopper | Trichter | воронка | lejek.
 
-fungćhampignon | mushroom | Pilz | гр�gбъ | grzyb.
+fungćhampignon | mushroom | Pilz | грибъ | grzyb.
 
 funtĺivre | pound | Pfund | фунтъ | funt.
 
@@ -7678,7 +7678,7 @@ furaĝ´ fourrage | forage | Fourrage, Futter | фуражъ | furaź.
 
 furioz´ furieux | furious, raging | toll, wüthend | бшенный | wściekły.
 
-furunk´ furoncle | furuncle | Furunkel | ч�gрей | czyriak.
+furunk´ furoncle | furuncle | Furunkel | чирей | czyriak.
 
 fuŝ´ bousiller | bungle, spoil trade | pfuschen | кропать, плохо работать |
 
@@ -7694,11 +7694,11 @@ gad´ merluche | stock-fish | Stockfisch | треска | sztokfisz.
 
 gaj´ gai | gay, glad | lustig, fröhlich | веселый | wesoły.
 
-gajlńoix de galle | oak-apple | Gallapfel | черн�gльный орхъ | galas,
+gajlńoix de galle | oak-apple | Gallapfel | чернильный орхъ | galas,
 
 dębianka.
 
-gajn´ gagner | gain | gewinnen | вы�gгрывать | wygrywać.
+gajn´ gagner | gain | gewinnen | выигрывать | wygrywać.
 
 gal´ bile | gall | Galle | желчь | źółć.
 
@@ -7715,7 +7715,7 @@ galoŝ´ galoche | rubber-shoe | Galosche | калоша | kalosz.
 
 gam´ gamme | gammut | Gamme | гамма | gama.
 
-gamaŝ´ guêtre | gaiter | Gamasche | шт�gблетъ | kamasz.
+gamaŝ´ guêtre | gaiter | Gamasche | штиблетъ | kamasz.
 
 gant´ gant | glove | Handschuh | перчатка | rękawiczka.
 
@@ -7723,7 +7723,7 @@ garanti´ garantir | warrant | bürgen | ручаться | ręczyć.
 
 garantiáĵ´ gage | pawn, pledge | Pfand | залогъ | zastaw.
 
-garantiúlótage | hostage | Geissel | заложн�gкъ | zakładnik.
+garantiúlótage | hostage | Geissel | заложникъ | zakładnik.
 
 garb´ gerbe | sheaf, shock | Garbe | снопъ | snop.
 
@@ -7747,9 +7747,9 @@ beiderlei Geschlechtes; z. B. patr´ Vater — ge´patró´j Eltern; mastr´
 
 Wirth — ge´mastró´j Wirth und Wirthin | обоего пола, напр. patr´
 
-отецъ — ge´patró´j род�gтел�g; mastr´ хозя�gнъ — ge´mastró´j
+отецъ — ge´patró´j родители; mastr´ хозяинъ — ge´mastró´j
 
-хозя�gнъ съ хозяйкой | obojej płci, np. patrójciec — ge´patró´j
+хозяинъ съ хозяйкой | obojej płci, np. patrójciec — ge´patró´j
 
 rodzice; mastr´ gospodarz — ge´mastró´j gospodarstwo (gospodarz i
 
@@ -7766,37 +7766,37 @@ generaci´ génération | generation | Geschlecht, Generation | поколніе
 
 pokolenie.
 
-genitiv´ génitif | genitive | Genitiv | род�gтельный падежъ | dopełniacz.
+genitiv´ génitif | genitive | Genitiv | родительный падежъ | dopełniacz.
 
 genot´ genet, genette | genet | Genettkatze | енотъ | junat.
 
 gentŕace | race, kind, genus | Geschlecht, Stamm | племя | plemię.
 
-ĝentil´ gentil, poli | gentle | höflich | вжл�gвый | grzeczny.
+ĝentil´ gentil, poli | gentle | höflich | вжливый | grzeczny.
 
 genu´ genou | knee | Knie | колно | kolano.
 
 ĝerm´ germe | bud, sprig | Keim | ростокъ | kiełek.
 
-gest´ geste | gesture | Geberde | жестъ, тлодв�gженіе | giest, ruch ciała.
+gest´ geste | gesture | Geberde | жестъ, тлодвиженіе | giest, ruch ciała.
 
 ĝi cela, il, elle | it | es, dieses | оно, это | ono, to.
 
 ĝib´ bosse | hump | Buckel, Höcker | горбъ | garb.
 
-gips´ plâtre | gypsum | Gips | г�gпсъ | gips.
+gips´ plâtre | gypsum | Gips | гипсъ | gips.
 
-ĝiraf´ giraffe | girafe | Giraffe | ж�gраффъ | źyrafa.
+ĝiraf´ giraffe | girafe | Giraffe | жираффъ | źyrafa.
 
 ĝis jusqu’à, jusqu’à ce que | up to, until | bis | до | do, aż.
 
-gitar´ guitare | guitar | Guitarre | г�gтара | gitara.
+gitar´ guitare | guitar | Guitarre | гитара | gitara.
 
 glaci´ glace | ice | Eis | ледъ | lód.
 
 glaciáĵ´ glaces | ice | Gefrornes | мороьенное | lody.
 
-gladŕepasser (du linge) | smoothe | plätten | глад�gть (блье) | prasować.
+gladŕepasser (du linge) | smoothe | plätten | гладить (блье) | prasować.
 
 glan´ gland | acorn | Eichel | желудь | żołądź.
 
@@ -7811,27 +7811,27 @@ glav´ glaive, épée | sword | Schwert | мечъ | miecz.
 
 glim´ mica | glimmer | Glimmer | слюда | łyszczak.
 
-glit´ glisser | glide | gleiten, glitschen | скольз�gть | ślizgać się.
+glit´ glisser | glide | gleiten, glitschen | скользить | ślizgać się.
 
-glitíl´ patin | skate | Schlittschuh | коньк�g | łyżwa.
+glitíl´ patin | skate | Schlittschuh | коньки | łyżwa.
 
-glit´veturíl´ traîneau | sled | Schlitten | сан�g | sanie.
+glit´veturíl´ traîneau | sled | Schlitten | сани | sanie.
 
 glob´ boule, globe | globe | Kugel | шаръ | kula, gałka.
 
-glor´ glorifier | glory | rühmen, preisen | слав�gть | wysławiać.
+glor´ glorifier | glory | rühmen, preisen | славить | wysławiać.
 
-glućoller | glue | leimen | кле�gть | kleić.
+glućoller | glue | leimen | клеить | kleić.
 
 glutávaler, engloutir | swallow (vb.) | schlingen, schlucken | глотать |
 
 połykać.
 
-gobi´ goujon | gudgeon | Gründling | п�gскарь | kiełb.
+gobi´ goujon | gudgeon | Gründling | пискарь | kiełb.
 
 ĝojśe réjouir | joy | sich freuen | радоваться | cieszyć się.
 
-golf´ baie | bay | Bucht, Meerbusen | бухта, зал�gвъ | zatoka.
+golf´ baie | bay | Bucht, Meerbusen | бухта, заливъ | zatoka.
 
 gorĝ´ gorge, gosier | throat | Kehle, Gurgel, Hals | горло | gardło.
 
@@ -7843,22 +7843,22 @@ grafćomte | earl, count | Graf | графъ | hrabia.
 
 grajn´ grain, pépin | a grain | Korn, Körnchen | зерно | ziarno.
 
-gramatik´ grammaire | grammar | Grammatik | граммат�gка | gramatyka.
+gramatik´ grammaire | grammar | Grammatik | грамматика | gramatyka.
 
 granat´ grenade | pomegranate | Granatapfel | гранатное яблоко |
 
 granatowe jabłko.
 
-grand´ grand | great, tall | gross | большой, вел�gкій | wielki, duźy.
+grand´ grand | great, tall | gross | большой, великій | wielki, duźy.
 
-grandánim´ magnanime | magnanimous | grossmüthig | вел�gкодушный |
+grandánim´ magnanime | magnanimous | grossmüthig | великодушный |
 
 wspaniałomyślny.
 
-granit´ granit | granite | Granit | гран�gтъ | granit.
+granit´ granit | granite | Granit | гранитъ | granit.
 
 
-gras´ graisse | fat | Fett | ж�gръ | tłuszcz.
+gras´ graisse | fat | Fett | жиръ | tłuszcz.
 
 grat´ gratter | scratch | kratzen, ritzen | царапать | drapać.
 
@@ -7868,9 +7868,9 @@ grav´ grave | important | wichtig | важный | waźny.
 
 gravedénceinte, grosse | pregnant | schwanger | беременная | cięźarna.
 
-gravur´ graver | grave, engrave | graviren | грав�gровать | rytować.
+gravur´ graver | grave, engrave | graviren | гравировать | rytować.
 
-gren´ blé | grain | Korn, Getreide | хлбъ, ж�gто | zboże.
+gren´ blé | grain | Korn, Getreide | хлбъ, жито | zboże.
 
 grenéj´ grenier | granary, ware-house | Speicher | амбаръ | spichrz.
 
@@ -7878,17 +7878,17 @@ grenad´ grenade | grenade | Granate | граната | granata.
 
 gri´ gruau | groats | Grütze | крупа | kasza, krupa.
 
-grifel´ burin, style | pin, pencil, style | Griffel | гр�gфель | gryfel.
+grifel´ burin, style | pin, pencil, style | Griffel | грифель | gryfel.
 
 gril´ grillon | cricket (insect) | Grille | сверчокъ | świerk.
 
-grimac´ grimace | grimace | Grimasse | гр�gмасса, уж�gмка | grymas.
+grimac´ grimace | grimace | Grimasse | гримасса, ужимка | grymas.
 
 grinc´ grincer | grate, bruise | knirschen | скрежетать | zgrzytać.
 
 griz´ gris | grey | grau | срый, сдой | szary, siwy.
 
-gros´ groseille à maquereau | gooseberry | Stachelbeere | крыжовн�gкъ |
+gros´ groseille à maquereau | gooseberry | Stachelbeere | крыжовникъ |
 
 agrest.
 
@@ -7907,9 +7907,9 @@ grup´ groupe | group | Gruppe | группа | grupa.
 gudr´ goudron | tar | Theer | деготь | dziegieć.
 
 
-guf´ grand-duc | owl | Uhu | ф�gл�gнъ | puchacz.
+guf´ grand-duc | owl | Uhu | филинъ | puchacz.
 
-gum´ gomme | gum, mucilage | Gummi | гумм�g, камедь | guma.
+gum´ gomme | gum, mucilage | Gummi | гумми, камедь | guma.
 
 gurdórgue de Barbarie | german organ | Leierkasten | шарманка |
 
@@ -7945,7 +7945,7 @@ ha! ah! | ah, alas | a! ach! | а! ахъ! | a! ach!.
 
 hajl´ grêle | hail | Hagel | градъ | grad.
 
-hak´ hacher, abattre | hew, chop | hauen, hacken | руб�gть | rąbać.
+hak´ hacher, abattre | hew, chop | hauen, hacken | рубить | rąbać.
 
 hakíl´ hache | hatchet, axe | Beil, Axt | топоръ | siekiera.
 
@@ -7955,7 +7955,7 @@ haladzéxhalaison mauvaise | exhalation | Dunst | угаръ | swąd, czad.
 
 haltś’arrêter | come to a stop | anhalten, Halt machen, stocken |
 
-останавл�gв�gться | stawać, zatrzymywać się.
+останавливиться | stawać, zatrzymywać się.
 
 hamstr´ hamster | hamster | Hamster | хомякъ | chomik.
 
@@ -7964,9 +7964,9 @@ hamstr´ hamster | hamster | Hamster | хомякъ | chomik.
 
 harćheveu | hair | Haar | волосъ | włos.
 
-harár´ perruque | periwig | Perücke | пар�gкъ | peruka.
+harár´ perruque | periwig | Perücke | парикъ | peruka.
 
-harégśoie de cochon | bristle | Borste | щет�gна | szczecina.
+harégśoie de cochon | bristle | Borste | щетина | szczecina.
 
 harĺig´ tresse de cheveux | weft of hair | Zopf | коса (волосъ) | warkocz, kosa.
 
@@ -7986,7 +7986,7 @@ hederĺierre | ivy | Epheu | плюшъ | bluszcz.
 
 hejm´ maison, patrie | home | daheim, Heimat | дома | dom, ojczyzna.
 
-hejtćhauffer, faire du feu | heat (vb.) | heizen | топ�gть (печку) | palić (w piecu).
+hejtćhauffer, faire du feu | heat (vb.) | heizen | топить (печку) | palić (w piecu).
 
 helćlair (qui n’est pas obscur) | clear, glaring | hell, grell | яркій | jasny, jaskrawy.
 
@@ -7996,7 +7996,7 @@ mal´help´ déranger, empêcher | hinder | stören, hindern | мшать,
 
 препятствовать | przeszkadzać.
 
-ĥemićhimie | chemistry | Chemie | х�gмія | chemia.
+ĥemićhimie | chemistry | Chemie | химія | chemia.
 
 hepat´ foie | liver | Leber | печень | wątroba.
 
@@ -8019,11 +8019,11 @@ hidrogen´ hydrogène | hydrogen | Wasserstoff | водородъ | wodór.
 
 hieraŭ hier | yesterday | gestern | вчера | wczoraj.
 
-ĥimerćhimère | chimera | Chimäre | х�gмера | chimera.
+ĥimerćhimère | chimera | Chimäre | химера | chimera.
 
 hipokrit´ faire l’hypoćrite | feign, play the hypocrite | heucheln |
 
-л�gцемр�gть | być obłudnikiem.
+лицемрить | być obłudnikiem.
 
 hirudśangsue | leech | Blutegel | піявкя | pijawka.
 
@@ -8031,9 +8031,9 @@ hirund´ hirondelle | swallow (bird) | Schwalbe | ласточка | jaskółka.
 
 hiskiam´ jusquiame | henbane | Bilsenkraut | блена | szaleń.
 
-histori´ histoire | history, story | Geschichte | �gсторія | historya.
+histori´ histoire | history, story | Geschichte | исторія | historya.
 
-histrik´ porc-épic, hérisson | porcupine | Stachelschwein | д�gкобразъ | jeż cudzoziemski.
+histrik´ porc-épic, hérisson | porcupine | Stachelschwein | дикобразъ | jeż cudzoziemski.
 
 ho! oh! | oh! | oh! och! | о! охъ! | o! och!.
 
@@ -8054,11 +8054,11 @@ hom´ homme (l’espèce) | man | Mensch | человкъ | człowiek.
 
 honest´ honnête | honest | ehrlich | честный | uczciwy.
 
-honor´ honorer | honor | ehren | чт�gть | czcić.
+honor´ honorer | honor | ehren | чтить | czcić.
 
 honoró honneur | honour | Ehre | честь | cześć, zaszczyt.
 
-hontávoir honte | shame | sich schämen | стыд�gться | wstydzić się.
+hontávoir honte | shame | sich schämen | стыдиться | wstydzić się.
 
 hor´ heure | hour | Stunde | часъ | godzina.
 
@@ -8066,7 +8066,7 @@ hor´ heure | hour | Stunde | часъ | godzina.
 
 hordeórge | barley | Gerste | ячмень | jęczmień.
 
-horizontal´ horizontal | horizontal | wagerecht | гор�gзонтальный |
+horizontal´ horizontal | horizontal | wagerecht | горизонтальный |
 
 poziomy.
 
@@ -8076,7 +8076,7 @@ hortulanórtolan | ortolan | Gartenammer | овсянка | poświerka.
 
 hosti´ hostie | host | Weihbrod | просвора | hostya.
 
-hotel´ hôtel | hotel | Herberge, Gasthaus | гост�gнн�gца | hotel, zajazd.
+hotel´ hôtel | hotel | Herberge, Gasthaus | гостинница | hotel, zajazd.
 
 hufśabot, corne | hoof | Huf | копыто | kopyto.
 
@@ -8094,44 +8094,44 @@ I
 
 imarque l’infinitif; ex. laŭdí louer | termination of the intinitive in verbs; e. g. laŭdí to praise | bezeichnet den Intinitiv; z. B. laŭdí loben |
 
-означаетъ неопредленное наклоненіе; напр. laŭdí хвал�gть |
+означаетъ неопредленное наклоненіе; напр. laŭdí хвалить |
 
 oznacza tryb bezokoliczny słowa; np. laŭdí chwalić.
 
 
-ia quelconque, quelque | of any kind | irgend welcher | какой-н�gбудь |
+ia quelconque, quelque | of any kind | irgend welcher | какой-нибудь |
 
 jakiś.
 
 ial pour une raison quelconque | for any cause | irgend warum | почемы-
 
-н�gбудь | dla jakiejś przyczyny.
+нибудь | dla jakiejś przyczyny.
 
-iam jamais, un jour | at any time, ever | irgend wann, einst | когда-н�gбудь
+iam jamais, un jour | at any time, ever | irgend wann, einst | когда-нибудь
 
 | kiedyś.
 
-ibisíbis | ibis | Ibis | �gб�gсъ | łukodziób.
+ibisíbis | ibis | Ibis | ибисъ | łukodziób.
 
 idénfant, descendant; ex. bov´ bœuf — bovíd´ veau; IzraelÍsraël —
 
-IzraelídÍsraëlite | descendant, young one; e. g. bovóx — bovídćalf | Kind, Nachkomme; z. B. bovÓchs — bovíd´ Kalb; IzraelÍsrael — IzraelídÍsraelit | д�gтя, потомокъ; напр. bov´ быкъ —
+IzraelídÍsraëlite | descendant, young one; e. g. bovóx — bovídćalf | Kind, Nachkomme; z. B. bovÓchs — bovíd´ Kalb; IzraelÍsrael — IzraelídÍsraelit | дитя, потомокъ; напр. bov´ быкъ —
 
-bovíd´ теленокъ; Izrael´ Изра�gль — Izraelíd´ �gзра�gльтян�gнъ |
+bovíd´ теленокъ; Izrael´ Израиль — Izraelíd´ израильтянинъ |
 
 dziecię, potomek; np. bov´ byk — bovídćielę; IszraelÍzrael —
 
 IzraelídÍzraelita.
 
-idiliídylle | idyl | Idylle | �gд�gллія | sielanka.
+idiliídylle | idyl | Idylle | идиллія | sielanka.
 
-idolídole | idol | Abgott | �gдолъ | boźek, bałwan.
+idolídole | idol | Abgott | идолъ | boźek, bałwan.
 
-ie quelque part | anywhere | irgend wo | гд-н�gбудь | gdzieś.
+ie quelque part | anywhere | irgend wo | гд-нибудь | gdzieś.
 
-iel d’une manière quelconque | anyhow | irgend wie | какъ-н�gбудь | jakoś.
+iel d’une manière quelconque | anyhow | irgend wie | какъ-нибудь | jakoś.
 
-ies de quelqu’un | anyone’s | irgend jemandes | чей-н�gбудь | czyjś.
+ies de quelqu’un | anyone’s | irgend jemandes | чей-нибудь | czyjś.
 
 ig´ faire...; ex. pur´ pur, propre — purígńettoyer; mort´ mourir —
 
@@ -8141,13 +8141,13 @@ purify | zu etwas machen, lassen; z. B. purŕein — purígŕeinigen;
 
 brul´ brennen (selbst) — brulíg´ brennen (etwas) | длать чмъ-
 
-н�gбудь, застав�gть длать; напр. pur´ ч�gстый — puríg´ ч�gст�gть;
+нибудь, заставить длать; напр. pur´ чистый — puríg´ чистить;
 
 brul´ горть — brulíg´ жечь | robić czemś; np. purćzysty — purígćzyścić; brul´ palić się — brulíg´ palić.
 
-iĝśe faire, devenir...; ex. pal´ pâle — palíĝ´ pâlir; sid´ être assis — sidíĝś’asseoir | to become; e. g. ruĝŕed — ruĝíĝ´ blush | zu etwas werden, sich zu etwas veranlassen; z. B. pal´ blass — palíĝérblassen; sidśitzen — sidíĝśich setzen | длаться чмъ н�gбудь, застав�gть
+iĝśe faire, devenir...; ex. pal´ pâle — palíĝ´ pâlir; sid´ être assis — sidíĝś’asseoir | to become; e. g. ruĝŕed — ruĝíĝ´ blush | zu etwas werden, sich zu etwas veranlassen; z. B. pal´ blass — palíĝérblassen; sidśitzen — sidíĝśich setzen | длаться чмъ нибудь, заставить
 
-себя...; напр. pal´ блдный — palíĝ´ блднть; sid´ с�gдть — sidíĝ´
+себя...; напр. pal´ блдный — palíĝ´ блднть; sid´ сидть — sidíĝ´
 
 ссть | stawać się czemś; np. pal´ blady — palíĝ´ blednąć; sidśiedzieć — sidíĝúsiąść.
 
@@ -8160,21 +8160,21 @@ feu) — pafíl´ fusil | instrument; e. g. tondśhear — tondílścissors |
 
 Werkzeug; z. B. tondścheeren — tondílŚcheere; pafśchiessen —
 
-pafíl´ Flinte | орудіе для...; напр. tond´ стр�gчь — tondíl´ ножн�gцы;
+pafíl´ Flinte | орудіе для...; напр. tond´ стричь — tondíl´ ножницы;
 
 paf´ стрлять — pafíl´ ружье | narzędzie; np. tondśtrzydz — tondílńoźyce; pafśtrzelać — pafíl´ fuzya.
 
-ili ils:, elles | they | sie (Mehrzahl) | он�g, он | oni.
+ili ils:, elles | they | sie (Mehrzahl) | они, он | oni.
 
-iliá leur | their | ihr | �gхъ | ich.
+iliá leur | their | ihr | ихъ | ich.
 
-iluminílluminer | illuminate | illuminiren | �gллюм�gновать | iluminować.
+iluminílluminer | illuminate | illuminiren | иллюминовать | iluminować.
 
 imagímaginer | imagine | einbilden | воображать | imaginować.
 
 imitímiter | imitate | nachahmen | подражать | naśladować.
 
-imperiémpire | empire | Kaiserreich | �gмперія | cesarstwo.
+imperiémpire | empire | Kaiserreich | имперія | cesarstwo.
 
 impresímpression | impression | Eindruck | впечатлніе | wraźenie.
 
@@ -8188,7 +8188,7 @@ Geschlecht; z. B. patr´ Vater — patrín´ Mutter; fianĉ´ Bräutigam —
 
 fianĉín´ Braut | женскій полъ; напр. patr´ отецъ — patrín´ мать;
 
-fianĉ´ жен�gхъ — fianĉín´ невста | oznacza płeć źeńską; np. patrójciec — patrín´ matka; kok´ kogut — kokín´ kura.
+fianĉ´ женихъ — fianĉín´ невста | oznacza płeć źeńską; np. patrójciec — patrín´ matka; kok´ kogut — kokín´ kura.
 
 incitágacer, irriter | provoke, incite | reizen | раздражать | draźnić.
 
@@ -8202,14 +8202,14 @@ obojętny.
 
 irdignś’indigner | be angry | entrüstet sein | негодовать | oburzać się.
 
-indulg´ épargner | save | schonen, verschonen | щад�gть | oszczędzać,
+indulg´ épargner | save | schonen, verschonen | щадить | oszczędzać,
 
 przepuszczać.
 
 
 industriíndustrie | industry | Industrie | промышленность | przemysł.
 
-infanénfant | child | Kind | д�gтя | dziecię.
+infanénfant | child | Kind | дитя | dziecię.
 
 infektínfecter | infect | anstecken | заражать | zaraźać.
 
@@ -8217,7 +8217,7 @@ inferénfer | hell | Hölle | адъ | piekło.
 
 influínfluer | influence | Einfluss haben | вліять | wyvierać wpływ.
 
-infuzínfuser | infuse | ziehen lassen, infundiren | наста�gвать, настойка |
+infuzínfuser | infuse | ziehen lassen, infundiren | настаивать, настойка |
 
 wymaczać.
 
@@ -8227,9 +8227,9 @@ Gegenstand, in den etwas eingestellt, eingesetzt wird; z. B. kandel´
 
 Kerze — kandelíngĹeuchter; plum´ Feder — plumíng´ Federhalter |
 
-вещь, въ которую вставляется, всаж�gвается; напр. kandel´ свча —
+вещь, въ которую вставляется, всаживается; напр. kandel´ свча —
 
-kandelíng´ подсвчн�gкъ; plum´ перо — plumíng´ ручка для
+kandelíng´ подсвчникъ; plum´ перо — plumíng´ ручка для
 
 перьевъ | przedmiot, w który się coś wsadza, wstawia; np kandel´
 
@@ -8239,15 +8239,15 @@ pióra.
 
 ingvenáine | groin | Leisten-, Weichengegend | пахъ | pachwina.
 
-inĝenieríngénieur | engineer | Ingenieur | �gнженеръ | inźynier.
+inĝenieríngénieur | engineer | Ingenieur | инженеръ | inźynier.
 
-iniciatćauser, engager | cause, engage | anstiften, veranlassen | зач�gнать, поч�gнъ | zapoczątkować, dać inicyatywę.
+iniciatćauser, engager | cause, engage | anstiften, veranlassen | зачинать, починъ | zapoczątkować, dać inicyatywę.
 
-inkéncre | ink | Dinte | черн�gла | atrament.
+inkéncre | ink | Dinte | чернила | atrament.
 
 inklinénclin | inclined | geneigt, bereit | склонный | skłonny.
 
-inokulínoculer | imp, inoculate | impfen | пр�gв�gвать | szczepić.
+inokulínoculer | imp, inoculate | impfen | прививать | szczepić.
 
 insektínsecte | insect | Insekt | наскомое | owad.
 
@@ -8266,9 +8266,9 @@ odniecać.
 
 institutínstitut | institute | Anstalt | учрежденіе | zakład.
 
-instruínstruire, enseigner | instruct, teach | lehren | уч�gть | uczyć.
+instruínstruire, enseigner | instruct, teach | lehren | учить | uczyć.
 
-instrukciínstruction | instruction | Instruction | �gнстрыкція | polecenie.
+instrukciínstruction | instruction | Instruction | инстрыкція | polecenie.
 
 insul´ île | island | Insel | островъ | wyspa.
 
@@ -8276,9 +8276,9 @@ insultínjurier | insult | schelten, schimpfen | ругать | besztać. łaja�
 
 int´ marque le participe passé du verbe actif; ex. far´ faire — faríntáyant fait | ending of past part. act. in verbs; e. g. amínt´ having loved |
 
-bezeichnet das Particip. perfecti act | означаетъ пр�gчастіе
+bezeichnet das Particip. perfecti act | означаетъ причастіе
 
-прошедшаго времен�g дйств. залога | oznacza imiesłów czynny
+прошедшаго времени дйств. залога | oznacza imiesłów czynny
 
 czasu przeszłego.
 
@@ -8286,42 +8286,42 @@ intencśe proposer de | intend | beabsichtigen | намреваться | zamier
 
 inter entre, parmi | between, among | zwischen | между | między.
 
-interesíntéresser | interest | interessiren | �gнтересовать | interesować.
+interesíntéresser | interest | interessiren | интересовать | interesować.
 
 interjekciínterjection | interjection | Interjection | междометіе |
 
 wykrzyknik.
 
-interníntérieur, dedans | inner | innerhalb, im Innern | внутр�g |
+interníntérieur, dedans | inner | innerhalb, im Innern | внутри |
 
 wewnątrz.
 
 interpunkci´ ponctuation | punctuation | Interpunctionszeichen | знакъ
 
-преп�gнанія | znaki pisarskie.
+препинанія | znaki pisarskie.
 
-intestíntestin | intestine | Darm | к�gшка | kiszka.
+intestíntestin | intestine | Darm | кишка | kiszka.
 
-intimíntime | intimate | intim | �gнт�gмный | serdeczny, zaźyły.
+intimíntime | intimate | intim | интимный | serdeczny, zaźyły.
 
-intrigíntriguer | intrigue | Ränkeschmieden | �gнтр�gговать | intrygować.
+intrigíntriguer | intrigue | Ränkeschmieden | интриговать | intrygować.
 
-invitínviter | invite | einladen | пр�gглашать | zapraszać.
+invitínviter | invite | einladen | приглашать | zapraszać.
 
 
 intermitómettre, interrompre | intermit | intermittiren | перемежаться |
 
 przerywać się, folgować.
 
-io quelque chose | anything | etwas | что-н�gбудъ | coś.
+io quelque chose | anything | etwas | что-нибудъ | coś.
 
-iom un peu, quelque peu de | any quantity | ein wenig | сколько-н�gбудь |
+iom un peu, quelque peu de | any quantity | ein wenig | сколько-нибудь |
 
 ilekolwiek.
 
-iráller | go | gehen | �gдт�g | iść.
+iráller | go | gehen | идти | iść.
 
-iríl´ échasse | stilt, scatch | Stelze | ходул�g | szczudło.
+iríl´ échasse | stilt, scatch | Stelze | ходули | szczudło.
 
 is marque le passé; ex. far´ faire — mi farís je faisais, j’ai fait etc | ending of past tense in verbs; e. g. amís loved | bezeichnet die vergangene Zeit
 
@@ -8333,9 +8333,9 @@ maríst´ marin | person occupied with; e. g. marśea — marístśailor
 
 | sich mit etwas beschäftigend; z. B. botŚtiefel — botístŚchuster;
 
-mar´ Meer — marístŚeeman | зан�gмающійся; напр. bot´ сапогъ —
+mar´ Meer — marístŚeeman | занимающійся; напр. bot´ сапогъ —
 
-botíst´ сапожн�gкъ; mar´ море — maríst´ морякъ | zajmujący się;
+botíst´ сапожникъ; mar´ море — maríst´ морякъ | zajmujący się;
 
 np. bot´ but — botístśzewc; mar´ morze — maríst´ marynarz.
 
@@ -8343,13 +8343,13 @@ it´ marque le participe passé passif; ex. far´ faire — farít´ fait (qu’
 
 having been loved | bezeichnet das Particip. perfecti passivi |
 
-означаетъ пр�gчастіе прошедшаго времен�g страдательнаго
+означаетъ причастіе прошедшаго времени страдательнаго
 
 валога | oznacza imiesłów bierny czasu przeszłego.
 
-iu quelqu’un | any one | jemand | кто-н�gбудь | ktoś.
+iu quelqu’un | any one | jemand | кто-нибудь | ktoś.
 
-izolísoler | isolate | isoliren | уед�gнять | odosabniać.
+izolísoler | isolate | isoliren | уединять | odosabniać.
 
 J, Ĵ
 
@@ -8357,13 +8357,13 @@ jmarque le pluriel; ex. homó homme — homó´j hommes | sign of the
 
 plural; e. g. patró father — patró´j fathers | bezeichnet den Plural |
 
-означаетъ множественное ч�gсло | oznacza liczbę mnogą.
+означаетъ множественное число | oznacza liczbę mnogą.
 
 ja en effet, de fait, donc, n’est-ce pas | indeed | ja, doch | вдь | wszakźe.
 
 jak´ veste | jacket | Jacke | куртка | kurtka, kaftanik.
 
-ĵaluz´ jaloux | jealous | eifersüchtig | ревн�gвый | zazdrosny.
+ĵaluz´ jaloux | jealous | eifersüchtig | ревнивый | zazdrosny.
 
 jam déjà | already | schon | уже | juź.
 
@@ -8372,7 +8372,7 @@ Januar´ Janvier | January | Januar | Январь | Styczeń.
 
 jaránnée | year | Jahr | годъ | rok.
 
-jasmen´ jasmin | jasmine | Jasmin | жасм�gнъ | jaźmin.
+jasmen´ jasmin | jasmine | Jasmin | жасминъ | jaźmin.
 
 ĵaŭd´ jeudi | Thursday | Donnerstag | четвергъ | czwartek.
 
@@ -8394,7 +8394,7 @@ verschiedene
 
 Präpositionen übersetzt werden | можетъ быть переведено
 
-разл�gчным предлогам�g | moźe być przetłomaczone za pomocą
+различным предлогами | moźe być przetłomaczone za pomocą
 
 róźnych przyimków.
 
@@ -8410,13 +8410,13 @@ jesígćonfirmer | confirm | bestätigen | подтвержать | potwierdzać
 
 ĵet´ jeter | throw | werfen | бросать | rzucać.
 
-ĵongl´ bouffonner | juggle | gaukeln | фокусн�gчать | kuglować.
+ĵongl´ bouffonner | juggle | gaukeln | фокусничать | kuglować.
 
 ju — des plus — plus | the — the | je — desto | чмъ — тмъ | im — tem.
 
-jug´ joug | yoke | Joch | �gго | jarzmo.
+jug´ joug | yoke | Joch | иго | jarzmo.
 
-juĝ´ juger | judge | richten, urtheilen | суд�gть | sądzić.
+juĝ´ juger | judge | richten, urtheilen | судить | sądzić.
 
 juglandńoix | walnut | Wallnuss | грецкій орхъ | orzech włoski.
 
@@ -8433,17 +8433,17 @@ zaprzęgać.
 
 Juni´ Juin | June | Juni | Іюнь | Czerwiec.
 
-juniper´ genevrier, genièvre | juniper | Wachholder | можжеведьн�gкъ |
+juniper´ genevrier, genièvre | juniper | Wachholder | можжеведьникъ |
 
 jałowiec.
 
 jup´ jupe, jupon | petticoat | Frauenrock, Unterrock | юбка | spódnica.
 
-ĵur´ jurer | swear | schwören | клясться, бож�gтся | przysięgać.
+ĵur´ jurer | swear | schwören | клясться, божится | przysięgać.
 
 ĵus justement, à l’instant | just, exactly | soeben | только что | wlaśnie, tylko co.
 
-just´ juste | just, righteous | gerecht | справедл�gвый | sprawiedliwy.
+just´ juste | just, righteous | gerecht | справедливый | sprawiedliwy.
 
 juvel´ bijou | jewel | Edelstein | драгоцнный камень | kamień drogi.
 
@@ -8461,7 +8461,7 @@ kaĝćage | cage | Käfig | клтка | klatka.
 
 kahelćarreau | earthen pane | Kachel | кафля | kafel, kafla.
 
-kaj et | and | und | �g | i, a.
+kaj et | and | und | и | i, a.
 
 kajerćahier | paper covered book, copy book | Heft | тетрадь | kajet.
 
@@ -8473,20 +8473,20 @@ kaldronćhaudron | kettle | Kessel | котелъ | kocioł.
 
 kaleŝćarosse calèche | carriage | Wagen | коляска | powóz.
 
-kalfatrćalfater | calk | kalfatern | конопат�gть | zalepiać, konopaczyć.
+kalfatrćalfater | calk | kalfatern | конопатить | zalepiać, konopaczyć.
 
 
 kalikćoupe, calice | bowl | Kelch | чаша | kielich.
 
-kalkćhaux | lime | Kalk | �gзвесть | wapno.
+kalkćhaux | lime | Kalk | известь | wapno.
 
 kalikotćalicot | calico | Calico | коленкоръ | perkal.
 
 kalkan´ talon (du pied) | heel | Ferse | пятка | pięta.
 
-kalkulćompter | calculate | rechnen | сч�gтать | rachować, liczyć.
+kalkulćompter | calculate | rechnen | считать | rachować, liczyć.
 
-kalsonćaleçons | drawers | Unterhosen | подштанн�gк�g | gacie, kalesony.
+kalsonćaleçons | drawers | Unterhosen | подштанники | gacie, kalesony.
 
 kalumnićalomnier | calumniate | verläumden | клеветать | obgadywać,
 
@@ -8496,7 +8496,7 @@ kambiĺettre de change | exchango | Wechsel (Kaufm.) | вексель | weksel.
 
 kamelćhameau | camel | Kameel | верблюдъ | wielbłąd.
 
-kamenćheminée | fire-place | Kamin | кам�gнъ | kominek.
+kamenćheminée | fire-place | Kamin | каминъ | kominek.
 
 kamen´tubćheminée | chimney | Schornstein | дымовая труба | komin.
 
@@ -8518,7 +8518,7 @@ kanabćhanvre | hemp | Hanf | конопля | pieńka, konopie.
 
 kanajlćanaille | mob, canaille | Canaille | каналья | łajdak.
 
-kanapćanapé | sofa, lounge | Kanapee | д�gванъ | kanapa.
+kanapćanapé | sofa, lounge | Kanapee | диванъ | kanapa.
 
 kanarićanari, serin | canary | Kanarienvogel | канарейка | kanarek.
 
@@ -8551,11 +8551,11 @@ kapablćapable, apte | capable | fähig | способный | zdolny.
 
 kapelćhapelle | chapel | Kapelle | капелла | kapela.
 
-kapitanćapitaine | captain | Hauptmann | кап�gтанъ | kapitan.
+kapitanćapitaine | captain | Hauptmann | капитанъ | kapitan.
 
-kapitelćhapiteau | chapiter | Säulenknauf | кап�gтель | słupogłów.
+kapitelćhapiteau | chapiter | Säulenknauf | капитель | słupogłów.
 
-kapitulacćapituler | capitulate | capituliren | кап�gтул�gровать |
+kapitulacćapituler | capitulate | capituliren | капитулировать |
 
 kapitulować.
 
@@ -8569,26 +8569,26 @@ kapr´ bouc | goat | Bock | козелъ | kozioł.
 
 kapreolćhevreuil | roe, roe-buck | Reh | козуля | sarna.
 
-kapricćaprice | caprice, whim | Caprice, Laune | капр�gзъ | kaprys.
+kapricćaprice | caprice, whim | Caprice, Laune | капризъ | kaprys.
 
 
 kapsulćapsule | capsule | Kapsel | капсуля | kapsułka.
 
-kaptáttraper | catch | fangen | лов�gть | chwytać.
+kaptáttraper | catch | fangen | ловить | chwytać.
 
-kaptil´ piège | trap, pit-fall | Schlinge, Falle | с�gлокъ | sidło.
+kaptil´ piège | trap, pit-fall | Schlinge, Falle | силокъ | sidło.
 
-kapucenćapucin | capuchin friar | Kapuziner | капуц�gнъ | kapcyn.
+kapucenćapucin | capuchin friar | Kapuziner | капуцинъ | kapcyn.
 
-kapuĉćapuce, capuchon | capuchin, cowl | Capuchon | кап�gшонъ |
+kapuĉćapuce, capuchon | capuchin, cowl | Capuchon | капишонъ |
 
 kaptur.
 
 karćher | dear | theuer | дорогой | drogi.
 
-karabenćarabine | carabine | Karabiner | караб�gнъ | karabin.
+karabenćarabine | carabine | Karabiner | карабинъ | karabin.
 
-karafćarafe | caraffe, decanter | Caraffe | граф�gнъ | karafka.
+karafćarafe | caraffe, decanter | Caraffe | графинъ | karafka.
 
 karakterćaractère | character | Charakter | характеръ | charakter.
 
@@ -8604,11 +8604,11 @@ kardelćhardonneret | thistle-finch | Stieglitz, Distelfink | щеголъ,
 
 karesćaresser | caress | liebkosen | ласкать | piescić.
 
-kariofil´ girofle (clou de) | clove | Nelke | гвозд�gка | goździk.
+kariofil´ girofle (clou de) | clove | Nelke | гвоздика | goździk.
 
-karminćarmin | carmine | Carmin | карм�gнъ | karmin.
+karminćarmin | carmine | Carmin | карминъ | karmin.
 
-karnavalćarnaval | carnaval | Fasching | карнавалъ, маслян�gца |
+karnavalćarnaval | carnaval | Fasching | карнавалъ, масляница |
 
 karnawał.
 
@@ -8623,13 +8623,13 @@ karotćarotte | carrot | Möhre, Mohrrübe | морковь | marchew.
 
 karpćarpe (poisson) | carp (fish) | Karpfen | карпъ | karp.
 
-karpenćharme | yoke-elm | Hagebuche, Hornbaum | грабъ, граб�gна |
+karpenćharme | yoke-elm | Hagebuche, Hornbaum | грабъ, грабина |
 
 grab.
 
 kartćarte | card | Karte | карта | karta; mapa.
 
-kartav´ grasseyer | speak thick | schnarren (beim Sprechen) | картав�gть |
+kartav´ grasseyer | speak thick | schnarren (beim Sprechen) | картавить |
 
 nieczysto wymawiać.
 
@@ -8655,11 +8655,11 @@ kastelćhâteau | castle | Schloss, Kastell | замокъ | zamek.
 
 kastorćastor | beaver | Biber | бобръ | bóbr.
 
-kastrćhâtrer | cut, curtail | castriren | кастр�gровать | rzezać, wałaszyć.
+kastrćhâtrer | cut, curtail | castriren | кастрировать | rzezać, wałaszyć.
 
 katćhat | cat | Katze | котъ | kot.
 
-kataplasmćataplasme | poultice | Kataplasma | пр�gпарка | kataplazm.
+kataplasmćataplasme | poultice | Kataplasma | припарка | kataplazm.
 
 katarćatarrhe | catarrh | Schnupfen, Katarrh | насморкъ, катаръ | katar.
 
@@ -8670,13 +8670,13 @@ katarakta.
 katenćhaîne | fetter | Fessel | оковы, кандалы | kajdany.
 
 
-katun´ toile de coton | cotton, calico | Kattun | с�gтецъ | kreton.
+katun´ toile de coton | cotton, calico | Kattun | ситецъ | kreton.
 
-kaŭterizćautériser | cauterise | ätzen | пр�gж�gгать | wypalać.
+kaŭterizćautériser | cauterise | ätzen | прижигать | wypalać.
 
-kaŭzćauser | cause | verursachen | пр�gч�gнять | powodować, sprawiać.
+kaŭzćauser | cause | verursachen | причинять | powodować, sprawiać.
 
-kaŭzó cause | cause | Ursache | пр�gч�gна | przyczyna.
+kaŭzó cause | cause | Ursache | причина | przyczyna.
 
 kav´ fosse, creux | cave | Grube | яма | dół, loch.
 
@@ -8684,7 +8684,7 @@ kavalirćhevalier | cavalier, knight | Ritter | рыцарь | rycerz.
 
 kavernćaverne | cavern | Höhle | пещера | jaskinia, pieczara.
 
-kaviarćaviar | caviare | Kaviar | �gкра | kawior.
+kaviarćaviar | caviare | Kaviar | икра | kawior.
 
 kazćas | case | Kasus | падежъ | przypadek.
 
@@ -8700,17 +8700,17 @@ kelk´ quelque | some | mancher | нкоторый | niektóry.
 
 kelner´ garçon | boy | Kellner | половой, кельнеръ | kelner.
 
-ken´ bois résineux | resinous wood | Kienholz | луч�gна | łuczywo.
+ken´ bois résineux | resinous wood | Kienholz | лучина | łuczywo.
 
-kerćœur | heart | Herz | черв�g (въ картахъ) | czerwień.
+kerćœur | heart | Herz | черви (въ картахъ) | czerwień.
 
 kernńoyau | kernel | Kern | ядро | jądro.
 
-kerubćhérubin | cherub | Cherub | херув�gмъ | cherubin.
+kerubćhérubin | cherub | Cherub | херувимъ | cherubin.
 
-kestćaisse, coffre | chest, box | Kiste, Kasten, Lade | ящ�gкъ | skrzynia.
+kestćaisse, coffre | chest, box | Kiste, Kasten, Lade | ящикъ | skrzynia.
 
-tir´kest´ tiroir | drawer | Schublade | выдв�gжной ящ�gкъ | szuflada.
+tir´kest´ tiroir | drawer | Schublade | выдвижной ящикъ | szuflada.
 
 kia quel | of what kind | was für ein, welcher | какой | jaki.
 
@@ -8725,7 +8725,7 @@ kiel comment | how | wie | какъ | jak.
 
 kies à qui? dont, duquel | whose | wessen | чей | czyj.
 
-kil´ quille | keel, careen | Kiel (eines Schiffes) | к�gль | tram, stępka.
+kil´ quille | keel, careen | Kiel (eines Schiffes) | киль | tram, stępka.
 
 kio quoi | what | was | что | co.
 
@@ -8749,15 +8749,15 @@ klarnetćlarinette | clarinet | Clarinette | кларнетъ | klarnet.
 
 klasćlasse | claas | Classe | классъ | klassa.
 
-klav´ touche | cliff | Klaviertaste | клав�gшъ | klawisz.
+klav´ touche | cliff | Klaviertaste | клавишъ | klawisz.
 
 kler´ bien élevé | educated | gebildet | обрасзованный | wykształcony.
 
-klimatćlimat | climate, clime | Klima | кл�gматъ | klimat.
+klimatćlimat | climate, clime | Klima | климатъ | klimat.
 
 kliníncliner, pencher | bend, incline | neigen | наклонять | chylić.
 
-klisterćlystère | clyster | Klystier | кл�gст�gръ | enema, lewatywa.
+klisterćlystère | clyster | Klystier | клистиръ | enema, lewatywa.
 
 klopodśe donner de la peine | endeavour | sich Mühe geben | хлопотать |
 
@@ -8766,15 +8766,15 @@ kłopotać się.
 
 kloŝćloche | bell | Kappe, Glocke (z. B. über einer Uhr) | клонакъ (напр.
 
-лампы �g т. д.) | klosz.
+лампы и т. д.) | klosz.
 
 klubśociété | club | Club | клубъ | klub.
 
 kluz´ écluse | sluice | Schleuse | шлюзъ | śluza.
 
-knab´ garçon | boy | Knabe | мальч�gкъ | chłopiec.
+knab´ garçon | boy | Knabe | мальчикъ | chłopiec.
 
-kned´ pétrir | knead | kneten | мс�gть | ugniatać, mięsić.
+kned´ pétrir | knead | kneten | мсить | ugniatać, mięsić.
 
 koaksćoke | coak, coke | Koaks | коксъ | koks.
 
@@ -8782,9 +8782,9 @@ kobaltćobalt | cobalt | Kobalt | кобальтъ | kobalt.
 
 kobold´ farfadet | gnome | Kobold | домовой (духъ) | poczwara, dyabełek.
 
-koĉenilćochenille | cochineal | Cochenille | кошен�gль | koszenila.
+koĉenilćochenille | cochineal | Cochenille | кошениль | koszenila.
 
-kojnćoin (instrument) | wedge | Keil | кл�gнъ | klin.
+kojnćoin (instrument) | wedge | Keil | клинъ | klin.
 
 kokćoq | rooster | Hahn | птухъ | kogut.
 
@@ -8792,7 +8792,7 @@ kokcinelćoccinelle | rose-chafer | Marienkäfer | козявка, Божья к
 
 | biedrunka.
 
-koketćoquet | coquet | coquett | кокетл�gвый | zalotny.
+koketćoquet | coquet | coquett | кокетливый | zalotny.
 
 kokluŝćoqueluche | chin-cough, hooping-cough | Keuchhusten |
 
@@ -8804,28 +8804,28 @@ koks´ hanche | hip, hanch | Hüfte | тазобедренное сочлене�
 
 kolćou | neck | Hals | шея | szyja.
 
-kolúm´ faux-col | collar | Kragen | воротн�gкъ | kołnierz.
+kolúm´ faux-col | collar | Kragen | воротникъ | kołnierz.
 
-kol´haró´j crinière | mane | Mähne | гр�gва | grzywa.
+kol´haró´j crinière | mane | Mähne | грива | grzywa.
 
 kolbasándouille, boudin | sausage, saucisson | Wurst | колбаса | kiełbasa.
 
 
-kolegćamarade, collègue | colleague | Kamerad | товар�gщъ | towarzysz,
+kolegćamarade, collègue | colleague | Kamerad | товарищъ | towarzysz,
 
 kolega.
 
-kolektámasser, collectionner | collect | sammeln | соб�gрать | zbierać.
+kolektámasser, collectionner | collect | sammeln | собирать | zbierać.
 
-kolerśe fâcher | mad be angry | zürnen | серд�gться | gniewać się.
+kolerśe fâcher | mad be angry | zürnen | сердиться | gniewać się.
 
-kolibrćolibri | colibri | Kolibri | кол�gбр�g | koliber.
+kolibrćolibri | colibri | Kolibri | колибри | koliber.
 
 kolimb´ plongeon (oiseau) | plungeon, diver | Taucher (Vogel) | гагара |
 
 nur.
 
-kolofonćolophane | rosin | Colophonium | кан�gфоль | kolofonia.
+kolofonćolophane | rosin | Colophonium | канифоль | kolofonia.
 
 kolomb´ pigeon, colombe | dove | Taube | голубь | gołąb´.
 
@@ -8833,7 +8833,7 @@ kolonćolonne | column | Säule | столбъ | słup.
 
 kolorćouleur | color | Farbe | цвтъ, краска | kolor.
 
-kolportćolporter | hawk | hausiren | разнос�gть (товары) | kolportować, roznosić.
+kolportćolporter | hawk | hausiren | разносить (товары) | kolportować, roznosić.
 
 kolubrćouleuvre | adder, snake | Hausschlange | ужъ | wąż.
 
@@ -8845,15 +8845,15 @@ komendować.
 
 komb´ peigner | comb | kämmen | чесать | czesać.
 
-kombinćombiner | combine | combiniren | комб�gн�gтровать |
+kombinćombiner | combine | combiniren | комбинитровать |
 
 kombinować.
 
-komencćommencer | commence | anfangen | нач�gнать | zaczynać.
+komencćommencer | commence | anfangen | начинать | zaczynać.
 
 komentarićommenter | comment | erläutern, commentiren |
 
-комент�gровать | komentować.
+коментировать | komentować.
 
 komercćommercer | trade | handeln, Handel treiben | торговать |
 
@@ -8870,15 +8870,15 @@ komisićommissionner, charger (quelqu’un de...) | commission |
 
 auftragen, beauftragen | поручать | zlecać.
 
-komitatćomité | committee | Comité, Ausschuss | ком�gтетъ | komitet.
+komitatćomité | committee | Comité, Ausschuss | комитетъ | komitet.
 
-komizćommis (un) | clerk | Commis | пр�gкащ�gкъ | subjekt.
+komizćommis (un) | clerk | Commis | прикащикъ | subjekt.
 
 komodćommode (meuble) | chest of drawers | Commode | коммодъ |
 
 komoda.
 
-komparćomparer | compare | vergleichen | сравн�gвать | porównać.
+komparćomparer | compare | vergleichen | сравнивать | porównać.
 
 kompatávoir compassion | compassionate | Mitleid haben | сострадать |
 
@@ -8888,11 +8888,11 @@ komplezćomplaisance | favor, liking | Gefallen | услуга, угождені
 
 przysługa, usługa, dogadzanie.
 
-kompostćomposer (typogr.) | set (type) | setzen (Buchdruck) | наб�gрать
+kompostćomposer (typogr.) | set (type) | setzen (Buchdruck) | набирать
 
-(въ т�gпографі�g) | składać (w druku).
+(въ типографіи) | składać (w druku).
 
-komprenćomprendre | understand | verstehen | пон�gмать | rozumieć.
+komprenćomprendre | understand | verstehen | понимать | rozumieć.
 
 kompresćompresse | compress | Compresse | компрессъ | kompres,
 
@@ -8900,13 +8900,13 @@ okład.
 
 komunćommun | common | gemeinsam | общій | ogólny, wspólny.
 
-komunúmćommune, paroisse | community, parish | Gemeinde | общ�gна
+komunúmćommune, paroisse | community, parish | Gemeinde | община
 
 | gmina.
 
 komuni´ donner le Saint Sacrement | administer the sacrament | das
 
-heilige Abendmahl reichen | пріобщать (Св. Та�gнъ) | udzielać
+heilige Abendmahl reichen | пріобщать (Св. Таинъ) | udzielać
 
 Komunję.
 
@@ -8918,7 +8918,7 @@ konćonnaître | know (by experience or study), recognise | kennen | знать
 
 (быть знакомымъ) | znać.
 
-koncernćoncerner | concern | betreffen, angehen | касаться, относ�gться
+koncernćoncerner | concern | betreffen, angehen | касаться, относиться
 
 
 | tyczyć się.
@@ -8931,17 +8931,17 @@ kondolencćondouloir | condole | Beileid bezeigen | соболзновать |
 
 pocieszać, kondolować, okazać współczucie.
 
-kondukćonduire | conduct | führen | вест�g | prowadzić.
+kondukćonduire | conduct | führen | вести | prowadzić.
 
-kondukílŕêne | rein | Zügel | поводъ (у лошад�g) | leice.
+kondukílŕêne | rein | Zügel | поводъ (у лошади) | leice.
 
 kondutśe conduire (bien ou mal) | conduct | sich aufführen, sich
 
-benehmen | вест�g себя | prowadzić się, sprawować się.
+benehmen | вести себя | prowadzić się, sprawować się.
 
-konfesávouer | confess | bekennen, gestehen | пр�gзнавать,
+konfesávouer | confess | bekennen, gestehen | признавать,
 
-�gсповдывать | przyznawać.
+исповдывать | przyznawać.
 
 konfidśe fier, se confier | confide, trust | trauen, vertrauen | доврять |
 
@@ -8951,7 +8951,7 @@ konfirmćonfirmer, ratifier | confirm, ratify | bestätigen | утверждат
 
 utrzymywać.
 
-konfitćonfire | preserve with sugar | einmachen (mit Zucker) | вар�gть въ
+konfitćonfire | preserve with sugar | einmachen (mit Zucker) | варить въ
 
 сахар | smażyć w cukrze.
 
@@ -8971,14 +8971,14 @@ konjugacićonjuguer | conjugate | conjugiren | спрягать | konjugować.
 
 konjunkcićonjonction | conjunction | Bindewort | союзъ | spójnik.
 
-konkćoquille, coquillage | shell | Muschel | раков�gна | muszla.
+konkćoquille, coquillage | shell | Muschel | раковина | muszla.
 
-konkludćonclure | conclude | schliessen, folgern | вывод�gть заключеніе
+konkludćonclure | conclude | schliessen, folgern | выводить заключеніе
 
 | wnioskować.
 
 
-konkurŕivaliser | rival | concurriren | конкур�gровать | konkurować.
+konkurŕivaliser | rival | concurriren | конкурировать | konkurować.
 
 konkursćoncours | concourse | Concurs | конкурсъ | konkurs.
 
@@ -9012,7 +9012,7 @@ L
 
 l’, la article défini (le, la, les | the | der, die, das (bestimmter Arttkel) |
 
-членъ опредленный (по русск�g не перевод�gтся) | przedimek
+членъ опредленный (по русски не переводится) | przedimek
 
 określny (nie tłomaczy się).
 
@@ -9028,7 +9028,7 @@ obrabiać.
 
 lacĺas, fatigué | weary | müde | усталый | zmęczony.
 
-lacertĺézard | lizard | Eidechse | ящер�gца | jaszczurka.
+lacertĺézard | lizard | Eidechse | ящерица | jaszczurka.
 
 laĉĺacs | lace | Schnur | шнуръ | sznur.
 
@@ -9039,7 +9039,7 @@ lafĺava | lava | Lava | лава | lawa.
 
 lagĺac | lake | See (der) | озеро | jezioro.
 
-lagét´ étang | pond | Teich | �gрудъ | staw.
+lagét´ étang | pond | Teich | ирудъ | staw.
 
 lak´ vernis | varnish | Lack, Firniss | лакъ | pokost.
 
@@ -9049,7 +9049,7 @@ laks´ flux du ventre | looseness | Durchfall | поносъ | rozwolnienie.
 
 laktĺait | milk | Milch | молоко | mleko.
 
-laktúmĺaite | soft-roe, milt | Milch der Fische | молок�g | mleczko (ryb).
+laktúmĺaite | soft-roe, milt | Milch der Fische | молоки | mleczko (ryb).
 
 lam´ boiteux | lame | lahm | хромой | kulawy.
 
@@ -9071,7 +9071,7 @@ lanug´ duvet, poils follets | down, fluff | Flaumfeder | пухъ | puch, pusze
 
 lardĺard | lard | Speck | сало | sadło.
 
-larĝĺarge | broad | breit | ш�gрокій | szeroki.
+larĝĺarge | broad | breit | широкій | szeroki.
 
 laŭĺarĝ´ à travers | across, in width | quer | поперекъ | poprzek.
 
@@ -9080,7 +9080,7 @@ laringĺarynx | larynx | Kehle | гортань | krtań.
 larmĺarme | tear (to shed a) | Thräne | слеза | łza.
 
 
-larvĺarve | chrysalis | Larve | л�gч�gнка | poczwarka, liszka.
+larvĺarve | chrysalis | Larve | личинка | poczwarka, liszka.
 
 lasĺaisser, abandonner | leave, let alone | lassen | пускать, оставлять |
 
@@ -9092,7 +9092,7 @@ laŭ selon, d’après | according to | nach, gemäss | по, согласно |
 
 laŭb´ tonnelle, berceau | arbor, summerhouse | Laube | бесдка | altanka.
 
-laŭdĺouer, vanter | praise | loben | хвал�gть | chwalić.
+laŭdĺouer, vanter | praise | loben | хвалить | chwalić.
 
 laŭrĺaurier | laurel | Lorbeer | лавръ | wawrzyn, laur.
 
@@ -9100,13 +9100,13 @@ laŭt´ haut (parler) | loud | laut, hörbar | громко | głośno.
 
 lavĺaver | wash | waschen | мыть | myć.
 
-lavangĺavanche, avalanche | avalanche | Lawine | лав�gна | lawina.
+lavangĺavanche, avalanche | avalanche | Lawine | лавина | lawina.
 
 lecionĺeçon | lesson | Lektion | урокъ | lekcya.
 
 ledćuir, peau (des bêtes) | leather | Leder | кожа | skóra.
 
-legĺire | read | lesen | ч�gтать | czytać.
+legĺire | read | lesen | читать | czytać.
 
 legendĺégende | legend | Sage | легенда | legenda.
 
@@ -9116,20 +9116,20 @@ legomĺégume | legume | Gemüse | овощь | jarzyna, warzywo.
 
 leĝĺoi | law | Gesetz | законъ | prawo.
 
-lekĺécher | lick | lecken | л�gзать | lizać.
+lekĺécher | lick | lecken | лизать | lizać.
 
-lekant´ paquerette | daisy | Gänseblume | маргар�gтка | złocień pospolity.
+lekant´ paquerette | daisy | Gänseblume | маргаритка | złocień pospolity.
 
-leksikonĺexicon | lexicon | Lexicon | лекс�gконъ | słownik.
+leksikonĺexicon | lexicon | Lexicon | лексиконъ | słownik.
 
-lentĺentille | lentil | Linse | чечев�gца | soczewka.
+lentĺentille | lentil | Linse | чечевица | soczewka.
 
 lentugĺentille, rousseur | freckle | Sommersprosse | веснушка | pieg.
 
 
 leonĺion | lion | Löwe | левъ | lew.
 
-leontod´ dent de lion | dandelion | Hundeblume | одуванч�gкъ | kaczyniec.
+leontod´ dent de lion | dandelion | Hundeblume | одуванчикъ | kaczyniec.
 
 leopardĺéopard | leopard | Leopard | леопардъ | lampart.
 
@@ -9137,7 +9137,7 @@ leporĺièvre | hare | Hase | заяцъ | zając.
 
 leprĺèpre | leprosy | Aussatz | проказа | trąd.
 
-lernápprendre | learn | lernen | уч�gться | uczyć się.
+lernápprendre | learn | lernen | учиться | uczyć się.
 
 lernéj´ école | school | Schule | школа | szkoła, uczelnia.
 
@@ -9147,13 +9147,13 @@ zręczny.
 
 lesivĺessive | lie, buck | Lauge | щелокъ | ług.
 
-leterĺettre, épître | letter | Brief | п�gсьмо | list.
+leterĺettre, épître | letter | Brief | письмо | list.
 
-leŭtenantĺieutenant | lieutenant | Lieutenant | поруч�gкъ | porucznik,
+leŭtenantĺieutenant | lieutenant | Lieutenant | поручикъ | porucznik,
 
 lejtnant.
 
-levĺever | lift, raise | aufheben | подн�gмать | podnosić.
+levĺever | lift, raise | aufheben | поднимать | podnosić.
 
 levílĺevier | leaver, lever | Hebel | рычагъ | dźwignia.
 
@@ -9169,7 +9169,7 @@ libel´ demoiselle (ins.) | dragon fly | Libelle | стрекоза | konik poln
 
 liberĺibre | free | frei | свободный | wolny.
 
-librĺivre | book | Buch | кн�gга | księga; książka.
+librĺivre | book | Buch | книга | księga; książka.
 
 libró´tenántó teneur de livres | bookkeeper | Buchhalter | бухгалтеръ |
 
@@ -9182,41 +9182,41 @@ ligĺier | bind, tie | binden | связывать | wiązać.
 
 lign´ bois | wood (the substance) | Holz | дрова | drzewo, drwa.
 
-liken´ dartre, lichen | tetter | Flechte | л�gшай | liszaj.
+liken´ dartre, lichen | tetter | Flechte | лишай | liszaj.
 
-likvidĺiquider | liquidate | abrechnen, liquidiren | л�gкв�gд�gровать |
+likvidĺiquider | liquidate | abrechnen, liquidiren | ликвидировать |
 
 likwidować.
 
-likvorĺiqueur | liquor | Liqueur | л�gкеръ | likier.
+likvorĺiqueur | liquor | Liqueur | ликеръ | likier.
 
-liliĺis | lily | Lilie | л�gлія | lilja.
+liliĺis | lily | Lilie | лилія | lilja.
 
-limĺimite, borne | limit | Grenze | гран�gца | granica.
+limĺimite, borne | limit | Grenze | граница | granica.
 
-limígŕestreindre | limit | beschränken | огран�gч�gвать | ograniczać.
+limígŕestreindre | limit | beschränken | ограничивать | ograniczać.
 
-limakĺimaçon, escargot | snail | Schnecke | ул�gтка | ślimak.
+limakĺimaçon, escargot | snail | Schnecke | улитка | ślimak.
 
-limonadĺimonade | lemonade | Limonade | л�gмонадъ | lemoniada.
+limonadĺimonade | lemonade | Limonade | лимонадъ | lemoniada.
 
 linĺin | flax | Flachs | ленъ | len.
 
 lingvĺangue, langage | language | Sprache | языкъ (рчь) | język (mowa).
 
-liniĺigne | line, file | Linie, Zeile, Reihe | л�gнія, строка | wiersz.
+liniĺigne | line, file | Linie, Zeile, Reihe | линія, строка | wiersz.
 
-linkĺynx, loup-cervier | lynx | Luchs | рысь (ж�gвотное) | ryś.
+linkĺynx, loup-cervier | lynx | Luchs | рысь (животное) | ryś.
 
 lipĺèvre | lip | Lippe | губа | warga.
 
 lip´haró´j moustache | mustache | Schnurrbart | усы | wąsy.
 
-lirĺyre | lyre | Leier, Lyra | л�gра | lira.
+lirĺyre | lyre | Leier, Lyra | лира | lira.
 
 litĺit | bed | Bett | кровать | łóżko.
 
-litaniĺitanies | litany | Litanei | л�gтанія | litanja.
+litaniĺitanies | litany | Litanei | литанія | litanja.
 
 literĺettre (de l’alphabet) | letter | Buchstabe | буква | litera.
 
@@ -9225,33 +9225,33 @@ liutĺuth | lute | Laute | лютня | lutnia.
 
 liverĺivrer, fournir | deliver, furnish | liefern | доставлять | dostawiać.
 
-livreĺivrée | livery | Livrée | л�gврея | liberya.
+livreĺivrée | livery | Livrée | ливрея | liberya.
 
 lod´ demi-once | half an ounce | Loth | лотъ | łut.
 
-logáttirer, allécher | entice | locken, anlocken | ман�gть | manić, tumanić.
+logáttirer, allécher | entice | locken, anlocken | манить | manić, tumanić.
 
 deĺogśéduire | seduce | verführen | обольщать | zwodzić; uwieżć.
 
-loĝ´ habiter, loger | lodge | wohnen | ж�gть, кварт�gровать | mieszkać.
+loĝ´ habiter, loger | lodge | wohnen | жить, квартировать | mieszkać.
 
 loĝiĺoge | cabin, lodge | Loge | ложа | loźa.
 
-lojtĺotte | eel-pout, lote | Aalraupe | нал�gмъ | mięlus.
+lojtĺotte | eel-pout, lote | Aalraupe | налимъ | mięlus.
 
 lok´ place, lieu | place | Ort | мсто | miejsce.
 
-lokomotivĺocomotive | locomotive | Lokomotive | локомот�gвъ |
+lokomotivĺocomotive | locomotive | Lokomotive | локомотивъ |
 
 lokomotywa.
 
 lolívraie | lure, cockleweed | Lolch | плевелъ | kąkol.
 
-longĺong | long | lang | долгій, дл�gнный | długi.
+longĺong | long | lang | долгій, длинный | długi.
 
 laŭĺongĺe long | along | entlang, der Länge nach | вдоль | wdłuź.
 
-lonicerćhèvrefeuille | honey-suckle | Geissblatt | ж�gмолость |
+lonicerćhèvrefeuille | honey-suckle | Geissblatt | жимолость |
 
 wiciokrzew.
 
@@ -9259,11 +9259,11 @@ lornĺorgnette | perspective-glass | Fernglas | лорнетъ | lorneta.
 
 lot´ tirer au sort | cast lots | loosen | бросать жребій | losować.
 
-lotúmĺotir | allot | verloosen | разыгр�gвать | rozegrać.
+lotúmĺotir | allot | verloosen | разыгривать | rozegrać.
 
 luĺouer (location) | rent | miethen | брать въ наемъ | wynajmować.
 
-lud´ jouer | play | spielen | �gграть | bawić się, grać.
+lud´ jouer | play | spielen | играть | bawić się, grać.
 
 luksĺuxe | luxe | Luxus | роскошь | komfort, przepych.
 
@@ -9272,19 +9272,19 @@ lul´ bercer | lull asleep, rock | wiegen | качатъ, баюкать | koły
 
 lulíl´ berceau | cradle | Wiege | колыбель | kołyska.
 
-lumĺuire, lumière | light | leuchten | свт�gть | świecić.
+lumĺuire, lumière | light | leuchten | свтить | świecić.
 
 malĺumá sombre, obscur | dark | dunkel | темный | ciemny.
 
 lum´tur´ phare | light-house | Leuchtthurm | маякъ | latarnia morska.
 
-lumbĺombes | loins, haunch | Lende | поясн�gца | lędźwie.
+lumbĺombes | loins, haunch | Lende | поясница | lędźwie.
 
 lunĺune | moon | Mond | луна | księźyć.
 
-lunatikĺunatique | lunatic | Mondsüchtiger | лунат�gкъ | lunatyk.
+lunatikĺunatique | lunatic | Mondsüchtiger | лунатикъ | lunatyk.
 
-lundĺundi | Monday | Montag | понедльн�gкъ | poniedziałek.
+lundĺundi | Monday | Montag | понедльникъ | poniedziałek.
 
 lupĺoup | wolf | Wolf | волкъ | wilk.
 
@@ -9304,17 +9304,17 @@ chleb.
 
 maĉ´ mâcher | chew | kauen | жевать | źuć.
 
-magazen´ magasin | store | Kaufladen | лавка, магаз�gнъ | sklep, magazyn.
+magazen´ magasin | store | Kaufladen | лавка, магазинъ | sklep, magazyn.
 
 magi´ magie | magic, black art | Magie | магія | magie.
 
-magnetáimant | magnet | Magnet | магн�gтъ | magnes.
+magnetáimant | magnet | Magnet | магнитъ | magnes.
 
-maiz´ mais | maize | Mais | ма�gсъ | kukurydza.
+maiz´ mais | maize | Mais | маисъ | kukurydza.
 
 Maj´ Mai | May | Mai | Май | Maj.
 
-majest´ majestueux | majesty | erhaben | вел�gчественный |
+majest´ majestueux | majesty | erhaben | величественный |
 
 majestatyczny, wzniosły.
 
@@ -9325,7 +9325,7 @@ sub´majstr´ garçon de métier | journey-man | Handwerksgesell |
 
 подмастерье | podmajstrzy, czeladnik.
 
-makler´ faire le courtier | play the broker | Mäkler sein | посредн�gчать |
+makler´ faire le courtier | play the broker | Mäkler sein | посредничать |
 
 pośredniczyć.
 
@@ -9339,9 +9339,9 @@ maláltĺow | bezeichnet einen geraden Gegensatz; z. B. bon´ gut —
 
 mal´bonśchlecht; estimśchätzen — maléstim´ verachten | прямо
 
-прот�gвоположно; напр. bon´ хорошій — mal´bon´ дурной; estim´
+противоположно; напр. bon´ хорошій — mal´bon´ дурной; estim´
 
-уважать — maléstim´ през�gрать | oznacza przeciwieństwo; np. bon´
+уважать — maléstim´ презирать | oznacza przeciwieństwo; np. bon´
 
 dobry — mal´bonźły; estim´ powaźać — maléstim´ gardzić.
 
@@ -9372,7 +9372,7 @@ maten´manĝ´ déjeuner | breakfast | frühstücken | завтракать | ś
 tag´manĝ´ dîner | dine | zu Mittag essen | обдать | obiadować.
 
 
-vesper´manĝśouper | sup | zu Abend essen | уж�gнать | jeść kolacyę,
+vesper´manĝśouper | sup | zu Abend essen | ужинать | jeść kolacyę,
 
 wieczerrzać.
 
@@ -9386,7 +9386,7 @@ mank´ manquer | want | fehlen | недостовать | brakować.
 
 manovr´ manœuvrer | work a ship, take measures | manövriren |
 
-маневр�gровать | manewrować.
+маневрировать | manewrować.
 
 mantel´ manteau | mantle | Mantel | плащъ | plaszcz.
 
@@ -9398,9 +9398,9 @@ marĉand´ marchander | bargain, trade | dingen, feilschen | торговать�
 
 targować się.
 
-marcipan´ massepain | marchpane | Marzipan | марц�gпанъ | marcepan.
+marcipan´ massepain | marchpane | Marzipan | марципанъ | marcepan.
 
-mard´ mardi | Tuesday | Dienstag | вторн�gкъ | wterek.
+mard´ mardi | Tuesday | Dienstag | вторникъ | wterek.
 
 mark´ marque | mark | Marke, Briefmarke | марка | marka.
 
@@ -9412,7 +9412,7 @@ marmor´ marbre | marble | Marmor | мраморъ | marmur.
 
 maroken´ marroquin | marroquin | Saffian | сафьянъ | safian.
 
-marŝ´ marcher | march, walk | marschiren | марш�gровать | marzerować.
+marŝ´ marcher | march, walk | marschiren | маршировать | marzerować.
 
 marŝal´ maréchal | marshal | Marschall | маршалъ | marszałek.
 
@@ -9425,9 +9425,9 @@ mas´ masse | mass | Masse | масса | massa.
 
 maŝńœud coulant, maille | mesh | Schlinge, Masche | петля | pętlica.
 
-maŝin´ machine | machine | Maschine | маш�gна | maszyna.
+maŝin´ machine | machine | Maschine | машина | maszyna.
 
-masiv´ massif | massive | massiv | масс�gвный | masywny.
+masiv´ massif | massive | massiv | массивный | masywny.
 
 mask´ masque | mask | Maske | маска | maska.
 
@@ -9437,13 +9437,13 @@ mason´ maçonner | build with stone | mauern | класть стны (каме�
 
 mast´ mât | mast | Mast, Mastbaum | мачта | maszt.
 
-mastik´ mastic | mastick | Mastik | маст�gка | mastyka.
+mastik´ mastic | mastick | Mastik | мастика | mastyka.
 
-mastr´ hôte, maître de maison | master | Wirth | хозя�gнь | gospodarz.
+mastr´ hôte, maître de maison | master | Wirth | хозяинь | gospodarz.
 
 mastrúm´ faire le ménage | keep house, husband | wirthschaften |
 
-хозяйн�gчать | gospodarzyć.
+хозяйничать | gospodarzyć.
 
 matńatte | mat | Matte | рогожа | rogoźka.
 
@@ -9455,7 +9455,7 @@ matur´ mûr | ripe | reif | зрлый | dojrzały.
 
 mebl´ meuble | furniture | Möbel | мебель | mebel.
 
-meĉ´ mèche | wick | Docht | ф�gт�gль | knot.
+meĉ´ mèche | wick | Docht | фитиль | knot.
 
 meĉáĵámadou | amadou, match | Feuerschwamm | трутъ | hubka.
 
@@ -9467,16 +9467,16 @@ meditŕéfléchir, méditer | reflect, meditate | nachdenken | размышля�
 
 medytować, rozmyślać.
 
-meĥanik´ mécanique | mechanics | Mechanik | механ�gка | mechanika.
+meĥanik´ mécanique | mechanics | Mechanik | механика | mechanika.
 
-mejl´ mille (mesure itinéraire) | mile | Meile | м�gля | mila.
+mejl´ mille (mesure itinéraire) | mile | Meile | миля | mila.
 
 
 mel´ blaireau | badger | Dachs | барсукъ | borsuk.
 
-meleagr´ dindon | turkey | Truthahn | �gндюкъ | indyk.
+meleagr´ dindon | turkey | Truthahn | индюкъ | indyk.
 
-melk´ traire | milk (vb.) | melken | до�gть | doić.
+melk´ traire | milk (vb.) | melken | доить | doić.
 
 melon´ melon | melon | Melone | дыня | melon.
 
@@ -9490,7 +9490,7 @@ membran´ membrane | membrane | Häutchen, Membrane | перепонка |
 
 błona, błonka.
 
-memorśe souvenir, se rappeler | memory | sich erinnern, im Gedachtniss behalten | помн�gть | pamiętać.
+memorśe souvenir, se rappeler | memory | sich erinnern, im Gedachtniss behalten | помнить | pamiętać.
 
 memśtaríndépendant
 
@@ -9514,7 +9514,7 @@ ment´ menthe | mint | Münze (Botan.) | мята | mięta.
 
 menton´ menton | chin | Kinn | подбородокъ | podbródek.
 
-merit´ mériter | merit | verdienen | заслыж�gвать | zasługiwać.
+merit´ mériter | merit | verdienen | заслыживать | zasługiwać.
 
 meriz´ merise | bird-cherry | Vogelkirsche | черешня | czereśnia.
 
@@ -9531,7 +9531,7 @@ met´ mettre, placer, poser | put, place | hinthun; kann durch verschiedene
 
 Zeitwörter übersetzt werden | дть; можетъ быть переведено
 
-разл�gчным�g глаголам�g | podziać; moźe być oddane za pomocą
+различными глаголами | podziać; moźe być oddane za pomocą
 
 rozmaitych czasowników.
 
@@ -9541,17 +9541,17 @@ meti´ métier | handicraft | Handwerk | ремесло | rzemiosło.
 
 mev´ mouette | sea-gull | Möwe | чайка | czajka.
 
-mez´ milieu | middle | Mitte | сред�gна | środek.
+mez´ milieu | middle | Mitte | средина | środek.
 
 tag´mez´ midi | mid-day | Mittag | полдень | poludnie.
 
-mezóńombrńombre moyen | average | durchschnittlich | средн�gмъ
+mezóńombrńombre moyen | average | durchschnittlich | среднимъ
 
-ч�gсломъ | przecięciowo.
+числомъ | przecięciowo.
 
-mezur´ mesurer | measure | messen | мр�gть | mierzyć.
+mezur´ mesurer | measure | messen | мрить | mierzyć.
 
-al´mezuréssayer, ajuster | adapt | anpassen | пр�gмр�gвать | przymierzać.
+al´mezuréssayer, ajuster | adapt | anpassen | примривать | przymierzać.
 
 mi je, moi | I | ich | я | ja.
 
@@ -9559,15 +9559,15 @@ miá mon, ma | my, mine | mein | мой | mój.
 
 miel´ miel | honey | Honig | медъ | miód.
 
-mien´ mine, air | mien, air | Miene | м�gна (выраженіе л�gца) | mina.
+mien´ mine, air | mien, air | Miene | мина (выраженіе лица) | mina.
 
-migdalámande | almond | Mandel | м�gндаль | migdal.
+migdalámande | almond | Mandel | миндаль | migdal.
 
 migr´ voyager, courir le monde | migrate | wandern | странствовать |
 
 wędrować.
 
-miks´ mêler | mix | mischen | смш�gвать | mieszać.
+miks´ mêler | mix | mischen | смшивать | mieszać.
 
 mil´ mille (nombre) | thousand | tausend | тысяча | tysiąc.
 
@@ -9577,36 +9577,36 @@ milit´ guerroyer | fight | Krieg führen | воевать | wojować.
 
 al´militćonquérir | conquer | erobern | завоевывать | zawojować.
 
-min´ mine, minière | mine | Mine | м�gна (пороховая) | mina.
+min´ mine, minière | mine | Mine | мина (пороховая) | mina.
 
 
-minac´ menacer | menace, threat | drohen | гроз�gть | grozić.
+minac´ menacer | menace, threat | drohen | грозить | grozić.
 
-minut´ minute | minute | Minute | м�gнута | minuta.
+minut´ minute | minute | Minute | минута | minuta.
 
 miogalŕat musqué | musk-rat | Bisamspitzmaus | выхухоль |
 
 piźmoszczur.
 
-miop´ myope | short-sight | kurzsichtig | бл�gзорукій | krótkowzroczny.
+miop´ myope | short-sight | kurzsichtig | близорукій | krótkowzroczny.
 
 miozot´ myosotis | forget-me-not | Vergissmeinnicht | незабудка |
 
 niezapominajka.
 
-mirś’étonner, admirer | wonder | sich wundern | уд�gвляться | dziwić się.
+mirś’étonner, admirer | wonder | sich wundern | удивляться | dziwić się.
 
-mirh´ mirrhe | myrrh | Myrrhe | м�gрра | myrra.
+mirh´ mirrhe | myrrh | Myrrhe | мирра | myrra.
 
-mirt´ myrte | myrtle | Myrthe | м�gрта | myrta.
+mirt´ myrte | myrtle | Myrthe | мирта | myrta.
 
-mirteláirelle, myrtille | bilberry | Heidelbeere | черн�gка | czarna jagoda.
+mirteláirelle, myrtille | bilberry | Heidelbeere | черника | czarna jagoda.
 
-misi´ mission | mission | Mission | м�gссія | misya.
+misi´ mission | mission | Mission | миссія | misya.
 
-mister´ mystère | mystery | Mysterium | та�gнство | misterya.
+mister´ mystère | mystery | Mysterium | таинство | misterya.
 
-misterá mystérieux | mysterious | geheimnissvoll | та�gнственный |
+misterá mystérieux | mysterious | geheimnissvoll | таинственный |
 
 tajemniczy.
 
@@ -9631,7 +9631,7 @@ molánasćanard à duvet | eider-duck | Eiderente | гага | miękopiór.
 
 moment´ moment | moment | Augenblick | мгновеніе | chwila, moment.
 
-monárgent (monnaie) | money | Geld | деньг�g | pieniądze.
+monárgent (monnaie) | money | Geld | деньги | pieniądze.
 
 monaĥ´ moine | monk, friar | Mönch | монахъ | zakonnik.
 
@@ -9643,13 +9643,13 @@ mond´ monde, univers | world | Welt | міръ, свтъ | świat.
 
 monedćhoucas | jack-daw, chough | Dohle | галка | kawka.
 
-monstr´ monstre | monster | Ungeheuer | чудов�gще | potwór, monstrum.
+monstr´ monstre | monster | Ungeheuer | чудовище | potwór, monstrum.
 
 mont´ montagne | mountain | Berg | гора | góra.
 
 montr´ montrer | show | zeigen | показывать | pokazywać.
 
-monument´ monument | monument | Denkmal | памятн�gкъ | pomnik.
+monument´ monument | monument | Denkmal | памятникъ | pomnik.
 
 mops´ mopse | pug-dog | Mops | мопсъ | mops.
 
@@ -9663,13 +9663,13 @@ mordétŕonger | gnaw | nagen | грызть | gryźć.
 
 morgaŭ demain | to-morrow | morgen | завтра | jutro.
 
-mort´ mourir | die | sterben | ум�gрать | umierać.
+mort´ mourir | die | sterben | умирать | umierać.
 
 morter´ mortier | mortar | Mörtel | замазка | zaprawa (wapienna).
 
 morus´ mûre | mulberry | Maulbeere | тутовая ягорда | morwa.
 
-most´ moût | must | Most | в�gноградный морсъ | moszcz.
+most´ moût | must | Most | виноградный морсъ | moszcz.
 
 moŝt´ titre commun; ex. viá reĝá moŝtó votre majesté, viá generalá
 
@@ -9680,19 +9680,19 @@ title; e. g. viá reĝá moŝtó your majesty; viá moŝtó your honor |
 
 allgemeiner Titel; z. B. viá reĝá moŝtó Eure Majestät, viá generalá
 
-moŝtó etc | общій т�gтулъ; напр. viá reĝá moŝtó Ваше
+moŝtó etc | общій титулъ; напр. viá reĝá moŝtó Ваше
 
-Вел�gчество; viá generalá moŝtó �g т. н | Mość.
+Величество; viá generalá moŝtó и т. н | Mość.
 
-mov´ mouvoir | move | bewegen | дв�gгать | ruszać.
+mov´ mouvoir | move | bewegen | двигать | ruszać.
 
 muel´ moudre | mill | mahlen | молоть | mleć.
 
 muf´ manchon | muff | Muff | муфта | mufka.
 
-muĝ´ mugir | rush | brausen, zischen | ш�gпть | burzyć się, wrzeć.
+muĝ´ mugir | rush | brausen, zischen | шипть | burzyć się, wrzeć.
 
-muk´ pituite, glaire | slime | Schleim | сл�gзь | śluz.
+muk´ pituite, glaire | slime | Schleim | слизь | śluz.
 
 mul´ mulet | mule | Maulesel | мулъ | muł.
 
@@ -9716,11 +9716,11 @@ muszkatałowy.
 
 muskol´ muscle | muscle | Muskel | мускулъ | mięsień, muskuł.
 
-muslin´ mousseline | muslin | Nesseltuch | к�gсея | muślin.
+muslin´ mousseline | muslin | Nesseltuch | кисея | muślin.
 
-mustard´ moutarde | mustard | Senf | горч�gца | musztarda.
+mustard´ moutarde | mustard | Senf | горчица | musztarda.
 
-mustel´ martre | marten | Marder | кун�gца | kuna.
+mustel´ martre | marten | Marder | куница | kuna.
 
 mut´ muet | dumb | stumm | нмой | niemy.
 
@@ -9729,7 +9729,7 @@ N
 nmarque l’accusatif ou complément direct et le lieu où l’on va | ending of the objective, also marks direction | bezeichnet den Accusativ, auch
 
 
-die Richtung | означаетъ в�gн�gтельный падежъ, также
+die Richtung | означаетъ винительный падежъ, также
 
 направленіе | oznacza biernik, również kierunek.
 
@@ -9747,19 +9747,19 @@ nankenńankin | nankeen, nankin | Nanking | нанка | nankin.
 
 napćhou-navet | cabbage | Kohlrübe | брюква | brukiew.
 
-narcisńarcisse | daffodil | Narcisse | нарц�gсъ | narcyz.
+narcisńarcisse | daffodil | Narcisse | нарцисъ | narcyz.
 
 naskénfanter, faire naître | bear, produce | gebären | рождать | rodzić.
 
 naskíĝńaître, provenir | be born | entstehen | вознякать | rodzić się.
 
-duńaskít´ jumeau | twin | Zwilling | бл�gзнецъ | bliźnię.
+duńaskít´ jumeau | twin | Zwilling | близнецъ | bliźnię.
 
-naturńature | nature | Natur | пр�gрода | natura.
+naturńature | nature | Natur | природа | natura.
 
 naŭ neuf (9) | nine | neun | девять | dziewięć.
 
-naŭz´ dégoûter | nauseate | Uebelkeit erregen | тошн�gть | mdlić.
+naŭz´ dégoûter | nauseate | Uebelkeit erregen | тошнить | mdlić.
 
 nazńez | nose | Nase | носъ | nos.
 
@@ -9771,7 +9771,7 @@ ne non, ne, ne... pas | no, not | nicht, nein | не, нтъ | nie.
 
 nebul´ brouillard | fog | Nebel | туманъ | mgła.
 
-necesńécessaire | necessary | nöthig, nothwendig | необход�gмій |
+necesńécessaire | necessary | nöthig, nothwendig | необходимій |
 
 niezbędny.
 
@@ -9782,47 +9782,47 @@ necesújńécessaire | sewing-desk | Necessär | несесеръ | neseserka.
 
 neĝńeige | snow | Schnee | цнгъ | śnieg.
 
-negliĝńégligé | negligee | Negligé | негл�gже | negliź.
+negliĝńégligé | negligee | Negligé | неглиже | negliź.
 
 negocáffaire | business | Geschäft | дло, занятіе | interes, zajęcie.
 
-nek — nek ni — ni | neither — nor | weder — noch | н�g — н�g | ani — ani.
+nek — nek ni — ni | neither — nor | weder — noch | ни — ни | ani — ani.
 
-nenia aucun | no kind of | kein | н�gкакой | żaden.
+nenia aucun | no kind of | kein | никакой | żaden.
 
-neniam ne... jamais | never | niemals | н�gкогда | nigdy.
+neniam ne... jamais | never | niemals | никогда | nigdy.
 
-nenie nulle part | nowhere | nirgends | н�gгд | nigdzie.
+nenie nulle part | nowhere | nirgends | нигд | nigdzie.
 
 neniel nullement, en aucune façon | nohow | keineswegs, auf keine Weise |
 
-н�gкакъ | w źaden sposób.
+никакъ | w źaden sposób.
 
-nenies de personne, à personne | no one’s | keinem gehörig | н�gчей |
+nenies de personne, à personne | no one’s | keinem gehörig | ничей |
 
 niczyj.
 
-nenio rien | nothing | nichts | н�gчто | nic.
+nenio rien | nothing | nichts | ничто | nic.
 
-neniu personne | nobody | Niemand | н�gкто | nikt.
+neniu personne | nobody | Niemand | никто | nikt.
 
 nep´ petit-fils | grandson | Enkel | внукъ | wnuk.
 
 nepr´ tout à fait | throughout | durchaus | непремнно | koniecznie.
 
-nestńid | nest | Nest, Lager | гнздо, пр�gтонъ | gniazdo.
+nestńid | nest | Nest, Lager | гнздо, притонъ | gniazdo.
 
-netńet | net | in’s Reine | нач�gсто | na czysto.
+netńet | net | in’s Reine | начисто | na czysto.
 
 malńet´ brouillon | foul copy | Brouillon | начерно | na brudno.
 
-nevńeveu | nephew | Neffe | племянн�gкъ | siostrzeniec, bratanek.
+nevńeveu | nephew | Neffe | племянникъ | siostrzeniec, bratanek.
 
 ni nous | we | wir | мы | my.
 
 niá notre | our | unser | нашъ | nasz.
 
-niĉńiche | niche | Nische | н�gша | nisza.
+niĉńiche | niche | Nische | ниша | nisza.
 
 nigrńoir | black | schwarz | черный | czarny.
 
@@ -9839,9 +9839,9 @@ Heńj´ Hetty | den ersten 1-5 Buchstaben eines weiblichen
 
 Eigennamens beigefügt, verwandelt diesen in ein Liebkosungswort; z.
 
-B. Mari´ — Mańj´;Emili´ — Emińj´ | пр�gставленное къ первымъ 1-5
+B. Mari´ — Mańj´;Emili´ — Emińj´ | приставленное къ первымъ 1-5
 
-буквамъ �gмен�g собтв. женскаго пола, превращаетъ его въ
+буквамъ имени собтв. женскаго пола, превращаетъ его въ
 
 ласкательное; напр. Mari´ — Mańj´;Emili´ — Emińj´ | dodane do
 
@@ -9851,31 +9851,31 @@ takowe w pieszczotliwe; np. Mari´ — Mańj´;Emili´ — Emińj´.
 
 nobelńoble (subst.), gentilhomme | nobleman | Adeliger, Edelmann |
 
-дворян�gнъ | szlachcic.
+дворянинъ | szlachcic.
 
 noblńoble (adj) | noble | edel | благородный | szlachetny.
 
 noktńuit | night | Nacht | ночь | noc.
 
-nomńom | name | Name | �gмя | imię.
+nomńom | name | Name | имя | imię.
 
 nomí nommer, appeler | name, nominate | nennen | называть | nazywać.
 
-nomé c’est-à-dire, savoir | namely, viz | nämlich | �gменно | mianowicie.
+nomé c’est-à-dire, savoir | namely, viz | nämlich | именно | mianowicie.
 
-nombrńombre | number | Zahl | ч�gсло | liczba, ilość.
+nombrńombre | number | Zahl | число | liczba, ilość.
 
-unuńombrśingulier | singular | Einzahl, Singular | ед�gнсвенное ч�gсло |
+unuńombrśingulier | singular | Einzahl, Singular | единсвенное число |
 
 liczba pojedyńcza.
 
-nominativńominatif | nominative | Nominativ | �gмен�gтельный падежъ |
+nominativńominatif | nominative | Nominativ | именительный падежъ |
 
 mianownik.
 
 nordńord | north | Norden | сверъ | północ.
 
-notńoter | note | notiren | зап�gсывать, отмчать | notować.
+notńoter | note | notiren | записывать, отмчать | notować.
 
 notó (muziká) note (de musique) | note (mus.) | Note (Mus.) | нота | nuta.
 
@@ -9886,7 +9886,7 @@ novńouveau | new | neu | новый | nowy.
 
 NovembrŃovembre | November | November | Ноябрь | Listopad.
 
-novicńovice | novice | Noviz | нослушн�gкъ | nowicyusz.
+novicńovice | novice | Noviz | нослушникъ | nowicyusz.
 
 nu! eh bien! | well! | nu! nun! | ну! | no!.
 
@@ -9910,13 +9910,13 @@ nun maintenant | now | jetzt | теперь | teraz, obecnie.
 
 nur seulement, ne... que | only (adv.) | nur | только | tylko.
 
-nutrńourrir | nourish | nähren | п�gтать, корм�gть | karmić.
+nutrńourrir | nourish | nähren | питать, кормить | karmić.
 
 O
 
-omarque le substantif | ending of nouns (substantive) | bezeichnet das Substantiv | означаетъ существ�gтельное | oznacza rzeczownik.
+omarque le substantif | ending of nouns (substantive) | bezeichnet das Substantiv | означаетъ существительное | oznacza rzeczownik.
 
-obeóbéir | obey | gehorchen | пов�gноваться | być posłusznym.
+obeóbéir | obey | gehorchen | повиноваться | być posłusznym.
 
 objektóbjet | object | Gegenstand | предметъ | przedmiot.
 
@@ -9926,7 +9926,7 @@ obl´ marque l’adjectif numéral multiplicatif; ex. du deux — duóbl´ doubl
 
 Vervielfachungszahlwort; z. B. du zwei — duóblźweifach |
 
-означаетъ ч�gсл�gтельное множ�gтельное; напр. du два — duóbl´
+означаетъ числительное множительное; напр. du два — duóbl´
 
 двойной | oznacza liczebnik wieloraki; np. du dwa — duóbl´
 
@@ -9945,17 +9945,17 @@ obstrukcóbstruction | obstruction | Verstopfung | запоръ | obstrukcya, za
 
 odorśentir, avoir une odeur | odour | riechen, duften | пахнуть | pachnąć.
 
-ofendóffenser | offend | beleidigen | об�gжать | obraźać, krzywdzić.
+ofendóffenser | offend | beleidigen | обижать | obraźać, krzywdzić.
 
 oferśacrifier | offer | opfern | жертвовать | ofiarować.
 
 oficóffice, emploi | office | Amt | должность | urząd.
 
-oficíst´ fonctionnaire | officer | Beamter | ч�gновн�gкъ | urzędnik.
+oficíst´ fonctionnaire | officer | Beamter | чиновникъ | urzędnik.
 
 oficéj´ bureau | bureau | Bureau | бюро, канцелярія | biuro, kancelarya.
 
-oficirófficier | officer | Offizier | оф�gцеръ | oficer.
+oficirófficier | officer | Offizier | офицеръ | oficer.
 
 oftśouvent | often | oft | часто | często.
 
@@ -9969,7 +9969,7 @@ okazá accidentel | accidental | zufällig | случайный | przypadkowy.
 
 okcidentóuest | west | West, Westen | западъ | zachód.
 
-oksigenóxygène | oxygen | Sauerstoff | к�gслородъ | tlen.
+oksigenóxygène | oxygen | Sauerstoff | кислородъ | tlen.
 
 oksikokćanneberge | moss-berry | Moosbeere | клюква | źurawina.
 
@@ -9980,23 +9980,23 @@ okzalóseille | sorrel | Ampfer | щавель | szczaw.
 okul´ œil | eye | Auge | глазъ | oko.
 
 
-okul´harćils | eye-lash | Wimper | рсн�gца | rzęsa.
+okul´harćils | eye-lash | Wimper | рсница | rzęsa.
 
-okul´vitrĺunettes | spectacles | Brille | очк�g | okulary.
+okul´vitrĺunettes | spectacles | Brille | очки | okulary.
 
-okupóccuper | occupy | einnehmen, beschäftigen | зан�gмать | zajmować.
+okupóccuper | occupy | einnehmen, beschäftigen | занимать | zajmować.
 
 ol que (dans une comparaison) | than | als | чмъ | niź.
 
 ole´ huile | oil | Oel | масло (деревянное) | olej.
 
-olivólive | olive | Olive | масл�gна | oliwa.
+olivólive | olive | Olive | маслина | oliwa.
 
 omar´ homard | lobster | Hummer | морской ракъ | homar.
 
 ombrómbre | shadow | Schatten | тнь | cień.
 
-ombrel´ parapluie, ombrelle | umbrella | Schirm | зонт�gкъ | parasol.
+ombrel´ parapluie, ombrelle | umbrella | Schirm | зонтикъ | parasol.
 
 on´ marque les nombres fractionnaires; ex. kvar quatre — kvarónĺe
 
@@ -10004,7 +10004,7 @@ quart | marks fractions; e. g. kvar four — kvaróná fourth, quarter |
 
 Bruchzahlwort; z. B. kvar vier — kvarón´ Viertel | означаетъ
 
-ч�gсл�gтельное дробное; напр. kvar четыре — kvarón´ четверть |
+числительное дробное; напр. kvar четыре — kvarón´ четверть |
 
 oznacza liczebnik ułamkowy; np. kvar cztery — kvarónćzwarta
 
@@ -10012,15 +10012,15 @@ część, ćwierć.
 
 ondónde, vague | wave | Welle | волна | fala.
 
-oni on | one, people, they | man | безл�gчное мсто�gменіе множ. ч�gсла |
+oni on | one, people, they | man | безличное мстоименіе множ. числа |
 
 zaimek nieosobisty liczby mnogiej.
 
 onklóncle | uncle | Onkel | дядя | wuj, stryj.
 
-ont´ marque le participe futur d’un verbe actif | ending of fut. part. act. in verbs | bezeichnet das Participium fut. act | означаетъ пр�gчастіе
+ont´ marque le participe futur d’un verbe actif | ending of fut. part. act. in verbs | bezeichnet das Participium fut. act | означаетъ причастіе
 
-будущаго времен�g дйств�gтельнаго залога | oznacza imiesłów
+будущаго времени дйствительнаго залога | oznacza imiesłów
 
 czynny czasu przyszłego.
 
@@ -10030,7 +10030,7 @@ marks collective numerals; e. g. tri three — trióp´ three together |
 
 Sammelzahlwort; z. B. du zwei — duópśelbander, zwei zusammen |
 
-означаетъ ч�gсл�gтельное соб�gрательное; напр. du два — duóp´
+означаетъ числительное собирательное; напр. du два — duóp´
 
 вдвоемъ | oznacza liczebnik zbiorowy; np. du dwa — duóp´ we
 
@@ -10039,7 +10039,7 @@ dwoje.
 opalópale | opal | Opal | опалъ | opal.
 
 
-opini´ penser, croire | mean | meinen | �gмть мнніе | sądzić, opiniować.
+opini´ penser, croire | mean | meinen | имть мнніе | sądzić, opiniować.
 
 oportunćommode, ce qui est à propos | opportune, suitable | bequem |
 
@@ -10049,7 +10049,7 @@ orór (métal) | gold | Gold | золото | złoto.
 
 orakolóracle | oracle | Orakel | оракулъ | wyrocznia.
 
-oranĝórange | orange | Apfelsine | апельс�gнъ | pomarańcza.
+oranĝórange | orange | Apfelsine | апельсинъ | pomarańcza.
 
 ordórdre (arrangement) | order, arrange | Ordnung | порядокъ |
 
@@ -10059,13 +10059,13 @@ ordenórdre | order | Orden | орденъ | order.
 
 ordinarórdinaire | ordinary | gewöhnlich | обыкновенный | zwyczajny.
 
-ordonórdonner | order, command | befehlen | пр�gказывать |
+ordonórdonner | order, command | befehlen | приказывать |
 
 rozkazywać.
 
 orelóreille | ear | Ohr | ухо | ucho.
 
-orfórphelin | orphan | Waise | с�gрота | sierota.
+orfórphelin | orphan | Waise | сирота | sierota.
 
 orgenórgue | organ | Orgel | органъ | organ.
 
@@ -10081,18 +10081,18 @@ osced´ bâiller | yawn | gähnen | звать | ziewać.
 
 ostós | bone | Knochen | кость | kość.
 
-ostr´ huître | oyster | Auster | устр�gца | ostryga.
+ostr´ huître | oyster | Auster | устрица | ostryga.
 
-ot´ marque le participe futur d’un verbe passif | ending of fut. part. pass. in verbs | bezeichnet das Participium fut. pass | означаетъ пр�gчастіе
+ot´ marque le participe futur d’un verbe passif | ending of fut. part. pass. in verbs | bezeichnet das Participium fut. pass | означаетъ причастіе
 
-будущаго времен�g страдательнаго залога | oznacza imiesłów
+будущаго времени страдательнаго залога | oznacza imiesłów
 
 bierny czasu przyszłego.
 
 
 ov´ œuf | egg | Ei | яйцо | jajko.
 
-ovújóvaire | ovary | Eierstock | я�gчн�gкъ | jajnik.
+ovújóvaire | ovary | Eierstock | яичникъ | jajnik.
 
 ov´blank´ blanc d’œuf, aubin | white of an egg | Eiweiss | блокъ | białko.
 
@@ -10100,7 +10100,7 @@ ovalóvale | oval | oval | овальный | owalny.
 
 P
 
-pac´ paix | peace | Friede | м�gръ | pokój, spokój.
+pac´ paix | peace | Friede | миръ | pokój, spokój.
 
 pacienc´ patience | patience | Geduld | терпніе | cierpliwość.
 
@@ -10110,11 +10110,11 @@ pafíl´ fusil | gun | Flinte | ружье | strzelać.
 
 pafílégćanon | cannon | Kanone | пушка | armata.
 
-pag´ payer | pay | zahlen | плат�gть | płacić.
+pag´ payer | pay | zahlen | платить | płacić.
 
-de´pagímpôt | duty | Steuer, Abgabe, Zoll | подать, пошл�gна | podatek.
+de´pagímpôt | duty | Steuer, Abgabe, Zoll | подать, пошлина | podatek.
 
-paĝ´ page (d’un livre) | page | Seite (Buch-) | стран�gца | stronica.
+paĝ´ page (d’un livre) | page | Seite (Buch-) | страница | stronica.
 
 paĝi´ page | page | Page | пажъ | paź.
 
@@ -10130,9 +10130,9 @@ palac´ palais | palace | Schloss (Gebäude) | дворецъ | pałac.
 
 palat´ palais (de la bouche) | palate | Gaumen | нбо | podniebienie.
 
-paletr´ palette | palette | Palette | пал�gтра | paleta.
+paletr´ palette | palette | Palette | палитра | paleta.
 
-palis´ pieu, échalas, palissade | pale, stake | Pfahl | тыч�gна, колъ | pal.
+palis´ pieu, échalas, palissade | pale, stake | Pfahl | тычина, колъ | pal.
 
 palm´ palmier | palm | Palme | пальма | palma.
 
@@ -10145,13 +10145,13 @@ palpebrúmćligner, clignoter | twinkle | blinzeln | моргать | mrugać.
 
 pan´ pain | bread | Brot | хлбъ | chleb.
 
-pantalon´ pantalon | pantaloon, trowsers | Hosen | брюк�g | spodnie.
+pantalon´ pantalon | pantaloon, trowsers | Hosen | брюки | spodnie.
 
 panter´ panthère | panther | Panther | пантера | pantera.
 
 pantofl´ pantoufle | pantofle | Pantoffel | туфель | pantofel.
 
-pap´ pape | pope | Papst | папа (Р�gмскій) | papieź.
+pap´ pape | pope | Papst | папа (Римскій) | papieź.
 
 papag´ perroquet | parrot | Papagei | попугай | papuga.
 
@@ -10163,21 +10163,21 @@ papili´ papillon | butterfly | Schmetterling | бабочка | motyl.
 
 par´ paire | pair | Paar | пара | para.
 
-parad´ faire parade | make parade | prangen | парад�gровать | paradować.
+parad´ faire parade | make parade | prangen | парадировать | paradować.
 
 paradiz´ paradis | paradise | Paradies | рай | raj.
 
-paraliz´ paralyser | paralyse | paralysiren | парал�gзовать | paralizować.
+paraliz´ paralyser | paralyse | paralysiren | парализовать | paralizować.
 
-parazit´ parasite | parasite | Schmarotzer | параз�gтъ | pasorzyt.
+parazit´ parasite | parasite | Schmarotzer | паразитъ | pasorzyt.
 
 pardon´ pardonner | forgive | verzeihen | прощать | przebaczać.
 
-parenc´ parent | relation | Verwandter | родственн�gкъ | krewny.
+parenc´ parent | relation | Verwandter | родственникъ | krewny.
 
 parentez´ parenthèse | parenthesis | Parenthese | скобка | nawias.
 
-parfum´ parfum | parfume | Parfüm | дух�g | perfuma.
+parfum´ parfum | parfume | Parfüm | духи | perfuma.
 
 parget´ parquet | pit | Parquet | паркетъ | posadzka.
 
@@ -10188,15 +10188,15 @@ parker´ par cœur (de mémoire) | by heart, thoroughly | auswendig |
 
 напзусть | na pamięć.
 
-paroĥćure, paroisse | parish | Pfarre | пр�gходъ (церковный) | parafia.
+paroĥćure, paroisse | parish | Pfarre | приходъ (церковный) | parafia.
 
-parol´ parler | speak | sprechen | говор�gть | mówić.
+parol´ parler | speak | sprechen | говорить | mówić.
 
 inter´paroléntretien | discourse | Gespräch, Unterhaltung | бесда |
 
 rozmowa.
 
-el´parol´ prononcer | pronounce | aussprechen | про�gзнос�gть | wymówić.
+el´parol´ prononcer | pronounce | aussprechen | произносить | wymówić.
 
 part´ partie, part | part | Theil | часть | część.
 
@@ -10208,19 +10208,19 @@ parter´ parterre | ground-floor | Parterre | партеръ | parter.
 
 parti´ parti | party | Partei, Partie | партія | partya.
 
-partiá partial | partial | parteiisch | пр�gстрастный | stronny, stronniczy.
+partiá partial | partial | parteiisch | пристрастный | stronny, stronniczy.
 
-particip´ participe | participle | Participium | пр�gчастіе | imlesłów.
+particip´ participe | participle | Participium | причастіе | imlesłów.
 
-paru´ mésange | muskin | Meise | с�gн�gца | sikora.
+paru´ mésange | muskin | Meise | синица | sikora.
 
-pas´ passer | pass | vergehen | проход�gть | przechodzić.
+pas´ passer | pass | vergehen | проходить | przechodzić.
 
 paŝ´ faire des pas, enjamber | stride, step | schreiten | шагать | kroczyć.
 
 pasament´ passement | lace | Borte, Tresse | позументъ | galon, ślaczek.
 
-pasamentíst´ passementiér | lace-maker | Posamentirer | позументщ�gкъ
+pasamentíst´ passementiér | lace-maker | Posamentirer | позументщикъ
 
 | szmuklerz.
 
@@ -10228,14 +10228,14 @@ paser´ passereau | sparrow | Sperling | воробей | wróbel.
 
 pasi´ passion | passion | Leidenschaft | страсть | namiętność.
 
-Pask´ Pâques, Pâque | Easter | Ostern | �sасха | Wielkanoc.
+Pask´ Pâques, Pâque | Easter | Ostern | Пасха | Wielkanoc.
 
 pasport´ passe-port | pass-port | Reisepass | паспортъ | paszport.
 
 
 past´ pâte | paste | Teig | тсто | ciasto.
 
-paŝt´ paître | pasture, feed animals | weiden lassen | паст�g | paść.
+paŝt´ paître | pasture, feed animals | weiden lassen | пасти | paść.
 
 pasteĉ´ pâté | pasty | Pastete | пастетъ | pasztet.
 
@@ -10243,7 +10243,7 @@ pastel´ pastille | pastil | Pastille | лепешка | pastylka.
 
 pastinak´ panais | parsnip | Pastinake | пастернакъ | pasternak.
 
-pastr´ prêtre, pasteur | priest, pastor | Priester | жрецъ, священн�gкъ |
+pastr´ prêtre, pasteur | priest, pastor | Priester | жрецъ, священникъ |
 
 kapłan.
 
@@ -10257,7 +10257,7 @@ patrol´ patrouille | patrol | Patrouille | патруль | patrol.
 
 paŭz´ pause | pause | Pause | пауза | pauza.
 
-pav´ paon | peacok | Pfau | павл�gнъ | paw´.
+pav´ paon | peacok | Pfau | павлинъ | paw´.
 
 pavim´ pavé | pavement | Pflaster (Strassen-) | мостовая | bruk.
 
@@ -10271,13 +10271,13 @@ peg´ pic (oiseau) | wood-peck | Specht | дятелъ | dzięcioł.
 
 pejzaĝ´ paysage | landscape | Landschaft | пейзажъ | krajobraz, landszaft.
 
-pek´ pécher | sin | sündigen | грш�gть | grzeszyć.
+pek´ pécher | sin | sündigen | гршить | grzeszyć.
 
-peklśaler | pickle | pökeln | сол�gть | solić, peklować.
+peklśaler | pickle | pökeln | солить | solić, peklować.
 
 pelćhasser, renvoyer | pursue, chase out | jagen, treiben | гнать | gonić.
 
-pelikan´ pélican | pelican | Kropfgans | пел�gканъ | pelikan.
+pelikan´ pélican | pelican | Kropfgans | пеликанъ | pelikan.
 
 
 pelt´ pelisse | fur | Pelz | шуба | koźuch, futro.
@@ -10286,23 +10286,23 @@ pelv´ bassin | basin, pelvis | Becken | тазъ | miednica.
 
 pen´ tâcher, s’efforcer de | endeavour | sich bemühen | стараться | starać się.
 
-pend´ pendre, être suspendu | hang | hängen (v. n.) | в�gсть | wisieć.
+pend´ pendre, être suspendu | hang | hängen (v. n.) | висть | wisieć.
 
-de´pend´ dépendre | hang from | abhängen | зав�gсть | zaleźeć.
+de´pend´ dépendre | hang from | abhängen | зависть | zaleźeć.
 
 el´pendáĵénseigne | ensign | Aushängeschild | вывска | szyld.
 
-pendol´ pendule, perpendicule | perpendicle | Pendel | маятн�gкъ |
+pendol´ pendule, perpendicule | perpendicle | Pendel | маятникъ |
 
 wahadło.
 
-penetr´ pénétrer | penetrate | dringen | прон�gкать | przenikać.
+penetr´ pénétrer | penetrate | dringen | проникать | przenikać.
 
-penik´ pinceau, houppe | paintbrush | Pinsel, Quast | к�gсть | pędzel.
+penik´ pinceau, houppe | paintbrush | Pinsel, Quast | кисть | pędzel.
 
 pens´ penser | think | denken | думать | myśleć.
 
-el´pensínventer | invent | erfinden | �gзобртать | wymyśleć.
+el´pensínventer | invent | erfinden | изобртать | wymyśleć.
 
 pri´pensćonsidérer | consider | überlegen, nachdenken | обдумывать |
 
@@ -10310,7 +10310,7 @@ obmyśleć.
 
 pensi´ pension | pension | Pension | пенсія, пенсіонъ | emerytura.
 
-pentśe repentir | repent | bereuen, Busse thun | раска�gваться | źałować, pokutować.
+pentśe repentir | repent | bereuen, Busse thun | раскаиваться | źałować, pokutować.
 
 Pentekost´
 
@@ -10328,11 +10328,11 @@ Pfingsten
 
 |
 
-�sят�gдесятн�gца | Zielone świątki.
+Пятидесятница | Zielone świątki.
 
-pentr´ peindre | paint | malen | р�gсовать | rysować, malować.
+pentr´ peindre | paint | malen | рисовать | rysować, malować.
 
-pep´ gazouiller | warble, purl | pipen | ч�gр�gкать | piszczeć.
+pep´ gazouiller | warble, purl | pipen | чирикать | piszczeć.
 
 per par, au moyen, à l’aide de | through, by means of | mittelst,
 
@@ -10340,7 +10340,7 @@ vermittelst, durch | посредствомъ | pwzez, za pomocą.
 
 perá médiat | mediate | mittelbar | посредственный | pośredni.
 
-perí moyenner | mediate, interpose | vermitteln | посредн�gчать |
+perí moyenner | mediate, interpose | vermitteln | посредничать |
 
 
 pośredniczyć.
@@ -10351,21 +10351,21 @@ perd´ perdre | lose | verlieren | терять | gubić.
 
 perdrik´ perdrix | partridge | Rebhuhn, Feldhuhn | куропатка | kuropatwa.
 
-pere´ périr, se perdre | perish | umkommen | пог�gбать | ginąć.
+pere´ périr, se perdre | perish | umkommen | погибать | ginąć.
 
-pereígŕuiner, tuer | murder | umbringen | губ�gть | gubić.
+pereígŕuiner, tuer | murder | umbringen | губить | gubić.
 
 perfekt´ parfait | perfect | vollkommen | совершенный | zupełny,
 
 doskonały.
 
-perfid´ trahir | betray | verrathen | �gзмнять, предавать | zdradzić.
+perfid´ trahir | betray | verrathen | измнять, предавать | zdradzić.
 
-perfidá perfide | perfidious | verrätherisch | �gзмнн�gческій | zdradziecki.
+perfidá perfide | perfidious | verrätherisch | измнническій | zdradziecki.
 
 pergamen´ parchemin | parchment | Pergament | пергаментъ | pergamin.
 
-peritone´ péritoine | peritoneum | Darmfell | брюш�gна | otrzewna, błona brzuszna.
+peritone´ péritoine | peritoneum | Darmfell | брюшина | otrzewna, błona brzuszna.
 
 perk´ perche | perch | Barsch, Bars | окунь | okuń.
 
@@ -10387,16 +10387,16 @@ persekut´ poursuivre, persécuter | persecute | verfolgen | преслдова�
 
 prześladować.
 
-persik´ pêche (fruit) | peach | Pfirsiche | перс�gкъ | brzoskwinia.
+persik´ pêche (fruit) | peach | Pfirsiche | персикъ | brzoskwinia.
 
-persist´ persévérer | persist | beharren | наста�gвать | nalegać.
+persist´ persévérer | persist | beharren | настаивать | nalegać.
 
 
-person´ personne (la) | person | Person | особа, л�gцо | osoba, persona.
+person´ personne (la) | person | Person | особа, лицо | osoba, persona.
 
-personá personnel | personal | persönlich | л�gчный | osobisty.
+personá personnel | personal | persönlich | личный | osobisty.
 
-pes´ peser (prendre le poids) | weigh (vb. act.) | wägen | взвш�gвать |
+pes´ peser (prendre le poids) | weigh (vb. act.) | wägen | взвшивать |
 
 ważyć (kogo, co).
 
@@ -10404,27 +10404,27 @@ pesíl´ balance | balance, pair of scales | Wage | всы | waga.
 
 pest´ peste (la) | plague | Pest | чума | zaraza.
 
-pet´ prier (quelqu’un) | request, beg | bitten | прос�gть | prosić.
+pet´ prier (quelqu’un) | request, beg | bitten | просить | prosić.
 
 petol´ faire le polisson, faire des espiègleries | be petulant, be arch |
 
-mutthwillig sein | шал�gть | dokazywać, swawolić.
+mutthwillig sein | шалить | dokazywać, swawolić.
 
 petrol´ petrole | coal-oil, kerosene | Erdöl, Petroleum | нефть | nafta.
 
-petromizĺamproie | lamprey | Neunauge | м�gнога | minoga.
+petromizĺamproie | lamprey | Neunauge | минога | minoga.
 
 petrosel´ persil | parsley | Petersilie | петрушка | pietruszka.
 
-pez´ peser (avoir del poids) | weigh (vb. neut.) | wiegen | вс�gть (�gмть
+pez´ peser (avoir del poids) | weigh (vb. neut.) | wiegen | всить (имть
 
 всъ) | ważyć (mieć wagę).
 
-pezíl´ poids | weight | Gewicht (zum Wägen) | г�gря | cięźarek, waźka.
+pezíl´ poids | weight | Gewicht (zum Wägen) | гиря | cięźarek, waźka.
 
-pi´ pieux | pious | fromm | благочест�gвый, набожный | poboźny.
+pi´ pieux | pious | fromm | благочестивый, набожный | poboźny.
 
-piceśapin | fir-tree | Edeltanne | п�gхта | jodła.
+piceśapin | fir-tree | Edeltanne | пихта | jodła.
 
 pied´ pied | foot | Fuss, Bein | нога | noga.
 
@@ -10436,26 +10436,26 @@ postument.
 
 pig´ pie (la) | magpie | Elster | сорока | sroka.
 
-pik´ piquer; Pique | prick, sting; spade | stechen; Pik (in Karten) | колоть; п�gка | kłuć; pik.
+pik´ piquer; Pique | prick, sting; spade | stechen; Pik (in Karten) | колоть; пика | kłuć; pik.
 
 pikíláignillon, écharde | sting, thorn | Stachel | жало | źądło.
 
 
-piked´ piquet | picket | Piquet | п�gкетъ | pikieta.
+piked´ piquet | picket | Piquet | пикетъ | pikieta.
 
-pilk´ balle (à jouer) | ball (to play with) | Ball (Spiel-) | мяч�gкъ | piłka.
+pilk´ balle (à jouer) | ball (to play with) | Ball (Spiel-) | мячикъ | piłka.
 
-pilol´ pilule | pill | Pille | п�gлюля | pigułka.
+pilol´ pilule | pill | Pille | пилюля | pigułka.
 
 pilot´ pilote-côtier | pilot, loadsmann | Lootsmann | лоцмахъ | locman.
 
 pin´ pin | pine-tree | Fichte | сосна | sosna.
 
-pinĉ´ pincer | pinch | kneifen | щ�gпать | szczypać.
+pinĉ´ pincer | pinch | kneifen | щипать | szczypać.
 
 pingl´ épingle | pin | Stecknadel, Tangel | булавка, хвоя | szpilka.
 
-pini´ pignon | pine-tree | Pinie | с�gб�gрскій кедръ | pinela.
+pini´ pignon | pine-tree | Pinie | сибирскій кедръ | pinela.
 
 pint´ pointe, bout | point, tip, peak | Spitze | остріе, носокъ | wierzchołek, szczyt.
 
@@ -10465,30 +10465,30 @@ pip´ pipe | pipe (tobacco) | Pfeife (Tabaks-) | трубка | fajka, lulka.
 
 pipr´ poivre | pepper | Pfeffer | перецъ | pieprz.
 
-pips´ pépie | pip | Pips (Krankheit der Vögel)) | т�gпунъ | pypeĆ.
+pips´ pépie | pip | Pips (Krankheit der Vögel)) | типунъ | pypeĆ.
 
 pir´ poire | pear | Birne | труша | gruszka.
 
 pirit´ gravier, pyrite | gravel, pyrites | Kies | колчеданъ | źwir.
 
-pirol´ bouvreuil | bullfinch | Dompfaff | сн�gг�gрь | gil.
+pirol´ bouvreuil | bullfinch | Dompfaff | снигирь | gil.
 
-piroz´ fer-chaud | heartburn | Sodbrennen | �gзжога | zgaga.
+piroz´ fer-chaud | heartburn | Sodbrennen | изжога | zgaga.
 
 pist´ piler, broyer | pound, bruise | kleinstossen | толочь | tłuc.
 
 piŝt´ piston | piston, sucker | Kolben | поршень | kolba.
 
-pistak´ pistache | pistachio-nut | Pistacie | ф�gсташка | pistacya.
+pistak´ pistache | pistachio-nut | Pistacie | фисташка | pistacya.
 
-pistol´ pistolet | pistol | Pistole | п�gстолетъ | pistolet.
+pistol´ pistolet | pistol | Pistole | пистолетъ | pistolet.
 
 piz´ pois | pea | Erbse | горохъ | groch.
 
 
 plac´ place (publique) | public square | Platz | площадь | plac.
 
-plaĉ´ plaire | please | gefallen | нрав�gться | podobać się.
+plaĉ´ plaire | please | gefallen | нравиться | podobać się.
 
 plad´ plat (un) | plate | Schüssel | блюдо | półmisek.
 
@@ -10510,13 +10510,13 @@ plastrémplâtre | plaster | Pflaster (medic.) | пластырь | plaster.
 
 plat´ plat, plate | flat, plain | flach | плоскій | płaski.
 
-platen´ platine | platina | Platina | плат�gна | platyna.
+platen´ platine | platina | Platina | платина | platyna.
 
 plaŭd´ battre, claquer | splash, clap | plätschern, klatschen | плескать |
 
 klaskać.
 
-plej le plus | most | am meisten | на�gболе | najwięcej.
+plej le plus | most | am meisten | наиболе | najwięcej.
 
 plekt´ tresser | weave, plait | flechten | плесть | pleść.
 
@@ -10524,7 +10524,7 @@ plen´ plein | full | voll | полный | pełny.
 
 plenáĝ´ majeur | of full age | mündig | совершеннолтній | pełnoletni.
 
-plenúmáccomplir | accomplish | erfüllen | �gсполнять | spełniać.
+plenúmáccomplir | accomplish | erfüllen | исполнять | spełniać.
 
 plend´ plaindre, se plaindre | complain | klagen | жаловаться | skarźyć się.
 
@@ -10539,7 +10539,7 @@ plik´ plique | plica | Weichselzopf | колтунъ | kołtun.
 
 plor´ pleurer | mourn, weep | weinen | плакать | płakać.
 
-plot´ gardon | roach | Plötze | плотва, плот�gца | płotka.
+plot´ gardon | roach | Plötze | плотва, плотица | płotka.
 
 plu de plus | farther, further | weiter, ferner | дальше | dalej.
 
@@ -10547,13 +10547,13 @@ plugĺabourer | plough | pflügen | пахать | orać.
 
 plum´ plume | pen | Feder | перо | pióro.
 
-plumb´ plomb | lead (metall) | Blei | св�gнецъ | ołów.
+plumb´ plomb | lead (metall) | Blei | свинецъ | ołów.
 
 pluŝ´ peluche | plush | Plüsch | плюшъ | plusz.
 
 pluv´ pluie | rain | Regen | дождь | deszcz.
 
-po numéral distributif qui a le sens de: par, au taux de, sur le pied de | by (with numbers) | (bei Zahlwörtern) zu | по (пр�g ч�gсл�gтельныхъ) |
+po numéral distributif qui a le sens de: par, au taux de, sur le pied de | by (with numbers) | (bei Zahlwörtern) zu | по (при числительныхъ) |
 
 po (przy liczebnikach).
 
@@ -10561,11 +10561,11 @@ poent´ point | stitch, point | Point | очко | oczko.
 
 pokal´ bocal, gobelet | cup, goblet | Becher | бокалъ | puhar, kielich.
 
-polic´ police | police | Polizei | пол�gція | policya.
+polic´ police | police | Polizei | полиція | policya.
 
 poligon´ blé noir, sarrasin | buckwheat | Buchweizen | греча | gryka.
 
-polur´ poli | polish, politure | Glanz, Politur | пол�gтура, лоскъ | politura.
+polur´ poli | polish, politure | Glanz, Politur | политура, лоскъ | politura.
 
 polus´ pôle | pole | Pol | полюсъ | biegun.
 
@@ -10575,7 +10575,7 @@ pom´ pomme | apple | Apfel | яблоко | jabłko.
 
 ter´pom´ pomme de terre | potatoe | Kartoffel | картофель | kartofel.
 
-ponard´ poignard | dagger, poniard | Dolch | к�gнжалъ | kindżał.
+ponard´ poignard | dagger, poniard | Dolch | кинжалъ | kindżał.
 
 ponardég´ épieu, pique | spear, lance | Pike, Spiess | копье | pika.
 
@@ -10598,15 +10598,15 @@ pord´ porte | door | Thür | дверь | drzwi.
 
 pordég´ porte cochère | gate | Thor | ворота | brama.
 
-porfir´ porphyre | porphyry | Porphyr | порф�gръ | porfir.
+porfir´ porphyre | porphyry | Porphyr | порфиръ | porfir.
 
-porkćochon | hog | Schwein | св�gнья | świnia.
+porkćochon | hog | Schwein | свинья | świnia.
 
-port´ porter | pack, carry | tragen | нос�gть | nosić.
+port´ porter | pack, carry | tragen | носить | nosić.
 
-al´portápporter | bring | bringen | пр�gнос�gть | przynosić.
+al´portápporter | bring | bringen | приносить | przynosić.
 
-el´portśupporter | bear, support | ertragen | вынос�gть | znosić.
+el´portśupporter | bear, support | ertragen | выносить | znosić.
 
 porter´ double bière | porter | Porter | портеръ | porter.
 
@@ -10641,7 +10641,7 @@ pov´ pouvoir | be able, can | können | мочь | módz.
 
 pra´ primitiv, bis- | primordial, great- | ur- | пра- | pra-.
 
-praktik´ pratique | practic | Praxis | практ�gка | praktyka.
+praktik´ pratique | practic | Praxis | практика | praktyka.
 
 pram´ prame | prame | Prahm | паромъ | prom.
 
@@ -10649,7 +10649,7 @@ prav´ qui a raison, qui est dans le vrai | right (to be in the right) | Recht h
 
 precip´ principalement, surtout | particularly | besonder, vorzüglich |
 
-пре�gмущественно | szczególnie, przedewszystkiem.
+преимущественно | szczególnie, przedewszystkiem.
 
 preciz´ précis, juste | precise | genau, eben | точный | dokładny, ścisły.
 
@@ -10659,11 +10659,11 @@ kazanie).
 
 predikatáttribut | attribute | Prädikat | сказуемое | orzeczenie.
 
-prefer´ préférer | prefer | vorziehen | предпоч�gтать | przekładać.
+prefer´ préférer | prefer | vorziehen | предпочитать | przekładać.
 
-preĝ´ prier (Dieu) | pray | beten | мол�gться | modlić się.
+preĝ´ prier (Dieu) | pray | beten | молиться | modlić się.
 
-prem´ presser, comprimer | press | drücken, pressen | дав�gть | cisnąć, uciskać.
+prem´ presser, comprimer | press | drücken, pressen | давить | cisnąć, uciskać.
 
 premi´ prime | premium, prize | Prämie | премія | premia.
 
@@ -10673,10 +10673,10 @@ prenó levée | trick | Stich (kartensp.) | взятка (въ картахъ) |
 
 wziątka.
 
-preníl´ tenailles | tongs | Zange | щ�gпцы | szczypce.
+preníl´ tenailles | tongs | Zange | щипцы | szczypce.
 
 
-prepar´ préparer | prepare | bereiten, zubereiten | готов�gть |
+prepar´ préparer | prepare | bereiten, zubereiten | готовить |
 
 przygotowywać.
 
@@ -10686,7 +10686,7 @@ przyimek.
 
 presímprimer | print (vb.) | drucken, prägen | печатать | drukować.
 
-preskaŭ presque | almost | fast, beinahe | почт�g | prawie.
+preskaŭ presque | almost | fast, beinahe | почти | prawie.
 
 pret´ prêt, disposé | ready | fertig | готовый | gotowy.
 
@@ -10696,7 +10696,7 @@ pretend´ prétendre | pretend | Anspruch machen | претендовать |
 
 pretendować, rościć prawa do czego.
 
-preter outre | beside, along | vorbei | м�gмо | mimo.
+preter outre | beside, along | vorbei | мимо | mimo.
 
 prez´ prix | price | Preis | цна | cena.
 
@@ -10704,7 +10704,7 @@ prezent´ présenter | present (vb.) | vorstellen | представлять |
 
 przedstawiać.
 
-re´prezentŕeprésenter | represent | vertreten | быть представ�gтелемъ |
+re´prezentŕeprésenter | represent | vertreten | быть представителемъ |
 
 reprezentować.
 
@@ -10714,17 +10714,17 @@ prezid´ présider | preside | den Vorsitz haben, präsidiren |
 
 pri sur, touchant, de | concerning, about | von, über | о, объ | o.
 
-primol´ primevère | primrose | Schlüsselblume | баранч�gкъ (растеніе) |
+primol´ primevère | primrose | Schlüsselblume | баранчикъ (растеніе) |
 
 pierwiosnek.
 
-princ´ prince, souverain | prince | Fürst, Prinz | пр�gнцъ, князь | książe.
+princ´ prince, souverain | prince | Fürst, Prinz | принцъ, князь | książe.
 
 printemp´ printemps | spring time | Frühling | весна | wiosna.
 
 privat´ privé, particulier | private | privat | частный | prywatny.
 
-privilegi´ privilège | privilege | Vorrecht | пр�gв�gллегія | przywilej.
+privilegi´ privilège | privilege | Vorrecht | привиллегія | przywilej.
 
 
 pro à cause de, pour | for the sake of | um — willen, wegen | раду | dla.
@@ -10735,7 +10735,7 @@ odsetka.
 
 proces´ procès | lawsuit, process | Process | процесъ | proces, sprawa.
 
-produkt´ produite | produce | erzeugen | про�gзвод�gть | produkować.
+produkt´ produite | produce | erzeugen | производить | produkować.
 
 profesi´ profession | profession | Profession, Gewerbe | профессія, занятіе
 
@@ -10743,27 +10743,27 @@ profesi´ profession | profession | Profession, Gewerbe | профессія, з
 
 profet´ prophète | prophet | Prophet | пророкъ | prorok.
 
-profit´ profiter | profit, gain | gewinnen, Nutzen ziehen | �gмть барышъ |
+profit´ profiter | profit, gain | gewinnen, Nutzen ziehen | имть барышъ |
 
 mieć kozyść.
 
 profund´ profond | deep | tief | глубокій | głęboki.
 
-progresávancer | advance, progress | fortschreiten | прогресс�gровать |
+progresávancer | advance, progress | fortschreiten | прогрессировать |
 
 postępować.
 
-proklam´ proclamer | proclaim | proklamiren | проклам�gровать |
+proklam´ proclamer | proclaim | proklamiren | прокламировать |
 
 proklamować.
 
 prokrastŕemettre, retarder | desly, retard | aufschieben, verzögern |
 
-отстроч�gвать | prolongować.
+отстрочивать | prolongować.
 
-proksim´ proche, près de | near | nahe | бл�gзкій | blizki.
+proksim´ proche, près de | near | nahe | близкій | blizki.
 
-promenśe promener | walk, promenade | spzaieren | прогул�gваться |
+promenśe promener | walk, promenade | spzaieren | прогуливаться |
 
 spacerować.
 
@@ -10773,7 +10773,7 @@ promontor´ promontoire, cap | promontory, cape | Vorgebirge | мысъ |
 
 przedgórze.
 
-pronom´ pronom | pronoun | Fürwort | мсто�gменіе | zaimek.
+pronom´ pronom | pronoun | Fürwort | мстоименіе | zaimek.
 
 propon´ proposer, offrir | propose, suggest | vorschlagen | предлагать |
 
@@ -10788,9 +10788,9 @@ provéssayer | attempt, trial | versuchen, probiren | пробовать |
 
 próbować.
 
-proverb´ proverbe | proverb | Sprichwort | послов�gца | przysłowie.
+proverb´ proverbe | proverb | Sprichwort | пословица | przysłowie.
 
-provinc´ province | province | Provinz | область, пров�gнція | prowincya.
+provinc´ province | province | Provinz | область, провинція | prowincya.
 
 proviz´ pourvoir, garnir de | provide | versehen, versorgen | запасать |
 
@@ -10800,21 +10800,21 @@ prudent´ prudent, raisonnable | prudent | verständig | благоразумн�
 
 rozsądny.
 
-prujn´ gelée blanche, frimas | rime, hoar frost | Reif (gefror. Thau) | �gней |
+prujn´ gelée blanche, frimas | rime, hoar frost | Reif (gefror. Thau) | иней |
 
 szron.
 
-prun´ prune | plum | Pflaume | сл�gва | śliwka.
+prun´ prune | plum | Pflaume | слива | śliwka.
 
-prunel´ prunell | sloe | Dornschlehe | терновн�gкъ | tarnośliwa.
+prunel´ prunell | sloe | Dornschlehe | терновникъ | tarnośliwa.
 
 pruntén prêt | lent, borrowed | leihen, borgen | взаймы | pożyczać.
 
 pruv´ prouver | prove, demonstrate | beweisen | доказывать | dowodzić.
 
-publik´ public | public | Publikum | публ�gка | publika.
+publik´ public | public | Publikum | публика | publika.
 
-publiká public | public, common | öffentlich | публ�gчный | publiczny.
+publiká public | public, common | öffentlich | публичный | publiczny.
 
 pudel´ barbet | spaniel | Pudel | пудель | pudel.
 
@@ -10833,7 +10833,7 @@ pulvor´ poudre | powder | Pulver (zu Arznei u. drgl.) | порошокъ | pros
 pumik´ pierre-ponce | pumice-stone | Bimstein | пемза | pumeks.
 
 
-pump´ pomper | pump | pumpen | выкач�gвать насосомъ | pompować.
+pump´ pomper | pump | pumpen | выкачивать насосомъ | pompować.
 
 pun´ punir | punish | strafen | наказывать | karać.
 
@@ -10855,7 +10855,7 @@ pup´ poupée | doll | Puppe | кукла | lalka.
 
 pupil´ pupille (de l’œil) | pupil | Pupille | зрачекъ | żrenica.
 
-pur´ pur, propre | pure | rein | ч�gстый | czysty.
+pur´ pur, propre | pure | rein | чистый | czysty.
 
 purpur´ pourpre | purple | Purpur | пурпуръ | purpura.
 
@@ -10867,17 +10867,17 @@ put´ puits | well (subst.) | Brunnen | колодезь | studnia.
 
 putor´ putois, furet | pole-cat, ferret | Iltiss | хорекъ | tchórz.
 
-putr´ pourrir | rotten | faulen | гн�gть | gnić.
+putr´ pourrir | rotten | faulen | гнить | gnić.
 
 R
 
-rab´ piller | rob | rauben, plündern | граб�gть | rabować, grabić.
+rab´ piller | rob | rauben, plündern | грабить | rabować, grabić.
 
-rabatŕabais, concession | rebate, discount | Rabatt | уступка, ск�gдка |
+rabatŕabais, concession | rebate, discount | Rabatt | уступка, скидка |
 
 rabat, ustępstwo.
 
-rabenŕabbin | Jewish rabbi | Rabbiner | равв�gнъ | rabin.
+rabenŕabbin | Jewish rabbi | Rabbiner | раввинъ | rabin.
 
 rabotŕaboter | plane | hobeln | стругать | strugać, heblować.
 
@@ -10890,15 +10890,15 @@ radikŕacine | root | Wurzel | корень | korzeń.
 
 rafanŕaifort | radish | Rettig | рдька | rzodkiew.
 
-rafinŕaffiner | refine | raffiniren | раф�gн�gровать, �gзощрять | rafinować.
+rafinŕaffiner | refine | raffiniren | рафинировать, изощрять | rafinować.
 
-rajdáller à cheval | ride | reiten | зд�gть верхомъ | jeździć konno.
+rajdáller à cheval | ride | reiten | здить верхомъ | jeździć konno.
 
 rajt´ droit (le) | right, authority | Recht, Befugniss | право | prawo, racya, słuszność.
 
 rajtíg´ donner plein pouvoir | empower | bevollmächtigen |
 
-уполномоч�gвать | upoważnić, umocować, dać plenipotencyę.
+уполномочивать | upoważnić, umocować, dać plenipotencyę.
 
 rakontŕaconter | tell, relate | erzählen | разсказывать | opowiadać.
 
@@ -10914,36 +10914,36 @@ rand´ bord, extrémité | edge | Rand | край | brzeg.
 
 rangŕang, rangée, dignité | rank, dignity | Rang | рангъ | ranga.
 
-ranunkolŕenoncule | ranunculus | Ranunkel | лют�gкъ | jaśkier.
+ranunkolŕenoncule | ranunculus | Ranunkel | лютикъ | jaśkier.
 
 rapŕave | turnip | Rübe | рпа | rzepa.
 
 rapidŕapide, vite | quick, rapid | schnell | быстрый | prędki, bystry.
 
-rapir´ fleuret | foil | Rappier | рап�gра | rapir.
+rapir´ fleuret | foil | Rappier | рапира | rapir.
 
-raportŕapporter | report | berichten, melden | донос�gть, докладывать |
+raportŕapporter | report | berichten, melden | доносить, докладывать |
 
 meldować.
 
-raspŕâper | rasp | raspeln | терпуж�gть | raszplować.
+raspŕâper | rasp | raspeln | терпужить | raszplować.
 
 
-rastŕâteler | rake | harken | грест�g, скребать | grabić.
+rastŕâteler | rake | harken | грести, скребать | grabić.
 
 ratŕat | rat | Ratte | крыса | szczur.
 
-raŭkŕauque, enroué | hoarse | heiser | хр�gплый | ochrypły.
+raŭkŕauque, enroué | hoarse | heiser | хриплый | ochrypły.
 
-raŭpćhenille | caterpillar | Raupe | гусен�gца | gąsienica.
+raŭpćhenille | caterpillar | Raupe | гусеница | gąsienica.
 
-ravŕavir, enchanter | ravish | entzücken | восх�gщать | zachwycić.
+ravŕavir, enchanter | ravish | entzücken | восхищать | zachwycić.
 
-razŕaser, faire la barbe | shave | rasiren | бр�gть | golić.
+razŕaser, faire la barbe | shave | rasiren | брить | golić.
 
 re´ de nouveau, de retour; re-, ré- | again, back | wieder, zurück | снова, назадъ | znowu, napowrót.
 
-reciprok´ mutuel, réciproque | mutual, reciprocal | gegenseitig | вза�gмный
+reciprok´ mutuel, réciproque | mutual, reciprocal | gegenseitig | взаимный
 
 | wzajemny.
 
@@ -10951,9 +10951,9 @@ redakciŕédaction | digesting, compiling | Redaktion | редакція | redak
 
 redaktorŕédacteur | compiler, editor | Redakteur | редакторъ | redaktor.
 
-reg´ gouverner, régir | rule, reign | regiren | прав�gть | rządzić.
+reg´ gouverner, régir | rule, reign | regiren | править | rządzić.
 
-regátśujet | subject | Unterthan | подда�gный | poddany.
+regátśujet | subject | Unterthan | поддаиный | poddany.
 
 reĝŕoi | king | König | король, царь | król.
 
@@ -10963,13 +10963,13 @@ regimentŕegiment | regiment | Regiment | полкъ | półk.
 
 regionŕégion, territoire | region, dominion | Gebiet | область | obręb, okolica.
 
-registrŕegistrer | register | registriren | рег�gстр�gровать | rejestrować.
+registrŕegistrer | register | registriren | регистрировать | rejestrować.
 
 regnĺ’Etat | kingdom | Staat | государство | państwo.
 
-regolŕoitelet | wren | Goldhähnchen | королекъ (пт�gца) | złotnik, królik.
+regolŕoitelet | wren | Goldhähnchen | королекъ (птица) | złotnik, królik.
 
-regulŕègle (principe) | rule | Regel | прав�gло | prawidło, regula.
+regulŕègle (principe) | rule | Regel | правило | prawidło, regula.
 
 rekomendŕecommander | recommend | empfehlen | рекомендовать |
 
@@ -10988,11 +10988,11 @@ malŕektóblique | oblique, sloping | schief | косой | krzywy.
 
 relŕail | rail | Schiene | рельса | szyna.
 
-religiŕeligion | religion | Religion | вра, рел�gгія | religia.
+religiŕeligion | religion | Religion | вра, религія | religia.
 
-remŕamer | row (vb.) | rudern | грест�g (веслам�g) | wiosłować.
+remŕamer | row (vb.) | rudern | грести (веслами) | wiosłować.
 
-remburŕembourer, matelasser | quilt | polstern | наб�gвать (мебель) |
+remburŕembourer, matelasser | quilt | polstern | набивать (мебель) |
 
 wyściełać.
 
@@ -11004,7 +11004,7 @@ renkontŕencontrer | meet | begegnen | встрчать | spotykać.
 
 rentŕente, revenu | rent | Rente | рента, доходъ | renta, dochód.
 
-renversŕenverser | upset | umwerfen, umstürzen | опрок�gдывать |
+renversŕenverser | upset | umwerfen, umstürzen | опрокидывать |
 
 przewracać.
 
@@ -11041,11 +11041,11 @@ disŕevíĝ´ désenchantement | disenchanting | Enttäuschung |
 
 разочаровываться | rozczarować się.
 
-rezervŕéserver | reserve | vorbehalten | сохран�gть на посл | zachować, zarezerwować.
+rezervŕéserver | reserve | vorbehalten | сохранить на посл | zachować, zarezerwować.
 
 rezinŕésine | resin | Harz | смола | źywica.
 
-rib´ grosille | currant | Johannisbeere | смород�gна | porzeczka.
+rib´ grosille | currant | Johannisbeere | смородина | porzeczka.
 
 ribelśe révolter | revolt, rebel | aufstehen, sich empören | возставать |
 
@@ -11059,9 +11059,9 @@ otrzymać.
 
 ridŕire | laugh | lachen | смяться | śmiać się.
 
-rif´ banc | reef, bank | Riff | р�gфъ | rafa, skała podwodna.
+rif´ banc | reef, bank | Riff | рифъ | rafa, skała podwodna.
 
-rifuĝśe réfugier | refuge | Zuflucht nehmen | �gскать убж�gща | szukać
+rifuĝśe réfugier | refuge | Zuflucht nehmen | искать убжища | szukać
 
 schronienia.
 
@@ -11077,20 +11077,20 @@ rigardŕegarder | behold, look at | schauen | смотрть | patrzeć.
 
 rigidŕoide, rigide | stiff, rigid | starr | окоченлый | stęźały, zdrętwiały.
 
-rigl´ verrouiller | bolt | verriegeln | зап�gрать засовомъ | ryglować.
+rigl´ verrouiller | bolt | verriegeln | запирать засовомъ | ryglować.
 
 riglíl´ verrou | bolt | Riegel | засовъ | rygiel.
 
-rikoltŕécolter, moissoner | reap | ernten, schneiden | жать, ж�gнать | źąć, sprzątać.
+rikoltŕécolter, moissoner | reap | ernten, schneiden | жать, жинать | źąć, sprzątać.
 
 rikoltíl´ faux, faucille | sickle | Sichel | серпъ | sierp.
 
 
-rilatćoncerner; avoir raport à | be related to | sich beziehen | относ�gться
+rilatćoncerner; avoir raport à | be related to | sich beziehen | относиться
 
 | odnosić się, tyczeć się.
 
-rimŕime | rhyme | Reim | р�gма | rym.
+rimŕime | rhyme | Reim | рима | rym.
 
 rimarkŕemarquer | remark | merken, bemerken | замчать | zauwaźać,
 
@@ -11114,17 +11114,17 @@ ripozŕeposer (se reposer) | repose | ruhen | отдыхать | odpoczywać.
 
 riproĉŕeprocher | reproach | vorwerfen | упрекать | zarzucać.
 
-riskŕisquer | risk | wagen | р�gсковать | ryzykować.
+riskŕisquer | risk | wagen | рисковать | ryzykować.
 
-risortŕessort | spring | Triebfeder | пруж�gна | sprężyna.
+risortŕessort | spring | Triebfeder | пружина | sprężyna.
 
 riverŕivière, fleuve | river | Fluss | рка | rzeka.
 
-riverencŕévérence | reverence | Knicks | пр�gсдать, длать реверансъ |
+riverencŕévérence | reverence | Knicks | присдать, длать реверансъ |
 
 dygać.
 
-rizŕiz | rice | Reis | р�gсъ | ryź.
+rizŕiz | rice | Reis | рисъ | ryź.
 
 rodŕade | road | Rhede | рейдъ | stanowisko okrętów.
 
@@ -11139,9 +11139,9 @@ rosŕosée | dew | Thau | роса | rosa.
 
 rosmar´ morse | waltron, morse | Wallross | моржъ | mors.
 
-rosmarenŕomarin | rosemary | Rosmarin | розмар�gнъ | roźmaryn.
+rosmarenŕomarin | rosemary | Rosmarin | розмаринъ | roźmaryn.
 
-rostŕôtir | roast | braten | жар�gть | piec, smażyć.
+rostŕôtir | roast | braten | жарить | piec, smażyć.
 
 rostr´ trompe | trunk | Rüssel | хоботъ | ryj, trąba (słonia).
 
@@ -11149,19 +11149,19 @@ rotćompagnie (de soldats) | troop | Rotte | рота | rota.
 
 rozŕose | rose | Rose | роза | roźa.
 
-rozariŕosaire | rosary | Rosenkranz | четк�g | różaniec, paciorki.
+rozariŕosaire | rosary | Rosenkranz | четки | różaniec, paciorki.
 
 rub´ décombres, gravois | rubbish | Schutt | мусоръ | gruz.
 
 rubandŕuban, cordon | ribbon | Band (das) | лента | wstąźka.
 
-rubenŕubis | ruby | Rubin | руб�gнъ | rubin.
+rubenŕubis | ruby | Rubin | рубинъ | rubin.
 
-rubrikŕubrique | rubric | Rubrik | рубр�gка | rubryka.
+rubrikŕubrique | rubric | Rubrik | рубрика | rubryka.
 
 ruĝŕouge | red | roth | красный | czerwony.
 
-ruinŕuines | ruins, wrack | Ruine | развал�gны | rozwaliny, zwaliska.
+ruinŕuines | ruins, wrack | Ruine | развалины | rozwaliny, zwaliska.
 
 ruinígŕuiner | ruin | ruiniren | разорять | zniszczyć, rujnować.
 
@@ -11171,13 +11171,13 @@ odbijanie.
 
 rulŕouler | roll | wälzen, rollen | катать | toczyć.
 
-ruló rouleau, cylindre | roller, cylinder | Walze | вал�gкъ | walec.
+ruló rouleau, cylindre | roller, cylinder | Walze | валикъ | walec.
 
 rumŕhum | rum | Rum | ромъ | arak.
 
-rustŕouille | rust | rostig | ржавч�gна | rdza.
+rustŕouille | rust | rostig | ржавчина | rdza.
 
-ruzŕusé, astucieux | trick, ruse | listig | х�gтрый | chytry.
+ruzŕusé, astucieux | trick, ruse | listig | хитрый | chytry.
 
 S, Ŝ
 
@@ -11190,7 +11190,7 @@ sabláĵ´ banc de sable | flat | Sandbank | мель | mielizna.
 
 ŝaf´ bélier, mouton | sheep | Schaf | баранъ | owca.
 
-safirśaphir | saphire | Saphir | сапф�gръ | szalir.
+safirśaphir | saphire | Saphir | сапфиръ | szalir.
 
 safranśafran | saffron | Safran | шафранъ | szafran.
 
@@ -11231,11 +11231,11 @@ salikśaule | willow | Weidebaum | верба | wierzba.
 salmśaumon | salmon | Lachs | лосось, семга | łosoś.
 
 
-ŝalmćhalumeau | shalm | Schalmei | св�gрль | świstawka.
+ŝalmćhalumeau | shalm | Schalmei | свирль | świstawka.
 
 salonśalun | saloon | Salon | залъ | salon.
 
-salpetrśalpêtre | saltpetre | Salpeter | сел�gтра | saletra.
+salpetrśalpêtre | saltpetre | Salpeter | селитра | saletra.
 
 saltśauter, bondir | leap, jump | springen | прыгать | skakać.
 
@@ -11251,7 +11251,7 @@ tamźe, ten sam).
 
 zamsza.
 
-sambukśureau | elder | Hollunder | буз�gна | bez.
+sambukśureau | elder | Hollunder | бузина | bez.
 
 sanśain, en santé | healthy | gesund | здоровый | zdrowy.
 
@@ -11284,7 +11284,7 @@ sarkśarcler | weed | gäten | полоть | pielić.
 
 satŕassasié | satiated | satt | сытый | syty.
 
-ŝatéstimer | esteem | viel halten, grossen Werth legen | дорож�gть | cenić, oceniać, szacować.
+ŝatéstimer | esteem | viel halten, grossen Werth legen | дорожить | cenić, oceniać, szacować.
 
 mal´ŝatńégliger | neglect | gering schätzen, vernachlässigen |
 
@@ -11300,7 +11300,7 @@ saŭcśauce | sauce | Brühe, Sauce | соусъ | sos.
 
 savśauver | save | retten | спасать | ratować.
 
-sceptrśceptre | sceptre | Scepter | ск�gпетръ | berło.
+sceptrśceptre | sceptre | Scepter | скипетръ | berło.
 
 sciśavoir | know | wissen | знать, вдать | wiedzieć.
 
@@ -11314,13 +11314,13 @@ sciencścience | science | Wissenschaft | наука | nauka, wiedza.
 
 sciur´ écureuil | squirrel | Eichhorn | блка | wiewiórka.
 
-se si | if | wenn | есл�g | jeźeli.
+se si | if | wenn | если | jeźeli.
 
 sebśuif | tallow | Schmalz, Talg | сало | smalec, łój.
 
 sed mais | but | aber, sondern | но | lecz.
 
-segścier | saw | sägen | п�gл�gть | piłować.
+segścier | saw | sägen | пилить | piłować.
 
 seĝćhaise | seat | Stuhl | стулъ | krzesło.
 
@@ -11339,7 +11339,7 @@ sekretariśecrétaire | secretary | Sekretär | секретарь | sekretarz.
 
 seksśexe | sex | Geschlecht (männlich oder weiblich) | полъ (мужской
 
-�gл�g женскій) | płeć.
+или женскій) | płeć.
 
 sekundśeconde | second | Sekunde | секунда | sekunda.
 
@@ -11357,7 +11357,7 @@ obłupiać, obierać.
 
 selakt´ petit-lait | whey | Molken | сыворотка | serwatka.
 
-ŝelk´ bretelle | breeches-bearer | Hosenträger | подтяжк�g | szelki.
+ŝelk´ bretelle | breeches-bearer | Hosenträger | подтяжки | szelki.
 
 semśemer | sow | säen | сять | siać.
 
@@ -11376,19 +11376,19 @@ sentŕessentir, éprouver (une impression) | feel, perceive | fühlen |
 чувствовать | czuć.
 
 
-sentencśentence | sentence | Sentenz | �gзреченіе | sentencya,
+sentencśentence | sentence | Sentenz | изреченіе | sentencya,
 
 orzeczenie.
 
 sep sept | seven | sieben | семь | siedm.
 
-sepiśeiche (poisson) | cuttle-fish | Tintenwurm | каракат�gца | sepa, pław morski.
+sepiśeiche (poisson) | cuttle-fish | Tintenwurm | каракатица | sepa, pław morski.
 
 SeptembrŚeptembre | September | September | Сентябрь | Wrzesień.
 
-serĉćhercher | search | suchen | �gскать | szukać.
+serĉćhercher | search | suchen | искать | szukać.
 
-ŝerc´ plaisanter | joke | scherzen | шут�gть | źartować.
+ŝerc´ plaisanter | joke | scherzen | шутить | źartować.
 
 serĝentśergent | sergeant | Sergeant | сержантъ | sierźant.
 
@@ -11400,11 +11400,11 @@ serpentśerpent | serpent | Schlange | змя | wąź.
 
 serurśerrure | lock (subst.) | Schloss (zum Schliessen) | замокъ | zamek (od drzwi).
 
-servśervir (quelqu’un) | serve | dienen | служ�gть | słuźyć.
+servśervir (quelqu’un) | serve | dienen | служить | słuźyć.
 
-servicśervice | set of dishes, plates, etc | Service | серв�gзъ | serwis.
+servicśervice | set of dishes, plates, etc | Service | сервизъ | serwis.
 
-servutćorvée | soccage | Frohne | барш�gна | pańszczyzna.
+servutćorvée | soccage | Frohne | баршина | pańszczyzna.
 
 ses six | six | sechs | шесть | sześć.
 
@@ -11421,11 +11421,11 @@ siá son, sa | one’s | sein | свой | swój.
 ŝiá son, sa | her | ihr | ея | jej.
 
 
-siblśiffler, frémir | hiss, whizz | zischen | ш�gпть (о про�gзношеній) |
+siblśiffler, frémir | hiss, whizz | zischen | шипть (о произношеній) |
 
 sykać.
 
-sid´ être assis, siéger | sit | sitzen | с�gдть | siedzieć.
+sid´ être assis, siéger | sit | sitzen | сидть | siedzieć.
 
 kunśidśéance, session | session | Sitzung | засданіе | posiedzenie, sesya.
 
@@ -11439,7 +11439,7 @@ signśigne, marque | sign, token | Zeichen | знакъ | znak.
 
 postśign´ trace, vestige | trace, vestige, footstep | Spur | слдъ | ślad.
 
-signalśignal | signal | Signal | с�gгналъ | sygnał.
+signalśignal | signal | Signal | сигналъ | sygnał.
 
 signifśignifier | signify, mean | bezeichnen, bedeuten | означать |
 
@@ -11447,9 +11447,9 @@ oznaczać.
 
 silabśyllabe | syllable | Sylbe | слогъ | sylaba, zgłoska.
 
-silabí épeler | to spell | buchstabiren | ч�gтать по слогамъ | sylabizować.
+silabí épeler | to spell | buchstabiren | читать по слогамъ | sylabizować.
 
-ŝild´ bouclier | shield | Schild | щ�gтъ | puklerz, tarcza.
+ŝild´ bouclier | shield | Schild | щитъ | puklerz, tarcza.
 
 silentśe taire | silent | schweigen | молчать | milczeć.
 
@@ -11459,7 +11459,7 @@ silkśoie | silk | Seide | шелкъ | jedwab.
 
 silur´ glanis | shad-fish | Wels | сомъ | sum.
 
-silvi´ fauvette | hedge-sparrow, linget | Grasmücke | мал�gновка | piegźa, gajówka.
+silvi´ fauvette | hedge-sparrow, linget | Grasmücke | малиновка | piegźa, gajówka.
 
 ŝimśe moisir | mould | schimmeln | плснть | pleśnieć.
 
@@ -11470,25 +11470,25 @@ similśemblable | like, similar | ähnlich | похожій | podobny.
 
 simplśimple | simple | einfach | простой | prosty, zwyczajny.
 
-sincerśincère | sincere | aufrichtig | ч�gстосердечный | szczery.
+sincerśincère | sincere | aufrichtig | чистосердечный | szczery.
 
 ŝind´ bardeau, échandole | shingle | Schindel | гонтъ | gont.
 
-singultávoir le hoquet | hiccough | schlucksen | �gкота | czkawka.
+singultávoir le hoquet | hiccough | schlucksen | икота | czkawka.
 
-sinjor´ monsieur | Sir, Mr | Herr | господ�gнъ | pan.
+sinjor´ monsieur | Sir, Mr | Herr | господинъ | pan.
 
-ŝink´ jambon | bacon | Schinken | ветч�gна | wędlina.
+ŝink´ jambon | bacon | Schinken | ветчина | wędlina.
 
 ŝipńavire | ship | Schiff | корабль | okręt.
 
 ŝir´ déchirer | tear, rend | reissen | рвать | rwać.
 
-siringĺilas | lilac | Flieder | с�gрень | bez.
+siringĺilas | lilac | Flieder | сирень | bez.
 
 ŝirmćouvrir, protéger | protekt | beschirmen | заслонять | zasłaniać.
 
-siropśirop | syrup | Syrop | с�gропъ | ulepek, syróp.
+siropśirop | syrup | Syrop | сиропъ | ulepek, syróp.
 
 sitelśeau | bucket | Eimer | ведро | wiadro, ceber.
 
@@ -11508,7 +11508,7 @@ skapolómoplate | omoplate, shoulderplate | Schulterbein | лопатка |
 
 skarabścarabée | beetle | Käfer | жукъ | chrząszcz.
 
-skarlat´ écarlate | scarlet | Scharlach | скарлат�gна | szkarlatyna, płonica.
+skarlat´ écarlate | scarlet | Scharlach | скарлатина | szkarlatyna, płonica.
 
 skarp´ écharpe | scarf | Schärpe | шарфъ | szarfa.
 
@@ -11521,19 +11521,19 @@ skizésquisser | sketch | skizziren | очертать, очеркъ | szkicowa�
 
 sklavésclave | slave | Knecht | рабъ | niewolnik.
 
-skolop´ bécasse | snipe, wood-cock | Schnepfe | кул�gкъ, бекасъ | bekas.
+skolop´ bécasse | snipe, wood-cock | Schnepfe | куликъ, бекасъ | bekas.
 
 skorbutścorbut | scurvy | Scorbut | цынга | szkorbut.
 
 skorpiścorpion | scorpion | Scorpion | скорпіонъ | niedźwiadek.
 
-skrapŕâcler, ratisser | shave, scrape | schaben | скобл�gть | skrobać.
+skrapŕâcler, ratisser | shave, scrape | schaben | скоблить | skrobać.
 
-skrib´ écrire | write | schreiben | п�gсать | pisać.
+skrib´ écrire | write | schreiben | писать | pisać.
 
 skrofolścrofules | scrofula | Scropheln | золотуха | skrofuły, zołzy.
 
-skuśecouer | shake | schütteln | тряст�g | trząść.
+skuśecouer | shake | schütteln | трясти | trząść.
 
 skulptśculpter | sculpture | aushauen, schnitzen | ваять | rzeźbić.
 
@@ -11543,9 +11543,9 @@ skurĝ´ fouet | scourge | Geissel, Plette | нагайка | bicz, nahajka.
 
 skvam´ écaille (de poisson) | scale (fish etc.) | Schuppe | чешуя | łuska.
 
-ŝlimĺimon, bourbe | slime, mire, mud | Schlamm | �gлъ, т�gна | muł, szlam.
+ŝlimĺimon, bourbe | slime, mire, mud | Schlamm | илъ, тина | muł, szlam.
 
-ŝlos´ fermer à clef | lock, fasten | schliessen | зап�gрать на ключъ |
+ŝlos´ fermer à clef | lock, fasten | schliessen | запирать на ключъ |
 
 zamykać na klucz.
 
@@ -11576,7 +11576,7 @@ pragnienia.
 
 sojlśeuil | threshold | Schwelle | порогь | próg.
 
-solśeul | only, alone | einzig, allein | ед�gнственный | jedyny.
+solśeul | only, alone | einzig, allein | единственный | jedyny.
 
 soldatśoldat | soldier | Soldat | солдатъ | żolnierz, sołdat.
 
@@ -11600,7 +11600,7 @@ sonśerpentśerpent à sonnettes | rattle-snake | Klapperschlange |
 
 sopirśoupirer après | fain, long for | sich sehnen | тосковать | tęsknić.
 
-sopran´ dessus (musique), discant | descant | Diskant | д�gскантъ | sopran, dyszkant.
+sopran´ dessus (musique), discant | descant | Diskant | дискантъ | sopran, dyszkant.
 
 sorb´ humer | sip | schlürfen | хлебать | chlipać.
 
@@ -11610,14 +11610,14 @@ czarować.
 
 sorik´ musaraigne | shrew-mouse | Spitzmaus | землеройка | kretomysz.
 
-sorpśorbe | sorb, service | Ebereschenbeere | ряб�gна | jarzębina.
+sorpśorbe | sorb, service | Ebereschenbeere | рябина | jarzębina.
 
 
 sortśort, destinée | fate, lot | Schicksal | судьба | los.
 
 ŝov´ pousser, mener | shove | schieben | собать | suwać.
 
-sovaĝśauvage | wild, savage | wild | д�gкій | dziki.
+sovaĝśauvage | wild, savage | wild | дикій | dziki.
 
 ŝovelénlever avec une pelle | showel | schaufeln | сгребать (лопатой) |
 
@@ -11647,7 +11647,7 @@ wydawać.
 
 enśpezávoir des revenus | have revenues | lösen (Geld), Einkünfte haben
 
-| �gмть доходъ | mieć dochód.
+| имть доходъ | mieć dochód.
 
 spic´ épice | spice | Gewürz | пряность | przyprawa, korzenie.
 
@@ -11659,7 +11659,7 @@ grzbiet.
 
 ŝpin´ filer | spin | spinnen | прясть | prząść.
 
-spinac´ épinards | spinach | Spinat | шп�gнатъ | szpinak.
+spinac´ épinards | spinach | Spinat | шпинатъ | szpinak.
 
 spionéspion | spy | Spion | шпіонъ | szpieg.
 
@@ -11682,7 +11682,7 @@ sputćracher | spit | ausspeien, auswerfen | мокрота | plwocina.
 
 ŝrankármoire | cupboard | Schrank | шкафъ | szafa.
 
-ŝraŭb´ vis | screw | Schraube | в�gнтъ | szruba.
+ŝraŭb´ vis | screw | Schraube | винтъ | szruba.
 
 stab´ état-major | staff-officers | Stab (milit.) | штабъ | sztab.
 
@@ -11702,7 +11702,7 @@ stemplować.
 
 stan´ étain | tin | Zinn | олово | cyna.
 
-staní étamer | tin | verzinnen | луд�gть | pobielać.
+staní étamer | tin | verzinnen | лудить | pobielać.
 
 standard´ drapeau, étendard | flag | Fahne | знамя | chorągiew, znamię.
 
@@ -11717,7 +11717,7 @@ stan.
 
 ŝtat´ État | State | Staat | штатъ | stan (państwo).
 
-steb´ piquer | quilt | steppen | строч�gть | pikować, cerować.
+steb´ piquer | quilt | steppen | строчить | pikować, cerować.
 
 stel´ étoile | star | Stern | звзда | gwiazda.
 
@@ -11731,9 +11731,9 @@ sterledśterlet (poiss.) | sterlet (fish) | Sterläd | стерлядь | czeczu
 
 stern´ étendre, coucher | lay on the ground | betten | стлать | słać.
 
-stertorŕâler | rattle | röcheln | хр�gпть (въ груд�g) | rzężeć.
+stertorŕâler | rattle | röcheln | хрипть (въ груди) | rzężeć.
 
-stilśtyle | style | Stil | ст�gль, слогъ | styl.
+stilśtyle | style | Stil | стиль, слогъ | styl.
 
 stip´ genêt | broom | Pfriemgrass | ковыль | trawa piórowa, narduszek.
 
@@ -11747,13 +11747,13 @@ stomakéstomac | stomach | Magen | желудокъ | żołądek.
 
 ŝtop´ boucher | stop, fasten down | stopfen | затыкать | zatykać.
 
-strabĺoucher | squint | schielen | кос�gть (глазам�g) | zezem patrzeć.
+strabĺoucher | squint | schielen | косить (глазами) | zezem patrzeć.
 
 strang´ étrange, bizarre | strange | sonderbar | странный | dziwny,
 
 dziwaczny.
 
-stratŕue | street | Strasse | ул�gца | ulica.
+stratŕue | street | Strasse | улица | ulica.
 
 streĉ´ tendre, tirer | bend, strain, stretch out | spannen, anstrengen |
 
@@ -11768,7 +11768,7 @@ stri´ bande, raie | stripe, streak | Streifen | полоса | pas, pręga.
 
 strig´ hibou | owl | Eule | сова | sowa.
 
-strik´ grève | strike | Strike | стачка (работн�gковъ) | strejk.
+strik´ grève | strike | Strike | стачка (работниковъ) | strejk.
 
 ŝtrump´ bas (vêtement) | stocking | Strumpf | чулокъ | pończocha.
 
@@ -11776,7 +11776,7 @@ strutáutruche | ostrich | Strauss (Vogel) | страусъ | struś.
 
 student´ étudiant | student | Student | студентъ | student.
 
-stukćouvrir de stuc, crépir | parget | stuckaturen | штукатур�gть |
+stukćouvrir de stuc, crépir | parget | stuckaturen | штукатурить |
 
 sztukaterya.
 
@@ -11784,7 +11784,7 @@ stup´ étoupe | tow | Hede | пакля | pacześ.
 
 ŝtup´ marche, échelon | step | Stufe | ступень | stopień.
 
-ŝtupáréscalier, échelle | staircase | Treppe, Leiter | лстн�gца | schody, drabina.
+ŝtupáréscalier, échelle | staircase | Treppe, Leiter | лстница | schody, drabina.
 
 sturgésturgeon | sturgeon | Stör | осетръ | jesiotr.
 
@@ -11800,7 +11800,7 @@ subjektśujet | subject | Subject | подлежащее | podmiot.
 
 sublimat´ mercure sublimé | sublimatum | Sublimat | сулема | sublimat.
 
-substantivśubstantif | noun, substantive | Hauptwort | существ�gтельное
+substantivśubstantif | noun, substantive | Hauptwort | существительное
 
 | rzeczownik.
 
@@ -11815,13 +11815,13 @@ sufiĉśuffisant | sufficient | genug | довольно, достаточно |
 
 dostatecznie.
 
-sufokśuffoquer, étouffer | suffocate | ersticken (act.) | душ�gть | dusić, zadusić.
+sufokśuffoquer, étouffer | suffocate | ersticken (act.) | душить | dusić, zadusić.
 
 suk´ jus, suc | sap, juice | Saft | сокъ | sok.
 
 sukcenśuccin, ambre joune | amber | Bernstein | янтарь | bursztyn.
 
-sukcesávoir du succès | success | Erfolg haben | �gмть успхъ | mieć
+sukcesávoir du succès | success | Erfolg haben | имть успхъ | mieć
 
 powodzenie, sukces.
 
@@ -11837,11 +11837,11 @@ sulkśillon | furrow | Furche, Runzel | борозда | brózda.
 
 sumśomme | sum | Summe | сумма | summa.
 
-reśumŕésumer | resume | resumiren | подвод�gть �gтогъ | sumować.
+reśumŕésumer | resume | resumiren | подводить итогъ | sumować.
 
 sunśoleil | sun | Sonne | солнце | słońce.
 
-sun´flor´ tournesol | girasol, turnsol | Sonnenblume | подсолнечн�gкъ |
+sun´flor´ tournesol | girasol, turnsol | Sonnenblume | подсолнечникъ |
 
 słonecznik.
 
@@ -11851,7 +11851,7 @@ super au-dessus de, sur (sans toucher) | over, above | über, oberhalb | над�
 
 | nad.
 
-superí surpasser | surpass, excel | übertreffen | превосход�gть |
+superí surpasser | surpass, excel | übertreffen | превосходить |
 
 przewyższać.
 
@@ -11860,9 +11860,9 @@ superákvínonder, submerger | overflow, deluge | überschwemmen |
 
 наводнять | zalewać.
 
-super´fluśuperflu | superfluous | überflüssig | л�gшній | zbyteczny.
+super´fluśuperflu | superfluous | überflüssig | лишній | zbyteczny.
 
-super´jaránnée bissextile | intercalary year | Schaltjahr | в�gсокосный
+super´jaránnée bissextile | intercalary year | Schaltjahr | високосный
 
 годъ | rok przestępny.
 
@@ -11884,7 +11884,7 @@ sur sur (en touchant) | upon, on | auf | на | na.
 
 surdśourd | deaf | taub | глухой | głuchy.
 
-surprizśurprendre | surprise | überraschen | длать сюрпр�gзъ |
+surprizśurprendre | surprise | überraschen | длать сюрпризъ |
 
 niespodzianka, siurpriza.
 
@@ -11919,7 +11919,7 @@ tabak´ tabac | tobacco | Tabak | табакъ | tytóń.
 
 taban´ taon | gad-fly | Bremse (Fliege) | слпень | giez.
 
-tabel´ table, liste | table, index | Tabelle | табл�gца | tabelka.
+tabel´ table, liste | table, index | Tabelle | таблица | tabelka.
 
 tabl´ table | table | Tisch | столъ | stół.
 
@@ -11935,7 +11935,7 @@ tag´ jour | day | Tag | день | dzień.
 
 tajlor´ tailleur | tailor | Schneider | портной | krawiec.
 
-taks´ taxer | tax, appraise | abschätzen, taxiren | оцн�gвать | taksować.
+taks´ taxer | tax, appraise | abschätzen, taxiren | оцнивать | taksować.
 
 talent´ talent | talent | Talent | талантъ | talent.
 
@@ -11945,28 +11945,28 @@ talp´ taupe | mole (animal) | Maulwurf | кротъ | kret.
 
 tambur´ tambour | drum | Trommel | барабанъ | bęben.
 
-tamburí battre le tambour | drum | trommeln | барабан�gть | bębnić.
+tamburí battre le tambour | drum | trommeln | барабанить | bębnić.
 
 tamen pourtant, néanmoins | however, nevertheless | doch, jedoch |
 
 однако | jednak.
 
-tan´ tanner | tan | gärben | дуб�gть | garbować, wyprawiać (skóry).
+tan´ tanner | tan | gärben | дубить | garbować, wyprawiać (skóry).
 
-tapet´ tapisserie, tenture | tapestry | Tapete | обо�g | obicia, tapety.
+tapet´ tapisserie, tenture | tapestry | Tapete | обои | obicia, tapety.
 
 tapiŝ´ tapis | carpet | Teppich | коверъ | dywan.
 
 tas´ tasse | cup | Tasse | чашка | filiżanka.
 
 
-taŭg´ être bon pour..., convenir pour.. | be fit for | taugen | год�gться | być zdatnym.
+taŭg´ être bon pour..., convenir pour.. | be fit for | taugen | годиться | być zdatnym.
 
 tavolćouche, rangée | couch, bed, row | Schicht, Scheibe | слой | warstwa.
 
 te´ thé | tea | Thee | чай | herbata.
 
-te´kruĉ´ théière | tea-pot | Theekanne | чайн�gкъ | czajnik.
+te´kruĉ´ théière | tea-pot | Theekanne | чайникъ | czajnik.
 
 te´maŝin´ bouilloire | tea-kettle | Theemaschine | самоватъ | samowar.
 
@@ -11976,7 +11976,7 @@ ted´ provoquer la satiété, ennuyer | tedious | Ueberdruss erregen |
 
 teg´ mettre par-dessus, couvrir | overlay, cover | beziehen, überziehen |
 
-наволак�gвать | powłóczyć.
+наволакивать | powłóczyć.
 
 tegó taie | pillowcase, bedtick | Ueberzug | наволочка | powłoczka.
 
@@ -11992,30 +11992,30 @@ tem´ thème | thema | Thema | тема, задача | temat, zadanie.
 
 temp´ temps (durée) | time | Zeit | время | czas.
 
-tempi´ tempe | temple (of forehead) | Schläfe | в�gсокъ | skroń.
+tempi´ tempe | temple (of forehead) | Schläfe | високъ | skroń.
 
 ten´ tenir | hold, grasp | halten | держать | trzymać.
 
 teníl´ manche, anse | touch, hold, handle | Stiel, Griftf | рукоятка | rączka.
 
-de´tenŕetenir | keep off, detain | enthalten, abhalten | удерж�gвать |
+de´tenŕetenir | keep off, detain | enthalten, abhalten | удерживать |
 
 zatrzymywać.
 
 sub´ten´ étayer, appuyer | prop, stay | stützen, unterhalten |
 
-поддерж�gвать | podtrzymywać.
+поддерживать | podtrzymywać.
 
 tend´ tente, pavillon | tent, pavilion | Zelt | палатка | namiot.
 
 
-tenden´ tendon | tendon | Sehne | тет�gва, сыхож�gліе | ścięgno, żyła.
+tenden´ tendon | tendon | Sehne | тетива, сыхожиліе | ścięgno, żyła.
 
-tent´ tenter | tempt, try | prüfen, versuchen | �gскушать | kusić.
+tent´ tenter | tempt, try | prüfen, versuchen | искушать | kusić.
 
 ter´ terre | earth | Erde | земля | ziemia.
 
-en´terígénsevelir | bury | begraben | хорон�gть | pochować, pogrzebać.
+en´terígénsevelir | bury | begraben | хоронить | pochować, pogrzebać.
 
 ter´kolísthme | isthmus | Landenge | перешеекъ | międzymorze,
 
@@ -12025,19 +12025,19 @@ ter´pom´ pomme de terre | potato | Kartoffel | картофель | kartofel.
 
 teras´ terrasse | terrace | Terasse | терасса | taras.
 
-terebint´ térébenthine | turpentine | Terpentin | терпент�gнъ |
+terebint´ térébenthine | turpentine | Terpentin | терпентинъ |
 
 terpentyna.
 
-termin´ terme | term | Termin | терм�gнъ | termin.
+termin´ terme | term | Termin | терминъ | termin.
 
-tern´ éternuer | sneeze | niessen | ч�gхать | kichać.
+tern´ éternuer | sneeze | niessen | чихать | kichać.
 
 terur´ terreur, effroi | terror | Schrecken | ужасъ | przerażenie.
 
 testament´ testament | testament | Testament | завщаніе | testament.
 
-testik´ testicule | testicle | Ei (anatom.) | я�gчко (анатом.) | jajko.
+testik´ testicule | testicle | Ei (anatom.) | яичко (анатом.) | jajko.
 
 testud´ tortue | tortoise | Schildkröte | черепаха | żółw.
 
@@ -12045,9 +12045,9 @@ tetan´ tetanos | tetanus | Starrkrampf | столбнякъ | tężec.
 
 tetr´ tétras, coq de bruyère | grouse | Birkhahn | тетеревъ | cietrzew.
 
-tetra´ gélinotte de bois | hazel-hen | Haselhuhn | рябч�gкъ | jarząbek.
+tetra´ gélinotte de bois | hazel-hen | Haselhuhn | рябчикъ | jarząbek.
 
-tez´ thèse | thesis | Satz, Thesis | положеніе, тез�gсъ | teza.
+tez´ thèse | thesis | Satz, Thesis | положеніе, тезисъ | teza.
 
 tia tel | such | solcher | такой | taki.
 
@@ -12062,15 +12062,15 @@ tie là-bas, là, y | there | dort | тамъ | tam.
 
 tiel ainsi, de cette manière | thus, so | so | такъ | tak.
 
-tigr´ tigre | tiger | Tiger | т�gгръ | tygrys.
+tigr´ tigre | tiger | Tiger | тигръ | tygrys.
 
 tiklćhatouiller | tickle | kitzeln | щекотать | łechtać.
 
-tili´ tilleul | lime-tree | Linde | л�gпа | lipa.
+tili´ tilleul | lime-tree | Linde | липа | lipa.
 
 timćraindre | fear | fürchten | бояться | obawiać się.
 
-timian´ thym | thyme | Thymian | �gміамъ | macierzanka.
+timian´ thym | thyme | Thymian | иміамъ | macierzanka.
 
 timon´ timon | thill, coach-beem | Deichsel | дышло | dyszel.
 
@@ -12084,11 +12084,11 @@ tiom autant, tant | so much | so viel | столько | tyle.
 
 tir´ tirer | draw, pull, drag | ziehen | тянуть | ciągnąć.
 
-kun´tirástreindre | astringe | zusammenziehen, adstringiren | стяг�gвать |
+kun´tirástreindre | astringe | zusammenziehen, adstringiren | стягивать |
 
 ściągać.
 
-titol´ titre | title | Titel | т�gтулъ | tytuł.
+titol´ titre | title | Titel | титулъ | tytuł.
 
 tiu celui-là | that | jener | тотъ | tamten.
 
@@ -12098,16 +12098,16 @@ toláĵĺinge | linen | Wäsche | блье | bielizna.
 
 toler´ tolérer | tolerate | toleriren | терпть | tolerować, cierpieć.
 
-tomb´ tombe | tomb | Grab | мог�gла | grób, mogiła.
+tomb´ tombe | tomb | Grab | могила | grób, mogiła.
 
 tombak´ tombac | pinchbeck | Tomback | томпакъ | tombak.
 
 
 ton´ ton, son, | tone, sound | Ton | тонъ | tom.
 
-tond´ tondre | clip, shear | scheeren | стр�gчь | strzydz.
+tond´ tondre | clip, shear | scheeren | стричь | strzydz.
 
-tondílćiseaux | scissors | Scheere | ножн�gцы | nożyce.
+tondílćiseaux | scissors | Scheere | ножницы | nożyce.
 
 tondr´ tonner | thunder | donnern | гремть | grzmieć.
 
@@ -12115,11 +12115,11 @@ topaz´ topaze | topaz | Topas | топазъ | topaz.
 
 torĉ´ torche | torch | Fackel | гакелъ | pochodnia.
 
-tord´ tordre | wind, twist | drehen, winden (z. B. Stricke) | крут�gть | kręcić.
+tord´ tordre | wind, twist | drehen, winden (z. B. Stricke) | крутить | kręcić.
 
 torf´ torf | turf | Torf | торфъ | torf.
 
-torn´ tourner (avec un tour) | turn (on a lathe) | drechseln | точ�gть |
+torn´ tourner (avec un tour) | turn (on a lathe) | drechseln | точить |
 
 toczyć.
 
@@ -12131,7 +12131,7 @@ tra à travers | through | durch | черезъ, сквозь | przez (wskroś).
 
 trab´ poutre | beam (of wood) | Balken | бревно | belka.
 
-traduk´ traduire | translate | übersetzen | перевод�gть | tłomaczyć.
+traduk´ traduire | translate | übersetzen | переводить | tłomaczyć.
 
 traf´ toucher le but | strike, meet, fall in with | treffen | попадать | trafić.
 
@@ -12139,17 +12139,17 @@ traĥe´ trachée-artère | wind-pipe | Luftröhre | дыхательное го
 
 tchawica.
 
-trajt´ trait | lineament, touch | Zug (Gesichts- etc.) | черта (напр. л�gца) |
+trajt´ trait | lineament, touch | Zug (Gesichts- etc.) | черта (напр. лица) |
 
 rys (twarzy).
 
-traktńégocier (faire des négociations) | transact | unterhandeln | вест�g
+traktńégocier (faire des négociations) | transact | unterhandeln | вести
 
 переговоры | porozumiewać się, układać się.
 
 tranĉ´ trancher, couper | cut | schneiden | рзать | rżnąć.
 
-al´tranĉćouper, tailler | cut out | zuschneiden | кро�gть | przykroić.
+al´tranĉćouper, tailler | cut out | zuschneiden | кроить | przykroić.
 
 trankvil´ tranquille | quiet | ruhig | спокойный | spokojny.
 
@@ -12162,37 +12162,37 @@ tref´ trèfle | club | Treff (Kartsp.) | трефы | tref (w kartach).
 
 trem´ trembler | tremble | zittern | дрожать | drżeć, trząść się.
 
-tremol´ tremble | asp | Espe | ос�gна | osina.
+tremol´ tremble | asp | Espe | осина | osina.
 
 tremp´ tremper | dip, steep | tunken | макать | umoczyć.
 
-tren´ traîner | drag, trail | schleppen | влач�gть | wlec.
+tren´ traîner | drag, trail | schleppen | влачить | wlec.
 
-trezor´ trésor | treasure | Schatz | сокров�gще | skarb.
+trezor´ trésor | treasure | Schatz | сокровище | skarb.
 
-tri trois | three | drei | тр�g | trzy.
+tri trois | three | drei | три | trzy.
 
-tribun´ tribune | orator’s pulpit | Rednerbühne | тр�gбуна | trybuna,
+tribun´ tribune | orator’s pulpit | Rednerbühne | трибуна | trybuna,
 
 mównica.
 
-tri´foli´ trèfle | trefoil | Klee | тр�gл�gстн�gкъ | koniczyna.
+tri´foli´ trèfle | trefoil | Klee | трилистникъ | koniczyna.
 
-trik´ tricoter | knit | stricken | вязать (чулк�g) | robić pończochy.
+trik´ tricoter | knit | stricken | вязать (чулки) | robić pończochy.
 
-trikot´ tricot | cudgel, knit | Tricot | тр�gко | trykot.
+trikot´ tricot | cudgel, knit | Tricot | трико | trykot.
 
 tril´ tril, trille | trill | Triller | трель | tryl.
 
-trink´ boire | drink | trinken | п�gть | pić.
+trink´ boire | drink | trinken | пить | pić.
 
 trip´ tripes | tripes | Kaldaunen, Kutteln | потроха | bebechy, flaki.
 
-tritik´ froment | wheat | Weizen | пшен�gца | pszenica.
+tritik´ froment | wheat | Weizen | пшеница | pszenica.
 
-trivial´ trivial | trivial | abgedroschen | �gзб�gтый, пошлый | trywialny, gminny.
+trivial´ trivial | trivial | abgedroschen | избитый, пошлый | trywialny, gminny.
 
-tro trop | too | zu, zu viel | сл�gшкомъ | zbyt.
+tro trop | too | zu, zu viel | слишкомъ | zbyt.
 
 trogáuge | trough | Trog | корыто | koryto.
 
@@ -12207,7 +12207,7 @@ oszukiwać.
 
 tron´ trône | throne | Thron | престолъ | tron.
 
-tropik´ tropique | tropic | Tropicus, Wendekreis | троп�gкъ | zwrotnik.
+tropik´ tropique | tropic | Tropicus, Wendekreis | тропикъ | zwrotnik.
 
 trot´ trotter | trot | traben | бжать рысью | kłusować.
 
@@ -12215,7 +12215,7 @@ trotuar´ trottoir | side-walk | Trottoir | тротуаръ | trotuar, chodnik.
 
 troúzábuser | abuse | missbrauchen | злоупотреблять | nadużywać.
 
-trov´ trouver | find | finden | наход�gть | znajdować.
+trov´ trouver | find | finden | находить | znajdować.
 
 tru´ trou | hole | Loch | дыра | dziura.
 
@@ -12239,7 +12239,7 @@ tualet´ toilette | toilet | Toilette | туалетъ | tualeta.
 
 tub´ tuyau | tube | Röhre | труба | rura.
 
-tuber´ tubérosité | bulb | Knolle | ш�gшка, бугоръ | guz, opuszka.
+tuber´ tubérosité | bulb | Knolle | шишка, бугоръ | guz, opuszka.
 
 tuf´ touffe | tuft | Büschel | хохолъ, пучекъ | kosmek, pęczek.
 
@@ -12262,15 +12262,15 @@ turban´ turban | turban | Turban | тюрбанъ | turban.
 
 turd´ grive | thrush | Drossel | дроздъ | drozd.
 
-turkis´ turquoise | turquoise | Türkis | б�gрюза | turkus.
+turkis´ turquoise | turquoise | Türkis | бирюза | turkus.
 
-turment´ tourmenter | torment | quälen, martern | муч�gть | męczyć.
+turment´ tourmenter | torment | quälen, martern | мучить | męczyć.
 
 turn´ tourner | turn (vb.) | drehen, wenden | вращать, обращать | obracać.
 
-turnir´ tournoi | tourney | Turnier | турн�gръ | turniej, gonitwa.
+turnir´ tournoi | tourney | Turnier | турниръ | turniej, gonitwa.
 
-turt´ tourterelle | turtle-dove | Turteltaube | горл�gца | gruchawka.
+turt´ tourterelle | turtle-dove | Turteltaube | горлица | gruchawka.
 
 tus´ tousser | cough | husten | кашлять | kaszleć.
 
@@ -12280,7 +12280,7 @@ tuténtier, total | whole | ganz | цлый | caly.
 
 U
 
-umarque l’impératif | ending of the imperative in verbs | bezeichnet den Imperativ | означаетъ повел�gтельное наклоненіе | oznacza tryb
+umarque l’impératif | ending of the imperative in verbs | bezeichnet den Imperativ | означаетъ повелительное наклоненіе | oznacza tryb
 
 rozkazujący.
 
@@ -12294,11 +12294,11 @@ Gegenstand worin... aufbewahrt wird,... Früchte tragende Pflanze,
 
 von... bevölkertes Land); z. B. cigarĆigarre — cigarújĆigarrenbüchse; pomÁpfel — pomújÁpfelbaum; Turk´ Türke —
 
-Turkúj´ Türkei | вмст�gтель, нос�gтель (т. е. вещь, въ которой
+Turkúj´ Türkei | вмститель, носитель (т. е. вещь, въ которой
 
-хран�gться..., растеніе несущее... �gл�g страна заселенная...); напр.
+храниться..., растеніе несущее... или страна заселенная...); напр.
 
-cigar´ с�gгара — cigarúj´ портъ-с�gгаръ; pom´ яблоко — pomúj´
+cigar´ сигара — cigarúj´ портъ-сигаръ; pom´ яблоко — pomúj´
 
 
 яблоня; Turk´ Турокъ — Turkúj´ Турція | zawierający, noszący (t. j.
@@ -12319,7 +12319,7 @@ person | Person, die sich durch... unterscheidet; z. B. jun´ jung —
 
 junúl´ Jüngling; avar´ geizig — avarúl´ Geizhals | особа
 
-отл�gчающаяся даннымъ качествомъ; напр. bel´ крас�gвый —
+отличающаяся даннымъ качествомъ; напр. bel´ красивый —
 
 belúl´ красавецъ; avar´ скупой — avarúl´ скряга | człowiek,
 
@@ -12335,7 +12335,7 @@ umśuffixe peu employé, et qui reçoit différents sens aisément suggérés pa
 
 this syllable has no fixed meaning | Suffix von verschiedener
 
-Bedeutung | суфф�gксъ безъ постояннаго значенія | przyrostek, nie
+Bedeutung | суффиксъ безъ постояннаго значенія | przyrostek, nie
 
 mający stlałego znaczenia.
 
@@ -12347,7 +12347,7 @@ ungóngle | nail (finger) | Nagel (am Finger) | ноготь | paznokieć.
 
 ungég´ griffe, serre | claw, clutch | Kralle | коготь | pazur.
 
-uniformúniforme | uniform | Uniform | мунд�gръ | mundur, uniform.
+uniformúniforme | uniform | Uniform | мундиръ | mundur, uniform.
 
 universúnivers | universe | Weltall | вселенная | wszechświat.
 
@@ -12355,12 +12355,12 @@ universalúniversel | universal | allgemein | всеобщій | ogólny,
 
 uniwersalny.
 
-universitatúniversité | university | Universität | ун�gверс�gтетъ |
+universitatúniversité | university | Universität | университетъ |
 
 uniwersytet.
 
 
-unu un | one | ein, eins | од�gнъ | jeden.
+unu un | one | ein, eins | одинъ | jeden.
 
 urúre, bœuf sauvage | ure-ox, wid-bull | Auerochs | зубръ | żubr.
 
@@ -12368,7 +12368,7 @@ urb´ ville | town | Stadt | городъ | miasto.
 
 antaŭúrb´ faubourg | suburb | Vorstadt | предмстье | przedmieście.
 
-urinúriner | piss | pissen | моч�gться | urynować.
+urinúriner | piss | pissen | мочиться | urynować.
 
 urnúrne | urn | Urne | урна | urna.
 
@@ -12376,7 +12376,7 @@ urogalćoq de bruyère | wild cock | Auerhahn | глухарь | głuszec.
 
 ursóurs | bear (animal) | Bär | медвдь | niędźwiedź.
 
-urtikórtie | nettle | Nessel | крап�gва | pokrzywa.
+urtikórtie | nettle | Nessel | крапива | pokrzywa.
 
 us marque le conditionnel (ou le subjonctif) | ending of conditional in verbs | bezeichnet den Konditionalis (oder Konjunktiv) | означаетъ
 
@@ -12402,7 +12402,7 @@ V
 
 vafl´ gaufre, oublie | wafer | Waffel | вафля | wafel.
 
-vag´ vaguer | rove, extravagate | herumschweifen | брод�gть, шляться |
+vag´ vaguer | rove, extravagate | herumschweifen | бродить, шляться |
 
 włóczyć się.
 
@@ -12411,7 +12411,7 @@ vagon´ wagon | waggon | Wagon | вагонъ | wagon.
 
 vagonár´ train | train | Zug (Bahn-) | поздъ | pociąg.
 
-vakciniáirelle rouge | red bilberry | Preisselbeere | брусн�gка | borówka czerwona.
+vakciniáirelle rouge | red bilberry | Preisselbeere | брусника | borówka czerwona.
 
 vaksćire | wax | Wachs | воскъ | wosk.
 
@@ -12421,7 +12421,7 @@ cerata.
 
 sigel´vaksćire à cacheter | sealing-wax | Siegellack | сургучъ | lak.
 
-val´ vallée | valley | Thal | дол�gна | dolina.
+val´ vallée | valley | Thal | долина | dolina.
 
 valiz´ valise | valise | Felleisen | чемоданъ | waliza.
 
@@ -12433,7 +12433,7 @@ vang´ joue | check | Wange | щека | policzek.
 
 vang´haró´j favoris | whiskers | Backenbart | бакенбарды | faworyty.
 
-vanil´ vanille | West-India nut | Vanille | ван�gль | wanilia.
+vanil´ vanille | West-India nut | Vanille | ваниль | wanilia.
 
 vant´ vain, frivole | vain | eitel | суетный | czczy, marny.
 
@@ -12447,18 +12447,18 @@ variol´ variole | smallpox | Blattern, Pocken | оспа | ospa.
 
 varmćhaud | warm | varm | теплый | ciepły.
 
-mal´varmúmśe refroidir | catch cold | sich erkälten | простуд�gться |
+mal´varmúmśe refroidir | catch cold | sich erkälten | простудиться |
 
 przeziębić się.
 
-vartśoigner | take care | warten, pflegen | нянч�gть, ухаж�gать |
+vartśoigner | take care | warten, pflegen | нянчить, ухажиать |
 
 pielęgnować, piastować.
 
 vasal´ vassal | vassal | Vasall | вассалъ | dannik, wasal.
 
 
-vast´ vaste, étendu | wide, vast | weit, geräumig | обш�gрный, просторный
+vast´ vaste, étendu | wide, vast | weit, geräumig | обширный, просторный
 
 | obszerny.
 
@@ -12476,9 +12476,9 @@ ve! malheur! | wo, woe! | wehe! | увы! | och!.
 
 veget´ végéter | vegetate | vegetiren | прозябать | wegetować.
 
-vejn´ veine | vein | Ader | ж�gла, вена | żyła.
+vejn´ veine | vein | Ader | жила, вена | żyła.
 
-vekŕéveiller, éveiller | wake, arouse | wecken | буд�gть | budzić.
+vekŕéveiller, éveiller | wake, arouse | wecken | будить | budzić.
 
 vekt´ fléau | flail | Schulterjoch, Wagebalken | коромысло | bela wagowa.
 
@@ -12490,17 +12490,17 @@ velkśe faner, se flétrir | fade | welken | вянуть | więdnąć.
 
 velur´ velours | velvet | Sammet | бархатъ | aksamit.
 
-ven´ venir | come | kommen | пр�gход�gть | przychodzić.
+ven´ venir | come | kommen | приходить | przychodzić.
 
-de´ven´ descendre | descend | abstammen | про�gсход�gть | pochodzić.
+de´ven´ descendre | descend | abstammen | происходить | pochodzić.
 
 vend´ vendre | sell | verkaufen | продавать | sprzedawać.
 
-vendred´ vendredi | Friday | Freitag | патн�gца | piątek.
+vendred´ vendredi | Friday | Freitag | патница | piątek.
 
 venen´ poison | poison | Gift | ядъ | trucizna.
 
-venĝśe venger | vengeance | rächen | мст�gть | mścić się.
+venĝśe venger | vengeance | rächen | мстить | mścić się.
 
 venk´ vaincre | conquer | siegen | побждать | zwyciężać.
 
@@ -12509,13 +12509,13 @@ vent´ vent | wind | Wind | втеръ | wiatr.
 
 ventúm´ éventer | fan | fächeln | вять | wiać.
 
-ventol´ éventer, vanner | ventilate | ventiliren | вент�gл�gровать |
+ventol´ éventer, vanner | ventilate | ventiliren | вентилировать |
 
 wentylować, wietrzyć.
 
 ventr´ ventre | belly | Bauch | брюхо | brzuch.
 
-ver´ vérité | true | Wahrheit | �gст�gна | prawda.
+ver´ vérité | true | Wahrheit | истина | prawda.
 
 verb´ verbe | verb | Zeitwort | глаголъ | czasownik.
 
@@ -12525,15 +12525,15 @@ verdigr´ vert-de-gris | verdigris | Grünspan | мдянка | rdza miedziana, 
 
 verg´ verge | rod | Ruthe | розга | rózga.
 
-verkćomposer, faire des ouvrages (littér.) | work (literary) | verfassen, schreiben (Bücher etc.) | соч�gнять | tworzyć, układać, pisać (dzieło).
+verkćomposer, faire des ouvrages (littér.) | work (literary) | verfassen, schreiben (Bücher etc.) | сочинять | tworzyć, układać, pisać (dzieło).
 
 verm´ ver | worm | Wurm | червь | robak.
 
 vermiĉel´ vermicelle | vermicelli | Nudel | лапша | makaron.
 
-vers´ vers | verse | Vers | ст�gхъ | wiersz.
+vers´ vers | verse | Vers | стихъ | wiersz.
 
-verŝ´ verser | pour | giessen | л�gть | lać.
+verŝ´ verser | pour | giessen | лить | lać.
 
 verst´ verste | verst | Werst | верста | wiorsta.
 
@@ -12543,7 +12543,7 @@ vertśommet de la tête | crown ot the head | Scheitel (auf dem Kopfe) |
 
 vertebr´ vertèbre | chine-bone | Wirbel (Rücken-) | позвонокъ | kręg.
 
-vertikal´ vertical | vertical | senkrecht | верт�gкальный | pionowy.
+vertikal´ vertical | vertical | senkrecht | вертикальный | pionowy.
 
 veruk´ verrue | wart | Warze | бородавка | brodawka.
 
@@ -12558,11 +12558,11 @@ vest´ vêtir, habiller | clothe | ankleiden | одвать | odziewać, ubiera�
 
 vestó habit | clothes | Kleid | платье | ubiór, odzież.
 
-vestibl´ vestibule | floor | Hausflur | сн�g | sień.
+vestibl´ vestibule | floor | Hausflur | сни | sień.
 
-veŝt´ gilet | vest | Weste | ж�gлетка | kamizelka.
+veŝt´ gilet | vest | Weste | жилетка | kamizelka.
 
-vet´ parier | bet, wager | wetten | б�gться объ закладъ | założyć się.
+vet´ parier | bet, wager | wetten | биться объ закладъ | założyć się.
 
 veter´ temps (température) | weather | Wetter | погода | pogoda.
 
@@ -12572,7 +12572,7 @@ journey, travel | fahren | хать | jechać.
 
 vezik´ vessie | blister, bladder | Blase | пузырь | pęcherz.
 
-vesir´ vizir | visier | Vezier | в�gз�gрь | wezyr.
+vesir´ vizir | visier | Vezier | визирь | wezyr.
 
 vi vous, toi, tu | you | Ihr, du, Sie | вы, ты | wy, ty.
 
@@ -12580,73 +12580,73 @@ viá votre, ton | your | Ihr, euer, dein | вашъ, твой | wasz, twój.
 
 viand´ viande | meat, flesh | Fleisch | мясо | mięso.
 
-viburnáubier | sap | Schlingstrauch | кал�gна | kalina.
+viburnáubier | sap | Schlingstrauch | калина | kalina.
 
 vicŕang, série, tour | row, rank | Reihe, Reihenfolge | рядъ | rząd.
 
-vid´ voir | see | sehen | в�gдть | widzieć.
+vid´ voir | see | sehen | видть | widzieć.
 
 vidv´ veuf | widower | Wittwer | вдовецъ | wdowiec.
 
 vigl´ éveillé, vigilant | awake, gay, vigilant | munter | бодрый | czujny.
 
-vikari´ vicaire | vicar | Stellvertreter | намстн�gкъ | zastępcar.
+vikari´ vicaire | vicar | Stellvertreter | намстникъ | zastępcar.
 
 vil´ touffe, villosité | rag, tuft | Zotte | косма | kłak, kosmyk.
 
 vilaĝ´ village | village | Dorf | деревня | wieś.
 
-vilaĝán´ paysan | countryman | Bauer | крестьян�gнъ | wieśniak.
+vilaĝán´ paysan | countryman | Bauer | крестьянинъ | wieśniak.
 
 
-vin´ vin | vine | Wein | в�gно | wino.
+vin´ vin | vine | Wein | вино | wino.
 
-vin´berŕaisin | grape | Weintraube | в�gноградъ | winogrono.
+vin´berŕaisin | grape | Weintraube | виноградъ | winogrono.
 
-sek´vin´berŕaisin sec | raisin | Rosine | �gзюмъ | rodzynka.
+sek´vin´berŕaisin sec | raisin | Rosine | изюмъ | rodzynka.
 
 vinagr´ vinaigre | vinegar | Essig | уксусъ | ocet.
 
 vind´ tortiller | wind, twist | winden | пеленать | powijać.
 
-vintr´ hiver | winter | Winter | з�gма | zima.
+vintr´ hiver | winter | Winter | зима | zima.
 
 viol´ violette | violet | Veilchen | фіалка | fiołek.
 
-violon´ violon | violin | Geige | скр�gпка | skrzypce.
+violon´ violon | violin | Geige | скрипка | skrzypce.
 
 violonĉel´ violoncelle | violoncello | Violoncell | віолончель | wiolonczela.
 
-vip´ fouet | whip | Peitsche | б�gчъ | bicz.
+vip´ fouet | whip | Peitsche | бичъ | bicz.
 
-vipur´ vipère | viper | Viper | ех�gдна | źmija.
+vipur´ vipère | viper | Viper | ехидна | źmija.
 
-vir´ homme (sexe) | man | Mann | мужъ, мужч�gна | mężczyzna, mąż.
+vir´ homme (sexe) | man | Mann | мужъ, мужчина | mężczyzna, mąż.
 
 virg´ virginal | virginal | jungfräulich | двственный | dziewiczy.
 
 mal´virgíg´ déshonorer, violer | dishonour, violate, deflower | sch
 
-nden (eine Jungfrau) | �gзнас�gловать | zgwałcić, bezecnić.
+nden (eine Jungfrau) | изнасиловать | zgwałcić, bezecnić.
 
 virt´ vertu | virtue | Tugend | добродтель | cnota.
 
-virtuoz´ virtuose | virtuoso | Virtuos | в�gртуозъ | wirtuoz.
+virtuoz´ virtuose | virtuoso | Virtuos | виртуозъ | wirtuoz.
 
-viŝéssuyer | wipe | wischen | обт�gрать | ocierać.
+viŝéssuyer | wipe | wischen | обтирать | ocierać.
 
 viŝíléssuie-main | towel | Handtuch | полотенцо | ręcznik.
 
 vitr´ verre (matière) | glass (substance) | Glas | стекло | szkło.
 
-okul´vitró lunettes | spectacles | Brille | очк�g | okulary.
+okul´vitró lunettes | spectacles | Brille | очки | okulary.
 
 vitriol´ vitriol | vitriol | Vitriol | купоросъ | witryol.
 
-viv´ vivre | live | leben | ж�gть | żyć.
+viv´ vivre | live | leben | жить | żyć.
 
 
-vizaĝ´ visage, figure | face | Gesicht | л�gцо | twarz.
+vizaĝ´ visage, figure | face | Gesicht | лицо | twarz.
 
 vizier´ visière | visor | Visir | забрало | przedoblicze.
 
@@ -12670,7 +12670,7 @@ volum´ tome, volume | volume | Band (der) | томъ | tom.
 
 volupt´ volupté | sensual pleasure | Wollust | сладострастіе | rozkosz, lubieżność.
 
-volvŕouler, enrouler | turn round, roll up | wickeln | в�gть | wić.
+volvŕouler, enrouler | turn round, roll up | wickeln | вить | wić.
 
 vom´ vomir | vomit | sich erbrechen | рвать, блевать | wymiotować.
 
@@ -12682,35 +12682,35 @@ vual´ voile | veil | Schleier | вуаль | wual.
 
 vulkan´ volcan | vulcan | Vulkan | вулканъ | wulkan.
 
-vulpŕenard | fox | Fuchs | л�gс�gца | lis.
+vulpŕenard | fox | Fuchs | лисица | lis.
 
 vultur´ vautour | vultur | Geier | коршунъ | sęp.
 
-vund´ blesser | wound | verwunden | ран�gть | ranić.
+vund´ blesser | wound | verwunden | ранить | ranić.
 
 Z
 
 zebrźèbre | zebra | Zebra | зебра | dziki koń.
 
 
-zenitźénith | zenith | Zenit | зен�gтъ | zenit, szczyt.
+zenitźénith | zenith | Zenit | зенитъ | zenit, szczyt.
 
 zibelźibeline | sable | Zobel | соболь | sobol.
 
-zingibr´ gingembre | ginger | Ingwer | �gмб�gрь | imbier.
+zingibr´ gingembre | ginger | Ingwer | имбирь | imbier.
 
-zinkźinc | zinc | Zink | ц�gнкъ | cynk.
+zinkźinc | zinc | Zink | цинкъ | cynk.
 
-zizelźizel | zizel | Ziselmaus | сусл�gкъ | suseł.
+zizelźizel | zizel | Ziselmaus | сусликъ | suseł.
 
 zonćeinture | girdle | Gürtel | поясъ, кушакъ | pas.
 
-zorgávoir soin, prendre soin de | care, anxiety | sorgen | забот�gться |
+zorgávoir soin, prendre soin de | care, anxiety | sorgen | заботиться |
 
 troszczyć się.
 
 zorgánt´ tuteur | tutor | Vormund | опекунъ | opiekun.
 
-zorgát´ pupille | pupil | Pflegling | п�gтомецъ | wychowaniec.
+zorgát´ pupille | pupil | Pflegling | питомецъ | wychowaniec.
 
 zum´ bourdonner | hum, buzz | summen | жужжать | brzęczeć, mruczeć.
