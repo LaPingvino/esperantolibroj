@@ -107,9 +107,7 @@ sorto survoje; sed
 
 kiam la rakonto finiĝas, ili loĝas feliĉe en la grandioza
 
-palaco de Ozma kaj Doroteo promesis al mi ke Buton-
-
-Brilo kaj la tri knabinoj nepre renkontos, post nelonge,
+palaco de Ozma kaj Doroteo promesis al mi ke ButonBrilo kaj la tri knabinoj nepre renkontos, post nelonge,
 
 kelkajn eksterordinarajn aventurojn en la Lando Oz, kiujn
 
@@ -174,7 +172,7 @@ La Flugo de la Etuloj. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 La Bululo. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 
-Buton-Brilo Perdißas kaj Retrovißas. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .101
+Buton-Brilo Perdiŝas kaj Retroviŝas. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .101
 
 
 La Regno Omenlando . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .119
@@ -183,7 +181,7 @@ La Regno Omenlando . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Pon, la Knabo de l’ Ïardenisto . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .131
 
 
-La Fia Reßo kaj Gugli-Gu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .138
+La Fia Reŝo kaj Gugli-Gu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .138
 
 
 La Lignokrura Akrido. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .151
@@ -198,7 +196,7 @@ La Glacigita Koro. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Trot Renkontas la Birdotimigilon. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .195
 
 
-Pon Vokas la Reßon Cedi . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .204
+Pon Vokas la Reŝon Cedi . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .204
 
 
 La Orko Savas Buton-Brilon. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .213
@@ -210,7 +208,7 @@ La Birdotimigilo Renkontas Malamikon. . . . . . . . . . . . . . . . . . . . . . 
 La Soristino Estas K onkerita . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 
-Reßino Gloria . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .241
+Reŝino Gloria . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .241
 
 
 Doroteo, Betinjo kaj Ozma. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -222,7 +220,7 @@ La Akvofalo. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 La Lando Oz. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .273
 
 
-La Reßa Akcepto. . . . . . . . . . . . . . . . . . . . . . . . . . .
+La Reŝa Akcepto. . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 
 ĈAPITRO
@@ -4246,9 +4244,7 @@ amis la knabineton. La knabo estis malpli aĝa ol
 
 Trot, kaj kvankam ŝi estis malgranda li estis ankoraŭ
 
-duonkapon pli malalta. Plej rimarkinde pri Buton-
-
-Brilo estis ke li ĉiam estis trankvila kaj kvieta,
+duonkapon pli malalta. Plej rimarkinde pri ButonBrilo estis ke li ĉiam estis trankvila kaj kvieta,
 
 negrave kio okazis, kaj ŝajne nenio mirigis lin. Trot
 
@@ -4288,9 +4284,7 @@ bezonas nur flari la parfumon kaj tio tuj informas
 
 nin.”
 
-Interne de la domo ili trovis la Orkon, kaj Buton-
-
-Brilon rigardis la strangan birdsimilan ulon multe
+Interne de la domo ili trovis la Orkon, kaj ButonBrilon rigardis la strangan birdsimilan ulon multe
 
 interesate. Ekzameninte ĝin atente dum kelka tempo
 
@@ -4905,9 +4899,7 @@ ilin. Do ni loĝas ĉi tie tute solaj, kaj nin regas nia
 
 propra Reĝo, anstataŭ Ozma de Oz.”
 
-“Mi jam antaŭe estis en la Lando Oz,” diris Buton-
-
-Brilo, “sed neniam antaŭe mi estis ĉi tie.”
+“Mi jam antaŭe estis en la Lando Oz,” diris ButonBrilo, “sed neniam antaŭe mi estis ĉi tie.”
 
 “Ĉu iam antaŭe vi aŭdis pri Omenlando?”
 
@@ -5196,9 +5188,7 @@ mi.”
 
 “Ĉu vere?” demandis la knabineto.
 
-“Mi ne komprenas la kialon,” komentis Buton-
-
-Brilo, gapante la junulon.
+“Mi ne komprenas la kialon,” komentis ButonBrilo, gapante la junulon.
 
 “Kaj kiu do estas Princino Gloria?” demandis
 
@@ -6023,9 +6013,7 @@ la Bululo.
 
 Dum ili tiel konversaciadis, fariĝante pli kaj pli
 
-amikaj dum ili plibone interkoniĝis, en la Konsili-
-
-Ĉambro la Reĝo kaj Gugli-Gu paroladis kun la Fia
+amikaj dum ili plibone interkoniĝis, en la KonsiliĈambro la Reĝo kaj Gugli-Gu paroladis kun la Fia
 
 Sorĉistino.
 
@@ -7487,9 +7475,7 @@ frosttremigas min.”
 
 granda por surglitludoj, ŝajnas al mi ke ŝi ne povus
 
-esti utila por io ajn. Miaflanke, mi penos trovi Buton-
-
-Brilon kaj Kap’tanon Vilĉjon.”
+esti utila por io ajn. Miaflanke, mi penos trovi ButonBrilon kaj Kap’tanon Vilĉjon.”
 
 “Mi akompanos vin,” decidis Pon. “Estas evidente
 
@@ -7583,9 +7569,7 @@ grimpis el la fosaĵo. La Princino estis for; do,
 
 murmurante venĝajn minacojn kontraŭ ŝi, kontraŭ la
 
-Reĝo, kaj kontraŭ olda Palpebrumnjo, maljuna Gugli-
-
-Gu lamis reire al sia domego por ke oni purigu la
+Reĝo, kaj kontraŭ olda Palpebrumnjo, maljuna GugliGu lamis reire al sia domego por ke oni purigu la
 
 koton de liaj multekostaj veluraj vestoj.
 
@@ -8257,9 +8241,7 @@ marŝante senhaste survoje al la kastelo de la Reĝo.
 
 La Orko Savas Buton-Brilon
 
-Nun mi devas informi vin pri kio okazis al Buton-
-
-Brilo post lia forvago dum la mateno kaj perdiĝo. Tiu
+Nun mi devas informi vin pri kio okazis al ButonBrilo post lia forvago dum la mateno kaj perdiĝo. Tiu
 
 knabeto, kiel eble vi jam trovis, estis preskaŭ tiel
 
@@ -9055,12 +9037,9 @@ rigardantoj.
 
 “Ho ve—ho ve!” ŝi plorkriis, tordante siajn manojn
 
-pro timo. “Ĉu vi ne havas la antidoton, Birdo-
-
-
 Ĉapitro Dek Naŭ
 
-timigilo? Ĉu la granda Sorĉistino ne donis al vi duan
+pro timo. “Ĉu vi ne havas la antidoton, Birdotimigilo? Ĉu la granda Sorĉistino ne donis al vi duan
 
 skatolon?”
 
@@ -9504,9 +9483,7 @@ timas ke mi ne venkus Reĝon Kru-el.”
 
 cindroj.”
 
-“Kaj eble mi estus plu perdiĝinta,” aldonis Buton-
-
-Brilo. “Mi multe dankas, S-ro Orko.”
+“Kaj eble mi estus plu perdiĝinta,” aldonis ButonBrilo. “Mi multe dankas, S-ro Orko.”
 
 “Ho, ne dankindas,” respondis la Orko. “Amikoj
 
@@ -10448,9 +10425,7 @@ akompanantojn. La falanta akvo tiom bruegis kaj
 
 muĝis ke ŝia voĉo ne estis aŭdebla. Kap’tano Vilĉjo
 
-kapjesis, sed antaŭ ol li povis eniri la kavon Buton-
-
-Brilo jam estis antaŭ li, subgrimpante la ŝtupojn sen
+kapjesis, sed antaŭ ol li povis eniri la kavon ButonBrilo jam estis antaŭ li, subgrimpante la ŝtupojn sen
 
 eĉ ereto da timo. Do la aliaj sekvis la knabon.
 
@@ -10641,9 +10616,7 @@ kiel antaŭe.
 
 Tiu laboro necesigis iom da tempo, sed kiam ĝi
 
-estis kompleta ili rekomencis sian veturon, kaj Buton-
-
-Brilo portis la botojn kaj ĉapelon, Trot la vestojn, kaj
+estis kompleta ili rekomencis sian veturon, kaj ButonBrilo portis la botojn kaj ĉapelon, Trot la vestojn, kaj
 
 Kap’tano Vilĉjo la kapon. La Birdotimigilo, kiu
 

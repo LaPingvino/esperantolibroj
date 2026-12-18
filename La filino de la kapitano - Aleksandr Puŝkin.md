@@ -20,7 +20,7 @@ Antaŭparolo
 
 AS. Puŝkin (1799–1837) estas tiel fame konata ne nur en Rusujo, sed ankaŭ ekster ĝiaj limoj, ke ja ne estas necese prezenti lin al la tutmonda esperantistaro kaj klarigi la signifon de lia literatura agado. Tamen eble ne estos superflue atentigi pri la specialaj ecoj de lia historia prozo.
 
-La rusa kritikisto Ajęnvald, parolante pri la prozo de Puŝkin, nomas ĝin ”geometria,” ĉar Puŝkin ĉiam donas precizan kaj samtempe koncizan bildon de la reala vivo. En lia prozo malestas patoso, sed regas tiu miriga simpleco, kiu estas karakteriza por la vivo mem. ĉi rilate liaj historiaj verkoj ne diferencas de liaj ceteraj prozaĵoj. El la biografio de Puŝkin ni scias, ke antaŭ ol li verkis la romanon ”La filino de la kapitano” en la jaro 1833, li vizitis la apudvolgajn guberniojn, kie okazis la Pugaĉova ribelo: tie li studis ar˛ivajn materialojn, kolektis popolajn legendojn kaj rememoraĵojn de samtem-panoj. Posedante altgradan artecan intuicion, Puŝkin tiamaniere faris al si tute klaran bildon de la epoko kaj povis verki kvazaŭ laŭ naturo, notante sur paperon kun pleja simpleco kaj naiveco la trajtojn de tiamaj moroj kaj kutimoj, de tiamaj homoj, ĝuste tiaj, kiaj ili respeguliĝis en lia poeta imago. Kvazaŭ li persone estus vivinta meze de la homoj, pri kiuj li rakontas, kvazaŭ li mem estus observinta ilian vivon … Lia tasko estis nur elekti tiun aŭ alian manieron de ”pentrado”, kaj li kun geniula senkonscieco ankaŭ ĉi tiun fojon elektas sian
+La rusa kritikisto Ajĥnvald, parolante pri la prozo de Puŝkin, nomas ĝin ”geometria,” ĉar Puŝkin ĉiam donas precizan kaj samtempe koncizan bildon de la reala vivo. En lia prozo malestas patoso, sed regas tiu miriga simpleco, kiu estas karakteriza por la vivo mem. ĉi rilate liaj historiaj verkoj ne diferencas de liaj ceteraj prozaĵoj. El la biografio de Puŝkin ni scias, ke antaŭ ol li verkis la romanon ”La filino de la kapitano” en la jaro 1833, li vizitis la apudvolgajn guberniojn, kie okazis la Pugaĉova ribelo: tie li studis arĥivajn materialojn, kolektis popolajn legendojn kaj rememoraĵojn de samtem-panoj. Posedante altgradan artecan intuicion, Puŝkin tiamaniere faris al si tute klaran bildon de la epoko kaj povis verki kvazaŭ laŭ naturo, notante sur paperon kun pleja simpleco kaj naiveco la trajtojn de tiamaj moroj kaj kutimoj, de tiamaj homoj, ĝuste tiaj, kiaj ili respeguliĝis en lia poeta imago. Kvazaŭ li persone estus vivinta meze de la homoj, pri kiuj li rakontas, kvazaŭ li mem estus observinta ilian vivon … Lia tasko estis nur elekti tiun aŭ alian manieron de ”pentrado”, kaj li kun geniula senkonscieco ankaŭ ĉi tiun fojon elektas sian
 
 
 ĉiaman plej simplan manieron por revivigi antaŭ la okuloj de la legantaro la historian epokon en ĝia plena vivkonforma realeco. Efektive, lia maniero de verkado, la stilo de Puŝkin en liaj historiaj verkoj ĝenerale kaj precipe en ”La filino de la kapitano” imponas per miriga simpleco. En ”La filino de la kapitano” Puŝkin prefere uzas malpezajn, mallongajn frazojn.
@@ -79,7 +79,7 @@ donas al mi lecionon. La patro eniris mian ĉambron. Sinjoro Beaupré estis dorm
 
 morte ebria. Deko da pekoj — unu la puno! La patro prenis lin je la nuko, levis super la lito, elĵetis el la ĉambro kaj en tiu sama tago forpelis lin el la domo, nepriskribeble ĝojigante per tio mian vartiston Saveljiĉ. En tia maniero estis metita fino ankaŭ al mia edukado.
 
-Mi kreskis tute libere, ĝuis kolomban sporton kaj ludis ĉeąrdon1 kun la kortaj bubetoj. Dume finiĝis mia deksesa jaro.
+Mi kreskis tute libere, ĝuis kolomban sporton kaj ludis ĉeĥrdon1 kun la kortaj bubetoj. Dume finiĝis mia deksesa jaro.
 
 Tiam mia vivo ŝanĝiĝis.
 
@@ -150,7 +150,7 @@ La patrino plorante petegis min zorgi pri mia bonfarto kaj insiste ripetadis al 
 
 Oni vestis min per leporfela palto, surmetis krome larĝbaskan vulpofelan pelton. Mi kune kun Saveljiĉ eniris en la sledon kaj ekveturis, verŝante abundajn larmojn.
 
-En la sama nokto ni atingis Simbirskon, kie ni estis reston-taj unu tagon por akiri kelkajn necesaĵojn: la aĉetado estis komisiita al Saveljiĉ. Mi luis ĉambron en gastejo. Matene Saveljiĉ iris en butikojn. ĉar tedis al mi rigardi tra la fenestro al kota strateto, mi ekvagis tra ĉiuj ĉambroj de la gastejo. Enirinte bilardĉambron, mi vidis altkreskan sinjoron ĉirkaŭ 35-jaran, kun longaj nigraj lipharoj, enąlato1, kun bilardbastono en la mano kaj kun pipo en la buŝo. Li ludis kun bilarda markisto, kiu gajnante ricevis glaseton da brando, sed malgaj-nante devis kvarpiedule rampi sub la bilardon. Mi haltis por observi la ludon. Ju pli longe ĝi daŭris, des pli ofte ripetiĝis tiuj kvarpiedulaj promenadoj, ĝis fine la markisto restis sub la bilardo. La sinjoro eldiris super li kelkajn insultojn anstataŭe de epitafo kaj proponis al mi ludi kun li. Mi rifuzis, pre-tekstante mian nescion. Tio videble ŝajnis stranga al la viro.
+En la sama nokto ni atingis Simbirskon, kie ni estis reston-taj unu tagon por akiri kelkajn necesaĵojn: la aĉetado estis komisiita al Saveljiĉ. Mi luis ĉambron en gastejo. Matene Saveljiĉ iris en butikojn. ĉar tedis al mi rigardi tra la fenestro al kota strateto, mi ekvagis tra ĉiuj ĉambroj de la gastejo. Enirinte bilardĉambron, mi vidis altkreskan sinjoron ĉirkaŭ 35-jaran, kun longaj nigraj lipharoj, enĥlato1, kun bilardbastono en la mano kaj kun pipo en la buŝo. Li ludis kun bilarda markisto, kiu gajnante ricevis glaseton da brando, sed malgaj-nante devis kvarpiedule rampi sub la bilardon. Mi haltis por observi la ludon. Ju pli longe ĝi daŭris, des pli ofte ripetiĝis tiuj kvarpiedulaj promenadoj, ĝis fine la markisto restis sub la bilardo. La sinjoro eldiris super li kelkajn insultojn anstataŭe de epitafo kaj proponis al mi ludi kun li. Mi rifuzis, pre-tekstante mian nescion. Tio videble ŝajnis stranga al la viro.
 
 Li alrigardis min iom kompate; tamen nia interparolado daŭris. Mi eksciis, ke la nomo de la sinjoro estas Ivan Ivanoviĉ Zurin, ke li, kiel husara kapitano, alvenis nun en Simbirsko pro rekrutvarbado kaj loĝas en la sama gastejo. Zurin invitis min tagmanĝi kun li senpretende, laŭ soldata kutimo. Mi volonte konsentis. Ni altabliĝis. Zurin fervore trinkis, regalis an-kaŭ min per brando, insistante, ke mi alkutimigu min al mi-1 Longa kaj larĝa sentalia negliĝa vesto.
 
@@ -605,9 +605,9 @@ kia estas via nomo kaj via patra nomo, karulo?”
 
 ”Dankon al Dio, ĉio estas en ordo,” respondis la kozako,
 
-”nur kaporalo Pro˛orov interbatiĝis en la ŝvitbanejo kun Us-tinja1 Pegulina pro kuveto da varmega akvo.”
+”nur kaporalo Proĥorov interbatiĝis en la ŝvitbanejo kun Us-tinja1 Pegulina pro kuveto da varmega akvo.”
 
-”Ivan Ignatjiĉ,” diris la maljunulino al la unuokula maljunulo, ”bonvolu esplori la malpacon inter Pro˛orov kaj Ustin-ja, kiu el ili estas prava, kiu malprava. Sed punu ilin ambaŭ!
+”Ivan Ignatjiĉ,” diris la maljunulino al la unuokula maljunulo, ”bonvolu esplori la malpacon inter Proĥorov kaj Ustin-ja, kiu el ili estas prava, kiu malprava. Sed punu ilin ambaŭ!
 
 Nu, Maksimiĉ, iru kun Dio! — Petro Andreiĉ, Maksimiĉ tuj montros al vi vian loĝejon.”
 
@@ -628,7 +628,7 @@ En la sekvanta mateno, kiam mi apenaŭ komencis min vesti, la pordo malfermiĝis
 
 Mi konjektis, ke tio estis la oficiro forsendita el la gvardio pro duelo. Ni rapide interkonatiĝis. ŝvabrin estis homo inteligenta. Liaj paroloj estis spritaj kaj interesaj. Li gajhumore priskribis al mi la familion de nia citadelestro, lian konataron kaj la regionon, en kiun venigis min mia sorto. Mi tutkore ridis; sed venis la invalido, kiu hieraŭ flikis sian uniformon en la antaŭĉambro de la citadelestro, kaj je la nomo de Vasilisa Jegorovna invitis min al ili por tagmanĝo. ŝvabrin proponis min akompani.
 
-Alirante la domon de la citadelestro, ni vidis sur la placo dudek maljunajn invalidojn kun longaj harligoj kaj en trian-gulaj ĉapoj. Ili estis starigitaj fronte. Antaŭ ili staris la citadelestro, maljunulo vigla, altkreska, en konusa ĉapeto kaj en ąlato. Vidinte nin, li nin aliris, diris al mi kelkajn afablajn vortojn kaj daŭrigis la komandadon. Ni iom haltis por observi la militekzercadon, sed li petis nin iri al Vasilisa Jegorovna, promesante veni tuj post ni.
+Alirante la domon de la citadelestro, ni vidis sur la placo dudek maljunajn invalidojn kun longaj harligoj kaj en trian-gulaj ĉapoj. Ili estis starigitaj fronte. Antaŭ ili staris la citadelestro, maljunulo vigla, altkreska, en konusa ĉapeto kaj en ĥlato. Vidinte nin, li nin aliris, diris al mi kelkajn afablajn vortojn kaj daŭrigis la komandadon. Ni iom haltis por observi la militekzercadon, sed li petis nin iri al Vasilisa Jegorovna, promesante veni tuj post ni.
 
 ”ĉi tie,” li aldonis, ”vi havas nenion por rigardi.”
 
@@ -714,7 +714,7 @@ Ampasion forigante,
 
 Penas ŝin forgesi mi,
 
-Kaj, a˛, Manjon evitante,
+Kaj, aĥ, Manjon evitante,
 
 
 Liberiĝon serĉas mi.
@@ -931,7 +931,7 @@ Ni iris silente. Veninte sur kruta vojeto malsupren, ni haltis ĉe la bordo mem 
 
 La amo
 
-A˛, fraŭlino vi, fraŭlino bela,
+Aĥ, fraŭlino vi, fraŭlino bela,
 
 Juna vi, fraŭlin’, ne edziniĝu,
 
@@ -1070,7 +1070,7 @@ Pro ŝia sano mi preĝos al Dio. Petro Andreiĉ havas vundon sur-bruste, sub la 
 
 Via fidela servutulo
 
-Ar˛ipo Saveljev”
+Arĥipo Saveljev”
 
 Mi ne povis ne rideti, legante la skribaĵon de la bona maljunulo. Respondi al la patro mi ne povis, por trankviligi la patrinon sufiĉas miaopinie la letero de Saveljiĉ.
 
@@ -1593,7 +1593,7 @@ Scivole kaj atente mi observis la kunvenintojn. Pugaĉov okupis la ĉefan lokon,
 
 Mia najbaro alttenore ekkantis malgajsonan burlakan1
 
-kanton; ĉiuj aliaj ˛ore kunkantis: 1 Burlakoj estis apudvolgaj laboristoj, kiuj en la epoko, kiam vaporŝipoj ankoraŭ ne ekzistis tie, multope tirtrenadis ŝipojn kaj barkojn per ŝnurego, irante laŭ la bordo kontraŭ la fluo de la rivero.
+kanton; ĉiuj aliaj ĥore kunkantis: 1 Burlakoj estis apudvolgaj laboristoj, kiuj en la epoko, kiam vaporŝipoj ankoraŭ ne ekzistis tie, multope tirtrenadis ŝipojn kaj barkojn per ŝnurego, irante laŭ la bordo kontraŭ la fluo de la rivero.
 
 
 Verda kverkarbaro, ho, ne bruu,
@@ -1743,7 +1743,7 @@ Mi estis tre scivola scii, pri kio mia vartisto elpensis skribi al Pugaĉov.
 La ĉefsekretario laŭte eksilabis jenon:
 
 
-”Duąlatoj, unu el kruda kalikoto, alia el striita silko, sume 6 rublojn …”
+”Duĥlatoj, unu el kruda kalikoto, alia el striita silko, sume 6 rublojn …”
 
 ”Kio tio estas?” diris Pugaĉov, sulkigante la frunton.
 
@@ -1937,7 +1937,7 @@ Li transdonis al mi falditan paperon kaj tuj forgalopis. Mi malvolvis ĝin kaj t
 
 vi ĉiam estas preta helpi al ĉiu. Mi petegas Dion, ke atingu vin ĉi tiu mia letero. Maksimiĉ promesis liveri ĝin al vi. Palaŝka aŭdis de Maksimiĉ, ke li ofte vidas vin dum eliratakoj, kaj ke vi vin tute ne gardas kaj ne pensas pri tiuj, kiuj plorante preĝas al Dio por vi. Longe mi estis malsana. Kiam mi resaniĝis, Aleksej Ivanoviĉ, kiu nun estas nia komandanto anstataŭ mia karmemora patro, devigis patron Gerasimon elliveri min al li, minacante per Pu-gaĉov. Mi loĝas en nia estinta domo sub gardo. Aleksej Ivanoviĉ devigas min fariĝi lia edzino. Li diras, ke li savis al mi la vivon, ĉar li ne perfidis la trompaĵon de Akulina Pamfilovna, kiam ŝi estis diranta al la rabisto, ke mi estas ŝia nevino. Sed por mi estus pli facile morti, ol fariĝi edzino de tia homo, kia estas Aleksej Ivanoviĉ. Li traktas min kruelege kaj minacas, ke se mi ne ŝanĝos mian decidon kaj ne konsentos, li forveturigos min en la tendar-on de Pugaĉov, kaj tie mi havos la saman sorton kiel Elizabeto
 
-˘arlova. Mi petis lin lasi min pripensi. Li konsentis atendi ankoraŭ tri tagojn, sed se mi post tri tagoj ne edziniĝos je li, li min plu ne indulgos. Kara Petro Andreiĉ! vi sola estas mia protektanto.
+Ĥarlova. Mi petis lin lasi min pripensi. Li konsentis atendi ankoraŭ tri tagojn, sed se mi post tri tagoj ne edziniĝos je li, li min plu ne indulgos. Kara Petro Andreiĉ! vi sola estas mia protektanto.
 
 Defendu min, malfeliĉan! Petegu la generalon kaj ĉiujn estrojn plej urĝe sendi al mi helpon, kaj ankaŭ vi mem alveturu ĉi tien se eble.
 
@@ -2078,7 +2078,7 @@ Mi ne sciis, kion respondi. Pugaĉov, supozante, ke mi ne volas paroli ĉe atest
 
 Mi ĵetis flankan rigardon al la favoratoj de la uzurpulo.
 
-Unu el ili, maldikega kurbiĝinta maljunulo kun griza barbeto, prezentis nenion rimarkindan, krom la helblua rubando, metita ĉirkaŭŝultre super lia griza kamparana kaftano. Sed neniam en mia vivo mi forgesos lian kamaradon. Li estis altkreska, plenkorpa kaj larĝoŝultra kaj ŝajnis al mi proksimume kvardekkvinjara. Densa flavruĝa barbo, grizaj brilantaj okuloj, nazo sen naztruoj kaj iaj ruĝetaj makuloj sur la frunto kaj vangoj havigis al lia varioldifektita larĝosta vizaĝo nepriskribeblan esprimon. Li surhavis ruĝan ĉemizon, kirgizan ąlaton kaj kozakan sakpantalonon. La unua (kiel mi poste eksciis) estis forkurinta kaporalo Bjeloborodov; la dua estis Afonasij Sokolov, nomata ˘lopuŝa, ekzilita krimulo, kiu jam tri fojojn forkuris el siberiaj minejoj. Malgraŭ mia grandega ekscito, la societo, en kiu mi min tiel neatendite vidis, distris mian imagon. Sed Pugaĉov revenigis min al la realaĵo per sia demando:
+Unu el ili, maldikega kurbiĝinta maljunulo kun griza barbeto, prezentis nenion rimarkindan, krom la helblua rubando, metita ĉirkaŭŝultre super lia griza kamparana kaftano. Sed neniam en mia vivo mi forgesos lian kamaradon. Li estis altkreska, plenkorpa kaj larĝoŝultra kaj ŝajnis al mi proksimume kvardekkvinjara. Densa flavruĝa barbo, grizaj brilantaj okuloj, nazo sen naztruoj kaj iaj ruĝetaj makuloj sur la frunto kaj vangoj havigis al lia varioldifektita larĝosta vizaĝo nepriskribeblan esprimon. Li surhavis ruĝan ĉemizon, kirgizan ĥlaton kaj kozakan sakpantalonon. La unua (kiel mi poste eksciis) estis forkurinta kaporalo Bjeloborodov; la dua estis Afonasij Sokolov, nomata Ĥlopuŝa, ekzilita krimulo, kiu jam tri fojojn forkuris el siberiaj minejoj. Malgraŭ mia grandega ekscito, la societo, en kiu mi min tiel neatendite vidis, distris mian imagon. Sed Pugaĉov revenigis min al la realaĵo per sia demando:
 
 ”Diru do, pro kiuj aferoj vi forlasis Orenburgon?”
 
@@ -2097,7 +2097,7 @@ La okuloj de Pugaĉov ekbrilis:
 
 ”Mi lin punos!” minace diris Pugaĉov, ”li sciu, ĉu iu rajtas en mia regno fari perfortaĵon kaj ofendi mian popolon. Mi ordonos pendigi lin!”
 
-”Permesu al mi diri vorton,” diris ˘lopuŝa per raŭka voĉo,
+”Permesu al mi diri vorton,” diris Ĥlopuŝa per raŭka voĉo,
 
 ”vi trorapidis, nomante ŝvabrinon citadelestro, nun vi tro-rapidas, volante lin pendigi. Vi jam ofendis la kozakojn per tio, ke vi donacis al ili nobelon kiel estron; ne fortimigu do nun la nobelojn, ekzekutante ŝvabrinon pro nura kalumniaĵo!”
 
@@ -2124,7 +2124,7 @@ La uzurpulo parolis la veron, sed, memorante mian ĵurde-venan devon, mi penis n
 
 … Se vi volas pendigi ŝvabrinon, bonvolu kune pendigi ankaŭ ĉi tiun bravulaĉon, por ke ne fariĝu maljustaĵo!”
 
-La parolo de la malbeninda maljunulaĉo ŝajne igis Pugaĉovon ŝanceliĝi. Je mia feliĉo, ˘lopuŝa sin montris kontraŭa al la opinio de sia kamarado.
+La parolo de la malbeninda maljunulaĉo ŝajne igis Pugaĉovon ŝanceliĝi. Je mia feliĉo, Ĥlopuŝa sin montris kontraŭa al la opinio de sia kamarado.
 
 
 ”ĉesu, Naumiĉ1,” li diris, ”ĉiam vi volas nur pendigi kaj senkapigi. Kia heroo, oni bonvolu rigardi! Apenaŭ vivanta laŭaspekte, vi ja vere rigardas jam en vian tombon2, tamen vi ĉiam estas preta pereigi aliulojn. ĉu ne sufiĉe da sango jam ŝarĝas vian konsciencon?”
@@ -2133,15 +2133,15 @@ La parolo de la malbeninda maljunulaĉo ŝajne igis Pugaĉovon ŝanceliĝi. Je m
 
 ”pro kio via hodiaŭa kompatemo?”
 
-”Vi estas prava,” respondis ˘lopuŝa, ”ankaŭ mi estas peka: ĉi tiu mano (li pugnigis sian malmolan manon kaj, suprenlev-inte la manikon, nudigis la haroriĉan brakon) ankaŭ estas kulpa pri verŝado de kristana sango. Sed mi pereigis malamikojn, ne gastojn; mi mortigis en nigra arbaro aŭ meze de la vojo, sed ne hejme sidante post la forno; mi mortigis per hakilo kaj kistenjo3, sed mi ne aŭskultis virinaĉajn kalumniojn.”
+”Vi estas prava,” respondis Ĥlopuŝa, ”ankaŭ mi estas peka: ĉi tiu mano (li pugnigis sian malmolan manon kaj, suprenlev-inte la manikon, nudigis la haroriĉan brakon) ankaŭ estas kulpa pri verŝado de kristana sango. Sed mi pereigis malamikojn, ne gastojn; mi mortigis en nigra arbaro aŭ meze de la vojo, sed ne hejme sidante post la forno; mi mortigis per hakilo kaj kistenjo3, sed mi ne aŭskultis virinaĉajn kalumniojn.”
 
 La maljunulo sin forturnis, murmurante: ”disŝiritaj naztruoj …”
 
-”Kion vi tie murmuras, maljunulaĉo?” kriis ˘lopusa; ”mi montros al vi la disŝiritajn naztruojn; atendu, venos ankaŭ via tempo: se Dio volas, vi ankaŭ konatiĝos kun la varmega pinĉilo … Dume, gardu vin, ke mi ne elŝiru vian barbaĉon …”
+”Kion vi tie murmuras, maljunulaĉo?” kriis Ĥlopusa; ”mi montros al vi la disŝiritajn naztruojn; atendu, venos ankaŭ via tempo: se Dio volas, vi ankaŭ konatiĝos kun la varmega pinĉilo … Dume, gardu vin, ke mi ne elŝiru vian barbaĉon …”
 
 ”Sinjoroj generaloj!” gravmiene diris Pugaĉov, ”ĉesu inter-disputi. Ne estus malfeliĉo, se ĉiuj Orenburgaj hundaĉoj balancus la piedojn sub unu pendigila transtrabo, sed estus malfeliĉo, se niaj virhundoj sin intermordus. Nu, nu, repaciĝu!”
 
-˘lopuŝa kaj Bjeloborodov, ne dirante vorton, malafable 1 Patra nomo, do lia patro estis nomata Naum: en Rusujo oni ofte nomas maljunajn personojn per ilia nura patra nomo.
+Ĥlopuŝa kaj Bjeloborodov, ne dirante vorton, malafable 1 Patra nomo, do lia patro estis nomata Naum: en Rusujo oni ofte nomas maljunajn personojn per ilia nura patra nomo.
 
 2 Rusa esprimo.
 
@@ -2164,7 +2164,7 @@ Ni vin geedzigos, ni festenos okaze de via geedziĝo!” Kaj sin turnante al Bje
 
 Mi volonte forrifuzus la proponitan honoron, sed nenio estis farebla. Du junaj kozakinoj, filinoj de la dommastro, kovris la tablon per blanka tablotuko, alportis panon, fiŝsupon kaj kelkajn botelegojn da brando kaj biero, kaj la duan fojon mi estis manĝonta kun Pugaĉov kaj liaj teruraj kamaradoj.
 
-La orgio, kies nevola atestanto mi estis, daŭris ĝis malfrua nokto. Fine ebrieco ekposedis la kunfestantojn. Pugaĉov side dormetis. Liaj kamaradoj leviĝis kaj per signoj komprenigis al mi, ke mi lin forlasu. Mi kune kun ili eliris el la domo. Laŭ ordono de ˘lopuŝa la gardostaranto kondukis min en la oficejon, kie mi trovis Saveljiĉon, kaj kie oni nin ambaŭ enŝlosis. Mia vartisto estis tiel mirigita de ĉio okazinta, ke li eĉ pri nenio min demandis. Li kuŝiĝis en la mallumo kaj longe mal-dormis, ofte ekspirante kaj ekĝemante, fine li ekronkis, dum mi enprofundiĝis en meditado, kio ne permesis al mi dormeti eĉ por momento.
+La orgio, kies nevola atestanto mi estis, daŭris ĝis malfrua nokto. Fine ebrieco ekposedis la kunfestantojn. Pugaĉov side dormetis. Liaj kamaradoj leviĝis kaj per signoj komprenigis al mi, ke mi lin forlasu. Mi kune kun ili eliris el la domo. Laŭ ordono de Ĥlopuŝa la gardostaranto kondukis min en la oficejon, kie mi trovis Saveljiĉon, kaj kie oni nin ambaŭ enŝlosis. Mia vartisto estis tiel mirigita de ĉio okazinta, ke li eĉ pri nenio min demandis. Li kuŝiĝis en la mallumo kaj longe mal-dormis, ofte ekspirante kaj ekĝemante, fine li ekronkis, dum mi enprofundiĝis en meditado, kio ne permesis al mi dormeti eĉ por momento.
 
 Matene oni venis kaj vokis min al Pugaĉov. Mi ekiris. ĉe lia pordego staris sledo kun tri aljungitaj tataraj ĉevaloj. Sur la strato amasiĝis la popolo. En la vestiblo mi renkontis Pugaĉovon, porvojaĝe vestitan per pelto kaj kirgiza ĉapo. Liaj hieraŭaj kunuloj estis apud li, sed hodiaŭ ilia konduto estis plaĉa, tute kontraŭa al ĉio, kies atestanto mi estis hieraŭ vespere.
 
@@ -2518,7 +2518,7 @@ Saveljiĉ venis por senvestigi min; mi diris al li, ke morgaŭ li estu preta da�
 
 Konante la obstinecon de mia vartisto, mi preferis konsen-tigi lin per karesoj kaj sincereco.
 
-”Mia kara amiko, Ar˛ipo Saveljiĉ,” mi diris. ”Bonvolu ne rifuzi, estu mia bonfaronto. Servistoj ne mankos al mi ĉi tie, sed mi ne restos trankvila, se Marja Ivanovna veturos sen vi. Ser-1 Kruda rusa esprimo, preskaŭ insulta.
+”Mia kara amiko, Arĥipo Saveljiĉ,” mi diris. ”Bonvolu ne rifuzi, estu mia bonfaronto. Servistoj ne mankos al mi ĉi tie, sed mi ne restos trankvila, se Marja Ivanovna veturos sen vi. Ser-1 Kruda rusa esprimo, preskaŭ insulta.
 
 
 vante al ŝi, vi servos ankaŭ al mi, ĉar mi definitive decidis edziĝi je ŝi tuj, kiam tion permesos la cirkonstancoj.”
@@ -2561,7 +2561,7 @@ ke Pugaĉov konkeris Hazanjon1 kaj marŝas kontraŭ Moskvo, kaj tio maltrankvili
 
 Mi ne intencas priskribi nian militan marŝadon kaj la epi-logon de tiu milito. Mi diru nur per malmultaj vortoj, ke niaj suferoj atingis la ekstremon. Administrantaro ĉie forestis; lo-kaj taĉmentoj sin kaŝis en arbaroj. Rabistaj bandoj ĉie furiozis; estroj de apartaj taĉmentoj aŭtokrate disdonis punojn kaj favorojn; la stato de tiu vasta teritorio, sur kiu furiozis la in-cendio2, estis terura … Gardu nin Dio vidi rusan ribelon, sensencan kaj senindulgan!
 
-Pugaĉov forkuris, persekutata de Ivan Ivanoviĉ Mięlson.
+Pugaĉov forkuris, persekutata de Ivan Ivanoviĉ Miĥlson.
 
 Baldaŭ ni sciiĝis, ke li estas definitive venkobatita. Fine Zurin ricevis la sciigon, ke Pugaĉov estas militkaptita, kaj la ordonon haltigi nian marŝadon. La milito estis finita. Fine mi estis povonta veturi al miaj gepatroj. La penso ĉirkaŭpreni ilin, vidi Marjan Ivanovnan, pri kiu mi havis neniujn sciigojn, min entuziasmigis. Mi saltis kiel infano. Zurin ridetis kaj parolis, levante la ŝultrojn: ”Ne, vi ne plu estas savebla! Vi edziĝos kaj pereos pro nenio!”
 
@@ -2659,7 +2659,7 @@ Pasis kelkaj semajnoj. Subite la patro ricevis leteron el Peterburgo de nia pare
 
 ĉi tiu neatendita frapo estis preskaŭ mortiga por mia patro. Lia tuta forteco ekŝanceliĝis, kaj lia ĉagreno (ordinare senparola) elverŝiĝis per maldolĉa plendado.
 
-”Kiel?” li ripetadis indignante, ”mia filo partoprenis la kriman agadon de Pugaĉov! Dio favorkora! Kion mi ĝisvivis! La imperiestrino bonvolis liberigi lin de ekzekuto! ĉu tio povas malpezigi mian koron? Ne la ekzekuto teruras: mia praavo mortis sur eŝafodo, defendante tion, kion li konsideris sanktaĵo de sia konscienco; mia patro estis suferanta kune kun Volinskij kaj ˘ruŝĉov1. Sed se nobelo rompas sian ĵurprome-1 Ambaŭ estis progresemaj grandsinjoroj ĉe imperiestrino Anna Ivanovna: akuzitaj de siaj politikaj malamikoj, ili mortis sur eŝafodo 1740.
+”Kiel?” li ripetadis indignante, ”mia filo partoprenis la kriman agadon de Pugaĉov! Dio favorkora! Kion mi ĝisvivis! La imperiestrino bonvolis liberigi lin de ekzekuto! ĉu tio povas malpezigi mian koron? Ne la ekzekuto teruras: mia praavo mortis sur eŝafodo, defendante tion, kion li konsideris sanktaĵo de sia konscienco; mia patro estis suferanta kune kun Volinskij kaj Ĥruŝĉov1. Sed se nobelo rompas sian ĵurprome-1 Ambaŭ estis progresemaj grandsinjoroj ĉe imperiestrino Anna Ivanovna: akuzitaj de siaj politikaj malamikoj, ili mortis sur eŝafodo 1740.
 
 
 son, kuniĝas kun rabistoj, murdistoj kaj forkurintaj servutuloj … Honto kaj malhonoro por nia familio!”

@@ -2023,7 +2023,7 @@ estas tute kontenta kun la ekzisto. Povas esti komenco de neŭrastenio.”
 
 ”Ho, terure, mi ne sciis, ke ĝi estas infekta,” diris Rodney.
 
-En proksima urbo li igis meąnikiston esplori la aŭton. Tiu trovis, ke la viro, kiu faris la ŝmiron, forgesis kontroli unu ŝraŭbon en la transmisiila skatolo kaj ke preskaŭ ĉiu oleo el-fluis. Rodney decidis, ke la gnita nomo de Glogo estu ŝanĝita de Generalo Grant al ’Plej bona difektesploristo’. Li diris, ke unu gnomo en la malantaŭa sidloko baldaŭ apartenu al la norma ekipaĵo por ĉiuj aŭtomobilistoj.
+En proksima urbo li igis meĥnikiston esplori la aŭton. Tiu trovis, ke la viro, kiu faris la ŝmiron, forgesis kontroli unu ŝraŭbon en la transmisiila skatolo kaj ke preskaŭ ĉiu oleo el-fluis. Rodney decidis, ke la gnita nomo de Glogo estu ŝanĝita de Generalo Grant al ’Plej bona difektesploristo’. Li diris, ke unu gnomo en la malantaŭa sidloko baldaŭ apartenu al la norma ekipaĵo por ĉiuj aŭtomobilistoj.
 
 Ili komencis la novan veturon. ”Minesoto aŭ bankroto”
 

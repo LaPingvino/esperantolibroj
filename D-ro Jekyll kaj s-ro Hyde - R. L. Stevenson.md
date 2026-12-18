@@ -242,7 +242,7 @@ Sed li retenis siajn sentojn kaj nur gruntis dankon pro la dono de la adreso.
 
 —Ni havas komunajn amikojn, diris sinjoro Utterson.
 
-—Komunajn amikojn! e˛is sinjoro Hyde iom raŭke. Kiuj ili estas?
+—Komunajn amikojn! eĥis sinjoro Hyde iom raŭke. Kiuj ili estas?
 
 —Jekyll ekzemple, diris la advokato.
 
@@ -257,7 +257,7 @@ timemo kaj trokuraĝo, kaj li parolis per raŭka mallaŭta kaj iom rompita voĉo
 
 —Devas esti io plia, diris al si la perpleksita sinjoro. Estas ja io plia, se mi povus por ĝi eltrovi nomon. Dio min benu! la viro ŝajnas apenaŭ homa. lo troglodita, ni diru? aŭ ĉu estas tie nur la radiado de malpura animo, kiu tiel traspiras kaj trans-figuras sian argilan loĝejon? La lasta, mi pensas; ĉar, ho mia malfeliĉa maljuna Harry Jekyll! se mi iam legis sur vizaĝo la subskribon de Satano, estas sur tiu de via nova amiko.
 
-ĉirkaŭ la angulo de la flankstrato estis placo kun antikvaj, belaspektaj domoj, jam plejparte kadukiĝintaj el ilia antaŭa gloro, luigiataj po etaĝo; kaj apartamentoj al homoj el ĉiuj specoj kaj cirkonstancoj: mapgravuristoj, ar˛itektoj, malbon-reputaciaj advokatoj, kaj agentoj de obskuraj entreprenoj.
+ĉirkaŭ la angulo de la flankstrato estis placo kun antikvaj, belaspektaj domoj, jam plejparte kadukiĝintaj el ilia antaŭa gloro, luigiataj po etaĝo; kaj apartamentoj al homoj el ĉiuj specoj kaj cirkonstancoj: mapgravuristoj, arĥitektoj, malbon-reputaciaj advokatoj, kaj agentoj de obskuraj entreprenoj.
 
 Unu konstruaĵo, tamen, la dua for de la angulo, estis ankoraŭ tute okupata; kaj, antaŭ ĝia pordo, kiu portis grandan ŝajnon de riĉeco kaj komforto, kvankam ĝi estis nun envolvita en mallumo, krom ĉe fenestreto super ĝi, sinjoro Utterson haltis kaj frapis. Bone vestita, maljuneta servisto malfermis la pordon.
 
@@ -293,7 +293,7 @@ Kaj la advokato ekiris al sia hejmo kun tre malgaja koro.
 
 —Malfeliĉa Harry Jekyll, li pensis, miaj pensoj min trompas se li ne perdiĝas en profundajn akvojn! Li estis tre sovaĝa, kiam li estis juna, antaŭ tre longe, ja vere, sed en la leĝaro de Dio stato de limigo ne ekzistas. Ha! devas esti tio; la fantomo de iu malnova peko — la kancero de iu kaŝita malhonoro, puno venanta, pede claudo, jarojn post kiam la memoro forgesis kaj la memamo pardonis la kulpon.
 
-Kaj la advokato, timigita de la penso, zorgmeditis dum iom da tempo pri sia propra pasinta vivo, serĉante en ĉiuj anguloj de sia memoro, timante ke, hazarde, ia malnova peko el tie saltu al la lumo. Lia estinta vivo estis sufiĉe senkulpa; malmultaj homoj povus legi la ar˛ivojn de sia vivo kun malpli da antaŭtimo. Li, tamen, estis humiligita ĝis la polvo pro la multaj malbonaĵoj, kiujn li iam faris, kaj relevita en sobran kaj timoplenan dankemon pro tiuj multaj, kiujn li estis preskaŭ farinta, sed tamen evitinta. Kaj poste, revenante al sia antaŭa temo, li nlumigis radio de espero.
+Kaj la advokato, timigita de la penso, zorgmeditis dum iom da tempo pri sia propra pasinta vivo, serĉante en ĉiuj anguloj de sia memoro, timante ke, hazarde, ia malnova peko el tie saltu al la lumo. Lia estinta vivo estis sufiĉe senkulpa; malmultaj homoj povus legi la arĥivojn de sia vivo kun malpli da antaŭtimo. Li, tamen, estis humiligita ĝis la polvo pro la multaj malbonaĵoj, kiujn li iam faris, kaj relevita en sobran kaj timoplenan dankemon pro tiuj multaj, kiujn li estis preskaŭ farinta, sed tamen evitinta. Kaj poste, revenante al sia antaŭa temo, li nlumigis radio de espero.
 
 —Tiu ĉi sinjoro Hyde, se oni lin esplorus, li pensis, devas ja havi siajn proprajn sekretojn; nigrajn sekretojn, laŭ sia mieno; sekretojn kompare al kiuj la plej malbonaj de malfeliĉa Jekyll estus kvazaŭ sunlumo. La afero ne povas daŭrigi tiel, kiel estas. Mi malvarmiĝas, kiam mi pensas pri tiu ĉi estaĵo rampanta kiel ŝtelisto al la lito de Harry! Malfeliĉa Harry, kia vekiĝo! Kaj la danĝero! ĉar se tiu ĉi Hyde suspektas la ekzis-ton de la testamento, li povos malpacienciĝi pro deziro heredi. Ha, mi devos prizorgi la taskon, — se nur Jekyll tion al mi permesos, li aldonis. ĉar denove li vidis antaŭ sia interna okulo, klarajn kiel diafanaĵo, la strangajn kondiĉojn de la testamento.
 
@@ -413,9 +413,9 @@ Tiu ĉi lasta afero, tamen, ne estis tiel facila; ĉar sinjoro Hyde havis malmul
 
 La okazaĵo pri la letero
 
-Estis malfrue en la posttagmezo, kiam sinjoro Utterson alvenis al la pordo de doktoro Jekyll, kie li estis tuj enlasi-ta de Poole kaj kondukita malsupren preter la kuirejo kaj trans korton, kiu iam estis ĝardeno, ĝis la konstruaĵo, kiun oni nomis indiferente, la laboratorio aŭ dissekca ĉambro. La doktoro aĉetis la domon de la heredintoj de fama ˛irurgo; kaj ĉar liaj propraj gustoj estis pli ęmiaj ol anatomiaj, li ŝanĝis la uzon de la konstruaĵo en la malantaŭa parto de la ĝardeno.
+Estis malfrue en la posttagmezo, kiam sinjoro Utterson alvenis al la pordo de doktoro Jekyll, kie li estis tuj enlasi-ta de Poole kaj kondukita malsupren preter la kuirejo kaj trans korton, kiu iam estis ĝardeno, ĝis la konstruaĵo, kiun oni nomis indiferente, la laboratorio aŭ dissekca ĉambro. La doktoro aĉetis la domon de la heredintoj de fama ĥirurgo; kaj ĉar liaj propraj gustoj estis pli ĥmiaj ol anatomiaj, li ŝanĝis la uzon de la konstruaĵo en la malantaŭa parto de la ĝardeno.
 
-Estis la unua fojo, ke la advokato estis akceptita en tiu parto de la loĝejo de sia amiko; li observis la malluman senfene-stran konstruaĵon kun scivolo kaj ĉirkaŭrigardis kun malagrabla sento de strangeco, dum li transiris la operacian teatron, iam amase plenigitan del fervoraj studentoj, nun mal-plenan kaj silentan, kun la tabloj ŝarĝitaj de ęmiaj aparatoj, la planko kovrita de kestoj kaj pakpajlo, kaj la lumo malkla-re falanta tra la tegmenta kupolo. ĉe la alia flanko, ŝtuparo kondukis supren al pordo kovrita de ruĝa ŝtofaĵo, kaj tra tiu sinjoro Utterson estis fine akceptita en la kabineton de la doktoro. Estis granda ĉambro, ĉirkaŭgarnita per vitraj ŝrankoj, meblita interalie per spegulego kaj skribtablo, kaj rigardanta sur la korton per tri polvokovritaj fenestroj kun feraj baroj. Fajro brulis en la kameno, bruligita lampo staris sur la kamenbreto, ĉar eĉ en la domoj la nebulo komencis kuŝi dense, kaj tie, proksimege de la varmo, sidis doktoro Jekyll, ŝajne morte malsana. Li ne stariĝis por akcepti sian vizitanton, sed etendis malvarme la manon kaj bonvenigis lin per ŝanĝita voĉo.
+Estis la unua fojo, ke la advokato estis akceptita en tiu parto de la loĝejo de sia amiko; li observis la malluman senfene-stran konstruaĵon kun scivolo kaj ĉirkaŭrigardis kun malagrabla sento de strangeco, dum li transiris la operacian teatron, iam amase plenigitan del fervoraj studentoj, nun mal-plenan kaj silentan, kun la tabloj ŝarĝitaj de ĥmiaj aparatoj, la planko kovrita de kestoj kaj pakpajlo, kaj la lumo malkla-re falanta tra la tegmenta kupolo. ĉe la alia flanko, ŝtuparo kondukis supren al pordo kovrita de ruĝa ŝtofaĵo, kaj tra tiu sinjoro Utterson estis fine akceptita en la kabineton de la doktoro. Estis granda ĉambro, ĉirkaŭgarnita per vitraj ŝrankoj, meblita interalie per spegulego kaj skribtablo, kaj rigardanta sur la korton per tri polvokovritaj fenestroj kun feraj baroj. Fajro brulis en la kameno, bruligita lampo staris sur la kamenbreto, ĉar eĉ en la domoj la nebulo komencis kuŝi dense, kaj tie, proksimege de la varmo, sidis doktoro Jekyll, ŝajne morte malsana. Li ne stariĝis por akcepti sian vizitanton, sed etendis malvarme la manon kaj bonvenigis lin per ŝanĝita voĉo.
 
 —Kaj nun, diris sinjoro Utterson, tuj post la eliro de Poole, vi aŭdis la novaĵon, ĉu ne?
 
@@ -633,7 +633,7 @@ Venu do; prenu vian ĉapelon kaj faru kun ni viglan promena-don.
 
 —Nu, do, diris la advokato bonkore, ni ne povos pli bone fari, ol resti tie ĉi kaj paroli kun vi de kie ni estas.
 
-—Tiun proponon mi jus estis riskonta, respondis la doktoro kun rideto. Sed apenaŭ la parolo eliris el lia bußo, la rideto estis forfrapita el lia vizaĝo kaj sekvita de esprimo tiel profunde terura kaj malespera, ke ĝi glaciigis la sangon al la du sinjoroj malsupre. Ili ĝin vidis nur dum momento, ĉar la fenestro estis rapide malsuprentirita; sed la vido sufiĉis, kaj ili sin turnis kaj forlasis la korton sen vorto. Silente, ankaŭ, ili trairis la flankstraton, kaj nur veninte en apudan straton, sinjoro Utterson turnis sin por rigardi sian kunulon. Ili estis am-baŭ palaj, kaj estis signo de terurego en iliaj okuloj.
+—Tiun proponon mi jus estis riskonta, respondis la doktoro kun rideto. Sed apenaŭ la parolo eliris el lia buŝo, la rideto estis forfrapita el lia vizaĝo kaj sekvita de esprimo tiel profunde terura kaj malespera, ke ĝi glaciigis la sangon al la du sinjoroj malsupre. Ili ĝin vidis nur dum momento, ĉar la fenestro estis rapide malsuprentirita; sed la vido sufiĉis, kaj ili sin turnis kaj forlasis la korton sen vorto. Silente, ankaŭ, ili trairis la flankstraton, kaj nur veninte en apudan straton, sinjoro Utterson turnis sin por rigardi sian kunulon. Ili estis am-baŭ palaj, kaj estis signo de terurego en iliaj okuloj.
 
 —Dio nin pardonu! Dio nin pardonu! diris sinjoro Utterson.
 
@@ -683,7 +683,7 @@ Penu diri al mi, kio estas.
 
 La sola respondo de sinjoro Utterson estis leviĝi kaj preni sian ĉapelon kaj superveston; sed li rimarkis kun miro la altan gradon de kontentiĝo, kiu esprimiĝis sur la vizaĝo de la servisto, kaj konstatis eble kun ne malpli da miro, ke la vino estis ankoraŭ ne gustumita, kiam tiu ĝin remetis sur la tablon por sekvi lin.
 
-La placo, kiam ili tien alvenis, estis plena de vento kaj polvo. Poole, kiu la tutan vojon estis marßanta unu aŭ du paŝojn antaŭe, nun haltis meze de la trotuaro kaj, malgraŭ la malvar-mega vetero, deprenis sian ĉapelon kaj sekigis la frunton per ruĝa naztuko. Sed malgraŭ la rapideco de lia irado, tio ne estis la roso de la ekzercado, kiun li forviŝis, sed malseketo de ia sufokanta angoro; ĉar lia voĉo, kiam li parolis, estis akra kaj rompita, kaj lia vizaĝo pala.
+La placo, kiam ili tien alvenis, estis plena de vento kaj polvo. Poole, kiu la tutan vojon estis marŝanta unu aŭ du paŝojn antaŭe, nun haltis meze de la trotuaro kaj, malgraŭ la malvar-mega vetero, deprenis sian ĉapelon kaj sekigis la frunton per ruĝa naztuko. Sed malgraŭ la rapideco de lia irado, tio ne estis la roso de la ekzercado, kiun li forviŝis, sed malseketo de ia sufokanta angoro; ĉar lia voĉo, kiam li parolis, estis akra kaj rompita, kaj lia vizaĝo pala.
 
 —Nu, sinjoro, li diris, jen ni alvenis, kaj Dio permesu, ke nenio malbona okazis.
 
@@ -712,7 +712,7 @@ Tiam li petis al sinjoro Utterson lin sekvi kaj kondukis lin al la malantaŭa ĝ
 
 —Nun, sinjoro, li diris, venu kiel eble plej senbrue. Mi deziras, ke vi aŭdu, sed ke vi ne estu aŭdata. Kaj vidu, sinjoro, se hazarde li petus al vi eniri, ne faru.
 
-La nervoj de sinjoro Utterson, ĉe tiu neatendita finiĝo, faris salton, kiu preskaŭ renversis lin, sed li reprenis sian kuraĝon kaj sekvis la serviston en la laboratoriejon kaj tra la ˛irurgian teatron, kun ĝia malordo de ujoj kaj boteloj, ĝis la malsupro de la ŝtuparo. Tie Poole signalis al li, ke li staru flanke kaj
+La nervoj de sinjoro Utterson, ĉe tiu neatendita finiĝo, faris salton, kiu preskaŭ renversis lin, sed li reprenis sian kuraĝon kaj sekvis la serviston en la laboratoriejon kaj tra la ĥirurgian teatron, kun ĝia malordo de ujoj kaj boteloj, ĝis la malsupro de la ŝtuparo. Tie Poole signalis al li, ke li staru flanke kaj
 
 
 aŭskultu, dum li mem, demetante la kandelon kaj farante grandan kaj evidentan alvokon al sia decidemo, supreniris la ŝtuparon kaj frapis per iom ŝancelanta mano sur la ruĝan ŝto-faĵon de la kabineta pordo.
@@ -811,7 +811,7 @@ i ja estis simile granda; kaj ĝi havis la saman rapidan mal-pezon de moviĝo; k
 
 —Mi konfesas, ke mi sentis iom da tio, diris sinjoro Utterson.
 
-—Ekzakte, sinjoro, respondis Poole, nu, kiam tiu maskitaĵo saltis kvazaŭ simio el inter la ęmiaĵoj kaj kuregis en la kabineton, tio malsupreniris mian spinon kiel glacio. Ho! mi scias, ke tio ne estas pruvo, sinjoro Utterson, sed homo havas siajn sentojn, kaj mi donas al vi mian biblioĵuron, ke estis sinjoro Hyde.
+—Ekzakte, sinjoro, respondis Poole, nu, kiam tiu maskitaĵo saltis kvazaŭ simio el inter la ĥmiaĵoj kaj kuregis en la kabineton, tio malsupreniris mian spinon kiel glacio. Ho! mi scias, ke tio ne estas pruvo, sinjoro Utterson, sed homo havas siajn sentojn, kaj mi donas al vi mian biblioĵuron, ke estis sinjoro Hyde.
 
 —Jes, jes, diris la advokato, miaj timoj inklinas al la sama konkludo. Malbono, mi timas, malbono devis nepre naskiĝi el tiu kunligo. Jes, vere, mi vin kredas, mi kredas, ke malfeliĉa Harry estas murdita, kaj mi kredas, ke lia murdinto (pro
 
@@ -866,7 +866,7 @@ Poole svingis la hakilon super sian ŝultron; la bato skuis la konstruaĵon, kaj
 
 fendiĝis kaj saltis la kadro; kvarfoje falis la bato, sed la ligno estis kuntenema kaj la metalaĵoj estis de bona kvalito; nur post la kvina bato disrompiĝis la seruro, kaj la ruinoj de la pordo falis internen sur la tapiŝon.
 
-La sieĝantoj, timigitaj de sia propra tumulto kaj de la silento kiu sekvis, stariĝis iom malantaŭen kaj rigardis internen. Tie antaŭ iliaj okuloj estis la kabineto en la trankvila lu-mo de la lampo, bona fajro ardis kaj kraketis en la fajrujo, la kaldroneto kantis sian kanteton, du-tri tirkestoj estis malfermitaj; paperoj kuŝis nete ordigitaj sur la tablo, kaj pli proksime de la fajro la manĝilaro estis metita por la temanĝo. La plej trankvila ĉambro, oni dirus, kaj se forestus la vitraj ŝrankoj plenaj de ęmiaĵoj, la plej ordinara en Londono tiun nokton. uste en la mezo kuŝis tute tordita korpo de homo, ankoraŭ skuiĝanta. Ili alproksimiĝis piedfingre, turnis ĝin sur
+La sieĝantoj, timigitaj de sia propra tumulto kaj de la silento kiu sekvis, stariĝis iom malantaŭen kaj rigardis internen. Tie antaŭ iliaj okuloj estis la kabineto en la trankvila lu-mo de la lampo, bona fajro ardis kaj kraketis en la fajrujo, la kaldroneto kantis sian kanteton, du-tri tirkestoj estis malfermitaj; paperoj kuŝis nete ordigitaj sur la tablo, kaj pli proksime de la fajro la manĝilaro estis metita por la temanĝo. La plej trankvila ĉambro, oni dirus, kaj se forestus la vitraj ŝrankoj plenaj de ĥmiaĵoj, la plej ordinara en Londono tiun nokton. uste en la mezo kuŝis tute tordita korpo de homo, ankoraŭ skuiĝanta. Ili alproksimiĝis piedfingre, turnis ĝin sur
 
 ĝian dorson kaj vidis la vizaĝon de Edward Hyde. Li estis vestita en vestoj multe tro grandaj por li, vestoj laŭ la staturo de la doktoro, la tendenoj de la vizaĝo ankoraŭ moviĝis vivsim-ile, sed la vivo estis fakte tute for, kaj per la dispremita fiolo en la mano, kaj forta odoro de migdalkernoj, kiu restis en la aero, Utterson sciis, ke li rigardas la korpon de memdetruin-to.
 
@@ -880,7 +880,7 @@ Poole piedfrapis sur la kahelojn de la koridoro.
 
 —ĉi tio ne montras uzadon, rimarkis la advokato.
 
-—Uzadon! e˛is Poole. ĉu vi ne vidas, sinjoro, ke ĝi estas rompita? kvazaŭ iu estus ĝin piedfrapinta.
+—Uzadon! eĥis Poole. ĉu vi ne vidas, sinjoro, ke ĝi estas rompita? kvazaŭ iu estus ĝin piedfrapinta.
 
 —Ha! daŭrigis Utterson, kaj la disrompoj ankaŭ estas ru-stiĝintaj.
 
@@ -888,7 +888,7 @@ La du viroj rigardis unu la alian kun teruro.
 
 —Tio ĉi preteriras mian komprenon, Poole, diris la advokato, ni reiru al la kabineto.
 
-Ili silente supreniris la ŝtuparon, kaj, de tempo al tempo turnante timoplenan rigardon al la korpo, esploris pli zorge la enhavon de la kabineto. Sur unu tablo estis postsignoj de ęmia laborado, diversaj mezuritaj amasetoj de blanka salo kuŝis sur vitraj pelvoj, kvazaŭ por ia eksperimento, ĉe kiu la malfeliĉulo estis malhelpita.
+Ili silente supreniris la ŝtuparon, kaj, de tempo al tempo turnante timoplenan rigardon al la korpo, esploris pli zorge la enhavon de la kabineto. Sur unu tablo estis postsignoj de ĥmia laborado, diversaj mezuritaj amasetoj de blanka salo kuŝis sur vitraj pelvoj, kvazaŭ por ia eksperimento, ĉe kiu la malfeliĉulo estis malhelpita.
 
 —Tiu estas la sama drogo, kiun, mi ĉiam portis al li, diris Poole.
 
@@ -896,7 +896,7 @@ Post tio, en la daŭro de sia esplorado de la ĉambro, la serĉantoj alvenis ĝi
 
 —Tiu ĉi spegulo vidis kelkajn strangaĵojn, sinjoro, murmuris Poole.
 
-—Kaj certe neniun pli strangan ol si mem, e˛is la advoka-to per la sama tono. Por kio Jekyll povus ĝin bezoni? li diris.
+—Kaj certe neniun pli strangan ol si mem, eĥis la advoka-to per la sama tono. Por kio Jekyll povus ĝin bezoni? li diris.
 
 —Tion vi ja povas demandi, sinjoro, diris Poole.
 
@@ -967,7 +967,7 @@ tago je momento por vi la plej oportuna; kaj atendu je noktomezo la denovan alve
 
 Post la lego de tiu ĉi letero, mi decidis, ke mia kolego estas nepre freneza; sed ĝis tiam, kiam tio estos pruvita preter ĉia ebleco de dubo, mi sentis min devigita plenumi lian peton. Ju malpli mi komprenis tiun ĉi konfuzaĵon, des malpli mi trovis min kapabla juĝi pri ĝia graveco; kaj alvokon tiamaniere esprimitan, mi ne povus malatenti sen grava respondeco.
 
-Mi do leviĝis tuj de la tablo, eniris fiakron kaj veturis rekte al la domo de Jekyll. La servisto atendis mian alvenon; li estis ri-cevinta, per la sama livero kiel mi, rekomenditan leteron kun instrukcioj, kaj tuj venigis seruriston kaj ĉarpentiston. Tiuj alvenis jam dum ni parolis; kaj ni iris kune al la ˛irurgia teatro de la iama doktoro Denman, de kie (kiel vi sendube scias) oni plej oportune eniras en la privatan kabineton de doktoro Jekyll. La pordo estis tre fortika, kaj la seruro bonega —
+Mi do leviĝis tuj de la tablo, eniris fiakron kaj veturis rekte al la domo de Jekyll. La servisto atendis mian alvenon; li estis ri-cevinta, per la sama livero kiel mi, rekomenditan leteron kun instrukcioj, kaj tuj venigis seruriston kaj ĉarpentiston. Tiuj alvenis jam dum ni parolis; kaj ni iris kune al la ĥirurgia teatro de la iama doktoro Denman, de kie (kiel vi sendube scias) oni plej oportune eniras en la privatan kabineton de doktoro Jekyll. La pordo estis tre fortika, kaj la seruro bonega —
 
 
 sed fine, post duhora laborado, la pordo staris malfermita. La ŝranko markita E estis neŝlosita; kaj mi eltiris la tirkeston, plenigis ĝin je pajlo, envolvis ĝin en littukon kaj reportis ĝin kun mi al Cavendish Square. Tie mi esploris ĝian enhavon. La pulvoroj estis sufiĉe nete faritaj, sed ne kun la lerteco de profesia drogisto; estis evidente, ke ili estas private faritaj de doktoro Jekyll; kaj malferminte unu el la kovriloj, mi trovis tion, kio ŝajnis al mi simpla kristaleca salo blanka. La botelo, al kiu mi poste turnis la atenton, estis duonplenigita de sangruĝa fluidaĵo tre akra al la flaro, kaj kiu ŝajnis al mi enhavi fosfo-ron kaj ian volatilan eteron. Pri la aliaj ingrediencoj mi ne povis diveni. La libro estis ordinara notlibreto, kaj enhavis malmulton krom serio da datoj. Tiuj kovris periodon de multaj jaroj; sed mi rimarkis, ke la enskriboj ĉesis preskaŭ antaŭ unu jaro kaj tute abrupte. Jen kaj jen mallonga noto estis aldonita al dato, plej ofte ne pli ol nura vorto; ”duobla” okazis eble sesfoje tra tuto de kelkcento da enskriboj; kaj unufoje
@@ -1064,7 +1064,7 @@ estis hipokritulo — miaj ambaŭ flankoj estis tute seriozaj; mi ne estis pli m
 
 ĉi tiuj polusaj ĝemeloj senĉese interbatalas. Kiel do ilin disigi?
 
-is tie atingis miaj pripensadoj, kiam, kiel mi jam diris, la misteron komencis klarigi flanka lumo de la tablo laboratoria. Mi eksentis, pli profunde ol ĝis nun estis dirite, la tremantan nemateriecon, la nebulsimilan ŝanĝiĝemecon de ĉi tiu ŝajne fortika korpo, en kiu ni marŝas vestitaj. Mi konstatis, ke kelkaj ęmiaj agentoj havas la kapablon skui kaj malantaŭentiri tiun karnan vestaĵon, same kiel vento povas skui la kur-tenojn de pavilono. Mi ne nur rekonis mian naturan korpon apartan de la nura aŭro kaj radilumo de kelkaj el la potencoj, el kiuj konsistis mia spirito, sed ankaŭ sukcesis kunmeti drogon, per kiu tiuj potencoj povus esti detronigitaj de ilia supe-reco, kaj per kiu dua formo kaj vizaĝo povus esti anstataŭigitaj, neniel malpli naturaj al mi, pro tio ke ili estis la esprimo de pli malnoblaj elementoj de mia animo.
+is tie atingis miaj pripensadoj, kiam, kiel mi jam diris, la misteron komencis klarigi flanka lumo de la tablo laboratoria. Mi eksentis, pli profunde ol ĝis nun estis dirite, la tremantan nemateriecon, la nebulsimilan ŝanĝiĝemecon de ĉi tiu ŝajne fortika korpo, en kiu ni marŝas vestitaj. Mi konstatis, ke kelkaj ĥmiaj agentoj havas la kapablon skui kaj malantaŭentiri tiun karnan vestaĵon, same kiel vento povas skui la kur-tenojn de pavilono. Mi ne nur rekonis mian naturan korpon apartan de la nura aŭro kaj radilumo de kelkaj el la potencoj, el kiuj konsistis mia spirito, sed ankaŭ sukcesis kunmeti drogon, per kiu tiuj potencoj povus esti detronigitaj de ilia supe-reco, kaj per kiu dua formo kaj vizaĝo povus esti anstataŭigitaj, neniel malpli naturaj al mi, pro tio ke ili estis la esprimo de pli malnoblaj elementoj de mia animo.
 
 Mi hezitis longe antaŭ ol provi praktike tiun ĉi teorion. Mi bone sciis, ke mi riskas morti; pro tio, ke iu drogo, kiu tiel potence regis kaj skuis la citadelon mem de la individueco, povus, per la plej eta parto de superdozo aŭ la plej malmulta maloportuneco pri la momento de elmontro, tute forviŝi tiun nematerian loĝejon, kies ŝanĝon per ĝia efiko mi atendis.
 

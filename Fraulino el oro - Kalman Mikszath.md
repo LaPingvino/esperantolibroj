@@ -43,7 +43,7 @@ Se vi iras tra ĉi tiu urbo, pavimita de la naturo, via ko-ro ĝiselflue pleniĝ
 
 La regiono estas teda, malbela, la vetero malagrabla.
 
-La frosta Szitnya**2**, ”amatino de nuboj”, perforte tiras al siaj sekiĝintaj mamoj siajn amatojn, kien ajn ili klopo-1 Selmecbánya aŭ mallonge Selmec: urbo en Karpatoj, nun: Banska Ôtiavnica en Slovakio.
+La frosta Szitnya**2**, ”amatino de nuboj”, perforte tiras al siaj sekiĝintaj mamoj siajn amatojn, kien ajn ili klopo-1 Selmecbánya aŭ mallonge Selmec: urbo en Karpatoj, nun: Banska Ŝtiavnica en Slovakio.
 
 2 Szitnya: la plej alta monto ĉe Selmecbánya.
 
@@ -190,12 +190,8 @@ Sed la afero farendas kun certa modereco kaj bongu-sto. La ujo devas esti dece s
 
 La opinion de sia meritplena kolego konfesas ankaŭ sinjoro Csemez, sed kun la esenca diferenco, ke la subtenado de la ujo estas nura sensencaĵo; flartabakanto, staranta sur alta ŝtupo de perfekteco certe ne submetas sin al tia koncepto; vera fakulo — dum la superflua tabako faladas — eligas la langon, kaj subkaptas la perdiĝontajn erojn. ĉi tiu estas la sola ĝusta sistemo laŭ sinjoro Csemez, kiun defendi li konsideras sia devo ĉiufo-je, kiam necesas.
 
-Krom ĉi detale konturitan diferencon de opinioj nur profundiĝema esploranto kapablas trovi iomete diferen-cajn ecojn inter ili, ankaŭ kies figuroj, vizaĝoj preskaŭ samformiĝis kun la tempopaso; eĉ la haroj, ekde kiam kavaliro Luppán portas perukon. Malgraŭ tio ni ne konsideras afero superflua, lasi fali kelkajn vortojn por la pli funda konigo de ĉi meritplenaj viroj, prezentante pli de-10
-
-
+Krom ĉi detale konturitan diferencon de opinioj nur profundiĝema esploranto kapablas trovi iomete diferen-cajn ecojn inter ili, ankaŭ kies figuroj, vizaĝoj preskaŭ samformiĝis kun la tempopaso; eĉ la haroj, ekde kiam kavaliro Luppán portas perukon. Malgraŭ tio ni ne konsideras afero superflua, lasi fali kelkajn vortojn por la pli funda konigo de ĉi meritplenaj viroj, prezentante pli detale almenaŭ sinjorojn Csutkás kaj Luppán. Sinjoro profesoro Csemez estas intera fenomeno kaj proporcia mik-saĵo de tiuj du; ĉiuj inteligentaj homoj, eĉ palpe, plej klare orientiĝas pri li.
 *e* LIBRO
-
-tale almenaŭ sinjorojn Csutkás kaj Luppán. Sinjoro profesoro Csemez estas intera fenomeno kaj proporcia mik-saĵo de tiuj du; ĉiuj inteligentaj homoj, eĉ palpe, plej klare orientiĝas pri li.
 
 La identiga priskribo de sinjoro Csutkás, ekstraktita laŭvorte el lia pasporto de la pasinta jaro, estas jena: Religio: Luterana
 
@@ -215,12 +211,8 @@ Ankaŭ per la priskribo de la persono de kavaliro Luppán ni tuj pretos menciant
 
 Kontraŭe, kiom pli vastan kampon malfermas por kontemplado la spirita mondo de ĉi tiuj viroj!
 
-Sinjoro instruisto Csutkás estas fanatika pedagogo, vera Pestalozzi, kiu elirante el plej modernaj principoj fundamentas siajn sukcesojn instruadajn per la amo de siaj disĉiploj, trovas en ĝi sian rekompencon kaj ĝistede fanfaronadas per ĝi. Li parolas malmulte, en silenta en-11
-
-
+Sinjoro instruisto Csutkás estas fanatika pedagogo, vera Pestalozzi, kiu elirante el plej modernaj principoj fundamentas siajn sukcesojn instruadajn per la amo de siaj disĉiploj, trovas en ĝi sian rekompencon kaj ĝistede fanfaronadas per ĝi. Li parolas malmulte, en silenta enprofundiĝo sidadas ĉiuvespere inter siaj du amikoj, nur malofte levas la okulojn, faras laŭ sia konata metodo unu tiron el la tabakujo, kaj silente murmuras: ”Ili kroĉiĝas al mi …”
 *e* LIBRO
-
-profundiĝo sidadas ĉiuvespere inter siaj du amikoj, nur malofte levas la okulojn, faras laŭ sia konata metodo unu tiron el la tabakujo, kaj silente murmuras: ”Ili kroĉiĝas al mi …”
 
 Poste li fermas la okulojn, ŝajnas aŭskulti la amikojn, foje-tempe hm-hm-as kaj kapjesas, certigas ilin perkape, dormetiĝas, vekiĝas, kiel kokino sidanta sur balancilo.
 
@@ -698,7 +690,7 @@ Kristina provis rideti, mordis en la lipojn per siaj blankaj dentetoj, por subpr
 
 —Kiun mi amas? Neniun, Nikolao! Neniun, neniun …
 
-La e˛o de la monto Szitnya rediris dufoje: ”Neniun …”
+La eĥo de la monto Szitnya rediris dufoje: ”Neniun …”
 
 Nikolao ne lasis ŝin, sed dum per unu mano li ŝin for-puŝis impete, per la alia li premis ŝian brakon tiel forte, ke la malfeliĉulino eksiblis pro la akuta doloro. Li ne plu estis homo, sed ĵaluza, sovaĝa besto. Monstro, kiu ne pensas, sed kuntreniĝas de pasioj.
 
@@ -914,12 +906,8 @@ Montrante trankvilon, li stariĝis kaj paŝis antaŭ Csemez.
 
 En la okuloj de Kristina ekbrulis mirinda fajro, kiu —
 
-simile al brulanta kandelo — ŝajnis emani longajn, mal-44
-
-
+simile al brulanta kandelo — ŝajnis emani longajn, mallarĝajn flamojn al la junulo, kiu sub la influo de la bru-laj radioj mallevis sian animitan vizaĝon.
 *e* LIBRO
-
-larĝajn flamojn al la junulo, kiu sub la influo de la bru-laj radioj mallevis sian animitan vizaĝon.
 
 —Ho, Nikolao, — flustris la knabino feliĉe, — tio estas bela, romantika vorto de vi. Amu min tiel forte! Nun mi sentas, kvazaŭ ankaŭ mi vin amus, ankaŭ mi tiel forte vin amus.
 

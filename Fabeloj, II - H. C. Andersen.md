@@ -224,7 +224,7 @@ Vendredo.
 
 Hjalmar ekrigardis al la tablo. Sur ĝi staris la malgranda kartona domo kun lumo en la fenestroj, kaj ĉiuj stanaj soldatoj antaŭtenis la pafilojn antaŭ ĝia pordo. La gefianĉoj sidis, ĉiu apogita al piedo de tablo, tute enpensiĝinte, kaj ili havis ankaŭ sufiĉan kaŭzon por tio. Sed la dio de dormo, vestita per la nigra robo de la avino, plenumis la interedzigan ceremonion. Kiam ĉi tiu estis finita; ĉiuj mebloj en la ĉambro ekkantis la jenan kanton, kiun verkis la krajono. ĝi estis kantata laŭ la melodio de dormosignalo:
 
-˘ore bruu niaj kantoj
+Ĥore bruu niaj kantoj
 
 Por la karaj edziĝantoj!
 
@@ -264,7 +264,7 @@ Sabato.
 
 ”Hodiaŭ vespere ni ne havas tempon por tio,” diris la dio
 
-de dormo kaj etendis super li sian belan ombrelon. ”Rigardu do tiujn ˘inojn!” La tuta ombrelo estis simila al granda ˘ina taso, sur kiu estas prezentitaj bluaj arboj kaj pintaj pontoj kaj malgrandaj ˘inoj, kiuj staras kaj balancas la kapon, ”ĝis morgaŭ ni devas bele ornami la tutan mondon,” diris la dio de dormo, ”ĉar estos ja sankta tago, estos dimanĉo. Mi iros sur la turon de la preĝejo, por vidi, ĉu la malgrandaj spiritoj de la preĝejo frotpurigas la sonorilojn, por ke ilia sonorado bele sonu. Mi iros ankaŭ sur la kampon kaj esploros, ĉu la ventoj forblovas la polvon de la herboj kaj folioj, kaj — kio estas la plej malfacila laboro — mi deprenos ĉiujn stelojn, por ilin poluri. Mi prenos ilin en mian antaŭtukon, sed antaŭe oni
+de dormo kaj etendis super li sian belan ombrelon. ”Rigardu do tiujn Ĥinojn!” La tuta ombrelo estis simila al granda Ĥina taso, sur kiu estas prezentitaj bluaj arboj kaj pintaj pontoj kaj malgrandaj Ĥinoj, kiuj staras kaj balancas la kapon, ”ĝis morgaŭ ni devas bele ornami la tutan mondon,” diris la dio de dormo, ”ĉar estos ja sankta tago, estos dimanĉo. Mi iros sur la turon de la preĝejo, por vidi, ĉu la malgrandaj spiritoj de la preĝejo frotpurigas la sonorilojn, por ke ilia sonorado bele sonu. Mi iros ankaŭ sur la kampon kaj esploros, ĉu la ventoj forblovas la polvon de la herboj kaj folioj, kaj — kio estas la plej malfacila laboro — mi deprenos ĉiujn stelojn, por ilin poluri. Mi prenos ilin en mian antaŭtukon, sed antaŭe oni
 
 devas ilin numeri, kiel ankaŭ la truojn, en kiuj ili sidas tie supre, por ke ili povu poste ricevi denove sian ĝustan lokon, ĉar alie ili ne sidus fortike kaj ni havus tro multe da falsteloj, kiuj falegus unu post la alia!”
 
@@ -682,7 +682,7 @@ malproksime, ĝis la senfineco, sed ĉiuj egale feliĉaj. ĉiuj ili kantis, malg
 
 La najtingalo
 
-En ˘inujo, kiel vi sendube scias, la imperiestro estas ˛ino kaj ĉiuj liaj ĉirkaŭantoj astas ankaŭ ˛inoj. De post la tempo, pri kiu mi rakontos al vi, pasis jam multe da jaroj, sed
+En Ĥinujo, kiel vi sendube scias, la imperiestro estas ĥino kaj ĉiuj liaj ĉirkaŭantoj astas ankaŭ ĥinoj. De post la tempo, pri kiu mi rakontos al vi, pasis jam multe da jaroj, sed
 
 ĝuste tial valoras aŭskulti la historion, ĉar alie oni povus ĝin forgesi. La palaco de la imperiestro estis la plej belega en la mondo, ĝi estis tuta el delikata porcelano, tiel multekosta, sed ankaŭ tiel rompebla, tiel tuŝotima, ke oni devis ĉiam esti tre singarda. En la ĝardeno oni povis vidi la plej rimarkindajn florojn, kaj al la plej belaj el ili estis alligitaj arĝentaj sonoriloj, kiuj senĉese sonoradis, por ke oni ne povu preteriri, ne rimarkante la florojn. ĉio en la ĝardeno de la imperiestro estis aranĝita plej sagace, kaj la ĝardeno estis tiel grandega, ke eĉ la ĝardenisto ne sciis, kie estas ĝia fino. Fervore marŝante, oni venadis el la ĝardeno en plej belegan arbaron kun altaj arboj kaj profundaj lagoj. La arbaro kondukis al la maro, kiu estis blua kaj profunda. Grandaj ŝipoj povis naĝi sub la super-pendantaj branĉoj, kaj en tiuj lastaj loĝis najtingalo, kiu kantadis tiel dolĉe, ke eĉ la malriĉa fiŝkaptisto, kiu tute kaj plene estis okupita de sia profesio, silente kuŝiĝadis kaj aŭskultadis, kiam li, elveturinte en la nokto, por etendi sian reton, aŭdis la najtingalon. ”Mia Dio, kiel bela ĉi tio estas!” li diradis, sed baldaŭ li estis devigata zorgi pri sia profesio, kaj li for-gesadis la birdon. Sed kiam la najtingalo en la sekvanta nokto
 
@@ -749,7 +749,7 @@ Post tio ili ĉiuj elmarŝis al la arbaro, kie la najtingalo ordinare kantadis; 
 
 Poste ekblekis ranoj en la marĉo.
 
-”Belege!” diris la ˛ina palaca predikisto; ”nun mi ĝin aŭdas; tio ĉi sonas ĝuste kiel malgrandaj sonoriletoj de preĝejo!”
+”Belege!” diris la ĥina palaca predikisto; ”nun mi ĝin aŭdas; tio ĉi sonas ĝuste kiel malgrandaj sonoriletoj de preĝejo!”
 
 ”Ne, tio estas ranoj!” diris la kuireja knabineto; ”sed nun mi pensas, ni baldaŭ ĝin aŭdos.”
 
@@ -809,7 +809,7 @@ sur kiu estis skribite: ”Najtingalo!”
 
 ”Jen ni havas novan libron pri nia fama birdo!” diris la imperiestro.
 
-Sed ĝi ne estis libro, ĝi estis malgranda artaĵa objekto, kiu kuŝis en skatolo, artefarita najtingalo, kiu estis kvazaŭ simila al la viva, sed ĉe ĉiuj flankoj estis garnita per diamantoj, ru-benoj kaj safiroj. Se oni streĉtordis la artefaritan birdon, ĝi povis kanti unu el la pecoj, kiujn kantis la efektiva najtingalo, kaj samtempe ĝi movadis la voston supren kaj malsupren kaj brilis de arĝento kaj oro. ĉirkaŭ la kolo ĝi portis rubande-ton sur kiu estis skribite: ”La najtingalo de la imperiestro de Japanujo estas senvalora en komparo kun la najtingalo de la imperiestro de ˘inujo!” ”Belege!” ili ĉiuj diris, kaj tiu, kiu alportis la artefaritan birdon, ricevis tuj la titolon de la imperiestra ĉefa kortega alportisto de najtingaloj.
+Sed ĝi ne estis libro, ĝi estis malgranda artaĵa objekto, kiu kuŝis en skatolo, artefarita najtingalo, kiu estis kvazaŭ simila al la viva, sed ĉe ĉiuj flankoj estis garnita per diamantoj, ru-benoj kaj safiroj. Se oni streĉtordis la artefaritan birdon, ĝi povis kanti unu el la pecoj, kiujn kantis la efektiva najtingalo, kaj samtempe ĝi movadis la voston supren kaj malsupren kaj brilis de arĝento kaj oro. ĉirkaŭ la kolo ĝi portis rubande-ton sur kiu estis skribite: ”La najtingalo de la imperiestro de Japanujo estas senvalora en komparo kun la najtingalo de la imperiestro de Ĥinujo!” ”Belege!” ili ĉiuj diris, kaj tiu, kiu alportis la artefaritan birdon, ricevis tuj la titolon de la imperiestra ĉefa kortega alportisto de najtingaloj.
 
 ”Nun ili kantu kune! Kia belega dueto ĝi estos!”
 
@@ -835,15 +835,15 @@ sed la imperiestro esprimis la opinion, ke nun ankaŭ la viva najtingalo devas i
 
 ”Ili ankaŭ aŭdu ĝian kantadon!” diris la imperiestro; kaj ili
 
-ĝin aŭdis kaj fariĝis tiel gajaj, kvazaŭ ili ebriiĝus per teo, ĉar tio estas tute ˛ina maniero. ”Ho!” ili diris, kaj laŭ sia moro ili levis unu fingron supren kaj balancis la kapon. Sed la malriĉaj fiŝkaptistoj, kiuj aŭdis la veran najtingalon, diris: ”Estas vero, ke tio ĉi sonas tute bele; oni ne povas eĉ nei, ke ekzistas kelka simileco de la melodio, sed io mankas, io; kion mi nur ne scias ĝuste esprimi!”
+ĝin aŭdis kaj fariĝis tiel gajaj, kvazaŭ ili ebriiĝus per teo, ĉar tio estas tute ĥina maniero. ”Ho!” ili diris, kaj laŭ sia moro ili levis unu fingron supren kaj balancis la kapon. Sed la malriĉaj fiŝkaptistoj, kiuj aŭdis la veran najtingalon, diris: ”Estas vero, ke tio ĉi sonas tute bele; oni ne povas eĉ nei, ke ekzistas kelka simileco de la melodio, sed io mankas, io; kion mi nur ne scias ĝuste esprimi!”
 
 La efektiva najtingalo estis ekzilita el la lando kaj regno.
 
 La artefarita birdo havis sian lokon sur silka kuseno, senpere apud la lito de la imperiestro. ĉiuj donacoj, kiujn ĝi ricevis, oro kaj juveloj, kuŝis ĉirkaŭ ĝi, kaj pri la titolo ĝi jam atingis la altecon de grandimperiestra noktotabla kantisto kun la rango de konsilisto de la unua klaso de la maldekstra flanko.
 
-ĉar la imperiestro rigardis kiel plej eminentan tiun flankon, sur kiu troviĝas la koro, kaj la koro eĉ ĉe imperiestro troviĝas sur la maldekstra flanko. Sed la muzikaĵisto verkis dudek-kvin dikajn volumojn pri la artefarita birdo. Tiu ĉi verko estis tiel instruiteca kaj tiel longa, tiel plena de la plej malfacilaj ˛inaj vortoj, ke ĉiuj homoj certigis, ke ili ĝin legis kaj komprenis, ĉar alie oni ja rigardus ilin kiel malsaĝajn, kaj oni piedpremus al ili la ventrojn.
+ĉar la imperiestro rigardis kiel plej eminentan tiun flankon, sur kiu troviĝas la koro, kaj la koro eĉ ĉe imperiestro troviĝas sur la maldekstra flanko. Sed la muzikaĵisto verkis dudek-kvin dikajn volumojn pri la artefarita birdo. Tiu ĉi verko estis tiel instruiteca kaj tiel longa, tiel plena de la plej malfacilaj ĥinaj vortoj, ke ĉiuj homoj certigis, ke ili ĝin legis kaj komprenis, ĉar alie oni ja rigardus ilin kiel malsaĝajn, kaj oni piedpremus al ili la ventrojn.
 
-Tiel la aferoj iris en la daŭro de tuta jaro. La imperiestro, la kortego kaj ĉiuj aliaj ˛inoj sciis ĉiun sonon de la kanto de la artefarita birdo parkere, sed ĝuste tial ili plej alte ĝin ŝatis.
+Tiel la aferoj iris en la daŭro de tuta jaro. La imperiestro, la kortego kaj ĉiuj aliaj ĥinoj sciis ĉiun sonon de la kanto de la artefarita birdo parkere, sed ĝuste tial ili plej alte ĝin ŝatis.
 
 Ili povis mem kunkanti; kaj ili tion faris. La strataj buboj kantadis: ”cicici! klukluklu!” kaj la imperiestro ankaŭ tion kantadis. Ho, estis ĉarmege!
 
@@ -1242,7 +1242,7 @@ La arbo rekonsciiĝis nur tiam, kiam sur la korto, kie oni ĝin demetis kune kun
 
 Tiam venis du servistoj en parada livreo kaj forportis la
 
-abion en grandan belan salonon. ĉirkaŭe sur la muroj pendis portretoj, kaj apud la granda forno staris ˛inaj vazoj kun leonoj sur la kovriloj. Tie staris balancoseĝoj, sofoj kun silka tego, grandaj tabloj, kovritaj de bildolibroj kaj ludiloj kostan-taj multajn centojn da spesmiloj — tiel almenaŭ asertis la infanoj. La abion oni starigis en granda sabloplena vazo, tamen neniu povis rimarki, ke tio estas vazo, ĉar ĉiuflanke ĉirkaŭe ĝi estis kovrita per verda ŝtofo kaj ĝi staris sur granda kolorriĉa tapiŝo. Ho, kiel la arbo tremis! Kio do nun okazos? Venis la servistoj kaj la fraŭlinoj kaj ornamis ĝin. Sur la branĉoj ili pendigis malgrandajn retojn, eltranĉitajn el diverskolora papero; ĉiu reto estis plenigita per sukeraĵoj. Oritaj pomoj kaj juglandoj pendis kvazaŭ alkreskintaj kaj pli ol cent ruĝaj, bluaj kaj blankaj kandeletoj estis alfiksitaj al la branĉoj. Pupoj, kiuj aspektis kiel veraj homoj — la arbo antaŭe neniam vidis tiajn — ŝvebis en la verdaĵo, kaj tute supre, sur la pinto, brilis stelo el orsimila papero. Estis belege, nekompareble belege!
+abion en grandan belan salonon. ĉirkaŭe sur la muroj pendis portretoj, kaj apud la granda forno staris ĥinaj vazoj kun leonoj sur la kovriloj. Tie staris balancoseĝoj, sofoj kun silka tego, grandaj tabloj, kovritaj de bildolibroj kaj ludiloj kostan-taj multajn centojn da spesmiloj — tiel almenaŭ asertis la infanoj. La abion oni starigis en granda sabloplena vazo, tamen neniu povis rimarki, ke tio estas vazo, ĉar ĉiuflanke ĉirkaŭe ĝi estis kovrita per verda ŝtofo kaj ĝi staris sur granda kolorriĉa tapiŝo. Ho, kiel la arbo tremis! Kio do nun okazos? Venis la servistoj kaj la fraŭlinoj kaj ornamis ĝin. Sur la branĉoj ili pendigis malgrandajn retojn, eltranĉitajn el diverskolora papero; ĉiu reto estis plenigita per sukeraĵoj. Oritaj pomoj kaj juglandoj pendis kvazaŭ alkreskintaj kaj pli ol cent ruĝaj, bluaj kaj blankaj kandeletoj estis alfiksitaj al la branĉoj. Pupoj, kiuj aspektis kiel veraj homoj — la arbo antaŭe neniam vidis tiajn — ŝvebis en la verdaĵo, kaj tute supre, sur la pinto, brilis stelo el orsimila papero. Estis belege, nekompareble belege!
 
 ”Hodiaŭ vespere,” diris ĉiuj, ”hodiaŭ ĝi brilos!”
 
@@ -2146,9 +2146,7 @@ posttagmeze ni mano en mano supreniris la rondan turon kaj superrigardis Kopenha
 ”Poste ni interedziĝis!” li diris plue. ”ĉu vi ankoraŭ pensas
 
 
-pri tio? Kaj kiel ni poste ricevis nian unuan knabon kaj poste la malgrandan Marion kaj Nilson kaj Petron kaj Johanon-
-
-Kristianon?”
+pri tio? Kaj kiel ni poste ricevis nian unuan knabon kaj poste la malgrandan Marion kaj Nilson kaj Petron kaj Johanon kaj Kristianon?”
 
 ”Jes, kaj kiel ili ĉiuj elkreskis kaj fariĝis bravaj homoj, kiujn ĉiu estimas.”
 
@@ -2604,7 +2602,7 @@ Karen estis nun en tia aĝo, ke ŝi devis esti konfirmata; ŝi ricevis novajn ve
 
 ”Jes, ili brilas!” diris Karen; kaj ili montriĝis laŭmezuraj kaj estis aĉetitaj; sed la maljuna virino ne sciis, ke ili estas ruĝaj, ĉar neniam ŝi permesus al Karen iri al konfirmo kun ruĝaj
 
-ŝuoj, sed nun ŝi permesis. ĉiuj homoj rigardis ŝian piedojn, kaj kiam trans la sojlon de la preĝejo ŝi eniris al la ˛orejo, ŝi havis la impreson, kvazaŭ eĉ la malnovaj bildoj sur la tombaj monumentoj, la portretoj de la predikistoj kaj de la predikistedzinoj, kun la rigidaj kolumoj kaj longaj nigraj roboj, fiksis siajn okulojn sur ŝiaj ruĝaj ŝuoj; kaj nur pri ili ŝi pensis, kiam la predikisto metis al ŝi la manon sur la kapon kaj parolis pri la sankta bapto, pri la interligo kun Dio, kaj ke ŝi de nun devas konduti kiel plenkreska kristanino. La orgeno ludis tiel solene, la ĉarmaj infanaj voĉoj kantis, kaj la maljuna kantoro kantis, sed Karen pensis nur pri la ruĝaj ŝuoj.
+ŝuoj, sed nun ŝi permesis. ĉiuj homoj rigardis ŝian piedojn, kaj kiam trans la sojlon de la preĝejo ŝi eniris al la ĥorejo, ŝi havis la impreson, kvazaŭ eĉ la malnovaj bildoj sur la tombaj monumentoj, la portretoj de la predikistoj kaj de la predikistedzinoj, kun la rigidaj kolumoj kaj longaj nigraj roboj, fiksis siajn okulojn sur ŝiaj ruĝaj ŝuoj; kaj nur pri ili ŝi pensis, kiam la predikisto metis al ŝi la manon sur la kapon kaj parolis pri la sankta bapto, pri la interligo kun Dio, kaj ke ŝi de nun devas konduti kiel plenkreska kristanino. La orgeno ludis tiel solene, la ĉarmaj infanaj voĉoj kantis, kaj la maljuna kantoro kantis, sed Karen pensis nur pri la ruĝaj ŝuoj.
 
 Post tagmezo la maljuna virino sciiĝis de ĉiuj flankoj, ke la ŝuoj estis ruĝaj, kaj ŝi diris, ke tio estas malbela, ke tio ne estas konvena kaj ke estonte Karen, ĉiufoje kiam ŝi iros en la preĝejon, metu sur sin nigrajn ŝuojn, eĉ se ili estos malnovaj.
 
@@ -2670,14 +2668,14 @@ varmegaj larmoj; sed kiam venis la dimanĉo, ŝi diris: ”Vere, nun mi sufiĉe 
 
 La sekvantan dimanĉon ĉiuj iris en la preĝejon kaj demandis ŝin, ĉu ŝi volas akompani ilin; sed malĝoje kaj kun larmoj en la okuloj ŝi rigardis siajn lambastonojn, kaj tiam la aliaj iris, por aŭskulti la vorton de Dio, sed ŝi iris sola en sian malgrandan ĉambreton, kiu estis nur tiel granda, por doni lokon al lito kaj unu seĝo. Tie ŝi sidiĝis kun sia preĝolibro, kaj dum ŝi kun pia animo legis en ĝi, la vento alportadis al ŝi el la preĝejo la sonojn de la orgeno, kaj ŝi levis sian larmomalsekan vizaĝon kaj diris: ”Dio estu favorkora al mi, la pekulino!”
 
-Tiam la suno eklumis hele kaj serene, kaj tute antaŭ ŝi aperis la anĝelo de Dio en la blankaj vestoj, la sama, kiun ŝi en tiu fatala nokto vidis en la preĝejo, sed li ne tenis plu la akran glavon, li tenis belegan verdan branĉon, tute kovritan de rozoj. Li ektuŝis per ĝi la plafonon, kiu etendis sin pli kaj pli alten, kaj tie, kie ĝi estis tuŝita, eklumis ora stelo; li ektuŝis la murojn, kaj ili plivastiĝis, ĝis ŝi ekvidis la orgenon, kiu estis ludata, kaj la malnovajn bildojn de la antaŭaj pastroj kaj pas-tredzinoj. La paroąnoj sidis en la feste ornamitaj seĝoj kaj kantis el la preĝolibro. Tiamaniere la preĝejo mem venis al la kompatinda servistino en ŝian malgrandan, malvastan ĉambreton, aŭ eble ŝi venis tien. ŝi sidis en preĝeja seĝo apud la
+Tiam la suno eklumis hele kaj serene, kaj tute antaŭ ŝi aperis la anĝelo de Dio en la blankaj vestoj, la sama, kiun ŝi en tiu fatala nokto vidis en la preĝejo, sed li ne tenis plu la akran glavon, li tenis belegan verdan branĉon, tute kovritan de rozoj. Li ektuŝis per ĝi la plafonon, kiu etendis sin pli kaj pli alten, kaj tie, kie ĝi estis tuŝita, eklumis ora stelo; li ektuŝis la murojn, kaj ili plivastiĝis, ĝis ŝi ekvidis la orgenon, kiu estis ludata, kaj la malnovajn bildojn de la antaŭaj pastroj kaj pas-tredzinoj. La paroĥnoj sidis en la feste ornamitaj seĝoj kaj kantis el la preĝolibro. Tiamaniere la preĝejo mem venis al la kompatinda servistino en ŝian malgrandan, malvastan ĉambreton, aŭ eble ŝi venis tien. ŝi sidis en preĝeja seĝo apud la
 
 
 ceteraj domanoj de la pastro, kaj kiam post la fino de la sankta kanto ŝi ekrigardis, ili kapsalutis ŝin kaj diris: ”Estis bona ago, ke vi venis, Karen!”
 
 ”Estis favorkoraĵo de Dio!” ŝi respondis.
 
-Kaj la orgeno ludis, kaj la ˛oro de la infanaj voĉoj sonis milde kaj ĉarme. La hela sunlumo varme fluis tra la fenestro en la preĝejan seĝon, en kiu Karen sidis. ŝia koro fariĝis tiel plena de sunlumo, paco kaj ĝojo, ke ĝi krevis. Sur la radioj de la suno ŝia animo flugis al Dio, kaj antaŭ Lia trono neniu demandis pri la ruĝaj ŝuoj.
+Kaj la orgeno ludis, kaj la ĥoro de la infanaj voĉoj sonis milde kaj ĉarme. La hela sunlumo varme fluis tra la fenestro en la preĝejan seĝon, en kiu Karen sidis. ŝia koro fariĝis tiel plena de sunlumo, paco kaj ĝojo, ke ĝi krevis. Sur la radioj de la suno ŝia animo flugis al Dio, kaj antaŭ Lia trono neniu demandis pri la ruĝaj ŝuoj.
 
 
 Konkurso de saltado
@@ -2738,13 +2736,13 @@ kaprico de la fabrikisto de porcelanaĵoj; ĉi tiu tiel same bone povus fari el 
 
 Tre ĉarme li staris tie kun sia ŝtupetaro kaj kun vere kna-bina vizaĝo kiel lakto kaj sango, kaj tio en efektiveco estis eraro, ĉar iom nigra li ja povus esti. Li staris plej proksime de la paŝtistino. Ambaŭ ili estis starigitaj tie, kie ili staris, kaj ĉar ili estis starigitaj tiel proksime, ili interfianĉiĝis. Kaj efektive tio estis tre ĝusta partio, ambaŭ estis junaj, ambaŭ estis el la sama porcelano kaj egale rompeblaj.
 
-Proksime de ili staris ankoraŭ alia figuro de triobla grandeco. ĝi prezentis maljunan ˛inon, kiu povosciis balanci la kapon; li ankaŭ estis el porcelano, kaj li diris, ke li estas la avo de la malgranda paŝtistino, kion li tamen ne povis pruvi. Li asertis, ke li havas potencon super ŝi, kaj tial al la kapropieda supera kaj suba ĝenerala ĉefmilitestro, kiu svatiĝis pri la malgranda paŝtistino, li kapbalancis sian jeson.
+Proksime de ili staris ankoraŭ alia figuro de triobla grandeco. ĝi prezentis maljunan ĥinon, kiu povosciis balanci la kapon; li ankaŭ estis el porcelano, kaj li diris, ke li estas la avo de la malgranda paŝtistino, kion li tamen ne povis pruvi. Li asertis, ke li havas potencon super ŝi, kaj tial al la kapropieda supera kaj suba ĝenerala ĉefmilitestro, kiu svatiĝis pri la malgranda paŝtistino, li kapbalancis sian jeson.
 
-”Vi ricevas edzon,” diris la maljuna ˛ino, ”edzon, kiu, kiel mi supozas, estas el mahagona ligno; li povas fari vin kapropieda supera kaj suba ĝenerala ĉefmilitestredzino. Li havas plenan ŝrankon da arĝentaĵoj, ne kalkulante la enhavon de la sekretaj fakoj.”
+”Vi ricevas edzon,” diris la maljuna ĥino, ”edzon, kiu, kiel mi supozas, estas el mahagona ligno; li povas fari vin kapropieda supera kaj suba ĝenerala ĉefmilitestredzino. Li havas plenan ŝrankon da arĝentaĵoj, ne kalkulante la enhavon de la sekretaj fakoj.”
 
 ”Sed mi ne volas iri en la malluman ŝrankon!” diris la malgranda paŝtistino; ”oni diris al mi, ke li tie havas dekunu porcelanajn edzinojn!”
 
-”Tiam vi estos la dekdua!” diris la ˛ino. ”Kiam hodiaŭ nok-te krakos en la malnova ŝranko, vi festos vian interedziĝon, kiel mi estas ˛ino!” Kaj li ekbalancis la kapon kaj endormiĝis.
+”Tiam vi estos la dekdua!” diris la ĥino. ”Kiam hodiaŭ nok-te krakos en la malnova ŝranko, vi festos vian interedziĝon, kiel mi estas ĥino!” Kaj li ekbalancis la kapon kaj endormiĝis.
 
 Sed la paŝtistino ploris kaj rigardis sian plejamaton, la por-celanan kamentubiston.
 
@@ -2755,16 +2753,16 @@ Sed la paŝtistino ploris kaj rigardis sian plejamaton, la por-celanan kamentubi
 
 ”Se ni almenaŭ jam estus forlasintaj la tablon!” ŝi respondis; ”mi fariĝos denove gaja nur tiam, kiam ni estos jam ekstere en la malproksima mondo!”
 
-Li konsolis ŝin kaj montris al ŝi, kiel ŝi devas meti sian pie-deton sur la skulptitajn randojn kaj sur la oritajn foliaĵojn ĉirkaŭ la piedo de la tablo; sian ŝtupetaron li ankaŭ uzis kiel helpon, kaj tiamaniere ili baldaŭ estis malsupre sur la planko. Sed kiam ili ekrigardis la malnovan ŝrankon, ili rimarkis en ĝi strangetan maltrankvilecon. ĉiuj skulptitaj cervoj elsta-rigis pli antaŭen siajn kapojn, levis la kornarojn kaj turnis la kolojn. La kapropieda supera kaj suba ĝenerala ĉefmilitestro ekscitite saltis supren kaj kriis al la maljuna ˛ino: ”Jen ili forkuras! Jen ili forkuras!”
+Li konsolis ŝin kaj montris al ŝi, kiel ŝi devas meti sian pie-deton sur la skulptitajn randojn kaj sur la oritajn foliaĵojn ĉirkaŭ la piedo de la tablo; sian ŝtupetaron li ankaŭ uzis kiel helpon, kaj tiamaniere ili baldaŭ estis malsupre sur la planko. Sed kiam ili ekrigardis la malnovan ŝrankon, ili rimarkis en ĝi strangetan maltrankvilecon. ĉiuj skulptitaj cervoj elsta-rigis pli antaŭen siajn kapojn, levis la kornarojn kaj turnis la kolojn. La kapropieda supera kaj suba ĝenerala ĉefmilitestro ekscitite saltis supren kaj kriis al la maljuna ĥino: ”Jen ili forkuras! Jen ili forkuras!”
 
 Forta teruro atakis ilin, kaj rapide ili ensaltis en la fakon de la subfenestra benko.
 
 Tie kuŝis tri aŭ kvar ludkartaroj, kiuj estis ne kompletaj, kaj malgranda pupa teatro, kiu, kiom la cirkonstancoj tion permesis, estis aranĝita por ludo. Tie oni ĝuste en tiu momento ludis komedion, kaj ĉiuj damoj, la karoa, kera, trefa kaj pika, sidis en la unua vico kaj ventumadis sin per siaj tulipoj, kaj post ili staris ĉiuj buboj kaj montris, ke ili havas kapon, eĉ ne sole supre, sed ankaŭ malsupre, kiel la ludkartoj ja ordinare havas. La teatraĵo traktis pri du geamantoj, al kiuj la sorto ne permesis ricevi sin reciproke, kaj la paŝtistino ploris pri tio, ĉar tio estis kiel ŝia propra historio.
 
 
-”Mi ne povas tion elteni!” ŝi ekkriis. ”Mi devas eliri el la fako.” Sed kiam ili denove staris sur la planko kaj ekrigardis al la tablo supren, ili vidis, ke la maljuna ˛ino vekiĝis kaj balanciĝadis per la tuta korpo; en sia malsupra parto li estis ja nur bulo.
+”Mi ne povas tion elteni!” ŝi ekkriis. ”Mi devas eliri el la fako.” Sed kiam ili denove staris sur la planko kaj ekrigardis al la tablo supren, ili vidis, ke la maljuna ĥino vekiĝis kaj balanciĝadis per la tuta korpo; en sia malsupra parto li estis ja nur bulo.
 
-”Jen venas la maljuna ˛ino!” ekkriis la malgranda paŝtisti-no kaj falis pro aflikto sur siajn porcelanajn genuojn.
+”Jen venas la maljuna ĥino!” ekkriis la malgranda paŝtisti-no kaj falis pro aflikto sur siajn porcelanajn genuojn.
 
 ”Mi havas ideon!” diris la kamentubisto. ”Ni rampu en la
 
@@ -2772,7 +2770,7 @@ vazon, kiu staras tie en la angulo; tie ni povas kuŝi sur rozoj kaj lavendoj, k
 
 ”Tio ne povas savi nin por ĉiam!” respondis la paŝtistino;
 
-”krom tio mi scias, ke la maljuna ˛ino kaj tiu vazo iam estis fianĉigitaj inter si, kaj malnova amo, kiel oni diras, ne rustiĝas. Ne, restas nenia alia rimedo, ol iri en la malproksiman mondon!”
+”krom tio mi scias, ke la maljuna ĥino kaj tiu vazo iam estis fianĉigitaj inter si, kaj malnova amo, kiel oni diras, ne rustiĝas. Ne, restas nenia alia rimedo, ol iri en la malproksiman mondon!”
 
 ”ĉu vi efektive havas la kuraĝon iri kun mi en la malproksiman mondon?” demandis la kamentubisto. ”ĉu vi pripensis, kiel granda ĝi estas kaj ke ni neniam plu povos reveni ĉi tien?”
 
@@ -2799,12 +2797,12 @@ Alte super ili etendiĝis la ĉielo kun ĉiuj siaj steloj, kaj sub ili vidiĝis 
 
 amas.”
 
-La kamentubisto admonis ŝin per prudento, direktis la interparoladon sur la maljunan ˛inon kaj la kapropiedan superan kaj suban ĝeneralan ĉefmilitestron, sed ŝi ĝemploris tiel, ke eĉ ŝtono aŭ pli ĝuste porcelano devis moliĝi, kaj ŝi kisis sian malgrandan kamentubiston tiel kore, ke li ne povis sin deteni, por ne cedi al ŝi, kiel ajn malsaĝa tio estis.
+La kamentubisto admonis ŝin per prudento, direktis la interparoladon sur la maljunan ĥinon kaj la kapropiedan superan kaj suban ĝeneralan ĉefmilitestron, sed ŝi ĝemploris tiel, ke eĉ ŝtono aŭ pli ĝuste porcelano devis moliĝi, kaj ŝi kisis sian malgrandan kamentubiston tiel kore, ke li ne povis sin deteni, por ne cedi al ŝi, kiel ajn malsaĝa tio estis.
 
 Tiel ili nun denove kun granda malfacileco grimpis tra la
 
 
-kamentubo malsupren, rampis tra la interno kaj tra la tubo, kio certe ne estis io agrabla, kaj jen ili staris en la malluma forno. Tie ili aŭskultis malantaŭ la pordeto, por sciiĝi, kiel la aferoj staras en la ĉambro. En ĝi estis tute silente; ili elrigardis, — ha, tie kuŝis la ˛ino meze sur la planko, li estis falinta de la tablo, kiam li volis postkuri ilin, kaj li kuŝis rompita en tri pecojn. La tuta dorso deapartiĝis kiel unu peco, kaj la kapo ruliĝis en angulon. La kapropieda supera kaj suba ĝenerala ĉefmilitestro staris tie, kie li ĉiam staris kaj meditis.
+kamentubo malsupren, rampis tra la interno kaj tra la tubo, kio certe ne estis io agrabla, kaj jen ili staris en la malluma forno. Tie ili aŭskultis malantaŭ la pordeto, por sciiĝi, kiel la aferoj staras en la ĉambro. En ĝi estis tute silente; ili elrigardis, — ha, tie kuŝis la ĥino meze sur la planko, li estis falinta de la tablo, kiam li volis postkuri ilin, kaj li kuŝis rompita en tri pecojn. La tuta dorso deapartiĝis kiel unu peco, kaj la kapo ruliĝis en angulon. La kapropieda supera kaj suba ĝenerala ĉefmilitestro staris tie, kie li ĉiam staris kaj meditis.
 
 ”Estas terure!” diris la malgranda paŝtistino, ”la maljuna aveto disrompiĝis en pecojn, kaj ni estas kulpaj pri tio. Tion mi ne povas postvivi!” Kaj ŝi tordis siajn malgrandajn manetojn.
 
@@ -2825,7 +2823,7 @@ diris la kapropieda supera kaj suba ĝenerala ĉefmilitestro,
 
 ”ŝajnas al mi, ke tio tute ne estas deca kaŭzo por fieriĝo! ĉu mi ŝin havos, aŭ ĉu mi ŝin ne havos?”
 
-La kamentŭisto kaj la malgranda paŝtistino petege rigardis la maljunan ˛inon; ili timis, ke li kapjesos; sed li ne povis tion fari; kaj li ne volis rakonti al fremdulo, ke li havas konstantan vinkton en la nuko. Tial la porcelanaj hometoj restis kune kaj benis la vinkton de la aveto kaj amis sin reciproke, ĝis ili rompiĝis.
+La kamentŭisto kaj la malgranda paŝtistino petege rigardis la maljunan ĥinon; ili timis, ke li kapjesos; sed li ne povis tion fari; kaj li ne volis rakonti al fremdulo, ke li havas konstantan vinkton en la nuko. Tial la porcelanaj hometoj restis kune kaj benis la vinkton de la aveto kaj amis sin reciproke, ĝis ili rompiĝis.
 
 
 Dano Holger
@@ -3102,9 +3100,7 @@ lanterno ekknaris en sia lada kamentubo, pensante: ”Fine en ilian kapon venas 
 
 mortis kaj ke gi mem venis al ferfandisto por esti refandita.
 
-ĝi havis la saman antaŭtimon kiel tiam, kiam ĝi estis venon-ta en la urbodomon kaj ekzamenota de sinjoroj la urbaj delegitoj. Kvankam ĝi posedis la kapablon rustiĝi kaj disfali en polvon, ĝi tamen ne faris uzon de tio, kaj tial ĝi venis en la fandofornon kaj fariĝis plej bela fera kandelingo, kiu tre taŭgis por vakskandeloj. ĝi havis la formon de anĝelo, kiu portis bukedon, kaj mezen en la bukedon oni enmetadis la kandelon. La kandelingo ricevis lokon sur verda skribtablo, kaj la ĉambro estis tre hejmeca kaj komforta. Tie staris multe da libroj, tie pendis grandvaloraj bildoj, tio estis la ĉambro de poeto. ĉio, kion li pensis kaj skribis, preterpasadis antaŭ li tute korpe kaj vivante. Lia ĉambro aliformiĝadis en profun-dajn mallumajn arbarojn, en sunplenajn herbejojn, kie gra-
-
-vamiene promenadis la cikonio, kaj en ferdekon de ŝipo alte sur ondiĝanta maro.
+ĝi havis la saman antaŭtimon kiel tiam, kiam ĝi estis venon-ta en la urbodomon kaj ekzamenota de sinjoroj la urbaj delegitoj. Kvankam ĝi posedis la kapablon rustiĝi kaj disfali en polvon, ĝi tamen ne faris uzon de tio, kaj tial ĝi venis en la fandofornon kaj fariĝis plej bela fera kandelingo, kiu tre taŭgis por vakskandeloj. ĝi havis la formon de anĝelo, kiu portis bukedon, kaj mezen en la bukedon oni enmetadis la kandelon. La kandelingo ricevis lokon sur verda skribtablo, kaj la ĉambro estis tre hejmeca kaj komforta. Tie staris multe da libroj, tie pendis grandvaloraj bildoj, tio estis la ĉambro de poeto. ĉio, kion li pensis kaj skribis, preterpasadis antaŭ li tute korpe kaj vivante. Lia ĉambro aliformiĝadis en profun-dajn mallumajn arbarojn, en sunplenajn herbejojn, kie gravamiene promenadis la cikonio, kaj en ferdekon de ŝipo alte sur ondiĝanta maro.
 
 ”Kiajn kapablojn mi tamen posedas!” diris la malnova lanterno, vekiĝante. ”Mi preskaŭ deziregas, ke oni min refandu!
 

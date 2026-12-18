@@ -1386,9 +1386,7 @@ povas prave informi nin?”
 
 dornkovrita viro. “Mi diris ke okazos nur unusola
 
-Pluvo de Ŝtonoj. La dua estis Pluvo de Homoj-kaj-
-
-Ĉevalo-kaj-Ĉaro. Kaj kelkaj ŝtonoj akompanis ilin.”
+Pluvo de Ŝtonoj. La dua estis Pluvo de Homoj-kaj-Ĉevalo-kaj-Ĉaro. Kaj kelkaj ŝtonoj akompanis ilin.”
 
 “Ĉu okazos pli da Pluvoj?” demandis la viro kun
 
@@ -8007,9 +8005,7 @@ neniel dubas vian deklaron.”
 
 Doroteo kaj la Sorĉisto en Oz
 
-“Neniu dubas ĝin, sinjoro,” respondis la Ŝancel-
-
-Insekto, kaj preninte libron el sia poŝo la stranga
+“Neniu dubas ĝin, sinjoro,” respondis la ŜancelInsekto, kaj preninte libron el sia poŝo la stranga
 
 insekto turnis sian dorson al la grupo kaj sidiĝis en
 
@@ -9331,9 +9327,7 @@ PORTRETO DE LA SORĈISTO DE OZ
 
 La Proceso Kontraŭ la Katido Heŭreka
 
-certas ke li faros ĉion eblan por savi ŝin. Kaj la Ŝancel-
-
-Insekto estos la Oficiala Akuzisto, ĉar li estas tiom
+certas ke li faros ĉion eblan por savi ŝin. Kaj la ŜancelInsekto estos la Oficiala Akuzisto, ĉar li estas tiom
 
 erudita ke neniu povas trompi lin.”
 
@@ -9517,9 +9511,7 @@ pri grava krimo kiu meritas solenan punon.”
 
 tombo?” demandis Doroteo.
 
-“Ne interrompu, knabineto,” diris la Ŝancel-
-
-Insekto. “Kiam mi bonorde aranĝis miajn pensojn mi
+“Ne interrompu, knabineto,” diris la ŜancelInsekto. “Kiam mi bonorde aranĝis miajn pensojn mi
 
 ne volas ke iu misordigu aŭ konfuzu ilin.”
 

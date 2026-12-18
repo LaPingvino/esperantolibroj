@@ -20,7 +20,7 @@ En la pastrodomo de Solberga
 
 En la tempo, kiam la reĝo Fredriko la dua de Danlando regis la provincon Bohuslän, tiam loĝis en Marstrand mal-riĉa fiŝvendisto, kiu nomiĝis Torarin. Li estis malforta kaj se-naplomba homo. Unu el liaj brakoj estis paralizita, kaj li taŭgis nek por fiŝado nek por remado. Li ne povis gajni sian vivtenon sur la maro kiel ĉiuj aliaj marbordanoj, sed li ĉirkaŭveturis kaj vendis salitan aŭ sekigitan fiŝon al homoj sur la firma tero. Li ne estis hejme multajn tagojn en la jaro, li ĉiam veturis de vilaĝo al vilaĝo kun sia fiŝoŝarĝo.
 
-En la krepuskiĝo iun februaran tagon Torarin veturis sur la vojo, kiu de Kungshäll kondukas al la paro˛o Solberga. La vojo estis soleca kaj senhoma, sed Torarin ne bezonis silenti pro tio. Sur la ŝarĝo li havis apud si plenvaloran amikon, kun kiu li povis paroli. Estis malgranda, nigra hundo kun densa hararo, kiun Torarin nomis Grim. Plej ofte ĝi kuŝis senmova kun la kapo malsuprenpremita inter la kruroj kaj nur palpebrumis al ĉio, kion diris la mastro. Sed kiam ĝi aŭdis ion, kio ne plaĉis al ĝi, tiam ĝi ekstaris sur la ŝarĝo, streĉis sian buŝon aeren kaj hurlis pli terure ol lupo.
+En la krepuskiĝo iun februaran tagon Torarin veturis sur la vojo, kiu de Kungshäll kondukas al la paroĥo Solberga. La vojo estis soleca kaj senhoma, sed Torarin ne bezonis silenti pro tio. Sur la ŝarĝo li havis apud si plenvaloran amikon, kun kiu li povis paroli. Estis malgranda, nigra hundo kun densa hararo, kiun Torarin nomis Grim. Plej ofte ĝi kuŝis senmova kun la kapo malsuprenpremita inter la kruroj kaj nur palpebrumis al ĉio, kion diris la mastro. Sed kiam ĝi aŭdis ion, kio ne plaĉis al ĝi, tiam ĝi ekstaris sur la ŝarĝo, streĉis sian buŝon aeren kaj hurlis pli terure ol lupo.
 
 ”Nun mi rakontos al vi, Grin, mia hundo” diris Torarin,
 
@@ -85,7 +85,7 @@ Kiam la fiŝvendisto Torarin, kiu loĝis en la plej malgranda kaj malriĉa domet
 
 kontenta loĝi en malnovega domo kun nur unu ĉambro. Mi konstruus al mi domon kun altaj frontonoj kaj multaj ĉambroj, kiel faras urbestroj kaj la anoj de la urba konsilantaro en Marstrand.”
 
-Sed plej ofte Torarin sendis siajn rigardojn al granda kverka kesto, kiu staris ĉe la piedo de la baldakena lito. Li tiel ofte rigardis ĝin, ĉar li sciis, ke sinjoro Arne en ĝi konservas sian arĝentan monon, kaj li aŭdis, ke la moneroj estas tiel multaj, ke ili plenigas la keston ĝis la rando. Kaj Torarin, kiu estis tiel malriĉa, ke li preskaŭ neniam havis arĝentan moneron en sia poŝo, diris al si mem: ”Mi tamen ne volus havi tiujn monerojn. Oni diras, ke sinjoro Arne prenis ilin el la grandaj mo-naęjoj, kiuj troviĝis en la lando en la malnova tempo, kaj ke la maljunaj mona˛oj antaŭdiris, ke tiu mono kaŭzos malfeliĉon al li.”
+Sed plej ofte Torarin sendis siajn rigardojn al granda kverka kesto, kiu staris ĉe la piedo de la baldakena lito. Li tiel ofte rigardis ĝin, ĉar li sciis, ke sinjoro Arne en ĝi konservas sian arĝentan monon, kaj li aŭdis, ke la moneroj estas tiel multaj, ke ili plenigas la keston ĝis la rando. Kaj Torarin, kiu estis tiel malriĉa, ke li preskaŭ neniam havis arĝentan moneron en sia poŝo, diris al si mem: ”Mi tamen ne volus havi tiujn monerojn. Oni diras, ke sinjoro Arne prenis ilin el la grandaj mo-naĥjoj, kiuj troviĝis en la lando en la malnova tempo, kaj ke la maljunaj monaĥoj antaŭdiris, ke tiu mono kaŭzos malfeliĉon al li.”
 
 uste kiam Torarin sidis kun tiuj pensoj, li vidis la malju-nan mastrinon meti la manon al la orelo por pli bone aŭdi.
 
@@ -327,7 +327,7 @@ Mi nun pluveturos por havigi al mi tranoktejon. Se sinjoro Arne volas renkonti m
 
 En tiu momento Torarin klinis sin antaŭen kaj ekbatis la ĉevalon per la kondukrimeno por igi lin ekmoviĝi.
 
-Sed en la sama momento la servisto staris apud la kapo de la ĉevalo, kaptis la bridon kaj devigis ĝin resti senmova. ”Ne estu obstina, Torarin,” la servisto diris. ”Sinjoro Arne ankoraŭ ne ekkuŝis, li sidas kaj atendas vin. Kaj vi ja bone scias, ke vi povas ricevi same bonan tranoktejon tie ĉi kiel aliloke en la paro˛o.”
+Sed en la sama momento la servisto staris apud la kapo de la ĉevalo, kaptis la bridon kaj devigis ĝin resti senmova. ”Ne estu obstina, Torarin,” la servisto diris. ”Sinjoro Arne ankoraŭ ne ekkuŝis, li sidas kaj atendas vin. Kaj vi ja bone scias, ke vi povas ricevi same bonan tranoktejon tie ĉi kiel aliloke en la paroĥo.”
 
 Tiam Torarin volis respondi, ke li ne povas kontentiĝi loĝi en sentegmenta domo. Sed antaŭ ol li diris ion, li jetis rigardon supren al la loĝodomo. Tiam li vidis la malnovan loĝdomon stari same netuŝita kaj granda kiel antaŭ la brulo. Tamen Torarin ankoraŭ en la mateno vidis la nudajn ĉevronojn elstari en la aeron.
 

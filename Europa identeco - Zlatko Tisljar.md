@@ -1,11 +1,11 @@
-*Zlatko Tiôljar*
+*Zlatko Tiŝljar*
 
 Eŭropa
 
 identeco
 
 
-*Zlatko Tiôljar*
+*Zlatko Tiŝljar*
 
 **EŬROPA IDENTECO**
 
@@ -362,7 +362,7 @@ La nuna jam menciita tendenco de EU-administracio trudi
 
 al eŭropanoj la anglan lingvon estus logika, se lingvo estus nur komunikilo, ĉar ja nun la angla jam estas la plej disvas-tiĝinta lingvo en interpopola komunikado en Eŭropo. Sed
 
-bedaŭrinde por la angla, samkiel por partaj aspiroj de la franca, tiuj lingvoj en Eŭropo ne estas neŭtralaj kaj ne povas esti laŭ la subsidiareca principo akceptitaj de neangloj resp. ne-francoj. Se oni insistos kaj per diversaj ekonomiaj premoj plu trudos tiun komunikan solvon, EU ne havos ŝancon por longdaŭra ekzisto, samkiel okazis pri Sovetunio, Jugoslavio, ĉe˛o-slovakio. ĉiuj tiuj ŝtatoj klopodis evoluigi ŝtatan identecon (sovetan, jugoslavan, ĉe˛oslovakan), sed baze de neneŭtralaj rusa, serba kaj ĉeą lingvoj ili ne sukcesis. Ne multaj nerusoj volis esti sovetanoj, tre malmultaj neserboj volis esti jugo-slavoj, nemultaj slovakoj volis esti ĉe˛oslovakoj. La nuna pro-klamita, sed praktike tute malekonomia lingva politiko de EU, ke eŭropanoj devos esti multlingvaj, ke ĉiuj devos scii plurajn lingvojn, estas unuflanke trompa (ja angloj neniam estos multlingvaj, same ne francoj), aliflanke ĝi estas kontraŭa al la subsidiareca principo. Teritoriaj identecoj de ĉiu eŭropano estas nur lia regiona, ŝtatnacia kaj eŭropa. Tial ĉiu devas lerni nur tri lingvojn, sian regionan dialekton (aŭ minoritatan lingvon, se li estas minoritatano) por komuniki kaj havi identecon en sia regiono, ŝtatnacian lingvon por komuniki kun alidialektanoj ene de la sama nacio kaj senti identecon nacian, kaj eŭropan lingvon por komuniki kun aliaj
+bedaŭrinde por la angla, samkiel por partaj aspiroj de la franca, tiuj lingvoj en Eŭropo ne estas neŭtralaj kaj ne povas esti laŭ la subsidiareca principo akceptitaj de neangloj resp. ne-francoj. Se oni insistos kaj per diversaj ekonomiaj premoj plu trudos tiun komunikan solvon, EU ne havos ŝancon por longdaŭra ekzisto, samkiel okazis pri Sovetunio, Jugoslavio, ĉeĥo-slovakio. ĉiuj tiuj ŝtatoj klopodis evoluigi ŝtatan identecon (sovetan, jugoslavan, ĉeĥoslovakan), sed baze de neneŭtralaj rusa, serba kaj ĉeĥ lingvoj ili ne sukcesis. Ne multaj nerusoj volis esti sovetanoj, tre malmultaj neserboj volis esti jugo-slavoj, nemultaj slovakoj volis esti ĉeĥoslovakoj. La nuna pro-klamita, sed praktike tute malekonomia lingva politiko de EU, ke eŭropanoj devos esti multlingvaj, ke ĉiuj devos scii plurajn lingvojn, estas unuflanke trompa (ja angloj neniam estos multlingvaj, same ne francoj), aliflanke ĝi estas kontraŭa al la subsidiareca principo. Teritoriaj identecoj de ĉiu eŭropano estas nur lia regiona, ŝtatnacia kaj eŭropa. Tial ĉiu devas lerni nur tri lingvojn, sian regionan dialekton (aŭ minoritatan lingvon, se li estas minoritatano) por komuniki kaj havi identecon en sia regiono, ŝtatnacian lingvon por komuniki kun alidialektanoj ene de la sama nacio kaj senti identecon nacian, kaj eŭropan lingvon por komuniki kun aliaj
 
 nacianoj en Eŭropo kaj senti sian eŭropan identecon. ĉiu povas laŭplaĉe lerni aliajn lingvojn, ĉiu povas mem fordoni sian regionan aŭ nacian identecon, se li ŝanĝas sian loĝteritorion por daŭra restado aliloke kaj mem decidas lerni alian lingvon kaj akcepti alian identecon. Do ĉiu rajtas per propra decido ŝanĝi siajn teritoriajn identecojn — sed neniu rajtas forpreni la grupan rajton je tiuj tri niveloj de identecoj. Multaj el ni havas ankaŭ pli subajn identecojn (eventuale vilaĝan, urban, kvartalan), sed tiujn oni ne povas pro ekonomiaj kaŭzoj in-stituciigi. Sed ankaŭ ilin oni devas toleri kaj ne kontraŭstari.
 
@@ -555,9 +555,7 @@ kaj por tiu aranĝo verkis unuan programan dokumenton sub
 
 **en la unua duono de la 21-a jarcento**
 
-Post la falo de la opozicio KAPITALISMO-KOMUNISMO komencas kreski nova opozicio: DEMOKRATIA ŜTATO — PU-
-
-RISMA ŜTATO.
+Post la falo de la opozicio KAPITALISMO-KOMUNISMO komencas kreski nova opozicio: DEMOKRATIA ŜTATO — PURISMA ŜTATO.
 
 La postkomunismaj landoj kun la escepto de ĉehio, Pollando, Hungario, Slovenio, Slovakio, Estonio kaj Kroatio estas escepte subevoluintaj landoj kun nacia jara pokapa enspe-zo sub 2000 dolaroj jare. Faliginte la komunismon, ili ĉiuj ekesperis pri rapidega riĉiĝo kaj ke nur post kelkaj jaroj iliaj civitanoj havos altajn salajrojn, aŭtojn kaj riĉajn loĝejojn, liberan pasporton kaj sufiĉan monon por vojaĝi tra la mondo.
 

@@ -272,7 +272,7 @@ okupis — policarestejo, la timinda ”Verda Kaĝo”, jam de jar-dekoj konata 
 
 Manne kaj lia ferkolektantaro kelkfoje travivis dum la sabataj vesperoj strangajn kaj terurajn scenojn antaŭ tiu ĉi do-mo. Jen kaj jen povis okazi, ke venis du policistoj, kuntrenante inter si ebriulon, kiu afable kaj obee venis kun ili ĝis la pordego. Tie estis halto. Ne atendite li elŝiris sin, estis atingata tuj de la policistoj kaj faris senesperan kontraŭstaron, batis per manoj kaj piedoj ĉirkaŭ si, sed plej ofte li iĝis venkita kaj en-karcerigita. Tra la fenestro aŭdis la streĉe aŭskultantaj knaboj lian furiozan bruon kaj la minacoplenajn ĵurojn, kelkfoje
 
-obtuzigitajn de la bastonbatoj, kiujn la policistoj donis al li, por ke fine la tuto dronu en la ˛oron de la helaj virgsopranoj savarmeanaj el la loĝejo, unu etaĝon pli supre. Kelkfoje la policistoj povis fari halton kun ebriulo, inerte pendanta inter
+obtuzigitajn de la bastonbatoj, kiujn la policistoj donis al li, por ke fine la tuto dronu en la ĥoron de la helaj virgsopranoj savarmeanaj el la loĝejo, unu etaĝon pli supre. Kelkfoje la policistoj povis fari halton kun ebriulo, inerte pendanta inter
 
 
 iliaj krudaj brakoj, dum malgranda trupo de savarmeanoj en-paŝis tra la pordego kaj malaperis sur la ŝtupoj, tuj sekvate de policistoj, kiuj singarde enpelis la arestiton kaj poste fermis la pordegon post si. Ekster la enirejo staris ĉiam homamaso, kiu sekvis la policistojn de iu stratangulo, kie la kaptiĝo okazis, kaj formis iaspecan postgrupon de la malgaja procesio; ĉio finiĝis per ĵetado de malbelaj krioj, krudaj blasfemoj kaj insultoj al la enmarŝantoj, kio kutime ĉesis per la reveno kaj disiga manovro de la policistoj.
@@ -333,13 +333,13 @@ La knaboj desegnis al si la scenojn, unu post la alia, sed ili dum la tuta tempo
 
 Dum la sama vespero la eterne scivola homamaso antaŭ la
 
-karcero travivis la kuriozan finscenon de tiu metamorfozo, kiu okazis al la feraĵvendisto. Li venis ŝanceliĝante el sia vendejo kaj iris per stumblantaj paŝoj al la fermita pordego de la arestejo kaj frapis sur ĝi. Desupre oni klare aŭdis la ˛orkan-ton de la savarmeanoj. Per tremantaj manoj li ripetis la fra-pegojn sur la pordego. Unu el la policistoj venis kaj malfermis, la feraĵvendisto faris kelke da oblikvaj paŝoj kaj ekiris palpante kaj ŝanceliĝante supren sur la ŝtupoj. La policisto restis samloke pro la surprizo kaj mire rigardis post lin. La maljunulo iris malrapide supren sur la ŝtuparo kaj malfermis la pordon de la savarmea kunvenejo; muĝo de helaj voĉoj
+karcero travivis la kuriozan finscenon de tiu metamorfozo, kiu okazis al la feraĵvendisto. Li venis ŝanceliĝante el sia vendejo kaj iris per stumblantaj paŝoj al la fermita pordego de la arestejo kaj frapis sur ĝi. Desupre oni klare aŭdis la ĥorkan-ton de la savarmeanoj. Per tremantaj manoj li ripetis la fra-pegojn sur la pordego. Unu el la policistoj venis kaj malfermis, la feraĵvendisto faris kelke da oblikvaj paŝoj kaj ekiris palpante kaj ŝanceliĝante supren sur la ŝtupoj. La policisto restis samloke pro la surprizo kaj mire rigardis post lin. La maljunulo iris malrapide supren sur la ŝtuparo kaj malfermis la pordon de la savarmea kunvenejo; muĝo de helaj voĉoj
 
 plenigis la atendoplenan silenton, poste aŭdiĝis skrapado de pezaj piedoj kaj malpeza falbruo. Poste iu kriis al la policisto, daŭre staranta ĉe la malsupro de la ŝtuparo, ne povante kompreni, kio okazis al la ferajvendisto, al tiu ĉi prudenta, mallaŭta homo, kiu cetere kondutis tiel sobra kaj ordema.
 
 Post iom da tempo la maljunulo reaperis, nun inter du savarmeanoj, kiuj malrapide gvidis lin malsupren al la atendanta policisto, nun perceptinta kio okazis. Milde li prenis la maljunulon inter la brakojn, malfermis la pordon de la arestejo kaj enpuŝis lin.
 
-Subite iĝis silento. La ˛oro de la helaj voĉoj silentiĝis. La scivolemuloj instinkte retiris sin iom. La policisto elvenis kaj fermis la pordegon. Unutona mesanta voĉo penetris eksteren en rompitaj frazoj al la obstine restantaj grupoj. Iom poste ili disiĝis kaj malaperis. Estis la tago antaŭ la Kristnaska vespero.
+Subite iĝis silento. La ĥoro de la helaj voĉoj silentiĝis. La scivolemuloj instinkte retiris sin iom. La policisto elvenis kaj fermis la pordegon. Unutona mesanta voĉo penetris eksteren en rompitaj frazoj al la obstine restantaj grupoj. Iom poste ili disiĝis kaj malaperis. Estis la tago antaŭ la Kristnaska vespero.
 
 Facila neĝfalo kovris la malpurajn stratojn. Sed sur la trotu-aro troviĝis la malhela, malpura postsigno de la paŝoj de la homoj, la ŝanceliĝaj oblikvaĵoj de ebriuloj, la rapidemaj paŝoj de gajaj, feliĉaj homoj, paŝoj de lacaj kaj laborŝiritaj virinoj, facilaj, delikataj piedspuroj de knabinoj kaj piedsignoj de infanoj kaj la malrapidaj, singardaj paŝoj de la maljunulo. En ĉiu fenestro estis lumo, la malhelaj domoj radiis vibrantan lumon, el la montrofenestroj de la butikoj elverŝiĝis lumrive-roj kaj mem la tramoj ŝajnis esti pli helaj, pli varmaj, maleme sin turnantaj ĉe la kurboj sub pluvo de verdaj fajreroj el la supra elektra kondukilo. En la lumcirkloj de la lanternoj, la neĝo falis kiel blanka polvo, senbrue, malrapide, subite eks-termante la nigrajn truojn post la paŝoj de la homoj.
 
@@ -630,7 +630,7 @@ Ripetinte la veturon li iris al la karuselo. La infanoj kaj la juna virino sekvi
 
 —Li estas bona onklo, ĉu ne? diris la infanvartistino.
 
-—Jes jes, diris ˛ore la infanoj.
+—Jes jes, diris ĥore la infanoj.
 
 Laŭ sia sento li neniam estis tiel libera, tiel gaja, tiel senkaŝa, eĉ ne kiel knabo. Li ekirigis la karuselon kaj sidiĝis sur unu el la etaj benkoj. Li lokis siajn piedojn sub la antaŭan benkon, forprenis la manojn kaj kun manoj etenditaj super la kapon li klinis sin el la karuselo. Estis agordo en la matenfrua parko kaj lia propra sento de melankolia malespero estis, kiu farigis per li tiujn akrobatajn ekzercojn. En unu maniero estis kompreneble tute freneze — sed al li plaĉis tio kaj la infanoj klare ŝatis tion kaj la vartistino ŝajne almenaŭ ne havis ion kontraŭ tio. Li ne pentis.
 
@@ -1082,7 +1082,7 @@ Pie kontente venis la vortoj. Sed tio estis nur la lingvo de la lipoj, post tio 
 
 —Diablo vi, vi nur atendis tiun skuon …
 
-Persson ricevis belan enterigon kiel preskaŭ ĉiu, kiu suferis neĉiutagan morton kaj kiu havis multajn idojn por formi plor˛oron ĉe la tombo.
+Persson ricevis belan enterigon kiel preskaŭ ĉiu, kiu suferis neĉiutagan morton kaj kiu havis multajn idojn por formi plorĥoron ĉe la tombo.
 
 Gvid-Jonas parolis pri la temo: Portu la ŝarĝon unu por la alia. La tuta arbhakista grupo streĉis sin kun la konscio, ke ĉiu faris sian devon.
 
@@ -1649,7 +1649,7 @@ Dekatos dormis dum tutaj tago kaj nokto kaj vekiĝinte,
 
 volis manĝi kaj trinki iom, kaj tiam oni komprenis, ke li estas resaniĝonta kaj oni perdis la intereson pri li. Li kuŝis sur sia benko kaj ripozis dum pluraj tagoj. Li kuŝis kaj palpebrumis per sia okulo tra la pordaperturo kaj atente rigardis ĉiun, kiu transiris la korton; li fiksis en sia memoro ilian aspekton, iliajn vestojn, iliajn staturon kaj irmanieron. Li neglektis la de-mandojn, kiujn la aliaj servistoj faris al li. Nur kiam la mastro mem sciigis al li iumatene, ke tiu ĉi bieno ne estas tia, kie la homoj povas kuŝi kaj refortiĝi kaj farti bone dum longa tempo kaj nur manĝi kaj dormi, li forlasis la liton, ĝustigis la ĉifonojn sur la okulo kaj iris eksteren, kie li etendis sin kaj palpebrumis al la spaco por rigardi, ĉu estos bela vetero.
 
-Li havis kapturnon; la detruita okulo ankoraŭ doloris kaj la kruroj tremis. Sed la tago estis tiel freŝa kaj serena, ke oni devis rideti. Li aŭdis la murmuron el la kuirejo, la bojon de la hundoj ekstere sur la kampoj kaj la akrajn vokojn de la paŝtistoj, kiuj e˛is inter la montoj, la gruntadon de la porkoj kaj la ronkon el la grandaj haloj, kie iu kuŝis kaj dormis. Sur ne-stabilaj piedoj iris Dekatos al la pordo kaj enokulumis. Plej interne en la malluma halo, tuj antaŭ la malferma fajrujo, kuŝis Fenevs sur felo kaj ronkis kun malfermita buŝo. Dekatos turnis sin hezite al la malplena korto. Li fiksis sian rigardon nun al la spaco; estis klare, sed tre fore la nuboj grupiĝis, li vidis tiel, ĉirkaŭ la montpintoj. De tie venis la malvarmeta vento kaj ankaŭ la benita pluvo venis de tie.
+Li havis kapturnon; la detruita okulo ankoraŭ doloris kaj la kruroj tremis. Sed la tago estis tiel freŝa kaj serena, ke oni devis rideti. Li aŭdis la murmuron el la kuirejo, la bojon de la hundoj ekstere sur la kampoj kaj la akrajn vokojn de la paŝtistoj, kiuj eĥis inter la montoj, la gruntadon de la porkoj kaj la ronkon el la grandaj haloj, kie iu kuŝis kaj dormis. Sur ne-stabilaj piedoj iris Dekatos al la pordo kaj enokulumis. Plej interne en la malluma halo, tuj antaŭ la malferma fajrujo, kuŝis Fenevs sur felo kaj ronkis kun malfermita buŝo. Dekatos turnis sin hezite al la malplena korto. Li fiksis sian rigardon nun al la spaco; estis klare, sed tre fore la nuboj grupiĝis, li vidis tiel, ĉirkaŭ la montpintoj. De tie venis la malvarmeta vento kaj ankaŭ la benita pluvo venis de tie.
 
 —Nia Sinjoro Zevs, li flustris, se vi donas pluvon je mia
 
@@ -1866,9 +1866,9 @@ En Kjula en Sörmland loĝis en la XIX-a jarcento bienservisto, kiun oni nomis l
 
 efektive rajtas partopreni en tiu ĉi fortprovo de la pli aĝaj.
 
-Fine li iris antaŭen, kvazaŭ li ekprovus, faris certan prenon je ĉiu relo, malrapide leviĝis kaj je la konsterno de la ĉirkaŭsta-rantoj fleksis ambaŭ ferrelojn alten al la muro. Ion tian neniu atendis. De tiam flugis la famo de Andreo trans tutaj paro˛oj de Sörmland. Li faris multe da fortoprovoj, li mem estis pens-malfrua, ne precipe inteligenta cerbe, faris la laboron de multaj viroj, se oni iom flatis lin, kaj la sinjoroj lin elsuĉis. Li edziĝis, kiam li atingis la ĝustan aĝon kaj iĝis bienservisto.
+Fine li iris antaŭen, kvazaŭ li ekprovus, faris certan prenon je ĉiu relo, malrapide leviĝis kaj je la konsterno de la ĉirkaŭsta-rantoj fleksis ambaŭ ferrelojn alten al la muro. Ion tian neniu atendis. De tiam flugis la famo de Andreo trans tutaj paroĥoj de Sörmland. Li faris multe da fortoprovoj, li mem estis pens-malfrua, ne precipe inteligenta cerbe, faris la laboron de multaj viroj, se oni iom flatis lin, kaj la sinjoroj lin elsuĉis. Li edziĝis, kiam li atingis la ĝustan aĝon kaj iĝis bienservisto.
 
-Post kelkaj jaroj li venis al la bieno F. en la paroą distrikto Jeder kaj restis tie ĝis sia morto. Dum la lastaj jaroj li tro-streĉis sin per levado kaj iĝis pulmomalsana. Lia morto okazis inter dramaj cirkonstancoj. Tio okazis en la sama tempo,
+Post kelkaj jaroj li venis al la bieno F. en la paroĥ distrikto Jeder kaj restis tie ĝis sia morto. Dum la lastaj jaroj li tro-streĉis sin per levado kaj iĝis pulmomalsana. Lia morto okazis inter dramaj cirkonstancoj. Tio okazis en la sama tempo,
 
 
 kiam la unuaj organizaj pensoj atingis la ebenejan bienser-vistaron de Sörmland. Tial ĝi estu prezentata per aparta rakonto.
@@ -2787,7 +2787,7 @@ Li tiras ŝin al si en la liton, tenas ŝin forte, serĉas ŝian buŝon.
 
 —Mi forgesos, se vi helpos min, helpu al mi — kaj al la kna-bo kaj panjo, ĉu vi aŭdas — — —?
 
-La juna servistino forte premas lian kapon al si, ŝi sentas en si forton por ŝanĝi la tutan paro˛on, ŝanĝi la tutan mondon.
+La juna servistino forte premas lian kapon al si, ŝi sentas en si forton por ŝanĝi la tutan paroĥon, ŝanĝi la tutan mondon.
 
 —Vi neniam rajtas paroli pri tio, ke patrino trinkis brandon, li petas.
 
@@ -2889,7 +2889,7 @@ Antono senvole vidis florantan prunelarbustaron. Tio estis malsaĝa, kaj li diri
 
 —Sed ŝi estas tia.
 
-—E˛, vi estas nur stulta!
+—Eĥ, vi estas nur stulta!
 
 Antono ridis al Paŭlo, malgraŭ liaj vortoj. Li efektive tre ŝatis Paŭlon. Paŭlo levis denove la buŝharmonikon al la lipoj kaj ludis delikate kiel grilo.
 
@@ -2910,7 +2910,7 @@ Antono ridis al Paŭlo, malgraŭ liaj vortoj. Li efektive tre ŝatis Paŭlon. Pa
 
 —Mi ne scias. Certe, ĉar li komprenas nenion.
 
-—E˛, vi kun via ”nenion-komprenas”! ĉiu scias, ke Johano
+—Eĥ, vi kun via ”nenion-komprenas”! ĉiu scias, ke Johano
 
 havas la kapon sur la ĝusta loko kaj estas bona terkulturisto.
 
@@ -3029,7 +3029,7 @@ Paŭlo kapjesas.
 
 —Jes, bela kaj ĉio.
 
-—E˛, vi —
+—Eĥ, vi —
 
 Antono rigardas Paŭlon; li vidas, kiel ekbrilas la okuloj kaj kiel eklumiĝas lia vizaĝo. Li sentas ĵaluzon kaj malplenon kaj komencas skrapeti la ungojn per pinta stangeto. Liaj manoj estas grandaj kaj lentugaj de la sunabundo. Tio, kion Paŭlo travivas, estas io. Tio povas esti peza kaj malfacila kaj gvidi al doloro, sed tamen — ĉu ne estas same dolĉe-varme kiel lumo en la urbo? Iri kaj scii, ke iu havas okulojn, kiuj iĝas grandaj kaj brilaj — li scias tion bone. Oni staras ĉe barilo aŭ post arbo, kaj oni kunestas, oni havas la sekreton, oni estas nubo.
 

@@ -1829,9 +1829,7 @@ Amo-Magneton.”
 
 “Kion pri ĝi?” ŝi demandis.
 
-“Kiam la feroca Metal-Monarko vidos la Amo-
-
-Magneton, li ekamos min elkore kaj faros kion ajn mi
+“Kiam la feroca Metal-Monarko vidos la AmoMagneton, li ekamos min elkore kaj faros kion ajn mi
 
 petos.”
 
@@ -2078,13 +2076,9 @@ la Ĝardena Portulako, malvarme; “do ni rifuzas permesi
 
 ke vi regu nin.”
 
-“Elpelu ŝin, Ĝardenisto, kun la aliaj!” kriis la Te-
+“Elpelu ŝin, Ĝardenisto, kun la aliaj!” kriis la TeRozo.
 
-Rozo.
-
-“Momenton, mi petas!” vokis Vilulo, prenante la Amo-
-
-Magneton el sia poŝo. “Mi kredas ke ĉi tio instigos ilian
+“Momenton, mi petas!” vokis Vilulo, prenante la AmoMagneton el sia poŝo. “Mi kredas ke ĉi tio instigos ilian
 
 amon, Princino. Jen—prenu ĝin per via mano kaj lasu ke
 
@@ -4775,10 +4769,7 @@ stariĝis.
 
 vi estas nur oficiroj, do negravuloj.”
 
-“Sed ni havas Armeon,” diris Generalo Horloĝo tempest-
-
-
-Ĉapitro Dek Unu
+“Sed ni havas Armeon,” diris Generalo Horloĝo tempestĈapitro Dek Unu
 
 humore, ĉar al li ne plaĉis aŭdi ke li estas negravulo.
 
@@ -5119,9 +5110,7 @@ la kulpojn. Polikromo ankaŭ sciis pri li, kvankam nun la
 
 unuan fojon ŝi vidas lin vizaĝ’-al-vizaĝe. Sed por Betinjo
 
-la historio estis tute nova, kaj ŝin multe interesis Tititi-
-
-Huĉu, kiun ŝi ne plu timis.
+la historio estis tute nova, kaj ŝin multe interesis TititiHuĉu, kiun ŝi ne plu timis.
 
 Tempo rapide kuris dum ilia konversacio kaj subite
 
@@ -6171,13 +6160,9 @@ mencio pri ovoj.
 
 “Sed Doroteo,” diris la Reĝo, “ne estas kun tiu bando
 
-de invadantoj; nek la Flava Kokino. Kaj rilate al Tititi-
+de invadantoj; nek la Flava Kokino. Kaj rilate al TititiHuĉu, li ne povas scii ke ni timas ovojn.”
 
-Huĉu, li ne povas scii ke ni timas ovojn.”
-
-“Ne estu tro certa pri tio,” Kalikot avertis lin. “Tititi-
-
-Huĉu scias multegon, ĉar li estas feo, kaj liaj povoj estas
+“Ne estu tro certa pri tio,” Kalikot avertis lin. “TititiHuĉu scias multegon, ĉar li estas feo, kaj liaj povoj estas
 
 multe superaj al ĉiuj niaj.”
 
@@ -6234,9 +6219,7 @@ Kalikot denove rigardis.
 
 “Mi tute ne vidas ovojn,” diris li; “sed mi konjektas
 
-ke la drako estas same danĝera kiel ovoj. Verŝajne Tititi-
-
-Huĉu sendis lin ĉi tien por puni vin ĉar vi ĵetis tiujn
+ke la drako estas same danĝera kiel ovoj. Verŝajne TititiHuĉu sendis lin ĉi tien por puni vin ĉar vi ĵetis tiujn
 
 fremdulojn en la Malpermesitan Tubon. Mi avertis ke vi
 
@@ -7205,9 +7188,7 @@ sia malamo kaj malamis ĉian amon.
 
 “Vere,” li diris, “mi preferus konkeriĝi kaj perdi mian
 
-riĉon kaj mian Regnon ol rigardi tiun aĉan Amo-
-
-Magneton. Kiel mi malebligos ke Vilulo prenos ĝin el sia
+riĉon kaj mian Regnon ol rigardi tiun aĉan AmoMagneton. Kiel mi malebligos ke Vilulo prenos ĝin el sia
 
 poŝo?”
 
@@ -7258,9 +7239,7 @@ ke iu katastrofo trafis malgrandan Betinjon, do mi deziras
 
 jam nun eniri kaj fini nian maltrankvilon.”
 
-“Ni akompanu vin,” asertis Fajliloj, “ĉar per la Amo-
-
-Magneto vi povos rapide komplezigi la Reĝon de la
+“Ni akompanu vin,” asertis Fajliloj, “ĉar per la AmoMagneto vi povos rapide komplezigi la Reĝon de la
 
 Knomoj.”
 
@@ -7466,9 +7445,7 @@ Polikromo mirante rigardis lin. Poste ŝi turnis sin al
 
 Vilulo kaj demandis:
 
-“Ĉu vi estas certa ke li ankoraŭ ne vidis la Amo-
-
-Magneton?”
+“Ĉu vi estas certa ke li ankoraŭ ne vidis la AmoMagneton?”
 
 “Tute certa,” respondis Vilulo. “Sed ŝajne vi mem estas
 

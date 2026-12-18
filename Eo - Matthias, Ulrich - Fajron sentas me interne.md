@@ -5,44 +5,36 @@ Ekzistas [germana traduko ](http://home.t-online.de/home/Ulrich.Matthias/feuer.h
 
 utoro.
 
-Bildo el retpaˆ
-
-go de [FEL, ](http://www.esperanto.be/fel/)kie vi povas mendi la libron.
+Bildo el retpaĝo de [FEL, ](http://www.esperanto.be/fel/)kie vi povas mendi la libron.
 
 iii
 
-Anta˘
+Antaŭ
 
 
 Estante 23-jarulo, mi verkis en malgrandan Esperanto-romanon. Mi dissendis
 
-ˆ
+ĝin al kelkaj konataj esperantistoj kaj Esperanto-eldonejoj kaj ricevis abundon da afablaj reagoj.
 
-gin al kelkaj konataj esperantistoj kaj Esperanto-eldonejoj kaj ricevis abundon da afablaj reagoj.
+Herbert Mayer, la estro de la tiutempe ankoraŭ
 
-Herbert Mayer, la estro de la tiutempe ankora˘
+u sufiĉe nova eldonejo Pro Esperanto, deklaris sin
 
-u sufiˆce nova eldonejo Pro Esperanto, deklaris sin
-
-preta eldoni la verkon, tamen preferante ˆsanˆ
-
-gi ˆ
-
-gian originan titolon Inter aliuloj al Fajron sentas
+preta eldoni la verkon, tamen preferante ŝanĝi ĝian originan titolon Inter aliuloj al Fajron sentas
 
 mi interne.
 
-La libro aperis en a˘
+La libro aperis en aŭ
 
-ugusto 1990 kaj tuj trovis sufiˆce grandan resonon inter la esperantistaro, pri
+ugusto 1990 kaj tuj trovis sufiĉe grandan resonon inter la esperantistaro, pri
 
-kio atestas anka˘
+kio atestas ankaŭ
 
-u recenzoj en ˆcirka˘
+u recenzoj en ĉirkaŭ
 
 u 10 Esperanto-gazetoj (i.a. Esperanto, La Gazeto, Bulgara
 
-Esperantisto, Koncize, La eta gazeto, Hungara Vivo, Esperanto in Baden-Wuerttemberg). Eltiraˆoj aperis en Kontakto kaj la legolibro Ek al leg’. La a˘
+Esperantisto, Koncize, La eta gazeto, Hungara Vivo, Esperanto in Baden-Wuerttemberg). Eltiraĵoj aperis en Kontakto kaj la legolibro Ek al leg’. La aŭ
 
 utoron atingis pluraj centoj da opiniesprimoj de
 
@@ -50,29 +42,19 @@ legantoj el pli ol 20 landoj. En 1997 William Auld enmetis la verkon en sian [Ba
 
 [orginala Esperanto-Literaturo. ](http://www.esperanto.be/fel/but/baza.html)
 
-Tamen intertempe la romaneto certagrade forgesiˆ
+Tamen intertempe la romaneto certagrade forgesiĝis kaj malbone vendiĝas. Kun la permeso de la
 
-gis kaj malbone vendiˆ
-
-gas. Kun la permeso de la
-
-eldonisto Herbert Mayer mi nun aperigas ˆ
-
-gin en la reto kaj esperas, ke tiamaniere ˆ
-
-gi trovos kelkajn
+eldonisto Herbert Mayer mi nun aperigas ĝin en la reto kaj esperas, ke tiamaniere ĝi trovos kelkajn
 
 pliajn legantojn.
 
 iv
 
-La 97-paˆ
+La 97-paĝa romano daŭ
 
-ga romano da˘
+ure haveblas je ĉirkaŭ
 
-ure haveblas je ˆcirka˘
-
-u 10 EUR ˆce la eldonejo Pro Esperanto (nun: Internacia Esperanto-Muzeo Vieno), la [libroservo de UEA ](http://www.uea.org)kaj multaj aliaj movadaj libroservoj.
+u 10 EUR ĉe la eldonejo Pro Esperanto (nun: Internacia Esperanto-Muzeo Vieno), la [libroservo de UEA ](http://www.uea.org)kaj multaj aliaj movadaj libroservoj.
 
 Wiesbaden, 20.03.1996/21.01.2001
 
@@ -82,29 +64,23 @@ Ulrich Matthias, Ohmstr. 13, D-65199 Wiesbaden Ulrich.Matthias@t-online.de
 
 v
 
-Anta˘
+Antaŭ
 
 uparolo
 
-Ne tiom ofte oni a˘
+Ne tiom ofte oni aŭ
 
 udacas malferme paroli pri la internaj problemoj de la propra komplika personeco, sincere esprimi sin, malkovri en si la homon - tiun, kiu bezonas amon kaj kiu kapablas ami.
 
-Tradicie, la indeco de la malferma eldiro estas pridubata pli ofte (verˆsajne pro la edukado) inter pli aˆ
+Tradicie, la indeco de la malferma eldiro estas pridubata pli ofte (verŝajne pro la edukado) inter pli aĝaj homoj aŭ
 
-gaj homoj a˘
-
-u, pli ˆ
-
-guste - inter la-aˆ
-
-gaj mense. En la verkaro de William Auld ni trovas la
+u, pli ĝuste - inter la-aĝaj mense. En la verkaro de William Auld ni trovas la
 
 koncernan respondon al la similaj skeptikuloj:
 
-La˘
+Laŭ
 
-u mi, en ˆciuj teranguloj
+u mi, en ĉiuj teranguloj
 
 nin junaj homoj regi devas;
 
@@ -112,51 +88,41 @@ se l’ kriterion ni mallevas,
 
 ni vendas nin al homaj puloj.
 
-Nenio estas pli bela ol esti juna... kaj... paroli Esperanton, asertas Manfred, la ˆcefa heroo de la romano. Mi esperas, ke tiu altnivela internacia interkompreniˆ
-
-go... iam fariˆ
-
-gos memkomprenebla
+Nenio estas pli bela ol esti juna... kaj... paroli Esperanton, asertas Manfred, la ĉefa heroo de la romano. Mi esperas, ke tiu altnivela internacia interkompreniĝo... iam fariĝos memkomprenebla
 
 vi
 
-afero por la tuta homaro... Definitive, tiam aperos la ebleco pli profunde ekkoni la problemaron de homo el ie ajn malproksime situanta lando, same kiel mi, dank’ al hazarda bonˆsanco dum Esperanta vojaˆ
+afero por la tuta homaro... Definitive, tiam aperos la ebleco pli profunde ekkoni la problemaron de homo el ie ajn malproksime situanta lando, same kiel mi, dank’ al hazarda bonŝanco dum Esperanta vojaĝo tra FRG, havis la eblecon legi la manuskripton de tiu ĉi libro, kies enhavo senprokraste ekde la komenco ĝis la fino firme absorbis mian atenton per la kolora gamo de riĉaj travivaĵoj, el kiuj
 
-go tra FRG, havis la eblecon legi la manuskripton de tiu ˆci libro, kies enhavo senprokraste ekde la komenco ˆ
+multaj respegulas biografiajn spertojn de la aŭ
 
-gis la fino firme absorbis mian atenton per la kolora gamo de riˆcaj travivaˆoj, el kiuj
-
-multaj respegulas biografiajn spertojn de la a˘
-
-utoro. Evidente anka˘
+utoro. Evidente ankaŭ
 
 u pro tio la romano sonas nature
 
-kaj konvinkige, la esprimplenaj bildoj, intensigitaj per la specifeco de akriˆ
-
-ginta junula mondpercepto
+kaj konvinkige, la esprimplenaj bildoj, intensigitaj per la specifeco de akriĝinta junula mondpercepto
 
 figure prezentas la aspiron al reciproka tenera korinklino kontraste kun nesentemo kaj indiferenteco.
 
-Mi pensas, ke anka˘
+Mi pensas, ke ankaŭ
 
-u multaj aliaj homoj ne ˆciam estas feliˆcaj, kaj ke mi eble ne estas la sola homo,
+u multaj aliaj homoj ne ĉiam estas feliĉaj, kaj ke mi eble ne estas la sola homo,
 
-kiu neniam konis iun, kiu lmprenis..., skribas la ˆcefa heroo en sia artikolo, kiu aperas en la lernejana gazeto sub la titolo Inter aliuloj.
+kiu neniam konis iun, kiu lmprenis..., skribas la ĉefa heroo en sia artikolo, kiu aperas en la lernejana gazeto sub la titolo Inter aliuloj.
 
 Granda mistero estas aliuloj
 
 ...
 
-Mi vagas inter ili kvaza˘
+Mi vagas inter ili kvazaŭ
 
 u certa
 
 pri mi, pri ili, pri la universo -
 
-ekstere vigla kaj la˘
+ekstere vigla kaj laŭ
 
-uˆsajne lerta,
+uŝajne lerta,
 
 dum efektive temas pri l’ inverso.
 
@@ -164,217 +130,157 @@ dum efektive temas pri l’ inverso.
 
 vii
 
-ˆcu ili spertas, kiel mi, scivolon
+ĉu ili spertas, kiel mi, scivolon
 
-ˆcu ili smprenas reciproke?
+ĉu ili smprenas reciproke?
 
-En gloron ili trafas a˘
+En gloron ili trafas aŭ
 
 u izolon?
 
 ...
 
 
-Guste tiu ˆci suferiga sento de izoleco kaj la strebo tamen kompreni ˆci misterajn aliulojn (W.A.) inspiris la rakontiston delikate observi la scenojn el ˆciutaga vivo kaj instigis lin vidigi siajn kaˆsitajn tendencojn almena˘
+Guste tiu ĉi suferiga sento de izoleco kaj la strebo tamen kompreni ĉi misterajn aliulojn (W.A.) inspiris la rakontiston delikate observi la scenojn el ĉiutaga vivo kaj instigis lin vidigi siajn kaŝitajn tendencojn almenaŭ
 
 u pere de la supre menciita gazeto.
 
-“Mi ne plu estos sola, sed inter amikoj”, pensas li, esperante je profundaj ˆsanˆ
-
-goj en sia vivo post
+“Mi ne plu estos sola, sed inter amikoj”, pensas li, esperante je profundaj ŝanĝoj en sia vivo post
 
 la apero de la artikolo.
 
-Kun psikologia analizemo la a˘
+Kun psikologia analizemo la aŭ
 
-utoro prikonsideras ekzistantajn malfacilaˆojn en la interhomaj
+utoro prikonsideras ekzistantajn malfacilaĵojn en la interhomaj
 
-rilatoj kaj trovas, ke unuaj ofte konsekvencas el la damaˆ
+rilatoj kaj trovas, ke unuaj ofte konsekvencas el la damaĝoj, rezultintaj de edukado.
 
-goj, rezultintaj de edukado.
-
-“Iom post iom mi abomenis ˆcian psikan kaj fizikan perforton”, definitive pritaksas li la eduk-manieron “helpe de knuto kaj kuko”: “Necesas prilumigi suferitajn kruelaˆojn, kiujn hodia˘
+“Iom post iom mi abomenis ĉian psikan kaj fizikan perforton”, definitive pritaksas li la eduk-manieron “helpe de knuto kaj kuko”: “Necesas prilumigi suferitajn kruelaĵojn, kiujn hodiaŭ
 
 u multaj
 
-homoj rigardas same senkritike kiel iame la faˆsismon”. Ja subteno de tiraneco en vasta senco estas siavice ligita kun la konduto kaj edukaj metodoj en la esence pli mallarˆ
+homoj rigardas same senkritike kiel iame la faŝismon”. Ja subteno de tiraneco en vasta senco estas siavice ligita kun la konduto kaj edukaj metodoj en la esence pli mallarĝa medio: Apogantoj de
 
-ga medio: Apogantoj de
-
-naziismo ne kapablas respekti homajn rajtojn anka˘
+naziismo ne kapablas respekti homajn rajtojn ankaŭ
 
 u en sia familio, strebante subpremi la aliecojn
 
 de aliaj, kvankam tio, kiel ni povas konkludi el la libro, ne gvidas al la familia bonfarto, sed male, viii
 
-elvokas nur la frustran malkontenton pro la maleblo realigi siajn ideojn, senefektan reziston kontra˘
+elvokas nur la frustran malkontenton pro la maleblo realigi siajn ideojn, senefektan reziston kontraŭ
 
-u la severa rigora realeco. “Vidu, paˆcjo, jen la viro, kiun vi deziris...”, legas ni frazon plenan de seniluziiˆ
+u la severa rigora realeco. “Vidu, paĉjo, jen la viro, kiun vi deziris...”, legas ni frazon plenan de seniluziiĝo, kiel kulminon de la malbonŝanca sorto. “...Mi sentas la freŝigan efikon de larmoj
 
-go, kiel kulminon de la malbonˆsanca sorto. “...Mi sentas la freˆsigan efikon de larmoj
+disŝmiritaj en la vizaĝo...” - “...Ja tiel mistera estas la lando de larmoj...”, skribis Saint-Exup’ery
 
-disˆsmiritaj en la vizaˆ
+en sia libro La Eta Princo. Kiam soleco aperos en gorĝ’ kiel bulo, la mondo ne ŝajnas esti “plena
 
-go...” - “...Ja tiel mistera estas la lando de larmoj...”, skribis Saint-Exup’ery
-
-en sia libro La Eta Princo. Kiam soleco aperos en gorˆ
-
-g’ kiel bulo, la mondo ne ˆsajnas esti “plena
-
-de ˆ
-
-gojo... mi ne vidas la ˆ
-
-gojon. ˆ
-
-Cirka˘
+de ĝojo... mi ne vidas la ĝojon. Ĉirkaŭ
 
 u mi nur malhelo, malpleno kaj silento...”.
 
-- Sed kie estas la homoj? - rememoras mi la demandon de la Eta Princo. - Oni estas iom soleca en la dezerto. - Oni estas soleca anka˘
+- Sed kie estas la homoj? - rememoras mi la demandon de la Eta Princo. - Oni estas iom soleca en la dezerto. - Oni estas soleca ankaŭ
 
 u inter la homoj, - sekvis respondo.
 
-La rakontisto, certe, klare konscias, ke krom tiuj ˆci subjektivaj ekzistas anka˘
+La rakontisto, certe, klare konscias, ke krom tiuj ĉi subjektivaj ekzistas ankaŭ
 
-u pli ˆ
+u pli ĝeneralaj psikaj
 
-generalaj psikaj
+kaŭ
 
-ka˘
+uzoj de interhomaj barieroj. Moraro, tradiciaj reguloj kaj kutimaj limoj en la konduto, fleksemo aŭ
 
-uzoj de interhomaj barieroj. Moraro, tradiciaj reguloj kaj kutimaj limoj en la konduto, fleksemo a˘
-
-u rigideco, mentaleco kaj multo alia anka˘
+u rigideco, mentaleco kaj multo alia ankaŭ
 
 u ludas en tio sian rolon:
 
-“Iom post iom mi komprenis, ke en Esperantujo la homoj ne estas tiom malvarmaj... Verˆsajne en multaj landoj la homoj ˆ
+“Iom post iom mi komprenis, ke en Esperantujo la homoj ne estas tiom malvarmaj... Verŝajne en multaj landoj la homoj ĝenerale pli emas tuŝi, karesi kaj kisi unu la alian ol en FRG...”
 
-generale pli emas tuˆsi, karesi kaj kisi unu la alian ol en FRG...”
-
-Ne ˆciam estas tiom sensencaj la similaj “simplaj gestoj de afableco”. “...kiam ni adia˘
+Ne ĉiam estas tiom sensencaj la similaj “simplaj gestoj de afableco”. “...kiam ni adiaŭ
 
 uas... per
 
-bela amba˘
+bela ambaŭ
 
-uflanka rideto, mi denove estas ege feliˆca...” - konstatas la rakontisto. Li rimarkigas: “Iu magia, malica forto devigas min denove serˆci vizaˆ
-
-gojn por rigardi, rideti al ili”.
+uflanka rideto, mi denove estas ege feliĉa...” - konstatas la rakontisto. Li rimarkigas: “Iu magia, malica forto devigas min denove serĉi vizaĝojn por rigardi, rideti al ili”.
 
 
-Cio ˆci igas nin enpensiˆ
-
-gi pri tio, ke kompatemo kaj kunsentemo estas pli humanaj ol senanima
+Cio ĉi igas nin enpensiĝi pri tio, ke kompatemo kaj kunsentemo estas pli humanaj ol senanima
 
 senrespondeca ignorado, pli preferinda estas paco ol militoj kaj agresemo. En tiu rilato pri la ix
 
-pliboniˆ
+pliboniĝo de la mondo kaj pri sia laŭ
 
-go de la mondo kaj pri sia la˘
-
-uebla kontribuo al tio pensas la ˆcefa heroo en sia filozofiumado
+uebla kontribuo al tio pensas la ĉefa heroo en sia filozofiumado
 
 pri la viva senco:
 
-“...Sed, se la mondo estus malbona, mi devus ˆsangi ˆ
-
-gin. Mi do estus bezonata, mia vivo havus
+“...Sed, se la mondo estus malbona, mi devus ŝangi ĝin. Mi do estus bezonata, mia vivo havus
 
 sencon, mi do devos pluvivi...”
 
-Kaj, kvankam la vivo ne ofertas momente multe da ˆ
+Kaj, kvankam la vivo ne ofertas momente multe da ĝojo por li, la romano puŝas nin al la penso,
 
-gojo por li, la romano puˆsas nin al la penso,
+ke ankaŭ
 
-ke anka˘
+u tiuj homoj, tamen, povas esti ege feliĉaj, ĉar (eble eĉ iom nekonscie) ili posedas en sia destino pli da ŝancoj por vivspertiĝi kaj pli riĉiĝi spirite: Ilia, ŝajne, neevitebla malgajo, alkutimiĝo
 
-u tiuj homoj, tamen, povas esti ege feliˆcaj, ˆcar (eble eˆc iom nekonscie) ili posedas en sia destino pli da ˆsancoj por vivspertiˆ
-
-gi kaj pli riˆciˆ
-
-gi spirite: Ilia, ˆsajne, neevitebla malgajo, alkutimiˆ
-
-go
-
-al la soleco pli valorigas por ili la internan mondon de homo, la altajn ecojn kompare kun materiaj, fizikaj valoraˆoj, pli ebligas riveli siajn talentojn kaj kapablecojn, ja la˘
+al la soleco pli valorigas por ili la internan mondon de homo, la altajn ecojn kompare kun materiaj, fizikaj valoraĵoj, pli ebligas riveli siajn talentojn kaj kapablecojn, ja laŭ
 
 u la resumoj de psikologoj
 
-kaj multaj vivaj ekzemploj la kondiˆcoj pasigi la tempon sola tre favorigas la evoluon de la kreaj kapabloj. Ili akiras tiun specialan staton de la animo, kiu ebligas elekstere enrigardi en la ˆcirka˘
+kaj multaj vivaj ekzemploj la kondiĉoj pasigi la tempon sola tre favorigas la evoluon de la kreaj kapabloj. Ili akiras tiun specialan staton de la animo, kiu ebligas elekstere enrigardi en la ĉirkaŭ
 
 uan
 
-mondon, pli signife eksenti la fluktuadon kaj neripeteblon de ˆciu viva momento, fulmrapidan kuron de la nuntempo en la senlima senefemera eterneco. Kaj, kvankam tiuj homoj kelkfoje kun beda˘
+mondon, pli signife eksenti la fluktuadon kaj neripeteblon de ĉiu viva momento, fulmrapidan kuron de la nuntempo en la senlima senefemera eterneco. Kaj, kvankam tiuj homoj kelkfoje kun bedaŭ
 
 uro
 
-konstatas, ke nokte ofte anstata˘
+konstatas, ke nokte ofte anstataŭ
 
 u dormi ili multe pensadas, tamen ja estas konate, ke “la strigo de la
 
-saˆ
+saĝeco elflugas nokte” kaj nobla alta melankolio - unu el la integraj konsistantoj de viva ekvilibro -
 
-geco elflugas nokte” kaj nobla alta melankolio - unu el la integraj konsistantoj de viva ekvilibro -
+impulsas al la klariĝo de pensoj, al la revelacio. Tio ĝermigas ĉe ni la esperon, ke la abismo disiganta
 
-impulsas al la klariˆ
+ilin de aliaj ne etendiĝas fatale, la angorajn nubojn eblas forblovi spite al la sorto per la fervoro kaj
 
-go de pensoj, al la revelacio. Tio ˆ
-
-germigas ˆce ni la esperon, ke la abismo disiganta
-
-ilin de aliaj ne etendiˆ
-
-gas fatale, la angorajn nubojn eblas forblovi spite al la sorto per la fervoro kaj
-
-forta volo, kaj ke en vivaj krepuskoj ili sendube havas ˆsancon por admiri magian ˆ
-
-gojigan supreniron.
+forta volo, kaj ke en vivaj krepuskoj ili sendube havas ŝancon por admiri magian ĝojigan supreniron.
 
 x
 
-Kun fajrero de espero al la prospero en la vivoflamo ekludu la melodio de harmonio en iliaj animoj, kie neniam estingiˆ
+Kun fajrero de espero al la prospero en la vivoflamo ekludu la melodio de harmonio en iliaj animoj, kie neniam estingiĝu interna fajro!
 
-gu interna fajro!
+La titolo de la libro tuj alproksimigas nin al ĝia esenca kerno, kiu transcende revokiĝas en niaj
 
-La titolo de la libro tuj alproksimigas nin al ˆ
-
-gia esenca kerno, kiu transcende revokiˆ
-
-gas en niaj
-
-koroj dank’ al kredindaj faktoj kaj belaj fantazioj, libere fluantaj helpe de la klara kaj a˘
+koroj dank’ al kredindaj faktoj kaj belaj fantazioj, libere fluantaj helpe de la klara kaj aŭ
 
 udaca
 
-lingvaˆo. Impresas anka˘
+lingvaĵo. Impresas ankaŭ
 
-u la amplekso de la temaro, kiu komence povas ˆsajni specife modera, sed
+u la amplekso de la temaro, kiu komence povas ŝajni specife modera, sed
 
 dank’ al metaforo oni rimarkas, ke transe de la legeblaj limoj estas starigitaj multegaj pliaj gravaj kaj eterne pridiskutataj demandoj.
 
-Dank’ al Esperanto la rakontisto havas multajn kontaktojn, kaj kun admirinda kompreno, vekante eksterordinaran intereson ˆce la leganto, a˘
+Dank’ al Esperanto la rakontisto havas multajn kontaktojn, kaj kun admirinda kompreno, vekante eksterordinaran intereson ĉe la leganto, aŭ
 
-utentike priskribas anka˘
+utentike priskribas ankaŭ
 
 u la etosojn de diversaj internaciaj
 
-junularaj renkontiˆ
+junularaj renkontiĝoj, siajn spertojn pri eksterlandaj vojaĝoj.
 
-goj, siajn spertojn pri eksterlandaj vojaˆ
+Homojn, kiuj ŝatus pli subtile ekkoni ne nur landojn, forajn kaj ekzotikajn, sed ankaŭ
 
-goj.
-
-Homojn, kiuj ˆsatus pli subtile ekkoni ne nur landojn, forajn kaj ekzotikajn, sed anka˘
-
-u la proksimajn, ˆciam eˆc preska˘
+u la proksimajn, ĉiam eĉ preskaŭ
 
 u apude situantajn misterajn insulojn de enigma kaj unika homa animo,
 
-atendas vere kortuˆsa kaj pensinstigait vojaˆ
-
-go en la mirinda plureco de homaj individuoj.
+atendas vere kortuŝa kaj pensinstigait vojaĝo en la mirinda plureco de homaj individuoj.
 
 Elena Zaja
 
@@ -406,110 +312,72 @@ Enhavo
 
 1.
 
-Ree unu el tiuj senfinaj noktoj. Mi ne povas ekdormi, eble eˆc ne volas. Mia animo estas kaptita de malgajo, de iu senka˘
+Ree unu el tiuj senfinaj noktoj. Mi ne povas ekdormi, eble eĉ ne volas. Mia animo estas kaptita de malgajo, de iu senkaŭ
 
-uza, malplena malgajo. Melankolie mi filozofiumas, ne sciante, ˆcu mi nur
+uza, malplena malgajo. Melankolie mi filozofiumas, ne sciante, ĉu mi nur
 
-pensadas, ˆcar mi ne povas ekdormi, a˘
+pensadas, ĉar mi ne povas ekdormi, aŭ
 
-u ˆcu mi eble anka˘
+u ĉu mi eble ankaŭ
 
 u ne povas ekdormi pro mia pensado.
 
-Verˆsajne estas jam la kvara. Je la sepa mi jam devos ellitiˆ
+Verŝajne estas jam la kvara. Je la sepa mi jam devos ellitiĝi kaj iri al la lernejo. Tie mi ne volas
 
-gi kaj iri al la lernejo. Tie mi ne volas
+denove esti laca, sed veka kaj freŝa, por kontribui pli al la lecionoj. Miaj buŝaj notoj devos pliboniĝi.
 
-denove esti laca, sed veka kaj freˆsa, por kontribui pli al la lecionoj. Miaj buˆsaj notoj devos pliboniˆ
+“Manfred”, diris sinjoro Hausmann, mia instruisto pri historio, “via ĝisnuna buŝa noto estas
 
-gi.
+mankohava.” Verŝajne estas bone, ke li diris tion, ĉar tio povas instigi min ŝanĝi min mem. Mi ne
 
-“Manfred”, diris sinjoro Hausmann, mia instruisto pri historio, “via ˆ
+plu volas esti iu trankvila, pensema knabo, sed vigla kaj sprita, ŝatata de la aliaj...
 
-gisnuna buˆsa noto estas
-
-mankohava.” Verˆsajne estas bone, ke li diris tion, ˆcar tio povas instigi min ˆsanˆ
-
-gi min mem. Mi ne
-
-plu volas esti iu trankvila, pensema knabo, sed vigla kaj sprita, ˆsatata de la aliaj...
-
-Mi devas ekdormi nun, mi nepre devas. ˆ
-
-Cu eble helpas fantazii? Anta˘
+Mi devas ekdormi nun, mi nepre devas. Ĉu eble helpas fantazii? Antaŭ
 
 u miaj okuloj aperas la
 
-vizaˆ
+vizaĝo de Martina. Mi vidas ŝiajn belajn blondajn harojn; mi imagas ŝin apud mi, sur mi, sub mi.
 
-go de Martina. Mi vidas ˆsiajn belajn blondajn harojn; mi imagas ˆsin apud mi, sur mi, sub mi.
-
-Miaj brakoj premas ˆsin al mi, mia brusto sentas ˆsiajn mamojn, ˆsian molecon, ˆsian varmon... Sed 1.
+Miaj brakoj premas ŝin al mi, mia brusto sentas ŝiajn mamojn, ŝian molecon, ŝian varmon... Sed 1.
 
 
-mi ne troviˆ
+mi ne troviĝas en la ĝusta animstato; mia ekscito ne adekvatas al ŝia beleco. Tamen, mi laciĝas...
 
-gas en la ˆ
+La vekhorloĝo sonoras. Estas jam la sepa. Kelkajn minutojn ankoraŭ
 
-gusta animstato; mia ekscito ne adekvatas al ˆsia beleco. Tamen, mi laciˆ
+u, kaj mi devos ellitiĝi.
 
-gas...
+“Bonan matenon, panjo... Jes, mi tuj leviĝos...”
 
-La vekhorloˆ
+La matenmanĝo rapide enstomakiĝas. Mi iras en la kelon, suprenportas mian biciklon kaj ekveturas.
 
-go sonoras. Estas jam la sepa. Kelkajn minutojn ankora˘
-
-u, kaj mi devos ellitiˆ
-
-gi.
-
-“Bonan matenon, panjo... Jes, mi tuj leviˆ
-
-gos...”
-
-La matenmanˆ
-
-go rapide enstomakiˆ
-
-gas. Mi iras en la kelon, suprenportas mian biciklon kaj ekveturas.
-
-La klara, matena, somerfina aero freˆsigas mian spiriton. Mi veturas la˘
+La klara, matena, somerfina aero freŝigas mian spiriton. Mi veturas laŭ
 
 u la herbejoj apud la rivero
 
-Diemel al Warburg. Kelkajn minutojn anta˘
+Diemel al Warburg. Kelkajn minutojn antaŭ
 
-u la oka mi atingas la lernejon, eniras en la klasˆcambron.
+u la oka mi atingas la lernejon, eniras en la klasĉambron.
 
 Tuj mi ekvidas Martina.
 
-“Bonan matenon!”, mi diras al ˆsi.
+“Bonan matenon!”, mi diras al ŝi.
 
-“Bonan matenon!”, ˆsi reciprokas.
+“Bonan matenon!”, ŝi reciprokas.
 
-“Iomete time ˆsi diris tion”, mi pensas, ankora˘
+“Iomete time ŝi diris tion”, mi pensas, ankoraŭ
 
-u dum momento fiksante mian rigardon sur ˆsiaj
+u dum momento fiksante mian rigardon sur ŝiaj
 
-okuloj. ˆ
+okuloj. Ĝuste pro tiu timemo ŝi tiom ravas min; ĝuste pro tiu simileco inter ni du mi trovas ŝin
 
-Guste pro tiu timemo ˆsi tiom ravas min; ˆ
+tiom simpatia. Mallonge mi salutas kelkajn aliajn samklasanojn, kaj fine la leciono komenciĝas.
 
-guste pro tiu simileco inter ni du mi trovas ˆsin
-
-tiom simpatia. Mallonge mi salutas kelkajn aliajn samklasanojn, kaj fine la leciono komenciˆ
-
-gas.
-
-Sinjorino Keller, mia instruistino pri la germana, eniras, kaj ˆciu metas sian libreton La elektaj afinecoj sur la tablon. Dum la venontaj du horoj ni denove parolos pri tiu romano de Goethe. Mi ja legis ˆ
-
-gin, sed nur supraˆe, ˆcar mi ne aparte interesiˆ
-
-gas pri la problemoj de homoj anta˘
+Sinjorino Keller, mia instruistino pri la germana, eniras, kaj ĉiu metas sian libreton La elektaj afinecoj sur la tablon. Dum la venontaj du horoj ni denove parolos pri tiu romano de Goethe. Mi ja legis ĝin, sed nur supraĵe, ĉar mi ne aparte interesiĝas pri la problemoj de homoj antaŭ
 
 u 200 jaroj.
 
-Mi havas miajn proprajn zorgojn, kaj mi estas ankora˘
+Mi havas miajn proprajn zorgojn, kaj mi estas ankoraŭ
 
 u laca pro la mallonga dormo. Tamen, mi
 
@@ -518,451 +386,333 @@ u laca pro la mallonga dormo. Tamen, mi
 
 devas kontribui, kunparoli...
 
-Je la fino de la du horoj mi konstatas, ke mi ne multon perceptis de la lecionoj. Miaj pensoj ja de tempo al tempo okupiˆ
+Je la fino de la du horoj mi konstatas, ke mi ne multon perceptis de la lecionoj. Miaj pensoj ja de tempo al tempo okupiĝis pri la romano, sed pli ofte pri Martina kaj aliaj temoj, kiuj min tuŝas pli.
 
-gis pri la romano, sed pli ofte pri Martina kaj aliaj temoj, kiuj min tuˆsas pli.
+Kaj mi bedaŭ
 
-Kaj mi beda˘
+urinde denove silentadis. Ĉe sinjorino Keller tio ne gravas; ŝi iel ŝatas min - eble, ĉar
 
-urinde denove silentadis. ˆ
-
-Ce sinjorino Keller tio ne gravas; ˆsi iel ˆsatas min - eble, ˆcar
-
-mi neniam ˆ
-
-genas ˆsin dum la instruado. Se anka˘
+mi neniam ĝenas ŝin dum la instruado. Se ankaŭ
 
 u miaj venontaj stilekzercoj estos bonaj, mi certe
 
-ricevos anka˘
+ricevos ankaŭ
 
 u denove la noton bone en la atesto. Tamen, se mi ne sukcesas pli vigle kontribui en
 
-ˆsiaj lecionoj, mi verˆsajne anka˘
+ŝiaj lecionoj, mi verŝajne ankaŭ
 
 u ne sukcesos kontribui pli en la lecionoj de sinjoro Hausmann. Kaj
 
-li ne donas bonajn notojn al silentemaj lernantoj, ˆcar ja la buˆsaj notoj gravas plej...
+li ne donas bonajn notojn al silentemaj lernantoj, ĉar ja la buŝaj notoj gravas plej...
 
-Pensante pri tiu ˆci problemo, mi iras en la pa˘
+Pensante pri tiu ĉi problemo, mi iras en la paŭ
 
-uzejon, halon konsistantan el du larˆ
+uzejon, halon konsistantan el du larĝaj koridoroj,
 
-gaj koridoroj,
-
-kie la lernantoj pasigu la pa˘
+kie la lernantoj pasigu la paŭ
 
 uzojn precipe - sed ne nur - dum ekstere pluvas. Tra la vitraj vandoj de
 
-la pa˘
+la paŭ
 
-uzejo mi vidas la lernejan korton, sur kiu kelkaj lernantoj amuziˆ
+uzejo mi vidas la lernejan korton, sur kiu kelkaj lernantoj amuziĝas per kaptoludoj kaj futbalo.
 
-gas per kaptoludoj kaj futbalo.
+Iam, antaŭ
 
-Iam, anta˘
+u tri aŭ
 
-u tri a˘
+u kvin jaroj, mi ankaŭ
 
-u kvin jaroj, mi anka˘
+u pasigis miajn paŭ
 
-u pasigis miajn pa˘
+uzojn tiel. Mi ŝatis ludi futbalon per tenisa
 
-uzojn tiel. Mi ˆsatis ludi futbalon per tenisa
-
-pilko, kvankam la ˆsvito estis iomete malagrabla en la komenco de la venonta leciono. Sed iam tio ˆcesis - eble ˆcar nun, en la 11a klaso, ni estas jam preska˘
+pilko, kvankam la ŝvito estis iomete malagrabla en la komenco de la venonta leciono. Sed iam tio ĉesis - eble ĉar nun, en la 11a klaso, ni estas jam preskaŭ
 
 u plenkreskaj. Miaj samklasanoj ne plu
 
-ˆsatas tion; ili pasigas la pa˘
+ŝatas tion; ili pasigas la paŭ
 
 uzojn alimaniere.
 
-Mi vidas grupeton da ili stari kelkajn metrojn for de mi kaj iras al ili por iomete kuna˘
+Mi vidas grupeton da ili stari kelkajn metrojn for de mi kaj iras al ili por iomete kunaŭ
 
 uskulti.
 
-Neniu min rimarkas, neniu cedas lokon al mi, tiel ke mi povu aliˆ
-
-gi al la grupeto anstata˘
+Neniu min rimarkas, neniu cedas lokon al mi, tiel ke mi povu aliĝi al la grupeto anstataŭ
 
 u stari ekster
 
 1.
 
 
-la rondo. Dum kelkaj minutoj mi a˘
+la rondo. Dum kelkaj minutoj mi aŭ
 
 uskultas. Ili parolas pri motorcikloj kaj pri homoj, kiujn mi ne
 
-konas. Kelkfoje ili ridas. Mi iomete kunridas, kvankam mi ne vere komprenas, pri kio ili parolas. Mi ne vidas eblon enmiksiˆ
+konas. Kelkfoje ili ridas. Mi iomete kunridas, kvankam mi ne vere komprenas, pri kio ili parolas. Mi ne vidas eblon enmiksiĝi, mi sentas min ignorata. Mi decidas forlasi la grupeton kaj vagas sencele
 
-gi, mi sentas min ignorata. Mi decidas forlasi la grupeton kaj vagas sencele
-
-tra la pa˘
+tra la paŭ
 
 uzejo.
 
-Mi malˆsatas pa˘
+Mi malŝatas paŭ
 
 uzojn, precipe tiujn longajn, 20-minutajn, kiel nun. Abundas lernantoj el aliaj
 
-klasoj, kies vizaˆ
+klasoj, kies vizaĝojn mi parte jam konas, parte ne. Kaj fine mi ekvidas mian samklasanon Peter
 
-gojn mi parte jam konas, parte ne. Kaj fine mi ekvidas mian samklasanon Peter
+kun lia belaspekta amikino. Mi observas ilin dum momento, vidas, kiel li ĉirkaŭ
 
-kun lia belaspekta amikino. Mi observas ilin dum momento, vidas, kiel li ˆcirka˘
+ubrakas kaj kisas ŝin.
 
-ubrakas kaj kisas ˆsin.
+“Li rajtas tuŝi ŝin!”, mi pensas, sed tuj konsciiĝas pri tio, ke tiu penso estas malbela.
 
-“Li rajtas tuˆsi ˆsin!”, mi pensas, sed tuj konsciiˆ
-
-gas pri tio, ke tiu penso estas malbela.
-
-“Mi ja ˆ
-
-goju pri la feliˆco de la aliaj homoj!”, mi diras al mi. Sed kun beda˘
+“Mi ja ĝoju pri la feliĉo de la aliaj homoj!”, mi diras al mi. Sed kun bedaŭ
 
 uro mi konstatas, ke
 
-momente mi tute ne inklinas al ˆ
+momente mi tute ne inklinas al ĝojo. Peter estas malbona lernanto; li ja eĉ venis al nia klaso lastjare
 
-gojo. Peter estas malbona lernanto; li ja eˆc venis al nia klaso lastjare
+pro tio, ke li devis ripeti ĝin. Kaj li eĉ ne aspektas pli bele ol mi. Nur ĉar li estas pli parolema...
 
-pro tio, ke li devis ripeti ˆ
-
-gin. Kaj li eˆc ne aspektas pli bele ol mi. Nur ˆcar li estas pli parolema...
-
-Mi pluiras, pluvagas, rigardante ˆcirka˘
+Mi pluiras, pluvagas, rigardante ĉirkaŭ
 
 uen. Ie sidas Martina kaj interparolas kun sia amikino
 
 Veronika.
 
-“Kial ne kun mi?”, mi demandas min, sciante ke la respondo al tiu ˆci demando gvidos min al la radikoj de la malfeliˆco, kiun mi sentas.
+“Kial ne kun mi?”, mi demandas min, sciante ke la respondo al tiu ĉi demando gvidos min al la radikoj de la malfeliĉo, kiun mi sentas.
 
-Mi pripensas. Interparoloj komenciˆ
-
-gas, se iu alparolas alian personon. Se iu ne alparolas aliajn
+Mi pripensas. Interparoloj komenciĝas, se iu alparolas alian personon. Se iu ne alparolas aliajn
 
 personojn, li tamen povas havi interparolojn. Ekzemple homo, kiu tute ne alparolas aliajn, devus havi precize la duonon de la interparoloj ol li havus, se li havus normalan alparolemon. Kaj tio 1.
 
 
-povus sufiˆci por tamen senti sin bone. Sed ial tio ne ˆ
+povus sufiĉi por tamen senti sin bone. Sed ial tio ne ĝustas. Mi devas esplori, kial.
 
-gustas. Mi devas esplori, kial.
+Se iu havas ion por diri, kiel li elektas la personon, al kiu li diras tion? Certe gravas la pripenso, ĉu la alia persono ŝatas esti alparolata. Oni prefere alparolas homojn, ĉe kiuj oni supozas, ke ili ĝojas
 
-Se iu havas ion por diri, kiel li elektas la personon, al kiu li diras tion? Certe gravas la pripenso, ˆcu la alia persono ˆsatas esti alparolata. Oni prefere alparolas homojn, ˆce kiuj oni supozas, ke ili ˆ
+pri tio. Kaj verŝajne multaj supozas, ke homo, kiu ne ofte mem alparolas aliajn homojn, ne ĝojas
 
-gojas
+pri interparoloj, do ankaŭ
 
-pri tio. Kaj verˆsajne multaj supozas, ke homo, kiu ne ofte mem alparolas aliajn homojn, ne ˆ
+u ne ŝatas esti alparolata. Sed mi tamen ŝatas esti alparolata! Necesas do
 
-gojas
+diri tion al ili, por ke ili ŝanĝu tiun bildon pri mi...
 
-pri interparoloj, do anka˘
+Interparoloj povas esti supraĵaj aŭ
 
-u ne ˆsatas esti alparolata. Sed mi tamen ˆsatas esti alparolata! Necesas do
-
-diri tion al ili, por ke ili ˆsanˆ
-
-gu tiun bildon pri mi...
-
-Interparoloj povas esti supraˆaj a˘
-
-u profundaj. ˆ
-
-Ce ˆci-lastaj certe gravas anka˘
+u profundaj. Ĉe ĉi-lastaj certe gravas ankaŭ
 
 u la konfido. Konfido
 
-estiˆ
+estiĝas per malfermeco. Necesas do malfermi min...
 
-gas per malfermeco. Necesas do malfermi min...
+Dum tiuj pensoj ankoraŭ
 
-Dum tiuj pensoj ankora˘
-
-u okupas mian cerbon, gongofrapo anoncas la finon de la pa˘
+u okupas mian cerbon, gongofrapo anoncas la finon de la paŭ
 
 uzo. Mi reiras
 
-en la klasˆcambron, kie komenciˆ
+en la klasĉambron, kie komenciĝas la leciono de sinjoro Hausmann pri historio. Rimarkante, ke mi
 
-gas la leciono de sinjoro Hausmann pri historio. Rimarkante, ke mi
+sentas min ankoraŭ
 
-sentas min ankora˘
+u laca kaj nun krome maltrankvila pro la pensoj ekĝermintaj en mi, mi decidas
 
-u laca kaj nun krome maltrankvila pro la pensoj ekˆ
-
-germintaj en mi, mi decidas
-
-prokrasti mian planon, jam ekde hodia˘
+prokrasti mian planon, jam ekde hodiaŭ
 
 u pli vigle kontribui al la lecionoj.
 
-Post la fino de la leciono, en kiu mi do silentis, komenciˆ
-
-gas 5-minuta pa˘
+Post la fino de la leciono, en kiu mi do silentis, komenciĝas 5-minuta paŭ
 
 uzo, kiun tiuj, kiuj ne
 
-eliras por fumi cigaredon, pasigas en la klasˆcambro. Mi iomete observas Martina kaj vidas, ke ˆsi eligas el sia tornistro sian matematikan kajeron. Mi memoras, ke niaj hejmtaskoj ˆci-foje estis relative malfacilaj. Temas pri pruvoj de matematikaj teoremoj pere de indukto, kaj solvante tiujn taskojn hiera˘
+eliras por fumi cigaredon, pasigas en la klasĉambro. Mi iomete observas Martina kaj vidas, ke ŝi eligas el sia tornistro sian matematikan kajeron. Mi memoras, ke niaj hejmtaskoj ĉi-foje estis relative malfacilaj. Temas pri pruvoj de matematikaj teoremoj pere de indukto, kaj solvante tiujn taskojn hieraŭ
 
-u posttagmeze, mi supozis a˘
+u posttagmeze, mi supozis aŭ
 
-u eˆc certis, ke neniu el miaj samklasanoj sukcesos solvi ilin. Hodia˘
+u eĉ certis, ke neniu el miaj samklasanoj sukcesos solvi ilin. Hodiaŭ
 
 u
 
-ni ne havas lecionojn pri matematiko, sed morga˘
+ni ne havas lecionojn pri matematiko, sed morgaŭ
 
 u, kaj mi scias, ke Martina, kiu neniam forgesas
 
 1.
 
 
-fari siajn hejmtaskojn, nepre volas fari anka˘
+fari siajn hejmtaskojn, nepre volas fari ankaŭ
 
 u la nunajn.
 
-Al aliaj homoj mi nur malvolonte malkaˆsas la solvojn - sed al ˆsi... Kia plezuro estus, senti ˆsian proksimecon, sperti, ke ˆsi a˘
+Al aliaj homoj mi nur malvolonte malkaŝas la solvojn - sed al ŝi... Kia plezuro estus, senti ŝian proksimecon, sperti, ke ŝi aŭ
 
-uskultas min, eˆc se temas nur pri matematiko! Kia ˆ
+uskultas min, eĉ se temas nur pri matematiko! Kia ĝojo, finfine iam
 
-gojo, finfine iam
+interŝanĝi kun ŝi pli da vortoj ol nur “Bonan matenon!”, “Saluton!” kaj “ Ĝis!”...
 
-interˆsanˆ
-
-gi kun ˆsi pli da vortoj ol nur “Bonan matenon!”, “Saluton!” kaj “ ˆ
-
-Gis!”...
-
-Kaj fakte, ˆsi demandas Veronika, ˆcu ˆsi scias, kiel solvi tiujn matematikajn problemojn.
+Kaj fakte, ŝi demandas Veronika, ĉu ŝi scias, kiel solvi tiujn matematikajn problemojn.
 
 “Ne”, respondas Veronika, kaj aldonas:
 
-“Demandu Manfred!” Mi agrable surpriziˆ
+“Demandu Manfred!” Mi agrable surpriziĝas, iĝas iomete nervoza kaj nun eĉ pli atente observas
 
-gas, iˆ
+ŝin. Mi rimarkas (aŭ
 
-gas iomete nervoza kaj nun eˆc pli atente observas
+u kredas rimarki), ke ŝi iomete ruĝiĝas, kaj konstatas, ke ŝi eĉ ne riskas rigardi
 
-ˆsin. Mi rimarkas (a˘
+al mi. Se ŝi rigardus, ŝi vidus, ke mi staras sola, do havas tempon, kaj momente povus imagi nenion pli belan ol montri al ŝi mian helpemon, mian bonan volon...
 
-u kredas rimarki), ke ˆsi iomete ruˆ
+Mallonge poste Martina remetas sian kajeron en la tornistron kaj elprenas siajn aferojn por la sekvanta leciono de la latina. Mi iel ŝatas tiujn lecionojn, kvankam ili estas tedaj. Sed mi ĉiam ĝojas, kiam doktoro Kramer, kiu instruas nin, diras:
 
-giˆ
+“Tio estas frazo por vi, Manfred!” Tio signifas, ke la frazo estas aparte malfacila, kaj ke nur min li opinias kapabla traduki ĝin.
 
-gas, kaj konstatas, ke ˆsi eˆc ne riskas rigardi
+Post la fino de la leciono, en kiu mi nur iomete malpli bone ol kutime tradukis miajn frazojn, denove estas pli longa, 10-minuta paŭ
 
-al mi. Se ˆsi rigardus, ˆsi vidus, ke mi staras sola, do havas tempon, kaj momente povus imagi nenion pli belan ol montri al ˆsi mian helpemon, mian bonan volon...
-
-Mallonge poste Martina remetas sian kajeron en la tornistron kaj elprenas siajn aferojn por la sekvanta leciono de la latina. Mi iel ˆsatas tiujn lecionojn, kvankam ili estas tedaj. Sed mi ˆciam ˆ
-
-gojas, kiam doktoro Kramer, kiu instruas nin, diras:
-
-“Tio estas frazo por vi, Manfred!” Tio signifas, ke la frazo estas aparte malfacila, kaj ke nur min li opinias kapabla traduki ˆ
-
-gin.
-
-Post la fino de la leciono, en kiu mi nur iomete malpli bone ol kutime tradukis miajn frazojn, denove estas pli longa, 10-minuta pa˘
-
-uzo. Mi iras en la pa˘
+uzo. Mi iras en la paŭ
 
 uzejon, kaj denove enuas vagante inter la
 
-konataj kaj nekonataj lernantoj. Denove mi vidas Peter kun lia amikino, sed ˆci-foje iom pli forte ol 1.
+konataj kaj nekonataj lernantoj. Denove mi vidas Peter kun lia amikino, sed ĉi-foje iom pli forte ol 1.
 
 
-anta˘
+antaŭ
 
-ue altrudiˆ
+ue altrudiĝas la malnova frazo:
 
-gas la malnova frazo:
-
-“Li rajtas tuˆsi ˆsin!”... Ili karesas kaj kisas unu la alian.
+“Li rajtas tuŝi ŝin!”... Ili karesas kaj kisas unu la alian.
 
 “Kion signifas ami?”, mi demandas min. Ami signifas preferi unu personon al la aliaj, do
 
-malpreferi aliajn personojn favore al unu! ˆ
+malpreferi aliajn personojn favore al unu! Ĉu amo, aŭ
 
-Cu amo, a˘
+u pli ĝenerale, ĉu amikeco ne ĉiam signifas
 
-u pli ˆ
+havi antaŭ
 
-generale, ˆcu amikeco ne ˆciam signifas
+ujuĝojn kontraŭ
 
-havi anta˘
+u aliaj, la ne-amatoj, la ne-amikoj? La antaŭ
 
-ujuˆ
+ujuĝon, ke la aliaj ne estus tiom
 
-gojn kontra˘
+bonaj amikoj kiel la favorata persono? Ne, mi ne ŝatas tiujn pensojn. Sed mi ne povas eviti ilin...
 
-u aliaj, la ne-amatoj, la ne-amikoj? La anta˘
-
-ujuˆ
-
-gon, ke la aliaj ne estus tiom
-
-bonaj amikoj kiel la favorata persono? Ne, mi ne ˆsatas tiujn pensojn. Sed mi ne povas eviti ilin...
-
-Mi pluiras, vidas homojn, vizaˆ
-
-gojn, kiuj ne rimarkas min. Io mute krias en mi:
+Mi pluiras, vidas homojn, vizaĝojn, kiuj ne rimarkas min. Io mute krias en mi:
 
 “Rigardu!... Rigardu min, kiun vi ignoras, min, la senkulpan malamaton...!” Sed neniu rigardas.
 
-Iel ekscitita, nervoza mi estas. Feliˆce tiu ˆci pa˘
+Iel ekscitita, nervoza mi estas. Feliĉe tiu ĉi paŭ
 
-uzo ne da˘
+uzo ne daŭ
 
-uras tiom longe. Tuj komenciˆ
-
-gos la leciono
+uras tiom longe. Tuj komenciĝos la leciono
 
 pri fiziko. Estas unu el miaj plej bonaj fakoj...
 
-Je la 12a horo kaj duono la instruado finiˆ
+Je la 12a horo kaj duono la instruado finiĝas. Mi veturas hejmen, biciklante tra la apud-riveraj
 
-gas. Mi veturas hejmen, biciklante tra la apud-riveraj
+herbejoj. Sola. Mi pripensas, kial mi veturas sola. Ankaŭ
 
-herbejoj. Sola. Mi pripensas, kial mi veturas sola. Anka˘
+u por la aliaj el mia urbo la lecionoj ĵus
 
-u por la aliaj el mia urbo la lecionoj ˆus
+finiĝis. Ankaŭ
 
-finiˆ
+u ili devos bicikli tra la herbejoj. Certe ankaŭ
 
-gis. Anka˘
+u hodiaŭ
 
-u ili devos bicikli tra la herbejoj. Certe anka˘
+u kelkaj veturas kune, verŝajne
 
-u hodia˘
-
-u kelkaj veturas kune, verˆsajne
-
-nur kelkajn minutojn post mi. Kial mi ne atendas ilin? Mi memoras, ke hiera˘
+nur kelkajn minutojn post mi. Kial mi ne atendas ilin? Mi memoras, ke hieraŭ
 
 u mi veturis kune
 
-kun Karsten al la lernejo, ˆcar ni hazarde renkontiˆ
-
-gis tie, kie niaj vojoj kunfandiˆ
-
-gas. Li estas tre
+kun Karsten al la lernejo, ĉar ni hazarde renkontiĝis tie, kie niaj vojoj kunfandiĝas. Li estas tre
 
 parolema, sed tamen li ne sukcesis eligi multajn vortojn el mi. Nur de tempo al tempo frazeton, sed plej ofte nur la vorton “jes”.
 
 1.
 
 
-Cu li rimarkis, ke mi tamen ˆ
+Cu li rimarkis, ke mi tamen ĝojis pri la interparolo? Aŭ
 
-gojis pri la interparolo? A˘
+u ĉu li simple opinias min teda, malinteresa
 
-u ˆcu li simple opinias min teda, malinteresa
+konversacianto? Ĉu li estonte evitos min, ĉar li preferas paroli kun pli interesaj homoj, tiel, ke mi
 
-konversacianto? ˆ
+neniam lernos vigle interparoli? Mi devas eskapi el tiu ĉi diabla cirklo.
 
-Cu li estonte evitos min, ˆcar li preferas paroli kun pli interesaj homoj, tiel, ke mi
+Mi alvenas hejme kaj tagmanĝas kun la familio. Malmultaj interparoloj, kiel kutime. Paĉjo
 
-neniam lernos vigle interparoli? Mi devas eskapi el tiu ˆci diabla cirklo.
+kritikas, ke panjo kuiris la ruĝan brasikon tro mola, tro kaĉa. Dirk, mia plej juna frato, konsentas
 
-Mi alvenas hejme kaj tagmanˆ
-
-gas kun la familio. Malmultaj interparoloj, kiel kutime. Paˆcjo
-
-kritikas, ke panjo kuiris la ruˆ
-
-gan brasikon tro mola, tro kaˆca. Dirk, mia plej juna frato, konsentas
-
-kaj aldonas, ke anka˘
+kaj aldonas, ke ankaŭ
 
 u la viando ne estas bona.
 
-Post la tagmanˆ
+Post la tagmanĝo mi iras en mian ĉambron kaj tuj prenas la lastan numeron de nia lernejana
 
-go mi iras en mian ˆcambron kaj tuj prenas la lastan numeron de nia lernejana
-
-gazeto. Mi relegas la anta˘
+gazeto. Mi relegas la antaŭ
 
 uparolon, en kiu Ralf, la plej aktiva inter la redakcianoj, plendas pri la
 
-malgranda kontribuemo de la lernantoj. Jam anta˘
+malgranda kontribuemo de la lernantoj. Jam antaŭ
 
-u preska˘
+u preskaŭ
 
 u duona jaro tiu numero aperis, kaj jam
 
-tiam mi pensis, ke eble anka˘
+tiam mi pensis, ke eble ankaŭ
 
-u mi ion verkos pri tio, kio tuˆsas min. Sed nur nun miaj planoj iom
+u mi ion verkos pri tio, kio tuŝas min. Sed nur nun miaj planoj iom
 
-konkretiˆ
+konkretiĝis. Ĝi povus esti efika helpilo por sciigi al miaj samklasanoj, kion mi volas, devas diri al
 
-gis. ˆ
+ili... Sur la dua paĝo mi trovas indikon pri la eldonkvanto: 500 ekzempleroj. Nia gimnazio havas
 
-Gi povus esti efika helpilo por sciigi al miaj samklasanoj, kion mi volas, devas diri al
+900 lernantojn, do almenaŭ
 
-ili... Sur la dua paˆ
+u ĉiu dua ĝin legas.
 
-go mi trovas indikon pri la eldonkvanto: 500 ekzempleroj. Nia gimnazio havas
+Mi plu trafoliumas ĝin, serĉante respondon al grava demando: Ĉu tio akordiĝus kun la resto de la
 
-900 lernantojn, do almena˘
-
-u ˆciu dua ˆ
-
-gin legas.
-
-Mi plu trafoliumas ˆ
-
-gin, serˆcante respondon al grava demando: ˆ
-
-Cu tio akordiˆ
-
-gus kun la resto de la
-
-gazeto? Mi vidas stultajn ˆsercojn, malseriozajn desegnaˆojn. Sed feliˆce mi trovas anka˘
+gazeto? Mi vidas stultajn ŝercojn, malseriozajn desegnaĵojn. Sed feliĉe mi trovas ankaŭ
 
 u seriozajn,
 
-emociajn artikolojn de Ralf pri atomenergio kaj malarmado. Tamen, neniu parolas pri sia internaˆo, krom eble Irene en sia poemo pri meditoj ˆce la bordo de rivereto. Sed mi ne volas verki versojn, mi volas plejeble rekte diri ion... Finfine mi venas al la konkludo, ke malgra˘
+emociajn artikolojn de Ralf pri atomenergio kaj malarmado. Tamen, neniu parolas pri sia internaĵo, krom eble Irene en sia poemo pri meditoj ĉe la bordo de rivereto. Sed mi ne volas verki versojn, mi volas plejeble rekte diri ion... Finfine mi venas al la konkludo, ke malgraŭ
 
-u ˆcio eblas aperigi ion en
+u ĉio eblas aperigi ion en
 
 1.
 
 
 gi.
 
-Mi remetas la gazeton sur la bretaron kaj komencas fari miajn hejmtaskojn. Poste mi iras en la loˆ
-
-goˆcambron, por iomete legi en gazetoj kaj revuoj.
+Mi remetas la gazeton sur la bretaron kaj komencas fari miajn hejmtaskojn. Poste mi iras en la loĝoĉambron, por iomete legi en gazetoj kaj revuoj.
 
 Subite mia patro eniras.
 
-“ ˆ
-
-Cu vi ankora˘
+“ Ĉu vi ankoraŭ
 
 u bezonas vian biciklon?”, li demandas en malafabla tono.
 
-“Ne, hodia˘
+“Ne, hodiaŭ
 
 u ne plu.”
 
-“Do enmetu ˆ
+“Do enmetu ĝin en la kelon!”
 
-gin en la kelon!”
+“Ne necesas. La biciklo estas ŝlosita.”
 
-“Ne necesas. La biciklo estas ˆslosita.”
+“Enmetu vian biciklon!”, li ordonas koleriĝante.
 
-“Enmetu vian biciklon!”, li ordonas koleriˆ
-
-gante.
-
-“Kial mi enmetu ˆ
-
-gin? Eˆc ne pluvas.”
+“Kial mi enmetu ĝin? Eĉ ne pluvas.”
 
 “Mi diris, ke vi enmetu vian biciklon.”
 
@@ -973,312 +723,222 @@ Cu vi enmetos vian biciklon?”, li demandas minace.
 
 “Ne necesas.”
 
-Sed tio estis tro por li. Li eksplodas de kolero, batas per la plata mano kontra˘
+Sed tio estis tro por li. Li eksplodas de kolero, batas per la plata mano kontraŭ
 
 u mia postkranio,
 
 per la tuta forto, unufoje, dufoje.
 
-“Ne tiom forte, Karl!”, krias mia patrino, sed mi jam ekkrias, ekploregas, tremas per la tuta korpo, sentas perturbon en mia cerbo, rimarkas tamen post momento, ke ankora˘
+“Ne tiom forte, Karl!”, krias mia patrino, sed mi jam ekkrias, ekploregas, tremas per la tuta korpo, sentas perturbon en mia cerbo, rimarkas tamen post momento, ke ankoraŭ
 
-u ˆcio funkcias. Mi
+u ĉio funkcias. Mi
 
 1.
 
 
-povas ekstari, retiriˆ
+povas ekstari, retiriĝi al mia ĉambro por pluploregi en kvieto. Kun iuspeca kontento mi rimarkas,
 
-gi al mia ˆcambro por pluploregi en kvieto. Kun iuspeca kontento mi rimarkas,
+ke mi ploregas senhonte, kvankam paĉjo ĉiam malŝategis la ploraĉadon de siaj filoj. Ili ja ne estas
 
-ke mi ploregas senhonte, kvankam paˆcjo ˆciam malˆsategis la ploraˆ
+knabinoj, ne, viroj ili fariĝu, viroj!
 
-cadon de siaj filoj. Ili ja ne estas
+Mi rimarkas la bonfartigan efikon de la plorado kaj ĉirkaŭ
 
-knabinoj, ne, viroj ili fariˆ
-
-gu, viroj!
-
-Mi rimarkas la bonfartigan efikon de la plorado kaj ˆcirka˘
-
-urigardas per la ankora˘
+urigardas per la ankoraŭ
 
 u malsekaj okuloj
 
-en mia ˆcambro. ˆ
-
-Cio aspektas iomete malklare, sed... nenio ˆsanˆ
-
-giˆ
-
-gis, ˆcio restis same kiel anta˘
+en mia ĉambro. Ĉio aspektas iomete malklare, sed... nenio ŝanĝiĝis, ĉio restis same kiel antaŭ
 
 ue. Sur
 
-mia apudlita ˆsranketo staras ankora˘
+mia apudlita ŝranketo staras ankoraŭ
 
-u mia plej ˆsatata pluˆsbesto, la blanka ursido, kiun mi prenas
+u mia plej ŝatata pluŝbesto, la blanka ursido, kiun mi prenas
 
-kaj karesas. Mi palpas ˆ
+kaj karesas. Mi palpas ĝian felon, premas ĝin al mia vango. Ĝi estis mia kristnaska donaco, kiam
 
-gian felon, premas ˆ
+mi havis kvin jarojn... Mi sentas min laca kaj decidas enlitiĝi. Post iom da tempo venas panjo.
 
-gin al mia vango. ˆ
+“Ho, ĉu jam enlite?”, ŝi demandas, kaj aldonas per milda, kompatema voĉo:
 
-Gi estis mia kristnaska donaco, kiam
+“Vi ja ne ĉiam devas spiti vian patron!” Sed mi ŝajnigas, ke mi ne rimarkas ŝin. Mi ja ne plu estas infano.
 
-mi havis kvin jarojn... Mi sentas min laca kaj decidas enlitiˆ
+Rapide mi endormiĝas.
 
-gi. Post iom da tempo venas panjo.
-
-“Ho, ˆcu jam enlite?”, ˆsi demandas, kaj aldonas per milda, kompatema voˆco:
-
-“Vi ja ne ˆciam devas spiti vian patron!” Sed mi ˆsajnigas, ke mi ne rimarkas ˆsin. Mi ja ne plu estas infano.
-
-Rapide mi endormiˆ
-
-gas.
-
-La tagon poste min okupas iomete aliaj pensoj ol la anta˘
+La tagon poste min okupas iomete aliaj pensoj ol la antaŭ
 
 uan. Mi sentas min bone, sed rimarkas,
 
-ke mi tamen ne kapablas ˆsanˆ
-
-gi min tiel, ke mi fariˆ
-
-gas pli vigla ekstere, pli parolema. Jam anta˘
+ke mi tamen ne kapablas ŝanĝi min tiel, ke mi fariĝas pli vigla ekstere, pli parolema. Jam antaŭ
 
 ue
 
-mi pensis pri tio, ke verˆsajne mia edukado faris min timema - sed nun mi certas pri tio. La fakto, ke eldiroj de mi povis ka˘
+mi pensis pri tio, ke verŝajne mia edukado faris min timema - sed nun mi certas pri tio. La fakto, ke eldiroj de mi povis kaŭ
 
-uzi koleron de mia patro, igis min silentema. Eˆc mian patron mi iel timas,
+uzi koleron de mia patro, igis min silentema. Eĉ mian patron mi iel timas,
 
-kaj des pli la malpli konatajn homojn, do la instruistojn kaj anka˘
+kaj des pli la malpli konatajn homojn, do la instruistojn kaj ankaŭ
 
 u la samklasanojn...
 
 1.
 
 
-En tiu tago mi enlitiˆ
+En tiu tago mi enlitiĝas frue, sed ĉi-foje mi denove ne povas ekdormi. Tro viglaj estas la pensoj,
 
-gas frue, sed ˆci-foje mi denove ne povas ekdormi. Tro viglaj estas la pensoj,
-
-tro forta la deziro, esplori kaj klarigi mian sorton. Mi pensas pri mia patro. Jam de la komenco mi timis lin, ˆcar li insultis, minacis... kaj, ne tre ofte, tamen, eble unu- a˘
+tro forta la deziro, esplori kaj klarigi mian sorton. Mi pensas pri mia patro. Jam de la komenco mi timis lin, ĉar li insultis, minacis... kaj, ne tre ofte, tamen, eble unu- aŭ
 
 u dufoje jare, li plene perdas
 
-la memregadon, fariˆ
-
-gas ebria de kolero. Mi memoras, ke jam anta˘
+la memregadon, fariĝas ebria de kolero. Mi memoras, ke jam antaŭ
 
 u kelkaj jaroj okazis situacio kiel
 
-hiera˘
+hieraŭ
 
-u, kaj min teruris la kruela maljustaˆo, kiun mi spertis. Mi ne plu volis vivi en tia mondo, volis mortigi min. Sed mi konsideris, ke tiam mi neniam plu povus diri al la mondo, kion mi suferis, dum, se mi pluvivas, mi povos rakonti, skribi pri tio, helpi ˆsanˆ
+u, kaj min teruris la kruela maljustaĵo, kiun mi spertis. Mi ne plu volis vivi en tia mondo, volis mortigi min. Sed mi konsideris, ke tiam mi neniam plu povus diri al la mondo, kion mi suferis, dum, se mi pluvivas, mi povos rakonti, skribi pri tio, helpi ŝanĝi la mondon, kiun mi sentis tiom senkora,
 
-gi la mondon, kiun mi sentis tiom senkora,
+maljusta, kruela. La mondo, kiel, eble, Dio ĝin kreis, aŭ
 
-maljusta, kruela. La mondo, kiel, eble, Dio ˆ
+u, pli bone, kiel ni ĝin trovas, donus al la
 
-gin kreis, a˘
+homoj ĉion por fariĝi feliĉa, se ili traktas unu la alian bone.
 
-u, pli bone, kiel ni ˆ
+Sed paĉjo ne kapablas fari tion, ĉar li mem spertis kruelan edukadon! Mi memoras, ke li ofte diris, kiam liaj infanoj ne obeas:
 
-gin trovas, donus al la
-
-homoj ˆcion por fariˆ
-
-gi feliˆca, se ili traktas unu la alian bone.
-
-Sed paˆcjo ne kapablas fari tion, ˆcar li mem spertis kruelan edukadon! Mi memoras, ke li ofte diris, kiam liaj infanoj ne obeas:
-
-“Se mi estus dirinta tion al mia patro, mi estus ricevinta batojn, bategojn!”, kaj li riproˆcis sin mem:
+“Se mi estus dirinta tion al mia patro, mi estus ricevinta batojn, bategojn!”, kaj li riproĉis sin mem:
 
 “Sed mi, mi estas tro indulga, tro indulga mi estas!”
 
-Mi memoras la vizaˆ
-
-gon de mia avo. Li estis nazio, konvinkita nazio ˆ
-
-gis sia morto anta˘
+Mi memoras la vizaĝon de mia avo. Li estis nazio, konvinkita nazio ĝis sia morto antaŭ
 
 u tri jaroj.
 
 
-Ciudimanˆce nia familio vizitis lin. Ofte ni, la infanoj, enuis tie. Iam mi prenis malnovan libron de sur lia bretaro, ˆcar sur ˆ
+Ciudimanĉe nia familio vizitis lin. Ofte ni, la infanoj, enuis tie. Iam mi prenis malnovan libron de sur lia bretaro, ĉar sur ĝia dorso mi legis la vortojn “Mia batalo”. Tio memorigis min pri Adolf
 
-gia dorso mi legis la vortojn “Mia batalo”. Tio memorigis min pri Adolf
+Hitler, pri kiu mi jam multon aŭ
 
-Hitler, pri kiu mi jam multon a˘
-
-udis, kaj fakte temis pri tiu fama libro. Malferminte ˆ
-
-gin, mi legis la
+udis, kaj fakte temis pri tiu fama libro. Malferminte ĝin, mi legis la
 
 1.
 
 
-dediˆcon:
+dediĉon:
 
-“Al la loka kamparana gvidanto Ferdinand Brinkmann agnoskante liajn meritojn pri la germana popolo” a˘
+“Al la loka kamparana gvidanto Ferdinand Brinkmann agnoskante liajn meritojn pri la germana popolo” aŭ
 
 u simile, mi ne plu bone memoras. Sekvis la vortoj “Heil Hitler!” kaj la subskriboj de iuj distriktaj gvidantoj. Mia avo - jen adepto de ideologio, kiu predikis severecon, rigorecon, kruelon!
 
-Kaj iam, kiam la televido raportis pri iuj bataloj en Palestino, mi eˆc a˘
+Kaj iam, kiam la televido raportis pri iuj bataloj en Palestino, mi eĉ aŭ
 
 udis lin diri, ke “Adolf estus
 
-devinta gasmortigi eˆc multe pli da judoj”! Tiom malaltan respekton pri la homa vivo li havis! Ne mirinde, ke anka˘
+devinta gasmortigi eĉ multe pli da judoj”! Tiom malaltan respekton pri la homa vivo li havis! Ne mirinde, ke ankaŭ
 
-u paˆcjo estas iel kruela!
+u paĉjo estas iel kruela!
 
-Kaj panjo? ˆ
+Kaj panjo? Ĉu ankaŭ
 
-Cu anka˘
+u ŝi estas malhumana? Mi memoras, ke hieraŭ
 
-u ˆsi estas malhumana? Mi memoras, ke hiera˘
+u ŝi kriis:
 
-u ˆsi kriis:
+“Ne tiom forte, Karl!” - do ne “Ne tuŝu lin, Karl!”, ne, bati li rajtas, nur ne tro forte! Ŝi ja eĉ
 
-“Ne tiom forte, Karl!” - do ne “Ne tuˆsu lin, Karl!”, ne, bati li rajtas, nur ne tro forte! ˆ
+mem batis min kelkfoje, ne tro forte, sed tamen! Kaj ŝi ofte koleriĝis pro bagateloj. Kiam mi havis
 
-Si ja eˆc
+kvin jarojn, mi pasigis semajnon ĉe onklino Inge. Mi neniam forgesis, kiel mi tie renversis plenan glason da lakto. Mi hontis, timis, atendis punon kaj ekploris. Sed kion faris onklino Inge? ŝi diris:
 
-mem batis min kelkfoje, ne tro forte, sed tamen! Kaj ˆsi ofte koleriˆ
+“Ne gravas!”, forviŝis la lakton kaj konsolis min:
 
-gis pro bagateloj. Kiam mi havis
+“Vi ja ne devas plori, Manfred...” Mi miris, kredis, ke mi ne plu komprenas la mondon! Ŝi ne
 
-kvin jarojn, mi pasigis semajnon ˆce onklino Inge. Mi neniam forgesis, kiel mi tie renversis plenan glason da lakto. Mi hontis, timis, atendis punon kaj ekploris. Sed kion faris onklino Inge? ˆsi diris:
+batis min, eĉ ne insultis!
 
-“Ne gravas!”, forviˆsis la lakton kaj konsolis min:
-
-“Vi ja ne devas plori, Manfred...” Mi miris, kredis, ke mi ne plu komprenas la mondon! ˆ
-
-Si ne
-
-batis min, eˆc ne insultis!
-
-“ˆ
-
-Si estas maljusta!”, mi pensis, “ˆ
-
-Si ja devas puni min!”. Sed poste mi komprenis, ke ne ˆciuj
+“Ŝi estas maljusta!”, mi pensis, “Ŝi ja devas puni min!”. Sed poste mi komprenis, ke ne ĉiuj
 
 virinoj estas kiel panjo.
 
 
-Cu panjo mem travivis kruelan edukadon? Eble ne tiom. Sed ˆsi rakontis, ke avinjo ofte vespere 1.
+Cu panjo mem travivis kruelan edukadon? Eble ne tiom. Sed ŝi rakontis, ke avinjo ofte vespere 1.
 
 
-pelis ˆsin kaj ˆsiajn gefratojn per bastono en la liton, kaj ke tiam ili ektimis... Eˆc mi neniam ˆsatis avinjon. Tiam, kiam naskiˆ
+pelis ŝin kaj ŝiajn gefratojn per bastono en la liton, kaj ke tiam ili ektimis... Eĉ mi neniam ŝatis avinjon. Tiam, kiam naskiĝis Dirk, mia plej juna frato, panjo devis iri en hospitalon. Ni, la tri pli
 
-gis Dirk, mia plej juna frato, panjo devis iri en hospitalon. Ni, la tri pli
+aĝaj fratetoj, do devis iri al avinjo, por ke ŝi zorgu pri ni. Bedaŭ
 
-aˆ
-
-gaj fratetoj, do devis iri al avinjo, por ke ˆsi zorgu pri ni. Beda˘
-
-urinde ˆsi havis nur unu malgrandan
+urinde ŝi havis nur unu malgrandan
 
 liton, kaj tiu estis por Martin, la plej juna el ni tri. Mi do devis dormi en granda lito - sed ne volis.
 
-Mi neniam anta˘
+Mi neniam antaŭ
 
-ue dormis en granda lito. Mi rifuzis, kriis! Kaj tiam avinjo koleriˆ
+ue dormis en granda lito. Mi rifuzis, kriis! Kaj tiam avinjo koleriĝis. Ŝi prenis
 
-gis. ˆ
+bastonon kaj ekbatis, rapide kvin- aŭ
 
-Si prenis
-
-bastonon kaj ekbatis, rapide kvin- a˘
-
-u dekfoje sur la pugon. Mi kriis, ploregis... kaj fine laciˆ
-
-gis,
+u dekfoje sur la pugon. Mi kriis, ploregis... kaj fine laciĝis,
 
 ekdormis. En la granda lito.
 
-Mi povas ekzakte kalkuli, ke tiam mi havis tri jarojn kaj du monatojn. Verˆsajne tio estas mia unua memoro. Tiel komenciˆ
-
-gas miaj memoroj, mia vivo! Dum la tuta vivo mi ne plu amis avinjon.
+Mi povas ekzakte kalkuli, ke tiam mi havis tri jarojn kaj du monatojn. Verŝajne tio estas mia unua memoro. Tiel komenciĝas miaj memoroj, mia vivo! Dum la tuta vivo mi ne plu amis avinjon.
 
 
-Ciuj kredis, ke ˆsi eˆc ne kapablis mortigi muˆson. Ne multe mankis, kaj anka˘
+Ciuj kredis, ke ŝi eĉ ne kapablis mortigi muŝon. Ne multe mankis, kaj ankaŭ
 
 u mi estus kredinta tion.
 
-Kaj mi estus plorinta apud ˆsia tombo, kiel faris Stefan, mia tiam 12-jara kuzo.
+Kaj mi estus plorinta apud ŝia tombo, kiel faris Stefan, mia tiam 12-jara kuzo.
 
-Malgajo kaj samtempe iuspeca ˆ
+Malgajo kaj samtempe iuspeca ĝojo aperas en mi kaj miksiĝas. Mi pripensas, kiom ampleksa
 
-gojo aperas en mi kaj miksiˆ
+estas la problemo ĵus malkovrita de mi. Mi memoras, ke paĉjo ofte envias siajn kolegojn citante ilin:
 
-gas. Mi pripensas, kiom ampleksa
-
-estas la problemo ˆus malkovrita de mi. Mi memoras, ke paˆcjo ofte envias siajn kolegojn citante ilin:
-
-“Hoffmann diras: “Se miaj gefiloj ne obeas, ili tuj ricevas bategojn!”” Kaj li provas elvoki per tio la impreson, kiom milda, indulga li estas kompare kun aliaj patroj. Sed eˆc, se ˆceestas iu el liaj kolegoj, dum li insultas siajn infanojn, tiu neniam enmiksiˆ
-
-gas por mildigi lin, por montri al la
+“Hoffmann diras: “Se miaj gefiloj ne obeas, ili tuj ricevas bategojn!”” Kaj li provas elvoki per tio la impreson, kiom milda, indulga li estas kompare kun aliaj patroj. Sed eĉ, se ĉeestas iu el liaj kolegoj, dum li insultas siajn infanojn, tiu neniam enmiksiĝas por mildigi lin, por montri al la
 
 infanoj, ke li estas maljusta, malhumana...
 
 Povas esti, ke mankas al tiuj kolegoj nur la kapablo kunsenti, kiel sensiva infano suferas pro la 1.
 
 
-insultoj. Sed verˆsajne anka˘
+insultoj. Sed verŝajne ankaŭ
 
 u ili estas rigoraj, kruelaj...
 
 
-Sajnas, ke la problemo vere estas ege ampleksa. ˆ
+Sajnas, ke la problemo vere estas ege ampleksa. Ĉu eble ankaŭ
 
-Cu eble anka˘
+u Martina suferis? Ĉu ŝi estas
 
-u Martina suferis? ˆ
-
-Cu ˆsi estas
-
-timema pro la sama kialo kiel mi? Mi devas kontakti ˆsin. Mi povas transdoni leteron al ˆsi... a˘
+timema pro la sama kialo kiel mi? Mi devas kontakti ŝin. Mi povas transdoni leteron al ŝi... aŭ
 
 u, pli
 
-bone, mi povus, se mi kuraˆ
+bone, mi povus, se mi kuraĝus. Verŝajne ĉiam iu vidus tion. Mi do prefere sendu ĝin poŝte. Sed tio
 
-gus. Verˆsajne ˆciam iu vidus tion. Mi do prefere sendu ˆ
+aspektus strange, ĉar mi ja ĉiutage vidas ŝin persone. Sed... jen pli bona ideo: Post kelkaj tagoj ja komenciĝos la aŭ
 
-gin poˆste. Sed tio
+utunaj ferioj. Tiam mi ne vidos ŝin dum tuta semajno. Do, tiam sendi leteron al ŝi
 
-aspektus strange, ˆcar mi ja ˆciutage vidas ˆsin persone. Sed... jen pli bona ideo: Post kelkaj tagoj ja komenciˆ
-
-gos la a˘
-
-utunaj ferioj. Tiam mi ne vidos ˆsin dum tuta semajno. Do, tiam sendi leteron al ˆsi
-
-poˆste aspektus malpli strange. Eble tio fariˆ
-
-gos sukceso... Kaj mi imagas ˆsin apud mi, ni brakumas
+poŝte aspektus malpli strange. Eble tio fariĝos sukceso... Kaj mi imagas ŝin apud mi, ni brakumas
 
 unu la alian...
 
-La postan matenon mi vidas sur la afiˆstabulo de la lernejo la anoncon, ke nia lernejana gazeto balda˘
+La postan matenon mi vidas sur la afiŝtabulo de la lernejo la anoncon, ke nia lernejana gazeto baldaŭ
 
-u reaperos. Du semajnojn post la a˘
+u reaperos. Du semajnojn post la aŭ
 
-utunaj ferioj estos la redaktofino, kaj oni invitas ˆciujn al
+utunaj ferioj estos la redaktofino, kaj oni invitas ĉiujn al
 
 la redakciaj kunsidoj. Mi enkapigas la datojn.
 
-Mi devas verki ion. Akumuliˆ
+Mi devas verki ion. Akumuliĝis tro da nediritaj vortoj, tro da neesprimitaj sentoj. Sed unue mi
 
-gis tro da nediritaj vortoj, tro da neesprimitaj sentoj. Sed unue mi
+skribu al Martina. Poste mi verkos la artikolon. Eble mi tiam jam estos feliĉa kaj vidos ĉion pli racie anstataŭ
 
-skribu al Martina. Poste mi verkos la artikolon. Eble mi tiam jam estos feliˆca kaj vidos ˆcion pli racie anstata˘
-
-u el la perspektivo de malfeliˆculo.
+u el la perspektivo de malfeliĉulo.
 
 Hejme mi komencas skribi manuskripton por la letero al Martina. Ne mankas ideoj, sed malfacilas elekti la bonajn el ili kaj ordigi ilin...
 
@@ -1287,98 +947,78 @@ Kelkajn tagojn poste la manuskripto estas preta. Mi do povas skribi la definitiv
 1.
 
 
-Komencinte ˆ
+Komencinte ĝin, mi rimarkas, ke mia skribo ne estas tiel bela kiel mi deziras. Mi do rekomencu...
 
-gin, mi rimarkas, ke mia skribo ne estas tiel bela kiel mi deziras. Mi do rekomencu...
-
-Du horojn poste kuˆsas anta˘
+Du horojn poste kuŝas antaŭ
 
 u mi la definitiva letero:
 
 Kara Martina!
 
-Unue mi volas sciigi al vi, ke mi skribas tiun ˆci leteron por sciigi al vi, kiel mi pensas pri vi, por forigi malˆ
-
-gustajn imagojn de vi pri mi kaj por instigi vin al pripensado, se vi havas la necesan
+Unue mi volas sciigi al vi, ke mi skribas tiun ĉi leteron por sciigi al vi, kiel mi pensas pri vi, por forigi malĝustajn imagojn de vi pri mi kaj por instigi vin al pripensado, se vi havas la necesan
 
 malfermecon por kritike analizadi vian propran situacion.
 
-Multaj pensas, ke mi estas nur iu ambiciulo, kiu la tutan tagon lernas por ekhavi la plej bonajn notojn kaj kiu estas silentema kaj do nek volas nek bezonas multe interparoli kun aliaj homoj. Sed ili tute pretervidas, ke mia strebado por bonaj notoj originas nur el la deziro esti ˆsatata kaj agnoskata, dum multaj diablaj cirkloj igis min, kiu fakte estas komunikema homo, preska˘
+Multaj pensas, ke mi estas nur iu ambiciulo, kiu la tutan tagon lernas por ekhavi la plej bonajn notojn kaj kiu estas silentema kaj do nek volas nek bezonas multe interparoli kun aliaj homoj. Sed ili tute pretervidas, ke mia strebado por bonaj notoj originas nur el la deziro esti ŝatata kaj agnoskata, dum multaj diablaj cirkloj igis min, kiu fakte estas komunikema homo, preskaŭ
 
 u ne plu diri ion.
 
-Mi estas sensiva, impresiˆ
+Mi estas sensiva, impresiĝema homo, kaj sekve mi forte sentas kritikojn, ofendojn kaj insultojn,
 
-gema homo, kaj sekve mi forte sentas kritikojn, ofendojn kaj insultojn,
-
-dum la aliaj homoj pro manko da delikatsenta komprenemo ne scias, kian aflikton ili ka˘
+dum la aliaj homoj pro manko da delikatsenta komprenemo ne scias, kian aflikton ili kaŭ
 
 uzas. Tio
 
-rilatas precipe - sed ne nur - al miaj gepatroj, kiuj ne rimarkis, kiel ili damaˆ
+rilatas precipe - sed ne nur - al miaj gepatroj, kiuj ne rimarkis, kiel ili damaĝis min per sia psika kaj
 
-gis min per sia psika kaj
+fizika perforto. Rimarkante la fakton, ke ĉiu senpripensa eldiro de mi, eĉ se ĝi ne estis malbonintenca,
 
-fizika perforto. Rimarkante la fakton, ke ˆciu senpripensa eldiro de mi, eˆc se ˆ
-
-gi ne estis malbonintenca,
-
-povis elvoki la ˆcagrenon kaj la koleron de mia patro, mi perdis la konfidon al aliaj homoj kaj preferis silenti. Mi mutiˆ
-
-gis.
+povis elvoki la ĉagrenon kaj la koleron de mia patro, mi perdis la konfidon al aliaj homoj kaj preferis silenti. Mi mutiĝis.
 
 1.
 
 
-Spertinte tion kaj tamen estante nekomprenata, mi nun rigardas miajn kunhomojn kiel terure supraˆajn; mi devas konstati, ke ili ne povas ne direkti sian atenton nur al supraˆaj interesoj, ke ili ne kapablas vere libere kaj malferme pensi, paroli kaj skribi pri si, ˆcar mankas al ili la aliro al tiaj problemoj, ekzemple ˆcar ili ne scias, kiom turmenta povas esti la sento de izoleco.
+Spertinte tion kaj tamen estante nekomprenata, mi nun rigardas miajn kunhomojn kiel terure supraĵajn; mi devas konstati, ke ili ne povas ne direkti sian atenton nur al supraĵaj interesoj, ke ili ne kapablas vere libere kaj malferme pensi, paroli kaj skribi pri si, ĉar mankas al ili la aliro al tiaj problemoj, ekzemple ĉar ili ne scias, kiom turmenta povas esti la sento de izoleco.
 
-Aldoniˆ
+Aldoniĝas la sento esti tute indiferenta por ili; por multaj la ĝojo estas la sola celo de ilia agado,
 
-gas la sento esti tute indiferenta por ili; por multaj la ˆ
+dum apenaŭ
 
-gojo estas la sola celo de ilia agado,
-
-dum apena˘
-
-u iu ekhavas la ideon, ke por sperti sencon en la vivo necesas senti abomenon kontra˘
+u iu ekhavas la ideon, ke por sperti sencon en la vivo necesas senti abomenon kontraŭ
 
 u
 
-ˆcia pasiva drivado kaj racie alstrebi klaran kaj ampleksan komprenon de tiu ˆci mondo.
+ĉia pasiva drivado kaj racie alstrebi klaran kaj ampleksan komprenon de tiu ĉi mondo.
 
-Mia emo kompreni tiun ˆci mondon direktiˆ
+Mia emo kompreni tiun ĉi mondon direktiĝas unuavice al mi mem - ne, ĉar mi estas egoisto, sed
 
-gas unuavice al mi mem - ne, ˆcar mi estas egoisto, sed
-
-ˆcar mi pensas, ke la kompreno de mi mem estas grava bazo por la kompreno de la aliuloj. Sed mi tamen anka˘
+ĉar mi pensas, ke la kompreno de mi mem estas grava bazo por la kompreno de la aliuloj. Sed mi tamen ankaŭ
 
 u multe pensas pri aliaj homoj, kaj precipe pri vi.
 
-Mi rimarkis, ke anka˘
+Mi rimarkis, ke ankaŭ
 
-u vi iam perdis la konfidon al aliaj homoj, ke anka˘
+u vi iam perdis la konfidon al aliaj homoj, ke ankaŭ
 
 u vin regas sentoj de
 
-timo kaj hontemo. Same kiel mi diligente strebas por bonaj notoj, anka˘
+timo kaj hontemo. Same kiel mi diligente strebas por bonaj notoj, ankaŭ
 
 u vi faras tion, kiel plej
 
-imprese montris via sep-paˆ
+imprese montris via sep-paĝa protokolo pri la lasta kemia leciono, pri kiu ja eĉ ridis sinjoro Majer,
 
-ga protokolo pri la lasta kemia leciono, pri kiu ja eˆc ridis sinjoro Majer,
+kiam li kontrolis tiun hejmtaskon - verŝajne ankaŭ
 
-kiam li kontrolis tiun hejmtaskon - verˆsajne anka˘
+u por esti ŝatata kaj agnoskata, celoj, kiujn vi certe
 
-u por esti ˆsatata kaj agnoskata, celoj, kiujn vi certe
+klopodas atingi ankaŭ
 
-klopodas atingi anka˘
-
-u per via aparte alloga eksteraˆo, kiu ravis min jam tiam, kiam mi unuafoje
+u per via aparte alloga eksteraĵo, kiu ravis min jam tiam, kiam mi unuafoje
 
 vidis vin, tiutempe en la kvina klaso.
 
-Nun, ˆce la fino de tiu ˆci letero, mi volas diri al vi, ke vi tute ne devas timi min, sed ke ni povas kune venki problemojn kaj kontribui al la feliˆco de ni kaj de la mondo.
+Nun, ĉe la fino de tiu ĉi letero, mi volas diri al vi, ke vi tute ne devas timi min, sed ke ni povas kune venki problemojn kaj kontribui al la feliĉo de ni kaj de la mondo.
 
 1.
 
@@ -1387,119 +1027,69 @@ Amikajn salutojn
 
 via Manfred
 
-P.S.: Mi ege ˆ
+P.S.: Mi ege ĝojus, se vi respondus al tiu ĉi letero, sed vi tute ne devas senti vin devigata fari
 
-gojus, se vi respondus al tiu ˆci letero, sed vi tute ne devas senti vin devigata fari
-
-tion. Mi ˆciukaze plene akceptos kaj toleros vian reagon (a˘
+tion. Mi ĉiukaze plene akceptos kaj toleros vian reagon (aŭ
 
 u ne-reagon).
 
-Mi enkovertigas la leteron kaj iras al la poˆstkesto. Estas la dua tago de la ferioj, do bona tempo.
+Mi enkovertigas la leteron kaj iras al la poŝtkesto. Estas la dua tago de la ferioj, do bona tempo.
 
-Eble ˆsi komprenos min. Estiˆ
+Eble ŝi komprenos min. Estiĝos konfido. Ni povos libere interparoli. Ekzistos nenio plu ĉe mi, kio
 
-gos konfido. Ni povos libere interparoli. Ekzistos nenio plu ˆce mi, kio
-
-malplaˆcas al ˆsi... Mi enˆetas la leteron. Nun nenio plu estas ˆsanˆ
-
-gebla. Miksiˆ
-
-gas en mi ˆ
-
-goja atendado
+malplaĉas al ŝi... Mi enĵetas la leteron. Nun nenio plu estas ŝanĝebla. Miksiĝas en mi ĝoja atendado
 
 kun la timo, ke la letero estas verkita iel mallerte...
 
-En la venontaj tagoj mi ˆciumatene scivole malfermas la leterkeston de nia familio. Denove nenio por mi... Mi decidas tamen jam ekverki la artikolon por la lernejana gazeto. Mi ja havas sufiˆce da tempo nun. Iam, ˆ
+En la venontaj tagoj mi ĉiumatene scivole malfermas la leterkeston de nia familio. Denove nenio por mi... Mi decidas tamen jam ekverki la artikolon por la lernejana gazeto. Mi ja havas sufiĉe da tempo nun. Iam, ĝis antaŭ
 
-gis anta˘
+u malmultaj jaroj, mi estis dum la aŭ
 
-u malmultaj jaroj, mi estis dum la a˘
+utunaj ferioj ĉiam okupita. Unue,
 
-utunaj ferioj ˆciam okupita. Unue,
+ĉar mi multe ludis futbalon kun miaj fratoj kaj la najbaraj knaboj. Sed poste la najbaraj knaboj fariĝis pli aĝaj kaj komencis interesiĝi nur pri motorcikloj, rokmuziko kaj knabinoj. Krome, sur la
 
-ˆcar mi multe ludis futbalon kun miaj fratoj kaj la najbaraj knaboj. Sed poste la najbaraj knaboj fariˆ
-
-gis pli aˆ
-
-gaj kaj komencis interesiˆ
-
-gi nur pri motorcikloj, rokmuziko kaj knabinoj. Krome, sur la
-
-herbejo, kie ni ˆciam ludis, oni ekkonstruis domon...
+herbejo, kie ni ĉiam ludis, oni ekkonstruis domon...
 
 La dua okupo estis malpli agrabla. Jam ekde la oka jaro de mia vivo mi devis multe helpi en 1.
 
 
-la rikoltado de la terpomoj kaj furaˆ
+la rikoltado de la terpomoj kaj furaĝbetoj sur la bieno de mia onklo, kiu transprenis ĝin de mia
 
-gbetoj sur la bieno de mia onklo, kiu transprenis ˆ
+avo. Ĉiuaŭ
 
-gin de mia
+utune dum dekoj da posttagmezoj, kaj en la ferioj ankaŭ
 
-avo. ˆ
+u matene. La salajro altiĝis de
 
-Ciua˘
+pfenigoj tra unu marko kaj du markoj iom post iom al kvin markoj por unu posttagmezo - ĝis fine
 
-utune dum dekoj da posttagmezoj, kaj en la ferioj anka˘
-
-u matene. La salajro altiˆ
-
-gis de
-
-pfenigoj tra unu marko kaj du markoj iom post iom al kvin markoj por unu posttagmezo - ˆ
-
-gis fine
-
-mia onklo decidis rikolti tiujn fruktojn per maˆsino. Tio ne ˆ
-
-gojigis mian patron, kiu ˆciam ˆsatis vidi
+mia onklo decidis rikolti tiujn fruktojn per maŝino. Tio ne ĝojigis mian patron, kiu ĉiam ŝatis vidi
 
 siajn filojn fari virajn laborojn kiel la helpadon en la rikoltado.
 
-Sed mi ja ˆ
+Sed mi ja ĝojis pri tio, ĉar tiu devigo subite ne plu ekzistis. Kaj mi nun havas tempon - tempon,
 
-gojis pri tio, ˆcar tiu devigo subite ne plu ekzistis. Kaj mi nun havas tempon - tempon,
+kiun mi povas, devas utiligi. Mia korpo estas nur kombinaĵo de organoj, kiuj mem estas kombinaĵoj de ĉeloj konsistantaj el molekuloj. Ĉio ĉi estas malstabila, difektiĝema. Kaptu do la okazon, eluzu
 
-kiun mi povas, devas utiligi. Mia korpo estas nur kombinaˆo de organoj, kiuj mem estas kombinaˆoj de ˆceloj konsistantaj el molekuloj. ˆ
+la tempon, ĝis ĉio detruiĝos!
 
-Cio ˆci estas malstabila, difektiˆ
+Mi ekverkas la artikolon. Denove montriĝas la problemo, ke multaj ideoj, kiuj unue entuziasmigis
 
-gema. Kaptu do la okazon, eluzu
-
-la tempon, ˆ
-
-gis ˆcio detruiˆ
-
-gos!
-
-Mi ekverkas la artikolon. Denove montriˆ
-
-gas la problemo, ke multaj ideoj, kiuj unue entuziasmigis
-
-min, subite ne plu plaˆcas al mi. Longe mi sidas anta˘
+min, subite ne plu plaĉas al mi. Longe mi sidas antaŭ
 
 u blankaj folioj...
 
-Iun vesperon kelkaj familianoj sidas en la loˆ
+Iun vesperon kelkaj familianoj sidas en la loĝĉambro, kiam paĉjo eniras kaj malbonhumore plendas:
 
-gˆcambro, kiam paˆcjo eniras kaj malbonhumore plendas:
-
-“Dum la tuta tago ili sidaˆcas hejme! Kvar viroj! Se oni tion rakontus al iu!” Kaj li demandas min en malafabla tono:
+“Dum la tuta tago ili sidaĉas hejme! Kvar viroj! Se oni tion rakontus al iu!” Kaj li demandas min en malafabla tono:
 
 
-Cu vi ne povas pasigi la vesperon kun viaj amikoj? Ha, vi ne havas amikojn? Nek amikon, nek amikinon? Mi diras al vi, kial: ˆ
+Cu vi ne povas pasigi la vesperon kun viaj amikoj? Ha, vi ne havas amikojn? Nek amikon, nek amikinon? Mi diras al vi, kial: Ĉar vi ne povas submetiĝi al aliaj homoj!”
 
-Car vi ne povas submetiˆ
+“Tio ne ĝustas!”, mi krias ĉagrene, profunde vundita de aserto, kiu tiom kontraŭ
 
-gi al aliaj homoj!”
-
-“Tio ne ˆ
-
-gustas!”, mi krias ˆcagrene, profunde vundita de aserto, kiu tiom kontra˘
-
-uas miajn anta˘
+uas miajn antaŭ
 
 uajn
 
@@ -1510,130 +1100,90 @@ esplorojn.
 
 “Kial do vi ne havas amikojn?”
 
-Mi kolektas kuraˆ
-
-gon, sukcesas venki fortan reziston en mi kaj diras:
+Mi kolektas kuraĝon, sukcesas venki fortan reziston en mi kaj diras:
 
 
 Car vi tiom min subpremas!”
 
-“Li devas esti kompreninta tion!”, mi pensas. Mi sentas min senˆsarˆ
+“Li devas esti kompreninta tion!”, mi pensas. Mi sentas min senŝarĝita, iel ĝoja. Sed paĉjon tio
 
-gita, iel ˆ
+ne multe tuŝas:
 
-goja. Sed paˆcjon tio
+“Mi kaj subpremi! Ha, rigardu aliajn patrojn, tiam vi scias, ĉu mi vin subpremas!”
 
-ne multe tuˆsas:
+Malĝoje mi enlitiĝas. Mi estas senpotenca, malsupera...
 
-“Mi kaj subpremi! Ha, rigardu aliajn patrojn, tiam vi scias, ˆcu mi vin subpremas!”
+Je la fino de la ferioj kuŝas antaŭ
 
-Malˆ
-
-goje mi enlitiˆ
-
-gas. Mi estas senpotenca, malsupera...
-
-Je la fino de la ferioj kuˆsas anta˘
-
-u mi manuskripto, kiu sufiˆce kontentigas min. La plej gravaj ideoj
+u mi manuskripto, kiu sufiĉe kontentigas min. La plej gravaj ideoj
 
 ja estas ene, detaloj ne tiom gravas!
 
-La matenon post la fino de la ferioj mi veturas al la lernejo kun miksitaj sentoj. Martina ja ne respondis, sed post kelkaj minutoj mi revidos ˆsin. Mi timas iomete... Mi eniras en la klasˆcambron kaj ekvidas Martina, sidantan ˆce sia tablo. Nur iomete malfrue ˆsi rimarkas min. ˆ
+La matenon post la fino de la ferioj mi veturas al la lernejo kun miksitaj sentoj. Martina ja ne respondis, sed post kelkaj minutoj mi revidos ŝin. Mi timas iomete... Mi eniras en la klasĉambron kaj ekvidas Martina, sidantan ĉe sia tablo. Nur iomete malfrue ŝi rimarkas min. Ŝi rigardas supren,
 
-Si rigardas supren,
+ekvidas mian vizaĝon kaj - ektimas. Eta ŝoko trafas ŝin kaj transiĝas al mi. Iom pli hezite kaj
 
-ekvidas mian vizaˆ
+nervoze ol antaŭ
 
-gon kaj - ektimas. Eta ˆsoko trafas ˆsin kaj transiˆ
+ue mi eldiras la kutiman “Bonan matenon!”, kiun ŝi reciprokas.
 
-gas al mi. Iom pli hezite kaj
+Dum la venontaj horoj ŝi rilatas al mi kiel antaŭ
 
-nervoze ol anta˘
+ue, kvazaŭ
 
-ue mi eldiras la kutiman “Bonan matenon!”, kiun ˆsi reciprokas.
-
-Dum la venontaj horoj ˆsi rilatas al mi kiel anta˘
-
-ue, kvaza˘
-
-u ˆsi tute ne estus ricevinta mian leteron.
+u ŝi tute ne estus ricevinta mian leteron.
 
 
-Cu povus esti tiel? Subite mi komencas dubi, ˆcu vere ˆsi ektimis pli ol kutime. Povus esti, ke tiu 1.
+Cu povus esti tiel? Subite mi komencas dubi, ĉu vere ŝi ektimis pli ol kutime. Povus esti, ke tiu 1.
 
 
-ˆsoko, kiun mi sentis, ne estiˆ
+ŝoko, kiun mi sentis, ne estiĝis en ŝi, sed en mi, ĉar mi timis revidi ŝin! Tamen, gepatroj ja kutime
 
-gis en ˆsi, sed en mi, ˆcar mi timis revidi ˆsin! Tamen, gepatroj ja kutime
-
-pludonas leterojn al siaj gefiloj; ˆ
-
-Si do verˆsajne ricevis ˆ
-
-gin. Eble mi neniam ekscios, kiu supozo
+pludonas leterojn al siaj gefiloj; Ŝi do verŝajne ricevis ĝin. Eble mi neniam ekscios, kiu supozo
 
 
 gustas...
 
-Du semajnojn poste mi veturas al la redakcia kunsido de nia lerneja gazeto. Mi scias: Hodia˘
+Du semajnojn poste mi veturas al la redakcia kunsido de nia lerneja gazeto. Mi scias: Hodiaŭ
 
 u
 
-estas la redaktofino. Mi do nepre devas partopreni en ˆ
-
-gi. Kiu scias, kiam la postvenonta numero
+estas la redaktofino. Mi do nepre devas partopreni en ĝi. Kiu scias, kiam la postvenonta numero
 
 aperos?
 
-Jam anta˘
+Jam antaŭ
 
-u unu semajno mi volis iri al tiu kunsido. Mi ekbiciklis, eˆc kunportis la artikolon, sur
+u unu semajno mi volis iri al tiu kunsido. Mi ekbiciklis, eĉ kunportis la artikolon, sur
 
-sep manskribitaj folioj. Sed survoje aperis duboj, kiuj maltrankviligis min pli kaj pli. Nepre mi devas ˆsanˆ
+sep manskribitaj folioj. Sed survoje aperis duboj, kiuj maltrankviligis min pli kaj pli. Nepre mi devas ŝanĝi ankoraŭ
 
-gi ankora˘
+u unu aŭ
 
-u unu a˘
+u du alineojn, verŝajne eĉ pli. Ĉu eĉ povas esti, ke ĉio, kion mi skribis,
 
-u du alineojn, verˆsajne eˆc pli. ˆ
-
-Cu eˆc povas esti, ke ˆcio, kion mi skribis,
-
-estas nur frenezaˆo, elˆetaˆo de malsana cerbo? Kiel reagos la redakcianoj? Krome ja estus pli bone, se mi unue tajpus ˆcion. ˆ
-
-Cu ne eblas sendi la artikolon poˆste al la redakcio a˘
+estas nur frenezaĵo, elĵetaĵo de malsana cerbo? Kiel reagos la redakcianoj? Krome ja estus pli bone, se mi unue tajpus ĉion. Ĉu ne eblas sendi la artikolon poŝte al la redakcio aŭ
 
 u al iu redakciano -
 
-eble eˆc anonime? Anka˘
+eble eĉ anonime? Ankaŭ
 
 u tiukaze mi povus pripensigi la aliulojn. Sed mi ja volas pli! Kaj eble ili
 
-eˆc ne aperigus anoniman artikolon! Atinginte la lernejon, mi unufoje ˆcirka˘
+eĉ ne aperigus anoniman artikolon! Atinginte la lernejon, mi unufoje ĉirkaŭ
 
-uveturis ˆ
-
-gin kaj reveturis
+uveturis ĝin kaj reveturis
 
 hejmen.
 
-Poste mi ˆsanˆ
+Poste mi ŝanĝis kelkajn frazojn kaj tajpis la artikolon. Kaj nun ĉio estas preta por aperigo. Estas
 
-gis kelkajn frazojn kaj tajpis la artikolon. Kaj nun ˆcio estas preta por aperigo. Estas
-
-precize kvar paˆ
-
-goj. Tio estas bona, ˆcar se la gazeto jam estas pli-malpli preta, ili povas simple aldoni unu folion, do kvar paˆ
-
-gojn. Se ili ne volas, mi povus oferti pagi al ili la kromajn preskostojn...
+precize kvar paĝoj. Tio estas bona, ĉar se la gazeto jam estas pli-malpli preta, ili povas simple aldoni unu folion, do kvar paĝojn. Se ili ne volas, mi povus oferti pagi al ili la kromajn preskostojn...
 
 1.
 
 
-Tremante mi eniras en la lernejon. Mi vidas, ke la pordo de la ˆcambro estas malfermita. Mia koro batas forte kaj rapide. Mi eniras - kaj ekvidas tri konatajn vizaˆ
-
-gojn. Ralf, Irene kaj Klaus salutas
+Tremante mi eniras en la lernejon. Mi vidas, ke la pordo de la ĉambro estas malfermita. Mia koro batas forte kaj rapide. Mi eniras - kaj ekvidas tri konatajn vizaĝojn. Ralf, Irene kaj Klaus salutas
 
 min.
 
@@ -1642,86 +1192,64 @@ Cu vi volas iomete kunhelpi?”, demandas min Ralf.
 
 “Mi skribis ion”, mi respondas.
 
-“Ho, bone!”, diras Ralf, kaj mi elprenas la foliojn el mia sako. Mi donas ilin al Ralf, kiu tuj scivole eklegas ilin. Mi fariˆ
-
-gas iomete pli trankvila. La artikolo devas plaˆci al li, ˆcar anka˘
+“Ho, bone!”, diras Ralf, kaj mi elprenas la foliojn el mia sako. Mi donas ilin al Ralf, kiu tuj scivole eklegas ilin. Mi fariĝas iomete pli trankvila. La artikolo devas plaĉi al li, ĉar ankaŭ
 
 u Ralf estas eta
 
-revoluciulo, kvankam alispeca ol mi. Li aspektas neflegite, sovaˆ
+revoluciulo, kvankam alispeca ol mi. Li aspektas neflegite, sovaĝe, kaj ĉiu en nia lernejo scias pri lia
 
-ge, kaj ˆciu en nia lernejo scias pri lia
+engaĝiĝo kontraŭ
 
-engaˆ
+u atomenergio, kontraŭ
 
-giˆ
+u armado, kontraŭ
 
-go kontra˘
+u nia lerneja sistemo, kontraŭ
 
-u atomenergio, kontra˘
-
-u armado, kontra˘
-
-u nia lerneja sistemo, kontra˘
-
-u ˆcio.
+u ĉio.
 
 Ralf legas la artikolon:
 
 INTER ALIULOJ
 
-Kelkfoje mi troviˆ
+Kelkfoje mi troviĝas, regata de sento de absoluta soleco kaj profunda maltrankvilo, ie en la
 
-gas, regata de sento de absoluta soleco kaj profunda maltrankvilo, ie en la
+klasĉambro kaj pensas pri mia propra situacio - situacio, kiun karakterizas suferiga sento de izoleco, ebligata de manko de delikatsenta komprenemo ĉe la aliuloj.
 
-klasˆcambro kaj pensas pri mia propra situacio - situacio, kiun karakterizas suferiga sento de izoleco, ebligata de manko de delikatsenta komprenemo ˆce la aliuloj.
+Ties mensojn ne okupas la demando, ĉu iu estas komunikema aŭ
 
-Ties mensojn ne okupas la demando, ˆcu iu estas komunikema a˘
-
-u ne - a˘
+u ne - aŭ
 
 u se jes, ili simple eliras
 
-de la supozo, ke nur tiuj ˆsatas interparolojn, kiuj multe parolas, sed apena˘
+de la supozo, ke nur tiuj ŝatas interparolojn, kiuj multe parolas, sed apenaŭ
 
 u iu pensas pri tio, ke
 
 1.
 
 
-malanta˘
+malantaŭ
 
-u ies timo alparoli aliajn homojn povas kaˆsiˆ
+u ies timo alparoli aliajn homojn povas kaŝiĝi la deziro povi komunikiĝi kaj amikiĝi kun ĉiu.
 
-gi la deziro povi komunikiˆ
+Dum la lastaj jaroj - kaj ne nur dum tiuj - mi pasigis, parte malvolontege, grandan plimulton de la tempo sola; mi parolis esence malpli ol aliaj homoj; sed eble ne povas multe utili paroli kun homoj, kiuj interesiĝas pri motorcikloj, la rezultoj de futbalaj maĉoj kaj similaj bagateloj.
 
-gi kaj amikiˆ
+Miaj spertoj dum la lastaj jaroj montras, ke eblas kontraŭ
 
-gi kun ˆciu.
+uvole eniĝi en situacion, kiun karakterizas:
 
-Dum la lastaj jaroj - kaj ne nur dum tiuj - mi pasigis, parte malvolontege, grandan plimulton de la tempo sola; mi parolis esence malpli ol aliaj homoj; sed eble ne povas multe utili paroli kun homoj, kiuj interesiˆ
+- la fakto havi - eĉ en la pli vasta senco de tiu vorto - neniujn geamikojn,
 
-gas pri motorcikloj, la rezultoj de futbalaj maˆcoj kaj similaj bagateloj.
-
-Miaj spertoj dum la lastaj jaroj montras, ke eblas kontra˘
-
-uvole eniˆ
-
-gi en situacion, kiun karakterizas:
-
-- la fakto havi - eˆc en la pli vasta senco de tiu vorto - neniujn geamikojn,
-
-- izoleco ekzemple en la lernejaj pa˘
+- izoleco ekzemple en la lernejaj paŭ
 
 uzoj, ligita kun suferado pro la sento, esti ignorata, kaj la
 
-frustra sperto, ke “maleblas” tie aliˆ
+frustra sperto, ke “maleblas” tie aliĝi al iuj grupetoj kaj kunparoli anstataŭ
 
-gi al iuj grupetoj kaj kunparoli anstata˘
+u maksimume stari ĉe la
 
-u maksimume stari ˆce la
-
-rando de la grupo nur kuna˘
+rando de la grupo nur kunaŭ
 
 uskultante, nerimarkite de la aliuloj,
 
@@ -1729,31 +1257,25 @@ uskultante, nerimarkite de la aliuloj,
 
 - iu devigo pasigi semajnfinojn kaj feriojn sen iu ajn kontakto kun la samklasanoj.
 
-Sed pli grava ol ˆcio ˆci estas por mi la sento de la malproksimeco de mia unua amrilato al knabino.
+Sed pli grava ol ĉio ĉi estas por mi la sento de la malproksimeco de mia unua amrilato al knabino.
 
-La ka˘
+La kaŭ
 
-uzojn de ˆciuj ˆci problemoj mi serˆcas precipe en la edukado, kiun mi spertis. Mia manko da kuraˆ
+uzojn de ĉiuj ĉi problemoj mi serĉas precipe en la edukado, kiun mi spertis. Mia manko da kuraĝo por alparoli aliajn homojn rezultas el la fakto, ke mi venas el familio, kie eldiroj de mi estis ne nur miskomprenataj, sed ankaŭ
 
-go por alparoli aliajn homojn rezultas el la fakto, ke mi venas el familio, kie eldiroj de mi estis ne nur miskomprenataj, sed anka˘
-
-u misuzataj por seniˆ
-
-gi de akumuliˆ
-
-ginta kolero, kaj kie mi ankora˘
+u misuzataj por seniĝi de akumuliĝinta kolero, kaj kie mi ankoraŭ
 
 u
 
-hodia˘
+hodiaŭ
 
-u estas senpotenca kontra˘
+u estas senpotenca kontraŭ
 
-u certaj malveroj kaj malpravaj riproˆcoj. Min regas fortaj timoj,
+u certaj malveroj kaj malpravaj riproĉoj. Min regas fortaj timoj,
 
-kiujn ka˘
+kiujn kaŭ
 
-uzis a˘
+uzis aŭ
 
 utoritata edukado, kiun mi pro mia sensiveco ofte sentis kruela.
 
@@ -1762,138 +1284,106 @@ Mi pensas ekzemple pri
 1.
 
 
-- eventoj en mia frua infanaˆ
-
-go, kie la rifuzo manˆ
-
-gi aˆojn, kiuj malbongustis al mi, elvokis da˘
+- eventoj en mia frua infanaĝo, kie la rifuzo manĝi aĵojn, kiuj malbongustis al mi, elvokis daŭ
 
 urajn,
 
-terurajn minacojn, inkluzive de (kaj ˆci tie miaj gepatroj esceptokaze samopiniis) la minaco enkonduki pli severan reˆ
-
-gimon, kiu povis signifi nur pli fruan ekuzon de fizika perforto, kvankam mi
+terurajn minacojn, inkluzive de (kaj ĉi tie miaj gepatroj esceptokaze samopiniis) la minaco enkonduki pli severan reĝimon, kiu povis signifi nur pli fruan ekuzon de fizika perforto, kvankam mi
 
 trovis jam la nuntempon kruela,
 
-- kvereloj inter la infanoj, pro kio mia patro koleriˆ
+- kvereloj inter la infanoj, pro kio mia patro koleriĝis tiom, ke li komencis batadi ĉiujn,
 
-gis tiom, ke li komencis batadi ˆciujn,
+- situacioj, kiam ni kolektiĝis por vespermanĝi kaj mia patro, la sola sen larmoj en la vizaĝo, provis
 
-- situacioj, kiam ni kolektiˆ
+komprenigi al la ceteraj familianoj, kiom mallaboremaj, stultaj, maldankemaj kaj malbonintencaj ili estas kaj kiom malice ili traktas lin, kaj predikis tion al ili, daŭ
 
-gis por vespermanˆ
-
-gi kaj mia patro, la sola sen larmoj en la vizaˆ
-
-go, provis
-
-komprenigi al la ceteraj familianoj, kiom mallaboremaj, stultaj, maldankemaj kaj malbonintencaj ili estas kaj kiom malice ili traktas lin, kaj predikis tion al ili, da˘
-
-ure ripetante ˆcion, en na˘
+ure ripetante ĉion, en naŭ
 
 uza tono,
 
-dum al mi ˆsajnis, ke tiuj riproˆcoj ne celis pozitivajn ˆsanˆ
-
-gojn, sed originis nur el la emo ankora˘
+dum al mi ŝajnis, ke tiuj riproĉoj ne celis pozitivajn ŝanĝojn, sed originis nur el la emo ankoraŭ
 
 u pli
 
 detrui sian familion.
 
-Dum mia patrino batis min nur relative malofte kaj pro komprenebla kialo kaj ˆsiaj batoj ka˘
+Dum mia patrino batis min nur relative malofte kaj pro komprenebla kialo kaj ŝiaj batoj kaŭ
 
 uzis
 
-ne multe da fizika, sed preska˘
+ne multe da fizika, sed preskaŭ
 
 u nur psikan doloron (elrevigo!), mia patro kutimis puni min jam
 
-en okazoj, kiuj ˆsajnis al mi tute bagatelaj, precipe ˆce provoj protesti, batante min per la plata mano tiom forte kontra˘
+en okazoj, kiuj ŝajnis al mi tute bagatelaj, precipe ĉe provoj protesti, batante min per la plata mano tiom forte kontraŭ
 
 u la postkranio, ke mi, sentante nepriskribeblajn dolorojn, deziris restantajn
 
-damaˆ
-
-gojn kiel pruvon, kaj fine, kiam mi ne povis trovi tiajn, detenis min, tremanta per la tuta korpo, sed ankora˘
+damaĝojn kiel pruvon, kaj fine, kiam mi ne povis trovi tiajn, detenis min, tremanta per la tuta korpo, sed ankoraŭ
 
 u ne vere konscia pri kulpo, de memmortigo nur la penso pri la eblo poste skribi
 
-pri tiuj okazaˆoj.
+pri tiuj okazaĵoj.
 
-Al tiu suferado profamiliaj konfliktoj aldoniˆ
-
-gis suferado pro manko da interhomaj kontaktoj. Mi
+Al tiu suferado profamiliaj konfliktoj aldoniĝis suferado pro manko da interhomaj kontaktoj. Mi
 
 1.
 
 
-pensas, ke anka˘
+pensas, ke ankaŭ
 
-u multaj aliaj homoj ne ˆciam estas feliˆcaj, kaj ke mi eble ne estas la sola homo,
+u multaj aliaj homoj ne ĉiam estas feliĉaj, kaj ke mi eble ne estas la sola homo,
 
-kiu neniam konis iun, kiu lmprenis. Necesas prilumi suferitajn kruelaˆojn, kiujn hodia˘
+kiu neniam konis iun, kiu lmprenis. Necesas prilumi suferitajn kruelaĵojn, kiujn hodiaŭ
 
 u multaj
 
-homoj rigardas same senkritike kiel iame la faˆsismon. Necesas malferme paroli pri ili, ˆcar tiel longe, kiel mankas al ni la kapablo a˘
+homoj rigardas same senkritike kiel iame la faŝismon. Necesas malferme paroli pri ili, ĉar tiel longe, kiel mankas al ni la kapablo aŭ
 
-u la preteco paroli pri damaˆ
+u la preteco paroli pri damaĝoj rezultintaj el la edukado, ni ne povas
 
-goj rezultintaj el la edukado, ni ne povas
+kontraŭ
 
-kontra˘
-
-ubatali iliajn ka˘
+ubatali iliajn kaŭ
 
 uzojn.
 
-Tiu ˆci teksto estas nematura, ˆcar la pensinstigoj fare de instruostoj kaj samaˆ
-
-guloj malabundis.
+Tiu ĉi teksto estas nematura, ĉar la pensinstigoj fare de instruostoj kaj samaĝuloj malabundis.
 
 
-Gi ofertas enrigardon en pensojn, kiuj parte jam de multaj jaroj okupas min, sen ke mi povis paroli pri ili, kaj kiuj nun anka˘
+Gi ofertas enrigardon en pensojn, kiuj parte jam de multaj jaroj okupas min, sen ke mi povis paroli pri ili, kaj kiuj nun ankaŭ
 
-u en momentoj de bonfarto ne plu ˆsajnas strangaj al mi.
+u en momentoj de bonfarto ne plu ŝajnas strangaj al mi.
 
 Manfred Brinkmann
 
-“Bone!”, diras Ralf post legado de la artikolo. Tio ne estas multe, sed li ja estas tute alispeca homo ol mi, kun tute aliaj pensoj kaj problemoj. Poste anka˘
+“Bone!”, diras Ralf post legado de la artikolo. Tio ne estas multe, sed li ja estas tute alispeca homo ol mi, kun tute aliaj pensoj kaj problemoj. Poste ankaŭ
 
 u Irene, la poetino, kaj Klaus, kiu
 
-okupiˆ
-
-gas pri la varbanoncoj kaj la enpaˆ
-
-gigo, tralegas ˆ
-
-gin, kaj esprimas sin same kiel Ralf:
+okupiĝas pri la varbanoncoj kaj la enpaĝigo, tralegas ĝin, kaj esprimas sin same kiel Ralf:
 
 “Bone!”
 
-Mia nervozeco preska˘
+Mia nervozeco preskaŭ
 
-u tute malaperis, mi sentas min certagrade feliˆca.
+u tute malaperis, mi sentas min certagrade feliĉa.
 
-Ralf proponas, ke ni nun traserˆcu iujn kajerojn kaj librojn por trovi ta˘
+Ralf proponas, ke ni nun traserĉu iujn kajerojn kaj librojn por trovi taŭ
 
-ugajn ˆsercojn kaj desegnaˆojn por la gazeto. Mi volonte konsentas, kvankam mi konscias pri tio, ke tiu okupo estas 1.
+ugajn ŝercojn kaj desegnaĵojn por la gazeto. Mi volonte konsentas, kvankam mi konscias pri tio, ke tiu okupo estas 1.
 
 
-supraˆa. Sed ial mi ˆ
+supraĵa. Sed ial mi ĝojas, ke ni ne pli detale parolas nun pri mia artikolo. Dum tuta horo mi trovas
 
-gojas, ke ni ne pli detale parolas nun pri mia artikolo. Dum tuta horo mi trovas
+preskaŭ
 
-preska˘
+u neniun taŭ
 
-u neniun ta˘
+ugan desegnaĵon, sed tio nun ne tiom gravas por mi. Antaŭ
 
-ugan desegnaˆon, sed tio nun ne tiom gravas por mi. Anta˘
-
-u ol adia˘
+u ol adiaŭ
 
 ui la aliajn, mi
 
@@ -1901,403 +1391,281 @@ demandas Ralf, kiam aperos la gazeto.
 
 “Post tri semajnoj”, li respondas.
 
-La venontan tagon mi rigardas miajn samklasanojn iomete alie ol anta˘
+La venontan tagon mi rigardas miajn samklasanojn iomete alie ol antaŭ
 
-ue. Mi rimarkas, ke anka˘
+ue. Mi rimarkas, ke ankaŭ
 
 u
 
-iliaj okuloj ne aspektas tiom gaje... Ankora˘
+iliaj okuloj ne aspektas tiom gaje... Ankoraŭ
 
-u tri semajnoj, kaj ili ekscios, ke tiu ˆci mondo, en kiu
+u tri semajnoj, kaj ili ekscios, ke tiu ĉi mondo, en kiu
 
-oni kaˆsas sian suferadon, ne estas la vera mondo. Ili ekscios, ke mi volas esti ilia kamarado, ilia amiko, kaj ke mi interne estas parolema, ˆsatus vere konatiˆ
+oni kaŝas sian suferadon, ne estas la vera mondo. Ili ekscios, ke mi volas esti ilia kamarado, ilia amiko, kaj ke mi interne estas parolema, ŝatus vere konatiĝi kun ili. La maskoj falos; ili ekscios, ke
 
-gi kun ili. La maskoj falos; ili ekscios, ke
+la gajeco estas nur ŝajno, kaj ke ni ĉiuj ĝis nun prisilentis ion gravan...
 
-la gajeco estas nur ˆsajno, kaj ke ni ˆciuj ˆ
+Sed... ĉu ne ekzistas ankaŭ
 
-gis nun prisilentis ion gravan...
+u malavantaĝoj? Mi ne plu estos sola, sed inter amikoj. Mankos al mi
 
-Sed... ˆcu ne ekzistas anka˘
+la trankvilo kaj la tempo por pripensi. Mi staros senŝirme. Iel mi ŝatis la solecon... Kaj kiel paĉjo pensos pri la artikolo? Eble li tute ne aŭ
 
-u malavantaˆ
+udos pri ĝi. Kaj se jes? Mi skribis nur la veron; tamen li
 
-goj? Mi ne plu estos sola, sed inter amikoj. Mankos al mi
+povus koleriĝi. Sed tio pravigus min...
 
-la trankvilo kaj la tempo por pripensi. Mi staros senˆsirme. Iel mi ˆsatis la solecon... Kaj kiel paˆcjo pensos pri la artikolo? Eble li tute ne a˘
+Tri semajnojn poste mi iras en la longa paŭ
 
-udos pri ˆ
-
-gi. Kaj se jes? Mi skribis nur la veron; tamen li
-
-povus koleriˆ
-
-gi. Sed tio pravigus min...
-
-Tri semajnojn poste mi iras en la longa pa˘
-
-uzo en la pa˘
+uzo en la paŭ
 
 uzejon - kaj vidas plurajn lernantojn
 
-tenantajn flavajn kajerojn en la mano. Mi nervoziˆ
-
-gas... kaj ekvidas tablon, malanta˘
+tenantajn flavajn kajerojn en la mano. Mi nervoziĝas... kaj ekvidas tablon, malantaŭ
 
 u kiu staras
 
 1.
 
 
-Ralf kaj Klaus, diligente vendante tiujn kajerojn. Mi aˆcetas du ekzemplerojn, pagante unu markon.
+Ralf kaj Klaus, diligente vendante tiujn kajerojn. Mi aĉetas du ekzemplerojn, pagante unu markon.
 
-Mi iras al kvieta loko kaj riskas malfermi la gazeton. Mi ektimas, kiam mi subite legas ie en ˆ
+Mi iras al kvieta loko kaj riskas malfermi la gazeton. Mi ektimas, kiam mi subite legas ie en ĝi
 
-gi
+la titolon INTER ALIULOJ. Jes, ĝi aperis. Nun ĉio ŝanĝiĝos... Mi tuj refermas la gazeton. Mi
 
-la titolon INTER ALIULOJ. Jes, ˆ
+ne kuraĝas legi la artikolon. Kaj mi ankaŭ
 
-gi aperis. Nun ˆcio ˆsanˆ
-
-giˆ
-
-gos... Mi tuj refermas la gazeton. Mi
-
-ne kuraˆ
-
-gas legi la artikolon. Kaj mi anka˘
-
-u ne kuraˆ
-
-gas, rigardi la aliulojn, kies vizaˆ
-
-gojn mi anta˘
+u ne kuraĝas, rigardi la aliulojn, kies vizaĝojn mi antaŭ
 
 ue
 
-ˆciam tiom volonte observis. Mi sentas min senˆsirma, kvaza˘
+ĉiam tiom volonte observis. Mi sentas min senŝirma, kvazaŭ
 
 u mi fordonis min al ilia dispono. Mi
 
-timas tion, kion mi anta˘
+timas tion, kion mi antaŭ
 
-ue tiom arde aspiris; mi plej ˆsatus fuˆ
-
-gi, por ke ili unue okupiˆ
-
-gu solaj pri la
+ue tiom arde aspiris; mi plej ŝatus fuĝi, por ke ili unue okupiĝu solaj pri la
 
 pensinstigoj liveritaj de mi...
 
 
-Cio aspektas malklare, nebule. Mi ne scias, kion fari nun. Mi remalfermas la gazeton, sed zorge atentas pri tio, ke mi ne vidu la malˆ
+Cio aspektas malklare, nebule. Mi ne scias, kion fari nun. Mi remalfermas la gazeton, sed zorge atentas pri tio, ke mi ne vidu la malĝustajn, do miajn paĝojn. Mi iomete legas en la resto de la
 
-gustajn, do miajn paˆ
+gazeto, sen povi vere koncentriĝi sur tiuj tekstoj kaj ilustraĵoj.
 
-gojn. Mi iomete legas en la resto de la
+Feliĉe la paŭ
 
-gazeto, sen povi vere koncentriˆ
+uzo jam finiĝas. Mi iras en la klasĉambron, kie tuj komenciĝos la leciono pri la latina.
 
-gi sur tiuj tekstoj kaj ilustraˆoj.
+Time mi ĉirkaŭ
 
-Feliˆce la pa˘
+urigardas, evitante rigardi la vizaĝojn de miaj samklasanoj. Sur la tablo de Karsten
 
-uzo jam finiˆ
+mi vidas la gazeton, kaj Johannes eĉ legas en ĝi! Feliĉe doktoro Kramer jam eniras. Ni tradukas
 
-gas. Mi iras en la klasˆcambron, kie tuj komenciˆ
+el la libro “La Gaŭ
 
-gos la leciono pri la latina.
+ula Milito” de Cezaro, sed mi estas tro nervoza por koncentriĝi sur la tradukataj
 
-Time mi ˆcirka˘
+frazoj. Ĝuste en tiuj ĉi horoj ja okazas profundaj ŝanĝoj en mia vivo...
 
-urigardas, evitante rigardi la vizaˆ
+Post la leciono denove estas paŭ
 
-gojn de miaj samklasanoj. Sur la tablo de Karsten
+uzeto, kaj mi vidas, ke Johannes remalfermas la gazeton kaj - li eĉ
 
-mi vidas la gazeton, kaj Johannes eˆc legas en ˆ
-
-gi! Feliˆce doktoro Kramer jam eniras. Ni tradukas
-
-el la libro “La Ga˘
-
-ula Milito” de Cezaro, sed mi estas tro nervoza por koncentriˆ
-
-gi sur la tradukataj
-
-frazoj. ˆ
-
-Guste en tiuj ˆci horoj ja okazas profundaj ˆsanˆ
-
-goj en mia vivo...
-
-Post la leciono denove estas pa˘
-
-uzeto, kaj mi vidas, ke Johannes remalfermas la gazeton kaj - li eˆc
-
-legas mian artikolon! Subite li turnas sin al mi kaj alparolas min. Scivole kaj samtempe tremante mi a˘
+legas mian artikolon! Subite li turnas sin al mi kaj alparolas min. Scivole kaj samtempe tremante mi aŭ
 
 uskultas:
 
 1.
 
 
-“Kion signifas ’instruostoj?’ ”, li demandas, montrante per la fingro sur vorton ˆce la fino de mia artikolo, kaj ridetas iomete.
+“Kion signifas ’instruostoj?’ ”, li demandas, montrante per la fingro sur vorton ĉe la fino de mia artikolo, kaj ridetas iomete.
 
-“Instruistoj”, mi respondas, sentante min samtempe senˆsarˆ
+“Instruistoj”, mi respondas, sentante min samtempe senŝarĝita kaj elrevigita. Ĉu tio estas ĉio,
 
-gita kaj elrevigita. ˆ
+kion li havas por diri pri mia artikolo? Li estas supraĵulo, jes, mi fakte ne kalkulis je li en miaj planoj plibonigi la mondon...
 
-Cu tio estas ˆcio,
+Mi biciklas hejmen tra la aŭ
 
-kion li havas por diri pri mia artikolo? Li estas supraˆulo, jes, mi fakte ne kalkulis je li en miaj planoj plibonigi la mondon...
-
-Mi biciklas hejmen tra la a˘
-
-utuna pejzaˆ
-
-go, konstatante kun beda˘
+utuna pejzaĝo, konstatante kun bedaŭ
 
 uro, ke en la postaj lecionoj neniu
 
-plu alparolis min pri mia artikolo. Verˆsajne ili bezonas iom pli da tempo, por tralegi kaj digesti la artikolon. ˆ
+plu alparolis min pri mia artikolo. Verŝajne ili bezonas iom pli da tempo, por tralegi kaj digesti la artikolon. Ĝi ja estas parte iomete komplika, skribita en eble tro peza stilo, kaj ne ĉiu trovis jam en la paŭ
 
-Gi ja estas parte iomete komplika, skribita en eble tro peza stilo, kaj ne ˆciu trovis jam en la pa˘
+uzoj la necesan tempon kaj trankvilon por okupiĝi pri ĝi. Sed nun, ĉi-posttagmeze, ili eklegos...
 
-uzoj la necesan tempon kaj trankvilon por okupiˆ
+Alvenante hejmen, mi revidas paĉjon, kaj pensas:
 
-gi pri ˆ
+“Nun ĉiuj scias, ke vi malpravas. Eble vi kredus, ke mi volis ofendi vin. Sed verŝajne vi eĉ ne ekscios, kion mi faris. Aŭ
 
-gi. Sed nun, ˆci-posttagmeze, ili eklegos...
-
-Alvenante hejmen, mi revidas paˆcjon, kaj pensas:
-
-“Nun ˆciuj scias, ke vi malpravas. Eble vi kredus, ke mi volis ofendi vin. Sed verˆsajne vi eˆc ne ekscios, kion mi faris. A˘
-
-u se jes, tiukaze jam centoj a˘
+u se jes, tiukaze jam centoj aŭ
 
 u miloj da homoj estos legintaj tion kaj estos
 
 sur mia flanko. Sed mi ja ne volis vin ofendi, mi ne deziras malbonon al vi...”
 
-La venontan matenon mi veturas iomete malpli rapide ol kutime al la lernejo. Mi volas alveni precize je la oka. Ne anta˘
+La venontan matenon mi veturas iomete malpli rapide ol kutime al la lernejo. Mi volas alveni precize je la oka. Ne antaŭ
 
-ue. Mi volas eviti ilin; ili unue okupiˆ
-
-gu mem pri tio. Mi timas iliajn
+ue. Mi volas eviti ilin; ili unue okupiĝu mem pri tio. Mi timas iliajn
 
 1.
 
 
-reagojn a˘
+reagojn aŭ
 
 u... mi ne scias kion.
 
-Sed kun beda˘
+Sed kun bedaŭ
 
-uro mi konstatas, ke ˆcio estas same kiel anta˘
+uro mi konstatas, ke ĉio estas same kiel antaŭ
 
 ue. Neniu min alparolas, nek por diri
 
-ion pri la artikolo, nek pro la nove akirita scio, ke mi ˆsatus tion. Eble ili bezonas pli da tempo...
+ion pri la artikolo, nek pro la nove akirita scio, ke mi ŝatus tion. Eble ili bezonas pli da tempo...
 
-Du tagojn poste ankora˘
+Du tagojn poste ankoraŭ
 
-u neniu alparolis min, krom Johannes. Mi rimarkas, ke eˆc la izoleco en la
+u neniu alparolis min, krom Johannes. Mi rimarkas, ke eĉ la izoleco en la
 
-pa˘
+paŭ
 
-uzoj restas. Ili ne reagis. Ili rilatas al mi same kiel anta˘
+uzoj restas. Ili ne reagis. Ili rilatas al mi same kiel antaŭ
 
 ue. Ili estas blindaj, blindegaj. Jes, se mi
 
-surgenuiˆ
+surgenuiĝus antaŭ
 
-gus anta˘
+u ili kaj plorus kaj krius, ili eble sentus kompaton, ili aŭ
 
-u ili kaj plorus kaj krius, ili eble sentus kompaton, ili a˘
+uskultus - aŭ
 
-uskultus - a˘
-
-u eˆc tiam ne. Ili
+u eĉ tiam ne. Ili
 
 simple nomus min freneza.
 
-Iam mi pensis, ke mi certe neniam memmortigos min. ˆ
+Iam mi pensis, ke mi certe neniam memmortigos min. Ĉar, se mi ŝatus mortigi min, la mondo
 
-Car, se mi ˆsatus mortigi min, la mondo
+estus ege malbona. Sed, se la mondo estus malbona, mi devus ŝanĝi ĝin. Mi do estus bezonata, mia
 
-estus ege malbona. Sed, se la mondo estus malbona, mi devus ˆsanˆ
+vivo havus sencon, mi do devos pluvivi... Mi tiam rimarkis, ke tiu konkludo ne estis tute ĝusta. La
 
-gi ˆ
+memmortigo mem povus esti la plej efika metodo por ŝanĝi la mondon: Mi povus pripensigi ilin per
 
-gin. Mi do estus bezonata, mia
-
-vivo havus sencon, mi do devos pluvivi... Mi tiam rimarkis, ke tiu konkludo ne estis tute ˆ
-
-gusta. La
-
-memmortigo mem povus esti la plej efika metodo por ˆsanˆ
-
-gi la mondon: Mi povus pripensigi ilin per
-
-tia faro, skribante adia˘
+tia faro, skribante adiaŭ
 
 uajn leterojn...
 
-Nun ˆciuj ˆci konsideroj montriˆ
+Nun ĉiuj ĉi konsideroj montriĝis ridindaj. Ne eblas ŝanĝi la mondon. Mi estus mortiginta min
 
-gis ridindaj. Ne eblas ˆsanˆ
+vane, aŭ
 
-gi la mondon. Mi estus mortiginta min
-
-vane, a˘
-
-u vane estus pluvivinta... Mi devas nove formuli miajn pensojn pri memmortigo a˘
+u vane estus pluvivinta... Mi devas nove formuli miajn pensojn pri memmortigo aŭ
 
 u pluvivado:
 
-Oni pluvivu, se oni estas sufiˆce feliˆca en la nuntempo, a˘
+Oni pluvivu, se oni estas sufiĉe feliĉa en la nuntempo, aŭ
 
-u se oni povas supozi, ke oni havos feliˆcan
+u se oni povas supozi, ke oni havos feliĉan
 
-estontecon. A˘
+estontecon. Aŭ
 
-u se oni estas bezonata, por ke aliaj homoj restu a˘
+u se oni estas bezonata, por ke aliaj homoj restu aŭ
 
-u fariˆ
+u fariĝu feliĉaj... La dua el tiuj
 
-gu feliˆcaj... La dua el tiuj
+kialoj, do la pluvivado pro espero pri feliĉa estonto, ŝajnas esti interesa. Mi rimarkas, ke mi estas sana, almenaŭ
 
-kialoj, do la pluvivado pro espero pri feliˆca estonto, ˆsajnas esti interesa. Mi rimarkas, ke mi estas sana, almena˘
-
-u fizike. Mi certe finos la lernejon bone, trovos bonan laborlokon. Mi disiˆ
-
-gos de miaj
+u fizike. Mi certe finos la lernejon bone, trovos bonan laborlokon. Mi disiĝos de miaj
 
 1.
 
 
-gepatroj, havos edzinon kaj infanojn. Kaj, kvankam la vivo momente ne ofertas multe da ˆ
+gepatroj, havos edzinon kaj infanojn. Kaj, kvankam la vivo momente ne ofertas multe da ĝojo al
 
-gojo al
-
-mi, mi pensas, ke mi tamen kapablas senti feliˆcon, amon... Mi do pluvivu. Almena˘
+mi, mi pensas, ke mi tamen kapablas senti feliĉon, amon... Mi do pluvivu. Almenaŭ
 
 u provizore.
 
-Post iu leciono mi malsupreniras la ˆstuparon hazarde apud sinjorino Keller, mia instruistino pri la germana. Estas jam la tria tago post apero de mia artikolo. Subite ˆsi rigardas min riproˆce kaj ekparolas:
+Post iu leciono mi malsupreniras la ŝtuparon hazarde apud sinjorino Keller, mia instruistino pri la germana. Estas jam la tria tago post apero de mia artikolo. Subite ŝi rigardas min riproĉe kaj ekparolas:
 
-“Diru, Manfred, kian strangan artikolon vi skribis en la lernejana gazeto?” Dum momento ni silentas, ˆ
-
-gis ˆsi, sciante, ke al tiu demando mi ne scias respondon, da˘
+“Diru, Manfred, kian strangan artikolon vi skribis en la lernejana gazeto?” Dum momento ni silentas, ĝis ŝi, sciante, ke al tiu demando mi ne scias respondon, daŭ
 
 urigas:
 
-“Sciu, anka˘
+“Sciu, ankaŭ
 
 u mi estis batita, sed tio estis bona por mi. Kaj mi konas vian patron kaj scias, ke
 
-anka˘
+ankaŭ
 
 u li celis nur vian bonfarton!”
 
-“Mi malkonsentas!”, mi diras, kaj ni disiˆ
+“Mi malkonsentas!”, mi diras, kaj ni disiĝas. Ĝuste kontraŭ
 
-gas. ˆ
-
-Guste kontra˘
-
-u tiaj danˆ
-
-geraj opinioj mi volis batali...
+u tiaj danĝeraj opinioj mi volis batali...
 
 
-Si ne komprenis, ne volas kompreni, ne povas kompreni... Feliˆce ˆsi kritikis nur tion, pri kio mi estas plej firme konvinkita!
+Si ne komprenis, ne volas kompreni, ne povas kompreni... Feliĉe ŝi kritikis nur tion, pri kio mi estas plej firme konvinkita!
 
-La posta tago estas senleciona sabato, en kiu mi restas hejme. Mi pasigas la matenon en mia ˆcambro, legas kaj lernas iomete. Subite panjo eniras:
+La posta tago estas senleciona sabato, en kiu mi restas hejme. Mi pasigas la matenon en mia ĉambro, legas kaj lernas iomete. Subite panjo eniras:
 
-“Jen letero por vi”, ˆsi diras, kaj mi surpriziˆ
-
-gas legante sur la koverto mian adreson skribitan en
+“Jen letero por vi”, ŝi diras, kaj mi surpriziĝas legante sur la koverto mian adreson skribitan en
 
 manskribo, kiun mi jam delonge konas:
 
-“Martina!”, mi pensas fulmrapide, kaj fakte: Sur la dorsflanko troviˆ
-
-gas ˆsia nomo. Torento da
+“Martina!”, mi pensas fulmrapide, kaj fakte: Sur la dorsflanko troviĝas ŝia nomo. Torento da
 
 1.
 
 
-varmo trakuras mian korpon; mi sentas ˆ
-
-gojon, feliˆcon! Ankora˘
+varmo trakuras mian korpon; mi sentas ĝojon, feliĉon! Ankoraŭ
 
 u dum kelkaj minutoj mi rigardas
 
-la koverton, vidas, ke la letero estas maldika, sed ˆsajnas, ke tiu unu folio, kiun ˆ
+la koverton, vidas, ke la letero estas maldika, sed ŝajnas, ke tiu unu folio, kiun ĝi entenas, estas
 
-gi entenas, estas
+plenskribita de ŝi...
 
-plenskribita de ˆsi...
+Finfine mi aŭ
 
-Finfine mi a˘
-
-udacas malfermi ˆ
-
-gin kaj eklegas. Subite miaj ˆ
-
-gojo kaj feliˆco malaperas, restas scivolemo, timo kaj miro.
+udacas malfermi ĝin kaj eklegas. Subite miaj ĝojo kaj feliĉo malaperas, restas scivolemo, timo kaj miro.
 
 Saluton Manfred!
 
-Kiam en la a˘
+Kiam en la aŭ
 
-utunaj ferioj mi ricevis vian leteron, mi sufiˆce seniluziiˆ
+utunaj ferioj mi ricevis vian leteron, mi sufiĉe seniluziiĝis, ĉar mi neniam estus
 
-gis, ˆcar mi neniam estus
+kredinta, ke tiel aspektas via internaĵo. Ju pli ofte mi legis vian leteron, des pli mi ĉagreniĝis, pro
 
-kredinta, ke tiel aspektas via internaˆo. Ju pli ofte mi legis vian leteron, des pli mi ˆcagreniˆ
-
-gis, pro
-
-du kialoj: unue, ˆcar mi sentis min observita de vi, kaj due, ˆcar vi multrilate malˆ
-
-guste (!) prijuˆ
-
-gis
+du kialoj: unue, ĉar mi sentis min observita de vi, kaj due, ĉar vi multrilate malĝuste (!) prijuĝis
 
 min.
 
-Kaj nun, kiam aperis via artikolo en la lernejana gazeto, mi decidis skribi leteron al vi, ˆcar mi rimarkis diversajn aferojn, kiujn mi miaopinie sciigu al vi: Same kiel en via letero al mi, tiel anka˘
+Kaj nun, kiam aperis via artikolo en la lernejana gazeto, mi decidis skribi leteron al vi, ĉar mi rimarkis diversajn aferojn, kiujn mi miaopinie sciigu al vi: Same kiel en via letero al mi, tiel ankaŭ
 
 u en
 
-tiu artikolo vi kondamnas viajn kunhomojn, kiuj estas tiom supraˆaj, interesiˆ
+tiu artikolo vi kondamnas viajn kunhomojn, kiuj estas tiom supraĵaj, interesiĝas nur pri bagateloj,
 
-gas nur pri bagateloj,
-
-kaˆsiˆ
-
-gas malanta˘
+kaŝiĝas malantaŭ
 
 u hipokritaj maskoj kaj ne perceptas vin kaj viajn problemojn.
 
-Sed mi pensas, ke interesiˆ
+Sed mi pensas, ke interesiĝo pri motorcikloj, rezultoj de futbalaj maĉoj ktp. ne devas ekskludi la
 
-go pri motorcikloj, rezultoj de futbalaj maˆcoj ktp. ne devas ekskludi la
-
-kapablon helpi aliajn homojn ˆce iliaj problemoj. Mi ekzemple ˆsatas okupiˆ
-
-gi pri muziko kaj tamen
+kapablon helpi aliajn homojn ĉe iliaj problemoj. Mi ekzemple ŝatas okupiĝi pri muziko kaj tamen
 
 1.
 
 
-opinias min kapabla paroli kun aliaj homoj pri ties problemoj. Kaj krome vi ne povas postuli, ke aliaj homoj helpu vin venki viajn problemojn, se vi ne kontaktas aliajn homojn por helpi ilin ˆce iliaj problemoj.
+opinias min kapabla paroli kun aliaj homoj pri ties problemoj. Kaj krome vi ne povas postuli, ke aliaj homoj helpu vin venki viajn problemojn, se vi ne kontaktas aliajn homojn por helpi ilin ĉe iliaj problemoj.
 
-Sed plej malplaˆcas al mi la fakto, ke vi serˆcas la kulpon pri viaj problemoj ˆciam nur ˆce la aliaj homoj kaj neniam ˆce vi mem.
+Sed plej malplaĉas al mi la fakto, ke vi serĉas la kulpon pri viaj problemoj ĉiam nur ĉe la aliaj homoj kaj neniam ĉe vi mem.
 
 Mi petas vin, bonvolu pensi pri tio, kion mi skribis al vi.
 
@@ -2306,156 +1674,104 @@ Gis,
 
 Martina
 
-Elreviˆ
-
-ginte mi relegas la leteron; mi rigardas ˆsian maldekstren klinitan manskribon, kiun mi nun trovas malbela kaj infaneca. Kompreneble mi devos respondi al ˆsi, ke ˆsi nur miskomprenis min; ni ja fakte havas la samajn celojn - nome la forigon de problemoj, ne nur de miaj propraj... Legante la unuajn frazojn denove, mi subite havas ideon por la komenco de mia respondletero:
+Elreviĝinte mi relegas la leteron; mi rigardas ŝian maldekstren klinitan manskribon, kiun mi nun trovas malbela kaj infaneca. Kompreneble mi devos respondi al ŝi, ke ŝi nur miskomprenis min; ni ja fakte havas la samajn celojn - nome la forigon de problemoj, ne nur de miaj propraj... Legante la unuajn frazojn denove, mi subite havas ideon por la komenco de mia respondletero:
 
 Kara Martina,
 
-vi ne povas imagi, kiom mi ˆ
+vi ne povas imagi, kiom mi ĝojis pri via letero - antaŭ
 
-gojis pri via letero - anta˘
-
-u ol malfermi ˆ
-
-gin...
+u ol malfermi ĝin...
 
 1.
 
 
-Sed tiu spritaˆo ne povis forˆsovi la malgajon, kiun mi sentas. Vundis min precipe la aserto, ke mi serˆcas la kulpon ˆciam nur ˆce aliaj homoj. ˆ
+Sed tiu spritaĵo ne povis forŝovi la malgajon, kiun mi sentas. Vundis min precipe la aserto, ke mi serĉas la kulpon ĉiam nur ĉe aliaj homoj. Ĝuste tion mi ĉiam riproĉas al paĉjo... Ĉu panjo pravis
 
-Guste tion mi ˆciam riproˆcas al paˆcjo... ˆ
+dirante, ke mi “fariĝos tute sama al mia patro”? Ŝi diris tion iam, kiam mi senpripense riproĉis ion
 
-Cu panjo pravis
+al ŝi. Mi tuj pentis tion, tamen...
 
-dirante, ke mi “fariˆ
+Tiam mi pensis: Se panjo pravus, mi devus mortigi min, ĉar mi ĉiurimede devus eviti tian samecon... Sed feliĉe mi estis sufiĉe konvinkita pri tio, ke mi estas profunde en mia internaĵo tute alia homo kaj neniam povos fariĝi sama al mia patro. Mi estas konscia pri mi mem, kapablas ekkoni
 
-gos tute sama al mia patro”? ˆ
+ĉiujn miajn malbonajn emojn kaj kondutojn kaj sukcese kontraŭ
 
-Si diris tion iam, kiam mi senpripense riproˆcis ion
-
-al ˆsi. Mi tuj pentis tion, tamen...
-
-Tiam mi pensis: Se panjo pravus, mi devus mortigi min, ˆcar mi ˆciurimede devus eviti tian samecon... Sed feliˆce mi estis sufiˆce konvinkita pri tio, ke mi estas profunde en mia internaˆo tute alia homo kaj neniam povos fariˆ
-
-gi sama al mia patro. Mi estas konscia pri mi mem, kapablas ekkoni
-
-ˆciujn miajn malbonajn emojn kaj kondutojn kaj sukcese kontra˘
-
-ubatali ilin... Sed nun anka˘
+ubatali ilin... Sed nun ankaŭ
 
 u Martina
 
-diris tion, eble eˆc ne tute malprave.
+diris tion, eble eĉ ne tute malprave.
 
 
-Cu povas esti, ke oni en la infanaˆ
-
-go a˘
+Cu povas esti, ke oni en la infanaĝo aŭ
 
 utomate transprenas malbonajn ecojn de siaj gepatroj kaj
 
-poste ne plu povas liberiˆ
+poste ne plu povas liberiĝi de ili, sendepende de tio, kiom forte oni baraktas? Mi jam rimarkis
 
-gi de ili, sendepende de tio, kiom forte oni baraktas? Mi jam rimarkis
+rilate mian parolemon, ke ne eblas ŝanĝi sin mem. Ĉu mi estas nura ŝarĝo por la homaro, pro la
 
-rilate mian parolemon, ke ne eblas ˆsanˆ
+malbonaj emoj kaj ecoj, kiujn mi senvole, aŭ
 
-gi sin mem. ˆ
+utomate akiris, kiam mi estis eta infano? Ĉu mi lasu
 
-Cu mi estas nura ˆsarˆ
+tiun ĉi mondon al tiuj, kiuj estas vere bonvolemaj kaj gajaj, por ke la homaro fariĝu pli feliĉa?
 
-go por la homaro, pro la
-
-malbonaj emoj kaj ecoj, kiujn mi senvole, a˘
-
-utomate akiris, kiam mi estis eta infano? ˆ
-
-Cu mi lasu
-
-tiun ˆci mondon al tiuj, kiuj estas vere bonvolemaj kaj gajaj, por ke la homaro fariˆ
-
-gu pli feliˆca?
-
-Jam ofte okupis min pensoj pri memmortigo, sed nun aperis nova motivo, kiun mi anta˘
+Jam ofte okupis min pensoj pri memmortigo, sed nun aperis nova motivo, kiun mi antaŭ
 
 ue neniam
 
-traktis serioze. Mi pripensas, ˆcu mi vere ne povas liberiˆ
+traktis serioze. Mi pripensas, ĉu mi vere ne povas liberiĝi de la malbonaj ecoj, kiujn mi transprenis
 
-gi de la malbonaj ecoj, kiujn mi transprenis
-
-de mia patro. Kaj subite aperas radieto de espero: Mi memoras, ke iam, anta˘
+de mia patro. Kaj subite aperas radieto de espero: Mi memoras, ke iam, antaŭ
 
 u multaj jaroj, Dirk
 
 1.
 
 
-rifuzis manˆ
-
-gi sian krispan brasikon dum la tagmanˆ
-
-go.
+rifuzis manĝi sian krispan brasikon dum la tagmanĝo.
 
 “Li devas esti batata!”, mi diris al panjo.
 
-“Venontfoje!”, diris panjo, kaj, ˆcar paˆcjo ne ˆceestis, ˆsi simple remetis lian brasikon en la poton.
+“Venontfoje!”, diris panjo, kaj, ĉar paĉjo ne ĉeestis, ŝi simple remetis lian brasikon en la poton.
 
 
-Ciam nur venontfoje”, mi plendis ˆcagrene, “ˆciam nur venontfoje!”
+Ciam nur venontfoje”, mi plendis ĉagrene, “ĉiam nur venontfoje!”
 
-Sed nun estas tute klare por mi, ke gepatroj ne batu siajn infanojn. Io do ˆsanˆ
+Sed nun estas tute klare por mi, ke gepatroj ne batu siajn infanojn. Io do ŝanĝiĝis en mi. Mi
 
-giˆ
+do klopodu seniĝi ankaŭ
 
-gis en mi. Mi
+u de ĉiuj aliaj malbonaj konvj, emoj kaj kondutoj, kiujn mi transprenis
 
-do klopodu seniˆ
-
-gi anka˘
-
-u de ˆciuj aliaj malbonaj konvj, emoj kaj kondutoj, kiujn mi transprenis
-
-de mia patro. Fizikan perforton mi ˆciukaze jam abomenis; nun mi ˆcesu anka˘
+de mia patro. Fizikan perforton mi ĉiukaze jam abomenis; nun mi ĉesu ankaŭ
 
 u insulti. Mi abomenu
 
-ˆciuspecajn riproˆcojn. Estis malbone, skribi en mia letero al Martina, ke miaj kunhomoj estas supraˆaj, kaj kritiki en mia artikolo homojn, kiuj interesiˆ
-
-gas pri bagateloj. Fakte mi nur enviis ilin,
+ĉiuspecajn riproĉojn. Estis malbone, skribi en mia letero al Martina, ke miaj kunhomoj estas supraĵaj, kaj kritiki en mia artikolo homojn, kiuj interesiĝas pri bagateloj. Fakte mi nur enviis ilin,
 
 kaj tiu kritiko ne estis bona rimedo por akiri ilian simpation. Per afableco oni ofte atingas pli...
 
-Kaj mi denove sentas min iel feliˆca. Mi decidas skribi ege afablan leteron al Martina, sciigante al ˆsi, ke ˆsia letero fakte pripensigis min.
+Kaj mi denove sentas min iel feliĉa. Mi decidas skribi ege afablan leteron al Martina, sciigante al ŝi, ke ŝia letero fakte pripensigis min.
 
-En la venonta nokto mi tamen ne plu sukcesas revi pri enamiˆ
+En la venonta nokto mi tamen ne plu sukcesas revi pri enamiĝo al ŝi.
 
-go al ˆsi.
+Komenciĝas la decembro. La tagoj fariĝis mallongaj; tra mallumo kaj malvarmo mi biciklas
 
-Komenciˆ
-
-gas la decembro. La tagoj fariˆ
-
-gis mallongaj; tra mallumo kaj malvarmo mi biciklas
-
-matene al la lernejo. Mi frostas survoje. En la klasˆcambro trafas min varmo, kiu sufiˆcas por degeligi miajn manojn kaj piedojn, sed lasas mian koron netuˆsita. En iu pa˘
+matene al la lernejo. Mi frostas survoje. En la klasĉambro trafas min varmo, kiu sufiĉas por degeligi miajn manojn kaj piedojn, sed lasas mian koron netuŝita. En iu paŭ
 
 uzo mi, kiel kutime, staras sola,
 
-kiam subite alparolas min Kerstin - knabino, kiu ˆsatas festojn kaj diskotekojn, mi do ne havas aparte 1.
+kiam subite alparolas min Kerstin - knabino, kiu ŝatas festojn kaj diskotekojn, mi do ne havas aparte 1.
 
 
-altan imagon pri ˆsi.
+altan imagon pri ŝi.
 
-“En via artikolo mi komprenis neniun vorton”, ˆsi diras. “Vi estas homo kaj mi estas homo kaj vi do povas alparoli min kaj aliajn homojn...”
+“En via artikolo mi komprenis neniun vorton”, ŝi diras. “Vi estas homo kaj mi estas homo kaj vi do povas alparoli min kaj aliajn homojn...”
 
-“Jes”, mi respondas, kvankam mi ne vere konsentas. Sed mi ne scias, kion diri... Ni silentas, kaj post momento ˆsi pluiras.
+“Jes”, mi respondas, kvankam mi ne vere konsentas. Sed mi ne scias, kion diri... Ni silentas, kaj post momento ŝi pluiras.
 
-En mia kapo estiˆ
-
-gas anekdoto:
+En mia kapo estiĝas anekdoto:
 
 Iras paciento al psikiatro:
 
@@ -2463,77 +1779,49 @@ Iras paciento al psikiatro:
 
 Diras la psikiatro:
 
-“Ne gravas, simple alparolu ilin!” Kaj ekde tiam la paciento estas feliˆca kaj kontenta...
+“Ne gravas, simple alparolu ilin!” Kaj ekde tiam la paciento estas feliĉa kaj kontenta...
 
-Ial tiu pensado devas esti malˆ
-
-gusta. Mi provis klarigi tion en mia artikolo, sed ˆsajnas, ke neniu
+Ial tiu pensado devas esti malĝusta. Mi provis klarigi tion en mia artikolo, sed ŝajnas, ke neniu
 
 komprenis.
 
 
-Ce la komenco de la kristnaskaj ferioj mi memoras, ke mi ja skribis en mia artikolo, ke mi malˆsatas pasigi miajn feriojn sen iu kontakto kun miaj samklasanoj. ˆ
+Ce la komenco de la kristnaskaj ferioj mi memoras, ke mi ja skribis en mia artikolo, ke mi malŝatas pasigi miajn feriojn sen iu kontakto kun miaj samklasanoj. Ĉu ili legis tion? Kial ili ne agis por
 
-Cu ili legis tion? Kial ili ne agis por
+ŝanĝi tion?
 
-ˆsanˆ
-
-gi tion?
-
-Iam Kristnasko estis interesa festo, kie renkontiˆ
-
-gis la tuta parencaro. Kun la tuta familio miaj
+Iam Kristnasko estis interesa festo, kie renkontiĝis la tuta parencaro. Kun la tuta familio miaj
 
 onkloj kaj onklinoj venis al nia urbeto por viziti miajn geavojn - kaj tiujn de la patra flanko, kaj tiujn de la patrina. Kelkaj el ili restis por tuta semajno, kaj inter la multegaj novaj ludoj kaj ludiloj, 1.
 
 
-kiujn ricevis mi, miaj fratoj kaj miaj gekuzoj, ˆciam estis pluraj, per kiuj ni amuziˆ
+kiujn ricevis mi, miaj fratoj kaj miaj gekuzoj, ĉiam estis pluraj, per kiuj ni amuziĝis ĝis la fino
 
-gis ˆ
+de la ferioj. Sed intertempe ĉiuj miaj geavoj mortis, krom unu avo - sed li ne volas havi tiom da
 
-gis la fino
+“tumulto” en sia domo. Miaj gekuzoj pliaĝiĝis kaj havas siajn proprajn interesojn. Kaj panjo ne
 
-de la ferioj. Sed intertempe ˆciuj miaj geavoj mortis, krom unu avo - sed li ne volas havi tiom da
-
-“tumulto” en sia domo. Miaj gekuzoj pliaˆ
-
-giˆ
-
-gis kaj havas siajn proprajn interesojn. Kaj panjo ne
-
-plu ˆsatas donaci ludilojn, sed “praktike utiligeblajn” aˆojn. Mia anticipa ˆ
-
-gojo pri Kristnasko estas
+plu ŝatas donaci ludilojn, sed “praktike utiligeblajn” aĵojn. Mia anticipa ĝojo pri Kristnasko estas
 
 malgranda...
 
-La tagon anta˘
+La tagon antaŭ
 
-u Kristnasko panjo denove donas leteron al mi. “Jen - por vi!”, ˆsi diras. Denove
+u Kristnasko panjo denove donas leteron al mi. “Jen - por vi!”, ŝi diras. Denove
 
-rigardo sur la adreson sufiˆcas por ekscii, kiu sendis ˆ
+rigardo sur la adreson sufiĉas por ekscii, kiu sendis ĝin: Tiuj belaj, grandaj, rondetaj literoj memorigas min pri Veronika. Mi tre ĝojas pri tiu letero, sed - kontraste kun dum ricevo de tiu de Martina
 
-gin: Tiuj belaj, grandaj, rondetaj literoj memorigas min pri Veronika. Mi tre ˆ
+- mi ne sentas min feliĉa pro ĝi. Mi ja ĉiam admiris la maturecon kaj humanecon de Veronika, sed
 
-gojas pri tiu letero, sed - kontraste kun dum ricevo de tiu de Martina
+bedaŭ
 
-- mi ne sentas min feliˆca pro ˆ
-
-gi. Mi ja ˆciam admiris la maturecon kaj humanecon de Veronika, sed
-
-beda˘
-
-urinde ˆsi estas iom alta kaj ne aspektas tute bela la˘
+urinde ŝi estas iom alta kaj ne aspektas tute bela laŭ
 
 u mia gusto. Mi nur malfacile povas imagi
 
-ˆsin kiel amatinon... Sciante, ke tiu letero sendube estas afabla (alikaze ˆsi ja certe ne estus skribinta ˆ
+ŝin kiel amatinon... Sciante, ke tiu letero sendube estas afabla (alikaze ŝi ja certe ne estus skribinta ĝin ĵus antaŭ
 
-gin ˆus anta˘
-
-u Kristnasko!), mi kun agrabla sento malfermas ˆ
-
-gin kaj eklegas:
+u Kristnasko!), mi kun agrabla sento malfermas ĝin kaj eklegas:
 
 Kara Manfred,
 
@@ -2542,117 +1830,81 @@ vane mi klopodis respondi al via artikolo en la lernejana gazeto. Provante tion,
 
 malfacile estas ordigi proprajn pensojn kaj vortigi ilin tiel, ke oni ne estu miskomprenata.
 
-Tio certe estus okazinta, ˆcar min kaptis la tento koncentriˆ
-
-gi tro sur detaloj. Pro tio mi preferis
+Tio certe estus okazinta, ĉar min kaptis la tento koncentriĝi tro sur detaloj. Pro tio mi preferis
 
 rezigni pri tiu plano.
 
-Tamen mi volas simple diri al vi, ke mi legis vian artikolon kaj ke ˆ
-
-gi estis por mi instigo por
+Tamen mi volas simple diri al vi, ke mi legis vian artikolon kaj ke ĝi estis por mi instigo por
 
 pripensado. Iom skuis min la konstato, ke mi fakte nenion sciis pri vi, kvankam ni jam tre longe konas unu la alian.
 
-Mi ne volas fari multajn frazojn, sed preferas nun elkore deziri al vi, ke vi fariˆ
-
-gu kontenta en via
+Mi ne volas fari multajn frazojn, sed preferas nun elkore deziri al vi, ke vi fariĝu kontenta en via
 
 vivo.
 
 
-Gis - kaj ˆ
-
-gojan Kristnaskon
+Gis - kaj ĝojan Kristnaskon
 
 via Veronika
 
-“Ne estas multo, kion ˆsi diras”, mi pensas. Tamen la letero estas ˆ
-
-gojiga; mi rimarkas, ke en tiu
+“Ne estas multo, kion ŝi diras”, mi pensas. Tamen la letero estas ĝojiga; mi rimarkas, ke en tiu
 
 de Martina tute mankas bondeziroj...
 
-Duonan jaron poste mi resumas la reagojn al mia artikolo. Estis entute sep. Tiuj de Johannes, de sinjorino Keller, de Kerstin, la leteroj de Martina kaj Veronika... Beda˘
+Duonan jaron poste mi resumas la reagojn al mia artikolo. Estis entute sep. Tiuj de Johannes, de sinjorino Keller, de Kerstin, la leteroj de Martina kaj Veronika... Bedaŭ
 
 urinde Martina ne respondis
 
-al mia dua letero, sed aldoniˆ
-
-gis du pliaj reagoj: Mia patro a˘
+al mia dua letero, sed aldoniĝis du pliaj reagoj: Mia patro aŭ
 
 udis pri la artikolo pere de sinjorino
 
 1.
 
 
-Keller kaj anka˘
+Keller kaj ankaŭ
 
-u de unu a˘
+u de unu aŭ
 
-u du pliaj personoj. Li ne volis legi ˆ
-
-gin, sed li rakontis, ke ili ˆciuj estas sur
+u du pliaj personoj. Li ne volis legi ĝin, sed li rakontis, ke ili ĉiuj estas sur
 
 lia flanko; li nur devas honti pri tio, ke li havas tiom maldankeman filon.
 
-Kaj aldoniˆ
+Kaj aldoniĝis informo de Ralf, kiu sciigis al mi ion interesan: Sinjoro Lindner, instruisto pri
 
-gis informo de Ralf, kiu sciigis al mi ion interesan: Sinjoro Lindner, instruisto pri
+evangelia religio, traktis en iu naŭ
 
-evangelia religio, traktis en iu na˘
-
-ua klaso mian artikolon dum du horoj. Mi ˆ
-
-gojis; kaj mi tiam
+ua klaso mian artikolon dum du horoj. Mi ĝojis; kaj mi tiam
 
 demandis Ralf pri la reapero de la lernejana gazeto.
 
-“Verˆsajne ˆ
-
-gi tute ne plu aperos”, diris Ralf, “vi ja eble jam eksciis, ke Klaus forlasis la lernejojn...”
+“Verŝajne ĝi tute ne plu aperos”, diris Ralf, “vi ja eble jam eksciis, ke Klaus forlasis la lernejojn...”
 
 Estis do unika provo en mia vivo, esti komprenata. Kaj tiu provo fiaskis...
 
-“Eble mi neniam trovos iun kompreneman homon”, mi pensis, ˆ
+“Eble mi neniam trovos iun kompreneman homon”, mi pensis, ĝis iun someran posttagmezon mi
 
-gis iun someran posttagmezon mi
+konatiĝas kun Erik.
 
-konatiˆ
-
-gas kun Erik.
-
-Ankora˘
+Ankoraŭ
 
 u 16-jara, mi promenas tra la piedira zono de Warburg. Preterpasante la vitrinojn de
 
-kinejo, mi mallonge rigardas la afiˆsojn... ˆ
+kinejo, mi mallonge rigardas la afiŝojn... ĝis alparolas min iu mezaĝa viro:
 
-gis alparolas min iu mezaˆ
-
-ga viro:
-
-“Saluton - ˆ
-
-Cu io interesa?”
+“Saluton - Ĉu io interesa?”
 
 “Mi ne scias”, mi respondas, “mi nur rigardas.”
 
-“Tiu filmo La mevo Jonatan estas tre bela kaj interesa - mi jam vidis ˆ
+“Tiu filmo La mevo Jonatan estas tre bela kaj interesa - mi jam vidis ĝin kaj tamen tre ŝatus
 
-gin kaj tamen tre ˆsatus
-
-rigardi ˆ
-
-gin denove... ˆ
-
-Cu ni eniru?”
+rigardi ĝin denove... Ĉu ni eniru?”
 
 “Ne...”
 
 “Kial ne?”
 
-Mi silentas. “Vi ˆsajnas esti tre trankvila homo”, li da˘
+Mi silentas. “Vi ŝajnas esti tre trankvila homo”, li daŭ
 
 urigas la konversacion, “tiom silentema...
 
@@ -2668,11 +1920,9 @@ kial?”
 “Mi estas Manfred.”
 
 
-Cu vi loˆ
+Cu vi loĝas ĉi tie en Warburg?”
 
-gas ˆci tie en Warburg?”
-
-“Ne, en Ossendorf, la najbara urbo. Sed ˆci tie mi iras al la lernejo.”
+“Ne, en Ossendorf, la najbara urbo. Sed ĉi tie mi iras al la lernejo.”
 
 
 Cu al la gimnazio?”
@@ -2681,65 +1931,55 @@ Cu al la gimnazio?”
 
 “Ne diru “sinjoro”, diru “Erik” ”, li petas min kaj ridetas.
 
-Mi estas surprizita pro tio, ke li petis min alparoli lin per lia anta˘
+Mi estas surprizita pro tio, ke li petis min alparoli lin per lia antaŭ
 
 unomo, kvankam li estas jam
 
-ˆcirka˘
+ĉirkaŭ
 
-u 50-jara, bone vestita, kaj liaj mallongaj, orde kombitaj haroj jam griziˆ
-
-gis. Sed rapide li akiras
+u 50-jara, bone vestita, kaj liaj mallongaj, orde kombitaj haroj jam griziĝis. Sed rapide li akiras
 
 mian konfidon...
 
-“Mi estas aˆcetisto ˆce granda firmao”, li respondas al mia demando.
+“Mi estas aĉetisto ĉe granda firmao”, li respondas al mia demando.
 
-Ni ankora˘
+Ni ankoraŭ
 
-u staras anta˘
+u staras antaŭ
 
 u la kinejo, kiam li fine demandas min:
 
 
-Cu ni eniru - mi pagos!” Mi konsentas kaj kuniras. ˆ
+Cu ni eniru - mi pagos!” Mi konsentas kaj kuniras. Ĉe la kineja kaso li montras al mi sian
 
-Ce la kineja kaso li montras al mi sian
-
-monujon kun aro da centmarkaj biletoj, kaj pagas per unu el ili. Post eniro de la kineja salono li petas min sidiˆ
-
-gi apud li en la lasta vico.
+monujon kun aro da centmarkaj biletoj, kaj pagas per unu el ili. Post eniro de la kineja salono li petas min sidiĝi apud li en la lasta vico.
 
 “De tie oni vidas plej bone”, li diras.
 
 1.
 
 
-La kineja salono tiuposttagmeze estas preska˘
+La kineja salono tiuposttagmeze estas preskaŭ
 
 u malplena kaj restas tia, kiam mallonge poste la
 
-filmo komenciˆ
-
-gas. Ni, la fremda, sed evidente tre komprenema viro kaj mi, do povas senˆ
-
-gene da˘
+filmo komenciĝas. Ni, la fremda, sed evidente tre komprenema viro kaj mi, do povas senĝene daŭ
 
 urigi
 
 nian interparolon.
 
-Li demandas min pri miaj plej ˆsatataj lernejaj fakoj, miaj hobioj, miaj rilatoj al miaj gepatroj, miaj problemoj - kaj anka˘
+Li demandas min pri miaj plej ŝatataj lernejaj fakoj, miaj hobioj, miaj rilatoj al miaj gepatroj, miaj problemoj - kaj ankaŭ
 
 u pri mia financa situacio.
 
-“Mi ne multon ricevas”, mi respondas, “sed anka˘
+“Mi ne multon ricevas”, mi respondas, “sed ankaŭ
 
 u ne bezonas multon...”
 
 “Mi havas multege da mono, mia firmao donas al mi tro”, li diras, evidente ne por fanfaroni, sed sentigante al mi, ke li trovas tion maljusta.
 
-Poste li direktas al mi demandon, kiu ˆsajnas esti grava por li:
+Poste li direktas al mi demandon, kiu ŝajnas esti grava por li:
 
 
 Cu ni eble havas komunajn interesojn?”
@@ -2749,247 +1989,181 @@ Cu ni eble havas komunajn interesojn?”
 Li ridetas, kaj mi komprenas: “Pardonu - Erik!”
 
 
-Sajnas, ke ni ankora˘
+Sajnas, ke ni ankoraŭ
 
 u ne tute komprenis unu la alian”, li fine respondas al mia demando.
 
-Dum momento ni silentas. Mi tamen ne povas ˆ
-
-gui la filmon, ˆcar miaj pensoj okupiˆ
-
-gas nur pri li.
+Dum momento ni silentas. Mi tamen ne povas ĝui la filmon, ĉar miaj pensoj okupiĝas nur pri li.
 
 Subite mi sentas lian manon sur mia femuro. Mi ekkomprenas... Nu, neniam iu plenkreskulo
 
-parolis kun mi pri seksaj aferoj, sed feliˆce mi legis en mia biologia lernolibro la interesegajn ˆcapitrojn, kiujn mia instruistino preterlasis en la lecionoj, tiom funde, ke mi scias: Li estas samseksama. Kaj mi eˆc konas la fakan terminon: homoseksuala.
+parolis kun mi pri seksaj aferoj, sed feliĉe mi legis en mia biologia lernolibro la interesegajn ĉapitrojn, kiujn mia instruistino preterlasis en la lecionoj, tiom funde, ke mi scias: Li estas samseksama. Kaj mi eĉ konas la fakan terminon: homoseksuala.
 
 1.
 
 
-Iam, kiam mi havis ses a˘
+Iam, kiam mi havis ses aŭ
 
 u sep jarojn, mia patrino avertis min pri tiel nomataj “karaj onkloj”,
 
-kiuj surstrate alparolas infanojn promesante al ili bombonojn a˘
+kiuj surstrate alparolas infanojn promesante al ili bombonojn aŭ
 
-u pecon da ˆcokolado.
+u pecon da ĉokolado.
 
-“Ne eniru en iliajn a˘
+“Ne eniru en iliajn aŭ
 
-utojn, nepre ne!”, diris panjo. Sed ˆsi ne klarigis al mi kial. ˆ
+utojn, nepre ne!”, diris panjo. Sed ŝi ne klarigis al mi kial. Ĉu eble tiuj
 
-Cu eble tiuj
+“karaj onkloj” estas homoj kiel Erik, kaj ĉu nun mi, 16-jara, fariĝis viktimo de unu el ili? Mi
 
-“karaj onkloj” estas homoj kiel Erik, kaj ˆcu nun mi, 16-jara, fariˆ
+ĉagrene rigardas la vizaĝon de Erik, postulante de li klarigon, konfeson...
 
-gis viktimo de unu el ili? Mi
-
-ˆcagrene rigardas la vizaˆ
-
-gon de Erik, postulante de li klarigon, konfeson...
-
-“Jes, mi estas bia”, diras Erik. Mi estas kaj-kaj, mi havas edzinon kaj tri filinojn. Sed nun mi enamiˆ
-
-gis al vi.”
+“Jes, mi estas bia”, diras Erik. Mi estas kaj-kaj, mi havas edzinon kaj tri filinojn. Sed nun mi enamiĝis al vi.”
 
 Mi silentas.
 
 
-Cu ˆ
-
-gis nun neniam iu viro enamiˆ
-
-gis al vi?”, li demandas, ˆsajnigante miron.
+Cu ĝis nun neniam iu viro enamiĝis al vi?”, li demandas, ŝajnigante miron.
 
 “Neniam.”
 
-“Ankora˘
+“Ankoraŭ
 
-u ofte okazos, ke viro enamiˆ
-
-gos al vi.”
+u ofte okazos, ke viro enamiĝos al vi.”
 
 
 Cu vi nun komprenas, kial mi parolis pri komunaj interesoj?”
 
 “Jes.”
 
-“Kaj - ˆ
-
-Cu ni do havas?”
+“Kaj - Ĉu ni do havas?”
 
 “Ne, ni ne havas. Mi estas normala...”
 
-“Espereble li nun forprenas sian manon de mia femuro”, mi pensas. Sed ne - li da˘
+“Espereble li nun forprenas sian manon de mia femuro”, mi pensas. Sed ne - li daŭ
 
 urigas:
 
 “Tio ne gravas... mi ofte veturas al Parizo, kaj tie mi konas kelkajn simpatiajn knabinojn, kiuj 1.
 
 
-tre ˆsatus fari kun vi ion...” Li sin klinas al mi kaj parolas preska˘
+tre ŝatus fari kun vi ion...” Li sin klinas al mi kaj parolas preskaŭ
 
 u flustrante, kaj mi sentas, ke nun
 
-ni parolas pri io sekreta, konfidenca... “ ˆ
-
-Cu vi jam iam faris tion kun knabino?”
+ni parolas pri io sekreta, konfidenca... “ Ĉu vi jam iam faris tion kun knabino?”
 
 “Ne...”
 
-“Sed ˆcu vi ˆsatus fari...?”
+“Sed ĉu vi ŝatus fari...?”
 
 Ni iomete ridetas, sed kompreneble mi trovas lian oferton iom stranga...
 
-“Mi multe vojaˆ
-
-gas pro profesiaj kialoj”, li da˘
+“Mi multe vojaĝas pro profesiaj kialoj”, li daŭ
 
 urigas. “Vi povas kunveturi kun mi al Munkeno, al
 
-Vieno, al Londono a˘
+Vieno, al Londono aŭ
 
-u... al Parizo. ˆ
-
-Cu ne ekzistas urbo, kiun vi jam delonge ˆsatus viziti?”
+u... al Parizo. Ĉu ne ekzistas urbo, kiun vi jam delonge ŝatus viziti?”
 
 “Ne.”
 
-“Tamen, jen bona okazo. Vi eˆc ne bezonas monon, male, mi povas doni iom al vi, vi ja scias, mi havas tro...”
+“Tamen, jen bona okazo. Vi eĉ ne bezonas monon, male, mi povas doni iom al vi, vi ja scias, mi havas tro...”
 
-“Mi ne povas simple foriri de miaj gepatroj - kaj anka˘
+“Mi ne povas simple foriri de miaj gepatroj - kaj ankaŭ
 
 u ne volas.”
 
-“Tamen, mi pensas, mi povus poste, ˆce nia adia˘
+“Tamen, mi pensas, mi povus poste, ĉe nia adiaŭ
 
 uo, doni al vi iom, iun bileton centmarkan... vi
 
-certe povas utiligi ˆ
-
-gin, ˆcu ne?”
+certe povas utiligi ĝin, ĉu ne?”
 
 “Mi ne scias...”
 
-Dume li karesas mian femuron, ˆ
+Dume li karesas mian femuron, ĝue ŝovante sian manon de ties supra parto ĝis la genuo kaj reen.
 
-gue ˆsovante sian manon de ties supra parto ˆ
-
-gis la genuo kaj reen.
-
-“Mi ne ˆsatas akcepti monon de fremdulo”, mi pensas.
+“Mi ne ŝatas akcepti monon de fremdulo”, mi pensas.
 
 “Tamen, se oni tiamaniere povas gajni iom da mono - ne, estas malbela penso...”
 
-Dum la procesoj en mia cerbo ankora˘
+Dum la procesoj en mia cerbo ankoraŭ
 
-u ne ka˘
+u ne kaŭ
 
 uzis klaran decidon kaj reagon, li metas sian manon
 
 1.
 
 
-inter miajn gambojn. Mi moviˆ
+inter miajn gambojn. Mi moviĝas for de li ĝis la dekstra parto de mia seĝo kaj metas mian maldekstran gambon sur la dekstran.
 
-gas for de li ˆ
-
-gis la dekstra parto de mia seˆ
-
-go kaj metas mian maldekstran gambon sur la dekstran.
-
-“Ne, lasu min, mi petas vin, kunludu!”, diras Erik, sed mi jam sentas iom da na˘
+“Ne, lasu min, mi petas vin, kunludu!”, diras Erik, sed mi jam sentas iom da naŭ
 
 uzo kaj denove
 
-rigardas lin ˆcagrene.
+rigardas lin ĉagrene.
 
-“Mi devas iri al la necesejo”, diras Erik, kaj foriras. Mi sentas min malˆsarˆ
-
-gigita, ˆcar mi tiamaniere
+“Mi devas iri al la necesejo”, diras Erik, kaj foriras. Mi sentas min malŝarĝigita, ĉar mi tiamaniere
 
 ja gajnis iom da tempo por pripensado.
 
-Mi ankora˘
+Mi ankoraŭ
 
 u ne rigardas la filmon, sed pensas pri Erik kaj atendas lian revenon. Mi atendas 5, 10,
 
-15, 20 minutojn - sed vane. Fine mi komprenas: Verˆsajne li timis, ke mi memorigus lin pri la cent markoj... Mi sentas min trompita, kvankam mi verˆsajne eˆc ne estus akceptinta tiun monon.
+15, 20 minutojn - sed vane. Fine mi komprenas: Verŝajne li timis, ke mi memorigus lin pri la cent markoj... Mi sentas min trompita, kvankam mi verŝajne eĉ ne estus akceptinta tiun monon.
 
-Kvankam la filmo ankora˘
+Kvankam la filmo ankoraŭ
 
-u ne finiˆ
+u ne finiĝis, mi decidas forlasi la kinejon. Spirante la freŝan aeron
 
-gis, mi decidas forlasi la kinejon. Spirante la freˆsan aeron
+kaj perceptante la varmajn somerajn sunradiojn surstrate, mi sentas min iom pli sperta, iom pli plenkreska. En mia kapo restas la komplimento “Ankoraŭ
 
-kaj perceptante la varmajn somerajn sunradiojn surstrate, mi sentas min iom pli sperta, iom pli plenkreska. En mia kapo restas la komplimento “Ankora˘
+u ofte viro enamiĝos al vi”, sed mi ne scias,
 
-u ofte viro enamiˆ
+ĉu mi ĝoju aŭ
 
-gos al vi”, sed mi ne scias,
-
-ˆcu mi ˆ
-
-goju a˘
-
-u malˆ
-
-goju pri ˆ
-
-gi...
+u malĝoju pri ĝi...
 
 
-Cio do restas kiel anta˘
+Cio do restas kiel antaŭ
 
-ue. Ankora˘
+ue. Ankoraŭ
 
 u du jarojn, kaj mi estos abituriento kaj povos ekstudi; mi ne
 
-plu loˆ
-
-gos ˆce miaj gepatroj...
+plu loĝos ĉe miaj gepatroj...
 
 2.
 
-Mi ekstudas. Nova parto de mia vivo komenciˆ
+Mi ekstudas. Nova parto de mia vivo komenciĝis. Mi elektis matematikon. Nek filozofion, nek
 
-gis. Mi elektis matematikon. Nek filozofion, nek
+psikologion, nek sociologion. Kun la celo fariĝi ne instruisto, sed diplomita matematikisto. Por havi
 
-psikologion, nek sociologion. Kun la celo fariˆ
+plej bonan ŝancon trovi laborlokon, verŝajne ie en la ekonomio. Sed aperis duboj: Ĉu tio signifas,
 
-gi ne instruisto, sed diplomita matematikisto. Por havi
+ke mi fariĝos nur radeto en la mekanismo de la ekonomio? Mia interna vigleco, mia ribelemo, mia
 
-plej bonan ˆsancon trovi laborlokon, verˆsajne ie en la ekonomio. Sed aperis duboj: ˆ
+serĉado pri senco, pri amo - Ĉu ĉio ĉi ne plu disvolviĝos, sed pereos? Mi elektis iom foran urbon:
 
-Cu tio signifas,
+Stuttgart. Sola mi staras en la nova ĉirkaŭ
 
-ke mi fariˆ
+uaĵo. Antaŭ
 
-gos nur radeto en la mekanismo de la ekonomio? Mia interna vigleco, mia ribelemo, mia
+ue mi ĉiam neis, kiam iu diris, ke matematikistoj
 
-serˆcado pri senco, pri amo - ˆ
+estas silentemaj kaj malvarmkoraj. Ĉar mi ne volis, ke oni atribuu tiujn ecojn al mi. Sed nun mi
 
-Cu ˆcio ˆci ne plu disvolviˆ
-
-gos, sed pereos? Mi elektis iom foran urbon:
-
-Stuttgart. Sola mi staras en la nova ˆcirka˘
-
-uaˆo. Anta˘
-
-ue mi ˆciam neis, kiam iu diris, ke matematikistoj
-
-estas silentemaj kaj malvarmkoraj. ˆ
-
-Car mi ne volis, ke oni atribuu tiujn ecojn al mi. Sed nun mi
-
-mem estas inter studentoj pri matematiko. Kune kun 300 aliaj homoj mi sidas en granda a˘
+mem estas inter studentoj pri matematiko. Kune kun 300 aliaj homoj mi sidas en granda aŭ
 
 uditorio,
 
-a˘
+aŭ
 
-udante lekcion pri algebro. Preska˘
+udante lekcion pri algebro. Preskaŭ
 
 u nur knaboj.
 
@@ -3003,31 +2177,21 @@ Cu vi jam faris la hejmtaskojn?”
 
 “Jes”, li respondas, “ili estas facilaj!” Kaj ni silentas. Mi ne scias, kion diri plu, sed pensas pri lia respondo:
 
-”Verˆsajne vi nun esperas, ke mi trovas la taskojn malfacilaj kaj konkludas, ke vi estas inteligenta homo, ˆcar por vi ili ja estas facilaj. Sed mi ne demandis vin por ekscii, kiom inteligenta vi estas, sed por eble kunlabori kun vi. Vi ja a˘
+”Verŝajne vi nun esperas, ke mi trovas la taskojn malfacilaj kaj konkludas, ke vi estas inteligenta homo, ĉar por vi ili ja estas facilaj. Sed mi ne demandis vin por ekscii, kiom inteligenta vi estas, sed por eble kunlabori kun vi. Vi ja aŭ
 
 udis, ke nia profesoro rekomendis al ni solvi tiujn taskojn
 
-kune. Krome mi malˆsatas tiun anonimecon, serˆcas amikojn en mia nova ˆcirka˘
+kune. Krome mi malŝatas tiun anonimecon, serĉas amikojn en mia nova ĉirkaŭ
 
-uaˆo...” Mi plusilentas,
+uaĵo...” Mi plusilentas,
 
-malˆ
+malĝoja pri la ĵus fiaskinta provo konatiĝi kun iu.
 
-goja pri la ˆus fiaskinta provo konatiˆ
-
-gi kun iu.
-
-Iun dimanˆcan vesperon mi iras al la katolika studenta komunumo por partopreni kune kun ˆcirka˘
+Iun dimanĉan vesperon mi iras al la katolika studenta komunumo por partopreni kune kun ĉirkaŭ
 
 u
 
-50 pliaj studentoj diservon kaj la postan komunan vespermanˆ
-
-gon. Dum tiu vespermanˆ
-
-go mi kuraˆ
-
-gas
+50 pliaj studentoj diservon kaj la postan komunan vespermanĝon. Dum tiu vespermanĝo mi kuraĝas
 
 alparoli studenton sidantan apud mi:
 
@@ -3035,21 +2199,13 @@ alparoli studenton sidantan apud mi:
 
 ”De kie vi venas?”
 
-“Kiel vi nomiˆ
+“Kiel vi nomiĝas?” kaj fino. Mi rimarkas, ke ankoraŭ
 
-gas?” kaj fino. Mi rimarkas, ke ankora˘
+u mankas al mi la kapablo daŭ
 
-u mankas al mi la kapablo da˘
+urigi interparolojn tiel, ke la konversacio fariĝu interesa. Poste mi plusidas kaj plumanĝas, sentante min kiel
 
-urigi interparolojn tiel, ke la konversacio fariˆ
-
-gu interesa. Poste mi plusidas kaj plumanˆ
-
-gas, sentante min kiel
-
-en la studenta manˆ
-
-gejo, kie mi ˆciam demandas min, ˆcu eblas kaj konvenas alparoli iun...
+en la studenta manĝejo, kie mi ĉiam demandas min, ĉu eblas kaj konvenas alparoli iun...
 
 Hejme mi komencas skribi leteron al Veronika:
 
@@ -3058,48 +2214,38 @@ Kara Veronika,
 2.
 
 
-se mi skribus al vi, ke ˆci tie en mia nova ˆcirka˘
+se mi skribus al vi, ke ĉi tie en mia nova ĉirkaŭ
 
-uaˆo ˆcio ege plaˆcas al mi, vi verˆsajne kredus tion.
+uaĵo ĉio ege plaĉas al mi, vi verŝajne kredus tion.
 
-Mi eˆc sentas iun devigon skribi tion al vi, ˆcar mi scias, ke vi ˆ
+Mi eĉ sentas iun devigon skribi tion al vi, ĉar mi scias, ke vi ĝojus eksciante, ke mi fartas bone...
 
-gojus eksciante, ke mi fartas bone...
+Sed mi forstrekas tiujn frazojn, decidas ne skribi al ŝi. Mi memoras, ke iam iu diris al mi, ke la studentaj jaroj estas la plej belaj jaroj de la vivo. Iu, kiu mem ne studis...
 
-Sed mi forstrekas tiujn frazojn, decidas ne skribi al ˆsi. Mi memoras, ke iam iu diris al mi, ke la studentaj jaroj estas la plej belaj jaroj de la vivo. Iu, kiu mem ne studis...
+Malgaje mi enlitiĝas, prenas en miajn manojn la blankan ursidon, la pluŝbeston...
 
-Malgaje mi enlitiˆ
-
-gas, prenas en miajn manojn la blankan ursidon, la pluˆsbeston...
-
-La venontan tagon mi decidas telefoni al la psikologia konsultejo de mia universitato. Jam delonge mi volis ekscii, ˆcu miaj malfacilaˆoj kontaktiˆ
-
-gi kun aliaj homoj estas nur “normala” problemo, a˘
+La venontan tagon mi decidas telefoni al la psikologia konsultejo de mia universitato. Jam delonge mi volis ekscii, ĉu miaj malfacilaĵoj kontaktiĝi kun aliaj homoj estas nur “normala” problemo, aŭ
 
 u
 
-ˆcu mi eble estas psike malsana. Mi iras al telefonbudo por fiksi daton por konsulta interparolo...
+ĉu mi eble estas psike malsana. Mi iras al telefonbudo por fiksi daton por konsulta interparolo...
 
-kaj decidas prokrasti la planon ˆ
-
-gis morga˘
+kaj decidas prokrasti la planon ĝis morgaŭ
 
 u, por unue formuli kelkajn frazojn pri la kialo de mia
 
 telefonalvoko.
 
-Kaj fakte, la tagon poste mi - bone preparita - kuraˆ
+Kaj fakte, la tagon poste mi - bone preparita - kuraĝas telefoni.
 
-gas telefoni.
+“Psikologia konsultejo de la Universitato Stuttgart”, sin anoncas virina voĉo.
 
-“Psikologia konsultejo de la Universitato Stuttgart”, sin anoncas virina voˆco.
+“Mi ŝatus havi daton por konsulta interparolo”, mi diras.
 
-“Mi ˆsatus havi daton por konsulta interparolo”, mi diras.
-
-Post iom da silentado la virina voˆco demandas:
+Post iom da silentado la virina voĉo demandas:
 
 
-Cu konvenas al vi la postvenonta ˆaudo, je la 14a?”
+Cu konvenas al vi la postvenonta ĵaudo, je la 14a?”
 
 “Jes, konsentite.”
 
@@ -3110,38 +2256,28 @@ Cu konvenas al vi la postvenonta ˆaudo, je la 14a?”
 
 “Manfred Brinkmann.”
 
-“Do, bone. ˆ
-
-Gis revido venontsemajne ˆa˘
+“Do, bone. Ĝis revido venontsemajne ĵaŭ
 
 ude!”
 
 
 Gis revido!”
 
-Iom senˆsarˆ
-
-gita mi sentas min pro tio, ke ˆsi tute ne demandis min pri la precizaj problemoj, pro
+Iom senŝarĝita mi sentas min pro tio, ke ŝi tute ne demandis min pri la precizaj problemoj, pro
 
 kiuj mi petis tian interparolon. Mi do vane notis miajn frazojn.
 
-La koncernan ˆaudon mi alvenas ˆce la konsultejo akurate je la 14a horo.
+La koncernan ĵaudon mi alvenas ĉe la konsultejo akurate je la 14a horo.
 
-“Estas ˆce sinjorino Gerke, en ˆcambro 103, en la unua etaˆ
+“Estas ĉe sinjorino Gerke, en ĉambro 103, en la unua etaĝo”, diras al mi la virino en la akceptejo.
 
-go”, diras al mi la virino en la akceptejo.
+Mi rapide trovas la ĝustan pordon. “Dipl. psik. Johanna Gerke”, mi legas apud ĝi.
 
-Mi rapide trovas la ˆ
-
-gustan pordon. “Dipl. psik. Johanna Gerke”, mi legas apud ˆ
-
-gi.
-
-“Feliˆce ˆci tie mi ne devas timi esti nervoza”, mi pensas. Mi frapas...
+“Feliĉe ĉi tie mi ne devas timi esti nervoza”, mi pensas. Mi frapas...
 
 “Jes, eniru!”
 
-“Bonan tagon”, mi diras post eniro, vidante ˆcirka˘
+“Bonan tagon”, mi diras post eniro, vidante ĉirkaŭ
 
 u 40-jaran virinon.
 
@@ -3149,149 +2285,113 @@ u 40-jaran virinon.
 
 “Mi estas Manfred Brinkmann. Mi havas interparolon je la 14a.”
 
-“Jes. Sidiˆ
+“Jes. Sidiĝu!”, ŝi diras, kaj montras al brakseĝo. Ŝi mem sidiĝas tri metrojn antaŭ
 
-gu!”, ˆsi diras, kaj montras al brakseˆ
+u ĝi.
 
-go. ˆ
+Regas silento. Sinjorino Gerke rigardas min, kvazaŭ
 
-Si mem sidiˆ
-
-gas tri metrojn anta˘
-
-u ˆ
-
-gi.
-
-Regas silento. Sinjorino Gerke rigardas min, kvaza˘
-
-u ˆsi atendus ion de mi. Post unu a˘
+u ŝi atendus ion de mi. Post unu aŭ
 
 u du minutoj,
 
-kiuj ˆsajnas al mi longegaj, mi komencas:
+kiuj ŝajnas al mi longegaj, mi komencas:
 
-“Mi venis, ˆcar mi havas problemojn kontakti aliajn homojn. Mi estas nova ˆci tie en Stuttgart; mi 2.
+“Mi venis, ĉar mi havas problemojn kontakti aliajn homojn. Mi estas nova ĉi tie en Stuttgart; mi 2.
 
 
-ˆus komencis studi...”
+Ĵus komencis studi...”
 
-Vidante, ke ˆsi ne emas interrompi min, mi da˘
+Vidante, ke ŝi ne emas interrompi min, mi daŭ
 
-urigas: “Min ˆ
-
-genas, ke mi sidas sola dum la prelegoj kaj en la studenta manˆ
-
-gejo. Mi timas alparoli aliajn homojn kaj havas malfacilaˆojn da˘
+urigas: “Min ĝenas, ke mi sidas sola dum la prelegoj kaj en la studenta manĝejo. Mi timas alparoli aliajn homojn kaj havas malfacilaĵojn daŭ
 
 urigi
 
-interparolojn tiel, ke ili fariˆ
+interparolojn tiel, ke ili fariĝas interesaj.”
 
-gas interesaj.”
+Ni denove silentas. Mi ne ŝatas fari monologojn. Almenaŭ
 
-Ni denove silentas. Mi ne ˆsatas fari monologojn. Almena˘
+u iun konfirman “jes” ŝi povus eldiri.
 
-u iun konfirman “jes” ˆsi povus eldiri.
-
-Mi plusilentas, atendante, ke finfine ˆsi eldiru ion.
+Mi plusilentas, atendante, ke finfine ŝi eldiru ion.
 
 Kaj fakte:
 
-“Mi ankora˘
+“Mi ankoraŭ
 
-u tute ne konas vin. Vi povas ekzemple rakonti, kion vi studas, kiel vi loˆ
-
-gas, ˆcu vi
+u tute ne konas vin. Vi povas ekzemple rakonti, kion vi studas, kiel vi loĝas, ĉu vi
 
 havas gefratojn...”
 
-“Mi studas matematikon, loˆ
+“Mi studas matematikon, loĝas sola, private. Kaj mi havas tri fratojn. Unu estas pli aĝa ol mi kaj
 
-gas sola, private. Kaj mi havas tri fratojn. Unu estas pli aˆ
+studas kemion; la aliaj du ankoraŭ
 
-ga ol mi kaj
+u loĝas ĉe miaj gepatroj en la proksimeco de Warburg en Orienta
 
-studas kemion; la aliaj du ankora˘
-
-u loˆ
-
-gas ˆce miaj gepatroj en la proksimeco de Warburg en Orienta
-
-Vestfalio. Miaj rilatoj al miaj gepatroj ne estas tiom bonaj. Mankas vera konfido. Mi ja iel ˆsatas mian patrinon, sed mian patron malpli. Mi estis batita...”
+Vestfalio. Miaj rilatoj al miaj gepatroj ne estas tiom bonaj. Mankas vera konfido. Mi ja iel ŝatas mian patrinon, sed mian patron malpli. Mi estis batita...”
 
 Denove regas silento.
 
-“Ne estus bone, se mi nur farus demandojn. Vi devas mem pripensi, kion diri. ˆ
-
-Guste tion vi ja
+“Ne estus bone, se mi nur farus demandojn. Vi devas mem pripensi, kion diri. Ĝuste tion vi ja
 
 volas lerni.”
 
-Mi do pripensas kaj da˘
+Mi do pripensas kaj daŭ
 
 urigas:
 
-“Kaj nun mi preska˘
+“Kaj nun mi preskaŭ
 
-u disiˆ
-
-gis de miaj gepatroj. Mi vizitas ilin eble unufoje monate por semajnfino;
+u disiĝis de miaj gepatroj. Mi vizitas ilin eble unufoje monate por semajnfino;
 
 2.
 
 
-en la ferioj verˆsajne pli ofte. Sed beda˘
+en la ferioj verŝajne pli ofte. Sed bedaŭ
 
 urinde mi ne bone sukcesis trovi geamikojn en mia nova
 
-ˆcirka˘
+ĉirkaŭ
 
-uaˆo. Nek en la universitato, nek en la katolika studenta komunumo, al kiu mi iris.”
+uaĵo. Nek en la universitato, nek en la katolika studenta komunumo, al kiu mi iris.”
 
-Subite ˆsi ekparolas:
+Subite ŝi ekparolas:
 
 “Vi do estas la dua infano en la familio?”
 
 “Jes.”
 
-“Pripensu: Se la unua infano en familio estas knabo, la patrino deziras, ke la dua fariˆ
-
-gu... knabino.
+“Pripensu: Se la unua infano en familio estas knabo, la patrino deziras, ke la dua fariĝu... knabino.
 
 
-Si do traktis vin kvaza˘
+Si do traktis vin kvazaŭ
 
-u knabinon, deprenante de vi ˆciujn decidojn kaj iniciatojn.”
+u knabinon, deprenante de vi ĉiujn decidojn kaj iniciatojn.”
 
-Mi surpriziˆ
+Mi surpriziĝas. Pri tio mi ankoraŭ
 
-gas. Pri tio mi ankora˘
+u tute ne pensis. Jes, fakte panjo ŝatis min ĉiam iomete pli ol
 
-u tute ne pensis. Jes, fakte panjo ˆsatis min ˆciam iomete pli ol
+miajn fratojn; paĉjo eĉ lasis ŝin elekti mian nomon...
 
-miajn fratojn; paˆcjo eˆc lasis ˆsin elekti mian nomon...
+Kvankam nun, almenaŭ
 
-Kvankam nun, almena˘
+u el vidpunkto de sinjorino Gerke, ĉio estas klara, nia konsulta interparolo
 
-u el vidpunkto de sinjorino Gerke, ˆcio estas klara, nia konsulta interparolo
+ankoraŭ
 
-ankora˘
+u ne finiĝas. Male, sinjorino Gerke komencas novan temon:
 
-u ne finiˆ
+“Verŝajne mankas al vi amikino.”
 
-gas. Male, sinjorino Gerke komencas novan temon:
+“Jes”, mi diras, kaj pensas: Kiom sagaca! Sed la plej multaj homoj eĉ tion ne rimarkas. Neniu serioze interesiĝas pri tio, ĉu mi vere estas feliĉa...
 
-“Verˆsajne mankas al vi amikino.”
-
-“Jes”, mi diras, kaj pensas: Kiom sagaca! Sed la plej multaj homoj eˆc tion ne rimarkas. Neniu serioze interesiˆ
-
-gas pri tio, ˆcu mi vere estas feliˆca...
-
-Kaj subite ˆsi komencas vigle demandi min:
+Kaj subite ŝi komencas vigle demandi min:
 
 
-Cu vi ˆsatas vidi pornografiajn filmojn?”
+Cu vi ŝatas vidi pornografiajn filmojn?”
 
 “Ne, ne tre...”
 
@@ -3301,9 +2401,9 @@ Cu vi masturbas?”
 2.
 
 
-“Hm”, mi diras, kaj pripensas, ˆcu nur simpla ekscitado per la mano, kion mi fakte ne vere praktikas, estas masturbado, a˘
+“Hm”, mi diras, kaj pripensas, ĉu nur simpla ekscitado per la mano, kion mi fakte ne vere praktikas, estas masturbado, aŭ
 
-u ˆcu eble anka˘
+u ĉu eble ankaŭ
 
 u iuj pli belaj kutimoj...
 
@@ -3311,337 +2411,235 @@ u iuj pli belaj kutimoj...
 
 Mi silentas, pripensante, kiel mi komencu mian respondon...
 
-“Iel tio ja devas eliˆ
+“Iel tio ja devas eliĝi”, ŝi daŭ
 
-gi”, ˆsi da˘
-
-urigas kuraˆ
-
-gige, kaj demandas:
+urigas kuraĝige, kaj demandas:
 
 “Pri kio vi pensas, dum vi masturbas?”
 
-Mi denove hezitas, sed fine kuraˆ
-
-gas eldiri ion, kio verˆsajne plaˆcas al ˆsi:
+Mi denove hezitas, sed fine kuraĝas eldiri ion, kio verŝajne plaĉas al ŝi:
 
 “Pri knabinoj.”
 
-“Aha”, ˆsi diras, kaj ˆsajnas esti iom pli kontenta ol anta˘
+“Aha”, ŝi diras, kaj ŝajnas esti iom pli kontenta ol antaŭ
 
 ue.
 
 “Sed estas malfacile por vi paroli pri tio. Kiel oni sekse klerigis vin?”
 
-“Mi legis ˆcapitron en mia biologia lernolibro.”
+“Mi legis ĉapitron en mia biologia lernolibro.”
 
 “Aha.”
 
-Denove ni silentas. Fine ˆsi diras:
+Denove ni silentas. Fine ŝi diras:
 
-“Venis tempo por konkludi. Do, ˆcu vi deziras terapion?”
+“Venis tempo por konkludi. Do, ĉu vi deziras terapion?”
 
-“Mi ne scias. Mi ja ne povas prijuˆ
-
-gi tion.”
+“Mi ne scias. Mi ja ne povas prijuĝi tion.”
 
 “Sed estas via decido...”
 
-“Tamen, mi venis ˆci tien por ekscii de vi, ˆcu terapio estus oportuna. Kion do vi pensas pri tio?”
+“Tamen, mi venis ĉi tien por ekscii de vi, ĉu terapio estus oportuna. Kion do vi pensas pri tio?”
 
-“Nu... mi pensas, ke vi ankora˘
+“Nu... mi pensas, ke vi ankoraŭ
 
-u ne sufiˆce klare scias, kion vi fakte volas. Pro tio terapio ne estas
+u ne sufiĉe klare scias, kion vi fakte volas. Pro tio terapio ne estas
 
 2.
 
 
 konsilinda. Krome mi pensas, ke pro via memstareco kaj pensmaniero vi povus sukcesi venki viajn problemojn mem.”
 
-Tiuj vortoj ˆ
+Tiuj vortoj ĝojigas min. Atente mi aŭ
 
-gojigas min. Atente mi a˘
+uskultas kelkajn konsilojn de ŝi:
 
-uskultas kelkajn konsilojn de ˆsi:
+“Vi devas unue alkutimiĝi al via nova ĉirkaŭ
 
-“Vi devas unue alkutimiˆ
+uaĵo. Iru plu al la studenta komunumo, partoprenu en
 
-gi al via nova ˆcirka˘
-
-uaˆo. Iru plu al la studenta komunumo, partoprenu en
-
-laborgrupoj tie. Kaj provu trovi kontaktojn en la universitato. Kaj, se vi eble post kelkaj monatoj klare scios, kion vi volas, a˘
+laborgrupoj tie. Kaj provu trovi kontaktojn en la universitato. Kaj, se vi eble post kelkaj monatoj klare scios, kion vi volas, aŭ
 
 u havos denove iujn problemojn, vi telefonos al ni. Diru, ke vi volas havi
 
 interparolon kun sinjorino Gerke.”
 
-“Bone”, mi diras, kaj ni adia˘
+“Bone”, mi diras, kaj ni adiaŭ
 
 uas.
 
-Kvankam ˆsi donis al mi la impreson, ke mi mem rajtas decidi pri ˆcio, mi sentis min ege malsupera.
+Kvankam ŝi donis al mi la impreson, ke mi mem rajtas decidi pri ĉio, mi sentis min ege malsupera.
 
-Mi memoras ˆsiajn konsilojn kaj timas, ke ili ne multe helpos al mi. Tion anka˘
+Mi memoras ŝiajn konsilojn kaj timas, ke ili ne multe helpos al mi. Tion ankaŭ
 
 u mia avino estus
 
 povinta diri al mi... krom la frazo:
 
-“Iel tio ja devas eliˆ
+“Iel tio ja devas eliĝi.” Ĉu tiu kuraĝigo helpos?
 
-gi.” ˆ
+Feliĉe mi ne sentas min seniluziigita, ĉar mi venis tien ĉefe pro scivolemo kaj ne, ĉar mi pensis, ke tia interparolo povus ŝanĝi mian vivon. Mi ankoraŭ
 
-Cu tiu kuraˆ
+u pensas pri ŝia teorio, ke mia patrino deprenis
 
-gigo helpos?
+de mi ĉiujn decidojn kaj iniciatojn. Ĝi tiom surprizis min, ke mi ne kontraŭ
 
-Feliˆce mi ne sentas min seniluziigita, ˆcar mi venis tien ˆcefe pro scivolemo kaj ne, ˆcar mi pensis, ke tia interparolo povus ˆsanˆ
+uis ŝin. Tamen, mi ne
 
-gi mian vivon. Mi ankora˘
-
-u pensas pri ˆsia teorio, ke mia patrino deprenis
-
-de mi ˆciujn decidojn kaj iniciatojn. ˆ
-
-Gi tiom surprizis min, ke mi ne kontra˘
-
-uis ˆsin. Tamen, mi ne
-
-estas maldiligenta, sed timema. La informo, ke mi estis batita, tute ne interesis ˆsin...
+estas maldiligenta, sed timema. La informo, ke mi estis batita, tute ne interesis ŝin...
 
 
-Cu mi, malgra˘
+Cu mi, malgraŭ
 
-u la sperto, ke anka˘
+u la sperto, ke ankaŭ
 
 u la psikologio evidente ne povas multe helpi al mi, sukcesos
 
-trovi sufiˆce da kontaktoj en mia nova ˆcirka˘
+trovi sufiĉe da kontaktoj en mia nova ĉirkaŭ
 
-uaˆo?
+uaĵo?
 
 2.
 
 
-Preska˘
+Preskaŭ
 
-u unu jaron post mia ekstudado mi konstatas, ke ne multe ˆsanˆ
+u unu jaron post mia ekstudado mi konstatas, ke ne multe ŝanĝiĝis. Jes, mi estas kelkfoje
 
-giˆ
+kune kun grupeto de kvar aŭ
 
-gis. Jes, mi estas kelkfoje
-
-kune kun grupeto de kvar a˘
-
-u kvin aliaj studentoj, kaj ni kune solvas niajn hejmtaskojn. Du a˘
+u kvin aliaj studentoj, kaj ni kune solvas niajn hejmtaskojn. Du aŭ
 
 u tri
 
-fojojn ni eˆc iris kune al la naˆ
-
-gejo. Tamen mi estas ankora˘
+fojojn ni eĉ iris kune al la naĝejo. Tamen mi estas ankoraŭ
 
 u relative ofte sola.
 
-Iun sabatan matenon mi vidas en la urba biblioteko afiˆson: “German-Franca Junulara Renkontiˆ
+Iun sabatan matenon mi vidas en la urba biblioteko afiŝon: “German-Franca Junulara Renkontiĝo
 
-go
+en Ludwigsburg”. La detaloj ŝajnas esti interesaj: 5000 gejunuloj el FRG kaj Francio renkontiĝos
 
-en Ludwigsburg”. La detaloj ˆsajnas esti interesaj: 5000 gejunuloj el FRG kaj Francio renkontiˆ
-
-gos
-
-en la kastelo de Ludwigsburg okaze de la 25-jara datreveno de la samloka parolado de Charles de Gaulle. En tiu parolado de Gaulle pledis por amikeco kaj kunlaboro inter la anta˘
+en la kastelo de Ludwigsburg okaze de la 25-jara datreveno de la samloka parolado de Charles de Gaulle. En tiu parolado de Gaulle pledis por amikeco kaj kunlaboro inter la antaŭ
 
 ue malamikaj
 
-ˆstatoj Germanio kaj Francio kaj invitis la junularon engaˆ
+ŝtatoj Germanio kaj Francio kaj invitis la junularon engaĝiĝi por tio. Kaj nun parolados Kohl kaj
 
-giˆ
+Chirac; junularaj asocioj aranĝos informstandojn...
 
-gi por tio. Kaj nun parolados Kohl kaj
-
-Chirac; junularaj asocioj aranˆ
-
-gos informstandojn...
-
-Mi rigardas la daton: Hodia˘
+Mi rigardas la daton: Hodiaŭ
 
 u! Elirante el la biblioteko mi rimarkas la belegan somerfinan veteron.
 
-Mi memoras, ke mi ˆ
+Mi memoras, ke mi ĝis nun neniam vidis la kastelon de Ludwigsburg, nek kancelieron Kohl nek
 
-gis nun neniam vidis la kastelon de Ludwigsburg, nek kancelieron Kohl nek
-
-ˆcefministron Chirac. Kaj mi ankora˘
+ĉefministron Chirac. Kaj mi ankoraŭ
 
 u neniam vere havis okazon apliki miajn sciojn pri la franca
 
 lingvo...
 
-Mi ekbiciklas, kaj post unu horo kaj duono mi atingas la urbon Ludwigsburg, kie granda nombro da afiˆsoj, flagoj kaj rubandoj anoncas la aranˆ
+Mi ekbiciklas, kaj post unu horo kaj duono mi atingas la urbon Ludwigsburg, kie granda nombro da afiŝoj, flagoj kaj rubandoj anoncas la aranĝon. Mi parkas mian biciklon, eniras en la kastelan
 
-gon. Mi parkas mian biciklon, eniras en la kastelan
+korton kaj vidas tie milon aŭ
 
-korton kaj vidas tie milon a˘
+u eĉ plurajn milojn da homoj. Ĉe la rando de tiu korto staras dudeko
 
-u eˆc plurajn milojn da homoj. ˆ
-
-Ce la rando de tiu korto staras dudeko
-
-da informstandoj, el kiuj preska˘
+da informstandoj, el kiuj preskaŭ
 
 u la duono aspektas forlasite.
 
 
-Ce kelkaj aliaj standoj mi vidas ofertojn, kiuj ˆsajnas al mi komercaj: Du semajnojn da lingvo-2.
+Ce kelkaj aliaj standoj mi vidas ofertojn, kiuj ŝajnas al mi komercaj: Du semajnojn da lingvo-2.
 
 
 lernaj ferioj en Francio por nur 1200 germanaj markoj... Subite mi ekvidas pli interesan standon:
 
-“ESPERANTO - la Internacia Lingvo”, mi legas, skribite en blankaj literoj sur verda rubando, kaj iras tien. Jam anta˘
+“ESPERANTO - la Internacia Lingvo”, mi legas, skribite en blankaj literoj sur verda rubando, kaj iras tien. Jam antaŭ
 
-u ol atingi tiun standon, iu knabo enmanigas al mi oranˆ
+u ol atingi tiun standon, iu knabo enmanigas al mi oranĝan flugfolion kun
 
-gan flugfolion kun
+la titolo: “Interkompreniĝo sen limoj”. Mi iom miras, ĉar ĝis nun mi pensis, ke Esperanto estas
 
-la titolo: “Interkompreniˆ
+nur iu ŝatokupo de kelkaj plejparte maljunaj homoj, sed nenio serioza. Iam mi vidis en televida novaĵelsendo mallongan raporton pri iu Esperanto-kongreso, kaj iam mi supraĵe legis en iu gazeto artikolon pri tiu lingvo kun foto pri la maljuna barbulo, kiu inventis ĝin.
 
-go sen limoj”. Mi iom miras, ˆcar ˆ
+Sed mi vidas, ke grupo da gejunuloj vigle engaĝiĝas por tiu lingvo... devas do esti interesa afero.
 
-gis nun mi pensis, ke Esperanto estas
+Mi iomete rigardas la standon de certa distanco, vidas kelkajn librojn kaj gazetojn, sed decidas unue retropaŝi iomete kaj tralegi la flugfolion. Mi legas ion pri internaciaj junularaj renkontiĝoj, en kiuj
 
-nur iu ˆsatokupo de kelkaj plejparte maljunaj homoj, sed nenio serioza. Iam mi vidis en televida novaˆelsendo mallongan raporton pri iu Esperanto-kongreso, kaj iam mi supraˆe legis en iu gazeto artikolon pri tiu lingvo kun foto pri la maljuna barbulo, kiu inventis ˆ
+oni parolas nur Esperanton, kaj ekscias ion pri la lingvo mem: ke ĝi havas simplan gramatikon sen
 
-gin.
+esceptoj kaj vortfaradan sistemon; ĝi do estas facile lernebla. Estiĝas en mi la ideo, ke tiu lingvo
 
-Sed mi vidas, ke grupo da gejunuloj vigle engaˆ
-
-giˆ
-
-gas por tiu lingvo... devas do esti interesa afero.
-
-Mi iomete rigardas la standon de certa distanco, vidas kelkajn librojn kaj gazetojn, sed decidas unue retropaˆsi iomete kaj tralegi la flugfolion. Mi legas ion pri internaciaj junularaj renkontiˆ
-
-goj, en kiuj
-
-oni parolas nur Esperanton, kaj ekscias ion pri la lingvo mem: ke ˆ
-
-gi havas simplan gramatikon sen
-
-esceptoj kaj vortfaradan sistemon; ˆ
-
-gi do estas facile lernebla. Estiˆ
-
-gas en mi la ideo, ke tiu lingvo
-
-povus esti bona solvo por la lingva problemo en la mondo. Sed, se ˆ
-
-gi estas, kial oni ankora˘
+povus esti bona solvo por la lingva problemo en la mondo. Sed, se ĝi estas, kial oni ankoraŭ
 
 u ne
 
-instruas ˆ
+instruas ĝin pli vaste? Se ĝi ne estas, kial tiuj gejunuloj tiom entuziasme engaĝiĝas por ĝi? Verŝajne
 
-gin pli vaste? Se ˆ
+tiu lingvo simple estas ankoraŭ
 
-gi ne estas, kial tiuj gejunuloj tiom entuziasme engaˆ
+u ne sufiĉe konata. Ekzemple mi ja preskaŭ
 
-giˆ
+u nenion sciis pri ĝi ĝis nun.
 
-gas por ˆ
+Mi denove alproksimiĝas al la stando kaj komencas rigardi la titolpaĝojn de la libroj, gazetoj kaj
 
-gi? Verˆsajne
-
-tiu lingvo simple estas ankora˘
-
-u ne sufiˆce konata. Ekzemple mi ja preska˘
-
-u nenion sciis pri ˆ
-
-gi ˆ
-
-gis nun.
-
-Mi denove alproksimiˆ
-
-gas al la stando kaj komencas rigardi la titolpaˆ
-
-gojn de la libroj, gazetoj kaj
-
-lernolibroj kuˆsantaj tie. Subite alparolas min knabino staranta malanta˘
+lernolibroj kuŝantaj tie. Subite alparolas min knabino staranta malantaŭ
 
 u la stando:
 
-“Esperanto estas lingvo, kiun oni parolas ˆcie en la mondo. ˆ
-
-Gi estas facile lernebla kaj multmaniere
+“Esperanto estas lingvo, kiun oni parolas ĉie en la mondo. Ĝi estas facile lernebla kaj multmaniere
 
 2.
 
 
-aplikebla. Ni uzas ˆ
+aplikebla. Ni uzas ĝin en internaciaj junularaj renkontiĝoj, kaj ekzistas listo, per kiu vi povas
 
-gin en internaciaj junularaj renkontiˆ
+senkoste tranokti ĉe homoj en 54 landoj...” Kaj ŝi montras al mi verdan adreslibron, kiun mi mallonge trafoliumas, rigardante precipe la mapojn ĉe la fino.
 
-goj, kaj ekzistas listo, per kiu vi povas
+Fine ŝi diras ion en tiu lingvo al nigraharulo staranta apud mi. Tiu alparolas min, demandante min franclingve, ĉu mi komprenas la francan.
 
-senkoste tranokti ˆce homoj en 54 landoj...” Kaj ˆsi montras al mi verdan adreslibron, kiun mi mallonge trafoliumas, rigardante precipe la mapojn ˆce la fino.
+“Iomete”, mi respondas samlingve, kaj ni iom interparolas pri niaj nomoj, loĝlokoj kaj poste pri
 
-Fine ˆsi diras ion en tiu lingvo al nigraharulo staranta apud mi. Tiu alparolas min, demandante min franclingve, ˆcu mi komprenas la francan.
+Esperanto. Vidante miajn malfacilaĵojn esprimi min en la franca, mi diras:
 
-“Iomete”, mi respondas samlingve, kaj ni iom interparolas pri niaj nomoj, loˆ
-
-glokoj kaj poste pri
-
-Esperanto. Vidante miajn malfacilaˆojn esprimi min en la franca, mi diras:
-
-“L’ Esp’eranto est plus facile.”, kaj ni ridetas iomete. Envie mi rigardas, kiel flue la knabino malanta˘
+“L’ Esp’eranto est plus facile.”, kaj ni ridetas iomete. Envie mi rigardas, kiel flue la knabino malantaŭ
 
 u la stando interparolas kun tiu franco.
 
-Subite amaso da homoj kolektiˆ
+Subite amaso da homoj kolektiĝas ĉe unu flanko de la kastela korto, kaj rigardante tien, mi
 
-gas ˆce unu flanko de la kastela korto, kaj rigardante tien, mi
+komprenas kial: Komenciĝas la paroladoj de la politikistoj. Sur la podion paŝas Helmut Kohl, la
 
-komprenas kial: Komenciˆ
+federacia kanceliero, kaj ekparolas. Li fiere resumas la ĝis-nunajn atingaĵojn sur la kampo de la
 
-gas la paroladoj de la politikistoj. Sur la podion paˆsas Helmut Kohl, la
-
-federacia kanceliero, kaj ekparolas. Li fiere resumas la ˆ
-
-gis-nunajn atingaˆojn sur la kampo de la
-
-german-franca amikeco kaj da˘
+german-franca amikeco kaj daŭ
 
 urigas:
 
-“Iun tagon vi, kiuj hodia˘
+“Iun tagon vi, kiuj hodiaŭ
 
-u staras anta˘
+u staras antaŭ
 
 u la decidaj turnopunktoj de via vivo, eble estos demandataj
 
-de viaj infanoj, kiel vi demandas la anta˘
+de viaj infanoj, kiel vi demandas la antaŭ
 
-uan generacion: “Kion vi faris por E˘
+uan generacion: “Kion vi faris por Eŭ
 
-uropo, por la E˘
+uropo, por la Eŭ
 
 uropo
 
-de la civitanoj?”” Kaj li emfazas ˆci-lastan demandon tiom, ke mi preska˘
+de la civitanoj?”” Kaj li emfazas ĉi-lastan demandon tiom, ke mi preskaŭ
 
 u forgesas la iom komplikan
 
-kuntekston kaj rigardas ˆ
+kuntekston kaj rigardas ĝin kiel provokan instigon al ago. Sed mi rimarkas, ke konkretaj instigoj
 
-gin kiel provokan instigon al ago. Sed mi rimarkas, ke konkretaj instigoj
-
-por ni gejunuloj ˆ
-
-gis nun tute mankis en la parolado de Kohl. Eble ili ja ankora˘
+por ni gejunuloj ĝis nun tute mankis en la parolado de Kohl. Eble ili ja ankoraŭ
 
 u venos... Kaj fakte,
 
@@ -3650,200 +2648,138 @@ u venos... Kaj fakte,
 
 Kohl komencas konkretigi siajn ideojn:
 
-“Sed finfine estas afero de la junularo mem - estas via afero, eluzi la ˆsancon de la german-franca kunlaboro. Al tio apartenas precipe anka˘
+“Sed finfine estas afero de la junularo mem - estas via afero, eluzi la ŝancon de la german-franca kunlaboro. Al tio apartenas precipe ankaŭ
 
-u la lingvokonoj. Komunikiˆ
+u la lingvokonoj. Komunikiĝi estas multe, sed kompreniĝi
 
-gi estas multe, sed kompreniˆ
+estas pli. Pro tio mi petas vin: Lernu la lingvon de la alia. Hodiaŭ
 
-gi
+u ĉiu juna homo havas la eblecon
 
-estas pli. Pro tio mi petas vin: Lernu la lingvon de la alia. Hodia˘
+lerni en Germanio la francan kaj en Francio la germanan - ĉu en la lernejo, ĉu en klerigaj institucioj por plenkreskuloj. Eluzu tiun ĉi ŝancon. La lingvo estas la ŝlosilo por la kompreno de la kultura identeco. Ĝi estas la ponto, kiu ebligas la komprenon de la pensoj, sentoj kaj agoj de aliaj homoj.”
 
-u ˆciu juna homo havas la eblecon
-
-lerni en Germanio la francan kaj en Francio la germanan - ˆcu en la lernejo, ˆcu en klerigaj institucioj por plenkreskuloj. Eluzu tiun ˆci ˆsancon. La lingvo estas la ˆslosilo por la kompreno de la kultura identeco. ˆ
-
-Gi estas la ponto, kiu ebligas la komprenon de la pensoj, sentoj kaj agoj de aliaj homoj.”
-
-Do, la a˘
+Do, la aŭ
 
 uskultantoj nun sekvos la ordonon “Lernu la lingvon de la alia!” kaj la german-franca
 
-amikeco prosperas. Dank’ al Kohl. ˆ
+amikeco prosperas. Dank’ al Kohl. Ĉio estas tiom facila... Tamen la engaĝiĝo de tiuj gejunuloj pli
 
-Cio estas tiom facila... Tamen la engaˆ
-
-giˆ
-
-go de tiuj gejunuloj pli
-
-plaˆcas al mi ol la rekomendoj de Kohl. Mi ja mem lernis la francan de la 7a ˆ
-
-gis la 10a klaso, kaj
+plaĉas al mi ol la rekomendoj de Kohl. Mi ja mem lernis la francan de la 7a ĝis la 10a klaso, kaj
 
 kvankam mi ne estis malbona lernanto...
 
 Nun Jacques Chirac iras sur la podion.
 
-“Eble li ja havas pli por diri”, mi pensas. Mi atente a˘
+“Eble li ja havas pli por diri”, mi pensas. Mi atente aŭ
 
-uskultas lin, a˘
+uskultas lin, aŭ
 
 u pli bone: lian interpretistinon,
 
-kiu post ˆciu frazo tradukas ˆ
-
-gin. Anka˘
+kiu post ĉiu frazo tradukas ĝin. Ankaŭ
 
 u li parolas pri la graveco de la german-franca amikeco: “La
 
-intensigo de la kunlaboro inter Francio kaj Germanio sur la kampo de la sekureco ludos decidan rolon en la estiˆ
-
-go de vera e˘
+intensigo de la kunlaboro inter Francio kaj Germanio sur la kampo de la sekureco ludos decidan rolon en la estiĝo de vera eŭ
 
 uropa defenda potenco. Pro tio ni akceptis kun intereso la iniciaton de
 
 kanceliero Kohl koncerne eventualan german-francan brigadon...”
 
-Malˆ
-
-goje mi konstatas, ke pli-malpli la tuta parolado de Chirac temas pri armea kunlaboro,
+Malĝoje mi konstatas, ke pli-malpli la tuta parolado de Chirac temas pri armea kunlaboro,
 
 2.
 
 
-kvaza˘
+kvazaŭ
 
-u la german-franca amikeco gravus nur pro tio, ke ˆ
+u la german-franca amikeco gravus nur pro tio, ke ĝi ebligas mortigi en la venonta mondmilito
 
-gi ebligas mortigi en la venonta mondmilito
-
-pli da rusoj. Kompare kun tiu ˆci parolado mi eˆc preferas tiun de Kohl, ˆcar ˆci-lasta ja nur estis senenhava. “La ideo engaˆ
-
-giˆ
-
-gi por “la E˘
+pli da rusoj. Kompare kun tiu ĉi parolado mi eĉ preferas tiun de Kohl, ĉar ĉi-lasta ja nur estis senenhava. “La ideo engaĝiĝi por “la Eŭ
 
 uropo de la civitanoj” ja estas bona.”, mi pensas, kaj mi
 
-reiras al la Esperanto-stando. Mi informiˆ
+reiras al la Esperanto-stando. Mi informiĝas pri la ebleco lerni tiun lingvon kaj aĉetas lernolibron.
 
-gas pri la ebleco lerni tiun lingvon kaj aˆcetas lernolibron.
-
-Mi volas aparteni al ili, volas esti unu el tiuj, kiuj aplikas tiun interesan manieron de la internacia interkompreniˆ
-
-go...
+Mi volas aparteni al ili, volas esti unu el tiuj, kiuj aplikas tiun interesan manieron de la internacia interkompreniĝo...
 
 Kontente mi veturas hejmen kaj jam la saman vesperon mi entuziasme eklernas tiun lingvon.
 
 3.
 
-Unu jaron poste mi parolas Esperanton jam tute flue. Vaste malfermiˆ
+Unu jaron poste mi parolas Esperanton jam tute flue. Vaste malfermiĝis al mi nova, nekonata
 
-gis al mi nova, nekonata
+mondo. Mi partoprenis en internaciaj junularaj Esperanto-aranĝoj, kaj mi aktiviĝis por tiu lingvo,
 
-mondo. Mi partoprenis en internaciaj junularaj Esperanto-aranˆ
+kio ofertas al mi la agrablan senton, ke mi estas bezonata kaj ke mia vivo havas sencon. Mi komencis dediĉi multe da tempo al Esperanto, kvankam mia studado iom suferas pro tio.
 
-goj, kaj mi aktiviˆ
+“Ekzistas sufiĉe da matematikistoj”, mi pensas, “sed tro malmulte da homoj, kiuj aktivas por Esperanto.”
 
-gis por tiu lingvo,
+Mia komenca supozo, ke oni devus nur iom diskonatigi Esperanton kaj la afero jam ege progresus, montriĝis malĝusta. Tion mi rimarkis, kiam mi ofertis Esperanto-kurson en la katolika studenta
 
-kio ofertas al mi la agrablan senton, ke mi estas bezonata kaj ke mia vivo havas sencon. Mi komencis dediˆci multe da tempo al Esperanto, kvankam mia studado iom suferas pro tio.
+komunumo. Kvankam mi sekvis la fortan rekomendon de sperta grupano, ke mi varbu ĉefe per
 
-“Ekzistas sufiˆce da matematikistoj”, mi pensas, “sed tro malmulte da homoj, kiuj aktivas por Esperanto.”
-
-Mia komenca supozo, ke oni devus nur iom diskonatigi Esperanton kaj la afero jam ege progresus, montriˆ
-
-gis malˆ
-
-gusta. Tion mi rimarkis, kiam mi ofertis Esperanto-kurson en la katolika studenta
-
-komunumo. Kvankam mi sekvis la fortan rekomendon de sperta grupano, ke mi varbu ˆcefe per
-
-mencio de la praktika valoro de Esperanto, venis nur kvin homoj. Du el ili jam la duan vesperon ne plu venis, kaj anka˘
+mencio de la praktika valoro de Esperanto, venis nur kvin homoj. Du el ili jam la duan vesperon ne plu venis, kaj ankaŭ
 
 u la aliaj estis iom malpli entuziasmaj ol mi esperis. Tamen miaj klopodoj certe
 
-ne estas vanaj, ekzemple Stefanie bonege progresas en la lernado. ˆ
+ne estas vanaj, ekzemple Stefanie bonege progresas en la lernado. Ŝi bedaŭ
 
-Si beda˘
-
-urinde ne volas membriˆ
-
-gi
+urinde ne volas membriĝi
 
 3.
 
 
-en nia nove fondita junulara Esperanto-grupo, sed eble tio ne tiom gravas. Mi ˆ
-
-gojas, kiam ˆsi iun
+en nia nove fondita junulara Esperanto-grupo, sed eble tio ne tiom gravas. Mi ĝojas, kiam ŝi iun
 
 sabatan posttagmezon en novembro partoprenas en nia grupa kunveno.
 
-Dekduo da esperantistoj kolektiˆ
+Dekduo da esperantistoj kolektiĝis ĉirkaŭ
 
-gis ˆcirka˘
+u la loĝĉambra tablo de familio Jung. Krom Bernd kaj
 
-u la loˆ
+Gisela Jung, gastama geedza paro, kaj ilia fileto Udo ĉeestas kelkaj aktivuloj, kelkaj normalaj esperantistoj kaj kelkaj ĉiamaj komencantoj. Mi vidas inter alie Anja, kiu eklernis Esperanton jam kiel infano, Stefanie, mia plej bona kursanino, kaj Thomas - 16-jara lernanto, kiu eklernis la lingvon en kurso por memlernado. Je nia ĝojo ankaŭ
 
-gˆcambra tablo de familio Jung. Krom Bernd kaj
+u Georg ĉeestas - iama aktivulo, kiu post la IJK en
 
-Gisela Jung, gastama geedza paro, kaj ilia fileto Udo ˆceestas kelkaj aktivuloj, kelkaj normalaj esperantistoj kaj kelkaj ˆciamaj komencantoj. Mi vidas inter alie Anja, kiu eklernis Esperanton jam kiel infano, Stefanie, mia plej bona kursanino, kaj Thomas - 16-jara lernanto, kiu eklernis la lingvon en kurso por memlernado. Je nia ˆ
+Eringerfeld preskaŭ
 
-gojo anka˘
+u tute ĉesis okupiĝi pri Esperanto.
 
-u Georg ˆceestas - iama aktivulo, kiu post la IJK en
+Ni manĝas kukon, trinkas kafon kaj teon, kaj interparolas germanlingve pri Esperanto kaj ĉio ajn.
 
-Eringerfeld preska˘
-
-u tute ˆcesis okupiˆ
-
-gi pri Esperanto.
-
-Ni manˆ
-
-gas kukon, trinkas kafon kaj teon, kaj interparolas germanlingve pri Esperanto kaj ˆcio ajn.
-
-Mi sentas min bone en tiu atmosfero. Subite Georg, kiu lastfoje ˆceestis tian grupan kunvenon anta˘
+Mi sentas min bone en tiu atmosfero. Subite Georg, kiu lastfoje ĉeestis tian grupan kunvenon antaŭ
 
 u
 
-tri jaroj, faras demandon al la ˆceestantoj:
+tri jaroj, faras demandon al la ĉeestantoj:
 
-“Mi ˆsatus scii, ˆcu vi kredas, ke Esperanto iam fariˆ
-
-gos dua lingvo por ˆciuj.”
+“Mi ŝatus scii, ĉu vi kredas, ke Esperanto iam fariĝos dua lingvo por ĉiuj.”
 
 Kiel la unua ekparolas Bernd:
 
-“Esperanto certe ne venkos en la venontaj 50 jaroj. Eˆc la a˘
+“Esperanto certe ne venkos en la venontaj 50 jaroj. Eĉ la aŭ
 
 ustria prezidento Jonas kaj la jugoslavia
 
-prezidento Tito estis esperantistoj. Kaj ˆcar ili ne sukcesis enkonduki Esperanton, ni vidas, ke tio devas okazi de malsupre. Kaj tio da˘
+prezidento Tito estis esperantistoj. Kaj ĉar ili ne sukcesis enkonduki Esperanton, ni vidas, ke tio devas okazi de malsupre. Kaj tio daŭ
 
 uros longe, se tio entute sukcesos.”
 
 Poste Anja eldiras sian opinion:
 
-“Mi ne kredas, ke iam ˆciuj homoj parolos Esperanton. Jam ekde pli ol cent jaroj ˆ
-
-gi ekzistas, kaj
+“Mi ne kredas, ke iam ĉiuj homoj parolos Esperanton. Jam ekde pli ol cent jaroj ĝi ekzistas, kaj
 
 3.
 
 
-kiom da homoj parolas ˆ
-
-gin? Kaj mi pensas, ke tio estas eˆc ne dezirinda, ˆcar nia komunumo tute
+kiom da homoj parolas ĝin? Kaj mi pensas, ke tio estas eĉ ne dezirinda, ĉar nia komunumo tute
 
 malaperos.”
 
 Fine Georg respondas mem al sia demando:
 
-“Iam mi kredis, ke Esperanto estas grava afero. Sed hodia˘
+“Iam mi kredis, ke Esperanto estas grava afero. Sed hodiaŭ
 
 u mi pensas, ke Esperanto ne venkos
 
@@ -3851,863 +2787,579 @@ kaj povas esti nura hobio. Esperanto-grupo ne estas pli ol kegla klubo.”
 
 Mi silentas. Kompate mi rigardas al Thomas:
 
-“Mi scias, ke anka˘
+“Mi scias, ke ankaŭ
 
-u vi lernis Esperanton pro idealismo. ˆ
-
-Car anka˘
+u vi lernis Esperanton pro idealismo. Ĉar ankaŭ
 
 u vi revas pri pli bela mondo. Mi
 
-esperas, ke tiuj eldiroj ne konfuzas vin. Vi lernas tiun lingvon kontra˘
+esperas, ke tiuj eldiroj ne konfuzas vin. Vi lernas tiun lingvon kontraŭ
 
 u la volo de viaj gepatroj, kaj
 
-ˆsajnas ke eˆc multaj esperantistoj ne donas al vi la kuraˆ
+ŝajnas ke eĉ multaj esperantistoj ne donas al vi la kuraĝigon kaj apogon, kiun vi bezonas. Min nenio
 
-gigon kaj apogon, kiun vi bezonas. Min nenio
+plu povas ŝanceli, ĉar mi mem spertis, ke Esperanto ebligas al mi pli altnivelan interkompreniĝon ol la
 
-plu povas ˆsanceli, ˆcar mi mem spertis, ke Esperanto ebligas al mi pli altnivelan interkompreniˆ
-
-gon ol la
-
-aliaj lingvoj, kiujn mi lernis en la lernejo. Sed vi ankora˘
+aliaj lingvoj, kiujn mi lernis en la lernejo. Sed vi ankoraŭ
 
 u ne povis sperti tion... La pensoj de Bernd,
 
-Anja kaj Georg estas strangaj kaj eˆc danˆ
+Anja kaj Georg estas strangaj kaj eĉ danĝeraj, ĉar ili malhelpas la mondon al dezirinda progreso.
 
-geraj, ˆcar ili malhelpas la mondon al dezirinda progreso.
-
-Estas tute legitime kredi, ke frenezaˆo ˆcesas - la frenezaˆo, ke oni en la internacia komunikado kutime ne uzas la plej ta˘
+Estas tute legitime kredi, ke frenezaĵo ĉesas - la frenezaĵo, ke oni en la internacia komunikado kutime ne uzas la plej taŭ
 
 ugan komunikilon...”
 
 Formulante tiujn pensojn, mi rimarkas, ke alvenas Stefan kaj Susanne; kaj ni tuj komencas paroli pri aliaj temoj.
 
-Stefan kunportis sian gitaron, kaj post la kukmanˆ
+Stefan kunportis sian gitaron, kaj post la kukmanĝado ni komencas kanti Esperanto-kantojn. Mi
 
-gado ni komencas kanti Esperanto-kantojn. Mi
-
-ˆsatas esti kune kun aliaj homoj kaj kanti; eble en internacia rondo en junulara Esperanto-renkontiˆ
-
-go
+ŝatas esti kune kun aliaj homoj kaj kanti; eble en internacia rondo en junulara Esperanto-renkontiĝo
 
 3.
 
 
-eˆc iomete pli ol ˆci tie. Anta˘
+eĉ iomete pli ol ĉi tie. Antaŭ
 
-u mia esperantistiˆ
-
-go mi neniam travivis tian agrablan atmosferon, ke
+u mia esperantistiĝo mi neniam travivis tian agrablan atmosferon, ke
 
 gejunuloj sidas kune kaj kantas, akompanataj de gitaro...
 
-Iam en la malfrua vespero la kunveno finiˆ
+Iam en la malfrua vespero la kunveno finiĝas. Mi hejmenbiciklas kune kun Stefanie, kiu dum la
 
-gas. Mi hejmenbiciklas kune kun Stefanie, kiu dum la
+diskuto pri la estonteco de Esperanto silentadis, same kiel mi. Ŝi ekparolas:
 
-diskuto pri la estonteco de Esperanto silentadis, same kiel mi. ˆ
+“Kompreneble mi trovas Esperanton interesa, kaj la kunveno estis agrabla. Sed la vortoj “mova-do” kaj “esperantistoj” igas min skeptika. Mi ne volas aliĝi al via junulara grupo, eĉ ne en la
 
-Si ekparolas:
+kategorio sen kotizo. Ĉu vi komprenas tion?”
 
-“Kompreneble mi trovas Esperanton interesa, kaj la kunveno estis agrabla. Sed la vortoj “mova-do” kaj “esperantistoj” igas min skeptika. Mi ne volas aliˆ
+“Jes, mi komprenas tion. Kaj mi ankaŭ
 
-gi al via junulara grupo, eˆc ne en la
+u akceptas tion.” Sed mi tuj rimarkas, ke ŝia eldiro ege klare
 
-kategorio sen kotizo. ˆ
+kontraŭ
 
-Cu vi komprenas tion?”
+uas al mia pensmaniero. Post nia adiaŭ
 
-“Jes, mi komprenas tion. Kaj mi anka˘
-
-u akceptas tion.” Sed mi tuj rimarkas, ke ˆsia eldiro ege klare
-
-kontra˘
-
-uas al mia pensmaniero. Post nia adia˘
-
-uo mi pripensas, kion mi plej volonte estus ankora˘
+uo mi pripensas, kion mi plej volonte estus ankoraŭ
 
 u
 
-dirinta al ˆsi:
+dirinta al ŝi:
 
-“Mi tamen vidas ˆcion ˆci iom alie ol vi. ˆ
+“Mi tamen vidas ĉion ĉi iom alie ol vi. Ŝajnas, ke vi havis feliĉan infanaĝon kaj nun estas kontenta
 
-Sajnas, ke vi havis feliˆcan infanaˆ
+pri la mondo tia, kia ĝi estas. Vi estas helpema, vi kapablas senti kompaton. Sed vi ne volas ŝanĝi la
 
-gon kaj nun estas kontenta
+mondon; la temo “lingvaj problemoj” ne tuŝas vin tiom funde, ke ĝi incitas vin al engaĝiĝo. Pensoj,
 
-pri la mondo tia, kia ˆ
+kiuj koncernas la tutan mondon, ne vere interesas vin...” Sed Stefanie verŝajne jam estas hejme.
 
-gi estas. Vi estas helpema, vi kapablas senti kompaton. Sed vi ne volas ˆsanˆ
-
-gi la
-
-mondon; la temo “lingvaj problemoj” ne tuˆsas vin tiom funde, ke ˆ
-
-gi incitas vin al engaˆ
-
-giˆ
-
-go. Pensoj,
-
-kiuj koncernas la tutan mondon, ne vere interesas vin...” Sed Stefanie verˆsajne jam estas hejme.
-
-Mi pripensas, ˆcu mi eble jam ofte subpremis miajn verajn pensojn, silentante a˘
+Mi pripensas, ĉu mi eble jam ofte subpremis miajn verajn pensojn, silentante aŭ
 
 u eldirante ion
 
-alian... Kaj mi memoras la eldiron de Anja, kiu diris, ke ˆsi “ne havas tempon” por kunlabori ˆce nia informstando en la urbocentro, eˆc sendepende de la dato. Sed mi scias, kion signifas tiuj vortoj “Mi ne havas tempon”. Ili signifas: “Mi fiksas aliajn prioritatojn.” ˆsi havas tempon por televidi kaj por 3.
+alian... Kaj mi memoras la eldiron de Anja, kiu diris, ke ŝi “ne havas tempon” por kunlabori ĉe nia informstando en la urbocentro, eĉ sendepende de la dato. Sed mi scias, kion signifas tiuj vortoj “Mi ne havas tempon”. Ili signifas: “Mi fiksas aliajn prioritatojn.” ŝi havas tempon por televidi kaj por 3.
 
 
-iri en diskotekon; ˆsi tiam nur ne kuraˆ
+iri en diskotekon; ŝi tiam nur ne kuraĝis diri, ke la disvastigo de Esperanto estas malgrava afero por
 
-gis diri, ke la disvastigo de Esperanto estas malgrava afero por
-
-ˆsi.
+ŝi.
 
 Kaj fine, kiam Bernd kaj mi tamen faris la informstandon, iu virino demandis nin:
 
-“Mi jam parolas la anglan, la francan kaj la hispanan. Por kio mi do bezonas Esperanton? Kion tio utilas al mi?” Bernd emfazis la utilon de Esperanto por konatiˆ
-
-gi kun homoj en orienta e˘
+“Mi jam parolas la anglan, la francan kaj la hispanan. Por kio mi do bezonas Esperanton? Kion tio utilas al mi?” Bernd emfazis la utilon de Esperanto por konatiĝi kun homoj en orienta eŭ
 
 uropo,
 
-kaj mi silentis. Nur poste mi ekhavis la ideon, ke mi estus povinta demandi ˆsin, ˆcu ˆsi dirus ion similan anka˘
+kaj mi silentis. Nur poste mi ekhavis la ideon, ke mi estus povinta demandi ŝin, ĉu ŝi dirus ion similan ankaŭ
 
-u ˆce stando de Amnestio Internacia. ˆ
+u ĉe stando de Amnestio Internacia. Ĉu ŝi respondus al la peto “Engaĝiĝu por la
 
-Cu ˆsi respondus al la peto “Engaˆ
+homaj rajtoj!” ankaŭ
 
-giˆ
+u per la vortoj “Kion tio utilas al mi?”, dirante, ke ŝiajn homajn rajtojn oni ja
 
-gu por la
+respektas, oni ja ne torturas ŝin?
 
-homaj rajtoj!” anka˘
+Tiuj pensoj instigas min mediti pri tio, ĉu engaĝiĝo por Esperanto vere povas esti tiel nobla afero
 
-u per la vortoj “Kion tio utilas al mi?”, dirante, ke ˆsiajn homajn rajtojn oni ja
+kiel engaĝiĝo por la homaj rajtoj.
 
-respektas, oni ja ne torturas ˆsin?
+Mi memoras, ke esperantistoj, argumentante por sia lingvo, ofte mencias nur ĝiajn avan-taĝojn
 
-Tiuj pensoj instigas min mediti pri tio, ˆcu engaˆ
+kompare kun la angla - nome, ke Esperanto estas neŭ
 
-giˆ
+utrala kaj relative facila. Kelkaj eĉ ekzakte
 
-go por Esperanto vere povas esti tiel nobla afero
-
-kiel engaˆ
-
-giˆ
-
-go por la homaj rajtoj.
-
-Mi memoras, ke esperantistoj, argumentante por sia lingvo, ofte mencias nur ˆ
-
-giajn avan-taˆ
-
-gojn
-
-kompare kun la angla - nome, ke Esperanto estas ne˘
-
-utrala kaj relative facila. Kelkaj eˆc ekzakte
-
-kalkulis, kiom da mono povas ˆspari la E˘
+kalkulis, kiom da mono povas ŝpari la Eŭ
 
 uropa Komunumo per enkonduko de Esperanto. Sed necesas
 
-anka˘
+ankaŭ
 
-u esplori pli profunde, kiamaniere la enkonduko de ne˘
+u esplori pli profunde, kiamaniere la enkonduko de neŭ
 
 utrala, relative facile lernebla lingvo kiel
 
-dua lingvo por ˆciu povas utili al la homaro.
+dua lingvo por ĉiu povas utili al la homaro.
 
-Tio ja signifus iuspecan revolucion, post kiu la internaciaj kontaktoj multobliˆ
-
-gos. Estiˆ
-
-gos pli
+Tio ja signifus iuspecan revolucion, post kiu la internaciaj kontaktoj multobliĝos. Estiĝos pli
 
 densa reto de personaj amikecoj translimaj, kaj tio utilos diversrilate: al la sekurigo de la paco, al la 3.
 
 
-forigo de naciaj egoismoj favore al la bonfarto de la tuta homaro kaj al reciproka kultura pliriˆcigo.
+forigo de naciaj egoismoj favore al la bonfarto de la tuta homaro kaj al reciproka kultura pliriĉigo.
 
-Homoj en evoluintaj landoj sentos pli da solidareco kun tiuj en la evolulandoj. Ekestos pli forta emo al ekonomia kunlaboro kun evolulandoj kaj pli bonaj kondiˆcoj por realigi tion - favore al la bonfarto de la homoj en ˆ
+Homoj en evoluintaj landoj sentos pli da solidareco kun tiuj en la evolulandoj. Ekestos pli forta emo al ekonomia kunlaboro kun evolulandoj kaj pli bonaj kondiĉoj por realigi tion - favore al la bonfarto de la homoj en ĝis nun malriĉaj landoj.
 
-gis nun malriˆcaj landoj.
+Okazos vera kaj ne nur unudirekta kultura interŝanĝo. Modernaj okcidentaj konvj kiel la
 
-Okazos vera kaj ne nur unudirekta kultura interˆsanˆ
-
-go. Modernaj okcidentaj konvj kiel la
-
-egalrajteco de viroj kaj virinoj a˘
+egalrajteco de viroj kaj virinoj aŭ
 
 u la forigendeco de la mortopuno pli facile penetros ekzemple en
 
-arabajn landojn, dum inverse en nian iom malvarman, materialisman okcidentan socion penetros pli da valoraj instigoj el aliaj kulturoj - je la bonfarto de la tuta homaro, ˆcar bonaj, humanaj instigoj estas pli volonte akceptataj ol malbonaj. Malhumanaj konvj kiel ekzemple la neceso de torturoj apena˘
+arabajn landojn, dum inverse en nian iom malvarman, materialisman okcidentan socion penetros pli da valoraj instigoj el aliaj kulturoj - je la bonfarto de la tuta homaro, ĉar bonaj, humanaj instigoj estas pli volonte akceptataj ol malbonaj. Malhumanaj konvj kiel ekzemple la neceso de torturoj apenaŭ
 
-u havas ˆsancon esti akceptataj ˆce ni.
+u havas ŝancon esti akceptataj ĉe ni.
 
-Sed la enkonduko de dua lingvo por ˆciu havus anka˘
+Sed la enkonduko de dua lingvo por ĉiu havus ankaŭ
 
-u plian, iom malpli facile esprimeblan avantagon: Estiˆ
+u plian, iom malpli facile esprimeblan avantagon: Estiĝos la ebleco helpi al ĉiu kaj amikiĝi kun ĉiu. Malaperos malagrablaj, embarasaj situacioj,
 
-gos la ebleco helpi al ˆciu kaj amikiˆ
-
-gi kun ˆciu. Malaperos malagrablaj, embarasaj situacioj,
-
-en kiuj homoj ne povas interkompreniˆ
-
-gi. Tio signifus plialtigon de la nemateriala parto de la
+en kiuj homoj ne povas interkompreniĝi. Tio signifus plialtigon de la nemateriala parto de la
 
 vivnivelo.
 
-Pensante pri tio, mi ekhavas la impreson, ke eˆc multaj esperantistoj ne sufiˆce konscias la valoron de sia agado. Iam, en la komenco de mia entuziasmo por Esperanto, mi pensis, ke certe neniam iu aktiva esperantisto memmortigus sin. Lia vivo ja havas sencon, ˆcar li laboras por la realigo de granda ideo. Poste mi a˘
+Pensante pri tio, mi ekhavas la impreson, ke eĉ multaj esperantistoj ne sufiĉe konscias la valoron de sia agado. Iam, en la komenco de mia entuziasmo por Esperanto, mi pensis, ke certe neniam iu aktiva esperantisto memmortigus sin. Lia vivo ja havas sencon, ĉar li laboras por la realigo de granda ideo. Poste mi aŭ
 
 udis pri memmortigoj de junaj Esperanto-aktivuloj el Berlino, Britio, Danio
 
 3.
 
 
-kaj Finnlando. Kaj mi devis konstati, ke mi multon pretervidis: La engaˆ
+kaj Finnlando. Kaj mi devis konstati, ke mi multon pretervidis: La engaĝiĝo por Esperanto povas
 
-giˆ
-
-go por Esperanto povas
-
-signifi kroman streˆcon en la vivo, kaj ne nur la neesperantistoj, sed anka˘
+signifi kroman streĉon en la vivo, kaj ne nur la neesperantistoj, sed ankaŭ
 
 u multaj esperantistoj ne
 
-sufiˆce konscias pri la valoro de ilia agado.
+sufiĉe konscias pri la valoro de ilia agado.
 
-Eˆc se iu ne kredas pri estonta venko de Esperanto, li devus la˘
+Eĉ se iu ne kredas pri estonta venko de Esperanto, li devus laŭ
 
-udi la engaˆ
+udi la engaĝiĝon de la esperantistoj,
 
-giˆ
+ĉar labori por la internacia interkompreniĝo ĉiukaze estas valore. Sed Georg faras eĉ ne tion. Mi
 
-gon de la esperantistoj,
-
-ˆcar labori por la internacia interkompreniˆ
-
-go ˆciukaze estas valore. Sed Georg faras eˆc ne tion. Mi
-
-iom pensas pri li kaj memoras, ke li studas germanistikon. Kvankam oni preska˘
+iom pensas pri li kaj memoras, ke li studas germanistikon. Kvankam oni preskaŭ
 
 u ne plu bezonas
 
-germanistojn. Kaj li eˆc ne scias, kion li volas fari poste. Li do certe ne volas utili al la homaro, sed studas, ˆcar tio estas relative agrabla. Ne estas mirinde, ke li ne plu aktivas por Esperanto. Mankas al li vera humaneco. Kaj lia afableco estas nur ekstera, mankas al li vera bonkoreco...
+germanistojn. Kaj li eĉ ne scias, kion li volas fari poste. Li do certe ne volas utili al la homaro, sed studas, ĉar tio estas relative agrabla. Ne estas mirinde, ke li ne plu aktivas por Esperanto. Mankas al li vera humaneco. Kaj lia afableco estas nur ekstera, mankas al li vera bonkoreco...
 
-Anka˘
+Ankaŭ
 
 u Anja estas egoisma. Kiom malgranda estas la nuna kontribuo de Esperanto al la bonfarto
 
 de la homaro kompare kun tiu en tempo, kiam ne nur kelkaj centmiloj, sed pluraj miliardoj da homoj vere profitos el tiu lingvo!
 
-Sed Anja tamen iel pravas. ˆ
+Sed Anja tamen iel pravas. Ĝuste hodiaŭ
 
-Guste hodia˘
+u la pozitiva influo de Esperanto sur la evoluon de personeco povas esti aparte grava. Mi pensas pri mi mem, memoras mian unuan Esperanto-renkontiĝon,
 
-u la pozitiva influo de Esperanto sur la evoluon de personeco povas esti aparte grava. Mi pensas pri mi mem, memoras mian unuan Esperanto-renkontiˆ
+la IJF-on en Italio. Tie Dorota, juna polino, ridetis al mi. Mi tiam nur mire rigardis ŝin, ĉar mi ne povis kredi, ke tiu rideto celis min. Eble iom poste, kiam ŝi denove ridetis, mi iomete reciprokis ĝin... mi ne scias.
 
-gon,
-
-la IJF-on en Italio. Tie Dorota, juna polino, ridetis al mi. Mi tiam nur mire rigardis ˆsin, ˆcar mi ne povis kredi, ke tiu rideto celis min. Eble iom poste, kiam ˆsi denove ridetis, mi iomete reciprokis ˆ
-
-gin... mi ne scias.
-
-Kaj en mia dua Esperanto-renkontiˆ
-
-go, la IJK en Zagreb, okazis io stranga. Mallonge post mia
+Kaj en mia dua Esperanto-renkontiĝo, la IJK en Zagreb, okazis io stranga. Mallonge post mia
 
 3.
 
 
-alveno mi revidis kaj salutis Gianna, kiun mi jam konis pro la IJF. ˆ
+alveno mi revidis kaj salutis Gianna, kiun mi jam konis pro la IJF. Ŝi montris al mi sian vangon,
 
-Si montris al mi sian vangon,
-
-kaj mi estis tute senkonsila. Post momento de embaraso mi supraˆe brakumis ˆsin. Mallonge poste mi vidis, kiel ˆsi lasis sin kisi de alia partoprenanto dum la revido. ˆ
-
-Cu ˆsi eble planis tion anka˘
+kaj mi estis tute senkonsila. Post momento de embaraso mi supraĵe brakumis ŝin. Mallonge poste mi vidis, kiel ŝi lasis sin kisi de alia partoprenanto dum la revido. Ĉu ŝi eble planis tion ankaŭ
 
 u kun
 
-mi? Mi dubis. Mi trovis min tiom malmulte aminda. ˆ
+mi? Mi dubis. Mi trovis min tiom malmulte aminda. Ŝi ja povas ŝati min maksimume pro tio, ke
 
-Si ja povas ˆsati min maksimume pro tio, ke
-
-mi parolas Esperanton - sed tion scipovas ja miliono da pliaj homoj en E˘
+mi parolas Esperanton - sed tion scipovas ja miliono da pliaj homoj en Eŭ
 
 uropo...
 
-Iom post iom mi komprenis, ke en Esperantujo la homoj ne estas tiom malvarmaj kiel en FRG. La kiso dum la salutado kaj adia˘
+Iom post iom mi komprenis, ke en Esperantujo la homoj ne estas tiom malvarmaj kiel en FRG. La kiso dum la salutado kaj adiaŭ
 
 uo simple estas bela gesto de afableco, kiu ne aparte multon signifas.
 
-Verˆsajne en multaj landoj la homoj ˆ
+Verŝajne en multaj landoj la homoj ĝenerale pli emas tuŝi, karesi kaj kisi unu la alian ol en FRG,
 
-generale pli emas tuˆsi, karesi kaj kisi unu la alian ol en FRG,
+kie multaj gepatroj tuŝas siajn infanojn nur dum batado.
 
-kie multaj gepatroj tuˆsas siajn infanojn nur dum batado.
+Fine, en renkontiĝo en Kiev en Ukrainio, mi renkontiĝas kun Joanna - polino el Wroclaw, kiu
 
-Fine, en renkontiˆ
+je la unua vido estas simpatia al mi kaj... Ŝi ridetas! Ĉiun fojon, kiam ni vidas unu la alian, mi
 
-go en Kiev en Ukrainio, mi renkontiˆ
+iom pli kuraĝe reciprokas tiun rideton. Dume mi ekscias, ke ŝi baldaŭ
 
-gas kun Joanna - polino el Wroclaw, kiu
+u edziniĝos al polo. Tio iom
 
-je la unua vido estas simpatia al mi kaj... ˆ
+seniluziigas min, sed nia simpatio restas. La lastan vesperon ni plene ĝuas la plezuron rigardi unu la
 
-Si ridetas! ˆ
-
-Ciun fojon, kiam ni vidas unu la alian, mi
-
-iom pli kuraˆ
-
-ge reciprokas tiun rideton. Dume mi ekscias, ke ˆsi balda˘
-
-u edziniˆ
-
-gos al polo. Tio iom
-
-seniluziigas min, sed nia simpatio restas. La lastan vesperon ni plene ˆ
-
-guas la plezuron rigardi unu la
-
-alian. Ni dancas kune, la˘
+alian. Ni dancas kune, laŭ
 
 u malrapida muziko, sentante la proksimecon kaj la varmon de la alia... Ni
 
-ridetas unu al la alia, kaj ˆsia rideto vekas en mi ˆ
+ridetas unu al la alia, kaj ŝia rideto vekas en mi ĝojon, kiu ĝojigas ankaŭ
 
-gojon, kiu ˆ
-
-gojigas anka˘
-
-u ˆsin ktp. - nia ˆ
-
-gojo fariˆ
-
-gas
+u ŝin ktp. - nia ĝojo fariĝas
 
 senlima...
 
 3.
 
 
-Post la reveno de tiu renkontiˆ
+Post la reveno de tiu renkontiĝo mi rimarkas, ke io ŝanĝiĝis en mi. Mi rigardas simpatiajn homojn
 
-go mi rimarkas, ke io ˆsanˆ
-
-giˆ
-
-gis en mi. Mi rigardas simpatiajn homojn
-
-ne plu time, sed ridetante. Verˆsajne iam, en mia frua infanaˆ
-
-go, mia patrino kelkfoje ridetis al mi, kaj
+ne plu time, sed ridetante. Verŝajne iam, en mia frua infanaĝo, mia patrino kelkfoje ridetis al mi, kaj
 
 mi reciprokis tion. Sed poste tiu kapablo mia falis al forgeso. Mi transprenis la emon de mia patro rigardi aliajn homojn kun serioza kaj skeptika mieno... Sed nun mi reakiris mian iaman kapablon, dank’ al Joanna.
 
-Du semajnojn poste, en semajnfina kafoklaˆco de Esperanto-Junularo Frankfurt, mi trovas bonegan okazon apliki mian relernitan kapablon. Kiam mi alvenas en la loˆ
+Du semajnojn poste, en semajnfina kafoklaĉo de Esperanto-Junularo Frankfurt, mi trovas bonegan okazon apliki mian relernitan kapablon. Kiam mi alvenas en la loĝejo de familio Seifert, kiu invitis
 
-gejo de familio Seifert, kiu invitis
-
-al tiu aranˆ
-
-go, mi trovas dekon da gejunuloj kolektiˆ
-
-gintaj ˆcirka˘
+al tiu aranĝo, mi trovas dekon da gejunuloj kolektiĝintaj ĉirkaŭ
 
 u granda tablo. Mi salutas la konatajn
 
-kaj nekonatajn partoprenantojn kaj rigardas ravite la vizaˆ
-
-gon de blondhara knabino.
+kaj nekonatajn partoprenantojn kaj rigardas ravite la vizaĝon de blondhara knabino.
 
 “Mi estas Manfred”, mi prezentas min en Esperanto.
 
-“Mi estas Sandra”, ˆsi respondas, kaj mi ˆ
+“Mi estas Sandra”, ŝi respondas, kaj mi ĝojas, ke mi povas sidiĝi sur seĝo vid-al-vide de ŝi.
 
-gojas, ke mi povas sidiˆ
+De tempo al tempo mi iomete ridetas al ŝi, kion ŝi reciprokas per afabla rigardo. Ŝi ne montriĝas
 
-gi sur seˆ
+malinklina... Plurfoje dum tiu tago tiu ludo ripetiĝas. Mi ŝatas malgrandajn Esperanto-aranĝojn,
 
-go vid-al-vide de ˆsi.
+se partoprenas almenaŭ
 
-De tempo al tempo mi iomete ridetas al ˆsi, kion ˆsi reciprokas per afabla rigardo. ˆ
-
-Si ne montriˆ
-
-gas
-
-malinklina... Plurfoje dum tiu tago tiu ludo ripetiˆ
-
-gas. Mi ˆsatas malgrandajn Esperanto-aranˆ
-
-gojn,
-
-se partoprenas almena˘
-
-u unu persono, kiun mi trovas tre simpatia. Oni da˘
+u unu persono, kiun mi trovas tre simpatia. Oni daŭ
 
 ure revidas unu la alian,
 
-sidas proksime a˘
+sidas proksime aŭ
 
 u vid-al-vide al la alia...
 
-La dimanˆcan matenon ni kune iras en parkon por ludi tie dum belega printempa vetero. Survoje mi agrable surpriziˆ
-
-gas, kiam Sandra alparolas min demandante pri mia profesio. Iomete ni inter-
+La dimanĉan matenon ni kune iras en parkon por ludi tie dum belega printempa vetero. Survoje mi agrable surpriziĝas, kiam Sandra alparolas min demandante pri mia profesio. Iomete ni inter-
 
 3.
 
 
-parolas pri niaj studfakoj, niaj loˆ
+parolas pri niaj studfakoj, niaj loĝlokoj, niaj familioj, nia lernado de Esperanto kaj partopreno en
 
-glokoj, niaj familioj, nia lernado de Esperanto kaj partopreno en
+Esperanto-aranĝoj. Feliĉe ankaŭ
 
-Esperanto-aranˆ
+u ŝi aliĝis jam al la IJK en Kerkrade post du monatoj...
 
-goj. Feliˆce anka˘
+Post la tagmanĝo ni ankoraŭ
 
-u ˆsi aliˆ
+u iomete sidas kune, kaj mi aŭ
 
-gis jam al la IJK en Kerkrade post du monatoj...
+udas Sandra rakonti al alia partoprenantino, ke jam post duona horo ŝi devos forveturi. Mi denove ridetas al ŝi - kaj jen... Ŝi vere
 
-Post la tagmanˆ
+reciprokas. Kvankam ŝia rideto aspektas iel mallarĝa, mi sentas min sufiĉe gaja kaj feliĉa. Iom poste
 
-go ni ankora˘
-
-u iomete sidas kune, kaj mi a˘
-
-udas Sandra rakonti al alia partoprenantino, ke jam post duona horo ˆsi devos forveturi. Mi denove ridetas al ˆsi - kaj jen... ˆ
-
-Si vere
-
-reciprokas. Kvankam ˆsia rideto aspektas iel mallarˆ
-
-ga, mi sentas min sufiˆce gaja kaj feliˆca. Iom poste
-
-Sandra adia˘
+Sandra adiaŭ
 
 uas nin.
 
 
-Gis revido en Kerkrade!”, mi diras post la adia˘
+Gis revido en Kerkrade!”, mi diras post la adiaŭ
 
-ua kiso, sen esti malgaja, ˆcar en mi jam naskiˆ
-
-gis
+ua kiso, sen esti malgaja, ĉar en mi jam naskiĝis
 
 plano...
 
-Feliˆce ni kompilis kaj fotokopiis liston de la partoprenantoj. Tuj post mia reveno mi komencas skribi leteron:
+Feliĉe ni kompilis kaj fotokopiis liston de la partoprenantoj. Tuj post mia reveno mi komencas skribi leteron:
 
 Kara Sandra,
 
-nun, kelkajn horojn post mia reveno de la kafoklaˆco en Frankfurt, mi iom beda˘
+nun, kelkajn horojn post mia reveno de la kafoklaĉo en Frankfurt, mi iom bedaŭ
 
 uras, ke tie ni du
 
-nur tre mallonge interparolis. Pri tio kulpas ˆcefe mi, ˆcar fakte ja estis vi, kiu komencis la solan veran interparolon inter ni. Kvankam ie profunde en mi ˆciam estas multege da pensoj, ideoj kaj sentoj, mi ne povas facile alparoli aliajn homojn kaj da˘
+nur tre mallonge interparolis. Pri tio kulpas ĉefe mi, ĉar fakte ja estis vi, kiu komencis la solan veran interparolon inter ni. Kvankam ie profunde en mi ĉiam estas multege da pensoj, ideoj kaj sentoj, mi ne povas facile alparoli aliajn homojn kaj daŭ
 
-urigi la konversacion tiel, ke ˆ
+urigi la konversacion tiel, ke ĝi fariĝu vigla kaj interesa.
 
-gi fariˆ
-
-gu vigla kaj interesa.
-
-Tiu problemo montriˆ
-
-gas precipe tiam, kiam mi ne estas kune kun nur unu alia persono, sed kun pli
+Tiu problemo montriĝas precipe tiam, kiam mi ne estas kune kun nur unu alia persono, sed kun pli
 
 3.
 
 
 da homoj en grupo.
 
-Tamen dank’ al Esperanto mi nun havas multajn kontaktojn; mi sentas min agnoskata kaj ˆsatata de ˆciuj. Sed unu granda deziro ankora˘
+Tamen dank’ al Esperanto mi nun havas multajn kontaktojn; mi sentas min agnoskata kaj ŝatata de ĉiuj. Sed unu granda deziro ankoraŭ
 
-u restis neplenumita: la revo vere konatiˆ
-
-gi kun simpatia
+u restis neplenumita: la revo vere konatiĝi kun simpatia
 
 knabino, ekhavi plenan, reciprokan konfidon kaj karesi unu la alian...
 
-Kaj ˆci-rilate mi nun - pardonu al mi la malfermecon! - pensas pri vi. Mi trovas vin, vian aspekton, vian karakteron kaj konduton ege rava kaj ˆcarma. Verˆsajne anka˘
+Kaj ĉi-rilate mi nun - pardonu al mi la malfermecon! - pensas pri vi. Mi trovas vin, vian aspekton, vian karakteron kaj konduton ege rava kaj ĉarma. Verŝajne ankaŭ
 
 u vi memoras la mallongan, tamen
 
-belegan kaj amba˘
+belegan kaj ambaŭ
 
-uflankan rideton inter ni du en la loˆ
-
-gejo de familio Seifert, mallonge anta˘
+uflankan rideton inter ni du en la loĝejo de familio Seifert, mallonge antaŭ
 
 u via
 
-forveturo. Por mi ˆ
-
-gi estas la plej bela rememoro pri tiu kafoklaˆco. Kaj kvankam mi ankora˘
+forveturo. Por mi ĝi estas la plej bela rememoro pri tiu kafoklaĉo. Kaj kvankam mi ankoraŭ
 
 u ne
 
-multon scias pri vi, mi pensas, ke ni tre bone harmonias la˘
+multon scias pri vi, mi pensas, ke ni tre bone harmonias laŭ
 
 u niaj interesoj kaj pensmanieroj...
 
-Mi ankora˘
+Mi ankoraŭ
 
-u aldonas multe da klarigoj, impresoj, opinioj, informoj... kaj fine, ankora˘
+u aldonas multe da klarigoj, impresoj, opinioj, informoj... kaj fine, ankoraŭ
 
 u la saman
 
-vesperon, mi biciklas al la ˆcefa poˆstoficejo por forsendi la finfine 6-paˆ
+vesperon, mi biciklas al la ĉefa poŝtoficejo por forsendi la finfine 6-paĝan leteron. Mi plu sentas min
 
-gan leteron. Mi plu sentas min
+feliĉa; mi ĝoje atendas la venontajn tagojn. Ĉio plaĉas al mi. Kvankam la universitataj prelegoj estas
 
-feliˆca; mi ˆ
+tedaj kaj sekaj kiel antaŭ
 
-goje atendas la venontajn tagojn. ˆ
+ue, mi subite trovas ilin agrablaj kaj eĉ povas iomete pli bone koncentriĝi
 
-Cio plaˆcas al mi. Kvankam la universitataj prelegoj estas
-
-tedaj kaj sekaj kiel anta˘
-
-ue, mi subite trovas ilin agrablaj kaj eˆc povas iomete pli bone koncentriˆ
-
-gi
-
-ol kutime. La manˆ
-
-gaˆoj en la studenta manˆ
-
-gejo gustas pli bone ol iam ajn anta˘
+ol kutime. La manĝaĵoj en la studenta manĝejo gustas pli bone ol iam ajn antaŭ
 
 ue.
 
-Revenante de la universitato, mi ˆciutagmeze malplenigas mian leterkeston kaj ˆciufoje fariˆ
+Revenante de la universitato, mi ĉiutagmeze malplenigas mian leterkeston kaj ĉiufoje fariĝas iom
 
-gas iom
+pli malgaja, ĉar ne troviĝas en ĝi letero de Sandra. Post unu semajno mi sentas min jam multe pli
 
-pli malgaja, ˆcar ne troviˆ
-
-gas en ˆ
-
-gi letero de Sandra. Post unu semajno mi sentas min jam multe pli
-
-malfeliˆca ol kutime. La letero ja certe estis de la komenco ˆ
-
-gis la fino afabla, sed tamen eble io en ˆ
-
-gi
+malfeliĉa ol kutime. La letero ja certe estis de la komenco ĝis la fino afabla, sed tamen eble io en ĝi
 
 3.
 
 
-malplaˆcis al ˆsi. Verˆsajne mi estis tro malferma.
+malplaĉis al ŝi. Verŝajne mi estis tro malferma.
 
-Mi ne plu ˆ
+Mi ne plu ĝojas, sed timas revidi ŝin en la IJK en Kerkrade. Ŝi povus esti ofendita aŭ
 
-gojas, sed timas revidi ˆsin en la IJK en Kerkrade. ˆ
+u eĉ iomete
 
-Si povus esti ofendita a˘
+koleri kontraŭ
 
-u eˆc iomete
+u mi. Feliĉe mi unue veturos al la junulara renkontiĝo en Ostrava en Ĉeĥio. Eble mi ja
 
-koleri kontra˘
+tie enamiĝos, kaj en Kerkrade ĉio ne plu gravos por mi...
 
-u mi. Feliˆce mi unue veturos al la junulara renkontiˆ
-
-go en Ostrava en ˆ
-
-Ceˆ
-
-hio. Eble mi ja
-
-tie enamiˆ
-
-gos, kaj en Kerkrade ˆcio ne plu gravos por mi...
-
-Kelkajn semajnojn poste mi partoprenas en la renkontiˆ
-
-go en Ostrava. En la unua vespero mi
+Kelkajn semajnojn poste mi partoprenas en la renkontiĝo en Ostrava. En la unua vespero mi
 
 
-gojas revidi geamikojn de anta˘
+gojas revidi geamikojn de antaŭ
 
-uaj renkontiˆ
+uaj renkontiĝoj - precipe kelkajn sovetianojn, kiujn mi jam konas pro
 
-goj - precipe kelkajn sovetianojn, kiujn mi jam konas pro
-
-la aranˆ
-
-go en Kiev - kaj konatiˆ
-
-gas kun novaj homoj. Irante de mia ˆcambro al la herbejo, sur kiu
+la aranĝo en Kiev - kaj konatiĝas kun novaj homoj. Irante de mia ĉambro al la herbejo, sur kiu
 
 okazu la interkonaj ludoj, mi renkontas knabinon, kiun mi je la unua vido trovas ege simpatia. Ni tuj ridetas unu al la alia.
 
 “Saluton... Mi estas Manfred, el FRG.”
 
-“Mi estas Beata el Pollando”, ˆsi respondas, kaj post mallonga silentado ˆsi rakontas:
+“Mi estas Beata el Pollando”, ŝi respondas, kaj post mallonga silentado ŝi rakontas:
 
-“Mi estas ankora˘
+“Mi estas ankoraŭ
 
 u komencantino... Mi studas en Wroclaw.”
 
-Tiu urbonomo tuj memorigas min pri Joanna, kun kiu mi interˆsanˆ
+Tiu urbonomo tuj memorigas min pri Joanna, kun kiu mi interŝanĝis jam plurajn afablajn leterojn
 
-gis jam plurajn afablajn leterojn
+post la renkontiĝo en Kiev. Sed antaŭ
 
-post la renkontiˆ
+u ol mi povas demandi ŝin, ĉu ŝi konas Joanna, Beata jam
 
-go en Kiev. Sed anta˘
-
-u ol mi povas demandi ˆsin, ˆcu ˆsi konas Joanna, Beata jam
-
-da˘
+daŭ
 
 urigas:
 
-“Joanna rakontis al mi pri vi.” Mi miras, sed memoras, ke mi ja skribis al Joanna, ke mi venos al Ostrava, kie ˆsi beda˘
+“Joanna rakontis al mi pri vi.” Mi miras, sed memoras, ke mi ja skribis al Joanna, ke mi venos al Ostrava, kie ŝi bedaŭ
 
-urinde ne povas partopreni. Kaj scivole, pli ˆserce ol serioze, mi demandas
+urinde ne povas partopreni. Kaj scivole, pli ŝerce ol serioze, mi demandas
 
 3.
 
 
 Beata:
 
-“Kaj kion ˆsi rakontis pri mi?”
+“Kaj kion ŝi rakontis pri mi?”
 
 Beata longe pripensas kaj fine respondas:
 
 
 Si diris... ke bone.”
 
-Ni denove ridetas unu al la alia; poste ni interparolas iomete pri niaj studfakoj, niaj estontaj profesioj... Sed kun granda beda˘
+Ni denove ridetas unu al la alia; poste ni interparolas iomete pri niaj studfakoj, niaj estontaj profesioj... Sed kun granda bedaŭ
 
-uro mi vidas, kiom malfacile estas ankora˘
+uro mi vidas, kiom malfacile estas ankoraŭ
 
-u por ˆsi esprimi sin en
+u por ŝi esprimi sin en
 
 Esperanto.
 
-“Mi lernas Esperanton... tri monatoj.”, ˆsi diras.
+“Mi lernas Esperanton... tri monatoj.”, ŝi diras.
 
-“Post ses semajnoj mi veturos al via lando”, mi rakontas malrapide. “ ˆ
-
-Cu anka˘
+“Post ses semajnoj mi veturos al via lando”, mi rakontas malrapide. “ Ĉu ankaŭ
 
 u vi partoprenos
 
-en la renkontiˆ
+en la renkontiĝo en Toru’n?”
 
-go en Toru’n?”
+“Ho, jes!”, ŝi diras, kaj mi havas la agrablan impreson, ke ankaŭ
 
-“Ho, jes!”, ˆsi diras, kaj mi havas la agrablan impreson, ke anka˘
+u ŝi ĝojas pri tio, ke ni tie revidos
 
-u ˆsi ˆ
+unu la alian, kaj eble tie povos jam pli bone interkompreniĝi...
 
-gojas pri tio, ke ni tie revidos
+Fine sur la herbejo komenciĝas la ludoj, kaj ni disiĝas.
 
-unu la alian, kaj eble tie povos jam pli bone interkompreniˆ
+Dum la tuta semajno ni ne plu vere interparolas. Beata pasigas la tempon kune kun aliaj poloj, kaj mi havas sufiĉe da kontaktoj kun sovetianoj, hungaroj, GDR-anoj kaj ĉeĥoj. Sed ĉiam, kiam
 
-gi...
+ni vidas nin reciproke, ni ridetas unu al la alia - kvazaŭ
 
-Fine sur la herbejo komenciˆ
-
-gas la ludoj, kaj ni disiˆ
-
-gas.
-
-Dum la tuta semajno ni ne plu vere interparolas. Beata pasigas la tempon kune kun aliaj poloj, kaj mi havas sufiˆce da kontaktoj kun sovetianoj, hungaroj, GDR-anoj kaj ˆceˆ
-
-hoj. Sed ˆciam, kiam
-
-ni vidas nin reciproke, ni ridetas unu al la alia - kvaza˘
-
-u ni amba˘
+u ni ambaŭ
 
 u scius, ke tio estas nia sola ebleco
 
-esprimi afablajn sentojn sen riski miskomprenon. Mi ˆsategas ˆsian belegan, vastan, varman, elkoran rideton, kaj anta˘
+esprimi afablajn sentojn sen riski miskomprenon. Mi ŝategas ŝian belegan, vastan, varman, elkoran rideton, kaj antaŭ
 
-uˆ
-
-gojas revidi ˆsin kaj vere interparoli kun ˆsi en Pollando. Kaj mi planas anta˘
+uĝojas revidi ŝin kaj vere interparoli kun ŝi en Pollando. Kaj mi planas antaŭ
 
 ue
 
 3.
 
 
-surprizi ˆsin per letero...
+surprizi ŝin per letero...
 
-En la anta˘
+En la antaŭ
 
-ulasta tago mi memoras, ke mi ankora˘
+ulasta tago mi memoras, ke mi ankoraŭ
 
-u ne havas ˆsian adreson. Post la vespermanˆ
+u ne havas ŝian adreson. Post la vespermanĝo
 
-go
+ni ĉiuj kolektiĝas por fari grupan foton, kaj tiam mi subite vidas bonan okazon... Mi iras al ŝi,
 
-ni ˆciuj kolektiˆ
+elpoŝigas skribilon kaj paperpecon, kaj demandas ŝin:
 
-gas por fari grupan foton, kaj tiam mi subite vidas bonan okazon... Mi iras al ˆsi,
+“Beata, ĉu vi povus doni al mi vian adreson?”
 
-elpoˆsigas skribilon kaj paperpecon, kaj demandas ˆsin:
+“Ho, jes!”, ŝi respondas gaje, kvazaŭ
 
-“Beata, ˆcu vi povus doni al mi vian adreson?”
+u tio estus io, kion ni nepre ne rajtis forgesi. Ŝi ekskribas
 
-“Ho, jes!”, ˆsi respondas gaje, kvaza˘
+kaj fine redonas al mi la paperpecon. Mi donas al ŝi jam preparitan slipon kun mia adreso, kaj ni dankas unu al la alia.
 
-u tio estus io, kion ni nepre ne rajtis forgesi. ˆ
+“Mi tutcerte skribos al vi, Beata”, mi pensas, vidante ŝian ĝojon pri tiu adresinterŝanĝo. Sed
 
-Si ekskribas
+mi preferas ne malkaŝi tiun intencon al ŝi. Kontente mi rigardas ŝian adreson, skribitan per bela, dekstren klinita, flua kaj bone legebla manskribo.
 
-kaj fine redonas al mi la paperpecon. Mi donas al ˆsi jam preparitan slipon kun mia adreso, kaj ni dankas unu al la alia.
+“Estis bona ideo aliĝi al la renkontiĝo en Toru’n.”
 
-“Mi tutcerte skribos al vi, Beata”, mi pensas, vidante ˆsian ˆ
+Tri tagojn poste komenciĝas la IJK en Kerkrade. Sandra intertempe fariĝis iom indiferenta por
 
-gojon pri tiu adresinterˆsanˆ
+mi. Ŝi ja neniel estas komparebla kun Beata. Ŝiaj avantaĝoj estas, ke ŝi estas germanino kaj loĝas pli
 
-go. Sed
-
-mi preferas ne malkaˆsi tiun intencon al ˆsi. Kontente mi rigardas ˆsian adreson, skribitan per bela, dekstren klinita, flua kaj bone legebla manskribo.
-
-“Estis bona ideo aliˆ
-
-gi al la renkontiˆ
-
-go en Toru’n.”
-
-Tri tagojn poste komenciˆ
-
-gas la IJK en Kerkrade. Sandra intertempe fariˆ
-
-gis iom indiferenta por
-
-mi. ˆ
-
-Si ja neniel estas komparebla kun Beata. ˆ
-
-Siaj avantaˆ
-
-goj estas, ke ˆsi estas germanino kaj loˆ
-
-gas pli
-
-proksime al mi... Sed pli gravas la koro de la homoj. Dum du monatoj mi vane atendis respondon al mia letero; unue senpacience, poste mi ne plu a˘
+proksime al mi... Sed pli gravas la koro de la homoj. Dum du monatoj mi vane atendis respondon al mia letero; unue senpacience, poste mi ne plu aŭ
 
 udacis esperi...
 
 Mi alvenas en la kongresejo kune kun grupeto de aliaj FRG-anoj, kiujn mi hazarde renkontis en 3.
 
 
-la stacidomo de Aachen. Kaj tuj mi ekvidas Sandra. ˆ
+la stacidomo de Aachen. Kaj tuj mi ekvidas Sandra. Ŝi rigardas min afable; ŝi neniel koleras al mi!
 
-Si rigardas min afable; ˆsi neniel koleras al mi!
+Eĉ male!
 
-Eˆc male!
+“Saluton, Manfred!”, ŝi diras en gaja, iel entuziasma tono, kvazaŭ
 
-“Saluton, Manfred!”, ˆsi diras en gaja, iel entuziasma tono, kvaza˘
-
-u ˆsi vere ˆ
-
-gojus revidi min. Ni
+u ŝi vere ĝojus revidi min. Ni
 
 mallonge kisas unu la alian, kaj fine Sandra salutas kelkajn aliajn homojn kaj iomete interparolas kun ili.
 
-Mi restas en la proksimeco, rigardante ˆsin iomete. Fine, post kiam ˆsi finis la salutadon, Sandra rigardas al mi. Vidante, ke neniu nin observas, ˆsi subite alparolas min:
+Mi restas en la proksimeco, rigardante ŝin iomete. Fine, post kiam ŝi finis la salutadon, Sandra rigardas al mi. Vidante, ke neniu nin observas, ŝi subite alparolas min:
 
 “Mi ja estis tre surprizita, kiam mi ricevis vian leteron!”
 
-“Kiamaniere surprizita?”, mi demandas ˆsin por ekscii, ˆcu ˆsi estis almena˘
+“Kiamaniere surprizita?”, mi demandas ŝin por ekscii, ĉu ŝi estis almenaŭ
 
 u agrable surprizita.
 
-“Surprizita, ˆcar mi tute ne supozis, ke vi skribus al mi.”
+“Surprizita, ĉar mi tute ne supozis, ke vi skribus al mi.”
 
 “Kaj kiel vi pensas pri tiu letero?”
 
-“Mi fakte ja volis reskribi al vi. Sed mi ne havis multe da tempo tiam. Estas malfacile diri tion nun... sed: Mi ne bezonas amikon. Krome mi ja ankora˘
+“Mi fakte ja volis reskribi al vi. Sed mi ne havis multe da tempo tiam. Estas malfacile diri tion nun... sed: Mi ne bezonas amikon. Krome mi ja ankoraŭ
 
-u preska˘
+u preskaŭ
 
 u ne konas vin.”
 
 “Jes, mi akceptas tion...”
 
-Kaj ni disiˆ
+Kaj ni disiĝas. Ŝiaj vortoj ne aparte malĝojigas min, ĉar mi ja ne plu atendis de ŝi tian reagon,
 
-gas. ˆ
+kian mi origine esperis. Mi sentas min senŝarĝita pro tio, ke ŝia reago estas almenaŭ
 
-Siaj vortoj ne aparte malˆ
-
-gojigas min, ˆcar mi ja ne plu atendis de ˆsi tian reagon,
-
-kian mi origine esperis. Mi sentas min senˆsarˆ
-
-gita pro tio, ke ˆsia reago estas almena˘
-
-u afabla. Ankora˘
+u afabla. Ankoraŭ
 
 u
 
-longe mi pensas pri ˆsia frazo “Mi ne bezonas amikon.”: Mi ne postulas, ke vi neglektu viajn proprajn bezonojn kaj dezirojn. Sed espereble vi pensas anka˘
+longe mi pensas pri ŝia frazo “Mi ne bezonas amikon.”: Mi ne postulas, ke vi neglektu viajn proprajn bezonojn kaj dezirojn. Sed espereble vi pensas ankaŭ
 
-u pri tiuj de aliaj homoj. Ne gravas nur, ˆcu vi
+u pri tiuj de aliaj homoj. Ne gravas nur, ĉu vi
 
 3.
 
 
-bezonas amikon, sed anka˘
+bezonas amikon, sed ankaŭ
 
-u, ˆcu iu bezonas vin...
+u, ĉu iu bezonas vin...
 
-Tamen tiuj pensoj ne vere plaˆcas al mi.
+Tamen tiuj pensoj ne vere plaĉas al mi.
 
-Post mia reveno de la IJK en Kerkrade mi tuj komencas skribi leteron al Beata. Mi memoras, ke estas relative malfacile skribi leteron al persono, kun kiu oni ankora˘
+Post mia reveno de la IJK en Kerkrade mi tuj komencas skribi leteron al Beata. Mi memoras, ke estas relative malfacile skribi leteron al persono, kun kiu oni ankoraŭ
 
 u ne multe interparolis kaj
 
-ne havas multajn komunajn travivaˆojn. Mi povas rakonti al Beata iom pri mi; mi povas sciigi al ˆsi miajn impresojn pri la IJK en Kerkrade. Ne estas konsilinde jam nun klare diri al ˆsi, ke mi ege ˆsatus enamiˆ
+ne havas multajn komunajn travivaĵojn. Mi povas rakonti al Beata iom pri mi; mi povas sciigi al ŝi miajn impresojn pri la IJK en Kerkrade. Ne estas konsilinde jam nun klare diri al ŝi, ke mi ege ŝatus enamiĝi al ŝi. Tiom ĉarma knabino ja eble - aŭ
 
-gi al ˆsi. Tiom ˆcarma knabino ja eble - a˘
+u eĉ verŝajne - jam havas amikon en Pollando,
 
-u eˆc verˆsajne - jam havas amikon en Pollando,
+aŭ
 
-a˘
+u povus facile ekhavi tian amikon. Ŝi verŝajne ankaŭ
 
-u povus facile ekhavi tian amikon. ˆ
-
-Si verˆsajne anka˘
-
-u ne ˆsatas efemerajn amrilatojn por la da˘
+u ne ŝatas efemerajn amrilatojn por la daŭ
 
 uro
 
-de unu renkontiˆ
-
-go, sed preferas longda˘
+de unu renkontiĝo, sed preferas longdaŭ
 
 uran, profundan amikecon. Tie malhelpas la distanco inter
 
-FRG kaj Pollando, dum ˆsi certe estus tro modesta por preferi amaton el riˆca lando...
+FRG kaj Pollando, dum ŝi certe estus tro modesta por preferi amaton el riĉa lando...
 
-Mi do nur iomete alludu, ke mi trovas ˆsin simpatia kaj ke mi ne havas amikinon...
+Mi do nur iomete alludu, ke mi trovas ŝin simpatia kaj ke mi ne havas amikinon...
 
 Kara Beata,
 
@@ -4716,241 +3368,163 @@ post mia reveno de la IJK en Kerkrade mi nun trovis la necesan tempon por realig
 
 adreso.
 
-Tie en Ostrava ni ja beda˘
+Tie en Ostrava ni ja bedaŭ
 
-urinde ne multe interparolis. Unu el la ka˘
+urinde ne multe interparolis. Unu el la kaŭ
 
 uzoj eble estis, ke vi tiam
 
-ankora˘
+ankoraŭ
 
-u ne tute flue parolis Esperanton; sed ekzistas anka˘
+u ne tute flue parolis Esperanton; sed ekzistas ankaŭ
 
-u alia, verˆsajne pli grava kialo: Kiel vi
+u alia, verŝajne pli grava kialo: Kiel vi
 
-certe rimarkis, mi estas tre trankvila homo. Tiu problemo koncernas min jam ekde mia infanaˆ
+certe rimarkis, mi estas tre trankvila homo. Tiu problemo koncernas min jam ekde mia infanaĝo
 
-go
+kaj ankoraŭ
 
-kaj ankora˘
+u hodiaŭ
 
-u hodia˘
+u kelkfoje malhelpas al mi vere konatiĝi kun homoj, kiujn mi trovas simpatiaj...
 
-u kelkfoje malhelpas al mi vere konatiˆ
-
-gi kun homoj, kiujn mi trovas simpatiaj...
-
-Tamen, entute mi estas relative kontenta pri la renkontiˆ
-
-go en Ostrava. Mi ja havis sufiˆce da
+Tamen, entute mi estas relative kontenta pri la renkontiĝo en Ostrava. Mi ja havis sufiĉe da
 
 longaj interparoloj kun aliaj (plejparte parolemaj) partoprenantoj kaj do ne ofte sentis min sola.
 
-Kaj via belega, varma rideto apartenas al miaj plej belaj rememoroj pri tiu aranˆ
+Kaj via belega, varma rideto apartenas al miaj plej belaj rememoroj pri tiu aranĝo.
 
-go.
+La posta IJK iomete malpli plaĉis al mi...
 
-La posta IJK iomete malpli plaˆcis al mi...
+Mi skribas ankoraŭ
 
-Mi skribas ankora˘
+u iom pri la kongreso kaj pri mi, ĝis fine mi enpoŝtigas la leteron. Restas kvar
 
-u iom pri la kongreso kaj pri mi, ˆ
-
-gis fine mi enpoˆstigas la leteron. Restas kvar
-
-semajnoj ˆ
-
-gis nia revido, kaj letero de FRG al Pollando a˘
+semajnoj ĝis nia revido, kaj letero de FRG al Pollando aŭ
 
 u inverse kutime bezonas du semajnojn.
 
-Verˆsajne mi do ne povos ricevi respondon de ˆsi jam anta˘
+Verŝajne mi do ne povos ricevi respondon de ŝi jam antaŭ
 
 u nia revido...
 
-Semajnon poste mi trovas en mia leterkesto poˆstkarton kun “koraj salutoj el Wroclaw”. ˆ
+Semajnon poste mi trovas en mia leterkesto poŝtkarton kun “koraj salutoj el Wroclaw”. Ŝi do tuj
 
-Si do tuj
+post sia reveno pensis pri mi! Kaj fine, post du pliaj semajnoj, mi trovas leteron. Ĉu ŝi vere jam
 
-post sia reveno pensis pri mi! Kaj fine, post du pliaj semajnoj, mi trovas leteron. ˆ
-
-Cu ˆsi vere jam
-
-respondis? Mi malfermas ˆ
-
-gin scivole kaj eklegas:
+respondis? Mi malfermas ĝin scivole kaj eklegas:
 
 3.
 
 
 Kara Manfred,
 
-mi ricevis hodia˘
+mi ricevis hodiaŭ
 
-u vian leteron. ˆ
+u vian leteron. Ĝi estas por mi ege plezura surprizo, ĉar mi skribis al vi nur
 
-Gi estas por mi ege plezura surprizo, ˆcar mi skribis al vi nur
+poŝtkarton kaj ricevas de vi longan kaj tre agrablan leteron.
 
-poˆstkarton kaj ricevas de vi longan kaj tre agrablan leteron.
+Ankaŭ
 
-Anka˘
-
-u la˘
+u laŭ
 
 u mia opinio restado en Ostrava estis tre agrabla, sed por mi granda malhelpo estis
 
-manko de lingvokono. Do, nun mi lernas iomete... iomete, ˆcar nun mi pasigas tempon hejme kaj mi havas malmulte da tempo. Miaj gepatroj havas grandan ˆ
+manko de lingvokono. Do, nun mi lernas iomete... iomete, ĉar nun mi pasigas tempon hejme kaj mi havas malmulte da tempo. Miaj gepatroj havas grandan ĝardenon.
 
-gardenon.
+Vi skribas, ke vi estas tre trankvila homo kaj ke tio estas por vi problemo. Sed mi pensas, ke problemoj ofte ne ekzistas. Mi ekzemple ŝatas trankvilajn homojn (kaj ne nur mi). Vi estas iomete nekuraĝa homo, sed ŝajnas al mi, ke vi estas interesa kaj tre simpatia. Vi povas facile konatiĝi kun
 
-Vi skribas, ke vi estas tre trankvila homo kaj ke tio estas por vi problemo. Sed mi pensas, ke problemoj ofte ne ekzistas. Mi ekzemple ˆsatas trankvilajn homojn (kaj ne nur mi). Vi estas iomete nekuraˆ
+aliaj nekuraĝaj, sed interesaj homoj. Do vi vidas, ke nekuraĝo ne ĉiam estas malavantaĝo! Ne estu
 
-ga homo, sed ˆsajnas al mi, ke vi estas interesa kaj tre simpatia. Vi povas facile konatiˆ
-
-gi kun
-
-aliaj nekuraˆ
-
-gaj, sed interesaj homoj. Do vi vidas, ke nekuraˆ
-
-go ne ˆciam estas malavantaˆ
-
-go! Ne estu
-
-malgaja. La mondo estas plena de ˆ
-
-gojo, ni nur ne rimarkas ˆ
-
-gin.
+malgaja. La mondo estas plena de ĝojo, ni nur ne rimarkas ĝin.
 
 
 Cu mi iomete konsolis vin?
 
-Ho, estas jam tre malfrue! Mi devas fini mian leteron. Mi timas, ke beda˘
+Ho, estas jam tre malfrue! Mi devas fini mian leteron. Mi timas, ke bedaŭ
 
 urinde mi ne skribas sen
 
-erraroj. Tamen mi kalkulas je via kompreno. Ankora˘
+erraroj. Tamen mi kalkulas je via kompreno. Ankoraŭ
 
-ufoje mi dankas al vi kaj ˆ
-
-gis la revido
+ufoje mi dankas al vi kaj ĝis la revido
 
 Beata
 
 3.
 
 
-Mirigite mi relegas la plej interesajn frazojn. “Mi ekzemple ˆsatas trankvilajn homojn.” Neniam mi a˘
+Mirigite mi relegas la plej interesajn frazojn. “Mi ekzemple ŝatas trankvilajn homojn.” Neniam mi aŭ
 
-udis ion tian en Germanio. Male, ˆci tie ˆciuj diris, ke mi devas ˆsanˆ
+udis ion tian en Germanio. Male, ĉi tie ĉiuj diris, ke mi devas ŝanĝi min. Eĉ mia patrino, kiu de
 
-gi min. Eˆc mia patrino, kiu de
-
-la unua ˆ
-
-gis la deka klaso ˆciam iris al la konsultaj horoj por gepatroj kaj ˆciam devis a˘
+la unua ĝis la deka klaso ĉiam iris al la konsultaj horoj por gepatroj kaj ĉiam devis aŭ
 
 udi la samon.
 
 
-Cu en la elementa lernejo, ˆcu en la gimnazio - la instruistoj ˆciam diris, ke mi estas bona lernanto, sed tro trankvila. Mi devas plivigliˆ
-
-gi. Kaj la samklasanoj, kiuj ˆciam sentigis al mi, ke ili ˆsatas nur
+Cu en la elementa lernejo, ĉu en la gimnazio - la instruistoj ĉiam diris, ke mi estas bona lernanto, sed tro trankvila. Mi devas plivigliĝi. Kaj la samklasanoj, kiuj ĉiam sentigis al mi, ke ili ŝatas nur
 
 parolemajn, spritajn homojn, kiuj plibonigas la etoson...
 
-Mi spertis, kiom doloriga - ˆcar vana - povas esti la provo ˆsanˆ
+Mi spertis, kiom doloriga - ĉar vana - povas esti la provo ŝanĝi sian karakteron. Kaj nun tiu
 
-gi sian karakteron. Kaj nun tiu
+polino skribas simple, ke ŝi ŝatas trankvilajn homojn! Ŝi ŝatas min tia, kia mi estas! Kaj kiom bela
 
-polino skribas simple, ke ˆsi ˆsatas trankvilajn homojn! ˆ
+estas la frazo “La mondo estas plena de ĝojo, ni nur ne rimarkas ĝin!” Ĝis nun mi ĉiam vidis la
 
-Si ˆsatas min tia, kia mi estas! Kaj kiom bela
+negativajn flankojn de ĉio - do ne estas mirinde, ke mi ne sentis min feliĉa!
 
-estas la frazo “La mondo estas plena de ˆ
+Kaj kun plej granda intereso mi relegas la frazon “Vi estas iomete nekuraĝa homo, sed ŝajnas al
 
-gojo, ni nur ne rimarkas ˆ
+mi, ke vi estas interesa kaj tre simpatia.” Tio estas belega komplimento. Ĉu mi eĉ povas konkludi
 
-gin!” ˆ
+el tio, ke ŝi povus imagi enamiĝi al mi, se mi havus la kuraĝon por fari la necesajn paŝojn? Mi ne
 
-Gis nun mi ˆciam vidis la
+scias... Sed neniam tiom ĝojigis min letero. Ŝi vortigas siajn pensojn trafe kaj elegante; ŝi skribas
 
-negativajn flankojn de ˆcio - do ne estas mirinde, ke mi ne sentis min feliˆca!
-
-Kaj kun plej granda intereso mi relegas la frazon “Vi estas iomete nekuraˆ
-
-ga homo, sed ˆsajnas al
-
-mi, ke vi estas interesa kaj tre simpatia.” Tio estas belega komplimento. ˆ
-
-Cu mi eˆc povas konkludi
-
-el tio, ke ˆsi povus imagi enamiˆ
-
-gi al mi, se mi havus la kuraˆ
-
-gon por fari la necesajn paˆsojn? Mi ne
-
-scias... Sed neniam tiom ˆ
-
-gojigis min letero. ˆ
-
-Si vortigas siajn pensojn trafe kaj elegante; ˆsi skribas
-
-per pli bona stilo ol multaj poloj, kiuj parolas Esperanton jam ekde kvin a˘
+per pli bona stilo ol multaj poloj, kiuj parolas Esperanton jam ekde kvin aŭ
 
 u dek jaroj! La timo esti
 
-farinta errarojn kredigas al mi, ke ˆsi vere verkis la leteron tute sola.
+farinta errarojn kredigas al mi, ke ŝi vere verkis la leteron tute sola.
 
-Kaj kiom rapide ˆsi respondis! Beda˘
+Kaj kiom rapide ŝi respondis! Bedaŭ
 
-urinde tamen ne restas sufiˆce da tempo por reskribi. Jam
+urinde tamen ne restas sufiĉe da tempo por reskribi. Jam
 
-post unu semajno ni revidos unu la alian. Neniam mi tiom anta˘
+post unu semajno ni revidos unu la alian. Neniam mi tiom antaŭ
 
-uˆ
-
-gojis pri Esperanto-renkontiˆ
-
-go!
+uĝojis pri Esperanto-renkontiĝo!
 
 4.
 
-Post preska˘
+Post preskaŭ
 
-u sendorma nokto en kuˆsvagono mi vendrede matene alvenas en la stacidomo Berlin
+u sendorma nokto en kuŝvagono mi vendrede matene alvenas en la stacidomo Berlin
 
-Zoo, kie mi devas ˆsanˆ
+Zoo, kie mi devas ŝanĝi en trajnon al Pollando. Mi pensis, ke por tiu trajno ne necesas rezervi
 
-gi en trajnon al Pollando. Mi pensis, ke por tiu trajno ne necesas rezervi
-
-sidlokon. Estas ja trajno sen rezervodevo, kaj verˆsajne fine de a˘
+sidlokon. Estas ja trajno sen rezervodevo, kaj verŝajne fine de aŭ
 
 ugusto ne multaj homoj veturas al
 
 Pollando...
 
-Sed, vidante la homamason, kiu staras kune kun mi ˆce la kajo atendante la enveturon de la trajno al Varsovio, mi ekhavas malbonan anta˘
+Sed, vidante la homamason, kiu staras kune kun mi ĉe la kajo atendante la enveturon de la trajno al Varsovio, mi ekhavas malbonan antaŭ
 
-usenton. ˆ
+usenton. Ĉar mi staras ĉe oportuna loko, mi rapide povas
 
-Car mi staras ˆce oportuna loko, mi rapide povas
+entrajniĝi - kaj trovas iom da spaco en la koridoro. Sed tiu spaco daŭ
 
-entrajniˆ
+ure malpliiĝas... Jam staras
 
-gi - kaj trovas iom da spaco en la koridoro. Sed tiu spaco da˘
+kvindeko da poloj kune kun mi en la koridoro. Mi vidas, ke multaj el ili kunportas kvin aŭ
 
-ure malpliiˆ
+u eĉ pli
 
-gas... Jam staras
-
-kvindeko da poloj kune kun mi en la koridoro. Mi vidas, ke multaj el ili kunportas kvin a˘
-
-u eˆc pli
-
-da grandaj kofroj a˘
+da grandaj kofroj aŭ
 
 u kartonskatolegoj el la okcidento.
 
@@ -4961,239 +3535,177 @@ Mallonge post la forveturo ni atingas la orientberlinan stacidomon Berlin Friedr
 
 “Tie ni ne povas trairi”, diras GDR-a doganisto al sia kolego. Tiu eniras kaj krias al mi kaj la poloj starantaj apud mi en la koridoro:
 
-“Eksteren! ˆ
+“Eksteren! Ĉio eksteren! Kun paszport eksteren! Bagaz restas ene!”
 
-Cio eksteren! Kun paszport eksteren! Bagaz restas ene!”
-
-Ekstere ˆce la kontrolo alia doganisto mirigite rigardas min, ekvidante mian FRG-an pasporton:
+Ekstere ĉe la kontrolo alia doganisto mirigite rigardas min, ekvidante mian FRG-an pasporton:
 
 
-Cu vi anka˘
+Cu vi ankaŭ
 
 u staras en la koridoro?”
 
 “Jes.”
 
-“Sed tiam mi ja estus elˆetinta la polojn. Vi ja certe havas lokbileton!”
+“Sed tiam mi ja estus elĵetinta la polojn. Vi ja certe havas lokbileton!”
 
-Tio anka˘
+Tio ankaŭ
 
-u ne tute plaˆcas al mi, sed feliˆce li ne estas tiom malafabla.
+u ne tute plaĉas al mi, sed feliĉe li ne estas tiom malafabla.
 
-Mi reiras en la koridoron. Iam tiuj kontroloj malaperos. Verˆsajne mi ankora˘
+Mi reiras en la koridoron. Iam tiuj kontroloj malaperos. Verŝajne mi ankoraŭ
 
 u travivos tempon,
 
-kiam ˆcio estos tiel, kiel dum hodia˘
+kiam ĉio estos tiel, kiel dum hodiaŭ
 
-ua trajna veturo de FRG al Francio a˘
+ua trajna veturo de FRG al Francio aŭ
 
-u Italio: Kutime ˆciu trovas
+u Italio: Kutime ĉiu trovas
 
-sidlokon, oni ne plu bezonas vizon kaj ofte eˆc ne devas montri la pasporton. Kaj eble mi tiam povos interparoli en Esperanto kun miaj fremdaj polaj kunvojaˆ
+sidlokon, oni ne plu bezonas vizon kaj ofte eĉ ne devas montri la pasporton. Kaj eble mi tiam povos interparoli en Esperanto kun miaj fremdaj polaj kunvojaĝantoj...
 
-gantoj...
+Ankoraŭ
 
-Ankora˘
+u ses horojn ĝis la alveno en Pozna’n, kie mi denove devos ŝanĝi la trajnon. Apud mi
 
-u ses horojn ˆ
+multaj poloj fumas cigaredojn; malgraŭ
 
-gis la alveno en Pozna’n, kie mi denove devos ˆsanˆ
-
-gi la trajnon. Apud mi
-
-multaj poloj fumas cigaredojn; malgra˘
-
-u la malfermitaj fenestroj la fumo estas preska˘
+u la malfermitaj fenestroj la fumo estas preskaŭ
 
 u ne eltenebla.
 
-Nur de tempo al tempo iu sukcesas premi sin tra la koridoro - por konstati alvenante ˆce la necesejo, ke ˆ
+Nur de tempo al tempo iu sukcesas premi sin tra la koridoro - por konstati alvenante ĉe la necesejo, ke ĝi ne estas uzebla, ĉar oni vole-nevole misuzas ĝin kiel pakaĵejon.
 
-gi ne estas uzebla, ˆcar oni vole-nevole misuzas ˆ
+Sed la malafableco, la densa starado, la fumo kaj la interpuŝiĝo ne tiom gravas por mi. Mi pensas
 
-gin kiel pakaˆejon.
-
-Sed la malafableco, la densa starado, la fumo kaj la interpuˆsiˆ
-
-go ne tiom gravas por mi. Mi pensas
-
-pri la bela, varma rideto de Beata, pri ˆsia ege afabla, eˆc genia letero, kaj mi revas pri la revido kun 4.
+pri la bela, varma rideto de Beata, pri ŝia ege afabla, eĉ genia letero, kaj mi revas pri la revido kun 4.
 
 
-ˆsi. Mi estas juna, sana. Mi kapablas senti feliˆcon, teneron, amon. Nenio estas pli bela ol esti juna kaj paroli Esperanton.
+ŝi. Mi estas juna, sana. Mi kapablas senti feliĉon, teneron, amon. Nenio estas pli bela ol esti juna kaj paroli Esperanton.
 
-Vespere je la oka mi alvenas en la Hotel Studencki, kie nia renkontiˆ
+Vespere je la oka mi alvenas en la Hotel Studencki, kie nia renkontiĝo okazas. Tuj mi revidas
 
-go okazas. Tuj mi revidas
-
-Joanna kaj kelkajn aliajn geamikojn. Mi ekscias, ke nia domo estas studenthejmo, kiun oni uzas en la someraj ferioj kiel studentan hotelon. Kaj mi konatiˆ
-
-gas kun kelkaj poloj:
+Joanna kaj kelkajn aliajn geamikojn. Mi ekscias, ke nia domo estas studenthejmo, kiun oni uzas en la someraj ferioj kiel studentan hotelon. Kaj mi konatiĝas kun kelkaj poloj:
 
 “Mi estas Roman.”
 
 “Mi estas Andrzej.”, sin prezentas du poloj al mi, kaj post mallonga interparolo ili proponas:
 
-“Vi povas tranokti en nia ˆcambro - ˆcu bone?”
+“Vi povas tranokti en nia ĉambro - ĉu bone?”
 
 “Jes, konsentite.”
 
-“Simple diru ˆce la akceptejo, ke vi volas tranokti en ˆcambro 105.”
+“Simple diru ĉe la akceptejo, ke vi volas tranokti en ĉambro 105.”
 
-Mi anoncas min en la akceptejo kaj poste demetas miajn aˆojn en mia ˆcambro. En la koridoro mi renkontas Ewelina kaj Renata, kiujn mi jam konas pro la renkontiˆ
-
-go en Ostrava. Ni salutas, kisetas
+Mi anoncas min en la akceptejo kaj poste demetas miajn aĵojn en mia ĉambro. En la koridoro mi renkontas Ewelina kaj Renata, kiujn mi jam konas pro la renkontiĝo en Ostrava. Ni salutas, kisetas
 
 unu la alian, kaj ridetas.
 
-“Venu al nia ˆcambro!”, diras Ewelina. En la ˆcambro mi revidas Dawid, Izabela kaj Marek, kun kiuj mi anka˘
+“Venu al nia ĉambro!”, diras Ewelina. En la ĉambro mi revidas Dawid, Izabela kaj Marek, kun kiuj mi ankaŭ
 
-u jam konatiˆ
+u jam konatiĝis en antaŭ
 
-gis en anta˘
+uaj renkontiĝoj.
 
-uaj renkontiˆ
+“Sidu kun ni!”, diras Ewelina, kaj ni tuj interparolas pri mia vojaĝo, pri antaŭ
 
-goj.
+uaj renkontiĝioj, pri
 
-“Sidu kun ni!”, diras Ewelina, kaj ni tuj interparolas pri mia vojaˆ
-
-go, pri anta˘
-
-uaj renkontiˆ
-
-gioj, pri
-
-la venonta IS kaj ˆcio ajn, ˆce glaso da teo. Mi sentas min bone inter ili.
+la venonta IS kaj ĉio ajn, ĉe glaso da teo. Mi sentas min bone inter ili.
 
 4.
 
 
-Subite la pordo malfermiˆ
+Subite la pordo malfermiĝas kaj eniras... Beata! Mi suprenrigardas al ŝi, ekstaras. Ni ridetas,
 
-gas kaj eniras... Beata! Mi suprenrigardas al ˆsi, ekstaras. Ni ridetas,
+salutas kaj mallonge kisas unu la alian. Mi sentas min eĉ multe pli gaja ol antaŭ
 
-salutas kaj mallonge kisas unu la alian. Mi sentas min eˆc multe pli gaja ol anta˘
-
-ue, feliˆca eˆc.
+ue, feliĉa eĉ.
 
 
 Cu vi ricevis mian leteron?”, demandas Beata.
 
-“Jes, kaj mi ege ˆ
-
-gojis pri ˆ
-
-gi!”
+“Jes, kaj mi ege ĝojis pri ĝi!”
 
 
-Cu anka˘
+Cu ankaŭ
 
-u vi ˆsatus iri nun al la diskoteko?”
+u vi ŝatus iri nun al la diskoteko?”
 
-“Jes, volonte!”, mi respondas, kaj ege ˆ
+“Jes, volonte!”, mi respondas, kaj ege ĝojas pri tio, esperante okazon esti sola kun ŝi. Fakte mi
 
-gojas pri tio, esperante okazon esti sola kun ˆsi. Fakte mi
+ja ne tiom ŝatas diskotekojn... Mi ĝisas al la aliaj kaj iras kune kun ŝi el la ĉambro kaj el la domo.
 
-ja ne tiom ˆsatas diskotekojn... Mi ˆ
+Jam krepuskiĝis. Sur la universitata tereno, tra kiu ni iras, blovetas friska vento.
 
-gisas al la aliaj kaj iras kune kun ˆsi el la ˆcambro kaj el la domo.
+“Via letero ege plaĉis al mi.”, mi diras al ŝi.
 
-Jam krepuskiˆ
-
-gis. Sur la universitata tereno, tra kiu ni iras, blovetas friska vento.
-
-“Via letero ege plaˆcis al mi.”, mi diras al ˆsi.
-
-“Vi havas tre ˆcarman optimismon!”
+“Vi havas tre ĉarman optimismon!”
 
 Post momento Beata demandas min:
 
 
-Cu mi faris multajn erarojn en ˆ
+Cu mi faris multajn erarojn en ĝi?”
 
-gi?”
+“Ne, tute ne! Nur la vorton erraroj vi skribis per duobla r. Krome ĉio estis ĝusta, eĉ ĉiuj
 
-“Ne, tute ne! Nur la vorton erraroj vi skribis per duobla r. Krome ˆcio estis ˆ
-
-gusta, eˆc ˆciuj
-
-akuzativoj. Kaj mi rimarkis, ke vi skribis per bonega stilo. Via letero ne aspektis kiel letero de komencantino, sed de verkistino. Vi certe skribas anka˘
+akuzativoj. Kaj mi rimarkis, ke vi skribis per bonega stilo. Via letero ne aspektis kiel letero de komencantino, sed de verkistino. Vi certe skribas ankaŭ
 
 u en la pola per bonega stilo!”
 
-Kaj mi rimarkas, ke Beata iom ˆ
-
-gojas pri tiu komplimento.
+Kaj mi rimarkas, ke Beata iom ĝojas pri tiu komplimento.
 
 “Jen la diskoteko!”, diras Beata fine, kaj klarigas al mi:
 
 
-Gi nomiˆ
-
-gas Czerwony Pajak. Tio signifas ruˆ
-
-ga araneo”.
+Gi nomiĝas Czerwony Pajak. Tio signifas ruĝa araneo”.
 
 4.
 
 
 Ni eniras.
 
-Ene mi rimarkas, ke ˆcio estas iomete alispeca ol en la diskotekoj de okcidentaj
+Ene mi rimarkas, ke ĉio estas iomete alispeca ol en la diskotekoj de okcidentaj
 
-Esperanto-renkontiˆ
+Esperanto-renkontiĝoj. La muziko estas malrapida, kaj la gejunuloj ne dancas solaj, sed duope.
 
-goj. La muziko estas malrapida, kaj la gejunuloj ne dancas solaj, sed duope.
-
-Tio ˆ
-
-gojigas min des pli, ˆcar mi ne devas pripensi, ˆcu mi a˘
+Tio ĝojigas min des pli, ĉar mi ne devas pripensi, ĉu mi aŭ
 
 udacu peti iun knabinon al dancado kaj
 
-kiun... Apud mi staras Beata, kiu respondas al mia demando “ ˆ
+kiun... Apud mi staras Beata, kiu respondas al mia demando “ Ĉu ni dancu?” tuj per “Jes, volonte!”
 
-Cu ni dancu?” tuj per “Jes, volonte!”
+Mi prenas ŝiajn manojn, ĝuas ŝian proksimecon kaj ĉiam ĝojas, kiam ŝi suprenrigardas al mi por
 
-Mi prenas ˆsiajn manojn, ˆ
-
-guas ˆsian proksimecon kaj ˆciam ˆ
-
-gojas, kiam ˆsi suprenrigardas al mi por
-
-iomete rideti a˘
+iomete rideti aŭ
 
 u ion diri.
 
-“Mi ˆsatas danci.”, ˆsi rakontas.
+“Mi ŝatas danci.”, ŝi rakontas.
 
-“Mi anka˘
+“Mi ankaŭ
 
-u. Beda˘
+u. Bedaŭ
 
 urinde mi ne scias bone danci.”
 
-“Mi anka˘
+“Mi ankaŭ
 
 u ne.”
 
 De tempo al tempo unu el ni denove alparolas la alian, kaj ni iomete interparolas pri niaj familioj, nia studado, niaj lingvokonoj, la vivo en FRG kaj Pollando, pri la landoj, en kiuj ni jam estis...
 
-“Printempe mi estis en GDR”, rakontas Beata, dum ni ankora˘
+“Printempe mi estis en GDR”, rakontas Beata, dum ni ankoraŭ
 
 u dancas kune.
 
 “Tie mi ekhavis la impreson, ke la germanoj preferas danci solaj. Sed mi preferas danci duope.”
 
-“Mi anka˘
+“Mi ankaŭ
 
 u preferas danci duope”, mi diras. Kaj ni ridetas unu al la alia.
 
-Mi rimarkas, ke Beata - kvankam ˆsi lernas Esperanton nur ekde malpli ol duona jaro - intertempe parolas ˆ
-
-gin jam tre bone kaj preska˘
+Mi rimarkas, ke Beata - kvankam ŝi lernas Esperanton nur ekde malpli ol duona jaro - intertempe parolas ĝin jam tre bone kaj preskaŭ
 
 u senerare.
 
@@ -5204,31 +3716,19 @@ u senerare.
 4.
 
 
-“Vi parolas tre konscie, pripense. Vi preska˘
+“Vi parolas tre konscie, pripense. Vi preskaŭ
 
 u ne faras erarojn.”
 
 Post iom da tempo Beata diras:
 
-“Mi estas laca. ˆ
+“Mi estas laca. Ĉu ni sidiĝu?”
 
-Cu ni sidiˆ
+Komune ni iras al tablo, ĉirkaŭ
 
-gu?”
+u kiu troviĝas kelkaj brakseĝoj. Ni sidiĝas, kaj mi interkonatiĝas
 
-Komune ni iras al tablo, ˆcirka˘
-
-u kiu troviˆ
-
-gas kelkaj brakseˆ
-
-goj. Ni sidiˆ
-
-gas, kaj mi interkonatiˆ
-
-gas
-
-kun la polo kaj du polinoj, kiuj jam sidis ˆcirka˘
+kun la polo kaj du polinoj, kiuj jam sidis ĉirkaŭ
 
 u tiu tablo.
 
@@ -5237,29 +3737,23 @@ Cu vi deziras trinki ion?”, demandas min Beata.
 
 “Jes, ekzemple glason da limonado.”
 
-Beata iras al la bufedo kaj revenas kun du glasoj da oranˆ
+Beata iras al la bufedo kaj revenas kun du glasoj da oranĝa limonado. Nur post iom da persvado
 
-ga limonado. Nur post iom da persvado
+(“Por mi tio estas preskaŭ
 
-(“Por mi tio estas preska˘
-
-u nenio.”) ˆsi akceptas, ke mi pagas almena˘
+u nenio.”) ŝi akceptas, ke mi pagas almenaŭ
 
 u mian glason. Ni iom ripozas,
 
-kaj de tempo al tempo ˆsi a˘
+kaj de tempo al tempo ŝi aŭ
 
-u mi iomete interparolas kun la poloj ˆcirka˘
+u mi iomete interparolas kun la poloj ĉirkaŭ
 
-u nia tablo. Sed plej plaˆcas al
+u nia tablo. Sed plej plaĉas al
 
-mi la interparoloj kun ˆsi. ˆ
+mi la interparoloj kun ŝi. Ŝi montras sur la muron, kie estas pentrita grandega araneo en sia reto.
 
-Si montras sur la muron, kie estas pentrita grandega araneo en sia reto.
-
-“Tie vi vidas, kial oni nomas tiun ˆci diskotekon ruˆ
-
-ga araneo.”
+“Tie vi vidas, kial oni nomas tiun ĉi diskotekon ruĝa araneo.”
 
 Fine, post duona horo da sidado, ni rigardas unu al la alia, kaj mi demandas:
 
@@ -5268,120 +3762,86 @@ Cu ni plu dancu?”
 
 “Jes, volonte!”
 
-Denove mi ˆ
+Denove mi ĝuas preni ŝiajn manojn - same kiel la miaj iometete eluzitaj pro laboro - kaj ĝojas
 
-guas preni ˆsiajn manojn - same kiel la miaj iometete eluzitaj pro laboro - kaj ˆ
-
-gojas
-
-senti ˆsiajn proksimecon kaj varmon, moviˆ
-
-gante kune kun ˆsi la˘
+senti ŝiajn proksimecon kaj varmon, moviĝante kune kun ŝi laŭ
 
 u malrapida muziko. Mi rimarkas,
 
-ke kelkaj poloj ˆcirka˘
+ke kelkaj poloj ĉirkaŭ
 
-u ni ne normale tenas sian partnerinon, sed metis siajn brakojn trans ˆsiajn
+u ni ne normale tenas sian partnerinon, sed metis siajn brakojn trans ŝiajn
 
 4.
 
 
-ˆsultrojn, por senti pli senperan proksimecon, pli da varmo... Post iom da pripensado mi kuraˆ
+ŝultrojn, por senti pli senperan proksimecon, pli da varmo... Post iom da pripensado mi kuraĝas fari
 
-gas fari
-
-la samon ˆce Beata kaj rimarkas, ke ˆsi volonte konsentas. Mi ˆ
-
-guas tiun brakumadon... Beda˘
+la samon ĉe Beata kaj rimarkas, ke ŝi volonte konsentas. Mi ĝuas tiun brakumadon... Bedaŭ
 
 urinde
 
-dum tia dancado ne plu eblas interparoli. Mi do ne povas diri al ˆsi, kiom ˆsia proksimeco signifas por mi, se mi entute kuraˆ
+dum tia dancado ne plu eblas interparoli. Mi do ne povas diri al ŝi, kiom ŝia proksimeco signifas por mi, se mi entute kuraĝus fari tion. Nur en la paŭ
 
-gus fari tion. Nur en la pa˘
+uzetoj inter la kantoj tio eblus, sed ŝi ja certe
 
-uzetoj inter la kantoj tio eblus, sed ˆsi ja certe
+mem rimarkis mian feliĉecon...
 
-mem rimarkis mian feliˆcecon...
-
-“Mi nun volas enlitiˆ
-
-gi.”, diras Beata, kaj mi respondas per “Mi anka˘
+“Mi nun volas enlitiĝi.”, diras Beata, kaj mi respondas per “Mi ankaŭ
 
 u.”. Rigardante sur mian
 
-horloˆ
+horloĝon, mi rimarkas, ke estas jam post la unua. Antaŭ
 
-gon, mi rimarkas, ke estas jam post la unua. Anta˘
+u ol iri al la elirejo, ŝi iras al kelkaj poloj por
 
-u ol iri al la elirejo, ˆsi iras al kelkaj poloj por
+adiaŭ
 
-adia˘
+ui ilin. Mi rimarkas, ke ankaŭ
 
-ui ilin. Mi rimarkas, ke anka˘
-
-u ili ˆsatas foriri, kaj fakte: Fine ni eliras en grupeto de ses personoj.
+u ili ŝatas foriri, kaj fakte: Fine ni eliras en grupeto de ses personoj.
 
 
-Ce mia brusto, ventro kaj pelvo postrestas la agrabla sento de ˆsia korpo, kvaza˘
+Ce mia brusto, ventro kaj pelvo postrestas la agrabla sento de ŝia korpo, kvazaŭ
 
-u ni ankora˘
+u ni ankoraŭ
 
 u dancus.
 
-Sed mi iomete beda˘
+Sed mi iomete bedaŭ
 
-uras, ke mi nun ne estas sola kun ˆsi; ˆ
+uras, ke mi nun ne estas sola kun ŝi; Ŝi interparolas eĉ ne kun mi, sed kun la
 
-Si interparolas eˆc ne kun mi, sed kun la
-
-aliaj, pollingve. Sed kiam ni, atinginte nian studentan domon, adia˘
+aliaj, pollingve. Sed kiam ni, atinginte nian studentan domon, adiaŭ
 
 uas ne nur per la vortoj “Bonan
 
-nokton!”, sed anka˘
+nokton!”, sed ankaŭ
 
-u per bela amba˘
+u per bela ambaŭ
 
-uflanka rideto, mi denove estas ege feliˆca.
+uflanka rideto, mi denove estas ege feliĉa.
 
-Mi enlitiˆ
+Mi enlitiĝas. Mi estas maltrankvila, ebria de agrablaj sentoj. Torento da pensoj kaj fantazioj
 
-gas. Mi estas maltrankvila, ebria de agrablaj sentoj. Torento da pensoj kaj fantazioj
+trakuras mian cerbon kaj malebligas al mi ekdormi. Mi amas Beata, mi amegas ŝin. Sed mi ne diris tion al ŝi. Ĉar mi ĉiukaze estis feliĉa. Nur nun, kiam mi kuŝas ĉi tie sola, mi timas, ke nia
 
-trakuras mian cerbon kaj malebligas al mi ekdormi. Mi amas Beata, mi amegas ˆsin. Sed mi ne diris tion al ˆsi. ˆ
+rilato estas nur efemera. Eble post mia reveno al FRG ĉio estos kiel antaŭ
 
-Car mi ˆciukaze estis feliˆca. Nur nun, kiam mi kuˆsas ˆci tie sola, mi timas, ke nia
+ue. De tempo al tempo ŝi
 
-rilato estas nur efemera. Eble post mia reveno al FRG ˆcio estos kiel anta˘
+ankoraŭ
 
-ue. De tempo al tempo ˆsi
+u skribos al mi - unue ofte, poste pli kaj pli malofte. Ŝi enamiĝos al polo, edziniĝos... Kaj mi
 
-ankora˘
+restos sola, aŭ
 
-u skribos al mi - unue ofte, poste pli kaj pli malofte. ˆ
-
-Si enamiˆ
-
-gos al polo, edziniˆ
-
-gos... Kaj mi
-
-restos sola, a˘
-
-u trovos nur virinon, kiu ne estos komparebla kun ˆsi. Mi do devas diri al ˆsi, ke mi amas 4.
+u trovos nur virinon, kiu ne estos komparebla kun ŝi. Mi do devas diri al ŝi, ke mi amas 4.
 
 
-ˆsin, ke mi deziregas seriozan amrilaton kun ˆsi, kvankam tio povas ˆsajni freneza, pro la distanco. La fantazioj pri enamiˆ
+ŝin, ke mi deziregas seriozan amrilaton kun ŝi, kvankam tio povas ŝajni freneza, pro la distanco. La fantazioj pri enamiĝo konkretiĝas...
 
-go konkretiˆ
-
-gas...
-
-La venontan matenon mi hazarde renkontas Beata jam survoje al la manˆ
-
-gejo. Mia koro bategas
+La venontan matenon mi hazarde renkontas Beata jam survoje al la manĝejo. Mia koro bategas
 
 rapide.
 
@@ -5390,64 +3850,48 @@ Cu vi bone dormis?”, demandas min Beata.
 
 “Jes, bonege. Kaj vi?”
 
-“Anka˘
+“Ankaŭ
 
 u tre bone.”
 
-“Ni ja jam hiera˘
+“Ni ja jam hieraŭ
 
-u multe interparolis”, mi diras nervoze, “sed mi ˆsatus ankora˘
+u multe interparolis”, mi diras nervoze, “sed mi ŝatus ankoraŭ
 
-u pli konatiˆ
-
-gi kun
+u pli konatiĝi kun
 
 vi.”
 
-Kun granda ˆ
-
-gojo mi rimarkas, ke Beata respondas al tiu ˆci propono per rideto, kiu estas eˆc pli
+Kun granda ĝojo mi rimarkas, ke Beata respondas al tiu ĉi propono per rideto, kiu estas eĉ pli
 
 varma kaj intima ol kutime.
 
-“Mi volas konatiˆ
+“Mi volas konatiĝi kun vi, ĉar mi trovas vin ege simpatia.”
 
-gi kun vi, ˆcar mi trovas vin ege simpatia.”
+“Mi ankaŭ
 
-“Mi anka˘
+u trovas vin ege simpatia”, ŝi diras, kaj ni denove ridetas.
 
-u trovas vin ege simpatia”, ˆsi diras, kaj ni denove ridetas.
-
-Fine ni atingas la manˆ
-
-gejon, kie ni unue prenas niajn manˆ
-
-gaˆojn kaj poste serˆcas lokon.
+Fine ni atingas la manĝejon, kie ni unue prenas niajn manĝaĵojn kaj poste serĉas lokon.
 
 
-Cu ni iru al iom pli fora loko?”, mi demandas ˆsin.
+Cu ni iru al iom pli fora loko?”, mi demandas ŝin.
 
 “Jes, bone!”
 
-Ni sidiˆ
+Ni sidiĝas, vid-al-vide. Antaŭ
 
-gas, vid-al-vide. Anta˘
-
-u ol ekmanˆ
-
-gi, ni longe ridetas unu al la alia.
+u ol ekmanĝi, ni longe ridetas unu al la alia.
 
 4.
 
 
 “Estas vera plezuro rigardi vin”, mi diras.
 
-La matenmanˆ
-
-go gustas bonege al mi, kvankam la bulkoj estas sufiˆce sekaj.
+La matenmanĝo gustas bonege al mi, kvankam la bulkoj estas sufiĉe sekaj.
 
 
-Cu vi poste volas iri al la konversacia kurso a˘
+Cu vi poste volas iri al la konversacia kurso aŭ
 
 u al la prelego pri la Esperanto-kulturo?”, mi
 
@@ -5455,304 +3899,232 @@ demandas Beata.
 
 “Mi volis iri al la konversacia kurso.”
 
-Mi ˆ
+Mi ĝojas pri la vorto “volis” kaj mem diras mian frazon en la preterito: “Kaj mi planis iri al la prelego pri la Esperanto-kulturo.”
 
-gojas pri la vorto “volis” kaj mem diras mian frazon en la preterito: “Kaj mi planis iri al la prelego pri la Esperanto-kulturo.”
+Ni silentas iomete, ĝis mi aldonas:
 
-Ni silentas iomete, ˆ
+“Sed mi ne volas disiĝi nun de vi.”
 
-gis mi aldonas:
+“Mi ankaŭ
 
-“Sed mi ne volas disiˆ
-
-gi nun de vi.”
-
-“Mi anka˘
-
-u ne volas disiˆ
-
-gi nun de vi. Ni povas iri kune al la prelego pri la Esperanto-kulturo.”, ˆsi
+u ne volas disiĝi nun de vi. Ni povas iri kune al la prelego pri la Esperanto-kulturo.”, ŝi
 
 proponas.
 
-“Jes. Sed ni povus iri anka˘
+“Jes. Sed ni povus iri ankaŭ
 
-u al mia ˆcambro por plu interparoli. Mi pensas, ke Roman kaj Andrzej
+u al mia ĉambro por plu interparoli. Mi pensas, ke Roman kaj Andrzej
 
 nun iras al la konversacia kurso. Ni do estos solaj...”
 
-“Bone”, diras Beata. “ ˆ
+“Bone”, diras Beata. “ Ĉu vi estas jam preta?”
 
-Cu vi estas jam preta?”
+“Jes”, mi respondas. Ni leviĝas, redonas niajn manĝilarojn kaj kune eliras el la manĝejo. La
 
-“Jes”, mi respondas. Ni leviˆ
-
-gas, redonas niajn manˆ
-
-gilarojn kaj kune eliras el la manˆ
-
-gejo. La
-
-matena suno brilas, sed ankora˘
+matena suno brilas, sed ankoraŭ
 
 u ne vere varmigis la teron. Grupeto da neesperantistoj preterpasas
 
-nin, ne sciante pri la ˆ
-
-germinta feliˆco, kiu ligas nin du.
+nin, ne sciante pri la ĝerminta feliĉo, kiu ligas nin du.
 
 
-Cu mi rajtas?”, mi demandas Beata, kaj prenas ˆsian manon, dum ni iras unu apud la alia.
+Cu mi rajtas?”, mi demandas Beata, kaj prenas ŝian manon, dum ni iras unu apud la alia.
 
 4.
 
 
-Ridetante ˆsi suprenrigardas al mi.
+Ridetante ŝi suprenrigardas al mi.
 
-Ni alvenas en mia ˆcambro kaj konstatas, ke ˆ
+Ni alvenas en mia ĉambro kaj konstatas, ke ĝi vere estas malplena. Beata eksidas sur mia lito,
 
-gi vere estas malplena. Beata eksidas sur mia lito,
+dum mi alportas seĝon por sidiĝi antaŭ
 
-dum mi alportas seˆ
+u ŝi, vid-al-vide.
 
-gon por sidiˆ
+“La programo komenciĝis jam antaŭ
 
-gi anta˘
+u kvarona horo”, mi diras, “neniu nin ĝenos ĝis tagmezo.”
 
-u ˆsi, vid-al-vide.
+“Bone!”, diras Beata. Ŝiaj grandaj brunaj okuloj ekspektoplene rigardas min.
 
-“La programo komenciˆ
+“Beata... mi amas vin!”, mi diras, kaj prenas ŝiajn molajn manojn, kiujn mi palpas, karesas kaj frotas per la miaj.
 
-gis jam anta˘
-
-u kvarona horo”, mi diras, “neniu nin ˆ
-
-genos ˆ
-
-gis tagmezo.”
-
-“Bone!”, diras Beata. ˆ
-
-Siaj grandaj brunaj okuloj ekspektoplene rigardas min.
-
-“Beata... mi amas vin!”, mi diras, kaj prenas ˆsiajn molajn manojn, kiujn mi palpas, karesas kaj frotas per la miaj.
-
-“Mi anka˘
+“Mi ankaŭ
 
 u amas vin... Estas nur unu problemo: la distanco.”
 
-“Anka˘
+“Ankaŭ
 
-u mi pensis pri tio, kompreneble. Sed mi pensas, ke ni povus klopodi plejeble ofte renkontiˆ
+u mi pensis pri tio, kompreneble. Sed mi pensas, ke ni povus klopodi plejeble ofte renkontiĝi
 
-gi
+en Esperanto-aranĝoj. Mi volonte invitus vin al mia urbo, aŭ
 
-en Esperanto-aranˆ
+u povus viziti vin en Wroclaw aŭ
 
-goj. Mi volonte invitus vin al mia urbo, a˘
-
-u povus viziti vin en Wroclaw a˘
-
-u ˆce
+u ĉe
 
 viaj gepatroj en Legnica.”
 
-“Jes, anka˘
+“Jes, ankaŭ
 
-u mi volonte invitus vin. Mi kaj mia familio tre ˆsatas gastigi. Sed mi pensas, ke amo
+u mi volonte invitus vin. Mi kaj mia familio tre ŝatas gastigi. Sed mi pensas, ke amo
 
-trans tia distanco ne povas da˘
+trans tia distanco ne povas daŭ
 
 uri longe.”
 
-“Eble vi pravas. Sed nenio estas malebla. Ni povus pasigi komunan kaj certe feliˆcan estontecon en FRG.”
+“Eble vi pravas. Sed nenio estas malebla. Ni povus pasigi komunan kaj certe feliĉan estontecon en FRG.”
 
 “Estas tre grava problemo. En FRG homoj ne amas polojn.”
 
-“Problemoj ofte ne ekzistas. Mi ekzemple ˆsatas polojn. Kaj ne nur mi...”
+“Problemoj ofte ne ekzistas. Mi ekzemple ŝatas polojn. Kaj ne nur mi...”
 
-Ni ridas. Sed fakte tiuj frazoj ne vere plaˆcas al mi.
+Ni ridas. Sed fakte tiuj frazoj ne vere plaĉas al mi.
 
 4.
 
 
 “La homo ne vivas sola, sed en la konkreta socio. Tial mi havas multe da timoj.”
 
-“Ne estu malgaja. La mondo estas plena de ˆ
+“Ne estu malgaja. La mondo estas plena de ĝojo. Ni nur ne rimarkas ĝin.”
 
-gojo. Ni nur ne rimarkas ˆ
+Denove ni ridas, sed ĉi-foje eĉ pli melankolie. Mi rimarkas, ke mi prefere prenu ŝiajn problemojn serioze.
 
-gin.”
-
-Denove ni ridas, sed ˆci-foje eˆc pli melankolie. Mi rimarkas, ke mi prefere prenu ˆsiajn problemojn serioze.
-
-“Vivi en FRG estus sendignige por mi. Anta˘
+“Vivi en FRG estus sendignige por mi. Antaŭ
 
 u unu jaro mi estis en Okcidenta Berlino. Tie
 
-mi rimarkis, ke germanoj ne ˆsatas polojn. Pro la elmigrado, sed anka˘
+mi rimarkis, ke germanoj ne ŝatas polojn. Pro la elmigrado, sed ankaŭ
 
-u ˆcar ili pensas, ke ni estas
+u ĉar ili pensas, ke ni estas
 
 maldiligentaj.”
 
-“Jes, mi komprenas vin. Vi ne tute malpravas. Anka˘
+“Jes, mi komprenas vin. Vi ne tute malpravas. Ankaŭ
 
-u mi jam a˘
+u mi jam aŭ
 
-udis multajn anta˘
+udis multajn antaŭ
 
-ujuˆ
+ujuĝojn de
 
-gojn de
+germanoj kontraŭ
 
-germanoj kontra˘
+u poloj. Ke ili estas mallaboremaj, egoismaj, mensogemaj aŭ
 
-u poloj. Ke ili estas mallaboremaj, egoismaj, mensogemaj a˘
+u eĉ iel insidemaj... Mi
 
-u eˆc iel insidemaj... Mi
+ne scias precize, mi mem ja ne havas tiujn antaŭ
 
-ne scias precize, mi mem ja ne havas tiujn anta˘
+ujuĝojn. Multaj homoj pensas, ke Pollando estas
 
-ujuˆ
+malriĉa ne nur pro la politika sistemo. Kaj maljunaj germanoj ofte provas pravigi siajn antaŭ
 
-gojn. Multaj homoj pensas, ke Pollando estas
-
-malriˆca ne nur pro la politika sistemo. Kaj maljunaj germanoj ofte provas pravigi siajn anta˘
-
-ujuˆ
-
-gojn
+ujuĝojn
 
 per siaj spertoj kun polaj militkaptitoj.”
 
 
 Cu vi do konsentas kun mi?”, demandas Beata.
 
-“Parte jes. Mi konsentas pri tio, ke multaj germanoj ne ˆsatas polojn. Ili havas anta˘
+“Parte jes. Mi konsentas pri tio, ke multaj germanoj ne ŝatas polojn. Ili havas antaŭ
 
-ujuˆ
+ujuĝojn; ili
 
-gojn; ili
+kritikas kelkajn ecojn de la poloj. Sed, kion ajn ili kritikas ĉe la poloj - neniun el tiuj ecoj vi havas!
 
-kritikas kelkajn ecojn de la poloj. Sed, kion ajn ili kritikas ˆce la poloj - neniun el tiuj ecoj vi havas!
+Verŝajne multaj germanoj eĉ ne rimarkus, ke vi estas polino. Vi ja kontentige parolas la germanan, kaj eble eĉ iam perfekte. Vi povus nomi vin Beate, Beate Brinkmann.”
 
-Verˆsajne multaj germanoj eˆc ne rimarkus, ke vi estas polino. Vi ja kontentige parolas la germanan, kaj eble eˆc iam perfekte. Vi povus nomi vin Beate, Beate Brinkmann.”
+Beata ridetas. Mi ankoraŭ
 
-Beata ridetas. Mi ankora˘
-
-u frotas ˆsiajn harojn kaj nun komencas karesi ˆsiajn hararon kaj ˆsultron.
+u frotas ŝiajn harojn kaj nun komencas karesi ŝiajn hararon kaj ŝultron.
 
 4.
 
 
-Mi da˘
+Mi daŭ
 
 urigas:
 
-“Ekzistas anka˘
+“Ekzistas ankaŭ
 
-u multaj germanoj, kiuj ˆsatas polojn. Mi ekzemple ˆsatas ilian afablecon, ilian
+u multaj germanoj, kiuj ŝatas polojn. Mi ekzemple ŝatas ilian afablecon, ilian
 
-bonkorecon, iliajn gastamon kaj kontaktemon. Ofte mi a˘
+bonkorecon, iliajn gastamon kaj kontaktemon. Ofte mi aŭ
 
-udis de poloj, ekzemple anka˘
+udis de poloj, ekzemple ankaŭ
 
-u hiera˘
+u hieraŭ
 
-u ˆci
+u ĉi
 
-tie, frazojn kiel “Venu al nia ˆcambro!” a˘
+tie, frazojn kiel “Venu al nia ĉambro!” aŭ
 
-u “Sidu kun ni!”. Poloj ˆsatas kanti, ridetas ofte, transdonas
+u “Sidu kun ni!”. Poloj ŝatas kanti, ridetas ofte, transdonas
 
-malgrandajn donacetojn... ˆce ni en okcidento tio estas alia. La homoj estas pli fermitaj. ˆ
+malgrandajn donacetojn... ĉe ni en okcidento tio estas alia. La homoj estas pli fermitaj. Ĉar mi ne
 
-Car mi ne
-
-ˆsajnas esti parolema, ili preferas lasi min en trankvilo. Precipe dum miaj lernejaj jaroj tio ka˘
+ŝajnas esti parolema, ili preferas lasi min en trankvilo. Precipe dum miaj lernejaj jaroj tio kaŭ
 
 uzis
 
-multe da sufero al mi - la senton esti malˆsatata kaj ignorata...
+multe da sufero al mi - la senton esti malŝatata kaj ignorata...
 
-Beda˘
+Bedaŭ
 
-urinde multaj homoj ne konas tiujn pozitivajn ecojn de la poloj. Plej ofte, ˆcar ili tute ne havas personajn kontaktojn kun poloj; ili ja kutime eˆc ne povas interkompreniˆ
-
-gi kun ili. A˘
+urinde multaj homoj ne konas tiujn pozitivajn ecojn de la poloj. Plej ofte, ĉar ili tute ne havas personajn kontaktojn kun poloj; ili ja kutime eĉ ne povas interkompreniĝi kun ili. Aŭ
 
 u ili estas
 
-tiom malvarmkoraj, ke ili ne kapablas rimarki kaj ˆ
+tiom malvarmkoraj, ke ili ne kapablas rimarki kaj ĝui tiujn ecojn.
 
-gui tiujn ecojn.
-
-Sed alia pozitiva eco de la poloj estas pli konata: iliaj religiemo kaj fido je Dio. Verˆsajne anka˘
+Sed alia pozitiva eco de la poloj estas pli konata: iliaj religiemo kaj fido je Dio. Verŝajne ankaŭ
 
 u
 
-vi estas religiema, ˆcu ne?”
+vi estas religiema, ĉu ne?”
 
-“Jes. Mi iras ˆciudimanˆce en la preˆ
+“Jes. Mi iras ĉiudimanĉe en la preĝejon.”
 
-gejon.”
+“Mi pensas, ke vi havas ĉiujn pozitivajn ecojn de la poloj kaj neniun el la negativaj. Se vi venos al FRG, vi povas mem kontribui al tio, ke la bildo de germanoj pri poloj pliboniĝos. Ekzemple
 
-“Mi pensas, ke vi havas ˆciujn pozitivajn ecojn de la poloj kaj neniun el la negativaj. Se vi venos al FRG, vi povas mem kontribui al tio, ke la bildo de germanoj pri poloj pliboniˆ
+ankaŭ
 
-gos. Ekzemple
-
-anka˘
-
-u miaj gepatroj ne tiom ˆsatas polojn. Mia avo eˆc ˆciam riproˆcis al ili, ke el Silezio, la iama Grenejo de Germanio, ili faris malriˆ
-
-culejon. Sed mi tute certas, ke miaj gepatroj post konatiˆ
-
-go
+u miaj gepatroj ne tiom ŝatas polojn. Mia avo eĉ ĉiam riproĉis al ili, ke el Silezio, la iama Grenejo de Germanio, ili faris malriĉulejon. Sed mi tute certas, ke miaj gepatroj post konatiĝo
 
 kun vi havos ege pozitivan bildon pri vi, same kiel mi trovis vin je la unua vido ege simpatia, tiam 4.
 
 
-en la renkontiˆ
+en la renkontiĝo en Ostrava. Plaĉos al ili via afableco, la varmo kaj la vivĝojo, kiuj radias el vi. Kaj
 
-go en Ostrava. Plaˆcos al ili via afableco, la varmo kaj la vivˆ
+ankaŭ
 
-gojo, kiuj radias el vi. Kaj
-
-anka˘
-
-u vian religiemon ili ˆsatos.”
+u vian religiemon ili ŝatos.”
 
 
-Cu vi anka˘
+Cu vi ankaŭ
 
 u estas religiema homo?”, demandas min Beata.
 
-“Jes. Mi havis tre religian edukadon. ˆ
-
-Cu mi rakontu al vi interesan travivaˆon el mia infanaˆ
-
-go?”
+“Jes. Mi havis tre religian edukadon. Ĉu mi rakontu al vi interesan travivaĵon el mia infanaĝo?”
 
 “Jes, bone.”
 
-“Kiam mi havis kvin jarojn kaj duonon, mi iris kune kun mia patrino kaj miaj gefratoj tra la urbo. Estis anta˘
+“Kiam mi havis kvin jarojn kaj duonon, mi iris kune kun mia patrino kaj miaj gefratoj tra la urbo. Estis antaŭ
 
 u Kristnasko, kaj ni kune rigardis la montrofenestrojn de ludilvendejo. Tie mi vidis
 
-ege belan pluˆsbesteton: blankan urson. Mallonge anta˘
+ege belan pluŝbesteton: blankan urson. Mallonge antaŭ
 
 ue mia granda frato montris al mi en iu libro
 
-bildon pri tia besto. Li rakontis, ke tiuj blankaj ursoj vivas ˆce la norda poluso, kie estas ˆciam ege malvarme. Ilia dika, varma felo protektas ilntra˘
+bildon pri tia besto. Li rakontis, ke tiuj blankaj ursoj vivas ĉe la norda poluso, kie estas ĉiam ege malvarme. Ilia dika, varma felo protektas ilntraŭ
 
 u la malvarmo. Kaj nun tie estis tia urso - ne
 
-iu bruna kun nur du gamboj, kian havas ˆciuj infanoj, sed bela blanka urso kun kvar gamboj, kiu aspektas precize kiel tiu en la bildlibro!
+iu bruna kun nur du gamboj, kian havas ĉiuj infanoj, sed bela blanka urso kun kvar gamboj, kiu aspektas precize kiel tiu en la bildlibro!
 
-“Panjo, tiun mi volas havi!”, mi diris, kvankam mi ne kredis, ke tiu deziro realiˆ
-
-gos. Kutime
+“Panjo, tiun mi volas havi!”, mi diris, kvankam mi ne kredis, ke tiu deziro realiĝos. Kutime
 
 Krist-Infano ja mem elektas la donacojn.
 
@@ -5761,98 +4133,70 @@ Cu la blankan ursidon?”
 
 “Jes, panjo, tiun mi volas havi.”
 
-“Eble Krist-Infano ja alportos ˆ
+“Eble Krist-Infano ja alportos ĝin. Se vi estas ĉiam obeema, ĝi eble plenumos vian deziron.”
 
-gin. Se vi estas ˆciam obeema, ˆ
-
-gi eble plenumos vian deziron.”
-
-Mallonge poste estis la tago anta˘
+Mallonge poste estis la tago antaŭ
 
 u Kristnasko.
 
 4.
 
 
-“Je la 18a horo venos Krist-Infano”, diris panjo. “Vi povas iri kun paˆcjo en la urbon; mi devas resti hejme.” Ni, la kvar knabetoj, do iris kun paˆcjo en la urbon. ˆ
-
-Cie kuˆsis blanka neˆ
-
-go. Estis
+“Je la 18a horo venos Krist-Infano”, diris panjo. “Vi povas iri kun paĉjo en la urbon; mi devas resti hejme.” Ni, la kvar knabetoj, do iris kun paĉjo en la urbon. Ĉie kuŝis blanka neĝo. Estis
 
 malvarme. Sed ni estis bonhumoraj. Kion ni ricevos? Senpacience ni atendis la momenton, kiam panjo vokos, ke Krist-Infano venis...
 
 Ni revenis hejmen kaj renkontis panjon.
 
-“Mi iras rigardi, ˆcu Krist-Infano jam venis. Vi restu en la kuirejo!” Post mallonga tempo panjo revenis kaj vokis gaje:
+“Mi iras rigardi, ĉu Krist-Infano jam venis. Vi restu en la kuirejo!” Post mallonga tempo panjo revenis kaj vokis gaje:
 
 “Krist-Infano venis!”
 
-Tuj kvar knabetoj kuris en la loˆ
+Tuj kvar knabetoj kuris en la loĝĉambron kaj serĉis sian donacon.
 
-gˆcambron kaj serˆcis sian donacon.
-
-“Tio estas via, Manfred!”, diris panjo kaj donis al mi pakaˆeton, en kiu mi sentis ion molan. Etaj manoj forigis la donacpaperon, kaj grandaj infanaj okuloj miregis kaj radiis pro ˆ
-
-gojo: La blanka
+“Tio estas via, Manfred!”, diris panjo kaj donis al mi pakaĵeton, en kiu mi sentis ion molan. Etaj manoj forigis la donacpaperon, kaj grandaj infanaj okuloj miregis kaj radiis pro ĝojo: La blanka
 
 ursido! Mia blanka ursido! Ne iu blanka ursido, sed ekzakte tiu el la montrofenestro! Mi precize memoras, ke estas ekzakte la sama! Mia blanka ursido!
 
-Sur la kristarbo brilis la kandeloj; sur niaj kristnaskaj teleroj kuˆsis keksoj, nuksoj, mandarinoj, bombonoj kaj ˆcokoladaj figuroj. Ni sidis kune, kantis la kristnaskan kanton:
+Sur la kristarbo brilis la kandeloj; sur niaj kristnaskaj teleroj kuŝis keksoj, nuksoj, mandarinoj, bombonoj kaj ĉokoladaj figuroj. Ni sidis kune, kantis la kristnaskan kanton:
 
-Feliˆcega vi, ˆcarmoplena vi,
+Feliĉega vi, ĉarmoplena vi,
 
 Kristofest’, beno por homar’ !
 
 4.
 
 
-Mondo perdiˆ
-
-gis, Kristo naskiˆ
-
-gis,
+Mondo perdiĝis, Kristo naskiĝis,
 
 
-goju, ˆ
+goju, ĝoju ho kristanar’ !
 
-goju ho kristanar’ !
+Mi karesis la felon de mia ursido, sentis dankon al Krist-Infano, la kara Krist-Infano. Sed ne estis la ursido mem, pro kio pleniĝis mia koro per ĝojo kaj miro. Pli gravis la konstato, ke grandega
 
-Mi karesis la felon de mia ursido, sentis dankon al Krist-Infano, la kara Krist-Infano. Sed ne estis la ursido mem, pro kio pleniˆ
-
-gis mia koro per ˆ
-
-gojo kaj miro. Pli gravis la konstato, ke grandega
-
-deziro plenumiˆ
-
-gis. Se oni nur sufiˆce forte deziras ion, Krist-Infano a˘
+deziro plenumiĝis. Se oni nur sufiĉe forte deziras ion, Krist-Infano aŭ
 
 uskultas kaj plenumas la peton.
 
-Mi sentis min bone en tiu ˆci mondo, feliˆca, amata de la granda mistero, kiu nin ˆcirka˘
+Mi sentis min bone en tiu ĉi mondo, feliĉa, amata de la granda mistero, kiu nin ĉirkaŭ
 
 uas...
 
-Eˆc ne unu jaron poste panjo sciigis al mi ion kruelan:
+Eĉ ne unu jaron poste panjo sciigis al mi ion kruelan:
 
-“Manfred, vi nun jam estas lernejano. Vi nun devas ekscii unu aferon: ˆ
+“Manfred, vi nun jam estas lernejano. Vi nun devas ekscii unu aferon: Ĝis nun vi kredis, ke
 
-Gis nun vi kredis, ke
-
-Krist-Infano alportas la kristnaskajn donacojn. Sed tio ne estas ˆ
-
-gusta. Tion faras ni, viaj gepatroj.”
+Krist-Infano alportas la kristnaskajn donacojn. Sed tio ne estas ĝusta. Tion faras ni, viaj gepatroj.”
 
 “Mi ne kredas!”, mi vokis.
 
-“Sed tio estas vera. Kaj la Paska Leporo anka˘
+“Sed tio estas vera. Kaj la Paska Leporo ankaŭ
 
-u ne ekzistas. La ovojn kaj la nestojn ni kaˆsas
+u ne ekzistas. La ovojn kaj la nestojn ni kaŝas
 
-mem. Kaj anka˘
+mem. Kaj ankaŭ
 
-u Sankta Nikolao ne alportas la telerojn kun la dolˆcaˆoj. Anka˘
+u Sankta Nikolao ne alportas la telerojn kun la dolĉaĵoj. Ankaŭ
 
 u tion faras ni.”
 
@@ -5860,62 +4204,46 @@ u tion faras ni.”
 
 “Sed tio estas vera. Ne estu malgaja, vi ja plu ricevas la donacojn. Mi nur petas vin, ke vi ne pludiras tion al Martin kaj Dirk; estas ja tiom bele, se infanoj kredas je tio.”
 
-Mi tamen estis malgaja. Ne gravis por mi, ˆcu mi plu ricevos la donacojn. Mian tutan mondobildon ˆsi detruis! ˆ
-
-Cio estis mensogo, trompo!
+Mi tamen estis malgaja. Ne gravis por mi, ĉu mi plu ricevos la donacojn. Mian tutan mondobildon ŝi detruis! Ĉio estis mensogo, trompo!
 
 4.
 
 
-Vespere panjo venis kiel ˆciam al nia ˆcambro kaj la˘
+Vespere panjo venis kiel ĉiam al nia ĉambro kaj laŭ
 
-utlegis preˆ
+utlegis preĝon el verda libreto.
 
-gon el verda libreto.
+“Panjo”, mi demandis, “ĉu la kara Dio ekzistas?”
 
-“Panjo”, mi demandis, “ˆcu la kara Dio ekzistas?”
+“Jes, la kara Dio ekzistas. Ni nur ne povas vidi lin. Sed li vidas ĉion.”
 
-“Jes, la kara Dio ekzistas. Ni nur ne povas vidi lin. Sed li vidas ˆcion.”
-
-Mi ne vere kredis al panjo. Mi havis pruvojn, ke ekzistas Krist-Infano, la Paska Leporo kaj Sankta Nikolao. Sed ili ne ekzistas, almena˘
+Mi ne vere kredis al panjo. Mi havis pruvojn, ke ekzistas Krist-Infano, la Paska Leporo kaj Sankta Nikolao. Sed ili ne ekzistas, almenaŭ
 
 u ili ne venas al ni. Sed Dio ekzistas, kvankam mi ne havas
 
-pruvojn pri lia ekzisto?! Panjo ne estas honesta. Oni ne povas konfidi al ˆsi, kaj anka˘
+pruvojn pri lia ekzisto?! Panjo ne estas honesta. Oni ne povas konfidi al ŝi, kaj ankaŭ
 
 u ne al la aliaj
 
 plenkreskuloj. Mi devas mem eltrovi, kio estas vero kaj kio estas mensogo...
 
-Mi plu iris al la preˆ
+Mi plu iris al la preĝejo ĉiudimanĉe, ĉar mi devis; sed mi ne povis vere kredi je Dio. Sur la preĝejaj
 
-gejo ˆciudimanˆce, ˆcar mi devis; sed mi ne povis vere kredi je Dio. Sur la preˆ
+benkoj mi enuis kaj utiligis la tempon por pripensi. Hejme, en la lito, mi daŭ
 
-gejaj
+urigis la pensadon. Ĉu
 
-benkoj mi enuis kaj utiligis la tempon por pripensi. Hejme, en la lito, mi da˘
-
-urigis la pensadon. ˆ
-
-Cu
-
-povas esti, ke la plenkreskuloj scias la sencon de la vivo? Verˆsajne ili nur ne malkaˆsas tion al mi. A˘
+povas esti, ke la plenkreskuloj scias la sencon de la vivo? Verŝajne ili nur ne malkaŝas tion al mi. Aŭ
 
 u
 
-eble nur iu alta estaˆo scias tiun sencon. Povas esti, ke ˆciuj aliaj estaˆoj estas nur inspirita materio, kiun gvidas tiu alta estaˆo. A˘
+eble nur iu alta estaĵo scias tiun sencon. Povas esti, ke ĉiuj aliaj estaĵoj estas nur inspirita materio, kiun gvidas tiu alta estaĵo. Aŭ
 
-u ˆcu ili konscias pri la rolo, kiun ili ludas? Eble la tuta mondo ekzistas
+u ĉu ili konscias pri la rolo, kiun ili ludas? Eble la tuta mondo ekzistas
 
 nur por mi, kiu devas akiri spertojn por la vivo en alia, estonta mondo...
 
-Multe mi pensis pri tiaj demandoj. Tempoj, en kiuj mi pridubis ˆcion, alternis kun tempoj, en kiuj mi sentis min kristano. Kelkfoje mi kapablis esti devota, vere pia, kiel panjo. Poste, dum mia puberiˆ
-
-go, la duboj plifortiˆ
-
-gis. Mi interesiˆ
-
-gis pri ˆcio, kio temis pri la senco de la vivo. Mi legis pri
+Multe mi pensis pri tiaj demandoj. Tempoj, en kiuj mi pridubis ĉion, alternis kun tempoj, en kiuj mi sentis min kristano. Kelkfoje mi kapablis esti devota, vere pia, kiel panjo. Poste, dum mia puberiĝo, la duboj plifortiĝis. Mi interesiĝis pri ĉio, kio temis pri la senco de la vivo. Mi legis pri
 
 ekzistencialismo, materialismo, pozitivismo ktp.”
 
@@ -5924,31 +4252,27 @@ ekzistencialismo, materialismo, pozitivismo ktp.”
 4.
 
 
-“Iom post iom mi denove komencis kredi je Dio. De tempo al tempo mi iras en preˆ
+“Iom post iom mi denove komencis kredi je Dio. De tempo al tempo mi iras en preĝejon, eble
 
-gejon, eble
+ĉiun duan aŭ
 
-ˆciun duan a˘
+u trian semajnon. Sed ŝajnas, ke mi nun, ĉi tie, reakiris veran kredon, veran konfidon je Dio. Imagu, antaŭ
 
-u trian semajnon. Sed ˆsajnas, ke mi nun, ˆci tie, reakiris veran kredon, veran konfidon je Dio. Imagu, anta˘
+u ses semajnoj mi vidis knabinon, kiun mi ege ŝatis je la unua vido. Mi deziregis
 
-u ses semajnoj mi vidis knabinon, kiun mi ege ˆsatis je la unua vido. Mi deziregis
+havi ŝin kiel amikinon. Kaj nun ŝajnas, ke tiu grandega deziro plenumiĝis, kvazaŭ
 
-havi ˆsin kiel amikinon. Kaj nun ˆsajnas, ke tiu grandega deziro plenumiˆ
+u iu alta estaĵo
 
-gis, kvaza˘
+elaŭ
 
-u iu alta estaˆo
-
-ela˘
-
-udis mian elkoran peton. Mi sentas min feliˆca, amata de la granda mistero, kiu nin ˆcirka˘
+udis mian elkoran peton. Mi sentas min feliĉa, amata de la granda mistero, kiu nin ĉirkaŭ
 
 uas...”
 
 “Sed estas la problemo...”
 
-“Mi scias. Sed mi pensas, ke ni bonege harmonias, tiom bone, ke ˆciuj problemoj ne gravas. Vi ne povas imagi, kiom vi signifas por mi. Neniam mi tiom entuziasme ˆsatis knabinon. Vi estus mia unua amikino.”
+“Mi scias. Sed mi pensas, ke ni bonege harmonias, tiom bone, ke ĉiuj problemoj ne gravas. Vi ne povas imagi, kiom vi signifas por mi. Neniam mi tiom entuziasme ŝatis knabinon. Vi estus mia unua amikino.”
 
 
 Cu vere? Sed vi jam havas 22 jarojn...”
@@ -5957,195 +4281,135 @@ Cu vere? Sed vi jam havas 22 jarojn...”
 
 Beata pripensas.
 
-“Mi amas vin”, ˆsi diras subite, “mi vere ege amas vin...”
+“Mi amas vin”, ŝi diras subite, “mi vere ege amas vin...”
 
-Mi reprenas ˆsiajn manojn, palpas kaj frotas ilin, dum varmigas mian koron la plej varma kaj intima rideto, kiun mi iam ajn spertis. Ni ekstaras; mi brakumas ˆsin, ni karesas kaj kisas unu la alian...
+Mi reprenas ŝiajn manojn, palpas kaj frotas ilin, dum varmigas mian koron la plej varma kaj intima rideto, kiun mi iam ajn spertis. Ni ekstaras; mi brakumas ŝin, ni karesas kaj kisas unu la alian...
 
 Post iom da tempo Beata demandas min en malgaja tono:
 
 4.
 
 
-Cu vi vere povas resti nur ˆ
-
-gis ˆa˘
+Cu vi vere povas resti nur ĝis ĵaŭ
 
 udo?”
 
-“Jes. Vi ja scias, ke ekde vendredo mi devos gvidi semajnfinan Esperanto-kurson ˆce mia popola altlernejo.”
+“Jes. Vi ja scias, ke ekde vendredo mi devos gvidi semajnfinan Esperanto-kurson ĉe mia popola altlernejo.”
 
-“Vi multe aktivas por Esperanto, ˆcu ne?”
+“Vi multe aktivas por Esperanto, ĉu ne?”
 
-“Jes. ˆ
+“Jes. Ĉar mi esperas, ke tiu altnivela internacia interkompreniĝo, kiel ni du nun spertas ĝin, iam
 
-Car mi esperas, ke tiu altnivela internacia interkompreniˆ
+fariĝos memkomprenebla afero por la tuta homaro...”
 
-go, kiel ni du nun spertas ˆ
+Kaj tiel finiĝas miaj fantazioj, faritaj en la unua nokto en Toru’n. Je la oka matene mi konstatas,
 
-gin, iam
+ke mi tute ne dormis en tiu nokto. Jam ofte mi ne povis ekdormi frue, ĉar mi estis nervoza, sed almenaŭ
 
-fariˆ
+u je la kvara aŭ
 
-gos memkomprenebla afero por la tuta homaro...”
+u kvina mi tamen endormiĝis. Sed hodiaŭ
 
-Kaj tiel finiˆ
+u mi dum la tuta nokto kuŝis nur
 
-gas miaj fantazioj, faritaj en la unua nokto en Toru’n. Je la oka matene mi konstatas,
-
-ke mi tute ne dormis en tiu nokto. Jam ofte mi ne povis ekdormi frue, ˆcar mi estis nervoza, sed almena˘
-
-u je la kvara a˘
-
-u kvina mi tamen endormiˆ
-
-gis. Sed hodia˘
-
-u mi dum la tuta nokto kuˆsis nur
-
-sendorme en la lito, maltrankvile sed esperoplene pensante pri Beata. Miaj fantazioj finiˆ
-
-gis, kaj mi
+sendorme en la lito, maltrankvile sed esperoplene pensante pri Beata. Miaj fantazioj finiĝis, kaj mi
 
 konscias: La realo kutimas esti malpli gaja.
 
-Mi ellitiˆ
+Mi ellitiĝas, lavas min, vestiĝas kaj ekiras al la manĝejo. Alvenante tie, mi tuj ekvidas Beata - sed
 
-gas, lavas min, vestiˆ
+bedaŭ
 
-gas kaj ekiras al la manˆ
+urinde ŝi sidas kune kun tri gepoloj ĉe malgranda tablo, kaj ne plu estas loko por mi. Ni iomete ridetas, kaj fine mi ĉirkaŭ
 
-gejo. Alvenante tie, mi tuj ekvidas Beata - sed
-
-beda˘
-
-urinde ˆsi sidas kune kun tri gepoloj ˆce malgranda tablo, kaj ne plu estas loko por mi. Ni iomete ridetas, kaj fine mi ˆcirka˘
-
-urigardas por serˆci lokon por mi. Mi ja preferas elekti lokon ˆce homoj, kun
+urigardas por serĉi lokon por mi. Mi ja preferas elekti lokon ĉe homoj, kun
 
 kiuj mi povas bone interparoli...
 
-Dum mi ankora˘
+Dum mi ankoraŭ
 
 u hezitas, du poloj rigardas al mi, kaj unu diras:
 
-“Sidiˆ
-
-gu ˆce ni!” Mi eksidas kaj ˆ
-
-gojas pri tiu afableco kaj kontaktemo de la poloj. Sed tiu ˆ
-
-gojo
+“Sidiĝu ĉe ni!” Mi eksidas kaj ĝojas pri tiu afableco kaj kontaktemo de la poloj. Sed tiu ĝojo
 
 4.
 
 
-iom post iom malaperas, ˆcar ili vigle plu interparolas pole. Kvaza˘
+iom post iom malaperas, ĉar ili vigle plu interparolas pole. Kvazaŭ
 
-u mi tute ne ˆceestus. Kaj post
+u mi tute ne ĉeestus. Kaj post
 
-mallonga tempo ili foriras, ˆcar ili finis manˆ
+mallonga tempo ili foriras, ĉar ili finis manĝi. Ili lasas min sidi sola, vid-al-vide al la muro, tiel, ke
 
-gi. Ili lasas min sidi sola, vid-al-vide al la muro, tiel, ke
+mi eĉ ne povas vidi Beata sen turni min...
 
-mi eˆc ne povas vidi Beata sen turni min...
+La bulkoj gustas malfreŝe kaj seke; mi manĝas malrapide. Finmanĝinte mi vidas, ke Beata ne
 
-La bulkoj gustas malfreˆse kaj seke; mi manˆ
+plu estas en la manĝejo. Verŝajne ŝi jam iris al la konversacia kurso. Mi decidas tamen iri ne tien,
 
-gas malrapide. Finmanˆ
+sed al la prelego pri la Esperanto-kulturo, ĉar mi ja jam tute flue parolas Esperanton.
 
-ginte mi vidas, ke Beata ne
+Tagmeze mi iras al la manĝejo kaj vidas Beata veni renkonte al mi. Denove ŝi estas kune kun
 
-plu estas en la manˆ
+kelkaj poloj, tiel ke ni nur mallonge diras “Saluton!”. Eble mi neniam trovos okazon por diri al ŝi tion, kion mi volas, devas diri al ŝi...
 
-gejo. Verˆsajne ˆsi jam iris al la konversacia kurso. Mi decidas tamen iri ne tien,
-
-sed al la prelego pri la Esperanto-kulturo, ˆcar mi ja jam tute flue parolas Esperanton.
-
-Tagmeze mi iras al la manˆ
-
-gejo kaj vidas Beata veni renkonte al mi. Denove ˆsi estas kune kun
-
-kelkaj poloj, tiel ke ni nur mallonge diras “Saluton!”. Eble mi neniam trovos okazon por diri al ˆsi tion, kion mi volas, devas diri al ˆsi...
-
-Post la tagmanˆ
-
-go mi decidas utiligi la tagmezan pa˘
+Post la tagmanĝo mi decidas utiligi la tagmezan paŭ
 
 uzon por skribi leteron al Beata. Restas
 
-preska˘
+preskaŭ
 
-u du horoj, ˆ
+u du horoj, ĝis je la tria posttagmeze ni ekveturos al la urbocentro por viziti la urbodomon
 
-gis je la tria posttagmeze ni ekveturos al la urbocentro por viziti la urbodomon
+kaj la domon de Koperniko. Mi ankoraŭ
 
-kaj la domon de Koperniko. Mi ankora˘
+u iomete sentas ŝian korpon antaŭ
 
-u iomete sentas ˆsian korpon anta˘
-
-u mi, pro la hiera˘
+u mi, pro la hieraŭ
 
 ua dancado.
 
-Mi iras en mian ˆcambron kaj ekskribas:
+Mi iras en mian ĉambron kaj ekskribas:
 
 Kara Beata,
 
-vi certe jam rimarkis, ke mi estas feliˆca ˆci tie en Toru’n. Ege feliˆca eˆc. Mi havas sufiˆce da amikaj kontaktoj; mi estas iomete nervoza, sed sentas min plena de agrablaj pensoj kaj fantazioj...
+vi certe jam rimarkis, ke mi estas feliĉa ĉi tie en Toru’n. Ege feliĉa eĉ. Mi havas sufiĉe da amikaj kontaktoj; mi estas iomete nervoza, sed sentas min plena de agrablaj pensoj kaj fantazioj...
 
 4.
 
 
-Iom pli ol unu horon poste mi havas anta˘
+Iom pli ol unu horon poste mi havas antaŭ
 
-u mi kvarpaˆ
-
-gan manuskripton, kiu preska˘
+u mi kvarpaĝan manuskripton, kiu preskaŭ
 
 u kontentigas
 
-min. Restas duona horo ˆ
-
-gis la tria. Eble tio sufiˆcas por skribi la definitivan leteron... Intertempe
+min. Restas duona horo ĝis la tria. Eble tio sufiĉas por skribi la definitivan leteron... Intertempe
 
 mi sentas min jam iomete malpli gaja. Mi komencas:
 
 Kara Beata,
 
-vi certe rimarkis, ke mi sentas min relative feliˆca ˆci tie. Mi havas sufiˆce da amikaj kontaktoj...
+vi certe rimarkis, ke mi sentas min relative feliĉa ĉi tie. Mi havas sufiĉe da amikaj kontaktoj...
 
-De tempo al tempo mi haltas ˆce iu frazo kaj pripensas, ˆcu mi ˆsanˆ
+De tempo al tempo mi haltas ĉe iu frazo kaj pripensas, ĉu mi ŝanĝu ĝin. Pro tio mi devas konstati
 
-gu ˆ
+je la tria horo, ke la letero estas nur duone preta. Mi iras kune kun la aliaj al la bushaltejo, kaj ni enbusiĝas. Mallonge poste mi alvenas en la urbocentro. Mi ofte vidas Beata, sed ne scias, kion diri al ŝi... Mi neniam lernis vere komunikiĝi kun aliaj homoj, ĉar mi preskaŭ
 
-gin. Pro tio mi devas konstati
-
-je la tria horo, ke la letero estas nur duone preta. Mi iras kune kun la aliaj al la bushaltejo, kaj ni enbusiˆ
-
-gas. Mallonge poste mi alvenas en la urbocentro. Mi ofte vidas Beata, sed ne scias, kion diri al ˆsi... Mi neniam lernis vere komunikiˆ
-
-gi kun aliaj homoj, ˆcar mi preska˘
-
-u ˆciam estis sola. Beda˘
+u ĉiam estis sola. Bedaŭ
 
 urinde
 
-Beata plej ofte estas kune kun aliaj poloj, kaj mi tute ne scias, kiel alparoli ˆsin tiam...
+Beata plej ofte estas kune kun aliaj poloj, kaj mi tute ne scias, kiel alparoli ŝin tiam...
 
-Vespere mi alvenas iom pli malgaje hejme. Mi legas sur afiˆso, ke vespera programo konsistos el du videofilmoj: Je la 8a oni montros la filmon “Esperanto” kaj je la 10a la filmon “Mefisto”. ˆcar mi vidis la unuan filmon jam en FRG, mi decidas rigardi nur la duan kaj utiligi la tempon ˆ
+Vespere mi alvenas iom pli malgaje hejme. Mi legas sur afiŝo, ke vespera programo konsistos el du videofilmoj: Je la 8a oni montros la filmon “Esperanto” kaj je la 10a la filmon “Mefisto”. ĉar mi vidis la unuan filmon jam en FRG, mi decidas rigardi nur la duan kaj utiligi la tempon ĝis tiam por
 
-gis tiam por
-
-finskribi mian leteron al Beata. Mi relegas la jam skribitajn du paˆ
-
-gojn kaj rimarkas, ke la komenco
+finskribi mian leteron al Beata. Mi relegas la jam skribitajn du paĝojn kaj rimarkas, ke la komenco
 
 4.
 
 
-ne plu ˆ
-
-gustas. Mi ne plu sentas Beata anta˘
+ne plu ĝustas. Mi ne plu sentas Beata antaŭ
 
 u mia brusto kaj fartas iom malpli bone... Mi reskribas
 
@@ -6153,293 +4417,211 @@ la tutan leteron:
 
 Kara Beata,
 
-vi certe rimarkis, ke mi fartas relative bone ˆci tie en Toru’n. Mi havas sufiˆce da amikaj kontaktoj; mi estas iomete nervoza, sed sentas min plena de agrablaj pensoj kaj fantazioj. Sed malanta˘
+vi certe rimarkis, ke mi fartas relative bone ĉi tie en Toru’n. Mi havas sufiĉe da amikaj kontaktoj; mi estas iomete nervoza, sed sentas min plena de agrablaj pensoj kaj fantazioj. Sed malantaŭ
 
 u
 
-mi staras kvaza˘
+mi staras kvazaŭ
 
-u glavo de Damoklo la konscio, ke jam balda˘
+u glavo de Damoklo la konscio, ke jam baldaŭ
 
 u, post mia reveno al FRG, denove
 
 turmentos min malagrabla sento de soleco.
 
-Eble tio estas neevitebla. Tamen, inter ˆciuj timoj kaj esperoj ie ekˆ
+Eble tio estas neevitebla. Tamen, inter ĉiuj timoj kaj esperoj ie ekĝermis en mi la deziro sciigi al
 
-germis en mi la deziro sciigi al
-
-vi ˆcion pri mi, kio povus esti interesa a˘
+vi ĉion pri mi, kio povus esti interesa aŭ
 
 u grava por vi. Mi volas rakonti al vi, kiel mi pensas pri vi,
 
-kaj da˘
+kaj daŭ
 
-urigi nian korespondadon jam ˆci tie, por ke vi povu jam nun tuj reagi al miaj pensoj - iel ajn, kiel vi volas.
+urigi nian korespondadon jam ĉi tie, por ke vi povu jam nun tuj reagi al miaj pensoj - iel ajn, kiel vi volas.
 
-Ankora˘
+Ankoraŭ
 
-u bone mi memoras, kiam mi renkontis vin en la unua vespero de la renkontiˆ
+u bone mi memoras, kiam mi renkontis vin en la unua vespero de la renkontiĝo en Ostrava.
 
-go en Ostrava.
+Kun plezuro kaj fascino mi spertis, kun kia varmo vi salutis min: Tuj evidentiĝis, ke temas ne nur
 
-Kun plezuro kaj fascino mi spertis, kun kia varmo vi salutis min: Tuj evidentiˆ
+pri iu ekstera ĝentileco, sed pri afableco venanta profunde el via koro.
 
-gis, ke temas ne nur
-
-pri iu ekstera ˆ
-
-gentileco, sed pri afableco venanta profunde el via koro.
-
-Post mia reveno mi sendis leteron al vi. Skribi ˆ
-
-gin ne estis facile, ˆcar ˆ
-
-gis tiam ni ankora˘
+Post mia reveno mi sendis leteron al vi. Skribi ĝin ne estis facile, ĉar ĝis tiam ni ankoraŭ
 
 u ne
 
 multe interparolis. Mi fakte volis diri per tiu letero nur unu aferon: Ke mi trovas vin ege simpatia 4.
 
 
-kaj ˆsatus pli konatiˆ
+kaj ŝatus pli konatiĝi kun vi. Sed singarde mi kaŝis tion en la ĝenerala konstato, ke mia trankvileco
 
-gi kun vi. Sed singarde mi kaˆsis tion en la ˆ
+“kelkfoje malhelpas al mi vere konatiĝi kun homoj, kiujn mi trovas simpatia”. Samtempe mi volis
 
-generala konstato, ke mia trankvileco
+testi vian komprenemon, parolante pri malnova problemo de mi. Via tre afabla kaj mirige rapida respondo montris, ke vi sukcesis en tiu testo. Mi jam laŭ
 
-“kelkfoje malhelpas al mi vere konatiˆ
+udis la ĉarman optimismon, kiu radias el
 
-gi kun homoj, kiujn mi trovas simpatia”. Samtempe mi volis
+via letero (kaj ne nur el ĝi!).
 
-testi vian komprenemon, parolante pri malnova problemo de mi. Via tre afabla kaj mirige rapida respondo montris, ke vi sukcesis en tiu testo. Mi jam la˘
-
-udis la ˆcarman optimismon, kiu radias el
-
-via letero (kaj ne nur el ˆ
-
-gi!).
-
-Iomete pli ni interkonatiˆ
-
-gis hiera˘
+Iomete pli ni interkonatiĝis hieraŭ
 
 u vespere, kaj tiam frapis mian atenton la simileco inter niaj
 
-interesoj kaj pensmanieroj. Plifortiˆ
+interesoj kaj pensmanieroj. Plifortiĝis en mi la konv, ke ni bone harmonias.
 
-gis en mi la konv, ke ni bone harmonias.
+Skribinte tion, altrudiĝis en mi la emo rakonti al vi iom pri mi. Prave vi konstatis, ke mi estas
 
-Skribinte tion, altrudiˆ
+iomete nekuraĝa homo. Jam multe mi okupiĝis pri la kialoj, kaj mi serĉis ilin precipe en mia
 
-gis en mi la emo rakonti al vi iom pri mi. Prave vi konstatis, ke mi estas
+infanaĝo.
 
-iomete nekuraˆ
+Tiam senpripensaj eldiroj aŭ
 
-ga homo. Jam multe mi okupiˆ
+u faroj de mi ofte kaŭ
 
-gis pri la kialoj, kaj mi serˆcis ilin precipe en mia
+uzis ĉagrenon de mia patro, kiu ne malofte perdis
 
-infanaˆ
+la kapablon regi sin mem. Li insultis, batis... kaj mia infana animo provis eviti tiajn turmentojn per evitado de tiaj eldiroj aŭ
 
-go.
+u faroj. Mi malkuraĝiĝis.
 
-Tiam senpripensaj eldiroj a˘
-
-u faroj de mi ofte ka˘
-
-uzis ˆcagrenon de mia patro, kiu ne malofte perdis
-
-la kapablon regi sin mem. Li insultis, batis... kaj mia infana animo provis eviti tiajn turmentojn per evitado de tiaj eldiroj a˘
-
-u faroj. Mi malkuraˆ
-
-giˆ
-
-gis.
-
-Feliˆce mi sufiˆce klare travidas ˆcion por ne transpreni la sintenojn de mia patro. Male, mi iom post iom abomenis ˆcian psikan kaj fizikan perforton kaj vidis pli kaj pli, ke mi eˆc mem sufiˆce bone sukcesas eviti ˆcion tian. Mi komprenis, ke eblas solvi konfliktojn ofte plej bone per afableco, kaj komencis agi la˘
+Feliĉe mi sufiĉe klare travidas ĉion por ne transpreni la sintenojn de mia patro. Male, mi iom post iom abomenis ĉian psikan kaj fizikan perforton kaj vidis pli kaj pli, ke mi eĉ mem sufiĉe bone sukcesas eviti ĉion tian. Mi komprenis, ke eblas solvi konfliktojn ofte plej bone per afableco, kaj komencis agi laŭ
 
 u tiu konstato.
 
-Tamen mia vivo ne fariˆ
-
-gis vere feliˆca. Eble lige kun tio, ke mi pli klopodis agi pripense ol fariˆ
-
-gi
+Tamen mia vivo ne fariĝis vere feliĉa. Eble lige kun tio, ke mi pli klopodis agi pripense ol fariĝi
 
 4.
 
 
-kuraˆ
+kuraĝa, mi suferis pro soleco kaj la neplenumita sopiro pri amo de knabino.
 
-ga, mi suferis pro soleco kaj la neplenumita sopiro pri amo de knabino.
+Kaj nun en mia vivo aperis vi. Jam nun vi iomete plenigis mian ofte malgajan kaj malplenan animon per ĝojo kaj optimismo, kaj ju pli firma estos la rilato inter ni, des pli forta fariĝos tiu
 
-Kaj nun en mia vivo aperis vi. Jam nun vi iomete plenigis mian ofte malgajan kaj malplenan animon per ˆ
+pozitiva influo. Kaj mi esperas, ke ankaŭ
 
-gojo kaj optimismo, kaj ju pli firma estos la rilato inter ni, des pli forta fariˆ
+u inverse mi povos kontribui al via feliĉo. Ĉi tie mi finfine
 
-gos tiu
+volas fari al vi demandon, kiu eble ŝajnas al vi freneza: Ĉu vi povus imagi enamiĝi al mi?
 
-pozitiva influo. Kaj mi esperas, ke anka˘
+Kompreneble mi jam multe pensis pri tiu demando kaj la verŝajne ĉefa malhelpo: la granda distanco inter FRG kaj Pollando. Sed el mia vidpunkto ĉio estas ebla... Ni povus klopodi plejeble ofte partopreni komune en internaciaj Esperanto-aranĝoj, povus viziti unu la alian, kaj (el mia
 
-u inverse mi povos kontribui al via feliˆco. ˆ
+vidpunkto) teorie eĉ eblus komuna (kaj certe feliĉa!) estonteco en FRG...
 
-Ci tie mi finfine
-
-volas fari al vi demandon, kiu eble ˆsajnas al vi freneza: ˆ
-
-Cu vi povus imagi enamiˆ
-
-gi al mi?
-
-Kompreneble mi jam multe pensis pri tiu demando kaj la verˆsajne ˆcefa malhelpo: la granda distanco inter FRG kaj Pollando. Sed el mia vidpunkto ˆcio estas ebla... Ni povus klopodi plejeble ofte partopreni komune en internaciaj Esperanto-aranˆ
-
-goj, povus viziti unu la alian, kaj (el mia
-
-vidpunkto) teorie eˆc eblus komuna (kaj certe feliˆca!) estonteco en FRG...
-
-Se vi ˆsatus esprimi viajn pensojn pri la finfine sufiˆce klare formulita esenco de tiu ˆci letero, vi sciu, ke mi plene toleros kaj akceptos vian reagon ˆciukaze.
+Se vi ŝatus esprimi viajn pensojn pri la finfine sufiĉe klare formulita esenco de tiu ĉi letero, vi sciu, ke mi plene toleros kaj akceptos vian reagon ĉiukaze.
 
 Kun amikaj salutoj
 
 via Manfred
 
-Mi finskribas la leteron kaj rimarkas, ke estas ankora˘
+Mi finskribas la leteron kaj rimarkas, ke estas ankoraŭ
 
-u sufiˆce frue por iri al la dua filmo. Mi
+u sufiĉe frue por iri al la dua filmo. Mi
 
-enpoˆsigas la leteron kaj iras al la koncerna salono en alia konstruaˆo. Kun ˆ
-
-gojo mi vidas anka˘
+enpoŝigas la leteron kaj iras al la koncerna salono en alia konstruaĵo. Kun ĝojo mi vidas ankaŭ
 
 u
 
-Beata tie. Mi sidiˆ
+Beata tie. Mi sidiĝas du vicojn malantaŭ
 
-gas du vicojn malanta˘
+u ŝi.
 
-u ˆsi.
-
-Post la fino de la filmo mi vidas, ke Beata adia˘
+Post la fino de la filmo mi vidas, ke Beata adiaŭ
 
 uas kelkajn polojn kaj iras al la elirejo, kvankam
 
 4.
 
 
-oni anoncis ankora˘
+oni anoncis ankoraŭ
 
-u plian, malpli longan filmon pri la urbo Bialistoko. Mi anka˘
+u plian, malpli longan filmon pri la urbo Bialistoko. Mi ankaŭ
 
 u ekstaras kaj iras
 
-al ˆsi. Kiel kutime ni ridetas unu al la alia.
+al ŝi. Kiel kutime ni ridetas unu al la alia.
 
 
-Cu vi jam iras dormi?”, mi demandas ˆsin.
+Cu vi jam iras dormi?”, mi demandas ŝin.
 
 “Jes. Mi estas laca.”
 
-“Mi anka˘
+“Mi ankaŭ
 
 u volas iri dormi nun”, mi diras, kaj ni eliras kune.
 
-Mi ˆ
+Mi ĝojas esti kune kun ŝi. Kune ni iras tra la nokto, sub la stelplena ĉielo. Mi pripensas, ĉu mi eluzu la okazon por esprimi al ŝi mian simpation aŭ
 
-gojas esti kune kun ˆsi. Kune ni iras tra la nokto, sub la stelplena ˆcielo. Mi pripensas, ˆcu mi eluzu la okazon por esprimi al ˆsi mian simpation a˘
+u ĉu mi faru tion kiel planite per mia letero. Mi
 
-u ˆcu mi faru tion kiel planite per mia letero. Mi
-
-decidas preferi la duan eblecon kaj demandas al-ˆsi-nur ion supraˆan:
+decidas preferi la duan eblecon kaj demandas al-ŝi-nur ion supraĵan:
 
 
-Cu vi vidis amba˘
+Cu vi vidis ambaŭ
 
 u filmojn?”
 
 “Jes. Kaj vi?”
 
-“Mi vidis nur al duan. La filmon ’Esperanto’ mi jam vidis en renkontiˆ
+“Mi vidis nur al duan. La filmon ’Esperanto’ mi jam vidis en renkontiĝo en FRG. Sed ankaŭ
 
-go en FRG. Sed anka˘
-
-u ˆ
-
-gi
+u ĝi
 
 estas interesa.”
 
-Kaj mi kuraˆ
-
-gas aldoni:
+Kaj mi kuraĝas aldoni:
 
 “Dum vi rigardis tiun filmon, mi skribis ion por vi.”
 
-Mi eligas la leteron el mia poˆso kaj donas ˆ
-
-gin al ˆsi:
+Mi eligas la leteron el mia poŝo kaj donas ĝin al ŝi:
 
 “Tio estas por vi!”
 
-“Kio estas tio?”, ˆsi demandas nervoze.
+“Kio estas tio?”, ŝi demandas nervoze.
 
 “Estas letero kun kelkaj malfermaj pensoj.”
 
 4.
 
 
-“Aha. Skribi estas pli facile.”, ˆsi diras, kaj mi ˆ
+“Aha. Skribi estas pli facile.”, ŝi diras, kaj mi ĝojas, ke ŝi komprenis min.
 
-gojas, ke ˆsi komprenis min.
+“Ankaŭ
 
-“Anka˘
-
-u mi havas donacon por vi”, ˆsi aldonas, kaj transdonas al mi du bildkartojn pri sia hejmurbo Legnica.
+u mi havas donacon por vi”, ŝi aldonas, kaj transdonas al mi du bildkartojn pri sia hejmurbo Legnica.
 
 “Dankon... kaj bonan nokton!”
 
 “Bonan nokton!”
 
-La venontan matenon mi senpacience atendas la revidon kun Beata. Kaj fakte... mi renkontas ˆsin survoje al la manˆ
+La venontan matenon mi senpacience atendas la revidon kun Beata. Kaj fakte... mi renkontas ŝin survoje al la manĝejo. Ŝia rigardo aspektas afable, sed mankas la ambaŭ
 
-gejo. ˆ
+uflanka rideto, kiu ĝis
 
-Sia rigardo aspektas afable, sed mankas la amba˘
+nun ĉiam estiĝis, kiam ni ekvidis unu la alian.
 
-uflanka rideto, kiu ˆ
+“Mi legis vian leteron. Vi ne estas nekuraĝa homo!”
 
-gis
+Ni ridetas iomete. Post paŭ
 
-nun ˆciam estiˆ
+uzeto ŝi aldonas:
 
-gis, kiam ni ekvidis unu la alian.
+“Tio tre bone estus ebla, se ne estus unu problemo: Mi jam havas amikon. Li nomiĝas Krzysztof...”
 
-“Mi legis vian leteron. Vi ne estas nekuraˆ
-
-ga homo!”
-
-Ni ridetas iomete. Post pa˘
-
-uzeto ˆsi aldonas:
-
-“Tio tre bone estus ebla, se ne estus unu problemo: Mi jam havas amikon. Li nomiˆ
-
-gas Krzysztof...”
-
-Ni bezonas iom da tempo por digesti la diritaˆon. Mi atente a˘
+Ni bezonas iom da tempo por digesti la diritaĵon. Mi atente aŭ
 
 uskultas Beata:
 
-“Sed vi pravas, anka˘
+“Sed vi pravas, ankaŭ
 
-u mi trovas, ke ni bone harmonias la˘
+u mi trovas, ke ni bone harmonias laŭ
 
 u nia pensmaniero. Mi volas, ke ni restu
 
 geamikoj, geamikoj en la pli vasta senco. Se mi havos problemojn, mi skribos al vi, se vi havos problemojn, vi skribos al mi...”
 
-Kaj ˆsi aldonas:
+Kaj ŝi aldonas:
 
 “Cetere, mi havas la impreson, ke vi iomete idealigas mian personon. Mi estas nur ordinara 4.
 
@@ -6450,171 +4632,121 @@ Mi pripensas kaj fine respondas malgaje:
 
 “Por mi vi neniam estos nur ordinara virino!”
 
-Kvar tagojn poste mi hejmenveturas. En Pozna’n mi ˆsanˆ
+Kvar tagojn poste mi hejmenveturas. En Pozna’n mi ŝanĝas la trajnon. Post eniro en la ekspresan
 
-gas la trajnon. Post eniro en la ekspresan
+trajnon “Oriento-Okcidento” mi denove devas stari en la koridoro - ĉi-foje ne pro tio, ke mi ne trovis necese aĉeti lokbileton, sed ĉar tiuj estis elĉerpitaj ĝis post kvar semajnoj. Kvankam ni nun staras
 
-trajnon “Oriento-Okcidento” mi denove devas stari en la koridoro - ˆci-foje ne pro tio, ke mi ne trovis necese aˆceti lokbileton, sed ˆcar tiuj estis elˆcerpitaj ˆ
+malpli dense ol dum la veturo tien, mi ne sentas min pli bone - male, melankolie mi rememoras, ke okazis ĝuste tio, kion mi timis. La sento de feliĉo, kiun mi havis dum la dancado kun Beata en
 
-gis post kvar semajnoj. Kvankam ni nun staras
+la unua vespero, estas for; Ĉio ŝajnas al mi kiel bela sonĝo. Kiam mi povos reveni al Pollando?
 
-malpli dense ol dum la veturo tien, mi ne sentas min pli bone - male, melankolie mi rememoras, ke okazis ˆ
+Verŝajne nur venontsomere okazos aranĝo simila al la ĵus pasinta.
 
-guste tio, kion mi timis. La sento de feliˆco, kiun mi havis dum la dancado kun Beata en
+Iomete konsolas min la fakto, ke mi aliĝis ankaŭ
 
-la unua vespero, estas for; ˆ
+u al kvara unusemajna junulara Esperanto-aranĝo,
 
-Cio ˆsajnas al mi kiel bela sonˆ
-
-go. Kiam mi povos reveni al Pollando?
-
-Verˆsajne nur venontsomere okazos aranˆ
-
-go simila al la ˆus pasinta.
-
-Iomete konsolas min la fakto, ke mi aliˆ
-
-gis anka˘
-
-u al kvara unusemajna junulara Esperanto-aranˆ
-
-go,
-
-la German-Franca Junulara Renkontiˆ
-
-go en Majenco. Sed miaj esperoj ne estas grandaj. Alvenas la
+la German-Franca Junulara Renkontiĝo en Majenco. Sed miaj esperoj ne estas grandaj. Alvenas la
 
 konduktorino.
 
-“Lokbileto?”, ˆsi demandas.
+“Lokbileto?”, ŝi demandas.
 
-“Nie ma!”, mi respondas, memorante la polan esprimon, per kiu la virino en la vojaˆ
-
-goficejo da˘
+“Nie ma!”, mi respondas, memorante la polan esprimon, per kiu la virino en la vojaĝoficejo daŭ
 
 ure
 
-klarigis al mi kaj Iwona, kiu helpis min tie, ke la lokbiletoj estas elˆcerpitaj.
+klarigis al mi kaj Iwona, kiu helpis min tie, ke la lokbiletoj estas elĉerpitaj.
 
-“Kvin markojn”, diras la konduktorino, kaj mi volonte pagas al ˆsi tiun etan punmonon, kvankam 4.
+“Kvin markojn”, diras la konduktorino, kaj mi volonte pagas al ŝi tiun etan punmonon, kvankam 4.
 
 
-mi ne sentas min vere kulpa. ˆ
-
-Ce la limo inter Pollando kaj GDR la kontrolo povas ˆci-foje okazi en
+mi ne sentas min vere kulpa. Ĉe la limo inter Pollando kaj GDR la kontrolo povas ĉi-foje okazi en
 
 la trajno. GDR-a doganisto eniras kaj bruske alparolas polon starantan apud mi:
 
-“Foriˆ
-
-gu!” Beda˘
+“Foriĝu!” Bedaŭ
 
 urinde mi ne povas traduki tion al li en la polan. La doganisto devas krii al li pli
 
-la˘
+laŭ
 
 ute:
 
-“Foriˆ
-
-gu, por ke mi povutrairi!”
+“Foriĝu, por ke mi povutrairi!”
 
 Ne nur ni FRG-anoj havas niajn turkojn...
 
-Bonˆsance en Berlino sufiˆce da homoj eliras, kaj mi trovas sidlokon, sur kiu mi pasigas la nokton.
+Bonŝance en Berlino sufiĉe da homoj eliras, kaj mi trovas sidlokon, sur kiu mi pasigas la nokton.
 
-Matene mi alvenas hejme kaj preparas min por la semajnfina Esperanto-kurso. Dimanˆce vespere, post la fino de tiu kurso, mi komencas noti pensojn por mia letero al Beata, memorante ˆsiajn lastajn vortojn dum nia adia˘
+Matene mi alvenas hejme kaj preparas min por la semajnfina Esperanto-kurso. Dimanĉe vespere, post la fino de tiu kurso, mi komencas noti pensojn por mia letero al Beata, memorante ŝiajn lastajn vortojn dum nia adiaŭ
 
 uo en Toru’n:
 
-“Skribu al mi!” Sed mi rimarkas, ke mi havas jam malpli por skribi al ˆsi ol dum la renkontiˆ
+“Skribu al mi!” Sed mi rimarkas, ke mi havas jam malpli por skribi al ŝi ol dum la renkontiĝo.
 
-go.
+Eble ŝi povas per aparte ĉarma kaj enhavoriĉa respondo igi nian korespondadon eĉ pli interesa ol antaŭ
 
-Eble ˆsi povas per aparte ˆcarma kaj enhavoriˆca respondo igi nian korespondadon eˆc pli interesa ol anta˘
+ue. Sed mi timas, ke ne. Venontsomere mi revidos ŝin... Tamen, verŝajne nia amikeco iom post iom mortos.
 
-ue. Sed mi timas, ke ne. Venontsomere mi revidos ˆsin... Tamen, verˆsajne nia amikeco iom post iom mortos.
+Feliĉe jam postmorgaŭ
 
-Feliˆce jam postmorga˘
-
-u komenciˆ
-
-gos la renkontiˆ
-
-go en Majenco...
+u komenciĝos la renkontiĝo en Majenco...
 
 5.
 
-“Mi ˆsatas malgrandajn Esperanto-aranˆ
-
-gojn, se partoprenas almena˘
+“Mi ŝatas malgrandajn Esperanto-aranĝojn, se partoprenas almenaŭ
 
 u unu persono, kiun mi trovas
 
 tre simpatia.”
 
-Tiun frazon mi rememoras en la dua vespero de la renkontiˆ
+Tiun frazon mi rememoras en la dua vespero de la renkontiĝo en Majenco. Estas la diskoteka
 
-go en Majenco. Estas la diskoteka
+vespero. La muziko ankoraŭ
 
-vespero. La muziko ankora˘
-
-u ne komenciˆ
-
-gis. La partoprenantoj staras a˘
+u ne komenciĝis. La partoprenantoj staras aŭ
 
 u sidas en la salono; Kelkaj
 
-interparolas. Mi staras ie kaj ˆcirka˘
+interparolas. Mi staras ie kaj ĉirkaŭ
 
-urigardas, pripensante, ˆcu ekzistas tia tre simpatia persono ˆci
+urigardas, pripensante, ĉu ekzistas tia tre simpatia persono ĉi
 
-tie. Preterpasas min Monique. Mi ridetas al ˆsi.
+tie. Preterpasas min Monique. Mi ridetas al ŝi.
 
-“Saluton!”, ˆsi diras afable, kaj pluiras. Mi memoras, kiel en la renkontiˆ
+“Saluton!”, ŝi diras afable, kaj pluiras. Mi memoras, kiel en la renkontiĝo en Kiev mi sidis kune
 
-go en Kiev mi sidis kune
-
-kun kvar a˘
+kun kvar aŭ
 
 u kvin sovetianoj. Ni kantis, kaj kelkaj klakis per la manoj.
 
-“Ne faru tion”, diris Nataˆsa tiam, “estas pli bele ˆ
+“Ne faru tion”, diris Nataŝa tiam, “estas pli bele ĝui la kanton sen klaki”. Eble io simila validas
 
-gui la kanton sen klaki”. Eble io simila validas
-
-anka˘
+ankaŭ
 
 u por ridetoj...
 
-Mi vidas, ke Katharina sidas sola. Mi ridetas anka˘
+Mi vidas, ke Katharina sidas sola. Mi ridetas ankaŭ
 
-u al ˆsi. ˆ
-
-Si vidas min, sed ne reagas. Mi
+u al ŝi. Ŝi vidas min, sed ne reagas. Mi
 
 5.
 
 
-pripensas, ˆcu mi eksidu apud ˆsi. Fine Brigitte iras al mi. ˆ
-
-Si alparolas min:
+pripensas, ĉu mi eksidu apud ŝi. Fine Brigitte iras al mi. Ŝi alparolas min:
 
 
-Cu vi scias, kiam la diskoteko komenciˆ
+Cu vi scias, kiam la diskoteko komenciĝos?”
 
-gos?”
+“Laŭ
 
-“La˘
+u la programo je la naŭ
 
-u la programo je la na˘
-
-ua. Sed ja ofte io malfruiˆ
-
-gas.”
+ua. Sed ja ofte io malfruiĝas.”
 
 
-Cu anka˘
+Cu ankaŭ
 
 u vi studas?”
 
@@ -6622,220 +4754,146 @@ u vi studas?”
 
 “Mi studas arkeologion, en Liono.”
 
-Kaj ˆsi komencas rakonti pri tiu studfako. Mi ne bone a˘
+Kaj ŝi komencas rakonti pri tiu studfako. Mi ne bone aŭ
 
-uskultas, sed rigardas ˆsin. ˆ
+uskultas, sed rigardas ŝin. Ŝiaj okuloj,
 
-Siaj okuloj,
+ŝia buŝo, ŝia nazo, ŝia tuta vizaĝo - Ĉio aspektas bele. Mi ridetas iomete. Ŝi pluparolas; Nenion
 
-ˆsia buˆso, ˆsia nazo, ˆsia tuta vizaˆ
+ŝi rimarkas. De tempo al tempo mi diras “jes”, sen vere aŭ
 
-go - ˆ
+uskulti al ŝi. Mi denove ridetas iomete.
 
-Cio aspektas bele. Mi ridetas iomete. ˆ
-
-Si pluparolas; Nenion
-
-ˆsi rimarkas. De tempo al tempo mi diras “jes”, sen vere a˘
-
-uskulti al ˆsi. Mi denove ridetas iomete.
-
-Neniu reago. ˆ
-
-Sia vizaˆ
-
-go restas iel senmova, kvankam ˆsi ankora˘
+Neniu reago. Ŝia vizaĝo restas iel senmova, kvankam ŝi ankoraŭ
 
 u parolas.
 
 
-Si havas la ˆcarmon de fiˆso”, mi pensas.
+Si havas la ĉarmon de fiŝo”, mi pensas.
 
-“Estas bele rigardi ˆsin, sed...”
+“Estas bele rigardi ŝin, sed...”
 
-La muziko komenciˆ
+La muziko komenciĝas. Mi ekdancas. Sola.
 
-gas. Mi ekdancas. Sola.
+“Ni poloj preferas danci duope”, diris Beata. Sed unue ĉi tie ne estas poloj (krom Robert, kiu vivas jam delonge en FRG), kaj due ĉi tie ni estas 20 knaboj, sed eĉ ne dek knabinoj. Mi vidas Ute danci antaŭ
 
-“Ni poloj preferas danci duope”, diris Beata. Sed unue ˆci tie ne estas poloj (krom Robert, kiu vivas jam delonge en FRG), kaj due ˆci tie ni estas 20 knaboj, sed eˆc ne dek knabinoj. Mi vidas Ute danci anta˘
-
-u mi. Mi rigardas ˆsin, ridetas. ˆ
-
-Si rerigardas mirigite. Mi vidas Annegret dancante.
+u mi. Mi rigardas ŝin, ridetas. Ŝi rerigardas mirigite. Mi vidas Annegret dancante.
 
 
-Sia vizaˆ
+Sia vizaĝo aspektas, kvazaŭ
 
-go aspektas, kvaza˘
+u ŝi ŝatus reciproki ridetojn. Mi ridetas al ŝi. Kaj vere, io moviĝas en ŝia
 
-u ˆsi ˆsatus reciproki ridetojn. Mi ridetas al ˆsi. Kaj vere, io moviˆ
+vizaĝo... sed: Ŝi iel grimacas, kvazaŭ
 
-gas en ˆsia
-
-vizaˆ
-
-go... sed: ˆ
-
-Si iel grimacas, kvaza˘
-
-u ˆsi volus repuˆsi atakon de mi.
+u ŝi volus repuŝi atakon de mi.
 
 5.
 
 
-Mi plu serˆcas, kaptas vizaˆ
+Mi plu serĉas, kaptas vizaĝojn. Mi sentas min altrudiĝema. Malestime mi rigardas al Brigitte, la
 
-gojn. Mi sentas min altrudiˆ
+fiŝino. Mi ne vere amas ilin, ĉiujn. Post preskaŭ
 
-gema. Malestime mi rigardas al Brigitte, la
+u unu horo da dancado mi laciĝas. Eble pli pro la
 
-fiˆsino. Mi ne vere amas ilin, ˆciujn. Post preska˘
+pensado ol pro la dancado. Mi sidiĝas. Sola. Kial ne ĉe la aliaj? Mi ne sentas emon interparoli kun
 
-u unu horo da dancado mi laciˆ
+ili. Kial ne? Ĉu, ĉar mia emo al komunikado celas nur kontentigi miajn seksajn bezonojn? Ĉu nur
 
-gas. Eble pli pro la
+espero pri enamiĝo povas veki en mi la emon alparoli iun? Ankoraŭ
 
-pensado ol pro la dancado. Mi sidiˆ
+u iomete mi sidas sola, ĝis fine
 
-gas. Sola. Kial ne ˆce la aliaj? Mi ne sentas emon interparoli kun
+mi decidas enlitiĝi.
 
-ili. Kial ne? ˆ
+La venontan tagon mi denove sentas min iel malbone. Ĉe la vespermanĝo mi pripensas, kie mi
 
-Cu, ˆcar mia emo al komunikado celas nur kontentigi miajn seksajn bezonojn? ˆ
+sidiĝu. Fine mi decidas sidiĝi vid-al-vide de Ute. Ŝi interparolas kun Derk, nederlandano sidanta
 
-Cu nur
+apud ŝi. Ankaŭ
 
-espero pri enamiˆ
-
-go povas veki en mi la emon alparoli iun? Ankora˘
-
-u iomete mi sidas sola, ˆ
-
-gis fine
-
-mi decidas enlitiˆ
-
-gi.
-
-La venontan tagon mi denove sentas min iel malbone. ˆ
-
-Ce la vespermanˆ
-
-go mi pripensas, kie mi
-
-sidiˆ
-
-gu. Fine mi decidas sidiˆ
-
-gi vid-al-vide de Ute. ˆ
-
-Si interparolas kun Derk, nederlandano sidanta
-
-apud ˆsi. Anka˘
-
-u la aliaj partoprenantoj ˆce mia tablo interparolas; mi iom suba˘
+u la aliaj partoprenantoj ĉe mia tablo interparolas; mi iom subaŭ
 
 uskultas. Ute kaj
 
-Derk dum momento silentas, ˆ
-
-gis Ute subite alparolas min:
+Derk dum momento silentas, ĝis Ute subite alparolas min:
 
 
-Cu vi eltenas vian silentadon?”, ˆsi demandas min afable, ne riproˆce.
+Cu vi eltenas vian silentadon?”, ŝi demandas min afable, ne riproĉe.
 
 “Jes.”
 
 Kaj post momento mi aldonas:
 
-“Mi alkutimiˆ
+“Mi alkutimiĝis.”
 
-gis.”
+Sed tuj aperas skrupuloj. Kia stultaĵo diri tion. Mi devus diri ion alian:
 
-Sed tuj aperas skrupuloj. Kia stultaˆo diri tion. Mi devus diri ion alian:
-
-“Kelkfoje mi eltenas mian silentadon - nome, kiam en mi estas sufiˆce da agrablaj pensoj kaj fantazioj, kiujn mi ˆsatus evoluigi en kvieto. Beda˘
+“Kelkfoje mi eltenas mian silentadon - nome, kiam en mi estas sufiĉe da agrablaj pensoj kaj fantazioj, kiujn mi ŝatus evoluigi en kvieto. Bedaŭ
 
 urinde tiu stato estas tre malofta. Kutime silentado
 
 5.
 
 
-estas por mi io suferiga, ˆcar turmentas min malagrabla sento de soleco...”
+estas por mi io suferiga, ĉar turmentas min malagrabla sento de soleco...”
 
-Sed mia buˆso restas fermita. Malˆ
-
-goje mi konstatas, ke estas tro malfrue por eldiri ion tian: Ute
+Sed mia buŝo restas fermita. Malĝoje mi konstatas, ke estas tro malfrue por eldiri ion tian: Ute
 
 jam pluparolas kun Derk pri tute aliaj aferoj...
 
-Post la vespermanˆ
-
-go restas iom da libera tempo. La nokta migrado komenciˆ
-
-gos nur je la na˘
+Post la vespermanĝo restas iom da libera tempo. La nokta migrado komenciĝos nur je la naŭ
 
 ua...
 
 
-Ce tablo sidas grupeto da junaj germanoj, francoj kaj nederlandanoj. Mi sidiˆ
+Ce tablo sidas grupeto da junaj germanoj, francoj kaj nederlandanoj. Mi sidiĝas ĉe ili. Ili interparolas pri politiko. Mi vidas Katharina sidanta inter ili. Uwe venas kaj komencas karesi ŝiajn ŝultrojn.
 
-gas ˆce ili. Ili interparolas pri politiko. Mi vidas Katharina sidanta inter ili. Uwe venas kaj komencas karesi ˆsiajn ˆsultrojn.
-
-De malanta˘
+De malantaŭ
 
 ue. Katharina mallonge retrorigardas al li, kaj simple toleras tion.
 
 “Ne estas vera amo inter ili”, mi pensas.
 
-“Tian rilaton mi anka˘
+“Tian rilaton mi ankaŭ
 
 u povus havi.”
 
 Malgaje mi konstatas, ke mi tamen envias ilin.
 
-Mi a˘
+Mi aŭ
 
-uskultas la diskuton. Ili vigle interparolas pri la rilatoj inter FRG kaj GDR. Almena˘
+uskultas la diskuton. Ili vigle interparolas pri la rilatoj inter FRG kaj GDR. Almenaŭ
 
 u ili
 
-diskutas en Esperanto. Sed io ne plaˆcas al mi. Ili ne rimarkas min. Mi malˆsatas mian silentadon kaj pensas:
+diskutas en Esperanto. Sed io ne plaĉas al mi. Ili ne rimarkas min. Mi malŝatas mian silentadon kaj pensas:
 
 “Ili ne interparolas, por pli bone kompreni sin reciproke, sed por konvinki unu la alian pri sia propra opinio.”
 
-“Venu al la enirhalo”, vokas unu el la organizantoj. Ni kolektiˆ
+“Venu al la enirhalo”, vokas unu el la organizantoj. Ni kolektiĝas por la nokta migrado. Mi staras
 
-gas por la nokta migrado. Mi staras
-
-inter la aliaj partoprenantoj, sen interparoli kun iu. Iu magia, malica forto devigas min denove serˆci vizaˆ
-
-gojn por rigardi, rideti al ili. Mi ekvidas Annegret, ridetas al ˆsi. Denove ˆsi grimacas... Mi 5.
+inter la aliaj partoprenantoj, sen interparoli kun iu. Iu magia, malica forto devigas min denove serĉi vizaĝojn por rigardi, rideti al ili. Mi ekvidas Annegret, ridetas al ŝi. Denove ŝi grimacas... Mi 5.
 
 
-ekvidas Petra, ridetas anka˘
+ekvidas Petra, ridetas ankaŭ
 
-u al ˆsi.
+u al ŝi.
 
-“Kial vi ridas?”, ˆsi demandas min subite. Mi silentas.
+“Kial vi ridas?”, ŝi demandas min subite. Mi silentas.
 
-Ni eliras. Jam malheliˆ
+Ni eliras. Jam malheliĝis. Ni iros al ruino de kastelo. Du horojn tien, du horojn reen. Mi
 
-gis. Ni iros al ruino de kastelo. Du horojn tien, du horojn reen. Mi
+timas ion. Estiĝas grupetoj. Kelkaj duopoj, kelkaj pli grandaj grupetoj. Mi klopodas resti ĉe la
 
-timas ion. Estiˆ
+pli grandaj, subaŭ
 
-gas grupetoj. Kelkaj duopoj, kelkaj pli grandaj grupetoj. Mi klopodas resti ˆce la
-
-pli grandaj, suba˘
-
-uskultante iliajn interparolojn. Kelkfoje anka˘
+uskultante iliajn interparolojn. Kelkfoje ankaŭ
 
 u mi diras ion. Ni iras tra arbaro; la
 
-vojo supreniˆ
-
-gas, kaj fine ni atingas la kastelruinon. Iomete ni pa˘
+vojo supreniĝas, kaj fine ni atingas la kastelruinon. Iomete ni paŭ
 
 uzas tie. Kelkaj grimpas sur iujn
 
@@ -6843,95 +4901,61 @@ murojn.
 
 Ni reiras.
 
-“Estas tre facile: Iru ˆciam rekte anta˘
+“Estas tre facile: Iru ĉiam rekte antaŭ
 
-uen, ˆ
+uen, ĝis vi estos sur la granda strato, kaj tie vi iros dekstren”,
 
-gis vi estos sur la granda strato, kaj tie vi iros dekstren”,
-
-diras unu el la organizantoj. Survoje denove estiˆ
-
-gas grupetoj; kelkaj iras malpli rapide ol la aliaj.
+diras unu el la organizantoj. Survoje denove estiĝas grupetoj; kelkaj iras malpli rapide ol la aliaj.
 
 Mi denove klopodas resti kun iu pli granda grupeto. Sed tiu grupeto disfalas pli kaj pli. Fine ni estas kvinope.
 
-“Kvin estas malbona nombro, ˆcar malpara”, mi pensas. Kaj fakte, nun anka˘
+“Kvin estas malbona nombro, ĉar malpara”, mi pensas. Kaj fakte, nun ankaŭ
 
 u Uwe kaj Katharina
 
-iras pli rapide; ili disiˆ
+iras pli rapide; ili disiĝas de ni. Mi decidas resti ĉe la aliaj du, ĉe Reinhard kaj Anne, ĉar verŝajne
 
-gas de ni. Mi decidas resti ˆce la aliaj du, ˆce Reinhard kaj Anne, ˆcar verˆsajne
+Uwe kaj Katharina preferas resti duope. Mi nur ĝenus ilin. La deklivo finiĝas; la vojo fariĝas ebena.
 
-Uwe kaj Katharina preferas resti duope. Mi nur ˆ
+Reinhard kaj Anne interparolas. Mi ne. Mi jam sentas min en stato, en kiu mi eĉ ne povus diri ion, se mi havus ion interesan por rakonti. Verŝajne ili ne rimarkus, se mi ne plu irus kune kun ili. Aŭ
 
-genus ilin. La deklivo finiˆ
-
-gas; la vojo fariˆ
-
-gas ebena.
-
-Reinhard kaj Anne interparolas. Mi ne. Mi jam sentas min en stato, en kiu mi eˆc ne povus diri ion, se mi havus ion interesan por rakonti. Verˆsajne ili ne rimarkus, se mi ne plu irus kune kun ili. A˘
-
-u eˆc
+u eĉ
 
 
-gojus pri tio, ˆcar certe anka˘
+gojus pri tio, ĉar certe ankaŭ
 
 u ili preferus esti solaj. Mi iras malpli rapide. Kaj fakte: Ili ne rigardas
 
 5.
 
 
-returnen. Ili ne rimarkas, ke mi ne plu iras kune kun ili. A˘
+returnen. Ili ne rimarkas, ke mi ne plu iras kune kun ili. Aŭ
 
 u ili simple pensas, ke mi atendas por iri
 
-kun alia grupeto. Sed malanta˘
+kun alia grupeto. Sed malantaŭ
 
 u mi estas neniu.
 
-Mi iras sola tra la arbaro, sentante min soleca, malˆsatata, malkapabla komunikiˆ
+Mi iras sola tra la arbaro, sentante min soleca, malŝatata, malkapabla komunikiĝi. Melanko-lie
 
-gi. Melanko-lie
+mi pensas pri la renkontiĝo en Pollando. Tie regis iu kontaktemo; tie eblis rideti sen senti sin
 
-mi pensas pri la renkontiˆ
+altrudiĝema. Mi memoras la frazon de Beata:
 
-go en Pollando. Tie regis iu kontaktemo; tie eblis rideti sen senti sin
-
-altrudiˆ
-
-gema. Mi memoras la frazon de Beata:
-
-“La mondo estas plena de ˆ
-
-gojo, ni nur ne rimarkas ˆ
-
-gin.” Sed mi ne vidas ˆ
-
-gojon. ˆ
-
-Cirka˘
+“La mondo estas plena de ĝojo, ni nur ne rimarkas ĝin.” Sed mi ne vidas ĝojon. Ĉirkaŭ
 
 u mi nur
 
-malhelo, malpleno kaj silento, krom la muˆ
+malhelo, malpleno kaj silento, krom la muĝetado de la vento en la arbosuproj. Mi vidas vojkruciĝon
 
-getado de la vento en la arbosuproj. Mi vidas vojkruciˆ
-
-gon
-
-kaj iras maldekstren. Neniu rimarkas, ke mi mankas... Post iom da tempo mi vidas benkon kaj sidiˆ
-
-gas. Mi sentas la freˆsigan efikon de larmoj disˆsmiritaj en la vizaˆ
-
-go kaj rigardas anta˘
+kaj iras maldekstren. Neniu rimarkas, ke mi mankas... Post iom da tempo mi vidas benkon kaj sidiĝas. Mi sentas la freŝigan efikon de larmoj disŝmiritaj en la vizaĝo kaj rigardas antaŭ
 
 uen, iomete
 
 supren:
 
-“Vidu paˆcjo, jen la viro, kiun vi deziris...”
+“Vidu paĉjo, jen la viro, kiun vi deziris...”
 
 FINO
 

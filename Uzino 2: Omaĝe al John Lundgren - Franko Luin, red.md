@@ -193,7 +193,7 @@ jaroj — kaj tamen kvazaŭ hieraŭ. Tuta mallonga eterno, kaj tamen kvazaŭ hie
 
 Li estis ja juna. Oni ne meditas, kiam oni estas deknaŭjara. Tiam oni nur vivas.
 
-Certe li memoris ĉion. Precize ĉion. Ok junbetulojn li hakis en la arbareto, trenis ilin hejmen, ornamis la enirejon, purbalais la korton, manipulis en la hejtlignejo kaj festmaniere hakfirmigis la hakilon en la ŝtipbloko. La gemaljunuloj volis havi ordon kaj agrablon en tia tago; ĉi ĉion li volis aranĝi, kvankam ili ne diris ion pri tio. Li mem foriris, iris la vojon preter Röndomo — nun estas nova barilo tie, la malnova ne aspektis bele — la suno brilis, la birdoj trilis, la tero ridetis. Li iris la vojon an-taŭen al Heja — ili interkonsentis tion — ŝi venis sur la vojeto sur Hen — li aŭdis, kiel ŝi kantsonas sur la arbaraj sablogrundoj — Grandmoreno respondis per longtirata reva e˛o — poste la kantsono profundiĝis en la ebenaĵojn oriente, kaj fariĝis tutsilente — jen ŝi — li vidis ŝin de longa interspaco — vidis kiel ŝi ridetas — neniu havis tiel serenajn bluajn okulojn kiel ŝi — neniu havis tiel helajn ondantajn harojn kiel ŝi — neniu havis tiel harmonian iron kiel ŝi — neniu, neniu — ”vi venis,” ŝi diris
+Certe li memoris ĉion. Precize ĉion. Ok junbetulojn li hakis en la arbareto, trenis ilin hejmen, ornamis la enirejon, purbalais la korton, manipulis en la hejtlignejo kaj festmaniere hakfirmigis la hakilon en la ŝtipbloko. La gemaljunuloj volis havi ordon kaj agrablon en tia tago; ĉi ĉion li volis aranĝi, kvankam ili ne diris ion pri tio. Li mem foriris, iris la vojon preter Röndomo — nun estas nova barilo tie, la malnova ne aspektis bele — la suno brilis, la birdoj trilis, la tero ridetis. Li iris la vojon an-taŭen al Heja — ili interkonsentis tion — ŝi venis sur la vojeto sur Hen — li aŭdis, kiel ŝi kantsonas sur la arbaraj sablogrundoj — Grandmoreno respondis per longtirata reva eĥo — poste la kantsono profundiĝis en la ebenaĵojn oriente, kaj fariĝis tutsilente — jen ŝi — li vidis ŝin de longa interspaco — vidis kiel ŝi ridetas — neniu havis tiel serenajn bluajn okulojn kiel ŝi — neniu havis tiel helajn ondantajn harojn kiel ŝi — neniu havis tiel harmonian iron kiel ŝi — neniu, neniu — ”vi venis,” ŝi diris
 
 — li ĉirkaŭbrakis ŝin — brakpremis ŝin — kisis ŝin. Poste ili vidis kaj aŭdis nur kiel belege la suno brilas, kiel belege la birdoj trilas, kiel rave la tero ridetas. Ili diris
 
@@ -217,11 +217,11 @@ Jannes lasis la kapon malleviĝi en la manojn. Tio estas kvietiga. — Fariĝis 
 ŝi estis en la hejmo kiam la Rön-mastrino mortis, sed forvojaĝis ree. La Rön-mastro mortis antaŭ nur unu monato, estis persistema materio en tiu maljunulo. Ne estas
 
 
-multaj, kiuj povas atingi naŭdek kvin jarojn. Tiam oni ne aŭdis pri ŝi, Kerstin. Sed florgirlandon ŝi sendis. Do ŝi vivas. Kelkaj diris, ke ŝi estas en fremdlando. Kelkaj diris, ke ŝi fariĝis mona˛ino. Plej multaj diris, ke ŝi neniam revenos hejmen.
+multaj, kiuj povas atingi naŭdek kvin jarojn. Tiam oni ne aŭdis pri ŝi, Kerstin. Sed florgirlandon ŝi sendis. Do ŝi vivas. Kelkaj diris, ke ŝi estas en fremdlando. Kelkaj diris, ke ŝi fariĝis monaĥino. Plej multaj diris, ke ŝi neniam revenos hejmen.
 
 Kvindek jaroj kaj ankoraŭ du — kaj tamen kvazaŭ hieraŭ — ĉe la gruzaltaĵo ili renkontiĝis — ŝi venis la vojeton sur Hen — li aŭdis, kiel ŝi sonkantas sur la marĉoj —
 
-Grandmoreno respondis per longtirata reva e˛o — poste la melodio profundiĝis en la ebenaĵojn oriente, kaj fariĝis tutsilente — li vidis ŝin de longa interspaco —
+Grandmoreno respondis per longtirata reva eĥo — poste la melodio profundiĝis en la ebenaĵojn oriente, kaj fariĝis tutsilente — li vidis ŝin de longa interspaco —
 
 vidis kiel ŝi ridetas — neniu havis okulojn tiel serenajn kiel ŝi — neniu havis tiajn helajn ondantajn harojn kiel ŝi — neniu havis tiel harmonian iron kiel ŝi — neniu, neniu — ”vi venis,” ŝi diris — li kaptis ŝin per ĉirkaŭbrako — brakpremis ŝin — kisis ŝin. Poste ili vidis kaj aŭdis nur kiel rave la suno lumas, kiel rave la birdoj trilas, kiel rave la tero ridetas. Ili diris nenion, eĉ ne solan vorton.
 
@@ -265,7 +265,7 @@ El ”La izola popolo”
 
 La senpaculoj
 
-Bienulo, murdinte mona˛on, forkuris en arbaron, kaj estis senpacigita*. En la sovaĝejo li trovis antaŭ si alian senpaculon, fiŝkaptiston el la plej ekstrema parto de la insularo, kulpigitan je ŝtelo de haringreto. Ili am-baŭ kolegiĝis, loĝis en terkaverno, faris retojn, ligis pintojn sur sagtrunkojn, bakis panon sur plata ŝtono, kaj gardis unu al la alia la vivon. La bienulo neniam lasis la arbaron, sed la fiŝkaptisto, ne farinte same abomenin-dan krimon, iam metis al la ŝultro portaĵon el mortigi-taj bestoj, kaj iris sekrete inter homojn. Tiam li ricevis lakton kaj buteron, sagpintojn kaj vestaĵojn kiel pagon por nigraj urogaloj kaj blue brilantaj tetroj, por graci-membraj kapreoloj kaj longorelaj leporoj. La senpaculoj tiel povis konservi la vivojn.
+Bienulo, murdinte monaĥon, forkuris en arbaron, kaj estis senpacigita*. En la sovaĝejo li trovis antaŭ si alian senpaculon, fiŝkaptiston el la plej ekstrema parto de la insularo, kulpigitan je ŝtelo de haringreto. Ili am-baŭ kolegiĝis, loĝis en terkaverno, faris retojn, ligis pintojn sur sagtrunkojn, bakis panon sur plata ŝtono, kaj gardis unu al la alia la vivon. La bienulo neniam lasis la arbaron, sed la fiŝkaptisto, ne farinte same abomenin-dan krimon, iam metis al la ŝultro portaĵon el mortigi-taj bestoj, kaj iris sekrete inter homojn. Tiam li ricevis lakton kaj buteron, sagpintojn kaj vestaĵojn kiel pagon por nigraj urogaloj kaj blue brilantaj tetroj, por graci-membraj kapreoloj kaj longorelaj leporoj. La senpaculoj tiel povis konservi la vivojn.
 
 * ĉe la antikvaj nordanoj mortigo ĝenerale estis pardonebla per monpuno. Pli gravaj tiaspecaj krimoj tamen estis punataj per
 
@@ -432,7 +432,7 @@ Sed ŝia paleco nuanciĝis rozkolore, ne grize. La vangoj ne estis pli koloraj o
 
 —ŝi estis blanka kiel la nimfeoj, — unu diris. — ŝi estis malhelokula, kiel la akvo tie sub la abiradikoj.
 
-Ili estis tiel viglaj, ke ili ridis, — ridis efektive, kiel pli frue neniam estis ridate ĉe la lageto, — tiom, ke la montmuroj tondris pro e˛oj, kaj la abiaj radikoj malprenis siajn firmajojn pro teruro.
+Ili estis tiel viglaj, ke ili ridis, — ridis efektive, kiel pli frue neniam estis ridate ĉe la lageto, — tiom, ke la montmuroj tondris pro eĥoj, kaj la abiaj radikoj malprenis siajn firmajojn pro teruro.
 
 —ĉu vi opinias, ke ŝi estas bela? — demandis Berg Altulo.
 
@@ -440,7 +440,7 @@ Ili estis tiel viglaj, ke ili ridis, — ridis efektive, kiel pli frue neniam es
 
 Eble ŝi estas.
 
-—Vi eble ne kuraĝis rigardi ŝin. Certe vi kredis, ke ßi estas la laga virgulino.
+—Vi eble ne kuraĝis rigardi ŝin. Certe vi kredis, ke ŝi estas la laga virgulino.
 
 Kaj ree ilin skuis la sama grandega gajeco.
 
@@ -448,7 +448,7 @@ Tord en sia infanaĝo unuokaze vidis dronintan viron.
 
 Li trovis la kadavron sur la marbordo en taga lumo, kaj tiam li ne timis, sed en la nokto venis al li teruraj sonĝoj.
 
-Li vidis maron, kie ĉiu ondo rulis ĝis liaj piedoj dronin-ton. Li ankaŭ sonĝis, ke ĉiuj insuletoj kaj insuloj de la ar˛ipelago estas kovritaj je dronintoj, senvivaj kaj apar-tenantaj al la maro, kvankam ili povis paroli kaj moviĝi kaj minaci al li per velkintaj blankaj manoj.
+Li vidis maron, kie ĉiu ondo rulis ĝis liaj piedoj dronin-ton. Li ankaŭ sonĝis, ke ĉiuj insuletoj kaj insuloj de la arĥipelago estas kovritaj je dronintoj, senvivaj kaj apar-tenantaj al la maro, kvankam ili povis paroli kaj moviĝi kaj minaci al li per velkintaj blankaj manoj.
 
 Tiel okazis ankaŭ nun. La knabino, kiun li vidis en la kanejo, reaperis en liaj sonĝoj. Li renkontis ŝin sur la fundo de la lageto, kie la lumo estis ankoraŭ multe pli verda ol inter la kanoj, kaj la tempo sufiĉis tiom, ke li
 
@@ -467,9 +467,9 @@ Tord sciis jam, ke Berg Altulo vagis senpace en la arbaro kaj sur la montoj pro 
 
 Un estis filino de riĉa bienulo. ŝia patrino estis mortinta, kaj tial ŝi mastrumis la domon de sia patro. Tio plaĉis al ŝi, ĉar ŝi volis regi, kaj ŝi neniam deziris edziniĝi.
 
-Un kaj Berg Altulo estis gekuzoj, kaj oni longtempe rakontis, ke Berg plivole sidis kune kun Un kaj ŝiaj ser-vantinoj, ol laboris ĉe sia bieno. Lia edzino tiam invitis al la granda mezvintra festo mona˛on el Dragsmark, volante, ke tiu riproĉu al Berg pro tio, ke li forgesas ŝin pro alia virino. Pro sia aspekto tiu mona˛o estis malamata de Berg, kiel de multaj aliaj. Li estis tre grasa kaj tute blanka. La harrondo ĉirkaŭ lia nuda verto estis blanka,
+Un kaj Berg Altulo estis gekuzoj, kaj oni longtempe rakontis, ke Berg plivole sidis kune kun Un kaj ŝiaj ser-vantinoj, ol laboris ĉe sia bieno. Lia edzino tiam invitis al la granda mezvintra festo monaĥon el Dragsmark, volante, ke tiu riproĉu al Berg pro tio, ke li forgesas ŝin pro alia virino. Pro sia aspekto tiu monaĥo estis malamata de Berg, kiel de multaj aliaj. Li estis tre grasa kaj tute blanka. La harrondo ĉirkaŭ lia nuda verto estis blanka,
 
-— la brovoj super la senbrilaj okuloj, la vizaĝhaŭto, la manoj, kaj la mantelo, ĉio estis blanka. Multaj homoj ne povis toleri vidi lin. ĉe la festena tablo, inter ĉiuj gastoj, tiu ĉi mona˛o diris:
+— la brovoj super la senbrilaj okuloj, la vizaĝhaŭto, la manoj, kaj la mantelo, ĉio estis blanka. Multaj homoj ne povis toleri vidi lin. ĉe la festena tablo, inter ĉiuj gastoj, tiu ĉi monaĥo diris:
 
 —Oni kutime diras, ke la kukolo estas plej malbona el ĉiuj birdoj, ĉar ĝi ne nutras en propra nesto siajn idojn; sed tie ĉi sidas viro, kiu ne zorgas pri hejmo kaj infanoj, sed serĉas ĉarmon ĉe fremda virino. Lin mi volas nomi plej malbona viro. —Li estis kuraĝa, kaj opiniis, ke liaj vortoj pli efikos, se multaj aŭdos ilin. Un tiam stariĝis.
 
@@ -481,21 +481,21 @@ Mi neniam estis same ofendita, sed mia patro ja ne estas kun mi ĉe la festeno.
 
 —Vi ne moviĝu! — ŝi diris. — Mi neniam volos revidi vin.
 
-Atinginte ŝin en la pordĉambreto, li demandis, kion li devus fari, por ke ŝi restu. Kun flamaj rigardoj ŝi respondis, ke li mem devus scii tion. Tiam Berg eniris, kaj mortigis la mona˛on.
+Atinginte ŝin en la pordĉambreto, li demandis, kion li devus fari, por ke ŝi restu. Kun flamaj rigardoj ŝi respondis, ke li mem devus scii tion. Tiam Berg eniris, kaj mortigis la monaĥon.
 
 Berg kaj Tord nun same pensis, kaj Berg post momento diris:
 
 
-—Vi devus esti vidinta ŝin, Unon, kiam la blanka mo-na˛o estis falinta. Malbenante ŝin la mastrino kolektis ĉirkaŭ si la malgrandajn infanojn. ŝi turnis iliajn vizaĝojn al ŝi, por ke ili eterne memoru tiun, kiu igis ilian patron murdinto. Sed Un staris trankvile kaj tiel bela, ke la viroj tremis. ŝi dankis min pro la faro, kaj petis min tuj iri en la arbaron. ŝi admonis min ne fariĝi rabisto, kaj ne uzi la tranĉilon, antaŭ ol mi povos fari tion por same justa afero.
+—Vi devus esti vidinta ŝin, Unon, kiam la blanka mo-naĥo estis falinta. Malbenante ŝin la mastrino kolektis ĉirkaŭ si la malgrandajn infanojn. ŝi turnis iliajn vizaĝojn al ŝi, por ke ili eterne memoru tiun, kiu igis ilian patron murdinto. Sed Un staris trankvile kaj tiel bela, ke la viroj tremis. ŝi dankis min pro la faro, kaj petis min tuj iri en la arbaron. ŝi admonis min ne fariĝi rabisto, kaj ne uzi la tranĉilon, antaŭ ol mi povos fari tion por same justa afero.
 
 —Via faro altigis ŝin, — diris Tord.
 
-Berg Altulo ree rimarkis ion ĉe la knabo, pri kio li jam pli frue miris. Li estis kvazaŭ idolano, eĉ pli malbona ol idolano, — li neniam mallaŭdis maljustaĵojn. Li ne sentis responddevon. Tio okazas, kio devas okazi. Dion, kaj Kriston, kaj la sanktulojn li konis, sed nur laŭnome, kiel oni konas diojn de fremdaj nacioj. La fantomoj de la ar˛ipelago estis liaj dioj. Lia sorĉpova patrino instruis lin kredi al la animoj de la mortintoj.
+Berg Altulo ree rimarkis ion ĉe la knabo, pri kio li jam pli frue miris. Li estis kvazaŭ idolano, eĉ pli malbona ol idolano, — li neniam mallaŭdis maljustaĵojn. Li ne sentis responddevon. Tio okazas, kio devas okazi. Dion, kaj Kriston, kaj la sanktulojn li konis, sed nur laŭnome, kiel oni konas diojn de fremdaj nacioj. La fantomoj de la arĥipelago estis liaj dioj. Lia sorĉpova patrino instruis lin kredi al la animoj de la mortintoj.
 
 Tiam Berg Altulo komencis agadon same malsagacan, kiel fari ŝnuregon por sia propra kolo. Al la rigardo de tiu ĉi nescianto, li prezentis la grandan Dion, la Sinjoro de justeco, la venĝanto de krimoj, kiu ĵetas la kulpulojn en eternan doloron. Li instruis lin ami Kriston kaj lian patrinon kaj la sanktajn gevirojn, kiuj kun levitaj manoj kuŝas antaŭ la trono de Dio, por savi la kulpularon el la kolero de la granda venĝanto. Li rakontis al li ĉion, kion
 
 
-la homoj faras por pacigi la koleron de Dio. Li montris al li la pilgrimarojn irantajn al sanktaj lokoj, la sinpunan-tajn turmentulojn, kaj la mondevitadon de la mona˛oj.
+la homoj faras por pacigi la koleron de Dio. Li montris al li la pilgrimarojn irantajn al sanktaj lokoj, la sinpunan-tajn turmentulojn, kaj la mondevitadon de la monaĥoj.
 
 Ju pli li rakontis, des pli la knabo fervoriĝis kaj paliĝis, liaj okuloj pli malfermiĝis, kvazaŭ pro teruraj vidaĵoj.
 
@@ -528,7 +528,7 @@ kriado, rikanado kaj ĝemado konkurantaj kun la blovego.
 
 Li ĉiam timis, kiam li estis sola en la arbarkrepusko. Li ŝatis senliman maron kaj nudajn rokinsulojn. Fantomoj kaj ombroj kaŝas sin inter la arboj.
 
-Tiam li subile eksciis, kiu parolas per la blovego. Estas Dio, la granda venĝanto, la Dio de justeco. Li persekutas lin pro la krimo de la kolego. Li postulas, ke li li-veru al Lia venĝo la murdinton de la mona˛o.
+Tiam li subile eksciis, kiu parolas per la blovego. Estas Dio, la granda venĝanto, la Dio de justeco. Li persekutas lin pro la krimo de la kolego. Li postulas, ke li li-veru al Lia venĝo la murdinton de la monaĥo.
 
 Tord komencis paroli tie dum la blovego. Li konfesis al Dio tion, kion li volis fari, sed ne kapablis. Li volis paroli al Berg Altulo por peti lin pacigi Dion, sed li estis tro timema. La trotimeco silentigis lin.
 
@@ -540,7 +540,7 @@ Li silentiĝis, kaj en la blovego silentiĝis tiu forta voĉo, kiu al li ŝajnis
 
 Tiuj ĉi dolĉaj sonoj aperigis al li la bildon de Un. Senpaculo nenion povas gajni, ne bienon, ne virinon, nek estimon ĉe viroj. Se li perfidos Bergon, li estos ŝirmata de la leĝo. Sed Un certe amas Bergon pro tio, kion li faris por ŝi. ĉio tio estis embarasa.
 
-La blovego refortigis, kaj Tord ree aŭdis paŝojn post si, kaj iam klopodan spiradon. Nun li ne kuraĝis rigardi malantaŭen, ĉar li sciis, ke tie estas la blanka mona˛o. Li venas el la festeno en la la domo de Berg Altulo, sanga, kaj kun hakilvundo sur la frunto. Kaj li subdiris: — Perfidu lin, malkaŝu lin, savu lian animon! Liveru al la fajro lian korpon, kaj lia animo ne brulos! Liveru lin al longdaŭraj suferoj sur la turmentilo, por ke lia animo havu tempon por penti!
+La blovego refortigis, kaj Tord ree aŭdis paŝojn post si, kaj iam klopodan spiradon. Nun li ne kuraĝis rigardi malantaŭen, ĉar li sciis, ke tie estas la blanka monaĥo. Li venas el la festeno en la la domo de Berg Altulo, sanga, kaj kun hakilvundo sur la frunto. Kaj li subdiris: — Perfidu lin, malkaŝu lin, savu lian animon! Liveru al la fajro lian korpon, kaj lia animo ne brulos! Liveru lin al longdaŭraj suferoj sur la turmentilo, por ke lia animo havu tempon por penti!
 
 Tord kuris. ĉio timiga, kio efektive estis nenio, kreskis
 
@@ -561,7 +561,7 @@ La senpaculo, kudrante, sidis sur la ŝtonbenko, kiam Tord envenis la kavernon. 
 
 Por la unua fojo Tord nun rakontis pri timo.
 
-—Estis malvarme en la arbaro. Mi aŭdis fantomojn, kaj vidis aperaĵojn. Mi vidis blankajn mona˛ojn.
+—Estis malvarme en la arbaro. Mi aŭdis fantomojn, kaj vidis aperaĵojn. Mi vidis blankajn monaĥojn.
 
 —Morto de Dio, bubo!
 
@@ -576,7 +576,7 @@ Mi pensas, ke ili povus fari meson al unu, kiu pli multe hezonas tion.
 Tord parolis, apenaŭ sciante, kiajn vortojn li uzas. Jam li neniom trohontis. La parolado fluis de liaj lipoj neniom malhelpate.
 
 
-—Ili ĉiuj estis blankaj mona˛oj, blankaj, mortpalaj.
+—Ili ĉiuj estis blankaj monaĥoj, blankaj, mortpalaj.
 
 ĉies manteloj estas sangmakulitaj. Ili tiras la kapuĉojn antaŭ la fruntojn, sed la vundoj tamen brilas sub ĝi. La granda, ruĝa fendo pro la hakilo.
 
@@ -584,22 +584,22 @@ Tord parolis, apenaŭ sciante, kiajn vortojn li uzas. Jam li neniom trohontis. L
 
 —ĉu mi hakis ĝin? Kial mi estas devigata vidi ĝin?
 
-—La sanktuloj sciu tion, Tord, — diris Berg Altulo, pala kaj kun terura seriozeco, — ili sciu, kion signifas, ke vi vidis hakilvundon. Mi mortigis la mona˛on per tranĉilpikoj.
+—La sanktuloj sciu tion, Tord, — diris Berg Altulo, pala kaj kun terura seriozeco, — ili sciu, kion signifas, ke vi vidis hakilvundon. Mi mortigis la monaĥon per tranĉilpikoj.
 
 Tremante, Tord staris antaŭ Berg, kaj tordante la manojn.
 
 —Ili postulas vin de mi. Ili volas min devigi perfidi vin.
 
-—Kiuj? La mona˛oj?
+—Kiuj? La monaĥoj?
 
-—Ili, jes, la mona˛oj. Ili montras al mi imagajn vi-daĵojn. Ili montras al mi ŝin, Un. Ili montras al mi brile-tantan sunlumigatan maron. Ili montras al mi la ripoze-jojn de la fiŝoj; tie estas dancado kaj gajeco. Mi fermas la okulojn, sed mi vidas malgraŭ tio. Lasu min! mi diras.
+—Ili, jes, la monaĥoj. Ili montras al mi imagajn vi-daĵojn. Ili montras al mi ŝin, Un. Ili montras al mi brile-tantan sunlumigatan maron. Ili montras al mi la ripoze-jojn de la fiŝoj; tie estas dancado kaj gajeco. Mi fermas la okulojn, sed mi vidas malgraŭ tio. Lasu min! mi diras.
 
 Mia amiko murdis, sed li ne estas malbonulo. Forlasu min, kaj mi parolos al li, kaj li pentos, kaj faros sinpunon Li konfesos sian kulpon, kaj iros al la tombo de Kristo.
 
 Ni akompanos unu la alian al lokoj tiel sanktaj, ke ĉiu proksimiĝanto estos pardonata pro ĉia kulpo.
 
 
-—Kion respondas la mona˛oj pri tio? — demandis Berg. — Ili ne penas por savi mian animon. Ili volas vidi min sur turmentilo kaj en fajro.
+—Kion respondas la monaĥoj pri tio? — demandis Berg. — Ili ne penas por savi mian animon. Ili volas vidi min sur turmentilo kaj en fajro.
 
 —ĉu mi perfidu mian plej karan amikon? — mi demandis al ili. — Tord daŭrigis. — Li estas al mi ĉio sur la tero. Li savis min de la urso, kies piedego kuŝis sur mia kolo. Ni kune suferis malvarmon kaj ĉian mizeron. Sian propran ursfelon li sternis sur min, kiam mi estis malsana. Mi portis por li brulaĵon kaj akvon; mi gardis lian dormon; mi trompis liajn malamikojn. Kial ili kredas, ke mi estas tia, ke mi perfidus amikon? Mia amiko libervole iros al la pastro por konfesi, kaj poste ni kune iros al la lando de paciĝo.
 
@@ -649,7 +649,7 @@ Tord rigardis siajn manojn, kvazaŭ vidante katenojn, per kiuj li estis igata mo
 
 Sed ree lin okupis la antaŭaj pensoj. Li genustariĝis apud la mortinto, kaj ŝovis brakon sub lian kapon.
 
-—Faru al li nenion! — li diris. — Li pentas; li volas iri al la sanktaj tomboj. Li ne estas mortinta; tamen ne ka-tenu lin. Ni ĵus estis pretaj por ekmigri, kiam li falis. La blanka mona˛o kredeble ne volis, ke li pentu, sed Dio, Dio de la justeco, amas la pentadon.
+—Faru al li nenion! — li diris. — Li pentas; li volas iri al la sanktaj tomboj. Li ne estas mortinta; tamen ne ka-tenu lin. Ni ĵus estis pretaj por ekmigri, kiam li falis. La blanka monaĥo kredeble ne volis, ke li pentu, sed Dio, Dio de la justeco, amas la pentadon.
 
 1 Fenrislupo estis monstro en la norda mitologio.
 
@@ -705,7 +705,7 @@ La sonorilo forsvingiĝis tra la aero. i svingis sub la stelarkaĵo sian pajlovo
 
 La paskmatenon la infanoj duonvestitaj kuris el la dometoj en ĉiuj vilaĝoj, kaj kunfrapis la manojn kriante:
 
-”Aŭskultu, nun niaj karaj sonoriloj revenis!” ĉar la sonorado ree sonis de unu al alia paro˛o. Nur en la vilaĝo de Innaro estis silente, kaj tie la infanoj staris malse-rene atendantaj.
+”Aŭskultu, nun niaj karaj sonoriloj revenis!” ĉar la sonorado ree sonis de unu al alia paroĥo. Nur en la vilaĝo de Innaro estis silente, kaj tie la infanoj staris malse-rene atendantaj.
 
 
 Grimmo aŭdis, kiel sopirplene ŝia edzo plendspiris, kaj ŝi kredis ke ŝia koro rompiĝos. Baldaŭ ŝi ne plu povis toleri, sed rapidis al la glaciigita lago. ŝi vidis tiam, ke la erarigita sonorilo jam trovis la revojon de la malproksima Romo kaj serĉante ĉirkaŭmoviĝis kvazaŭ malgranda punkto alte en la aero, preta iri por ĉiam for eĉ al Laplando.
@@ -984,7 +984,7 @@ La somera suno brilegis, la akacifloroj pendis tute sur la arboj, la rivero brue
 
 Veninte hejmen mi tuj faris demandon al la gemastroj de mia malgranda hotelo.
 
-—Jes, certe vi vidis fraŭlinon Alice! mi aŭdis. Bedaŭrinda junulino! Tiel ŝi sidis nun dek unu jarojn, kaj ni ĉiuj tre kompatas ŝin. ŝi estas tute paralizita, tiel ke la paroęstro devas viziti ŝin, por ke ŝi faru konfeson. Sed li estas ja afabla, nia maljuna paroęstro! ankaŭ ŝi estas tre bona — tio ĉi okazis al ŝi en la dudekjaraĝo — kaj ŝia panjo lavas efektive bonege.
+—Jes, certe vi vidis fraŭlinon Alice! mi aŭdis. Bedaŭrinda junulino! Tiel ŝi sidis nun dek unu jarojn, kaj ni ĉiuj tre kompatas ŝin. ŝi estas tute paralizita, tiel ke la paroĥstro devas viziti ŝin, por ke ŝi faru konfeson. Sed li estas ja afabla, nia maljuna paroĥstro! ankaŭ ŝi estas tre bona — tio ĉi okazis al ŝi en la dudekjaraĝo — kaj ŝia panjo lavas efektive bonege.
 
 —Dudekjaraĝo? Kaj paralizo dum dek unu jaroj proksimume? ŝi do estas nur iom pli ol tridekjara?
 
@@ -1006,7 +1006,7 @@ troviĝis neniu homo babilanta kaj ŝercanta kun la malsana junulino.
 
 Strange! Kia malpleno povas okazi sur malgranda ĉiu-taga strato tra vilaĝo — strato, kiu eĉ estas nur la granda landvojo, kiu hazarde kondukiĝis ĉi tien! Kaj kia silento ĉe la larĝe malfermita fenestro, kie sola malsana virino sidas rigardante la sunlumon kaj aŭskultante la
 
-ĝojon de birdoj sub vagantaj nuboj! Neniu venas tien por rakonti, ke la katino de la paroęstro ekhavis idojn, ke la knabino de la panisto edziniĝos en la aŭtuno kun viro de la fervojo, kiu aĉetas aŭtomobilfiakron por fariĝi kondukisto en Parizo, kaj ke vidvino Durand estas dirinta ion teruran pri sinjorino Dupont, la edzino de la forĝisto. Nenio el la vivanta vivo de la tago plu troviĝas antaŭ la fenestro de fraŭlino Alice.
+ĝojon de birdoj sub vagantaj nuboj! Neniu venas tien por rakonti, ke la katino de la paroĥstro ekhavis idojn, ke la knabino de la panisto edziniĝos en la aŭtuno kun viro de la fervojo, kiu aĉetas aŭtomobilfiakron por fariĝi kondukisto en Parizo, kaj ke vidvino Durand estas dirinta ion teruran pri sinjorino Dupont, la edzino de la forĝisto. Nenio el la vivanta vivo de la tago plu troviĝas antaŭ la fenestro de fraŭlino Alice.
 
 Mi proksimiĝis tre hezitante kaj salutis. Mi apenaŭ ricevis respondon. La tutan tempon ŝi estis forturniĝin-ta. Kaj mi diris, ho ne, tiun ĉi fojon mi ne bezonas lava-don, mi estas nur travojaĝanta, kaj certe mi opinias, ke la doktoro devus interkonsiliĝi kun specialisto en Parizo.
 
@@ -1025,13 +1025,13 @@ Unue oni donis evitajn respondojn, sed fine la veron: fraŭlino Alice ne havas l
 
 Kiel oni scias tion?
 
-Certe, tion oni sciis. ŝi ja sidis tie, kvankam juna knabino, dum multaj jaroj tiel paralizita. Kaj ŝia patrino laboris — oni ne povas riproĉi ŝin pri io, certe ne la patrino, ĉar tiel kiel ŝi klopodas en sia lavkuvo la tutajn ta-gojn — kvankam tie, kie la kredo mankas, la laboro ne povas kunporti benon, kompreneble. Sed ni estus hel-pontaj al la junulino por ke ŝi ree staru sur la piedoj, ĉar ni ĉiuj tre amis ŝin, kiu sidis kiel sanktulino — ĉar neniu povus ja supozi ion alian, ol ke virino, kiu tiom suferis kaj devis tiom toleri, nepre estas sanktulino. Kaj ankaŭ la paroęstro diris tion. Do ni faris kolekton por ŝi, ni ĉiuj en la vilaĝo, por ke ŝi vojaĝu al Lourdes kaj resaniĝu en la fonto de Nia Sinjorino.
+Certe, tion oni sciis. ŝi ja sidis tie, kvankam juna knabino, dum multaj jaroj tiel paralizita. Kaj ŝia patrino laboris — oni ne povas riproĉi ŝin pri io, certe ne la patrino, ĉar tiel kiel ŝi klopodas en sia lavkuvo la tutajn ta-gojn — kvankam tie, kie la kredo mankas, la laboro ne povas kunporti benon, kompreneble. Sed ni estus hel-pontaj al la junulino por ke ŝi ree staru sur la piedoj, ĉar ni ĉiuj tre amis ŝin, kiu sidis kiel sanktulino — ĉar neniu povus ja supozi ion alian, ol ke virino, kiu tiom suferis kaj devis tiom toleri, nepre estas sanktulino. Kaj ankaŭ la paroĥstro diris tion. Do ni faris kolekton por ŝi, ni ĉiuj en la vilaĝo, por ke ŝi vojaĝu al Lourdes kaj resaniĝu en la fonto de Nia Sinjorino.
 
 —Estis bela faro, sinjorino! mi diris.
 
 ŝi ektiris la ŝultrojn kaj respondis maldolĉe :
 
-—Sed, kion efikis tio? Ni portis ŝin el la seĝo, kaj sidigis ŝin en veturilon. Kaj la paroęstro ĉeestis — la maljuna paroęstro! Li estis ja tiel bonkora viro! Kaj ŝia patrino, ankaŭ! La maljunulinjo! ŝi tiel ĝojis, ke ŝi nur ploris, ĉar la junulino estus resaniĝonta. Sed, kion efikis tio?
+—Sed, kion efikis tio? Ni portis ŝin el la seĝo, kaj sidigis ŝin en veturilon. Kaj la paroĥstro ĉeestis — la maljuna paroĥstro! Li estis ja tiel bonkora viro! Kaj ŝia patrino, ankaŭ! La maljunulinjo! ŝi tiel ĝojis, ke ŝi nur ploris, ĉar la junulino estus resaniĝonta. Sed, kion efikis tio?
 
 —ŝi do venis al Lourdes?
 
@@ -1039,7 +1039,7 @@ Certe, tion oni sciis. ŝi ja sidis tie, kvankam juna knabino, dum multaj jaroj 
 
 —Sed mi opiniis certe, ke ŝia kredo …
 
-—Jes, ĉu ne vere, sinjoro! Tiel ja opiniis ni ĉiuj! Nu, tamen ŝi sukcesis reveni hejmen, kiom ajn ŝi estis malsana — aŭ ŝajnis esti. Sed mi diras, kiel la maljuna pa-roęstro, ke oni kiom ajn imagu, ke oni kredas — antaŭ la vizaĝo de la Sinjoro tamen estas malkaŝite, ĉu estas vera kredo aŭ …
+—Jes, ĉu ne vere, sinjoro! Tiel ja opiniis ni ĉiuj! Nu, tamen ŝi sukcesis reveni hejmen, kiom ajn ŝi estis malsana — aŭ ŝajnis esti. Sed mi diras, kiel la maljuna pa-roĥstro, ke oni kiom ajn imagu, ke oni kredas — antaŭ la vizaĝo de la Sinjoro tamen estas malkaŝite, ĉu estas vera kredo aŭ …
 
 —ĉu ŝia kredo estis malvera?
 
@@ -1060,7 +1060,7 @@ Rememorigas pri Solliden1,” diris la ĉambelano. ”Bonega situo, sed estas ja
 
 La partoprenintoj de la tagmanĝo kolektiĝis sur la teraso, kaj staris en disaj grupoj rigardante la maron. La gastoj apartenis ĉiuj al la eminentularo de la banloko Västerö, kaj la mastro estis grandkomercisto Westerman el Göteborg, posedanto de la banloko.
 
-La situo de vilao Rozĝarden’ estis bonega, tio ne estas neigebla. Sur la altaĵo ĝi superĉefis kilometron da marbordo; kaj la vilao mem ŝajnis kiel blanka kastelo el mir-rakonto, tie kie ĝi staris ĉirkaŭata de bone tonditaj verdaj herboebenoj kaj longaj rozujvicoj. Antaŭ la ekkon-struo ĝi estis objekto de ar˛itektura konkuro, kaj la ĝardeno estis planita de fama spertulo. Direktoro Westerman estis viro, kiu ĉiam obeas la postulojn de la modo, kaj sinjorino Westerman ĉiam troviĝis esti virino kun belgusto. La grasronda kontentaspekta fizionomio de la direktoro ekbriliĝis ĉe la komplimento.
+La situo de vilao Rozĝarden’ estis bonega, tio ne estas neigebla. Sur la altaĵo ĝi superĉefis kilometron da marbordo; kaj la vilao mem ŝajnis kiel blanka kastelo el mir-rakonto, tie kie ĝi staris ĉirkaŭata de bone tonditaj verdaj herboebenoj kaj longaj rozujvicoj. Antaŭ la ekkon-struo ĝi estis objekto de arĥitektura konkuro, kaj la ĝardeno estis planita de fama spertulo. Direktoro Westerman estis viro, kiu ĉiam obeas la postulojn de la modo, kaj sinjorino Westerman ĉiam troviĝis esti virino kun belgusto. La grasronda kontentaspekta fizionomio de la direktoro ekbriliĝis ĉe la komplimento.
 
 1 Solliden: vilao apartenanta al la sveda reĝa familio.
 
@@ -1409,7 +1409,7 @@ Mazepo sidiĝis, ŝiris la plastron de sia frunto kaj ĵetis
 
 En Moskvo oni kredos, ke maljuna Mazepo kuŝas sen-forta kaj nedanĝera. Dio estu favora al lia pia animo!
 
-Hahaho! Vi pastraĉo! Vi ar˛iafektulo!
+Hahaho! Vi pastraĉo! Vi arĥiafektulo!
 
 
 La pastro ridis seke. Li estis eksigita episkopo el Bul-garujo, kaj lia ronda kapo kun la mallonga nazo kaj profunde sidantaj okuloj ŝajnis kvazaŭ kranio.
@@ -1424,7 +1424,7 @@ Demandu! Ne, vi granda moskva caro, nun mi volas vivi kaj fariĝi libera de vi.
 
 —Kaj per tio mi estus venkita, se li ne estus batinta min sur la orelo iun nokton ĉe la tablo, kiam ni estis ebriaj. Mi konsideras mian orelon same sankta kiel lian, kaj ofendon mi pardonas neniam. i restas instiganta en la animo. Ne estante reĝo pro naskiĝo, mi estas tio laŭ inklino. Kia estas la senco, kiam li volas meti germanajn surtutojn sur miajn bravajn kozakvirojn! Nun al la afero. Rakontu viajn aventurojn, vi mensogulo!
 
-—Jes, sinjoro. Vestita kiel almozmona˛o mi iris la vojojn al la ĉeftendaro de la svedoj, sed mi iam sidigis la drinkejknabinon sur la genuon kaj la kruĉon sur la tabloangulon, kaj kiam mi rigardis malsupren kaj vidis ke piedfingro aperas tra truo de mia ŝuo, tiam mi medite pensis: Jen la ambasadoro de Mazepo!
+—Jes, sinjoro. Vestita kiel almozmonaĥo mi iris la vojojn al la ĉeftendaro de la svedoj, sed mi iam sidigis la drinkejknabinon sur la genuon kaj la kruĉon sur la tabloangulon, kaj kiam mi rigardis malsupren kaj vidis ke piedfingro aperas tra truo de mia ŝuo, tiam mi medite pensis: Jen la ambasadoro de Mazepo!
 
 —Nu, kiel ŝajnis al vi la dando?
 
@@ -1478,7 +1478,7 @@ Post tio li iris al simpla ligna tablo en apuda ĉambro kaj sidiĝis ĉe siaj ko
 Nur kiam la muziko aŭdiĝis, li sidiĝis sur la selon, kaj galopigis sian ĉevalon.
 
 
-Kiam li iom poste estis veninta al la svedoj, kaj iumate-ne dum neĝa blovado rajdis en la akompanantaro de la reĝo, la pastro kvazaŭ senintence lokigis sian ĉevalon al lia flanko. ĉirkaŭe pretermarŝis la trupoj plene malpuriĝintaj de koto, kaj kun armiloj kaj kanonoj kovritaj, por ke ili ne rustiĝu. La pakveturiloj tintbruis kun siaj ŝarĝoj de provizsakoj kaj malsanuloj kaj iam kun kovrita ĉer-ko. Poste kondukiĝis aroj da kolektitaj brutoj. Ebriaj za-porogoj, kurantaj kozakoj, kaj fervore tamburantaj polaj valakoj rajdis kun verdaj kaj ruĝaj manteloj kaj kun altaj flavkupraj kaskoj, sur kiuj tintis sonoriletoj. Kelkaj svingis tufornamitajn pikilojn kaj pafarkojn aŭ longajn silikąnajn pafilojn kun arĝentaj aŭ ostaj ornamaĵoj.
+Kiam li iom poste estis veninta al la svedoj, kaj iumate-ne dum neĝa blovado rajdis en la akompanantaro de la reĝo, la pastro kvazaŭ senintence lokigis sian ĉevalon al lia flanko. ĉirkaŭe pretermarŝis la trupoj plene malpuriĝintaj de koto, kaj kun armiloj kaj kanonoj kovritaj, por ke ili ne rustiĝu. La pakveturiloj tintbruis kun siaj ŝarĝoj de provizsakoj kaj malsanuloj kaj iam kun kovrita ĉer-ko. Poste kondukiĝis aroj da kolektitaj brutoj. Ebriaj za-porogoj, kurantaj kozakoj, kaj fervore tamburantaj polaj valakoj rajdis kun verdaj kaj ruĝaj manteloj kaj kun altaj flavkupraj kaskoj, sur kiuj tintis sonoriletoj. Kelkaj svingis tufornamitajn pikilojn kaj pafarkojn aŭ longajn silikĥnajn pafilojn kun arĝentaj aŭ ostaj ornamaĵoj.
 
 Aliaj ludis per plendsonaj fajfiloj el ligno. Estis multkolora fabelmarŝo, kiu sur nepreparitaj kaj ne konataj arbarvojoj, sur frostitaj marĉoj kaj sub neĝaj abioj direktiĝis al la enigma Oriento.
 
@@ -1523,7 +1523,7 @@ La reĝo ridetis kaj murmurkantetis: La ruso kuros, la ruso kuros! — Sed kiam 
 
 La voĉoj malpliaŭdiĝis kaj la pastro haltigis sian ĉevalon.
 
-—Azio, — li murmuris, — Azio ne kuŝas meze en Eŭropo. Sed rajdu antaŭen, rajdu antaŭen, vi aventuremaj sinjoroj! Mi tiomfoje ŝanĝis nomojn kaj vestojn, ke neniu el vi svedoj povus rimarki, kiu mi estas. Sed ne for-gesu, ke la ĉifonmona˛o, la vagabondo, la ambasadoro de Mazepo, per sia ruza intertraktado metis sian blu-frostitan fingron sur la sorton de vi kaj de via heroo, kaj kondukis vin al la senhoma lando. Vi estas prava, reĝo Karolo, kaj vi, Mazepo. Fine ĉio dependas nur de homoj.
+—Azio, — li murmuris, — Azio ne kuŝas meze en Eŭropo. Sed rajdu antaŭen, rajdu antaŭen, vi aventuremaj sinjoroj! Mi tiomfoje ŝanĝis nomojn kaj vestojn, ke neniu el vi svedoj povus rimarki, kiu mi estas. Sed ne for-gesu, ke la ĉifonmonaĥo, la vagabondo, la ambasadoro de Mazepo, per sia ruza intertraktado metis sian blu-frostitan fingron sur la sorton de vi kaj de via heroo, kaj kondukis vin al la senhoma lando. Vi estas prava, reĝo Karolo, kaj vi, Mazepo. Fine ĉio dependas nur de homoj.
 
 Neĝis, kaj neĝis, kaj li sidis sur sia malgrasa ĉevalo, kiam la batalionoj pretermarŝis, silentaj kaj senpacien-caj. Kiam la plej malantaŭaj soldatoj turnis sin rigardante la nekonatan izolan rajdanton, kaj vidis lian malgrandan kraniokapon, ili ektimis kaj plirapidigis siajn paŝojn.
 
@@ -1576,7 +1576,7 @@ Estis en Österås tagmezo de marto en la jaro 1596.
 
 En la antaŭa tago degelis, kaj la tagvarmeto fluidi-gis la neĝon. La frostita fundo aspektis dezerta en la lumo sub la fergriza ĉielo. Penetrema nordvento kuris laŭlonge de la senhomaj stratoj en tiu malriĉa loko kun timeme amasiĝintaj lignodomoj, kiu estis Österås post ĉiuj bruloj kaj renversoj en la komenco de la jarcento.
 
-Nur sola ĉarpentita albordejo ĉe Mälaren restis de la malnova haveno kun ĝia hansakontoro kaj ĝiaj ŝipoj eĉ el Hispanujo. Detruitaj estis ĉiuj monumentkonstruaĵoj kaj gildodomoj, la monaęjoj kaj la ĝardenoj, en kiuj bergamotoj kaj bonkretienoj estis bonkreskemaj. Nur la ĉefpreĝejo de sankta Eskil sur la katedralmonto ankoraŭ superis la urbon, nerompita kaj granda kun fortikaj turoj kaj apogiloj, kaj pri la pasinta epoko kaj ĝia bonstato atestis la tuta korto tie supre kun la tri pordegarkoj de sankta Laŭrenco, sankta Petro kaj sankta Paŭlo. Cetere la antaŭe riĉa komerc- kaj havenurbo fariĝis senluksa metiista urbo, kie oni estis kontentaj, kiam oni neĝenite malvarmis kaj malsatis.
+Nur sola ĉarpentita albordejo ĉe Mälaren restis de la malnova haveno kun ĝia hansakontoro kaj ĝiaj ŝipoj eĉ el Hispanujo. Detruitaj estis ĉiuj monumentkonstruaĵoj kaj gildodomoj, la monaĥjoj kaj la ĝardenoj, en kiuj bergamotoj kaj bonkretienoj estis bonkreskemaj. Nur la ĉefpreĝejo de sankta Eskil sur la katedralmonto ankoraŭ superis la urbon, nerompita kaj granda kun fortikaj turoj kaj apogiloj, kaj pri la pasinta epoko kaj ĝia bonstato atestis la tuta korto tie supre kun la tri pordegarkoj de sankta Laŭrenco, sankta Petro kaj sankta Paŭlo. Cetere la antaŭe riĉa komerc- kaj havenurbo fariĝis senluksa metiista urbo, kie oni estis kontentaj, kiam oni neĝenite malvarmis kaj malsatis.
 
 
 Du junulinoj tre proksime, unu apud la alia, iris supren en la mallarĝa strateto, kiu kondukas al la fonto de sankta Eskil, nun tute senornama kaj nur sekrete vizita-ta.
@@ -1585,28 +1585,28 @@ Du junulinoj tre proksime, unu apud la alia, iris supren en la mallarĝa stratet
 
 —Certe, mi scias tion, — respondis la pli juna, kies afabla vizaĝo estis rigida pro streĉita maltrankvilo sub la blua kaptuko. — Sed mia mortinta patrino oferis kaj preĝis tie en ĉiu malfacila okazo, kaj ĝuste nun la bono de mia vivo estas en danĝero. Mi oferos la arĝentan kuleron, kiun mi ricevis ĉe la bapto.
 
-—Gardu vin de ar˛iepiskopo Abraham. Li estas sperta lernej- kaj punmajstro, kaj li ne indulgos. Se li ekscios pri tio, certe estos vergo rekte sur …
+—Gardu vin de arĥiepiskopo Abraham. Li estas sperta lernej- kaj punmajstro, kaj li ne indulgos. Se li ekscios pri tio, certe estos vergo rekte sur …
 
 —Ne ŝercu, Gunilo, kaj el Telje kaj el Sigtuna diskoniĝas ja, kiel malafable li kondutas. Multe mi ne esperas, ĉar laŭ la famo li ĉie trudas gefianĉojn geedziĝi. Se ili volas aŭ ne volas, ili estas kunligataj, kiel brutoj. Mia sola fido estas, ke mia baptopatro, la katedrala preposto, sukcesos rakonti pri kia senvola infano mi estis, kiam mi per trudoj estis devigata akcepti la fianĉdonacon de Rewel Larsson.
 
 
 —Pli bone estas ne diri la ceteron, ke via koramiko estas la brava Jon sur Riddarnäs.
 
-—Silentu! uste nun baptopatro estas ĉe ar˛iepiskopo Abraham. Mi devus sidi hejme, preĝante. Sed mi kredas, ke pli efikos, se mi oferas en la fonton, kiel patrino faris. Sed neniu vidu nin.
+—Silentu! uste nun baptopatro estas ĉe arĥiepiskopo Abraham. Mi devus sidi hejme, preĝante. Sed mi kredas, ke pli efikos, se mi oferas en la fonton, kiel patrino faris. Sed neniu vidu nin.
 
 —Ne; estas manĝo, kaj malplene en la fenestroj.
 
 Ili estis alvenintaj al la nezorgata fonto, kies akvo tamen fluis pura, kiel ĉiam. Mortpala pro maltrankvilo, Märta klinis sin malsupren al la akvo, prenis el la jup-poŝo arĝentan kuleron, kies tenilo prezentis sanktan Barbaron kun la turo, faligis ĝin en la akvon, kaj mur-muretis malnovan preĝon.
 
-La tutan tagon Matias And, la preposto de Österås, staris antaŭ la ar˛iepiskopo de Svea regno, Abraham Angermannus, timante kvazaŭ lernejknabo antaŭ instruisto. La famo ne trograndigis pri la severeco de la ar˛iepiskopo, kiam li entreprenis sian ekzamenvojaĝon tra la lando, por fine forsarki kun radiko tiun papisman fikreskadon, kiu tiel revastiĝis dum la plendinda regado de reĝo Johano, ke ĝi minacis superi la puran grenon.
+La tutan tagon Matias And, la preposto de Österås, staris antaŭ la arĥiepiskopo de Svea regno, Abraham Angermannus, timante kvazaŭ lernejknabo antaŭ instruisto. La famo ne trograndigis pri la severeco de la arĥiepiskopo, kiam li entreprenis sian ekzamenvojaĝon tra la lando, por fine forsarki kun radiko tiun papisman fikreskadon, kiu tiel revastiĝis dum la plendinda regado de reĝo Johano, ke ĝi minacis superi la puran grenon.
 
-Magistro And, pro milda humoro kaj natura nedecide-mo, estis unu el la ŝanceliĝuloj, kiuj ŝirmis katolikan tra-dicion, kaj montris la cedemon de afabla maljunulo ri-late al la gusto de la paroąnoj. Nun li kun kreskanta teruro vidis, kiel la ar˛iepiskopo maltoleras la malnovajn ekleziajn kutimojn, malpermesas al la sonoriloj la laŭdon al Maria, kaj al la oferkandeloj la bruladon sur la altaroj — kaj kiel li korektas kaj punas kun fera severeco. Pli kaj pli malgraviĝis la malgranda kaj griza preposto apud la altstatura grandbarba Angermannus. La latinaĵo de Matias And balbutiĝis kaj konfuziĝis, kaj li senespere skermis en la aero per la blankaj, maldikaj manoj.
+Magistro And, pro milda humoro kaj natura nedecide-mo, estis unu el la ŝanceliĝuloj, kiuj ŝirmis katolikan tra-dicion, kaj montris la cedemon de afabla maljunulo ri-late al la gusto de la paroĥnoj. Nun li kun kreskanta teruro vidis, kiel la arĥiepiskopo maltoleras la malnovajn ekleziajn kutimojn, malpermesas al la sonoriloj la laŭdon al Maria, kaj al la oferkandeloj la bruladon sur la altaroj — kaj kiel li korektas kaj punas kun fera severeco. Pli kaj pli malgraviĝis la malgranda kaj griza preposto apud la altstatura grandbarba Angermannus. La latinaĵo de Matias And balbutiĝis kaj konfuziĝis, kaj li senespere skermis en la aero per la blankaj, maldikaj manoj.
 
-Li sentis sin kiel Danielo en la leonejo inter la severaj teologoj en la akompanantaro de la ar˛iepiskopo kaj la grandaj studentoj, kiuj kun videbla plezuro funkciis kiel ekzekutistoj, vergbatante ĝis sango liajn paroąnojn. La malgranda preposto singultis interne pli kaj pli peze, kaj vidis image la elplorintan vizaĝon de sia baptofilino. Jen ne estas helpo; la infano estos edzino de la kruda Rewel.
+Li sentis sin kiel Danielo en la leonejo inter la severaj teologoj en la akompanantaro de la arĥiepiskopo kaj la grandaj studentoj, kiuj kun videbla plezuro funkciis kiel ekzekutistoj, vergbatante ĝis sango liajn paroĥnojn. La malgranda preposto singultis interne pli kaj pli peze, kaj vidis image la elplorintan vizaĝon de sia baptofilino. Jen ne estas helpo; la infano estos edzino de la kruda Rewel.
 
 Sur la katedrala monto, ekster la portalo, Angermannus aranĝis sian punjuĝejon, kaj la fundo estis plena de duone mortvergitaj viroj kaj virinoj, kiuj nudigitaj ĝis la talio kuŝis senkonsciaj.
 
-—Nun estas tempo halti por manĝo, — diris la ar˛iepiskopo, en granda mustelfela pelto, sidante en seĝego sur la ŝtuparo. — ĉu la sekretario akurate faris protoko-lon?
+—Nun estas tempo halti por manĝo, — diris la arĥiepiskopo, en granda mustelfela pelto, sidante en seĝego sur la ŝtuparo. — ĉu la sekretario akurate faris protoko-lon?
 
 Palnaza, korpe malsimetria skribisto stariĝis riverencante, kaj legis:
 
@@ -1618,17 +1618,17 @@ Tamburisto Lars, kiu estis ebria en la preĝejo, kaj diris, ke sankta Paŭlo mal
 
 Fianĉino Märta, filino de Anders, akceptinta fianĉdonacon, edziniĝos al Rewel Larsson antaŭ pasko. Se ŝi obstinos, ŝi estu arestita.”
 
-—Bone, bone, — interrompis la ar˛iepiskopo la longan punliston. — Mi aŭdas, ke vi skribas precize. Ni iru.
+—Bone, bone, — interrompis la arĥiepiskopo la longan punliston. — Mi aŭdas, ke vi skribas precize. Ni iru.
 
-La ar˛iepiskopo turnis sin al la preĝejo por voki serviston, kaj tiumomente li ekvidis la bildon de sankta Eskil, kiun li ne vidis antaŭe dum la fervoro por eklezia korektado. Tiam li pugnigis la manon kaj vokis:
+La arĥiepiskopo turnis sin al la preĝejo por voki serviston, kaj tiumomente li ekvidis la bildon de sankta Eskil, kiun li ne vidis antaŭe dum la fervoro por eklezia korektado. Tiam li pugnigis la manon kaj vokis:
 
 —Tien ĉi duo da viroj kun pioĉoj, kaj forigu ĉi tiun papisman figuron!
 
 Matias And tre paliĝis, kaj liaj manoj tremis en la aero, kiel pafe trafitaj flugiloj.
 
-—Sinjoro ar˛iepiskopo, — li diris. — La bildo estas tiel malnova, kiel la preĝejo. La apostolo de Södermanland.
+—Sinjoro arĥiepiskopo, — li diris. — La bildo estas tiel malnova, kiel la preĝejo. La apostolo de Södermanland.
 
-—Ne estas aliaj apostoloj, ol tiuj, kiujn nomas la nova testamento. Kaj en la Svea regno ĉesiĝos la sanktulkulto kaj bildadorado, sorĉbenoj kaj malĉastemo. Sinjoro preposto, danku Dion, ĉar favoro anstataŭas juron kaŭze de via aĝo. ĉar vi devus perdi paro˛on kaj oficon.
+—Ne estas aliaj apostoloj, ol tiuj, kiujn nomas la nova testamento. Kaj en la Svea regno ĉesiĝos la sanktulkulto kaj bildadorado, sorĉbenoj kaj malĉastemo. Sinjoro preposto, danku Dion, ĉar favoro anstataŭas juron kaŭze de via aĝo. ĉar vi devus perdi paroĥon kaj oficon.
 
 Kiam la paŝtistoj de la pura kredo suferis ekzilon kaj maldolĉecon pro la ĝusta instruado de la sankta libro, kiam mi sidis malsata en Saltvik, sur Åland, tiam vi ludis kun oranĝoj tie ĉi en Österås, pensante, ke la epoko de gaja papisma malseriozeco estas reveninta … Sed la seriozeco venis, kaj jam estos pura aero, kristanaj kredo kaj morkorektado en la lando … Forigu la idolon, diras mi.
 
@@ -1790,9 +1790,9 @@ La episkopo venigis al si patron Verneau. Koncernis aferon tre malagrablan.
 
 Patro Verneau estis sendita por prediki en fabrikdi-strikto proksime de Charleroi, sed alvenis meze de granda striko, kiam la laboristaro estis relative tre emociita kaj malkvieta. Li rakontis al la episkopo, ke tuj ĉe lia al-veno al la ”nigra lando” li ricevis de laboristkondukan-to leteron kun enhavo, ke li rajtos libere paroli, sed ke skandalo okazos en la preĝejo, se li permesos al si nomi Dion — rekte aŭ malrekte — en la prediko. — Kaj venante sur la predikejon kaj vidante la aŭdantaron, mi ne dubis, ke ili plenumus la minacon, — diris la pastro.
 
-Patro Verneau estis malgranda, malgrasa mona˛o. La episkopo rigardis lin kiel estajon de malsupera speco.
+Patro Verneau estis malgranda, malgrasa monaĥo. La episkopo rigardis lin kiel estajon de malsupera speco.
 
-Tia nerazita, eĉ iom malpura mona˛o kun malgrava vizaĝesprimo, evidente estas senkuraĝa. Li ja eĉ timas iom la episkopon.
+Tia nerazita, eĉ iom malpura monaĥo kun malgrava vizaĝesprimo, evidente estas senkuraĝa. Li ja eĉ timas iom la episkopon.
 
 —Oni ankaŭ raportis al mi, — diris la episkopo, — ke vi plenumis la deziron de la laboristoj. Sed mi certe ne bezonas atentigi… —
 
@@ -1844,7 +1844,7 @@ Antaŭ proksimume cent kvindek jaroj, en la plej frua parto de sia regado, ŝi v
 
 Ne ĝojigis ŝin tiu vido. ŝi vidis la maron pli granda kaj pli potenca ol estas kontraŭbataleble per homa povo. ŝi vidis la marbordon senhelpa kaj senŝirma. Tie kuŝis la dunoj, sed la maro pli frue supervenis ilin, kaj povos ree veni. Tie estis ankaŭ kelkaj digoj, sed ili ruiniĝis kaj kun-falis.
 
-Tie ŝi vidis havenojn plenigintajn je sablo; tie ŝi vidis marĉejojn tiel akvohavajn, ke nur kano kaj kariko emis kreski tie; tie ŝi vidis ventdifektitajn fißistajn dometojn konstruitajn malsupre de la dunoj, kvazaŭ disĵetitajn al la maro, kaj tie ŝi vidis malriĉajn, malnovajn preĝejojn, kiuj estis lokitaj malproksime for de la maro inter blov-sablo kaj dunaveno en malfacile atingeblaj senkulturaĵoj. Tutan tagon la granda imperiestrino sidis tie ĉe la maro. ŝi rakontigis al si pri superakvoj kaj fornaĝintaj vilaĝoj. ŝi montrigis al si la lokon, kie tuta landparto dronis en la maron. ŝi remigis sin tien, kie malnova preĝejo staras en la marprofundaĵo. Kaj ŝi kalkuligis al si la homojn dronintajn kaj brutojn perditajn, kiam la maro lastfoje estis internflanke de la dunoj.
+Tie ŝi vidis havenojn plenigintajn je sablo; tie ŝi vidis marĉejojn tiel akvohavajn, ke nur kano kaj kariko emis kreski tie; tie ŝi vidis ventdifektitajn fiŝistajn dometojn konstruitajn malsupre de la dunoj, kvazaŭ disĵetitajn al la maro, kaj tie ŝi vidis malriĉajn, malnovajn preĝejojn, kiuj estis lokitaj malproksime for de la maro inter blov-sablo kaj dunaveno en malfacile atingeblaj senkulturaĵoj. Tutan tagon la granda imperiestrino sidis tie ĉe la maro. ŝi rakontigis al si pri superakvoj kaj fornaĝintaj vilaĝoj. ŝi montrigis al si la lokon, kie tuta landparto dronis en la maron. ŝi remigis sin tien, kie malnova preĝejo staras en la marprofundaĵo. Kaj ŝi kalkuligis al si la homojn dronintajn kaj brutojn perditajn, kiam la maro lastfoje estis internflanke de la dunoj.
 
 Dum la tuta tago la imperiestrino pensis: Kiel mi helpos tiun ĉi kompatindan popolon sur la dunoj? Mi ja ne povas malpermesi, ke la maro leviĝu kaj malaltiĝu. Mi
 
@@ -1874,9 +1874,7 @@ Kornelis sciis, ke lia edzino kaj la malgrandaj infanoj mortos pro malsato, se l
 
 —Estas tiel, — la havenestro diris, — la maro estas necerta, la tero estas necerta, fiŝkaptado kaj gajno estas necertaj. Io fidinda estas tio, kion ni bezonas.
 
-La imperiestrino iris pluen, ĝis ŝi venis al la paro˛-
-
-estro de Heyst.
+La imperiestrino iris pluen, ĝis ŝi venis al la paroĥestro de Heyst.
 
 —Kiu novajo el Heyst? — diris ŝi al li.
 
@@ -1960,7 +1958,7 @@ La episkopo interrompis la parolon de patro Verneau.
 
 —Estas sufiĉe, — li diris. — Kiamamere vi faris la kon-kludon?
 
-—Mi diris al ili, — diris la mona˛o, — ke estas efektiva domaĝo, ke la bona imperiestrino ne venis ankaŭ al Charleroi. Mi bedaŭris ilin, ĉar ili ne posedas sian trezorkeston. Por la gravaj taskoj, kiujn ili intencas plenumi, por tiu maro, kiun ili devus kvietigi, kaj por tiu blovsab-lo, kiun ili devos regi, diris mi, nenio estus pli utila al ili.
+—Mi diris al ili, — diris la monaĥo, — ke estas efektiva domaĝo, ke la bona imperiestrino ne venis ankaŭ al Charleroi. Mi bedaŭris ilin, ĉar ili ne posedas sian trezorkeston. Por la gravaj taskoj, kiujn ili intencas plenumi, por tiu maro, kiun ili devus kvietigi, kaj por tiu blovsab-lo, kiun ili devos regi, diris mi, nenio estus pli utila al ili.
 
 —Nu? — demandis la episkopo.
 
@@ -1969,13 +1967,13 @@ La episkopo interrompis la parolon de patro Verneau.
 
 —Ili komprenis, — diris la episkopo, ke vi parolis pri la providenco de Dio.
 
-La mona˛o riverencis.
+La monaĥo riverencis.
 
 —Ili komprenis, ke vi volis klarigi al ili, ke tiu potenco, kiun ili mokas, ĉar ili ne vidas ĝin, devas kaŝi sin. Ke
 
 ĝi estus malbone uzata en tiu momento, kiam ĝi aperus palpeble. Mi gratulas vin.
 
-La mona˛o riverencante proksimiĝis al la pordo. La episkopo sekvis lin, plena de favoro.
+La monaĥo riverencante proksimiĝis al la pordo. La episkopo sekvis lin, plena de favoro.
 
 —Sed la trezoro, ĉu oni tie ankoraŭ kredas pri ĝi?
 

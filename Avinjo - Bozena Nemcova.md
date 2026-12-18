@@ -1,6 +1,6 @@
 **AVINJO**
 
-*El la ĉeą tradukis Vl. Tobek kaj K. Procházka* *Ilustraĵoj de Adolf Kaôpar* *Lingve reviziis Franko Luin*
+*El la ĉeĥ tradukis Vl. Tobek kaj K. Procházka* *Ilustraĵoj de Adolf Kaŝpar* *Lingve reviziis Franko Luin*
 
 
 *@omnibus.se*
@@ -86,7 +86,7 @@ La alia filino ŝin poste anstataŭis. La filo, ankaŭ metiisto, estis memstara 
 
 ŝi ne vivis izole en sia domo; ĉiuj vilaĝanoj estis por ŝi gefratoj, ŝi estis por ili patrino, konsilantino, sen ŝi finiĝis nek bapto, nek geedziĝa festo, nek enterigo.
 
-Jen subite venis al avinjo letero el Vieno de la plej maljuna filino, en kiu ŝi sciigis ŝin, ke ŝia edzo akceptis oficon ĉe iu princino, kiu havas bienegon, kaj nome bienegon en la regiono de Nachod en ĉe˛ujo, kiu estas nur kelkajn horojn for de la montara vilaĝo, kie avinjo loĝas.
+Jen subite venis al avinjo letero el Vieno de la plej maljuna filino, en kiu ŝi sciigis ŝin, ke ŝia edzo akceptis oficon ĉe iu princino, kiu havas bienegon, kaj nome bienegon en la regiono de Nachod en ĉeĥujo, kiu estas nur kelkajn horojn for de la montara vilaĝo, kie avinjo loĝas.
 
 Ke tien ŝi migros kun la familio, kaj ke la edzo ĉiam nur dum la somero estos tie, kiam ankaŭ ŝia princina moŝto tie restos. Je la fino de la letero estis varma peto, ke avinjo ekloĝu ĉe ili por ĉiam kaj pasigu la vivon ĉe la filino kaj la genepoj, kiuj ŝin jam ĝojatendas. Avinjo ekploris; ŝi ne sciis kion fari. La koro ŝin tiris al la filino kaj genepoj, kiujn ŝi ankoraŭ ne konis, malnova kutimo ŝin ligis al la malgranda domo kaj al bonaj amikoj. Sed sango ne estas akvo; sopiro venkis la malnovan kutimon, avinjo fine decidis, ke ŝi veturos. La domon kun ĉio, kio estis en ĝi, ŝi transdonis al maljuna Bêtka, aldonante:
 
@@ -94,12 +94,12 @@ Ke tien ŝi migros kun la familio, kaj ke la edzo ĉiam nur dum la somero estos 
 
 Kiam iun tagon veturilo haltis apud la domo, la veturigisto Václav metis sur ĝin la pentritan keston de avinjo, kusenaron ligitan en tukego, radŝpinilon, sen kiu ŝi ne povis esti, korbon, en kiu estis kvar plumtufaj kokidoj, saketon kun du kvarkoloraj katidoj kaj poste avinjon, kiu pro ploro eĉ ne vidis antaŭ sin. Benata de la amikoj ŝi forveturis al la nova hejmo.
 
-Kia atendado, kia ĝojado en Staré bêlidlo. Tiel la popolo nomis la izolitan domon en ĉarma valo, kiu estis destinita kiel loĝejo al sinjorino Proôkova, la filino de avinjo. La infanoj kuris ĉiumomente sur la vojon por rigardi, ĉu jam Václav veturas, kaj al ĉiu, kiu estis preteriranta, ili rakontis: ”Hodiaŭ alveturos nia avinjo!” Kaj ili mem inter si senĉese babilis: ”Kia nur estos tiu avinjo?”
+Kia atendado, kia ĝojado en Staré bêlidlo. Tiel la popolo nomis la izolitan domon en ĉarma valo, kiu estis destinita kiel loĝejo al sinjorino Proŝkova, la filino de avinjo. La infanoj kuris ĉiumomente sur la vojon por rigardi, ĉu jam Václav veturas, kaj al ĉiu, kiu estis preteriranta, ili rakontis: ”Hodiaŭ alveturos nia avinjo!” Kaj ili mem inter si senĉese babilis: ”Kia nur estos tiu avinjo?”
 
 Ili konis plurajn avinojn, iliaj figuroj intermiksiĝis en iliaj
 
 
-kapo, sed ili ne sciis, al kiu kompari sian avinon. Jen fine alveturis al la domo veturilo. ”Avinjo jam veturas!” eksonis tra la domo; sinjoro Proôek, sinjorino Bêtka, portante sur la brakoj la plej malgrandan knabinon, kiu komencis nur paŝeti kaj ankoraŭ ne sciis paroli, la infanoj kaj du grandaj hundoj, Sultán kaj Tyrl, ĉio kuris antaŭ la pordon por bonvenigi avinjon.
+kapo, sed ili ne sciis, al kiu kompari sian avinon. Jen fine alveturis al la domo veturilo. ”Avinjo jam veturas!” eksonis tra la domo; sinjoro Proŝek, sinjorino Bêtka, portante sur la brakoj la plej malgrandan knabinon, kiu komencis nur paŝeti kaj ankoraŭ ne sciis paroli, la infanoj kaj du grandaj hundoj, Sultán kaj Tyrl, ĉio kuris antaŭ la pordon por bonvenigi avinjon.
 
 De la veturilo subenvenis virino en blanka ŝultrotuko, kampare vestita. ĉiuj tri infanoj haltis unu apud la alia, ne deturnante de avinjo eĉ okulon. Paĉjo premis ŝian manon, panjo plorante ŝin ĉirkaŭprenis, kaj avinjo an-kaŭ plorante ilin kisis sur ambaŭ vangojn. Bêtka ŝovis al ŝi la rondvangan Adélkan kaj avinjo ridis je ŝi, nomis ŝin malgranda etulino kaj faris al ŝi la signon de kruco. Sed poste ŝi turnis la rigardon al la ceteraj infanoj, vokante ili per plej sincera tono: ”Miaj oraj infanoj, miaj karuloj, kiel mi ĝojas je vi!” Sed la infanoj mallevis la okulojn kaj haltis kvazaŭ frostiĝintaj kaj nur laŭ ordono de la patrino ili prezentis siajn rozkolorajn vangojn al avinjo por kiso. Ili eĉ ne povis rekonsciiĝi. Kiel ne, ŝi estis avinjo tute alia ol ĉiuj, kiujn ili iam estis vidintaj; tian avinjon ili ankoraŭ neniam en sia vivo vidis. Ne mire, ke ili ne ĉesis ŝin tiel fikse rigardi. Kien ajn ŝi stariĝis, ili ĉirkaŭiris ŝin kaj rigardis ŝin de kapo ĝis piedoj.
 
@@ -108,21 +108,17 @@ Ili admiras la malhelan pelton kun longa faldaro malantaŭe, la ruŝan verdan la
 
 rubando, plaĉas al ili la ruĝa florpentrita kaptuko, kiun avinjo havas platligita sub la blanka ŝultrotuko, ili side-tas sur la teron por povi bone observi la ruĝan enmetaĵon sur la blankaj ŝtrumpoj kaj la nigrajn pantoflojn.
 
-Vilém tiretas kolorajn ĉifonerojn sur la kana platkorbo, kiun avinjo tenas sur la brako kaj Jan, la pli maljuna el du knaboj, kvarjara, delikate sublevas al avinjo blankan, ruĝe borderitan antaŭtukon, ĉar li palpsentis sub ĝi ion malmolan. Estis tie granda pendpoŝo. Johano estus an-kaŭ plezure sciinta, kio enestas, sed la plej maljuna el la infanoj, Barunka*, kiu estis jam kvinjara, forpuŝis lin dirante al li: ”Atendu, mi diros, ke vi volas ŝovi la manon en la pendpoŝon de avinjo!”— Sed tiu parolo estis iom laŭta, oni ĝin povis aŭdi post la naŭa muro. Avinjo tion rimarkis, ĉesis paroli kun la filino, metis la manon en la pendpoŝon, dirante: ”Nu, rigardu, kion ĉion ĉi tie mi havas!” Kaj sur la baskon ŝi metis rozarion, poŝtranĉilon, kelkajn pankrustojn, peceton da laĉo, du marcipanajn ĉevaletojn kaj du pupetojn. La lastaj objektoj estis por la infanoj; kiam avinjo tion al ili prezentis, ŝi aldonis: ”Ankoraŭ ion al vi avinjo alveturigis!” kaj tuj ŝi elprenis el la platkorbo pomojn kaj paskovojn, el la saketo ŝi liberigis la katidojn, el la korbo la kokidojn. Kiom da ĝojoj, kiom da saltado! Avinjo estis la plej bona avino! ”Estas maj-katidoj, kvarkoloraj; tiuj kaptas bonege la musojn; ili es-
-
+Vilém tiretas kolorajn ĉifonerojn sur la kana platkorbo, kiun avinjo tenas sur la brako kaj Jan, la pli maljuna el du knaboj, kvarjara, delikate sublevas al avinjo blankan, ruĝe borderitan antaŭtukon, ĉar li palpsentis sub ĝi ion malmolan. Estis tie granda pendpoŝo. Johano estus an-kaŭ plezure sciinta, kio enestas, sed la plej maljuna el la infanoj, Barunka*, kiu estis jam kvinjara, forpuŝis lin dirante al li: ”Atendu, mi diros, ke vi volas ŝovi la manon en la pendpoŝon de avinjo!”— Sed tiu parolo estis iom laŭta, oni ĝin povis aŭdi post la naŭa muro. Avinjo tion rimarkis, ĉesis paroli kun la filino, metis la manon en la pendpoŝon, dirante: ”Nu, rigardu, kion ĉion ĉi tie mi havas!” Kaj sur la baskon ŝi metis rozarion, poŝtranĉilon, kelkajn pankrustojn, peceton da laĉo, du marcipanajn ĉevaletojn kaj du pupetojn. La lastaj objektoj estis por la infanoj; kiam avinjo tion al ili prezentis, ŝi aldonis: ”Ankoraŭ ion al vi avinjo alveturigis!” kaj tuj ŝi elprenis el la platkorbo pomojn kaj paskovojn, el la saketo ŝi liberigis la katidojn, el la korbo la kokidojn. Kiom da ĝojoj, kiom da saltado! Avinjo estis la plej bona avino! ”Estas maj-katidoj, kvarkoloraj; tiuj kaptas bonege la musojn; ili estas bonaj en la domo. La kokidoj estas malsovaĝaj kaj se ilin Barunka dresos, ili postkuros ŝin kiel hundetoj!” diris avinjo kaj la infanoj tuj demandis jen pri tio jen pri alio, tute senceremonie, tuj ili estis kun avinjo bonaj kamaradoj. La patrino ilin kriadmonis, ke ili ne ĝenu avinjon kaj lasu ŝin ripozi, sed avinjo siavice diris: ”Permesu al ni tiun plezuron, Terezka, ĉar ni ĝojas, ke ni havas unu la alian,” kaj la infanoj obeis avinjon. Unu sidas sur ŝiaj genuoj, la alia staras post ŝi sur benko kaj Barunka staras antaŭ ŝi kaj rigardas ŝian vizaĝon. Unu miras, ke avinjo havas la harojn blankajn kiel neĝo, ke avinjo havas faltajn manojn, la tria babilas: ”Sed avinjo vi havas nur kvar dentojn!” Avinjo ridetas, karesas la malhelbrunajn harojn de Barunka, dirante: ”Mi ja estas maljuna; kiam vi estos maljunaj, vi ankaŭ estos aliaj!” kaj la infanoj ne povas kompreni, ke tiuj iliaj blanketaj, glataj manoj povos esti iam tiel sulkaj, kiel la manoj de la maljuna avino.
 * Sub tiu nomo aperas la verkistino mem.
-
-
-tas bonaj en la domo. La kokidoj estas malsovaĝaj kaj se ilin Barunka dresos, ili postkuros ŝin kiel hundetoj!” diris avinjo kaj la infanoj tuj demandis jen pri tio jen pri alio, tute senceremonie, tuj ili estis kun avinjo bonaj kamaradoj. La patrino ilin kriadmonis, ke ili ne ĝenu avinjon kaj lasu ŝin ripozi, sed avinjo siavice diris: ”Permesu al ni tiun plezuron, Terezka, ĉar ni ĝojas, ke ni havas unu la alian,” kaj la infanoj obeis avinjon. Unu sidas sur ŝiaj genuoj, la alia staras post ŝi sur benko kaj Barunka staras antaŭ ŝi kaj rigardas ŝian vizaĝon. Unu miras, ke avinjo havas la harojn blankajn kiel neĝo, ke avinjo havas faltajn manojn, la tria babilas: ”Sed avinjo vi havas nur kvar dentojn!” Avinjo ridetas, karesas la malhelbrunajn harojn de Barunka, dirante: ”Mi ja estas maljuna; kiam vi estos maljunaj, vi ankaŭ estos aliaj!” kaj la infanoj ne povas kompreni, ke tiuj iliaj blanketaj, glataj manoj povos esti iam tiel sulkaj, kiel la manoj de la maljuna avino.
 
 Avinjo tuj jam la unuan horon tute gajnis la korojn de siaj genepoj kaj ŝi ankaŭ tuj al ili sin plene fordonis.
 
-Sinjoro Proôek, bofilo de avinjo, kiun ŝi ankaŭ antaŭe persone ne konis, okupis ŝian koron tuj ĉe la unua renkontiĝo per sia aminda bonkoreco kaj simpatia vizaĝo, en kiu montriĝis boneco kaj sincereco. Nur unu afero ŝin ĉe li malhelpis, nome tio, ke li ne scipovis la ĉeąn.
+Sinjoro Proŝek, bofilo de avinjo, kiun ŝi ankaŭ antaŭe persone ne konis, okupis ŝian koron tuj ĉe la unua renkontiĝo per sia aminda bonkoreco kaj simpatia vizaĝo, en kiu montriĝis boneco kaj sincereco. Nur unu afero ŝin ĉe li malhelpis, nome tio, ke li ne scipovis la ĉeĥn.
 
 Kaj ŝi, laŭdire, tion, kion ŝi iam de la germana lingvo
 
 
-komprenis, jam de longe forgesis. Kaj tamen ŝi tiel plezure kun Jan estus interparolinta! — Sed Jan ŝin ĝojigis per tio, ke li komprenas ĉeąn lingvon; avinjo aŭdis tuj, ke oni dulingve hejme konversacias. La infanoj kaj servistinoj alparolis sinjoron Proôek ĉeę, kaj li respondis al ili germane, kion ili jam komprenis. Avinjo esperis, ke iom post iom ŝi ankaŭ interkompreniĝos, kaj intertempe ŝi helpis al si laŭpove.
+komprenis, jam de longe forgesis. Kaj tamen ŝi tiel plezure kun Jan estus interparolinta! — Sed Jan ŝin ĝojigis per tio, ke li komprenas ĉeĥn lingvon; avinjo aŭdis tuj, ke oni dulingve hejme konversacias. La infanoj kaj servistinoj alparolis sinjoron Proŝek ĉeĥ, kaj li respondis al ili germane, kion ili jam komprenis. Avinjo esperis, ke iom post iom ŝi ankaŭ interkompreniĝos, kaj intertempe ŝi helpis al si laŭpove.
 
 Sian filinon avinjo preskaŭ ne estus plu rekoninta; ŝi vidis ŝin ĉiam antaŭ si kiel gajan vilaĝan knabinon, kaj nun ŝi aspektis sinjorino malmulte parolema, de karaktero pli serioza, moderne vestita, de modernaj moroj!
 
@@ -132,7 +128,7 @@ Tio ne estis ŝia Terezka! — Avinjo vidis ankaŭ tuj, ke la mastrumo de la fil
 
 ĝenata, ŝajnis al ŝi neoportune en la nova hejmo, kaj se ne estus la genepoj, ŝi baldaŭ estus reveninta denove en sian domon.
 
-Kvankam sinjorino Terezka havis kelkajn siajn moder-najn kapricojn, pro ili neniu havis kaŭzon je ŝi ĉagreni, ĉar ŝi estis sinjorino tre bona kaj prudenta. Sian patrinon sinjorino Proôková tre amis, kaj nevolonte ŝi estus ŝin lasinta foriri jam pro tio, ĉar ŝi devis plenumi oficon kiel kastelmastrino, kaj sekve ŝi havis neniun alian, al kiu ŝi
+Kvankam sinjorino Terezka havis kelkajn siajn moder-najn kapricojn, pro ili neniu havis kaŭzon je ŝi ĉagreni, ĉar ŝi estis sinjorino tre bona kaj prudenta. Sian patrinon sinjorino Proŝková tre amis, kaj nevolonte ŝi estus ŝin lasinta foriri jam pro tio, ĉar ŝi devis plenumi oficon kiel kastelmastrino, kaj sekve ŝi havis neniun alian, al kiu ŝi
 
 
 povus tute transdoni la mastrumadon kaj la infanojn, ol al la patrino.
@@ -159,10 +155,10 @@ Kie ajn peceto da pano restis kuŝanta, eĉ pankrustojn, kiujn la infanoj ne est
 
 Se kuŝis sur la vojo ansera plumo, avinjo tuj ĝin mon-ris dirante: ”Kliniĝu Barunka!” Barunka estis multfoje malpenema kaj diris: ”Sed avinjo, kion valoras unu plumo?” Sed pro tio ŝin avinjo tuj admonis: ”Vi devas pensi, knabino, aliĝas unu al alia, estos pli multe da ili; kaj jen memoru la proverbon: Bona mastrino devas por plumo transsalti barilon.”
 
-Sinjorino Proôková havis en la pli granda el ambaŭ ĉambroj, kiu havis kvar fenestrojn, kaj kie dormis ŝi kaj sinjoro Proôek kaj en lulilo Adélka apud panjo, kaj kie oni ankaŭ dum la hejmaj festoj tagmanĝis, aŭ kie oni pretigis la posttagmezan manĝon, modernan meblon;
+Sinjorino Proŝková havis en la pli granda el ambaŭ ĉambroj, kiu havis kvar fenestrojn, kaj kie dormis ŝi kaj sinjoro Proŝek kaj en lulilo Adélka apud panjo, kaj kie oni ankaŭ dum la hejmaj festoj tagmanĝis, aŭ kie oni pretigis la posttagmezan manĝon, modernan meblon;
 
 
-sed tio ne tro plaĉis al avinjo. ŝajnis al ŝi, ke oni mal-oportune povas sidi sur tiuj remburitaj seĝoj kun inkrus-titaj apogiloj, ke oni devas timi renversiĝon kaj se oni apogas sin, ke ĝi rompiĝos. Sur kanapon ŝi sidiĝis sume nur unufoje; kiam ŝi la unuan fojon eksidis kaj la risor-toj cedis sub ŝi, ŝi, kompatinda, tiel ektimis, ke ŝi preskaŭ kriis. La infanoj ridis pri ŝi, sidiĝis sur la kanapon kaj balanciĝante ili vokis je avinjo, ke ŝi nur iru, ke ĝi ne rompiĝos, sed avinjo rifuzis: ”E˛, ne tentu min,” ŝi diris,
+sed tio ne tro plaĉis al avinjo. ŝajnis al ŝi, ke oni mal-oportune povas sidi sur tiuj remburitaj seĝoj kun inkrus-titaj apogiloj, ke oni devas timi renversiĝon kaj se oni apogas sin, ke ĝi rompiĝos. Sur kanapon ŝi sidiĝis sume nur unufoje; kiam ŝi la unuan fojon eksidis kaj la risor-toj cedis sub ŝi, ŝi, kompatinda, tiel ektimis, ke ŝi preskaŭ kriis. La infanoj ridis pri ŝi, sidiĝis sur la kanapon kaj balanciĝante ili vokis je avinjo, ke ŝi nur iru, ke ĝi ne rompiĝos, sed avinjo rifuzis: ”Eĥ, ne tentu min,” ŝi diris,
 
 ”kiu sidiĝu en tian balancilon, ĝi taŭgas eble por vi.”
 
@@ -198,7 +194,7 @@ Krom tiuj objektoj avinjo havis en flanka fako du tuŝbenitajn rozariojn, ruband
 
 Malsupre en la kesto kuŝis la tolaĵo kaj la vestaro de avinjo. Kaj ĉiuj jupoj, antaŭtukoj, someraj kamizoloj, korsetoj kaj kaptukoj kuŝis en plej bona ordo kaj supre estis du amelumitaj blankaj kufoj malantaŭe kun flugiloj ”holubicka” (kolombino). Sed tion la infanoj ne rajtis tuŝi; tamen kiam ŝi estis bonhumora, ŝi levis pecon post peco dirante: ”Vidu, infanoj, tiun ĉi kanvasan jupon mi havas jam de kvindek jaroj, tiun ĉi kamizolon portis jam via praavino, tiu ĉi antaŭtuko estas aĝa kiel via patrino, kaj ĉio estas kiel nova. Kaj vi havas la vestaĵojn tuj difektitaj. Sed tio venas de tio, ke vi ne konas la valoron de mono. Vidu, tiu ĉi silka kamizolo kostis cent rejnajn florenojn, sed tiam cirkulis bankbiletoj.” Kaj tiel daŭrigis avinjo, kaj la infanoj silente aŭskultis, kvazaŭ ili tion komprenus.
 
-Sinjorino Proôková ja volis, ke avinjo vestu alian robon, kiel ŝi bonintence konjektis, pli oportunan; sed avinjo ŝanĝis sur si eĉ ne la plej etan pasamenton kaj diris ĉiam: ”Dio devus puni min, maljunan virinon, se mi volus moderniĝi. Por mi ne estas tiaj novaĵoj, mia maljuna intelekto ne konvenas por tio.” Restis do kiel antaŭe.
+Sinjorino Proŝková ja volis, ke avinjo vestu alian robon, kiel ŝi bonintence konjektis, pli oportunan; sed avinjo ŝanĝis sur si eĉ ne la plej etan pasamenton kaj diris ĉiam: ”Dio devus puni min, maljunan virinon, se mi volus moderniĝi. Por mi ne estas tiaj novaĵoj, mia maljuna intelekto ne konvenas por tio.” Restis do kiel antaŭe.
 
 Baldaŭ ĉio en la domo direktiĝis laŭ la vorto de avinjo, ĉiu ŝin nomis ”avinjo” kaj kion avinjo diris kaj faris, estis bona.
 
@@ -219,7 +215,7 @@ La brakoj de avinjo malleviĝis, kiam ŝi malfermis matene la stalon kaj la anse
 
 Hundoj, la fidelaj gardantoj! Avinjo eĉ ne kredis siajn okulojn. Kaj ankoraŭ ili venis kaj flatis, kvazaŭ nenio estus okazinta, kaj tio pleje kolerigis avinjon! ”For de mi, vi fibestoj! Kion al vi faris la anasidoj? ĉu vi eble malsatas? Ne; pro nura petolemo vi tion faris. For de mi, eĉ vidi mi ne volas vin!” La hundoj mallevis la vostojn kaj sin fortrenis en la budojn; sed avinjo, forgesinte, ke estas frue, iris en ĉambron por rakonti al la filino sian malĝojon.
 
-Sinjoro Proôek ne pensis alion, ol ke ŝtelistoj priŝtelis la kameron, aŭ ke Barunka mortis, kiam li vidis la lar-mantan kaj palan avinjon eniri en la ĉambron. Sed kiam li aŭdis la tutan okazintaĵon, li devis ridi pri avinjo. Lin ne tuŝis la morto de kelkaj anasidoj. Li ne kovmetis ilin, li ne vidis, kiel ili rompas la ovŝelon, kiel amindaj ili estas, kiam ili naĝas sur la akvo, subakvigas la kapojn kaj per la kruroj svingas sin super la akvo. Por sinjoro Jan tio estis nur perdo de kelkaj rostaĵoj. Tial li kontentigis la rajton kaj justecon, prenis skurĝon kaj iris eksteren por puni la hundojn, por ke ili tion memoru. Avinjo ŝtopis la orelojn, kiam ŝi aŭdis la bruegon ekstere, sed ŝi pensis:
+Sinjoro Proŝek ne pensis alion, ol ke ŝtelistoj priŝtelis la kameron, aŭ ke Barunka mortis, kiam li vidis la lar-mantan kaj palan avinjon eniri en la ĉambron. Sed kiam li aŭdis la tutan okazintaĵon, li devis ridi pri avinjo. Lin ne tuŝis la morto de kelkaj anasidoj. Li ne kovmetis ilin, li ne vidis, kiel ili rompas la ovŝelon, kiel amindaj ili estas, kiam ili naĝas sur la akvo, subakvigas la kapojn kaj per la kruroj svingas sin super la akvo. Por sinjoro Jan tio estis nur perdo de kelkaj rostaĵoj. Tial li kontentigis la rajton kaj justecon, prenis skurĝon kaj iris eksteren por puni la hundojn, por ke ili tion memoru. Avinjo ŝtopis la orelojn, kiam ŝi aŭdis la bruegon ekstere, sed ŝi pensis:
 
 ”Kia helpo, tio devas esti, ili memoru ĝin.” Sed kiam nek post unu horo nek post du la hundoj eliris el la budoj, ŝi devis iri rigardi, ĉu oni vundis ilin. ”Kio farita, estu for-gesota, estas ja nur muta estaĵo,” ŝi diris al si, rigardante en la budojn. La hundoj komencis ĝemi, malĝoje ŝin rigardis, preskaŭ ventroglitante al ŝiaj piedoj. ”Nun vi tion bedaŭras, ĉu? Vidu, tiel okazas al malbonuloj. Memoru tion!” — La hundoj tion memoris. Kiam ajn anseridoj aŭ anasidoj iris en la korto, prefere ili rigardis flanken aŭ foriris, kaj tiel ili reakiris plene la inklinon de avinjo.
 
@@ -234,7 +230,7 @@ Se ne estis io grava por fari hejme, avinjo sidis en sia ĉambro apud la radŝpi
 
 infanoj promeni. ĉe tio ŝi kolektis plantojn, kiujn poste hejme ŝi sekigis kaj konservis por bezono. Precipe ĝis la festo de sankta Johano Baptisto ŝi iris kolekti plantojn dum rosfalo — tiam ili laŭdire estas plej bonaj. Se iu estis malsana, avinjo jam havis tuj pretan medikamenton: amaran trifolion por digesto, kariofilon kontraŭ gorĝdoloro k. s.; kuraciston ŝi dum sia tuta vivo ne bezonis.
 
-Krom tio alportis en la domon sanigajn spicojn maljuna virino el la montaro Krkonoôe, kaj pri tiu avinjo speciale zorgis kaj aĉetis grandan kvanton. La maljuna spicistino alvenis ĉiun aŭtunon en fiksita tempo kaj tiam ŝi gastis en Staré bêlidlo, kie oni ŝin per ĉio bona regalis dum unu tago kaj nokto. ĉiujare la infanoj ricevis de ŝi korneton da terniga pulvoro, la mastrino diversan bonodoran incenson kaj muskon; krom tio la tutan vesperon la maljuna virino rakontis al la infanoj pri Ribrcoul, kia sagaculo li estas kaj kiel petole li traktas la montaranojn; ŝi imagigis al la infanoj la terurojn, kiuj okazas, kiam Ribrcoul migras al sia princino Kaâenka, tien ien en montaron de Kaâenka, kie ŝi loĝas. Sed la princino lin ĉe si ne toleras longe kaj denove post tempo lin forpelas, kaj tiam li laŭdire tiel forte ploregas, ke ĉiuj riveroj en la montaro superakviĝas. Sed kiam ŝi lin alvokas, tiam li migras kun tia rapideco kaj kun tia ĝojo, ke ĉion, kio kuŝas en lia vojo, li renversas, elterigas kaj forportas. Arbarojn li elradikigas, ĵetas ŝtonojn de deklivoj, deportas tegmentojn, unuvorte sur la vojo, kie li migras, estas ĉio ruinigita kiel per dia puno.
+Krom tio alportis en la domon sanigajn spicojn maljuna virino el la montaro Krkonoŝe, kaj pri tiu avinjo speciale zorgis kaj aĉetis grandan kvanton. La maljuna spicistino alvenis ĉiun aŭtunon en fiksita tempo kaj tiam ŝi gastis en Staré bêlidlo, kie oni ŝin per ĉio bona regalis dum unu tago kaj nokto. ĉiujare la infanoj ricevis de ŝi korneton da terniga pulvoro, la mastrino diversan bonodoran incenson kaj muskon; krom tio la tutan vesperon la maljuna virino rakontis al la infanoj pri Ribrcoul, kia sagaculo li estas kaj kiel petole li traktas la montaranojn; ŝi imagigis al la infanoj la terurojn, kiuj okazas, kiam Ribrcoul migras al sia princino Kaâenka, tien ien en montaron de Kaâenka, kie ŝi loĝas. Sed la princino lin ĉe si ne toleras longe kaj denove post tempo lin forpelas, kaj tiam li laŭdire tiel forte ploregas, ke ĉiuj riveroj en la montaro superakviĝas. Sed kiam ŝi lin alvokas, tiam li migras kun tia rapideco kaj kun tia ĝojo, ke ĉion, kio kuŝas en lia vojo, li renversas, elterigas kaj forportas. Arbarojn li elradikigas, ĵetas ŝtonojn de deklivoj, deportas tegmentojn, unuvorte sur la vojo, kie li migras, estas ĉio ruinigita kiel per dia puno.
 
 La spicistino alportis ĉiujare la samajn spicojn kaj la samajn mirrakontojn, sed al la infanoj ili ĉiam ŝajnis esti novaj kaj ĉiam ili ĝojatendis la maljunan virinon. Kiam krokusoj aperis en la herbejo, tiam ili diris: ”Nu, jam baldaŭ alvenos la maljunulino el montaro,” kaj se ŝi je kelkaj tagoj malfruiĝis, avinjo diris: ”Kio okazis al la maljunulino? Espereble ŝin Dio ne malsanigis, aŭ ĉu eble ŝi jam mortis?” Kaj oni rakontis pri ŝi tiel longe, ĝis kiam ŝi reaperis en la korto portante korbon sur la dorso.
 
@@ -299,7 +295,7 @@ Kiam ĉio estis en ordo, ŝi genufleksis antaŭ krucifikson, preĝis, aspergis s
 
 **III **
 
-Se homo, kutiminta al la brua vivo de la grandaj ur-boj, migrus tra valo, kie situis la izola domo, en kiu vivis la familio de Proôek, li pensus: ”Kiel nur tiuj homoj povas vivi ĉi tie dum tuta jaro. Mi ne volus esti ĉi tie, escepte dum la tempo, kiam ĉi tie floras la rozoj. Dio, ĉu iaj ĝojoj ĉi tie?” Kaj tamen estis tie tre multe da ĝojo, en vintro, en somero! Sub la malalta tegmento loĝis kontenteco kaj amo, kiun nur la cirkonstanoj iafoje nubigis, ekzemple forveturo de sinjoro Proôek en la ĉefurbon, aŭ ies malsano en la domo.
+Se homo, kutiminta al la brua vivo de la grandaj ur-boj, migrus tra valo, kie situis la izola domo, en kiu vivis la familio de Proŝek, li pensus: ”Kiel nur tiuj homoj povas vivi ĉi tie dum tuta jaro. Mi ne volus esti ĉi tie, escepte dum la tempo, kiam ĉi tie floras la rozoj. Dio, ĉu iaj ĝojoj ĉi tie?” Kaj tamen estis tie tre multe da ĝojo, en vintro, en somero! Sub la malalta tegmento loĝis kontenteco kaj amo, kiun nur la cirkonstanoj iafoje nubigis, ekzemple forveturo de sinjoro Proŝek en la ĉefurbon, aŭ ies malsano en la domo.
 
 Estis negranda konstruaĵo, sed beleta. ĉirkaŭ la fenestroj, turnitaj orienten, volverampis vinarbo kaj antaŭ la fenestroj estis malgranda ĝardeno, plena de rozoj, lev-kojoj, rezedo, eĉ laktuko, petroselo kaj aliaj etaj legomoj.
 
@@ -307,7 +303,7 @@ Je la nordorienta flanko estis fruktarba ĝardeno, kaj post
 
 ĝi etendiĝis herbejo ĝis la muelejo. Granda maljuna pirarbo staris tute proksime ĉe la domo, metante sin kun ĉiuj siaj branĉoj sur la ŝindokovritan tegmenton, sub kiu nestis multaj hirundoj. Meze de la korto staris tilio, sub
 
-ĝi benko. Je la sudokcidenta flanko estis negranda mastruma domo kaj post tiu etendiĝis arbustaro kaj arbetaĵo supren ĝis la kluzo. Preter la domo kondukis du vojoj: unu por veturiloj, kiun oni povis iri supren laŭlonge de la rivero al la Riesenburka farmdomo kaj al ĉervena Hóra, aŭ malsupren al la muelejo kaj ĉiam laŭlonge de la rivero ĝis la plej proksima urbo kuŝanta je distanco de ne tute unu horo. Tiu rivero estas la sovaĝa Úpa, kiu fluas de la montaro Krkonoôe, ĵetiĝas trans la krutaĵojn kaj rokojn, serpentumas tra mallarĝaj valoj ĝis la ebenaĵo, de kie ĝi sen malhelpo rapidas en Elbon, konstante inter verdaj bordoj, havante je unu flanko altajn deklivojn, kovritajn de diversa arbaĵo.
+ĝi benko. Je la sudokcidenta flanko estis negranda mastruma domo kaj post tiu etendiĝis arbustaro kaj arbetaĵo supren ĝis la kluzo. Preter la domo kondukis du vojoj: unu por veturiloj, kiun oni povis iri supren laŭlonge de la rivero al la Riesenburka farmdomo kaj al ĉervena Hóra, aŭ malsupren al la muelejo kaj ĉiam laŭlonge de la rivero ĝis la plej proksima urbo kuŝanta je distanco de ne tute unu horo. Tiu rivero estas la sovaĝa Úpa, kiu fluas de la montaro Krkonoŝe, ĵetiĝas trans la krutaĵojn kaj rokojn, serpentumas tra mallarĝaj valoj ĝis la ebenaĵo, de kie ĝi sen malhelpo rapidas en Elbon, konstante inter verdaj bordoj, havante je unu flanko altajn deklivojn, kovritajn de diversa arbaĵo.
 
 
 Antaŭ la domo, senpere apud la ĝardeno, estis trotuaro laŭlonge de la kanalo, kiun la muelisto kondukigis de la kluzo al la muelejo. Trans la kanalon kondukis de la domo ponto sur deklivon, kie estis forno kaj sekigejo. Aŭtune, kiam en la sekigejo estis lignokradaroj plenaj de prunoj, pomtranĉaĵoj kaj piroj, tiam Jan kaj Vilém tre ofte kuris trans la ponton: sed ili atentis, ke ilin avinjo ne vidu. Sed kion helpis ĉio tio, apenaŭ avinjo eniris en la sekigejon, ŝi jam vidis, kiom da prunoj mankas kaj kiu vizitis la sekigejon. ”Jeník, Vilém, venu ĉi tien!”
@@ -359,9 +355,9 @@ Kiam la arbaristo preteriris, tiam avinjo ĉiam diris:
 ”Eniru, baptano, ili estas hejme!” kaj la knaboj prenis lin je la manoj kaj kondukis lin al la domo. Iun fojon la arbaristo kontraŭstaris, pretekstante, ke li devas kontroli junajn fazanojn, ke ili ĵus koviĝas, aŭ inspekti arbaron
 
 
-kaj kiu scias kion, sed jen rimarkis lin sinjoro Proôek aŭ la sinjorino, kaj vole nevole li devis halti.
+kaj kiu scias kion, sed jen rimarkis lin sinjoro Proŝek aŭ la sinjorino, kaj vole nevole li devis halti.
 
-Sinjoro Proôek havis ĉiam en la domo glason da bona vino por karaj gastoj, kaj al tiuj la arbaristo apartenis.
+Sinjoro Proŝek havis ĉiam en la domo glason da bona vino por karaj gastoj, kaj al tiuj la arbaristo apartenis.
 
 Avinjo tuj alportis panon kaj salon, kaj kio ĵus estis en la domo, kaj la arbaristo volonte forgesis, ke la fazanoj ko-viĝas. Rimarkinte, poste, ke li vere forgesis, li draste malbenis pri sia forgesemo, rapide ĵetis la pafilon sur la ŝultron kaj iris. Sur la korto li rimarkis, ke la hundo forestas.
 
@@ -387,12 +383,12 @@ vo?” aŭ li demandis Jeníkon, ĉu li scias jam kalkuli, kiom kostos unukrejce
 
 ĉiufoje li proponis al la knaboj pinĉon da flartabako kaj kiam ili multe ternis, li ridetis. Adélka ĉiam kaŝis sin post la jupon de avinjo, kiam ŝi vidis sinjoron patron, ŝi ne sciis ankoraŭ bone paroli, kaj sinjoro patro ŝin ĉiam kolerigis, volante, ke ŝi diru kiel li: ”Ne ploru plu plorulo por propra plezuro aŭ pro plorularo!” kaj tre rapide, trifoje sinsekve. Vere la kompatinda etulino preskaŭ ploris, ke ŝin tiu patro tiel ĉagrenigas. Kompense ŝi ricevis de li de tempo al tempo korbon da fragoj, aŭ migdal-gustajn avelojn aŭ alian frandaĵon, kaj se sinjoro patro volis ŝin multe flati, li nomis ŝin malgranda kanabeno!
 
-Ankaŭ longa Mojòiô, sinjora gardisto, iris ĉiutage dum krepuskiĝo preter Staré bêlidlo. Li estis tre alta, kiel stango, nubovizaĝa, kaj portis sur la ŝultro sakon. Servistino Bêtka rakontis al la infanoj, ke li en tiun sakon kolektas la neobeemajn infanojn, kaj de tiu momento la infanoj, ekvidante longan Mojòiôon, restis kvazaŭ per sango surverŝitaj. Avinjo ja malpermesis al Bêtka tiajn babilaĵojn, sed kiam Vorôa, la dua servistino, diris, ke Mojòiô estas
+Ankaŭ longa Mojòiŝ, sinjora gardisto, iris ĉiutage dum krepuskiĝo preter Staré bêlidlo. Li estis tre alta, kiel stango, nubovizaĝa, kaj portis sur la ŝultro sakon. Servistino Bêtka rakontis al la infanoj, ke li en tiun sakon kolektas la neobeemajn infanojn, kaj de tiu momento la infanoj, ekvidante longan Mojòiŝon, restis kvazaŭ per sango surverŝitaj. Avinjo ja malpermesis al Bêtka tiajn babilaĵojn, sed kiam Vorŝa, la dua servistino, diris, ke Mojòiŝ estas
 
 * Kramolna estas magranda loko konsistanta el kelkaj domoj, kaj sekve estas tie neniu vilaĝestro.
 
 
-ŝtelisto, ke ĉio restos sub liaj fingroj, avinjo diris nenion pri tio. Tamen tiu Mojòiô devis esti nehonesta homo, kaj por la infanoj li restis terura, kvankam ili ne kredis plu, ke li havas infanojn en la sako. —
+ŝtelisto, ke ĉio restos sub liaj fingroj, avinjo diris nenion pri tio. Tamen tiu Mojòiŝ devis esti nehonesta homo, kaj por la infanoj li restis terura, kvankam ili ne kredis plu, ke li havas infanojn en la sako. —
 
 En somero, kiam la posedantoj estis en la bienego, la infanoj vidis multfoje la belan princinon rajdi sur ĉevalo kaj en ŝia sekvantaro la nobelaron; la muelisto, vidante ŝin foje, diris al avinjo: ”ŝajnas al mi, kvazaŭ kiam eliras la vergo de Dio (stelo, kometo) kaj posttrenas voston.”
 
@@ -405,20 +401,20 @@ Vespere venis viziti avinjon kaj la infanojn Kristla, filino de la gastejestro �
 Kristla alkuris ĉiam por unu minuto, por diri unu vorton, la arbaristo haltis, la muelisto venis nur dum momento, la edzino de la muelisto, se ŝi intertempe foje decidis viziti Staré bêlidlon, venis kun spindelo por tie ŝpini, la edzino de la arbaristo venis por babili, ĉar ŝi
 
 
-braklulis malgrandan infanon, sed kiam la edzino de la administranto el la kastelo honoris per sia ĉeesto la domon de Proôek, sinjorino Proôkova diris: ”Hodiaŭ mi ricevos ’viziton’!”
+braklulis malgrandan infanon, sed kiam la edzino de la administranto el la kastelo honoris per sia ĉeesto la domon de Proŝek, sinjorino Proŝkova diris: ”Hodiaŭ mi ricevos ’viziton’!”
 
-Tiam avinjo kun la infanoj foriris; ŝia koro ne estis kapabla iun malami, sed tiun ĉi vizitantinon ŝi ne ŝatis vi-di, kaj ĉefe pro tio, ke ŝi tenis sin pli supren ol ŝi elkreskis. En la unua tempo, kiam avinjo venis al la filino kaj estis konatiĝinta nek en mastrumado nek kun la najbaroj, iun tagon venis vizite la edzino de la administranto kun du sinjorinoj. Sinjorino Proôková estis ĝuste ie sur la deklivo. Avinjo laŭ sia kutimo invitis la gastojn, ke ili sidiĝu, kaj alportante al ili panon kaj salon prezentis ĝin plensincere, por ke la noblaj sinjorinoj tranĉu. Sed la noblaj sinjorinoj malŝate nazgrimace dankis, ke ili ne manĝos, poste ili sarkasme rigardis unu la alian, kvazaŭ ili volus diri: ”Vi malnoblulino, ĉu vi pensas, ke ni estas tiaj simplulinoj!” Sinjorino Proôková alvenante tuj vidis, ke avinjo pekis kontraŭ la noblaj kutimoj, kaj diris al la patrino, kiam la sinjorinoj estis foririntaj, ke ŝi al tiaj sinjorinoj ne proponu panon, ke ili estas kutimintaj aliajn manĝaĵojn.
+Tiam avinjo kun la infanoj foriris; ŝia koro ne estis kapabla iun malami, sed tiun ĉi vizitantinon ŝi ne ŝatis vi-di, kaj ĉefe pro tio, ke ŝi tenis sin pli supren ol ŝi elkreskis. En la unua tempo, kiam avinjo venis al la filino kaj estis konatiĝinta nek en mastrumado nek kun la najbaroj, iun tagon venis vizite la edzino de la administranto kun du sinjorinoj. Sinjorino Proŝková estis ĝuste ie sur la deklivo. Avinjo laŭ sia kutimo invitis la gastojn, ke ili sidiĝu, kaj alportante al ili panon kaj salon prezentis ĝin plensincere, por ke la noblaj sinjorinoj tranĉu. Sed la noblaj sinjorinoj malŝate nazgrimace dankis, ke ili ne manĝos, poste ili sarkasme rigardis unu la alian, kvazaŭ ili volus diri: ”Vi malnoblulino, ĉu vi pensas, ke ni estas tiaj simplulinoj!” Sinjorino Proŝková alvenante tuj vidis, ke avinjo pekis kontraŭ la noblaj kutimoj, kaj diris al la patrino, kiam la sinjorinoj estis foririntaj, ke ŝi al tiaj sinjorinoj ne proponu panon, ke ili estas kutimintaj aliajn manĝaĵojn.
 
 ”Sciu do, Terinka,” respondis al ŝi avinjo incitite, ”kiu ĉe mi ne akceptas panon kaj salon, tiu ne indas, ke mi prezentu al li seĝon. Sed faru tion, kion vi volas, mi ne komprenas viajn novaĵojn.”
 
 
-Inter la ĉiujaroj gastoj, kiuj alvenis en Staré bêlidlon, estis unuavice la komercisto Vlach; li alveturis ĉiam kun veturilo trenita de unu ĉevalo, sur la veturilo li havis multe da dolĉa komercaĵo, migdalojn, sekvinberojn, figojn, parfumojn, oranĝojn, citronojn, multekostan sa-pon kaj simile. Sinjorino Proôková komence de printempo kaj aŭtuno multe aĉetis, kompense li subŝovis al la infanoj kornon da dolĉaĵoj. Avinjo ĝojis, vidante tion kaj diris: ”entila homo estas tiu Vlach; nur tio ne plaĉas al mi, ke li eldevigus bovidon el neproduktema bovino.”
+Inter la ĉiujaroj gastoj, kiuj alvenis en Staré bêlidlon, estis unuavice la komercisto Vlach; li alveturis ĉiam kun veturilo trenita de unu ĉevalo, sur la veturilo li havis multe da dolĉa komercaĵo, migdalojn, sekvinberojn, figojn, parfumojn, oranĝojn, citronojn, multekostan sa-pon kaj simile. Sinjorino Proŝková komence de printempo kaj aŭtuno multe aĉetis, kompense li subŝovis al la infanoj kornon da dolĉaĵoj. Avinjo ĝojis, vidante tion kaj diris: ”entila homo estas tiu Vlach; nur tio ne plaĉas al mi, ke li eldevigus bovidon el neproduktema bovino.”
 
 Avinjo preferis negoci kun oleisto, kiu ankaŭ dufoje en la jaro venis, avinjo ĉiam aĉetis de li botelon da jeru-zalema balzamo saniganta vundojn kaj superpagis ĉiam per peco da pano.
 
-Ankaŭ drotaron kaj hebreon ŝi bonvenigis, ĉiam kun afabla sincereco; ili estis ĉiam la samaj kaj sekve jam konataj, kvazaŭ ili estus parenciĝintaj kun la familio de Proôek. Nur kiam unufoje en la jaro okazis, ke vagemaj ciganoj vidiĝis en la fruktarba ĝardeno, tiam avinjo ektimis. Rapide ŝi alportis al ili manĝaĵon eksteren kaj diris: ”Utilas, se oni akompanas ilin ĝis la disvojo.”
+Ankaŭ drotaron kaj hebreon ŝi bonvenigis, ĉiam kun afabla sincereco; ili estis ĉiam la samaj kaj sekve jam konataj, kvazaŭ ili estus parenciĝintaj kun la familio de Proŝek. Nur kiam unufoje en la jaro okazis, ke vagemaj ciganoj vidiĝis en la fruktarba ĝardeno, tiam avinjo ektimis. Rapide ŝi alportis al ili manĝaĵon eksteren kaj diris: ”Utilas, se oni akompanas ilin ĝis la disvojo.”
 
-Plej simpatia el ĉiuj gastoj ĉiujaraj estis por la infanoj kaj por la tuta familio sinjoro Beyer, arbaristo el la montaro Krkonoôe, el Marsendorf, kiu venis ĉiuprintempe malsupren, estante kontroloro ĉe la flosigado de ligno, kiun oni deflosigis sur Úpa malsupren.
+Plej simpatia el ĉiuj gastoj ĉiujaraj estis por la infanoj kaj por la tuta familio sinjoro Beyer, arbaristo el la montaro Krkonoŝe, el Marsendorf, kiu venis ĉiuprintempe malsupren, estante kontroloro ĉe la flosigado de ligno, kiun oni deflosigis sur Úpa malsupren.
 
 
 Sinjoro Beyer estis homo alta, malgrasa, nur musko-loj kaj ostoj. Li havis sunbrunigitan longan vizaĝon, grandajn helajn okulojn, volbitan longetan nazon, kaŝtankolorajn harojn kaj grandegajn lipharojn, kiujn li fin-groglatigis malsupren. La Riesenburka arbaristo estis korpulenta, ruĝvizaĝa, havis malgrandajn lipharojn kaj estis ĉiam bele kombita; sinjoro Beyer havis la harojn partigitaj super la frunto kaj malantaŭe ili pendis ĝis trans kolumon. La infanoj tion tuj rimarkis. La Riesenburka ĉiam paŝis oportunajn paŝojn, sinjoro Beyer, kvazaŭ li marŝus trans abismojn. La Riesenburka ankaŭ ne portis tiel altajn pezajn botojn ĝis super la genuojn, li havis pli belan pafilon kaj rimenon kaj tornistron, portis ĉapon kaj sur ĝi garolplumojn; sed sinjoro Beyer havis sundifektitan veston, fortikan rimenon ĉe la pafilo, kaj sur verda felta ĉapelo, akcipitrajn, milvajn kaj aglajn plumojn.
@@ -434,7 +430,7 @@ Sinjoro Beyer alportis al la infanoj belajn kristalojn, rakontis al ili pri mont
 
 alportis al ili muskon odorantan kiel violoj kaj volonte li rakontis al ili pri la ĝardeno de Ribrcoul, kiu estas belega, kaj en kiun li venis, erarvagante dum terura uragano kaj neĝblovado.
 
-La tutan tagon, kiam la arbaristo estis ĉe ili, la knaboj ne foriris de li, promenis kun li ĉe la kluzo, rigardis, kiel oni flosigas trunkojn, veturis sur flosoj. Kiam la postan tagon matene sinjoro Beyer adiaŭis ilin, ili ploris kaj akompanis lin pecon da vojo kun avinjo. Sinjorino Proôková provizis lin ĉiam por la vojiro per tiom da manĝaĵoj, kiom li povis nur porti. ”Nu, venontan jaron, se plaĉos al Dio, ni nin refoje revidos; estu sanaj!” Tiel li adiaŭdiris, foirirante longpaŝe. La infanoj poste dum kelkaj tagoj rakontis al si pri la miraĵoj kaj teruroj en Krkonoôe, pri sinjoro Beyer, kaj ĝojatendis jam denove la venontan printempon.
+La tutan tagon, kiam la arbaristo estis ĉe ili, la knaboj ne foriris de li, promenis kun li ĉe la kluzo, rigardis, kiel oni flosigas trunkojn, veturis sur flosoj. Kiam la postan tagon matene sinjoro Beyer adiaŭis ilin, ili ploris kaj akompanis lin pecon da vojo kun avinjo. Sinjorino Proŝková provizis lin ĉiam por la vojiro per tiom da manĝaĵoj, kiom li povis nur porti. ”Nu, venontan jaron, se plaĉos al Dio, ni nin refoje revidos; estu sanaj!” Tiel li adiaŭdiris, foirirante longpaŝe. La infanoj poste dum kelkaj tagoj rakontis al si pri la miraĵoj kaj teruroj en Krkonoŝe, pri sinjoro Beyer, kaj ĝojatendis jam denove la venontan printempon.
 
 
 **IV **
@@ -448,7 +444,7 @@ La infanoj rakontis al si, ke avinjo estas en dimanĉo ”terure bela”.
 
 Ordinare, kiam ili venis al avinjo, ĉiu volis ion porti.
 
-Do, unu ricevis rozarion, la dua tukon, sed Barunka, kiel la plej maljuna, portis ĉiufoje la platkorbon. Sed pro tio ĉiam naskiĝis nelaŭdindaj kriadoj, ĉar la knaboj estis sci-volaj kaj volis rigardi en la platkorbon, kion siavice Barunka ne volis permesi. La rezulto estis ĉiufoje akuzo; Barunka devis sin turni al avinjo, ke ŝi insultu la knabojn. Sed avinjo, anstataŭ riproĉi, ŝovis la manon en la platkorbon, disdonis al la infanoj aŭ pomojn aŭ ion alian kaj tuj estis sankta paco. Kvankam sinjorino Proôková diris ĉiudimanĉe: ”Mi petas vin, avinjo, alportu al ili nenion plu,” avinjo ĉiudimanĉe al ŝi respondis: ”Kiel do estus, se mi al ili nenion portus el la preĝejo. Ni ja ankaŭ ne estis pli bonaj!” Do, restis kiel antaŭe.
+Do, unu ricevis rozarion, la dua tukon, sed Barunka, kiel la plej maljuna, portis ĉiufoje la platkorbon. Sed pro tio ĉiam naskiĝis nelaŭdindaj kriadoj, ĉar la knaboj estis sci-volaj kaj volis rigardi en la platkorbon, kion siavice Barunka ne volis permesi. La rezulto estis ĉiufoje akuzo; Barunka devis sin turni al avinjo, ke ŝi insultu la knabojn. Sed avinjo, anstataŭ riproĉi, ŝovis la manon en la platkorbon, disdonis al la infanoj aŭ pomojn aŭ ion alian kaj tuj estis sankta paco. Kvankam sinjorino Proŝková diris ĉiudimanĉe: ”Mi petas vin, avinjo, alportu al ili nenion plu,” avinjo ĉiudimanĉe al ŝi respondis: ”Kiel do estus, se mi al ili nenion portus el la preĝejo. Ni ja ankaŭ ne estis pli bonaj!” Do, restis kiel antaŭe.
 
 Kune kun avinjo alvenis la patrino, tio estas la edzino de la muelisto, kaj iafoje ankaŭ iu baptanino el Òernov, vilaĝo, kiu kuŝas plej proksime super la muelejo. La patrino portis longan robon kun kamizolo kaj kufon broditan per arĝento. ŝi estis malalta virino, rondvanga, kun nigraj gajaj okuloj, ŝi havis mallongan platan nazon, ri-deman buŝon, malgrandan mentonon kaj submento-non, ĉirkaŭ la kolo ŝi portis en dimanĉo perlan kolieron, en labortagoj granatan; sur la brako ŝi havis longan rondan korbon plektitan el kano, kun ronda kovrilo, en kiu estis iom da tiu butika spicaĵo, kiun la patrino bezonis por la mastrumado.
 
@@ -466,12 +462,12 @@ Posttagmeze ŝi iris kun la infanoj en la muelejon; tio estis jam kvazaŭ kontra
 
 Apud la muelejo antaŭ pordego staris inter du tilioj statuo de sankta Johano de Nepomuk; tie sidis en dimanĉo post la tagmanĝo la patrino, iafoje ankaŭ baptanino el Òernov, tiu loĝanta sur la deklivo, kaj Manâinka.
 
-Sinjoro patro staris antaŭ ili, ludante per la flartabakujo kaj ion rakontante al la virinoj. Tuj kiam ili ekvidis avinjon alvenanta kun la infanoj laŭlonge de la kanalo, Manâinka kuris al ili renkonte kaj sinjoro patro, havante jam ree pantoflojn kaj suprenfalditan pantalonon kaj grizan kamizolon sur si, marŝis malrapide post ŝi kun la baptanino el Òernov. Sed la patrino rapidis en la muelejon por ”prepari ion por la infanoj, por ke ili ne mal-trankviliĝu,” ĉe tio aldonante. Kaj antaŭ ol la infanoj alvenis, jam estis preparita tablo, aŭ sub fenestroj, en ĝardeno aŭ sur la insulo, aŭ vintre en la ĉambro; sur la tablo estis bonaj bu˛toj, pano, mielo, butero kaj kremo, je la fino sinjoro patro alportis ankaŭ en korbo freŝe rikolti-tajn fruktojn, aŭ la patrino alportis pajlokorbon da sekaj pomtranĉaĵoj kaj prunoj. Kafo kaj simila sinjora trinkaĵo ne estis tiam ankoraŭ en modo inter la popolo, nur ĉe sinjorino Proôek kafo estis trinkata.
+Sinjoro patro staris antaŭ ili, ludante per la flartabakujo kaj ion rakontante al la virinoj. Tuj kiam ili ekvidis avinjon alvenanta kun la infanoj laŭlonge de la kanalo, Manâinka kuris al ili renkonte kaj sinjoro patro, havante jam ree pantoflojn kaj suprenfalditan pantalonon kaj grizan kamizolon sur si, marŝis malrapide post ŝi kun la baptanino el Òernov. Sed la patrino rapidis en la muelejon por ”prepari ion por la infanoj, por ke ili ne mal-trankviliĝu,” ĉe tio aldonante. Kaj antaŭ ol la infanoj alvenis, jam estis preparita tablo, aŭ sub fenestroj, en ĝardeno aŭ sur la insulo, aŭ vintre en la ĉambro; sur la tablo estis bonaj buĥtoj, pano, mielo, butero kaj kremo, je la fino sinjoro patro alportis ankaŭ en korbo freŝe rikolti-tajn fruktojn, aŭ la patrino alportis pajlokorbon da sekaj pomtranĉaĵoj kaj prunoj. Kafo kaj simila sinjora trinkaĵo ne estis tiam ankoraŭ en modo inter la popolo, nur ĉe sinjorino Proŝek kafo estis trinkata.
 
 
 ”Kiel bona vi estas avinjo, ke vi venis,” diris la patrino, prezentante al ŝi seĝon; ”mi ne scias, mi ne scias, se vi ne venus al ni iun dimanĉon, ŝajnus al mi, kvazaŭ dimanĉo ne estus. Sed nun manĝu, kion la bona Dio donacis!” Avinjo malmulte manĝis kaj ankaŭ ŝi petis, ke la patrino ne donu tiajn porciojn al la infanoj, sed pri tio la korpulenta patrino nur ridis. ”Vi estas maljuna, do mi ne miras, ke vi ne manĝas multe; sed infanoj, ho Dio, tiuj havas anasajn stomakojn. Rigardu nian Manâan, kiam ajn vi volas, ŝi ĉiufoje diros al vi, ke ŝi estas malsata.” La infanoj faris ĝojan vizaĝon kaj tute pravigis la parolon de la patrino.
 
-Kiam la patrino donis al ili po bu˛to, ili foriĝis post la garbejon, tie avinjo ne bezonis timi pri ili. Tie ili ĵetis pilkon, ludis ĉevalojn, kolorojn kaj similajn ludojn. Atendis jam ilin tie ĉiufoje la samaj kunuloj, nome ses infanoj, unu malpli granda ol la alia, kiel fajfiloj de orgeno.
+Kiam la patrino donis al ili po buĥto, ili foriĝis post la garbejon, tie avinjo ne bezonis timi pri ili. Tie ili ĵetis pilkon, ludis ĉevalojn, kolorojn kaj similajn ludojn. Atendis jam ilin tie ĉiufoje la samaj kunuloj, nome ses infanoj, unu malpli granda ol la alia, kiel fajfiloj de orgeno.
 
 Tio estis infanoj el la linpistejo super la gastejo. Propre, tio estis linpistejo, sed kiam ekloĝis tie gurdisto kun edzino kaj infanoj, la gastejmastro konstruis al ili domon kaj ili havis tie ĉambron kaj kuirejon. Ilia patro iradis kun gurdo en la ĉirkaŭaĵo, la patrino lavis kaj flikis kaj taglaboris por peco da nutraĵo. Ilia posedaĵo ne restis pli granda ol la ses ”Panduroj”, kiel ilin sinjoro patro nomis, kaj iom da muziko. Malgraŭ tio estis nek sur la infanoj nek sur la gurdisto kaj lia edzino videbla ia mizero; la infanoj havis rondajn vangojn kaj en multaj tagoj eliris el la linpistejo bonodoro, tiel ke eĉ la preterpasantoj sentis apetiton. Kiam poste la infanoj kun grasumitaj, brilaj buŝoj eliris eksteren, la najbaroj pensis: ”Kion povas rosti la familio de Kudrna?”
 
@@ -503,7 +499,7 @@ scias, ĉu mi mem ne invitos min je bona sciuro?” ridetis sinjoro patro.
 
 ”Kun tia parolo vi restu post pordo, patro, kaj ĉesu babili!” koleris la patrino. Sinjoro patro fermis la okulojn kaj ridis.
 
-Ne nur la patrinon, sed pli multajn homojn naŭzis akcepti ion ajn de la familio de Kudrna, eĉ preni ilin je la mano, kaj sekve nur pro tio, ke ili manĝas sciurojn, kion manĝus neniu homo. Sed al la infanoj de la familio de Proôek estis egale, ĉu la infanaro de Kudrna havis kiel tagmanĝon pasteĉojn el fazanoj aŭ el kornikoj, nur se ili venis post la garbejon kun ili ludi. Fidele ili dividis kun ili la bu˛tojn kaj kion ili havis, nur por fari al ili plezuron. Cilka, knabino jam dekjara, ŝovis al la malgranda infano, kiun ŝi estis braklulanta, pecon da bu˛to en la manojn, kuŝigis ĝin en la herbon kaj ludis kune kun la aliaj, aŭ ŝi plektis el trunkoj de plantago ĉapojn por la knaboj kaj korbojn por la knabinoj. Petolante ĝis laciĝo, la tuta trupo revenis en la korton, kaj Manâinka anoncis al la patrino, ke ili ĉiuj havas grandegan malsaton. La patrino neniel miris pri tio kaj satigis ĉiujn, eĉ tiujn, kies buŝoj ŝin naŭzis. Sed sinjoro patro ŝin ĉiam incitis kaj kiam alkuris la infanoj, li komencis: ”Mi ne scias, ian pezon mi havas sur la brusto. Aŭdu, Cilka, ĉu vi ne havas hejme peceton da leporo? Vi povus —”
+Ne nur la patrinon, sed pli multajn homojn naŭzis akcepti ion ajn de la familio de Kudrna, eĉ preni ilin je la mano, kaj sekve nur pro tio, ke ili manĝas sciurojn, kion manĝus neniu homo. Sed al la infanoj de la familio de Proŝek estis egale, ĉu la infanaro de Kudrna havis kiel tagmanĝon pasteĉojn el fazanoj aŭ el kornikoj, nur se ili venis post la garbejon kun ili ludi. Fidele ili dividis kun ili la buĥtojn kaj kion ili havis, nur por fari al ili plezuron. Cilka, knabino jam dekjara, ŝovis al la malgranda infano, kiun ŝi estis braklulanta, pecon da buĥto en la manojn, kuŝigis ĝin en la herbon kaj ludis kune kun la aliaj, aŭ ŝi plektis el trunkoj de plantago ĉapojn por la knaboj kaj korbojn por la knabinoj. Petolante ĝis laciĝo, la tuta trupo revenis en la korton, kaj Manâinka anoncis al la patrino, ke ili ĉiuj havas grandegan malsaton. La patrino neniel miris pri tio kaj satigis ĉiujn, eĉ tiujn, kies buŝoj ŝin naŭzis. Sed sinjoro patro ŝin ĉiam incitis kaj kiam alkuris la infanoj, li komencis: ”Mi ne scias, ian pezon mi havas sur la brusto. Aŭdu, Cilka, ĉu vi ne havas hejme peceton da leporo? Vi povus —”
 
 
 Sed la patrino ĉiam kraĉis kaj foriris. Avinjo, minacante sinjoron patron, ĉiam diris: ”Jen, ni vidu, kia ŝerculo vi estas, patro; se mi estus patrino, mi rostus al vi, je mia honoro, sufiĉe grandan kornikon kun pizoj.” Sinjoro patro turnante la flartabakujon fermis la okulojn kaj ridetis ŝercmoke.
@@ -550,11 +546,9 @@ La infanoj sur la bakforno estis iom silentiĝintaj kaj aŭdante tiun demandon, 
 
 La infanoj tuj sidiĝis kaj silentis kiel fiŝoj.
 
-”Kiam estis konstruata Novë Ples (urbo nun nomata Josefov), mi estis knabino,” avinjo komencis sian rakontadon. ”Mi estas el Oleônice. ĉu vi scias, kie estas Oleô-
+”Kiam estis konstruata Novë Ples (urbo nun nomata Josefov), mi estis knabino,” avinjo komencis sian rakontadon. ”Mi estas el Oleŝnice. ĉu vi scias, kie estas Oleŝnice?”
 
-nice?”
-
-”Ho jes, ni scias, estas trans Dobruôka en la montaro apud la silezia landlimo, ĉu ne?” aŭdiĝis la muelestro.
+”Ho jes, ni scias, estas trans Dobruŝka en la montaro apud la silezia landlimo, ĉu ne?” aŭdiĝis la muelestro.
 
 ”Jes tie, vere. Apud nia mastrumejo loĝis vidvino Novotná en malgranda domo. ŝi nutris sin per farado de
 
@@ -599,7 +593,7 @@ Tiun ĉi kovrilon ŝi tute mem faris.’ La sinjoro frapetis miajn ŝultrojn kaj
 
 ’Kaj vi havas neniujn infanojn?’ la sinjoro turnis sin al la baptopatrino.
 
-’Mi havas unu knabon,’ diris la baptopatrino, ’li vizitas lernejon en Rychnov. Dio donis al li la donacon de Sankta Spirito kaj li lernas facile, kvazaŭ lude; li kantas bele sur la ˛orejo, do mi plezure oferus por li kelkajn groŝojn, por ke li fariĝu pastro.’
+’Mi havas unu knabon,’ diris la baptopatrino, ’li vizitas lernejon en Rychnov. Dio donis al li la donacon de Sankta Spirito kaj li lernas facile, kvazaŭ lude; li kantas bele sur la ĥorejo, do mi plezure oferus por li kelkajn groŝojn, por ke li fariĝu pastro.’
 
 ’Nu, kaj se li ne volos esti pastro?’ refoje demandis la sinjoro.
 
@@ -680,7 +674,7 @@ Unufoje en dek kvar tagoj aŭ tri semajnoj, kiam
 
 ĝin al avinjo. Post la segejo la valo pli kaj pli malvastiĝis kaj la rivero en pli mallarĝa bedo pli vigle fluis super grandaj ŝtonoj, kiuj kuŝis en ĝia vojo. La montoj estis kovritaj de abioj kaj piceoj, kiuj per sia ombro malheligis preskaŭ la tutan larĝon de la valo. Tra tiu valo iris la infanoj kun avinjo, ĝis ili alvenis sub la ruinojn de la kastelo de Riesenburk, kiuj, muskokovritaj, eliĝis el la malhela arbaĵo.
 
-Iom apud la kastelo, super malnova kelaro, tra kiu laŭdire oni povis marŝi tri mejlojn da vojo sub la tero, sed en kiun neniu povis eniri pro malsekeco kaj malbona aero, estis konstruita altano kun tri altaj ogivaj fenestroj. Kiam la kastelsinjoroj estis ĉasantaj, ili havis tie la duan matenmanĝon. Al tiu altano direktiĝis la infanoj, suprengrimpante sur la kruta deklivo kiel ĉamoj. La kompatinda avinjo apenaŭ algrimpis tien, dekstre, maldekstre alkroĉiĝante al arboj. ”A˛, vi elektis por mi vojon, mi estas apenaŭ kapabla spiri,” ŝi diris, estante fine supre.
+Iom apud la kastelo, super malnova kelaro, tra kiu laŭdire oni povis marŝi tri mejlojn da vojo sub la tero, sed en kiun neniu povis eniri pro malsekeco kaj malbona aero, estis konstruita altano kun tri altaj ogivaj fenestroj. Kiam la kastelsinjoroj estis ĉasantaj, ili havis tie la duan matenmanĝon. Al tiu altano direktiĝis la infanoj, suprengrimpante sur la kruta deklivo kiel ĉamoj. La kompatinda avinjo apenaŭ algrimpis tien, dekstre, maldekstre alkroĉiĝante al arboj. ”Aĥ, vi elektis por mi vojon, mi estas apenaŭ kapabla spiri,” ŝi diris, estante fine supre.
 
 Sed la infanoj prenis avinjon je la manoj, kondukis ŝin en la altanon, kie estis agrabla malvarmo kaj bela elri-gardo, kaj ili sidigis ŝin sur seĝon. Je la dekstra flanko de la altano la infanoj vidis la ruinojn de la kastelo; sub la kastelo etendiĝis duonronde la valo, kiun fermis ĉe malsupra kaj supra partoj montoj, kovritaj de abioj. Sur unu el tiuj ĉi montoj staris malgranda preĝejo. Nur la murmurado de la akvo kaj la kantado de birdoj vivigis la si-lenton ĉirkaŭe regantan.
 
@@ -691,19 +685,19 @@ Al la infanoj tre plaĉis tiu rakonto, kaj de tiu tempo, kiam la maljuna ŝafgar
 ”Kaj kiel estas nomata tio, kie estas tiu preĝejo, avinjo?” demandis Vilém.
 
 
-”Tio estas Bouôín. Se Dio donos al ni sanon, foje ni ankaŭ iros tien, kiam estos tie preĝejfesto,” diris avinjo.
+”Tio estas Bouŝín. Se Dio donos al ni sanon, foje ni ankaŭ iros tien, kiam estos tie preĝejfesto,” diris avinjo.
 
 ”Kaj kio okazis tie, avinjo?” demandis Adélka kiu aŭskultus avinjon de mateno ĝis vespero.
 
-”Miraklo tie okazis. ĉu vi ne scias plu, kiel Vorôa foje rakontis tion?”
+”Miraklo tie okazis. ĉu vi ne scias plu, kiel Vorŝa foje rakontis tion?”
 
 ”Ni scias plu nenion. Vi rakontu tion al ni, ni petas vin humile,” petegis la infanoj, kaj avinjo ne lasis sin longe peti.
 
 ”Do, sidiĝu sur la benkon kaj ne kliniĝu el la fenestro, por ke vi ne falu malsupren kaj ne rompu la nukon,” admonis avinjo kaj komencis sian rakontadon.
 
-”Trans tiu ĉi monto kaj tiuj arbaroj estas la vilaĝoj Turyñ, Litoboĝ, Slatina, Meâon kaj Bouôín. ĉiuj tiuj apartenis antaŭ longaj tempoj al kavaliro, kiu nomiĝis Turynskë kaj li loĝis en Turyñ en sia kastelo. Tiu sinjoro havis edzinon kaj unu solan filinon, belan knabinon, sed bedaŭrinde ŝi estis surda kaj muta; kaj tio kaŭzis al la gepatroj grandan malĝojon.
+”Trans tiu ĉi monto kaj tiuj arbaroj estas la vilaĝoj Turyñ, Litoboĝ, Slatina, Meâon kaj Bouŝín. ĉiuj tiuj apartenis antaŭ longaj tempoj al kavaliro, kiu nomiĝis Turynskë kaj li loĝis en Turyñ en sia kastelo. Tiu sinjoro havis edzinon kaj unu solan filinon, belan knabinon, sed bedaŭrinde ŝi estis surda kaj muta; kaj tio kaŭzis al la gepatroj grandan malĝojon.
 
-Foje la knabino promenis tra la kastelo, kaj jen ŝi ek-pensis, ke ŝi iros en la farmdomon de Bouôin, por rigardi, kion faras la ŝafidetoj kaj kiel ili kreskis de tiu tempo, kiam ŝi ilin la lastan fojon estis vidinta. Mi devas diri al vi, ke tiam ankoraŭ tiu preĝejo ne ekzistis, nek la vilaĝo, nur la farmdomo, en kiu loĝis la servistaro de la sinjoro de Turyñ kaj kie oni tenis liajn brutarojn, estis ĉi tie. ĉirkaŭe estis nenio alia ol arbaro kaj en la arbaro multaj sovaĝaj bestoj.
+Foje la knabino promenis tra la kastelo, kaj jen ŝi ek-pensis, ke ŝi iros en la farmdomon de Bouŝin, por rigardi, kion faras la ŝafidetoj kaj kiel ili kreskis de tiu tempo, kiam ŝi ilin la lastan fojon estis vidinta. Mi devas diri al vi, ke tiam ankoraŭ tiu preĝejo ne ekzistis, nek la vilaĝo, nur la farmdomo, en kiu loĝis la servistaro de la sinjoro de Turyñ kaj kie oni tenis liajn brutarojn, estis ĉi tie. ĉirkaŭe estis nenio alia ol arbaro kaj en la arbaro multaj sovaĝaj bestoj.
 
 La filino de Turyñ estis jam kelkfoje en la farmdomo, sed tiam ŝi veturis kun la patro, ŝi, stulta, pensis, ke kiam ŝi kuros tien, ke ŝi ankaŭ tuj tie estos. Do, ŝi iris, iris, kien ŝin gvidis la okuloj, ŝi pensis: vojo kiel vojo — ŝi estis ankoraŭ juna kaj senrezona, same kiel vi. Sed kiam ŝi jam longe marŝis kaj ankoraŭ ne vidis la blankan farmdomon, ŝi ektimis; nur nun ŝi pensis, kion diros la patro kaj la patrino pri tio, ke ŝi forkuris el la kastelo; ŝi komencis timi kaj iris returnen. Sed se oni timas, oni facile konfuziĝas, precipe tia infano. La knabino devojiĝis kaj venis nek hejmen, nek en la farmdomon — ŝi troviĝis en densa arbaro, kie estis nek postsignoj nek lumo. Nur nun ŝi sciis, ke ŝi erarvagis.
 
@@ -743,7 +737,7 @@ vokis Jan.
 
 Longe tio ne daŭris, la princino estis supre. Facilmove ŝi deglitis de la ĉevalo, ĵetis la longan jupon trans la brakon kaj eniris en la altanon.
 
-Avinjo leviĝis, bonvenigante ŝin kun respekto. ”ĉu estas la familio de Proôek?” demandis la princino, rigardante la vizaĝojn de la infanoj.
+Avinjo leviĝis, bonvenigante ŝin kun respekto. ”ĉu estas la familio de Proŝek?” demandis la princino, rigardante la vizaĝojn de la infanoj.
 
 ”Jes, moŝta sinjorino, estas,” respondis avinjo.
 
@@ -839,7 +833,7 @@ teksisto. Tiu ĉi tolo estos kiel pergamento. Nur ke li ĝin al vi bone faru kaj
 
 ”Ho, vi virinoj, mi volonte scius kiel povus vin trompi la teksisto? Vi ja havas ĉion elkalkulita,” ridis la arbaristo. ”Sed tamen sidiĝu kaj ne staru!” li admonis avinjon, kiu ne volis foriri de la ŝpinaĵo.
 
-”E˛, estas ja sufiĉe da tempo,” diris avinjo prenante je la mano la malgrandan Aninkan, kiun la arbaristedzino estis stariginta al la benko, por ke ŝi ne falu, ĉar ŝi komencis nur paŝeti.
+”Eĥ, estas ja sufiĉe da tempo,” diris avinjo prenante je la mano la malgrandan Aninkan, kiun la arbaristedzino estis stariginta al la benko, por ke ŝi ne falu, ĉar ŝi komencis nur paŝeti.
 
 Kiam la dommastrino forpaŝis de la pordo, aperis post ŝia dorso du brunvizaĝaj knaboj, unu blondhara laŭ la patrino, la alia nigrohara laŭ la patro. Ili alkuris energie en la pordon, sed kiam la patrino komencis paroli kun avinjo, ili subite ne sciis, kiel kaj kion diri al la infanoj, ili hontis kaj kaŝiĝis post la jupojn de la patrino.
 
@@ -894,7 +888,7 @@ Dume la infanoj trakuris ĉion, kie nur io estis; la knaboj de la arbaristo, Fra
 
 Kiam la arbaristedzino revenis en la ĉambron, ŝi petis avinjon, ke ŝi rakontu pri la princino. Avinjo rakontis ĉion laŭvorte, kiel kaj kiamaniere okazis en la altano.
 
-”Mi ĉiam tion diras, ke ŝi havas bonan koron,” aŭdiĝis la arbaristedzino. ”Kiam ajn ŝi alveturas ĉi tien, ĉiufoje ŝi demandas, kion faras la infanoj kaj la malgrandan Anuôka ŝi kisas sur la frunton. Kiu amas la infanojn, estas bona homo. Sed tiu servistaro vastigas pri ŝi ka-lumniojn, kvazaŭ ŝi estus, mi ne scias kia.”
+”Mi ĉiam tion diras, ke ŝi havas bonan koron,” aŭdiĝis la arbaristedzino. ”Kiam ajn ŝi alveturas ĉi tien, ĉiufoje ŝi demandas, kion faras la infanoj kaj la malgrandan Anuŝka ŝi kisas sur la frunton. Kiu amas la infanojn, estas bona homo. Sed tiu servistaro vastigas pri ŝi ka-lumniojn, kvazaŭ ŝi estus, mi ne scias kia.”
 
 ”Faru bonon al diablo, per infero li servos al vi,” aŭdiĝis avinjo.
 
@@ -905,7 +899,7 @@ Kiam mi ĉion tion, kara avinjo, vidas en la mondo, mi pensas multfoje: mil tond
 
 ”Sed ĉu la sinjorino pri ĉio scias, kio okazas? Kaj kial ne kuraĝas iu kaj kial li ne diras tion al ŝi, se oni traktas lin maljuste?” demandis avinjo.
 
-”E˛, diablon, kiu ŝatas bruligi siajn fingrojn? Mi multfoje parolas kun ŝi kaj mi povus diri tion aŭ alion, sed mi ĉiam pensas: Frañek, silentu, ke ĝi ne glitu sur vin. Kaj fine ŝi ne bezonus tion kredi al mi; ŝi demandas tiujn pli superajn, kaj jen vi havas — ĉio vana. Ili tenas unu kun
+”Eĥ, diablon, kiu ŝatas bruligi siajn fingrojn? Mi multfoje parolas kun ŝi kaj mi povus diri tion aŭ alion, sed mi ĉiam pensas: Frañek, silentu, ke ĝi ne glitu sur vin. Kaj fine ŝi ne bezonus tion kredi al mi; ŝi demandas tiujn pli superajn, kaj jen vi havas — ĉio vana. Ili tenas unu kun
 
 
 la alia, estas nedividebla mano. Mi parolis kun ŝi antaŭ kelkaj tagoj; ŝi promenis en la arbaro kun tiu fremda princo, kiu estas ĉe ŝi. Ili renkontis ie Viktorkan kaj ili demandis min pri ŝi; la princino ektimis ŝin.”
@@ -950,7 +944,7 @@ diris la arbaristedzino, aŭdante en la pordo la vortojn de avinjo.
 
 ”Nu, ne afektu, kvazaŭ vi estus malkontenta; vi mem ja portas al mi la tabakon el la urbo,” diris la arbaristo bruligante sian pipon.
 
-”E˛, kia helpo; se ni volas, ke vi afable rigardu min, ni devas ĉion eblan al vi fari. Do komencu rakonti!” diris la mastrino, sidiĝante kun spindelo apud avinjo.
+”Eĥ, kia helpo; se ni volas, ke vi afable rigardu min, ni devas ĉion eblan al vi fari. Do komencu rakonti!” diris la mastrino, sidiĝante kun spindelo apud avinjo.
 
 ”Mi estas preta, do aŭskultu!” Tion dirinte, la arbaristo elblovis la unuan fumnubon supren al la plafono, krucmetis la krurojn, apogis sin oportune al la seĝo kaj komencis rakonti pri Viktorka.
 
@@ -989,20 +983,20 @@ Sed foje Viktorka diris al la kamaradinoj: ’Kredu tion al mi, knabinoj, se ĝu
 
 ’Nu, kaj ĉu li obeis?’ demandis la knabinoj.
 
-’A˛, certe ne. Li diris al tiu kamarado, ke neniu povas lmandi, ke li povas iri kien ajn li volas kaj al kiu li volas. Cetere, li diris, ke li ne diris al mi ankoraŭ, ĉu li amas min, do ke mi ne komunikigu al li, ke mi ne volas lin!’
+’Aĥ, certe ne. Li diris al tiu kamarado, ke neniu povas lmandi, ke li povas iri kien ajn li volas kaj al kiu li volas. Cetere, li diris, ke li ne diris al mi ankoraŭ, ĉu li amas min, do ke mi ne komunikigu al li, ke mi ne volas lin!’
 
 ’Vidu, malĝentilulo!’ koleris la knabinoj. ’Kion li eble pensas pri si? Estus bezonate nin venĝi pro tio.’
 
 ’Nur ne komencu ion kun tia homo — li povus vin rigardensorĉi,’ opiniis la pli prudentaj.
 
-’E˛, kion li povas al ni fari? Por tio li devus havi ion, kion ni portis sur la korpo, kaj tion neniu el ni donos kaj ni ankaŭ nenion akceptos de li; kial do timoj? Nur vi Viktorka nenion timu, ni ja vin akompanos kaj ni foje tamen repagos al tiu diablo,’ kriis la pli kuraĝaj el la knabinoj.
+’Eĥ, kion li povas al ni fari? Por tio li devus havi ion, kion ni portis sur la korpo, kaj tion neniu el ni donos kaj ni ankaŭ nenion akceptos de li; kial do timoj? Nur vi Viktorka nenion timu, ni ja vin akompanos kaj ni foje tamen repagos al tiu diablo,’ kriis la pli kuraĝaj el la knabinoj.
 
 
 Sed Viktorka timeme rigardis ĉirkaŭ si kaj ne konsolita per ilia admono, ŝi sopiris: ’Dio liberigu min de tiu kruco!’
 
 Tio, kion konfidis Viktorka al la knabinoj, ne restis sekreto kaj disportiĝis sufiĉe baldaŭ trans la kampojn en la alian vilaĝon. Post kelkaj tagoj aperis iu servema ho-mo el la najbara vilaĝo en la domo de la patro de Viktorka. Oni parolis pri tio kaj pri alio, pri negravaĵoj, ĝis li konfesis la koloron, sekve, ke lia najbaro plezure ed-zigus sian filon kaj ke la filo volas Viktorkan; kaj ke ili petis lin, ke li fariĝu svatisto kaj ke li informiĝu, ĉu ili povus veni por svatiĝi aŭ ne.
 
-’Atendu momenton, mi demandos Viktorkan; ŝi diru al vi tion. Kio mncernas, mi konas Ôíman kun lia filo Toník kaj mi havas nenion kontraŭ tio; ili posedas solidan mastrumejon,’ diris la patro al la svatisto kaj iris al la filino por konsiliĝi kun ŝi.
+’Atendu momenton, mi demandos Viktorkan; ŝi diru al vi tion. Kio mncernas, mi konas Ŝíman kun lia filo Toník kaj mi havas nenion kontraŭ tio; ili posedas solidan mastrumejon,’ diris la patro al la svatisto kaj iris al la filino por konsiliĝi kun ŝi.
 
 Tuj kiam Viktorka aŭdis tion, ŝi sen ia pripensado diris: ’Ili venu!’
 
@@ -1132,7 +1126,7 @@ Viktorka prenis la poŝtukon, rigardis la sangajn ma-kulojn sur ĝi, rigardis la
 ’Aŭdu, baptanino,’ ŝi komencis mallaŭte, ’sed al neniu vi diru tion, kion mi rakontos al vi. Tiujn du tagojn mi ne vidis lin — vi scias ja, kiun mi pensas — sed hodiaŭ, hodiaŭ de mateno sonis al mi en la oreloj: Iru sur la trifoliejon — kvazaŭ ĝin iu al mi subflustrus. Mi sciis, ke estas tento, ĉar li plej ofte estas tie proksime ĉe la kampo kaj sidas sub arbo sur deklivo; sed tamen ĝi ne lasis min trankvila, ĝis mi prenis ŝultrotukon kaj falĉilon. Vojire mi pensis, ke mi estas mia propra malutilanto; sed en la
 
 
-oreloj ĉiam io flustris: Nur iru, iru sur la trifoliejon, kiu scias, ĉu li estos tie; kial vi timu, venos post vi Tomeô.
+oreloj ĉiam io flustris: Nur iru, iru sur la trifoliejon, kiu scias, ĉu li estos tie; kial vi timu, venos post vi Tomeŝ.
 
 Tiel tio pelis min ĝis la kampo. Mi rigardas al la arbo, neniu tie. Nu, se li ne estas tie, estas gajnite, mi pensis, prenis la falĉilon kaj volis falĉi. Jen mi pensis, ke mi provu mian fortunon: mi volis trovi kvarfolion kaj ĉe tio mi pensis: Se vi trovos ĝin, vi estos feliĉa kun Antonín! Mi serĉas, serĉas, preskaŭ mi lasis la okulojn sur la trifoliaĵo — sed nenion mi trovis. Jen io tentas min rigardi la deklivon, kaj kiun mi vidas tie sub la arbo — la soldaton.
 
@@ -1149,7 +1143,7 @@ Kiu homo pensus pri tiaj paroloj? Malfeliĉa knabino, kion vi pensis, ke vi kred
 
 ’Dio, kiel ne kredi, kiam li diras al vi, ke li amas vin!’
 
-’E˛, sensencaĵo: kio alia — nur mistifikado. Li volas vin senigi de prudento.’
+’Eĥ, sensencaĵo: kio alia — nur mistifikado. Li volas vin senigi de prudento.’
 
 ’Mi tion ankaŭ diris al li; sed li per Dio kaj animo asertis al mi, ke li amis min jam la unuan fojon, kiam li vidis min, kaj ke li nur pro tio evitis ĉiun paroladon kun mi kaj amkonfeson, ĉar li ne volis min ligi al sia malfeliĉa sorto, kiu lin ĉie persekutas kaj kiu ne permesas al li, ke li ĝuu sian feliĉon. Ho, mi eĉ ne scias plu, kion ĉion li al mi diris — estis preskaŭ plorinde. Mi ĉion kredis al li. Mi diris al li, ke mi timas lin kaj ke mi pro nura timo iĝis fianĉino, mi diris al li, ke mi portas sur la kolo skapularion, kaj kiam li petis, mi donis ĝin al li,’ diris Viktorka.
 
@@ -1166,7 +1160,7 @@ La forĝistedzino vere amis Viktorkan, kaj kvankam ŝi koleriĝis al ŝi, ke ŝi
 
 De tiu tago Viktorka kuŝis kvazaŭ mortinta. ŝi ne parolis, nur kvazaŭ en sonĝo nekompreneblajn vortojn, ŝi deziris nenion, ŝi atentis pri neniu. La forĝistedzino ne foriris de ŝi kaj per sia tuta arto ŝi penis helpi al la knabino. Sed nenio helpis! La gepatroj estis ĉiun tagon pli malĝojaj, kaj la fianĉo foriris ĉiun tagon pli trista. La forĝistedzino skuis la kapon kaj pensis: ’ĉi tio ne devenas de nenio. Kiel povas esti, ke neniu el tiuj rimedoj, kiuj jam al multaj aliaj helpis, ŝin helpas? Sed tiu soldato ŝin ensorĉis — kaj tiel estas!’ — Tiaj estis ŝiaj pensoj tage kaj nokte. Kiam ŝi poste foje en nokto hazarde rigardis el la kamerfenestro kaj vidis, ke en la ĝardeno staras apud arbo vualita viro, kies okuloj turnitaj al ŝi lumis kiel ar-daj karberoj — ŝi almenaŭ je savo de sia animo asertis tion — tiam ŝi estis des pli certa, ke ŝia konjekto estas reala.
 
-Do ŝi tre ĝojis, kiam Mikeô portis la sciigon en la domon, ke la ĉasistoj ricevis ordonon formarŝi. ’Kio min tuŝas, ĉiuj povus resti ĉi tie; sed ĉar tiu unu foriros, mi estas pli kontenta, ol se iu pagus al mi cent florenojn.
+Do ŝi tre ĝojis, kiam Mikeŝ portis la sciigon en la domon, ke la ĉasistoj ricevis ordonon formarŝi. ’Kio min tuŝas, ĉiuj povus resti ĉi tie; sed ĉar tiu unu foriros, mi estas pli kontenta, ol se iu pagus al mi cent florenojn.
 
 Tion al ni la diablo ŝuldis. ĉiel ŝajnas al mi, ke de tiu tempo, kiam li estas ĉe ni, Viktorka ne estas plu tia, kia ŝi estis, kaj ke li tamen ion faris al ŝi!’ diris la patro kaj la patrino kaj la forĝistedzino jesis. Sed la forĝistedzino esperis, ke post la forigo de tiu diabla potenco, ĉio finiĝos bone.
 
@@ -1231,7 +1225,7 @@ La patro kunprenis por la vojiro kelkajn rejnaj florenoj por elspezoj, ordonis a
 * fariĝi kontraŭvole soldato, ĉar la tiutempaj la aŭstriaj soldatoj portis blankajn surtutojn. *Rim. de trad. *
 
 
-en la mastrumejo de Mikeô, — sed tion li certigis, ke Viktorkan neniu vidis. Multaj konsilis al li, ke li iru al la oficejo, ke tio estos plej bona; sed la kamparano ne volis ri-lati kun la oficejo. ’Kun oficejo mi volas nenion trakti,’ li diris, ’mi ne volas, ke oni ŝin alkonduku al mi eskorte kiel vagistinon kaj ke la homoj montru ŝin per la fingroj.
+en la mastrumejo de Mikeŝ, — sed tion li certigis, ke Viktorkan neniu vidis. Multaj konsilis al li, ke li iru al la oficejo, ke tio estos plej bona; sed la kamparano ne volis ri-lati kun la oficejo. ’Kun oficejo mi volas nenion trakti,’ li diris, ’mi ne volas, ke oni ŝin alkonduku al mi eskorte kiel vagistinon kaj ke la homoj montru ŝin per la fingroj.
 
 Tiun honton mi ne faros al ŝi. ŝi estu kie ajn, ĉie ŝi estas en la manoj de Dio; sen lia volo defalos de ŝia kapo eĉ ne haro. Se ŝi estas revenonta, ŝi revenos, se ne, fariĝu la volo de Dio. Mi ne lasos trumpetanonci ŝin tra la mondo.’
 
@@ -1242,14 +1236,14 @@ Tiel li decidis. La ĉasiston li petis, ke li al Viktorka, se li vidos ŝin aŭ 
 Iun tagon ŝafgardistoj alportis en la vilaĝon novaĵon, ke ili vidis en la sinjora arbaro virinon, kiu estis ĝuste tiel granda kaj tiajn nigrajn harojn havis kiel Viktorka. La
 
 
-servistaro de Mikeô tuj kuris en la arbaron kaj trakuris
+servistaro de Mikeŝ tuj kuris en la arbaron kaj trakuris
 
-ĝin trae kaj trae, sed pri simila persono estis eĉ ne postsigno. Mi estis tiam ĉi tie la unuan jaron asistento ĉe mia antaŭulo, mia mortinta bopatro. Kompreneble ni ankaŭ aŭdis pri tio, kaj la ĉefo diris al mi, kiam mi iris la postan tagon en la arbaron, ke mi rigardu la ĉirkaŭaĵon kaj atentu pri tia persono. Kaj efektive mi ankaŭ vidis la saman tagon sur deklivo, ĝuste super la kampo de Mikeô sub du abioj, kies branĉoj interplektiĝas, ke tie sidas li-berhara virino. Mi konis antaŭe Viktorkan, sed en tiu ruinigita, sovaĝigita formo nur malfacile mi povis ŝin rekoni. Sed estis ŝi! ŝia vesto havis elegantan fasonon kaj devis esti bela; sed nun ĝi estis tute disŝirita. Laŭ ŝia figuro mi rekonis, ke ŝi estas — graveda. Mallaŭte mi forŝteliris de mia posteno kaj rapidis al mia ĉefo. Tiu iris tion anonci en Òernovon. La gepatroj treege ploris kaj prefere ili vidus ŝin sub tero. Sed kion fari. Ni decidis, ke ni serĉos, kien ŝi iras kaj kie ŝi dormas, por ke ni ŝin malsovaĝigu.
+ĝin trae kaj trae, sed pri simila persono estis eĉ ne postsigno. Mi estis tiam ĉi tie la unuan jaron asistento ĉe mia antaŭulo, mia mortinta bopatro. Kompreneble ni ankaŭ aŭdis pri tio, kaj la ĉefo diris al mi, kiam mi iris la postan tagon en la arbaron, ke mi rigardu la ĉirkaŭaĵon kaj atentu pri tia persono. Kaj efektive mi ankaŭ vidis la saman tagon sur deklivo, ĝuste super la kampo de Mikeŝ sub du abioj, kies branĉoj interplektiĝas, ke tie sidas li-berhara virino. Mi konis antaŭe Viktorkan, sed en tiu ruinigita, sovaĝigita formo nur malfacile mi povis ŝin rekoni. Sed estis ŝi! ŝia vesto havis elegantan fasonon kaj devis esti bela; sed nun ĝi estis tute disŝirita. Laŭ ŝia figuro mi rekonis, ke ŝi estas — graveda. Mallaŭte mi forŝteliris de mia posteno kaj rapidis al mia ĉefo. Tiu iris tion anonci en Òernovon. La gepatroj treege ploris kaj prefere ili vidus ŝin sub tero. Sed kion fari. Ni decidis, ke ni serĉos, kien ŝi iras kaj kie ŝi dormas, por ke ni ŝin malsovaĝigu.
 
 Iun tagon vespere ŝi venis en Òernovon ĝis la mastrumejo, en la ĝardenon de la patro. ŝi sidiĝis sub arbon, ĉirkaŭprenis la genuojn per ambaŭ brakoj, la mentonon ŝi apogis sur ili, kaj tiel ŝi sidis, fikse rigardante sur unu lokon. La patrino volis alpaŝi al ŝi, sed ŝi rapide leviĝis, transsaltis la palisaron kaj malaperis en la arbaro. Mia ĉefo diris, ke oni metu al ŝi manĝaĵon kaj ian vestaĵon en
 
 
-la arbaron sub la abiojn, ke ŝi eble rimarkos tion kaj la gepatroj de Mikeô tuj alportis, kion ili juĝis necesa. Mi mem metis tion tien. La postan tagon mi iris rigardi; el la manĝaĵoj mankis nur pano, kaj el la vestaĵoj la jupo, toljako kaj ĉemizo. ĉio cetera estis tie ankoraŭ eĉ la trian tagon. Mi forprenis tion, por ke tion ne forportu iu ne kompetenta.
+la arbaron sub la abiojn, ke ŝi eble rimarkos tion kaj la gepatroj de Mikeŝ tuj alportis, kion ili juĝis necesa. Mi mem metis tion tien. La postan tagon mi iris rigardi; el la manĝaĵoj mankis nur pano, kaj el la vestaĵoj la jupo, toljako kaj ĉemizo. ĉio cetera estis tie ankoraŭ eĉ la trian tagon. Mi forprenis tion, por ke tion ne forportu iu ne kompetenta.
 
 Dum longa tempo ni ne povis trovi la lokon, kie ŝi tranoktas, ĝis fine mi elspionis, ke estas sub tri abioj en groto. Verŝajne ĝi estis iam ŝtonminejo. La enirejo estis tiel kaŝita per arbetaĵo, ke ĝin nekonanto eĉ ne trovus kaj ŝi
 
@@ -1331,14 +1325,14 @@ Hektor ekhontis antaŭ siaj junaj kolegoj pro tiu puno kaj kun mallevita kapo li
 
 Sed avinjo diris: ”ĉu la filo povus esti pli bona ol la patro?” Hektor estis nome filo de Sultán, kiu mordbuĉis tiom da belaj anseridoj de avinjo.
 
-La nutrado estis finita kaj la kortbirdaro foriris en siajn restejojn. La infanoj ricevis de Frantík kaj Bedĝich belajn pavplumojn, la arbaristedzino donis al avinjo por kovmeto ovojn de la tirolaj kokinoj kaj metis Anuôkan sur la brakon, la arbaristo ĵetis la pafilon trans la ŝultron, vokis Hektoron kaj ĉiuj eliris el la gastama domo. La kapreolino iris ankaŭ kun ili kiel hundo.
+La nutrado estis finita kaj la kortbirdaro foriris en siajn restejojn. La infanoj ricevis de Frantík kaj Bedĝich belajn pavplumojn, la arbaristedzino donis al avinjo por kovmeto ovojn de la tirolaj kokinoj kaj metis Anuŝkan sur la brakon, la arbaristo ĵetis la pafilon trans la ŝultron, vokis Hektoron kaj ĉiuj eliris el la gastama domo. La kapreolino iris ankaŭ kun ili kiel hundo.
 
 
 Sub la monto la arbaristedzino deziris bonan nokton al ĉiuj kaj iris reen kun la infanoj kaj ĉe la ponto la arbaristo donis al avinjo sian sunbrunigitan dekstran manon kaj iris en la arbaron. Jan longe rigardis post li, poste li diris al Barunka: ”Kiam mi estos ankoraŭ iom pli granda, mi iros kun sinjoro Beyer kaj mi ankaŭ iros atendi ĉasaĵon en embusko.”
 
 ”Sed tiam oni devas sendi ankoraŭ iun kun vi; vi timas ja arbarfeinojn kaj fajrovirojn!” ridis pri li Barunka.
 
-”E˛, kion vi scias,” Jan koleris; ”kiam mi estos pli granda, mi ne timos!”
+”Eĥ, kion vi scias,” Jan koleris; ”kiam mi estos pli granda, mi ne timos!”
 
 Sed avinjo, irante preter la kluzo, rigardis la muskokovritan trunkŝtipon kaj rememorante pri Viktorka, ŝi suspiris: ”Kompatinda knabino!”
 
@@ -1358,7 +1352,7 @@ La infanoj estis kiel floroj, kaj avinjo ankaŭ havis festan veston: diantkolora
 Sub la brako ŝi kunportis ŝultrotukon.
 
 
-”Por kio vi kunprenas la ŝultrotukon? Ne pluvos, la ĉielo estas klara,” opiniis sinjorino Proôková.
+”Por kio vi kunprenas la ŝultrotukon? Ne pluvos, la ĉielo estas klara,” opiniis sinjorino Proŝková.
 
 ”Oni estas kvazaŭ senbraka, se oni ne havas ion por teni; estas jam kutimo, ke mi ion kunportu,” diris avinjo.
 
@@ -1400,7 +1394,7 @@ respondis avinjo.
 
 ”La princino nin invitis,” elpuŝis la infanoj kaj avinjo tuj rakontis, kiel ŝi renkontiĝis kun la princino en la altano.
 
-”A˛, tiel estas!” diris sinjoro patro, prenante dozon da flartabako. ”Nu, iru do. Adélka poste diros al mi, kion ŝi vidis tie. Kaj vi, Jeník, se vin la princino demandos, kien la fringo per la nazo sidiĝas? Vi ne scias tion, ĉu ne?”
+”Aĥ, tiel estas!” diris sinjoro patro, prenante dozon da flartabako. ”Nu, iru do. Adélka poste diros al mi, kion ŝi vidis tie. Kaj vi, Jeník, se vin la princino demandos, kien la fringo per la nazo sidiĝas? Vi ne scias tion, ĉu ne?”
 
 ”ŝi ja ne demandos,” opiniis Jan kaj kuris antaŭen, por ke lin sinjoro patro plu ne kolerigu. Sinjoro patro ridetis, salutis avinjon kaj iris al la kluzo.
 
@@ -1422,7 +1416,7 @@ respondis avinjo.
 
 ”kaj mi rakontos al vi, kiel estas tie.”
 
-Fine tamen avinjo venis kun la infanoj al la parko, kie jam atendis ilin sinjoro Proôek.
+Fine tamen avinjo venis kun la infanoj al la parko, kie jam atendis ilin sinjoro Proŝek.
 
 
 La princa parko estis por ĉiu malfermita, ĝi ne estis tro malproksime de Staré bêlidlo, sed avinjo kun la infanoj nur malofte eniris tien, precipe, kiam tie estis la posedantoj. Kvankam ŝi admiris la belan aranĝon de ĉio, la belegajn florojn, la ekzotikajn arbojn, la fontanojn kaj la orskvamajn fiŝojn en la lago, ŝi tamen preferis iri kun la infanoj sur herbejon aŭ en arbaron. Tie ili povis sentime ruliĝi sur la mola, verda tapiŝo, tie ili povis flari ĉiun floron kaj ankaŭ pluki ilin por bukedoj kaj kronoj. En la kampo kreskis ja nek oranĝarboj, nek citronarboj, sed tie kaj alie staris branĉlarĝa merizarbo aŭ sovaĝa pirarbo; ili estis plenaj de fruktoj kaj ĉiu povis pluki laŭvole.
@@ -1442,16 +1436,16 @@ Sed en la kastelo? Tie estis tute alia vivo! Jen kuris livrevestita servisto, je
 
 ”Guten Morgen!” aŭ ”Bonjour!” kaj avinjo ruĝiĝis kaj ne sciis, ĉu ŝi diru ”is eterne!” aŭ: ”Donu ĝin Dio!” ŝi ĉiam diris hejme: ”Tie en la kastelo estas vera Babilono!”
 
-Antaŭ la kastelo sidis du livrevestitaj servistoj, unu ĉe ĉiu flanko de la pordo; tiu maldekstre havis la manojn kunmetitaj en dolĉa ’far niente’ sur la genuoj, kaj la dekstra havis la manojn kunmetitaj sur la brusto kaj rigardis al Dio en la fenestrojn. Kiam sinjoro Proôek venis al ili, ili salutis lin germane, ĉiu kun alia akcento. La antaŭĉambro estis pavimita per blankaj marmoraj tabuloj,
+Antaŭ la kastelo sidis du livrevestitaj servistoj, unu ĉe ĉiu flanko de la pordo; tiu maldekstre havis la manojn kunmetitaj en dolĉa ’far niente’ sur la genuoj, kaj la dekstra havis la manojn kunmetitaj sur la brusto kaj rigardis al Dio en la fenestrojn. Kiam sinjoro Proŝek venis al ili, ili salutis lin germane, ĉiu kun alia akcento. La antaŭĉambro estis pavimita per blankaj marmoraj tabuloj,
 
 
-meze staris bele farita bilardo. Laŭlonge de la muroj staris sur verdmarmoraj postamentoj blankaj gipsaj statuoj, reprezentantaj mitologiajn personojn. Kvar pordoj kondukis en la apartamenton de la princino. ĉe unu sidis en fotelo ĉambristo en nigra frako kaj dormis. En tiun ĉambron sinjoro Proôek kondukis avinjon kun la infanoj. La ĉambristo aŭdante susuron moviĝis; sed vidante sinjoron Proôek, li salutis kaj demandis, kiu afero venigas la sinjoron en la kastelon.
+meze staris bele farita bilardo. Laŭlonge de la muroj staris sur verdmarmoraj postamentoj blankaj gipsaj statuoj, reprezentantaj mitologiajn personojn. Kvar pordoj kondukis en la apartamenton de la princino. ĉe unu sidis en fotelo ĉambristo en nigra frako kaj dormis. En tiun ĉambron sinjoro Proŝek kondukis avinjon kun la infanoj. La ĉambristo aŭdante susuron moviĝis; sed vidante sinjoron Proŝek, li salutis kaj demandis, kiu afero venigas la sinjoron en la kastelon.
 
-”La princino deziris, ke ŝin hodiaŭ vizitu mia bopatrino kun la infanoj. Mi petas, sinjoro Leopold, anoncu ilin,” diris sinjoro Proôek. Sinjoro Leopold suprentiris la brovojn, ŝultrumis, dirante: ”Mi ne scias, ĉu ŝi volos ilin akcepti; ŝi estas en sia kabineto kaj laboras. Sed mi povas ilin anonci.”
+”La princino deziris, ke ŝin hodiaŭ vizitu mia bopatrino kun la infanoj. Mi petas, sinjoro Leopold, anoncu ilin,” diris sinjoro Proŝek. Sinjoro Leopold suprentiris la brovojn, ŝultrumis, dirante: ”Mi ne scias, ĉu ŝi volos ilin akcepti; ŝi estas en sia kabineto kaj laboras. Sed mi povas ilin anonci.”
 
 Li leviĝis kaj malrapide eniris tra la pordo, ĉe kiu li sidis. Post momento li revenis kaj lasante la pordon malfermita, li moŝtfavore kaposignis, ke ili eniru.
 
-Sinjoro Proôek reeniris kaj avinjo kun la infanoj eniris en luksan salonon. En la infanoj reteniĝis la spiro kaj iliaj piedoj glitis sur la planko, glata kiel glacio. Avinjo estis kvazaŭ en ekstazo; ŝi demandis sin mem, ĉu ŝi surpaŝu la broditajn tapiŝojn. ”Eterna domaĝo!” ŝi diris al si. Sed kion fari, ili kuŝis ĉie kaj la ĉambristo ankaŭ paŝis sur ili.
+Sinjoro Proŝek reeniris kaj avinjo kun la infanoj eniris en luksan salonon. En la infanoj reteniĝis la spiro kaj iliaj piedoj glitis sur la planko, glata kiel glacio. Avinjo estis kvazaŭ en ekstazo; ŝi demandis sin mem, ĉu ŝi surpaŝu la broditajn tapiŝojn. ”Eterna domaĝo!” ŝi diris al si. Sed kion fari, ili kuŝis ĉie kaj la ĉambristo ankaŭ paŝis sur ili.
 
 
 La ĉambristo kondukis ilin tra koncertsalono kaj biblioteko ĝis la kabineto de la princino; poste li revenis al sia fotelo, murmurante en la lipharojn: ”La moŝtsinjoroj havas strangajn kapricojn, oni servu ĉi tie al vulgara maljunulino kaj al infanoj.”
@@ -1506,7 +1500,7 @@ En tiu momento blanka mano disigis la pezan pordo-kurtenon kaj inter ĝi aperis 
 
 respondis la princino.
 
-En la kabineton eniris grafidino Hortensie, adoptitino de la princino, kiel oni rakontis. ŝia figuro estis maldika, ankoraŭ ne evoluinta. ŝi estis vestita per blanka, simpla vesto, sur la brako ŝi portis pajlan, rondforman ĉapelon, en la mano ŝi tenis bukedon da floroj. ”A˛, kiaj amindaj infanoj!” ŝi vokis; ”ili certe estas tiuj de Proôek, de kiuj vi alportis al mi la bonajn fragojn?”
+En la kabineton eniris grafidino Hortensie, adoptitino de la princino, kiel oni rakontis. ŝia figuro estis maldika, ankoraŭ ne evoluinta. ŝi estis vestita per blanka, simpla vesto, sur la brako ŝi portis pajlan, rondforman ĉapelon, en la mano ŝi tenis bukedon da floroj. ”Aĥ, kiaj amindaj infanoj!” ŝi vokis; ”ili certe estas tiuj de Proŝek, de kiuj vi alportis al mi la bonajn fragojn?”
 
 
 La princino tion konfirmis. La grafidino kliniĝis, donis al ĉiu infano po unu rozo, unu ŝi donis al avinjo, unu al la princino kaj la lastan ŝi enŝovis malantaŭ sian zonon.
@@ -1530,7 +1524,7 @@ Sed Hortensie, ridetante donis ambaŭ manojn al la infanoj demandante ilin: ”�
 Riverencinte antaŭ la princino kaj avinjo, ŝi malaperis kun ili tra la pordo. La princino prenis poste de la tablo arĝentan sonorilon kaj sonorigis. Post momento aperis en la pordo la ĉambristo Leopold. La princino ordonis al li, ke li preparigu en la salono matenmanĝon kaj transdonis al li paketon da leteroj por plua prizorgo. Leopold riverencis kaj foriris.
 
 
-Dum la princino parolis kun la ĉambristo, avinjo ĉir-kaŭrigardis la portretojn, pendantajn sur la fronta muro de la kabineto. ”Mia bona Dio!” ŝi diris, kiam la ĉambristo foriris, ”kiaj kuriozaj kostumoj kaj vizaĝoj. Tiu ĉi sinjorino estas vestita kiel la mortinta Halaôková, Dio donu al ŝi ĉielon. ŝi ankaŭ portis sin sur altaj kalkanumoj, havis pufajn jupojn, talion kvazaŭ tratranĉitan per vipo kaj sur la kapo kufon. ŝia edzo estis en Dobruôka konsilanto kaj kiam ni de tempo al tempo venis tien al preĝejfesto, ni vidis ŝin en la preĝejo. Niaj knaboj nomis ŝin ’papa-va pupo’, ĉar ŝi aspektis en tiuj jupoj kaj kun la pudrita kapo, kvazaŭ kiam oni suprenfaldas la kalikfoliojn de papavo. Oni rakontis, ke tio estas franca modo.”
+Dum la princino parolis kun la ĉambristo, avinjo ĉir-kaŭrigardis la portretojn, pendantajn sur la fronta muro de la kabineto. ”Mia bona Dio!” ŝi diris, kiam la ĉambristo foriris, ”kiaj kuriozaj kostumoj kaj vizaĝoj. Tiu ĉi sinjorino estas vestita kiel la mortinta Halaŝková, Dio donu al ŝi ĉielon. ŝi ankaŭ portis sin sur altaj kalkanumoj, havis pufajn jupojn, talion kvazaŭ tratranĉitan per vipo kaj sur la kapo kufon. ŝia edzo estis en Dobruŝka konsilanto kaj kiam ni de tempo al tempo venis tien al preĝejfesto, ni vidis ŝin en la preĝejo. Niaj knaboj nomis ŝin ’papa-va pupo’, ĉar ŝi aspektis en tiuj jupoj kaj kun la pudrita kapo, kvazaŭ kiam oni suprenfaldas la kalikfoliojn de papavo. Oni rakontis, ke tio estas franca modo.”
 
 ”Tiu sinjorino estas mia avino,” diris la princino.
 
@@ -1557,13 +1551,13 @@ La princino montris sur la kontraŭan muron, kie pendis portreto, busto en natur
 Al la princino plaĉis la simpla sincereco de avinjo kaj la trafaj esprimdiroj, kaj ŝi petis ŝin, ke ŝi rakontu, kiamaniere kaj kie la imperiestro donacis al ŝi tiun moneron. Avinjo ne lasis sin peti kaj rakontis al la princino tion, kion ni jam aŭdis en la muelejo. La sinjorino kore ridis pri tio.
 
 
-Kiam avinjo daŭrigis la rigardadon de la ĉambro, jen ŝi vidis portreton de reĝo Frederiko. ”A˛, jen la prusa reĝo,” ŝi vokis. ”Tiun potentaton mi bone konis. Mia mortinta edzo, Jiĝi, servis en la prusa armeo kaj mi pasigis en Silezio dek kvin jarojn. Pli ol unufoje li elvokigis Jiĝikon el la vico kaj rekompencis lin. Li amis grandajn virojn kaj mia Jiĝi estis la plej alta viro en la tuta regimento kaj kreskfigura kiel virgulino. Mi ne atendis, ke mi rigardos en lian tombon. Tia homo, kiel roko, kaj jam longe li estas en la eternejo — kaj mi ankoraŭ estas ĉi tie!” ĝemis la maljunulino kaj larmo ruliĝis sur la sulkoplena vango.
+Kiam avinjo daŭrigis la rigardadon de la ĉambro, jen ŝi vidis portreton de reĝo Frederiko. ”Aĥ, jen la prusa reĝo,” ŝi vokis. ”Tiun potentaton mi bone konis. Mia mortinta edzo, Jiĝi, servis en la prusa armeo kaj mi pasigis en Silezio dek kvin jarojn. Pli ol unufoje li elvokigis Jiĝikon el la vico kaj rekompencis lin. Li amis grandajn virojn kaj mia Jiĝi estis la plej alta viro en la tuta regimento kaj kreskfigura kiel virgulino. Mi ne atendis, ke mi rigardos en lian tombon. Tia homo, kiel roko, kaj jam longe li estas en la eternejo — kaj mi ankoraŭ estas ĉi tie!” ĝemis la maljunulino kaj larmo ruliĝis sur la sulkoplena vango.
 
 ”ĉu via edzo falis en batalo?” demandis la princino.
 
 ”Rekte ne, sed li mortis de pafovundo. Kiam eksplo-dis tiu ribelo en Polujo kaj la prusa reĝo kune kun la rusa armeo invadis tien, partoprenis ankaŭ nia regimento. Mi kuniris eĉ kun la infanoj, mi havis du kaj la tria naskiĝis al ni en la tendaro. Tio estas Johanka, kiu estas nun en Vieno, kaj kredeble pro tio ŝi estas tiel kuraĝa, ke ŝi devis de la naskiĝo ĉion kutimi kiel soldato. Estis malfeliĉa milito. Tuj el la unua interpuŝiĝo oni alportis al mi Jiĝikon sur portiloj. Kanonkuglo forŝiris lian kruron, kiun oni devis al li fortranĉi. Mi flegis lin, kiom la fortoj sufiĉis. Kiam li iom resaniĝis, oni sendis lin reen en Neisse.
 
-Mi havis ĝojon kaj esperis, ke li resaniĝos, ke oni lin kiel kriplulon ne retenos kaj ke ni povos reveni en ĉe˛ujon.
+Mi havis ĝojon kaj esperis, ke li resaniĝos, ke oni lin kiel kriplulon ne retenos kaj ke ni povos reveni en ĉeĥujon.
 
 
 Sed la espero trompis min. Subite li komencis konsumiĝi kaj estis nek konsilo nek helpo — li devis morti. Kie nur estis groŝo, mi donis ĝin por medikamentoj, kaj tamen neniel helpis. Tiam mi pensis, ke mi seniĝos de la prudento, ke mia koro krevos pro malĝojo. Sed la homo multon eltenas, moŝta sinjorino.
@@ -1573,25 +1567,25 @@ Restis al mi tri georfoj, da mono eĉ ne helero, nur kelkaj vestoj. En la sama r
 Ankaŭ malhelpis al mi la germana lingvo. is kiam ni
 
 
-estis en Kladsko, estis al mi pli bone, tiam mi estis kvazaŭ hejme — tie oni parolis pli multe ĉeę ol germane; sed en Neisse jam superis la lingvo germana kaj mi neniel povis lerni la germanan lingvon.
+estis en Kladsko, estis al mi pli bone, tiam mi estis kvazaŭ hejme — tie oni parolis pli multe ĉeĥ ol germane; sed en Neisse jam superis la lingvo germana kaj mi neniel povis lerni la germanan lingvon.
 
 Apenaŭ mi iom helpis al mi, venis inundo. i estas malbona elemento, tiu akvo, kiam ĝi furioziĝas, kaj oni antaŭ ĝi eĉ sur ĉevalo ne povas forkuri. i venis tiel rapidege, ke la homoj apenaŭ savis la vivon. Mi kolektis rapide, kio estis plej valora, metis la ligvalizon sur la dorson, la plej junan infanon en ĉirkaŭprenon, la du pli aĝajn mi prenis je la manoj kaj tiamaniere mi kun ili estis forkuranta, vadante ĝis la maleoloj tra la akvo. Lehotskë venis por helpi nin kaj kondukis en la supran urbon, kie nin bonaj homoj akceptis sub tegmenton.
 
 Diskoniĝis tuj en la urbo, ke mi estis senigita de preskaŭ ĉio kaj bonaj homoj tuj rapidis min helpi, ankaŭ la generalo mem min alvokigis kaj diris al mi, ke mi ricevos jare kelkajn talerojn kaj konstantan okupiĝon pro reĝa favoro; ke la knabo vizitos militinstituton, kaj ke mi povas doni la knabinojn en reĝan instituton por virinoj.
 
-Tio min tute ne ĝojigis kaj mi petis, ke ili donu al mi prefere kelkaj florenoj kontante, se ili volas al mi montri sian favoron, kaj ke mi iros hejmen en ĉe˛ujon. La infanoj restos ĉe mi, mi diris, mi ilin edukos laŭ mia reli-gio kaj en mia lingvo. Sed tion ili ne volis promesi al mi kaj diris, ke se mi ne restos tie, mi ricevos nenion. ’Se
+Tio min tute ne ĝojigis kaj mi petis, ke ili donu al mi prefere kelkaj florenoj kontante, se ili volas al mi montri sian favoron, kaj ke mi iros hejmen en ĉeĥujon. La infanoj restos ĉe mi, mi diris, mi ilin edukos laŭ mia reli-gio kaj en mia lingvo. Sed tion ili ne volis promesi al mi kaj diris, ke se mi ne restos tie, mi ricevos nenion. ’Se
 
 
 nenion, do nenion, Dio ja ne lasos min morti pro malsato,’ mi pensis kaj danke rifuzis ĉion proponitan de la reĝo.”
 
 ”Sed mi pensas, ke viaj infanoj estus trovintaj tie bonan prizorgon,” kontraŭdiris la princino.
 
-”Povas esti, moŝta sinjorino, ke ili fariĝus por mi frem-duloj. Kiu estus instruinta ilin tie ami sian patrujon kaj sian gepatran lingvon? Neniu. Ili estus lernintaj fremdan lingvon, fremdajn morojn kaj fine ili tute forgesus pri sia sango. Kiel mi povus preni la respondecon pri tio antaŭ Dio? Ne, ne, kiu devenas el ĉeą sango, li restu ĉe la ĉeą lingvo. — Mi petis pri permeso foriri, kolektis tiujn kelkajn vestojn, kiuj restis al mi, prenis la infanojn kaj adiaŭis la urbon, kie mi pasigis tiom da maldolĉaj kaj ankaŭ feliĉaj tagoj. La mastrinoj donis al la infanoj plenajn antaŭtukojn da bakaĵo kaj al mi ili donis kelkaj taleroj por la vojiro. Dio repagu al tiuj bonaj homoj je la infanoj tion, kion bonan ili al mi faris. La komplezema Lehotskë akompanis min mejlon da vojo kaj portis Jo-hankan. Mia foriro malĝojigis lin, ĉe ni estis lia Praha. Ni ambaŭ ploris ĉe la adiaŭo. is kiam li estis en Neisse, li iris preĝi sur la tombon de Jiĝík ’Patro nia’, ili amis unu la alian kiel samgepatraj fratoj. En la franca milito li pereis, Dio donu al li trankvilan ripozon.”
+”Povas esti, moŝta sinjorino, ke ili fariĝus por mi frem-duloj. Kiu estus instruinta ilin tie ami sian patrujon kaj sian gepatran lingvon? Neniu. Ili estus lernintaj fremdan lingvon, fremdajn morojn kaj fine ili tute forgesus pri sia sango. Kiel mi povus preni la respondecon pri tio antaŭ Dio? Ne, ne, kiu devenas el ĉeĥ sango, li restu ĉe la ĉeĥ lingvo. — Mi petis pri permeso foriri, kolektis tiujn kelkajn vestojn, kiuj restis al mi, prenis la infanojn kaj adiaŭis la urbon, kie mi pasigis tiom da maldolĉaj kaj ankaŭ feliĉaj tagoj. La mastrinoj donis al la infanoj plenajn antaŭtukojn da bakaĵo kaj al mi ili donis kelkaj taleroj por la vojiro. Dio repagu al tiuj bonaj homoj je la infanoj tion, kion bonan ili al mi faris. La komplezema Lehotskë akompanis min mejlon da vojo kaj portis Jo-hankan. Mia foriro malĝojigis lin, ĉe ni estis lia Praha. Ni ambaŭ ploris ĉe la adiaŭo. is kiam li estis en Neisse, li iris preĝi sur la tombon de Jiĝík ’Patro nia’, ili amis unu la alian kiel samgepatraj fratoj. En la franca milito li pereis, Dio donu al li trankvilan ripozon.”
 
-”Kaj kiamaniere vi revenis kun la infanoj en ĉe˛ujon?” demandis plue la princino.
+”Kaj kiamaniere vi revenis kun la infanoj en ĉeĥujon?” demandis plue la princino.
 
 
-”Mi multe suferis, moŝta sinjorino, dumvoje. Mi ne konis la vojojn, kaj tial ni perdis multe da tempo pro erarvagado. La piedojn ni havis plenaj de sangaj kaloj, la infanoj kaj mi ankaŭ, kaj multfoje ni ploris pro malsato, laciĝo kaj doloro, kiam ni longe ne povis veni en iun vilaĝon. Feliĉe mi almigris kun ili en la montojn de Kladsko, kaj tie mi jam estis kvazaŭ hejme. Mi devenas el Oleônice, de la silezia limo, sed la moŝta sinjorino sen tio ne scias, kie estas Oleônice. Sed kiam mi estis proksimiĝanta al la hejmo, tiam falis al mi peza ŝtono sur la koron. Mi pensis, ĉu mi renkontos ankoraŭ la gepatrojn vivaj, kaj kiel ili min akceptos. Ili donis al mi belan doton, kaj mi estis revenanta preskaŭ kun nudaj manoj kaj al-kondukanta tri georfojn. Kion ili diros al mi? Tio sonis al mi en la oreloj dum la tuta vojiro. Mi ankaŭ timis, ke okazis malĝoja ŝanĝo en la daŭro de la du jaroj, dum kiuj mi ne aŭdis pri ili.”
+”Mi multe suferis, moŝta sinjorino, dumvoje. Mi ne konis la vojojn, kaj tial ni perdis multe da tempo pro erarvagado. La piedojn ni havis plenaj de sangaj kaloj, la infanoj kaj mi ankaŭ, kaj multfoje ni ploris pro malsato, laciĝo kaj doloro, kiam ni longe ne povis veni en iun vilaĝon. Feliĉe mi almigris kun ili en la montojn de Kladsko, kaj tie mi jam estis kvazaŭ hejme. Mi devenas el Oleŝnice, de la silezia limo, sed la moŝta sinjorino sen tio ne scias, kie estas Oleŝnice. Sed kiam mi estis proksimiĝanta al la hejmo, tiam falis al mi peza ŝtono sur la koron. Mi pensis, ĉu mi renkontos ankoraŭ la gepatrojn vivaj, kaj kiel ili min akceptos. Ili donis al mi belan doton, kaj mi estis revenanta preskaŭ kun nudaj manoj kaj al-kondukanta tri georfojn. Kion ili diros al mi? Tio sonis al mi en la oreloj dum la tuta vojiro. Mi ankaŭ timis, ke okazis malĝoja ŝanĝo en la daŭro de la du jaroj, dum kiuj mi ne aŭdis pri ili.”
 
 ”Kaj ĉu vi neniam skribis al ili, almenaŭ via edzo, se ne vi?” miris la princino.
 
@@ -1610,7 +1604,7 @@ Vesperiĝis, kiam mi venis kun la infanoj en la vilaĝon, estis somero kaj mi sc
 
 ĝardeno estis dense kovrita de herbo, nur iom da cepoj estis tie. El budo elrampis maljuna hundo duone blinda.
 
-’Chlupáâek, ĉu vi konas min?’ mi vokis al ĝi, kaj ĝi komencis sin froti ĉirkaŭ miaj piedoj. Mi pensis, ke la koro krevos al mi pro malĝojego, kiam min tiu muta estaĵo rekonis kaj bonvenigis. La kompatindaj infanoj rigardis min; kial mi ploras, mi nome ne diris al ili, ke mi iras al ilia avino, mi pensis, ke, se ili tamen koleros je mi, ke la infanoj tion ne sciu. Kaôpar, la plej aĝa, diris: ’Kial vi ploras, patrino, ĉu ni ne ricevos ĉi tie noktejon? Sidiĝu
+’Chlupáâek, ĉu vi konas min?’ mi vokis al ĝi, kaj ĝi komencis sin froti ĉirkaŭ miaj piedoj. Mi pensis, ke la koro krevos al mi pro malĝojego, kiam min tiu muta estaĵo rekonis kaj bonvenigis. La kompatindaj infanoj rigardis min; kial mi ploras, mi nome ne diris al ili, ke mi iras al ilia avino, mi pensis, ke, se ili tamen koleros je mi, ke la infanoj tion ne sciu. Kaŝpar, la plej aĝa, diris: ’Kial vi ploras, patrino, ĉu ni ne ricevos ĉi tie noktejon? Sidiĝu
 
 
 kaj ripozu, ni atendos, kaj mi portos la ligvalizon. Ni ne malsatas.’ Johanka kaj Terezka konfirmis, ke ili ne malsatas, kvankam ni iris kelkajn horojn tra arbaro kaj trovis neniujn domojn. ’Ne infanoj,’ mi diras, ’jen en tiu domo naskiĝis via patro, kaj jen apude naskiĝis via patrino, kaj ĉi tie loĝas viaj geavoj. Ni preĝdanku Dion, ke li feliĉe kondukis nin ĝis ĉi tien, kaj ni petu lin, ke ni trovu ĉi tie patran akcepton.’ Ni preĝis ’Patro Nia’, poste mi iris al la pordo de la domo. La patro kaj la patrino ĉesis mastrumi kaj vivis kondiĉ-pensie, la bienon posedis la frato, tio estis al mi konata. Sur la pordo estis ankoraŭ surgluita la bildo, kiun Jiĝi estis portinta al la patrino el Vambeĝice, Mario Virgulino kaj la dek kvar helpantoj.
@@ -1656,7 +1650,7 @@ Sed monon li ne akceptis, ho ne. — ’Ni ja estas najbaroj,’
 
 li diris, ’se ni ne helpos unu la alian, kiu nin helpos. Kiam la bona Dio benos viajn rikoltojn, repagu al mi per greno, kaj ni estos kvititaj.’ Kaj tiel estis. — Por tio patro havis miloblan ’Dio repagu vin’; patrino, se unu tagon venis neniu almozpetisto, irus lin serĉi sur la disvojon, tio estis ŝia plezuro. Kial ili ankaŭ ne helpu al la homoj, ni satmanĝis, havis vestojn, kial ni ne estus donacintaj al aliaj el la superfluo? Tio ne estas ankoraŭ tiel granda merito, estas nur kristana devo, sed se oni forprenas de sia buŝo por doni, jen estas bela virto. Sed eĉ kun ni fariĝis tiel malbone, ke ni manĝis unu fojon tage, por ke ankaŭ aliaj homoj havu ion por manĝi. Nu, eĉ tion ni travivis, kaj refoje lumis la suno. En la lando estis paco, estis ĉiam pli kaj pli bone.
 
-Kiam Kaôpar finis la lernejon, li volis lerni la teksarton kaj mi ne malhelpis lin. La metiisto estas sia sinjoro. El-lerninte ĝin li devis en la mondon. Jiĝi ĉiam diris, ke metiisto, kiu nur post bakforno sidas, valoras neniom. Post kelkaj jaroj li revenis, establis sin en Dobruôka, kaj li
+Kiam Kaŝpar finis la lernejon, li volis lerni la teksarton kaj mi ne malhelpis lin. La metiisto estas sia sinjoro. El-lerninte ĝin li devis en la mondon. Jiĝi ĉiam diris, ke metiisto, kiu nur post bakforno sidas, valoras neniom. Post kelkaj jaroj li revenis, establis sin en Dobruŝka, kaj li
 
 
 bone statas. La knabinojn mi kutimigis al ĉia hejmlaboro por povi ilin okupi en bona servo; sed jen mia kuzino el Vieno alveturis en la vilaĝon, Terezka plaĉis al ŝi, kaj la kuzino deziris kunpreni ŝin kaj zorgi pri ŝi. Estis malfacile por mi, sed mi pensis, ke mi nebone farus, malhel-pante ŝin en la feliĉo, se ŝi intencas iri en la mondon. Kaj Dorotka estas bona virino, ili havas solidan mastrumejon en Vieno kaj neniujn infanojn! ŝi zorgis pri Terezka kiel patrino, kaj belan doton ŝi donis al ŝi, kiam ŝi edziniĝis. Nur tio min iom ĉagrenis, ke tiu knabino elektis germanon, sed nun mi ne pensas plu pri tio, Jan estas tre bona kaj inteligenta homo, nun ni jam bone komprenas unu la alian. Nu, kaj la genepoj, ili estas miaj. —
@@ -1706,7 +1700,7 @@ La grafidino volis verŝi al ŝi kafon aŭ ĉokoladon, sed avinjo dankis, dirant
 
 ”Kaj kion vi matenmanĝas?” demandis la princino.
 
-”De post la infaneco mi kutimas matenmanĝi supon, plej ofte kiselon*, tion ni ŝatas en la montoj. Kiselon kaj terpomojn por matenmanĝo, por tagmanĝo refoje terpomojn kaj kiselon, kaj por vespermanĝo la samon; en dimanĉo pecon da avenpano. Tio estas nutraĵo de malriĉa popolo en la montoj Krkonoôe dum la tuta jaro kaj oni dankas Dion, se oni ne sentas mankon de tio, sed ofte okazas, ke oni havas eĉ ne branon por manĝi. En la pli ebenaj regionoj ĉiu havas jam iom da pizoj, da pli blanka faruno, da brasiko kaj aliajn aĵojn, ankaŭ pecon da viando de tempo al tempo; tiuj vivas jam abunde. Sed
+”De post la infaneco mi kutimas matenmanĝi supon, plej ofte kiselon*, tion ni ŝatas en la montoj. Kiselon kaj terpomojn por matenmanĝo, por tagmanĝo refoje terpomojn kaj kiselon, kaj por vespermanĝo la samon; en dimanĉo pecon da avenpano. Tio estas nutraĵo de malriĉa popolo en la montoj Krkonoŝe dum la tuta jaro kaj oni dankas Dion, se oni ne sentas mankon de tio, sed ofte okazas, ke oni havas eĉ ne branon por manĝi. En la pli ebenaj regionoj ĉiu havas jam iom da pizoj, da pli blanka faruno, da brasiko kaj aliajn aĵojn, ankaŭ pecon da viando de tempo al tempo; tiuj vivas jam abunde. Sed
 
 * laüvorte ”acidaĵo”; acida supo farita el pana fermentaĵo kaj fungoj, ofte ankaŭ el kazeiĝinta lakto
 
@@ -1920,12 +1914,12 @@ respondis la grafidino.
 
 ”Jes, sed en tiu urbo, el kiu mi devenas — en Florenco — ili ne estas. Sed tie oni plektas el rizpajlo la belajn ĉapelojn, kiujn vi havas. Tie kreskas sur kampoj rizo kaj maizo, sur deklivoj dolĉfruktaj kaŝtanarboj kaj olivujoj, tie estas cipresaj kaj laŭraj arbaroj, belaj floroj, sennuba, lazura firmamento.”
 
-”A˛, mi scias jam!” interrompis ŝian parolon Barunka;
+”Aĥ, mi scias jam!” interrompis ŝian parolon Barunka;
 
 ”estas tiu urbo, kiun vi havas pentrita en via kabineto, ĉu
 
 
-ne fraŭlino? En la mezo estas larĝa rivero kaj super la rivero terase leviĝas la urbo. A˛, avinjo, tie estas belaj domoj kaj preĝejoj! Sur la alia bordo estas nur ĝardenoj kaj domoj. ĉe unu domo ludas knabino kaj apud ŝi sidas maljuna sinjorino — tio estas fraŭlino Hortensie kun sia edukantino. ĉu ne, fraŭlino, vi rakontis tion al ni, kiam ni estis en la kastelo?”
+ne fraŭlino? En la mezo estas larĝa rivero kaj super la rivero terase leviĝas la urbo. Aĥ, avinjo, tie estas belaj domoj kaj preĝejoj! Sur la alia bordo estas nur ĝardenoj kaj domoj. ĉe unu domo ludas knabino kaj apud ŝi sidas maljuna sinjorino — tio estas fraŭlino Hortensie kun sia edukantino. ĉu ne, fraŭlino, vi rakontis tion al ni, kiam ni estis en la kastelo?”
 
 La fraŭlino ne tuj respondis. ŝi estis enpensiĝinta; ŝiaj manoj kuŝis senmove sur la genuoj. Nur post kelka tempo ŝi ĝemeksopiris el profundo: ”O bella patria! O cara amica!” kaj ŝiaj belaj okuloj malseketiĝis.
 
@@ -1972,24 +1966,24 @@ Sur la disvojo nun la grafidino sursaltis mem sian blankan ĉevalon, lasis suben
 
 unufoje per vipo signon al la infanoj kaj kiam la ĉevalo aŭdis laŭtan ordonon: ”Avanti!” ĝi suprenflugis kun ŝi tra la aleo kiel hirundo. Kaj avinjo kun la infanoj mal-grandpaŝe iris al Staré bêlidlo.
 
-La sekvantan tagon estis belega vetero, la firmamento kvazaŭ elbalaita. Antaŭ la domo staras kaleŝo, en la kaleŝo staras Jan kaj Vilém en blankaj pantalonoj, ruĝaj kamizoloj, florkronojn sur la manoj. Sinjoro Proôek ĉir-kaŭiras la belajn ĉevalojn, manfrapetas iliajn brilajn fe-murojn, fingrokombas la abundan kolhararon kaj rigardas per spertula okulo iliajn korpojn kaj jungilojn. De tempo al tempo li iras al la domo, vokante en la fenestrojn: ”ĉu vi ankoraŭ ne estas pretaj? Rapidigu vin tamen!”
+La sekvantan tagon estis belega vetero, la firmamento kvazaŭ elbalaita. Antaŭ la domo staras kaleŝo, en la kaleŝo staras Jan kaj Vilém en blankaj pantalonoj, ruĝaj kamizoloj, florkronojn sur la manoj. Sinjoro Proŝek ĉir-kaŭiras la belajn ĉevalojn, manfrapetas iliajn brilajn fe-murojn, fingrokombas la abundan kolhararon kaj rigardas per spertula okulo iliajn korpojn kaj jungilojn. De tempo al tempo li iras al la domo, vokante en la fenestrojn: ”ĉu vi ankoraŭ ne estas pretaj? Rapidigu vin tamen!”
 
 ”Tuj, paĉjo, tuj!” resonas la voĉoj el interne. Tiu ”tuj”
 
-daŭras ankoraŭ sufiĉe longan tempon, sed fine elkuras el la domo la knabinoj, inter kiuj ankaŭ Manâinka, post ili sinjorino Proôková, avinjo, Bêtka kaj Vorôa.
+daŭras ankoraŭ sufiĉe longan tempon, sed fine elkuras el la domo la knabinoj, inter kiuj ankaŭ Manâinka, post ili sinjorino Proŝková, avinjo, Bêtka kaj Vorŝa.
 
 ”Zorgu pri ĉio, dediĉu atenton al la kortbirdaro!” ordonas avinjo.
 
 Sultán volas karese premiĝi al Adélka, flaras al la florkronoj, kiujn ŝi portas en la mano, sed ŝi suprenlevas ambaŭ manojn kaj avinjo ĝin forpelas, dirante: ”ĉu vi ne vidas, malsaĝa, ke Adélka estas mirtokrona knabino!”
 
-”Kiel anĝeloj ili estas,” diras Bêtka al Vorôa, kiam la knabinoj sidiĝas en la veturilon.
+”Kiel anĝeloj ili estas,” diras Bêtka al Vorŝa, kiam la knabinoj sidiĝas en la veturilon.
 
 
-Sinjoro Proôek sidiĝas sur la kondukbenkon apud la koĉero Václav, prenas la kondukŝnurojn en la manojn, ŝmacas per la lango, la ĉevaloj fiere suprenĵetas la kapojn kaj la veturilo, kvazaŭ forportata de vento, forveturis al la muelejo. La hundoj kuris post ĝi, sed kiam la sinjoro minacis al ili, ili revenis, ĉagrene kuŝiĝis sur la peronon sunloken kaj fine ronkbrue ekdormis.
+Sinjoro Proŝek sidiĝas sur la kondukbenkon apud la koĉero Václav, prenas la kondukŝnurojn en la manojn, ŝmacas per la lango, la ĉevaloj fiere suprenĵetas la kapojn kaj la veturilo, kvazaŭ forportata de vento, forveturis al la muelejo. La hundoj kuris post ĝi, sed kiam la sinjoro minacis al ili, ili revenis, ĉagrene kuŝiĝis sur la peronon sunloken kaj fine ronkbrue ekdormis.
 
 ”Kia belo en la urbo!” Sur la domoj arbobranĉoj, la tuta parterarkaĵo ĉirkaŭ la placo similas arbaron. Sur la ŝoseo kaj sur ĉiuj vojoj estas sternita verda kano. Je kvar flankoj de la placo altaroj, unu pli bela ol la alia. Meze, kie estas la statuo de sankta Johano Nepomuko estas sub verdaj tilioj preparita haŭbizo, ĉirkaŭ kiu staras aro da junuloj.
 
-”El tio oni pafos!” montras sinjoro Proôek al la infanoj.
+”El tio oni pafos!” montras sinjoro Proŝek al la infanoj.
 
 ”Sed mi timos!” diris zorgvoĉe Adélka.
 
@@ -2006,11 +2000,11 @@ la mano, Adélkan je la alia, starigis ilin apud si, dirante:
 
 ”Kiel ĝemeloj,” esprimis sian opinion avinjo. La knabinoj okulumis unu al la alia, kaj poste refoje honteme mallevis la kapojn.
 
-Sinjoro Stranickë prenis sinjoron Proôek sub la brako kaj returnante sin al la domo, invitis la ceterajn lin sekvi:
+Sinjoro Stranickë prenis sinjoron Proŝek sub la brako kaj returnante sin al la domo, invitis la ceterajn lin sekvi:
 
 ”Antaŭ ol komenciĝos la procesio, ni rakontos al ni ion ĉe glaso da vino,” li diris gaje.
 
-Sinjorino Proôková iris, sed avinjo restis kun la infanoj ekstere, dirante al la sinjorinoj: ”Vi havas ĉiam sufiĉe da tempo, irante kun la moŝtsinjoroj, sed mi poste ne plu penetrus tra la homoj en la preĝejon. Mi restos ĉi tie ĉe la infanoj.” ŝi daŭre staris kun ili sur la perono.
+Sinjorino Proŝková iris, sed avinjo restis kun la infanoj ekstere, dirante al la sinjorinoj: ”Vi havas ĉiam sufiĉe da tempo, irante kun la moŝtsinjoroj, sed mi poste ne plu penetrus tra la homoj en la preĝejon. Mi restos ĉi tie ĉe la infanoj.” ŝi daŭre staris kun ili sur la perono.
 
 Post nelonge aperis ĉe la stratangulo du knaboj en ruĝaj kamizoloj, post ili refoje du kaj du, kaj Jan kriis: ”Ili venas jam!”
 
@@ -2027,12 +2021,12 @@ malgrandaj paciencon!” avinjo alparolis la maljunan instruiston.
 
 Avinjo restis en la preĝejo ĉe la pordo inter maljunaj najbarinoj, la infanoj stariĝis vice ĉirkaŭ la altaro. Oni komencis sonorigi la trian fojon, la popolo amasiris en la preĝejon, la sakristiulo alportis al la kandelportantaj knaboj bruligitajn tripiedajn kandelojn, la malgranda sonorilo eksonis, la pastroj alpaŝis al al altaro — la meso komenciĝis. La knabinoj interfingrigis la manojn kaj longe fikse rigardis la altaron; tamen sufiĉe satrigardin-te, ili turnis la kapojn maldekstren, dekstren, kaj jen iliaj rigardoj renkontiĝis kun la aminda vizaĝo de la grafidino, kiu sidis supre en la oratorio. Ili devis rideti al ŝi, ne estis alie eble. Sed malantaŭ la grafidino sidis la patrino, kaj la patro staris tie kaj tiu severe signis al la knabinoj, ke ili returniĝu al la altaro. Adélka ne komprenis tion, ŝi ridetis ankaŭ al paĉjo, ĝis ŝin Barunka tiretis je la vesto kaj flustris: ”Rigardu la altaron!”
 
-La suprenlevado estis finita. La pastro prenis per la manoj la sanktan hostion, la popolo komencis ˛ore:
+La suprenlevado estis finita. La pastro prenis per la manoj la sanktan hostion, la popolo komencis ĥore:
 
 ”ŝafido dia Kristo estu indulga!” kaj la sonoriloj glorsone sonoris al tio.
 
 
-Antaŭe iris la infanoj, la kandelportantoj kun brulantaj tripiedaj kandeloj, florkronitaj knabinoj, sternante la florojn sur la vojo. Post ili la pastraro, la urbestraro, la honorinduloj de la tuta ĉirkaŭaĵo kaj poste la urbanoj kaj la simpla popolo; inter tiuj iris avinjo. Standardoj de diversaj gildoj brususuris super la kapoj de la homoj, la parfumo de incenso miksiĝis kun la freŝa odoro de verd-branĉaĵo kaj de disĵetitaj floroj, la sono de la sonoriloj e˛is en la aero. Tiuj, kiuj ne povis partopreni la procesion, stariĝis sur la peronoj kaj ĉe la fenestroj, por almenaŭ ĝin vidi.
+Antaŭe iris la infanoj, la kandelportantoj kun brulantaj tripiedaj kandeloj, florkronitaj knabinoj, sternante la florojn sur la vojo. Post ili la pastraro, la urbestraro, la honorinduloj de la tuta ĉirkaŭaĵo kaj poste la urbanoj kaj la simpla popolo; inter tiuj iris avinjo. Standardoj de diversaj gildoj brususuris super la kapoj de la homoj, la parfumo de incenso miksiĝis kun la freŝa odoro de verd-branĉaĵo kaj de disĵetitaj floroj, la sono de la sonoriloj eĥis en la aero. Tiuj, kiuj ne povis partopreni la procesion, stariĝis sur la peronoj kaj ĉe la fenestroj, por almenaŭ ĝin vidi.
 
 Kia plezuro por la okuloj, tiu abundkolora procesio.
 
@@ -2096,9 +2090,9 @@ senkulpigis sin Vilém.
 
 ”Nenion; tio estas kutimo nur de sinjoroj. Sed foje mi ricevis bondeziron de unu preceptoro, kiu estis en la kastelo ĉe la administranto. Mi ĝin havas ĉie tie en la preĝolibro,” — kaj ŝi elprenis el la preĝolibro falditan paperfolion, sur kiu estis en versoj skribita la bondeziro, ĉir-kaŭpentrita de krono el rozoj kaj miozotoj pinglopike reliefigita. ”Mi kaŝis tion pro tiu krono; tiun bondeziron mi sen tio ne komprenas.”
 
-”ĉu ĝi ne estas ĉeą?” demandas avinjo.
+”ĉu ĝi ne estas ĉeĥ?” demandas avinjo.
 
-”i estas ĉeą, sed terure saĝuma; aŭskultu, kiel ĝi komenciĝas: ’Aŭskultu min, kara ĉarmulino, de Ladá*
+”i estas ĉeĥ, sed terure saĝuma; aŭskultu, kiel ĝi komenciĝas: ’Aŭskultu min, kara ĉarmulino, de Ladá*
 
 adoptitino!” — Mi petas vin, tion mi eĉ plej malmulte ne komprenas, kaj tiaspecajn diraĵojn vi havas ĝis fino. Mi ne estas adoptitino, mi havas ja dank’al Dion patrinon; tiu homo havis de tiuj libroj la prudenton tute konfuzita.”
 
@@ -2118,7 +2112,7 @@ Tiasence ĉiam Zuzanka parolis. Foje ŝi kondukis min ankaŭ en lian ĉambron; d
 
 parolas, tiel ke mi poste bedaŭras lin. Sed iam estas bezonate lin riproĉi, kiam ne estas plu tolereble; imagu Madlenka, li havis en tiu sia ĉambro tiom da polvo kiom sur vilaĝplaco, kaj ĉie tiom da araneaĵoj kiom en malnova sonorilturo, kaj ĉu vi opinias, ke li permesis al mi veni tien kun brosbalailo? Ne. Tiam mi pensis: mi ja super-ruzos vin; lin tio ne koncernas, sed mian reputacion; mi devus honti, se iu venus al li kaj vidus tiun malordon. Mi petis konatan sinjoron, kun kiu li plej ofte kunvenas, ke li retenu lin, kaj dume mi ĉion ĉie lavpurigis, senpolvigis, tiel ke ĉio estis kvazaŭ nova. Kaj vi ne kredus, Madlenka, kia homo li estas! Li eĉ ne rekonis, ke oni lavis tie, nur la trian tagon. Tiam ŝajnis al li, ke estas en la ĉambro pli lume — kiel do ne. Tiel oni devas scii trakti tiajn strangulojn.’
 
-ĉiufoje, kiam mi al ŝi, aŭ ŝi al mi venis, ŝi havis kaŭzon plendi pri la ’maljunulo’, sed por la tuta mondo ŝi ne disiĝus de li. Foje li ankaŭ timigis ŝin. Li eliris por promeni, kaj jen li renkontis tiun sian konaton, kiu intencis vojaĝi al la montaro Krkonoôe. La konata sinjoro proponis al la nia, ke li akompanu lin, ke ili baldaŭ revenos, kaj la nia veturis kun li tiel, kiel li estis. — Zuzanka atendas, atendas, la sinjoro ne revenas; venis la nokto, li ankoraŭ ne estas ĉi tie. ŝi alkuris al ni tute timigita, ploris kaj la tutan nokton ni ne povis ŝin trankviligi. Nur matene ŝi eksciis, ke li forveturis; tiam ŝi lamentis kaj insultis lin
+ĉiufoje, kiam mi al ŝi, aŭ ŝi al mi venis, ŝi havis kaŭzon plendi pri la ’maljunulo’, sed por la tuta mondo ŝi ne disiĝus de li. Foje li ankaŭ timigis ŝin. Li eliris por promeni, kaj jen li renkontis tiun sian konaton, kiu intencis vojaĝi al la montaro Krkonoŝe. La konata sinjoro proponis al la nia, ke li akompanu lin, ke ili baldaŭ revenos, kaj la nia veturis kun li tiel, kiel li estis. — Zuzanka atendas, atendas, la sinjoro ne revenas; venis la nokto, li ankoraŭ ne estas ĉi tie. ŝi alkuris al ni tute timigita, ploris kaj la tutan nokton ni ne povis ŝin trankviligi. Nur matene ŝi eksciis, ke li forveturis; tiam ŝi lamentis kaj insultis lin
 
 
 terure. La sesan tagon li revenis, kaj ŝi ĉiun tagon kuiris por li tag- kaj vespermanĝon. — Kiam li estis hejme, ŝi alkuris al ni kaj diris: ’Nu, aŭskultu, la afero estas jena, kiam mi riproĉis lin, li diris al mi: ’Nu, nu, ne kriu, mi iris promeni kaj faris halton sur Snêòká*, pro tio mi ne povis tuj reveni.’
@@ -2133,7 +2127,7 @@ Kiam mi aŭdas bele kanti kaj vin, avinjo, rakonti, tion mi trovas pli agrabla o
 
 ”Kia kanto estas, Kristla?” demandis Manâinka kaj Barunka.
 
-* ”Neĝomonto”, la plej alta monto en Krkonoôe.
+* ”Neĝomonto”, la plej alta monto en Krkonoŝe.
 
 
 ”Nu, atendu, mi ja instruos ĝin al vi, ĝi komenciĝas:
@@ -2146,7 +2140,7 @@ returnis sin Míla en la veturilon.
 
 ”Se vi volas, du fojojn. Ni restis por labori sur la kastelaj kampoj, Barla ankaŭ venis kaj kiam ni estis ripo-zantaj sub deklivo, Anâa Tichánková diris: ’Barla, faru al ni kanton!’ — Barla momenton pripensis, poste ŝi ridetis kaj komencis kanti: ’Kion diras la birdet’ pri la knabina koro? Kie regas ama sent’, mankas la koloro’.
 
-Sed Anâa pro tio preskaŭ koleris, ŝi opiniis, ke tio estas direktita al ŝi; vi scias, ke ŝi amas Tomeôon, ke ŝi estas fianĉino. Tamen Barla, rimarkante tion ĉe ŝi, mo-mentrapide faris duan strofon por ŝin senembarasigi: ’Vi mensogas ja birdet’, vero ĝi ne estas, knabon ankaŭ amas mi, tamen ruĝa restas.’
+Sed Anâa pro tio preskaŭ koleris, ŝi opiniis, ke tio estas direktita al ŝi; vi scias, ke ŝi amas Tomeŝon, ke ŝi estas fianĉino. Tamen Barla, rimarkante tion ĉe ŝi, mo-mentrapide faris duan strofon por ŝin senembarasigi: ’Vi mensogas ja birdet’, vero ĝi ne estas, knabon ankaŭ amas mi, tamen ruĝa restas.’
 
 Tiu kanto tre plaĉis al ni kaj tian belan melodion ŝi prenis. La knabinoj en Òernov aŭskultos, ili ne konas ĝin ankoraŭ,” diris al tio Kristla.
 
@@ -2157,7 +2151,7 @@ Kiam la kaleŝo estis veturanta preter li, liaj okuloj brilis kiel al virkato vi
 
 ”Kredu, ke mi prefere volus vidi la diablon, ol tiun italon,” diris Kristla. ”Li certe atendas, kiam iros kelkaj knabinoj solaj, ke li enflugu inter ilin kiel akcipitro.”
 
-”Nu, foje en Òliâ li ricevis sur la dorson,” komencis Václav; ”li venis tien al balo kaj tuj al la plej belaj knabinoj, kvazaŭ por li oni estus ilin alkondukintaj; kaj tiu knabego ne scias paroli ĉeę, sed ’esky olka mám rád’*, tion li tuj memorfiksis.”
+”Nu, foje en Òliâ li ricevis sur la dorson,” komencis Václav; ”li venis tien al balo kaj tuj al la plej belaj knabinoj, kvazaŭ por li oni estus ilin alkondukintaj; kaj tiu knabego ne scias paroli ĉeĥ, sed ’esky olka mám rád’*, tion li tuj memorfiksis.”
 
 ”Tion li ankaŭ al mi senĉese ripetas, kiam li venas en nian gastejon,” interrompis lian parolon Kristla, ”kaj se mi dekfoje sinsekve dirus al li: ’Mi vin ne amas’, tamen li ne ĉesas kaj alkroĉiĝas kiel febro.”
 
@@ -2167,7 +2161,7 @@ Kiam la kaleŝo estis veturanta preter li, liaj okuloj brilis kiel al virkato vi
 
 La kaleŝo haltis antaŭ la gastejo. ”Do, dankon por la veturigo,” dankis Kristla, donante la manon al Míla, kiu helpis ŝin deiri de la kaleŝo.
 
-* belajn knabinojn mi amas (korekte ĉeę ”hezké holky mám rád”). *R. de trad. *
+* belajn knabinojn mi amas (korekte ĉeĥ ”hezké holky mám rád”). *R. de trad. *
 
 
 ”Ankoraŭ vorton,” retenis ŝin avinjo. ”ĉu vi scias, kiam la homoj el Òernov kaj Âervená Hóra iros al Svatoñovice?”
@@ -2184,12 +2178,12 @@ La ceteraj infanoj diris, ke ili ankaŭ, sed Barunka ilin rifuzis, ili ne eltenu
 
 Kiam ili estis alveturantaj hejmen, Sultán kaj Tyrl alkuris grandsalte al ili renkonte, ne povante pro ĝojo, ke ili refoje havas avinjon hejme, eĉ retrankviliĝi. Avinjo dankis al Dio, ke oni feliĉe alveturis hejmen, ŝi centfoje preferis piediri ol veturi, ĉar en tiu veturilo ŝi pensis konstante, kiam la viglegaj ĉevaloj senhalte galopis, pri kap-rompiĝo.
 
-Bêtka kun Vorôa atendis sur la sojlo. ”Kaj vi, Václav, kie vi havas la kronon?” la parolema Bêtka demandis la koĉeron, kiam avinjo estis enirinta kun la infanoj en la ĉambron.
+Bêtka kun Vorŝa atendis sur la sojlo. ”Kaj vi, Václav, kie vi havas la kronon?” la parolema Bêtka demandis la koĉeron, kiam avinjo estis enirinta kun la infanoj en la ĉambron.
 
 
 ”Ho, knabino, mi jam de longe forgesis, kie mi ĝin lasis,” ridetis ruze Václav, returnante la veturilon sur la ŝoseo.
 
-”Ne parolu kun li,” diris Vorôa tirante ŝin, ”vi scias, ke li ne scias teni sian langon, eĉ ne en la Festo de Dio!”
+”Ne parolu kun li,” diris Vorŝa tirante ŝin, ”vi scias, ke li ne scias teni sian langon, eĉ ne en la Festo de Dio!”
 
 Václav, ridante, vipis la ĉevalojn kaj tuj li malaperis.
 
@@ -2205,7 +2199,7 @@ En la ĉambro de avinjo estas kiel en ĝardeno: kien oni sin turnas, ĉie estas 
 Estas antaŭvespero de la festo de Sankta Johano, morgaŭa festo de la patro, glora tago en la familio. En tiu
 
 
-tago sinjoro Proôek invitis ĉiujn siajn plej karajn amikojn al festeno; tio estis jam kutimo. Tial estis tia bruego en la tuta domo; Vorôa lavis kaj senpolvigis, por ke eĉ ne unu polvero ie restu. Bêtka brogis la kortbirdaron, la dommastrino bakis kukojn kaj avinjo inspektis jen la paston, jen la bakformon, jen la birdojn; ŝi estis ĉie necesa. Barunka petis, ke avinjo voku Janon eksteren, por ke li ne lasu ilin trankvilaj kaj kiam li estis ekstere, Bêt-ka kaj Vorôa plendis, ke li kuras inter iliaj kruroj. Vilém postulis, ke avinjo lin ekzamenu, Adélka kroĉiĝis je ŝiaj jupfaldoj, petegante kukon, kaj sur la korto klukis la kokinoj, signalante, ke ili volas iri en kokejon. ”Pro Dio, mia reĝo, mi ja ne povas ĉiujn samtempe priservi!” plendis la kompatinda avinjo. Jen vokas Vorôa: ”La sinjoro venas hejmen!” — Oni ŝloskaŝas la bakaĵon, la sinjorino forigas ĉion, kio devas resti ankoraŭ sekreta, kaj avinjo admonas la infanojn: ”Ne elbabilu ĉion al paĉjo?” — La patro venas en la korton, la infanoj iras al li renkonte, sed kiam la patro deziras al ili bonan vesperon kaj demandas, kie estas la patrino, ili embarase haltas, ne sciante kion diri, por ne malkaŝi la sekreton. Sed Adélka, favo-ratino de paĉjo, iras tamen al li, kaj kiam li prenas ŝin sur la brakon, ŝi flustras al li: ”Panjo kun avinjo bakas kukojn, morgaŭ estos via nomtago,” — ”Nu, atendu nur,”
+tago sinjoro Proŝek invitis ĉiujn siajn plej karajn amikojn al festeno; tio estis jam kutimo. Tial estis tia bruego en la tuta domo; Vorŝa lavis kaj senpolvigis, por ke eĉ ne unu polvero ie restu. Bêtka brogis la kortbirdaron, la dommastrino bakis kukojn kaj avinjo inspektis jen la paston, jen la bakformon, jen la birdojn; ŝi estis ĉie necesa. Barunka petis, ke avinjo voku Janon eksteren, por ke li ne lasu ilin trankvilaj kaj kiam li estis ekstere, Bêt-ka kaj Vorŝa plendis, ke li kuras inter iliaj kruroj. Vilém postulis, ke avinjo lin ekzamenu, Adélka kroĉiĝis je ŝiaj jupfaldoj, petegante kukon, kaj sur la korto klukis la kokinoj, signalante, ke ili volas iri en kokejon. ”Pro Dio, mia reĝo, mi ja ne povas ĉiujn samtempe priservi!” plendis la kompatinda avinjo. Jen vokas Vorŝa: ”La sinjoro venas hejmen!” — Oni ŝloskaŝas la bakaĵon, la sinjorino forigas ĉion, kio devas resti ankoraŭ sekreta, kaj avinjo admonas la infanojn: ”Ne elbabilu ĉion al paĉjo?” — La patro venas en la korton, la infanoj iras al li renkonte, sed kiam la patro deziras al ili bonan vesperon kaj demandas, kie estas la patrino, ili embarase haltas, ne sciante kion diri, por ne malkaŝi la sekreton. Sed Adélka, favo-ratino de paĉjo, iras tamen al li, kaj kiam li prenas ŝin sur la brakon, ŝi flustras al li: ”Panjo kun avinjo bakas kukojn, morgaŭ estos via nomtago,” — ”Nu, atendu nur,”
 
 interrompas ŝin la knaboj; ”vi estos riproĉata, ĉar vi perfidis tion,” kaj ili forkuras por akuzi ŝin ĉe panjo. Adélka ruĝiĝas, embarase sidas sur la brako de la patro, ĝis fine ŝi ekploras. ”Nu, ne ploru,” konsolas ŝin la patro:
 
@@ -2257,18 +2251,18 @@ La infanoj rigardis el la fenestroj, atendante la alveturon de la gepatroj; tiuj
 ”Hieraŭ estis ĉe ni kiel sur la ponto en Praha, eĉ ne estis eble iom diskuti, sed mi scias, ke vi volis al mi rakonti ion pri tiu italo. Rakontu do, sed vi devas preni el ĉiu verso unu vorton, mi atendas la niajn el la preĝejo kaj la gastoj estos ĉi tie en momento,” avinjo admonis Kristlan.
 
 
-”Do pripensu; tiu vagabondo, la italo, venis al ni ĉiutage por trinki bieron, — tio estus nenio malbona, la gastejo estas por ĉiu homo, — sed ne, ke li kiel orda homo sidu ĉe la tablo, li ŝovis la nazon en ĉiujn angulojn de nia domo, eĉ en la bovinejon li enrampis, mallonge, kien mi turniĝis, tien li postsekvis min. Paĉjo nubiĝis pro tio, sed vi konas lin, li estas bona homo, li faras eĉ ne al kokido malbonon kaj ankaŭ nevolonte li forpuŝas la gastojn, precipe tiujn el la kastelo. Li do lasis la aferon al mi; mi kelkfoje malĝentile lin forrifuzis, sed li akceptis tion kvazaŭ plej belan parolon, kaj mi scias, ke li komprenas ĉeę, kvankam paroli li ne scipovas. Senĉese li havis en la buŝo: ’esky olka mám rád’, la manojn li antaŭ mi interfingrigis kaj eĉ genufleksis antaŭ mi.
+”Do pripensu; tiu vagabondo, la italo, venis al ni ĉiutage por trinki bieron, — tio estus nenio malbona, la gastejo estas por ĉiu homo, — sed ne, ke li kiel orda homo sidu ĉe la tablo, li ŝovis la nazon en ĉiujn angulojn de nia domo, eĉ en la bovinejon li enrampis, mallonge, kien mi turniĝis, tien li postsekvis min. Paĉjo nubiĝis pro tio, sed vi konas lin, li estas bona homo, li faras eĉ ne al kokido malbonon kaj ankaŭ nevolonte li forpuŝas la gastojn, precipe tiujn el la kastelo. Li do lasis la aferon al mi; mi kelkfoje malĝentile lin forrifuzis, sed li akceptis tion kvazaŭ plej belan parolon, kaj mi scias, ke li komprenas ĉeĥ, kvankam paroli li ne scipovas. Senĉese li havis en la buŝo: ’esky olka mám rád’, la manojn li antaŭ mi interfingrigis kaj eĉ genufleksis antaŭ mi.
 
 ”Ho, kia ruzulo,” diris avinjo.
 
 ”Tio estas tiel, avinjo, tiuj sinjoroj havas ĉiam tiom da paroloj, ke vin la oreloj doloras; kien oni venus, se oni kredus ĉion al ili, tiaj paroloj eĉ ne momenton restas en mia kapo. Sed tiu italo kolerigis min. Antaŭhieraŭ ni rastis sur la herbejo, hazarde venis Míla — (avinjo ridis pri tiu hazardo) — ni parolis pri ĉio ajn kaj mi diris al li ankaŭ, kiel nin tiu italo ĝenas. — ’Nu, lasu tion nur, mi ja aranĝos tion, ke li ne plu venos al vi.’ — ’Sed vi ne kolerigu paĉjon,’ mi diris, ĉar mi konas la knabojn el Òernov, ili estas rafinitaj. — Vespere la italo venis refoje; sed post mallonga tempo venis la knaboj, ili estis kvar, inter
 
 
-ili Míla kaj lia kamarado Tomeô — vi konas Tomeôon, ĉu? Gaja knabo, li edziĝos je Anâa Tichánková, mia kamaradino. Mi ĝojis, kiam ili venis, kvazaŭ iu aĉetus al mi novan robon. Volonte mi kuris al la enverŝa tablo kaj kun ĉiu mi trinkis. La italo tre nubiĝis; kun li mi neniam trinkas, diablo lin kredu, li povus ion enmiksi en la bieron. La knaboj sidiĝis al tablo kaj komencis ludi kartojn, sed nur ŝajne, ĉe tio ili konstante grimacis al la italo. Ví-
+ili Míla kaj lia kamarado Tomeŝ — vi konas Tomeŝon, ĉu? Gaja knabo, li edziĝos je Anâa Tichánková, mia kamaradino. Mi ĝojis, kiam ili venis, kvazaŭ iu aĉetus al mi novan robon. Volonte mi kuris al la enverŝa tablo kaj kun ĉiu mi trinkis. La italo tre nubiĝis; kun li mi neniam trinkas, diablo lin kredu, li povus ion enmiksi en la bieron. La knaboj sidiĝis al tablo kaj komencis ludi kartojn, sed nur ŝajne, ĉe tio ili konstante grimacis al la italo. Ví-
 
 tek diris: ’Rigardu lin, li sidas kiel strigo en vermiĉeloj!’
 
-Kaj Tomeô daŭrigis: ’Mi konstante rigardas, ĉu li jam baldaŭ pro kolero formordos sian nazon. Granda laboro tio ne estus, sen tio ĝi pendas al li ĝis la mentono!’ —
+Kaj Tomeŝ daŭrigis: ’Mi konstante rigardas, ĉu li jam baldaŭ pro kolero formordos sian nazon. Granda laboro tio ne estus, sen tio ĝi pendas al li ĝis la mentono!’ —
 
 Tiasence oni daŭrigis; la italo ŝanĝis pro kolero ĉiujn kolorojn, sed eĉ ne vorton li elpuŝis. Fine tamen li ĵetis monon sur la tablon, lasis la bieron kaj sen saluto li foriris. Mi faris post li signon de kruco, sed la knaboj parolis: ’Se li povus nin trapiki per rigardo, ni estus senvivaj.’
 
@@ -2283,13 +2277,13 @@ Kiam li foriris, mi revenis al mia laboro, vi scias, la patrino malsanas kaj mi 
 
 — La italo! Mi brufermas la fenestron kaj pro timo mi kraĉis! Li komencis min peti kaj parolis, kvankam li scias, ke mi nenion komprenas, poste li prezentis al mi orajn ringojn de siaj fingroj. Mi koleriĝis, prenis kruĉon kun akvo, iris al la fenestro kaj diris: ’Iru for de ĉi tie, vi malbelulo, kaj serĉu amaventurojn tie ĉe vi, ne ĉi tie, aŭ mi surverŝos vin per la akvo!’
 
-Li cedis iom de la fenestro, sed tiumomente elsaltis el la arbetaĵo la knaboj, kaptis lin kaj ŝtopis lian buŝon, por ke li ne povu krii. ’Atendu, vi malbenita italo, nun vi ricevos vian parton,’ aŭdiĝis Míla. Sed mi petis Mílan, ke ili ne batu lin, kaj fermis la fenestron — propre, nur duonfermis, ĉar mi ne povis deteni min, ke mi ne rigardu, kion ili faros kun li. — ’No, Míla, kion ni faros kun li? Neniun kuraĝon havas tiu bravulo, kaj koron leporan li havas, li tremas, kvazaŭ li havus febron.’ — ’Ni vipu lin per urtikoj,’ proponis unu. — ’Ni ŝmiru lin per aksoŝmi-raĵo!’ diris alia. — ’Ne tiel,’ decidis Míla, ’Tomeô, vi lin tenu, kaj vi, knaboj venu kun mi!’ — Ili forkuris.
+Li cedis iom de la fenestro, sed tiumomente elsaltis el la arbetaĵo la knaboj, kaptis lin kaj ŝtopis lian buŝon, por ke li ne povu krii. ’Atendu, vi malbenita italo, nun vi ricevos vian parton,’ aŭdiĝis Míla. Sed mi petis Mílan, ke ili ne batu lin, kaj fermis la fenestron — propre, nur duonfermis, ĉar mi ne povis deteni min, ke mi ne rigardu, kion ili faros kun li. — ’No, Míla, kion ni faros kun li? Neniun kuraĝon havas tiu bravulo, kaj koron leporan li havas, li tremas, kvazaŭ li havus febron.’ — ’Ni vipu lin per urtikoj,’ proponis unu. — ’Ni ŝmiru lin per aksoŝmi-raĵo!’ diris alia. — ’Ne tiel,’ decidis Míla, ’Tomeŝ, vi lin tenu, kaj vi, knaboj venu kun mi!’ — Ili forkuris.
 
 Post momento ili revenis, alportis lignostangon kaj aksoŝmiraĵujon. ’Knaboj, detiru liajn ŝuojn kaj supren-faldu la pantalontubojn!’ ordonis Míla. La knaboj tuj obeis; kiam li komencis piedfrapi ilin, ili konsolis lin kiel malbonan ĉevalon: ’Hahoŭ, etulo, hahoŭ!’ — ’Vi ne ricevos hufumojn; ne timu!’ diris al li Míla, nur viajn piedojn ni iom ŝmiros, por ke vi povu pli bone kuri hejmen!’
 
-’Almenaŭ vi saturiĝos de saniga odoro,’ ridis Tomeô; ’sen tio vi malbonodoras de parfumo, ke mi preferus vango-frapojn.’ — Kiam ili ŝmiris liajn piedojn tiel, ke tio aspektis kvazaŭ li havus ŝuojn, ili metis la stangon sur liajn lumbojn, disetendis liajn manojn kaj alligis lin al ĝi kvazaŭ sur krucon. La italo volis krii, sed Tomeô metis sian manplaton sur lian buŝon kaj tenis lin kiel per premilo.
+’Almenaŭ vi saturiĝos de saniga odoro,’ ridis Tomeŝ; ’sen tio vi malbonodoras de parfumo, ke mi preferus vango-frapojn.’ — Kiam ili ŝmiris liajn piedojn tiel, ke tio aspektis kvazaŭ li havus ŝuojn, ili metis la stangon sur liajn lumbojn, disetendis liajn manojn kaj alligis lin al ĝi kvazaŭ sur krucon. La italo volis krii, sed Tomeŝ metis sian manplaton sur lian buŝon kaj tenis lin kiel per premilo.
 
-’Ne malutilas,’ li diris, ’streĉi iom la membrojn al tiaj mallaboremuloj kiel vi, sendube la vejnoj al vi mallon-giĝas.’ — ’Knaboj,’ ordonis Míla, ’kunligu liajn ŝuojn, ĵetu ilin trans lian ŝultron kaj ni kondukos lin sur la ŝo-seon; li kuru de kie li venis!’ — ’Atendu, ni donos al li florojn en butontruon, ke oni ja vidu, ke li revenas de knabino,’ diris Vítek, plukis urtikon kaj kardon kaj ŝovis ambaŭ post lian frakon. — ’Tiel, nun vi havas ĉion, tute bele vi aspektas, vi povas iri kun la donacoj!’ ridis Míla; ili prenis lin kun Tomeô sub la brakoj kaj kondukis lin senbrue el la ĝardeno.
+’Ne malutilas,’ li diris, ’streĉi iom la membrojn al tiaj mallaboremuloj kiel vi, sendube la vejnoj al vi mallon-giĝas.’ — ’Knaboj,’ ordonis Míla, ’kunligu liajn ŝuojn, ĵetu ilin trans lian ŝultron kaj ni kondukos lin sur la ŝo-seon; li kuru de kie li venis!’ — ’Atendu, ni donos al li florojn en butontruon, ke oni ja vidu, ke li revenas de knabino,’ diris Vítek, plukis urtikon kaj kardon kaj ŝovis ambaŭ post lian frakon. — ’Tiel, nun vi havas ĉion, tute bele vi aspektas, vi povas iri kun la donacoj!’ ridis Míla; ili prenis lin kun Tomeŝ sub la brakoj kaj kondukis lin senbrue el la ĝardeno.
 
 Post momento ankaŭ Míla venis al la fenestro, li rakontis, kian koleron havis la bravulo kaj kiel li kuris kun la stango. ’Sed kiel vi elspionis lin?’ mi demandas Mílan.
 
@@ -2315,21 +2309,21 @@ knaboj; — la hodiaŭa sonĝo min regajigis ja, sed kion ĝi helpas! Kion vi di
 
 ”Nu, eble vi ne volus, ke mi komencu rakonti, okaze mi diros tion al vi. Sen tio ni forgesis pri ĉio, kaj ŝajnas al mi, ke mi aŭdas hufofrapadon de ĉevaloj: tio estas jam la niaj. Ni iru! Mi devas ĉion prikonsideri, kion vi diris al mi, supozeble mi scios poste ian konsilon,” diris avinjo, transpaŝante la sojlon.
 
-La infanoj, aŭdinte la voĉon de Kristla, kuris en la koridoron kaj kiam Jan ricevis la belajn kolombojn, li kaptis la knabinon ĉirkaŭ la kolo kaj premis ŝin pro ĝojo tiel, ke restis sur ŝia blanka kolo ruĝa strio. Li estus ilin prefere mem portinta en la kolombejon, se Barunka ne estus vokinta: ”Paĉjo estas jam ĉi tie!” Preskaŭ samtempe kun la kaleŝo venis al Staré bêlidlo ankaŭ sinjoro patro, kaj sinjoro Proôek, vidante sin en rondo de siaj karaj amikoj kaj de la familio, kiun li tiel arde amis kaj al kiuj li nur parton de la jaro povis dediĉi sin, estis tre kortuŝita, kaj kiam Barunka komencis gratuli, surverŝis lin larmoj. La infanoj, vidante la patron ploranta, la patrinon kaj avinjon ankaŭ, konfuzis la gratulaĵojn kaj komencis ankaŭ plori. Bêtka kaj Vorôa, aŭskultante ĉe la
+La infanoj, aŭdinte la voĉon de Kristla, kuris en la koridoron kaj kiam Jan ricevis la belajn kolombojn, li kaptis la knabinon ĉirkaŭ la kolo kaj premis ŝin pro ĝojo tiel, ke restis sur ŝia blanka kolo ruĝa strio. Li estus ilin prefere mem portinta en la kolombejon, se Barunka ne estus vokinta: ”Paĉjo estas jam ĉi tie!” Preskaŭ samtempe kun la kaleŝo venis al Staré bêlidlo ankaŭ sinjoro patro, kaj sinjoro Proŝek, vidante sin en rondo de siaj karaj amikoj kaj de la familio, kiun li tiel arde amis kaj al kiuj li nur parton de la jaro povis dediĉi sin, estis tre kortuŝita, kaj kiam Barunka komencis gratuli, surverŝis lin larmoj. La infanoj, vidante la patron ploranta, la patrinon kaj avinjon ankaŭ, konfuzis la gratulaĵojn kaj komencis ankaŭ plori. Bêtka kaj Vorŝa, aŭskultante ĉe la
 
 
 pordo la bondezirojn, kovris siajn okulojn per bluaj an-taŭtukoj kaj ankaŭ ploris, unu pli ol la alia. Sinjoro patro, la muelisto, turnis la flartabakujon kiel muelradon, la arbaristo frotis per la maniko belan ĉasponardon (ĉar li estis en paradvesto), por kaŝi sian kortuŝecon; Kristinka tamen staris ĉe fenestro kaj neniel hontis pro siaj larmoj, nur kiam sinjoro patro, alpaŝante al ŝi, frapetis per la flartabakujo ŝian ŝultron, flustrante: ”Vi pensas nun, ĉu ne: Ho, kiam al mi oni tiel bondeziros!”
 
 ”Vi, sinjoro patro, vi devas min ĉiam inciteti,” diris la knabino kaj viŝis la larmojn.
 
-Kun larmo en la okulo, sed ĝojo kaj kontento en la koro sinjoro Proôek alpaŝis al la tablo kaj verŝis vinon en pokalon. ”Je la sano de ĉiuj!” li diris, malplenigante kiel unua la pokalon. Post tio trinkis ĉiuj je la sano de la dommastro, kaj baldaŭ iliaj vizaĝoj brilis pro ĝojo. Jeník estis plej feliĉa: li ricevis de la arbaristo du kuniklojn, de sinjorino patrino (la muelistedzino) grandegan kukon ŝmiritan per ĉiuj spicaĵoj, kiun li tre ŝatas, de avinjo unu el tiuj dudekkrejcaraj moneroj, kiujn ŝi konservas en blanka saketo en la ŝranko, donacojn de la gepatroj, kaj post tagmanĝo neatendite aperis en la ĝardeno la princino kun la grafidino; kiam sinjoro Proôek kun sia edzino, avinjo kaj kun infanoj eliris eksteren por ŝin bonakcepti, Jeník ricevis de la grafidino belan libron, en kiu estis pentritaj diversaj bestoj.
+Kun larmo en la okulo, sed ĝojo kaj kontento en la koro sinjoro Proŝek alpaŝis al la tablo kaj verŝis vinon en pokalon. ”Je la sano de ĉiuj!” li diris, malplenigante kiel unua la pokalon. Post tio trinkis ĉiuj je la sano de la dommastro, kaj baldaŭ iliaj vizaĝoj brilis pro ĝojo. Jeník estis plej feliĉa: li ricevis de la arbaristo du kuniklojn, de sinjorino patrino (la muelistedzino) grandegan kukon ŝmiritan per ĉiuj spicaĵoj, kiun li tre ŝatas, de avinjo unu el tiuj dudekkrejcaraj moneroj, kiujn ŝi konservas en blanka saketo en la ŝranko, donacojn de la gepatroj, kaj post tagmanĝo neatendite aperis en la ĝardeno la princino kun la grafidino; kiam sinjoro Proŝek kun sia edzino, avinjo kaj kun infanoj eliris eksteren por ŝin bonakcepti, Jeník ricevis de la grafidino belan libron, en kiu estis pentritaj diversaj bestoj.
 
 
 ”Mi venis, Jan, por rigardi, kiel vi hodiaŭ amuziĝas,”
 
 la princino afable alparolis sian stalestron.
 
-”ĉe mia familio kaj kun kelkaj bonaj amikoj ĉiam bo-ne, via moŝto,” respondis sinjoro Proôek.
+”ĉe mia familio kaj kun kelkaj bonaj amikoj ĉiam bo-ne, via moŝto,” respondis sinjoro Proŝek.
 
 ”Kiu estas ĉe vi?”
 
@@ -2337,14 +2331,14 @@ la princino afable alparolis sian stalestron.
 
 ”Mi ne volas vin reteni, reiru inter ilin, mi ankaŭ tuj forrajdos.”
 
-Sinjoro Proôek kliniĝis, ne kuraĝante reteni sian estrinon, sed la sinceranima avinjo tuj komencis: ”Ho, ne estus de ni bele, ke ni prezentu eĉ ne kukon al la moŝta sinjorino kaj la moŝtfraŭlino. Iru, Terezka, iru, alportu, kio venas neatendite, bongustas. Barunka, alportu korbon, mi rikoltos iom da ĉerizoj. Eble la moŝta sinjorino dezirus ankaŭ iom da kremo aŭ vino?”
+Sinjoro Proŝek kliniĝis, ne kuraĝante reteni sian estrinon, sed la sinceranima avinjo tuj komencis: ”Ho, ne estus de ni bele, ke ni prezentu eĉ ne kukon al la moŝta sinjorino kaj la moŝtfraŭlino. Iru, Terezka, iru, alportu, kio venas neatendite, bongustas. Barunka, alportu korbon, mi rikoltos iom da ĉerizoj. Eble la moŝta sinjorino dezirus ankaŭ iom da kremo aŭ vino?”
 
 Jan kaj Terezka estis embarasitaj, ili timis, ke tiu simpla invito ofendos la princinon, sed male, ŝi kun afabla rideto desaltis de la ĉevalo, transdonis al Jan la bridon kaj sidiĝante sur la benkon sub la pirarbo ŝi diris: ”Via gastigo estos por ni agrabla, tamen mi ne volas, ke vi malatentu viajn gastojn; ili do venu inter nin!”
 
-Sinjorino Proôková forkuris. Sinjoro Proôek, liginte la ĉevalon al arbo, portis eksteren tablon, kaj post momento alvenis la arbaristo profunde kliniĝante kaj la muelisto tre hezitante: tamen, kiam la princino demandis lin,
+Sinjorino Proŝková forkuris. Sinjoro Proŝek, liginte la ĉevalon al arbo, portis eksteren tablon, kaj post momento alvenis la arbaristo profunde kliniĝante kaj la muelisto tre hezitante: tamen, kiam la princino demandis lin,
 
 
-kiel estas en la muelejo kaj kiel ĝi profitigas, li retroviĝis en sia elemento kaj tiel li rekuraĝiĝis, ke li proponis al la princino pinĉon de flartabako. Kiam la princino interŝanĝis kun ĉiu afablan vorton, ŝi akceptis kukon de sinjorino Proôková kaj de avinjo glason da kremo.
+kiel estas en la muelejo kaj kiel ĝi profitigas, li retroviĝis en sia elemento kaj tiel li rekuraĝiĝis, ke li proponis al la princino pinĉon de flartabako. Kiam la princino interŝanĝis kun ĉiu afablan vorton, ŝi akceptis kukon de sinjorino Proŝková kaj de avinjo glason da kremo.
 
 Dume la infanoj ĉirkaŭis Janon, kiu montris al ili siajn bestojn, kaj la grafidino staris ĉe ili, ĝojis pro iliaj ĝojo kaj admiro, tre volonte respondis ĉiujn iliajn deman-dojn.
 
@@ -2361,7 +2355,7 @@ Tamen la muelisto, aŭdante tion, turnis la flartabakujon inter la fingroj kaj e
 
 La grafidino ekridis, sed lia edzino, frapante lin je la mano diris: ”Tro multe da parolo, patro.”
 
-Dume la princino interparolis kun la arbaristo kaj kun sinjoro Proôek pri ĉio ajn, kaj ĉe tio ankaŭ ŝi demandis, ĉu estas multaj ŝtelĉasistoj en la ĉirkaŭaĵo.
+Dume la princino interparolis kun la arbaristo kaj kun sinjoro Proŝek pri ĉio ajn, kaj ĉe tio ankaŭ ŝi demandis, ĉu estas multaj ŝtelĉasistoj en la ĉirkaŭaĵo.
 
 ”Mi havas ankoraŭ du tiajn friponojn, ili estis tri, sed tiun plej malspritan mi kelkfoje monpunis, kaj nun li sidas hejme; sed la du ceteraj estas ruzaj kiel diabloj, ne estas eble ilin kapti, krom se mi enpafigus al ili iom da plumbokugloj en la korpon. La arbarinspektoro ja ĉiam ordonas tion al mi, sed estas pripensinde, ĉu pro leporo oni kripligu homon.”
 
@@ -2379,7 +2373,7 @@ Malgraŭ tio, mi pensas, vivos ankoraŭ miaj moŝtuloj, kaj la malriĉa popolo a
 
 Tiel estis al mi dirite.”
 
-”Tio ŝajnas al mi nekredinda, ekscelenco,” skuis la kapon sinjoro Proôek.
+”Tio ŝajnas al mi nekredinda, ekscelenco,” skuis la kapon sinjoro Proŝek.
 
 ”Dumvive ni ne aŭdis, ke iuj banditoj estus en la fazanejo aŭ en la ĉirkaŭaĵo,” aŭdigis sin la arbaristo kaj la muelisto.
 
@@ -2396,14 +2390,14 @@ Kaj jen ŝi komencis rakonti, kion Kristla matene konfidis al ŝi. ”Ne, ke mi 
 
 ”Pri tio ŝi ne timu, mi metos tion en ordon,” diris la princino. Post tio ŝi donis al la grafidino signalon por forrajdo, ili ambaŭ sidiĝis sur la ĉevalojn kaj afable salutante la societon, rapidtrote forrajdis al la kastelo.
 
-”Estas vero, ke ne ĉiu kuraĝus tiel paroli kun la princino kiel nia avinjo,” opiniis sinjorino Proôková.
+”Estas vero, ke ne ĉiu kuraĝus tiel paroli kun la princino kiel nia avinjo,” opiniis sinjorino Proŝková.
 
 ”Ah,” interrompis avinjo, ”iam estas pli bone paroli kun imperiestro ol kun skribisto kaj bona vorto trovos bonan lokon. Se mi nenion dirus, kiu scias, kio devenus el tio.”
 
-”Mi tion ja diras, ke tiun sinjorinon oni ĉirkaŭmensogas de ĉiuj flankoj,” opiniis la arbaristo, revenante kun sinjoro Proôek kaj la muelisto en la ĉambron.
+”Mi tion ja diras, ke tiun sinjorinon oni ĉirkaŭmensogas de ĉiuj flankoj,” opiniis la arbaristo, revenante kun sinjoro Proŝek kaj la muelisto en la ĉambron.
 
 
-Antaŭ la vespero venis Kudrna, kaj kiam la infanoj aŭdis la gurdon, ili komencis kun Kristla, Bêtka kaj Vorôa danci. Oni ankaŭ trinkis ĉampanon, la princino sendis ĝin al la mastro, por ke oni trinku je ŝia sano. Ankaŭ pri Viktorka oni ne forgesis, avinjo portis, kiam krepuskiĝis, bonan porcion da manĝaĵoj al la muskokovrita ŝtipo.
+Antaŭ la vespero venis Kudrna, kaj kiam la infanoj aŭdis la gurdon, ili komencis kun Kristla, Bêtka kaj Vorŝa danci. Oni ankaŭ trinkis ĉampanon, la princino sendis ĝin al la mastro, por ke oni trinku je ŝia sano. Ankaŭ pri Viktorka oni ne forgesis, avinjo portis, kiam krepuskiĝis, bonan porcion da manĝaĵoj al la muskokovrita ŝtipo.
 
 La morgaŭan tagon sinjorino patrino plendis al avinjo, ke sinjoro patro havis multparolan langon kaj ke li la vojon zigzagiris, sed avinjo kun rideto respondis: ”Nu, patrino, tio okazas nur unufoje dum la jaro, kaj ne ekzistas kapelo, kie ne estus dum la jaro prediko.”
 
@@ -2436,11 +2430,11 @@ Antaŭ la kapelo de Òernov staras grupo da pilgrimantoj, viroj, virinoj kaj inf
 
 La kondukanto Martinec staras sur la sojlo de la kapelo; lia alta staturo superas ĉiujn ceterajn tiom, ke li per unu rigardo povas transrigardi la tutan al li konfiditan aron. Vidante avinjon kun la ceteraj venantan, li diris:
 
-”Nun ni estas ĉiuj, ni povas do ekiri. Tamen unue ni preĝu ’Patro nia’ por feliĉa vojo!” La pilgrimantoj genufleksis antaŭ la kapelo, preĝante, kaj la vilaĝanoj, starante sur la vilaĝplaco preĝis kun ili. Post la preĝo ili aspergis sin per benita akvo, unu el la junuloj prenis altan krucon, sur kiun la fianĉino de Tomeô pendigis florkronon, kaj Kristla oferis ruĝan rubandon, la viroj grupiĝis kun sia gvidanto ĉirkaŭ ĝi, post ili la virinoj parviciĝante laŭ sia aĝo. Tamen ili ne ekiris, la mastrinoj ankoraŭ havis ion por komuniki, la mastroj admonis la domservistaron ke ĝi atentu la fajron kaj la bienojn, la infanoj petegis:
+”Nun ni estas ĉiuj, ni povas do ekiri. Tamen unue ni preĝu ’Patro nia’ por feliĉa vojo!” La pilgrimantoj genufleksis antaŭ la kapelo, preĝante, kaj la vilaĝanoj, starante sur la vilaĝplaco preĝis kun ili. Post la preĝo ili aspergis sin per benita akvo, unu el la junuloj prenis altan krucon, sur kiun la fianĉino de Tomeŝ pendigis florkronon, kaj Kristla oferis ruĝan rubandon, la viroj grupiĝis kun sia gvidanto ĉirkaŭ ĝi, post ili la virinoj parviciĝante laŭ sia aĝo. Tamen ili ne ekiris, la mastrinoj ankoraŭ havis ion por komuniki, la mastroj admonis la domservistaron ke ĝi atentu la fajron kaj la bienojn, la infanoj petegis:
 
 ”Alportu al ni pilgrimdonacojn!” avinoj petis: ”Preĝu por ni ’Ave Maria!’” — jen kantis Martinec per sonora voĉo:
 
-”Salutita estu filino de Dio”, la pilgrimantoj enfalis ˛ore laŭ lia noto, la junulo suprenlevis la kronornamitan krucon, kaj la tuta grupo sekvis lin al Svatoñovice. ĉe ĉiu kruco aŭ kapelo oni haltis kaj oferis ”Patro nia” kaj ”Kredo” je la honoro kaj laŭdo de Dio! — ĉe ĉiu arbo, sur
+”Salutita estu filino de Dio”, la pilgrimantoj enfalis ĥore laŭ lia noto, la junulo suprenlevis la kronornamitan krucon, kaj la tuta grupo sekvis lin al Svatoñovice. ĉe ĉiu kruco aŭ kapelo oni haltis kaj oferis ”Patro nia” kaj ”Kredo” je la honoro kaj laŭdo de Dio! — ĉe ĉiu arbo, sur
 
 
 kiun ies pia mano pendigis bildon de Mario Virgulino, ĉe ĉiu kruco, kie okazis ia akcidento, oni preĝis.
@@ -2449,7 +2443,7 @@ Barunka kaj Manâinka bone atentis pri Martinec kaj kantis kun la ceteraj. Sed k
 
 ”Mi petas vin, avinjo, kie estis Turyñ, de kie devenis la muta knabino?” Sed ĉi foje ŝi ne sukcesis bone: avinjo respondis al ŝi: ”Kiam vi pilgrimas, vi devas turni viajn pensojn al Dio kaj ne atenti aliajn aferojn. Kantu aŭ mallaŭte preĝu!”
 
-La knabinoj kantis refoje dum kelka tempo, sed jen ili venis en arbaron: diversloke ruĝiĝis ankoraŭ fragoj en la herbo, estus domaĝo lasi ilin tie: la knabinoj prefere plukis ilin, ĉe tio ili malaranĝis siajn ĉapelojn kaj jupojn, refoje estis io por ordigi kaj fine rememoris unu kaj la alia pri la bu˛toj en la pendosakoj kaj ili komencis eltiri pecon post peco. Avinjo kaj sinjorino patrino ne tro atentis pri ili, ili ambaŭ estis enprofundiĝintaj en preĝojn, kontraŭe Kristla, irante kun Anâa, pli ol unu foje rigardis ilin kaj admonis ilin. ”Vin tre utilos tiu pilgrimado kaj grandajn profitojn vi havos el ĝi, vere,” ŝi ridis.
+La knabinoj kantis refoje dum kelka tempo, sed jen ili venis en arbaron: diversloke ruĝiĝis ankoraŭ fragoj en la herbo, estus domaĝo lasi ilin tie: la knabinoj prefere plukis ilin, ĉe tio ili malaranĝis siajn ĉapelojn kaj jupojn, refoje estis io por ordigi kaj fine rememoris unu kaj la alia pri la buĥtoj en la pendosakoj kaj ili komencis eltiri pecon post peco. Avinjo kaj sinjorino patrino ne tro atentis pri ili, ili ambaŭ estis enprofundiĝintaj en preĝojn, kontraŭe Kristla, irante kun Anâa, pli ol unu foje rigardis ilin kaj admonis ilin. ”Vin tre utilos tiu pilgrimado kaj grandajn profitojn vi havos el ĝi, vere,” ŝi ridis.
 
 Antaŭ la vespero la pilgrimantoj venis al Svatoñovice; antaŭ la urbo ili haltis, la virinoj vestis la ŝuojn, aranĝis iel la vestojn kaj nur poste ili eniris en la urbon. Plej unue oni iris al la puto sub la preĝejo, kies akvo elŝprucas per sep fontoj sub la arbo, sur kiu troviĝas bildo de Mario Virgulino.
 
@@ -2457,7 +2451,7 @@ Antaŭ la vespero la pilgrimantoj venis al Svatoñovice; antaŭ la urbo ili halt
 
 De la puto la pilgrimantoj iris supren en la hele iluminitan preĝejon, el kiu resonis diversaj melodioj, ĉar alvenis procesioj de diversaj flankoj kaj ĉiu el ili havis alian kanton.
 
-”A˛, avinjo, kiel bele estas ĉi tie,” flustras Adélka.
+”Aĥ, avinjo, kiel bele estas ĉi tie,” flustras Adélka.
 
 ”Vere, vere; genufleksu kaj preĝu,” respondas avinjo.
 
@@ -2493,12 +2487,12 @@ Kristla kaj Anâa estis ĉe iu vidvino post malgranda kamparano; ili dormis en l
 
 ”Jes, estas amuze dormi apud ŝi. Diru vi, Frantina ĉu vi pensas, ke ili venos morgaŭ?” demandis la knabino turnante sin al sia kunulino.
 
-”Ili nepre venos,” certigis Anâa. ”Tomáô venos kvazaŭ per ĉevalo kaj ke Míla ne venus, estas absurde, li ja amas vin.”
+”Ili nepre venos,” certigis Anâa. ”Tomáŝ venos kvazaŭ per ĉevalo kaj ke Míla ne venus, estas absurde, li ja amas vin.”
 
 ”Kiu scias, ni ankoraŭ ne parolis pri tio.”
 
 
-”Por kio estas bezonate paroli, tion oni konas; mi eĉ ne scias ĉu Tomeô iam diris al mi, ke li amas min, kaj ni tamen multe nin amas kaj baldaŭ ni havos edziĝfeston.”
+”Por kio estas bezonate paroli, tion oni konas; mi eĉ ne scias ĉu Tomeŝ iam diris al mi, ke li amas min, kaj ni tamen multe nin amas kaj baldaŭ ni havos edziĝfeston.”
 
 ”Kaj kiam estos do la edziĝfesto?”
 
@@ -2554,7 +2548,7 @@ Matene, kiam la pilgrimantoj amasiĝintaj antaŭ la preĝejo donis al si la mano
 
 ”Ankaŭ al ni estu pardonite!”
 
-”Eĉ sen konfeso ni donas al vi absolucion,” respondis Anâa, donante la manon al Tomeô, Kristla poste ruĝiĝante donis sian al Míla. La knaboj enviciĝis en la procesion de Martinec kaj iris kun la ceteraj en la preĝejon.
+”Eĉ sen konfeso ni donas al vi absolucion,” respondis Anâa, donante la manon al Tomeŝ, Kristla poste ruĝiĝante donis sian al Míla. La knaboj enviciĝis en la procesion de Martinec kaj iris kun la ceteraj en la preĝejon.
 
 
 Post finitaj diservoj ĉiuj iris en la banejon por sin bani, ĉe kio la pli maljunaj virinoj kaj viroj aplikis kupojn, kio apartenis jam al la tuto.
@@ -2594,7 +2588,7 @@ finparolis Fousková.
 
 ”Kiu povas prijuĝi, kiu el ni estas prava, se tio okazis antaŭ pratempoj. Fine ĝi estu okazinta kiel ajn, domaĝe, ke tio okazis. Estus pli bone se ili estus povintaj sin preni kaj feliĉe vivi.”
 
-”Sed tiam neniu scius pri ili, ni ne rememorus pri ili kaj ne kronornamus ilian tombon,” diris Tomeô riparan-te la difektitan abiolignan krucon.
+”Sed tiam neniu scius pri ili, ni ne rememorus pri ili kaj ne kronornamus ilian tombon,” diris Tomeŝ riparan-te la difektitan abiolignan krucon.
 
 
 ”Ha! Kion tio helpas, mi tamen ne volus esti tia malfeliĉa fianĉino,” opiniis Anâa.
@@ -2612,7 +2606,7 @@ Kristla iel ruĝiĝis, sed antaŭ ol ŝi respondis, Míla flustris al Anâa: ”
 
 ”Bela interŝanĝo; Dio donu sukceson!” certigis Anâa.
 
-ĉe la statuo sub la tilioj apud la muelejo sidis la familio de Proôek kaj sinjoro patro muelisto; de tempo al tempo ili rigardis al la monto de Òernov. Ili atendis la pilgrimantojn. Kaj kiam la suno elsendis la lastan radion sur la monton kaj surverŝis per ora lumo la pintojn de branĉolarĝaj kverkoj kaj graciaj fraksenoj, blankiĝis en la ombro de la pli malsupre kreskanta arbetaĵo blankaj ŝultrotukoj kaj pajlaj ĉapeloj, kiuj rapide aperis inter la verdaĵo. ”Ili venas jam!” vokis la infanoj, kiuj plej diligente rigardis la deklivon kaj ĉiuj tri rapidis al la ponto, kiu kondukis trans la riveron al la deklivo. La geedzoj Proôek kun sinjoro patro, kiu turnis la flartabakujon kaj iom fermis la okulojn, iris renkonte al avinjo kaj al sinjorino patrino. La infanoj kisis avinjon kaj ĉirkaŭsaltis ŝin, kvazaŭ ili ne estus vidintaj ŝin dum la tuta jaro.
+ĉe la statuo sub la tilioj apud la muelejo sidis la familio de Proŝek kaj sinjoro patro muelisto; de tempo al tempo ili rigardis al la monto de Òernov. Ili atendis la pilgrimantojn. Kaj kiam la suno elsendis la lastan radion sur la monton kaj surverŝis per ora lumo la pintojn de branĉolarĝaj kverkoj kaj graciaj fraksenoj, blankiĝis en la ombro de la pli malsupre kreskanta arbetaĵo blankaj ŝultrotukoj kaj pajlaj ĉapeloj, kiuj rapide aperis inter la verdaĵo. ”Ili venas jam!” vokis la infanoj, kiuj plej diligente rigardis la deklivon kaj ĉiuj tri rapidis al la ponto, kiu kondukis trans la riveron al la deklivo. La geedzoj Proŝek kun sinjoro patro, kiu turnis la flartabakujon kaj iom fermis la okulojn, iris renkonte al avinjo kaj al sinjorino patrino. La infanoj kisis avinjon kaj ĉirkaŭsaltis ŝin, kvazaŭ ili ne estus vidintaj ŝin dum la tuta jaro.
 
 Barunka siavice paradis antaŭ la gepatroj, ke eĉ ne iomete ŝiaj kruroj doloris. Avinjo demandis la infanojn, ĉu ili rememoris pri ŝi kaj sinjorino patrino demandis sinjoron patron: ”Kio nova estas?”
 
@@ -2621,7 +2615,7 @@ Barunka siavice paradis antaŭ la gepatroj, ke eĉ ne iomete ŝiaj kruroj dolori
 
 ”Oni neniam ekscias la veron de vi,” ekridis sinjorino patrino kaj frapetis sinjoron patron je la mano.
 
-”Kiam vi estas hejme, li incitetas vin kaj kiam vi forestas, li estas nubvizaĝa kaj nenie li eltenas,” diris sinjorino Proôková.
+”Kiam vi estas hejme, li incitetas vin kaj kiam vi forestas, li estas nubvizaĝa kaj nenie li eltenas,” diris sinjorino Proŝková.
 
 ”Tio estas tiel, baptopatrino, la viroj scipovas nin nur tiam taksi, kiam ni mankas al ili.”
 
@@ -2646,9 +2640,9 @@ Ankaŭ en la ĉirkaŭaĵo de Staré bêlidlo komencis esti malgaje kaj silente. 
 Avinjo ŝatis sidi kun ili sur la monto super la kastelo; de tie ili vidis la verdajn herbejojn en la valo, kie sin paŝtis la kastela brutaro, ili vidis ĝis la urbo kaj la kastelo sur la malalta monto meze de la valo kaj la bela parko ĉir-kaŭ ĝi kuŝis ĉe iliaj piedoj. La verdaj ĵaluzioj de la fenestroj estis fermitaj, sur la balkono ne estis floroj, la rozoj
 
 
-laŭlonge de la blanka balustrado estis velkintaj, anstataŭ livrevestitaj servistoj kaj sinjoroj paŝis sur la ĝardeno laboristoj, kovrantaj per piceobranĉoj bedojn, sur kiuj ne estis diverskoloraj floroj, sed semo ripozanta por doni ankoraŭ pli belajn florojn, kiuj estis plezurigontaj la okulojn de la revenonta estrino. La maloftaj, ekzotikaj arboj, senigitaj de la verda robo, estis volvitaj per pajlo, la fontano elŝpruciginta arĝentan akvon, estis kovrita per lig-nobuloj kaj musko, kaj la orskvamaj fiŝoj kaŝis sin sur la fundo de la lago, kies supraĵo, tiel pura aliafoje, estis tute kovrita per la foliaro de stelario kaj verda ŝlimaĵo. La infanoj rigardis malsupren, rememoris pri tiu tago, kiam ili iris kun Hortensio tra la ĝardeno, kiam ili matenmanĝis en la salono, kiel ĉio estis bela kaj ili pensis: ”Kie ŝi nun povas esti?” Sed avinjo ŝatis rigardi trans la kontraŭan deklivon de Òliâ, trans la vilaĝoj, parkoj, arbaroj, lagoj kaj arbaroj al Nové Mêsto, Opoâno kaj ĝis Dobruôka, kie loĝis ŝia filo kaj malantaŭ Dobruôka, inter la montarojn, kie estis malgranda vilaĝo kaj en ĝi tiom da personoj karaj al ŝi. Kaj kiam ŝi turnis la okulojn al oriento, jen kuŝis antaŭ ŝi la bela duonkrono de la montaro Krkonoôe, kovrita de neĝo de la longa verto de Hejôovina ĝis la ĉieltuŝanta pinto de Snêòka, kovrita de neĝo.
+laŭlonge de la blanka balustrado estis velkintaj, anstataŭ livrevestitaj servistoj kaj sinjoroj paŝis sur la ĝardeno laboristoj, kovrantaj per piceobranĉoj bedojn, sur kiuj ne estis diverskoloraj floroj, sed semo ripozanta por doni ankoraŭ pli belajn florojn, kiuj estis plezurigontaj la okulojn de la revenonta estrino. La maloftaj, ekzotikaj arboj, senigitaj de la verda robo, estis volvitaj per pajlo, la fontano elŝpruciginta arĝentan akvon, estis kovrita per lig-nobuloj kaj musko, kaj la orskvamaj fiŝoj kaŝis sin sur la fundo de la lago, kies supraĵo, tiel pura aliafoje, estis tute kovrita per la foliaro de stelario kaj verda ŝlimaĵo. La infanoj rigardis malsupren, rememoris pri tiu tago, kiam ili iris kun Hortensio tra la ĝardeno, kiam ili matenmanĝis en la salono, kiel ĉio estis bela kaj ili pensis: ”Kie ŝi nun povas esti?” Sed avinjo ŝatis rigardi trans la kontraŭan deklivon de Òliâ, trans la vilaĝoj, parkoj, arbaroj, lagoj kaj arbaroj al Nové Mêsto, Opoâno kaj ĝis Dobruŝka, kie loĝis ŝia filo kaj malantaŭ Dobruŝka, inter la montarojn, kie estis malgranda vilaĝo kaj en ĝi tiom da personoj karaj al ŝi. Kaj kiam ŝi turnis la okulojn al oriento, jen kuŝis antaŭ ŝi la bela duonkrono de la montaro Krkonoŝe, kovrita de neĝo de la longa verto de Hejŝovina ĝis la ĉieltuŝanta pinto de Snêòka, kovrita de neĝo.
 
-Avinjo, montrante trans Hejôovina, diris al la infanoj:
+Avinjo, montrante trans Hejŝovina, diris al la infanoj:
 
 ”Tie mi konas vojon, tie en la montaro estas Kladsko, kie
 
@@ -2671,7 +2665,7 @@ naskiĝis via patrino, tie estas Vambeĝice kaj Varta, en tiu regiono mi pasigis
 
 ”Sed vi devas tion memori.”
 
-”Mi, avinjo, multon memoris el tio,” diris Barunka, kiu tre atente estis aŭskultanta avinjon; ”Sibilo profetis, ĉu ne, ke falos sur la ĉeąn landon multe da mizero, ke fariĝos militoj, malsato, pesto; sed ke plej malbone estos tiam, kiam patro filon, filo patron, frato fraton ne komprenos, kiam valoros nek honora vorto nek promeso, ke tiam estos plej malbone kaj la ĉeą lando estas disportota sur ĉevalhufoj.”
+”Mi, avinjo, multon memoris el tio,” diris Barunka, kiu tre atente estis aŭskultanta avinjon; ”Sibilo profetis, ĉu ne, ke falos sur la ĉeĥn landon multe da mizero, ke fariĝos militoj, malsato, pesto; sed ke plej malbone estos tiam, kiam patro filon, filo patron, frato fraton ne komprenos, kiam valoros nek honora vorto nek promeso, ke tiam estos plej malbone kaj la ĉeĥ lando estas disportota sur ĉevalhufoj.”
 
 ”Bone vi memoris tion. Sed bona Dio ne volu, ke tio iam realiĝu!” ĝemis avinjo.
 
@@ -2681,9 +2675,9 @@ Barunka, gunuiĝante ĉe la piedoj de avinjo, kun la manon interfingrigitaj sur 
 
 ”Tiu profetaĵo estas tiu de blinda junulo,” respondis avinjo.
 
-”A˛, avinjo, mi havas multfoje timon, ke mi eĉ ne povas ĝin priskribi al vi; vi ankaŭ ne volus, ĉu ne, ke la ĉeą lando estu disportota sur ĉevalhufoj?”
+”Aĥ, avinjo, mi havas multfoje timon, ke mi eĉ ne povas ĝin priskribi al vi; vi ankaŭ ne volus, ĉu ne, ke la ĉeĥ lando estu disportota sur ĉevalhufoj?”
 
-”Vi, stulta, kiel mi nur povus deziri tian malfeliĉon, ni ja preĝas ĉiutage por la prospero de la ĉeą lando, estas ja nia patrino. Nu, kaj se mi vidus mian patrinon perei, ĉu mi povus esti indiferenta? Kion vi farus, se iu volus mortigi vian panjon?”
+”Vi, stulta, kiel mi nur povus deziri tian malfeliĉon, ni ja preĝas ĉiutage por la prospero de la ĉeĥ lando, estas ja nia patrino. Nu, kaj se mi vidus mian patrinon perei, ĉu mi povus esti indiferenta? Kion vi farus, se iu volus mortigi vian panjon?”
 
 ”Ni krius kaj plorus,” aŭdigis sin la knaboj kaj Adél-ka.
 
@@ -2700,7 +2694,7 @@ opiniis Jan, kiun ĉagrenis, ke avinjo ne sufiĉe lin taksas.
 
 ”ĉu vi ne memoras, kion mi rakontis al vi pri malgranda Davido, kiu mortigis Goliaton? Vidu, ankaŭ tiu malgranda multon povas, se li firme fidas Dion — memoru tion. Kiam vi elkreskos, vi iros en la mondon, vi ekkonos bonon kaj malbonon, oni tentos vin kaj delo-gos. Tiam rememoru vian avinjon, kion ŝi diris al vi, pro-menante kun vi. Vi scias, ke mi rezignis agrablan vivon, kiun proponis al mi la prusa reĝo kaj prefere mi laboris
 
-ĝis mortiĝo ol renegatigi miajn infanojn. Do ankaŭ vi amu la ĉeąn landon kiel patrinon super ĉio, laboru por
+ĝis mortiĝo ol renegatigi miajn infanojn. Do ankaŭ vi amu la ĉeĥn landon kiel patrinon super ĉio, laboru por
 
 ĝi kiel bonaj infanoj kaj la profetaĵo, kiun vi timas, ne plenumiĝos. Kiam vi maturiĝos, mi ne estos plu ĉi tie, sed mi esperas, ke vi memoros la vortojn de via avinjo,”
 
@@ -2730,14 +2724,14 @@ respondis avinjo levante sin de la benko kaj admonante la infanojn al reveno.
 
 ”Rigardu, la suno estas subiranta en skarlato, morgaŭ pluvos,” turnante sin poste al la montoj, ŝi aldonis: ”kaj Snêòka havas kufon.”
 
-”Kompatinda sinjoro Bayer, kiel li suferos, devante iri en la arbaron,” diris kompateme Vilém, rememorante pri la arbaristo de Krkonoôe.
+”Kompatinda sinjoro Bayer, kiel li suferos, devante iri en la arbaron,” diris kompateme Vilém, rememorante pri la arbaristo de Krkonoŝe.
 
 ”ĉiu profesio havas siajn malagrablaĵojn kaj kiu elektis, devas elporti bonon kun malbono eĉ se li la kapon risku,” diris avinjo.
 
 ”Mi estos tamen arbaristo kaj iros gaja al sinjoro Bayer,” diris Jan kaj ellasinte la paperdrakon en la aeron, li kuregis malsupren de la monto kaj Vilém lin sekvis, ĉar aŭdiĝis sonorila kunvokado de la brutaro, kiun la brut-paŝtisto pelis de la herbejo hejmen kaj la infanoj ĝojiĝis pro tiuj, kiuj iris antaŭ la trupo portante sur ruĝaj ledaj ĉirkaŭkoloj sonorilojn el flava kupro, el kiuj ĉiu alie sonoris. Oni povis ankaŭ sur la bovinoj rimarki, ke ili konscias tiun honorigon; ili fiere balancis la kapojn de unu flanko al alia kaj la moviĝantaj sonoriloj agrable harmo-niis. Adélka, vidante ilin, tuj komencis kanteti: ”Hoŭ, hoŭ, bovinoj iras, portante lakton kun kremo,” kaj tiris avinjon de la deklivo; sed avinjo sin returnis por rigardi Barunkan, kiu staris ankoraŭ sur la monto. ŝi estis tute absorbita per rigardado de la firmamento, sur kiu formiĝis okcidente la plej belaj bildoj. Jen leviĝas sur hela fundo per gigantaj konturoj malhelaj montoj de
 
 
-bizaraj formoj, jen longaj vertoj de arbaroj, jen malgrandaj montoj, sur ili kasteloj kaj preĝejoj; aliloke sur la ebenaĵo leviĝas graciaj kolonoj kaj pordegarkoj reme-morigantaj la grekan ar˛itekturon, kaj la ruĝega brilo de la subiranta suno estas pasamentita de oraj hieroglifoj kaj arabeskoj. Kaj tiuj montoj, arbaroj kaj kasteloj disiĝas kaj sur ilia loko formiĝas aliaj, ankoraŭ pli fantaziaj. Tio tiel plaĉas al la knabino, ke ŝi suprenvokas avinjon, sed avinjo ne volas ankoraŭ foje supreniri la monton, ŝi diras, ke ŝi ne havas plu junajn krurojn kaj la knabino devas malsupreniri al la ceteraj.
+bizaraj formoj, jen longaj vertoj de arbaroj, jen malgrandaj montoj, sur ili kasteloj kaj preĝejoj; aliloke sur la ebenaĵo leviĝas graciaj kolonoj kaj pordegarkoj reme-morigantaj la grekan arĥitekturon, kaj la ruĝega brilo de la subiranta suno estas pasamentita de oraj hieroglifoj kaj arabeskoj. Kaj tiuj montoj, arbaroj kaj kasteloj disiĝas kaj sur ilia loko formiĝas aliaj, ankoraŭ pli fantaziaj. Tio tiel plaĉas al la knabino, ke ŝi suprenvokas avinjon, sed avinjo ne volas ankoraŭ foje supreniri la monton, ŝi diras, ke ŝi ne havas plu junajn krurojn kaj la knabino devas malsupreniri al la ceteraj.
 
 Matene je la Festo de ĉiuj Sanktuloj la infanoj iris kiel kutime renkonte al avinjo, kaj ili diris dumvoje: ”Hodiaŭ avinjo alportos al ni el la preĝejo kandelojn.” Kaj avinjo alportis kandelojn. ”Se ni ne povas iri en la tombejon kaj oferi ilin por la animoj, ni bruligos ilin hejme,” ŝi diris. Tiel ŝi festis ĉiujare la feston de mortintoj hejme kun la infanoj. Vespere dum la sama festo ŝi vaksgluis la bruligitajn kandelojn sur la tablo, citante ĉe ĉiu la animon, por kiu la kandelo estas oferdonita. Poste ŝi vak-sofiksis ankaŭ kelkajn el ili sen nomoj, dirante: ”Ili brulu por tiuj, kiujn neniu rememoras.”
 
@@ -2764,7 +2758,7 @@ Eĉ laŭguste petoli ĉirkaŭ la tablo ili ne povis, nek blovi, nek subite malfe
 la homoj diris ”ke ili revenas de la studado, ĉar ili ĉiam laŭdire ion lernas tie”, — ofte kaŭzis, ke oni komencis pri ili paroli. Kaj parolante pri ili, oni komencis paroli pri ŝtelistoj ĝenerale kaj poste oni rakontis mirrakontojn pri brigantoj aŭ arbarrabistoj. La infanoj sidis silente kiel musoj, sed por tuta mondo ili ne elirus antaŭ la pordon, tiel ili timis. Tial avinjo ne ŝatis tiajn babilaĵojn, sed tamen jam ŝi ne povis ĉesigi la fluon de tiaj rakontaĵoj.
 
 
-Post sankta Marteno estis en la urbo vintra foiro; sinjorino Proôková iris kun Bêtka kaj Vorôa en la urbon por aĉeti provizon da vazaro kaj diversaj utilaĵoj por la tuta vintro. La infanoj apenaŭ povis ĝisatendi la patrinon, ĉar ŝi ĉiam alportis al ili ian ludilon kaj bonan marcipanon kaj avinjo ricevis ĉiun jaron lanŝtrumpojn, pantoflojn kaj duondekduon da ŝnuroj por ŝpinrado kiel foirdonacon.
+Post sankta Marteno estis en la urbo vintra foiro; sinjorino Proŝková iris kun Bêtka kaj Vorŝa en la urbon por aĉeti provizon da vazaro kaj diversaj utilaĵoj por la tuta vintro. La infanoj apenaŭ povis ĝisatendi la patrinon, ĉar ŝi ĉiam alportis al ili ian ludilon kaj bonan marcipanon kaj avinjo ricevis ĉiun jaron lanŝtrumpojn, pantoflojn kaj duondekduon da ŝnuroj por ŝpinrado kiel foirdonacon.
 
 Kiam ŝi metis tiujn ĉi en la tirkeston, ŝi diris al Jan: ”Se vi ne estus, sufiĉus por mi unu.”
 
@@ -2790,7 +2784,7 @@ Jan forprenis la trumpeton de la buŝo, sed kvazaŭ li ne estus aŭdinta, kion d
 ”Nu, tio povas esti bela, kaj en la urbo oni rakontis, ke sankta Nikolao aĉetis plenan veturilon da donacoj kaj ke
 
 
-li ĉijare estos malavara por la obeemaj infanoj!” diris Vorôa, aŭdante en la pordo la vortojn de avinjo.
+li ĉijare estos malavara por la obeemaj infanoj!” diris Vorŝa, aŭdante en la pordo la vortojn de avinjo.
 
 Tuj, kiam venis la morgaŭan tagon la instruisto, Adél-ka eltiris kuraĝoplene sian tabulon kaj sidiĝis kun la ceteraj; ŝi bone atentis kaj post la leciono ŝi alkuris kun granda ĝojo al avinjo por diri al ŝi, ke ŝi konas ĉiujn literojn sur la unuaj linioj, kaj tuj ŝi ilin ripetis al avinjo kun ĉiuj signoj, kiujn al ili la instruisto aligis, por pli bone memorfiksi ilin. La patrino kaj avinjo estis pri ŝi kontentaj, precipe kiam ŝi ankaŭ la morgaŭan tagon ilnis; sed ĉar ŝi ofte montris ilin al avinjo kaj volis esti ekzamenata de ŝi, fine avinjo konis ilin same bone kiel la nepino. ”Ni vidu,” ŝi diris al si, ”dum mia tuta vivo ne venis al mi ideo, ke ankaŭ mi povus lerni la alfabeton kaj nun en la tagoj de maljunaĝo tio okazas. Vere, se oni volas trakti la infanojn, oni devas iam ankaŭ infaniĝi.”
 
@@ -2799,7 +2793,7 @@ Iun tagon Jan enkuris en la ĉambron kun krio: ”Infanoj, infanoj, venu rigardi
 
 kastela biblioteko. Kiam avinjo diris: ”Rakontu al ni ion el tiuj kronikoj!” kaj la patrino rakontis, tio ne interesis la infanojn kaj la ceterajn tiom, kiom tio, kiam ŝi komencis priskribi la vivon en Vieno; tio plaĉis al ĉiuj, kaj se la ŝpinistinoj diris: ”Kiel bele estas sendube en tiu urbo,” la infanoj, ne pli multe dezirante, certe pensis: ”Ni estu jam grandaj, por ke ni povu tien iri por rigardi!”
 
-Tamen super ĉio ili ĉiuj, krom la patrino, kiu ne volonte ilin aŭskultis, ŝatis la mirrakontojn de avinjo pri la princinoj kun oraj steloj sur la frunto, pri kavaliroj kaj princoj ensorĉitaj je leonoj kaj hundoj aŭ eĉ je ŝtonegoj, pri aveloj en kiuj estis enmetitaj kompletaj multekostaj roboj, pri oraj kasteloj kaj maroj, sur kies fundo loĝas belaj nimfoj. La patrino ne supozis, ke Barunka ofte ĉe la trikado enpensiĝante kaj rigardante tra la fenestro la nudajn deklivojn kaj neĝokovritan valon, vidas tie pa-radizon, palacon el multekostaj ŝtonoj, fajrokolorajn birdojn, sinjorinojn, kies oraj haroj pendas de la kapo, kaj ke la glacikovrita rivero ŝanĝiĝis al blua ondiĝanta maro, sur kies ondoj balanciĝas belegaj nimfoj en perlaj orna-moj. Sultán, kiu ronkis, kuŝante sur la planko, ne sonĝis pri la honoro, kiun la knaboj al li ofte faris, juĝante ĝin ensorĉita princo. — Kaj kiel agrable estis en la ĉambro, kiam krepuskiĝis! Vorôa fermis la fenestrokovrilojn, en la kameno krakis rezinaj lignobranĉoj, en mezo de la ĉambro oni starigis altan lignan kandelabron, en kies
+Tamen super ĉio ili ĉiuj, krom la patrino, kiu ne volonte ilin aŭskultis, ŝatis la mirrakontojn de avinjo pri la princinoj kun oraj steloj sur la frunto, pri kavaliroj kaj princoj ensorĉitaj je leonoj kaj hundoj aŭ eĉ je ŝtonegoj, pri aveloj en kiuj estis enmetitaj kompletaj multekostaj roboj, pri oraj kasteloj kaj maroj, sur kies fundo loĝas belaj nimfoj. La patrino ne supozis, ke Barunka ofte ĉe la trikado enpensiĝante kaj rigardante tra la fenestro la nudajn deklivojn kaj neĝokovritan valon, vidas tie pa-radizon, palacon el multekostaj ŝtonoj, fajrokolorajn birdojn, sinjorinojn, kies oraj haroj pendas de la kapo, kaj ke la glacikovrita rivero ŝanĝiĝis al blua ondiĝanta maro, sur kies ondoj balanciĝas belegaj nimfoj en perlaj orna-moj. Sultán, kiu ronkis, kuŝante sur la planko, ne sonĝis pri la honoro, kiun la knaboj al li ofte faris, juĝante ĝin ensorĉita princo. — Kaj kiel agrable estis en la ĉambro, kiam krepuskiĝis! Vorŝa fermis la fenestrokovrilojn, en la kameno krakis rezinaj lignobranĉoj, en mezo de la ĉambro oni starigis altan lignan kandelabron, en kies
 
 
 ferajn tenilojn oni enŝovis flamantajn torĉojn. ĉirkaŭe oni starigis benkojn kaj tablojn por la ŝpinistinoj, por kiuj ankaŭ avinjo preparis ĉiufoje pajlan korbon plenan de sekigitaj pomtranĉaĵoj kaj prunoj. Kun kia senpaci-enco atendis la infanoj, kiam la pordo de la antaŭĉambro malfermiĝos kaj la ŝpinistinoj aperos! Dum la ŝpinvesperoj avinjo neniam komencis rakonti, nur kiam ĉiuj ŝpinistinoj estis kunvenintaj. Dum la tuta tago ŝi kantetis adventajn kantojn.
@@ -2810,7 +2804,7 @@ Antaŭ ol la infanoj tiel bone konis avinjon, ŝiajn bonajn kaj malbonajn moment
 
 ”Do, el la deka; en la deka poŝo estas sekvanta mirrakonto: Estis reĝo, kiu havis platon, sur la plato katon, ĝi atendis raton.” Kaj jen estis ankaŭ fino.
 
-Tamen plej malbone estis, kiam avinjo aludis la ruĝan ĉapeton! Tion la infanoj ne povis aŭdi, ili tuj forkuris. ĉe ĉiu alia rakonto ili povus avinjon petinklinigi al tio, ke ŝi daŭrigu rakonti; ĉe tiu ĉi ili devis eĉ ne vorton perdi, se ili ne volis aŭdi ripetadon de siaj propraj vortoj. Konante jam tiel bone avinjon, ke ili sciis, ke ĉiuj petoj estus va-naj, ili pacience atendis la ŝpinistinojn. Plej frue venis ĉiam Kristla, post ŝi Míla, poste Cilka de Kudrna el la kastelo, konatulinoj de Bêtka kaj Vorôa, iam venis ankaŭ sinjorino patrino kun Manâinka kaj la arbaristedzino, kaj unufoje en semajno Kristla kondukis ankaŭ la junan edzinon de Tomeô, por kiu poste kutime venis li mem por ŝin rekonduki.
+Tamen plej malbone estis, kiam avinjo aludis la ruĝan ĉapeton! Tion la infanoj ne povis aŭdi, ili tuj forkuris. ĉe ĉiu alia rakonto ili povus avinjon petinklinigi al tio, ke ŝi daŭrigu rakonti; ĉe tiu ĉi ili devis eĉ ne vorton perdi, se ili ne volis aŭdi ripetadon de siaj propraj vortoj. Konante jam tiel bone avinjon, ke ili sciis, ke ĉiuj petoj estus va-naj, ili pacience atendis la ŝpinistinojn. Plej frue venis ĉiam Kristla, post ŝi Míla, poste Cilka de Kudrna el la kastelo, konatulinoj de Bêtka kaj Vorŝa, iam venis ankaŭ sinjorino patrino kun Manâinka kaj la arbaristedzino, kaj unufoje en semajno Kristla kondukis ankaŭ la junan edzinon de Tomeŝ, por kiu poste kutime venis li mem por ŝin rekonduki.
 
 Antaŭ ol la virinoj varmigis sin kaj sidiĝis al siaj radŝpiniloj, oni interparolis dum ioma tempo pri ĉio ajn. Se okazis al iu io nova en la mastrumejo, aŭ se ŝi aŭdis iun novaĵon, oni debatis pri tio; se estis iu festotago, kun kiu estis kunigita iu nacia kutimo aŭ superstiĉo, aŭ se tio estis festo de iu sanktulo, ankaŭ tio donis kaŭzon por interparolo. Ekzemple vespere antaŭ la festo de sankta Nikolao tuj Kristla demandis Adélkan, ĉu ŝi metis jam sian ŝtrumpon en la fenestron, ĉar Nikolaoj jam ĉirkaŭvagas.
 
@@ -2823,16 +2817,12 @@ Antaŭ ol la virinoj varmigis sin kaj sidiĝis al siaj radŝpiniloj, oni interpa
 
 La tago de Lucio estis por la infanoj tago tre malagrabla. Estis superstiĉo, ke en tiu nokto Lucio promenas, blanka, longa, malordhara virino, kaj oni timigis per ŝi la infanojn, ke ŝi prenos ilin, se ili estis malobeemaj.*
 
-”Timemo ne estas saĝa,” diris avinjo kaj ne ŝatis vidi, se oni per io timigas la infanojn; ŝi instruis ilin timi nenion krom la kolero de Dio, tamen refuti verecon de iu superstiĉo, kiel tion faris sinjoro Proôek, kiam oni komencis al li rakonti pri nikso, skabiulo, vaglumoj, fajroviroj, kiuj ofte antaŭ la pasanto ruliĝas kiel pajlofasko, sed al kiuj li devas por la lumigo de la vojo bone danki. k. t.
+”Timemo ne estas saĝa,” diris avinjo kaj ne ŝatis vidi, se oni per io timigas la infanojn; ŝi instruis ilin timi nenion krom la kolero de Dio, tamen refuti verecon de iu superstiĉo, kiel tion faris sinjoro Proŝek, kiam oni komencis al li rakonti pri nikso, skabiulo, vaglumoj, fajroviroj, kiuj ofte antaŭ la pasanto ruliĝas kiel pajlofasko, sed al kiuj li devas por la lumigo de la vojo bone danki. k. t.
 
-p. — tion ŝi ne sciis, ĉar kredo je ili estis en ŝi tre enra-dikigita. ĉe ŝi la tuta naturo estis plena de bonaj kaj malbonaj spiritoj. ŝi kredis ankaŭ je la malbona infera spi-
-
+p. — tion ŝi ne sciis, ĉar kredo je ili estis en ŝi tre enra-dikigita. ĉe ŝi la tuta naturo estis plena de bonaj kaj malbonaj spiritoj. ŝi kredis ankaŭ je la malbona infera spirito, kiun Dio sendas sur la teron por provi la homaron de Dio, ŝi tion firme kredis, sed ŝi ne timis, havante en la koro firman nedetrueblan fidon je Dio, en kies povo estas la tuta mondo, ĉielo kaj ankaŭ infero, kaj sen kies volo eĉ ne haro defalas de la homa kapo.
 * Ankaŭ en Slovakujo estas konata tiu superstiĉo, ke Lucio, senordhara, en blanktuko volvita virino, kun kribrilo sur la kapo iras tra la urbo.
 
-
-rito, kiun Dio sendas sur la teron por provi la homaron de Dio, ŝi tion firme kredis, sed ŝi ne timis, havante en la koro firman nedetrueblan fidon je Dio, en kies povo estas la tuta mondo, ĉielo kaj ankaŭ infero, kaj sen kies volo eĉ ne haro defalas de la homa kapo.
-
-Tiun fidon ŝi penis inokuli ankaŭ en la korojn de la infanoj. Tial ankaŭ kiam Vorôa en la tago de Lucio komencis paroli pri la blanka virino, avinjo tuj kriadmonis ŝin, aldonante, ke Lucio fortrinkas nur iom da nokto.
+Tiun fidon ŝi penis inokuli ankaŭ en la korojn de la infanoj. Tial ankaŭ kiam Vorŝa en la tago de Lucio komencis paroli pri la blanka virino, avinjo tuj kriadmonis ŝin, aldonante, ke Lucio fortrinkas nur iom da nokto.
 
 Plej bone sciis trakti la infanojn Míla. Li konstruis ĉiam por la knaboj glitveturilojn, plugilojn kaj ĉaretojn, aŭ li faris kenojn, kaj la knaboj ne malproksimiĝis de li. Se oni parolis pri io terura, kaj Vilém time premiĝis al li, li diris: ”Nenion timu Vilém; je diablo ni prenos krucifikson, je fantomo bastonon kaj ni batelpelos ilin.” Tio plaĉis al la knaboj, kaj kun Míla ili irus eĉ en noktomezo kien ajn; kaj avinjo kapjesante diris:
 
@@ -2847,7 +2837,7 @@ Plej bone sciis trakti la infanojn Míla. Li konstruis ĉiam por la knaboj glitv
 
 ”Ho, ne parolu tiel, eble estas ĉio ankoraŭ rebonige-bla,” diris Kristla malĝoje.
 
-”Mi dezirus tion, kiel vi, sed mi ne scias. La filino de la administranto furioze koleras al mi pro tio, kion ni estis farintaj al la italo. ŝi laŭdire aspiris lin, kaj kiam lin la princino pro tiu afero rapide forekspedis, ŝiriĝis ŝia tuta am-teksaĵo. ŝi senĉese sufloras al la administranto, ke li ne prenu min en la kastelon. Tio estas unu. La alia estus Lucio, filino de la vilaĝestro. Tiu nepre volas, ke mi estu ŝia reĝo dum ”la longa nokto”, kaj ĉar mi ne povas tiun honoron fari al ŝi, la vilaĝestro koleros kaj poste kiam Dio donos printempon, mi verŝajne kantos: En verda arbar’, la lasta saluto reeąs de mi, juna rekruto —,” kaj Míla komencis kanti, la knabinoj ankaŭ, nur Kristla ekploris.
+”Mi dezirus tion, kiel vi, sed mi ne scias. La filino de la administranto furioze koleras al mi pro tio, kion ni estis farintaj al la italo. ŝi laŭdire aspiris lin, kaj kiam lin la princino pro tiu afero rapide forekspedis, ŝiriĝis ŝia tuta am-teksaĵo. ŝi senĉese sufloras al la administranto, ke li ne prenu min en la kastelon. Tio estas unu. La alia estus Lucio, filino de la vilaĝestro. Tiu nepre volas, ke mi estu ŝia reĝo dum ”la longa nokto”, kaj ĉar mi ne povas tiun honoron fari al ŝi, la vilaĝestro koleros kaj poste kiam Dio donos printempon, mi verŝajne kantos: En verda arbar’, la lasta saluto reeĥs de mi, juna rekruto —,” kaj Míla komencis kanti, la knabinoj ankaŭ, nur Kristla ekploris.
 
 ”Nu, ne ploru, knabino, ĝis printempo estas longe ankoraŭ, kiu scias, kion la bona Dio preparas,” konsolis avinjo.
 
@@ -2873,10 +2863,10 @@ Antaŭ la festoj de Kristnasko alternis rakontado de fabeloj kaj kantado kun int
 
 **XII **
 
-Estis kutimo ne nur en la muelejo sed ankaŭ en la arbaristejo kaj en Staré bêlidlo, ke al ĉiu, kiu venis en la domon je kristnaska vespero kaj Festo de Dio, oni donis manĝi kaj trinki ĝis satiĝo; kaj se estus neniu veninta, avinjo estus irinta sur la disvojon por serĉi iun gaston. Sed kian ĝojon ŝi havis, kiam neatendite venis an-taŭ la kristnaska vespero ŝia filo Kaôpar kaj la filo da ŝia frato el Oleônice! Tutan duontagon ŝi ploris pro ĝojo kaj ĉiumomente ŝi forkuris de la bakado de plektokukoj en
+Estis kutimo ne nur en la muelejo sed ankaŭ en la arbaristejo kaj en Staré bêlidlo, ke al ĉiu, kiu venis en la domon je kristnaska vespero kaj Festo de Dio, oni donis manĝi kaj trinki ĝis satiĝo; kaj se estus neniu veninta, avinjo estus irinta sur la disvojon por serĉi iun gaston. Sed kian ĝojon ŝi havis, kiam neatendite venis an-taŭ la kristnaska vespero ŝia filo Kaŝpar kaj la filo da ŝia frato el Oleŝnice! Tutan duontagon ŝi ploris pro ĝojo kaj ĉiumomente ŝi forkuris de la bakado de plektokukoj en
 
 
-la ĉambron, kie la venintaj sidis inter la infanoj por rigardi la filon, aŭ por demandi la nevon, kion faras tiu aŭ alia en Oleônice, kaj al la infanoj ŝi ripetis ne unufoje:
+la ĉambron, kie la venintaj sidis inter la infanoj por rigardi la filon, aŭ por demandi la nevon, kion faras tiu aŭ alia en Oleŝnice, kaj al la infanoj ŝi ripetis ne unufoje:
 
 ”Rigardu la onklon, li estas vera portreto de via avo, nur lian staturon li ne posedas.” La infanoj rigardis ambaŭ onklojn de ĉiuj flankoj kaj tiuj ĉi tre plaĉis al ili, precipe pro tio, ke ili amike respondis ĉiun ilian demandon.
 
@@ -2924,11 +2914,11 @@ memoras, Kaŝpar, vi estis tiam, kiam ni estis tie, jam granda knabo?” diris a
 
 ”sed ankaŭ vi forgesis pri la sekaj fruktoj.”
 
-”Vi scias ja, ke mi ne tro ŝatis tion ĉi; en Dobruôka oni nomas tion muziko. Sed ion alian mi rememoris, kion ni ĉiuj plezure aŭskultis.”
+”Vi scias ja, ke mi ne tro ŝatis tion ĉi; en Dobruŝka oni nomas tion muziko. Sed ion alian mi rememoris, kion ni ĉiuj plezure aŭskultis.”
 
 ”Mi ja scias, kion vi pensas: la kanton de paŝtistoj; tio estas ankaŭ ĉi tie, atendu; post nelonge vi ankaŭ aŭdos
 
-ĝin,” diris avinjo, kaj apenaŭ ŝi finparolis, aŭdiĝis de ekstere paŝtista trumpeto. Plej unue li trumpetis melodion de la paŝtista kanto, poste li komencis kanti: ”Supren, leviĝu, paŝtistoj, aŭskultu novaĵon, la Savonto naskiĝis en Betlehemo en stalo,” kaj tiel plu. — ”Vi estas prava, Kaôpar, se mi ne aŭdus tiun kanton, la Kristvespero ne
+ĝin,” diris avinjo, kaj apenaŭ ŝi finparolis, aŭdiĝis de ekstere paŝtista trumpeto. Plej unue li trumpetis melodion de la paŝtista kanto, poste li komencis kanti: ”Supren, leviĝu, paŝtistoj, aŭskultu novaĵon, la Savonto naskiĝis en Betlehemo en stalo,” kaj tiel plu. — ”Vi estas prava, Kaŝpar, se mi ne aŭdus tiun kanton, la Kristvespero ne
 
 
 ŝajnus al mi tiel gaja,” diris avinjo aŭskultante kun plezuro. Poste ŝi eliris eksteren kaj pridonacis la paŝtistojn malavare.
@@ -2937,7 +2927,7 @@ En la tago de sankta Stefano la knaboj iris kanti en la muelejon kaj en la arbar
 
 La kristnaskaj tagoj pasis; la infanoj interparolis jam, ke venos la tri reĝoj, kaj ke la instruisto venos skribi K M
 
-B sur la pordojn kaj kanti, kaj nur post la festo de la tri reĝoj la ŝpinistinoj solenis ”la longan nokton”. En Staré bêlidlo kaj en la muelejo ne estis kiel en la vilaĝo, kie estis multe da gejunularo; tie oni elektis reĝinon kaj reĝon, estis muziko, oni ornamis ŝpinspindelon kaj donis harligaĵon. En Staré bêlidlo oni aranĝis bonan vespermanĝon, la ŝpinistinoj kunvenis, oni kantis, manĝis kaj trinkis kaj kiam subite eksonis malantaŭ la pordo gurdo, oni komencis danci en la kuirejo. Venis ankaŭ Tomeô, sinjoro patro kaj la arbaristo, venis ankaŭ aliaj kaj malgranda balo estis improvizita. La kuirejo estis ja pavimita nur per brikoj, sed tio neniel ĝenis la knabinojn, kaj kiuj domaĝis la ŝuojn, tiuj dancis nudpiede.
+B sur la pordojn kaj kanti, kaj nur post la festo de la tri reĝoj la ŝpinistinoj solenis ”la longan nokton”. En Staré bêlidlo kaj en la muelejo ne estis kiel en la vilaĝo, kie estis multe da gejunularo; tie oni elektis reĝinon kaj reĝon, estis muziko, oni ornamis ŝpinspindelon kaj donis harligaĵon. En Staré bêlidlo oni aranĝis bonan vespermanĝon, la ŝpinistinoj kunvenis, oni kantis, manĝis kaj trinkis kaj kiam subite eksonis malantaŭ la pordo gurdo, oni komencis danci en la kuirejo. Venis ankaŭ Tomeŝ, sinjoro patro kaj la arbaristo, venis ankaŭ aliaj kaj malgranda balo estis improvizita. La kuirejo estis ja pavimita nur per brikoj, sed tio neniel ĝenis la knabinojn, kaj kiuj domaĝis la ŝuojn, tiuj dancis nudpiede.
 
 ”Nu, avinjo, ni povus ankaŭ kune iom aerumi la faldojn, ĉu ne?” ridetis sinjoro patro venante el la ĉambro, kie sidis la maljunaj, en la kuirejon inter la dancantojn,
 
@@ -2950,32 +2940,32 @@ kie ankaŭ estis avinjo, ĉar ŝi devis inspekti la geetularon, kiu meze de la r
 
 ”Ho, vi estas ankoraŭ kiel koturno, avinjo, ni tamen povus provi danci,” opiniis sinjoro patro, turnante la flartabakujon inter la fingroj.
 
-”Jen estas dancantino, patro, tiu scias turniĝi kiel spindelo,” ridis avinjo prenante je la mano la junan edzinon de Tomeô, kiu staris malantaŭ sinjoro patro kaj aŭskultis ilian dialogon.
+”Jen estas dancantino, patro, tiu scias turniĝi kiel spindelo,” ridis avinjo prenante je la mano la junan edzinon de Tomeŝ, kiu staris malantaŭ sinjoro patro kaj aŭskultis ilian dialogon.
 
 Gaje la juna virino prenis sinjoron patron je la mano, al Kudrna ŝi diris, ke li ludu la unuan malrapide. Kudrna, tenante en unu mano pecon da miliaĵo, kiun li de tempo al tempo manĝis, ekludis malrapidan nacian valson
 
-”sousedská”, kaj sinjoro patro devis vole nevole danci. La gejunularo komencis aplaŭdi tiom, ke la sinjorinoj eliris el la ĉambro por rigardi, kio okazis. Kiam ili estis tie, Tomeô prenis al danco la muelistedzinon, sinjoro patro estante ”en fajro” dancis ankaŭ kun la domestrino kaj
+”sousedská”, kaj sinjoro patro devis vole nevole danci. La gejunularo komencis aplaŭdi tiom, ke la sinjorinoj eliris el la ĉambro por rigardi, kio okazis. Kiam ili estis tie, Tomeŝ prenis al danco la muelistedzinon, sinjoro patro estante ”en fajro” dancis ankaŭ kun la domestrino kaj
 
 * Popolaj dancoj. *R. de trad. *
 
 
 tiel ankaŭ la maljunaj pasigis per dancado iom da tempo kaj avinjo priridis poste sinjoron patron.
 
-Kaj apenaŭ estis pasinta la ”longa nokto”, estis refoje festeno en la muelejo, oni buĉis porkon, fritis bulkojn, ĉe ĉio devis esti la amikoj el Staré bêlidlo kaj la arbaristo; sinjoro patro venigis ilin per glitveturilo. Tiu ĉi festo ripetiĝis poste en la arbaristejo kaj fine ankaŭ ĉe Proôek, kie oni ludis unu tagon sanktan Doroteon. Reĝo Diokleciano estis Václav Kudrna, virgulino Doroteo estis lia fratino Lída, du korteganoj, juĝisto, ekzekutisto kaj ties du helpantoj estis knaboj verŝajne el Òernov. La helpantoj kaj la korteganoj portis saketojn por donacoj. Antaŭ la domo de Proôek estis longa glitvojo, tie kutime haltis la sinjoroj aktoroj por iom amuziĝi per glitado; virgulino Doroteo rigardis ilin triste, tremante pro malvarmo.
+Kaj apenaŭ estis pasinta la ”longa nokto”, estis refoje festeno en la muelejo, oni buĉis porkon, fritis bulkojn, ĉe ĉio devis esti la amikoj el Staré bêlidlo kaj la arbaristo; sinjoro patro venigis ilin per glitveturilo. Tiu ĉi festo ripetiĝis poste en la arbaristejo kaj fine ankaŭ ĉe Proŝek, kie oni ludis unu tagon sanktan Doroteon. Reĝo Diokleciano estis Václav Kudrna, virgulino Doroteo estis lia fratino Lída, du korteganoj, juĝisto, ekzekutisto kaj ties du helpantoj estis knaboj verŝajne el Òernov. La helpantoj kaj la korteganoj portis saketojn por donacoj. Antaŭ la domo de Proŝek estis longa glitvojo, tie kutime haltis la sinjoroj aktoroj por iom amuziĝi per glitado; virgulino Doroteo rigardis ilin triste, tremante pro malvarmo.
 
 Kvankam ŝi admonis ilin, ke ili jam iru, ŝia voĉo kontraŭ tiom da aliaj estis malforta kaj ŝi devis multfoje ankoraŭ esti atestantino de ilia batalo per neĝbuloj, se iu puŝis la alian ĉe la glitado. Fine ili enpaŝis en la domon, kie akceptis ilin hundoj kun grandega bojado kaj la infanoj kun ĝojo. Apud la forno ili reordigis siajn vestojn kaj formetis la saketojn. Iliaj kostumoj estis tre simplaj; virgulino Doroteo havis botojn de sia frato, sur siaj vestoj blankan robon el maldika tolo, prunteprenitan de Manâinka, ĉirkaŭ la kolo koralojn, anstataŭ vualo blankan ŝultrotukon de sia patrino kaj sur ĝi kronon el papero.
 
 
 La knaboj havis sur siaj vestoj blankajn ĉemizojn, ĉirkaŭ la talio diverskolorajn tukojn kaj paperajn ĉapojn. Diokleciano havis ankaŭ kronon kaj de liaj ŝultroj pendis mantelo, florkolora antaŭtuko, kiun dimanĉe portis sinjorino patrino, kiun tiu ĉi kun speciala komplezo prun-tis al li. Iom varmiĝante ili stariĝis meze de la ĉambro kaj komencis prezenti sian spektaklon; la infanoj aŭdis tion ĉiujare, sed ĉiam ĝi tre plaĉis al ili. Kiam poste la reĝo Diokleciano, idolano, kondamnas virgulinon Doroteon, kristaninon, ke ŝi mortu per mano de ekzekutisto, la helpantoj de tiu ĉi prenas ŝin sub la brakoj kaj kondukas ŝin sur eŝafodon, kie atendas ŝin la ekzekutisto kun levita glavo kaj vokas kun terura patoso: ”Virgulino Doroteo genuiĝu, pri la glavo ne timiĝu, mallevu fiere la kapon, mi faros majstrecan hakon!” Virgulino Doroteo genuiĝas, mallevas la kapon kaj la ekzekutisto forhakas ŝian kronon de la kapo, kiun la helpantoj relevas. Poste ĉiuj kliniĝas, virgulino Doroteo refoje metas la kronon sur sian kapon kaj stariĝas en angulon al la pordo.
 
-”Rigardu, kiel la infanoj scias tion bele ludi, estas ĝojo aŭskulti,” diras Vorôa.
+”Rigardu, kiel la infanoj scias tion bele ludi, estas ĝojo aŭskulti,” diras Vorŝa.
 
 Avinjo ankaŭ tre laŭdas ilin kaj la infanoj, ŝarĝitaj de multaj donacoj, eliras el la pordo. Malantaŭ la domo ili ekzamenas, kion ili estis ricevintaj; la nutraĵon distribuas la reĝo tuj, sed monon li ŝovas en sian poŝon, ĉar li sola kiel direktoro de la tuta entrepreno rajtis tion kaj ĉar li
 
 
-ankaŭ portis elspezojn kaj respondecon. Post tia laŭrajta distribuo la infanoj marŝis al Riesenburk. La infanoj de Proôek dum kelkaj tagoj ripetis fragmentojn el la dekla-maĵoj kaj ludis Doroteon. Nur la patrino ne povis kompreni, ke tia sensencaĵo povas al iu plaĉi.
+ankaŭ portis elspezojn kaj respondecon. Post tia laŭrajta distribuo la infanoj marŝis al Riesenburk. La infanoj de Proŝek dum kelkaj tagoj ripetis fragmentojn el la dekla-maĵoj kaj ludis Doroteon. Nur la patrino ne povis kompreni, ke tia sensencaĵo povas al iu plaĉi.
 
-Kaj jen estis jam karnavalo ĉi tie, kaj dimanĉe alvenis el la urbo bela glitveturilo. La ĉevaloj havis sonorilojn, kiuj en la korto tiel forte sonis, kiam ajn la ĉevaloj mo-viĝis, ke korniko, la vintra vizitanto de la sojlo, rapide forflugis sur la sorparbon kaj la kokinoj kun paseroj kun granda miro rigardis la ĉevalojn, pensante verŝajne: Sinjoro mia reĝo, kion tio signifas! Oni venis por inviti la familion de Proôek, ke ĝi solenu la finon de la karnavalo ĉe la baptopatro Stanickë en la urbo. Avinjo tamen neniam konsentis iri; ŝi diris: ”Kion tie? Lasu min hejme, mi ne konvenas inter urbanojn.” Ambaŭ Stanickë estis bonaj kaj amikaj homoj; sed ĉar ili posedis gastejon, alvenis diversaj gastoj ankaŭ de la malproksimeco de kelkaj mejloj kaj tio ne estis societo por la modera avinjo.
+Kaj jen estis jam karnavalo ĉi tie, kaj dimanĉe alvenis el la urbo bela glitveturilo. La ĉevaloj havis sonorilojn, kiuj en la korto tiel forte sonis, kiam ajn la ĉevaloj mo-viĝis, ke korniko, la vintra vizitanto de la sojlo, rapide forflugis sur la sorparbon kaj la kokinoj kun paseroj kun granda miro rigardis la ĉevalojn, pensante verŝajne: Sinjoro mia reĝo, kion tio signifas! Oni venis por inviti la familion de Proŝek, ke ĝi solenu la finon de la karnavalo ĉe la baptopatro Stanickë en la urbo. Avinjo tamen neniam konsentis iri; ŝi diris: ”Kion tie? Lasu min hejme, mi ne konvenas inter urbanojn.” Ambaŭ Stanickë estis bonaj kaj amikaj homoj; sed ĉar ili posedis gastejon, alvenis diversaj gastoj ankaŭ de la malproksimeco de kelkaj mejloj kaj tio ne estis societo por la modera avinjo.
 
 Kiam vespere la infanoj alveturis hejmen, ili rakontis al avinjo, kion bonan ili havis, ili alportis al ŝi pecojn da manĝaĵoj, laŭdis la bruan muzikon kaj rakontis, kiu estis tie.
 
@@ -2997,14 +2987,14 @@ La lastan tagon de la karnavalo venis ankaŭ kun granda krio maskitaro, fronte t
 La karnavalo estis metita en tombon, kaj kun ĝi finiĝis la vintraj amuzoj. Avinjo kantis ĉe la radŝpinilo fastajn kantojn; kiam la infanoj alsidiĝis al ŝi, ŝi rakontis al ili pri la vivo de Jesuo Kristo kaj la unuan fastan dimanĉon ŝi surmetis funebran veston. La tagoj estis pli longaj, kaj la suno pli potenca, varmega vento degeligis la neĝon sur la deklivoj. La kokinoj jam denove gaje pepis sur la korto, la mastrinoj, kunveninte, parolis pri kovmetado de
 
 
-ovoj, pri semado de lino, la mastroj preparis plugilojn kaj erpilojn. Kiam la arbaristo volis el la kontraŭa arbaro rekte al Staré bêlidlo, li ne povis plu trans la riveron, la glacio estis krevanta kaj iom post iom popece adiaŭanta, kiel sinjoro patro diris, kiam li matene iris inspekti la akvobarilon kaj por momento haltis sur la domperono de Proôek ĉe avinjo.
+ovoj, pri semado de lino, la mastroj preparis plugilojn kaj erpilojn. Kiam la arbaristo volis el la kontraŭa arbaro rekte al Staré bêlidlo, li ne povis plu trans la riveron, la glacio estis krevanta kaj iom post iom popece adiaŭanta, kiel sinjoro patro diris, kiam li matene iris inspekti la akvobarilon kaj por momento haltis sur la domperono de Proŝek ĉe avinjo.
 
 Pasis dimanĉoj la Nigra, la Svata, la Terna, kaj la kvi-nan dimanĉon, la Mortan, la infanoj ekĝojis: ”Hodiaŭ ni elportos la morton.” Kaj la knabinoj aldonis: ”Hodiaŭ estas nia petkantado.” Avinjo aranĝis al Adélka ”somer-arbon”, por kiu ŝi kolektis dum kelkaj tagoj ovoŝelojn, pendigis ilin sur ĝi, surligis ruĝajn rubandojn, por ke ĝi havu gajigan aspekton. La knabinoj iris petkanti. Posttagmeze ĉiuj knabinoj kunvenis en la muelejo, kie oni aranĝis la mortfiguron. Cilka faris pajlan faskon, ĉiu el la knabinoj donis ion el la vestaro por ĝi; ju pli bela estis la Mortfiguro, des pli granda fiero. Kiam ĝi estis aranĝita, du knabinoj prenis ĝin sub la brakojn, la ceteraj parviciĝis malantaŭ ili, kaj turnante la somerarbojn ili kantis: ”La morton ni portas el la vilaĝo, novan someron en la vilaĝon,” irante de la muelejo al la kluzo. La pliaĝa junularo iris nemalproksime post ili, sed la knaboj, moke gestante, ilin ĉirkaŭsaltis, volante al la Mortfiguro de-preni la kufon; sed la knabinoj defendis ĝin. Alveninte al la kluzo, ili rapide senvestigis la morton kaj kun granda
 
 
 ĝojvokado ĵetis la faskon en la akvon; post tio la knaboj ariĝis kun la knabinoj kaj kune ekkantis: ”La morto naĝas en la akvo, la nova somero veturas al ni kun ruĝaj ovoj, kun flavaj paskokukoj.” Poste la knabinoj siavice komencis: ”Somero, somero, kie vi estis tiel longe? ĉe la fonto ĉe la akvo — mi lavis la manojn kaj la piedojn. Violo, rozo flori ne povas, ĝis kiam Dio ilin helpos.” Kaj nun la knaboj aŭdiĝis: ”Sankta Petro el Romo, sendu botelon da vino, por ke ni trinku kaj Dion laŭdu.”
 
-”Nu, venu, venu, petkantantoj!” vokis sinjorino Proôek, aŭskultante sur la domperono la junularon; ”eniru, ni ne donos al vi la vinon, sed tamen ion, por ke vi gajiĝu.”
+”Nu, venu, venu, petkantantoj!” vokis sinjorino Proŝek, aŭskultante sur la domperono la junularon; ”eniru, ni ne donos al vi la vinon, sed tamen ion, por ke vi gajiĝu.”
 
 La junularo eniris kun la hejmaj knabinoj en la ĉambron, kaj Kristla kun la ceteraj iris post ili, ĝojante kaj kunkantante.
 
@@ -3013,9 +3003,9 @@ La matenon de la Palma dimanĉo Barunka kuris al la rivero por pluki amentojn; i
 En la Paska merkredo, kiam avinjo finŝpinis sian taskon kaj estis forportanta la radŝpinilon en la subtegmenton, Adélka vokis: ”Ho, la radŝpinilo jam iras en la subtegmenton, avinjo ŝpinos per la spindelo!”
 
 
-”Se Dio donos al ni sanon ĝis la vintro, tiam ni reportos ĝin malsupren,” diris al ŝi avinjo. En la Verda ĵaŭdo la infanoj jam sciis, ke ili manĝos nenion alian krom la judaskukoj kun mielo. En Staré bêlidlo ne estis abeloj, sed sinjoro patro sendis ĉiam mielĉelaron, kiam li inspektis. Sinjoro patro estis abelkulturisto kaj havis multe da abelujoj; li promesis ankaŭ al sinjorino Proôková, kiam prosperos lia abelaro, ke ili ricevos, ĉar pli ol unufoje li aŭdis de avinjo, ke ŝi nenion pli dezirus havi ĉe la domo ol abelujo, ke estas gaje al homo, kiam oni vidas la abelojn dum la tuta tago flugi el abelujo en abelujon kaj diligente labori.
+”Se Dio donos al ni sanon ĝis la vintro, tiam ni reportos ĝin malsupren,” diris al ŝi avinjo. En la Verda ĵaŭdo la infanoj jam sciis, ke ili manĝos nenion alian krom la judaskukoj kun mielo. En Staré bêlidlo ne estis abeloj, sed sinjoro patro sendis ĉiam mielĉelaron, kiam li inspektis. Sinjoro patro estis abelkulturisto kaj havis multe da abelujoj; li promesis ankaŭ al sinjorino Proŝková, kiam prosperos lia abelaro, ke ili ricevos, ĉar pli ol unufoje li aŭdis de avinjo, ke ŝi nenion pli dezirus havi ĉe la domo ol abelujo, ke estas gaje al homo, kiam oni vidas la abelojn dum la tuta tago flugi el abelujo en abelujon kaj diligente labori.
 
-”Barunka, leviĝu, la suno tuj eliros!” avinjo vekis en la Paska vendredo matene la nepinon, frapetante ŝin sur la frunto. Barunka havis delikatan dormon, ŝi tuj leviĝis kaj vidante avinjon staranta apud la lito, ŝi rememoris, ke ŝi vespere estis petinta, ke avinjo ŝin veku por la matena preĝado. ŝi salte leviĝis, surmetis jupon kaj tukon kaj iris kun avinjo. Vorôan kaj Bêtkan ŝi ankaŭ vekis: ”la infanojn ni lasos dormi, ili tion ankoraŭ ne komprenas, ni preĝos anstataŭ ili,” ŝi diris. Tuj kiam la pordo de la an-taŭĉambro ekkrakis, aŭdiĝis la kortbirdaro kaj la brutaro, kaj la hundoj elsaltis el la budoj. Avinjo ilin afable forpuŝis kaj diris al la ceteraj: ”Havu paciencon, ĝis kiam ni estos preĝintaj!” Kiam Barunka laŭ ordono de avinjo estis lavinta sin en la akvokanalo, ili iris sur la deklivon
+”Barunka, leviĝu, la suno tuj eliros!” avinjo vekis en la Paska vendredo matene la nepinon, frapetante ŝin sur la frunto. Barunka havis delikatan dormon, ŝi tuj leviĝis kaj vidante avinjon staranta apud la lito, ŝi rememoris, ke ŝi vespere estis petinta, ke avinjo ŝin veku por la matena preĝado. ŝi salte leviĝis, surmetis jupon kaj tukon kaj iris kun avinjo. Vorŝan kaj Bêtkan ŝi ankaŭ vekis: ”la infanojn ni lasos dormi, ili tion ankoraŭ ne komprenas, ni preĝos anstataŭ ili,” ŝi diris. Tuj kiam la pordo de la an-taŭĉambro ekkrakis, aŭdiĝis la kortbirdaro kaj la brutaro, kaj la hundoj elsaltis el la budoj. Avinjo ilin afable forpuŝis kaj diris al la ceteraj: ”Havu paciencon, ĝis kiam ni estos preĝintaj!” Kiam Barunka laŭ ordono de avinjo estis lavinta sin en la akvokanalo, ili iris sur la deklivon
 
 
 preĝi ”naŭfoje Patro nia kaj Saluton al Vi Mario, por ke Dio donu al ili dum la tuta jaro purecon de la korpo,”
@@ -3051,7 +3041,7 @@ Aliatempe oni sonorigis por la matena kaj tagmeza preĝadoj sur la monto de Òer
 
 Sinjorino patrino ĉiam kondukis avinjon en la kameron kaj montris la pankorbon plenan de koloraj ovoj preparitan por la donacpetantoj, montris tutan serion da paskokukoj kaj grasan ŝafidon. ŝi ankaŭ prezentis al la infanoj ĉiam po knedita kuko, sed ne al avinjo, sciante, ke la maljunulino de la matena manĝo en la Verda ĵaŭdo ĝis la vespera post la Reviviĝo ne prenos ion en la buŝon; ŝi mem ankaŭ fastis dum la Paska vendredo, sed tiel severan faston kiel avinjo, tion ŝi diris, ŝi ne eltenus.
 
-”ĉiu laŭ sia konscienco, kara sinjorino; mi opinias, se oni devas fasti, oni fastu.” Poste rigardante la artaĵojn de sinjorino patrino kaj ĉion laŭdante, ŝi aldonis: ”Ni morgaŭ bakos, ĉio estas preparita; la hodiaŭa tago estu de-diĉata al preĝado.” Kaj tia kutimo estis en la domo de Proôek, ĉar la vorto de avinjo valoris.
+”ĉiu laŭ sia konscienco, kara sinjorino; mi opinias, se oni devas fasti, oni fastu.” Poste rigardante la artaĵojn de sinjorino patrino kaj ĉion laŭdante, ŝi aldonis: ”Ni morgaŭ bakos, ĉio estas preparita; la hodiaŭa tago estu de-diĉata al preĝado.” Kaj tia kutimo estis en la domo de Proŝek, ĉar la vorto de avinjo valoris.
 
 Sed dum la Blanka sabato estis en Staré bêlidlo de la frua mateno kvazaŭ sur ponto en Praha: en la ĉambro, en la kuirejo, sur la korto, apud la bakforno, ĉie renkontiĝis laboremaj manoj, kaj al kiu ajn el la virinoj la infanoj turniĝis kun siaj aferoj, ĉiu plendis, ke ŝi ne scias, kie staras ŝia kapo, kaj eĉ Barunka havis tiom da laboro, ke ŝi forgesis unu aferon pro la alia.
 
@@ -3066,7 +3056,7 @@ Dum la tuta vespero ŝi havis neordinare agrablan humoron; kaj kiam avinjo diris
 
 En la Paska dimanĉo avinjo prenis por beno kun si en la preĝejon paskan kukon, vinon kaj ovojn. Kiam ŝi poste tion hejmen alportis, oni distranĉis la benitaĵon, ĉiu el la domanoj ricevis po peco kaj iom da vino. La kortbirdaro kaj la brutaro denove ricevis de ambaŭ manĝaĵoj kiel dum Kristnasko, por ke ili estu inklinaj al la hejmo kaj alportu abundan utilon, diris avinjo.
 
-Sed lundo estis por la virinoj malbona tago, estis la vergobatado kaj la petkantado. Apenaŭ la familio de Proôek matene leviĝis kaj sin vestis, jam aŭdiĝis post la pordo la voĉoj: ”Mi estas malgranda petkantanto” k. t. p.
+Sed lundo estis por la virinoj malbona tago, estis la vergobatado kaj la petkantado. Apenaŭ la familio de Proŝek matene leviĝis kaj sin vestis, jam aŭdiĝis post la pordo la voĉoj: ”Mi estas malgranda petkantanto” k. t. p.
 
 kaj subite frapis iu sur la pordo; Bêtka iris malfermi, sed singardeme ŝi malfermis, eble estis knaboj, ĉar certe neniu el la konataj pardonos la vergobatadon. Estis sinjoro patro, plej frua el ĉiuj. Li venis kvazaŭ hazarde, hipokrite li deziris ”feliĉan kaj gajan feston”, sed sub la surtuto li havis kaŝitan salikan vergoplektaĵon; tiun li subite ridetante eltiris kaj komencis bati la virinojn. ĉiuj ricevis, eĉ la mastrino, Adélka, eĉ avinjon li frapis trans la faldojn,
 
@@ -3074,7 +3064,7 @@ kaj subite frapis iu sur la pordo; Bêtka iris malfermi, sed singardeme ŝi malf
 
 ”Malbonaj knaboj, aliatempe ili ne volas ellitiĝi, sed hodiaŭ apenaŭ mi leviĝis, ili jam estis en la ĉambro por vergobati min,” plendis Barunka, kaj sinjoro patro kun la knaboj ridis pri ŝi.
 
-Ankaŭ la arbaristo venis malsupren por vergobati, kaj Míla kaj Tomeô, mallonge dirite, ne estis trankvilo dum la tuta tago, kaj la knabinoj, kiam ili vidis la knabojn, kaŝis la nudajn brakojn sub la antaŭtukojn.
+Ankaŭ la arbaristo venis malsupren por vergobati, kaj Míla kaj Tomeŝ, mallonge dirite, ne estis trankvilo dum la tuta tago, kaj la knabinoj, kiam ili vidis la knabojn, kaŝis la nudajn brakojn sub la antaŭtukojn.
 
 
 **XIII **
@@ -3101,9 +3091,9 @@ Barunka, donante al la fratino la faritan pupon, diris:
 
 Tiam preteriris la muelisto, kaj prezentante al Barunka leteron, diris: ”Iru kun ĝi al panjo, diru, ke la muel-lernanto estis en la urbo, kaj ke oni donis ĝin al li en la poŝtejo.”
 
-”i estas de paĉjo!” vokis ĝoje la infanoj, kurante en la domon. Sinjorino Proôková legis kun gaja mieno la leteron; finleginte, ŝi anoncis al ĉiuj, ke paĉjo alveturos meze de majo, kaj ankaŭ ŝia princina moŝto.
+”i estas de paĉjo!” vokis ĝoje la infanoj, kurante en la domon. Sinjorino Proŝková legis kun gaja mieno la leteron; finleginte, ŝi anoncis al ĉiuj, ke paĉjo alveturos meze de majo, kaj ankaŭ ŝia princina moŝto.
 
-* Rimarko de trad.: La recitaĵo en la ĉeą originalo rimiĝas.
+* Rimarko de trad.: La recitaĵo en la ĉeĥ originalo rimiĝas.
 
 
 ”Kiomfoje ni ankoraŭ dormos ĝis tiu tempo?” demandis Adélka.
@@ -3139,20 +3129,20 @@ Sed kontraŭstari la montaran akvegon estis neeble. Kvazaŭ sur sovaĝa ĉevalo 
 
 Intertempe venis la arbaristo, kiu irante el arbaro preter la segejo, estis jam aŭdinta, ke alvenas akvego, kaj rigardis la kreskadon de la akvo. ”La infanoj vin nur malhelpus, kaj se okazus akcidento, kion fari kun ili; mi kunprenos ilin supren,” li diris, kaj la mastrinoj volonte akceptis lian proponon. Oni forportis, la kortbirdaron oni lokis sur la deklivon kaj la makulkoloran bovinon en la arbaristejon.
 
-”Kaj vi nun sekvu la infanojn, por ke tiu sinjorino ne devu zorgi pri ĉio,” avinjo diris al la filino kaj al Bêtka, kiam ĉio estis ordigita; ”mi restos ĉi tie kun Vorôa. Se la akvo venos en la domon, ni suprenrampos en la subtegmenton, kaj Dio donos, ke ne estos tiel danĝere, ke ĝi forprenos nin kun la domo; la tereno ne kliniĝas ĉi tien kiel al la muelejo, la mizeruloj tie havas pli malbonan ŝancon.”
+”Kaj vi nun sekvu la infanojn, por ke tiu sinjorino ne devu zorgi pri ĉio,” avinjo diris al la filino kaj al Bêtka, kiam ĉio estis ordigita; ”mi restos ĉi tie kun Vorŝa. Se la akvo venos en la domon, ni suprenrampos en la subtegmenton, kaj Dio donos, ke ne estos tiel danĝere, ke ĝi forprenos nin kun la domo; la tereno ne kliniĝas ĉi tien kiel al la muelejo, la mizeruloj tie havas pli malbonan ŝancon.”
 
-Sinjorino Proôková longe ne volis konsenti, ke ŝia patrino tie restu, sed kiam ĉi tiu ne volis cedi, ŝi devis iri.
+Sinjorino Proŝková longe ne volis konsenti, ke ŝia patrino tie restu, sed kiam ĉi tiu ne volis cedi, ŝi devis iri.
 
 ”Ke la hundoj de vi ne forkuru,” ŝi atentigis, forirante el la domo.
 
 ”Ne timu pri tio, ili scias bone, kie serĉi protekton, ili ne forlasos nin.” Kaj efektive Sultán kaj Tyrl iris sekvante la kalkanojn de avinjo, kaj kiam ŝi sidiĝis kun spindelo al la fenestro, tra kiu estis videbla la rivero, ili kuŝiĝis
 
 
-apud ŝiaj piedoj. Vorôa, kutiminta la senĉesan hejman laboron, lavadon kaj balaadon, komencis ordigi la mal-plenajn stalojn, nur por ion fari, ne pensante, ke post unu horo ili eble estos plenigitaj de akvo kaj ŝlimo.
+apud ŝiaj piedoj. Vorŝa, kutiminta la senĉesan hejman laboron, lavadon kaj balaadon, komencis ordigi la mal-plenajn stalojn, nur por ion fari, ne pensante, ke post unu horo ili eble estos plenigitaj de akvo kaj ŝlimo.
 
 Krepuskiĝis, la akvo pli kaj pli kreskis, la kanalo jam apenaŭ sufiĉis; la herbejo malantaŭ la kluzo estis jam sub la akvo, kaj kie la salikaro ĝin ne malhelpis, avinjo vidis tra la fenestro, kvankam la konstruaĵo kuŝis malalte kaj la riverbordo estis alta, la ruliĝadon de la ondoj. ŝi formetis la spindelon, kunigis la manojn kaj ekpreĝis.
 
-Ankaŭ Vorôa venis en la ĉambron. ”La akvo tiel muĝas, ke estas korpremige aŭskulti; la bestaro, kvazaŭ sentan-te, ke io okazos, estas kaŝita, eĉ pasero ne estas videbla,”
+Ankaŭ Vorŝa venis en la ĉambron. ”La akvo tiel muĝas, ke estas korpremige aŭskulti; la bestaro, kvazaŭ sentan-te, ke io okazos, estas kaŝita, eĉ pasero ne estas videbla,”
 
 ŝi diris, senpolvigante la benkon apud la fenestroj.
 
@@ -3160,7 +3150,7 @@ Tiam aŭdiĝis ĉevala hufofrapado, sur la ŝoseo de la kluzo kuregis rajdanto: 
 
 ”Gardu vin, homoj, la akvo iras!” li kuregis galope laŭlonge de la bordo al la muelejo, de la muelejo al la urbo.
 
-”Dio nin gardu, supre oni fartas malbone, ili sendis averton,” diris avinjo paliĝinte. Sed tamen ŝi kuraĝigis Vorôan, ke ŝi ne timu; ŝi iris ankoraŭ unufoje rigardi, ĉu ĉio estas ŝirmata kontraŭ la danĝero kaj ĉu la akvo ankoraŭ ne elbordiĝas. ŝi renkontis apud la rivero sinjoron patron. Li havis altajn botojn ĝis super la genuojn kaj
+”Dio nin gardu, supre oni fartas malbone, ili sendis averton,” diris avinjo paliĝinte. Sed tamen ŝi kuraĝigis Vorŝan, ke ŝi ne timu; ŝi iris ankoraŭ unufoje rigardi, ĉu ĉio estas ŝirmata kontraŭ la danĝero kaj ĉu la akvo ankoraŭ ne elbordiĝas. ŝi renkontis apud la rivero sinjoron patron. Li havis altajn botojn ĝis super la genuojn kaj
 
 
 montris al avinjo, ke la akvo jam superfluas la bordojn de la rivero kaj de la kanalo.
@@ -3169,7 +3159,7 @@ Venis ankaŭ Míla kaj Kudrna por proponi helpon al avinjo, por ke ŝi ne restu 
 
 Antaŭ la noktomezo la konstruaĵo estis jam ĉirkaŭita de akvo.
 
-Sur la deklivo de Òernov oni iris kun lumoj; la arbaristo venis ankaŭ al la konstruaĵo sur la deklivon, kaj sciante, ke avinjo apenaŭ dormos, li vokis kaj fajfis, volante ekscii, kia estas ia situacio. Jakub aŭdiĝis tra fenestro el la ĉambro, ke li maldormas, ke sinjorino Proôková ne zorgu pri sia patrino, post kio la arbaristo foriris. Nur matene estis videble, ke la tuta valo fariĝis lago.
+Sur la deklivo de Òernov oni iris kun lumoj; la arbaristo venis ankaŭ al la konstruaĵo sur la deklivon, kaj sciante, ke avinjo apenaŭ dormos, li vokis kaj fajfis, volante ekscii, kia estas ia situacio. Jakub aŭdiĝis tra fenestro el la ĉambro, ke li maldormas, ke sinjorino Proŝková ne zorgu pri sia patrino, post kio la arbaristo foriris. Nur matene estis videble, ke la tuta valo fariĝis lago.
 
 En la ĉambro oni jam devis iri sur lignotabuloj, kaj Míla nur pene povis veni sur la deklivon al la kortbirdaro; la akvo kun tia forto fluegis trans la vojon, ke ĝi preskaŭ lin faligus. Dum la tago ĉiuj el la arbaristejo venis rigardi malsupren. La infanoj, vidante la domon en la akvo kaj avinjon iranta en la ĉambro sur lignotabuloj, komencis sur la deklivo tiel plori kaj krii, ke oni apenaŭ
 
@@ -3187,14 +3177,14 @@ Du tagojn daŭris tiu timo; nur la trian tagon la akvo komencis malaltiĝi. Kiel
 Ili plantis tie arbojn, kiujn ili antaŭ unu jaro estis portin-taj el la arbaro kaj kiujn avinjo estis por ili plantinta, be-tulojn por la knabinoj, por la knaboj abiojn. Ili staris tie
 
 
-sen difektiĝo. Sub la pirarbo la infanoj estis konstruin-taj miniaturan kabanon, kaj apud ĝi farintaj ĝardenon kun barilo, kanalon kaj sur ĝi muelilojn, kiuj turniĝis, kiam pluvis kaj la kanaloj pleniĝis de akvo. Estis tie eĉ bakforno, en kiun Adélka metis kukojn kaj batkneditajn bu˛tojn. De la tuta malgranda mastrumejo restis eĉ ne memoraĵo. ”Naivuloj!” avinjo ridetis aŭdante, kiel ili be-daŭras tion; ”kiel povus konserviĝi via ludilo kontraŭ la fluego de la furioziĝinta elemento, kiu renversis centja-rajn arbojn kaj fortikajn domojn!”
+sen difektiĝo. Sub la pirarbo la infanoj estis konstruin-taj miniaturan kabanon, kaj apud ĝi farintaj ĝardenon kun barilo, kanalon kaj sur ĝi muelilojn, kiuj turniĝis, kiam pluvis kaj la kanaloj pleniĝis de akvo. Estis tie eĉ bakforno, en kiun Adélka metis kukojn kaj batkneditajn buĥtojn. De la tuta malgranda mastrumejo restis eĉ ne memoraĵo. ”Naivuloj!” avinjo ridetis aŭdante, kiel ili be-daŭras tion; ”kiel povus konserviĝi via ludilo kontraŭ la fluego de la furioziĝinta elemento, kiu renversis centja-rajn arbojn kaj fortikajn domojn!”
 
 Post mallonga tempo la suno sekigis la kampojn, herbejojn kaj vojojn, la vento disportis la ŝlimamasojn, la herbo ankoraŭ pli freŝe verdiĝis, ĉiu difektaĵo estis rebo-nigita kaj restis malmultaj sekvoj de la pereiga inundo; oni nur longe pri ĝi rakontis. La hirundoj denove alflugis; la infanoj ilin gaje salutakceptis kaj ĝojatendis jam, ke tre baldaŭ alvenos sinjoro Beyer, kaj ke post li la patro alveturos.
 
 Estis filipo-jakoba vespero. Avinjo, kiam ŝi estis farinta tri krucojn per la trireĝa kreto sur ĉiuj pordoj — ekstere ĉe la domo, ĉe la stalo kaj la kokinejo —, ŝi iris kun la infanoj sur la kastelan kalvan monton. La knaboj portis sur la ŝultroj malnovajn balailojn. Sur la monto estis jam Kristla, Míla, la tuta gejunularo el la biendomo, el la muelejo, ankaŭ Manâinka. Václav Kudrna helpis kun la
 
 
-fratoj al Míla peĉumi la balailojn kaj la ceteraj amas-ordigis la lignon kaj pinglobranĉaĵon por bruligo. La nokto estis bela: milda vento ondigis la verdan semaĵon disportante odoron de floroj el la parko kaj el la floranta arbejo sur la tuta monto. El la arbaro e˛is la ululado de strigo, sur alta poplo ĉe la ŝoseo pepis merlo kaj el la arbetaĵo en la parko portiĝis melodioj de najtingalo ĝis supren. Tiam subite elflagris flamo sur la monto de Òliâ, post momento sur la monto de Òernov kaj sur la deklivoj komencis fulmaperi kaj salti flamoj pli grandaj, pli malgrandaj.
+fratoj al Míla peĉumi la balailojn kaj la ceteraj amas-ordigis la lignon kaj pinglobranĉaĵon por bruligo. La nokto estis bela: milda vento ondigis la verdan semaĵon disportante odoron de floroj el la parko kaj el la floranta arbejo sur la tuta monto. El la arbaro eĥis la ululado de strigo, sur alta poplo ĉe la ŝoseo pepis merlo kaj el la arbetaĵo en la parko portiĝis melodioj de najtingalo ĝis supren. Tiam subite elflagris flamo sur la monto de Òliâ, post momento sur la monto de Òernov kaj sur la deklivoj komencis fulmaperi kaj salti flamoj pli grandaj, pli malgrandaj.
 
 Kaj pli malproksime sur la montoj apud Náchod kaj Nové Mêsto ekflagris flamoj, dancis lumoj. Ankaŭ Míla bruligis balailon impregnitan per peĉo kaj ĵetis ĝin en la lignaron, kiu post mallonga tempo ekbrulis. La gejunularo komencis ĝojvoki, ĉiu kaptis peĉumitan balailon, bruligis kaj kiel alte li povis, ĵetis aeren, kriante: ”Flugu, sorĉistino, flugu!” Poste ili viciĝis kaj komencis danci kun brulantaj torĉoj, la knabinoj tenante sin je la manoj kaj kantante turniĝis ĉirkaŭ la brulanta lignaro; kiam ĝi estis falanta, ili disĵetis la fajron kaj komencis salti trans
 
@@ -3302,7 +3292,7 @@ Mi scias bone, patro, kiel okazas; mia mortinta Jiĝí, do-nu al li Dio la ĉiel
 
 ”Certe mi estas, paĉjo, kaj ni ĉiuj estas malsataj, ĉar ni ne tagmanĝis,” ŝi respondis.
 
-”Kaj tiu tranĉaĵo da pano, sekigita frukto, bu˛toj, ĉu tio estis roso?” palpebrumis sinjoro patro, turnante la flartabakujon.
+”Kaj tiu tranĉaĵo da pano, sekigita frukto, buĥtoj, ĉu tio estis roso?” palpebrumis sinjoro patro, turnante la flartabakujon.
 
 ”Ho, tio, paĉjo, ne estas tagmanĝo,” ridetis la knabino.
 
@@ -3319,7 +3309,7 @@ sur la ponto, poste ŝi rapide sekvis sinjorinon patrinon al la muelejo. Barunka
 
 ”ŝajnas al mi, ke oni ĉe ni nomas lin inspektanto, sed ĉe ni devis inspekti ĉiam la plej bonmora kaj la plej diligenta knabo el la tuta benko, kaj la instruisto ne faris lin tuj inspektanto.”
 
-”Cetere, Toník Kopĝiva jam riproĉis min pro tio, kiam ni iris el la lernejo, ke, se ni ne estus el la familio de Proôek, la instruisto nin ne tiom favorus,” plendis Barunka.
+”Cetere, Toník Kopĝiva jam riproĉis min pro tio, kiam ni iris el la lernejo, ke, se ni ne estus el la familio de Proŝek, la instruisto nin ne tiom favorus,” plendis Barunka.
 
 ”Tion ne kredu,” diris avinjo, ”la instruisto ne faros rilate vin esceptojn; kiam vi tion meritos, li punos vin, kiel li punon aljuĝis al Toník; li tion faras, por ke vi ŝatu tiun honoron, volonte iru en la lernejon kaj penu ĉiam esti bonmoraj. Kaj kion vi lernis?”
 
@@ -3328,7 +3318,7 @@ sur la ponto, poste ŝi rapide sekvis sinjorinon patrinon al la muelejo. Barunka
 ”Kio estas?”
 
 
-”La instruisto diktas al ni el libro, ni skribas, kaj poste ni devas tion traduki el la germana lingvo en la ĉeąn, el la ĉeą en la germanan.”
+”La instruisto diktas al ni el libro, ni skribas, kaj poste ni devas tion traduki el la germana lingvo en la ĉeĥn, el la ĉeĥ en la germanan.”
 
 ”Kaj ĉu la infanoj komprenas la germanan lingvon?”
 
@@ -3353,7 +3343,7 @@ klarigis Barunka.
 
 ”ĉar la instruisto volas, ke io fariĝu el vi, kaj ju pli multe vi scias, des pli facile vi trairos la mondon. Kaj la germana lingvo estas tamen bezonata; vidu, mi eĉ ne povas kun via patro interparoli.”
 
-”Sed paĉjo tamen komprenas ĉion, kion vi diras, kaj vi paĉjon, kaj vi ne parolas germane. Sed en Òliâ oni parolas nur ĉeę, tial Anina ne bezonas koni la germanan lingvon; ŝi diris, se ŝi volos scii, ke ŝi povas iri Germanu-jon. Sed la instruisto ne volas cedi. Kaj kredu, kara avinjo, neniu volonte lernas la germanan diktaĵon, estas malfacila; se ĝi estus ĉeą, ĝi estus ludaĵo kiel Patro nia.”
+”Sed paĉjo tamen komprenas ĉion, kion vi diras, kaj vi paĉjon, kaj vi ne parolas germane. Sed en Òliâ oni parolas nur ĉeĥ, tial Anina ne bezonas koni la germanan lingvon; ŝi diris, se ŝi volos scii, ke ŝi povas iri Germanu-jon. Sed la instruisto ne volas cedi. Kaj kredu, kara avinjo, neniu volonte lernas la germanan diktaĵon, estas malfacila; se ĝi estus ĉeĥ, ĝi estus ludaĵo kiel Patro nia.”
 
 ”Nu, vi ankoraŭ ne komprenas la gravecon de la afero, sed vi devas obei kaj ĉion lerni volonte. ĉu la knaboj obeis?”
 
@@ -3451,9 +3441,9 @@ kaj ke ili elaĉetu Mílan laŭ la rajto; tiel vi liberiĝus de la zorgoj.”
 
 ĝi estis preskaŭ simila okazo kiel via. Mia kara, ĉu la homo, kiam lin kaptas kolero, ĵaluzo, amo aŭ kiu ajn pasio, havas tiom da tempo, ke li povas konsulti la prudenton? En tiu momento, eĉ se li estus pereonta, li atentas nenion. Tiam helpas nenio, kaj eĉ la plej perfekta homo fariĝas senforta.”
 
-”Avinjo, jam la pasintan jaron dum la nomfesto de sinjoro Proôek vi diris, ke via mortinta edzo faris ion similan, pro kio li suferis, kaj nun vi denove tion aludis; mi forgesis, kiel pri la morto, demandi vin de post tiu tempo, rakontu ĝin al mi nun. La tempo pasos, venos al ni aliaj pensoj, kaj sidi ĉi tie sub la siringo estas tiel agrable,” petis Kristla. — ”Bone,” diris avinjo; ”vi, Barunka, iru kaj atentu pri la infanoj, por ke ili ne iru al la akvo!”
+”Avinjo, jam la pasintan jaron dum la nomfesto de sinjoro Proŝek vi diris, ke via mortinta edzo faris ion similan, pro kio li suferis, kaj nun vi denove tion aludis; mi forgesis, kiel pri la morto, demandi vin de post tiu tempo, rakontu ĝin al mi nun. La tempo pasos, venos al ni aliaj pensoj, kaj sidi ĉi tie sub la siringo estas tiel agrable,” petis Kristla. — ”Bone,” diris avinjo; ”vi, Barunka, iru kaj atentu pri la infanoj, por ke ili ne iru al la akvo!”
 
-Barunka foriris kaj avinjo komencis: ”Mi estis jam plenkreska junulino, kiam Mario Terezio militis kun la prusoj. Ili pro io malpaciĝis. Imperiestro Jozefo alvenis kun la armeo al Jaromëôl, kaj la prusoj lokiĝis apud la limo.
+Barunka foriris kaj avinjo komencis: ”Mi estis jam plenkreska junulino, kiam Mario Terezio militis kun la prusoj. Ili pro io malpaciĝis. Imperiestro Jozefo alvenis kun la armeo al Jaromëŝl, kaj la prusoj lokiĝis apud la limo.
 
 En la tuta ĉirkaŭaĵo estis dislokita la militistaro, eĉ en la vilaĝoj. En nia mastrumejo ni havis kelkajn senran-gajn soldatojn kaj unu oficiron. Li estis homo facilanima, unu el tiuj, al kiuj ŝajnas, ke ili tuj enplektos ĉiun knabinon en sian retkaptilon, kiel araneo muŝon. Mi senceremonie rifuzis lin, sed li neniel atentis miajn vortojn, forskuis ilin de si kiel roson. Kiam la parolo neniom valoris, mi aranĝis ĉiujn irojn tiel, ke mi nenie devu lin renkonti sola. Estas ja konata afero, ke knabino devas kelkfoje dum la tago iri jen al kampo, jen por herbo, ke foriras la domanoj kaj lasas ŝin sola, mallonge dirite. ke ne estas kutime nek bezonate gardi la knabinojn, ke ili devas gardi sin mem, kaj tiel prezentiĝas por logemulo sufiĉe da okazoj por persekutado. Sed Dio min protektis. Por la herbo mi iris en fruega mateno, kiam ĉio ankoraŭ dormis. Mi de mia infanaĝo frue leviĝis, mia patrino ĉiam diris al mi: ’Leviĝu en frua mateno, subtenos vin dia la beno.’ ŝi estis prava, eĉ se mi neniun utilon estus el tio havinta, almenaŭ ĝojon mi havis. Kiam mi eniris matene en la fruktarbejon aŭ en la kampojn kaj vidis la bele verdan, rosbrilantan herbon, mia koro ĝojride batis. ĉiu floro staris kiel virgulino, kun levita kapo, kun dormosataj okuloj. ĉie sentiĝis odoro, el ĉiu folio, el ĉiu herbo. La birdoj, kompatindaj etuloj, flugleviĝis super mi, per kanto Dion laŭdante; escepte tion ĉie sankta silento. Kaj kiam la suno komencis leviĝi post la montoj, mi havis ĉiam la imagon, kvazaŭ mi starus en preĝejo, mi kantis, kaj la laboro ŝajnis al mi ludo.
 
@@ -3478,14 +3468,14 @@ La baptopanjo ne volis lin sendi, sed la patro mem ŝin admonis, ke ŝi lasu lin
 ĉiuj malĝojis pro lia foresto, sed mi kaj la baptopatrino plej multe, nur kun tiu diferenco, ke ŝi pri tio parolis, sed mi eĉ ne aludis. La onklo promesis, ke li zorgos pri li kiel pri sia filo. La baptopatrino sekve opiniis, ke li en Kladsko iras en lernejon; ŝi jam ĝojesperis, ke li baldaŭ ricevos la unuan konsekron, sed jen — Jiĝi post unu jaro venis hejmen vizite kiel lernita teksisto! La baptopatrino ploris terure, sed kion fari. Jiĝi ŝin petis kaj konfesis, ke li absolute ne havis inklinon al pastreco, kvankam li volonte estus daŭriganta la studadon. Sed ke la onklo persvadis lnsiderante, kiel longe li devus en mizero travagi lernejojn, oficejojn, antaŭ ol li gajnus pecon
 
 
-da pano, li admonis lin, ke li okupu sin per metio, ke tiu baldaŭ liveros al li vivrimedojn, ke la metio estas or-do-na profesio, kaj ke li povos sian instruitecon ankaŭ en la metio bone utiligi. Mallonge dirite, Jiĝi konsentis, lernis la teksistan metion, kaj ĉar li estis en ĉio fervora, li sukcesis ankaŭ en la metio. La onklo donis al li post unu jaro ateston pri lernado: poste li sendis lin en la mondon por spertiĝo, unue Berlinon al sia konato, kie li estis ankoraŭ perfektiĝonta. Sed Jiĝi haltis pli frue en ĉe˛ujo ĉe ni. Tiam li alportis al mi ĉi tiun rozarion el Vambeĝice.”
+da pano, li admonis lin, ke li okupu sin per metio, ke tiu baldaŭ liveros al li vivrimedojn, ke la metio estas or-do-na profesio, kaj ke li povos sian instruitecon ankaŭ en la metio bone utiligi. Mallonge dirite, Jiĝi konsentis, lernis la teksistan metion, kaj ĉar li estis en ĉio fervora, li sukcesis ankaŭ en la metio. La onklo donis al li post unu jaro ateston pri lernado: poste li sendis lin en la mondon por spertiĝo, unue Berlinon al sia konato, kie li estis ankoraŭ perfektiĝonta. Sed Jiĝi haltis pli frue en ĉeĥujo ĉe ni. Tiam li alportis al mi ĉi tiun rozarion el Vambeĝice.”
 
 Tion dirante eltiris avinjo el sur la brusto pistakan rozarion, kiun ŝi neniam formetis, momenton ŝi kortuŝite rigardis ĝin, poste kisante ĝin rekaŝis kaj daŭrigis: ”Mia patro ne malaprobis la decidon de Jiĝi, laŭ kiu li fariĝis metiisto; li admone konsilis al Novotná ne malĝoji pro tio, ke ŝi en la espero trompiĝis. ’Kiu scias, por kio ĝi estos utila,’ li diris; ’lasu lin, kion li al si preparis, tion li havos. Eĉ se li reŝpinus lintufaĵon, sufiĉos, se li scipovos sian laboron kaj restos honesta, bona homo, tiam li meritos tian honoron, kian kiu ajn sinjoro.’ Jiĝi ĝojis, ke la baptopatro ne koleris, ĉar li estimis lin kiel sian propran patron. Ankaŭ Novotná sin lasis konvinki — kiel do ne, li estis ja ŝia infano, kiun ŝi amis, sekve ŝi ne povis voli, ke li sentu sin malfeliĉa en sia profesio. Jiĝi pasigis ĉe ni kelkaj tagoj, poste li foriris en la mondon, kaj tri jarojn ni ne vidis lin kaj preskaŭ eĉ ne aŭdis pri li, nur
 
 
 kiam li tiun matenon aperis antaŭ mi. Imagu, kian ĝojon mi havis! Tuj mi rekonis lin, kvankam li tre ŝanĝiĝis; li estis eksterordinare alta, kaj krom tio tiel belkreska, ke estis malfacile trovi homon al li egalan. Li sin klinis al mi, prenis mian manon, kaj diris, kial mi tiel timis lin? ’Kial ne timi, mi diras, vi aperis ja ĉi tie, kvazaŭ de nuboj fal-inte. De kie vi venis kaj kiam?’
 
-’Mi venas rekte el Kladsko, la onklo timas, ĉar tie oni ĉie varbas, ke kaptos min ie la varbistoj; li sendis min, apenaŭ mi venis el la spertiga vojaĝo, en ĉe˛ujon, kaj li opinias, ke mi ĉi tie pli facile kaŝiĝos. Feliĉe mi traŝteliĝis trans la montojn kaj jen, mi estas ĉi tie.’
+’Mi venas rekte el Kladsko, la onklo timas, ĉar tie oni ĉie varbas, ke kaptos min ie la varbistoj; li sendis min, apenaŭ mi venis el la spertiga vojaĝo, en ĉeĥujon, kaj li opinias, ke mi ĉi tie pli facile kaŝiĝos. Feliĉe mi traŝteliĝis trans la montojn kaj jen, mi estas ĉi tie.’
 
 ’Sed pro Dio,’ mi diras al li, ’havu nur la zorgon, ke oni vin ne kaptu ĉi tie; kion diras la patrino?’
 
@@ -3527,22 +3517,22 @@ Antaŭ ol mi povis rekosciiĝi, li estis for. Mi kuris tuj al Novotná por diri,
 ”Ni sciis pri li nenion ĝis la printempo, ĉar pro la mal-paco neniu estis alvenanta. Ni estis ekstreme senpacien-caj. Venis printempo — kaj ankoraŭ nenio; mi ekpilgri-mis do, kiel mi estis al Jiĝi promesinta. Iris pluraj konatoj, kaj la gepatroj konfidis min al ilia zorgo. Nia gvidanto estis kelkfoje en Kladsko, kaj la patro al li ordonis, ke li konduku min tien, li tie konis ĉiun angulon.
 
 
-’Ni haltos ĉe sinjorino Liduôka, por nin iom ordigi,’
+’Ni haltos ĉe sinjorino Liduŝka, por nin iom ordigi,’
 
 diris la gvidanto, kiam ni venis en la urbon.
 
-Ni eniris en malgrandan gastejon en la antaŭurbo. ĉe sinjorino Liduôka haltis ĉiaj venantoj el ĉe˛ujo; ŝi devenis el nia regiono. Tiam ĉie en Kladsko oni ankoraŭ parolis ĉeę; kaj estas kutimo, ke la homoj devenantaj el la sama regiono volonte sin reciproke elserĉas.
+Ni eniris en malgrandan gastejon en la antaŭurbo. ĉe sinjorino Liduŝka haltis ĉiaj venantoj el ĉeĥujo; ŝi devenis el nia regiono. Tiam ĉie en Kladsko oni ankoraŭ parolis ĉeĥ; kaj estas kutimo, ke la homoj devenantaj el la sama regiono volonte sin reciproke elserĉas.
 
-Sinjorino Liduôka akceptis nin kun granda ĝojo, ni devis iri en ŝian ĉambron.
+Sinjorino Liduŝka akceptis nin kun granda ĝojo, ni devis iri en ŝian ĉambron.
 
 ’Nu, sidiĝu, mi tuj revenos, mi nur alportos al vi iom da vinsupo,’ ŝi diris kompreneme kaj malaperis tra la pordo.
 
-Mi havis la koron kvaraŭ en prenilo, estis ĝojo, ke mi revidos Jiĝin, kaj ankaŭ timo, ke eble io al li okazis en tiu tempo, dum kiu ni nenion pri li aŭdis. Tiam subite ni aŭdis ekstere konatan voĉon salutantan sinjorinon Li-duôka, kaj ŝin siavice vokantan; ’Nu, sinjoro Jiĝi, eniru, estas tie pilgrimantoj el ĉe˛ujo!’
+Mi havis la koron kvaraŭ en prenilo, estis ĝojo, ke mi revidos Jiĝin, kaj ankaŭ timo, ke eble io al li okazis en tiu tempo, dum kiu ni nenion pri li aŭdis. Tiam subite ni aŭdis ekstere konatan voĉon salutantan sinjorinon Li-duŝka, kaj ŝin siavice vokantan; ’Nu, sinjoro Jiĝi, eniru, estas tie pilgrimantoj el ĉeĥujo!’
 
 La pordo tuj malfermiĝis, kaj en ĝi aperis Jiĝi, sed vidante lin, mi restis kvazaŭ frapita de fulmo. Li estis en militista vesto. Nebulo sterniĝis antaŭ miaj okuloj. Jiĝi prezentis al mi la manon, prenis min en la brakojn, kaj preskaŭ plorante diris: ’Vidu, Madlenka, mi estas malfeliĉa homo; apenaŭ mi eklaboris en la metio kaj forskuis de mi, kio al mi ne plaĉis, mi havas jam refoje novan jugon sur la kolo. El pluvo mi forkuris kaj venis sub
 
 
-defluilon. Se mi estus en ĉe˛ujo, mi almenaŭ servus al mia imperiestro, kaj ĉi tie mi devas servi al la fremda.’
+defluilon. Se mi estus en ĉeĥujo, mi almenaŭ servus al mia imperiestro, kaj ĉi tie mi devas servi al la fremda.’
 
 ’Pro Dio mi petas vin, kion vi faris, ke oni vin rekrutigis?’ mi diras al li.
 
@@ -3550,7 +3540,7 @@ defluilon. Se mi estus en ĉe˛ujo, mi almenaŭ servus al mia imperiestro, kaj �
 
 ĝis ni ebriiĝis: tiam venis en la gastejon varbistoj.’
 
-’Tiuj friponoj,’ interrompis lian parolon sinjorino Li-duôka, kiu ĵus alportis la supon; ’se sinjoro Jiĝi estus estinta ĉe mi, nenio estus al li okazinta; mi ne toleras ilian tromplogadon ĉe mi; la onklo ja ne iras aliloken ol al Li-duôka. Nu, sperta homo havas konsciencon; la junularo
+’Tiuj friponoj,’ interrompis lian parolon sinjorino Li-duŝka, kiu ĵus alportis la supon; ’se sinjoro Jiĝi estus estinta ĉe mi, nenio estus al li okazinta; mi ne toleras ilian tromplogadon ĉe mi; la onklo ja ne iras aliloken ol al Li-duŝka. Nu, sperta homo havas konsciencon; la junularo
 
 — nu, kion fari, kiam ĝi ne havas prudenton. Ne faru al vi plu riproĉojn pro tio, sinjoro Jiĝi, vi estas taŭga knabo, nia reĝo ŝatas grandajn soldatojn, li ne lasos vin longe sen bastono.’
 
@@ -3576,17 +3566,17 @@ Neniam li kisis min, ne estas tiu kutimo inter ni, sed pro granda ĝojo la kompa
 
 ’Sed, mia Dio, Jiĝi, tamen la gepatroj devas al ni doni benon!’
 
-Jiĝi respondis nenion, sed la onklo alpaŝis al ni, sendis Jiĝin el la ĉambro kaj diris: ’Madlena, vi estas pia knabino, plaĉas al mi, mi vidas, ke Jiĝi estos feliĉa, kaj ke li ne sen motivo vin plendsopiris. Mi detenus lin, se li estus alia homo, sed li havas obstinan kapon. Sen mia helpo li estus malesperinta, kiam oni varbis lin, mi sciis lnsoli, precipe per tio, ke mi elpetis por li permeson al edziĝo. Mi ne povas kaŝi la veron. En ĉe˛ujon li ne rajtas reveni; kaj se vi aliavice irus hejmen, kiu scias, ĉu via familio vin ne persvadus. Kiam vi geedziĝos, tiam ni kune veturos al Oleônice, kaj la gepatroj ne rifuzos al vi la benon. La pilgrimantojn ni komisios transdoni leteron. Postmorgaŭ okazos via geedziĝa ceremonio en la militista kapelo, mi anstataŭos viajn gepatrojn kaj prenas sur min pri tio respondecon. Madlenka, rigardu min, mi havas la kapon kiel neĝo; ĉu vere vi pensas, ke mi farus ion, pri kio mi ne povus antaŭ Dio respondi?’
+Jiĝi respondis nenion, sed la onklo alpaŝis al ni, sendis Jiĝin el la ĉambro kaj diris: ’Madlena, vi estas pia knabino, plaĉas al mi, mi vidas, ke Jiĝi estos feliĉa, kaj ke li ne sen motivo vin plendsopiris. Mi detenus lin, se li estus alia homo, sed li havas obstinan kapon. Sen mia helpo li estus malesperinta, kiam oni varbis lin, mi sciis lnsoli, precipe per tio, ke mi elpetis por li permeson al edziĝo. Mi ne povas kaŝi la veron. En ĉeĥujon li ne rajtas reveni; kaj se vi aliavice irus hejmen, kiu scias, ĉu via familio vin ne persvadus. Kiam vi geedziĝos, tiam ni kune veturos al Oleŝnice, kaj la gepatroj ne rifuzos al vi la benon. La pilgrimantojn ni komisios transdoni leteron. Postmorgaŭ okazos via geedziĝa ceremonio en la militista kapelo, mi anstataŭos viajn gepatrojn kaj prenas sur min pri tio respondecon. Madlenka, rigardu min, mi havas la kapon kiel neĝo; ĉu vere vi pensas, ke mi farus ion, pri kio mi ne povus antaŭ Dio respondi?’
 
 
 Tiel diris al mi la onklo, kaj larmoj fluis sur liaj vangoj.
 
 Mi konsentis pri ĉio.
 
-Jiĝi estis pro ĝojo preskaŭ freneza. Mi ne havis pli da vestaĵoj, ol kion mi portis sur la korpo. Jiĝi tuj aĉetis al mi jupon, ĵaketon, kaj grenatojn sur la kolon por la edziĝa festo, la ceteron prizorgis la onklo. Tio estas la samaj grenatoj, kiujn mi havas, la kolĉikkolora mesulanjupo kaj la lazura ĵaketo. La pilgrimantoj foriris, la onklo donis al ili leteron, ke mi restos tie kelkajn tagojn kaj ke mi veturos kun li, pli multe li ne skribis. ’Estos pli bone, se ni priparolos la aferon’, li opiniis. La trian tagon matene ni havis la geedziĝan feston, militista pastro faris la ceremonion. Sinjorino Liduôka estis svatistino, Lhotskë honorfraŭlo, lia fratino fianĉknabino, la onklo kaj ankoraŭ unu urbano atestantoj, krom ili ĉeestis neniu. Sinjorino Liduôka aranĝis al ni matenmanĝon, kaj tiel ni pasigis tiun tagon en timo antaŭ Dio kaj en ĝojo, rememorante nur pri la niaj hejme. Sinjorino Liduôka incitetis Jiĝin ĉe la tablo, senĉese al li dirante; ’Vi, vi, fianĉo, mi eĉ ne rekonas vin, vi ne estas tiu nubmiena sinjoro Jiĝi; sed nemirinde, ke via vizaĝo tiel radias!’ Oni parolis jen pri tio jen pri alio, kiel estas kutimo. Jiĝi tuj volis, ke mi loĝu ĉe li, sed la onklo tion ne permesis, nur kiam ni estos revenintaj el ĉe˛ujo kaj finintaj la pilgrimon al Vambeĝi-ce.
+Jiĝi estis pro ĝojo preskaŭ freneza. Mi ne havis pli da vestaĵoj, ol kion mi portis sur la korpo. Jiĝi tuj aĉetis al mi jupon, ĵaketon, kaj grenatojn sur la kolon por la edziĝa festo, la ceteron prizorgis la onklo. Tio estas la samaj grenatoj, kiujn mi havas, la kolĉikkolora mesulanjupo kaj la lazura ĵaketo. La pilgrimantoj foriris, la onklo donis al ili leteron, ke mi restos tie kelkajn tagojn kaj ke mi veturos kun li, pli multe li ne skribis. ’Estos pli bone, se ni priparolos la aferon’, li opiniis. La trian tagon matene ni havis la geedziĝan feston, militista pastro faris la ceremonion. Sinjorino Liduŝka estis svatistino, Lhotskë honorfraŭlo, lia fratino fianĉknabino, la onklo kaj ankoraŭ unu urbano atestantoj, krom ili ĉeestis neniu. Sinjorino Liduŝka aranĝis al ni matenmanĝon, kaj tiel ni pasigis tiun tagon en timo antaŭ Dio kaj en ĝojo, rememorante nur pri la niaj hejme. Sinjorino Liduŝka incitetis Jiĝin ĉe la tablo, senĉese al li dirante; ’Vi, vi, fianĉo, mi eĉ ne rekonas vin, vi ne estas tiu nubmiena sinjoro Jiĝi; sed nemirinde, ke via vizaĝo tiel radias!’ Oni parolis jen pri tio jen pri alio, kiel estas kutimo. Jiĝi tuj volis, ke mi loĝu ĉe li, sed la onklo tion ne permesis, nur kiam ni estos revenintaj el ĉeĥujo kaj finintaj la pilgrimon al Vambeĝi-ce.
 
 
-Post kelkaj tagoj ni veturis al Oleônice, mi kaj la onklo. Kiel oni miris, ke mi estas edzino, kaj kiel ploris la patrino, ke Jiĝi estas soldato, mi ne povas al vi priskribi.
+Post kelkaj tagoj ni veturis al Oleŝnice, mi kaj la onklo. Kiel oni miris, ke mi estas edzino, kaj kiel ploris la patrino, ke Jiĝi estas soldato, mi ne povas al vi priskribi.
 
 Mia panjo interplektis la manojn kaj senĉese plendis, ke mi volas ŝin forlasi, en fremdlandon sekvi la soldaton, tiel ke la haroj ĉe tio hirtiĝis. Sed paĉjo, ĉiam prudenta kaj saĝa, decidis. ’Nun finon,’ li diris ’kiel ili aranĝis al si la liton, tiel ili dormos. Ili amas unu la alian, ili kune su-feru: vi, patrino, scias, ke pro mi vi ankaŭ forlasis la patron kaj la patrinon, kaj tio estas destinita al ĉiu knabino. Kiu estas kulpa, ke trafis Jiĝin tiu akcidento? Cetere tie ne daŭras longe la servado; kiam li finfaros tiun taskon, li povas veni ĉi tien.
 
@@ -3656,7 +3646,7 @@ Avinjo vokis, ke ili iru kiel homoj, kaj ne kuregu kiel ĉasbestoj, sed kie la k
 
 ”Tion mi ankaŭ opinias,” diris Jan; ”mi al vi montros aglon kaj multe da bestoj, mi havas ilin pentritaj en libro, kiun mi lastjare ricevis kiel nomfestan donacon; venu kun mi!” Tion dirinte, li tiris la knabon en la ĉambron, kie li tuj montris al li la libron.
 
-* ”Orel” estas ”aglo” en la ĉeą
+* ”Orel” estas ”aglo” en la ĉeĥ
 
 
 Al Orel tre plaĉis la bestoj, kaj sinjoro Beyer ankaŭ rigardis kun granda plaĉo unu folion post la alia.
@@ -3696,7 +3686,7 @@ Kanajlo, mi logpreparis al ĝi rostaĵon, ni opiniis, ke ni certe ĝin kaptos; �
 
 ”Ni ne tranĉbuĉas la kortbirdaron,” neis Barunka,
 
-”tion faras Vorôa, tiu ne bedaŭras ilin, kaj cetere ili estas tuj mortintaj.” Ankoraŭ iom da tempo la infanoj sin amuzis per la bestoj, poste la patrino ilin vokis al vespermanĝo.
+”tion faras Vorŝa, tiu ne bedaŭras ilin, kaj cetere ili estas tuj mortintaj.” Ankoraŭ iom da tempo la infanoj sin amuzis per la bestoj, poste la patrino ilin vokis al vespermanĝo.
 
 Alifoje la infanoj demandis sinjoron Beyer pri la montoj, volante scii, ĉu li vagante eniris la ĝardenon de Ribrcoul, kaj diversajn aliajn aferojn, sed tiam ili senĉese
 
@@ -3715,18 +3705,16 @@ Dum la infanoj, sidante en la korto, aŭskultis la rakontadon de Orel kaj tra la
 
 ”Kaj ĉu la familio de mia frato en Riesenburg estas sana?” demandis la arbaristo.
 
-”Jes, ĝi estas sana,” diris sinjorino Proôková. ”Anuôka kreskas rapide; la knaboj iras en la lernejon en Âervená
+”Jes, ĝi estas sana,” diris sinjorino Proŝková. ”Anuŝka kreskas rapide; la knaboj iras en la lernejon en Âervená
 
 
 Hóra, ĝi estas por ili pli proksima ol tiu en la urbo; mi miras, ke la arbaristo ankoraŭ ne alvenis — li diris, ke li ĉi tie haltos por vin saluti, kiam li iros embuski. Li estis ĉi tie matene kaj alportis al mi sciigon el la kastelo, ke alvenis letero el Vieno. Mi iris tuj en la kastelon kaj eksciis, ke la grafidino fartas pli bone, ke la princino eble alveturos al la rikoltfesto, ke ŝi restos proksimume dek kvar tagojn kaj poste forveturos al Firenze. Sekve mi esperas, ke paĉjo restos ĉe ni dum la tuta vintro; laŭdire, la princino ne kunprenos la korteganaron. Post kelkaj jaroj ni estos refoje pli longan tempon kune.”
 
-Jam longe sinjorino Proôková ne tiom parolis, longe ŝi ne estis tiel kontenta, kiel tiun tagon, kiam ŝi ricevis la konsolan novaĵon, ke la edzo alveturos.
+Jam longe sinjorino Proŝková ne tiom parolis, longe ŝi ne estis tiel kontenta, kiel tiun tagon, kiam ŝi ricevis la konsolan novaĵon, ke la edzo alveturos.
 
 ”Ni danku Dion, ke tiu fraŭlino saviĝis de la malsano, estus granda domaĝo, se tiu bona junulino estus mortinta. Ni ĉiuj petis Dion, ke li helpu ŝin; ankoraŭ hieraŭ ĉi tie Cilka ploris pro ŝi.”
 
-”ŝi havus gravan motivon plori,” diris sinjorino Proô-
-
-ková.
+”ŝi havus gravan motivon plori,” diris sinjorino Proŝková.
 
 Sinjoro Beyer demandis pri la signifo de ŝia rimarki-go, kaj avinjo rakontis al li sian viziton en la kastelo, ĉe kiu ŝi kompreneble atribuis al la grafidino la meriton, kiun ŝi havis pri la bonfarto de la familio de Kudrna.
 
@@ -3735,7 +3723,7 @@ Sinjoro Beyer demandis pri la signifo de ŝia rimarki-go, kaj avinjo rakontis al
 
 En tiu momento iu frapis sur la fenestron.
 
-”Estas la baptano, mi konas lin laŭ la frapado; nur eniru!” laŭte vokis sinjorino Proôková.
+”Estas la baptano, mi konas lin laŭ la frapado; nur eniru!” laŭte vokis sinjorino Proŝková.
 
 ”La homoj havas malicajn buŝojn,” avinjo respondis la demandon de la arbaristo; ”kaj kiu marŝas en la sun-lumo, tiun sekvas la ombroj, tio estas kutima afero; negrava, ŝi estu filino de kiu ajn.”
 
@@ -3816,7 +3804,7 @@ ke mi maltrafos, ke mi vundos la beston; mi preferas ne pafi.”
 Mi estis iam en Hradec antaŭ mortekzekuto de du kri-muloj. Unu estis bela, sed la alia estis malbelega, malmil-da, sovaĝa. La unua mortigis sian kamaradon opiniante, ke li forlogis de li lian amatinon. La alia devenis el nia regiono; mi iris al li, kiam li estis jam kondamnita, en malliberejon, por lin demandi, ĉu li deziras ion dirigi al sia familio, ke mi volonte tion komunikus. Li rigardis min, sovaĝe li ekridis, poste li skuis la kapon kaj diris: ’Al kiu mi ion dirigu, kiun mi salutu? Mi konas neniun.’ Li forturnis sin de mi, metis la vizaĝon en la manojn kaj sidis iom da tempo senmove; poste li salte leviĝante stariĝis kun interplektitaj brakoj antaŭ mi, demandante:
 
 
-’Homo, ĉu vi faros al mi, kion mi de vi postulos?’ — ’Mi faros, tre volonte,’ mi diras kaj mi prezentis al li la manon. En tiu momento aperis en lia vizaĝo tia senmezu-ra doloro, ke mi estus por li ĉion farinta; lia vizaĝo perdis ĉian abomenon, nur kompaton ĝi vekis kaj partopre-nemon. Li certe bone enrigardis en mian koron, ĉar li forte kaj rapide kaptis mian manon, premis ĝin kaj per emociplena voĉo li diris: ’Se vi estus povinta tiel al mi prezenti la manon antaŭ jaroj, mi ne estus ĉi tie. Kial ni ne renkontis unu la alian? Kial renkontis min nur tiaj homoj, kiuj min piedpremis en polvon, kiuj pro mia vizaĝo min mokis, kiuj min nutris per absinto kaj veneno! La patrino min ne amis, la frato min elpelis, la fratino pro mi hontis, kaj tiu, pri kiu mi opiniis, ke ŝi min amas, por kiu mi riskis la vivon, por kies unusola afabla rideto mi estus deŝirinta la bluaĵon de la ĉielo, pro kiu mi tiomfoje bedaŭris, ke mi ne havas dek vivojn, por ilin oferi por ŝia amo, tiu nur ŝercmokis min, kaj kiam mi volis aŭdi el ŝia buŝo, kion ĉiuj rakontis unu al alia, ŝi per hundo elpelis min tra la pordo,’ kaj tiu sovaĝa homo ploris kiel infano. Post momento li forviŝis la larmojn, prenis min je la mano kaj aldonis mallaŭte: ’Kiam vi estos en la ĉasregiono de Marôov, iru en la sovaĝan valon, super la profundegaĵo staras izola piceo, al tiu alportu mian saluton kaj al tiuj rabaj birdoj, kiuj ĉirkaŭflugas ĝin, kaj al tiuj altaj montoj. Sub ĝiaj branĉoj mi dormis dum multe da jaroj, al ĝi mi diris, kion neniu sciu, sub ĝi mi ne estis tia mizera Lazaro, mi estis —’ Li silentis, li sidiĝis denove sur la benko kaj ne parolis plu, nek min rigardis. Mi foriris de li dolore kortuŝita: oni insultis, oni malbenis tiun malbelulon, ke li meritas la morton, ke la krimuleco vidiĝas en liaj okuloj, ke li volas vidi nek la pastron, nek iun alian, ke li kontraŭ la homoj elmetas la langon kaj ke li iras al la morto kiel al kerme-so. Tiun belan oni bedaŭris, sin interpuŝante por havigi al si la kanton, kiun li verkis en arestejo, kaj ĉiu diris, ke li ricevu amnestion, ĉar li mortigis la kamaradon nur pro ĵaluzo, sed ke tiu alia kontraŭe pro nura malico pafmortigis la knabinon, kiu neniel kontraŭ li kulpiĝis, kaj ke li mortigis homojn. Tiel juĝas ĉiu laŭ sia sento; kiom da kapoj tiom da ĉapoj; ĉiu okulo vidas la aferon alie, kaj estas malfacile difini: jen, tio estas tia kaj ne devas esti alia. Nur Dio konas la mondon, li enrigardas en la plej sekretajn kaŝejojn de la homa koro kaj juĝas ilin; li komprenas la parolon de la bestoj, antaŭ li estas klara la kaliko de ĉiu planto, li konas la vojojn de ĉiu skarabo, la susurado de la vento direktiĝas laŭ lia ordono, la akvoj fluas, kien li destinis al ili la vojon.”
+’Homo, ĉu vi faros al mi, kion mi de vi postulos?’ — ’Mi faros, tre volonte,’ mi diras kaj mi prezentis al li la manon. En tiu momento aperis en lia vizaĝo tia senmezu-ra doloro, ke mi estus por li ĉion farinta; lia vizaĝo perdis ĉian abomenon, nur kompaton ĝi vekis kaj partopre-nemon. Li certe bone enrigardis en mian koron, ĉar li forte kaj rapide kaptis mian manon, premis ĝin kaj per emociplena voĉo li diris: ’Se vi estus povinta tiel al mi prezenti la manon antaŭ jaroj, mi ne estus ĉi tie. Kial ni ne renkontis unu la alian? Kial renkontis min nur tiaj homoj, kiuj min piedpremis en polvon, kiuj pro mia vizaĝo min mokis, kiuj min nutris per absinto kaj veneno! La patrino min ne amis, la frato min elpelis, la fratino pro mi hontis, kaj tiu, pri kiu mi opiniis, ke ŝi min amas, por kiu mi riskis la vivon, por kies unusola afabla rideto mi estus deŝirinta la bluaĵon de la ĉielo, pro kiu mi tiomfoje bedaŭris, ke mi ne havas dek vivojn, por ilin oferi por ŝia amo, tiu nur ŝercmokis min, kaj kiam mi volis aŭdi el ŝia buŝo, kion ĉiuj rakontis unu al alia, ŝi per hundo elpelis min tra la pordo,’ kaj tiu sovaĝa homo ploris kiel infano. Post momento li forviŝis la larmojn, prenis min je la mano kaj aldonis mallaŭte: ’Kiam vi estos en la ĉasregiono de Marŝov, iru en la sovaĝan valon, super la profundegaĵo staras izola piceo, al tiu alportu mian saluton kaj al tiuj rabaj birdoj, kiuj ĉirkaŭflugas ĝin, kaj al tiuj altaj montoj. Sub ĝiaj branĉoj mi dormis dum multe da jaroj, al ĝi mi diris, kion neniu sciu, sub ĝi mi ne estis tia mizera Lazaro, mi estis —’ Li silentis, li sidiĝis denove sur la benko kaj ne parolis plu, nek min rigardis. Mi foriris de li dolore kortuŝita: oni insultis, oni malbenis tiun malbelulon, ke li meritas la morton, ke la krimuleco vidiĝas en liaj okuloj, ke li volas vidi nek la pastron, nek iun alian, ke li kontraŭ la homoj elmetas la langon kaj ke li iras al la morto kiel al kerme-so. Tiun belan oni bedaŭris, sin interpuŝante por havigi al si la kanton, kiun li verkis en arestejo, kaj ĉiu diris, ke li ricevu amnestion, ĉar li mortigis la kamaradon nur pro ĵaluzo, sed ke tiu alia kontraŭe pro nura malico pafmortigis la knabinon, kiu neniel kontraŭ li kulpiĝis, kaj ke li mortigis homojn. Tiel juĝas ĉiu laŭ sia sento; kiom da kapoj tiom da ĉapoj; ĉiu okulo vidas la aferon alie, kaj estas malfacile difini: jen, tio estas tia kaj ne devas esti alia. Nur Dio konas la mondon, li enrigardas en la plej sekretajn kaŝejojn de la homa koro kaj juĝas ilin; li komprenas la parolon de la bestoj, antaŭ li estas klara la kaliko de ĉiu planto, li konas la vojojn de ĉiu skarabo, la susurado de la vento direktiĝas laŭ lia ordono, la akvoj fluas, kien li destinis al ili la vojon.”
 
 La arbaristo refoje eksilentis, la fajro estingiĝis en lia pipo; lia okulo bele brilis, la vizaĝo similis montaran valon, lumigitan per milda brilo de aŭtuna suno, en kiu
 
@@ -3866,7 +3854,7 @@ La geamantoj, en kies korojn la vortoj de avinjo falis kiel roso sur velkantan f
 
 tenis sin ĉirkaŭprenitaj sub la floranta pomarbo, kies floroj skuataj de la vento falis de supre sur ilin. Antaŭ la gastejo ekbruis grenveturilo, alveturinta por la soldatoj, de la korto eksonis vokado: ”Míla! — Kristla!” Sed ili ne aŭdis. Ili tenis sin reciproke en la brakoj — kiel do ili atentu pri la mondo — unu en la alia ĉirkaŭprenis sian tutan mondon.
 
-Posttagmeze adiaŭis ankaŭ sinjoro Beyer de la afablaj gastigantoj. Sinjorino Proôková, kiel kutime, plenŝtopis al la patro kaj al la filo per manĝaĵoj la sakvalizojn provize por la vojaĝo. ĉiu el la knaboj donis ion al Orel me-mordonance, Barunka ĉapelrubandon, al Adélka avinjo konsilis, kiam ŝi demandis, kion ŝi donu, ke ŝi donacu la rozon, kiun ŝi ricevis de la grafidino.
+Posttagmeze adiaŭis ankaŭ sinjoro Beyer de la afablaj gastigantoj. Sinjorino Proŝková, kiel kutime, plenŝtopis al la patro kaj al la filo per manĝaĵoj la sakvalizojn provize por la vojaĝo. ĉiu el la knaboj donis ion al Orel me-mordonance, Barunka ĉapelrubandon, al Adélka avinjo konsilis, kiam ŝi demandis, kion ŝi donu, ke ŝi donacu la rozon, kiun ŝi ricevis de la grafidino.
 
 ”Sed vi diris, ke mi ĝin portos ĉe la zono, kiam mi estos granda,” diris la knabino. ”i estas tiel bela.”
 
@@ -3893,7 +3881,7 @@ Jam pasis Pentekosto, kiun avinjo nomis ”verda”, eble tial, ĉar ŝi per bet
 
 ŝatis karesludi. ŝia nigra kokino kondukis jam la plen-kreskintajn kokidojn, kaj Sultán kun Tyrl denove saltis ĉiunokte en akvon persekutante musojn, kio liveris al maljunaj ŝpinistinoj motivon al rakontado, ke sur la ponto apud Staré bêlidlo aperas nikso.
 
-Adélka kondukis kun Vorôa la makulhavan bovinon sur la paŝtejon, iris kun avinjo kolekti kreskaĵojn, aŭ sidis apud ŝi sur la korto sub la tilio, kies florojn avinjo ankaŭ jam sekigis, kaj legis al ŝi el libro. Kaj vespere, kiam ili kune iris renkonte al la infanoj, ili faris flanken-iron trans la kampojn; avinjo inspektis sian linon, kun plezuro rigardis la vastajn kampojn de la nobela bienego, sur kiuj rapide flaviĝis la pezaj spikoj, kaj kiam la vento ilin ondigis, ŝi eĉ ne povis de ili forturni la okulojn.
+Adélka kondukis kun Vorŝa la makulhavan bovinon sur la paŝtejon, iris kun avinjo kolekti kreskaĵojn, aŭ sidis apud ŝi sur la korto sub la tilio, kies florojn avinjo ankaŭ jam sekigis, kaj legis al ŝi el libro. Kaj vespere, kiam ili kune iris renkonte al la infanoj, ili faris flanken-iron trans la kampojn; avinjo inspektis sian linon, kun plezuro rigardis la vastajn kampojn de la nobela bienego, sur kiuj rapide flaviĝis la pezaj spikoj, kaj kiam la vento ilin ondigis, ŝi eĉ ne povis de ili forturni la okulojn.
 
 ŝi diris al Kudrna, kiu kutime aliĝis al ŝi, kiam li ĉirkaŭiris la kampojn: ”Kiel ĝojiga estas tiu dia benaĵo; gardu
 
@@ -3903,11 +3891,11 @@ Adélka kondukis kun Vorôa la makulhavan bovinon sur la paŝtejon, iris kun avi
 
 Kiam ili preteriris la pizokampon, li ne forgesis kolekti por Adélka iom da junaj legomoj, kaj ĉiam li kontentigis sian konsciencon per tio, ke eĉ ne la princino tion kontraŭdirus, ”ĉar ŝi amas avinjon kaj la infanojn”.
 
-Barunka ne portis plu al la fratino pecojn da glicirizo aŭ da karamelo, kiun ŝi aŭ por krejcero aĉetis, aŭ de la knabinoj ricevis por farado de germanaj lecionoj. Tuj, kiam la vendistino ne malproksime de la lernejo metis ĉerizojn, la infanoj regule ĉiun tagmezon elspezis por ili krejceron. Irante hejmen tra la kverka arbaro ili kolektis fragojn; Barunka, farinte el betula ŝelo saketon, plenigis ĝin por Adélka, kaj kiam ne estis fragoj, ŝi pli poste alportis mirtelojn kaj avelojn. Avinjo alportis el arbaro fungojn, kaj instruis al la infanoj bone ilin distingi. Mallonge dirite, estis fino de julio, kaj komence de aŭgusto estis al-veturontaj la princino kaj la patro, kaj krom tio la infanoj ĝojis, ke la instruado finiĝos. Sinjorino Proôková jam denove inspektis la tutajn tagojn en la kastelo, por ke eĉ ne angulo restu nebalaita, kaj la ĝardenisto ĝis laciĝo kuris en la ĝardeno atentante pri ĉiu bedo, ĉu la floroj kreskas, kiel li volas, rigardante la herbobedojn, ĉu tamen iu herbo kreskis pli alten, por povi ĝin tuj altranĉi egalige kun la ceteraj, trarampante la arbetaĵon, ĉu tie la laboristinoj forgesis urtikon, por ĝin ŝiri kaj ĵeti trans la barilon. ĉie oni vidis preparojn por la alveno de la sinjorino. Iuj, al kiuj ŝia alveturo alportis utilon, ĝojis, aliaj ĉagreniĝis, kaj la familianoj de la administranto ĉiutage pli malalte portis la kapojn, kaj kiam aŭdiĝis: ”Morgaŭ ili estos ĉi tie,” la administranto tiel humiliĝis, ke li eĉ dankis por la respektega saluto de la garbejestro, kion li neniam faris dum la vintro, kiam li estis la unua persono en la kastelo. Avinjo deziris al la princino ĉiun bonon kaj ĉiutage por ŝi preĝis; tamen, se kun ŝia alveturo ne estus kunigita ankaŭ la alveno da la bofilo, ĝi estus por ŝi egala, vidi ŝin aŭ ne vidi. Sed ĉifoje avinjo senpacience atendis ankaŭ la princinon; ŝi havis iun sekretan intencon, pri kiu ŝi al neniu faris eĉ aludon.
+Barunka ne portis plu al la fratino pecojn da glicirizo aŭ da karamelo, kiun ŝi aŭ por krejcero aĉetis, aŭ de la knabinoj ricevis por farado de germanaj lecionoj. Tuj, kiam la vendistino ne malproksime de la lernejo metis ĉerizojn, la infanoj regule ĉiun tagmezon elspezis por ili krejceron. Irante hejmen tra la kverka arbaro ili kolektis fragojn; Barunka, farinte el betula ŝelo saketon, plenigis ĝin por Adélka, kaj kiam ne estis fragoj, ŝi pli poste alportis mirtelojn kaj avelojn. Avinjo alportis el arbaro fungojn, kaj instruis al la infanoj bone ilin distingi. Mallonge dirite, estis fino de julio, kaj komence de aŭgusto estis al-veturontaj la princino kaj la patro, kaj krom tio la infanoj ĝojis, ke la instruado finiĝos. Sinjorino Proŝková jam denove inspektis la tutajn tagojn en la kastelo, por ke eĉ ne angulo restu nebalaita, kaj la ĝardenisto ĝis laciĝo kuris en la ĝardeno atentante pri ĉiu bedo, ĉu la floroj kreskas, kiel li volas, rigardante la herbobedojn, ĉu tamen iu herbo kreskis pli alten, por povi ĝin tuj altranĉi egalige kun la ceteraj, trarampante la arbetaĵon, ĉu tie la laboristinoj forgesis urtikon, por ĝin ŝiri kaj ĵeti trans la barilon. ĉie oni vidis preparojn por la alveno de la sinjorino. Iuj, al kiuj ŝia alveturo alportis utilon, ĝojis, aliaj ĉagreniĝis, kaj la familianoj de la administranto ĉiutage pli malalte portis la kapojn, kaj kiam aŭdiĝis: ”Morgaŭ ili estos ĉi tie,” la administranto tiel humiliĝis, ke li eĉ dankis por la respektega saluto de la garbejestro, kion li neniam faris dum la vintro, kiam li estis la unua persono en la kastelo. Avinjo deziris al la princino ĉiun bonon kaj ĉiutage por ŝi preĝis; tamen, se kun ŝia alveturo ne estus kunigita ankaŭ la alveno da la bofilo, ĝi estus por ŝi egala, vidi ŝin aŭ ne vidi. Sed ĉifoje avinjo senpacience atendis ankaŭ la princinon; ŝi havis iun sekretan intencon, pri kiu ŝi al neniu faris eĉ aludon.
 
-Komence de aŭgusto proksimiĝis la rikolto, kaj la princino efektive tuj en la unuaj tagoj revenis kun la tuta korteganaro. La fraŭlino de la administranto atendis la italon, sed ŝi tuj ricevis sciigon, ke la princino lin lasis en la ĉefurbo. Sinjorino Proôková radiis de ĝojo, la infanoj havis denove sian karan paĉjon; la vizaĝo de avinjo kompreneble iom nubiĝis, kiam ŝi ne vidis, ke kunveturis la filino Johanka. Sinjoro Proôek alportis tamen al ŝi leteron, en kiu la filino al ŝi komunikis mil salutojn de onklino Dorotka kaj de la onklo, sciigante, ke ŝi pro malsano de la onklo ne povas alveturi, ĉar ne estus dece lasi al la onklino la mastrumadon kaj flegadon de la malsanulo. — ŝi skribis, ke ŝia fianĉo estas bona homo, ke la onklino konsentas kun ŝia elekto, kaj ke ŝi volas dum la festo de sankta Katarino fari al ili edziĝan festenon, ke ili atendas nur la aprobon de avinjo. ”Kiam ni estos geedziĝintaj, ni tuj laŭ ebleco veturos en ĉe˛ujon, por ke vi, panjo, donu al ni la benon kaj ekkonu mian Jiĝin, kiun ni nomas Jura. Ankaŭ li ne estas ĉe˛o, li devenas de ie apud la turka landlimo, sed vi bone kun li interkompreniĝos, mi instruis al li la ĉeąn lingvon pli rapide ol Terezka al Jan.
+Komence de aŭgusto proksimiĝis la rikolto, kaj la princino efektive tuj en la unuaj tagoj revenis kun la tuta korteganaro. La fraŭlino de la administranto atendis la italon, sed ŝi tuj ricevis sciigon, ke la princino lin lasis en la ĉefurbo. Sinjorino Proŝková radiis de ĝojo, la infanoj havis denove sian karan paĉjon; la vizaĝo de avinjo kompreneble iom nubiĝis, kiam ŝi ne vidis, ke kunveturis la filino Johanka. Sinjoro Proŝek alportis tamen al ŝi leteron, en kiu la filino al ŝi komunikis mil salutojn de onklino Dorotka kaj de la onklo, sciigante, ke ŝi pro malsano de la onklo ne povas alveturi, ĉar ne estus dece lasi al la onklino la mastrumadon kaj flegadon de la malsanulo. — ŝi skribis, ke ŝia fianĉo estas bona homo, ke la onklino konsentas kun ŝia elekto, kaj ke ŝi volas dum la festo de sankta Katarino fari al ili edziĝan festenon, ke ili atendas nur la aprobon de avinjo. ”Kiam ni estos geedziĝintaj, ni tuj laŭ ebleco veturos en ĉeĥujon, por ke vi, panjo, donu al ni la benon kaj ekkonu mian Jiĝin, kiun ni nomas Jura. Ankaŭ li ne estas ĉeĥo, li devenas de ie apud la turka landlimo, sed vi bone kun li interkompreniĝos, mi instruis al li la ĉeĥn lingvon pli rapide ol Terezka al Jan.
 
-Mi volonte estus edziniĝinta kun ĉe˛o, mi scias, ke tio vin tre ĝojigus, sed kion fari, panjo, la koro ne lasas iam al si ordoni, al mi plaĉis tiu mia Krobot.” Tiel finiĝis la letero.
+Mi volonte estus edziniĝinta kun ĉeĥo, mi scias, ke tio vin tre ĝojigus, sed kion fari, panjo, la koro ne lasas iam al si ordoni, al mi plaĉis tiu mia Krobot.” Tiel finiĝis la letero.
 
 Terezka antaŭlegis la leteron, Jan ĉeestis kaj diris al si:
 
@@ -3947,7 +3935,7 @@ renkonte, li karesis iliajn kapojn. Avinjo, vidante ilian
 
 ”Oni diras, ke ŝi estas sana, sed mi tion ne kredas. Io certe ŝin turmentas. ŝi estis dum sia tuta vivo subtila, sed nun ŝi estas nur spirito, kaj la okuloj rigardas jam kvazaŭ el ĉielo. Mi plorus, kiam mi ŝin vidas, ŝi estas anĝelo.
 
-Nemire, ke pro tio la princino multe turmentiĝas kaj de post kiam la grafidino malsaniĝis, ĉesis en nia domo distraĵoj. uste antaŭ la malsano ŝi estis fariĝonta fianĉi-no de iu grafo. Li devenas el riĉa familio, la princino amike rilatas kun liaj gepatroj kaj tre deziras, ke tiu geedziĝo efektiviĝu. — Nu, mi dubas,” aldonis sinjoro Proôek nekredeme skuante la kapon.
+Nemire, ke pro tio la princino multe turmentiĝas kaj de post kiam la grafidino malsaniĝis, ĉesis en nia domo distraĵoj. uste antaŭ la malsano ŝi estis fariĝonta fianĉi-no de iu grafo. Li devenas el riĉa familio, la princino amike rilatas kun liaj gepatroj kaj tre deziras, ke tiu geedziĝo efektiviĝu. — Nu, mi dubas,” aldonis sinjoro Proŝek nekredeme skuante la kapon.
 
 ”Kaj kion diras pri tio la grafo?” demandis la virinoj.
 
@@ -3958,11 +3946,11 @@ Nemire, ke pro tio la princino multe turmentiĝas kaj de post kiam la grafidino 
 ”Kiu povas tion scii! Se ŝi ne havas iun alian en la koro, li povus al ŝi plaĉi, li estas bela viro,” respondis Jan.
 
 
-”Tio estas konsiderinda, ĉu iu alia ne plaĉas al ŝi pli multe,” diris la muelisto, prezentante al sinjoro Proôek la malfermitan flartabakujon; ”pri gusto vana diskuto.”
+”Tio estas konsiderinda, ĉu iu alia ne plaĉas al ŝi pli multe,” diris la muelisto, prezentante al sinjoro Proŝek la malfermitan flartabakujon; ”pri gusto vana diskuto.”
 
 Tio estis lia preferata proverbo. ”Jen, nia kelnerino estus jam longe edziniĝinta kaj ne irus kiel niksino, se oni ne estus de ŝi forpreninta tion, kio al ŝi plaĉis,” findiris la muelisto, prenante ankaŭ mem, kiam li estis al ĉiuj pro-poninta, pinĉdozon, kaj okulumante ĉe tio flanken al Kristla, kiu ankaŭ ĉeestis.
 
-”Mi bedaŭris vin ambaŭ, kiam Terezka skribis al mi tion,” diris sinjoro Proôek, rigardante la palan knabinon;
+”Mi bedaŭris vin ambaŭ, kiam Terezka skribis al mi tion,” diris sinjoro Proŝek, rigardante la palan knabinon;
 
 ”ĉu Míla jam iel kontentiĝis kun sia situacio?”
 
@@ -3972,7 +3960,7 @@ Tio estis lia preferata proverbo. ”Jen, nia kelnerino estus jam longe edziniĝ
 
 ”Precipe kiam ino tie ĝin sopiras,” kaŝe moketis la muelisto.
 
-”Mi ankaŭ estis soldato,” komencis sinjoro Proôek; rido ludis ĉirkaŭ lia bela buŝo, kiam li tion diris, kaj liaj bluaj okuloj turniĝis al sinjorino Terezka.
+”Mi ankaŭ estis soldato,” komencis sinjoro Proŝek; rido ludis ĉirkaŭ lia bela buŝo, kiam li tion diris, kaj liaj bluaj okuloj turniĝis al sinjorino Terezka.
 
 ŝi ankaŭ ridetis dirante: ”Vi estis bravulo, vi!”
 
@@ -3991,7 +3979,7 @@ diris la muelisto.
 
 ĝi taŭgas entute pli bone ol mi. Sed ne opiniu, ke mi estas malkuraĝulo. Se estus bezonate defendi la familion kaj la patrujon, mi estus en la unua vico. Nu, ne ĉiuj homoj estas egalaj, unu taŭgas por tiu, alia por alia profesio. ĉu ne, Terezka?”
 
-Tion dirante sinjoro Proôek metis la manon sur la ŝultron de sinjorino Terezka kaj sincere rigardis en ŝiajn okulojn.
+Tion dirante sinjoro Proŝek metis la manon sur la ŝultron de sinjorino Terezka kaj sincere rigardis en ŝiajn okulojn.
 
 ”Jes, jes, Jan, via loko estas nur inter ni,” respondis avinjo anstataŭ la filino, kaj ĉiuj kun ŝi silente konsentis, konante la delikatan naturon de la mastro.
 
@@ -4003,9 +3991,9 @@ Kiam la amikoj estis disirantaj, Kristla enŝoviĝis en la ĉambron de avinjo ka
 Kristla malfermis la leteron kaj malrapide legis: ”Mia kara Kristinjo! Mi centfoje vin salutas kaj kisas. Ho, Dio, kion tio valoras! Mi preferus vin vere kisi unufoje, ol milfoje surpapere, sed tri mejloj da vojiro nin dividas, kaj ni ne povas veni unu al la alia. Mi scias, ke vi multfoje dum la tago pensas: ’Kion faras mia Jakub? Kiel li fartas?’ Mi havas sufiĉe por fari, sed kia farado estas, la korpo ĉe laboro kaj la tuta animo aliloke! Malbona situacio. Se mi estus libera, kiel estas Tonda Vítek, la soldata profesio eble al mi plaĉus; la kamaradoj alkutimiĝas, kaj baldaŭ nenio estos por ili malfacila. Mi ankaŭ ĉion lernas kaj plendas pri nenio … sed min nenio ĝojigas, kaj anstataŭ alkutimiĝi, mi suferas de tago al tago pli multe … De tagiĝo ĝis krepusko mi pensas pri vi, mia kara kolombino, kaj se mi nur scius, ke vi estas sana, se mi unu solan saluton de vi ricevus, mi estus kontenta. Kiam mi gardostaras ekstere kaj vidas la birdojn flugantajn en vian direkton, mi ĉiam pensas, kial ili ne havas parolon, por diri al vi mian saluton, aŭ ke mi mem estu birdo, tiu
 
 
-malgranda najtingalo, por flugi al vi. — ĉu avinjo Proôek diras al vi nenion? Kion ŝi pensis per tio, ke nia disiĝo eble ne daŭros longe? ĉu vi ne scias? Kiam mi fartas plej malbone, mi ĉiam memoras ŝiajn lastajn vortojn, kaj kvazaŭ Dio min vizitus, tiel min refreŝigas la espero, ke ŝi konsilos, kion kaj kiel fari. ŝi ne parolas vane. Nur kelkajn liniojn sendu al mi, por ke mi ĝoju, certe iu tion al vi skribos; skribu al mi ĉion, ne forgesu! ĉu vi rikoltis la fojnon seke? Kaj la falĉado? ĉi tie oni jam komencas rikolti. Kiam mi vidas falĉistojn iri sur la kampojn, mi ĉion forĵetus kaj forkurus. Mi petas vin, ne iru sola labori, ili vin demandos, ili dolorigos vian koron — ne iru; kaj tiu babilaĉulo, tiu skribistaĉo —”
+malgranda najtingalo, por flugi al vi. — ĉu avinjo Proŝek diras al vi nenion? Kion ŝi pensis per tio, ke nia disiĝo eble ne daŭros longe? ĉu vi ne scias? Kiam mi fartas plej malbone, mi ĉiam memoras ŝiajn lastajn vortojn, kaj kvazaŭ Dio min vizitus, tiel min refreŝigas la espero, ke ŝi konsilos, kion kaj kiel fari. ŝi ne parolas vane. Nur kelkajn liniojn sendu al mi, por ke mi ĝoju, certe iu tion al vi skribos; skribu al mi ĉion, ne forgesu! ĉu vi rikoltis la fojnon seke? Kaj la falĉado? ĉi tie oni jam komencas rikolti. Kiam mi vidas falĉistojn iri sur la kampojn, mi ĉion forĵetus kaj forkurus. Mi petas vin, ne iru sola labori, ili vin demandos, ili dolorigos vian koron — ne iru; kaj tiu babilaĉulo, tiu skribistaĉo —”
 
-”Kia naivulo li estas, li timas, ke mi eble —” koleris Kristla, sed ŝi tuj daŭrigis la legadon: ”— ne lasus vin trankvila. Nur fidu je Tomeô, mi petis lin, ke li estu via dekstra mano. Salutu lin kaj Anâan! Iru ankaŭ al mia familio kaj komuniku al ili saluton, kaj ke mi la viajn fami-lianojn ankaŭ centfoje salutas, avinjon, la infanojn kaj ĉiujn konatojn kaj amikojn. Mi havus ankoraŭ tiom por diri al vi, ke por tio eĉ tiel granda peco da papero ne sufiĉus, per kiu oni tegus la monton Òernov, sed jam estas tempo gardostari. Kiam mi promenas gardante, mi kantas: ’Belaj steloj, ho, vi malgrandaj!’ Ni kantis tion kune en tiu vespero, antaŭ ol ni disiĝis; vi ploris ĉe tiu
+”Kia naivulo li estas, li timas, ke mi eble —” koleris Kristla, sed ŝi tuj daŭrigis la legadon: ”— ne lasus vin trankvila. Nur fidu je Tomeŝ, mi petis lin, ke li estu via dekstra mano. Salutu lin kaj Anâan! Iru ankaŭ al mia familio kaj komuniku al ili saluton, kaj ke mi la viajn fami-lianojn ankaŭ centfoje salutas, avinjon, la infanojn kaj ĉiujn konatojn kaj amikojn. Mi havus ankoraŭ tiom por diri al vi, ke por tio eĉ tiel granda peco da papero ne sufiĉus, per kiu oni tegus la monton Òernov, sed jam estas tempo gardostari. Kiam mi promenas gardante, mi kantas: ’Belaj steloj, ho, vi malgrandaj!’ Ni kantis tion kune en tiu vespero, antaŭ ol ni disiĝis; vi ploris ĉe tiu
 
 
 kanto. Ho, Dio, ni ĝojis pro tiuj steloj, ni ĝojis, sed nur Dio scias, ĉu ni ĝojos ankaŭ estonte. Adiaŭ!”
@@ -4014,13 +4002,13 @@ Kristla kunmetis la leteron, demandokule rigardanta en la vizaĝon de avinjo.
 
 ”Nu, vi povas ĝoji, li estas bona knabo; komuniku al li saluton, ke li esperu je Dio, ke ankoraŭ ne estis tiel malbona situacio, ke ĝi ne povu reboniĝi; ankaŭ por li rebrilos la suno. Sed diri al vi: tiel kaj tiel staras la afero, tion mi ne povas, antaŭ ol mi havas certecon. Labori tamen iru, kiam estos necese; mi deziras, ke vi prezentu al la princino ĉe la rikoltfesto florkronon; cetere neniu alia ĝin prezentos, se vi iros labori, ol vi.”
 
-Kristla estis per tiuj vortoj sufiĉe konsolita kaj promesis ĉiurilate sekvi la konsilon de avinjo. De kiam Jan estis veninta, avinjo demandis lin kelkfoje, kiam la princino estas hejme, kien ŝi eliras, tiel ke sinjoro Proôek timis.
+Kristla estis per tiuj vortoj sufiĉe konsolita kaj promesis ĉiurilate sekvi la konsilon de avinjo. De kiam Jan estis veninta, avinjo demandis lin kelkfoje, kiam la princino estas hejme, kien ŝi eliras, tiel ke sinjoro Proŝek timis.
 
 ”Avinjo estis neniam scivolema pri tio, kio okazas en la kastelo; la kastelo por ŝi preskaŭ ne ekzistis — kaj nun ŝi demandas ripete. Kion ŝi intencas?” Sed avinjo ne diris, kaj la familianoj ne volis demandi, tial ili nenion eksciis kaj klarigis al si la konduton de avinjo per scivolemo.
 
-Post kelkaj tagoj sinjoro Proôek faris kun la edzino kaj kun ĉiuj infanoj veturekskurson en la urbon; li volis al ili
+Post kelkaj tagoj sinjoro Proŝek faris kun la edzino kaj kun ĉiuj infanoj veturekskurson en la urbon; li volis al ili
 
-ĝuigi agrablan tagon. Vorôa kaj Bêtka iris sur la kampon,
+ĝuigi agrablan tagon. Vorŝa kaj Bêtka iris sur la kampon,
 
 
 avinjo gardis la domon. ŝi sidiĝis kun spindelo sub la tilio sur la korto, kiel kutime. ŝi pensis pri io, eĉ ne kantis, balancis de tempo al tempo la kapon, denove ion kapjesis, ĝis fine ŝi kvazaŭ decidiĝante diris al si: ”Tiel ni faros tion”. En la sama momento ŝi vidis la grafidinon malsupreniranta sur deklivo preter la bakejoj al la ponto. ŝi havis blankan vestaĵon, sur la kapo rondan pajloĉapelon; flugdelikate ŝi paŝis sur la vojo malsupren kiel feino, ŝia piedo, per atlasa ŝuo premvestita, apenaŭ tuŝis la teron. Avinjo rapide leviĝis kaj kun granda ĝojo ŝin salutis; sed la koro ŝin doloris, kiam ŝi rigardis en la pa-letan, preskaŭ travideblan vizaĝon de la knabino, en kiu kuŝis tia mildeco kaj samtempe profunda doloro, ke neniu povis rigardi ĝin sen kompato.
@@ -4160,24 +4148,24 @@ Kun timo rigardis la rikoltantoj al la ĉielo; kvankam ili preskaŭ ne povis spi
 Avinjo sidis antaŭ la dompordo; angore ŝi rigardis la nubojn, kiuj staris jam super la domo. La knaboj kaj Adélka ludis post la domo, sed estis al ili tiel varmege, ke ili estus ĉion de si forĵetintaj kaj saltintaj en la riveron, se avinjo permesus al ili tion. Adélka, ĉiam babilema, saltema kiel birdo, oscedis, ne ŝatis ludi kaj fine ŝiaj okuloj fermiĝis. Ankaŭ avinjo sentis pezon sur la okuloj. La hirundoj flugis malalte, ja eĉ en la neston sin kaŝis; la araneo, kiun avinjo rigardis matene, kiel ĝi ĉirkaŭŝpinas kaj mordelsuĉas la muŝojn, enrampis en la ŝpinreton; la kortbirdaro amasiĝis sur la korto en aroj, la hundoj kuŝis ĉe la piedoj de avinjo, kaj, kvazaŭ ili estus finintaj sovaĝan ĉasadon, rapide spiris, elmetante la langojn. La arboj staris senmove, eĉ ne folio tremis.
 
 
-Sinjoro Proôek kun la edzino venis el la kastelo. ”Terura uragano rapidegas, ĉu ĉio estas hejme?” demandis la mastrino jam de malproksime. La tolo de la blankigejo, la kortbirdaro, la infanoj, ĉio estis prenita hejmen kaj forportita, avinjo metis panon sur la tablon, preparis la benitan kandelon, oni fermis la fenestrojn. Estis prem-aere, la suno estis kovrita de nuboj. Sinjoro Proôek staris sur la ŝoseo kaj ĉirkaŭrigardis. En la arbaro li vidis Viktorkan stari sub arbo. Tiam forte ekblovis vento, ba-relbrue tondris, la nigran nubaron traflugis fulmo. ”Dio!
+Sinjoro Proŝek kun la edzino venis el la kastelo. ”Terura uragano rapidegas, ĉu ĉio estas hejme?” demandis la mastrino jam de malproksime. La tolo de la blankigejo, la kortbirdaro, la infanoj, ĉio estis prenita hejmen kaj forportita, avinjo metis panon sur la tablon, preparis la benitan kandelon, oni fermis la fenestrojn. Estis prem-aere, la suno estis kovrita de nuboj. Sinjoro Proŝek staris sur la ŝoseo kaj ĉirkaŭrigardis. En la arbaro li vidis Viktorkan stari sub arbo. Tiam forte ekblovis vento, ba-relbrue tondris, la nigran nubaron traflugis fulmo. ”Dio!
 
-tiu persono, ŝi staras sub arbo!” diris Proôek por si mem kaj komencis voki kaj mansigni tiuflanken, ke ŝi foriru.
+tiu persono, ŝi staras sub arbo!” diris Proŝek por si mem kaj komencis voki kaj mansigni tiuflanken, ke ŝi foriru.
 
-Sed Viktorka ĉe ĉiu fulmo batis la manojn kaj ridegis, kaj ne atentis sinjoron Proôek. Grandaj gutoj falis, la fulmoj zigzagis en la nigraj nuboj, tondrado bruegis, la uragano plenforte furiozis. Sinjoro Proôek eniris en la domon.
+Sed Viktorka ĉe ĉiu fulmo batis la manojn kaj ridegis, kaj ne atentis sinjoron Proŝek. Grandaj gutoj falis, la fulmoj zigzagis en la nigraj nuboj, tondrado bruegis, la uragano plenforte furiozis. Sinjoro Proŝek eniris en la domon.
 
-Avinjo estis bruliginta la benitan kandelon; ŝi preĝis kun la infanoj, kiuj ĉe ĉiu fulmo kaj tondro paliĝis. Sinjoro Proôek iris de unu fenestro al alia, rigardante eksteren.
+Avinjo estis bruliginta la benitan kandelon; ŝi preĝis kun la infanoj, kiuj ĉe ĉiu fulmo kaj tondro paliĝis. Sinjoro Proŝek iris de unu fenestro al alia, rigardante eksteren.
 
 Pluvegis, la ĉielo estis senĉese malfermata, fulmo sekvis fulmon, tondro tondron, kvazaŭ flugus furioj. Momenton silento — jen refoje bluflava lumo ekflirtis en la fenestroj, fulmo traflugis laŭlonge kaj laŭlarĝe la ĉielon, kaj - krak - krak - ĝuste super la domo. Avinjo volis diri:
 
-”Dio nin gardu!” sed la vorto haltis en ŝia buŝo; sinjorino Proôková sin tenis je la tablo, sinjoro Proôek paliĝis,
+”Dio nin gardu!” sed la vorto haltis en ŝia buŝo; sinjorino Proŝková sin tenis je la tablo, sinjoro Proŝek paliĝis,
 
 
-Vorôa kaj Bêtka falis sur la genuojn, la infanoj ploris. La fulmotondrado, kvazaŭ perdante per tiu frapego sian furiozecon, iom post iom ĉesis. Pli kaj pli malforte sonis la tondrobruado, la nuboj disiĝis, ŝanĝante la koloron, kaj jam denove inter la grizaj nuboj trabrilis blua firmamento. La fulmoj malaperis, eĉ la pluvo ĉesis, la fulmo-tontrado retiriĝis.
+Vorŝa kaj Bêtka falis sur la genuojn, la infanoj ploris. La fulmotondrado, kvazaŭ perdante per tiu frapego sian furiozecon, iom post iom ĉesis. Pli kaj pli malforte sonis la tondrobruado, la nuboj disiĝis, ŝanĝante la koloron, kaj jam denove inter la grizaj nuboj trabrilis blua firmamento. La fulmoj malaperis, eĉ la pluvo ĉesis, la fulmo-tontrado retiriĝis.
 
 Kia ŝanĝo ekstere! Kvazaŭ lacigita ankoraŭ ripozas la tero, ĝiaj membroj ankoraŭ tremas, kaj la suno ĝin rigardas per pluvmalseka, sed brilanta okulo, kelkloke sur ĝia vizaĝo estas ankoraŭ videbla nubo, restaĵo post la pasia furiozado. La herbo, la floroj, ĉio estas kvazaŭ batalpre-mita al la tero, sur la vojoj fluas torentoj, en la rivero la akvo estas malklarigita, la arboj deskuas milojn da gutoj briletantaj sur ilia verda vestaĵo. La birdoj jam denove traflugas aeron, la anseroj kaj anasoj ĝojas pro la marĉoj kaj kanaloj faritaj de la pluvo, la kokinoj kurĉasas la skarabojn, da kiuj denove multaj svarmas sur la tero, la araneo elrampas el la kaŝejo, ĉiu besto rapidas refreŝigita al nova ĝuado de plezuroj, al nova batalado kaj mortigado.
 
-Sinjoro Proôek eliris, ĉirkaŭiris la domon — kaj jen! la maljuna pirarbo, kiu per siaj branĉoj dum tiom da jaroj kovris la tegmenton, estis fendrompita de la fulmo. Unu duono kuŝis sur la tegmento, la alia estis klinita al tero.
+Sinjoro Proŝek eliris, ĉirkaŭiris la domon — kaj jen! la maljuna pirarbo, kiu per siaj branĉoj dum tiom da jaroj kovris la tegmenton, estis fendrompita de la fulmo. Unu duono kuŝis sur la tegmento, la alia estis klinita al tero.
 
 Jam multajn jarojn tiu maljuna sovaĝa pirarbo estis senfrukta, ĝiaj fruktoj estis dubekvalitaj, sed oni amis ĝin, ĉar ĝi ornamis la tegmenton de printempo ĝis vintro.
 
@@ -4240,7 +4228,7 @@ Avinjo kunfrapis la manojn, ŝi ne povis dum momento eĉ ekparoli, ĝis du grand
 
 ”ŝi havis facilan morton,” diris la arbaristo.
 
-En la sama momento la infanoj kaj gesinjoroj Proôek eliris kaj aŭdante de la arbaristo la malgajigan novaĵon, ĉiuj restis starantaj kvazaŭ senkonsciaj. ”Mi ja timis angore pri ŝi antaŭ la fulmotondrado, vidante ŝin staranta sub arbo. Mi vokis, mansignis, sed ŝi nur ridis. Last-foje do mi ŝin vidis. Tio estas por ŝi bonfaro.”
+En la sama momento la infanoj kaj gesinjoroj Proŝek eliris kaj aŭdante de la arbaristo la malgajigan novaĵon, ĉiuj restis starantaj kvazaŭ senkonsciaj. ”Mi ja timis angore pri ŝi antaŭ la fulmotondrado, vidante ŝin staranta sub arbo. Mi vokis, mansignis, sed ŝi nur ridis. Last-foje do mi ŝin vidis. Tio estas por ŝi bonfaro.”
 
 ”Kaj kiu ŝin trovis, kie?” ili demandis.
 
@@ -4268,7 +4256,7 @@ Eu tiu tempo eksonis de Òernov sonorilo. Ili faris signon de kruco — kaj ekpr
 La sciigo pri la morto de Viktorka disvastiĝis rapide kiel per voĉtuboj en la tuta valo; ĉiu ŝnis, ĉiu ŝin bedaŭris kaj tial malenviis ŝian morton. Precipe tian morton, kian Dio laŭdire favordonas nur al malmultaj homoj. Se oni pli frue parolis pri ŝi kun kompato, poste oni parolis kun respekto.
 
 
-Kiam avinjo la sekvantan tagon venis kun la infanoj en la kastelon, por ke ili pozu por la grafidino ĉe la de-segnado kaj pentrado, ankaŭ la princino komencis paroli pri Viktorka. La grafidino aŭdante, kiel oni ŝin amis en la arbaristejo kaj en la Staré bêlidlo promesis kopii tiun bildon, kiun avinjo estis vidinta, kaj kiu prezentis Viktorkan staranta sub arbo, por la arbaristo kaj por la familio de Proôek.
+Kiam avinjo la sekvantan tagon venis kun la infanoj en la kastelon, por ke ili pozu por la grafidino ĉe la de-segnado kaj pentrado, ankaŭ la princino komencis paroli pri Viktorka. La grafidino aŭdante, kiel oni ŝin amis en la arbaristejo kaj en la Staré bêlidlo promesis kopii tiun bildon, kiun avinjo estis vidinta, kaj kiu prezentis Viktorkan staranta sub arbo, por la arbaristo kaj por la familio de Proŝek.
 
 ”ŝi volas ĉiun ĝojigi, antaŭ ol ŝi forveturos; ŝi dezirus konduki vin ĉiujn kun si,” diris la princino.
 
@@ -4289,7 +4277,7 @@ Tion avinjo ne atendis, ŝi estis preskaŭ konsternita de surprizego. ”Kion vi
 
 ”Mi preĝos por vi kaj por la princino. ŝi estas perfekta sinjorino!” —
 
-La arbaristo haltis la sekvantan tagon post la fulmotondrado en Staré bêlidlo li sciigis, ke ili povas veni por adiaŭi Viktorkan. Sinjorino Proôková ne povis rigardi mortinton, ŝi restis hejme: la muelistino sentis abomenon, aŭ kiel la muelisto senĝene perfidis, ŝi timis, ke Viktorka aperos al ŝi en la nokto. Kristla laboris, sekve neniu iris kun la infanoj kaj kun avinjo, krom Manâinka.
+La arbaristo haltis la sekvantan tagon post la fulmotondrado en Staré bêlidlo li sciigis, ke ili povas veni por adiaŭi Viktorkan. Sinjorino Proŝková ne povis rigardi mortinton, ŝi restis hejme: la muelistino sentis abomenon, aŭ kiel la muelisto senĝene perfidis, ŝi timis, ke Viktorka aperos al ŝi en la nokto. Kristla laboris, sekve neniu iris kun la infanoj kaj kun avinjo, krom Manâinka.
 
 ĉe la vojo ili plukis florojn kaj el la hejmĝardeno ili kunprenis rezedojn, la knaboj havis la benitajn bildojn, kiujn avinjo estis alportinta al ili kiel memoraĵon pri sia pilgrimo al Svatoñov, avinjo portis rozarion, Manâinka ankaŭ bildojn.
 
@@ -4301,7 +4289,7 @@ diris la arbaristino, bonvenigante avinjon sur la sojlo.
 
 ”Kie vi havas ŝin kuŝanta?” demandis avinjo enpaŝan-te en la vestiblon.
 
-”En la ĝardendomo,” respondis la arbaristino, prenis Anuôkan je la mano kaj kondukis la gastojn en la ĝar-dendomon.
+”En la ĝardendomo,” respondis la arbaristino, prenis Anuŝkan je la mano kaj kondukis la gastojn en la ĝar-dendomon.
 
 
 La domo, verdire nur salono, estis interne ornamkov-rita per branĉaro, en la mezo sur portilo el neĉarpenti-ta betula ligno staris simpla malfermita ĉerko, kaj en ĝi kuŝis Viktorka. La arbaristino ŝin vestis per blanka mort-kitelo, ŝian frunton ĉirkaŭvolvis per florkrono el diantoj, sub la kapon sternis verdan muskon. La brakojn ŝi kunmetis sub la brusto unu super la alia, kiel ŝi vivanta ŝatis ilin teni. La ĉerko kaj la kovrilo estis ĉirkaŭvolvitaj per pinglobranĉaro, ĉe la kapo brulis lampo, ĉe la piedoj estis en kaliko benita akvo kaj en ĝi aspergilo el sekalspi-koj. La arbaristino mem ĉion aranĝis, preparis, kelkfoje dum la tago estis en la domo, ŝi jam alkutimiĝis al tio, sed avinjo alpaŝante al la ĉerko, faris signon de kruco super la mortinto, genuiĝis apude kaj preĝis. La infanoj faris same kiel ŝi.
@@ -4326,7 +4314,7 @@ zorgotime diris la arbaristino.
 ”Lito pentrita helpas nenion. Kara sinjorino, havu neniun zorgon kaj lasu la homojn paroli. La mortinton ili vualus per orŝtofo, sed la vivanton ili ne demandas: Ho-mo, kio mankas al vi? Lasu nur al ŝi tiun verdan kusenon, ŝi ja dum dek kvin jaroj ne kuŝis sur alia,” findirinte avinjo prenis la aspergilon, aspergis ŝin de la kapo ĝis la piedoj trifoje per la benita akvo, faris la signon de kruco, ordonis al la infanoj fari la samon, kaj ili forlasis la pavilonon.
 
 
-Malantaŭ Riesenburk en la romantika valo apud la preĝejo de Bouôín, kiun iam la kavaliro de Turín kon-struigis pro resaniĝo de sia muta filino, estas tombejo: tie oni enterigis Viktorkan. Sur ŝia tombo la arbaristo plantis abion. ”i estas verda ankaŭ en la vintro, kaj ŝi amis abiojn,” li diris al avinjo, kiam ili parolis pri ŝi.
+Malantaŭ Riesenburk en la romantika valo apud la preĝejo de Bouŝín, kiun iam la kavaliro de Turín kon-struigis pro resaniĝo de sia muta filino, estas tombejo: tie oni enterigis Viktorkan. Sur ŝia tombo la arbaristo plantis abion. ”i estas verda ankaŭ en la vintro, kaj ŝi amis abiojn,” li diris al avinjo, kiam ili parolis pri ŝi.
 
 Oni ne forgesis pri Viktorka, kvankam ne sonis plu ŝia lulkanto apud la kluzo, kvankam la groto estis malplena kaj la abioj faligitaj; la malfeliĉa nomo de Viktorka longe sonis en la ĉirkaŭaĵo en malĝoja kanto, kiun pri ŝi verkis Bára el Òernov.
 
@@ -4365,9 +4353,9 @@ La princino eniris senbrue en la salonon. ”Iru, iru,”
 
 admonis Míla, ”la princino ne volas, ke ni danku al ŝi,”
 
-kaj kiam ili estis ekstere, li levis plenan monsaketon supren dirante: ”Tion donis al mi la moŝta fraŭlino, por ke mi dividu tion kun vi. Prenu, kamarado, kaj dividu mem!” li aldonis, prezentante la monon al Tomeô, kiu ankaŭ miregante, kiel ĉiuj ceteraj, rigardis al Míla. Nur post la kastelo ili ĝojekvokis plengorĝe, kaj Jakub sincere ĉirkaŭprenis sian knabinon kaj rakontis al ĉiuj, ke li por sia liberlaso dankas al la princino.
+kaj kiam ili estis ekstere, li levis plenan monsaketon supren dirante: ”Tion donis al mi la moŝta fraŭlino, por ke mi dividu tion kun vi. Prenu, kamarado, kaj dividu mem!” li aldonis, prezentante la monon al Tomeŝ, kiu ankaŭ miregante, kiel ĉiuj ceteraj, rigardis al Míla. Nur post la kastelo ili ĝojekvokis plengorĝe, kaj Jakub sincere ĉirkaŭprenis sian knabinon kaj rakontis al ĉiuj, ke li por sia liberlaso dankas al la princino.
 
-”Kaj al avinjo,” aldonis Kristla; ”sen ŝi estus nenio.” La rikoltistaro iris danci. Inter ili aperis ankaŭ la oficistoj kun siaj familioj, la familianoj de Proôek, de la arbaristo kaj de la muelisto; sed avinjo estis la plej unua, la ĝojo pro la revidiĝo de la du al ŝi karaj homoj ŝin pelis tien.
+”Kaj al avinjo,” aldonis Kristla; ”sen ŝi estus nenio.” La rikoltistaro iris danci. Inter ili aperis ankaŭ la oficistoj kun siaj familioj, la familianoj de Proŝek, de la arbaristo kaj de la muelisto; sed avinjo estis la plej unua, la ĝojo pro la revidiĝo de la du al ŝi karaj homoj ŝin pelis tien.
 
 Kristla kaj Míla ŝin preskaŭ ĉirkaŭprenis.
 
@@ -4382,7 +4370,7 @@ Muziko, ĝojvokado, kantoj kaj rido sonis ĉirkaŭ la ornamita arbo. La sinjoroj
 
 kontentaj. Abunda kvanto da biero, dolĉa likvoro kaj danco flamigis ĉiujn kapojn, kaj kiam la princino venis kun la grafidino por rigardi kaj la junularo prezentis an-taŭ ŝi nacian dancon, ĉesis la kutima sinĝenado, ĉapoj, ĉapeloj flugis en la aeron, ĉiu vokis: ”Longe vivu nia princino!” oni trinkis kaj retrinkis je ŝia sano senĉese.
 
-La princino kaj la grafidino ĝojis kaj interŝanĝis jen kun unu, jen kun alia kelkajn vortojn; la grafidino deziris ankaŭ al Kristla, kiam tiu kisis ŝian manon, feliĉon en la edzeco, alparolis la mueliston kaj arbariston kaj familiare sin turnis al avinjo, pro kio la edzino de la administranto kaj la fraŭlino flaviĝis de kolero: ili ne povis toleri avinjon, kiu neniigis ĉiujn iliajn intrigojn. Sed kiam ĉe la tablo la maljunaj, havante jam la kapojn pezaj, insultis, precipe la skribistojn kaj la administranton, kaj kiam unu el ili kaptis la kruĉon, prezentonte ĝin al la princino por trinki, kaj insultis, estante malhelpata de Tomeô, tiam la princino jam estis for.
+La princino kaj la grafidino ĝojis kaj interŝanĝis jen kun unu, jen kun alia kelkajn vortojn; la grafidino deziris ankaŭ al Kristla, kiam tiu kisis ŝian manon, feliĉon en la edzeco, alparolis la mueliston kaj arbariston kaj familiare sin turnis al avinjo, pro kio la edzino de la administranto kaj la fraŭlino flaviĝis de kolero: ili ne povis toleri avinjon, kiu neniigis ĉiujn iliajn intrigojn. Sed kiam ĉe la tablo la maljunaj, havante jam la kapojn pezaj, insultis, precipe la skribistojn kaj la administranton, kaj kiam unu el ili kaptis la kruĉon, prezentonte ĝin al la princino por trinki, kaj insultis, estante malhelpata de Tomeŝ, tiam la princino jam estis for.
 
 Kelkajn tagojn post la rikoltofesto ŝi forveturis kun la grafidino en Italujon; la grafidino transdonis antaŭ la forveturo al avinjo belajn grenatojn por Kristla kiel donacon okaze de ŝia edziniĝo.
 
@@ -4398,7 +4386,7 @@ al si imagis avinjo. Tial ŝi iun tagon invitis Barunkan en sian ĉambron, ŝlos
 Vi ankaŭ skribas al mi, ke vi volas edziniĝi kaj deziras mian konsenton. Kara filino, kion alian mi povas diri,
 
 
-kiam vi elektis jam laŭ via koro, ol ke Dio donu al vi feliĉon kaj benu vin ambaŭ, ke vi por honoro kaj laŭdo de Dio vivu kaj al la mondo utilu. Kial mi malhelpu vin, se Jiĝi estas bona homo kaj vi amas lin; ne mi vivos kun li, sed vi. Mi ja opiniis, ke almenaŭ vi elektu ĉe˛on, la egalaj taŭgas plej bone unu por la alia, sed li ne estis al vi destinita, mi vin ne riproĉas. Ni ĉiuj estas infanoj de unu patro, unu patrino nutras nin, kaj pro tio ni devas nin ami reciproke, eĉ se ni ne estas samlandanoj. Salutu Jiĝin, kaj se vin Dio konservos sanaj, kiam vi estos al vi aranĝintaj la mastrumaĵon, kaj kiam nenio vin malhelpos, vizitu nin. Ankaŭ la infanoj jam ĝojas je la onklino.
+kiam vi elektis jam laŭ via koro, ol ke Dio donu al vi feliĉon kaj benu vin ambaŭ, ke vi por honoro kaj laŭdo de Dio vivu kaj al la mondo utilu. Kial mi malhelpu vin, se Jiĝi estas bona homo kaj vi amas lin; ne mi vivos kun li, sed vi. Mi ja opiniis, ke almenaŭ vi elektu ĉeĥon, la egalaj taŭgas plej bone unu por la alia, sed li ne estis al vi destinita, mi vin ne riproĉas. Ni ĉiuj estas infanoj de unu patro, unu patrino nutras nin, kaj pro tio ni devas nin ami reciproke, eĉ se ni ne estas samlandanoj. Salutu Jiĝin, kaj se vin Dio konservos sanaj, kiam vi estos al vi aranĝintaj la mastrumaĵon, kaj kiam nenio vin malhelpos, vizitu nin. Ankaŭ la infanoj jam ĝojas je la onklino.
 
 Dio donu al vi ĉiuj sanon kaj benon! Adiaŭ!”
 
@@ -4451,15 +4439,15 @@ Ili sciis ĉion detale, kiuj kaj kiom da manĝaĵoj estos prezentataj ĉe la fes
 Jen estis refoje bela peco en ilia historio, kiu liveris temon de paroloj minimume por duonjaro — ĉu estus eble tion preterlasi?
 
 
-Kiam la familio de Proôek kaj de la arbaristo, kiuj estis haltintaj en la Staré bêlidlo, venis al la gastejo, ili devis sin prempuŝi sur la korto tra la homamaso. En la gastejo jam estis kunvenintaj la gastoj de la fianĉino; sinjoro patro estis parade vestita, liaj botoj brilis kiel spegulo, kaj en la mano li tenis arĝentan flartabakujon. Li estis atestanto de la fianĉino. Sinjorino patrino estis vestita en silko, sur ŝia gorĝo vidiĝis blankaj perloj, sur la kapo brilis ora kufo. Ankaŭ avinjo havis sian edziĝan vestaĵon, sur la kapo la festan kufon. La florknabinoj, la fraŭloj, la svatisto ne estis en la gastejo, ili estis foririntaj al Òernov por alkonduki la fianĉon, kaj la fianĉino ankaŭ ne estis en la ĉambro, ŝi estis kaŝita en la kamero.
+Kiam la familio de Proŝek kaj de la arbaristo, kiuj estis haltintaj en la Staré bêlidlo, venis al la gastejo, ili devis sin prempuŝi sur la korto tra la homamaso. En la gastejo jam estis kunvenintaj la gastoj de la fianĉino; sinjoro patro estis parade vestita, liaj botoj brilis kiel spegulo, kaj en la mano li tenis arĝentan flartabakujon. Li estis atestanto de la fianĉino. Sinjorino patrino estis vestita en silko, sur ŝia gorĝo vidiĝis blankaj perloj, sur la kapo brilis ora kufo. Ankaŭ avinjo havis sian edziĝan vestaĵon, sur la kapo la festan kufon. La florknabinoj, la fraŭloj, la svatisto ne estis en la gastejo, ili estis foririntaj al Òernov por alkonduki la fianĉon, kaj la fianĉino ankaŭ ne estis en la ĉambro, ŝi estis kaŝita en la kamero.
 
 Subite aŭdiĝis sur la korto kriado: ”Ili jam venas, ili jam venas!” kaj de la muelejo sonis tonoj de klarneto, flutoj kaj violonoj. Oni alkondukis la fianĉon. Susurado trakuris la vicojn de la rigardantoj. ”Rigardu, rigardu!”
 
-puŝis unu la alian. ”Terezo de Míla estas la pli juna florknabino, Tichánková la malpli juna. Nu ja, se Tomôová estus ankoraŭ fraŭlino, neniu alia estus la malpli juna florknabino.”
+puŝis unu la alian. ”Terezo de Míla estas la pli juna florknabino, Tichánková la malpli juna. Nu ja, se Tomŝová estus ankoraŭ fraŭlino, neniu alia estus la malpli juna florknabino.”
 
-”Tomeô estas atestanto de la fianĉo!”
+”Tomeŝ estas atestanto de la fianĉo!”
 
-”Kaj kie estas Tomôová, oni ŝin ne vidas.”
+”Kaj kie estas Tomŝová, oni ŝin ne vidas.”
 
 
 ”ŝi helpas la fianĉinon ĉe la vestado. En la preĝejon ŝi ne veturos, ŝi estas en la plej alta grado …” interparolis la virinoj.
@@ -4492,7 +4480,7 @@ Tiaj kaj similaj voĉoj aŭdiĝis sur la korto, kiam la fianĉo estis alvenanta 
 ĉiuj ploris. Kiam la gefianĉoj ricevis la benon, la fianĉamiko prenis la fianĉinon je unu brako, la pli junan flor-knabinon je la alia, la fianĉo prenis la malpli junan flork-nabinon, la atestantoj aliĝis al la svatistino, la florknabinoj al siaj kunuloj, kaj tiel parvice, escepte la svatiston, kiu paŝis frunte de ĉiuj sola, ili eliris el la domo al la veturiloj kaj kaleŝoj ilin atendantaj. La florknabinoj svingis la tukojn kaj kantis, la junuloj ilin kante akompanis, nur la fianĉino ploris mallaŭte, de tempo al tempo reri-gardante malantaŭen, kie en la dua veturilo veturis la fianĉo kun la atestantoj kaj la svatistino. La rigardanta-ro disiris, kaj la ĉambro restis por mallonga tempo malplena, nur la maljuna patrino sidis apud la fenestro kaj rigardis la forveturantojn preĝante por la infano, kiu jam tiom da jaroj ŝin anstataŭis kaj toleris kun sankta pacienco ŝiajn kapricojn, aljuĝante ilin nur al ŝia nevenke-bla, longe daŭranta malsano. Sed baldaŭ oni komencis kunpuŝi kaj kovri la tablojn, kien ajn oni rigardis, tie staris kuiristino aŭ almenaŭ kuirhelpantino. Sed la ĉefa
 
 
-persono, al kiu estis ĉio konfidita, estis la juna Tomôová.
+persono, al kiu estis ĉio konfidita, estis la juna Tomŝová.
 
 ŝi volonte surprenis la zorgon anstataŭi la mastrinon, same kiel la muelistino ĉe la plektado de florkronoj.
 
@@ -4500,7 +4488,7 @@ Kiam la edziĝfestanoj revenis el la preĝejo, salutis ilin la mastro denove sur
 
 ”kiel dio en la paradizo”. Avinjo estis ankaŭ gaja kaj ofte per sprita vorto rebatis la svatiston, kiu ĉien alŝovis la orelojn, ĉien sin enmiksis kaj ĉien puŝis sian grandan maldelikatan staturon. Hejme avinjo ne estus permesin-ta, ke oni teren ĵetu unu pizeron, sed kiam la gastoj komencis ĵeti unu sur la alian tritikon kaj pizon, ŝi mem prenis plenmanon kaj ĵetis ĝntraŭ la gefianĉoj dirante: ”Same ilin Dio surŝutu per sia beno.” — Cetere tiuj pizo kaj tritiko ne estis dispremitaj per la piedoj: avinjo bone vidis, kiel malsovaĝaj kolomboj sub la tablo bek-prenante formanĝas ilin.
 
-La festeno estis finita; multaj kapoj balanciĝis de unu flanko al la alia, ĉiu havis antaŭ si ordamasigitan grandan gastodonacon, kaj kiu ne estis farinta ĝin por si, al tiu ĝin aranĝis Tomôová; estus hontinde reveni hejmen
+La festeno estis finita; multaj kapoj balanciĝis de unu flanko al la alia, ĉiu havis antaŭ si ordamasigitan grandan gastodonacon, kaj kiu ne estis farinta ĝin por si, al tiu ĝin aranĝis Tomŝová; estus hontinde reveni hejmen
 
 
 sen gastodonaco. Estis ja abunde da ĉio, kiu preteriris la gastejon, tiu ricevis manĝaĵon kaj trinkaĵon, ĉiuj infanoj, kiuj ĉe la pordo kaj ĉe la fenestroj enrigardis, forportis al si hejmen plenajn antaŭtukojn da bakaĵo. Post la manĝo estis donataj al la fianĉino donacoj ”por la lulilo”, kaj la fianĉino timis, kiam sur ŝiajn genuojn falis eĉ kructa-leroj. Kaj al la fraŭloj, kiam ili alportis akvon en pladoj kaj prezentis blankajn viŝtukojn al la junulinoj, por ke ili lavu siajn manojn, ĉiu el la florknabinoj ĵetis en la akvon moneron. Kompreneble, neniu volis esti hontigita, tial brilis en la akvo nur arĝento; tiun la junuloj kun la florknabinoj la sekvantan tagon elspezis dancante kaj trinkante.
@@ -4512,18 +4500,18 @@ Kiam ĉiuj jam sufiĉe dancis, kaj la fianĉino preskaŭ ne povis spiri, ĉar ku
 
 pri ŝi, la fianĉo kaj la fianĉamiko kontraŭstaris, ke ili sen-igu la fianĉinon de la bela florkrono; sed vane, la virinoj venkis kaj kondukis ŝin en la ĉambron. La junulinoj post la pordo kantis per malgaja voĉo, ke ŝi ne permesu de si forpreni la verdan kronon; se ŝi unu foje ĝin perdos, ke ŝi neniam ĝin retrovos.
 
-Sed ĉio estis vana. La fianĉino jam sidis sur la benko; Tomôová jam disligis ŝian harplektaĵon, jam la florkrono kaj la verda krono kuŝis sur la tablo, kaj avinjo preparis la borderitan kufon. La fianĉino ploris, sed vane. La virinoj kantis, ĝojvokis, nur avinjo restis serioza, kaj de tempo al tempo transflugis ŝian mildan vizaĝon feliĉa rideto, ŝiaj okuloj malsekiĝis, ŝi rememoris pri la filino Johanka, kiu eble ankaŭ festis sian geedziĝon.
+Sed ĉio estis vana. La fianĉino jam sidis sur la benko; Tomŝová jam disligis ŝian harplektaĵon, jam la florkrono kaj la verda krono kuŝis sur la tablo, kaj avinjo preparis la borderitan kufon. La fianĉino ploris, sed vane. La virinoj kantis, ĝojvokis, nur avinjo restis serioza, kaj de tempo al tempo transflugis ŝian mildan vizaĝon feliĉa rideto, ŝiaj okuloj malsekiĝis, ŝi rememoris pri la filino Johanka, kiu eble ankaŭ festis sian geedziĝon.
 
-La fianĉino havis kufon sur la kapo, ĝi konvenis al ŝi bonege, la muelistino asertis, ke ŝi aspektas en ĝi kiel ”la pomo de Míôe”.
+La fianĉino havis kufon sur la kapo, ĝi konvenis al ŝi bonege, la muelistino asertis, ke ŝi aspektas en ĝi kiel ”la pomo de Míŝe”.
 
 ”Kaj nun ni iros al la fianĉo; kiu el vi incitos lin?” demandis avinjo.
 
 ”La plej maljuna,” decidis sinjorino patrino.
 
-”Atendu, mi kondukos al li unu,” tuj aŭdiĝis Tomôová, ŝi elkuris kaj alkondukis al ili maljunan ŝpinistinon, kiu lavis en la kuirejo. Ili metis blankan tukon sur ŝian kapon, la svatistino prenis ŝin je la brako kaj kondukis al la fianĉo, ”por ke li aĉetu ŝin”. La fianĉo tiel longe ŝin
+”Atendu, mi kondukos al li unu,” tuj aŭdiĝis Tomŝová, ŝi elkuris kaj alkondukis al ili maljunan ŝpinistinon, kiu lavis en la kuirejo. Ili metis blankan tukon sur ŝian kapon, la svatistino prenis ŝin je la brako kaj kondukis al la fianĉo, ”por ke li aĉetu ŝin”. La fianĉo tiel longe ŝin
 
 
-ekzamenis ĉirkaŭirante, ĝis li sukcesis levi la tukon; li vidis maljunan sulkoplenan vizaĝon, tute cindrokovri-tan. Oni ridis pri tio, la fianĉo ne volis koni tian fianĉinon; la svatistino kun ŝi malaperis tra la pordo. ŝi alkondukis al li alian. Tiu jam ŝajnis al la fianĉo kaj al la svatisto pli belaspekta, ili jam volis ŝin aĉeti, sed subite la svatisto diris decide: ”E˛, kiu aĉetos leporon en sako?”
+ekzamenis ĉirkaŭirante, ĝis li sukcesis levi la tukon; li vidis maljunan sulkoplenan vizaĝon, tute cindrokovri-tan. Oni ridis pri tio, la fianĉo ne volis koni tian fianĉinon; la svatistino kun ŝi malaperis tra la pordo. ŝi alkondukis al li alian. Tiu jam ŝajnis al la fianĉo kaj al la svatisto pli belaspekta, ili jam volis ŝin aĉeti, sed subite la svatisto diris decide: ”Eĥ, kiu aĉetos leporon en sako?”
 
 li levis de ŝi la tukon, kaj al ili montriĝis la dika vizaĝo de la muelistino, kies nigraj okuloj ridis mokŝerce al la svatisto.
 
@@ -4536,7 +4524,7 @@ Elektu el trio, helpos vin dio! La tria estis la gracia, alta staturo de la fian
 
 monon, de la fianĉo por ŝi pagitan, la virinoj elspezis festenante la sekvantan tagon antaŭtagmeze, kiam ili kunvenis ”por ordigi la liton”, ĉe kio kompreneble estis denove multe da kantado kaj ŝercado. La svatisto diris, ke ”laŭorda edziĝfesto devas daŭri ok tagojn”, kaj efektive ĉiu brua edziĝfesto pli frue ne finiĝis. La plektado de kronoj antaŭ la edziĝa festo, la edziĝa festo mem, la lit-ordigado, amika tagmanĝo ĉe la fianĉino, la alia ĉe la fianĉo, la trinkperdado de la florkrono: unu kutimo sekvis la alian, kaj tiel forpasis baldaŭ la tuta semajno, antaŭ ol la junaj geedzoj povis libere spiri kaj diri: ”Nun ni estas solaj.”
 
-Kelkajn semajnojn post la edziniĝo de Kristla, sinjorino Proôková ricevis leteron el Italujo de la ĉambristino, kiu skribis al ŝi, ke grafidino Hortensio festos sian edziniĝon kun la juna pentristo, ŝia estinta instruisto, ke ŝi estas feliĉega, ke ŝi denove floras kiel rozo, kaj ke la princino estas per tio tre ĝojigita.
+Kelkajn semajnojn post la edziniĝo de Kristla, sinjorino Proŝková ricevis leteron el Italujo de la ĉambristino, kiu skribis al ŝi, ke grafidino Hortensio festos sian edziniĝon kun la juna pentristo, ŝia estinta instruisto, ke ŝi estas feliĉega, ke ŝi denove floras kiel rozo, kaj ke la princino estas per tio tre ĝojigita.
 
 Avinjo aŭdante tiun ĝojigan sciigon, balancis kontente la kapon kaj diris: ”Estu Dio laŭdata, ĉio bone ordiĝis!”
 
@@ -4571,7 +4559,7 @@ Iun tagon sinjorino Terezka dissendis ĉiuflanken leterojn, por ke la infanoj ku
 Adélka preĝis kun ŝi; ŝi devis al ŝi rakonti ĉiumatene, ĉiuvespere, kiel estas en la fruktarbejo, en la ĝardeno, kion faras la kortbirdaro, kion la makulkolora bovino, ŝi devis al avinjo kalkuli, post kiom da tagoj ankoraŭ estus venonta sinjoro Beyer. ”Eble kun li venos Jan” ŝi diris ĉe tio. La memoro ŝin forlasis. Ofte ŝi vokis Barunkan anstataŭ Adélka, kaj kiam Adélka al ŝi rememorigis, ke Barunka ne estas hejme, ŝi rekosciiĝis, ekĝeminte: ”Vere, ŝi ne ĉeestas, tiun mi ne vidos plu. ĉu ŝi estas feliĉa?” Kaj avinjo ankoraŭ ĝisvivis ilian alvenon.
 
 
-Alveturis sinjoro Proôek kaj kun li la studento Vilém kaj la filino Johanka; alvenis la filo Kaôpar, kaj el la montaro Krkonoôe la maljuna sinjoro Beyer kondukis la fort-staturan junulon Jan. Ankaŭ Orlík venis el la arbarista lernejo, kien lin sendis la princino, konante lian eminen-tan talenton por la arbarista profesio. Avinjo kalkulis ankaŭ lin al siaj genepoj, konante la kreskantan amon inter li kaj Adélka kaj lian noblan karakteron.
+Alveturis sinjoro Proŝek kaj kun li la studento Vilém kaj la filino Johanka; alvenis la filo Kaŝpar, kaj el la montaro Krkonoŝe la maljuna sinjoro Beyer kondukis la fort-staturan junulon Jan. Ankaŭ Orlík venis el la arbarista lernejo, kien lin sendis la princino, konante lian eminen-tan talenton por la arbarista profesio. Avinjo kalkulis ankaŭ lin al siaj genepoj, konante la kreskantan amon inter li kaj Adélka kaj lian noblan karakteron.
 
 ĉiuj kunvenis ĉirkaŭ la lito de avinjo, sed plej unua el ĉiuj estis Barunka, kiu alvenis kune kun la najtingalo; li eksidis en sia nesto ĉe la fenestro de avinjo. Barunka ek-loĝis en la ĉambro de avinjo, kie staris iam ŝia lito, kie ili kune aŭskultis la dolĉajn kantojn de la proksima kantisto, kie avinjo matene kaj vespere ŝin benis. Ili denove estis kune, la samaj tonoj sonis al ili, estis la samaj steloj, kiujn ili kune rigardis, la samaj manoj kuŝis sur la kapo de Barunka, estis la sama kapo — sed aliaj pensoj naskiĝis en ĝi kaj pro aliaj sentoj elfontis la larmoj, kiujn avinjo vidis nun flui sur la vangoj de sia amata nepino, ol iam, kiam ŝi milde ridetante forviŝis la larmojn de la rozkolora vizaĝo, kiam la knabino dormis ankoraŭ en malgranda lito. Tiuj larmoj nur roskovris, sed ne malklarigis la okulojn.
 
@@ -4580,12 +4568,12 @@ Avinjo sentis bone, ke ŝia vivo estingiĝas; tial ŝi kiel bona, prudenta mastr
 
 ŝi repaciĝis kun Dio kaj la homoj, poste ŝi dividis la malgrandan havaĵon. ĉiu ricevis memoraĵon. Por ĉiu, kiu ŝin vizitis, ŝi havis afablan vorton, ĉiun de ŝi foriranton akompanis ŝiaj okuloj, kaj kiam eĉ la princino kun la filo de Hortensio ŝin vizitinte estis forirantaj, ŝi longe ilin rigardsekvis; ŝi sciis, ke ŝi kun ili ne renkontiĝos plu sur la tero. Eĉ tiujn mutajn vizaĝojn, la katojn kaj la hundojn ŝi alvokis, ilin karesis kaj lasis, ke Sultán leku ŝian manon. ”Rigardu ilin,” ŝi diris al Adélka kaj al la servistinoj:
 
-”ĉiu besto, se la homo ĝin amas, estas dankema.” Kaj Vorôan ŝi venigis al si kaj ordonis al ŝi: ”Kiam mi estos mortinta, — mi scias, ke tio baldaŭ okazos, mi sonĝis hodiaŭ nokte, ke Jiĝi alvenis por mi — do kiam mi estos mortinta, ne forgesu diri tion al la abeloj, por ke ili ne mortu al vi. La ceteraj eble forgesus.” Avinjo sciis, ke Vorôa tion faros, ĉar ŝi kredis, kion ne kredis la aliaj, kaj tial ili facile povus forgesi fari tion ĝustatempe, eĉ se ili volus plenumi la deziron de avinjo.
+”ĉiu besto, se la homo ĝin amas, estas dankema.” Kaj Vorŝan ŝi venigis al si kaj ordonis al ŝi: ”Kiam mi estos mortinta, — mi scias, ke tio baldaŭ okazos, mi sonĝis hodiaŭ nokte, ke Jiĝi alvenis por mi — do kiam mi estos mortinta, ne forgesu diri tion al la abeloj, por ke ili ne mortu al vi. La ceteraj eble forgesus.” Avinjo sciis, ke Vorŝa tion faros, ĉar ŝi kredis, kion ne kredis la aliaj, kaj tial ili facile povus forgesi fari tion ĝustatempe, eĉ se ili volus plenumi la deziron de avinjo.
 
 Estis la antaŭvespero de la tago sekvanta la alvenon de la infanoj, kiam avinjo estis en kvieta agonio. Barunka antaŭrecitis al ŝi la preĝon de la mortantoj; avinjo preĝis kun ŝi, ĝis subite la buŝo ĉesis moviĝi, la okuloj restis fiksitaj al la krucifikso pendanta super la lito, la spirado haltis. — La flamo de ŝia vivo estingiĝis, kiel estingiĝas la malrapide finbruletanta lampo, en kiu la tuta brulma-terialo estas konsumita.
 
 
-Barunka premfermis ŝiajn okulojn, la juna edzino de Míla malfermis la fenestron, ”por ke la animo povu libere forflugi”. Vorôa ne restis longe inter la plorantoj, sed ŝi rapidis al la abelujo, kiun sinjoro patro estis stariginta al avinjo antaŭ kelkaj jaroj, kaj frapante ĝin, vokis trifoje: ”Abeloj, abeloj, via avinjo mortis!” Nur poste ŝi eksidis sur la benko sub la siringo kaj ĝemekploris. La arbaristo iris al Òernov por mendi la funebran sonoriga-don; li mem sin proponis por tiu servo. Li sentis korpre-mon en la domo, li devis eliri, por ke li povu satplori.
+Barunka premfermis ŝiajn okulojn, la juna edzino de Míla malfermis la fenestron, ”por ke la animo povu libere forflugi”. Vorŝa ne restis longe inter la plorantoj, sed ŝi rapidis al la abelujo, kiun sinjoro patro estis stariginta al avinjo antaŭ kelkaj jaroj, kaj frapante ĝin, vokis trifoje: ”Abeloj, abeloj, via avinjo mortis!” Nur poste ŝi eksidis sur la benko sub la siringo kaj ĝemekploris. La arbaristo iris al Òernov por mendi la funebran sonoriga-don; li mem sin proponis por tiu servo. Li sentis korpre-mon en la domo, li devis eliri, por ke li povu satplori.
 
 ”Dolore mi sentis la morton de Viktorka, kiel mi forgesos pri avinjo,” li diris al si vojire. Kiam eksonis la funebra sonorilo, diskonigante al ĉiuj homoj, ”ke avinjo ne vivas plu”, ekploris la tuta valo. —
 
@@ -4598,7 +4586,7 @@ Kiel longe la procesio estis videbla, tiel longe ŝiaj malgajaj okuloj ĝin akom
 
 **Postvorto **
 
-**Avinjo **de Boòena Nêmcová estas ne nur ĉeą nacia klasikaĵo, sed nacia adoraĵo. Tial ĝi estis inter la unuaj ĉeąj verkoj tradukitaj en Esperanton kaj inter la unuaj, kiujn mi mem skanis kaj elektronikigis.
+**Avinjo **de Boòena Nêmcová estas ne nur ĉeĥ nacia klasikaĵo, sed nacia adoraĵo. Tial ĝi estis inter la unuaj ĉeĥj verkoj tradukitaj en Esperanton kaj inter la unuaj, kiujn mi mem skanis kaj elektronikigis.
 
 La traduko aperadis regule en la Bohema *Revuo Espe-rantista* kiel elŝirebla aldonaĵo inter la jaroj 1909–1914
 

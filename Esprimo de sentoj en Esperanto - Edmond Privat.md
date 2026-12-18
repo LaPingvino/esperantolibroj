@@ -843,7 +843,7 @@ Sentoj kaj Fundamento
 
 Esperanto kaj gepatra lingvo. Ludo de la sentoj sur
 
-baza klavaro. Komparo de fundamentoj. ˘aosa
+baza klavaro. Komparo de fundamentoj. Ĥaosa
 
 bazo. Orda bazo. Klara rekonebleco de la devojiĝoj.
 
@@ -855,7 +855,7 @@ inter uzo de fremda nacilingvo kaj uzo de Esperanto.
 
 Se la leganto kuraĝis alveni ĝis lasta ĉapitro de tiu ĉi resu-ma studo, estas necerte, ĉu li konsentos kun nia konsilo al studantoj, daŭrigi sur tiu kampo kaj aperigi la rezultaton de siaj serĉlaboroj.
 
-Nu, ekkrios pli ol unu, tiam Esperanto aperos tiom malfa-cila, kiom iu ajn lingvo. Vi prezentos al la publiko veranąo-son kaj perdos ĉiun profiton de la simpla, genia Fundamento.
+Nu, ekkrios pli ol unu, tiam Esperanto aperos tiom malfa-cila, kiom iu ajn lingvo. Vi prezentos al la publiko veranĥo-son kaj perdos ĉiun profiton de la simpla, genia Fundamento.
 
 Kia eraro! Komparu momente Esperanton kaj vian nacian
 
@@ -866,9 +866,7 @@ havus nur signalkodon aŭ algebran sistemon, sed ne homan lingvon.
 
 Sed observu tuj la diferencon. La fundamento de via nacia lingvo estas malsimpla, malregula, ofte eĉ nelogika. La klavaro, sur kiu vi devas ludi kun fantazio de la sentoj, estas ja fiksa kiel en Esperanto, sed difektita kaj senorda kun multegaj signoj por montri simplajn ideojn, kiel -is aŭ -o, kaj nur unu signo por montri grave malsamajn ideojn, kiel ke, kiujn, ol k.t.p.
 
-Sur tiu necerta bazo viaj sentoj ludas, kaj iliaj tuŝoj, devo-jigoj, trograndigoj k.t.p. aldonas novan elementon de malordo al jam ekzistanta malordo. La rezultato estas efektiveą-
-
-oso, almenaŭ en la okuloj de la fremdulo, kiu ne povis pasi-gi tutan sian junaĝon, kiel vi mem, por funde koni la fundamentan klavaron.
+Sur tiu necerta bazo viaj sentoj ludas, kaj iliaj tuŝoj, devo-jigoj, trograndigoj k.t.p. aldonas novan elementon de malordo al jam ekzistanta malordo. La rezultato estas efektiveĥoso, almenaŭ en la okuloj de la fremdulo, kiu ne povis pasi-gi tutan sian junaĝon, kiel vi mem, por funde koni la fundamentan klavaron.
 
 En Esperanto estas malsame, ĉar la fundamento estas kla-ra, simpla kaj orda. Vi ne nur sufiĉe facile ekkonas kaj mast-ras la bazan klavaron de la fortepiano, sed vi ĉiam nete reko-nas ĝin en ludado kun ĝiaj fiksaj unuformaj signoj -o, -a, -e,
 

@@ -14,9 +14,7 @@ E S E N CO K A J E STO N T E CO
 
 L. L. Zamenhof
 
-ESENCO KAJ ESTONTECO DE LA LINGVO INTERNA-
-
-CIA
+ESENCO KAJ ESTONTECO DE LA LINGVO INTERNACIA
 
 laŭ Fundamenta Krestomatio
 
@@ -155,7 +153,7 @@ III
 
 Nun ni transiros al la dua demando: ”ĉu lingvo internacia estas ebla?” Ankaŭ pri tio ĉi nenia senantaŭjuĝa homo eĉ unu minuton povas dubi, ĉar ne sole ne ekzistas eĉ la plej malgrandaj faktoj, kiuj parolus kontraŭ tia ebleco, sed ne ekzistas eĉ la plej malgrandaj kaŭzoj, kiuj devigus eĉ unu minuton dubi pri tia ebleco. Ekzistas en efektiveco homoj, kiuj kun scienca aplombo kredigas, kvazaŭ lingvo estas objekto
 
-natura, organa, kiu dependas de apartaj fiziologiaj ecoj de la organoj de parolo de ĉiu popolo, de la klimato, heredeco, kru-ciĝado de rasoj, historiaj kondiĉoj k.t.p. Kaj al la amaso tiaj instruitaj paroloj tre imponas, precipe se ili en sufiĉa mezuro estas traplektitaj per diversaj citatoj kaj per misteraj por la amaso terminoj te˛nikaj. Sed homo klera, kiu kuraĝas havi
+natura, organa, kiu dependas de apartaj fiziologiaj ecoj de la organoj de parolo de ĉiu popolo, de la klimato, heredeco, kru-ciĝado de rasoj, historiaj kondiĉoj k.t.p. Kaj al la amaso tiaj instruitaj paroloj tre imponas, precipe se ili en sufiĉa mezuro estas traplektitaj per diversaj citatoj kaj per misteraj por la amaso terminoj teĥnikaj. Sed homo klera, kiu kuraĝas havi
 
 propran juĝon, scias ja tre bone, ke ĉio tio ĉi estas nur senenhava pseŭdo-scienca babilado, kiu havas nenian sencon kaj
 
@@ -305,7 +303,7 @@ memori, kia vorto ŝanĝiĝas laŭ la regulaj deklinacioj aŭ konjugacioj kaj ki
 
 tempo kaj konstantan senĉesan ekzerciĝadon. Dume lingvo
 
-arta anstataŭ tiu ĉi tutaąoso, kiu postulas tutajn jarojn da pacienca laborado, donas al vi sole nur 6 vortetojn ”i, as, is, os, us, u”, kiujn vi povas perfekte ekposedi en la daŭro de kelke da minutoj kaj kiujn vi jam neniam forgesos kaj neniam konfuzos. Vi kun mirego demandas: ”Kiel tio ĉi estas ebla?” Jen, tre simple: Esperanto diras al vi, ke deklinacioj tute estas bezonaj neniaj, ĉar ili plene anstataŭiĝas per la prepo-zicioj, kiujn ni ja sen tio uzas, kaj en la konjugacioj ne sole sufiĉas unu tabelo por ĉiuj verboj, sed eĉ por tiu ĉi tabelo tute sufiĉas, se ĝi enhavas en si (krom participoj, prezentantaj apartan formon) sole nur 6 finiĝojn, nome: por la tempoj estanta, estinta kaj estonta kaj por la modoj sendifina, kondiĉa kaj ordona. Vi certe en la unua minuto ekpensos, ke dank’ al tiu ĉi malgrandega tabelo da konjugacioj la lingvo perdas sian flekseblecon? Tute neniel: konatiĝu kun la lingvo arta, kaj vi ekvidos, ke ĝia konjugacio esprimas ĉiujn nuancojn de la penso senkompare pli bone kaj pli precize, ol la plej komplikitaj kaj konfuzitaj tabeloj de la lingvoj naturaj, ĉar la arta lingvo forĵetis ne tion, kion la lingvo bezonas, sed nur tion, kio prezentas en ĝi absolute superfluan kaj tute al nenio servantan balaston. Efektive, por kio ni bezonas apartan serion da finiĝoj por ĉiu persono kaj nombro, kaj al tio ĉi en ĉiu tempo kaj en ĉiu modo apartan novan serion da tiuj ĉi finiĝoj, se ĉiuj tiuj ĉi finiĝoj estas ja tute superfluaj, ĉar la pronomo, kiu staras antaŭ la verbo, jam tute sufiĉe montras ĝian personon kaj
+arta anstataŭ tiu ĉi tutaĥoso, kiu postulas tutajn jarojn da pacienca laborado, donas al vi sole nur 6 vortetojn ”i, as, is, os, us, u”, kiujn vi povas perfekte ekposedi en la daŭro de kelke da minutoj kaj kiujn vi jam neniam forgesos kaj neniam konfuzos. Vi kun mirego demandas: ”Kiel tio ĉi estas ebla?” Jen, tre simple: Esperanto diras al vi, ke deklinacioj tute estas bezonaj neniaj, ĉar ili plene anstataŭiĝas per la prepo-zicioj, kiujn ni ja sen tio uzas, kaj en la konjugacioj ne sole sufiĉas unu tabelo por ĉiuj verboj, sed eĉ por tiu ĉi tabelo tute sufiĉas, se ĝi enhavas en si (krom participoj, prezentantaj apartan formon) sole nur 6 finiĝojn, nome: por la tempoj estanta, estinta kaj estonta kaj por la modoj sendifina, kondiĉa kaj ordona. Vi certe en la unua minuto ekpensos, ke dank’ al tiu ĉi malgrandega tabelo da konjugacioj la lingvo perdas sian flekseblecon? Tute neniel: konatiĝu kun la lingvo arta, kaj vi ekvidos, ke ĝia konjugacio esprimas ĉiujn nuancojn de la penso senkompare pli bone kaj pli precize, ol la plej komplikitaj kaj konfuzitaj tabeloj de la lingvoj naturaj, ĉar la arta lingvo forĵetis ne tion, kion la lingvo bezonas, sed nur tion, kio prezentas en ĝi absolute superfluan kaj tute al nenio servantan balaston. Efektive, por kio ni bezonas apartan serion da finiĝoj por ĉiu persono kaj nombro, kaj al tio ĉi en ĉiu tempo kaj en ĉiu modo apartan novan serion da tiuj ĉi finiĝoj, se ĉiuj tiuj ĉi finiĝoj estas ja tute superfluaj, ĉar la pronomo, kiu staras antaŭ la verbo, jam tute sufiĉe montras ĝian personon kaj
 
 nombron?
 
@@ -383,7 +381,7 @@ kaj se teoria pripenso estos por vi ankoraŭ nesufiĉa, tiam iru simple kaj riga
 
 trovas en ĉiuj tiuj frazoj, kiujn vi aŭdadis kontraŭ lingvo arta.
 
-Vi aŭdis ekzemple frazon ”lingvo ne povas esti kreita en ka-bineto, kiel viva ekzistaĵo ne povas esti kreita en la retorto de ęmiisto”; tiu ĉi frazo sonas tiel bele kaj ”saĝe”, ke por la grandega plimulto da homoj ĝi jam lasas nenian dubon pri tio, ke lingvo arta estas infanaĵo. Kaj tamen se tiuj ĉi homoj havus tiom da propra kritika kapablo, por meti malgrandan, tre
+Vi aŭdis ekzemple frazon ”lingvo ne povas esti kreita en ka-bineto, kiel viva ekzistaĵo ne povas esti kreita en la retorto de ĥmiisto”; tiu ĉi frazo sonas tiel bele kaj ”saĝe”, ke por la grandega plimulto da homoj ĝi jam lasas nenian dubon pri tio, ke lingvo arta estas infanaĵo. Kaj tamen se tiuj ĉi homoj havus tiom da propra kritika kapablo, por meti malgrandan, tre
 
 malgrandan demandon ”Kial?” – tiam tiu ĉi laŭta frazo per
 
@@ -595,9 +593,7 @@ estos faritaj iam iaj ŝanĝoj! Sed tiu ĉi demando por la Esperantistoj havas j
 
 La Esperantistoj tute ne pretendas, ke ilia lingvo prezentas ion tiom perfektan, ke nenio pli alta jam povus ekzisti.
 
-Kontraŭe: kiam efektiviĝos aŭtoritata kongreso, pri kiu oni scios, ke ĝia decido havos forton por la mondo, la Esperantistoj mem proponos al ĝi difini komitaton, kiu okupus sin je la trarigardo de la lingvo kaj farus en ĝi ĉiujn utilajn plibonigojn, se eĉ por tio ĉi oni devus ŝanĝi la lingvon ĝis plena nere-konebleco; sed ĉar ekzistas nenia eblo antaŭvidi, ĉu tiu ĉi laboro entute sukcesos al la komitato, ĉu ĝi ne daŭros senfinan serion da jaroj, ĉu ĝi en konsenteco estos alkondukita al feliĉa fino, kaj ĉu la finita laboro en la praktiko montriĝos tute taŭga, sekve kompreneble estus tre malsaĝe kaj nepardoneble de la flanko de la komitato, se ĝi pro la problema estontaĵo rifuzus la faktan kaj en ĉiuj rilatoj finitan kaj elprovitan nunaĵon; sekve se eĉ la kongreso venus al la konkludo, ke Esperanto ne estas bona, ĝi povus decidi nur la jenon: akcepti dume la lingvon Esperanto en ĝia nuna formo kaj paralele kun tio ĉi difini komitaton, kiu okupus sin je la perfektigo de tiu ĉi lingvo aŭ je la kreo de ia nova lingvo pli ideala; kaj nur tiam, kiam kun la tempo montriĝus, ke la laborado de la komitato estas feliĉe alkondukita al fino kaj post multaj provoj montriĝis tute taŭga, nur tiam oni povus anonci, ke la nuna formo de la ling-
-
-vo internacia estas eksigata kaj anstataŭ ĝi eniras en la vivon la formo nova. ĉiu prudenta homo konsentos, ke la kongreso
+Kontraŭe: kiam efektiviĝos aŭtoritata kongreso, pri kiu oni scios, ke ĝia decido havos forton por la mondo, la Esperantistoj mem proponos al ĝi difini komitaton, kiu okupus sin je la trarigardo de la lingvo kaj farus en ĝi ĉiujn utilajn plibonigojn, se eĉ por tio ĉi oni devus ŝanĝi la lingvon ĝis plena nere-konebleco; sed ĉar ekzistas nenia eblo antaŭvidi, ĉu tiu ĉi laboro entute sukcesos al la komitato, ĉu ĝi ne daŭros senfinan serion da jaroj, ĉu ĝi en konsenteco estos alkondukita al feliĉa fino, kaj ĉu la finita laboro en la praktiko montriĝos tute taŭga, sekve kompreneble estus tre malsaĝe kaj nepardoneble de la flanko de la komitato, se ĝi pro la problema estontaĵo rifuzus la faktan kaj en ĉiuj rilatoj finitan kaj elprovitan nunaĵon; sekve se eĉ la kongreso venus al la konkludo, ke Esperanto ne estas bona, ĝi povus decidi nur la jenon: akcepti dume la lingvon Esperanto en ĝia nuna formo kaj paralele kun tio ĉi difini komitaton, kiu okupus sin je la perfektigo de tiu ĉi lingvo aŭ je la kreo de ia nova lingvo pli ideala; kaj nur tiam, kiam kun la tempo montriĝus, ke la laborado de la komitato estas feliĉe alkondukita al fino kaj post multaj provoj montriĝis tute taŭga, nur tiam oni povus anonci, ke la nuna formo de la lingvo internacia estas eksigata kaj anstataŭ ĝi eniras en la vivon la formo nova. ĉiu prudenta homo konsentos, ke la kongreso
 
 povas agi nur tiel kaj ne alie. Sekve se ni eĉ supozos, ke fina lingvo de la estontaj generacioj estos ne Esperanto, sed ia alia ankoraŭ ellaborota lingvo, en ĉia okazo la vojo al tiu lingvo nepre devas konduki tra Esperanto.
 

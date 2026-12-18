@@ -1274,7 +1274,7 @@ Foriris bovido, revenis bovo.
 
 Formanĝis en merkredo, ne serĉu en vendredo.
 
-Formeti en ar˛ivon.
+Formeti en arĥivon.
 
 Formeti ĝis la grekaj kalendoj.
 
@@ -1691,7 +1691,7 @@ Kapricoj de grandsinjoroj kaj multego da kreditoroj.
 
 Kaptu lin kiel forflugintan venton.
 
-Kapuĉo mona˛on ne faras.
+Kapuĉo monaĥon ne faras.
 
 Kara estas dono en minuto de bezono.
 
@@ -1750,7 +1750,7 @@ Kia oni vin vidas, tia oni vin taksas.
 
 Kia pago, tia ago.
 
-Kia paroęstro, tia paro˛o.
+Kia paroĥstro, tia paroĥo.
 
 
 Kia patrino, tia filino.
@@ -5014,7 +5014,7 @@ Tra vitro de teruro pligrandiĝas la mezuro.
 
 Trafe aŭ maltrafe.
 
-Trafi de Scilo al ˘aribdo.
+Trafi de Scilo al Ĥaribdo.
 
 Trafi du celojn per unu ŝtono.
 

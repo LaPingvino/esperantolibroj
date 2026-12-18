@@ -139,7 +139,7 @@ la restadon de anglo aŭ franco, de kiuj oni timis nedeziratan intereson pri tib
 
 En la Dzjilipla-montpasejo lin atendis deko da armitaj tibetanoj, kiu lin post dudektaga irado kondukis al la fonto de Sangpo, la rivero, al kiu granda parto de la lando ŝuldas sian fekundecon.
 
-George Camphuis ne baldaŭ forgesos tiun vojaĝon. i lndukis tra la plej dezerta parto de Tibeto, senviva, izolita kaj senkolora regiono de malgajiga monotoneco kaj de timiga aspekto, kiun nur kelkloke plivigligis la helkoloraj muroj de grandaj lamao-monaęjoj. La gvidanto de la eskorto, tibeta mona˛o, kiu iom scipovis la francan lingvon, plenzorge evitis la malmultajn urbojn en la valo. La viro estis ne tre parolema kaj ne antaŭ ol
+George Camphuis ne baldaŭ forgesos tiun vojaĝon. i lndukis tra la plej dezerta parto de Tibeto, senviva, izolita kaj senkolora regiono de malgajiga monotoneco kaj de timiga aspekto, kiun nur kelkloke plivigligis la helkoloraj muroj de grandaj lamao-monaĥjoj. La gvidanto de la eskorto, tibeta monaĥo, kiu iom scipovis la francan lingvon, plenzorge evitis la malmultajn urbojn en la valo. La viro estis ne tre parolema kaj ne antaŭ ol
 
 
 ili atingis sian celon li lasis sian nekonfidenceman teniĝon.
@@ -151,7 +151,7 @@ La laboro en ok monatoj pretiĝis kaj ĝia plenumo plene kontentigis Camphuis. L
 Restinte ok monatojn en Tibeto, li pro tio pri la mistera lando nur eksciis, ke la popolo posedas profundan religian senton kaj ke ĝi havas senliman respekton por la pastroj, kiuj samtempe estas ĝiaj ekleziaj kaj civilaj mastroj. Longan tempon Camphuis timis, ke ĉi tiu eta scio pri Tibeto restos la nura, kiun li kunportos al Nederlando, sed, pruviĝis, ke pri tio li eraris.
 
 
-Semajnon antaŭ la pretiĝo de la laboro, la tendaron neatendite vizitis lamao el la Tasji-Lunpo monaęjo, kiu nome de Dalai-lamao, reganto kaj ĉefpastro de Tibeto, lin invitis al Lhasa, la sankta ĉefurbo de la lando. ĉi tiu invito forte surprizis Camphuis. Li sciis, ke la reganto neniam sin montras al okcidentulo kaj eĉ en siaj plej ku-raĝaj revoj li ne imagis iam esti akceptata de li.
+Semajnon antaŭ la pretiĝo de la laboro, la tendaron neatendite vizitis lamao el la Tasji-Lunpo monaĥjo, kiu nome de Dalai-lamao, reganto kaj ĉefpastro de Tibeto, lin invitis al Lhasa, la sankta ĉefurbo de la lando. ĉi tiu invito forte surprizis Camphuis. Li sciis, ke la reganto neniam sin montras al okcidentulo kaj eĉ en siaj plej ku-raĝaj revoj li ne imagis iam esti akceptata de li.
 
 Nun tamen la tempo de foriro alvenis. La antaŭan vesperon estis alveninta en la tendaron armita eskorto, kiu al li malfermos la kaŝitajn kaj bone ŝlositajn pordegojn de la sankta Lhasa. Tie li staros vidalvide al viro, kiun oni konsideris la plej nova reenkarniĝo de Budao kaj kiun piaj tibetaj legendoj prilumas per preskaŭ supertera brilo.
 
@@ -162,7 +162,7 @@ Scivoleme sin demandante, kio en Lhasa lin atendas, la inĝeniero ankoraŭ unu f
 
 VOĈO EN LA NOKTO
 
-Lhasa, la centro de la mistika pensado kaj revado de la tibetanoj kaj la ĉefa fokuso de ilia spirita vivo, ŝuldas sian famon pri sankteco, precipe al Potala, grandega monaęjo, samtempe fortikaĵo kaj palaco de Dalai-lamao, ĉefpastro de la lamaismo. En li ĉiam denove re-naskiĝas Budao, kies doktrinoj, miksitaj kun tiuj de la praantikva naturreligio ”Bon” jam multajn jarcentojn tenis la tibetajn mensojn en la sorĉo de la azia mistikis-mo.
+Lhasa, la centro de la mistika pensado kaj revado de la tibetanoj kaj la ĉefa fokuso de ilia spirita vivo, ŝuldas sian famon pri sankteco, precipe al Potala, grandega monaĥjo, samtempe fortikaĵo kaj palaco de Dalai-lamao, ĉefpastro de la lamaismo. En li ĉiam denove re-naskiĝas Budao, kies doktrinoj, miksitaj kun tiuj de la praantikva naturreligio ”Bon” jam multajn jarcentojn tenis la tibetajn mensojn en la sorĉo de la azia mistikis-mo.
 
 Dek sep tagojn post sia forvojaĝo de la Sangpo-bordo, Camphuis salutis la sanktan urbon kun ekkrio de admiro. La grandegan amason da terkabanoj, kies mizere-co kaj kadukeco multe superis la okcidentan imagon, li tute ne atentis. Liajn okulojn forte ĉarmis vasta vico da konstruaĵoj el blankaj montŝtonoj, kiuj superregis la tutan ĉirkaŭaĵon kaj kies brila blanko tiel akre konturiĝis kontraŭ la griza rokmontaro, ke al Camphuis dum momento sentis, kvazaŭ li vidus grandegan pentraĵon, maj-stramane pentritan sur la ebenan montdeklivon.
 
@@ -186,7 +186,7 @@ Unu el ili antaŭiris lin al kortmuro, kies pordego ĉe ilia
 
 alproksimiĝo tuj malfermiĝis. Neniun vorton oni al li diris kaj iom konfuzita pro tiu pantomimo, li kvazaŭ aŭtomate sekvis sian gvidanton.
 
-La mona˛o trairis korton kaj poste lin antaŭiris al malalta ŝtona konstruaĵo, kiu per larĝa koridoro estis dividita en du partojn. Pendis duonlumo en la koridoro, sed malgraŭ tio ĝi sufiĉis al la inĝeniero por konstati, ke la maldekstra muro ne havas pordojn. Brustalte, kun interspacoj de ĉirkaŭ du metroj, troviĝis tamen aperturoj, kiuj estis iom pli grandaj ol leterkesta aperturo.
+La monaĥo trairis korton kaj poste lin antaŭiris al malalta ŝtona konstruaĵo, kiu per larĝa koridoro estis dividita en du partojn. Pendis duonlumo en la koridoro, sed malgraŭ tio ĝi sufiĉis al la inĝeniero por konstati, ke la maldekstra muro ne havas pordojn. Brustalte, kun interspacoj de ĉirkaŭ du metroj, troviĝis tamen aperturoj, kiuj estis iom pli grandaj ol leterkesta aperturo.
 
 Kontraŭe en la dekstra muro troviĝis granda nombro da pordaperturoj, kiuj tamen ĉiuj estis kovritaj de pendantaj kurtenoj el teksita gruntbovŝtofo.
 
@@ -205,11 +205,11 @@ La respondo ne kapablis forpreni de Camphuis lian seniluziiĝon.
 
 ”ĉi tio estas malinda restadejo por okcidentulo, sinjoro,” li rimarkigis.
 
-La mona˛o senpove levis la ŝultrojn kaj senkulpige li respondis:
+La monaĥo senpove levis la ŝultrojn kaj senkulpige li respondis:
 
 ”La domo ne estas instalita por akcepto de fremduloj; ĉi tiuj ĉambroj estas la plej bonaj, kiujn ni al vi povas proponi, sinjoro. Cetere vi nur unu nokton devos resti tie ĉi, ĉar, laŭ tio, kion mi eksciis, la sankta mastro morgaŭ vin akceptos.”
 
-Camphuis komprenis, ke li povis nur rezignacii pri la malagrabla situacio kaj kiam la mona˛o foriris promes-ante tuj reveni, li atende eksidis sur la amason da gruntbovofeloj. Lia bonhumoro baldaŭ revenis kaj ĉi tio fine al li komprenigis ankaŭ la komikecon kaj aventure-con de la situacio.
+Camphuis komprenis, ke li povis nur rezignacii pri la malagrabla situacio kaj kiam la monaĥo foriris promes-ante tuj reveni, li atende eksidis sur la amason da gruntbovofeloj. Lia bonhumoro baldaŭ revenis kaj ĉi tio fine al li komprenigis ankaŭ la komikecon kaj aventure-con de la situacio.
 
 Kelkajn minutojn poste kelkaj soldatoj venis en la ĉambron. Ili alportis la kofrojn de Camphuis kaj korbon da manĝaĵoj, argilan poton kun akvo kaj oleolampon.
 
@@ -218,11 +218,11 @@ Kiam ili estis foririntaj, venis la lamao.
 
 ”Sinjoro, en Lhasa oni ne mortigas bestojn; ni do ne povas al vi prezenti viandon por via vespermanĝo,” li komencis.
 
-Camphuis jam estis elpakanta la korbon. Krom konservaĵoj kaj kukaĵo ĝi enhavis kelkajn botelojn da vino kaj cigaredojn, la samajn manĝaĵojn kaj guaĵojn, kiujn li ĉe Sangpo ricevis el la Tasji-Lunpo monaęjo kaj kiujn oni laŭ ordono de Dalai-lamao ekskluzive por lia uzo alportis el Brita Hindujo.
+Camphuis jam estis elpakanta la korbon. Krom konservaĵoj kaj kukaĵo ĝi enhavis kelkajn botelojn da vino kaj cigaredojn, la samajn manĝaĵojn kaj guaĵojn, kiujn li ĉe Sangpo ricevis el la Tasji-Lunpo monaĥjo kaj kiujn oni laŭ ordono de Dalai-lamao ekskluzive por lia uzo alportis el Brita Hindujo.
 
 ”Bone, sinjoro,” kontente certigis la inĝeniero.
 
-Li vidis, ke la mona˛o denove volas foriri kaj rapide li daŭrigis:
+Li vidis, ke la monaĥo denove volas foriri kaj rapide li daŭrigis:
 
 ”Mi volonte post momento farus promenadon; ĉu estas al mi permesite por tio forlasi Potalan?”
 
@@ -241,7 +241,7 @@ La tibetano ne respondis kaj lia vizaĝo eĉ ne montris, ĉu li komprenis la dem
 
 ”ĉi tie oni havas strangan ideon pri gastamo,” grumblis Camphuis nekontente, sed komprenante, ke estas plej bone rezignacii pri la faktoj, li klopodis forgesi la ĉeeston de sia gardisto kaj, malrapide promenante, in-spektis la korton kaj la altajn Potalamurojn. ĉie li vidis multkolorajn flagojn kaj flagrubandojn, kiuj ĉiuj surha-vis la ses literojn de ”Om mani padme hum”, la tibeta preĝo, kiun uzas la sorĉistoj kiel ekzorcaĵon kaj kiu super-regas la tutan tibetan kulturon. En la korto plaŭdetis artefarita rivereto, kiu movis akvoradon, sur kiu estis fiksita grandega preĝocilindro.
 
-ĉi tiuj cilindroj, da kiuj Camphuis ĉe Sangpo vidis milojn, enhavas milionojn da tolstrioj, ĉiuj surhavantaj la ses preĝliterojn. La tibetanoj kredas, ke la preĝo ĉe ĉiu turniĝo de la rado same tiom da milionoj da fojoj leviĝas antaŭ la tronon de Budao, per kio ili do genie meąni-kigis la preĝadon.
+ĉi tiuj cilindroj, da kiuj Camphuis ĉe Sangpo vidis milojn, enhavas milionojn da tolstrioj, ĉiuj surhavantaj la ses preĝliterojn. La tibetanoj kredas, ke la preĝo ĉe ĉiu turniĝo de la rado same tiom da milionoj da fojoj leviĝas antaŭ la tronon de Budao, per kio ili do genie meĥni-kigis la preĝadon.
 
 La inĝeniero ridetis pro ĉi tiu naiva fido al la ĉielo kaj kelkfoje rondpromeninte en la korto li reeniris la Domon de la Sekreta Vivo kaj pretigis al si manĝon. Manĝinte li ankoraŭ kelkajn horojn legis ĉe la malabunda
 
@@ -260,7 +260,7 @@ Camphuis salte delitiĝis. Li kuris al la koridoro kaj levis la kurtenon. La gar
 
 ”ĉu ankoraŭ pliaj homoj estas tie ĉi?” subite daŭrigis la inĝeniero.
 
-La gardisto tamen ne respondis kaj esplore rigardinte dekstren kaj maldekstren, Camphuis incitite, levante la ŝultrojn, reeniris la ĉambron. Sur la lito li meditis. En Tibeto li ankoraŭ ne estis aŭdinta alian fremdan lingvon ol la francan; la lamao, kun kiu li ĉe Sangpo kunlaboris, rakontis al li, ke la mona˛oj ne estas instruitaj pri alia lingvo.
+La gardisto tamen ne respondis kaj esplore rigardinte dekstren kaj maldekstren, Camphuis incitite, levante la ŝultrojn, reeniris la ĉambron. Sur la lito li meditis. En Tibeto li ankoraŭ ne estis aŭdinta alian fremdan lingvon ol la francan; la lamao, kun kiu li ĉe Sangpo kunlaboris, rakontis al li, ke la monaĥoj ne estas instruitaj pri alia lingvo.
 
 Camphuis denove komencis al si demandi ĉu li sonĝis, sed fine li rezignis kaj fermis la okulojn. Nenio plu nun interrompis lian dormon kaj kiam li ĉirkaŭ la oka horo vekiĝis, li tuj delitiĝis. Sin vestinte kaj manĝinte, li iris al la korto kaj tie promenis tutan horon. Neniu montriĝis krom la gardisto, kiu sekvis ĉiujn liajn movojn kaj kiu evidente nur havis intereson por li.
 
@@ -269,7 +269,7 @@ Malpacience kaj tedite la inĝeniero iris tien kaj reen, senĉese pensante pri t
 ”Al Erment, tagvojaĝon sude de Thebe,” li ripetis mi-nimume centfoje. Kion fakte signifas tiuj vortoj? Kiu en Tibeto tiel ekzakte konas la egiptan topografion, ke li eĉ konas la lokan situadon? . . .
 
 
-Apero de la lamao, kiu la antaŭan posttagmezon lin akceptis, faris finon al lia meditado. La mona˛o lin salutis per malprofunda kapklino, kiun la inĝeniero sam-maniere respondis.
+Apero de la lamao, kiu la antaŭan posttagmezon lin akceptis, faris finon al lia meditado. La monaĥo lin salutis per malprofunda kapklino, kiun la inĝeniero sam-maniere respondis.
 
 ”Pantsjen Rinpotsje bonfavore vin invitas por aperi antaŭ li, sinjoro,” li komencis per mallaŭtigita voĉo.
 
@@ -279,13 +279,13 @@ Apero de la lamao, kiu la antaŭan posttagmezon lin akceptis, faris finon al lia
 
 ”Mi estas preta,” diris Camphuis, ĝoja ke li fine proksimiĝis al la celo de sia vojaĝo.
 
-La mona˛o trairis la korton kaj frapis sur malgrandan pordon, kiu tuj malfermiĝis. Enirante ili venis en vastan halon el brile blanka montŝtono, kies muroj estis tape-titaj per multvaloraj tapiŝoj el teksita gruntbovoŝtofo.
+La monaĥo trairis la korton kaj frapis sur malgrandan pordon, kiu tuj malfermiĝis. Enirante ili venis en vastan halon el brile blanka montŝtono, kies muroj estis tape-titaj per multvaloraj tapiŝoj el teksita gruntbovoŝtofo.
 
-Kelkaj kaŭrantaj lamaoj eĉ ne ekrigardis, kiam ili preterpasis, kvankam Camphuis laŭtvoĉe ilin salutis. Lia gvidanto lin antaŭiris tra kelkaj koridoroj kaj poste eniris en vastan salonon. Laŭlonge de la muroj kaŭre sidis mo-na˛oj, enprofundiĝintaj en reva ripozo. Neniu lin rigardis aŭ eĉ vorton diris kaj la solenigan silenton nur interrompis la kavernsonaj paŝoj.
+Kelkaj kaŭrantaj lamaoj eĉ ne ekrigardis, kiam ili preterpasis, kvankam Camphuis laŭtvoĉe ilin salutis. Lia gvidanto lin antaŭiris tra kelkaj koridoroj kaj poste eniris en vastan salonon. Laŭlonge de la muroj kaŭre sidis mo-naĥoj, enprofundiĝintaj en reva ripozo. Neniu lin rigardis aŭ eĉ vorton diris kaj la solenigan silenton nur interrompis la kavernsonaj paŝoj.
 
-La lamao iris al peza kurteno kaj ĉi tiun levinte, li res-pekte surgenuiĝis. La inĝeniero volis lin sekvi, tamen unu el la mona˛oj, kiu sidis flanke de la kurteno, subite kvazaŭ elteriĝis kaj geste al li komprenigis, ke li atendu.
+La lamao iris al peza kurteno kaj ĉi tiun levinte, li res-pekte surgenuiĝis. La inĝeniero volis lin sekvi, tamen unu el la monaĥoj, kiu sidis flanke de la kurteno, subite kvazaŭ elteriĝis kaj geste al li komprenigis, ke li atendu.
 
-Kun ekscitita malpacieno li staris, ĝis kiam post kelkaj momentoj sonis mallaŭta gongbato. La kurteno leviĝis por li kaj, kiam li laŭ signo de sia gvidanto estis en-irinta, denove malleviĝis. Li troviĝis en granda ĉambro kun altaj fenestroj, en kiu antaŭ unu el la muroj estis konstruita estrado, sur kiu sidis kelkaj mona˛oj. Eĉ ne momenton hezitante, Camphuis trapasis la ĉambron ĝis tuj antaŭ la estrado, profunde kliniĝis kaj poste senĝene levis la okulojn.
+Kun ekscitita malpacieno li staris, ĝis kiam post kelkaj momentoj sonis mallaŭta gongbato. La kurteno leviĝis por li kaj, kiam li laŭ signo de sia gvidanto estis en-irinta, denove malleviĝis. Li troviĝis en granda ĉambro kun altaj fenestroj, en kiu antaŭ unu el la muroj estis konstruita estrado, sur kiu sidis kelkaj monaĥoj. Eĉ ne momenton hezitante, Camphuis trapasis la ĉambron ĝis tuj antaŭ la estrado, profunde kliniĝis kaj poste senĝene levis la okulojn.
 
 Antaŭ li kaŭris sur tre valoraj, nigraj ŝafofeloj, senmova kiel Budao-statuo, Dalai-lamao, la sankta reganto de Tibeto.
 
@@ -298,9 +298,7 @@ Dalai-lamao, volvita en supervesto el delikata poe-fagoŝtofo kaj samfasona kiel
 
 La reganto havis larĝan fortan staturon, iom korpu-lentan. Lia vizaĝo estis pala kaj dikkarna kaj vekis la impreson de trosatiĝo kaj laciĝo. Li tenis la okulojn mallevitaj kaj kun siaj malrigide pendantaj brakoj prezentis bildon de perfekta kvieto kaj trankvilo. Sur la kapo li portis mitron, kapkovraĵon, kiu tre similis al moderna soldata kasko kaj kiu simbolis liajn dian devenon kaj altan indecon.
 
-Malantaŭ li kaŭris, same senmovaj kiel la majesta reganto, kvar mona˛oj, kies rigardoj kun vigla intereso estis direktitaj al la inĝeniero. Nur kiam Camphuis, ekscitita de stranga rezinodoro, aŭdigis modestan tuseton, la ŝtoniĝinta vizaĝo de Dalai-lamao ŝajne reviviĝis; li levis la okulojn. La movo estis tiel incite malrapida kaj senenergia, ke ĝi subite pensigis la inĝenieron pri meą-
-
-nika pupo. Nur la okulesprimo de la reganto divenigis
+Malantaŭ li kaŭris, same senmovaj kiel la majesta reganto, kvar monaĥoj, kies rigardoj kun vigla intereso estis direktitaj al la inĝeniero. Nur kiam Camphuis, ekscitita de stranga rezinodoro, aŭdigis modestan tuseton, la ŝtoniĝinta vizaĝo de Dalai-lamao ŝajne reviviĝis; li levis la okulojn. La movo estis tiel incite malrapida kaj senenergia, ke ĝi subite pensigis la inĝenieron pri meĥnika pupo. Nur la okulesprimo de la reganto divenigis
 
 
 mongolan devenon; la vizaĝo povus aparteni al okcidentano.
@@ -491,7 +489,7 @@ Por tio Camphuis ne bezonis multajn vortojn.
 
 ”Por la plenumo de via komisio mi proponas la saman salajron kiel tiu, per kiu oni rekompencis mian laboron ĉe Sangpo, do cent kvindek sterlingajn funtojn pomona-te, sinjoro. Se mi sukcesos trovi la juvelon kaj ĝin transporti al Lhasa, mi permesus al mi pretendi ekstran rekompencon, kies sumon vi fiksu laŭ via bontrovo. ĉiuj elspezoj, ankaŭ tiuj por la ekipo de tropika vojaĝo, ŝarĝos la konton de la tibeta regno. Aliajn kondiĉojn mi ne bezonas fari, sinjoro,” finis la inĝeniero la mallongan resumon.
 
-”Bone, viaj postuloj ŝajnas al ni justaj,” afable konsentis Dalai-lamao. ”ĉiujn plurajn detalojn vi povas aranĝi kun Tasji-lamao de la Tasji-Lunpo monaęjo. ĉu vi mem eble ankoraŭ volas ion demandi?”
+”Bone, viaj postuloj ŝajnas al ni justaj,” afable konsentis Dalai-lamao. ”ĉiujn plurajn detalojn vi povas aranĝi kun Tasji-lamao de la Tasji-Lunpo monaĥjo. ĉu vi mem eble ankoraŭ volas ion demandi?”
 
 ”Sinjoro, vi ankoraŭ ne donis al mi la adreson de la viro, kiu posedas la duan papiruson,” memorigis Camphuis al la reganto.
 
@@ -511,11 +509,9 @@ Kaj poste, kun kvazaŭ ŝtoniĝinta rigardo, li legis la samajn vortojn, kiuj en
 
 PLIAJ MISTERAĴOJ
 
-Camphuis pasigis la lastan nokton en Tibeto en la Na-chung monaęjo, la restadejo de la ĉefa tibeta sorĉisto. Li dormis en malsekeca ĉambro en la ekster-muro de akcesora mona˛inejo, en kiu kelkcentoj da tibetaj mona˛inoj, sub gvido de priorino vivis laŭ kon-templativa vivregulo.
+Camphuis pasigis la lastan nokton en Tibeto en la Na-chung monaĥjo, la restadejo de la ĉefa tibeta sorĉisto. Li dormis en malsekeca ĉambro en la ekster-muro de akcesora monaĥinejo, en kiu kelkcentoj da tibetaj monaĥinoj, sub gvido de priorino vivis laŭ kon-templativa vivregulo.
 
-Antaŭ ol li la sekvintan matenon forlasis la monaę-
-
-jon, oni nome de Tasji-lamao al li enmanigis kelkajn kreditleterojn por bankiero en Calcutta, post kio li, akompanata de eskorto da palacgardistoj, daŭrigis la vojaĝon.
+Antaŭ ol li la sekvintan matenon forlasis la monaĥjon, oni nome de Tasji-lamao al li enmanigis kelkajn kreditleterojn por bankiero en Calcutta, post kio li, akompanata de eskorto da palacgardistoj, daŭrigis la vojaĝon.
 
 Lia kunulo estis lamao de Potala, nomata Wuangji, viro kun mallonga, masiva staturo, forte akcentita mongola aspekto kaj tute ne konfidencema.
 
@@ -562,7 +558,7 @@ Du horojn poste ili atingis karavanstacion, tranokte-jon por vojaĝantoj kaj kom
 
 Nur ĉirkaŭ vespero ili forveturis. La lamao neniel montris, ke la modernaj okcidentaj trafikiloj vekas lian intereson; li konstatis ĉiujn miraklojn, kiujn la civilizo kaj la tekniko dum la vojaĝo prezentis, tiel senemocie kaj indiferente, ke tio vekis la indignon kaj la malesti-mon de la inĝeniero.
 
-Post sia alveno en Calcutta, Camphuis sndukigis al malgranda eŭropa hotelo. Komfortiginte la lamaon en ĉi tiu por li tute fremda ĉirkaŭo, li tuj komencis siajn preparojn. Li interŝanĝis siajn kreditleterojn kontraŭ vojaĝtratoj kaj aĉetis ekipaĵon. Wuangji nepre rifuzis demeti siajn monaąn veston kaj pelerinon, kiom ajn da peno Camphuis faris por doni al li ideon pri la varmego, kiun li en la dezerto suferos.
+Post sia alveno en Calcutta, Camphuis sndukigis al malgranda eŭropa hotelo. Komfortiginte la lamaon en ĉi tiu por li tute fremda ĉirkaŭo, li tuj komencis siajn preparojn. Li interŝanĝis siajn kreditleterojn kontraŭ vojaĝtratoj kaj aĉetis ekipaĵon. Wuangji nepre rifuzis demeti siajn monaĥn veston kaj pelerinon, kiom ajn da peno Camphuis faris por doni al li ideon pri la varmego, kiun li en la dezerto suferos.
 
 Tri tagojn poste la inĝeniero kun sia kunulo surŝipiĝis sur la vaporŝipo ”Sirius”, kiu estis destinita por Kairo.
 
@@ -1211,7 +1207,7 @@ Sub la impreso de tio, kion li vidis, Camphuis kelkajn minutojn ne parolis, sed 
 ”Jes, pli praktika, sed la antikva leĝo preskribis ŝtontranĉilojn. Ankaŭ miaj prapatroj ĉiam tion obeis. Kun escepto de la antaŭaj ceremonioj ĉi tiu preparado estas tute laŭ indikoj de Diodorus, kiu en pramalnova manuskripto diras: ”Tiam la paraŝito tranĉas per etiopa ŝtono tiel profunde en la korpon, kiel preskribas la leĝo. Tuj li rapidege forkuras kaj la parencoj de la mortinto lin persekutas per ŝtonoj kaj malbenoj, kvazaŭ ili volus lin kulpigi pri la perdo”. La homoj kiuj balzamigas siajn mortintojn, deziras, ke ĉio okazu laŭ la antikva rito. Antaŭe ĉi tiun oficon okupis pastroj kaj oni ĝin dividis en tri
 
 
-partojn. Nur la paraŝiton oni konsideris nepurulo kaj lin ekzilis el la kunvivado; la kolŝitoj kaj la tarięŭtoj, kiuj prizorgis la purigadon, la pekladon kaj la balzamadon, estis estimataj. Multaj el ili riĉuliĝis. Mia patro trovis en multaj tomboj de tarięŭtoj kaj kolŝitoj orajn ornamaĵojn kaj imititajn juvelojn, kiuj en malnovaj tempoj estis grandvaloraj.”
+partojn. Nur la paraŝiton oni konsideris nepurulo kaj lin ekzilis el la kunvivado; la kolŝitoj kaj la tariĥŭtoj, kiuj prizorgis la purigadon, la pekladon kaj la balzamadon, estis estimataj. Multaj el ili riĉuliĝis. Mia patro trovis en multaj tomboj de tariĥŭtoj kaj kolŝitoj orajn ornamaĵojn kaj imititajn juvelojn, kiuj en malnovaj tempoj estis grandvaloraj.”
 
 Amèn Hoeï ekstaris kaj prenis el la kelo, en kiun varmega dezerta vento havis liberan eniron, malgrandan banokuvon. i estis plena de tolaĵoj, kiuj servis por en-volvi la mortintojn. Silente la kolŝito rulvolvis la bendojn kaj post tio sin turnante al la inĝeniero, li daŭrigis:
 
@@ -1820,7 +1816,7 @@ La inĝeniero ne respondis, tamen streĉatente fiksrigardis al la tendo. Li vidi
 
 Tute konsternite, ne kredante siajn okulojn Amèn Hoeï kaj Camphuis sin rigardis.
 
-Evidente ambaŭ sin okupis pri la samaj demandoj: Kiel la edzino de Hussein kuraĝas riski spiti la koleron kaj la venĝon de la ŝejko kaj kiu mistera rilato ekzistas inter beduenino el Saharo kaj tibeta mona˛o?
+Evidente ambaŭ sin okupis pri la samaj demandoj: Kiel la edzino de Hussein kuraĝas riski spiti la koleron kaj la venĝon de la ŝejko kaj kiu mistera rilato ekzistas inter beduenino el Saharo kaj tibeta monaĥo?
 
 Nek la inĝeniero, nek la kolŝito kuraĝis rompi la silenton; maltrankvile ili fikse sin rigardis kaj ripete ili ĵetis konsternitan rigardon en la malproksimon, kie la lamao longe interparolis kun la nekonato.
 
@@ -1880,7 +1876,7 @@ Camphuis tuj ekstaris kaj ekridegis.
 ”Stariĝu: ne timu, sed la komedio finiĝis, sinjoro Lu Tszang. Mi iom esploros vian tendon kaj tiam vi iru kun mi al la tendaro; tie vi povos konsiliĝi kun via amiko Wuangji, kion vi faru, ĉu reiri al Kairo, ĉu pluvojaĝi kun ni.”
 
 
-Kun ĝemo pro malŝarĝiĝo la ĉino stariĝis kaj irante flanke de la inĝeniero, li sekvis lin al la tendaro. La fluga esploro pruvis, ke Camphuis prave konjektis; post signo de la ”preferatino” de la ŝejko ne estis trovebla kaj, krom kolosa preĝilo kaj tibeta monaą robo, li nur trovis kelkajn tolaĵojn. Meditante li kun Amèn Hoeï kaj la mistera gasto iris al la tendaro.
+Kun ĝemo pro malŝarĝiĝo la ĉino stariĝis kaj irante flanke de la inĝeniero, li sekvis lin al la tendaro. La fluga esploro pruvis, ke Camphuis prave konjektis; post signo de la ”preferatino” de la ŝejko ne estis trovebla kaj, krom kolosa preĝilo kaj tibeta monaĥ robo, li nur trovis kelkajn tolaĵojn. Meditante li kun Amèn Hoeï kaj la mistera gasto iris al la tendaro.
 
 Ilia alveno vekis plej grandan konsterniĝon. Lamao Wuangji jam troviĝis en sia tendo, sed la beduenoj ankoraŭ sidis ĉirkaŭ la preskaŭ estingiĝinta fajro.
 
@@ -2361,7 +2357,7 @@ Tiun sanktan muron la sorĉistoj kaj la diablodancistoj deklaris netranspasebla 
 
 Pike, kiu postrestis por entrepreni vojaĝon tra Tibeto.
 
-Komence de lia restado tie mi sufiĉe regule ricevis inte-resajn leterojn, sed subite ili ne plu alvenis. Iun tagon oni tamen subite kaptis la onidiron, ke Pike mortis. Tiun famon aŭdis la angla guberniestro, kiu post tio iris al la plej proksima tibeta monaęjo. Li revenis kun la komuniko, ke Pike ĉe montsupreniro falegis malsupren kaj la morton trafis en intermonto.
+Komence de lia restado tie mi sufiĉe regule ricevis inte-resajn leterojn, sed subite ili ne plu alvenis. Iun tagon oni tamen subite kaptis la onidiron, ke Pike mortis. Tiun famon aŭdis la angla guberniestro, kiu post tio iris al la plej proksima tibeta monaĥjo. Li revenis kun la komuniko, ke Pike ĉe montsupreniro falegis malsupren kaj la morton trafis en intermonto.
 
 Estas kompreneble, ke ĉi tiu komuniko en la rondoj, kie Pike kutimis esti, kaŭzis grandan konsterniĝon. Mi-rige tamen neniu kredis pri la menciita mortokaŭzo, kaj kvankam ekzistis neniu bazo por tiu supozo, baldaŭ murmuriĝis, ke la tibeta registaro ne estas tute senkulpa pri la morto de Pike. Kiam nelonge poste evidentiĝis, ke la kofroj de mia malfeliĉa amiko senpostsigne malaperis, oni instigis al nova esploro kaj fine komisiono foriris por klarigi ĉi tiun misteran dramon. i konstatis, ke la tibetaj atestantoj de la falo de majoro Pike preskaŭ ĉiudetale malsame atestas kaj konvinkite, ke ili estas trompataj, la komisiono aŭdigis kelkajn koncizajn mina-cojn. Tio kompreneble efikis: la tibeta registaro promesis novan ekzamenon.
 
@@ -2427,7 +2423,7 @@ Camphuis levis la ŝultrojn kaj komunikante la enhavon de la papiruso, li klarig
 
 ”Mi trovis!” li vive ekkriis.
 
-”Atendu, tio estis en 1904. Antaŭ ol la brita komisiono forvojaĝis al Tibeto, la oficiroj de la garnizono aranĝis festmanĝon. Partoprenis ankaŭ angla misiisto, kiu travojaĝis Tibeton kaj kelkan tempon gastloĝis en lamao-monaęjo. Li multe rakontis pri la moroj kaj kutimoj de la tibetanoj kaj ankaŭ parolis pri ilia religio. Dum sia restado en la monaęjo li iam parolis kun lamao pri la valoro de la lamaismo kaj la tibetano asertis, ke lia religio iniciatos la savon de la mondo. La misiisto demandis pri la bazoj de tiu konv.”
+”Atendu, tio estis en 1904. Antaŭ ol la brita komisiono forvojaĝis al Tibeto, la oficiroj de la garnizono aranĝis festmanĝon. Partoprenis ankaŭ angla misiisto, kiu travojaĝis Tibeton kaj kelkan tempon gastloĝis en lamao-monaĥjo. Li multe rakontis pri la moroj kaj kutimoj de la tibetanoj kaj ankaŭ parolis pri ilia religio. Dum sia restado en la monaĥjo li iam parolis kun lamao pri la valoro de la lamaismo kaj la tibetano asertis, ke lia religio iniciatos la savon de la mondo. La misiisto demandis pri la bazoj de tiu konv.”
 
 ”Kaj ĉu, sinjoro doktoro?” insistis Camphuis maltrankvile, kiam Housting medite silentis.
 
@@ -2468,7 +2464,7 @@ Camphuis metis manon en sian poŝon kaj ridante aperigis revolveron.
 
 ”ĉu fulmon?” ridis la inĝeniero.
 
-”Jes, tiuj simpluloj ĝin nomas fulmo, ĉar ili ne komprenas la fenomenon. Sed estas fakto, ke estas lamaoj, kies tuŝo sufiĉas por iun paralizi. Supozeble tio estas artifiko, kiu baziĝas sur sugestio, sed laŭ la famo kelkaj el ili pri tio povas montri konsternigajn ekzemplojn. Por ni tiaj aferoj ne estas eksterordinaraj, sed malkleraj indiĝenoj tuj pensas pri supernaturaj povoj. ĉiukaze ankaŭ ni estas senpovaj kontraŭ tiaj artifikoj kaj se ili vin enŝlosos en unu el siaj malbenitaj monaęjoj, vi la karan sunon povos adiaŭi.”
+”Jes, tiuj simpluloj ĝin nomas fulmo, ĉar ili ne komprenas la fenomenon. Sed estas fakto, ke estas lamaoj, kies tuŝo sufiĉas por iun paralizi. Supozeble tio estas artifiko, kiu baziĝas sur sugestio, sed laŭ la famo kelkaj el ili pri tio povas montri konsternigajn ekzemplojn. Por ni tiaj aferoj ne estas eksterordinaraj, sed malkleraj indiĝenoj tuj pensas pri supernaturaj povoj. ĉiukaze ankaŭ ni estas senpovaj kontraŭ tiaj artifikoj kaj se ili vin enŝlosos en unu el siaj malbenitaj monaĥjoj, vi la karan sunon povos adiaŭi.”
 
 La doktoro iom post iom incitiĝis, sed subite li sin regis.
 
@@ -2589,7 +2585,7 @@ Camphuis lin dankis kaj silente la vojaĝo estis daŭrigata, ĝis fine oni ating
 
 Same kiel la unuan fojon la inĝeniero tuj estis kondukata al la Domo de la Sekreta Vivo.
 
-Tom volis lin sekvi, sed du lamaoj baris al li la vojon kaj komprenigis al li, ke li devas atendi. Hutley eĉ ne unu francan vorton komprenis kaj incitiĝante pro ĉio, kion li vidis ĉirkaŭ si, li ne longe meditis, forte flankenpuŝis ambaŭ mona˛ojn kaj postkuris Camphuis. La inĝeniero vidis la perfortan agadon de Tom kaj zorgeme li avertis lin esti prudenta kaj regi sian maltrankvilon, Hutley grumblis ion nekompreneblan kaj sekvis Camphuis en la ĉambron, kie ĉi tiu ankaŭ dum sia unua vizito loĝis.
+Tom volis lin sekvi, sed du lamaoj baris al li la vojon kaj komprenigis al li, ke li devas atendi. Hutley eĉ ne unu francan vorton komprenis kaj incitiĝante pro ĉio, kion li vidis ĉirkaŭ si, li ne longe meditis, forte flankenpuŝis ambaŭ monaĥojn kaj postkuris Camphuis. La inĝeniero vidis la perfortan agadon de Tom kaj zorgeme li avertis lin esti prudenta kaj regi sian maltrankvilon, Hutley grumblis ion nekompreneblan kaj sekvis Camphuis en la ĉambron, kie ĉi tiu ankaŭ dum sia unua vizito loĝis.
 
 La unuan kvaronhoron Camphuis kaj Tom restis solaj kaj ĝuste kiam la inĝeniero je sia miro konstatis, ke ili ne estas gardataj, reaperis la lamao, nun akompanata de du soldatoj. Same kiel Tom li momenton kredis, ke oni volas perforte disigi ilin kaj fulmrapide li jam pripensis, kiel li povos tion malebligi, kiam subite al li io puŝiĝis en la manon.
 
@@ -2683,7 +2679,7 @@ Streĉe li rigardis al la kurteno kaj poste sin turnis al sia kunulo.
 
 ”ĉu vi povis distingi la vortojn?” li flustre demandis, dum malvarma tremo nerve kuntiris lian haŭton.
 
-”Ne, por tio mi ankoraŭ estis tro dormema, sinjoro, sed mi kredis kapti malklaran e˛on de blasfemo: Damne, aŭ io simila.”
+”Ne, por tio mi ankoraŭ estis tro dormema, sinjoro, sed mi kredis kapti malklaran eĥon de blasfemo: Damne, aŭ io simila.”
 
 ”ĉu vi ne sonĝis, Tom?” demandis la inĝeniero, kvankam li interne estis certa, ke Tom bone aŭdis.
 
@@ -2758,7 +2754,7 @@ Camphuis ne plu dubis kaj rapide li nomis ĉiujn kia-lojn, kiuj pravigis lian ko
 
 Nur por majoro Pike ! Tom, estas evidente: se efektive ĉi tie estas angla malliberulo, li nomiĝas Edward Pike kaj tiukaze ni povas esti certaj, ke li estas nekuraceble freneza . . .
 
-”Nekuraceble freneza,” eę sonis de la lipoj de Hutley. Li rigardis al Camphuis per okuloj, kiuj esprimis
+”Nekuraceble freneza,” eĥ sonis de la lipoj de Hutley. Li rigardis al Camphuis per okuloj, kiuj esprimis
 
 
 tiom da kolero kaj venĝemo, ke la inĝeniero, konsterniĝis kaj por ilia sekureco opiniis konsilinde lin admoni al kvieto.
@@ -2835,7 +2831,7 @@ La lamao ne respondis, sed kun la gvardiestro li an-taŭiris al Potala, kie li m
 
 Sur estrado ĉe unu el la muroj sidis Dalai-lamao.
 
-Dekstre de li sidis lia plej eminenta altoficulo, Tasji-lamao kaj ankoraŭ trio da aliaj mona˛oj kaj fine Wuangji kaj Lu Tszang. Kaŝe maltrankvile la inĝeniero konstatis, ke Tom forestas kaj subite li ekdubis pri la bona fino de ĉi tiu aventuro.
+Dekstre de li sidis lia plej eminenta altoficulo, Tasji-lamao kaj ankoraŭ trio da aliaj monaĥoj kaj fine Wuangji kaj Lu Tszang. Kaŝe maltrankvile la inĝeniero konstatis, ke Tom forestas kaj subite li ekdubis pri la bona fino de ĉi tiu aventuro.
 
 Aŭtomate li metis la manon al la poŝo, en kiu troviĝis la grenado de Tom, kaj la konscio, ke li posedas armilon, per kiu li, se necese, facile povus kontraŭstari al centobla superforto, revenigis liajn kuraĝon kaj memfidon.
 
@@ -3063,7 +3059,7 @@ La roloj subite ŝanĝiĝis; nun la inĝeniero mallonge kaj aferece ekdemandis k
 
 ”Sinjoro,” komencis Camphuis, ”ni denove parolu pri la ĵusa temo: la papiruso. Estas absolute certe, ke oni perforte aŭ perruze ĝin forrabis de majoro Pike. Sed estas al mi enigmo, kiel vi eksciis la enhavon. Kiu la hieroglifojn por vi tradukis?”
 
-”La angla oficiro, sinjoro, sed tiu historio okazis antaŭ pli ol dudek jaroj kaj mi tiam nur estis lamao en la Na-chung-monaęjo.”
+”La angla oficiro, sinjoro, sed tiu historio okazis antaŭ pli ol dudek jaroj kaj mi tiam nur estis lamao en la Na-chung-monaĥjo.”
 
 ”Kiu senigis lin de la manuskripto?”
 
@@ -3217,7 +3213,7 @@ Nur enirante la korton Camphuis ekhavis ĝustan ideon pri la detrua potenco de l
 
 Estis klare rimarkeble, ke la konsterniga okazintaĵo jam disvastiĝis en la urbo. La bruado de la festanta homamaso kvietiĝis; nek tamburo nek cimbalo plu aŭdiĝis kaj neniu homo vidiĝis. ĉe la kortopordo staris, por helpi la lamaon, kelkaj gvardianoj, kiuj tiel timis la inĝenieron, ke ili eĉ ne kuraĝis lin rigardi.
 
-Ankaŭ la mona˛o sentis kaŝan timon por la fremdulo, ĉar li restis kiel eble plej malproksime de la inĝeniero kaj Camphuis devis penegi por lin paroligi. La inĝeniero estis scivola, kiel la viroj sukcesos fari aperturon en la dika muro, sed ĉi tio pruviĝis esti pli facila ol li al si imagis. La enirejo de la ĉelo estis fermita per du pezaj kalk-argilaj blokoj, proksimume kuban metron grandaj, kiuj
+Ankaŭ la monaĥo sentis kaŝan timon por la fremdulo, ĉar li restis kiel eble plej malproksime de la inĝeniero kaj Camphuis devis penegi por lin paroligi. La inĝeniero estis scivola, kiel la viroj sukcesos fari aperturon en la dika muro, sed ĉi tio pruviĝis esti pli facila ol li al si imagis. La enirejo de la ĉelo estis fermita per du pezaj kalk-argilaj blokoj, proksimume kuban metron grandaj, kiuj
 
 
 estis kunigitaj per mortero el griza ardezosablo, kiu senpene estis rompebla kaj forigebla.
@@ -3243,7 +3239,7 @@ ili donas. Eĉ vestojn ili ne plu portas, kiam la unuaj estas konsumiĝintaj.”
 
 ”ĉu ili neniam resopiras al la ekstera vivo?”
 
-”Ne, tiom longe kiom mi estas mona˛o kaj tio jam estas pli ol kvindek jarojn, nur unufoje okazis, ke sinde-diĉinto antaŭ sia morto forlasis sian ĉelon. Li sepdek jarojn vivis en mallumo kaj ankoraŭ unu fojon li deziris vidi la sunon. Ve, kiam li rampis eksteren, li pune pro sia peka deziro blindiĝis kaj en malmultaj horoj mortis.”
+”Ne, tiom longe kiom mi estas monaĥo kaj tio jam estas pli ol kvindek jarojn, nur unufoje okazis, ke sinde-diĉinto antaŭ sia morto forlasis sian ĉelon. Li sepdek jarojn vivis en mallumo kaj ankoraŭ unu fojon li deziris vidi la sunon. Ve, kiam li rampis eksteren, li pune pro sia peka deziro blindiĝis kaj en malmultaj horoj mortis.”
 
 ”ĉu ĉiuj ĉeloj estas okupitaj, sinjoro?”
 

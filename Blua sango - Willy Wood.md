@@ -699,7 +699,7 @@ Jen denove liaj pensoj revenis al realeco kaj ŝia naive-co kvazaŭ devigis lin 
 
 —La ”Akterhuke”1, mi en Parizo almenaŭ neniam lernis, fraŭlino.
 
-1 ”Akterhuke” fuŝelparolita anstataŭ ”Achterhoek” (elp: A˛terhuk’) regiono en orienta parto de Nederlando.
+1 ”Akterhuke” fuŝelparolita anstataŭ ”Achterhoek” (elp: Aĥterhuk’) regiono en orienta parto de Nederlando.
 
 
 Maleine ekridegis pro lia tipa elparolado kaj li, per ŝia rido momenton tirita el sia rolo, kunridis … Maleine rigardis lin deflanke, vidis la sendifektajn belegajn angul-dentojn kaj ŝi pensis: Se tio ne estas falsa dentaro.

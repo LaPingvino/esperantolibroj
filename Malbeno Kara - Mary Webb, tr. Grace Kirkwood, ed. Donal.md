@@ -7417,7 +7417,7 @@ nenjam venas ondeto. Krom niaj hufbatoj sur malseka silika voj
 
 aŭdiĝis nenju son nek el grizaj kampoj ambeflankaj nek el akvo
 
-arbar ĉiel’. Tiel serene!ąjnis al mi ke miraklo povus okazi dum tia
+arbar ĉiel’. Tiel serene!ĥjnis al mi ke miraklo povus okazi dum tia
 
 tago. Tagiĝo ne povus pli deteni spiron se Fina Juĝ okazus
 
@@ -7433,7 +7433,7 @@ montetoj kiel en Nova Jerusalem52 en serena veter sub ĉiel’ sur kiu
 
 troviĝis eĉ n un nubo. Nek birdo nek faden el fumeca nebul
 
-movetiĝis sur tutebenaĵo.ąjnis al mi rajdanta senparole apud
+movetiĝis sur tutebenaĵo.ĥjnis al mi rajdanta senparole apud
 
 Gideon dum li faltis brovojn malplezure pro pensado pri Beguildy
 
@@ -7490,7 +7490,7 @@ melkistinojn ka m aŭdis ke ŝ bezon’s novan ĉijare.”
 
 “Des men mave ĉar ŝi stos for de juna Camperdine.”
 
-“ęstos ege solsenta.”
+“ĥstos ege solsenta.”
 
 “Vi skribu por mi leteron al ŝi de temp al tempo.”
 
@@ -11387,7 +11387,7 @@ havis multajn laborantojn l anoncis daton kiam najbaroj venu ka
 
 helpu entreni grenon. Sed ĝis tidato pro bela veter ni laboris solaj.
 
-Ni leviĝis ja frumatene tutcerte! Kiaj matenoj i stis! ˛vebis forta
+Ni leviĝis ja frumatene tutcerte! Kiaj matenoj i stis! ĥvebis forta
 
 ebri’ga dolĉec en aer veninta el maturiĝinta tritiko ka sun leviĝis
 
@@ -11397,7 +11397,7 @@ estis tre viegla k aktiva pro varma veter kiu plibonigis
 
 reŭmamismon ka pro pens pri plifaciliĝo de labor ki okazos kiam
 
-rikolt estos jam enigita. ęllitiĝis je kvina hor por prepari nian
+rikolt estos jam enigita. ĥllitiĝis je kvina hor por prepari nian
 
 matenmanĝon ka poste ni foriris surhavante nur sfiĉajn vestojn
 
@@ -11721,14 +11721,9 @@ Do n’eliris sub blua ĉiel’ por hajmontreni tritikon grandaj
 
 ebria pro ĝoj kriadis “*ĝig! *” kiam li celis diri “*Ĉes! *” ka kaŭzis multan konfuzon ĉar ĉevaloj ne sci’s kion fari. Ni aliaj sekvis laŭvice trans
 
-kampojn bunte vestitaj dum infanoj ka hundoj dise kuradis ti’n-
-
+kampojn bunte vestitaj dum infanoj ka hundoj dise kuradis ti’nka-re’n k en rilktej stakfaristoj metis ŝtipojn tutpretaj por ebligi
 69 “Antaŭen!”
-
-
 *Malbeno Kara*
-
-ka-re’n k en rilktej stakfaristoj metis ŝtipojn tutpretaj por ebligi
 
 konstrui stakojn por unua ĉareg alte ŝarĝita per gren ka
 

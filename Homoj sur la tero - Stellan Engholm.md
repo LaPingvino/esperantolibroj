@@ -1989,7 +1989,7 @@ Tion li ne diris en Novponto kaj ankaŭ ne aliloke, sed tiom pli li sciigis ĝin
 
 Tiel pasis kelka tempo, ĝis kiam Kampe iun tagon trovis
 
-sin sola en la domo. Post iom da tempo oni eksciis, ke ŝi havas oficon en iu najbara paro˛o. Kampe, ne provis revenigi ŝin, kaj propravole ŝi ne venis. Tamen ili restis geedzoj, kvankam ili loĝis en malsamaj lokoj kaj neniam renkontiĝis plu.
+sin sola en la domo. Post iom da tempo oni eksciis, ke ŝi havas oficon en iu najbara paroĥo. Kampe, ne provis revenigi ŝin, kaj propravole ŝi ne venis. Tamen ili restis geedzoj, kvankam ili loĝis en malsamaj lokoj kaj neniam renkontiĝis plu.
 
 Sed post tio Kampe fariĝis alia homo. Li fariĝis acida kaj
 
@@ -2230,7 +2230,7 @@ Kaj tiu baldaŭ fariĝis kvazaŭ dua hejmo por li. Niko ne
 ĉiam akompanis lin, ĉar kvankam ankaŭ li ŝatis iom ”ori la vivon”, li tamen havis certajn principojn. Sed tio ne tre gravis. En la hotelo renkontiĝis multaj homoj de diversaj specoj,
 
 
-kaj Kristoforo ne restis sola, se Niko forestis. Estis metiistoj, oficistoj kaj laboristoj, el kiuj plej multaj horloĝe akurate promenis la straton al la hotelo, same fidele kiel kredanto al sia preĝejo. Kaj tio faligis ĉiujn sociajn barojn, kaj cetere gravaj opinidiferencoj vaporiĝis kiel neĝo sub maja suno. Antaŭ la altaro de Bak˛o ĉiuj estis egalaj…
+kaj Kristoforo ne restis sola, se Niko forestis. Estis metiistoj, oficistoj kaj laboristoj, el kiuj plej multaj horloĝe akurate promenis la straton al la hotelo, same fidele kiel kredanto al sia preĝejo. Kaj tio faligis ĉiujn sociajn barojn, kaj cetere gravaj opinidiferencoj vaporiĝis kiel neĝo sub maja suno. Antaŭ la altaro de Bakĥo ĉiuj estis egalaj…
 
 Mono ne mankis al ili. Oni jam atingis la lastan jaron de la milito, kaj se nutraĵoj kaj aliaj necesaĵoj mankis, oni havis des pli da mono. Li baldaŭ pri proksime konatiĝis kun ili, kaj post la fermo li kelkafoje akompanis kelkajn hejmen por pasigi la reston de la nokto per hazardludo.
 
@@ -2240,7 +2240,7 @@ gaje susuris sur la tablo, sed tiajn monatojn, kiajn tiuj kon-strulaboristoj kaj
 
 kion li tie ĉi vidis, tio superis ĉiun lian imagon. Tiuj homoj verdire vivis la vivon same lude facile kiel la malnovtempaj muskedistoj. Nebulaj pensoj kaj imagoj glitis tra lia interno, kaj li pensis iom fiere: Bone, kial mi postrestu? Ankaŭ mi havas monon.
 
-Lia ŝanco ne pliboniĝis, de kiam li lastfoje okupis sin je tia plezuro, kaj la ludado kaj la bak˛ofestoj faris profundajn truojn en lia monujo. Kaj ne nur tio. Kiam li unue palpsimile proksimiĝis al la urbo, li ankoraŭ portis vestojn de tiaj ŝtofo kaj modelo, kiaj tre bone kontentigis lin dum lia tuta vivo.
+Lia ŝanco ne pliboniĝis, de kiam li lastfoje okupis sin je tia plezuro, kaj la ludado kaj la bakĥofestoj faris profundajn truojn en lia monujo. Kaj ne nur tio. Kiam li unue palpsimile proksimiĝis al la urbo, li ankoraŭ portis vestojn de tiaj ŝtofo kaj modelo, kiaj tre bone kontentigis lin dum lia tuta vivo.
 
 Sed nun li baldaŭ trovis, ke tiuj vestoj ne bone korespondas al la nova medio. Tio ĉi ne estis kamparana festeno, kaj la loko havas siajn kutimojn.
 
@@ -2411,7 +2411,7 @@ li ĉirkaŭiris en la bieno kaj vole nevole pensis pri sia propra sorto kaj komp
 
 Kaj de Kampe liaj pensoj facile trovis vojon al alia el la malnovaj rondanoj, Montan.
 
-Kio do direktis la agojn de tiu viro, ke li tiel sukcesis? ĉu li ne havis la saman ŝancon kiel Kristoforo perdi monon post la milito? Sed tio ne okazis. Kaj kiam ĉio alia komencis malfortiĝi kaj velki, tiam la industrio de Montan ekfloris kiel neniam antaŭe. Li establis aŭtostacion, kaj nun liaj domograndaj aŭtobusoj disfosis la vojojn en kvin paro˛oj. La malgranda veturilfabriko, kiu jam antaŭe estis apud la unua metiejo, rapide fariĝis moderna fabriko por konstruado de aŭtobusoj.
+Kio do direktis la agojn de tiu viro, ke li tiel sukcesis? ĉu li ne havis la saman ŝancon kiel Kristoforo perdi monon post la milito? Sed tio ne okazis. Kaj kiam ĉio alia komencis malfortiĝi kaj velki, tiam la industrio de Montan ekfloris kiel neniam antaŭe. Li establis aŭtostacion, kaj nun liaj domograndaj aŭtobusoj disfosis la vojojn en kvin paroĥoj. La malgranda veturilfabriko, kiu jam antaŭe estis apud la unua metiejo, rapide fariĝis moderna fabriko por konstruado de aŭtobusoj.
 
 La mendoj superis la konstrukapablon, kaj li kolektis monon kiel herbojn.
 

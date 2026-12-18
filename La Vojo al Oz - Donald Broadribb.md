@@ -1335,9 +1335,11 @@ palaco. Renkontinte plurajn aliajn reĝojn dum siaj
 
 veturoj ŝi sciis kion fari, kaj tuj profunde riverencis
 
-antaŭ la trono. Ankaŭ la vilulo riverencis, kaj Buton-
+LA SORĈISTO FARIS SAPOVEZIKON ĈIRKAŬ PATRON KRISTNASKON
 
-Brilo klinetis sian kapon kaj diris “Saluton.”
+La Naskiĝtaga Festo
+
+antaŭ la trono. Ankaŭ la vilulo riverencis, kaj ButonBrilo klinetis sian kapon kaj diris “Saluton.”
 
 “Plej saĝa kaj nobla Estro de Vulpio,” diris la
 
@@ -1798,9 +1800,7 @@ senorda—kaj metis kelkajn brilantajn freŝajn
 
 rubandojn en ĝin, alia servistina vulpo kombis la
 
-harojn sur la vizaĝo kaj kapo de kompatinda Buton-
-
-Brilo kaj zorge brosis ĝin, ligante palruĝan banton al
+harojn sur la vizaĝo kaj kapo de kompatinda ButonBrilo kaj zorge brosis ĝin, ligante palruĝan banton al
 
 ĉiu el liaj pintaj oreloj. La servistinoj volis vesti la
 
@@ -2834,9 +2834,7 @@ azenvosto inter si kaj krudaj krono kaj sceptro super
 
 si.
 
-“Mi trovos ĉu lia glora Majesteca Moŝto Reĝo Bat-
-
-Iai estas ĉehejme,” diris li. Li levis sian kapon kaj
+“Mi trovos ĉu lia glora Majesteca Moŝto Reĝo BatIai estas ĉehejme,” diris li. Li levis sian kapon kaj
 
 vokis “I-aj! i-aj! i-aj!” trifoje, per ŝoka voĉo, turnante
 
@@ -5258,9 +5256,7 @@ Jam ili atingis la arbojn, kiuj staris laŭ perfekta
 
 cirklo kaj ĝuste sufiĉe aparte tiel ke iliaj dikaj branĉoj
 
-intertuŝiĝis—“premis manojn” laŭ rimarko de Buton-
-
-Brilo. Sub la ombro de la arboj ili trovis, en la centro
+intertuŝiĝis—“premis manojn” laŭ rimarko de ButonBrilo. Sub la ombro de la arboj ili trovis, en la centro
 
 de la cirklo, kristalan lageton, kun akvo kvieta kiel
 
@@ -5309,9 +5305,7 @@ akvo, kaj sur la arĝenta plako estis ĉi tiuj gravuritaj vortoj:
 
 “La Vero-Lageton. Nun, fine, mi povos liberiĝi de ĉi
 
-tiu kapaĉo; ĉar oni diris al ni, memoru, ke nur la Vero-
-
-Lageto povas redoni al mi mian naturan vizaĝon.”
+tiu kapaĉo; ĉar oni diris al ni, memoru, ke nur la VeroLageto povas redoni al mi mian naturan vizaĝon.”
 
 “Ankaŭ al mi!” kriis Buton-Brilo, trotante al ili.
 
@@ -5349,9 +5343,7 @@ mirante, ĉar la vulpa kapo kun siaj akra nazo kaj pintaj
 
 oreloj malestis, kaj anstataŭ ĝi aperis la dika ronda vizaĝo
 
-kaj bluaj okuloj kaj belaj bukloj kiuj apartenis al Buton-
-
-Brilo antaŭ ol lin transformis Reĝo Dokso de Vulpio.
+kaj bluaj okuloj kaj belaj bukloj kiuj apartenis al ButonBrilo antaŭ ol lin transformis Reĝo Dokso de Vulpio.
 
 “Ho, kiel karega!” kriis Poli, kaj ŝi ĉirkaŭbrakumus
 
@@ -6426,9 +6418,7 @@ kunprenante ĝin kaj Joĉjon, serĉante aventurojn.
 
 starantan apud la vojo, kaj ŝutis la Pulvoron sur ĝin.
 
-Ĝi tuj viviĝis, kaj Joĉjo Kukurbokapo rajdis la Seg-
-
-Ĉevalon al la Smeralda Urbo.”
+Ĝi tuj viviĝis, kaj Joĉjo Kukurbokapo rajdis la SegĈevalon al la Smeralda Urbo.”
 
 
 La Vojo al Oz
@@ -6959,12 +6949,7 @@ kaj la Malkuraĝa Leono kaj la Malsata Tigro trotis laŭ
 
 juvelita vojo al la antaŭa pordo de la palaco kaj ekhaltis.
 
-“Ni alvenis!” diris Doroteo gaje, kaj ŝi helpis Buton-
-
-
-La Vojo al Oz
-
-Brilon grimpi el la ĉarego. Polikromo leĝere elsaltis post
+“Ni alvenis!” diris Doroteo gaje, kaj ŝi helpis ButonBrilon grimpi el la ĉarego. Polikromo leĝere elsaltis post
 
 ili, kaj ilin bonvenigis amaso da belege vestitaj servistoj
 
@@ -7574,9 +7559,7 @@ la bela Princino Ozma ne bezonas ĝin.”
 
 “Mia tuta popolo amas ankaŭ la Sorĉiston,” anoncis
 
-la Princino, ridante; “do ni pendigos la Amo-
-
-Magneton super la pordegojn de la Smeralda Urbo,
+la Princino, ridante; “do ni pendigos la AmoMagneton super la pordegojn de la Smeralda Urbo,
 
 por ke kiu ajn eniros aŭ eliros la pordojn estos amata
 
@@ -8385,9 +8368,7 @@ Tiktoko kaj la Sorĉisto kaj la Stana Lignohakisto, kiujn
 
 li deklaris la plej kuriozaj homoj kiujn iam li renkontis.
 
-Buton-Brilo ĝojis ĉar la Kandulo restas en la Trono-
-
-Ĉambro, ĉar la knabo opiniis ke tiu gasto odoras
+Buton-Brilo ĝojis ĉar la Kandulo restas en la TronoĈambro, ĉar la knabo opiniis ke tiu gasto odoras
 
 bongustege pro gaŭlterio kaj acera sukero.
 
@@ -9182,16 +9163,7 @@ trafis ilin kaj donis al ili irizajn kolorojn plej belajn.
 
 Tio instigis multajn miron kaj ĝuon, ĉar ĝi estis novaĵo
 
-por ĉiu ĉeestanto—eble escepte de Doroteo kaj Buton-
-
-
-LA SORĈISTO FARIS SAPOVEZIKON ĈIRKAŬ PATRON
-
-KRISTNASKON
-
-La Naskiĝtaga Festo
-
-Brilo, kaj eĉ ili neniam antaŭe vidis tiel grandajn
+por ĉiu ĉeestanto—eble escepte de Doroteo kaj ButonBrilo, kaj eĉ ili neniam antaŭe vidis tiel grandajn
 
 fortikajn sapovezikojn.
 
@@ -9327,9 +9299,7 @@ Sorĉisto blovfaris tre belan sapovezikon ĉirkaŭ lin.
 
 Post minuto ĝi jam estis suprenirinta en la ĉielon
 
-kaj velis okcidenten; kiam ili lastafoje vidis Buton-
-
-Brilon li ankoraŭ sidis en la mezo de la brilanta globo
+kaj velis okcidenten; kiam ili lastafoje vidis ButonBrilon li ankoraŭ sidis en la mezo de la brilanta globo
 
 kaj gestis per sia velistoĉapelo al la subaj homoj.
 

@@ -1,4 +1,4 @@
-*V Oôlak*
+*V Oŝlak*
 
 Filozofii
 
@@ -14,7 +14,7 @@ subtende
 FILOZOFII SUBTENDE
 
 
-*V Oôlak*
+*V Oŝlak*
 
 **FILOZOFII SUBTENDE**
 
@@ -873,7 +873,7 @@ brigadtenduma laboro diskutis pri tiaj aferoj, tio ne ŝajnas tre verŝajne!” 
 
 La profesoro ridetis.
 
-”Se mi diris, ke ni ne transportos librojn, mi pensis pri du aferoj: unue, ke ni ne kunprenos tutan monaęjan bibliotekon; kaj due, ke ni lernos filozofion antaŭ ĉio el la vivo mem, ja ĝuste tiel devis procedi ankaŭ la unuaj grekaj filozofoj, kiuj ne povis akiri librojn. Tamen ne estus saĝe tute eviti librojn.
+”Se mi diris, ke ni ne transportos librojn, mi pensis pri du aferoj: unue, ke ni ne kunprenos tutan monaĥjan bibliotekon; kaj due, ke ni lernos filozofion antaŭ ĉio el la vivo mem, ja ĝuste tiel devis procedi ankaŭ la unuaj grekaj filozofoj, kiuj ne povis akiri librojn. Tamen ne estus saĝe tute eviti librojn.
 
 Ili estas konservitaj interparoloj kun homoj, kiuj multon spertis kaj pripensis. Tial mi tenas en mia vojaĝpakaĵo apud aŭtomapo kaj manlibro por la nepra helpo kvin, ses aliajn librojn, sen kiuj la homaro estus sovaĝa roto.”
 
@@ -1221,7 +1221,7 @@ lernanton al la loko, kie kunvenas multaj lertaj friponoj — kaj tio ĝuste kaj
 
 ”Jes, mi jam komprenas.”
 
-”Bona juĝisto do aljuĝos nur tiom da karcero, ke la punito, kies animo ne jam estas koruptita, nur iomete gustumu tiun etoson, ĝis la gusto al li ne jam komencu plaĉi. Li preferus lin sendi al iu kontempla monaęjo, kie li havus eblecon primediti la direkton de sia vivovojo kaj konsulti homojn de kontrasta moralmodelo. Sed li devas konsideri stultajn leĝojn starigitajn de la ŝtata povo. Tiel li faras kompromison, kiu ebligas al li resti juĝisto kaj samtempe ne detruas la junan homon. Nu, tial mi diris, ke temas pri bona juĝisto.”
+”Bona juĝisto do aljuĝos nur tiom da karcero, ke la punito, kies animo ne jam estas koruptita, nur iomete gustumu tiun etoson, ĝis la gusto al li ne jam komencu plaĉi. Li preferus lin sendi al iu kontempla monaĥjo, kie li havus eblecon primediti la direkton de sia vivovojo kaj konsulti homojn de kontrasta moralmodelo. Sed li devas konsideri stultajn leĝojn starigitajn de la ŝtata povo. Tiel li faras kompromison, kiu ebligas al li resti juĝisto kaj samtempe ne detruas la junan homon. Nu, tial mi diris, ke temas pri bona juĝisto.”
 
 Dum tiu ĉi dueleto ili venis al ĉarma bufedo, kie oni povis ricevi ĉion, ek de kafo ĝis glaciaĵo. Sinjorino Majda taksrigar-dis siajn prizorgitojn kaj decide diris:
 
@@ -1759,7 +1759,7 @@ Subite iu estaĵo komencis sur unu piedo salteti direkte al dunoj. Estis Tanja, 
 
 Adela. ”ĉu ni faris monakajn promesojn …”
 
-”A˛ ne, neniu estas kontraŭ la televidon. Nur lige kun tio troviĝas certaj malfacilaĵoj. Cetere ni povas tuj mem konvinkiĝi!” respondis la profesoro.
+”Aĥ ne, neniu estas kontraŭ la televidon. Nur lige kun tio troviĝas certaj malfacilaĵoj. Cetere ni povas tuj mem konvinkiĝi!” respondis la profesoro.
 
 ”Kiamaniere ni povas pri tio konvinkiĝi?” diris Tanja.
 
@@ -2374,10 +2374,7 @@ volas, ke Dio ekzistu, oni ĉiun teorion, kiu supozas tiun ekziston proklamas ab
 
 ”Sinjoro profesoro, ĉu ne same blinde procedis ankaŭ religiaj homoj, kiam ili ĉiun novan ekkonon prijuĝis nur el la vidpunkto, ĉu tiu nova scio faligas certan biblian rakonton kaj mondpercepton aŭ ne?”
 
-”Bedaŭrinde,” trankvile diris Andreo, ”bedaŭrinde mi devas vmplete pravigi. Dum longa tempo vere tiel estis kaj kelkfoje plue estas. Sed aliflanke same veras, ke ĉe kelkaj sufiĉe kompetentaj mensoj — kaj prefere mi diras sufiĉe kredantaj koroj — neniam estis kverelo inter la kredo kaj scienco, senrigarde, kion tiu scienco asertis pri la mondo. Vera scienco, kiel emis ĉiam denove emfazi granda moderna aŭstrabrita filozofo Karl Popper, starigas nur tiajn hipotezojn, kiujn oni povas principe erarecigi, tio estas per eksperimento aŭ simple revizio refuti. ĉar oni per neniu eksperimento povas refuti la aserton, ke anĝeloj ekzistas, tiu ĉi temo ne povas aparteni al la scienco. i apartenas al la kredo. Tiel kredo kaj scienco, se scienco ne estas nur maskita negativa kredo, neniam povas kolizii! Se ’la scienca socialismo’ koliziis kun religia kredo, tio nur pruvas, ke ĝi mem estis religio kaj neniel scienco. Sed aliflanke estas vero, kaj tiun ĉi fakton oni neni-117
-
-
-am sufiĉe bedaŭras, ke tro multaj religianoj tremis antaŭ la sciencaj laboratorioj, timante pri sia ’kredo’, same, kiel la unuaj apostoloj tremis en la tanganta boato kaj la Sinjoro poste riproĉis al ili mankon de la kredo.”
+”Bedaŭrinde,” trankvile diris Andreo, ”bedaŭrinde mi devas vmplete pravigi. Dum longa tempo vere tiel estis kaj kelkfoje plue estas. Sed aliflanke same veras, ke ĉe kelkaj sufiĉe kompetentaj mensoj — kaj prefere mi diras sufiĉe kredantaj koroj — neniam estis kverelo inter la kredo kaj scienco, senrigarde, kion tiu scienco asertis pri la mondo. Vera scienco, kiel emis ĉiam denove emfazi granda moderna aŭstrabrita filozofo Karl Popper, starigas nur tiajn hipotezojn, kiujn oni povas principe erarecigi, tio estas per eksperimento aŭ simple revizio refuti. ĉar oni per neniu eksperimento povas refuti la aserton, ke anĝeloj ekzistas, tiu ĉi temo ne povas aparteni al la scienco. i apartenas al la kredo. Tiel kredo kaj scienco, se scienco ne estas nur maskita negativa kredo, neniam povas kolizii! Se ’la scienca socialismo’ koliziis kun religia kredo, tio nur pruvas, ke ĝi mem estis religio kaj neniel scienco. Sed aliflanke estas vero, kaj tiun ĉi fakton oni neniam sufiĉe bedaŭras, ke tro multaj religianoj tremis antaŭ la sciencaj laboratorioj, timante pri sia ’kredo’, same, kiel la unuaj apostoloj tremis en la tanganta boato kaj la Sinjoro poste riproĉis al ili mankon de la kredo.”
 
 ”Do vi asertas, ke inter la scienco kaj religia kredo principe neniam povas ekesti kolizio aŭ malkongruo?” iomete sur-prizite demandis Georgo.
 
@@ -2863,7 +2860,7 @@ XIII.
 
 ***en memserva vendejo …? ***
 
-Ili eliris el kinejo. Streĉa franca krimfilmo Ligo de ĝentlemanoj. En iliaj oreloj daŭre e˛is ekscita filmmuziko. Finfine oni devas senti kompaton pri tiuj ĝentlemanecaj rabistoj.
+Ili eliris el kinejo. Streĉa franca krimfilmo Ligo de ĝentlemanoj. En iliaj oreloj daŭre eĥis ekscita filmmuziko. Finfine oni devas senti kompaton pri tiuj ĝentlemanecaj rabistoj.
 
 Tiom da preparlaboroj — kaj finfine oni sin trovas en polica veturilo … Ne estas multaj direktoroj, kiuj en siaj firmaoj in-vestus tiel seriozan laboron kiel tiuj ĉarmaj krimuloj.
 
@@ -3854,7 +3851,7 @@ konduto, al bona faro, al bona decido fojfoje simple devigi, ekstremokaze eĉ pe
 diru, ke la ekzistanta ŝtato tion akceptus kaj permesus sin malfondi — ĝi funkcius kaj daŭrus nur ĝis la momento, kiam
 
 
-la unua homo, kiu en rilato kun iu alia havus ĉu intelektan ĉu fizikan avantaĝon, provus elbatali privilegion por si. ĉar ne ekzistus plu ŝtato kun leĝoj kaj iliaj gardantoj, la pli inteligenta aŭ pli forta ulo tuj sukcesus. Malfermiĝus ĉenreago: ĉiuj homoj kun nature donitaj avantaĝoj provus tuj uzi sian forton por subigi la aliajn. Ekestus ĝenerala interbatalo ĉiu kontraŭ ĉiu. Baldaŭ formiĝus grupo de la plej sukcesaj — kaj ili starigus novan oligar˛ian ŝtaton, per kiu ili dum longa tempo protektus siajn, dum anarkia periodo akiritajn, privilegi-ajn poziciojn. Vidu, tiel finiĝus la romantika fabelo de anar-kiismo.”
+la unua homo, kiu en rilato kun iu alia havus ĉu intelektan ĉu fizikan avantaĝon, provus elbatali privilegion por si. ĉar ne ekzistus plu ŝtato kun leĝoj kaj iliaj gardantoj, la pli inteligenta aŭ pli forta ulo tuj sukcesus. Malfermiĝus ĉenreago: ĉiuj homoj kun nature donitaj avantaĝoj provus tuj uzi sian forton por subigi la aliajn. Ekestus ĝenerala interbatalo ĉiu kontraŭ ĉiu. Baldaŭ formiĝus grupo de la plej sukcesaj — kaj ili starigus novan oligarĥian ŝtaton, per kiu ili dum longa tempo protektus siajn, dum anarkia periodo akiritajn, privilegi-ajn poziciojn. Vidu, tiel finiĝus la romantika fabelo de anar-kiismo.”
 
 ”Bone, tio ŝajnas realo, sed ĉu demokratio ne havas samajn tentojn kaj kaptilojn? Finfine Hitler transprenis povon per uzo de demokratiaj rimedoj …” daŭrigis Adela.
 
@@ -3866,7 +3863,7 @@ Doktrinistoj de la unua germana respubliko kaj ĝia demokratia sistemo tro kredi
 
 ”ĉu do ekzistas ia solvo por tiu ĉi problemo?” aldonis demandon Duŝan.
 
-”Se la pure homa interkonsento, homa leĝo estus nia lasta horizonto, tiam solvo ne ekzistus. Homoj ĉiam povas eĉ demokratirimede forigi bonajn leĝojn kaj proklami fiajn, nuligi demokration kaj starigi tiranion. La solvo troviĝas nur, se super la homa interkonsento kaj leĝo ekzistas ordono, normo, leĝo, kiel vi bonvolas, kiu absolute starus super homaj aferoj. Tial nur homoj, kiuj baze kredas je ekzisto de tia supera leĝo, povas fondi daŭre funkciantan relative bonan demokration. La kondiĉo estas, ke tiu demokratio ne diskutu pri tiu ĉi baza kaj superhoma leĝo. En momento, kiam par-lamentanoj tuŝas ankaŭ tiun ĉi leĝon, la demokratio perdas sian bazon kaj laŭŝtupe kadukiĝas, ĉu en direkto de anarkio, kio signifas posta oligar˛io, ĉu en direkto de tuja oligar˛io.”
+”Se la pure homa interkonsento, homa leĝo estus nia lasta horizonto, tiam solvo ne ekzistus. Homoj ĉiam povas eĉ demokratirimede forigi bonajn leĝojn kaj proklami fiajn, nuligi demokration kaj starigi tiranion. La solvo troviĝas nur, se super la homa interkonsento kaj leĝo ekzistas ordono, normo, leĝo, kiel vi bonvolas, kiu absolute starus super homaj aferoj. Tial nur homoj, kiuj baze kredas je ekzisto de tia supera leĝo, povas fondi daŭre funkciantan relative bonan demokration. La kondiĉo estas, ke tiu demokratio ne diskutu pri tiu ĉi baza kaj superhoma leĝo. En momento, kiam par-lamentanoj tuŝas ankaŭ tiun ĉi leĝon, la demokratio perdas sian bazon kaj laŭŝtupe kadukiĝas, ĉu en direkto de anarkio, kio signifas posta oligarĥio, ĉu en direkto de tuja oligarĥio.”
 
 ”Se mi vin bone komprenis, povas daŭre funkcii nur tia
 
@@ -3893,7 +3890,7 @@ XVIII.
 
 ***kaj konstrui pacon, ***
 
-***pri Ar˛imedo kaj***
+***pri Arĥimedo kaj***
 
 ***liaj cirkloj …***
 
@@ -3948,11 +3945,11 @@ kompreno de la cirklo kaj kompreno de proporcio kaj simetrio …” ne ĉesis es
 
 ”Tre volonte. Ili ĉiuj, do ne nur la homoj gvidaj kaj decidaj, ankaŭ homoj simplaj, eĉ plej simplaj kaj senfunkciaj, eĉ sen-kulpaj simpluloj kaj infanoj, ili ĉiuj montras la saman miskomprenon de tio, kio estas la esenco de la cirklo, de ĉiu el ili.
 
-Ili kredas, ke pli granda cirklo estas pli perfekta ol malpli granda … Cetere, ĉu vi iam legis tre amuzan kaj instruan libron de ĉeą satiristo ĉapek: Apokrifoj? Ne? Vidu, tie vi povas legi rakonton pri la mortigo de Ar˛imedo. Ar˛imedo,
+Ili kredas, ke pli granda cirklo estas pli perfekta ol malpli granda … Cetere, ĉu vi iam legis tre amuzan kaj instruan libron de ĉeĥ satiristo ĉapek: Apokrifoj? Ne? Vidu, tie vi povas legi rakonton pri la mortigo de Arĥimedo. Arĥimedo,
 
 kiun vi certe konas el fiziko, ja li malkovris suprenforton en fluaĵoj, estis matematikisto, filozofo kaj konstruisto de mili-tistaj instrumentoj kaj aranĝoj por protekto de sia urbo Sira-kuzo, kiu tiam apartenis al greka kolonio. Kiam Romianoj
 
-spite al forta defendo, ebligita ĝuste helpe de la elpensaĵoj de Ar˛imedo, finfine tamen konkeris la urbon, romia oficiro eniris laborejon de Ar˛imedo kaj provis lin persvadi, disponigi sian servon al Romianoj kaj tiel savi sian vivon. Olda sciencisto komencis pridemandi la oficiron, kian celon postsekvas la romia militistaro. Romiano simplanime klarigis, ke temas pri konstanta plilarĝigo de la imperio. Tiam Ar˛imedo respondis, ke li mem estas fakulo pri la cirkloj — kaj kiel tia li povas garantii, ke eĉ la plej granda cirklo ne estas pli perfekta ol la plej malgranda kiu eblas. ĉar la romia oficiro ne havis en sia maniko pli bonajn argumentojn por kontraŭstari filozofon
+spite al forta defendo, ebligita ĝuste helpe de la elpensaĵoj de Arĥimedo, finfine tamen konkeris la urbon, romia oficiro eniris laborejon de Arĥimedo kaj provis lin persvadi, disponigi sian servon al Romianoj kaj tiel savi sian vivon. Olda sciencisto komencis pridemandi la oficiron, kian celon postsekvas la romia militistaro. Romiano simplanime klarigis, ke temas pri konstanta plilarĝigo de la imperio. Tiam Arĥimedo respondis, ke li mem estas fakulo pri la cirkloj — kaj kiel tia li povas garantii, ke eĉ la plej granda cirklo ne estas pli perfekta ol la plej malgranda kiu eblas. ĉar la romia oficiro ne havis en sia maniko pli bonajn argumentojn por kontraŭstari filozofon
 
 kaj konstruiston, li solvis la problemon laŭ sia maniero, uzante sian glavon, per kiu li mortigis la fizikiston. Kiam ni en nia tempo legas tiun brile spritan elpensaĵon de ĉapek, ni gaje ridas pri la stulteco de la romia oficiro. Sed, en praktika vivo, preskaŭ ni ĉiuj pensas kaj agas ĝuste laŭ la sama mislogiko, supozante, ke la perfekteco de la cirklo kreskas per ĝia diametro. ŝtatestroj strebas, ke iliaj ŝtatoj kresku kaj ĉia malkre-sko de ĝia surfaco por ili estus la plej fatala katastrofo; entreprenistoj klopodas pligrandigi siajn entreprenojn kaj fari el ili verajn imperiojn. Same procedas religioj, same lingvoj, kulturoj, same ĉiu homa entreprenado kaj agado. Nur kiam ni
 
@@ -3975,7 +3972,7 @@ kaj kiu absolute ne tuŝas aliajn. Vi povas kreski vertikale multe pli ol horizo
 
 ”ĉu ni povus tion ilustri sur konkreta ekzemplo?” demandis Georgo, jam tute forgesante pri siaj ŝakfiguroj.
 
-”Bone, ni prenu unue la ŝtaton, kies militadon oni plej bo-ne konas. Kiel dirite, la pliparto de ŝtatestroj similas al la romia oficiro de ĉapek kaj provas pligrandigi la surfacon de sia ŝtato, eĉ je prezo de ĝenerala mizero por la civitanoj. Sed oni povus pligrandigi la ŝtaton ankaŭ ’vertikale’, tion mi ne opinias laŭvorte, per konstruado de pluretaĝaj domoj kaj aliaj konstruaĵoj. La vertikala dimensio de la ŝtato estas ĝia racii-go, ĝia administra, teknika, scienca, eduka kaj ĉiaspeca progreso kaj pli efika uzo de la donita surfaco. Se la ŝtato tiamaniere ’kreskas’, tio ĝenerale ne damaĝas la najbarajn ŝtatojn kaj tiel ne provokas konflikton kaj militon. Sed se pinte de la ŝtato troviĝus ne nur Ar˛imedo, kiu jam pensas tridimensie kaj ne nur dudimensie, kiel lia romia murdinto, se tie sidus vera filozofo, kiel proponis Platono en sia verko Respubliko, li invitus kaj akompanus siajn civitanojn al kvindimensia kresko, kresko en la spirito. Tia ŝtato eble ne apartenus al la teknike kaj ekonomie elstaraj, sed ĝiaj civitanoj vivus saĝan kaj feliĉan vivon. Tia ŝtato ne nur ne danĝerigus aliajn najbarajn ŝtatojn, ĝi elradius pacon kaj provokus pacan konduton an-kaŭ ĉe la aliaj. Sed niaj modernaj ŝtatoj estas simple tro grandaj kaj kompleksaj por povi kreski en la kvina, spirita dimensio. Eĉ en tri dimensioj, kiuj faras volumenon kaj simbolas
+”Bone, ni prenu unue la ŝtaton, kies militadon oni plej bo-ne konas. Kiel dirite, la pliparto de ŝtatestroj similas al la romia oficiro de ĉapek kaj provas pligrandigi la surfacon de sia ŝtato, eĉ je prezo de ĝenerala mizero por la civitanoj. Sed oni povus pligrandigi la ŝtaton ankaŭ ’vertikale’, tion mi ne opinias laŭvorte, per konstruado de pluretaĝaj domoj kaj aliaj konstruaĵoj. La vertikala dimensio de la ŝtato estas ĝia racii-go, ĝia administra, teknika, scienca, eduka kaj ĉiaspeca progreso kaj pli efika uzo de la donita surfaco. Se la ŝtato tiamaniere ’kreskas’, tio ĝenerale ne damaĝas la najbarajn ŝtatojn kaj tiel ne provokas konflikton kaj militon. Sed se pinte de la ŝtato troviĝus ne nur Arĥimedo, kiu jam pensas tridimensie kaj ne nur dudimensie, kiel lia romia murdinto, se tie sidus vera filozofo, kiel proponis Platono en sia verko Respubliko, li invitus kaj akompanus siajn civitanojn al kvindimensia kresko, kresko en la spirito. Tia ŝtato eble ne apartenus al la teknike kaj ekonomie elstaraj, sed ĝiaj civitanoj vivus saĝan kaj feliĉan vivon. Tia ŝtato ne nur ne danĝerigus aliajn najbarajn ŝtatojn, ĝi elradius pacon kaj provokus pacan konduton an-kaŭ ĉe la aliaj. Sed niaj modernaj ŝtatoj estas simple tro grandaj kaj kompleksaj por povi kreski en la kvina, spirita dimensio. Eĉ en tri dimensioj, kiuj faras volumenon kaj simbolas
 
 
 ankaŭ kvaliton kaj efikecon ili apenaŭ povas kreski. Kaj tiel ni jam tuŝis la duan problemon geometrian: proporcion kaj simetrion …”
@@ -4002,7 +3999,7 @@ kvankam ne tiel danĝeran musegon!” diris ridetante Georgo.
 
 ”Mi ne scias verdire, sed iel tiu nova dimensio ne konvenas por ĝia formo kaj naturo …” iom post iom elbuŝigis Georgo.
 
-”uste tiel estas. La misproporcio estas, kiu vin abomenigas kaj timigas. Kaj prave. Fenomenoj sen ĝusta proporcio estas danĝeraj por sia medio. Ili provokas timon — kaj timo provokas agreson kaj fine atakon. Vi havas militon pro manko de ĝusta proporcio! ĉu ne estas preskaŭ ĉiuj fenomenoj de nia moderna socio ekster la natura proporcio? Rigardu modernajn urbojn, rigardu niajn teknikajn istalaĵojn … ĉu ne estas jam simpla aŭtomobilo per sia nekontrolebla rapideco io evidente eksterproporcia kompare al la homa naturo kaj bezono? Ni vivas en misproporcia mondo, tial ni tendencas al angoro kaj agreso, al konstanta konfliktado kaj militado sub diversaj formoj. Eĉ la ŝtatoj mem havas eksterproporciajn dimensiojn. Vere bonaj ŝtatoj en nia mondo estas nur tiuj, kiuj el la antikva aŭ mezepoka tempoj konservis sian minia-turan grandecon: urbo kaj iom da ĉirkaŭaĵo. San Marino ne hazarde estas unu el la plej sukcesaj ŝtatoj de la monda historio: preskaŭ du jarmilojn sendependa, neniam havinta revolucion aŭ intercivitanan militon, sukcesinta eĉ kontraŭ grandaj imperioj, kiuj ĝin volis konkeri. Kaj ĝia grando estas monteto, ĝia popolo 50.000 da civitanoj — probable spiritaj idoj de Ar˛imedo …”
+”uste tiel estas. La misproporcio estas, kiu vin abomenigas kaj timigas. Kaj prave. Fenomenoj sen ĝusta proporcio estas danĝeraj por sia medio. Ili provokas timon — kaj timo provokas agreson kaj fine atakon. Vi havas militon pro manko de ĝusta proporcio! ĉu ne estas preskaŭ ĉiuj fenomenoj de nia moderna socio ekster la natura proporcio? Rigardu modernajn urbojn, rigardu niajn teknikajn istalaĵojn … ĉu ne estas jam simpla aŭtomobilo per sia nekontrolebla rapideco io evidente eksterproporcia kompare al la homa naturo kaj bezono? Ni vivas en misproporcia mondo, tial ni tendencas al angoro kaj agreso, al konstanta konfliktado kaj militado sub diversaj formoj. Eĉ la ŝtatoj mem havas eksterproporciajn dimensiojn. Vere bonaj ŝtatoj en nia mondo estas nur tiuj, kiuj el la antikva aŭ mezepoka tempoj konservis sian minia-turan grandecon: urbo kaj iom da ĉirkaŭaĵo. San Marino ne hazarde estas unu el la plej sukcesaj ŝtatoj de la monda historio: preskaŭ du jarmilojn sendependa, neniam havinta revolucion aŭ intercivitanan militon, sukcesinta eĉ kontraŭ grandaj imperioj, kiuj ĝin volis konkeri. Kaj ĝia grando estas monteto, ĝia popolo 50.000 da civitanoj — probable spiritaj idoj de Arĥimedo …”
 
 ”Ni devas diri vorton do ankaŭ pri simetrio,” proponis Georgo.
 
@@ -4023,7 +4020,7 @@ homoj. Se ili devas interparoli, ili ne troviĝas en simetria pozicio. islandano
 
 ”Sed kion fari rilate tion? Klare, ke pli malgranda devas sin adapti al la pli granda …” saĝumis Georgo.
 
-”Jes, tiel rezonas la idoj de la romia oficiro, se vi rememoras la satiron pri Ar˛imedo ĉe ĉapek. Sed ekzistas ankaŭ alia modelo. Vi povas enkonduki neŭtralan facile lerneblan lingvon, kiun lernu ili ambaŭ, Usonano samtiel kiel Islandano.
+”Jes, tiel rezonas la idoj de la romia oficiro, se vi rememoras la satiron pri Arĥimedo ĉe ĉapek. Sed ekzistas ankaŭ alia modelo. Vi povas enkonduki neŭtralan facile lerneblan lingvon, kiun lernu ili ambaŭ, Usonano samtiel kiel Islandano.
 
 Tiu investo ne kostas al ili multe, sed ili havas profiton gigantan. Ili subite troviĝas en simetria komunika situacio. Neniu el ili plu sentas frustron kaj malkontenton, kontraŭe, ĉiu havas bonan senton, ke ili samgrade investis al la komuna interparolo. Tio estas la saĝo de d-ro Zamenhof, kiu en la jaro 1887 lanĉis la de li inicitan ’internacian lingvon’, Esperanton.
 
@@ -4046,7 +4043,7 @@ Li diversteme kresku vertikalen kaj fine ankaŭ en la kvina, spirita dimensio. T
 
 apartenantojn de aliaj medioj kaj nacioj, ja li kun ĉiuj paren-cas sur la nivelo kosmopolita kaj tion esprimas per lingvo internacia. Tia homo povas serioze pensi kaj agi por la paco.
 
-Aliaj povas nur ripeti plaĉajn sloganojn kaj en praktiko tamen agi laŭ la maniero de la romia oficiro mortiginta Ar˛imedon …”
+Aliaj povas nur ripeti plaĉajn sloganojn kaj en praktiko tamen agi laŭ la maniero de la romia oficiro mortiginta Arĥimedon …”
 
 
 Ili ne plu estis solaj. ĉirkaŭ ili kolektiĝis ĉiuj aliaj adeptoj de la filozofia seminario ĉemara.
@@ -4064,7 +4061,7 @@ F I N O
 
 Pri la aŭtoro
 
-V Oôlak naskiĝis 1947-a en la urbo Slovenj Gradec en
+V Oŝlak naskiĝis 1947-a en la urbo Slovenj Gradec en
 
 Slovenio. Post studado de politikaj sciencoj en Labako
 

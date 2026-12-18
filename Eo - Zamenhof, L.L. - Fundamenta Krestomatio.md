@@ -1,108 +1,90 @@
 gin plene egale; kaj
 
-por ke ˆciuj povu uzi la lingvon egale, estas necese, ke ekzistu iaj modeloj, gvidaj por ˆciuj. Tio ˆci estas la ka˘
+por ke ĉiuj povu uzi la lingvon egale, estas necese, ke ekzistu iaj modeloj, gvidaj por ĉiuj. Tio ĉi estas la kaŭ
 
 uzo, pro kiu, cedante al la peto de multaj esperantistoj, mi eldonis la Fundamentan
 
-Kreslomation, kiu povos servi al ˆciuj kiel modelo de esperanta stilo kaj gardi la lingvon de pereiga disfalo je diversaj dialektoj.
+Kreslomation, kiu povos servi al ĉiuj kiel modelo de esperanta stilo kaj gardi la lingvon de pereiga disfalo je diversaj dialektoj.
 
-Lerni la lingvon ˆciu povas la˘
+Lerni la lingvon ĉiu povas laŭ
 
-u ˆciuj libroj, kiujn li deziros; sed ˆcar multaj esperantaj libroj estas
+u ĉiuj libroj, kiujn li deziros; sed ĉar multaj esperantaj libroj estas
 
-verkitaj de personoj, kiuj ankora˘
+verkitaj de personoj, kiuj ankoraŭ
 
-u ne posedas bone la lingvon Esperanto, kaj komencanta esperantisto ne povus rilati al ili sufiˆce kritike, tial estas dezirinde, ke ˆciu, anta˘
+u ne posedas bone la lingvon Esperanto, kaj komencanta esperantisto ne povus rilati al ili sufiĉe kritike, tial estas dezirinde, ke ĉiu, antaŭ
 
 u ol komenci la legadon de la
 
-esperanta literaturo, tralegu atente la Fundamentan Kreslomation. Ne deprenante de la lernanto la eblon kritike proprigi al si ˆciujn riˆcigojn kaj regule faritajn perfektigojn, kiujn li trovas en la literaturo, la Fundamenta Krestomatio por ˆciam gardos lin de blinda kaj senkritika alproprigo de stilo erara.
+esperanta literaturo, tralegu atente la Fundamentan Kreslomation. Ne deprenante de la lernanto la eblon kritike proprigi al si ĉiujn riĉigojn kaj regule faritajn perfektigojn, kiujn li trovas en la literaturo, la Fundamenta Krestomatio por ĉiam gardos lin de blinda kaj senkritika alproprigo de stilo erara.
 
-Atentan tralegon de la Fundamenta Krestomatio mi rekomendas al ˆciu, kiu volas skribe a˘
+Atentan tralegon de la Fundamenta Krestomatio mi rekomendas al ĉiu, kiu volas skribe aŭ
 
 u
 
-parole uzi la lingvon Esperanto. Sed precipe atentan kaj kelkfojan tralegon de tiu ˆ
+parole uzi la lingvon Esperanto. Sed precipe atentan kaj kelkfojan tralegon de tiu ĉi libro mi
 
-ci libro mi
+rekomendas al tiuj, kiuj deziras eldoni verkojn en Esperanto; ĉar tiu, kiu eldonas verkon en
 
-rekomendas al tiuj, kiuj deziras eldoni verkojn en Esperanto; ˆcar tiu, kiu eldonas verkon en
+Esperanto, ne koniĝinte antaŭ
 
-Esperanto, ne koniˆ
-
-ginte anta˘
-
-ue fundamente kun la spirito kaj la modela stilo de tiu ˆci lingvo,
+ue fundamente kun la spirito kaj la modela stilo de tiu ĉi lingvo,
 
 alportas al nia afero ne utilon, sed rektan malutilon.
 
-ˆ
+Ĉiuj artikoloj en la Fundamenta Krestomatio estas aŭ
 
-Ciuj artikoloj en la Fundamenta Krestomatio estas a˘
-
-u skribitaj de mi mem, a˘
+u skribitaj de mi mem, aŭ
 
 u — se ili estas
 
-skribitaj de aliaj personoj — ili estas korektitaj de mi en tia grado, ke la stilo en ili ne deflankiˆ
-
-gu
+skribitaj de aliaj personoj — ili estas korektitaj de mi en tia grado, ke la stilo en ili ne deflankiĝu
 
 de la stilo, kiun mi mem uzas.
 
 L. L. Zamenhof,
 
-A˘
+Aŭ
 
 utoro de la lingvo Esperanto.
 
 Varsovio, en .
 
-Anta˘
+Antaŭ
 
 
-Mi trarigardis denove la tutan Krestomation, kaj mi forigis el ˆ
+Mi trarigardis denove la tutan Krestomation, kaj mi forigis el ĝi ĉiujn preserarojn, kiujn mi trovis.
 
-gi ˆciujn preserarojn, kiujn mi trovis.
+Dum la trarigardado mi trovis diversajn esprimojn, kiuj siatempe ŝajnis al mi bonaj, sed kiuj nun al mi ne plaĉas kaj kiujn mi volonte ŝanĝus; mi tamen tion ĉi ne faris, ĉar mi estas konvinkita, ke por
 
-Dum la trarigardado mi trovis diversajn esprimojn, kiuj siatempe ˆsajnis al mi bonaj, sed kiuj nun al mi ne plaˆcas kaj kiujn mi volonte ˆsanˆ
-
-gus; mi tamen tion ˆci ne faris, ˆcar mi estas konvinkita, ke por
-
-verko, kiu havas la celon subtenadi unuformecon de stilo inter ˆciuj esperantistoj, severa konstanteco estas multe pli grava, ol plena perfekteco, kaj la utilo de la faritaj ˆsanˆ
-
-goj estus multe pli malgranda
+verko, kiu havas la celon subtenadi unuformecon de stilo inter ĉiuj esperantistoj, severa konstanteco estas multe pli grava, ol plena perfekteco, kaj la utilo de la faritaj ŝanĝoj estus multe pli malgranda
 
 
-gojn la˘
+gojn laŭ
 
 u
 
-mia plej nova opinio a˘
+mia plej nova opinio aŭ
 
 
 senvalorigis la malnovan.
 
 
-Car la Krestomatio enhavas tre grandan kvanton da materialo, kiu estis verkita en diversaj tempoj kaj de diversaj a˘
+Car la Krestomatio enhavas tre grandan kvanton da materialo, kiu estis verkita en diversaj tempoj kaj de diversaj aŭ
 
-utoroj, tial ne estas mirinde, ke en la libro troviˆ
-
-gas kelkaj vortoj a˘
+utoroj, tial ne estas mirinde, ke en la libro troviĝas kelkaj vortoj aŭ
 
 u esprimoj, kiuj
 
-ne en ˆciuj lokoj sonas absolute egale (ekzemple: Jesuo kaj Jezo, Kanadujo kaj Kanado, iri returnen kaj returne k. t. p.). ˆ
-
-Car ne venis ankora˘
+ne en ĉiuj lokoj sonas absolute egale (ekzemple: Jesuo kaj Jezo, Kanadujo kaj Kanado, iri returnen kaj returne k. t. p.). Ĉar ne venis ankoraŭ
 
 u la tempo, por diri la lastan vorton pri tiuj dubaj formoj,
 
-tial mi preferis ne tuˆsi tiujn duoblajn formojn, sed rigardi amba˘
+tial mi preferis ne tuŝi tiujn duoblajn formojn, sed rigardi ambaŭ
 
 u formojn kiel egale bonajn kaj
 
-uzeblajn la˘
+uzeblajn laŭ
 
 u la libera elekto de la uzantoj.
 
@@ -137,34 +119,28 @@ Enhavo
 7. Nur unu vorton! . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 
-8. La porcio da glaciaˆ
-
-o . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+8. La porcio da glaciaĵo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 
 1. Nokto
 
 De Enbe el Odeso1
 
-Tiu ˆci rakonto aperis en LE de Majo kaj .
+Tiu ĉi rakonto aperis en LE de Majo kaj .
 
-Trankvila stela nokto kaj trankvila senlima maro. Kun meza rapideco ˆsovas sin sur la mara
+Trankvila stela nokto kaj trankvila senlima maro. Kun meza rapideco ŝovas sin sur la mara
 
-ebenaˆo, unu post alia, tri hispanaj “karaveloj” de la XV centjaro. Mizeraj, facile rompeblaj ˆsipoj; ˆsipanaron oni ne vidas: ˆ
+ebenaĵo, unu post alia, tri hispanaj “karaveloj” de la XV centjaro. Mizeraj, facile rompeblaj ŝipoj; ŝipanaron oni ne vidas: ĝi jam longe dormas; sur la ferdekoj oni vidas nur la senmovajn gardstarantojn. Sed nur en la meza ŝipo, kiu portas sur la rando la surskribon “Santa Maria” kaj admiralan flagon sur la masto, en la malvasta kajuto brulas lumo, kaj apud la tablo, kovrita de geografiaj kartoj, sidas en profunda meditado la granda admiralo de Hispanujo, Kristoforo Kolumbo. Dormo
 
-gi jam longe dormas; sur la ferdekoj oni vidas nur la senmovajn gardstarantojn. Sed nur en la meza ˆsipo, kiu portas sur la rando la surskribon “Santa Maria” kaj admiralan flagon sur la masto, en la malvasta kajuto brulas lumo, kaj apud la tablo, kovrita de geografiaj kartoj, sidas en profunda meditado la granda admiralo de Hispanujo, Kristoforo Kolumbo. Dormo
+ne volas tuŝi liajn okulojn. Jam la duan nokton la admiralo ne kuŝigas sin, la duan tagon turmentas lin unu sama premanta penso. Ankoraŭ
 
-ne volas tuˆsi liajn okulojn. Jam la duan nokton la admiralo ne kuˆsigas sin, la duan tagon turmentas lin unu sama premanta penso. Ankora˘
+u du tagoj — kaj, se li ne renkontos teron, la ŝipoj iros returne
 
-u du tagoj — kaj, se li ne renkontos teron, la ˆsipoj iros returne
+Hispanujon. Hieraŭ
 
-Hispanujon. Hiera˘
+u la ŝipanaro arogante sciigis, ke ĝi ne volas iri plu, kaj kun granda malfacileco
 
-u la ˆsipanaro arogante sciigis, ke ˆ
-
-gi ne volas iri plu, kaj kun granda malfacileco
-
-1 Enbe, pse˘
+1 Enbe, pseŭ
 
 udonimo de Nikolao Borovko (1863-1913).
 
@@ -173,122 +149,94 @@ udonimo de Nikolao Borovko (1863-1913).
 Nokto
 
 
-la admiralo elpetis de ˆ
-
-gi limtempon de tri tagoj. La suno malleviˆ
-
-gis kaj denove leviˆ
-
-gis, — anta˘
+la admiralo elpetis de ĝi limtempon de tri tagoj. La suno malleviĝis kaj denove leviĝis, — antaŭ
 
 u
 
-li etendis sin tiu sama senlima ebenaˆo da trankvila mistera akvo. Estas vero, ke hodia˘
+li etendis sin tiu sama senlima ebenaĵo da trankvila mistera akvo. Estas vero, ke hodiaŭ
 
 u la maro
 
-alportis du verdajn branˆcetojn, ian pikan arbetaˆon, tabulon kaj rabotitan bastoneton — sendubajn signojn de proksimeco de tero. Anka˘
+alportis du verdajn branĉetojn, ian pikan arbetaĵon, tabulon kaj rabotitan bastoneton — sendubajn signojn de proksimeco de tero. Ankaŭ
 
-u sen tio ˆci li scias, ke tero sin trovas anta˘
+u sen tio ĉi li scias, ke tero sin trovas antaŭ
 
-u li, ke tiu ˆci tero
+u li, ke tiu ĉi tero
 
-estas proksima, sed ˆcu li havos tempon veni al ˆ
-
-gi en tiuj ˆci du tagoj? ˆ
-
-Guste anta˘
+estas proksima, sed ĉu li havos tempon veni al ĝi en tiuj ĉi du tagoj? Ĝuste antaŭ
 
 u unu monato li
 
-renkontis ion similan je rompita masto: la mara fluo forportis ˆ
+renkontis ion similan je rompita masto: la mara fluo forportis ĝin malproksimen; post kelkaj tagoj
 
-gin malproksimen; post kelkaj tagoj
+— akvokreskaĵon kaj unu eĉ kun viva kankro, kaj birdojn oni vidis ankoraŭ
 
-— akvokreskaˆon kaj unu eˆc kun viva kankro, kaj birdojn oni vidis ankora˘
-
-u anta˘
+u antaŭ
 
 u du semajnoj. La
 
-tero, kompreneble, estas proksima, eble en la interspaco de nur kelkaj tagoj da vojo, sed kie preni tiujn ˆci kelkajn tagojn? Kaj ankora˘
+tero, kompreneble, estas proksima, eble en la interspaco de nur kelkaj tagoj da vojo, sed kie preni tiujn ĉi kelkajn tagojn? Kaj ankoraŭ
 
-u anta˘
+u antaŭ
 
 u tri horoj la admiralo kaj kontrolisto de la ekspedicio,
 
-Rodrigo Sanchez, vidis sur la maro iajn briletantajn lumetojn, sed la ˆsipoj, kompreneble, venis jam al tiu loko, kie la lumoj estis viditaj, — kaj ˆciam ankora˘
+Rodrigo Sanchez, vidis sur la maro iajn briletantajn lumetojn, sed la ŝipoj, kompreneble, venis jam al tiu loko, kie la lumoj estis viditaj, — kaj ĉiam ankoraŭ
 
-u oni ne vidas la atendatan bordon. Sufiˆce
+u oni ne vidas la atendatan bordon. Sufiĉe
 
-da eraroj: jam du fojojn, la 25-an de Septembro kaj la 7-an de Oktobro, ili eraris, vidante imagatan teron, kaj amba˘
+da eraroj: jam du fojojn, la 25-an de Septembro kaj la 7-an de Oktobro, ili eraris, vidante imagatan teron, kaj ambaŭ
 
-u fojojn tiuj ˆci eraroj terure influis la ˆsipanaron. Hodia˘
+u fojojn tiuj ĉi eraroj terure influis la ŝipanaron. Hodiaŭ
 
 u la tutan tagon la admiralo
 
-estis forte ekscitita, kaj nur la fiereco ne permesis al li pasigi la tutan tagon sur la ferdeko, avide celante la rigardon en la puran horizonton. Kaj anta˘
+estis forte ekscitita, kaj nur la fiereco ne permesis al li pasigi la tutan tagon sur la ferdeko, avide celante la rigardon en la puran horizonton. Kaj antaŭ
 
-u unu horo, ˆetinte la lastan rigardon, plenan
+u unu horo, ĵetinte la lastan rigardon, plenan
 
-de muta malespero, sur la malluman mason da akvo, li kun kaˆsita turmentiˆ
+de muta malespero, sur la malluman mason da akvo, li kun kaŝita turmentiĝo deiris en sian kajuton.
 
-go deiris en sian kajuton.
+Ankoraŭ
 
-Ankora˘
+u 48 horoj — kaj ĉio estas perdita!
 
-u 48 horoj — kaj ˆcio estas perdita!
-
-Jes, ˆcio estas perdita. Rompita, neniigita, polvigita estas la granda celo de lia vaga vivo. Oni ne 1.
+Jes, ĉio estas perdita. Rompita, neniigita, polvigita estas la granda celo de lia vaga vivo. Oni ne 1.
 
 Nokto
 
 
-povas iri, se la piedoj estas ligitaj, oni ne povas batali, se oni elˆsiras el la manoj la lastan batalilon.
+povas iri, se la piedoj estas ligitaj, oni ne povas batali, se oni elŝiras el la manoj la lastan batalilon.
 
-La ˆcielon kaj la homojn li povas voki kiel atestantojn, ke li faris ˆcion, kion li povis kaj devis fari.
+La ĉielon kaj la homojn li povas voki kiel atestantojn, ke li faris ĉion, kion li povis kaj devis fari.
 
-Kiam en lia kapo plene formiˆ
+Kiam en lia kapo plene formiĝis la plano de lia entrepreno, li estis vigla, plena de fortoj kvardekok-jara viro, — kaj nur nun, kiam grizeco dense arĝentigis liajn harojn, kiam li havas jam la aĝon
 
-gis la plano de lia entrepreno, li estis vigla, plena de fortoj kvardekok-jara viro, — kaj nur nun, kiam grizeco dense arˆ
+de 66 jaroj, nur nun li ricevis la eblon alpaŝi al la efektivigo de tiu ĉi plano. Tutan serion da jaroj li sendekliniĝe iris al la elektita celo, kaj ne estis tago, en kiu li ne pensis pri ĝi, kaj ne estis ofero, kiun
 
-gentigis liajn harojn, kiam li havas jam la aˆ
+li ne alportus por ĝi. Li venkis ĉiujn malhelpojn, kiujn tiel malavare prezentis al li la kruela sorto,
 
-gon
+li venkis eĉ la tempon mem. Preskaŭ
 
-de 66 jaroj, nur nun li ricevis la eblon alpaˆsi al la efektivigo de tiu ˆci plano. Tutan serion da jaroj li sendekliniˆ
+u sepdekjara maljunulo, li enportis en sian aferon freŝecon de
 
-ge iris al la elektita celo, kaj ne estis tago, en kiu li ne pensis pri ˆ
+la plej bonaj jaroj de juneco, kaj kun heroa trankvileco li komencis la ekspedicion, kiu ektimigis eĉ la kuraĝajn maristojn de Palos. Li faris ĉion de sia flanko, kaj nun li estas preta pensi, ke super li pendas ia malbeno. Travivi tion, kion li travivis, penante pri la efektivigo de siaj planoj — estis jam tro multe; sed esti sur la vojo al ilia efektivigo, trairi naŭ
 
-gi, kaj ne estis ofero, kiun
+u dekonojn de tiu ĉi vojo kaj ekiri returnen,
 
-li ne alportus por ˆ
-
-gi. Li venkis ˆciujn malhelpojn, kiujn tiel malavare prezentis al li la kruela sorto,
-
-li venkis eˆc la tempon mem. Preska˘
-
-u sepdekjara maljunulo, li enportis en sian aferon freˆsecon de
-
-la plej bonaj jaroj de juneco, kaj kun heroa trankvileco li komencis la ekspedicion, kiu ektimigis eˆc la kuraˆ
-
-gajn maristojn de Palos. Li faris ˆcion de sia flanko, kaj nun li estas preta pensi, ke super li pendas ia malbeno. Travivi tion, kion li travivis, penante pri la efektivigo de siaj planoj — estis jam tro multe; sed esti sur la vojo al ilia efektivigo, trairi na˘
-
-u dekonojn de tiu ˆci vojo kaj ekiri returnen,
-
-nenion farinte — tio ˆci estis tro multe eˆc por liaj fortoj! Tio ˆci estis nea˘
+nenion farinte — tio ĉi estis tro multe eĉ por liaj fortoj! Tio ĉi estis neaŭ
 
 udita, nekredebla moko de
 
-la sorto, tio ˆci estis bato, kiu estis kapabla rompi eˆc lin!
+la sorto, tio ĉi estis bato, kiu estis kapabla rompi eĉ lin!
 
-Kaj en la malvasta kajuto de “Santa Maria” en tiu ˆci turmenta nokto la admiralo en pensoj travivis sian tutan pasintan vivon. Oni diras, ke se homo komencas rememori sian tutan travivitaˆon, tio ˆci estas signo de lia proksima morto. Al li anka˘
+Kaj en la malvasta kajuto de “Santa Maria” en tiu ĉi turmenta nokto la admiralo en pensoj travivis sian tutan pasintan vivon. Oni diras, ke se homo komencas rememori sian tutan travivitaĵon, tio ĉi estas signo de lia proksima morto. Al li ankaŭ
 
-u minacas morto, se ne fizika, tiam ankora˘
+u minacas morto, se ne fizika, tiam ankoraŭ
 
 u pli terura —
 
-morala. Povas esti, ke pro tio ˆci li senvole turnas sin anta˘
+morala. Povas esti, ke pro tio ĉi li senvole turnas sin antaŭ
 
 uen. Jen li, plej maljuna el la kvar infanoj
 
@@ -297,137 +245,83 @@ uen. Jen li, plej maljuna el la kvar infanoj
 Nokto
 
 
-de Dominiko Kolumbo, itala komercisto de drapoj, estante ankora˘
+de Dominiko Kolumbo, itala komercisto de drapoj, estante ankoraŭ
 
-u preska˘
+u preskaŭ
 
 u infano, la unuan fojon
 
-iras en la maron. Li ˆus forlasis la universitaton, li, dekkvarjara gracia bela knabo. Li veturas sur italaj ˆsipoj en Malgrand-Azion, Anglujon, Portugalujon, al la bordo de Gvineo. La vojaˆ
+iras en la maron. Li ĵus forlasis la universitaton, li, dekkvarjara gracia bela knabo. Li veturas sur italaj ŝipoj en Malgrand-Azion, Anglujon, Portugalujon, al la bordo de Gvineo. La vojaĝoj disvolvas
 
-goj disvolvas
+lian fortan naturan saĝon kaj kun la jaroj ellaboras el li bravan mariston. La Genua respubliko konas
 
-lian fortan naturan saˆ
+lin, kiel bonan mariston, kaj en la milito kun Venecio ĝi faras lmandanto de galeroj. Lia nomo
 
-gon kaj kun la jaroj ellaboras el li bravan mariston. La Genua respubliko konas
-
-lin, kiel bonan mariston, kaj en la milito kun Venecio ˆ
-
-gi faras lmandanto de galeroj. Lia nomo
-
-estas sufiˆce konata en Italujo, kaj la Neapola reˆ
-
-go faras lin estro de la ekspedicio kontra˘
+estas sufiĉe konata en Italujo, kaj la Neapola reĝo faras lin estro de la ekspedicio kontraŭ
 
 u la piratoj
 
-de Tuniso. Kun sia kutima kuraˆ
+de Tuniso. Kun sia kutima kuraĝo li kondukas siajn ŝipojn kontraŭ
 
-go li kondukas siajn ˆsipojn kontra˘
+u la sovaĝaj korsaroj. Sed la
 
-u la sovaˆ
-
-gaj korsaroj. Sed la
-
-ˆsipanaro montriˆ
-
-gas ne inda je sia estro: ˆ
-
-gi timas la rabistojn, kaj jam anta˘
+ŝipanaro montriĝas ne inda je sia estro: ĝi timas la rabistojn, kaj jam antaŭ
 
 u la bordo de Berberujo
 
 
-gi faras ribelon. La ˆsipanoj postulas, ke oni iru returnen. La estro de la ekspedicio konsentas plenumi ilian postulon; li levas la velojn; la ˆsipanoj, konvinkitaj, ke ili iras returnen, trankviliˆ
+gi faras ribelon. La ŝipanoj postulas, ke oni iru returnen. La estro de la ekspedicio konsentas plenumi ilian postulon; li levas la velojn; la ŝipanoj, konvinkitaj, ke ili iras returnen, trankviliĝas,
 
-gas,
+ka la sekvantan matenon ili kun miro ekvidas la bordon de Afriko. Tiel pasas dudek jaroj, plenaj de vojaĝoj, ventegoj, renkontoj, aventuroj, — pasas preskaŭ
 
-ka la sekvantan matenon ili kun miro ekvidas la bordon de Afriko. Tiel pasas dudek jaroj, plenaj de vojaˆ
+u nerimarkite. Havante la aĝon de tridek
 
-goj, ventegoj, renkontoj, aventuroj, — pasas preska˘
+kvar jaroj, en la tuta floro de siaj fortoj, li venas Lisabonon. Tie li laboras super kartoj kaj globoj geografiaj, kiuj turnas sur sin la atenton de la instruita mondo, korespondas kun instruituloj. Poste li denove estas sur la maro: li naĝas al la malproksimaj bordoj de Islando. Reveninte Lisabonon,
 
-u nerimarkite. Havante la aˆ
+li diras al fraŭ
 
-gon de tridek
+ulino Felipa Perestrello tion, kion li jam longe sentas, kiam li ŝin renkontas: ke li
 
-kvar jaroj, en la tuta floro de siaj fortoj, li venas Lisabonon. Tie li laboras super kartoj kaj globoj geografiaj, kiuj turnas sur sin la atenton de la instruita mondo, korespondas kun instruituloj. Poste li denove estas sur la maro: li naˆ
+ŝin amas. Fraŭ
 
-gas al la malproksimaj bordoj de Islando. Reveninte Lisabonon,
+ulino Felipa sentas tion saman: la majesta figuro de la kuraĝa maristo, lia nekaŝita
 
-li diras al fra˘
-
-ulino Felipa Perestrello tion, kion li jam longe sentas, kiam li ˆsin renkontas: ke li
-
-ˆsin amas. Fra˘
-
-ulino Felipa sentas tion saman: la majesta figuro de la kuraˆ
-
-ga maristo, lia nekaˆsita
-
-rigardo, kiu brilas per tia mirinda fajro, lia nobla elokventeco — ˆcio en tiu ˆci neordinara persono de 1.
+rigardo, kiu brilas per tia mirinda fajro, lia nobla elokventeco — ĉio en tiu ĉi neordinara persono de 1.
 
 Nokto
 
 
-longe profunde frapis ˆsian imagon. Kaj ˆsi fariˆ
+longe profunde frapis ŝian imagon. Kaj ŝi fariĝas lia edzino. En tiu tempo jam en lia kapo komencas
 
-gas lia edzino. En tiu tempo jam en lia kapo komencas
+formiĝi la plano de lia granda entrepreno. La patrino de lia edzino transdonas al li la kartojn kaj tagolibrojn de sia mortinta edzo, Bartolomeo Munhiz Perestrello, gubernatoro de la insulo Porto-Santo, kaj ŝi ne povas kompreni tiun ĝojon, kiun kaŭ
 
-formiˆ
+uzas al ŝia bofilo la amaso da flaviĝintaj paperoj.
 
-gi la plano de lia granda entrepreno. La patrino de lia edzino transdonas al li la kartojn kaj tagolibrojn de sia mortinta edzo, Bartolomeo Munhiz Perestrello, gubernatoro de la insulo Porto-Santo, kaj ˆsi ne povas kompreni tiun ˆ
+Kaj dume por li tio ĉi estas tuta trezoro, kaj li tutajn tagojn sidas super ili kaj kun ĝojo trovas
 
-gojon, kiun ka˘
-
-uzas al ˆsia bofilo la amaso da flaviˆ
-
-gintaj paperoj.
-
-Kaj dume por li tio ˆci estas tuta trezoro, kaj li tutajn tagojn sidas super ili kaj kun ˆ
-
-gojo trovas
-
-en ili jesigon de liaj teoriaj supozoj. En tiu ˆci sama tempo li da˘
+en ili jesigon de liaj teoriaj supozoj. En tiu ĉi sama tempo li daŭ
 
 urigas labori super siaj kartoj,
 
-partoprenas en la portugalaj ekspedicioj al la bordo de Gvineo, ˆcion a˘
+partoprenas en la portugalaj ekspedicioj al la bordo de Gvineo, ĉion aŭ
 
-uskultas, ˆciujn eldemandas,
+uskultas, ĉiujn eldemandas,
 
-korespondas kun sia instruita amiko Pa˘
+korespondas kun sia instruita amiko Paŭ
 
 ulo Toscanelli, al kies leteroj li tiom multe dankas. Poste la
 
-malgranda familio forlasas Lisabonon kaj transloˆ
+malgranda familio forlasas Lisabonon kaj transloĝiĝas sur la insulon Porto-Santo. Tie ĉi li konstante
 
-giˆ
+renkontiĝas kun vojaĝantoj, kiuj veturas al la bordo de Gvineo aŭ
 
-gas sur la insulon Porto-Santo. Tie ˆci li konstante
+u revenas de ĝi, kaj iliaj komunikoj,
 
-renkontiˆ
+la interparoloj kun ili ĉiam pli kaj pli ekflamigas lin. Lia multjare ellaborita projekto jam ricevis precizajn, difinitajn formojn: siajn supozojn, naskitajn per la legado de Aristotelo, Plinio, Strabono, li fortigis per multo da faktoj, kiujn li kolektis; la karto de Toscanelli, kiun tiu ĉi alsendis al li, tute konsentas kun liaj konkludoj. Ĉio estas klara kiel tago: kiu havos sufiĉe da kuraĝo, por tratranĉi la
 
-gas kun vojaˆ
+misteran maron, kiu etendas sin post la Gibraltara pordego, tiu trovos la serĉatan plej proksiman vojon al Hindujo. Li havos por tio ĉi sufiĉe da kuraĝo, sed li ne havas la materialajn rimedojn. Oni
 
-gantoj, kiuj veturas al la bordo de Gvineo a˘
-
-u revenas de ˆ
-
-gi, kaj iliaj komunikoj,
-
-la interparoloj kun ili ˆciam pli kaj pli ekflamigas lin. Lia multjare ellaborita projekto jam ricevis precizajn, difinitajn formojn: siajn supozojn, naskitajn per la legado de Aristotelo, Plinio, Strabono, li fortigis per multo da faktoj, kiujn li kolektis; la karto de Toscanelli, kiun tiu ˆci alsendis al li, tute konsentas kun liaj konkludoj. ˆ
-
-Cio estas klara kiel tago: kiu havos sufiˆce da kuraˆ
-
-go, por tratranˆci la
-
-misteran maron, kiu etendas sin post la Gibraltara pordego, tiu trovos la serˆcatan plej proksiman vojon al Hindujo. Li havos por tio ˆci sufiˆce da kuraˆ
-
-go, sed li ne havas la materialajn rimedojn. Oni
-
-devas trovi tiujn ˆci rimedojn, oni devas trovi fortan manon, kiu povus subteni lin. Jen kial li denove venas Lisabonon, — kaj de tiu ˆci minuto komenciˆ
-
-gas la granda dramo, kiu da˘
+devas trovi tiujn ĉi rimedojn, oni devas trovi fortan manon, kiu povus subteni lin. Jen kial li denove venas Lisabonon, — kaj de tiu ĉi minuto komenciĝas la granda dramo, kiu daŭ
 
 uras tutan serion da
 
@@ -438,330 +332,210 @@ Nokto
 
 jaroj.
 
-Jen li, modeste vestita alilandulo, metas sian projekton al la favora trarigardo de lia reˆ
+Jen li, modeste vestita alilandulo, metas sian projekton al la favora trarigardo de lia reĝa moŝto, la
 
-ga moˆsto, la
+reĝo de Portugalujo. Tio ĉi estas lia unua paŝo sur tiu pikaĵa vojo, sur kiun kondukis lin la malfeliĉo esti naskita neordinara homo. La sorto volas, ke li, kiu tiel bone ellernis la maron kun ĝiaj ondegoj
 
-reˆ
+kaj ventegoj, akiru ankoraŭ
 
-go de Portugalujo. Tio ˆci estas lia unua paˆso sur tiu pikaˆa vojo, sur kiun kondukis lin la malfeliˆco esti naskita neordinara homo. La sorto volas, ke li, kiu tiel bone ellernis la maron kun ˆ
+u pli gravan scion — scion de la homoj. Lia reĝa moŝto, Johano II de
 
-giaj ondegoj
+Portugalujo, ekinteresiĝis je la propono de la malriĉa Genuano kaj difinas komision por trarigardo de
 
-kaj ventegoj, akiru ankora˘
+tia neaŭ
 
-u pli gravan scion — scion de la homoj. Lia reˆ
+udita projekto. Forta eraro: kion povas kompreni en tio ĉi tiu ĉi komisio? Ĝi estas dispremita
 
-ga moˆsto, Johano II de
+de ĝia grandeco, kaj al la reĝo oni raportas, ke la projekto de la Genuano Kristoforo Kolumbo estas
 
-Portugalujo, ekinteresiˆ
+sensenca kaj meritas nenian atenton. Kun tio ĉi li povas ankoraŭ
 
-gis je la propono de la malriˆca Genuano kaj difinas komision por trarigardo de
+u paciĝi: li laboris super sia projekto
 
-tia nea˘
+ne kun la celo konvinki pri ĝia efektivigebleco malsaĝulojn. Sed kiam la reĝo, ne metinte atenton
 
-udita projekto. Forta eraro: kion povas kompreni en tio ˆci tiu ˆci komisio? ˆ
-
-Gi estas dispremita
-
-de ˆ
-
-gia grandeco, kaj al la reˆ
-
-go oni raportas, ke la projekto de la Genuano Kristoforo Kolumbo estas
-
-sensenca kaj meritas nenian atenton. Kun tio ˆci li povas ankora˘
-
-u paciˆ
-
-gi: li laboris super sia projekto
-
-ne kun la celo konvinki pri ˆ
-
-gia efektivigebleco malsaˆ
-
-gulojn. Sed kiam la reˆ
-
-go, ne metinte atenton
-
-sur la raporton de la komisio, malaltiˆ
-
-gas al ˆstelado, kiam li, postulinte liajn paperojn kvaza˘
+sur la raporton de la komisio, malaltiĝas al ŝtelado, kiam li, postulinte liajn paperojn kvazaŭ
 
 u por
 
-persona trarigardo, sekrete, sen lia scio preparas ekspedicion, — li estas profunde indignigita. Nur unu fojon la sorto batalas por li: ventego apena˘
+persona trarigardo, sekrete, sen lia scio preparas ekspedicion, — li estas profunde indignigita. Nur unu fojon la sorto batalas por li: ventego apenaŭ
 
-u ne dronigis la ˆsipojn, kiuj volis ˆsteli lian gloron,
+u ne dronigis la ŝipojn, kiuj volis ŝteli lian gloron,
 
-kaj la timema ekspedicio venas returnen. Lia indigno estas senlima; neniam lia kredo je homoj, je ilia honesteco ricevis tian fortan frapon. Kaj kiam la reˆ
-
-go, komprenanta, kiu staras anta˘
+kaj la timema ekspedicio venas returnen. Lia indigno estas senlima; neniam lia kredo je homoj, je ilia honesteco ricevis tian fortan frapon. Kaj kiam la reĝo, komprenanta, kiu staras antaŭ
 
 u li,
 
-proponas al li denove komenci traktadon, li fiere rifuzas ˆciajn komunikiˆ
+proponas al li denove komenci traktadon, li fiere rifuzas ĉiajn komunikiĝojn kun tia reĝo. Ne, jam
 
-gojn kun tia reˆ
-
-go. Ne, jam
-
-pli bona estas malriˆcegeco kaj nekonateco, ol esti tiel malhoneste trompata ankora˘
+pli bona estas malriĉegeco kaj nekonateco, ol esti tiel malhoneste trompata ankoraŭ
 
 u dek fojojn. Li
 
-rifuzas, kaj se ne venus la morto de la edzino, kiu lasas al li malgrandan filon, li trankvile paciˆ
-
-gus
+rifuzas, kaj se ne venus la morto de la edzino, kiu lasas al li malgrandan filon, li trankvile paciĝus
 
 1.
 
 Nokto
 
 
-kun tiu ˆci unua malsukceso. Sed anka˘
+kun tiu ĉi unua malsukceso. Sed ankaŭ
 
-u tiun ˆci baton li elportas kun tia sama vireco, kun kia li
+u tiun ĉi baton li elportas kun tia sama vireco, kun kia li
 
-renkontadis kaj elportadis la marajn ventegojn. Tiam li rememoras, ke li estas Genuano, kaj li forlasas Portugalujon, por proponi la efektivigon de sia granda plano al tiu, kiu la plej multe tion ˆci meritas — al sia patrujo.
+renkontadis kaj elportadis la marajn ventegojn. Tiam li rememoras, ke li estas Genuano, kaj li forlasas Portugalujon, por proponi la efektivigon de sia granda plano al tiu, kiu la plej multe tion ĉi meritas — al sia patrujo.
 
-Kaj jen li denove estas en la patrujo. Multo da jaroj pasis de la tempo, kiam li forlasis la patran urbon, kaj kun forta espero li nun eniras en ˆ
+Kaj jen li denove estas en la patrujo. Multo da jaroj pasis de la tempo, kiam li forlasis la patran urbon, kaj kun forta espero li nun eniras en ĝin. Kvankam li estas malriĉe vestita, kvankam li estas
 
-gin. Kvankam li estas malriˆce vestita, kvankam li estas
+preskaŭ
 
-preska˘
+u almozulo, sed li alportas al la urbo reĝan donacon: li proponas al ĝi sian projekton. Sed la
 
-u almozulo, sed li alportas al la urbo reˆ
+patrujo tute ne povas nun pensi pri li. La urbon Kaffa en Krimo okupis la turkoj kaj al la Genua ŝiparo minacas ekstermo. Krom tio la projekto estas tute fantazia kaj meritas nenian atenton. Kaj se en Portugalujo oni volis ĉirkaŭ
 
-gan donacon: li proponas al ˆ
-
-gi sian projekton. Sed la
-
-patrujo tute ne povas nun pensi pri li. La urbon Kaffa en Krimo okupis la turkoj kaj al la Genua ˆsiparo minacas ekstermo. Krom tio la projekto estas tute fantazia kaj meritas nenian atenton. Kaj se en Portugalujo oni volis ˆcirka˘
-
-uˆsteli lin, en la patrujo la renkonto montriˆ
-
-gas ankora˘
+uŝteli lin, en la patrujo la renkonto montriĝas ankoraŭ
 
 u pli malbona:
 
-tie almena˘
+tie almenaŭ
 
-u troviˆ
+u troviĝis homoj, kiuj povis lmpreni, — tie ĉi lia propono estas renkontita per malsaĝa
 
-gis homoj, kiuj povis lmpreni, — tie ˆci lia propono estas renkontita per malsaˆ
+mokado. La espero distriĝis, kiel fumo, kaj montriĝas, ke li absolute ne havas, kion fari en la patrujo.
 
-ga
-
-mokado. La espero distriˆ
-
-gis, kiel fumo, kaj montriˆ
-
-gas, ke li absolute ne havas, kion fari en la patrujo.
-
-Kaj kun maldolˆco en la koro li forlasas Genuon por nova migrado kaj novaj provoj.
+Kaj kun maldolĉo en la koro li forlasas Genuon por nova migrado kaj novaj provoj.
 
 
-Ciuj konas la malˆ
+Ciuj konas la malĝojan historion de tiuj ĉi provoj, sed kiu scias, kion li travivis en la tempo de ili?
 
-gojan historion de tiuj ˆci provoj, sed kiu scias, kion li travivis en la tempo de ili?
+Li estas en Hispanujo, en la ĉirkaŭ
 
-Li estas en Hispanujo, en la ˆcirka˘
+uaĵoj de Palos. Laca kaj ĉirkaŭ
 
-uaˆoj de Palos. Laca kaj ˆcirka˘
-
-uˆsirita, preska˘
+uŝirita, preskaŭ
 
 u duonnuda, li vagas
 
-kun la malgranda filo sur la brakoj kaj kun brulanta turmentiˆ
-
-go a˘
+kun la malgranda filo sur la brakoj kaj kun brulanta turmentiĝo aŭ
 
 udas, kiel la infano, premata de
 
-malsato kaj soifo, balbutas pri pano kaj akvo. Dank’ al Dio, jen estas monaˆ
+malsato kaj soifo, balbutas pri pano kaj akvo. Dank’ al Dio, jen estas monaĥejo de franciskanoj, kaj
 
-hejo de franciskanoj, kaj
-
-eble tie li povos ion elpeti por la malfeliˆca infaneto. Kaj li, kiu iam komandis la ˆsipojn de la Genua 1.
+eble tie li povos ion elpeti por la malfeliĉa infaneto. Kaj li, kiu iam komandis la ŝipojn de la Genua 1.
 
 Nokto
 
 
-respubliko, kiel almozulo haltas apud la pordego de la monaˆ
+respubliko, kiel almozulo haltas apud la pordego de la monaĥejo kaj petas la pordiston pri kruĉeto
 
-hejo kaj petas la pordiston pri kruˆceto
+da akvo kaj peco da pano por sia infano. En tiu ĉi minuto preteriras la abato de la monaĥejo, la
 
-da akvo kaj peco da pano por sia infano. En tiu ˆci minuto preteriras la abato de la monaˆ
+nobla Juan Perez de Marchena. Estu por ĉiam benita tiu ĉi okaza renkonto, kiu donis al li la plej bonan amikon, sen kies helpo li eble neniam ekvidus tiun ĉi maron! Se li atingos sian celon kaj plej mallonga vojo al Hindujo estos eltrovita, la mondo dankos tion ĉi tiom same al Perez de Marchena, kiom al li, Kristoforo Kolumbo. Ho, li rekompencos inde tiun ĉi luman noblan kapon! Jen li, frapita de la majesta eksteraĵo de la ĉirkaŭ
 
-hejo, la
+uŝirita migranto, haltas kaj demandas lin, kiu li estas. Kaj la
 
-nobla Juan Perez de Marchena. Estu por ˆciam benita tiu ˆci okaza renkonto, kiu donis al li la plej bonan amikon, sen kies helpo li eble neniam ekvidus tiun ˆci maron! Se li atingos sian celon kaj plej mallonga vojo al Hindujo estos eltrovita, la mondo dankos tion ˆci tiom same al Perez de Marchena, kiom al li, Kristoforo Kolumbo. Ho, li rekompencos inde tiun ˆci luman noblan kapon! Jen li, frapita de la majesta eksteraˆo de la ˆcirka˘
+migranto komencas rakonti pri sia malĝoja migrado kaj ne sen miro trovas en la monaĥo-franciskano
 
-uˆsirita migranto, haltas kaj demandas lin, kiu li estas. Kaj la
+homon, kiu tute lmprenas. Oni gastame invitas lin esti gasto en la monaĥejo; la abato sendas
 
-migranto komencas rakonti pri sia malˆ
+en la urbon Palos inviti sian amikon, la kuraciston Fernandez, kaj en la modesta Andaluza monaĥejo
 
-goja migrado kaj ne sen miro trovas en la monaˆ
-
-ho-franciskano
-
-homon, kiu tute lmprenas. Oni gastame invitas lin esti gasto en la monaˆ
-
-hejo; la abato sendas
-
-en la urbon Palos inviti sian amikon, la kuraciston Fernandez, kaj en la modesta Andaluza monaˆ
-
-hejo
-
-komenciˆ
-
-gas varmaj priparoladoj de lia projekto. Jes, tiuj ˆci homoj komprenas lin, anta˘
+komenciĝas varmaj priparoladoj de lia projekto. Jes, tiuj ĉi homoj komprenas lin, antaŭ
 
 u tiaj homoj
 
-estas inde paroli. Li entuziasmigas ilin per sia flameco kaj elokventeco; ili kune pentras belajn pentraˆojn de la estonteco, kreita per la efektivigo de lia ekspedicio, kaj Perez de Marchena direktas lin al la reˆ
+estas inde paroli. Li entuziasmigas ilin per sia flameco kaj elokventeco; ili kune pentras belajn pentraĵojn de la estonteco, kreita per la efektivigo de lia ekspedicio, kaj Perez de Marchena direktas lin al la reĝa kortego. Lia filo restos tie ĉi en la monaĥejo por edukado, kaj li kun la letero de la
 
-ga kortego. Lia filo restos tie ˆci en la monaˆ
-
-hejo por edukado, kaj li kun la letero de la
-
-abato al Talabera, la konfesprenanto de la reˆ
-
-gino, devas veturi Kordovon. Talabera estas persono
+abato al Talabera, la konfesprenanto de la reĝino, devas veturi Kordovon. Talabera estas persono
 
 influa, kaj la amikoj disiras, plenaj de la plej lumaj esperoj.
 
-Li venas Kordovon kaj prezentas sin al Talabera. Neniam li forgesos, per kia fiera rigardo renkontis lin la konfesprenanto de la reˆ
-
-gino. Li estas vestita malriˆce kaj malbone; lia parolo tuj montras en li
+Li venas Kordovon kaj prezentas sin al Talabera. Neniam li forgesos, per kia fiera rigardo renkontis lin la konfesprenanto de la reĝino. Li estas vestita malriĉe kaj malbone; lia parolo tuj montras en li
 
 1.
 
 Nokto
 
 
-alilandulon: sendube tio ˆci estas unu el tiuj multegaj aventuristoj, kiuj nur serˆcas okazon kapti fiˆsojn en malklara akvo. Lia projekto? Talabera bonkore a˘
+alilandulon: sendube tio ĉi estas unu el tiuj multegaj aventuristoj, kiuj nur serĉas okazon kapti fiŝojn en malklara akvo. Lia projekto? Talabera bonkore aŭ
 
-uskultas tiun ˆci sensencaˆon, kaj li ne dubas,
+uskultas tiun ĉi sensencaĵon, kaj li ne dubas,
 
-ke la kreinto de la projekto mem ne povas kredi tian absurdon, t.e. ke anta˘
+ke la kreinto de la projekto mem ne povas kredi tian absurdon, t.e. ke antaŭ
 
 u li staras simple lerta
 
-ˆcarlatano. Sed li tro bone konas la homan animon, por permesi, ke oni lin tiel senceremonie trompu.
+ĉarlatano. Sed li tro bone konas la homan animon, por permesi, ke oni lin tiel senceremonie trompu.
 
-Ne, li absolute per nenio povas servi al la petanto: la projekto estas infane naiva, kaj li kompreneble ne povas raporti pri tiaj aferoj al la reˆ
+Ne, li absolute per nenio povas servi al la petanto: la projekto estas infane naiva, kaj li kompreneble ne povas raporti pri tiaj aferoj al la reĝaj moŝtoj. Ĉu Juan Perez pensis pri tia akcepto, kiam li
 
-gaj moˆstoj. ˆ
+skribis sian leteron al Talabera? Ankoraŭ
 
-Cu Juan Perez pensis pri tia akcepto, kiam li
+u unu fojon oni devas humiliĝi al la forto de la cirkonstancoj
 
-skribis sian leteron al Talabera? Ankora˘
-
-u unu fojon oni devas humiliˆ
-
-gi al la forto de la cirkonstancoj
-
-kaj al la forto de la malklereco kaj serˆci aliajn vojojn al la reˆ
-
-ga trono. La someron kaj a˘
+kaj al la forto de la malklereco kaj serĉi aliajn vojojn al la reĝa trono. La someron kaj aŭ
 
 utunon li
 
-loˆ
+loĝas en Kordovo, faras konatecojn kaj trovas eĉ amikojn por sia afero: la edukanton de la reĝaj
 
-gas en Kordovo, faras konatecojn kaj trovas eˆc amikojn por sia afero: la edukanton de la reˆ
+infanoj, lian fraton, la nuncion de la papo kaj la regnan financestron de Kastilujo. Tiuj ĉi personoj bone konas la kortegon, ĉiujn ĝiajn enirojn kaj elirojn. Estas necese prezenti lin al la ĉefepiskopo de
 
-gaj
+Toledo, Pedro Gonzalez de Mendoza, kies vorto ĉe la kortego havas pli grandan signifon, ol la opinioj de Talabera. La gereĝoj nenion entreprenas sen la konsilo de tiu ĉi grava persono. Tio ĉi estas la
 
-infanoj, lian fraton, la nuncion de la papo kaj la regnan financestron de Kastilujo. Tiuj ˆci personoj bone konas la kortegon, ˆciujn ˆ
-
-giajn enirojn kaj elirojn. Estas necese prezenti lin al la ˆcefepiskopo de
-
-Toledo, Pedro Gonzalez de Mendoza, kies vorto ˆce la kortego havas pli grandan signifon, ol la opinioj de Talabera. La gereˆ
-
-goj nenion entreprenas sen la konsilo de tiu ˆci grava persono. Tio ˆci estas la
-
-plej certa vojo, kaj ˆ
-
-gi efektive alkondukas al la dezirita celo: Mendoza aranˆ
-
-gas por li a˘
+plej certa vojo, kaj ĝi efektive alkondukas al la dezirita celo: Mendoza aranĝas por li aŭ
 
 udiencon.
 
-Trankvile kaj fiere li aperas anta˘
+Trankvile kaj fiere li aperas antaŭ
 
-u la reˆ
+u la reĝa paro. Li estas malriĉe vestita, sed lia parolo spiras
 
-ga paro. Li estas malriˆce vestita, sed lia parolo spiras
+konscion de sia propra indo, liaj certaj klarigoj montras en li rimarkindan mariston, eĉ instruitulon, kiu longe kaj multe pensis pri tio, kion li parolas. Li nenion petas: li faras al Kastilujo kaj Leonujo preskaŭ
 
-konscion de sia propra indo, liaj certaj klarigoj montras en li rimarkindan mariston, eˆc instruitulon, kiu longe kaj multe pensis pri tio, kion li parolas. Li nenion petas: li faras al Kastilujo kaj Leonujo preska˘
-
-u fabelan proponon — riˆciˆ
-
-gi per plej facila rimedo: per efektivigo de lia projekto. Oni donu
+u fabelan proponon — riĉiĝi per plej facila rimedo: per efektivigo de lia projekto. Oni donu
 
 1.
 
 Nokto
 
 
-al li la eblon iri en la maron — kaj li solvos la eternan problemon, li trovos tiun ˆci novan filozofian ˆstonon — la plej mallongan vojon al Hindujo,— kaj Hispanujo fariˆ
+al li la eblon iri en la maron — kaj li solvos la eternan problemon, li trovos tiun ĉi novan filozofian ŝtonon — la plej mallongan vojon al Hindujo,— kaj Hispanujo fariĝos la plej riĉa lando de la mondo.
 
-gos la plej riˆca lando de la mondo.
+Kaj tiu ĉi propono estas farata tiel simple, tiel memfide, ke antaŭ
 
-Kaj tiu ˆci propono estas farata tiel simple, tiel memfide, ke anta˘
-
-u la gereˆ
-
-goj staras a˘
+u la gereĝoj staras aŭ
 
 u frenezulo,
 
-a˘
+aŭ
 
-u efektive eksterordinara homo. Tiun ˆci demandon devas decidi instruitaj homoj; Talabera devas kunvoki komision, por prikonsiderado de tia neordinara propono kaj raporti al la reˆ
+u efektive eksterordinara homo. Tiun ĉi demandon devas decidi instruitaj homoj; Talabera devas kunvoki komision, por prikonsiderado de tia neordinara propono kaj raporti al la reĝaj moŝtoj pri
 
-gaj moˆstoj pri
+la rezultatoj de la konsiliĝo. La plua iro de la afero dependos de la respondo de la komisio.
 
-la rezultatoj de la konsiliˆ
+Kaj jen en la monaĥejo de la Sankta Stefano la komisio komencas la esploradon de lia projekto.
 
-go. La plua iro de la afero dependos de la respondo de la komisio.
-
-Kaj jen en la monaˆ
-
-hejo de la Sankta Stefano la komisio komencas la esploradon de lia projekto.
-
-Dio vidas, ke li estas bona katoliko: ˆcu li ne pensas pri konvertado de idolistoj al kristaneco? ˆcu li ne revas alporti ˆciujn siajn estontajn riˆcecojn al ankora˘
+Dio vidas, ke li estas bona katoliko: ĉu li ne pensas pri konvertado de idolistoj al kristaneco? ĉu li ne revas alporti ĉiujn siajn estontajn riĉecojn al ankoraŭ
 
 u pli granda celo — liberigo de la tombo de
 
-Dio? Sed la membroj de la komisio estas profundaj malkleruloj. Ili citas Lactantius’on kaj diras, ke la projekto kontra˘
+Dio? Sed la membroj de la komisio estas profundaj malkleruloj. Ili citas Lactantius’on kaj diras, ke la projekto kontraŭ
 
-uparolas al li, sekve ˆ
+uparolas al li, sekve ĝi estas sensenca kaj eĉ hereza. Jes, Lactantius! Sendube li
 
-gi estas sensenca kaj eˆc hereza. Jes, Lactantius! Sendube li
+estis granda homo kaj bona kristano, sed tio ĉi ne malhelpis al li skribi malsaĝaĵojn pri la formo de
 
-estis granda homo kaj bona kristano, sed tio ˆci ne malhelpis al li skribi malsaˆ
+la tero. Li legis kaj relegadis tiun ĉi malfeliĉan lokon el la III libro de la “Diaj instruoj”; per tiu ĉi loko oni pikadis al li la okulojn, ĝi apenaŭ
 
-gaˆojn pri la formo de
+u ne mortigis lian grandan entreprenon; li scias ĝin parkere.
 
-la tero. Li legis kaj relegadis tiun ˆci malfeliˆcan lokon el la III libro de la “Diaj instruoj”; per tiu ˆci loko oni pikadis al li la okulojn, ˆ
-
-gi apena˘
-
-u ne mortigis lian grandan entreprenon; li scias ˆ
-
-gin parkere.
-
-“Kiu estas tiom senprudenta, ke li povas kredi, ke ekzistas homoj, kiuj iras kun la piedoj supre kaj tenas la kapon malsupren; ke ˆcio, kio tie ˆci kuˆsas, tie pendas, ke la herbo kaj arboj tie kreskas malsupren, ke pluvo kaj hajlo falas tie de malsupre supren?” Kaj jen tiu ˆci mizera rimarko apena˘
+“Kiu estas tiom senprudenta, ke li povas kredi, ke ekzistas homoj, kiuj iras kun la piedoj supre kaj tenas la kapon malsupren; ke ĉio, kio tie ĉi kuŝas, tie pendas, ke la herbo kaj arboj tie kreskas malsupren, ke pluvo kaj hajlo falas tie de malsupre supren?” Kaj jen tiu ĉi mizera rimarko apenaŭ
 
 u
 
-ne mortigis la celon de lia tuta vivo! Poste venas cito el A˘
+ne mortigis la celon de lia tuta vivo! Poste venas cito el Aŭ
 
 ugustinus: “instruo pri antipodoj estas
 
@@ -770,405 +544,255 @@ ugustinus: “instruo pri antipodoj estas
 Nokto
 
 
-nekonforma al la principoj de la religio, ˆcar tio ˆci signifus, ke ekzistas homoj, kiuj ne devenas de Adamo, ˆcar estas neeble, ke ili estu transirintaj trans la oceanon, kiu ˆcirka˘
+nekonforma al la principoj de la religio, ĉar tio ĉi signifus, ke ekzistas homoj, kiuj ne devenas de Adamo, ĉar estas neeble, ke ili estu transirintaj trans la oceanon, kiu ĉirkaŭ
 
 uas la tutan teron!” Poste
 
-venas jam simple malsaˆ
+venas jam simple malsaĝaĵoj, ekzemple de tia speco, ke la ekspedicio ne povos veni returnen, ĉar la
 
-gaˆoj, ekzemple de tia speco, ke la ekspedicio ne povos veni returnen, ˆcar la
+ŝipoj, dank’ al la elfleksiteco de la tero, devus naĝi de malsupre supren. Kaj li devis disputi kun tiuj
 
-ˆsipoj, dank’ al la elfleksiteco de la tero, devus naˆ
-
-gi de malsupre supren. Kaj li devis disputi kun tiuj
-
-ˆci sovaˆ
-
-gaj malkleruloj kaj ankora˘
+ĉi sovaĝaj malkleruloj kaj ankoraŭ
 
 u danki Dion, ke oni ne kulpigis lin je herezo kaj ke prosperis al
 
-li konvinki almena˘
+li konvinki almenaŭ
 
 u kelkajn personojn. Sed la plej granda parto de la membroj de la komisio firme
 
-decidas, ke la projekto senkondiˆce estas absurda. Kaj dum da˘
+decidas, ke la projekto senkondiĉe estas absurda. Kaj dum daŭ
 
-uras la disputoj inter ili, la gereˆ
+uras la disputoj inter ili, la gereĝoj,
 
-goj,
+okupitaj je milito, forveturas Kordovon, kaj la konsiliĝoj de la komisio ĉesas.
 
-okupitaj je milito, forveturas Kordovon, kaj la konsiliˆ
+Nun komenciĝas la tagoj de liaj plej pezaj suferoj. Li sekvas post la kortego. Denove li komencas
 
-goj de la komisio ˆcesas.
+eldonadon de kartoj kaj jaron post jaro, kvar malfacilajn jarojn, iel trabatas sin, ne forlasante sian celon, atendante, kiel almozon, kiam al la reĝaj moŝtoj plaĉos rememori pri la malriĉa Genuano.
 
-Nun komenciˆ
+Jes, kvar senfinaj, teruraj jaroj, plenaj de transiroj de espero al malespero, de revo pri estontaj riĉecoj al malsato, al malfacila batalado pro peco da pano. Li sendas sian fraton Anglujon, al la reĝo Henriko VII, por fari en lia nomo proponon elserĉi vojon al Hindujo. Sed la frato revenas kun malĝoja respondo. Ankoraŭ
 
-gas la tagoj de liaj plej pezaj suferoj. Li sekvas post la kortego. Denove li komencas
+u unu bato kaj ankoraŭ
 
-eldonadon de kartoj kaj jaron post jaro, kvar malfacilajn jarojn, iel trabatas sin, ne forlasante sian celon, atendante, kiel almozon, kiam al la reˆ
+u unu fojon oni devas humiliĝi. Grizeco, kiu jam
 
-gaj moˆstoj plaˆcos rememori pri la malriˆca Genuano.
-
-Jes, kvar senfinaj, teruraj jaroj, plenaj de transiroj de espero al malespero, de revo pri estontaj riˆcecoj al malsato, al malfacila batalado pro peco da pano. Li sendas sian fraton Anglujon, al la reˆ
-
-go Henriko VII, por fari en lia nomo proponon elserˆci vojon al Hindujo. Sed la frato revenas kun malˆ
-
-goja respondo. Ankora˘
-
-u unu bato kaj ankora˘
-
-u unu fojon oni devas humiliˆ
-
-gi. Grizeco, kiu jam
-
-longe montriˆ
-
-gis en liaj haroj, ˆciam pli kaj pli blankigas lian noblan kapon, sed anta˘
+longe montriĝis en liaj haroj, ĉiam pli kaj pli blankigas lian noblan kapon, sed antaŭ
 
 u lia energio
 
-estas senforta eˆc la tempo mem. Li havas jam la aˆ
+estas senforta eĉ la tempo mem. Li havas jam la aĝon de 65 jaroj, kiam la reĝo denove kunvokas
 
-gon de 65 jaroj, kiam la reˆ
-
-go denove kunvokas
-
-komision. Kaj Talabera kun plena plezuro faras al la reˆ
-
-go raporton en ˆ
-
-gia nomo: la projekto de
+komision. Kaj Talabera kun plena plezuro faras al la reĝo raporton en ĝia nomo: la projekto de
 
 1.
 
 Nokto
 
 
-Kristoforo Kolumbo estas simple sensencaˆo. Sed la konvinkitaj de li membroj de la komisio fine elpaˆsas por li. Ili aperas anta˘
+Kristoforo Kolumbo estas simple sensencaĵo. Sed la konvinkitaj de li membroj de la komisio fine elpaŝas por li. Ili aperas antaŭ
 
-u la reˆ
+u la reĝo kaj defendas lian planon, kaj eble nur dank’ al tiu ĉi defendo
 
-go kaj defendas lian planon, kaj eble nur dank’ al tiu ˆci defendo
-
-la reˆ
-
-go promesas denove trarigardi lian proponon — post la fino de la milito kun la Ma˘
+la reĝo promesas denove trarigardi lian proponon — post la fino de la milito kun la Maŭ
 
 uroj.
 
-Tio ˆci estas super ˆciuj homaj fortoj! Malespero lin atakas: oni povas pensi, ke tiuj ˆci sinjoroj esperas, ke li neniam mortos. Li turnas sin al la riˆca grandsinjoro Medinaceli, sed tiu, kvankam li eˆc kunsentas al li, ne povas armi ekspedicion: tio ˆci estus konkuri kun la reˆ
+Tio ĉi estas super ĉiuj homaj fortoj! Malespero lin atakas: oni povas pensi, ke tiuj ĉi sinjoroj esperas, ke li neniam mortos. Li turnas sin al la riĉa grandsinjoro Medinaceli, sed tiu, kvankam li eĉ kunsentas al li, ne povas armi ekspedicion: tio ĉi estus konkuri kun la reĝo mem. Nur li kaj la
 
-go mem. Nur li kaj la
+ĉielo scias, kion li travivis en la daŭ
 
-ˆcielo scias, kion li travivis en la da˘
+uro de tiu tempo! Fine el tiu ĉi mallumego ekbriletas radio da
 
-uro de tiu tempo! Fine el tiu ˆci mallumego ekbriletas radio da
+lumo: la reĝo de Francujo afable invitas lin al si. Lia energio denove vekiĝas en sia tuta forto. Sur
 
-lumo: la reˆ
+hispanaj aŭ
 
-go de Francujo afable invitas lin al si. Lia energio denove vekiˆ
+u francaj ŝipoj — li enpenetros en tiun ĉi kvazaŭ
 
-gas en sia tuta forto. Sur
+u ensorĉitan por li maron! Li rapidas al
 
-hispanaj a˘
+Perez. Antaŭ
 
-u francaj ˆsipoj — li enpenetros en tiun ˆci kvaza˘
+u ses jaroj li forlasis la Palosan monaĥejon, kaj forte maljuniĝinta li nun denove eniras
 
-u ensorˆcitan por li maron! Li rapidas al
-
-Perez. Anta˘
-
-u ses jaroj li forlasis la Palosan monaˆ
-
-hejon, kaj forte maljuniˆ
-
-ginta li nun denove eniras
-
-en ˆ
-
-gin. Granda estas la malˆ
-
-gojo de la nobla Perez, kiam li a˘
+en ĝin. Granda estas la malĝojo de la nobla Perez, kiam li aŭ
 
 udas la longan rakonton de sia amiko pri
 
-liaj malsukcesoj. ˆ
+liaj malsukcesoj. Ĉu efektive lia patrujo montriĝos tiel blinda, ĉu efektive ĝi permesos, ke alia nacio
 
-Cu efektive lia patrujo montriˆ
+efektivigu la grandan planon de lia amiko? Tio ĉi ne devas esti! Kaj li petas Kolumbon atendi, ĝis
 
-gos tiel blinda, ˆcu efektive ˆ
+li faros la lastan provon. Iam li estis konfesprenanto de la reĝino, kaj nun li skribe petas ŝin permesi
 
-gi permesos, ke alia nacio
+al li veni al la kortego por defendi la projekton de sia amiko. Ne sen maltrankvilo la amikoj atendas la respondon de la reĝino. Fine ĝi estas ricevita: al Perez de Marchena estas permesite veni al la
 
-efektivigu la grandan planon de lia amiko? Tio ˆci ne devas esti! Kaj li petas Kolumbon atendi, ˆ
+kortego, kaj Kolumbon oni petas atendi iom kun sia forveturo. Tiam Perez aperas antaŭ
 
-gis
+u la reĝino.
 
-li faros la lastan provon. Iam li estis konfesprenanto de la reˆ
-
-gino, kaj nun li skribe petas ˆsin permesi
-
-al li veni al la kortego por defendi la projekton de sia amiko. Ne sen maltrankvilo la amikoj atendas la respondon de la reˆ
-
-gino. Fine ˆ
-
-gi estas ricevita: al Perez de Marchena estas permesite veni al la
-
-kortego, kaj Kolumbon oni petas atendi iom kun sia forveturo. Tiam Perez aperas anta˘
-
-u la reˆ
-
-gino.
-
-Kun flama elokventeco li defendas la planon de sia amiko. Li montras al la reˆ
-
-gino la grandegajn
+Kun flama elokventeco li defendas la planon de sia amiko. Li montras al la reĝino la grandegajn
 
 1.
 
 Nokto
 
 
-sekvojn de la malkovro de nova vojo; li anta˘
+sekvojn de la malkovro de nova vojo; li antaŭ
 
-udiras al ˆsi, ke ondegoj da oro enverˆsiˆ
+udiras al ŝi, ke ondegoj da oro enverŝiĝos Hispanujon; li
 
-gos Hispanujon; li
+prezentas al ŝi, la pia reĝino, pentraĵon de vasta kristana predikado, parolas al ŝi pri la milionoj da
 
-prezentas al ˆsi, la pia reˆ
+novaj servantoj de Kristo kaj pri tio, ke la savo de tiuj ĉi milionoj da animoj apartenos antaŭ
 
-gino, pentraˆon de vasta kristana predikado, parolas al ˆsi pri la milionoj da
+u ĉio al
 
-novaj servantoj de Kristo kaj pri tio, ke la savo de tiuj ˆci milionoj da animoj apartenos anta˘
-
-u ˆcio al
-
-ˆsi kaj jam poste al Kristoforo Kolumbo, kiu montros la vojon al tiuj ˆci pereantaj animoj. Anta˘
+ŝi kaj jam poste al Kristoforo Kolumbo, kiu montros la vojon al tiuj ĉi pereantaj animoj. Antaŭ
 
 u tia
 
-pentraˆo la reˆ
+pentraĵo la reĝino ne povas sin reteni, kaj ŝi difinas komisiulojn’por trakti kun Kolumbo.
 
-gino ne povas sin reteni, kaj ˆsi difinas komisiulojn’por trakti kun Kolumbo.
+Pasis multe da tempo de la tago, kiam li respondis per fiera rifuzo la proponon rekomenci traktadon kun la reĝo de Portugalujo, sed, kiel antaŭ
 
-Pasis multe da tempo de la tago, kiam li respondis per fiera rifuzo la proponon rekomenci traktadon kun la reˆ
-
-go de Portugalujo, sed, kiel anta˘
-
-ue, anta˘
+ue, antaŭ
 
 u la komisiuloj nun aperas ne petanto, sed
 
-batalanto por la majesteco de sia ideo. Li metas siajn kondiˆcojn: li, Kristoforo Kolumbo, estos farita granda admiralo de Hispanujo, li estos farita vicreˆ
+batalanto por la majesteco de sia ideo. Li metas siajn kondiĉojn: li, Kristoforo Kolumbo, estos farita granda admiralo de Hispanujo, li estos farita vicreĝo de la nove malkovrotaj landoj, li ricevos
 
-go de la nove malkovrotaj landoj, li ricevos
+la dekonon de ĉiuj multekostaj produktaĵoj, kiuj estos akiritaj en tiuj ĉi landoj. La rajton por siaj postuloj li pagis per kara kosto, kaj vane la indignigita Talabera krias pri avideco kaj aroganteco de la Genua ĉarlatano. Li ne miras Talaberan. Sed li estas frapita kaj profunde indignigita, kiam oni raportas al li en la nomo de la reĝino, ke liaj postuloj estas iom tro grandaj kaj ke estus bone, ke li
 
-la dekonon de ˆciuj multekostaj produktaˆoj, kiuj estos akiritaj en tiuj ˆci landoj. La rajton por siaj postuloj li pagis per kara kosto, kaj vane la indignigita Talabera krias pri avideco kaj aroganteco de la Genua ˆcarlatano. Li ne miras Talaberan. Sed li estas frapita kaj profunde indignigita, kiam oni raportas al li en la nomo de la reˆ
+ilin malgrandigu. La reĝino, kiel ŝainas, pensas, ke antaŭ
 
-gino, ke liaj postuloj estas iom tro grandaj kaj ke estus bone, ke li
+u ŝi staras vendisto, kiu postulas tri fojojn
 
-ilin malgrandigu. La reˆ
-
-gino, kiel ˆsainas, pensas, ke anta˘
-
-u ˆsi staras vendisto, kiu postulas tri fojojn
-
-pli multe, por ke li havu, de kio fari rabaton. Sed li scias pli ol ˆsi, kion li povas postuli, kaj li petas raporti al la reˆ
-
-gino, ke li povas konsenti neniajn cedojn. Lia rifuzo estas preska˘
+pli multe, por ke li havu, de kio fari rabaton. Sed li scias pli ol ŝi, kion li povas postuli, kaj li petas raporti al la reĝino, ke li povas konsenti neniajn cedojn. Lia rifuzo estas preskaŭ
 
 u rifuzo de la celo de
 
-sia vivo; ˆ
+sia vivo; ĝi estu tiel, sed li ne konsentos malnoblan malaltiĝon. Kaj li forveturas, kun firma decido
 
-gi estu tiel, sed li ne konsentos malnoblan malaltiˆ
-
-gon. Kaj li forveturas, kun firma decido
-
-forlasi por ˆciam tiun ˆci sendankan landon.
+forlasi por ĉiam tiun ĉi sendankan landon.
 
 1.
 
 Nokto
 
 
-Sed dum li, kun premanta malˆ
+Sed dum li, kun premanta malĝojo en la koro, veturas sur la vojo al Grenado, en Santa Fé estas
 
-gojo en la koro, veturas sur la vojo al Grenado, en Santa Fé estas
+decidata lia sorto. La regna financestro de Kastilujo kaj Sant-Angel, la kolektisto de la depagoj por preĝejoj — du saĝaj homoj — decidas alpaŝi al la lasta rimedo. Ili petas aŭ
 
-decidata lia sorto. La regna financestro de Kastilujo kaj Sant-Angel, la kolektisto de la depagoj por preˆ
+udiencon ĉe la reĝino kaj
 
-gejoj — du saˆ
+petegas ŝin ne rifuzi la postulojn de la fiera Genuano. Ili estas financistoj, kaj neniu povas montri al Isabella pli bone ol ili ĉiujn profitojn de la efektivigo de lia projekto. Kredeble iliaj paroloj estas konvinkaj, se la entuziasraigita reĝino ekkrias, ke ŝi prodonos siajn briliantojn, por armi ekspedicion.
 
-gaj homoj — decidas alpaˆsi al la lasta rimedo. Ili petas a˘
+Tiam Sant-Angel respondas al ŝi, ke tia ofero ne estas bezona, ĉar li estas preta doni al la reĝino
 
-udiencon ˆce la reˆ
+rimedojn prunte el la preĝejaj enspezoj. Kaj el Santa Fé al Grenado jam rapidas kuriero, atingas
 
-gino kaj
+la malriĉe vestitan vojaĝanton apud Grenado kaj raportas al li, ke ŝia moŝto la reĝino de Kastilujo
 
-petegas ˆsin ne rifuzi la postulojn de la fiera Genuano. Ili estas financistoj, kaj neniu povas montri al Isabella pli bone ol ili ˆciujn profitojn de la efektivigo de lia projekto. Kredeble iliaj paroloj estas konvinkaj, se la entuziasraigita reˆ
+petas lin reveni en Santa Fé. Denove la malvarma malespero cedas lokon al ekbrilo de luma espero, kaj li turnas la ĉevalon returnen. Li estas en Santa Fé, li estas akceptita de la reĝino; la 17-an
 
-gino ekkrias, ke ˆsi prodonos siajn briliantojn, por armi ekspedicion.
+de Aprilo de la jaro 1492 li subskribas la kontrakton. Nun li estas sur la vojo al sia celo. Dum daŭ
 
-Tiam Sant-Angel respondas al ˆsi, ke tia ofero ne estas bezona, ˆcar li estas preta doni al la reˆ
-
-gino
-
-rimedojn prunte el la preˆ
-
-gejaj enspezoj. Kaj el Santa Fé al Grenado jam rapidas kuriero, atingas
-
-la malriˆce vestitan vojaˆ
-
-ganton apud Grenado kaj raportas al li, ke ˆsia moˆsto la reˆ
-
-gino de Kastilujo
-
-petas lin reveni en Santa Fé. Denove la malvarma malespero cedas lokon al ekbrilo de luma espero, kaj li turnas la ˆcevalon returnen. Li estas en Santa Fé, li estas akceptita de la reˆ
-
-gino; la 17-an
-
-de Aprilo de la jaro 1492 li subskribas la kontrakton. Nun li estas sur la vojo al sia celo. Dum da˘
-
-uras la preparoj al la ekspedicio, li estas bona gasto ˆce la gereˆ
-
-goj; kun plezuro ili a˘
+uras la preparoj al la ekspedicio, li estas bona gasto ĉe la gereĝoj; kun plezuro ili aŭ
 
 uskultas lin,
 
-kiam li, plena de junula flameco, parolas al ili pri la konvertado de la idolistoj de Azio al kristaneco kaj modeste komunikas al ili siajn esperojn efektivigi ankora˘
+kiam li, plena de junula flameco, parolas al ili pri la konvertado de la idolistoj de Azio al kristaneco kaj modeste komunikas al ili siajn esperojn efektivigi ankoraŭ
 
 u pli altan celon de sia vivo — oferi
 
-la kolektotajn de li riˆcecojn por la liberigo de la tombo de Kristo. La pia reˆ
-
-gino a˘
+la kolektotajn de li riĉecojn por la liberigo de la tombo de Kristo. La pia reĝino aŭ
 
 uskultas kun
 
-profunda intereso sian noblan kunparolanton. Tiuj ˆci tagoj almena˘
+profunda intereso sian noblan kunparolanton. Tiuj ĉi tagoj almenaŭ
 
 u iom rekompencas lin por la
 
-malfacila pasintaˆo. Kaj fine venas la longe dezirita minuto: li kolektas en Palos bravulojn por siaj 1.
+malfacila pasintaĵo. Kaj fine venas la longe dezirita minuto: li kolektas en Palos bravulojn por siaj 1.
 
 Nokto
 
 
-tri karaveloj. Sed la bravaj maristoj de Palos estas timigitaj de lia ekspedicio. Kun helpo al li venas la kuraˆ
+tri karaveloj. Sed la bravaj maristoj de Palos estas timigitaj de lia ekspedicio. Kun helpo al li venas la kuraĝa maristo Marteno Alonzo Pinzon; li entuziasmigas per sia ekzemplo la ŝipanojn, kaj en
 
-ga maristo Marteno Alonzo Pinzon; li entuziasmigas per sia ekzemplo la ˆsipanojn, kaj en
+vendredo, la 3-an de Aŭ
 
-vendredo, la 3-an de A˘
+ugusto, la tri karaveloj fine forpuŝas sin de la bordo, plenigita de popolo, kaj
 
-ugusto, la tri karaveloj fine forpuˆsas sin de la bordo, plenigita de popolo, kaj
+sub krioj de bondeziroj de la rigardantoj ili kuraĝe elveturas renkonten al la malluma estonteco.
 
-sub krioj de bondeziroj de la rigardantoj ili kuraˆ
-
-ge elveturas renkonten al la malluma estonteco.
-
-Fine efektiviˆ
-
-gis lia revo, fine li estas sur la maro! Sed anka˘
+Fine efektiviĝis lia revo, fine li estas sur la maro! Sed ankaŭ
 
 u sur la maro, kiel sur la tero, la sorto
 
-da˘
+daŭ
 
-urigas metadi al li malhelpojn. La direktilisto de “Pinta”, subaˆcetita de ˆ
+urigas metadi al li malhelpojn. La direktilisto de “Pinta”, subaĉetita de ĝia mastro, difektas la
 
-gia mastro, difektas la
+direktilon, por ke la karavelo reiru Paloson. Kvar semajnoj pasas por la bonigado de la karaveloj apud la Kanariaj insuloj; la ŝipanoj krias, ke tio ĉi estas malbona antaŭ
 
-direktilon, por ke la karavelo reiru Paloson. Kvar semajnoj pasas por la bonigado de la karaveloj apud la Kanariaj insuloj; la ˆsipanoj krias, ke tio ˆci estas malbona anta˘
+usigno. Ĉio timigas tiujn ĉi
 
-usigno. ˆ
+malsaĝulojn — eĉ la vulkano Teneriffa. Ju pli profunde li penetras en la oceanon, des pli granda
 
-Cio timigas tiujn ˆci
+ĉiufoje estas la teruro de la ŝipanoj. En la interspaco de ducent mejloj de la insulo Ferro komenciĝas
 
-malsaˆ
+dekliniĝo de la magneta montrilo — nova teruro por la ŝipanoj. La admiralo devas malaltiĝi al
 
-gulojn — eˆc la vulkano Teneriffa. Ju pli profunde li penetras en la oceanon, des pli granda
+la plej malagrabla ruzo: konduki du taglibrojn, unu — veran — por la gereĝoj, la duan — kun
 
-ˆciufoje estas la teruro de la ˆsipanoj. En la interspaco de ducent mejloj de la insulo Ferro komenciˆ
+pli malgrandigitaj mezuroj de la traveturita vojo — por la timema ŝipanaro. La malkontenteco
 
-gas
+de tiu ĉi lasta kreskas kun ĉiu tago, kaj jen hieraŭ
 
-dekliniˆ
+u ĝi akceptis la formon de nekaŝita ribelo. Kion
 
-go de la magneta montrilo — nova teruro por la ˆsipanoj. La admiralo devas malaltiˆ
+povas fari li sola kontraŭ
 
-gi al
+u cent dudek homoj? Kiel dronanto kaptas pajleton, tiel li serĉas savon en
 
-la plej malagrabla ruzo: konduki du taglibrojn, unu — veran — por la gereˆ
+tritaga limtempo. Se en la daŭ
 
-goj, la duan — kun
+uro de tiuj ĉi 72 horoj li ne ekvidos teron — li ekiros returnen. Ĉio
 
-pli malgrandigitaj mezuroj de la traveturita vojo — por la timema ˆsipanaro. La malkontenteco
-
-de tiu ˆci lasta kreskas kun ˆciu tago, kaj jen hiera˘
-
-u ˆ
-
-gi akceptis la formon de nekaˆsita ribelo. Kion
-
-povas fari li sola kontra˘
-
-u cent dudek homoj? Kiel dronanto kaptas pajleton, tiel li serˆcas savon en
-
-tritaga limtempo. Se en la da˘
-
-uro de tiuj ˆci 72 horoj li ne ekvidos teron — li ekiros returnen. ˆ
-
-Cio
-
-estas metita sur la karton: lia tuta vivo. Dek ok jarojn li kun fera energio iradis al sia alta celo, dek ok jarojn, plenigitajn de obstina laborado de la kapo, malsukcesoj, disreviˆ
-
-goj, malriˆcegeco kaj
+estas metita sur la karton: lia tuta vivo. Dek ok jarojn li kun fera energio iradis al sia alta celo, dek ok jarojn, plenigitajn de obstina laborado de la kapo, malsukcesoj, disreviĝoj, malriĉegeco kaj
 
 1.
 
 Nokto
 
 
-eˆc mokoj kaj ofendoj. Jes, eˆc ofendoj. ˆ
+eĉ mokoj kaj ofendoj. Jes, eĉ ofendoj. Ĉu en Genuo kaj en Hispanujo oni ne nomadis lin revisto
 
-Cu en Genuo kaj en Hispanujo oni ne nomadis lin revisto
+kaj frenezulo? Ĉu eĉ la strataj buboj de Kordovo, renkontante lin, ne montradis sur sian kapon,
 
-kaj frenezulo? ˆ
-
-Cu eˆc la strataj buboj de Kordovo, renkontante lin, ne montradis sur sian kapon,
-
-amuziˆ
-
-gante je li, kiel je frenezulo? La envio kaj senka˘
+amuziĝante je li, kiel je frenezulo? La envio kaj senkaŭ
 
 uza blinda malamo de liaj malamikoj iris
 
-ankora˘
+ankoraŭ
 
 u pli malproksimen: lin, kiu oferis sian tutan vivon al granda afero, lin oni malhonoris per
 
-la nomo ˆcarlatano! Sed li ˆcion elportis, ˆcion! La malriˆcegeco, malsato, fatalaj malsukcesoj, sovaˆ
+la nomo ĉarlatano! Sed li ĉion elportis, ĉion! La malriĉegeco, malsato, fatalaj malsukcesoj, sovaĝa
 
-ga
+malklereco, mokoj, kalumnioj — ĉio tio ĉi estis venkita de la superhoma forto de lia persisteco, kaj fine venis tiu granda tago, kiam li levis la velojn en la haveno de Palos. Granda tago. Kaj jen nun, kiam ĉiuj rigardoj estas direktitaj sur lin, kiam la tuta mondo kun pasia scivoleco atendas la rezultaton de la heroa entrepreno, kiam restas fari nur kelkajn paŝojn por pravigi siajn esperojn kaj la esperojn de siaj nemultaj varmegaj amikoj, por kroni tiujn ĉi dek ok jarojn — nun li estos devigita ekiri returnen! Kun honto kaj malhonoro li revenos Hispanujon, kie la ekflamema reĝino povas ĵeti
 
-malklereco, mokoj, kalumnioj — ˆcio tio ˆci estis venkita de la superhoma forto de lia persisteco, kaj fine venis tiu granda tago, kiam li levis la velojn en la haveno de Palos. Granda tago. Kaj jen nun, kiam ˆciuj rigardoj estas direktitaj sur lin, kiam la tuta mondo kun pasia scivoleco atendas la rezultaton de la heroa entrepreno, kiam restas fari nur kelkajn paˆsojn por pravigi siajn esperojn kaj la esperojn de siaj nemultaj varmegaj amikoj, por kroni tiujn ˆci dek ok jarojn — nun li estos devigita ekiri returnen! Kun honto kaj malhonoro li revenos Hispanujon, kie la ekflamema reˆ
+al li en la vizaĝon la nomon de trompisto, kie la malamikoj mokados lin, la mizeran aventuriston,
 
-gino povas ˆeti
+kaj jam neniam, neniam li havos la eblon efektivigi sian amatan revon! Malhonoro, malriĉegeco kaj rompita vivo — jen estas ĉio, kio lin tie atendas, — kaj ĉio tio ĉi estas nur tial, ke tiu ĉi timema brutaro, kiu kuŝas sur la ferdeko, estas pli forta ol li sola, nur tial, ke en tiu ĉi okazo maldelikata besta forto havas pli grandan signifon, ol la spirita forto de genio! Se en liaj manoj sin trovus la egido de Zeŭ
 
-al li en la vizaˆ
-
-gon la nomon de trompisto, kie la malamikoj mokados lin, la mizeran aventuriston,
-
-kaj jam neniam, neniam li havos la eblon efektivigi sian amatan revon! Malhonoro, malriˆcegeco kaj rompita vivo — jen estas ˆcio, kio lin tie atendas, — kaj ˆcio tio ˆci estas nur tial, ke tiu ˆci timema brutaro, kiu kuˆsas sur la ferdeko, estas pli forta ol li sola, nur tial, ke en tiu ˆci okazo maldelikata besta forto havas pli grandan signifon, ol la spirita forto de genio! Se en liaj manoj sin trovus la egido de Ze˘
-
-uso, se per unu ekbato li povus ekstermi tiun ˆci tutan malkuraˆ
-
-gan bestaron, li ekstermus
+uso, se per unu ekbato li povus ekstermi tiun ĉi tutan malkuraĝan bestaron, li ekstermus
 
 
-gin kaj li sola irus anta˘
+gin kaj li sola irus antaŭ
 
 uen. Sed la forto estas sur ilia flanko, kaj post du tagoj la karaveloj ekiros
 
@@ -1177,111 +801,65 @@ uen. Sed la forto estas sur ilia flanko, kaj post du tagoj la karaveloj ekiros
 Nokto
 
 
-returnen. La admiralo kun malespero apogis la kapon sur la manojn, kaj la pla˘
+returnen. La admiralo kun malespero apogis la kapon sur la manojn, kaj la plaŭ
 
 udado de la akvo
 
 sur la flankojn de “Santa Maria” sonis en liaj oreloj kiel funebra sonorado.
 
-Jes, ˆcio, ˆcio pereis. La tuta vivo, ˆciuj laboroj kaj esperoj — ˆcio estas neniigita, kaj neniigita ˆ
+Jes, ĉio, ĉio pereis. La tuta vivo, ĉiuj laboroj kaj esperoj — ĉio estas neniigita, kaj neniigita ĝuste
 
-guste
+tiam, kiam ĉio kuniĝis, por pravigi ilin, por elmontri la ĝustecon de liaj supozoj! Serio da faktoj
 
-tiam, kiam ˆcio kuniˆ
+pruvis, ke tero sin trovas en la okcidento, la transflugo de birdoj klare parolas pri la proksimeco de tiu ĉi tero, la hodiaŭ
 
-gis, por pravigi ilin, por elmontri la ˆ
+uaj trovoj povus konvinki eĉ liajn plej obstinajn kontraŭ
 
-gustecon de liaj supozoj! Serio da faktoj
+uulojn. Ĉio diras, ke
 
-pruvis, ke tero sin trovas en la okcidento, la transflugo de birdoj klare parolas pri la proksimeco de tiu ˆci tero, la hodia˘
+li divenis la grandan sekreton de la oceano, — kaj en tiu ĉi sama tempo li, kiel ligita aglo, devas tordi sin en siaj ligiloj, ne povante eksvingi la potencajn flugilojn, por ĵeti sin renkonte al tiu ĉi tero, kiun oni forprenas de li! Ĉu tiuj ĉi malsaĝuloj komprenas, kion ili faras, ĉu ili komprenas, ke
 
-uaj trovoj povus konvinki eˆc liajn plej obstinajn kontra˘
+returniĝo ĝuste nun estas por li pli malbona ol morto, — ĉu ili povas tion ĉi kompreni? Ĉu ili povas
 
-uulojn. ˆ
+lmpreni?! Sur la tuta tera globo lmprenas nur kelkaj dekoj da kapoj tiel penetremaj, kiel li, kaj ekster ili — seninterrompa muro da malamikoj, enviantoj kaj malkleruloj, kiuj malamas ĉiun provon eliri al lumo el tiu sovaĝa nokto, al kiu ili memvole sndamnis. Kiel ĝoje krios tiu ĉi
 
-Cio diras, ke
-
-li divenis la grandan sekreton de la oceano, — kaj en tiu ˆci sama tempo li, kiel ligita aglo, devas tordi sin en siaj ligiloj, ne povante eksvingi la potencajn flugilojn, por ˆeti sin renkonte al tiu ˆci tero, kiun oni forprenas de li! ˆ
-
-Cu tiuj ˆci malsaˆ
-
-guloj komprenas, kion ili faras, ˆcu ili komprenas, ke
-
-returniˆ
-
-go ˆ
-
-guste nun estas por li pli malbona ol morto, — ˆcu ili povas tion ˆci kompreni? ˆ
-
-Cu ili povas
-
-lmpreni?! Sur la tuta tera globo lmprenas nur kelkaj dekoj da kapoj tiel penetremaj, kiel li, kaj ekster ili — seninterrompa muro da malamikoj, enviantoj kaj malkleruloj, kiuj malamas ˆciun provon eliri al lumo el tiu sovaˆ
-
-ga nokto, al kiu ili memvole sndamnis. Kiel ˆ
-
-goje krios tiu ˆci
-
-sovaˆ
-
-ga amaso, kiam li malhonore venos returne, per kiaj mokoj ˆ
-
-gi superˆetos lin, kun kia triumfo
+sovaĝa amaso, kiam li malhonore venos returne, per kiaj mokoj ĝi superĵetos lin, kun kia triumfo
 
 
-gi kriados, ke ˆ
-
-gi estis prava kaj ke li estas simple frenezulo! Sed ne grava ankora˘
+gi kriados, ke ĝi estis prava kaj ke li estas simple frenezulo! Sed ne grava ankoraŭ
 
 u estas tio, ke li
 
-estos premita en koton kaj neniigita: terura estas tio, ke lia ideo, lia infano, elnutrita per lia ˆsvito kaj sango, devos perei kaj perei ˆ
+estos premita en koton kaj neniigita: terura estas tio, ke lia ideo, lia infano, elnutrita per lia ŝvito kaj sango, devos perei kaj perei ĝuste tiam, kiam ĝia praveco estas metita ekster ĉian dubon. Ĉu
 
-guste tiam, kiam ˆ
+efektive li devas eltrinki ankoraŭ
 
-gia praveco estas metita ekster ˆcian dubon. ˆ
-
-Cu
-
-efektive li devas eltrinki ankora˘
-
-u tiun ˆci kalikon? ˆ
-
-Cu estis ne sufiˆca tio, kion li elsuferis — kaj por
+u tiun ĉi kalikon? Ĉu estis ne sufiĉa tio, kion li elsuferis — kaj por
 
 1.
 
 Nokto
 
 
-kio elsuferis? por ke en la anta˘
+kio elsuferis? por ke en la antaŭ
 
-utago de granda venko fali kiel ofero de blinda besta forto?! ˆ
+utago de granda venko fali kiel ofero de blinda besta forto?! Ĉu
 
-Cu
+efektive estis absolute nenia senco en tiuj tentoj, tra kiuj lndukis la enigma sorto, kaj vane li kondamnis sin al la suferoj de vaga vivo, malriĉegeco kaj mokado de malsaĝuloj?! Ne povas esti!
 
-efektive estis absolute nenia senco en tiuj tentoj, tra kiuj lndukis la enigma sorto, kaj vane li kondamnis sin al la suferoj de vaga vivo, malriˆcegeco kaj mokado de malsaˆ
+Ankoraŭ
 
-guloj?! Ne povas esti!
+u restis du tagoj, ankoraŭ
 
-Ankora˘
+u ne ĉio pereis. Ankoraŭ
 
-u restis du tagoj, ankora˘
+u kvardek ok horoj restas ĝis la fino de tiu ĉi
 
-u ne ˆcio pereis. Ankora˘
+batalo kun la lin persekutanta fato – kaj li batalos ĝis la fino mem! La admiralo fiere sin elrektigis...
 
-u kvardek ok horoj restas ˆ
+kaj subite li ekŝanceliĝis, kvazaŭ
 
-gis la fino de tiu ˆci
-
-batalo kun la lin persekutanta fato – kaj li batalos ˆ
-
-gis la fino mem! La admiralo fiere sin elrektigis...
-
-kaj subite li ekˆsanceliˆ
-
-gis, kvaza˘
-
-u en la tablon, apud kiu li sidis, ekbatus tondra sago. De la anta˘
+u en la tablon, apud kiu li sidis, ekbatus tondra sago. De la antaŭ
 
 ua
 
@@ -1291,56 +869,36 @@ Tero!!!
 
 Estis la dua horo je mateno, la 12-an de Oktobro de la jaro 1492. Sur la ferdeko de “Santa Maria”
 
-oni eka˘
+oni ekaŭ
 
-udis paˆsojn de homoj, vekiˆ
-
-gintaj el dormo, kaj subite sur ˆciuj tri ˆsipoj ekbruis la ˆ
-
-goja krio:
+udis paŝojn de homoj, vekiĝintaj el dormo, kaj subite sur ĉiuj tri ŝipoj ekbruis la ĝoja krio:
 
 “Tero, tero!”
 
-Li venkis. La admiralo — kaj de tiu ˆci minuto vicreˆ
+Li venkis. La admiralo — kaj de tiu ĉi minuto vicreĝo — malrapide falis sur la genuojn, kaj
 
-go — malrapide falis sur la genuojn, kaj
+neniam en la vivo liaj lipoj murmuris tian varmegan preĝon. “Tero! tero!” ĝoje ripetadis dekoj
 
-neniam en la vivo liaj lipoj murmuris tian varmegan preˆ
+da voĉoj. La admiralo mallaŭ
 
-gon. “Tero! tero!” ˆ
+ute preĝis. “Te Deum laudamus, Te Dominum confitemur”, murmuris
 
-goje ripetadis dekoj
+la lipoj de la admiralo. “Salve Regina” ĥore bruis la ŝipanaro. Kaj kiam, klara kaj majesta, la
 
-da voˆcoj. La admiralo malla˘
-
-ute preˆ
-
-gis. “Te Deum laudamus, Te Dominum confitemur”, murmuris
-
-la lipoj de la admiralo. “Salve Regina” ˆ
-
-hore bruis la ˆsipanaro. Kaj kiam, klara kaj majesta, la
-
-admiralo aperis sur la ferdeko, la ˆsipanaro kun estimego liberigis al li vojon, la ˆsipanoj salutis lin per entuziasmaj krioj kaj, falante anta˘
+admiralo aperis sur la ferdeko, la ŝipanaro kun estimego liberigis al li vojon, la ŝipanoj salutis lin per entuziasmaj krioj kaj, falante antaŭ
 
 u li sur la genuojn, kisis liajn manojn. Kaj li staris inter ili,
 
-kiel duondio, lumigita de la unuaj radioj de la leviˆ
-
-ganta suno, salutante per trankvila rideto “sian”
+kiel duondio, lumigita de la unuaj radioj de la leviĝanta suno, salutante per trankvila rideto “sian”
 
 1.
 
 Nokto
 
 
-teron, kaj en liaj okuloj brulis la fajro de genio, kiu venkis sian sorton. La nokto de lia vivo finiˆ
+teron, kaj en liaj okuloj brulis la fajro de genio, kiu venkis sian sorton. La nokto de lia vivo finiĝis,
 
-gis,
-
-kaj komenciˆ
-
-gis hela, solena tago.
+kaj komenciĝis hela, solena tago.
 
 2. La hejmo de la metiisto
 
@@ -1348,25 +906,21 @@ De Nov-Jorka kuracisto. Rerakontita de E. Weilshäuser
 
 Tiu rakonto aperis en LE de Junio kaj .
 
-Unu vespero, en la unua parto de la vintro, la sonorilo estis forte ektirita, kaj la servantino, kiu malfermis la pordon, raportis al mi, ke ia homo deziras paroli kun mi. Servanto faras certajn diferencigojn inter “homo”, “sinjoro” kaj “persono”. La homo staris en la anta˘
+Unu vespero, en la unua parto de la vintro, la sonorilo estis forte ektirita, kaj la servantino, kiu malfermis la pordon, raportis al mi, ke ia homo deziras paroli kun mi. Servanto faras certajn diferencigojn inter “homo”, “sinjoro” kaj “persono”. La homo staris en la antaŭ
 
-uˆcambro, sed mi
+uĉambro, sed mi
 
-miris, kial li ne estis raportita kiel “sinjoro”. Lia vesto estis tre pura, sed simpla, kaj el ne tre delikataj ˆstofoj. Lia supra ˆcemizo, tiu ˆci signo de pli delikata stato, estis blanka, en plena ordo kaj preska˘
+miris, kial li ne estis raportita kiel “sinjoro”. Lia vesto estis tre pura, sed simpla, kaj el ne tre delikataj ŝtofoj. Lia supra ĉemizo, tiu ĉi signo de pli delikata stato, estis blanka, en plena ordo kaj preskaŭ
 
-u eleganta. ˆ
+u eleganta. Ĉio en li montris certan solidecon, sed nenio prezentis al mi klarigon pri lia
 
-Cio en li montris certan solidecon, sed nenio prezentis al mi klarigon pri lia
+situacio en la vivo. Laŭ
 
-situacio en la vivo. La˘
+u sia eksteraĵo li ŝajnis konvena homo. Lia parolado estis simpla, klara, rekta
 
-u sia eksteraˆo li ˆsajnis konvena homo. Lia parolado estis simpla, klara, rekta
+kaj kun certa nuanco de memfideco, kion oni ĉe simpla homo ordinare tre malofte trovas.
 
-kaj kun certa nuanco de memfideco, kion oni ˆce simpla homo ordinare tre malofte trovas.
-
-“Sinjoro doktoro,” li diris, “mi volus vin peti veni al mia infano; ni timas, ke al ˆ
-
-gi minacas atako
+“Sinjoro doktoro,” li diris, “mi volus vin peti veni al mia infano; ni timas, ke al ĝi minacas atako
 
 de krupo.”
 
@@ -1375,77 +929,53 @@ de krupo.”
 La hejmo de la metiisto
 
 
-Mi prenis mian ˆcapelon kaj premis lin anta˘
+Mi prenis mian ĉapelon kaj premis lin antaŭ
 
-uen, ˆcar, se lia supozo estus ˆ
+uen, ĉar, se lia supozo estus ĝusta, oni tie ĉi ne devis
 
-gusta, oni tie ˆci ne devis
+perdi tempon. Ĉe tiu ĉi malsano unu horo povas decidi inter vivo kaj morto. Post minuto ni estis
 
-perdi tempon. ˆ
-
-Ce tiu ˆci malsano unu horo povas decidi inter vivo kaj morto. Post minuto ni estis
-
-sur la strato kaj paˆsis rapide ira unu el niaj larˆ
-
-gaj aleoj. “La infano,” li diris, “ludis anta˘
+sur la strato kaj paŝis rapide ira unu el niaj larĝaj aleoj. “La infano,” li diris, “ludis antaŭ
 
 u la pordo,
 
-manˆ
+manĝis kun apetito sian vespermanĝon, iris poste dormi, kaj antaŭ
 
-gis kun apetito sian vespermanˆ
-
-gon, iris poste dormi, kaj anta˘
-
-u mallonge ˆ
-
-gi vekiˆ
-
-gis tre ra˘
+u mallonge ĝi vekiĝis tre raŭ
 
 uka kaj
 
-kun sufoka tusado.” Tiu ˆci okazo prezentis preska˘
+kun sufoka tusado.” Tiu ĉi okazo prezentis preskaŭ
 
-u nenian dubon, kaj mi rapidigis miajn paˆsojn
+u nenian dubon, kaj mi rapidigis miajn paŝojn
 
-kaj post kelkaj minutoj mi atingis kun mia akompananto la pordon de la domo. Ni levadis nin ˆciam pli kaj pli alte ˆ
+kaj post kelkaj minutoj mi atingis kun mia akompananto la pordon de la domo. Ni levadis nin ĉiam pli kaj pli alte ĝis la kvara etaĝo. La lasta etaĝo de la ŝtuparo estis kovrita per tapiŝoj, kaj de supre
 
-gis la kvara etaˆ
+lumis al ni malgranda lampo. Antaŭ
 
-go. La lasta etaˆ
+u la pordo kuŝis bonega kaj tre fortika mato. Vi poste vidos,
 
-go de la ˆstuparo estis kovrita per tapiˆsoj, kaj de supre
+kial mi turnas atenton sur tiujn ĉi malgrandajn detalaĵojn. Mi eniris en la malfermitan pordon kaj estis salutita de sufiĉe bela, pure kaj orde vestita virino, kiu ne povis esti iu alia, ol la edzino de mia akompananto.
 
-lumis al ni malgranda lampo. Anta˘
+“Mi ĝojas, ke vi tiel baldaŭ
 
-u la pordo kuˆsis bonega kaj tre fortika mato. Vi poste vidos,
+u venis,” ŝi salutis min kun mola, pura akcento. “Vilĉjo, kiel ŝajnas,
 
-kial mi turnas atenton sur tiujn ˆci malgrandajn detalaˆojn. Mi eniris en la malfermitan pordon kaj estis salutita de sufiˆce bela, pure kaj orde vestita virino, kiu ne povis esti iu alia, ol la edzino de mia akompananto.
+estas tiel elturmentita, ke li apenaŭ
 
-“Mi ˆ
-
-gojas, ke vi tiel balda˘
-
-u venis,” ˆsi salutis min kun mola, pura akcento. “Vilˆcjo, kiel ˆsajnas,
-
-estas tiel elturmentita, ke li apena˘
-
-u povas spiri.” Kaj post minuto, kiam ni aliris al lia lito, mi a˘
+u povas spiri.” Kaj post minuto, kiam ni aliris al lia lito, mi aŭ
 
 udis
 
 la senduban sonon de krupo, kiu tute prave plenigis per tia timo la korojn de la gepatroj.
 
-“ ˆ
+“ Ĉu tio ĉi estas krupo, sinjoro doktoro?” demandis la patro kun ekscitita voĉo, kiam mi klinis min super la infanon, belan trijaran knabon.
 
-Cu tio ˆci estas krupo, sinjoro doktoro?” demandis la patro kun ekscitita voˆco, kiam mi klinis min super la infanon, belan trijaran knabon.
+“Sendube, tre serioza atako. De kiam la afero ekŝajnis al vi suspekta?”
 
-“Sendube, tre serioza atako. De kiam la afero ekˆsajnis al vi suspekta?”
+“Antaŭ
 
-“Anta˘
-
-u ˆcirka˘
+u ĉirkaŭ
 
 u unu horo,” estis la respondo, en kiu sonis forteco de karaktero. Mi ekrigardis la
 
@@ -1454,61 +984,31 @@ u unu horo,” estis la respondo, en kiu sonis forteco de karaktero. Mi ekrigard
 La hejmo de la metiisto
 
 
-patrinon. ˆ
+patrinon. Ŝi estis tre pala, sed ne kuraĝis paroli.
 
-Si estis tre pala, sed ne kuraˆ
+“En tia okazo estas kredeble nur tre malmulte da danĝero,” mi diris, “sed ni devas tamen ion
 
-gis paroli.
+fari. Ĉu vi havas akvon en la domo?”
 
-“En tia okazo estas kredeble nur tre malmulte da danˆ
+La viro aliris al unu kabineto, malfermis du pordojn, kaj oni povis nun vidi belan banan kuvon, parte plenigitan de akvo. Tio ĉi estis pli, ol mi kuraĝis esperi, sed mi ne havis tempon, por miri. La
 
-gero,” mi diris, “sed ni devas tamen ion
+malgranda knabo estis en forta febro kaj malfacile bataladis pro spiro. Mi elprenis lin el lia varma lito, en kiu li kuŝis sur bela hara matraco, je kiu nenia princo bezonus honti, senvestigis lin de liaj noktaj vestoj, starigis lin en la kuvon kaj ordonis al lia patro verŝi tri sitelojn da malvarma akvo super lian kolon kaj bruston, dum mi per mia mano energie lin frotadis. Poste ni lin sekigis kaj frotadis tiel longe, ĝis la tuta korpo fariĝis flame ruĝa. Poste mi eltordis grandan viŝilon, trempitan
 
-fari. ˆ
-
-Cu vi havas akvon en la domo?”
-
-La viro aliris al unu kabineto, malfermis du pordojn, kaj oni povis nun vidi belan banan kuvon, parte plenigitan de akvo. Tio ˆci estis pli, ol mi kuraˆ
-
-gis esperi, sed mi ne havis tempon, por miri. La
-
-malgranda knabo estis en forta febro kaj malfacile bataladis pro spiro. Mi elprenis lin el lia varma lito, en kiu li kuˆsis sur bela hara matraco, je kiu nenia princo bezonus honti, senvestigis lin de liaj noktaj vestoj, starigis lin en la kuvon kaj ordonis al lia patro verˆsi tri sitelojn da malvarma akvo super lian kolon kaj bruston, dum mi per mia mano energie lin frotadis. Poste ni lin sekigis kaj frotadis tiel longe, ˆ
-
-gis la tuta korpo fariˆ
-
-gis flame ruˆ
-
-ga. Poste mi eltordis grandan viˆsilon, trempitan
-
-en malvarman akvon, metis ˆ
-
-gin ˆcirka˘
+en malvarman akvon, metis ĝin ĉirkaŭ
 
 u lian kolon kaj envolvis lin en lanajn litkovrilojn. La malgranda
 
-brava knabo ˆcion trankvile elportis, kvaza˘
+brava knabo ĉion trankvile elportis, kvazaŭ
 
-u li komprenus, ke en apudestado de lia patro povus fariˆ
+u li komprenus, ke en apudestado de lia patro povus fariĝi
 
-gi
-
-al li nenio malbona. Post dekkvin minutoj aperis riˆca ˆsvitado, la infano falis en sanan dormon kaj povis denove libere spiri. La danˆ
-
-gero pasis; tiel rapide pasas tiu ˆci malsano kaj tiel facile ˆ
-
-gi estas
+al li nenio malbona. Post dekkvin minutoj aperis riĉa ŝvitado, la infano falis en sanan dormon kaj povis denove libere spiri. La danĝero pasis; tiel rapide pasas tiu ĉi malsano kaj tiel facile ĝi estas
 
 kuracata.
 
-La zorgoplena vizaˆ
+La zorgoplena vizaĝo de la patro heliĝis, kaj super la vizaĝon de la patrino kuris radio de feliĉo. Mi
 
-go de la patro heliˆ
-
-gis, kaj super la vizaˆ
-
-gon de la patrino kuris radio de feliˆco. Mi
-
-direktadis miajn rigardojn de unu al la alia, kaj pli ol iam mi estis en dubo, kian pozicion en la vivo ili povas okupi. Signoj de eminenta deveno a˘
+direktadis miajn rigardojn de unu al la alia, kaj pli ol iam mi estis en dubo, kian pozicion en la vivo ili povas okupi. Signoj de eminenta deveno aŭ
 
 u pli alta eduko ne estis videblaj; ili ne faris la impreson
 
@@ -1517,117 +1017,77 @@ u pli alta eduko ne estis videblaj; ili ne faris la impreson
 La hejmo de la metiisto
 
 
-de bonklasaj homoj, kiuj falis en malriˆcecon. Pli ˆ
-
-guste ˆsajnis, ke ni havas tie ˆci okazon kontra˘
+de bonklasaj homoj, kiuj falis en malriĉecon. Pli ĝuste ŝajnis, ke ni havas tie ĉi okazon kontraŭ
 
 uan:
 
-ˆsajnis pli ˆ
-
-guste, ke ili de pli malalta ˆstupo de la vivo levis sin al pli alta. Mi rigardis ˆcirka˘
+ŝajnis pli ĝuste, ke ili de pli malalta ŝtupo de la vivo levis sin al pli alta. Mi rigardis ĉirkaŭ
 
 uen en
 
-la ˆcambro, kiu okaze estis la dormoˆcambro. ˆ
+la ĉambro, kiu okaze estis la dormoĉambro. Ĉio estis en plej bona ordo. La litoj estis puraj, sed
 
-Cio estis en plej bona ordo. La litoj estis puraj, sed
+simplaj, la blanka stebita litkovrilo ne povis kosti pli ol 10 ŝilingojn, sed kiel bele ĝi elrigardis! La
 
-simplaj, la blanka stebita litkovrilo ne povis kosti pli ol 10 ˆsilingojn, sed kiel bele ˆ
-
-gi elrigardis! La
-
-blankaj flankkurtenoj estis el malkara muslino, sed iliaj faldoj pendis tiel dense, kvaza˘
+blankaj flankkurtenoj estis el malkara muslino, sed iliaj faldoj pendis tiel dense, kvazaŭ
 
 u ili estus el
 
-damasko — kaj kiel konvene ili elrigardis! La banan kuvon kun la dense falditaj kurtenoj mi ne povis taksi pli ol 10 dolaroj. La tualeta tablo de eleganta formo kaj tute kovrita estis sendube el pina ligno kaj kostis duonon da dolaro. La pentraˆoj sur la muro estis bone koloritaj litografaˆoj —
+damasko — kaj kiel konvene ili elrigardis! La banan kuvon kun la dense falditaj kurtenoj mi ne povis taksi pli ol 10 dolaroj. La tualeta tablo de eleganta formo kaj tute kovrita estis sendube el pina ligno kaj kostis duonon da dolaro. La pentraĵoj sur la muro estis bone koloritaj litografaĵoj —
 
-pli belaj, multe pli belaj, ol oleaj pentraˆoj, kiujn mi vidis en domoj de milionuloj: ili povis kosti po tri ˆ
+pli belaj, multe pli belaj, ol oleaj pentraĵoj, kiujn mi vidis en domoj de milionuloj: ili povis kosti po tri ĝis kvin ŝilingoj kaj la kadroj po unu dolaro. La planko estis kovrita per belaj tapiŝoj, kaj la muroj estis de hela koloro. Per unu vorto, la ĉambro estis tuta ornamujeto — en ĉiuj partoj tiel en ordo, kvazaŭ
 
-gis kvin ˆsilingoj kaj la kadroj po unu dolaro. La planko estis kovrita per belaj tapiˆsoj, kaj la muroj estis de hela koloro. Per unu vorto, la ˆcambro estis tuta ornamujeto — en ˆciuj partoj tiel en ordo, kvaza˘
-
-u artisto ˆ
-
-gin aranˆ
-
-gis.
+u artisto ĝin aranĝis.
 
 Lasante la knabon al trankvila dormado kaj donante la necesajn klarigojn pri la bano post lia
 
-vekiˆ
+vekiĝo, mi iris kun la gemastroj en la duan ĉambron, kiu posedis alian, sed egale belan aranĝon.
 
-go, mi iris kun la gemastroj en la duan ˆcambron, kiu posedis alian, sed egale belan aranˆ
+Oni povus ĝin preni por gastoĉambro, por laborejo de artisto aŭ
 
-gon.
+u por manĝoĉambro. La muroj estis
 
-Oni povus ˆ
+kovritaj per pentraĵoj — portretoj, historiaj skizoj kaj pejzaĝoj — ĉio pentraĵoj, kiujn povis elekti
 
-gin preni por gastoˆcambro, por laborejo de artisto a˘
+nur homo kun gusto ĉe modestaj rimedoj, kiuj tamen havas tiom same grandan indon, kiel bonaj
 
-u por manˆ
-
-goˆcambro. La muroj estis
-
-kovritaj per pentraˆoj — portretoj, historiaj skizoj kaj pejzaˆ
-
-goj — ˆcio pentraˆoj, kiujn povis elekti
-
-nur homo kun gusto ˆce modestaj rimedoj, kiuj tamen havas tiom same grandan indon, kiel bonaj
-
-libroj. Kaj parolante pri tiuj ˆci lastaj, mi devas tie ˆci rimarki, ke apud la kameno pendis malgranda 2.
+libroj. Kaj parolante pri tiuj ĉi lastaj, mi devas tie ĉi rimarki, ke apud la kameno pendis malgranda 2.
 
 La hejmo de la metiisto
 
 
-biblioteko, kiu ˆce la unua rigardo montris al mi, ke ˆ
-
-gi enhavas la plej elektitajn trezorojn de la angla
+biblioteko, kiu ĉe la unua rigardo montris al mi, ke ĝi enhavas la plej elektitajn trezorojn de la angla
 
 literaturo.
 
-La mastro iris al la skribotablo, malfermis unu fakon kaj elprenis monon. “Kiom mi ˆsuldas al vi, sinjoro doktoro?” li demandis, tenante prete la monon.
+La mastro iris al la skribotablo, malfermis unu fakon kaj elprenis monon. “Kiom mi ŝuldas al vi, sinjoro doktoro?” li demandis, tenante prete la monon.
 
-Levante min sur la ˆstuparon, mi pensis, ke mi devos atendi je’ mia honorario, a˘
+Levante min sur la ŝtuparon, mi pensis, ke mi devos atendi je’ mia honorario, aŭ
 
-u ke mi ˆ
+u ke mi ĝin
 
-gin
+neniam ricevos, sed nun ĉio ŝanĝiĝis. Mi ne bezonis nun, kiel ĝi ofte okazas, sciiĝi pri la pli detalaj
 
-neniam ricevos, sed nun ˆcio ˆsanˆ
+cirkonstancoj kaj mezuri laŭ
 
-giˆ
-
-gis. Mi ne bezonis nun, kiel ˆ
-
-gi ofte okazas, sciiˆ
-
-gi pri la pli detalaj
-
-cirkonstancoj kaj mezuri la˘
-
-u tio ˆci mian postulon. La homo staris anta˘
+u tio ĉi mian postulon. La homo staris antaŭ
 
 u mi preta por pagi; tamen
 
 videble li apartenis al la klaso de laboristoj kaj estis tre malproksima de bonhaveco; mi tial povis difini al li nur la plej malaltan sumon.
 
-“Unu dolaro ˆsajnas al mi ne sufiˆca,” li respondis. “Vi havis pli grandan laboron, ol la solan skribadon de recepto.”
+“Unu dolaro ŝajnas al mi ne sufiĉa,” li respondis. “Vi havis pli grandan laboron, ol la solan skribadon de recepto.”
 
 
 Cu vi laboras por via sintenado?” mi demandis, esperante iom malkovri la sekreton. Li ridetis
 
-kaj montris al mi sian manon, kiu prezentis la signojn de honesta laborado. “Vi estas metiisto,” mi diris kun la intenco sciiˆ
+kaj montris al mi sian manon, kiu prezentis la signojn de honesta laborado. “Vi estas metiisto,” mi diris kun la intenco sciiĝi pli multe.
 
-gi pli multe.
+“Prenu tion ĉi,” li diris kaj metis kun nerifuzebla gesto dudolaran banknoton en mian manon,
 
-“Prenu tion ˆci,” li diris kaj metis kun nerifuzebla gesto dudolaran banknoton en mian manon,
+“kaj mi kontentigos vian scivolecon, ĉar vi ja ne povas kaŝi, ke vi estas iom scivola.”
 
-“kaj mi kontentigos vian scivolecon, ˆcar vi ja ne povas kaˆsi, ke vi estas iom scivola.”
-
-En ˆcio tio ˆci estis la honesta, estiminda sincereco, kiu havis por mi apartan ˆcarmon. Mi metis la banknoton en la poˆson, dum la mastro iris al la pordo, malfermis ˆ
-
-gin kaj montris al mi kabineton
+En ĉio tio ĉi estis la honesta, estiminda sincereco, kiu havis por mi apartan ĉarmon. Mi metis la banknoton en la poŝon, dum la mastro iris al la pordo, malfermis ĝin kaj montris al mi kabineton
 
 2.
 
@@ -1636,362 +1096,240 @@ La hejmo de la metiisto
 
 de meza grandeco, en kiu mi de la unua rigardo ekkonis metiejon de botisto.
 
-“Vi estas kredeble eksterordinara laboristo,” mi diris, ˆcirka˘
+“Vi estas kredeble eksterordinara laboristo,” mi diris, ĉirkaŭ
 
-urigardante la ˆcambron, kiu ˆsajnis al
+urigardante la ĉambron, kiu ŝajnis al
 
-mi preska˘
+mi preskaŭ
 
-u lukse meblita, dum ˆce pli proksima observado de ˆciu objekto fariˆ
-
-gis al mi klare, ke ˆ
-
-gi ne
+u lukse meblita, dum ĉe pli proksima observado de ĉiu objekto fariĝis al mi klare, ke ĝi ne
 
 povas multe kosti.
 
 “Ne, vi eraras. Mi perlaboras nur iom pli ol unu dolaron en tago. Mia edzino iom helpas. Krom
 
-la domaj laboroj kaj la zorgado pri la infano ˆsi perlaboras tiom, ke nia semajna enspezo prezentas mezonombre ok dolarojn. Ni komencis per nenio, kaj ni nun vivas tiel, kiel vi vidas.”
+la domaj laboroj kaj la zorgado pri la infano ŝi perlaboras tiom, ke nia semajna enspezo prezentas mezonombre ok dolarojn. Ni komencis per nenio, kaj ni nun vivas tiel, kiel vi vidas.”
 
-Tiu ˆci komforto, tiu ˆci konvena aranˆ
+Tiu ĉi komforto, tiu ĉi konvena aranĝo, kiu prezentis preskaŭ
 
-go, kiu prezentis preska˘
-
-u lukson, ˆcio tio ˆci por ok dolaroj
+u lukson, ĉio tio ĉi por ok dolaroj
 
 semajne! Mi esprimis mian miregon.
 
-“Mi estus en granda timo, se ni tiom devus elspezi,” li rimarkis. “Ni kun tio ˆci ne sole vivis ˆ
+“Mi estus en granda timo, se ni tiom devus elspezi,” li rimarkis. “Ni kun tio ĉi ne sole vivis ĝis
 
-gis
+nun, sed ni havas ankaŭ
 
-nun, sed ni havas anka˘
+u jam ion en la ŝpara banko.” “ Ĉu vi volos esti tiel bona kaj klarigi al mi,
 
-u jam ion en la ˆspara banko.” “ ˆ
+kiel vi tion ĉi faras?” mi demandis, ĉar mi efektive forte volis sciiĝi, kiel botisto kun edzino kaj
 
-Cu vi volos esti tiel bona kaj klarigi al mi,
-
-kiel vi tion ˆci faras?” mi demandis, ˆcar mi efektive forte volis sciiˆ
-
-gi, kiel botisto kun edzino kaj
-
-infano, perlaborante ok dolarojn semajne, povas vivi en komforto kaj eleganteco kaj ankora˘
+infano, perlaborante ok dolarojn semajne, povas vivi en komforto kaj eleganteco kaj ankoraŭ
 
 u kolekti
 
 monon.
 
-“Kun plezuro,” li respondis, “ˆcar eble vi aliajn, kiuj ne estas en pli bona stato, ol mi, povos konvinki, ke ili faru al si sian situacion kiel eble plej oportuna.”
+“Kun plezuro,” li respondis, “ĉar eble vi aliajn, kiuj ne estas en pli bona stato, ol mi, povos konvinki, ke ili faru al si sian situacion kiel eble plej oportuna.”
 
-Mi prenis la donitan al mi seˆ
-
-gon, kaj ni sidiˆ
-
-gis, dum lia edzino, a˘
+Mi prenis la donitan al mi seĝon, kaj ni sidiĝis, dum lia edzino, aŭ
 
 uskultinte la facilan kaj regulan
 
-spiradon de sia infano, sidiˆ
-
-gis, por kudri.
+spiradon de sia infano, sidiĝis, por kudri.
 
 2.
 
 La hejmo de la metiisto
 
 
-“Mia nomo estas William Carter,” li diris. “Mia patro mortis, kiam mi estis ankora˘
+“Mia nomo estas William Carter,” li diris. “Mia patro mortis, kiam mi estis ankoraŭ
 
 u juna, kaj,
 
-posedante ordinaran lernejan sciadon, mi estis donita al botisto, por lerni. Mi estis granda amanto de legado, kaj mian liberan tempon mi pleje uzadis tiel, ke mi konatiˆ
+posedante ordinaran lernejan sciadon, mi estis donita al botisto, por lerni. Mi estis granda amanto de legado, kaj mian liberan tempon mi pleje uzadis tiel, ke mi konatiĝadis kun la libroj el la biblioteko
 
-gadis kun la libroj el la biblioteko
+de la metiolernantoj. La plej multe plaĉis al mi la plenaj je saĝo de la vivo verkoj de W. Cobbett.
 
-de la metiolernantoj. La plej multe plaˆcis al mi la plenaj je saˆ
+Mi decidis sekvi lian ekzemplon kaj labori, kiom mi povas, por mia kleriĝo, kaj mi pensas, ke mi ne
 
-go de la vivo verkoj de W. Cobbett.
-
-Mi decidis sekvi lian ekzemplon kaj labori, kiom mi povas, por mia kleriˆ
-
-go, kaj mi pensas, ke mi ne
-
-vane laboris. Sed la edukado de la homo da˘
+vane laboris. Sed la edukado de la homo daŭ
 
 uras la tutan vivon, kaj ju pli mi lernas, des pli multe
 
-mi vidas, ke mi devas ankora˘
+mi vidas, ke mi devas ankoraŭ
 
 u lerni.
 
-Mi estis ankora˘
+Mi estis ankoraŭ
 
-u de nelonge submajstro, kiam mi enamiˆ
-
-gis en mian Marion tie, kiun multaj
+u de nelonge submajstro, kiam mi enamiĝis en mian Marion tie, kiun multaj
 
 nomas tre bela, kiun mi tamen ekkonis kiel tre bonan.”
 
-Mario ekrigardis kun tia gaja, ˆcarma rideto, ke la opinio de multaj ˆsajnis al mi tute prava.
+Mario ekrigardis kun tia gaja, ĉarma rideto, ke la opinio de multaj ŝajnis al mi tute prava.
 
-“Laborinte unu jaron kiel submajstro kaj ˆsparinte kelkajn dolarojn (mi havis gravan ka˘
+“Laborinte unu jaron kiel submajstro kaj ŝparinte kelkajn dolarojn (mi havis gravan kaŭ
 
 uzon por
 
-ˆspari), mi edziˆ
+ŝpari), mi edziĝis kun mia Mario. Mi loĝis ĉe ŝia patro, kaj ŝi ĉirkaŭ
 
-gis kun mia Mario. Mi loˆ
+ukudradis ŝuojn por la magazeno,
 
-gis ˆce ˆsia patro, kaj ˆsi ˆcirka˘
+por kiu mi laboradis. Tiel ni vivis kelkajn semajnojn en la domo de ŝiaj gepatroj, sed tio ĉi ja ne estis nia propra hejmo, kaj tiel ni decidis aranĝi propran mastraĵon. Ni povis pensi nur pri modesta
 
-ukudradis ˆsuojn por la magazeno,
+loĝejo, kaj mi tutan semajnon serĉis tian, ĉar jen loĝejo estis por mi tro kara, jen tro mizera. Fine
 
-por kiu mi laboradis. Tiel ni vivis kelkajn semajnojn en la domo de ˆsiaj gepatroj, sed tio ˆci ja ne estis nia propra hejmo, kaj tiel ni decidis aranˆ
+mi trovis tiun ĉi loĝejon. Ĝi estis nova kaj pura, alta kaj kun bona aero, kaj mi pensis, ke estus
 
-gi propran mastraˆon. Ni povis pensi nur pri modesta
+oportune loĝi en ĝi. Mi luis ĝin por kvindek dolaroj por jaro, ĉar kvankam la loĝejoj ĉirkaŭ
 
-loˆ
+u ni ĉiuj
 
-gejo, kaj mi tutan semajnon serˆcis tian, ˆcar jen loˆ
-
-gejo estis por mi tro kara, jen tro mizera. Fine
-
-mi trovis tiun ˆci loˆ
-
-gejon. ˆ
-
-Gi estis nova kaj pura, alta kaj kun bona aero, kaj mi pensis, ke estus
-
-oportune loˆ
-
-gi en ˆ
-
-gi. Mi luis ˆ
-
-gin por kvindek dolaroj por jaro, ˆcar kvankam la loˆ
-
-gejoj ˆcirka˘
-
-u ni ˆciuj
-
-estas pli karaj, nia mastro kontentiˆ
-
-gas je1 tiu ˆci sumo, ˆcar li estas kontenta je ni kiel luantoj. La
+estas pli karaj, nia mastro kontentiĝas je1 tiu ĉi sumo, ĉar li estas kontenta je ni kiel luantoj. La
 
 2.
 
 La hejmo de la metiisto
 
 
-loˆ
+loĝejo tiel jam estis, sed ĝi estis malplena, kaj krom ni mem ni havis nur tre malmulte por enporti,
 
-gejo tiel jam estis, sed ˆ
-
-gi estis malplena, kaj krom ni mem ni havis nur tre malmulte por enporti,
-
-sed ni gaje komencis labori, ni penadis perlaboradi kiel eble pli multe, ni ˆsparis, kiom ni povis, —
+sed ni gaje komencis labori, ni penadis perlaboradi kiel eble pli multe, ni ŝparis, kiom ni povis, —
 
 kaj vi vidas, kion ni atingis.”
 
-“Mi vidas, sed mi ne komprenas,” mi diris kun la intenco a˘
+“Mi vidas, sed mi ne komprenas,” mi diris kun la intenco aŭ
 
-udi ion pri la mastrumado de tiu ˆci
+udi ion pri la mastrumado de tiu ĉi
 
 modesta kaj bela hejmo.
 
-“Nu, tio ˆci estas sufiˆce simpla. Kiam mi kun mia edzino tie ˆci enloˆ
+“Nu, tio ĉi estas sufiĉe simpla. Kiam mi kun mia edzino tie ĉi enloĝiĝis kaj ni okupis nian loĝejon
 
-giˆ
+kun unu tablo, du seĝoj, unu forno por kuirado, unu aŭ
 
-gis kaj ni okupis nian loˆ
+u du patoj kaj unu mallarĝa lito kun pajla
 
-gejon
-
-kun unu tablo, du seˆ
-
-goj, unu forno por kuirado, unu a˘
-
-u du patoj kaj unu mallarˆ
-
-ga lito kun pajla
-
-matraco, ni faris konsiliˆ
-
-gon de milito. Nu, kara Mario, mi diris, ni estas tie ˆci; dume ni havas ankora˘
+matraco, ni faris konsiliĝon de milito. Nu, kara Mario, mi diris, ni estas tie ĉi; dume ni havas ankoraŭ
 
 u
 
-nenion kaj devas ˆcion ankora˘
+nenion kaj devas ĉion ankoraŭ
 
-u akiri, kaj por tio ˆci ni povas kalkuli nur je niaj dek fingroj.
+u akiri, kaj por tio ĉi ni povas kalkuli nur je niaj dek fingroj.
 
-Ni trovis, ke ni povas mezonombre perlabori ok dolarojn. Ni tial decidis vivi tiel malkare, kiel nur eble, ˆspari, kiom ni nur povos, kaj kiom eble — ˆcion fari mem. Nia pago por la loˆ
+Ni trovis, ke ni povas mezonombre perlabori ok dolarojn. Ni tial decidis vivi tiel malkare, kiel nur eble, ŝpari, kiom ni nur povos, kaj kiom eble — ĉion fari mem. Nia pago por la loĝejo prezentis
 
-gejo prezentis
+la sumon de unu dolaro semajne, nia brula materialo, lumigo, uzado de akvo kaj aliaj bagateloj ankoraŭ
 
-la sumon de unu dolaro semajne, nia brula materialo, lumigo, uzado de akvo kaj aliaj bagateloj ankora˘
+u unu dolaron. Tian saman sumon ni difinis por vestoj, kaj per tio, ke ni aĉetas la plej bonajn ŝtofojn kaj penas konservi la vestojn, kiom ni nur povas, ni povas ĉiam esti bone vestitaj. Eĉ mia edzino estas kontenta je sia vestaro kaj trovas, ke kruda silko po 6 ŝilingoj por ulno estas kompare kun la tempo de uzado pli malkara, ol kalikoto po 1 ŝilingo. Tio ĉi faras 3 dolarojn semajne, kaj nun restas ankoraŭ
 
-u unu dolaron. Tian saman sumon ni difinis por vestoj, kaj per tio, ke ni aˆcetas la plej bonajn ˆstofojn kaj penas konservi la vestojn, kiom ni nur povas, ni povas ˆciam esti bone vestitaj. Eˆc mia edzino estas kontenta je sia vestaro kaj trovas, ke kruda silko po 6 ˆsilingoj por ulno estas kompare kun la tempo de uzado pli malkara, ol kalikoto po 1 ˆsilingo. Tio ˆci faras 3 dolarojn semajne, kaj nun restas ankora˘
+u la manĝaĵoj. Por tio ĉi mi kalkulas por ni tri unu dolaron semajne.” “Tio estas
 
-u la manˆ
-
-gaˆoj. Por tio ˆci mi kalkulas por ni tri unu dolaron semajne.” “Tio estas
-
-unu dolaron por ˆciu persono?” “Ne, unu dolaron por ni ˆciuj. ˆ
-
-Sajnas, ke vi estas surprizita, sed la
+unu dolaron por ĉiu persono?” “Ne, unu dolaron por ni ĉiuj. Ŝajnas, ke vi estas surprizita, sed la
 
 2.
 
 La hejmo de la metiisto
 
 
-kalkulo estas ˆ
+kalkulo estas ĝusta.”
 
-gusta.”
+“En la komenco ni elspezadis por tio ĉi pli multe, sed kun la tempo ni lernis vivi pli bone kaj pli malkare, tiel ke post la pagado de ĉiŭ
 
-“En la komenco ni elspezadis por tio ˆci pli multe, sed kun la tempo ni lernis vivi pli bone kaj pli malkare, tiel ke post la pagado de ˆci˘
+uj elspezoj por loĝejo, hejtado, lumigado, vestoj, akvo kaj
 
-uj elspezoj por loˆ
-
-gejo, hejtado, lumigado, vestoj, akvo kaj
-
-manˆ
-
-gaˆo restas ankora˘
+manĝaĵo restas ankoraŭ
 
 u pura superfluo de 4 dolaroj semajne. Mi ne kalkulis kompreneble flankajn
 
-elspezojn, ekzemple se ni iam vizitas la teatron a˘
+elspezojn, ekzemple se ni iam vizitas la teatron aŭ
 
-u koncerton, a˘
+u koncerton, aŭ
 
-u havas gastojn ˆce ni.”
+u havas gastojn ĉe ni.”
 
-Rimarkinte rideton sur miaj lipoj, li da˘
+Rimarkinte rideton sur miaj lipoj, li daŭ
 
-urigis: “Jes, ni akceptas anka˘
+urigis: “Jes, ni akceptas ankaŭ
 
-u gastojn kaj amuzas nin ˆce
+u gastojn kaj amuzas nin ĉe
 
-tio ˆci tre bone. Iafoje ni havas dekon da gastoj, kaj ilia regalado per ˆcokolado, kukoj k. t. p. kostas al ni ne pli ol 2 dolarojn; sed tio ˆci anka˘
+tio ĉi tre bone. Iafoje ni havas dekon da gastoj, kaj ilia regalado per ĉokolado, kukoj k. t. p. kostas al ni ne pli ol 2 dolarojn; sed tio ĉi ankaŭ
 
-u ne tro ofte okazas. Tiel al ni en ˆcia okazo restas ankora˘
+u ne tro ofte okazas. Tiel al ni en ĉia okazo restas ankoraŭ
 
 u
 
-200 dolaroj jare, por kiuj ni nin aranˆ
+200 dolaroj jare, por kiuj ni nin aranĝis, kiel vi vidas, kaj rezervis kapitaleton en la ŝpara banko.”
 
-gis, kiel vi vidas, kaj rezervis kapitaleton en la ˆspara banko.”
+“Mi vidas ĉion tion ĉi,” mi diris, “nur ne kiel vi vivas. Multaj metiistoj elspezas pli ol tion ĉi por cigaroj, ne parolante jam pri drj. Mi petas vin, rakontu al mi, kiel vi vivas.” “Kun plezuro. Mi ne fumas cigarojn, ankaŭ
 
-“Mi vidas ˆcion tion ˆci,” mi diris, “nur ne kiel vi vivas. Multaj metiistoj elspezas pli ol tion ˆci por cigaroj, ne parolante jam pri drj. Mi petas vin, rakontu al mi, kiel vi vivas.” “Kun plezuro. Mi ne fumas cigarojn, anka˘
+u ne maĉas tabakon kaj nek mi nek mia edzino flaras tabakon.”
 
-u ne maˆcas tabakon kaj nek mi nek mia edzino flaras tabakon.”
+La edzino eniris kun agrabla rideto, sed ne interrompis nin, ĉar ŝi pensis, kiel ŝajnas, ke ŝia edzo ja ankaŭ
 
-La edzino eniris kun agrabla rideto, sed ne interrompis nin, ˆcar ˆsi pensis, kiel ˆsajnas, ke ˆsia edzo ja anka˘
+u sen ŝia helpo komprenas paroli.
 
-u sen ˆsia helpo komprenas paroli.
+“De la tago de mia edziĝo mi uzis nenian alkoholaĵon, nur kvar fojojn en jaro mi trinkas glaseton
 
-“De la tago de mia edziˆ
+da vino, kaj nome: en la festo de Kristonasko, en la Nova Jaro, la 4-an de Julio1 kaj en la naskotago de nia filo. Tiu ĉi tago estas por ni aparta festo. Mi legis sufiĉe da higienaj libroj kaj scias, ke teo
 
-go mi uzis nenian alkoholaˆon, nur kvar fojojn en jaro mi trinkas glaseton
-
-da vino, kaj nome: en la festo de Kristonasko, en la Nova Jaro, la 4-an de Julio1 kaj en la naskotago de nia filo. Tiu ˆci tago estas por ni aparta festo. Mi legis sufiˆce da higienaj libroj kaj scias, ke teo
-
-La jartago de la sendependiˆ
-
-go de la Nord-Amerikaj ˆ
-
-Statoj
+La jartago de la sendependiĝo de la Nord-Amerikaj Ŝtatoj
 
 2.
 
 La hejmo de la metiisto
 
 
-kaj kafo estas narkotikaj trinkaˆoj sen nutra enhavo, kaj mi sufiˆce longe esploris la manˆ
+kaj kafo estas narkotikaj trinkaĵoj sen nutra enhavo, kaj mi sufiĉe longe esploris la manĝon kreskaĵan
 
-gon kreskaˆan
+kaj mi lernis dece estimi ĝin; mi ekkonis ĝian pli grandan indon en komparo kun la dieto miksita
 
-kaj mi lernis dece estimi ˆ
-
-gin; mi ekkonis ˆ
-
-gian pli grandan indon en komparo kun la dieto miksita
-
-kaj trovis, ke ˆ
-
-gi pli bone servas al mi, ol tiu ˆci lasta, kaj ˆcar ni kune legas kaj eksperimentas, tial
+kaj trovis, ke ĝi pli bone servas al mi, ol tiu ĉi lasta, kaj ĉar ni kune legas kaj eksperimentas, tial
 
 mia edzino pensas tiel same, kiel mi.”
 
-“Sed kion do vi manˆ
-
-gas kaj trinkas?” mi demandis scivole, por sciiˆ
-
-gi, kiel malproksime la memedukita filozofo progresis en la leˆ
-
-goj de higieno.
+“Sed kion do vi manĝas kaj trinkas?” mi demandis scivole, por sciiĝi, kiel malproksime la memedukita filozofo progresis en la leĝoj de higieno.
 
 “Venu, kaj mi montros al vi,” li diris, prenante kandelon kaj kondukante min en vastan provizejon.
 
-“Jen vi vidas anta˘
+“Jen vi vidas antaŭ
 
-u ˆcio muelilon, kiu kostas al mi 10 ˆsilingojn. ˆ
+u ĉio muelilon, kiu kostas al mi 10 ŝilingojn. Ĝi muelas mian tutan grenon, donas
 
-Gi muelas mian tutan grenon, donas
+al mi la plej freŝan kaj belan farunon kaj ŝparas al mi la monon por muelado. Jen estas bareleto da tritiko. Mi aĉetas la plej bonan, kaj mi estas certa, ke ĝi estas pura kaj bona. Ĝi kostas malpli
 
-al mi la plej freˆsan kaj belan farunon kaj ˆsparas al mi la monon por muelado. Jen estas bareleto da tritiko. Mi aˆcetas la plej bonan, kaj mi estas certa, ke ˆ
+ol 3 cendoj por funto, kaj funto da tritiko estas sufiĉa, kiel mi scias, por la taga nutrado de homo.
 
-gi estas pura kaj bona. ˆ
+Ni preparas el ĝi panon, kukon kaj kaĉon. Jen estas sako da terpomoj. Jen estas maizo. Jen estas
 
-Gi kostas malpli
+faboj, kesto da rizo, tapioko kaj makaronoj. Jen estas bareleto da plej bonaj pomoj. Jen skatolo kun sukero kaj jen nia poto butera. Ni prenas ĉiutage kvarton da vilaĝa lakto, kaj niajn ceterajn
 
-ol 3 cendoj por funto, kaj funto da tritiko estas sufiˆca, kiel mi scias, por la taga nutrado de homo.
+manĝaĵojn mi aĉetas tie, kie mi ilin ricevas la plej bone kaj plej malkare. Se vi kalkulos, vi facile trovos, ke unu dolaro semajne por tiaj rimedoj de nutrado ne sole estas sufiĉa, sed ke al ni estas permesita ĉe tio ĉi sana kaj preskaŭ
 
-Ni preparas el ˆ
+u luksa malsameco. Ekster tio ĉi ni manĝas verdajn legomojn,
 
-gi panon, kukon kaj kaˆcon. Jen estas sako da terpomoj. Jen estas maizo. Jen estas
-
-faboj, kesto da rizo, tapioko kaj makaronoj. Jen estas bareleto da plej bonaj pomoj. Jen skatolo kun sukero kaj jen nia poto butera. Ni prenas ˆciutage kvarton da vilaˆ
-
-ga lakto, kaj niajn ceterajn
-
-manˆ
-
-gaˆojn mi aˆcetas tie, kie mi ilin ricevas la plej bone kaj plej malkare. Se vi kalkulos, vi facile trovos, ke unu dolaro semajne por tiaj rimedoj de nutrado ne sole estas sufiˆca, sed ke al ni estas permesita ˆce tio ˆci sana kaj preska˘
-
-u luksa malsameco. Ekster tio ˆci ni manˆ
-
-gas verdajn legomojn,
-
-fruktojn kaj berojn, kiujn alportas ˆciufoje la responda jartempo. En la somero ni havas fragojn kaj 2.
+fruktojn kaj berojn, kiujn alportas ĉiufoje la responda jartempo. En la somero ni havas fragojn kaj 2.
 
 La hejmo de la metiisto
 
 
-persikojn, kiam ili estas maturaj kaj bonaj; el ˆciuj tiuj ˆci simplaj materialoj mia edzino preparas manˆ
+persikojn, kiam ili estas maturaj kaj bonaj; el ĉiuj tiuj ĉi simplaj materialoj mia edzino preparas manĝojn, kiujn mi certe preferas al la manĝoj el la kuirejoj de la plej bonaj hoteloj.”
 
-gojn, kiujn mi certe preferas al la manˆ
+Mi aŭ
 
-goj el la kuirejoj de la plej bonaj hoteloj.”
-
-Mi a˘
-
-udis sufiˆce. Tie ˆci mi trovis komforton, prudentecon, guston kaj modestan lukson ˆce simpla
+udis sufiĉe. Tie ĉi mi trovis komforton, prudentecon, guston kaj modestan lukson ĉe simpla
 
 metiisto, kiu komprenis vivi kun malgrandaj elspezoj. Kiom da senbezonaj plendoj povus esti
 
-evititaj, kiom da ˆcagreno kaj suferoj povus esti forigitaj, se ˆciuj laboristoj vivus tiel prudente, kiel VVilliam Carter. Neniam mi premis al iu la manon kun pli sincera estimo kaj koreco, ol tiam, kiam mi diris “bonan nokton” al tiu ˆci feliˆca paro, kiu en tiu ˆci kara urbo kun 8 dolaroj de semajnaj enspezoj vivas lukse kaj riˆciˆ
-
-gas kaj levas la benketon de botisto al la indo de instrua seˆ
-
-go de praktika
+evititaj, kiom da ĉagreno kaj suferoj povus esti forigitaj, se ĉiuj laboristoj vivus tiel prudente, kiel VVilliam Carter. Neniam mi premis al iu la manon kun pli sincera estimo kaj koreco, ol tiam, kiam mi diris “bonan nokton” al tiu ĉi feliĉa paro, kiu en tiu ĉi kara urbo kun 8 dolaroj de semajnaj enspezoj vivas lukse kaj riĉiĝas kaj levas la benketon de botisto al la indo de instrua seĝo de praktika
 
 filozofo.
 
-Leganto, se vi volas profiti de tiu ˆci malgranda historio, sekvu nur la vortojn de la Biblio: “Iru kaj faru tion saman.”
+Leganto, se vi volas profiti de tiu ĉi malgranda historio, sekvu nur la vortojn de la Biblio: “Iru kaj faru tion saman.”
 
 3. La forgesita pipo
 
@@ -1999,387 +1337,275 @@ Rakonto de A. Edelmann. Tradukis I. Kaminski
 
 Tiu rakonto aperis en LE de .
 
-En unu el la pluvaj tagoj de Marto per grandaj paˆsoj iris sur la kota strato de la vilaˆ
+En unu el la pluvaj tagoj de Marto per grandaj paŝoj iris sur la kota strato de la vilaĝo Vindirkovo
 
-go Vindirkovo
+unu vilaĝano, havanta la aĝon de ĉirkaŭ
 
-unu vilaˆ
+u tridek jaroj; sed ŝajnis, ke li estas multe pli maljuna. Li
 
-gano, havanta la aˆ
-
-gon de ˆcirka˘
-
-u tridek jaroj; sed ˆsajnis, ke li estas multe pli maljuna. Li
-
-portis disˆsiritajn lankitelon kaj ˆcemizon, tra kiuj elrigardis la malgrasa brusto; lia piedvesto ne estis pli bona — unu fliko sur alia; el la truaj plandoj estis vidata la pajla substerno; sur la kapo maldece sidis disˆsirita, grasmakulita lana ˆcapo. Lia bruna senforma malsobra vizaˆ
-
-go, sur kiu ankora˘
+portis disŝiritajn lankitelon kaj ĉemizon, tra kiuj elrigardis la malgrasa brusto; lia piedvesto ne estis pli bona — unu fliko sur alia; el la truaj plandoj estis vidata la pajla substerno; sur la kapo maldece sidis disŝirita, grasmakulita lana ĉapo. Lia bruna senforma malsobra vizaĝo, sur kiu ankoraŭ
 
 u restis
 
-signoj de anta˘
+signoj de antaŭ
 
-ua beleco, estis tuta kovrita per ruˆ
+ua beleco, estis tuta kovrita per ruĝaj ŝvelaj aknoj; la okuloj estis ruĝaj kaj elstarantaj;
 
-gaj ˆsvelaj aknoj; la okuloj estis ruˆ
+la kapo jam brilis en kelkaj lokoj per grizaĵo... Per unu vorto, jam laŭ
 
-gaj kaj elstarantaj;
+u la sola eksteraĵo de la vilaĝano
 
-la kapo jam brilis en kelkaj lokoj per grizaˆo... Per unu vorto, jam la˘
+oni povis juĝi pri la diboĉa vivo, kiun li kondukis.
 
-u la sola eksteraˆo de la vilaˆ
+Kaj efektive, granda drinkanto estis tiu ĉi vilaĝano, Doroteo Nilov. Jen pasis jam pli ol jaro, ke
 
-gano
-
-oni povis juˆ
-
-gi pri la diboˆca vivo, kiun li kondukis.
-
-Kaj efektive, granda drinkanto estis tiu ˆci vilaˆ
-
-gano, Doroteo Nilov. Jen pasis jam pli ol jaro, ke
-
-li komencis drinkadi; sed en tiu ˆci jaro li jam havis tempon fordrinki sian tutan havon kaj la havon 3.
+li komencis drinkadi; sed en tiu ĉi jaro li jam havis tempon fordrinki sian tutan havon kaj la havon 3.
 
 La forgesita pipo
 
 
-de sia edzino. Lian domon oni anta˘
+de sia edzino. Lian domon oni antaŭ
 
 u nelonge vendis publike por depagaj mankorestoj. Ne dezirante
 
-prilabori mem la pecon da tero, kiu restis ˆce li, li farmigis ˆ
-
-gin, kaj la farman monon li fordrinkis en
+prilabori mem la pecon da tero, kiu restis ĉe li, li farmigis ĝin, kaj la farman monon li fordrinkis en
 
 unu semajno.
 
-De frua mateno ˆ
+De frua mateno ĝis malfrua nokto li pasigadis la tempon en la drinkejo, kaj ĉion, kio enfalis en
 
-gis malfrua nokto li pasigadis la tempon en la drinkejo, kaj ˆcion, kio enfalis en
-
-liajn manojn, li forportadis al la drinkejmastro Vavilo Panfiloviˆc, kiu pro sia boneco ne abomenis eˆc ˆcifonon. Nia Doroteo Nilov anka˘
+liajn manojn, li forportadis al la drinkejmastro Vavilo Panfiloviĉ, kiu pro sia boneco ne abomenis eĉ ĉifonon. Nia Doroteo Nilov ankaŭ
 
 u estis malbona edzo kaj patro. Li neniam pensis pri sia malsatanta
 
-familio, kaj lia kvieta, bona edzino Malanja devis akiradi la mizeran ˆciutagan nutraˆon por si, sia edzo kaj infano — dujara bubeto — per kudrado, lavado a˘
+familio, kaj lia kvieta, bona edzino Malanja devis akiradi la mizeran ĉiutagan nutraĵon por si, sia edzo kaj infano — dujara bubeto — per kudrado, lavado aŭ
 
 u ia alia laborado. Sed Doroteo ne sole ne
 
-estis danka al ˆsi por tio, sed batadis ˆsin preska˘
+estis danka al ŝi por tio, sed batadis ŝin preskaŭ
 
-u ˆciutage, revenante hejmen malsobre. Pri sia infano
+u ĉiutage, revenante hejmen malsobre. Pri sia infano
 
-li tute ne zorgis kaj, oni povas diri, tute ˆ
+li tute ne zorgis kaj, oni povas diri, tute ĝin ne konis.
 
-gin ne konis.
+Ankoraŭ
 
-Ankora˘
+u antaŭ
 
-u anta˘
+u nelonge Doroteo Nilov estis kalkulata la plej riĉa mastro en Vindirkovo. Li havis
 
-u nelonge Doroteo Nilov estis kalkulata la plej riˆca mastro en Vindirkovo. Li havis
-
-vastan dometon, multon da tero, bruto kaj ˆcia havo. Sian edzinon Malanja’n, kiu fra˘
+vastan dometon, multon da tero, bruto kaj ĉia havo. Sian edzinon Malanja’n, kiu fraŭ
 
 uline estis la
 
-plej riˆca kaj plej bela fianˆcino en la tuta vilaˆ
+plej riĉa kaj plej bela fianĉino en la tuta vilaĝo, li amis pasie. Laborante fervore, li vivis kviete
 
-go, li amis pasie. Laborante fervore, li vivis kviete
+kaj estis estimata de ĉiuj Vindirkovanoj. Sed “nek eterne daŭ
 
-kaj estis estimata de ˆciuj Vindirkovanoj. Sed “nek eterne da˘
+uras la ĝojoj, nek senfinaj estas la
 
-uras la ˆ
+malĝojoj”, diras rusa proverbo. La ĝojoj pasis ankaŭ
 
-gojoj, nek senfinaj estas la
-
-malˆ
-
-gojoj”, diras rusa proverbo. La ˆ
-
-gojoj pasis anka˘
-
-u ˆce nia Doroteo, sed li mem estis la ka˘
+u ĉe nia Doroteo, sed li mem estis la kaŭ
 
 uzo de tio
 
-ˆci: li amikiˆ
+ĉi: li amikiĝis kun malbonaj kolegoj kaj komencis drinkadi, diboĉadi, kaj ĉio transturniĝis la fundo
 
-gis kun malbonaj kolegoj kaj komencis drinkadi, diboˆcadi, kaj ˆcio transturniˆ
-
-gis la fundo
-
-supren. Post unu jaro ˆce Doroteo jam nenio restis — ˆcio transiris al la drinkejmastro Vavilo.
+supren. Post unu jaro ĉe Doroteo jam nenio restis — ĉio transiris al la drinkejmastro Vavilo.
 
 Nun ni vidas Doroteon, sin direktantan al sia kaduka dometo, kiu staris sur la rando mem de la 3.
 
 La forgesita pipo
 
 
-vilaˆ
+vilaĝo, modeste alpreminte sin al la plektobaro. Lia vizaĝo esprimis ĉagrenon. Kaj efektive, ekzistis
 
-go, modeste alpreminte sin al la plektobaro. Lia vizaˆ
+kaŭ
 
-go esprimis ˆcagrenon. Kaj efektive, ekzistis
+uzo por ĉagreno: li devis forlasi en la drinkejo la gajan drinkantaron kaj foriri hejmen, por preni la pipon, kiun li tie forgesis sur la breto...
 
-ka˘
+La dometo estis fine atingita, kaj li eniris. La mastrino forestis; ŝi foriris ien al najbaro, por preni prunte kelke da terpomoj por sia infano.
 
-uzo por ˆcagreno: li devis forlasi en la drinkejo la gajan drinkantaron kaj foriri hejmen, por preni la pipon, kiun li tie forgesis sur la breto...
+La internaĵo de la dometo konsistis el malgranda kaverno, kies tri kvaronojn okupis granda
 
-La dometo estis fine atingita, kaj li eniris. La mastrino forestis; ˆsi foriris ien al najbaro, por preni prunte kelke da terpomoj por sia infano.
+rusa forno. Duo da makulitaj seĝoj, tablo kun diskrevinta tabulo, malgranda kesteto, en kiu estis
 
-La internaˆo de la dometo konsistis el malgranda kaverno, kies tri kvaronojn okupis granda
+konservata la tuta havoresto de la malfeliĉuloj, kaj tre malgranda malnova sanktfiguro — jen estas la tuta ornamaĵo de tiu ĉi kaverno. Krom tio estis alligita al la plafono lulilo, en kiu la infano de Doroteo ripozis per trankvila dormo. Sur ĉio kuŝis la sigelo de malriĉeco, tamen ĉio estis pura kaj bonorda, kaj sur ĉio estis vidata la mano de bona kaj zorgema mastrino.
 
-rusa forno. Duo da makulitaj seˆ
-
-goj, tablo kun diskrevinta tabulo, malgranda kesteto, en kiu estis
-
-konservata la tuta havoresto de la malfeliˆculoj, kaj tre malgranda malnova sanktfiguro — jen estas la tuta ornamaˆo de tiu ˆci kaverno. Krom tio estis alligita al la plafono lulilo, en kiu la infano de Doroteo ripozis per trankvila dormo. Sur ˆcio kuˆsis la sigelo de malriˆceco, tamen ˆcio estis pura kaj bonorda, kaj sur ˆcio estis vidata la mano de bona kaj zorgema mastrino.
-
-Enirante, Doroteo rekte sin direktis al la breto, prenis la pipon, sed anka˘
+Enirante, Doroteo rekte sin direktis al la breto, prenis la pipon, sed ankaŭ
 
 u kunprenis la hakilon,
 
-por ˆce la okazo forporti en la drinkejon, kaj li estis jam kaptinta la fermilon de la pordo, por eliri, sed en tiu ˆci momento eksonis en la ˆcambro sonora infana rido. Doroteo rapide sin returnis... En la lulilo, eltirante la manetojn, nur en ˆcemizo sole, staris blonda infano, vekita de la pezaj paˆsoj de la patro. Sur la malgrandegaj lipetoj ludis ˆ
+por ĉe la okazo forporti en la drinkejon, kaj li estis jam kaptinta la fermilon de la pordo, por eliri, sed en tiu ĉi momento eksonis en la ĉambro sonora infana rido. Doroteo rapide sin returnis... En la lulilo, eltirante la manetojn, nur en ĉemizo sole, staris blonda infano, vekita de la pezaj paŝoj de la patro. Sur la malgrandegaj lipetoj ludis ĝoja rideto, kaj, gaje balancante la vilan kapeton, la infano
 
-goja rideto, kaj, gaje balancante la vilan kapeton, la infano
+babiladis: “Patreto! Paĉjo!”...
 
-babiladis: “Patreto! Paˆcjo!”...
-
-Io ekmoviˆ
-
-gis en la malmola animo de Doroteo. Malrapide li aliris al la lulilo, elprenis per siaj
+Io ekmoviĝis en la malmola animo de Doroteo. Malrapide li aliris al la lulilo, elprenis per siaj
 
 3.
 
 La forgesita pipo
 
 
-maldelikataj manoj la infanon kaj ekkisis ˆ
-
-gin. La infano ˆcirka˘
+maldelikataj manoj la infanon kaj ekkisis ĝin. La infano ĉirkaŭ
 
 uprenis per siaj manetoj la kolon de
 
-la patro kaj algluiˆ
+la patro kaj algluiĝis al lia brusto, gaje krietante kaj senĉese babilante: “Patreto! Paĉjo!”, la solajn
 
-gis al lia brusto, gaje krietante kaj senˆcese babilante: “Patreto! Paˆcjo!”, la solajn
-
-vortojn, kiujn ˆ
-
-gi jam povis libere elparoli. Doroteo ekkisis la infanon ankora˘
+vortojn, kiujn ĝi jam povis libere elparoli. Doroteo ekkisis la infanon ankoraŭ
 
 u unu fojon kaj volis
 
-kuˆsigi ˆ
+kuŝigi ĝin ree en la lulilon. Sed la infano ne deprenis siajn manetojn kaj sendeturne rigardadis la
 
-gin ree en la lulilon. Sed la infano ne deprenis siajn manetojn kaj sendeturne rigardadis la
-
-patron per siaj klaraj nigraj okuletoj. Denove io ekpikis la koron de Doroteo, kvaza˘
+patron per siaj klaraj nigraj okuletoj. Denove io ekpikis la koron de Doroteo, kvazaŭ
 
 u la rigardo de
 
-la senkulpa infano trabruligus lin trae kaj disfluidigus la glacion, per kiu estis kovrita lia koro. Al li ˆsajnis, ke la infano rigardas lin riproˆce kaj ke ˆ
+la senkulpa infano trabruligus lin trae kaj disfluidigus la glacion, per kiu estis kovrita lia koro. Al li ŝajnis, ke la infano rigardas lin riproĉe kaj ke ĝi kvazaŭ
 
-gi kvaza˘
+u volas diri per tiu ĉi rigardo: “Patreto!
 
-u volas diri per tiu ˆci rigardo: “Patreto!
+vi volas forlasi min, por foriri en la drinkejon, fordrinki la lastan hakilon, tute ne zorgante pri la malfeliĉa panjo, kiu nun malaltigas sin ĉe la najbaroj... Kaj kion donas al vi la malbenita drinkado?”
 
-vi volas forlasi min, por foriri en la drinkejon, fordrinki la lastan hakilon, tute ne zorgante pri la malfeliˆca panjo, kiu nun malaltigas sin ˆce la najbaroj... Kaj kion donas al vi la malbenita drinkado?”
+Li mem iel nevole ekrigardis en la okulojn de la infano... kaj ektremis, kvazaŭ
 
-Li mem iel nevole ekrigardis en la okulojn de la infano... kaj ektremis, kvaza˘
+u en tiu ĉi spegulo
 
-u en tiu ˆci spegulo
+de la senkulpeco kaj pureco li ekvidis sian vivon en ĝia tuta abomeninda nudeco.
 
-de la senkulpeco kaj pureco li ekvidis sian vivon en ˆ
+Malvarma ŝvito montris sin sur lia vizaĝo; lia koro forte ekfrapis. Li estis kiel en febro: la kapo al
 
-gia tuta abomeninda nudeco.
+li brulis, kaj tra la korpo trakuris tremfrosto, liaj piedoj ne volis lin teni, kaj la tero kvazaŭ
 
-Malvarma ˆsvito montris sin sur lia vizaˆ
+u ŝanceliĝis
 
-go; lia koro forte ekfrapis. Li estis kiel en febro: la kapo al
+sub ili. En tiu ĉi minuto Doroteo sentis teruran internan bataladon. Li deziregis denove foriri en la drinkejon, por diboĉi kun siaj gajaj senzorgaj kolegoj, sed la konscienco, vekita de la infana rigardo, kvazaŭ
 
-li brulis, kaj tra la korpo trakuris tremfrosto, liaj piedoj ne volis lin teni, kaj la tero kvaza˘
+u alforĝis lin al la tero, al la loko, kie li haltis... En tiu ĉi minuto la pordo malfermiĝis kaj
 
-u ˆsanceliˆ
+eniris Malanja, portante bastaĵon kun terpomoj.
 
-gis
-
-sub ili. En tiu ˆci minuto Doroteo sentis teruran internan bataladon. Li deziregis denove foriri en la drinkejon, por diboˆci kun siaj gajaj senzorgaj kolegoj, sed la konscienco, vekita de la infana rigardo, kvaza˘
-
-u alforˆ
-
-gis lin al la tero, al la loko, kie li haltis... En tiu ˆci minuto la pordo malfermiˆ
-
-gis kaj
-
-eniris Malanja, portante bastaˆon kun terpomoj.
-
-Kiam ˆsi ekvidis sian edzon, starantan kun la infano sur la manoj, ˆsi pretervole haltis sur la sojlo, 3.
+Kiam ŝi ekvidis sian edzon, starantan kun la infano sur la manoj, ŝi pretervole haltis sur la sojlo, 3.
 
 La forgesita pipo
 
 
-kiel alforˆ
-
-gita. Dume li pretervole ekrigardis ˆsin kaj ekvidis tion, kion li anta˘
+kiel alforĝita. Dume li pretervole ekrigardis ŝin kaj ekvidis tion, kion li antaŭ
 
 ue tute ne rimarkadis, tiel
 
-bone, tiel klare, kvaza˘
+bone, tiel klare, kvazaŭ
 
-u liaj okuloj subite malfermiˆ
+u liaj okuloj subite malfermiĝis. Li ekvidis ŝian delikatan, malgajan vizaĝon,
 
-gis. Li ekvidis ˆsian delikatan, malgajan vizaˆ
-
-gon,
-
-ˆsiajn grandajn, belajn okulojn, ˆsiajn palajn, velkintajn lipojn kaj la vangojn, kiuj anta˘
+ŝiajn grandajn, belajn okulojn, ŝiajn palajn, velkintajn lipojn kaj la vangojn, kiuj antaŭ
 
 u nelonge
 
-estis ruˆ
+estis ruĝaj kiel papava floro. Li ekvidis ĉion ĉi, kaj lia vizaĝo ekruĝiĝis de honto. Sed de tiu ĉi
 
-gaj kiel papava floro. Li ekvidis ˆcion ˆci, kaj lia vizaˆ
-
-go ekruˆ
-
-giˆ
-
-gis de honto. Sed de tiu ˆci
-
-momento ˆcesiˆ
-
-gis la interna batalo en lia animo, li subite eksentis ian abomenon kontra˘
+momento ĉesiĝis la interna batalo en lia animo, li subite eksentis ian abomenon kontraŭ
 
 u si mem kaj
 
-iel instinkte komprenis, ke li nun por nenio en la mondo revenus en la drinkejon. En atako de ˆ
+iel instinkte komprenis, ke li nun por nenio en la mondo revenus en la drinkejon. En atako de ĝojo
 
-gojo
+kaj konfuzo, kun koro trankvila, sed konsumata de amo kaj kompato, li rigardis la elturmentitan vizaĝon de Malanja kaj ne sciis, kion diri.
 
-kaj konfuzo, kun koro trankvila, sed konsumata de amo kaj kompato, li rigardis la elturmentitan vizaˆ
+“Bonan tagon, Malanjeto, kial vi ektimiĝis?” fine apenaŭ
 
-gon de Malanja kaj ne sciis, kion diri.
+u elparolis Doroteo kaj ĉe tiuj ĉi vortoj
 
-“Bonan tagon, Malanjeto, kial vi ektimiˆ
-
-gis?” fine apena˘
-
-u elparolis Doroteo kaj ˆce tiuj ˆci vortoj
-
-ekrigardis la edzinon per tia rigardo, kiu rememorigis al la malfeliˆca virino la pasintan feliˆcan tempon.
+ekrigardis la edzinon per tia rigardo, kiu rememorigis al la malfeliĉa virino la pasintan feliĉan tempon.
 
 
-Si komprenis, ke ˆsi nun ne devas lin timi; forte, sed ˆ
+Si komprenis, ke ŝi nun ne devas lin timi; forte, sed ĝoje ekfrapis ŝia koro, kaj klara rideto eklumigis
 
-goje ekfrapis ˆsia koro, kaj klara rideto eklumigis
+ŝian vizaĝon.
 
-ˆsian vizaˆ
+Dume Doroteo aliris al ŝi, ekkisis ŝin, kaj poste, montrante per la okuloj la infanon, li ekmurmuris:
 
-gon.
-
-Dume Doroteo aliris al ˆsi, ekkisis ˆsin, kaj poste, montrante per la okuloj la infanon, li ekmurmuris:
-
-“Li estos bona bubo. Li ne ektimiˆ
-
-gis anta˘
+“Li estos bona bubo. Li ne ektimiĝis antaŭ
 
 u mi, Malanjeto. Li estos bubo-bravulo!” Kaj denove
 
-li ˆcirka˘
+li ĉirkaŭ
 
-uprenis per la dekstra, libera mano la edzinon, altiris ˆsin al si kaj malla˘
+uprenis per la dekstra, libera mano la edzinon, altiris ŝin al si kaj mallaŭ
 
-ute diris al ˆsi:
+ute diris al ŝi:
 
-“Mi scias, Malanja, ke mi multe estas kulpa anta˘
+“Mi scias, Malanja, ke mi multe estas kulpa antaŭ
 
-u vi... sed nun estas fino al ˆcio, Malanja...
+u vi... sed nun estas fino al ĉio, Malanja...
 
-Neniam pli... Mi ˆuras, ke mi pli ne drs... ˆ
-
-Cu vi a˘
+Neniam pli... Mi ĵuras, ke mi pli ne drs... Ĉu vi aŭ
 
 udas, Malanja... neniam, neniam... La infano
 
-estu atestanto, ke mi ˆ
-
-gis la morto ne prenos en la buˆson tiun malbenitan trinkaˆon...”
+estu atestanto, ke mi ĝis la morto ne prenos en la buŝon tiun malbenitan trinkaĵon...”
 
 3.
 
 La forgesita pipo
 
 
-Si estis pala, kiel tolo, kaj ne povis elparoli eˆc unu vorton; ˆsi nur ˆcirka˘
+Si estis pala, kiel tolo, kaj ne povis elparoli eĉ unu vorton; ŝi nur ĉirkaŭ
 
 uprenis Doroteon kaj forte,
 
 forte ekkisis lin.
 
-“Mi estas peka anta˘
+“Mi estas peka antaŭ
 
-u vi, Malanja; mi devas peti vin kaj stari sur la genuoj anta˘
+u vi, Malanja; mi devas peti vin kaj stari sur la genuoj antaŭ
 
-u vi, ˆcar mi,
+u vi, ĉar mi,
 
-malbenita, pereigis, tre malfeliˆcigis vin.” Kaj li efektive, ankora˘
+malbenita, pereigis, tre malfeliĉigis vin.” Kaj li efektive, ankoraŭ
 
 u tenante la infanon, mallevis sin
 
-anta˘
+antaŭ
 
-u la edzino sur la genuojn kaj forte kliniˆ
+u la edzino sur la genuojn kaj forte kliniĝis antaŭ
 
-gis anta˘
+u ŝiaj piedoj. Kaj li tiel longe ne levis sin, ĝis
 
-u ˆsiaj piedoj. Kaj li tiel longe ne levis sin, ˆ
-
-gis
-
-ˆsi, la˘
+ŝi, laŭ
 
 ute ploregante, levis lin kaj sidigis lin sur la benkon.
 
-“Ha, mi malsaˆ
+“Ha, mi malsaĝulo... malhonorulo... granda malsobrulo...” parolis Doroteo, sidante sur la benko
 
-gulo... malhonorulo... granda malsobrulo...” parolis Doroteo, sidante sur la benko
-
-kaj direktinte siajn okulojn al la planko. “Jen kion ka˘
+kaj direktinte siajn okulojn al la planko. “Jen kion kaŭ
 
 uzis al mi la drinkado! Vi nur pardonu
 
-min, kaj mi ˆuras per Dio, mi ˆcesos drinki! Li, li estos atestanto!” La lastajn vortojn li elparolis, montrante per unu mano la infanon kaj la duan manon kunpreminte en pugnon. Malanja ploris; ˆsi forte beda˘
+min, kaj mi ĵuras per Dio, mi ĉesos drinki! Li, li estos atestanto!” La lastajn vortojn li elparolis, montrante per unu mano la infanon kaj la duan manon kunpreminte en pugnon. Malanja ploris; ŝi forte bedaŭ
 
 uris sian edzon.
 
-“Mi pardonas vin, kara; Dio kaj la homoj anka˘
+“Mi pardonas vin, kara; Dio kaj la homoj ankaŭ
 
-u vin pardonos. Nur ˆcesu, Doˆcjo, drinki la
+u vin pardonos. Nur ĉesu, Doĉjo, drinki la
 
-malbenitan vinon; ˆ
+malbenitan vinon; ĝi ja pereigis vin!”
 
-gi ja pereigis vin!”
+“Ho, ho, mi, malfeliĉulo,” ne kvietiĝis Doroteo. “Kial mi vin senkulpan pereigis!... Mi nun nenion
 
-“Ho, ho, mi, malfeliˆculo,” ne kvietiˆ
+havas, nek ĉevalon, nek bovinon... Kie estis mia konscienco!”
 
-gis Doroteo. “Kial mi vin senkulpan pereigis!... Mi nun nenion
+Kaj Doroteo laŭ
 
-havas, nek ˆcevalon, nek bovinon... Kie estis mia konscienco!”
-
-Kaj Doroteo la˘
-
-ute ekˆ
-
-gemis. Longe konsoladis lin Malanja, kiel ˆsi povis. Sed li tute trankviliˆ
-
-gis
+ute ekĝemis. Longe konsoladis lin Malanja, kiel ŝi povis. Sed li tute trankviliĝis
 
 nur en la vespero.
 
-Kaj longe ankora˘
+Kaj longe ankoraŭ
 
 u ili parolis inter si pri tio, kiel komenci novan vivon, kaj nur tiam, kiam la
 
@@ -2388,353 +1614,243 @@ u ili parolis inter si pri tio, kiel komenci novan vivon, kaj nur tiam, kiam la
 La forgesita pipo
 
 
-vilaˆ
-
-ga sonorilo malgaje eksonis noktomezon, ili sin levis de apud la tablo. Varmege ili preˆ
-
-gis anta˘
+vilaĝa sonorilo malgaje eksonis noktomezon, ili sin levis de apud la tablo. Varmege ili preĝis antaŭ
 
 u
 
-sia sanktfiguro, kaj kun feliˆcaj vizaˆ
+sia sanktfiguro, kaj kun feliĉaj vizaĝoj, sur kiuj estis esprimita ia anĝela kvieteco, ili iris dormi...
 
-goj, sur kiuj estis esprimita ia anˆ
-
-gela kvieteco, ili iris dormi...
-
-Tiel finiˆ
-
-gis la feliˆca tago de niaj malriˆculoj.
+Tiel finiĝis la feliĉa tago de niaj malriĉuloj.
 
 
-Pasis kelkaj jaroj. Sur tiu loko, kie staris anta˘
+Pasis kelkaj jaroj. Sur tiu loko, kie staris antaŭ
 
 ue la mizera dometo de Doroteo, staris nun vasta
 
 pina domo kun peroneto. Apud la domo, gaje babilante, ludis du malgrandaj infanoj, kaj sur la
 
-peroneto sidis, okupita de kudrado, juna bela virino en ruˆ
+peroneto sidis, okupita de kudrado, juna bela virino en ruĝa sarafano. Estis malfacile rekoni en ŝi
 
-ga sarafano. Estis malfacile rekoni en ˆsi
+la antaŭ
 
-la anta˘
+uan malsaneman, palan Malanja’n. Ĝi estis la familio de Doroteo, kiu severe plenumis la
 
-uan malsaneman, palan Malanja’n. ˆ
+donitan promeson kaj ĉesigis sian antaŭ
 
-Gi estis la familio de Doroteo, kiu severe plenumis la
+uan diboĉan vivon.
 
-donitan promeson kaj ˆcesigis sian anta˘
-
-uan diboˆcan vivon.
-
-Kiel ofte rememoradis la geedzoj pri tiu feliˆca tago, kiam Doroteo forgesis en la domo la pipon kaj, por preni ˆ
-
-gin, venis el la drinkejo, por jam neniam tien reveni.
+Kiel ofte rememoradis la geedzoj pri tiu feliĉa tago, kiam Doroteo forgesis en la domo la pipon kaj, por preni ĝin, venis el la drinkejo, por jam neniam tien reveni.
 
 4. Arturo
 
 Rakonto de V. Devjatnin
 
-Tiu rakonto aperis en LE de Febr. ˆ
-
-gis .
+Tiu rakonto aperis en LE de Febr. ĝis .
 
 I
 
-Sinjorino Anneto, kvankam sufiˆce matura en sia aˆ
+Sinjorino Anneto, kvankam sufiĉe matura en sia aĝo (ŝi havis preskaŭ
 
-go (ˆsi havis preska˘
-
-u 50 jarojn), tre bone ankora˘
+u 50 jarojn), tre bone ankoraŭ
 
 u
 
-snservis, almena˘
+snservis, almenaŭ
 
-u la˘
+u laŭ
 
-u ˆsia ekstera vido oni ne povis ˆsin nomi maljunulino: la koloro de ˆsia vizaˆ
+u ŝia ekstera vido oni ne povis ŝin nomi maljunulino: la koloro de ŝia vizaĝo
 
-go
+estis ĉiam tiel roza, la dentoj tiel blankaj kaj ebenaj, ke iafoje eĉ nevole naskiĝadis tre ofenda por
 
-estis ˆciam tiel roza, la dentoj tiel blankaj kaj ebenaj, ke iafoje eˆc nevole naskiˆ
+ŝi suspekto. Sinjorino Anneto, laŭ
 
-gadis tre ofenda por
+u la volo de la sorto, ĝis nun ankoraŭ
 
-ˆsi suspekto. Sinjorino Anneto, la˘
+u estas fraŭ
 
-u la volo de la sorto, ˆ
+ulino, sed... ŝi estas
 
-gis nun ankora˘
+jam vidvino!... Ŝi mem rakontis al mi (mi ĝis nun estas ŝia amiko), ke ŝi perdis sian junan belan
 
-u estas fra˘
+edzon tuj post la edziniĝo; apenaŭ
 
-ulino, sed... ˆsi estas
+u la junaj geedzoj revenis el la preĝejo, ŝia edzo falis kaj mortis!
 
-jam vidvino!... ˆ
-
-Si mem rakontis al mi (mi ˆ
-
-gis nun estas ˆsia amiko), ke ˆsi perdis sian junan belan
-
-edzon tuj post la edziniˆ
-
-go; apena˘
-
-u la junaj geedzoj revenis el la preˆ
-
-gejo, ˆsia edzo falis kaj mortis!
-
-Al li fariˆ
-
-gis kredeble disˆsiro de koro, tro multe plenigita de amo. Dank’ al tiu ˆci okazo la malfeliˆca sinjorino restis vidvino, travivinte kun la edzo nur proksimume duonon da horo. De tiu tempo pasis jam tridek jaroj, la amo de sinjorino Anneto havis jam tempon tute malvarmiˆ
-
-gi, sed edziniˆ
-
-go entute
+Al li fariĝis kredeble disŝiro de koro, tro multe plenigita de amo. Dank’ al tiu ĉi okazo la malfeliĉa sinjorino restis vidvino, travivinte kun la edzo nur proksimume duonon da horo. De tiu tempo pasis jam tridek jaroj, la amo de sinjorino Anneto havis jam tempon tute malvarmiĝi, sed edziniĝo entute
 
 4.
 
 Arturo
 
 
-tiom ˆsin timigis, ke ˆsi decidis senrefare jam eterne resti fra˘
+tiom ŝin timigis, ke ŝi decidis senrefare jam eterne resti fraŭ
 
-ulino kaj eˆc ˆuris sankte plenumi tiun
+ulino kaj eĉ ĵuris sankte plenumi tiun
 
-ˆci decidon. Sed la petolema sorto subite devigas ˆsin ankora˘
+ĉi decidon. Sed la petolema sorto subite devigas ŝin ankoraŭ
 
-u unu fojon facile tuˆsi la katenojn de
+u unu fojon facile tuŝi la katenojn de
 
 Himeneo. Jen kio okazis.
 
 II
 
-Unu fojon sinjorino Anneto veturis sur fervojo, revenante al la malgranda urbeto K. post enterigo de sia kuzo. Okupinte en la vagono tre oportunan kanapeton, ˆsi volis ekdormi, dezirante almena˘
+Unu fojon sinjorino Anneto veturis sur fervojo, revenante al la malgranda urbeto K. post enterigo de sia kuzo. Okupinte en la vagono tre oportunan kanapeton, ŝi volis ekdormi, dezirante almenaŭ
 
 u
 
-per tio ˆci sin liberigi de ˆsin premanta ˆsarˆ
+per tio ĉi sin liberigi de ŝin premanta ŝarĝa impreso de morto, — sed subite, rigardinte okaze la
 
-ga impreso de morto, — sed subite, rigardinte okaze la
+plankon, ŝi vidis ian libron, forgesitan kredeble de elirinta veturanto. Sinjorino Anneto levis ĝin kaj
 
-plankon, ˆsi vidis ian libron, forgesitan kredeble de elirinta veturanto. Sinjorino Anneto levis ˆ
+malfermis: tio ĉi estis franca tradukita romano sub la titolo: “Terura sekreto”. Ŝi estis tre ĝoja je
 
-gin kaj
-
-malfermis: tio ˆci estis franca tradukita romano sub la titolo: “Terura sekreto”. ˆ
-
-Si estis tre ˆ
-
-goja je
-
-tiu ˆci neatendita trovaˆo kaj komencis avide legi paˆ
-
-gon post paˆ
-
-go. La romano estis tre interesa: en
+tiu ĉi neatendita trovaĵo kaj komencis avide legi paĝon post paĝo. La romano estis tre interesa: en
 
 
-gi estis teruraj mortigoj kaj sekretaj malaperoj kaj malfeliˆca amo, per unu vorto, en ˆ
+gi estis teruraj mortigoj kaj sekretaj malaperoj kaj malfeliĉa amo, per unu vorto, en ĝi estis ĉio,
 
-gi estis ˆcio,
+kio devas esti en ĝusta romano, — kaj entute en la romano estis tia miksaĵo, ke sinjorino Anneto
 
-kio devas esti en ˆ
+nur kun granda malfacileco povis kompreni kvankam malmulte tiun ĉi mirindan produktaĵon de la genia aŭ
 
-gusta romano, — kaj entute en la romano estis tia miksaˆo, ke sinjorino Anneto
+utoro. Tiu ĉi malfacila laborado de la kapo lacigis la malfeliĉan legantinon, kaj ŝi ekdormis...
 
-nur kun granda malfacileco povis kompreni kvankam malmulte tiun ˆci mirindan produktaˆon de la genia a˘
+Jen ŝi sonĝas, kvazaŭ
 
-utoro. Tiu ˆci malfacila laborado de la kapo lacigis la malfeliˆcan legantinon, kaj ˆsi ekdormis...
+u ŝi estas ankoraŭ
 
-Jen ˆsi sonˆ
+u tre juna knabino. Ŝi senfine amas lin kaj li, bela, flama
 
-gas, kvaza˘
-
-u ˆsi estas ankora˘
-
-u tre juna knabino. ˆ
-
-Si senfine amas lin kaj li, bela, flama
-
-junulo, varmege, pasie ˆsin amas. Sed la kruela patro elektis por ˆsi malbelegan, maljunan, senharan baronon, kiu scias ian teruran familian sekreton de ˆsia patro kaj per tio ˆci tenas lin en siaj manoj.
+junulo, varmege, pasie ŝin amas. Sed la kruela patro elektis por ŝi malbelegan, maljunan, senharan baronon, kiu scias ian teruran familian sekreton de ŝia patro kaj per tio ĉi tenas lin en siaj manoj.
 
 4.
 
 Arturo
 
 
-La terura tempo proksimiˆ
+La terura tempo proksimiĝas: jam estas difinita la tago de edziniĝo kun la barono... La patro ŝin
 
-gas: jam estas difinita la tago de edziniˆ
+enŝlosis en malgrandan ĉambreton kaj alstarigis al ŝi maljunan diablistinon servantinon, kiu atente ŝin gardas kaj ne permesas al ŝi eĉ paŝon fari libere, — kaj ŝi, malfeliĉa ofero de la patra krueleco kaj de la malbonega barona volupto, ne povas eĉ sciigi lin, sian amatan, pri sia terura situacio!...
 
-go kun la barono... La patro ˆsin
+En malespero ŝi ŝiras siajn harojn, sin ĵetadas en la ĉambro, kaj fine, tute freneziĝinte, ŝi saltas
 
-enˆslosis en malgrandan ˆcambreton kaj alstarigis al ˆsi maljunan diablistinon servantinon, kiu atente ˆsin gardas kaj ne permesas al ˆsi eˆc paˆson fari libere, — kaj ˆsi, malfeliˆca ofero de la patra krueleco kaj de la malbonega barona volupto, ne povas eˆc sciigi lin, sian amatan, pri sia terura situacio!...
+kun kapo malsupren el la fenestro sur la pavimon kaj... ho mirindaĵo!... ŝi enfalis en la brakojn de sia amanto! Ili flugas, flugas, flugas kun nekredebla rapideco en ia sorĉa kaleŝo al la rando de la mondo, al plej feliĉa Arkadujo... Jen jam estas proksime, al ŝi jam blovetis feliĉo... Sed subite post ili fariĝis forta bruo. Ili rigardas kaj... ho, teruro: persekuto!... Sur nigra flugila ĉevalo rapide flugas la barono!... Minace brilas liaj verdaj okuloj, liaj haroj estas disblovitaj, liaj longaj malgrasaj manoj kun akraj kurbaj ungegoj estas etenditaj antaŭ
 
-En malespero ˆsi ˆsiras siajn harojn, sin ˆetadas en la ˆcambro, kaj fine, tute freneziˆ
+uen... Lia forta ĉevalo flugas kun rapideco de
 
-ginte, ˆsi saltas
-
-kun kapo malsupren el la fenestro sur la pavimon kaj... ho mirindaˆo!... ˆsi enfalis en la brakojn de sia amanto! Ili flugas, flugas, flugas kun nekredebla rapideco en ia sorˆca kaleˆso al la rando de la mondo, al plej feliˆca Arkadujo... Jen jam estas proksime, al ˆsi jam blovetis feliˆco... Sed subite post ili fariˆ
-
-gis forta bruo. Ili rigardas kaj... ho, teruro: persekuto!... Sur nigra flugila ˆcevalo rapide flugas la barono!... Minace brilas liaj verdaj okuloj, liaj haroj estas disblovitaj, liaj longaj malgrasaj manoj kun akraj kurbaj ungegoj estas etenditaj anta˘
-
-uen... Lia forta ˆcevalo flugas kun rapideco de
-
-sago, distranˆcante kun fajfo la aeron per sia larˆ
-
-ga fortika brusto... Ankora˘
+sago, distranĉante kun fajfo la aeron per sia larĝa fortika brusto... Ankoraŭ
 
 u unu momento, kaj la
 
-geamantoj nepre devas perei!... La juna fra˘
+geamantoj nepre devas perei!... La juna fraŭ
 
-ulino pli proksime sin alpremis al sia karulo, ˆcirka˘
+ulino pli proksime sin alpremis al sia karulo, ĉirkaŭ
 
 uprenis
 
-lin, li forte, dolˆce ˆsin kisis kaj... ˆsi vekiˆ
+lin, li forte, dolĉe ŝin kisis kaj... ŝi vekiĝis.
 
-gis.
-
-En la preska˘
+En la preskaŭ
 
 u tute malplena vagono estis mistera duonlumo: kelkaj lanternoj estis estingitaj, kaj
 
-la ankora˘
+la ankoraŭ
 
-u brulantaj estis kovritaj per mallumaj verdaj kurtenetoj, tra kiuj ili apena˘
+u brulantaj estis kovritaj per mallumaj verdaj kurtenetoj, tra kiuj ili apenaŭ
 
-u ˆcirka˘
+u ĉirkaŭ
 
 ulumis
 
-du a˘
+du aŭ
 
 u tri dormantajn veturantojn.
 
-Sinjorino Anneto eksentis, ke iu delikate premas ˆsian manon, kaj nur nun ˆsi ekvidis starantan 4.
+Sinjorino Anneto eksentis, ke iu delikate premas ŝian manon, kaj nur nun ŝi ekvidis starantan 4.
 
 Arturo
 
 
-anta˘
+antaŭ
 
-u ˆsi sur genuoj ian nekonatan viron, kiun ˆsi, mem ne komprenante per kia maniero, forte
+u ŝi sur genuoj ian nekonatan viron, kiun ŝi, mem ne komprenante per kia maniero, forte
 
-ˆcirka˘
+ĉirkaŭ
 
-uprenis per la maldekstra libera mano... ˆ
-
-Si eksaltis, kvaza˘
+uprenis per la maldekstra libera mano... Ŝi eksaltis, kvazaŭ
 
 u pikita de serpento, kaj kun teruro
 
-rigardis ˆcirka˘
+rigardis ĉirkaŭ
 
 uen: en la vagono estis tute silente.
 
 “Kion vi volas, sinjoro?”
 
-La nekonato malrapide sin levis kaj kun petego etendis al ˆsi la manojn.
+La nekonato malrapide sin levis kaj kun petego etendis al ŝi la manojn.
 
 “Pardonu!” li murmuretis: “pardonu, se mi vin nevole ofendis... Sed vi tiel afable respondadis miajn karesojn, ke mi pensis... Ho, pardonu, pardonu min!...”
 
-Kaj li ree stariˆ
+Kaj li ree stariĝis sur la genuoj, kaptis ŝian manon kaj alpremis ĝin al siaj lipoj. Al sinjorino
 
-gis sur la genuoj, kaptis ˆsian manon kaj alpremis ˆ
+Anneto ŝajnis, ke tio ĉi estas ankoraŭ
 
-gin al siaj lipoj. Al sinjorino
-
-Anneto ˆsajnis, ke tio ˆci estas ankora˘
-
-u sonˆ
-
-go... Fine ˆsi malla˘
+u sonĝo... Fine ŝi mallaŭ
 
 ute liberigis de li sian manon.
 
-“Levu vin, pro Dio! kion vi faras?” ˆsi diris al la nekonato: “ni ja povas fariˆ
+“Levu vin, pro Dio! kion vi faras?” ŝi diris al la nekonato: “ni ja povas fariĝi objekto de atento
 
-gi objekto de atento
+por ĉiuj veturantoj!”
 
-por ˆciuj veturantoj!”
+Li senvorte obeis. Sinjorino Anneto iom post iom komencis trankviliĝadi, kaj vidante, ke la
 
-Li senvorte obeis. Sinjorino Anneto iom post iom komencis trankviliˆ
+stranga sinjoro tute ne estas por ŝi danĝera, sed, kontraŭ
 
-gadi, kaj vidante, ke la
+ue, li mem timas ion, ŝi tute trankviliĝis kaj
 
-stranga sinjoro tute ne estas por ˆsi danˆ
+eĉ ekinteresiĝis je tiu ĉi neatendita aventuro kaj ankaŭ
 
-gera, sed, kontra˘
-
-ue, li mem timas ion, ˆsi tute trankviliˆ
-
-gis kaj
-
-eˆc ekinteresiˆ
-
-gis je tiu ˆci neatendita aventuro kaj anka˘
-
-u je la mistera nekonato, kiu silente sidis anta˘
+u je la mistera nekonato, kiu silente sidis antaŭ
 
 u
 
-ˆsi sur la kanapeto. Sinjorino Anneto sin levis, forˆsovis la kurteneton de la plej proksima lanterno kaj, dank’ al ˆ
+ŝi sur la kanapeto. Sinjorino Anneto sin levis, forŝovis la kurteneton de la plej proksima lanterno kaj, dank’ al ĝia lumo, ekvidis antaŭ
 
-gia lumo, ekvidis anta˘
-
-u si belan kaj eksterordinare simpatian viron en la aˆ
-
-go de ˆcirka˘
+u si belan kaj eksterordinare simpatian viron en la aĝo de ĉirkaŭ
 
 u
 
-jaroj. Liaj densaj nigraj ondaj haroj kun intenca nezorgeco estis forˆetitaj posten kaj bone ombris la agrablan palecon de la bela maldika vizaˆ
-
-go kun malgranda barbeto; la vivaj esprimaj okuloj de
+jaroj. Liaj densaj nigraj ondaj haroj kun intenca nezorgeco estis forĵetitaj posten kaj bone ombris la agrablan palecon de la bela maldika vizaĝo kun malgranda barbeto; la vivaj esprimaj okuloj de
 
 4.
 
 Arturo
 
 
-ia nedifinita koloro lumis de sento, kiun tuj oni ne povas kompreni, — sed tiu ˆci sento havis ian forlogantan forton... Sinjorino Anneto nun rememoris, ke ˆsi sufiˆce ofte renkontadis tiun ˆci belulon sur la strato en K., — kaj sekve li estas al ˆsi iom konata. ˆ
+ia nedifinita koloro lumis de sento, kiun tuj oni ne povas kompreni, — sed tiu ĉi sento havis ian forlogantan forton... Sinjorino Anneto nun rememoris, ke ŝi sufiĉe ofte renkontadis tiun ĉi belulon sur la strato en K., — kaj sekve li estas al ŝi iom konata. Ŝi decidis ekparoli kun li.
 
-Si decidis ekparoli kun li.
+“Pardonu,” ŝi komencis, “mian ne tute modestan demandon, sed mi tre volas scii, kiu vi estas.
 
-“Pardonu,” ˆsi komencis, “mian ne tute modestan demandon, sed mi tre volas scii, kiu vi estas.
-
-Al mi ˆsajnas, ke mi vin renkontadis en K., kaj tial... tial via vizaˆ
-
-go estas al mi iom konata. De kie,
+Al mi ŝajnas, ke mi vin renkontadis en K., kaj tial... tial via vizaĝo estas al mi iom konata. De kie,
 
 kien kaj pro kio vi veturas?”
 
-La nekonato ekˆ
+La nekonato ekĝemis.
 
-gemis.
+“Tro malgaja kaj, la plej grava, tro longa estas la historio,” respondis li nevolonte: “post duono da horo ni estos jam en K., kaj mi ne havos sufiĉe da tempo, por kontentigi vian scivolecon, — sekve oni ne devas eĉ komenci. Mi diros nur sole, ke mi estas la plej malfeliĉa homo en la tuta mondo, mi estas de ĉiuj pelata, de ĉiuj malamata kaj de neniu amata... Ĉiujn viajn demandojn: de kie mi
 
-“Tro malgaja kaj, la plej grava, tro longa estas la historio,” respondis li nevolonte: “post duono da horo ni estos jam en K., kaj mi ne havos sufiˆce da tempo, por kontentigi vian scivolecon, — sekve oni ne devas eˆc komenci. Mi diros nur sole, ke mi estas la plej malfeliˆca homo en la tuta mondo, mi estas de ˆciuj pelata, de ˆciuj malamata kaj de neniu amata... ˆ
+veturas, kien kaj pro kio, mi nur povas respondi: mi ne scias, ne scias, ne scias!...” Kaj la nekonato, kaŝinte la vizaĝon per la manoj, restis en profunda silento. La koro de sinjorino Anneto tropleniĝis
 
-Ciujn viajn demandojn: de kie mi
+per kompato al tiu ĉi malfeliĉa homo: ŝi jam estis preta ekplori.
 
-veturas, kien kaj pro kio, mi nur povas respondi: mi ne scias, ne scias, ne scias!...” Kaj la nekonato, kaˆsinte la vizaˆ
-
-gon per la manoj, restis en profunda silento. La koro de sinjorino Anneto tropleniˆ
-
-gis
-
-per kompato al tiu ˆci malfeliˆca homo: ˆsi jam estis preta ekplori.
-
-“Rakontu al mi vian malˆ
-
-gojon,” ˆsi diris kore: “per tio ˆci vi eble faciligos vian animon.”
+“Rakontu al mi vian malĝojon,” ŝi diris kore: “per tio ĉi vi eble faciligos vian animon.”
 
 La nekonato levis la kapon, kaj liaj okuloj ekbrilis.
 
-“Ho, kiel mi estas feliˆca!” li ekkriis kun profunda sento: “mi a˘
+“Ho, kiel mi estas feliĉa!” li ekkriis kun profunda sento: “mi aŭ
 
 udas kompatajn vortojn de virino,
 
@@ -2745,79 +1861,61 @@ kiun mi tiel longe kaj tiel pasie amas! kiun mi...”
 Arturo
 
 
-“Kion vi diras?” interrompis lin sinjorino Anneto: “rekonsciiˆ
+“Kion vi diras?” interrompis lin sinjorino Anneto: “rekonsciiĝu! rigardu min: ĉu oni povas
 
-gu! rigardu min: ˆcu oni povas
+enamiĝi en tielan maljunulinon?”
 
-enamiˆ
+“Mi ne diris, ke mi enamiĝis,” rediris la nekonato, denove prenante ŝian manon: “ne, mi jam
 
-gi en tielan maljunulinon?”
-
-“Mi ne diris, ke mi enamiˆ
-
-gis,” rediris la nekonato, denove prenante ˆsian manon: “ne, mi jam
-
-longe ˆcesis enamiˆ
-
-gadi, sed mi ne perdis ankora˘
+longe ĉesis enamiĝadi, sed mi ne perdis ankoraŭ
 
 u la kapablon de amo... Jes, sinjorino Anneto...”
 
 “De kie vi scias mian nomon?” mirege ekkriis sinjorino Anneto: “kiu vi estas?”
 
-“Vi min ne konas kaj kredeble neniam a˘
+“Vi min ne konas kaj kredeble neniam aŭ
 
 udis mian nomon. Mi estas Arturo de...”
 
 “Via nomo estas Arturo?! Dio! kia stranga okazo!”
 
-Sinjorino Anneto rememoris, ke la ˆcefa heroo de la romano, kiun ˆsi trovis anta˘
+Sinjorino Anneto rememoris, ke la ĉefa heroo de la romano, kiun ŝi trovis antaŭ
 
-u nelonge tie ˆci en
+u nelonge tie ĉi en
 
-la vagono, anka˘
+la vagono, ankaŭ
 
-u estas “Arturo”. ˆ
+u estas “Arturo”. Ŝi kredis je diversaj antaŭ
 
-Si kredis je diversaj anta˘
+usignoj, kaj tiu ĉi egaleco de la nomoj
 
-usignoj, kaj tiu ˆci egaleco de la nomoj
+ŝin forte ekfrapis: ŝi vidis en ĝi ian antaŭ
 
-ˆsin forte ekfrapis: ˆsi vidis en ˆ
+usignon de la ĉielo mem.
 
-gi ian anta˘
+“Jes,” daŭ
 
-usignon de la ˆcielo mem.
+urigis la nekonato, “mi estas Arturo de Buler. Mi vin ekkonis preskaŭ
 
-“Jes,” da˘
-
-urigis la nekonato, “mi estas Arturo de Buler. Mi vin ekkonis preska˘
-
-u anta˘
+u antaŭ
 
 u du jaroj
 
-(per kia maniero — mi ne diros), kaj de tiu sama tempo mi amas vin per ˆciuj fortoj de mia animo!
+(per kia maniero — mi ne diros), kaj de tiu sama tempo mi amas vin per ĉiuj fortoj de mia animo!
 
-De tiu tempo mi ˆciam serˆcis renkonti vin, kaj al tiu ˆci celo mi tre ofte veturadis en la urbon K.
+De tiu tempo mi ĉiam serĉis renkonti vin, kaj al tiu ĉi celo mi tre ofte veturadis en la urbon K.
 
-Dank’ al multaj ka˘
+Dank’ al multaj kaŭ
 
-uzoj, pri kiuj mi ne kuraˆ
+uzoj, pri kiuj mi ne kuraĝas paroli, mi ne volis konatiĝi kun vi... Sed fine mi
 
-gas paroli, mi ne volis konatiˆ
+decidis fari tiun ĉi danĝeran por mi paŝon kaj... nun mi jam tute ne bedaŭ
 
-gi kun vi... Sed fine mi
-
-decidis fari tiun ˆci danˆ
-
-geran por mi paˆson kaj... nun mi jam tute ne beda˘
-
-uras tion ˆci, ˆcar mi estas
+uras tion ĉi, ĉar mi estas
 
 multe rekompencita!”
 
-Arturo kun fajro kisis la manon de sinjorino Anneto, kiu kun tremanta koro a˘
+Arturo kun fajro kisis la manon de sinjorino Anneto, kiu kun tremanta koro aŭ
 
 uskultis liajn flamajn
 
@@ -2828,291 +1926,217 @@ parolojn.
 Arturo
 
 
-“Mi ne volas lacigi,” li da˘
+“Mi ne volas lacigi,” li daŭ
 
 urigis, “vian atenton per rakontado pri mia tuta malgaja vivo, — kaj
 
-tio ˆci eˆc ne estas necesa: nia okaza konateco finiˆ
+tio ĉi eĉ ne estas necesa: nia okaza konateco finiĝos, kiam ni alveturos en K., kaj disiros en diversajn
 
-gos, kiam ni alveturos en K., kaj disiros en diversajn
+flankojn, por eble neniam jam nin renkonti... Post kelkaj minutoj estos jam K.... Tial ne estas ĝustatempe eĉ komenci!...”
 
-flankojn, por eble neniam jam nin renkonti... Post kelkaj minutoj estos jam K.... Tial ne estas ˆ
+“Ha, ne, pro Dio!” vive rediris sinjorino Anneto: “mi tiel multe partoprenas en via sorto, tiel korege vmpatas... Mi petas vin, sinjoro, diru al mi vian malĝojon!...”
 
-gustatempe eˆc komenci!...”
+En tiu sama minuto la vagonaro brue venis al la K-a stacidomo. Arturo etendis al ŝi la manon.
 
-“Ha, ne, pro Dio!” vive rediris sinjorino Anneto: “mi tiel multe partoprenas en via sorto, tiel korege vmpatas... Mi petas vin, sinjoro, diru al mi vian malˆ
+“Adiaŭ
 
-gojon!...”
-
-En tiu sama minuto la vagonaro brue venis al la K-a stacidomo. Arturo etendis al ˆsi la manon.
-
-“Adia˘
-
-u!” li diris kun tremo en la voˆco: “ankora˘
+u!” li diris kun tremo en la voĉo: “ankoraŭ
 
 u unu fojon mi petas vin: pardonu kaj ne rememoru
 
 min malbone!”
 
 
-Cu efektive nia konateco nur per tio ˆci finiˆ
-
-gos?” kun sincera malˆ
-
-gojo demandis sinjorino Anneto,
+Cu efektive nia konateco nur per tio ĉi finiĝos?” kun sincera malĝojo demandis sinjorino Anneto,
 
 retenante kaj facile premante lian manon.
 
-“Tio ˆci dependas de vi,” respondis Arturo.
+“Tio ĉi dependas de vi,” respondis Arturo.
 
-“Sed kion do mi devas fari? Mi ne loˆ
-
-gas aparte en mia propra domo, kaj sekve mi ne povas inviti
+“Sed kion do mi devas fari? Mi ne loĝas aparte en mia propra domo, kaj sekve mi ne povas inviti
 
 vin rekte al mi...”
 
-“Tio ˆci tute ne estas necesa, tiom pli, ke mi kun la unua vagonaro veturas reen en B., kie mi loˆ
+“Tio ĉi tute ne estas necesa, tiom pli, ke mi kun la unua vagonaro veturas reen en B., kie mi loĝas. Sed se vi deziras fari min senfine feliĉa, donu al mi vorton respondadi miajn leterojn kaj iam min viziti en mia malriĉa hejmo: B. estas ja tiel proksima!...”
 
-gas. Sed se vi deziras fari min senfine feliˆca, donu al mi vorton respondadi miajn leterojn kaj iam min viziti en mia malriˆca hejmo: B. estas ja tiel proksima!...”
-
-Sinjorino Anneto kun plezuro plenumis lian modestan deziron, — ˆsi donis al li sian adreson, prenis 4.
+Sinjorino Anneto kun plezuro plenumis lian modestan deziron, — ŝi donis al li sian adreson, prenis 4.
 
 Arturo
 
 
-de li lian, — kaj ili disiˆ
-
-gis amike.
+de li lian, — kaj ili disiĝis amike.
 
 III
 
-Pasis semajno. Sinjorino Anneto preska˘
+Pasis semajno. Sinjorino Anneto preskaŭ
 
-u forgesis sian vojan aventuron, kaj eˆc la vizaˆ
+u forgesis sian vojan aventuron, kaj eĉ la vizaĝo mem
 
-go mem
+de ŝia voja kolego komencis iel mallumiĝi en ŝia memoro, — kaj jen subite ŝi ricevis leteron. Ŝian
 
-de ˆsia voja kolego komencis iel mallumiˆ
+koron kvazaŭ
 
-gi en ˆsia memoro, — kaj jen subite ˆsi ricevis leteron. ˆ
+u io pikis. Per manoj tremantaj de interna ekscitiĝo ŝi disŝiris la koverton kaj rigardis
 
-Sian
+la subskribon; jes, ŝia antaŭ
 
-koron kvaza˘
+usento ne trompis ŝin: la letero estis de li! Ŝi avidege komencis legi. Jen
 
-u io pikis. Per manoj tremantaj de interna ekscitiˆ
+kion skribis Arturo: “Kara mia Anneto! Pardonu al mi tiun ĉi nevolan senceremoniecon, sed la amo ne scias paroli alie. Vi tiel forte deziris ekscii mian historion. Mi plenumas vian deziron, kiun mi estimas, kiel plej sanktan leĝon. Sed mi korege petas pardonon, mia anĝelo, se tiu ĉi malgaja historio
 
-go ˆsi disˆsiris la koverton kaj rigardis
+vin malĝojigos. Mi devas komenci de malproksime. Mi naskiĝis en la ĉirkaŭ
 
-la subskribon; jes, ˆsia anta˘
+uaĵo de Moskvo en genta
 
-usento ne trompis ˆsin: la letero estis de li! ˆ
-
-Si avidege komencis legi. Jen
-
-kion skribis Arturo: “Kara mia Anneto! Pardonu al mi tiun ˆci nevolan senceremoniecon, sed la amo ne scias paroli alie. Vi tiel forte deziris ekscii mian historion. Mi plenumas vian deziron, kiun mi estimas, kiel plej sanktan leˆ
-
-gon. Sed mi korege petas pardonon, mia anˆ
-
-gelo, se tiu ˆci malgaja historio
-
-vin malˆ
-
-gojigos. Mi devas komenci de malproksime. Mi naskiˆ
-
-gis en la ˆcirka˘
-
-uaˆo de Moskvo en genta
-
-patra bieno. Mia patro estis tre riˆca homo, natura aristokrato, bonege edukita, sed beda˘
+patra bieno. Mia patro estis tre riĉa homo, natura aristokrato, bonege edukita, sed bedaŭ
 
 urinde
 
-senkaraktera. Li estis vidvo, kaj mi — lia sola filo kaj heredanto de lia tuta grandega riˆceco. Li ekiris vojaˆ
+senkaraktera. Li estis vidvo, kaj mi — lia sola filo kaj heredanto de lia tuta grandega riĉeco. Li ekiris vojaĝadi kaj prenis kun si ankaŭ
 
-gadi kaj prenis kun si anka˘
-
-u min, tiam ankora˘
+u min, tiam ankoraŭ
 
 u dekkvinjaran knabon. Kiam ni estis en
 
-Parizo, li enamiˆ
+Parizo, li enamiĝis en unu belan kantistinon, edziĝis je ŝi kaj aĉetis por ŝi riĉan bienon en la ĉirkaŭ
 
-gis en unu belan kantistinon, edziˆ
+uaĵoj
 
-gis je ˆsi kaj aˆcetis por ˆsi riˆcan bienon en la ˆcirka˘
+de Parizo, kie ni ankaŭ
 
-uaˆoj
+u enlokiĝis. Mia vivo en tiu tempo estis neelportebla: mia duonpatrino jam
 
-de Parizo, kie ni anka˘
+de la unuaj tagoj de nia kuna loĝado komencis min malami kaj baldaŭ
 
-u enlokiˆ
-
-gis. Mia vivo en tiu tempo estis neelportebla: mia duonpatrino jam
-
-de la unuaj tagoj de nia kuna loˆ
-
-gado komencis min malami kaj balda˘
-
-u ekscitis kontra˘
+u ekscitis kontraŭ
 
 u min mian
 
-patron, kiu ˆsin senfine amis kaj plenumadis ˆciujn ˆsiajn kapricojn. Post duono da jaro mia patro 4.
+patron, kiu ŝin senfine amis kaj plenumadis ĉiujn ŝiajn kapricojn. Post duono da jaro mia patro 4.
 
 Arturo
 
 
-povis jam rimarki, ke lia edzino kondutis tiel same, kiel ˆsi kondutis, estante ankora˘
+povis jam rimarki, ke lia edzino kondutis tiel same, kiel ŝi kondutis, estante ankoraŭ
 
 u kantistino,
 
-en li do ˆsi vidis ne edzon, sed simple homon, kiu devas ˆsin provizadi: ˆsi senˆcese postuladis de li monon, kiun ˆsi elspezadis eksterordinare rapide, dank’ al baloj, koncertoj, maskobaloj k. t. p. ˆ
+en li do ŝi vidis ne edzon, sed simple homon, kiu devas ŝin provizadi: ŝi senĉese postuladis de li monon, kiun ŝi elspezadis eksterordinare rapide, dank’ al baloj, koncertoj, maskobaloj k. t. p. Ŝi
 
-Si
+preskaŭ
 
-preska˘
+u ĉiutage mendadis por si ĉiam novajn ornamojn kaj ĉiusemajne devigadis mian patron pagi
 
-u ˆciutage mendadis por si ˆciam novajn ornamojn kaj ˆciusemajne devigadis mian patron pagi
+grandegajn kalkulojn de tajlorinoj, meblistoj, kaleŝistoj, oraĵistoj. La patro kun teruro rimarkis, kiel rapide malaperis lia riĉeco, sed li sin tenis, li silentis. Fine li tute perdis la paciencon kaj decidis serioze interparoli kun la edzino, — sed ŝi tiel bone lin renkontis, ke li por ĉiam forlasis la deziron interparoli kun ŝi kaj, eksilentinte tute, humiliĝis al sia sorto. Per tia maniero lia tuta riĉeco post
 
-grandegajn kalkulojn de tajlorinoj, meblistoj, kaleˆsistoj, oraˆistoj. La patro kun teruro rimarkis, kiel rapide malaperis lia riˆceco, sed li sin tenis, li silentis. Fine li tute perdis la paciencon kaj decidis serioze interparoli kun la edzino, — sed ˆsi tiel bone lin renkontis, ke li por ˆciam forlasis la deziron interparoli kun ˆsi kaj, eksilentinte tute, humiliˆ
+unu kaj duono da jaro malaperis tute, kaj mia malfeliĉa patro finis la vivon per memmortigo, — kaj lia edzino fariĝis kromvirino de iu bankiero. — Post la morto de la patro mi, dank’ al helpo de bonaj
 
-gis al sia sorto. Per tia maniero lia tuta riˆceco post
+homoj, forveturis Rusujon, kie estis ankoraŭ
 
-unu kaj duono da jaro malaperis tute, kaj mia malfeliˆca patro finis la vivon per memmortigo, — kaj lia edzino fariˆ
+u unu nia genta bieno, en kiu mi enlokiĝis kaj komencis
 
-gis kromvirino de iu bankiero. — Post la morto de la patro mi, dank’ al helpo de bonaj
-
-homoj, forveturis Rusujon, kie estis ankora˘
-
-u unu nia genta bieno, en kiu mi enlokiˆ
-
-gis kaj komencis
-
-min okupi per vilaˆ
-
-ga mastraˆo. Tiel pasis du jaroj, en la da˘
+min okupi per vilaĝa mastraĵo. Tiel pasis du jaroj, en la daŭ
 
 uro de kiuj mi, tute ne sciante mastrumi,
 
-tiel malbonigis ˆciujn miajn aferojn, ke fine mia bieno pro ˆsuldoj estis vendita per publika vendo, mi fariˆ
-
-gis preska˘
+tiel malbonigis ĉiujn miajn aferojn, ke fine mia bieno pro ŝuldoj estis vendita per publika vendo, mi fariĝis preskaŭ
 
 u almozulo, kaj nur kun helpo de unu mia parenco ricevis servon sur fervojo. Nun mi
 
-venis al la plej terura momento de mia vivo!... Kiam mi havis la aˆ
+venis al la plej terura momento de mia vivo!... Kiam mi havis la aĝon de dudek du jaroj, mi edziĝis
 
-gon de dudek du jaroj, mi edziˆ
+je unu bela juna fraŭ
 
-gis
+ulino... Ho, kiel doloras mia malfeliĉa koro ĉe tiu ĉi ŝarĝa rememoro! Dio vidas,
 
-je unu bela juna fra˘
+kiel multe mi amis mian edzinon! Sed kredeble ne estis al mi sorto longe ĝui tiun ĉi feliĉon... Post
 
-ulino... Ho, kiel doloras mia malfeliˆca koro ˆce tiu ˆci ˆsarˆ
-
-ga rememoro! Dio vidas,
-
-kiel multe mi amis mian edzinon! Sed kredeble ne estis al mi sorto longe ˆ
-
-gui tiun ˆci feliˆcon... Post
-
-du monatoj de nia edziˆ
-
-go (per ˆciuj fortoj de mia animo mi malbenas tiun ˆci teruran momenton!) mi
+du monatoj de nia edziĝo (per ĉiuj fortoj de mia animo mi malbenas tiun ĉi teruran momenton!) mi
 
 4.
 
 Arturo
 
 
-tute okaze trovis mian edzinon en la brakoj de malnobla amanto!... Ho, mia kara! En tiu ˆci loko la plumo elfalas el miaj manoj, mi ne havas forton da˘
+tute okaze trovis mian edzinon en la brakoj de malnobla amanto!... Ho, mia kara! En tiu ĉi loko la plumo elfalas el miaj manoj, mi ne havas forton daŭ
 
 urigi kaj mi proponas, ke vi mem alplenigu tiun
 
-ˆci teruran pentraˆon... Mi devas nur diri, ke mi forkuris de tiu ˆci malnobla virino, kvaza˘
+ĉi teruran pentraĵon... Mi devas nur diri, ke mi forkuris de tiu ĉi malnobla virino, kvazaŭ
 
 u de pesto,
 
-kaj de tiu tempo mi jam ˆsin ne renkontadis, sed proksimume post tri jaroj mi tute okaze eksciis, ke ˆsi estis mortigita ie en Germanujo per la mano de ˆsia amanto, kiun ˆsi trompis tiel same, kiel min!...
+kaj de tiu tempo mi jam ŝin ne renkontadis, sed proksimume post tri jaroj mi tute okaze eksciis, ke ŝi estis mortigita ie en Germanujo per la mano de ŝia amanto, kiun ŝi trompis tiel same, kiel min!...
 
-Jen estas la malgaja rakonto de mia disrompita vivo. — Pardonu, mia kara! Donu al vi la potenca Dio multe da feliˆco. Varmege vin amanta via Arturo.”
+Jen estas la malgaja rakonto de mia disrompita vivo. — Pardonu, mia kara! Donu al vi la potenca Dio multe da feliĉo. Varmege vin amanta via Arturo.”
 
-Traleginte tiun ˆci leteron, sinjorino Anneto eksentis ion tian, kion ˆsi mem komence ne povis kompreni. Tiu ˆci sento ne estis ordinara partopreno en la sorto de proksimulo, ˆ
-
-gi ne estis anka˘
+Traleginte tiun ĉi leteron, sinjorino Anneto eksentis ion tian, kion ŝi mem komence ne povis kompreni. Tiu ĉi sento ne estis ordinara partopreno en la sorto de proksimulo, ĝi ne estis ankaŭ
 
 u
 
-sento de kompato al malfeliˆca homo, — ne, ˆ
+sento de kompato al malfeliĉa homo, — ne, ĝi estis io multe pli forta: ĝi estis amo, jes, amo!...
 
-gi estis io multe pli forta: ˆ
+Sinjorino Anneto kontraŭ
 
-gi estis amo, jes, amo!...
+u sia propra volo en la profundaĵo de la animo tion ĉi konfesis. Ŝi decidis
 
-Sinjorino Anneto kontra˘
+tuj respondi la leteron de Arturo, respondi en tia sama senco, kaj sendi al li pro signo de sia amo antikvan diamantan ringon, kiun ŝi ricevis, kiel heredon, ankoraŭ
 
-u sia propra volo en la profundaˆo de la animo tion ˆci konfesis. ˆ
+u de sia avino. Jen ŝi en tiu sama
 
-Si decidis
+tago vespere sin enŝlosis en sia ĉambro kaj tute plenskribis du grandajn foliojn da poŝta papero.
 
-tuj respondi la leteron de Arturo, respondi en tia sama senco, kaj sendi al li pro signo de sia amo antikvan diamantan ringon, kiun ˆsi ricevis, kiel heredon, ankora˘
+Kiel Arturo, nur pli detale, ŝi en la komenco priskribis sian tutan vivon per tiel fortaj vortoj, ke eĉ ŝi mem ekploris, tralegante la produkton de sia libera fantazio, — kaj poste jam ŝi alpaŝis al vasta klarigo de sia amo, kiun ŝi esprimis senfine pli bone kaj elokvente, ol Arturo. La duan tagon la sigelita letero kaj la atente ĉirkaŭ
 
-u de sia avino. Jen ˆsi en tiu sama
-
-tago vespere sin enˆslosis en sia ˆcambro kaj tute plenskribis du grandajn foliojn da poˆsta papero.
-
-Kiel Arturo, nur pli detale, ˆsi en la komenco priskribis sian tutan vivon per tiel fortaj vortoj, ke eˆc ˆsi mem ekploris, tralegante la produkton de sia libera fantazio, — kaj poste jam ˆsi alpaˆsis al vasta klarigo de sia amo, kiun ˆsi esprimis senfine pli bone kaj elokvente, ol Arturo. La duan tagon la sigelita letero kaj la atente ˆcirka˘
-
-ukudrita multekosta sendaˆo estis forportitaj en la poˆstan oficejon,
+ukudrita multekosta sendaĵo estis forportitaj en la poŝtan oficejon,
 
 4.
 
 Arturo
 
 
-— kaj post tri a˘
+— kaj post tri aŭ
 
-u kvar tagoj matene ˆsi ricevis jam de Arturo respondon: la tuta letero de la komenco
+u kvar tagoj matene ŝi ricevis jam de Arturo respondon: la tuta letero de la komenco
 
 
-gis la fino estis plenigita de signoj de ekkrio, de punktaroj, de signoj de demando kaj ekkrio kune kaj simple de demandoj, — sed ordinaraj punktoj kaj komoj preska˘
+gis la fino estis plenigita de signoj de ekkrio, de punktaroj, de signoj de demando kaj ekkrio kune kaj simple de demandoj, — sed ordinaraj punktoj kaj komoj preskaŭ
 
 u tute forestis. Li petegis sinjorinon
 
-Anneton alveturi al li en B-n, por “per sia apero ˆcirka˘
+Anneton alveturi al li en B-n, por “per sia apero ĉirkaŭ
 
 ulumigi kaj sanktigi la malluman neston de
 
-malfeliˆca ermito, kaj doni al li la eblon vidi sian diinon”... Traleginte tiun ˆci leteron, ˆsi decidis la sekvantan tagon kun la matena vagonaro veturi en B-n, kaj per telegramo ˆsi sciigis pri tio Arturon, por ke li povu ˆsin renkonti.
+malfeliĉa ermito, kaj doni al li la eblon vidi sian diinon”... Traleginte tiun ĉi leteron, ŝi decidis la sekvantan tagon kun la matena vagonaro veturi en B-n, kaj per telegramo ŝi sciigis pri tio Arturon, por ke li povu ŝin renkonti.
 
 IV
 
-Suferante de senpacienco, ˆsi pasigis la tagon kaj la sekvantan nokton, kaj matene frue ˆsi alveturis al la stacidomo, kiam ankora˘
+Suferante de senpacienco, ŝi pasigis la tagon kaj la sekvantan nokton, kaj matene frue ŝi alveturis al la stacidomo, kiam ankoraŭ
 
-u iris nenia vagonaro: timante malfrui, ˆsi atendis du horojn la tempon
+u iris nenia vagonaro: timante malfrui, ŝi atendis du horojn la tempon
 
-de forveturo, — kaj, enirinte fine en la vagonon, ˆsi sidis kvaza˘
+de forveturo, — kaj, enirinte fine en la vagonon, ŝi sidis kvazaŭ
 
-u sur pingloj, ˆciuminute elrigardadis
+u sur pingloj, ĉiuminute elrigardadis
 
-tra la fenestro kaj malbenadis la neelporteble malrapidan, la˘
+tra la fenestro kaj malbenadis la neelporteble malrapidan, laŭ
 
-u ˆsia opinio, iradon de la vagonaro kaj la
+u ŝia opinio, iradon de la vagonaro kaj la
 
-maˆsiniston kaj la konduktoron kaj entute ˆciujn servantojn de fervojo, forgesinte en sia malpacienco, ke ˆsia Arturo anka˘
+maŝiniston kaj la konduktoron kaj entute ĉiujn servantojn de fervojo, forgesinte en sia malpacienco, ke ŝia Arturo ankaŭ
 
 u servas sur fervojo. Fine la vagonaro haltis, kaj tra la malfermitaj fenestroj
 
-de la vagono ˆsi eka˘
+de la vagono ŝi ekaŭ
 
 udis la longe atendatan vokon de la konduktoro: “stacio B., la vagonaro staras
 
-dekkvin minutojn!” Kun eksterordinara viveco, kiun eble envius eˆc dekkvinjara knabino, ˆsi elsaltis el la vagono, — kaj ˆsi tuj ekvidis Arturon, kiu anka˘
+dekkvin minutojn!” Kun eksterordinara viveco, kiun eble envius eĉ dekkvinjara knabino, ŝi elsaltis el la vagono, — kaj ŝi tuj ekvidis Arturon, kiu ankaŭ
 
-u ˆsin rimarkis kaj jam rapidis al ˆsi renkonte. Li
+u ŝin rimarkis kaj jam rapidis al ŝi renkonte. Li
 
-ˆsin ˆcirka˘
+ŝin ĉirkaŭ
 
 uprenis kaj karese kisis.
 
@@ -3121,147 +2145,93 @@ uprenis kaj karese kisis.
 Arturo
 
 
-“Ho, mia kara, fine vi alveturis!” li ekkriis ˆ
-
-goje. Sinjorino Anneto de ekscito ne povis eˆc paroli.
+“Ho, mia kara, fine vi alveturis!” li ekkriis ĝoje. Sinjorino Anneto de ekscito ne povis eĉ paroli.
 
 
-Si a˘
+Si aŭ
 
-utomate sin apogis sur la brakon de Arturo, kaj ili eliris sur la veturilejon. Arturo zorge ˆsin sidigis en malnovan disbatitan veturigistan kaleˆson, li mem sidiˆ
+utomate sin apogis sur la brakon de Arturo, kaj ili eliris sur la veturilejon. Arturo zorge ŝin sidigis en malnovan disbatitan veturigistan kaleŝon, li mem sidiĝis kaj delikate ĉirkaŭ
 
-gis kaj delikate ˆcirka˘
+uprenis ŝian
 
-uprenis ˆsian
+dikan rondan talion. Sinjorino Anneto sentis kapturnon de ravo. La maljuna ĉevalo uzis ĉiujn siajn fortojn, por kontentigi sian tro postulantan mastron, kiu ĉiuminute batadis ĝiajn malgrasajn
 
-dikan rondan talion. Sinjorino Anneto sentis kapturnon de ravo. La maljuna ˆcevalo uzis ˆciujn siajn fortojn, por kontentigi sian tro postulantan mastron, kiu ˆciuminute batadis ˆ
+flankojn, — ĝi svingadis la voston, spirblovadis kaj, balancante la kapon, vane penis kuri pli rapide.
 
-giajn malgrasajn
+La kaleŝo kun laŭ
 
-flankojn, — ˆ
-
-gi svingadis la voston, spirblovadis kaj, balancante la kapon, vane penis kuri pli rapide.
-
-La kaleˆso kun la˘
-
-uta krakado ruliˆ
-
-gadis sur la malbona pavimo kaj fine, la˘
+uta krakado ruliĝadis sur la malbona pavimo kaj fine, laŭ
 
 u la montro de Arturo,
 
-haltis apud la pordego de malnova ligna dometo. Arturo helpis al sinjorino Anneto elrampi el la kaleˆso kaj kondukis ˆsin tra malpura malgranda korteto, plenigita per iaj bareloj, al flankodomo, klarigante al ˆsi, ke la ˆcefan parton de la domo oni en tiuj ˆci tagoj komencos rebonigi kaj ke, dank’
+haltis apud la pordego de malnova ligna dometo. Arturo helpis al sinjorino Anneto elrampi el la kaleŝo kaj kondukis ŝin tra malpura malgranda korteto, plenigita per iaj bareloj, al flankodomo, klarigante al ŝi, ke la ĉefan parton de la domo oni en tiuj ĉi tagoj komencos rebonigi kaj ke, dank’
 
-al tiu ˆci cirkonstanco, li devas dume ”iel” lokiˆ
+al tiu ĉi cirkonstanco, li devas dume ”iel” lokiĝi en flankaĵo.
 
-gi en flankaˆo.
+“Por mi,” diris Arturo, “kiel por fraŭ
 
-“Por mi,” diris Arturo, “kiel por fra˘
+ulo, estas tute egale, kie ajn mi loĝas, — vi do min ne
 
-ulo, estas tute egale, kie ajn mi loˆ
+mallaŭ
 
-gas, — vi do min ne
+udos.” Ili aliris al la pordo, kiu estis fermita. Arturo ekfrapis. La pordon malfermis ia stranga ekzistaĵo — viro aŭ
 
-malla˘
+u virino, tre malfacile estis ekkoni — malpurigita, ĉifona. Li trairis malbonodoran
 
-udos.” Ili aliris al la pordo, kiu estis fermita. Arturo ekfrapis. La pordon malfermis ia stranga ekzistaˆo — viro a˘
+kuirejon kaj eniris en negrandan malaltan ĉambreton kun deŝiritaj tapetoj kaj kun ne blankigitaj fornoj; tiu ĉi ĉambreto prezentis kredeble la gastoĉambron, ĉar apud la muro inter la fenestroj staris kanapo, kovrita per nigra senŝeligita vakstolo; antaŭ
 
-u virino, tre malfacile estis ekkoni — malpurigita, ˆcifona. Li trairis malbonodoran
+u la kanapo estis ronda tablo kaj apud ĝi de
 
-kuirejon kaj eniris en negrandan malaltan ˆcambreton kun deˆsiritaj tapetoj kaj kun ne blankigitaj fornoj; tiu ˆci ˆcambreto prezentis kredeble la gastoˆcambron, ˆcar apud la muro inter la fenestroj staris kanapo, kovrita per nigra senˆseligita vakstolo; anta˘
+unu flanko seĝo tute ligna, de la dua flanko — seĝo kun leda kuseno; ankoraŭ
 
-u la kanapo estis ronda tablo kaj apud ˆ
-
-gi de
-
-unu flanko seˆ
-
-go tute ligna, de la dua flanko — seˆ
-
-go kun leda kuseno; ankora˘
-
-u unu seˆ
-
-go, en kiu
+u unu seĝo, en kiu
 
 4.
 
 Arturo
 
 
-mankis unu piedo, staris apud la muro en angulo. Krom tiuj ˆci en la tuta ˆcambro estis nenia meblo.
+mankis unu piedo, staris apud la muro en angulo. Krom tiuj ĉi en la tuta ĉambro estis nenia meblo.
 
-Sinjorino Anneto kun mirego rigardis ˆcirka˘
+Sinjorino Anneto kun mirego rigardis ĉirkaŭ
 
 uen.
 
-“Vi ne atendis vidi min en tia malriˆcegeco?” demandis Arturo.
+“Vi ne atendis vidi min en tia malriĉegeco?” demandis Arturo.
 
-“Malriˆceco ne estas malvirto,” respondis Anneto.
+“Malriĉeco ne estas malvirto,” respondis Anneto.
 
-“Jes, sed ˆ
-
-gi estas pli malbona, ol malvirto,” kun ˆ
-
-gemo diris Arturo: “almena˘
+“Jes, sed ĝi estas pli malbona, ol malvirto,” kun ĝemo diris Arturo: “almenaŭ
 
 u mi plivolus esti
 
-riˆca. En la nuna materiala tempo riˆceco estas unu el la plej necesaj kondiˆcoj de feliˆco, ˆcar nur ˆ
+riĉa. En la nuna materiala tempo riĉeco estas unu el la plej necesaj kondiĉoj de feliĉo, ĉar nur ĝi
 
-gi
+donas sendependan situacion, sen kiu tute ne estas ebla vera feliĉo.”
 
-donas sendependan situacion, sen kiu tute ne estas ebla vera feliˆco.”
+Sinjorino Anneto singardeme sidiĝis sur la kanapon, kaj Arturo eliris, por ordoni tagmanĝon.
 
-Sinjorino Anneto singardeme sidiˆ
-
-gis sur la kanapon, kaj Arturo eliris, por ordoni tagmanˆ
-
-gon.
-
-Post kelkaj minutoj li revenis kaj sidiˆ
-
-gis apud sinjorino Anneto. ˆ
-
-Si karese prenis lian manon kaj
+Post kelkaj minutoj li revenis kaj sidiĝis apud sinjorino Anneto. Ŝi karese prenis lian manon kaj
 
 diris kun sincera partopreno:
 
-“Mi bone prezentas al mi, kiel malfacile estis por vi, mia karulo, post tiu lukso, al kiu vi alkutimiˆ
+“Mi bone prezentas al mi, kiel malfacile estis por vi, mia karulo, post tiu lukso, al kiu vi alkutimiĝis
 
-gis
+de infaneco, humiliĝi al via nuna sorto!...”
 
-de infaneco, humiliˆ
+“Jes, mia amikino,” kun profunda ĝemo respondis Arturo: “komence estis tre malfacile, sed
 
-gi al via nuna sorto!...”
+poste nenio... mi alkutimiĝis. Homo estas tia ekzistaĵo, ke ŝajne ekzistas nenio, al kio li ne povus
 
-“Jes, mia amikino,” kun profunda ˆ
+alkutimiĝi: mi mem tion ĉi spertis. Nun mi tiel kunviviĝis kun mia situacio, ke mia tuta pasinta
 
-gemo respondis Arturo: “komence estis tre malfacile, sed
+vivo, al mi ŝajnas, estis nur la mirinda sonĝaĵo, sendita al mi de iu sorĉisto.”
 
-poste nenio... mi alkutimiˆ
+“Kaj ĉu efektive vi neniam bedaŭ
 
-gis. Homo estas tia ekzistaˆo, ke ˆsajne ekzistas nenio, al kio li ne povus
+uris tiun ĉi sonĝaĵon? Kaj la riĉegeco, kiun posedis via patro, ĉu
 
-alkutimiˆ
-
-gi: mi mem tion ˆci spertis. Nun mi tiel kunviviˆ
-
-gis kun mia situacio, ke mia tuta pasinta
-
-vivo, al mi ˆsajnas, estis nur la mirinda sonˆ
-
-gaˆo, sendita al mi de iu sorˆcisto.”
-
-“Kaj ˆcu efektive vi neniam beda˘
-
-uris tiun ˆci sonˆ
-
-gaˆon? Kaj la riˆcegeco, kiun posedis via patro, ˆcu
-
-efektive vi eˆc ˆ
-
-gin ne beda˘
+efektive vi eĉ ĝin ne bedaŭ
 
 uris?”
 
@@ -3270,57 +2240,49 @@ uris?”
 Arturo
 
 
-“Anta˘
+“Antaŭ
 
-ue mi neniam pensis pri riˆceco, ˆcar ˆ
-
-gi ne estis al mi necesa. Sed nun... nun estas alia
+ue mi neniam pensis pri riĉeco, ĉar ĝi ne estis al mi necesa. Sed nun... nun estas alia
 
 afero...”
 
 “Kial do nun estas alia afero?”
 
-Arturo pasie ˆcirka˘
+Arturo pasie ĉirkaŭ
 
-uprenis sinjorinon Anneton kaj komencis senfine ˆsin kisi.
+uprenis sinjorinon Anneton kaj komencis senfine ŝin kisi.
 
 “Nun,” ekkriis li kun fajro, “nun mi havas celon en la vivo, celon, kiun mi povas atingi, nur
 
-ekriˆciˆ
+ekriĉiĝinte, — tial mi nepre devas riĉiĝi, nepre, nepre!...”
 
-ginte, — tial mi nepre devas riˆciˆ
+“Ho, mia kara,” rediris sinjorino Anneto, karesante lin: “per honesta vivo estas tre malfacile riĉiĝi.”
 
-gi, nepre, nepre!...”
+“Sed mi volas kaj esperas per honesta vivo tion ĉi atingi.”
 
-“Ho, mia kara,” rediris sinjorino Anneto, karesante lin: “per honesta vivo estas tre malfacile riˆciˆ
+“Ne, mia amiko, tion ĉi vi ne povos fari.”
 
-gi.”
-
-“Sed mi volas kaj esperas per honesta vivo tion ˆci atingi.”
-
-“Ne, mia amiko, tion ˆci vi ne povos fari.”
-
-“Kaj mi pensas, ke mi povos, almena˘
+“Kaj mi pensas, ke mi povos, almenaŭ
 
 u la espero min ne forlasas.”
 
 “Kion do vi volas entrepreni?” demandis sinjorino Anneto, multe ekinteresite.
 
-“Mi eˆc jam entreprenis. Kaj se mi havus kvankam malmulte pli bonajn monajn rimedojn, mia
+“Mi eĉ jam entreprenis. Kaj se mi havus kvankam malmulte pli bonajn monajn rimedojn, mia
 
 entrepreno sendube havus plenan sukceson.”
 
-“Sed kia do estas tiu ˆci entrepreno?”
+“Sed kia do estas tiu ĉi entrepreno?”
 
 “Vidu, mia kara,” komencis Arturo: “kiel vi jam scias, mi havis tre bonan bienon, kiu estis
 
-vendita pro ˆsuldoj. Tiun ˆci bienon aˆcetis unu mia malproksima parenco, kiu, kiel mi anta˘
+vendita pro ŝuldoj. Tiun ĉi bienon aĉetis unu mia malproksima parenco, kiu, kiel mi antaŭ
 
 u nelonge
 
-eksciis, pruntis de mia patro kvindek mil rublojn la˘
+eksciis, pruntis de mia patro kvindek mil rublojn laŭ
 
-u kambioj. Tiujn ˆci kambiojn mia patro, ankora˘
+u kambioj. Tiujn ĉi kambiojn mia patro, ankoraŭ
 
 u
 
@@ -3329,59 +2291,47 @@ u
 Arturo
 
 
-anta˘
+antaŭ
 
-u sia forveturo Parizon, sendis por enkasigo al la Moskva Granda Juˆ
+u sia forveturo Parizon, sendis por enkasigo al la Moskva Granda Juĝejo, kiu decidis, ke tiu ĉi
 
-gejo, kiu decidis, ke tiu ˆci
-
-enkasigo estis komencita tute regule. Sed mia parenco petis mian patron, ke li permesu al li pagi tiun ˆci ˆsuldon post tri jaroj. La patro plenumis lian peton; poste li balda˘
+enkasigo estis komencita tute regule. Sed mia parenco petis mian patron, ke li permesu al li pagi tiun ĉi ŝuldon post tri jaroj. La patro plenumis lian peton; poste li baldaŭ
 
 u forveturis el Rusujo kaj
 
-kredeble forgesis tiun ˆci ˆsuldon: almena˘
+kredeble forgesis tiun ĉi ŝuldon: almenaŭ
 
-u al mi li nenion parolis pri ˆ
+u al mi li nenion parolis pri ĝi. Mi eksciis pri tio ĉi tute
 
-gi. Mi eksciis pri tio ˆci tute
+okaze: iu mia bondeziranto sciigis min per anonima letero, ke tiu ĉi afero ĝis nun ankoraŭ
 
-okaze: iu mia bondeziranto sciigis min per anonima letero, ke tiu ˆci afero ˆ
+u troviĝas
 
-gis nun ankora˘
+en la Moskva Juĝejo. Kaj jen mi decidis relevi tiun ĉi aferon. Sed jam ĉe la unuaj paŝoj mi renkontis
 
-u troviˆ
-
-gas
-
-en la Moskva Juˆ
-
-gejo. Kaj jen mi decidis relevi tiun ˆci aferon. Sed jam ˆce la unuaj paˆsoj mi renkontis
-
-preska˘
+preskaŭ
 
 u nevenkeblan baron: mi devas dungi bonan advokaton, kaj mi tute ne havas monon... Mi
 
 volis prunti la necesan sumon, sed al mi oni rifuzis, kaj nun mi estas en tia situacio...”
 
-Arturo ne finis sian penson, ˆcar lin interrompis sinjorino Anneto, fajre lin ekkisinte.
+Arturo ne finis sian penson, ĉar lin interrompis sinjorino Anneto, fajre lin ekkisinte.
 
-“Karulo mia,” ˆsi diris: “plenumu mian unuan peton!”
+“Karulo mia,” ŝi diris: “plenumu mian unuan peton!”
 
-“Ho, jam anta˘
+“Ho, jam antaŭ
 
 ue mi donas mian vorton de honoro!” rapide respondis Arturo: “por vi mi estas
 
-preta ˆcion fari, — nur ordonu!...”
+preta ĉion fari, — nur ordonu!...”
 
-“Prenu de mi la necesan sumon da mono!... Mi ne estas riˆca, sed mi ˆ
-
-goje, kun plezurego helpos
+“Prenu de mi la necesan sumon da mono!... Mi ne estas riĉa, sed mi ĝoje, kun plezurego helpos
 
 al vi kvankam malmulte... kiom vi bezonas?”
 
-Arturo ne respondis. Li videble ne atendis tian peton; sed, anta˘
+Arturo ne respondis. Li videble ne atendis tian peton; sed, antaŭ
 
-ue doninte vorton, li ˆsajne ne
+ue doninte vorton, li ŝajne ne
 
 sciis, kion li devas respondi.
 
@@ -3396,53 +2346,39 @@ Arturo
 
 “Sed via vorto?”
 
-“Pardonu, mia amikino, mi donis ˆ
+“Pardonu, mia amikino, mi donis ĝin en rapideco, mi eĉ ne povis pensi, ke vi min petos pri tio
 
-gin en rapideco, mi eˆc ne povis pensi, ke vi min petos pri tio
+ĉi... Ne, ne, mi ne povas, tute ne povas!...”
 
-ˆci... Ne, ne, mi ne povas, tute ne povas!...”
+“Arturo, amata mia, mia karulo,” petegis sinjorino Anneto: “se vi min efektive amas, vi ne rifuzos al mi en tiaj bagateloj. Mi ja ne donacas al vi tiun ĉi monon, mi ĝin pruntas. Ĉu estas al vi pli
 
-“Arturo, amata mia, mia karulo,” petegis sinjorino Anneto: “se vi min efektive amas, vi ne rifuzos al mi en tiaj bagateloj. Mi ja ne donacas al vi tiun ˆci monon, mi ˆ
+agrable kuradi al fremdaj homoj, de kiuj vi facile povas ricevi rifuzon? Kaj fine — ĉu povas esti inter ni iaj kalkuloj? La afero, kiun vi entreprenas, estas ja por mi tiel same interesa kaj grava, kiel ankaŭ
 
-gin pruntas. ˆ
+u por vi mem, — tiu ĉi afero estas ja nia komuna... Karulo mia, diru, kiom vi bezonas?”
 
-Cu estas al vi pli
+Arturo ankoraŭ
 
-agrable kuradi al fremdaj homoj, de kiuj vi facile povas ricevi rifuzon? Kaj fine — ˆcu povas esti inter ni iaj kalkuloj? La afero, kiun vi entreprenas, estas ja por mi tiel same interesa kaj grava, kiel anka˘
+u ŝanceliĝis, sed post kelka tempo, cedante al ŝiaj admonoj kaj petegoj, li diris, ke
 
-u por vi mem, — tiu ˆci afero estas ja nia komuna... Karulo mia, diru, kiom vi bezonas?”
+li bezonas mil rublojn. Sinjorino Anneto kvankam ne atendis aŭ
 
-Arturo ankora˘
+udi pri tia tre granda por ŝi sumo,
 
-u ˆsanceliˆ
-
-gis, sed post kelka tempo, cedante al ˆsiaj admonoj kaj petegoj, li diris, ke
-
-li bezonas mil rublojn. Sinjorino Anneto kvankam ne atendis a˘
-
-udi pri tia tre granda por ˆsi sumo,
-
-tamen, vidante, ke ˆsia Arturo sendube gajnos la aferon, ˆsi tute ne domaˆ
-
-gis la monon, — kontra˘
+tamen, vidante, ke ŝia Arturo sendube gajnos la aferon, ŝi tute ne domaĝis la monon, — kontraŭ
 
 ue,
 
-ˆsi estis eˆc ˆ
-
-goja, ke ˆsi povas helpi al Arturo, kiun ˆsi havis jam tempon senfine ekami. La tuta tago
+ŝi estis eĉ ĝoja, ke ŝi povas helpi al Arturo, kiun ŝi havis jam tempon senfine ekami. La tuta tago
 
 pasis en viva gaja parolado pri la estonteco, — sed venis la vespero, kaj sinjorino Anneto forveturis en K-n.
 
-En tiu sama semajno Arturo ricevis per la poˆsto mil rublojn, kaj de ˆ
+En tiu sama semajno Arturo ricevis per la poŝto mil rublojn, kaj de ĝojo li eĉ iom pli, ol ordinare,
 
-gojo li eˆc iom pli, ol ordinare,
-
-diboˆcis en unu el la B-aj restoracioj kun siaj bonaj kolegoj.
+diboĉis en unu el la B-aj restoracioj kun siaj bonaj kolegoj.
 
 V
 
-Pasis monato. Arturo nenion skribis. Sinjorino Anneto tute ne povis kompreni la ka˘
+Pasis monato. Arturo nenion skribis. Sinjorino Anneto tute ne povis kompreni la kaŭ
 
 uzon de tiel
 
@@ -3451,226 +2387,146 @@ uzon de tiel
 Arturo
 
 
-longeda˘
+longedaŭ
 
-ura silento kaj forte maltrankviliˆ
+ura silento kaj forte maltrankviliĝis. Fine Arturo skribis al ŝi longegan leteron, en kiu li
 
-gis. Fine Arturo skribis al ˆsi longegan leteron, en kiu li
-
-dankis por la sendita mono, kun kies helpo lia afero rapide ekiris anta˘
+dankis por la sendita mono, kun kies helpo lia afero rapide ekiris antaŭ
 
 uen, kaj diris, ke nun li jam
 
-estas tute konvinkita pri plena sukceso; poste li petis pardoni lian longan silenton, kiu okazis pro tiu ka˘
+estas tute konvinkita pri plena sukceso; poste li petis pardoni lian longan silenton, kiu okazis pro tiu kaŭ
 
-uzo, ke li devis persone veturi Moskvon kaj ne havis eˆc unu minuton liberan; poste li promesis post unu monato alveturi en K-n, por kunigi eterne sian sorton kun la sorto de la amata virino. En la fino de la letero li skribis, ke li jam elspezis la tutan monon, kiun li havis, kaj petis sian “belan anˆ
+uzo, ke li devis persone veturi Moskvon kaj ne havis eĉ unu minuton liberan; poste li promesis post unu monato alveturi en K-n, por kunigi eterne sian sorton kun la sorto de la amata virino. En la fino de la letero li skribis, ke li jam elspezis la tutan monon, kiun li havis, kaj petis sian “belan anĝelon” alsendi al li ankoraŭ
 
-gelon” alsendi al li ankora˘
+u mil rublojn, por ke li povu prepari diversan necesaĵon por la edziĝo.
 
-u mil rublojn, por ke li povu prepari diversan necesaˆon por la edziˆ
+— Sinjorino Anneto estis tre kontenta, ke ŝia honesta amiko estas tiel senceremonia rilate ŝin, kaj tuj sendis al li la deziritan sumon da mono, skribinte kune kun tio ĉi plej aman, plej karesan leteron,
 
-go.
+— kaj ŝi mem solene anoncis al ĉiuj siaj parencoj kaj konatoj, ke ŝi jam estas fianĉino. Ĉiuj ŝin
 
-— Sinjorino Anneto estis tre kontenta, ke ˆsia honesta amiko estas tiel senceremonia rilate ˆsin, kaj tuj sendis al li la deziritan sumon da mono, skribinte kune kun tio ˆci plej aman, plej karesan leteron,
+gratulis, ĉiuj tre ekinteresiĝis kaj demandis ŝin, kiu estas ŝia fianĉo, kie ŝi konatiĝis kun li, kie li loĝas
 
-— kaj ˆsi mem solene anoncis al ˆciuj siaj parencoj kaj konatoj, ke ˆsi jam estas fianˆcino. ˆ
+k. t. p. Ĉiujn tiujn ĉi demandojn sinjorino Anneto respondis ke tio ĉi estas ŝia sekreto, kaj nur
 
-Ciuj ˆsin
-
-gratulis, ˆciuj tre ekinteresiˆ
-
-gis kaj demandis ˆsin, kiu estas ˆsia fianˆco, kie ˆsi konatiˆ
-
-gis kun li, kie li loˆ
-
-gas
-
-k. t. p. ˆ
-
-Ciujn tiujn ˆci demandojn sinjorino Anneto respondis ke tio ˆci estas ˆsia sekreto, kaj nur
-
-kontente ridetis. Post kelkaj tagoj la feliˆca, gaja sinjorino Anneto komencis pretiˆ
-
-gadi al la edziniˆ
-
-go.
+kontente ridetis. Post kelkaj tagoj la feliĉa, gaja sinjorino Anneto komencis pretiĝadi al la edziniĝo.
 
 
-Si kuradis de unu magazeno al alia, ˆsi aˆcetadis ˆstofon por vestoj, tolon; ˆsi mendis edziˆ
+Si kuradis de unu magazeno al alia, ŝi aĉetadis ŝtofon por vestoj, tolon; ŝi mendis edziĝofestan veston,
 
-gofestan veston,
+aĉetis edziĝofestajn kandelojn. Post du semajnoj ŝi jam ĉion pretigis, kaj kun senfina malpacienco
 
-aˆcetis edziˆ
-
-gofestajn kandelojn. Post du semajnoj ˆsi jam ˆcion pretigis, kaj kun senfina malpacienco
-
-komencis atendi sian fianˆcon. Sed la stranga fianˆco denove nenion skribis. Sinjorino Anneto en la komenco vidis en tio ˆci nenian signifon, pensante, ke li estas nun okupita. Sed pasis ankora˘
+komencis atendi sian fianĉon. Sed la stranga fianĉo denove nenion skribis. Sinjorino Anneto en la komenco vidis en tio ĉi nenian signifon, pensante, ke li estas nun okupita. Sed pasis ankoraŭ
 
 u unu
 
-monato, pasis dua, — sinjorino Anneto skribis al li leteron post letero, li nenion respondis. ˆ
-
-Si jam
+monato, pasis dua, — sinjorino Anneto skribis al li leteron post letero, li nenion respondis. Ŝi jam
 
 4.
 
 Arturo
 
 
-forte maltrankviliˆ
+forte maltrankviliĝis. En ŝia imago sin prezentis plej teruraj pentraĵoj: jen ŝi vidis, ke ŝia Arturo
 
-gis. En ˆsia imago sin prezentis plej teruraj pentraˆoj: jen ˆsi vidis, ke ˆsia Arturo
+estas malsana — eble eĉ mortas, kaj apud li neniu alestas; jen ŝi pensis, ke li perfidis al ŝi kaj ekamis alian virinon. Ŝi per ĉiuj fortoj penis forpeli de si tiujn ĉi mallumajn pensojn, kaj ĉiam konsolis
 
-estas malsana — eble eˆc mortas, kaj apud li neniu alestas; jen ˆsi pensis, ke li perfidis al ˆsi kaj ekamis alian virinon. ˆ
-
-Si per ˆciuj fortoj penis forpeli de si tiujn ˆci mallumajn pensojn, kaj ˆciam konsolis
-
-sin per tio, ke Arturo kredeble en la klopodoj ne havas tempon, por skribi al ˆsi, a˘
+sin per tio, ke Arturo kredeble en la klopodoj ne havas tempon, por skribi al ŝi, aŭ
 
 u eble li denove
 
-forveturis Moskvon. Tiel en senfrukta turmenta atendado pasis ankora˘
+forveturis Moskvon. Tiel en senfrukta turmenta atendado pasis ankoraŭ
 
-u du monatoj, en la da˘
+u du monatoj, en la daŭ
 
 uro
 
-de kiuj la malfeliˆca fianˆcino ne havis eˆc unu minuton trankvilan. Fine, tute perdinte la paciencon, ˆsi mem forveturis en B-n. — Alveturinte tien, ˆsi venis al la konata dometo. Kia do estis ˆsia mirego, kiam ˆsi ekvidis, ke la fenestroj en tiu ˆci dometo estis tute albatitaj per tabuloj kaj sur la pordo estis malgranda tabuleto, sur kiu per grandaj literoj estis skribita: “tiu ˆci domo estas vendata”. ˆ
+de kiuj la malfeliĉa fianĉino ne havis eĉ unu minuton trankvilan. Fine, tute perdinte la paciencon, ŝi mem forveturis en B-n. — Alveturinte tien, ŝi venis al la konata dometo. Kia do estis ŝia mirego, kiam ŝi ekvidis, ke la fenestroj en tiu ĉi dometo estis tute albatitaj per tabuloj kaj sur la pordo estis malgranda tabuleto, sur kiu per grandaj literoj estis skribita: “tiu ĉi domo estas vendata”. Ŝi staris
 
-Si staris
-
-senmove kaj eble jam centan fojon legis tiun ˆci mallongan anoncon. Subite ˆsi eka˘
+senmove kaj eble jam centan fojon legis tiun ĉi mallongan anoncon. Subite ŝi ekaŭ
 
 udis ies fortan
 
-malagrablan voˆcon kun hebrea akcento:
+malagrablan voĉon kun hebrea akcento:
 
-“Eble vi volas aˆceti tiun ˆci dometon? Bone, tre bone, la dometo estas inda, ke vi ˆ
+“Eble vi volas aĉeti tiun ĉi dometon? Bone, tre bone, la dometo estas inda, ke vi ĝin aĉetu.”
 
-gin aˆcetu.”
+Sinjorino Anneto ekrigardis returnen. Antaŭ
 
-Sinjorino Anneto ekrigardis returnen. Anta˘
+u ŝi staris ia hebreo, li ridetis kaj pinĉis sian akran
 
-u ˆsi staris ia hebreo, li ridetis kaj pinˆcis sian akran
+barbeton. “ Ĉu iu loĝas en la flankoparto?” ŝi demandis la hebreon.
 
-barbeton. “ ˆ
+“Ne, nun tie loĝas nur la gardisto, sed antaŭ
 
-Cu iu loˆ
+u du aŭ
 
-gas en la flankoparto?” ˆsi demandis la hebreon.
+u tri monatoj tie loĝis unu sinjoro...”
 
-“Ne, nun tie loˆ
+“Kie do estas nun tiu ĉi sinjoro?” kun viva malpacienco interrompis lin sinjorino Anneto: “kien li forveturis?...”
 
-gas nur la gardisto, sed anta˘
-
-u du a˘
-
-u tri monatoj tie loˆ
-
-gis unu sinjoro...”
-
-“Kie do estas nun tiu ˆci sinjoro?” kun viva malpacienco interrompis lin sinjorino Anneto: “kien li forveturis?...”
-
-“Fi!” malestime diris la hebreo: “Sinjoro!... Li eˆc ne estas sinjoro, sed fripono, ˆstelisto! Dio lin 4.
+“Fi!” malestime diris la hebreo: “Sinjoro!... Li eĉ ne estas sinjoro, sed fripono, ŝtelisto! Dio lin 4.
 
 Arturo
 
 
 malbenitan forbatu!...”
 
-Sinjorino Anneto ne kredis al siaj propraj oreloj. ˆ
-
-Si staris, kvaza˘
+Sinjorino Anneto ne kredis al siaj propraj oreloj. Ŝi staris, kvazaŭ
 
 u frapita de tondro. Ne! ne
 
-povas esti!... ˆ
-
-Sia Arturo... Dio, Dio!... ˆ
-
-Si volis kredi, ke la hebreo parolas pri iu alia.
+povas esti!... Ŝia Arturo... Dio, Dio!... Ŝi volis kredi, ke la hebreo parolas pri iu alia.
 
 
-Cu vi povas al mi priskribi lian eksteraˆon?”
+Cu vi povas al mi priskribi lian eksteraĵon?”
 
-“Eksteraˆon? Malbonan eksteraˆon li havas,” respondis la hebreo, kaj li komencis plej detale pentri la portreton de la fripono kaj ˆstelisto, en kiu sinjorino Anneto tuj ekkonis sian Arturon!...
+“Eksteraĵon? Malbonan eksteraĵon li havas,” respondis la hebreo, kaj li komencis plej detale pentri la portreton de la fripono kaj ŝtelisto, en kiu sinjorino Anneto tuj ekkonis sian Arturon!...
 
-La hebreo rakontis al ˆsi, ke Arturon arestis la polico, ke li estis du a˘
+La hebreo rakontis al ŝi, ke Arturon arestis la polico, ke li estis du aŭ
 
 u tri semajnojn en la
 
 malliberejo, el kiu li lerte forkuris kaj malaperis, oni ne scias kien.
 
-En tiu sama tago vespere sinjorino Anneto, malgaja, ofendita, kun dispremita koro, revenis en K-n. ˆ
+En tiu sama tago vespere sinjorino Anneto, malgaja, ofendita, kun dispremita koro, revenis en K-n. Ŝi multe kaj longe suferis: en la daŭ
 
-Si multe kaj longe suferis: en la da˘
+uro de kelkaj monatoj ŝi preskaŭ
 
-uro de kelkaj monatoj ˆsi preska˘
+u tute ne eliradis el sia ĉambro,
 
-u tute ne eliradis el sia ˆcambro,
-
-malbenante la sorton, kiu tiel kruele mokis ˆsian amon, kaj beda˘
+malbenante la sorton, kiu tiel kruele mokis ŝian amon, kaj bedaŭ
 
 urante sian senrevene perditan
 
 monon.
 
 
-Pasis du jaroj. Sinjorino Anneto tre ˆsanˆ
-
-giˆ
-
-gis: ˆsi fariˆ
-
-gis pli maljuna, ˆsia vizaˆ
-
-go flaviˆ
-
-gis, kaj sur
+Pasis du jaroj. Sinjorino Anneto tre ŝanĝiĝis: ŝi fariĝis pli maljuna, ŝia vizaĝo flaviĝis, kaj sur
 
 
-gi aperis multaj maljunulaj sulkoj; en la buˆso mankis multaj dentoj; ˆsi ˆ
+gi aperis multaj maljunulaj sulkoj; en la buŝo mankis multaj dentoj; ŝi ĝibiĝis; ŝia kapo kaj manoj
 
-gibiˆ
+ĉiam tremadis, la okuloj malfortiĝis. Du malgrandaj ĉambraj hundetoj fariĝis la escepta objekto de
 
-gis; ˆsia kapo kaj manoj
-
-ˆciam tremadis, la okuloj malfortiˆ
-
-gis. Du malgrandaj ˆcambraj hundetoj fariˆ
-
-gis la escepta objekto de
-
-ˆsia amo kaj aldoniteco. ˆ
-
-Ciutage post la tagmanˆ
-
-go ˆsi kondukadis siajn amatajn bestojn promenadi.
+ŝia amo kaj aldoniteco. Ĉiutage post la tagmanĝo ŝi kondukadis siajn amatajn bestojn promenadi.
 
 4.
 
 Arturo
 
 
-Unu fojon ˆsi, promenante, renkontis okaze amason da arestitoj, enforˆ
+Unu fojon ŝi, promenante, renkontis okaze amason da arestitoj, enforĝitaj per katenoj kaj ĉirkaŭ
 
-gitaj per katenoj kaj ˆcirka˘
+uitaj de forta grandanombra gardo. Vidante en tiu ĉi renkonto malbonan signon, sinjorino Anneto volis jam reiri, kaj subite el la amaso da arestitoj ŝi ekaŭ
 
-uitaj de forta grandanombra gardo. Vidante en tiu ˆci renkonto malbonan signon, sinjorino Anneto volis jam reiri, kaj subite el la amaso da arestitoj ˆsi eka˘
+udis konatan mokan voĉon: “Kiel vi fartas,
 
-udis konatan mokan voˆcon: “Kiel vi fartas,
-
-sinjorino Anneto? Jam longe mi vin ne vidis. Kiam do estos nia edziˆ
-
-go?” ˆ
-
-Si ekrigardis kaj kun plej
+sinjorino Anneto? Jam longe mi vin ne vidis. Kiam do estos nia edziĝo?” Ŝi ekrigardis kaj kun plej
 
 granda teruro ekvidis Arturon!...
 
-Sin mem ne komprenante de tumulto, ˆsi alkuris hejmen, kaj de tiu tempo ˆsi jam por ˆciam ˆcesis promenadi, plivolante restadi dome kaj amuziˆ
-
-gadi kun siaj kvarpiedaj amikoj.
+Sin mem ne komprenante de tumulto, ŝi alkuris hejmen, kaj de tiu tempo ŝi jam por ĉiam ĉesis promenadi, plivolante restadi dome kaj amuziĝadi kun siaj kvarpiedaj amikoj.
 
 5. La nigra virino
 
@@ -3678,100 +2534,68 @@ El la lingvo sveda tradukis B. G. Jonson el Östersund
 
 Tiu rakonto aperis en LE de .
 
-En la vojaˆ
+En la vojaĝo, kiun mi entreprenis antaŭ
 
-go, kiun mi entreprenis anta˘
+u nelonge de Ĉikago al Nov-Jorko, mi trovis, kiam mi
 
-u nelonge de ˆ
-
-Cikago al Nov-Jorko, mi trovis, kiam mi
-
-maldormiˆ
-
-gis en la mateno, ke la vagonaro haltis. La kelnero rakontis, ke ˆ
-
-gi staras jam l1 horojn. Mi
+maldormiĝis en la mateno, ke la vagonaro haltis. La kelnero rakontis, ke ĝi staras jam l1 horojn. Mi
 
 
-vestis min, kaj, elirinte eksteren, mi trovis, ke ni estas ˆce malgranda stacio sur la kampo. Mi eniris en la manˆ
+vestis min, kaj, elirinte eksteren, mi trovis, ke ni estas ĉe malgranda stacio sur la kampo. Mi eniris en la manĝosalonon kaj matenmanĝis kaj poste promenadis sur la perono.
 
-gosalonon kaj matenmanˆ
+Sur la lokomotivo la lokomotivestro sidis sola kaj atendis. Mi haltis kaj babilis kun li kelkan tempon pri la maŝino. Kiam mi proponis al li cigaron, kiun li kun danko akceptis, li min petis eniri en la malgrandan kaverneton de lia lokomotivo.
 
-gis kaj poste promenadis sur la perono.
+La estro, bela, granda viro en la aĝo de 40 jaroj, klarigis al mi, kiel oni uzas la apartajn partojn
 
-Sur la lokomotivo la lokomotivestro sidis sola kaj atendis. Mi haltis kaj babilis kun li kelkan tempon pri la maˆsino. Kiam mi proponis al li cigaron, kiun li kun danko akceptis, li min petis eniri en la malgrandan kaverneton de lia lokomotivo.
+de la maŝino. Ĉio, kio nur povis esti briligita, radiis kiel la suno; ĉar la lokomotivestroj estas egale
 
-La estro, bela, granda viro en la aˆ
-
-go de 40 jaroj, klarigis al mi, kiel oni uzas la apartajn partojn
-
-de la maˆsino. ˆ
-
-Cio, kio nur povis esti briligita, radiis kiel la suno; ˆcar la lokomotivestroj estas egale
-
-fieraj, kiam iliaj maˆsinoj estas ornamitaj, kiel domestrino, kiam ˆsiaj ˆcambroj estas ordigitaj.
+fieraj, kiam iliaj maŝinoj estas ornamitaj, kiel domestrino, kiam ŝiaj ĉambroj estas ordigitaj.
 
 5.
 
 La nigra virino
 
 
-“Kia ornamo tio ˆci estas?” mi demandis, montrante sur ion, kiu estis simila je insekto kaj,
+“Kia ornamo tio ĉi estas?” mi demandis, montrante sur ion, kiu estis simila je insekto kaj,
 
-enkadrigita en oran kadron, pendis sur la mureto. La estro ridis. “ ˆ
+enkadrigita en oran kadron, pendis sur la mureto. La estro ridis. “ Ĝi estas malpli ornamo ol
 
-Gi estas malpli ornamo ol
-
-memoraˆo,” li diris; “mi ˆ
-
-gin pendigis tien ˆci, ˆcar ˆ
-
-gi savis mian vivon kaj la vivon de 250 aliaj
+memoraĵo,” li diris; “mi ĝin pendigis tien ĉi, ĉar ĝi savis mian vivon kaj la vivon de 250 aliaj
 
 homoj.”
 
 “Kiel do insekto povas savi la vivon de homoj?” mi demandis.
 
-“Mi ˆ
+“Mi ĝin rakontos al vi. Ni havas multon da tempo antaŭ
 
-gin rakontos al vi. Ni havas multon da tempo anta˘
+u la forvojaĝo.”
 
-u la forvojaˆ
-
-go.”
-
-Mi sidigis min sur la lokon de la forestanta hejtisto kaj preparis min al la a˘
+Mi sidigis min sur la lokon de la forestanta hejtisto kaj preparis min al la aŭ
 
 uskultado.
 
 
-Gi okazis anta˘
+Gi okazis antaŭ
 
-u nelonge,” komencis1 la estro, “anta˘
+u nelonge,” komencis1 la estro, “antaŭ
 
-u nur unu jaro, en printempo. Mi vojaˆ
+u nur unu jaro, en printempo. Mi vojaĝis sur
 
-gis sur
+tiu sama vojo, kiel nun, kaj havis tiun saman maŝinon, kiel nun, — la karan 499. Mia hejtisto estis tiu sama, kiun mi havas nun, — Jim Moode. Jim estas bonega knabo, sed tre ema kredi spiritojn, sonĝojn kaj antaŭ
 
-tiu sama vojo, kiel nun, kaj havis tiun saman maˆsinon, kiel nun, — la karan 499. Mia hejtisto estis tiu sama, kiun mi havas nun, — Jim Moode. Jim estas bonega knabo, sed tre ema kredi spiritojn, sonˆ
-
-gojn kaj anta˘
-
-usignojn. Komence mi ridadis je lia malprudenteco, sed nun mi jam ne ˆsercas tiel
+usignojn. Komence mi ridadis je lia malprudenteco, sed nun mi jam ne ŝercas tiel
 
 multe pri li, — de tiu tempo, kiam ni vidis la nigran virinon.”
 
-“Mi devis forlasi M. ˆcirka˘
+“Mi devis forlasi M. ĉirkaŭ
 
 u la unua horo matene kaj esti en S. je la sesa horo. En tiu nokto blovis
 
 terura ventego, kaj la pluvo faladis per riveroj jam de la komenco de la vespero. Kiam mi venis al la lokomotivejo, la ventego blovis plej terure.”
 
-“Kiam Jim kaj mi estis en la vojo al la stacio kun la lokomotivo, li diris: ,,Ni havos malgajan veturon, Frank; mi dezirus, ke ni estu jam feliˆce en S.”
+“Kiam Jim kaj mi estis en la vojo al la stacio kun la lokomotivo, li diris: ,,Ni havos malgajan veturon, Frank; mi dezirus, ke ni estu jam feliĉe en S.”
 
-“Mi ridis kaj demandis: ,,kio tiel malkuraˆ
-
-gigas vin en tiu ˆci nokto?”
+“Mi ridis kaj demandis: ,,kio tiel malkuraĝigas vin en tiu ĉi nokto?”
 
 5.
 
@@ -3780,65 +2604,47 @@ La nigra virino
 
 ,,Mi sentas, ke io okazos,” li diris.
 
-“Por diri la veron, mi anka˘
+“Por diri la veron, mi ankaŭ
 
-u sentis min iom malkuraˆ
+u sentis min iom malkuraĝa mem.”
 
-ga mem.”
+“La vagonaro, kiun mi devis konduki, estis longa, multepeza kaj konsistis preskaŭ
 
-“La vagonaro, kiun mi devis konduki, estis longa, multepeza kaj konsistis preska˘
-
-u nur el personvagonoj. Mi fariˆ
-
-gis nerva ˆce la penso havi sub mia flego kaj respondeco tiel multajn centojn da
+u nur el personvagonoj. Mi fariĝis nerva ĉe la penso havi sub mia flego kaj respondeco tiel multajn centojn da
 
 personoj.”
 
-“Mi ridis je mi mem pro mia malkuraˆ
+“Mi ridis je mi mem pro mia malkuraĝo, kiam mi unuigis la lokomotivon kun la vagonaro kaj
 
-go, kiam mi unuigis la lokomotivon kun la vagonaro kaj
+poste esploris kaj trovis, ke ĉio estas preta. La signo eksonis, kaj ni ekvojaĝis en la blovegadon. La
 
-poste esploris kaj trovis, ke ˆcio estas preta. La signo eksonis, kaj ni ekvojaˆ
+mallumo estis netrapenetrebla, nur de la lanterno sur la antaŭ
 
-gis en la blovegadon. La
+uaĵo de la lokomotivo estis distrata
 
-mallumo estis netrapenetrebla, nur de la lanterno sur la anta˘
-
-uaˆo de la lokomotivo estis distrata
-
-anta˘
+antaŭ
 
 uen elektra lumo. Jim metadis diligente en la fajron kaj subtenadis la plej altan premon de
 
-aero tiel, ke ni iris anta˘
+aero tiel, ke ni iris antaŭ
 
 uen, kiel furioj.”
 
-“Apud la unua stacio, kie ni haltis, por preni akvon, mi ekzamenis precize, ˆcu ˆcio estas en ordo, kaj Jim esploris la lanternon. ˆ
+“Apud la unua stacio, kie ni haltis, por preni akvon, mi ekzamenis precize, ĉu ĉio estas en ordo, kaj Jim esploris la lanternon. Ĉio estis bona, kaj ni veturis pluen.”
 
-Cio estis bona, kaj ni veturis pluen.”
-
-“La mallumo fariˆ
-
-gis, se estas eble, pli firma. La pluvo falis ankora˘
+“La mallumo fariĝis, se estas eble, pli firma. La pluvo falis ankoraŭ
 
 u per riveroj. Subite mi vidis
 
-tra la pluvo kaj nebulo glitantan anta˘
+tra la pluvo kaj nebulo glitantan antaŭ
 
 u ni gigantan virinan figuron, envolvitan en longan nigran
 
-mantelon, kiu flugis en la blovado. ˆ
+mantelon, kiu flugis en la blovado. Ŝi ĵetis siajn brakojn posten kaj antaŭ
 
-Si ˆetis siajn brakojn posten kaj anta˘
+uen, ĝis ŝi nevidebliĝis.”
 
-uen, ˆ
-
-gis ˆsi nevidebliˆ
-
-gis.”
-
-“Mi estis tute muta de miro kaj forgesis fari ian signon al Jim, kiu staris anta˘
+“Mi estis tute muta de miro kaj forgesis fari ian signon al Jim, kiu staris antaŭ
 
 u la forno. Kiam li
 
@@ -3853,67 +2659,55 @@ La nigra virino
 
 “Nun ni estis proksime de Rock Creek, kie ponto kondukas super profunda rivero.”
 
-“Mi fariˆ
-
-gis pli nerva ol anta˘
+“Mi fariĝis pli nerva ol antaŭ
 
 ue. Ni veturis rapide, kaj signo estis donita de la stacio de Rock
 
-Creek, kiu estas nur unu mejlon malproksima de la ponto. Kiam ni pasis preter la stacio, mi a˘
+Creek, kiu estas nur unu mejlon malproksima de la ponto. Kiam ni pasis preter la stacio, mi aŭ
 
 udis,
 
 ke Jim ekkriis. Mi kuris al li kaj vidis lin tremantan de teruro. Li montris eksteren en la mallumon, kaj kiam mi ekrigardis, teruro atakis min mem.”
 
-“Tie sur la reloj montriˆ
+“Tie sur la reloj montriĝis tiu sama giganta virino, kiel antaŭ
 
-gis tiu sama giganta virino, kiel anta˘
+ue, jen trankvila, jen en la plej sovaĝa
 
-ue, jen trankvila, jen en la plej sovaˆ
+danco. ,,Frank,” murmuretis Jim kun malfacileco, ,,ne iru sur la ponton! Pro la ĉielo, ne faru tion ĉi! Ne iru, antaŭ
 
-ga
+u ol vi scias, ke ĉio estas en ordo!”
 
-danco. ,,Frank,” murmuretis Jim kun malfacileco, ,,ne iru sur la ponton! Pro la ˆcielo, ne faru tion ˆci! Ne iru, anta˘
-
-u ol vi scias, ke ˆcio estas en ordo!”
-
-“Mi ne povis kontra˘
+“Mi ne povis kontraŭ
 
 ustari al la penso haltigi la vagonaron kaj malfermis la ventolilon kiel eble
 
-plej forte. Apena˘
+plej forte. Apenaŭ
 
-u ni haltis, mi povis a˘
+u ni haltis, mi povis aŭ
 
-udi la akvon, kiu muˆ
-
-gis en Rock Creek rekte anta˘
+udi la akvon, kiu muĝis en Rock Creek rekte antaŭ
 
 u ni. Kiam
 
-mi eliris el la maˆsino, la konduktoro venis al mi renkonte.”
+mi eliris el la maŝino, la konduktoro venis al mi renkonte.”
 
-“,,Kio estas? Kio estas?” li demandis. Mi sentis min tre konfuzita. Nun estis videbla jam nenia giganta virino. Ni ne povis vidi pli malproksime ol unu metron a˘
+“,,Kio estas? Kio estas?” li demandis. Mi sentis min tre konfuzita. Nun estis videbla jam nenia giganta virino. Ni ne povis vidi pli malproksime ol unu metron aŭ
 
-u du anta˘
+u du antaŭ
 
 uen super la reloj. Mi
 
-nenion vidis, sed diris: ,,Mi ne scias, kio estas, sed ˆsajnis al mi, ke mi vidis grandan nigran spiriton, kiu etendis la brakojn kaj faris al mi signon ne iri plu.” La konduktoro rigardis min tute mirigita.
+nenion vidis, sed diris: ,,Mi ne scias, kio estas, sed ŝajnis al mi, ke mi vidis grandan nigran spiriton, kiu etendis la brakojn kaj faris al mi signon ne iri plu.” La konduktoro rigardis min tute mirigita.
 
-,, ˆ
-
-Cu vi estas freneza, Frank?” li diris. — ,,Oni ˆ
-
-gin preska˘
+,, Ĉu vi estas freneza, Frank?” li diris. — ,,Oni ĝin preskaŭ
 
 u povus kredi. Sed ni estas ja en la
 
 proksimeco de la rivero, kaj ni povas esplori.”
 
-“Ni prenis niajn lanternojn kaj iris anta˘
+“Ni prenis niajn lanternojn kaj iris antaŭ
 
-uen. Jim ricevis la ordonon gardi la maˆsinon. Sed apena˘
+uen. Jim ricevis la ordonon gardi la maŝinon. Sed apenaŭ
 
 u
 
@@ -3922,208 +2716,136 @@ u
 La nigra virino
 
 
-ni faris kelkajn dekojn da paˆsoj, ni haltis, rigidigitaj de teruro. Anta˘
+ni faris kelkajn dekojn da paŝoj, ni haltis, rigidigitaj de teruro. Antaŭ
 
 u niaj piedoj estis profunda
 
-fa˘
+faŭ
 
-uko, kie la rivero muˆ
+uko, kie la rivero muĝis, ŝveligita de la printempaj pluvoj. Kiam ni nin returnis, ni vidis la nigran
 
-gis, ˆsveligita de la printempaj pluvoj. Kiam ni nin returnis, ni vidis la nigran
+virinan figuron, kiu dancadis en sovaĝaj turnoj. La konduktoro rigardis antaŭ
 
-virinan figuron, kiu dancadis en sovaˆ
-
-gaj turnoj. La konduktoro rigardis anta˘
-
-ue la fa˘
+ue la faŭ
 
 ukon, poste
 
 min.”
 
-,, ˆ
+,, Ĉu tion ĉi vi vidis, kiam vi haltigis la vagonaron?” ,,Jes.” ,,Io alia, ol feliĉo, nin savis tiun ĉi nokton.”
 
-Cu tion ˆci vi vidis, kiam vi haltigis la vagonaron?” ,,Jes.” ,,Io alia, ol feliˆco, nin savis tiun ˆci nokton.”
+“Ni reiris malrapide al la vagonaro, plenaj de pensoj kaj kun malgaja animo. Diversaj veturantoj venis renkonte al ni. Inter ili sin trovis dekokjara junulo el Ĉikago, kiu estis pli rapidepensanta, ol
 
-“Ni reiris malrapide al la vagonaro, plenaj de pensoj kaj kun malgaja animo. Diversaj veturantoj venis renkonte al ni. Inter ili sin trovis dekokjara junulo el ˆ
+iu el ni. Kiam li ekvidis la nigran virinon, li iris al la lokomotivo kaj enrigardis en la lanternojn, kiuj staris tie. ,,Tie ĉi estas nia nigra virino!” diris la Ĉikaga junulo. Kaj tie estis efektive tiu
 
-Cikago, kiu estis pli rapidepensanta, ol
-
-iu el ni. Kiam li ekvidis la nigran virinon, li iris al la lokomotivo kaj enrigardis en la lanternojn, kiuj staris tie. ,,Tie ˆci estas nia nigra virino!” diris la ˆ
-
-Cikaga junulo. Kaj tie estis efektive tiu
-
-sama insekto, kiun vi vidas sub tiu ˆci vitro. Kiam mi malfermis la lanternon, ˆ
-
-gi flugis kontra˘
+sama insekto, kiun vi vidas sub tiu ĉi vitro. Kiam mi malfermis la lanternon, ĝi flugis kontraŭ
 
 u la
 
 reflektoron.”
 
-“Jen estas la tuta historio, mia sinjoro. Kiam la insekto flugis anta˘
+“Jen estas la tuta historio, mia sinjoro. Kiam la insekto flugis antaŭ
 
-u la elektra lumo, ˆ
+u la elektra lumo, ĝi ĵetis
 
-gi ˆetis
+ombron, kiu similis virinon, svingantan la brakojn. Ni ne scias, kiel ĝi eniris, sed kredeble ĝi eniris
 
-ombron, kiu similis virinon, svingantan la brakojn. Ni ne scias, kiel ˆ
+tiam, kiam Jim esploris la lanternon apud la akvostacio. Kiel ajn ĝi estis, ĝi savis nian vivon per
 
-gi eniris, sed kredeble ˆ
+tio, ke ĝi min timigis per tiu nigra virino.”
 
-gi eniris
+“Jen estas la kaŭ
 
-tiam, kiam Jim esploris la lanternon apud la akvostacio. Kiel ajn ˆ
+uzo, ke tiu ĉi malgranda insekto estas sub vitro kaj en kadro. Tio ĉi estas, por
 
-gi estis, ˆ
-
-gi savis nian vivon per
-
-tio, ke ˆ
-
-gi min timigis per tiu nigra virino.”
-
-“Jen estas la ka˘
-
-uzo, ke tiu ˆci malgranda insekto estas sub vitro kaj en kadro. Tio ˆci estas, por
-
-min memorigi, kiel ni estis savitaj per tiu ˆci insekto. Jes, vi nomas ˆ
-
-gin okazo, — mi kredas, ke ˆ
-
-gi
+min memorigi, kiel ni estis savitaj per tiu ĉi insekto. Jes, vi nomas ĝin okazo, — mi kredas, ke ĝi
 
 5.
 
 La nigra virino
 
 
-estis sendaˆo de Dio.”
+estis sendaĵo de Dio.”
 
 
 Cio en ordo!” ekkriis la konduktoro, elirante el la telegrafa stacio, portante paperon en la mano.
 
-Jim, la hejtisto, venis en la maˆsinon, kaj mi en mian vagonon.
+Jim, la hejtisto, venis en la maŝinon, kaj mi en mian vagonon.
 
 6. La karaj braceletoj
 
 Tiu rakonto aperis en LE de .
 
-Estis en la plej gloraj tagoj de la unua franca imperio. Parizo estis tre gaja. Festoj kaj baloj sekvis unu post la alia, kaj ˆsajnis, ke la stelo de la imperiestro brilas la plej hele, anta˘
+Estis en la plej gloraj tagoj de la unua franca imperio. Parizo estis tre gaja. Festoj kaj baloj sekvis unu post la alia, kaj ŝajnis, ke la stelo de la imperiestro brilas la plej hele, antaŭ
 
-u ol ˆ
+u ol ĝi por
 
-gi por
-
-ˆciam estingiˆ
-
-gos. ˆ
-
-Cio, kion Parizo havis en si da brilo kaj beleco, devis hodia˘
+ĉiam estingiĝos. Ĉio, kion Parizo havis en si da brilo kaj beleco, devis hodiaŭ
 
 u slekti en la opero,
 
-ˆcar oni sciis, ke la imperiestro intencas honori ˆ
-
-gin hodia˘
+ĉar oni sciis, ke la imperiestro intencas honori ĝin hodiaŭ
 
 u per sia alesto, kaj pro tio la opera teatro
 
 estis plenigita de la plej brilanta Pariza societo.
 
-La uverturo pasis; la imperiestro, akompanata de la imperiestrino, brilanta de beleco kaj diamantoj, ˆus eniris en sian loˆ
+La uverturo pasis; la imperiestro, akompanata de la imperiestrino, brilanta de beleco kaj diamantoj, ĵus eniris en sian loĝion; lia sekvantaro en uniformoj de ĉiuj koloroj de ĉielarko staris en la
 
-gion; lia sekvantaro en uniformoj de ˆciuj koloroj de ˆcielarko staris en la
+posto de la loĝio. Post minuto la kurteno devis esti levita kaj la opero komenciĝi. Sed en tiu sama
 
-posto de la loˆ
+momento, kiam ĉiu retenis la spiron en atendado, oni ekaŭ
 
-gio. Post minuto la kurteno devis esti levita kaj la opero komenciˆ
+udis la bruon de vesto; la dua loĝio, dekstre
 
-gi. Sed en tiu sama
+de la loĝio imperiestra, malfermiĝis, kaj eniris la belega edzino de la ambasadoro N. Ne miro, ke
 
-momento, kiam ˆciu retenis la spiron en atendado, oni eka˘
-
-udis la bruon de vesto; la dua loˆ
-
-gio, dekstre
-
-de la loˆ
-
-gio imperiestra, malfermiˆ
-
-gis, kaj eniris la belega edzino de la ambasadoro N. Ne miro, ke
-
-neniu plu observadis la levadon de la kurteno; ne miro, ke ˆciu okulo kiel ensorˆcita direktiˆ
-
-gis sur la
+neniu plu observadis la levadon de la kurteno; ne miro, ke ĉiu okulo kiel ensorĉita direktiĝis sur la
 
 6.
 
 La karaj braceletoj
 
 
-virinon, kiu ˆus okupis sian seˆ
+virinon, kiu ĵus okupis sian seĝon kaj trankvile, kun aristokrata malŝateco, rigardis ĉirkaŭ
 
-gon kaj trankvile, kun aristokrata malˆsateco, rigardis ˆcirka˘
+uen, ĉar sur
 
-uen, ˆcar sur
-
-ˆsiaj brakoj, radiante kiel fulmo, brilis braceletoj, pri kiuj Parizo jam tiom multe a˘
+ŝiaj brakoj, radiante kiel fulmo, brilis braceletoj, pri kiuj Parizo jam tiom multe aŭ
 
 udis kaj kiujn la
 
-imperiestro vane provis aˆceti. Murmuro de admiro kuris tra la teatro, kaj nur poste oni sin turnis al la agado sur la scenejo. Kiam la kurteno post la unua akto falis, unu servanto en imperiestra livreo eniris en la loˆ
+imperiestro vane provis aĉeti. Murmuro de admiro kuris tra la teatro, kaj nur poste oni sin turnis al la agado sur la scenejo. Kiam la kurteno post la unua akto falis, unu servanto en imperiestra livreo eniris en la loĝion de la ambasadoro N.
 
-gion de la ambasadoro N.
-
-“ˆ
-
-Sia Imperiestra Moˆsto rimarkis la braceletojn kaj estis frapita de admiro; ˆsi demandas, ˆcu
+“Ŝia Imperiestra Moŝto rimarkis la braceletojn kaj estis frapita de admiro; ŝi demandas, ĉu
 
 sinjorino la dukino volos havi la bonecon permesi al la imperiestrino rigardi unu el ili de proksime?”
 
-En momento la bela brako estis nudigita de la multekostaˆo, kaj kun ekkrio de raviˆ
+En momento la bela brako estis nudigita de la multekostaĵo, kaj kun ekkrio de raviĝo la imperiestra
 
-go la imperiestra
+servanto salutis kaj eliris el la loĝio, portante kun si la braceleton, kiu kostis pli ol milionon da frankoj.
 
-servanto salutis kaj eliris el la loˆ
-
-gio, portante kun si la braceleton, kiu kostis pli ol milionon da frankoj.
-
-La kurteno falis post la tria akto, leviˆ
-
-gis denove al la kvara, kaj ˆciam ankora˘
+La kurteno falis post la tria akto, leviĝis denove al la kvara, kaj ĉiam ankoraŭ
 
 u la edzino de la
 
-ambasadoro kun boneduka ˆ
+ambasadoro kun boneduka ĝentileco atendis la redonon de siaj multekostaj juveloj. La kortego
 
-gentileco atendis la redonon de siaj multekostaj juveloj. La kortego
-
-imperiestra sin levis kaj foriris, kaj ˆciam ankora˘
+imperiestra sin levis kaj foriris, kaj ĉiam ankoraŭ
 
 u la braceleto ne estis redonita.
 
-La duko fine fariˆ
+La duko fine fariĝis malpacienca, veturis en la imperiestran palacon kaj petis pri la redono de
 
-gis malpacienca, veturis en la imperiestran palacon kaj petis pri la redono de
+la diamantoj. La afero klariĝis, kaj la duko konvinkiĝis, ke la imperiestrino neniam sendis peti la
 
-la diamantoj. La afero klariˆ
+braceleton kaj ke la homo en la imperiestra livreo estis unu el la plej kuraĝaj ŝtelistoj de la ĉefurbo.
 
-gis, kaj la duko konvinkiˆ
-
-gis, ke la imperiestrino neniam sendis peti la
-
-braceleton kaj ke la homo en la imperiestra livreo estis unu el la plej kuraˆ
-
-gaj ˆstelistoj de la ˆcefurbo.
-
-Li ordonis al sia veturigisto veturi al la estro de la polico, kaj, anta˘
+Li ordonis al sia veturigisto veturi al la estro de la polico, kaj, antaŭ
 
 u ol la nokto pasis, centoj da
 
-plej lertaj policaj oficistoj traserˆcis la tutan Parizon pro la ˆstelitaj juveloj. La duko, plena de timo, dume restis en la polica oficejo, dum la dukino en la domo maltrankvile atendis la reporton de ˆsia 6.
+plej lertaj policaj oficistoj traserĉis la tutan Parizon pro la ŝtelitaj juveloj. La duko, plena de timo, dume restis en la polica oficejo, dum la dukino en la domo maltrankvile atendis la reporton de ŝia 6.
 
 La karaj braceletoj
 
@@ -4131,62 +2853,42 @@ La karaj braceletoj
 braceleto.
 
 
-Jus batis la sesa horo, kiam ˆce la pordo de la palaco de la duko forte eksonis la sonorilo, kaj unu polica oficisto deziris paroli kun la dukino. Profunde salutante, tiu ˆci rakontis, ke oni kaptis la ˆsteliston kaj trovis ˆce li la braceleton. Sed la fripono persistas, ke li ne estas ˆstelisto, kaj la braceleto jam de multaj jaroj sin trovas en posedo de lia familio. Tial la duko petas sinjorinon la dukinon, ke ˆsi transsendu al li la duan braceleton, por ke oni povu kompari la amba˘
+Jus batis la sesa horo, kiam ĉe la pordo de la palaco de la duko forte eksonis la sonorilo, kaj unu polica oficisto deziris paroli kun la dukino. Profunde salutante, tiu ĉi rakontis, ke oni kaptis la ŝteliston kaj trovis ĉe li la braceleton. Sed la fripono persistas, ke li ne estas ŝtelisto, kaj la braceleto jam de multaj jaroj sin trovas en posedo de lia familio. Tial la duko petas sinjorinon la dukinon, ke ŝi transsendu al li la duan braceleton, por ke oni povu kompari la ambaŭ
 
 u.
 
 Ne dirante vorton, la dukino malfermis sian juvelujon kaj donis al la policisto la duan braceleton.
 
-Tiu ˆci kun profunda saluto forlasis la ˆcambron, kaj la sinjorino iris dormi kaj sonˆ
+Tiu ĉi kun profunda saluto forlasis la ĉambron, kaj la sinjorino iris dormi kaj sonĝi pri siaj braceletoj.
 
-gi pri siaj braceletoj.
-
-Kiam la horloˆ
-
-go batis la na˘
+Kiam la horloĝo batis la naŭ
 
 uan horon, la ambasadoro, laca de maldormo kaj en malbona humoro,
 
-venis en la ˆcambron de sia edzino kaj ˆetis sin malespere sur seˆ
-
-gon. La sinjorino malfermis la okulojn
+venis en la ĉambron de sia edzino kaj ĵetis sin malespere sur seĝon. La sinjorino malfermis la okulojn
 
 kaj kun gaja rideto demandis pri siaj braceletoj.
 
-“Malbenita bando!” ekkriis la duko, “ni nenion povas sciiˆ
+“Malbenita bando!” ekkriis la duko, “ni nenion povas sciiĝi pri ĝi.”
 
-gi pri ˆ
+“Kio!” ekkriis la sinjorino, “ĉu vi ĝin ne ricevis returne? La oficisto, kiu prenis la duan braceleton,
 
-gi.”
+diris, ke la ŝtelisto estas kaptita kaj la braceleto trovita ĉe li.”
 
-“Kio!” ekkriis la sinjorino, “ˆcu vi ˆ
+La duko eksaltis kun krio de teruro kaj petis sian edzinon kun raŭ
 
-gin ne ricevis returne? La oficisto, kiu prenis la duan braceleton,
-
-diris, ke la ˆstelisto estas kaptita kaj la braceleto trovita ˆce li.”
-
-La duko eksaltis kun krio de teruro kaj petis sian edzinon kun ra˘
-
-uka voˆco, ke ˆsi donu al li klarigon.
+uka voĉo, ke ŝi donu al li klarigon.
 
 
-Si ˆ
+Si ĝin faris, kaj ĝemegante, la duko falis sur la seĝon.
 
-gin faris, kaj ˆ
+“Mi ĉion komprenas!” li ekkriis. “La friponoj ŝtelis de vi ankaŭ
 
-gemegante, la duko falis sur la seˆ
+u la duan braceleton, ĉar ni neniun
 
-gon.
+sendis tien ĉi. La homo, al kiu vi ĝin donis, ne estis oficisto, sed ankoraŭ
 
-“Mi ˆcion komprenas!” li ekkriis. “La friponoj ˆstelis de vi anka˘
-
-u la duan braceleton, ˆcar ni neniun
-
-sendis tien ˆci. La homo, al kiu vi ˆ
-
-gin donis, ne estis oficisto, sed ankora˘
-
-u pli aroganta ˆstelisto, ol la
+u pli aroganta ŝtelisto, ol la
 
 6.
 
@@ -4195,13 +2897,9 @@ La karaj braceletoj
 
 unua.”
 
-Kaj tiel ˆ
+Kaj tiel ĝi efektive estis. La braceletoj neniam estis retrovitaj, kaj nur per ĝemo ofte la ambasadoro
 
-gi efektive estis. La braceletoj neniam estis retrovitaj, kaj nur per ˆ
-
-gemo ofte la ambasadoro
-
-rememoradis la paradan operon, kiu faris lin je kelkaj milionoj malpli riˆca, ol li estis, kiam li sian belegan edzinon levis en la kaleˆson kaj ordonis al la veturigisto veturi al la opero.
+rememoradis la paradan operon, kiu faris lin je kelkaj milionoj malpli riĉa, ol li estis, kiam li sian belegan edzinon levis en la kaleŝon kaj ordonis al la veturigisto veturi al la opero.
 
 7. Nur unu vorton!
 
@@ -4209,93 +2907,75 @@ Noveleto de L. E. Meier
 
 Tiu rakonto aperis en LE de .
 
-Estis la mateno post dancado. Tio ˆci da˘
+Estis la mateno post dancado. Tio ĉi daŭ
 
-uris ˆ
+uris ĝis la kvara horo; tiam ankoraŭ
 
-gis la kvara horo; tiam ankora˘
+u oni kunesidiĝis, por
 
-u oni kunesidiˆ
+trinki nigran kafon ĝis ĉirkaŭ
 
-gis, por
+u la kvina horo. Post tio ĉi oni disiris hejmen.
 
-trinki nigran kafon ˆ
-
-gis ˆcirka˘
-
-u la kvina horo. Post tio ˆci oni disiris hejmen.
-
-Ho, kiel bela estis tiu dancado! Amuzoj ne mankis kaj, kontra˘
+Ho, kiel bela estis tiu dancado! Amuzoj ne mankis kaj, kontraŭ
 
 u la ordinaro, la nombro de
 
-la dancantoj estis granda; eˆc sufiˆce maljunaj sinjoroj estis enˆsiritaj per la plezurego kaj alportis oferojn al la diino de la dancado. Kiam matene oni reiradis hejmen, la plej junaj el la mondo sinjora estis la ˆ
-
-gentilaj akompanantoj de la sinjorinoj kaj fra˘
+la dancantoj estis granda; eĉ sufiĉe maljunaj sinjoroj estis enŝiritaj per la plezurego kaj alportis oferojn al la diino de la dancado. Kiam matene oni reiradis hejmen, la plej junaj el la mondo sinjora estis la ĝentilaj akompanantoj de la sinjorinoj kaj fraŭ
 
 ulinoj. La maljunaj sinjoroj jam longan tempon
 
-estis dormintaj, ˆcar la mateno ˆciam apartenas al la junularo.
+estis dormintaj, ĉar la mateno ĉiam apartenas al la junularo.
 
-Tiel anka˘
+Tiel ankaŭ
 
-u Ella, la belega filino de la komerca konsilano Balding, feliˆce venis al la pordo de la
+u Ella, la belega filino de la komerca konsilano Balding, feliĉe venis al la pordo de la
 
-gepatra loˆ
-
-gejo, kaj ˆsi estis, kune kun la patro kaj patrino, ˆcirka˘
+gepatra loĝejo, kaj ŝi estis, kune kun la patro kaj patrino, ĉirkaŭ
 
 uita de amaseto da junaj herooj de
 
-danco. Oni ˆsercadis kaj ridadis dum la irado; la komerca konsilano estis gaja, kaj la patrino havis 7.
+danco. Oni ŝercadis kaj ridadis dum la irado; la komerca konsilano estis gaja, kaj la patrino havis 7.
 
 Nur unu vorton!
 
 
 sian “bonan tagon”.
 
-La disiˆ
+La disiĝado iom longiĝis: ĉiu el la sinjoretoj penis diri ion aparte agrablan, kaj ĉiu el ili pensis,
 
-gado iom longiˆ
-
-gis: ˆciu el la sinjoretoj penis diri ion aparte agrablan, kaj ˆciu el ili pensis,
-
-ke li ricevis de Ella premon de mano aparte signifan, — ˆciu kredis, ke li estas sole preferita.
+ke li ricevis de Ella premon de mano aparte signifan, — ĉiu kredis, ke li estas sole preferita.
 
 
-Cu ˆciuj?
+Cu ĉiuj?
 
-La plej poste tie restis unu juna sinjoro, kiu atendis ˆ
-
-gis ˆciuj anta˘
+La plej poste tie restis unu juna sinjoro, kiu atendis ĝis ĉiuj antaŭ
 
 uirintoj ricevos sian “maneton”;
 
-tiam anka˘
+tiam ankaŭ
 
-u li mem povus diri adia˘
+u li mem povus diri adiaŭ
 
 u al Ella.
 
-Tio estis la doktoro Gering, juna juˆ
+Tio estis la doktoro Gering, juna juĝisto. Li estis tre trankvila kaj modesta. “Trankvilaj akvoj
 
-gisto. Li estis tre trankvila kaj modesta. “Trankvilaj akvoj
+estas profundaj”, diras proverbo germana, kaj modesteco ofte kaŝas firman certecon.
 
-estas profundaj”, diras proverbo germana, kaj modesteco ofte kaˆsas firman certecon.
+Kiam la lasta antaŭ
 
-Kiam la lasta anta˘
-
-ustaranto diris adia˘
+ustaranto diris adiaŭ
 
 u — la konsilano kun lia edzino jam staris en la nefermita
 
-pordo, kaj post ili servanto kun brulanta kandelo — Gering iris anta˘
+pordo, kaj post ili servanto kun brulanta kandelo — Gering iris antaŭ
 
 uen, por komenci sian preparitan
 
-parolon de adia˘
+parolon de adiaŭ
 
-u. Sed en la minuto, kiam li levis la manon por saluti Ella’n, tiu ˆci sin turnis al la
+u. Sed en la minuto, kiam li levis la manon por saluti Ella’n, tiu ĉi sin turnis al la
 
 amaseto de la foririntaj sinjoroj:
 
@@ -4303,15 +2983,15 @@ amaseto de la foririntaj sinjoroj:
 
 Kaj de tie voko eksonis:
 
-“Certe ne, mia fra˘
+“Certe ne, mia fraŭ
 
 ulino, mi ne bezonas ja pli ol unu vorton!”
 
-“Ella, nun venu do!” eksonis voko de en la pordo, kaj la sinjorino konsilanedzino, jam preninte la veston de sia filino, altiris tiun ˆci en la domon.
+“Ella, nun venu do!” eksonis voko de en la pordo, kaj la sinjorino konsilanedzino, jam preninte la veston de sia filino, altiris tiun ĉi en la domon.
 
-“Bonan nokton!” ankora˘
+“Bonan nokton!” ankoraŭ
 
-u ekkriis Ella. “Bonan nokton!” resonigis la amaseto. Gering ankora˘
+u ekkriis Ella. “Bonan nokton!” resonigis la amaseto. Gering ankoraŭ
 
 u
 
@@ -4320,83 +3000,45 @@ u
 Nur unu vorton!
 
 
-staris kun levita mano — Ella jam eniris en la domon, la pordo fermiˆ
+staris kun levita mano — Ella jam eniris en la domon, la pordo fermiĝis — jen li staris sen “maneto”
 
-gis — jen li staris sen “maneto”
-
-kaj sen adia˘
+kaj sen adiaŭ
 
 udiro, kaj la parolo restis neparolita!
 
-Trankvile kaj modeste Gering reiris en sian loˆ
-
-gejon.
+Trankvile kaj modeste Gering reiris en sian loĝejon.
 
 Li iris tre meditante kaj tre malrapide. Ciuj aliaj jam de longa tempo estis foririntaj.
 
-Veninte en sian loˆ
-
-gejon, li fine memoriˆ
-
-gis je si mem. Li ekˆ
-
-gemis kaj parolis al si mem, kiel post
+Veninte en sian loĝejon, li fine memoriĝis je si mem. Li ekĝemis kaj parolis al si mem, kiel post
 
 
 go mortiga:
 
-“Nur unu vorton — nur unu vorton se ˆsi dirus al mi!” La juˆ
-
-gisto Gering ankora˘
+“Nur unu vorton — nur unu vorton se ŝi dirus al mi!” La juĝisto Gering ankoraŭ
 
 u la duan fojon
 
-ekˆ
+ekĝemis kaj poste ekdormis en la veninta mateno.
 
-gemis kaj poste ekdormis en la veninta mateno.
-
-Estis luma tago, kiam Ella, maldormiˆ
-
-ginte, vidis la sunon brilantan tra la kurtenoj de la ˆcambro.
+Estis luma tago, kiam Ella, maldormiĝinte, vidis la sunon brilantan tra la kurtenoj de la ĉambro.
 
 
-Si pripensis la faritaˆojn de la tago pasinta kaj ridetis kontente. Sed jen per unu fojo ˆsi malgajiˆ
+Si pripensis la faritaĵojn de la tago pasinta kaj ridetis kontente. Sed jen per unu fojo ŝi malgajiĝis.
 
-gis.
+Jen unu rememoro malagrabla. Ŝi rememoris la disiĝon, rememoris la juĝiston Gering, kiu estis la
 
-Jen unu rememoro malagrabla. ˆ
+sola, kiu ne diris al ŝi eĉ unu vorton! Ĉiuj sinjoroj premis ŝian manon, ĉiuj diris ion amindan, sed li
 
-Si rememoris la disiˆ
+sola silentis. Li eĉ ŝajne intence restis poste!
 
-gon, rememoris la juˆ
+“Mi tamen kredas, ke li estas senkulpa,” diris ŝia plej bona amikino Mathilde, kiu, vizitinte Ella’n en la vespero, sidis kun ŝi en la ĉambro de Ella, por paroleti pri la dancado pasinta. “Vi scias, ke tro alproksimiĝi estas tute kontraŭ
 
-giston Gering, kiu estis la
+u la karaktero de Gering — kvankam mi devas konfesi, ke tio ĉi
 
-sola, kiu ne diris al ˆsi eˆc unu vorton! ˆ
+estas eco stranga ĉe juĝisto; sed kiu scias, ĉu li ne estos tute alia en lia juĝa servado?”
 
-Ciuj sinjoroj premis ˆsian manon, ˆciuj diris ion amindan, sed li
-
-sola silentis. Li eˆc ˆsajne intence restis poste!
-
-“Mi tamen kredas, ke li estas senkulpa,” diris ˆsia plej bona amikino Mathilde, kiu, vizitinte Ella’n en la vespero, sidis kun ˆsi en la ˆcambro de Ella, por paroleti pri la dancado pasinta. “Vi scias, ke tro alproksimiˆ
-
-gi estas tute kontra˘
-
-u la karaktero de Gering — kvankam mi devas konfesi, ke tio ˆci
-
-estas eco stranga ˆce juˆ
-
-gisto; sed kiu scias, ˆcu li ne estos tute alia en lia juˆ
-
-ga servado?”
-
-“Tro alproksimiˆ
-
-gi?” respondis Ella. “Inter tro alproksimiˆ
-
-gi kaj intence retiriˆ
-
-gi estas ja granda
+“Tro alproksimiĝi?” respondis Ella. “Inter tro alproksimiĝi kaj intence retiriĝi estas ja granda
 
 7.
 
@@ -4407,61 +3049,39 @@ diferenco!”
 
 “Certe! Sed...”
 
-“Kio povas lin fari tia? Certe li bone scias, ke mi lin amas. ˆ
+“Kio povas lin fari tia? Certe li bone scias, ke mi lin amas. Ĉu mi ne kun li dancis la unuan
 
-Cu mi ne kun li dancis la unuan
+valson? Ĉu ne li sidis kune kun mi ĉe la vespermanĝo? Kion pli mi povus fari? Ĉu mi mem devas
 
-valson? ˆ
+alforĝi lin per ia aparta atento? Ĉu eĉ ne estas lia propra afero diri... kio devos esti dirita? Ho! tia
 
-Cu ne li sidis kune kun mi ˆce la vespermanˆ
+modesteco! Nur unu vorton li bezonas diri, kaj tiam ĉio estos farita. Sed neniel li diras tiun vorton!”
 
-go? Kion pli mi povus fari? ˆ
-
-Cu mi mem devas
-
-alforˆ
-
-gi lin per ia aparta atento? ˆ
-
-Cu eˆc ne estas lia propra afero diri... kio devos esti dirita? Ho! tia
-
-modesteco! Nur unu vorton li bezonas diri, kaj tiam ˆcio estos farita. Sed neniel li diras tiun vorton!”
-
-“Kara mia Ella! Ne ˆciuj homoj havas egalan karakteron! Ofte en ia viro oni trovas ian econ, kiu konvenus multe pli bone al virino. Diru mem: kio hodia˘
+“Kara mia Ella! Ne ĉiuj homoj havas egalan karakteron! Ofte en ia viro oni trovas ian econ, kiu konvenus multe pli bone al virino. Diru mem: kio hodiaŭ
 
 u pli multe devigas la virinojn plendi: la
 
-modesteco a˘
+modesteco aŭ
 
-u la tro granda proksimiˆ
+u la tro granda proksimiĝado de la sinjora mondo? Certe! Gering estas escepto el la
 
-gado de la sinjora mondo? Certe! Gering estas escepto el la
-
-regulo, kaj tio ˆci distingas lin!”
+regulo, kaj tio ĉi distingas lin!”
 
 “Kaj kiel fine ni venos al la celo? mi ne povas rekte diri la vorton liberigontan, kaj li mem —
 
 estas tro modesta!”
 
-Ella parolis iom kolere: ˆsiaj vangoj ruˆ
+Ella parolis iom kolere: ŝiaj vangoj ruĝiĝis, kaj Mathilde vidis, ke la okuloj de la amikino
 
-giˆ
+malsekiĝis.
 
-gis, kaj Mathilde vidis, ke la okuloj de la amikino
+“Jen estas la tempo por agi,” diris Mathilde interne kaj pripensadis, kiel ŝi mem povus helpi la aferon. “Kun la tempo vi alvenos al la celo,” ŝi konsolis la amikinon. “Eble Walter iel povos helpi!”
 
-malsekiˆ
+Tiuj ĉi vortoj videble reanimis Ella’n. “Walter,” ŝi respondis, “jam promesis al mi sian helpon.
 
-gis.
+Kiam ni hodiaŭ
 
-“Jen estas la tempo por agi,” diris Mathilde interne kaj pripensadis, kiel ˆsi mem povus helpi la aferon. “Kun la tempo vi alvenos al la celo,” ˆsi konsolis la amikinon. “Eble Walter iel povos helpi!”
-
-Tiuj ˆci vortoj videble reanimis Ella’n. “Walter,” ˆsi respondis, “jam promesis al mi sian helpon.
-
-Kiam ni hodia˘
-
-u matene disiˆ
-
-gis, mi diris al li: ,,Sed ne forgesu, kion vi promesis!”
+u matene disiĝis, mi diris al li: ,,Sed ne forgesu, kion vi promesis!”
 
 7.
 
@@ -4472,137 +3092,93 @@ Nur unu vorton!
 
 “Certe ne! Mi bezonas nur unu vorton!”
 
-Walter de Stetten, oficiro husara, estis la fianˆco de Mathilde, kaj pro tio li estis anka˘
+Walter de Stetten, oficiro husara, estis la fianĉo de Mathilde, kaj pro tio li estis ankaŭ
 
 u la konfidulo
 
-de la du amikinoj. Li koniˆ
+de la du amikinoj. Li koniĝis kun la juĝisto, kiam ili estis kolegoj-studentoj, kaj li nun volonte
 
-gis kun la juˆ
-
-gisto, kiam ili estis kolegoj-studentoj, kaj li nun volonte
-
-akceptis la laboreton, kiun Ella al li transdonis ˆsi mem kaj per sia amikino: certiˆ
-
-gi, ˆcu Gering
+akceptis la laboreton, kiun Ella al li transdonis ŝi mem kaj per sia amikino: certiĝi, ĉu Gering
 
 efektive amas Ella’n.
 
-Post tagmanˆ
+Post tagmanĝo, kiun Stetten kaj Gering kutime prenadis kune en restoracio, la oficiro — fidela
 
-go, kiun Stetten kaj Gering kutime prenadis kune en restoracio, la oficiro — fidela
-
-al sia principo ne longe pripensi, sed rekte aliri al la celo — komencis sen ia anta˘
+al sia principo ne longe pripensi, sed rekte aliri al la celo — komencis sen ia antaŭ
 
 uparolo pri Ella.
 
-Stetten estis rekte la kontra˘
+Stetten estis rekte la kontraŭ
 
-uaˆo de sia amiko. Dum tiu ˆci pro multa pripensado kaj granda
+uaĵo de sia amiko. Dum tiu ĉi pro multa pripensado kaj granda
 
-modesteco ˆsanceliˆ
-
-gadis frapi al la pordo de sia sanktejo, Stetten iam estis preta enbati tiun ˆci
+modesteco ŝanceliĝadis frapi al la pordo de sia sanktejo, Stetten iam estis preta enbati tiun ĉi
 
 pordon.
 
-“Kiam do estos via fianˆciˆ
-
-go?” li demandis la amikon.
+“Kiam do estos via fianĉiĝo?” li demandis la amikon.
 
 Gering lin miregante ekrigardis; li intencis respondi, sed ne povis.
 
-“Sen ia ˆserco, jen estas la tempo por fine konfesi vian intencon! La tuta urbo parolas pri vi du kiel pri estontaj geedzoj. Nun aliru al la celo! Vi estas enamita en Ella’n — vi mem min tion sciigis.
+“Sen ia ŝerco, jen estas la tempo por fine konfesi vian intencon! La tuta urbo parolas pri vi du kiel pri estontaj geedzoj. Nun aliru al la celo! Vi estas enamita en Ella’n — vi mem min tion sciigis.
 
 
-Si anka˘
+Si ankaŭ
 
-u amas vin. Tion mi scias, kaj vi ˆ
-
-gin scias ankora˘
+u amas vin. Tion mi scias, kaj vi ĝin scias ankoraŭ
 
 u pli bone!”
 
-Gering lin a˘
+Gering lin aŭ
 
-uskultadis ne ferminte la buˆson.
+uskultadis ne ferminte la buŝon.
 
-“Ho! ne rigardu min do tiel miregante! parolu fine! — Stranga juˆ
-
-gisto vi estas — al vi mankas
+“Ho! ne rigardu min do tiel miregante! parolu fine! — Stranga juĝisto vi estas — al vi mankas
 
 7.
 
 Nur unu vorton!
 
 
-la parolo por defendiˆ
+la parolo por defendiĝi! Ĉiam nur ian unuan vorton vi bezonas por komenci!”
 
-gi! ˆ
+“Jes, la unuan vorton!” diris Gering malgaje. “Kial ŝi ne decidiĝas paroli?”
 
-Ciam nur ian unuan vorton vi bezonas por komenci!”
+“Jen!” diris nun kvazaŭ
 
-“Jes, la unuan vorton!” diris Gering malgaje. “Kial ˆsi ne decidiˆ
-
-gas paroli?”
-
-“Jen!” diris nun kvaza˘
-
-u miregante Stetten, “la unuan parolon ˆciam devas diri vi! ˆ
-
-Cu la fra˘
+u miregante Stetten, “la unuan parolon ĉiam devas diri vi! Ĉu la fraŭ
 
 ulino
 
-eble devus sin turni al vi: Sinjoro juˆ
-
-gisto, mi intencas havi vin, — ˆcu vi volas, jes a˘
+eble devus sin turni al vi: Sinjoro juĝisto, mi intencas havi vin, — ĉu vi volas, jes aŭ
 
 u ne!”
 
 “Tion mi ne pensas, ne!”
 
-“Kion do? — Mi vin ne komprenas: Nun vi du jam unu kun la dua koniˆ
-
-gis anta˘
+“Kion do? — Mi vin ne komprenas: Nun vi du jam unu kun la dua koniĝis antaŭ
 
 u kelkaj monatoj;
 
-ˆci˘
+ĉiŭ
 
-u homo ellegas el viaj vizaˆ
+u homo ellegas el viaj vizaĝoj, ke vi amas unu la duan — sed nek vi nek ŝi decidiĝas ĝnfesi!
 
-goj, ke vi amas unu la duan — sed nek vi nek ˆsi decidiˆ
-
-gas ˆ
-
-gnfesi!
-
-Vi mem ankora˘
+Vi mem ankoraŭ
 
 u pli malmulte ol Ella — kvankam vi estas viro! Mi estas tute certa, ke vi ne ricevos
 
-rifuzon — kaj vi mem ˆ
-
-gin scias pli bone ankora˘
+rifuzon — kaj vi mem ĝin scias pli bone ankoraŭ
 
 u.”
 
-“Mi? — Ho, se mi ˆ
+“Mi? — Ho, se mi ĝin scius! Vi mem diru: kian certecon mi havas por ĝi? Ĉu Ella parolis nur
 
-gin scius! Vi mem diru: kian certecon mi havas por ˆ
+unu solan fojon eĉ plej malgrandan vorteton, kiu min certe esperigus? Eĉ ne unu solan vorton! Kaj mi timas esti rifuzita!”
 
-gi? ˆ
+“Grandegan estimon mi sentas por juĝisto, kiu tiel malmulte konas la pruvojn efektivajn! — Mi
 
-Cu Ella parolis nur
-
-unu solan fojon eˆc plej malgrandan vorteton, kiu min certe esperigus? Eˆc ne unu solan vorton! Kaj mi timas esti rifuzita!”
-
-“Grandegan estimon mi sentas por juˆ
-
-gisto, kiu tiel malmulte konas la pruvojn efektivajn! — Mi
-
-ne ˆsercu, Herman, — la afero devas esti finita. Kian pruvon vi atendas de Ella por fari vin certa je via feliˆco?”
+ne ŝercu, Herman, — la afero devas esti finita. Kian pruvon vi atendas de Ella por fari vin certa je via feliĉo?”
 
 “Nur unu vorton!”
 
@@ -4619,45 +3195,33 @@ Nur unu vorton!
 
 “Ej! Tiam...”
 
-“Tiam via sorto dependas de tiu, kiu el vi du diros la unuan vorton! a˘
+“Tiam via sorto dependas de tiu, kiu el vi du diros la unuan vorton! aŭ
 
-u pli bone vi amba˘
+u pli bone vi ambaŭ
 
 u devos
 
 diri unu vorton — tio estas tiel komprenebla, kiel unuoble unu estas unu!”
 
-Gering restis pripensanta: jen li staras anta˘
+Gering restis pripensanta: jen li staras antaŭ
 
-u tiu foso, kiun li devus transsalti! Lia malgaja vizaˆ
-
-go
+u tiu foso, kiun li devus transsalti! Lia malgaja vizaĝo
 
 ridigis lian amikon. “Mi nun bone komprenas, ke mi mem devos helpi la aferon,” diris Stetten.
 
-“Vi?” demandis mirante Gering, kaj en tiu sama minuto la espero reanimis lian vizaˆ
+“Vi?” demandis mirante Gering, kaj en tiu sama minuto la espero reanimis lian vizaĝon.
 
-gon.
-
-“Jes,” respondis Stetten, “mi mem estos sekundanto por vi, kaj Mathilde por Ella. Ho, la duelo estos gajega! Mi estas sciema, kiu el vi unue vundos la duan! Sed mi estas certa, ke la frapo estos sen malbona rezultato, de kiu ajn flanko ˆ
-
-gi venos!”
+“Jes,” respondis Stetten, “mi mem estos sekundanto por vi, kaj Mathilde por Ella. Ho, la duelo estos gajega! Mi estas sciema, kiu el vi unue vundos la duan! Sed mi estas certa, ke la frapo estos sen malbona rezultato, de kiu ajn flanko ĝi venos!”
 
 Gering ne multe esperis de la provo, sed ridetis.
 
-Stetten sin levis kaj kune kun Gering foririˆs el la manˆ
+Stetten sin levis kaj kune kun Gering foririŝ el la manĝejo.
 
-gejo.
+“Mi vin sciigos pri la sekvantaĵo, estu certa!” diris Stetten, premante la manon de Gering kaj disiĝante kun li.
 
-“Mi vin sciigos pri la sekvantaˆo, estu certa!” diris Stetten, premante la manon de Gering kaj disiˆ
+Stetten iris al sia militistejo, Gering iris al sia juĝejo. Li tiam skribis parolon defendan, kaj kiu el
 
-gante kun li.
-
-Stetten iris al sia militistejo, Gering iris al sia juˆ
-
-gejo. Li tiam skribis parolon defendan, kaj kiu el
-
-liaj konatoj legus la lertan parolon, kiun Gering skribis, tiu neniel kredus, ke la skribanto tiel vane serˆcis nur unu vorton!
+liaj konatoj legus la lertan parolon, kiun Gering skribis, tiu neniel kredus, ke la skribanto tiel vane serĉis nur unu vorton!
 
 Post kelkaj tagoj — estis la lasta semajno de la monato Majo, kaj la vetero estis plej bela —
 
@@ -4666,70 +3230,60 @@ Post kelkaj tagoj — estis la lasta semajno de la monato Majo, kaj la vetero es
 Nur unu vorton!
 
 
-Herman Gering sidis anta˘
+Herman Gering sidis antaŭ
 
-u siaj skribaˆoj. Estis ˆcirka˘
+u siaj skribaĵoj. Estis ĉirkaŭ
 
-u la sepa horo de vespero, kaj la juˆ
+u la sepa horo de vespero, kaj la juĝisto sin
 
-gisto sin
+preparis eliri. Tiam la skribisto de Gering venis en la ĉambron kaj donis al Gering ian leteron. Tiu ĉi letero venis de Stetten, kiu per ĝi invitis sian amikon fari kun li promenon en la morgaŭ
 
-preparis eliri. Tiam la skribisto de Gering venis en la ˆcambron kaj donis al Gering ian leteron. Tiu ˆci letero venis de Stetten, kiu per ˆ
-
-gi invitis sian amikon fari kun li promenon en la morga˘
-
-ua dimanˆco.
+ua dimanĉo.
 
 La lastaj vortoj de tiu letero estis la jenaj:
 
-Diru al la transdonanto nur unu vorton: “jes” a˘
+Diru al la transdonanto nur unu vorton: “jes” aŭ
 
-u “ne” estos sufiˆce.
+u “ne” estos sufiĉe.
 
-Gering komisiis la skribiston diri al la alportinto nur “Jes”, kaj li eliris el la juˆ
+Gering komisiis la skribiston diri al la alportinto nur “Jes”, kaj li eliris el la juĝejo.
 
-gejo.
+Je la mateno de la veninta dimanĉo la du amikoj kune promenis tra la kampoj en la ĉirkaŭ
 
-Je la mateno de la veninta dimanˆco la du amikoj kune promenis tra la kampoj en la ˆcirka˘
+uaĵo
 
-uaˆo
-
-de la urbo kaj eniris en belegan arbaron. La tago estis belega, aero kaj lumo plenaj je gajeco kaj freˆseco. Stetten mem estis aparte gaja kaj tiel li faris sian amikon Gering anka˘
+de la urbo kaj eniris en belegan arbaron. La tago estis belega, aero kaj lumo plenaj je gajeco kaj freŝeco. Stetten mem estis aparte gaja kaj tiel li faris sian amikon Gering ankaŭ
 
 u gajeta. La du
 
 amikoj iradis, parolante pri diversaj objektoj.
 
-Stetten parolis pri multaj objektoj, sed ne tuˆsis eˆc per unu vorto la aferon de kelkaj tagoj anta˘
+Stetten parolis pri multaj objektoj, sed ne tuŝis eĉ per unu vorto la aferon de kelkaj tagoj antaŭ
 
 ue.
 
-“Stranga ˆ
+“Stranga ĝi estas,” interne pensis Gering; “li do komencu!”
 
-gi estas,” interne pensis Gering; “li do komencu!”
+Gering de tempo al tempo penis igi la amikon tuŝi la aferon, sed Stetten ŝajnis ne kompreni kaj intence parolis pri aliaj objektoj.
 
-Gering de tempo al tempo penis igi la amikon tuˆsi la aferon, sed Stetten ˆsajnis ne kompreni kaj intence parolis pri aliaj objektoj.
-
-Tiel ili amba˘
+Tiel ili ambaŭ
 
 u fine venis al loko, kie la arbaro estis iom travidebla. Preterirante, Gering rimarkis
 
-ne malproksime anta˘
+ne malproksime antaŭ
 
-u ili du sinjorinojn, kiuj nerapide iradis anta˘
+u ili du sinjorinojn, kiuj nerapide iradis antaŭ
 
 uen. Li ne povis ilin rekoni, sed io
 
 nekonata faris pli rapide bati lian koron.
 
-Stetten ne diris eˆc unu vorton, ˆsajnis, ke li ne vidas la virinojn. Gering intence silentis. Post 7.
+Stetten ne diris eĉ unu vorton, ŝajnis, ke li ne vidas la virinojn. Gering intence silentis. Post 7.
 
 Nur unu vorton!
 
 
-kelkaj paˆsoj la sinjorinoj ne estis pli videblaj. La parolado estis finita, kaj Gering meditante iradis sur la nelarˆ
-
-ga vojo post sia amiko, kiu, disˆsovante ie kaj ie la branˆcojn, nela˘
+kelkaj paŝoj la sinjorinoj ne estis pli videblaj. La parolado estis finita, kaj Gering meditante iradis sur la nelarĝa vojo post sia amiko, kiu, disŝovante ie kaj ie la branĉojn, nelaŭ
 
 ute kantadis la kanton
 
@@ -4737,34 +3291,28 @@ de Heine: “Mi ne scias, kion signifas...”
 
 Fine Gering rekomencis paroli:
 
-“Tie ˆci estas pli kaj pli interese. Ni iras tra efektiva densaˆo anta˘
+“Tie ĉi estas pli kaj pli interese. Ni iras tra efektiva densaĵo antaŭ
 
 umonda!”
 
-“Jes,” respondis Stetten, “estos ankora˘
+“Jes,” respondis Stetten, “estos ankoraŭ
 
-u pli interese, kiam fine la arbaro finiˆ
-
-gos. Estis beleta
+u pli interese, kiam fine la arbaro finiĝos. Estis beleta
 
 vojo, certe!”
 
-La arbaro iom post iom maldensiˆ
+La arbaro iom post iom maldensiĝis, kaj kiam Stetten disŝovis la lastajn branĉojn, montriĝis
 
-gis, kaj kiam Stetten disˆsovis la lastajn branˆcojn, montriˆ
-
-gis
-
-herba loko ˆcirka˘
+herba loko ĉirkaŭ
 
 uita de la arbaro, kaj en la fino de tiu loko estis bela dometo arbarista.
 
 
-Cu tie ˆci ne estas belege?” demandis Stetten.
+Cu tie ĉi ne estas belege?” demandis Stetten.
 
 “Belege, certe!” respondis Gering; sed Stetten aldonis:
 
-“Mi diras al vi, amiko, ni trovos ankora˘
+“Mi diras al vi, amiko, ni trovos ankoraŭ
 
 u ion pli belegan!”
 
@@ -4772,23 +3320,19 @@ u ion pli belegan!”
 
 La du amikoj aliris al la dometo. En la mezo de la vojo Stetten sin turnis al la dekstra flanko.
 
-“Ni eniros en la dometon per poste,” li diris. Ili tiel ˆcirka˘
+“Ni eniros en la dometon per poste,” li diris. Ili tiel ĉirkaŭ
 
 uiris la dometon tra la arbaro kaj
 
-proksimiˆ
-
-gis al ˆ
-
-gardeno. Stetten estis kelkan pecon pli anta˘
+proksimiĝis al ĝardeno. Stetten estis kelkan pecon pli antaŭ
 
 ue.
 
 Jen du sinjorinoj, elirintaj el la pordo, alvenis al la du amikoj.
 
-“Ho!” kontra˘
+“Ho!” kontraŭ
 
-uvole ekkriis Gering, ˆcar li rekonis la samajn du virinojn, kiujn li anta˘
+uvole ekkriis Gering, ĉar li rekonis la samajn du virinojn, kiujn li antaŭ
 
 ue vidis en la
 
@@ -4799,74 +3343,56 @@ Nur unu vorton!
 
 arbaro.
 
-Kiam la du sinjorinoj eliris el la ˆ
-
-gardeno, Stetten rapide alproksimiˆ
-
-gis al ili, salutinte ilin ˆ
-
-gentile.
+Kiam la du sinjorinoj eliris el la ĝardeno, Stetten rapide alproksimiĝis al ili, salutinte ilin ĝentile.
 
 
 Gi estis Mathilde kun Ella.
 
-Stetten malla˘
+Stetten mallaŭ
 
-ute diris al Ella kelkajn vortojn, kaj tiam tiu ˆci ruˆ
-
-giˆ
-
-gis. “Certe!” diris Stetten la˘
+ute diris al Ella kelkajn vortojn, kaj tiam tiu ĉi ruĝiĝis. “Certe!” diris Stetten laŭ
 
 ute,
 
 “demandu do lin vi mem!”
 
-Gering dume alvenis. Anta˘
+Gering dume alvenis. Antaŭ
 
-u ol li povis saluti la sinjorinojn, Ella alpaˆsis al li kaj diris:
+u ol li povis saluti la sinjorinojn, Ella alpaŝis al li kaj diris:
 
 
 Cu tio estas efektive vera, kion sinjoro de Stetten min sciigis?”
 
-“Jes a˘
+“Jes aŭ
 
-u ne!” rapide ekkriis Stetten al Gering. “Nur unu vorton — jes a˘
+u ne!” rapide ekkriis Stetten al Gering. “Nur unu vorton — jes aŭ
 
 u ne!” Kaj li rigardis sian
 
-amikon kiel sciante, ke tiu ˆci ne povus respondi ion alian krom “jes”.
+amikon kiel sciante, ke tiu ĉi ne povus respondi ion alian krom “jes”.
 
-La rigardo de Ella nun ekbrilis. ˆ
+La rigardo de Ella nun ekbrilis. Ĝi estis tia rigardo, ke Gering ĝin sentis en sia koro — tiel
 
-Gi estis tia rigardo, ke Gering ˆ
+magnete Ella nenie ankoraŭ
 
-gin sentis en sia koro — tiel
+u lin rigardis! Ŝi atendis la respondon; ŝajnis al li, ke li vidas kaj sentas,
 
-magnete Ella nenie ankora˘
+ke ŝi atendas nur la unu vorton: “jes”. Kaj tamen li ne sciis, pri kio propre ŝi lin demandas. Sed en la demando estis io, kion li komprenis tre bone; ŝi ĝin elparolis per sia malseka rigardo; ŝia brusto
 
-u lin rigardis! ˆ
-
-Si atendis la respondon; ˆsajnis al li, ke li vidas kaj sentas,
-
-ke ˆsi atendas nur la unu vorton: “jes”. Kaj tamen li ne sciis, pri kio propre ˆsi lin demandas. Sed en la demando estis io, kion li komprenis tre bone; ˆsi ˆ
-
-gin elparolis per sia malseka rigardo; ˆsia brusto
-
-sin levadis kaj mallevadis, kaj jen ˆsia mano estis donita al li.
+sin levadis kaj mallevadis, kaj jen ŝia mano estis donita al li.
 
 
-Cu estas vere, Herman?” ekparolis ˆsi nun tiel karese kaj plene je amo, ke Gering tute forgesis la ˆcirka˘
+Cu estas vere, Herman?” ekparolis ŝi nun tiel karese kaj plene je amo, ke Gering tute forgesis la ĉirkaŭ
 
-uaˆon. Li vidis pli nenion krom ˆsi, li a˘
+uaĵon. Li vidis pli nenion krom ŝi, li aŭ
 
-udis nur ˆsian voˆcon; la tuta mondo ˆsajnis foresti. Li
+udis nur ŝian voĉon; la tuta mondo ŝajnis foresti. Li
 
-nun sentis feliˆcon, tiu ˆci sento lin venkis, li prenis ˆsian manon. Tiel varme, kiel nenie ankora˘
+nun sentis feliĉon, tiu ĉi sento lin venkis, li prenis ŝian manon. Tiel varme, kiel nenie ankoraŭ
 
 u, li
 
-ekparolis al ˆsi, li respondis:
+ekparolis al ŝi, li respondis:
 
 7.
 
@@ -4875,17 +3401,13 @@ Nur unu vorton!
 
 “Jes, Ella, jes!”
 
-Kaj la du amantoj sin ˆcirka˘
+Kaj la du amantoj sin ĉirkaŭ
 
-uprenis. “Jen!” ekkriis Stetten. “ ˆ
+uprenis. “Jen!” ekkriis Stetten. “ Ĉu mi ne plenumis mian promeson?
 
-Cu mi ne plenumis mian promeson?
+Mi plenumis eĉ pli ol tion, ĉar mi promesis nur unu vorton, sed Gering nun elparolis eĉ tri vortojn!”
 
-Mi plenumis eˆc pli ol tion, ˆcar mi promesis nur unu vorton, sed Gering nun elparolis eˆc tri vortojn!”
-
-Kiam la sekvantan tagon Stetten venis en la loˆ
-
-gejon de sia amiko, li mirante lin vidis vestitan en
+Kiam la sekvantan tagon Stetten venis en la loĝejon de sia amiko, li mirante lin vidis vestitan en
 
 nigra surtuto kun kravato kaj gantoj blankaj.
 
@@ -4896,308 +3418,212 @@ Cu vi iras al la komerca konsilano Balding?”
 
 “Jes.”
 
-“Kaj kion vi respondos, kiam tiu ˆci vin demandos: sinjoro juˆ
-
-gisto, kion vi deziras?”
+“Kaj kion vi respondos, kiam tiu ĉi vin demandos: sinjoro juĝisto, kion vi deziras?”
 
 “Nur unu vorton, Stetten!”
 
-“Kaj tiu ˆci vorto estos?”
+“Kaj tiu ĉi vorto estos?”
 
 “Ella’n!”
 
-8. La porcio da glaciaˆ
-
-o
+8. La porcio da glaciaĵo
 
 Rakonto de L. Dilling, tradukita de Eduard Hall el Joensuu (Finnlando)
 
-Tiu rakonto aperis en LE de Septembro ˆ
+Tiu rakonto aperis en LE de Septembro ĝis
 
-gis
+Estis tre agrable en la buduareto de sinjorino Breine. La meblaj kovriloj estis el blua atlaso, kaj la lignaĵo de la seĝoj estis origita. Tie sin trovis ankaŭ
 
-Estis tre agrable en la buduareto de sinjorino Breine. La meblaj kovriloj estis el blua atlaso, kaj la lignaˆo de la seˆ
+u multaj etaĝeretoj, egale kovritaj per blua
 
-goj estis origita. Tie sin trovis anka˘
+ŝtofo kaj ornamitaj per bluaj franĝoj, kiujn najletoj origitaj firme tenis. Ĉirkaŭ
 
-u multaj etaˆ
+ue en la ĉambro estis
 
-geretoj, egale kovritaj per blua
+distrita ankoraŭ
 
-ˆstofo kaj ornamitaj per bluaj franˆ
-
-goj, kiujn najletoj origitaj firme tenis. ˆ
-
-Cirka˘
-
-ue en la ˆcambro estis
-
-distrita ankora˘
-
-u multo da sendifinaj puf-seˆ
-
-goj, a˘
+u multo da sendifinaj puf-seĝoj, aŭ
 
 u kiel ili estas nomataj, tiuj remburitaj, rondaj,
 
-kvarangulaj kaj ovalaj objektoj kun bluaj atlasaj kovriloj kaj amaso da nekompreneblaj laˆcaˆoj kaj penikaˆoj. En unu angulo de la buduaro, apud la fenestro, staris pianeto kun la postflanko turnita al la interno de la ˆcambro. Kiam oni sidiˆ
+kvarangulaj kaj ovalaj objektoj kun bluaj atlasaj kovriloj kaj amaso da nekompreneblaj laĉaĵoj kaj penikaĵoj. En unu angulo de la buduaro, apud la fenestro, staris pianeto kun la postflanko turnita al la interno de la ĉambro. Kiam oni sidiĝis al la piano, oni sidis tie efektive kaŝita, ĉar
 
-gis al la piano, oni sidis tie efektive kaˆsita, ˆcar
+grandaj foliokreskaĵoj sur la ambaŭ
 
-grandaj foliokreskaˆoj sur la amba˘
-
-u flankoj de la instrumento formigis vere tropikan la˘
+u flankoj de la instrumento formigis vere tropikan laŭ
 
 ubon en tiu
 
-ˆci malgranda Edeno de la sinjorino.
+ĉi malgranda Edeno de la sinjorino.
 
-Estis trankvile kaj pace en la buduareto, ˆcar neniu tie sin trovis; kaj duonhela kvieta lumo sin 8.
+Estis trankvile kaj pace en la buduareto, ĉar neniu tie sin trovis; kaj duonhela kvieta lumo sin 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-vastigis tra la tuta ˆcambro. Vere, la origita lampo, pendanta de la plafono, brulis, sed tiel super ˆ
+vastigis tra la tuta ĉambro. Vere, la origita lampo, pendanta de la plafono, brulis, sed tiel super ĝi,
 
-gi,
+kiel ankaŭ
 
-kiel anka˘
+u super la kandeloj sur la skribotablo, estis koketaj ŝirmiloj. La blua silka pordokurteno
 
-u super la kandeloj sur la skribotablo, estis koketaj ˆsirmiloj. La blua silka pordokurteno
+estis tirita antaŭ
 
-estis tirita anta˘
-
-u la pordo, sed el la flankaj ˆcambroj estis a˘
+u la pordo, sed el la flankaj ĉambroj estis aŭ
 
 udata dancmuziko kaj viva interparolado;
 
-ˆcar tiun ˆci vesperon estis balo ˆce la komercegisto Breine, la sinjoro de la domo.
+ĉar tiun ĉi vesperon estis balo ĉe la komercegisto Breine, la sinjoro de la domo.
 
-La muziko silentiˆ
+La muziko silentiĝis momente, la pordokurteno ekĵetiĝis flanken, kaj sur la sojlo de la pordo sin
 
-gis momente, la pordokurteno ekˆetiˆ
+montris alta, gracia virina figuro. Kelkaj frake vestitaj sinjoroj, kun la haroj kombitaj sur la frunto kaj la klakĉapelo sub la brako, ĉirkaŭ
 
-gis flanken, kaj sur la sojlo de la pordo sin
-
-montris alta, gracia virina figuro. Kelkaj frake vestitaj sinjoroj, kun la haroj kombitaj sur la frunto kaj la klakˆcapelo sub la brako, ˆcirka˘
-
-uis ˆsin; sed ˆsi forigis ilin kun mieno de reˆ
-
-gino, anta˘
+uis ŝin; sed ŝi forigis ilin kun mieno de reĝino, antaŭ
 
 utiris rapide
 
-la kurtenon anta˘
+la kurtenon antaŭ
 
-u la pordo, kaj falis poste laca sur unu el la silkokovritaj kanapoj. ˆ
+u la pordo, kaj falis poste laca sur unu el la silkokovritaj kanapoj. Ŝia vizaĝo estis
 
-Sia vizaˆ
-
-go estis
-
-tre delikate formita kaj pala, la okuloj mallumaj, grandaj kaj radiantaj, kaj la nigraj haroj, frizitaj à la Titus, portis neniajn aliajn ornamojn, ol paro da diamantaj steloj. ˆ
-
-Sia tre dekoltita vesto, el
+tre delikate formita kaj pala, la okuloj mallumaj, grandaj kaj radiantaj, kaj la nigraj haroj, frizitaj à la Titus, portis neniajn aliajn ornamojn, ol paro da diamantaj steloj. Ŝia tre dekoltita vesto, el
 
 salmokolora atlaso kaj brodita silko, estis unu el tiuj nepriskribeblaj, majstraj tualetoj el Parizo, kie puntoj kaj bantrozetoj, faldoj kaj festonoj sin kunigis en mirinda bonordita senordeco, dum kelkaj grandegaj girlandoj da artaj rozoj faris surprize belan efikon, precipe tial, ke ili estis metitaj en la plej neimageblaj lokoj.
 
 
-Si estis bela, kiel ˆsi kuˆsis tie, lace etendita sur la kanapo, ludante kun monstra ventumilo; kaj pli bela ankora˘
+Si estis bela, kiel ŝi kuŝis tie, lace etendita sur la kanapo, ludante kun monstra ventumilo; kaj pli bela ankoraŭ
 
-u ˆsi estus, se ˆsia vizaˆ
+u ŝi estus, se ŝia vizaĝo ne havus tiun malŝateman fieran esprimon. Ŝi estis laca de
 
-go ne havus tiun malˆsateman fieran esprimon. ˆ
-
-Si estis laca de
-
-la bala muziko kaj vanila glaciaˆo, de amindumaj rigardoj kaj sengusta flataˆo de la frake vestitaj sinjoroj kaj na˘
+la bala muziko kaj vanila glaciaĵo, de amindumaj rigardoj kaj sengusta flataĵo de la frake vestitaj sinjoroj kaj naŭ
 
 uzaj salonparfumoj.
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-Si estis fiera, ˆcar ˆsi estis ˆciam kutiminta, ke oni ˆsin starigu sur piedestalon, ˆcirka˘
+Si estis fiera, ĉar ŝi estis ĉiam kutiminta, ke oni ŝin starigu sur piedestalon, ĉirkaŭ
 
-uatan de genufleksantaj kavaliroj; sed ˆsi nun estis jam tute laca de tiu ˆci adorado, ˆsi estis laca esti diino de balo.
+uatan de genufleksantaj kavaliroj; sed ŝi nun estis jam tute laca de tiu ĉi adorado, ŝi estis laca esti diino de balo.
 
-Vere, ˆsi bone sciis, ke ˆsi prezentis tre belan figuron sur la piedestalo, ˆcar ˆsi estis bela statuo; sed ˆsi sciis anka˘
+Vere, ŝi bone sciis, ke ŝi prezentis tre belan figuron sur la piedestalo, ĉar ŝi estis bela statuo; sed ŝi sciis ankaŭ
 
-u, ke oni admiradis la statuon pleje tial... ke ˆ
+u, ke oni admiradis la statuon pleje tial... ke ĝi havis veran origaĵon.
 
-gi havis veran origaˆon.
+Stella Adler — tia estis ŝia nomo — restis ne longe ne malhelpata. La pordokurteno kraketis,
 
-Stella Adler — tia estis ˆsia nomo — restis ne longe ne malhelpata. La pordokurteno kraketis,
+Stella levis senpacience siajn lacajn okulojn, sed kiam ŝi ekvidis, kiu envenis, ĝoja rideto eklumis sur
 
-Stella levis senpacience siajn lacajn okulojn, sed kiam ˆsi ekvidis, kiu envenis, ˆ
-
-goja rideto eklumis sur
-
-ˆsia bela vizaˆ
-
-go. La eniranto estis belega sinjorino de ˆcirka˘
+ŝia bela vizaĝo. La eniranto estis belega sinjorino de ĉirkaŭ
 
 u tridek jaroj, kun plena figuro kaj floranta
 
-gajema vizaˆ
+gajema vizaĝo. Ŝiaj nigraj haroj estis kunvolvitaj en pezaj plektoj super la kapo kaj ornamitaj per
 
-go. ˆ
+kufeto da blankaj plumoj kaj ruĝaj rozoj. Ŝi havis sur si veston el vinruĝa veluro kaj atlaso kun riĉa
 
-Siaj nigraj haroj estis kunvolvitaj en pezaj plektoj super la kapo kaj ornamitaj per
+garnituro da kremkoloraj puntoj. Ŝi estis sinjorino Breine, la edzino de la komercegisto Breine kaj
 
-kufeto da blankaj plumoj kaj ruˆ
+la regantino de tiu ĉi eleganta domo.
 
-gaj rozoj. ˆ
+“Mi sciis bone, ke mi vin tie ĉi trovos,” diris sinjorino Breine, sin sidigante apud sia amikino.
 
-Si havis sur si veston el vinruˆ
+“Kiel mi ĝojas, ke mi vidas vin ĉe mi tiun ĉi vesperon. Pensu nur, ke ni du ne parolis jam unu kun
 
-ga veluro kaj atlaso kun riˆca
+la dua de unu tuta longa jaro! Kaj tio estis en la bona urbo Parizo, kiam mi, post mia edziniĝo,
 
-garnituro da kremkoloraj puntoj. ˆ
-
-Si estis sinjorino Breine, la edzino de la komercegisto Breine kaj
-
-la regantino de tiu ˆci eleganta domo.
-
-“Mi sciis bone, ke mi vin tie ˆci trovos,” diris sinjorino Breine, sin sidigante apud sia amikino.
-
-“Kiel mi ˆ
-
-gojas, ke mi vidas vin ˆce mi tiun ˆci vesperon. Pensu nur, ke ni du ne parolis jam unu kun
-
-la dua de unu tuta longa jaro! Kaj tio estis en la bona urbo Parizo, kiam mi, post mia edziniˆ
-
-go,
-
-vojaˆ
-
-gis tien kun mia kara edzo, kaj vi estis ankora˘
+vojaĝis tien kun mia kara edzo, kaj vi estis ankoraŭ
 
 u en pensio. Nun ni havos ree agrablan horon por
 
 babili.”
 
-“Se ni nur ne faras maljustaˆon al viaj aliaj gastoj, Fanny.”
+“Se ni nur ne faras maljustaĵon al viaj aliaj gastoj, Fanny.”
 
-“Ne, nun mi estas absolute ekster danˆ
-
-gero, ˆcar nun la tuta bestaro estas en la manˆ
-
-gejo por
+“Ne, nun mi estas absolute ekster danĝero, ĉar nun la tuta bestaro estas en la manĝejo por
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-sin nutri, a˘
+sin nutri, aŭ
 
-u pli delikate esprimite, por vespermanˆ
+u pli delikate esprimite, por vespermanĝi. Kiam ni laste estis kune en Parizo, tio estis
 
-gi. Kiam ni laste estis kune en Parizo, tio estis
+ankaŭ
 
-anka˘
-
-u sur balo, ˆcu vi tion memoras? Tion devus patreto Breine scii, ke lia edzino veturis al opera maskobalo, dum li estis en la kolektiˆ
-
-go nacia kaj kuˆsis en Versailles! Kaj ˆcu vi ankora˘
+u sur balo, ĉu vi tion memoras? Tion devus patreto Breine scii, ke lia edzino veturis al opera maskobalo, dum li estis en la kolektiĝo nacia kaj kuŝis en Versailles! Kaj ĉu vi ankoraŭ
 
 u memoras,
 
-ke ni perdis unu la duan en la premado kaj devis reveni hejmen ˆciu aparte?”
+ke ni perdis unu la duan en la premado kaj devis reveni hejmen ĉiu aparte?”
 
-Stella ekˆ
+Stella ekĝemis kaj murmuretis duone por si mem: “Ha, jes! tiun maskobalon mi ne facile forgesos!”
 
-gemis kaj murmuretis duone por si mem: “Ha, jes! tiun maskobalon mi ne facile forgesos!”
-
-“Sed vi ne volus iom manˆ
-
-gi, Stella?”
+“Sed vi ne volus iom manĝi, Stella?”
 
 “Ne, mi dankas, mi ne estas malsata.”
 
-“Jes, malkaˆse dirate, vi ne multon perdas per tio ˆci, ˆcar tie estas nek birdo, nek fiˆso, a˘
+“Jes, malkaŝe dirate, vi ne multon perdas per tio ĉi, ĉar tie estas nek birdo, nek fiŝo, aŭ
 
-u pli ˆ
+u pli ĝuste,
 
-guste,
+estas de la ambaŭ
 
-estas de la amba˘
+u specoj. Kiel tiuj bufedoj estas tamen bonega elpensaĵo! Oni pakas kune ĉiujn
 
-u specoj. Kiel tiuj bufedoj estas tamen bonega elpensaˆo! Oni pakas kune ˆciujn
+eblajn kaj neeblajn homojn en la plej malgranda loko, oni ŝarĝas el ĉiuj eblaj kaj neeblaj pladoj sur
 
-eblajn kaj neeblajn homojn en la plej malgranda loko, oni ˆsarˆ
-
-gas el ˆciuj eblaj kaj neeblaj pladoj sur
-
-unu kaj tiu sama telero, kaj tiam oni tion manˆ
-
-gas en la plej maloportuna situacio! Sed unu glason
+unu kaj tiu sama telero, kaj tiam oni tion manĝas en la plej maloportuna situacio! Sed unu glason
 
 da vino vi povas tamen trinki?”
 
 “Ne, mi estas tiel laca, mi bezonas nur iom ripozi.”
 
-“Sur viaj la˘
+“Sur viaj laŭ
 
-uroj, jes! Ha, kian feliˆcon, a˘
+uroj, jes! Ha, kian feliĉon, aŭ
 
-u pli ˆ
+u pli ĝuste malfeliĉon, vi faris en la bala salono! Sur la
 
-guste malfeliˆcon, vi faris en la bala salono! Sur la
-
-tuta planko estas disˆetitaj koroj, kiujn la malfeliˆcaj sinjoroj perdis! Mi devos lasi ilin elbalai, anta˘
+tuta planko estas disĵetitaj koroj, kiujn la malfeliĉaj sinjoroj perdis! Mi devos lasi ilin elbalai, antaŭ
 
 u
 
-ol ni komencos danci, ˆcar alie oni povas faleti sur ili! La sinjoroj flugetis ja ˆcirka˘
+ol ni komencos danci, ĉar alie oni povas faleti sur ili! La sinjoroj flugetis ja ĉirkaŭ
 
 u vi...”
 
-“Jes, kiel muˆsoj ˆcirka˘
+“Jes, kiel muŝoj ĉirkaŭ
 
-u sukero a˘
+u sukero aŭ
 
-u teologo ˆcirka˘
+u teologo ĉirkaŭ
 
-u paroˆ
-
-ho!” diris Stella kun malˆsatema trajto ˆcirka˘
+u paroĥo!” diris Stella kun malŝatema trajto ĉirkaŭ
 
 u
 
-sia bela buˆso. “La vivopano, mia kara, estas por ili la grava demando. Sed la edziˆ
-
-goˆcasantaj sinjoroj
+sia bela buŝo. “La vivopano, mia kara, estas por ili la grava demando. Sed la edziĝoĉasantaj sinjoroj
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
 faras laboron vane! Mi volas esti amata pro mi mem kaj ne pro mia mono!”
 
-“Malsaˆ
+“Malsaĝulineto!” diris Fanny, donante al sia amikino nefortan frapon per la ventumilo: “ĉu vi
 
-gulineto!” diris Fanny, donante al sia amikino nefortan frapon per la ventumilo: “ˆcu vi
+estas do tiel malbela, aŭ
 
-estas do tiel malbela, a˘
+u ĉu vi pensas, ke la sinjoroj estas tute blindaj? mi opinias ĉiam, ke juvelo
 
-u ˆcu vi pensas, ke la sinjoroj estas tute blindaj? mi opinias ˆciam, ke juvelo
-
-estas duoble pli bela, kiam ˆ
-
-gi estas enkadrigita en oro.”
+estas duoble pli bela, kiam ĝi estas enkadrigita en oro.”
 
 “Ili estas por mi tute indiferentaj.”
 
@@ -5205,9 +3631,7 @@ gi estas enkadrigita en oro.”
 
 “Jes, sincere dirate, kara Fanny, mi estas efektive enamita; kaj kiam oni havas unu en la koro, oni ne havas lokon tie por multaj.”
 
-“Tio dependas de la konstruo de la koro. Estas koroj, kiuj estas tiel elastaj, ke en ili dudek trovus bone lokon! Sed kiel la feliˆca homo sin nomas? ˆ
-
-Cu mi lnas?”
+“Tio dependas de la konstruo de la koro. Estas koroj, kiuj estas tiel elastaj, ke en ili dudek trovus bone lokon! Sed kiel la feliĉa homo sin nomas? Ĉu mi lnas?”
 
 Stella mallevis la kapon.
 
@@ -5215,106 +3639,88 @@ Stella mallevis la kapon.
 
 “Kiaj sentimentaj kapricoj tio estas?” demandis sinjorino Breine kaj skuis la kapon. “Sed oni
 
-devigas sin ˆciam havi ion por sin turmenti! Se oni ne havas zorgojn pro pano, oni tiam faras al si zorgojn de amo! Sed ˆcu vi permesos al mi demandi...”
+devigas sin ĉiam havi ion por sin turmenti! Se oni ne havas zorgojn pro pano, oni tiam faras al si zorgojn de amo! Sed ĉu vi permesos al mi demandi...”
 
 La sinjorinoj estis interrompitaj de frizita kelnero, kiu eniris, dancante sur la pintoj de la piedoj.
 
-Kelnero Olsen estis ˆciam melankolia. Li suferis konstante doloron de kapo kaj de malfeliˆca amo, kaj amba˘
+Kelnero Olsen estis ĉiam melankolia. Li suferis konstante doloron de kapo kaj de malfeliĉa amo, kaj ambaŭ
 
-u doloroj naskiˆ
-
-gis de lia penema partoprenado en la societa vivo; ˆcar li trinkadis ˆciam grandan
+u doloroj naskiĝis de lia penema partoprenado en la societa vivo; ĉar li trinkadis ĉiam grandan
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-kvanton da restoj de vino en la nokto, kaj tio ˆci malsanigis lian kapon, kaj li vidadis multon da belaj sinjorinoj, kaj tio ˆci malsanigis lian koron. La lastajn estis permesate al li nur rigardi, sed ne tuˆsi, kaj tion li nomis “vandalaj turmentoj”, volante diri “Tantalaj turmentoj”.
+kvanton da restoj de vino en la nokto, kaj tio ĉi malsanigis lian kapon, kaj li vidadis multon da belaj sinjorinoj, kaj tio ĉi malsanigis lian koron. La lastajn estis permesate al li nur rigardi, sed ne tuŝi, kaj tion li nomis “vandalaj turmentoj”, volante diri “Tantalaj turmentoj”.
 
 
-Cu mi povas servi per io al la sinjorinoj?” demandis Olsen kun malgaja rideto, dum liaj akvobluaj okuloj glitis super la rondaj ˆsultroj de sinjorino Breine.
+Cu mi povas servi per io al la sinjorinoj?” demandis Olsen kun malgaja rideto, dum liaj akvobluaj okuloj glitis super la rondaj ŝultroj de sinjorino Breine.
 
-“Alportu al mi porcion da glaciaˆo,” diris Fanny.
+“Alportu al mi porcion da glaciaĵo,” diris Fanny.
 
-“Post kvin minutoj mi ˆ
+“Post kvin minutoj mi ĝin metos ĉe viaj piedoj, sinjorino.”
 
-gin metos ˆce viaj piedoj, sinjorino.”
-
-“Mi preferas, ke vi ˆ
-
-gin metu tie ˆci, sur la tablon!”
+“Mi preferas, ke vi ĝin metu tie ĉi, sur la tablon!”
 
 “Tuj, sinjorino, tuj.”
 
 Li fordancis. Fanny rigardis post lin kun rideto.
 
-“La interkomunikiˆ
+“La interkomunikiĝo estas infekta,” ŝi diris. “Nun la kelneroj eĉ volas esti kavaliroj.”
 
-go estas infekta,” ˆsi diris. “Nun la kelneroj eˆc volas esti kavaliroj.”
-
-“Tio estas ja tute natura,” respondis Stella, “kiam ˆciuj miaj kavaliroj volas esti kelneroj por mi!”
+“Tio estas ja tute natura,” respondis Stella, “kiam ĉiuj miaj kavaliroj volas esti kelneroj por mi!”
 
 
-Si levis la brovojn kaj apogis sian Titus-kapon al la klarebluaj silkaj kusenoj. En tiu ˆci sama minuto la pordokurteno estis ˆetita flanken, kaj la komercegisto eniris en la buduareton.
+Si levis la brovojn kaj apogis sian Titus-kapon al la klarebluaj silkaj kusenoj. En tiu ĉi sama minuto la pordokurteno estis ĵetita flanken, kaj la komercegisto eniris en la buduareton.
 
-La komercegisto Breine estis malgranda, grasa sinjoro kun maldikaj lume-brunaj haroj kaj lumebruna vangbarbo iom griza. La komercegisto, kiel ˆsajnis, ne estis en bona humoro.
+La komercegisto Breine estis malgranda, grasa sinjoro kun maldikaj lume-brunaj haroj kaj lumebruna vangbarbo iom griza. La komercegisto, kiel ŝajnis, ne estis en bona humoro.
 
-“Kiel vi fartas, sinjorinoj?” li demandis, penante doni al sia vizaˆ
-
-go komplezan esprimon.
+“Kiel vi fartas, sinjorinoj?” li demandis, penante doni al sia vizaĝo komplezan esprimon.
 
 “Ho, bonege!” respondis Stella.
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-“Estas por mi plezuro vidi, ke vi nun iom ripozas,” li diris al sia edzino. “Vi kredeble sentas vin jam tre laca esti tiel ˆetata el la brakoj de unu sinjoro al la brakoj de alia!”
+“Estas por mi plezuro vidi, ke vi nun iom ripozas,” li diris al sia edzino. “Vi kredeble sentas vin jam tre laca esti tiel ĵetata el la brakoj de unu sinjoro al la brakoj de alia!”
 
 La sinjorino ludis kun sia ventumilo kaj kantetis valson.
 
-“Vi estas, kiel ˆsajnas, en tre bona humoro,” diris Breine ofendite.
+“Vi estas, kiel ŝajnas, en tre bona humoro,” diris Breine ofendite.
 
 “Tion oni vere ne povas diri pri vi, sinjoro Breine,” rimarkis Stella ridetante.
 
-“Kontra˘
+“Kontraŭ
 
 ue, mi estas en la plej brilanta humoro...”
 
-“Ne kredu al li, Stella,” diris la sinjorino. “Mi vidas la˘
+“Ne kredu al li, Stella,” diris la sinjorino. “Mi vidas laŭ
 
 u lia nazo, ke li estas forte atakema. Li
 
-venis tien ˆci nur por aranˆ
-
-gi disputojn.”
+venis tien ĉi nur por aranĝi disputojn.”
 
 “Tiam estas plej bone sin savi per forkuro.”
 
-“Vi ja komprenas, ke mia edzino nur ˆsercas?”
+“Vi ja komprenas, ke mia edzino nur ŝercas?”
 
-“Mi devas tamen iri en la salonon. Mi ˆsuldas, jes, la dioj scias, kiel multajn dancojn, kaj se mi ne pagos miajn ˆsuldojn tiel balda˘
+“Mi devas tamen iri en la salonon. Mi ŝuldas, jes, la dioj scias, kiel multajn dancojn, kaj se mi ne pagos miajn ŝuldojn tiel baldaŭ
 
 u kiel eble, mi timas, ke miaj kreditoroj min trenos tien per forto.”
 
 
 Si foriris ridetante, lasante la edzan paron sola.
 
-“Estu tiel bona, komencu, ju pli frue, des pli bone! Ne ˆ
-
-genu vin! Mi estas preparita por la plej
+“Estu tiel bona, komencu, ju pli frue, des pli bone! Ne ĝenu vin! Mi estas preparita por la plej
 
 malbona.”
 
-“Sed, Fanny kara, mi ne diris eˆc unu vorton.”
+“Sed, Fanny kara, mi ne diris eĉ unu vorton.”
 
-“Ne, sed vi estas kolerega. Tio estas ja tute videbla la˘
+“Ne, sed vi estas kolerega. Tio estas ja tute videbla laŭ
 
 u via nazo, kiu estas pli staranta, ol
 
@@ -5322,170 +3728,134 @@ ordinare.”
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
 “Fanny!”
 
-“Mi estas tro bela tiun ˆci vesperon, ne vere?”
+“Mi estas tro bela tiun ĉi vesperon, ne vere?”
 
 “Vi estas jam tro modesta!”
 
-“Mi koketis tro multe kun la junaj sinjoroj, ne vere? mi estis tro ˆetata el la brakoj de unu sinjoro en la brakojn de alia, kiel vi vin tiel bonguste esprimis!”
+“Mi koketis tro multe kun la junaj sinjoroj, ne vere? mi estis tro ĵetata el la brakoj de unu sinjoro en la brakojn de alia, kiel vi vin tiel bonguste esprimis!”
 
 “La tuta nia edzeco estis neinterrompita dancado.”
 
 “Mi certe ne povas diri, ke mi dancis super rozoj.”
 
-“Ha, Fanny, se vi nur scius, kia turmentiˆ
+“Ha, Fanny, se vi nur scius, kia turmentiĝo estas vidi sian edzinon, prematan al la brusto de alia,
 
-go estas vidi sian edzinon, prematan al la brusto de alia,
-
-ˆcirka˘
+ĉirkaŭ
 
 uprenatan de lia brako, sin ruli en kapturnanta valso. Ho, tiuj baloj, tiuj baloj!”
 
-“Sendanka! kaj tamen ˆ
+“Sendanka! kaj tamen ĝi estis sur unu el tiuj ĉi baloj, ke vi trovis vian feliĉon! Ĉu vi memoras?
 
-gi estis sur unu el tiuj ˆci baloj, ke vi trovis vian feliˆcon! ˆ
+Tio estis ne pli ol unu kaj duono jaro antaŭ
 
-Cu vi memoras?
+ue. Tiam vi sidis tie kun bela meblita loĝejo kaj tamen
 
-Tio estis ne pli ol unu kaj duono jaro anta˘
-
-ue. Tiam vi sidis tie kun bela meblita loˆ
-
-gejo kaj tamen
-
-sen la plej belega meblo en domo — juna edzino; kaj tiam vi komencis trovi, ke esti tute sola en ok ˆcambroj kaj kuirejo ne estas tute sane por la homo. Kie tio ˆci estis tiam, kiam ni renkontis unu la duan?”
+sen la plej belega meblo en domo — juna edzino; kaj tiam vi komencis trovi, ke esti tute sola en ok ĉambroj kaj kuirejo ne estas tute sane por la homo. Kie tio ĉi estis tiam, kiam ni renkontis unu la duan?”
 
 “Jes, estis sur balo.”
 
-“Kaj kie ˆ
+“Kaj kie ĝi estis, ke vi petis mian manon?”
 
-gi estis, ke vi petis mian manon?”
-
-“Anka˘
+“Ankaŭ
 
 u sur balo.”
 
-“Tial vi havas nenian ka˘
+“Tial vi havas nenian kaŭ
 
 uzon plendi. Ni vivas bone kune.”
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-“Ho, oni vivas tre bone, kiam oni ˆciam veturas al baloj!”
+“Ho, oni vivas tre bone, kiam oni ĉiam veturas al baloj!”
 
 “Mi estas laborema edzino.”
 
-“Jes, vi manˆ
+“Jes, vi manĝas vian panon en la ŝvito de via frunto sur ĉiuj baloj de la urbo.”
 
-gas vian panon en la ˆsvito de via frunto sur ˆciuj baloj de la urbo.”
+“Ŝercu nur! Vi pentos iam vian konduton, kiam mi estos for!”
 
-“ˆ
+“Mi jam tute kutimis vidi vin forkuradi al baloj,” diris la komercegisto, nerve ludante kun la ventumilo de sia edzino, kiun ŝi estis metinta sur la tablon.
 
-Sercu nur! Vi pentos iam vian konduton, kiam mi estos for!”
-
-“Mi jam tute kutimis vidi vin forkuradi al baloj,” diris la komercegisto, nerve ludante kun la ventumilo de sia edzino, kiun ˆsi estis metinta sur la tablon.
-
-“Hodia˘
+“Hodiaŭ
 
 u vere vi superas vin mem,” diris Fanny, sin levante ofendite. La komercegisto sin levis
 
-anka˘
+ankaŭ
 
 u.
 
-“Jes, mi ne povas plu tion suferi. Tie ˆci devos fariˆ
+“Jes, mi ne povas plu tion suferi. Tie ĉi devos fariĝi alia danco!” Li prenis la ventumilon en
 
-gi alia danco!” Li prenis la ventumilon en
+ambaŭ
 
-amba˘
+u manojn kaj disrompis ĝin en du pecojn.
 
-u manojn kaj disrompis ˆ
-
-gin en du pecojn.
-
-“Vi fariˆ
-
-gas ˆciam pli kaj pli bona, mia amiko. Nun mi ne mirus, se vi komencus disrompi spegulojn
+“Vi fariĝas ĉiam pli kaj pli bona, mia amiko. Nun mi ne mirus, se vi komencus disrompi spegulojn
 
 kaj vitrojn de fenestroj.”
 
-“Mi estus sufiˆce inklina por tio ˆci.”
+“Mi estus sufiĉe inklina por tio ĉi.”
 
-“Ne ˆ
+“Ne ĝenu vin, mi petas. Mi volonte helpos al vi. Jen estas forna fero! vi povas ja komenci rompi
 
-genu vin, mi petas. Mi volonte helpos al vi. Jen estas forna fero! vi povas ja komenci rompi
+la spegulojn, dum mi ekspedos la porcelanajn vazojn kaj la malgrandaĵojn!”
 
-la spegulojn, dum mi ekspedos la porcelanajn vazojn kaj la malgrandaˆojn!”
-
-Hontigita kaj duone disarmita per la trankvileco de sia edzino, la komercegisto forˆetis la rompitan ventumilon sur la tablon kaj volis eliri, kiam la kelnero Olsen en tiu sama minuto enkondukis en la kabineton junan sinjoron.
+Hontigita kaj duone disarmita per la trankvileco de sia edzino, la komercegisto forĵetis la rompitan ventumilon sur la tablon kaj volis eliri, kiam la kelnero Olsen en tiu sama minuto enkondukis en la kabineton junan sinjoron.
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-“Estu tiel bona, la gesinjoroj estas tie ˆci.”
+“Estu tiel bona, la gesinjoroj estas tie ĉi.”
 
-Li estis altkreska, bela fra˘
+Li estis altkreska, bela fraŭ
 
-ulo kun kuraˆ
+ulo kun kuraĝa, fiera vizaĝo, buklaj lumaj haroj kaj paro da dikaj
 
-ga, fiera vizaˆ
-
-go, buklaj lumaj haroj kaj paro da dikaj
-
-blondaj lipharoj kun al tiuj aliˆ
-
-ganta pinta barbo.
+blondaj lipharoj kun al tiuj aliĝanta pinta barbo.
 
 “Mi ne malhelpas?”
 
 Breine sin returnis vive.
 
-“Georgo, vi, mia amiko? Neniel, neniel! Mia edzino kaj mi estis nur okupitaj je kelkaj mastrumaˆoj. Lasu, mi vin prezentos, mia plej bona amiko, le˘
+“Georgo, vi, mia amiko? Neniel, neniel! Mia edzino kaj mi estis nur okupitaj je kelkaj mastrumaĵoj. Lasu, mi vin prezentos, mia plej bona amiko, leŭ
 
-utenanto Georgo Felsen, ˆus reveninta
+utenanto Georgo Felsen, ĵus reveninta
 
 hejmen el la eksterlando — Fanny, mia edzino.”
 
 “Mia edzo tiel ofte parolis pri vi, ke mi vin jam tute konas.”
 
-“Estas por mi anka˘
+“Estas por mi ankaŭ
 
-u plezuro fariˆ
+u plezuro fariĝi via konato, mia sinjorino!”
 
-gi via konato, mia sinjorino!”
-
-“Mi a˘
+“Mi aŭ
 
 udis, ke vi revenis, kaj mi tiam tuj sendis al vi inviton. En ia alia vespero vi kredeble ne
 
-renkontus mian edzinon; sed tiun ˆci vesperon ˆsi estas okaze hejme, ˆcar ˆsi donas mem balon.”
+renkontus mian edzinon; sed tiun ĉi vesperon ŝi estas okaze hejme, ĉar ŝi donas mem balon.”
 
-“Ne a˘
+“Ne aŭ
 
-uskultu lin, sinjoro le˘
+uskultu lin, sinjoro leŭ
 
 utenanto, li estas nur tiel malica.”
 
-“Mi lin bone konas, mia sinjorino. Tia li cstis jam anta˘
+“Mi lin bone konas, mia sinjorino. Tia li cstis jam antaŭ
 
 u mia veturo Parizon.”
 
-“Parizon?” ekkriis Breine. “Mi pensis, ke vi estis en Italujo; mirinde, ke ni ne renkontis unu la duan en Parizo. Tie mi estis en la anta˘
+“Parizon?” ekkriis Breine. “Mi pensis, ke vi estis en Italujo; mirinde, ke ni ne renkontis unu la duan en Parizo. Tie mi estis en la antaŭ
 
 ua jaro.”
 
@@ -5495,9 +3865,7 @@ ua jaro.”
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
 Georgo sin returnis vive.
@@ -5506,216 +3874,156 @@ Georgo sin returnis vive.
 
 “Ne, kial... kial vi povas tion supozi?”
 
-“Tiu maskobalo, kiel ˆsajnas, faris eksterordinaran impreson sur vin,” diriˆs Breine.
+“Tiu maskobalo, kiel ŝajnas, faris eksterordinaran impreson sur vin,” diriŝ Breine.
 
-“Sinjoro Felsen estas tiel flamiˆ
-
-gema.”
+“Sinjoro Felsen estas tiel flamiĝema.”
 
 “Tio... tio estis nenio!”
 
-“Ne, nun mi devas fari viziton en la salono kaj ne pli longe malˆsati miajn aliajn gastojn...”
+“Ne, nun mi devas fari viziton en la salono kaj ne pli longe malŝati miajn aliajn gastojn...”
 
 “Faru al mi la honoron, danci kun mi, sinjorino.”
 
-“Malfeliˆce mi jam estas invitita; sed mi provos elzorgi por vi fra˘
+“Malfeliĉe mi jam estas invitita; sed mi provos elzorgi por vi fraŭ
 
 ulinon, kaj mi pensas, ke vi ne
 
-perdos per la ˆsanˆ
+perdos per la ŝanĝo. Ŝi estas juna, bela, kaj riĉa. La lasta eco estas ja tio, kion la plej multaj sinjoroj
 
-go. ˆ
-
-Si estas juna, bela, kaj riˆca. La lasta eco estas ja tio, kion la plej multaj sinjoroj
-
-estimas pleje. Mi revenos balda˘
+estimas pleje. Mi revenos baldaŭ
 
 u.”
 
-Felsen apena˘
+Felsen apenaŭ
 
-u a˘
+u aŭ
 
-udis ˆsiajn lastajn vortojn. Li staris en profundaj pensoj kaj vekiˆ
+udis ŝiajn lastajn vortojn. Li staris en profundaj pensoj kaj vekiĝis el sia revado
 
-gis el sia revado
+nur tiam, kiam lia amiko lin frapis sur la ŝultron kaj lin premis malsupren sur la sofon.
 
-nur tiam, kiam lia amiko lin frapis sur la ˆsultron kaj lin premis malsupren sur la sofon.
+La komercegisto, metinte siajn ambaŭ
 
-La komercegisto, metinte siajn amba˘
-
-u manojn sur la ˆsultrojn de la le˘
+u manojn sur la ŝultrojn de la leŭ
 
 utenanto, rigardis al li rekte
 
 en la okulojn.
 
-“Kio estas al vi? Kiajn rememorojn vekis tiu opera balo ˆce vi, kiam vi fariˆ
+“Kio estas al vi? Kiajn rememorojn vekis tiu opera balo ĉe vi, kiam vi fariĝis tiel ekscitita?”
 
-gis tiel ekscitita?”
-
-“Mi havis tie la plej mirindan aventuron de mia vivo. Mi tiel bone kiel fianˆciˆ
-
-gis kun fra˘
+“Mi havis tie la plej mirindan aventuron de mia vivo. Mi tiel bone kiel fianĉiĝis kun fraŭ
 
 ulino, ne
 
-vidinte eˆc ˆsian vizaˆ
-
-gon.”
+vidinte eĉ ŝian vizaĝon.”
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
 “Kion vi babilas! Kiel tio povis okazi?”
 
-“Dum mi promenadis ˆcirka˘
+“Dum mi promenadis ĉirkaŭ
 
-ue en la premado de la maskoj, mi eka˘
+ue en la premado de la maskoj, mi ekaŭ
 
-udis fra˘
+udis fraŭ
 
-ulinan voˆcon post mi,
+ulinan voĉon post mi,
 
-dirantan en pura norvega lingvo: ,,Dio, kion mi faros!” Mi min returnis kaj ekvidis gracian virinan figuron en nigra domeno kun nigra masko anta˘
+dirantan en pura norvega lingvo: ,,Dio, kion mi faros!” Mi min returnis kaj ekvidis gracian virinan figuron en nigra domeno kun nigra masko antaŭ
 
-u la vizaˆ
+u la vizaĝo. Ke ŝi estis juna kaj bela, pri tio mi estis
 
-go. Ke ˆsi estis juna kaj bela, pri tio mi estis
+tute konvinkita. La rondaj brakoj, la marmorblanka kolo, la purpuraj lipoj, kiuj vidiĝis inter la
 
-tute konvinkita. La rondaj brakoj, la marmorblanka kolo, la purpuraj lipoj, kiuj vidiˆ
+puntoj de la masko, kaj la brilantaj okuloj — ĉiuj tiuj malgrandaj ĉarmaj detaloj estis sufiĉaj por mi, por antaŭ
 
-gis inter la
-
-puntoj de la masko, kaj la brilantaj okuloj — ˆciuj tiuj malgrandaj ˆcarmaj detaloj estis sufiˆcaj por mi, por anta˘
-
-usenti ravantan tutaˆon. Mi iris kuraˆ
-
-ge anta˘
+usenti ravantan tutaĵon. Mi iris kuraĝe antaŭ
 
 uen kaj, prezentinte min mem kiel samlandulo,
 
-proponis, ke mi estos ˆsia kavaliro. ˆ
+proponis, ke mi estos ŝia kavaliro. Ŝi akceptis kun danko mian brakon: mi estis ja senmaska. Eble ŝi
 
-Si akceptis kun danko mian brakon: mi estis ja senmaska. Eble ˆsi
+konis min el Kristianio. Mian nomon ŝi ne demandis. Ni iradis ĉirkaŭ
 
-konis min el Kristianio. Mian nomon ˆsi ne demandis. Ni iradis ˆcirka˘
+ue, por retrovi ŝian amikinon,
 
-ue, por retrovi ˆsian amikinon,
-
-kiun ˆsi estis perdinta en la premado. Ili amba˘
+kiun ŝi estis perdinta en la premado. Ili ambaŭ
 
 u havis nigrajn domenojn sen iaj signoj, kaj tie nature
 
-sin trovis amaso da tiaj nigraj domenoj. Sekve ni promenadis longan tempon kune kaj prenis lokon en loˆ
+sin trovis amaso da tiaj nigraj domenoj. Sekve ni promenadis longan tempon kune kaj prenis lokon en loĝio. Ŝi estis sprita, edukita kaj aminda; mi estis duone malsobrigita de amo, ĉampano kaj
 
-gio. ˆ
+dancmuziko; kaj ni ambaŭ
 
-Si estis sprita, edukita kaj aminda; mi estis duone malsobrigita de amo, ˆcampano kaj
+u enspiradis per plenaj pulmoj la aromon de romaneco, kiu troviĝis en nia
 
-dancmuziko; kaj ni amba˘
+tuta aventuro. Mi prenis ŝian manon en mian kaj petegis ŝin levi la maskon, sed ŝi estis nemovebla.
 
-u enspiradis per plenaj pulmoj la aromon de romaneco, kiu troviˆ
+,,Ne disŝiru la misteran vualon, kiu estis ĵetita sur nian renkonton kaj kiu aldonis al ĝi ĝian ĉarmon.
 
-gis en nia
+Ni renkontiĝos en Kristianio la venontan vintron,” ŝi diris. ,,Lasu min nun iri, akompanu min nur
 
-tuta aventuro. Mi prenis ˆsian manon en mian kaj petegis ˆsin levi la maskon, sed ˆsi estis nemovebla.
-
-,,Ne disˆsiru la misteran vualon, kiu estis ˆetita sur nian renkonton kaj kiu aldonis al ˆ
-
-gi ˆ
-
-gian ˆcarmon.
-
-Ni renkontiˆ
-
-gos en Kristianio la venontan vintron,” ˆsi diris. ,,Lasu min nun iri, akompanu min nur
-
-al veturilo kaj ne penu scii, kiu mi estas, a˘
+al veturilo kaj ne penu scii, kiu mi estas, aŭ
 
 u sekvi min. Mi konfidas al via kavalireco.” Mi prenis
 
-diamantan ringon de mia malgranda fingro kaj metis ˆ
-
-gin sur ˆsian manon. ,,Per tiu ˆci ringo mi vin
+diamantan ringon de mia malgranda fingro kaj metis ĝin sur ŝian manon. ,,Per tiu ĉi ringo mi vin
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-katenas,” mi diris; ,,kiam mi vin revidos, ni disiˆ
+katenas,” mi diris; ,,kiam mi vin revidos, ni disiĝos neniam. Ĉu vi volas ĝin porti?” ,,Jes, ĉiam!”
 
-gos neniam. ˆ
-
-Cu vi volas ˆ
-
-gin porti?” ,,Jes, ˆciam!”
-
-ˆsi respondis. Kiam ˆsi estis en la veturilo, ˆsi sin klinis super min kaj kisis min sur la frunto. ,,Ni renkontos nin en Kristianio,” estis ˆsiaj lastaj vortoj. Kaj nun mi tien ˆci venis. Mi iros en teatron kaj al koncertoj, al baloj kaj vespermanˆ
-
-goj, kaj la diamanta ringo sur ˆsia mano estos la stelo, kiu
+ŝi respondis. Kiam ŝi estis en la veturilo, ŝi sin klinis super min kaj kisis min sur la frunto. ,,Ni renkontos nin en Kristianio,” estis ŝiaj lastaj vortoj. Kaj nun mi tien ĉi venis. Mi iros en teatron kaj al koncertoj, al baloj kaj vespermanĝoj, kaj la diamanta ringo sur ŝia mano estos la stelo, kiu
 
 montros al mi la vojon al la Bethlehemo de la amo.”
 
-“Tion oni povas nomi romano,” diris la komercegisto, sin levante. “Oni povus pensi, ke vi estas naskita en la kavalira tempo. Sed kien la sinjorinoj foriris? ˆ
+“Tion oni povas nomi romano,” diris la komercegisto, sin levante. “Oni povus pensi, ke vi estas naskita en la kavalira tempo. Sed kien la sinjorinoj foriris? Ĉu ni ne iros al ili?”
 
-Cu ni ne iros al ili?”
+“Mi preferus resti en paco tie ĉi. Estas tiel agrable en tiu ĉi buduaro.”
 
-“Mi preferus resti en paco tie ˆci. Estas tiel agrable en tiu ˆci buduaro.”
+“Bone, tiam mi sendos la sinjorinojn al vi. Tie ĉi estas la plejsanktejo de Fanny, tien ĉi venas nur la endediĉitaj!”
 
-“Bone, tiam mi sendos la sinjorinojn al vi. Tie ˆci estas la plejsanktejo de Fanny, tien ˆci venas nur la endediˆcitaj!”
+Kiam la komercegisto foriris, Felsen sin amuzis per rigardado de ĉiuj belaj malgrandaĵoj kaj floroj, kiuj estis dismetitaj ĉirkaŭ
 
-Kiam la komercegisto foriris, Felsen sin amuzis per rigardado de ˆciuj belaj malgrandaˆoj kaj floroj, kiuj estis dismetitaj ˆcirka˘
+ue en la plej bongusta senordeco. Oni rimarkis tuj en ĉiuj tiuj elegantaj,
 
-ue en la plej bongusta senordeco. Oni rimarkis tuj en ˆciuj tiuj elegantaj,
-
-kokete distritaj luksaˆoj la delikatan manon de edukita virino. Li haltis anta˘
+kokete distritaj luksaĵoj la delikatan manon de edukita virino. Li haltis antaŭ
 
 u la piano.
 
-“Kia bongusta aranˆ
+“Kia bongusta aranĝo,” li murmuretis. La piano en la angulo estas ĉirkaŭ
 
-go,” li murmuretis. La piano en la angulo estas ˆcirka˘
+uata de tropikaj kreskaĵoj.
 
-uata de tropikaj kreskaˆoj.
-
-Li sidiˆ
-
-gis sur la seˆ
-
-go anta˘
+Li sidiĝis sur la seĝo antaŭ
 
 u la piano kaj komencis transturnadi la foliojn en la notolibro.
 
 Li ne rimarkis, ke Fanny kaj Stella eniris.
 
-“Tie ˆci estas ja neniu,” diris Stella. “Des pli bone.”
+“Tie ĉi estas ja neniu,” diris Stella. “Des pli bone.”
 
-“Mi estas certa, ke li plaˆcos al vi,” diris Fanny vive. “Li estas juna, bela, edukita kaj eleganta.
+“Mi estas certa, ke li plaĉos al vi,” diris Fanny vive. “Li estas juna, bela, edukita kaj eleganta.
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
 Li vivis multajn jarojn en la alilando.”
 
-“Li kredeble vivis tie tiel multe, ke li nun revenis hejmen, por trovi ion, per kio li povus da˘
+“Li kredeble vivis tie tiel multe, ke li nun revenis hejmen, por trovi ion, per kio li povus daŭ
 
 urigi
 
-vivi! Li fariˆ
-
-gos kredeble unu el miaj plej varmaj adorantoj!”
+vivi! Li fariĝos kredeble unu el miaj plej varmaj adorantoj!”
 
 “Kia senhonteco!” murmuris Felsen.
 
@@ -5727,129 +4035,93 @@ nenion alian fari, ol esti la edzo de sia edzino!”
 
 “Fi, Stella!”
 
-Felsen leviˆ
+Felsen leviĝis, pala, kun kunpremitaj dentoj.
 
-gis, pala, kun kunpremitaj dentoj.
-
-“Nu,” diris Stella, irante al la tablo, “elserˆcu la pekulon, konduku lin tien ˆci kaj starigu lin en la vicon de miaj adorantoj. Li estas ja le˘
+“Nu,” diris Stella, irante al la tablo, “elserĉu la pekulon, konduku lin tien ĉi kaj starigu lin en la vicon de miaj adorantoj. Li estas ja leŭ
 
 utenanto. Eble mi povos lin uzi, por komandi la aliajn!”
 
-Felsen elpaˆsis.
+Felsen elpaŝis.
 
-“Mi estas jam tie ˆci kaj tuj, kiam mi estos prezentita, fariˆ
-
-gos por mi plezuro akcepti la deciditan
+“Mi estas jam tie ĉi kaj tuj, kiam mi estos prezentita, fariĝos por mi plezuro akcepti la deciditan
 
 por mi lokon.”
 
 
-Ce la sono de lia voˆco Stella turnis la kapon. ˆsi estis mortpala kaj apogis snvulsie al la marmora tablo. ˆ
+Ce la sono de lia voĉo Stella turnis la kapon. ŝi estis mortpala kaj apogis snvulsie al la marmora tablo. Ĝi estis li, la idealo de ŝia vivo, ŝia sekreta fianĉo, kiun ŝi nun tiel dolore insultis
 
-Gi estis li, la idealo de ˆsia vivo, ˆsia sekreta fianˆco, kiun ˆsi nun tiel dolore insultis
+kaj por ĉiam forpuŝis! Ŝi rigardis meĥanike sian manon. Feliĉe ŝi portis gantojn kun sep butonoj,
 
-kaj por ˆciam forpuˆsis! ˆ
-
-Si rigardis meˆ
-
-hanike sian manon. Feliˆce ˆsi portis gantojn kun sep butonoj,
-
-tiel la ringo estis bone kaˆsita.
+tiel la ringo estis bone kaŝita.
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
 “Pardonu, se mi vin ektimigis, miaj sinjorinoj,” diris Georgo. “Sed mi sidis tiel absorbita per la notoj, ke mi ne rimarkis vian eniron.”
 
-Sinjorino Breine saˆ
+Sinjorino Breine saĝe decidis rigardi la tutan aferon kiel ŝercon.
 
-ge decidis rigardi la tutan aferon kiel ˆsercon.
+“La situacio estas vere malagrabla,” ŝi diris ridetante. “Nun estas jam tro malfrue, por sveni. Mi faras, kiel mia amikino, kaj serĉas mian rifuĝon en la ventumilo. Kiam ĝi estas malfermita, ĝi faras
 
-“La situacio estas vere malagrabla,” ˆsi diris ridetante. “Nun estas jam tro malfrue, por sveni. Mi faras, kiel mia amikino, kaj serˆcas mian rifuˆ
+la servon de kurteno, kiu estas antaŭ
 
-gon en la ventumilo. Kiam ˆ
-
-gi estas malfermita, ˆ
-
-gi faras
-
-la servon de kurteno, kiu estas anta˘
-
-utirita, dum la vizaˆ
-
-go faras tualeton. Nu, nun mi pensas, ke
+utirita, dum la vizaĝo faras tualeton. Nu, nun mi pensas, ke
 
 
-gi plimalpli rehavas la ˆ
+gi plimalpli rehavas la ĝustan esprimon! Lasu min prezenti: leŭ
 
-gustan esprimon! Lasu min prezenti: le˘
-
-utenanto Felsen — fra˘
+utenanto Felsen — fraŭ
 
 ulino Adler...
 
-Sed, kara Stella, vi tiel tremas... Sidiˆ
+Sed, kara Stella, vi tiel tremas... Sidiĝu!”
 
-gu!”
-
-“Tio balda˘
+“Tio baldaŭ
 
 u pasos. Mi estas iom nerva.”
 
-“Mi beda˘
+“Mi bedaŭ
 
-uras,” diris Georgo, “ke mi estas la ka˘
+uras,” diris Georgo, “ke mi estas la kaŭ
 
 uzo...”
 
-“Nu,” interrompis lin Fanny, “pro puno mi vndamnas resti tie ˆci kaj flegi la fra˘
+“Nu,” interrompis lin Fanny, “pro puno mi vndamnas resti tie ĉi kaj flegi la fraŭ
 
-ulinon, ˆ
+ulinon, ĝis vi
 
-gis vi
+povos konduki ŝin, perfekte refortigitan, en la salonon. Mi devas forlasi vin. Miaj ŝuldoj de mastrino min vokas.”
 
-povos konduki ˆsin, perfekte refortigitan, en la salonon. Mi devas forlasi vin. Miaj ˆsuldoj de mastrino min vokas.”
-
-Fanny foriris. Stella sidis kun mallevitaj okuloj, Felsen staris malvarmega kaj apogis sin al la dorso de unu seˆ
-
-go. Stella levis la kapon kaj diris kun devigita trankvileco:
+Fanny foriris. Stella sidis kun mallevitaj okuloj, Felsen staris malvarmega kaj apogis sin al la dorso de unu seĝo. Stella levis la kapon kaj diris kun devigita trankvileco:
 
 “Sidigu vin, sinjoro Felsen.”
 
 “Mi dankas.”
 
-“Diru al mi, ˆcu ni parolos pri la vetero kaj blovo, a˘
+“Diru al mi, ĉu ni parolos pri la vetero kaj blovo, aŭ
 
-u ˆcu ni estos sinceraj?”
+u ĉu ni estos sinceraj?”
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-“Kiel al vi plaˆcos.”
+“Kiel al vi plaĉos.”
 
 “Nu, lasu nin esti sinceraj? Vi min abomenas, ne vere?”
 
-“Lasu nin unue konsenti, ke mi vin ne adoras, mia fra˘
+“Lasu nin unue konsenti, ke mi vin ne adoras, mia fraŭ
 
-ulino. Se mi vmprenis ˆ
-
-guste, vi timas
+ulino. Se mi vmprenis ĝuste, vi timas
 
 min pli kiel adoranton, ol kiel malamikon.”
 
-“Sed tiam mi juˆ
+“Sed tiam mi juĝis ne konante. Nun, kontraŭ
 
-gis ne konante. Nun, kontra˘
-
-ue... kontra˘
+ue... kontraŭ
 
 ue...”
 
@@ -5862,47 +4134,35 @@ ue...”
 “Sed...”
 
 
-Cu vi estos efektive sincera, fra˘
+Cu vi estos efektive sincera, fraŭ
 
 ulino?”
 
 “Mi deziras nenion pli volonte.”
 
-“Sed, trovinte, ke mi estas sufiˆce malhonta ne tuje fali sur miajn genuojn, vi eble havus la deziron meti min venkitan ˆce viaj piedoj, por poste havi la plezuron — min forpuˆsi.”
+“Sed, trovinte, ke mi estas sufiĉe malhonta ne tuje fali sur miajn genuojn, vi eble havus la deziron meti min venkitan ĉe viaj piedoj, por poste havi la plezuron — min forpuŝi.”
 
-“Sinjoro le˘
+“Sinjoro leŭ
 
-utenanto!” ekkriis Stella vive kaj levis sin de sia seˆ
-
-go.
+utenanto!” ekkriis Stella vive kaj levis sin de sia seĝo.
 
 
-Cu la gesinjoroj ion deziras?” eksonis murrmuretanta voˆco post ˆsi. ˆ
+Cu la gesinjoroj ion deziras?” eksonis murrmuretanta voĉo post ŝi. Ĝi estis la melankolia kelnero
 
-Gi estis la melankolia kelnero
+Olsen, kiu, enirinte senbrue, nun staris tie kun kapo klinita kaj kun porcio da glaciaĵo en la mano.
 
-Olsen, kiu, enirinte senbrue, nun staris tie kun kapo klinita kaj kun porcio da glaciaˆo en la mano.
-
-Stella reˆetis sin sur la seˆ
-
-gon kaj kaˆsis sian vizaˆ
-
-gon en la manoj.
+Stella reĵetis sin sur la seĝon kaj kaŝis sian vizaĝon en la manoj.
 
 “Ne, iru nur!”
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-“Mi alportis nur tiun ˆci glaciaˆon al sinjorino Breine.”
+“Mi alportis nur tiun ĉi glaciaĵon al sinjorino Breine.”
 
-“Metu ˆ
-
-gin tie ˆci sur la tablon kaj alportu al mi anka˘
+“Metu ĝin tie ĉi sur la tablon kaj alportu al mi ankaŭ
 
 u unu porcion,” diris Georgo senpacience.
 
@@ -5912,13 +4172,13 @@ u unu porcion,” diris Georgo senpacience.
 
 “Ne.”
 
-Stella sidis da˘
+Stella sidis daŭ
 
-urige kun sia buklita Titus-kapo en la manoj; ˆsia blanka kolo estis fleksita, kaj parto
+urige kun sia buklita Titus-kapo en la manoj; ŝia blanka kolo estis fleksita, kaj parto
 
-de la delikate formita orelo rigardetis el la grandaj salmokoloraj rozoj, kiuj estis alfortikigitaj sur ˆsia ˆsultro. Georgo sentis, ke li estis tro kruda.
+de la delikate formita orelo rigardetis el la grandaj salmokoloraj rozoj, kiuj estis alfortikigitaj sur ŝia ŝultro. Georgo sentis, ke li estis tro kruda.
 
-“Fra˘
+“Fraŭ
 
 ulino!”
 
@@ -5926,152 +4186,94 @@ ulino!”
 Si relevis la kapon kun la malnova fiera esprimo en la mallumaj okuloj.
 
 
-Cu vi havas ankora˘
+Cu vi havas ankoraŭ
 
 u ion nediritan?”
 
-“Mi estis tro ekflamiˆ
+“Mi estis tro ekflamiĝa, mi estis rapidema, mi volus nur...”
 
-ga, mi estis rapidema, mi volus nur...”
-
-“Vi volus nur pagi mokon per moko kaj min humiligi. Gratulu vin mem, le˘
+“Vi volus nur pagi mokon per moko kaj min humiligi. Gratulu vin mem, leŭ
 
 utenanto Felsen, vi
 
 atingis perfekte vian celon!”
 
-“Fra˘
+“Fraŭ
 
 ulino!”
 
-“Mi kuraˆ
+“Mi kuraĝis preni vin por ĉasisto de edziĝo, vi kuraĝis ĵeti en mian vizaĝon, ke mi estas senkora
 
-gis preni vin por ˆcasisto de edziˆ
-
-go, vi kuraˆ
-
-gis ˆeti en mian vizaˆ
-
-gon, ke mi estas senkora
-
-koketulino, kiu sin amuzas per enjungado de malfeliˆcaj amantoj al sia veturilo de triumfo. ˆ
-
-Cu ni
+koketulino, kiu sin amuzas per enjungado de malfeliĉaj amantoj al sia veturilo de triumfo. Ĉu ni
 
 nun estas kvitaj?”
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
 “Mi povas nenion diri por mia pravigo.”
 
-“Mi povus eble diri multe por la mia, sed mi ne scias vere, kiel ni tiun ˆci interparolon komencis, kaj mi scias ankora˘
+“Mi povus eble diri multe por la mia, sed mi ne scias vere, kiel ni tiun ĉi interparolon komencis, kaj mi scias ankoraŭ
 
-u pli malmulte, kial ni ˆ
-
-gin... da˘
+u pli malmulte, kial ni ĝin... daŭ
 
 urigus.”
 
-“Jes, vi estas prava, fra˘
+“Jes, vi estas prava, fraŭ
 
 ulino. Mia efektiva intenco estis inviti vin por la sekvanta danco.”
 
-“Mi dankas. En tiu ˆci minuto mi estas tiel laca, ke mi devas iom ripozi.”
+“Mi dankas. En tiu ĉi minuto mi estas tiel laca, ke mi devas iom ripozi.”
 
 “Tiam mi vin ne pli longe maloportunos.”
 
 Li salutis malvarme kaj eniris rapide en la salonon.
 
-Stella leviˆ
+Stella leviĝis. Kiam li estis ekster la pordo, ŝi falis sur la sofon, ĵetis sin en unu angulon kaj kaŝis la kapon en la klarbluaj silkaj kusenoj.
 
-gis. Kiam li estis ekster la pordo, ˆsi falis sur la sofon, ˆetis sin en unu angulon kaj kaˆsis la kapon en la klarbluaj silkaj kusenoj.
+Multaj kaj doloraj pensoj trairis la kapon de Stella, dum ŝi kuŝis tie kun la vizaĝo enpremita en
 
-Multaj kaj doloraj pensoj trairis la kapon de Stella, dum ˆsi kuˆsis tie kun la vizaˆ
+la silkaj kusenoj. Tio estis do la unua renkonto, kiun ŝi en sia fantazio tiel bele elpentris al si mem, kaj tamen — la ŝuldo estis ja ŝia propra. Sed eble li eĉ ne memoris ilian malgrandan aventuron, —
 
-go enpremita en
+kaj ŝi, kiu konsideradis tiun ĉi ringon, kiun li metis sur ŝian fingron, kiel ringon de fianĉiĝo, ŝi, kiu
 
-la silkaj kusenoj. Tio estis do la unua renkonto, kiun ˆsi en sia fantazio tiel bele elpentris al si mem, kaj tamen — la ˆsuldo estis ja ˆsia propra. Sed eble li eˆc ne memoris ilian malgrandan aventuron, —
+tiel ame flegis la puran floron de sia unua amo kaj ĝin nutris per sia revado... kia malsaĝulino ŝi
 
-kaj ˆsi, kiu konsideradis tiun ˆci ringon, kiun li metis sur ˆsian fingron, kiel ringon de fianˆciˆ
+estis! Kaj ŝi povis vere kredi, ke en nia proza tempo iom da poezio ankoraŭ
 
-go, ˆsi, kiu
+u povus ekzisti! Ŝi leviĝis,
 
-tiel ame flegis la puran floron de sia unua amo kaj ˆ
+kaj, detirinte la gantojn, ŝi longan tempon rigardis la ringon. Ŝia amo estis profunda kaj pura, kiel
 
-gin nutris per sia revado... kia malsaˆ
+tiu ĉi diamanto. En ties kvieta fajro kuŝis mira sorĉo, ĉar ĝi pruntis sian brilon el la poezio de la
 
-gulino ˆsi
+animo. Tiun ĉi vesperon ĝi ne brilis kiel kutime. Eble la roso en ŝiaj okuloj kaŭ
 
-estis! Kaj ˆsi povis vere kredi, ke en nia proza tempo iom da poezio ankora˘
-
-u povus ekzisti! ˆ
-
-Si leviˆ
-
-gis,
-
-kaj, detirinte la gantojn, ˆsi longan tempon rigardis la ringon. ˆ
-
-Sia amo estis profunda kaj pura, kiel
-
-tiu ˆci diamanto. En ties kvieta fajro kuˆsis mira sorˆco, ˆcar ˆ
-
-gi pruntis sian brilon el la poezio de la
-
-animo. Tiun ˆci vesperon ˆ
-
-gi ne brilis kiel kutime. Eble la roso en ˆsiaj okuloj ka˘
-
-uzis, ke ˆ
-
-gia brilo
+uzis, ke ĝia brilo
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-perdiˆ
+perdiĝis. Nun ĝi estis nur la lasta larmo sur la tombo de ŝia amo!
 
-gis. Nun ˆ
+“Sed li neniam scios, ke mi estas tiu, kiun li renkontis en la balo,” ŝi murmuretis. Ŝi ja tenis en
 
-gi estis nur la lasta larmo sur la tombo de ˆsia amo!
+sia mano la ŝlosilon de la enigmo, ŝlosilon, pri kiu ŝi kredis, ke ĝi malfermos al ŝi la teran paradizon.
 
-“Sed li neniam scios, ke mi estas tiu, kiun li renkontis en la balo,” ˆsi murmuretis. ˆ
-
-Si ja tenis en
-
-sia mano la ˆslosilon de la enigmo, ˆslosilon, pri kiu ˆsi kredis, ke ˆ
-
-gi malfermos al ˆsi la teran paradizon.
-
-Neniu ˆ
-
-gin vidis, des pli bone, eˆc ne Fanny.
+Neniu ĝin vidis, des pli bone, eĉ ne Fanny.
 
 “For, for!”
 
 
-Si kuris al la fenestro, por ˆeti la ringon sur la straton, sed ˆsi sin detenis. La malgranda vipuro tiel fortike enmordiˆ
+Si kuris al la fenestro, por ĵeti la ringon sur la straton, sed ŝi sin detenis. La malgranda vipuro tiel fortike enmordiĝis en ŝian koron, ke ŝi ne povis suferi, ke ĝi estu dispremata sub la piedoj de
 
-gis en ˆsian koron, ke ˆsi ne povis suferi, ke ˆ
+la preterirantoj. Kiam ŝi revenis de la fenestro, ŝia rigardo falis okaze sur la porcion da glaciaĵo, kiu staris sur la tablo, kaj tiam subite venis al ŝi ideo. Li petis ja la kelneron alporti al li porcion da glaciaĵo; ŝi lasos lin ricevi ĝin — kune kun la ringo. Ŝi sin sidigis apud la skribotablo, kaj iom
 
-gi estu dispremata sub la piedoj de
-
-la preterirantoj. Kiam ˆsi revenis de la fenestro, ˆsia rigardo falis okaze sur la porcion da glaciaˆo, kiu staris sur la tablo, kaj tiam subite venis al ˆsi ideo. Li petis ja la kelneron alporti al li porcion da glaciaˆo; ˆsi lasos lin ricevi ˆ
-
-gin — kune kun la ringo. ˆ
-
-Si sin sidigis apud la skribotablo, kaj iom
-
-pensinte, ˆsi skribis la sekvantajn liniojn:
+pensinte, ŝi skribis la sekvantajn liniojn:
 
 Tiun signon portu
 
@@ -6081,333 +4283,227 @@ En mistero restu
 
 La nomo mia!
 
-Kunvolvinte la papereton, ˆsi ˆsovis la ringon super ˆ
+Kunvolvinte la papereton, ŝi ŝovis la ringon super ĝin kaj enpremis ĝin en la glaciaĵon. Ŝi lasis la
 
-gin kaj enpremis ˆ
-
-gin en la glaciaˆon. ˆ
-
-Si lasis la
-
-telereton stari sur la tablo kaj eniris en la salonon, por elserˆci la kelneron.
+telereton stari sur la tablo kaj eniris en la salonon, por elserĉi la kelneron.
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-Momenton post la eliro de Stella Fanny eniris en la kabineton, pri kiu la kelnero Olsen diris al ˆsi, ke tie la glaciaˆo staras sur la tablo. ˆ
+Momenton post la eliro de Stella Fanny eniris en la kabineton, pri kiu la kelnero Olsen diris al ŝi, ke tie la glaciaĵo staras sur la tablo. Ĵus kiam ŝi volis porti la kuleron al sia buŝo, ŝi rimarkis
 
-Jus kiam ˆsi volis porti la kuleron al sia buˆso, ˆsi rimarkis
+la papereton kun la ringo, elprenis ĝin el la glaciaĵo kaj legis la versaĵon. Traleginte ĝin multajn
 
-la papereton kun la ringo, elprenis ˆ
+fojojn, pensinte pri la afero kaj skuinte konfuzite la kapon, sinjorino Breine metis la ringon sur sian fingron, prenis la glaciaĵan telereton en la manon kaj iris en la manĝejon al la kelnero.
 
-gin el la glaciaˆo kaj legis la versaˆon. Traleginte ˆ
-
-gin multajn
-
-fojojn, pensinte pri la afero kaj skuinte konfuzite la kapon, sinjorino Breine metis la ringon sur sian fingron, prenis la glaciaˆan telereton en la manon kaj iris en la manˆ
-
-gejon al la kelnero.
-
-“Kiu donis al vi tiun ˆci glaciaˆon?”
+“Kiu donis al vi tiun ĉi glaciaĵon?”
 
 “La kuiristino,” li respondis kun sia kutima melankolia rideto.
 
-“Ne, li scias nenion,” pensis Fanny. “ ˆ
+“Ne, li scias nenion,” pensis Fanny. “ Ĉu ĝi staras longan tempon en la kabineto?”
 
-Cu ˆ
+“Mallonge, sinjorino. La bela leŭ
 
-gi staras longan tempon en la kabineto?”
+utenanto — mi pensas, ke li estas nomata Felsen — petis min ĝin
 
-“Mallonge, sinjorino. La bela le˘
+meti tien. Li tiel fervoris, ke mi foriru, kaj sendis min serĉi por li mem porcion da glaciaĵo; sed jam nenio restis.”
 
-utenanto — mi pensas, ke li estas nomata Felsen — petis min ˆ
-
-gin
-
-meti tien. Li tiel fervoris, ke mi foriru, kaj sendis min serˆci por li mem porcion da glaciaˆo; sed jam nenio restis.”
-
-“Li povas ricevi tiun ˆci.”
+“Li povas ricevi tiun ĉi.”
 
 
-Cu mi ˆ
+Cu mi ĝin devas porti al li?”
 
-gin devas porti al li?”
+“Ne, mi ĝin faros mem. Servu vi la limonadon al la gastoj.”
 
-“Ne, mi ˆ
-
-gin faros mem. Servu vi la limonadon al la gastoj.”
-
-“Nu,” pensis Fanny, “donaco de Felsen! Delikata ˆ
-
-gentileco! Sed post tiel mallonga konateco! ˆ
-
-Gi
+“Nu,” pensis Fanny, “donaco de Felsen! Delikata ĝentileco! Sed post tiel mallonga konateco! Ĝi
 
 estas nature pro mia edzo. Mi eniros, por lin danki en ia delikata maniero, kaj mi ne metos la ganton, por ke li vidu, ke mi ricevis la ringon.”
 
 
-Si eniris en la salonon kaj alproksimiˆ
-
-gis al Felsen, kiu staris sola en unu angulo de la ˆcambro.
+Si eniris en la salonon kaj alproksimiĝis al Felsen, kiu staris sola en unu angulo de la ĉambro.
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-“Vi deziris glaciaˆon, diris la kelnero. Permesu al via humila servantino doni ˆ
-
-gin propramane al
+“Vi deziris glaciaĵon, diris la kelnero. Permesu al via humila servantino doni ĝin propramane al
 
 vi.”
 
 “Vi estas tro bonega!”
 
 
-Si anta˘
+Si antaŭ
 
-uportis al li kokete la glaciaˆon kaj lasis samtempe la diamanton ekbrili. Li ektremis kaj
+uportis al li kokete la glaciaĵon kaj lasis samtempe la diamanton ekbrili. Li ektremis kaj
 
-preska˘
+preskaŭ
 
-u faligis la telereton, dum liaj okuloj ripozis sur la ekbrilinta ˆstono. Neniaj duboj plu! Li trovis la ringon; sed la posedantino, la sekreta adoratino de liaj revoj, estas la edzino de lia plej bona amiko! Ho, tio estis terura!
+u faligis la telereton, dum liaj okuloj ripozis sur la ekbrilinta ŝtono. Neniaj duboj plu! Li trovis la ringon; sed la posedantino, la sekreta adoratino de liaj revoj, estas la edzino de lia plej bona amiko! Ho, tio estis terura!
 
-“Vi rigardas mian ringon,” diris Fanny kun fripona rideto. “ ˆ
+“Vi rigardas mian ringon,” diris Fanny kun fripona rideto. “ Ĝi estas bela, ne vere?”
 
-Gi estas bela, ne vere?”
-
-“Jes... jes... ˆ
-
-gi estas... tre bela.”
+“Jes... jes... ĝi estas... tre bela.”
 
 
 Gi estas memoro de unu amiko, kiu estas al mi tre kara, kvankam mi lnas nur mallongan
 
-tempon. Mi konservos ˆciam tiun ˆci memoraˆon, kaj mi ˆciam ˆ
-
-gin alte ˆsatos,” ˆsi diris, forirante kun
+tempon. Mi konservos ĉiam tiun ĉi memoraĵon, kaj mi ĉiam ĝin alte ŝatos,” ŝi diris, forirante kun
 
 koketa klineto de la kapo.
 
 Felsen staris tute surdigita kun la telereto en la mano.
 
-Dume Stella estis irinta al la kelnero kaj petinta lin doni la glaciaˆon al Felsen.
+Dume Stella estis irinta al la kelnero kaj petinta lin doni la glaciaĵon al Felsen.
 
-“Li ˆ
+“Li ĝin jam ricevis,” diris Olsen. “Li staras kun ĝi en la mano. Jen li estas.”
 
-gin jam ricevis,” diris Olsen. “Li staras kun ˆ
-
-gi en la mano. Jen li estas.”
-
-Li estis prava. Felsen tenis la telereton en la mano kaj ˆsajnis esti ekscitita. Fanny staris apude kaj parolis vive kun li. Io brilis forte sur ˆsia mano. ˆ
-
-Si portis ordinare nur sian fianˆciˆ
-
-gan ringon.
+Li estis prava. Felsen tenis la telereton en la mano kaj ŝajnis esti ekscitita. Fanny staris apude kaj parolis vive kun li. Io brilis forte sur ŝia mano. Ŝi portis ordinare nur sian fianĉiĝan ringon.
 
 Kion tio signifas?
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-Nun ˆsi forlasis lin kaj iris al la buduaro. ˆ
+Nun ŝi forlasis lin kaj iris al la buduaro. Ŝi estis haltigita sur la vojo de paro da kavaliroj. Stella
 
-Si estis haltigita sur la vojo de paro da kavaliroj. Stella
-
-preterglitis tien nerimarkita kaj lokis sin post la piano, kie ˆsi sidis, kaˆsata de la ˆcirka˘
+preterglitis tien nerimarkita kaj lokis sin post la piano, kie ŝi sidis, kaŝata de la ĉirkaŭ
 
 ustarantaj
 
-grupoj da kreskaˆoj. Momenton post tio eniris Fanny, kaj, starante sub la lustro, ˆsi lasis la ringon ekbrili kaj admiradis ˆ
-
-gin. Stella rigardadis ˆsin tra la kreskaˆoj.
+grupoj da kreskaĵoj. Momenton post tio eniris Fanny, kaj, starante sub la lustro, ŝi lasis la ringon ekbrili kaj admiradis ĝin. Stella rigardadis ŝin tra la kreskaĵoj.
 
 Jes, estis tute certe.
 
 
-Gi estas ˆsia ringo; sed kiel Fanny ˆ
-
-gin ricevis?
+Gi estas ŝia ringo; sed kiel Fanny ĝin ricevis?
 
 
-Cu li vere ˆ
+Cu li vere ĝin senpere
 
-gin senpere
+fordonacis, kiel senvaloran objekton? Fanny estis tiel profundigita en la konsideradon de la ringo, ke ŝi ne rimarkis la eniron de sia edzo.
 
-fordonacis, kiel senvaloran objekton? Fanny estis tiel profundigita en la konsideradon de la ringo, ke ˆsi ne rimarkis la eniron de sia edzo.
-
-“Nu, Fanjo, ˆcu vi estas tute sola?” diris la komercegisto. “ ˆ
-
-Cu vi estas ankora˘
+“Nu, Fanjo, ĉu vi estas tute sola?” diris la komercegisto. “ Ĉu vi estas ankoraŭ
 
 u kolera?”
 
-Li prenis ˆsian manon, kiun ˆsi penis fortiri.
+Li prenis ŝian manon, kiun ŝi penis fortiri.
 
-“Vi ja scias, ke se mi estas anka˘
+“Vi ja scias, ke se mi estas ankaŭ
 
-u iafoje iom,viva kaj ˆaluza, tio estas ˆcar mi vin tiel amas kaj ˆcar
+u iafoje iom,viva kaj ĵaluza, tio estas ĉar mi vin tiel amas kaj ĉar
 
-mi timas, mi maljuna urso, ke mi ne povas fari vin tiel feliˆca, kiel vi meritas.”
+mi timas, mi maljuna urso, ke mi ne povas fari vin tiel feliĉa, kiel vi meritas.”
 
-Li karesis ˆsian manon, sed subite ektremis.
+Li karesis ŝian manon, sed subite ektremis.
 
 “Kia... kia ringo estas tio?”
 
 
-Gi... ˆ
+Gi... ĝi estas anonima donaco,” respondis Fanny iom konfuzite.
 
-gi estas anonima donaco,” respondis Fanny iom konfuzite.
-
-“Kiu ˆ
-
-gin donis al vi?”
+“Kiu ĝin donis al vi?”
 
 “Oni ne povas koni la donanton de anonimaj donacoj,” diris Fanny petole.
 
-“Sed mi lnas. ˆ
-
-Cu diri al vi tiun nomon?”
+“Sed mi lnas. Ĉu diri al vi tiun nomon?”
 
 “Vi scias do?”
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-Gi estas Georgo Felsen. Mi scias ˆcion.”
+Gi estas Georgo Felsen. Mi scias ĉion.”
 
-Stella sidis, kiel falinta el nuboj. ˆ
+Stella sidis, kiel falinta el nuboj. Ĉu Felsen vere estas enamita en Fanny’n, kaj ĉu li, ne oferante
 
-Cu Felsen vere estas enamita en Fanny’n, kaj ˆcu li, ne oferante
+eĉ unu solan penson al ilia renkonto, ne penante elserĉi, el kie la ringo venis, senpere ĝin metis sur
 
-eˆc unu solan penson al ilia renkonto, ne penante elserˆci, el kie la ringo venis, senpere ˆ
+ŝian fingron? Aŭ
 
-gin metis sur
+u ĉu Fanny trovis la ringon kaj metis ĝin sur la fingron, por pensigi lin, ke ŝi estas la
 
-ˆsian fingron? A˘
-
-u ˆcu Fanny trovis la ringon kaj metis ˆ
-
-gin sur la fingron, por pensigi lin, ke ˆsi estas la
-
-elektita? Sed ne, tio ˆci estis malsaˆ
-
-ga penso. Fanny nenion sciis pri la historio de la ringo, ˆsi neniam
+elektita? Sed ne, tio ĉi estis malsaĝa penso. Fanny nenion sciis pri la historio de la ringo, ŝi neniam
 
 
-gin vidis. Oni povus freneziˆ
+gin vidis. Oni povus freneziĝi.
 
-gi.
+La komercegisto falis malespere sur seĝon.
 
-La komercegisto falis malespere sur seˆ
-
-gon.
-
-“Kaj ˆ
-
-gi estas mia plej bona amiko kaj mia propra edzino, kiuj min trompas!”
+“Kaj ĝi estas mia plej bona amiko kaj mia propra edzino, kiuj min trompas!”
 
 “Jes, la edzinoj de aliaj homoj tute ja ne povas havi intereson vin trompi!” diris Fanny trankvile.
 
-“Ne elturnu vin per malkaraj ˆsercoj! mi scias nun ˆciujn viajn sekretojn. Vi volas eble nei, ke vi estis sen mia scio en la opera balo en Parizo?”
+“Ne elturnu vin per malkaraj ŝercoj! mi scias nun ĉiujn viajn sekretojn. Vi volas eble nei, ke vi estis sen mia scio en la opera balo en Parizo?”
 
 “Ha, Stella babilis?”
 
-“Stella nenion diris, sed tiu ˆci malfeliˆca ringo malfermis miajn okulojn kaj montris al mi, kiel facilanime kaj mensoge vi agis.”
+“Stella nenion diris, sed tiu ĉi malfeliĉa ringo malfermis miajn okulojn kaj montris al mi, kiel facilanime kaj mensoge vi agis.”
 
-“Diru al mi, kara Breine, ˆcu vi efektive ne trinkis tro multe post la manˆ
-
-go?”
+“Diru al mi, kara Breine, ĉu vi efektive ne trinkis tro multe post la manĝo?”
 
 “Ho, Fanny, Fanny, kiel vi povas esti tiel kruela?”
 
-“Pro Dio, Breine, mi ne bone komprenas, kion mi faris. Ni devas trovi sinjoron Felsen, li klarigos al ni ˆcion.”
+“Pro Dio, Breine, mi ne bone komprenas, kion mi faris. Ni devas trovi sinjoron Felsen, li klarigos al ni ĉion.”
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-En tiu minuto envenis la kelnero Olsen, por sciigi, ke la dancado komenciˆ
-
-gis kaj ke oni demandas
+En tiu minuto envenis la kelnero Olsen, por sciigi, ke la dancado komenciĝis kaj ke oni demandas
 
 pri la gemastroj.
 
 
 Cu sinjoro Felsen estas tie?”
 
-“Ne, li prenis sian superveston kaj forlasis la balon anta˘
+“Ne, li prenis sian superveston kaj forlasis la balon antaŭ
 
 u kelkaj minutoj,” diris Olsen.
 
-“Ne dirinte adia˘
+“Ne dirinte adiaŭ
 
-u al mi! Sed kion do signifas ˆcio ˆci?” murmuris Fanny.
+u al mi! Sed kion do signifas ĉio ĉi?” murmuris Fanny.
 
-La interparolado estis interrompita de bela kavaliro, al kiu la sinjorino estis promesinta la unuan dancon post la vespermanˆ
+La interparolado estis interrompita de bela kavaliro, al kiu la sinjorino estis promesinta la unuan dancon post la vespermanĝo. Fanny prenis lian brakon kaj eniris en la salonon.
 
-go. Fanny prenis lian brakon kaj eniris en la salonon.
+La komercegisto ripozis, tute dispremita, en sia apoga seĝo.
 
-La komercegisto ripozis, tute dispremita, en sia apoga seˆ
+Stella sidis post la piano kaj ploris. El la salono sonis danca muziko, ridado kaj ŝovado de piedoj.
 
-go.
+“Jes, ĝi estas efektive animita balo kaj luksa vespermanĝo, kiujn komercegisto Breine donas tiun
 
-Stella sidis post la piano kaj ploris. El la salono sonis danca muziko, ridado kaj ˆsovado de piedoj.
+ĉi vesperon,” li ĝemis. “Tiel vigla dancado daŭ
 
-“Jes, ˆ
+uriĝas tie interne, kaj tamen la komercegisto mem
 
-gi estas efektive animita balo kaj luksa vespermanˆ
+sidas tie ĉi sur la ruinoj de sia feliĉo!”
 
-go, kiujn komercegisto Breine donas tiun
-
-ˆci vesperon,” li ˆ
-
-gemis. “Tiel vigla dancado da˘
-
-uriˆ
-
-gas tie interne, kaj tamen la komercegisto mem
-
-sidas tie ˆci sur la ruinoj de sia feliˆco!”
-
-Li kaˆsis la vizaˆ
-
-gon en siajn manojn.
+Li kaŝis la vizaĝon en siajn manojn.
 
 
-Cu ekzistas en la mondo pli malfeliˆca homo ol mi?” li ˆ
-
-gemis la˘
+Cu ekzistas en la mondo pli malfeliĉa homo ol mi?” li ĝemis laŭ
 
 ute.
 
-Mola mano estis metita sur lian ˆsultron. Stella staris apud lia flanko.
+Mola mano estis metita sur lian ŝultron. Stella staris apud lia flanko.
 
-“Ekzistas ankora˘
+“Ekzistas ankoraŭ
 
-u unu alia,” ˆsi diris.
+u unu alia,” ŝi diris.
 
 
-Cu vi estas anka˘
+Cu vi estas ankaŭ
 
-u malfeliˆca, fra˘
+u malfeliĉa, fraŭ
 
 ulino?”
 
@@ -6415,120 +4511,84 @@ ulino?”
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
 “Sed vi ne havas edzinon, kiu vin trompas.”
 
-“Ne, sed unu kaj tiu sama homo estas la ka˘
+“Ne, sed unu kaj tiu sama homo estas la kaŭ
 
-uzo de nia malfeliˆco.”
+uzo de nia malfeliĉo.”
 
 “Felsen?”
 
-“Jes. Mi lin amis tiel profunde, tiel kore, kaj nun li min forpuˆsis kaj forgesis pro Fanny, kaj ˆcio tio post konateco de nur duono da horo. ˆ
+“Jes. Mi lin amis tiel profunde, tiel kore, kaj nun li min forpuŝis kaj forgesis pro Fanny, kaj ĉio tio post konateco de nur duono da horo. Ĉio estas tiel freneze malsaĝa, ke mia kapo preskaŭ
 
-Cio estas tiel freneze malsaˆ
-
-ga, ke mia kapo preska˘
-
-u turniˆ
-
-gas.”
+u turniĝas.”
 
 “Ili konas unu la duan jam pli ol unu jaron. Mi estas certa pri tio.”
 
-“Edzinigita virino — kia senfunda malta˘
+“Edzinigita virino — kia senfunda maltaŭ
 
 ugeco!”
 
 
 Gi estas la francaj ideoj. Sed kion vi pensas fari?”
 
-“Mi? mi almena˘
+“Mi? mi almenaŭ
 
-u neniam edziniˆ
+u neniam edziniĝos!”
 
-gos!”
+“Mi ankaŭ
 
-“Mi anka˘
-
-u neniam faros ˆ
-
-gin plu,” diris la komercegisto. “Mi petos eksedziˆ
-
-gon.”
+u neniam faros ĝin plu,” diris la komercegisto. “Mi petos eksedziĝon.”
 
 “Sed eble Fanny estas senkulpa?”
 
-“Ne, mi scias, kiel facilanime ˆsi komencis tiun ˆci rilaton, kaj mi neniam povas havi plu konfidon al ˆsi.”
+“Ne, mi scias, kiel facilanime ŝi komencis tiun ĉi rilaton, kaj mi neniam povas havi plu konfidon al ŝi.”
 
 
-Cio povos fariˆ
-
-gi ankora˘
+Cio povos fariĝi ankoraŭ
 
 u bona, sinjoro.”
 
 “Neniam, neniam.”
 
-Li donis al ˆsi signon, ke ˆsi sidiˆ
-
-gu. ˆ
-
-Si sin sidigis kontra˘
+Li donis al ŝi signon, ke ŝi sidiĝu. Ŝi sin sidigis kontraŭ
 
 u li.
 
-“Diru al mi, ˆcu mi ne estas sufiˆce maljuna, por povi esti via patro?”
+“Diru al mi, ĉu mi ne estas sufiĉe maljuna, por povi esti via patro?”
 
 “Mi vin ne komprenas...”
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-“Mi opinias, ke ni amba˘
+“Mi opinias, ke ni ambaŭ
 
-u staras tute sole en la mondo. Vi ne havas plu gepatrojn. ˆ
+u staras tute sole en la mondo. Vi ne havas plu gepatrojn. Ĉu vi ne volus
 
-Cu vi ne volus
+fariĝi mia adopta filino?”
 
-fariˆ
+“Tiu ĉi propono estas tiel subita, ke mi trovas, ke ni ambaŭ
 
-gi mia adopta filino?”
+u devas precize pripensi ĝin.”
 
-“Tiu ˆci propono estas tiel subita, ke mi trovas, ke ni amba˘
+Sinjorino Breine dume venis el la salono kaj, vidante sian edzon kaj Stella’n en viva kaj konfida interparolado, stariĝis en la mezo de la ĉambro.
 
-u devas precize pripensi ˆ
+“Vidu,” daŭ
 
-gin.”
-
-Sinjorino Breine dume venis el la salono kaj, vidante sian edzon kaj Stella’n en viva kaj konfida interparolado, stariˆ
-
-gis en la mezo de la ˆcambro.
-
-“Vidu,” da˘
-
-urigis la komercegisto, “kiam la eksedziˆ
-
-go kun Fanny estos atingita, mi sentos min
+urigis la komercegisto, “kiam la eksedziĝo kun Fanny estos atingita, mi sentos min
 
 mem tiel sola.”
 
 
-Cu ni nun eksedziˆ
+Cu ni nun eksedziĝos!” pensis Fanny.
 
-gos!” pensis Fanny.
-
-“Kiel feliˆca mi estus tiam, se amika anˆ
-
-gelo volus vivigi mian malplenan hejmon kaj flegi min en
+“Kiel feliĉa mi estus tiam, se amika anĝelo volus vivigi mian malplenan hejmon kaj flegi min en
 
 la maljunaj tagoj.”
 
@@ -6538,286 +4598,224 @@ Fanny staris kolere kaj ludis kun sia ventumilo.
 
 Stella donis al li sian manon.
 
-“Estos ˆciam agrable al mi, se mi iel povos helpi al via feliˆco, sed...”
+“Estos ĉiam agrable al mi, se mi iel povos helpi al via feliĉo, sed...”
 
-“Ho, ne faru al vi penojn,” diris Fanny, rapide aperante. “Mi liveros mem al li la feliˆcon, kiun li bezonas.”
+“Ho, ne faru al vi penojn,” diris Fanny, rapide aperante. “Mi liveros mem al li la feliĉon, kiun li bezonas.”
 
 Fanny sin turnis vive kaj kolere al sia amikino:
 
-“Vi, Stella, vi estis do la serpento en mia edzeca paradizo? ˆ
-
-Gi estas tial vi, kiu elpensis mi ne
+“Vi, Stella, vi estis do la serpento en mia edzeca paradizo? Ĝi estas tial vi, kiu elpensis mi ne
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-scias kiel malhonoran historion pri mi kaj Felsen, kiun mi tamen tiun ˆci vesperon vidas la unuan fojon anta˘
+scias kiel malhonoran historion pri mi kaj Felsen, kiun mi tamen tiun ĉi vesperon vidas la unuan fojon antaŭ
 
-u miaj okuloj! Kaj kun kia intenco vi ˆ
+u miaj okuloj! Kaj kun kia intenco vi ĝin faris? Pro malamo al mi ĝi ne povas esti, ĉar
 
-gin faris? Pro malamo al mi ˆ
+mi neniam faris malbonaĵon al vi; kaj pro amo al Breine ĝi ankaŭ
 
-gi ne povas esti, ˆcar
+u ne povas esti,” ŝi daŭ
 
-mi neniam faris malbonaˆon al vi; kaj pro amo al Breine ˆ
-
-gi anka˘
-
-u ne povas esti,” ˆsi da˘
-
-urigis preska˘
+urigis preskaŭ
 
 u
 
-plorante, “ˆcar ˆcu iu alia ol mi mem povus esti sufiˆce malprudenta, por ami tian sovaˆ
-
-gan beston, kiel
+plorante, “ĉar ĉu iu alia ol mi mem povus esti sufiĉe malprudenta, por ami tian sovaĝan beston, kiel
 
 mia edzo?”
 
-“Fanny, a˘
+“Fanny, aŭ
 
 uskultu min,” diris Stella.
 
-“Sed nek al vi, nek al alia prosperos forˆsiri lin de mi, — mi amas lin tro forte,” ˆsi diris kaj ˆetis la brakojn ˆcirka˘
+“Sed nek al vi, nek al alia prosperos forŝiri lin de mi, — mi amas lin tro forte,” ŝi diris kaj ĵetis la brakojn ĉirkaŭ
 
 u lian kolon.
 
-“Lasu min, mi volas disiˆ
-
-gi!”
+“Lasu min, mi volas disiĝi!”
 
 “Jes, sed mi ne volas!”
 
 En tiu minuto eniris Georgo Felsen.
 
-“Pardonu al mi, se mi malhelpas; sed mi estos mallonga. Mi intencis komence skribi al vi, sed mi komprenis, ke mi pli bone povos doni al vi buˆsan klarigon.”
+“Pardonu al mi, se mi malhelpas; sed mi estos mallonga. Mi intencis komence skribi al vi, sed mi komprenis, ke mi pli bone povos doni al vi buŝan klarigon.”
 
 “Mi foriros,” diris Stella.
 
-“Ne, mia fra˘
+“Ne, mia fraŭ
 
-ulino, kion mi diros, vi povas libere a˘
+ulino, kion mi diros, vi povas libere aŭ
 
-uskulti. ˆ
-
-Gi eble klarigos mian konduton kontra˘
+uskulti. Ĝi eble klarigos mian konduton kontraŭ
 
 u
 
-vi. ˆ
-
-Car kiam mi nun ree forlasos mian patrujon, kaj kredeble por ˆciam, mi ne dezirus, ke vi pensu pri mi kun tro granda maldolˆceco.”
+vi. Ĉar kiam mi nun ree forlasos mian patrujon, kaj kredeble por ĉiam, mi ne dezirus, ke vi pensu pri mi kun tro granda maldolĉeco.”
 
 “Vi forveturos?” demandis Fanny.
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-“Jes, sinjorino; post tio, kio okazis inter ni, mi ne volas resti pli longe tie ˆci.”
+“Jes, sinjorino; post tio, kio okazis inter ni, mi ne volas resti pli longe tie ĉi.”
 
 “Kio okazis inter ni...?”
 
 “Mi konas la tutan historion de la diamanta ringo,” diris Breine.
 
-“Tiu historio ne estas tamen tiel danˆ
+“Tiu historio ne estas tamen tiel danĝera,” respondis Fanny trankvile.
 
-gera,” respondis Fanny trankvile.
+“Estas eble, ke vi, sinjorino, prenas nian aventuron kiel ŝercon,” diris Georgo. “Mi rigardas ĝin
 
-“Estas eble, ke vi, sinjorino, prenas nian aventuron kiel ˆsercon,” diris Georgo. “Mi rigardas ˆ
+tute alie. Mi estis tuŝita de la romaneco kaj pikanteco en la situacio. Mi kreis al mi mem figuraĵon de vi en mia fantazio, kaj, ne konante la originalon, mi adoris tiun ĉi fantazian portreton.”
 
-gin
+Stella ektremis, komencante kompreni, ke tie ĉi estis ia malkompreniĝo kaj ke ŝi estis maljusta
 
-tute alie. Mi estis tuˆsita de la romaneco kaj pikanteco en la situacio. Mi kreis al mi mem figuraˆon de vi en mia fantazio, kaj, ne konante la originalon, mi adoris tiun ˆci fantazian portreton.”
+kontraŭ
 
-Stella ektremis, komencante kompreni, ke tie ˆci estis ia malkompreniˆ
+u ambaŭ
 
-go kaj ke ˆsi estis maljusta
+u, Georgo kaj Fanny. La trankvileco de la lasta ne povis esti ŝajniga.
 
-kontra˘
+“Sed, granda Dio, kio min tuŝas viaj fantaziaj portretoj?” ekkriis Fanny surprize.
 
-u amba˘
+“Ŝajnas, ke vi ĉion forgesis,” diris Georgo. “Nun, de la momento, kiam mi vidis, ke la edzino de mia amiko portas tiun ĉi fatalan ringon, mi decidis ankaŭ
 
-u, Georgo kaj Fanny. La trankvileco de la lasta ne povis esti ˆsajniga.
-
-“Sed, granda Dio, kio min tuˆsas viaj fantaziaj portretoj?” ekkriis Fanny surprize.
-
-“ˆ
-
-Sajnas, ke vi ˆcion forgesis,” diris Georgo. “Nun, de la momento, kiam mi vidis, ke la edzino de mia amiko portas tiun ˆci fatalan ringon, mi decidis anka˘
-
-u forgesi ˆcion, kaj mi komencis kompreni,
+u forgesi ĉion, kaj mi komencis kompreni,
 
 ke mia amo estis nur romanaj kapricoj, kaj ke mi efektive vin neniam amis.”
 
-“Ho, kiel eksterordinare malˆ
+“Ho, kiel eksterordinare malĝoje!” ekkriis Fanny, ridegante. “Jes, ke Breine perdis la malgrandan
 
-goje!” ekkriis Fanny, ridegante. “Jes, ke Breine perdis la malgrandan
-
-porcion da prudento, kiun li posedis, tio estas jam longe klara al mi, sed nun mi vere komencas kredi, sinjoro Felsen, ke via supra etaˆ
-
-go anka˘
+porcion da prudento, kiun li posedis, tio estas jam longe klara al mi, sed nun mi vere komencas kredi, sinjoro Felsen, ke via supra etaĝo ankaŭ
 
 u estas iom en malordo.”
 
-“Sed ˆcu vi povas nei,” ekkriis Breine, “ke tiu ˆci diamanta ringo...”
+“Sed ĉu vi povas nei,” ekkriis Breine, “ke tiu ĉi diamanta ringo...”
 
-“Jes, tiu ˆci malfeliˆca ringo estas la kulpo de ˆcio,” diris Fanny. “Estu tiel bona, sinjoro Felsen, jen 8.
+“Jes, tiu ĉi malfeliĉa ringo estas la kulpo de ĉio,” diris Fanny. “Estu tiel bona, sinjoro Felsen, jen 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-mi ˆ
+mi ĝin redonas al vi. Mi ĝin ricevis en porcio da glaciaĵo kune kun versaĵo. Mi metis la ringon sur
 
-gin redonas al vi. Mi ˆ
+la fingron, kaj de tiu ĉi momento ĉio estas freneza. Breine estas freneza, Stella estas freneza, Felsen estas freneza, kaj nun mi mem fariĝos baldaŭ
 
-gin ricevis en porcio da glaciaˆo kune kun versaˆo. Mi metis la ringon sur
-
-la fingron, kaj de tiu ˆci momento ˆcio estas freneza. Breine estas freneza, Stella estas freneza, Felsen estas freneza, kaj nun mi mem fariˆ
-
-gos balda˘
-
-u anka˘
+u ankaŭ
 
 u freneza, tio estas kredeble la plej prudenta, kion
 
 mi povas fari.”
 
-“Mi neniam sendis al vi ian glaciaˆon a˘
+“Mi neniam sendis al vi ian glaciaĵon aŭ
 
-u ian versaˆon. Vi scias tamen, ke mi metis la ringon sur
+u ian versaĵon. Vi scias tamen, ke mi metis la ringon sur
 
-vian fingron anta˘
+vian fingron antaŭ
 
 u unu jaro.”
 
 “Ne, nun estas jam tro freneze,” ekkriis Fanny.
 
-Stella elpaˆsis pli proksime.
+Stella elpaŝis pli proksime.
 
-“Permesu al mi enporti kelkan klarigon en tiun ˆci senordigitan aferon. Mi estas tiu, kiu ricevis de vi la ringon en la opera balo.”
+“Permesu al mi enporti kelkan klarigon en tiun ĉi senordigitan aferon. Mi estas tiu, kiu ricevis de vi la ringon en la opera balo.”
 
 “Vi?”
 
-“Jes, kaj mi ne hontas konfesi, ke mi ˆ
+“Jes, kaj mi ne hontas konfesi, ke mi ĝin rigardadis kun tiaj samaj profundaj sentoj, kiel vi. Poste
 
-gin rigardadis kun tiaj samaj profundaj sentoj, kiel vi. Poste
+ni nin rerenkontis en kolero, kaj mi decidis, ke vi neniam sciu, kiu mi estas. Mi metis la ringon en la vanilan glaciaĵon, kaj ĝi nun erare venis en la manojn de Fanny.”
 
-ni nin rerenkontis en kolero, kaj mi decidis, ke vi neniam sciu, kiu mi estas. Mi metis la ringon en la vanilan glaciaˆon, kaj ˆ
+“Tiel, tamen... Ha, fraŭ
 
-gi nun erare venis en la manojn de Fanny.”
-
-“Tiel, tamen... Ha, fra˘
-
-ulino, kiel vi min faras feliˆca!”
+ulino, kiel vi min faras feliĉa!”
 
 “Sed kia operbala historio tio estas?” demandis Fanny.
 
 “Tion mi rakontos al vi poste,” diris la komercegisto. “Ni iru en la balan salonon kaj ne plu
 
-malˆsatu niajn gastojn. Georgo estos jam tiel bona amuzi fra˘
+malŝatu niajn gastojn. Georgo estos jam tiel bona amuzi fraŭ
 
 ulinon Stella dume...”
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
-Kaj tiel bona estis sinjoro Felsen volonte. La interparolado estis kredeble tre viva kaj interesa, ˆcar kiam la gastoj ˆciuj jam estis for, kaj Breine kaj la sinjorino post unu horo tien eniris, Georgo kaj Stella sidis ankora˘
+Kaj tiel bona estis sinjoro Felsen volonte. La interparolado estis kredeble tre viva kaj interesa, ĉar kiam la gastoj ĉiuj jam estis for, kaj Breine kaj la sinjorino post unu horo tien eniris, Georgo kaj Stella sidis ankoraŭ
 
 u en animita interparolado. Ili sidis sur la klarblua silka kanapo — tute proksime,
 
-tiel proksime, ke la kolosaj salmokoloraj rozoj sur la ˆsultro de Stella estis tute depremitaj. La diamanta ringo estis nun ree sur la fingro de Stella, sed oni ne povis ˆ
+tiel proksime, ke la kolosaj salmokoloraj rozoj sur la ŝultro de Stella estis tute depremitaj. La diamanta ringo estis nun ree sur la fingro de Stella, sed oni ne povis ĝin vidi, ĉar Felsen tenis ŝian
 
-gin vidi, ˆcar Felsen tenis ˆsian
-
-manon en la amba˘
+manon en la ambaŭ
 
 u siaj.
 
-“Nu,” diris Breine, “ˆsajnas, ke ni povas gratuli.”
+“Nu,” diris Breine, “ŝajnas, ke ni povas gratuli.”
 
-“Jes, nun estas ˆcio en ordo.”
+“Jes, nun estas ĉio en ordo.”
 
 “Kaj la gastoj foriris,” diris la komercegisto kaj frotis kontente la manojn, “tial nun ni estas la mastroj en la domo, kaj nun ni havos ekstran festenon.”
 
 Li vokis Olsen’on, kiu estingadis la lumojn en la salono.
 
-“Alportu al ni botelon da ˆcampano.”
+“Alportu al ni botelon da ĉampano.”
 
 “Kun glacio?”
 
-“Ne, mi dankas. Mi kredas, ke ni ˆciuj ricevis jam sufiˆce de tiu ˆci artikolo. Tiu lasta glaciaˆo estis tiel bruliga!”
+“Ne, mi dankas. Mi kredas, ke ni ĉiuj ricevis jam sufiĉe de tiu ĉi artikolo. Tiu lasta glaciaĵo estis tiel bruliga!”
 
-La ˆcampano estis alportita, la glasoj plenigitaj kaj la sano de la novaj gefianˆcoj trinkita.
+La ĉampano estis alportita, la glasoj plenigitaj kaj la sano de la novaj gefianĉoj trinkita.
 
-“Mi petas anka˘
+“Mi petas ankaŭ
 
-u la permeson tre humile gratuli,” diris la kelnero Olsen; “mi estas anka˘
+u la permeson tre humile gratuli,” diris la kelnero Olsen; “mi estas ankaŭ
 
-u fianˆcigita!”
+u fianĉigita!”
 
 8.
 
-La porcio da glaciaˆ
-
-o
+La porcio da glaciaĵo
 
 
 “Ho, kun kiu?”
 
 “Kun la vidvino Kaspersen, la kuiristino.”
 
-“Kiam tio fariˆ
+“Kiam tio fariĝis?”
 
-gis?”
+“Antaŭ
 
-“Anta˘
+u kelkaj minutoj, sed ni konatiĝis unu kun la dua jam antaŭ
 
-u kelkaj minutoj, sed ni konatiˆ
+u longe, ĉar en la lastaj tempoj
 
-gis unu kun la dua jam anta˘
+ni estis tiel ofte kune ĉe invitaĵoj.”
 
-u longe, ˆcar en la lastaj tempoj
+“Sed tiun ĉi vesperon vi vin klarigis?” demandis Stella.
 
-ni estis tiel ofte kune ˆce invitaˆoj.”
+“Jes, ŝi staris en la kuirejo, kaj ŝi estis tiel dolĉa, kaj tiam mi diris, ke mi ŝin amas, kaj tiam ŝi min ĉirkaŭ
 
-“Sed tiun ˆci vesperon vi vin klarigis?” demandis Stella.
-
-“Jes, ˆsi staris en la kuirejo, kaj ˆsi estis tiel dolˆca, kaj tiam mi diris, ke mi ˆsin amas, kaj tiam ˆsi min ˆcirka˘
-
-uprenis, kaj tiam mi tiel blankiˆ
-
-gis, ˆcar ˆsi estis faruna, kaj tiam ni kisis unu la duan. Ho,
+uprenis, kaj tiam mi tiel blankiĝis, ĉar ŝi estis faruna, kaj tiam ni kisis unu la duan. Ho,
 
 estis tiel Die bonege!”
 
-Olsen mallevis la okulojn kun dolˆca melankolia rideto kaj flugetis en la salonon, por estingi la lastajn lumojn.
+Olsen mallevis la okulojn kun dolĉa melankolia rideto kaj flugetis en la salonon, por estingi la lastajn lumojn.
 
-Kiam Felsen kondukis sian amatinon al la veturilo, li premis kison sur ˆsian manon kun la brilanta ˆstono, kiu nun fariˆ
+Kiam Felsen kondukis sian amatinon al la veturilo, li premis kison sur ŝian manon kun la brilanta ŝtono, kiu nun fariĝis la stelo de lia feliĉo.
 
-gis la stelo de lia feliˆco.
+Nia reala, proza tempo eble skuos malestime la ŝultrojn pro la romanaj fantazioj de la juna paro; sed tiel longe, kiel amo ekzistos en la mondo — kaj ĝi ekzistos tie ĝis la mondo pereos — tiel longe
 
-Nia reala, proza tempo eble skuos malestime la ˆsultrojn pro la romanaj fantazioj de la juna paro; sed tiel longe, kiel amo ekzistos en la mondo — kaj ˆ
-
-gi ekzistos tie ˆ
-
-gis la mondo pereos — tiel longe
-
-anka˘
+ankaŭ
 
 u la romaneco vivos.
 

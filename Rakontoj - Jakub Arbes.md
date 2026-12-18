@@ -13,10 +13,10 @@ Rakontoj
 
 **RAKONTOJ**
 
-*El la ĉeą tradukis * Josef Grña
+*El la ĉeĥ tradukis * Josef Grña
 
 
-*en ”Esperanta biblioteko de ĉeąj*
+*en ”Esperanta biblioteko de ĉeĥj*
 
 *aŭtoroj” en Jevíâko, Moravio, en*
 
@@ -48,7 +48,7 @@ RAKONTOJ
 
 J. ARBES
 
-Jakub Arbes, unu el la plej gloraj verkistoj ĉeąj, naskiĝis en Smíchov (legu: Smi˛ov) 12an de . Fininte la stu-dadon en la teknika lernejo de Praha, li fariĝis redaktoro de ĉefaj ĵurnaloj ĉeąj (1866 ĝis 1877). De l’jaro 1879 li vivas sole por la literaturo.
+Jakub Arbes, unu el la plej gloraj verkistoj ĉeĥj, naskiĝis en Smíchov (legu: Smiĥov) 12an de . Fininte la stu-dadon en la teknika lernejo de Praha, li fariĝis redaktoro de ĉefaj ĵurnaloj ĉeĥj (1866 ĝis 1877). De l’jaro 1879 li vivas sole por la literaturo.
 
 De tiu tempo li verkis serion da romanoj, romanedoj, noveloj kaj rakontoj, krom diversaj tradukoj kaj artikoloj por la politikaj ĵurnaloj. Tiujn verkojn nuntempe eldonas la firmo J.
 
@@ -63,14 +63,9 @@ Sed la ĉefa merito de Arbes restos por ĉiam tiu fakto, ke
 
 krom la sociala romano li kreis ankaŭ tute originalan specon de l’bela literaturo — siajn karakterizajn romanedojn, kiuj
 
-rezervis al li la unuan lokon inter la ĉeąj verkistoj. La romanedoj: Newtonù mozek (La cerbo de Newton), Svatë Xave-
-
+rezervis al li la unuan lokon inter la ĉeĥj verkistoj. La romanedoj: Newtonù mozek (La cerbo de Newton), Svatë Xaverius (Sankta Ksaverio), Zázraâná madonna (Mirakla madono),
 **3**
-
-
 *e* LIBRO
-
-rius (Sankta Ksaverio), Zázraâná madonna (Mirakla madono),
 
 Prvni noc u mrtvoly (La unua nokto ĉe la mortinto), Akrobati (Akrobatoj), Sivookë démon (Grizokula demono), Poslední
 
@@ -78,9 +73,9 @@ dnové lidstva (La lastaj tagoj de l’homaro), Vymírající hĝitov (Elmortant
 
 l’ekzisto) estas verkoj vere klasikaj, vera kaj daŭra monumen-to por la tuta estonteco.
 
-La ĉeą akademio por la arto kaj scienco nomis lin honora membro; sed la plej bona rekompenco de Arbes estas la
+La ĉeĥ akademio por la arto kaj scienco nomis lin honora membro; sed la plej bona rekompenco de Arbes estas la
 
-ĝenerala estimo kaj amo, kiujn li ĝuas ĉe la tuta ĉeą publiko ne sole pro siaj meritoj literaturaj, sed ankaŭ pro siaj per-sonaj ecoj, noblaj penso kaj koro, liberpensa freŝa spirito kaj rekta, sincera karaktero.
+ĝenerala estimo kaj amo, kiujn li ĝuas ĉe la tuta ĉeĥ publiko ne sole pro siaj meritoj literaturaj, sed ankaŭ pro siaj per-sonaj ecoj, noblaj penso kaj koro, liberpensa freŝa spirito kaj rekta, sincera karaktero.
 
 **4**
 
@@ -144,20 +139,15 @@ Kaj simile aukaŭ Mozart, kiam loĝante vizite ĉe sia amiko
 
 en Bertramka, verkis sian genian operon ”Don Juan”.
 
-Lia senekzempla, senfortiganta laboreco estis jam multa-
-
+Lia senekzempla, senfortiganta laboreco estis jam multafoje avertita de l’modera laceco en la kreado; sed tio okazis neniam tiel ekstreme kiel tiun ĉi fojon, kiam antaŭe senĉese freŝa, neelĉerpebla fonto de l’fantazio ŝajnis kvazaŭ subite elĉerpita, dezerta, senfrukta…
 **6**
-
-
 *e* LIBRO
-
-foje avertita de l’modera laceco en la kreado; sed tio okazis neniam tiel ekstreme kiel tiun ĉi fojon, kiam antaŭe senĉese freŝa, neelĉerpebla fonto de l’fantazio ŝajnis kvazaŭ subite elĉerpita, dezerta, senfrukta…
 
 Mozart estis morte malĝoja. Lia spirito ŝajnis vagi en la ne-buloj, la koron plenigis neesprimebla premiteco.
 
 Kiel volonte ankoraŭ nun li laborus plue! Sed ĉio kuniĝadis
 
-enąoson. ĉiuj, iam tiel libere kaj vigle el la animo fluantaj melodioj kuniĝadis en malprecizan, malklaranąoson — en
+enĥoson. ĉiuj, iam tiel libere kaj vigle el la animo fluantaj melodioj kuniĝadis en malprecizan, malklaranĥoson — en
 
 tutan disonancon…
 
@@ -210,7 +200,7 @@ li kuraĝas ion neatingeblan, volante sian plej novan verkon, dum kies efektivig
 
 kaj tio okazas ofte al ĉiu juste kreanta geniulo — ke lia verko estas malforta, nesufiĉe arta fuŝverko — ke ĝia kreinto ne
 
-kompreninte la muzikan spiriton de l’ĉeą popolo ne povas
+kompreninte la muzikan spiriton de l’ĉeĥ popolo ne povas
 
 kaj ne devas prezenti sian verkon al la specialistoj kun tiel perfekta arta gusto, pro kiu la tiamaj Praha’anoj estis tutmon-de konataj…
 
@@ -362,14 +352,9 @@ iel eldevige, nepovante kaŝi sian ekmiron pro la nekutima kaj samtempe negalant
 
 si ŝian atenton.
 
-”Mi petas pardonon, estimata sinjorino,” diris la nekona-
-
+”Mi petas pardonon, estimata sinjorino,” diris la nekonato humile klinante. ”La kaŭzo de mia alveno estas la mendita rekviemo…”
 **12**
-
-
 *e* LIBRO
-
-to humile klinante. ”La kaŭzo de mia alveno estas la mendita rekviemo…”
 
 La viro en la veturilo aŭdinte la vorton ”rekviemo” diritan
 
@@ -403,14 +388,9 @@ Per tio la necesega afero estis por momento finita.
 
 La sendito foriĝis.
 
-La edzino de Mozart eniris en la veturilon kaj sidiĝis kon-
-
+La edzino de Mozart eniris en la veturilon kaj sidiĝis kontraŭ sia edzo. Post kelkaj momentoj ekmovis sin la veturilo
 **13**
-
-
 *e* LIBRO
-
-traŭ sia edzo. Post kelkaj momentoj ekmovis sin la veturilo
 
 celante la centron de l’urbo por trapasi la urbon, deflankiĝi en la strato de Leopoldo en la straton de Tábor kaj plue iri al Praha.
 
@@ -786,7 +766,7 @@ mia patrino kaj sciigi al ŝi vian deziron, ke mi restu hodiaŭ ĉe vi — ŝi p
 
 ”Jes, faru tiel,” diris Mozart, ”sed revenu baldaŭ!”
 
-Dio, kion mi sentis en tiu momento! La bedaŭrinda fratino eliris kun mi kaj pro Dio petis min, ke mi haltu en la pa-roęjo ĉe la sankta Petro kaj petu, ke iu el la pastroj kvazaŭ okaze alvenu al ili.
+Dio, kion mi sentis en tiu momento! La bedaŭrinda fratino eliris kun mi kaj pro Dio petis min, ke mi haltu en la pa-roĥjo ĉe la sankta Petro kaj petu, ke iu el la pastroj kvazaŭ okaze alvenu al ili.
 
 **24**
 
@@ -951,14 +931,9 @@ l’amikino, kiu en tiu momento vidigis videblan seriozecon.
 
 ”Sed mi ne konmprenas,” ŝi diris poste trankvile kaj serioze, ”en kia rilato povas esti simila makuleto kun mia aŭ via estonta feliĉo!”
 
-”ĉu vi ankoraŭ ne aŭdis, kio atendas fianĉinon, kiu kud-
-
+”ĉu vi ankoraŭ ne aŭdis, kio atendas fianĉinon, kiu kudrante sian edziniĝan veston, makuletas ĝin per sia sango?”
 **29**
-
-
 *e* LIBRO
-
-rante sian edziniĝan veston, makuletas ĝin per sia sango?”
 
 demandis Rozalio en la tono serioze mistera.
 
@@ -1086,14 +1061,9 @@ proksima momento ludis jam sur la rozkoloraj lipetoj la neesprimeble dolĉa ekri
 
 Unue al la patrino estis neeldireble malĝoje kaj dolore. Ne
 
-komprenante la aferon plej naturan ŝi rigardis sian sole na-
-
+komprenante la aferon plej naturan ŝi rigardis sian sole naskiton kun la mieno de l’maldolĉo. Estis al ŝi, kvazaŭ la propra infano mokus ŝian doloron — kaj ŝia koro konvulsie kunpremiĝis…
 **32**
-
-
 *e* LIBRO
-
-skiton kun la mieno de l’maldolĉo. Estis al ŝi, kvazaŭ la propra infano mokus ŝian doloron — kaj ŝia koro konvulsie kunpremiĝis…
 
 Subite la ekkompreno trakuris ŝian animon.
 
@@ -1333,32 +1303,24 @@ NOKTURNO
 
 La aŭgusta suno ĵus subiris…
 
-La ĉielo super Petĝín kaj Hradâany**1** ekbrulis je plej varmaj sangaj rozoj, kiam — ŝtelirante, kun la manoj krucitaj sur la brusto kaj kun la okuloj ĉaste mallevitaj al la tero ŝi forlasis la pordon de l’monaęjo.
+La ĉielo super Petĝín kaj Hradâany**1** ekbrulis je plej varmaj sangaj rozoj, kiam — ŝtelirante, kun la manoj krucitaj sur la brusto kaj kun la okuloj ĉaste mallevitaj al la tero ŝi forlasis la pordon de l’monaĥjo.
 
-Mona˛ina robo de ”kompatemaj fratinoj” kovras la korpon, densa vualo ĉirkaŭvolvas la vizaĝon. Sed la ŝtelirantaj paŝoj tamen vidigas elastecon; kvankam la kapo estas mallevita al la brusto, tamen la rekta teniĝo de l’gracia talio kaj periode iu pli elasta ekmovo atestas, ke la mona˛ino estas
+Monaĥina robo de ”kompatemaj fratinoj” kovras la korpon, densa vualo ĉirkaŭvolvas la vizaĝon. Sed la ŝtelirantaj paŝoj tamen vidigas elastecon; kvankam la kapo estas mallevita al la brusto, tamen la rekta teniĝo de l’gracia talio kaj periode iu pli elasta ekmovo atestas, ke la monaĥino estas
 
 juna.
 
-Kun modera rapideco ŝi trairis dezertan straton en la senpera proksimo de la monaęjo kaj trairinte poste kelke da
+Kun modera rapideco ŝi trairis dezertan straton en la senpera proksimo de la monaĥjo kaj trairinte poste kelke da
 
 mallarĝaj, tordoliniaj, sed dum la vespero vivoplenaj stratetoj, ŝi deflankiĝis en la ĉefan straton.
 
-El la personoj, kiuj renkontas ŝin, unuj sin turnas post ŝi, aliaj eĉ haltas; sed la mona˛ino atentante neniun kaj nenion rapidas pluen — kaj pensas sole pri la celo de sia vojiro.
+El la personoj, kiuj renkontas ŝin, unuj sin turnas post ŝi, aliaj eĉ haltas; sed la monaĥino atentante neniun kaj nenion rapidas pluen — kaj pensas sole pri la celo de sia vojiro.
 
-Antaŭ kvarono da horo la abatino simple kaj seke komunikis al ŝi, ke en tiu kaj tiu domo, en la unua etaĝo, unua por-do — iu mortis, kaj ke la parencoj deziras, ke iu el la mona-
+Antaŭ kvarono da horo la abatino simple kaj seke komunikis al ŝi, ke en tiu kaj tiu domo, en la unua etaĝo, unua por-do — iu mortis, kaj ke la parencoj deziras, ke iu el la monaĥinoj pasigu preĝante la nokton ĉe la mortinto.
 
-˛inoj pasigu preĝante la nokton ĉe la mortinto.
-
-Humile ekmovis la mona˛ino jese la kapon, vestis sin, kov-
-
+Humile ekmovis la monaĥino jese la kapon, vestis sin, kovris la vizaĝon per la vualo kaj konante la straton kaj la domon ŝi ekiris.
 1 Montetoj apud Praha. (Rimarko de l’tradukinto).
-
 **39**
-
-
 *e* LIBRO
-
-ris la vizaĝon per la vualo kaj konante la straton kaj la domon ŝi ekiris.
 
 Post dudek minutoj ŝi estis antaŭ la celo — en dezerta flanka strato antaŭ ekstremaĵa, malluma domo kun alta, kurbiĝanta tegmento. Per la fero surforĝita pordego kun antikva
 
@@ -1380,9 +1342,9 @@ Momenton ŝi haltis, kvazaŭ ŝi volus ekspiri. Sed tuj poste
 
 — mallaŭte kaj singarde, kvazaŭ ŝi timus interrompi iun.
 
-Post la momento ekbruetis interne la riglilo, la pordo malfermiĝis kaj post ĝi aperis dekdujara blondhara knabino. Ekvidinte la mona˛inon ŝi ekmurmuris ion kvazaŭ saluton kaj
+Post la momento ekbruetis interne la riglilo, la pordo malfermiĝis kaj post ĝi aperis dekdujara blondhara knabino. Ekvidinte la monaĥinon ŝi ekmurmuris ion kvazaŭ saluton kaj
 
-cedis; la mona˛ino eniris poste malkuraĝe kaj senbrue kiel
+cedis; la monaĥino eniris poste malkuraĝe kaj senbrue kiel
 
 timema ombro…
 
@@ -1405,23 +1367,23 @@ vidiĝas tiu speco de l’kompato kaj malĝojo, kiu ĉiumomente
 
 povas cedi al la indiferenteco.
 
-Kiam eniris la mona˛ino, ĉiuj tri kvazaŭ post la komando
+Kiam eniris la monaĥino, ĉiuj tri kvazaŭ post la komando
 
-leviĝis. La sinjorino kun la ruĝaj okuloj iris senparole kelke da paŝoj renkonte al la mona˛ino, kiu haltis apud la pordo.
+leviĝis. La sinjorino kun la ruĝaj okuloj iris senparole kelke da paŝoj renkonte al la monaĥino, kiu haltis apud la pordo.
 
-Preskaŭ neaŭdeble defluis de la lipoj de l’mona˛ino la kutima saluto: ”Estu laŭdata Jesuo Kristo!” La virinoj resalutis.
+Preskaŭ neaŭdeble defluis de la lipoj de l’monaĥino la kutima saluto: ”Estu laŭdata Jesuo Kristo!” La virinoj resalutis.
 
 Tiuj du diris la saluton kun akcento akra, la sinjorino kun la ruĝaj okuloj resalutis interrompe kaj poste komencis singulte plori.
 
-La mona˛ino staras sendecide apud la pordo kun la okuloj mallevitaj al la tero kaj kun la manoj krucitaj sur la brusto.
+La monaĥino staras sendecide apud la pordo kun la okuloj mallevitaj al la tero kaj kun la manoj krucitaj sur la brusto.
 
 Post mallonga momento la ĝemanta sinjorino sin turnis,
 
-aliris al la kontraŭa pordo kondukanta al la apuda ĉambro kaj malferminte ĝin cedis iom flanken, por ke la mona˛ino povu
+aliris al la kontraŭa pordo kondukanta al la apuda ĉambro kaj malferminte ĝin cedis iom flanken, por ke la monaĥino povu
 
 oportune eniri.
 
-Senparole la mona˛ino antaŭeniris kaj transpaŝinte la sojlon ŝi eniris.
+Senparole la monaĥino antaŭeniris kaj transpaŝinte la sojlon ŝi eniris.
 
 La pordo senbrue fermiĝis post ŝi.
 
@@ -1433,14 +1395,9 @@ Meze de la salono estas katafalko, sur ĝi malfermita ĉerko
 
 kaj en ĝi la kadavro en blanka virina vesto.
 
-Ambaŭflanke de la ĉerko antaŭe malsupren pendinta ne-
-
+Ambaŭflanke de la ĉerko antaŭe malsupren pendinta neĝoblanka longa gazo estas metita sur la kadavro; tial de malproksime ŝajnas, kvazaŭ ĝi estus kovrita per maldika tavolo
 **41**
-
-
 *e* LIBRO
-
-ĝoblanka longa gazo estas metita sur la kadavro; tial de malproksime ŝajnas, kvazaŭ ĝi estus kovrita per maldika tavolo
 
 de ĵus falinta neĝo.
 
@@ -1458,15 +1415,15 @@ preĝbenketo kun la apogpupitro — ĉio estas tiel simpla, eĉ
 
 ordinara, kiel ĉiam en la funebraj salonoj de pli riĉaj familioj.
 
-Sed al ĉio ĉi la mona˛ino dediĉis preskaŭ nenian atenton.
+Sed al ĉio ĉi la monaĥino dediĉis preskaŭ nenian atenton.
 
 ŝia rigardo el sub la densa vualo rondiris momenton timeme en la salono, poste haltis fikse sur unu hazarda punkto de la pargeta planko.
 
 En la ĵus reganta flaveta duonlumo, kiam la krepusko estas venkata de modere flagranta lumo de l’vakskandeloj, ĉio
 
-en la salono posedas ian monaęje poezian aspekton — funebre malĝojan, malafablan, preskaŭ frostosentigan.
+en la salono posedas ian monaĥje poezian aspekton — funebre malĝojan, malafablan, preskaŭ frostosentigan.
 
-Post momento la mona˛ino levis la kapon, kvazaŭ ia neatendita penso estus trakurinta ŝian animon kaj per unu ekmovo de la dekstra mano levis la densan vualon de la vizaĝo.
+Post momento la monaĥino levis la kapon, kvazaŭ ia neatendita penso estus trakurinta ŝian animon kaj per unu ekmovo de la dekstra mano levis la densan vualon de la vizaĝo.
 
 ŝi estas knabino ĉirkaŭe dudek kvinjara kun neesprimebla
 
@@ -1497,7 +1454,7 @@ fari.
 
 konturoj de la kadavro, ĝi ĉiam haltis fikse sur unu hazarda punkto de la pupitro.
 
-Post kelke da minutoj la mona˛ino fine moviĝis. Apoginte la dekstran manon sur la pupitro, ŝi levis per la maldekstra mano la jupon kaj genuis en la preĝbenketo, poste ŝi faris la signon de l’kruco, kunmetis la manojn sur la pupitro kaj denove restis sen movo kiel statuo…
+Post kelke da minutoj la monaĥino fine moviĝis. Apoginte la dekstran manon sur la pupitro, ŝi levis per la maldekstra mano la jupon kaj genuis en la preĝbenketo, poste ŝi faris la signon de l’kruco, kunmetis la manojn sur la pupitro kaj denove restis sen movo kiel statuo…
 
 En la salono regas profunda, preskaŭ sankta silento. Sole
 
@@ -1505,7 +1462,7 @@ periode ekkraketas iu vakskandelo, sed tiel senbrue, kvazaŭ
 
 estus diskrevinta aerbulo.
 
-La mona˛ino estas enprofundiĝinta en la preĝo.
+La monaĥino estas enprofundiĝinta en la preĝo.
 
 Unue ŝi preĝis mallaŭte, ŝiaj lipoj movadis sin apenaŭ rimarkeble; sed poste la lipoj restis sen movo ŝi preĝas en la animo…
 
@@ -1516,7 +1473,7 @@ Dume ekstere preskaŭ tute noktiĝis; la funebra salono en
 
 *e* LIBRO
 
-la flaveta lumo de l’vakskandeloj havas aspekton malpli frostigan, sed tiom pli malĝojan. Sed la mona˛ino ne rimarkis
+la flaveta lumo de l’vakskandeloj havas aspekton malpli frostigan, sed tiom pli malĝojan. Sed la monaĥino ne rimarkis
 
 tiun ŝanĝon, Kun la rigardo fiksita sur unu punkto de l’pupitro ŝi daŭrigas la preĝojn kun la tuta ardo de l’kredanta
 
@@ -1532,7 +1489,7 @@ en la antaŭĉambro estus bonvenintaj iun. Tuj poste eksonis
 
 el la antaŭĉambro mallaŭtigata, singulta plorado, interrompata sole de izolitaj pli laŭte parolataj vortoj.
 
-La mona˛ino estis interrompita en la preĝado sole dum
+La monaĥino estis interrompita en la preĝado sole dum
 
 kelke da sekundoj. Mallevinte la kapon pli malsupren al la
 
@@ -1544,14 +1501,9 @@ pene mallaŭtigata soprano. ”Kiu ekpensus tion? Ankoraŭ hieraŭ matene mi —
 
 ”— — Nu, mi antaŭvidis tion” — — intermetis post la momento alia voĉo, ankaŭ klara, sed iom pli malalta. ”Mi diris ja, ke — —”
 
-Paŭzo — plorado kaj ĝemado iom pli mallaŭta; sed la in-
-
+Paŭzo — plorado kaj ĝemado iom pli mallaŭta; sed la interparolo estas ankoraŭ pli mallaŭtigata, oni aŭdas sole izolitajn vortojn:
 **44**
-
-
 *e* LIBRO
-
-terparolo estas ankoraŭ pli mallaŭtigata, oni aŭdas sole izolitajn vortojn:
 
 ”Ah, tial, tial — malfeliĉo — kiu povas antaŭvidi tion — kaj tiel neatendite — —”
 
@@ -1559,7 +1511,7 @@ Kaj denove pli longa paŭzo — la plorado ŝanĝiĝas en plendan, ŝiratan ĝem
 
 Estas nenia dubo, ke la interparolo rilatas la mortinton,
 
-antaŭ kiu ĵus preĝas la genuanta mona˛ino. La mona˛ino
+antaŭ kiu ĵus preĝas la genuanta monaĥino. La monaĥino
 
 komprenas tion kaj senvole, eĉ kontraŭ ŝia volo altrudas al ŝi la demandoj: ”Kiu mortis? Kiamaniere? ĉu li estis juna, maljuna, malfeliĉa?”…
 
@@ -1577,7 +1529,7 @@ ke mi povos ĉe vi la nokton — — Oh, mia koro — kvazaŭ la
 
 ponardo ĝin — —”
 
-Kaj la voĉo enhavas tiom da impresplena kortuŝo, ke ankaŭ la mona˛ino, ĝis nun pli malvarma ol ekscitita, eksentas en la animo ian simpation al la homoj tute nekonataj al ŝi,
+Kaj la voĉo enhavas tiom da impresplena kortuŝo, ke ankaŭ la monaĥino, ĝis nun pli malvarma ol ekscitita, eksentas en la animo ian simpation al la homoj tute nekonataj al ŝi,
 
 kiuj estas trafitaj de la malfeliĉo.
 
@@ -1602,13 +1554,13 @@ Foje ŝi eĉ levis la rigardon kvazaŭ alforĝitan al unu punkto de la pupitro p
 
 punkto, sur kiu ĝi estis antaŭe fiksita…
 
-Dum kelke da minutoj alvenas al la oreloj de l’mona˛ino
+Dum kelke da minutoj alvenas al la oreloj de l’monaĥino
 
 sole zumanta muĝo, el kiu sole periode pli laŭte eksonas iu pli akre akcentigita silabo; precipe la interjekcioj ”ah”, ”oh”… En la antaŭĉambro oni interparolas pli seninterrompe ol antaŭe
 
 kaj ankaŭ kun la doloro almenaŭ proporcie moderigita.
 
-Sed ĵus tiu ĉi muĝanta, mallaŭtigata interparolo per siaj ak-centigitaj silaboj logas ankoraŭ pli la atenton de l’mona˛ino.
+Sed ĵus tiu ĉi muĝanta, mallaŭtigata interparolo per siaj ak-centigitaj silaboj logas ankoraŭ pli la atenton de l’monaĥino.
 
 Senvole ŝi aŭskultas pli atente, ni dirus pli scivole, se tiu nomo ĝuste esprimus ŝian spiritan staton…
 
@@ -1619,7 +1571,7 @@ Senvole ŝi aŭskultas pli atente, ni dirus pli scivole, se tiu nomo ĝuste espr
 
 en ŝia animo resonon kaj eble ankaŭ imagon havanta nenion komunan kun la preĝo, kiun ŝi ĵus diras.
 
-Tamen en la antaŭĉambro oni faras kaj parolas nenion rimarkindan; la unutona muĝo fine lacigas kaj la mona˛ino
+Tamen en la antaŭĉambro oni faras kaj parolas nenion rimarkindan; la unutona muĝo fine lacigas kaj la monaĥino
 
 denove enprofundiĝas kun la tuta pieco en sian preĝon.
 
@@ -1633,7 +1585,7 @@ Izolitaj frazoj estas parolataj pli laŭte; oni aŭdas la vortojn:
 
 Iu prenis jam la anson de la pordo kondukanta al la salono kaj premis ĝin; sed la anso sole ekbruetis kaj la pordo iom malfermiĝis.
 
-La mona˛ino aŭdis nun la parolon tute klare.
+La monaĥino aŭdis nun la parolon tute klare.
 
 ”Mi devas, mi devas ankoraŭ unufoje vidi ŝin,” parolis la
 
@@ -1658,7 +1610,7 @@ nekomprenebla kompato…Ah, kara, karega onklinjo!” ŝi ĝemis karesante miajn
 
 kaj la patrino kaj posttagmeze ĉio laŭ la deziro de l’gepatroj estos finita — — — ”
 
-La mona˛ino aŭskultis ĉiam pli atente. De tiuj kuneligitaj
+La monaĥino aŭskultis ĉiam pli atente. De tiuj kuneligitaj
 
 kaj klare parolataj vortoj ŝi estis tute interrompita en la preĝado. Senvole ŝi turnis iom la kapon al la pordo; sed vidante tie neniun ŝi denove fiksis la rigardon sur la pupitron.
 
@@ -1676,7 +1628,7 @@ Kaj denove eksonis el la antaŭĉambro la ĝema, poste daŭra
 
 ploro…
 
-Dum kelke da minutoj la mona˛ino aŭdis nenion krom tiu
+Dum kelke da minutoj la monaĥino aŭdis nenion krom tiu
 
 ĉi stranga, perforte mallaŭtigata ploro… Antaŭ ŝia spirita rigardo iom post iom elsaltis, dank’al la vortoj, kiujn ŝi ĵus aŭdis, bildo ĉiam pli klara, kvazaŭ elstaranta el la nebulo.
 
@@ -1717,11 +1669,11 @@ siajn harojn, la patrino amis ja ŝin kiel pupilon de sia okulo; la patrino male
 
 ”Sed kiu estas kulpa je ĉio ĉi?” intermetis poste tiu klara
 
-soprano, kiun la mona˛ino estis unue aŭdinta el la antaŭĉambro.
+soprano, kiun la monaĥino estis unue aŭdinta el la antaŭĉambro.
 
 ”La fianĉo devenas ja de riĉa kaj ordema familio kaj entute estas ĉarma kaj brava junulo…”
 
-”Vere, vere,” ekĝemis respondante la plenda voĉo kaj mallaŭte aldonis ion, kion la mona˛ino ne aŭdis.
+”Vere, vere,” ekĝemis respondante la plenda voĉo kaj mallaŭte aldonis ion, kion la monaĥino ne aŭdis.
 
 **49**
 
@@ -1738,9 +1690,9 @@ Kaj la mano, kiu videble jam kelkan tempon estis metita
 
 sur la anso, malfermis tute la pordon. Kaj malrapide, ŝtelirante, kvazaŭ timante malpacigi per la plej malgranda ekbruo,
 
-eniris la virinoj kaj la knabino, kiun la mona˛ino estis jam vidinta, akompanataj de la sinjorino en plej bona aĝo.
+eniris la virinoj kaj la knabino, kiun la monaĥino estis jam vidinta, akompanataj de la sinjorino en plej bona aĝo.
 
-La mona˛ino, kiu aŭskultis atente kaj kun levita kapo antaŭ la malfermo de la pordo, aŭdinte la ekknaron la pordo
+La monaĥino, kiu aŭskultis atente kaj kun levita kapo antaŭ la malfermo de la pordo, aŭdinte la ekknaron la pordo
 
 rapide mallevis la kapon kaj volis denove preĝi.
 
@@ -1750,7 +1702,7 @@ Tra la kapo kuras strangaj imagoj kaj de l’stranga maltrankvilo la koro kunpre
 
 Malrapide, silente, sur la pintoj alproksimiĝis la irintaj virinoj al la ĉerko kaj unu el ili duone demetis blankan gazon, per kiu la vizaĝo de la kadavro estis kovrita.
 
-La mona˛ino tamen ne levis siajn okulojn; sed ŝi sentis, kio ĵus okazas…
+La monaĥino tamen ne levis siajn okulojn; sed ŝi sentis, kio ĵus okazas…
 
 Kaj tiu sama vizaĝo, kiun ŝi havis antaŭ la momento en sia
 
@@ -1758,7 +1710,7 @@ penso, elsaltis nun tiel klare kaj plastike antaŭ ŝia spirita rigardo, kvazaŭ
 
 ŝajnis al ŝi, ke ŝi vidas ĉiun bluan vejneton en la pala vizaĝo, ke ŝi vidas ankaŭ sub la longaj okulharoj malforte brilantan pupilon…
 
-1 En slavaj landoj la mona˛inoj estas nomataj ”fratinoj”. (Rim. de trad.) **50**
+1 En slavaj landoj la monaĥinoj estas nomataj ”fratinoj”. (Rim. de trad.) **50**
 
 
 *e* LIBRO
@@ -1777,7 +1729,7 @@ deziro ŝian lastan leteron, en kiu ŝi adiaŭas la patrinon, la patron, min kaj
 
 vundon en la koro ke ni metu la lastan leteron, en kiu ŝi adi-aŭas nin…”
 
-La mona˛ino ĉesiginte la preĝadon aŭskultas atente, eĉ
+La monaĥino ĉesiginte la preĝadon aŭskultas atente, eĉ
 
 avide.
 
@@ -1795,18 +1747,13 @@ Kaj la alia ankaŭ mallaŭte aldonis:
 
 ”Kaj tamen estas nenia helpo — nenia, nenia helpo!”
 
-Kaj denove ekregis la tomba silento, sole periode interrom-
-
+Kaj denove ekregis la tomba silento, sole periode interrompata de l’singulta ĝemado de la sinjorino, kiu antaŭe pli longe rakontis.
 **51**
-
-
 *e* LIBRO
-
-pata de l’singulta ĝemado de la sinjorino, kiu antaŭe pli longe rakontis.
 
 ”Kion fari!” ekparolis post la momento la sinjorino en plej
 
-bona aĝo, kiun la mona˛ino ĝis nun ne estis vidinta. ”Ni devas forlasi ŝin — ni devas lasi ŝin sola ĉi tie!”
+bona aĝo, kiun la monaĥino ĝis nun ne estis vidinta. ”Ni devas forlasi ŝin — ni devas lasi ŝin sola ĉi tie!”
 
 La singulte ĝemanta sinjorino denove daŭre kaj konvulsie
 
@@ -1822,7 +1769,7 @@ La ceteraj — laŭvice — alproksimiĝinte al la ĉerko, faris
 
 signon de la kruco sur la frunto, la lipoj kaj la brusto de la kadavro.
 
-La mona˛ino, havante la kapon iom levitan, povis vidi, kio
+La monaĥino, havante la kapon iom levitan, povis vidi, kio
 
 ĵus okazis, sed ŝi vidis nenion — — — ŝiaj malsekaj okuloj
 
@@ -1836,7 +1783,7 @@ Vidinte tion la ceteraj sekvis ŝin. La jupoj frote ekbruetis —
 
 kaj la virinoj denove tiel mallaŭte, kiel ili estis enirintaj, forlasis la salonon.
 
-La mona˛ino restis sola.
+La monaĥino restis sola.
 
 En la unua momento ŝajnis al ŝi, kvazaŭ ia ŝarĝo estus defalinta de ŝia brusto. ŝi ekrigardis al la pordo kaj vídante, ke
 
@@ -1857,9 +1804,9 @@ ankoraŭ en la salonon.
 
 El la antaŭĉambro eksonis ankoraŭ kelkafoje ĉi tien la rapidaj, sed mallaŭtigataj malgrandaj paŝoj, akompanataj de
 
-ąosa muĝo kaj bruo, kiam kelke da personoj pretiĝas por
+ĥosa muĝo kaj bruo, kiam kelke da personoj pretiĝas por
 
-foriri. Periode estis ankaŭ aŭdata iu, ankaŭ mallaŭtigata vorto aŭ fragmenta frazo; sed ĉio kuniĝadis enąoson de muĝe
+foriri. Periode estis ankaŭ aŭdata iu, ankaŭ mallaŭtigata vorto aŭ fragmenta frazo; sed ĉio kuniĝadis enĥoson de muĝe
 
 krakantaj kaj frapantaj sonoj.
 
@@ -1869,15 +1816,13 @@ la muĝo malproksimiĝas ĉiam pli kaj pli. Sed antaŭ ol ĝi tute ĉesis, ankor
 
 Apud la pordo de la salono ili haltis kaj iu metinte unu manon sur la anson turnis grince la ŝlosilon en la seruro.
 
-La trapenetranta ekgrinco trakuris la animon de l’mona-
-
-˛ino kvazaŭ maldolĉa riproĉo; sed malgraŭ tio ŝi ne moviĝis, sed avide aŭskultis…
+La trapenetranta ekgrinco trakuris la animon de l’monaĥino kvazaŭ maldolĉa riproĉo; sed malgraŭ tio ŝi ne moviĝis, sed avide aŭskultis…
 
 Post la ekgrinco de la ŝlosilo estis aŭdataj rapide malproksimiĝantaj paŝoj, poste pli mallaŭta fermo de alia pordo kaj denove, sed jam apenaŭ aŭdebla ekgrinco de la ŝlosilo, poste ekregis silento — — —
 
 ĉion ĉi, kion ni ĵus mallonge estis skizintaj, aŭskultis la
 
-mona˛ino kun la eksterordinara atento. ŝi ne preterlasis eĉ la plej malfortan, sole iom pli klaran memstaran sonon — ŝia
+monaĥino kun la eksterordinara atento. ŝi ne preterlasis eĉ la plej malfortan, sole iom pli klaran memstaran sonon — ŝia
 
 **53**
 
@@ -1906,7 +1851,7 @@ estante en embarasoj, ĉu leviĝi aŭ ankoraŭ preĝi.
 
 de modera, apenaŭ aŭdebla ekkrako de iu vakskandelo.
 
-Sed tiu silento ŝajnas nenial stranga al la mona˛ino. Turninte la kapon ŝi mallevis ĝin kaj denove fikse rigardis la pupitron antaŭ si kaj havante ankoraŭ la manojn kunmetitajn
+Sed tiu silento ŝajnas nenial stranga al la monaĥino. Turninte la kapon ŝi mallevis ĝin kaj denove fikse rigardis la pupitron antaŭ si kaj havante ankoraŭ la manojn kunmetitajn
 
 — ŝi denove komencis preĝi.
 
@@ -1926,7 +1871,7 @@ kredeble de la proksima preĝejturo eksonis surda sono de la
 
 horloĝo.
 
-La mona˛ino ĉesinte en la preĝado levis iom la kapon kaj
+La monaĥino ĉesinte en la preĝado levis iom la kapon kaj
 
 kalkulas en la animo la surdajn unutonajn ekbatojn.
 
@@ -1939,7 +1884,7 @@ Ekbatis la dekunua.
 
 La lasta sono estis treme soninta kaj ĉirkaŭe ekregis denove profunda silento.
 
-La interrompita mona˛ino vane penas enprofundiĝi denove en la preĝon. Mallaŭte ŝi parolas la vortojn de la preĝo; sed dume ŝia animo meditas, ĝis fine la meditado tute venkas.
+La interrompita monaĥino vane penas enprofundiĝi denove en la preĝon. Mallaŭte ŝi parolas la vortojn de la preĝo; sed dume ŝia animo meditas, ĝis fine la meditado tute venkas.
 
 ŝi meditas pri la lastaj aferoj de la homo — pri la morto, la mistera, ĝis nun de neniu solvita enigmo — pri la vivo post-morta: pri la feliĉo de l’bonuloj kaj piuloj, pri la torturoj de l’malbonuloj kaj malpiuloj…
 
@@ -1951,9 +1896,7 @@ Unue la meditado havas karakteron pli malpli maldolĉan
 
 — kvazaŭ kiam la fremdaj pensoj kaj fremdaj aŭtopsioj falas
 
-en la animon. Antaŭ la spirita rigardo de l’meditanta mona-
-
-˛ino tremetas kvazaŭ en la nebulo diversaj staturoj; jen pala virino en la ĉifonoj kaj kun la okuloj sange ruĝaj de ploro, jen kaduka maljunulo ŝanceliranta laŭlonge la muro, jen denove
+en la animon. Antaŭ la spirita rigardo de l’meditanta monaĥino tremetas kvazaŭ en la nebulo diversaj staturoj; jen pala virino en la ĉifonoj kaj kun la okuloj sange ruĝaj de ploro, jen kaduka maljunulo ŝanceliranta laŭlonge la muro, jen denove
 
 iu ĉarma staturo en la reĝa vesto kaj tuj denove io, kvazaŭ
 
@@ -1965,16 +1908,11 @@ La nebulo, en kiu tremetis la staturoj, komencas heliĝi,
 
 kvazaŭ kiam ĝi forkuras antaŭ la eliranta suno. La krepusko
 
-fariĝas malrapide ruĝeto… La ruĝeta nebulo disiĝas kaj antaŭ la spirita rigardo de l’meditanta, ĝuste reveme profundiĝanta mona˛ino staras tute klara kaj plastika ĉarmoplena bildo.
+fariĝas malrapide ruĝeto… La ruĝeta nebulo disiĝas kaj antaŭ la spirita rigardo de l’meditanta, ĝuste reveme profundiĝanta monaĥino staras tute klara kaj plastika ĉarmoplena bildo.
 
-Azura ĉielo arkiĝas super la ĉarmoplena, paradiza ĝarde-
-
+Azura ĉielo arkiĝas super la ĉarmoplena, paradiza ĝardeno, plena de diversaj nekonataj floroj kaj ankaŭ tiaj plejpar-te palmaj arboj.
 **55**
-
-
 *e* LIBRO
-
-no, plena de diversaj nekonataj floroj kaj ankaŭ tiaj plejpar-te palmaj arboj.
 
 Dekstre kaj maldekstre estas vidataj rokoj kaj post ili altaĵoj kovritaj de l’arbaroj. Tie ĉi kaj tie de la rokoj saltas torentoj
 
@@ -1996,20 +1934,15 @@ Kaj mirinde — la homaj mienoj estis tiel agrable trankvilaj, kvazaŭ la paco �
 
 ĉiu, ĉu la maljunulo aŭ la junulo, ĉu la viro aŭ la virino en la tuta forto de la vivo, ĉu la infano apenaŭ elirinta el la lulilo — ĉiu ŝajnas nemezureble feliĉa kaj kontenta…
 
-Estas nenia dubo, ke la mona˛ino anime enprofundiĝis en
+Estas nenia dubo, ke la monaĥino anime enprofundiĝis en
 
 la paradizajn ĝojojn de la vivo en la nekonata, mistera postmorto; sed ŝia modera, malelasta fantazio sciis elsorĉi al ŝi sole la bildon plej simplan, plej primitivan…
 
 Estis al ŝi ĝoje kaj agrable; sed tamen ŝi sentis ian premitecon, ian moderan malkontenton kaj ankaŭ ian trompiĝon. ŝi
 
-ne komprenis la kialon; ia dolĉa melankolio ekregis ŝin sim-
-
+ne komprenis la kialon; ia dolĉa melankolio ekregis ŝin simile kiel la feliĉan homon, kies animon trakuras la penso, ke li ne estas izolita kun sia ĝojo kaj feliĉo…
 **56**
-
-
 *e* LIBRO
-
-ile kiel la feliĉan homon, kies animon trakuras la penso, ke li ne estas izolita kun sia ĝojo kaj feliĉo…
 
 Subite ŝajnas al ŝi, ke en la malantaŭo de la belega ĝardeno vidiĝas ĉiam pli granda perspektivo — kaj plej malproksime — ŝi vidis konatan, tre konatan pejzaĝon: simplan vilaĝon kun ia simpla preĝejeto kaj ne malproksime belan bienon.
 
@@ -2052,7 +1985,7 @@ Dum tri jaroj ili vivis preskaŭ senĉese sub unu tegmento, en unu ĉambro kaj t
 
 Kiel ekstra, kiel poezia estis tiu tempo, kiam ili tiel vivis kaj revis interŝanĝante ĉiutage siajn revojn kaj dezirojn, ĝojante je la estonteco kun la plej ĉarmaj esperoj…
 
-Multo, multego da tiuj ĉarmoplenaj revoj de l’juneco trakuris nun la animon de l’mona˛ino —
+Multo, multego da tiuj ĉarmoplenaj revoj de l’juneco trakuris nun la animon de l’monaĥino —
 
 Subite ŝanĝiĝas ŝia mieno — la rideto de l’kontentiĝo en la
 
@@ -2060,7 +1993,7 @@ momento ŝanĝiĝis en la malgajecon, preskaŭ en la maldolĉon: ŝi konjektas v
 
 ŝi vidas ŝin sidanta apud la lulilo de l’propra infano —
 
-Sed tuj poste denove ŝanĝiĝas la mieno de l’mona˛ino: la
+Sed tuj poste denove ŝanĝiĝas la mieno de l’monaĥino: la
 
 mieno de l’maldolĉo transiĝas en la mienon de l’rezignacio —
 
@@ -2077,7 +2010,7 @@ staturo de l’pala, serioza studento — —
 
 Tiu imago sufiĉis, por ke la panoramo de la bildoj elsorĉitaj de la fantazio haltu…
 
-La mona˛ino ne povis rezisti ian strangan senton de l’ekfrosto. ŝi eksvingis rapide la manon kaj mallevinte la vualon komencis laŭte preĝi, kvazaŭ ŝi volus forpeli la teruran ombron, kiu ĵus estis trakurinta ŝian animon, la ombron fatalan, kiu estis la ĉefa kaŭzo, kial ŝi por ĉiam adiaŭis la mondon kaj
+La monaĥino ne povis rezisti ian strangan senton de l’ekfrosto. ŝi eksvingis rapide la manon kaj mallevinte la vualon komencis laŭte preĝi, kvazaŭ ŝi volus forpeli la teruran ombron, kiu ĵus estis trakurinta ŝian animon, la ombron fatalan, kiu estis la ĉefa kaŭzo, kial ŝi por ĉiam adiaŭis la mondon kaj
 
 ĝiajn plezurojn, eĉ tiujn dolĉajn revojn, kiuj tiel feliĉigis ŝin ankoraŭ antaŭ ne multaj jaroj…
 
@@ -2099,20 +2032,15 @@ denove staras antaŭ ŝia animo tiu sama pala, serioza, juna
 
 viro, kiu estis interrompinta ŝin en la revema enprofundiĝo…
 
-Ankoraŭ momenton ŝi provas preĝi; sed la pensoj kaj rememoroj ĉirkaŭflirtantaj la palan studenton ĉiam batalas por sia rajto… Post ne longe la mona˛ino kontraŭ sia volo ĉesas
+Ankoraŭ momenton ŝi provas preĝi; sed la pensoj kaj rememoroj ĉirkaŭflirtantaj la palan studenton ĉiam batalas por sia rajto… Post ne longe la monaĥino kontraŭ sia volo ĉesas
 
 preĝi — la rememoroj denove okupas ŝian animon…
 
 ŝi rememorigas sin pri la momento dum la belega maja
 
-posttagmezo, kiam ŝi, revenante kun sia nedisigebla kunuli-
-
+posttagmezo, kiam ŝi, revenante kun sia nedisigebla kunulino el la preĝejo de sankta Vito, unuafoje ekvidis lin antaŭ la preĝeja pordo…
 **59**
-
-
 *e* LIBRO
-
-no el la preĝejo de sankta Vito, unuafoje ekvidis lin antaŭ la preĝeja pordo…
 
 ŝi rememorigas sin pri tio, ke estis al ŝi tiam iel strange —
 
@@ -2148,16 +2076,11 @@ Per simplaj kaj tamen varmaj vortoj ŝi rakontis, kiam kaj
 
 kiamaniere komencis ĝermi la amo en ŝia koro — poste ŝi
 
-komunikis la tutan serion da detalaĵoj, kiuj klare pruvis, ke ŝia amo trovis e˛on en la animo varme, arde amata.
+komunikis la tutan serion da detalaĵoj, kiuj klare pruvis, ke ŝia amo trovis eĥon en la animo varme, arde amata.
 
-Berto, estinte interrompita en la revema enprofundiĝo, aŭ-
-
+Berto, estinte interrompita en la revema enprofundiĝo, aŭskultis komence kvazaŭ apatie; sed baldaŭ la rakonto de l’kunulino ekinteresis ŝin.
 **60**
-
-
 *e* LIBRO
-
-skultis komence kvazaŭ apatie; sed baldaŭ la rakonto de l’kunulino ekinteresis ŝin.
 
 ŝajnis al ŝi, kvazaŭ ŝi estus aŭskultanta sian propran animon: Henjo pentris similajn maltrankvilojn, similajn dolĉan
 
@@ -2183,14 +2106,9 @@ Vane kun la streĉado de ĉiuj siaj fortoj ŝi penis neniigi sian maltrankvilon,
 
 Berto silentas kiel tombo; ŝi ne malkovris la dolĉan sekreton de sia koro…
 
-De tiu momento ŝi suferis nemezureble kiel ĉiu, kiu ne vo-
-
+De tiu momento ŝi suferis nemezureble kiel ĉiu, kiu ne volas aŭ ne povas konfesi siajn dolorojn al alia homo — kaj ŝi ne povis, ne devis ilnfesi…
 **61**
-
-
 *e* LIBRO
-
-las aŭ ne povas konfesi siajn dolorojn al alia homo — kaj ŝi ne povis, ne devis ilnfesi…
 
 Melankolio ekregis ŝian tutan animon. La mondo estis indiferenta al ŝi; ĉio, kion ŝi ekvidis, fariĝis malagrabla al ŝi —
 
@@ -2229,13 +2147,13 @@ intenco tute disiĝi de la mondo.
 
 Kaj kiam ĝi estis maturiĝinta, ĝi estis ankaŭ efektivigita:
 
-Berto eniris en la monaęjon de l’”kompatemaj fratinoj” kaj
+Berto eniris en la monaĥjon de l’”kompatemaj fratinoj” kaj
 
 post unu jaro fariĝis ”fratino” Magdaleno —
 
-La asketa vivo monaęja, kunigita kun la helpado al la mizeruloj, estis preskaŭ tute neniiginta ĉiujn pensojn pri la
+La asketa vivo monaĥja, kunigita kun la helpado al la mizeruloj, estis preskaŭ tute neniiginta ĉiujn pensojn pri la
 
-mondo ekstermonaęja; sed tamen ne povis la fratino Magdaleno rezisti la strangajn sentojn kaj pensojn, ŝin periode atakantajn.
+mondo ekstermonaĥja; sed tamen ne povis la fratino Magdaleno rezisti la strangajn sentojn kaj pensojn, ŝin periode atakantajn.
 
 Precipe dum la silentaj noktoj aŭtunaj, kiam la animo tiel
 
@@ -2270,32 +2188,27 @@ Dum kelke da momentoj regis profunda silento, interrompata sole periode de moder
 
 kiel en la malproksimo perdiĝas la ekblekego de l’sovaĝa besto…
 
-Tiu stranga kaj preskaŭ teruriganta sono ekscitis momenton la preĝantan mona˛inon.
+Tiu stranga kaj preskaŭ teruriganta sono ekscitis momenton la preĝantan monaĥinon.
 
 ŝi turnis malrapide la kapon al la fenestroj — ŝajnis al ŝi, ke tra la fenestroj ŝi vidas la stelojn brili sur la firmamento; sed la ruĝeta lumo de l’vakskandeloj rebrilanta de la vitro fene-stra malhelpis la rigardon.
 
-Momenton rigardas la mona˛ino al la fenestroj. Jen ŝajnas
+Momenton rigardas la monaĥino al la fenestroj. Jen ŝajnas
 
 al ŝi, kvazaŭ ia flava lumo estus trakurinta antaŭ la fenestroj, simile kvazaŭ iu estus subite elirinta kun la lumo el la mallumo kaj tuj estinginta ĝin…
 
-Kaj samtempe kun la trakuro de la flaveta lumo leviĝis ek-
-
+Kaj samtempe kun la trakuro de la flaveta lumo leviĝis ekstere la ventego pli sovaĝe ol antaŭe kaj ekskuinte forte la fenestrojn, ĝis ili ektintis, malfermis unu el ili.
 **64**
-
-
 *e* LIBRO
-
-stere la ventego pli sovaĝe ol antaŭe kaj ekskuinte forte la fenestrojn, ĝis ili ektintis, malfermis unu el ili.
 
 Malvarma, preskaŭ glacia vento turnis sin en la salono kaj
 
 ĉirkaŭblovis ankaŭ la fratinon Magdalenon. La kandeloj ekflagris, iliaj flamoj jen kuntiriĝis, jen denove eksaltis — la salono jen mallumiĝis, jen denove heliĝis…
 
-La mona˛ino mekanike stariĝis, levis la vualon kaj ŝteliralite alproksimiĝis al la fenestro, malfermita de la vento, por fermi ĝin.
+La monaĥino mekanike stariĝis, levis la vualon kaj ŝteliralite alproksimiĝis al la fenestro, malfermita de la vento, por fermi ĝin.
 
 En tiu momento la fulmo denove trakuris la firmamenton.
 
-La mona˛ino farinte signon de la kruco iom cedis kaj deturnis la vizaĝon de la fenestro, tra kiu la surde bruanta vento kuris en la ĉambron.
+La monaĥino farinte signon de la kruco iom cedis kaj deturnis la vizaĝon de la fenestro, tra kiu la surde bruanta vento kuris en la ĉambron.
 
 ŝia rigardo fiksis unue sur la flagrantaj vakskandeloj, poste sur la ĉerko kaj la blankaj, de la vento modere ondigataj rubandoj de la florkronoj.
 
@@ -2305,7 +2218,7 @@ Malgraŭ tio ŝi ne perdis la trankvilon, kun kiu ŝi antaŭe
 
 alpaŝis al la fenestro. Turninte sin al la fenestro ŝi fermis ĝin kaj denove malrapide revenas al la pupitro.
 
-En tiu momento ekstere trakuris la fulmo pli forta. La mona˛ino haltinte denove ekrigardis al la fenestroj — post la
+En tiu momento ekstere trakuris la fulmo pli forta. La monaĥino haltinte denove ekrigardis al la fenestroj — post la
 
 momento ŝi ekaŭdis surdan bruon de malproksima ektondro…
 
@@ -2320,7 +2233,7 @@ sin kaj ŝia rigardo fiksis sur la ĉerko. La vento estis iom lev-inta la blanka
 
 Nenion plu ŝi vidis ol du blankajn, kvazaŭ vaksajn manojn
 
-virinajn kaj malgrandan nigran krucon, sed tiuj manoj kvazaŭ mistere efikas la mona˛inon: ŝia rigardo, kvazaŭ rigidiĝinta, estas fiksita sur ili.
+virinajn kaj malgrandan nigran krucon, sed tiuj manoj kvazaŭ mistere efikas la monaĥinon: ŝia rigardo, kvazaŭ rigidiĝinta, estas fiksita sur ili.
 
 Momenton staras la fratino Magdaleno kiel statuo. En ŝia
 
@@ -2332,13 +2245,13 @@ silentiĝis kaj la vakskandeloj brulas rekte kiel antaŭe.
 
 Sed jen denove ekfulmo kaj tuj poste jam bruanta ekkrako de la fulmotondro. La fratino Magdaleno cedis, poste malrapide proksimiĝas al la pupitro kaj jam volas genui, kiam la tomba silento denove estas interrompita.
 
-Rekte antaŭ la mona˛ino eksonis modera ekkrako — kredeble la ĉerko…
+Rekte antaŭ la monaĥino eksonis modera ekkrako — kredeble la ĉerko…
 
-La mona˛ino ektremis.
+La monaĥino ektremis.
 
 Tuj poste eksiblis ekstere la vento kaj la frapantaj sonoj interrompas la daŭran bruon… Komencis forta pluvego…
 
-La mona˛ino momenton staras senmove; poste ŝia mano
+La monaĥino momenton staras senmove; poste ŝia mano
 
 senvole apogas sin sur la pupitro — kaj la okulo estas denove fiksita sur la blankaj, kruce metitaj manoj de la kadavro.
 
@@ -2346,7 +2259,7 @@ Ekstere la vento fajfas kaj bruas ĉiam pli daŭre. Periode
 
 atakas la pluvo tiel forte la fenestrojn, ke la gutoj tamburas, kvazaŭ ili faladus sur la tintantan plataĵon horizontalan. Fulmo ĉiam pli rapide sekvas la fulmon, la krakado de la tondro estas ĉiam pli brua.
 
-ŝajnas, ke la mona˛ino havas nenian atenton por la furiozantaj elementoj.
+ŝajnas, ke la monaĥino havas nenian atenton por la furiozantaj elementoj.
 
 **66**
 
@@ -2394,19 +2307,19 @@ La gazo sur unu flanko de la ĉerko falis — sed la vizaĝo de
 
 la kadavro estas ankoraŭ kovrita per la blanka gazo — la letero kuŝas sur la koro…
 
-Estas videble, ke la vesto ĉirkaŭ la koro estis forte sangmakulita; — sed la mona˛ino rimarkis sole kelke da malgrandaj makuloj ĉirkaŭ la letero metita sur la koro — aŭ pro tio, ke la makuloj estis kretitaj aŭ pro tio, ke la vesto estis en la ĉerko lerte faldita, por ke la makuloj ne estu videblaj.
+Estas videble, ke la vesto ĉirkaŭ la koro estis forte sangmakulita; — sed la monaĥino rimarkis sole kelke da malgrandaj makuloj ĉirkaŭ la letero metita sur la koro — aŭ pro tio, ke la makuloj estis kretitaj aŭ pro tio, ke la vesto estis en la ĉerko lerte faldita, por ke la makuloj ne estu videblaj.
 
 Kaj denove ŝi staris momenton senmove, kvazaŭ en embarasoj, ĉu forigi ankaŭ la gazon de la vizaĝo aŭ preni la leteron.
 
 Fine ŝi decidis. Per firma mano ŝi levis la leteron, sub kiu aperis granda sanga makulo…
 
-La mona˛ino ektremis. Dum kelke da momentoj ŝi tenis la
+La monaĥino ektremis. Dum kelke da momentoj ŝi tenis la
 
 leteron nedecidite en la mano, poste malrapide per la tremanta mano malfaldis ĝin kaj komencis legi.
 
 i estis skribita de lerta mano, sed tremanta dum la skribado, ĉar kelkaj vortoj, eĉ tutaj frazoj estis preskaŭ nelegeblaj…
 
-Ekstere furiozis la uragano ĉiam pli sovaĝe — dume la mona˛ino pene legis la jenon:
+Ekstere furiozis la uragano ĉiam pli sovaĝe — dume la monaĥino pene legis la jenon:
 
 ”Kara patrino — kaj vi, patro — kaj vi, bona onklinjo!
 
@@ -2414,14 +2327,9 @@ Pro ĉio, kio estas kara al vi, pardonu min! — —
 
 Mi ne povis fari alimaniere!
 
-Mi adiaŭas vin sen maldolĉo kaj sen riproĉoj. Mi ne ripro-
-
+Mi adiaŭas vin sen maldolĉo kaj sen riproĉoj. Mi ne riproĉas eĉ la patron, kiu laŭ sia opinio zorgante sole pri mia bono kaj feliĉo, estis destininta al mi la fianĉon, kiun mi tre ŝatas kaj estimas, sed kiun mi malgraŭ tio ne povas ami.
 **68**
-
-
 *e* LIBRO
-
-ĉas eĉ la patron, kiu laŭ sia opinio zorgante sole pri mia bono kaj feliĉo, estis destininta al mi la fianĉon, kiun mi tre ŝatas kaj estimas, sed kiun mi malgraŭ tio ne povas ami.
 
 Mi estus nur ŝarĝo por li, — malvarma, glacia ŝarĝo, kiu
 
@@ -2489,7 +2397,7 @@ Subite ekstere leviĝis la vento kun la triobla forteco. Ekĝeminte dolore, kvaz
 
 La ventego enblovis denove — pli forte ol antaŭe kaj estingis tri, kvar kandelojn…
 
-La salono iom mallumiĝis. La mona˛ino staras ankoraŭ
+La salono iom mallumiĝis. La monaĥino staras ankoraŭ
 
 kvazaŭ rigidiĝinta… En tiu momento la turnanta fluo de la
 
@@ -2513,15 +2421,15 @@ la momento de l’blindiganta ekfulmo ŝajnis al ŝi, kvazaŭ la
 
 kadavro estus duone leviĝinta en la ĉerko…
 
-La mona˛ino dolore ekĝemis kaj preninte la kapon per la
+La monaĥino dolore ekĝemis kaj preninte la kapon per la
 
 ambaŭ manoj ŝi cedis ŝancelirante de la ĉerko.
 
 Tuj poste denove falis al ŝi la manoj — ŝi staras firme, sed ia neesprimebla timemo kunpremis ŝian animon. Malvarma
 
-ŝvito aperis sur la frunto kaj la vangoj de la bedaŭrinda mo-na˛ino — ŝia tuta korpo tremas — sed ŝiaj piedoj estas kvazaŭ alforĝitaj.
+ŝvito aperis sur la frunto kaj la vangoj de la bedaŭrinda mo-naĥino — ŝia tuta korpo tremas — sed ŝiaj piedoj estas kvazaŭ alforĝitaj.
 
-Jen ekstere trakuris nova fulmo kaj denove ŝajnas al la mona˛ino, kvazaŭ la kadavro estus leviĝanta.
+Jen ekstere trakuris nova fulmo kaj denove ŝajnas al la monaĥino, kvazaŭ la kadavro estus leviĝanta.
 
 Tiun ĉi fojon ŝi ekkriis kaj kuraĝiĝinte penas forkuri kun la streĉado de ĉiuj fortoj.
 
@@ -2536,7 +2444,7 @@ Tiun ĉi fojon ŝi ekkriis kaj kuraĝiĝinte penas forkuri kun la streĉado de �
 
 teruro skuas ŝian korpon; ekkrioj sole eliĝas stertore el ŝia ondiĝanta brusto —
 
-Jen nova fulmo — al la mona˛ino ŝajnas, kvazaŭ la kadavro
+Jen nova fulmo — al la monaĥino ŝajnas, kvazaŭ la kadavro
 
 estus tute leviĝinta en la ĉerko.
 
@@ -2544,11 +2452,11 @@ Kun la korŝiranta ekkrio ŝi kuras al la fenestroj; sed faletinte en la tuta ma
 
 plankon —
 
-Ankoraŭ la tutan horon furiozis la uragano. La fulmoj terurige lumigadis la funebran salonon, la frosta vento turnis sin ĉirkaŭ la ĉerko kaj ĉirkaŭblovadis la febre ruĝigitajn vangojn de l’sveninta mona˛ino…
+Ankoraŭ la tutan horon furiozis la uragano. La fulmoj terurige lumigadis la funebran salonon, la frosta vento turnis sin ĉirkaŭ la ĉerko kaj ĉirkaŭblovadis la febre ruĝigitajn vangojn de l’sveninta monaĥino…
 
 La fratino Magdaleno restis sen konscio — ŝi restis sveninta dum kelke da horoj.
 
-Nur matene, kiam la uragano jam longe antaŭe ĉesis furiozi, kiam la ventego silentiĝis kaj ĉesis la pluvo, nur kiam la suno jam longe estis leviĝinta super la horizonto — la mo-na˛ino rekonsciiĝis.
+Nur matene, kiam la uragano jam longe antaŭe ĉesis furiozi, kiam la ventego silentiĝis kaj ĉesis la pluvo, nur kiam la suno jam longe estis leviĝinta super la horizonto — la mo-naĥino rekonsciiĝis.
 
 ŝi rekonsciiĝis ĝustatempe.
 
@@ -2556,9 +2464,9 @@ En la antaŭĉambro estis aŭdataj paŝoj kaj voĉoj.
 
 Pene, kun la streĉado de ĉiuj restintaj fortoj trenis sin la fratino Magdaleno al la preĝbenketo —
 
-Kaj kiam pli poste tiuj samaj virinoj, kiujn ŝi estis vidinta vespere, mallaŭte malfermis la pordon kaj ŝteleniris, ili vidis la mona˛inon genui kiel vespere…
+Kaj kiam pli poste tiuj samaj virinoj, kiujn ŝi estis vidinta vespere, mallaŭte malfermis la pordon kaj ŝteleniris, ili vidis la monaĥinon genui kiel vespere…
 
-Sed kiam ŝi fine leviĝis por foriri en la monaęjon, ŝi ekŝanceliĝis kaj falis… Oni devis venigi la veturilon — —
+Sed kiam ŝi fine leviĝis por foriri en la monaĥjon, ŝi ekŝanceliĝis kaj falis… Oni devis venigi la veturilon — —
 
 Kiom ŝi estis suferinta, neniu sciiĝis, neniu eĉ supozis — —
 
@@ -2575,7 +2483,7 @@ EL LA SILENTA ANGULO DE L’ARBARO
 
 Minace kiel la neniigata pasio malleviĝas la peza aŭgusta
 
-vespero super Ia arbaroriĉa, monta pejzaĝo en Ôumava**1**.
+vespero super Ia arbaroriĉa, monta pejzaĝo en Ŝumava**1**.
 
 La firmamento jam preskaŭ la tutan horon estas kovrata
 
@@ -2593,20 +2501,11 @@ La malantaŭo — la agrabla angulo kun du fenestroj plenaj
 
 de floroj — estas la dormoĉambro kaj de l’antaŭo ĝi estas di-vidita per la nigrobrunaj, duone disigitaj pordokurtenoj.
 
-Unuavide oni ekkonas, ke ĉi tie regis ankoraŭ antaŭ nelonge la zorgema mano de l’amanta, belgusta virino. La me-
+Unuavide oni ekkonas, ke ĉi tie regis ankoraŭ antaŭ nelonge la zorgema mano de l’amanta, belgusta virino. La meblaro estas simpla, sed ĉie oni povas vidi multe da elegantaj ornamaĵoj kaj la virinaj bagateloj.
 
-Rimarko: En la rakonto ”Moderna Magdaleno” mi uzis ĉie la pronomon
-
-”ci”, kie ĝin uzis la aŭtoro, por ke la traduko perfekte konsentu kun la originalo.
+Rimarko: En la rakonto ”Moderna Magdaleno” mi uzis ĉie la pronomon ”ci”, kie ĝin uzis la aŭtoro, por ke la traduko perfekte konsentu kun la originalo.
 
 1 legu ŝumava = montaro en suda Bohemujo.
-
-**73**
-
-
-*e* LIBRO
-
-blaro estas simpla, sed ĉie oni povas vidi multe da elegantaj ornamaĵoj kaj la virinaj bagateloj.
 
 Malgraŭ la videbla malordo, laŭ ĉio kaŭzita de la longa forestado de la mastrino kaj de tiutempa mastrumado de l’viroj ne tre ordemaj, la agrabla malantaŭo posedas ian allogantan
 
@@ -2801,12 +2700,8 @@ Volante konvinkiĝi li elpaŝis ekstreme brue; sed la infano
 
 ne aŭdas kaj ne vekiĝas, simile kiel ĝi ne vekiĝis la tutan vesperon dum kia ajn alia bruo.
 
-Li bruigis poste la seĝon kaj kelkafoje piedbatis, fikse rigar-78
-
-
+Li bruigis poste la seĝon kaj kelkafoje piedbatis, fikse rigardante la infanon; sed en la vizaĝo de l’infano ne ektremis eĉ unu muskolo.
 *e* LIBRO
-
-dante la infanon; sed en la vizaĝo de l’infano ne ektremis eĉ unu muskolo.
 
 ”Do tamen — la svenoj?… Ah, Dio, Dio!” li dolore ekĝemis,
 
@@ -2851,7 +2746,7 @@ malbona volo, sed la patra — eble ankaŭ infana amo, kiu ne
 
 volis kaj ne povis malhelpi kian ajn cian emon. Mi edukis cin viro — en la plena senco de l’vorto — viro ŝatanta honoron,
 
-viro, kies honoro ne estis ˛imero…
+viro, kies honoro ne estis ĥimero…
 
 Kaj ke la senmezura animdoloro faligis cin antaŭtempe en
 
@@ -2951,12 +2846,8 @@ preskaŭ idiote, la horloĝon, daŭrigis:
 
 ”Sinjoro Floriano diris, ke la sinjoro doktoro povas forveturi el la urbo je la kvina posttagmeze. Kaj ĉar oni bezonas kvin horojn por atingi nin per la veturilo, do je la deka tute certe…”
 
-”Mi scias, mi scias!” intermetis malpacience la sinjoro patro. ”Kaj mi sendis jam antaŭ duonhoro la sinjoron Florianon sur la senarban deklivon al la tri krucoj, por ke li rigardu, ĉu la doktoro jam alveturas. Sed la sinjoro Floriano longe ne re-82
-
-
+”Mi scias, mi scias!” intermetis malpacience la sinjoro patro. ”Kaj mi sendis jam antaŭ duonhoro la sinjoron Florianon sur la senarban deklivon al la tri krucoj, por ke li rigardu, ĉu la doktoro jam alveturas. Sed la sinjoro Floriano longe ne revenas. Kaj tial,” li aldonis en la kategoria tono, ”iru por vidi, kion li faras?”
 *e* LIBRO
-
-venas. Kaj tial,” li aldonis en la kategoria tono, ”iru por vidi, kion li faras?”
 
 ”Mi?” ekbalbutis Kiĉjo vidigante subitan konsterniĝon.
 
@@ -3125,14 +3016,9 @@ tiel, kiel antaŭhieraŭ kaj mi instigis Dianon kontraŭ la nigra sinjorino…�
 
 ”Nu — kaj Diano?”
 
-”i ekbojis kaj kvazaŭ furioza kuris al la densaĵo. Sed an-
-
+”i ekbojis kaj kvazaŭ furioza kuris al la densaĵo. Sed antaŭ ol ĝi atingis la lokon, kie staris la nigra sinjorino kaj vokis min per la signoj, la nigra sinjorino denove malaperis…”
 **86**
-
-
 *e* LIBRO
-
-taŭ ol ĝi atingis la lokon, kie staris la nigra sinjorino kaj vokis min per la signoj, la nigra sinjorino denove malaperis…”
 
 ”Sed Diano? Kion faris Diano, kiam malaperis la nigra sinjorino?” demandis pli scivole la sinjoro patro.
 
@@ -3273,14 +3159,9 @@ Kiam ekfulmis poste, kaj la sinjoro patro vidis, ke Kiĉjo jam foriris kun la hu
 
 Kaj vidante ĉe la plej proksima ekfulmo, ke Kiĉjo plenumis
 
-ankaŭ tiun ĉi ordonon, li cedis, fermis la pordon kaj enpro-
-
+ankaŭ tiun ĉi ordonon, li cedis, fermis la pordon kaj enprofundiĝinte en la pensojn li aliris al la tablo kaj apogis la manon sur unu ĝia ekstremaĵo…
 **90**
-
-
 *e* LIBRO
-
-fundiĝinte en la pensojn li aliris al la tablo kaj apogis la manon sur unu ĝia ekstremaĵo…
 
 
 La duonridinda sceno, dum kiu la sinjoro patro por kelke da
@@ -3892,7 +3773,7 @@ infanlito.
 
 Doninte la medikamenton al la infano, rimarkigis la kuracisto:
 
-”Se ni ne sukcesos en la plej mallonga tempo per la ĝenerala incito de jam senfortigita organismo liberigi la traęon de la sufokanta muko, tiam restos sole — la operacio…”
+”Se ni ne sukcesos en la plej mallonga tempo per la ĝenerala incito de jam senfortigita organismo liberigi la traĥon de la sufokanta muko, tiam restos sole — la operacio…”
 
 ”Operacio?” ripetis Podhradskë malklare, kvazaŭ li ne estus kompreninta la sencon de l’vorto.
 
@@ -4036,12 +3917,8 @@ mi edziĝis, nek tiam, kiam al mi naskiĝis la filo. Kaj ankoraŭ malpli, kiam p
 
 ”Sed kredu, sinjoro doktoro, ke eĉ la propra infano ne estis por mi en la infaneco tio, kio fariĝis por mi la nepo.”
 
-La kuracisto, kiu dum siaj lastaj vortoj ekrigardis al la kon-109
-
-
+La kuracisto, kiu dum siaj lastaj vortoj ekrigardis al la kontraŭa granda fenestro kaj antaŭ ĝi ekvidis ion, kio mirigis lin, ŝanĝis subite la interparolon.
 *e* LIBRO
-
-traŭa granda fenestro kaj antaŭ ĝi ekvidis ion, kio mirigis lin, ŝanĝis subite la interparolon.
 
 ”Permesu, sinjoro arbaristo — ĉu estas iu en la korto?” li
 
@@ -4170,12 +4047,8 @@ sekretigi la esencon de l’afero. Sed ankaŭ por li mem ĉio restis nesolvebla 
 
 ”Hipokriti?” ekkriis la arbaristo preskaŭ pasie. ”Evelino hipokriti? Ne, ne, sinjoro doktoro —”
 
-Poste li stariĝis rapide, alpaŝis al la muro, sur kiu pendis granda portreto de la filo kaj sub ĝi fotografaĵo de la sinjori-113
-
-
+Poste li stariĝis rapide, alpaŝis al la muro, sur kiu pendis granda portreto de la filo kaj sub ĝi fotografaĵo de la sinjorino en baltualeto. Preninte la fotografaĵon de la muro li revenis al la tablo kaj donante la fotografaĵon al la doktoro li parolis kun la entuziasmo de l’junulo:
 *e* LIBRO
-
-no en baltualeto. Preninte la fotografaĵon de la muro li revenis al la tablo kaj donante la fotografaĵon al la doktoro li parolis kun la entuziasmo de l’junulo:
 
 ”Mi petas, rigardu, sinjoro doktoro, tiun ĉi vizaĝon kaj diru mem — ĉu la vizaĝo estus kapabla hipokriti?!”
 
@@ -4234,12 +4107,8 @@ Kaj antaŭ ne longe — antaŭ kelke da tagoj — vi diras?” demandis kompate 
 
 ”Mi petas vin, kiu en sia vivo estis indulgita de la sorto?”
 
-ekparolis la kuracisto, penante ekregi sin. ”La sorto iafoje ne-115
-
-
+ekparolis la kuracisto, penante ekregi sin. ”La sorto iafoje neatendite ŝanĝas niajn planojn de l’vivo tiel brutale kaj sensente, ke la sango rigidiĝas ankaŭ al la plej malvarmsangaj el
 *e* LIBRO
-
-atendite ŝanĝas niajn planojn de l’vivo tiel brutale kaj sensente, ke la sango rigidiĝas ankaŭ al la plej malvarmsangaj el
 
 ni…”
 
@@ -4509,14 +4378,9 @@ egale rapide, rezultas el tio la malkontenteco de ĉiu, antaŭ kies spirita riga
 
 Ni maljunuloj, kiuj dum la tuta duoncentjaro kaj multaj el
 
-ni ankoraŭ pli longe, kontentiĝis kun la perspektivo neproporcie pli malklara kaj pli malprofunda, kompreneble ne es-
-
+ni ankoraŭ pli longe, kontentiĝis kun la perspektivo neproporcie pli malklara kaj pli malprofunda, kompreneble ne estas tiel ekscitataj de l’diversaj disonancoj kiel la vivemaj kaj la agemon sopirantaj generacioj pli junaj…
 **122**
-
-
 *e* LIBRO
-
-tas tiel ekscitataj de l’diversaj disonancoj kiel la vivemaj kaj la agemon sopirantaj generacioj pli junaj…
 
 Kaj sole ĉi tiuj disonancoj estas laŭ mia opinio la ĉefa fonto de l’febra, por ni maljunuloj malvarmiĝantaj, aŭ jam malvarmiĝintaj, tute nekomprenebla malkontentiĝo de l’juna generacio.
 
@@ -4567,12 +4431,8 @@ La doktoro eksilentis.
 
 ”Estas malfacile, ĝuste neeble diri!” respondis la doktoro
 
-levinte la ŝultrojn. ”La morto de mia filo estas kaj sendube restos enigmo por ĉiam kaj ĝia kaŭzo restos mistero. Unue mi konjektis, ke la krizo okazis ĉe li sekve de l’priskribita lia mo-124
-
-
+levinte la ŝultrojn. ”La morto de mia filo estas kaj sendube restos enigmo por ĉiam kaj ĝia kaŭzo restos mistero. Unue mi konjektis, ke la krizo okazis ĉe li sekve de l’priskribita lia moderna malsano kaj ke li finis sian vivon en la atako de l’subita senkonscio. Sed kiam mi venis en Prahan kaŭze de lia enterigo kaj eksciis kelkajn detalojn pri la lastaj tagoj de lia vivo, tuj mian cerbon trakuris la konjekto, ke — lian morton kaŭzis sendube — la virino…”
 *e* LIBRO
-
-derna malsano kaj ke li finis sian vivon en la atako de l’subita senkonscio. Sed kiam mi venis en Prahan kaŭze de lia enterigo kaj eksciis kelkajn detalojn pri la lastaj tagoj de lia vivo, tuj mian cerbon trakuris la konjekto, ke — lian morton kaŭzis sendube — la virino…”
 
 ”La virino?” ekkriis mallaŭtigite la arbaristo.
 
@@ -4590,11 +4450,11 @@ Pri lia amatino mi scias sole, ke ŝia nomo estas Milena**8** kaj ke ŝi amis li
 
 hodiaŭ mi ne parolis kun Milena eĉ unu vorton.
 
-En la momento, kiam dispremite mi staris apud la malfermita tombo de la filo en la tombejo de Volôany**9**, kaj Milena en la malĝoja ĉarmo de l’sanktulino alvenis ŝanceliĝe kaj en la neespritnebla doloro haltis rekte kontraŭ mi, mi ekrigardis ŝin sole unufoje kaj sekrete, por ne malhonori eĉ per la rigardo ŝian silentan doloron …”
+En la momento, kiam dispremite mi staris apud la malfermita tombo de la filo en la tombejo de Volŝany**9**, kaj Milena en la malĝoja ĉarmo de l’sanktulino alvenis ŝanceliĝe kaj en la neespritnebla doloro haltis rekte kontraŭ mi, mi ekrigardis ŝin sole unufoje kaj sekrete, por ne malhonori eĉ per la rigardo ŝian silentan doloron …”
 
 ”Via delikateco, sinjoro doktoro, kontraŭ la estaĵo tiel mil-da,” komencis paroli la arbaristo, ”estas kompreneble rajtigi-8 Milena estas slava nomo (Rim. de l’trad.)
 
-9 Volôany (legu Volŝani) = antaŭurbo de Praha. (Rim. de l’trad.) **125**
+9 Volŝany (legu Volŝani) = antaŭurbo de Praha. (Rim. de l’trad.) **125**
 
 
 *e* LIBRO
@@ -4680,14 +4540,9 @@ Poste rapide li alpaŝis kun la lampo al la pordo de l’koridoro, malfermis ĝi
 
 ”Kiĉjo! Rapide lumigu la ŝtuparon! Sinjoro doktoro!…”
 
-Senparole eniris la kuracisto en la koridoron, el kiu ekso-
-
+Senparole eniris la kuracisto en la koridoron, el kiu eksonis la mallaŭtigite rebruanta sono de liaj malproksimiĝantaj paŝoj.
 **127**
-
-
 *e* LIBRO
-
-nis la mallaŭtigite rebruanta sono de liaj malproksimiĝantaj paŝoj.
 
 
 En la momento, kiam la arbaristo, staranta sur la sojlo de
@@ -4846,12 +4701,8 @@ povas esti sole kaleŝo de l’kuracisto. Kaj kiam mi rememorigis min, ke Václa
 
 momento kun la morta timemo, ke iu hundo perfidos min
 
-per la bojado aŭ alimaniere, en la korton ĝis la fenestro por tute konvinkiĝi, se estos eble. Sed kiam el nenio, kion mi po-131
-
-
+per la bojado aŭ alimaniere, en la korton ĝis la fenestro por tute konvinkiĝi, se estos eble. Sed kiam el nenio, kion mi povis sekrete vidi tra la fenestro, mi povis konvinkiĝi pri la vero, mi kuraĝis fine — ”
 *e* LIBRO
-
-vis sekrete vidi tra la fenestro, mi povis konvinkiĝi pri la vero, mi kuraĝis fine — ”
 
 Evelino falis sur la genuojn kaj kunmetinte la manojn rigardis kun la mieno de plej kortuŝanta muta peto la okulojn
 
@@ -5054,7 +4905,7 @@ Kaj kiam mi rememorigis min, kiel malofta kaj promesplena talento de tiu bedaŭr
 
 ankoraŭ nun amas min kiel min amis antaŭe, tiam elsaltis el
 
-laąoso de l’sentoj, kiuj ekregis min, la sento de l’senmezura kompato…
+laĥoso de l’sentoj, kiuj ekregis min, la sento de l’senmezura kompato…
 
 Kaj pli frue, ol mi atendis, trakuris mian animon la nerezistebla penso: ke estas mia devo, provi, se estos eble, la animan resanigon de l’homo, tiel talenta kaj samtempe tiel bedaŭrinda…
 
@@ -5365,7 +5216,7 @@ Podhradskë alproksimiĝis rapide kaj kun la timema avideco demandis:
 
 ”La infano?!”
 
-”La lasta medikamento efikis!” raportis mallaŭtigite la kuracisto. ”La forta, intence kaŭzita atako de konvulsia tuso liberigis la traęon de la sufokanta muko kaj la spiro estas libera… La infano pasigis feliĉe la krizon kaj nun estas la espero
+”La lasta medikamento efikis!” raportis mallaŭtigite la kuracisto. ”La forta, intence kaŭzita atako de konvulsia tuso liberigis la traĥon de la sufokanta muko kaj la spiro estas libera… La infano pasigis feliĉe la krizon kaj nun estas la espero
 
 —.”
 

@@ -76,7 +76,7 @@ Sed rekonsciiĝinte el sia momenta ŝtoniĝo, ili des pli sakris, protestis, kri
 
 —Ni protestas! Li mensogas! Ni ne originas de la mizera homo. Vi eble jes (ja eĉ vidiĝas), sed ni ne! Li ofendis la tutan simian genton. For kun li! …
 
-Sume-resume la kunsido dividiĝis en partiojn, repli-kojn sekvis rebatoj, kaj komence nur gorĝoj, poste an-kaŭ pugnoj, fine eĉ bastonoj eklaboris. Kaj lia dokta moŝto Simĉjo kaj liaj kunscienculoj agis prudente, kiam unu post alia ili malaperadis, simile al guto en maro, el laąosa voĉokirlo, ĉar kio tie sekvis, eĉ duone ne nome-blis ŝerco!
+Sume-resume la kunsido dividiĝis en partiojn, repli-kojn sekvis rebatoj, kaj komence nur gorĝoj, poste an-kaŭ pugnoj, fine eĉ bastonoj eklaboris. Kaj lia dokta moŝto Simĉjo kaj liaj kunscienculoj agis prudente, kiam unu post alia ili malaperadis, simile al guto en maro, el laĥosa voĉokirlo, ĉar kio tie sekvis, eĉ duone ne nome-blis ŝerco!
 
 Je la arbaroskua bruo de la terura kaj furioza brukon-fuzo alariĝis kompreneble ankaŭ la aliaj loĝantoj de la arbaro, kaj mirante pri la edifaj scenoj, ili balancis la kapon.
 
@@ -349,7 +349,7 @@ Fine ili rakontis la severecon de la ”nova kampogardi-sto” al la Maljunaj Bi
 
 —ĉu vi atente rigardis lin al vi, infanoj, ĉu vere Homo estas tiu rigorulo, kiu senĉese vin fortimigas, aŭ nur ia vestita maskito, tiel nomata Birdotimigilo?
 
-—Ne birdotimigilo, neniel! — ili respondis ˛ore, —
+—Ne birdotimigilo, neniel! — ili respondis ĥore, —
 
 sed nura-vera Homo …
 
@@ -918,7 +918,7 @@ La dudeka jarcento
 oni ne povas trakuri unusolan straton, sen ke oni ne ŝutus de ie polvon en la okulojn. ĉu tio estas la dudeka jarcento?!
 
 
-—Ho ne, sinjoro, tute ne! — respondas ˛ore la Fenestroj. — Sed tio, ke ekzistas kelkaj, kiuj levas pulvonuba-ron, pro kiu la tuta urbo tage-nokte sufokiĝadas, kaj kiam iu iom da ĝi reŝutas al ili, plej brue protestas ĝuste ili, jen tio estas la dudeka jarcento!
+—Ho ne, sinjoro, tute ne! — respondas ĥore la Fenestroj. — Sed tio, ke ekzistas kelkaj, kiuj levas pulvonuba-ron, pro kiu la tuta urbo tage-nokte sufokiĝadas, kaj kiam iu iom da ĝi reŝutas al ili, plej brue protestas ĝuste ili, jen tio estas la dudeka jarcento!
 
 La Porkaro
 
@@ -1110,7 +1110,7 @@ Sed respondon ankaŭ ĉi-foje li ne ricevis.
 
 —Mi havas la honoron! … Via humila servisto! — li ree entuziasmas ĉirkaŭ vesperkrepusko.
 
-Sed e˛o ankaŭ ĉi-foje ne venis.
+Sed eĥo ankaŭ ĉi-foje ne venis.
 
 
 —Oni ne miru, — li tiam diras, turnante sin al la Montego, sed tiel, ke ĉiuj lin aŭdu, — oni ne miru, ke la mondo senĉese malboniĝas, ruiniĝas, se eĉ ni, Montoj, ne solidaras, kiuj ja devus servi kiel ekzemploj por la pli malgrandaj!
@@ -1633,7 +1633,7 @@ Per tio ili ekblekis:
 
 —Breke-kekso-breke-kekso-breke-kekso” …
 
-La tuta ĉirkaŭaĵo e˛is kakofonie.
+La tuta ĉirkaŭaĵo eĥis kakofonie.
 
 Nun hazarda leporo ekkraketigis arbuston.
 
@@ -2825,7 +2825,7 @@ Poste li diris:
 
 —Fakto estas fakto, vi grizas, kiel mi grizas … ankaŭ viaj kapoj, oreloj iom similas, mi ne neas; sed faktas an-kaŭ, ke la Elefantoj, eĉ se ili devus eble iom komprimi sin,kutimas havi rostrojn, kiujn ĉe vi neniel mi vidas?!
 
-—Ho, — respondis tiuj nun jam ˛ore, — ni ja ne mal-havas niajn rostrojn, sed ĉar pro la malbonaj ekonomiaj cirkonstancoj ankaŭ rostroj ne necesas, se ni ja ricevas ion, ni ricevas tion por la svingado de niaj vostoj, ni pendigis ilin surdorsen.
+—Ho, — respondis tiuj nun jam ĥore, — ni ja ne mal-havas niajn rostrojn, sed ĉar pro la malbonaj ekonomiaj cirkonstancoj ankaŭ rostroj ne necesas, se ni ja ricevas ion, ni ricevas tion por la svingado de niaj vostoj, ni pendigis ilin surdorsen.
 
 
 Je tio la dokta Elefanto tre ekmiris, kaj li jam faris nur unu demandon:
@@ -3014,7 +3014,7 @@ En sia prelego en vilaĝa kulturdomo iu el niaj popola-postoloj rakontis dum la 
 
 ĉar la favoran efikon de la fabelo la ardiĝintaj vizaĝoj ŝajnis pruvi, por la pliprofundigo de la instruo li demandis:
 
-—ĉu vi komprenis la fablon, homoj? — Kaj li atendis la feliĉigan jeson, kiu en bela ˛oro fakte elbuŝiĝis.
+—ĉu vi komprenis la fablon, homoj? — Kaj li atendis la feliĉigan jeson, kiu en bela ĥoro fakte elbuŝiĝis.
 
 Post iom da tempo li turnis sin al iu mastro laŭŝajne plej inteligenta mastrumanto:
 
@@ -4247,7 +4247,7 @@ De longa tempo aŭdas la Garolo nek la Turdon, nek la Sturnon, al kiuj, estante 
 
 —Kio okazis al ili, — li pensis en si, — nek unu, nek la alian mi aŭdas pepi sur la arbosuproj?
 
-La situacio estis nome tia, ke dum junaĝe kaj la Turdo, kaj la Sturno sidiĝis aŭdace sur arbopintoj por babili, ofte kun tia fervoro, ke la tuta arbaro e˛is de tio, la Falko
+La situacio estis nome tia, ke dum junaĝe kaj la Turdo, kaj la Sturno sidiĝis aŭdace sur arbopintoj por babili, ofte kun tia fervoro, ke la tuta arbaro eĥis de tio, la Falko
 
 
 ĉiufoje ĉasfalis al ili. Tiel, ke kelkfoje apenaŭ ili sukcesis iel elturniĝi …ensaltinte subite en la plej proksiman densan arbuston aŭ almenaŭ foliaron.
@@ -4383,7 +4383,7 @@ Iu el la porkoj krakmanĝantaj glanojn en la fagaro ekkriis.
 
 ni portu grajnojn, ni semu ilin surloke de la fagoj … poste ni povos krakumi dolĉajn migdalojn anstataŭ amare-cajn glanojn ĝis la fino de la mondo; ne nur ni, sed an-kaŭ ĉiuj idoj niaj!
 
-—Tiel ja …tiel ja … — aprobadis ˛ore ankaŭ la aliaj.
+—Tiel ja …tiel ja … — aprobadis ĥore ankaŭ la aliaj.
 
 Ekestis granda prozorgo en la Fagaro. — La maltrankvilo plutremis de folio al folio, kaj baldaŭ trakuris la arbaron:
 
@@ -5183,7 +5183,7 @@ La trograndaj flugiloj same ne taŭgas por bona flugado, kiel la tro malgrandaj.
 
 ***La mezuma homo***
 
-estas la e˛o de sia medio, la elstaran pli-malpli frue re-sonigas lia medio!
+estas la eĥo de sia medio, la elstaran pli-malpli frue re-sonigas lia medio!
 
 ***Fruprintempaj sunradioj***
 

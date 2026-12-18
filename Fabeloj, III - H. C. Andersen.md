@@ -102,7 +102,7 @@ Ankaŭ infanaj koroj povas jam bati. Aŭskultu la batadon de la koroj, eble vi p
 
 ”ĉu vi nenion plu postulas?” ŝi diris; ”tion mi donos al vi kun ĝojo!” Kaj ŝi donis al la virino siajn belajn nigrajn harojn kaj ricevis anstataŭ tio la neĝblankajn harojn de la maljunulino.
 
-Post tio ili iris en la grandan florvarmejon de la Morto, kie en stranga maniero kreskis floroj kaj arboj. Jen sub vitraj kloŝoj staris delikataj hiacintoj kaj grandaj arbosimilaj peonioj; jen kreskis akvaj kreskaĵoj, unuj estis freŝaj, aliaj duonvelkin-taj, akvaj serpentoj kuŝis sur ili, kaj nigraj kankroj forte alkroĉiĝis al la trunko. Jen staris belegaj palmoj, kverkoj kaj platanoj, jen petroselo kaj floranta timiano; ĉiu arbo kaj ĉiu floro havis apartan nomon, ĉiu estis homa vivo, la homo ankoraŭ vivis, unu en ˘inujo, alia en Grenlando, sur la tuta tero ĉirkaŭe. Jen estis grandaj arboj en malgrandaj potoj, tiel ke ili staris kripligite kaj preskaŭ krevigis la potojn; sur alia loko oni vidis malgrandan delikatan floron en grasa tero, ĉiuflanke kovritan de musko kaj bone vartatan. — La malĝoja patrino klinis sin super la plej malgrandajn kreskaĵojn kaj aŭskultis, kiel en ili batas la homa koro, kaj inter milionoj ŝi rekonis la koron de sia infano.
+Post tio ili iris en la grandan florvarmejon de la Morto, kie en stranga maniero kreskis floroj kaj arboj. Jen sub vitraj kloŝoj staris delikataj hiacintoj kaj grandaj arbosimilaj peonioj; jen kreskis akvaj kreskaĵoj, unuj estis freŝaj, aliaj duonvelkin-taj, akvaj serpentoj kuŝis sur ili, kaj nigraj kankroj forte alkroĉiĝis al la trunko. Jen staris belegaj palmoj, kverkoj kaj platanoj, jen petroselo kaj floranta timiano; ĉiu arbo kaj ĉiu floro havis apartan nomon, ĉiu estis homa vivo, la homo ankoraŭ vivis, unu en Ĥinujo, alia en Grenlando, sur la tuta tero ĉirkaŭe. Jen estis grandaj arboj en malgrandaj potoj, tiel ke ili staris kripligite kaj preskaŭ krevigis la potojn; sur alia loko oni vidis malgrandan delikatan floron en grasa tero, ĉiuflanke kovritan de musko kaj bone vartatan. — La malĝoja patrino klinis sin super la plej malgrandajn kreskaĵojn kaj aŭskultis, kiel en ili batas la homa koro, kaj inter milionoj ŝi rekonis la koron de sia infano.
 
 ”ĉi tio ĝi estas!” ŝi ekkriis kaj etendis la manon super malgrandan bluan krokuson, kiu tute velke kliniĝis sur unu flankon.
 
@@ -292,7 +292,7 @@ Mi estas tiel forta kaj tiel mola, tiel blanka kaj tiel longa! Tio estas io tute
 
 Oni ne havas ĝustan vartadon, kaj akvon oni ricevas nur
 
-tiam, kiam pluvas. Nun mi havas vartadon! La servistino turnas min ĉiumatene, kaj per la verŝilo mi ĉiuvespere ricevas pluvan banon; sinjorino la pastredzino eĉ faris parolon pri mi kaj asertis, ke mi estas la plej bona peco en la paro˛o. Mi ne povas jam fariĝi pli feliĉa!”
+tiam, kiam pluvas. Nun mi havas vartadon! La servistino turnas min ĉiumatene, kaj per la verŝilo mi ĉiuvespere ricevas pluvan banon; sinjorino la pastredzino eĉ faris parolon pri mi kaj asertis, ke mi estas la plej bona peco en la paroĥo. Mi ne povas jam fariĝi pli feliĉa!”
 
 Jen la tolo venis en la domon, jen ĝi venis sub la tondilon.
 
@@ -569,19 +569,19 @@ En malgranda urbeto, ĉe unu homo, kiu havis sian propran negocon en unu vespero
 
 diras ”la vesperoj plilongiĝas”, la tuta familio sidis kune en rondeto. Estis ankoraŭ trankvile kaj varme; la lampo brulis, la longaj flankkurtenoj pendis antaŭ la fenestroj, sur kiuj staris florpotoj, kaj ekstere estis hela lunlumo. Sed pri tio ili ne parolis; ili parolis pri malnova granda ŝtono, kiu kuŝis malsupre sur la korto, tute apude de la kuireja pordo, sur kiu la servistinoj ofte starigadis la purigitajn kuprajn vazojn, por ke ili sekiĝu en la suno, kaj kie la infanoj volonte ludadis, — tio estis en efektiveco malnova tomba ŝtono.
 
-”Jes,” diris la mastro, ”mi opinias, ke ĝi devenas el la malnova malkonstruita monaęja preĝejo; kiel la katedro, tiel ankaŭ la monumentoj kaj tombaj ŝtonoj estis disvenditaj. Mia formortinta patro aĉetis kelke da ili; oni disbatis ilin por la pavimado, sed ĉi tiu ŝtono restis, kaj de tiu tempo ĝi kuŝas sur la korto.”
+”Jes,” diris la mastro, ”mi opinias, ke ĝi devenas el la malnova malkonstruita monaĥja preĝejo; kiel la katedro, tiel ankaŭ la monumentoj kaj tombaj ŝtonoj estis disvenditaj. Mia formortinta patro aĉetis kelke da ili; oni disbatis ilin por la pavimado, sed ĉi tiu ŝtono restis, kaj de tiu tempo ĝi kuŝas sur la korto.”
 
 ”Oni povas tre bone vidi, ke tio estas tomba ŝtono!” diris la plej aĝa el la infanoj; ”oni povas ankoraŭ vidi sur ĝi sablan horloĝon kaj pecon de anĝelo, tamen la surskribo, kiu troviĝis sur ĝi, preskaŭ tute defrotiĝis, nur la nomo ”Preben” kaj tuj post ĝi granda ”S” kaj iom pli malsupre la vorto ”Marta” estas ankoraŭ rekoneblaj; sed pli oni ne povas deĉifri, kaj ankaŭ tion oni rekonas nur post pluvo aŭ post lavo de la ŝtono.”
 
 
-”Ho Dio! tio estas la tomba ŝtono de Preben Svan kaj de lia edzino!” ekkriis maljuna viro, kiu laŭ sia aĝo povis esti la avo de ĉiuj, kiuj troviĝis en la ĉambro. ”Jes, tiuj geedzoj estis el la lastaj, kiujn oni enterigis sur la malnova monaęja tombejo.
+”Ho Dio! tio estas la tomba ŝtono de Preben Svan kaj de lia edzino!” ekkriis maljuna viro, kiu laŭ sia aĝo povis esti la avo de ĉiuj, kiuj troviĝis en la ĉambro. ”Jes, tiuj geedzoj estis el la lastaj, kiujn oni enterigis sur la malnova monaĥja tombejo.
 
 Tio estis maljuna bonkora paro el la tempo de mia knabeco; ĉiuj ilnis kaj amis; ili estis la plej maljuna geedza paro en nia regiono. La homoj rakontis pri ili, ke ili posedas barelon da oro, kaj tamen ili estis vestitaj simple, per plej maldelikata ŝtofo, sed ilia tolaĵo estis blindige blanka. Tio estis bonega maljuna paro, Preben kaj Marta! Kiam ili sidis sur la benko, kiu staris sur la alta ŝtona ŝtuparo antaŭ la domo kaj super kiu la maljuna tilio etendis siajn branĉojn, kaj ili kapsaluta-dis amike kaj afable, tiam al la homoj fariĝis tre ĝoje en la animo. Ili estis senfine bonkoraj por la malriĉuloj, ili nutra-dis ilin, donadis al ili vestojn, kaj prudento kaj vera kristaneco montriĝadis en ilia tuta bonfarado. Kaj kion diri precipe pri la edzino! Mi memoras tiun tagon tre klare; mi estis malgranda knabo, kaj mi estis kun mia patro tie ĉe la maljuna Preben, kiam ŝi ĵus mortis; la maljuna homo estis tre ekscitita kaj ploris kiel infano. La kadavro kuŝis ankoraŭ en la dormoĉambro, tute apude de tiu ĉambro, en kiu ni sidis, — li parolis kun mia patro kaj kun kelkaj najbaroj pri tio, kiel solece nun fariĝos ĉe li, kiel belege estis antaŭe, kiom multe da jaroj ili vivis kune kaj kiamaniere okazis, ke ili ekkonis kaj ekamis unu la alian.
 
 Kiel mi diris, mi estis tiam malgranda, kaj mi staris kaj aŭskultis, sed stranga sento ekkaptis min, kiam mi aŭskultis la maljunan homon kaj vidis, kiel li kun ĉiu momento fariĝadis pli vigla kaj ricevis ruĝajn vangojn, kiam li parolis pri la tago de la fianĉiĝo, pri tio, kiel ĉarma ŝi estis, kiom multe da malgrandaj senkulpaj ĉirkaŭvojoj li faris, por renkontiĝi kun ŝi. Li
 
 
-parolis pri la tago de la edziĝo, ĉe tio liaj okuloj lumis, li kvazaŭ ankoraŭ unu fojon travivis la feliĉan ĝojan tempon, — kaj dume ŝi kuŝis tie senviva en la apuda ĉambro, maljuna virino, kaj li estis maljuna viro kaj parolis pri la tempo de la espero… jes, jes, tiel iras la aferoj! Tiam mi estis nur infano, kaj nun mi estas maljuna kiel Preben Svan. La tempo iras kaj ĉio ŝanĝiĝas! Mi memoras plej klare la tagon de ŝia enterigo; la maljuna Preben iris tuj post la ĉerko. Kelke da jaroj antaŭe la geedzoj lasis pretigi por si sian tomban ŝtonon kun surskribo kaj nomoj, lasante libera nur la lokon por la jaro de la morto; vespere oni elveturigis la ŝtonon kaj metis ĝin sur la tombon, — kaj unu jaron poste oni ĝin denove levis kaj oni metis la maljunan Preben apud lia edzino. Ili ne restigis tian riĉecon, kiel la homoj supozis kaj asertis! La postrestaĵo transiris al parencoj, kiuj loĝis tro malproksime kaj pri kies ekzistado oni antaŭe nenion iam aŭdis. Ilian domon el trabaĵoj kun la benko sur la alta ŝtona ŝtuparo sub la tilio oni laŭ ordono de la magistrato malkonstruis, ĉar ĝi estis tro kaduka, por ke oni povu lasi ĝin stari. Kiam poste oni faris tion saman kun la monaęja preĝejo kaj la tombejon oni fermis, tiam la tomba ŝtono de Preben kaj Marta, kiel ankaŭ ĉio alia, kio tie troviĝis, trafis en la manojn de diversaj aĉetantoj, kaj okazis tiel, ke tiu ŝtono ne estis disbatita kaj uzita, sed kuŝas ankoraŭ sur la korto kiel ludloko por la infanoj kaj kiel sekigloko por la purigitaj kupraj vazoj. La pavimita strato kondukas nun super la ripozejo de la maljuna Preben kaj de lia edzino, kaj neniu plu ilin memoras!”
+parolis pri la tago de la edziĝo, ĉe tio liaj okuloj lumis, li kvazaŭ ankoraŭ unu fojon travivis la feliĉan ĝojan tempon, — kaj dume ŝi kuŝis tie senviva en la apuda ĉambro, maljuna virino, kaj li estis maljuna viro kaj parolis pri la tempo de la espero… jes, jes, tiel iras la aferoj! Tiam mi estis nur infano, kaj nun mi estas maljuna kiel Preben Svan. La tempo iras kaj ĉio ŝanĝiĝas! Mi memoras plej klare la tagon de ŝia enterigo; la maljuna Preben iris tuj post la ĉerko. Kelke da jaroj antaŭe la geedzoj lasis pretigi por si sian tomban ŝtonon kun surskribo kaj nomoj, lasante libera nur la lokon por la jaro de la morto; vespere oni elveturigis la ŝtonon kaj metis ĝin sur la tombon, — kaj unu jaron poste oni ĝin denove levis kaj oni metis la maljunan Preben apud lia edzino. Ili ne restigis tian riĉecon, kiel la homoj supozis kaj asertis! La postrestaĵo transiris al parencoj, kiuj loĝis tro malproksime kaj pri kies ekzistado oni antaŭe nenion iam aŭdis. Ilian domon el trabaĵoj kun la benko sur la alta ŝtona ŝtuparo sub la tilio oni laŭ ordono de la magistrato malkonstruis, ĉar ĝi estis tro kaduka, por ke oni povu lasi ĝin stari. Kiam poste oni faris tion saman kun la monaĥja preĝejo kaj la tombejon oni fermis, tiam la tomba ŝtono de Preben kaj Marta, kiel ankaŭ ĉio alia, kio tie troviĝis, trafis en la manojn de diversaj aĉetantoj, kaj okazis tiel, ke tiu ŝtono ne estis disbatita kaj uzita, sed kuŝas ankoraŭ sur la korto kiel ludloko por la infanoj kaj kiel sekigloko por la purigitaj kupraj vazoj. La pavimita strato kondukas nun super la ripozejo de la maljuna Preben kaj de lia edzino, kaj neniu plu ilin memoras!”
 
 La maljuna homo, kiu tion rakontis balancis malĝoje la
 
@@ -761,7 +761,7 @@ Tie en la kamparo regis plej forta vintra malvarmo; tie frostis ankoraŭ kelke d
 
 Daŭras tiel longe!”
 
-”Tiel longe!” eksonis de la plej alta neĝokovrita loko de la kampoj. Tio povis esti la e˛o, sed tio ankaŭ povis esti parolo de la stranga maljuna homo, kiu en vento kaj malbona vetero sidis sur la supro de neĝa monteto. Li estis tute blanka, kiel vilaĝano en blanka frisa surtuto, kun longaj blankaj haroj; blanka barbo, tute pala kaj kun grandaj helaj okuloj.
+”Tiel longe!” eksonis de la plej alta neĝokovrita loko de la kampoj. Tio povis esti la eĥo, sed tio ankaŭ povis esti parolo de la stranga maljuna homo, kiu en vento kaj malbona vetero sidis sur la supro de neĝa monteto. Li estis tute blanka, kiel vilaĝano en blanka frisa surtuto, kun longaj blankaj haroj; blanka barbo, tute pala kaj kun grandaj helaj okuloj.
 
 ”Kiu estas la maljunulo tie?” demandis la paseroj.
 
@@ -875,7 +875,7 @@ En silentaj pensoj la vintro kapsalutis la senfolian malluman arbaron, kie ĉiu 
 
 ”Kiam venos la printempo?” demandis la paseroj.
 
-”La printempo!” eksonis eę de la neĝokovritaj montetoj.
+”La printempo!” eksonis eĥ de la neĝokovritaj montetoj.
 
 Kaj la suno lumis pli kaj pli varme, la neĝo fandiĝis, la birdoj pepis: ”La printempo venas!”
 
@@ -2503,7 +2503,7 @@ Pasis jaroj.
 
 En unu el la plej malgrandaj urbetoj de Jutlando, en malriĉa urbana domo servis malriĉa knabino de Mosea religio, tio estis Sara. ŝiaj haroj estis nigraj kiel ebono, ŝiaj okuloj estis mallumaj kaj tamen plenaj de brilo, kiel ordinare estas ĉe la filinoj de la oriento. La trajtoj de la vizaĝo ĉe la nun tute plenkreska knabino montris ankoraŭ la saman esprimon, kiu iam lumis sur la vizaĝo de la infano, kiam ŝi sidis sur la lerneja benko kaj kun pensoplena rigardo aŭskultis.
 
-ĉiun dimanĉon el la preĝejo sonadis la ludado de la orgeno kaj la kantado de la paroąnoj kaj penetradis trans la strato ĝis la kontraŭe staranta domo, kie la Juda knabino, diligenta kaj fidela en sia profesio, staris ĉe sia laboro. ”Venu, ho tago de Dio, eniru en mian koron kaj faru ĝin pura kaj sankta!” tiel sonis la leĝo de la juna Judino, sed ŝia tago de Dio, ŝia sabato, estis labortago de la Kristanoj, kaj ŝi povis teni ĝin sankta nur en sia koro. Sed kion antaŭ Dio signifas tago kaj horo? ĉi tiu penso naskiĝis en ŝia animo, kaj en dimanĉo de la Kristanoj ŝia preĝmeditado estis malpli malhelpata. Kiam la sonado de la orgeno kaj la sankta kantado penetradis al ŝi en la kuirejon, tiam eĉ ĉi tiu loko fariĝadis silenta kaj sankta.
+ĉiun dimanĉon el la preĝejo sonadis la ludado de la orgeno kaj la kantado de la paroĥnoj kaj penetradis trans la strato ĝis la kontraŭe staranta domo, kie la Juda knabino, diligenta kaj fidela en sia profesio, staris ĉe sia laboro. ”Venu, ho tago de Dio, eniru en mian koron kaj faru ĝin pura kaj sankta!” tiel sonis la leĝo de la juna Judino, sed ŝia tago de Dio, ŝia sabato, estis labortago de la Kristanoj, kaj ŝi povis teni ĝin sankta nur en sia koro. Sed kion antaŭ Dio signifas tago kaj horo? ĉi tiu penso naskiĝis en ŝia animo, kaj en dimanĉo de la Kristanoj ŝia preĝmeditado estis malpli malhelpata. Kiam la sonado de la orgeno kaj la sankta kantado penetradis al ŝi en la kuirejon, tiam eĉ ĉi tiu loko fariĝadis silenta kaj sankta.
 
 
 Tiam ŝi legadis la Malnovan Testamenton, la trezoron kaj
@@ -2846,7 +2846,7 @@ lando en spirita senco estis por li grandega kuirejo; kaj nun li volis forvojaĝ
 
 ”Eble al mi la feliĉo estos pli favora, ol al miaj fratoj!” li diris. ”Mi nun vojaĝos, sed kian veturrimedon mi elektu? ĉu la aerostatoj estas jam elpensitaj?” li demandis sian patron, kiu sciis ja pri ĉiuj elpensoj, kiuj estis jam faritaj aŭ kiuj estis ankoraŭ farotaj. Sed la aerostatoj ankoraŭ ne estis elpensitaj, ankaŭ ne la vaporŝipoj nek la fervojoj. ”Tio ne malhelpas,” li diris, ”mi tamen prenos aerostaton; mia patro scias, kiel ili devas esti pretigataj kaj direktataj, kaj mi tion lernos. Neniu
 
-ĝis nun konas tiun elpenson, kaj tial oni pensos, ke tio estas aera fenomeno. Post la uzo de la aerostato mi ĝin forbruligos, kaj por tiu celo vi devas doni al mi kelke da pecoj de la eston-ta elpensaĵo, kiun oni nomos ęmiaj alumetoj.”
+ĝis nun konas tiun elpenson, kaj tial oni pensos, ke tio estas aera fenomeno. Post la uzo de la aerostato mi ĝin forbruligos, kaj por tiu celo vi devas doni al mi kelke da pecoj de la eston-ta elpensaĵo, kiun oni nomos ĥmiaj alumetoj.”
 
 ĉion ĉi tion li ricevis, kaj poste li ekflugis, kaj la birdoj akompanis lin multe pli malproksimen, ol ili akompanis la aliajn fratojn. Ili volis vidi, kiel iras la veturado, kaj ĉiam pli granda nombro da birdoj alflugis, ĉar ili estis tre scivolemaj.
 
@@ -2890,7 +2890,7 @@ Kiel al ŝi estos en tiu mondo, al ŝi, la malfeliĉa blinda infano! Sed ŝi hav
 
 estis en ŝi tiel forta, ke ŝi kvazaŭ havis okulojn sur la pintoj de la fingroj kaj orelojn en la koro.
 
-Tiamaniere ŝi elpaŝis en la bruan, tumultan, strangan mondon; kaj kien ajn ŝi venis, la ĉielo fariĝis sune hela, ŝi povis senti la varmajn radiojn, la ĉielarko elstreĉiĝis el la nigra nubo en la bluan aeron. ŝi aŭdis la kantadon de la birdoj, ŝi spiris la bonodoron el la oranĝoĝardenoj kaj fruktoĝardenoj, kiu estis tiel forta, ke ŝi preskaŭ povis ĝin gustumi. Mildaj tonoj kaj belega kantado atingis ŝian orelon, sed ankaŭ bruo kaj krioj. Pensoj kaj opinioj strange disputis inter si reciproke. En la plej profunda angulo de ŝia koro aŭdiĝis la koraj kaj pen-saj sonoj el la brusto de la homoj; ˛ore sonadis al ŝi:
+Tiamaniere ŝi elpaŝis en la bruan, tumultan, strangan mondon; kaj kien ajn ŝi venis, la ĉielo fariĝis sune hela, ŝi povis senti la varmajn radiojn, la ĉielarko elstreĉiĝis el la nigra nubo en la bluan aeron. ŝi aŭdis la kantadon de la birdoj, ŝi spiris la bonodoron el la oranĝoĝardenoj kaj fruktoĝardenoj, kiu estis tiel forta, ke ŝi preskaŭ povis ĝin gustumi. Mildaj tonoj kaj belega kantado atingis ŝian orelon, sed ankaŭ bruo kaj krioj. Pensoj kaj opinioj strange disputis inter si reciproke. En la plej profunda angulo de ŝia koro aŭdiĝis la koraj kaj pen-saj sonoj el la brusto de la homoj; ĥore sonadis al ŝi:
 
 ”Nur larmoj estas nia vivo,
 
@@ -2919,7 +2919,7 @@ Kaj kvankam ĉirkaŭe aŭdiĝis laŭta kantado:
 
 ”Pri ĉio ridu vi kaj moku,
 
-En ˛or’ kun hunda bojo!”
+En ĥor’ kun hunda bojo!”
 
 Tamen plej profunde en la koro de la blinda knabino sonis:
 
@@ -2929,7 +2929,7 @@ Eĉ sur danĝera vojo!”
 
 Kie ajn ŝi aperis en la rondo de viroj aŭ virinoj, ĉe maljunuloj aŭ junuloj, tie en la animoj eklumis la komprenado de la vero, bono kaj belo. Kien ajn ŝi venis, ĉu en la laborejon de artisto, ĉu en riĉan festosalonon, ĉu inter la bruantajn radojn de fabriko, ĉie fariĝis tiel, kvazaŭ la suna radio venis, la kordo eksonis, la floro odoris kaj la refreŝiga guto da roso falis sur la senfortiĝintan folion.
 
-Sed tion la diablo ne povis permesi. Li havas pli da saĝo ol dekmil viroj, kaj tial li elpensis rimedon, por helpi al si, Li iris al la marĉo, prenis vezikojn de malboniĝinta akvo kaj lasis ruliĝi super ili la sepoblan e˛on de mensogo, por ke ili per tio fariĝu pli fortikaj. Li pulvorigis pagitajn honorajn versojn kaj mensogajn supertombajn parolojn, kiom multe li povis akiri, kaj kuiris ilin en larmoj, kiujn ploris la envio. Sur tion li ŝutetis ŝmn de la vangoj de flaveta fraŭlino, kaj el ĉio li kreis knabinon, kiu laŭ sia formo kaj manieroj tute similis al la blinda benportanta knabino. La homoj ŝin nomis ”la milda anĝelo plena de profunda sento”, kaj tiamaniere la artifiko de la diablo havis plenan sukceson. La mondo ne sciis, kiu el la du anĝeloj estis la vera, kaj kiamaniere la mondo povus tion scii!
+Sed tion la diablo ne povis permesi. Li havas pli da saĝo ol dekmil viroj, kaj tial li elpensis rimedon, por helpi al si, Li iris al la marĉo, prenis vezikojn de malboniĝinta akvo kaj lasis ruliĝi super ili la sepoblan eĥon de mensogo, por ke ili per tio fariĝu pli fortikaj. Li pulvorigis pagitajn honorajn versojn kaj mensogajn supertombajn parolojn, kiom multe li povis akiri, kaj kuiris ilin en larmoj, kiujn ploris la envio. Sur tion li ŝutetis ŝmn de la vangoj de flaveta fraŭlino, kaj el ĉio li kreis knabinon, kiu laŭ sia formo kaj manieroj tute similis al la blinda benportanta knabino. La homoj ŝin nomis ”la milda anĝelo plena de profunda sento”, kaj tiamaniere la artifiko de la diablo havis plenan sukceson. La mondo ne sciis, kiu el la du anĝeloj estis la vera, kaj kiamaniere la mondo povus tion scii!
 
 
 ”Vi fidu Dion. Li vin gardos
@@ -3343,7 +3343,7 @@ Kio estis por li nun la kantoj de la amkantistoj! Nenio krom sensignifaj sonoj, 
 Jaroj pasis, la patro de Antono mortis, fremduloj loĝis en lia patra domo. Tamen la sorto permesis al li ankoraŭ ĝin re-vidi. Lia riĉa mastro sendis lin en negocajn vojaĝojn, kaj ĉi tiuj
 
 
-kondukis lin tra lia naskiĝurbo Eisenach. La malnova Wart-burga kastelo ĉiam ankoraŭ staris senŝanĝe alte supre sur sia roka altaĵo, kun la ŝtona bildo de mona˛o kaj de mona˛ino.
+kondukis lin tra lia naskiĝurbo Eisenach. La malnova Wart-burga kastelo ĉiam ankoraŭ staris senŝanĝe alte supre sur sia roka altaĵo, kun la ŝtona bildo de monaĥo kaj de monaĥino.
 
 La potencaj kverkoj donis al la tutaĵo la saman aspekton, kiel en lia infaneco. La nuda monto de Venero en sia mallume
 
@@ -3437,12 +3437,12 @@ malgravan pozicion, tamen se tio, kion mi faros, estos bona,
 
 ”Sed ion tro malgravan!” diris la dua frato. ”Tio, kion vi volas fari, estas tute kiel nenio. Tio estas manlaborado, kiu povas esti farata per maŝino. Ne, en tia okazo mi preferas fariĝi masonisto, tio almenaŭ estas io, tio mi volas fariĝi. Tio estas ja pozicio, per kiu oni estas akceptata en la korporaci-ojn kaj fariĝas burĝo, ricevas propran standardon kaj propran gastejon. Jes, se la afero iros bone, mi povos mem teni hel-pantojn kaj esti nomata majstro, kaj mia edzino fariĝos majstredzino; tio estas ja io!”
 
-”Tio estas absolute nenio!” diris la tria; ”tiam vi staros ankoraŭ ekster la efektivaj rangaj klasoj, da kiuj multaj ekzistas en la urbo, multe pli altaj ol la klaso de la majstroj. Vi povas esti tute brava homo, sed kiel majstro vi estos ja nur tio, kion oni nomas ”simplulo”. Ne, mi konas ion pli bonan! Mi volas fariĝi ar˛itekturisto, eniri en la karieron artistan, mi volas leviĝi al tiuj, kiuj staras pli alte en la regiono de la spirito.
+”Tio estas absolute nenio!” diris la tria; ”tiam vi staros ankoraŭ ekster la efektivaj rangaj klasoj, da kiuj multaj ekzistas en la urbo, multe pli altaj ol la klaso de la majstroj. Vi povas esti tute brava homo, sed kiel majstro vi estos ja nur tio, kion oni nomas ”simplulo”. Ne, mi konas ion pli bonan! Mi volas fariĝi arĥitekturisto, eniri en la karieron artistan, mi volas leviĝi al tiuj, kiuj staras pli alte en la regiono de la spirito.
 
 Estas vero, ke mi devas komenci de malsupre, mi eĉ diros tute senĝene, ke mi devas komenci kiel ĉarpentista lernanto, mi devos porti ĉapon, kvankam mi kutimis porti silkan ĉapelon,
 
 
-mi devos kuradi alporti bieron kaj brandon por la simplaj submajstroj kaj permesi, ke ili parolu al mi ”ci”, kaj tio ne estas io agrabla. Sed mi imagos al mi, ke la tuta afero estas ma-skerado, ke tio estas maskerada libereco. Morĝaŭ, tio estas kiam mi fariĝos submajstro, mi iros mian propran vojon, kaj tiam la aliaj min plu ne interesos. Mi vizitados la akademion, mi lernos desegni, mi estos nomata ar˛itekturisto, — tio estas io, tio estas multe! Mi povas atingi la titolon ”moŝto”, eĉ ion pli, kaj mi konstruos kaj konstruos, tute kiel miaj antaŭuloj. Tio ĉiuokaze estas io, kion oni povas fidi! La tuta afero estas io!”
+mi devos kuradi alporti bieron kaj brandon por la simplaj submajstroj kaj permesi, ke ili parolu al mi ”ci”, kaj tio ne estas io agrabla. Sed mi imagos al mi, ke la tuta afero estas ma-skerado, ke tio estas maskerada libereco. Morĝaŭ, tio estas kiam mi fariĝos submajstro, mi iros mian propran vojon, kaj tiam la aliaj min plu ne interesos. Mi vizitados la akademion, mi lernos desegni, mi estos nomata arĥitekturisto, — tio estas io, tio estas multe! Mi povas atingi la titolon ”moŝto”, eĉ ion pli, kaj mi konstruos kaj konstruos, tute kiel miaj antaŭuloj. Tio ĉiuokaze estas io, kion oni povas fidi! La tuta afero estas io!”
 
 ”Tiu io min ne interesas!” diris la kvara frato; ”mi ne volas iri laŭ fremdaj postesignoj, mi ne volas esti kopio, mi volas fariĝi genio, mi volas fariĝi pli taŭga ol vi ĉiuj kune! Mi kre-os novan konstruarton, mi donos la ideon por konstruaĵo, kiu estos tute konforma al la klimato kaj materialo de la lando, al la nacieco de la lando, al la evoluo de nia jarcento, kaj al miaj konstruaĵoj mi aldonos ankoraŭ speciale konstruitan etaĝon, por montri mian genion!”
 
@@ -3492,7 +3492,7 @@ Kaj tiel li faris. Kiam li revenis en sian urbon kaj fariĝis majstro, li konstr
 
 Jes, tio estis io; kaj poste li mortis, tio ankaŭ estis io.
 
-Nun venis la vico de la ar˛itekturisto, la tria frato, kiu an-taŭe estis ĉarpentista lernanto, portis ĉapon kaj ludis la rolon de knabosendato, sed per la akademio li leviĝis ĝis la rango de ar˛itekturisto, atingis la titolon ”moŝto”, konstruigis multe da domoj, kaj en la strato konstruita de lia frato, la masona majstro, li konstruigis domon por ĉi tiu, tiel ke la strato nun estis nomata per lia nomo; kaj la plej bela domo de la strato fariĝis lia propra; tio estis io, kaj li ankaŭ estis io, kaj ankoraŭ
+Nun venis la vico de la arĥitekturisto, la tria frato, kiu an-taŭe estis ĉarpentista lernanto, portis ĉapon kaj ludis la rolon de knabosendato, sed per la akademio li leviĝis ĝis la rango de arĥitekturisto, atingis la titolon ”moŝto”, konstruigis multe da domoj, kaj en la strato konstruita de lia frato, la masona majstro, li konstruigis domon por ĉi tiu, tiel ke la strato nun estis nomata per lia nomo; kaj la plej bela domo de la strato fariĝis lia propra; tio estis io, kaj li ankaŭ estis io, kaj ankoraŭ
 
 
 kun longa titolo antaŭe kaj malantaŭe. Liaj infanoj estis nomataj bonklasaj infanoj, kaj kiam li mortis, lia vidvino estis vidvino bonklasa, — tio estas io. Lia nomo staris konstante sur la angulo de la strato kaj vivis en la buŝo de la popolo kiel nomo de strato, jes, tio estas io!

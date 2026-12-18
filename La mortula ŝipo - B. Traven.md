@@ -1474,7 +1474,7 @@ La konsulo estas malgranda, magra viro, kiu tute elsekiĝis dum siaj deĵoraj ja
 
 ”Ne mian pasporton, sed mian maristodokumenton.”
 
-”A˛, tiel, vi estas maristo?”
+”Aĥ, tiel, vi estas maristo?”
 
 Ekde tiu frazo li ŝanĝis sian paroltonon. Kaj tiu ĉi nova parolmaniero, kiu miksiĝis kun ia tre stranga suspekte-mo, daŭras nun dum kelka tempo kaj difinas la karakteron de nia interparolo.
 
@@ -2518,7 +2518,7 @@ Nu, amiketo, finfine mi tamen kaptis vin. Vi estas tiu, kiu formordis la tutan s
 
 Jes ja, la akvo estas tiel agrable friska kaj la suno tiel bele varma. Kaj ankaŭ bastonulo ĉi tie ĝis nun ne kaptis mlume. Kaj mi scias, kia sento estas. La tricent kaj kvindek gramoj cetere ne sufiĉus. Se vi pezus almenaŭ kilogramon. Kaj ĉar vi ja ekmordis kaj faris la kom-plezon al mi, ke mi ne tiel vane devis sidadi ĉi tie, kaj ĉar mi amas liberi, ĉar mi multe pli amas liberi ol povi manĝi ĝissate, kaj ĉar la suno ridas kaj la akvo bluas, kaj ĉar vi estas hispana fiŝeto: Hop, mi ne pafmortigos vin, gaje eknaĝu denove kaj ĝoju pri via vigla vivo. Ne tuj eniru en la reton de alia. Fornaĝu kaj salutu vian amikinon.
 
-Jen ĝi plaŭdas kaj naĝas kaj ridas, ke mi povas aŭdi tion ĝis sur la muro. Salutu vian amikinon! . . . a˛, merdon, forgesu tion . . .
+Jen ĝi plaŭdas kaj naĝas kaj ridas, ke mi povas aŭdi tion ĝis sur la muro. Salutu vian amikinon! . . . aĥ, merdon, forgesu tion . . .
 
 ”Vi estas stranga kaptisto de fiŝoj,” subite iu diris malantaŭ mi. Mi turnas min kaj vidas stari doganoficiston, kiu observis min dum la tuta tempo, kaj nun laŭte ridas.
 
@@ -2585,7 +2585,7 @@ Kiun koloron ŝia vesto havis, mi ne povis distingi, kvankam tio koncernis mian 
 
 Sed tio certe estis antaŭ tre longa tempo. Tio certe estis en la jaro, kiam Abraham fianĉiĝis kun Sara en Ur en
 
-˘aldeo. La eĝoj de la balustrado iam verdis. Ankaŭ tio estis antaŭ tre longa tempo. Post tiuj praaj tagoj Jorike travivis kelkajn centojn de pliaj farbadoj, laŭ la iro de la tempoj. Sed la ferdeklaboristoj neniam penis forskrapi la malnovan farbon. Verŝajne tio estis malpermesita al ili. ĉiukaze oni ĉiam metis la novan farbtavolon sur la malnovan, tiel ke Jorike nun tiom ampleksiĝis, ke ŝi ŝaj-skribis: ”Ilian mondon ili tute kovris per la sepa koloro. Kaj ili asertas, ke tiu koloro estas plenvalida. Kaj tiel ili opinias, ke ankaŭ ilia kovrilo ĵetita sur la mondon estas perfekta. Ilia ĉiopotenca, de Dio damnita, ne pretervidebla, sed senfine trankviliga grizo. Sep astroj estas kaj sep sakramentoj. Kaj tiel do ili bezonas la sepan koloron. Kaj tiel ili kovrante surŝmiras ĉion. Nenio plu de la profunda nigro de la radikoj, de la origino de ĉio estanta. Nenio plu de la klara blanko de la lumo. Nenio plu de la bluo, de la konsolanta fortiganta bluo de la tero. Nenion plu de la friskiga verdo de la akvo. Nenio plu de la flirtanta kaj viviga flavo de la aero. Nenio plu de la majesta ruĝo de la fajro. Nenio plu, kio varmigas la koron.
+Ĥaldeo. La eĝoj de la balustrado iam verdis. Ankaŭ tio estis antaŭ tre longa tempo. Post tiuj praaj tagoj Jorike travivis kelkajn centojn de pliaj farbadoj, laŭ la iro de la tempoj. Sed la ferdeklaboristoj neniam penis forskrapi la malnovan farbon. Verŝajne tio estis malpermesita al ili. ĉiukaze oni ĉiam metis la novan farbtavolon sur la malnovan, tiel ke Jorike nun tiom ampleksiĝis, ke ŝi ŝaj-skribis: ”Ilian mondon ili tute kovris per la sepa koloro. Kaj ili asertas, ke tiu koloro estas plenvalida. Kaj tiel ili opinias, ke ankaŭ ilia kovrilo ĵetita sur la mondon estas perfekta. Ilia ĉiopotenca, de Dio damnita, ne pretervidebla, sed senfine trankviliga grizo. Sep astroj estas kaj sep sakramentoj. Kaj tiel do ili bezonas la sepan koloron. Kaj tiel ili kovrante surŝmiras ĉion. Nenio plu de la profunda nigro de la radikoj, de la origino de ĉio estanta. Nenio plu de la klara blanko de la lumo. Nenio plu de la bluo, de la konsolanta fortiganta bluo de la tero. Nenion plu de la friskiga verdo de la akvo. Nenio plu de la flirtanta kaj viviga flavo de la aero. Nenio plu de la majesta ruĝo de la fajro. Nenio plu, kio varmigas la koron.
 
 Griza kaĉo sur la tutan teron. Tiel ili larĝe kaj dike rulpremas
 
@@ -2723,7 +2723,7 @@ Ju pli ŝi proksimiĝis des pli netolerebla fariĝis ŝia aspekto. Kaj la penso 
 
 Sur la antaŭferdeko staris la vaĉanaroj, kiuj havis liberan tempon kaj rigardis trans la balustradon al la kajo, por ankoraŭ per la okuloj avide ensuĉi de la firma tero ĉion, kion ili povis kapti en tiuj lastaj momentoj.
 
-Sufiĉe ofte en mia vivo mi vidis ĉifonulajn, ruiniĝintajn, anime detruitajn, kotŝmiritajn, de pedikoj kaj abscesoj kovritajn maristojn, en aziaj kaj sudamerikaj havenoj, pli ol abunde kaj en pleja perfekto, sed, ke mi vidis kiam ajn tian ŝipanaron kaj eĉ tian, kia post plurtaga serĉa vaga-do ne estis ĵetita sur la bordon post ŝiprompo, sed troviĝanta sur elveturanta vaporŝipo, mi ne povis memori. Ke io tia eblus, mi ne supozis. Mi certe ne aspektis eleganta, kaj por diri la veron, laŭ aspekto mi multe pli proksimis al trampo ol al neĉifonulo. Sed kompare kun tiu ĉi ŝipanaro mi aspektis kiel la ŝejko de ˛oroknabino ĉe la Ziegfeld Follies en Nov-Jorko. Tio ne estis mortula ŝipo.
+Sufiĉe ofte en mia vivo mi vidis ĉifonulajn, ruiniĝintajn, anime detruitajn, kotŝmiritajn, de pedikoj kaj abscesoj kovritajn maristojn, en aziaj kaj sudamerikaj havenoj, pli ol abunde kaj en pleja perfekto, sed, ke mi vidis kiam ajn tian ŝipanaron kaj eĉ tian, kia post plurtaga serĉa vaga-do ne estis ĵetita sur la bordon post ŝiprompo, sed troviĝanta sur elveturanta vaporŝipo, mi ne povis memori. Ke io tia eblus, mi ne supozis. Mi certe ne aspektis eleganta, kaj por diri la veron, laŭ aspekto mi multe pli proksimis al trampo ol al neĉifonulo. Sed kompare kun tiu ĉi ŝipanaro mi aspektis kiel la ŝejko de ĥoroknabino ĉe la Ziegfeld Follies en Nov-Jorko. Tio ne estis mortula ŝipo.
 
 Dio pardonu al mi tiun pekon; ili estis ja marrabistoj antaŭ la unua predo; piratoj1 persekutataj jam ses mo-1. pirato: la vorto devenas de la greka ’peiran’, serĉi sian feliĉon
 
@@ -2743,7 +2743,7 @@ vis alian kapkovrilon, kaj se li havus iun, li videble posedis sufiĉe da esteti
 
 Se mi estus sciinta, ke ili vere estas marrabistoj, mi estus petinta ilin surgenue, ke ili kunprenu min al glo-ro kaj oro. Sed se oni ne havas submarŝipon, marrabado en la nuna tempo ne plu valoras la penon.
 
-Ne, ĉar ili ne estas marrabistoj, do prefere la ekzekutiston, ol esti devigita veturi sur Jorike. La ŝipo, kiu povus forlogi min de la sunplena Hispanio, devus esti ŝipo almenaŭ duoble pli bona ol la Tuscaloosa. Ho ve, kiom longa tempo pasis. ĉu ŝi ankoraŭ estas hejme en Nov-Orleano? Nov-Orleano, Jackson Square, Levee kaj a˛ . . .
+Ne, ĉar ili ne estas marrabistoj, do prefere la ekzekutiston, ol esti devigita veturi sur Jorike. La ŝipo, kiu povus forlogi min de la sunplena Hispanio, devus esti ŝipo almenaŭ duoble pli bona ol la Tuscaloosa. Ho ve, kiom longa tempo pasis. ĉu ŝi ankoraŭ estas hejme en Nov-Orleano? Nov-Orleano, Jackson Square, Levee kaj aĥ . . .
 
 nu, mi foje surpiku denove sangokolbason; tuj post la preterpaso de la bunta kesto, mi ja eble kaptos dufun-tan. Se ne, estos same bone, tiukaze mi esploros, kion la nudelsupo faras, aŭ mi demandos, kion ili vespermanĝos sur la nederlanda ŝipo tie transe.
 
@@ -2778,7 +2778,7 @@ De kiam tio trafis min en Irlando, mi ne plu zorgis esti obeema kaj bona homo, �
 
 mi helpis al la komercisto en hotelĉambro tranĉi la splitojn el antikva kestokovrilo. Sed ankaŭ tio ankoraŭ ne estus tiel nepardonebla, se mi nur ne estus ĵurinta antaŭ la homoj je mia animo, ke mi mem kunportis la splitojn el Palestino, kie olda arabo konvertiĝinta al la kristani-smo, en kies familia posedo la splitoj dum okcent jaroj troviĝis, konfidis ilin al mi kun la solena certigo, ke Dio ensonĝe aperis al li kaj ordonis lin, ke tiuj ĉi splitoj trovu la vojon nur al Irlando kaj al neniu alia loko. La dokumentojn arablitere skribitajn ni povis montri kaj ankaŭ tradukon en la anglan, kiu eldiris, ke en la dokumento vere tio estas skribita, kion ni rakontis ĉe la jarfoiro. Tiaj petolaĵoj povas trafi superstiĉan homon, jes, sinjoro.
 
-Se ni almenaŭ estus sendintaj la enspezitan monon al monaęjo aŭ al la papo! Ankaŭ tiukaze ne estus tiom malbone kaj mi povus havi la esperon, ke oni pardonos al mi. Sed ni elspezis la monon por ni mem, kaj mi zorgis tre atente pri tio, ke mi ricevu la ĝustajn procentojn kaj tantiemojn. Sed neniel mi estis trompanto, mi estis nur viktimo de la superstiĉo, de mia superstiĉo, ĉar la bonaj homoj ja kredis al mi. Tiuj ne estis superstiĉaj.
+Se ni almenaŭ estus sendintaj la enspezitan monon al monaĥjo aŭ al la papo! Ankaŭ tiukaze ne estus tiom malbone kaj mi povus havi la esperon, ke oni pardonos al mi. Sed ni elspezis la monon por ni mem, kaj mi zorgis tre atente pri tio, ke mi ricevu la ĝustajn procentojn kaj tantiemojn. Sed neniel mi estis trompanto, mi estis nur viktimo de la superstiĉo, de mia superstiĉo, ĉar la bonaj homoj ja kredis al mi. Tiuj ne estis superstiĉaj.
 
 
 ĉapitro
@@ -3503,7 +3503,7 @@ rapide. Antaŭen al la litbenko, je la dudektria via vaĉo komencos.”
 
 Mi demandis min, en kiu jarcento mi vivas. Inter kian homan specon mi falis? Kiel ebriulo mi ŝanceliĝis al la kajuto.
 
-Jen estis la maro, la blua belega maro, kiun mi tiel pasie amis, ke la penso droni kiel honesta maristo en ĝi, neniam terurigis min. Tio ja estas la granda solena geedziĝo kun la ino, kiu tiom kapricas, kiu tiel kolere povas furiozi, kiu havas tian grandiozan temperamenton, kiu povas ridi tiel fascine kaj povas kanti tiajn ravajn lulkantojn, kaj kiu tiel mirinde belas, a˛, tiel supermezure belas.
+Jen estis la maro, la blua belega maro, kiun mi tiel pasie amis, ke la penso droni kiel honesta maristo en ĝi, neniam terurigis min. Tio ja estas la granda solena geedziĝo kun la ino, kiu tiom kapricas, kiu tiel kolere povas furiozi, kiu havas tian grandiozan temperamenton, kiu povas ridi tiel fascine kaj povas kanti tiajn ravajn lulkantojn, kaj kiu tiel mirinde belas, aĥ, tiel supermezure belas.
 
 
 i estis la sama maro, sur kiu veturis miloj kaj miloj da honestaj kaj sanaj ŝipoj. Kaj nun la sorto elektis min por veturi ŝipon, kiu malsaniĝis je lepro, kaj kiu nun veturis plu nur pro la espero, ke la maro kompatu. Sed la impreso trudis sin al mi, mi sentis tion, ke la maro ne volas akcepti la leproŝipon, por ke ĝi ne mem pestiĝu.
@@ -4872,7 +4872,7 @@ Kaj kial oni praktikas la honestan metion? ĉar oni ne havas laboron, ĉar oni n
 
 Mi volis aŭskulti, kion Stanislav travivis.
 
-”Ili? Ili?” Stanislav diris kaj ŝovis sian kapon pli an-taŭen kaj fiksnajlis min per siaj okuloj. ”Ili faras eĉ tute aliajn aferojn. Nokte ĉe la landlimoj okazas la plej vigla interŝanĝa negoco de homoj. La germanoj puŝas siajn maloportunajn eksterlandanojn kaj bolŝevistojn trans la nederlandan, belgan, francan kaj danan limojn, kaj tion ankaŭ la nederlandanoj, la belgoj, la francoj kaj la danoj faras. Mi certas, ke la svisoj, la ĉe˛oj kaj poloj tion tute same faras.”
+”Ili? Ili?” Stanislav diris kaj ŝovis sian kapon pli an-taŭen kaj fiksnajlis min per siaj okuloj. ”Ili faras eĉ tute aliajn aferojn. Nokte ĉe la landlimoj okazas la plej vigla interŝanĝa negoco de homoj. La germanoj puŝas siajn maloportunajn eksterlandanojn kaj bolŝevistojn trans la nederlandan, belgan, francan kaj danan limojn, kaj tion ankaŭ la nederlandanoj, la belgoj, la francoj kaj la danoj faras. Mi certas, ke la svisoj, la ĉeĥoj kaj poloj tion tute same faras.”
 
 
 Mi kapneis kaj diris: ”Tion mi ne kredas. Tio estas tute neleĝa.”
@@ -5345,7 +5345,7 @@ estingiĝis antaŭ nur unu tago, kaj kiam la najbara kaldronego ankoraŭ produkt
 
 ”Mi scias,” diras Stanislav, ”ni foje transveturis la ekvatoron, kiam estis ĝuste kristnasko4. Tiam ankoraŭ tiom varmegis, ke oni povis trabori la dikajn ferajn ŝip-vandojn per nura fingro. Oni eĉ ne devis bori. Nur tuŝo perfingre, kaj jam truo enestis5. Se oni kraĉis kontraŭ la 4. kristnasko: ĉirkaŭ kristnasko de la jaro 1918 en Munkeno, la revoluciaj laboristoj kun Erich Mühsam kaj la spartakistoj atakas la social-demokratan registaron de Kurt Eisner, kiu januare de 1919 arestigis 12 el la plej radikalaj kontraŭuloj.
 
-5. kaj jam truo enestis: temas pri la truo de Jeęzkel (8.7–18), pri kiu Thomas Müntzer (1489?- 1525), unu el la revoluciaj gvidantoj en la Germana Kamparana Milito, skribas la jenon:
+5. kaj jam truo enestis: temas pri la truo de Jeĥzkel (8.7–18), pri kiu Thomas Müntzer (1489?- 1525), unu el la revoluciaj gvidantoj en la Germana Kamparana Milito, skribas la jenon:
 
 ”Karaj kamaradoj, ni ankaŭ plivastigu la truon, por ke ĉiuj en la mondo vidu kaj kvazaŭ per manoj kaptu, kiaj estas niaj grandaj sinjoroj, kiuj tiel blasfeme faris pentritan vireton el nia
 
@@ -6288,7 +6288,7 @@ Sed kiam mi provis malligi la ŝnuregon, miaj manoj falis sen forto malsupren, k
 
 Soifo kaj malsato vekis min. Estis jam tago.
 
-Stanislav rigardis min per ruĝiĝintaj okuloj. Mia vizaĝo estis krustkovrita de la sala akvo. Mi rimarkis, ke Stanislav pene glutas, kvazaŭ li volus maĉi la propran langon aŭ kvazaŭ ĝi ĝenus lin kaj metus sin antaŭ lian traęon.
+Stanislav rigardis min per ruĝiĝintaj okuloj. Mia vizaĝo estis krustkovrita de la sala akvo. Mi rimarkis, ke Stanislav pene glutas, kvazaŭ li volus maĉi la propran langon aŭ kvazaŭ ĝi ĝenus lin kaj metus sin antaŭ lian traĥon.
 
 En liaj okuloj ekflamis kolero, kaj li vokis per raŭka voĉo: ”Vi ĉiam diris, ke la akvo sur Jorike fetoras. Tio ne estas vera. i estas fontakvo, tute freŝa, klara akvo el abia arbaro.”
 
@@ -6513,7 +6513,7 @@ Glosaro
 
 Enestas nur malofte uzataj vortoj, kaj nur la signifoj, kiuj koncernas la libron.
 
-(EDK): Erich-Dieter Krause, Großes Wörterbuch Esperanto-Deutsch
+(EDK): Erich-Dieter Krause, Groŝes Wörterbuch Esperanto-Deutsch
 
 — Hamburg, Buske 1999
 

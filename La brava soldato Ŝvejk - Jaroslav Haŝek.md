@@ -2,26 +2,26 @@
 
 *e* LIBRO
 
-*Jaroslav Haôek*
+*Jaroslav Haŝek*
 
 La brava
 
-soldato Ôvejk
+soldato Ŝvejk
 
 *1 • En la ariero*
 
 
 **1**
 
-LA BRAVA SOLDATO ÔVEJK
+LA BRAVA SOLDATO ŜVEJK
 
 *e* LIBRO
 
-*Jaroslav Haôek*
+*Jaroslav Haŝek*
 
 **AVENTUROJ DE LA BRAVA SOLDATO**
 
-**ÔVEJK DUM LA MONDMILITO**
+**ŜVEJK DUM LA MONDMILITO**
 
 **Parto 1: En la ariero**
 
@@ -44,33 +44,33 @@ LA BRAVA SOLDATO ÔVEJK
 
 *e* LIBRO
 
-La ideon verki romanon pri la brava soldato Ôvejk Jaroslav
+La ideon verki romanon pri la brava soldato Ŝvejk Jaroslav
 
-Haôek ekhavis jam en , kiam aperas unuaj rakontoj pri tiu ĉi heroo. Haôek estis satiristo — tial Ôvejk batalas per sia kurioza maniero kontraŭ etburĝoj, servileco,
+Haŝek ekhavis jam en , kiam aperas unuaj rakontoj pri tiu ĉi heroo. Haŝek estis satiristo — tial Ŝvejk batalas per sia kurioza maniero kontraŭ etburĝoj, servileco,
 
-malordo en iama aŭstri-hungara monarkio eĉ kontraŭ la monarkio mem. En la tempo, kiam ĉeąj rekrutoj dizertas el la
+malordo en iama aŭstri-hungara monarkio eĉ kontraŭ la monarkio mem. En la tempo, kiam ĉeĥj rekrutoj dizertas el la
 
-aŭstra armeo, subite aperas Ôvejk, kiu volas soldatservi kaj
+aŭstra armeo, subite aperas Ŝvejk, kiu volas soldatservi kaj
 
 batali por sinjoro imperiestro ĝis sia lasta spiro.
 
 Sed liaj servado kaj faroj vekas ĉie kaj ĉiam nur konfuzon.
 
-Kaj dum liaj superuloj furiozas, Ôvejk ne ekscitiĝas, estas pri
+Kaj dum liaj superuloj furiozas, Ŝvejk ne ekscitiĝas, estas pri
 
 ĉio kontenta kaj venkas ilin per sia bonula rigardo kaj stulta,
 
 senkulpa mieno.
 
-Tiun ĉi satiran intencon de Haôek ĉeąj legantoj tuj ekkomprenis kaj rakontoj pri Ôvejk — ĉar Ôvejk unue aperis ne
+Tiun ĉi satiran intencon de Haŝek ĉeĥj legantoj tuj ekkomprenis kaj rakontoj pri Ŝvejk — ĉar Ŝvejk unue aperis ne
 
 libroforme, sed en unuopaj kajeroj — akiris grandan popularecon. Aliflanke kritiko al la ĉiopova monarkio, primokado al
 
-ĝiaj institucioj kaj bohemia vivo, revoluciemo kaj certan tempon eĉ anarkismo de Haôek kaŭzis, ke li havis senĉese konfliktojn kun la polico kaj kun tiamaj leĝoj.
+ĝiaj institucioj kaj bohemia vivo, revoluciemo kaj certan tempon eĉ anarkismo de Haŝek kaŭzis, ke li havis senĉese konfliktojn kun la polico kaj kun tiamaj leĝoj.
 
-En la jaro 1915 Haôek soldatiĝis; sed baldaŭ post alveno al
+En la jaro 1915 Haŝek soldatiĝis; sed baldaŭ post alveno al
 
-la fronto li falis en kaptitecon kaj transiris al ĉeąj libervoluloj, batalantaj kontraŭ la monarkio. Tiutempe li verkis avenmano en formo de multaj rimarkoj eĉ tutaj ĉapitroj, kiujn
+la fronto li falis en kaptitecon kaj transiris al ĉeĥj libervoluloj, batalantaj kontraŭ la monarkio. Tiutempe li verkis avenmano en formo de multaj rimarkoj eĉ tutaj ĉapitroj, kiujn
 
 **3**
 
@@ -79,7 +79,7 @@ la fronto li falis en kaptitecon kaj transiris al ĉeąj libervoluloj, batalanta
 
 preskaŭ senŝanĝe li poste transprenis en la finan trian version. Unua parto de definitiva romano aperis en la jaro 1921.
 
-Kvankam Haôek laboris rapide, grava malsano ne ebligis al li
+Kvankam Haŝek laboris rapide, grava malsano ne ebligis al li
 
 la romanon fini. Diktante la kvaran volumon de sia verko li
 
@@ -91,25 +91,25 @@ Oficialaj instancoj kaj aŭtoritatoj ne akceptis la romanon
 
 kun tia entuziasmo kiel simplaj homoj. Eldonistoj ĝin rifuzis
 
-pro ”vulgara neartisma stilo kaj maldecaj vortoj”, ĉar tio abrupte kontraŭis tiaman oficialan imagon pri bona verko. Haôek mem pri tio diras, ke li intencis verki veran historian romanon kaj ne hezitis do uzi eĉ iujn akrajn vortojn, ĉar tiel oni
+pro ”vulgara neartisma stilo kaj maldecaj vortoj”, ĉar tio abrupte kontraŭis tiaman oficialan imagon pri bona verko. Haŝek mem pri tio diras, ke li intencis verki veran historian romanon kaj ne hezitis do uzi eĉ iujn akrajn vortojn, ĉar tiel oni
 
 fakte parolas. Sed estas fakto, ke krom tiuj ĉi ”neliteraturaj”
 
-vortoj Haôek kelkloke priskribas scenojn — precipe el batalkampoj — kun tia naturalismo, ke tio ne devas plaĉe soni al
+vortoj Haŝek kelkloke priskribas scenojn — precipe el batalkampoj — kun tia naturalismo, ke tio ne devas plaĉe soni al
 
 ĉies oreloj. Io simila koncernas ankaŭ lian primokadon al ĉio
 
-religia — kiel ateisto li ne kapablis eĉ ne volis bridi sian langon. La leganto prijuĝu do la romanon — kiel Haôek mem diras en postparolo al la unua parto — ”laŭ ĝia enhavo kaj en
+religia — kiel ateisto li ne kapablis eĉ ne volis bridi sian langon. La leganto prijuĝu do la romanon — kiel Haŝek mem diras en postparolo al la unua parto — ”laŭ ĝia enhavo kaj en
 
 ekscito ne ataku unuopajn vortojn”. Al tiu ĉi intenco li submetis ankaŭ sian stilon, kiu estas plurloke sufiĉe komplika,
 
-plena de diversaj sentencoj. Ôvejk kaj pluraj aliaj herooj de la
+plena de diversaj sentencoj. Ŝvejk kaj pluraj aliaj herooj de la
 
-romano parolas ne oficialan, sed popolan lingvon. Ôvejk mem
+romano parolas ne oficialan, sed popolan lingvon. Ŝvejk mem
 
 (sed ne nur li) ofte miksas diversajn ideojn kaj aferojn en unu
 
-longa frazo aŭ frazaro, kvazaŭ li volus ĉion diri per unu spiro. Tio estas la sekvo de tio, ke Haôek neniam tralegis kaj ne
+longa frazo aŭ frazaro, kvazaŭ li volus ĉion diri per unu spiro. Tio estas la sekvo de tio, ke Haŝek neniam tralegis kaj ne
 
 korektis tion, kion li jam verkis aŭ pli poste diktis. Li laboris
 
@@ -117,44 +117,39 @@ haste, ne havis tempon por fari eventualajn korektojn, ĉar li
 
 bezonis monon. Tio estas do tiu ”vulgara neartisma stilo”,
 
-kiun oni al li riproĉis. Al tiu ĉi stilo necesis alkonformigi an-
-
+kiun oni al li riproĉis. Al tiu ĉi stilo necesis alkonformigi ankaŭ la stilon de la traduko, ĉar Ŝvejkon formas ne nur tio,
 **4**
-
-
 *e* LIBRO
-
-kaŭ la stilon de la traduko, ĉar Ôvejkon formas ne nur tio,
 
 kion li faras kaj diras, sed ankaŭ, kiel li tion diras.
 
-Haôek verkis sub diversaj pseŭdonimoj, kaj tial eĉ nun oni
+Haŝek verkis sub diversaj pseŭdonimoj, kaj tial eĉ nun oni
 
 ne konas ĉiujn liajn verkojn kaj verketojn. En siaj pli ol 1200
 
-rakontoj kaj en la romano Aventuroj de la brava soldato Ôvejk
+rakontoj kaj en la romano Aventuroj de la brava soldato Ŝvejk
 
-dum la mondmilito li priskribas preskaŭ senescepte nur tiujn okazintaĵojn, kiujn travivis li mem aŭ liaj konatoj. Haôek
+dum la mondmilito li priskribas preskaŭ senescepte nur tiujn okazintaĵojn, kiujn travivis li mem aŭ liaj konatoj. Haŝek
 
-laboris ĉe drogisto Kokoôka (la unua ĉapitro), estis redaktoro
+laboris ĉe drogisto Kokoŝka (la unua ĉapitro), estis redaktoro
 
 de la revuo ”La mondo de la bestoj” kaj por tiu verkis artikolojn pri animaloj, kiujn li kreis en sia fantazio (la 2a parto de
 
 la romano), havis siajn spertojn pri hundoj (lia edzino Jarmila
 
-posedis hundejon). Ôvejk soldatas ĉe la 91a regimento en Âeské Budêjovice — kaj ĉe tiu ĉi regimento servis Jaroslav Haôek,
+posedis hundejon). Ŝvejk soldatas ĉe la 91a regimento en Âeské Budějovice — kaj ĉe tiu ĉi regimento servis Jaroslav Haŝek,
 
-pri kio li rakontas per la bu˛o de unujara volontulo Marek (la
+pri kio li rakontas per la buĥo de unujara volontulo Marek (la
 
-2a parto). Haôek ne tro rompis al si la kapon ankaŭ koncerne nomojn: multaj, se ne ĉiuj nomoj en lia romano estas nomoj de homoj, kiuj vere vivis (fiŝgardisto Jareô estis lia avo,
+2a parto). Haŝek ne tro rompis al si la kapon ankaŭ koncerne nomojn: multaj, se ne ĉiuj nomoj en lia romano estas nomoj de homoj, kiuj vere vivis (fiŝgardisto Jareŝ estis lia avo,
 
-Rotter, Blahník, ĉefleŭtenanto Lukáô, kapitano Ságner ktp;
+Rotter, Blahník, ĉefleŭtenanto Lukáŝ, kapitano Ságner ktp;
 
-vidu ankaŭ klarigojn fine de la romano). Haôek tre ofte ”elpruntis al si” la nomon de iu sia konato kaj al tiu atribuis aventurojn de iu alia, kio kompreneble ne ĉiam plaĉis al tiu, kies
+vidu ankaŭ klarigojn fine de la romano). Haŝek tre ofte ”elpruntis al si” la nomon de iu sia konato kaj al tiu atribuis aventurojn de iu alia, kio kompreneble ne ĉiam plaĉis al tiu, kies
 
-nomon Haôek menciis. Ankaŭ historiaj eventoj estas veraj,
+nomon Haŝek menciis. Ankaŭ historiaj eventoj estas veraj,
 
-same kiel diversaj aludoj pri okazaĵoj, kiujn la nuna generacio — ankaŭ la ĉeą — ofte jam ne komprenas, ĉar ĝi ilin ne
+same kiel diversaj aludoj pri okazaĵoj, kiujn la nuna generacio — ankaŭ la ĉeĥ — ofte jam ne komprenas, ĉar ĝi ilin ne
 
 travivis. Eble la klarigoj ĉe fino de la libro helpos forigi tiun
 
@@ -162,7 +157,7 @@ travivis. Eble la klarigoj ĉe fino de la libro helpos forigi tiun
 
 Sed tio neniel malpliigas la valoron de la verko, kiu prezentas unikan kontraŭmilitan romanon. ŝajne plej bone esprimis
 
-tion ĉeą verkisto Ivan Olbracht: ”En neniu kontraŭmilita
+tion ĉeĥ verkisto Ivan Olbracht: ”En neniu kontraŭmilita
 
 **5**
 
@@ -171,22 +166,21 @@ tion ĉeą verkisto Ivan Olbracht: ”En neniu kontraŭmilita
 
 romano evidentiĝas la tuta sentaŭgeco, idioteco kaj krudeco
 
-de la mondmilito tiel klare kiel en la romano de Haôek.”
+de la mondmilito tiel klare kiel en la romano de Haŝek.”
 
-La romano de Haôek estis tradukita en plurajn lingvojn kaj
+La romano de Haŝek estis tradukita en plurajn lingvojn kaj
 
 
 Montriĝis, ke diversaj redaktoroj, preparantaj la verkon al ĉiu
 
 
-kloke ne tute klara aŭ eĉ iom konfuza teksto, tiel ke nun ekĉi traduko, li trovos kelkajn malkongruajn teksterojn, deve-
-
+kloke ne tute klara aŭ eĉ iom konfuza teksto, tiel ke nun ekĉi traduko, li trovos kelkajn malkongruajn teksterojn, deve
 
 Fine mi havas agrablan devon kore danki al tiuj, kiuj tre
 
 afable helpis al mi ĉe traduko de unua parto de la romano (En
 
-la ariero): al sinjoro Adolf Stañura (ĉeą respubliko), kiu tre
+la ariero): al sinjoro Adolf Stañura (ĉeĥ respubliko), kiu tre
 
 zorge tralegis kaj kontrolis la tutan tekston de la unua parto,
 
@@ -203,25 +197,21 @@ Henri Vatré (Svisio), kiuj helpis forigi malglataĵojn en la traduko, proponis 
 
 ENKONDUKO
 
-Granda epoko postulas grandajn homojn. Ekzistas nekonataj, modestaj herooj, sen gloro kaj historio de Napoleono. Analizo de iliaj karakteroj ombrus gloron eĉ de Aleksandro la Macedona. En stratoj de Prago eblas hodiaŭ ren-
-
-konti ĉifonulon, kiu mem eĉ ne scias, kion li propre signifas
+Granda epoko postulas grandajn homojn. Ekzistas nekonataj, modestaj herooj, sen gloro kaj historio de Napoleono. Analizo de iliaj karakteroj ombrus gloron eĉ de Aleksandro la Macedona. En stratoj de Prago eblas hodiaŭ renkonti ĉifonulon, kiu mem eĉ ne scias, kion li propre signifas
 
 en historio de la nova granda epoko. Li iras sian vojon modeste, ĝenas neniun kaj ankaŭ lin ne ĝenas ĵurnalistoj, kiuj
 
 petus lin pri intervjuo. Se vi lin demandus pri lia nomo, li
 
-respondus al vi tre simple kaj senpretende: ”Mi estas Ôvejk….”
+respondus al vi tre simple kaj senpretende: ”Mi estas Ŝvejk….”
 
 Kaj tiu silentema, modesta ĉifonulo vere estas la malnova,
 
-heroa, kuraĝa kaj brava soldato Ôvejk, pri kiu en iama Aŭstri-
-
-Hungario parolis ĉiuj civitanoj de la reĝlando Bohemio kaj
+heroa, kuraĝa kaj brava soldato Ŝvejk, pri kiu en iama AŭstriHungario parolis ĉiuj civitanoj de la reĝlando Bohemio kaj
 
 kies gloro ne estingiĝos eĉ en la respubliko.
 
-Mi tre amas la bravan soldaton Ôvejk, kaj prezentante liajn
+Mi tre amas la bravan soldaton Ŝvejk, kaj prezentante liajn
 
 aventurojn dum la mondmilito mi estas konvinkita, ke vi ĉiuj
 
@@ -252,11 +242,11 @@ EN LA ARIERO
 
 1. INTERVENO DE LA BRAVA SOLDATO
 
-ÔVEJK EN LA MONDMILITON
+ŜVEJK EN LA MONDMILITON
 
 Do, oni mortigis nian Ferdinandon**1**,” diris la ordigistino
 
-al sinjoro Ôvejk, kiu, forlasinte antaŭ jaroj la soldatservon post kiam soldatkuracista komisiono definitive deklaris
+al sinjoro Ŝvejk, kiu, forlasinte antaŭ jaroj la soldatservon post kiam soldatkuracista komisiono definitive deklaris
 
 lin idioto, vivtenis sin per vendado de hundoj, abomenaj, aĉrasaj monstroj, kies genealogiojn li falsis.
 
@@ -264,22 +254,22 @@ Krom tiu ĉi okupo turmentis lin reŭmatismo kaj li ĝuste
 
 ŝmiris al si la genuojn per opodeldoko.
 
-”Kiun Ferdinandon, sinjorino Müller?” demandis Ôvejk, ne
+”Kiun Ferdinandon, sinjorino Müller?” demandis Ŝvejk, ne
 
 ĉesante masaĝi la genuojn, ”mi konas du Ferdinandojn. Unu,
 
-tiu servas ĉe drogisto Próôa kaj foje pro eraro li eltrinkis al li tie botelon da harkreskigaĵo, kaj mi konas ankoraŭ Ferdinanarkidukon Francisko Ferdinando d’Este kaj lian edzinon oni morpafis en Sarajevo la 28an de . Post unu monato Aŭstri-Hungario deklaris militon al Serbio kaj motivis tion per tiu ĉi murdo **9**
+tiu servas ĉe drogisto Próŝa kaj foje pro eraro li eltrinkis al li tie botelon da harkreskigaĵo, kaj mi konas ankoraŭ Ferdinanarkidukon Francisko Ferdinando d’Este kaj lian edzinon oni morpafis en Sarajevo la 28an de . Post unu monato Aŭstri-Hungario deklaris militon al Serbio kaj motivis tion per tiu ĉi murdo **9**
 
 
 *e* LIBRO
 
-don Kokoôka, tiun, kiu kolektas hundajn merdetojn. Pri ambaŭ ne estas domaĝe.”
+don Kokoŝka, tiun, kiu kolektas hundajn merdetojn. Pri ambaŭ ne estas domaĝe.”
 
 ”Sed, via moŝto, sinjoron arkidukon Ferdinando, tiun el
 
-Konopiôtê**2**, tiun grasan kaj pian.”
+Konopiŝtě**2**, tiun grasan kaj pian.”
 
-”Jesuo Maria!” ekkriis Ôvejk, ”tio estas ja bela novaĵo! Kaj
+”Jesuo Maria!” ekkriis Ŝvejk, ”tio estas ja bela novaĵo! Kaj
 
 kie tio al li, sinjoro arkiduko, okazis?”
 
@@ -305,7 +295,7 @@ volus ankaŭ veti, sinjorino Müller, ke la homo, kiu tion al li
 
 faris, bele sin tiucele vestis. Sciu, pafi sinjoron arkidukon, tio
 
-Konopiôtê: vilaĝeto ĉe Beneôov, proksime de Prago, kie arkiduko
+Konopiŝtě: vilaĝeto ĉe Beneŝov, proksime de Prago, kie arkiduko
 
 Ferdinando havis siajn kastelon kaj bienon kaj kie li vivis kun sia familio
 
@@ -332,7 +322,7 @@ faro.”
 
 ”Laŭdire estis tio pli da homoj, via moŝto.”
 
-”Tio estas memkomprenebla, sinjorino Müller,” diris Ôvejk,
+”Tio estas memkomprenebla, sinjorino Müller,” diris Ŝvejk,
 
 finante masaĝon de la genuoj, ”se vi intencus mortigi sinjoron
 
@@ -385,9 +375,9 @@ kaj tiu makulis oficajn dokumentojn.”
 
 ”Kaj kio okazis al tiu soldato?” demandis sinjorino Müller
 
-post momento, dum Ôvejk sin vestis.
+post momento, dum Ŝvejk sin vestis.
 
-”Li pendumis sin per ŝelko,” diris Ôvejk, purigante sian
+”Li pendumis sin per ŝelko,” diris Ŝvejk, purigante sian
 
 malmolan ĉapelon. ”Kaj la ŝelko eĉ ne estis lia. Tiun li pruntis al si de provoso, laŭdire ke falas al li la pantalono. ĉu li
 
@@ -395,9 +385,7 @@ atendu, kiam oni lin pafekzekutos? Sciu, sinjorino Müller, ke
 
 en tia situacio ĉiu perdas la kapon. La provoson oni pro tio
 
-degradis kaj kondamnis al ses monatoj. Sed li ilin ne sidpasigis. Li fuĝis Svision kaj nun faras tie predikiston de iu eklezio. En la nuna tempo estas nur malmulte da honestuloj, sinjorino Müller. Mi supozas, ke ankaŭ sinjoro arkiduko Ferdi-
-
-nando en Sarajevo mistaksis tiun homon, kiu lin mortpafis. Li
+degradis kaj kondamnis al ses monatoj. Sed li ilin ne sidpasigis. Li fuĝis Svision kaj nun faras tie predikiston de iu eklezio. En la nuna tempo estas nur malmulte da honestuloj, sinjorino Müller. Mi supozas, ke ankaŭ sinjoro arkiduko Ferdinando en Sarajevo mistaksis tiun homon, kiu lin mortpafis. Li
 
 vidis sinjoron kaj opiniis, tio estas bonedukita homo, se li al
 
@@ -411,14 +399,9 @@ lin unu, aŭ pli da pafoj?”
 
 sed dum du minutoj eblas per ĝi mortpafi dudek arkidukojn,
 
-magrajn aŭ grasajn. Kvankam, dirite inter ni, sinjorino Mül-
-
+magrajn aŭ grasajn. Kvankam, dirite inter ni, sinjorino Müller, dikan sinjoron arkidukon eblas trafi pli certe ol la maldikan. ĉu vi memoras, kiel tiam en Portugalio oni mortpafis
 **12**
-
-
 *e* LIBRO
-
-ler, dikan sinjoron arkidukon eblas trafi pli certe ol la maldikan. ĉu vi memoras, kiel tiam en Portugalio oni mortpafis
 
 tiun sian reĝon**7**? Ankaŭ li estis tia grasa. Vi ja scias, reĝo ja ne povas esti magra. Do, nun mi iras en la gastejon ’ĉe la kaliko’, kaj se iu venus ĉi tien por la rathundo, por kiu mi akceptis la antaŭpagon, diru al li, ke mi havas ĝin en mia kampara
 
@@ -524,7 +507,7 @@ am interesiĝis kaj neniam mi pri tio scivolis,” respondis sinjoro Palivec, �
 
 La kaŝpolicisto Bretschneider definitive silentiĝis kaj lia
 
-nubmieno pliboniĝis nur post alveno de Ôvejk, kiu, enirinte
+nubmieno pliboniĝis nur post alveno de Ŝvejk, kiu, enirinte
 
 la gastejon, mendis nigran bieron kun jena rimarko: ”Ankaŭ
 
@@ -534,21 +517,19 @@ La okuloj de Bretschneider eklumis plenaj de espero kaj li
 
 diris koncize:
 
-”En Konopiôtê flirtas dek nigraj flagoj.”
+”En Konopiŝtě flirtas dek nigraj flagoj.”
 
-”Pli konvenus dekdu,” respondis Ôvejk, farinte gluton.
+”Pli konvenus dekdu,” respondis Ŝvejk, farinte gluton.
 
 ”Kial vi opinias, ke dekdu?” demandis Bretschneider.
 
 ”Por ke tio estu kompleto, dekduo, tion eblas pli facile kalkuli kaj po dekduoj ĉiam pli malmultekoste aĉeti,” respondis
 
-Ôvejk.
+Ŝvejk.
 
-Regis silento, kiun rompis Ôvejk mem per ĝemo:
+Regis silento, kiun rompis Ŝvejk mem per ĝemo:
 
-”Li estas do jam tie en la sino de Dio, Dio donu al li eternan gloron. Li eĉ ne ĝisvivis por iĝi imperiestro. Kiam mi soldatis, generalo falis de sur sia ĉevalo kaj tute senĝene mortiĝis. Oni volis lin helpi, ree sidigi lin sur la ĉevalon, kaj mi-
-
-ras, ke li estas tute morta. Kaj ankaŭ lin atendis avanco al
+”Li estas do jam tie en la sino de Dio, Dio donu al li eternan gloron. Li eĉ ne ĝisvivis por iĝi imperiestro. Kiam mi soldatis, generalo falis de sur sia ĉevalo kaj tute senĝene mortiĝis. Oni volis lin helpi, ree sidigi lin sur la ĉevalon, kaj miras, ke li estas tute morta. Kaj ankaŭ lin atendis avanco al
 
 feldmarŝalo. Tio okazis ĉe soldata parado. Tiuj paradoj neniam kondukas al io bona. Ankaŭ en Sarajevo estis parado. Mi
 
@@ -560,38 +541,33 @@ dekkvar tagoj kaj kapriole ligita mi kuŝis du tagojn kiel Lazaro. Sed en la arm
 
 devas ekzisti, kretenaj uloj, alie vi grimpus sur arbojn kiel simioj, sed soldatservo faros el vi homojn, stultaj idiotoj.’ Kaj
 
-ĉu tio ne estas vero? Imagu parkon, ni diru tiun sur Karolo-
-
+ĉu tio ne estas vero? Imagu parkon, ni diru tiun sur Karoloplaco, kaj sur ĉiu arbo soldaton sen disciplino. Tion mi ĉiam
 **15**
-
-
 *e* LIBRO
-
-placo, kaj sur ĉiu arbo soldaton sen disciplino. Tion mi ĉiam
 
 plej multe timis.”
 
 ”En Sarajevo faris tion serboj,” ligis la parolon Bretschneider.
 
-”En tio vi eraras,” respondis Ôvejk, ”tion faris turkoj, pro
+”En tio vi eraras,” respondis Ŝvejk, ”tion faris turkoj, pro
 
-Bosnio kaj Hercegovino.” Kaj Ôvejk prezentis sian opinion pri
+Bosnio kaj Hercegovino.” Kaj Ŝvejk prezentis sian opinion pri
 
 la internacia politiko de Aŭstrio en Balkanio. En la jaro 1912
 
 turkoj malvenkis kontraŭ Serbio, Bulgario kaj Grekio. Ili volis, ke Aŭstrio al ili helpu, kaj kiam tio ne okazis, ili mortpafis Ferdinandon.
 
-”ĉu vi amas turkojn?” turnis sin Ôvejk al la gastejestro Palivec, ”ĉu vi amas tiujn paganajn hundojn, diru, ke ne?”
+”ĉu vi amas turkojn?” turnis sin Ŝvejk al la gastejestro Palivec, ”ĉu vi amas tiujn paganajn hundojn, diru, ke ne?”
 
 ”Gasto kiel gasto,” respondis Palivec, ”eĉ la turko. Por ni negocistoj ne ekzistas politiko. ĉiu pagu sian bieron, sidu en la
 
-gastejo kaj babilu, kion li volas. Tio estas mia principo. ĉu al tiu nia Ferdinando faris tion serbo aŭ turko, katoliko aŭ mahome-tano, anarkisto aŭ ĉeą radikalulo, por mi estas ĉio tio egala.”
+gastejo kaj babilu, kion li volas. Tio estas mia principo. ĉu al tiu nia Ferdinando faris tion serbo aŭ turko, katoliko aŭ mahome-tano, anarkisto aŭ ĉeĥ radikalulo, por mi estas ĉio tio egala.”
 
 ”Bone, sinjoro gastejestro,” diris Bretschneider, ree perdanta la esperon, ke iu el tiuj du lasos sin kapti, ”sed vi devas
 
 konfesi, ke tio estas granda perdo por Aŭstrio.”
 
-Anstataŭ la gastejestro respondis Ôvejk: ”Perdo tio estas,
+Anstataŭ la gastejestro respondis Ŝvejk: ”Perdo tio estas,
 
 tion oni ne povas nei. Terura perdo. Ferdinandon ne eblas
 
@@ -601,11 +577,11 @@ grasa.”
 
 ”Kion vi per tio pensas?” vigliĝis Bretschneider.
 
-”Kion mi per tio pensas?” respondis Ôvejk kontente, ”nur
+”Kion mi per tio pensas?” respondis Ŝvejk kontente, ”nur
 
 ĉi tion. Se li estus pli grasa, trafus lin apopleksio certe jam
 
-tiam, kiam en Konopiôtê li peladis maljunulinojn**10** kolektan-10 arkiduko Ferdinando kaj lia edzino estis ege avaraj kaj tre severe traktis la vilaĝanojn en Konopiôtê
+tiam, kiam en Konopiŝtě li peladis maljunulinojn**10** kolektan-10 arkiduko Ferdinando kaj lia edzino estis ege avaraj kaj tre severe traktis la vilaĝanojn en Konopiŝtě
 
 **16**
 
@@ -620,7 +596,7 @@ onklo de sinjoro imperiestro, kaj oni lin mortpafis. Tio estas
 
 ja malhonoro, la gazetaro estas plena de tio. Antaŭ jaroj ĉe ni
 
-en Budêjovice**11** dum sensignifa kverelo sur la vendoplaco oni mortpikis brutkomerciston, certan Bĝetislav Ludvík. Li havis
+en Budějovice**11** dum sensignifa kverelo sur la vendoplaco oni mortpikis brutkomerciston, certan Bĝetislav Ludvík. Li havis
 
 filon Bohuslav kaj kien ajn tiu venis vendi porkojn, tie oni
 
@@ -630,13 +606,13 @@ donis al li injekton.”
 
 ”Vi havas ja strangajn komparojn,” diris Bretschneider signifoplene, ”unue vi parolas pri Ferdinando kaj poste pri brutkomercisto.”
 
-”Ho ne, mi ne havas,” defendis sin Ôvejk, ”dio min gardu,
+”Ho ne, mi ne havas,” defendis sin Ŝvejk, ”dio min gardu,
 
 ke mi volu kompari iun kun iu alia. Sinjoro gastejestro mnas. Ke mi neniam kaj neniun komparis kun iu alia, ĉu?. Mi
 
 nur ne volus esti en la haŭto de tiu vidvino post la arkiduko**12**.
 
-Kion ŝi nun faros? La infanoj estas orfoj, la bienaro en Konopiôtê sen mastro. ĉu denove edziniĝi al iu nova arkiduko?
+Kion ŝi nun faros? La infanoj estas orfoj, la bienaro en Konopiŝtě sen mastro. ĉu denove edziniĝi al iu nova arkiduko?
 
 Kion ŝi gajnus, ŝi veturus kun li denove Sarajevon kaj vidviniĝus la duan fojon. Antaŭ jaroj en Zliv ĉe Hluboká estis
 
@@ -644,11 +620,11 @@ forstisto, li havis tian malbelan nomon Peniseto. Mortpafis lin
 
 ŝtelĉasantoj kaj restis post li vidvino kun du infanoj kaj post
 
-unu jaro ŝi prenis al si denove forstiston, Jozefon Ôavel el
+unu jaro ŝi prenis al si denove forstiston, Jozefon Ŝavel el
 
 Mydlovary. Kaj ankaŭ tiun oni al ŝi mortpafis. Poste ŝi
 
-11 ĝuste Âeské Budêjovice, la plej granda urbo de suda Bohemio
+11 ĝuste Âeské Budějovice, la plej granda urbo de suda Bohemio
 
 12 eraro de la aŭtoro, krom arkiduko Ferdinando oni mortpafis ankaŭ lian edzinon
 
@@ -665,7 +641,7 @@ kaj tiam ŝi havis kun tiuj forstistoj jam ses infanojn. ŝi estis eĉ en kancel
 
 turmenton ŝi havas kun forstistoj. Oni do rekomendis al ŝi
 
-fiŝgardiston Jareô el la bastiono de Raòice. Kaj kion vi al tio
+fiŝgardiston Jareŝ el la bastiono de Ražice. Kaj kion vi al tio
 
 dirus, tiun oni al ŝi dronigis, kiam li fiŝkaptis en lago, kaj kun li ŝi havis du infanojn. Poste ŝi prenis al si bestokastriston el
 
@@ -687,7 +663,7 @@ ordinara ofendo al sinjoro imperiestro, kian oni faras en ebriego.”
 
 kaj poste tion bedaŭras.”
 
-”Kiajn ofendojn al sinjoro imperiestro oni faras en ebriego?” ripetis Ôvejk, ”diversajn. Ebriiĝu, igu ludi al vi la aŭstran himnon kaj aŭskultu, kiel vi parolos. Vi elpensos pri sinjoro
+”Kiajn ofendojn al sinjoro imperiestro oni faras en ebriego?” ripetis Ŝvejk, ”diversajn. Ebriiĝu, igu ludi al vi la aŭstran himnon kaj aŭskultu, kiel vi parolos. Vi elpensos pri sinjoro
 
 **18**
 
@@ -706,7 +682,7 @@ lin insulti. Se nun io eksplodus, mi irus libervole kaj servus al
 
 sinjoro imperiestro ĝis mia lasta spiro.”
 
-Ôvejk faris profundan gluton kaj daŭrigis: ”ĉu vi opinias, ke
+Ŝvejk faris profundan gluton kaj daŭrigis: ”ĉu vi opinias, ke
 
 sinjoro imperiestro lasos tion ĉi-tiel? Vi konas lin malbone. La
 
@@ -714,7 +690,7 @@ milito kontraŭ turkoj estas neevitebla. Vi mortigis mian oĉjon, jen do havu su
 
 Rusio helpos nin en tiu milito. Estos masakro.”
 
-En tiu profeta momento Ôvejk aspektis bele. Lia naiva vizaĝo, ridetanta kiel plenluno, entuziasme brilis. Por li ĉio estis
+En tiu profeta momento Ŝvejk aspektis bele. Lia naiva vizaĝo, ridetanta kiel plenluno, entuziasme brilis. Por li ĉio estis
 
 tute klara.
 
@@ -743,21 +719,21 @@ Bretschneider leviĝis kaj solene proklamis: ”Pli vi ne devas
 
 diri, iru kun mi en la koridoron, tie mi diros ion al vi.”
 
-Ôvejk eliris malantaŭ la kaŝpolicisto en la koridoron, kie
+Ŝvejk eliris malantaŭ la kaŝpolicisto en la koridoron, kie
 
-atendis lin eta surprizo, kiam lia bierkunulo montris al li ”agleton” **17** kaj proklamis, ke li Ôvejkon arestas kaj tuj forkondukos al polica direkcio. Ôvejk klopodis klarigi, ke tiu sinjoro
+atendis lin eta surprizo, kiam lia bierkunulo montris al li ”agleton” **17** kaj proklamis, ke li Ŝvejkon arestas kaj tuj forkondukos al polica direkcio. Ŝvejk klopodis klarigi, ke tiu sinjoro
 
-ŝajne eraras, ke li, Ôvejk, estas absolute senkulpa kaj ne diris
+ŝajne eraras, ke li, Ŝvejk, estas absolute senkulpa kaj ne diris
 
 eĉ unu vorton, kiu povus iun ofendi.
 
-Sed Bretschneider al li respondis, ke Ôvejk vere kulpiĝis pri
+Sed Bretschneider al li respondis, ke Ŝvejk vere kulpiĝis pri
 
 kelke da punindaj faroj, inter kiuj ĉefan rolon ludas la krimo
 
 de ŝtatperfido.
 
-Poste ili revenis en la gastejon kaj Ôvejk diris al sinjoro Palivec:
+Poste ili revenis en la gastejon kaj Ŝvejk diris al sinjoro Palivec:
 
 ”Mi havis kvin bierojn kaj kornbulkon kun kolbaseto. Nun
 
@@ -781,7 +757,7 @@ dum via foresto?”
 
 kaj vespere ni por vi alveturos.”
 
-”Ne faru al vi pro tio la zorgojn, ” konsolis lin Ôvejk, ”mi
+”Ne faru al vi pro tio la zorgojn, ” konsolis lin Ŝvejk, ”mi
 
 iras tien nur pro ŝtatperfido.”
 
@@ -804,7 +780,7 @@ Bretschneider ekridetis kaj triumfe proklamis:
 
 ”Pro tio, ke vi diris, ke muŝoj fekis sur sinjoron imperiestron. Oni jam elpelos al vi tiun sinjoron imperiestron el la kapo.”
 
-Kaj Ôvejk forlasis la gastejon ’ĉe la kaliko’ en akompano de
+Kaj Ŝvejk forlasis la gastejon ’ĉe la kaliko’ en akompano de
 
 la kaŝpolicito, kiun li demandis, rigardante lian vizaĝon kun
 
@@ -816,13 +792,13 @@ sia bonula rideto, kiam ili eliris sur straton:
 
 ”Mi opinias, ke kiel arestito mi ne rajtas paŝi sur trotuaro.”
 
-Kiam ili eniris pordegon de la polica direkcio, Ôvejk diris:
+Kiam ili eniris pordegon de la polica direkcio, Ŝvejk diris:
 
 ”Do, bele pasis al ni la tempo. ĉu vi ofte gastas en ’ĉe la
 
 kaliko’?”
 
-Kaj dum oni kondukis Ôvejkon en akceptan kancelarion,
+Kaj dum oni kondukis Ŝvejkon en akceptan kancelarion,
 
 sinjoro Palivec, transdonante la gastejon ’ĉe la kaliko’ al sia
 
@@ -830,7 +806,7 @@ ploranta edzino, konsolis ŝin per sia kurioza maniero:
 
 ”Ne ploru, ne bleku, kion oni povas fari al mi pro la surfekita bildo de sinjoro imperiestro?”
 
-Kaj tiel intervenis la brava soldato Ôvejk en la mondmiliton per sia plaĉa, ĉarma maniero. Historiistojn interesos, ke
+Kaj tiel intervenis la brava soldato Ŝvejk en la mondmiliton per sia plaĉa, ĉarma maniero. Historiistojn interesos, ke
 
 li antaŭvidis foran estonton. Se la situacio evoluis poste alie,
 
@@ -841,7 +817,7 @@ ol kiel li prezentis ĝin en ’ĉe la kaliko’, ni devas konsideri, ke li ne h
 
 *e* LIBRO
 
-2. LA BRAVA SOLDATO ÔVEJK
+2. LA BRAVA SOLDATO ŜVEJK
 
 EN LA POLICA DIREKCIO
 
@@ -851,13 +827,13 @@ maljuna inspektoro en akcepta kancelario diris per sia bonula voĉo:
 
 ”Vi pagos kare pro tiu Ferdinando!”
 
-Kiam oni fermis Ôvejkon en unu el multaj kameroj de la
+Kiam oni fermis Ŝvejkon en unu el multaj kameroj de la
 
 unua etaĝo, li trovis tie kompanion de ses homoj. Kvin el ili
 
 sidis ĉirkaŭ tablo, kaj en angulo sur tabullito kaŭris mezaĝa
 
-viro, kvazaŭ li ilin evitus. Ôvejk komencis eldemandadi unu
+viro, kvazaŭ li ilin evitus. Ŝvejk komencis eldemandadi unu
 
 viron post la alia, kial ili estas malliberigitaj.
 
@@ -882,15 +858,13 @@ nenion komunan por ke ne falu sur lin suspekto, li sidas ĉi tie
 
 nur pro rabmurda provo kontraŭ bienmastro el Holice.
 
-Ôvejk sidiĝis al la kompanio de konspiruloj ĉe la tablo, kiuj
+Ŝvejk sidiĝis al la kompanio de konspiruloj ĉe la tablo, kiuj
 
 rakontis al si jam la dekan fojon, kiel ili en tion implikiĝis.
 
 ĉiujn krom unu trafis tio en gastejo, vinejo aŭ kafejo. La
 
-escepton faris neordinare dika sinjoro kun okulvitroj kaj plorŝvelaj okuloj, kiu estis arestita hejme en sia loĝejo, ĉar du tagojn antaŭ la Sarajeva atenco li pagis ’ĉe Brejôka’ konsumaĵon de du serbaj studentoj de teknika altlernejo, kaj detekti-
-
-vo Brixvidis lin ebria en ilia kompanio en Æetêzová-strato, en
+escepton faris neordinare dika sinjoro kun okulvitroj kaj plorŝvelaj okuloj, kiu estis arestita hejme en sia loĝejo, ĉar du tagojn antaŭ la Sarajeva atenco li pagis ’ĉe Brejŝka’ konsumaĵon de du serbaj studentoj de teknika altlernejo, kaj detektivo Brixvidis lin ebria en ilia kompanio en Æetězová-strato, en
 
 ’Montmartre’, kie li ankaŭ pagis anstataŭ ili, kiel li jam konfirmis en protokolo per sia subskribo.
 
@@ -916,7 +890,7 @@ psikologian analizon de ĉiu atenco per vortoj:
 
 eldiron polica komisaro dum enketo.
 
-Tria konspirulo estis prezidanto de bonfara societo ”Dobromil” en Hodkoviâky. En la tago, kiam oni faris la atencon,
+Tria konspirulo estis prezidanto de bonfara societo ”Dobromil” en Hodkovičky. En la tago, kiam oni faris la atencon,
 
 **23**
 
@@ -996,7 +970,7 @@ Tiujn vortojn li kriis ankaŭ ĉe la pordego de la polica direkcio, tiujn vortoj
 
 Elaŭskultinte ĉiujn tiujn terurajn konspirulajn historiojn,
 
-Ôvejk trovis konvena klarigi al ili absolutan senesperon de ilia
+Ŝvejk trovis konvena klarigi al ili absolutan senesperon de ilia
 
 situacio.
 
@@ -1025,13 +999,13 @@ strangolis siajn novnaskitajn ĝemelojn. Kvankam ŝi ĵuris, ke
 
 ŝin tamen nur pro duobla murdo. Aŭ tiu senkulpa cigano el
 
-Zábêhlice**19**, kiu dum Kristnaska nokto enŝteliĝis en nutraĵvendejon. Li ĵuris, ke li iris nur sin varmigi, sed tio al li neniel helpis. Ho ve, se tribunalo prenas jam ion en siajn manojn.
+Záběhlice**19**, kiu dum Kristnaska nokto enŝteliĝis en nutraĵvendejon. Li ĵuris, ke li iris nur sin varmigi, sed tio al li neniel helpis. Ho ve, se tribunalo prenas jam ion en siajn manojn.
 
 Sed tiu ’ho ve’ devas esti. Eble ne ĉiuj homoj estas tiaj friponoj, kiel eblas pri ili supozi; sed kiel nun distingi bonulon de
 
 fiulo, precipe en la nuna, tiel streĉa tempo, kiam oni forpafis
 
-tiun Ferdinandon? Kiam mi soldatis ĉe ni en Budêjovice, en
+tiun Ferdinandon? Kiam mi soldatis ĉe ni en Budějovice, en
 
 arbaro malantaŭ ekzercejo iu mortpafis hundon de sinjoro
 
@@ -1053,22 +1027,16 @@ estu pompa.”
 
 viro.
 
-”Ankaŭ Jesuo Kristo estis senkulpa,” diris Ôvejk, ”kaj ankaŭ
+”Ankaŭ Jesuo Kristo estis senkulpa,” diris Ŝvejk, ”kaj ankaŭ
 
-lin oni krucumis. Nenie, neniam kaj por neniu gravis ia sen-
-
+lin oni krucumis. Nenie, neniam kaj por neniu gravis ia senkulpa homo. Fermi la faŭkon kaj plu servi, kiel oni diradis al
 19 praga kvartalo
-
 **26**
-
-
 *e* LIBRO
-
-kulpa homo. Fermi la faŭkon kaj plu servi, kiel oni diradis al
 
 ni dum la soldatservo. Tio estas la plej bona kaj la plej bela.”
 
-Ôvejk kuŝiĝis sur tabulliton kaj kontente ekdormis.
+Ŝvejk kuŝiĝis sur tabulliton kaj kontente ekdormis.
 
 Intertempe oni alkondukis du novajn virojn. Unu el ili estis bosniano. Li paŝis tra la kamero, dentgrincis kaj ĉiu dua lia
 
@@ -1078,19 +1046,19 @@ polica direkcio perdiĝos lia stratvendista korbo.
 
 La alia nova gasto estis sinjoro Palivec, kiu, rimarkinte sian
 
-konaton Ôvejk, vekis lin kaj per tragikoplena voĉo ekvokis:
+konaton Ŝvejk, vekis lin kaj per tragikoplena voĉo ekvokis:
 
 ”Ankaŭ mi estas jam ĉi tie!”
 
-Ôvejk kore skuis lian manon kaj proklamis:
+Ŝvejk kore skuis lian manon kaj proklamis:
 
 ”Mi vere ĝojas. Mi sciis, ke tiu sinjoro tenos la vorton, kiam
 
 li al vi diris, ke oni por vi venos. Tia akurateco estas bona afero.”
 
-Sed sinjoro Palivec rimarkis, ke tia akurateco valoras merdon kaj flustre Ôvejkon demandis, ĉu la ceteraj arestitaj sinjoroj ne estas ŝtelistoj, ĉar tio povus al li, la negocisto, malutili.
+Sed sinjoro Palivec rimarkis, ke tia akurateco valoras merdon kaj flustre Ŝvejkon demandis, ĉu la ceteraj arestitaj sinjoroj ne estas ŝtelistoj, ĉar tio povus al li, la negocisto, malutili.
 
-Ôvejk klarigis al li, ke ĉiuj krom unu, kiu sidas ĉi tie pro
+Ŝvejk klarigis al li, ke ĉiuj krom unu, kiu sidas ĉi tie pro
 
 rabmurda provo kontraŭ bienmastro el Holice, apartenas al
 
@@ -1106,7 +1074,7 @@ ceterajn komencis tio interesi, li rakontis al ili, kiel muŝoj malpurigis al li
 
 la muŝoj ne pardonos,” li aldonis minace.
 
-Ôvejk denove ekkuŝis, sed li ne dormis longe, ĉar oni venis
+Ŝvejk denove ekkuŝis, sed li ne dormis longe, ĉar oni venis
 
 por forkonduki lin al enketo.
 
@@ -1117,7 +1085,7 @@ por forkonduki lin al enketo.
 
 Kaj tiel, suprenirante tra ŝtuparo al la tria sekcio cele de
 
-enketo, Ôvejk portis sian krucon sur la supron de Golgoto,
+enketo, Ŝvejk portis sian krucon sur la supron de Golgoto,
 
 mem ne konsciante sian martirecon.
 
@@ -1139,11 +1107,11 @@ trajtoj de besta krueleco, kvazaŭ li ĵus elfalus el la libro de
 
 Lombroso**20** ”Pri krimulaj tipoj”.
 
-Li sangsoife ekrigardis Ôvejkon kaj diris:
+Li sangsoife ekrigardis Ŝvejkon kaj diris:
 
 ”Ne mienu tiel idiote.”
 
-”Mi ne povas min helpi,” respondis Ôvejk serioze, ”oni liberigis min de soldatservo pro idioteco kaj speciala komisiono ofice deklaris min idioto. Mi estas ofica idioto.”
+”Mi ne povas min helpi,” respondis Ŝvejk serioze, ”oni liberigis min de soldatservo pro idioteco kaj speciala komisiono ofice deklaris min idioto. Mi estas ofica idioto.”
 
 La krimultipa sinjoro dentklakis:
 
@@ -1151,7 +1119,7 @@ La krimultipa sinjoro dentklakis:
 
 havas ĉiujn kvin sensojn kune.”
 
-Kaj nun li elnombris al Ôvejk la tutan vicon de diversaj krimoj, komencante per ŝtatperfido kaj finante per ofendo al Lia
+Kaj nun li elnombris al Ŝvejk la tutan vicon de diversaj krimoj, komencante per ŝtatperfido kaj finante per ofendo al Lia
 
 Moŝto kaj membroj de imperiestra domo. Meze de tiu grupo brilis aprobo al la murdo de la arkiduko Ferdinando, de
 
@@ -1168,7 +1136,7 @@ ribelo, ĉar ĉio tio okazis en publika ejo.
 
 *e* LIBRO
 
-”Estas da tio multe,” respondis Ôvejk senkulpe, ”grandkvante malutilas ĉio.”
+”Estas da tio multe,” respondis Ŝvejk senkulpe, ”grandkvante malutilas ĉio.”
 
 ”Nu vidu, ke vi tion rekonas.”
 
@@ -1176,11 +1144,11 @@ ribelo, ĉar ĉio tio okazis en publika ejo.
 
 nenion. Kiel kiam mi soldatis…”
 
-”Fermu la faŭkon!” alkriis la polica konsilisto Ôvejkon, ”kaj
+”Fermu la faŭkon!” alkriis la polica konsilisto Ŝvejkon, ”kaj
 
 parolu, nur kiam mi vin pri io demandos! ĉu vi komprenas?”
 
-”Kial mi ne komprenus,” diris Ôvejk, ”obee mi raportas, ke
+”Kial mi ne komprenus,” diris Ŝvejk, ”obee mi raportas, ke
 
 mi komprenas kaj scias orientiĝi en ĉio, kion vi bonvolas diri.”
 
@@ -1193,19 +1161,19 @@ mi komprenas kaj scias orientiĝi en ĉio, kion vi bonvolas diri.”
 
 de ’Nacia politiko’, nomatan ’La bojulino’**21**.”
 
-”For!” alkriegis Ôvejkon la sinjoro de besta mieno.
+”For!” alkriegis Ŝvejkon la sinjoro de besta mieno.
 
-Kiam oni kondukis lin el la kancelario, Ôvejk diris:
+Kiam oni kondukis lin el la kancelario, Ŝvejk diris:
 
 ”Bonan nokton, via moŝto.”
 
-Reveninte en sian kameron Ôvejk anoncis al ĉiuj arestitoj,
+Reveninte en sian kameron Ŝvejk anoncis al ĉiuj arestitoj,
 
 ke la enketo estas amuzo. ”Oni vin iom alkrias kaj poste vin
 
 elpelos.”
 
-”Iam,” daŭrigis Ôvejk, ”tio estis pli terura. Foje mi legis libron, ke akuzito devis paŝi sur ardigita fero kaj trinki fanditan plumbon, por ke montriĝu, ĉu li estas senkulpa. Aŭ oni
+”Iam,” daŭrigis Ŝvejk, ”tio estis pli terura. Foje mi legis libron, ke akuzito devis paŝi sur ardigita fero kaj trinki fanditan plumbon, por ke montriĝu, ĉu li estas senkulpa. Aŭ oni
 
 surmetis al li torturbotojn kaj streĉis lin sur eskalon, se li ne
 
@@ -1215,7 +1183,7 @@ kiel oni faris tion al sankta Johano de Nepomuk. Tiu laŭdire
 
 ĉe tio kriegis, kvazaŭ li estus sub tranĉiloj, kaj ne ĉesis, dum
 
-21 moknomo por la plej legata ĉeą ĉiutaga gazeto ’Národní politika’
+21 moknomo por la plej legata ĉeĥ ĉiutaga gazeto ’Národní politika’
 
 (Nacia politiko) en la tempo de la unua mondmilito
 
@@ -1230,7 +1198,7 @@ Estis pli da tiaj okazoj kaj poste la homon oni ankoraŭ kvaronumis aŭ palisumi
 
 nur en malsatigejon, tiam tia homo sentis sin kiel novnaskita.
 
-Nun esti malliberigita estas amuzo,” plu asertis Ôvejk kun
+Nun esti malliberigita estas amuzo,” plu asertis Ŝvejk kun
 
 plaĉo, ”nenia kvaronumo, neniaj torturbotoj, ni havas tabullitojn, tablon, benkon, ni ne premas nin unu al la alia, ni ricevas supon, oni donas al ni panon, alportas kruĉon da akvo,
 
@@ -1256,9 +1224,9 @@ Li ĝuste finis la defendon de moderna malliberigado de
 
 civitanoj, kiam gardisto malfermis la pordon kaj ekvokis:
 
-”Ôvejk, vestu vin kaj iru al la enketo.”
+”Ŝvejk, vestu vin kaj iru al la enketo.”
 
-”Mi vestos min,” respondis Ôvejk, ”kontraŭ tio mi havas
+”Mi vestos min,” respondis Ŝvejk, ”kontraŭ tio mi havas
 
 nenion, sed mi timas, ke temas pri eraro, de enketo oni min
 
@@ -1277,31 +1245,31 @@ enketo la duan fojon sinsekve kaj ili ankoraŭ ne estis tie nun
 
 ”Elŝoviĝu kaj ne babilu,” estis la respondo al ĝentlemana
 
-proklamo de Ôvejk.
+proklamo de Ŝvejk.
 
-Ôvejk denove troviĝis antaŭ la krimultipa sinjoro, kiu sen
+Ŝvejk denove troviĝis antaŭ la krimultipa sinjoro, kiu sen
 
 kia ajn enkonduko demandis lin severe kaj senkompate:
 
 ”ĉu vi konfesas ĉion?”
 
-Ôvejk fiksis siajn bonulajn, bluajn okulojn sur la senkompata homo kaj mole diris:
+Ŝvejk fiksis siajn bonulajn, bluajn okulojn sur la senkompata homo kaj mole diris:
 
 ”Se vi deziras, via moŝto, ke mi konfesu, mi obeos, tio ne
 
-povas al mi malutili. Sed se vi diros: ’Ôvejk, konfesu nenion,’
+povas al mi malutili. Sed se vi diros: ’Ŝvejk, konfesu nenion,’
 
 mi elturniĝos ĝis mia lasta spiro.”
 
-La severa sinjoro notis ion en aktoj, kaj enmanigante plumon al Ôvejk instigis lin tion subskribi.
+La severa sinjoro notis ion en aktoj, kaj enmanigante plumon al Ŝvejk instigis lin tion subskribi.
 
-Kaj Ôvejk subskribis la denuncon de Bretschneider eĉ jenan
+Kaj Ŝvejk subskribis la denuncon de Bretschneider eĉ jenan
 
 aldonon:
 
 Viaj supre montritaj akuzoj kontraŭ mi baziĝas sur vero.
 
-Jozefo Ôvejk
+Jozefo Ŝvejk
 
 Subskribinte, li turnis sin al la severa sinjoro:
 
@@ -1313,9 +1281,9 @@ Subskribinte, li turnis sin al la severa sinjoro:
 
 ne fordormu.”
 
-”For!” ekkriegis tio al Ôvejk hodiaŭ la duan fojon de kontraŭa flanko de la tablo, antaŭ kiu li staris.
+”For!” ekkriegis tio al Ŝvejk hodiaŭ la duan fojon de kontraŭa flanko de la tablo, antaŭ kiu li staris.
 
-Revenante en sian novan kraditan hejmon, Ôvejk diris al
+Revenante en sian novan kraditan hejmon, Ŝvejk diris al
 
 policisto, kiu lin akompanis:
 
@@ -1328,7 +1296,7 @@ Tuj kiam oni fermis malantaŭ li la pordon, la kunarestitoj
 
 *e* LIBRO
 
-surŝutis lin per diversaj demandoj, kiujn Ôvejk respondis klare:
+surŝutis lin per diversaj demandoj, kiujn Ŝvejk respondis klare:
 
 ”Mi ĵus konfesis, ke mi ŝajne mortigis la arkidukon Ferdinando. ”
 
@@ -1338,26 +1306,26 @@ nur la bosniano diris:
 
 ”Feliĉan vojaĝon.”
 
-Ekkuŝante sur la tabullito, Ôvejk proklamis:
+Ekkuŝante sur la tabullito, Ŝvejk proklamis:
 
 ”Domaĝe, ke ni ne havas ĉi tie vekhorloĝon.”
 
 Sed matene oni vekis lin eĉ sen vekhorloĝo kaj precize je
 
-la sesa horo veturigis Ôvejkon en ”verda Antono” **22** al la landa kriminala juĝejo.
+la sesa horo veturigis Ŝvejkon en ”verda Antono” **22** al la landa kriminala juĝejo.
 
-”Matena horo plena de oro,” diris Ôvejk al siaj kunvojaĝantoj, kiam la ”verda Antono” ekveturis el la pordego de la polica direkcio.
+”Matena horo plena de oro,” diris Ŝvejk al siaj kunvojaĝantoj, kiam la ”verda Antono” ekveturis el la pordego de la polica direkcio.
 
-22 arestitojn el diversaj pragaj kvartaloj oni veturigadis al polica direkcio per verde ŝmirita ĉevalveturilo. El la baptonomo de la unua koĉero Antono Douôa kaj koloro de la veturilo naskiĝis populara nomo por la veturilo ”verda Antono”, uzata ankaŭ pli poste por policaj aŭtomobiloj
+22 arestitojn el diversaj pragaj kvartaloj oni veturigadis al polica direkcio per verde ŝmirita ĉevalveturilo. El la baptonomo de la unua koĉero Antono Douŝa kaj koloro de la veturilo naskiĝis populara nomo por la veturilo ”verda Antono”, uzata ankaŭ pli poste por policaj aŭtomobiloj
 
 **32**
 
 
 *e* LIBRO
 
-3. ÔVEJK ANTAŭ KRIMINALAJ KURACISTOJ
+3. ŜVEJK ANTAŭ KRIMINALAJ KURACISTOJ
 
-Puraj, hejmecaj ĉambretoj de la landa kriminala juĝejo faris sur Ôvejk la plej favoran impreson. Kalkitaj muroj, nigre lakitaj kradoj kaj dika aresteja ĉefgardisto sinjoro Demartini kun violaj galonoj kaj borderaĵo sur la ofica kaskedo.
+Puraj, hejmecaj ĉambretoj de la landa kriminala juĝejo faris sur Ŝvejk la plej favoran impreson. Kalkitaj muroj, nigre lakitaj kradoj kaj dika aresteja ĉefgardisto sinjoro Demartini kun violaj galonoj kaj borderaĵo sur la ofica kaskedo.
 
 Viola koloro estas preskribita ne nur ĉi tie, sed ankaŭ ĉe religiaj ceremonioj en la Cindra Merkredo kaj la Paska Vendredo.
 
@@ -1384,17 +1352,17 @@ Escepton faris kelkaj sinjoroj (same kiel ankaŭ en la polica direkcio), kiuj ne
 
 trovi tritikon inter agrostemo.
 
-Al tia sinjoro oni alkondukis Ôvejkon por enketo. Iom aĝa
+Al tia sinjoro oni alkondukis Ŝvejkon por enketo. Iom aĝa
 
-sinjoro de bonanima mieno, kiu iam, enketante konatan murdiston Valeô, neniam forgesis al li diri: ”Bonvolu sidiĝi, sinjoro Valeô, ĉi-momente estas ĉi tie libera seĝo.”
+sinjoro de bonanima mieno, kiu iam, enketante konatan murdiston Valeŝ, neniam forgesis al li diri: ”Bonvolu sidiĝi, sinjoro Valeŝ, ĉi-momente estas ĉi tie libera seĝo.”
 
-Kiam oni alkondukis Ôvejkon, li kun sia denaska afablo petis lin sidiĝi kaj diris:
+Kiam oni alkondukis Ŝvejkon, li kun sia denaska afablo petis lin sidiĝi kaj diris:
 
-”ĉu vi do estas tiu sinjoro Ôvejk?”
+”ĉu vi do estas tiu sinjoro Ŝvejk?”
 
-”Mi opinias,” respondis Ôvejk, ”ke tiu mi devas esti, ĉar
+”Mi opinias,” respondis Ŝvejk, ”ke tiu mi devas esti, ĉar
 
-ankaŭ mia paĉjo estis Ôvejk kaj la panjo sinjorino Ôvejk. Mi ne
+ankaŭ mia paĉjo estis Ŝvejk kaj la panjo sinjorino Ŝvejk. Mi ne
 
 povas fari al ili tian malhonoron, ke mi malkonfesu mian nomon.”
 
@@ -1406,7 +1374,7 @@ rideto:
 
 konscienco.”
 
-”Mi havas ĉiam multe da tio sur la konscienco,” diris Ôvejk,
+”Mi havas ĉiam multe da tio sur la konscienco,” diris Ŝvejk,
 
 ridetante ankoraŭ pli afable ol sinjoro juĝeja konsilisto, ”povas esti, ke mi havas da tio sur la konscienco eĉ pli ol bonvolas havi vi, via moŝto.”
 
@@ -1429,7 +1397,7 @@ mi ne interbatiĝus kun ili pro mia propra subskribo. Per tio
 
 mi nepre al mi ne helpus. Devas esti ordo.”
 
-”Sinjoro Ôvejk, ĉu vi sentas vin tute sana?”
+”Sinjoro Ŝvejk, ĉu vi sentas vin tute sana?”
 
 ”Tute sana, tion ne tute, viamoŝta sinjoro konsilisto. Mi
 
@@ -1441,7 +1409,7 @@ al tio, se ni igus vin esplori fare de kriminalaj kuracistoj?”
 
 ”Mi opinias, ke mi ne fartas tiom malbone, por ke tiu sinjoroj superflue perdu pro mi la tempon. Min esploris jam sinjoro doktoro en la polica direkcio, ĉu mi ne havas gonoreon.”
 
-”Nu, sinjoro Ôvejk, ni tion tamen nur provos per sinjoroj
+”Nu, sinjoro Ŝvejk, ni tion tamen nur provos per sinjoroj
 
 kriminalaj kuracistoj. Ni formos komisionon kiel decas, vin ni
 
@@ -1461,7 +1429,7 @@ aŭtomobilo sur Karolo-placo, sed tio okazis jam antaŭ vico da
 
 jaroj.”
 
-Per tio estis la enketo finita, Ôvejk prezentis la manon al
+Per tio estis la enketo finita, Ŝvejk prezentis la manon al
 
 sinjoro juĝeja konsilisto kaj reveninte en sian ĉambreton, diris al siaj kunuloj:
 
@@ -1494,7 +1462,7 @@ en angulon. Sed pro tio, ke al unu el ili mi tramordis la suron,
 
 oni rekonis min tute sana kaj mia afero estis perdita.”
 
-”Mi tute ne timas la esploron fare de tiuj sinjoroj,” proklamis Ôvejk; ”kiam mi soldatis, esploris min bestokuracisto kaj
+”Mi tute ne timas la esploron fare de tiuj sinjoroj,” proklamis Ŝvejk; ”kiam mi soldatis, esploris min bestokuracisto kaj
 
 finiĝis tio tute bone.”
 
@@ -1506,11 +1474,11 @@ murdita per kontuzanta objekto en la kapon antaŭ kvardek
 
 jaroj. Mi aĝas tridek ok jarojn kaj estas malliberigita, kvankam mi posedas atestojn pri bapto, naskiĝo kaj loĝloko.”
 
-”Mi opinias,” diris Ôvejk, ”ke ni rigardu ĉion el la pli bona
+”Mi opinias,” diris Ŝvejk, ”ke ni rigardu ĉion el la pli bona
 
 flanko. ĉiu povas erari kaj devas erari, des pli, ju pli li pri io meditas. Kriminalaj kuracistoj estas homoj kaj homoj havas
 
-siajn mankojn. Kiel foje en Nusle, ĝuste ĉe la ponto trans Botiâ**24**, kiam mi estis survoje hejmen de ’ĉe Banzet’, venis al mi nokte sinjoro kaj ekbategis min per klabo sur la kapon; kaj
+siajn mankojn. Kiel foje en Nusle, ĝuste ĉe la ponto trans Botič**24**, kiam mi estis survoje hejmen de ’ĉe Banzet’, venis al mi nokte sinjoro kaj ekbategis min per klabo sur la kapon; kaj
 
 kiam mi kuŝis sur la tero, li prilumis min kaj diris: ’Tio estas
 
@@ -1559,20 +1527,14 @@ komencis la regionon ĉirkaŭ Kladno eviti. Tial li ordonis, ke
 
 ĝendarmoj alkonduku ajnan suspektan ulon, kiom ajn tio kostu. Foje ili do venigis al li sufiĉe dece vestitan homon, kiun
 
-oni trovis sidanta sur arbostumpo en arbaroj ĉe Lány. La ka-
-
+oni trovis sidanta sur arbostumpo en arbaroj ĉe Lány. La kapitano tuj igis detranĉi de lia jako peceton da basko, tiun donis priflari al siaj policaj hundoj kaj tiun homon oni poste
 25 praga kvartalo
-
 **37**
-
-
 *e* LIBRO
-
-pitano tuj igis detranĉi de lia jako peceton da basko, tiun donis priflari al siaj policaj hundoj kaj tiun homon oni poste
 
 forkondukis en brikfarejon malantaŭ la urbo kaj sur liajn spurojn ellasis tiujn dresitajn hundojn, kiuj lin trovis kaj alkondukis denove reen. Poste tiu homo devis grimpi sur eskalo en
 
-subtegmenton, salti trans muron kaj en fiŝlagon, kaj la hundoj malantaŭ li. Fine montriĝis, ke tiu homo estis ĉeą radikala deputito, kiu ekveturis al ekskurso en arbarojn ĉe Lány,
+subtegmenton, salti trans muron kaj en fiŝlagon, kaj la hundoj malantaŭ li. Fine montriĝis, ke tiu homo estis ĉeĥ radikala deputito, kiu ekveturis al ekskurso en arbarojn ĉe Lány,
 
 kiam jam tedis lin sidi en la parlamentejo. Tial mi diras, ke
 
@@ -1582,7 +1544,7 @@ stulta, nekulturita idioto. Eraras eĉ ministroj.”
 
 La komisiono de kriminalaj kuracistoj, kiu havis la taskon
 
-decidi, ĉu la mensa horizonto de Ôvejk respondas aŭ ne respondas al ĉiuj tiuj krimoj, pri kiuj oni lin akuzis, konsistis el tri neordinare seriozaj sinjoroj de tia pensmaniero, ke opinio
+decidi, ĉu la mensa horizonto de Ŝvejk respondas aŭ ne respondas al ĉiuj tiuj krimoj, pri kiuj oni lin akuzis, konsistis el tri neordinare seriozaj sinjoroj de tia pensmaniero, ke opinio
 
 de ĉiu unuopulo rimarkinde diferencis de kia ajn opinio de la
 
@@ -1590,11 +1552,11 @@ du ceteraj.
 
 Estis ĉi tie reprezentitaj tri diversaj sciencaj skoloj kaj psikiatriaj konceptoj.
 
-Se en la okazo de Ôvejk tiuj kontraŭaj sciencistaj tendaroj
+Se en la okazo de Ŝvejk tiuj kontraŭaj sciencistaj tendaroj
 
 venis al plena akordo, eblas tion klarigi sole per la konsterna
 
-impreso, kiun Ôvejk faris sur la tutan komisionon, kiam, enirinte la ĉambron, kie oni pretis esplori lian mensostaton kaj
+impreso, kiun Ŝvejk faris sur la tutan komisionon, kiam, enirinte la ĉambron, kie oni pretis esplori lian mensostaton kaj
 
 ekvidinte sur la muro pendantan bildon de la aŭstra monarko, li ekkriis:
 
@@ -1602,32 +1564,27 @@ ekvidinte sur la muro pendantan bildon de la aŭstra monarko, li ekkriis:
 
 La afero estis tute klara. Per la spontanea proklamo de
 
-Ôvejk forfalis la tuta vico da demandoj kaj restis nur kelkaj la
+Ŝvejk forfalis la tuta vico da demandoj kaj restis nur kelkaj la
 
-plej gravaj, por ke laŭ lia respondo konfirmiĝu la unua mie-
-
+plej gravaj, por ke laŭ lia respondo konfirmiĝu la unua mieno pri Ŝvejk surbaze de sistemo de psikiatria doktoro Kallerson, doktoro Heveroch kaj la anglo Weiking.
 **38**
-
-
 *e* LIBRO
-
-no pri Ôvejk surbaze de sistemo de psikiatria doktoro Kallerson, doktoro Heveroch kaj la anglo Weiking.
 
 ”ĉu radiumo pezas pli ol plumbo?”
 
-”Mi ĝin, bonvolu pardoni, ne pesis,” respondis Ôvejk kun
+”Mi ĝin, bonvolu pardoni, ne pesis,” respondis Ŝvejk kun
 
 sia afabla rideto.
 
 ”ĉu vi kredas la finiĝon de la mondo?”
 
-”Unue mi devus tiun finiĝon vidi,” diris Ôvejk flegme, ”sed
+”Unue mi devus tiun finiĝon vidi,” diris Ŝvejk flegme, ”sed
 
 nepre mi ne ĝisatendos ĝin jam morgaŭ.”
 
 ”ĉu vi scipovus elkalkuli la diametron de la terglobo?”
 
-”Tion mi, bonvolu pardoni, ne scipovus,” respondis Ôvejk,
+”Tion mi, bonvolu pardoni, ne scipovus,” respondis Ŝvejk,
 
 ”sed ankaŭ mi mem, sinjoroj, prezentos al vi enigmon: staras
 
@@ -1647,13 +1604,13 @@ La kriminalaj kuracistoj signifoplene ekrigardis unu la alian, tamen unu el ili 
 
 ”sed mi opinias, ke ĝi certe superas la profundon de Vltava
 
-sub la roko de Vyôehrad**26**.”
+sub la roko de Vyŝehrad**26**.”
 
 La prezidanto de la komisiono demandis koncize: ”ĉu sufiĉas?” sed unu el la membroj tamen ankoraŭ elpetis jenan demandon:
 
 ”Kiom estas 12897 multiplikita per 13863?”
 
-”729,” respondis Ôvejk, eĉ ne palpebruminte.
+”729,” respondis Ŝvejk, eĉ ne palpebruminte.
 
 ”Mi opinias, ke tio tute sufiĉas,” diris la prezidanto de la
 
@@ -1666,27 +1623,27 @@ komisiono, ”la akuziton oni povas forkonduki reen sur la antaŭan lokon.”
 
 *e* LIBRO
 
-”Mi dankas vin, sinjoroj,” proklamis Ôvejk ĝentile, ”ankaŭ
+”Mi dankas vin, sinjoroj,” proklamis Ŝvejk ĝentile, ”ankaŭ
 
 al mi tio tute sufiĉas.”
 
-Post lia foriro ĉiuj tri kolegoj akordiĝis, ke Ôvejk estas absoluta kreteno kaj idioto laŭ ĉiuj leĝoj de la naturo, kiujn malkovris psikiatriaj scienculoj.
+Post lia foriro ĉiuj tri kolegoj akordiĝis, ke Ŝvejk estas absoluta kreteno kaj idioto laŭ ĉiuj leĝoj de la naturo, kiujn malkovris psikiatriaj scienculoj.
 
 En raporto transdonita al enketa juĝisto estis interalie: ”La
 
 pli sube subskribitaj kriminalaj kuracistoj insistas pri plena
 
-mensa inerteco kaj denaska kretenismo de Jozefo Ôvejk, prezentita al la komisiono supre menciita, esprimanta sin ekzemple per la vortoj ’Vivu la imperiestro Francisko Jozefo la
+mensa inerteco kaj denaska kretenismo de Jozefo Ŝvejk, prezentita al la komisiono supre menciita, esprimanta sin ekzemple per la vortoj ’Vivu la imperiestro Francisko Jozefo la
 
 unua’, kiu eldiro plene sufiĉas por riveli la mensostaton de
 
-Jozefo Ôvejk kiel staton de absoluta idioto. La subskribita komisiono do proponas: 1. ĉesigi la enketadon kontraŭ Jozefo
+Jozefo Ŝvejk kiel staton de absoluta idioto. La subskribita komisiono do proponas: 1. ĉesigi la enketadon kontraŭ Jozefo
 
-Ôvejk, 2. transdoni Jozefon Ôvejk al psikiatria kliniko cele de
+Ŝvejk, 2. transdoni Jozefon Ŝvejk al psikiatria kliniko cele de
 
 observado kaj konstato, kiagrade estas lia mensostato danĝera por liaj ĉirkaŭuloj.”
 
-Dum oni skribis tiun ĉi raporton, Ôvejk rakontis al siaj kunarestitoj: ”Pri Ferdinando oni fajfis kaj babilis kun mi pri ankoraŭ pli grandaj idiotaĵoj. Fine ni al ni diris, ke al ni tute
+Dum oni skribis tiun ĉi raporton, Ŝvejk rakontis al siaj kunarestitoj: ”Pri Ferdinando oni fajfis kaj babilis kun mi pri ankoraŭ pli grandaj idiotaĵoj. Fine ni al ni diris, ke al ni tute
 
 sufiĉas, pri kio ni al ni rakontis, kaj ni disiris.”
 
@@ -1696,7 +1653,7 @@ sur kies herbejo oni hazarde elfosis skeleton. ”ĉio tio estas
 
 kanajlaĵo.”
 
-”Ankaŭ tiu kanajlaĵo devas ekzisti,” diris Ôvejk, ekkuŝante
+”Ankaŭ tiu kanajlaĵo devas ekzisti,” diris Ŝvejk, ekkuŝante
 
 sur sian pajlosakon. ”Se ĉiuj homoj dezirus al la aliaj nur bonon, ili tre baldaŭ ekstermus sin reciproke.”
 
@@ -1705,9 +1662,9 @@ sur sian pajlosakon. ”Se ĉiuj homoj dezirus al la aliaj nur bonon, ili tre ba
 
 *e* LIBRO
 
-4. ÔVEJK ELĴETITA EL FRENEZULEJO
+4. ŜVEJK ELĴETITA EL FRENEZULEJO
 
-Kiam pli poste Ôvejk prezentis la vivon en frenezulejo, li
+Kiam pli poste Ŝvejk prezentis la vivon en frenezulejo, li
 
 faris tiel per maniero de neordinara laŭdparolo: ”Mi vere ne scias, kial tiuj frenezuloj ekscitiĝas, kiam oni ilin tie tenas. La homo povas rampi tie nuda sur planko, hurli kiel ŝakalo, furiozi kaj mordi. Se oni farus tion ie sur promenejo, la
 
@@ -1734,7 +1691,7 @@ multaj ŝakludantoj, politikistoj, fiŝistoj kaj skoltoj, kolektantoj de poŝtma
 
 renkontiĝis tie ankaŭ kun kelke da profesoroj. Unu el ili senĉese min sekvis kaj instruis, ke la lulilo de ciganoj estis en
 
-Krkonoôe, kaj la alia al mi klarigadis, ke interne de la terglobo estas ankoraŭ unu globo, multe pli granda ol la ekstera.
+Krkonoŝe, kaj la alia al mi klarigadis, ke interne de la terglobo estas ankoraŭ unu globo, multe pli granda ol la ekstera.
 
 ĉiu povis tie babili, kion li volis kaj kion li havis ĝuste sur
 
@@ -1754,14 +1711,14 @@ inventis elektran energion.’ Kiel mi diras, estis tie tre bele kaj tiuj kelkaj
 
 la plej belaj momentoj de mia vivo.”
 
-27 multvoluma ĉeą enciklopedio, kiun eldonis J.V. Otto
+27 multvoluma ĉeĥ enciklopedio, kiun eldonis J.V. Otto
 
 **42**
 
 
 *e* LIBRO
 
-Kaj vere, jam la bonvenigo, kiu atendis Ôvejkon en frenezulejo, kiam oni forveturigis lin de la landa kriminala juĝejo
+Kaj vere, jam la bonvenigo, kiu atendis Ŝvejkon en frenezulejo, kiam oni forveturigis lin de la landa kriminala juĝejo
 
 cele de observado, superis lian imagon. Unue oni senvestigis
 
@@ -1769,7 +1726,7 @@ lin ĝisnude, poste donis al li kimonon kaj kondukis al banĉambro, tenante lin 
 
 mergis lin en kuvon kun varma akvo, poste lin eltiris kaj starigis sub malvarman duŝon. Tio ripetiĝis trifoje kaj poste ili
 
-lin demandis, kiel tio al li plaĉas. Ôvejk diris, ke tio estas pli bona ol en tiu banejo ĉe Karolo-ponto kaj ke li tre ŝatas sin
+lin demandis, kiel tio al li plaĉas. Ŝvejk diris, ke tio estas pli bona ol en tiu banejo ĉe Karolo-ponto kaj ke li tre ŝatas sin
 
 bani. ”Se vi ankoraŭ pritondos miajn ungojn kaj hararon,
 
@@ -1779,17 +1736,17 @@ Ankaŭ tiu ĉi deziro estis plenumita, kaj kiam la flegistoj
 
 ankoraŭ zorge lin elftrotis per spongo, ili volvis lin en litotukon kaj forportis en la unuan sekcion sur liton, kie ili lin kuŝigis, kovris kaj petis, ke li ekdormu.
 
-Ankoraŭ nun Ôvejk rakontas pri tio kun amo: ”Imagu, ke
+Ankoraŭ nun Ŝvejk rakontas pri tio kun amo: ”Imagu, ke
 
 ili min portis, tute forportis, en tiu momento mi sentis min
 
 tute feliĉege.”
 
-Kaj en la lito Ôvejk ankaŭ feliĉe ekdormis. Poste ili lin vekis por prezenti al li poton da lakto kaj bulkon. La bulko estis jam distranĉita je pecetoj, kaj dum unu flegisto tenis Ôvejkon je ambaŭ manoj, la alia trempis bulkpecetojn en lakto kaj
+Kaj en la lito Ŝvejk ankaŭ feliĉe ekdormis. Poste ili lin vekis por prezenti al li poton da lakto kaj bulkon. La bulko estis jam distranĉita je pecetoj, kaj dum unu flegisto tenis Ŝvejkon je ambaŭ manoj, la alia trempis bulkpecetojn en lakto kaj
 
 nutris lin, kiel oni nutras anseron per brankonusoj. Satiginte lin, la flegistoj prenis lin subbrake kaj forkondukis al necesejo, kie ili lin petis, ke li faru malgrandan kaj grandan korpan bezonon.
 
-Ankaŭ pri tiu ĉi bela momento Ôvejk rakontas kun amo kaj
+Ankaŭ pri tiu ĉi bela momento Ŝvejk rakontas kun amo kaj
 
 **43**
 
@@ -1798,7 +1755,7 @@ Ankaŭ pri tiu ĉi bela momento Ôvejk rakontas kun amo kaj
 
 mi certe ne devas ripeti liajn vortojn, kion ili poste al li faris.
 
-Mi menciu nur, ke Ôvejk diras:
+Mi menciu nur, ke Ŝvejk diras:
 
 ”Unu el ili tenis min ĉe tio en la brakoj.”
 
@@ -1806,7 +1763,7 @@ Alkondukinte lin reen, ili denove metis lin en la liton kaj
 
 denove petis, ke li ekdormu. Kiam li ekdormis, ili lin vekis kaj
 
-forkondukis en esplorejon, kie Ôvejk, starante tute nuda antaŭ du kuracistoj, rememoris la gloran tempon de sia rekrutiĝo. De liaj lipoj senvole glitis:
+forkondukis en esplorejon, kie Ŝvejk, starante tute nuda antaŭ du kuracistoj, rememoris la gloran tempon de sia rekrutiĝo. De liaj lipoj senvole glitis:
 
 ”Kapabla.”
 
@@ -1814,35 +1771,35 @@ forkondukis en esplorejon, kie Ôvejk, starante tute nuda antaŭ du kuracistoj, 
 
 paŝojn antaŭen kaj kvin reen.”
 
-Ôvejk faris da ili dek.
+Ŝvejk faris da ili dek.
 
 ”Mi ja diris al vi, ke vi faru kvin paŝojn,” reagis la kuracisto.
 
-”Min ne ĝenas fari kelke da paŝoj pli,” respondis Ôvejk.
+”Min ne ĝenas fari kelke da paŝoj pli,” respondis Ŝvejk.
 
 Poste la kuracistoj petis lin sidiĝi sur seĝon kaj unu el ili
 
 perkutis lian genuon. Poste li diris al la alia, ke la refleksoj
 
-estas tute normalaj, al kio tiu skuis la kapon kaj mem komencis frapi la genuon de Ôvejk, dum la unua suprenlevis liajn
+estas tute normalaj, al kio tiu skuis la kapon kaj mem komencis frapi la genuon de Ŝvejk, dum la unua suprenlevis liajn
 
 palpebrojn kaj trarigardis lian pupilon. Poste ambaŭ foriris al
 
 tablo kaj interŝanĝis kelke da latinaj terminoj.
 
-”Aŭdu, ĉu vi scias kanti?” demandis unu el ili Ôvejkon, ”ĉu
+”Aŭdu, ĉu vi scias kanti?” demandis unu el ili Ŝvejkon, ”ĉu
 
 vi povus ion al ni kanti?”
 
-”Sen problemoj, sinjoroj,” respondis Ôvejk, ”mi havas nek
+”Sen problemoj, sinjoroj,” respondis Ŝvejk, ”mi havas nek
 
 voĉon, nek muzikan aŭdosenton, sed mi tion provos, plenumi
 
 vian volon, se vi volas amuziĝi.”
 
-Kaj Ôvejk komencis:
+Kaj Ŝvejk komencis:
 
-*”Knab’ juneta, la mona˛o, *
+*”Knab’ juneta, la monaĥo, *
 
 *afliktite kapon tenas. *
 
@@ -1855,7 +1812,7 @@ Kaj Ôvejk komencis:
 
 *en okulojn liajn venas. *
 
-Plu mi tion ne scipovas,” daŭrigis Ôvejk, ”se vi deziras, mi
+Plu mi tion ne scipovas,” daŭrigis Ŝvejk, ”se vi deziras, mi
 
 kantos al vi:
 
@@ -1867,46 +1824,37 @@ kantos al vi:
 
 *Sopiro mia tien celas. *
 
-Kaj ankaŭ tion mi ne scipovas plu,” ĝemis Ôvejk. ”Mi scias ankoraŭ unuan strofon de ’Ho, mia hejm’**28**, ’General’ Windischgrätz**29**, grupo komandanta ekmilitis frue ĉe l’ sun’ leviĝanta’ kaj ankoraŭ kelke da similaj naciaj kantoj kiel: ’Gardu
+Kaj ankaŭ tion mi ne scipovas plu,” ĝemis Ŝvejk. ”Mi scias ankoraŭ unuan strofon de ’Ho, mia hejm’**28**, ’General’ Windischgrätz**29**, grupo komandanta ekmilitis frue ĉe l’ sun’ leviĝanta’ kaj ankoraŭ kelke da similaj naciaj kantoj kiel: ’Gardu
 
-Dio, Lian moŝton’**30**, ’Kiam ni la vojdirekton al Jaromêĝ ŝanĝis’
+Dio, Lian moŝton’**30**, ’Kiam ni la vojdirekton al Jaroměĝ ŝanĝis’
 
 kaj ’Ni salutas vin milfoje’**31**…”
 
 Ambaŭ sinjoroj kuracistoj interŝanĝis rigardon, kaj unu el
 
-ili donis al Ôvejk demandon:
+ili donis al Ŝvejk demandon:
 
 ”ĉu oni jam iam esploris vian mensostaton?”
 
-”Dum la soldatservo,” respondis Ôvejk solene kaj fiere,
+”Dum la soldatservo,” respondis Ŝvejk solene kaj fiere,
 
 ”sinjoroj soldatkuracistoj ofice deklaris min absoluta idioto.”
 
 ”Al mi ŝajnas, ke vi estas simulanto!” alkriis la alia kuracisto
 
-Ôvejkon.
+Ŝvejkon.
 
-”Sinjoroj,” defendis sin Ôvejk, ”mi ne estas simulanto, mi
+”Sinjoroj,” defendis sin Ŝvejk, ”mi ne estas simulanto, mi
 
-estas vera idioto, vi povas informiĝi en kancelario de la naŭ-
-
-28 komencaj vortoj de ĉeą nacia himno
-
+estas vera idioto, vi povas informiĝi en kancelario de la naŭdekunua regimento en Âeské Budějovice aŭ ĉe la komandejo de rezervuloj en Karlín**32**!”
+28 komencaj vortoj de ĉeĥ nacia himno
 29 komandanto de la aŭstra armeo, kiu en la j. 1848 sufokis revolucion en Prago kaj Vieno
-
 30 himno de iama Aŭstri-Hungario
-
 31 religia kanto honore al Maria la Virgulino
-
 **45**
-
-
 *e* LIBRO
 
-dekunua regimento en Âeské Budêjovice aŭ ĉe la komandejo de rezervuloj en Karlín**32**!”
-
-La pli aĝa kuracisto senespere svingis la manon kaj montrante al Ôvejk, diris al la flegistoj: ”Al tiu ĉi homo redonu lian veston kaj loku lin en tria klaso en la unua koridoro, poste
+La pli aĝa kuracisto senespere svingis la manon kaj montrante al Ŝvejk, diris al la flegistoj: ”Al tiu ĉi homo redonu lian veston kaj loku lin en tria klaso en la unua koridoro, poste
 
 unu el vi revenu kaj forportu ĉiujn dokumentojn pri li en la
 
@@ -1916,29 +1864,29 @@ havu lin ĉi tie longe sur nia kolo.”
 
 La kuracistoj ĵetis ankoraŭ unu konsternan rigardon al
 
-Ôvejk, kiu respektoplene regresis al la pordo, ĝentile riverencante. Al la demando de unu el la flegistoj, kial li faras tiajn
+Ŝvejk, kiu respektoplene regresis al la pordo, ĝentile riverencante. Al la demando de unu el la flegistoj, kial li faras tiajn
 
-stultaĵojn, Ôvejk respondis: ”ĉar mi ne estas vestita, mi estas
+stultaĵojn, Ŝvejk respondis: ”ĉar mi ne estas vestita, mi estas
 
 nuda kaj volas nenion elmontri antaŭ tiuj sinjoroj por ke ili
 
-ne opiniu, ke mi estas neĝentila aŭ malĉasta.” Ekde la momento, kiam la flegistoj ricevis ordonon redoni al Ôvejk lian
+ne opiniu, ke mi estas neĝentila aŭ malĉasta.” Ekde la momento, kiam la flegistoj ricevis ordonon redoni al Ŝvejk lian
 
 veston, ili montris pri li jam tute neniun zorgon. Ili al li ordonis, ke li sin vestu kaj unu el ili forkondukis lin en la trian
 
-klason, kie Ôvejk havis la okazon faris siajn belajn observojn
+klason, kie Ŝvejk havis la okazon faris siajn belajn observojn
 
 dum tiuj kelkaj tagoj, antaŭ ol la kancelario pretigis skriban
 
-dokumenton pri lia elĵeto. La seniluziigitaj kuracistoj ekspertizis pri li, ke Ôvejk estas ”simulanto de febla intelekto”, kaj ĉar oni ellasis lin antaŭ tagmanĝo, okazis malgranda disputo.
+dokumenton pri lia elĵeto. La seniluziigitaj kuracistoj ekspertizis pri li, ke Ŝvejk estas ”simulanto de febla intelekto”, kaj ĉar oni ellasis lin antaŭ tagmanĝo, okazis malgranda disputo.
 
-Ôvejk proklamis, ke se oni elĵetas iun el frenezulejo, oni ne
+Ŝvejk proklamis, ke se oni elĵetas iun el frenezulejo, oni ne
 
 rajtas elpeli lin sen tagmanĝo.
 
 La eksceson finis policisto, alvokita fare de la pordisto, kiu
 
-forkondukis Ôvejkon al la polica komisarejo en Salma-strato.
+forkondukis Ŝvejkon al la polica komisarejo en Salma-strato.
 
 32 praga kvartalo
 
@@ -1947,17 +1895,17 @@ forkondukis Ôvejkon al la polica komisarejo en Salma-strato.
 
 *e* LIBRO
 
-5. ÔVEJK EN LA POLICA KOMISAREJO
+5. ŜVEJK EN LA POLICA KOMISAREJO
 
 EN SALMA-STRATO
 
 Post belaj sunoplenaj tagoj en la frenezulejo venis horoj,
 
-por Ôvejk plenaj de persekutado. Polica inspektoro Braun
+por Ŝvejk plenaj de persekutado. Polica inspektoro Braun
 
 aranĝis scenon de ilia renkontiĝo kun krueleco de romaj solduloj el la epoko de aminda imperiestro Nerono. Senkompate, kiel tiam, kiam oni diris: ”ĵetu tiun kristanan kanajlon al
 
-leonoj,” ordonis la inspektoro Braun: ”Ôovu lin malantaŭ la
+leonoj,” ordonis la inspektoro Braun: ”Ŝovu lin malantaŭ la
 
 kradojn!”
 
@@ -1965,7 +1913,7 @@ Nek vorteton pli, nek malpli. Nur okuloj de sinjoro polica
 
 inspektoro lumis ĉe tio per stranga, perversa volupto.
 
-Ôvejk riverencis kaj fiere diris: ”Mi pretas, sinjoroj. Mi opinias, ke kradoj signifas la samon kiel ĉelo, kaj tio ne estas tre
+Ŝvejk riverencis kaj fiere diris: ”Mi pretas, sinjoroj. Mi opinias, ke kradoj signifas la samon kiel ĉelo, kaj tio ne estas tre
 
 malbona.”
 
@@ -1976,7 +1924,7 @@ malbona.”
 
 *e* LIBRO
 
-Ôvejk rediris: ”Mi estas tute modesta kaj danka por ĉio, kion
+Ŝvejk rediris: ”Mi estas tute modesta kaj danka por ĉio, kion
 
 vi por mi faros.”
 
@@ -1986,7 +1934,7 @@ kaj sur lia mieno vidiĝis, ke li ne kredis al tio — kiam en la
 
 seruro ekknaris ŝlosilo — ke malfermiĝas la pordo al lia libereco.
 
-”Mian komplimenton, via moŝto,” diris Ôvejk, eksidante ĉe
+”Mian komplimenton, via moŝto,” diris Ŝvejk, eksidante ĉe
 
 li sur la tabullito, ”kioma horo propre estas?”
 
@@ -1994,25 +1942,23 @@ li sur la tabullito, ”kioma horo propre estas?”
 
 viro.
 
-”ĉi tie ne estas malbone,” Ôvejk plu ligis fadenon de la parolo, ”tiu ĉi tabullito estas el rabotita ligno.”
+”ĉi tie ne estas malbone,” Ŝvejk plu ligis fadenon de la parolo, ”tiu ĉi tabullito estas el rabotita ligno.”
 
 La serioza viro ne respondis, leviĝis kaj komencis haste
 
 paŝi en malgranda spaco inter la pordo kaj la tabullito, kvazaŭ li rapidus por ion savi.
 
-Intertempe Ôvejk kun intereso rigardis surmure skribaĉitajn frazojn. Estis tie surskribo, en kiu nekonata arestito ĵuras al la ĉielo batali kontraŭ la polico pri vivo kaj morto. i
+Intertempe Ŝvejk kun intereso rigardis surmure skribaĉitajn frazojn. Estis tie surskribo, en kiu nekonata arestito ĵuras al la ĉielo batali kontraŭ la polico pri vivo kaj morto. i
 
 tekstis: ”Por tio vi pagos.” Alia arestito skribis: ”Surgrimpu
 
 mian dorson, kokoj. **33**” Denove alia simple konfirmis la fakton: ”Mi sidis ĉi tie la 5an de kaj oni traktis min
 
-bone. Jozefo Mareâek, komercisto el Vrôovice**34**.” Kaj estis tie ankaŭ surskribo, ŝokanta per sia profundo: ”Mizerikordon,
+bone. Jozefo Mareček, komercisto el Vrŝovice**34**.” Kaj estis tie ankaŭ surskribo, ŝokanta per sia profundo: ”Mizerikordon,
 
 granda Dio …” kaj sub tio: ”Kisu al mi la p.”. Sed la litero ”p”
 
-estis strekita kaj ĉeflanke aldonite per grandaj literoj: ”BAS-
-
-KON”. Apude poeta animo skribis versojn:
+estis strekita kaj ĉeflanke aldonite per grandaj literoj: ”BASKON”. Apude poeta animo skribis versojn:
 
 33 pragaj policistoj, kiuj portis kaskedojn, ornamitajn per longaj plumoj el kokvostoj
 
@@ -2043,13 +1989,13 @@ ne ellasos. Mi estas ĉi tie jam de la sesa horo matene.”
 
 Li ricevis atakon de komunikemo, leviĝis kaj demandis
 
-Ôvejkon:
+Ŝvejkon:
 
 ”ĉu vi ne havas hazarde ĉe vi zonon, por ke mi tion finu?”
 
 ”Per ĝi mi povas al vi servi, kun granda ĝojo,” respondis
 
-Ôvejk, demetante sian zonon, ”mi ankoraŭ neniam vidis, kiel
+Ŝvejk, demetante sian zonon, ”mi ankoraŭ neniam vidis, kiel
 
 homoj en ĉelo pendumas sin per zono.
 
@@ -2057,28 +2003,22 @@ Nur tio estas ĉagrena,” li daŭrigis, ĉirkaŭrigardante, ”ke ĉi
 
 tie estas neniu hoko. La fenestra manilo vian pezon ne eltenos. Sed vi povus pendumi vin surgenue ĉe la tabullito, kiel
 
-faris tion tiu mona˛o en la abatejo Emauzy**35**, kiu pendumis
+faris tion tiu monaĥo en la abatejo Emauzy**35**, kiu pendumis
 
 sin sur krucifikso pro juna judino. Sinmortigantojn mi tre
 
 amas, do ek al la faro kun gusto.”
 
-La nubmiena viro ekrigardis la zonon, kiun Ôvejk ŝovis al
+La nubmiena viro ekrigardis la zonon, kiun Ŝvejk ŝovis al
 
 li en la manon, forĵetis ĝin en angulon kaj komencis plori,
 
 disŝmirante la larmojn per siaj malpuraj manoj, ĉe kio li elpuŝis el si blekojn: ”Mi havas infanetojn, mi estas ĉi tie pro
 
-ebrio kaj malĉasta vivo, Jesuo Maria, mia kompatinda edzi-
-
+ebrio kaj malĉasta vivo, Jesuo Maria, mia kompatinda edzino, kion oni diros al mi en la oficejo? Mi havas infanetojn, mi
 35 Emauzy: benediktana klostro meze de Prago
-
 **49**
-
-
 *e* LIBRO
-
-no, kion oni diros al mi en la oficejo? Mi havas infanetojn, mi
 
 estas ĉi tie pro ebrio kaj malĉasta vivo” ktp. sen fino.
 
@@ -2098,7 +2038,7 @@ paŝoj denove malproksimiĝis.
 
 ”Kiel al mi ŝajnas, tiu sinjoro vin malamas, se li tiel al vi
 
-ridas,” diris Ôvejk, dum la senespera viro denove sidiĝis ĉe li.
+ridas,” diris Ŝvejk, dum la senespera viro denove sidiĝis ĉe li.
 
 ”Policisto, kiu havas koleron, kapablas fari multon, kaj se li
 
@@ -2120,7 +2060,7 @@ kvaran, kvinan, sesan, sepan, okan, naŭan.”
 
 ”ĉu vi ne deziras, ke mi helpu al vi kalkuli?” demandis
 
-Ôvejk. ”Mi havas spertojn, foje nokte mi estis en dudek ok
+Ŝvejk. ”Mi havas spertojn, foje nokte mi estis en dudek ok
 
 ejoj. Sed honore al mi, nenie mi havis pli ol maksimume tri
 
@@ -2157,13 +2097,13 @@ ke mi estas ordema, inteligenta homo, kiu pensas pri nenio
 
 alia ol pri sia familio. Kion vi al ĉio tio diras? Mi ja estas neniu ekscesulo.”
 
-”ĉu vi devis multe peni por batrompi tiun marmoran platon.?” demandis Ôvejk kun intereso anstataŭ respondo, ”aŭ vi
+”ĉu vi devis multe peni por batrompi tiun marmoran platon.?” demandis Ŝvejk kun intereso anstataŭ respondo, ”aŭ vi
 
 rompis ĝin per unu bato?”
 
 ”Per unu bato,” respondis la inteligenta sinjoro.
 
-”En tia okazo via afero estas perdita,” diris Ôvejk melankolie. ”Oni al vi pruvos, ke vi preparis vin por tio per diligenta
+”En tia okazo via afero estas perdita,” diris Ŝvejk melankolie. ”Oni al vi pruvos, ke vi preparis vin por tio per diligenta
 
 ekzercado. Kaj la kafo de tiu nekonata sinjoro, en kiun vi kraĉis, ĉu ĝi estis sen rumo aŭ kun rumo?”
 
@@ -2186,11 +2126,11 @@ ke el tio rezultu minimume krimo.”
 
 kiam la homon voras rimorsoj.*
 
-”Kaj ĉu oni hejme scias, ke vi estas malliberigita?” demandis Ôvejk, ”aŭ ĉu oni atendos, kiam tio estos en la gazetaro?”
+”Kaj ĉu oni hejme scias, ke vi estas malliberigita?” demandis Ŝvejk, ”aŭ ĉu oni atendos, kiam tio estos en la gazetaro?”
 
 ”ĉu vi opinias, ke tio estos en la gazetaro?” naive demandis la viktimo de nomtago, kiun festis lia superulo.
 
-”Tio estas pli ol certa,” sonis la rekta respondo, ĉar Ôvejk
+”Tio estas pli ol certa,” sonis la rekta respondo, ĉar Ŝvejk
 
 neniam kutimis kaŝi ion antaŭ iu alia. ”Tio ĉi pri vi ege plaĉos
 
@@ -2223,15 +2163,15 @@ ne ronĝm as.
 
 *e* LIBRO
 
-ĉu ne estas al vi malvarme?” demandis Ôvejk, plena de
+ĉu ne estas al vi malvarme?” demandis Ŝvejk, plena de
 
 kunsento, rimarkinte, ke la inteligenta sinjoro tremas, ”nunjare ni havas iel tro malvarman somerfinon.”
 
-”Mi estas ruinigita,” eklamentis la kunulo de Ôvejk, ”mia
+”Mi estas ruinigita,” eklamentis la kunulo de Ŝvejk, ”mia
 
 avanco estas for.”
 
-”i estas,” jesis Ôvejk kompleze, ”se oni ne redungos vin
+”i estas,” jesis Ŝvejk kompleze, ”se oni ne redungos vin
 
 denove en la oficejon, post kiam vi sidpasigos la punon, mi ne
 
@@ -2259,11 +2199,11 @@ kiel ekzemplo por sia patro, kiu faris tion ĉi la unuan fojon en
 
 sia vivo.
 
-”ĉe skoltoj,” ekkriis Ôvejk, ”pri tiuj mi aŭdas kun ĝojo. Foje
+”ĉe skoltoj,” ekkriis Ŝvejk, ”pri tiuj mi aŭdas kun ĝojo. Foje
 
 en Mydlovary ĉe Zliv, distrikto Hluboká, prefektejo Âeské
 
-Budêjovice, ĝuste kiam ni de la naŭdekunua regimento havis
+Budějovice, ĝuste kiam ni de la naŭdekunua regimento havis
 
 tie ekzercadon, kampistoj el la ĉirkaŭaĵo aranĝis tie ĉason
 
@@ -2271,18 +2211,13 @@ kontraŭ skoltoj en komunuma arbaro, kiun tiuj grandnombre
 
 okupis. Ili kaptis tri skoltojn. La plej eta el ili plorĝemis, jelpis kaj lamentis, kiam oni lin ligis, ke ni, harditaj soldatoj, ne povis tion rigardi kaj prefere foriris flanken. Dum la ligado
 
-tiuj tri skoltoj mordvundis ok kampistojn. Poste ĉe la vilaĝ-
-
+tiuj tri skoltoj mordvundis ok kampistojn. Poste ĉe la vilaĝestro post turmenta pridemandado helpe de kanbastono ili
 **53**
-
-
 *e* LIBRO
-
-estro post turmenta pridemandado helpe de kanbastono ili
 
 konfesis, ke en la ĉirkaŭaĵo ne estas eĉ unu herbejo, kiun ili
 
-ne detruis, varmigante sin en la suno, plue, ke tiu sekala kampo forbrulis ĝuste antaŭ la rikolto ĉe Raòice tute hazarde,
+ne detruis, varmigante sin en la suno, plue, ke tiu sekala kampo forbrulis ĝuste antaŭ la rikolto ĉe Ražice tute hazarde,
 
 kiam sur la kampo ili rostis al si kapreolon, al kiu ili alŝteliĝis kun tranĉiloj en komunuma arbaro. En ilia arbara kuŝejo oni
 
@@ -2296,7 +2231,7 @@ Sed la kompatindan patron de skolto ne eblis trankviligi.
 
 ruinigita.”
 
-”Vi havas,” diris Ôvejk kun sia denaska sincero, ”post tio,
+”Vi havas,” diris Ŝvejk kun sia denaska sincero, ”post tio,
 
 kio okazis, vi havas la reputacion ruinigita por la tuta vivo, ĉar kiam viaj konatoj legos tion en la gazetaro, ili al tio ankoraŭ
 
@@ -2312,30 +2247,30 @@ Sur la koridoro eksonis firmaj paŝoj, en la seruro ekbruis
 
 ŝlosilo, la pordo malfermiĝis kaj policisto vokis la nomon
 
-Ôvejk.
+Ŝvejk.
 
-”Pardonu,” diris Ôvejk kavalirece, ”mi estas ĉi tie nur ekde
+”Pardonu,” diris Ŝvejk kavalirece, ”mi estas ĉi tie nur ekde
 
 la dekdua horo tagmeze, sed tiu ĉi sinjoro sidas ĉi tie jam de
 
 la sesa matene. Mi ne rapidas tiel tre.”
 
-Anstataŭ respondo forta policista mano eltiris Ôvejkon en
+Anstataŭ respondo forta policista mano eltiris Ŝvejkon en
 
 la koridoron kaj senvorte kondukis lin tra ŝtuparo en unuan
 
 etaĝon. En la dua ĉambro sidis ĉetable polica komisaro, dika
 
-sinjoro de bonkora mieno, kiu diris al Ôvejk:
+sinjoro de bonkora mieno, kiu diris al Ŝvejk:
 
 **54**
 
 
 *e* LIBRO
 
-”ĉu vi estas do tiu Ôvejk? Kaj kiel vi ĉi tie troviĝis?”
+”ĉu vi estas do tiu Ŝvejk? Kaj kiel vi ĉi tie troviĝis?”
 
-”Per treege simpla maniero,” respondis Ôvejk, ”mi venis ĉi
+”Per treege simpla maniero,” respondis Ŝvejk, ”mi venis ĉi
 
 tien en akompano de sinjoro policisto, ĉar mi ne volis toleri,
 
@@ -2343,44 +2278,44 @@ ke oni elĵetu min el frenezulejo sen tagmanĝo. Tio impresas,
 
 kvazaŭ oni konsiderus min kiel forlasitan stratulinon.”
 
-”Aŭdu, Ôvejk,” diris sinjoro komisaro afable, ”kial ni, ĉi tie
+”Aŭdu, Ŝvejk,” diris sinjoro komisaro afable, ”kial ni, ĉi tie
 
 en Salma-strato, turmentu nin per vi? ĉu ne estos pli bone,
 
 se ni sendos vin al la polica direkcio?”
 
-”Vi regas, kiel oni diras, la situacion,” respondis Ôvejk kontente; ”iri nun antaŭvespere al la polica direkcio, tio estas tute agrabla mallonga promeno.”
+”Vi regas, kiel oni diras, la situacion,” respondis Ŝvejk kontente; ”iri nun antaŭvespere al la polica direkcio, tio estas tute agrabla mallonga promeno.”
 
 ”Mi ĝojas, ke ni akordiĝis,” diris la polica komisaro gaje, ”
 
-ĉu ne estas pli bone interkonsenti? ĉu mi pravas, Ôvejk?”
+ĉu ne estas pli bone interkonsenti? ĉu mi pravas, Ŝvejk?”
 
-”Ankaŭ mi tre volonte kun ĉiu konsiliĝas,” respondis Ôvejk,
+”Ankaŭ mi tre volonte kun ĉiu konsiliĝas,” respondis Ŝvejk,
 
 ”kredu al mi, sinjoro komisaro, mi neniam forgesos vian bonkorecon.”
 
-entile riverencinte, li foriris kun policisto suben en la gardistejon kaj jam post kvaronhoro oni vidis Ôvejkon sur angulo de Jeâná-strato kaj Karolo-placo en akompano de alia policisto, kiu havis subbrake ampleksan libron kun germana
+entile riverencinte, li foriris kun policisto suben en la gardistejon kaj jam post kvaronhoro oni vidis Ŝvejkon sur angulo de Ječná-strato kaj Karolo-placo en akompano de alia policisto, kiu havis subbrake ampleksan libron kun germana
 
 surskribo: ”La libro pri arestitoj”.
 
-Sur angulo de Spálená-strato Ôvejk kun sia akompananto
+Sur angulo de Spálená-strato Ŝvejk kun sia akompananto
 
 renkontis aron da homoj, kiuj premis sin antaŭ pendigita afiŝo.
 
-”Tio estas manifesto de sinjoro imperiestro pri militdeklaro,” diris la policisto al Ôvejk.
+”Tio estas manifesto de sinjoro imperiestro pri militdeklaro,” diris la policisto al Ŝvejk.
 
-”Mi tion antaŭdiris,” respondis Ôvejk, ”sed en la frenezulejo oni scias pri tio ankoraŭ nenion, kvankam tie oni povus
+”Mi tion antaŭdiris,” respondis Ŝvejk, ”sed en la frenezulejo oni scias pri tio ankoraŭ nenion, kvankam tie oni povus
 
 havi la informon rekte el la fonto.”
 
-”Kion vi aludas?” demandis la policisto Ôvejkon.
+”Kion vi aludas?” demandis la policisto Ŝvejkon.
 
 **55**
 
 
 *e* LIBRO
 
-”Ke tie estas izolitaj multaj sinjoroj oficiroj,” klarigis Ôvejk,
+”Ke tie estas izolitaj multaj sinjoroj oficiroj,” klarigis Ŝvejk,
 
 kaj kiam ili venis al alia grupo, premanta sin antaŭ la manifesto, li ekkriis:
 
@@ -2390,11 +2325,11 @@ venkos!”
 
 Iu el la ’entuziasma’ popolamaso surpremis al li la ĉapelon
 
-sur la orelojn kaj tiel ĉe homamasiĝo la brava soldato Ôvejk
+sur la orelojn kaj tiel ĉe homamasiĝo la brava soldato Ŝvejk
 
 denove enpaŝis la pordegon de la polica direkcio.
 
-”En tiu ĉi milito ni venkos tute certe, mi ripetas tion ankoraŭfoje, sinjoroj,” per tiuj ĉi vortoj Ôvejk adiaŭis la homamason, kiu lin akompanis.
+”En tiu ĉi milito ni venkos tute certe, mi ripetas tion ankoraŭfoje, sinjoroj,” per tiuj ĉi vortoj Ŝvejk adiaŭis la homamason, kiu lin akompanis.
 
 Kaj ie en foraj malproksimoj de historio ŝvebis al Eŭropo
 
@@ -2405,7 +2340,7 @@ la fakto, ke la morgaŭo detruos ankaŭ planojn de la nuntempo.
 
 *e* LIBRO
 
-6. ÔVEJK DENOVE HEJME,
+6. ŜVEJK DENOVE HEJME,
 
 TRAROMPINTE LA MAGIAN RONDON
 
@@ -2428,9 +2363,9 @@ plej belan grupon da burokrataj preduloj, kiuj havis komprenon nur por mallibere
 
 *e* LIBRO
 
-kis al li Ôvejkon. ”Ni opiniis, ke vi bonmoriĝos, sed ni seniluziiĝis.”
+kis al li Ŝvejkon. ”Ni opiniis, ke vi bonmoriĝos, sed ni seniluziiĝis.”
 
-Ôvejk senvorte kapjesis kaj mienis tiel senkulpe, ke la nigreflava predulo demande lin ekrigardis kaj emfazis:
+Ŝvejk senvorte kapjesis kaj mienis tiel senkulpe, ke la nigreflava predulo demande lin ekrigardis kaj emfazis:
 
 ”Ne mienu tiel idiote.”
 
@@ -2442,15 +2377,15 @@ povas vin certigi, ke laŭ mia opinio via kulpo ne estas tro
 
 granda, ĉar ĉe via febla inteligenteco ne ekzistas dubo, ke iu
 
-vin persvadis. Diru al mi, sinjoro Ôvejk, kiu propre persvadas
+vin persvadis. Diru al mi, sinjoro Ŝvejk, kiu propre persvadas
 
 vin fari tiajn stultaĵojn?”
 
-Ôvejk ektusis kaj proklamis:
+Ŝvejk ektusis kaj proklamis:
 
 ”Mi, bonvolu pardoni, scias pri neniuj stultaĵoj.”
 
-”Kaj ĉu tio ne estas stultaĵo, sinjoro Ôvejk,” diris false patreca tono, ”kiam laŭ la raporto de policisto, kiu vin ĉi tien
+”Kaj ĉu tio ne estas stultaĵo, sinjoro Ŝvejk,” diris false patreca tono, ”kiam laŭ la raporto de policisto, kiu vin ĉi tien
 
 alkondukis, vi kaŭzis svarmon de homoj antaŭ la milita manifesto afiŝita sur stratangulo, kaj kiam vi incitis la popolon
 
@@ -2458,7 +2393,7 @@ per ekkrioj: ’Vivu la imperiestro Francisko Jozefo! En tiu ĉi
 
 milito ni venkos!’?”
 
-”Mi ne povis maldiligenti,” proklamis Ôvejk, fiksante siajn
+”Mi ne povis maldiligenti,” proklamis Ŝvejk, fiksante siajn
 
 bonulajn okulojn sur la rigardo de la inkvizitoro, ”mi ekscitiĝis, vidante, ke ĉiuj legas tiun manifeston pri la milito kaj
 
@@ -2479,7 +2414,7 @@ Superita kaj humiligita, la nigreflava predulo ne eltenis la
 
 *e* LIBRO
 
-rigardon de senpeka ŝafido Ôvejk, klinis la okulojn al oficaj
+rigardon de senpeka ŝafido Ŝvejk, klinis la okulojn al oficaj
 
 aktoj kaj diris:
 
@@ -2491,7 +2426,7 @@ policisto, tiel ke tia patriota manifestiĝo povis kaj devis efiki
 
 sur la publikon pli ironie ol serioze.”
 
-”Se iun kondukas policisto,” respondis Ôvejk, ”estas tio
+”Se iun kondukas policisto,” respondis Ŝvejk, ”estas tio
 
 malfacila momento en la homa vivo. Sed se la homo eĉ en tia
 
@@ -2499,15 +2434,15 @@ malfacila momento ne forgesas, kion necesas fari, se estas
 
 milito, mi opinias, ke tia homo ne estas tre malbona.”
 
-La nigreflava predulo ekgrumblis kaj ankoraŭfoje ekrigardis en la okulojn de Ôvejk.
+La nigreflava predulo ekgrumblis kaj ankoraŭfoje ekrigardis en la okulojn de Ŝvejk.
 
-Ôvejk respondis per senkulpa, mola, modesta kaj karesa
+Ŝvejk respondis per senkulpa, mola, modesta kaj karesa
 
 varmo de siaj okuloj.
 
 Momenton tiuj du fikse rigardis unu la alian.
 
-”Diablo vin prenu, Ôvejk,” diris fine la ofica buŝo, ”se oni
+”Diablo vin prenu, Ŝvejk,” diris fine la ofica buŝo, ”se oni
 
 venigos vin ĉi tien ankoraŭfoje, mi demandos vin pri nenio
 
@@ -2515,7 +2450,7 @@ kaj vi marŝos rekte antaŭ la militan tribunalon en Hradĉany**38**.
 
 ĉu vi komprenis?”
 
-Kaj antaŭ ol li tion ekkonsciis, Ôvejk alpaŝis al li, kisis lian
+Kaj antaŭ ol li tion ekkonsciis, Ŝvejk alpaŝis al li, kisis lian
 
 manon kaj diris:
 
@@ -2523,7 +2458,7 @@ manon kaj diris:
 
 per hundoj.”
 
-Kaj tiel Ôvejk denove estis libera kaj survoje hejmen.
+Kaj tiel Ŝvejk denove estis libera kaj survoje hejmen.
 
 Lia meditado, ĉu unue ankoraŭ halti en ’ĉe la kaliko’, finiĝis per tio, ke li malfermis la pordon, tra kiu li antaŭ tempo
 
@@ -2542,7 +2477,7 @@ inter ili sakristiano de la preĝejo ĉe sankta Apolinaro. Ili nubmienis. Malant
 
 kaj apatie rigardis la kranojn.
 
-”Do, mi jam revenis,” diris Ôvejk gaje, ”donu al mi glason
+”Do, mi jam revenis,” diris Ŝvejk gaje, ”donu al mi glason
 
 da biero. Kie ni havas sinjoron Palivec, ĉu ankaŭ li estas jam
 
@@ -2554,7 +2489,7 @@ koncentrante sian malfeliĉon en stranga akcento sur ĉiu vorto, ŝi eklamentis:
 
 ”Oni - donis - al - li - dek - jarojn - antaŭ - semajno.”
 
-”Nu vidu,” diris Ôvejk, ”sep tagojn do li havas jam for.”
+”Nu vidu,” diris Ŝvejk, ”sep tagojn do li havas jam for.”
 
 ”Li estis tiel singarda,” ploris sinjorino Palivec, ”ankaŭ li
 
@@ -2566,25 +2501,25 @@ la spirito de Palivec kaj admonus ilin al ankoraŭ pli granda
 
 singardemo.
 
-”El singardemo fontas la saĝeco,” diris Ôvejk, eksidante ĉe
+”El singardemo fontas la saĝeco,” diris Ŝvejk, eksidante ĉe
 
 tablo al glaso da biero, en kies ŝaŭmo estis etaj aperturoj, kiel
 
-sur ĝin gutis larmoj de sinjorino Palivec, kiam ŝi portis la bieron al Ôvejk sur la tablon, ”la nuna tempo estas tia, ke ĝi devigas la homon al singardemo.”
+sur ĝin gutis larmoj de sinjorino Palivec, kiam ŝi portis la bieron al Ŝvejk sur la tablon, ”la nuna tempo estas tia, ke ĝi devigas la homon al singardemo.”
 
 ”Hieraŭ ni havis du entombigojn,” kondukis la parolon al
 
 alia kampo la sakristiano de ĉe sankta Apolinaro.
 
-”Ôajne iu mortis,” diris alia gasto, al kio la tria aldonis:
+”Ŝajne iu mortis,” diris alia gasto, al kio la tria aldonis:
 
 ”ĉu tiuj entombigoj estis kun katafalko?”
 
-”Mi ŝatus scii,” diris Ôvejk, ”kiaj estos nun en la milito tiuj
+”Mi ŝatus scii,” diris Ŝvejk, ”kiaj estos nun en la milito tiuj
 
 soldataj entombigoj.”
 
-La gastoj leviĝis, pagis kaj senvorte foriris. Ôvejk kaj sinjorino Palivec restis solaj.
+La gastoj leviĝis, pagis kaj senvorte foriris. Ŝvejk kaj sinjorino Palivec restis solaj.
 
 ”Tion mi ne ekpensis,” li diris, ”ke senkulpan homon oni
 
@@ -2611,15 +2546,15 @@ oni kondukis lin post la verdikto, li, tute el tio konfuzita, ekkriis tie en la 
 
 ”Kaj sinjoro Bretschneider, ĉu tiu ĉi tien jam ne venas?”
 
-demandis Ôvejk.
+demandis Ŝvejk.
 
 ”Li estis ĉi tie kelkfoje,” respondis sinjorino gastejestrino,
 
 ”li eltrinkis unu aŭ du glasojn da biero, demandis min, kiu ĉi
 
-tien venas kaj aŭskultis, kiel gastoj interparolas pri futbalo. Ili ĉiam, vidante lin, parolas nur pri futbalo. Kaj li skuiiĝis, kvazaŭ ĉiumomente li volus furiozi kaj svingiĝi. Dum la tuta tempo li kaptis en siajn retojn nur remburiston el Pĝíâná-strato.”
+tien venas kaj aŭskultis, kiel gastoj interparolas pri futbalo. Ili ĉiam, vidante lin, parolas nur pri futbalo. Kaj li skuiiĝis, kvazaŭ ĉiumomente li volus furiozi kaj svingiĝi. Dum la tuta tempo li kaptis en siajn retojn nur remburiston el Pĝíčná-strato.”
 
-”Tio estas la afero de trejnado,” rimarkis Ôvejk, ”ĉu tiu
+”Tio estas la afero de trejnado,” rimarkis Ŝvejk, ”ĉu tiu
 
 remburisto estis stulta homo?”
 
@@ -2642,29 +2577,29 @@ detektivo lin demandis, ĉu li pafus kontraŭ serboj. Kaj la remburisto al li re
 
 dis, ke sinjoro Bretschneider diris, eltirante sian notlibron:
 
-’Jen vidu, ree nova bela ŝtatperfido!’ kaj li foriris kun tiu remburisto el Pĝíâná-strato, kiu jam ne revenis.”
+’Jen vidu, ree nova bela ŝtatperfido!’ kaj li foriris kun tiu remburisto el Pĝíčná-strato, kiu jam ne revenis.”
 
-”Pli da ili ne revenos,” diris Ôvejk, ”donu al mi glaseton da
+”Pli da ili ne revenos,” diris Ŝvejk, ”donu al mi glaseton da
 
 rumo.”
 
-Ôvejk ĝuste mendis al si rumon la duan fojon, kiam la bierejon eniris la kaŝpolicisto Bretschneider. ĵetinte flugrigardon
+Ŝvejk ĝuste mendis al si rumon la duan fojon, kiam la bierejon eniris la kaŝpolicisto Bretschneider. ĵetinte flugrigardon
 
-al la bierstablo kaj en la sengastan lokalon, li sidiĝis ĉe Ôvejk, kaj mendinte bieron atendis, kion Ôvejk diros.
+al la bierstablo kaj en la sengastan lokalon, li sidiĝis ĉe Ŝvejk, kaj mendinte bieron atendis, kion Ŝvejk diros.
 
-Ôvejk deprenis gazeton de sur la hoko, kaj trarigardante la
+Ŝvejk deprenis gazeton de sur la hoko, kaj trarigardante la
 
 lastan paĝon kun anoncoj, ekparolis:
 
-”Jen vidu, tiu Âimpera el Straôkov n-ro 5, poŝto Raâinêves,
+”Jen vidu, tiu Âimpera el Straŝkov n-ro 5, poŝto Račiněves,
 
 vendas bienon kun dektri buŝeloj da propraj kampoj, lernejo kaj fervojo enloke.”
 
-Bretschneider nervoze ektamburis per la fingroj kaj turnante sin al Ôvejk, rimarkis:
+Bretschneider nervoze ektamburis per la fingroj kaj turnante sin al Ŝvejk, rimarkis:
 
-”Mi miras, kial tiu bieno vin interesas, sinjoro Ôvejk.”
+”Mi miras, kial tiu bieno vin interesas, sinjoro Ŝvejk.”
 
-”Ho, tio estas vi,” diris Ôvejk, prezentante al li la manon,
+”Ho, tio estas vi,” diris Ŝvejk, prezentante al li la manon,
 
 ”mi ne ekkonis vin tuj, mi havas tre feblan memoron. Lastfoje
 
@@ -2678,7 +2613,7 @@ ofte?”
 
 Mi bezonas belan rathundeton aŭ ŝpicon aŭ ion similan.”
 
-”ĉion tion mi povas al vi havigi,” respondis Ôvejk, ”ĉu vi
+”ĉion tion mi povas al vi havigi,” respondis Ŝvejk, ”ĉu vi
 
 deziras beston pursangan aŭ iun el la strato?”
 
@@ -2693,15 +2628,15 @@ pursanga besto.”
 
 *e* LIBRO
 
-Ôvejk, ”tian, kiu ĉion tuj elflaros kaj kondukos al spuroj de
+Ŝvejk, ”tian, kiu ĉion tuj elflaros kaj kondukos al spuroj de
 
-krimulo? Havas ĝin certa buĉisto en Vrôovice kaj ĝi trenas al
+krimulo? Havas ĝin certa buĉisto en Vrŝovice kaj ĝi trenas al
 
 li veturileton, tiu hundo, kiel oni diras, mistrafis sian profesion.”
 
 ”Mi deziras ŝpicon,” diris Bretschneider kun trankvila obstino, ”ŝpicon, kiu ne mordas.”
 
-”ĉu vi do deziras sendentan ŝpicon?” demandis Ôvejk, ”mi
+”ĉu vi do deziras sendentan ŝpicon?” demandis Ŝvejk, ”mi
 
 scias pri tia. Posedas ĝin gastejestro en Dejvice**41**.”
 
@@ -2713,7 +2648,7 @@ ekscius ion pri hundoj.
 
 Sed la ordono estis preciza, klara kaj senkompata. Konatiĝi
 
-pli intime kun Ôvejk surbaze de lia komercado per hundoj.
+pli intime kun Ŝvejk surbaze de lia komercado per hundoj.
 
 Tiucele Bretscheider rajtis elekti al si helpantojn kaj disponi
 
@@ -2721,19 +2656,19 @@ per monsumoj por aĉeti hundojn.
 
 ”Rathundetoj ekzistas grandetaj kaj pli malgrandaj,” diris
 
-Ôvejk, ”mi scias pri du malgrandetaj kaj tri grandetaj. ĉiujn
+Ŝvejk, ”mi scias pri du malgrandetaj kaj tri grandetaj. ĉiujn
 
 kvin eblas teni en la sino. Mi povas plej arde ilin al vi rekomendi.”
 
 ”Tio al mi plaĉas,” proklamis Bretschneider, ”kaj kiom kostas unu hundo?”
 
-”Laŭ la grando,” respondis Ôvejk, ”tio dependas de la grando. Rathundo ne estas bovido, ĉe rathundoj estas tio ĝuste
+”Laŭ la grando,” respondis Ŝvejk, ”tio dependas de la grando. Rathundo ne estas bovido, ĉe rathundoj estas tio ĝuste
 
 male, ju pli eta, des pli multekosta.”
 
 ”Mi preferas grandetajn, kiuj gardus,” rimarkis Bretschneider, timante tro ŝarĝi sekretan fonduson de la ŝtata polico.
 
-”Bone,” diris Ôvejk, ”grandetajn mi povas vendi al vi po
+”Bone,” diris Ŝvejk, ”grandetajn mi povas vendi al vi po
 
 kvindek kaj ankoraŭ pli grandajn po kvardek kvin kronoj, sed
 
@@ -2752,7 +2687,7 @@ hundoj, hundetoj aŭ hundinoj?”
 
 ilin?”
 
-”Venu, mi havos,” konfirmis Ôvejk seke, ”sed en tia okazo
+”Venu, mi havos,” konfirmis Ŝvejk seke, ”sed en tia okazo
 
 mi estas devigita peti vin pri antaŭpago de tridek kronoj.”
 
@@ -2762,33 +2697,33 @@ mi estas devigita peti vin pri antaŭpago de tridek kronoj.”
 
 Kiam ili fintrinkis, mendis pokalon da vino je sia konto
 
-Ôvejk, poste Bretschneider, instigante Ôvejkon, ke tiu lin ne
+Ŝvejk, poste Bretschneider, instigante Ŝvejkon, ke tiu lin ne
 
 timu, ke hodiaŭ li ne havas deĵoron kaj ke hodiaŭ oni povas
 
 paroli kun li pri politiko.
 
-Ôvejk proklamis, ke en gastejo li neniam parolas pri politiko, ke la tuta politiko taŭgas nur por beboj.
+Ŝvejk proklamis, ke en gastejo li neniam parolas pri politiko, ke la tuta politiko taŭgas nur por beboj.
 
 Kontraŭe Bretschneider havis pli revoluciajn opiniojn,
 
-asertis, ke ĉiu malforta ŝtato estas destinita al pereo kaj demandis, kian opinion pri tiu afero havas Ôvejk.
+asertis, ke ĉiu malforta ŝtato estas destinita al pereo kaj demandis, kian opinion pri tiu afero havas Ŝvejk.
 
-Ôvejk proklamis, ke li neniam okupis sin pri la ŝtato, sed ke
+Ŝvejk proklamis, ke li neniam okupis sin pri la ŝtato, sed ke
 
 iam li flegis malfortan San-Bernardan hundidon, kiun li nutris per soldatbiskvitoj kaj ke ankaŭ ĝi pereis.
 
 Kiam ĉiu el ili havis jam la kvinan pokalon, Bretschneider
 
-deklaris sin anarkisto kaj demandis Ôvejkon, al kiu organizaĵo
+deklaris sin anarkisto kaj demandis Ŝvejkon, al kiu organizaĵo
 
 li aliĝu.
 
-Ôvejk diris, ke foje iu anarkisto aĉetis de li leonbergron por
+Ŝvejk diris, ke foje iu anarkisto aĉetis de li leonbergron por
 
 cent kronoj kaj ke la lastan partopagon li restis al li ŝulda.
 
-ĉe sesa pokalo Bretschneider parolis pri revolucio kaj kontraŭ la mobilizo, post kio Ôvejk klinis sin al li kaj flustris al li en la orelon:
+ĉe sesa pokalo Bretschneider parolis pri revolucio kaj kontraŭ la mobilizo, post kio Ŝvejk klinis sin al li kaj flustris al li en la orelon:
 
 **64**
 
@@ -2803,15 +2738,15 @@ Sinjorino Palivec vere ploris sur sia seĝo malantaŭ la bierstablo.
 
 ”Kial vi ploras, sinjorino gastejestrino?” demandis Bretschneider, ”post tri monatoj ni venkos en la milito, estos amnestio, via edzo revenos kaj poste ni drs ĉe vi kiel funelo.
 
-Aŭ ĉu vi ne opinias, ke ni venkos?” li turnis sin al Ôvejk.
+Aŭ ĉu vi ne opinias, ke ni venkos?” li turnis sin al Ŝvejk.
 
-”Kial tion senĉese remaĉi,” diris Ôvejk, ”venki oni devas kaj
+”Kial tion senĉese remaĉi,” diris Ŝvejk, ”venki oni devas kaj
 
 punkto, sed nun mi devas iri jam hejmen.”
 
-Ôvejk pagis sian konsumaĵon kaj revenis al sia maljuna ordigistino sinjorino Müller, kiu tre ektimis, vidante, ke viro
+Ŝvejk pagis sian konsumaĵon kaj revenis al sia maljuna ordigistino sinjorino Müller, kiu tre ektimis, vidante, ke viro
 
-malŝlosanta la loĝejan pordon estas Ôvejk.
+malŝlosanta la loĝejan pordon estas Ŝvejk.
 
 ”Mi opiniis, via moŝto, ke vi revenos nur post kelke da jaroj,” ŝi diris kun kutima sincero, ”intertempe pro kortuŝo mi
 
@@ -2821,17 +2756,17 @@ prenis en la loĝejon pordiston de nokta kafejo, ĉar trifoje estis
 
 ne eblas vin savi, ĉar vi estas rafinita.”
 
-Ôvejk tuj konvinkiĝis, ke la nekonata fremdulo faris al si
+Ŝvejk tuj konvinkiĝis, ke la nekonata fremdulo faris al si
 
 plenan komforton. Li dormis en lia lito kaj estis eĉ tiel nobla, ke li kontentiĝis nur per ĝia duono kaj sur la alian duonon
 
 lokis longharan kreaĵon, kiu dormis, dankoplene tenante lin
 
-ĉirkaŭ la kolo, dum pecoj de vira kaj ina vestoj kuŝaĉis intermiksitaj ĉirkaŭ la lito. Laŭ tiuąoso vidiĝis, ke la pordisto de
+ĉirkaŭ la kolo, dum pecoj de vira kaj ina vestoj kuŝaĉis intermiksitaj ĉirkaŭ la lito. Laŭ tiuĥoso vidiĝis, ke la pordisto de
 
 nokta kafejo revenis kun sia fraŭlino en gaja humoro.
 
-”Sinjoro,” diris Ôvejk, skuante la entrudiĝinton, ”atentu, ke
+”Sinjoro,” diris Ŝvejk, skuante la entrudiĝinton, ”atentu, ke
 
 vi ne malfruiĝu al tagmanĝo. Min tre ĉagrenus, se vi pri mi
 
@@ -2856,7 +2791,7 @@ sinjoro sin esprimis, ke li batregalos ĉiun, kiu provos lin veki,
 
 kaj provis daŭrigi la dormon.
 
-Intertempe Ôvejk kolektis partojn de lia vesto, alportis ilin
+Intertempe Ŝvejk kolektis partojn de lia vesto, alportis ilin
 
 al la lito kaj energie lin ekskuinte, diris:
 
@@ -2876,54 +2811,46 @@ fraŭlinojn el la kafejo. Marja, ellitiĝu!”
 
 Surmetante kolumon kaj ligante al si kravaton li vigliĝis
 
-jam tiagrade, ke li povis Ôvejkon certigi, ke la nokta kafejo
+jam tiagrade, ke li povis Ŝvejkon certigi, ke la nokta kafejo
 
 Mimosa estas vere unu el la plej decaj noktaj ejoj, kien rajtas
 
-enpaŝi nur fraŭlinoj, kiuj havas sian polican libreton en plena ordo**42**, kaj kore invitis Ôvejkon veni gaste.
+enpaŝi nur fraŭlinoj, kiuj havas sian polican libreton en plena ordo**42**, kaj kore invitis Ŝvejkon veni gaste.
 
-Kontraŭe lia kunulino estis neniel kontenta pri Ôvejk kaj
+Kontraŭe lia kunulino estis neniel kontenta pri Ŝvejk kaj
 
 uzis kelkajn tre ”decajn” esprimojn, el kiuj la plej milda estis:
 
 ”Vi bubo pontifika!”
 
-Post foriro de la entrudiĝintoj Ôvejk iris ordigi la kapon al
+Post foriro de la entrudiĝintoj Ŝvejk iris ordigi la kapon al
 
 sinjorino Müller, sed li trovis post ŝi neniun alian spuron
 
-krom paperpeceto kun ŝiaj krajone skribaĉitaj neordigitaj literoj. Sinjorino Müller neordinare facile esprimis siajn pen-
-
+krom paperpeceto kun ŝiaj krajone skribaĉitaj neordigitaj literoj. Sinjorino Müller neordinare facile esprimis siajn pensojn koncerne la malfeliĉan okazaĵon pri pruntado de la lito
 42 prostituitinoj en Aŭstri-Hungario devis regule sin submeti al kuracista esploro, kion oni notis en iliajn flavkovrilajn libretojn kaj kion kontrolis la polico
-
 **66**
-
-
 *e* LIBRO
 
-sojn koncerne la malfeliĉan okazaĵon pri pruntado de la lito
-
-de Ôvejk al la pordisto de la nokta kafejo:
+de Ŝvejk al la pordisto de la nokta kafejo:
 
 ”Pardonu, via moŝto, ke mi ne revidos vin plu, ĉar mi saltos tra fenestro.”
 
-”ŝi mensogas,” diris Ôvejk kaj atendis.
+”ŝi mensogas,” diris Ŝvejk kaj atendis.
 
 Post duonhoro la malfeliĉa sinjorino Müller enŝteliĝis en
 
 la kuirejon kaj laŭ senespera mieno de ŝia vizaĝo vidiĝis, ke
 
-ŝi atendas de Ôvejk konsolajn vortojn.
+ŝi atendas de Ŝvejk konsolajn vortojn.
 
-”Se vi volas salti tra fenestro,” diris Ôvejk, ”iru en la loĝoĉambron, la fenestron mi malfermis. Salti tra la kuireja fenestro mi al vi ne konsilas, ĉar vi falus sur rozojn en la ĝardeneto, premdifektus arbedojn kaj devus tion pagi. Tra la fene-
-
-stro en la loĝoĉambro vi elflugos rekte sur la trotuaron kaj se
+”Se vi volas salti tra fenestro,” diris Ŝvejk, ”iru en la loĝoĉambron, la fenestron mi malfermis. Salti tra la kuireja fenestro mi al vi ne konsilas, ĉar vi falus sur rozojn en la ĝardeneto, premdifektus arbedojn kaj devus tion pagi. Tra la fenestro en la loĝoĉambro vi elflugos rekte sur la trotuaron kaj se
 
 vi havos feliĉon, vi rompos al vi la nukon. Se vi havos malbonŝancon, vi rompos al vi nur ĉiujn ripojn, brakojn kaj krurojn kaj devos pagi kuracadon en malsanulejo.”
 
 Sinjorino Müller komencis plori, senbrue foriris en la loĝoĉambron, fermis la fenestron kaj reveninte, diris: ”Estas trablovo kaj tio ne estus bona por viamoŝta reŭmatismo.”
 
-Poste ŝi foriris sterni la liton, neordinare zorge faris ĉie ordon kaj reveninte kun larmaj okuloj al Ôvejk en la kuirejon,
+Poste ŝi foriris sterni la liton, neordinare zorge faris ĉie ordon kaj reveninte kun larmaj okuloj al Ŝvejk en la kuirejon,
 
 rimarkis: ”Tiuj du hundidoj, via moŝto, kiujn ni havis sur la
 
@@ -2931,7 +2858,7 @@ korto, mortaĉis. Kaj la San-Bernarda hundo, tiu al ni fuĝis,
 
 kiam oni faris ĉi tie domtraserĉon.”
 
-”Pro sinjoro Kristo!” ekkriis Ôvejk, ”tiu povas fali en belan
+”Pro sinjoro Kristo!” ekkriis Ŝvejk, ”tiu povas fali en belan
 
 marĉon, nun certe serĉos ĝin la polico.”
 
@@ -2958,7 +2885,7 @@ la saman, kiun vi elĵetis…”
 
 ”En rilato al la oficejoj mi havas jam malbonŝancon, sinjorino Müller, nun vi vidos, kiom da homoj venos ĉi tien aĉeti
 
-hundon,” ekĝemis Ôvejk.
+hundon,” ekĝemis Ŝvejk.
 
 Mi ne scias, ĉu sinjoroj, kiuj post la ŝtatrenverso esploris la
 
@@ -2966,19 +2893,19 @@ polican arkivon, deĉifris enskribojn pri sekreta fonduso de la
 
 ŝtata polico, kie tekstis: B…40 K, F…50 K, L…80 K ktp., sed ili
 
-nepre eraris, ke B, F, L estas inicialoj de sinjoroj, kiuj por 40, 50, 80 ktp. kronoj vendis la ĉeąn nacion al la nigreflava
+nepre eraris, ke B, F, L estas inicialoj de sinjoroj, kiuj por 40, 50, 80 ktp. kronoj vendis la ĉeĥn nacion al la nigreflava
 
 aglo**44**.
 
 ”B” signifis San-Bernardan hundon, ”F” foksterieron kaj
 
-”L” leonbergron. ĉiujn tiujn ĉi hundojn alkondukis Bretschneider de Ôvejk al la polica direkcio. Estis tio abomenaj monstroj, kiuj havis absolute nenion komunan kun pursanga raso,
+”L” leonbergron. ĉiujn tiujn ĉi hundojn alkondukis Bretschneider de Ŝvejk al la polica direkcio. Estis tio abomenaj monstroj, kiuj havis absolute nenion komunan kun pursanga raso,
 
-kiel Ôvejk prezentis ilin al Bretschneider.
+kiel Ŝvejk prezentis ilin al Bretschneider.
 
 La San-Bernarda hundo estis hibrido de aĉrasa pudelo kaj
 
-43 temas fakte pri alia lando, pri Moravio (ĉefurbo: Brno), sed ne pri eksterlando. En ĉeąj landoj (Bohemio kaj Moravio) kompreneble
+43 temas fakte pri alia lando, pri Moravio (ĉefurbo: Brno), sed ne pri eksterlando. En ĉeĥj landoj (Bohemio kaj Moravio) kompreneble
 
 ĉiam validis la sama monunuo
 
@@ -3007,13 +2934,13 @@ kolhararo de skota ŝafhundo, kaj al la enskriboj de la sekreta fonduso alkreski
 
 Tiu monstro ludis la rolon de dogo…
 
-Kaj ankaŭ Kalous eksciis de Ôvejk nenion. Li malsukcesis
+Kaj ankaŭ Kalous eksciis de Ŝvejk nenion. Li malsukcesis
 
 same kiel Bretschneider. Eĉ la plej lertajn politikajn dialogojn
 
-Ôvejk transformis al kuracado de febra kataro ĉe hundidoj,
+Ŝvejk transformis al kuracado de febra kataro ĉe hundidoj,
 
-kaj la plej ruzaj artifikoj finiĝis per tio, ke Bretschneider forkondukis kun si de Ôvejk novan, nekredeble hibriditan monstron.
+kaj la plej ruzaj artifikoj finiĝis per tio, ke Bretschneider forkondukis kun si de Ŝvejk novan, nekredeble hibriditan monstron.
 
 Kaj tio estis fino de la fama detektivo Bretschneider. Kiam
 
@@ -3031,7 +2958,7 @@ En lia dosiero ĉe la polica direkcio oni skribis en la rubrikon ”Ofica avanco
 
 fare de la propraj hundoj.”
 
-Kiam Ôvejk pli poste eksciis pri tiu tragika okazintaĵo, li
+Kiam Ŝvejk pli poste eksciis pri tiu tragika okazintaĵo, li
 
 diris:
 
@@ -3044,7 +2971,7 @@ la lasta juĝo.”
 
 *e* LIBRO
 
-7. ÔVEJK IRAS EN LA MILITON
+7. ŜVEJK IRAS EN LA MILITON
 
 En la tempo, kiam arbaroj ĉe rivero Raba en Galicio vidis
 
@@ -3052,9 +2979,9 @@ fuĝi aŭstrajn soldatarojn trans Raban kaj sube en Serbio
 
 aŭstraj divizioj unu post la alia ricevis sur pantalonon, kion
 
-ili jam delonge meritis, la aŭstra ministerio de milito rememoris ankaŭ Ôvejkon, ke li helpu al la monarkio el la marĉo.
+ili jam delonge meritis, la aŭstra ministerio de milito rememoris ankaŭ Ŝvejkon, ke li helpu al la monarkio el la marĉo.
 
-Ôvejk ĝuste kuŝis en la lito, denove trafita de reŭmatismo,
+Ŝvejk ĝuste kuŝis en la lito, denove trafita de reŭmatismo,
 
 kiam oni alportis al li skriban sciigon, ke post unu semajno li
 
@@ -3062,11 +2989,11 @@ venu al la insulo Stĝeleckë**45** cele de kuracista esploro.
 
 Sinjorino Müller preparis al li kafon en la kuirejo.
 
-”Sinjorino Müller,” eksonis mallaŭta voĉo de Ôvejk el la
+”Sinjorino Müller,” eksonis mallaŭta voĉo de Ŝvejk el la
 
 ĉambro, ”sinjorino Müller, venu ĉi tien por momento.”
 
-Kiam la ordigistino staris ĉe la lito, Ôvejk diris denove tiel
+Kiam la ordigistino staris ĉe la lito, Ŝvejk diris denove tiel
 
 mallaŭte: ”Sidiĝu, sinjorino Müller.”
 
@@ -3079,7 +3006,7 @@ En lia voĉo estis io mistere solena.
 
 *e* LIBRO
 
-Kiam sinjorino Müller sidiĝis, Ôvejk proklamis, leviĝante
+Kiam sinjorino Müller sidiĝis, Ŝvejk proklamis, leviĝante
 
 sur la lito: ”Mi iros en la militon!”
 
@@ -3088,7 +3015,7 @@ sur la lito: ”Mi iros en la militon!”
 faros?”
 
 
-”Mi batalos,” respondis Ôvejk tombvoĉe, ”Aŭstrio statas tre
+”Mi batalos,” respondis Ŝvejk tombvoĉe, ”Aŭstrio statas tre
 
 malbone. La malamiko norde puŝas sin jam al Krakovo kaj
 
@@ -3116,7 +3043,7 @@ kuiru la kafon.”
 
 Kaj dum la emociita, plormiena sinjorino Müller filtris la
 
-kafon, la brava soldato Ôvejk kantis sur la lito:
+kafon, la brava soldato Ŝvejk kantis sur la lito:
 
 *”General’ Windischgrätz, grupo komandanta*
 
@@ -3141,7 +3068,7 @@ Konsternita sinjorino Müller sub impreso de terura milita
 
 kanto forgesis pri la kafo, kaj tremante per la tuta korpo ŝi
 
-timeme aŭskultis, kiel la brava soldato Ôvejk plu kantas sur la
+timeme aŭskultis, kiel la brava soldato Ŝvejk plu kantas sur la
 
 lito:
 
@@ -3171,7 +3098,7 @@ lito:
 
 ”Via moŝto, pro Dio, mi petas vin,” eksonis afliktite el la
 
-kuirejo, sed Ôvejk estis jam ĉe la fino de sia milita kanto:
+kuirejo, sed Ŝvejk estis jam ĉe la fino de sia milita kanto:
 
 *”Monon sur ĉar’, manĝon en kaleŝo havas, *
 
@@ -3188,7 +3115,7 @@ kuirejo, sed Ôvejk estis jam ĉe la fino de sia milita kanto:
 
 *e* LIBRO
 
-Sinjorino Müller ekimpetis tra la pordo kaj kuris por kuracisto. ŝi revenis post unu horo, dum Ôvejk dormetis.
+Sinjorino Müller ekimpetis tra la pordo kaj kuris por kuracisto. ŝi revenis post unu horo, dum Ŝvejk dormetis.
 
 Kaj tiel vekis lin diketa sinjoro, kiu momenton tenis la manon sur lia frunto kaj diris:
 
@@ -3198,11 +3125,11 @@ Kaj tiel vekis lin diketa sinjoro, kiu momenton tenis la manon sur lia frunto ka
 
 Kaj tiel en la tempo, kiam Vieno deziris, ke ĉiuj nacioj de
 
-Aŭstri-Hungario demonstru la plej brilajn ekzemplojn de fideleco kaj sindono, doktoro Pávek preskribis al Ôvejk bromon
+Aŭstri-Hungario demonstru la plej brilajn ekzemplojn de fideleco kaj sindono, doktoro Pávek preskribis al Ŝvejk bromon
 
 kontraŭ lia patriota entuziasmo kaj rekomendis al la kuraĝa
 
-kaj brava soldato Ôvejk ne pensi pri la milito.
+kaj brava soldato Ŝvejk ne pensi pri la milito.
 
 ”Kuŝu rekte kaj estu trankvila, morgaŭ mi venos denove.”
 
@@ -3218,7 +3145,7 @@ Doktoro Pávek sentis la devon reagi al tiu ĉi nova manifestiĝo de lojaleco fa
 
 da bromo.
 
-La trian tagon sinjorino Müller al li anoncis, ke Ôvejk fartas ankoraŭ pli malbone.
+La trian tagon sinjorino Müller al li anoncis, ke Ŝvejk fartas ankoraŭ pli malbone.
 
 ”Posttagmeze, sinjoro doktoro, li sendis por mapo de batalkampo, kaj nokte li fantaziis, ke Aŭstrio venkos.”
 
@@ -3226,7 +3153,7 @@ La trian tagon sinjorino Müller al li anoncis, ke Ôvejk fartas ankoraŭ pli ma
 
 ”Por tiuj li ankoraŭ eĉ ne sendis, sinjoro doktoro.”
 
-Doktoro Pávek foriris, surŝutinte Ôvejkon per tondro da
+Doktoro Pávek foriris, surŝutinte Ŝvejkon per tondro da
 
 **73**
 
@@ -3237,9 +3164,9 @@ riproĉoj kun certigo, ke li neniam plu venos kuraci la homon,
 
 kiu rifuzas lian kuracistan helpon per bromo.
 
-Restis nur du tagoj ĝis la apero de Ôvejk antaŭ la rekrutiga komisiono.
+Restis nur du tagoj ĝis la apero de Ŝvejk antaŭ la rekrutiga komisiono.
 
-Dum tiu tempo Ôvejk faris necesajn preparojn. Li sendis
+Dum tiu tempo Ŝvejk faris necesajn preparojn. Li sendis
 
 sinjorinon Müller unue aĉeti kepon kaj due de la sukeraĵisto
 
@@ -3271,15 +3198,12 @@ pragajn stratojn:
 
 ”Kontraŭ Beogradon, kontraŭ Beogradon!”
 
-Sekvis lin homamaso, kiu senĉese kreskis el sensignifa areto, kunirinta antaŭ la domo, de kie Ôvejk ekveturis en la militon.
+Sekvis lin homamaso, kiu senĉese kreskis el sensignifa areto, kunirinta antaŭ la domo, de kie Ŝvejk ekveturis en la militon.
 
-Ôvejk povis konstati, ke policistoj starantaj sur iuj stratkruciĝoj lin mansalutis.
+Ŝvejk povis konstati, ke policistoj starantaj sur iuj stratkruciĝoj lin mansalutis.
 
-Sur Venceslao-placo**50** plikreskis la homamaso ĉirkaŭ la ĉa-
-
+Sur Venceslao-placo**50** plikreskis la homamaso ĉirkaŭ la ĉainicialoj FJI de la imperiestro Francisko Jozefo la unua
 49 populara nomo por distinga butono de aŭstri-hungara armeo kun
-
-inicialoj FJI de la imperiestro Francisko Jozefo la unua
 
 50 Venceslao-placo: ĉefplaco en la centro de Prago
 
@@ -3288,17 +3212,17 @@ inicialoj FJI de la imperiestro Francisko Jozefo la unua
 
 *e* LIBRO
 
-reto kun Ôvejk je kelkcent kapoj, kaj ĉe la angulo de Krakovská-strato oni batregalis ŝoviniston, kiu en ”cereviska” **51** kriis al Ôvejk:
+reto kun Ŝvejk je kelkcent kapoj, kaj ĉe la angulo de Krakovská-strato oni batregalis ŝoviniston, kiu en ”cereviska” **51** kriis al Ŝvejk:
 
 ”Vivu! For la serbojn!”
 
 ĉe la angulo de Vodiĉka-strato enrajdis tion policistoj surĉevale kaj dispelis la homamason.
 
-Kiam Ôvejk montris al distrikta polica inspektoro nigron
+Kiam Ŝvejk montris al distrikta polica inspektoro nigron
 
 sur blanko, ke hodiaŭ li devas esti antaŭ la rekrutiga komisiono, la distrikta inspektoro iom seniluziiĝis, kaj por malebligi
 
-eksceson li igis akompani la ĉareton kun Ôvejk fare de du rajdopolicistoj al la insulo Stĝeleckë.
+eksceson li igis akompani la ĉareton kun Ŝvejk fare de du rajdopolicistoj al la insulo Stĝeleckë.
 
 Pri la tuta okazaĵo aperis en la ”Praga ofica gazeto” tiu ĉi
 
@@ -3310,13 +3234,13 @@ sur pragaj ĉefstratoj spektis scenon, kiu bele montras, ke en
 
 tiu ĉi historia kaj serioza tempo ankaŭ filoj de nia nacio povas doni la plej brilan ekzemplon de fidelo kaj sindono al la
 
-trono de la grandaĝa monarko. Ôajnas al ni, ke revenis la epoko de antikvaj grekoj kaj romanoj, kiam Mucius Scaevola**52**
+trono de la grandaĝa monarko. Ŝajnas al ni, ke revenis la epoko de antikvaj grekoj kaj romanoj, kiam Mucius Scaevola**52**
 
 igis konduki sin en batalon, neglektante sian forbruligitan
 
 manon. La plej sanktajn sentojn kaj interesojn hieraŭ bele demonstris kriplulo kun lambastonoj, kiun lia maljuna panjo
 
-veturigis en ĉareto por malsanuloj. Tiu ĉi filo de la ĉeą nacio neglektante sian sanstaton memvole soldatiĝis por oferi
+veturigis en ĉareto por malsanuloj. Tiu ĉi filo de la ĉeĥ nacio neglektante sian sanstaton memvole soldatiĝis por oferi
 
 sian vivon kaj havaĵon al la imperiestro. Kaj se lia vokado
 
@@ -3343,7 +3267,7 @@ sian artikolon, ke la kriplan volontulon akompanis amaso da
 
 germanoj, kiuj ŝirmis lin per siaj korpoj kontraŭ linĉado fare
 
-de ĉeąj agentoj de la Kvaropa Entento**53**.
+de ĉeĥj agentoj de la Kvaropa Entento**53**.
 
 ”Bohemie”, publikigante tiun ĉi sciigon, postulis por la
 
@@ -3353,7 +3277,7 @@ donacojn de germanaj civitanoj por la nekonata heroo en la
 
 administracio de la ĵurnalo.
 
-Se laŭ la tri gazetoj la ĉeą lando ne povis liveri pli noblan
+Se laŭ la tri gazetoj la ĉeĥ lando ne povis liveri pli noblan
 
 civitanon, ne havis la saman opinion sinjoroj en la rekrutiga
 
@@ -3363,7 +3287,7 @@ Precipe ne la ĉefa soldatkuracisto Bautze. Li estis viro senkompata, kiu en ĉi
 
 fronton, kuglojn kaj ŝrapnelojn.
 
-Fama estas lia eldiro: ”La tuta ĉeą popolo estas bando da
+Fama estas lia eldiro: ”La tuta ĉeĥ popolo estas bando da
 
 simulantoj.”
 
@@ -3379,7 +3303,7 @@ la dekunumila, se tiun feliĉan homon ne trafus apopleksio
 
 viro estas morta.
 
-Kaj en tiu memorinda tago staris antaŭ li Ôvejk, tute nuda
+Kaj en tiu memorinda tago staris antaŭ li Ŝvejk, tute nuda
 
 53 antaŭmilita alianco de Anglio, Francio, Rusio kaj Italio por la okazo de milito kontraŭ Aŭstri-Hungario
 
@@ -3398,29 +3322,29 @@ sur kiuj li sin apogis.
 
 ”Kaj je kio vi ankoraŭ suferas?” demandis Bautze.
 
-”Obee mi raportas, ke mi estas reŭmatismulo, sed mi servos al sinjoro imperiestro eĉ je la kosto de mia haŭto,” respondis Ôvejk modeste, ”mi havas ŝvelajn genuojn.”
+”Obee mi raportas, ke mi estas reŭmatismulo, sed mi servos al sinjoro imperiestro eĉ je la kosto de mia haŭto,” respondis Ŝvejk modeste, ”mi havas ŝvelajn genuojn.”
 
-Bautze terure ekrigardis la bravan soldaton Ôvejk, ekkriegis: ”Vi estas simulanto!,” kaj turnante sin al la ĉefserĝento,
+Bautze terure ekrigardis la bravan soldaton Ŝvejk, ekkriegis: ”Vi estas simulanto!,” kaj turnante sin al la ĉefserĝento,
 
 diris kun glacia trankvilo: ”Tiun ulon tuj malliberigi!”
 
-Du soldatoj kun bajonetoj forkondukis Ôvejkon en garnizonan malliberejon.
+Du soldatoj kun bajonetoj forkondukis Ŝvejkon en garnizonan malliberejon.
 
-Ôvejk iris helpe de lambastonoj kaj kun teruro rimarkis, ke
+Ŝvejk iris helpe de lambastonoj kaj kun teruro rimarkis, ke
 
 lia reŭmatismo komencas malaperi.
 
-Sinjorino Müller, atendanta Ôvejkon supre sur ponto kun
+Sinjorino Müller, atendanta Ŝvejkon supre sur ponto kun
 
 la ĉareto kaj vidante lin inter bajonetoj, ekploris kaj foriris de la ĉareto por neniam plu al ĝi reveni.
 
-Kaj la brava soldato Ôvejk iris modeste en akompano de
+Kaj la brava soldato Ŝvejk iris modeste en akompano de
 
 armitaj defendantoj de la ŝtato.
 
 La bajonetoj lumis en sunbrilo kaj en Malá Strana**54** antaŭ
 
-la monumento de Radeckë Ôvejk turnis sin al homamaso ilin
+la monumento de Radeckë Ŝvejk turnis sin al homamaso ilin
 
 akompananta:
 
@@ -3428,11 +3352,11 @@ akompananta:
 
 Kaj la marŝalo Radeckë**55** de sur sia monumento reveme
 
-postrigardis la malproksimiĝantan bravan soldaton Ôvejk kun
+postrigardis la malproksimiĝantan bravan soldaton Ŝvejk kun
 
 54 praga kvartalo
 
-55 marŝalo, fama ĉe˛devena aŭstra militisto
+55 marŝalo, fama ĉeĥdevena aŭstra militisto
 
 **77**
 
@@ -3446,7 +3370,7 @@ rekruta bukedo sur la jako, lamantan helpe de malnovaj lambastonoj, dum ia serio
 
 *e* LIBRO
 
-8. ÔVEJK SIMULANTO
+8. ŜVEJK SIMULANTO
 
 En tiu ĉi historia tempo soldatkuracistoj neordinare klopodis por elpeli el simulantoj la diablon de sabotado kaj
 
@@ -3489,7 +3413,7 @@ turmentado kaj lasis sin forveturigi en simpla ĉerko sur soldatan tombejon. Sed
 
 marŝbataliono en tranĉeojn.
 
-En la garnizona malliberejo oni kuŝigis Ôvejkon en hospitalan barakon ĝuste inter tiajn senkuraĝajn simulantojn.
+En la garnizona malliberejo oni kuŝigis Ŝvejkon en hospitalan barakon ĝuste inter tiajn senkuraĝajn simulantojn.
 
 ”Mi tion jam ne eltenos,” diris lia najbaro sur lito, kiun oni
 
@@ -3509,22 +3433,17 @@ Sur lito ĉe la pordo kuŝis mortanta ftizulo, volvita en litotukon trempitan en
 
 dekstra flanko, ”kaj je kio suferas vi?”
 
-”Mi havas reŭmatismon,” respondis Ôvejk, post kio sekvis
+”Mi havas reŭmatismon,” respondis Ŝvejk, post kio sekvis
 
 sincera rido de ĉiuj ĉirkaŭe. Ridis eĉ la mortanta ftizulo, simulanta tuberkulozon.
 
 ”Kun reŭmatismo inter nin ne miksiĝu,” serioze atentigis
 
-Ôvejkon grasa viro, ”reŭmatismo, tiu valoras ĉi tie kiel piedkaloj; mi havas anemion, mankas al mi duono de la stomako
+Ŝvejkon grasa viro, ”reŭmatismo, tiu valoras ĉi tie kiel piedkaloj; mi havas anemion, mankas al mi duono de la stomako
 
-kaj kvin ripoj, kaj neniu al mi kredas. ĉi tie estis eĉ surdmu-
-
+kaj kvin ripoj, kaj neniu al mi kredas. ĉi tie estis eĉ surdmutulo, ĉiun duonhoron dum dekkvar tagoj oni volvis lin en litotukon trempitan en malvarma akvo, ĉiutage donis al li klisteron kaj pumpis la stomakon. Jam ĉiuj sanitaristoj opiniis, ke
 **80**
-
-
 *e* LIBRO
-
-tulo, ĉiun duonhoron dum dekkvar tagoj oni volvis lin en litotukon trempitan en malvarma akvo, ĉiutage donis al li klisteron kaj pumpis la stomakon. Jam ĉiuj sanitaristoj opiniis, ke
 
 li venkis kaj iros hejmen, kiam kuracisto preskribis al li ian
 
@@ -3603,14 +3522,9 @@ kaj la alia bojas, unue trifoje malrapide: haf - haf - haf, poste
 
 rapide, kvinfoje sinsekve hafhafhafhafhaf, denove malrapide
 
-kaj tiel tio senĉese ripetiĝas. Ili eltenis tion jam pli ol tri se-majnojn. Komence ankaŭ mi intencis ŝajnigi frenezulon, re-
-
+kaj tiel tio senĉese ripetiĝas. Ili eltenis tion jam pli ol tri se-majnojn. Komence ankaŭ mi intencis ŝajnigi frenezulon, religian fanatikulon kaj prediki pri senerareco de la papo, sed
 **82**
-
-
 *e* LIBRO
-
-ligian fanatikulon kaj prediki pri senerareco de la papo, sed
 
 fine mi havigis la mi kanceron de la stomako por dekkvin
 
@@ -3620,7 +3534,7 @@ kronoj de certa barbiro el Malá Strana.”
 
 salti tra fenestro.”
 
-”Tio estas nenio,” diris alia viro, ”en Vrôovice loĝas akuŝistino, kiu por dudek kronoj elartikigos al vi la piedon tiel perfekte, ke vi estos ĝismorta kriplulo.”
+”Tio estas nenio,” diris alia viro, ”en Vrŝovice loĝas akuŝistino, kiu por dudek kronoj elartikigos al vi la piedon tiel perfekte, ke vi estos ĝismorta kriplulo.”
 
 ”Mi havas la piedon elartikigita por dek kronoj,” eksonis el
 
@@ -3648,7 +3562,7 @@ ke oni fortranĉis al li la manon ĝis la kubuto kaj nun la tuta
 
 milito lasas lin trankvila.”
 
-”Vidu do,” diris Ôvejk, ”ĉion tion ĉiu devas trasuferi por
+”Vidu do,” diris Ŝvejk, ”ĉion tion ĉiu devas trasuferi por
 
 sinjoro imperiestro. Eĉ pumpadon de la stomako, eĉ tiun klisteron. Kiam antaŭ jaroj mi soldatis ĉe mia regimento, estis tio
 
@@ -3691,14 +3605,9 @@ kolonelo, ke mi estas idioto.’ — ’Dudek unu tagojn da severa malliberigo p
 
 forlasi la kazernon, kvardek ok horojn en katenoj, tuj malliberigi, ne doni al li voraĵon, ligi lin, montri al li, ke la armea administrantaro ne bezonas idiotojn. Kanajlo, ni jam elbatos
 
-al vi la ĵurnalojn el la kapo,’ decidis sinjoro kolonelo post lon-
-
+al vi la ĵurnalojn el la kapo,’ decidis sinjoro kolonelo post longa kurado. — Dum mi sidis en malliberejo, en la kazerno okazis mirindaj aferoj. Nia kolonelo malpermesis al la soldatoj
 **84**
-
-
 *e* LIBRO
-
-ga kurado. — Dum mi sidis en malliberejo, en la kazerno okazis mirindaj aferoj. Nia kolonelo malpermesis al la soldatoj
 
 legi kion ajn, eĉ se tio estus ’Praga ofica gazeto’, en la kantino oni havis malpermeson paki en gazeto kaj kolbasetojn kaj
 
@@ -3714,7 +3623,7 @@ unu interpelacion post la alia, ke nia sinjoro kolonelo estas
 
 bestio kaj simile. Iu ministro sendis al ni komisionon, ke ĝi
 
-tion enketu, kaj Francisko Henâl el Hluboká ricevis poste du
+tion enketu, kaj Francisko Henčl el Hluboká ricevis poste du
 
 jarojn en malliberejo, ĉar estis li, kiu turnis sin al la deputitoj en Vieno pro vangobato, ricevita de sinjoro kolonelo sur
 
@@ -3734,14 +3643,9 @@ Tiel ni marŝis, unu kompanio post la alia, kun la kapo turnita dekstren, kie st
 
 ridis tiom, ke li devis teni al si la ventron, ĝis defilis la dekunua kompanio. i marŝas, piedfrapas, kaj kiam ĝi venas al
 
-sinjoro kolonelo, nenio, silento, eĉ ne voĉeto. Sinjoro kolone-
-
+sinjoro kolonelo, nenio, silento, eĉ ne voĉeto. Sinjoro kolonelo ruĝiĝis kiel koko kaj revenigis la dekunuan kompanion, ke
 **85**
-
-
 *e* LIBRO
-
-lo ruĝiĝis kiel koko kaj revenigis la dekunuan kompanion, ke
 
 ĝi tion ankoraŭfoje ripetu. i defilas kaj silentas, nur vico post vico arogante rigardas en la okulojn de sinjoro kolonelo. —
 
@@ -3791,7 +3695,7 @@ Kaj tiel tio iris, unu post la alia, senkompate, aŭtomate,
 
 energie.
 
-”Ôvejk?!”
+”Ŝvejk?!”
 
 ”ĉi tie!”
 
@@ -3810,7 +3714,7 @@ Dum sia praktiko doktoro Grünstein kutimiĝis al delikata
 
 ironio, ĉar tiu ĉi maniero efikis multe pli ol krio.
 
-”Aha, reŭmatismon,” li diris al Ôvejk, ”vi havas ege gravan
+”Aha, reŭmatismon,” li diris al Ŝvejk, ”vi havas ege gravan
 
 malsanon. Tio estas vere hazardo, ricevi reŭmatismon en la
 
@@ -3836,11 +3740,11 @@ reŭmatismuloj ni havas ĉi tie jam bonajn spertojn. Absoluta
 
 dieto kaj alia maniero de nia kuracado montriĝis tre efikaj. ĉi
 
-tie vi resaniĝos pli frue ol en Pieôïany**57** kaj marŝos al la pozicioj tiel rapide, ke malantaŭ vi leviĝos polvo.”
+tie vi resaniĝos pli frue ol en Pieŝïany**57** kaj marŝos al la pozicioj tiel rapide, ke malantaŭ vi leviĝos polvo.”
 
 Turnante sin al la sanitara suboficiro, li diris:
 
-”Skribu: Ôvejk, absoluta dieto, dufoje tage tralavi la stomakon, unufoje tage klisteron, kaj ni vidos, kion poste. Nun forkonduku lin en la kuracejon, tralavu al li la stomakon kaj kiam li retrovos la fortojn, donu al li klisteron, sed egan, ke li
+”Skribu: Ŝvejk, absoluta dieto, dufoje tage tralavi la stomakon, unufoje tage klisteron, kaj ni vidos, kion poste. Nun forkonduku lin en la kuracejon, tralavu al li la stomakon kaj kiam li retrovos la fortojn, donu al li klisteron, sed egan, ke li
 
 57 banloko en Slovakio
 
@@ -3889,7 +3793,7 @@ iuj klopodis influi la plenumantojn de la kuracista ordono per
 
 petoj aŭ minacoj, ke ankaŭ ili aliĝos al sanitara servo kaj povas okazi, ke ankaŭ la flegistoj falos foje en iliajn manojn,
 
-Ôvejk tenis sin kuraĝe.
+Ŝvejk tenis sin kuraĝe.
 
 ”Ne indulgu min,” li admonis la krudulon, donantan al li
 
@@ -3904,23 +3808,23 @@ aŭ propra frato, donu al ili klisteron sen tio, ke vi eĉ palpebrumus. Imagu, k
 
 estos nia.”
 
-La sekvantan tagon doktoro Grünstein demandis Ôvejkon
+La sekvantan tagon doktoro Grünstein demandis Ŝvejkon
 
 ĉe la kuracista revizio, kiel plaĉas al li en la soldata hospitalo.
 
-Ôvejk respondis, ke tio estas ĝusta kaj nobla entrepreno.
+Ŝvejk respondis, ke tio estas ĝusta kaj nobla entrepreno.
 
 Rekompence li ricevis la samon kiel hieraŭ, krom aspirino kaj
 
 tri pulvoroj de kinino, kiujn oni ŝutis al li en akvon, ke li tion tuj eltrinku.
 
-Eĉ Sokrato ne trinkis sian pokalon da cikuto kun tia trankvilo kiel Ôvejk kininon, sur kiu doktoro Grünstein elprovis
+Eĉ Sokrato ne trinkis sian pokalon da cikuto kun tia trankvilo kiel Ŝvejk kininon, sur kiu doktoro Grünstein elprovis
 
 ĉiujn gradojn de turmentado.
 
 Kiam en ĉeesto de la kuracisto oni volvis lin en malsekan
 
-litotukon, Ôvejk respondis al lia demando, kiel nun tio al li
+litotukon, Ŝvejk respondis al lia demando, kiel nun tio al li
 
 plaĉas:
 
@@ -3934,7 +3838,7 @@ naĝejo aŭ en mara banloko.”
 
 pliboniĝi.”
 
-Ôvejk estis submetita al nova turmentado.
+Ŝvejk estis submetita al nova turmentado.
 
 En tiu tempo vidvino post infanteria generalo baronino
 
@@ -3955,19 +3859,19 @@ ke tiuj kolektu monon profite al la lojala heroo-kriplulo.
 
 Fine post eldemando ĉe la polica direkcio sciiĝis, ke tio
 
-estis Ôvejk, kaj plua esplorado estis jam facila. La baronino
+estis Ŝvejk, kaj plua esplorado estis jam facila. La baronino
 
 von Botzenheim kunprenis sian kunulinon kaj lakeon kun
 
-korbo kaj veturis al Hradâany.
+korbo kaj veturis al Hradčany.
 
 La kompatinda baronino eĉ ne sciis, kion tio signifas, se iu
 
-kuŝas en soldata hospitalo de garnizona malliberejo. Ôia vizitkarto malfermis al ŝi la pordon de la malliberejo, en la kancelario oni kondutis al ŝi tre afable kaj jam post kvin minutoj ŝi sciis, ke ”la brafa soltat Ôvejk”, pri kiu ŝi demandis, kuŝas en la tria barako, lito n-ro 17. Iris kun ŝi doktoro Grünstein
+kuŝas en soldata hospitalo de garnizona malliberejo. Ŝia vizitkarto malfermis al ŝi la pordon de la malliberejo, en la kancelario oni kondutis al ŝi tre afable kaj jam post kvin minutoj ŝi sciis, ke ”la brafa soltat Ŝvejk”, pri kiu ŝi demandis, kuŝas en la tria barako, lito n-ro 17. Iris kun ŝi doktoro Grünstein
 
 mem, kiu estis per tio tute konfuzita.
 
-Ôvejk ĝuste sidis sur la lito post kutimaj tagaj procedoj,
+Ŝvejk ĝuste sidis sur la lito post kutimaj tagaj procedoj,
 
 preskribitaj fare de doktoro Grünstein, ĉirkaŭita per aro da
 
@@ -3998,7 +3902,7 @@ detiras grason kun haŭto kaj fandas tion.”
 
 *e* LIBRO
 
-rimarkis la najbaro de Ôvejk, ”memkompreneblas, ke mi parolas pri rekrementoj el hejme fandita lardo, kiujn oni nomas
+rimarkis la najbaro de Ŝvejk, ”memkompreneblas, ke mi parolas pri rekrementoj el hejme fandita lardo, kiujn oni nomas
 
 hejmaj rekrementoj, ne brunaj kaj ankaŭ ne flavaj. Tio devas
 
@@ -4030,15 +3934,15 @@ Antaŭ liaj okuloj dancis eta vizitkarto de la maljuna baronino kun titolo ”vi
 
 ligita kun tiu titolo, kiel influaj rilatoj, favoro, plendoj, translokigo al la fronto kaj aliaj teruraj aferoj.
 
-”ĉi tie ni havas Ôvejkon,” li diris, konservante eldevigitan
+”ĉi tie ni havas Ŝvejkon,” li diris, konservante eldevigitan
 
 trankvilon kaj kondukante la baroninon von Botzenheim al
 
-la lito de Ôvejk, ”li kondutas tre pacience.”
+la lito de Ŝvejk, ”li kondutas tre pacience.”
 
 La baronino von Botzenheim sidiĝis sur alŝovitan seĝon ĉe
 
-la lito de Ôvejk kaj diris:
+la lito de Ŝvejk kaj diris:
 
 ”ĉeha soltat, brafa soltat, kriplsoltat esti kuraĵsoltat, multe ami ĉehin aŭstro.”
 
@@ -4047,7 +3951,7 @@ la lito de Ôvejk kaj diris:
 
 *e* LIBRO
 
-ĉe tio ŝi karesis la nerazitan vizaĝon de Ôvejk kaj daŭrigis:
+ĉe tio ŝi karesis la nerazitan vizaĝon de Ŝvejk kaj daŭrigis:
 
 ”Mi legi ĉjo en gazet, mi porti vin manĵeti, mordeti, fumeti,
 
@@ -4055,7 +3959,7 @@ suĉi, ĉeha soltat, brafa soltat. Johann, kommen Sie her! **58**”
 
 La lakeo, memoriganta per sia hirta barbo la rabiston Babinskë**59**, altrenis al la lito ampleksan korbon, dum la kunulino de la maljuna baronino, altstatura damo kun plormiena
 
-vizaĝo, sidiĝis sur la liton de Ôvejk kaj ordigis al li pajlan kapkusenon sub la dorso kun fiksa ideo, ke decas fari tion al malsanaj herooj.
+vizaĝo, sidiĝis sur la liton de Ŝvejk kaj ordigis al li pajlan kapkusenon sub la dorso kun fiksa ideo, ke decas fari tion al malsanaj herooj.
 
 Intertempe la baronino eltiradis donacojn el la korbo. Dekduon da rostitaj kokidoj, volvitaj en rozan, silkan paperon kaj
 
@@ -4069,28 +3973,19 @@ kio vin do suferigas, la saltadon malebligas?”
 
 Poste ŝi eltiris el la korbo tri botelojn da vino por resaniĝantoj kaj du skatolojn da cigaredoj. ŝi dismetis ĉion elegante
 
-sur liberan liton apud Ôvejk, kien venis ankoraŭ bele bindita libro ”Eventoj el la vivo de nia monarko”; tiun verkis nuna
+sur liberan liton apud Ŝvejk, kien venis ankoraŭ bele bindita libro ”Eventoj el la vivo de nia monarko”; tiun verkis nuna
 
-meritplena ĉefredaktoro de nia oficiala gazeto ”ĉe˛oslovaka
+meritplena ĉefredaktoro de nia oficiala gazeto ”ĉeĥoslovaka
 
 respubliko” **61**, kiu la maljunan Franĉjon kultis. Poste troviĝis sur la lito paketoj da ĉokolado kun la sama surskribo ”Dio
 
-punu Anglion!” kaj denove kun portretoj de la aŭstra kaj ger-
-
+punu Anglion!” kaj denove kun portretoj de la aŭstra kaj germana imperiestroj. Sur la ĉokolado ili jam ne tenis sin je la
 58 (germane): Johano, venu ĉi tien!
-
 59 fama bohema rabisto en la 19a jarcento
-
 60 en Germanio vaste popularigata devizo pro tio, ke Anglio deklaris militon al Germanio
-
-61 d-ro Jozefo Svátek, redaktoro de germanlingva promonarkia regis-tara gazeto ’Praga ĵurnalo’ (Prager Tagesblatt), post la ŝtatrenverso ĉefrredaktoro de la gazeto ’ĉe˛oslovaka respubliko’
-
+61 d-ro Jozefo Svátek, redaktoro de germanlingva promonarkia regis-tara gazeto ’Praga ĵurnalo’ (Prager Tagesblatt), post la ŝtatrenverso ĉefrredaktoro de la gazeto ’ĉeĥoslovaka respubliko’
 **92**
-
-
 *e* LIBRO
-
-mana imperiestroj. Sur la ĉokolado ili jam ne tenis sin je la
 
 manoj, ambaŭ memstariĝis kaj unu al la alia montris la dorson. Bela estis duvica dentobroseto kun devizo ”Viribus unitis” **62**, por ke ĉiu, kiu purigas al si la dentojn, rememoru Aŭstrion. Eleganta kaj tre konvena donaceto por la fronto kaj
 
@@ -4112,7 +4007,7 @@ verso:
 
 *Österreich muss ewig stehn!” *
 
-kun ĉeą traduko, lokita sur la alia flanko:
+kun ĉeĥ traduko, lokita sur la alia flanko:
 
 *”Vi, domo tre nobla, Aŭstrio, *
 
@@ -4126,7 +4021,7 @@ Lasta donaceto estis blanka hiacinto en florpoto.
 
 Kiam ĉio tio kuŝis elpakita sur la lito, la baronino von Botzenheim pro emocio ne povis reteni la larmojn. Al kelkaj malsatiĝintaj simulantoj fluis salivoj el la buŝo. La kunulino de la
 
-baronino subtenis sidantan Ôvejk kaj ankaŭ larmis. Regis silento kiel en preĝejo, kiun subite interrompis Ôvejk, kunmetinte la manojn:
+baronino subtenis sidantan Ŝvejk kaj ankaŭ larmis. Regis silento kiel en preĝejo, kiun subite interrompis Ŝvejk, kunmetinte la manojn:
 
 62 latina devizo ”Per unuigitaj fortoj”, kiun Francisko Jozefo la unua elektis kiel principon de sia regado
 
@@ -4149,13 +4044,13 @@ al li bonvenis.”
 
 Poste ŝi paŝis de lito al lito, disdonante cigaredojn kaj ĉokoladajn bombonojn, kaj el sia rondiro ŝi revenis denove al
 
-Ôvejk, karesis lian hararon kun vortoj ”Gardu vin Dio” kaj kun
+Ŝvejk, karesis lian hararon kun vortoj ”Gardu vin Dio” kaj kun
 
 la tuta akompanantaro eliris tra la pordo.
 
 Antaŭ ol doktoro Grünstein revenis de sube, kien li iris
 
-akompani la baroninon, Ôvejk disdonis la kokidojn, kiuj estis englutitaj fare de la pacientoj per tia rapideco, ke anstataŭ
+akompani la baroninon, Ŝvejk disdonis la kokidojn, kiuj estis englutitaj fare de la pacientoj per tia rapideco, ke anstataŭ
 
 kokidoj doktoro Grünstein trovis nur amason da ostoj, ĉirkaŭronĝitaj tiel pure, kvazaŭ vivaj kokidoj falus en neston de
 
@@ -4210,15 +4105,15 @@ minutoj vi povas malpurigi al vi la stomakon tiel ’bele’, kiel
 
 vi pruvis tion ĝuste nun. Do, marŝ’!”
 
-Kiam venis la vico al Ôvejk, doktoro Grünstein lin ekrigardis, kaj rememoro pri la hodiaŭa mistera vizito aldevigis lin,
+Kiam venis la vico al Ŝvejk, doktoro Grünstein lin ekrigardis, kaj rememoro pri la hodiaŭa mistera vizito aldevigis lin,
 
 ke li demandis: ”Vi konas sinjorinon baroninon?”
 
-”ŝi estas mia duonpatrino,” respondis Ôvejk trankvile, ”kiel
+”ŝi estas mia duonpatrino,” respondis Ŝvejk trankvile, ”kiel
 
 suĉinfanon ŝi min forĵetis kaj nun retrovis…”
 
-Kaj doktoro Grünstein diris koncize: ”Poste donu al Ôvejk
+Kaj doktoro Grünstein diris koncize: ”Poste donu al Ŝvejk
 
 ankoraŭ klisteron.”
 
@@ -4245,29 +4140,29 @@ Ili iris serioze inter vicoj da litoj kaj oni aŭdis nenion alian
 
 ol: ”Montru la langon!”
 
-Ôvejk eligis ĝin tiom, ke lia vizaĝo faris groteskan grimacon
+Ŝvejk eligis ĝin tiom, ke lia vizaĝo faris groteskan grimacon
 
 kaj la okuloj al li fermetiĝis:
 
 ”Obee mi raportas, sinjoro stabkuracisto, ke pli longan langon mi ne havas.”
 
-Ekis interesa dialogo inter Ôvejk kaj la komisiono. Ôvejk
+Ekis interesa dialogo inter Ŝvejk kaj la komisiono. Ŝvejk
 
 asertis, ke li faris tiun rimarkon timante, ke ili ne opiniu, ke
 
 li kaŝas antaŭ ili sian langon.
 
-Kontraŭe la membroj de la komisiono eminente malakordiĝis en siaj konkludoj pri Ôvejk.
+Kontraŭe la membroj de la komisiono eminente malakordiĝis en siaj konkludoj pri Ŝvejk.
 
-Duono el ili asertis, ke Ôvejk estas idiota ulo, dum la alia
+Duono el ili asertis, ke Ŝvejk estas idiota ulo, dum la alia
 
 duono opiniis, ke li estas kanajlo, kiu volas fari al si farson el la soldatservo.
 
-”En tio devus esti diablo,” alkriegis Ôvejkon la prezidanto
+”En tio devus esti diablo,” alkriegis Ŝvejkon la prezidanto
 
 de la komisiono, ”ke ni vin ne superruzu.”
 
-Ôvejk rigardis la tutan komisionon kun dieca trankvilo de
+Ŝvejk rigardis la tutan komisionon kun dieca trankvilo de
 
 senkulpa infano.
 
@@ -4276,7 +4171,7 @@ senkulpa infano.
 
 *e* LIBRO
 
-La ĉefa stabkuracisto alpaŝis tuŝapude al Ôvejk:
+La ĉefa stabkuracisto alpaŝis tuŝapude al Ŝvejk:
 
 ”Mi tre ŝatus scii, marporko, kion vi nun pensas.”
 
@@ -4298,11 +4193,11 @@ pensi. Anstataŭ li pensas liaj superuloj. Tuj kiam soldato komencas pensi, tio 
 
 pensado ne kondukas …’ ”
 
-”Fermu la faŭkon!” interrompis Ôvejkon furioze la prezidanto de la komisiono, ”pri vi ni jam havas sciigojn. Tiu ulo
+”Fermu la faŭkon!” interrompis Ŝvejkon furioze la prezidanto de la komisiono, ”pri vi ni jam havas sciigojn. Tiu ulo
 
 opinias, ke iu al li kredos, ke li estas vera idioto …Vi ne estas
 
-idioto, Ôvejk, vi estas saĝa, vi estas sagaca, vi estas kanajlo,
+idioto, Ŝvejk, vi estas saĝa, vi estas sagaca, vi estas kanajlo,
 
 fripono, trompulo, ĉu vi komprenas …”
 
@@ -4331,17 +4226,17 @@ La soldatranguloj ekrigardis unu la alian kaj alvokis la ĉefserĝenton.
 
 *e* LIBRO
 
-montrante al Ôvejk, ”forkonduku suben en la kancelarion kaj
+montrante al Ŝvejk, ”forkonduku suben en la kancelarion kaj
 
 atendu niajn skribon kaj raporton. En la garnizona malliberejo oni jam elpelos al li el la kapo tiujn replikojn. La ulo estas sana kiel fiŝo, simulas kaj ankoraŭ parolaĉas kaj faras al si
 
 ŝercojn el siaj superuloj. Li opinias, ke ili estas ĉi tie nur por lia amuzo, ke la tuta soldatservo estas farso, ŝerca afero. En
 
-la garnizona malliberejo oni montros al vi tion, Ôvejk, ke la
+la garnizona malliberejo oni montros al vi tion, Ŝvejk, ke la
 
 soldatservo ne estas amuzaĵo.”
 
-Ôvejk, forirante kun la ĉefserĝento en la kancelarion, murmuretis al si survoje tra la korto:
+Ŝvejk, forirante kun la ĉefserĝento en la kancelarion, murmuretis al si survoje tra la korto:
 
 *”ĉiame mi opiniis, *
 
@@ -4351,9 +4246,9 @@ soldatservo ne estas amuzaĵo.”
 
 *mi revenos, hejme restos…” *
 
-Kaj dum deĵoranta oficiro en la kancelario kriegis al Ôvejk,
+Kaj dum deĵoranta oficiro en la kancelario kriegis al Ŝvejk,
 
-ke tiajn ulojn kia estas Ôvejk necesas pafekzekuti, supre en
+ke tiajn ulojn kia estas Ŝvejk necesas pafekzekuti, supre en
 
 hospitalaj ĉambroj la komisiono likvidis simulantojn. El sepdek pacientoj savis sin nur du. Unu, kiu havis la piedon forbatita de grenado, kaj la alia kun vera osta tuberkulozo.
 
@@ -4382,9 +4277,7 @@ Li parolis longe pri tio, ke ĉiu el tiuj, kiuj forlasas la hospitalon por forir
 
 venkinto kaj kavaliro. Ke li estas konvinkita, ke ili lerte regos
 
-siajn armilojn sur batalkampo kaj estos honestaj en ĉiuj aferoj, militaj eĉ privataj. Ke ili iĝos nevenkeblaj militantoj, memorante la gloron de Radeckë eĉ la princo Eŭgeno la Savoja**66**. Ke per sia sango ili fekundigos larĝajn kampojn de la monarkia gloro kaj venke plenumos la taskon, kiun antaŭ-
-
-destinis al ili la historio. Kun aŭdaca kuraĝo, malrespektante siajn vivojn, ili impetos sub dispafitaj standardoj de siaj
+siajn armilojn sur batalkampo kaj estos honestaj en ĉiuj aferoj, militaj eĉ privataj. Ke ili iĝos nevenkeblaj militantoj, memorante la gloron de Radeckë eĉ la princo Eŭgeno la Savoja**66**. Ke per sia sango ili fekundigos larĝajn kampojn de la monarkia gloro kaj venke plenumos la taskon, kiun antaŭdestinis al ili la historio. Kun aŭdaca kuraĝo, malrespektante siajn vivojn, ili impetos sub dispafitaj standardoj de siaj
 
 regimentoj al nova gloro, novaj venkoj.
 
@@ -4405,15 +4298,13 @@ tio estas egala. Tio estas bando.”
 
 *e* LIBRO
 
-9. ÔVEJK EN LA GARNIZONA
+9. ŜVEJK EN LA GARNIZONA
 
 MALLIBEREJO
 
 Garnizona malliberejo estis la lasta rifuĝejo de homoj, kiuj
 
-ne volis iri en la militon. Mi konis helpinstruiston de matematiko, kiu ne volis pafi ĉe artilerio kaj tial li ŝtelis poŝhor-loĝon de iu ĉefleŭtenanto por veni en garnizonan malliberejon. Li faris tion kun plena pripenso. La milito al li ne imponis kaj ne ravis lin. Pafi kontraŭ la malamiko kaj per ŝrapne-
-
-loj kaj grenadoj mortigi same tiel malfeliĉajn helpinstruistojn
+ne volis iri en la militon. Mi konis helpinstruiston de matematiko, kiu ne volis pafi ĉe artilerio kaj tial li ŝtelis poŝhor-loĝon de iu ĉefleŭtenanto por veni en garnizonan malliberejon. Li faris tion kun plena pripenso. La milito al li ne imponis kaj ne ravis lin. Pafi kontraŭ la malamiko kaj per ŝrapneloj kaj grenadoj mortigi same tiel malfeliĉajn helpinstruistojn
 
 de matematiko sur la alia flanko de la frontlinio li konsideris
 
@@ -4425,14 +4316,9 @@ kaj trankvile ŝtelis la poŝhorloĝon. Unue oni esploris lian
 
 mensostaton, kaj kiam li proklamis, ke li volis riĉiĝi, oni transveturigis lin en garnizonan malliberejon. Estis pli da tiaj homoj, kiuj sidis en garnizona malliberejo pro ŝtelo aŭ trompoj.
 
-Idealistoj kaj neidealistoj. Homoj, kiuj vidis en la milito fon-
-
+Idealistoj kaj neidealistoj. Homoj, kiuj vidis en la milito fonton de enspezoj, tiuj diversaj suboficiroj-kontistoj en la ariero
 **100**
-
-
 *e* LIBRO
-
-ton de enspezoj, tiuj diversaj suboficiroj-kontistoj en la ariero
 
 kaj ĉe la fronto, kiuj faris ĉiujn eblajn trompojn pri soldatmanĝo, soldo, kaj poste sensignifaj ŝtelistoj, miloble pli honestaj ol tiuj uloj, kiuj ilin ĉi tien sendis. En garnizona malliberejo plie sidis soldatoj pro diversaj aliaj deliktoj de pure
 
@@ -4452,7 +4338,7 @@ En ĉiu trupunuo Aŭstrio havis siajn spionojn; tiuj denuncadis siajn kamaradojn
 
 dum marŝo dividis kun ili la panon.
 
-Ankaŭ la ŝtata polico, sinjoroj Klíma, Slavíâek & kompanio**67**, liveradis homan materialon al garnizonaj malliberejoj.
+Ankaŭ la ŝtata polico, sinjoroj Klíma, Slavíček & kompanio**67**, liveradis homan materialon al garnizonaj malliberejoj.
 
 Soldata cenzuro sendis ĉi tien aŭtorojn de korespondaĵoj inter la fronto kaj tiuj, kiujn ili lasis hejme en senespero. endarmoj kondukis ĉi tien ankaŭ maljunajn eksbienmastrojn,
 
@@ -4462,9 +4348,9 @@ ilin pro iliaj konsolaj vortoj kaj priskribo de la hejma mizero
 
 per dekdu jaroj por ĉiu.
 
-El la garnizona malliberejo en Hradâany kondukis vojo
+El la garnizona malliberejo en Hradčany kondukis vojo
 
-ankaŭ tra Bĝevnov al ekzercejo en Motol**68**. Antaŭe iris homo 67 en Aŭstri-Hungario dungitoj de la polica direkcio en Prago, post la ŝtatrenverso en la j. 1918 policaj direktoroj en Koôice (Klíma) kaj Bratislava (Slavíâek)
+ankaŭ tra Bĝevnov al ekzercejo en Motol**68**. Antaŭe iris homo 67 en Aŭstri-Hungario dungitoj de la polica direkcio en Prago, post la ŝtatrenverso en la j. 1918 policaj direktoroj en Koŝice (Klíma) kaj Bratislava (Slavíček)
 
 68 praga kvartalo
 
@@ -4473,9 +4359,7 @@ ankaŭ tra Bĝevnov al ekzercejo en Motol**68**. Antaŭe iris homo 67 en Aŭstri
 
 *e* LIBRO
 
-kun katenitaj manoj en akompano de bajonetoj, kaj malantaŭ li veturilo kun ĉerko. Kaj sur la ekzercejo en Motol konciza komando: ”Alceli! Pafi!” Kaj al ĉiuj regimentoj kaj batalionoj oni legis regimentan ordonon, ke oni denove pafekze-
-
-kutis homon, kiu post sia rekrutiĝo ekribelis, kiam sinjoro
+kun katenitaj manoj en akompano de bajonetoj, kaj malantaŭ li veturilo kun ĉerko. Kaj sur la ekzercejo en Motol konciza komando: ”Alceli! Pafi!” Kaj al ĉiuj regimentoj kaj batalionoj oni legis regimentan ordonon, ke oni denove pafekzekutis homon, kiu post sia rekrutiĝo ekribelis, kiam sinjoro
 
 kapitano sabrohakis lian edzinon, kiu ne povis kun la edzo
 
@@ -4487,7 +4371,7 @@ trio: stabprovoso Slavík, kapitano Linhart kaj ĉefserĝento Æepa, nomata anka
 
 plu estas kapitano. Mi dezirus, ke oni alkalkulu al li la jarojn
 
-de lia servo en la garnizona malliberejo. Slavíâek kaj Klíma de
+de lia servo en la garnizona malliberejo. Slavíček kaj Klíma de
 
 la ŝtata polico havas ilin alkalkulitaj. Æepa revenis en civilan
 
@@ -4502,7 +4386,7 @@ respubliko kiel aliaj soldatranguloj.
 
 Estas tute nature, ke la stabprovoso Slavík, transprenante
 
-Ôvejkon, ĵetis al li rigardon plenan de senvorta riproĉo:
+Ŝvejkon, ĵetis al li rigardon plenan de senvorta riproĉo:
 
 ”ĉu ankaŭ vi havas la reputacion difektita, ke vi venis ĝis
 
@@ -4510,7 +4394,7 @@ Estas tute nature, ke la stabprovoso Slavík, transprenante
 
 etaj manoj de damo.”
 
-Por aldoni aŭtoritaton al sia rigardo, li metis sian muskolan, dikan pugnon sub la nazon de Ôvejk kaj diris:
+Por aldoni aŭtoritaton al sia rigardo, li metis sian muskolan, dikan pugnon sub la nazon de Ŝvejk kaj diris:
 
 **102**
 
@@ -4519,13 +4403,13 @@ Por aldoni aŭtoritaton al sia rigardo, li metis sian muskolan, dikan pugnon sub
 
 ”Ekflaru, kanajlo!”
 
-Ôvejk ekflaris kaj rimarkis:
+Ŝvejk ekflaris kaj rimarkis:
 
 ”Per tiu mi ne volus ricevi sur la nazon, tio odoras tombe.”
 
 La trankvila, prudenta parolo al la stabprovoso ekplaĉis.
 
-”He,” li diris, puŝante Ôvejkon per pugno en la ventron,
+”He,” li diris, puŝante Ŝvejkon per pugno en la ventron,
 
 ”staru rekte, kion vi havas en la poŝoj? Se vi havas cigaredojn,
 
@@ -4541,7 +4425,7 @@ kalsonoj,” decidis la stabprovoso, ”ĉu vi ne vidas, ke sinjoro
 
 kapitano Linhart skribis sur liajn aktojn ’Severe gardi, observi!’?
 
-Jes, jes,” li proklamis solene al Ôvejk, ”kanajlojn oni traktas kanajle. Se iu kontraŭstaras, ni fortrenos lin en ĉelon, tie
+Jes, jes,” li proklamis solene al Ŝvejk, ”kanajlojn oni traktas kanajle. Se iu kontraŭstaras, ni fortrenos lin en ĉelon, tie
 
 rompos al li ĉiujn ripojn kaj lasos lin tie kuŝi, dum li ne mortaĉos. Tion ni rajtas. Kiel ni faris tion al tiu viandisto, ĉu, Æe-pa?”
 
@@ -4565,18 +4449,13 @@ tiel punas. Aŭ, Dio ne permesu, fiulo, ke vi ricevu la ideon pri
 
 io plendi, se venos inspektistaro. Se ĝi venos kaj demandos:
 
-’ĉu vi havas ian plendon?’, vi devas, fetorulo, stari en atento-
-
+’ĉu vi havas ian plendon?’, vi devas, fetorulo, stari en atentopozo, soldatsaluti kaj respondi: ’Obee mi raportas, ke mi ne
 **103**
-
-
 *e* LIBRO
-
-pozo, soldatsaluti kaj respondi: ’Obee mi raportas, ke mi ne
 
 havas, ke mi estas tute kontenta.’ Kiel vi tion diros, abomenulo, ripetu tion!”
 
-”Obee mi raportas, ke mi ne havas, ke mi estas tute kontenta,” ripetis Ôvejk kun tiel afabla mieno, ke la stabprovoso
+”Obee mi raportas, ke mi ne havas, ke mi estas tute kontenta,” ripetis Ŝvejk kun tiel afabla mieno, ke la stabprovoso
 
 eraris kaj konsideris tion kiel sinceran klopodon kaj honeston.
 
@@ -4584,7 +4463,7 @@ eraris kaj konsideris tion kiel sinceran klopodon kaj honeston.
 
 diris la stabprovoso afable, aldonante nek kanajlon, nek abomenulon aŭ fetorulon, kiel li kutimis.
 
-En la ”dekseso” Ôvejk renkontiĝis kun dek naŭ viroj sen
+En la ”dekseso” Ŝvejk renkontiĝis kun dek naŭ viroj sen
 
 pantalono. Tio estis ĉiuj, kiuj havis sur la aktoj alskribitan
 
@@ -4596,7 +4475,7 @@ Se la kalsonoj estus puraj kaj la fenestroj sen kradoj, vekus
 
 tio unuavide impreson, ke oni estas en baneja senvestejo.
 
-De la ĉefserĝento Æepa transprenis Ôvejkon ”la ĉambrokomandanto”, nerazita ulo en disbutonita ĉemizo. Li enskribis
+De la ĉefserĝento Æepa transprenis Ŝvejkon ”la ĉambrokomandanto”, nerazita ulo en disbutonita ĉemizo. Li enskribis
 
 lian nomon sur paperpeceton pendantan sur muro kaj diris
 
@@ -4616,14 +4495,9 @@ vizitantojn al Dio, ke la malliberigitoj ekscius ion pli pri moralo. Pri tia stu
 
 La diservoj kaj predikoj estis bela eskapo el la enuo de la
 
-garnizona malliberejo. Temis ne pri tio, ke ili estas pli prok-
-
+garnizona malliberejo. Temis ne pri tio, ke ili estas pli proksime ĉe Dio, sed ke ekzistas ŝanco trovi dumvoje en koridoroj kaj sur la korto forĵetitan reston de cigaredo aŭ cigaro.
 **104**
-
-
 *e* LIBRO
-
-sime ĉe Dio, sed ke ekzistas ŝanco trovi dumvoje en koridoroj kaj sur la korto forĵetitan reston de cigaredo aŭ cigaro.
 
 Dion tute flankenŝovis eta stumpo, senespere kuŝaĉanta en
 
@@ -4637,7 +4511,7 @@ estis neordinare allogaj, ŝercaj, agrabligantaj la enuon de la
 
 garnizona malliberejo. Li sciis tre bele babili pri senlima dia
 
-graco, refortigadi senmoraliĝintajn malliberigitojn kaj senhonorigitajn virojn. Li sciis tre bele insulti el la predikejo eĉ de la altaro. Li sciis grandioze kriegi ĉe la altaro sian ”Ite, missa est” **69**, la tutan diservon fari per originala maniero kająosigi la tutan ordon de la sankta meso, elpensi, kiam li estis jam tre
+graco, refortigadi senmoraliĝintajn malliberigitojn kaj senhonorigitajn virojn. Li sciis tre bele insulti el la predikejo eĉ de la altaro. Li sciis grandioze kriegi ĉe la altaro sian ”Ite, missa est” **69**, la tutan diservon fari per originala maniero kajĥosigi la tutan ordon de la sankta meso, elpensi, kiam li estis jam tre
 
 ebria, tute novajn preĝojn kaj novan sanktan meson, sian riton, ion, kio ĉi tie ankoraŭ ne estis.
 
@@ -4659,7 +4533,7 @@ La feldkurato Otto Katz, la plej perfekta soldatpastro, estis judo. Tio cetere e
 
 70 episkopo en Olomouc (1892-1904)
 
-71 J.S. Machar (1864 — 1944), ĉeą kontraŭklerikala poeto
+71 J.S. Machar (1864 — 1944), ĉeĥ kontraŭklerikala poeto
 
 **105**
 
@@ -4694,7 +4568,7 @@ trempis lin en baptokuvon. Estis tio brila spektaklo, ĉeestis
 
 pia majoro de la regimento, kie Otto Katz servis, maljuna
 
-fraŭlino el la Instituto de nobelinoj en Hradâany kaj faŭka
+fraŭlino el la Instituto de nobelinoj en Hradčany kaj faŭka
 
 reprezentanto de konsistorio, kiu estis lia baptopatro.
 
@@ -4704,20 +4578,17 @@ Katz restis en la armeo. Komence ŝajnis al li, ke tio iros bone,
 
 li intencis eĉ studi en kursoj por staboficiroj.
 
-Sed unu tagon li ebriiĝis kaj iris en monaęjon, forlasis la
+Sed unu tagon li ebriiĝis kaj iris en monaĥjon, forlasis la
 
-sabron kaj surprenis frokon. Li estis ĉe ĉefepiskopo en Hrad-
-
+sabron kaj surprenis frokon. Li estis ĉe ĉefepiskopo en Hradke ili libervole frekventos lernejon por malsuperaj oficiroj kaj sukcese ĝin finos
 72 normala soldatservo en Aŭstri-Hungario daŭris tri jarojn. Junaj viroj kun almenaŭ mezlerneja klerigo rajtis servi nur unu jaron kondiĉe
-
-ke ili libervole frekventos lernejon por malsuperaj oficiroj kaj sukcese ĝin finos
 
 **106**
 
 
 *e* LIBRO
 
-âany kaj venis en seminarion. Antaŭ sia konsekro li ebriiĝis
+čany kaj venis en seminarion. Antaŭ sia konsekro li ebriiĝis
 
 ĝismute en certa tre ”deca” domo kun virinaj servoj en strateto malantaŭ ’ĉe Vejvoda’, kaj rekte el kirlo de la volupto kaj
 
@@ -4751,12 +4622,8 @@ Kontraŭe la feldkurato Otto Katz havis predikojn, je kiuj
 
 Estis tio solena momento, kiam la ĉambron ”dekseso” oni
 
-kondukis en kalsonoj en la kapelon, ĉar vesti ilin signifis riski, ke iu el ili malaperos. Tiujn dudek anĝele blankajn kalsonulojn oni starigis sub la predikejon. Kelkaj el ili, al kiuj la Fort-107
-
-
+kondukis en kalsonoj en la kapelon, ĉar vesti ilin signifis riski, ke iu el ili malaperos. Tiujn dudek anĝele blankajn kalsonulojn oni starigis sub la predikejon. Kelkaj el ili, al kiuj la Fortuno ekridetis, maĉis dumvoje trovitajn cigarstumpojn, ĉar
 *e* LIBRO
-
-uno ekridetis, maĉis dumvoje trovitajn cigarstumpojn, ĉar
 
 nature ili ne havis poŝojn kaj ne eblis do ie tion kaŝi.
 
@@ -4786,7 +4653,7 @@ en kalsonoj, kiuj ege bone amuziĝis same kiel ĉiuj ceteraj.
 
 Malantaŭae oni ludis ”karnon” **73**.
 
-”Tio estas tre bona,” flustris Ôvejk al sia najbaro, sur kiu
+”Tio estas tre bona,” flustris Ŝvejk al sia najbaro, sur kiu
 
 kuŝis suspekto, ke por tri kronoj li forhakis al sia kamarado
 
@@ -4839,7 +4706,7 @@ estas io, kio vin ne timas kaj kio ordigos al vi la kapon tiel, ke vi el tio idi
 
 ”Jam tio estas ĉi tie, li estas ĝustmezure ebria,” ĝoje flustris
 
-la najbaro al Ôvejk.
+la najbaro al Ŝvejk.
 
 ”La dorna vojo de la peko, stultaj buboj, estas la vojo de
 
@@ -4907,13 +4774,13 @@ vana. Ke vi ne bonmoriĝos, ne turnos vin al Dio, eĉ se starus
 
 ĉi tie feldmarŝalo aŭ ĉefepiskopo mem. Kaj tamen post tempo vi rememoros min, ke mi pensis tion pri vi bone.”
 
-Inter dudek kalsonuloj oni ekaŭdis singultadon. Ôvejk komencis plori.
+Inter dudek kalsonuloj oni ekaŭdis singultadon. Ŝvejk komencis plori.
 
-La feldkurato ekrigardis suben. Tie staris Ôvejk kaj viŝis al
+La feldkurato ekrigardis suben. Tie staris Ŝvejk kaj viŝis al
 
 si la okulojn per pugno. ĉirkaŭe vidiĝis ĝoja konsento.
 
-La feldkurato daŭrigis, montrante al Ôvejk:
+La feldkurato daŭrigis, montrante al Ŝvejk:
 
 ”ĉiu prenu al si ekzemplon de tiu ĉi homo. Kion li faras?
 
@@ -4949,23 +4816,23 @@ krucifikso, ĉi tie uzita kiel blasfema vorto
 
 *e* LIBRO
 
-turnis sin rekte al Ôvejk, eltiris lin el la grupo de dudek kalsonuloj kaj forkondukis en la sakristion.
+turnis sin rekte al Ŝvejk, eltiris lin el la grupo de dudek kalsonuloj kaj forkondukis en la sakristion.
 
 La feldkurato sidis tre komforte sur tablo kaj volvis al si
 
 cigaredon.
 
-Kiam Ôvejk eniris, la feldkurato diris:
+Kiam Ŝvejk eniris, la feldkurato diris:
 
 ”Do, ĉi tie mi vin havas. Mi jam ĉion pripensis kaj opinias, ke mi travidis vin ĝisfunde, ĉu vi komprenas, ulo? Tio estas la unua okazo, ke iu ĉi tie en la preĝejo ekploris.”
 
-Li saltis de sur la tablo, kaj skuante la ŝultron de Ôvejk, kriis
+Li saltis de sur la tablo, kaj skuante la ŝultron de Ŝvejk, kriis
 
 sub granda melankolia bildo de Francisko el Salezo:
 
 ”Konfesu, kanajlo, ke vi ploris nur tiel pro amuzo!”
 
-Kaj Francisko el Salezo demande observis Ôvejkon el la bildo. El alia bildo sur kontraŭa flanko larĝokule rigardis lin
+Kaj Francisko el Salezo demande observis Ŝvejkon el la bildo. El alia bildo sur kontraŭa flanko larĝokule rigardis lin
 
 martiro, ĝuste havanta dentojn de segilo en la postaĵo, kiun
 
@@ -4977,7 +4844,7 @@ martiran brilon. Li mienis nur surprize, kvazaŭ li volus diri:
 
 faras?”
 
-”Obee mi raportas, sinjoro feldkurato,” diris Ôvejk pripense, metante ĉion sur unu karton, ”ke mi konfesas al la ĉiopova
+”Obee mi raportas, sinjoro feldkurato,” diris Ŝvejk pripense, metante ĉion sur unu karton, ”ke mi konfesas al la ĉiopova
 
 Dio kaj al vi, digna patro, kiu Lin anstataŭas, ke mi ploris vere
 
@@ -4987,16 +4854,11 @@ volis fari al vi ĝojon, por ke vi ne opiniu, ke jam ne eblas trovi honestajn ho
 
 la koro.”
 
-La feldkurato esplore ekrigardis la naivan vizaĝon de Ôvejk.
+La feldkurato esplore ekrigardis la naivan vizaĝon de Ŝvejk.
 
-Sunradio petolis sur la melankolia bildo de Francisko el Sa-
-
+Sunradio petolis sur la melankolia bildo de Francisko el Salezo kaj varmigis la larĝokulan martiron sur la kontraŭa muro.
 **112**
-
-
 *e* LIBRO
-
-lezo kaj varmigis la larĝokulan martiron sur la kontraŭa muro.
 
 ”Vi komencas al mi plaĉi,” diris la feldkurato, ree eksidante
 
@@ -5030,7 +4892,7 @@ La feldkurato ekrigardis la bildon, ekridetis kaj diris:
 
 mi havu la sanktan meson jam for! Turnu vin! Formarŝi!”
 
-Kiam Ôvejk revenis al la ’familia’ grupo de kalsonuloj sub
+Kiam Ŝvejk revenis al la ’familia’ grupo de kalsonuloj sub
 
 la predikejo, li respondis tre seke kaj koncize al la demandoj,
 
@@ -5120,7 +4982,7 @@ eltrinkis tion kaj kun helpo de la rufa akolito sidiĝis sur sian
 
 rajdoĉevalon, alligitan sur la korto, sed poste li rememoris
 
-Ôvejkon, descendis kaj iris en kancelarion al enketa juĝisto
+Ŝvejkon, descendis kaj iris en kancelarion al enketa juĝisto
 
 Bernis.
 
@@ -5130,7 +4992,7 @@ germanajn versojn en memorlibrojn, por havi ĉiam ĉemane
 
 iometan provizon. Li estis la plej grava ero en la tuta aparato de la soldata juĝejo, ĉar li havis tiel teruran amason da
 
-neekzamenitaj kaj misordigitaj aktoj, ke li vekis per tio respekton de la tuta soldata tribunalo en Hradâany. Perdante
+neekzamenitaj kaj misordigitaj aktoj, ke li vekis per tio respekton de la tuta soldata tribunalo en Hradčany. Perdante
 
 akuzmaterialon li estis devigata elpensadi novan. Li miksis
 
@@ -5147,7 +5009,7 @@ ilin el aero. Li faris la plej diversajn hazardprovojn por pruvi
 
 al la akuzitoj krimojn, pri kiuj ili neniam sonĝis. Li elpensadis ofendojn kontraŭ Lia moŝto kaj elpensitajn eldirojn imputis ĉiam al iu, kies akuzmaterialo aŭ denunco pri li perdiĝis en
 
-tiu senĉesaąoso, reganta en oficaj aktoj kaj dokumentoj.
+tiu senĉesaĥoso, reganta en oficaj aktoj kaj dokumentoj.
 
 ”Servus! **75**,” diris la feldkurato, prezentante al li la manon,
 
@@ -5192,13 +5054,13 @@ kis je mia konto. Tio estis ankoraŭ tolerebla homo, sed liaj
 
 piedoj ŝvitis. Ankaŭ lin mi do sendis kun marŝbataliono. Hodiaŭ dum la prediko mi trovis ulon, kiu pro amuzo ekploris.
 
-Tian homon mi bezonas. Lia nomo estas Ôvejk kaj li sidas en
+Tian homon mi bezonas. Lia nomo estas Ŝvejk kaj li sidas en
 
 la ’dekseso’. Mi ŝatus scii, kial oni lin malliberigis kaj ĉu ne
 
 eblas iel aranĝi, ke mi povu preni lin de ĉi tie.”
 
-La enketa juĝisto serĉis en tirkestoj la aktojn kontraŭ Ôvejk,
+La enketa juĝisto serĉis en tirkestoj la aktojn kontraŭ Ŝvejk,
 
 sed kiel ĉiam li povis trovi nenion.
 
@@ -5208,13 +5070,13 @@ Supozeble mi sendis ilin al Linhart. Mi telefonos tien tuj — -
 
 — Halo’, ĉi tie ĉefleŭtenanto juĝisto Bernis, sinjoro kapitano.
 
-Mi petas, ĉu vi ne havas tie aktojn koncernantajn Ôvejk… Ke
+Mi petas, ĉu vi ne havas tie aktojn koncernantajn Ŝvejk… Ke
 
 ili devas esti ĉe mi? Al tio mi miras… Ke mi transprenis tion
 
 de vi? Al tio mi vere miras… Li sidas en la ’dekseso’… Mi scias, sinjoro kapitano, ke la ’dekseson’ inspektas mi. Sed mi
 
-opiniis, ke la aktoj kontraŭ Ôvejk kuŝaĉas ie tie ĉe vi… Ke vi
+opiniis, ke la aktoj kontraŭ Ŝvejk kuŝaĉas ie tie ĉe vi… Ke vi
 
 elpetas ne paroli kun vi tiel? Ke ĉe vi nenio kuŝaĉas? Halo’,
 
@@ -5237,25 +5099,25 @@ enketus.
 
 *e* LIBRO
 
-(La aktoj kontraŭ Ôvejk estis trovitaj en arkivo de la soldata
+(La aktoj kontraŭ Ŝvejk estis trovitaj en arkivo de la soldata
 
 juĝejo nur post la ŝtatrenverso kun jena indiko: ”Li intencis
 
 forĵeti hipokritan maskon kaj publike elpaŝi kontraŭ la persono de nia imperiestro kaj nia ŝtato.” La aktoj estis enŝovitaj inter dokumentaron, kiu koncernis certan Jozefo Koudela. Sur la kovrilo estis kruceto, sub ĝi ”Plenumite” kaj dato.)
 
-”Do, la dosiero pri Ôvejk perdiĝis,” diris la enketa juĝisto
+”Do, la dosiero pri Ŝvejk perdiĝis,” diris la enketa juĝisto
 
 Bernis, ”mi igos lin alvoki, kaj se li konfesos nenion, mi liberlasos lin kaj igos forkonduki al vi, kaj vi pritraktu tion ĉe la
 
 regimento.”
 
-Post foriro de la feldkurato la enketa juĝisto Bernis igis alkonduki al si Ôvejkon kaj lasis lin stari ĉe la pordo, ĉar li ĵus
+Post foriro de la feldkurato la enketa juĝisto Bernis igis alkonduki al si Ŝvejkon kaj lasis lin stari ĉe la pordo, ĉar li ĵus
 
 ricevis telefonogramon de la polica direkcio, ke la elpetata
 
 materialo al akuza dosiero sub la numero 7267, kiu koncernas infanterianon Maĝner, estis akceptita en la kancelario nro 1 kun subskribo de la kapitano Linhart.
 
-Intertempe Ôvejk pririgardis la kancelarion de la enketa
+Intertempe Ŝvejk pririgardis la kancelarion de la enketa
 
 juĝisto.
 
@@ -5271,7 +5133,7 @@ ekzekutitoj, fronte staras oficiro kiel venkinto kaj fumas cigaredon. Malantaŭe
 
 laboro.
 
-”Do, kiel statas tiu via afero, Ôvejk?” demandis la enketa
+”Do, kiel statas tiu via afero, Ŝvejk?” demandis la enketa
 
 juĝisto Bernis, kiam li formetis la telefonogramon al aktoj,
 
@@ -5320,22 +5182,16 @@ de kiu regimento estis tiuj soldatoj, kiuj vin aŭskultis, kaj
 
 kiam tio okazis.”
 
-La malfeliĉa cigano elpensis kaj daton kaj gastejon kaj re-
-
+La malfeliĉa cigano elpensis kaj daton kaj gastejon kaj regimenton de siaj imagaj aŭskultantoj, kaj dum reveno de la
 76 (germane): imperiestra kaj reĝm a soldata juĝm ejo
-
 **119**
-
-
 *e* LIBRO
-
-gimenton de siaj imagaj aŭskultantoj, kaj dum reveno de la
 
 enketo fuĝis el la garnizona malliberejo.
 
 ”Vi volas konfesi nenion,” diris la enketa juĝisto Bernis,
 
-kiam Ôvejk tombe silentis, ”vi ne volas diri, kial vi estas ĉi tie, kial oni vin malliberigis. Vi povus diri tion almenaŭ al mi,
+kiam Ŝvejk tombe silentis, ”vi ne volas diri, kial vi estas ĉi tie, kial oni vin malliberigis. Vi povus diri tion almenaŭ al mi,
 
 antaŭ ol mi mem diros tion al vi. Mi atentigas vin ankoraŭfoje, ke vi konfesu. Tio estas por vi pli bona, ĉar tio faciligas
 
@@ -5343,7 +5199,7 @@ enketadon kaj mildigas la punon. Tio estas ĉe ni sama kiel ĉe
 
 civila tribunalo.”
 
-”Obee mi raportas,” eksonis bonula voĉo de Ôvejk, ”ke mi
+”Obee mi raportas,” eksonis bonula voĉo de Ŝvejk, ”ke mi
 
 estas ĉi tie en la garnizona malliberejo kiel trovito.”
 
@@ -5361,13 +5217,13 @@ ankaŭ li ne scius. Kaj mia afero estas io simila. Ankaŭ mi estas trovito.”
 
 Akra rigardo de la enketa juĝisto laŭflugis la staturon kaj
 
-la vizaĝon de Ôvejk kaj frakasiĝis je ili. La estaĵo staranta antaŭ la enketa juĝisto radiis tian indiferenton kaj senkulpecon,
+la vizaĝon de Ŝvejk kaj frakasiĝis je ili. La estaĵo staranta antaŭ la enketa juĝisto radiis tian indiferenton kaj senkulpecon,
 
 ke Bernis komencis ekscitite paŝi tra la kancelario, kaj se li ne
 
-promesus al la feldkurato sendi al li Ôvejkon,.diablo scias, kiel
+promesus al la feldkurato sendi al li Ŝvejkon,.diablo scias, kiel
 
-tio por Ôvejk finiĝus.
+tio por Ŝvejk finiĝus.
 
 Sed fine li haltis denove ĉe sia tablo:
 
@@ -5378,17 +5234,17 @@ Sed fine li haltis denove ĉe sia tablo:
 
 *e* LIBRO
 
-”Aŭdu,” li diris al Ôvejk, kiu indiferente rigardis antaŭ sin,
+”Aŭdu,” li diris al Ŝvejk, kiu indiferente rigardis antaŭ sin,
 
 ”se mi renkontiĝos kun vi ankoraŭfoje, vi tion memoros. —
 
 Forkonduku lin!”
 
-Dum oni kondukis Ôvejkon reen en la ”dekseson”, la enketa
+Dum oni kondukis Ŝvejkon reen en la ”dekseson”, la enketa
 
 juĝisto Bernis igis alvoki al si la stabprovoson Slavík:
 
-”is plua decido,” li diris koncize, ”oni sendas Ôvejkon je
+”is plua decido,” li diris koncize, ”oni sendas Ŝvejkon je
 
 dispono de sinjoro feldkurato Katz. Pretigi dokumentojn pri
 
@@ -5406,7 +5262,7 @@ pri lia liberlaso.”
 
 Kaj ĉio, kio dum la tago amasiĝis en la animo de la enketa
 
-juĝisto, la kapitano Linhart kaj Ôvejk, eltorentis nun sur la
+juĝisto, la kapitano Linhart kaj Ŝvejk, eltorentis nun sur la
 
 stabprovoson kiel sovaĝa rivero kaj finiĝis per la vortoj:
 
@@ -5416,7 +5272,7 @@ Tian alparolon meritas ja nur reĝoj kaj imperiestroj, sed eĉ
 
 la ordinara stabprovoso, kapo nekronita, ne estis pri tio kontenta. Forirante de la enketa juĝisto li piedbatis malliberigiton, kiu lavis koridoron.
 
-Koncerne Ôvejkon la stabprovoso ekintencis, ke Ôvejk devas almenaŭ unufoje ankoraŭ tranokti en la garnizona malliberejo por ankaŭ ion sperti.
+Koncerne Ŝvejkon la stabprovoso ekintencis, ke Ŝvejk devas almenaŭ unufoje ankoraŭ tranokti en la garnizona malliberejo por ankaŭ ion sperti.
 
 Nokto pasigita en garnizona malliberejo apartenas ĉiam al
 
@@ -5424,7 +5280,7 @@ agrablaj rememoroj.
 
 Apud la ”dekseso” estis ĉelo, senluma truo, izolejo, de kie
 
-ankaŭ tiunokte e˛is ululado de malliberigita soldato, al kiu la
+ankaŭ tiunokte eĥis ululado de malliberigita soldato, al kiu la
 
 **121**
 
@@ -5535,9 +5391,7 @@ Kiam li finis per dek, li degrimpis de sur la pajlosako kaj trarigardis siajn do
 
 krii, ’ili estas ja malplenaj kiel antaŭe!’ Kaj ĉe tio tiu lia idio-ta mieno, ni ĉiuj preskaŭ krevis de rido. Sed la viro el Libeñ
 
-diras: ’Provu tion ankoraŭfoje.’ Kaj ĉu vi kredas, ke la kamparano, konfuzita per ĉio tio, provis tion ankoraŭfoje kaj vidante, ke en la dorsosakoj li denove havas nenion ol tiun klozetpaperon, komencis bategi la pordon kaj krii: ’Oni min priŝ-
-
-telis, oni min priŝtelis, helpu, malfermu, pro Sinjoro Kristo,
+diras: ’Provu tion ankoraŭfoje.’ Kaj ĉu vi kredas, ke la kamparano, konfuzita per ĉio tio, provis tion ankoraŭfoje kaj vidante, ke en la dorsosakoj li denove havas nenion ol tiun klozetpaperon, komencis bategi la pordon kaj krii: ’Oni min priŝtelis, oni min priŝtelis, helpu, malfermu, pro Sinjoro Kristo,
 
 malfermu!’ Tuj alkuris tien gardistoj, alvokis la stabprovoson
 
@@ -5559,16 +5413,11 @@ ol li ekmordis ŝn kaj ovojn. Poste iu el ni ricevis de ekstere iamaniere cigare
 
 paroli, laŭdire ke ni donu al li fumsuĉon. Ni donis al li nenion.”
 
-”Mi timis, ke tiun fumsuĉon vi al li donis,” rimarkis Ôvejk,
+”Mi timis, ke tiun fumsuĉon vi al li donis,” rimarkis Ŝvejk,
 
-”per tio vi senvalorigus la tutan rakontadon. Tiaj noblaĵoj ek-
-
+”per tio vi senvalorigus la tutan rakontadon. Tiaj noblaĵoj ekzistas nur en romanoj, sed en la garnizona malliberejo en tiaj
 **124**
-
-
 *e* LIBRO
-
-zistas nur en romanoj, sed en la garnizona malliberejo en tiaj
 
 cirkonstancoj tio estus idiotaĵo.”
 
@@ -5584,19 +5433,19 @@ en la akseloj, sur brusto kaj sur ventro, kie en tolaĵo la pedikoj pleje svarma
 
 la petrola lampo …
 
-Matene je la oka horo oni admonis Ôvejkon iri en la kancelarion.
+Matene je la oka horo oni admonis Ŝvejkon iri en la kancelarion.
 
 ”ĉe maldekstra flanko de la kancelaria pordo estas kraĉujo,
 
-tien oni ĵetas cigarstumpojn,” instruis Ôvejkon iu. ”Poste ankaŭ en la unua etaĝo vi preteriros kraĉujon. La koridorojn oni
+tien oni ĵetas cigarstumpojn,” instruis Ŝvejkon iu. ”Poste ankaŭ en la unua etaĝo vi preteriros kraĉujon. La koridorojn oni
 
 balaas nur je la naŭa horo, io do tie estos.”
 
-Sed Ôvejk trompis iliajn esperojn. Li ne plu revenis en la
+Sed Ŝvejk trompis iliajn esperojn. Li ne plu revenis en la
 
 ”dekseson” Dek naŭ kalsonuloj kombinis kaj konjektis diversajn aferojn.
 
-Lentuga miliciano, kiu havis la plej grandan fantazion, disfamigis, ke Ôvejk pafis kontraŭ sia kapitano kaj ke hodiaŭ oni
+Lentuga miliciano, kiu havis la plej grandan fantazion, disfamigis, ke Ŝvejk pafis kontraŭ sia kapitano kaj ke hodiaŭ oni
 
 forkondukis lin al la soldata ekzercejo en Motol por ekzekuti
 
@@ -5607,7 +5456,7 @@ lin.
 
 *e* LIBRO
 
-10. ÔVEJK IAS SERVOSOLDATO
+10. ŜVEJK IAS SERVOSOLDATO
 
 ĈE LA FELDKURATO
 
@@ -5623,38 +5472,33 @@ piedo. Ambaŭ soldatis en la ariero, ĉar iam antaŭ la milito oni
 
 liberigis ilin de kia ajn soldatservo.
 
-Ili iris gravmiene laŭ trotuaro kaj de tempo al tempo oblikve rigardis Ôvejkon, kiu paŝis inter ili kaj soldatsalutis kiun
+Ili iris gravmiene laŭ trotuaro kaj de tempo al tempo oblikve rigardis Ŝvejkon, kiu paŝis inter ili kaj soldatsalutis kiun
 
 ajn. Lia civila vesto perdiĝis en magazeno de la garnizona
 
-malliberejo, same kiel la kepo, en kiu li iris en la militon. An-
-
+malliberejo, same kiel la kepo, en kiu li iris en la militon. Antaŭ lia liberlaso oni donis al li eluzitan soldatan vestaĉon, kiu
 **126**
-
-
 *e* LIBRO
 
-taŭ lia liberlaso oni donis al li eluzitan soldatan vestaĉon, kiu
-
-apartenis al iu dikventrulo je la tuta kapo pli alta ol Ôvejk.
+apartenis al iu dikventrulo je la tuta kapo pli alta ol Ŝvejk.
 
 La pantalono, kiun li surhavis, povus enteni ankoraŭ tri
 
-Ôvejkojn. Sennombraj faldoj de la piedoj al la brusto, kien la
+Ŝvejkojn. Sennombraj faldoj de la piedoj al la brusto, kien la
 
 pantalono ĝisis, senvole vekis admiron de preterpasantoj.
 
-Grandega jako kun flikaĵoj ĉe la kubutoj, grasmakula kaj malpura, lozis sur Ôvejk kiel mantelo sur birdotimigilo. La pantalono pendis sur li kiel kostumo sur klaŭno el cirko. La kepo,
+Grandega jako kun flikaĵoj ĉe la kubutoj, grasmakula kaj malpura, lozis sur Ŝvejk kiel mantelo sur birdotimigilo. La pantalono pendis sur li kiel kostumo sur klaŭno el cirko. La kepo,
 
 kiun oni ankaŭ ŝanĝis al li en la garnizona malliberejo, kovris eĉ liajn orelojn.
 
-Al ridetoj de gapuloj Ôvejk respondis per sia milda rideto,
+Al ridetoj de gapuloj Ŝvejk respondis per sia milda rideto,
 
 per varmo kaj tenera rigardo de siaj bonulaj okuloj.
 
 Kaj tiel ili iris al Karlín, en la loĝejon de la feldkurato.
 
-Unue ekparolis al Ôvejk la malgranda dikulo. Ili estis ĝuste
+Unue ekparolis al Ŝvejk la malgranda dikulo. Ili estis ĝuste
 
 sube sub arkadoj en Malá Strana.
 
@@ -5689,11 +5533,11 @@ la longulo.
 
 ”Vidu do, vi ne scias kaj parolas.”
 
-Ili iris tra Karolo-ponto, silentante. En Karolo-strato denove ekparolis la malgranda dikulo al Ôvejk:
+Ili iris tra Karolo-ponto, silentante. En Karolo-strato denove ekparolis la malgranda dikulo al Ŝvejk:
 
 ”ĉu vi ne scias, kial ni kondukas vin al la feldkurato?”
 
-”Al la pekokonfeso,” diris Ôvejk flegme, ”morgaŭ oni min
+”Al la pekokonfeso,” diris Ŝvejk flegme, ”morgaŭ oni min
 
 pendumos. Tion oni ĉiam tiel faras kaj nomas tion konsolo de
 
@@ -5701,21 +5545,21 @@ la animo.”
 
 ”Kaj kial oni vin ….?” demandis taktece la longulo, dum la
 
-dikulo kunsente ekrigardis Ôvejkon.
+dikulo kunsente ekrigardis Ŝvejkon.
 
 Ambaŭ estis kamparaj metiistoj, patroj de familioj .
 
-”Mi ne scias,” respondis Ôvejk, bonule ridetante, ”mi scias
+”Mi ne scias,” respondis Ŝvejk, bonule ridetante, ”mi scias
 
 nenion. Probable tio estas la sorto.”
 
-”Ôajne vi naskiĝis sur malfeliĉa planedo,” erudicie kaj kunsente rimarkis la malgrandulo, ”ĉe ni en Jesenná apud Josefov, ankoraŭ dum la milito kontraŭ Prusio, oni pendumis homon ankaŭ tiumaniere. Oni venis por li, diris al li nenion kaj
+”Ŝajne vi naskiĝis sur malfeliĉa planedo,” erudicie kaj kunsente rimarkis la malgrandulo, ”ĉe ni en Jesenná apud Josefov, ankoraŭ dum la milito kontraŭ Prusio, oni pendumis homon ankaŭ tiumaniere. Oni venis por li, diris al li nenion kaj
 
 en Josefov lin pendumis.”
 
 ”Mi opinias,” diris la longulo skeptike, ”ke nur tiel pro nenio oni la homon ne pendumas, ke ĉiam devas ekzisti ia kaŭzo por povi tion motivi.”
 
-”Se ne estas milito,” rimarkis Ôvejk, ”oni tion motivas, sed
+”Se ne estas milito,” rimarkis Ŝvejk, ”oni tion motivas, sed
 
 en la milito oni ne prenas unu homon en konsideron. Li falu
 
@@ -5725,9 +5569,9 @@ la veturilo.”
 
 ”Aŭdu, ĉu vi ne estas politika arestito?” demandis la longulo. Laŭ emfazo de lia demando vidiĝis, ke li komencas kun
 
-Ôvejk simpatii.
+Ŝvejk simpatii.
 
-”Mi estas eĉ tro politika,” ekridetis Ôvejk.
+”Mi estas eĉ tro politika,” ekridetis Ŝvejk.
 
 ”ĉu vi ne estas ĉeha socialisto?” Nun komencis esti singarda la malgranda dikulo. Li enmiksis sin en tion. ”Tio nin ne
 
@@ -5746,9 +5590,9 @@ kiu mallaŭte diris:
 
 Li ĉesis mediti skeptike kaj lian animon plenigis kunsento
 
-al Ôvejk. Ili do serĉis konvenan trapasejon, kie ili demetis la
+al Ŝvejk. Ili do serĉis konvenan trapasejon, kie ili demetis la
 
-bajonetojn, kaj la dikulo permesis al Ôvejk, ke tiu paŝu ĉe li.
+bajonetojn, kaj la dikulo permesis al Ŝvejk, ke tiu paŝu ĉe li.
 
 ”Vi fumus, ĉu?” li demandis, ”ĉu oni ….” Li volis diri: ”ĉu
 
@@ -5756,9 +5600,9 @@ oni lasos vin ankaŭ iom fumi antaŭ via pendumo?,” sed li ne
 
 finis la frazon, sentante, ke tio estus sentakteco.
 
-Ili fumis kaj la akompanantoj rakontis al Ôvejk pri siaj familioj en la regiono ĉe Hradec Králové, pri siaj edzinoj, infanoj, kampeto, bovino.
+Ili fumis kaj la akompanantoj rakontis al Ŝvejk pri siaj familioj en la regiono ĉe Hradec Králové, pri siaj edzinoj, infanoj, kampeto, bovino.
 
-”Mi soifas,” diris Ôvejk.
+”Mi soifas,” diris Ŝvejk.
 
 La longulo kun la malgrandulo ekrigardis unu la alian.
 
@@ -5766,11 +5610,11 @@ La longulo kun la malgrandulo ekrigardis unu la alian.
 
 vekus suspekton.”
 
-”Ni iru al ’Kuklík’,” instigis Ôvejk, ”la fusilojn vi metos en
+”Ni iru al ’Kuklík’,” instigis Ŝvejk, ”la fusilojn vi metos en
 
 la kuirejon, la gastejestro Serabona estas Sokolano**78**, tiun vi ne devas timi.
 
-Oni ludas tie violonon kaj tirharmonikon,” daŭrigis Ôvejk,
+Oni ludas tie violonon kaj tirharmonikon,” daŭrigis Ŝvejk,
 
 ”kaj venas tien stratulinoj kaj alia bona kompanio, al kiu oni
 
@@ -5782,16 +5626,16 @@ la alian kaj poste la longulo diris ”Ni do iru tien, la vojo al
 
 Karlín estas ankoraŭ longa.”
 
-78 ano de ĉeą patriota gimnastika organizo Sokol (Falko)
+78 ano de ĉeĥ patriota gimnastika organizo Sokol (Falko)
 
 **129**
 
 
 *e* LIBRO
 
-Dumvoje Ôvejk rakontis al ili diversajn anekdotojn, en bona humoro ili eniris la gastejon ’Kuklík’ kaj faris tion, kiel
+Dumvoje Ŝvejk rakontis al ili diversajn anekdotojn, en bona humoro ili eniris la gastejon ’Kuklík’ kaj faris tion, kiel
 
-Ôvejk konsilis. Ili kaŝis la fusilojn en la kuirejo kaj enpaŝis lokalon, kie violono kaj tirharmoniko plenigis la ejon per sonoj
+Ŝvejk konsilis. Ili kaŝis la fusilojn en la kuirejo kaj enpaŝis lokalon, kie violono kaj tirharmoniko plenigis la ejon per sonoj
 
 de ŝatata kanto: ”Ho, en Pankrác, sur la montet’, staras bela
 
@@ -5811,7 +5655,7 @@ daŭrigis la dormon. Malantaŭ bilardo sub spegulo sidis tri
 
 aliaj fraŭlinoj kaj kriis al fervoja konduktoro: ”Junsinjoro, aĉetu al ni vermuton!” ĉe muzikistoj disputis du homoj, ke certan Marja hieraŭ prenis patrolo. Unu vidis tion propraokule
 
-kaj la alia asertis, ke ŝi foriris kun soldato por kuŝi ĉe li en la hotelo ”ĉe Valôa”.
+kaj la alia asertis, ke ŝi foriris kun soldato por kuŝi ĉe li en la hotelo ”ĉe Valŝa”.
 
 Tuŝapude ĉe la pordo sidis soldato kun kelke da civiluloj
 
@@ -5844,39 +5688,39 @@ Kaj la malamika tablo elmetis la lastan atuton, kantante:
 
 ”Franĉjo!” oni vokis la vunditan soldaton, kiam ili finkantis, superkriinte la ’Orfiĝintan infanon’, ”lasu ilin jam kaj venu sidiĝi ĉe ni. Fajfu jam pri ili kaj sendu ĉi tien cigaredojn! Ja vi ne amuzos ilin, fierulojn!”
 
-Ôvejk kun siaj akompanantoj rigardis ĉion tion kun intereso.
+Ŝvejk kun siaj akompanantoj rigardis ĉion tion kun intereso.
 
-Ôvejk rememoris, kiel ofte li sidis ĉi tie antaŭ la milito. Kiel
+Ŝvejk rememoris, kiel ofte li sidis ĉi tie antaŭ la milito. Kiel
 
-venadis ĉi tien polica komisaro Draôner por fari inspekton kaj
+venadis ĉi tien polica komisaro Draŝner por fari inspekton kaj
 
-kiel prostituitinoj lin timis kaj verkis pri li kantetojn kun mala, kuraĝiga teksto. Kiel foje ili ˛ore kantis:
+kiel prostituitinoj lin timis kaj verkis pri li kantetojn kun mala, kuraĝiga teksto. Kiel foje ili ĥore kantis:
 
-*”Kiam sinjor’ Draôner staris ĉe la pordo, *
+*”Kiam sinjor’ Draŝner staris ĉe la pordo, *
 
-*tuj ĉi tie ekisąos’ kaj malordo. *
+*tuj ĉi tie ekisĥos’ kaj malordo. *
 
 *Marja ebriega estis ja ĝismute*
 
-*kaj Draôneron, tiun ŝi ne timis tute.” *
+*kaj Draŝneron, tiun ŝi ne timis tute.” *
 
-En tiu momento eniris la terura kaj senkompata Draôner
+En tiu momento eniris la terura kaj senkompata Draŝner
 
 kun sia akompanantaro. Estis tio, kvazaŭ oni ekpafus kontraŭ
 
 perdrikoj. Kaŝpolicistoj amasigis ĉiujn en unu aron. Ankaŭ li,
 
-Ôvejk, estis tiam en tiu aro, ĉar ĉe sia malbonŝanco li diris al
+Ŝvejk, estis tiam en tiu aro, ĉar ĉe sia malbonŝanco li diris al
 
-la komisaro Draôner, kiam tiu lin admonis, ke li sin legitimu:
+la komisaro Draŝner, kiam tiu lin admonis, ke li sin legitimu:
 
-”ĉu vi havas por tio permeson de la polica direkcio?” Ôvejk
+”ĉu vi havas por tio permeson de la polica direkcio?” Ŝvejk
 
 rememoris ankaŭ poeton, kiu sidis ĉi tie ĉiam sub la spegulo,
 
 kaj ĉe ĝenerala bruo en ”Kuklík”, kantoj kaj sonoj de tirharmoniko verkis versetojn kaj legis ilin al prostituitinoj.
 
-Kontraŭe la akompanantoj de Ôvejk havis neniajn similajn
+Kontraŭe la akompanantoj de Ŝvejk havis neniajn similajn
 
 rememorojn. Por ili tio estis io tute nova kaj komencis al ili
 
@@ -5905,7 +5749,7 @@ La malgrandulo plene fordonis sin al voluptoj. ĉe li sidis
 
 fraŭlino, parolis malĉaste kaj liaj okuloj brilis.
 
-Ôvejk trinkis. La longulo findancis kaj revenis kun sia kunulino al la tablo. Poste ili kantis, dancis, senĉese trinkis,
+Ŝvejk trinkis. La longulo findancis kaj revenis kun sia kunulino al la tablo. Poste ili kantis, dancis, senĉese trinkis,
 
 manfrapetis siajn kunulinojn. Kaj en atmosfero de aĉetebla
 
@@ -5927,7 +5771,7 @@ La longulo, kiu jam tute perdis ĉiun sian mensan ekvilibron, en necesejo igis �
 
 la piedo fare de la soldato.
 
-Kiam jam vesperiĝis, Ôvejk proponis daŭrigi la vojon al la
+Kiam jam vesperiĝis, Ŝvejk proponis daŭrigi la vojon al la
 
 feldkurato. La malgranda dikulo, kiu jam komencis balbuti,
 
@@ -5940,13 +5784,13 @@ Benzino estas pli bona, ĉar ĝi pli frue forvaporiĝas. En pli posta tempo oni 
 
 *e* LIBRO
 
-persvadis Ôvejkon, ke tiu ĉi ankoraŭ restu. Ankaŭ la longulo
+persvadis Ŝvejkon, ke tiu ĉi ankoraŭ restu. Ankaŭ la longulo
 
-opiniis, ke la feldkurato povas atendi. Sed al Ôvejk ĉesis jam
+opiniis, ke la feldkurato povas atendi. Sed al Ŝvejk ĉesis jam
 
 en ”Kuklík” plaĉi kaj tial li al ili ekminacis, ke li iros sola.
 
-Ili do iris, sed Ôvejk devis al ili promesi, ke ili ĉiuj ankoraŭ
+Ili do iris, sed Ŝvejk devis al ili promesi, ke ili ĉiuj ankoraŭ
 
 ie haltos.
 
@@ -5954,19 +5798,19 @@ Ili envenis malgrandan kafejon malantaŭ Florenc**79**, kie la
 
 dikulo vendis sian arĝentan poŝhorloĝon, por ke ili povu ankoraŭ plu sin gajigi.
 
-De tie Ôvejk kondukis ilin jam subbrake. Li devis terure
+De tie Ŝvejk kondukis ilin jam subbrake. Li devis terure
 
 multe peni. Ili ĉiumomente sinkis en la genuoj kaj senĉese
 
 volis iri ankoraŭ ien. La malgranda dikulo preskaŭ perdis la
 
-koverton por la feldkurato, Ôvejk estis do devigita porti ĝin
+koverton por la feldkurato, Ŝvejk estis do devigita porti ĝin
 
 mem.
 
-Ôvejk devis senĉese ilin atentigi, kiam renkonte al ili iris
+Ŝvejk devis senĉese ilin atentigi, kiam renkonte al ili iris
 
-oficiro aŭ suboficiro. Post superhoma peno kaj klopodoj Ôvejk
+oficiro aŭ suboficiro. Post superhoma peno kaj klopodoj Ŝvejk
 
 sukcesis altreni ilin al domo en Královská-strato, kie loĝis la
 
@@ -6001,7 +5845,7 @@ sed enflugis la feldkurato. Li surhavis nur veŝton, enmane li
 
 tenis cigaron.
 
-”Vi do estas jam ĉi tie,” li diris al Ôvejk, ”kaj oni vin alkondukis. He — ĉu vi ne havas alumetojn?”
+”Vi do estas jam ĉi tie,” li diris al Ŝvejk, ”kaj oni vin alkondukis. He — ĉu vi ne havas alumetojn?”
 
 ”Obee mi raportas, sinjoro feldkurato, ke mi ne havas.”
 
@@ -6011,11 +5855,11 @@ havi alumetojn por povi ekbruligi al si cigaredon. Soldato, kiu
 
 ne havas alumetojn, estas… Kio li estas?”
 
-”Li estas, obee mi raportas, sen alumetoj,” respondis Ôvejk.
+”Li estas, obee mi raportas, sen alumetoj,” respondis Ŝvejk.
 
 ”Tre bone, li estas sen alumetoj kaj povas al neniu ekbruligi cigaredon. Tio do estas unu afero kaj nun la dua. ĉu ne
 
-aĉodoras viaj piedoj, Ôvejk?”
+aĉodoras viaj piedoj, Ŝvejk?”
 
 ”Obee mi raportas, ke ili ne aĉodoras.”
 
@@ -6037,11 +5881,11 @@ Vi estas abstinulo,” li diris al la soldato, ”ho - hontu, idioto. Vi meritas
 
 La feldkurato turnis sian atenton al tiuj, kiuj alkondukis
 
-Ôvejkon kaj kiuj en klopodo stari rekte balanciĝis, vane sin
+Ŝvejkon kaj kiuj en klopodo stari rekte balanciĝis, vane sin
 
 apogante sur siaj fusiloj.
 
-”Vi e - ebriiĝis,” diris la feldkurato, ”vi ebriiĝis dum la deĵoro kaj pro tio mi igos vin mal - malliberigi. Ôvejk, deprenu de
+”Vi e - ebriiĝis,” diris la feldkurato, ”vi ebriiĝis dum la deĵoro kaj pro tio mi igos vin mal - malliberigi. Ŝvejk, deprenu de
 
 ili la fusilojn, forkonduku ilin en la kuirejon kaj gardu, dum
 
@@ -6056,27 +5900,27 @@ fonos en la kazernon.”
 
 Kaj tiel ankaŭ ĉi tie plene konfirmiĝis la vortoj de Napoleono: ”En la soldatservo ŝanĝiĝas la situacio ĉiumomente.”
 
-Matene tiuj du kondukis Ôvejkon inter bajonetoj kaj timis,
+Matene tiuj du kondukis Ŝvejkon inter bajonetoj kaj timis,
 
 ke li al ili ne forkuru, poste li mem venigis ilin kaj fine devis
 
 ilin gardi .
 
-Komence ili ne konsciis bone tiun ŝanĝon, nur kiam ili sidis en la kuirejo kaj vidis Ôvejkon stari ĉe la pordo kun fusilo kaj bajoneto.
+Komence ili ne konsciis bone tiun ŝanĝon, nur kiam ili sidis en la kuirejo kaj vidis Ŝvejkon stari ĉe la pordo kun fusilo kaj bajoneto.
 
 ”Mi ion trinkus,” ekĝemis la malgranda optimisto, dum la
 
 longulon denove atakis skeptikeco kaj li diris, ke ĉio tio estas
 
-mizera perfido. Li komencis laŭte kulpigi Ôvejkon, ke tiu venigis ilin en tiun situacion, kaj riproĉis al li, ke li promesis al ili esti morgaŭ pendumita kaj nun vidiĝas, ke tio estis ŝerco,
+mizera perfido. Li komencis laŭte kulpigi Ŝvejkon, ke tiu venigis ilin en tiun situacion, kaj riproĉis al li, ke li promesis al ili esti morgaŭ pendumita kaj nun vidiĝas, ke tio estis ŝerco,
 
 kaj pri la pekokonfeso kaj pri la pendumo.
 
-Ôvejk silentis, paŝante tien kaj reen ĉe la pordo.
+Ŝvejk silentis, paŝante tien kaj reen ĉe la pordo.
 
 ”Idiotoj ni estis!” kriis la longulo.
 
-Fine, elaŭskultinte ĉiujn kulpigojn, Ôvejk proklamis:
+Fine, elaŭskultinte ĉiujn kulpigojn, Ŝvejk proklamis:
 
 ”Nun vi almenaŭ vidas, ke la soldatservo ne estas mielo.
 
@@ -6086,9 +5930,9 @@ kiel oni ĝenerale diras, la Fortuno al mi ekridetis.”
 
 ”Mi ion trinkus,” senespere ripetis la optimisto.
 
-La longulo leviĝis kaj ŝanceliris al la pordo. ”Ellasu nin hejmen,” li diris al Ôvejk, ”kolego, ne faru stultaĵojn.”
+La longulo leviĝis kaj ŝanceliris al la pordo. ”Ellasu nin hejmen,” li diris al Ŝvejk, ”kolego, ne faru stultaĵojn.”
 
-”Iru for de mi,” respondis Ôvejk, ”mi devas vin ambaŭ gardi. Nun ni ne konas unu la alian.”
+”Iru for de mi,” respondis Ŝvejk, ”mi devas vin ambaŭ gardi. Nun ni ne konas unu la alian.”
 
 Inter la pordo aperis la feldkurato: ”Mi, mi neniel povas
 
@@ -6109,13 +5953,13 @@ ampoltenilon de sia lampo.
 
 **II. **
 
-Jam la trian tagon Ôvejk estis servosoldato de la feldkurato
+Jam la trian tagon Ŝvejk estis servosoldato de la feldkurato
 
 Otto Katz kaj dum tiu tempo li vidis lin nur unufoje. La trian tagon venis servosoldato de ĉefleŭtenanto Helmich, ke
 
-Ôvejk iru por la feldkurato.
+Ŝvejk iru por la feldkurato.
 
-Dumvoje li sciigis al Ôvejk, ke la feldkurato ekkonfliktis kun
+Dumvoje li sciigis al Ŝvejk, ke la feldkurato ekkonfliktis kun
 
 la ĉefleŭtenanto, disbatis pianon, estas ĝismute ebria kaj ne
 
@@ -6125,9 +5969,9 @@ Ke ankaŭ la ĉefleŭtenanto Helmich estas ebria, elĵetis la
 
 feldkuraton en la koridoron kaj ke tiu sidas sur tero ĉe la pordo kaj dormetas.
 
-Veninte al al loko, Ôvejk ekskuis la feldkuraton, kaj kiam tiu
+Veninte al al loko, Ŝvejk ekskuis la feldkuraton, kaj kiam tiu
 
-ekmurmuris kaj malfermis la okulojn, Ôvejk soldatsalutis kaj
+ekmurmuris kaj malfermis la okulojn, Ŝvejk soldatsalutis kaj
 
 diris ”Obee mi raportas, sinjoro feldkurato, ke mi estas ĉi tie.”
 
@@ -6154,37 +5998,37 @@ diris ”Obee mi raportas, sinjoro feldkurato, ke mi estas ĉi tie.”
 
 *e* LIBRO
 
-Ôvejk levis la feldkuraton kaj starigis lin ĉe la muro. La feldkurato balanciĝis de unu flanko al la alia kaj kroĉis sin al li,
+Ŝvejk levis la feldkuraton kaj starigis lin ĉe la muro. La feldkurato balanciĝis de unu flanko al la alia kaj kroĉis sin al li,
 
 dirante ĉe tio: ”Mi al vi falos.
 
-Mi falos,” li ripetis ankoraŭfoje, stulte ridetante. Fine Ôvejk
+Mi falos,” li ripetis ankoraŭfoje, stulte ridetante. Fine Ŝvejk
 
 sukcesis alpremi la feldkuraton al la muro, kaj tiu en la nova
 
 pozicio denove komencis dormeti.
 
-Ôvejk lin vekis. ”Kion vi deziras?” diris la feldkurato, vane
+Ŝvejk lin vekis. ”Kion vi deziras?” diris la feldkurato, vane
 
 provante degliti laŭ la muro kaj sidiĝi teren. ”Kiu vi estas?”
 
-”Obee mi raportas, sinjoro feldkurato, ke mi estas via servosoldato,” respondis Ôvejk, altenante la feldkuraton denove
+”Obee mi raportas, sinjoro feldkurato, ke mi estas via servosoldato,” respondis Ŝvejk, altenante la feldkuraton denove
 
 ĉe la muro.
 
-”Mi havas neniun servosoldaton,” pene proklamis la feldkurato, denove provante falegi sur Ôvejkon, ”mi ne estas feldkurato.
+”Mi havas neniun servosoldaton,” pene proklamis la feldkurato, denove provante falegi sur Ŝvejkon, ”mi ne estas feldkurato.
 
 Mi estas porko,” li aldonis kun sincero de drinkulo, ”lasu
 
 min, sinjoro, mi vin ne konas.”
 
-Malgranda lukto finiĝis per absoluta venko de Ôvejk. Tiu
+Malgranda lukto finiĝis per absoluta venko de Ŝvejk. Tiu
 
 eluzis sian venkon por fortreni la feldkuraton de sur la ŝtuparo en veturkoridoron, kie la feldkurato kontraŭstaris por ne
 
 esti eltirita sur straton. ”Sinjoro, mi vin ne konas,” li asertis
 
-senĉese en la okulojn de Ôvejk dum la lukto. ”ĉu vi konas
+senĉese en la okulojn de Ŝvejk dum la lukto. ”ĉu vi konas
 
 certan Otto Katz? Tiu estas mi.
 
@@ -6194,7 +6038,7 @@ pordego en la veturkoridoro. ”Pri mi interesiĝas Vatikano, ĉu
 
 vi komprenas?”
 
-Ôvejk forĵetis tion ”Obee mi raportas” kaj parolis kun la
+Ŝvejk forĵetis tion ”Obee mi raportas” kaj parolis kun la
 
 feldkurato per pure familiara tono.
 
@@ -6207,17 +6051,17 @@ la manaĉon. Ni iras hejmen, kaj punkto. Sen replikoj.”
 
 *e* LIBRO
 
-La feldkurato lasis la pordegon kaj kroĉis sin al Ôvejk: ”Ni
+La feldkurato lasis la pordegon kaj kroĉis sin al Ŝvejk: ”Ni
 
-do iru ien, sed al ’ĉe Ôuha’ mi ne iros, tie mi estas ŝulda.”
+do iru ien, sed al ’ĉe Ŝuha’ mi ne iros, tie mi estas ŝulda.”
 
-Ôvejk elpuŝis kaj elportis lin el la veturkoridoro kaj trenis
+Ŝvejk elpuŝis kaj elportis lin el la veturkoridoro kaj trenis
 
 lin sur trotuaro direkte al la hejmo.
 
 ”Kiu estas tiu sinjoro?” demandis iu el surstrataj preterpasantoj.
 
-”Tio estas mia frato,” respondis Ôvejk, ”li ricevis forpermeson, alveturis do al mi vizite kaj pro ĝojo ebriiĝis, ĉar li opiniis, ke mi estas morta.”
+”Tio estas mia frato,” respondis Ŝvejk, ”li ricevis forpermeson, alveturis do al mi vizite kaj pro ĝojo ebriiĝis, ĉar li opiniis, ke mi estas morta.”
 
 La feldkurato, murmurante al si ian arion el opereto, kiun
 
@@ -6227,13 +6071,13 @@ kadavron.”
 
 Kaj li eksilentis, klopodante fali nazantaŭe sur la trotuaron,
 
-kiam Ôvejk tiris lin subrake hejmen.
+kiam Ŝvejk tiris lin subrake hejmen.
 
 Havante la kapon antaŭe kaj posttrenante la piedojn , kiujn li implikis kiel kato kun trarompita spino, la feldkurato
 
 murmuris: ”Dominus vobiscum — et cum spiritu tuo. Dominus vobiscum. **80**”
 
-ĉe droŝkostacio Ôvejk sidigis la feldkuraton ĉe muro kaj iris
+ĉe droŝkostacio Ŝvejk sidigis la feldkuraton ĉe muro kaj iris
 
 trakti kun droŝkistoj pri forveturigo.
 
@@ -6258,15 +6102,15 @@ semajno, kiam mi estis ĉe li probable trifoje, li donis al mi por
 
 Post longa traktado unu el la droŝkistoj decidiĝis ilin forveturigi.
 
-Ôvejk revenis al la feldkurato, kiu dormis. Intertempe iu
+Ŝvejk revenis al la feldkurato, kiu dormis. Intertempe iu
 
 demetis de lia kapo malmolan nigran ĉapelon (ĉar li kutime
 
 portis civilan veston) kaj forportis ĝin.
 
-Ôvejk lin vekis kaj kun helpo de la droŝkisto puŝis en droŝkon. Tie la feldkurato falis en absolutan mensan inertecon,
+Ŝvejk lin vekis kaj kun helpo de la droŝkisto puŝis en droŝkon. Tie la feldkurato falis en absolutan mensan inertecon,
 
-konsideris Ôvejkon kiel kolonelon Just de sepdekkvina infanteria regimento kaj kelkfoje sinsekve ripetis: ”Ne koleru, amiko, ke mi alparolas vin ’ci’. Mi estas porko.”
+konsideris Ŝvejkon kiel kolonelon Just de sepdekkvina infanteria regimento kaj kelkfoje sinsekve ripetis: ”Ne koleru, amiko, ke mi alparolas vin ’ci’. Mi estas porko.”
 
 En unu momento ŝajnis, ke sekve de brua ruliĝado de la
 
@@ -6280,19 +6124,19 @@ eblas ankaŭ tio, ke temis pri lia fantaziaĵo:
 
 *li min lulis sur la sin’. *
 
-*ĉe la urbo Domaòlice*
+*ĉe la urbo Domažlice*
 
 *ni restadis, en Merklín.” *
 
-Sed post momento li ree falis en absolutan mensan inertecon, kaj turnante sin al Ôvejk, demandis, fermetante unu okulon: ”Kiel vi hodiaŭ fartas, via sinjorina moŝto?
+Sed post momento li ree falis en absolutan mensan inertecon, kaj turnante sin al Ŝvejk, demandis, fermetante unu okulon: ”Kiel vi hodiaŭ fartas, via sinjorina moŝto?
 
 ĉu vi veturos ien por somerumi?” li diris post paŭzeto, kaj
 
 vidante ĉion duope, demandis: ”ĉu vi bonvolas havi jam
 
-plenaĝan filon?” ĉe tio li fingromontris al Ôvejk.
+plenaĝan filon?” ĉe tio li fingromontris al Ŝvejk.
 
-”Sidiĝu!” alkriis lin Ôvejk, kiam la feldkurato intencis surgrimpi la sidbenkon, ”ne opiniu, ke mi ne instruos al vi ordon.”
+”Sidiĝu!” alkriis lin Ŝvejk, kiam la feldkurato intencis surgrimpi la sidbenkon, ”ne opiniu, ke mi ne instruos al vi ordon.”
 
 **139**
 
@@ -6305,13 +6149,13 @@ okuloj rigardis eksteren el la droŝko, tute ne perceptante, kio
 
 pri li propre okazas.
 
-Li perdis ĉian komprenemon, kaj turnante sin al Ôvejk, li
+Li perdis ĉian komprenemon, kaj turnante sin al Ŝvejk, li
 
 diris triste: ”Sinjorino, donu al mi bileton por la unua klaso.”
 
 Li faris provon demeti sian pantalonon.
 
-”Tuj vi butonumu, porko!” ekkriis Ôvejk, ”vnas jam
+”Tuj vi butonumu, porko!” ekkriis Ŝvejk, ”vnas jam
 
 ĉiuj droŝkistoj, jam foje vi vin survomis kaj nun ankoraŭ ĉi
 
@@ -6325,7 +6169,7 @@ interrompis sian kantadon kaj rimarkis: ”Pardonu, kara kamarado, vi estas idio
 
 Li ŝajne intencis ekfajfi iun melodion, sed anstataŭ tio torentis de sur liaj lipoj tiel potenca ”tpr”, ke la droŝko haltis.
 
-Kiam poste post la admono de Ôvejk ili daŭrigis la vojon,
+Kiam poste post la admono de Ŝvejk ili daŭrigis la vojon,
 
 la feldkurato komencis ekbruligi al si cigaredingon.
 
@@ -6358,11 +6202,11 @@ kiu rifuzas lian rajton sidi en restoracio ĉe fenestro. Poste li
 
 komencis konsideri la droŝkon kiel trajnon, kaj klinante sin
 
-eksteren, kriis en la straton germane kaj ĉeę: ”Nymburk,
+eksteren, kriis en la straton germane kaj ĉeĥ: ”Nymburk,
 
 transvagoniĝi!”
 
-Ôvejk altiris lin al si, la feldkurato forgesis la ”trajnon” kaj
+Ŝvejk altiris lin al si, la feldkurato forgesis la ”trajnon” kaj
 
 komencis imiti voĉojn de diversaj bestoj. Plej longe li restis ĉe
 
@@ -6376,15 +6220,15 @@ ili estas stratbuboj. Li elĵetis el la droŝko naztukon kaj kriis,
 
 ke oni haltu, ke li perdis la valizojn. Poste li komencis rakonti:
 
-”En Budêjovice vivis tamburisto. — Li edziĝis. — Post unu
+”En Budějovice vivis tamburisto. — Li edziĝis. — Post unu
 
 jaro li mortis.” Li komencis ridi: ”ĉu tio ne estas bona anekdoto?”
 
-Dum la tuta tempo Ôvejk traktis la feldkuraton kun senindulga rigoreco.
+Dum la tuta tempo Ŝvejk traktis la feldkuraton kun senindulga rigoreco.
 
 ĉe diversaj provoj de la feldkurato pri ŝerceto, ekzemple
 
-elfali el la droŝko aŭ rompi la sidbenkon, Ôvejk donis al li unu
+elfali el la droŝko aŭ rompi la sidbenkon, Ŝvejk donis al li unu
 
 puŝon ĉe la ripoj post la alia, kion la feldkurato akceptis kun
 
@@ -6392,13 +6236,13 @@ neordinara apatio.
 
 Nur unufoje li faris provon ekribeli kaj elsalti el la droŝko,
 
-proklaminte, ke li jam ne veturos pluen, ke li scias, ke anstataŭ al Budêjovice ili veturas al Podmokly. Dum unu minuto
+proklaminte, ke li jam ne veturos pluen, ke li scias, ke anstataŭ al Budějovice ili veturas al Podmokly. Dum unu minuto
 
-Ôvejk plene likvidis lian ribelon kaj aldevigis lin reveni en antaŭan pozicion sur la sidbenko, atentante, ke la feldkurato ne
+Ŝvejk plene likvidis lian ribelon kaj aldevigis lin reveni en antaŭan pozicion sur la sidbenko, atentante, ke la feldkurato ne
 
-ekdormu. La plej milda, kion Ôvejk ĉe tio diris, estis: ”Ne dormu, kadukulo!”
+ekdormu. La plej milda, kion Ŝvejk ĉe tio diris, estis: ”Ne dormu, kadukulo!”
 
-La feldkurato subite ricevis atakon de melankolio kaj komencis larmi, demandante Ôvejkon, ĉu tiu havis patrinon.
+La feldkurato subite ricevis atakon de melankolio kaj komencis larmi, demandante Ŝvejkon, ĉu tiu havis patrinon.
 
 **141**
 
@@ -6407,7 +6251,7 @@ La feldkurato subite ricevis atakon de melankolio kaj komencis larmi, demandante
 
 ”Mi estas, hometoj, sur tiu mondo sola,” li kriis el la droŝko, ”protektu min!”
 
-”Ne faru al mi malhonoron,” admonis lin Ôvejk, ”ĉesu, ĉiu
+”Ne faru al mi malhonoron,” admonis lin Ŝvejk, ”ĉesu, ĉiu
 
 diros, ke vi ebriiĝis. ”
 
@@ -6423,7 +6267,7 @@ Mi estas porko,” li ripetis dekfoje sinsekve kun sincera,
 
 malespera seniluziiĝo.
 
-Kaj turnante sin al Ôvejk, li petis kaj persiste insistis: ”Elĵetu min el la aŭtomobilo! Kial vi min kunveturigas?”
+Kaj turnante sin al Ŝvejk, li petis kaj persiste insistis: ”Elĵetu min el la aŭtomobilo! Kial vi min kunveturigas?”
 
 Li sidiĝis kaj murmuris: ”ĉirkaŭ la luno kreiĝas halooj. —
 
@@ -6433,7 +6277,7 @@ Li sidiĝis kaj murmuris: ”ĉirkaŭ la luno kreiĝas halooj. —
 
 Li komencis laŭte ridi, sed post momento li malgajiĝis kaj
 
-apatie rigardis al Ôvejk, dirante: ”Pardonu, sinjoro, vin mi jam
+apatie rigardis al Ŝvejk, dirante: ”Pardonu, sinjoro, vin mi jam
 
 ie vidis. ĉu vi ne estis en Vieno? Mi memoras vin el la seminario.”
 
@@ -6458,7 +6302,7 @@ Naso ( ”Estis iam ora tempo, kiu ne bezonis juĝistojn”)
 
 *e* LIBRO
 
-”ĉu unu, aŭ pli?” demandis Ôvejk. — ”Du.” — ”Jen do havu…”
+”ĉu unu, aŭ pli?” demandis Ŝvejk. — ”Du.” — ”Jen do havu…”
 
 La feldkurato laŭte kalkulis la ricevitajn kapobatojn, ĉe kio
 
@@ -6466,17 +6310,17 @@ li mienis feliĉege.
 
 ”Tio faras tre bone,” li diris, ”tio estas bona por la stomako, digestigas. Donu al mi ankoraŭ baton sur la faŭkon.
 
-Koran dankon,” li ekvokis, kiam Ôvejk rapide plenumis lian
+Koran dankon,” li ekvokis, kiam Ŝvejk rapide plenumis lian
 
 deziron, ”mi estas plene kontenta. Disŝiru al mi la veŝton, mi
 
 petas.”
 
-Li havis la plej diversajn dezirojn. Li volis, ke Ôvejk elartikigu al li la piedon, momenton lin strangolu, pritondu al li la
+Li havis la plej diversajn dezirojn. Li volis, ke Ŝvejk elartikigu al li la piedon, momenton lin strangolu, pritondu al li la
 
 ungojn, eltiru al li la antaŭajn dentojn.
 
-Li esprimis sopirojn pri martiriĝo petante, ke Ôvejk forŝiru al li la kapon kaj ĵetu ĝin en sako en la riveron Vltava.
+Li esprimis sopirojn pri martiriĝo petante, ke Ŝvejk forŝiru al li la kapon kaj ĵetu ĝin en sako en la riveron Vltava.
 
 ”Steletoj ĉirkaŭ la kapo al mi konvenus,” li parolis entuziasme, ”mi bezonus da ili dek.”
 
@@ -6484,11 +6328,11 @@ Poste li komencis paroli pri ĉevalaj vetkuroj kaj rapide
 
 transiris al baleto, ĉe kiu li ankaŭ ne restis longe.
 
-”ĉu vi dancas ĉardaŝon,” li demandis Ôvejkon, ”ĉu vi konas
+”ĉu vi dancas ĉardaŝon,” li demandis Ŝvejkon, ”ĉu vi konas
 
 la ursodancon? Tiel ĉi…”
 
-Li volis eksalti kaj falis sur Ôvejkon, kiu komencis lin boksobati kaj poste puŝis lin sur la sidbenkon.
+Li volis eksalti kaj falis sur Ŝvejkon, kiu komencis lin boksobati kaj poste puŝis lin sur la sidbenkon.
 
 ”Mi ion volas,” kriis la feldkurato, ”sed mi ne scias, kion. ĉu
 
@@ -6500,14 +6344,14 @@ sinjoro, tio ankaŭ ne tuŝas. Mi ne konas vin. Kiel vi aŭdacas
 
 mmandi? ĉu vi scias skermi?”
 
-Por minuto li iĝis pli atakema kaj faris provon faligi Ôvejkon de sur la benko.
+Por minuto li iĝis pli atakema kaj faris provon faligi Ŝvejkon de sur la benko.
 
 **143**
 
 
 *e* LIBRO
 
-Poste, kiam Ôvejk lin kvietigis, konvinkante lin senceremonie pri sia fizika supereco, la feldkurato demandis: ”ĉu ni havas hodiaŭ lundon, aŭ vendredon?”
+Poste, kiam Ŝvejk lin kvietigis, konvinkante lin senceremonie pri sia fizika supereco, la feldkurato demandis: ”ĉu ni havas hodiaŭ lundon, aŭ vendredon?”
 
 Li scivolis ankaŭ pri tio, ĉu estas decembro aŭ junio, kaj
 
@@ -6533,7 +6377,7 @@ manĝoj kaj trinkaĵoj. Kion vi opinias pri tio, sinjoro kolego,
 
 kiu kartludo estas pli justa, ĉu ferblo aŭ ’dudek unu’**82**?
 
-Vere, vin mi jam ie vidis,” li ekvokis, provante ĉirkaŭpreni Ôvejkon kaj kisi lin per siaj salivmakulaj lipoj, ”ni vizitis
+Vere, vin mi jam ie vidis,” li ekvokis, provante ĉirkaŭpreni Ŝvejkon kaj kisi lin per siaj salivmakulaj lipoj, ”ni vizitis
 
 kune la lernejon.
 
@@ -6576,7 +6420,7 @@ Sed eĉ tiam li kun tio ne konsentis, oponante, ke li veturas
 
 sole en fiakro.
 
-”Vi volas min trompi,” proklamis la feldkurato, signifoplene palpebrumante al Ôvejk kaj al la droŝkisto, ”ni piediris.”
+”Vi volas min trompi,” proklamis la feldkurato, signifoplene palpebrumante al Ŝvejk kaj al la droŝkisto, ”ni piediris.”
 
 Kaj subite en atako de grandanimeco li ĵetis sian monujon
 
@@ -6598,18 +6442,13 @@ En lia veŝto la droŝkisto trovis dek kronojn. Li foriris, malbenante sian sort
 
 malebligis al li negocojn.
 
-La feldkurato malrapide endormiĝis, ĉar senĉese li elpen-
-
+La feldkurato malrapide endormiĝis, ĉar senĉese li elpensadis iajn planojn. Li volis entrepreni ĉion eblan, ludi pianon,
 **145**
-
-
 *e* LIBRO
-
-sadis iajn planojn. Li volis entrepreni ĉion eblan, ludi pianon,
 
 iri al danclecionoj kaj friti al si fiŝetojn.
 
-Poste li promesis al Ôvejk sian fratinon, kiun li ne havis. Li
+Poste li promesis al Ŝvejk sian fratinon, kiun li ne havis. Li
 
 ankaŭ volis, ke oni forportu lin en la liton, kaj fine ekdormis,
 
@@ -6619,7 +6458,7 @@ same valoran kiel porko.
 
 **III. **
 
-Kiam Ôvejk matene enpaŝis la ĉambron de la feldkurato,
+Kiam Ŝvejk matene enpaŝis la ĉambron de la feldkurato,
 
 li trovis lin kuŝi sur sofo en profundaj meditoj, kiel tio
 
@@ -6627,11 +6466,11 @@ povis okazi, ke iu surverŝis lin per tiel stranga maniero, ke li
 
 algluiĝis per la pantalono al la leda sofo.
 
-”Obee mi raportas, sinjoro feldkurato,” diris Ôvejk, ”ke
+”Obee mi raportas, sinjoro feldkurato,” diris Ŝvejk, ”ke
 
 nokte vi … ”
 
-Per kelkaj vortoj Ôvejk al li klarigis, kiel terure li eraras, ke
+Per kelkaj vortoj Ŝvejk al li klarigis, kiel terure li eraras, ke
 
 li estas surverŝita. La feldkurato, kiu havis la kapon neordinare peza, estis en angora humoro.
 
@@ -6647,7 +6486,7 @@ sofon, pluen tio ne eblis.”
 
 ne estis ebria?”
 
-”Vi estis, ĝismute,” respondis Ôvejk, ”tute, sinjoro feldkurato, vi havis malgrandan deliron. Mi esperas, ke al vi prosperos transvesti kaj lavi vin.”
+”Vi estis, ĝismute,” respondis Ŝvejk, ”tute, sinjoro feldkurato, vi havis malgrandan deliron. Mi esperas, ke al vi prosperos transvesti kaj lavi vin.”
 
 ”Mi sentas min, kvazaŭ iu min batregalus,” plendis la feldkurato, ”krom tio mi soifas. ĉu mi ne interbatiĝis hieraŭ?”
 
@@ -6676,7 +6515,7 @@ La feldkuraton kaptis perfekta postdiboĉa kapdoloro kaj
 
 absoluta deprimo. Kiu aŭdus lin en tiu momento, tiu devus
 
-esti konvinkita, ke li vizitas prelegojn de d-ro Aleksandro Batêk ”Ni deklaru militon pri vivo kaj morto al la alkohola demono, kiu murdas niajn la plej bonajn virojn” kaj ke li legas
+esti konvinkita, ke li vizitas prelegojn de d-ro Aleksandro Batěk ”Ni deklaru militon pri vivo kaj morto al la alkohola demono, kiu murdas niajn la plej bonajn virojn” kaj ke li legas
 
 lian periodaĵon ”Cent fajreroj etikaj”.
 
@@ -6705,7 +6544,7 @@ Havi ĉi tie veran nuksbrandon,” li ekĝemis, ”tiu resanigus
 
 *e* LIBRO
 
-al mi la stomakon. Tia nuksbrando, kian havas sinjoro kapitano Ônábl en Bruska.”
+al mi la stomakon. Tia nuksbrando, kian havas sinjoro kapitano Ŝnábl en Bruska.”
 
 Li komenci priserĉi siajn poŝojn kaj trarigardi la monujon.
 
@@ -6715,25 +6554,25 @@ la dommastro mi diros, ke mi ĝin pruntis aŭ ke iu ĝin al ni
 
 ŝtelis. Ne, la sofon mi al mi lasos. Mi sendos vin al sinjoro
 
-kapitano Ônábl, ke li pruntedonu al mi cent kronojn. Antaŭhieraŭ li gajnis en kartludado. Se vi tie ne sukcesos, iru al
+kapitano Ŝnábl, ke li pruntedonu al mi cent kronojn. Antaŭhieraŭ li gajnis en kartludado. Se vi tie ne sukcesos, iru al
 
-Vrôovice, en la kazernon al ĉefleŭtenanto Mahler. Se tie estos
+Vrŝovice, en la kazernon al ĉefleŭtenanto Mahler. Se tie estos
 
-tio sensukcesa, iru al kapitano Fiôer en Hradâany. Al tiu diru,
+tio sensukcesa, iru al kapitano Fiŝer en Hradčany. Al tiu diru,
 
 ke mi devas pagi furaĝon por la ĉevalo, ke la monon mi fortrinkis. Kaj se ankaŭ tie vi ne sukcesos, ni lombardos la pianon, okazu kio ajn. Mi skribos al vi ĝenerale kelke da linioj.
 
 Ne lasu vin forregali. Diru, ke mi bezonas, ke mi estas tute
 
-sen mono. Elpensu, kion vi volas, sed ne revenu kun malplenaj manoj, aŭ mi sendos vin al la fronto. La kapitanon Ônábl
+sen mono. Elpensu, kion vi volas, sed ne revenu kun malplenaj manoj, aŭ mi sendos vin al la fronto. La kapitanon Ŝnábl
 
 demandu, kie li aĉetas tiun nuksbrandon, kaj alportu du botelojn.”
 
-Ôvejk plenumis sian taskon brilege. Lia bonanimeco kaj
+Ŝvejk plenumis sian taskon brilege. Lia bonanimeco kaj
 
 honesta vizaĝo vekis plenan fidon, ke estas vero, kion li diras.
 
-Ôvejk trovis konvena kaj antaŭ la kapitano Ônábl kaj la kapitano Fiôer kaj la ĉefleŭtenanto Mahler paroli ne pri tio, ke
+Ŝvejk trovis konvena kaj antaŭ la kapitano Ŝnábl kaj la kapitano Fiŝer kaj la ĉefleŭtenanto Mahler paroli ne pri tio, ke
 
 la feldkurato devas pagi furaĝon por la ĉevalo, sed subteni
 
@@ -6743,7 +6582,7 @@ Kiam li montris tricent kronojn, reveninte kun honoro el
 
 la ekspedicio, la feldkurato, kiu intertempe lavis kaj transvestis sin, estis ege surprizita.
 
-”Mi faris tion je unu fojo,” diris Ôvejk, ”por ke ni ne devu
+”Mi faris tion je unu fojo,” diris Ŝvejk, ”por ke ni ne devu
 
 **148**
 
@@ -6752,7 +6591,7 @@ la ekspedicio, la feldkurato, kiu intertempe lavis kaj transvestis sin, estis eg
 
 morgaŭ aŭ postmorgaŭ denove zorgi pri mono. Iris tio sufiĉe
 
-glate, sed antaŭ la kapitano Ônábl mi devis fali sur la genuojn.
+glate, sed antaŭ la kapitano Ŝnábl mi devis fali sur la genuojn.
 
 Li estas ŝajne fripono. Sed kiam mi al li diris, ke ni devas pagi
 
@@ -6766,7 +6605,7 @@ alian. Certa ŝuisto ĉe ni pagis alimentojn al kvin ulinoj samtempe, estis pro 
 
 ke ŝi estas tre bela, ke ŝi ankoraŭ ne aĝas dekkvin jarojn. Ili do volis ŝian adreson.”
 
-”Ej, bele vi tion aranĝis, Ôvejk,” ekĝemis la feldkurato kaj
+”Ej, bele vi tion aranĝis, Ŝvejk,” ekĝemis la feldkurato kaj
 
 komencis paŝi tra la ĉambro.
 
@@ -6776,7 +6615,7 @@ la kapo, ”min terure doloras la kapo.”
 
 ”Mi donis al ili adreson de maljuna surda sinjorino en nia
 
-strato,” klarigis Ôvejk. ”Mi volis fari tion akurate, ĉar ordono
+strato,” klarigis Ŝvejk. ”Mi volis fari tion akurate, ĉar ordono
 
 estas ordono. Mi ne lasis min forregali — kaj ion mi devis
 
@@ -6796,18 +6635,13 @@ cele de riparo. Al la dommastrino mi tion jam diris, por ke ŝi
 
 ne havu suspekton, kiam oni portos la pianon kaj metos ĝin
 
-sur veturilon. Ankaŭ por la sofo mi havas jam aĉetonton. Te-
-
+sur veturilon. Ankaŭ por la sofo mi havas jam aĉetonton. Temas pri mia konata negocisto per antikva meblaro kaj li venos ĉi tien posttagmeze. Ledajn sofojn oni nun bone pagas.”
 **149**
-
-
 *e* LIBRO
 
-mas pri mia konata negocisto per antikva meblaro kaj li venos ĉi tien posttagmeze. Ledajn sofojn oni nun bone pagas.”
+”ĉu vi faris nenion pli, Ŝvejk?” demandis la feldkurato, senĉese tenante al si la kapon inter manplatoj kaj mienante senespere.
 
-”ĉu vi faris nenion pli, Ôvejk?” demandis la feldkurato, senĉese tenante al si la kapon inter manplatoj kaj mienante senespere.
-
-”Obee mi raportas, sinjoro feldkurato, ke anstataŭ du boteloj da nuksbrando, kian aĉetas sinjoro kapitano Ônábl, mi
+”Obee mi raportas, sinjoro feldkurato, ke anstataŭ du boteloj da nuksbrando, kian aĉetas sinjoro kapitano Ŝnábl, mi
 
 alportis kvin botelojn, por ke ni havu iometan provizon kaj
 
@@ -6815,11 +6649,11 @@ ion por trinki. ĉu oni povas iri por la piano, antaŭ ol oni fermos la lombarde
 
 La feldkurato senespere eksvingis la manon, kaj post momento oni jam metis la pianon sur veturileton.
 
-Kiam Ôvejk revenis el la lombardejo, li trovis la feldkuraton sidi ĉe malŝtopita botelo da nuksbrando kaj sakranta, ke
+Kiam Ŝvejk revenis el la lombardejo, li trovis la feldkuraton sidi ĉe malŝtopita botelo da nuksbrando kaj sakranta, ke
 
 tagmanĝe li ricevis malbone rostitan eskalopon.
 
-La feldkurato estis denove ebria. Li proklamis al Ôvejk, ke
+La feldkurato estis denove ebria. Li proklamis al Ŝvejk, ke
 
 ekde la morgaŭo li vivos alie. Ke trinki alkoholaĵon estas kruda materialismo kaj ke necesas transiri al spirita vivo.
 
@@ -6831,7 +6665,7 @@ amuziĝi kaj estis tre malkontenta, kiam la negocisto petis pardonon, ke li iras
 
 ”Domaĝe, ke mi havas neniun,” diris la feldkukrato riproĉe, ”la homo ne povas antaŭvidi ĉion.”
 
-Post foriro de la negocisto per antikva meblaro la feldkurato komencis amike sin amuzi kun Ôvejk, kun kiu li eltrinkis
+Post foriro de la negocisto per antikva meblaro la feldkurato komencis amike sin amuzi kun Ŝvejk, kun kiu li eltrinkis
 
 pluan botelon. Parto de lia rakontado estis plenigita per lia
 
@@ -6842,13 +6676,13 @@ persona rilato al virinoj kaj ludkartoj.
 
 *e* LIBRO
 
-Ili sidis longe. Eĉ la vespero trovis Ôvejkon kaj la feldkuraton en amika interparolo.
+Ili sidis longe. Eĉ la vespero trovis Ŝvejkon kaj la feldkuraton en amika interparolo.
 
 Sed nokte tiu rilato ŝanĝiĝis. La feldkurato falis en hieraŭan
 
-staton, konsideris Ôvejkon kiel iun alian kaj diris al li: ”Ne, ne foriru, ĉu vi memoras tiun rufan kadeton de la trajnotrupo?”
+staton, konsideris Ŝvejkon kiel iun alian kaj diris al li: ”Ne, ne foriru, ĉu vi memoras tiun rufan kadeton de la trajnotrupo?”
 
-Tiu ĉi idilio daŭris ĝis la momento, kiam Ôvejk diris al la
+Tiu ĉi idilio daŭris ĝis la momento, kiam Ŝvejk diris al la
 
 feldkurato ”Mi havas da tio jam sufiĉe: nun vi rampos en la
 
@@ -6860,7 +6694,7 @@ feldkurato, ”ĉu vi memoras, ke ni kune vizitis la kvinan klason de gimnazio k
 
 greka lingvo? Vi posedas vilaon en Zbraslav**83**. Kaj vi povas veturi vaporŝipe sur Vltava. ĉu vi scias, kio estas Vltava?”
 
-Ôvejk aldevigis lin demeti la ŝuojn kaj senvestiĝi. La feldkurato obeis kun protesto al nekonataj personoj:
+Ŝvejk aldevigis lin demeti la ŝuojn kaj senvestiĝi. La feldkurato obeis kun protesto al nekonataj personoj:
 
 ”Vidu, sinjoroj,” li parolis al ŝranko kaj figarbeto, ”kiel min
 
@@ -6872,7 +6706,7 @@ Mi ne konas miajn parencojn,” li decidis subite, enlitiĝante.
 
 ilin …”
 
-Kaj en la ĉambro e˛is ronkado de la feldkurato.
+Kaj en la ĉambro eĥis ronkado de la feldkurato.
 
 83 praga kvartalo
 
@@ -6883,15 +6717,15 @@ Kaj en la ĉambro e˛is ronkado de la feldkurato.
 
 **IV. **
 
-En tiuj ĉi tagoj okazis ankaŭ la vizito de Ôvejk en lia loĝejo
+En tiuj ĉi tagoj okazis ankaŭ la vizito de Ŝvejk en lia loĝejo
 
 ĉe la maljuna ordigistino, sinjorino Müller. En la loĝejo
 
 li trovis ŝian kuzinon, kiu sciigis al li kun ploro, ke sinjorino
 
-Müller estis arestita la saman vesperon, kiam ŝi veturigis Ôvejkon en la militon. La maljunan sinjorinon juĝis soldata tribunalo kaj oni forveturigis ŝin en koncentrejon Steinhof, povinte al ŝi nenion pruvi. Jam venis de ŝi poŝtkarto.
+Müller estis arestita la saman vesperon, kiam ŝi veturigis Ŝvejkon en la militon. La maljunan sinjorinon juĝis soldata tribunalo kaj oni forveturigis ŝin en koncentrejon Steinhof, povinte al ŝi nenion pruvi. Jam venis de ŝi poŝtkarto.
 
-Ôvejk prenis tiun hejman relikvon kaj legis:
+Ŝvejk prenis tiun hejman relikvon kaj legis:
 
 ”Kara Anneta! Ni fartas ĉi tie tre bone, ni ĉiuj estas sanaj.
 
@@ -6901,7 +6735,7 @@ La najbarino sur la apuda lito havas ekzanteman… kaj estas
 
 da manĝo kaj ni kolektas terpomajn… por supo. Mi aŭdis, ke
 
-sinjoro Ôvejk estas jam…, iamaniere do esploru, kie li kuŝas,
+sinjoro Ŝvejk estas jam…, iamaniere do esploru, kie li kuŝas,
 
 por ke ni povu post la milito igi garni tiun lian tombon per
 
@@ -6936,17 +6770,17 @@ La kuzinon de sinjorino Müller ne eblis trankviligi.
 
 Senĉese ĝemante kaj lamentante ŝi fine esprimis timon, ke
 
-Ôvejk dizertis el la soldatservo kaj intencas ankoraŭ eĉ ŝin
+Ŝvejk dizertis el la soldatservo kaj intencas ankoraŭ eĉ ŝin
 
 senmoraligi kaj enkonduki en malfeliĉon. Fine ŝi parolis kun
 
 li kiel kun perversa aventurulo.
 
-”Tio estas tre ŝerca,” diris Ôvejk, ”tio al mi ege plaĉas. Por
+”Tio estas tre ŝerca,” diris Ŝvejk, ”tio al mi ege plaĉas. Por
 
 ke vi do sciu, sinjorino Kejĝ, vi plene pravas, ke mi venis eksteren. Sed unue mi devis mortigi dekkvin gardistojn kaj ĉefserĝentojn. Sed tion diru al neniu…”
 
-Kaj Ôvejk foriris el sia hejmo, kiu lin ne akceptis, proklaminte:
+Kaj Ŝvejk foriris el sia hejmo, kiu lin ne akceptis, proklaminte:
 
 ”Sinjorino Kejĝ, en tolaĵlavejo mi havas kelke da kolumoj
 
@@ -6956,7 +6790,7 @@ ion en la civila vivo, kiam mi revenos el la milito. Ankaŭ atentu, ke tineoj ne
 
 fraŭlinetoj, kiuj dormas en mia lito, transdonu mian saluton.”
 
-Poste Ôvejk iris en la gastejon ”ĉe la kaliko”. Ekvidinte lin,
+Poste Ŝvejk iris en la gastejon ”ĉe la kaliko”. Ekvidinte lin,
 
 sinjorino Palivec proklamis, ke ŝi kranos al li nenion, ke li
 
@@ -6974,7 +6808,7 @@ Ni estas pli singardaj ol vi,” ŝi finis sian parolon, ”kaj trafis
 
 nin malfeliĉo. ĉiu ne havas tiun feliĉon kiel vi.”
 
-Tiun ĉi parolon ĉeestis iom aĝa sinjoro, seruristo el Smíchov**85**, kiu iris al Ôvejk kaj diris al li: ”Mi petas vin, sinjoro, atendu min ekstere, mi devas kun vi paroli.”
+Tiun ĉi parolon ĉeestis iom aĝa sinjoro, seruristo el Smíchov**85**, kiu iris al Ŝvejk kaj diris al li: ”Mi petas vin, sinjoro, atendu min ekstere, mi devas kun vi paroli.”
 
 85 praga kvartalo
 
@@ -6983,13 +6817,13 @@ Tiun ĉi parolon ĉeestis iom aĝa sinjoro, seruristo el Smíchov**85**, kiu iri
 
 *e* LIBRO
 
-Surstrate li alparolis Ôvejkon, en kiu laŭ la aludo de sinjorino Palivec ankaŭ li vidis dizertinton.
+Surstrate li alparolis Ŝvejkon, en kiu laŭ la aludo de sinjorino Palivec ankaŭ li vidis dizertinton.
 
-Li sciigis al Ôvejk, ke li havas filon, kiu ankaŭ dizertis el la
+Li sciigis al Ŝvejk, ke li havas filon, kiu ankaŭ dizertis el la
 
 soldatservo kaj estas ĉe sia avinjo en Jasenná apud Josefov.
 
-Neglektante tion, ke Ôvejk lin certigis, ke li ne dizertis, la
+Neglektante tion, ke Ŝvejk lin certigis, ke li ne dizertis, la
 
 sinjoro enpremis al li en la manplaton dudekkronon.
 
@@ -6999,11 +6833,11 @@ vinejon sur stratangulo, ”mi vmprenas, min vi ne devas
 
 timi.”
 
-Malfrue nokte Ôvejk revenis al la feldkurato, kiu ankoraŭ
+Malfrue nokte Ŝvejk revenis al la feldkurato, kiu ankoraŭ
 
 ne estis hejme
 
-Li venis nur antaŭmatene, vekis Ôvejkon kaj diris ”Morgaŭ
+Li venis nur antaŭmatene, vekis Ŝvejkon kaj diris ”Morgaŭ
 
 ni veturos servi militan meson. Kuiru nigran kafon kun rumo.
 
@@ -7014,7 +6848,7 @@ Aŭ ankoraŭ pli bone, kuiru grogon.”
 
 *e* LIBRO
 
-11. ÔVEJK VETURAS KUN LA FELDKURATO
+11. ŜVEJK VETURAS KUN LA FELDKURATO
 
 SERVI MILITAN MESON
 
@@ -7073,24 +6907,17 @@ pastran benon. Feldkuratoj de ĉiuj armeoj preĝis kaj servis
 
 militajn mesojn por venko de tiu partio, kies panon ili manĝis.
 
-ĉe ekzekutoj de ribeliĝintaj soldatoj aperis pastro. ĉe ekzekutoj de ĉeąj legianoj**86** vidiĝis pastro.
+ĉe ekzekutoj de ribeliĝintaj soldatoj aperis pastro. ĉe ekzekutoj de ĉeĥj legianoj**86** vidiĝis pastro.
 
 Nenio ŝanĝiĝis de la tempo, kiam rabisto Adalberto**87**, nomata ”sankta”, funkciis kun glavo en unu mano kaj kun kruco en la alia ĉe murdado kaj ekstermado de baltaj slavoj.
 
 Homoj en la tuta Eŭropo kiel brutaro iris al buĉejo, kien
 
-krom masakristoj-imperiestroj, reĝoj, prezidento, aliaj poten-
-
-86 soldatoj de eksterlanda ĉe˛oslovaka armeo, fondita en la ŝtatoj de la Entento dum la unua mondmilito
-
+krom masakristoj-imperiestroj, reĝoj, prezidento, aliaj potenculoj kaj armeestroj kondukis ilin pastroj de ĉiuj religioj, benante al ili kaj devigante ilin false ĵuri, ke sur la tero, en la aero, sur la maro ktp…
+86 soldatoj de eksterlanda ĉeĥoslovaka armeo, fondita en la ŝtatoj de la Entento dum la unua mondmilito
 87 praga episkopo Adalberto (957-997), pli poste proklamita sanktulo, mortigita ĉe konvertado de paganaj prusoj
-
 **156**
-
-
 *e* LIBRO
-
-culoj kaj armeestroj kondukis ilin pastroj de ĉiuj religioj, benante al ili kaj devigante ilin false ĵuri, ke sur la tero, en la aero, sur la maro ktp…
 
 Dufoje oni servis militajn mesojn. Kiam trupunuo veturis
 
@@ -7116,7 +6943,7 @@ sub kiu oni entombigis la restojn de la feldkurato, dumnokte aperis jena tombeja
 
 **II. **
 
-Ôvejk kuirpreparis bonegan grogon, superantan grogon de
+Ŝvejk kuirpreparis bonegan grogon, superantan grogon de
 
 harditaj maristoj. Tian grogon povus trinki piratoj de la
 
@@ -7128,16 +6955,11 @@ tian bongustaĵon?” li demandis.
 
 ”En Bremeno, kiam mi antaŭ jaroj vagis tra la mondo,”
 
-respondis Ôvejk, ”de senmoraliĝinta maristo, kiu diris, ke gro-
-
+respondis Ŝvejk, ”de senmoraliĝinta maristo, kiu diris, ke grogo devas esti tiel forta, ke tiu, kiu poste falus en maron, tranaĝu la tutan Manikan kanalon. Post malforta grogo li dronus kiel hundido.”
 **157**
-
-
 *e* LIBRO
 
-go devas esti tiel forta, ke tiu, kiu poste falus en maron, tranaĝu la tutan Manikan kanalon. Post malforta grogo li dronus kiel hundido.”
-
-”Post tia grogo, Ôvejk, ni povos bone servi la militan meson,” meditis la feldkurato, ”ŝajne konvenus diri antaŭ tio
+”Post tia grogo, Ŝvejk, ni povos bone servi la militan meson,” meditis la feldkurato, ”ŝajne konvenus diri antaŭ tio
 
 kelke da adiaŭaj vortoj. Milita meso, tio ne estas tia amuzaĵo
 
@@ -7149,13 +6971,13 @@ sensojn kune. Militan altaron ni havas. i estas kunmetebla,
 
 poŝeldona.
 
-”Jesuo Maria, Ôvejk!” li kaptis sin je la kapo, ”ni estas ja
+”Jesuo Maria, Ŝvejk!” li kaptis sin je la kapo, ”ni estas ja
 
 idiotoj! ĉu vi scias, kien mi kaŝis tiun kunmeteblan militan
 
 altaron? En la sofon, kiun ni vendis.”
 
-”Ho, tio estas malfeliĉo, sinjoro feldkurato,” diris Ôvejk,
+”Ho, tio estas malfeliĉo, sinjoro feldkurato,” diris Ŝvejk,
 
 ”scie, mi konas lin, tiun negociston per antikva meblaro, sed
 
@@ -7163,7 +6985,7 @@ antaŭhieraŭ mi renkontis lian edzinon. Li sidas en malliberejo
 
 pro ŝtelita ŝranko kaj nia sofo troviĝas ĉe certa instruisto en
 
-Vrôovice. Tiu milita altaro, tio estos problemo. Plej bone estos, se ni eltrs grogon kaj iros ĝin serĉi, ĉar mi opinias, ke sen milita altaro ne eblas servi la meson.”
+Vrŝovice. Tiu milita altaro, tio estos problemo. Plej bone estos, se ni eltrs grogon kaj iros ĝin serĉi, ĉar mi opinias, ke sen milita altaro ne eblas servi la meson.”
 
 ”Mankas al ni vere nur la milita altaro,” diris la feldkurato pesimisme, ”alie sur la ekzercejo ĉio estas jam preparita.
 
@@ -7177,14 +6999,9 @@ sportan pokalon ĉefleŭtenanto Witinger de la sepdekkvina
 
 regimento. Iam antaŭ jaroj li vetkuris kaj gajnis ĝin por ’Sport
 
-— Favorit’. Li estis bona kuiristo. Li trakuris kvardek kilometrojn Vieno — Mödling dum unu horo kaj kvardek ok mi-
-
+— Favorit’. Li estis bona kuiristo. Li trakuris kvardek kilometrojn Vieno — Mödling dum unu horo kaj kvardek ok minutoj, kiel li ĉiam al ni fanfaronas. Mi havas tion interkonsentita kun li jam hieraŭ. Mi estas bruto, ke mi prokrastas ĉion
 **158**
-
-
 *e* LIBRO
-
-nutoj, kiel li ĉiam al ni fanfaronas. Mi havas tion interkonsentita kun li jam hieraŭ. Mi estas bruto, ke mi prokrastas ĉion
 
 ĝis la lasta momento. Kial mi, stultulo, ne enrigardis en tiun
 
@@ -7194,13 +7011,13 @@ Sub influo de grogo, preparita laŭ la recepto de senmoraliĝinta maristo, li ko
 
 plej diversaj sentencoj, kien propre li apartenas.
 
-”Ni do iru jam serĉi tiun militan altaron,” admonis Ôvejk,
+”Ni do iru jam serĉi tiun militan altaron,” admonis Ŝvejk,
 
 ”jam estas mateno. Mi devas surmeti la uniformon kaj eltrinki ankoraŭ unu grogon.”
 
 Fine ili ekpaŝis. Dumvoje al la edzino de la negocisto per
 
-antikva meblaro la feldkurato rakontis al Ôvejk, ke hieraŭ li
+antikva meblaro la feldkurato rakontis al Ŝvejk, ke hieraŭ li
 
 gajnis multe da mono en kartludo ”dia beno” kaj ke, se tio
 
@@ -7208,21 +7025,21 @@ bone finiĝos, li reaĉetos la pianon el la lombardejo.
 
 Estis tio io simila, kiel se paganoj promesas oferon.
 
-De duondormanta edzino de la negocisto per antikva meblaro ili eksciis la adreson de instruisto en Vrôovice, la nova
+De duondormanta edzino de la negocisto per antikva meblaro ili eksciis la adreson de instruisto en Vrŝovice, la nova
 
 posedanto de la sofo. La feldkurato montris neordinaran malavaron. Li pinĉis ŝin je la vango kaj ektiklis sub la mentono.
 
-Al Vrôovice ili piediris, kiam la feldkurato proklamis, ke li
+Al Vrŝovice ili piediris, kiam la feldkurato proklamis, ke li
 
 devas promeni en freŝa aero por ekhavi aliajn pensojn.
 
-En Vrôovice, en la loĝejo de sinjoro instruisto, maljuna pia
+En Vrŝovice, en la loĝejo de sinjoro instruisto, maljuna pia
 
 sinjoro, atendis ilin neagrabla surprizo. Trovinte la militan
 
 altaron en la sofo, la maljuna sinjoro opiniis, ke tio estas dia
 
-revelacio kaj donacis ĝin al la loka preĝejo en Vrôovice por la
+revelacio kaj donacis ĝin al la loka preĝejo en Vrŝovice por la
 
 sakristio, kondiĉinte tion per surskribo dorsflanke de la kunmetebla milita altaro: ”Por honoro kaj gloro de Dio dediĉite
 
@@ -7243,7 +7060,7 @@ ordonis: ”Malfermu la tirkeston de la sofo!” Li obeis.
 
 Kaj kiam li vidis tie miniaturan kunmeteblan tripartan altaron kun niĉo por la tabernaklo, ke li surgenuis antaŭ la sofo
 
-kaj longe arde preĝis, laŭdis Dion kaj konsideris tion kiel signon de la ĉielo ornami per tio la preĝejon en Vrôovice.
+kaj longe arde preĝis, laŭdis Dion kaj konsideris tion kiel signon de la ĉielo ornami per tio la preĝejon en Vrŝovice.
 
 ”Tio nin ne amuzas,” diris la feldkurato, ”via devo estis
 
@@ -7251,7 +7068,7 @@ transdoni la objekton, kiu al vi ne apartenas, al la polico kaj
 
 ne al iu damninda sakristio.”
 
-”Pro tiu miraklo vi povas havi ankoraŭ komplikaĵon,” aldonis Ôvejk. ”Vi aĉetis sofon kaj ne altaron, kiu apartenas al la
+”Pro tiu miraklo vi povas havi ankoraŭ komplikaĵon,” aldonis Ŝvejk. ”Vi aĉetis sofon kaj ne altaron, kiu apartenas al la
 
 armeo. Tia dia signo povas kosti al vi multe. Vi faris eraron
 
@@ -7284,13 +7101,13 @@ La maljuna sinjoro tremis per la tuta korpo kaj vestante
 
 sin, dentklakis: ”Mi vere nek havis nek konservis fian aŭ malhonestan intencon. Mi opiniis, ke pro tiu dia providenco mi
 
-povas kontribui al ornamo de nia malriĉa preĝejo en Vrôovice.”
+povas kontribui al ornamo de nia malriĉa preĝejo en Vrŝovice.”
 
-”Je la konto de la armea kaso, kompreneble,” diris Ôvejk
+”Je la konto de la armea kaso, kompreneble,” diris Ŝvejk
 
 krude kaj senkompate, ”dank’al Dio pro tia dia providenco.
 
-Foje ankaŭ Pivoñka el Chotêboĝ vidis dian providencon en
+Foje ankaŭ Pivoñka el Chotěboĝ vidis dian providencon en
 
 tio, kiam al li en la manojn almiksiĝis bridŝnuro kun fremda
 
@@ -7298,7 +7115,7 @@ bovino.”
 
 La kompatinda maljuna sinjoro estis per tiuj paroloj konfuzita kaj tute ĉesis sin defendi, klopodante kiel eble plej rapide sin vesti kaj rearanĝi la tutan aferon.
 
-La parokestro en Vrôovice ankoraŭ dormis, kaj vekita per
+La parokestro en Vrŝovice ankoraŭ dormis, kaj vekita per
 
 bruo li komencis sakri, opinante en duondormo, ke li devas
 
@@ -7310,7 +7127,7 @@ plej profunde dormas. Kaj poste mi marĉandu kun ili pri mono.”
 
 En la antaŭĉambro ili do renkontiĝis. Li, anstataŭanto de
 
-Dio inter katolikaj civiluloj en Vrôovice kaj la alia, reprezentanto de Dio en la armeo.
+Dio inter katolikaj civiluloj en Vrŝovice kaj la alia, reprezentanto de Dio en la armeo.
 
 Sed entute fakte temis pri konflikto inter civilulo kaj soldato.
 
@@ -7320,7 +7137,7 @@ sofon, la feldkurato menciis, ke laŭ tio des malpli oni metu
 
 ĝin el sofo en sakristion de preĝejo, kien venas nur civiluloj.
 
-Ôvejk faris ĉe tio diversajn aludojn, ke estas facile ornami
+Ŝvejk faris ĉe tio diversajn aludojn, ke estas facile ornami
 
 malriĉan preĝejon je la konto de la armea kaso. La vorton
 
@@ -7335,7 +7152,7 @@ Fine ili iris en la sakristion de la preĝejo kaj la parokestro
 
 eldonis la militan altaron kontraŭ jena skribatesto:
 
-”Mi akceptis militan altaron, kiu hazarde venis en la preĝejon de Vrôovice.
+”Mi akceptis militan altaron, kiu hazarde venis en la preĝejon de Vrŝovice.
 
 La feldkurato Otto Katz.”
 
@@ -7402,13 +7219,13 @@ ke temas pri regiono apud Sázava.
 
 Sed sub tio estis surskribo: ”Sankta Maria, Dipatrino, kompatu nin.”
 
-Ôvejk feliĉe metis la militan altaron en droŝkon, li mem
+Ŝvejk feliĉe metis la militan altaron en droŝkon, li mem
 
 sidiĝis al la droŝkisto sur koĉerbenkon kaj la feldkurato en la
 
 droŝko komforte streĉis siajn piedojn sur la dian Triunuon.
 
-Ôvejk interparolis kun la droŝkisto pri la milito.
+Ŝvejk interparolis kun la droŝkisto pri la milito.
 
 La droŝkisto estis ribelulo. Li faris diversajn aludojn pri
 
@@ -7418,13 +7235,13 @@ al vi sur la nazon!” kaj simile. Kiam ili estis ĉe akcizlinio, la
 
 oficisto demandis, kion ili veturigas.
 
-Ôvejk respondis:
+Ŝvejk respondis:
 
 ”La Dian Triunuon kaj la Virgulinon Maria kun feldkurato.”:
 
 Intertempe sur la ekzercejo senpacience atendis infanteriaj
 
-kompanioj. Kaj ili atendis longe. ĉar la feldkurato kaj Ôvejk
+kompanioj. Kaj ili atendis longe. ĉar la feldkurato kaj Ŝvejk
 
 88 usona speco de kokinoj
 
@@ -7435,11 +7252,11 @@ kompanioj. Kaj ili atendis longe. ĉar la feldkurato kaj Ôvejk
 
 veturis ankoraŭ al la ĉefleŭtenanto Witinger por la sporta
 
-pokalo kaj poste en monaęjon de Bĝevnov por hostimontrilo, ciborio kaj aliaj mesbezonaĵoj inkluzive botelon da mesvino. El tio vidiĝas, ke servi militan meson ne estas tre simpla
+pokalo kaj poste en monaĥjon de Bĝevnov por hostimontrilo, ciborio kaj aliaj mesbezonaĵoj inkluzive botelon da mesvino. El tio vidiĝas, ke servi militan meson ne estas tre simpla
 
 afero.
 
-”Ni flikas tion diversmaniere,” diris Ôvejk al la droŝkisto.
+”Ni flikas tion diversmaniere,” diris Ŝvejk al la droŝkisto.
 
 Kaj li pravis. Nome, kiam ili jam alveturis al la ekzercejo kaj
 
@@ -7453,13 +7270,13 @@ kunpreni akoliton.
 
 tiu preferis lasi sin transloki al telefonistoj kaj forveturis al la fronto.
 
-”Tio ne estas problemo, sinjoro feldkurato,” diris Ôvejk,
+”Tio ne estas problemo, sinjoro feldkurato,” diris Ŝvejk,
 
 ”ankaŭ mi povas tion plenumi.”
 
 ”Kaj ĉu vi scias akoliti?”
 
-”Mi faris tion neniam,” respondis Ôvejk, ”sed oni povas
+”Mi faris tion neniam,” respondis Ŝvejk, ”sed oni povas
 
 provi ĉion. Nun estas milito, kaj en milito la homoj faras aferojn, pri kiuj antaŭe ili eĉ ne sonĝis. Tiun simplan ’et cum
 
@@ -7510,7 +7327,7 @@ Tiu ĉi daŭris precize dek minutojn kaj tiuj, kiuj staris pli
 
 proksime, treege miris, kial la feldkurato dum la meso fajfetas.
 
-Ôvejk regis la signalojn bonege. Li iris al la dekstra flanko
+Ŝvejk regis la signalojn bonege. Li iris al la dekstra flanko
 
 de la altaro, denove estis maldekstre, dirante nenion alian ol:
 
@@ -7541,9 +7358,7 @@ Kaj kiel fumo de brulofero ŝvebis de kompanioj al la ĉielo
 
 bluaj nubetoj de tabaka fumo. Fumis ĉiuj suboficiroj, vidante, ke ankaŭ sinjoro kolonelo ekbruligis al si cigaron.
 
-Fine aŭdiĝis: ”Al la preĝo!”, la polvo ekkirliĝis kaj griza kvadrato de uniformuloj klinis siajn genuojn antaŭ la sporta pokalo de la ĉefleŭtenanto Witinger, kiun tiu gajnis por ”Sport-
-
-Favorit” en la vetkuro Vieno - Mödling.
+Fine aŭdiĝis: ”Al la preĝo!”, la polvo ekkirliĝis kaj griza kvadrato de uniformuloj klinis siajn genuojn antaŭ la sporta pokalo de la ĉefleŭtenanto Witinger, kiun tiu gajnis por ”SportFavorit” en la vetkuro Vieno - Mödling.
 
 La pokalo estis plena kaj ĝenerala konkludo, akompananta
 
@@ -7557,7 +7372,7 @@ tio muzikistoj aldonis ”Gardu, Dio, Lian moŝton”, viciĝo kaj
 
 foriro.
 
-”Reprenu tiujn objektojn,” diris la feldkurato al Ôvejk,
+”Reprenu tiujn objektojn,” diris la feldkurato al Ŝvejk,
 
 montrante sur la militan altaron, ”por ke ni povu tion forveturigii, kien tio apartenas!”
 
@@ -7569,7 +7384,7 @@ Kaj kiam ili estis hejme, sendinte la malfeliĉan droŝkiston
 
 al la komandejo koncerne la monkompenson por tiuj longaj
 
-veturoj, Ôvejk diris al la feldkurato: ”Obee mi raportas, sinjoro feldkurato, ĉu akolito devas havi la saman konfesion kiel
+veturoj, Ŝvejk diris al la feldkurato: ”Obee mi raportas, sinjoro feldkurato, ĉu akolito devas havi la saman konfesion kiel
 
 tiu, al kiu li asistas?”
 
@@ -7579,18 +7394,13 @@ ne estus valida.”
 
 ”Okazis do granda eraro, sinjoro feldkurato,” anoncis
 
-Ôvejk, ”mi estas ateisto. Mi havas jam tian malbonŝancon.”
+Ŝvejk, ”mi estas ateisto. Mi havas jam tian malbonŝancon.”
 
-La feldkurato ekrigardis Ôvejkon, momenton silentis, poste
+La feldkurato ekrigardis Ŝvejkon, momenton silentis, poste
 
-ekfrapetis lian ŝultron kaj diris: ”Vi povas eltrinki la mesvi-
-
+ekfrapetis lian ŝultron kaj diris: ”Vi povas eltrinki la mesvinon, kiu restis en la botelo, kaj supozu, ke vi denove eniris la
 **166**
-
-
 *e* LIBRO
-
-non, kiu restis en la botelo, kaj supozu, ke vi denove eniris la
 
 eklezion.”
 
@@ -7601,13 +7411,13 @@ eklezion.”
 
 12. RELIGIA DISKUTO
 
-Ofte okazis, ke Ôvejk ne vidis la flegiston de soldataj animoj dum la tutaj tagoj. La feldkurato dividis la tempon
+Ofte okazis, ke Ŝvejk ne vidis la flegiston de soldataj animoj dum la tutaj tagoj. La feldkurato dividis la tempon
 
 inter siajn devojn kaj diboĉadon, revenante hejmen tre malofte, malpura, nelavita, kiel amindumanta virkato, kiu faras
 
 siajn ekskursojn sur tegmentoj.
 
-Se post la reveno li kapablis sin esprimi, li parolis kun Ôvejk
+Se post la reveno li kapablis sin esprimi, li parolis kun Ŝvejk
 
 ankoraŭ antaŭ la ekdormo pri noblaj celoj, pri entuziasmiĝo,
 
@@ -7615,20 +7425,15 @@ pri la ĝojo pensi.
 
 Kelkfoje li provis paroli ankaŭ en versoj, citi la poeton Heine.
 
-Ôvejk kun la feldkurato servis ankoraŭ unu militan meson,
+Ŝvejk kun la feldkurato servis ankoraŭ unu militan meson,
 
 ĉe saperoj, kien estis erare invitita ankoraŭ unu feldkurato,
 
 ekskatekisto, neordinare pia homo, rigardanta sian kolegon
 
-tre mirigite, kiam tiu prezentis al li gluton da konjako el lad-
-
+tre mirigite, kiam tiu prezentis al li gluton da konjako el ladbotelo de Ŝvejk, kiun tiu ĉiam kunportis al tiaj religiaj ceremonioj.
 **168**
-
-
 *e* LIBRO
-
-botelo de Ôvejk, kiun tiu ĉiam kunportis al tiaj religiaj ceremonioj.
 
 ”Tio estas bona marko,” diris la feldkurato Otto Katz, ”trinku kaj iru hejmen. Mi aranĝos tion jam mem, ĉar mi bezonas
 
@@ -7660,32 +7465,25 @@ agrable kaj ŝerce. La saperoj amuzis sin tre bone.
 
 ĉe la hejmenreveno oni ne volis enlasi ilin kun la kunmetebla milita altaro en tramon.
 
-”Atentu, ke mi ne ekbategu vin per tiu sanktulo en la kapon,” rimarkis Ôvejk al la konduktoro.
+”Atentu, ke mi ne ekbategu vin per tiu sanktulo en la kapon,” rimarkis Ŝvejk al la konduktoro.
 
 Veninte fine hejmen ili konstatis, ke ie dumvoje ili perdis
 
 la tabernaklon.
 
-”Tio ne gravas,” diris Ôvejk, ”unuaj kristanoj servis la sanktan meson ankaŭ sen tabernaklo. Se ni ie tion anoncus, la
+”Tio ne gravas,” diris Ŝvejk, ”unuaj kristanoj servis la sanktan meson ankaŭ sen tabernaklo. Se ni ie tion anoncus, la
 
 honesta trovinto postulus de ni rekompencon. Se temus pri
 
-mono, ŝajne tia honesta trovinto eĉ ne aperus, kvankam, an-
-
+mono, ŝajne tia honesta trovinto eĉ ne aperus, kvankam, ankoraŭ ekzistas tiaj homoj. ĉe nia regimento en Budějovice
 **169**
-
-
 *e* LIBRO
-
-koraŭ ekzistas tiaj homoj. ĉe nia regimento en Budêjovice
 
 estis soldato, tia bonkora stultulo, tiu foje surstrate trovis sescent kronojn kaj transdonis ilin al la polico, en ĵurnaloj oni
 
 skribis pri li kiel pri honesta trovinto kaj li havis el tio malhonoron. Neniu volis kun li paroli, ĉiu al li diris: ’Idioto, kion vi faris, tian malsaĝaĵon. Tio ja devas vin ĉagreni ĝis la morto, se vi ankoraŭ havas iom da honoro en la korpo.’ Li havis
 
-amatinon kaj tiu ĉesis kun li rendevui. Kiam ĉe sia forpermeso li alveturis hejmen, liaj kamaradoj dum dancamuzo elĵetis lin pro tio el gastejo. Li komencis malsaneti, preni al si tion en la kapon kaj fine li igis sin surveturi per trajno. Alifoje certa tajloro en nia strato trovis oran ringon. La homoj lin avertis, ke li ne transdonu ĝin al la polico, sed li ne lasis sn-
-
-vinki. ĉe la polico oni akceptis lin neordinare afable, laŭdire
+amatinon kaj tiu ĉesis kun li rendevui. Kiam ĉe sia forpermeso li alveturis hejmen, liaj kamaradoj dum dancamuzo elĵetis lin pro tio el gastejo. Li komencis malsaneti, preni al si tion en la kapon kaj fine li igis sin surveturi per trajno. Alifoje certa tajloro en nia strato trovis oran ringon. La homoj lin avertis, ke li ne transdonu ĝin al la polico, sed li ne lasis snvinki. ĉe la polico oni akceptis lin neordinare afable, laŭdire
 
 ke estas tie jam anoncita perdo de ora ringo kun brilianto, sed
 
@@ -7765,11 +7563,11 @@ Katz ekridetis: ”Tio estas ’Suzana en bano’, kaj la nuda ulino sub tio est
 
 japana artaĵo, prezentanta sekskuniĝon de gejŝo kun maljuna samurajo. Vere, io tre originala. La brevieron mi havas en
 
-la kuirejo. Ôvejk, alportu ĝin ĉi tien kaj malfermu ĉe la tria
+la kuirejo. Ŝvejk, alportu ĝin ĉi tien kaj malfermu ĉe la tria
 
 paĝo.”
 
-Ôvejk foriris kaj el la kuirejo e˛is trifoje sinsekve sono de
+Ŝvejk foriris kaj el la kuirejo eĥis trifoje sinsekve sono de
 
 ŝtopilo eltirata el botelo da vino.
 
@@ -7797,7 +7595,7 @@ La fanatikulo diris senkompate: ”Mi rimarkas, ke vi sakras.”
 
 ”Tio estas kutimo,” respondis Katz, ”iam mi konscias, ke
 
-mi eĉ blasfemas. Ôvejk, verŝu al sinjoro kurato. Mi povas vin
+mi eĉ blasfemas. Ŝvejk, verŝu al sinjoro kurato. Mi povas vin
 
 certigi, ke mi diras ankaŭ himmelherrgott, krucifix kaj sakra**89**. Mi opinias, ke ankaŭ vi tion ellernos, kiam vi servos en la armeo tiel longe kiel mi. Tio estas neniel malfacila, pena,
 
@@ -7840,7 +7638,7 @@ filharmonio ludas la komponaĵojn de Brahms tiel longe, ke
 
 oni preferas iri en la inferon aŭ en la purgatorion. La anĝeletoj havas en la postaĵo helicon de aeroplano por ne peni
 
-tiom per siaj flugiloj. Trinku, sinjoro kolego, Ôvejk, verŝu al li konjakon, al mi ŝajnas, ke li ne sentas sin bone.”
+tiom per siaj flugiloj. Trinku, sinjoro kolego, Ŝvejk, verŝu al li konjakon, al mi ŝajnas, ke li ne sentas sin bone.”
 
 Rekonsciiĝinte, la pia kurato ekflustris: ”La religio estas la
 
@@ -7851,15 +7649,15 @@ Rekonsciiĝinte, la pia kurato ekflustris: ”La religio estas la
 
 afero de racia pripenso. Kiu ne kredas je ekzisto de la sankta Triunuo…”
 
-”Ôvejk,” interrompis lin Katz, ”verŝu al sinjoro feldkurato
+”Ŝvejk,” interrompis lin Katz, ”verŝu al sinjoro feldkurato
 
 ankoraŭ unu konjakon, ke li retrovu la fortojn. Diru al li ion,
 
-Ôvejk.”
+Ŝvejk.”
 
-”Obee mi raportas, sinjoro feldkurato,” ekparolis Ôvejk, ”ke
+”Obee mi raportas, sinjoro feldkurato,” ekparolis Ŝvejk, ”ke
 
-ĉe Vlaôim vivis dekano kaj tiu havis ordigistinon, kiam lia
+ĉe Vlaŝim vivis dekano kaj tiu havis ordigistinon, kiam lia
 
 antaŭa domzorgistino forkuris de li kun junulo kaj kun la pastra mono. Kaj tiu dekano ĉe siaj maljunaj ostoj komencis
 
@@ -7879,22 +7677,17 @@ publike ŝin malbenis kaj kriis, ke Aŭstralio ne ekzistas. Do
 
 rekte el la preĝejo oni forveturigis lin en frenezulejon. Pli da
 
-aliaj tien apartenas. En la mona˛inejo de Ursulaninoj oni havas boteleton kun lakto de Maria la Virgulino, per kiu ŝi
+aliaj tien apartenas. En la monaĥinejo de Ursulaninoj oni havas boteleton kun lakto de Maria la Virgulino, per kiu ŝi
 
-mamnutris Jesueton, kaj kiam oni alveturigis akvon de Lurdo en la orfejon ĉe Beneôov, la infanoj ricevis post ĝi tian lakson, ke la mondo ne vidis ion similan.”
+mamnutris Jesueton, kaj kiam oni alveturigis akvon de Lurdo en la orfejon ĉe Beneŝov, la infanoj ricevis post ĝi tian lakson, ke la mondo ne vidis ion similan.”
 
 Antaŭ la okuloj de la pia kurato ekdancis nuberoj kaj li
 
 rekonsciiĝis per nova konjako, kiu eniris lian kapon.
 
-Fermetante la okulojn, li demandis Katzon: ”ĉu vi ne kre-
-
+Fermetante la okulojn, li demandis Katzon: ”ĉu vi ne kredas je la senpeka koncipiteco de Maria la Virgulino, ne kredas, ke la dikfingro de sankta Johano la Baptisto, kiun oni
 **174**
-
-
 *e* LIBRO
-
-das je la senpeka koncipiteco de Maria la Virgulino, ne kredas, ke la dikfingro de sankta Johano la Baptisto, kiun oni
 
 konservas ĉe piaristoj, estas vera? ĉu vi kredas almenaŭ je
 
@@ -7928,20 +7721,20 @@ estas suna estaĵo, tion neniu al mi refutos. Mi estimas ankaŭ
 
 la sanktan Jozefon kaj ĉiujn sanktulojn krom sankta Serapiono. Li havas tian malbelan nomon. **91**”
 
-”Li petu ĝin ŝanĝi,” rimarkis Ôvejk.
+”Li petu ĝin ŝanĝi,” rimarkis Ŝvejk.
 
 ”Mi amas sanktan Ludmilan kaj sanktan Bernardon,” daŭrigis la ekskatekisto, ”tiu en San Gotardo savis multe da pilgrimantoj. Li havas botelon da konjako sur la kolo kaj elserĉas homojn en neĝamasoj.”
 
 La amuzo ricevis alian direkton. La pia kurato komencis
 
-91 la kurato evidente aludas la silabon ”Ser”, kiu ĉeę signifas ”feku”
+91 la kurato evidente aludas la silabon ”Ser”, kiu ĉeĥ signifas ”feku”
 
 **175**
 
 
 *e* LIBRO
 
-salti de unua al deka: ”Bet-Leęmajn senkulpajn infanojn mi
+salti de unua al deka: ”Bet-Leĥmajn senkulpajn infanojn mi
 
 estimas, ilia nomtago estas la dudekokan de decembro, Herodon mi malamas. — Se kokino dormas, oni ne povas havi
 
@@ -7961,7 +7754,7 @@ de tempo al tempo ekparolis Katz: ”Diru, ke vi ne kredas je
 
 Sinjoro Dio, alie mi al vi ne verŝos.”
 
-Ôajnis, ke revenas la tempoj, kiam oni persekutis unuajn
+Ŝajnis, ke revenas la tempoj, kiam oni persekutis unuajn
 
 kristanojn. La ekskatekisto blekis ian kanton de martiroj el la
 
@@ -7971,14 +7764,14 @@ Fine ili metis lin en la liton. Antaŭ la ekdormo li proklamis,
 
 levante la dekstran manon por ĵuro: ”Mi kredas je Dio la Patro, Dio la Filo kaj la Sankta Spirito. Alportu al mi la brevieron!”
 
-Ôvejk ŝovis al li en manon ian libron, kuŝantan sur la noktotableto, kaj tiel la pia feldkurato ekdormis kun ”Dekamerono” de G. Boccaccio en la mano.
+Ŝvejk ŝovis al li en manon ian libron, kuŝantan sur la noktotableto, kaj tiel la pia feldkurato ekdormis kun ”Dekamerono” de G. Boccaccio en la mano.
 
 **176**
 
 
 *e* LIBRO
 
-13. ÔVEJK IRAS SANKTOLEI
+13. ŜVEJK IRAS SANKTOLEI
 
 La feldkurato Otto Katz sidis enpense super cirkulero, kiun
 
@@ -7990,19 +7783,19 @@ ministerio de milito:
 
 validajn preskribojn koncernantajn la sanktoleadon de soldatoj kaj deklaras jenajn regulojn por soldatpastroj:
 
-ß 1. La sanktoleadon ĉe la fronto oni abolicas.
+ŝ 1. La sanktoleadon ĉe la fronto oni abolicas.
 
-ß 2. Al grave malsanaj kaj vunditaj soldatoj ne estas permesite veturi en la arieron cele de la lasta sanktoleado. La soldatpastroj havas devon transdoni tiajn homojn senprokraste al
+ŝ 2. Al grave malsanaj kaj vunditaj soldatoj ne estas permesite veturi en la arieron cele de la lasta sanktoleado. La soldatpastroj havas devon transdoni tiajn homojn senprokraste al
 
 koncernaj soldataj oficejoj por plua persekutado.
 
-ß 3. En soldataj hospitaloj en la ariero eblas doni la lastan
+ŝ 3. En soldataj hospitaloj en la ariero eblas doni la lastan
 
 sanktoleadon al ĉiuj komune laŭ la bontrovo de soldatkuracistoj, se la lasta ŝmiro ne havos en si trajton de ĝenado al la
 
 koncerna soldata institucio.
 
-ß 4. En neordinaraj okazoj la komandantaroj de soldataj
+ŝ 4. En neordinaraj okazoj la komandantaroj de soldataj
 
 **177**
 
@@ -8011,7 +7804,7 @@ koncerna soldata institucio.
 
 hospitaloj en la ariero povas permesi akcepti la lastan sanktoleadon al unuopuloj.
 
-ß 5. La soldatpastroj havas devon post instigo fare de la
+ŝ 5. La soldatpastroj havas devon post instigo fare de la
 
 komandantaroj de soldataj hospitaloj doni la lastan sanktoleadon al tiuj, kiujn la komandantaro proponas.”
 
@@ -8021,31 +7814,31 @@ kiu oni al li anoncas, ke morgaŭ li iru en soldatan hospitalon
 
 ĉe Karolo-placo por sanktolei grave vunditajn soldatojn.
 
-”Aŭdu, Ôvejk,” vokis la feldkurato, ”ĉu tio ne estas kanajlaĵo? Kvazaŭ en la tuta Prago nur mi estus la unusola feldkurato. Kial oni ne sendis tien tiun pian pastron, kiu lastfoje ĉe
+”Aŭdu, Ŝvejk,” vokis la feldkurato, ”ĉu tio ne estas kanajlaĵo? Kvazaŭ en la tuta Prago nur mi estus la unusola feldkurato. Kial oni ne sendis tien tiun pian pastron, kiu lastfoje ĉe
 
 ni dormis. Ni devas iri sanktolei al Karolo-placo. Mi jam forgesis, kiel oni tion faras.”
 
 ”Ni aĉetos do katekismon, sinjoro feldkurato, tie tio estas,”
 
-diris Ôvejk, ”tio estas por spiritaj paŝtistoj la samo kiel gvidlibro por fremduloj. En la monaęjo Emauzy laboris ĝardenista helpanto, kaj kiam li volis eniri la ordenon de laikoj kaj
+diris Ŝvejk, ”tio estas por spiritaj paŝtistoj la samo kiel gvidlibro por fremduloj. En la monaĥjo Emauzy laboris ĝardenista helpanto, kaj kiam li volis eniri la ordenon de laikoj kaj
 
 ricevi frokon por ne devi uzdifekti sian veston, li devis aĉeti
 
 katekismon kaj lerni, kiel sin krucosigni, kiu sola savis sin de
 
-la hereda peko, kion signifas havi puran konsciencon kaj aliajn similajn bagatelojn, kaj poste li kaŝvendis duonon de kukumoj el la monaęja ĝardeno kaj kun malhonoro foriris el
+la hereda peko, kion signifas havi puran konsciencon kaj aliajn similajn bagatelojn, kaj poste li kaŝvendis duonon de kukumoj el la monaĥja ĝardeno kaj kun malhonoro foriris el
 
-la monaęjo. Kiam mi kun li renkontiĝis, li diris al mi: ’Kukumojn mi povis vendi eĉ sen katekismo.’”
+la monaĥjo. Kiam mi kun li renkontiĝis, li diris al mi: ’Kukumojn mi povis vendi eĉ sen katekismo.’”
 
-Kiam Ôvejk alportis la aĉetitan katekismon, la feldkurato,
+Kiam Ŝvejk alportis la aĉetitan katekismon, la feldkurato,
 
 foliumante en ĝi, diris: ”Jen, la lastan ŝmiron povas doni nur
 
 pastro, kaj nur per oleo sanktigita de episkopo. Vidu do,
 
-Ôvejk, vi mem ne povas iun sanktolei. Legu al mi, kiel oni donas la lastan ŝmiron.”
+Ŝvejk, vi mem ne povas iun sanktolei. Legu al mi, kiel oni donas la lastan ŝmiron.”
 
-Ôvejk legis: ”Oni procedas jene: la pastro ŝmiras unuopajn
+Ŝvejk legis: ”Oni procedas jene: la pastro ŝmiras unuopajn
 
 **178**
 
@@ -8060,7 +7853,7 @@ al vi Dio, pri kio vi kulpis per vidsento, aŭdosento, flarsento,
 
 gustosento, parolo, palpado kaj paŝado.”
 
-”Mi tre ŝatus scii, Ôvejk,” reagis la feldkurato, ”kiel la homo
+”Mi tre ŝatus scii, Ŝvejk,” reagis la feldkurato, ”kiel la homo
 
 povas peki per palpado, ĉu vi povas tion al mi klarigi?”
 
@@ -8070,7 +7863,7 @@ fremdan poŝon, aŭ ĉe dancamuzoj, vi ja mmprenas, kia
 
 spektaklo tie prezentiĝas.”
 
-”Kaj per paŝado, Ôvejk?”
+”Kaj per paŝado, Ŝvejk?”
 
 ”Se li lamaĉas, por ke la homoj lmpatu.”
 
@@ -8078,7 +7871,7 @@ spektaklo tie prezentiĝas.”
 
 ”Se iu fetorulo al li ne plaĉas.”
 
-”Kaj per gustosento, Ôvejk?”
+”Kaj per gustosento, Ŝvejk?”
 
 ”Se li havas guston al iu venĝi.”
 
@@ -8092,11 +7885,11 @@ diris: ”Ni bezonas do oleon sanktigitan de episkopo. Jen vi
 
 havas dek kronojn kaj aĉetu boteleton. La soldata intendantejo evidente tian oleon ne havas.”
 
-Ôvejk do ekiris la vojon por oleo sanktigita de episkopo.
+Ŝvejk do ekiris la vojon por oleo sanktigita de episkopo.
 
 Trovi tian aĵon estas pli malfacile ol serĉi revivigan akvon en
 
-la fabeloj de Boòena Nêmcová**92**.
+la fabeloj de Božena Němcová**92**.
 
 Li estis en kelkaj drogejoj, kaj tuj kiam li diris: ”Mi petas
 
@@ -8104,9 +7897,9 @@ boteleton da oleo sanktigita de episkopo,” oni ie komencis
 
 ridi kaj alie konsterniĝe kaŝis sin malantaŭ la vendotablo. ĉe
 
-tio Ôvejk mienis neordinare serioze.
+tio Ŝvejk mienis neordinare serioze.
 
-92 (1820 — 1862): la plej granda ĉeą verkistino kaj fabelistino
+92 (1820 — 1862): la plej granda ĉeĥ verkistino kaj fabelistino
 
 **179**
 
@@ -8129,7 +7922,7 @@ Se iu volis balzamon kopaivon, oni verŝis al li terebinton kaj
 
 estis tio ankaŭ en ordo.
 
-Kiam Ôvejk venis kaj deziris oleon sanktigitan de episkopo
+Kiam Ŝvejk venis kaj deziris oleon sanktigitan de episkopo
 
 por dek kronoj, la ĉefo diris al la komizo: ”Sinjoro Tauchen,
 
@@ -8137,7 +7930,7 @@ verŝu al li dek dekagramojn de kanaba oleo numero tri.”
 
 Kaj la komizo, volvante la boteleton en paperon, rimarkis
 
-al Ôvejk pure komerce: ”i havas unuarangan kvaliton, se vi
+al Ŝvejk pure komerce: ”i havas unuarangan kvaliton, se vi
 
 deziros penikojn, lakojn, vernison, bonvolu vin turni al ni. Ni
 
@@ -8194,7 +7987,7 @@ Sankta Ignaco, kiam antaŭ jaroj li havis tie predikojn por soldataro. Tiam li p
 
 sinjoro kapitano kun partio de ferblo.”
 
-”Do, ni havas jam oleon,” anoncis Ôvejk solene, reveninte
+”Do, ni havas jam oleon,” anoncis Ŝvejk solene, reveninte
 
 de la firmao Polák, ”kanaban oleon numero tri, de unuaranga
 
@@ -8204,7 +7997,7 @@ estas solida. i vendas ankaŭ vernison, lakojn kaj penikojn.
 
 Ni bezonas ankoraŭ sonorileton.”
 
-”Kial sonorileton, Ôvejk?”
+”Kial sonorileton, Ŝvejk?”
 
 ”Dumvoje ni devas sonorigi, sinjoro feldkurato, por ke la
 
@@ -8215,7 +8008,7 @@ homoj demetu antaŭ ni siajn ĉapelojn, kiam ni iros kun Sinjoro Dio, kun tiu ka
 
 *e* LIBRO
 
-kaj jam multe da homoj, kiujn la afero ne tuŝis, estis malliberigitaj, ke ili ne demetis sian kapvestaĵon. Foje en Òiòkov**93** parokestro batregalis blindulon, kiu ĉe tia okazo ne demetis la
+kaj jam multe da homoj, kiujn la afero ne tuŝis, estis malliberigitaj, ke ili ne demetis sian kapvestaĵon. Foje en Žižkov**93** parokestro batregalis blindulon, kiu ĉe tia okazo ne demetis la
 
 ĉapelon, kaj la blindulo estis ankoraŭ malliberigita, ĉar antaŭ
 
@@ -8225,7 +8018,7 @@ kvankam tio okazis nokte. Tio estas kiel ĉe festo de Kristokorpo. Alifoje la ho
 
 kontraŭ tio nenion, mi alportos ĝin tuj.”
 
-Ricevinte la permeson, Ôvejk post duonhoro alportis sonorileton.
+Ricevinte la permeson, Ŝvejk post duonhoro alportis sonorileton.
 
 ”i estis ĉe pordego de envetura gastejo ’ĉe krucetoj’ ”, li
 
@@ -8233,7 +8026,7 @@ diris, ”ĝi kostis al mi kvin minutojn da timo kaj antaŭ tio mi
 
 devis longe atendi, ĉar senĉese venis homoj.”
 
-”Mi iras en kafejon, Ôvejk, se iu venos, li atendu.”
+”Mi iras en kafejon, Ŝvejk, se iu venos, li atendu.”
 
 Proksimume post unu horo venis grizhara, iom grandaĝa
 
@@ -8253,24 +8046,18 @@ ne. Bela pastro, fi!”
 
 Li forkraĉis en la kuirejo.
 
-”Sinjoro, ne kraĉu al ni ĉi tie!” reagis Ôvejk, observante kun
+”Sinjoro, ne kraĉu al ni ĉi tie!” reagis Ŝvejk, observante kun
 
 intereso la fremdan sinjoron.
 
-”Kaj ankoraŭfoje mi forkraĉos, rigardu, jene,” diris la seve-
-
+”Kaj ankoraŭfoje mi forkraĉos, rigardu, jene,” diris la severa sinjoro obstine, forkraĉinte la duan fojon sur la plankon,
 93 praga kvartalo
-
 **182**
-
-
 *e* LIBRO
-
-ra sinjoro obstine, forkraĉinte la duan fojon sur la plankon,
 
 ”li hontu. Tia soldatpastro, skandalo!”
 
-”Se vi estas klera homo, dekutimiĝu kraĉi en fremda loĝejo,” atentigis lin Ôvejk. ”Aŭ vi opinias, ke en la tempo de la
+”Se vi estas klera homo, dekutimiĝu kraĉi en fremda loĝejo,” atentigis lin Ŝvejk. ”Aŭ vi opinias, ke en la tempo de la
 
 mondmilito vi povas permesi al vi ĉion? Kondutu ĝentile kaj
 
@@ -8284,7 +8071,7 @@ tremi kaj kriis: ”Kion vi aŭdacas, ke mi ne estas bonedukita
 
 homo, kio do mi estas, diru…”
 
-”Klozetulo,” respondis Ôvejk, rigardante en liajn okulojn,
+”Klozetulo,” respondis Ŝvejk, rigardante en liajn okulojn,
 
 ”vi kraĉas planken kvazaŭ vi estus en tramo, vagonaro aŭ ie
 
@@ -8296,9 +8083,9 @@ La severa sinjoro komencis ŝanĝi la koloron de la vizaĝo
 
 kaj klopodis respondi per torento da insultoj, adresitaj al
 
-Ôvejk kaj al la feldkurato.
+Ŝvejk kaj al la feldkurato.
 
-”ĉu vi jam finis vian paroladon,” demandis Ôvejk trankvile (kiam falis la lasta: ”Vi ambaŭ estas kanajloj, kia reganto,
+”ĉu vi jam finis vian paroladon,” demandis Ŝvejk trankvile (kiam falis la lasta: ”Vi ambaŭ estas kanajloj, kia reganto,
 
 tia servanto”), ”aŭ vi volas tion ankoraŭ iel kompletigi, antaŭ
 
@@ -8306,7 +8093,7 @@ ol vi flugos de sur la ŝtuparo?”
 
 ĉar la severa sinjoro elĉerpiĝis jam tiom, ke lian menson
 
-eniris jam neniu konvena insulto kaj tial li eksilentis, Ôvejk
+eniris jam neniu konvena insulto kaj tial li eksilentis, Ŝvejk
 
 klarigis al si tion tiel, ke li vane atendus aldonojn.
 
@@ -8321,7 +8108,7 @@ inter la fostojn vizaĝantaŭe al la koridoro. Pri tia ŝoto ne hontus eĉ la pl
 
 Kaj malantaŭ la severa sinjoro sonis al la ŝtuparo la voĉo
 
-de Ôvejk:
+de Ŝvejk:
 
 ”Venontfoje, kiam vi venos vizite al bonedukitaj homoj,
 
@@ -8331,23 +8118,23 @@ La severa sinjoro longe promenis sub fenestroj kaj atendis
 
 la feldkuraton.
 
-Ôvejk malfermis la fenestron kaj observis lin.
+Ŝvejk malfermis la fenestron kaj observis lin.
 
 Fine la gasto ĝisatendis la feldkuraton, kiu forkondukis lin
 
 en la ĉambron kaj sidigis sur seĝon kontraŭ si.
 
-Ôvejk senvorte alportis kraĉujon kaj metis ĝin antaŭ la gaston.
+Ŝvejk senvorte alportis kraĉujon kaj metis ĝin antaŭ la gaston.
 
-”Kion vi tion faras, Ôvejk?”
+”Kion vi tion faras, Ŝvejk?”
 
 ”Obee mi raportas, sinjoro feldkurato, ke kun tiu sinjoro
 
 jam okazis ĉi tie eta malagrablaĵo pro kraĉado planken.”
 
-”Forlasu nin, Ôvejk, ni devas ion inter ni pritrakti.”
+”Forlasu nin, Ŝvejk, ni devas ion inter ni pritrakti.”
 
-Ôvejk soldatsalutis: ”Obee mi raportas, sinjoro feldkurato,
+Ŝvejk soldatsalutis: ”Obee mi raportas, sinjoro feldkurato,
 
 ke mi vin forlasas.”
 
@@ -8365,7 +8152,7 @@ La feldkurato ekĝemis.
 
 la espero. Kiel bela estas tiu vorteto ’espero’ el la triopo, kiu
 
-levas la homon eląoso de la vivo: ’kredo, espero, amo’.”
+levas la homon elĥoso de la vivo: ’kredo, espero, amo’.”
 
 ”Mi esperas, sinjoro feldkurato, ke la sumo…”
 
@@ -8402,7 +8189,7 @@ mian fidon!”
 
 la aeron. ĉi tie estas tro sufoke.
 
-Ôvejk,” li vokis en la kuirejon, ”tiu ĉi sinjoro deziras eliri en
+Ŝvejk,” li vokis en la kuirejon, ”tiu ĉi sinjoro deziras eliri en
 
 freŝan aeron.”
 
@@ -8410,9 +8197,9 @@ freŝan aeron.”
 
 ”Ripeti!” sonis la ordono, kiu estis plenumita rapide, vigle kaj kruele.
 
-”Bone, sinjoro feldkurato,” diris Ôvejk, kiam li revenis el la
+”Bone, sinjoro feldkurato,” diris Ŝvejk, kiam li revenis el la
 
-koridoro, ”ke ni finis tion kun li pli frue, ol li farus ĉi tie al ni ian eksceson. En Maleôice**94** estis gastejestro, adoranto de
+koridoro, ”ke ni finis tion kun li pli frue, ol li farus ĉi tie al ni ian eksceson. En Maleŝice**94** estis gastejestro, adoranto de
 
 Biblio, kiu al ĉio respondis per citaĵoj el la Sankta Skribo, kaj
 
@@ -8422,7 +8209,7 @@ sian filon; sed kiu lin amas, tiu punas lin ĝustatempe, mi
 
 montros al vi, interbatiĝi en mia gastejo.”
 
-”Vidu, Ôvejk, kio trafas homon, se tiu ne estimas pastron,”
+”Vidu, Ŝvejk, kio trafas homon, se tiu ne estimas pastron,”
 
 ekridetis la feldkurato, ”sankta Johano Krizostomo diris: ’Kiu
 
@@ -8447,17 +8234,17 @@ En la mondo ekzistas persistuloj, inter kiujn apartenis ankaŭ la viro jam dufoj
 
 uste kiam la vespermanĝo estis finpreparita, iu sonorigis.
 
-Ôvejk iris malfermi, post momento revenis kaj raportis: ”Li
+Ŝvejk iris malfermi, post momento revenis kaj raportis: ”Li
 
 estas ĉi tie denove, sinjoro feldkurato. Mi ŝlosis lin provizore en la banĉambro, por ke ni povu trankvile vespermanĝi.”
 
-”Vi ne faras bone, Ôvejk,” diris la feldkurato, ”gasto venas,
+”Vi ne faras bone, Ŝvejk,” diris la feldkurato, ”gasto venas,
 
 Dio venas. En iamaj tempoj oni gajigis sin ĉe festenado per
 
 bufonoj. Alkonduku lin ĉi tien, ke li nin amuzu.”
 
-Post momento Ôvejk revenis kun la persista viro, kiu morne rigardis antaŭ sin.
+Post momento Ŝvejk revenis kun la persista viro, kiu morne rigardis antaŭ sin.
 
 ”Sidiĝu,” instigis lin la feldkurato afable, ”ni ĝuste finas la
 
@@ -8467,9 +8254,9 @@ frititajn ovojn kun ŝ. Facila festenado, se homoj pruntedonas al ni monon!”
 
 ”Mi esperas, ke mi ne estas ĉi tie pro amuzo,” diris la trista viro, ”hodiaŭ mi venis ĉi tien jam la trian fojon. Mi esperas, ke nun ĉio klariĝos.”
 
-”Obee mi raportas, sinjoro feldkurato,” rimarkis Ôvejk, ”ke
+”Obee mi raportas, sinjoro feldkurato,” rimarkis Ŝvejk, ”ke
 
-li estas vera persistulo kiel certa Bouôek el Libeñ. Tiun oni
+li estas vera persistulo kiel certa Bouŝek el Libeñ. Tiun oni
 
 elĵetis el ’ĉe Æner’dekokfoje dum unu vespero, kaj li ĉiufoje
 
@@ -8494,7 +8281,7 @@ ke oni min elaŭskultu.”
 
 ”Tion oni al vi permesas,” diris la feldkurato, ”parolu, estimata sinjoro. Parolu tiel longe, kiel vi volas, kaj ni intertempe daŭrigos nian festenadon. Mi esperas, ke tio ne malhelpos
 
-al vi en via rakontado. Ôvejk, portu la manĝon sur la tablon.”
+al vi en via rakontado. Ŝvejk, portu la manĝon sur la tablon.”
 
 ”Kiel vi scias, furiozas la milito,” diris la persistulo. ”La sumon mi pruntis al vi antaŭ la milito, kaj se ĝi ne estus, mi ne
 
@@ -8502,7 +8289,7 @@ insistus pri pago. Sed mi havas malgajajn spertojn.”
 
 Li elpoŝigis notlibron kaj daŭrigis: ”Mi havas ĉion tion notita. ĉefleŭtenanto Janata ŝuldis al mi sepcent kronojn kaj
 
-aŭdacis fali ĉe Drina. Leŭtenanto Práôek falis en kaptitecon ĉe
+aŭdacis fali ĉe Drina. Leŭtenanto Práŝek falis en kaptitecon ĉe
 
 la rusa fronto kaj ŝuldas al mi ĉirkaŭ du mil kronojn. Kapitano
 
@@ -8531,9 +8318,9 @@ Li ŝovis sian notlibron sub la nazon de la feldkurato: ”Vidu:
 
 *e* LIBRO
 
-feldkurato Matyáô el Brno mortis antaŭ unu semajno en malsanulejo por izoluloj. Mi ŝiregus al mi la harojn. Li ne pagis
+feldkurato Matyáŝ el Brno mortis antaŭ unu semajno en malsanulejo por izoluloj. Mi ŝiregus al mi la harojn. Li ne pagis
 
-al mi mil okcent kronojn kaj iris en ˛oleran barakon sanktolei
+al mi mil okcent kronojn kaj iris en ĥoleran barakon sanktolei
 
 homon, kies sorto neniel lin tuŝis.”
 
@@ -8541,7 +8328,7 @@ homon, kies sorto neniel lin tuŝis.”
 
 mi iros morgaŭ sanktolei.”
 
-”Kaj ankaŭ en ˛oleran barakon,” rimarkis Ôvejk, ”vi povas
+”Kaj ankaŭ en ĥoleran barakon,” rimarkis Ŝvejk, ”vi povas
 
 kuniri por vidi, kion tio signifas oferi sin.”
 
@@ -8553,7 +8340,7 @@ tio, ke ĝi ekstermu ĉiujn miajn ŝuldantojn?”
 
 ”Kiam oni vin rekrutos kaj vi marŝos sur batalkampon,” ree
 
-rimarkis Ôvejk, ”mi kun sinjoro feldkurato servos la sanktan
+rimarkis Ŝvejk, ”mi kun sinjoro feldkurato servos la sanktan
 
 meson, ke Dio ĉiela allasu kaj unua grenado bonvolu vin dupecigi.”
 
@@ -8563,7 +8350,7 @@ feldkurato, ”mi petas vin, ke via servosoldato ne miksu sin en
 
 niajn aferojn, por ke ni povu tion tuj fini.”
 
-”Permesu, sinjoro feldkurato,” ekparolis Ôvejk, ”bonvolu
+”Permesu, sinjoro feldkurato,” ekparolis Ŝvejk, ”bonvolu
 
 vere al mi ordoni, ke mi ne miksu min en viajn aferojn, alie
 
@@ -8575,7 +8362,7 @@ propravole. Ankaŭ mi ne ŝatas ekscesojn, mi estas societama
 
 homo.”
 
-”Ôvejk, mmencas tio jam enuigi,” diris la feldkurato,
+”Ŝvejk, mmencas tio jam enuigi,” diris la feldkurato,
 
 kvazaŭ li ne rimarkus la ĉeeston de la gasto, ”mi opiniis, ke tiu
 
@@ -8585,28 +8372,23 @@ ke mi ordonu al vi ne miksi vin en la aferon, kvankam jam
 
 dufoje vi devis pri li okupiĝi. Vespere, kiam estas antaŭ mi tia
 
-grava religia ceremonio, kiam mi devas turni ĉiujn miajn sen-
-
+grava religia ceremonio, kiam mi devas turni ĉiujn miajn sensojn al Dio, li ĝenas min per ia stulta historio pri nuraj mil
 **188**
-
-
 *e* LIBRO
-
-sojn al Dio, li ĝenas min per ia stulta historio pri nuraj mil
 
 ducent kronoj, deturnas min de ekzameno de la konscienco,
 
 de Dio, kaj volas, ke mi diru al li ankoraŭfoje, ke nun mi donos al li nenion. Mi ne volas paroli kun li plu, por ke tiu ĉi
 
-sankta vespero ne estu makulita. Diru al li mem, Ôvejk: sinjoro feldkurato donos al vi nenion.”
+sankta vespero ne estu makulita. Diru al li mem, Ŝvejk: sinjoro feldkurato donos al vi nenion.”
 
-Ôvejk plenumis la ordonon, kriegante tion en la orelon de
+Ŝvejk plenumis la ordonon, kriegante tion en la orelon de
 
 la gasto.
 
 Sed la persistulo restis plu sidi.
 
-”Ôvejk,” instigis la feldkurato, ”demandu lin, kiel longe li
+”Ŝvejk,” instigis la feldkurato, ”demandu lin, kiel longe li
 
 intencas ĉi tie ankoraŭ gapi?”
 
@@ -8616,9 +8398,9 @@ obstinis la persistulo.
 
 La feldkurato leviĝis, iris al la fenestro kaj diris: ”En tia
 
-okazo mi transdonas lin al vi, Ôvejk. Traktu lin laŭplaĉe.”
+okazo mi transdonas lin al vi, Ŝvejk. Traktu lin laŭplaĉe.”
 
-”Iru, sinjoro,” diris Ôvejk, kaptinte la neagrablan gaston je
+”Iru, sinjoro,” diris Ŝvejk, kaptinte la neagrablan gaston je
 
 la ŝultro, ”ĉiu trio plaĉas al Dio.”
 
@@ -8634,37 +8416,32 @@ je la dekdua horo nokte sonis el lia loĝejo la kanto:
 
 *belulinoj. ĉiuj larmis…” *
 
-Kun li kantis ankaŭ la brava soldato Ôvejk.
+Kun li kantis ankaŭ la brava soldato Ŝvejk.
 
 
-Pri la lasta sanktoleado sopiris en la soldata hospitalo du homoj. Maljuna majoro kaj bankoficisto, rezerva oficiro. En Ka-
-
+Pri la lasta sanktoleado sopiris en la soldata hospitalo du homoj. Maljuna majoro kaj bankoficisto, rezerva oficiro. En Karpatoj ambaŭ ricevis kuglon en la ventron kaj kuŝis unu apud
 **189**
-
-
 *e* LIBRO
-
-rpatoj ambaŭ ricevis kuglon en la ventron kaj kuŝis unu apud
 
 la alia. La rezerva oficiro konsideris kiel sian devon akcepti la
 
 sakramenton de mortantoj, ĉar pri la lasta ŝmiro sopiris lia
 
-superulo. Se ankaŭ li ne igus sin sanktolei, tion li rigardis kiel rompon de la subordigo. La pia majoro agis sagace, opiniante, ke preĝo de la eklezio resanigos la malsanulon. Sed tiunokte antaŭ la lasta sanktoleado ambaŭ mortis, kaj kiam matene venis la feldkurato kun Ôvejk, ambaŭ kuŝis sub litotuko
+superulo. Se ankaŭ li ne igus sin sanktolei, tion li rigardis kiel rompon de la subordigo. La pia majoro agis sagace, opiniante, ke preĝo de la eklezio resanigos la malsanulon. Sed tiunokte antaŭ la lasta sanktoleado ambaŭ mortis, kaj kiam matene venis la feldkurato kun Ŝvejk, ambaŭ kuŝis sub litotuko
 
 kun nigriĝinta vizaĝo kiel ĉiuj, kiuj mortis pro sufokiĝo.
 
 ”Tian gloron ni faris, sinjoro feldkurato, kaj nun oni tion al
 
-ni neniigis,” koleris Ôvejk, kiam oni anoncis al ili en la kancelario, ke tiuj du bezonas jam nenion.
+ni neniigis,” koleris Ŝvejk, kiam oni anoncis al ili en la kancelario, ke tiuj du bezonas jam nenion.
 
 Kaj tio estis vero, ke ili faris gloron. Ili veturis en droŝko,
 
-Ôvejk sonorigis kaj la feldkurato tenis enmane boteleton kun
+Ŝvejk sonorigis kaj la feldkurato tenis enmane boteleton kun
 
 oleo volvitan en buŝtukon, per kiu li kun serioza mieno benis preterpasantojn, kiuj demetis siajn ĉapelojn.
 
-Estas vero, ne estis da ili multe, kvankam Ôvejk klopodis
+Estas vero, ne estis da ili multe, kvankam Ŝvejk klopodis
 
 fari per sia sonorilo teruregan bruon.
 
@@ -8674,7 +8451,7 @@ unu sidiĝis malantaŭe, post kio ĝiaj kunuloj komencis krii
 
 unuvoĉe: ”Malantaŭ la veturilo, malantaŭ la veturilo.”
 
-Kaj Ôvejk ĉe tio sonorigis, la droŝkisto vipklakis malantaŭen, en Vodiâka-strato trote kuratingis la droŝkon domzorgistino, anino de Maria-kongregacio, dumveture lasis al si beni,
+Kaj Ŝvejk ĉe tio sonorigis, la droŝkisto vipklakis malantaŭen, en Vodička-strato trote kuratingis la droŝkon domzorgistino, anino de Maria-kongregacio, dumveture lasis al si beni,
 
 krucosignis sin, poste forkraĉis: ”Ili veturas kun tiu Sinjoro
 
@@ -8682,18 +8459,13 @@ Dio kiel ĉiuj diabloj! Ftizon povus la homo ekhavi, postkurante ilin!” kaj se
 
 La voĉo de la sonorileto pleje maltrankviligis la droŝkistan
 
-ĉevalon, ŝajne memorigante ĝin pri io el la pasinto, ĉar ĝi sen-
-
+ĉevalon, ŝajne memorigante ĝin pri io el la pasinto, ĉar ĝi senĉese turnis la rigardon malantaŭen kaj de tempo al tempo
 **190**
-
-
 *e* LIBRO
-
-ĉese turnis la rigardon malantaŭen kaj de tempo al tempo
 
 faris provon danci sur la pavimo.
 
-Tio do estis tiu granda gloro, pri kiu parolis Ôvejk. Intertempe la feldkurato iris en la kancelarion por ordigi la financan flankon de la lasta sanktoleado kaj elkalkulis jam al la
+Tio do estis tiu granda gloro, pri kiu parolis Ŝvejk. Intertempe la feldkurato iris en la kancelarion por ordigi la financan flankon de la lasta sanktoleado kaj elkalkulis jam al la
 
 ĉefserĝento-kontisto, ke la armea kaso ŝuldas al li cent kvindek kronojn por la sanktigita oleo kaj vojaĝkostoj.
 
@@ -8703,7 +8475,7 @@ la feldkurato, ĉe kio tiu kelkfoje pugnobatis la tablon kaj diris: ”Ne opiniu
 
 tiuj du ne ĝisvivis la lastan sanktoleadon. Kostus tio je kvindek kronoj pli.”
 
-Intertempe Ôvejk atendis sube en la gardistejo kun boteleto
+Intertempe Ŝvejk atendis sube en la gardistejo kun boteleto
 
 da sanktigita oleo, kiu inter la soldatoj vekis veran intereson.
 
@@ -8729,14 +8501,9 @@ alian kiel fratoj. Kaj vidu lin, idioton, tuj kiam eksplodis la
 
 milito, en ĉiuj preĝejoj oni preĝas por sukceso de la armiloj
 
-kaj pri sinjoro dio parolas kiel pri estro de nia generala sta-
-
+kaj pri sinjoro dio parolas kiel pri estro de nia generala stabo, kiu tiun militon organizas kaj direktas. Kiom da entombigoj el tiu ĉi soldata hospitalo mi jam vidis! Kaj detranĉitajn
 **191**
-
-
 *e* LIBRO
-
-bo, kiu tiun militon organizas kaj direktas. Kiom da entombigoj el tiu ĉi soldata hospitalo mi jam vidis! Kaj detranĉitajn
 
 gambojn kaj manojn oni veturigas de ĉi tie po veturiloj.”
 
@@ -8746,7 +8513,7 @@ gambojn kaj manojn oni veturigas de ĉi tie po veturiloj.”
 
 tiel tio iras senĉese.”
 
-”Dum ni ne venkos,” rimarkis Ôvejk.
+”Dum ni ne venkos,” rimarkis Ŝvejk.
 
 ”Tia sentaŭgulo volus ion venki,” ekparolis kaporalo en
 
@@ -8760,7 +8527,7 @@ tion scias ĉiu kaj neniu volas fali.”
 
 ”Ankaŭ mi opinias, ke tio estas tre bela lasi sin trapiki per
 
-bajoneto,” diris Ôvejk, ”kaj ankaŭ ne estas malbona afero ricevi kuglon en la ventron kaj eĉ pli bona estas, se la homon
+bajoneto,” diris Ŝvejk, ”kaj ankaŭ ne estas malbona afero ricevi kuglon en la ventron kaj eĉ pli bona estas, se la homon
 
 dupecigas grenado, la homo rigardas, ke liaj gamboj kun la
 
@@ -8789,7 +8556,7 @@ tie eĉ dudek, mi aĉetos por tio nenion.”
 
 ”Tiuj makuloj sur la suno vere havas grandan signifon,”
 
-enmiksis sin Ôvejk, ”foje aperis tia makulo kaj ankoraŭ la saman tagon oni batregalis min en ’ĉe Banzet’ en Nusle. De tiu
+enmiksis sin Ŝvejk, ”foje aperis tia makulo kaj ankoraŭ la saman tagon oni batregalis min en ’ĉe Banzet’ en Nusle. De tiu
 
 tempo, kiam mi ien iris, mi ĉiam serĉis en la gazetaro, ĉu denove ne aperis makulo. Kaj se ĝi aperis, adiaŭ, mia kara, mi
 
@@ -8842,7 +8609,7 @@ La babilulino diris ankoraŭ kelke da similaj stultaĵoj kaj
 
 vidiĝis, ke ŝi estas decidita ne lasi la feldkuraton foriri, sed tiu tute negalante ŝin adiaŭis.
 
-”Ni veturos hejmen, Ôvejk,” li vokis en la gardistejon.
+”Ni veturos hejmen, Ŝvejk,” li vokis en la gardistejon.
 
 Dumvoje reen ili faris nenian gloron.
 
@@ -8852,11 +8619,11 @@ Dumvoje reen ili faris nenian gloron.
 
 volas savi. Fiuloj, ili havas en la kapo nur kontadon.”
 
-Vidante en la mano de Ôvejk la boteleton kun la ”sanktigita” oleo, li nubmieniĝis: ”Ni faros plej bone, Ôvejk, se per tiu
+Vidante en la mano de Ŝvejk la boteleton kun la ”sanktigita” oleo, li nubmieniĝis: ”Ni faros plej bone, Ŝvejk, se per tiu
 
 oleo vi ŝmiros miajn kaj viajn botojn.”
 
-”Mi provos ŝmiri per tio ankaŭ la seruron,” aldonis Ôvejk,
+”Mi provos ŝmiri per tio ankaŭ la seruron,” aldonis Ŝvejk,
 
 ”ĝi terure knaras, kiam vi nokte revenas hejmen”.
 
@@ -8867,36 +8634,31 @@ Tiel finiĝis la lasta sanktoleado, kiu ne okazis.
 
 *e* LIBRO
 
-14. ÔVEJK IAS SERVOSOLDATO
+14. ŜVEJK IAS SERVOSOLDATO
 
-ĈE LA ĈEFLEŬTENANTO LUKÁÔ
+ĈE LA ĈEFLEŬTENANTO LUKÁŜ
 
 **I. **
 
-La feliĉo de Ôvejk ne daŭris longe. Senkompata sorto ŝiregis la amikan rilaton inter li kaj la feldkurato. Se ĝis tiu
+La feliĉo de Ŝvejk ne daŭris longe. Senkompata sorto ŝiregis la amikan rilaton inter li kaj la feldkurato. Se ĝis tiu
 
 okazaĵo la feldkurato estis persono simpatia, tio, kion li nun
 
 faris, kapablas deŝiri de li lian simpatian aspekton.
 
-La feldkurato vendis Ôvejkon al la ĉefleŭtenanto Lukáô, aŭ,
+La feldkurato vendis Ŝvejkon al la ĉefleŭtenanto Lukáŝ, aŭ,
 
 pli bone dirite, malgajnis lin en kartludo. Tiel iam en Rusio
 
-oni vendadis servutulojn. Venis tio tiel neatendite. ĉe la ĉefleŭtenanto Lukáô estis bona kompanio kaj oni ludis ”dudek
+oni vendadis servutulojn. Venis tio tiel neatendite. ĉe la ĉefleŭtenanto Lukáŝ estis bona kompanio kaj oni ludis ”dudek
 
 unu”.
 
-La feldkurato malgajnis ĉion kaj fine diris: ”Kiom vi pruntos al mi garantie por mia servosoldato? Ega idioto kaj inte-
-
+La feldkurato malgajnis ĉion kaj fine diris: ”Kiom vi pruntos al mi garantie por mia servosoldato? Ega idioto kaj interesa figuro, io non plus ultra**97**. Ankoraŭ neniam vi havis tian servosoldaton .”
 **195**
-
-
 *e* LIBRO
 
-resa figuro, io non plus ultra**97**. Ankoraŭ neniam vi havis tian servosoldaton .”
-
-”Mi pruntos al vi cent kronojn,” proponis la ĉefleŭtenanto Lukáô. ”Se mi ne rericevos ilin postmorgaŭ, vi sendos al mi
+”Mi pruntos al vi cent kronojn,” proponis la ĉefleŭtenanto Lukáŝ. ”Se mi ne rericevos ilin postmorgaŭ, vi sendos al mi
 
 tiun raraĵon. Mia servosoldato estas tedega homo. Li senĉese ĝemas, skribas leterojn hejmen kaj krom tio ŝtelas, kion li
 
@@ -8906,7 +8668,7 @@ vidas. Mi lin jam batis, sed tio estas vana. Mi kapobatas lin
 
 dentoj, sed la ulon mi ne bonmorigis.”
 
-”Do, interkonsentite,” diris la feldkurato facilanime, ”postmorgaŭ aŭ cent kronojn aŭ Ôvejkon.”
+”Do, interkonsentite,” diris la feldkurato facilanime, ”postmorgaŭ aŭ cent kronojn aŭ Ŝvejkon.”
 
 Li malgajnis eĉ tiujn cent kronojn kaj iris triste hejmen. Li
 
@@ -8914,7 +8676,7 @@ sciis certe kaj ankaŭ neniel dubis pri tio, ke ĝis postmorgaŭ
 
 li ne havigos al si tiujn cent kronojn kaj ke li fakte mizere kaj
 
-fie Ôvejkon vendis.
+fie Ŝvejkon vendis.
 
 ”Mi povis peti ducent kronojn,” li ĉagrenis, kaj ŝanĝante la
 
@@ -8928,7 +8690,7 @@ pordo de sia loĝejo, ”kiel mi povos rigardi en liajn idiotajn
 
 bonulajn okulojn?”
 
-”Kara Ôvejk,” li diris, kiam li estis hejme, ”hodiaŭ okazis io
+”Kara Ŝvejk,” li diris, kiam li estis hejme, ”hodiaŭ okazis io
 
 neordinara. Mi havis malbonŝancon en kartludo. Mi ludis
 
@@ -8951,17 +8713,17 @@ Li eksilentis. ”Kaj fine mi malgajnis vin. Garantie por vi mi
 
 prunteprenis cent kronojn, kaj se mi ne redonos ilin ĝis postmorgaŭ, vi apartenos ne plu al mi, sed al la ĉefleŭtenanto
 
-Lukáô. Tion mi vere bedaŭras…”
+Lukáŝ. Tion mi vere bedaŭras…”
 
-”Cent kronojn mi ankoraŭ havas,” diris Ôvejk, ”mi povas
+”Cent kronojn mi ankoraŭ havas,” diris Ŝvejk, ”mi povas
 
 ilin al vi prunti.”
 
 ”Donu ilin al mi,” vigliĝis la feldkurato, ”mi forportos ilin
 
-tuj al Lukáô. Vere nevolonte mi adiaŭus vin.”
+tuj al Lukáŝ. Vere nevolonte mi adiaŭus vin.”
 
-Lukáô estis tre surprizita, kiam li denove vidis la feldkuraton.
+Lukáŝ estis tre surprizita, kiam li denove vidis la feldkuraton.
 
 ”Mi venas pagi al vi la ŝuldon,” diris la feldkurato, venke
 
@@ -8975,7 +8737,7 @@ poento pli,” li anoncis, ”mi superpoentis.”
 
 ”Dudek gajnas,” anoncis la bankiero.
 
-”Mi havas sume dek naŭ,” mallaŭte diris la feldkurato, metante en la bankon la lastajn kvardek kronojn el tiuj cent, kiujn pruntis al li Ôvejk por elaĉeti sin el la novtempa servuteco.
+”Mi havas sume dek naŭ,” mallaŭte diris la feldkurato, metante en la bankon la lastajn kvardek kronojn el tiuj cent, kiujn pruntis al li Ŝvejk por elaĉeti sin el la novtempa servuteco.
 
 Revenante hejmen la feldkurato venis al la konv, ke
 
@@ -8994,19 +8756,19 @@ meti la saman sumon en la bankon, t.e. duobligi ĝin
 
 *e* LIBRO
 
-estas fino, ke Ôvejkon povas nenio savi, ke estas antaŭdestinite, ke tiu servu ĉe la ĉefleŭtenanto Lukáô.
+estas fino, ke Ŝvejkon povas nenio savi, ke estas antaŭdestinite, ke tiu servu ĉe la ĉefleŭtenanto Lukáŝ.
 
-Kaj kiam Ôvejk al li malfermis, li diris al li: ”ĉio estas vana,
+Kaj kiam Ŝvejk al li malfermis, li diris al li: ”ĉio estas vana,
 
-Ôvejk. Kontraŭ la fatalo defendsavos sin neniu. Mi malgajnis
+Ŝvejk. Kontraŭ la fatalo defendsavos sin neniu. Mi malgajnis
 
 vin eĉ tiujn viajn cent kronojn. Mi faris ĉion, kion mi povis,
 
-sed la sorto estas pli forta ol mi. i ĵetis vin en la ungegojn de la ĉefleŭtenanto Lukáô kaj venos la tempo, kiam ni devos
+sed la sorto estas pli forta ol mi. i ĵetis vin en la ungegojn de la ĉefleŭtenanto Lukáŝ kaj venos la tempo, kiam ni devos
 
 adiaŭi unu la alian.”
 
-”Kaj ĉu en la banko estis granda sumo,” demandis Ôvejk
+”Kaj ĉu en la banko estis granda sumo,” demandis Ŝvejk
 
 trankvile, ”aŭ vi havis malofte la avantaĝon de unua ludanto?
 
@@ -9049,9 +8811,7 @@ estis tute pala kaj malfeliĉa, la kunludantoj jam sakris kaj flustris al si, ke
 
 falsa ludo, kvankam li estis unu el la plej honestaj ludantoj,
 
-kaj ili ŝutis tien kronon post krono. Jam estis tie kvincent kronoj. La gastejestro tion ne eltenis. Li havis ĝuste monon preparita por bierfarejo, li ĝin do prenis, alsidiĝis, komence ŝovis en tion po du centkronoj, poste fermetis la okulojn, tur-
-
-nis la seĝon por havi feliĉon kaj proklamis, ke li ludas pri ĉio,
+kaj ili ŝutis tien kronon post krono. Jam estis tie kvincent kronoj. La gastejestro tion ne eltenis. Li havis ĝuste monon preparita por bierfarejo, li ĝin do prenis, alsidiĝis, komence ŝovis en tion po du centkronoj, poste fermetis la okulojn, turnis la seĝon por havi feliĉon kaj proklamis, ke li ludas pri ĉio,
 
 kio estas en la banko. ’Ni ludos kun elmontritaj kartoj’, li diris. Mi ne scias, kion la maljuna Vejvoda donus por nun malgajni. ĉiuj miris, kiam li aversigis karton, montriĝis sepo kaj
 
@@ -9067,14 +8827,9 @@ La gastejestro paliĝis kiel kreto, temis pri lia lasta mono, foriris en la kuir
 
 ke ni iru sinjoron gastejestron detranĉi, ke li laŭdire pendas
 
-sur fenestra manilo. Ni lin do detranĉis, revivigis kaj oni lu-
-
+sur fenestra manilo. Ni lin do detranĉis, revivigis kaj oni ludis plu. Jam neniu havis monon, ĉio estis en la banko antaŭ
 **199**
-
-
 *e* LIBRO
-
-dis plu. Jam neniu havis monon, ĉio estis en la banko antaŭ
 
 Vejvoda, kiu nur diris: ’Malgranda, mava, banko hejmen’ kaj
 
@@ -9139,32 +8894,27 @@ mendante al si romprezistajn kasojn po dekduoj. Tion oni
 
 nomas feliĉo en kartludado.”
 
-Poste Ôvejk iris kuiri grogon kaj finiĝis tio tiel, ke la feldkurato, kiam Ôvejk nokte pene sukcesis ŝovi lin en la liton, larmis kaj eklamentis:
+Poste Ŝvejk iris kuiri grogon kaj finiĝis tio tiel, ke la feldkurato, kiam Ŝvejk nokte pene sukcesis ŝovi lin en la liton, larmis kaj eklamentis:
 
 ”Mi vendis vin, kamarado, fie vendis. Malbenu min, batu,
 
-mi ne kontraŭstaros. Mi forĵetis vin kiel viktimon. Mi ne povas rigardi en viajn okulojn. Ôiregu min, mordu, detruu. Mi
+mi ne kontraŭstaros. Mi forĵetis vin kiel viktimon. Mi ne povas rigardi en viajn okulojn. Ŝiregu min, mordu, detruu. Mi
 
 meritas nenion pli bonan. ĉu vi scias, kio mi estas?”
 
 Kaj la feldkurato, enpremante la larman vizaĝon en kapkusenon, diris mallaŭte per milda, mola voĉo: ”Mi estas senkaraktera fiulo” kaj ekdormis kiel gliro.
 
-La sekvantan tagon foriris la feldkurato frumatene, evitan-
-
+La sekvantan tagon foriris la feldkurato frumatene, evitante la rigardon de Ŝvejk, kaj revenis nur nokte kun grasa infanteriano.
 **201**
-
-
 *e* LIBRO
 
-te la rigardon de Ôvejk, kaj revenis nur nokte kun grasa infanteriano.
+”Montru al li, Ŝvejk,” li diris, denove evitante la okulojn de
 
-”Montru al li, Ôvejk,” li diris, denove evitante la okulojn de
+Ŝvejk, ”kion kaj kie ni havas, por ke li orientiĝu, kaj instruu
 
-Ôvejk, ”kion kaj kie ni havas, por ke li orientiĝu, kaj instruu
+lin, kiel kuiri grogon. Matene anoncu vin ĉe la ĉefleŭtenanto Lukáŝ.”
 
-lin, kiel kuiri grogon. Matene anoncu vin ĉe la ĉefleŭtenanto Lukáô.”
-
-Ôvejk kun la nova viro agrable pasigis la nokton, kuirante
+Ŝvejk kun la nova viro agrable pasigis la nokton, kuirante
 
 grogon. Antaŭmatene la grasa infanteriano preskaŭ ne kapablis stari sur la piedoj kaj nur zumis al si strangan konfuzaĵon
 
@@ -9176,15 +8926,15 @@ ho mont’, vi monto alta, virgulinoj belaj sur ŝoseo paŝis, sur
 
 la Monto, Blanka Monto, kampon plugas kamparano.”
 
-”Pri vi mi ne timas,” diris Ôvejk, ”kun tia talento vi restos
+”Pri vi mi ne timas,” diris Ŝvejk, ”kun tia talento vi restos
 
 ĉe la feldkurato longe.”
 
-Tiel okazis, ke tiun antaŭtagmezon la ĉefleŭtenanto Lukáô
+Tiel okazis, ke tiun antaŭtagmezon la ĉefleŭtenanto Lukáŝ
 
-unuafoje ekvidis la honestan kaj sinceran vizaĝon de la brava soldato Ôvejk, kiu al li anoncis: ”Obee mi raportas, sinjoro
+unuafoje ekvidis la honestan kaj sinceran vizaĝon de la brava soldato Ŝvejk, kiu al li anoncis: ”Obee mi raportas, sinjoro
 
-ĉefleŭtenanto, ke mi estas tiu Ôvejk, kiun sinjoro feldkurato
+ĉefleŭtenanto, ke mi estas tiu Ŝvejk, kiun sinjoro feldkurato
 
 malgajnis en kartludo.”
 
@@ -9197,13 +8947,11 @@ malgajnis en kartludo.”
 
 La establo de oficiraj servosoldatoj havas ege malnovan
 
-originon. Ôajnas, ke jam Aleksandro la Macedona havis
+originon. Ŝajnas, ke jam Aleksandro la Macedona havis
 
 sian servosoldaton. Sed certas, ke en feŭdismo plenumis tiun
 
-taskon kavaliraj solduloj. Kio estis Sanĉo Panza de Donki-
-
-˛oto? Mi miras, ke ĝis nun neniu verkis la historion de servosoldatoj. Tie ni trovus, ke duko de Almavir, malsatante ĉe
+taskon kavaliraj solduloj. Kio estis Sanĉo Panza de Donkiĥoto? Mi miras, ke ĝis nun neniu verkis la historion de servosoldatoj. Tie ni trovus, ke duko de Almavir, malsatante ĉe
 
 sieĝado de Toledo, formanĝis sian servosoldaton sen salo, pri
 
@@ -9346,7 +9094,7 @@ lia sinjoro estu vundita kaj ke ili revenu en la arieron, ien tre
 
 profunden.
 
-Panikon li nutris sisteme kun certa sekretemo. ”Ôajnas al
+Panikon li nutris sisteme kun certa sekretemo. ”Ŝajnas al
 
 mi, ke oni deinstalas telefonon,” li sciigis konfidence al unu
 
@@ -9411,15 +9159,15 @@ Ili evoluis en apartan kaston. Ilia egoismo ne konis la limojn.
 
 **III. **
 
-La ĉefleŭtenanto Lukáô prezentis tipon de aktiva oficiro en
+La ĉefleŭtenanto Lukáŝ prezentis tipon de aktiva oficiro en
 
 la kaduka aŭstra monarkio. Oficirlernejo edukis el li duvizaĝulon. En la socio li parolis germane, skribis germane,
 
-legis ĉeąjn librojn, kaj kiam li instruis en lernejo por unujaraj volontuloj, kie estis nur ĉe˛oj, li diris al ili ĉiam konfiden-ce: ”Ni estu ĉe˛oj, sed neniu devas tion scii. Ankaŭ mi estas
+legis ĉeĥjn librojn, kaj kiam li instruis en lernejo por unujaraj volontuloj, kie estis nur ĉeĥoj, li diris al ili ĉiam konfiden-ce: ”Ni estu ĉeĥoj, sed neniu devas tion scii. Ankaŭ mi estas
 
-ĉe˛o.”
+ĉeĥo.”
 
-La ĉeąn naciecon li konsideris kiel organizaĵon, kiun estas pli bone nepre eviti.
+La ĉeĥn naciecon li konsideris kiel organizaĵon, kiun estas pli bone nepre eviti.
 
 Aliflanke li estis bona homo, ne timis siajn superulojn kaj
 
@@ -9496,14 +9244,9 @@ Tion li konservis el sia karaktero de kampisto en suda Bohemio, kie li naskiĝis
 
 Se li estis justa al la soldatoj kaj ne turmentis ilin, li havis
 
-aliflanke strangan karakteran econ. Li malamis siajn servosol-
-
+aliflanke strangan karakteran econ. Li malamis siajn servosoldatojn, ĉar li havis ĉiam tiun feliĉon, ke li ricevis la plej tedan kaj la plej fian ulon.
 **209**
-
-
 *e* LIBRO
-
-datojn, ĉar li havis ĉiam tiun feliĉon, ke li ricevis la plej tedan kaj la plej fian ulon.
 
 Li vangobatis ilin, kapobatis kaj klopodis eduki ilin per admonoj kaj faroj, ne vidante en ili soldatojn. Li batalis kontraŭ
 
@@ -9517,7 +9260,7 @@ traktis tiujn bestojn ne pli malbone ol la ĉefleŭtenanto traktis siajn servist
 
 La kanarion ili turmentis per malsato, al la angura kato
 
-unu servosoldato elbatis la okulon, la grifonon ili batis ĉiupaŝe, kaj fine unu el la antaŭuloj de Ôvejk forkondukis la
+unu servosoldato elbatis la okulon, la grifonon ili batis ĉiupaŝe, kaj fine unu el la antaŭuloj de Ŝvejk forkondukis la
 
 kompatindan hundon al bestotombisto en Pankrác, kie li igis
 
@@ -9529,7 +9272,7 @@ hundo fuĝis al li dum promeno, kaj jam la sekvantan tagon
 
 li marŝis kun la kompanio al ekzercejo.
 
-Kiam Ôvejk venis raporti al Lukáô, ke li komencas la servon, la ĉefleŭtenanto Lukáô kondukis lin en la ĉambron kaj
+Kiam Ŝvejk venis raporti al Lukáŝ, ke li komencas la servon, la ĉefleŭtenanto Lukáŝ kondukis lin en la ĉambron kaj
 
 diris al li: ”Vin rekomendis sinjoro feldkurato Katz kaj mi deziras, ke vi ne faru al lia rekomendo malhonoron. Mi havis
 
@@ -9539,7 +9282,7 @@ senti la varmon de la nesto. Mi atentigas vin, ke mi estas severa kaj senindulge
 
 tiun fajron salti, eĉ se vi ne volus. Kien vi rigardas?”
 
-Ôvejk kun intereso rigardis flanken sur muron, kie pendis
+Ŝvejk kun intereso rigardis flanken sur muron, kie pendis
 
 **210**
 
@@ -9552,9 +9295,9 @@ la ĉefleŭtenanto, respondis per afabla, bonkora tono: ”Obee
 
 mi raportas, sinjoro ĉefleŭtenanto, ke tie estas harca kanario.”
 
-Kaj interrompinte tiel torenton da vortoj de la ĉefleŭtenanto, Ôvejk soldatpozis kaj eĉ ne palpebrumante, rigardis rekte en liajn okulojn.
+Kaj interrompinte tiel torenton da vortoj de la ĉefleŭtenanto, Ŝvejk soldatpozis kaj eĉ ne palpebrumante, rigardis rekte en liajn okulojn.
 
-La ĉefleŭtenanto volis diri ion akran, sed vidante la senkulpan mienon de Ôvejk, rimarkis nur: ”Sinjoro feldkurato rekomendis vin kiel egan idioton kaj mi opinias, ke li ne eraris.”
+La ĉefleŭtenanto volis diri ion akran, sed vidante la senkulpan mienon de Ŝvejk, rimarkis nur: ”Sinjoro feldkurato rekomendis vin kiel egan idioton kaj mi opinias, ke li ne eraris.”
 
 ”Obee mi raportas, sinjoro ĉefleŭtenanto, ke sinjoro feldkurato vere ne eraris. Kiam mi soldatis aktive, oni liberigis
 
@@ -9568,19 +9311,19 @@ alia mano en la dekstra, kaj kiam li marŝis kun ni al ekzercejo, li vicigis nin
 
 uf.’ ”
 
-La ĉefleŭtenanto Lukáô skuis la ŝultrojn kiel homo, kiu ne
+La ĉefleŭtenanto Lukáŝ skuis la ŝultrojn kiel homo, kiu ne
 
 scias kaj ne trovas tuj la vortojn por esprimi certan penson.
 
-Li preteriris antaŭ Ôvejk de la pordo al la kontraŭkuŝanta
+Li preteriris antaŭ Ŝvejk de la pordo al la kontraŭkuŝanta
 
-fenestro kaj denove reen, ĉe kio Ôvejk turnis la kapon dekstren aŭ maldekstren — laŭ tio, kie la ĉefleŭtenanto ĝuste
+fenestro kaj denove reen, ĉe kio Ŝvejk turnis la kapon dekstren aŭ maldekstren — laŭ tio, kie la ĉefleŭtenanto ĝuste
 
 estis — kun tiel klare senkulpa mieno, ke la ĉefleŭtenanto
 
 klinis la okulojn kaj rigardante la tapiŝon diris ion, kio neniel
 
-rilatis al la rimarko de Ôvejk pri la idiota kapitano: ”Jes, ĉe mi oni devas konservi ordon, purecon kaj al mi ne mensogi. Mi
+rilatis al la rimarko de Ŝvejk pri la idiota kapitano: ”Jes, ĉe mi oni devas konservi ordon, purecon kaj al mi ne mensogi. Mi
 
 **211**
 
@@ -9591,7 +9334,7 @@ amas honeston. Mi abomenas mensogon kaj punas ĝin senkompate, ĉu vi komprenas 
 
 ”Obee mi raportas, sinjoro ĉefleŭtenanto, ke mi komprenas. Ekzistas nenio pli malbona ol se la homo mensogas. Kiel
 
-li komencas implikiĝi, li kaptiĝas. En vilaĝo malantaŭ Pelhĝimov vivis instruisto Marek kaj tiu amindumis filinon de forstisto Ôpera, kiu sendis al li averton, ke se Marek rendevuos
+li komencas implikiĝi, li kaptiĝas. En vilaĝo malantaŭ Pelhĝimov vivis instruisto Marek kaj tiu amindumis filinon de forstisto Ŝpera, kiu sendis al li averton, ke se Marek rendevuos
 
 kun la knabino en arbaro, ke li enpafos al li porkharojn kun
 
@@ -9613,9 +9356,9 @@ kaj sentas sin kiel novnaskito, kiam li ekkuŝas kaj povas diri:
 
 ’Ankaŭ hodiaŭ mi estis denove honesta.’ ”
 
-Dum tiu parolo la ĉefleŭtenanto Lukáô sidis jam longe sur
+Dum tiu parolo la ĉefleŭtenanto Lukáŝ sidis jam longe sur
 
-seĝo rigardante la botojn de Ôvejk kaj pensis: ”Dio mia, ja
+seĝo rigardante la botojn de Ŝvejk kaj pensis: ”Dio mia, ja
 
 **212**
 
@@ -9628,7 +9371,7 @@ kuŝas nur en la formo, per kiu mi ilin prezentas.”
 
 Tamen, ne volante perdi sian aŭtoritaton, li diris, kiam
 
-Ôvejk finis:
+Ŝvejk finis:
 
 ”ĉe mi vi devas purigi viajn botojn, havi vian uniformon en
 
@@ -9636,7 +9379,7 @@ ordo, butonojn bone alkudritajn kaj fari impreson de soldato kaj ne ia civila st
 
 havis bataleman mienon kaj tiu fine ŝtelis mian paradan uniformon kaj vendis ĝin en ’Judoj’**104. **”
 
-Li eksilentis kaj daŭrigis, klarigante al Ôvejk ĉiujn liajn devojn, ĉe kio li ne forgesis emfazi ĉefe tion, ke Ôvejk devas esti
+Li eksilentis kaj daŭrigis, klarigante al Ŝvejk ĉiujn liajn devojn, ĉe kio li ne forgesis emfazi ĉefe tion, ke Ŝvejk devas esti
 
 fidela, nenie paroli pri tio, kio okazas hejme.
 
@@ -9656,7 +9399,7 @@ ankoraŭ diris: ’Dio donu bonan matenon.’ Mi scias, kio decas
 
 kaj konvenas, se ie dormas damo.”
 
-”Bone, Ôvejk, al la damoj ni devas ĉiam konservi neordinaran takton,” diris la ĉefleŭtenanto, ricevante pli bonan humoron, ĉar la parolo transiris al afero, kiu okupis lian liberan
+”Bone, Ŝvejk, al la damoj ni devas ĉiam konservi neordinaran takton,” diris la ĉefleŭtenanto, ricevante pli bonan humoron, ĉar la parolo transiris al afero, kiu okupis lian liberan
 
 104 iama juda teritorio (getto) en Prago, nomata ”En judoj”. i estis malkonstruita, sur ĝia loko estas nun praga kvartalo Josefov
 
@@ -9707,16 +9450,12 @@ la penso, ke la ĉefleŭtenanto havas krom ŝi proksimume dudek aliajn amatinojn
 
 de la kulturita masklo en la uniformo.
 
-La ĉefleŭtenanto Lukáô ankaŭ abunde korespondis, havis
+La ĉefleŭtenanto Lukáŝ ankaŭ abunde korespondis, havis
 
 albumon de siaj amatinoj kaj kolekton de diversaj relikvoj, ĉar
 
-en la lastaj du jaroj li inklinis al fetiĉismo. Li havis tiel kelke da diversaj virinaj ŝtrumpoligiloj, kvar ĉarme broditajn viri-214
-
-
+en la lastaj du jaroj li inklinis al fetiĉismo. Li havis tiel kelke da diversaj virinaj ŝtrumpoligiloj, kvar ĉarme broditajn virinajn kalsonetojn, tri travideblajn, fajnajn kaj maldiketajn damajn ĉemizetojn kaj batistajn tuketojn, eĉ unu korseton kaj
 *e* LIBRO
-
-najn kalsonetojn, tri travideblajn, fajnajn kaj maldiketajn damajn ĉemizetojn kaj batistajn tuketojn, eĉ unu korseton kaj
 
 kelke da ŝtrumpoj.
 
@@ -9734,9 +9473,9 @@ anguran katon li foriris, ne forgesante ankoraŭ ĉe la pordo
 
 diri kelke da vortoj pri honesto kaj ordo.
 
-Post lia foriro Ôvejk faris en ĉio en la loĝejo la plej bonan
+Post lia foriro Ŝvejk faris en ĉio en la loĝejo la plej bonan
 
-ordon, tiel ke kiam la ĉefleŭtenanto Lukáô revenis nokte hejmen, Ôvejk povis al li anonci:
+ordon, tiel ke kiam la ĉefleŭtenanto Lukáŝ revenis nokte hejmen, Ŝvejk povis al li anonci:
 
 ”Obee mi raportas, sinjoro ĉefleŭtenanto, ke ĉio estas en
 
@@ -9775,19 +9514,19 @@ atendis vin, kiel vi decidos, kion al ĝi, fava fibesto, pro tio
 
 fari.”
 
-Rakontante tion, Ôvejk rigardis en la okulojn de la ĉefleŭtenanto tiel sincere, ke tiu, alpaŝinte al li komence kun certa
+Rakontante tion, Ŝvejk rigardis en la okulojn de la ĉefleŭtenanto tiel sincere, ke tiu, alpaŝinte al li komence kun certa
 
 kruda intenco, depaŝis de li, eksidis sur seĝon kaj demandis:
 
-”Aŭdu, Ôvejk, ĉu vi vere estas tia dia bruto?”
+”Aŭdu, Ŝvejk, ĉu vi vere estas tia dia bruto?”
 
-”Obee mi raportas, sinjoro ĉefleŭtenanto, ke mi estas!” respondis Ôvejk solene. ”Jam de mia naskiĝo mi havas tian malbonŝancon. ĉiam mi volas ion korekti, fari bone, kaj neniam
+”Obee mi raportas, sinjoro ĉefleŭtenanto, ke mi estas!” respondis Ŝvejk solene. ”Jam de mia naskiĝo mi havas tian malbonŝancon. ĉiam mi volas ion korekti, fari bone, kaj neniam
 
 rezultas el tio io alia ol malagrablaĵo por mi kaj la ĉirkaŭuloj.
 
 Mi vere volis tiujn du konatigi, ke ili komprenu unu la alian,
 
-kaj ne estas mia kulpo, ke tiu fibesto ĝin forvoris kaj malebligis tion. Antaŭ jaroj en la domo ’ĉe Ôtupart’ kato forvoris eĉ
+kaj ne estas mia kulpo, ke tiu fibesto ĝin forvoris kaj malebligis tion. Antaŭ jaroj en la domo ’ĉe Ŝtupart’ kato forvoris eĉ
 
 papagon, ĉar tiu mokis ĝin kaj miaŭis kiel ĝi. Sed la katoj havas fortikan vivon. Se vi ordonos, sinjoro ĉefleŭtenanto, ke mi
 
@@ -9795,7 +9534,7 @@ papagon, ĉar tiu mokis ĝin kaj miaŭis kiel ĝi. Sed la katoj havas fortikan v
 
 fosto, alie ĝi ne finiĝos.”
 
-Kaj Ôvejk kun la plej senkulpa vizaĝo kaj afabla, bonula
+Kaj Ŝvejk kun la plej senkulpa vizaĝo kaj afabla, bonula
 
 rideto klarigis al la ĉefleŭtenanto, kiel oni ekzekutas katojn,
 
@@ -9803,7 +9542,7 @@ kio laŭ la enhavo alkondukus bestoprotektan societon certe
 
 en frenezulejon.
 
-ĉe tio li montris fakajn sciojn, ke la ĉefleŭtenanto Lukáô,
+ĉe tio li montris fakajn sciojn, ke la ĉefleŭtenanto Lukáŝ,
 
 forgesante sian koleron, demandis:
 
@@ -9811,7 +9550,7 @@ forgesante sian koleron, demandis:
 
 por bestoj?”
 
-”Pleje mi amas hundojn,” diris Ôvejk, ”ĉar tio estas profita negoco por tiu, kiu scias, kiel ilin vendi. Mi tion ne sciis, ĉar mi estis ĉiam honesta, sed malgraŭ tio ofte venis al mi homoj,
+”Pleje mi amas hundojn,” diris Ŝvejk, ”ĉar tio estas profita negoco por tiu, kiu scias, kiel ilin vendi. Mi tion ne sciis, ĉar mi estis ĉiam honesta, sed malgraŭ tio ofte venis al mi homoj,
 
 **216**
 
@@ -9820,13 +9559,13 @@ por bestoj?”
 
 laŭdire ke mi vendis al ili kriplulon anstataŭ pursanga kaj
 
-sana hundo, kvazaŭ ĉiuj hundoj devus esti pursangaj kaj sanaj. Kaj ĉiu tuj volis ĝian genealogion, tial mi devis genealogiojn presigi kaj hundaĉon, naskitan ie en brikejo de Koôí-
+sana hundo, kvazaŭ ĉiuj hundoj devus esti pursangaj kaj sanaj. Kaj ĉiu tuj volis ĝian genealogion, tial mi devis genealogiojn presigi kaj hundaĉon, naskitan ie en brikejo de Koŝí-
 
 ĝe**105**, prezenti kiel la plej pursangan beston-nobelulon el ba-vara hundejo de Armin von Barheim. Kaj vere, la homoj tuj
 
 ĝojis, ke tio tiel bone finiĝis, ke ili havas hejme pursangan
 
-beston. Mi povis prezenti al ili ekzemple ŝpicon el Vrôovice
+beston. Mi povis prezenti al ili ekzemple ŝpicon el Vrŝovice
 
 kiel vertagon, kaj ili nur miris, kial tia rara hundo, kiu deveneas de Germanio, estas vila kaj ne havas kurbajn piedojn.
 
@@ -9854,7 +9593,7 @@ kun sia sinjoro ĝis Moravio kaj de tiu tempo mi ĝin ne vidis.”
 
 La ĉefleŭtenanton komencis tre interesi tiu ĉi prelego pri
 
-hundoj kaj tiel Ôvejk povis sen obstakloj daŭrigi:
+hundoj kaj tiel Ŝvejk povis sen obstakloj daŭrigi:
 
 ”La hundoj mem ne povas kolorigi siajn harojn, kiel faras
 
@@ -9909,16 +9648,10 @@ vilao knabetoj ĝuste ludis indianojn, tiuj ĝin kaptis, elŝiris
 
 lastan baton. ŝi volas do aĉeti novan papagon, bonedukitan,
 
-ne maldecan, kiu scias nur sakri. Kion fari, se hejme mi havis neniun papagon kaj sciis pri neniu. Mi posedis nur dan-
-
+ne maldecan, kiu scias nur sakri. Kion fari, se hejme mi havis neniun papagon kaj sciis pri neniu. Mi posedis nur danĝeran buldogon, tute blindan. Mi devis do, sinjoro ĉefleŭtenanto, paroli al tiu sinjorino de la kvara horo posttagmeze ĝis
 106 vd. noton XX sur paĝo YY
-
 **218**
-
-
 *e* LIBRO
-
-ĝeran buldogon, tute blindan. Mi devis do, sinjoro ĉefleŭtenanto, paroli al tiu sinjorino de la kvara horo posttagmeze ĝis
 
 la sepa vespere, antaŭ ol ŝi aĉetis tiun blindan buldogon anstataŭ papago. Tio estis pli komplika ol iu diplomata situacio,
 
@@ -9956,15 +9689,15 @@ San-Bernarda hundo! Grifono estas ankoraŭ pli inteligenta ol
 
 foksteriero. Mi konis iun…”
 
-La ĉefleŭtenanto Lukáô ekrigardis sian poŝhorloĝon kaj
+La ĉefleŭtenanto Lukáŝ ekrigardis sian poŝhorloĝon kaj
 
-interrompis la parolon de Ôvejk:
+interrompis la parolon de Ŝvejk:
 
 ”Estas jam malfrue, mi devas iri dormi. Morgaŭ mi denove havas deĵoron, vi povas do dediĉi la tutan tagon al tio, ke
 
 vi trovu por mi grifonon.”
 
-Li iris dormi kaj Ôvejk ekkuŝis sur la sofon en la kuirejo kaj
+Li iris dormi kaj Ŝvejk ekkuŝis sur la sofon en la kuirejo kaj
 
 **219**
 
@@ -9975,7 +9708,7 @@ ankoraŭ legis gazeton, kiun la ĉefleŭtenanto kunportis el la
 
 kazerno.
 
-”Jen vidu,” diris Ôvejk al si mem, sekvante kun intereso la
+”Jen vidu,” diris Ŝvejk al si mem, sekvante kun intereso la
 
 resumon de ĉiutagaj okazintaĵoj, ”la sultano honoris la imperiestron Vilhelmo per milita medalo, kaj mi ne havas ĝis nun
 
@@ -9983,7 +9716,7 @@ eĉ la malgrandan arĝentan.”
 
 Li ekpensis kaj eksaltis: ”Preskaŭ mi forgesis…”
 
-Ôvejk eniris la ĉambron de la ĉefleŭtenanto, kiu jam profunde dormis, kaj vekis lin:
+Ŝvejk eniris la ĉambron de la ĉefleŭtenanto, kiu jam profunde dormis, kaj vekis lin:
 
 ”Obee mi raportas, sinjoro ĉefleŭtenanto, ke mi havas nenian ordonon koncerne la katon.”
 
@@ -9993,7 +9726,7 @@ la alia flanko, ekmurmuris: ”Tri tagojn ne forlasi la kazernon!”
 
 kaj daŭrigis la dormon.
 
-Ôvejk senbrue foriris el la ĉambro, eltiris la kompatindan
+Ŝvejk senbrue foriris el la ĉambro, eltiris la kompatindan
 
 katon el sub la sofo kaj diris al ĝi: ”Vi havas tritagan malpermeson forlasi la kazernon, formarŝi!”
 
@@ -10006,25 +9739,25 @@ Kaj la angura kato ree enrampis sub la sofon.
 
 **IV. **
 
-Ôvejk ĝuste faris preparojn por iri serĉi grifonon, kiam sonorigis juna damo kaj deziris paroli kun la ĉefleŭtenanto Lukáô. Apud ŝi kuŝis du pezaj vojaĝkofroj kaj Ôvejk ankoraŭ ekvidis kaskedon de portisto, malsupreniranta de sur
+Ŝvejk ĝuste faris preparojn por iri serĉi grifonon, kiam sonorigis juna damo kaj deziris paroli kun la ĉefleŭtenanto Lukáŝ. Apud ŝi kuŝis du pezaj vojaĝkofroj kaj Ŝvejk ankoraŭ ekvidis kaskedon de portisto, malsupreniranta de sur
 
 la ŝtuparo.
 
-”Li ne estas hejme,” diris Ôvejk bruske, sed la juna damo
+”Li ne estas hejme,” diris Ŝvejk bruske, sed la juna damo
 
-estis jam en la antaŭĉambro kaj kategorie ordonis al Ôvejk:
+estis jam en la antaŭĉambro kaj kategorie ordonis al Ŝvejk:
 
 ”Forportu la kofrojn en la ĉambron!”
 
 ”Tio ne eblas sen permeso de sinjoro ĉefleŭtenanto,” diris
 
-Ôvejk, ”sinjoro ĉefleŭtenanto ordonis, ke mi neniam faru ion
+Ŝvejk, ”sinjoro ĉefleŭtenanto ordonis, ke mi neniam faru ion
 
 sen lia scio.”
 
 ”Vi freneziĝis,” ekkriis la juna damo, ”mi alveturis al sinjoro ĉefleŭtenanto vizite.”
 
-”Pri tio mi scias tute nenion,” respondis Ôvejk, ”sinjoro ĉefleŭtenanto deĵoras, revenos nur nokte kaj mi ricevis ordonon
+”Pri tio mi scias tute nenion,” respondis Ŝvejk, ”sinjoro ĉefleŭtenanto deĵoras, revenos nur nokte kaj mi ricevis ordonon
 
 trovi grifonon. Pri iaj kofroj aŭ pri ia damo mi scias nenion.
 
@@ -10034,11 +9767,11 @@ mi estas nenio anoncite kaj fremdan personon, kiun mi ne
 
 konas, mi ne povas lasi ĉi tie en la loĝejo. ĉe ni oni foje lasis
 
-homon ĉe sukeraĵisto Bêlâickë kaj tiu elrabis vestoŝrankon kaj
+homon ĉe sukeraĵisto Bělčickë kaj tiu elrabis vestoŝrankon kaj
 
 forkuris.
 
-Per tio mi ne pensas pri vi ion malbonan,” daŭrigis Ôvejk
+Per tio mi ne pensas pri vi ion malbonan,” daŭrigis Ŝvejk
 
 vidante, ke la juna damo mienas senespere kaj ploras, ”sed ĉi
 
@@ -10046,14 +9779,9 @@ tie vi nepre ne povas resti, tion vi certe rekonas, ĉar al mi
 
 estas konfidita la tuta loĝejo kaj mi respondas pri ĉiu bagatelo. Tial mi petas vin ankoraŭfoje tre afable, ke vi superflue
 
-ne klopodu. Dum mi ne ricevos ordonon de sinjoro ĉefleŭte-
-
+ne klopodu. Dum mi ne ricevos ordonon de sinjoro ĉefleŭtenanto, mi ne konas eĉ mian fraton. Mi vere bedaŭras, ke mi
 **221**
-
-
 *e* LIBRO
-
-nanto, mi ne konas eĉ mian fraton. Mi vere bedaŭras, ke mi
 
 devas tiel kun vi paroli, sed en la armeo devas esti ordo.”
 
@@ -10067,7 +9795,7 @@ retikulo vizitkarton, krajone skribis kelke da linioj, metis en
 
 vi havas kvin kronojn trinkmone.”
 
-”Vana klopodo,” respondis Ôvejk, ofendita per obstino de
+”Vana klopodo,” respondis Ŝvejk, ofendita per obstino de
 
 la neatendata gasto, ”lasu al vi tiujn kvin kronojn, ili estas ĉi
 
@@ -10077,11 +9805,11 @@ Post tiuj vortoj li entiris la kofrojn en la antaŭĉambron, kaj
 
 tintante per ŝlosiloj kiel kastela pordisto, diris signifoplene ĉe la pordo: ”Ni ŝlosas.”
 
-La juna damo senespere eliris en la koridoron, Ôvejk ŝlosis
+La juna damo senespere eliris en la koridoron, Ŝvejk ŝlosis
 
 la pordon kaj iris kiel unua. La vizitantino paŝetis malantaŭ
 
-li kiel hundeto kaj atingis lin nur, kiam Ôvejk eniris tabakvendejon por aĉeti al si cigaredojn.
+li kiel hundeto kaj atingis lin nur, kiam Ŝvejk eniris tabakvendejon por aĉeti al si cigaredojn.
 
 Nun ŝi paŝis apud li kaj klopodis ligi la konversacion:
 
@@ -10124,40 +9852,34 @@ Per tio estis la konversacio por longa tempo interrompita,
 
 ”Kaj ĉu vi lin trovos?”
 
-”Mi jam diris, ke mi ne scias,” respondis Ôvejk, ”mi miras,
+”Mi jam diris, ke mi ne scias,” respondis Ŝvejk, ”mi miras,
 
 ke la homoj povas esti tiel scivolaj kaj senĉese demandas pri
 
 la sama afero. Tio estas la sama, kvazaŭ mi haltigus surstrate ĉiun duan homon kaj demandus lin pri la hodiaŭa dato.”
 
-Per tio la provo pri konversacio kun Ôvejk definitive finiĝis
+Per tio la provo pri konversacio kun Ŝvejk definitive finiĝis
 
 kaj plua vojo al la kazerno pasis jam en absoluta silento. Nur
 
-kiam ili staris jam ĉe la kazerno, Ôvejk instigis la junan damon
+kiam ili staris jam ĉe la kazerno, Ŝvejk instigis la junan damon
 
 atendi kaj komencis interparoli kun soldatoj ĉe la kazerna
 
 pordego pri la milito, el kio la juna damo devis havi grandegan ĝojon, ĉar ŝi nervoze paŝis tien kaj reen sur trotuaro kaj
 
-mienis tre malfeliĉe, vidante, ke Ôvejk daŭrigas siajn eksplikojn kun same stulta aspekto, kiun eblis vidi ankaŭ sur fotografaĵo publikigita tiutempe en la ”Kroniko de la mondmilito” **107**: ”La aŭstra kronprinco parolas kun du aviadistoj, kiuj depafis rusan aeroplanon.”
+mienis tre malfeliĉe, vidante, ke Ŝvejk daŭrigas siajn eksplikojn kun same stulta aspekto, kiun eblis vidi ankaŭ sur fotografaĵo publikigita tiutempe en la ”Kroniko de la mondmilito” **107**: ”La aŭstra kronprinco parolas kun du aviadistoj, kiuj depafis rusan aeroplanon.”
 
-Ôvejk sidiĝis sur benkon ĉe la pordego kaj rakontis, ke en
+Ŝvejk sidiĝis sur benkon ĉe la pordego kaj rakontis, ke en
 
 la karpata batalfronto atakoj de la soldataro malsukcesis, sed
 
-ke aliflanke komandanto de Przemyôl, generalo Kusmanek,
+ke aliflanke komandanto de Przemyŝl, generalo Kusmanek,
 
-alveturis Kievon, ke en Serbio ni postlasis dek unu apogpunk-
-
+alveturis Kievon, ke en Serbio ni postlasis dek unu apogpunktojn kaj ke la serboj ne kapablos longe postkuri niajn soldatojn.
 107 semajna bildrevuo, aperanta en Prago ekde aŭtuno 1914
-
 **223**
-
-
 *e* LIBRO
-
-tojn kaj ke la serboj ne kapablos longe postkuri niajn soldatojn.
 
 Poste li komencis kritiki unuopajn konatajn batalojn kaj
 
@@ -10167,7 +9889,7 @@ Satiĝinte per tiaj paroloj li trovis konvena eliri eksteren kaj
 
 al la senespera damo diri, ke li venos tuj, ke ŝi foriru nenien,
 
-kaj li iris supren en kancelarion, kie li trovis la ĉefleŭtenanton Lukáô, kiu ĝuste klarigadis al leŭtenanto ian skemon de
+kaj li iris supren en kancelarion, kie li trovis la ĉefleŭtenanton Lukáŝ, kiu ĝuste klarigadis al leŭtenanto ian skemon de
 
 tranĉeoj kaj riproĉis al li, ke tiu ne scias desegni kaj ne havas
 
@@ -10191,7 +9913,7 @@ Kaj la rezerva leŭtenanto, en civila vivo kasisto de banko,
 
 staris super tiuj planoj tute senespera, komprenis nenion kaj
 
-vere elspiris, kiam Ôvejk alpaŝis al la ĉefleŭtenanto:
+vere elspiris, kiam Ŝvejk alpaŝis al la ĉefleŭtenanto:
 
 ”Obee mi raportas, sinjoro ĉefleŭtenanto, ke ia damo sendas al vi tiun ĉi leteron kaj atendas la respondon.” ĉe tio li
 
@@ -10210,9 +9932,9 @@ impreson.
 
 resti ĉe vi vizite kelke da tagoj. Via servosoldato estas granda bruto. Mi estas malfeliĉa. Via Katarinja.”
 
-La ĉefleŭtenanto Lukáô ekĝemis, forkondukis Ôvejkon en
+La ĉefleŭtenanto Lukáŝ ekĝemis, forkondukis Ŝvejkon en
 
-apudan senhoman kancelarion, fermis la pordon kaj komencis paŝi inter tabloj. Kiam li fine haltis ĉe Ôvejk, li diris: ”Tiu damo skribas, ke vi estas bruto. Kion vi al ŝi faris?”
+apudan senhoman kancelarion, fermis la pordon kaj komencis paŝi inter tabloj. Kiam li fine haltis ĉe Ŝvejk, li diris: ”Tiu damo skribas, ke vi estas bruto. Kion vi al ŝi faris?”
 
 ”Mi faris al ŝi nenion, obee mi raportas, sinjoro ĉefleŭtenanto, mi kondutis tre dece, sed ŝi intencis ĉe vi tuj enloĝiĝi.
 
@@ -10222,13 +9944,13 @@ loĝejo. Eĉ, ŝi alveturis kun du kofroj kiel hejmen.”
 
 La ĉefleŭtenanto ankoraŭfoje laŭte ekĝemis, kion ripetis
 
-post li ankaŭ Ôvejk.
+post li ankaŭ Ŝvejk.
 
 ”Kion?” ekkriis la ĉefleŭtenanto minace.
 
-”Obee mi raportas, sinjoro ĉefleŭtenanto, ke tio estas malfacila kazo. Antaŭ du jaroj en Vojtêôská-strato enloĝiĝis fraŭlino ĉe certa tapetisto, li ne sukcesis elpeli ŝin el la loĝejo kaj devis veneni ŝin eĉ sin per gaso, kaj la ŝerco finiĝis. Kun ulinoj venas problemoj. Mi konas ilin.”
+”Obee mi raportas, sinjoro ĉefleŭtenanto, ke tio estas malfacila kazo. Antaŭ du jaroj en Vojtěŝská-strato enloĝiĝis fraŭlino ĉe certa tapetisto, li ne sukcesis elpeli ŝin el la loĝejo kaj devis veneni ŝin eĉ sin per gaso, kaj la ŝerco finiĝis. Kun ulinoj venas problemoj. Mi konas ilin.”
 
-”Malfacila kazo,” ripetis la ĉefleŭtenanto post Ôvejk, kaj
+”Malfacila kazo,” ripetis la ĉefleŭtenanto post Ŝvejk, kaj
 
 ankoraŭ neniam li diris tian nudan veron. La kara Henriko
 
@@ -10257,7 +9979,7 @@ ke li fine sidiĝis ĉe la tablo, prenis koverton, paperon kaj skribis sur ofica
 
 venos je la deka. Mi petas, ke vi sentu vin ĉe mi kiel en via
 
-hejmo. Koncerne mian servosoldaton Ôvejk, mi donis al li jam
+hejmo. Koncerne mian servosoldaton Ŝvejk, mi donis al li jam
 
 ordonojn, ke li kontentigu vin ĉiuflanke. Via Henriko.”
 
@@ -10275,7 +9997,7 @@ povas iri kaj mi metas ankoraŭfoje al via koro, ke vi devas al
 
 ŝi fari, kion vi vidos en ŝiaj okuloj.”
 
-La juna damo perdis jam ĉian esperon revidi Ôvejkon, kaj
+La juna damo perdis jam ĉian esperon revidi Ŝvejkon, kaj
 
 tial ŝi estis ege surprizita, vidante, ke li eliras el la kazerno kaj celas al ŝi kun letero.
 
@@ -10289,18 +10011,13 @@ sinjoro ĉefleŭtenanto cent kronojn, sed el tiu sumo mi devas
 
 aĉeti tri botelojn da vino kaj skatoleton da cigaredoj Memphis.”
 
-Kiam ŝi tralegis la leteron, revenis ŝia rezoluteco, kiu manifestiĝis en ordono, ke Ôvejk mendu fiakron, kaj kiam tio es-
-
+Kiam ŝi tralegis la leteron, revenis ŝia rezoluteco, kiu manifestiĝis en ordono, ke Ŝvejk mendu fiakron, kaj kiam tio estis plenumita, ŝi ordonis al li sidiĝi ĉe la fiakristo sur la koĉerbenkon.
 **226**
-
-
 *e* LIBRO
-
-tis plenumita, ŝi ordonis al li sidiĝi ĉe la fiakristo sur la koĉerbenkon.
 
 Ili veturis hejmen. Kiam ili estis en la loĝejo, ŝi eminente
 
-ludis la rolon de la dommastrino. Ôvejk devis transporti la
+ludis la rolon de la dommastrino. Ŝvejk devis transporti la
 
 kofrojn en la dormoĉambron, sur la korto senpolvigi tapiŝojn.
 
@@ -10308,13 +10025,13 @@ Eta araneaĵo malantaŭ la spegulo ege ŝlerigis.
 
 ĉio ŝajnis atesti pri tio, ke ŝi intencas fortikiĝi en tiu ĉi batalakirita pozicio por ege longa tempo.
 
-Ôvejk ŝvitis. Kiam li senpolvigis tapiŝojn, ŝi ricevis ideon, ke
+Ŝvejk ŝvitis. Kiam li senpolvigis tapiŝojn, ŝi ricevis ideon, ke
 
 li devas demeti kaj senpolvigi la kurtenojn. Poste li ricevis
 
 ordonon lavpurigi fenestrojn en la gastoĉambro kaj en la kuirejo. Sekve ŝi komencis transloki la meblaron kion ŝi faris tre
 
-nervoze, kaj kiam Ôvejk transtiris ĉiujn meblopecojn el unu
+nervoze, kaj kiam Ŝvejk transtiris ĉiujn meblopecojn el unu
 
 angulo en la alian, la rezulto al ŝi ne plaĉis kaj ŝi denove kombinis kaj elpensadis novajn aranĝojn.
 
@@ -10332,22 +10049,22 @@ al la lito kaj ke tiu ĉi objekto vekas ĉe ŝi voluptan tremetadon
 
 de nazloboj.
 
-Poste ŝi sendis Ôvejkon por tagmanĝo kaj vino. Kaj antaŭ
+Poste ŝi sendis Ŝvejkon por tagmanĝo kaj vino. Kaj antaŭ
 
 ol li revenis, ŝi transvestis sin en travideblan matenan robon,
 
 kiu faris ŝin neordinare alloga kaj amorveka.
 
-ĉe la tagmanĝo ŝi eltrinkis botelon da vino, elfumis multe da cigaredoj kaj kuŝiĝis en la liton, dum Ôvejk en la kuirejo ĝuis soldatpanon, trempante ĝin en glaso kun dolĉa likvoro.
+ĉe la tagmanĝo ŝi eltrinkis botelon da vino, elfumis multe da cigaredoj kaj kuŝiĝis en la liton, dum Ŝvejk en la kuirejo ĝuis soldatpanon, trempante ĝin en glaso kun dolĉa likvoro.
 
-”Ôvejk,” eksonis el la dormoĉambro, ”Ôvejk!”
+”Ŝvejk,” eksonis el la dormoĉambro, ”Ŝvejk!”
 
 **227**
 
 
 *e* LIBRO
 
-Ôvejk malfermis la pordon kaj vidis la junan damon en ĉarma pozicio sur kusenetoj.
+Ŝvejk malfermis la pordon kaj vidis la junan damon en ĉarma pozicio sur kusenetoj.
 
 ”Eniru!”
 
@@ -10357,15 +10074,15 @@ Forŝovante la delikatan ŝtofon, kiu vualis kaj kaŝis ĉion, ŝi
 
 diris severe: ”Demetu viajn botojn kaj pantalonon. Montru…”
 
-Tiel okazis, ke la brava soldato Ôvejk povis anonci al la ĉefleŭtenanto, kiam tiu revenis el la kazerno: ”Obee mi raportas, sinjoro ĉefleŭtenanto, ke mi plenumis ĉiujn dezirojn de
+Tiel okazis, ke la brava soldato Ŝvejk povis anonci al la ĉefleŭtenanto, kiam tiu revenis el la kazerno: ”Obee mi raportas, sinjoro ĉefleŭtenanto, ke mi plenumis ĉiujn dezirojn de
 
 la sinjorina moŝto kaj priservis ŝin zorge laŭ via ordono.”
 
-”Mi dankas vin, Ôvejk,” diris la ĉefleŭtenanto, ”ĉu ŝi havis
+”Mi dankas vin, Ŝvejk,” diris la ĉefleŭtenanto, ”ĉu ŝi havis
 
 multe da deziroj?”
 
-”Proksimume ses,” respondis Ôvejk, ”post tiu rajdado ŝi
+”Proksimume ses,” respondis Ŝvejk, ”post tiu rajdado ŝi
 
 dormas nun kiel mortigita. Mi faris al ŝi ĉion, kion mi vidis en
 
@@ -10384,15 +10101,15 @@ kaj Raba staris en pluvo de grenadoj kaj grandkalibraj
 
 kanonoj ŝiris la tutajn kompaniojn, enterigante ilin en Karpatoj kaj ĉe la horizonto de ĉiuj batalkampoj brulis incendioj de
 
-vilaĝoj kaj urboj, la ĉefleŭtenanto Lukáô kun Ôvejk travivadis
+vilaĝoj kaj urboj, la ĉefleŭtenanto Lukáŝ kun Ŝvejk travivadis
 
 malagrablan historion kun damo, kiu forkuris de sia edzo kaj
 
 nun kondutis kiel dommastrino.
 
-Kiam ŝi foriris promeni, la ĉefleŭtenanto Lukáô aranĝis militan konsiliĝon kun Ôvejk, kiel sin de ŝi liberigi.
+Kiam ŝi foriris promeni, la ĉefleŭtenanto Lukáŝ aranĝis militan konsiliĝon kun Ŝvejk, kiel sin de ŝi liberigi.
 
-”Plej bone estus, sinjoro ĉefleŭtenanto,” diris Ôvejk, ”se tiu
+”Plej bone estus, sinjoro ĉefleŭtenanto,” diris Ŝvejk, ”se tiu
 
 ŝia edzo, de kiu ŝi forkuris kaj kiu ŝin serĉas — kiel laŭ viaj
 
@@ -10400,7 +10117,7 @@ vortoj oni skribas en la letero, kiun mi al vi alportis — scius
 
 pri tio, kie ŝi estas, por ke li por ŝi alveturu. Sendi al li telegramon, ke ŝi troviĝas ĉe vi kaj ke li povas ŝin depreni. En
 
-Vôenory okazis pasintjare io simila en unu vilao. Sed tiam
+Vŝenory okazis pasintjare io simila en unu vilao. Sed tiam
 
 sendis telegramon al la edzo la ulino mem, tiu por ŝi alveturis kaj vangobatis ŝin eĉ ŝian amanton. Ambaŭ tiu viroj estis
 
@@ -10412,7 +10129,7 @@ bonan servon. Se tamen falos kelke da vangobatoj…”
 
 ”Li estas tre inteligenta,” interrompis lin la ĉefleŭtenanto
 
-Lukáô, ”mi konas lin, li grandkomercas per lupolo. Nepre mi
+Lukáŝ, ”mi konas lin, li grandkomercas per lupolo. Nepre mi
 
 devas kun li paroli. La telegramon mi sendos.”
 
@@ -10420,20 +10137,15 @@ La telegramo, kiun li forsendis, estis tre konciza, komerca:
 
 ”La nuna adreso de via edzino estas…” Sekvis loĝeja adreso
 
-de la ĉefleŭtenanto Lukáô.
+de la ĉefleŭtenanto Lukáŝ.
 
-Tiel okazis, ke sinjorino Katarinja estis tre malagrable su-
-
+Tiel okazis, ke sinjorino Katarinja estis tre malagrable suprizita, kiam tra la pordo enpuŝis sin internen la lupolkomercisto. Li aspektis tre tolereme kaj zorgeme, kiam sinjorino
 **229**
-
-
 *e* LIBRO
 
-prizita, kiam tra la pordo enpuŝis sin internen la lupolkomercisto. Li aspektis tre tolereme kaj zorgeme, kiam sinjorino
+Katarinja, ne perdante en tiu momento la prudenton, prezentis ambaŭ sinjorojn: ”Mia edzo — sinjoro ĉefleŭtenanto Lukáŝ.” ŝi ne rememoris ion alian.
 
-Katarinja, ne perdante en tiu momento la prudenton, prezentis ambaŭ sinjorojn: ”Mia edzo — sinjoro ĉefleŭtenanto Lukáô.” ŝi ne rememoris ion alian.
-
-”Bonvolu sidiĝi, sinjoro Wendler,” admonis afable la ĉefleŭtenanto Lukáô, elpoŝigante cigaredujon, ”ĉu vi bonvolas
+”Bonvolu sidiĝi, sinjoro Wendler,” admonis afable la ĉefleŭtenanto Lukáŝ, elpoŝigante cigaredujon, ”ĉu vi bonvolas
 
 preni?”
 
@@ -10443,7 +10155,7 @@ kaj ellasante fumon el la buŝo, diris pripense: ”ĉu vi baldaŭ
 
 veturos al pozicioj, sinjoro ĉefleŭtenanto?”
 
-”Mi petis, ke oni min transloku al la naŭdekunua regimento en Budêjovice, kien mi ŝajne veturos, kiam finiĝos miaj
+”Mi petis, ke oni min transloku al la naŭdekunua regimento en Budějovice, kien mi ŝajne veturos, kiam finiĝos miaj
 
 devoj en la lernejo por unujaruloj. Ni bezonas multe da oficiroj kaj en la nuna tempo estas trista fakto, ke junaj homoj
 
@@ -10453,7 +10165,7 @@ havantaj rajton servi kiel unujara volontulo ne pretendas ĝin.
 
 ”La milito ege damaĝis komercon per lupolo, sed mi opinias, ke ĝi ne povas daŭri longe,” rimarkis la lupolkomercisto, rigardante alterne sian edzinon kaj la ĉefleŭtenanton.
 
-”Nia situacio estas tre bona,” diris la ĉefleŭtenanto Lukáô,
+”Nia situacio estas tre bona,” diris la ĉefleŭtenanto Lukáŝ,
 
 ”nun jam neniu dubas, ke la milito finiĝos per venko de la
 
@@ -10482,7 +10194,7 @@ multaj klarigas al si tute alie ol kiel tion postulas absoluta pri-pensemo en la
 
 Bonvolu rigardi…”
 
-La ĉefleŭtenanto Lukáô prenis la lupolkomerciston delikate
+La ĉefleŭtenanto Lukáŝ prenis la lupolkomerciston delikate
 
 je la ŝultro, forkondukis al mapo de batalkampo, pendanta
 
@@ -10508,9 +10220,7 @@ parlamento Hali bej kaj Ali bej alveturis Vienon. La marŝalon
 
 Liman nobelo Sanders oni nomumis ĉefkomandanto de la
 
-turka armeo en Dardaneloj. Goltz paŝao alveturis el Konstantinopolo en Berlinon kaj nia imperiestro dekoraciis per ordenoj Enver paŝaon, vicadmiralon Usedon paŝaon kaj generalon Dĵevad paŝaon. Relative multe da ordenoj dum tiel mal-
-
-longa tempo.”
+turka armeo en Dardaneloj. Goltz paŝao alveturis el Konstantinopolo en Berlinon kaj nia imperiestro dekoraciis per ordenoj Enver paŝaon, vicadmiralon Usedon paŝaon kaj generalon Dĵevad paŝaon. Relative multe da ordenoj dum tiel mallonga tempo.”
 
 Momenton ĉiuj sidis senvorte unu kontraŭ la alia, ĝis la
 
@@ -10547,7 +10257,7 @@ opiniis, ke ankaŭ vi povas forveturi, se mi vojaĝas, ĉu? Sed vi
 
 ne supozis…”
 
-Vidante, ke la parolo deglitas al malagrablaĵoj, la ĉefleŭtenanto Lukáô denove forkondukis la inteligentan lupolkomerciston al la mapo de batalkampo, kaj montrante al li substrekitajn lokojn, diris: ”Mi forgesis atentigi vin pri tre interesa
+Vidante, ke la parolo deglitas al malagrablaĵoj, la ĉefleŭtenanto Lukáŝ denove forkondukis la inteligentan lupolkomerciston al la mapo de batalkampo, kaj montrante al li substrekitajn lokojn, diris: ”Mi forgesis atentigi vin pri tre interesa
 
 afero. Pri tiu granda, al la sud-okcidento turnita arko, kie tiu
 
@@ -10651,14 +10361,9 @@ de la Aŭgustena bierfarejo el Varsovio kaŭzis, ke la ĉefleŭtenanto milde ekr
 
 tial li daŭrigis: ”Hungaraj bierfarejoj en Sopron kaj Nagykanizsa aĉetis ĉe mia firmao ĉiujare mezkvante mil sakojn da
 
-lupolo por siaj eksportaj bieroj, kiujn ili liveradis ĝis Aleksandrio. Nun ili rifuzas kian ajn mendon sekve de la blokado. Mi ofertas al ili lupolon pli malmultekoste je tridek pro-
-
+lupolo por siaj eksportaj bieroj, kiujn ili liveradis ĝis Aleksandrio. Nun ili rifuzas kian ajn mendon sekve de la blokado. Mi ofertas al ili lupolon pli malmultekoste je tridek procentoj, kaj ili ne mendas eĉ unu sakon. Stagnado, bankroto,
 **234**
-
-
 *e* LIBRO
-
-centoj, kaj ili ne mendas eĉ unu sakon. Stagnado, bankroto,
 
 mizero kaj al tio ankoraŭ familiaj zorgoj.”
 
@@ -10700,7 +10405,7 @@ almetitaj kvarcent kronoj, kiujn, mi petas, dividu inter vin kaj
 
 vian servosoldaton.”
 
-La ĉefleŭtenanto Lukáô momenton staris kun la karto en la
+La ĉefleŭtenanto Lukáŝ momenton staris kun la karto en la
 
 mano kaj poste malrapide ĝin disŝiris. Kun rideto li ekrigardis la monon, kuŝantan sur la lavujo, kaj vidante, ke en ekscito ŝi forgesis sur la tableto kombileton, kiam ŝi ordigis al si
 
@@ -10713,11 +10418,11 @@ relikvoj.
 
 *e* LIBRO
 
-Ôvejk revenis posttagmeze. Li iris serĉi grifonon por la ĉefleŭtenanto.
+Ŝvejk revenis posttagmeze. Li iris serĉi grifonon por la ĉefleŭtenanto.
 
-”Ôvejk,” diris la ĉefleŭtenanto, ”vi havas feliĉon. Tiu damo,
+”Ŝvejk,” diris la ĉefleŭtenanto, ”vi havas feliĉon. Tiu damo,
 
-kiu loĝis ĉe mi, estas jam for. Ôia sinjoro edzo ŝin forveturigis. Kaj por ĉiuj servoj, kiujn vi al ŝi faris, ŝi lasis por vi sur la lavujo kvarcent kronojn. Vi devas al ŝi, respektive al ŝia sinjoro edzo bele danki, ĉar temas pri lia mono, kiun ŝi kunprenis por la vojaĝo. Mi diktos al vi la leteron.”
+kiu loĝis ĉe mi, estas jam for. Ŝia sinjoro edzo ŝin forveturigis. Kaj por ĉiuj servoj, kiujn vi al ŝi faris, ŝi lasis por vi sur la lavujo kvarcent kronojn. Vi devas al ŝi, respektive al ŝia sinjoro edzo bele danki, ĉar temas pri lia mono, kiun ŝi kunprenis por la vojaĝo. Mi diktos al vi la leteron.”
 
 Kaj li diktis al li:
 
@@ -10731,13 +10436,13 @@ edzino por servoj, kiujn mi faris al ŝi ĉe ŝia vizito en Prago.
 
 povas akcepti tiun sumon kaj sendas ĝin…
 
-Nu, skribu nur plu, Ôvejk, kial vi tiel skuiĝas? Kie mi ĉesis?”
+Nu, skribu nur plu, Ŝvejk, kial vi tiel skuiĝas? Kie mi ĉesis?”
 
-”Kaj sendas ĝin…” diris Ôvejk per tremanta voĉo, plena de
+”Kaj sendas ĝin…” diris Ŝvejk per tremanta voĉo, plena de
 
 tragiko.
 
-”Do bone:… ’Sendas ĝin reen kun certigo pri mia plej profunda estimo. Respektan saluton kaj mankison al la sinjorina moŝto. Jozefo Ôvejk, servosoldato ĉe la ĉefleŭtenanto Lukáô.’ ĉu vi finis?”
+”Do bone:… ’Sendas ĝin reen kun certigo pri mia plej profunda estimo. Respektan saluton kaj mankison al la sinjorina moŝto. Jozefo Ŝvejk, servosoldato ĉe la ĉefleŭtenanto Lukáŝ.’ ĉu vi finis?”
 
 ”Obee mi raportas, sinjoro ĉefleŭtnenato, mankas ankoraŭ
 
@@ -10747,11 +10452,11 @@ la dato.”
 
 sendu ilin al tiu ĉi adreso.”
 
-Kaj la ĉefleŭtenanto Lukáô gaje fajfis al si arion el opereto
+Kaj la ĉefleŭtenanto Lukáŝ gaje fajfis al si arion el opereto
 
 ”La eksedziniĝinta sinjorino.”
 
-”Ankoraŭ ion, Ôvejk,” demandis la ĉefleŭtenanto Ôvejkon,
+”Ankoraŭ ion, Ŝvejk,” demandis la ĉefleŭtenanto Ŝvejkon,
 
 **236**
 
@@ -10773,9 +10478,7 @@ tre bela besto. Sed estos malfacile ĝin akiri. Morgaŭ, mi esperas, ke mi eble 
 
 **VI. **
 
-La lastan vorton la ĉefleŭtenanto Lukáô ne ekaŭdis, kaj tamen ĝi estis tiel grava. ”Tiu fibesto mordis tute senhezite,” volis Ôvejk ankoraŭfoje ripeti, sed fine li ekpensis: ”propre, la ĉefleŭtenanton tio ne tuŝas. Li volas hundon kaj rice-
-
-vos ĝin do.”
+La lastan vorton la ĉefleŭtenanto Lukáŝ ne ekaŭdis, kaj tamen ĝi estis tiel grava. ”Tiu fibesto mordis tute senhezite,” volis Ŝvejk ankoraŭfoje ripeti, sed fine li ekpensis: ”propre, la ĉefleŭtenanton tio ne tuŝas. Li volas hundon kaj ricevos ĝin do.”
 
 Sed ne estas facila afero diri: ”Alkonduku al mi hundon.”
 
@@ -10815,14 +10518,9 @@ nekonataĵon.
 
 Se ĝi povus paroli, ĝi krius: ”Jesuo Maria, iu min ŝtelos!”
 
-ĉu vi estis iam en hundejo kaj vidis tie konsternitajn hun-
-
+ĉu vi estis iam en hundejo kaj vidis tie konsternitajn hundajn kreaĵojn? Tiuj ĉiuj estas ŝtelitaj. La grandurbo elproduktis apartan specon de ŝtelistoj, kiuj vivtenas sin senescepte
 **238**
-
-
 *e* LIBRO
-
-dajn kreaĵojn? Tiuj ĉiuj estas ŝtelitaj. La grandurbo elproduktis apartan specon de ŝtelistoj, kiuj vivtenas sin senescepte
 
 per ŝtelado de hundoj. Ekzistas nanaj specoj de salonaj hundetoj, liliputaj rathundetoj, ne pli grandaj ol eta ganto, por
 
@@ -10876,7 +10574,7 @@ En Malá Strana ĉe la Kastela ŝtuparo estas malgranda bierejo. Unu tagon sidis
 
 ”ĉiutage je la oka horo venas kun ĝi servistino al la parko
 
-ĉe angulo de Havlíâek-placo,” flustris la civilulo al la soldato.
+ĉe angulo de Havlíček-placo,” flustris la civilulo al la soldato.
 
 ”Sed ĝi estas fibesto kaj mordas tute senhezite. i ne lasas sin
 
@@ -10910,16 +10608,10 @@ hundo ĝin eĉ ne tuŝis, ĉar tio estis bovidaĵo. i havis la nazon
 
 nur por porkaĵo. Mi devis do aĉeti kotleton. Mi donis ĝin al
 
-la hundo priflari kaj kuras, la hundo malantaŭ mi. La sinjo-
-
-109 granda parko en praga kvartalo Koôíĝe
-
+la hundo priflari kaj kuras, la hundo malantaŭ mi. La sinjorino kriis: ’Puntík, Puntík’, sed kie estis la kara Puntík! i kuris post la kotleto ĝis malantaŭ stratangulon, tie mi metis al ĝi
+109 granda parko en praga kvartalo Koŝíĝe
 **240**
-
-
 *e* LIBRO
-
-rino kriis: ’Puntík, Puntík’, sed kie estis la kara Puntík! i kuris post la kotleto ĝis malantaŭ stratangulon, tie mi metis al ĝi
 
 ĉeneton ĉirkaŭ la kolo kaj la sekvantan tagon ĝi estis jam en
 
@@ -10939,19 +10631,19 @@ alian.”
 
 ”Grifono-belulo. En koloro de pipro kaj salo, pursanga, tio
 
-estas vero kiel tio, ke vi estas Ôvejk kaj mi Blahník. Min interesas, kion ĝi voras, tion mi al ĝi donos kaj alkondukos ĝin al
+estas vero kiel tio, ke vi estas Ŝvejk kaj mi Blahník. Min interesas, kion ĝi voras, tion mi al ĝi donos kaj alkondukos ĝin al
 
 vi.”
 
 Ambaŭ amikoj denove tostis. Kiam ankoraŭ antaŭ la milito
 
-Ôvejk vivtenis sin per vendado de hundoj, Blahník ilin al li
+Ŝvejk vivtenis sin per vendado de hundoj, Blahník ilin al li
 
 liveradis. Li estis sperta viro kaj oni pri li rakontis, ke li kaŝaĉetas suspektajn hundojn el senfeligejo kaj denove ilin vendas. Iam li havis eĉ rabion kaj en la viena Pasteur-instituto li
 
 estis kiel hejme. Nun li konsideris kiel sian devon senprofite
 
-helpi al la soldato Ôvejk. Li konis ĉiujn hundojn en la tuta
+helpi al la soldato Ŝvejk. Li konis ĉiujn hundojn en la tuta
 
 Prago kaj en la ĉirkaŭaĵo, kaj parolis tiel mallaŭte por ne malkaŝi sin antaŭ la gastejestro, ĉar antaŭ duonjaro li forportis
 
@@ -10976,41 +10668,41 @@ kontraŭ li hundoj kiujn li iam ŝtelis, kaj se li staris ie ĉe elmontra fenest
 
 malantaŭ lia dorso kaj surŝprucigis al li la pantalonon.
 
-La sekvantan tagon je la oka horo matene oni vidis la bravan soldaton Ôvejk promeni sur angulo de Havlíâek-placo ĉe
+La sekvantan tagon je la oka horo matene oni vidis la bravan soldaton Ŝvejk promeni sur angulo de Havlíček-placo ĉe
 
 la parko. Li atendis la servistinon kun la grifono. Fine li ĝisatendis. Preterkuris lin barba, hirta, akrehara hundo kun saĝaj
 
 nigraj okuloj. i estis gaja kiel ĉiuj hundoj, kiuj faris sian kor-pan bezonon, kaj impetis al paseroj, matenmanĝantaj ĉevalajn ekskrementojn sur la strato.
 
-Poste preteriris Ôvejkon tiu, kiu pri la hundo zorgis. Estis
+Poste preteriris Ŝvejkon tiu, kiu pri la hundo zorgis. Estis
 
 tio nejuna knabino kun dece kronetforme plektita hararo. ŝi
 
 fajfis al la hundo, svingis ĉeneton kaj elegantan skurĝon.
 
-Ôvejk ŝin alparolis:
+Ŝvejk ŝin alparolis:
 
-”Pardonu, fraŭlino, tra kie oni iras al Òiòkov?”
+”Pardonu, fraŭlino, tra kie oni iras al Žižkov?”
 
 ŝi haltis kaj ekrigardis lin, ĉu li pensas tion sincere, kaj la
 
-bonula vizaĝo de Ôvejk al ŝi diris, ke tiu soldateto ŝajne vere
+bonula vizaĝo de Ŝvejk al ŝi diris, ke tiu soldateto ŝajne vere
 
-volas iri al Òiòkov. La mieno de ŝia vizaĝo sereniĝis kaj ŝi
+volas iri al Žižkov. La mieno de ŝia vizaĝo sereniĝis kaj ŝi
 
-kompleze al li klarigis, tra kie li iru al Òiòkov.
+kompleze al li klarigis, tra kie li iru al Žižkov.
 
 ”Oni translokis min en Pragon nur antaŭnelonge,” diris
 
-Ôvejk, ”mi ne estas ĉi-tiea, mi devenas de kamparo. ĉu ankaŭ
+Ŝvejk, ”mi ne estas ĉi-tiea, mi devenas de kamparo. ĉu ankaŭ
 
 vi ne devenas de Prago?”
 
 ”Mi estas el Vodñany.”
 
-”Ni devenas do ne mapkroksime unu de la alia,” respondis Ôvejk, ”mi estas el Protivín.”
+”Ni devenas do ne mapkroksime unu de la alia,” respondis Ŝvejk, ”mi estas el Protivín.”
 
-Tiuj ĉi topografiaj scioj pri la suda Bohemio, kiujn Ôvejk
+Tiuj ĉi topografiaj scioj pri la suda Bohemio, kiujn Ŝvejk
 
 **242**
 
@@ -11025,17 +10717,17 @@ koron per samregionana varmo.
 
 ”Kiel mi lin ne konus. Li estas mia frato. Tiun ĉiuj ĉe ni
 
-amas,” diris Ôvejk, ”li estas tre bonkora, servema, havas bonkvalitan viandon kaj donas bonan kvanton.”
+amas,” diris Ŝvejk, ”li estas tre bonkora, servema, havas bonkvalitan viandon kaj donas bonan kvanton.”
 
-”ĉu vi ne estas filo de Jareô?” demandis la knabino, komencante simpatii kun la nekonata soldato.
+”ĉu vi ne estas filo de Jareŝ?” demandis la knabino, komencante simpatii kun la nekonata soldato.
 
 ”Mi estas.”
 
-”Kaj de kiu Jareô, ĉu de tiu el Krĉ ĉe Protivin, aŭ de tiu el
+”Kaj de kiu Jareŝ, ĉu de tiu el Krĉ ĉe Protivin, aŭ de tiu el
 
-Raòice?”
+Ražice?”
 
-”El Raòice.”
+”El Ražice.”
 
 ”ĉu li ankoraŭ veturigas bieron?”
 
@@ -11045,19 +10737,19 @@ Raòice?”
 
 ”Nunjare printempe li havis sesdek ok jarojn,” respondis
 
-Ôvejk sen palpebrumo, ”nun li havigis al si hundon, kaj tio
+Ŝvejk sen palpebrumo, ”nun li havigis al si hundon, kaj tio
 
 estas veturado! La hundo sidas ĉe li sur la veturilo. uste tia
 
 hundo kiel tiu, kiu pelas tiujn paserojn. Bela hundeto, tre ĉarma.”
 
-”i estas nia,” klarigis al Ôvejk lia nova konatino. ”Mi servas ĉi tie ĉe sinjoro kolonelo. ĉu vi ne konas nian sinjoron
+”i estas nia,” klarigis al Ŝvejk lia nova konatino. ”Mi servas ĉi tie ĉe sinjoro kolonelo. ĉu vi ne konas nian sinjoron
 
 kolonelon?”
 
-”Mi konas, li estas ’bela’ inteligentulo,” diris Ôvejk, ”ĉe ni
+”Mi konas, li estas ’bela’ inteligentulo,” diris Ŝvejk, ”ĉe ni
 
-en Budêjovice ni havis ankaŭ tian kolonelon.”
+en Budějovice ni havis ankaŭ tian kolonelon.”
 
 ”Nia sinjoro estas severa, kaj kiel lastatempe diskoniĝis, ke
 
@@ -11070,7 +10762,7 @@ la kuirejo plankenĵetis ĉiujn telerojn kaj min li volis maldungi.”
 
 *e* LIBRO
 
-”Tio do estas via hundeto,” interrompis ŝin Ôvejk, ”domaĝe, ke mia ĉefleŭtenanto toleras neniun hundon, mi amas ilin
+”Tio do estas via hundeto,” interrompis ŝin Ŝvejk, ”domaĝe, ke mia ĉefleŭtenanto toleras neniun hundon, mi amas ilin
 
 tre.” Li silentiĝis kaj subite diris: ”Sed iu hundo ankaŭ ĉion ne
 
@@ -11086,17 +10778,17 @@ volis manĝi viandon, nur nun denove ĝin voras.”
 
 ”ĉu bovidan, aŭ porkan?”
 
-”Tio por ĝi egalas,” ekridetis la ”samregionanino” de Ôvejk,
+”Tio por ĝi egalas,” ekridetis la ”samregionanino” de Ŝvejk,
 
 vidante en la lasta demando sensukcesan provon pri ŝerco.
 
-Ili ankoraŭ momenton promenis, poste aldoniĝis al ili ankaŭ la grifono, ligita al ĉeneto. i kondutis al Ôvejk tre intime
+Ili ankoraŭ momenton promenis, poste aldoniĝis al ili ankaŭ la grifono, ligita al ĉeneto. i kondutis al Ŝvejk tre intime
 
 kaj provis disŝiri al li almenaŭ la pantalonon per buŝumo,
 
-saltis sur lin, kaj subite, kvazaŭ ĝi sentus, kion Ôvejk pri ĝi
+saltis sur lin, kaj subite, kvazaŭ ĝi sentus, kion Ŝvejk pri ĝi
 
-pensas, ĉesis salti, paŝetis malgaje kaj embarase, oblikve rigardante Ôvejkon, kvazaŭ ĝi volus diri: ”Do ankaŭ min tio
+pensas, ĉesis salti, paŝetis malgaje kaj embarase, oblikve rigardante Ŝvejkon, kvazaŭ ĝi volus diri: ”Do ankaŭ min tio
 
 atendas?”
 
@@ -11114,7 +10806,7 @@ estas nepre pli honestaj. Se ŝi edziniĝus, ŝi prenus al si nur
 
 kamparanon, sed nur post la milito. Militajn edziĝojn ŝi konsideras kiel stultaĵon, ĉar el tia ulino ordinare iĝas vidvino.
 
-Ôvejk donis al ŝi multe da esperoj, ke li venos je la sesa horo
+Ŝvejk donis al ŝi multe da esperoj, ke li venos je la sesa horo
 
 kaj foriris por sciigi al la amiko Blahník, ke la hundo voras
 
@@ -11131,7 +10823,7 @@ forlogis jam San-Bernardan hundon de fabrikanto Vydra, tre
 
 fidelan beston. Morgaŭ mi alkondukos al vi la hundon en ordo.”
 
-Blahník plenumis la vorton. Kiam Ôvejk antaŭtagmeze finis
+Blahník plenumis la vorton. Kiam Ŝvejk antaŭtagmeze finis
 
 ordigadon de la loĝejo, malantaŭ la pordo aŭdiĝis bojado kaj
 
@@ -11151,32 +10843,27 @@ en papero. i komencis flari kaj salti sur min. Mi donis al ĝi
 
 nenion kaj iris plu. La hundo min sekvis. ĉe la parko mi turnis min al Bredovská-strato kaj tie mi donis al ĝi unuan peceton. i voris tion kurante por ne perdi min el la okuloj. Mi
 
-deflankiĝis al Jindĝiôská-strato, kie mi donis al ĝi novan porcion. Poste, kiam ĝi satiĝis, mi ligis ĝin al ĉeneto kaj trenis tra Venceslao-placo kaj Vinohrady ĝis Vrôovice. Dumvoje ĝi faris neviditajn ekscesojn. Kiam mi volis transiri tramrelojn, ĝi
+deflankiĝis al Jindĝiŝská-strato, kie mi donis al ĝi novan porcion. Poste, kiam ĝi satiĝis, mi ligis ĝin al ĉeneto kaj trenis tra Venceslao-placo kaj Vinohrady ĝis Vrŝovice. Dumvoje ĝi faris neviditajn ekscesojn. Kiam mi volis transiri tramrelojn, ĝi
 
 kuŝiĝis kaj ne volis moviĝi. Eble ĝi volis igi sin surveturi. Mi
 
 kunportis ankaŭ genealogian formularon, kiun mi aĉetis ĉe
 
-papervendisto Fuchs. ĉu vi scias falsi genealogiojn, Ôvejk?”
+papervendisto Fuchs. ĉu vi scias falsi genealogiojn, Ŝvejk?”
 
 ”Tio devas esti skribita per via mano. Skribu, ke ĝi devenas
 
 de Lepsiko, el la hundejo von Bülow. La patro Arnheim von
 
-Kahlsberg, la patrino Emma von Trautensdorf, laŭ sia generinto Siegfried von Busenthal. La patro ricevis unuan premion en Berlina ekspozicio de grifonoj en la jaro 1912. La patri-
-
+Kahlsberg, la patrino Emma von Trautensdorf, laŭ sia generinto Siegfried von Busenthal. La patro ricevis unuan premion en Berlina ekspozicio de grifonoj en la jaro 1912. La patrino honorita per ora medalo de la Societo por bredado de kulturitaj hundoj en Nurenbergo. Kiom ĝi aĝas laŭ via opinio?”
 **245**
-
-
 *e* LIBRO
-
-no honorita per ora medalo de la Societo por bredado de kulturitaj hundoj en Nurenbergo. Kiom ĝi aĝas laŭ via opinio?”
 
 ”Laŭ la dentoj ĝi havas du jarojn.”
 
 ”Skribu unu kaj duonon de jaro.”
 
-”i havas la orelojn malbone pritranĉitaj, Ôvejk, rigardu
+”i havas la orelojn malbone pritranĉitaj, Ŝvejk, rigardu
 
 ilin.”
 
@@ -11190,7 +10877,7 @@ Fine ĝi iom post iom trankviliĝis, nur de tempo al tempo
 
 ĝi afliktite plorbojis.
 
-Ôvejk prezentis al ĝi la reston de hepato, kiun transdonis
+Ŝvejk prezentis al ĝi la reston de hepato, kiun transdonis
 
 al li Blahník. Sed la hundo ĝin eĉ ne tuŝis, ĵetis al ĝi nur spitan rigardon kaj observis ambaŭ virojn kun mieno: ”Jam foje
 
@@ -11202,7 +10889,7 @@ venis al ĝi en la kapon, ĝi leviĝis, stariĝis sur la malantaŭajn
 
 krurojn kaj komencis peti per la antaŭaj. i kapitulacis.
 
-Sur Ôvejkon tiu kortuŝa sceno neniel efikis.
+Sur Ŝvejkon tiu kortuŝa sceno neniel efikis.
 
 ”Ekkuŝu!” li alkriis la kompatindulon, kiu denove kuŝiĝis,
 
@@ -11225,7 +10912,7 @@ la nomon, leviĝis kaj atendis pluajn ordonojn.
 
 *e* LIBRO
 
-”Mi proponas ĝin deligi,” decidis Ôvejk, ”ni vidos, kio okazos.”
+”Mi proponas ĝin deligi,” decidis Ŝvejk, ”ni vidos, kio okazos.”
 
 Unua vojo de la deligita hundo kondukis al la pordo, kie ĝi
 
@@ -11239,7 +10926,7 @@ pordo flaketon, konvinkita, ke oni ĝin elĵetos kiel oni faris
 
 tion iam, kiam ĝi estis juna kaj la kolonelo energie, soldatmaniere instruis al ĝi esti purema.
 
-Anstataŭ tio Ôvejk rimarkis: ”Tiu estas sagaca, tio estas jezuito,” ekbatis ĝin per zono kaj trempis ĝian muzelon en la
+Anstataŭ tio Ŝvejk rimarkis: ”Tiu estas sagaca, tio estas jezuito,” ekbatis ĝin per zono kaj trempis ĝian muzelon en la
 
 flaketo tiel, ke ĝi ne sciis, kie komenci sin leki.
 
@@ -11247,13 +10934,13 @@ i plorbojis pro tiu ofendo kaj komencis kuri tra la kuirejo, senespere flarante 
 
 neatendite al la tablo, forvoris la reston de la hepato, prezentitan sur la tero, ekkuŝis ĉe la kameno kaj post ĉiuj tiuj aventuroj ekdormis.
 
-”Kiom mi al vi ŝuldas?” demandis Ôvejk Blahníkon, adiaŭante lin.
+”Kiom mi al vi ŝuldas?” demandis Ŝvejk Blahníkon, adiaŭante lin.
 
-”Pri tio ne parolu, Ôvejk,” diris Blahník mole, ”por malnova kamarado mi faros ĉion, precipe, se li soldatas. Adiaŭ, knabo, kaj neniam konduku ĝin tra Havlíâek-placo por ke ne
+”Pri tio ne parolu, Ŝvejk,” diris Blahník mole, ”por malnova kamarado mi faros ĉion, precipe, se li soldatas. Adiaŭ, knabo, kaj neniam konduku ĝin tra Havlíček-placo por ke ne
 
 okazu malfeliĉo. Se vi bezonos ankoraŭ alian hundon, vi scias, kie mi loĝas.”
 
-Ôvejk lasis la hundon dormi tre longe, intertempe aĉetis ĉe
+Ŝvejk lasis la hundon dormi tre longe, intertempe aĉetis ĉe
 
 viandisto kvaronkilogramon da hepato, kuirpretigis ĝin, unu
 
@@ -11270,17 +10957,17 @@ Max en duondormo komencis sin prileki, poste streĉis la
 
 korpon, priflaris la hepaton kaj englutis ĝin. Poste ĝi iris al la pordo kaj ripetis sian provon pri la manilo.
 
-”Max, iru al mi!” vokis ĝin Ôvejk.
+”Max, iru al mi!” vokis ĝin Ŝvejk.
 
-i iris kun malkonfido, Ôvejk prenis ĝin en la sinon, mankaresis, kaj Max unuafoje amike eksvingis la stumpon de sia
+i iris kun malkonfido, Ŝvejk prenis ĝin en la sinon, mankaresis, kaj Max unuafoje amike eksvingis la stumpon de sia
 
-pritondita vosto, milde dentkaptis la manon de Ôvejk, tenis
+pritondita vosto, milde dentkaptis la manon de Ŝvejk, tenis
 
-ĝin en la muzelo kaj saĝe rigardis Ôvejkon, kvazaŭ ĝi volus
+ĝin en la muzelo kaj saĝe rigardis Ŝvejkon, kvazaŭ ĝi volus
 
 diri: ”ĉi tie oni povas fari nenion, mi scias, ke mi malvenkis.”
 
-Ôvejk karesis ĝin plu kaj mildvoĉe komencis al ĝi rakonti:
+Ŝvejk karesis ĝin plu kaj mildvoĉe komencis al ĝi rakonti:
 
 ”Foje estis hundeto, tiu havis la nomon Fox kaj vivis ĉe kolonelo. Servistino kondukis ĝin ĉiutage al promenejo, venis
 
@@ -11294,21 +10981,21 @@ estos bonkonduta kaj obeema. Alie vi spertos soldatservon
 
 senkompatan kiel zono.”
 
-Max saltis el la sino de Ôvejk kaj komencis petole lin ataki. is vespero, kiam la ĉefleŭtenanto revenis el la kazerno,
+Max saltis el la sino de Ŝvejk kaj komencis petole lin ataki. is vespero, kiam la ĉefleŭtenanto revenis el la kazerno,
 
-Ôvejk kaj Max estis la plej bonaj amikoj.
+Ŝvejk kaj Max estis la plej bonaj amikoj.
 
-Rigardante Maxon, Ôvejk ekpensis filozofie: ”Se oni konsideras tion ĝisfunde, ankaŭ ĉiu soldato estas fakte ŝtelita el sia
+Rigardante Maxon, Ŝvejk ekpensis filozofie: ”Se oni konsideras tion ĝisfunde, ankaŭ ĉiu soldato estas fakte ŝtelita el sia
 
 hejmo.”
 
-La ĉefleŭtenanto Lukáô estis tre agrable surprizita, vidante la grifonon, kiu ankaŭ montris grandan ĝojon, ke ĝi denove
+La ĉefleŭtenanto Lukáŝ estis tre agrable surprizita, vidante la grifonon, kiu ankaŭ montris grandan ĝojon, ke ĝi denove
 
 vidas viron kun sabro.
 
-Al la demando, de kie ĝi estas kaj kiom ĝi kostas, Ôvejk sciigis al li kun absoluta trankvilo, ke la hundo estis al Ôvejk donacita fare de amiko, kiu ĝuste rekrutiĝis.
+Al la demando, de kie ĝi estas kaj kiom ĝi kostas, Ŝvejk sciigis al li kun absoluta trankvilo, ke la hundo estis al Ŝvejk donacita fare de amiko, kiu ĝuste rekrutiĝis.
 
-”Bone, Ôvejk,” diris la ĉefleŭtenanto, ludante kun Max, ”la
+”Bone, Ŝvejk,” diris la ĉefleŭtenanto, ludante kun Max, ”la
 
 **248**
 
@@ -11321,15 +11008,15 @@ kvindek kronojn.”
 
 ”Mi ne povas akcepti, sinjoro ĉefleŭtenanto.”
 
-”Ôvejk,” diris la ĉefleŭtenanto severe, ”kiam vi komencis la
+”Ŝvejk,” diris la ĉefleŭtenanto severe, ”kiam vi komencis la
 
 servon, mi klarigis al vi, ke vi devas obei ĉiun mian vorton. Se
 
-mi al vi diras, ke vi ricevos kvindek kronojn, vi devas ilin preni kaj fortrinki. Kion vi faros, Ôvejk, kun tiuj kvindek kronoj?”
+mi al vi diras, ke vi ricevos kvindek kronojn, vi devas ilin preni kaj fortrinki. Kion vi faros, Ŝvejk, kun tiuj kvindek kronoj?”
 
 ”Obee mi raportas, sinjoro ĉefleŭtenanto, ke mi ilin fortrs laŭ la ordono.”
 
-”Kaj se eble mi tion forgesus, Ôvejk, mi ordonas al vi anonci
+”Kaj se eble mi tion forgesus, Ŝvejk, mi ordonas al vi anonci
 
 al mi, ke mi ŝuldas al vi kvindek kronojn por la hundo. ĉu vi
 
@@ -11339,7 +11026,7 @@ striglu. Morgaŭ mi havas deĵoron, sed postmorgaŭ mi iros
 
 kun ĝi promeni.”
 
-Dum Ôvejk banis Maxon, la kolonelo, ĝia eksposedanto,
+Dum Ŝvejk banis Maxon, la kolonelo, ĝia eksposedanto,
 
 terure hejme sakris kaj minacis, ke tiun, kiu la hundon ŝtelis,
 
@@ -11349,7 +11036,7 @@ li starigos antaŭ militan tribunalon, igos lin mortpafi, pendumi, malliberigi p
 
 rapidan finon!”
 
-En la aero super Ôvejk kaj la ĉefleŭtenanto Lukáô ŝvebis
+En la aero super Ŝvejk kaj la ĉefleŭtenanto Lukáŝ ŝvebis
 
 katastrofo.
 
@@ -11378,14 +11065,9 @@ Li havis la manion ĉion klarigi, kion li faris kun tia patoso
 
 kiel inventisto, rakontanta pri sia eltrovaĵo.
 
-”Libro, sinjoroj, estas pluraj diversformataj pritranĉitaj paperfolioj, kiujn oni surpresas kaj kunigas, bindas kaj kunglu-
-
+”Libro, sinjoroj, estas pluraj diversformataj pritranĉitaj paperfolioj, kiujn oni surpresas kaj kunigas, bindas kaj kungluas. Jes. ĉu vi scias, sinjoroj, kio estas gluo? Gluo estas kunfiksa substanco.”
 **250**
-
-
 *e* LIBRO
-
-as. Jes. ĉu vi scias, sinjoroj, kio estas gluo? Gluo estas kunfiksa substanco.”
 
 Li estis tiel neordinare idiota, ke la oficiroj evitis lin jam de
 
@@ -11436,7 +11118,7 @@ ilin ĉiam pri la samo:
 
 de Mannlicher**110**?”
 
-ĉe la regimento oni alinomis lin al ”mannlięrkreteno”. Li
+ĉe la regimento oni alinomis lin al ”mannliĥrkreteno”. Li
 
 estis eksternorme venĝema, ruinigis subordigitajn oficirojn,
 
@@ -11464,7 +11146,7 @@ sinjoroj, ĉu tio ne estas ridinda? Du lokomotivoj, kvazaŭ ne
 
 sufiĉus nur unu.”
 
-110 (elparolu: Manlięr): aŭtomata fusilo de eltrovinto inĝ. Ferdinando Mannlicher (1848-1904), uzata en aŭstra, germana, franca kaj aliaj armeoj
+110 (elparolu: Manliĥr): aŭtomata fusilo de eltrovinto inĝ. Ferdinando Mannlicher (1848-1904), uzata en aŭstra, germana, franca kaj aliaj armeoj
 
 111 oficiro en aŭstri-hungara armeo, kiu volis edziĝi, bezonis al tio kon-senton de siaj superuloj
 
@@ -11508,24 +11190,19 @@ kun fera animo mortigu milionojn da francaj diabloj:
 *amasiĝu homaj ostoj, karno haladzanta…” *
 
 
-Fininte siajn instruhorojn en la lernejo por unujaraj volontuloj, la ĉefleŭtenanto Lukáô iris promeni kun Max.
+Fininte siajn instruhorojn en la lernejo por unujaraj volontuloj, la ĉefleŭtenanto Lukáŝ iris promeni kun Max.
 
 ”Mi permesas al mi atentigi vin, sinjoro ĉefleŭtenanto,”
 
-diris Ôvejk zorgeme, ”ke la hundon vi devas bone gardi, por
+diris Ŝvejk zorgeme, ”ke la hundon vi devas bone gardi, por
 
 ke ĝi al vi ne forkuru. i povus ekzemple eksenti nostalgion
 
-al iama hejmo kaj malaperi post unua stratangulo, se vi mal-
-
+al iama hejmo kaj malaperi post unua stratangulo, se vi malligus ĝin de ŝnuro. Kaj mi ankaŭ ne rekomendas al vi konduki
 **253**
-
-
 *e* LIBRO
 
-ligus ĝin de ŝnuro. Kaj mi ankaŭ ne rekomendas al vi konduki
-
-ĝin tra Havlíâek-placo, tie vagas furioza viandista hundo el
+ĝin tra Havlíček-placo, tie vagas furioza viandista hundo el
 
 ’ĉe la Maria-bildo’, kiu terure mordas. Se ĝi vidas en sia teritorio fremdan hundon, ĝi tuj kontraŭ ĝi ĵaluzas, ke tiu ion
 
@@ -11537,7 +11214,7 @@ Max gaje saltetis, malhelpis al la ĉefleŭtenanto inter la kruroj, implikis sia
 
 ĝojon, ke ĝi iras promeni.
 
-Ili eliris sur straton kaj la ĉefleŭtenanto Lukáô kun la hundo ekcelis al Pĝíkopy**113**. ĉe angulo de Panská-strato li havis rendevuon kun certa damo. Li profundiĝis en oficajn pensojn.
+Ili eliris sur straton kaj la ĉefleŭtenanto Lukáŝ kun la hundo ekcelis al Pĝíkopy**113**. ĉe angulo de Panská-strato li havis rendevuon kun certa damo. Li profundiĝis en oficajn pensojn.
 
 Pri kio morgaŭ prelegi al unujaraj volontuloj en la lernejo? ĉu
 
@@ -11572,7 +11249,7 @@ kun la ŝnuro kaj kun ĝoja bojado ĵetis sin al la homo, kiu diris la severan �
 
 *e* LIBRO
 
-Antaŭ la ĉefleŭtenanto estis la kolonelo Kraus von Zillergut. La ĉefleŭtenanto Lukáô soldatsalutis kaj staris antaŭ la
+Antaŭ la ĉefleŭtenanto estis la kolonelo Kraus von Zillergut. La ĉefleŭtenanto Lukáŝ soldatsalutis kaj staris antaŭ la
 
 kolonelo, pardonpetante, ke li ne vidis.
 
@@ -11616,7 +11293,7 @@ Jes, kun ŝtelitaj hundoj. Hundo, kiu apartenas al iu alia, estas
 
 ŝtelita.”
 
-”Tiu ĉi hundo, sinjoro kolonelo…” oponis la ĉefleŭtenanto Lukáô.
+”Tiu ĉi hundo, sinjoro kolonelo…” oponis la ĉefleŭtenanto Lukáŝ.
 
 **255**
 
@@ -11637,7 +11314,7 @@ akordiĝas kun oficira honoro. Ke vi ne sciis? La oficiro ne povas aĉeti hundon
 
 sekvoj,” plu tondris la kolonelo Kraus, karesante Foxon-Maxon, kiu komencis perfide murmuri kontraŭ la ĉefleŭtenanto
 
-kaj montri la dentojn, kvazaŭ la kolonelo al ĝi dirus, montrante al Lukáô: ”Disŝiru lin!”
+kaj montri la dentojn, kvazaŭ la kolonelo al ĝi dirus, montrante al Lukáŝ: ”Disŝiru lin!”
 
 ”Sinjoro ĉefleŭtenanto,” daŭrigis la kolonelo, ”ĉu vi trovas
 
@@ -11649,7 +11326,7 @@ La kolonelo kunfrapis la manojn.
 
 ”Jen, la junaj oficiroj. Kie estas la disciplino? Kolonelo publikigas anoncojn kaj ĉefleŭtenanto ilin ne legas.”
 
-”Aĉulo maljuna, povi doni al vi kelke da vangobatoj,” ekpensis la ĉefleŭtenanto Lukáô, rigardante la vangoharojn de
+”Aĉulo maljuna, povi doni al vi kelke da vangobatoj,” ekpensis la ĉefleŭtenanto Lukáŝ, rigardante la vangoharojn de
 
 la kolonelo, kiuj memorigis orangutanon.
 
@@ -11661,14 +11338,9 @@ paŝis kaj kondukis tre ’agrablan’ interparolon.
 
 vi duafoje okazi. Promeni kun ŝtelitaj hundoj en la ariero certe estas tre malagrabla afero. Jes! Promeni kun hundo de sia
 
-superulo. En la tempo, kiam ni perdas ĉiutage centojn da ofi-
-
+superulo. En la tempo, kiam ni perdas ĉiutage centojn da oficiroj sur batalkampoj. Kaj gazetanoncojn oni ne legas. Cent
 **256**
-
-
 *e* LIBRO
-
-ciroj sur batalkampoj. Kaj gazetanoncojn oni ne legas. Cent
 
 jarojn mi povus publikigi, ke perdiĝis al mi hundo. Ducent
 
@@ -11678,7 +11350,7 @@ La kolonelo brue ekmungis, kio ĉiam signifis lian grandan
 
 eksciton, kaj diris: ”Vi povas promeni plu,” turnis sin kaj foriris, kolere batante la baskojn de sia oficira mantelo per rajdista vipeto.
 
-La ĉefleŭtenanto Lukáô transiris sur la kontraŭan trotuaron
+La ĉefleŭtenanto Lukáŝ transiris sur la kontraŭan trotuaron
 
 kaj ankaŭ tie li aŭdis denove: ”Halt’!” La kolonelo ĝuste retenis kompatindan infanterianon, rezervulon, kiu pensis pri sia
 
@@ -11688,33 +11360,28 @@ La kolonelo propramane trenis lin en kazernon por igi lin
 
 puni, nomante lin mara porko.
 
-”Kion mi faru al Ôvejk?” ekpensis la ĉefleŭtenanto. ”Mi disbatos al li la faŭkon, sed tio ne sufiĉas. Eĉ tranĉi rimenojn al
+”Kion mi faru al Ŝvejk?” ekpensis la ĉefleŭtenanto. ”Mi disbatos al li la faŭkon, sed tio ne sufiĉas. Eĉ tranĉi rimenojn al
 
 li el la korpo estas por tiu fripono malgranda puno.” Neglektante, ke li havis rendevuon kun certa damo, li ekcelis ekscitite al la hejmo.
 
 ”Mi lin mortigos, kanajlon!” li diris al si, eksidante en tramo.
 
 
-Intertempe la brava soldato Ôvejk profundiĝis en interparolon kun kuriero el la kazerno. La soldato alportis al la ĉefleŭtenanto iajn aktojn, ke tiu ilin subskribu, kaj nun li atendis.
+Intertempe la brava soldato Ŝvejk profundiĝis en interparolon kun kuriero el la kazerno. La soldato alportis al la ĉefleŭtenanto iajn aktojn, ke tiu ilin subskribu, kaj nun li atendis.
 
-Ôvejk regalis lin per kafo kaj ili parolis pri tio, ke Aŭstrio
+Ŝvejk regalis lin per kafo kaj ili parolis pri tio, ke Aŭstrio
 
 malvenkos.
 
-Ili kondukis tiun interparolon, kvazaŭ tio estus memkomprenebla. Estis tio senfina vico da eldiroj, kies ĉiu vorto cer-
-
+Ili kondukis tiun interparolon, kvazaŭ tio estus memkomprenebla. Estis tio senfina vico da eldiroj, kies ĉiu vorto certe estus antaŭ tribunalo difinita kiel ŝtatperfido kaj ili ambaŭ
 **257**
-
-
 *e* LIBRO
-
-te estus antaŭ tribunalo difinita kiel ŝtatperfido kaj ili ambaŭ
 
 estus pendumitaj.
 
 ”Sinjoro imperiestro devas esti el tio idioto,” proklamis
 
-Ôvejk, ”saĝa li estis neniam, sed tiu ĉi milito certe donos al li
+Ŝvejk, ”saĝa li estis neniam, sed tiu ĉi milito certe donos al li
 
 la lastan baton.”
 
@@ -11724,7 +11391,7 @@ oni presigis sen lia scio, li absolute jam ne kapablas pri io
 
 pensi.”
 
-”Li estas ĉe sia fino,” aldonis Ôvejk erudicie, ”li fekas sub
+”Li estas ĉe sia fino,” aldonis Ŝvejk erudicie, ”li fekas sub
 
 sin kaj oni devas nutri lin kiel suĉinfanon. Antaŭlaste sinjoro
 
@@ -11734,11 +11401,11 @@ rakontis en gastejo, ke sinjoro imperiestro havas du mamnutrantinojn kaj ke trif
 
 draŝu al ni la haŭton, por ke Aŭstrio estu jam fine kontenta.”
 
-Kaj ambaŭ plu daŭrigis la interparolon, ĝis fine Ôvejk kondamnis Aŭstrion definitive per la vortoj: ”Tia idiota monarkio eĉ ne rajtas ekzisti en la mondo,” al kio la alia soldato aldonis, por kompletigi tiun eldiron per praktika ideo: ”Kiam
+Kaj ambaŭ plu daŭrigis la interparolon, ĝis fine Ŝvejk kondamnis Aŭstrion definitive per la vortoj: ”Tia idiota monarkio eĉ ne rajtas ekzisti en la mondo,” al kio la alia soldato aldonis, por kompletigi tiun eldiron per praktika ideo: ”Kiam
 
 mi venos al fronto, mi al ili forvaporiĝos.”
 
-Kiam poste ambaŭ plu esprimis opinion de la ĉeą homo
+Kiam poste ambaŭ plu esprimis opinion de la ĉeĥ homo
 
 pri la milito, la soldato el la kazerno ripetis, kion li hodiaŭ
 
@@ -11748,7 +11415,7 @@ la plej proksima tempo la rusa caro enmarŝos Krakovon.
 
 Ili rakontis al si, ke ĉehan grenon oni veturigas en Germanion kaj ke germanaj soldatoj ricevas cigaredojn kaj ĉokoladon.
 
-Poste ili rememoris la tempojn de iamaj militoj kaj Ôvejk
+Poste ili rememoris la tempojn de iamaj militoj kaj Ŝvejk
 
 **258**
 
@@ -11759,21 +11426,21 @@ serioze pruvis, ke kiam oni iam ĵetadis fetorajn potojn en sieĝatajn kastelojn
 
 Li certe dirus ankoraŭ ion interesan kaj instruan, se ilian
 
-rakontadon ne interrompus la reveno de la ĉefleŭtenanto Lukáô.
+rakontadon ne interrompus la reveno de la ĉefleŭtenanto Lukáŝ.
 
-ĵetinte teruran, frakasan rigardon al Ôvejk, li subskribis la
+ĵetinte teruran, frakasan rigardon al Ŝvejk, li subskribis la
 
-aktojn kaj ellasinte la soldaton mansignis al Ôvejk, ke tiu lin
+aktojn kaj ellasinte la soldaton mansignis al Ŝvejk, ke tiu lin
 
 sekvu en la gastoĉambron.
 
-La okuloj de la ĉefleŭtenanto ĵetis terurajn fulmojn. Sidiĝinte sur seĝon li meditis, rigardante Ôvejkon, kiam komenci la masakron.
+La okuloj de la ĉefleŭtenanto ĵetis terurajn fulmojn. Sidiĝinte sur seĝon li meditis, rigardante Ŝvejkon, kiam komenci la masakron.
 
 ”Unue mi donos al li kelkajn sur la faŭkon,” pensis la ĉefleŭtenanto, ”poste mi frakasos al li la nazon kaj forŝiros la
 
 orelojn, kaj mi vidos, kion plu.”
 
-Kaj kontraŭ li sincere kaj bonkore rigardis lin paro da bonulaj, senkulpaj okuloj de Ôvejk, kiu aŭdacis rompi la silenton antaŭ la fulmotondro per la vortoj: ”Obee mi raportas,
+Kaj kontraŭ li sincere kaj bonkore rigardis lin paro da bonulaj, senkulpaj okuloj de Ŝvejk, kiu aŭdacis rompi la silenton antaŭ la fulmotondro per la vortoj: ”Obee mi raportas,
 
 sinjoro ĉefleŭtenanto, ke vi jam ne havas katon. i forvoris
 
@@ -11785,7 +11452,7 @@ apudan, fremdan. Tian bonkondutan kaj belan anguran katon vi jam ne trovos.”
 
 ”li havas, pro Sinjoro Kristo, tian stultan mienon.”
 
-Kaj la bonkoraj, senkulpaj okuloj de Ôvejk plu brilis mole
+Kaj la bonkoraj, senkulpaj okuloj de Ŝvejk plu brilis mole
 
 kaj karese, per kombinita esprimo de absoluta spirita ekvilibro, ke ĉio estas en ordo kaj okazis nenio, kaj se io okazis, ke
 
@@ -11796,17 +11463,17 @@ tio estas ankaŭ en ordo, ke io okazas.
 
 *e* LIBRO
 
-La ĉefleŭtenanto Lukáô eksaltis, sed li ne ekbatis Ôvejkon,
+La ĉefleŭtenanto Lukáŝ eksaltis, sed li ne ekbatis Ŝvejkon,
 
 kiel li komence intencis. Li eksvingis la pugnon al li sub la
 
-nazo kaj ekkriegis: ”Ôvejk, tiun hundon vi ŝtelis!”
+nazo kaj ekkriegis: ”Ŝvejk, tiun hundon vi ŝtelis!”
 
 ”Obee mi raportas, sinjoro ĉefleŭtenanto, ke pri tia kazo en
 
 la lasta tempo mi ne scias kaj mi permesas al mi rimarki, sinjoro ĉefleŭtenanto, ke posttagmeze vi iris kun Max promeni,
 
-do mi ne povis ĝin ŝteli. Mi tuj havis suspekton, kiam vi venis sen la hundo, ke ŝajne io okazis. Tion oni nomas komplikaĵo. En Spálená-strato estas ledaĵisto Kuneô kaj tiu ne povis
+do mi ne povis ĝin ŝteli. Mi tuj havis suspekton, kiam vi venis sen la hundo, ke ŝajne io okazis. Tion oni nomas komplikaĵo. En Spálená-strato estas ledaĵisto Kuneŝ kaj tiu ne povis
 
 iri promeni kun la hundo por ĝin ne perdi. Plej ofte li lasis ĝin
 
@@ -11814,7 +11481,7 @@ en iu gastejo aŭ iu ĝin de li ŝtelis aŭ prunteprenis ĝin kaj ne
 
 redonis…”
 
-”Ôvejk, bruto, himmellaudon**114**, fermu la faŭkon! Vi estas
+”Ŝvejk, bruto, himmellaudon**114**, fermu la faŭkon! Vi estas
 
 aŭ rafinita fripono aŭ stulta kamelo kaj dido. Vi havas ĉiam
 
@@ -11836,7 +11503,7 @@ skandalo? Diru do la veron, ĉu vi ĝin ŝtelis aŭ ne ŝtelis?”
 
 temas pri ŝtelita hundo.”
 
-”Ôvejk, Jesuo Maria, himmelherrgott, mi vin mortpafos,
+”Ŝvejk, Jesuo Maria, himmelherrgott, mi vin mortpafos,
 
 bestio, bruto, bovo, klozetulo. ĉu vi estas tiel idiota?”
 
@@ -11855,7 +11522,7 @@ bestion en mia loĝejo?”
 
 ”Por fari al vi ĝojon, sinjoro ĉefleŭtenanto.”
 
-Kaj la okuloj de Ôvejk bonule kaj tenere ekrigardis la vizaĝon de la ĉefleŭtenanto, kiu sidiĝis kaj eklamentis: ”Kial Dio
+Kaj la okuloj de Ŝvejk bonule kaj tenere ekrigardis la vizaĝon de la ĉefleŭtenanto, kiu sidiĝis kaj eklamentis: ”Kial Dio
 
 punas min per tiu ĉi bruto?”
 
@@ -11863,19 +11530,19 @@ La ĉefleŭtenanto sidis sur la seĝo en senvorta rezignacio
 
 kaj havis impreson, ke li ne havas forton ne nur por doni al
 
-Ôvejk kapobaton, sed eĉ ne por volvi al si cigaredon, kaj li
+Ŝvejk kapobaton, sed eĉ ne por volvi al si cigaredon, kaj li
 
-mem ne sciis, kial li sendas Ôvejkon por ’Bohemie’ kaj ’Praga ĵurnalo’, ke Ôvejk tralegu al si la anoncon de la kolonelo pri
+mem ne sciis, kial li sendas Ŝvejkon por ’Bohemie’ kaj ’Praga ĵurnalo’, ke Ŝvejk tralegu al si la anoncon de la kolonelo pri
 
 la ŝtelita hundo.
 
-Ôvejk revenis kun la gazetoj malfermitaj ĉe la rubriko de
+Ŝvejk revenis kun la gazetoj malfermitaj ĉe la rubriko de
 
 anoncoj. Li tute brilis kaj ĝoje raportis: ”Estas tio tie, sinjoro ĉefleŭtenanto, sinjoro kolonelo tiel bele priskribas tiun ŝtelitan grifonon, ĝojo tion legi, kaj eĉ, li promesas rekompencon
 
 de cent kronoj al tiu, kiu ĝin al li alkondukos. Tio estas tre
 
-bona rekompenco. Kutime oni donas rekompencon de kvindek kronoj. Certa Boòetêch el Koôíĝe, tiu vivtenis sin nur ĉimaniere. Li ĉiam ŝtelis hundon, poste serĉis en gazetanoncoj,
+bona rekompenco. Kutime oni donas rekompencon de kvindek kronoj. Certa Božetěch el Koŝíĝe, tiu vivtenis sin nur ĉimaniere. Li ĉiam ŝtelis hundon, poste serĉis en gazetanoncoj,
 
 al kiu ĝi perdiĝis kaj tuj tien iris. Foje li ŝtelis belan nigran
 
@@ -11887,24 +11554,19 @@ kostis al li la tutajn dek kronojn, ĝis fine skribis iu sinjoro, ke temas pri l
 
 li vidas, ke honestuloj tamen nur ankoraŭ ekzistas, kio lin
 
-vere ĝojigas. Laŭdire li principe trovas malĝusta rekompenci la honeston, sed ke por memoro li donacos al li sian libreton pri kulturado de hejmaj kaj ĝardenaj floroj. La kara Bo-
-
+vere ĝojigas. Laŭdire li principe trovas malĝusta rekompenci la honeston, sed ke por memoro li donacos al li sian libreton pri kulturado de hejmaj kaj ĝardenaj floroj. La kara Božetěch kaptis tiun nigran ŝpicon je la malantaŭaj kruroj, ĉirkaŭbatis per ĝi la kapon de tiu sinjoro kaj de tiu tempo ekintencis, ke li ne anoncos en ĵurnaloj. Li preferos vendi la beston al hundejo, se neniu volas ĝin serĉi per anoncoj.”
 **261**
-
-
 *e* LIBRO
 
-òetêch kaptis tiun nigran ŝpicon je la malantaŭaj kruroj, ĉirkaŭbatis per ĝi la kapon de tiu sinjoro kaj de tiu tempo ekintencis, ke li ne anoncos en ĵurnaloj. Li preferos vendi la beston al hundejo, se neniu volas ĝin serĉi per anoncoj.”
+”Iru kuŝi, Ŝvejk,” ordonis la ĉefleŭtenanto, ”vi kapablas paroli tiajn idiotaĵojn ĝis la mateno.” Ankaŭ li iris dormi kaj
 
-”Iru kuŝi, Ôvejk,” ordonis la ĉefleŭtenanto, ”vi kapablas paroli tiajn idiotaĵojn ĝis la mateno.” Ankaŭ li iris dormi kaj
-
-nokte li sonĝis pri Ôvejk, ke tiu ŝtelis ankaŭ ĉevalon de la
+nokte li sonĝis pri Ŝvejk, ke tiu ŝtelis ankaŭ ĉevalon de la
 
 kronprinco, alkondukis ĝin al li kaj la kronprinco ekkonis tiun
 
 ĉevalon dum parado, kiam li, la kompatinda ĉefleŭtenanto
 
-Lukáô, rajdis sur ĝi antaŭ sia kompanio.
+Lukáŝ, rajdis sur ĝi antaŭ sia kompanio.
 
 Matene la ĉefleŭtenanto sentis sin kiel post tradiboĉita
 
@@ -11912,25 +11574,25 @@ nokto , dum kiu oni lin kapobatis. Persekutis lin ia neordinare
 
 peza inkubo sur la animo. Li ekdormis ankoraŭ antaŭmatene, senfortigita de la terura sonĝo, kaj vekis lin frapado sur la
 
-pordon, ĉe kiu aperis la bonula vizaĝo de Ôvejk kun demando, je kioma horo li veku sinjoron ĉefleŭtenanton.
+pordon, ĉe kiu aperis la bonula vizaĝo de Ŝvejk kun demando, je kioma horo li veku sinjoron ĉefleŭtenanton.
 
-Lukáô eklamentis en la lito: ”Malaperu, bruto, tio estas io
+Lukáŝ eklamentis en la lito: ”Malaperu, bruto, tio estas io
 
 terura.”
 
-Kiam li jam vekiĝis kaj Ôvejk alportis al li matenmanĝon,
+Kiam li jam vekiĝis kaj Ŝvejk alportis al li matenmanĝon,
 
-la ĉefleŭtenanto estis surprizita per nova demando de Ôvejk:
+la ĉefleŭtenanto estis surprizita per nova demando de Ŝvejk:
 
 ”Obee mi raportas, sinjoro ĉefleŭtenanto, ĉu vi ne deziras, ke
 
 mi havigu al vi hundeton?”
 
-”Aŭdu, Ôvejk, mi havas tenton sendi vin antaŭ militan tribunalon,” diris la ĉefleŭtenanto kaj ekĝemis, ”sed oni vin liberigus, ĉar ion tiel kolose idiotan oni ne vidis en sia vivo.
+”Aŭdu, Ŝvejk, mi havas tenton sendi vin antaŭ militan tribunalon,” diris la ĉefleŭtenanto kaj ekĝemis, ”sed oni vin liberigus, ĉar ion tiel kolose idiotan oni ne vidis en sia vivo.
 
 Ekrigardu vin en spegulo. ĉu ne estas al vi malbone ĉe ekvido de via idiota mieno? Vi estas la plej stulta fenomeno de la
 
-naturo, kiun mi kiam ajn vidis. Nu, diru la veron, Ôvejk, ĉu vi
+naturo, kiun mi kiam ajn vidis. Nu, diru la veron, Ŝvejk, ĉu vi
 
 plaĉas al vi mem?”
 
@@ -11943,7 +11605,7 @@ plaĉas al vi mem?”
 
 plaĉas, en tiu spegulo mi aspektas iel oblikve aŭ tiel simile.
 
-Tiu spegulo ne estas facetita. Iam en ĉina komercejo de Stanêk oni havis konveksan spegulon, kaj se iu sin ekrigardis, li
+Tiu spegulo ne estas facetita. Iam en ĉina komercejo de Staněk oni havis konveksan spegulon, kaj se iu sin ekrigardis, li
 
 tuj sentis la bezonon vomi. La faŭko oblikva, la kapo kiel tino
 
@@ -11953,9 +11615,9 @@ kaj la spegulon oni devis tuj forigi.”
 
 La ĉefleŭtenanto sin forturnis, ekĝemis kaj trovis konvena
 
-okupi sin prefere pri blanka kafo ol pri Ôvejk.
+okupi sin prefere pri blanka kafo ol pri Ŝvejk.
 
-Ôvejk mastrumis jam en la kuirejo kaj la ĉefleŭtenanto Lukáô aŭdis lian kanton ***115***:
+Ŝvejk mastrumis jam en la kuirejo kaj la ĉefleŭtenanto Lukáŝ aŭdis lian kanton ***115***:
 
 *”Polvan turon jam eniras*
 
@@ -11979,13 +11641,13 @@ okupi sin prefere pri blanka kafo ol pri Ôvejk.
 
 forkraĉis.
 
-ĉe la pordo aperis la kapo de Ôvejk: ”Obee mi raportas,
+ĉe la pordo aperis la kapo de Ŝvejk: ”Obee mi raportas,
 
 sinjoro ĉefleŭtenanto, oni estas ĉi tie por vi el la kazerno, vi
 
 devas tuj iri al sinjoro kolonelo, estas ĉi tie kuriero.”
 
-Kaj li aldonis familiare: ”Ôajne tio estas pro tiu hundeto.”
+Kaj li aldonis familiare: ”Ŝajne tio estas pro tiu hundeto.”
 
 115 marŝo de grenadistoj en Aŭstri-Hungario, soldata kanteto.
 
@@ -12001,7 +11663,7 @@ Polva turo: belega gotika turo meze de Prago, konstruita en la j.
 
 Li diris tion angore kaj foriris, ĵetante pereigan rigardon al
 
-Ôvejk.
+Ŝvejk.
 
 Temis ne pri raporto, sed pri io pli malbona. La kolonelo
 
@@ -12011,7 +11673,7 @@ kancelarion.
 
 ”Antaŭ du jaroj, sinjoro ĉefleŭtenanto,” diris la kolonelo,
 
-”vi deziris esti translokita al la naŭdekunua regimento en Budêjovice. ĉu vi scias, kie situas Budêjovice? ĉe Vltava, jes, ĉe
+”vi deziris esti translokita al la naŭdekunua regimento en Budějovice. ĉu vi scias, kie situas Budějovice? ĉe Vltava, jes, ĉe
 
 Vltava kaj enfluas tien Ohĝe**116** aŭ io simila. La urbo aspektas, por tiel diri, simpatie, kaj se mi ne eraras, ĝi havas kajon. ĉu
 
@@ -12041,7 +11703,7 @@ vi deziris esti translokita al la naŭdekunua regimento. La ĉefkomandejo antaŭ
 
 regimento mankas tre multe da oficiroj, ĉar la serboj ĉiujn
 
-116 rivero en nordokcidenta Bohemio, kiu enfluas Elbon ĉe urbo Terezín. i do ne povas enflui la riveron Vltava ĉe Âeské Budêjovice, tiu ĉi urbo situas en suda Bohemio
+116 rivero en nordokcidenta Bohemio, kiu enfluas Elbon ĉe urbo Terezín. i do ne povas enflui la riveron Vltava ĉe Âeské Budějovice, tiu ĉi urbo situas en suda Bohemio
 
 **264**
 
@@ -12050,7 +11712,7 @@ regimento mankas tre multe da oficiroj, ĉar la serboj ĉiujn
 
 m o r t i g i s . Mi donas al vi mian honoran vorton, ke maksimume post tri tagoj vi estos ĉe la naŭdekunua regimento en
 
-Budêjovice, kie formas sin m a r ŝ b a t a l i o n o j . Vi ne devas danki. La armeo bezonas oficirojn, kiuj…”
+Budějovice, kie formas sin m a r ŝ b a t a l i o n o j . Vi ne devas danki. La armeo bezonas oficirojn, kiuj…”
 
 Kaj ne sciante, kion diri plu, li ekrigardis la poŝhorloĝon kaj
 
@@ -12062,17 +11724,17 @@ Per tio estis la ”agrabla” interparolo finita kaj al la ĉefleŭtenanto tre 
 
 anoncis, ke en la plej proksimaj tagoj li veturos al la fronto kaj aranĝos do adiaŭan vesperon en la strato Nekázanka.
 
-Reveninte hejmen, li diris signifoplene al Ôvejk: ”ĉu vi scias, Ôvejk, kio estas marŝbataliono?”
+Reveninte hejmen, li diris signifoplene al Ŝvejk: ”ĉu vi scias, Ŝvejk, kio estas marŝbataliono?”
 
 ”Obee mi raportas, sinjoro ĉefleŭtenanto, ke marŝbataliono estas marŝbatlo kaj marŝkompanio estas marŝko. Ni tion
 
 ĉiam mallongigas.”
 
-”Mi anoncas al vi do, Ôvejk,” diris la ĉefleŭtenanto per solena voĉo, ”ke vi veturos kun mi kaj kun m a r ŝ b a t l o , se plaĉas al vi tia mallongigo. Sed ne imagu, ke en la fronto vi faros similajn idiotaĵojn kiel ĉi tie. ĉu vi havas ĝojon?”
+”Mi anoncas al vi do, Ŝvejk,” diris la ĉefleŭtenanto per solena voĉo, ”ke vi veturos kun mi kaj kun m a r ŝ b a t l o , se plaĉas al vi tia mallongigo. Sed ne imagu, ke en la fronto vi faros similajn idiotaĵojn kiel ĉi tie. ĉu vi havas ĝojon?”
 
 ”Obee mi raportas, sinjoro ĉefleŭtenanto, ke mi havas
 
-egan ĝojon,” respondis la brava soldato Ôvejk, ”tio estos io
+egan ĝojon,” respondis la brava soldato Ŝvejk, ”tio estos io
 
 belega, se ni ambaŭ kune falos por sinjoro imperiestro kaj lia
 
@@ -12089,7 +11751,7 @@ POSTPAROLO AL LA UNUA PARTO
 
 Finante la unuan parton de la romano ”Aventuroj de la
 
-brava soldato Ôvejk (En la ariero) mi anoncas, ke nun rapide sekvos du partoj: ”En la fronto” kaj ”En la kaptiteco”.
+brava soldato Ŝvejk (En la ariero) mi anoncas, ke nun rapide sekvos du partoj: ”En la fronto” kaj ”En la kaptiteco”.
 
 Ankaŭ en tiuj pliaj partoj la soldatoj kaj la loĝantaro parolos
 
@@ -12121,16 +11783,10 @@ pseŭdomoralo ne prijuĝas la enhavon kaj kun ekscito atakas
 
 unuopajn vortojn.
 
-Antaŭ jaroj mi legis kritikon de novelo, kie la kritikisto ek-
-
+Antaŭ jaroj mi legis kritikon de novelo, kie la kritikisto ekscitiĝis super tio, ke la aŭtoro skribis: ”Li mungis kaj viŝis al
 117 profesoro, aŭtoro de libroj pri bonkonduto, en la j. 1919 — 1921 ceremoniestro de la prezidento T.G. Masaryk
-
 **266**
-
-
 *e* LIBRO
-
-scitiĝis super tio, ke la aŭtoro skribis: ”Li mungis kaj viŝis al
 
 si la nazon” Tio laŭdire kontraŭas ĉion estetikan, noblan, kion
 
@@ -12146,7 +11802,7 @@ Homoj, kiujn ekscitas akra esprimo, estas malkuraĝuloj,
 
 damaĝas la kulturon kaj karakterojn. Ili edukus la nacion kiel
 
-grupon da trosentemaj hometoj, da masturbantoj de pseŭdokulturo laŭ la ekzemplo de sankta Alojzo, pri kiu oni rakontas en la libro de la mona˛o Eŭstakio, ke ekaŭdinte, kiel ia
+grupon da trosentemaj hometoj, da masturbantoj de pseŭdokulturo laŭ la ekzemplo de sankta Alojzo, pri kiu oni rakontas en la libro de la monaĥo Eŭstakio, ke ekaŭdinte, kiel ia
 
 viro ellasis siajn gasojn kun tondra bruo, sankta Alojzo komencis plori kaj trankviliĝis nur per preĝo.
 
@@ -12162,7 +11818,7 @@ oni fakte parolas.
 
 De la gastejestro Palivec ni ne povas postuli, ke li parolu
 
-tiel delikate kiel sinjorino Lauda**118**, doktoro Guth, sinjorino Olga Fastr**119** kaj la tuta vico da aliaj, kiuj la tutan ĉe˛oslo-vakan respublikon plej prefere ŝanĝus al granda salono kun
+tiel delikate kiel sinjorino Lauda**118**, doktoro Guth, sinjorino Olga Fastr**119** kaj la tuta vico da aliaj, kiuj la tutan ĉeĥoslo-vakan respublikon plej prefere ŝanĝus al granda salono kun
 
 pargeto, kie oni paŝus en frakoj, gantoj, parolus per elektitaj
 
@@ -12212,23 +11868,16 @@ kaj precize, kiel mi faris, ke li tiel ne parolu (sed tion mi ne
 
 intencis), mi nepre ofendus tiun bonan homon.
 
-Per senafektaj vortoj, simple kaj fidele li esprimis, kiel ĉe-
-
-˛oj abomenas servilecon, kaj eĉ li mem tion ne sciis. Tio estis en la sango, tiu malestimo al la imperiestro kaj al decaj
+Per senafektaj vortoj, simple kaj fidele li esprimis, kiel ĉeĥoj abomenas servilecon, kaj eĉ li mem tion ne sciis. Tio estis en la sango, tiu malestimo al la imperiestro kaj al decaj
 
 esprimoj.
 
 
 Ankaŭ Otto Katz vivas. Temas pri vera figuro de feldkurato.
 
-Post la ŝtatrenverso li pendigis ĉion sur hokon, forlasis la eklezion kaj nun vivtenas sin kiel prokuristo en fabriko de bronzo kaj farboj en norda Bohemio. Li skribis al mi longan lete-
-
+Post la ŝtatrenverso li pendigis ĉion sur hokon, forlasis la eklezion kaj nun vivtenas sin kiel prokuristo en fabriko de bronzo kaj farboj en norda Bohemio. Li skribis al mi longan leteron, en kiu li minacas, ke li reguligos kun mi la kontojn. Scie,
 **268**
-
-
 *e* LIBRO
-
-ron, en kiu li minacas, ke li reguligos kun mi la kontojn. Scie,
 
 iu germana gazeto publikigis tradukon de unu ĉapitro, kie mi
 
@@ -12240,11 +11889,11 @@ Homoj kiel la mortinto Bretschneider, ŝtata detektivo de malnova Aŭstrio, anka
 
 Mi ne scias, ĉu per tiu ĉi verko mi atingos tion, kion mi intencis. Jam la fakto, ke mi aŭdis unu homon insulti la alian: ”Vi
 
-estas idiota kiel Ôvejk,” tion ĝuste ne atestas. Sed se la vorto
+estas idiota kiel Ŝvejk,” tion ĝuste ne atestas. Sed se la vorto
 
-Ôvejk iĝos nova insulto en ilia abunda kolekto, mi devos kontentiĝi per tiu ĉi pliriĉigo de la ĉeą lingvo.
+Ŝvejk iĝos nova insulto en ilia abunda kolekto, mi devos kontentiĝi per tiu ĉi pliriĉigo de la ĉeĥ lingvo.
 
-**Jaroslav Haôek**
+**Jaroslav Haŝek**
 
 **269**
 
@@ -12277,13 +11926,13 @@ anoncas intencon ludi (el la germana Bettel) betlon ( ”almozi”, Bettel = alm
 
 ke li ne havu eĉ unu prenon dum la ludo
 
-*bu˛tetoj bu˛toj*
+*buĥtetoj buĥtoj*
 
-ĉeąj brikformaj kukoj, farĉitaj per marmelado,
+ĉeĥj brikformaj kukoj, farĉitaj per marmelado,
 
 papavo, kazeo k.s.
 
-Bu˛tetoj — malgrandaj nefarĉitaj bu˛toj, kiujn
+Buĥtetoj — malgrandaj nefarĉitaj buĥtoj, kiujn
 
 oni manĝas plej ofte kun ŝodo
 
@@ -12313,13 +11962,13 @@ k.s., kaj samtempe vendis diversajn tiuspecajn
 
 objektojn
 
-*dur˛o*
+*durĥo*
 
 esprimo el kartludo mariaĝo — la ludanto, kiu
 
 anoncas intencon ludi (el la germana ”durch”)
 
-dur˛on, devas ludi tiel, ke li akiru ĉiujn prenojn
+durĥon, devas ludi tiel, ke li akiru ĉiujn prenojn
 
 dum la ludo
 
@@ -12368,7 +12017,7 @@ Sovaĝa okcidento. Kaŭbojoj elstaris per eminenta rajdista arto
 
 *knedllikoj*
 
-ĉeąj kneditaj farunbuloj, tipa ĉeą manĝaĵo
+ĉeĥj kneditaj farunbuloj, tipa ĉeĥ manĝaĵo
 
 kriminalistiko scienco, okupiĝo pri kriminalaj
 
@@ -12410,7 +12059,7 @@ solvaĵo de sapo en alkoholo, kun aldono de kamforo, amoniako kaj eteroleoj
 
 *oŭkropo*
 
-ĉeą supo el graso, ajlo, pipro kaj salo, kun proporcia kvanto da rostitaj pankubetoj, sen kia ajn
+ĉeĥ supo el graso, ajlo, pipro kaj salo, kun proporcia kvanto da rostitaj pankubetoj, sen kia ajn
 
 alia aldonaĵo (viando, legomo ktp.)
 

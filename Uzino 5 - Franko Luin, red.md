@@ -1169,7 +1169,7 @@ Albert Carlson, malnova enmigrinto, estas alie. Mi estas en tiu aĝo, kiam la ka
 
 Dum periodo de mia vivo mi havis plurajn loĝejojn.
 
-Mi loĝis en domoj ekipitaj kaj instalitaj kun ĉiuj tiuj meąnikaj aĵoj, kiujn la homo eltrovis por altigi sian kom-forton kaj bonfarton sur tiu ĉi tero. Mi havis spacajn domoj, sed en neniu el ili mi sentis min hejme. Mi ne loĝis longe en iu el ili. Mi estas posedinta plurajn loĝejoj, sed neniun hejmon.
+Mi loĝis en domoj ekipitaj kaj instalitaj kun ĉiuj tiuj meĥnikaj aĵoj, kiujn la homo eltrovis por altigi sian kom-forton kaj bonfarton sur tiu ĉi tero. Mi havis spacajn domoj, sed en neniu el ili mi sentis min hejme. Mi ne loĝis longe en iu el ili. Mi estas posedinta plurajn loĝejoj, sed neniun hejmon.
 
 ĉi tie en mia hotelĉambro kun numero 20 sur la pordo, mi volas resti ĝis mi povos. Antaŭ nelonge mi skribis al mia pliaĝa filo, kiu havas mian baptonomon Albert: ”ĉi tie en Laguna Beach mi intencas resti kaj loĝi en tiu ĉi hotelo dum mia restanta vivo, se mi havos rimedojn por tio. Mi volas sidi ĉi tie ĉe mia fenestro kaj rigardi eksteren al la oceano kaj pensi pri la okazintaĵoj, kiujn mi travivis.”
 
@@ -1290,7 +1290,7 @@ Nun mi sentis min mem kiel reaperanto de tiu legendo, kiu nek trovis sian edzino
 
 estus povinta esti for dum tri jarcentoj, tio ja ne farus pli grandan diferencon, mi ne estus povinta senti min pli fremda. Mi reaperis el la pasinteco kaj mi vagadis kaj fantomis en mia hejmregiono.
 
-Mi estus povinta, same kiel la alia reaperanto, iri al la popolregistranto de la vilaĝo. Se li estus malferminta la popolregistron, li estus trovinta en ĝi, ke mi naskiĝis en la paro˛o Sjöhult antaŭ sesdek kvar jaroj. Plue li estus trovinta, ke mi estas filo de servutbienisto Ernst Gottfrid Karlsson kaj lia edzino Anna Magdalena Johansdotter, loĝintaj en la servutbieno sur Lindkullen, apartenanta al vilaĝo Högaberg, pli poste posedanto de deksesona hubo en la vilaĝo Källebäck. La popolregistranto estus ankaŭ vidinta en la libro, ke mi prenis translokiĝan ates-ton okaze de mia vojaĝo al Usono en kaj ke mi restas sola sur tiu ĉi tero el la ok infanoj de la geed-zoj Karlsson.
+Mi estus povinta, same kiel la alia reaperanto, iri al la popolregistranto de la vilaĝo. Se li estus malferminta la popolregistron, li estus trovinta en ĝi, ke mi naskiĝis en la paroĥo Sjöhult antaŭ sesdek kvar jaroj. Plue li estus trovinta, ke mi estas filo de servutbienisto Ernst Gottfrid Karlsson kaj lia edzino Anna Magdalena Johansdotter, loĝintaj en la servutbieno sur Lindkullen, apartenanta al vilaĝo Högaberg, pli poste posedanto de deksesona hubo en la vilaĝo Källebäck. La popolregistranto estus ankaŭ vidinta en la libro, ke mi prenis translokiĝan ates-ton okaze de mia vojaĝo al Usono en kaj ke mi restas sola sur tiu ĉi tero el la ok infanoj de la geed-zoj Karlsson.
 
 Mi estas la sola vivanto el tiu infanaro, kiu naskiĝis en la servutbienista dometo sur Linkullen, kiu ampleksis unu ĉambron kaj kuirejon. Sed mi ne serĉis tiun dome-ton, ĝi ja estis for jam kiam mi forvojaĝis, mi ne serĉis malaperintan edziĝkorton kaj neniun edzinon. Mi ne serĉis domon, nek vivantajn homojn. Mi venis por vizito al la mortintoj.
 
@@ -1331,7 +1331,7 @@ Venis tien unu fojon persa instruita teologo. La tutan vivon li esploradis la es
 
 Legante la artikolon oni miras, kio ĝenis la caran cenzuron.
 
-ĉu ne en la vero artikolo en pli frua numero, pri ”Milito ˘ina-Japana” pli ĝenis? in tamen ne verkis Lev Tolstoj, sed iu pli ano-nima P. B-ĝe, do ne same interesa por esperantistoj.
+ĉu ne en la vero artikolo en pli frua numero, pri ”Milito Ĥina-Japana” pli ĝenis? in tamen ne verkis Lev Tolstoj, sed iu pli ano-nima P. B-ĝe, do ne same interesa por esperantistoj.
 
 La rakonto estas lingve en la origina formo, escepte de evi-dentaj preseraroj, kiujn mi korektis. Mankas indiko pri tradukin-to. | FL
 
@@ -1378,26 +1378,26 @@ Tiam turko, kiu servis en la Surata limdepagejo kaj tie ĉi sidis, fumante pipon
 
 ”Vane vi estas tiel certigitaj je la vereco de via Roma religio,” li diris. ”Via religio jam antaŭ ĉirkaŭ sescent jaroj estas anstataŭita per la vera religio de Mahometo.
 
-Kaj, kiel vi mem vidas, la vera religio, de Mahometo ĉiam pli kaj pli disvastiĝas tiel en Eŭropo, kiel ankaŭ en Azio kaj eĉ en la klera ˘inujo. Vi mem konfesas, ke la
+Kaj, kiel vi mem vidas, la vera religio, de Mahometo ĉiam pli kaj pli disvastiĝas tiel en Eŭropo, kiel ankaŭ en Azio kaj eĉ en la klera Ĥinujo. Vi mem konfesas, ke la
 
 
 hebreoj estas forĵetitaj de Dio, kaj kiel pruvon de tio ĉi vi montras tiun fakton, ke la hebreoj estas malaltigataj kaj ilia religio ne disvastiĝas. Konfesu do la verecon de la religio de Mahometo, ĉar ĝi estas en plena grandeco kaj ĉiam pli disvastiĝas. Savitaj estos nur tiuj, kiuj kredas je la lasta profeto de Dio, je Mahometo. Kaj eĉ el tiuj ĉi nur la partianoj de Omaro kaj ne de Ali, ĉar la partianoj de Ali estas herezuloj.”
 
 ĉe tiuj ĉi vortoj la persa teologo, kiu apartenis al la sekto de Ali volis kontraŭparoli. Sed en la kafejo en tiu minuto komenciĝis granda disputado inter ĉiuj alilanduloj de diversaj religioj kaj sektoj, kiuj tie sin trovis. Tie estis abesinaj kristanoj, hindaj lamoj, izmaelidoj kaj fajr-adorantoj. ĉiuj disputis pri la esenco de Dio kaj pri tio, en kia maniero oni devas adori Lin. ĉiu konfirmis, ke nur en lia lando oni konas la veran Dion kaj oni scias, kiel oni devas Lin adori. ĉiuj disputis kaj kriis. Nur unu
 
-˛ino, kiu tie estis, religiano de Konfucio, sidis trankvile en angulo de la kafejo kaj ne partoprenis en la disputoj.
+ĥino, kiu tie estis, religiano de Konfucio, sidis trankvile en angulo de la kafejo kaj ne partoprenis en la disputoj.
 
 Li trinkis teon, aŭskultis, kion oni parolis, sed mem li silentis. La turko, kiu rimarkis lin en la mezo de la disputado, turnis sin al li kaj diris:
 
-”Subtenu min almenaŭ vi, bona ˛ino. Vi silentas, sed vi povus diri ion al mia bono. Mi scias, ke ĉe vi en ˘inujo estas nun enkondukataj diversaj religioj. Viaj komer-cistoj ofte diradis al mi, ke viaj ˛inoj el ĉiuj religioj kalkulas la mahometan la plej bona kaj volonte ĝin akceptas. Subtenu do miajn vortojn kaj diru, kion vi pensas pri la vera Dio kaj pri Lia profeto.”
+”Subtenu min almenaŭ vi, bona ĥino. Vi silentas, sed vi povus diri ion al mia bono. Mi scias, ke ĉe vi en Ĥinujo estas nun enkondukataj diversaj religioj. Viaj komer-cistoj ofte diradis al mi, ke viaj ĥinoj el ĉiuj religioj kalkulas la mahometan la plej bona kaj volonte ĝin akceptas. Subtenu do miajn vortojn kaj diru, kion vi pensas pri la vera Dio kaj pri Lia profeto.”
 
 ”Jes, jes, diru, kion vi pensas,” turnis sin al li ankaŭ la aliaj.
 
-La ˛ino, sekvanto de Konfucio, fermis la okulojn, ek-meditis kaj poste, malferminte la okulojn, eletendis la manojn el la larĝaj manikoj de sia vesto, kunmetis ilin sur la brusto kaj ekparolis per mallaŭta kaj trankvila voĉo.
+La ĥino, sekvanto de Konfucio, fermis la okulojn, ek-meditis kaj poste, malferminte la okulojn, eletendis la manojn el la larĝaj manikoj de sia vesto, kunmetis ilin sur la brusto kaj ekparolis per mallaŭta kaj trankvila voĉo.
 
 ”Sinjoroj,” li diris, ”ŝajnas al mi, ke la memamo de la homoj pli ol ĉio alia malhelpas al ilia konsenteco en la afero de religio. Se vi volos min aŭskulti, mi klarigos tion ĉi al vi per ekzemplo.
 
-Mi elveturis el ˘inujo Suraton sur angla vaporŝipo, kiu ĉirkaŭveturis la tutan mondon. En la vojo ni haltis apud la orienta bordo de la insulo Sumatro, por preni akvon. En tagmezo ni eliris sur la teron kaj sidiĝis sur la bordo de la maro en la ombro de kokosaj palmoj, ne malproksime de unu vilaĝo de la insulanoj. Ni sidis kelke da homoj el diversaj landoj.
+Mi elveturis el Ĥinujo Suraton sur angla vaporŝipo, kiu ĉirkaŭveturis la tutan mondon. En la vojo ni haltis apud la orienta bordo de la insulo Sumatro, por preni akvon. En tagmezo ni eliris sur la teron kaj sidiĝis sur la bordo de la maro en la ombro de kokosaj palmoj, ne malproksime de unu vilaĝo de la insulanoj. Ni sidis kelke da homoj el diversaj landoj.
 
 Dum ni sidis, al ni alvenis blindulo. Tiu ĉi homo blindiĝis, kiel ni poste eksciis, de tio, ke li tro longe kaj obstine rigardadis la sunon, ĉar li volis ekkompreni, kio estas la suno. Li volis tion ĉi ekscii, por ekposedi la lumon de la suno.
 
@@ -1453,11 +1453,11 @@ La direktisto. estis homo prudenta kaj aŭskultis la interparolon silente, dum o
 
 Tiel diris la saĝa direktisto, kiu multe veturis tra la mondo kaj multe rigardadis supren al la ĉielo.”
 
-”Jes, la eraroj kaj malkonsentoj de la homoj en la afero de religio venas de memamo,” daŭrigis la ˛ino, lernanto de Konfucio. ”Kio estas kun la suno, tio sama estas kun Dio. ĉiu homo volas, ke li havu sian propran Dion, aŭ almenaŭ Dion de sia hejma lando. ĉiu popolo volas fermi en sia sanktejo Tiun, kiun ampleksi ne povas la tuta mondo. Kaj ĉu povas ia sanktejo kompari sin kun tiu sanktejo, kiun konstruis Dio mem, por unuigi en ĝi ĉiujn homojn en unu religion, en unu kredon? ĉiuj ho-maj temploj estas faritaj laŭ la modelo de tiu ĉi templo
+”Jes, la eraroj kaj malkonsentoj de la homoj en la afero de religio venas de memamo,” daŭrigis la ĥino, lernanto de Konfucio. ”Kio estas kun la suno, tio sama estas kun Dio. ĉiu homo volas, ke li havu sian propran Dion, aŭ almenaŭ Dion de sia hejma lando. ĉiu popolo volas fermi en sia sanktejo Tiun, kiun ampleksi ne povas la tuta mondo. Kaj ĉu povas ia sanktejo kompari sin kun tiu sanktejo, kiun konstruis Dio mem, por unuigi en ĝi ĉiujn homojn en unu religion, en unu kredon? ĉiuj ho-maj temploj estas faritaj laŭ la modelo de tiu ĉi templo
 
 — la mondo de Dio. En ĉiuj temploj sin trovas lavujoj, arkaĵoj, sanktaj lampoj, sanktaj figuroj, surskriboj, libroj de leĝoj, oferoj, altaroj kaj pastroj. En kia do templo sin trovas tia lavujo kiel la oceano, tia arkaĵo kiel la arkaĵo ĉiela, tiaj lumiloj kiel la suno, luno kaj steloj, tiaj figuroj kiel vivaj homoj reciproke amantaj kaj helpantaj unu alian? Kie sin trovas surskriboj pri la boneco de Dio tiom same kompreneblaj kiel tiuj bonfaroj, kiuj ĉie estas disĵetitaj de Dio por la feliĉo de la homoj? Kie estas tia libro de leĝoj, kiu estus tiel klara al ĉiu kiel tiu libro, kiu estas skribita en lia koro? Kie estas oferoj similaj al tiuj sin-memoferoj, kiujn amantaj homoj alportas al siaj proksimuloj? Kaj kie estas altaro simila al la koro de bona ho-mo, sur kiu Dio mem akceptas oferon? Ju pli alte homo komprenos Dion, tiom pli bone li Lnos. Kaj ju pli bone li konos Dion, des pli multe li proksimiĝados al Li, imitados Lian bonecon, kompatemecon kaj amon al la homoj. Kaj tial tiu, kiu vidas la tutan lumon de la suno plenigantan la mondon, ne kondamnu kaj ne malestimu tiun superstiĉan homon, kiu en sia idolo vidas nur unu radion de tiu sama lumo; li ne malestimu ankaŭ tiun ne-kredanton, kiu blindiĝis kaj tute ne vidas lumon.”
 
-Tiel diris la ˛ino, lernanto de Konfucio, kaj ĉiuj, kiuj estis en la kafejo, eksilentis kaj ne disputis plu pri tio, kies religio estas pli bona.
+Tiel diris la ĥino, lernanto de Konfucio, kaj ĉiuj, kiuj estis en la kafejo, eksilentis kaj ne disputis plu pri tio, kies religio estas pli bona.
 
 Lev Tolstoj
 

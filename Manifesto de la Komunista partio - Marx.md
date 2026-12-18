@@ -84,9 +84,7 @@ Kaj nun Ruslando! Dum la revolucio de 1848/49 ne nur la eŭropaj princoj sed ank
 
 La caro estis proklamita ĉefo de la eŭropa reakcio. Hodiaŭ li estas militkaptito de la revolucio en Gatĉina8, kaj Ruslando formas la avangardon de la revolucia agado en Eŭropo.
 
-La ”Komunista Manifesto” havis la taskon proklami la neeviteble antaŭstarantan dissolviĝon de la moderna burĝa proprieto. Sed en Rusio ni trovas, krom rapide ekfloranta kapitalisma trompo kaj nur ĵus evoluanta burĝa terproprieto, la duonon de la tero kiel komunan proprieton de la kamparanoj. Ekestas la demando: ĉu la rusa obŝĉina, formo de la malnovega komuna proprieto je tero, kvankam forte subfo-8
-
-Post la mortigo de la caro Aleksandro la Dua fare de membroj de la sekreta organizaĵo ”Narodniki” (popolamikoj) dum , la posteulo Aleksandro la Tria kaŝiĝis en la Kastelo Gatĉina proksime de Sankt-Peterburgo. (Trad.)
+La ”Komunista Manifesto” havis la taskon proklami la neeviteble antaŭstarantan dissolviĝon de la moderna burĝa proprieto. Sed en Rusio ni trovas, krom rapide ekfloranta kapitalisma trompo kaj nur ĵus evoluanta burĝa terproprieto, la duonon de la tero kiel komunan proprieton de la kamparanoj. Ekestas la demando: ĉu la rusa obŝĉina, formo de la malnovega komuna proprieto je tero, kvankam forte subfoPost la mortigo de la caro Aleksandro la Dua fare de membroj de la sekreta organizaĵo ”Narodniki” (popolamikoj) dum , la posteulo Aleksandro la Tria kaŝiĝis en la Kastelo Gatĉina proksime de Sankt-Peterburgo. (Trad.)
 
 
 sita, povos senpere transiri al la pli alta formo de komunisma komuna proprieto? Aŭ, ĉu inverse, ĝi devas antaŭe trairi la saman procezon de dissolviĝo, kiu karakterizas la historian evoluon de la Okcidento?
@@ -696,7 +694,7 @@ Laŭ sia historia pozicio la franca kaj la angla aristokratioj estis kompetentaj
 
 Restis nur la batalo per rimedoj de la literaturo. Sed ankaŭ sur la kampo de la literaturo fariĝis neakcepteblaj la malnovaj paroloj de la restaŭra periodo38. Por gajni simpation, la aristokratio devis laŭŝajne malatenti siajn interesojn por povi formuli en la intereso de la ekspluatata laborista klaso sian aku-zon kontraŭ la burĝaro. Tiel la aristokratio sin venĝis kantan-te mokkantojn pri sia nova reganto kaj flustrante en ties ore-lojn pli malpli katastrofajn profetaĵojn.
 
-Tiel formiĝis la feŭdisma socialismo, duone plendkanto, duone pamfleto, duone e˛o pri la pasinteco, duone minaco de la estonteco, foje vundinte la koron de la burĝaro per amara, sprite detrua juĝo, ĉiam impresante komika pro la kompleta nekapableco kompreni la iron de la moderna historio.
+Tiel formiĝis la feŭdisma socialismo, duone plendkanto, duone pamfleto, duone eĥo pri la pasinteco, duone minaco de la estonteco, foje vundinte la koron de la burĝaro per amara, sprite detrua juĝo, ĉiam impresante komika pro la kompleta nekapableco kompreni la iron de la moderna historio.
 
 
 Por gajni por si la popolon, la aristokratio flirtigis kiel fla-gon la proletan almozulsakon. Sed kiom ajn la popolo sekvis la aristokration, ĝi ekvidis sur ties postaĵo la malnovajn feŭdajn blazonojn kaj diskuris ridaĉante laŭte kaj senrespekte.
@@ -720,7 +718,7 @@ En la politika praktiko pro tio ili partoprenas ĉiujn per-fortojn kontraŭ la l
 
 Kiel iris la pastro ĉiam man-en-mane kun la feŭdistoj, tiel faras la pastra socialismo kun la feŭda.
 
-Nenio pli facila, ol doni socialisman koloron al la kristana asketismo. ĉu ne ankaŭ la kristanismo agitis kontraŭ la privata proprieto, kontraŭ geedzeco, kontraŭ la ŝtato? ĉu ĝi ne predikis, ke sur ties lokon venu bonfaremo kaj malriĉeco, celibato kaj voluptomortigo, vivo en mona˛(in)ejo kaj ekle-zio? La kristana socialismo nur estas la sankta akvo, per kiu la pastro benas la ĉagrenon de la aristokratoj.
+Nenio pli facila, ol doni socialisman koloron al la kristana asketismo. ĉu ne ankaŭ la kristanismo agitis kontraŭ la privata proprieto, kontraŭ geedzeco, kontraŭ la ŝtato? ĉu ĝi ne predikis, ke sur ties lokon venu bonfaremo kaj malriĉeco, celibato kaj voluptomortigo, vivo en monaĥ(in)ejo kaj ekle-zio? La kristana socialismo nur estas la sankta akvo, per kiu la pastro benas la ĉagrenon de la aristokratoj.
 
 b) Etburĝa socialismo
 
@@ -752,7 +750,7 @@ La germanaj literaturistoj laboris sole por akordigi la novajn francajn ideojn k
 
 Tiu alproprigo okazis same kiel oni entute alproprigas al si fremdan lingvon, nome per tradukado.
 
-Estas konate, kiel mona˛oj skribis banalajn katolikajn his-torietojn pri sanktuloj sur manuskriptojn, sur kiuj estis skri-bitaj la klasikaj verkoj el la antikva pagana epoko. Rilate la profanan francan literaturon la germanaj literaturistoj inver-sigis tiun procezon. Sian filozofian stultaĵon ili skribis sub la francan originalon. Ekz. sub la francan kritikon kontraŭ la ekonomia funkcio de la mono ili skribis ”fremdiĝo de la hu-maneco”, sub la francan kritikon kontraŭ la burĝa ŝtato ili skribis ”neniigo de regado de la abstrakte ĝenerala”, ktp.
+Estas konate, kiel monaĥoj skribis banalajn katolikajn his-torietojn pri sanktuloj sur manuskriptojn, sur kiuj estis skri-bitaj la klasikaj verkoj el la antikva pagana epoko. Rilate la profanan francan literaturon la germanaj literaturistoj inver-sigis tiun procezon. Sian filozofian stultaĵon ili skribis sub la francan originalon. Ekz. sub la francan kritikon kontraŭ la ekonomia funkcio de la mono ili skribis ”fremdiĝo de la hu-maneco”, sub la francan kritikon kontraŭ la burĝa ŝtato ili skribis ”neniigo de regado de la abstrakte ĝenerala”, ktp.
 
 La subŝovon de tiaj filozofiaj frazoj sub la francajn espri-mojn ili baptis ”filozofio de la ago”, ”vera socialismo”, ”germana scienco pri socialismo”, ”filozofia motivigo de la socialismo” ktp.
 
@@ -764,7 +762,7 @@ La batalo de la germana, aparte de la prusa burĝaro kontraŭ la feŭdistoj kaj 
 
 Tiel doniĝis al la ”vera” socialismo la dezirita okazo, kontraŭmeti la socialistajn postulojn al la politika movado, ĵeti la tradiciajn anatemojn kontraŭ liberalismo, kontraŭ la reprezentantoj-ŝtatoj, kontraŭ burĝa konkurenco, burĝa gazetar-libereco, burĝa juro, burĝa libereco kaj egaleco, predikante al la popolamaso, ke nenion ĝi povus gajni ĉe ĉi tiu burĝa movado, sed kontraŭe, ĉion povos perdi. La germana socialismo
 
-ĝustatempe forgesis, ke la franca kritiko, kies sensprita e˛o ĝi estis, antaŭkondiĉas la modernan burĝan socion kun siaj konformaj materiaj vivkondiĉoj kaj konvena politika konstitucio, ĉio estis antaŭkondiĉoj, pri kies atingo oni ankoraŭ batalis en Germanio.
+ĝustatempe forgesis, ke la franca kritiko, kies sensprita eĥo ĝi estis, antaŭkondiĉas la modernan burĝan socion kun siaj konformaj materiaj vivkondiĉoj kaj konvena politika konstitucio, ĉio estis antaŭkondiĉoj, pri kies atingo oni ankoraŭ batalis en Germanio.
 
 Al la germanaj absolutaj registaroj kun ilia postsekvanta-ro el pastroj, instuistoj, junkroj kaj burokratoj ĝi servis kiel bonvena birdotimigilo kontraŭ la minace leviĝanta burĝaro.
 

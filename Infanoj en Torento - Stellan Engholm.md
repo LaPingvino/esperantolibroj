@@ -560,7 +560,7 @@ Li tute forgesis ĉion, kio ĵus okazis. Estis tiel silente, tiel mirinde bele. 
 
 Baldaŭ li tamen eksentis la malvarmon, kaj kiam li ekvidis la patrinon antaŭ la hejma pordo, li reiris al ŝi. Li ekmemoris pri la patro, pri liaj strangaj vortoj kaj lia timiga konduto.
 
-Sed tiujn pensojn tuj forigis la animpleniga travivaĵo apud la sablejo. Certe tiel sentis la paŝtistoj sur la herbejoj apud Be-tleęmo, kiam en la nokto aperis la anĝeloj de Dio.
+Sed tiujn pensojn tuj forigis la animpleniga travivaĵo apud la sablejo. Certe tiel sentis la paŝtistoj sur la herbejoj apud Be-tleĥmo, kiam en la nokto aperis la anĝeloj de Dio.
 
 —Kien vi kuris? la patrino demandis plorvoĉe kaj kompate. Vi tuj devas enveni, alie vi malvarmumos.
 
@@ -2013,7 +2013,7 @@ Aliaj infanoj elspezas multe pli por kino, dolĉaĵoj, sportiloj kaj aliaj afero
 
 —Kial vi parolas pri aliaj infanoj? Kaj vi diras, ke estas plezuro por li. Bone. Sed kial li ne povas uzi krajonon kaj paperon kiel antaŭe kaj siajn akvofarbojn kaj kretojn?
 
-—Nu, povus ja esti. Sed li tiom sopiris. Veraj pentristoj pentras plej multe per oleofarbo. Vi ja scias, ke la geinstruistoj montras intereson por li, kaj dum la lasta ekzameno la paroęstro atentis speciale liajn laboraĵojn kaj diris, ke li havas veran talenton kaj eble iam fariĝos granda pentristo.
+—Nu, povus ja esti. Sed li tiom sopiris. Veraj pentristoj pentras plej multe per oleofarbo. Vi ja scias, ke la geinstruistoj montras intereson por li, kaj dum la lasta ekzameno la paroĥstro atentis speciale liajn laboraĵojn kaj diris, ke li havas veran talenton kaj eble iam fariĝos granda pentristo.
 
 —Sensencaĵo! Vi imagas, ke li estas io eksterordinara pro tio ke li … Nu. Tiaj aferoj estas por riĉaj homoj, kiuj povas pasigi sian tempon per ludo anstataŭ per honesta laboro. Sed sufiĉas. Farite estas farite. Sed: ne ripetu tian stultaĵon, tion mi diras!
 
@@ -2863,7 +2863,7 @@ Johano silente aŭskultis la disputeton inter patrino kaj filino. Kiam la patrin
 
 —Vi volas montri vin … en novaj ŝuoj! Sed viaj ŝuoj estas ja tute sendifektaj. Kial vi do bezonas novajn?
 
-—Ne estu stulta, Johano! diris Elsa. Mi ne plendas pri tiuj ĉi ßuoj, sed mi bezonas aliajn por esti dece vestita kiam necese.
+—Ne estu stulta, Johano! diris Elsa. Mi ne plendas pri tiuj ĉi ŝuoj, sed mi bezonas aliajn por esti dece vestita kiam necese.
 
 —ĉu vi do estas pli deca en balŝuoj?
 
@@ -3330,7 +3330,7 @@ is nun mi provis fari nur belajn strekojn.
 
 Post somermezo Eriko ricevis subtenlaboron en la suda
 
-parto de la paro˛o. La vojo al lia laborloko ne estis tro longa por bicikli matene kaj vespere, kaj tiel li povis loĝi hejme.
+parto de la paroĥo. La vojo al lia laborloko ne estis tro longa por bicikli matene kaj vespere, kaj tiel li povis loĝi hejme.
 
 Post vespermanĝo Johano ordinare iris al siaj kamaradoj,
 
@@ -3787,7 +3787,7 @@ Pasis semajnoj kaj semajnoj. La roso de la vesperoj kuŝis matene kiel brilanta 
 
 Iun malfruaŭtunan dimanĉon ili akompanis la maljunulon
 
-al lia lasta ripozejo apud la paroą preĝejo sude sur la ebeno. Pala kaj sen varmo falis la sunlumo sur la nudan, flave-brunan ebenon, sur la blankan preĝejon kaj sur la foliŝutitajn sablovojojn sub la maljunaj aceroj de la tombejo, kaj norde sur la montoj brilis la sorparboj sangoruĝe inter flavaj betuloj kaj malhelaj pingloarboj.
+al lia lasta ripozejo apud la paroĥ preĝejo sude sur la ebeno. Pala kaj sen varmo falis la sunlumo sur la nudan, flave-brunan ebenon, sur la blankan preĝejon kaj sur la foliŝutitajn sablovojojn sub la maljunaj aceroj de la tombejo, kaj norde sur la montoj brilis la sorparboj sangoruĝe inter flavaj betuloj kaj malhelaj pingloarboj.
 
 El arbaraj kreskaĵoj ili plektis sian unuan kaj lastan donacon al li kiel saluton de ili kaj de la grandaj arbaroj, kie antaŭ longe estis lia hejmo.
 

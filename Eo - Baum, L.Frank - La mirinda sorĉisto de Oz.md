@@ -1,13 +1,9 @@
 de OZ
 
 
-La MIR-
+La MIRINDA
 
-INDA
-
-SORĈ-
-
-ISTO de
+SORĈISTO de
 
 De
 
@@ -1372,9 +1368,7 @@ alumeto.”
 *Doroteo rigardis atentoplene la Birdotimigilon. *
 
 
-KELKAJ HO-
-
-ROJ la vojo
+KELKAJ HOROJ la vojo
 
 komencis krudiĝi, kaj la marŝado fariĝis tiom
 
@@ -2365,9 +2359,7 @@ arbo en la arbaro, tiunokte,
 
 li La arbo estis bona, dika
 
-kovrilo protektanta iln-
-
-I traŭ laroso. La Stana
+kovrilo protektanta ilin tra la roso. La Stana
 
 Lignohakisto hakis grandan
 
@@ -2547,9 +2539,7 @@ saltoj malfaciligis lian spiradon, kaj li anhelis kiel granda
 hundo tro longe kurinta.
 
 
-Ili trovis la arbaron tre densa ĉiflanke, kaj ĝi aspektis senluma kaj mor-
-
-na. Kiam la Leono estis ripozinta ili
+Ili trovis la arbaron tre densa ĉiflanke, kaj ĝi aspektis senluma kaj morna. Kiam la Leono estis ripozinta ili
 
 rekomencis marŝi laŭ la vojo el
 
@@ -7467,12 +7457,7 @@ etendinte
 
 sian brakon ĝis alta
 
-breto li deprenis kvadra-
-
-Kuraĝo
-
-
-tan verdan botelon, kies enhavon li verŝis en verd-oran
+breto li deprenis kvadratan verdan botelon, kies enhavon li verŝis en verd-oran
 
 teleron, bele ĉizitan. Metinte tion antaŭ la Malkuraĝan
 

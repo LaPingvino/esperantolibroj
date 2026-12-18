@@ -476,7 +476,7 @@ karniĝas por ago subite:
 la just’ havas brakon kaj voĉon la ver’ —
 
 
-popoloj leviĝas ßanĝite.
+popoloj leviĝas ŝanĝite.
 
 Kaj viaj oferoj kaj via danĝer’
 
@@ -878,7 +878,7 @@ Kio estas vero?
 
 Pilato diris: ”Kio estas vero?”
 
-Respondis e˛o — la profeto ne.
+Respondis eĥo — la profeto ne.
 
 Enigmosolvon post fermitaj lipoj
 
@@ -1441,7 +1441,7 @@ Oscar Levertin
 
 La mortintoj
 
-En la malnova ˛orkapel’
+En la malnova ĥorkapel’
 
 ĉe l’katedralo, kie
 
@@ -1571,7 +1571,7 @@ Post sia morto batas per vi
 
 daŭre koroj plej grandaj.
 
-Aŭdu! Eąs miloble al ni
+Aŭdu! Eĥs miloble al ni
 
 tempoj de longe dormantaj.
 
@@ -2864,7 +2864,7 @@ por via vivfadeno.
 
 ———
 
-Jen, frato, e˛o de la ˛or’
+Jen, frato, eĥo de la ĥor’
 
 la gajajn voĉojn portas!
 

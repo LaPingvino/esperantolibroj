@@ -1,297 +1,205 @@
-Kopirajto c pri ˆci tiu traduko ˆce Sylvan Zaft 1996. Vi rajtus fari elektronikajn kopiojn kaj paperajn kopiojn por via persona uzado kaj por disdoni tute senpage al aliaj nur se la kopioj inkluzivas tiun ˆci avizon. Vi ne rajtas enmeti tiun tradukon en iun ajn alian interretan lokon. Por alia permeso, bonvolu skribi al mi. Mia adreso estas sylvanz@aol.com.
+Kopirajto c pri ĉi tiu traduko ĉe Sylvan Zaft 1996. Vi rajtus fari elektronikajn kopiojn kaj paperajn kopiojn por via persona uzado kaj por disdoni tute senpage al aliaj nur se la kopioj inkluzivas tiun ĉi avizon. Vi ne rajtas enmeti tiun tradukon en iun ajn alian interretan lokon. Por alia permeso, bonvolu skribi al mi. Mia adreso estas sylvanz@aol.com.
 
 Noto pri la traduko:
 
 
 Car en iuj lokoj mi ne sekvis
 
-liajn sugestojn mi respondecas por iuj ajn restantaj eraroj kaj malglataˆoj.
+liajn sugestojn mi respondecas por iuj ajn restantaj eraroj kaj malglataĵoj.
 
-Isa Whitney, frato de forpasinta Elias Whitney, Doktoro de Diostudo, estro de la Diostuda Kolegio de Saint George, estis sklava prenanto de opio. La kutimo kreskadis en li, la˘
+Isa Whitney, frato de forpasinta Elias Whitney, Doktoro de Diostudo, estro de la Diostuda Kolegio de Saint George, estis sklava prenanto de opio. La kutimo kreskadis en li, laŭ
 
 u mia kompreno, pro iu
 
-idiota kaprico kiam li ˆceestis universitaton; ˆcar, leginte la priskribon de De Quincey pri narkotaˆaj revoj kaj sentoj, li trasorbigis sian tabakon kun opiofluaˆo provante ka˘
+idiota kaprico kiam li ĉeestis universitaton; ĉar, leginte la priskribon de De Quincey pri narkotaĵaj revoj kaj sentoj, li trasorbigis sian tabakon kun opiofluaĵo provante kaŭ
 
 uzi ion similan. Li eltrovis,
 
-kiel tiom da aliaj anta˘
+kiel tiom da aliaj antaŭ
 
-u li, ke oni multe pli facile povas ekpraktiki la kutimon ol forigi ˆ
+u li, ke oni multe pli facile povas ekpraktiki la kutimon ol forigi ĝin, kaj dum
 
-gin, kaj dum
+multaj jaroj li daŭ
 
-multaj jaroj li da˘
+ure sklavis al la drogo, iĝinte abomenaĵo kaj kompatindulo por siaj amikoj kaj
 
-ure sklavis al la drogo, iˆ
+parencoj. Ankoraŭ
 
-ginte abomenaˆo kaj kompatindulo por siaj amikoj kaj
-
-parencoj. Ankora˘
-
-u mi povas vidi lin kun flava pasteca vizaˆ
-
-go, palpebroj senpovaj, etaj pupiloj,
+u mi povas vidi lin kun flava pasteca vizaĝo, palpebroj senpovaj, etaj pupiloj,
 
 
-tutkunpremiˆ
+tutkunpremiĝinta en seĝo, tuta ruino de nobla vir’.
 
-ginta en seˆ
+Iun nokton, estis en junio de 1889, la pordsonorilo eksonis je la horo kiam viro komencas oscedi kaj ekrigardi la horloĝon. Mi rektiĝis en mia seĝo, dum mia edzino mallevis genuen sian kudraĵon
 
-go, tuta ruino de nobla vir’.
+kun frustriĝa mieno.
 
-Iun nokton, estis en junio de 1889, la pordsonorilo eksonis je la horo kiam viro komencas oscedi kaj ekrigardi la horloˆ
+“Paciento!” ŝi diris. “Vi devos foriri.”
 
-gon. Mi rektiˆ
+Mi ĝemis ĉar mi ĵus revenis post laciga tago.
 
-gis en mia seˆ
+Ni aŭ
 
-go, dum mia edzino mallevis genuen sian kudraˆon
+udis la malfermon de la pordo, kelkajn rapidajn vortojn, kaj poste rapidajn paŝojn sur la linoleumo. Nia pordo flugis malferme kaj sinjorino vestita en iu malhela ŝtofo, kun nigra vualo, eniris la ĉambron.
 
-kun frustriˆ
+“Vi devas pardoni ke mi eniris tiel malfrue,” ŝi komencis, kaj tiam, subite perdante la memregadon, ŝi ĵetis la brakojn ĉirkaŭ
 
-ga mieno.
+u la kolon de mia edzino, kaj ploregis sur ties ŝultro.
 
-“Paciento!” ˆsi diris. “Vi devos foriri.”
-
-Mi ˆ
-
-gemis ˆcar mi ˆus revenis post laciga tago.
-
-Ni a˘
-
-udis la malfermon de la pordo, kelkajn rapidajn vortojn, kaj poste rapidajn paˆsojn sur la linoleumo. Nia pordo flugis malferme kaj sinjorino vestita en iu malhela ˆstofo, kun nigra vualo, eniris la ˆcambron.
-
-“Vi devas pardoni ke mi eniris tiel malfrue,” ˆsi komencis, kaj tiam, subite perdante la memregadon, ˆsi ˆetis la brakojn ˆcirka˘
-
-u la kolon de mia edzino, kaj ploregis sur ties ˆsultro.
-
-“Ho, mi tiel suferas!” ˆsi kriis; “mi tiom deziras iom da help’.”
+“Ho, mi tiel suferas!” ŝi kriis; “mi tiom deziras iom da help’.”
 
 “Ej!” diris mia edzino levante la vualon, “estas Kate Whitney. Kiom vi timigis min, Kate! Mi tute ne divenis kiu eniras.”
 
-“Mi ne sciis kion fari, mi do iris tuj al vi.” Tiel ˆciam estis. Homoj ˆcagrenataj venis al mia edzino kiel birdoj lumturen.
+“Mi ne sciis kion fari, mi do iris tuj al vi.” Tiel ĉiam estis. Homoj ĉagrenataj venis al mia edzino kiel birdoj lumturen.
 
-“Estis saˆ
+“Estis saĝe veni al ni. Vi nun trinku iom da vino kun akvo, sidu komforte kaj ĉion diru. Aŭ
 
-ge veni al ni. Vi nun trinku iom da vino kun akvo, sidu komforte kaj ˆcion diru. A˘
-
-u, ˆcu
+u, ĉu
 
 vi preferas ke mi sendu James al la lito?”
 
 
 “Ho, ne, ne, ne! Mi bezonas konsilon kaj helpon de kuracisto. Temas pri Isa. Jam du tagojn li ne estas hejme Mi ege timas!”
 
-Ne unuafoje ˆsi parolis al ni pri la afliktoj de la edzo, al mi kiel kuracisto, al mia edzino kiel malnova amikino kaj kunstudintino. ˆ
+Ne unuafoje ŝi parolis al ni pri la afliktoj de la edzo, al mi kiel kuracisto, al mia edzino kiel malnova amikino kaj kunstudintino. Ŝin ni kvietigis kaj komfortis per tiaj vortoj kiajn ni povis
 
-Sin ni kvietigis kaj komfortis per tiaj vortoj kiajn ni povis
+trovi. Ĉu ŝi sciis kie la edzo estas? Ĉu eble ni povos revenigi lin al ŝi?
 
-trovi. ˆ
+Ŝajnis ke jes. Ŝi havis tute certan informon ke lastatempe li, kiam la manio kaptis lin, vizitadis
 
-Cu ˆsi sciis kie la edzo estas? ˆ
+opiejon en la plej malproksima orienta urboparto. Ĝis nun liaj orgioj limiĝis ĉiam al unu tago, kaj
 
-Cu eble ni povos revenigi lin al ˆsi?
+ekspasma, kaduka, li revenis vespere. Tamen nun la sorĉaĵo efikis sur lin kvardek ok horojn, kaj, sendube, tie li kuŝis inter dokulaĉoj, enspirante la venenon, aŭ
 
-ˆ
+u dorme seniĝante je ties efikoj. Oni
 
-Sajnis ke jes. ˆ
-
-Si havis tute certan informon ke lastatempe li, kiam la manio kaptis lin, vizitadis
-
-opiejon en la plej malproksima orienta urboparto. ˆ
-
-Gis nun liaj orgioj limiˆ
-
-gis ˆciam al unu tago, kaj
-
-ekspasma, kaduka, li revenis vespere. Tamen nun la sorˆcaˆo efikis sur lin kvardek ok horojn, kaj, sendube, tie li kuˆsis inter dokulaˆcoj, enspirante la venenon, a˘
-
-u dorme seniˆ
-
-gante je ties efikoj. Oni
-
-povos trovi lin tie, ˆsi certis, ˆce la Orbriko-Opiejo en Upper-Swandam-strateto. Sed kion povus ˆsi, juna, timema virino; ˆcu iri en tian lokon, ekpreni la edzon de inter ˆcirka˘
+povos trovi lin tie, ŝi certis, ĉe la Orbriko-Opiejo en Upper-Swandam-strateto. Sed kion povus ŝi, juna, timema virino; ĉu iri en tian lokon, ekpreni la edzon de inter ĉirkaŭ
 
 uaj brutoj?
 
-Tia estis la situacio, kaj evidente eblis nur unu solvo. Kial ne mi kuniri kun ˆsi tiuloken? Kaj, se pripensi, kial iru ˆsi? Mi estis la kuraca konsultato de Isa Whitney, kaj, do, povos influi lin. Estante sola mi pli bone sukcesos la endaˆon. Mi donis al ˆsi mian vorton ke mi sendos lin hejmen en fiakro ene de du horoj, se li ja troviˆ
+Tia estis la situacio, kaj evidente eblis nur unu solvo. Kial ne mi kuniri kun ŝi tiuloken? Kaj, se pripensi, kial iru ŝi? Mi estis la kuraca konsultato de Isa Whitney, kaj, do, povos influi lin. Estante sola mi pli bone sukcesos la endaĵon. Mi donis al ŝi mian vorton ke mi sendos lin hejmen en fiakro ene de du horoj, se li ja troviĝos ĉe la adreso kiun ŝi donis al mi. Do post dek minutoj mi forlasis
 
-gos ˆce la adreso kiun ˆsi donis al mi. Do post dek minutoj mi forlasis
+la brakseĝon kaj la gajan sidĉambron kaj en lu-kabrioleto rapidis orienten kun stranga komisio, kiel tiam al mi ŝajnis, kvankam nur la postaj okazaĵoj povos montri kiagrade stranga.
 
-la brakseˆ
+Nenio malfacilis dum la unua stadio de mia aventuro. Upper-Swandam-strateto estas lokaĉo
 
-gon kaj la gajan sidˆcambron kaj en lu-kabrioleto rapidis orienten kun stranga komisio, kiel tiam al mi ˆsajnis, kvankam nur la postaj okazaˆoj povos montri kiagrade stranga.
+kaŝita malantaŭ
 
-Nenio malfacilis dum la unua stadio de mia aventuro. Upper-Swandam-strateto estas lokaˆco
-
-kaˆsita malanta˘
-
-u la altaj havenkajoj kiuj la˘
+u la altaj havenkajoj kiuj laŭ
 
 uas la nordan riverflankon oriente de London-ponto.
 
-Inter vestaˆc- kaj ˆ
+Inter vestaĉ- kaj ĝinvendejo, aliratan per kruta ŝtuparo kiu desupras al spaco nigra kiel kavernbuŝo, mi trovis la ejon kiun mi serĉis. Ordonante ke la veturigisto atendu, mi desupris laŭ
 
-ginvendejo, aliratan per kruta ˆstuparo kiu desupras al spaco nigra kiel kavernbuˆso, mi trovis la ejon kiun mi serˆcis. Ordonante ke la veturigisto atendu, mi desupris la˘
+u la ŝtupoj,
 
-u la ˆstupoj,
+eluzataj per la senĉesa paŝado de ebriaj piedoj; kaj per la lumo de flagra olelampo superporda mi trovis la kln kaj eniris longan malaltan ĉambron, kun aero dika-peza pro la bruna opiofumo, kaj lignaj kuŝejoj aranĝitaj unu super la alia kiel en la antaŭ
 
-eluzataj per la senˆcesa paˆsado de ebriaj piedoj; kaj per la lumo de flagra olelampo superporda mi trovis la kln kaj eniris longan malaltan ˆcambron, kun aero dika-peza pro la bruna opiofumo, kaj lignaj kuˆsejoj aranˆ
+uparto de ŝipo elmigra.
 
-gitaj unu super la alia kiel en la anta˘
-
-uparto de ˆsipo elmigra.
-
-Tra la malforta lumo oni povis malklare ekvidi korpojn kuˆsantajn en strangaj nekredeblaj pozoj, kun kurbaj ˆsultroj, fleksitaj genuoj, kapoj malanta˘
+Tra la malforta lumo oni povis malklare ekvidi korpojn kuŝantajn en strangaj nekredeblaj pozoj, kun kurbaj ŝultroj, fleksitaj genuoj, kapoj malantaŭ
 
 uen tiritaj kaj mentono supren, dum eldiversloke
 
-malhelaj senbrilaj okuloj ekcelis la ˆus veninton. El la nigra ombro tremis ruˆ
+malhelaj senbrilaj okuloj ekcelis la ĵus veninton. El la nigra ombro tremis ruĝlumaj disketoj, jen
 
-glumaj disketoj, jen
+brilaj jen malfortaj laŭ
 
-brilaj jen malfortaj la˘
-
-u tio, ˆcu la venena bruleto kreskis a˘
+u tio, ĉu la venena bruleto kreskis aŭ
 
 u malkreskis en la metalaj pipfornetoj.
 
-La plejparto el la fumantaro kuˆsis silente, sed iuj murmuris al si, kaj aliaj kunparolis per strangaj malla˘
+La plejparto el la fumantaro kuŝis silente, sed iuj murmuris al si, kaj aliaj kunparolis per strangaj mallaŭ
 
-utaj unutonaj voˆcoj; iliaj diroj ˆsprucis hakate kaj poste mortis en silenton, ˆciu elmetis la proprajn pensojn sen atenti la najbaron. En fona malgranda fajrokorbo brulis lignokarbo, ˆce kiu sur tripieda tabureto sidis alta maldika grandaˆ
-
-gulo, kiu, kun la makzelo sur la pugno, kaj la kubutoj
+utaj unutonaj voĉoj; iliaj diroj ŝprucis hakate kaj poste mortis en silenton, ĉiu elmetis la proprajn pensojn sen atenti la najbaron. En fona malgranda fajrokorbo brulis lignokarbo, ĉe kiu sur tripieda tabureto sidis alta maldika grandaĝulo, kiu, kun la makzelo sur la pugno, kaj la kubutoj
 
 surgenue, fiksrigardis la fajron.
 
 Kiam mi eniris, flavpala malaja servisto jam estis rapidanta kun pipo kaj drogprovizo por mi, gestante al vaka lignolito.
 
-“Dankon. Mi ne venas por resti,” mi diris. “ ˆ
-
-Ci tie estas mia amiko, S-ro Isa Whitney, kaj mi
+“Dankon. Mi ne venas por resti,” mi diris. “ Ĉi tie estas mia amiko, S-ro Isa Whitney, kaj mi
 
 
 deziras paroli kun li.”
 
 Dekstre iu movis kaj ekkriis, kaj rigardante tra la malforta lumo mi ekvidis Whitney, pala, marasma, kaj nekombita, kiu rigardis min.
 
-“Mia Di’ ! Estas Watson,” li diris. Li estis en kompatinda reagstato, kun ˆciu nervo agacita. “Diru, Watson, kioma hor’ ?”
+“Mia Di’ ! Estas Watson,” li diris. Li estis en kompatinda reagstato, kun ĉiu nervo agacita. “Diru, Watson, kioma hor’ ?”
 
-“Preska˘
+“Preskaŭ
 
 u la dekunua.”
 
 “Kiu tag’ ?”
 
-“Vendredo, la dek na˘
+“Vendredo, la dek naŭ
 
 ua de junio.”
 
-“ ˆ
-
-Cielon! Mi pensis ke merkredo. Certe ja estas merkredo. Kial vi volas timigi ulon?” Li mallevis la vizaˆ
-
-gon braken kaj ekploris en alta soprana tono.
+“ Ĉielon! Mi pensis ke merkredo. Certe ja estas merkredo. Kial vi volas timigi ulon?” Li mallevis la vizaĝon braken kaj ekploris en alta soprana tono.
 
 “Viro, mi diras al vi ke estas vendredo. Jam du tagojn via edzino atendas vin. Vi devus honti!”
 
-“Jes. Sed vi konfuzas vin, Watson, ˆcar mi estas tie ˆci nur malmultajn horojn, por tri pipoj, kvar pipoj, mi forgesas kiom. Sed mi alhejmiˆ
+“Jes. Sed vi konfuzas vin, Watson, ĉar mi estas tie ĉi nur malmultajn horojn, por tri pipoj, kvar pipoj, mi forgesas kiom. Sed mi alhejmiĝos kun vi. Mi ne timigu Kate, kompatindan etan Kate.
 
-gos kun vi. Mi ne timigu Kate, kompatindan etan Kate.
+Donu la manon! Ĉu vi venis fiakre?”
 
-Donu la manon! ˆ
+“Jes. Ĝi atendas.”
 
-Cu vi venis fiakre?”
-
-“Jes. ˆ
-
-Gi atendas.”
-
-“Do, mi iros en ˆ
-
-gi. Sed mi certe ˆsuldas iom. Demandu kiom mi ˆsuldas, Watson. Mi ne bone
+“Do, mi iros en ĝi. Sed mi certe ŝuldas iom. Demandu kiom mi ŝuldas, Watson. Mi ne bone
 
 fartas. Mi nenion povas fari.”
 
-Mi marˆsis en la mallarˆ
-
-ga pasejo inter la du vicoj da dormantoj sen enspiri por eviti la narkotajn
+Mi marŝis en la mallarĝa pasejo inter la du vicoj da dormantoj sen enspiri por eviti la narkotajn
 
 
-fumaˆcojn, serˆce al la mastro. Kiam mi pasis la altan viron ˆce la fajrokorbo mi sentis ektiron ˆce la basko, kaj malla˘
+fumaĉojn, serĉe al la mastro. Kiam mi pasis la altan viron ĉe la fajrokorbo mi sentis ektiron ĉe la basko, kaj mallaŭ
 
-ute voˆco flustris, “Marˆsu pretere, kaj poste ekrigardu min.” La vortoj falis klare en miajn orelojn. Mi ekrigardis. Ili povis veni nur el la maljunulo ˆce mia flanko, kaj tamen li ankora˘
+ute voĉo flustris, “Marŝu pretere, kaj poste ekrigardu min.” La vortoj falis klare en miajn orelojn. Mi ekrigardis. Ili povis veni nur el la maljunulo ĉe mia flanko, kaj tamen li ankoraŭ
 
 u
 
-sidis tiel absorbate kiel anta˘
+sidis tiel absorbate kiel antaŭ
 
 ue, tre maldika, sulketplena, kurba pro la jaroj, kun opia pipo pendanta
 
-inter la genuoj kvaza˘
+inter la genuoj kvazaŭ
 
-u ˆ
-
-gi falis el la fingroj pro laceco. Mi iris du paˆsojn anta˘
+u ĝi falis el la fingroj pro laceco. Mi iris du paŝojn antaŭ
 
 uen kaj rerigardis.
 
-Nur per mia tuta sinregado mi subpremis miran ekkrion! Li jam turnis sian dorson por ke neniu krom mi povu vidi lin. Lia formo grandiˆ
+Nur per mia tuta sinregado mi subpremis miran ekkrion! Li jam turnis sian dorson por ke neniu krom mi povu vidi lin. Lia formo grandiĝis, la sulketoj foriĝis, la malhelaj okuloj reakiris fajrecon,
 
-gis, la sulketoj foriˆ
+kaj tie, ĉefajre, larĝridetante pri mia miro sidis neniu alia ol Sherlock Holmes. Li gestis por ke mi
 
-gis, la malhelaj okuloj reakiris fajrecon,
+alproksimiĝu, kaj tuj, dum li duonturnis la vizaĝon al la aliaj, refariĝis kaduka mollipa maljunulo.
 
-kaj tie, ˆcefajre, larˆ
+“Holmes!” mi flustris, “kial el ĉiuj surteraj lokoj vi elektis ĉi tiun aĉejon?”
 
-gridetante pri mia miro sidis neniu alia ol Sherlock Holmes. Li gestis por ke mi
-
-alproksimiˆ
-
-gu, kaj tuj, dum li duonturnis la vizaˆ
-
-gon al la aliaj, refariˆ
-
-gis kaduka mollipa maljunulo.
-
-“Holmes!” mi flustris, “kial el ˆciuj surteraj lokoj vi elektis ˆci tiun aˆcejon?”
-
-“Plej malbrue,” li respondis. “Mi havas bonegajn orelojn. Se vi bonkoros forigi tiun vian ebrian amikon, mi ˆ
-
-guos iomete paroli kun vi.”
+“Plej malbrue,” li respondis. “Mi havas bonegajn orelojn. Se vi bonkoros forigi tiun vian ebrian amikon, mi ĝuos iomete paroli kun vi.”
 
 “Mi havas lu-veturilon ekstere.”
 
-“Do bonvolu alhejmigi lin per ˆ
+“Do bonvolu alhejmigi lin per ĝi. Vi povos fidi lin, ĉar li aspektas tro molaĉa por povi fi-agi. Mi
 
-gi. Vi povos fidi lin, ˆcar li aspektas tro molaˆca por povi fi-agi. Mi
-
-rekomendas anka˘
+rekomendas ankaŭ
 
 u ke vi sendu noton per la fiakristo al via edzino, dirantan ke vi estas kun mi. Se
 
-vi atendos ekstere, mi rekuniˆ
+vi atendos ekstere, mi rekuniĝos kun vi post kvin minutoj.”
 
-gos kun vi post kvin minutoj.”
-
-Malfacilas rifuzi ion al Sherlock Holmes, ˆcar liaj petoj ˆciam proponiˆ
-
-gas nepridubeble, kun ege
+Malfacilas rifuzi ion al Sherlock Holmes, ĉar liaj petoj ĉiam proponiĝas nepridubeble, kun ege
 
 kvieta mastreco. Mi sentis, tamen, ke tuj kiam Whitney estos en la kabrioleto, mia misio estos
 
-kvaza˘
+kvazaŭ
 
-u plenumita; kaj por la cetero, mi ne povus deziri ion ajn pli bone ol kuniˆ
+u plenumita; kaj por la cetero, mi ne povus deziri ion ajn pli bone ol kuniĝi kun mia amiko en
 
-gi kun mia amiko en
+unu el tiuj apartaj aventuroj kiuj estis por li ĉiutagaĵoj. En kelkaj minutoj mi finis skribi la noton, pagi la ŝuldon, gvidi Whitney eksteren en la veturilon, kaj mi vidis lin veturigata tramallume. Post nelonge kadukulo eliris el la opiejo, kaj jen mi estis marŝanta surstrate kun Sherlock Holmes. Sur du stratoj li trenis sin kurbadorse kun necertaj piedoj. Tiam, post rapida ĉirkaŭ
 
-unu el tiuj apartaj aventuroj kiuj estis por li ˆciutagaˆoj. En kelkaj minutoj mi finis skribi la noton, pagi la ˆsuldon, gvidi Whitney eksteren en la veturilon, kaj mi vidis lin veturigata tramallume. Post nelonge kadukulo eliris el la opiejo, kaj jen mi estis marˆsanta surstrate kun Sherlock Holmes. Sur du stratoj li trenis sin kurbadorse kun necertaj piedoj. Tiam, post rapida ˆcirka˘
-
-urigardo, li rektiˆ
-
-gis
+urigardo, li rektiĝis
 
 kaj elkore ridegis.
 
@@ -305,349 +213,249 @@ kaj elkore ridegis.
 
 “Kaj mi por trovi malamikon.”
 
-“Malamikon, ˆcu?”
+“Malamikon, ĉu?”
 
-“Jes; unu el miaj naturaj malamikoj, a˘
+“Jes; unu el miaj naturaj malamikoj, aŭ
 
-u, ˆcu mi diru, miaj naturaj ˆcasaˆoj. Vortˆspare, Watson,
+u, ĉu mi diru, miaj naturaj ĉasaĵoj. Vortŝpare, Watson,
 
-mi estas meze de tre rimarkinda esploro, kaj mi esperis ˆcerpi ion interesan el la malklaraj vagemaj esprimoj de tiuj ebriuloj, kiel mi kelkfoje anta˘
+mi estas meze de tre rimarkinda esploro, kaj mi esperis ĉerpi ion interesan el la malklaraj vagemaj esprimoj de tiuj ebriuloj, kiel mi kelkfoje antaŭ
 
 ue faris. Se oni rekonus min en tiu opiejo, mia viv’ ne
 
-valorus unu horon plu; ˆcar mi anta˘
+valorus unu horon plu; ĉar mi antaŭ
 
-ue miacele uzis ˆ
+ue miacele uzis ĝin, kaj la fripona eksmilitista hindo kiu estas la
 
-gin, kaj la fripona eksmilitista hindo kiu estas la
+mastro tie ĵuris ke li venĝos sntraŭ
 
-mastro tie ˆuris ke li venˆ
+u mi. Estas falpordo en la malantaŭ
 
-gos sntra˘
-
-u mi. Estas falpordo en la malanta˘
-
-ua parto de tiu konstruaˆo,
+ua parto de tiu konstruaĵo,
 
 
-apud la angulo de la Paul-kajo, kiu povus rakonti mirigaˆojn pri tiuj kiuj trapasis ˆ
-
-gin dum noktoj
+apud la angulo de la Paul-kajo, kiu povus rakonti mirigaĵojn pri tiuj kiuj trapasis ĝin dum noktoj
 
 senlunaj.”
 
-“Kio! ˆ
+“Kio! Ĉu vi aludas al murditaj?”
 
-Cu vi aludas al murditaj?”
-
-“Jes ja, mortintaj korpoj, Watson. Ni estus riˆculoj se ni havus mil pundojn por ˆciu kompatinda ulo kiun oni mortigis tiuloke. Tio estas la plej aˆca murdkaptilo en la tuta riverflanko, kaj mi timas ke Neville St. Clair tien enirinte neniam plu eliros. Sed nia kariolo devas esti ˆci tie.” Li metis la du montrofingrojn inter la dentojn kaj akre fajfis — signalo al kiu oni respondis per simila fajfo de fore, balda˘
+“Jes ja, mortintaj korpoj, Watson. Ni estus riĉuloj se ni havus mil pundojn por ĉiu kompatinda ulo kiun oni mortigis tiuloke. Tio estas la plej aĉa murdkaptilo en la tuta riverflanko, kaj mi timas ke Neville St. Clair tien enirinte neniam plu eliros. Sed nia kariolo devas esti ĉi tie.” Li metis la du montrofingrojn inter la dentojn kaj akre fajfis — signalo al kiu oni respondis per simila fajfo de fore, baldaŭ
 
 u sekvata per radaj klakadoj kaj tintadoj hufaj.
 
-“Nun, Watson,” diris Holmes, dum alta kariolo ekkuris tramallume, elˆetante du orajn tunelojn de flava lumo el la flanklanternoj. “Vi venos kun mi, ˆcu ne?”
+“Nun, Watson,” diris Holmes, dum alta kariolo ekkuris tramallume, elĵetante du orajn tunelojn de flava lumo el la flanklanternoj. “Vi venos kun mi, ĉu ne?”
 
 “Se mi povos utili.”
 
-“Fidinda kamarado ˆciam utilas; kaj kronikisto ankora˘
+“Fidinda kamarado ĉiam utilas; kaj kronikisto ankoraŭ
 
-u pli. Mia ˆcambro en La Cedroj estas
+u pli. Mia ĉambro en La Cedroj estas
 
 du-lita.”
 
 “La Cedroj?”
 
-“Jes; la domo de S-ro St. Clair. Mi loˆ
+“Jes; la domo de S-ro St. Clair. Mi loĝas tie dum mi kondukas la esploron.”
 
-gas tie dum mi kondukas la esploron.”
+“Kie ĝi situas?”
 
-“Kie ˆ
-
-gi situas?”
-
-“Apud Lee, en Kent. Ni havas sepmejlan veturon anta˘
+“Apud Lee, en Kent. Ni havas sepmejlan veturon antaŭ
 
 u ni.”
 
 “Tamen mi estas tute en mallumo.”
 
 
-“Kompreneble vi estas. Vi scios pri ˆ
+“Kompreneble vi estas. Vi scios pri ĝi poste. Ensaltu! Bone, John; ni ne bezonos vin. Jen
 
-gi poste. Ensaltu! Bone, John; ni ne bezonos vin. Jen
+duonkrona monero. Atendu min morgaŭ
 
-duonkrona monero. Atendu min morga˘
+u, ĉirkaŭ
 
-u, ˆcirka˘
+u la dekunua. Liberigu la ĉevalon. Ĝis tiam!”
 
-u la dekunua. Liberigu la ˆcevalon. ˆ
+Li vipetis la ĉevalon kaj ni rapidis tra senfina serio de malgajaj, vakaj stratoj kiuj plilarĝiĝis iom
 
-Gis tiam!”
+post iom ĝis ni flugis trans larĝbalustradan ponton, sub kiu la malhelega rivero senforte fluadis.
 
-Li vipetis la ˆcevalon kaj ni rapidis tra senfina serio de malgajaj, vakaj stratoj kiuj plilarˆ
+Antaŭ
 
-giˆ
+u ni vastiĝis plua sovaĝejo farita el brikoj kaj mortero; kies silencon rompis nur la pezaj regulaj
 
-gis iom
+piedsonoj de policano aŭ
 
-post iom ˆ
+u la kantoj kaj kriegoj de malfrua aro da diboĉuloj. Malhelaj disaj nuboj
 
-gis ni flugis trans larˆ
+senpove vagis traĉiele, kaj kelkaj steloj trembrilis malklare jen kaj jen videblaj tra la nubtruoj.
 
-gbalustradan ponton, sub kiu la malhelega rivero senforte fluadis.
+Holmes silente direktis, kun la kapo klinita brusten, aspektante kiel viro perdita en pensado, dum mi sidis apud li, scivola pri tiu nova serĉo, serĉo kiu ŝajne elprovas liajn kapablojn tiel grave; kaj tamen mi timis interrompi lian pensofluon. Ni jam veturis kelkajn mejlojn kaj komencis atingi la limon de la beldoma antaŭ
 
-Anta˘
-
-u ni vastiˆ
-
-gis plua sovaˆ
-
-gejo farita el brikoj kaj mortero; kies silencon rompis nur la pezaj regulaj
-
-piedsonoj de policano a˘
-
-u la kantoj kaj kriegoj de malfrua aro da diboˆculoj. Malhelaj disaj nuboj
-
-senpove vagis traˆciele, kaj kelkaj steloj trembrilis malklare jen kaj jen videblaj tra la nubtruoj.
-
-Holmes silente direktis, kun la kapo klinita brusten, aspektante kiel viro perdita en pensado, dum mi sidis apud li, scivola pri tiu nova serˆco, serˆco kiu ˆsajne elprovas liajn kapablojn tiel grave; kaj tamen mi timis interrompi lian pensofluon. Ni jam veturis kelkajn mejlojn kaj komencis atingi la limon de la beldoma anta˘
-
-uurbo, kiam li sin skuis, ˆsultrotiris, kaj ekbruligis sian pipon kvaza˘
+uurbo, kiam li sin skuis, ŝultrotiris, kaj ekbruligis sian pipon kvazaŭ
 
 u viro
 
-ˆus konvinkita ke li agas plej boncele.
+ĵus konvinkita ke li agas plej boncele.
 
-“Vi havas bonegan talenton por silento, Watson,” diris li. “Tiel vi multvaloras al samvojulo. Mi ˆ
-
-gojas havi kunparolanton, ˆcar miaj pensoj ne tre agrablas. Mi min demandis, kion mi diros al tiu kara, malgranda virino ˆci-nokte kiam ˆsi renkontos min ˆceporde.”
+“Vi havas bonegan talenton por silento, Watson,” diris li. “Tiel vi multvaloras al samvojulo. Mi ĝojas havi kunparolanton, ĉar miaj pensoj ne tre agrablas. Mi min demandis, kion mi diros al tiu kara, malgranda virino ĉi-nokte kiam ŝi renkontos min ĉeporde.”
 
 “Vi forgesas ke mi scias nenion.”
 
-“Mi havas apena˘
+“Mi havas apenaŭ
 
-u tempon por klarigi al vi la faktojn anta˘
+u tempon por klarigi al vi la faktojn antaŭ
 
-u ol ni atingos Lee. ˆ
+u ol ni atingos Lee. Ŝajnas absurde
 
-Sajnas absurde
-
-simple, kaj tamen mi povas kapti nenion, kio helpus por anta˘
+simple, kaj tamen mi povas kapti nenion, kio helpus por antaŭ
 
 ueniri. Sendube estas multaj fadenoj,
 
 
-sed mi ne povas tuˆsi ties ekstremaˆojn. Nun, mi precize, koncize pridiros la aferon al vi, Watson, por ke vi eble povu ekvidi fajreron kie ˆcio mallumas por mi.”
+sed mi ne povas tuŝi ties ekstremaĵojn. Nun, mi precize, koncize pridiros la aferon al vi, Watson, por ke vi eble povu ekvidi fajreron kie ĉio mallumas por mi.”
 
 “Nu, bonvolu.”
 
-“Anta˘
+“Antaŭ
 
-u kelkaj jaroj, en majo de 1884 precize, iris al Lee sinjoro, nomita Neville St. Clair, kiu la˘
+u kelkaj jaroj, en majo de 1884 precize, iris al Lee sinjoro, nomita Neville St. Clair, kiu laŭ
 
-uˆsajne havis multe da mono. Li luis domegon, beligis la terpecon, kaj ˆ
+uŝajne havis multe da mono. Li luis domegon, beligis la terpecon, kaj ĝenerale vivis bonmaniere.
 
-generale vivis bonmaniere.
+Laŭ
 
-La˘
+ugrade li amikiĝis en la najbaraĵo, kaj en 1887 li edziĝis al la filino de loka bierfaristo; ili nun
 
-ugrade li amikiˆ
+havas du infanojn. Li havis nenian okupon, sed interesiĝante pri kelkaj kompanioj, li kutime iris
 
-gis en la najbaraˆo, kaj en 1887 li edziˆ
+urben matene, revenante ĉiunokte per la vagonaro de la Cannon-strato 5:14. S-ro St. Clair nun estas 37-jara, kondutas modere, estas bona edzo, tre amema patro, viro populara kun ĉiu konato.
 
-gis al la filino de loka bierfaristo; ili nun
+Mi povas aldoni ke liaj tutaj ŝuldoj ĉi-momente, laŭ
 
-havas du infanojn. Li havis nenian okupon, sed interesiˆ
+u ĉio kion ni povis eltrovi, sumiĝas al 88 pundoj
 
-gante pri kelkaj kompanioj, li kutime iris
+kaj 10 ŝilingoj, dum li havas krediton de 220 pundoj ĉe la Banko Capital and Counties. Do estas nenia kialo por pensi ke monaj malfacilaĵoj pezis sur lia menso.
 
-urben matene, revenante ˆciunokte per la vagonaro de la Cannon-strato 5:14. S-ro St. Clair nun estas 37-jara, kondutas modere, estas bona edzo, tre amema patro, viro populara kun ˆciu konato.
-
-Mi povas aldoni ke liaj tutaj ˆsuldoj ˆci-momente, la˘
-
-u ˆcio kion ni povis eltrovi, sumiˆ
-
-gas al 88 pundoj
-
-kaj 10 ˆsilingoj, dum li havas krediton de 220 pundoj ˆce la Banko Capital and Counties. Do estas nenia kialo por pensi ke monaj malfacilaˆoj pezis sur lia menso.
-
-“Lastan lundon S-ro Neville St. Clair alurbis iom plu frue ol kutime, rimarkante anta˘
+“Lastan lundon S-ro Neville St. Clair alurbis iom plu frue ol kutime, rimarkante antaŭ
 
 u ol foriri ke
 
 li havas du gravajn komisiojn por fari, kaj ke li hejmportos por sia knabeto skatolon da ludbrikoj.
 
-Nu, okazis nur hazarde, ke lia edzino ricevis telegramon samlunde, mallonge post lia foriro, dirantan ke malgranda multvalora paketo, kiun ˆsi atendis, restis por ˆsi ˆce la oficejo de la Kompanio Aberdeen Shipping. Nu, se vi bone konas Londonon, vi scias ke tiu kompania oficejo situas en Fresno-strato, kiu disiˆ
-
-gas de Upper-Swandam-strateto, kie vi ˆci-nokte trovis min. S-ino St. Clair tagmanˆ
-
-gis,
+Nu, okazis nur hazarde, ke lia edzino ricevis telegramon samlunde, mallonge post lia foriro, dirantan ke malgranda multvalora paketo, kiun ŝi atendis, restis por ŝi ĉe la oficejo de la Kompanio Aberdeen Shipping. Nu, se vi bone konas Londonon, vi scias ke tiu kompania oficejo situas en Fresno-strato, kiu disiĝas de Upper-Swandam-strateto, kie vi ĉi-nokte trovis min. S-ino St. Clair tagmanĝis,
 
 
-alurbis, iom butikumis, iris al la kompania oficejo, ricevis sian paketon, kaj troviˆ
+alurbis, iom butikumis, iris al la kompania oficejo, ricevis sian paketon, kaj troviĝis precize je la 4:35
 
-gis precize je la 4:35
-
-piediranta tra la Swandam-strateto, reirante al la stacio. ˆ
-
-Cu vi sekvas min ˆ
-
-gis nun?”
+piediranta tra la Swandam-strateto, reirante al la stacio. Ĉu vi sekvas min ĝis nun?”
 
 “Tre klaras.”
 
-“Se vi memoras, ege varmis lundon, kaj S-ino St. Clair marˆsis malrapide, rigardante ˆcirka˘
+“Se vi memoras, ege varmis lundon, kaj S-ino St. Clair marŝis malrapide, rigardante ĉirkaŭ
 
 uen
 
-kun la espero ekvidi fiakron, ˆcar al ˆsi la kvartalo tute ne plaˆcis. Dum ˆsi tiel marˆsis sur la Swandam-strateto, ˆsi subite a˘
+kun la espero ekvidi fiakron, ĉar al ŝi la kvartalo tute ne plaĉis. Dum ŝi tiel marŝis sur la Swandam-strateto, ŝi subite aŭ
 
-udis ekkrion, kaj sentis sin glaciiˆ
+udis ekkrion, kaj sentis sin glaciiĝi vidante sian edzon kiu rigardis ŝin kaj, ŝajnis
 
-gi vidante sian edzon kiu rigardis ˆsin kaj, ˆsajnis
+al ŝi, gestalvokis el dua-etaĝa fenestro. La fenestro estis malfermita, kaj ŝi klare vidis lian vizaĝon,
 
-al ˆsi, gestalvokis el dua-etaˆ
-
-ga fenestro. La fenestro estis malfermita, kaj ˆsi klare vidis lian vizaˆ
-
-gon,
-
-kiun ˆsi priskribis kiel agitata. Al ˆsi li freneze mansvingis, kaj tuj malaperis for de la fenestro tiel subite ke ˆsajnis al ˆsi ke iu nerezistebla forto fortiris lin el malanta˘
+kiun ŝi priskribis kiel agitata. Al ŝi li freneze mansvingis, kaj tuj malaperis for de la fenestro tiel subite ke ŝajnis al ŝi ke iu nerezistebla forto fortiris lin el malantaŭ
 
 ue. Aparta unika punkto frapis
 
-ˆsiajn lertajn inajn okulojn: kvankam li surhavis malhelan jakon similan al tiu kun kiu li ekiris urben, nun videblis nek kolumo nek kravato.
+ŝiajn lertajn inajn okulojn: kvankam li surhavis malhelan jakon similan al tiu kun kiu li ekiris urben, nun videblis nek kolumo nek kravato.
 
-“Konvinkita ke io ne estis en ordo, ˆsi paˆsis la˘
+“Konvinkita ke io ne estis en ordo, ŝi paŝis laŭ
 
-u la ˆstupoj malsupren, ˆcar la domo estis nenio alia
+u la ŝtupoj malsupren, ĉar la domo estis nenio alia
 
-ol la opiejo kie ˆcinokte vi min trovis, kaj kurante tra la frontˆcambro ˆsi provis ˆstupi al la unua etaˆ
+ol la opiejo kie ĉinokte vi min trovis, kaj kurante tra la frontĉambro ŝi provis ŝtupi al la unua etaĝo.
 
-go.
-
-Piede de la ˆstupoj, tamen, ˆsi renkontis tiun hindan kanajlon, pri kiu mi jam parolis, kiu forpuˆsis ˆsin kaj, helpata de sia dana asistanto, ˆetis ˆsin straten. Plena de la plej frenezigaj duboj kaj timoj, ˆsi rapidis sur la strateto kaj, plej bonˆsance, renkontis en la Fresno-strato kelkajn policistojn kun ilia inspektisto, kiuj revenis al sia rondiro. La inspektisto kun du aliaj ree kuniris kun ˆsi, kaj malgra˘
+Piede de la ŝtupoj, tamen, ŝi renkontis tiun hindan kanajlon, pri kiu mi jam parolis, kiu forpuŝis ŝin kaj, helpata de sia dana asistanto, ĵetis ŝin straten. Plena de la plej frenezigaj duboj kaj timoj, ŝi rapidis sur la strateto kaj, plej bonŝance, renkontis en la Fresno-strato kelkajn policistojn kun ilia inspektisto, kiuj revenis al sia rondiro. La inspektisto kun du aliaj ree kuniris kun ŝi, kaj malgraŭ
 
 u la
 
-rezistado de la posedanto, ili anta˘
+rezistado de la posedanto, ili antaŭ
 
-ueniris al la ˆcambro en kiu S-ro St. Clair laste estis vidata. Estis
+ueniris al la ĉambro en kiu S-ro St. Clair laste estis vidata. Estis
 
 
-nenia signo de li tie. Fakte, sur la tuta etaˆ
+nenia signo de li tie. Fakte, sur la tuta etaĝo troviĝis neniu krom aĉa kriplulo forpuŝe aspektanta,
 
-go troviˆ
+kiu ŝajne tie loĝis. Kaj li kaj la hindo forte ĵuris ke neniu posttagmeze estis en la frontoĉambro.
 
-gis neniu krom aˆca kriplulo forpuˆse aspektanta,
-
-kiu ˆsajne tie loˆ
-
-gis. Kaj li kaj la hindo forte ˆuris ke neniu posttagmeze estis en la frontoˆcambro.
-
-Tiel firmaj estis iliaj neoj ke la inspektisto konsterniˆ
-
-gis kaj preska˘
+Tiel firmaj estis iliaj neoj ke la inspektisto konsterniĝis kaj preskaŭ
 
 u kredis ke S-ino St. Clair eraris
 
-kiam, kun ekkrio, ˆsi rapidis al malgranda ligna skatolo kiu kuˆsis sur la tablo, kaj deˆsiris la kovrilon.
+kiam, kun ekkrio, ŝi rapidis al malgranda ligna skatolo kiu kuŝis sur la tablo, kaj deŝiris la kovrilon.
 
 Elfalis aro da infanaj ludbrikoj. Estis la ludiloj kiujn li promesis hejmenporti.
 
-“Tiu malkovro, kaj la evidenta konfuzo kiun montris la kriplulo konvinkis la inspektiston ke la afero seriozas. Oni detale esploris la ˆcambrojn, kaj la rezultoj tute indikis abomenan krimon. La fronta ˆcambro estas senlukse meblita kiel restada ˆcambro, kaj apude estas eta dormˆcambro el kiu oni povas rigardi la malfronton de unu el la kajoj. Inter la kajo kaj la dormˆcambra fenestro estas mallarˆ
+“Tiu malkovro, kaj la evidenta konfuzo kiun montris la kriplulo konvinkis la inspektiston ke la afero seriozas. Oni detale esploris la ĉambrojn, kaj la rezultoj tute indikis abomenan krimon. La fronta ĉambro estas senlukse meblita kiel restada ĉambro, kaj apude estas eta dormĉambro el kiu oni povas rigardi la malfronton de unu el la kajoj. Inter la kajo kaj la dormĉambra fenestro estas mallarĝa
 
-ga
-
-terpeco kiu senakviˆ
-
-gas dum la malalta tajdo sed altatajde subriveriˆ
-
-gas almena˘
+terpeco kiu senakviĝas dum la malalta tajdo sed altatajde subriveriĝas almenaŭ
 
 u kvar kaj duonan
 
-futojn. La dormˆcambra fenestro estis larˆ
+futojn. La dormĉambra fenestro estis larĝa kaj malsupre malfermebla. Ekzameno rivelis iomete da
 
-ga kaj malsupre malfermebla. Ekzameno rivelis iomete da
+sango sur la fenestra breto; kelkaj disaj gutoj videblis sur la ligna planko de la dormĉambro. Kaŝite malantaŭ
 
-sango sur la fenestra breto; kelkaj disaj gutoj videblis sur la ligna planko de la dormˆcambro. Kaˆsite malanta˘
+u kurtenon en la fronta ĉambro estis ĉiuj vestoj de S-ro Neville St. Clair, krom lia jako.
 
-u kurtenon en la fronta ˆcambro estis ˆciuj vestoj de S-ro Neville St. Clair, krom lia jako.
+Liaj botoj, liaj ŝtrumpoj, lia ĉapelo kaj lia horloĝo, ĉiuj troviĝis tie. Estis neniaj signoj de perforto
 
-Liaj botoj, liaj ˆstrumpoj, lia ˆcapelo kaj lia horloˆ
-
-go, ˆciuj troviˆ
-
-gis tie. Estis neniaj signoj de perforto
-
-sur iu ajn de tiuj vestoj, nek aliaj postsignoj de S-ro Neville St. Clair. Trafenestre li ˆsajne iris, ˆcar neniun alian eliron oni povis malkovri, kaj la aˆc-a˘
+sur iu ajn de tiuj vestoj, nek aliaj postsignoj de S-ro Neville St. Clair. Trafenestre li ŝajne iris, ĉar neniun alian eliron oni povis malkovri, kaj la aĉ-aŭ
 
 uguraj sangaj makuloj sur la fenestra breto ne
 
-lasis multe da espero ke li povis savi sin naˆ
-
-gante se konsideri ke la tajdo plejaltiˆ
-
-gis je la momento
+lasis multe da espero ke li povis savi sin naĝante se konsideri ke la tajdo plejaltiĝis je la momento
 
 de la tragedio.
 
 
-“Kaj nun pri la kanajloj kiuj aperas implikitaj en la afero. La hinda eksmilitisto estas konata kiel viro kun plej aˆcaj anta˘
+“Kaj nun pri la kanajloj kiuj aperas implikitaj en la afero. La hinda eksmilitisto estas konata kiel viro kun plej aĉaj antaŭ
 
-uaˆoj, sed pro tio, ke la˘
+uaĵoj, sed pro tio, ke laŭ
 
-u la rakonto de S-ino St. Clair, oni scias ke li estis ˆce
+u la rakonto de S-ino St. Clair, oni scias ke li estis ĉe
 
-la piedo de la ˆstupoj nur kelkajn sekundojn post la fenestra apero de la edzo, li apena˘
+la piedo de la ŝtupoj nur kelkajn sekundojn post la fenestra apero de la edzo, li apenaŭ
 
 u povis esti
 
-pli ol krimhelpanto. Li difendis sin asertante ke li scias absolute nenion, kaj li protestis ke li havas neniun ideon pri la faradoj de Hugh Boone, la loˆ
-
-gejluanto, kaj ke li neniel povas klarigi la trovon de
+pli ol krimhelpanto. Li difendis sin asertante ke li scias absolute nenion, kaj li protestis ke li havas neniun ideon pri la faradoj de Hugh Boone, la loĝejluanto, kaj ke li neniel povas klarigi la trovon de
 
 la vestoj de la mankanta sinjoro.
 
-“Sufiˆcas pri la hinda mastro. Nun pri la minaceca kriplulo kiu loˆ
+“Sufiĉas pri la hinda mastro. Nun pri la minaceca kriplulo kiu loĝas en la dua etaĝo de la opiejo,
 
-gas en la dua etaˆ
+kaj kiu certe estis la lasta homo kies okuloj rigardis al Neville St. Clair. Lia nomo estas Hugh Boone, kaj lia ege malbela vizaĝo estas bone konata de ĉiu homo kiu multfoje vizitas la Urbon. Li
 
-go de la opiejo,
+estas profesia almozulo, kvankam, por eviti la policajn regulojn, li ŝajnigas ke li vendas alumetojn.
 
-kaj kiu certe estis la lasta homo kies okuloj rigardis al Neville St. Clair. Lia nomo estas Hugh Boone, kaj lia ege malbela vizaˆ
+Je mallonga distanco tra la Threadneedle-strato, ĉe la maldekstra flanko, estas, kiel vi eble iam rimarkis, mura anguleto. Tie, ĉiutage, tiu estaĵo prenas sian sidlokon, krucante sub si la krurojn, kun iu stoketo da alumetoj surgenue, kaj li estas tiel kompatinda vidaĵo, ke pluveto da almozoj falas en la grasan ledan ĉapon kiu kuŝas trotuare antaŭ
 
-go estas bone konata de ˆciu homo kiu multfoje vizitas la Urbon. Li
-
-estas profesia almozulo, kvankam, por eviti la policajn regulojn, li ˆsajnigas ke li vendas alumetojn.
-
-Je mallonga distanco tra la Threadneedle-strato, ˆce la maldekstra flanko, estas, kiel vi eble iam rimarkis, mura anguleto. Tie, ˆciutage, tiu estaˆo prenas sian sidlokon, krucante sub si la krurojn, kun iu stoketo da alumetoj surgenue, kaj li estas tiel kompatinda vidaˆo, ke pluveto da almozoj falas en la grasan ledan ˆcapon kiu kuˆsas trotuare anta˘
-
-u li. Mi observis lin pli ol unufoje anta˘
+u li. Mi observis lin pli ol unufoje antaŭ
 
 u ol imagi ke
 
-mi iam profesie konos lin, kaj mi miris pri tio, kiom li rikoltis en malmulte da tempo. Lia aspekto, vi komprenas, estas tiel rimarkinda ke neniu povas pasi sen observi lin. Densa malorda oranˆ
+mi iam profesie konos lin, kaj mi miris pri tio, kiom li rikoltis en malmulte da tempo. Lia aspekto, vi komprenas, estas tiel rimarkinda ke neniu povas pasi sen observi lin. Densa malorda oranĝa hararo,
 
-ga hararo,
-
-pala vizaˆ
-
-go difektita de terura cikatro, kiu, per sia kuntiriˆ
-
-go, suprenturnis la eksteran randon de la
+pala vizaĝo difektita de terura cikatro, kiu, per sia kuntiriĝo, suprenturnis la eksteran randon de la
 
 supra lipo, buldoga mentono, kaj paro de tre penetraj malhelaj okuloj kiuj unike kontrastas al la
 
-harkoloro, ˆcio diferencigas lin de la ordinara almozularo, same kiel lia sprito, ˆcar li ˆciam pretas tuj respondi al iu ajn mokpikaˆo kiun preterpasanto ekˆetas al li. La˘
+harkoloro, ĉio diferencigas lin de la ordinara almozularo, same kiel lia sprito, ĉar li ĉiam pretas tuj respondi al iu ajn mokpikaĵo kiun preterpasanto ekĵetas al li. Laŭ
 
 u tio, kion ni nun ekscias, tiu estas
 
-la viro kiu loˆ
+la viro kiu loĝis en la opiodomo, kaj la lasta vidinto de la sinjoro kiun ni serĉas.”
 
-gis en la opiodomo, kaj la lasta vidinto de la sinjoro kiun ni serˆcas.”
-
-“Sed kriplulo!” diris mi. “Kion li povis fari senhelpe kontra˘
+“Sed kriplulo!” diris mi. “Kion li povis fari senhelpe kontraŭ
 
 u viro en la plejforto de sia viv’ ?”
 
@@ -655,178 +463,128 @@ u viro en la plejforto de sia viv’ ?”
 
 “Bonvolu rakonti plu.”
 
-“S-ino St. Clair svenis vidante la sangon ˆcefenestran, kaj polististoj eskortis ˆsin hejmen en fiakro, ˆcar ˆsia ˆceesto ne povus helpi la esplorojn. Inspektisto Barton, kiu direktis la enketon, tre zorge ekzamenis la ejon sen trovi ion ajn kio lumigus la problemon. Estis erare ne tuj aresti Boone, kaj oni lasis al li kelkajn minutojn dum kiuj li povis komuniki ion al sia amiko, la hindo, sed tiu fuˆso balda˘
+“S-ino St. Clair svenis vidante la sangon ĉefenestran, kaj polististoj eskortis ŝin hejmen en fiakro, ĉar ŝia ĉeesto ne povus helpi la esplorojn. Inspektisto Barton, kiu direktis la enketon, tre zorge ekzamenis la ejon sen trovi ion ajn kio lumigus la problemon. Estis erare ne tuj aresti Boone, kaj oni lasis al li kelkajn minutojn dum kiuj li povis komuniki ion al sia amiko, la hindo, sed tiu fuŝo baldaŭ
 
-u estis riparita: oni ekkaptis kaj traserˆcis lin, beda˘
+u estis riparita: oni ekkaptis kaj traserĉis lin, bedaŭ
 
 urinde sen trovi ion ajn kio povus kulpigi
 
-lin. Estis, verdire, kelkaj sangmakuloj sur lia dekstra ˆcemizmaniko, sed li montris sian ringfingron, kiu tranˆciˆ
-
-gis apud la ungo, kaj li klarigis ke la sango venis de tie, aldonante ke li nelonge anta˘
+lin. Estis, verdire, kelkaj sangmakuloj sur lia dekstra ĉemizmaniko, sed li montris sian ringfingron, kiu tranĉiĝis apud la ungo, kaj li klarigis ke la sango venis de tie, aldonante ke li nelonge antaŭ
 
 ue
 
-estis ˆce la fenestro, kaj ke la makuloj tie kiujn oni jam observis, sendube samdevenis. Li energie neis ke li iel vidis Sron Neville St. Clair kaj ˆuris ke la enesto de la vestoj en lia ˆcambro estis tiom mistera por li kiom por la polico. Rilate al la aserto de S-ino St. Clair ke ˆsi vere vidis sian edzon
+estis ĉe la fenestro, kaj ke la makuloj tie kiujn oni jam observis, sendube samdevenis. Li energie neis ke li iel vidis Sron Neville St. Clair kaj ĵuris ke la enesto de la vestoj en lia ĉambro estis tiom mistera por li kiom por la polico. Rilate al la aserto de S-ino St. Clair ke ŝi vere vidis sian edzon
 
-ˆcefenestre, li deklaris ke ˆsi devis esti a˘
+ĉefenestre, li deklaris ke ŝi devis esti aŭ
 
-u freneza a˘
+u freneza aŭ
 
-u sonˆ
-
-ganta. Oni forportis lin, la˘
+u sonĝanta. Oni forportis lin, laŭ
 
 ute protestantan, al
 
-la policejo, dum la inspektisto restis ˆceloke, esperante ke la forfluanta tajdo povos montri iun freˆsan rivelaˆon.
+la policejo, dum la inspektisto restis ĉeloke, esperante ke la forfluanta tajdo povos montri iun freŝan rivelaĵon.
 
-“Kaj ˆ
-
-gi tion faris, kvankam ili ne trovis sur la kotbordo tion kion ili timis trovi. La jakon de Neville St. Clair la tajdo malkovris retroirante, kaj ne s-on Neville St. Clair mem. Kaj kion, viaopinie, ili trovis en la poˆsoj?”
+“Kaj ĝi tion faris, kvankam ili ne trovis sur la kotbordo tion kion ili timis trovi. La jakon de Neville St. Clair la tajdo malkovris retroirante, kaj ne s-on Neville St. Clair mem. Kaj kion, viaopinie, ili trovis en la poŝoj?”
 
 “Mi ne povas imagi.”
 
-“Ne, mi opinias ke vi ne povus diveni. ˆ
+“Ne, mi opinias ke vi ne povus diveni. Ĉiu poŝo plenplenis je pencoj kaj duonpencoj —
 
-Ciu poˆso plenplenis je pencoj kaj duonpencoj —
+pencoj kaj 270 duonpencoj. Ni ne miru ke la tajdo ne forportis ĝin. Tamen homkorpo estas alia
 
-pencoj kaj 270 duonpencoj. Ni ne miru ke la tajdo ne forportis ˆ
+afero. Furioza kirlofluo formiĝas inter la kajo kaj la domo. Verŝajne ke la pezigita jako restis, dum
 
-gin. Tamen homkorpo estas alia
+la senvesta korpo forsuĉiĝis riveren.”
 
-afero. Furioza kirlofluo formiˆ
+“Sed mi komprenas ke oni trovis ĉiujn aliajn vestojn en la ĉambro. Ĉu la korpo portis nur jakon?”
 
-gas inter la kajo kaj la domo. Verˆsajne ke la pezigita jako restis, dum
+“Ne, sinjor’, sed oni povus doni pri la faktoj jenan verŝajnan klarigon. Supozu ke tiu viro Boone jam puŝis Neville St. Clair tra la fenestro; neniu homa okulo povus vidi la faron. Kion li farus poste? Kompreneble la ideo frapus lin ke li devus seniĝi de la kulpigaj vestoj. Do li prenus la jakon
 
-la senvesta korpo forsuˆciˆ
+kaj, traĵetonte ĝin, ekkomprenus ke ĝi surakvos anstataŭ
 
-gis riveren.”
+u subiĝi. Mankas al li tempo, ĉar li jam de
 
-“Sed mi komprenas ke oni trovis ˆciujn aliajn vestojn en la ˆcambro. ˆ
+sube aŭ
 
-Cu la korpo portis nur jakon?”
-
-“Ne, sinjor’, sed oni povus doni pri la faktoj jenan verˆsajnan klarigon. Supozu ke tiu viro Boone jam puˆsis Neville St. Clair tra la fenestro; neniu homa okulo povus vidi la faron. Kion li farus poste? Kompreneble la ideo frapus lin ke li devus seniˆ
-
-gi de la kulpigaj vestoj. Do li prenus la jakon
-
-kaj, traˆetonte ˆ
-
-gin, ekkomprenus ke ˆ
-
-gi surakvos anstata˘
-
-u subiˆ
-
-gi. Mankas al li tempo, ˆcar li jam de
-
-sube a˘
-
-udis la baraktadon kiam la edzino klopodis traˆsovi sin supren, kaj eble li jam a˘
+udis la baraktadon kiam la edzino klopodis traŝovi sin supren, kaj eble li jam aŭ
 
 udis de sia
 
-hinda kunulo ke la policistoj rapide alkuras. Gravas ke li ne perdu momenton. Li rapidas al kaˆsejo
+hinda kunulo ke la policistoj rapide alkuras. Gravas ke li ne perdu momenton. Li rapidas al kaŝejo
 
-kie li amasis la fruktojn de sia almozado, kaj li plenpoˆsigas ˆciujn monerojn kiujn li povas por neprigi ke la jako subiˆ
-
-gos. Li traˆetas ˆ
-
-gin, kaj pretas fari same al la aliaj vestoj kiam li a˘
+kie li amasis la fruktojn de sia almozado, kaj li plenpoŝigas ĉiujn monerojn kiujn li povas por neprigi ke la jako subiĝos. Li traĵetas ĝin, kaj pretas fari same al la aliaj vestoj kiam li aŭ
 
 udas iun rapide
 
-alsupri, kaj li nur havas sufiˆce da tempo por fermi la fenestron anta˘
+alsupri, kaj li nur havas sufiĉe da tempo por fermi la fenestron antaŭ
 
 u ol aperas la policistoj.”
 
 “Eblas.”
 
-“Nu, ni prenos tion kiel pensobazan hipotezon manke de pli bona. Kiel mi jam diris, oni arestis Boone kaj forportis lin policejen, sed oni ne povis montri ion ajn kontra˘
+“Nu, ni prenos tion kiel pensobazan hipotezon manke de pli bona. Kiel mi jam diris, oni arestis Boone kaj forportis lin policejen, sed oni ne povis montri ion ajn kontraŭ
 
 u li. Dum jaroj oni konis
 
-lin kiel profesian almozulon, sed lia vivo ˆsajnis tre kvieta kaj senkulpa. Tiel statas la afero, kaj ˆciuj demandoj kiujn oni devas solvi — kial Neville St. Clair estis en la opiejo, kio okazis al li tiuloke, kie li nun estas, kaj kiel Hugh Boone implikiˆ
+lin kiel profesian almozulon, sed lia vivo ŝajnis tre kvieta kaj senkulpa. Tiel statas la afero, kaj ĉiuj demandoj kiujn oni devas solvi — kial Neville St. Clair estis en la opiejo, kio okazis al li tiuloke, kie li nun estas, kaj kiel Hugh Boone implikiĝas en lia malapero — restas same distancaj je solvo
 
-gas en lia malapero — restas same distancaj je solvo
+kiel iam ajn. Mi konfesas ke mi ne povas rememori el mia tuta sperto kazon kiu unuavide ŝajnis tiel simpla sed kiu prezentis tiom da malfacilaĵoj.”
 
-kiel iam ajn. Mi konfesas ke mi ne povas rememori el mia tuta sperto kazon kiu unuavide ˆsajnis tiel simpla sed kiu prezentis tiom da malfacilaˆoj.”
+Dum Sherlock Holmes detalis tiun unikan serion da eventoj, ni rapidis tra la rando de la urbego ĝis la lastajn disajn domojn ni lasis malantaŭ
 
-Dum Sherlock Holmes detalis tiun unikan serion da eventoj, ni rapidis tra la rando de la urbego ˆ
+u ni, kaj ni antaŭ
 
-gis la lastajn disajn domojn ni lasis malanta˘
+uen klakiris kie kamparaj heĝoj
 
-u ni, kaj ni anta˘
+ambaŭ
 
-uen klakiris kie kamparaj heˆ
+uflankas. Tuj post kiam li finis, tamen, ni veturis tra du disaj vilaĝoj kie malmultaj lumoj
 
-goj
-
-amba˘
-
-uflankas. Tuj post kiam li finis, tamen, ni veturis tra du disaj vilaˆ
-
-goj kie malmultaj lumoj
-
-ankora˘
+ankoraŭ
 
 u briletis elfenestre.
 
-“Ni estas ˆce la rando de Lee,” diris mia kuniranto. “Ni jam tuˆsis tri graflandojn anglajn en nia mallonga veturo: ni ekis en Middlesex, trairis angulon de Surrey, kaj jen finas en Kent. ˆ
-
-Cu vi vidas
+“Ni estas ĉe la rando de Lee,” diris mia kuniranto. “Ni jam tuŝis tri graflandojn anglajn en nia mallonga veturo: ni ekis en Middlesex, trairis angulon de Surrey, kaj jen finas en Kent. Ĉu vi vidas
 
 tiun lumon inter la arboj? Estas La Cedroj, kaj apud tiu lampo sidas virino kies maltrankvilaj
 
-oreloj jam sendube kaptis la huftintadon de niaj ˆcevaloj.”
+oreloj jam sendube kaptis la huftintadon de niaj ĉevaloj.”
 
 “Sed kial vi ne kondukas la enketon el Baker-strato?” mi demandis.
 
 
-Car multaj esploroj farendas ˆci tie. Sino St. Clair plej bonkore metis du ˆcambrojn je mia dispono, kaj vi povas esti certa ke ˆsi nepre bonvenigos mian amikon kaj kunlaboranton. Mi malplezure renkontos ˆsin, Watson, dum mankas al mi novaˆoj pri ˆsia edzo. Jen ni estas. Haltu, vi, haltu!”
+Car multaj esploroj farendas ĉi tie. Sino St. Clair plej bonkore metis du ĉambrojn je mia dispono, kaj vi povas esti certa ke ŝi nepre bonvenigos mian amikon kaj kunlaboranton. Mi malplezure renkontos ŝin, Watson, dum mankas al mi novaĵoj pri ŝia edzo. Jen ni estas. Haltu, vi, haltu!”
 
 Parto II
 
 
-Kopirajto c pri ˆci tiu traduko ˆce Sylvan Zaft 1996. Vi rajtus fari elektronikajn kopiojn kaj paperajn kopiojn por via persona uzado kaj por disdoni tute senpage al aliaj nur se la kopioj inkluzivas tiun ˆci avizon. Vi ne rajtas enmeti tiun tradukon en iun ajn alian interretan lokon. Por alia permeso, bonvolu skribi al mi. Mia adreso estas sylvanz@aol.com.
+Kopirajto c pri ĉi tiu traduko ĉe Sylvan Zaft 1996. Vi rajtus fari elektronikajn kopiojn kaj paperajn kopiojn por via persona uzado kaj por disdoni tute senpage al aliaj nur se la kopioj inkluzivas tiun ĉi avizon. Vi ne rajtas enmeti tiun tradukon en iun ajn alian interretan lokon. Por alia permeso, bonvolu skribi al mi. Mia adreso estas sylvanz@aol.com.
 
-Ni ˆjus haltis anta˘
+Ni ĵus haltis antaŭ
 
-u granda domo kiu staris en propra terpeco. Stal-knabo elkuris al la ˆcevalkapo,
+u granda domo kiu staris en propra terpeco. Stal-knabo elkuris al la ĉevalkapo,
 
 kaj elsaltante mi sekvis Holmes sur la malgranda kurba gruzvojeto kiu iris domen.
 
 Kiam ni
 
-proksimiˆ
+proksimiĝis, ekmalfermiĝis la pordo, kaj malgranda blonda virino staris en la pordejo, vestita per
 
-gis, ekmalfermiˆ
+iu pala silkmuslino, kun iometo da lanuga rozkolora ornamaĵo ĉe la kolo kaj manradikoj. Ŝi staris
 
-gis la pordo, kaj malgranda blonda virino staris en la pordejo, vestita per
+kun la figuro konturita kontraŭ
 
-iu pala silkmuslino, kun iometo da lanuga rozkolora ornamaˆo ˆce la kolo kaj manradikoj. ˆ
-
-Si staris
-
-kun la figuro konturita kontra˘
-
-u la lumfluo, kun unu mano ˆceporde, la alia avide duonlevita, la korpo iomete kurbiga, la kapo kaj vizaˆ
-
-go elstaraj; kun avidaj okuloj kaj disaj lipoj, ˆsi estis staranta
+u la lumfluo, kun unu mano ĉeporde, la alia avide duonlevita, la korpo iomete kurbiga, la kapo kaj vizaĝo elstaraj; kun avidaj okuloj kaj disaj lipoj, ŝi estis staranta
 
 demando.
 
-“Nu!” ˆsi ekkriis, “nu?” Kaj tiam, vidante ke estis du el ni, ˆsi elmetis esperkrion kiu etiˆ
+“Nu!” ŝi ekkriis, “nu?” Kaj tiam, vidante ke estis du el ni, ŝi elmetis esperkrion kiu etiĝis ĝemen
 
-gis ˆ
-
-gemen
-
-kiam ˆsi vidis mian kunvenanton kapnei kaj ˆsultrolevi.
+kiam ŝi vidis mian kunvenanton kapnei kaj ŝultrolevi.
 
 
-Cu nenia bona novaˆo?”
+Cu nenia bona novaĵo?”
 
 “Nenio.”
 
@@ -836,33 +594,25 @@ Cu nenio malbona?”
 “Ne.”
 
 
-“Dank’ al Dio pro tio. Sed eniru. Vi devas esti lacaj, ˆcar vi travivis longan tagon.”
+“Dank’ al Dio pro tio. Sed eniru. Vi devas esti lacaj, ĉar vi travivis longan tagon.”
 
-“Mi prezentu mian amikon, D-ron Watson. Li ege utilis al mi en pluraj miaj kazoj, kaj bonˆsancas ke mi povis igi lin veni kaj kunesplori.”
+“Mi prezentu mian amikon, D-ron Watson. Li ege utilis al mi en pluraj miaj kazoj, kaj bonŝancas ke mi povis igi lin veni kaj kunesplori.”
 
-“Mi tre kontentas renkonti vin,” diris ˆsi premante varme mian manon. “Mi certas ke vi pardonos pri io ajn kio mankos al vi en niaj aranˆ
+“Mi tre kontentas renkonti vin,” diris ŝi premante varme mian manon. “Mi certas ke vi pardonos pri io ajn kio mankos al vi en niaj aranĝoj, kiam vi pripensos la baton kiu tiel subite trafis nin.”
 
-goj, kiam vi pripensos la baton kiu tiel subite trafis nin.”
+“Mia kara sinjorino,” diris mi, “mi estas armea veterano, kaj eĉ se mi tio ne estus, mi tre bone povas vidi ke ne necesas ia ajn pardonpeto. Se mi iel estos helppova, ĉu al vi, ĉu al mia amiko ĉi tie, mi ja estos kontenta.”
 
-“Mia kara sinjorino,” diris mi, “mi estas armea veterano, kaj eˆc se mi tio ne estus, mi tre bone povas vidi ke ne necesas ia ajn pardonpeto. Se mi iel estos helppova, ˆcu al vi, ˆcu al mia amiko ˆci tie, mi ja estos kontenta.”
+“Nun, S-ro Sherlock Holmes,” diris la sinjorino kiam ni eniris la bone lumigitan manĝoĉambron
 
-“Nun, S-ro Sherlock Holmes,” diris la sinjorino kiam ni eniris la bone lumigitan manˆ
+sur kies tablo troviĝis malvarma vespermanĝo, “mi volus meti al vi unu aŭ
 
-goˆcambron
+u du malkaŝajn demandojn,
 
-sur kies tablo troviˆ
-
-gis malvarma vespermanˆ
-
-go, “mi volus meti al vi unu a˘
-
-u du malkaˆsajn demandojn,
-
-al kiuj mi petas malkaˆsan respondon.”
+al kiuj mi petas malkaŝan respondon.”
 
 “Certe, sinjorino.”
 
-“Ne zorgu pri miaj sentoj. Mi estas nek histeria nek svenema. Mi simple deziras a˘
+“Ne zorgu pri miaj sentoj. Mi estas nek histeria nek svenema. Mi simple deziras aŭ
 
 udi vian veran,
 
@@ -870,18 +620,14 @@ veran opinion.”
 
 “Pri kiu punkto?”
 
-“En la korprofundo, ˆcu vi opinias ke Neville vivas?”
+“En la korprofundo, ĉu vi opinias ke Neville vivas?”
 
-Sherlock Holmes ˆsajnis embarasiˆ
+Sherlock Holmes ŝajnis embarasiĝi pro la demando. “Malkaŝe, nun!” ŝi rediris, starante sur la
 
-gi pro la demando. “Malkaˆse, nun!” ˆsi rediris, starante sur la
-
-tapiˆseto kaj akre rigardante malsupren al li dum li klinsidis sur korbo-seˆ
-
-go.
+tapiŝeto kaj akre rigardante malsupren al li dum li klinsidis sur korbo-seĝo.
 
 
-“Malkaˆse do, sinjorino, mi ne tion opinias.”
+“Malkaŝe do, sinjorino, mi ne tion opinias.”
 
 
 Cu vi opinias ke li mortis?”
@@ -897,48 +643,34 @@ Cu murdita?”
 
 “Je lundo.”
 
-“Do eble, S-ro Holmes, vi bonvolus klarigi kiel eblas ke mi ricevis leteron de li hodia˘
+“Do eble, S-ro Holmes, vi bonvolus klarigi kiel eblas ke mi ricevis leteron de li hodiaŭ
 
 u.”
 
-Sherlock Holmes eksaltis de la seˆ
+Sherlock Holmes eksaltis de la seĝo kiel galvanizita.
 
-go kiel galvanizita.
+“Kion?” li muĝis.
 
-“Kion?” li muˆ
+“Jes, hodiaŭ
 
-gis.
-
-“Jes, hodia˘
-
-u.” ˆ
-
-Si staris ridetante, levante folieton en la aero.
+u.” Ŝi staris ridetante, levante folieton en la aero.
 
 
 Cu mi rajtas vidi?”
 
 “Certe.”
 
-Li avide ekkaptis ˆ
+Li avide ekkaptis ĝin, kaj surtable glatigante ĝin, li proksimigis la lampon al si kaj ekzamenis la
 
-gin, kaj surtable glatigante ˆ
+leteron plej atente. Ankaŭ
 
-gin, li proksimigis la lampon al si kaj ekzamenis la
+u mi, ekstarinte de sur mia seĝo, okulis super liaj ŝultroj. La koverto estis
 
-leteron plej atente. Anka˘
+tre kruda kaj stampita per Gravesend-poŝtstampo kaj la dato de tiu sama tago, aŭ
 
-u mi, ekstarinte de sur mia seˆ
+u, pli ĝuste de la
 
-go, okulis super liaj ˆsultroj. La koverto estis
-
-tre kruda kaj stampita per Gravesend-poˆststampo kaj la dato de tiu sama tago, a˘
-
-u, pli ˆ
-
-guste de la
-
-anta˘
+antaŭ
 
 utago tial, ke noktomezo pasis jam delonge.
 
@@ -951,23 +683,19 @@ utago tial, ke noktomezo pasis jam delonge.
 
 “Kiel vi povas ekscii tion?
 
-“La nomo, vi vidas, estas en perfekte nigra kiu sekiˆ
+“La nomo, vi vidas, estas en perfekte nigra kiu sekiĝis. La cetero havas grizecan koloron, kiu
 
-gis. La cetero havas grizecan koloron, kiu
+montras ke oni uzis sorbpaperon. Se oni samtempe skribus ĉion kaj poste sorbigus, nigregus nenio.
 
-montras ke oni uzis sorbpaperon. Se oni samtempe skribus ˆcion kaj poste sorbigus, nigregus nenio.
+Tiu viro skribis la nomon, kaj poste paŭ
 
-Tiu viro skribis la nomon, kaj poste pa˘
-
-uzis anta˘
+uzis antaŭ
 
 u ol li skribis la adreson, kio nur povas signifi ke li
 
-ne bone konis ˆ
+ne bone konis ĝin. Tio estas evidente bagatelo, sed nenio tiel gravas kiel bagateloj. Ni nun vidu la leteron. Ho! Estis objekto ĉi tie!”
 
-gin. Tio estas evidente bagatelo, sed nenio tiel gravas kiel bagateloj. Ni nun vidu la leteron. Ho! Estis objekto ˆci tie!”
-
-“Jes, estis ˆci tiu ringo. Lia sigelringo.”
+“Jes, estis ĉi tiu ringo. Lia sigelringo.”
 
 “Kaj vi certas ke tio estas en la skribstilo de via edzo?”
 
@@ -975,59 +703,37 @@ gin. Tio estas evidente bagatelo, sed nenio tiel gravas kiel bagateloj. Ni nun v
 
 “Unu, kion...?”
 
-“Lia skribado kiam li rapidis. Tre malsamas de lia kutima skribmaniero, kaj tamen mi bone konas ˆ
+“Lia skribado kiam li rapidis. Tre malsamas de lia kutima skribmaniero, kaj tamen mi bone konas ĝin.”
 
-gin.”
-
-“Kara, ne timu. ˆ
-
-Cio finiˆ
-
-gos bone. Estas erarego kies rebonigo postulos iom da tempo. Atendu
+“Kara, ne timu. Ĉio finiĝos bone. Estas erarego kies rebonigo postulos iom da tempo. Atendu
 
 pacience. - Neville.
 
-“Skribita per krajono sur blanka paˆ
+“Skribita per krajono sur blanka paĝo de libro, oktava formato, neniu akvomarko. Hm! Poŝtita
 
-go de libro, oktava formato, neniu akvomarko. Hm! Poˆstita
-
-hodia˘
+hodiaŭ
 
 u en Gravesend de viro kun malpura dikfingro. Ho! Kaj la klapon leksigelis homo kiu, se mi
 
-ne eraras, anta˘
+ne eraras, antaŭ
 
-ue maˆcis tabakon. ˆ
-
-Cu vi tute ne dubas ke tio estas la skribo de via edzo, sinjorino?”
+ue maĉis tabakon. Ĉu vi tute ne dubas ke tio estas la skribo de via edzo, sinjorino?”
 
 “Neniel. Neville skribis tiujn vortojn.”
 
-“Kaj oni poˆstis ilin hodia˘
+“Kaj oni poŝtis ilin hodiaŭ
 
-u en Gravesend. Nu, S-ino St. Clair, la nuboj maldikiˆ
+u en Gravesend. Nu, S-ino St. Clair, la nuboj maldikiĝas, kvankam mi
 
-gas, kvankam mi
-
-ne kuraˆ
-
-gus diri ke la danˆ
-
-gero ˆcesis.”
+ne kuraĝus diri ke la danĝero ĉesis.”
 
 “Sed li certe vivas, S-ro Holmes.”
 
-“Krom se tio estas lerta falsaˆo por misdirekti nin. La ringo, post ˆcio, pruvas nenion. Oni povis forpreni ˆ
-
-gin de li.”
+“Krom se tio estas lerta falsaĵo por misdirekti nin. La ringo, post ĉio, pruvas nenion. Oni povis forpreni ĝin de li.”
 
 “Ne, ne; tio estas, tio estas lia propra skribado.”
 
-“Tre bone. Tamen, eblas ke li skribis ˆ
-
-gin lundon kaj ke oni poˆstis ˆ
-
-gin nur hodia˘
+“Tre bone. Tamen, eblas ke li skribis ĝin lundon kaj ke oni poŝtis ĝin nur hodiaŭ
 
 u!”
 
@@ -1035,38 +741,32 @@ u!”
 
 “Se tiel, multo povis okazi intertempe.”
 
-“Ho, ne senkuraˆ
+“Ho, ne senkuraĝigu min, S-ro Holmes. Mi scias ke ĉio estas en ordo ĉe li. Estas tiel akuta
 
-gigu min, S-ro Holmes. Mi scias ke ˆcio estas en ordo ˆce li. Estas tiel akuta
+kunsento inter ni, ke mi scius se io ege malbona okazus al li. La saman tagon kiam mi laste vidis lin, li tranĉvundis sin en la dormoĉambro, kaj malgraŭ
 
-kunsento inter ni, ke mi scius se io ege malbona okazus al li. La saman tagon kiam mi laste vidis lin, li tranˆcvundis sin en la dormoˆcambro, kaj malgra˘
+u tio, ke mi estis en la manĝoĉambro, mi tuj
 
-u tio, ke mi estis en la manˆ
+rapidis supren kun la plej certa scio ke io okazis. Ĉu vi pensas ke mi povus respondi al tia bagatelo
 
-goˆcambro, mi tuj
-
-rapidis supren kun la plej certa scio ke io okazis. ˆ
-
-Cu vi pensas ke mi povus respondi al tia bagatelo
-
-kaj ankora˘
+kaj ankoraŭ
 
 u ne scii pri lia morto?”
 
-“Nu, post ˆcio, kion mi spertis, mi akceptas ke virina impreso povas valori pli ol la konkludo de analiza rezonanto. Kaj en tiu letero vi certe havas tre fortan ateston por subteni vian opinion.
+“Nu, post ĉio, kion mi spertis, mi akceptas ke virina impreso povas valori pli ol la konkludo de analiza rezonanto. Kaj en tiu letero vi certe havas tre fortan ateston por subteni vian opinion.
 
 
 Tamen, se via edzo vivas kaj povas skribi leterojn, kial li restas for de vi?”
 
 “Mi ne povas imagi. Tio estas neimagebla.”
 
-“Kaj lundon, ˆcu li faris nenian rimarkon anta˘
+“Kaj lundon, ĉu li faris nenian rimarkon antaŭ
 
 u ol foriri?”
 
 “Ne.”
 
-“Kaj ˆcu vin surprizis vidi lin en Swandam-strateto?”
+“Kaj ĉu vin surprizis vidi lin en Swandam-strateto?”
 
 “Ege.”
 
@@ -1081,7 +781,7 @@ Cu li do povis krii al vi?”
 “Li povis.”
 
 
-Cu li nur, kiel mi komprenas, elˆetis sensencan krion?”
+Cu li nur, kiel mi komprenas, elĵetis sensencan krion?”
 
 “Jes.”
 
@@ -1090,38 +790,30 @@ Cu ekkrion por helpo, viaopinie?”
 
 “Jes. Li mansvingis.”
 
-“Sed tio povis esti krio pro surprizo. ˆ
-
-Cu konsterno pri via neatendata apero eble igis lin eklevi la
+“Sed tio povis esti krio pro surprizo. Ĉu konsterno pri via neatendata apero eble igis lin eklevi la
 
 manojn?”
 
 “Eblas.”
 
-“Kaj ˆcu vi pensis ke oni detiris lin?”
+“Kaj ĉu vi pensis ke oni detiris lin?”
 
 
 “Li malaperis tiom subite.”
 
-“Eble li malanta˘
+“Eble li malantaŭ
 
-uen saltis. ˆ
+uen saltis. Ĉu vi vidis neniun alian en la ĉambro?”
 
-Cu vi vidis neniun alian en la ˆcambro?”
+“Ne, sed tiu terura viro konfesis ke li estis tie, kaj la hindo estis ĉe la piedo de la ŝtuparo.”
 
-“Ne, sed tiu terura viro konfesis ke li estis tie, kaj la hindo estis ˆce la piedo de la ˆstuparo.”
-
-“Jes, ja. ˆ
-
-Cu via edzo, la˘
+“Jes, ja. Ĉu via edzo, laŭ
 
 u tio kion vi povis vidi, surhavis la kutimajn vestojn?”
 
-“Jes, sed sen kolumo a˘
+“Jes, sed sen kolumo aŭ
 
-u kravato. Mi klare vidis lian nudan gorˆ
-
-gon.”
+u kravato. Mi klare vidis lian nudan gorĝon.”
 
 
 Cu li iam ajn parolis pri Swandam-strateto?”
@@ -1133,65 +825,43 @@ Cu li iam ajn montris signojn ke li prenis opion?”
 
 “Neniam.”
 
-“Dankon, S-ino St. Clair. Tiuj estas la ˆcefaj punktoj pri kiuj mi volis havi tute klaran ideon. Ni nun havu malgrandan noktmanˆ
-
-gon kaj poste enlitiˆ
-
-gu, ˆcar ni eble havos tre plenan tagon morga˘
+“Dankon, S-ino St. Clair. Tiuj estas la ĉefaj punktoj pri kiuj mi volis havi tute klaran ideon. Ni nun havu malgrandan noktmanĝon kaj poste enlitiĝu, ĉar ni eble havos tre plenan tagon morgaŭ
 
 u.”
 
-Grandan kaj komfortan dulitan ˆcambron ˆsi disponigis al ni, kaj mi balda˘
+Grandan kaj komfortan dulitan ĉambron ŝi disponigis al ni, kaj mi baldaŭ
 
-u kuˆsis inter la littukoj,
+u kuŝis inter la littukoj,
 
-ˆcar mi lacegis post la aventurriˆca nokto. Sherlock Holmes estis tia viro, tamen, kiu senripoze pluiras tagojn, eˆc semajnon, kiam li havas enmense nesolvitan problemon, turnante ˆ
+ĉar mi lacegis post la aventurriĉa nokto. Sherlock Holmes estis tia viro, tamen, kiu senripoze pluiras tagojn, eĉ semajnon, kiam li havas enmense nesolvitan problemon, turnante ĝin, reordigante la
 
-gin, reordigante la
+faktojn, rigardante ĝin el ĉiu vidpunkto ĝis li aŭ
 
-faktojn, rigardante ˆ
+u ekkomprenas aŭ
 
-gin el ˆciu vidpunkto ˆ
+u konvinkas sin ke la donitaĵoj
 
-gis li a˘
+nesufiĉas. Baldaŭ
 
-u ekkomprenas a˘
+u evidentis al mi ke li prepariĝas por tutnokta sidado. Li demetis sian jakon kaj
 
-u konvinkas sin ke la donitaˆoj
-
-nesufiˆcas. Balda˘
-
-u evidentis al mi ke li prepariˆ
-
-gas por tutnokta sidado. Li demetis sian jakon kaj
-
-veˆston, surmetis grandan bluan ˆcambrorobon, kaj poste vagis tie kaj tie amasigante kapkusenojn de sia lito kaj kusenojn de la sofo kaj seˆ
-
-goj. Kun tiuj li konstruis specon de orienta divano sur kiu
+veŝton, surmetis grandan bluan ĉambrorobon, kaj poste vagis tie kaj tie amasigante kapkusenojn de sia lito kaj kusenojn de la sofo kaj seĝoj. Kun tiuj li konstruis specon de orienta divano sur kiu
 
 
-li eksidis krurkruce, kun, anta˘
+li eksidis krurkruce, kun, antaŭ
 
 u si, unco da forta marista tabako kaj skatolo da alumetoj. Per la
 
-malforta lamp-lumo mi vidis lin sidantan tie, kun malnova erika pipo inter la lipoj, la okuloj fiksitaj al la angulo de la plafono, la blua fumo volviˆ
+malforta lamp-lumo mi vidis lin sidantan tie, kun malnova erika pipo inter la lipoj, la okuloj fiksitaj al la angulo de la plafono, la blua fumo volviĝanta supren, silentan, senmovan, kun la lumo sur liaj
 
-ganta supren, silentan, senmovan, kun la lumo sur liaj
+fortaj aglaj trajtoj. Tiel li sidis dum mi endormiĝis, kaj tiel li sidis kiam subita ekkrio vekis min,
 
-fortaj aglaj trajtoj. Tiel li sidis dum mi endormiˆ
-
-gis, kaj tiel li sidis kiam subita ekkrio vekis min,
-
-kaj mi konstatis ke la somera suno brilas en la apartamenton. La pipo plu estis inter la lipoj, la fumo plu volviˆ
-
-gis supren, kaj la ˆcambron plenigis densa tabaka nebuleto, sed el la amaseto da forta marista tabako kiun mi vidis la anta˘
+kaj mi konstatis ke la somera suno brilas en la apartamenton. La pipo plu estis inter la lipoj, la fumo plu volviĝis supren, kaj la ĉambron plenigis densa tabaka nebuleto, sed el la amaseto da forta marista tabako kiun mi vidis la antaŭ
 
 uan nokton restis plu nenio.
 
 
-Cu vi vekiˆ
-
-gis, Watson?” li demandis.
+Cu vi vekiĝis, Watson?” li demandis.
 
 “Jes.”
 
@@ -1200,502 +870,336 @@ Cu preta por matena veturo?”
 
 “Certe.”
 
-“Do, vestu vin. Neniu movetas ˆ
-
-gis nun, sed mi scias kie la stalknabo dormas, kaj ni balda˘
+“Do, vestu vin. Neniu movetas ĝis nun, sed mi scias kie la stalknabo dormas, kaj ni baldaŭ
 
 u
 
-eksterigos la kariolon.” Li gorˆ
+eksterigos la kariolon.” Li gorĝridis al si kiam li parolis, liaj okuloj stelbrilis, kaj li ŝajnis malsama
 
-gridis al si kiam li parolis, liaj okuloj stelbrilis, kaj li ˆsajnis malsama
-
-viro kompare kun la malgaja pensanto de la anta˘
+viro kompare kun la malgaja pensanto de la antaŭ
 
 ua nokto.
 
-Dum mi vestis min mi ekrigardis mian poˆshorloˆ
+Dum mi vestis min mi ekrigardis mian poŝhorloĝon. Ne surprizis ke neniu movetis. Estis la kvara
 
-gon. Ne surprizis ke neniu movetis. Estis la kvara
+kaj dudekkvin. Mi apenaŭ
 
-kaj dudekkvin. Mi apena˘
+u finis kiam Holmes reiris kun la novaĵo ke la knabo nun jungas la ĉevalon.
 
-u finis kiam Holmes reiris kun la novaˆo ke la knabo nun jungas la ˆcevalon.
+“Mi volas provi etan teorion mian,” li diris, surtirante la botojn. “Mi opinias, Watson, ke vi nun staras apud unu el la plej absolutaj stultuloj en Eŭ
 
-“Mi volas provi etan teorion mian,” li diris, surtirante la botojn. “Mi opinias, Watson, ke vi nun staras apud unu el la plej absolutaj stultuloj en E˘
-
-uropo. Mi meritas ke oni piedfrapu min de ˆci tie
+uropo. Mi meritas ke oni piedfrapu min de ĉi tie
 
 
-ˆ
+ĝis Charing Cross. Sed mi pensas ke mi nun posedas la ŝlosilon pri la kazo.”
 
-gis Charing Cross. Sed mi pensas ke mi nun posedas la ˆslosilon pri la kazo.”
+“Kaj kie ĝi estas?” mi demandis, ridetante.
 
-“Kaj kie ˆ
-
-gi estas?” mi demandis, ridetante.
-
-“En la banˆcambro,” li respondis. “Ho, jes, mi ne ˆsercas,” li da˘
+“En la banĉambro,” li respondis. “Ho, jes, mi ne ŝercas,” li daŭ
 
 urigis, vidante mian mienon de
 
-nekredo. “Mi ˆus estis tie, kaj mi elprenis ˆ
+nekredo. “Mi ĵus estis tie, kaj mi elprenis ĝin, kaj mi havas ĝin en ĉi tiu Gladstone-valizo. Venu,
 
-gin, kaj mi havas ˆ
-
-gin en ˆci tiu Gladstone-valizo. Venu,
-
-mia knab’, kaj ni vidu ˆcu ˆ
-
-gi ta˘
+mia knab’, kaj ni vidu ĉu ĝi taŭ
 
 ugas por la seruro.”
 
-Ni iris malsupren kiel eble plej senbrue, kaj eksteren en la brila matena sunlumo. Sur la vojo staris niaj ˆcevalo kaj kariolo kun la duonvestita stalknabo atendanta ˆce la kapo. Ni amba˘
+Ni iris malsupren kiel eble plej senbrue, kaj eksteren en la brila matena sunlumo. Sur la vojo staris niaj ĉevalo kaj kariolo kun la duonvestita stalknabo atendanta ĉe la kapo. Ni ambaŭ
 
 u ensaltis
 
-kaj for ni rapidis sur la vojo Londonen. Malmultaj kamparaj ˆcaroj moviˆ
+kaj for ni rapidis sur la vojo Londonen. Malmultaj kamparaj ĉaroj moviĝis, portantaj legomojn al
 
-gis, portantaj legomojn al
+la urbego, sed la vicoj de domoj ambaŭ
 
-la urbego, sed la vicoj de domoj amba˘
+uflanke estis tiel silentaj kaj senvivaj kiel en sonĝa urbo.
 
-uflanke estis tiel silentaj kaj senvivaj kiel en sonˆ
+“Estis kelkrilate unika kazo,” diris Holmes, vipe igante la ĉevalon galopi. “Mi konfesas ke mi estis blinda kiel talpo, sed pli bone lerni saĝon malfrue ol neniam.”
 
-ga urbo.
+Enurbe la plej fruaj vekiĝantoj ĵus dormeme komencis elrigardi el siaj fenestroj dum ni veturis
 
-“Estis kelkrilate unika kazo,” diris Holmes, vipe igante la ˆcevalon galopi. “Mi konfesas ke mi estis blinda kiel talpo, sed pli bone lerni saˆ
+sur la stratoj de la Surrey-flanko. Irante sur la Waterloo-Bridge-vojo, ni transiris la riveron, kaj, rapidante supren sur Wellington-strato, dekstren iris kaj trovis nin en Bow-strato. La polico bone konis Sherlock Holmes, kaj la du policistoj ĉeporde salutis lin. Unu el tiuj tenis la kapon de la ĉevalo dum la alia enkondukis nin.
 
-gon malfrue ol neniam.”
-
-Enurbe la plej fruaj vekiˆ
-
-gantoj ˆus dormeme komencis elrigardi el siaj fenestroj dum ni veturis
-
-sur la stratoj de la Surrey-flanko. Irante sur la Waterloo-Bridge-vojo, ni transiris la riveron, kaj, rapidante supren sur Wellington-strato, dekstren iris kaj trovis nin en Bow-strato. La polico bone konis Sherlock Holmes, kaj la du policistoj ˆceporde salutis lin. Unu el tiuj tenis la kapon de la ˆcevalo dum la alia enkondukis nin.
-
-“Kiu deˆoras?” demandis Holmes.
+“Kiu deĵoras?” demandis Holmes.
 
 “Inspektisto Bradstreet, sinjoro.”
 
 
-“Ho, Bradstreet, kiel vi fartas?” Alta dika oficisto jam venis rekte al ni tra la koridoro platˆstona, surhavante kepon kaj jakon kun pasamentaj butonoj. “Mi dezirus mallonge paroli kun vi, Bradstreet.”
+“Ho, Bradstreet, kiel vi fartas?” Alta dika oficisto jam venis rekte al ni tra la koridoro platŝtona, surhavante kepon kaj jakon kun pasamentaj butonoj. “Mi dezirus mallonge paroli kun vi, Bradstreet.”
 
-“Certe, S-ro Holmes. Enpaˆsu mian oficejon ˆci tie.”
+“Certe, S-ro Holmes. Enpaŝu mian oficejon ĉi tie.”
 
-Estis eta oficeja ˆcambro simila al oficejo kun granda registrolibro sur la tablo, kaj telefono elstaranta el la muro. La inspektisto eksidis ˆce sia skribtablo.
+Estis eta oficeja ĉambro simila al oficejo kun granda registrolibro sur la tablo, kaj telefono elstaranta el la muro. La inspektisto eksidis ĉe sia skribtablo.
 
 “Kion mi povas fari por vi, S-ro Holmes?”
 
-“Mi venas ˆci tien pri la almozulo, Boone, tiu kiun oni akuzas koncerne pri la malapero de S-ro Neville St. Clair, el Lee.”
+“Mi venas ĉi tien pri la almozulo, Boone, tiu kiun oni akuzas koncerne pri la malapero de S-ro Neville St. Clair, el Lee.”
 
-“Jes. Oni alportis lin ˆci tien kaj enkarcerigis lin por plua enketado.”
+“Jes. Oni alportis lin ĉi tien kaj enkarcerigis lin por plua enketado.”
 
-“Tion mi a˘
+“Tion mi aŭ
 
-udis. ˆ
+udis. Ĉu vi havas lin ĉi tie?”
 
-Cu vi havas lin ˆci tie?”
-
-“En ˆcelo.”
+“En ĉelo.”
 
 
 Cu li estas kvieta?”
 
-“Ho, li donas al ni neniun ˆ
-
-genon. Tamen li estas malpura kanajlo.”
+“Ho, li donas al ni neniun ĝenon. Tamen li estas malpura kanajlo.”
 
 “Malpura?”
 
-“Jes, lavi la manojn estas ˆcio, kion li konsentas fari, kaj lia vizaˆ
+“Jes, lavi la manojn estas ĉio, kion li konsentas fari, kaj lia vizaĝ’ estas tiel nigra kiel tiu de
 
-g’ estas tiel nigra kiel tiu de
-
-potriparisto. Nu, kiam oni finos lian kazon, li spertos regulan malliberejan banon; kaj mi pensas ke se vi vidos lin, vi samopinios kun mi ke li bezonas ˆ
-
-gin.”
+potriparisto. Nu, kiam oni finos lian kazon, li spertos regulan malliberejan banon; kaj mi pensas ke se vi vidos lin, vi samopinios kun mi ke li bezonas ĝin.”
 
 
 “Mi tre multe dezirus vidi lin.”
 
 
-Cu vere? Ni facile tion aranˆ
-
-gos. Venu kun mi la˘
+Cu vere? Ni facile tion aranĝos. Venu kun mi laŭ
 
 u tiu direkto. Vi povas lasi vian valizon.”
 
-“Ne, mi preferas kunporti ˆ
+“Ne, mi preferas kunporti ĝin.”
 
-gin.”
-
-“Tre bone. Sekvu min, bonvolu.” Li kondukis nin en koridoro, malfermis riglitan pordon, pasis malsupren per spirala ˆstuparo, kaj gvidis nin al kalkblanka koridoro kie vicoj da pordoj amba˘
+“Tre bone. Sekvu min, bonvolu.” Li kondukis nin en koridoro, malfermis riglitan pordon, pasis malsupren per spirala ŝtuparo, kaj gvidis nin al kalkblanka koridoro kie vicoj da pordoj ambaŭ
 
 uflankis.
 
-“La tria dekstre estas la lia,” diris la inspektisto. “Jen ˆ
-
-gi!” Li senbrue ekmovis panelon en la
+“La tria dekstre estas la lia,” diris la inspektisto. “Jen ĝi!” Li senbrue ekmovis panelon en la
 
 supra parto de la pordo kaj trarigardis.
 
 “Li dormas,” li diris. “Vi povas vidi lin tre bone.”
 
-Ni amba˘
+Ni ambaŭ
 
-u metis la okulojn al la krado. La malliberulo kuˆsis kun la vizaˆ
+u metis la okulojn al la krado. La malliberulo kuŝis kun la vizaĝo al ni, en tre profunda
 
-go al ni, en tre profunda
-
-dormo, spirante malrapide kaj peze. Li estis mezalta viro, vestita malelegante kiel ta˘
+dormo, spirante malrapide kaj peze. Li estis mezalta viro, vestita malelegante kiel taŭ
 
 ugas al lia
 
-okupo, kun kolora ˆcemizo elstaranta tra ˆsiro en la ˆcifona mantelo. Li estis, kiel la inspektisto diris, ege malpura, sed la malpuraˆo kiu kovris la vizaˆ
+okupo, kun kolora ĉemizo elstaranta tra ŝiro en la ĉifona mantelo. Li estis, kiel la inspektisto diris, ege malpura, sed la malpuraĵo kiu kovris la vizaĝon ne povis kaŝi ĝian forpuŝan malbelecon. Larĝa
 
-gon ne povis kaˆsi ˆ
+batstrio de malnova cikatro trairis de okulo al mentono, kaj per ĝia kuntiro suprenturnis unu flankon
 
-gian forpuˆsan malbelecon. Larˆ
-
-ga
-
-batstrio de malnova cikatro trairis de okulo al mentono, kaj per ˆ
-
-gia kuntiro suprenturnis unu flankon
-
-de la supra lipo tiel, ke tri dentoj montriˆ
-
-gis en ˆciama kolera grimaco. Amaso de tre ruˆ
-
-ga hararo
+de la supra lipo tiel, ke tri dentoj montriĝis en ĉiama kolera grimaco. Amaso de tre ruĝa hararo
 
 kreskis malalte super la okuloj kaj la frunto.
 
-“Bela ulo, ˆcu ne?” diris la inspektisto.
+“Bela ulo, ĉu ne?” diris la inspektisto.
 
 “Li certe bezonas lavon,” rimarkis Holmes. “Mi supozis ke tiel estos, kaj mi prenis la liberecon alporti la ilojn.” Li malfermis la Gladstone-valizon dum li parolis, kaj elprenis, je mia miro, tre
 
 grandan lavspongon.
 
-“Haha! Vi estas komikulo,” gorˆ
+“Haha! Vi estas komikulo,” gorĝridis la inspektisto.
 
-gridis la inspektisto.
-
-“Nun, se vi bonvole malfermos tiun pordon tre senbrue, ni balda˘
+“Nun, se vi bonvole malfermos tiun pordon tre senbrue, ni baldaŭ
 
 u havigos al li pli respektindan
 
 aspekton.”
 
-“Nu, kial ne?” diris la inspektisto. “Li ne bonaspektas por la reputacio de la ˆceloj de Bow-strato, ˆcu?” Li glitigis sian ˆslosilon en la seruron, kaj ni ˆciuj tute senbrue eniris la ˆcelon. La dormanto duonturnis sin kaj poste refalis en profundan dormon. Holmes klinis sin al la akvokruˆco, malsekigis la spongon, kaj dufoje per ˆ
+“Nu, kial ne?” diris la inspektisto. “Li ne bonaspektas por la reputacio de la ĉeloj de Bow-strato, ĉu?” Li glitigis sian ŝlosilon en la seruron, kaj ni ĉiuj tute senbrue eniris la ĉelon. La dormanto duonturnis sin kaj poste refalis en profundan dormon. Holmes klinis sin al la akvokruĉo, malsekigis la spongon, kaj dufoje per ĝi energie tutfrotis la vizaĝon de la karcerulo.
 
-gi energie tutfrotis la vizaˆ
+“Mi prezentu al vi,” li laŭ
 
-gon de la karcerulo.
+utvoĉis, “S-ron Neville St. Clair, el Lee, en la Kenta graflando.”
 
-“Mi prezentu al vi,” li la˘
+Neniam en mia vivo mi vidis ion similan. La vizaĝo de la viro senŝeliĝis subsponge kiel arbŝelo.
 
-utvoˆcis, “S-ron Neville St. Clair, el Lee, en la Kenta graflando.”
+For estis la kruda bruna koloreto! For ankaŭ
 
-Neniam en mia vivo mi vidis ion similan. La vizaˆ
+u la terura cikatro kiu antaŭ
 
-go de la viro senˆseliˆ
+ue trakudris ĝin, kaj la tordita
 
-gis subsponge kiel arbˆselo.
+lipo kiu donis forpuŝan rikanon al la vizaĝo! Ektireto forportis la fuŝplektitan ruĝhararon, kaj jen,
 
-For estis la kruda bruna koloreto! For anka˘
-
-u la terura cikatro kiu anta˘
-
-ue trakudris ˆ
-
-gin, kaj la tordita
-
-lipo kiu donis forpuˆsan rikanon al la vizaˆ
-
-go! Ektireto forportis la fuˆsplektitan ruˆ
-
-ghararon, kaj jen,
-
-side sur la lito aperis pala malgajvizaˆ
-
-ga rafinit-aspekta viro, nigrahara, glatha˘
+side sur la lito aperis pala malgajvizaĝa rafinit-aspekta viro, nigrahara, glathaŭ
 
 uta, kiu frotis al si
 
-la okulojn kaj ˆcirka˘
+la okulojn kaj ĉirkaŭ
 
-urigardis kun dorma konfuziˆ
+urigardis kun dorma konfuziĝo. Tiam vidante sin malkaŝita, li akre kriegis kaj
 
-go. Tiam vidante sin malkaˆsita, li akre kriegis kaj
+kaŝis sian vizaĝon en la kapkusenon.
 
-kaˆsis sian vizaˆ
-
-gon en la kapkusenon.
-
-“Sanktan ˆ
-
-Cielon!” kriis la inspektisto, “jen vere estas la mankanta viro. Mi rekonas lin el la foto.”
+“Sanktan Ĉielon!” kriis la inspektisto, “jen vere estas la mankanta viro. Mi rekonas lin el la foto.”
 
 La malliberulo turnis sin kun la mieno de viro elrevigita kaj donanta sin al sia sorto. “Nu, tiel
 
 estu,” diris li. “Kaj, mi petas, pri kio oni akuzas min?”
 
-“Pri la forigo de S-ro Neville St. – Ho, ne, neniu povus akuzi vin pri tio, krom se oni kunmetus kazon pri provo memmortigi,” diris la inspektisto kun larˆ
+“Pri la forigo de S-ro Neville St. – Ho, ne, neniu povus akuzi vin pri tio, krom se oni kunmetus kazon pri provo memmortigi,” diris la inspektisto kun larĝa rideto. “Nu, mi estas dudek sep jarojn
 
-ga rideto. “Nu, mi estas dudek sep jarojn
+en la polico, sed ĉi tiu afero vere gajnas la premion.”
 
-en la polico, sed ˆci tiu afero vere gajnas la premion.”
+“Se mi estas S-ro Neville St. Clair, evidentas ke neniu faris krimon. Oni do kontraŭ
 
-“Se mi estas S-ro Neville St. Clair, evidentas ke neniu faris krimon. Oni do kontra˘
-
-uleˆ
-
-ge detenas
+uleĝe detenas
 
 min.”
 
-“Neniu krimo fariˆ
+“Neniu krimo fariĝis, sed tre granda eraro,” diris Holmes. “Vi pli saĝe agus fidante vian edzinon.”
 
-gis, sed tre granda eraro,” diris Holmes. “Vi pli saˆ
-
-ge agus fidante vian edzinon.”
-
-“Ne pro la edzino; pro la infanoj,” ˆ
-
-gemis la enˆcelulo. “Dio helpu min, ili ne hontu pri sia patro.
+“Ne pro la edzino; pro la infanoj,” ĝemis la enĉelulo. “Dio helpu min, ili ne hontu pri sia patro.
 
 Mia Di’ ! Kia malkovro! Kion mi faru?”
 
-Sherlock Holmes sidiˆ
+Sherlock Holmes sidiĝis apud li sur la kuŝejon kaj bonkore manpremis lian ŝultron.
 
-gis apud li sur la kuˆsejon kaj bonkore manpremis lian ˆsultron.
-
-“Se vi lasus al juˆ
-
-gejo la taskon klarigi la aferon,” li diris, “vi apena˘
+“Se vi lasus al juĝejo la taskon klarigi la aferon,” li diris, “vi apenaŭ
 
 u povus eviti publikan scion; tio
 
-estas memkompreneble. Sed, se vi konvs la policajn instancojn ke ili povas fari nenion kontra˘
+estas memkompreneble. Sed, se vi konvs la policajn instancojn ke ili povas fari nenion kontraŭ
 
 u
 
-vi, mi ne scias kial la detaloj trovus vojon en la ˆurnalojn. Inspektisto Bradstreet, mi estas certa, faros notojn pri ˆcio kion vi diros al ni kaj donos ilin al la ta˘
+vi, mi ne scias kial la detaloj trovus vojon en la ĵurnalojn. Inspektisto Bradstreet, mi estas certa, faros notojn pri ĉio kion vi diros al ni kaj donos ilin al la taŭ
 
 ugaj instancoj. La kazo do neniam iros
 
-en la juˆ
+en la juĝejon.”
 
-gejon.”
+“Dio benu vin!” pasie ekkriis la malliberulo. “Mi suferus enkarceriĝon, ja, eĉ ekzekuton, prefere
 
-“Dio benu vin!” pasie ekkriis la malliberulo. “Mi suferus enkarceriˆ
+ol lasi mian mizeran sekreton iĝi familia makulo ĉe miaj infanoj.
 
-gon, ja, eˆc ekzekuton, prefere
-
-ol lasi mian mizeran sekreton iˆ
-
-gi familia makulo ˆce miaj infanoj.
-
-“Vi estas la unuaj kiuj a˘
+“Vi estas la unuaj kiuj aŭ
 
 udos mian historion. Mia patro estis instruisto en Chesterfield, kie mi
 
 
-ricevis bonegan edukon. Mi vojaˆ
+ricevis bonegan edukon. Mi vojaĝis multe kiam juna, teatris aktore, kaj fine fariĝis raportisto por
 
-gis multe kiam juna, teatris aktore, kaj fine fariˆ
-
-gis raportisto por
-
-vespera ˆurnalo en Londono. Iutage mia redaktisto volis havi serion da artikoloj pri almozpetado en la urbego, kaj mi min proponis por havigi ilin. Jen la punkto kie ˆciuj miaj aventuroj komenciˆ
-
-gis.
+vespera ĵurnalo en Londono. Iutage mia redaktisto volis havi serion da artikoloj pri almozpetado en la urbego, kaj mi min proponis por havigi ilin. Jen la punkto kie ĉiuj miaj aventuroj komenciĝis.
 
 Mi povis akiri la faktojn sur kiuj mi bazos miajn artikolojn nur provante almozpeti kiel nespertulo.
 
-Kiam mi estis aktoro mi kompreneble lernis ˆciujn sekretojn por alpreni iun ajn aspekton, kaj mi estis fama pro mia lerto tiurilate. Mi profitis de mia scio. Mi ˆsminkis la vizaˆ
+Kiam mi estis aktoro mi kompreneble lernis ĉiujn sekretojn por alpreni iun ajn aspekton, kaj mi estis fama pro mia lerto tiurilate. Mi profitis de mia scio. Mi ŝminkis la vizaĝon, kaj, por fariĝi kiel
 
-gon, kaj, por fariˆ
+eble plej kompatinda mi faris bonan cikatron kaj fiksis unu flankon de mia lipo en tordo per peceto de haŭ
 
-gi kiel
-
-eble plej kompatinda mi faris bonan cikatron kaj fiksis unu flankon de mia lipo en tordo per peceto de ha˘
-
-utkolora plastro. Poste kun ruˆ
-
-ghararo kaj ta˘
+utkolora plastro. Poste kun ruĝhararo kaj taŭ
 
 ugaj vestoj, mi prenis mian lokon en la aferista
 
-parto de la urbo, ˆsajne kiel vendisto de alumetoj sed vere por almozi. Dum sep horoj mi laboradis je la metio, kaj kiam mi revenis hejmen vespere, mi mire konstatis ke mi ricevis ne malpli ol
+parto de la urbo, ŝajne kiel vendisto de alumetoj sed vere por almozi. Dum sep horoj mi laboradis je la metio, kaj kiam mi revenis hejmen vespere, mi mire konstatis ke mi ricevis ne malpli ol
 
-ˆsilingojn 4 pencojn.
+ŝilingojn 4 pencojn.
 
-“Mi verkis miajn artikolojn kaj ne multe pensis pri la afero, ˆ
+“Mi verkis miajn artikolojn kaj ne multe pensis pri la afero, ĝis, post iu tempo, mi garantiis
 
-gis, post iu tempo, mi garantiis
+ŝuldon de amiko kaj oni prezentis al mi leĝmandaton por 25 pundoj. Mi tute ne sciis kiel akiri la
 
-ˆsuldon de amiko kaj oni prezentis al mi leˆ
+monon kiam ideo ekfulmis. Mi petis du pluajn semajnojn de la kreditoro kaj ferion de miaj estroj, kaj pasigis la tempon almozpetante en la financa kvartalo ŝanĝinte mian aspekton. Post dek tagoj
 
-gmandaton por 25 pundoj. Mi tute ne sciis kiel akiri la
+mi havis la monon, kaj la ŝuldon mi pagis.
 
-monon kiam ideo ekfulmis. Mi petis du pluajn semajnojn de la kreditoro kaj ferion de miaj estroj, kaj pasigis la tempon almozpetante en la financa kvartalo ˆsanˆ
+“Nu, vi povas imagi kiel malfacile estis refiksiĝi al peniga laborado por nur po du pundoj semajne
 
-ginte mian aspekton. Post dek tagoj
-
-mi havis la monon, kaj la ˆsuldon mi pagis.
-
-“Nu, vi povas imagi kiel malfacile estis refiksiˆ
-
-gi al peniga laborado por nur po du pundoj semajne
-
-dum mi sciis ke mi povos gajni tiom ˆciutage ˆsminkante la vizaˆ
-
-gon, metante surtere mian ˆcapon,
+dum mi sciis ke mi povos gajni tiom ĉiutage ŝminkante la vizaĝon, metante surtere mian ĉapon,
 
 
-kaj sidante senmove. Estis longa batalo inter mia fiero kaj la mono, sed finfine la mono venkis, kaj mi forlasis ˆurnalismon por sidadi tagon post tago en la angulo kiun mi unue elektis, inspirante kompaton pro mia aˆcega vizaˆ
+kaj sidante senmove. Estis longa batalo inter mia fiero kaj la mono, sed finfine la mono venkis, kaj mi forlasis ĵurnalismon por sidadi tagon post tago en la angulo kiun mi unue elektis, inspirante kompaton pro mia aĉega vizaĝo kaj plenigante miajn poŝojn per kupraj moneroj. Nur unu viro
 
-go kaj plenigante miajn poˆsojn per kupraj moneroj. Nur unu viro
+sciis mian sekreton. Li estris krudan ejon kie mi antaŭ
 
-sciis mian sekreton. Li estris krudan ejon kie mi anta˘
+ue loĝis en Swandam-strateto, kie ĉiumatene
 
-ue loˆ
+mi povis eliri kiel malpurega almozpetanto kaj vespere aliigi min al bonvesta viro de la urbo. Tiun ulon, hindan veteranon, mi multe pagis por povi uzi ĉambraron kaj scii ke mia sekreto estos sekura.
 
-gis en Swandam-strateto, kie ˆciumatene
+“Nu, tre baldaŭ
 
-mi povis eliri kiel malpurega almozpetanto kaj vespere aliigi min al bonvesta viro de la urbo. Tiun ulon, hindan veteranon, mi multe pagis por povi uzi ˆcambraron kaj scii ke mia sekreto estos sekura.
+u mi konstatis ke mi ŝparas grandajn sumojn da mono. Mi ne diras ke iu ajn
 
-“Nu, tre balda˘
-
-u mi konstatis ke mi ˆsparas grandajn sumojn da mono. Mi ne diras ke iu ajn
-
-almozulo en la stratoj de Londono povus enspezi jare po 700 pundojn, kio estas malpli ol miaj mezaj enspezoj, sed mi havis apartan superecon en mia povo transformi mian aspekton, kaj anka˘
+almozulo en la stratoj de Londono povus enspezi jare po 700 pundojn, kio estas malpli ol miaj mezaj enspezoj, sed mi havis apartan superecon en mia povo transformi mian aspekton, kaj ankaŭ
 
 u
 
-en facileco de vigla respondo kiu pliboniˆ
+en facileco de vigla respondo kiu pliboniĝis pro praktikado kaj faris min bone konata originalulo
 
-gis pro praktikado kaj faris min bone konata originalulo
+en la financa urboparto. La tutan tagon fluo da pencoj, kaj jen kaj jen ankaŭ
 
-en la financa urboparto. La tutan tagon fluo da pencoj, kaj jen kaj jen anka˘
+u arĝentaj moneroj,
 
-u arˆ
+verŝiĝis al mi, kaj estis tre malbona tago kiam mi ne ricevis du pundojn.
 
-gentaj moneroj,
-
-verˆsiˆ
-
-gis al mi, kaj estis tre malbona tago kiam mi ne ricevis du pundojn.
-
-“Dum mi riˆciˆ
-
-gis mi aspiris pli alten, prenis domon en la kamparo, kaj fine edziˆ
-
-gis. Mi agis tiel ke
+“Dum mi riĉiĝis mi aspiris pli alten, prenis domon en la kamparo, kaj fine edziĝis. Mi agis tiel ke
 
 neniu suspektu pri mia reala okupo. Mia kara edzino sciis ke mi havas aferon en la financa kvartalo.
 
-ˆ
+Ŝi ne sciis kian.
 
-Si ne sciis kian.
+“Lastan lundon post la labortago mi ankoraŭ
 
-“Lastan lundon post la labortago mi ankora˘
+u ne finis vesti min en mia ĉambro super la opiejo
 
-u ne finis vesti min en mia ˆcambro super la opiejo
-
-kiam mi ekrigardis trafenestre kaj vidis je mia konsterno kaj miro ke mia edzino staras surstrate kun la okuloj plene fiksitaj al mi. Mi ekkriis surprize, suprenˆetis miajn brakojn por kaˆsi la vizaˆ
-
-gon,
+kiam mi ekrigardis trafenestre kaj vidis je mia konsterno kaj miro ke mia edzino staras surstrate kun la okuloj plene fiksitaj al mi. Mi ekkriis surprize, suprenĵetis miajn brakojn por kaŝi la vizaĝon,
 
 
-kaj rapidante al mia konfidenculo, la hindo, petegis ke li lasu neniun alsupri al mi. Mi a˘
+kaj rapidante al mia konfidenculo, la hindo, petegis ke li lasu neniun alsupri al mi. Mi aŭ
 
-udis ˆsian
+udis ŝian
 
-voˆcon desube sed mi sciis ke ˆsi ne povos veni supren. Mi tuj forˆetis miajn vestojn, kovris min per tiuj de almozulo, kune kun miaj koloraˆoj kaj peruko. Eˆc edzinaj okuloj ne povis trai tiel kompletan aliiˆ
+voĉon desube sed mi sciis ke ŝi ne povos veni supren. Mi tuj forĵetis miajn vestojn, kovris min per tiuj de almozulo, kune kun miaj koloraĵoj kaj peruko. Eĉ edzinaj okuloj ne povis trai tiel kompletan aliiĝon. Sed tiam enmensiĝis ke oni eble serĉos la ĉambron, kaj ke la vestoj povos perfidi min. Mi
 
-gon. Sed tiam enmensiˆ
+ekmalfermis la fenestron, pro mia subita ago ree malfermante tranĉvundon kiun mi matene faris en la dormoĉambro. Tiam mi ekkaptis mian jakon, kiu estis pezigita pro la kupraj moneroj kiujn mi ĵus transmetis en ĝin el la leda saketo en kiu mi portis miajn enspezojn. Mi ĵetis ĝin, kaj ĝi malaperis
 
-gis ke oni eble serˆcos la ˆcambron, kaj ke la vestoj povos perfidi min. Mi
+en Tamizon. La aliaj vestoj devis sekvi, sed tiumomente aŭ
 
-ekmalfermis la fenestron, pro mia subita ago ree malfermante tranˆcvundon kiun mi matene faris en la dormoˆcambro. Tiam mi ekkaptis mian jakon, kiu estis pezigita pro la kupraj moneroj kiujn mi ˆus transmetis en ˆ
+udiĝis kurego de policistoj supren, kaj
 
-gin el la leda saketo en kiu mi portis miajn enspezojn. Mi ˆetis ˆ
-
-gin, kaj ˆ
-
-gi malaperis
-
-en Tamizon. La aliaj vestoj devis sekvi, sed tiumomente a˘
-
-udiˆ
-
-gis kurego de policistoj supren, kaj
-
-post kelkaj minutoj mi trovis, iom, mi devas konfesi, senstreˆciˆ
-
-ge, ke anstata˘
+post kelkaj minutoj mi trovis, iom, mi devas konfesi, senstreĉiĝe, ke anstataŭ
 
 u rekoni min kiel S-ron
 
 Neville St. Clair, oni arestis min pro lia murdo.
 
-“Mi ne scias ˆcu estas io ajn alia por klarigi. Mi firme decidis gardi mian aliiˆ
+“Mi ne scias ĉu estas io ajn alia por klarigi. Mi firme decidis gardi mian aliiĝon tiel longe kiel
 
-gon tiel longe kiel
+eble; tial mia prefero por malpura vizaĝo. Sciante ke mia edzino estos ege maltrankvile, mi deprenis
 
-eble; tial mia prefero por malpura vizaˆ
+mian ringon kaj konfidis ĝin al la hindo kiam neniu policisto min rigardis, kune kun rapida skribaĵo,
 
-go. Sciante ke mia edzino estos ege maltrankvile, mi deprenis
+diranta al ŝi ke ŝi havas neniun kialon por timi.”
 
-mian ringon kaj konfidis ˆ
-
-gin al la hindo kiam neniu policisto min rigardis, kune kun rapida skribaˆo,
-
-diranta al ˆsi ke ˆsi havas neniun kialon por timi.”
-
-“Tiu noto nur atingis ˆsin hiera˘
+“Tiu noto nur atingis ŝin hieraŭ
 
 u,” diris Holmes.
 
-“Bona Dio! Kian semajnon ˆsi devis pasigi!”
+“Bona Dio! Kian semajnon ŝi devis pasigi!”
 
-“La polico observadis tiun hindon,” diris Inspektisto Bradstreet, “kaj mi povas facile imagi ke por li estis malfacile poˆsti leteron neobservate. Probable li enmanigis ˆ
-
-gin al iu sia marista kliento
+“La polico observadis tiun hindon,” diris Inspektisto Bradstreet, “kaj mi povas facile imagi ke por li estis malfacile poŝti leteron neobservate. Probable li enmanigis ĝin al iu sia marista kliento
 
 
-kiu tute forgesis pri ˆ
+kiu tute forgesis pri ĝi dum kelkaj tagoj.”
 
-gi dum kelkaj tagoj.”
-
-“Jes ja,” diris Holmes, kapjese aprobante. “Mi ne havas dubon pri tio. Sed ˆcu oni neniam ajn procesis kontra˘
+“Jes ja,” diris Holmes, kapjese aprobante. “Mi ne havas dubon pri tio. Sed ĉu oni neniam ajn procesis kontraŭ
 
 u vi pro almozado?”
 
 “Multfoje, sed kio estis monpuno al mi?”
 
-“Tio devas ˆcesi nun, tamen,” diris Bradstreet. “Se la polico prisilentos tiun aferon, devos esti nenio plu pri Hugh Boone.”
+“Tio devas ĉesi nun, tamen,” diris Bradstreet. “Se la polico prisilentos tiun aferon, devos esti nenio plu pri Hugh Boone.”
 
-“Mi jam ˆuris tion per la plej solenaj ˆuroj kiujn homo povas fari.”
+“Mi jam ĵuris tion per la plej solenaj ĵuroj kiujn homo povas fari.”
 
-“Tiuokaze mi pensas ke probable ni faros nenion plu pri la afero. Sed se ni trovos vin denove, tiam ˆcio publikiˆ
-
-gos. Mi estas certa, S-ro Holmes, ke ni multe ˆsuldas al vi pro la klarigo de la afero.
+“Tiuokaze mi pensas ke probable ni faros nenion plu pri la afero. Sed se ni trovos vin denove, tiam ĉio publikiĝos. Mi estas certa, S-ro Holmes, ke ni multe ŝuldas al vi pro la klarigo de la afero.
 
 Mi dezirus scii kiel vi atingis viajn konkludojn.”
 
-“Mi atingis tiujn,” diris mia amiko, “per sidado sur kvin kusenoj, konsumante uncon da forta marista tabako. Mi pensas, Watson, ke se ni veturos al Baker-strato ni alvenos tien ˆ
+“Mi atingis tiujn,” diris mia amiko, “per sidado sur kvin kusenoj, konsumante uncon da forta marista tabako. Mi pensas, Watson, ke se ni veturos al Baker-strato ni alvenos tien ĝustahore por
 
-gustahore por
-
-matenmanˆ
-
-gi.”
+matenmanĝi.”
 
 
 # Document Outline

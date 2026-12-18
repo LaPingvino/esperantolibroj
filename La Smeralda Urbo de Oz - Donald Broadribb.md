@@ -1962,9 +1962,7 @@ Smeralda Urbo. Sed mi opinias ke estus dece, akceptante
 
 Ĉapitro Kvin
 
-tiel distingitajn gastojn, ke ni sidu en mia Trono-
-
-Ĉambro.”
+tiel distingitajn gastojn, ke ni sidu en mia TronoĈambro.”
 
 “Ho, ili ne estas tre ’stingitaj, Ozma,” diris Doroteo.
 
@@ -3595,9 +3593,7 @@ deĵoris. Super la pordejo pendis nebrila magneto metala
 
 kun la formo de ĉevalŝuo, fiksita al plako el polurita oro.
 
-“Tio,” diris la Vilulo, impone, “estas la miriga Amo-
-
-Magneto. Mi mem portis ĝin al la Smeralda Urbo, kaj ĉiu
+“Tio,” diris la Vilulo, impone, “estas la miriga AmoMagneto. Mi mem portis ĝin al la Smeralda Urbo, kaj ĉiu
 
 iranto sub ĉi tiu pordejo estas kaj amanta kaj amata.”
 

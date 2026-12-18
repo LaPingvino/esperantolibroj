@@ -53,17 +53,17 @@ La kanceliero estis plaĉa homo. Des Roches le Masles, la kanoniko de Notre-Dame
 Oni rakontis pri li diversajn historiojn, inter aliaj la jenan:
 
 
-Post uragana juneco, li rifuĝis en monaęjon, por pentofari tie pro la junulaj pekoj.
+Post uragana juneco, li rifuĝis en monaĥjon, por pentofari tie pro la junulaj pekoj.
 
-Sed enirante en la sanktan lokon, la kompatinda pentanto ne povis sufiĉe rapide fermi la pordon, por ke la pasioj, de kiuj li forkuris, ne eniru kun li. Senĉese li estis atakata de ili, kaj la monaęstro, al kiu li rakontis sian malfeliĉon, donis al li sekvantan konsilon por gardi lin laŭ eblo: kuri al la ŝnuro de l’sonorilo kaj sonorigi per ĉiuj fortoj por forpeli la demonon tentanton. Aŭdinte la bruon, la mona˛oj komprenos, ke la tentoj sieĝas iun fraton, kaj ĉiuj kune iros preĝi.
+Sed enirante en la sanktan lokon, la kompatinda pentanto ne povis sufiĉe rapide fermi la pordon, por ke la pasioj, de kiuj li forkuris, ne eniru kun li. Senĉese li estis atakata de ili, kaj la monaĥstro, al kiu li rakontis sian malfeliĉon, donis al li sekvantan konsilon por gardi lin laŭ eblo: kuri al la ŝnuro de l’sonorilo kaj sonorigi per ĉiuj fortoj por forpeli la demonon tentanton. Aŭdinte la bruon, la monaĥoj komprenos, ke la tentoj sieĝas iun fraton, kaj ĉiuj kune iros preĝi.
 
 La konsilo plaĉis al la estonta kanceliero. Li komencis forpeli la demonon per la preĝoj de l’fratoj. Sed la diablon ne facile estas forigi de la loko, kiun li okupis; ju pli fervoraj estis la ekzorcismoj, des pli obstine li tentis la malfeliĉulon; la sonorilo estis skuata tage kaj nokte, anoncante la deziregon pentofari, kiun sentis la pia frato.
 
 Eĉ unu minuton da ripozo ne havis plu la fratoj. Tage ili senĉese iris supren kaj malsupren sur la ŝtuparo, kondukanta al la kapelo; nokte ili estis devigataj dudek fojojn salti de la litoj kaj preĝe terenkuŝiĝi sur la planko de siaj ĉambretoj.
 
-Oni ne scias, ĉu la diablo forlasis la persekutaton, aŭ ĉu la mona˛oj laciĝis, sed post tri monatoj la pentanto eliris el la monaęjo kaj reaperis en la mondon pli po-sedata de la demono, ol iu ajn.
+Oni ne scias, ĉu la diablo forlasis la persekutaton, aŭ ĉu la monaĥoj laciĝis, sed post tri monatoj la pentanto eliris el la monaĥjo kaj reaperis en la mondon pli po-sedata de la demono, ol iu ajn.
 
-Forlasinte la monaęjon, li fariĝis magistrato, aliĝis al
+Forlasinte la monaĥjon, li fariĝis magistrato, aliĝis al
 
 
 la partio de l’kardinalo, kio pruvas lian sagacecon, kaj fariĝis kanceliero; li fervore servis Lian Kardinalan Moŝton en lia malamo al la reĝino patrino kaj en lia venĝo al Anno Aŭstria, li stimulis la juĝistojn en la afero de Chalais; fine ĝuante plenan konfidon de l’kardinalo, konfidon tiel prave akiritan, li ricevis la delikatan komision kaj por plenumi ĝin li venis al la reĝino.
@@ -197,7 +197,7 @@ Boris, juna blondulo kun melankolia senmova vizaĝo, paŝis malrapide el angulo 
 
 La filo rampis sub la liton kaj eltiris de tie paron da novaj ŝuoj. La patro demetis siajn maldelikatajn, bru-najn, sendube malproprajn ŝuojn kaj komencis provi la novajn.
 
-—Kvazaŭ miaj propraj! — diris li. — Bone, mi prenas ilin. Kaj marde, kiam mi ricevos la pension, mi sendos al vi la monon por ili. Cetere mi mensogas, — daŭrigis li, subite ree per plorema tono. — Mi mensogis pri la totalizatoro, mi mensogas pri la pensio. Ankaŭ vi trompas min, Borenka … Mi ja divenas vian noblan politikon. Mi trae komprenas vin! La ŝuoj estas tro mallarĝaj por vi, ĉar via animo estas larĝa. A˛, Boris, Boris! ĉion mi komprenas, ĉion mi sentas!
+—Kvazaŭ miaj propraj! — diris li. — Bone, mi prenas ilin. Kaj marde, kiam mi ricevos la pension, mi sendos al vi la monon por ili. Cetere mi mensogas, — daŭrigis li, subite ree per plorema tono. — Mi mensogis pri la totalizatoro, mi mensogas pri la pensio. Ankaŭ vi trompas min, Borenka … Mi ja divenas vian noblan politikon. Mi trae komprenas vin! La ŝuoj estas tro mallarĝaj por vi, ĉar via animo estas larĝa. Aĥ, Boris, Boris! ĉion mi komprenas, ĉion mi sentas!
 
 —Vi transloĝiĝis? — interrompis lin la filo por ŝanĝi la temon.
 
@@ -349,7 +349,7 @@ Li time rigardis al la pordo, post kiu estis aŭdeblaj la voĉoj de la virinoj, 
 
 —Adiaŭ, juna homo. Atande!
 
-A. ĉe˛ov
+A. ĉeĥov
 
 
 BOLĈJO
@@ -579,7 +579,7 @@ dum ekzistos en Hindujo unu peco da pano por divido, neniu pastro aŭ almozulo s
 
 Kiam venis la tempo por realigi ĉi tiun revon, la unua ministro preparis ĉion necesan kaj post tri tagoj pli facile estus trovi aerveziketon en la senfundaĵo de Atlan-tiko, ol Purun Dass’on inter la hindaj migruloj, kiuj senĉese kuniĝas kaj disiĝas sur la ebenaĵoj de Hindujo.
 
-ĉiuvespere li sternis sian antilopan felon en la loko, kie renkontis lin la krepusko, jen en apudvoja monaęjo de l’migruloj, jen ĉe la argilaj kolonoj de altaro de Kala Pir, kie la ĵogis’oj, nebula sekto de sanktuloj, akceptis lin kiel homon, kiu respektas la kastojn kaj sektojn; jen proksime de malgrandaj hindaj vilaĝoj, kie la infanoj alportis al li nutraĵon, preparitan de iliaj gepatroj; aŭ sur la deklivoj de la paŝtejoj, kie la flamoj de lia fajrujo vekis la dormantajn kamelojn. Tio estis indiferenta por Purun Dass, aŭ pli ĝuste por Purun Bhagat, kiel li nun nomis sin mem. Kia estis la lando, popolo, nutraĵo, estis indiferente por li; sed senkonscie liaj piedoj portis lin al nord-oriento: de sudo al Rohtak, de Rohtak al Karnool, de Karnool al la ruinoj de Samanah; poste li iris laŭlonge de la sekiĝinta fluejo de rivero Eugger, kiu pleniĝas nur kiam pluvas en la montoj, ĝis fine li ekvidis malproksime la linion de Himalajaj montoj.
+ĉiuvespere li sternis sian antilopan felon en la loko, kie renkontis lin la krepusko, jen en apudvoja monaĥjo de l’migruloj, jen ĉe la argilaj kolonoj de altaro de Kala Pir, kie la ĵogis’oj, nebula sekto de sanktuloj, akceptis lin kiel homon, kiu respektas la kastojn kaj sektojn; jen proksime de malgrandaj hindaj vilaĝoj, kie la infanoj alportis al li nutraĵon, preparitan de iliaj gepatroj; aŭ sur la deklivoj de la paŝtejoj, kie la flamoj de lia fajrujo vekis la dormantajn kamelojn. Tio estis indiferenta por Purun Dass, aŭ pli ĝuste por Purun Bhagat, kiel li nun nomis sin mem. Kia estis la lando, popolo, nutraĵo, estis indiferente por li; sed senkonscie liaj piedoj portis lin al nord-oriento: de sudo al Rohtak, de Rohtak al Karnool, de Karnool al la ruinoj de Samanah; poste li iris laŭlonge de la sekiĝinta fluejo de rivero Eugger, kiu pleniĝas nur kiam pluvas en la montoj, ĝis fine li ekvidis malproksime la linion de Himalajaj montoj.
 
 Purun Dass ekridetis: li rememoris, ke lia patrino estis raĵputa bramenino el la ĉirkaŭaĵo de Kulu, montanino ĉiam sopiranta al la neĝoj, kaj ekpensis, ke plej malgranda guto da montana sango en la vejnoj de homo rekondukas lin ĉiam al la hejma regiono.
 
@@ -801,7 +801,7 @@ De tempo al tempo flugis supren perlaj kolomboj,
 
 flirtis en la aero kaj are falis sur la montojn.
 
-De tempo al tempo eksonis sur la paŝtejo plenda kan-to de paŝtisto, disflugis en la aero kaj eksilentis. Post momento la e˛o ripetis la kanton. ŝajnis ke la plendo trafis la ĉielan firmamenton kaj resaltinte eksonis sur la tero.
+De tempo al tempo eksonis sur la paŝtejo plenda kan-to de paŝtisto, disflugis en la aero kaj eksilentis. Post momento la eĥo ripetis la kanton. ŝajnis ke la plendo trafis la ĉielan firmamenton kaj resaltinte eksonis sur la tero.
 
 En la fino de l’urbeto staris malgranda domo, tute kaŝita en hederoj. La domo estis ĉirkaŭita per muro, trans kiu kreskis cipresoj. Interne estis olivaj, figaj, granataj arboj kaj kaktoj. Sur la vojo post la ligna pordeto leviĝis la polvo, brilante en la sunaj radioj. Areto da nudpiedaj homoj iris tie, sekvante maljunulon kun granda, senhara kapo, nur ĉe la tempioj kovrita de arĝentaj bukloj. La areto ĵus foriris de la pordeto al la urbo kaj baldaŭ malaperis post la arboj. La polvo iom post iom falis sur la vojon, kaj post momento en la pura aero tremis nur la sunaj briloj.
 
@@ -989,7 +989,7 @@ La bazara placo estis plenega de homoj. La hom-amaso plenigis ne nur ĝian kvadr
 
 Ne nur la loĝantoj de Santa Maria forlasis la domojn en ĉi tiu aŭgusta tago, por partopreni la grandan feston de l’artaj fajroj por la honoro de ĉieliro de Dipatrino. De ĉiuj najbaraj vilaĝoj kaj urboj venis multe da scivolaj aŭ piaj. Sur la stratoj promenis la simpluloj. Sur la ilumini-taj balkonoj la aristokratoj kaj burĝoj akceptis la venin-tojn.
 
-Sur la teraso de la militista klubo, sub vico da ˛inaj lanternoj, Georgo Lamarra, bela, helhara leŭtenanto de l’artilerio, objekto de l’sopiroj de ĉiuj amemaj fraŭlinoj, parolis kun aro da kolegoj el Nico.
+Sur la teraso de la militista klubo, sub vico da ĥinaj lanternoj, Georgo Lamarra, bela, helhara leŭtenanto de l’artilerio, objekto de l’sopiroj de ĉiuj amemaj fraŭlinoj, parolis kun aro da kolegoj el Nico.
 
 Sur la balkono de lia onklino Klementino Riccio, melankolia nigraharulino seninterrompe rigardis lin. Sur la balkono de lia bofratino, Paŭlino Gasbarra, vivplena kaj gaja personeto, ridis plenvoĉe, por ke li aŭdu ŝin. Sur unu el la kvin balkonoj de juna edzino, Rozino Sticco, Grazia Orlando, la plej bela fraŭlino de l’urbo, ŝajnigis,
 
@@ -1188,7 +1188,7 @@ kiam eniris Katerino Tarcagnota, nun edzino de Savarese, grandega en nigra silka
 
 —Oni diras tion, sed kiu povas scii? Roccatagliata tiel malgrasa, ankaŭ ne havas infanojn.
 
-Dum la interparolado venis aliaj sinjorinoj. Ili eksidis ĉirkaŭ la lito kaj mallaŭte parolis pri infanoj, pri okazoj strangaj kaj malfacilaj, pri ˛irurgoj kaj nutristinoj. ĉiuj demandis scivole, kiel ĝi okazis ĉe Rozino. ŝi rakontis per mallongaj frazoj, la aŭskultantinoj balancis la kapojn kaj unu post alia aldonis okazon de l’propra vivo.
+Dum la interparolado venis aliaj sinjorinoj. Ili eksidis ĉirkaŭ la lito kaj mallaŭte parolis pri infanoj, pri okazoj strangaj kaj malfacilaj, pri ĥirurgoj kaj nutristinoj. ĉiuj demandis scivole, kiel ĝi okazis ĉe Rozino. ŝi rakontis per mallongaj frazoj, la aŭskultantinoj balancis la kapojn kaj unu post alia aldonis okazon de l’propra vivo.
 
 La sola fraŭlino inter ili, Emma, aŭskultis silente.
 
@@ -1263,7 +1263,7 @@ Pli malproksime sidis Chiarina brodante kaj ŝajnigan-te, ke ŝi nenion vidas, n
 
 —Ili forveturis?
 
-—Jes, ili jam estas en la monaęjo.
+—Jes, ili jam estas en la monaĥjo.
 
 
 —Mi ankaŭ faros tion — ekkriis ŝi ridante.
@@ -1467,9 +1467,9 @@ respondis solene la knabino.
 
 —Ne diru tion al panjo.
 
-Emma Demartino meąnike eltiris rozarion kaj komencis preĝi por ne aŭdi la interparoladon. Tio estis preĝo sen fervoro kaj sen animo. Pri kio peti por si kaj por aliaj? Pro malnova kutimo al ĉiu ”Patro nia” ŝi aldo-nadis ”Eternan ripozon”, de kiam Karlo Scopa mortis de
+Emma Demartino meĥnike eltiris rozarion kaj komencis preĝi por ne aŭdi la interparoladon. Tio estis preĝo sen fervoro kaj sen animo. Pri kio peti por si kaj por aliaj? Pro malnova kutimo al ĉiu ”Patro nia” ŝi aldo-nadis ”Eternan ripozon”, de kiam Karlo Scopa mortis de
 
-˛olero en Neapolo. ĉi tiu preĝo, petanta pri paco por la mortinto, kiun oni enterigis en sennoma tombo, sen floroj, sen tomba ŝtono, plenigis ŝian animon per senlima malĝojo. Li ne amis ŝin, ne, li restis en Neapolo, edziĝis kun alia. Emma restis senedza; kiel kaj kial, oni ne scias.
+ĥolero en Neapolo. ĉi tiu preĝo, petanta pri paco por la mortinto, kiun oni enterigis en sennoma tombo, sen floroj, sen tomba ŝtono, plenigis ŝian animon per senlima malĝojo. Li ne amis ŝin, ne, li restis en Neapolo, edziĝis kun alia. Emma restis senedza; kiel kaj kial, oni ne scias.
 
 ŝi ne plendis, sed estis plena de malĝojo, kvazaŭ ĉio forlasus ŝin.
 
@@ -1698,7 +1698,7 @@ sensenculoj? Do naŭ dekonoj da homoj estas frenezaj.
 
 citi por senkulpigi la kredon al mistika mondo, sed an-kaŭ la plej glorajn filozofojn, komencante de Aristoteles kaj Plato. Kion ekzemple diras pri ĝi Schopenhauer? An-kaŭ Humboldt opiniis, ke en la naturo ekzistas nekalku-leblaj nekonataj fortoj. Kaj la atestoj, kiuj venas al ni de ĉiuj tempoj kaj landoj?
 
-—Jes, ankaŭ ĉi tio estas neevitebla: post la vortoj de Shakespeare oni citas ĉiam ĉiujn mistikajn aŭtorojn, profetojn de la biblio, ˘aldeojn kaj Egiptojn, skotajn
+—Jes, ankaŭ ĉi tio estas neevitebla: post la vortoj de Shakespeare oni citas ĉiam ĉiujn mistikajn aŭtorojn, profetojn de la biblio, Ĥaldeojn kaj Egiptojn, skotajn
 
 
 somnambulistojn kaj hindajn fakirojn. Sed nek la antik-veco, nek la disvastiĝo de iu ajn opinio pruvas ĝian pra-vecon. ĉu fabelo estas des pli vera, ju pli frue en nia in-faneco ni ĝin aŭdis, kaj ju pli multe da aliaj infanoj kredis ĝin?
@@ -1819,7 +1819,7 @@ ne ĉiujn. Doktoron Elke sendube ne. Ankaŭ eble ne la geamantojn … Eble anka�
 
 —Mi eniris — ripetis profesoro Wolf per mallaŭtigita voĉo. — La tuta interno estis hele lumigita, kvankam brulis nek lucernoj nek kandeloj. La lumo same ne similis ĉiujn konatajn lumojn, kiel la murmureto, de kiu mi hodiaŭ forkuris, similis neniun alian. i estis lumanta kuriero el nekonata lando. ”Johanino!” — ekkris mi kaj la forto de l’radioj duobliĝis. Ju pli ofte mi vokis, des pli hele, blindige, proksime ĉirkaŭis min la lumo, kvazaŭ ĝi volis sufoki min … Mi fermis la okulojn kaj falis senkonscia sur la plankon.
 
-Kiam mi rekonsciiĝis, estis jam tago. Mi rapidis hejmen kaj prenis grandan dozon da ˛inino.
+Kiam mi rekonsciiĝis, estis jam tago. Mi rapidis hejmen kaj prenis grandan dozon da ĥinino.
 
 —Mi ankaŭ rekomendus ĝin — diris la doktoro duonvoĉe.
 

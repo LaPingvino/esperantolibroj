@@ -738,9 +738,7 @@ Efektive, por malmodestuloj la aliaj homoj estas admirantoj.
 
 ”Klapfrapu viajn manojn unu kontraŭ la alia,” konsilis la malmodestulo.
 
-La eta princo kunfrapis siajn manojn. La malmodestulo modeste salutis, levante sian ĉape-
-
-lon.
+La eta princo kunfrapis siajn manojn. La malmodestulo modeste salutis, levante sian ĉapelon.
 
 ”Tio ja estas pli amuza ol la vizito ĉe la reĝo,” pensis la eta princo.
 
@@ -1241,13 +1239,13 @@ La eta princo suprengrimpis sur alta monto. La solaj montoj, kiujn li iam konis,
 
 ”Bonan tagon!…Bonan tagon!… Bonan tagon!…” respondis la
 
-e˛o.
+eĥo.
 
 ”Kiu vi estas?!” diris la eta princo.
 
 ”Kiu vi estas?! …Kiu vi estas?! …
 
-Kiu vi estas?!…” respondis la e˛o.
+Kiu vi estas?!…” respondis la eĥo.
 
 ”Estu miaj amikoj,” li diris, ”mi
 
@@ -1257,7 +1255,7 @@ estas sola.”
 
 … mi estas sola…” respondis la
 
-e˛o.
+eĥo.
 
 
 ”Kia stranga planedo!” li tiam pensis. ”i estas tute seka kaj tute pinta kaj tute sola. Kaj la homoj ne havas fantazion. Ili ripetas, kion oni diras al ili… Hejme mi havis floron; ĝi parolis ĉiam unua…”

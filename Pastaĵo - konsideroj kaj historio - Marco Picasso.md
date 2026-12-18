@@ -260,9 +260,7 @@ Spagetoj kaj oraj pomoj
 
 Se makaronioj kaj spagetoj ne naskiĝis en Napolo, tamen
 
-en tiu urbo tiu manĝaĵo fariĝis tre populara ekde la deksepa jarcento, kaj Napolo dum la dekoka jarcento fariĝis la ĉefurbo de tiu kuirartaĵo. Verŝajne tiun antaŭpuŝon donis al Napolo la invento de la tiel dirita ”inĝenjo” (inĝeniilo), nome la unua mekanika premilo per kiu la pastfabrikado povis ak-celi sian evoluon kaj transformiĝi de hejma al industria, kvankam la hejmfarado restis kutima kaj populara. Dommastrinoj ne restis senlaboremaj, kaj daŭre preparadis aliformajn pastaĵojn, laŭ la tradicio aŭ laŭ ilia emo kaj kapabla fantazio: tiel, kune kun la granda produktado, kreskis kaj multobliĝis la tipoj kaj la nomoj, kiujn la fantazio de la napolanoj, kaj de la italoj ĝenerale, povis libere inventi kaj krei. Variantoj, kiuj kreskis ĝis sescent tipoj de pastaĵo, multaj el kiuj ankoraŭ hodiaŭ troveblas en la industria produktado: oreletoj, mona-
-
-˛inĉapeloj, pastro-oreloj, bukloj, botetoj, helikoj, birdolangoj kaj aliaj netradukeblaj formoj. Oni eĉ diras, kaj tio certe kutimis ĝis antaŭ nelonge, ke fraŭlino por edziniĝi devis demonstri al la estonta bopatrino, sian kapablon prepari almenaŭ dekkvin tipojn de pastaĵo.
+en tiu urbo tiu manĝaĵo fariĝis tre populara ekde la deksepa jarcento, kaj Napolo dum la dekoka jarcento fariĝis la ĉefurbo de tiu kuirartaĵo. Verŝajne tiun antaŭpuŝon donis al Napolo la invento de la tiel dirita ”inĝenjo” (inĝeniilo), nome la unua mekanika premilo per kiu la pastfabrikado povis ak-celi sian evoluon kaj transformiĝi de hejma al industria, kvankam la hejmfarado restis kutima kaj populara. Dommastrinoj ne restis senlaboremaj, kaj daŭre preparadis aliformajn pastaĵojn, laŭ la tradicio aŭ laŭ ilia emo kaj kapabla fantazio: tiel, kune kun la granda produktado, kreskis kaj multobliĝis la tipoj kaj la nomoj, kiujn la fantazio de la napolanoj, kaj de la italoj ĝenerale, povis libere inventi kaj krei. Variantoj, kiuj kreskis ĝis sescent tipoj de pastaĵo, multaj el kiuj ankoraŭ hodiaŭ troveblas en la industria produktado: oreletoj, monaĥinĉapeloj, pastro-oreloj, bukloj, botetoj, helikoj, birdolangoj kaj aliaj netradukeblaj formoj. Oni eĉ diras, kaj tio certe kutimis ĝis antaŭ nelonge, ke fraŭlino por edziniĝi devis demonstri al la estonta bopatrino, sian kapablon prepari almenaŭ dekkvin tipojn de pastaĵo.
 
 Intertempe en Napolo la emo por la makaronioj furoris:
 
@@ -545,9 +543,7 @@ Spagetoj, kiel ankaŭ vermiĉeloj kaj bukatinoj, tre taŭgas por tomatosaŭco en
 
 Ne devas manki tradicia sicilia recepto kun melongenoj: la saŭco estas la kutima tomatosaŭco; kiam la spagetoj estos pretaj, aldonu melongenojn pecigitajn aŭ tranĉitajn laŭ striojn, kiujn vi prifarunigos kaj fritos en oleo.
 
-Tre taŭga por spagetoj, sed prefere uzu bavetojn, estas la tiel dirita karbonara saŭco, farita el fumigita lardo blondigita en cepa subfritaĵo, al kiu aldoni poste ovojn aparte miksi-tajn kun laktokremo al kiu vi aldonos abunde raspitan parmezanon aŭ ŝafan fromaĝon malmolan. Estas ankaŭ interesa la origino de tiu ĉi saŭco: la karbonistoj, kiuj laboris longe en la montaro, devis kunporti simplajn, facile konserveblajn, proviantojn: tiaj estis fumigita lardo kaj maljuna ŝafa fromaĝo; lakton kaj ovojn ili povis trovi, foje, ĉe montaraj kampa-ranoj, kaj jen la pastaĵo estis preta. Vi povas trinki vinon ru-
-
-ĝan kaj korpan: ĉiuokaze devas esti vino gaja.
+Tre taŭga por spagetoj, sed prefere uzu bavetojn, estas la tiel dirita karbonara saŭco, farita el fumigita lardo blondigita en cepa subfritaĵo, al kiu aldoni poste ovojn aparte miksi-tajn kun laktokremo al kiu vi aldonos abunde raspitan parmezanon aŭ ŝafan fromaĝon malmolan. Estas ankaŭ interesa la origino de tiu ĉi saŭco: la karbonistoj, kiuj laboris longe en la montaro, devis kunporti simplajn, facile konserveblajn, proviantojn: tiaj estis fumigita lardo kaj maljuna ŝafa fromaĝo; lakton kaj ovojn ili povis trovi, foje, ĉe montaraj kampa-ranoj, kaj jen la pastaĵo estis preta. Vi povas trinki vinon ruĝan kaj korpan: ĉiuokaze devas esti vino gaja.
 
 Tipa saŭcumado por plataj spagetoj – nome bavetoj kaj
 

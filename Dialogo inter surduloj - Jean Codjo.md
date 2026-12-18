@@ -59,18 +59,11 @@ Sen finprononci la lastan vorton de lia frazo, ĉiuj aŭskultantoj sopiris, imag
 
 ”Jovokunwe5,” asertis ankaŭ iu.
 
-De ĉie venas opinioj ĉiuspecaj pri la kvazaŭa Diino, edzino de Degeto. Medaho denove postulas silenton por daŭrigo de la ĵus komencita rakonto. Degeto petis laŭ-
-
+De ĉie venas opinioj ĉiuspecaj pri la kvazaŭa Diino, edzino de Degeto. Medaho denove postulas silenton por daŭrigo de la ĵus komencita rakonto. Degeto petis laŭtradicie permeson por daŭrigi, ”n kanhhebio1,” li diris kaj daŭrigis jene:
 1 patro de la universo = Dio 2 vi vere edziniĝis
-
 3 ŝi estas vere princino
-
 4 pura sango
-
 5 blanka deveno
-
-
-tradicie permeson por daŭrigi, ”n kanhhebio1,” li diris kaj daŭrigis jene:
 
 ”Mi tiam jam havis du edzinojn kun ĉirkaŭ 4 infanoj po edzino, mi jam estis patro, ĉefo de familio, sed rajtis havi pliajn, gustumi alian malpermesitan frukton, alporti puran sangon en mia familio. Mi estis sufiĉe forta, la-borema, riĉa kaj sekve supozeble feliĉa, sed mi tiam rimarkis sen tia ino apud mi, io mankus en tia feliĉo. Neniu familio rifuzus fordoni sian filinon al feliĉa viro kiel mi, sed mi mem imagis, ke tia ino kostus tutan teron, kaj neniu kapablus aĉeti tutan teron. Mian deziron mi esprimis al mia avino, ankoraŭ vivanta, kaj pere de ŝi al on-klino de la estonta edzino, la anĝelo, la diino. Sendube ĉio sukcese okazis, Abla iĝis mia edzino kaj kune kun ŝi ni faris Dee … g …”
 
@@ -385,7 +378,7 @@ Jen mia opinio, mia moŝto Medaho.”
 
 La starpunkto de Soglo kaj ĉedie pli kaj pli akceptiĝis, Mabede estis fame konata en Koaga kiel homo, kiu neniam klare esprimis sian veran vidpunkton, sed en tia okazo nur gravas la parolo. Mabede sidis kun la sento, ke li ankaŭ ion diris, certe ne por ofendi almenaŭ la du unuajn intervenintojn. ĉiuokaze ĉiuj devas paroli, Medaho atendas, ĝis ĉiuj ion diros rilate al la situacio. Asuka, alia saĝulo, ekstaris, ĉirkaŭrigardis kaj petis per la kapo permeson ĉe Medaho por ion diri. Tiu momento estis ege grava, ĉar Asuka estas unu el tiuj raraj homoj en Koaga, kiuj preskaŭ neniam timas disponigi propran opinion, eĉ se ĝi devus okazigi malagrablaĵon por ili. Soglo kaj ĉedie ekkonsciis, ke se Asuka kontraŭstaros iliajn opiniojn, tio certe relanĉus la debaton, kiu dum la pasinta epoko jam finiĝis.
 
-Asuka: ”Nkan ę bio1. Mi tre bone aŭskultis Soglon, ĉedien kaj ĵus Mabeden. Ili ĉiuj tre bone parolis kaj eble pravis. Sed kiu inter ni iam renkontis homon, kiu pro-pravole deziris esti blinda? Kiu inter ni ne dezirus esti riĉa, koni alian kulturon, disponigi necesajn materialojn por plibonigi sian propran vivon? Mi dubas, ke iu tie ĉi sopirus esti malfeliĉa apud aferoj, kiuj povus lin feliĉigi.
+Asuka: ”Nkan ĥ bio1. Mi tre bone aŭskultis Soglon, ĉedien kaj ĵus Mabeden. Ili ĉiuj tre bone parolis kaj eble pravis. Sed kiu inter ni iam renkontis homon, kiu pro-pravole deziris esti blinda? Kiu inter ni ne dezirus esti riĉa, koni alian kulturon, disponigi necesajn materialojn por plibonigi sian propran vivon? Mi dubas, ke iu tie ĉi sopirus esti malfeliĉa apud aferoj, kiuj povus lin feliĉigi.
 
 Ni ne forgesu, ke Dege estas unue unu el niaj gefiloj kaj sekve li neniam povus enkonduki malbonintencan aferon en Koaga. Mi ankaŭ iel timas pri enkonduko de tia penso, sed unue ni provu kompreni konkrete la penson, kiun nia blanka filo Dege dezirus enkonduki, antaŭ ol kapabli konstraŭstari. ĉiuokaze oni nur povus stari kontraŭ io, kion oni bone konas, m bayi2.”
 

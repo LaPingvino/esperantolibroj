@@ -1,12 +1,12 @@
 HUMORAĴOJ
 
 
-*Petr Tomaôovskë*
+*Petr Tomaŝovskë*
 
 Humoraĵoj
 
 
-*Petr Tomaôovskë*
+*Petr Tomaŝovskë*
 
 **HUMORAĴOJ**
 
@@ -355,7 +355,7 @@ Por ke tio havu signifon.
 
 • Memoru, kalio estas fiulo. Eĉ nesciante ĝi eksplodos kiel ekzemple … lernanto Novulo el ripetekzerco.
 
-• Kion vi diros al mi pri ŝraŭbo de Ar˛imedes? Antici-pe mi atentigas, ke ne sufiĉas scii, ke inventis ĝin Ar˛imedes.
+• Kion vi diros al mi pri ŝraŭbo de Arĥimedes? Antici-pe mi atentigas, ke ne sufiĉas scii, ke inventis ĝin Arĥimedes.
 
 • Kurinte mi faris personan rekordon, sed poste mi konstatis, ke mia horloĝo haltis.
 

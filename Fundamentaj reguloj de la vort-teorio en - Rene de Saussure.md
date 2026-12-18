@@ -317,7 +317,7 @@ Kontraŭe, radikoj ŝip, provinc, regiment, ktp., entenas en si ideon, ne de ‹
 
 La patro estas tajloro. — Laŭ la projekto de la inĝenieroj tiu ĉi fervojo estas konstruota en la daŭro de du jaroj.
 
-Kiu okupas sin je meąniko, estas meąnikisto, kaj kiu okupas sin je ęmio, estas ęmiisto. — Diplomatiiston oni povas ankaŭ nomi diplomato. — Tiu ĉi komercisto aldonas senpage funton da sukero.
+Kiu okupas sin je meĥniko, estas meĥnikisto, kaj kiu okupas sin je ĥmio, estas ĥmiisto. — Diplomatiiston oni povas ankaŭ nomi diplomato. — Tiu ĉi komercisto aldonas senpage funton da sukero.
 
 Sufikso ist entenas en si du ideojn: la ĝeneralan ideon de
 
@@ -327,7 +327,7 @@ Nu, en la radikoj tajlor, inĝenier, diplomat, ktp., sin kaŝas la ideo de ‹is
 
 = ‹isto (el speco) diplomat›, ‹profesiulo (el speco) diplomat›.
 
-Kontraŭe, en la radikoj ęmi, diplomati, komerc, ktp., sin kaŝas nenia ideo de ‹ist'o›, sed ideo de ‹scienĉo›, de
+Kontraŭe, en la radikoj ĥmi, diplomati, komerc, ktp., sin kaŝas nenia ideo de ‹ist'o›, sed ideo de ‹scienĉo›, de
 
 ‹art'o›, de ‹aĝo›, ktp. Ekzemple: diplomati'isto = diplomati(art)'isto = ‹persono, kies okupo (estas la) arto diplomati›; komerĉisto = komerc(ag)'isto = ‹persono, kies okupo (estas la) ago komerc›.
 
@@ -588,7 +588,7 @@ La esprimo ‹kunteksto› rilatas ne nur al la frazo, kiu ĉir-kaŭas la vorton
 
 Ekzemple, laŭ la U. V. radiko acid entenas en si ideon adjektivan (eĉan), do la komuna senco de la vorto acid'o estas abstrakta: acid'o = acid(ec)'o = ‹eco acid›, kiel oni povas konstati en la frazo: ‹Kion vi preferas: la dolĉon aŭ la acidon?›.
 
-Tamen, en ęmio la vorto acido alprenas sencon konkretan (‹aĵo acid›), por eviti en tiu scicnco la konstantan ripeton de la sufikso aĵ; cetere, la teknika senco de la vorto acido estas ideo pli speciala, pli preciza ol aci-daĵo. Simile, laŭ la U. V. la radikoj rekt, eben, ktp., entenas ideon adjektivan (eĉan), do la komuna senco de la vortoj rekto, ebeno estas abstrakta (‹eco rekt›, ‹eco
+Tamen, en ĥmio la vorto acido alprenas sencon konkretan (‹aĵo acid›), por eviti en tiu scicnco la konstantan ripeton de la sufikso aĵ; cetere, la teknika senco de la vorto acido estas ideo pli speciala, pli preciza ol aci-daĵo. Simile, laŭ la U. V. la radikoj rekt, eben, ktp., entenas ideon adjektivan (eĉan), do la komuna senco de la vortoj rekto, ebeno estas abstrakta (‹eco rekt›, ‹eco
 
 
 eben›); tamen en geometrio, la teknika senco de tiuj vortoj estas konkreta (‹aĵo rekt›, ‹aĵo eben›). Tiaj modi-foj de senco havas praktikan utilon kaj nenian malutilon, ĉar por esprimi la ideon ‹eco acid›, ‹eco rekt›, ktp., oni povas uzi la formojn pleonasmajn: acideco, rekte-co.

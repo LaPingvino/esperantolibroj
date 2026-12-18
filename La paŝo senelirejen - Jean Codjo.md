@@ -83,7 +83,7 @@ Ju pli ili plupaŝas, des pli la voĉoj de knaboj en la sekreta loko laŭtiĝas.
 
 Sed hodiaŭ li aspektas zorgema kaj tio ankaŭ kontribuas al la timo de Biova.
 
-Asuka ŝvitas, kvankam freŝa vento blovas en la arbaro, sed li tamen daŭre tiel paŝas, ke la knabo Biova devas kelkfoje kuri por redukti la distancon inter ili. La tuta etoso dum tiu vojaĝo estas nekutima, Asuka ne atentas pri Biova, li eĉ an-taŭpaŝas, eĉ tre rapide, tiel ke Biova havas la impreson, ke lia patro volas lasi lin. Tre verŝajne li tiel lernas fari decidon, pri-pensi, agadi, sen nepra ordono de iu ajn. Proksime de la sekreta internulejo, soldata kanto ˛ore kaj tute laŭte aŭdiĝas:
+Asuka ŝvitas, kvankam freŝa vento blovas en la arbaro, sed li tamen daŭre tiel paŝas, ke la knabo Biova devas kelkfoje kuri por redukti la distancon inter ili. La tuta etoso dum tiu vojaĝo estas nekutima, Asuka ne atentas pri Biova, li eĉ an-taŭpaŝas, eĉ tre rapide, tiel ke Biova havas la impreson, ke lia patro volas lasi lin. Tre verŝajne li tiel lernas fari decidon, pri-pensi, agadi, sen nepra ordono de iu ajn. Proksime de la sekreta internulejo, soldata kanto ĥore kaj tute laŭte aŭdiĝas:
 
 ”glegbenu no yavi a,
 
@@ -91,14 +91,14 @@ e no sien ta,
 
 e no tun afo te”*
 
-La patro de Biova subite ekzumas la kanton, ĉiu vera viro en Fifame iam lernis tiun kanton, ĉar tiu kvazaŭa monaęjo estas deviga transiro al vireco. Tiun kanton Biova neniam an-taŭe aŭdis. Nu, la kialo de la vojaĝo preciziĝas en lia kapo; ”se mi ne rajtos plori, mi do devos elteni doloron pro la fortranĉo
+La patro de Biova subite ekzumas la kanton, ĉiu vera viro en Fifame iam lernis tiun kanton, ĉar tiu kvazaŭa monaĥjo estas deviga transiro al vireco. Tiun kanton Biova neniam an-taŭe aŭdis. Nu, la kialo de la vojaĝo preciziĝas en lia kapo; ”se mi ne rajtos plori, mi do devos elteni doloron pro la fortranĉo
 
 * Laŭvorta traduko: ”vera viro neniam ploras, li devas esti obstina, li devas esti kuraĝa”
 
 
 de parto de mi mem”, diras Biova. Hodiaŭ devus esti la tago de vireco, kiun li fiere delonge atendis. ”Mi baldaŭ estos vera viro” aŭdiĝas ia tikla voĉo en Biova. ojo kaj samtempe timo ekturmentas lin: ”ĉu mi perdos multe da sango? ĉu mi sukcese eltenos la tutan vivekzamenon? Kiom da horoj mi restos tie ĉi? … ” Biova faras al si multajn demandojn sen taŭga respondo. Nun li staras ĉe la pordo de la vivo kaj certe ne plu rajtas rifuzi. La sola solvo estas eniri.
 
-Sed ĝis nun li ankoraŭ ne konis la knabojn, kies voĉojn li aŭdas. Verŝajne ili konas unu la alian. Asuka atendas dum kelkaj minutoj ĉe la pordo por reciti el la gorĝo kelkajn fra-zetojn preskaŭ neaŭdeblaj. Finfine li malfermas la pordon el palmaj branĉoj kaj enirigas unue sian filon. Biova ĉirkaŭrigardas; per tute surprizplenaj malfermitaj okuloj li rekonas samaĝulojn inter la multnombraj knaboj, kiuj kolektiĝas en la mezo de la korto de la monaęjo. Kiel soldatoj ili staras, kapo malantaŭen klinita, la gamboj tute streĉitaj kun la brakoj kvazaŭ gluitaj al flanko de la ventro kaj la brusto. Preskaŭ tute nudaj, la knaboj surhavas nur foliojn de bananarbo por iel kaŝi la pugon kaj la virorganon. Ili kantas je la ritmo de la paŝkadenco, frapas forte per sia propra mano la brustkorbon por montri, kiel fortaj ili estas.
+Sed ĝis nun li ankoraŭ ne konis la knabojn, kies voĉojn li aŭdas. Verŝajne ili konas unu la alian. Asuka atendas dum kelkaj minutoj ĉe la pordo por reciti el la gorĝo kelkajn fra-zetojn preskaŭ neaŭdeblaj. Finfine li malfermas la pordon el palmaj branĉoj kaj enirigas unue sian filon. Biova ĉirkaŭrigardas; per tute surprizplenaj malfermitaj okuloj li rekonas samaĝulojn inter la multnombraj knaboj, kiuj kolektiĝas en la mezo de la korto de la monaĥjo. Kiel soldatoj ili staras, kapo malantaŭen klinita, la gamboj tute streĉitaj kun la brakoj kvazaŭ gluitaj al flanko de la ventro kaj la brusto. Preskaŭ tute nudaj, la knaboj surhavas nur foliojn de bananarbo por iel kaŝi la pugon kaj la virorganon. Ili kantas je la ritmo de la paŝkadenco, frapas forte per sia propra mano la brustkorbon por montri, kiel fortaj ili estas.
 
 La ceremonio okazos morgaŭ frumatene, ĉeesto de gepatroj estas malpermesata, la knaboj estas en nova mondo, no-va lernejo kun nova majstro. Oni lasas ilin resti inter si por babili, rakonti, projekti, sugesti, konsili, ktp. Ili nun bone konscias pri la ekzameno, pri la konsekvenco de eventuala nesuk-ceso pro iu timema knabo inter ili. ĉiuj konscias pri la avantaĝo de tiu ceremonio rilate al la vivo en la socio. ĉiu el ili
 
@@ -125,17 +125,17 @@ ajinaku mo no gon daatonhe … ”
 
 La kanto temas pri iu, kiu ne timas tion, kio okazas. Egale al tio, kio okazas, li triumfe revenos en la domon de sia patro. Li nomas sin ”ajinaku”, hipopotamo, kaj estas tiel forta, ke nenio povos lin timigi.
 
-Kun malfermitaj buŝoj la aliaj knaboj restas senvortaj kaj miras pri la talento de la ĵus alveninta knabo. Biova agrabli-gas la tutan vesperon, dum kiu la majstro de la monaęjo bele rakontas pri la vivo de la praavoj. ĉiuj forgesas la oka-zontaĵon de la venonta tago kaj iom post iom, unu post la alia
+Kun malfermitaj buŝoj la aliaj knaboj restas senvortaj kaj miras pri la talento de la ĵus alveninta knabo. Biova agrabli-gas la tutan vesperon, dum kiu la majstro de la monaĥjo bele rakontas pri la vivo de la praavoj. ĉiuj forgesas la oka-zontaĵon de la venonta tago kaj iom post iom, unu post la alia
 
 
 ĉiuj endormiĝas. Antaŭ la enlitiĝo Biova deziregas, ke antaŭ la sekvonta mateno li jam tute senkonscie fariĝu vera viro. ĉu li timas pro la doloro, tamen delonge antaŭvidita?
 
 
-Baldaŭ aperos la suno, aŭdiĝas jam ĉiuspecaj krioj de bestoj, estas ankoraŭ malhele. Biova estas ankoraŭ dormema, li iom malfrue enlitiĝis la antaŭan tagon. Hunnon, la majstro de la monaęjo, delonge estas veka kaj jam plenumas sian taskon.
+Baldaŭ aperos la suno, aŭdiĝas jam ĉiuspecaj krioj de bestoj, estas ankoraŭ malhele. Biova estas ankoraŭ dormema, li iom malfrue enlitiĝis la antaŭan tagon. Hunnon, la majstro de la monaĥjo, delonge estas veka kaj jam plenumas sian taskon.
 
 ”Ho ve! tiu generacio estas vere kuraĝa” rimarkigis triumfe Hunnon. Unu post la alia la dormantaj knaboj estas tirataj al alia pli sekreta loko je kelkdek paŝoj de la dormejo por la cirkumcido. La ceremonio sukcesas, ĉar neniu dormanta knabo aŭdas ĝemon aŭ krion de alia, ne pro manko de doloro, sed pro promeso de la antaŭa vespero.
 
-Dum la venontaj kvar tagoj ili devas teni la gambojn dise unu de la alia, por ke la sangplena organo ne tuŝu la dikan muskolon de la gambo. En la korto estas botelo da ruĝa oleo kun plumo, per kiu oni oleumas la pinton de la peniso por povi pisi. En la monaęjo ili restos for de la gepatroj dum proksimume du semajnoj, dum kiuj ili lernas multajn aferojn pri la vivo en la homa socio. La lasta etapo de la ceremonio okazos en publika korto de la vilaĝo.
+Dum la venontaj kvar tagoj ili devas teni la gambojn dise unu de la alia, por ke la sangplena organo ne tuŝu la dikan muskolon de la gambo. En la korto estas botelo da ruĝa oleo kun plumo, per kiu oni oleumas la pinton de la peniso por povi pisi. En la monaĥjo ili restos for de la gepatroj dum proksimume du semajnoj, dum kiuj ili lernas multajn aferojn pri la vivo en la homa socio. La lasta etapo de la ceremonio okazos en publika korto de la vilaĝo.
 
 
 Akuavi delonge ne vidis sian filon, sed ŝi tamen ne plendas pri tio. Biova forestas de dektri tagoj. Oni anoncis, ke morgaŭ ĉiuj Fifamenu devos kolektiĝi sur la publika korto por festi la
@@ -180,7 +180,7 @@ tio estas nia tasko
 
 esti vera civitano … )
 
-˘ore kunkantas la ĉeestantoj, dancas kaj aplaŭdas.
+Ĥore kunkantas la ĉeestantoj, dancas kaj aplaŭdas.
 
 La festo fariĝas vere popola, ĉiu rajtas eniri ĉiun domon por manĝi, trinki, babili pri ĉio kaj pri nenio, kapti la okazon
 

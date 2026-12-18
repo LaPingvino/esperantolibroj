@@ -1,29 +1,25 @@
-Revizio de Alberto Vuicik, César Dorneles Soares, Kurt Fischer, Marco Antônio Teixeira, Paulo Ereno kaj [Stef´](http://www.simnet.is/stbr/heime.html)
+Revizio de Alberto Vuicik, César Dorneles Soares, Kurt Fischer, Marco Antŝnio Teixeira, Paulo Ereno kaj [Stef´](http://www.simnet.is/stbr/heime.html)
 
-[an Briem. ](http://www.simnet.is/stbr/heime.html)Rakontoj de Luiz Portella (e-poˆsto: lfpor ˆce lujz.org).
+[an Briem. ](http://www.simnet.is/stbr/heime.html)Rakontoj de Luiz Portella (e-poŝto: lfpor ĉe lujz.org).
 
-Uzo: Vi rajtas kopii kaj distribui ˆci verkon por ne-komerca celo se vi mencias la a˘
+Uzo: Vi rajtas kopii kaj distribui ĉi verkon por ne-komerca celo se vi mencias la aŭ
 
-utoron, ne ˆsanˆ
+utoron, ne ŝanĝas
 
-gas
-
-la verkon, kaj klarigas pri ˆci uzokondiˆcoj. Pri aliaj uzoj demandu la a˘
+la verkon, kaj klarigas pri ĉi uzokondiĉoj. Pri aliaj uzoj demandu la aŭ
 
 utoron. La verko estas liverata
 
-la˘
+laŭ
 
 u licenco de Creative Commons: [http://creativecommons.org/licenses/by-nc-nd/2.0/br/. ](http://creativecommons.org/licenses/by-nc-nd/2.0/br/)
 
-Retpaˆ
+Retpaĝo
 
 
-Dosiero kreita per pdflatex. Vi povas legi komentojn kaj aldoni vian propran komenton ˆce [edukado.net](http://www.edukado.net/)
+Dosiero kreita per pdflatex. Vi povas legi komentojn kaj aldoni vian propran komenton ĉe [edukado.net](http://www.edukado.net/)
 
-per paˆ
-
-go: [http://www.edukado.net/instruilo.jsp?id=236](http://www.edukado.net/instruilo.jsp?id=236)
+per paĝo: [http://www.edukado.net/instruilo.jsp?id=236](http://www.edukado.net/instruilo.jsp?id=236)
 
 
 Porto Alegre, Oktobro de 2003.
@@ -32,58 +28,44 @@ Al miaj gepatroj.
 
 Al amikoj Alberto kaj Elson.
 
-Mi elektis tiun titolon, ˆcar temas pri tago, kiu ne ekzistis. Papo Gregorio la 13-a ordonis, ke ˆa˘
+Mi elektis tiun titolon, ĉar temas pri tago, kiu ne ekzistis. Papo Gregorio la 13-a ordonis, ke ĵaŭ
 
 udo,
 
-la 4-a de , estu sekvata de vendredo, la 15-a de , por ˆ
+la 4-a de , estu sekvata de vendredo, la 15-a de , por ĝustigi kalendaron.
 
-gustigi kalendaron.
-
-La rakontoj estas verkitaj je nivelo tre facila la˘
+La rakontoj estas verkitaj je nivelo tre facila laŭ
 
 u reguloj de revuo Kontakto1. Tiuj reguloj legeblas
 
-ˆce fino de ˆci tiu libro, a˘
+ĉe fino de ĉi tiu libro, aŭ
 
-u en retpaˆ
-
-go de la libro, kie estas anka˘
+u en retpaĝo de la libro, kie estas ankaŭ
 
 u listo de vortoj, kiu estas menciita
 
 en la reguloj.
 
-Post ˆciuj rakontoj estas klarigoj pri ˆ
-
-gia deveno, kies celo estas anka˘
+Post ĉiuj rakontoj estas klarigoj pri ĝia deveno, kies celo estas ankaŭ
 
 u instigi legantojn verki.
 
-Tamen nur la rakontoj estas verkitaj la˘
+Tamen nur la rakontoj estas verkitaj laŭ
 
 u reguloj de la revuo.
 
-Post ˆciuj rakontoj estas vortareto por vortoj “malfacilaj”. Por parto de la vortareto2 mi uzis la revuojn [Juna Amiko ](http://www.banyai-kkt.sulinet.hu/esperanto/)(J.A.) kaj [Kontakto ](http://www.tejo.org/)(K.). Mi legis en vortareto de J.A. “feki: malmanˆ
+Post ĉiuj rakontoj estas vortareto por vortoj “malfacilaj”. Por parto de la vortareto2 mi uzis la revuojn [Juna Amiko ](http://www.banyai-kkt.sulinet.hu/esperanto/)(J.A.) kaj [Kontakto ](http://www.tejo.org/)(K.). Mi legis en vortareto de J.A. “feki: malmanĝi”, mi
 
-gi”, mi
+ne scias, kion mi pensus, se mi ne konus vorton feki, nur vorton manĝi. Mi ne scias ĉu mi dubus, ĉar
 
-ne scias, kion mi pensus, se mi ne konus vorton feki, nur vorton manˆ
-
-gi. Mi ne scias ˆcu mi dubus, ˆcar
-
-krom “feki”, oni povus pensi pri “vomi”. Pro tio, se vi povas, iru al vera vortaro, en reto vi povas viziti kaj eˆc elˆsuti vortaron [Revo. ](http://purl.org/NET/voko/revo/)Tamen sendube ˆci tiu vortareto povos helpi vin, se vi bezonos.
+krom “feki”, oni povus pensi pri “vomi”. Pro tio, se vi povas, iru al vera vortaro, en reto vi povas viziti kaj eĉ elŝuti vortaron [Revo. ](http://purl.org/NET/voko/revo/)Tamen sendube ĉi tiu vortareto povos helpi vin, se vi bezonos.
 
 
-1 Kontakto estas soci-kultura revuo de Tutmonda Esperantista Junulara Organizo eldonata de Univer-sala Esperanto-Asocio. Aparte rekomendeblas al instruistoj kaj komencantoj: parto de artikoloj aperas en lingvoj “facila” kaj “tre facila”. Senpaga provekzemplero disponeblas ˆ
-
-ce la CO de TEJO: oficejo@tejo.org;
+1 Kontakto estas soci-kultura revuo de Tutmonda Esperantista Junulara Organizo eldonata de Univer-sala Esperanto-Asocio. Aparte rekomendeblas al instruistoj kaj komencantoj: parto de artikoloj aperas en lingvoj “facila” kaj “tre facila”. Senpaga provekzemplero disponeblas ĉe la CO de TEJO: oficejo@tejo.org;
 
 [http://www.tejo.org/. ](http://www.tejo.org/)
 
-2 Pri kompilado de la vortaro helpis ˆ
-
-Jenja Zvereva.
+2 Pri kompilado de la vortaro helpis Ĵenja Zvereva.
 
 
 Luiz Portella
@@ -112,9 +94,7 @@ Enhavo
 6. Infaneta ploro . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 
-7. La Muˆ
-
-gado
+7. La Muĝado
 
 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -124,64 +104,42 @@ gado
 
 1. Didi sin mortigas
 
-Didi piediras sur longa vojo ekde la kvara horo matene. ˆ
+Didi piediras sur longa vojo ekde la kvara horo matene. Ŝi jam estas laca. La suno subiras kaj
 
-Si jam estas laca. La suno subiras kaj
+ankoraŭ
 
-ankora˘
+u tre forte brilas, kiel ĝi brilis dum la tuta tago. La ĉielo estas purega.
 
-u tre forte brilas, kiel ˆ
+Por elteni tiun longan piediron, Didi multe pensas. La pensoj temas ĉefe pri la vivo de Didi, pri kion ŝi volas, pri kion ŝi perdis, pri kion ŝi lasis, pri multaj aferoj.
 
-gi brilis dum la tuta tago. La ˆcielo estas purega.
-
-Por elteni tiun longan piediron, Didi multe pensas. La pensoj temas ˆcefe pri la vivo de Didi, pri kion ˆsi volas, pri kion ˆsi perdis, pri kion ˆsi lasis, pri multaj aferoj.
-
-Didi vidas skatolon, kiu estas apud pordo. La pordo kuˆsas surtere en la maldekstra flanko de la vojo kaj estas tre malnova. La skatolo povas servi kiel seˆ
-
-go kaj ˆsia laco sidigas ˆsin sur ˆ
-
-gi. ˆ
-
-Si rigardas
+Didi vidas skatolon, kiu estas apud pordo. La pordo kuŝas surtere en la maldekstra flanko de la vojo kaj estas tre malnova. La skatolo povas servi kiel seĝo kaj ŝia laco sidigas ŝin sur ĝi. Ŝi rigardas
 
 birdojn kaj aliajn bestojn sur kampo.
 
-Iel iu malfermas la pordon. El la tero aperas hundido. Didi vidas la hundidon kaj ne scias, kiel ˆ
-
-gi aperis. ˆ
-
-Si ludas kun la hundido. Post iom da tempo unu rigardas la alian.
+Iel iu malfermas la pordon. El la tero aperas hundido. Didi vidas la hundidon kaj ne scias, kiel ĝi aperis. Ŝi ludas kun la hundido. Post iom da tempo unu rigardas la alian.
 
 1.
 
 Didi sin mortigas
 
 
-— Kion vi volas? — demandas la hundido. La rigardo de Didi al la hundido iˆ
+— Kion vi volas? — demandas la hundido. La rigardo de Didi al la hundido iĝas maltrankvila.
 
-gas maltrankvila.
-
-Pro malforto ˆsi restas senmova dum iom da tempo.
+Pro malforto ŝi restas senmova dum iom da tempo.
 
 — Ne.
 
 — Kio? Mi vin ne komprenis.
 
-— Mi anka˘
+— Mi ankaŭ
 
 u ne komprenas. Kiel hundido povas paroli? Kiel vi povas paroli? Hundidoj ne povas
 
 paroli!
 
-— ˆ
+— Ĉu vi volas, ke hundidoj ne povu paroli?
 
-Cu vi volas, ke hundidoj ne povu paroli?
-
-ˆ
-
-Car ˆ
-
-gi ne ricevas respondon, la hundido plu parolas: — Mi parolas, ˆcar mi estas feo, mi povas esti kion mi volas.
+Ĉar ĝi ne ricevas respondon, la hundido plu parolas: — Mi parolas, ĉar mi estas feo, mi povas esti kion mi volas.
 
 — Kion mi deziras, tion mi ricevos?
 
@@ -196,23 +154,11 @@ Cu vi ne estas feo?
 
 — Kion vi ne komprenas?
 
-Dum la hundido parolas ˆsi rigardadas ˆ
+Dum la hundido parolas ŝi rigardadas ĝian buŝon. Por ŝi ĝi estas bela buŝeto, kaj ĝi moviĝas
 
-gian buˆson. Por ˆsi ˆ
+eksterordinare, krom tiu moviĝo, ĝi estas kiel de iu alia hundo.
 
-gi estas bela buˆseto, kaj ˆ
-
-gi moviˆ
-
-gas
-
-eksterordinare, krom tiu moviˆ
-
-go, ˆ
-
-gi estas kiel de iu alia hundo.
-
-— Do vi ne donos tion, kion mi petos de vi. Mi pensis, ke de feoj oni povus peti eˆc trifoje.
+— Do vi ne donos tion, kion mi petos de vi. Mi pensis, ke de feoj oni povus peti eĉ trifoje.
 
 1.
 
@@ -223,39 +169,25 @@ Didi sin mortigas
 
 — Kial vi demandis min pri miaj voloj?
 
-— Por diri, kie troviˆ
+— Por diri, kie troviĝas tio, kion vi volas. Vi ne respondis min, tamen mi informos vin: ĉio, kion
 
-gas tio, kion vi volas. Vi ne respondis min, tamen mi informos vin: ˆcio, kion
+vi volas, troviĝas ene de tiu skatolo, sur kiu vi sidas.
 
-vi volas, troviˆ
+Didi ekstaras kaj rapide provas rompi la skatolon. Ŝi ne sukcesas. La skatolo estas el fero. Ili
 
-gas ene de tiu skatolo, sur kiu vi sidas.
+ne plu interparolas. Noktiĝas kaj Didi dormas tie, kune kun ŝi la hundido. Antaŭ
 
-Didi ekstaras kaj rapide provas rompi la skatolon. ˆ
+u la mateniĝo, la
 
-Si ne sukcesas. La skatolo estas el fero. Ili
+hundido vekas ŝin kaj diras:
 
-ne plu interparolas. Noktiˆ
+— Mi devas malaperi, mia horo alvenas. Ĉar vi ne povis rompi la skatolon, vi povas fari al mi
 
-gas kaj Didi dormas tie, kune kun ˆsi la hundido. Anta˘
+unu peton, ĉu vi deziras ion?
 
-u la mateniˆ
+— Rompilon — ŝi diras malforte.
 
-go, la
-
-hundido vekas ˆsin kaj diras:
-
-— Mi devas malaperi, mia horo alvenas. ˆ
-
-Car vi ne povis rompi la skatolon, vi povas fari al mi
-
-unu peton, ˆcu vi deziras ion?
-
-— Rompilon — ˆsi diras malforte.
-
-Tiam la hundido malaperas. Didi serˆcas la hundidon kaj trovas rompilon. Eˆc sub la pordo la hundido ne ˆceestas. Didi reprovas rompi la skatolon, nun, per rompilo ˆsi facile rompas ˆ
-
-gin. Ene de
+Tiam la hundido malaperas. Didi serĉas la hundidon kaj trovas rompilon. Eĉ sub la pordo la hundido ne ĉeestas. Didi reprovas rompi la skatolon, nun, per rompilo ŝi facile rompas ĝin. Ene de
 
 la skatolo estas nenio krom alia rompilo, tute simila al la unua.
 
@@ -263,56 +195,44 @@ Vortareto:
 
 laco kion oni sentas post laboradi, kiam oni estas malforta.
 
-hundo dom-besto, kiu defendas vian domon kontra˘
+hundo dom-besto, kiu defendas vian domon kontraŭ
 
-u ˆstelistoj ktp.
+u ŝtelistoj ktp.
 
 1.
 
 Didi sin mortigas
 
 
-maltrankvila vi estas maltrankvila, kiam vi pensas, timas a˘
+maltrankvila vi estas maltrankvila, kiam vi pensas, timas aŭ
 
-u zorgas pri afero(j), kaj tial vi iˆ
-
-gas
+u zorgas pri afero(j), kaj tial vi iĝas
 
 (anime) sen-paca.
 
-feo supernatura bela helpema estaˆo (J.A. n3(90) ).
+feo supernatura bela helpema estaĵo (J.A. n3(90) ).
 
-buˆ
+buŝo parto de vi, per kiu vi manĝas.
 
-so parto de vi, per kiu vi manˆ
-
-gas.
-
-fero metalo (Fe), el kiu oni faras a˘
+fero metalo (Fe), el kiu oni faras aŭ
 
 utomobilojn kaj aliajn ilojn.
 
 veki mal-dorm-igi.
 
-Klarigo: Ke rompilo petata estas anka˘
+Klarigo: Ke rompilo petata estas ankaŭ
 
 u ene de skatolo, kiun oni volas rompi, mi spektis en unu
 
 el pluraj filmoj de Os Trapalh˜
 
-oes, en mia infanaˆ
+oes, en mia infanaĝo. Mi ne memoras la nomon de la filmo kaj ne
 
-go. Mi ne memoras la nomon de la filmo kaj ne
+povis respekti1 ĝin, certe feo, aŭ
 
-povis respekti1 ˆ
+u similaĵo, estis en tiu sceno, tamen pri la sceno mi nur memoras, ke
 
-gin, certe feo, a˘
-
-u similaˆo, estis en tiu sceno, tamen pri la sceno mi nur memoras, ke
-
-ili volis rompi ion pensante trovi trezoron kaj trovis alian rompilon. Ili, “La Konfuzuloj” estis Didi, Dedé, Mussum kaj Zacarias ekde 1975 ˆ
-
-gis la morto de Zacarias, je 1990, kaj de Mussum, je 1994.
+ili volis rompi ion pensante trovi trezoron kaj trovis alian rompilon. Ili, “La Konfuzuloj” estis Didi, Dedé, Mussum kaj Zacarias ekde 1975 ĝis la morto de Zacarias, je 1990, kaj de Mussum, je 1994.
 
 Ili estis porinfanaj humoristoj.
 
@@ -320,113 +240,85 @@ Ili estis porinfanaj humoristoj.
 
 2. Adriana
 
-“Kia ino! Tre bela. ˆ
-
-Si estas la ino de miaj revoj” pensis Alano. “Malvero, a˘
+“Kia ino! Tre bela. Ŝi estas la ino de miaj revoj” pensis Alano. “Malvero, aŭ
 
 u pli bone, mispenso.
 
 
-Si estas de tia beleco, kia estas la ino de miaj revoj, ˆcu ˆsi estas la ino de miaj revoj mi scios post koni ˆsin”.
+Si estas de tia beleco, kia estas la ino de miaj revoj, ĉu ŝi estas la ino de miaj revoj mi scios post koni ŝin”.
 
-Alano iris al la knabino. Li staris anta˘
+Alano iris al la knabino. Li staris antaŭ
 
-u ˆsi kaj ridetis al ˆsi, tiam ˆsi lin demandis:
-
-
-Cu vi venas ˆciam ˆci tien a˘
-
-u ˆcu vi venis hodia˘
-
-u nur ˆcar oni diris al vi, ke mi estus ˆci tie?
+u ŝi kaj ridetis al ŝi, tiam ŝi lin demandis:
 
 
-Si ne demandis por ridigi lin, sed li ridis. ˆ
+Cu vi venas ĉiam ĉi tien aŭ
 
-Si ridis anka˘
+u ĉu vi venis hodiaŭ
 
-u. Alano da˘
+u nur ĉar oni diris al vi, ke mi estus ĉi tie?
+
+
+Si ne demandis por ridigi lin, sed li ridis. Ŝi ridis ankaŭ
+
+u. Alano daŭ
 
 uris:
 
-— Mi nomiˆ
+— Mi nomiĝas Alan’.
 
-gas Alan’.
-
-— Mi nomiˆ
-
-gas Dri, Adriana a˘
+— Mi nomiĝas Dri, Adriana aŭ
 
 u Drika.
 
-— Kion vi ˆsatas, Drika? — Alano demandis kun libro por peto de trinkaˆo.
+— Kion vi ŝatas, Drika? — Alano demandis kun libro por peto de trinkaĵo.
 
 2.
 
 Adriana
 
 
-— Mi ˆsatas min — respondis Adriana kaj ridegis.
+— Mi ŝatas min — respondis Adriana kaj ridegis.
 
-— Mi trs Simba — diris Alano, ˆcar li ne sciis kion diri.
+— Mi trs Simba — diris Alano, ĉar li ne sciis kion diri.
 
-Anta˘
+Antaŭ
 
-u nelonge noktiˆ
+u nelonge noktiĝis. Alano kaj Adriana estis en granda trinkejo, kiu estis plena de personoj.
 
-gis. Alano kaj Adriana estis en granda trinkejo, kiu estis plena de personoj.
+Tie estis malnova maŝino, kiu aŭ
 
-Tie estis malnova maˆsino, kiu a˘
+udigas muzikaĵojn. La maŝino mem elektas la muzikaĵojn. Alta viro
 
-udigas muzikaˆojn. La maˆsino mem elektas la muzikaˆojn. Alta viro
+iris al la maŝino, per mono li elektis muzikaĵon, kiun la maŝino tuje aŭ
 
-iris al la maˆsino, per mono li elektis muzikaˆon, kiun la maˆsino tuje a˘
+udigis por ĉiuj.
 
-udigis por ˆciuj.
-
-Alano tuje ekrekonis la muzikaˆon, kiun la alta viro elektis — Mi ˆsatas tiun muzikaˆon — diris Alano, dum li rigardis al la maˆsino.
+Alano tuje ekrekonis la muzikaĵon, kiun la alta viro elektis — Mi ŝatas tiun muzikaĵon — diris Alano, dum li rigardis al la maŝino.
 
 
-Cu muzikon? Mi ˆsatas muzikon, kaj pli kaj pli da muziko.
+Cu muzikon? Mi ŝatas muzikon, kaj pli kaj pli da muziko.
 
 — Legi˜
 
-ao Urbana... ˆ
-
-Ci muzikaˆo de Legi˜
+ao Urbana... Ĉi muzikaĵo de Legi˜
 
 ao estas mirinda — Alano provis paroligi la knabinon.
 
-Tiam Adriana rimarkis, ke en la manoj de Alano estis libro, ke ne temis pri la libro por peto de trinkaˆo, alia libro estis en liaj manoj. ˆ
+Tiam Adriana rimarkis, ke en la manoj de Alano estis libro, ke ne temis pri la libro por peto de trinkaĵo, alia libro estis en liaj manoj. Ŝi demandis lin pri la libro en liaj manoj.
 
-Si demandis lin pri la libro en liaj manoj.
+— Tiu viro, kiu elektis la muzikaĵon estas Proteus. Ĉi libro estas lia libro, li donis ĝin al mi, por
 
-— Tiu viro, kiu elektis la muzikaˆon estas Proteus. ˆ
-
-Ci libro estas lia libro, li donis ˆ
-
-gin al mi, por
-
-ke mi legu ˆ
-
-gin. Temas pri Bestofarmo, libro de George Orwell. ˆ
-
-Cu vi jam legis ˆ
-
-gin?
+ke mi legu ĝin. Temas pri Bestofarmo, libro de George Orwell. Ĉu vi jam legis ĝin?
 
 — Ne.
 
 
-Cu vi ˆsatas legi? Kion vi legas?
+Cu vi ŝatas legi? Kion vi legas?
 
-— Jes, legi. Legi, legi kaj legi. Tion mi tre ˆsatas.
+— Jes, legi. Legi, legi kaj legi. Tion mi tre ŝatas.
 
-“Kia parolo! ˆ
-
-Si ne estas la knabino de miaj revoj”. Tamen Alano interesiˆ
-
-gis pri la dua parto de
+“Kia parolo! Ŝi ne estas la knabino de miaj revoj”. Tamen Alano interesiĝis pri la dua parto de
 
 la nokto, kaj decidis elteni la unuan parton.
 
@@ -435,47 +327,29 @@ la nokto, kaj decidis elteni la unuan parton.
 Adriana
 
 
-Parolo da˘
+Parolo daŭ
 
 uris...
 
-Post tri a˘
+Post tri aŭ
 
-u kvar horoj ili iris al hejmo de Adriana. Alano ne konis la regionon en kiu loˆ
+u kvar horoj ili iris al hejmo de Adriana. Alano ne konis la regionon en kiu loĝas
 
-gas
-
-Adriana. ˆ
-
-Si loˆ
-
-gas sole kaj ili sciis, ke ili povus ˆ
-
-gis mateniˆ
-
-go amori pace.
+Adriana. Ŝi loĝas sole kaj ili sciis, ke ili povus ĝis mateniĝo amori pace.
 
 — Kie estas kondomo?
 
-— Kondomo! Mi tute forgesis pri kondomo — diris Alano, kaj iˆ
+— Kondomo! Mi tute forgesis pri kondomo — diris Alano, kaj iĝis iomete malfeliĉa.
 
-gis iomete malfeliˆca.
+— Mia infano, ni povas ade paroli, mi ŝatas paroli kun vi — diris Adriana kun larĝa rideto.
 
-— Mia infano, ni povas ade paroli, mi ˆsatas paroli kun vi — diris Adriana kun larˆ
+— Jes, jes! Sed mi povas aĉeti ĝin, ĉu vi atendus min?
 
-ga rideto.
-
-— Jes, jes! Sed mi povas aˆceti ˆ
-
-gin, ˆcu vi atendus min?
-
-Alano eliris por aˆceti kondomon kaj tuj komencis fali akvo el la ˆcielo. Falis tiom da akvo, ke stratoj iˆ
-
-gis preska˘
+Alano eliris por aĉeti kondomon kaj tuj komencis fali akvo el la ĉielo. Falis tiom da akvo, ke stratoj iĝis preskaŭ
 
 u riveroj. Kion ne faras Alano por amori? Regiono, kiun Alano ne konas, stratoj
 
-sub akvo, frumateno malvarma kaj Alano, post suferado, sukcesis aˆceti kondomojn.
+sub akvo, frumateno malvarma kaj Alano, post suferado, sukcesis aĉeti kondomojn.
 
 
 — Kie estas la kondomo?
@@ -483,56 +357,38 @@ sub akvo, frumateno malvarma kaj Alano, post suferado, sukcesis aˆceti kondomoj
 
 Ci tie, ene de mia monujo.
 
-Alano malfermis sian monujon. “Kie estas la kondomoj?” Tie estis nur mono kaj paperoj! Alano sentis malvarmon. Alano serˆcis la kondomojn, sed li trovis nenion. Li perdis ilin.
+Alano malfermis sian monujon. “Kie estas la kondomoj?” Tie estis nur mono kaj paperoj! Alano sentis malvarmon. Alano serĉis la kondomojn, sed li trovis nenion. Li perdis ilin.
 
-— Ili estis ˆci tie! Ili estis ene de mia monujo!
+— Ili estis ĉi tie! Ili estis ene de mia monujo!
 
-— Alano, mia filo, pri kio vi parolas? ˆ
-
-Cu vi perdis ion? Kion vi perdis?
+— Alano, mia filo, pri kio vi parolas? Ĉu vi perdis ion? Kion vi perdis?
 
 2.
 
 Adriana
 
 
-— Patrino, mia patrino, temas pri sonˆ
+— Patrino, mia patrino, temas pri sonĝo.
 
-go.
+— Rakontu ĝin al mi, mia fileto.
 
-— Rakontu ˆ
+— Mi ekamoris tre belan inon, sed mi ne havis kondomon. Se mi scius, ke mi estis en sonĝo, mi
 
-gin al mi, mia fileto.
+povus amori ŝin.
 
-— Mi ekamoris tre belan inon, sed mi ne havis kondomon. Se mi scius, ke mi estis en sonˆ
+— Alan’, sciu, ke oni ne devas amori, se oni ne uzas kondomon, eĉ en sonĝo.
 
-go, mi
+Ekde tiu nokto Adriana aperetas en sonĝoj de Alano kaj li prirevas la aperojn de Adriana en liaj
 
-povus amori ˆsin.
-
-— Alan’, sciu, ke oni ne devas amori, se oni ne uzas kondomon, eˆc en sonˆ
-
-go.
-
-Ekde tiu nokto Adriana aperetas en sonˆ
-
-goj de Alano kaj li prirevas la aperojn de Adriana en liaj
-
-sonˆ
-
-goj. ˆ
-
-Si fariˆ
-
-gis la ino de liaj revoj.
+sonĝoj. Ŝi fariĝis la ino de liaj revoj.
 
 Vortareto:
 
 revo forta deziro; ago imagi tion (pensi pri tio), kion oni forte deziras.
 
-Simba dolˆca gas-trinkaˆo (gvaranao).
+Simba dolĉa gas-trinkaĵo (gvaranao).
 
-bestofarmo loko kie oni prizorgas malliberajn bestojn por homa uzo a˘
+bestofarmo loko kie oni prizorgas malliberajn bestojn por homa uzo aŭ
 
 u vendado.
 
@@ -540,52 +396,34 @@ u vendado.
 
 amori esplori amon per korpo.
 
-kondomo ilo por seksumado, oni uzas ˆ
+kondomo ilo por seksumado, oni uzas ĝin por ne ekhavi infanojn.
 
-gin por ne ekhavi infanojn.
-
-suferi senti doloron fizikan a˘
+suferi senti doloron fizikan aŭ
 
 u nefizikan.
 
-sonˆ
-
-go bildoj kaj ideoj, plej ofte sen-ordaj, kiuj okazas al ni dum ni dormas.
+sonĝo bildoj kaj ideoj, plej ofte sen-ordaj, kiuj okazas al ni dum ni dormas.
 
 2.
 
 Adriana
 
 
-Klarigo: Dankon al juna kuzo pro ˆ
+Klarigo: Dankon al juna kuzo pro ĝi. Li rakontis al mi, ke li bedaŭ
 
-gi. Li rakontis al mi, ke li beda˘
+uras sonĝon: Li tre volis scii,
 
-uras sonˆ
-
-gon: Li tre volis scii,
-
-ke temis pri sonˆ
-
-go, dum sonˆ
-
-go, pro kondomomanko. Mi konkludis, ke televidaj anoncoj kontra˘
+ke temis pri sonĝo, dum sonĝo, pro kondomomanko. Mi konkludis, ke televidaj anoncoj kontraŭ
 
 u
 
-H.I.V. estas efikaj. Mi parolis pri tiu rakonto al alia junulo, verˆsajne simila sonˆ
-
-go okazis al li anka˘
+H.I.V. estas efikaj. Mi parolis pri tiu rakonto al alia junulo, verŝajne simila sonĝo okazis al li ankaŭ
 
 u.
 
 3. Dio, kato kaj butero
 
-Rafa: — Se katon oni ˆetas supren, la kato ˆciam alvenas teron stare. Se oni lasas panon fali kaj se sur ˆ
-
-gi estas butero, la flanko, kiu surhavas buteron, malpuriˆ
-
-gos sur tero.
+Rafa: — Se katon oni ĵetas supren, la kato ĉiam alvenas teron stare. Se oni lasas panon fali kaj se sur ĝi estas butero, la flanko, kiu surhavas buteron, malpuriĝos sur tero.
 
 Ronaldo: — Jes, mi samopinias.
 
@@ -602,9 +440,7 @@ Dia ulo: — Atendu, bonvole, mi petas. Certe ili nur parolas kaj faros nenion. 
 Dio, kato kaj butero
 
 
-Dio: — Mian seˆ
-
-gon mi volas! Mi ne eltenas tion.
+Dio: — Mian seĝon mi volas! Mi ne eltenas tion.
 
 Dia ulo: — Ho!
 
@@ -612,75 +448,53 @@ Dia ulo: — Ho!
 Ronaldo: — Kial vi parolas pri tio?
 
 
-Rafa: — Mi devis vojaˆ
+Rafa: — Mi devis vojaĝi kaj lasis mian katon kun Madruga. Nun la kato neniam estas dome
 
-gi kaj lasis mian katon kun Madruga. Nun la kato neniam estas dome
+dum nokto, ĝi ne estis tia. Ĝi ne plu trinkas akvon, nur Skol1!
 
-dum nokto, ˆ
+Ronaldo: — Ĉu vi petis tion al Madruga? Vi konas lin.
 
-gi ne estis tia. ˆ
-
-Gi ne plu trinkas akvon, nur Skol1!
-
-Ronaldo: — ˆ
-
-Cu vi petis tion al Madruga? Vi konas lin.
-
-Rafa: — Poste mi parolos al li pri la kato. Kion vi scias pri televida novaˆo?
+Rafa: — Poste mi parolos al li pri la kato. Kion vi scias pri televida novaĵo?
 
 
 Dio: — Dankon, karuloj, nun mi devas zorgi pri aliaj mondoj. Mi faras mondojn kaj se iun mi misfaras...
 
 
-Rafa: (kiu nun malforte parolas) — A˘
+Rafa: (kiu nun malforte parolas) — Aŭ
 
 
 udu min, Madruga faris nenion. Mi sentis, ke ni devus
 
-ˆsanˆ
-
-gi nian interparolon. Mi havas gravan peton por vi. Mi kunportas kaˆse katon, pecojn da pano 1 Fama biero en Brazilo
+ŝanĝi nian interparolon. Mi havas gravan peton por vi. Mi kunportas kaŝe katon, pecojn da pano 1 Fama biero en Brazilo
 
 3.
 
 Dio, kato kaj butero
 
 
-kaj buteron en skatolo. Vi helpu min, mi ade provas ion, sed mi malsukcesadas. ˆ
+kaj buteron en skatolo. Vi helpu min, mi ade provas ion, sed mi malsukcesadas. Ŝajnas, ke Dio
 
-Sajnas, ke Dio
+rigardas min kaj ne permesas min fari tion. Ĉiufoje io neordinara okazas! Lastfoje kato, ne tiu, kiun
 
-rigardas min kaj ne permesas min fari tion. ˆ
+mi kunportas, dum falo manĝis la tutan buteron.
 
-Ciufoje io neordinara okazas! Lastfoje kato, ne tiu, kiun
-
-mi kunportas, dum falo manˆ
-
-gis la tutan buteron.
-
-Ronaldo: — ˆ
-
-Cu?
+Ronaldo: — Ĉu?
 
 Rafa: — Parolu malforte!
 
 Ronaldo: — Kion vi volas fari?
 
-Rafa: — Mi volas kunigi katon al pano kun butero por ilin ˆeti supren. Ili devas esti tiel, ke a˘
+Rafa: — Mi volas kunigi katon al pano kun butero por ilin ĵeti supren. Ili devas esti tiel, ke aŭ
 
 u
 
-kato alvenos teron stare a˘
+kato alvenos teron stare aŭ
 
-u la flanko de pano, kiu surhavas buteron, malpuriˆ
+u la flanko de pano, kiu surhavas buteron, malpuriĝos sur tero.
 
-gos sur tero.
+Ronaldo: — Se la kato estos multe pli granda ol la peco da pano, kiun vi uzos, la kato alvenos teron stare. Se vi uzos pecon da pano, kiu estos multe pli granda ol la kato, la kato ne alvenos teron stare. Ĉu tio ne estas klara por vi?
 
-Ronaldo: — Se la kato estos multe pli granda ol la peco da pano, kiun vi uzos, la kato alvenos teron stare. Se vi uzos pecon da pano, kiu estos multe pli granda ol la kato, la kato ne alvenos teron stare. ˆ
-
-Cu tio ne estas klara por vi?
-
-Rafa: — Mi volas fari kaj refari kun pecoj de ˆciu grandeco, sed mi neniam povis plene fari.
+Rafa: — Mi volas fari kaj refari kun pecoj de ĉiu grandeco, sed mi neniam povis plene fari.
 
 
 Ili komencas provi. La kato kaj pano kun butero flugas...
@@ -693,177 +507,111 @@ Dio rapide rerigardas ilin, rigardas la katon, rigardas la panon, sentas ion. Fa
 Dio, kato kaj butero
 
 
-Dia ulo: — Estus pli bone, ke vi zorgu pri io alia. ˆ
+Dia ulo: — Estus pli bone, ke vi zorgu pri io alia. Ĉu vi memoras pri tiu, kiu havas problemon
 
-Cu vi memoras pri tiu, kiu havas problemon
-
-rilate al tempo? Tie ulo volas fari ion kun horloˆ
-
-go, kion oni ne devas fari!
+rilate al tempo? Tie ulo volas fari ion kun horloĝo, kion oni ne devas fari!
 
 Vortareto:
 
-Dio supernatura estaˆo, multaj kredas, ke ˆ
-
-gi kreis la mondon.
+Dio supernatura estaĵo, multaj kredas, ke ĝi kreis la mondon.
 
 kato dom-besto, kiu foje malamikas kun hundo.
 
-butero oni faras ˆ
-
-gin el lakto kaj ofte manˆ
-
-gas kun pano.
+butero oni faras ĝin el lakto kaj ofte manĝas kun pano.
 
 ho esprimo de surprizo, kiam estas io, kion oni ne atendis.
 
-plori el-igi likvaˆon per okuloj pro malˆ
+plori el-igi likvaĵon per okuloj pro malĝojo.
 
-gojo.
+horloĝo ĝi montras ĝustan tempon.
 
-horloˆ
+Klarigo: Iam mi faris retpaĝon pri paradoksoj. Pro tiu paĝo kelkaj amikoj de Instituto de Fiziko
 
-go ˆ
+de UFRGS proponis gravajn paradoksojn por la paĝo, inter ili, tiu de kato kaj pano kun butero.
 
-gi montras ˆ
-
-gustan tempon.
-
-Klarigo: Iam mi faris retpaˆ
-
-gon pri paradoksoj. Pro tiu paˆ
-
-go kelkaj amikoj de Instituto de Fiziko
-
-de UFRGS proponis gravajn paradoksojn por la paˆ
-
-go, inter ili, tiu de kato kaj pano kun butero.
-
-Naskiˆ
-
-gis longa, mi ne memoras kiom da monatoj longa, kaj febra pridiskuto pri tiu paradokso.
+Naskiĝis longa, mi ne memoras kiom da monatoj longa, kaj febra pridiskuto pri tiu paradokso.
 
 Madruga estas rolula nomo de aktoro Ramón Valdez de la televida programero El Chavo (Chaves, en Brazilo). Kiel kelkaj nomoj en aliaj rakontoj, Rafa kaj Ronaldo estas nomoj de amikoj miaj.
 
 4. Longaj haroj
 
-Pro sanproblemo Levi falis ˆce manˆ
+Pro sanproblemo Levi falis ĉe manĝotablo je vespermanĝo. Ŝajnis al lia familio, ke li estis malviva.
 
-gotablo je vespermanˆ
+Post kelkaj minutoj, antaŭ
 
-go. ˆ
+u ol lia familio povus fari ion, li stariĝis.
 
-Sajnis al lia familio, ke li estis malviva.
+Levi devus esti feliĉa, ĉar li estis viva, sed li ne estis. Li ne estis feliĉa, ĉar dum li kuŝis, ŝajnis al li, ke li estis kun Morto kaj ĝi diris al li “Pro miso, mi devas kunporti vin morgaŭ
 
-Post kelkaj minutoj, anta˘
-
-u ol lia familio povus fari ion, li stariˆ
-
-gis.
-
-Levi devus esti feliˆca, ˆcar li estis viva, sed li ne estis. Li ne estis feliˆca, ˆcar dum li kuˆsis, ˆsajnis al li, ke li estis kun Morto kaj ˆ
-
-gi diris al li “Pro miso, mi devas kunporti vin morga˘
-
-u kaj ne hodia˘
+u kaj ne hodiaŭ
 
 u”.
 
-Okazis, ke Infero Vin Atendas, la Morto, komencis labori anta˘
+Okazis, ke Infero Vin Atendas, la Morto, komencis labori antaŭ
 
 unelonge. Atendas petis al li vivi tiun
 
-tagon, kvaza˘
+tagon, kvazaŭ
 
-u ˆ
+u ĝi estus lia lasta tago, ĉar ĝi estus la lasta. Ĝi petis tion ĝuste al Levi, kiu neniam
 
-gi estus lia lasta tago, ˆcar ˆ
+travivis tagon, kvazaŭ
 
-gi estus la lasta. ˆ
+u ĝi estus lia lasta tago.
 
-Gi petis tion ˆ
+Kion fari? Ĉu tio estus vera? La respondojn de tiuj kaj de pluraj aliaj demandoj, kiuj aperis,
 
-guste al Levi, kiu neniam
+li serĉis en glasoj da brando. Li havis ideojn tiam, pli ol kvindek-unu ideojn. Antaŭ
 
-travivis tagon, kvaza˘
-
-u ˆ
-
-gi estus lia lasta tago.
-
-Kion fari? ˆ
-
-Cu tio estus vera? La respondojn de tiuj kaj de pluraj aliaj demandoj, kiuj aperis,
-
-li serˆcis en glasoj da brando. Li havis ideojn tiam, pli ol kvindek-unu ideojn. Anta˘
-
-u la mateniˆ
-
-go
+u la mateniĝo
 
 4.
 
 Longaj haroj
 
 
-granda festo komenciˆ
+granda festo komenciĝis. Festo en malgranda urbo povas ekiĝi ĉiam, eĉ dum semajno. Por riĉulo
 
-gis. Festo en malgranda urbo povas ekiˆ
+en malriĉa urbo estas facile fari feston, al kiu oni invitas ĉiujn kaj preskaŭ
 
-gi ˆciam, eˆc dum semajno. Por riˆculo
+u ĉiuj venas.
 
-en malriˆca urbo estas facile fari feston, al kiu oni invitas ˆciujn kaj preska˘
+Post tagmezo, en la festo, la vortoj de Atendas pri morto de Levi iĝis pli vivaj por Levi. Tiam,
 
-u ˆciuj venas.
+por fari ion, per tranĉilo li mortigis viron, la viron, kiu estis la plej proksima al li. Li sentis timegon, kiam li sentis Morton apud li, ne nur apude, ankaŭ
 
-Post tagmezo, en la festo, la vortoj de Atendas pri morto de Levi iˆ
+u ene de li, kiel la tranĉilo ene de la viro. Li,
 
-gis pli vivaj por Levi. Tiam,
-
-por fari ion, per tranˆcilo li mortigis viron, la viron, kiu estis la plej proksima al li. Li sentis timegon, kiam li sentis Morton apud li, ne nur apude, anka˘
-
-u ene de li, kiel la tranˆcilo ene de la viro. Li,
-
-senmova, tenis tranˆcilon ene de la viro dum kelkaj minutoj ˆ
-
-gis policano formetis ˆ
-
-gin.
+senmova, tenis tranĉilon ene de la viro dum kelkaj minutoj ĝis policano formetis ĝin.
 
 Kiam li vidis la ulon, kiun li mortigis, li rekonis lin. Temis pri frato de Johano Piedo Malpura1.
 
 Lia familio estas familio de mortigistoj. “Mi elektis malbone” pensis Levi.
 
 
-Ci tiun fojon la policanoj, male al aliaj, devis aresti lin, Levi. La popolo interese rigardis ˆcion kaj poste la festo da˘
+Ci tiun fojon la policanoj, male al aliaj, devis aresti lin, Levi. La popolo interese rigardis ĉion kaj poste la festo daŭ
 
 uris. Levi provis ne resti en la malliberejo, sed la policestro ne donis permeson,
 
-“Ne anta˘
+“Ne antaŭ
 
-u morga˘
+u morgaŭ
 
 u” li diris, kaj iris al la festo.
 
-Levi pensis pri sia situacio. Jes, lia nuna situacio estis pli malbona ol la anta˘
+Levi pensis pri sia situacio. Jes, lia nuna situacio estis pli malbona ol la antaŭ
 
 ua. Li pensis, ke se
 
-li restus tie, la Morto facile kaptus lin, kaj ke li devus eliri de la malliberejo kaj de la urbo. “ ˆ
+li restus tie, la Morto facile kaptus lin, kaj ke li devus eliri de la malliberejo kaj de la urbo. “ Ĉu la
 
-Cu la
-
-Morto povus trovi min ˆcie?” li sin demandis. Li ne eliris tiel rapide, kiel li volis; tamen li ne devis atendi multe, restis nur unu policano kun li en la malliberejo kaj do li povis eliri facile post ˆcirka˘
+Morto povus trovi min ĉie?” li sin demandis. Li ne eliris tiel rapide, kiel li volis; tamen li ne devis atendi multe, restis nur unu policano kun li en la malliberejo kaj do li povis eliri facile post ĉirkaŭ
 
 u
 
 tri horoj, kiam alvenis aliaj por helpi lin eliri.
 
-1 Oni ne diras, ekzemple, “via piedo estas granda”, sed “viaj piedoj estas grandaj”, ˆ
-
-car ˆ
-
-generale oni havas du
+1 Oni ne diras, ekzemple, “via piedo estas granda”, sed “viaj piedoj estas grandaj”, ĉar ĝenerale oni havas du
 
 piedojn. Johano Piedo Malpura havas du piedojn.
 
@@ -874,60 +622,34 @@ Longaj haroj
 
 Tuj Levi estis senhara, por ke la Morto, kiu konis lin kun longaj haroj, ne plu rekonu lin. Senhara, li iris ien.
 
-Atendas alvenis kaj ne trovis lin. ˆ
+Atendas alvenis kaj ne trovis lin. Ĝi serĉis kaj reserĉis en la tuta urbo; ĝi trovis nenion. Tiam ĝi
 
-Gi serˆcis kaj reserˆcis en la tuta urbo; ˆ
+senesperiĝis. En la festo ĝi pensis ion trinki. Brando bonvenis kaj post kiam ĝi iom trinkis, ĝi trovis
 
-gi trovis nenion. Tiam ˆ
+forton por serĉi alian Morton.
 
-gi
+Ili, la Mortoj, ne estas amikemaj. Atendas havis nur unu amikon, kiun ĝi serĉis tiam: Jam
 
-senesperiˆ
+Malfruas. Atendas trovis ĝin kaj rakontis ĉion, kio okazis, poste petis konsilon. Malfruas diris, ke
 
-gis. En la festo ˆ
-
-gi pensis ion trinki. Brando bonvenis kaj post kiam ˆ
-
-gi iom trinkis, ˆ
-
-gi trovis
-
-forton por serˆci alian Morton.
-
-Ili, la Mortoj, ne estas amikemaj. Atendas havis nur unu amikon, kiun ˆ
-
-gi serˆcis tiam: Jam
-
-Malfruas. Atendas trovis ˆ
-
-gin kaj rakontis ˆcion, kio okazis, poste petis konsilon. Malfruas diris, ke
-
-tio ne estus problemo. Ili du estis for de la urbo kaj piediris dum ili parolis en la anta˘
+tio ne estus problemo. Ili du estis for de la urbo kaj piediris dum ili parolis en la antaŭ
 
 umateno.
 
-Malfruas klarigis, ke ˆ
-
-gi ne kredas je destino. Atendas demandis al Malfruas pri kio povus okazi al
+Malfruas klarigis, ke ĝi ne kredas je destino. Atendas demandis al Malfruas pri kio povus okazi al
 
 
-gi pro tiu miso. Malfruas diris, ke certe oni neˆc2 scios pri tio. “Kunportu alian anstata˘
+gi pro tiu miso. Malfruas diris, ke certe oni neĉ2 scios pri tio. “Kunportu alian anstataŭ
 
 u tiun ulon,
 
 mi mem jam faris tion” diris Malfruas.
 
-Atendas akceptis la ideon de Malfruas, sed kiu mortus? Ili estis apud rivero ene de kampo, kiam proksimiˆ
-
-gis iu. Tiam Atendas diris, “Mi kunportus harulon, sed nun mi kunportu tiun senharulon”.
+Atendas akceptis la ideon de Malfruas, sed kiu mortus? Ili estis apud rivero ene de kampo, kiam proksimiĝis iu. Tiam Atendas diris, “Mi kunportus harulon, sed nun mi kunportu tiun senharulon”.
 
 Estis Levi.
 
-2 neˆ
-
-c = eˆ
-
-c ne
+2 neĉ = eĉ ne
 
 4.
 
@@ -936,206 +658,132 @@ Longaj haroj
 
 Vortareto:
 
-brando forta trinkaˆo, kiu enhavas alkoholon.
+brando forta trinkaĵo, kiu enhavas alkoholon.
 
 polico zorgas pri ordo en urbo.
 
-aresti kapti iun, por senliberigi ˆ
+aresti kapti iun, por senliberigi ĝin.
 
-gin.
+haro ĝenerale estas sur kapo de homoj.
 
-haro ˆ
-
-generale estas sur kapo de homoj.
-
-destino vivo-vojo, kiun oni anta˘
+destino vivo-vojo, kiun oni antaŭ
 
 ue difinas.
 
-Klarigo: Dankon al mia patro pro ˆ
-
-gi. Tiu rakonto devenas de rakonto, kiun mi a˘
+Klarigo: Dankon al mia patro pro ĝi. Tiu rakonto devenas de rakonto, kiun mi aŭ
 
 udis de li. Mi
 
-nur grandigis ˆ
-
-gin, kiu havis ok a˘
+nur grandigis ĝin, kiu havis ok aŭ
 
 u dek frazojn. La originalo okazis en ormino kaj enhavis harulon
 
-kiu iˆ
-
-gis senharulo. “51” estas fama brando en Brazilo kaj ˆ
-
-gia frapfrazo estas “51! Bona ideo!”.
+kiu iĝis senharulo. “51” estas fama brando en Brazilo kaj ĝia frapfrazo estas “51! Bona ideo!”.
 
 5. Etaj Aferoj
 
-Felix tre volis manˆ
+Felix tre volis manĝi ion, serĉis manĝaĵon ĉie en domo kaj poste sidis por trinki akvon. Li eliris
 
-gi ion, serˆcis manˆ
-
-gaˆon ˆcie en domo kaj poste sidis por trinki akvon. Li eliris
-
-por havigi al si ion por manˆ
-
-gi kaj sur strato trovis ion manˆ
-
-geblan. Tiam li pensis “ ˆ
-
-Cu manˆ
-
-gi a˘
+por havigi al si ion por manĝi kaj sur strato trovis ion manĝeblan. Tiam li pensis “ Ĉu manĝi aŭ
 
 u
 
-ne?”. Finfine li decidis, ke en tiu tago li devus havi sian vivigan trinkaˆon.
+ne?”. Finfine li decidis, ke en tiu tago li devus havi sian vivigan trinkaĵon.
 
-Li da˘
+Li daŭ
 
-urigis piediron, piediri estas tio, kion li faras eˆc dum semajnoj, kiam li restadas for de sia domaˆco. En pluraj lokoj de Niterói oni konas lin tiel bone, kiel tiujn, kiuj sendomas samloke tie.
+urigis piediron, piediri estas tio, kion li faras eĉ dum semajnoj, kiam li restadas for de sia domaĉo. En pluraj lokoj de Niterói oni konas lin tiel bone, kiel tiujn, kiuj sendomas samloke tie.
 
-Tamen kelkfoje li restas hejme dum longa tempo, eliras por nenio, ofte kiam estas sufiˆce da sango hejme, en lia fridujo.
+Tamen kelkfoje li restas hejme dum longa tempo, eliras por nenio, ofte kiam estas sufiĉe da sango hejme, en lia fridujo.
 
-Ekhavi sangon homan dum sunlumas ne estas tiel facile kaj do estas preferinde por li agi for de sia urbo. En a˘
+Ekhavi sangon homan dum sunlumas ne estas tiel facile kaj do estas preferinde por li agi for de sia urbo. En aŭ
 
-utobuso li legis “Al Petrópolis” kaj ridis de sia penso pri ˆcielkolora sango.
+utobuso li legis “Al Petrópolis” kaj ridis de sia penso pri ĉielkolora sango.
 
 5.
 
 Etaj Aferoj
 
 
-Ne, li ne plu estas kia anta˘
+Ne, li ne plu estas kia antaŭ
 
-ue. Dum lastaj jarcentoj Felix estis feliˆca estaˆo, sukcesis vivi, kiel li
+ue. Dum lastaj jarcentoj Felix estis feliĉa estaĵo, sukcesis vivi, kiel li
 
-volis. Neniam legi novaˆojn, neniam paroli pri scienco, neniam a˘
+volis. Neniam legi novaĵojn, neniam paroli pri scienco, neniam aŭ
 
 udi pri vojoj de la homaro ktp. Vidi
 
-ˆcion ripetiˆ
+ĉion ripetiĝi plurfoje, de homara apero ĝis homara finiĝo, igis lin malsamiĝi. Nuntempe li travivas
 
-gi plurfoje, de homara apero ˆ
+aferetojn kaj ŝatas tion.
 
-gis homara finiˆ
-
-go, igis lin malsamiˆ
-
-gi. Nuntempe li travivas
-
-aferetojn kaj ˆsatas tion.
-
-En Niterói ekde ˆ
-
-giaj unuaj tagoj li vivas. Por ke oni ne sciu, kiu li estas, li devas ˆsanˆ
-
-gi sian korpon
+En Niterói ekde ĝiaj unuaj tagoj li vivas. Por ke oni ne sciu, kiu li estas, li devas ŝanĝi sian korpon
 
 de tempo al tempo.
 
-Felix sidis en vendejego por elekti tiun, kiu mortos. Li eltrinkas la tutan sangon kaj pro tio ˆciam mortigas homon, de kiu li ekhavas sangon. Se samtempe estas pli ol unu estaˆo a˘
+Felix sidis en vendejego por elekti tiun, kiu mortos. Li eltrinkas la tutan sangon kaj pro tio ĉiam mortigas homon, de kiu li ekhavas sangon. Se samtempe estas pli ol unu estaĵo aŭ
 
 u se estas
 
-grandega estaˆo, li eltrinkas kion li povas kaj elmetas kion li ne trinkis por kaˆse kunporti ˆ
+grandega estaĵo, li eltrinkas kion li povas kaj elmetas kion li ne trinkis por kaŝe kunporti ĝin al sia
 
-gin al sia
+hejmo. Post ne multe da tempo, li elektis iun. Li vidis, ke maljuna sinjoro manĝis ion en apuda
 
-hejmo. Post ne multe da tempo, li elektis iun. Li vidis, ke maljuna sinjoro manˆ
+manĝejo kaj eliris. Dum eliro, malriĉulo petis de la sinjoro ion por manĝi. La sinjoro revenis, prenis
 
-gis ion en apuda
-
-manˆ
-
-gejo kaj eliris. Dum eliro, malriˆculo petis de la sinjoro ion por manˆ
-
-gi. La sinjoro revenis, prenis
-
-manˆ
-
-gorestaˆon kaj ˆetis ˆ
-
-gin al la vizaˆ
-
-go de la malriˆculo. “Vi sentas vin supera, ˆcu ne? Vi scios pri
+manĝorestaĵon kaj ĵetis ĝin al la vizaĝo de la malriĉulo. “Vi sentas vin supera, ĉu ne? Vi scios pri
 
 supero” pensis Felix pri la sinjoro.
 
-La malriˆculo ne povis manˆ
+La malriĉulo ne povis manĝi la restaĵon, ĉar ĝi falis ĉe liaj piedoj, kiam fortulo forigis lin de la
 
-gi la restaˆon, ˆcar ˆ
+manĝejo.
 
-gi falis ˆce liaj piedoj, kiam fortulo forigis lin de la
+Felix kaŝe postiris Kafon, la maljunulon. En Rio li devis eniri universitaton, ĉar Kafo eniris tien.
 
-manˆ
+Tiam li iĝis nevidebla kaj povis sekvi Kafon facile. Felix, por trinki sangon, devus atendi ĝis kiam
 
-gejo.
-
-Felix kaˆse postiris Kafon, la maljunulon. En Rio li devis eniri universitaton, ˆcar Kafo eniris tien.
-
-Tiam li iˆ
-
-gis nevidebla kaj povis sekvi Kafon facile. Felix, por trinki sangon, devus atendi ˆ
-
-gis kiam
-
-Kafo estus sola. Li ne multe ˆsatas sangon de maljunulo, des pli de malsana maljunulo kaj Kafo certe 5.
+Kafo estus sola. Li ne multe ŝatas sangon de maljunulo, des pli de malsana maljunulo kaj Kafo certe 5.
 
 Etaj Aferoj
 
 
-estis malsana, sed sango de Kafo fariˆ
+estis malsana, sed sango de Kafo fariĝis por li valorega, ĉar li sciis per agoj de Kafo, kia Kafo estas.
 
-gis por li valorega, ˆcar li sciis per agoj de Kafo, kia Kafo estas.
-
-La maljunulo iris paroli al doktoro Mia Placidus kaj dum horo Felix devis duona˘
+La maljunulo iris paroli al doktoro Mia Placidus kaj dum horo Felix devis duonaŭ
 
 udi ilin. La
 
 ulo paroladis pri besto. Okazis, ke ili revivigis beston, kiu ne plu ekzistas. La mondo sin turnis al Brazilo pro la besto kaj prezidanto de Brazilo pro tio devis prizorgi la beston.
 
-“La besto ne donos al ni bestidon; se aliaj landoj scius kiel revivigi beston el ˆ
+“La besto ne donos al ni bestidon; se aliaj landoj scius kiel revivigi beston el ĝia peco, tute ne
 
-gia peco, tute ne
-
-gravus havigi tiun beston vivan, gravus nur havigi peceton de tiu besto; pecoj de bestoj, kiuj ne plu ekzistas, oftas ˆcie; nur mi tute scias kiel revivigi beston el ˆ
-
-gia peco. Oni devus prizorgi min, ne la
+gravus havigi tiun beston vivan, gravus nur havigi peceton de tiu besto; pecoj de bestoj, kiuj ne plu ekzistas, oftas ĉie; nur mi tute scias kiel revivigi beston el ĝia peco. Oni devus prizorgi min, ne la
 
 beston” diris Kafo.
 
-La maljunulo petis sian prizorgon, vere li volis sian rekonon. Felix atendis sangon de Kafo, vere li volegis lian sangon. Plaˆcis al mi, ke Felix volis tion.
+La maljunulo petis sian prizorgon, vere li volis sian rekonon. Felix atendis sangon de Kafo, vere li volegis lian sangon. Plaĉis al mi, ke Felix volis tion.
 
-Kiam Dr. Placidus dormetis dum parolo de Kafo, Kafo eliris kaj iris al alia ˆcambro, kie estis la besto. En la ˆcambro ˆceestis pluraj aliaj fortuloj kun armiloj. Tiam Kafo forigis ˆciujn fortulojn, restis nur li, la besto kaj Felix. Felix iˆ
-
-gis videbla, iris apud Kafo kaj ekvidis la beston kaj tiam li
+Kiam Dr. Placidus dormetis dum parolo de Kafo, Kafo eliris kaj iris al alia ĉambro, kie estis la besto. En la ĉambro ĉeestis pluraj aliaj fortuloj kun armiloj. Tiam Kafo forigis ĉiujn fortulojn, restis nur li, la besto kaj Felix. Felix iĝis videbla, iris apud Kafo kaj ekvidis la beston kaj tiam li
 
 diris “Jam de longa tempo mi ne trinkas mamutan sangon!”.
 
 Vortareto:
 
-sango ruˆ
-
-ga likvaˆo en via korpo.
+sango ruĝa likvaĵo en via korpo.
 
 5.
 
 Etaj Aferoj
 
 
-fridujo (mal-varm-ig-maˆsino a˘
+fridujo (mal-varm-ig-maŝino aŭ
 
-u glaci-ˆsranko) ujo malvarma ene, kie oni metas manˆ
-
-gaˆojn.
+u glaci-ŝranko) ujo malvarma ene, kie oni metas manĝaĵojn.
 
 korpo kie vi estas (jen bildo de korpo: > − >o).
 
-vizaˆ
-
-go anta˘
+vizaĝo antaŭ
 
 ua parto de la homa kapo.
 
@@ -1143,9 +791,7 @@ armilo ilo por militi.
 
 mamuto pra-elefanto de malvarmaj regionoj, tio estas, malnova besto, kiu ne plu ekzistas.
 
-Klarigo: Alia rakonto el ˆcambro M207 de UFRGS. Antônio E. legis artikolon pri malapero de mamutoj kaj poste li parolis al Omar S. kaj al mi pri ˆ
-
-gi. Ni parolis pri teorioj de la artikolo kaj tuj
+Klarigo: Alia rakonto el ĉambro M207 de UFRGS. Antŝnio E. legis artikolon pri malapero de mamutoj kaj poste li parolis al Omar S. kaj al mi pri ĝi. Ni parolis pri teorioj de la artikolo kaj tuj
 
 poste ni elpensis niajn. ˆ
 
@@ -1155,19 +801,11 @@ frazo “Jam de longa tempo mi ne trinkas mamutan sangon!”, kiel lasta frazo.
 Apud la mondkonata urbo de Brazilo, Rio, estas Niterói. Mi elektis tiun urbon por Felix pro Bento Carneiro (Chico An´ısio). Fakte ne pro Bento, sed lia helpanto.
 
 
-Jeto de restaˆo de manˆ
-
-go en vizaˆ
-
-go de alia devenas de recenzo legata de mi pri franca filmo Code
+Jeto de restaĵo de manĝo en vizaĝo de alia devenas de recenzo legata de mi pri franca filmo Code
 
 Inconnu de Michael Haneke, mi provis skribi ion similan. Post tio mi vidis la filmon: kia malsamo.
 
-Petrópolis estas kie loˆ
-
-gas la reˆ
-
-ga familio de Brazilo.
+Petrópolis estas kie loĝas la reĝa familio de Brazilo.
 
 6. Infaneta ploro
 
@@ -1175,12 +813,12 @@ ga familio de Brazilo.
 Cu vi vidas tiun infaneton, kiu ploras?
 
 
-Dum mi faris ion... mi ekestis ie. Komence mi ne sciis, kiel mi alvenis tien, kiu loko estis tiu kaj ne sciis tion, kion ˆcefe mi scivolis: kiel eliri.
+Dum mi faris ion... mi ekestis ie. Komence mi ne sciis, kiel mi alvenis tien, kiu loko estis tiu kaj ne sciis tion, kion ĉefe mi scivolis: kiel eliri.
 
 
-Kiam mi estis apud aliaj uloj, mi agis nature, mi demandis nenion. Sed kiam mi estis sola kun iu, for de ˆciuj aliaj, mi demandis tiun. Liaj respondoj klarigis nenion al mi, mi eˆc pensis “Ni parolas malsamajn lingvojn”, verˆsajne oni parolis rigarde, ˆcar ne estis vortoj en la aero.
+Kiam mi estis apud aliaj uloj, mi agis nature, mi demandis nenion. Sed kiam mi estis sola kun iu, for de ĉiuj aliaj, mi demandis tiun. Liaj respondoj klarigis nenion al mi, mi eĉ pensis “Ni parolas malsamajn lingvojn”, verŝajne oni parolis rigarde, ĉar ne estis vortoj en la aero.
 
-Mi da˘
+Mi daŭ
 
 urigis demandaron kaj miskompreno tamen restis. Mi devis bati lin. Tio helpis min neniel.
 
@@ -1189,103 +827,67 @@ urigis demandaron kaj miskompreno tamen restis. Mi devis bati lin. Tio helpis mi
 Infaneta ploro
 
 
-Tiam mi ade faris nur la du ˆcefajn demandojn: “Kie mi estas?” - “Kiel mi eliras?”. Mi pli kaj pli forte batis lin, ˆ
+Tiam mi ade faris nur la du ĉefajn demandojn: “Kie mi estas?” - “Kiel mi eliras?”. Mi pli kaj pli forte batis lin, ĝis mi estis laca pro batado kaj lasis lin.
 
-gis mi estis laca pro batado kaj lasis lin.
-
-Tiam mi diris al li “Pardonu min. Vi ne estas tiu, kiun mi serˆcas, mi misis”. Dum li eliris, ˆsajnis al mi, ke mi ne bategis lin, li eˆc ridetis al mi.
+Tiam mi diris al li “Pardonu min. Vi ne estas tiu, kiun mi serĉas, mi misis”. Dum li eliris, ŝajnis al mi, ke mi ne bategis lin, li eĉ ridetis al mi.
 
 Tie mi devis resti. Post iom da tempo, mi sciis, ke tie estis du aroj da homoj. Homoj tute similaj inter si, kiel tiu, kiun mi batis; kaj aliaj, kiuj estas iomete malsimilaj inter si, kiel ni, mi kaj vi.
 
-Mi povis paroli al kelkaj de mia aro, mi komprenis ilin, sed ili ne sciis pri miaj du ˆcefaj demandoj.
+Mi povis paroli al kelkaj de mia aro, mi komprenis ilin, sed ili ne sciis pri miaj du ĉefaj demandoj.
 
-Post longa tempo tie, mi sciis, ke iuj el mia aro, pli bone ol mi, komprenis la ulojn de la alia aro, kaj mi povis scii, ke mi estis en loko simila al la ˆcielo. La aliaj estaˆoj estis veraj loˆ
-
-gantoj de tiu loko
+Post longa tempo tie, mi sciis, ke iuj el mia aro, pli bone ol mi, komprenis la ulojn de la alia aro, kaj mi povis scii, ke mi estis en loko simila al la ĉielo. La aliaj estaĵoj estis veraj loĝantoj de tiu loko
 
 kaj mi kaj miaj samgrupanoj nur transpasantoj.
 
-Post malapero de kelkaj amikoj, kiujn mi konis tie, oni verˆsajne malaperigis min. Mi iris al mia juˆ
+Post malapero de kelkaj amikoj, kiujn mi konis tie, oni verŝajne malaperigis min. Mi iris al mia juĝado.
 
-gado.
+Dum mia tuta juĝado mi kontaktis nur estaĵojn de alia aro, de ege supera aro. Ni tre bone
 
-Dum mia tuta juˆ
+interkompreniĝis. Ja mi mortis, kiel mi iam pensis, pro tio mi iris al tiu loko kaj estis en la juĝado.
 
-gado mi kontaktis nur estaˆojn de alia aro, de ege supera aro. Ni tre bone
+La juĝado estis longdaŭ
 
-interkompreniˆ
-
-gis. Ja mi mortis, kiel mi iam pensis, pro tio mi iris al tiu loko kaj estis en la juˆ
-
-gado.
-
-La juˆ
-
-gado estis longda˘
-
-ura kaj oni juˆ
-
-gis ˆciujn etaˆojn de mia vivo kaj anka˘
+ura kaj oni juĝis ĉiujn etaĵojn de mia vivo kaj ankaŭ
 
 u de mia postvivo, kiel
 
 tiun batadon.
 
-Malsame de aliaj juˆ
+Malsame de aliaj juĝejoj, en tiu, la fakto diri malverojn malhelpis min. Ĉefe ili ne ŝatis, kiam mi
 
-gejoj, en tiu, la fakto diri malverojn malhelpis min. ˆ
-
-Cefe ili ne ˆsatis, kiam mi
-
-diris “Kie estas Jesuo, kiu ne helpas min nun!”. Dum la juˆ
-
-gado ili volis instrui min pri aferoj rilate
+diris “Kie estas Jesuo, kiu ne helpas min nun!”. Dum la juĝado ili volis instrui min pri aferoj rilate
 
 6.
 
 Infaneta ploro
 
 
-al vivo, al la mondo ktp1, sed mi ne akceptis tion. “Mi scias, kion mi faris kaj devos iri al pli supera juˆ
+al vivo, al la mondo ktp1, sed mi ne akceptis tion. “Mi scias, kion mi faris kaj devos iri al pli supera juĝejo” mi ripetis al mi.
 
-gejo” mi ripetis al mi.
-
-Kiam finiˆ
-
-gis la juˆ
-
-gado, mi a˘
+Kiam finiĝis la juĝado, mi aŭ
 
 udis “Rapide! Tiuj, kiuj estos liaj gepatroj jam estas sen vestoj”. Ili
 
-ege malfaciligis mian novan vivon, eble mi forgesos pri ˆcio nur kiam mi komencos lerni paroli.
+ege malfaciligis mian novan vivon, eble mi forgesos pri ĉio nur kiam mi komencos lerni paroli.
 
-Mi ˆsatetis miajn na˘
+Mi ŝatetis miajn naŭ
 
-u unuajn monatojn, ili estis bonaj parte, sed nun, post mia naskiˆ
+u unuajn monatojn, ili estis bonaj parte, sed nun, post mia naskiĝo... Plori
 
-go... Plori
+ne ŝanĝas mian situacion, sed kelkfoje estas ĉio, kion mi povas fari.
 
-ne ˆsanˆ
+Nun mi ade demandas min “Kiu mi estas?” - “Kion mi faris?”, ĉar almenaŭ
 
-gas mian situacion, sed kelkfoje estas ˆcio, kion mi povas fari.
-
-Nun mi ade demandas min “Kiu mi estas?” - “Kion mi faris?”, ˆcar almena˘
-
-u ˆ
-
-gis nun mi scias,
+u ĝis nun mi scias,
 
 kien mi iros.
 
 
-Si naskis sian unuan infaneton kaj ne scias plu kion fari. ˆ
+Si naskis sian unuan infaneton kaj ne scias plu kion fari. Ŝi ne scias, ke temas pri neniu malsano,
 
-Si ne scias, ke temas pri neniu malsano,
+ke ne temas pri manko de lakto aŭ
 
-ke ne temas pri manko de lakto a˘
-
-u akvo. La infaneto ploradas kaj ˆsi ne scias kial.
+u akvo. La infaneto ploradas kaj ŝi ne scias kial.
 
 
 Cu vi vidas pli bone nun?
@@ -1299,43 +901,37 @@ Infaneta ploro
 
 Vortareto:
 
-ploro ago el-igi likvaˆon per okuloj pro malˆ
+ploro ago el-igi likvaĵon per okuloj pro malĝojo.
 
-gojo.
-
-bati ektuˆsegi iun a˘
+bati ektuŝegi iun aŭ
 
 u ion per rapida forta movo.
 
 laco kion oni sentas post laboradi, kiam oni estas malforta.
 
-juˆ
+juĝo laŭ
 
-go la˘
+u-leĝa decido ke iu estas kulpa aŭ
 
-u-leˆ
-
-ga decido ke iu estas kulpa a˘
-
-u ne, prava a˘
+u ne, prava aŭ
 
 u ne.
 
-almena˘
+almenaŭ
 
-u eˆc en la plej malfavora okazo.
+u eĉ en la plej malfavora okazo.
 
 Klarigo: En la libro As três montanhas (La tri montoj) de Samael Aun Weor, tradukita de
 
 Waldemar Francisco Wagner, mi legis, ke kelkfoje beboj estas tute miskomprenataj de siaj gepatroj pro tio, ke ili, la beboj, povas vidi ion, kion plenkreskuloj ne povas.
 
-La unuan kaj lastan frazojn mi ˆsuldas al Vitor Ramil kaj al Jo˜
+La unuan kaj lastan frazojn mi ŝuldas al Vitor Ramil kaj al Jo˜
 
 ao Sim˜
 
 oes Lopes Neto. En la
 
-muziko No Manantial, de Vitor Ramil mi a˘
+muziko No Manantial, de Vitor Ramil mi aŭ
 
 udis je unua fojo: “Está vendo aquele umbu, lá embaixo,
 
@@ -1349,299 +945,171 @@ ao Sim˜
 
 oes Lopes Neto: No Manantial.
 
-7. La Muˆ
+7. La Muĝado
 
-gado
-
-Tie, pli ol en aliaj urbetoj, la preˆ
-
-gisto diras ion kaj ˆciuj akceptas tion; ˆciuj krom tri amikoj, Eder,
+Tie, pli ol en aliaj urbetoj, la preĝisto diras ion kaj ĉiuj akceptas tion; ĉiuj krom tri amikoj, Eder,
 
 Kleber kaj Rambo.
 
-Kiel ofte, en hejmo de Eder, apud la nura preˆ
+Kiel ofte, en hejmo de Eder, apud la nura preĝejo de la urbo, Eder kaj liaj du plej grandaj amikoj
 
-gejo de la urbo, Eder kaj liaj du plej grandaj amikoj
+renkontiĝis por festi, dum preskaŭ
 
-renkontiˆ
+u la tuta urbo estis en la preĝejo, kaj kiel ĉiam ne estus problemo,
 
-gis por festi, dum preska˘
+se estus nur tio. Ne estus problemo, sed tiam ili volis manĝi viandon de bovo kaj en la domo de
 
-u la tuta urbo estis en la preˆ
+Eder ili mortigis bovon, jen la problemo. Ĝuste en vendredo, en kiu oni ne vendas bovan viandon
 
-gejo, kaj kiel ˆciam ne estus problemo,
+kaj la preĝisto malpermesas al ĉiuj manĝi tion.
 
-se estus nur tio. Ne estus problemo, sed tiam ili volis manˆ
+Okazis, ke la tri amikoj mortigis bovon kaj la malviva bovo daŭ
 
-gi viandon de bovo kaj en la domo de
+ure muĝis... Ili timis la muĝadon
 
-Eder ili mortigis bovon, jen la problemo. ˆ
-
-Guste en vendredo, en kiu oni ne vendas bovan viandon
-
-kaj la preˆ
-
-gisto malpermesas al ˆciuj manˆ
-
-gi tion.
-
-Okazis, ke la tri amikoj mortigis bovon kaj la malviva bovo da˘
-
-ure muˆ
-
-gis... Ili timis la muˆ
-
-gadon
-
-kaj ne sukcesis haltigi ˆ
-
-gin. Kleber diris, ke eble preˆ
-
-go povus haltigi la muˆ
-
-gadon sed ili neniam sciis
+kaj ne sukcesis haltigi ĝin. Kleber diris, ke eble preĝo povus haltigi la muĝadon sed ili neniam sciis
 
 7.
 
-La Muˆ
-
-gado
+La Muĝado
 
 
-preˆ
+preĝi.
 
-gi.
+Rambo formetis la kapon de la bovo, kaj la muĝado iĝis pli forta. Ili subakvigis la kapon kaj la
 
-Rambo formetis la kapon de la bovo, kaj la muˆ
+muĝado iel daŭ
 
-gado iˆ
+uris same aŭ
 
-gis pli forta. Ili subakvigis la kapon kaj la
+udebla. Senespere, ili tute fermis la domon kaj nur tio ŝajnis nesufiĉa, por
 
-muˆ
+ke aliaj ne aŭ
 
-gado iel da˘
+udus la bovon. Do ili ekfestis per muzikaĵo kaj ludkartado. La muzikaĵo kaj parolego
 
-uris same a˘
+pro ludkartado sonis tiel forte, kiel en neniu antaŭ
 
-udebla. Senespere, ili tute fermis la domon kaj nur tio ˆsajnis nesufiˆca, por
-
-ke aliaj ne a˘
-
-udus la bovon. Do ili ekfestis per muzikaˆo kaj ludkartado. La muzikaˆo kaj parolego
-
-pro ludkartado sonis tiel forte, kiel en neniu anta˘
-
-ua festo en la domo de Eder kaj ili sukcesis nea˘
+ua festo en la domo de Eder kaj ili sukcesis neaŭ
 
 udigi
 
-la bovon, sed anka˘
+la bovon, sed ankaŭ
 
-u malhelpi la homojn en la preˆ
+u malhelpi la homojn en la preĝejo.
 
-gejo.
+Ili antaŭ
 
-Ili anta˘
+usciis pri sia malhelpo kaj decidis, ke ili simple forigus per fivortoj kaj frapoj, se necese, ĉiujn, kiuj venus tien. Tuj Kleber devis iri al la pordo kaj tie estis maljunulo, nura kaj proksima familiano de Eder, kiun Eder kelkfoje aŭ
 
-usciis pri sia malhelpo kaj decidis, ke ili simple forigus per fivortoj kaj frapoj, se necese, ˆciujn, kiuj venus tien. Tuj Kleber devis iri al la pordo kaj tie estis maljunulo, nura kaj proksima familiano de Eder, kiun Eder kelkfoje a˘
+udas. Tie estis la maljunulo kaj aliaj homoj, ĉiuj el la preĝejo.
 
-udas. Tie estis la maljunulo kaj aliaj homoj, ˆciuj el la preˆ
-
-gejo.
-
-Kleber ankora˘
+Kleber ankoraŭ
 
 u ne uzis frapojn, kiam Eder kaj Rambo iris al la enirpordo. Tiam Eder ekvidis la
 
-homojn kaj senmoviˆ
-
-gis. “Al tiuj homoj ne!” li pensis. Tamen la situacio estis tia, ke li pensis “Ne
+homojn kaj senmoviĝis. “Al tiuj homoj ne!” li pensis. Tamen la situacio estis tia, ke li pensis “Ne
 
 devus esti tia, sed jam estas” kaj kune Rambo helpis al Kleber.
 
-Post kelkaj minutoj, oni eniris la domon de Eder kaj tuj poste ˆciuj sciis pri la malviva bovo, kiu da˘
+Post kelkaj minutoj, oni eniris la domon de Eder kaj tuj poste ĉiuj sciis pri la malviva bovo, kiu daŭ
 
-ure muˆ
-
-gis. La preˆ
-
-gado haltis kaj la preˆ
-
-gisto iris tien.
+ure muĝis. La preĝado haltis kaj la preĝisto iris tien.
 
 
-Ciuj atendis agon de la preˆ
+Ciuj atendis agon de la preĝisto, sed li nur staris en la ĉambro, kie estis la bovo. Kelkaj inoj
 
-gisto, sed li nur staris en la ˆcambro, kie estis la bovo. Kelkaj inoj
+komencis preĝi tie kaj peti la preĝiston iel haltigi la muĝadon. Li volis diri sencerte “Jes, mi haltigos
 
-komencis preˆ
+tion”, kiam Bartolomeo, la plej forta sorĉisto de la urbeto diris “Vi ne sukcesos!” kaj tuj ridegis.
 
-gi tie kaj peti la preˆ
-
-giston iel haltigi la muˆ
-
-gadon. Li volis diri sencerte “Jes, mi haltigos
-
-tion”, kiam Bartolomeo, la plej forta sorˆcisto de la urbeto diris “Vi ne sukcesos!” kaj tuj ridegis.
-
-La preˆ
-
-gisto varmiˆ
-
-gis en tiu nokto malvarmeta, li atendis Bartolomeon ridegi. La tempo de atendo
+La preĝisto varmiĝis en tiu nokto malvarmeta, li atendis Bartolomeon ridegi. La tempo de atendo
 
 7.
 
-La Muˆ
-
-gado
+La Muĝado
 
 
-estis sufiˆca por la preˆ
+estis sufiĉa por la preĝisto pensi kaj liaj pensoj feliĉigis lin. Tiam la preĝisto diris “Do haltigu vi
 
-gisto pensi kaj liaj pensoj feliˆcigis lin. Tiam la preˆ
+tiun muĝadon!”. Bartolomeo diris, ke nur post kiam oni havigos al li ilojn por tiu laboro, li povus tion fari, kaj ke la havigo de kelkaj iloj bezonus tagojn, tiam la preĝisto diris “Mi ne haltigos tiun
 
-gisto diris “Do haltigu vi
-
-tiun muˆ
-
-gadon!”. Bartolomeo diris, ke nur post kiam oni havigos al li ilojn por tiu laboro, li povus tion fari, kaj ke la havigo de kelkaj iloj bezonus tagojn, tiam la preˆ
-
-gisto diris “Mi ne haltigos tiun
-
-muˆ
-
-gadon, por ke ˆ
-
-gi memorigu al ˆciuj iri al la preˆ
-
-gejo. La preˆ
-
-gado da˘
+muĝadon, por ke ĝi memorigu al ĉiuj iri al la preĝejo. La preĝado daŭ
 
 uros”.
 
-La preˆ
+La preĝejo iĝis pli plena ol antaŭ
 
-gejo iˆ
-
-gis pli plena ol anta˘
-
-ue kaj la homoj preˆ
-
-gis tiel forte, ke en la preˆ
-
-gejo oni ne povis a˘
+ue kaj la homoj preĝis tiel forte, ke en la preĝejo oni ne povis aŭ
 
 udi
 
-la bovon. Eˆc Eder kaj Bartolomeo estis tie.
+la bovon. Eĉ Eder kaj Bartolomeo estis tie.
 
-La hejmo de Eder restis kun pordoj kaj fenestroj malfermaj. Kleber kaj Rambo ne zorgis fermi la du pordojn kaj la tri fenestrojn al ekstero de la domo. Ili restis en la domo kaj varmiˆ
+La hejmo de Eder restis kun pordoj kaj fenestroj malfermaj. Kleber kaj Rambo ne zorgis fermi la du pordojn kaj la tri fenestrojn al ekstero de la domo. Ili restis en la domo kaj varmiĝis per kuirado
 
-gis per kuirado
+de viando el la bovo. Por la du, la muĝado de la bovo, kies kapo estis nun apud ili en la kuirejo, iĝis
 
-de viando el la bovo. Por la du, la muˆ
+parto de la domo, kiel la pordoj kaj fenestroj mem. Rambo eliris de la domo, rigardis al ĉielo, kaj revenis kun floroj por la bovo. Kiam li donis ilin al la bovo, li ridetis, ĉar la bovo ekmanĝis ilin. Li
 
-gado de la bovo, kies kapo estis nun apud ili en la kuirejo, iˆ
-
-gis
-
-parto de la domo, kiel la pordoj kaj fenestroj mem. Rambo eliris de la domo, rigardis al ˆcielo, kaj revenis kun floroj por la bovo. Kiam li donis ilin al la bovo, li ridetis, ˆcar la bovo ekmanˆ
-
-gis ilin. Li
-
-eˆc ne rimarkis, ke la muˆ
-
-gado finiˆ
-
-gis tiam.
+eĉ ne rimarkis, ke la muĝado finiĝis tiam.
 
 Vortareto:
 
-muˆ
+muĝi bovo-bleki (J.A. n3(94) ); voĉi kiel bovoj (J.A. n2(89) ).
 
-gi bovo-bleki (J.A. n3(94) ); voˆci kiel bovoj (J.A. n2(89) ).
-
-preˆ
-
-gi peti al Dio (K. n177 (2000:3)).
+preĝi peti al Dio (K. n177 (2000:3)).
 
 bovo granda besto, kiu donas al ni lakton kaj viandon.
 
 7.
 
-La Muˆ
-
-gado
+La Muĝado
 
 
-halti ne plu da˘
+halti ne plu daŭ
 
 uri agi, iri ktp
 
 kapo parto de korpo, “o” de “> − >o”.
 
-sorˆ
-
-ci per supernaturaj fortoj ka˘
+sorĉi per supernaturaj fortoj kaŭ
 
 uzi malbonon al iu (J.A. n1(92) ).
 
-Klarigo: Unu fojon jare, je vendredo, homoj de kelkaj landoj ne manˆ
+Klarigo: Unu fojon jare, je vendredo, homoj de kelkaj landoj ne manĝas viandon, ĉefe se ili kredas
 
-gas viandon, ˆcefe se ili kredas
+je Jesuo, aŭ
 
-je Jesuo, a˘
-
-u se ili ne trovas viandon por aˆceti, a˘
+u se ili ne trovas viandon por aĉeti, aŭ
 
 u se, kiel en aliaj tagoj, ili ne havas ion ajn por
 
-manˆ
+manĝi. Estas la tago kiam la katolika religio memoras la morton de Jesuo Kristo. Temas pri Sankta Vendredo.
 
-gi. Estas la tago kiam la katolika religio memoras la morton de Jesuo Kristo. Temas pri Sankta Vendredo.
-
-Pri tiu afero de muˆ
-
-gado, oni diras, ke okazis en mia urbo Torixoréu (MT, Brazilo), anta˘
+Pri tiu afero de muĝado, oni diras, ke okazis en mia urbo Torixoréu (MT, Brazilo), antaŭ
 
 ulonge.
 
-Oni diras, ke preˆ
-
-gisto (ˆcu la germana Padre Carlos?) preˆ
-
-gis, kaj la muˆ
-
-gado ˆcesis.
+Oni diras, ke preĝisto (ĉu la germana Padre Carlos?) preĝis, kaj la muĝado ĉesis.
 
 8. Kiel verki per facila lingvo por Kontakto?
 
-Kiam vi verkas por komencantoj, eble vi pensas: “Mi devas uzi facilan lingvaˆon. Kion mi povas diri per ˆ
+Kiam vi verkas por komencantoj, eble vi pensas: “Mi devas uzi facilan lingvaĵon. Kion mi povas diri per ĝi?” Provu pensi anstataŭ
 
-gi?” Provu pensi anstata˘
+ue: “Mi volas komuniki ion. Kiel mi povas esprimi ĝin
 
-ue: “Mi volas komuniki ion. Kiel mi povas esprimi ˆ
+per facila lingvaĵo?”
 
-gin
-
-per facila lingvaˆ
-
-o?”
-
-Eble vi trovos dum la verkado, ke estas pli facile unue verki la artikolon per normala lingvaˆo kaj poste simpligi ˆ
-
-gin. Anka˘
+Eble vi trovos dum la verkado, ke estas pli facile unue verki la artikolon per normala lingvaĵo kaj poste simpligi ĝin. Ankaŭ
 
 u la redaktoro povas pli facile simpligi vian interesan artikolon, ol aldoni
 
 intereson al facillingva, sed banala artikolo.
 
-Se vi ne sukcesas sufiˆce simpligi la lingvaˆon, tamen sendu vian artikolon!
+Se vi ne sukcesas sufiĉe simpligi la lingvaĵon, tamen sendu vian artikolon!
 
-La redaktoro rezervas al si la rajton la˘
+La redaktoro rezervas al si la rajton laŭ
 
 unecese korekti, mallongigi kaj simpligi artikolojn.
 
@@ -1649,9 +1117,7 @@ Facileco: La facillingvaj artikoloj de Kontakto aperas en du niveloj:
 
 Tre facila: Uzu nur tiujn elementojn de la listo, kiuj aperas grase presitaj, plus tiujn de Aldone.
 
-Se vi deziras uzi alian radikon, necesas klarigi ˆ
-
-gin en la artikolo mem a˘
+Se vi deziras uzi alian radikon, necesas klarigi ĝin en la artikolo mem aŭ
 
 u aldoni piednoton.
 
@@ -1660,27 +1126,23 @@ u aldoni piednoton.
 Kiel verki per facila lingvo por Kontakto?
 
 
-Facila: Vi rajtas uzi ˆciujn elementojn de la listo. Aliajn necesas klarigi.
+Facila: Vi rajtas uzi ĉiujn elementojn de la listo. Aliajn necesas klarigi.
 
-Longeco: Verku ne tro longan artikolon! Prefere ˆ
+Longeco: Verku ne tro longan artikolon! Prefere ĝi ne enhavu pli ol 800 vortojn. Se vi opinias,
 
-gi ne enhavu pli ol 800 vortojn. Se vi opinias,
+ke tio ne sufiĉas, verku pri unu aspekto de via temo pli profunde.
 
-ke tio ne sufiˆcas, verku pri unu aspekto de via temo pli profunde.
-
-Stilo: Uzu simplajn frazstrukturojn kun kutima vortordo. Evitu pezajn kunmetaˆojn. Prefere ne uzu verban substantivon, se eblas uzi verbon anstata˘
+Stilo: Uzu simplajn frazstrukturojn kun kutima vortordo. Evitu pezajn kunmetaĵojn. Prefere ne uzu verban substantivon, se eblas uzi verbon anstataŭ
 
 ue.
 
 Gramatiko: Je la nivelo Facila jam estas uzata la tuta baza gramatiko. Je la nivelo Tre
 
-Facila oni ne uzas la participojn (krom la substantiva finaˆo -anto, necesa en vortoj kiel leganto, prezidanto).
+Facila oni ne uzas la participojn (krom la substantiva finaĵo -anto, necesa en vortoj kiel leganto, prezidanto).
 
-Nomoj: Vi rajtas libere uzi nomojn de landoj, lingvoj, popoloj kaj urboj. Ne Esperantigu propran nomon, sed uzu Esperantan nomon nur se ˆ
+Nomoj: Vi rajtas libere uzi nomojn de landoj, lingvoj, popoloj kaj urboj. Ne Esperantigu propran nomon, sed uzu Esperantan nomon nur se ĝi jam ekzistas! Prefere uzu nacilingvan (latinalfabetan) formon, kaj aldonu inter krampoj la prononcon.
 
-gi jam ekzistas! Prefere uzu nacilingvan (latinalfabetan) formon, kaj aldonu inter krampoj la prononcon.
-
-Aldone uzeblas ˆciuj oficialaj afiksoj, gramatikaj finaˆoj, korelativoj, pronomoj, tag- kaj monat-nomoj, numeraloj, kunmetitaj vortoj formitaj el la listigitaj elementoj kaj la plej konataj mal-longigoj.
+Aldone uzeblas ĉiuj oficialaj afiksoj, gramatikaj finaĵoj, korelativoj, pronomoj, tag- kaj monat-nomoj, numeraloj, kunmetitaj vortoj formitaj el la listigitaj elementoj kaj la plej konataj mal-longigoj.
 
 
 # Document Outline

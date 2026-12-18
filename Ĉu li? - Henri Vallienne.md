@@ -905,7 +905,7 @@ Dudek-sep jarojn antaŭe, en la vespero de 18a No-vembro 1873, granda tumulto re
 
 El la salono, en kiu flamis ĉiuj kandeloj de lustro kaj de kandelabroj, al la manĝoĉambro, kiun tute plenigis tablo kovrita de dudek manĝilaroj, kaj brileganta pro trinkvitraĵoj kaj manĝarĝentiloj, la gepatroj Burdano senĉese klopodis.
 
-Sur elmetilo, en granda ˘ina vazo, vastega blanka bukedo, metita en plenan lumon, altiris la rigardojn, dum
+Sur elmetilo, en granda Ĥina vazo, vastega blanka bukedo, metita en plenan lumon, altiris la rigardojn, dum
 
 ĝi balzamumis per alilandaj parfumoj la supervarmigi-tan atmosferon de la manĝejo.
 
@@ -1217,7 +1217,7 @@ Dum Klotildo, mallarĝe kontaktiĝante kun Leopoldo en la kaleŝo, kiu ilin reko
 
 —Graveda! ŝi estas graveda, li ĝemis. Tio estas neebla; tio ne okazos!
 
-Certe, ĉar depost jam tri monatoj fraŭlino Burdano estis edziniĝinta, Aleksandro pensis, eĉ estis certa, ke la plenumo de la geedziĝo efektiviĝis: sed fine malpreciza dubo, ˛imera espero restis ankoraŭ. Li ne estis revidinta Klotildon depost la terura vespero de la kontrakto, kaj kiam li revis pri ŝi, la aperaĵo, kiu prezentiĝis al lia memoro, havis ĉiam la formon de la gracia kaj ĉasta fraŭlino, kiun li estis koninta. Dum nun li devos intervenigi en siajn revojn voluptajn kaj pasiajn scenojn; li devos anstataŭigi per virino la ensorĉantan virgulinon de la
+Certe, ĉar depost jam tri monatoj fraŭlino Burdano estis edziniĝinta, Aleksandro pensis, eĉ estis certa, ke la plenumo de la geedziĝo efektiviĝis: sed fine malpreciza dubo, ĥimera espero restis ankoraŭ. Li ne estis revidinta Klotildon depost la terura vespero de la kontrakto, kaj kiam li revis pri ŝi, la aperaĵo, kiu prezentiĝis al lia memoro, havis ĉiam la formon de la gracia kaj ĉasta fraŭlino, kiun li estis koninta. Dum nun li devos intervenigi en siajn revojn voluptajn kaj pasiajn scenojn; li devos anstataŭigi per virino la ensorĉantan virgulinon de la
 
 
 gefianĉiĝo, per virino havanta flankojn ŝvelintajn pro patrineco.
@@ -1438,7 +1438,7 @@ Tiu elpensema virino, kiun nenio povis konfuzi, estis malpleniginta unu el tirke
 
 Tiam Leopoldo, trankviligita pri la sorto de la sola infano al li restanta, konsentis surmeti sekajn vestojn.
 
-Dume Maziero, portante aparaton por transfuzio, revenis, akompanata de ˛irurgiisto.
+Dume Maziero, portante aparaton por transfuzio, revenis, akompanata de ĥirurgiisto.
 
 
 La du sciencistoj bezonis unu solan rigardon por konsenti ambaŭ, ke en tiu unika provo troviĝas la sola ŝan-co de savo.
@@ -1449,7 +1449,7 @@ La du sciencistoj bezonis unu solan rigardon por konsenti ambaŭ, ke en tiu unik
 
 Tiu pretendo estis tiel rajtigita, ke la kuracisto faris neniun proteston.
 
-Herbeno levis sian manikon, kaj prezentis sian brakon al la ˛irurgiisto, por ke ĉi tiu povu praktiki la necesan sangeltiron, kiam la operaciisto, mirigita de la seka varmeco de lia haŭto, ekkriis:
+Herbeno levis sian manikon, kaj prezentis sian brakon al la ĥirurgiisto, por ke ĉi tiu povu praktiki la necesan sangeltiron, kiam la operaciisto, mirigita de la seka varmeco de lia haŭto, ekkriis:
 
 —Sed, mia kara sinjoro, vi havas febron!
 
@@ -1476,7 +1476,7 @@ Perforta batalo okazis en la animo de Leopoldo.
 
 Do la forpelita aminduminto redonos la vivon al la perfida virino. Se Klotildo reviviĝos, estos la sango mem de Aleksandro, kiu fluos en ŝiaj vejnoj. Tiam ili ambaŭ fariĝos unu sola karno: ili estos alligitaj unu al la alia per naturaj ligiloj multe pli potencaj al la nenaturaj ĉenoj de la geedzeco. Ne nur Klotildo kaj Leopoldo prenis al Maziero lian socian kaj sentan vivon, sed plie ili ŝtelas parton de lia korpa viveco. Post tiel superega heroeco, ĉu la junaj geedzoj povos rigardi sian amikon kaj samtempe ne ruĝiĝi pro honto? ĉu ili kuraĝos ami ankoraŭ unu la alian? ĉu ilia amo, rajta laŭ la leĝo, ne fariĝos laŭ la naturo adulta amo?
 
-—Nu, sinjoro, decidu vin, ekkriis la ˛irugiisto. ĉiu minuto de prokrasto komprometas la sukceson.
+—Nu, sinjoro, decidu vin, ekkriis la ĥirugiisto. ĉiu minuto de prokrasto komprometas la sukceson.
 
 —Mi divenas la motivon de cia ŝanceliĝo, diris Aleksandro mezavoĉe: sed timu nenion. Nek ci nek cia edzino ŝuldos al mi dankon. Estas mi kontraŭe, kiu pagas ŝuldon.
 
@@ -1491,7 +1491,7 @@ La operacio komencis.
 
 Ju pli la viva likvoro penetris en la vejnojn de la mortantino, des pli ŝiaj vangoj koloriĝis, ŝia pulso viviĝis, ŝia spiro aktiviĝis kaj rapidiĝis. Fine la malsanulino malfermis siajn okulojn; sed ilin ŝi tuje refermis. ĉar en ŝia malfortigita organismo la varma sango de la junulo agis, kvazaŭ ĝi estus ebriiga vino, produktante specon da ebrieco, de kiu devis rezulti la vivo. Post la antaŭa letargia stato postvenos reboniganta dormado: kaj post la vekiĝo aperos la resaniĝo.
 
-—Tio sufiĉas, diris la ˛irurgiisto.
+—Tio sufiĉas, diris la ĥirurgiisto.
 
 Kaj li ĉesigis la operacion, feliĉe por Maziero. ĉar ju pli la viveco alvenis flue en la korpon de Klotildo, des pli la junulo sentis, ke la lia foriras. Kiam la operaciisto estis demetinta la aparaton, la juna kuracisto paliĝis subite kaj preskaŭ svenis. Leopoldo rapidis al li.
 
@@ -1512,14 +1512,14 @@ Malgraŭ lia malfortiĝo, Maziero eksaltis.
 
 Sed en tiu momento, Herbeno estis ekkaptita de tiel perforta tusaro, akompanita de sufoko, ke li diris al la
 
-˛irurgiisto, kiu jam staris sur la sojlo de la pordo, ekeli-ronte:
+ĥirurgiisto, kiu jam staris sur la sojlo de la pordo, ekeli-ronte:
 
 —Vi estas prava, doktoro; mi sentas min malbonfart-anta. Nun, ĉar Klotildo ne estas plu minacita de tuja danĝero, mi obeos vian konsilon. — Josefino, li diris al la servistino, vi starigos liton en la manĝoĉambro. Mi ne volas, ke sinjoro Maziero eliru el mia hejmo, tiel longe kiam iliaj fortoj ne estos plene revenintaj.
 
 Dume Aleksandro, englutinte glaseton da brando, sin levis kaj kondukis al la pordo sian deĵorestron, lin dank-ante. La alkoholo estis vekinta en la nervoj de la studento nenaturan energion, kiu ebligis, ke li aliru kaj eliru tra la ĉambro.
 
 
-Kiam la ˛irurgiisto estis elirinta, li sin direktis al la komoda tirkesto aliformigita en lulilon, kaj longe rigardadis la estaĵeton, kiu kriadis pro malsato. Sed anstataŭ rideti, la rigardo de la junulo fariĝis kontraŭe malbona kaj malama. Kun frunto sulkigita, kun brovoj kuntiritaj, li murmuris mallaŭte:
+Kiam la ĥirurgiisto estis elirinta, li sin direktis al la komoda tirkesto aliformigita en lulilon, kaj longe rigardadis la estaĵeton, kiu kriadis pro malsato. Sed anstataŭ rideti, la rigardo de la junulo fariĝis kontraŭe malbona kaj malama. Kun frunto sulkigita, kun brovoj kuntiritaj, li murmuris mallaŭte:
 
 —Tio estis neutila.
 
@@ -1968,7 +1968,7 @@ Kelkafoje en dimanĉo la bankiero prenis kun si tiujn kvar gehometojn, kaj kun i
 
 Ili eĉ komencis entomologian kolekton, kiu dank’al la inteligenta direktado de l’sciencisto, devis pligrandiĝi de jaro al jaro, kaj fariĝi iam tute rimarkinda.
 
-Por diversigi la studajn plezurojn, Maziero, kiu estis sperta ęmiisto, lokis en la grenejo de la kampodomo malgrandan laboratorion: kaj la infanoj miregis, vidante ęmiajn eksperimentojn, kiuj ŝajnis al ili tiel nekompreneblaj kiel la ĵonglaĵoj de Robert-Houdin.
+Por diversigi la studajn plezurojn, Maziero, kiu estis sperta ĥmiisto, lokis en la grenejo de la kampodomo malgrandan laboratorion: kaj la infanoj miregis, vidante ĥmiajn eksperimentojn, kiuj ŝajnis al ili tiel nekompreneblaj kiel la ĵonglaĵoj de Robert-Houdin.
 
 Kelkaj jaroj pasis ankoraŭ.
 
@@ -3455,7 +3455,7 @@ Efektive la serĉadoj faritaj unuparte de la juĝisto, kaj aliparte de Maziero k
 
 La prepara studado de l’proceso ne povis senfine daŭri. La raporto estis finita. Post la malsukceso de ĉiuj serĉadoj pri la nekonita virino, la espero, ke oni malkovros aliajn dokumentojn, estis nun konsiderinda kiel
 
-˛imeraĵo.
+ĥimeraĵo.
 
 Do Herbeno estis sendita, unue al la porkulpiga tribunalo, kaj poste, post du tagoj, kiam estis alveninta la raporto subskribita de Taburio, al la asizjuĝantaro.
 
@@ -3697,7 +3697,7 @@ de sia animo. Tiam mi ĉeestos, ĉar mi lin retrovos, ĉar mi volas, ke tio okaz
 
 Kaj tiu malfeliĉa knabino, kiun iam la pasio rapidigis pli malsupren ol la malnobleco, ne konsciis, ke per unu sola saltego ŝi altiĝis ĝis la noblegeco.
 
-Pro tio, pikita de sia ˛imero, ŝi instigis sian onklinon, ke ŝi plenumu sian promeson.
+Pro tio, pikita de sia ĥimero, ŝi instigis sian onklinon, ke ŝi plenumu sian promeson.
 
 —Kiam do ni veturos? ŝi ŝin demandis dudekfoje dum la tago.
 
@@ -3875,7 +3875,7 @@ La hotelestro volis fermi la libron, sed Reĝino lin haltigis per mano.
 
 —Post momento, ŝi diris.
 
-Kaj ŝi daŭrigis rigardadi tiujn du nomojn kun la aten-tado de aręologiisto silabanta palimpseston.
+Kaj ŝi daŭrigis rigardadi tiujn du nomojn kun la aten-tado de arĥologiisto silabanta palimpseston.
 
 
 —Rapidu do, Reĝino, diris ŝian onklino: ĉiuj kunmanĝantoj jam sidas ĉe la tablo. ĉu estas do tiel interesplena tiu hotellibro?
@@ -4401,7 +4401,7 @@ Feliĉe, kiel mi jam diris, la fendego estis oblikva. Mia falo aliformiĝis en s
 
 ĉar en tiu momento mi ne havis sufiĉe da spiritĉeesto por atente studadi la tialon de fenomeno.
 
-La krakadoj de l’glaciejo, la muĝadoj de internaj akvo-faletoj, transiris e˛iĝante la grandegan masegon, en kiu mi estis eniĝinta, kaj min surdigis.
+La krakadoj de l’glaciejo, la muĝadoj de internaj akvo-faletoj, transiris eĥiĝante la grandegan masegon, en kiu mi estis eniĝinta, kaj min surdigis.
 
 Subite mia falo haltis. Mi troviĝis baniĝanta en akvo
 
@@ -4610,7 +4610,7 @@ Tial ke, laŭ leĝa vidpunkto, la edzo de Beatrico estas malviva, la homo, kiu p
 
 —Kaj se vere la personeco de Petro ne konfuziĝas kun la personeco de Fernando, diris Reĝino por konkludi; se la rakonto, kiun li faris, estas vera laŭ ĉiuj ĝiaj detaloj, tiu aminda junulo ŝajnas tre dolĉa, tre amindumanta. Mi estas certa, ke li min feliĉigos. Mi kredas, ke mi amos lin; eĉ mi sentas, ke mi jam lin amas.
 
-Reale la junulino ne vidis tre klare tion, kio okazis en la fundo de ŝia animo. La iom sofisma rezono, kiu ŝin alkondukis al tiu duobla konkludo, nome: akcepti la eblecon de edziniĝo kun la viro, kiun ŝi kredis esti ŝia iama amanto, sed kiu tamen povus esti por ŝi nur fremdulo, tiu rezono celis nur unu celon: liveri al ŝiaj sentoj la sankcion de konfesebla motivo. ŝi tiel ofte jam estis redirinta tiujn du nomojn: Herbeno, Fradeko, ke tiuj vortoj fariĝis por fraŭlino Kolardo nur bruo, havanta nenian precizan signifon. La sola impresa vere klara, kiu eliris el tiuąoso estis ĉiam impreso pri Fernando retrovita, reakirita, refariĝinta tia, kia li estis en la matenruĝo de iliaj amrilatoj. ŝi povos fariĝi la edzino de Fradeko; reale kun la sola Fernando ŝi edziniĝos.
+Reale la junulino ne vidis tre klare tion, kio okazis en la fundo de ŝia animo. La iom sofisma rezono, kiu ŝin alkondukis al tiu duobla konkludo, nome: akcepti la eblecon de edziniĝo kun la viro, kiun ŝi kredis esti ŝia iama amanto, sed kiu tamen povus esti por ŝi nur fremdulo, tiu rezono celis nur unu celon: liveri al ŝiaj sentoj la sankcion de konfesebla motivo. ŝi tiel ofte jam estis redirinta tiujn du nomojn: Herbeno, Fradeko, ke tiuj vortoj fariĝis por fraŭlino Kolardo nur bruo, havanta nenian precizan signifon. La sola impresa vere klara, kiu eliris el tiuĥoso estis ĉiam impreso pri Fernando retrovita, reakirita, refariĝinta tia, kia li estis en la matenruĝo de iliaj amrilatoj. ŝi povos fariĝi la edzino de Fradeko; reale kun la sola Fernando ŝi edziniĝos.
 
 Dum longa tempo ankoraŭ la junulino sin enabismigis en siajn pensojn, ne malkovrante alian novan eblecon de konkludo.
 
@@ -4888,7 +4888,7 @@ Poste la junulino eliris el la dormoĉambro de Maziero kaj resupreniris al sia a
 
 La morgaŭon, kvankam Maziero sentis sin ankoraŭ iom rompita, li tamen estis tute resanigita el sia terura inkubsonĝo.
 
-Li diris al sia meąnikisto, ke li preparu la aŭtomobilon.
+Li diris al sia meĥnikisto, ke li preparu la aŭtomobilon.
 
 —Al hospitalo Necker, li ordonis.
 
@@ -5149,7 +5149,7 @@ Ha! sinjoro, li min malheredis ĝis la plej eta monero, kaj Petron, tiun kanajlo
 
 Maziero, kiu ne povis aŭdi tiun cinikan rakonton, kaj samtempe ne grimaci pro naŭzo, havis nevolan rideton, aŭdante tiun konkludon.
 
-—Tio vin ridigas, sinjoro, respondis acidtone la maljuna kamparano, sed min ne. Tamen mi uzis ĉiuspecajn antaŭzorgojn. Tial ke mi timis tion, kio okazis, mi zorgis enŝipigi mian filon al lando perdita, tre malproksima, apud ˘inujo. Mi esperis, ke, ne lin vidante, mia onklo lin forgesos. Sed ĉu tio utilis al mi? Ne. Ili inter si kores-pondadis. Mi eĉ kredas, ke tiu ekzilo havis nur kiel rezultaton plirapidigi la katastrofon. Petro rakontis al la maljunulaĉo aron da fantaziaĵoj, kiuj malordigis lian cerbon. Tia estas la uzado, kiun tiu malgranda monstro sciis fari je la instruado, kiun mi donis al li. Fine la konsekvenco de tiu afero estis jena: por ke mia filo faru tiun vojaĝon, mi elspezis nekredindan monsumon: jen estas ĉio, kion ĝi al mi gajnigis. Pro tio, kiam li revenis el sia sovaĝula lando, por enkasigi la multnombrajn ormonerojn, kiujn li ŝtelis de mi, mi diris al tiu serpento, kiun mi estis varmiginta sur mia brusto: ”Foriru; neniam mi cin revidu!” En mia loko, kiamaniere vi estus aginta?
+—Tio vin ridigas, sinjoro, respondis acidtone la maljuna kamparano, sed min ne. Tamen mi uzis ĉiuspecajn antaŭzorgojn. Tial ke mi timis tion, kio okazis, mi zorgis enŝipigi mian filon al lando perdita, tre malproksima, apud Ĥinujo. Mi esperis, ke, ne lin vidante, mia onklo lin forgesos. Sed ĉu tio utilis al mi? Ne. Ili inter si kores-pondadis. Mi eĉ kredas, ke tiu ekzilo havis nur kiel rezultaton plirapidigi la katastrofon. Petro rakontis al la maljunulaĉo aron da fantaziaĵoj, kiuj malordigis lian cerbon. Tia estas la uzado, kiun tiu malgranda monstro sciis fari je la instruado, kiun mi donis al li. Fine la konsekvenco de tiu afero estis jena: por ke mia filo faru tiun vojaĝon, mi elspezis nekredindan monsumon: jen estas ĉio, kion ĝi al mi gajnigis. Pro tio, kiam li revenis el sia sovaĝula lando, por enkasigi la multnombrajn ormonerojn, kiujn li ŝtelis de mi, mi diris al tiu serpento, kiun mi estis varmiginta sur mia brusto: ”Foriru; neniam mi cin revidu!” En mia loko, kiamaniere vi estus aginta?
 
 —Ne sammaniere, mi vin certigas.
 
@@ -6430,9 +6430,7 @@ Unua Reĝino ekparolis.
 
 Reĝino komprenis, ke ŝi estas pereonta.
 
-Efektive morgaŭ la bankiero, kiu estas tre sperta ę-
-
-miisto, malkovros la ĉeeston de l’arseniko. Tiam ŝin minacos la asizjuĝantaro kaj la ĝismorta malliberejo. La juna virino ne ŝanceliĝis eĉ unu sekundon.
+Efektive morgaŭ la bankiero, kiu estas tre sperta ĥmiisto, malkovros la ĉeeston de l’arseniko. Tiam ŝin minacos la asizjuĝantaro kaj la ĝismorta malliberejo. La juna virino ne ŝanceliĝis eĉ unu sekundon.
 
 —Nu, ŝi pensis, mi estas ankoraŭ venkita de l’fatalo.
 
@@ -6666,7 +6664,7 @@ Kvankam Maziero havis la titolon de doktoro, tamen, tial ke li ne kutime kuracis
 
 Kiam ĉi tiu medicinisto estis alveninta kaj ekzameninta la malsanulinon:
 
-—Ho! ho! mia kara kolego, li diris aparte al Maziero, ŝajnas al mi, ke ni troviĝas antaŭ kazo de ˛olero.
+—Ho! ho! mia kara kolego, li diris aparte al Maziero, ŝajnas al mi, ke ni troviĝas antaŭ kazo de ĥolero.
 
 
 —Tia estas mia opinio, respondis la bankiero, kiun feliĉigis tiu eraro de diagnozo: ĉar dank’al ĝi li povos pli facile kaŝi al la publiko kaj eĉ al Fradeko la misteran kaŭzon de tiu intima dramo.
@@ -6741,7 +6739,7 @@ Freneza pro malespero, ne prenante eĉ tempon sufiĉan por surmeti sian ĉapelon
 
 Ho ve! la malfeliĉulo amis ankoraŭ la virinon, kiu en lia malĝoja ekzistado malfermis por li pordon al feliĉe-co: kaj li sin kulpigis, ke li kaŭzis al Reĝino neutilan suferon, ŝin senkompate forĵetante for de si la antaŭtagon de la tago, en kiu ŝi devis esti atakita de tiel timinda malsano.
 
-ĉar Fradeko ne ankoraŭ konis la veron pri la naturo de l’akcidento okazinta al lia edzino. Same kiel la cetero de l’publiko, li kredis, ke ŝi estis havinta simplan atakon de ˛olero.
+ĉar Fradeko ne ankoraŭ konis la veron pri la naturo de l’akcidento okazinta al lia edzino. Same kiel la cetero de l’publiko, li kredis, ke ŝi estis havinta simplan atakon de ĥolero.
 
 La bankiero, reenirinte hejmen nur depost unu momento, ekaltabliĝis:
 
@@ -7204,7 +7202,7 @@ Mi agis same, kiel faris Reĝino; mi miavice demandis sinjoron ĵakemaro, tial k
 
 —Sed tiam, se via hipotezo estas ĝusta, rimarkigis Klozelo, oni estus pravigita, sin demandante, ĉu la akcidento en la glaciejo estas vere kaŭzita de la sola hazardo.
 
-—Vi iras tro malproksimen, respondis Maziero. Mia baptofilo povis ekkapti la paperojn de Fradeko, nur kiam ĉi tiu estus malviva aŭ kredita malviva. Sed estas evidente, ke la du turistoj falis ambaŭ en la fendegon, kaj ke ambaŭ devis la vivon al vera miraklo. Kia ajn estu lia inteligenteco, homo ne povas intervenigi en siajn projektojn al estonteco tiel nekredindan hazardon. Ne: Herbenon favoris cirkonstancoj, kiujn li tre lerte sciis utiligi. Sed ni ne devas vidi en tiu katastrofo planon ma˛iavele elpensitan.
+—Vi iras tro malproksimen, respondis Maziero. Mia baptofilo povis ekkapti la paperojn de Fradeko, nur kiam ĉi tiu estus malviva aŭ kredita malviva. Sed estas evidente, ke la du turistoj falis ambaŭ en la fendegon, kaj ke ambaŭ devis la vivon al vera miraklo. Kia ajn estu lia inteligenteco, homo ne povas intervenigi en siajn projektojn al estonteco tiel nekredindan hazardon. Ne: Herbenon favoris cirkonstancoj, kiujn li tre lerte sciis utiligi. Sed ni ne devas vidi en tiu katastrofo planon maĥiavele elpensitan.
 
 —Tio, kio min plej mirigas, ne estas tiu anstataŭigo de civila etato, ĉar verdire ĝi estas tre klarigebla, sed la maniero vere supera, per kiu nia amiko sciis eniri en la haŭton de sia nova personeco. Oni ne povas nei, ke en tiu premeganta rolo Herbeno neniam montris iun ŝanceliĝon.
 
@@ -7273,7 +7271,7 @@ Dum Maziero faris al siaj amikoj la gravan rekomendon pli supre diritan, Petro e
 La vespermanĝo estis tre gaja. Oni faris neniun aludon al la mireganta letero ĵus ricevita: kaj dum la tuta vespero, la interparolado temiĝis nur pri la naturaj aŭ
 
 
-aręologiaj kuriozaĵoj, vizititaj de geturistoj, dum ilia ekskurso.
+arĥologiaj kuriozaĵoj, vizititaj de geturistoj, dum ilia ekskurso.
 
 Je la deka, Beatrico sin levis por eliri.
 
@@ -7493,7 +7491,7 @@ Dum kelke da tempo nenio diveniĝis.
 
 Certe la bonaj amikinoj de sinjorino Herbeno estis iom mirigitaj, eksciante, ke Fradeko venas loĝi en la sama domo, kiel sia bokuzino. Ili suspektis amintrigon, kiun la simileco de Petro kun Fernando preskaŭ pravigis.
 
-Por esti plene sciigitaj pri tiu punkto, ili penadis trovi pretekstojn, kiuj al ili igus eblaj vizitojn al sinjorino Herbeno en ĉiuj momentoj de l’tago kaj eĉ de l’vespero. Inter ili kelkaj puŝis la scivolon ĝis maldiskreteco, kaj obstine faris al ŝi societon ĝis horo tre nokta. Sed ili ne sukcesis en siaj entreprenoj. ĉar Petro, kiu estis lerta en meąnikaĵoj, elpensis plenan sistemon de elektraj sonoriloj provizitaj je interrompiloj: kaj li penetris en la dormoĉambron de la juna virino, nur kiam ĉi tiu lin avertis, ke la loko estas libera.
+Por esti plene sciigitaj pri tiu punkto, ili penadis trovi pretekstojn, kiuj al ili igus eblaj vizitojn al sinjorino Herbeno en ĉiuj momentoj de l’tago kaj eĉ de l’vespero. Inter ili kelkaj puŝis la scivolon ĝis maldiskreteco, kaj obstine faris al ŝi societon ĝis horo tre nokta. Sed ili ne sukcesis en siaj entreprenoj. ĉar Petro, kiu estis lerta en meĥnikaĵoj, elpensis plenan sistemon de elektraj sonoriloj provizitaj je interrompiloj: kaj li penetris en la dormoĉambron de la juna virino, nur kiam ĉi tiu lin avertis, ke la loko estas libera.
 
 En komenco, tiu ludo por geamantoj ilin ambaŭ amuzis: sed post kelke da tempo ilin lacigis tiu ĝeno, kiun ili vole altrudis al si; kaj ili metis iom malpli da singardo en siaj amrilatoj.
 
@@ -7745,7 +7743,7 @@ Dum la vojiro, la bankiero diris al sia kunulo:
 —ĉiam mi suspektis Reĝinon, ke ŝi estas tiu mistera virino, kiun mia kompatinda Fernando neniam volis perfidi. Mi estas certa, ke tiu letero enhavas klarigon pri la enigmo, kiu kondamnigis tiun malfeliĉan infanon. ŝajnas al mi, ke la aŭtomobilo marŝas tiel malrapide kiel
 
 
-testudo, tiel forte mi deziras scii. — Iru do pli rapide, li diris al la meąnikisto.
+testudo, tiel forte mi deziras scii. — Iru do pli rapide, li diris al la meĥnikisto.
 
 —Neeble, sinjoro; mi havus protokolon pro troo da rapideco.
 
@@ -8535,7 +8533,7 @@ Tiam, salutinte, Eduardo kaj Maziero siavice eliris.
 —Mi estis propononta al vi la samon, respondis la advokato.
 
 
-Dum kelka tempo la du homoj marŝis silente unu apud alia. La pensoj, kiuj ilin okupis, estis tiel konfuzaj kaj malprecizaj, ke el tiuąoso povis eliri neniu klara ideo esprimebla de parolo.
+Dum kelka tempo la du homoj marŝis silente unu apud alia. La pensoj, kiuj ilin okupis, estis tiel konfuzaj kaj malprecizaj, ke el tiuĥoso povis eliri neniu klara ideo esprimebla de parolo.
 
 Fine Eduardo diris:
 
@@ -9230,7 +9228,7 @@ Tamen mi ne kaŝos, ke ofte min tentis deziro; ĝi estis, fini tiun senĉesan tu
 
 La maljunulo sin levis, malfermis ŝrankon, el ĝi eltiris malgrandan boteleton duonplenan je kristala pulvoro.
 
-—Vi vidas tiun alkaloidon, li diris: ĝi estas cin˛onami-no, la plej agema veneno, kiun ĝis nun malkovris ęmio, pli fulmofrapanta eĉ ol cianacido. Ofte kiam mi eliris el tiuj doloregaj inkubsonĝoj, kiuj min rompis, mi estis tentita preni maseton el tiu pulvoro kaj ĝin meti sur mian langon. Post tri sekundoj mi ne estus plu suferinta.
+—Vi vidas tiun alkaloidon, li diris: ĝi estas cinĥonami-no, la plej agema veneno, kiun ĝis nun malkovris ĥmio, pli fulmofrapanta eĉ ol cianacido. Ofte kiam mi eliris el tiuj doloregaj inkubsonĝoj, kiuj min rompis, mi estis tentita preni maseton el tiu pulvoro kaj ĝin meti sur mian langon. Post tri sekundoj mi ne estus plu suferinta.
 
 La liberigo troviĝis en tiu boteleto; mi ĝin tenis en mia mano. Tamen mi ĉiam kontraŭstaris; kaj mi vivis.
 
@@ -9338,7 +9336,7 @@ Por prepari la malfeliĉulinon al la bato, kiu ŝin frapos ankoraŭ tiel kruele,
 
 Baptisto eniris rapide, tenante en mano koverton.
 
-—Apenaŭ vi estis elirinta, li diris al Herbeno, kiam komisiisto alportis tiun leteron. Mi aŭdis la adreson, kiun vi diris al la meąnikisto. Do mi sciis en kiu loko mi vin trovos. Supozante, ke eble tiu letero estas urĝa, mi uzis kaleŝon kaj rapide alportis ĉi tie tiun senditaĵon.
+—Apenaŭ vi estis elirinta, li diris al Herbeno, kiam komisiisto alportis tiun leteron. Mi aŭdis la adreson, kiun vi diris al la meĥnikisto. Do mi sciis en kiu loko mi vin trovos. Supozante, ke eble tiu letero estas urĝa, mi uzis kaleŝon kaj rapide alportis ĉi tie tiun senditaĵon.
 
 
 —Vi estis prava, respondis Maziero.
@@ -9387,7 +9385,7 @@ Antaŭ kvin minutoj sinjorino Herbeno povis apenaŭ sin treni el sia kanapo al s
 
 Vidante tiun pruvon de amo al lia konkuranto, Herbeno sentis, ke lia koro kuntiriĝas. Tamen Beatrico lin dankis per rigardo, en kiu la junulo vidis admiron tian, ke li ne havis motivojn por bedaŭri sian oferon. Li komprenis, ke, se okaze li estus montrinta alian sintenadon, la tuta amemo, kiun la juna virino sentis al li, estus dro-ninta en malestimon.
 
-Maziero ordonis al sia meąnikisto, ke li veturu kiel eble plej rapide, kiam eĉ li devus riski protokolon pro troo da rapideco.
+Maziero ordonis al sia meĥnikisto, ke li veturu kiel eble plej rapide, kiam eĉ li devus riski protokolon pro troo da rapideco.
 
 Post kvin minutoj sinjorino Herbeno kaj ŝiaj du kunuloj elkalesiĝis antaŭ la hotelo, en kiu loĝis Petro.
 
@@ -9491,7 +9489,7 @@ uste se Fernando povus vidi tion, kio agitiĝas en la koro de Beatrico, li havus
 
 Certe la juna virino sin sentis profunde kortuŝita, vidante, ke Petro sanŝancele oferas al ŝi sian vivon, por ke ŝi estu feliĉa. Tia sindono ŝajnis tiel superega, ke ŝi povis
 
-ĝmpari nur kun la sindono de Herbeno oferanta sian amon por savi sian konkuranton. Unu fojon plie tiuj du kavaliraj agoj igis la du junulojn egalaj antaŭ ßiaj okuloj: kaj ŝia sendecideco persistis.
+ĝmpari nur kun la sindono de Herbeno oferanta sian amon por savi sian konkuranton. Unu fojon plie tiuj du kavaliraj agoj igis la du junulojn egalaj antaŭ ŝiaj okuloj: kaj ŝia sendecideco persistis.
 
 Sed la ĵaluzeco detruas la rektecon de l’juĝeco. Post kiam Fernando estis farinta longan vojiron sur la stratoj, por kvietigi per laciga marŝado siajn ekscititajn nervojn, li revenis profunde ĉagrena al la Maziera hotelo.
 
@@ -9546,7 +9544,7 @@ Tamen la tago fluis, poste la nokto, kaj poste la sekvanta tago. La pliboniĝo a
 
 prezenti certan prognozon: Beatrico resaniĝos. La resaniĝado estos longa, tre longa, daŭros kelkajn monatojn: sed de nun la scienco povas liveri tiun certigan konkludon: sinjorino Herbeno estas savita.
 
-Sed tiam okazis fenomeno, kiu miriĝis ĉiujn ĉeestantojn. Beatrico ne povis elparoli unu vorton: tamen ßia inteligenteco ne estis malvigla. La okuloj de la reviviĝantino brilis kontraŭe laŭ heleco, kiu havis nenian febran karakteron. Sed la juna virino daŭre sin enfermis en absolutan mutecon, kaj povis komprenigi sian penson nur per signoj akompanitaj de malprecize elparolitaj ekkrie-toj.
+Sed tiam okazis fenomeno, kiu miriĝis ĉiujn ĉeestantojn. Beatrico ne povis elparoli unu vorton: tamen ŝia inteligenteco ne estis malvigla. La okuloj de la reviviĝantino brilis kontraŭe laŭ heleco, kiu havis nenian febran karakteron. Sed la juna virino daŭre sin enfermis en absolutan mutecon, kaj povis komprenigi sian penson nur per signoj akompanitaj de malprecize elparolitaj ekkrie-toj.
 
 Tial ke la kuracistoj certigis, ke pura aero pliakcelos la resaniĝon, Maziero decidis, ke li kondukos sinjorinon Herbeno al Vaucresson.
 
@@ -9577,7 +9575,7 @@ Tiufoje sento de teruro ekokupis la animon de la junulo. Maziero estis prava: la
 
 Tamen Beatrico daŭriĝis sian ideon.
 
-—Kial oni ŝanĝis la ĝardenon? ßi demandis. Mi ne ĝin rekonas plu.
+—Kial oni ŝanĝis la ĝardenon? ŝi demandis. Mi ne ĝin rekonas plu.
 
 —Mi ĉiam vidis ĝin tia, kia ĝi estas.
 
@@ -9585,7 +9583,7 @@ Tamen Beatrico daŭriĝis sian ideon.
 
 En tiu momento papilio haltis apud la juna virino sur flordensejo.
 
-—Ho! kia bela maąono, ŝi ekkriis manplaŭdante.
+—Ho! kia bela maĥono, ŝi ekkriis manplaŭdante.
 
 Aŭskultu min, Fernaĉjo mia, ci estus tre afabla, se ci dirus al Filipo, ke li alportu mian reton.
 
@@ -9671,7 +9669,7 @@ Nur ŝi estas premegata de amnezio.
 
 Tial ke ambaŭ fratoj rigardis la doktoron per demandanta okulo, ĉi tiu daŭriĝis:
 
-—Tiu te˛nika vorto signifas: perdo de memoreco.
+—Tiu teĥnika vorto signifas: perdo de memoreco.
 
 Kiam komencis la resaniĝo, la amnezio unue estis tuta. Revenante al vivo, Beatrico memoris nenion, absolute nenion. ŝi troviĝis en la situacio de novnaskito; kiel
 
@@ -9715,7 +9713,7 @@ Kredeble la cerba stato de sinjorino Herbeno estas definitiva kaj ne kuracebla. 
 
 malfeliĉa Fradeko sentis, ke lia amatino estas por li pli plene malviva, ol se ŝi estus reale kuŝanta en tombo.
 
-Unu sola afero restis por esti farita: li eliros kun sia filo, li forlasos tiun familion, kiu estas la lia, sed en kiun li penetris uzurpule, semante ruinojn sub siaj paŝoj, ßtelante al sia frato lian feliĉecon, ŝtelante al sia bofratino pecon de ŝia vivo, pecon tiel plene perditan, ke la kompatinda virino estas nun preskaŭ certa, ke neniam ŝi ĝin retrovos.
+Unu sola afero restis por esti farita: li eliros kun sia filo, li forlasos tiun familion, kiu estas la lia, sed en kiun li penetris uzurpule, semante ruinojn sub siaj paŝoj, ŝtelante al sia frato lian feliĉecon, ŝtelante al sia bofratino pecon de ŝia vivo, pecon tiel plene perditan, ke la kompatinda virino estas nun preskaŭ certa, ke neniam ŝi ĝin retrovos.
 
 La morgaŭon, Fradeko konigis al Fernando sian determinon.
 
@@ -9784,7 +9782,7 @@ Kaj dum la malfeliĉa patrino aŭdigis siajn plendadojn, Fernando, helpite de Be
 
 Kaj funkciiginte la motoron, la junulo plioftigis la elektrajn fajrerojn por plirapidigi la eksplodojn. Tiam la veturilo ruliĝis kun rapideco de vagonaro, kaj post dek minutoj eniris en la korton de la kampodomo loĝita de l’bankiero.
 
-Ekzameninte la malgrandan vunditon, Maziero konstatis, ke la sveno estis kaŭzita de cerba enfrapo. Dum la infano estis perforte antaŭenĵetita, lia kapo frapiĝis sur ŝtono: tion pruvis larĝa sangoplena e˛imozo, kiu troviĝis sur la bazo mem de l’okcipitosto.
+Ekzameninte la malgrandan vunditon, Maziero konstatis, ke la sveno estis kaŭzita de cerba enfrapo. Dum la infano estis perforte antaŭenĵetita, lia kapo frapiĝis sur ŝtono: tion pruvis larĝa sangoplena eĥimozo, kiu troviĝis sur la bazo mem de l’okcipitosto.
 
 —Tio ne pligraviĝos, li diris. Kredeble la svenado daŭros dum kelke da tempo ankoraŭ; sed mi konstatas nenian lezaĵon; sekve nenia akcidento estas timinda.
 
@@ -9937,7 +9935,7 @@ Kiam dum la vespero la bankiero revenis Vaucresson’o, la unua homo, kiun li re
 
 —La afero estas tre facila. Morgaŭ mi lin alkondukos al vi.
 
-La morgaŭon, la aŭtomobilo de l’bankiero veturigis Vaucresson’on Fradekon kaj lian filon, akompanitajn de Maziero kaj de Fernando. Sed la meąnikisto, kiu ricevis specialajn ordonojn, anstataŭ eniri en la korton de la kampodomo, sin direktis al arbareto, en kies internon li kaŝis sian veturilon.
+La morgaŭon, la aŭtomobilo de l’bankiero veturigis Vaucresson’on Fradekon kaj lian filon, akompanitajn de Maziero kaj de Fernando. Sed la meĥnikisto, kiu ricevis specialajn ordonojn, anstataŭ eniri en la korton de la kampodomo, sin direktis al arbareto, en kies internon li kaŝis sian veturilon.
 
 La bankiero, Herbeno kaj Maŭrico solaj elkaleŝiĝis.
 
@@ -10026,7 +10024,7 @@ Dum lia tuta vivado, la koro de Fernando estis vera pendolo, balanciĝanta el un
 
 sinjorino Herbeno, la junulo volis rompi kun sia amatino ĉiujn amrilatojn, li tion faris, ne tial ke li ne ŝin amis plu, sed tial ke li komprenis, ke la situacio, en kiu ili ambaŭ troviĝas, estas vera senelirejo, kaj ke li ne havas rajton preni ŝian vivon, ne povante interŝanĝe doni al ŝi la sian.
 
-Tiam alvenis la fatala juĝa eraro, kiu lin sendis al la punlaborejo. Sentante, ke li estas envolvita en reto de ŝajnaj pruvoj, kiujn li estas nekapabla rompi, antaŭvidante la neeviteblan kondamnon, li volis almenaŭ, antaŭ kiam li veturos al Noumea, kunporti la amemon kaj la estimon de siaj familianoj; kaj li komprenis, ke tio estas malfacila, eĉ tute neebla, se liaj amrilatoj kun Reĝino estas konataj. Tial ke sian viziton li faris al la junulino dum la posttagmezo; tial ke la akcidento de la pontego okazis dum la vespero, ekzistis inter tiuj du fariĝoj neniu ebla rilato: kaj li sin enfermis en sovaĝan silentiĝon, ĉar konfeso ne povis liveri la alibi’on, kiun li bezonis. Pro tio, ne nur li ne riproĉis Reĝinon pro ŝia sintenado kaj ŝia muteco, sed kontraŭe li ŝin gratulis funde de sia koro pro ßia diskreteco: en tiu epoko, konfeso devenanta de ŝi estus ŝajninta al li vera perfido. Certe pli poste, kiam li povis sin kvietigi, kiam la trankvileco, kiun li ĝuis ĉe sinjoro Morno, ebligis, ke li pripensu, li komprenis, ke li eraris, kaj ke tia konfeso estus havinta kontraŭe ĉefan gravecon, ebligante iom malsimplan kaj iom subtilan
+Tiam alvenis la fatala juĝa eraro, kiu lin sendis al la punlaborejo. Sentante, ke li estas envolvita en reto de ŝajnaj pruvoj, kiujn li estas nekapabla rompi, antaŭvidante la neeviteblan kondamnon, li volis almenaŭ, antaŭ kiam li veturos al Noumea, kunporti la amemon kaj la estimon de siaj familianoj; kaj li komprenis, ke tio estas malfacila, eĉ tute neebla, se liaj amrilatoj kun Reĝino estas konataj. Tial ke sian viziton li faris al la junulino dum la posttagmezo; tial ke la akcidento de la pontego okazis dum la vespero, ekzistis inter tiuj du fariĝoj neniu ebla rilato: kaj li sin enfermis en sovaĝan silentiĝon, ĉar konfeso ne povis liveri la alibi’on, kiun li bezonis. Pro tio, ne nur li ne riproĉis Reĝinon pro ŝia sintenado kaj ŝia muteco, sed kontraŭe li ŝin gratulis funde de sia koro pro ŝia diskreteco: en tiu epoko, konfeso devenanta de ŝi estus ŝajninta al li vera perfido. Certe pli poste, kiam li povis sin kvietigi, kiam la trankvileco, kiun li ĝuis ĉe sinjoro Morno, ebligis, ke li pripensu, li komprenis, ke li eraris, kaj ke tia konfeso estus havinta kontraŭe ĉefan gravecon, ebligante iom malsimplan kaj iom subtilan
 
 
 kalkulon, kiu laŭ ia grado povis egalvalori pruvitan alibi’on. Tamen li ne povis kulpigi la junulinon, ke ŝi ne pensis al tiu kalkulo, dum li mem, kiu estis la precipa interesito, ne suspektis ĝian gravecon. Sed kontraŭe li devis sin danki, tial ke, antaŭ kiam ŝi malaperos, ŝi skribis en letero la detalitan historion de plenumitaj fariĝoj; ĉar estis la malkovro de tiu dokumento tio, kio ŝin reveniĝis. Tamen li mallaŭte al si konfesis, ke li ludas danĝeroplenan ludon; se li povas prezenti kiel pruvon de sia senkulpeco nur tiujn iom abstraktajn konsiderojn, tial ke la rezultato dependos de la maniero, per kiu la juĝisto bonvolos ilin interpreti, li sentis, ke nenio estas pli necerta ol lia malkondamno. Jen estas, kial li ŝanceliĝis dum ses monatoj. Reale li ŝuldis sian delinitivan liberiĝon nur al la ĉeesto de sia frato, kiu, rakontante sian draman intervidiĝon kun Sedilo, metis la aferon sur ĝian veran lokon. Sed al kiu li ŝuldis tiun ĉeeston de Petro? Al Reĝino. ĉu ne estas ŝi tiu, kiu eksciante, ke troviĝas en Svisujo la viro, kiun ŝi kredis esti ŝia amato, alkuris por lin savi? Se ŝi ne estus sin intermetinta, Fradeko estus mortinta en la Rhona glaciejo: kaj la mistero, kiu envolvis la kondamnon de Fernando, neniam estus klarigita.
@@ -10069,7 +10067,7 @@ Do kiam la bankiero al li certigis, ke, dank’al la ekskuo sentita pro la aŭto
 
 Reĝino estis malaperinta, lasinte neniun postsignon, kiu ebligas sin retrovi. ĉu ŝi estis vivanta, aŭ ne? Kaj se ŝi ekzistas ankoraŭ, en kiu loko ŝi sin kaŝas?
 
-Fernando sin turnis al agentejo por informoj: pli ol unu fojon li estis havinta okazon multe ßati la vere eksterordinaran sagacecon de la direktanto de tiu firmo. Li do diris, montrante fotografaĵon de la juna virino:
+Fernando sin turnis al agentejo por informoj: pli ol unu fojon li estis havinta okazon multe ŝati la vere eksterordinaran sagacecon de la direktanto de tiu firmo. Li do diris, montrante fotografaĵon de la juna virino:
 
 —La persono, kies portreton vi vidas, konas nur sian patran lingvon: do estas malmulte konjekteble, ke ŝi rifuĝis en eksteran landon. Sed ekzistas en Francujo tri-dekses mil komunumoj. Kopiigu tiun portreton laŭ tri-dekses mil ekzempleroj; sendu provaĵon al ĉiuj urbe-stroj; promesu bonan rekompenson al tiu, kiu liveros precizan informon: kaj estus strange, se per tia rimedo vi ne sukcesus ŝin retrovi.
 
@@ -10078,7 +10076,7 @@ Fernando rezonis ĝuste; ĉar post unu monato li ricevis de la agentejo la jenan
 —La persono, kiun vi serĉas, sin nomigas sinjorino Gustavio, kaj loĝas en Tarbes, straton des Grands-Fosses (de grandaj fosaĵoj).
 
 
-Kiam Reĝino forkuris sen espero al reveno, ßi volis meti inter si kaj tiuj, kiujn ŝi forlasis, kiel eble plej grandan interspacon; kaj ŝi haltis nur, kiam haltis la vagonaro, kiu ŝin veturigis; tio estas, kiam ĝi ne povis ruliĝi pli malproksimen, tial ke mankis la fera vojo. Tiu loko no-miĝis Tarbes; kaj ŝi restis en Tarbes: ĉar por malrapide agonii, ĉu la loko elektita havis gravecon? Tiam ŝi sin nomigis sinjorino Gustavio, memore de la nomo, kiun laŭ ŝia hipotezo Fernando elektis, kiam li forkuris for de Noumea.
+Kiam Reĝino forkuris sen espero al reveno, ŝi volis meti inter si kaj tiuj, kiujn ŝi forlasis, kiel eble plej grandan interspacon; kaj ŝi haltis nur, kiam haltis la vagonaro, kiu ŝin veturigis; tio estas, kiam ĝi ne povis ruliĝi pli malproksimen, tial ke mankis la fera vojo. Tiu loko no-miĝis Tarbes; kaj ŝi restis en Tarbes: ĉar por malrapide agonii, ĉu la loko elektita havis gravecon? Tiam ŝi sin nomigis sinjorino Gustavio, memore de la nomo, kiun laŭ ŝia hipotezo Fernando elektis, kiam li forkuris for de Noumea.
 
 Kiam Herbeno sonoris ĉe ŝia pordo, Reĝino malfermis mem; ĉar pro la malgrandeco de sia posedaĵo ŝi havis nur mastrumulinon, kiu venis matene por fari la tro lacigajn laborojn. Rekonante sian edzon, kredante unue, ke li venas por sin venĝi kaj por ŝin puni pro ŝia provo de venenado, ŝi fortege paliĝis, kaj falante sur genuoj kun etenditaj manoj, kvazaŭ ŝi volus forpuŝi la danĝeron, kiun ŝi sentis minacanta, ŝi ekkriis:
 
@@ -10095,7 +10093,7 @@ Kiam Herbeno sonoris ĉe ŝia pordo, Reĝino malfermis mem; ĉar pro la malgrand
 
 Fernando komprenis, ke Reĝino aludas al fariĝoj, kiuj okazis dum ŝia edziniĝo kun Petro. La malkompreniĝo daŭris por ŝi, same kiel ĝi estis daŭrinta por Beatrico. Sur la kameno en kadroj vidiĝis fotografaĵoj, kiuj lin montris, kiam li estis infano, knabo, junulo, kaj aliaj portretoj, en kiuj li sin vidis kun pozoj, kiujn neniam li estis havinta, kun vestoj, kiujn neniam li estis portinta. Tiuj bildoj estis figuraĵoj de Petro. Fine meze de la tabulo staris la hotelo de Gletsch, la Rhona glaciejo, kaj la vojo al la Furka.
 
-Fernando sin sentis kortuŝita ĝis larmoj, vidante la pruvojn de tia amo, kiu altiĝis ĝis vera kulto; kaj li ne pli intencis riproĉi Reĝinon pro ŝia edziniĝo kun Petro, ol li pensis kulpigi Beatricon pro ßiaj amrilatoj kun Fradeko.
+Fernando sin sentis kortuŝita ĝis larmoj, vidante la pruvojn de tia amo, kiu altiĝis ĝis vera kulto; kaj li ne pli intencis riproĉi Reĝinon pro ŝia edziniĝo kun Petro, ol li pensis kulpigi Beatricon pro ŝiaj amrilatoj kun Fradeko.
 
 ĉu ne estis li, kaj ĉiam li, la viro, kiun la du kuzinoj estis amintaj, amante lian fraton?
 
@@ -10162,7 +10160,7 @@ Kiam por la unua fojo ni troviĝis unu kontraŭ la alia en tiu sama ĉambro, en 
 
 mia, li aldonis, vidante, ke la juna virino paliĝas: nenion timu. Ni tro vidis, kiajn fatalajn konsekvencojn tia frazo posttiris post si: kaj, depost tiu tago, mi longe tre longe pripensadis, kaj alvenis al tiu mala konkludo, nome: niaj rajtoj ne estas egalaj; vi sola, mia frato, estas la vera edzo de Beatrico, ĉar vi sola estas la patro de ŝia infano.
 
-ŝi ne bezonas elekti inter ni; ßi havas por fari nur unu aferon: ĝi estas, vin preni, en la plena paco de sia konscienco, kaj vnservi.
+ŝi ne bezonas elekti inter ni; ŝi havas por fari nur unu aferon: ĝi estas, vin preni, en la plena paco de sia konscienco, kaj vnservi.
 
 Tial ke Petro kaj Beatrico faris ekgeston de protesto, li daŭrigis:
 
@@ -10171,7 +10169,7 @@ Tial ke Petro kaj Beatrico faris ekgeston de protesto, li daŭrigis:
 Aŭdinte tiujn vortojn, Petro ne povis sin deteni: li sin levis, kaj premante la manon de Fernando:
 
 
-—Ha! mia frato, li ekkriis, estas via la bußo, kiu parolis; sed ĝi nur tradukis tion, kion mi sentas en mia koro.
+—Ha! mia frato, li ekkriis, estas via la buŝo, kiu parolis; sed ĝi nur tradukis tion, kion mi sentas en mia koro.
 
 —Sed tiam, daŭrigis Herbeno, se estas por mi neeble malkunigi la patrinon el la filo, kaj la filon el la patro, kio mi fariĝas meze de vi? Inter vi mia loko ne ekzistas. Mi do havas por fari nur unu aferon: ĝi estas, min eligi. Kaj tion mi faras.
 
@@ -10190,7 +10188,7 @@ Pro tiuj paroloj, Reĝino ekpuŝis blekegon de ĝojo, kaj sin ĵetis freneze sur
 
 Tamen aŭdinte tiun strangan proponon, Petro kaj Beatrico ŝajnis kvazaŭ ŝtonigitaj. Ili sentis, ke iliaj koroj saltegas en iliaj brustoj; kaj ili ne kuraĝis sin rigardi reciproke, tial ke ili tro forte timis akcepti. ĉar Fernando estis prava. Beatrico tiel malmulte edzinigadis kun li, ke laŭ la naturo ŝia vera edzo estas Petro, tio estas la viro, kiu al ŝi konigis la edzinajn ĝojojn, kaj kiu ŝin patrinigis.
 
-Reale Fernando estis nur ŝia infaneca amiko: kaj se ŝi tiel longatempe ŝanceliĝis, se tiu ŝanceliĝo ŝin tiel malsanigis, ke ßi preskaŭ mortis pro tio, nur sociaj kaj nenaturaj konsideroj estis kaŭzoj de tiu sendecideco.
+Reale Fernando estis nur ŝia infaneca amiko: kaj se ŝi tiel longatempe ŝanceliĝis, se tiu ŝanceliĝo ŝin tiel malsanigis, ke ŝi preskaŭ mortis pro tio, nur sociaj kaj nenaturaj konsideroj estis kaŭzoj de tiu sendecideco.
 
 Fernando, kiu legis en iliaj koroj kiel en malfermita libro, decidis, ke li frapos grandan baton.
 
@@ -10216,7 +10214,7 @@ Aŭdinte tiujn vortojn, Beatrico kaj Reĝino ambaŭ sub-levite de sama entuziasm
 
 —Sed, rimarkigis Petro, kion diros pri tio Klozelo, sinjoro Maziero kaj fine la famo.
 
-—Ili diros nenion, respondis Fernando, tial ke ili scios nenion: ĉar, se vi partoprenas mian opinion, ni parolos al neniu pri aranĝo, kiu nin solajn koncernas, kaj kiun neniu povos diveni, dank’al nia simileco. Klozelo farus mil pli-malpli leĝajn kontraŭdirojn, kaj volus uzi la artikolojn de leĝaro, kiu ne por ni taŭgas; ĉar se ĉiuj homoj havus sian similulon, kredeble la leĝoj estus redaktitaj alimaniere. Ekzemple: mi estas certa, ke Eduardo kon-silus la jenon: mi postulu eksedziĝon pro adulto, kiun sufiĉe pruvus la ĉeesto mem de Maŭrico. En tiuj kondiĉoj, Petro, estante jam eksedziĝinta el sia unua edzino, povus oficiale edziĝi kun Beatrico, kaj mi miavice povus ne malpli oficiale edziĝi kun Reĝino. Sed, por tion fari, mi devus kulpigi mian unuan edzinon pri kulpo, kiun ßi plenumis nur ŝajne: kaj mi ne povus min decidi al tiu kulpigo, ĉar ĝi estus por mi nur abomena kaj hipokrita kalumnio. Tial ke, dank’al nia simileco, ni povas alveni al sama rezultato, ne kaŭzinte ian skandalon, mi kredas, ke pli taŭgas ne konfidencii la publikon pri niaj koraj aferoj. Mi tre scias, ke mondumo estos mirigita: unuj nin admiros, aliaj nin mokos, vidante, ke unu el ni akceptas tiel gaje patrecon simple legan, vidante, ke la alia pardonas tiel facile tiel nepardoneblan oferidegon. Por unuj,
+—Ili diros nenion, respondis Fernando, tial ke ili scios nenion: ĉar, se vi partoprenas mian opinion, ni parolos al neniu pri aranĝo, kiu nin solajn koncernas, kaj kiun neniu povos diveni, dank’al nia simileco. Klozelo farus mil pli-malpli leĝajn kontraŭdirojn, kaj volus uzi la artikolojn de leĝaro, kiu ne por ni taŭgas; ĉar se ĉiuj homoj havus sian similulon, kredeble la leĝoj estus redaktitaj alimaniere. Ekzemple: mi estas certa, ke Eduardo kon-silus la jenon: mi postulu eksedziĝon pro adulto, kiun sufiĉe pruvus la ĉeesto mem de Maŭrico. En tiuj kondiĉoj, Petro, estante jam eksedziĝinta el sia unua edzino, povus oficiale edziĝi kun Beatrico, kaj mi miavice povus ne malpli oficiale edziĝi kun Reĝino. Sed, por tion fari, mi devus kulpigi mian unuan edzinon pri kulpo, kiun ŝi plenumis nur ŝajne: kaj mi ne povus min decidi al tiu kulpigo, ĉar ĝi estus por mi nur abomena kaj hipokrita kalumnio. Tial ke, dank’al nia simileco, ni povas alveni al sama rezultato, ne kaŭzinte ian skandalon, mi kredas, ke pli taŭgas ne konfidencii la publikon pri niaj koraj aferoj. Mi tre scias, ke mondumo estos mirigita: unuj nin admiros, aliaj nin mokos, vidante, ke unu el ni akceptas tiel gaje patrecon simple legan, vidante, ke la alia pardonas tiel facile tiel nepardoneblan oferidegon. Por unuj,
 
 
 ni estos herooj; por aliaj, naiveguloj. Ni lasos ilin paroli, mokante la mokantojn: kaj por ni sufiĉos esti feliĉaj.
@@ -10232,7 +10230,7 @@ Efektive ekzistas nun inter la hieraŭa kaj la hodiaŭa Reĝino nenia ebla kompa
 
 ŝin plimalardigis. Certe tiuj diversaj agantoj faris profundan impreson sur la vivega temperamento de la juna virino; sed ili venis nur sur dua vico, kaj la vera motivo de tiu pli ŝajna al reala ŝanĝo estas tute alia. Verdire neniu estis koninta la veran karakteron de Reĝino; ĉar ĝis nun ĉiam la cirkonstancoj malhelpis, ke ĝi montrigu laŭ sia reala aspekto. Depost sia infanaĝo, pro la ĉeesto de Fernando apud la du kuzinoj, naskiĝis inter tiuj du junulinoj konkureco, kiun la elekto de Herbeno kaj la okazintaj fariĝoj pli kaj pli gravigis. Sed nun, tial ke tiu konkureco ne estas plu timinda, tial ke ŝi sentas, ke ŝia amato revenis al ŝi por ĉiam kaj sen kaŝita penso, la kvieta amemo postiras post la malnova ekscitego, kaj ebligas, ke la realaj kvalitoj, kiuj estas la fundamento mem de ŝia naturo, tio estas ŝia inteligenteco, ŝia lojaleco, ŝia rekteco de karaktero pli kaj pli kresku libere; ĉar nun ne povas plu ilin sufoki la pezega premado de kontraŭaj pasioj.
 
-Tial ke ŝi ne povas plu timi Beatricon kaj ŝiajn provojn de delogo al la koro de Fernando; aliparte tial ke ŝi komprenis, ke ŝi bezonas pardonigi al si la abomenecon de sia pasinta konduto, ŝi amas nun sian kuzinon per ardo egala al la malamo, kiun ŝi iame sentis kontraŭ ŝi. Siavice Beatrico, kies kompatema animo estas nekapabla enhavi malamon, sed kiu samtempe sentas malprecizan konsciencriproĉon ŝin enpenetrantan, kiam ŝi pensas, ke iam per siaj incitaĵoj kaj siaj koketaĵoj ßi deturnis por sia propra profito kaj sekve por la malprofito de Reĝino la koron de Petro, redonas al sia kuzino procentege la karesojn, kiujn ĉi tiu lasta al ŝi malŝparas. Kiel deziris Fernando nun ambaŭ bofratinoj sin amas reciproke ne kiel fratinoj sed kiel ĝemelinoj: kaj la perfekta feliĉeco regas en la hejmo de tiuj duoblaj geedzoj, kiuj faras unu kaj solan familion.
+Tial ke ŝi ne povas plu timi Beatricon kaj ŝiajn provojn de delogo al la koro de Fernando; aliparte tial ke ŝi komprenis, ke ŝi bezonas pardonigi al si la abomenecon de sia pasinta konduto, ŝi amas nun sian kuzinon per ardo egala al la malamo, kiun ŝi iame sentis kontraŭ ŝi. Siavice Beatrico, kies kompatema animo estas nekapabla enhavi malamon, sed kiu samtempe sentas malprecizan konsciencriproĉon ŝin enpenetrantan, kiam ŝi pensas, ke iam per siaj incitaĵoj kaj siaj koketaĵoj ŝi deturnis por sia propra profito kaj sekve por la malprofito de Reĝino la koron de Petro, redonas al sia kuzino procentege la karesojn, kiujn ĉi tiu lasta al ŝi malŝparas. Kiel deziris Fernando nun ambaŭ bofratinoj sin amas reciproke ne kiel fratinoj sed kiel ĝemelinoj: kaj la perfekta feliĉeco regas en la hejmo de tiuj duoblaj geedzoj, kiuj faras unu kaj solan familion.
 
 La radiado de tiu amemo estis tiel intensa, ke fine ĝi eliris el la muroj de la domo, en kiu tiuj du paroj da geamantoj lokis siajn nestojn, por varmigi en lia luksa hotelo la koron de la granda pentanto, kiu ĝin loĝas, kaj kiu en ĝi atendis, ke la morto bonvolu lin liberigi el liaj suferoj.
 

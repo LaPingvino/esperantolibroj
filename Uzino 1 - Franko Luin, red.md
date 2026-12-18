@@ -137,7 +137,7 @@ Tio okazis ĝuste kiam ”la virino” supreniris la ŝtuparon afable salutante 
 
 En la vestiblo estis trankvile kaj sekure, kvankam la pordo al la kelŝtuparo klakis kaj la vento fajfante ensiblis tra la spaco inter la ŝtonplanko kaj la ekstera pordo. ŝi sidis sur la ŝtuparŝtono kun bona konscienco. La aliajn tagojn tio estis malpermesata, sed hodiaŭ ne estis kiel dum la aliaj tagoj.
 
-Elsa sidis premante bulojn el argilo, kiujn ŝi duon-meąnike formis en bulkojn kaj panojn kaj vicigis sur la ŝtupon. Ne eblis ŝajnigi ion hodiaŭ. La bulkoj ja estis nur argilo kaj la sekvinberoj estis ŝtonetoj. ŝi sidis kvazaŭ letargie, rigida pro malvarmo. Kio estis tiel stranga pri la nigra valizo, kiun la virino estis portinta? Pri kio ĝi memorigis — jes, pri Gunni Nicklasson, kiu iun tagon diris, ke ili ricevis sian malgrandan fratinon de virino, kiu alportis ŝin en nigra valizo. Ne, vi mensogas, Elsa estis respondinta, sed tamen ŝi sentis sin malcerta kaj malsekura. Kelkfoje ŝi estis demandinta sin, de kie venas la etaj infanoj, sed ĉiam io malhelpis, kiam ŝi volis
+Elsa sidis premante bulojn el argilo, kiujn ŝi duon-meĥnike formis en bulkojn kaj panojn kaj vicigis sur la ŝtupon. Ne eblis ŝajnigi ion hodiaŭ. La bulkoj ja estis nur argilo kaj la sekvinberoj estis ŝtonetoj. ŝi sidis kvazaŭ letargie, rigida pro malvarmo. Kio estis tiel stranga pri la nigra valizo, kiun la virino estis portinta? Pri kio ĝi memorigis — jes, pri Gunni Nicklasson, kiu iun tagon diris, ke ili ricevis sian malgrandan fratinon de virino, kiu alportis ŝin en nigra valizo. Ne, vi mensogas, Elsa estis respondinta, sed tamen ŝi sentis sin malcerta kaj malsekura. Kelkfoje ŝi estis demandinta sin, de kie venas la etaj infanoj, sed ĉiam io malhelpis, kiam ŝi volis
 
 
 demandi al panjo. Sed tiun fojon ŝi ekkuris de Gunni kaj suprenkuris al panjo kaj diris senspire, serioze kaj rekte:
@@ -234,7 +234,7 @@ Käck kaj Grip, la du hundoj, akompanis lin.
 Atinginte la pinton de la altaĵo li haltis mirigita, ĉar li ekvidis ion neordinaran malsupre. Tie apud la rojo sidis junulino. Li ne vidis ŝian vizagon, ĉar ŝi ne rigardis al li, sed li vidis karbonigrajn harbuklojn, fanditaj super
 
 
-nudaj ŝultroj kaj sur malhela vesto, kiu estis ornamita per multkoloraj rubandoj. La junulino trempis jen unu piedon jen la alian en la akvon. ŝi ŝajne gajiĝis pri la freŝeco, eble ankaŭ pri la akvovezikoj, kiuj naskiĝis en tiu ludo. Kaj nun ŝi komencis kanti per laŭta, belsona voĉo, kiu ricevis ree˛on en la arbaro.
+nudaj ŝultroj kaj sur malhela vesto, kiu estis ornamita per multkoloraj rubandoj. La junulino trempis jen unu piedon jen la alian en la akvon. ŝi ŝajne gajiĝis pri la freŝeco, eble ankaŭ pri la akvovezikoj, kiuj naskiĝis en tiu ludo. Kaj nun ŝi komencis kanti per laŭta, belsona voĉo, kiu ricevis reeĥon en la arbaro.
 
 Kiu ŝi estis? Vilaĝana filino ŝi ne estis, tion Erland de-duktis el ŝiaj gestoj, el ŝia vesto kaj el la kanto, kiu sonis tute alie ol la kantoj, kiujn la junulinoj en la regiono kantis, kiam ili en la profunda arbaro serĉis la brutaron.
 
@@ -623,7 +623,7 @@ Ne plu estas vanaj vagadoj, fuĝaj nebuloj, kiuj sen sen-co kaj sen kaŭzo verŝ
 Estis malvarmeta aŭtuna mateno, la nebuloj tiriĝis en la valoj kaj rampis laŭ la abruptaj montaj deklivoj, sur la pintoj jam blankis en la radioj de la frua aŭroro la unua neĝo, falinta nokte. La ĉielo estis klara; ĝi ankoraŭ memoris pri la nokta neĝo kaj la malvarmaj matenaj steloj, sed ĝi jam atendis la sunon.
 
 
-Mi rigardis tra la fenestro; tiu fenestro ankoraŭ neniam estis lavita, tial mi vidis kvazaŭ tra vualo, sed mi tute klare vidis ĉion, kio okazis antaŭ mi; ankaŭ la voĉoj estis en la pura matena aero tiel klaraj, ke mi aŭdis kaj komprenis ĉiun vorton. La korto estis je unu colo kovrita per nigreca polvo, kiu dum la nokto ŝanĝiĝis en grasan ŝli-mon; per la sama polvo estis kovritaj la barakaj tegmentoj kaj la velkaj folioj de juglando, kiu staris sola meze sur la korto; sub tiu juglando soldato tenis ĉe la bridilo selitan ĉevalon, kiu ęnis kaj tremis pro malvarmo kaj malkvieto.
+Mi rigardis tra la fenestro; tiu fenestro ankoraŭ neniam estis lavita, tial mi vidis kvazaŭ tra vualo, sed mi tute klare vidis ĉion, kio okazis antaŭ mi; ankaŭ la voĉoj estis en la pura matena aero tiel klaraj, ke mi aŭdis kaj komprenis ĉiun vorton. La korto estis je unu colo kovrita per nigreca polvo, kiu dum la nokto ŝanĝiĝis en grasan ŝli-mon; per la sama polvo estis kovritaj la barakaj tegmentoj kaj la velkaj folioj de juglando, kiu staris sola meze sur la korto; sub tiu juglando soldato tenis ĉe la bridilo selitan ĉevalon, kiu ĥnis kaj tremis pro malvarmo kaj malkvieto.
 
 En longa, rekta vico staris la kompanio, preta jam tiun horon iri al la batalejo. Ili staris tie kvazaŭ ŝtoniĝintaj, neniu okulo tremis, la gracilaj korpoj estis iom kurbitaj pro la ŝarĝo de la pezaj dorsosakoj. Neniam antaŭe mi vidis sur unu sama malvasta loko tiom da juna beleco.
 
@@ -940,7 +940,7 @@ Estis frumatena diservo en la Kristnaska tago, kaj la preĝejvizitantoj venis en
 
 Odoris de la ĵushakitaj abibranĉetoj eĉ ĝis la altaĵeto laŭlonge de la preĝeja vojo al la ĉefvojo.
 
-En la sakristio staris la sakristiano por gardi la pordon, pli gravmiena ol ordinare, zorge kontrolante, por ke neniu senrajta eniru tiun ĉi vojon, kiun rajtas uzi nur kelkaj, la plej eminentaj el la paroąnoj, kies loko estis tie supre ĉe la ĉefaltaro, kaj ĉiufoje, kiam malfermiĝis tiu pordo, torento de lumo elfluis en la grizan matenkre-puskon.
+En la sakristio staris la sakristiano por gardi la pordon, pli gravmiena ol ordinare, zorge kontrolante, por ke neniu senrajta eniru tiun ĉi vojon, kiun rajtas uzi nur kelkaj, la plej eminentaj el la paroĥnoj, kies loko estis tie supre ĉe la ĉefaltaro, kaj ĉiufoje, kiam malfermiĝis tiu pordo, torento de lumo elfluis en la grizan matenkre-puskon.
 
 Jen, tuj apud la pordo — sin retirante for de la lum-strio ĉiufoje, kiam tiu volis kapti lin, sed ĵetante longan rigardon en la ĉambron post ĉiu, kiu eniris — staris sola maljuna viro kun hundo apud si.
 
@@ -1017,7 +1017,7 @@ Truls Jonason nenian malbonon celis per sia malbela esprimo. Li nur volis diri, 
 
 Feltman aspektis kiel vera konfirmo de la diraĵo de sia sinjoro; la sakristiano ĵetis ekzamenan rigardon al ĝi.
 
-”Ni aŭskultu, kion diros la paroęstro, tie li venas.”
+”Ni aŭskultu, kion diros la paroĥstro, tie li venas.”
 
 Feltman kaj ĝia mastro respekte sin retenis, sed la sakristiano restis sur la ŝtuparo.
 
@@ -1026,7 +1026,7 @@ Feltman kaj ĝia mastro respekte sin retenis, sed la sakristiano restis sur la �
 
 ”Hundo? Ne, kara Truls Jonasson, tion oni ne povas,”
 
-la paroęstro diris kaj ridetis indulgeme.
+la paroĥstro diris kaj ridetis indulgeme.
 
 ”Eĉ vermon ĝi ne ĝenas.”
 
@@ -1066,7 +1066,7 @@ La loko de la maljunulo estis en la absido, por ke li estu proksima al la altaro
 
 Li sidiĝis sur la plej ekstera flanko de la lasta benko, kie oni — konsiderante ke li estas, por tiel diri, honora gasto — lasis al li tiel larĝan sidlokon ke ĝi povus esti sufiĉa eĉ por katedrala preposto. Ankaŭ Feltman sidiĝis sur la plata ŝtonplanko, sin premante al la muro, kaj tuj apude al sia sinjoro. Ne estis ebla pli bona konduto ol tiu de Feltman; eĉ la movo per kiu ĝi turnis sin kaj retiris la voston, kiam iu preteriris, ŝajnis peti: pardonon al mi!
 
-Kaj la paroęstro kaj la sakristiano fariĝis tute trankvi-laj koncerne al ĝi, kaj la diservo neĝenite pasis.
+Kaj la paroĥstro kaj la sakristiano fariĝis tute trankvi-laj koncerne al ĝi, kaj la diservo neĝenite pasis.
 
 Nur kiam oni devis stariĝi dum la legado de la evan-gelio okazis, ke la maljunulo metis la piedon sur la piedon de sia amiko.
 
@@ -1075,9 +1075,9 @@ Nur kiam oni devis stariĝi dum la legado de la evan-gelio okazis, ke la maljunu
 
 ĝi pro la malbona konduto, oni permesis resti.
 
-Post la diservo la paroęstro parolis al servistoj kaj mastroj, alpaŝis la altaron kaj alvokis ”la strigliston Truls Jonason, al kiu la societo Pro Patria donacas sian grandan arĝentan medalon pro longedaŭra kaj fidela servado”. Kaj la maljuna Truls obeis la alvokon, samtempe hontema kaj fiera, la publiko bruegis, amasiĝis kaj streĉis la kolon por povi vidi lin, kaj tie li staris antaŭ la altaro.
+Post la diservo la paroĥstro parolis al servistoj kaj mastroj, alpaŝis la altaron kaj alvokis ”la strigliston Truls Jonason, al kiu la societo Pro Patria donacas sian grandan arĝentan medalon pro longedaŭra kaj fidela servado”. Kaj la maljuna Truls obeis la alvokon, samtempe hontema kaj fiera, la publiko bruegis, amasiĝis kaj streĉis la kolon por povi vidi lin, kaj tie li staris antaŭ la altaro.
 
-La belajn vortojn kaj Pro Patria’n kaj ĉion ceteran li ne komprenis, sed tion li komprenis, ke estis por li honora tago kaj ke Feltman kunestas, kaj ke fine Sara spertis, ke tamen oni povas esti konsiderata kiel reputaciulo, kvankam nur striglisto oni estas, kaj li estis ĝoja, ke sola li ne estas tie sur la preĝeja planko antaŭ la tuta publiko; li sentas iun, kiu premas sin al lia genuo, iun varman kaj molan. Ian neklaran penson li ankaŭ havis pri kverelo kaj severeco, kaj varmigan memoron pri la kvietiga gre-nejo kaj malvarma bestnazo, kiu serĉfosis post lia orelo en la plej trankvila kaj fidela amikeco, kaj la rigidaj moruokuloj estis larmoplenaj, kiam la paroęstro metis la blankan medalon sur la malhele bluan trikitan jakon
+La belajn vortojn kaj Pro Patria’n kaj ĉion ceteran li ne komprenis, sed tion li komprenis, ke estis por li honora tago kaj ke Feltman kunestas, kaj ke fine Sara spertis, ke tamen oni povas esti konsiderata kiel reputaciulo, kvankam nur striglisto oni estas, kaj li estis ĝoja, ke sola li ne estas tie sur la preĝeja planko antaŭ la tuta publiko; li sentas iun, kiu premas sin al lia genuo, iun varman kaj molan. Ian neklaran penson li ankaŭ havis pri kverelo kaj severeco, kaj varmigan memoron pri la kvietiga gre-nejo kaj malvarma bestnazo, kiu serĉfosis post lia orelo en la plej trankvila kaj fidela amikeco, kaj la rigidaj moruokuloj estis larmoplenaj, kiam la paroĥstro metis la blankan medalon sur la malhele bluan trikitan jakon
 
 
 el simpla drapo, kaj neniu povis diri, ke la konduto de Feltman estis alia ol deca.
@@ -1306,7 +1306,7 @@ Certe al ili restas multe por priparoli. Ho, jes, kiom restas al ili por priparo
 
 Ili ekpromenis kun la brakoj ĉirkaŭplektitaj. Sed ili ne parolis multe; kaj tio, kion ili diris, pli ĝuste estis vortoj por kaŝi la pensojn ol pensoj esprimataj per vortoj.
 
-Ili preterpasis la malgrandan ˛olertombejon kaj ekiris sur la vojon malsupren al la Svisvalo. Venteto siblis inter la piceoj kaj tra la malhela vegetaĵo la golfeto brilis blu-ega. ŝi eksidis sur ŝtonon. Li apud ŝiajn piedojn. Nun baldaŭ eksplodos, li pensis. Kaj eksplodis!
+Ili preterpasis la malgrandan ĥolertombejon kaj ekiris sur la vojon malsupren al la Svisvalo. Venteto siblis inter la piceoj kaj tra la malhela vegetaĵo la golfeto brilis blu-ega. ŝi eksidis sur ŝtonon. Li apud ŝiajn piedojn. Nun baldaŭ eksplodos, li pensis. Kaj eksplodis!
 
 —ĉu vi pensis iom pri nia geedzeco? ŝi komencis.
 
@@ -1569,7 +1569,7 @@ Kiam Hagson pro sia laboro laciĝis en la kruroj aŭ kubutoj, li eniras budeton 
 
 dujuspikingliŝ - jes - ĝest e minit pliz
 
-spreęn zi dojĉ - ja (Skanio) - moment bite
+spreĥn zi dojĉ - ja (Skanio) - moment bite
 
 palevufransé - vi vi misjé - in minit misjé
 

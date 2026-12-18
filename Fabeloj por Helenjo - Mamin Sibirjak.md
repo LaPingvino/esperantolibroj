@@ -13,7 +13,7 @@ FABELOJ POR HELENJO
 Mamin Sibirjak
 
 
-ĉe Esperanto-Verlag Ellersiek & Borel G.m.b.H., Berlin kaj Dresden diĝitigis Andreo ˘iĵnjak
+ĉe Esperanto-Verlag Ellersiek & Borel G.m.b.H., Berlin kaj Dresden diĝitigis Andreo Ĥiĵnjak
 
 Lingve reviziita en 2003
 
@@ -518,7 +518,7 @@ Manĝinte hepaton, Murko sidiĝis apud la forno, kie estas pli varme, fermis la 
 
 —Jen, kiom li nutris sin, rimarkis la kuiristino. — Eĉ la okulojn li fermas, maldiligentulo . . . kaj li volas, ke ĉiam oni donu al li viandon!
 
-—Mi ja ne estas mona˛o por ne manĝi viandon, sin pravigis Murko, malfermante nur unu okulon. — Krome
+—Mi ja ne estas monaĥo por ne manĝi viandon, sin pravigis Murko, malfermante nur unu okulon. — Krome
 
 
 mi ankaŭ ŝatas manĝi fiŝojn. Mi ĝis nun ne povas diri, kio estas pli bongusta: hepato aŭ fiŝo. Pro ĝentileco mi manĝas unu kaj alian . . . Se mi estus homo, mi nepre estus aŭ fiŝkaptisto aŭ kolportisto, kiu alportas al mi la hepaton. Mi nutrus ĝis plena satiĝo ĉiujn katojn en la mondo kaj mi mem ankaŭ estus ĉiam sata . . .

@@ -130,7 +130,7 @@ La daŭro de jaroj kaj posta pripenso ebligis al mi trovi malproksiman rilaton i
 
 kaj per la sovaĝa energio de la vortoj, kiujn ŝi kutime parolis; kiuj estis duoble efektaj pro kontrasto kun ŝia parolmaniero.
 
-Mi parolis pri la klereco de Ligeia; ĝi estis grandega — tia, kian mi neniam alie konis ĉe virino. Pri la klasikaj lingvoj ŝi estis profunde instruita, kaj ĝis tiom, kiom etendiĝis mia propra scio pri la modernaj idiomoj de Eŭropo, mi neniam trovis ŝin eraranta. Plie, pri iu temo el la plej admirataj, kiuj estas nur la plej profundaj el la prifanfaronata temaro de la aka-demio, ĉu ŝi iam troviĝis malsukcesa? Kiel strange, kiel tra-vibrige tiu ĉi unu trajto en la naturo de mia edzino perforte altrudas sin al mi nur en ĉi tiu malfrua tempo! Mi diris, ke ŝia scio estis tia, kian mi neniam trovis ĉe virino — sed kie spiras la viro, kiu trapasis, kaj sukcesplene, ĉiujn vastajn areojn de morala, fizika kaj matematika sciencoj? Tiam mi ne komprenis tion, kion nun mi klare perceptas, ke la akiraĵoj de Ligeia estis gigantaj, estis miregindaj; kvankam mi sufiĉe konis ŝian senliman superecon kaj submetiĝis kun infaneca fido al ŝia gvido tra laąosa mondo de metafizika esplorado, pro kiu mi estis tre peneme okupita dum la fruaj jaroj post nia geedziĝo. Kun kiel granda triumfo — kiel viva ĝojo, kiom da ĉio, kio estas etera en la espero — mi sentis, kiam ŝi kliniĝis super mi dum studoj ne multe serĉataj — sed malpli konataj —
+Mi parolis pri la klereco de Ligeia; ĝi estis grandega — tia, kian mi neniam alie konis ĉe virino. Pri la klasikaj lingvoj ŝi estis profunde instruita, kaj ĝis tiom, kiom etendiĝis mia propra scio pri la modernaj idiomoj de Eŭropo, mi neniam trovis ŝin eraranta. Plie, pri iu temo el la plej admirataj, kiuj estas nur la plej profundaj el la prifanfaronata temaro de la aka-demio, ĉu ŝi iam troviĝis malsukcesa? Kiel strange, kiel tra-vibrige tiu ĉi unu trajto en la naturo de mia edzino perforte altrudas sin al mi nur en ĉi tiu malfrua tempo! Mi diris, ke ŝia scio estis tia, kian mi neniam trovis ĉe virino — sed kie spiras la viro, kiu trapasis, kaj sukcesplene, ĉiujn vastajn areojn de morala, fizika kaj matematika sciencoj? Tiam mi ne komprenis tion, kion nun mi klare perceptas, ke la akiraĵoj de Ligeia estis gigantaj, estis miregindaj; kvankam mi sufiĉe konis ŝian senliman superecon kaj submetiĝis kun infaneca fido al ŝia gvido tra laĥosa mondo de metafizika esplorado, pro kiu mi estis tre peneme okupita dum la fruaj jaroj post nia geedziĝo. Kun kiel granda triumfo — kiel viva ĝojo, kiom da ĉio, kio estas etera en la espero — mi sentis, kiam ŝi kliniĝis super mi dum studoj ne multe serĉataj — sed malpli konataj —
 
 tiun ravan perspektivon disetendiĝantan malrapide antaŭ mi,
 
@@ -257,7 +257,7 @@ vitro el Venecio — unu sola peco kolorigita ĝis la nuanco de plumbo, tiel, ke
 Kelkaj sofoj kaj oraj kandelabroj laŭ orienta desegno estis dise starigitaj; kaj estis tie ankaŭ la lito — la geedza lito — laŭ hinda modelo, malalta, kaj skulptita el solida ebono, kun supre baldakeno kiel ĉerkomantelo. En ĉiu angulo de la ĉambro vertikale staris giganta sarkofago el nigra granito, de la Tomboj de la Reĝoj ĉe Luksoro, kun siaj antikvaj kovriloj plenaj de belegaj skulptaĵoj. Sed en la drapiraĵo de la ĉambro troviĝis la ĉefa fantazio el ĉiuj. La muroj, tre altaj, eĉ malproporcie altaj — estis drapiritaj de supro ĝis fundo, kun grandaj faldoj, per peza kaj dikaspekta tapeto — tapeto el ŝtofo, kiu troviĝis ankaŭ kiel planka tapiŝo, kiel tegaĵoj de la sofoj kaj la ebona lito, kiel baldakeno por la lito, kaj kiel la grandiozaj spiraloj de la kurtenoj, kiuj duone ŝirmis la fenestron.
 
 
-La ŝtofo estis la plej riĉa ordrapo. i estis tute kovrita, je variaj distancoj, per arabeskaj figuroj diametraj je unu futo, kaj teksitaj sur la drapo laŭ desegnaĵoj el gagata nigro. Sed tiuj figuroj posedis la veran karakteron de la arabesko, nur ri-gardataj de unu sola vidpunkto. Per metodo nun bone konata, kaj fakte trovebla ek de tre malproksima antikveco, ili fariĝis aspekte variaj. Por personoj envenantaj la ĉambron ili aspektis kiel simplaj monstraĵoj, sed, ĉe plua antaŭeniro, tiu ĉi aspekto grade foriĝis kaj, paŝo post paŝo, dum la vizitanto movis sin en la ĉambro, li trovis sin ĉirkaŭata de senlima sekvo de la teruraj figuroj, kiuj apartenas al la superstiĉo de la Normano, aŭ leviĝas dum la kulpa dormo de mona˛o. La
+La ŝtofo estis la plej riĉa ordrapo. i estis tute kovrita, je variaj distancoj, per arabeskaj figuroj diametraj je unu futo, kaj teksitaj sur la drapo laŭ desegnaĵoj el gagata nigro. Sed tiuj figuroj posedis la veran karakteron de la arabesko, nur ri-gardataj de unu sola vidpunkto. Per metodo nun bone konata, kaj fakte trovebla ek de tre malproksima antikveco, ili fariĝis aspekte variaj. Por personoj envenantaj la ĉambron ili aspektis kiel simplaj monstraĵoj, sed, ĉe plua antaŭeniro, tiu ĉi aspekto grade foriĝis kaj, paŝo post paŝo, dum la vizitanto movis sin en la ĉambro, li trovis sin ĉirkaŭata de senlima sekvo de la teruraj figuroj, kiuj apartenas al la superstiĉo de la Normano, aŭ leviĝas dum la kulpa dormo de monaĥo. La
 
 fantazmagora efekto multe pligrandiĝis pro la artaĵa konduko de forta, senĉesa fluo de vento malantaŭ la tapetoj, — kiu donis malpacan kaj abomenan vivecon al la tuto.
 
@@ -838,7 +838,7 @@ Aŭdinte nin ĝisfine, la grafo rakontis kelkajn anekdotojn, kiuj evidentigis ti
 
 Mi demandis al la grafo, ĉu lia popolo sciis kalkuli eklip-sojn. Li ridetis iom malestime, kaj diris, ke jes.
 
-Tio ĉi iom min embarasis, sed mi komencis fari aliajn demandojn pri lia scio el astronomio, kiam membro, kiu ĝis nun ne estis malferminta la buŝon, flustris en mia orelo, ke por ricevi informon pri tio, mi devas konsulti Ptolemeon (kiu ajn povis esti Ptolemeo), kaj ankaŭ iun Plutar˛on, de facie lunae (pri fazoj de la luno).
+Tio ĉi iom min embarasis, sed mi komencis fari aliajn demandojn pri lia scio el astronomio, kiam membro, kiu ĝis nun ne estis malferminta la buŝon, flustris en mia orelo, ke por ricevi informon pri tio, mi devas konsulti Ptolemeon (kiu ajn povis esti Ptolemeo), kaj ankaŭ iun Plutarĥon, de facie lunae (pri fazoj de la luno).
 
 Mi tiam demandis la mumion pri lensoj kaj lupeoj, kaj ĝenerale, pri la fabrikado de vitro; sed mi ne estis fininta miajn demandojn, kiam la silenta membro ree tuŝis min je la kubuto, kaj petis, pro Dio, ke mi enrigardu Diodorus Siculus. La grafo, por respondi, nur demandis ĉu ni modernuloj posedas mikroskopojn, kiuj ebligas al ni skulpti kameojn laŭ la stilo de la egiptanoj. Dum mi pripensis, kiel mi povas respondi tiun
 
@@ -858,7 +858,7 @@ Mi tiam demandis, kion li povas diri pri niaj fervojoj.
 
 ”Nenion,” li respondis, ”specialan”. Ili estas iom malgrandaj, iom malbone projektitaj kaj mallerte konstruitaj. Ili ne povas esti komparitaj, kompreneble, kun la vastaj, ebenaj, rektaj, ferkanalitaj ŝoseoj, sur kiuj la egiptanoj transportis kompletajn templojn kaj solidajn obeliskojn kun cent kvindek futoj da alteco.
 
-Mi parolis pri niaj gigantaj meąnikaj fortoj. Li konsentis, ke ni scias iom pri tio, sed demandis, kiel mi komencus labori, por enlokigi la superaĵojn sur la pordtraboj eĉ de la malgranda palaco en Carnac.
+Mi parolis pri niaj gigantaj meĥnikaj fortoj. Li konsentis, ke ni scias iom pri tio, sed demandis, kiel mi komencus labori, por enlokigi la superaĵojn sur la pordtraboj eĉ de la malgranda palaco en Carnac.
 
 Tiun demandon mi decidis ne aŭdi, kaj demandis ĉu li posedas ian ideon pri artezaj putoj; sed li nur levis la brovojn, dum sinjoro Gliddon okulsignis al mi forte kaj diris mallaŭte, ke unu lastatempe estis trovita de la inĝenieroj senditaj por bori pro akvo en la Granda oazo.
 
@@ -954,16 +954,16 @@ Tamen, la rave klariga parolo de Brevet-brigadestro-generalo John A. B. C. Smith
 
 Mia amiko nin forlasis tuj, kaj ni ĝuis sufiĉe longan konversacion, kaj mi troviĝis ne nur kontentigita sed reale instru-ata. Mi neniam aŭdis pli fluan parolanton, nek viron kun pli da ĝenerala scio. Pro taŭga modesteco li neniam, malgraŭ tio, tuŝis la temon, kiun mi tiam plej deziris diskuti — mi aludas la misterajn cirkonstancojn ĉirkaŭ la Bugabua milito — kaj miaparte, tio, kio mi konjektas estas taŭga delikata sento, malpermesis, ke mi komencu la temon, kvankam mi estis
 
-vere treege tentata tion fari. Mi rimarkis ankaŭ, ke la brava soldato preferas temojn kun filozofia intereso, kaj ke li speciale ĝojas komenti pri la rapida antaŭeniro de meąnika inventado. Efektive, kien ajn mi kondukis lin, al tiu ĉi punkto li revenis.
+vere treege tentata tion fari. Mi rimarkis ankaŭ, ke la brava soldato preferas temojn kun filozofia intereso, kaj ke li speciale ĝojas komenti pri la rapida antaŭeniro de meĥnika inventado. Efektive, kien ajn mi kondukis lin, al tiu ĉi punkto li revenis.
 
 ”Tute ne estas io, kio similas ĝin,” li diradis, ”ni estas mirinda popolo, kaj ni vivas dum mirinda epoko. Falŝirmiloj kaj
 
 
-fervojoj — homkaptiloj kaj gardpafiloj! Niaj vaporŝipoj troviĝas sur ĉiu maro, kaj la Nassaua pakboata balono estas ek-ironta regulajn vojaĝojn (veturpago nur dudek funtojn ster-lingajn) inter Londono kaj Timbuktuo. Kaj kiu povas kalkuli la grandegan influon sur socian vivon, sur la artojn, sur ko-mercon, sur literaturon, kiu estos la tuja rezulto de la grandaj principoj de elektra magnetismo. Ankaŭ tio ne estas la tuto, mi certigu vin! Troviĝas efektive, neniu fino por la an-taŭeniro de la inventoj. La plej mirindaj, la plej geniaj — kaj, mi aldonu, sinjoro — sinjoro Thompson, mi kredas, estas via nomo — mi aldonu, mi diras, la plej utilaj, la plej vere utilaj meąnikaj elpensaĵoj ĉiutage ekaperas kiel agarikoj, se mi estas permesata tiel esprimi tion, aŭ pli figure, kiel — a-akridoj — kiel akridoj, sinjoro Tompsono — ĉirkaŭ ni kaj a-a-aĉirkaŭ ni.”
+fervojoj — homkaptiloj kaj gardpafiloj! Niaj vaporŝipoj troviĝas sur ĉiu maro, kaj la Nassaua pakboata balono estas ek-ironta regulajn vojaĝojn (veturpago nur dudek funtojn ster-lingajn) inter Londono kaj Timbuktuo. Kaj kiu povas kalkuli la grandegan influon sur socian vivon, sur la artojn, sur ko-mercon, sur literaturon, kiu estos la tuja rezulto de la grandaj principoj de elektra magnetismo. Ankaŭ tio ne estas la tuto, mi certigu vin! Troviĝas efektive, neniu fino por la an-taŭeniro de la inventoj. La plej mirindaj, la plej geniaj — kaj, mi aldonu, sinjoro — sinjoro Thompson, mi kredas, estas via nomo — mi aldonu, mi diras, la plej utilaj, la plej vere utilaj meĥnikaj elpensaĵoj ĉiutage ekaperas kiel agarikoj, se mi estas permesata tiel esprimi tion, aŭ pli figure, kiel — a-akridoj — kiel akridoj, sinjoro Tompsono — ĉirkaŭ ni kaj a-a-aĉirkaŭ ni.”
 
 Thompson verdire ne estas mia nomo, sed ne necesas diri,
 
-ke mi forlasis generalon Smith kun pliigita intereso pri li, kun pliigita estimo pri lia konversacia povo, kaj profunda sento pri la netakseblaj privilegioj, kiujn ni ĝuas, vivante dum tiu ĉi epoko de meąnika inventado. Mia scivolo tamen ne tute
+ke mi forlasis generalon Smith kun pliigita intereso pri li, kun pliigita estimo pri lia konversacia povo, kaj profunda sento pri la netakseblaj privilegioj, kiujn ni ĝuas, vivante dum tiu ĉi epoko de meĥnika inventado. Mia scivolo tamen ne tute
 
 estis kontentigita, kaj mi decidis fari tujan esploron inter miaj amikoj koncerne je la Brevet-brigadestro-generalo mem, kaj aparte koncerne la grandegajn okazojn, quorum pars magna
 
@@ -1091,9 +1091,9 @@ lian litĉambron de maljuna negra ĉambristo, kiu atendis atente dum mia vizito.
 
 ĝin el mia vojo.
 
-”˘em! Aęm! ne tre ĝentila tio, mi certe dirus!” diris la pa-kaĵo, per unu el la plej malgrandaj, kaj tute la plej komika el voĉetoj, io inter knaro kaj fajfo, kiun mi iam aŭdis dum ĉiuj tagoj de mia ekzisto.
+”Ĥem! Aĥm! ne tre ĝentila tio, mi certe dirus!” diris la pa-kaĵo, per unu el la plej malgrandaj, kaj tute la plej komika el voĉetoj, io inter knaro kaj fajfo, kiun mi iam aŭdis dum ĉiuj tagoj de mia ekzisto.
 
-”Aęm! ne tre ĝentila tio, mi opinias.”
+”Aĥm! ne tre ĝentila tio, mi opinias.”
 
 Mi plene kriis pro teruro kaj iris oblikve al la plej malproksima fino de la ĉambro.
 

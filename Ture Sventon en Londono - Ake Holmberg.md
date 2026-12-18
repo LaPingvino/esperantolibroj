@@ -763,10 +763,7 @@ Omaro subite estis videbla. Li stariĝis interne de la pordo kaj avizis vizitant
 
 Smito? pensis Sventon-Hubardo. Kie mi aŭdis tiun nomon? Jes, kompreneble — la kalsonoj de Smito. Parenco vizitas.
 
-—Kara malnova amiko! Mi ĝojas vidi vin! diris Sventon-
-
-
-Hubardo kaj iris al la vizitanto kun eltendita mano. Kiel iras la komerco?
+—Kara malnova amiko! Mi ĝojas vidi vin! diris SventonHubardo kaj iris al la vizitanto kun eltendita mano. Kiel iras la komerco?
 
 La vizitanto, malgranda viro kun pinta vizaĝo, ornamita per orkadritaj okulvitroj, malantaŭ kiuj du perfidaj okuloj strabis en ĉiujn direktojn, restis konsternita kaj gardema proksime de la pordo.
 
@@ -1544,7 +1541,7 @@ Tiam Sventon subite sentis malmolan objekton kontraŭ la lumboj. Kiam ajn detekt
 
 Sventon povis ne fari ion alian ol levi la manojn. Nivalo kaj Briljanto mallevis la manojn. La viro malantaŭ Sventon ektiris al si la kavaleripistolon kaj komencis serĉi en la poŝoj de Sventon. Li eltiris grandan nombron da pistoloj, kiujn li redo-nis al la du aliaj. Estis Tomaso. Sventon tuj rekonis Tomason Larsonon en Stokholmo.
 
-—Agrable renkontiĝi, sinjoro Sventon, pepaĉis Nivalo, kaj la du aliaj ridaĉis. Estas tiel, ke ni renkontiĝas kelkfoje, daŭrigis Nivalo, kaj la du ridegeksplodis tiel, ke e˛is en la kelo.
+—Agrable renkontiĝi, sinjoro Sventon, pepaĉis Nivalo, kaj la du aliaj ridaĉis. Estas tiel, ke ni renkontiĝas kelkfoje, daŭrigis Nivalo, kaj la du ridegeksplodis tiel, ke eĥis en la kelo.
 
 Sventon devis stari kun levitaj manoj en la fora angulo de
 

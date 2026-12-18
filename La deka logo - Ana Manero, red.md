@@ -293,7 +293,7 @@ senpaŭza batalo
 
 por kunvivado.5
 
-Jen versa minimumismo talente aplikita al iu ama kuno (”vi kaj mi”) splenda kaj intensa, sed, forme, mirinde seka, sena je ˛imeraj flugoj kaj bombastoj, algluita al la tero, al la ĉiutago, al tiu nepra kaj nekomprenebla ”batalo por kunvivado” aŭ doloro, kiun implicas ĉiu vera amo. Doloro foje proksima al nego de la eblo ami en paco kaj en kuno, kiel en la jenaj kortuŝe nudaj versoj samkolektaj:
+Jen versa minimumismo talente aplikita al iu ama kuno (”vi kaj mi”) splenda kaj intensa, sed, forme, mirinde seka, sena je ĥimeraj flugoj kaj bombastoj, algluita al la tero, al la ĉiutago, al tiu nepra kaj nekomprenebla ”batalo por kunvivado” aŭ doloro, kiun implicas ĉiu vera amo. Doloro foje proksima al nego de la eblo ami en paco kaj en kuno, kiel en la jenaj kortuŝe nudaj versoj samkolektaj:
 
 Sur la tombon
 
@@ -337,7 +337,7 @@ Kaj fuĝis homo for el ostracismo,
 
 drivante sur la eĝo de tranĉilo,
 
-ąosen tra marasma paroksismo.
+ĥosen tra marasma paroksismo.
 
 Kaj ŝnuro, nodo, stranga okulbrilo, redemptaj elementoj ĉe l’ abismo,
 
@@ -397,7 +397,7 @@ pli sombre suferigas ol ties ĝema tono?
 
 Fontan’ ĝardena, gugle, suspiras en rosumo de floroj, atendante, ke revo-man’ velura elmetu ĝian helan ŝprucaron al la luno, por doni al la nokto gemojn el sonĝo pura; kaj tiam disperligas marmoren, ho!, sen fino sian kolier-doton de riĉa sultanino.
 
-Sin ĵetas kelkaj akvoj kun rumoroza bruo; kiel torento-e˛oj rul-falas vigle folaj, trenante sur aleoj, per vive splenda fluo, kadavrojn, ve!, de rozoj en ŝaŭmo-ĉerkoj bolaj.
+Sin ĵetas kelkaj akvoj kun rumoroza bruo; kiel torento-eĥoj rul-falas vigle folaj, trenante sur aleoj, per vive splenda fluo, kadavrojn, ve!, de rozoj en ŝaŭmo-ĉerkoj bolaj.
 
 Alia akvo ade surmure glitas lante
 
@@ -437,7 +437,7 @@ lumo-ŝanĝoj, nome ĝi volas esti strat-post-strata promenado tra lumo sud-eŭr
 
 Odoro je mateno. Monto-dorse,
 
-jen la vilaĝo —viva betleęmo8 ,
+jen la vilaĝo —viva betleĥmo8 ,
 
 neĝa kolombo aŭ meringo— sonĝas.
 
@@ -457,7 +457,7 @@ Odoro je mateno. Maten-ruĝo.
 
 Jen svelta kaj memcerta
 
-8 betleęmo: miniatura blanka dometaro kun stalo, kripo, paŝtistoj, La Tri Reĝoj ktp. simbolanta la naskiĝon kaj naskiĝlokon de la legenda Jesuo.
+8 betleĥmo: miniatura blanka dometaro kun stalo, kripo, paŝtistoj, La Tri Reĝoj ktp. simbolanta la naskiĝon kaj naskiĝlokon de la legenda Jesuo.
 
 
 aŭroro ŝutas dis sian kulminon
@@ -476,7 +476,7 @@ rivera kaj pasera,
 
 bova kaj popla, buba, laborila,
 
-vira, ina, anima, kora. ˘oras
+vira, ina, anima, kora. Ĥoras
 
 plue la vivo en la tag-fandujo.
 
@@ -529,7 +529,7 @@ je blinduma sun-flagro,
 
 pretigas sin nirvani,
 
-dilua en la mar’ sia˛imera.
+dilua en la mar’ siaĥimera.
 
 Zenita horo. Pleje
 
@@ -742,7 +742,7 @@ Ektagiĝo.
 
 Odoro je mateno. Montodorse,
 
-jen la vilaĝo — viva betleęmo,
+jen la vilaĝo — viva betleĥmo,
 
 neĝa kolombo aŭ meringo — sonĝas.
 
@@ -779,7 +779,7 @@ Kontraŭ atmosfero malsanece violruĝa siluetis nigraj karbonkombinaĵoj de meza
 
 Mi eliris el la setlejo por sperti la naturan atmosferon de la planedo en ties malmulte manipulita formo. Pro nesufiĉa alkutimiĝo ĝi ja efikis iom ebriige al homa organismo, tamen mi ekŝatis tiun etan vertiĝon. Mi sciis, ke la kolegoj rigardos min kun suspekto, kiam mi revenos al la homa loĝejaro kun rideto feliĉa, eble stulta, sur miaj lipoj. Tamen, mi ne povis rezigni tion. Mi simple devis eliri. Eble ĉi planedo envultis min?
 
-Super mia kapo jen kaj jen scintilis aliaj steloj de nia galaksio — kaj de milionoj da aliaj. Mi atingis malden-sejon inter la hirtaj vivoformoj emerĝantaj el grundo mola, muskeca, spicodora. Al mia vido prezentis sin golfeto kaj strando, al kiu peze plaŭdis plumbe grizaj ondetoj el venena likvaĵo. Friska vento alblovis la gasmiksaĵon propran de ĉi forgesinda gruzero en la universo kaj plenigis per ĝi miajn pulmojn. A˛! Kia stimulo! Kia vertiĝa volupto!
+Super mia kapo jen kaj jen scintilis aliaj steloj de nia galaksio — kaj de milionoj da aliaj. Mi atingis malden-sejon inter la hirtaj vivoformoj emerĝantaj el grundo mola, muskeca, spicodora. Al mia vido prezentis sin golfeto kaj strando, al kiu peze plaŭdis plumbe grizaj ondetoj el venena likvaĵo. Friska vento alblovis la gasmiksaĵon propran de ĉi forgesinda gruzero en la universo kaj plenigis per ĝi miajn pulmojn. Aĥ! Kia stimulo! Kia vertiĝa volupto!
 
 
 Subite io kontraste interrompis la violruĝan ĉielbrilon.
@@ -905,9 +905,7 @@ Nu, en mia prezento al infanoj, mi perceptis pozitivan reagon de la gepatroj, ka
 
 Sincere dirite mi ŝatus denove aktive rilati al muziko.
 
-Fakte en Hels mi transdonis kanton al ”Esperanto Desperado”. Kaj mi eĉ tradukis kanton de la grupo Traŝ-
-
-Bog por la k-disko ”Esperanto subgrunde”. Finfine, kiu scias, eble mi povos verki tekstojn laŭmende, aŭ eĉ en venonta kompilaĵo de Vinilkosmo oni povos aŭskulti min. Jes, sendube allogaj proponoj.
+Fakte en Hels mi transdonis kanton al ”Esperanto Desperado”. Kaj mi eĉ tradukis kanton de la grupo TraŝBog por la k-disko ”Esperanto subgrunde”. Finfine, kiu scias, eble mi povos verki tekstojn laŭmende, aŭ eĉ en venonta kompilaĵo de Vinilkosmo oni povos aŭskulti min. Jes, sendube allogaj proponoj.
 
 Tuj post tiom brila kaj ekscitiga rakonto, apenaŭ reveninte el la emocioj, Miguel jam forkuris al siaj multnombraj taskoj.
 
@@ -1132,7 +1130,7 @@ J O R G E C A M A C H O
 
 PINTE KAJ PONTE”
 
-La nova Plena Ilustrita Vortaro, majstroverko de Michel Duc Goninaz, aŭ la jam kompletigita kaj aperinta Granda Vortaro Hispana- Esperanto de Fernando de Diego, estas, se uzi ar˛itekturan metaforon, katedraloj. Sed nia lingvo, ties parolantaro kaj ĉi ties historio bezonas ne nur katedralojn, sed ankaŭ pontojn, kaj Miguel Gutiérrez Adúriz, konata ankaŭ kiel Liven Dek, Adúriz aŭ Migueluco, estas bona ekzemplo de tio.
+La nova Plena Ilustrita Vortaro, majstroverko de Michel Duc Goninaz, aŭ la jam kompletigita kaj aperinta Granda Vortaro Hispana- Esperanto de Fernando de Diego, estas, se uzi arĥitekturan metaforon, katedraloj. Sed nia lingvo, ties parolantaro kaj ĉi ties historio bezonas ne nur katedralojn, sed ankaŭ pontojn, kaj Miguel Gutiérrez Adúriz, konata ankaŭ kiel Liven Dek, Adúriz aŭ Migueluco, estas bona ekzemplo de tio.
 
 Kiam ni konatiĝis, en la Internacia Simpozio pri Sporto en la Moderna Socio, en Madrido, 1982, mi estis preskaŭ 15-jara junulo, kaj li aĝis kelkajn jarojn malpli ol
 
@@ -1257,7 +1255,7 @@ mi eksidis sur la liton . . . mi trafoliumis la kajeron kaj ne komprenis la intr
 
 ”Mata,” mi firme asertis posedon de ŝia nomo, ”ĉu vi povas rekomendi lokan trinkaĵon?”
 
-”A˛, Koŝalu, vi estas amuzulo!” ŝia rido premiis min milfoje pro neintencita ŝerco, kaj do mi mem senbride ridis. Jes, kompreneble mi sciis, ke nenio kreskas en tiu loko, el kiu oni povus fari trinkaĵon!
+”Aĥ, Koŝalu, vi estas amuzulo!” ŝia rido premiis min milfoje pro neintencita ŝerco, kaj do mi mem senbride ridis. Jes, kompreneble mi sciis, ke nenio kreskas en tiu loko, el kiu oni povus fari trinkaĵon!
 
 ”Nu,” fine mi regis min, ”kion vi mem trinkas?” Dum sekundo mi esperis, ke ŝi virtuline diros, ke ŝi tute ne trinkas.
 
@@ -1267,9 +1265,9 @@ mi eksidis sur la liton . . . mi trafoliumis la kajeron kaj ne komprenis la intr
 
 Abrupte mi turnis min al la parolinto, ĉifone vestita blankulaĉo, kiu ĝis tiam restis nevidebla ie flanke de mi.
 
-Mi sentis indignon pro tiu insulto, kaj mi atendis: Mata devus nur indiki malplezuron pri liaj vortoj, kaj mi pugnodraŝus la aĉulon. Sed ho ve! ŝi ridegis kaj kokete ŝajnigis vangofrapi tiun subhoman blankan vizaĝon, kaj fine karesis ĝin. ”Na na karulo, vi nur ĵaluzas, ke mi povas trinki pli ol vi!” Refoje rido eksplodis el ŝia buŝo, sed ĉi-foje ne estis pura birdotrilo, mi kredis aŭdi e˛on de ŝakala ululo.
+Mi sentis indignon pro tiu insulto, kaj mi atendis: Mata devus nur indiki malplezuron pri liaj vortoj, kaj mi pugnodraŝus la aĉulon. Sed ho ve! ŝi ridegis kaj kokete ŝajnigis vangofrapi tiun subhoman blankan vizaĝon, kaj fine karesis ĝin. ”Na na karulo, vi nur ĵaluzas, ke mi povas trinki pli ol vi!” Refoje rido eksplodis el ŝia buŝo, sed ĉi-foje ne estis pura birdotrilo, mi kredis aŭdi eĥon de ŝakala ululo.
 
-”E˛ . . .” mi gustumis iom amaran salivon en la buŝo,
+”Eĥ . . .” mi gustumis iom amaran salivon en la buŝo,
 
 ”mi prenos la mildan vinon tie.” Ne, mi ne volis divorci ŝin, sed ŝi bone sciu, ke tia krudeco ne plaĉas al mi.
 
@@ -1353,7 +1351,7 @@ Mia rigideco tiel ridigis ŝin, ke malgraŭvole ankaŭ mi ridetis, kaj eĉ fortu
 
 ŝia voĉo iĝis afereca. ”Mi volas fari al vi komplezon.”
 
-”E˛, kian komplezon?”
+”Eĥ, kian komplezon?”
 
 
 ”ĉi-vespere post la deĵorado mi venos fiki kun vi. Mi estas tre bona en la lito.”
@@ -1362,7 +1360,7 @@ Mi ne trovis vortojn. ”Vi iom timas min, ĉu ne?” ŝi ridetis tenere kaj kap
 
 Ankoraŭ senvorte mi intencis eliri, sed ial hezitis.
 
-”A˛ cetere, se vi pripensos forbari min el via ĉambro, ne provu, vi ne povos. La pordo ne estas ŝlosebla.” Tion ŝi diris tute ofice, objektive. ”Simple kapitulacu kaj ĝuu.
+”Aĥ cetere, se vi pripensos forbari min el via ĉambro, ne provu, vi ne povos. La pordo ne estas ŝlosebla.” Tion ŝi diris tute ofice, objektive. ”Simple kapitulacu kaj ĝuu.
 
 Ree, bonan apetiton.” Per tio ŝi instrukciis al mi foriri kaj iel plenigi la tempon, ĝis ŝi venos.
 
@@ -1372,12 +1370,12 @@ Sciante iom pri miaj estetikaj normoj, ĉu ŝi penos kontentigi ilin?
 
 Damne, mi ne devas kapitulaci al ŝi! ĉu mi estas sur la sama nivelo kiel la bando da blankulaĉoj, kun kiuj ŝi probable laŭvice fikas?
 
-A˛, tiu virina korpo! Kiom da monatoj mi ne havis virinon en miaj brakoj? Tiel belan neniam!
+Aĥ, tiu virina korpo! Kiom da monatoj mi ne havis virinon en miaj brakoj? Tiel belan neniam!
 
 Eskapinte el la ĉambro de la parolema brunhaŭta greko, mi eĉ iom promenis laŭ la polva aŭtovojo, kvankam unu parto de mia cerbo diris al mi, ke la pejzaĝo tute ne meritas promenon.
 
 
-A˛, mi subite rigardis mian horloĝon. La dekdua kaj dek minutoj! Tam la kolerikulo ordonis al mi reveni tagmeze. Mi ne kuraĝis malobei. Rapide mi marŝis al lia kabano.
+Aĥ, mi subite rigardis mian horloĝon. La dekdua kaj dek minutoj! Tam la kolerikulo ordonis al mi reveni tagmeze. Mi ne kuraĝis malobei. Rapide mi marŝis al lia kabano.
 
 Li vidis min veni sed eĉ ne levis la kapon. ”Kelkaj homoj estas pli bonŝancaj, ol ili meritas,” li elkraĉis. ”Donu al min kvindek, kaj forprenu vian ĉaraĉon.” Li tamen aldonis frazon, kiu el lia buŝo estis certe senparalele afabla. ”Vi vere estas bonŝanca, ke mi trovis precize la ĝustan pecon en alia vrako.”
 
@@ -1481,7 +1479,7 @@ La veturilo ekmoviĝas inter pliaj aplaŭdoj kaj sloganoj.
 
 spurojn sur ŝia vizaĝo, precipe ĉirkaŭ la okuloj. Sed ŝia agmaniero konservas ĉarmon kaj allogon.
 
-—Kiom vi aĝas nun? — li diras, kaj tuj aldonas: — Mi pardonpetas. Mi pensis laŭte. Senkulpigu, mi mona˛is dum dudek jaroj.
+—Kiom vi aĝas nun? — li diras, kaj tuj aldonas: — Mi pardonpetas. Mi pensis laŭte. Senkulpigu, mi monaĥis dum dudek jaroj.
 
 —Kvindek unu, kaj senkulpigita. La tempo pasas eĉ pli rapide ekster la karcero, ĉu?
 
@@ -1614,7 +1612,7 @@ Sed tridekjara Goldeno, en la jaro 2196, ankoraŭ ne malkovris tiun serenan flan
 
 4.
 
-Sternite sur la fraŭleska lito en la mallarĝa ĉambro de sia nova domo, Goldeno la kvindekjara, la ĵusa eksmallibe-rulo, memoras, ke sur simila kuŝejo li kaj Helina amoris, kaj identan plafon-angulon li rigardis, kiam la kor-batoj malrapidiĝis kaj ŝia spirado iĝis pli konstanta kaj profunda. Helina signifis por li la revelacion, ke la spirito povas neniom ĉe la korpo, dum ĉia korpa sperto penetras en la animon kun senfina reeą efiko. Kvankam Helina devus reprezenti al li nur pasintaĵon eĉ iom amaran, ŝi definitive muldis ĉian lian senton pri virino aŭ pri
+Sternite sur la fraŭleska lito en la mallarĝa ĉambro de sia nova domo, Goldeno la kvindekjara, la ĵusa eksmallibe-rulo, memoras, ke sur simila kuŝejo li kaj Helina amoris, kaj identan plafon-angulon li rigardis, kiam la kor-batoj malrapidiĝis kaj ŝia spirado iĝis pli konstanta kaj profunda. Helina signifis por li la revelacion, ke la spirito povas neniom ĉe la korpo, dum ĉia korpa sperto penetras en la animon kun senfina reeĥ efiko. Kvankam Helina devus reprezenti al li nur pasintaĵon eĉ iom amaran, ŝi definitive muldis ĉian lian senton pri virino aŭ pri
 
 
 ĝuado. ŝi fantomplenigis lian fantazion, kiam la korpo serĉis pretekstojn por malstreĉi voluptemon. Li neniam kapablis identigi la precizan momenton, kiam li samtempe malkovris, ke ŝi tute ne taŭgas por li, kaj ke li ŝin absolute bezonas.
@@ -1726,7 +1724,7 @@ La bildon de monda heroo, kiun li neniam aŭdis, eĉ ne lerneje, priironii. La k
 
 —Kie diable li estas! — Abrupta malfermo de la pordo.
 
-— A˛, jen, ĉi tie. Pardonu min, ĉu vi ripozis?
+— Aĥ, jen, ĉi tie. Pardonu min, ĉu vi ripozis?
 
 La policisto videble sincere bedaŭras, ke li ĝenis la fa-man Goldenon ĉirusvajtis, eble baldaŭan prezidenton.
 
@@ -1873,9 +1871,7 @@ Sed ĉu vere ili eĉ ne influis vian politikan penson? Via avo . . .
 
 —Aŭskultu. La Kabeistoj, inkluzive mian avon, estis nur teroristoj. Movitaj eble de grandiozaj ideoj, sed ĉefe de individua kaj grupa nekapablo prijuĝi faktojn kaj perspektivojn. Oni neniam volis paroli pri ili, ĝis antaŭ kelkaj jaroj eĉ tute ne eblis tion fari publike, ĉar ilia sola ekzisto ŝajnis makulo en mondo feliĉigita de la fina venko. Sed oni devas scii ke ankaŭ en politiko ĉiu ago produktas reagon. Post la eventoj de 2037, la antaŭaj esperantistoj ekdividis sin en du grupojn: la entuziasmuloj, kiuj sincere ĝojis pro la efektiviĝo de la granda sonĝo de l’ homaro sed ankaŭ tuj ekprofitis de la grandaj novaj eblecoj, kiujn la enkonduko de esperanto favoris je labora kaj perlabora niveloj; kaj la dubemaj, kiuj asertis ke, ĉar esperanto estas ne nur lingvo sed ankaŭ pensmaniero, oni ne rajtas trudi ĝin al ĉiuj homoj sen antaŭe konvinki ilin. Pluraj esperantistoj ĉesis tiam aktivi pri la lingvo; unue ĉar kreskanta nombro da junaj talentoj pliakri-gis la konkurencon ĉe ĉiuj taskoj postulantaj lingvoko-non, sed ja ankaŭ ĉar tiu speco de idealistoj ekmalŝatis esperanton tuj kiam ĝi ekvenkis. Antaŭ kvin jaroj aperis verko de la psikoantropologo Taso Karavaro ĝuste pri
 
-”ĉesismo kaj la fina venko”. Tie la aŭtoro skizas analizon pri la psiko de tiuj, kiuj ĉesis labori por kaj pri esperanto ekde ĝia oficiala akcepto; ili apartenas, laŭ Karavaro, al la karaktertipo de la nekontentigeblaj, subtipo maso-
-
-˛isma, nuanco defet-ama; la danĝera speco de tiu grupo estis ĝuste la Kabeistoj, kiuj forte kontraŭbatalis la enkondukon de la universala lingvo demagogie subten-ante la pigrecon de la malkleruloj kaj eĉ organizante bomb-atencojn kaj la kidnapon de la fama tonkina profesoro Han Fri; ĝuste kiam ili atingis tiajn ekscesojn, la registaroj, pli kaj pli emaj agnoski ĝeneralan plan-aŭtoritaton al Tutmonda Asembleo, decidis elradikigi la misherbon. Datiĝas de tiu periodo la unuaj oficialaj klopodoj malpermesi, en certaj cirkonstancoj de la socia kaj labora vivo, la uzadon de la naciaj lingvoj; tio komence estis ruzaĵo por malkovri la ribelulojn, kiuj, pro sia infa-neca sinteno antaŭ la vivo, ankaŭ ne kapablis sekvi rigo-ran strategion de sekreteco, naive sin montradis kaj tiel praktike memdenuncis. Mi varme rekomendas al vi ĉiuj
+”ĉesismo kaj la fina venko”. Tie la aŭtoro skizas analizon pri la psiko de tiuj, kiuj ĉesis labori por kaj pri esperanto ekde ĝia oficiala akcepto; ili apartenas, laŭ Karavaro, al la karaktertipo de la nekontentigeblaj, subtipo masoĥisma, nuanco defet-ama; la danĝera speco de tiu grupo estis ĝuste la Kabeistoj, kiuj forte kontraŭbatalis la enkondukon de la universala lingvo demagogie subten-ante la pigrecon de la malkleruloj kaj eĉ organizante bomb-atencojn kaj la kidnapon de la fama tonkina profesoro Han Fri; ĝuste kiam ili atingis tiajn ekscesojn, la registaroj, pli kaj pli emaj agnoski ĝeneralan plan-aŭtoritaton al Tutmonda Asembleo, decidis elradikigi la misherbon. Datiĝas de tiu periodo la unuaj oficialaj klopodoj malpermesi, en certaj cirkonstancoj de la socia kaj labora vivo, la uzadon de la naciaj lingvoj; tio komence estis ruzaĵo por malkovri la ribelulojn, kiuj, pro sia infa-neca sinteno antaŭ la vivo, ankaŭ ne kapablis sekvi rigo-ran strategion de sekreteco, naive sin montradis kaj tiel praktike memdenuncis. Mi varme rekomendas al vi ĉiuj
 
 
 la legadon de la eseo de Karavaro. i troveblas en ĉiuj infoduktoj.
@@ -2056,7 +2052,7 @@ Li estas la sola kaj vera Superheroo de la Kanto. Laŭ mi, la aliaj kavaliroj po
 
 Aventura migrado. La princo Sigfrido forlasas sian reĝan kastelon kaj migradas tra la mondo. Li unue laboras ĉe forĝisto, poste venkas drakon kaj submetas la sub-teran gnom-popolon nomatan Nibelungoj, kies reĝo li fariĝas.
 
-Sorĉita glavo. Same kiel A˛ilo (Iliado), ankaŭ Sigfrido estas nevundebla, krom ĉe unu sola korpo-parto. Al
+Sorĉita glavo. Same kiel Aĥilo (Iliado), ankaŭ Sigfrido estas nevundebla, krom ĉe unu sola korpo-parto. Al
 
 
 tio aldoniĝas, ke li posedas sorĉitan glavon, Balmung, (komparu kun ”Excalibur” de la reĝo Arturo, ”Durlind-ana” de Orlando ktp); krome, li povas surmeti sorĉmantelon, danke al kiu li fariĝas nevidebla.
@@ -2168,7 +2164,7 @@ LA NIGRA KATO
 
 Kara amikino,
 
-La peza aŭgusto jam transvadis sian duonon. De fore nin algestas la aŭtuno paraŝut-folia. ĉi tie la ĉielo plue serenas kaj sufokas, rikane pri la ŝtormoj kiuj pla-gas Eŭropon norde kaj centre. Aŭstrio, ĉe˛io kaj Hun-gario dronas diluve. Miloj da homoj senhejmaj, kaj ma-teriaj damaĝoj preterkalkule. ĉi tie jam videblas svagaj primicoj aŭtunaj, por la okuloj kiuj scias rigardi. Hieraŭ mi rimarkis flavaj iom da platan-folioj en ĉi kvartalo dormeja. Multaj jam fleksas la petiolon sub la pezo de l’
+La peza aŭgusto jam transvadis sian duonon. De fore nin algestas la aŭtuno paraŝut-folia. ĉi tie la ĉielo plue serenas kaj sufokas, rikane pri la ŝtormoj kiuj pla-gas Eŭropon norde kaj centre. Aŭstrio, ĉeĥio kaj Hun-gario dronas diluve. Miloj da homoj senhejmaj, kaj ma-teriaj damaĝoj preterkalkule. ĉi tie jam videblas svagaj primicoj aŭtunaj, por la okuloj kiuj scias rigardi. Hieraŭ mi rimarkis flavaj iom da platan-folioj en ĉi kvartalo dormeja. Multaj jam fleksas la petiolon sub la pezo de l’
 
 sezono malfrua, sin liberigas de la patrina trunko, kaj ilin ne anstataŭas novaj kompanoj. ĉiu sezono kaŝas la memoron de l’ antaŭa kaj kovas la deziron de l’ posta.
 
@@ -2261,7 +2257,7 @@ Eklernanto de la lingvo sur la unua paĝo malkovras ke pluraj inaj substantivoj 
 
 (Esperanto aŭtodidakte, 1989, p. 46, 100, 101), ”Al Maria, Karina kaj Hajnal pro respektive refoja pacienco, babilemo kaj ĉarmo” (dediĉo en Tendaraj Tagoj, kajero unu, de Stefan MacGill, 1993). ĉi-kajere sur paĝo 6 tekstas:
 
-”Natalio estas svisino, Tuzla estas jugoslavino . . .” Krome oni povus citi multajn bibliajn kaj klasikajn proprajn nomojn: Lucifer, Miąel, Levjatan, Vojski . . .
+”Natalio estas svisino, Tuzla estas jugoslavino . . .” Krome oni povus citi multajn bibliajn kaj klasikajn proprajn nomojn: Lucifer, Miĥel, Levjatan, Vojski . . .
 
 Kaj kion diri pri la vortoj hodiaŭ, morgaŭ kaj hieraŭ?
 
@@ -2361,9 +2357,9 @@ konataj estas la ekzemploj kun prepozicioj kiaj sub, super kaj similaj: ”la mu
 ”Batali kontraŭ tia natura emo en la elparolado ŝajnas al mi afero tute sencela kaj senbezona . . .” (Respondo 56, Oficiala Gazeto, IV, 1911, p. 222). Kion vi pensus, se dum kongreso vi aŭdus anoncanton elparoli: ”PosT-tagmeze
 
 
-ni rendevuos ĉi tie je la tria”? Oni trovus tion afekta. Do, esceptoj allasatas kaj eĉ kelkaj ennormiĝis. ĉu la transiro de te˛nika al teknika, de ar˛itekto al arkitekto, de aręologio al arkeologio, por ne paroli pri Hhinujo, ne estis siatempe aŭ estas nun pliaj esceptoj je la normo?
+ni rendevuos ĉi tie je la tria”? Oni trovus tion afekta. Do, esceptoj allasatas kaj eĉ kelkaj ennormiĝis. ĉu la transiro de teĥnika al teknika, de arĥitekto al arkitekto, de arĥologio al arkeologio, por ne paroli pri Hhinujo, ne estis siatempe aŭ estas nun pliaj esceptoj je la normo?
 
-Eblus interpreti ĉi tiun naŭan regulon kvazaŭ ĝi inklu-zivus la aserton ke ĉiu fonemo respondas al unu litero kaj inverse. Tion subtenas la diroj de Zamenhof: ”la uzado de unu litero por unu sono estas multe pli logika ol la uzado de du literoj” kaj ”la fina leĝo por nia ortografio estos: ”por unu sono unu litero” (Lingvaj respondoj, n-ro 58, La Esperantisto, 1891). Sed ĉi-rilate la Fundamento mem, post la listo de la literoj, nuligas la absolutan re-gulecon: ”Rimarko. Presejoj, kiuj ne posedas la literojn ĉ, ĝ, ˛, ĵ, ŝ, ŭ, povas anstataŭ ili uzi ch, gh, hh, jh, sh, u.”
+Eblus interpreti ĉi tiun naŭan regulon kvazaŭ ĝi inklu-zivus la aserton ke ĉiu fonemo respondas al unu litero kaj inverse. Tion subtenas la diroj de Zamenhof: ”la uzado de unu litero por unu sono estas multe pli logika ol la uzado de du literoj” kaj ”la fina leĝo por nia ortografio estos: ”por unu sono unu litero” (Lingvaj respondoj, n-ro 58, La Esperantisto, 1891). Sed ĉi-rilate la Fundamento mem, post la listo de la literoj, nuligas la absolutan re-gulecon: ”Rimarko. Presejoj, kiuj ne posedas la literojn ĉ, ĝ, ĥ, ĵ, ŝ, ŭ, povas anstataŭ ili uzi ch, gh, hh, jh, sh, u.”
 
 Krome tekstas ke oni ”povas” uzi ĉi tiujn anstataŭojn. En la praktiko oni renkontas plurajn aliajn, precipe: cx, gx, hx, jx, sx, ux, ktp.
 
@@ -2387,7 +2383,7 @@ Jen aliaj kazoj, kie la ĉefa signifo-elemento ne staras en la fino: maneto, vir
 
 Vaste konatas la nefinitaj (kaj nefineblaj) diskutoj pri la transitiveco de la verboj aŭ pri vortkategorioj kaj ra-dikkarakteroj: gladilo, ŝlosilo, fosilo, sed broso, martelo, pi-oĉo; kudristino, okulisto, sed tajloro, oftalmologo . . .ĉe vortoj kiaj japano, koreo, portugalo, vjetnamo, egipto
 
-. . . ĉu ni simple kunigu la ”vortojn”: japan-an-o, portugal-an-o, kore-an-o, vjetnam-an-o, egipt-an-o, ktp? Ege komplika kampo de la lingvo, kun multnombraj esceptoj kaj embuskoj, kiuj mem po iomąmeleone ŝanĝiĝas.
+. . . ĉu ni simple kunigu la ”vortojn”: japan-an-o, portugal-an-o, kore-an-o, vjetnam-an-o, egipt-an-o, ktp? Ege komplika kampo de la lingvo, kun multnombraj esceptoj kaj embuskoj, kiuj mem po iomĥmeleone ŝanĝiĝas.
 
 12 ĉe alia nea vorto la vorto ”ne” estas forlasata.
 
@@ -2656,13 +2652,13 @@ Kvankam se ni bone analizas la poemon, ĝi estas plena de tiuj mirindaj metaforo
 
 Vero estas, ke Cigana Romancaro estas riĉa trezoro konsistanta el interesaj popolaj rakontoj, en kiuj ne mankas tiuj, kiuj pli emfazas la lirikan detalon ol la emocion de la rakonta priskribo. Unu el tiuj estas sendube tiu poemo titolita
 
-La mona˛ino-ciganino.
+La monaĥino-ciganino.
 
 Silento el kalk’ kaj mirto.
 
 Inter herboj fajnaj malvoj.
 
-Mona˛in’ sur ŝtofo flava
+Monaĥin’ sur ŝtofo flava
 
 brodas bele keirantojn.
 
@@ -2703,7 +2699,7 @@ La kvin vundoj de Jesuo
 
 el la Almeria kampo.
 
-En la mona˛in-okuloj
+En la monaĥin-okuloj
 
 galopadas du rajdantoj,
 

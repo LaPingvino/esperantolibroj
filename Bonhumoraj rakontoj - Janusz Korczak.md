@@ -538,7 +538,7 @@ vidis, ke ĉifonulo volis enverŝi al malfeliĉa knabo bran-don en la buŝon.
 
 ”Se ne — estu ne,” respondis tiu homo kaj foriris.
 
-Mi ne ripetos ĉion, kion oni diris, mi silentos pri la nombro da amplenaj vortoj diritaj pri homa mizero, pri sennoma, fremda, malpura fripono — tiuj ĉi vortoj foriĝis seneę. Kaj en la aro, krom homoj kun diplomoj, krom homoj, havantaj molajn sentemajn korojn, krom virinoj, kies cerbo estas pli ema elpremi larmojn el la okuloj — troviĝis ankaŭ komizoj, junaj librotenistoj, anoncagentoj, diversspecaj makler istoj, — kaj ili ĉiuj pli aŭ malpli poezieme, pli aŭ malpli laŭte, per pli aŭ malpli bona parolmaniero kompatis tiun ĉi malriĉulon.
+Mi ne ripetos ĉion, kion oni diris, mi silentos pri la nombro da amplenaj vortoj diritaj pri homa mizero, pri sennoma, fremda, malpura fripono — tiuj ĉi vortoj foriĝis seneĥ. Kaj en la aro, krom homoj kun diplomoj, krom homoj, havantaj molajn sentemajn korojn, krom virinoj, kies cerbo estas pli ema elpremi larmojn el la okuloj — troviĝis ankaŭ komizoj, junaj librotenistoj, anoncagentoj, diversspecaj makler istoj, — kaj ili ĉiuj pli aŭ malpli poezieme, pli aŭ malpli laŭte, per pli aŭ malpli bona parolmaniero kompatis tiun ĉi malriĉulon.
 
 Kio fariĝis kun li, mi ne diros — ĉar estas en tio neniu spritaĵo — mi volis nur konstati, ke ekzistas koroj kaj sentoj.
 
@@ -727,15 +727,15 @@ Tio kostis al mi fortojn kaj sanon, sed oni ja diras, ke alkutimiĝo estas dua n
 
 Profesio
 
-Kutime oni diras: sinjoro Wladislaw estas advokato, sinjoro Piotr estas ęmiisto, sinjoro Kazimir estas instruisto, sinjoro Jan kuracisto.
+Kutime oni diras: sinjoro Wladislaw estas advokato, sinjoro Piotr estas ĥmiisto, sinjoro Kazimir estas instruisto, sinjoro Jan kuracisto.
 
-Sed plej ofte oni devus diri: vivcirkonstancoj faris sinjoron Wladislawon advokato, cirkonstancoj de la vivo faris sinjoron Piotron ęmiisto, danke al diversaj kondiĉoj sinjoro Kazimir fariĝis instruisto. Estas kvazaŭ la samo, tamen ne tute — mi baldaŭ klarigos la aferon. Mi ne scias, leganto, kiu vi estas, supozu, ke vi estas advokato, kaj vi nur ekpensu, ekkonsideru kaj respondu: ĉu vi devis fariĝi advokato, kaj kiaj cirkonstancoj influis tion, ke vi fariĝu advokato? ĉu vi ne povus esti hodiaŭ telegrafisto, muzikinstruisto, funebra entreprenisto, im-posta inspektoro, dentisto, agronomo, akuŝisto, tram-kontrolisto, bierfabrikanto, tanisto aŭ hotelposedanto?
+Sed plej ofte oni devus diri: vivcirkonstancoj faris sinjoron Wladislawon advokato, cirkonstancoj de la vivo faris sinjoron Piotron ĥmiisto, danke al diversaj kondiĉoj sinjoro Kazimir fariĝis instruisto. Estas kvazaŭ la samo, tamen ne tute — mi baldaŭ klarigos la aferon. Mi ne scias, leganto, kiu vi estas, supozu, ke vi estas advokato, kaj vi nur ekpensu, ekkonsideru kaj respondu: ĉu vi devis fariĝi advokato, kaj kiaj cirkonstancoj influis tion, ke vi fariĝu advokato? ĉu vi ne povus esti hodiaŭ telegrafisto, muzikinstruisto, funebra entreprenisto, im-posta inspektoro, dentisto, agronomo, akuŝisto, tram-kontrolisto, bierfabrikanto, tanisto aŭ hotelposedanto?
 
 ĉu senkonsidere al pozicio kaj al bonstato de viaj gepatroj, al geografia larĝeco kaj al vivcirkonstancoj vi fariĝus tio, kio vi estas? ĉu vi, se vi naskiĝus en apudmara malriĉa familio, nun ne estus maristo kaj ne ĉasus balenojn, anstataŭ stari en juĝejoj, petskribadi, kuradi al notarioj kaj al juĝaj ekzekutistoj? ĉu vi, se via patro havus konsuman butikon aŭ botistan metiejon, tiukaze ne estus kalandril-posedanto, aŭ kelnero en restoracio, aŭ mun-tisto en iu ferfabriko?
 
 Leganto kuracisto! Se via patrino siatempe estus estinta unua baletistino sur scenejo, ĉu vi nun ne saltus en baleto, anstataŭ esplorfrapi ventrojn kaj skribi: oleum ricini?
 
-Leganto literaturisto! Se via patro havus iam tinkture-jon, fabrikon de ŝmiraĵo por purigi arĝentajn objektojn, aŭ fabrikon de karbonacida akvo, ĉu vi nun ne estus sinjoro ęmiisto, kaj ĉu vi ne pretigus Ems-an aŭ sodan akvon, aŭ ŝmiraĵon kontraŭ kaloj anstataŭ verki novelojn aŭ artikolojn? ĉu sub varmega itala ĉielo vi ne estus prefere ananas-plantisto aŭ eksportisto de oranĝoj kaj de citronoj al la malproksima nordo? Se vi naskiĝus en proksimeco de preĝejo, vi eble estus orgenisto, — edukita inter fervojistoj vi eble estus staciestro aŭ maŝinis-to de pasaĝeraj vagonaroj. Se vi heredus de seninfana onklino grandan domon, vi eble estus sinjoro kasisto, aŭtomobil-fabrikanto, doktoro de filozofio, aŭ krupiero en Monte Carlo.
+Leganto literaturisto! Se via patro havus iam tinkture-jon, fabrikon de ŝmiraĵo por purigi arĝentajn objektojn, aŭ fabrikon de karbonacida akvo, ĉu vi nun ne estus sinjoro ĥmiisto, kaj ĉu vi ne pretigus Ems-an aŭ sodan akvon, aŭ ŝmiraĵon kontraŭ kaloj anstataŭ verki novelojn aŭ artikolojn? ĉu sub varmega itala ĉielo vi ne estus prefere ananas-plantisto aŭ eksportisto de oranĝoj kaj de citronoj al la malproksima nordo? Se vi naskiĝus en proksimeco de preĝejo, vi eble estus orgenisto, — edukita inter fervojistoj vi eble estus staciestro aŭ maŝinis-to de pasaĝeraj vagonaroj. Se vi heredus de seninfana onklino grandan domon, vi eble estus sinjoro kasisto, aŭtomobil-fabrikanto, doktoro de filozofio, aŭ krupiero en Monte Carlo.
 
 Do nur vivcirkonstancoj faris vin tio, kio vi estas.
 
@@ -863,7 +863,7 @@ Poste junulo sidiĝis apud mi; li havis viglajn, pruden-tajn okulojn, malzorgema
 ”Vi estas sola, kaj ankaŭ mi estas sola, ni ne interŝanĝu niajn nomojn, al kio tio utilos? Jen printempo, suno, freŝa verdaĵo, paseroj. Mi scias, ke la samaj sentoj ludas nun en niaj koroj. Kiam oni vidas tiun ĉi junan vivon,
 
 
-tiom da brilo, oni nepre devas ami. Ni, urbloĝantoj, tiel malmulte komunikiĝantaj kun la naturo, surŝutitaj per strata polvo, ĉirkaŭataj de venenaj fabrikhaladzoj — ni perdis la bondeziran senton al homoj. Mi volus varme-ge, tiel korege, sincere interparoli kun iu, trovi fratan e˛on en frata koro …”
+tiom da brilo, oni nepre devas ami. Ni, urbloĝantoj, tiel malmulte komunikiĝantaj kun la naturo, surŝutitaj per strata polvo, ĉirkaŭataj de venenaj fabrikhaladzoj — ni perdis la bondeziran senton al homoj. Mi volus varme-ge, tiel korege, sincere interparoli kun iu, trovi fratan eĥon en frata koro …”
 
 ”Jes,” interrompis min la junulo, ”estas tre belege, kion vi parolas, sed mi kutimas bone ekkoni homon, an-taŭ ol mi komencos interparoli kun li. Mi ne scias, kiu vi estas: modernulo, secesionisto, ĉu blanka ĉu ruĝa (poli-tikaj partioj).”
 
@@ -917,7 +917,7 @@ Sidiĝis apud mi knabino pudrita.
 
 ”Oj! oj! kompreneble,” ŝi respondis kaj alproksimiĝis al mi.
 
-”Diru,” mi komencis malgaje, ”diru, ĉu tiu freŝeco de la naturo vekiĝinta al nova vivo, ne memorigas al vi vian infanecon, kiam vi estis malgranda kaj ĉasta, kiam vi ka-rese premis vian blankan frunton al la buŝo de via patrino? Kiam vi ne sciis, ke ekzistas malbonaj homoj en la mondo, ke tiom da malpuraĵoj kaj da maljustaĵoj mal-klara vivondo portas en larĝa rivero? Jen en via animo vekiĝas e˛o de la malproksimaj memoraĵoj kaj de forge-sitaj doloroj.”
+”Diru,” mi komencis malgaje, ”diru, ĉu tiu freŝeco de la naturo vekiĝinta al nova vivo, ne memorigas al vi vian infanecon, kiam vi estis malgranda kaj ĉasta, kiam vi ka-rese premis vian blankan frunton al la buŝo de via patrino? Kiam vi ne sciis, ke ekzistas malbonaj homoj en la mondo, ke tiom da malpuraĵoj kaj da maljustaĵoj mal-klara vivondo portas en larĝa rivero? Jen en via animo vekiĝas eĥo de la malproksimaj memoraĵoj kaj de forge-sitaj doloroj.”
 
 ”Certe, ke tio vekiĝas,” ŝi malgaje respondis, ”sed eble vi regalos min per vespermanĝo, he?”
 

@@ -142,7 +142,7 @@ Oni povus investi sian tutan monon, lasi ĝin por procente amasiĝi kaj rapidi a
 
 ”kvankam la tuta afero estas blago, laŭ mi. ”
 
-La tempo-vojaĝanto ridetis al ni. Tiam, ankoraŭ ridetante, kun la manoj profunde en la pantalonpoßoj, li malrapide eliris el la ĉambro kaj ni aŭdis liajn pantoflojn susuri en la longa koridoro al lia laborejo.
+La tempo-vojaĝanto ridetis al ni. Tiam, ankoraŭ ridetante, kun la manoj profunde en la pantalonpoŝoj, li malrapide eliris el la ĉambro kaj ni aŭdis liajn pantoflojn susuri en la longa koridoro al lia laborejo.
 
 La psikologo rigardis nin. ”Kion li povas havi?”
 
@@ -236,7 +236,7 @@ bingen kaj li tre akcentis la estingon de la kandelo. Sed kia-maniere la trompa�
 
 La postan ĵaŭdon mi ree iris al Richmond — supozeble mi
 
-estis unu el la plej oftaj gastoj de la tempo-vojaĝanto — kaj alvenante malfrue, trovis kvar aŭ kvin virojn jam en lia salono. La medicinisto staris antaŭ la fajro kun paperfolio en unu mano kaj poßhorloĝo en la alia. Mi ĉirkaŭserĉis la tempo-vojaĝanton, kaj — ”Estas jam la sepa kaj duono”, diris la medicinisto, ”eble ni komencu la vespermanĝon?”
+estis unu el la plej oftaj gastoj de la tempo-vojaĝanto — kaj alvenante malfrue, trovis kvar aŭ kvin virojn jam en lia salono. La medicinisto staris antaŭ la fajro kun paperfolio en unu mano kaj poŝhorloĝo en la alia. Mi ĉirkaŭserĉis la tempo-vojaĝanton, kaj — ”Estas jam la sepa kaj duono”, diris la medicinisto, ”eble ni komencu la vespermanĝon?”
 
 ”Kie estas — ?” mi diris, nomante nian gastiganton.
 
@@ -305,7 +305,7 @@ mi travivis ok tagojn … tiajn tagojn, kiajn neniu homo antaŭe travivis. Mi es
 
 ĝis mi diris tiun ĉi aferon al vi. Tiam mi enlitiĝos. Sed neniaj interrompoj! ĉu konsentite?”
 
-”Konsentite”, diris la redaktoro, kaj ni aliaj e˛is ”Konsentite.” Kaj je tio la tempo-vojaĝanto komencis sian rakonton, kiel mi skribos ĝin. Li klinis sin malantaŭen en la seĝo unue kaj parolis kiel laculo. Poste li fariĝis pli vigla. Skribante ĝin mi sentegas la netaŭgecon de plumo kaj — kaj super ĉio
+”Konsentite”, diris la redaktoro, kaj ni aliaj eĥis ”Konsentite.” Kaj je tio la tempo-vojaĝanto komencis sian rakonton, kiel mi skribos ĝin. Li klinis sin malantaŭen en la seĝo unue kaj parolis kiel laculo. Poste li fariĝis pli vigla. Skribante ĝin mi sentegas la netaŭgecon de plumo kaj — kaj super ĉio
 
 
 mian propran netaŭgecon — por esprimi la kvaliton. Vi legos, mi supozas, sufiĉe atente, sed vi ne povas vidi la blankan, sin-ceran vizaĝon de la parolanto en la brila cirklo de la lampe-to, nek aŭdi la tonon de lia voĉo. Vi ne povas scii, kiel lia ak-cento sekvis la punktojn de la rakonto! La plimulto el ni aŭdantoj estis en la ombro, ĉar oni ne estis bruliginta la kande-lojn en la fumsalono, kaj estis videblaj nur la vizaĝo de la ĵurnalisto kaj la kruroj de la silentulo de la genuoj malsupren.
@@ -386,7 +386,7 @@ estas, kiel birdo eble sentas sin en la klara aero, sciante ke la akcipitro supr
 
 Post momento ni staris vizaĝon kontraŭ vizaĝo, mi kaj tiu ĉi malforta estaĵo el la estonto. Li venis rekte al mi kaj ridis en miajn okulojn. La manko de ia timo en lia mieno trafis min tuj. Tiam li turnis sin al la du aliaj, kiuj sekvis lin, kaj parolis al ili per stranga kaj tre dolĉa kaj flua lingvo.
 
-”Aliaj venis, kaj baldaŭ ĉirkaŭis min malgranda grupo de eble ok aŭ dek el tiuj ĉi elegantaj hometoj. Unu el ili alparo-lis min. Estas strange, ke venis al mi la penso, ke mia voĉo estas tro raŭka kaj basa por ili. Mi tial skuis la kapon, kaj, indikante miajn orelojn, reskuis ĝin. Li antaŭenpaŝis, hezitis, kaj tiam palpis mian manon. Tiam mi sentis aliajn molajn fingretojn sur miaj dorso kaj ŝultroj. Ili volis certiĝi, ke mi estas reala. En tio estis nenio timiga. Efektive, estis io pri tiuj ĉi belaj hometoj, kio inspiris konfidon — gracia ĝentileco, ia infana naiveco. Plue, ili aspektis tiel malfortikaj, ke supozeble mi povus disĵeti la tutan dekduon kiel keglojn. Sed mi faris subitan movon por averti ilin, kiam mi vidis iliajn rozkolorajn manetojn palpi la tempo-maŝinon. Feliĉe, tiam, kiam ne estis tro malfrue, mi pensis pri danĝero, kiun mi antaŭe forgesis, kaj klinante min super la relojn de la maŝino, mi malŝraŭbis la ilojn, kiuj funkciigas ĝin, kaj metis ilin en mian poßon.
+”Aliaj venis, kaj baldaŭ ĉirkaŭis min malgranda grupo de eble ok aŭ dek el tiuj ĉi elegantaj hometoj. Unu el ili alparo-lis min. Estas strange, ke venis al mi la penso, ke mia voĉo estas tro raŭka kaj basa por ili. Mi tial skuis la kapon, kaj, indikante miajn orelojn, reskuis ĝin. Li antaŭenpaŝis, hezitis, kaj tiam palpis mian manon. Tiam mi sentis aliajn molajn fingretojn sur miaj dorso kaj ŝultroj. Ili volis certiĝi, ke mi estas reala. En tio estis nenio timiga. Efektive, estis io pri tiuj ĉi belaj hometoj, kio inspiris konfidon — gracia ĝentileco, ia infana naiveco. Plue, ili aspektis tiel malfortikaj, ke supozeble mi povus disĵeti la tutan dekduon kiel keglojn. Sed mi faris subitan movon por averti ilin, kiam mi vidis iliajn rozkolorajn manetojn palpi la tempo-maŝinon. Feliĉe, tiam, kiam ne estis tro malfrue, mi pensis pri danĝero, kiun mi antaŭe forgesis, kaj klinante min super la relojn de la maŝino, mi malŝraŭbis la ilojn, kiuj funkciigas ĝin, kaj metis ilin en mian poŝon.
 
 Tiam mi turniĝis ree por eltrovi, kio estas farebla rilate al ko-munikado.
 
@@ -420,7 +420,7 @@ La koloritaj fenestroj, kiuj montris nur geometrian formon, estis multloke rompi
 
 sidante kiel eble plej proksime al mi, rigardis min kun intereso, kaj iliaj etaj okuloj brilis dum ili manĝis la fruktojn. ĉiuj estis vestitaj per la sama mola, sed forta, silkeca materialo.
 
-”Efektive ili manĝis nur fruktojn. Tiuj homoj de la malproksima estonto estis severaj vegetaranoj, kaj dum mi estis kun ili, malgraŭ viandaj avidoj, mi ankaŭ devis esti fruktomanĝa. Fakte mi trovis poste, ke ĉevaloj, brutoj, ŝafoj, hun-doj jam formortis kiel la i˛tiosaŭro. Sed la fruktoj estis ravaj; unu precipe, kiu ŝajne estis manĝebla dum mia tuta restado tie — ia faruneca aĵo kun triflanka ŝelo — estis aparte bongu-sta, kaj ĝi fariĝis mia ĉefa manĝaĵo. Unue tiuj ĉi strangaj fruktoj estis enigmo al mi, tiel same kiel la kuriozaj floroj, kiujn mi vidis, sed poste mi komencis kompreni ilin.
+”Efektive ili manĝis nur fruktojn. Tiuj homoj de la malproksima estonto estis severaj vegetaranoj, kaj dum mi estis kun ili, malgraŭ viandaj avidoj, mi ankaŭ devis esti fruktomanĝa. Fakte mi trovis poste, ke ĉevaloj, brutoj, ŝafoj, hun-doj jam formortis kiel la iĥtiosaŭro. Sed la fruktoj estis ravaj; unu precipe, kiu ŝajne estis manĝebla dum mia tuta restado tie — ia faruneca aĵo kun triflanka ŝelo — estis aparte bongu-sta, kaj ĝi fariĝis mia ĉefa manĝaĵo. Unue tiuj ĉi strangaj fruktoj estis enigmo al mi, tiel same kiel la kuriozaj floroj, kiujn mi vidis, sed poste mi komencis kompreni ilin.
 
 ”Tamen, mi rakontas al vi pri mia fruktomanĝo en la malproksimega estonto, ĉu ne? Tuj kiam mia apetito estis iomete pli sata, mi decidis fari firman klopodon por lerni la lingvon de tiuj ĉi novaj homoj miaj. Evidente tio devos esti mia venonta ago. ŝajnis al mi, ke la fruktoj estas taŭga bazo, kaj tenante iun el tiu mi komencis serion da demandaj sonoj kaj gestoj. Estis iom malfacile komuniki mian intencon. Unue miaj klopodoj kaŭzis surprizajn rigardojn aŭ neestingeblan ridadon, sed baldaŭ, iu helhara hometo ŝajnis ekkompreni mian geston kaj ripetis ian nomon. Ili devis babili kaj klarigi iom longe la aferon inter si, kaj miaj unuaj provoj fari la ra-vajn sonojn de ilia lingvo kaŭzis multege da amuzo. Tamen, mi sentis min kvazaŭ instruisto inter infanoj; mi persistis, kaj baldaŭ mi komprenis dudekon da substantivoj; kaj poste mi lernis kelkajn adjektivojn kaj eĉ la verbon ’manĝi’. Sed estis malrapida tasko, kaj la malgranduloj baldaŭ tediĝis kaj volis eviti mian demandadon. Pro tio mi decidis, iom devige, lasi
 
@@ -791,18 +791,14 @@ Mi penis memori ĝian formon. Mi havis malklaran impreson de io konata, sed je t
 
 ”Tamen, kiom ajn senpovaj estu la malgranduloj en la ĉeesto de sia mistera timo, mi estis malsame formita. Mi venis el tiu ĉi epoko nia, tiu ĉi matura printempo de la homa raso, kiam timo ne paralizas kaj mistero jam perdis sian terurigon.
 
-Mi, almenaŭ, defendos min. Sen plia prokrasto mi decidis fari al mi armilojn kaj fortikaĵon, kie mi povos dormi. Kun tiu rifuĝejo kiel centro, mi povos alrigardi tiun ĉi strangan mon-
-
+Mi, almenaŭ, defendos min. Sen plia prokrasto mi decidis fari al mi armilojn kaj fortikaĵon, kie mi povos dormi. Kun tiu rifuĝejo kiel centro, mi povos alrigardi tiun ĉi strangan mondon kun iom de tiu konfido, kiun mi perdis, kiam mi konstatis, kiaj estaĵoj ĉirkaŭas min ĉiunokte. Mi sentis, ke mi neniam ree povos dormi, ĝis mia lito estos sekura kontraŭ ili. Mi tremis pro teruro, kiam mi pensis kiel ili certe jam ekzamenis min.
 * Dinastio de frankaj reĝoj, nomitaj laŭ Karlo la Granda (742 — 814)
-
-
-don kun iom de tiu konfido, kiun mi perdis, kiam mi konstatis, kiaj estaĵoj ĉirkaŭas min ĉiunokte. Mi sentis, ke mi neniam ree povos dormi, ĝis mia lito estos sekura kontraŭ ili. Mi tremis pro teruro, kiam mi pensis kiel ili certe jam ekzamenis min.
 
 ”Mi vagis dum la posttagmezo laŭ la valo de la Tamizo, sed trovis nenion, kio rekomendis sin kiel neatingebla. ĉiuj konstruaĵoj kaj arboj aspektis facile grimpeblaj al tiaj lertaj grim-pantoj, kiaj ŝajnis esti — pro siaj putoj — la morlokoj. Tiam revenis al mia memoro la altaj pintoj de la Palaco el verda porcelano kaj la polurita brilo de ties muroj; kaj la vesperon, portante Uinan kiel infanon sur mia ŝultro, mi supreniris la montetojn en la sudorienta direkto. La distancon mi jam taksis kiel 12 – 14 kilometrojn, sed verŝajne ĝi estis preskaŭ 30.
 
 Mi unue estis vidinta la lokon je tia malseka posttagmezo, kiu trompe malgrandigas distancojn. Plue, la kalkanumo de unu el miaj ŝuoj estis malfirma, kaj najlo komencis trapuŝi sin tra la plandumo — ili estis komfortaj malnovaj ŝuoj, kiujn mi portis hejme — tial mi estis lama. Kaj estis jam longe post noktomezo, kiam mi ekvidis la Palacon siluetatan nigra kontraŭ la flaveto de la ĉielo.
 
-”Kiam mi komencis porti ŝin, Uina raviĝis, sed post iom da tempo ŝi volis, ke mi remetu ŝin sur la teron, kaj kuris apude de mi. Foje ŝi ekiris flanken por kolekti florojn, kiujn ŝi metis en miajn poßojn. Miaj poßoj ĉiam estis enigmo al Uina, sed fine ŝi konkludis ke ili estas fantazia speco de vazo por flora ornamado. Almenaŭ, ŝi utiligis ilin tiucele. Kaj tio me-morigas al mi! ŝanĝante mian jakon mi trovis …”
+”Kiam mi komencis porti ŝin, Uina raviĝis, sed post iom da tempo ŝi volis, ke mi remetu ŝin sur la teron, kaj kuris apude de mi. Foje ŝi ekiris flanken por kolekti florojn, kiujn ŝi metis en miajn poŝojn. Miaj poŝoj ĉiam estis enigmo al Uina, sed fine ŝi konkludis ke ili estas fantazia speco de vazo por flora ornamado. Almenaŭ, ŝi utiligis ilin tiucele. Kaj tio me-morigas al mi! ŝanĝante mian jakon mi trovis …”
 
 La tempo-vojaĝanto paŭzis, metis sian manon en la poŝon, kaj silente elmetis sur la tableton du velkintajn florojn, ne malsimilajn al tre grandaj blankaj malvoj. Tiam li daŭrigis sian rakonton.
 
@@ -906,7 +902,7 @@ Parte ĝi estis modesta cancan, parte paŝ-danco, parte jup-danco (tiom, kiom pe
 
 ĉar mi estas nature inventema, kiel vi scias.
 
-”Nu, mi ankoraŭ opinias, ke tre stranga estis la fakto, ke tiuj ĉi alumetoj evitis la detruemon de tempo dum nekalkuleblaj jaroj, kaj tio estis tre bonŝanca por mi. Tamen, iom strange, mi trovis multe pli neatendeblan substancon, kaj tio estis kamforo. Mi trovis ĝin en sigelita ujo, kiu, mi supozas, hazarde estis hermetike sigelita. Mi supozis unue, ke ĝi estas parafinvakso kaj rompis la vitron. Sed la odoro de kamforo estis nemiskomprenebla. Kontraŭ la universala velkiĝo tiu ĉi vaporiĝema substanco hazarde eltenis, eble dum multmilaj jarcentoj. i memorigis min pri sepia pentraĵo, kiun iam mi vidis, farita per la de fosilio, kiu pereis antaŭ milionoj da jaroj. Mi estis forĵetonta ĝin, sed mi memoris, ke ĝi estas fla-migebla kaj brulas kun bona brila flamo — estas, fakte, bonega kandelo — kaj mi metis ĝin en mian poßon. Mi trovis nenian eksplodaĵon, nek ian rimedon por krevigi la bronzajn pordojn. is nun mia fera stango estis la plej utila objekto, kiun mi trovis. Tamen, mi forlasis tiun galerion tre kontenta.
+”Nu, mi ankoraŭ opinias, ke tre stranga estis la fakto, ke tiuj ĉi alumetoj evitis la detruemon de tempo dum nekalkuleblaj jaroj, kaj tio estis tre bonŝanca por mi. Tamen, iom strange, mi trovis multe pli neatendeblan substancon, kaj tio estis kamforo. Mi trovis ĝin en sigelita ujo, kiu, mi supozas, hazarde estis hermetike sigelita. Mi supozis unue, ke ĝi estas parafinvakso kaj rompis la vitron. Sed la odoro de kamforo estis nemiskomprenebla. Kontraŭ la universala velkiĝo tiu ĉi vaporiĝema substanco hazarde eltenis, eble dum multmilaj jarcentoj. i memorigis min pri sepia pentraĵo, kiun iam mi vidis, farita per la de fosilio, kiu pereis antaŭ milionoj da jaroj. Mi estis forĵetonta ĝin, sed mi memoris, ke ĝi estas fla-migebla kaj brulas kun bona brila flamo — estas, fakte, bonega kandelo — kaj mi metis ĝin en mian poŝon. Mi trovis nenian eksplodaĵon, nek ian rimedon por krevigi la bronzajn pordojn. is nun mia fera stango estis la plej utila objekto, kiun mi trovis. Tamen, mi forlasis tiun galerion tre kontenta.
 
 ”Mi ne povas rakonti al vi ĉion pri tiu longa posttagmezo.
 
@@ -926,7 +922,7 @@ kiu aparte ekkaptis mian atenton.
 Ni do ripozis kaj refreŝigis nin. ĉirkaŭ la sunsubiro mi komencis konsideri nian situacion. La nokto alrampis kaj mia
 
 
-neatingebla kaŝejo estis ankoraŭ netrovita. Sed tio malmulte ĝenis min nun. Mi havis ĉe mi objekton, kiu estis eble la plej bona el ĉiuj defendiloj kontraŭ la morlokoj — mi havis miajn alumetojn! Plue, mi havis en mia poßo la kamforon, se flamego estus necesa. ŝajnis al mi, ke nia plej bona ago estus pasigi la nokton ekstere, protektitaj de fajro. En la mateno mi provos havigi la tempo-maŝinon. Helpe al tio, mi ĝis nun havis nur mian feran sceptron. Sed nun, pro mia kreskanta scio, mi konsideris tute alimaniere tiujn bronzajn pordojn. is tiam mi ne provis perforti ilin, plejparte pro la mistero ĉe la alia flanko. Ili neniam impresis min kiel tre fortaj, kaj mi esperis trovi mian feran stangon ne tute maltaŭga por la tasko.
+neatingebla kaŝejo estis ankoraŭ netrovita. Sed tio malmulte ĝenis min nun. Mi havis ĉe mi objekton, kiu estis eble la plej bona el ĉiuj defendiloj kontraŭ la morlokoj — mi havis miajn alumetojn! Plue, mi havis en mia poŝo la kamforon, se flamego estus necesa. ŝajnis al mi, ke nia plej bona ago estus pasigi la nokton ekstere, protektitaj de fajro. En la mateno mi provos havigi la tempo-maŝinon. Helpe al tio, mi ĝis nun havis nur mian feran sceptron. Sed nun, pro mia kreskanta scio, mi konsideris tute alimaniere tiujn bronzajn pordojn. is tiam mi ne provis perforti ilin, plejparte pro la mistero ĉe la alia flanko. Ili neniam impresis min kiel tre fortaj, kaj mi esperis trovi mian feran stangon ne tute maltaŭga por la tasko.
 
 
 ĉapitro IX
@@ -958,7 +954,7 @@ trunketoj sub miaj piedoj, la eta susuro de la vento supre, kaj mia spirado kaj 
 
 Kaj Uina tremegis kaj fariĝis tute senmova.
 
-”Estis la tempo por alumeto. Sed por havigi iun mi devos demeti ŝin. Tion mi faris, kaj dum mi palpserĉis en mia poßo, komenciĝis en la mallumo luktado ĉe miaj genuoj. ŝi estis tute silenta, kaj aŭdiĝis la sama kverado de la morlokoj. Plue, molaj manetoj pripalpis miajn jakon kaj dorson, tuŝante eĉ mian kolon. Tiam la alumeto skrapiĝis kaj ekbrulis. Mi tenis
+”Estis la tempo por alumeto. Sed por havigi iun mi devos demeti ŝin. Tion mi faris, kaj dum mi palpserĉis en mia poŝo, komenciĝis en la mallumo luktado ĉe miaj genuoj. ŝi estis tute silenta, kaj aŭdiĝis la sama kverado de la morlokoj. Plue, molaj manetoj pripalpis miajn jakon kaj dorson, tuŝante eĉ mian kolon. Tiam la alumeto skrapiĝis kaj ekbrulis. Mi tenis
 
 ĝin flamanta kaj vidis la blankajn dorsojn de la morlokoj, kiuj forkuris inter la arboj. Rapide mi prenis de mia poŝo pecon da kamforo kaj estis preta bruligi ĝin tuj kiam ekvelkos la flameto. Tiam mi rigardis Uinan. ŝi kuŝis tenante miajn piedojn kaj tute senmove, kun la vizaĝo sur la tero. Kun subita timo mi kliniĝis al ŝi. ŝi ŝajnis apenaŭ spiri. Mi bruligis la kamforon kaj ĵetis ĝin sur la teron, kaj dum ĝi rompiĝis kaj flamegis kaj forpelis la morlokojn kaj la ombrojn, mi surge-nuiĝis kaj levis ŝin. La arbaro malantaŭe ŝajnis plena de la moviĝo kaj murmurado de granda popolamaso.
 
@@ -976,7 +972,7 @@ Neniel mi povis scii eĉ ĉu mi turnis min denove al la Palaco el verda porcelan
 
 estis plena de dormeca murmurado, kiun mi ne komprenis.
 
-Mi ŝajne nur skuis la kapon kaj fermis miajn okulojn. Sed ĉie estis mallume, kaj la morlokoj havis siajn manojn sur mi. For-skuante iliajn manojn, mi rapide serĉis en mia poßo la alumetujon, kaj — ĝi estis malaperinta! Tiam ili denove tenis kaj atakis min. Post momento mi sciis, kio okazis. Mi estis dorminta kaj mia fajro estingiĝis, kaj kaptis mian animon la ama-reco de morto. La arbaro ŝajnis plena de la odoro de brulanta ligno. Ili tenis min ĉe la kolo, ĉe la hararo, ĉe la brakoj, kaj mi falis. Estis nedireble terure en la mallumo senti tiun amason da molaj estaĵoj sur mi. Mi sentis kvazaŭ mi estus en monstra araneaĵo. Mi estis venkita kaj refalis teren. Mi sentis dentetojn pinĉi mian kolon. Mi ruliĝis sur la tero, kaj samtempe mia mano tuŝis mian feran stangon. Tio refortigis min.
+Mi ŝajne nur skuis la kapon kaj fermis miajn okulojn. Sed ĉie estis mallume, kaj la morlokoj havis siajn manojn sur mi. For-skuante iliajn manojn, mi rapide serĉis en mia poŝo la alumetujon, kaj — ĝi estis malaperinta! Tiam ili denove tenis kaj atakis min. Post momento mi sciis, kio okazis. Mi estis dorminta kaj mia fajro estingiĝis, kaj kaptis mian animon la ama-reco de morto. La arbaro ŝajnis plena de la odoro de brulanta ligno. Ili tenis min ĉe la kolo, ĉe la hararo, ĉe la brakoj, kaj mi falis. Estis nedireble terure en la mallumo senti tiun amason da molaj estaĵoj sur mi. Mi sentis kvazaŭ mi estus en monstra araneaĵo. Mi estis venkita kaj refalis teren. Mi sentis dentetojn pinĉi mian kolon. Mi ruliĝis sur la tero, kaj samtempe mia mano tuŝis mian feran stangon. Tio refortigis min.
 
 Mi barakte leviĝis, skuegis for de mi la homajn ratojn, kaj, tenante la stangon tiel ke ĝi estu mallonga, mi ŝovis ĝin tien, kie mi opiniis esti iliaj vizaĝoj. Mi povis senti la molan cedon de karno kaj ostoj sub miaj batoj, kaj dum momento mi estis libera.
 
@@ -1012,7 +1008,7 @@ Mi ligis iom da herbaĵo ĉirkaŭ miajn piedojn kaj lame marŝis trans fumantajn
 
 Nun, en tiu ĉi malnova bone konata ĉambro ĝi pli similas la malĝojon de sonĝo, ol efektivan perdon. Sed tiun matenon ĝi lasis min absolute sola denove — terure soleca. Mi komencis pensi pri tiu ĉi domo mia, pri tiu ĉi kameno, pri kelkaj el vi, kaj kun tiaj pensoj venis sopiro kiu estis doloro.
 
-”Sed dum mi surmarŝis la fumantajn cindrojn sub la brila matena ĉielo, mi eltrovis ion. En mia pantalona poßo ankoraŭ estis kelkaj apartaj alumetoj. ŝajne la skatoleto tralasis ilin antaŭ sia perdiĝo.
+”Sed dum mi surmarŝis la fumantajn cindrojn sub la brila matena ĉielo, mi eltrovis ion. En mia pantalona poŝo ankoraŭ estis kelkaj apartaj alumetoj. ŝajne la skatoleto tralasis ilin antaŭ sia perdiĝo.
 
 
 ĉapitro X
@@ -1039,7 +1035,7 @@ Konstatinte tion, mi sekvis mian propran averton, sternis min sur la herbaĵon, 
 
 ”Je tio mi ekhaltis antaŭ ili, kaj hezitis eniri.
 
-”Interne estis malgranda fako, kaj sur podio en la angulo de tio staris la tempo-maŝino. Mi havis en mia poßo la mal-grandajn stangetojn. Jen, do, post miaj komplikitaj pretiĝoj por la sieĝo de la blanka sfinkso, okazas milda kapitulacio. Mi forĵetis mian feran stangon kaj mi preskaŭ malĝojis pro tio, ke mi ne devas uzi ĝin.
+”Interne estis malgranda fako, kaj sur podio en la angulo de tio staris la tempo-maŝino. Mi havis en mia poŝo la mal-grandajn stangetojn. Jen, do, post miaj komplikitaj pretiĝoj por la sieĝo de la blanka sfinkso, okazas milda kapitulacio. Mi forĵetis mian feran stangon kaj mi preskaŭ malĝojis pro tio, ke mi ne devas uzi ĝin.
 
 ”Subita penso venis en mian menson, kiam mi kliniĝis al
 
@@ -1148,7 +1144,7 @@ Tiam mi ekflaris bonan sanigan viandon, kaj malfermis la pordon al vi. Vi scias 
 
 Li rigardis la mediciniston. ”Ne. Mi ne povas atendi, ke vi kredu ĝin. Akceptu ĝin kiel mensogon — aŭ profetaĵon. Diru, ke mi sonĝis ĝin en la laborejo. Pensu, ke mi konjektadis pri la destino de nia raso ĝis mi elpensis tiujn ĉi fikciojn. Rigardu mian aserton pri ĝia vero kiel nuran artifikon por pligran-digi ĝian intereson. Kaj, kiel rakonto, kion vi pensas pri ĝi?”
 
-Li prenis sian pipon, kaj laŭ sia malnova kutimo, komencis nerve frapeti ĝin sur la feraĵojn de la fajrujo. Estis momenta kvieto. Tiam seĝoj komencis knari kaj ŝuoj skrapi la ta-piŝon. Mi forturnis miajn okulojn de sur la vizaĝo de la tempo-vojaĝanto kaj rigardis lian aŭdantaron. Ili estis en la mallumo, kaj koloritaj makuletoj naĝis antaŭ ili. La medicinisto ŝajnis okupata rigardante nian gastiganton. La redaktoro fikse rigardis la finaĵon de sia cigaro — la sesa. La ĵurnalisto mallerte serĉis sian poßhorlokon. La aliaj, se mi ĝuste memoras, estis senmovaj.
+Li prenis sian pipon, kaj laŭ sia malnova kutimo, komencis nerve frapeti ĝin sur la feraĵojn de la fajrujo. Estis momenta kvieto. Tiam seĝoj komencis knari kaj ŝuoj skrapi la ta-piŝon. Mi forturnis miajn okulojn de sur la vizaĝo de la tempo-vojaĝanto kaj rigardis lian aŭdantaron. Ili estis en la mallumo, kaj koloritaj makuletoj naĝis antaŭ ili. La medicinisto ŝajnis okupata rigardante nian gastiganton. La redaktoro fikse rigardis la finaĵon de sia cigaro — la sesa. La ĵurnalisto mallerte serĉis sian poŝhorlokon. La aliaj, se mi ĝuste memoras, estis senmovaj.
 
 La redaktoro stariĝis kun ĝemeto. ”Domaĝe, ke vi ne estas verkisto!” li diris, metante sian manon sur la ŝultron de la tempo-vojaĝanto.
 
@@ -1181,7 +1177,7 @@ La tempo-vojaĝanto hezitis. Tiam subite:
 
 ”Kie vi vere havigis ilin?” diris la medicinisto.
 
-La tempo-vojaĝanto metis sian manon al la kapo. Li parolis kiel iu, kiu provas teni aferon, kiu evitas lin. ”Ilin metis en mian poßon Uina, kiam mi veturis en tempon.” Li rigardis ĉirkaŭ la ĉambro. ”Diablo! ĉio forglitas. Tiu ĉi ĉambro kaj vi kaj la atmosfero de ĉiu tago estas tro por mia memoro. ĉu mi iam faris tempo-maŝinon aŭ modelon de tempo-maŝino? Aŭ
+La tempo-vojaĝanto metis sian manon al la kapo. Li parolis kiel iu, kiu provas teni aferon, kiu evitas lin. ”Ilin metis en mian poŝon Uina, kiam mi veturis en tempon.” Li rigardis ĉirkaŭ la ĉambro. ”Diablo! ĉio forglitas. Tiu ĉi ĉambro kaj vi kaj la atmosfero de ĉiu tago estas tro por mia memoro. ĉu mi iam faris tempo-maŝinon aŭ modelon de tempo-maŝino? Aŭ
 
 ĉu tio estas nur sonĝo? Oni diras, ke la vivo estas sonĝo, kelkfoje mizera sonĝo — sed mi ne toleros plian, kiu ne taŭgos.
 

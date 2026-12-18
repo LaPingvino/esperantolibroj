@@ -55,15 +55,15 @@ Poste li sincere rakontis la tutan aferon. La pastro ricevis la oficon, kaj la k
 
 EKZERCO FARAS ĈION
 
-Lia imperiestra kaj reĝa moŝto Josefo vizitis iam mo-naęjon.
+Lia imperiestra kaj reĝa moŝto Josefo vizitis iam mo-naĥjon.
 
 Dum la tagmanĝo li rimarkis belegan, grandan kruĉon arĝentan, kies enhavo estis ĉirkaŭ du litroj.
 
 — Kion signifas tiu kruĉo? — demandis li scivole.
 
-Mona˛o klarigis:
+Monaĥo klarigis:
 
-— Antaŭe, oni tiel diras, kiam altranga gasto ĉeestis en la monaęjo, dum la tagmanĝo la kelisto per unu fojo eltrinkis la tutan vinon enhavatan en plena kruĉo, je la sano de la honorinda gasto.
+— Antaŭe, oni tiel diras, kiam altranga gasto ĉeestis en la monaĥjo, dum la tagmanĝo la kelisto per unu fojo eltrinkis la tutan vinon enhavatan en plena kruĉo, je la sano de la honorinda gasto.
 
 — Kiu estas nun la kelisto? — demandis la imperiestro.
 
@@ -95,7 +95,7 @@ Sed diru al mi, kial vi bezonis la dekminutan tempo-limon?
 
 ENTERIGA MANDATO
 
-Miąelo Krasznay estis tre alteŝatata aktoro en Ko-lozsvár (Hungarujo). ĉiu amis lin: direktoro, kolegoj, publiko, eĉ la kritikistoj. Oni do povas imagi, kiajn donacojn li ricevis, kiam li havis sian ”premian” vesperon. ĉiu donis al li ion konvenan, jen amuzan, jen utilan.
+Miĥelo Krasznay estis tre alteŝatata aktoro en Ko-lozsvár (Hungarujo). ĉiu amis lin: direktoro, kolegoj, publiko, eĉ la kritikistoj. Oni do povas imagi, kiajn donacojn li ricevis, kiam li havis sian ”premian” vesperon. ĉiu donis al li ion konvenan, jen amuzan, jen utilan.
 
 Sed la plej strangan donacon faris al li sinjoro Czecz, kiu estas posedanto de enteriga entrepreno. Li donis al li belegan florkronon, en kiu estis kaŝita koverto enhavanta la sekvantan skribaĵon:
 
@@ -538,7 +538,7 @@ kaj tiujn bestojn, kiuj manĝas nur kreskaĵajn nutraĵojn, mi ne kunkalkulas ku
 
 Nun li subite rifuziĝan ekmovon faris per sia mano:
 
-— E˛, eksciu ĉion; — mi fariĝis eks-sektano.
+— Eĥ, eksciu ĉion; — mi fariĝis eks-sektano.
 
 — Ha!
 
@@ -561,13 +561,13 @@ Sinjoro Molnár, riĉa, sed avara sekretario, rimarkis, ke liaj vinoj konsumiĝa
 
 Sed li gardu sin, ĉar li rapide falos en mian kaptilon.
 
-Lia suspekto falis sur sian servanton, sur la diboĉeman, trinkeman Miąelon. Sinjoro Molnár volis lin surprizi en la ŝtelo, tial li faris planon por atingi sian celon.
+Lia suspekto falis sur sian servanton, sur la diboĉeman, trinkeman Miĥelon. Sinjoro Molnár volis lin surprizi en la ŝtelo, tial li faris planon por atingi sian celon.
 
-Duonhoron antaŭ la tagmanĝo li rapidis en la kelon kaj kaŝis sin. Li sciis bone, ke Miąelo baldaŭ venos preni vinon por la manĝo. Kaj la saĝa sekretario bonege konjektis.
+Duonhoron antaŭ la tagmanĝo li rapidis en la kelon kaj kaŝis sin. Li sciis bone, ke Miĥelo baldaŭ venos preni vinon por la manĝo. Kaj la saĝa sekretario bonege konjektis.
 
-Li aŭdis paŝojn. La servanto venis. Miąelo prenis unu botelon da vino, levis ĝin supren kaj entuziasme diris:
+Li aŭdis paŝojn. La servanto venis. Miĥelo prenis unu botelon da vino, levis ĝin supren kaj entuziasme diris:
 
-— ĉeestanta Miąelo Soifanta deziras edziĝi je ĉeestanta fraŭlino Vino, naskita en Tokaj, — kaj ĉar neniu havas kontraŭdiron, la edziĝo estos tuj efektivigata.
+— ĉeestanta Miĥelo Soifanta deziras edziĝi je ĉeestanta fraŭlino Vino, naskita en Tokaj, — kaj ĉar neniu havas kontraŭdiron, la edziĝo estos tuj efektivigata.
 
 Kaj li eltrinkis la vinon, ĵetis la botelon flanken kaj prenis alian en la manon, kiun li portis sur la tablon.
 
@@ -582,9 +582,9 @@ Sinjoro Molnár kaŝis sian koleron. Li tagmanĝis bone, kaj post la manĝo li v
 
 Poste la sinjoro daŭrigis:
 
-— ĉeestanta Miąelo Soifanta deziras edziĝi je ĉeestanta fraŭlino Skurĝo, naskita en Hamburg, — kaj ĉar neniu havas kontraŭdiron, la edziĝo estos tuj efektivigata.
+— ĉeestanta Miĥelo Soifanta deziras edziĝi je ĉeestanta fraŭlino Skurĝo, naskita en Hamburg, — kaj ĉar neniu havas kontraŭdiron, la edziĝo estos tuj efektivigata.
 
-Kaj li levis la skurĝon por lin bati. Miąelo saltis rapide flanken.
+Kaj li levis la skurĝon por lin bati. Miĥelo saltis rapide flanken.
 
 — Haltu, sinjoro, — diris li, — mi havas kontraŭdiron.
 
@@ -592,7 +592,7 @@ Kaj li levis la skurĝon por lin bati. Miąelo saltis rapide flanken.
 
 — Precize pro tio, — respondis la servanto, — mi havas jam edzinon, mi ne volas fari bigamion.
 
-La sinjoro ridis je la spritaĵo kaj pardonis al li. Tamen de tiu tago ne Miąelo, sed la ĉambristino portas la vinon por la manĝo de sinjoro Molnár.
+La sinjoro ridis je la spritaĵo kaj pardonis al li. Tamen de tiu tago ne Miĥelo, sed la ĉambristino portas la vinon por la manĝo de sinjoro Molnár.
 
 
 ”POSTE RESTANTE”
@@ -2516,7 +2516,7 @@ MALO
 
 La negocestro: Tiu ĉi novdungita laboristo ŝajnas tre diligenta.
 
-La te˛nika direktoro: Jes, tion diris al mi ankaŭ lia an-taŭa estro.
+La teĥnika direktoro: Jes, tion diris al mi ankaŭ lia an-taŭa estro.
 
 La estro: Ke li estas diligenta?
 
@@ -3681,10 +3681,7 @@ EKSPERIMENTO
 
 La kolportisto: ĉu vi volas aĉeti okulvitron?
 
-La sinjoro: Montru. (LI METAS IN SUR SIAN NAZON KAJ RI-180
-
-
-GARDAS LA KOLPORTISTON.) Ha! strange! tra la okulvitro mi vidas friponon!
+La sinjoro: Montru. (LI METAS IN SUR SIAN NAZON KAJ RIGARDAS LA KOLPORTISTON.) Ha! strange! tra la okulvitro mi vidas friponon!
 
 La kolportisto (METAS ANKAŭ LA OKULVITRON SUR SIAN NAZON KAJ RIGARDAS LA SINJORON): Efektive, vi estas prava.
 

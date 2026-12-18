@@ -935,11 +935,11 @@ literojn en la Esperantan alfabetan ordon. La literojn q, w, x kaj y oni povas t
 
 meti kune kun la respondaj senkromsignaj literoj; ligaĵojn kiel ĝ oni povas trakti kiel la
 
-respondan duliteraĵon; la Germanan ß oni povas trakti kiel ĝian kutiman anstataŭaĵon ss; kaj tiel
+respondan duliteraĵon; la Germanan ŝ oni povas trakti kiel ĝian kutiman anstataŭaĵon ss; kaj tiel
 
 plu. Laŭ tiuj ĝeneralaj ideoj (kiuj ne solvas ĉiujn problemojn) povas ekesti ekzemple la jena
 
-vicordo: a à á â ã ä å ĝ (= ae), b, c ĉ, ĉ, d ð, e è é ê ë, f, g, ĝ, h, ĥ, i ì í ĵ ï, j, ĵ, k, l, m, n ñ, o ò ó ô õ ö ĝ, p, q, r, s ß (=
+vicordo: a à á â ã ä å ĝ (= ae), b, c ĉ, ĉ, d ð, e è é ê ë, f, g, ĝ, h, ĥ, i ì í ĵ ï, j, ĵ, k, l, m, n ñ, o ò ó ŝ õ ö ĝ, p, q, r, s ŝ (=
 
 ss), ŝ, t þ (= th), u ù ú ŭ ü, ŭ, v, w, x, y ŭ ŝ, z.
 
@@ -4710,9 +4710,7 @@ nuraj vortoradikoj. En tia uzado apostrofo ne egalas al O-finaĵo.
 
 **Disiga apostrofado **
 
-Okaze oni uzas apostrofojn por disigi vortelementojn unuj de la aliaj, precipe kiam oni uzas ne-
-
-Esperantan vortelementon kun Esperantaj finaĵoj: *Ĉu vi konas **Waringhien'on**? * Tiaj apostrofoj aperas ĉe kelkaj Hebrelingvaj vortoj en la Biblio: *bat'o, kab'o, kor'o, loĝo* (mezurunuoj), *bek'o* (monero). Oni povas anstataŭe uzi dividostrekon: *Waringhien-on, kab-o, log-o*. Tio estas
+Okaze oni uzas apostrofojn por disigi vortelementojn unuj de la aliaj, precipe kiam oni uzas neEsperantan vortelementon kun Esperantaj finaĵoj: *Ĉu vi konas **Waringhien'on**? * Tiaj apostrofoj aperas ĉe kelkaj Hebrelingvaj vortoj en la Biblio: *bat'o, kab'o, kor'o, loĝo* (mezurunuoj), *bek'o* (monero). Oni povas anstataŭe uzi dividostrekon: *Waringhien-on, kab-o, log-o*. Tio estas
 
 verŝajne preferinda.
 
@@ -25698,9 +25696,7 @@ nomoj *(Esperanto, Sanskrito, Volapuko...)*. Se ili ne estus propraj nomoj, oni 
 
 **Majuskloj en la Fundamento **
 
-Iafoje oni legas asertojn, ke tia aŭ alia uzo de majuskloj ĉe popolnomoj k.s. estus "kontraŭ-
-
-Fundamenta". La uzo en la Fundamento estas tamen varia, kaj troviĝas ekzemploj de
+Iafoje oni legas asertojn, ke tia aŭ alia uzo de majuskloj ĉe popolnomoj k.s. estus "kontraŭFundamenta". La uzo en la Fundamento estas tamen varia, kaj troviĝas ekzemploj de
 
 diversspecaj uzoj de majuskloj kaj minuskloj ĉe tiaj ĉi vortoj. Ekzemple majuskla skribo de la
 
@@ -27250,9 +27246,7 @@ abstrakto, sed inter afero kaj kvalito/stato.
 
 **Ecaj radikoj **
 
-Plej ofte oni metas AĴ post radiko kun eca signifo (kiu normale estas A-vorto). La rezulta AĴ-
-
-vorto montras aferon karakterizatan de tiu eco.
+Plej ofte oni metas AĴ post radiko kun eca signifo (kiu normale estas A-vorto). La rezulta AĴvorto montras aferon karakterizatan de tiu eco.
 
 *bela* -> *belaĵo* = (konkreta) afero aparte bela, konkretiĝo de belo
 

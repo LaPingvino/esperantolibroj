@@ -107,7 +107,7 @@ Kvankam simpla provado de la eblecoj de la lingvo estis grava motivo por la labo
 
 La fruaj verkistaj laboroj en esperanto sugestas ian purecon de motivoj, kiu ŝajnus al multaj io freneza, preskaŭ monstra: plenplena, sinofere persista semado de oraj greneroj me-ze de dezerto. Al pli poeziaj animoj ĝi eble ŝajnus estetike plaĉa, heroe nobla ĝuste pro la absurdeco. Zamenhof tradukis vastskale, multe verkis originale. Vastaj tradukaj laboroj de Antoni Grabowski inkluzivis la dekmilversan epopeon de Mickiewicz, Sinjoro Tadeo. Kazimierz Bein (Kabe) tradukis inter aliaj verkoj la romanegon de Prus, La faraono. V.N. Devjatnin verkis kvar volumojn de originalaj poemoj. Stanislav Schulhof tri. Henri Valienne verkis du dikajn romanojn. ĉiuj verkis antaŭ 1918, do antaŭ ol la lingvo estis 20-jara. Eta estis la publiko, duba la sukceso kaj malsukceso de la lingvo signifus ankaŭ senvalorigon de la tuta verkaro. Nur Kabe ial forlasis la aferon kaj li forlasis ĝin nur post servoj tiel kolosaj, ke ili antaŭpagis sian pardonon.
 
-Kiel ofte en la vivo prudentaj homoj eraris kaj tiuj kaj multaj aliaj donki˛otoj pravis. La lingvo daŭre vivis kaj la literaturo kreskadis.
+Kiel ofte en la vivo prudentaj homoj eraris kaj tiuj kaj multaj aliaj donkiĥotoj pravis. La lingvo daŭre vivis kaj la literaturo kreskadis.
 
 
 Tamen ankoraŭ en 1924 Kålmån Kalocsay, kiu iĝis unu el
@@ -217,7 +217,7 @@ mirakla rikolto
 
 Tria signifoplena indiko pri la amplekso kaj arta nivelo de la esperanta literaturo estas Esperanta Antologio — Poemoj 1887–1957, redaktita de William Auld, aperinta en 1958.
 
-i konsistas el 539 paĝoj de poeziaj tekstoj, plus enkonduko, glosoj, notoj kaj biografiaj notoj. i prezentas zorge elektitajn specimenojn el la verkoj de naŭdek poetoj el Aŭstrio, Belgio, Brazilo, Britio, Bulgario, ĉe˛oslovakio, ĉinio, Danlan-do, Estonio, Francio, Germanio, Hispanio (inkl. Katalunio), Hungario, Islando, Italio, Japanio, Jugoslavio, Latvio, Meksikio, Nederlando, Novzelando, Panamo, Pollando, Rumanio, Ruslando, Sarlando, Sudafriko, Svedio, Svisio kaj Usono. Eĉ kiam ni deprenas du aŭtornomojn, kiuj estas kaŝnomoj por aliaj poetoj en specialaj aspektoj de siaj personecoj, kaj la lan-don Panamon, kiu eble rilatas pli al la signifo de la greka su-fikso ol al geografia situo, restas multaj poetoj el multaj landoj. Post multa elektado Auld reduktis sian Antologion al
+i konsistas el 539 paĝoj de poeziaj tekstoj, plus enkonduko, glosoj, notoj kaj biografiaj notoj. i prezentas zorge elektitajn specimenojn el la verkoj de naŭdek poetoj el Aŭstrio, Belgio, Brazilo, Britio, Bulgario, ĉeĥoslovakio, ĉinio, Danlan-do, Estonio, Francio, Germanio, Hispanio (inkl. Katalunio), Hungario, Islando, Italio, Japanio, Jugoslavio, Latvio, Meksikio, Nederlando, Novzelando, Panamo, Pollando, Rumanio, Ruslando, Sarlando, Sudafriko, Svedio, Svisio kaj Usono. Eĉ kiam ni deprenas du aŭtornomojn, kiuj estas kaŝnomoj por aliaj poetoj en specialaj aspektoj de siaj personecoj, kaj la lan-don Panamon, kiu eble rilatas pli al la signifo de la greka su-fikso ol al geografia situo, restas multaj poetoj el multaj landoj. Post multa elektado Auld reduktis sian Antologion al
 
 poemoj.
 
@@ -269,7 +269,7 @@ Kelkaj informoj aperis en la kvina kajero de la ”iam komple-tigota plena verka
 
 mem, sen edifa aŭ pormovada celo, artverketo sendependa kaj — siamaniere kaj simple — sukcesa.
 
-Unua florado de esperanta poezio komenciĝis preskaŭ tuj post la enmondiĝo de la lingvo, tiel ke jam en 1893 Antoni Grabowski povis redakti etan antologion de poemoj en esperanto, La liro de la esperantistoj. Unu el liaj propraj poemoj, La tagiĝo, edifa metafora kuraĝigo por la esperantistoj, restas ŝatata kiel kanto. Du el la fratoj de L. L. Zamenhof, Felikso kaj Leono, iom verkis poemojn. Inter fruaj poetoj, kiuj montris ian teknikan kompetentecon, kaj kiuj havis percepteble dife-rencigeblajn poeziajn personecojn, oni povas mencii, laŭ elekto neeviteble iom arbitra: Vasilij N. Devjatnin, kiu verkis proze kaj poezie, originale kaj traduke; Stanislav Schulhof, konata ĉefe kiel originala poeto, kvankam li ankaŭ tradukis el la ĉeą; Stanislaw Karolczyk, en kies unu originala poemaro oni trovas kelkajn poemojn, en kiuj li firme regas malfacilajn
+Unua florado de esperanta poezio komenciĝis preskaŭ tuj post la enmondiĝo de la lingvo, tiel ke jam en 1893 Antoni Grabowski povis redakti etan antologion de poemoj en esperanto, La liro de la esperantistoj. Unu el liaj propraj poemoj, La tagiĝo, edifa metafora kuraĝigo por la esperantistoj, restas ŝatata kiel kanto. Du el la fratoj de L. L. Zamenhof, Felikso kaj Leono, iom verkis poemojn. Inter fruaj poetoj, kiuj montris ian teknikan kompetentecon, kaj kiuj havis percepteble dife-rencigeblajn poeziajn personecojn, oni povas mencii, laŭ elekto neeviteble iom arbitra: Vasilij N. Devjatnin, kiu verkis proze kaj poezie, originale kaj traduke; Stanislav Schulhof, konata ĉefe kiel originala poeto, kvankam li ankaŭ tradukis el la ĉeĥ; Stanislaw Karolczyk, en kies unu originala poemaro oni trovas kelkajn poemojn, en kiuj li firme regas malfacilajn
 
 
 strofoformojn; Boris Mirski, milda satiristo. Tre rilata al nia nuna temo estas ankoraŭ amuza fabelo de Mirski pri kokino, kiu kredas, ke inkubatoro ne povas kovi ovojn kaj produkti sanajn kokidojn … same kiel multaj homoj kredas, ke lingvo kreita kiel estis kreita esperanto, ne povas naski artverkojn.
@@ -308,7 +308,7 @@ loĝanto de centra parto de Vjetnamio) venenas la plezuron, kiun li sentas anta�
 
 Baghy speciale regis versajn dialogojn kaj originalajn epo-sojn. Multaj el liaj poemoj havas dramecajn kvalitojn, kaj li verkis multajn poemojn notinde taŭgajn por arta deklamado.
 
-Liaj poemkolektoj estas Preter la vivo, Pilgrimo, La vagabondo kantas; ĉielarko, polurita kolekto de dek du fabeloj el dek du landoj, reverkitaj en diversaj strofoformoj; Aŭtuna foliaro, lasta kolekto, en kiu troviĝas kelkaj interesaj eksperimentoj, ekzemple internaj e˛oj, kiujn Baghy nomas ”ĉenrimoj”.
+Liaj poemkolektoj estas Preter la vivo, Pilgrimo, La vagabondo kantas; ĉielarko, polurita kolekto de dek du fabeloj el dek du landoj, reverkitaj en diversaj strofoformoj; Aŭtuna foliaro, lasta kolekto, en kiu troviĝas kelkaj interesaj eksperimentoj, ekzemple internaj eĥoj, kiujn Baghy nomas ”ĉenrimoj”.
 
 
 Estiĝis tuta budapeŝta skolo, kies influo etendiĝis larĝe.
@@ -319,7 +319,7 @@ gyi (kiu pasigis grandan parton de sia vivo en Svedio) kaj Imre Baranyai (”Emb
 
 Inter alilandaj poetoj, kiuj verkis pli-malpli sub la influo de la budapeŝta skolo, kelkaj el la plej menciindaj estas G.E.
 
-Maura, kiu en 1979 finfine demetis sian maskon de panamano kaj aperis kiel la alifake eminentega esperantisto Gaston Waringhien; N. Kurzens, poeto malmulte verkinta, sed forte, pri malgajaj sentoj; la unua meritplena poetino, Hilda Dresen; grava kaj ege individueca poeto E. Miąlski, tre konscia pri la dialektiko de kontraŭoj, inter tiuj de viro kaj virino; kaj la franco Raymond Schwartz, humura kaj satira poeto kun versoj kaloĉaje poluritaj: poeto de vortludoj, fiŝercoj, komentoj pri homaj absurdaĵoj. Liaj kolektoj, Verdkata testamento, La stranga butiko, La ĝoja podio kaj Kun siaspeca spico! donis multan plezuron al legantoj, inkluzive multajn, kiuj ne kapablus ĝui pli seriozajn verkojn; kaj liaj plej bonaj verkoj estas vere piroteknikaj virtuozaĵoj.
+Maura, kiu en 1979 finfine demetis sian maskon de panamano kaj aperis kiel la alifake eminentega esperantisto Gaston Waringhien; N. Kurzens, poeto malmulte verkinta, sed forte, pri malgajaj sentoj; la unua meritplena poetino, Hilda Dresen; grava kaj ege individueca poeto E. Miĥlski, tre konscia pri la dialektiko de kontraŭoj, inter tiuj de viro kaj virino; kaj la franco Raymond Schwartz, humura kaj satira poeto kun versoj kaloĉaje poluritaj: poeto de vortludoj, fiŝercoj, komentoj pri homaj absurdaĵoj. Liaj kolektoj, Verdkata testamento, La stranga butiko, La ĝoja podio kaj Kun siaspeca spico! donis multan plezuron al legantoj, inkluzive multajn, kiuj ne kapablus ĝui pli seriozajn verkojn; kaj liaj plej bonaj verkoj estas vere piroteknikaj virtuozaĵoj.
 
 Longe daŭris la budapeŝta skolo kaj ĝia influo restas granda. Sed en 1952 aperis grava libro, Kvaropo, kiu signalis la debuton de la tielnomita ”skota skolo”, kiu mem en tiu volumo konfesis sian ŝuldon al Budapeŝto. La nova kvaropo konsistis el William Auld, John Dinwoodie, John Francis kaj Reto Rossetti.
 
@@ -533,7 +533,7 @@ Finfine, bonaj tradukoj havas ian specialan utilon: pedagogian valoron por lerna
 
 Multaj, kiuj kun plezuro legas propran literaturon, sed tre sentas, ke traduko estas iom duagrada, ne konscias, ĝis kio-ma grado multaj el la originalaj verkoj, kiujn ili amas, estas tradukoj. La Biblio, kiu en diversaj naciaj lingvoj tre kontribuis al la lingvaj kutimoj, estas same traduka en la sveda, la norvega, la franca, la angla, la rusa, la germana, kiel en esperanto. Surprize multaj poemoj de la renesanco, en diversaj lingvoj, estas plimalpli tradukoj el la latina aŭ la helena. Pluraj pioniraj anglaj sonetoj estas tradukoj el la itala. Faka esplorado pri nacia literaturo ofte malkovras uzadon de literaturaj fontoj, kiu almenaŭ proksimas al tradukado libera. Do, tradukado kaj adaptado ofte gravis en la maturiĝo de nacilingvaj literaturoj, kiel ili gravis en la maturiĝo de esperanto.
 
-Esperanto tamen povas havi aparte riĉan kaj rapide evolu-antan tradukan literaturon, ĉar ekzistas esperantistoj en ĉiuj civilizaj landoj. Oni do rajtas atendi, ke pli-malpli frue aperos iu esperantisto, kiu kapablas verki artajn tradukojn el sia nacia literaturo. Jam ekzistas en esperanto tradukoj el la je-naj lingvoj: albana, angla (inkluzive kelkajn usonajn kaj angla-sudafrikajn verkojn), araba, armena, bengala, bulgara, ĉeą
+Esperanto tamen povas havi aparte riĉan kaj rapide evolu-antan tradukan literaturon, ĉar ekzistas esperantistoj en ĉiuj civilizaj landoj. Oni do rajtas atendi, ke pli-malpli frue aperos iu esperantisto, kiu kapablas verki artajn tradukojn el sia nacia literaturo. Jam ekzistas en esperanto tradukoj el la je-naj lingvoj: albana, angla (inkluzive kelkajn usonajn kaj angla-sudafrikajn verkojn), araba, armena, bengala, bulgara, ĉeĥ
 
 
 Por traduki artverkon adekvate oni devas mem esti artisto, ne facile kontentiĝi, kaj esti vere sentema pri literaturaj kvalitoj.
@@ -547,9 +547,9 @@ antologioj el ununaciaj literaturoj estis la ankoraŭ leginda Pola antologio de 
 
 estas tie, inter aliaj, pluraj tradukoj de Zamenhof mem kaj la unua kanto de la Iliado en traduko de A. Kofman.
 
-Inter la grandskalaj naciaj antologioj estas Sveda antologio, duvoluma; Sveda poemaro kaj Sveda novelaro; Svisa antologio; Dana antologio; ĉe˛oslovaka antologio; Kataluna antologio. Du grandskalaj antologioj, kiuj vere estas elstaraj artverkaroj, estas Hungara antologio (1933), kies tradukintoj estis spertaj verkistoj de la budapeŝta skolo, kaj Angla antologio I, kies tradukintoj estis anoj de la skota skolo aŭ pli-malpli proksimaj al ĝi. Estas vere malĝojige, ke precipe pro financaj malhelpoj
+Inter la grandskalaj naciaj antologioj estas Sveda antologio, duvoluma; Sveda poemaro kaj Sveda novelaro; Svisa antologio; Dana antologio; ĉeĥoslovaka antologio; Kataluna antologio. Du grandskalaj antologioj, kiuj vere estas elstaraj artverkaroj, estas Hungara antologio (1933), kies tradukintoj estis spertaj verkistoj de la budapeŝta skolo, kaj Angla antologio I, kies tradukintoj estis anoj de la skota skolo aŭ pli-malpli proksimaj al ĝi. Estas vere malĝojige, ke precipe pro financaj malhelpoj
 
-— parte ĉar Angla antologio ne disvendiĝis sufiĉe — la delonge preskaŭ preta dua volumo, kiu enhavos brilajn tradukojn de, ekzemple, Byron, ankoraŭ ne eldoniĝis. La plej valora diver-snacia antologio estas kredeble ankoraŭ Eterna bukedo (1931), en kiu nur unu homo, la unika Kalocsay, prezentis siajn tradukojn el grandaj poemoj el 23 lingvoj: angla, bengala, bulgara, ĉeą, ĉina, egipta, estona, finna, franca, germana, hebrea, helena, hispana, hungara, itala, japana, latina, nederlanda, pola, portugala, rumana, rusa kaj sveda! ĉiujn tiujn lingvojn eĉ Kalocsay ne scipovis. Almenaŭ por la neeŭropaj lingvoj li uzis pontajn tradukojn, sed ĉiam, kiam eble, li uzis originalan tekston. Kie mi kompetentas por kontroli liajn tradukojn, mi miregas pri la mikso de fidelaj ekvivalentoj kaj nova poezia memsufiĉo. Eterna bukedo restis dum jaroj la libro, kiun mi plej ofte utiligis por montri al kleraj pridemandantoj, kion kapablas esperanto en la manoj de majstro.
+— parte ĉar Angla antologio ne disvendiĝis sufiĉe — la delonge preskaŭ preta dua volumo, kiu enhavos brilajn tradukojn de, ekzemple, Byron, ankoraŭ ne eldoniĝis. La plej valora diver-snacia antologio estas kredeble ankoraŭ Eterna bukedo (1931), en kiu nur unu homo, la unika Kalocsay, prezentis siajn tradukojn el grandaj poemoj el 23 lingvoj: angla, bengala, bulgara, ĉeĥ, ĉina, egipta, estona, finna, franca, germana, hebrea, helena, hispana, hungara, itala, japana, latina, nederlanda, pola, portugala, rumana, rusa kaj sveda! ĉiujn tiujn lingvojn eĉ Kalocsay ne scipovis. Almenaŭ por la neeŭropaj lingvoj li uzis pontajn tradukojn, sed ĉiam, kiam eble, li uzis originalan tekston. Kie mi kompetentas por kontroli liajn tradukojn, mi miregas pri la mikso de fidelaj ekvivalentoj kaj nova poezia memsufiĉo. Eterna bukedo restis dum jaroj la libro, kiun mi plej ofte utiligis por montri al kleraj pridemandantoj, kion kapablas esperanto en la manoj de majstro.
 
 Kalocsay mortis postlasante grandan parton de sia kolosa projekto, Tutmonda sonoro, kvinvoluma antologio el la tutmonda literaturo. Specimenoj aperis jam en diversaj gazetoj.
 
@@ -589,7 +589,7 @@ en partoj de Angla antologio I, sed en Robert Burns: Poemoj, kantoj kaj satiroj,
 
 Relative malmultaj homoj, kaj mi ne estas inter ili, kapablas juĝi la trafecon de la tradukoj el la hungara, kiujn faris Kalocsay; sed liaj multaj tradukoj el poemoj de Petöfi, kaj el La tragedio de la homo de Imre Madách, estas tre legindaj kaj memsufiĉaj artverkoj .
 
-Mi devus simile verdikti pri komika majstroverketo La bap-to de caro Vladimiro de K. H. Borovsky, verko, kiun tradukis el la ĉeą Tomaŝ Pumpr. Verve svingiĝas mallongaj, tre ŝpare-me kunmetitaj versoj, trompe simplaŝajnaj, tre enhavoriĉaj.
+Mi devus simile verdikti pri komika majstroverketo La bap-to de caro Vladimiro de K. H. Borovsky, verko, kiun tradukis el la ĉeĥ Tomaŝ Pumpr. Verve svingiĝas mallongaj, tre ŝpare-me kunmetitaj versoj, trompe simplaŝajnaj, tre enhavoriĉaj.
 
 Devis esti terure malfacile traduki ion tian. Kelkaj legantoj eble ŝokiĝus pro ne tro respektoplenaj aludoj al religiaj aferoj, sed la poemo estas ne atako kontraŭ sincera religia fido, sed kontraŭ despotismo, obskurantismo kaj ekleziaj dubin-daĵoj.
 
@@ -603,7 +603,7 @@ is nun ekzistas multe pli da tradukoj el eŭropaj ol el aliaj lingvoj, sed nunte
 
 Bona specimeno estas Kvin virinoj de amoro de Ihara Saikaku, kiun tradukis unu el la plej aktivaj japanaj verkistoj esperantaj, Miyamoto Masao.
 
-La gravegaj kulturoj helena kaj latina restas nesufiĉe repre-zentitaj en esperanto; sed valoraj estas Antigona kaj Reĝo Edi-po de Sofoklo en la tradukoj de D. B. Gregor, kaj Bakąntinoj de Eŭripido en la traduko de Albert Goodheir. Multaj tradukoj de Kalocsay restas nepresitaj aŭ presitaj nur en gazetoj, sed kelkaj belegaj tradukoj el ambaŭ lingvoj troviĝas en Eterna bukedo. La plej grandskala ĝisnuna traduko el la latina estas la Eneido de Virgilio, en traduko de Valienne. i aperis en 1906 kaj restas leginda kaj multrilate estiminda, kvankam laŭ la pli rigoraj kriterioj de la nuntempo ĝi estas ankaŭ multrilate kritikinda.
+La gravegaj kulturoj helena kaj latina restas nesufiĉe repre-zentitaj en esperanto; sed valoraj estas Antigona kaj Reĝo Edi-po de Sofoklo en la tradukoj de D. B. Gregor, kaj Bakĥntinoj de Eŭripido en la traduko de Albert Goodheir. Multaj tradukoj de Kalocsay restas nepresitaj aŭ presitaj nur en gazetoj, sed kelkaj belegaj tradukoj el ambaŭ lingvoj troviĝas en Eterna bukedo. La plej grandskala ĝisnuna traduko el la latina estas la Eneido de Virgilio, en traduko de Valienne. i aperis en 1906 kaj restas leginda kaj multrilate estiminda, kvankam laŭ la pli rigoraj kriterioj de la nuntempo ĝi estas ankaŭ multrilate kritikinda.
 
 Svedoj eble deziros komenci sian studadon pri tradukitaj verkoj en esperanto per kelkaj tradukoj bonaj el gravaj sve-daj verkoj . Stellan Engholm tradukis tri verkojn de Selma Lagerlöf: La mono de sinjoro Arne, Gösta Berling kaj La ringo de la generalo; ankaŭ aliaj verkoj ŝiaj aperis en esperanto. Engholm tradukis ankaŭ Pasko de Strindberg, de kiu aperis jam ankaŭ Fraŭlino Julie, Pario, Insulo de la feliĉuloj kaj La konscienco riproĉas. La tri verkoj Sveda antologio, Sveda novelaro kaj Sveda poemaro kovras grandan kaj varian terenon.
 
@@ -656,7 +656,7 @@ Oni nepre iam rigardu verketon ĉarman de Zamenhof, la
 
 Tute alispeca verko, kiun oni almenaŭ rigardu, estas Sciencaj studoj, redaktita de Paul Neergaard. Leganto, kiu interesiĝas pri la scienca kaj teknika temo, iam trovos en la librolisto librojn pri sia faka intereso, sed SciencaJ studoj estas kolekto de artikoloj pri multaj diversaj sciencaj temoj — originalaj esploroj je iom alta nivelo — kaj interese montras, kiel por tre diversaj sciencaj laboroj fakuloj povas uzi esperanton.
 
-Inter la eseoj troviĝas dek kvin humanismaj temoj: lingvistiko, literaturo, interlingvistiko, bibliografio, psikologio, arkeologio, juro, muziko ktp; kaj dudek unu pri matematikaj kaj natursciencaj temoj: matematiko, astronomio, geologio, ko-lorsistemoj, ęmio, botaniko, biologio ktp. Kredeble, neniu leganto povus vere kompreni ĉiujn el tiuj eseoj, sed la kolekto prezentas tre atestan kaj interesan bildon pri la lingvaj rimedoj, kiujn esperanto proponas por tiuj fakaj celoj.
+Inter la eseoj troviĝas dek kvin humanismaj temoj: lingvistiko, literaturo, interlingvistiko, bibliografio, psikologio, arkeologio, juro, muziko ktp; kaj dudek unu pri matematikaj kaj natursciencaj temoj: matematiko, astronomio, geologio, ko-lorsistemoj, ĥmio, botaniko, biologio ktp. Kredeble, neniu leganto povus vere kompreni ĉiujn el tiuj eseoj, sed la kolekto prezentas tre atestan kaj interesan bildon pri la lingvaj rimedoj, kiujn esperanto proponas por tiuj fakaj celoj.
 
 
 Kie komencu komencanto?

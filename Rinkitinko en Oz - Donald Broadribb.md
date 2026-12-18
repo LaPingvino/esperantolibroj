@@ -3564,10 +3564,7 @@ lia ronda vizaĝo estis kovrita de grandaj gutoj da
 
 tridek centimetrojn for de sia antaŭa pozicio.
 
-Ingo diris nenion kaj ŝajnigis ne rimarki la mal-
-
-
-Ĉapitro Ses
+Ingo diris nenion kaj ŝajnigis ne rimarki la malĈapitro Ses
 
 sukceson de la Reĝo. Do nun Rinkit, kun aspekto
 
@@ -9381,10 +9378,7 @@ roko kaj bone lumigatajn kaj aerumatajn per ia
 
 mistera metodo konata de la knomoj.
 
-La unua de tiuj ĉambroj doniĝis al Reĝo Rinki-
-
-
-Ĉapitro Dek Ok
+La unua de tiuj ĉambroj doniĝis al Reĝo RinkiĈapitro Dek Ok
 
 t, la dua al Ingo kaj la tria al Bilbilo la kapro.
 

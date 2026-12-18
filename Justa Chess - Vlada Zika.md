@@ -4,7 +4,7 @@ JUSTA CHESS
 
 Romaneto por knaboj
 
-El la ĉeą tradukis *Petr Tomaôovskë*
+El la ĉeĥ tradukis *Petr Tomaŝovskë*
 
 
 ENHAVO
@@ -217,7 +217,7 @@ La fremdulo enseliĝis kaj klinis sin, por ke li ŝajne alĝustigu la longecon d
 
 ”Paĉ-,” ne finis John, pafita same precize.
 
-”Dio mia, kion ni faris al vi?!” malespere ekkriis la patrino kaj ŝia ekkrio resonis per terura e˛o de la ŝtono-zaj muregoj. Magie dolore ekplorsingultis, sed la kanajlo estis neniel kortuŝita.
+”Dio mia, kion ni faris al vi?!” malespere ekkriis la patrino kaj ŝia ekkrio resonis per terura eĥo de la ŝtono-zaj muregoj. Magie dolore ekplorsingultis, sed la kanajlo estis neniel kortuŝita.
 
 ”Nenion, sed vi havas monon,” li respondis cinike kaj vidinte, ke ŝi klopodas manatingi pafilon, li pafis la trian fojon.
 
@@ -591,7 +591,7 @@ La patrino denove pli laŭte plorsuspiris.
 
 ”Kio?” Chess saltis kiel ĉevalo pikita de sprono. ”Mi montros al li,” li vokis kaj enmaniĝante pafilon li ekiris.
 
-”Atendu, koleremulo,” vokis Bud vane klopodante haltigi lin. ”Mi kuros trovi knabojn, ĉar tie supre certe okazosąoso, kaj ne volonte mi vidus tiun junan frene-zulon sola kontraŭ bando da kanajloj.”
+”Atendu, koleremulo,” vokis Bud vane klopodante haltigi lin. ”Mi kuros trovi knabojn, ĉar tie supre certe okazosĥoso, kaj ne volonte mi vidus tiun junan frene-zulon sola kontraŭ bando da kanajloj.”
 
 Post momento eble tridek honestaj tendaranoj armitaj ĝisdente ekiris sekvi Chesson, pelanta kiel ŝtormo al la kampoparto de la patro. Jam de malproksime li rimarkis, kiel svarmas en ĝi homoj, inter kiuj superis la alte-ga figuro de Longa Bill.
 
@@ -841,7 +841,7 @@ Ambaŭ herooj rigardis fikse en krepuskon. Fine ondu-miĝis malproksime antaŭ i
 
 La ruĝuloj proksimiĝis, jam nur eble cent kvindek paŝoj dividis ilin de la konstruaĵoj. Prepariĝante al atako ili stariĝis en la herbo. En la sama momento la ripetpafilo de Chess ekparolis kaj unu sekundon pli poste ekbojis ankaŭ la manpafilo de Dick. Kelkaj indianoj falis, du aŭ tri baraktis pro doloroj hurlante sovaĝe kaj la ceteraj komencis furioze kriegi. La atakplano estis maleb-ligita. Ili estis tiel implikitaj, ke ili ne tuj falis en la herbon kaj la rapida pafado de Dick kaj Chess kaŭzis al ili pluajn perdojn.
 
-La farmo reviviĝis, fenestroj eklumiĝis, el la paŝtist-domoj elkuris vakeroj kun pafiloj en la manoj kaj ili komencis pafi ĉiuflanken kiel furiozaj. Ilia pafado estis sen-efika, nur inter la indianoj ĝi kaŭzis ankoraŭ pli grandan ąoson. Ili ekfuĝis. Chess kun Dick dekumis ilin perfekte. El la farmo elrajdis bando da rajdistoj por persekuti la restintajn indianojn. ”Ni estas pretaj,” proklamis Chess, ”ni reiru al Magie.”
+La farmo reviviĝis, fenestroj eklumiĝis, el la paŝtist-domoj elkuris vakeroj kun pafiloj en la manoj kaj ili komencis pafi ĉiuflanken kiel furiozaj. Ilia pafado estis sen-efika, nur inter la indianoj ĝi kaŭzis ankoraŭ pli grandan ĥoson. Ili ekfuĝis. Chess kun Dick dekumis ilin perfekte. El la farmo elrajdis bando da rajdistoj por persekuti la restintajn indianojn. ”Ni estas pretaj,” proklamis Chess, ”ni reiru al Magie.”
 
 ŝi estis iom terurita pro la pafado kaj tial ŝi bonvenigis la fraton kaj la amikon kun ĝojo.
 
@@ -1899,7 +1899,7 @@ La posedantino havas du filinojn, ni diru, ke unu perdiĝus.”
 
 ”Validas, kun duona antaŭpago pagota tuj.”
 
-”Bone,” senhezite konsentis Smith kaj pagis la postu-latan parton el la kaso. ”Hodiaŭ nokte la knaboj atakos la farmgregojn, vi utiligos laąoson kaj morgaŭ diros al mi rezulton!”
+”Bone,” senhezite konsentis Smith kaj pagis la postu-latan parton el la kaso. ”Hodiaŭ nokte la knaboj atakos la farmgregojn, vi utiligos laĥoson kaj morgaŭ diros al mi rezulton!”
 
 ”Jes,” kapjesis Jack kaj retropaŝis al la pordo.
 

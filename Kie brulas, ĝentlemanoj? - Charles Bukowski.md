@@ -151,7 +151,7 @@ LA BLANKULAJ VERKISTOJ
 INTERVJUOJ
 
 
-POR FRIPONOJ, MONA˘INOJ, OFICISTOJ KAJ VI . . .
+POR FRIPONOJ, MONAĤINOJ, OFICISTOJ KAJ VI . . .
 
 
 PALMFOLIOJ EN PLUVO
@@ -711,7 +711,7 @@ hejmapotekon plenan de jodo,
 
 koktelrondojn,
 
-viro˛orojn,
+viroĥorojn,
 
 novajn ŝuojn, kristnaskdonacojn, vivasekurojn,
 
@@ -834,7 +834,7 @@ per kulero . . .
 
 amatino mortas, alia estas for, alia . . .
 
-a˛! tiom da amatinoj kiom estas fazeoloj, jes ja, foje nombru ilin —
+aĥ! tiom da amatinoj kiom estas fazeoloj, jes ja, foje nombru ilin —
 
 malĝoje, malĝoje
 
@@ -2839,7 +2839,7 @@ Mi nun liverigos rostitan koketon al mi.
 Buk.
 
 
-POR FRIPONOJ, MONA˘INOJ,
+POR FRIPONOJ, MONAĤINOJ,
 
 OFICISTOJ KAJ VI . . .
 
@@ -2855,7 +2855,7 @@ dum la vizaĝo ŝrumpas
 
 en kelo en Corpus Christi.
 
-Estas io por friponoj, mona˛inoj, oficistoj kaj vi . . .
+Estas io por friponoj, monaĥinoj, oficistoj kaj vi . . .
 
 io je la oka matene,
 
@@ -2910,7 +2910,7 @@ viroj, kiuj posedas multekostajn edzinojn kiel 60 agrojn da tero truigita de bor
 
 viroj kiuj povas murdi vin, ĉar ili estas frenezaj kaj havas la leĝon sur sia flanko, viroj, starantaj antaŭ fenestroj larĝaj dek metrojn, kaj tamen ne vidas ion,
 
-viroj, kiuj per luksaj ja˛toj velas ĉirkaŭ la mondon, sen larĝigi sian horizonton eĉ nur je milimetro;
+viroj, kiuj per luksaj jaĥtoj velas ĉirkaŭ la mondon, sen larĝigi sian horizonton eĉ nur je milimetro;
 
 viroj kiel limakoj, kiel angiloj, viroj kiel vermoj en lardo kaj eĉ ne tiel impresaj . . .
 

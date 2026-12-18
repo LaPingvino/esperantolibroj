@@ -1080,13 +1080,13 @@ Sed lia sola penso estis ĉe ŝi, ŝi, kiun li amis. En sia mortohoro li pensis 
 
 Mariamne! Mariamne! li vokis per laŭta voĉo.
 
-La malplenaj haloj e˛is pro liaj vokoj.
+La malplenaj haloj eĥis pro liaj vokoj.
 
 ŝanceliĝante kaj apogante sin per la mano kontraŭ la muro li vokis foje kaj refoje:
 
 Mariamne! Mariamne!
 
-Kaj la e˛o kavece redonis la nomon de lia mortinta amatino.
+Kaj la eĥo kavece redonis la nomon de lia mortinta amatino.
 
 En al mallumo de la morto li trenis sin antaŭen, faris la las-tajn paŝojn de sia malica vivo.
 

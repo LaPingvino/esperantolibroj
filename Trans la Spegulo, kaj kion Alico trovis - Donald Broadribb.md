@@ -2757,9 +2757,7 @@ povas
 
 observi
 
-Pan-kaj-
-
-Butermuŝon. Ĝiaj flugiloj estas maldikaj
+Pan-kaj-Butermuŝon. Ĝiaj flugiloj estas maldikaj
 
 pan-kaj-butertranĉaĵoj, ĝia korpo estas krusto,
 

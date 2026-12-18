@@ -233,7 +233,7 @@ Dum Scroogge rigardadis tiun ĉi fenomenon, ĝi refariĝis frapilo.
 
 Ne estus vere, se mi dirus, ke li ne ektremis, sed li remetis sian manon sur la forlasitan ŝlosilon, ĝin rapide turnis, eniris kaj ekbruligis sian kandelon. Li paŭzis, jes, momenton sen-decide, antaŭ ol li fermis la pordon; kaj li rigardis singarde-me post ĝi, kvazaŭ li preskaŭ atendus vidi la harvoston de Marley elstaranta en la vestiblo. Sed nenio estis sur la pordo interne krom la ŝraŭboj kaj ŝraŭbingoj kiuj fikstenis la frapilon; tial li diris ”Pa! Pu!” kaj brue fermis la pordon.
 
-La bruo resonis tra la domo kiel tondro. ĉiuj ĉambroj supre, kaj ĉiuj bareloj en la keloj de la vinvendisto malsupre, ŝajnis posedi apartajn e˛o-sonorilojn. Sed Scrooge ne estis viro timigebla de e˛oj! Li riglis la pordon, iris tra la vestiblo kaj supreniris la ŝtuparon, dum li malrapide purigis la meĉon de sia kandelo.
+La bruo resonis tra la domo kiel tondro. ĉiuj ĉambroj supre, kaj ĉiuj bareloj en la keloj de la vinvendisto malsupre, ŝajnis posedi apartajn eĥo-sonorilojn. Sed Scrooge ne estis viro timigebla de eĥoj! Li riglis la pordon, iris tra la vestiblo kaj supreniris la ŝtuparon, dum li malrapide purigis la meĉon de sia kandelo.
 
 Mallumo estas malkara, kaj Scrooge ĝin amis.
 
@@ -577,7 +577,7 @@ i malfermiĝis; kaj knabineto, multe pli juna ol la knabo, eniris, lin ĉirkaŭp
 
 ”Mi venis por vnduki hejmen, kara frato,” diris la knabino, frapante siajn manetojn unu kontraŭ la alian kaj ridante. ”Por iri hejmen, hejmen! hejmen!”
 
-„Hejmen, eta Fan,” ripetis la knabo kiel e˛o.
+„Hejmen, eta Fan,” ripetis la knabo kiel eĥo.
 
 ”Jes!” ekkriis la infano ĝojege. ”Hejmen por ĉiam! Nia patro estas multe pli aminda ol antaŭe, kaj la hejmo estas kiel la ĉielo! Tiel afable li al mi paroladis unu vesperon, kiam mi enlitiĝis, ke mi ne timis demandi lin, ĉu li permesus, ke vi venu hejmen: li jesis kaj min sendis en veturilo por vin alkon-duki. Kaj vi estos viro?” kriis la knabino, malfermante larĝe siajn okulojn, ”kaj neniam vi tien ĉi revenos: sed unue, ni ku-ne estos dum la tuta kristnaska tempo, kaj ni ĝin ĝuos plej bone!”
 
@@ -593,7 +593,7 @@ Dume la kesto de sinjoreto Scrooge estis ligita sur la supron de la veturilo kaj
 
 ”Estas vere!” kriis Scrooge. ”Vi estas prava. Mi tion ne neos.”
 
-”∑i mortis edzinigita,” diris la fantomo, ”kaj ŝi havas, mi pensas, infanojn.”
+”Ŝi mortis edzinigita,” diris la fantomo, ”kaj ŝi havas, mi pensas, infanojn.”
 
 ”Unu infanon,” respondis Scrooge.
 
@@ -649,7 +649,7 @@ Poste estis pli da dancoj kaj divenaj ludoj, kuko, vino, granda peco da malvarma
 
 Tiam la maljuna Fezziwig stariĝis por danci kun sia edzino, kaj tie estis dudek paroj da kundancontoj; personoj kiuj estis vere moviĝemaj; personoj kiuj intencis danci, kaj ne nur rondiri!
 
-Sed se ili eĉ estus duoble aŭ kvaroble pli multaj, ĉiam Fezziwig dancus kiel ili, kaj ankaŭ la sinjorino. Pri ŝi mi diros, ke ŝi estis tute inda je li, kaj tio estas altega laŭdo. La tibikarnoj de Fezziwig, kiam li dancis, ßajnis brilegi!
+Sed se ili eĉ estus duoble aŭ kvaroble pli multaj, ĉiam Fezziwig dancus kiel ili, kaj ankaŭ la sinjorino. Pri ŝi mi diros, ke ŝi estis tute inda je li, kaj tio estas altega laŭdo. La tibikarnoj de Fezziwig, kiam li dancis, ŝajnis brilegi!
 
 Tuj kiam la dekunua sonoris, tiu ĉi hejma balo finiĝis. La sinjoro kaj la sinjorino ekstaris ĉe ĉiu flanko de la pordo, manpremis ĉiun personon elirantan, li deziris al la viroj kaj ŝi
 
@@ -731,7 +731,7 @@ Kiam ni kontraktis vi estis alia viro.”
 
 ”Per via karaktero ŝanĝita, per via spirito aliigita; kaj ĉar vi ne ŝatas mian amon plu. Se ni neniam estus tiel kontraktin-taj, diru al mi, ĉu vi nun vin svatus, por min havi? Ne! ”
 
-Li ßajnis konsenti, ke ŝi pravas en tiu supozo, malgraŭ li mem. Sed li diris, embarase, ”ĉu vi supozas, ke ne?”
+Li ŝajnis konsenti, ke ŝi pravas en tiu supozo, malgraŭ li mem. Sed li diris, embarase, ”ĉu vi supozas, ke ne?”
 
 ”oje mi alion kredus, se estus eble. La ĉielo tion scias. Sed se vi estus libera hodiaŭ, aŭ morgaŭ, kiel vi estis hieraŭ, mi eĉ ne povus kredi, ke vi serĉus fraŭlinon sen doto, ĉar vi taksas ĉion laŭ mono; kaj eĉ se momente vi elektus tian fraŭlinon, mi estas certa, ke poste vi tion bedaŭrus kaj pentus vin.
 
@@ -974,7 +974,7 @@ Scrooge tremegis kaj sin fleksis; sed subite, aŭdante sian propran nomon, li re
 
 La infanoj ankaŭ tostis, sed malgaje. Eta Tim laste faris toston, sed ankaŭ malĝoje. ĉar Scrooge ostis malamata en la familio. Nur la mencio de lia nomo malĝojigis la familion, kiu longan tempon ne regajiĝis. Sed poste ili pli ĝojis ol antaŭe, kiam Bob diris al ili, ke li esperas ricevi por Peter oficon, kiu donos ĉiusemajne kvin ŝilingojn kaj ses pencojn! La du knaboj miregis ĉe la ideo, ke Peter estus ”oficisto,” kaj Petro mem pripense rigardis la fajron, kvazaŭ meditante pri siaj estontaj aĉetoj! Tiam Martha, kiu estis lernantino ĉe modistino, diris al ili kian laboron ŝi faras kaj kiom da horoj ŝi seninterrom-pe laboras, kaj ke ŝi intencas ripozi en la lito la sekvantan matenon, ĉar estas libertempo. ŝi ankaŭ diris, ke ŝi vidis grafi-non kaj nobelon antaŭ malmultaj tagoj, kaj ke la nobelo estas ”same granda kiel Peter”; kaj tuj Peter tiris sian kolumon tiel alten, ke vi ne vidus lian kapon se vi estus tie. Dume, la kaŝtanoj kaj la kruĉo ĉirkaŭiris, kaj poste Eta Tim, per voĉo plenda, kantis baladeton pri infano perdita en la neĝo…
 
-ĉio tio ne estis tre luksa. Ili ne estis belaj, ne estis bone vestitaj, iliaj botoj estis eluzitaj, iliaj vestoj ankaŭ, kaj eble Peter kelkfoje estis devigata viziti la pruntoficejon. Sed ili estis kontentaj, dankemaj … kaj dum la ˛imeroj ŝprucigitaj de la torĉo de la fantomo velkis, Scrooge rigardis ilin ĝis la fino kaj precipe Etan Tim.
+ĉio tio ne estis tre luksa. Ili ne estis belaj, ne estis bone vestitaj, iliaj botoj estis eluzitaj, iliaj vestoj ankaŭ, kaj eble Peter kelkfoje estis devigata viziti la pruntoficejon. Sed ili estis kontentaj, dankemaj … kaj dum la ĥimeroj ŝprucigitaj de la torĉo de la fantomo velkis, Scrooge rigardis ilin ĝis la fino kaj precipe Etan Tim.
 
 Nun mallumiĝis kaj neĝis multe kaj subite, sen vorto averta de la fantomo, ili staris sur stepo dezerta, kie estis amase-goj da ŝtonoj, kvazaŭ gigantoj estus tie enterigitaj; kaj nenio alia ol muskoj kaj herboj povis kreski tie. Okcidente, la suno subiranta lasis fajran strekon, kiu brilegis momente kiel okulo malgaja, kaj kiu poste glitis malsupren … kaj pli malsupren …
 
@@ -988,7 +988,7 @@ Ili antaŭeniris al la fenestro de dometo, kie lumo brilis. Tra-pasinte kotan mu
 
 Viro tre maljuna, maljuna virino, iliaj infanoj, genepoj kaj eĉ pragenepoj, estis tie, feste vestitaj.
 
-La maljunulo, per voĉo tiel malforta, ke ĝi malofte estis pli laŭta ol la muĝado de vento, kantis kanton kristnaskan; tio jam estis tre malnova kanto, kiam li estis juna; kaj la aliaj ˛ore rekantis gaje. Kiam ili laŭte kantis, la maljunulo ĝojis, kaj kiam ili ĉesis, lia forto tuj malgrandiĝis.
+La maljunulo, per voĉo tiel malforta, ke ĝi malofte estis pli laŭta ol la muĝado de vento, kantis kanton kristnaskan; tio jam estis tre malnova kanto, kiam li estis juna; kaj la aliaj ĥore rekantis gaje. Kiam ili laŭte kantis, la maljunulo ĝojis, kaj kiam ili ĉesis, lia forto tuj malgrandiĝis.
 
 Sed la fantomo ne restis tie, sed ordonis al Scrooge, ke li tenu lian robon, kaj pasante super la stepo, ili rapidis … kien?
 
@@ -1001,7 +1001,7 @@ Sed eĉ tie la du viroj, kiuj zorgis pri la lumo, estis pretigin-taj fajron, kiu
 
 la kruda tablo, kie ili sidis, ili tostis unu la alian; kaj unu, kies vizaĝo, simila al figuro ĉizita sur maljuna ŝipo, estis cikatra kaj sulkigita de la vetero, ekkantis sovaĝan kanton kiu similis blovadon.
 
-Ankoraŭ la fantomo rapidis super la nigra maltrankvila maro — pluen — pluen — ĝis ili atingis ŝipon. Ili staris jen apud la direktilisto ĉe la rado, jen apud la observisto, kaj jen apud la oficiroj dejorantaj, ĉiuj mallumaj ˛imeraj personoj —
+Ankoraŭ la fantomo rapidis super la nigra maltrankvila maro — pluen — pluen — ĝis ili atingis ŝipon. Ili staris jen apud la direktilisto ĉe la rado, jen apud la observisto, kaj jen apud la oficiroj dejorantaj, ĉiuj mallumaj ĥimeraj personoj —
 
 sed ĉiuj zumis kanteton kristnaskan, pensis aŭ parolis pri ia pasinta kristnasko kaj pri hejmo. Kaj ĉiuj, bonaj aŭ malbonaj, kondutis pli ĝentile en tiu tago ol en alia tago de la tuta jaro…
 
@@ -1080,7 +1080,7 @@ Kaj certe, tio estis li. Kaj ĉiuj konsentis; tamen iuj diris, ke la respondo al
 
 ”ojan kristnaskon kaj gajan novjaron al la maljunulo, kie ajn li estas! Li ne volis ĝin ricevi de mi, sed tamen li estu bon-vena! onklo Scrooge!”
 
-Onklo Scrooge mem fariĝis tiel gaja kaj ĝoja, ke li estus tostinta la ˛imeran kaj nekonscian societon siavice, per ne-aŭdebla parolado, se la fantomo estus permesinta tion. Sed la tuta ˛imeraĵo denove neniiĝis subite, kaj li kaj la fantomo ankoraŭ vojaĝis.
+Onklo Scrooge mem fariĝis tiel gaja kaj ĝoja, ke li estus tostinta la ĥimeran kaj nekonscian societon siavice, per ne-aŭdebla parolado, se la fantomo estus permesinta tion. Sed la tuta ĥimeraĵo denove neniiĝis subite, kaj li kaj la fantomo ankoraŭ vojaĝis.
 
 Ili vidis multajn landojn, vojaĝis malproksimen kaj vizitis multajn hejmojn, kaj ĉiam feliĉe ĝis la fino. Ili staris apud malsanuloj, kiuj estis gajetaj; apud homoj baraktantaj kontraŭ la sorto, kaj ili estis paciencaj; apud malriĉuloj, kaj ili riĉiĝis. En maljunulejoj, hospitaloj kaj malliberejoj, kie mal-humilaj gardistoj ne malhelpis la fantomon, li ĉiujn benadis, kaj instruis al Scrooge pri siaj principoj.
 
@@ -1210,7 +1210,7 @@ Kaj neniu plia vorto. Tia estis ilia renkonto, tia ilia kunpa-rolado, tia ilia d
 
 Komence Scrooge estis suprizita, ke la fantomo atentis pa-roladojn tiel trivialajn; sed poste li pensis pri eble kaŝita celo.
 
-Kompreneble la paroladoj ne povis rilati la morton de Jakobo, lia antaŭa kunulo, ĉar tio estis afero estinta, kaj tiu ĉi fantomo apartenis al la estonteco. Li ne povis memori iun kona-tulon al kiu tio povis eble rilati… Tiam li rigardis ĉirkaŭen por trovi sian propran ˛imeran imagon: sed alia homo staris en lia ordinara angulo, kaj kvankam la horloĝo montris la horon je kiu li ordinare alvenis, li vidis neniun imagon de si mem inter la amasoj, kiuj eniris en la vestiblon, Tamen li ne estis tre surprizita, ĉar li pensis kaj esperis, ke li povas vidi tiel ple-numon de siaj novaj decidoj…
+Kompreneble la paroladoj ne povis rilati la morton de Jakobo, lia antaŭa kunulo, ĉar tio estis afero estinta, kaj tiu ĉi fantomo apartenis al la estonteco. Li ne povis memori iun kona-tulon al kiu tio povis eble rilati… Tiam li rigardis ĉirkaŭen por trovi sian propran ĥimeran imagon: sed alia homo staris en lia ordinara angulo, kaj kvankam la horloĝo montris la horon je kiu li ordinare alvenis, li vidis neniun imagon de si mem inter la amasoj, kiuj eniris en la vestiblon, Tamen li ne estis tre surprizita, ĉar li pensis kaj esperis, ke li povas vidi tiel ple-numon de siaj novaj decidoj…
 
 Ili forlasis tiun lokon, kaj eniris malriĉan kvartalon de la urbo, kien neniam Scrooge antaŭe estis irinta, kvankam li rekonis ĝian situon kaj konis ĝian malbonan famon. La stratetoj estis tre malbonaj kaj mallarĝaj; la butikoj kaj domoj mizeraj; la loĝantoj preskaŭ nudaj, ebriaj, malbelaj. La tuta loko estis plena je krimoj, je malpuraĵo, je mizero.
 
@@ -1479,7 +1479,7 @@ La fantomo staris inter la tomboj kaj montris malsupren al UNU el ili. Scrooge i
 
 Sed la fantomo ne moviĝis.
 
-Scrooge rampis al la ŝtono, tremegante; kaj sekvante la fin-gron ˛imeran, li legis, sur la tombŝtono nezorgita sian propran nomon — EBENEZER SCROOGE!
+Scrooge rampis al la ŝtono, tremegante; kaj sekvante la fin-gron ĥimeran, li legis, sur la tombŝtono nezorgita sian propran nomon — EBENEZER SCROOGE!
 
 ”ĉu estas MI la viro, kiu kuŝis sur la lito?” li ekkriis, sur-genuante.
 
@@ -1491,7 +1491,7 @@ Sed la fingro montris ankoraŭ.
 
 ”Bona fantomo,” li ekkriis, ”mi ne estas tia, kia mi estis. Mi ne estos tia, kia mi estus sen tiu ĉi intervidiĝo! Kial vi montras al mi tion ĉi, se mi ne povos esperi plu?”
 
-Fine la mano ßajnis moviĝi…
+Fine la mano ŝajnis moviĝi…
 
 ”Bona fantomo!” li ploris, kaj falis sur la teron, antaŭ li, ”Vi mem petos favore al mi kaj kompatos min. Certigu min, ke mi eĉ nun povos ŝanĝi tiujn imagojn, per vivo ŝanĝita.”
 

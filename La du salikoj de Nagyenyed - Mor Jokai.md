@@ -214,7 +214,7 @@ Kiam la famo, trakurinta la urbon atingis la kolegion, la juna sango ekbolis en 
 
 Nu, tio estis bela peto al la respektinda sinjoro Gerzson Szabó, ke li konduku iun ajn en militon!
 
-—ĉu la menso transturniĝis al vi, dilectissimi6? — demandis la bona sinjoro, — iru, trinku purgantes pecto-ra sucos7. ĉu mi estas Ajakso aŭ furioza A˛ilo, ke vi volas min treni en batalon?! Aŭ mi edukis vin mirmidonoj, nutrantaj en vi sangavidajn pensojn? ĉu vi, kiuj turna-dis librojn en la manoj, kurbigas viajn lipojn por milita bleko? ĉu mi transplantis en vin tioman saĝon kaj sci-encon, por ke vi falu unu post alia sub batoj de malamiko, ajna senscia militisto, naskita por morto?
+—ĉu la menso transturniĝis al vi, dilectissimi6? — demandis la bona sinjoro, — iru, trinku purgantes pecto-ra sucos7. ĉu mi estas Ajakso aŭ furioza Aĥilo, ke vi volas min treni en batalon?! Aŭ mi edukis vin mirmidonoj, nutrantaj en vi sangavidajn pensojn? ĉu vi, kiuj turna-dis librojn en la manoj, kurbigas viajn lipojn por milita bleko? ĉu mi transplantis en vin tioman saĝon kaj sci-encon, por ke vi falu unu post alia sub batoj de malamiko, ajna senscia militisto, naskita por morto?
 
 6 miaj karaj (latine)
 

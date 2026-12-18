@@ -37,7 +37,7 @@ Por faciligo la kantoj estas aranĝitaj alfabete de la ori-ginalaj makedontitolo
 ***Ljuben Dimkaroski***
 
 
-Enkondukvortoj de la tradukisto Mi plezure prenis la proponon traduki esperant-lingven la 150 popolajn kantperlojn el Makedonio, kolektitaj de sinjoro Ljuben Dimkaroski. La popola kanto estas la viva ponto inter la generacioj, la luto inter la pasinteco, nuntempeco kaj futuro. i kuŝas en si mem ankaŭ la riĉeco de la popola animeco kaj komisias al ni deĉifri tiun ĉi animecon kaj eltiri el ĝi la utilon de la saĝa leciono, kiun la perloj donas al ni kiel psi˛ologio, kies profundeco estas senmezura.
+Enkondukvortoj de la tradukisto Mi plezure prenis la proponon traduki esperant-lingven la 150 popolajn kantperlojn el Makedonio, kolektitaj de sinjoro Ljuben Dimkaroski. La popola kanto estas la viva ponto inter la generacioj, la luto inter la pasinteco, nuntempeco kaj futuro. i kuŝas en si mem ankaŭ la riĉeco de la popola animeco kaj komisias al ni deĉifri tiun ĉi animecon kaj eltiri el ĝi la utilon de la saĝa leciono, kiun la perloj donas al ni kiel psiĥologio, kies profundeco estas senmezura.
 
 Mi klopodis traduki la kantojn ritme kaj laŭsence tiel, ke se, ekzemple, du japanoj tradukas ilin japanlingven, la unua — el la originalo kaj la dua — el la esperanta ek-vivalento, la du tradukaĵoj estu egalvaloraj.
 
@@ -274,7 +274,7 @@ Refreno:
 
 ***Biljana tolon blankigis***
 
-*ĉe la fontegoj de O˛rid. *
+*ĉe la fontegoj de Oĥrid. *
 
 *Trapasis vinproduktistoj* *kaj ĉiuj blankaj urbanoj:*
 
@@ -709,9 +709,9 @@ Refreno:
 
 *Enfalis vi en kortojn fraŭlinaj,* *ensaltis vi en sinojn fraŭlinaj. *
 
-*Almenaŭ estis liberecon* *en tiu riĉa land’ Vala˛io. *
+*Almenaŭ estis liberecon* *en tiu riĉa land’ Valaĥio. *
 
-*Mi trosatiĝis je vala˛inoj,* *fraŭlinoj belaj kaj junedzinoj! *
+*Mi trosatiĝis je valaĥinoj,* *fraŭlinoj belaj kaj junedzinoj! *
 
 
 ***Fraŭlineto, fraŭlineto, ***
@@ -754,7 +754,7 @@ Refreno:
 
 *Rezisti devas, ho, makedonoj* *el ĉiuj niaj randoj, *
 
-*kaj nia granda voĉo devas e˛i:*
+*kaj nia granda voĉo devas eĥi:*
 
 *—De tie ĉi — eksteren, grekoj fiaj! *
 
@@ -945,7 +945,7 @@ Oni recitas:
 
 ***Mezvilaĝe — tamburfrapoj***
 
-*kaj klarnetoj eąs forte,* *gejunuloj rum-dum-dum*
+*kaj klarnetoj eĥs forte,* *gejunuloj rum-dum-dum*
 
 *rondodancas gaje. *
 
@@ -984,9 +984,9 @@ Oni recitas:
 
 *Mi edziniĝos je Gjorgji* *pro li mi mortos. *
 
-*Li kondukos min en O˛rid,* *patrino mia. *
+*Li kondukos min en Oĥrid,* *patrino mia. *
 
-*Li kondukos min en O˛rid,*
+*Li kondukos min en Oĥrid,*
 
 
 *pro li mi mortos. *
@@ -2188,11 +2188,11 @@ Refrreno:
 
 ***Mi plene konfuziĝis***
 
-*pro unu belulin’ el O˛rid. *
+*pro unu belulin’ el Oĥrid. *
 
 *Mi plene konfuziĝis*
 
-*pro unu bela, pro unu belulin’ el O˛rid. *
+*pro unu bela, pro unu belulin’ el Oĥrid. *
 
 *Iru vi, patrino olda*
 
@@ -2494,7 +2494,7 @@ Refreno:
 
 *Aleksandro tie ĉi, *
 
-*Aleksandro el O˛rid!” *
+*Aleksandro el Oĥrid!” *
 
 
 ***Demandu, Tinka, gepatroj, ***
@@ -2690,9 +2690,9 @@ Refreno:
 
 ***Slatinaj rabistoj enen, ***
 
-*en la monaęjon venis. *
+*en la monaĥjon venis. *
 
-*Slatinaj rabistoj enen,* *en la monaęjon venis. *
+*Slatinaj rabistoj enen,* *en la monaĥjon venis. *
 
 *Al l’prioro ili diras:*
 
@@ -2712,11 +2712,11 @@ Refreno:
 
 *Koleriĝis la rabistoj*
 
-*kaj bruligis l’monaęjon! *
+*kaj bruligis l’monaĥjon! *
 
 *Koleriĝis la rabistoj*
 
-*kaj bruligis l’monaęjon! *
+*kaj bruligis l’monaĥjon! *
 
 
 ***Ekaperis nigra nubo***
@@ -2737,7 +2737,7 @@ Refreno:
 
 *Kaj tria paf ’ ekpafis* *ie ĉirkaŭ la Noĵot. *
 
-*Turkoj krias: — Alla˛, Alla˛,* *Alla˛, Alla˛, nederbu! *
+*Turkoj krias: — Allaĥ, Allaĥ,* *Allaĥ, Allaĥ, nederbu! *
 
 *L’ribeluloj krias: — Hura, hura,* *hura — Makedonio! *
 
@@ -3392,7 +3392,7 @@ Nikodin — vilaĝo
 
 Noĵot — montara pinto
 
-O˛rid
+Oĥrid
 
 Pirin — montaro
 

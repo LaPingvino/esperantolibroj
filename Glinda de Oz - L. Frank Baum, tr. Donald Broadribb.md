@@ -4997,9 +4997,7 @@ trovi kuracilon por ĉiu misaĵo kaj perfektigi sian
 
 lertecon pri magio.
 
-Tamen ŝi ne forgesis rigardi en la Granda Arkivo-
-
-Libro ĉiutage por trovi ĉu menciiĝas la vizito de
+Tamen ŝi ne forgesis rigardi en la Granda ArkivoLibro ĉiutage por trovi ĉu menciiĝas la vizito de
 
 Ozma kaj Doroteo al la Sorĉita Monto de la
 
@@ -5386,12 +5384,9 @@ studentoj ne bezonu studi kaj tiel perdi multan
 
 tempon kiun ili povus alie dediĉi al atletikaj sportoj,
 
-kiaj futbalo, basbalo, kaj similaj, Profesoro Ŝancel-
-
-
 Ĉapitro Dek Kvar
 
-Insekto inventis la famajn Edukajn Pilolojn. Kiam
+kiaj futbalo, basbalo, kaj similaj, Profesoro Ŝancelinsekto inventis la famajn Edukajn Pilolojn. Kiam
 
 studento en la kolegio englutis Geografian Pilolon, li
 
@@ -5876,9 +5871,7 @@ estas certa ke li ne ripetos la agon.”
 
 Ili estas preskaŭ en la centro de la arbaro kaj Oĵo,
 
-la Manĝtula knabo, subite diris: “Ho, kie estas Buton-
-
-Brilo?”
+la Manĝtula knabo, subite diris: “Ho, kie estas ButonBrilo?”
 
 Ili haltis kaj ĉirkaŭrigardis. Buton-Brilo ne estis kun
 
@@ -8216,9 +8209,7 @@ kaj unu granda tendo, ne nun okupata, havis la
 
 propran standardon de Ozma, flirtantan en la vento.
 
-Betinjo kaj Trot havis tendon por si, kaj Buton-
-
-Brilo kaj Oĵo havis alian. La Birdotimigilo kaj la Stana
+Betinjo kaj Trot havis tendon por si, kaj ButonBrilo kaj Oĵo havis alian. La Birdotimigilo kaj la Stana
 
 Lignohakisto paris en unu tendo kaj ankaŭ Joĉjo
 

@@ -20,14 +20,14 @@ Tradukis Ivy Kellermann
 
 Berlin & Dresden 1926
 
-skanis kaj tekstigis Andreo ˘iĵnjak
+skanis kaj tekstigis Andreo Ĥiĵnjak
 
 
 John Ruskin
 
-John Ruskin naskiĝis en la jaro 1819 en London. Lia patro estis bone instruita kaj sufiĉe riĉa, kaj lia patrino estis tre inteligenta kaj ĉarma virino. ŝi mem instruis la knabon dum lia frua infaneco, zorgeme aranĝante liajn taskojn, horojn de studado kaj amuzadon. Li havis mal-multajn ludilojn kaj ne ofte ludis kun aliaj infanoj, donante la plejparton de sia tempo al legado de elektitaj li-broj. Post kelkaj jaroj li komencis akompani la patron, kiu, kiel agento por vinberista firmo, multe vojaĝis. Tio donis al la knabo okazon, vidi belajn pejzaĝojn kaj viziti pitoreskajn kastelojn. La patro montris al li la pentraĵojn en multaj famaj pinakotekoj kaj inspiris al li tian kom-prenon pri arto, ar˛itekturo kaj iliaj rilatoj al la naturo, ke li poste fariĝis fama verkisto pri la arto kaĵ la naturo.
+John Ruskin naskiĝis en la jaro 1819 en London. Lia patro estis bone instruita kaj sufiĉe riĉa, kaj lia patrino estis tre inteligenta kaj ĉarma virino. ŝi mem instruis la knabon dum lia frua infaneco, zorgeme aranĝante liajn taskojn, horojn de studado kaj amuzadon. Li havis mal-multajn ludilojn kaj ne ofte ludis kun aliaj infanoj, donante la plejparton de sia tempo al legado de elektitaj li-broj. Post kelkaj jaroj li komencis akompani la patron, kiu, kiel agento por vinberista firmo, multe vojaĝis. Tio donis al la knabo okazon, vidi belajn pejzaĝojn kaj viziti pitoreskajn kastelojn. La patro montris al li la pentraĵojn en multaj famaj pinakotekoj kaj inspiris al li tian kom-prenon pri arto, arĥitekturo kaj iliaj rilatoj al la naturo, ke li poste fariĝis fama verkisto pri la arto kaĵ la naturo.
 
-Inter liaj pli gravaj verkoj estas Modernaj pentristoj, en kvin volumoj, La ŝtonoj de Venecio kaj La lumoj de ar˛itekturo; de 1860 ĝis sia morto en 1900 li verkis ankaŭ li-brojn pri sociologio kaj politika ekonomio.
+Inter liaj pli gravaj verkoj estas Modernaj pentristoj, en kvin volumoj, La ŝtonoj de Venecio kaj La lumoj de arĥitekturo; de 1860 ĝis sia morto en 1900 li verkis ankaŭ li-brojn pri sociologio kaj politika ekonomio.
 
 
 Li verkis la rakonteton La reĝo de la Ora rivero en la jaro 1841, responde al peto de juna knabino kaj nur por ŝia amuzado. Sed iom pli poste, kiam iu amiko sugestis, ke oni presigu ĝin, li ne rifuzis permeson al la eldonistoj.
@@ -552,7 +552,7 @@ malfermante la botelon kaj verŝante la reston de la akvo en la buŝon de la hun
 
 Tuj la hundo suprensaltis kaj staris sur la postaj kruroj. ia vosto malaperis; la oreloj fariĝis longaj, pli longaj, silkecaj, oraj; la nazo tre ruĝiĝis, la okuloj gaje palpebrumis, kaj jen staris antaŭ Gluck lia malnova kona-to: la reĝo de la Ora rivero.
 
-”Dankon al vi,” diris la monar˛o, ”sed ne timu, ĉio estas kontentiga,” ĉar Gluck montris evidentajn signojn de konsterno pri la neatendita respondo al sia lasta diro.
+”Dankon al vi,” diris la monarĥo, ”sed ne timu, ĉio estas kontentiga,” ĉar Gluck montris evidentajn signojn de konsterno pri la neatendita respondo al sia lasta diro.
 
 ”Kial vi ne antaŭe venis,” daŭrigis la nano, ”anstataŭ sendi al mi tiujn friponojn, viajn fratojn, por doni al mi la laboron fari el ili ŝtonojn? Tre malmolaj ŝtonoj ili ja fariĝis.”
 
@@ -571,7 +571,7 @@ Tiel parolante, la nano klinis sin kaj deŝiris lilion, kiu kreskis ĉe liaj pie
 
 ”ĵetu tiujn en la riveron,” li diris, ”kaj malsupreniru laŭ la alia flanko de la montoj en la Valon de trezoro. Kaj bonan sorton al vi!”
 
-La figuro de la nano malklariĝis, dum li parolis. La ŝanĝemaj koloroj de lia robo formis prisman nebuleton de luma roso; li staris momenton vualita per tiuj koloroj kvazaŭ per la zono de larĝa ĉielarko. La koloroj paliĝis, la nebuleto leviĝis en la aeron, kaj jen la monar˛o elvaporiĝis.
+La figuro de la nano malklariĝis, dum li parolis. La ŝanĝemaj koloroj de lia robo formis prisman nebuleton de luma roso; li staris momenton vualita per tiuj koloroj kvazaŭ per la zono de larĝa ĉielarko. La koloroj paliĝis, la nebuleto leviĝis en la aeron, kaj jen la monarĥo elvaporiĝis.
 
 Gluck suprenrampis al la bordo de la Ora rivero, kies ondoj estis klaraj kiel kristalo kaj brilaj kiel la suno. Kiam li ĵetis la tri gutojn da roso en la riveron, formiĝis malgranda ronda turnakvo, en kiun la akvo malsuprenfluis kun muzika bruo.
 

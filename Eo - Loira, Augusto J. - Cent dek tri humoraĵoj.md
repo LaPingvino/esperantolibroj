@@ -1,19 +1,17 @@
-Cent dek tri humuraˆoj
+Cent dek tri humuraĵoj
 
 Augusto J. Loira
 
 Reviziis R. Cash
 
-Cent dek tri humuraˆoj estis
+Cent dek tri humuraĵoj estis
 
 sendita elektronike al mi de R.
 
 
 Sajnas, ke oni nuntempe
 
-ne vendas tiun libron do ni enretigis ˆ
-
-gin.
+ne vendas tiun libron do ni enretigis ĝin.
 
 Luiz Portella
 
@@ -23,60 +21,42 @@ Luiz Portella
 :-)
 
 
-En vilaˆ
+En vilaĝeto de Andaluzio, la protektata de la suno, kie regas ĉiam spriteco kaj bonhumoro, loĝas
 
-geto de Andaluzio, la protektata de la suno, kie regas ˆciam spriteco kaj bonhumoro, loˆ
+sinjoro Petro, komisiito el tiuj, kiuj veturas en la ĉefurbojn por akiri kaj alporti al malgrandaj vilaĝoj
 
-gas
-
-sinjoro Petro, komisiito el tiuj, kiuj veturas en la ˆcefurbojn por akiri kaj alporti al malgrandaj vilaˆ
-
-goj
-
-ˆciujn mendaˆojn, kiujn oni al ili anta˘
+ĉiujn mendaĵojn, kiujn oni al ili antaŭ
 
 ue faris.
 
-S-ro Petro estis bonulo multjara, ˆciam afabla kaj ridetanta, kaj tiel lerta, ke la˘
+S-ro Petro estis bonulo multjara, ĉiam afabla kaj ridetanta, kaj tiel lerta, ke laŭ
 
-u konfeso de ˆciuj
+u konfeso de ĉiuj
 
 liaj amikoj, neniam oni trompis lin en la aferoj rilatantaj lian negocon.
 
-Kiel agis li por ˆciam triumfi je siaj samlandanoj, malbonaj pagantoj? Jen estas ekzemplo: En kvieta vespero de Julia monato, S-ro Petro staris sur trotuaro apud sia hejma pordo, ricevante mendojn pri vojaˆ
+Kiel agis li por ĉiam triumfi je siaj samlandanoj, malbonaj pagantoj? Jen estas ekzemplo: En kvieta vespero de Julia monato, S-ro Petro staris sur trotuaro apud sia hejma pordo, ricevante mendojn pri vojaĝo, kiun li estis tuj faronta.
 
-go, kiun li estis tuj faronta.
+Amaso da infanoj alvenis al li, ĉirkaŭ
 
-Amaso da infanoj alvenis al li, ˆcirka˘
-
-uis lin, kaj unue ˆ
-
-hore, poste unuope, diris al li:
+uis lin, kaj unue ĥore, poste unuope, diris al li:
 
 “Ho, S-ro Petro! Alportu al mi fajfilon!”
 
 
-S-ro Petro ridetis, kaj afable diris al ˆciu:
+S-ro Petro ridetis, kaj afable diris al ĉiu:
 
 “Bone... tre bone... perfekte... komprenita, k.t.p.”
 
-Li karesis ˆciujn kaj nek akceptis nek rifuzis la petojn.
+Li karesis ĉiujn kaj nek akceptis nek rifuzis la petojn.
 
-Kiam tumulto pasis, anˆ
-
-gelo kvinjara modeste vestita, sed ekstreme pura, alproksimiˆ
-
-gis al S-ro
+Kiam tumulto pasis, anĝelo kvinjara modeste vestita, sed ekstreme pura, alproksimiĝis al S-ro
 
 Petro kaj balbutante diris:
 
-“Ho, S-ro Petro! multefoje mi mendis al vi fajfilon, kiun mia patro estus paginta al vi, kaj vi, S-ro Petro, neniam ˆ
+“Ho, S-ro Petro! multefoje mi mendis al vi fajfilon, kiun mia patro estus paginta al vi, kaj vi, S-ro Petro, neniam ĝin alportis al mi; hodiaŭ
 
-gin alportis al mi; hodia˘
-
-u mia patrinoj donacis al mi unu hundineton 1, prenu ˆ
-
-gin kaj alportu al mi fajfilon.”
+u mia patrinoj donacis al mi unu hundineton 1, prenu ĝin kaj alportu al mi fajfilon.”
 
 S-ro Petro ekkaptis inter siaj brakoj la beletan infanon kaj kisante lin, respondis:
 
@@ -85,49 +65,47 @@ S-ro Petro ekkaptis inter siaj brakoj la beletan infanon kaj kisante lin, respon
 
 Sesjara knabino vangofrapis sian pli junan fratinon.
 
-“Kial vi tion faras?”, oni diris al ˆsi.
+“Kial vi tion faras?”, oni diris al ŝi.
 
-“Mi ludas kvaza˘
+“Mi ludas kvazaŭ
 
-u mi estus patrino”, ˆsi respondis.
+u mi estus patrino”, ŝi respondis.
 
 1 Oni nomas hundineto moneron, kies valoro estas kvin centimoj de peseto.
 
 
-Malfeliˆca bofilo, gramatika profesoro, diras al siaj lernantoj, klarigante la malsamajn signifojn de la vortoj akcidento kaj beda˘
+Malfeliĉa bofilo, gramatika profesoro, diras al siaj lernantoj, klarigante la malsamajn signifojn de la vortoj akcidento kaj bedaŭ
 
 uro.
 
-“Supozu ke vi marveturas kun via bopatrino kaj ˆsi falas en la akvon. Tio estas akcidento.”
+“Supozu ke vi marveturas kun via bopatrino kaj ŝi falas en la akvon. Tio estas akcidento.”
 
-“Supozu ke tuj maristo sin ˆetas en la akvon por ˆsin savi. Jen vera beda˘
+“Supozu ke tuj maristo sin ĵetas en la akvon por ŝin savi. Jen vera bedaŭ
 
 uro.”
 
 
-“Kia feliˆco,” ˆsi diris al amikino, “se homoj estus anˆ
+“Kia feliĉo,” ŝi diris al amikino, “se homoj estus anĝeloj!”
 
-geloj!”
-
-“Jes, kara mia, ˆciuj kiuj amis min estis tiaj.”
+“Jes, kara mia, ĉiuj kiuj amis min estis tiaj.”
 
 “Kiel?”
 
-“Ho..., ˆcar ili forflugis!”
+“Ho..., ĉar ili forflugis!”
 
 
-Al lando alvenas epidemio. La registaro ordonas ke en ˆciuj urboj oni prenu anta˘
+Al lando alvenas epidemio. La registaro ordonas ke en ĉiuj urboj oni prenu antaŭ
 
-ugardojn kontra˘
+ugardojn kontraŭ
 
 u
 
 la malamiko. Urbetestro respondas:
 
-“Mi plenumis viajn dezirojn. Fosaˆoj estas malfermitaj por mi kaj por la ceteraj ˆci-tieaj ge-najbaroj.”
+“Mi plenumis viajn dezirojn. Fosaĵoj estas malfermitaj por mi kaj por la ceteraj ĉi-tieaj ge-najbaroj.”
 
 
-Geedzoj iras tra strato. Li multe drinkis kaj insultas ˆciun kiun li trovas. Homo ofendita de li diras al li:
+Geedzoj iras tra strato. Li multe drinkis kaj insultas ĉiun kiun li trovas. Homo ofendita de li diras al li:
 
 “Mi eble rompos al vi unu ripon.”
 
@@ -136,17 +114,13 @@ La drinkema edzo gaje respondas:
 “Mia kara, mi havas la honoron prezenti al vi mian edzinon.”
 
 
-La juˆ
+La juĝisto:
 
-gisto:
-
-“ ˆ
-
-Cu vi ˆstelis tion pro kio oni kulpigas vin?”
+“ Ĉu vi ŝtelis tion pro kio oni kulpigas vin?”
 
 La kulpigito:
 
-“Mi... ne, sinjoro. Kaj via Moˆsto?”
+“Mi... ne, sinjoro. Kaj via Moŝto?”
 
 
 Nov-zelanda estro petas de misiisto ke li baptu lin.
@@ -154,73 +128,51 @@ Nov-zelanda estro petas de misiisto ke li baptu lin.
 “Kiom da edzinoj vi havas?” demandas la pastro.
 
 
-“Du”, respondas la sovaˆ
+“Du”, respondas la sovaĝulo.
 
-gulo.
+“Do, mi ne povas bapti vin, ĉar mia religio malpermesas poligamion.”
 
-“Do, mi ne povas bapti vin, ˆcar mia religio malpermesas poligamion.”
-
-Post malmulte da tempo revenas la sovaˆ
-
-gulo kaj diras:
+Post malmulte da tempo revenas la sovaĝulo kaj diras:
 
 “Vi jam povas bapti min. Mi nun havas nur unu edzinon.”
 
 “Kaj la alia?”
 
-“Mi manˆ
+“Mi manĝis ŝin.”
 
-gis ˆsin.”
-
-Jen la imago kiun oni havis pri Nov-Zelando en 1910! Mi fakte konas novzelandanon (eˆc fama en la Movado) kiu havis plurajn edzinojn... sed sinsekve. Kaj mi ne kredas ke li manˆ
-
-gis la eksajn!
+Jen la imago kiun oni havis pri Nov-Zelando en 1910! Mi fakte konas novzelandanon (eĉ fama en la Movado) kiu havis plurajn edzinojn... sed sinsekve. Kaj mi ne kredas ke li manĝis la eksajn!
 
 
 Du edzoj parolas pri kiam ili ekkonis siajn edzinojn.
 
-“Mi” diras unu el ili, “ˆsin ekkonis tri monatojn anta˘
+“Mi” diras unu el ili, “ŝin ekkonis tri monatojn antaŭ
 
-u nia geedeziˆ
+u nia geedeziĝo.”
 
-go.”
-
-“Nu” diras la alia, “mi ekkonis la mian tri horojn post ˆ
-
-gi.”
+“Nu” diras la alia, “mi ekkonis la mian tri horojn post ĝi.”
 
 
-Sesdekjara sinjorino havas filinon kiu ˆsajnas kvaza˘
+Sesdekjara sinjorino havas filinon kiu ŝajnas kvazaŭ
 
-u samaˆ
-
-ga kiel ˆsi.
+u samaĝa kiel ŝi.
 
 “Oni asertas ke ili estas du fratinoj,” diris la cenzuristo, “sed pli prave oni povus diri ki ili estas du patrinoj.”
 
 
-“Leviˆ
+“Leviĝu, Paĉjo, forlasu la liton! Dio helpas tiun kiu matenfruas. Vi jam scias ke nia najbaro hieraŭ
 
-gu, Paˆcjo, forlasu la liton! Dio helpas tiun kiu matenfruas. Vi jam scias ke nia najbaro hiera˘
-
-u ektagiˆ
-
-ge trovis moneron sur strato.”
+u ektagiĝe trovis moneron sur strato.”
 
 “Pli matenfruis la perdinto! Lasu min dormi, patrino!”
 
 
-Edzino preˆ
+Edzino preĝas ĉiutage al Sankta Antonjo, por ke ŝia edzo fariĝu honesta homo. Post kelkaj
 
-gas ˆciutage al Sankta Antonjo, por ke ˆsia edzo fariˆ
+monatoj, la homo mortis, kaj la vidvino, antaŭ
 
-gu honesta homo. Post kelkaj
+u la Sankta Figuraĵo, diras:
 
-monatoj, la homo mortis, kaj la vidvino, anta˘
-
-u la Sankta Figuraˆo, diras:
-
-“Dankegon, mia amegata Sanktulo! Vi faris ankora˘
+“Dankegon, mia amegata Sanktulo! Vi faris ankoraŭ
 
 u pli ol mi petis de vi.”
 
@@ -232,67 +184,51 @@ Almozulo staris petante almozon de statuo.
 “Por kutimigi min ke oni nenion al mi donos.”
 
 
-“Kelnero! Ovaˆon.”
+“Kelnero! Ovaĵon.”
 
 “Ni ne havas.”
 
 “Kaj viandon?”
 
-“Anka˘
+“Ankaŭ
 
 u ne.”
 
-“Kaj fiˆson?”
+“Kaj fiŝon?”
 
-“Anka˘
+“Ankaŭ
 
 u ne.”
 
-“Do, kial oni anoncas la manˆ
-
-gadon la˘
+“Do, kial oni anoncas la manĝadon laŭ
 
 uvole?”
 
-“Sinjoro, ˆ
-
-gi estas la˘
+“Sinjoro, ĝi estas laŭ
 
 uvole de la restoracimastro.”
 
 
-“Mia patrino! Mi ne volas edziniˆ
+“Mia patrino! Mi ne volas edziniĝi je Rikardo. Li diras ke infero ne ekzistas.”
 
-gi je Rikardo. Li diras ke infero ne ekzistas.”
-
-“Trankviliˆ
-
-gu, filineto! Kiam mi estos lia bopatrino, tiam mi konvs lin pri tio.”
+“Trankviliĝu, filineto! Kiam mi estos lia bopatrino, tiam mi konvs lin pri tio.”
 
 
 “Diru, mi petas, kiu estas la plej mallonga vojo por iri al la malliberejo?”
 
-“Plezure: ˆ
-
-Cu vi vidas tiun sinjoron? Nu, forprenu lian horloˆ
-
-gon, kaj oni kondukos vin tien.”
+“Plezure: Ĉu vi vidas tiun sinjoron? Nu, forprenu lian horloĝon, kaj oni kondukos vin tien.”
 
 
 Memvola soldato estis vundita. Kuracisto kiu lin kuracas diras:
 
-“Tiu ˆci homo mortos; la kuglo trapasis lian cerbon.”
+“Tiu ĉi homo mortos; la kuglo trapasis lian cerbon.”
 
-“Ne eble, sinjoro,” diras la soldato, “ˆcar mi tion ne havas; se mi havus cerbon, mi ne estus veninta tien ˆci!”
+“Ne eble, sinjoro,” diras la soldato, “ĉar mi tion ne havas; se mi havus cerbon, mi ne estus veninta tien ĉi!”
 
 
-En lando pluvis ˆ
+En lando pluvis ĝustatempe. Kamparano diris:
 
-gustatempe. Kamparano diris:
-
-“Tiun ˆci jaron eliros el la tero ˆcio kion ni metis sub ˆ
-
-gin.”
+“Tiun ĉi jaron eliros el la tero ĉio kion ni metis sub ĝin.”
 
 Kolego al li respondis:
 
@@ -313,63 +249,53 @@ Cu vi kredas ke mi bezonas iajn akvojn?”
 
 “Sendube.”
 
-“Kaj kiuj, la˘
+“Kaj kiuj, laŭ
 
-u via opinio, estas la plej ta˘
+u via opinio, estas la plej taŭ
 
 ugaj por mia malsano?”
 
-“Tiuj ajn kiujn vi volas, kondiˆce ke ili enhavu sufiˆce da sapo.”
+“Tiuj ajn kiujn vi volas, kondiĉe ke ili enhavu sufiĉe da sapo.”
 
 
-Vidvo montras sian ˆ
+Vidvo montras sian ĝardenon al gastoj amikaj.
 
-gardenon al gastoj amikaj.
+“Vidu,” li diras, “el tiu ĉi arbo sin pendigis miaj tri malfeliĉaj edzinoj.”
 
-“Vidu,” li diras, “el tiu ˆci arbo sin pendigis miaj tri malfeliˆcaj edzinoj.”
+Unu el la ĉeestantoj, kiu estis edzo, petis tuj de la vidvo branĉeton de la arbo, por ĝin semi en
 
-Unu el la ˆceestantoj, kiu estis edzo, petis tuj de la vidvo branˆceton de la arbo, por ˆ
-
-gin semi en
-
-ˆ
-
-gardenon sian.
+ĝardenon sian.
 
 
-“Kio estas kan-fiˆskaptilo?”
+“Kio estas kan-fiŝkaptilo?”
 
-“Ho, kiu havas fiˆshokon ˆcu unu fino kaj simplanimulon ˆce la alia fino.”
+“Ho, kiu havas fiŝhokon ĉu unu fino kaj simplanimulon ĉe la alia fino.”
 
 
-Komercisto, montrinte al kamparano ˆciujn tasojn kiujn li havas en la vendejo, mirigita a˘
+Komercisto, montrinte al kamparano ĉiujn tasojn kiujn li havas en la vendejo, mirigita aŭ
 
 udas la
 
-aˆcetanton diri:
+aĉetanton diri:
 
 “Vi ne havas tion kion mi deziras. Mi volas tason kiu havus la prenilon kontraue metitan ol la viaj, tio estas, sur la alia flanko de la rondo.”
 
 
-Fianˆco konfesdonas la tagon de sia edziˆ
-
-go. Finita la afero, li diras al sia konfesprenanto:
+Fianĉo konfesdonas la tagon de sia edziĝo. Finita la afero, li diras al sia konfesprenanto:
 
 “Patro! Vi forgesis diri al mi la punon.”
 
 
-“Ne,” respondis la lerta pastro. “Vi jam ˆ
-
-gin havas.”
+“Ne,” respondis la lerta pastro. “Vi jam ĝin havas.”
 
 
-Junulo diras al fra˘
+Junulo diras al fraŭ
 
 ulino:
 
 “Certe mi divenus tion kion vi pensas.”
 
-“Certe ne,” ˆsi respondas, “ˆcar se vi konus mian penson, anta˘
+“Certe ne,” ŝi respondas, “ĉar se vi konus mian penson, antaŭ
 
 u longe vi estus foririnta.”
 
@@ -378,7 +304,7 @@ En Sankta Vendredo, ludinto plendas tial ke li perdis multe da mono.
 
 Amiko de li diras:
 
-“Kompreneble vi perdis, ˆcar vi ludis en tiu sankta tago.”
+“Kompreneble vi perdis, ĉar vi ludis en tiu sankta tago.”
 
 La perdinto respondis:
 
@@ -386,9 +312,9 @@ La perdinto respondis:
 Cu la gajninto ludis en Pasko?”
 
 
-“Plaˆcus al mi esti stelo,” diras sinjorino.
+“Plaĉus al mi esti stelo,” diras sinjorino.
 
-“Plaˆcegus al mi ke vi tion trafus,” respondas al ˆsi ˆsia edzo, “ˆcar la plej proksima stelo estas tre malproksima.”
+“Plaĉegus al mi ke vi tion trafus,” respondas al ŝi ŝia edzo, “ĉar la plej proksima stelo estas tre malproksima.”
 
 
 “Mi vetas kvin pesestojn ke vi respondos nee al demando kiun mi faros al vi....”
@@ -400,7 +326,7 @@ Cu vi pruntos al mi kvin pesestojn?”
 
 “Ho, tion ne!”
 
-“Do, venigu la kvin pesetojn al mia poˆso. Vi malgajnis.”
+“Do, venigu la kvin pesetojn al mia poŝo. Vi malgajnis.”
 
 
 “La tamburo kiun vi vendis al mi, ne sonas.”
@@ -417,7 +343,7 @@ Cu vi vidas tiun homon? Mi malamas lin.”
 
 “Kial?”
 
-“Li petis anta˘
+“Li petis antaŭ
 
 u ol mi la manon de mia edzino, kaj oni rifuzis lin.”
 
@@ -425,61 +351,55 @@ u ol mi la manon de mia edzino, kaj oni rifuzis lin.”
 Karbisto demandis sian kolegon:
 
 
-Cu vi ˆceestis hiera˘
+Cu vi ĉeestis hieraŭ
 
 u en maskobalo?”
 
 “Jes.”
 
-“Mi ne vidis vin. ˆ
+“Mi ne vidis vin. Ĉu vi iris maskovestita?”
 
-Cu vi iris maskovestita?”
-
-“Ne, sed estis neeble rekoni min, ˆcar mi anta˘
+“Ne, sed estis neeble rekoni min, ĉar mi antaŭ
 
 ue estis min baninta.”
 
 
-Ce fra˘
+Ce fraŭ
 
-ulinoj. Anta˘
+ulinoj. Antaŭ
 
 u la dudeka jaro:
 
-“Kun kiu mi edziniˆ
-
-gos?”
+“Kun kiu mi edziniĝos?”
 
 Post la dudeka jaro:
 
-“Kiu edziˆ
-
-gos kun mi?”
+“Kiu edziĝos kun mi?”
 
 
 Virino diras al sia edzo:
 
-“Mi ne scias kial ni ne estas feliˆcaj. Ni havas nur unu volon: vi volas estri la domon... kaj anka˘
+“Mi ne scias kial ni ne estas feliĉaj. Ni havas nur unu volon: vi volas estri la domon... kaj ankaŭ
 
 u
 
 mi!”
 
 
-“Kiam vi pagos al mi la kvin pesetojn kiujn vi ˆsuldas al mi?”
+“Kiam vi pagos al mi la kvin pesetojn kiujn vi ŝuldas al mi?”
 
-“Ne estas kvin, ili estas dek”, respondas la ˆsuldanto.
+“Ne estas kvin, ili estas dek”, respondas la ŝuldanto.
 
 “Vi eraras. Mi pruntedonis al vi nur kvin pesetojn.”
 
-“Ho! Mi preferas ˆsuldi al vi dek pesetojn, ol pagi al vi kvin!”
+“Ho! Mi preferas ŝuldi al vi dek pesetojn, ol pagi al vi kvin!”
 
 
-Cu Dio estas ˆcie?”
+Cu Dio estas ĉie?”
 
 “Jes, sinjoro.”
 
-“Do, Li estos anka˘
+“Do, Li estos ankaŭ
 
 u en la korto de via domo...?”
 
@@ -490,27 +410,21 @@ u en la korto de via domo...?”
 “Tial ke mia domo ne havas korton, respektinda instruisto.”
 
 
-Fianˆco, balda˘
+Fianĉo, baldaŭ
 
-u edziˆ
+u edziĝonta, diras en la hejmo de sia fianĉino:
 
-gonta, diras en la hejmo de sia fianˆcino:
+“Morgaŭ
 
-“Morga˘
-
-u matene ni geedziˆ
-
-gos,ni matenmanˆ
-
-gos en hotelo, vespere ni forveturos Italujon...”
+u matene ni geedziĝos,ni matenmanĝos en hotelo, vespere ni forveturos Italujon...”
 
 La estonta bopatrino:
 
 “Tre malbone...”
 
-La fianˆcino:
+La fianĉino:
 
-“Patrino! Lasu lin paroli: la malfeliˆculo ordonas sian lastan volon.”
+“Patrino! Lasu lin paroli: la malfeliĉulo ordonas sian lastan volon.”
 
 
 Cu vi volas klarigi al mi la nunan aferon pri la kapitalo kaj la laboro?”
@@ -518,15 +432,13 @@ Cu vi volas klarigi al mi la nunan aferon pri la kapitalo kaj la laboro?”
 “Jes. Vi pruntedonas al mi cent pesetojn. Tio estas la kapitalo. Poste mi ne volas ilin redoni al vi. Jen estas la laboro.”
 
 
-En vagonaro, sinjoro montras per sia montrofingro al la kunvojaˆ
+En vagonaro, sinjoro montras per sia montrofingro al la kunvojaĝantoj la domojn kiujn ili vidas
 
-gantoj la domojn kiujn ili vidas
-
-pase, dirante pri ˆcio:
+pase, dirante pri ĉio:
 
 “Mia.”
 
-Unu el tiuj ˆci sinjoroj diras al li:
+Unu el tiuj ĉi sinjoroj diras al li:
 
 “Sinjoro, vi eraras; tiu domo estas de iu amiko mia.”
 
@@ -535,18 +447,12 @@ La interrompito respondas:
 “Mi ne rilatas pri domoj, sed pri mia fingro!”
 
 
-Cu eble vi reedziˆ
+Cu eble vi reedziĝos?”
 
-gos?”
-
-“Jes, sed mi edziˆ
-
-gos kun bofratino.”
+“Jes, sed mi edziĝos kun bofratino.”
 
 
-Ciam estas edziˆ
-
-go.”
+Ciam estas edziĝo.”
 
 “Jes, sed mi gajnos ne ricevi alian bopatrinon.”
 
@@ -554,7 +460,7 @@ go.”
 Urbestro diras al siaj administrantoj:
 
 
-Gis nun, karegaj, ni estas devigataj sendi niajn frenezulojn al nia ˆcefurbo. Mi esperas el via ˆsparemo la ˆcitiean starigon de frenezulejo, nur por ni.”
+Gis nun, karegaj, ni estas devigataj sendi niajn frenezulojn al nia ĉefurbo. Mi esperas el via ŝparemo la ĉitiean starigon de frenezulejo, nur por ni.”
 
 
 Peto:
@@ -567,40 +473,32 @@ Respondo:
 “Karega, mi trairis la tutan urbon kaj mi ne trovis librovendiston kiu havas Timo de Dio.”
 
 
-“Kial vi ne loˆ
+“Kial vi ne loĝas en Madrido?”
 
-gas en Madrido?”
+“Tial ke tie la vivo estas karega. Mi tion farus nur se mi, bedaŭ
 
-“Tial ke tie la vivo estas karega. Mi tion farus nur se mi, beda˘
-
-ure, havus la feliˆcon vidviˆ
-
-gi.”
+ure, havus la feliĉon vidviĝi.”
 
 
-“Fra˘
+“Fraŭ
 
-ulino! Vi povas la˘
+ulino! Vi povas laŭ
 
-udi vin ke vi faris el mi a˘
+udi vin ke vi faris el mi aŭ
 
 utomatulon.”
 
 “Ne, sinjoro, tio estis afero de viaj gepatroj.”
 
 
-“Kolego! Ni jam sufiˆce drinkis. Ni devas reveni hejmen.”
+“Kolego! Ni jam sufiĉe drinkis. Ni devas reveni hejmen.”
 
-“Vi eraras. Foje mi drinkas tro, sed neniam sufiˆce.”
+“Vi eraras. Foje mi drinkas tro, sed neniam sufiĉe.”
 
 
-“Memoru ke ni estas dum la Sankta Semajno, kaj ke vi devas trudi al vi kelkan ˆ
+“Memoru ke ni estas dum la Sankta Semajno, kaj ke vi devas trudi al vi kelkan ĝenon.”
 
-genon.”
-
-“Bone, bopatrineto, mi promenadis kun vi la Sanktan ˆ
-
-Ja˘
+“Bone, bopatrineto, mi promenadis kun vi la Sanktan Ĵaŭ
 
 udon.”
 
@@ -610,49 +508,37 @@ Patro diras al sia filo:
 
 Cu vi scias kiam mi batos vin?”
 
-“Jes, paˆcjo, tial ke vi estas pli forta ol mi.”
+“Jes, paĉjo, tial ke vi estas pli forta ol mi.”
 
 
-Sinjoro invitis manˆ
-
-gi manˆ
-
-gegemulon, kaj donis al li unue konfitaˆon.
+Sinjoro invitis manĝi manĝegemulon, kaj donis al li unue konfitaĵon.
 
 La gasto ekdiris:
 
-“En mia lando, oni prezentas laste tiun ˆci manˆ
+“En mia lando, oni prezentas laste tiun ĉi manĝaĵon.”
 
-gaˆon.”
+“Ankaŭ
 
-“Anka˘
-
-u ˆci tie”, respondis la invitanto.
+u ĉi tie”, respondis la invitanto.
 
 
-“Estas malfacilege ke virino feliˆcigu viron.”
+“Estas malfacilege ke virino feliĉigu viron.”
 
 “Vi eraras. Mi trovis unu.”
 
 
 Cu vere?”
 
-“Jes. ˆ
-
-Si promesis edziniˆ
-
-gi kun mi, kaj ˆsi tion faris kun alia.”
+“Jes. Ŝi promesis edziniĝi kun mi, kaj ŝi tion faris kun alia.”
 
 
-En ekspozicio, anta˘
+En ekspozicio, antaŭ
 
-u pentraˆo:
+u pentraĵo:
 
 “Kion figuras tio?”
 
-“La paˆsadon de la israelidoj tra la Ruˆ
-
-ga Maro.”
+“La paŝadon de la israelidoj tra la Ruĝa Maro.”
 
 “Kaj kie estas la maro?”
 
@@ -668,56 +554,44 @@ Gi jam foriris.”
 “Ili venos poste.”
 
 
-“En Kalifornio, kiam mi tie estis, oni povis aˆceti grandan arbaron por paro da botoj.”
+“En Kalifornio, kiam mi tie estis, oni povis aĉeti grandan arbaron por paro da botoj.”
 
-“Kial vi ne ˆ
-
-gin aˆcetis?”
+“Kial vi ne ĝin aĉetis?”
 
 
 Car mi ne havis botojn.”
 
 
-“Kion ni donacos al via patrino, kara edzineto, en ˆsia nomfesto?”
+“Kion ni donacos al via patrino, kara edzineto, en ŝia nomfesto?”
 
 “Iun veston.”
 
-“Ne, vesto tuj rompiˆ
+“Ne, vesto tuj rompiĝos. Ni donu al ŝi arĝentan teleraron; tio estas malavara donaco, kaj poste
 
-gos. Ni donu al ˆsi arˆ
-
-gentan teleraron; tio estas malavara donaco, kaj poste
-
-ni ˆ
-
-gin rehavos.”
+ni ĝin rehavos.”
 
 
-Senhara sinjoro ˆciam konsilas al sia nevo kion li devas fari pri tiu a˘
+Senhara sinjoro ĉiam konsilas al sia nevo kion li devas fari pri tiu aŭ
 
 u alia afero.
 
-Iutage la nevo ˆ
+Iutage la nevo ĝenita diris al li, metante siajn fingrojn en sian sufiĉegan kaphararon,
 
-genita diris al li, metante siajn fingrojn en sian sufiˆcegan kaphararon,
-
-“Onklo! Faru tion ˆci!”
+“Onklo! Faru tion ĉi!”
 
 
-“Vi malbone faras, drinkante. ˆ
+“Vi malbone faras, drinkante. Ĉu vi ne vidas ke vi ĉiumomente faletas aŭ
 
-Cu vi ne vidas ke vi ˆciumomente faletas a˘
+u falas kiam vi marŝas?”
 
-u falas kiam vi marˆsas?”
-
-“Mi ne malbone faras, drinkante, sed marˆsante post la drinkado.”
+“Mi ne malbone faras, drinkante, sed marŝante post la drinkado.”
 
 
-“Sinjorino, oni ˆus mortevundis vian edzon!”
+“Sinjorino, oni ĵus mortevundis vian edzon!”
 
 “Dio pardonu la mortiginton!”
 
-“Sinjorino, li ankora˘
+“Sinjorino, li ankoraŭ
 
 u ne mortis; eble oni povas savi lin.”
 
@@ -726,77 +600,55 @@ u ne mortis; eble oni povas savi lin.”
 
 “Mastro, oni diris al mi ke vi havas multe da azenoj; mi vidas nur du en via stalo, kaj ni estas dek ekskursontoj.”
 
-“Trankviliˆ
-
-gu, mia sinjoro. Kiom da ekskursantoj vi estos, tiom da azenoj vi vidos.”
+“Trankviliĝu, mia sinjoro. Kiom da ekskursantoj vi estos, tiom da azenoj vi vidos.”
 
 
-Du sinjoroj, el kiuj unu estis maljuna kaj malbela, deziris edziˆ
-
-gi je belega dekok-aprila fra˘
+Du sinjoroj, el kiuj unu estis maljuna kaj malbela, deziris edziĝi je belega dekok-aprila fraŭ
 
 ulino.
 
-Kiam alvenis la decida tago, tiam ˆsi elektis la maljunulon.
+Kiam alvenis la decida tago, tiam ŝi elektis la maljunulon.
 
-“Kial vi tion faris?” diris amikino de ˆsi.
+“Kial vi tion faris?” diris amikino de ŝi.
 
-“Tial ke mi amas ilin amba˘
+“Tial ke mi amas ilin ambaŭ
 
-u, kaj mi edziniˆ
-
-gos je la junulo post la morto de la maljunulo.”
+u, kaj mi edziniĝos je la junulo post la morto de la maljunulo.”
 
 
 “Kien vi iras?”
 
-“Al la menaˆ
-
-gerio.”
+“Al la menaĝerio.”
 
 “Tie vi trovos mian edzon kaj mian bopatrinon.”
 
 
-Kioma horo estas la plej oportuna por manˆ
+Kioma horo estas la plej oportuna por manĝi?
 
-gi?
-
-Por riˆculo, tiam kiam li volas; por malriˆculo, tiam kiam li povas.
+Por riĉulo, tiam kiam li volas; por malriĉulo, tiam kiam li povas.
 
 
-“Infano, ˆcu via patrino ˆceestas?”
+“Infano, ĉu via patrino ĉeestas?”
 
-“Ne, sinjoro, ˆsi foriris.”
+“Ne, sinjoro, ŝi foriris.”
 
-“Kaj ˆcu vi scias kiam ˆsi revenos hejmen?”
+“Kaj ĉu vi scias kiam ŝi revenos hejmen?”
 
-“Atendu momenton, sinjoro. Mi tion demandos al ˆsi.”
+“Atendu momenton, sinjoro. Mi tion demandos al ŝi.”
 
 
 Inter geedzoj:
 
 “Kion vi farus, Ernesto, se mi mortus?”
 
-“Mi freneziˆ
+“Mi freneziĝus.”
 
-gus.”
+...“ Ĉu vi reedziĝus?”
 
-...“ ˆ
-
-Cu vi reedziˆ
-
-gus?”
-
-“Ne, mi ne freneziˆ
-
-gus ˆ
-
-gis tiu punkto.”
+“Ne, mi ne freneziĝus ĝis tiu punkto.”
 
 
-Juˆ
-
-gisto diras al kulpigito:
+Juĝisto diras al kulpigito:
 
 “Vi sciigis min ke vi parolis kun Alberto, kaj nun vi diras ke vi ne konas lin.”
 
@@ -806,39 +658,29 @@ gisto diras al kulpigito:
 
 Kantisto diras al sia kunulino:
 
-“Mia filino heredis mian voˆcon.”
+“Mia filino heredis mian voĉon.”
 
 La kunulino respondas naive:
 
-“Jen estas kial vi ˆ
-
-gin ne havas.”
+“Jen estas kial vi ĝin ne havas.”
 
 
 Naiva fraulino demandas sian estontan bopatrinon:
 
 
-Cu mi pekas kiam oni diras al mi ke mi estas bela kaj mi kontentiˆ
+Cu mi pekas kiam oni diras al mi ke mi estas bela kaj mi kontentiĝas?”
 
-gas?”
-
-“Jes, mia filino. Dio ne permesas ke ni fariˆ
-
-gu kunkulpaj de mensogo.”
+“Jes, mia filino. Dio ne permesas ke ni fariĝu kunkulpaj de mensogo.”
 
 
-Pastro veturas fervoje, sidante inter du malˆ
-
-gentiluloj kies malˆcasta interparolado ˆcagrenas lin.
+Pastro veturas fervoje, sidante inter du malĝentiluloj kies malĉasta interparolado ĉagrenas lin.
 
 Kiam ili foriris, la patro humile diris al ili:
 
 
 Gis la revido!”
 
-“Kial ˆ
-
-gis la revido? Eble ni neniam revidos nin.”
+“Kial ĝis la revido? Eble ni neniam revidos nin.”
 
 “Jes, ni revidos nin”, diris la pastro. “Mi estas la pastro de la malliberejo.”
 
@@ -846,13 +688,11 @@ gis la revido? Eble ni neniam revidos nin.”
 Homo rigardas valizon en bazaro. La vendisto diras al li:
 
 
-Cu vi volas ˆ
-
-gin?”
+Cu vi volas ĝin?”
 
 “Por kio?” demandas la homo.
 
-“Por enmeti viajn vestojn, tolaˆon, k.t.p.”
+“Por enmeti viajn vestojn, tolaĵon, k.t.p.”
 
 “Tiam mi restus nuda!”
 
@@ -862,13 +702,9 @@ gin?”
 “Pro mia bopatrino.”
 
 
-Cu ˆsi mortis?”
+Cu ŝi mortis?”
 
-“Malplibone. ˆ
-
-Si venis loˆ
-
-gi ˆce sia filino kaj mi.”
+“Malplibone. Ŝi venis loĝi ĉe sia filino kaj mi.”
 
 
 Knabeto ploregas sur la strato. Sinjoro kompatas lian ploron kaj diras:
@@ -889,7 +725,7 @@ Car se mi ne estus perdinta la kvin centimojn, mi havus dek.”
 
 Cu vi venos morgau, doktoro?”
 
-“Jes, ne timu. Okaze, mi estas vizitonta alian malsanulon en ˆci tiu sama strato, kaj tiamaniere mi mortigos du birdojn per unu sola pafo.”
+“Jes, ne timu. Okaze, mi estas vizitonta alian malsanulon en ĉi tiu sama strato, kaj tiamaniere mi mortigos du birdojn per unu sola pafo.”
 
 
 “Kiom mi donus por ke mi estu vi, nur du horojn!” diris al edzo lia edzino.
@@ -897,10 +733,10 @@ Cu vi venos morgau, doktoro?”
 “Kial?” demandas scivoleme la edzo.
 
 
-Car estante mi la edzo, dum tiuj du horoj mi aˆcetus belegan veston por mia edzineto.”
+Car estante mi la edzo, dum tiuj du horoj mi aĉetus belegan veston por mia edzineto.”
 
 
-La kuracisto foriras ˆcasadi ˆciujare dum monato augusto, kaj oni diras ke tiu estas la sola monato kiam li ne mortigas!
+La kuracisto foriras ĉasadi ĉiujare dum monato augusto, kaj oni diras ke tiu estas la sola monato kiam li ne mortigas!
 
 
 “Estas miraklo se mi estos premiita de loterio.”
@@ -914,33 +750,23 @@ La kuracisto foriras ˆcasadi ˆciujare dum monato augusto, kaj oni diras ke tiu
 “Tial mi diras ke tio estos miraklo.”
 
 
-Edzo revenas hejmen kaj trovas preˆ
+Edzo revenas hejmen kaj trovas preĝanta sian edzinon.
 
-ganta sian edzinon.
-
-“Kial vi preˆ
-
-gas?” li diris.
+“Kial vi preĝas?” li diris.
 
 “Por via bonfarto kaj longa vivo.”
 
-“Kiel? ˆ
-
-Cu vi ne diras ke vi malamas min?”
+“Kiel? Ĉu vi ne diras ke vi malamas min?”
 
 “Jes. Sed mia unua edzo vangofrapis min, vi bastonbatas min, kaj mi timas ke la tria mortigos min.”
 
 
-Homo konscienca diris ˆciunokte kiam li kuˆsiˆ
+Homo konscienca diris ĉiunokte kiam li kuŝiĝis:
 
-gis:
-
-“Mia Dio! Mi ne petas Vin ke riˆcaˆoj pluvu sur min, sed nur diru al mi kie ili estas kaj mi penados kapti ilin.”
+“Mia Dio! Mi ne petas Vin ke riĉaĵoj pluvu sur min, sed nur diru al mi kie ili estas kaj mi penados kapti ilin.”
 
 
-“Via filo estas belega,” diris sinjorino al sia amikino, “sed ne plaˆcas al mi ke li estas ˆciam tiel malˆ
-
-goja.”
+“Via filo estas belega,” diris sinjorino al sia amikino, “sed ne plaĉas al mi ke li estas ĉiam tiel malĝoja.”
 
 
 “Mi opinias kiel vi. Sed kion fari? Ju pli mi batas lin, des malpli li srektas.”
@@ -955,63 +781,49 @@ goja.”
 “Ja, vi estas prava. Tiel forta ke la tagon antau sia morto li bastonbatadis min.”
 
 
-Homo eniris butikon por aˆceti metron. Li vidis kelkajn de malsamaj specoj. Li demandis iliajn kostojn, sed ˆcar li trovis ˆciujn multekostaj, li diris:
+Homo eniris butikon por aĉeti metron. Li vidis kelkajn de malsamaj specoj. Li demandis iliajn kostojn, sed ĉar li trovis ĉiujn multekostaj, li diris:
 
 “Ili ne taugas por mi; certe mi trovos malpli kostajn en la kontraua butiko.”
 
 “Eble,” respondis la vendisto. “Sed la miaj estas pli longaj ol la tieaj.”
 
 
-Homo sur strato disdonas prospektojn al ˆciuj preterpasantoj. Sinjoro prezentas sian manon por ricevi unu. Sed la disdonanto diras al li:
+Homo sur strato disdonas prospektojn al ĉiuj preterpasantoj. Sinjoro prezentas sian manon por ricevi unu. Sed la disdonanto diras al li:
 
 
 “Ne, al vi ne. Vi havas barbon kaj mi anoncas razilojn.”
 
 
-“Kara amiko, kial vi ne volas ke via filo edziˆ
+“Kara amiko, kial vi ne volas ke via filo edziĝu?”
 
-gu?”
-
-“Tial ke mi ne volas ke mia edzino fariˆ
-
-gu bopatrino.”
+“Tial ke mi ne volas ke mia edzino fariĝu bopatrino.”
 
 
 Dramoverkisto renkontas amikon kiu, lau tio kion oni diris al li, malaprobis lian dramon.
 
 
-Cu vi vere malaprobis mian dramon?” demandis la verkisto. “Kiel mi povis malaprobi vian dramon,” diris la amiko, “se mi dormis dum ˆ
-
-gia prezentado?”
+Cu vi vere malaprobis mian dramon?” demandis la verkisto. “Kiel mi povis malaprobi vian dramon,” diris la amiko, “se mi dormis dum ĝia prezentado?”
 
 
-“Infano, ne petolu. ˆ
+“Infano, ne petolu. Ĉesu plori, kaj lasu pace la sinjoron.”
 
-Cesu plori, kaj lasu pace la sinjoron.”
+“Li ne ĝenas min. Plaĉegas al mi la infanoj, kaj precipe kiam ili ploras.”
 
-“Li ne ˆ
+“Kia strangaĵo! Kiam ili ploras!”
 
-genas min. Plaˆcegas al mi la infanoj, kaj precipe kiam ili ploras.”
-
-“Kia strangaˆo! Kiam ili ploras!”
-
-“Jes, ˆcar tiam oni forsendas ilin en liton.”
+“Jes, ĉar tiam oni forsendas ilin en liton.”
 
 
-Ekdormis edzino kiu vigilis ˆce sia mortinta edzo. ˆ
+Ekdormis edzino kiu vigilis ĉe sia mortinta edzo. Ŝi revis, kaj vidis ke ŝia edzo sidas sur la ĉerko.
 
-Si revis, kaj vidis ke ˆsia edzo sidas sur la ˆcerko.
+“Ne timu, edzino,” li diris. “Mi reviviĝis.”
 
-“Ne timu, edzino,” li diris. “Mi reviviˆ
-
-gis.”
-
-“Sed, homo, kiam vi ˆcesos ˆcagreni min?”
+“Sed, homo, kiam vi ĉesos ĉagreni min?”
 
 
 Cu vi multe laboris de hierau, filineto?”
 
-“Jes, patrinjo. Mi faras la duan ˆstrumpon.”
+“Jes, patrinjo. Mi faras la duan ŝtrumpon.”
 
 “Kie estas la unua?”
 
@@ -1019,68 +831,48 @@ Cu vi multe laboris de hierau, filineto?”
 “Nenie. Mi komencis per la dua.”
 
 
-Fianˆco konsiliˆ
-
-gis kun fama poeto pri kiu el du versoj de li verkitaj kaj dediˆcitaj al sia fianˆcino, li devas doni al ˆsi.
+Fianĉo konsiliĝis kun fama poeto pri kiu el du versoj de li verkitaj kaj dediĉitaj al sia fianĉino, li devas doni al ŝi.
 
 La poeto legis unu kaj redonis al li la alian, dirante:
 
-“Donu al ˆsi tiun ˆci ne legitan de mi.”
+“Donu al ŝi tiun ĉi ne legitan de mi.”
 
 
-Cu vi estas en tiu ˆci banejo pro via malsano?”
+Cu vi estas en tiu ĉi banejo pro via malsano?”
 
 “Ne, sinjoro, dank’al Dio pro malsano de mia edzino.”
 
 
-Du geinfanoj kreskis, ˆ
+Du geinfanoj kreskis, ĝis viriĝis unu kaj viriniĝis la alia, estimante sin reciproke kaj vidigante al
 
-gis viriˆ
+ĉiuj sian feliĉecon tiel senkulpan kiel tiu kiun havis Adamo kaj Evo en la Paradizo.
 
-gis unu kaj viriniˆ
-
-gis la alia, estimante sin reciproke kaj vidigante al
-
-ˆciuj sian feliˆcecon tiel senkulpan kiel tiu kiun havis Adamo kaj Evo en la Paradizo.
-
-Iutage virino, ˆsajne perfekta, diris al ambau:
+Iutage virino, ŝajne perfekta, diris al ambau:
 
 “Via farmaniero ne estas bona.”
 
 
-De tiam la geamikoj interparolas kaˆse, ili ruˆ
-
-giˆ
-
-gas kiam ili publike troviˆ
-
-gas, kaj la protektantino
+De tiam la geamikoj interparolas kaŝe, ili ruĝiĝas kiam ili publike troviĝas, kaj la protektantino
 
 diras al si mem:
 
 “Mi ilin moraligis.”
 
 
-“Amiko! Kiel vi povas vendi viajn balailojn po dek centimoj? Mi forrabis kanojn, ˆsnuretojn, kaj palmobranˆcojn, kaj mi faris malriˆcan aferon vendinte ilin po dek kvin.”
+“Amiko! Kiel vi povas vendi viajn balailojn po dek centimoj? Mi forrabis kanojn, ŝnuretojn, kaj palmobranĉojn, kaj mi faris malriĉan aferon vendinte ilin po dek kvin.”
 
-“Malsaˆ
-
-gulo! Mi ilin forrabis jam konstruitajn.”
+“Malsaĝulo! Mi ilin forrabis jam konstruitajn.”
 
 
 Post dek jaroj, du amikoj revidas sin kaj unu diras al la alia:
 
 
-Cu fine Ludovikino trovis malsaˆ
-
-gulon por edziniˆ
-
-gi?”
+Cu fine Ludovikino trovis malsaĝulon por edziniĝi?”
 
 “Jes”, diras la demandito. “Ni estas geedzoj.”
 
 
-Edzo, kiam li parolas pri sia edzino, ˆciam diras:
+Edzo, kiam li parolas pri sia edzino, ĉiam diras:
 
 “Mia kara okono.”
 
@@ -1089,11 +881,7 @@ Amiko petis de li klarigon pri tio, kaj li respondis:
 “Mia edzino estis la duono de sia unua edzo; sekve, la kvarono de la dua; kaj la okono de mi, kiu estas la tria.”
 
 
-Avarulo perdis unu peseton. Li kaj ˆciuj domanoj ˆ
-
-gin serˆcas. Li ˆ
-
-gin trovas kaj silentas.
+Avarulo perdis unu peseton. Li kaj ĉiuj domanoj ĝin serĉas. Li ĝin trovas kaj silentas.
 
 Lia edzino, eksciante pri tio, diris al li:
 
@@ -1105,79 +893,57 @@ Car se oni trovus alian peseston, mi havus du.”
 
 “Kiel fartas via bopatrino?”
 
-“ˆ
-
-Si fartas pli bone, sed mi ankorau ne perdis tutan esperon.”
+“Ŝi fartas pli bone, sed mi ankorau ne perdis tutan esperon.”
 
 
-Notario kutimas viziti la fianˆc-amikojn en la antautago de ilia edziˆ
-
-go. Li gratulas ilin kaj poste
+Notario kutimas viziti la fianĉ-amikojn en la antautago de ilia edziĝo. Li gratulas ilin kaj poste
 
 diras:
 
 “Memoru ke antauzorgema homo devas testamenti dum tuta posedo de siaj animaj sentoj, kaj post morgau vi ne plu havos plenan volon.”
 
 
-“Oni diras ke la brandon vi ˆsategas.”
+“Oni diras ke la brandon vi ŝategas.”
 
 “Ho! Jes, sinjoro.”
 
-“Kaj kiel vi ˆ
+“Kaj kiel vi ĝin trinkas?”
 
-gin trinkas?”
-
-“Mi diros al vi. Unue, mi trinkis ˆ
-
-gin kun akvo. Poste, sen akvo. Kaj nun, kvazau ˆ
-
-gi estus akvo.”
+“Mi diros al vi. Unue, mi trinkis ĝin kun akvo. Poste, sen akvo. Kaj nun, kvazau ĝi estus akvo.”
 
 
-“Amiko! Kial vi ˆciam nomas kara vian edzinon, malgrau ke vi diras ke vi ne amas ˆsin?”
+“Amiko! Kial vi ĉiam nomas kara vian edzinon, malgrau ke vi diras ke vi ne amas ŝin?”
 
-“Tial ke ˆsi kostas al mi la tutan monon kiun ˆsi malˆsparas.”
+“Tial ke ŝi kostas al mi la tutan monon kiun ŝi malŝparas.”
 
 
-Johanˆcjo parolas kun sia fianˆcino, kaj multe rigardas la murhorloˆ
-
-gon.
+Johanĉjo parolas kun sia fianĉino, kaj multe rigardas la murhorloĝon.
 
 La knabino rimarkigas lin pri tio, kaj li diras:
 
 
 Cu vi kredas ke mi enuas apud vi?”
 
-“Ne”, respondas la lerta virineto. “Sed mi kredas ke vi garantie fordonis vian poˆs-horloˆ
-
-gon.”
+“Ne”, respondas la lerta virineto. “Sed mi kredas ke vi garantie fordonis vian poŝ-horloĝon.”
 
 
 Nepriokupa sinjoro invitis danci skrupulan knabinon.
 
-Tiu ˆci diris al li malˆsate:
+Tiu ĉi diris al li malŝate:
 
 “Mi vidas ke vi ne vestas gantojn.”
 
-“Ho! Vi ne ˆ
-
-geniˆ
-
-gu pri tio,” li respondis. “Mi lavos miajn manojn post la danco.”
+“Ho! Vi ne ĝeniĝu pri tio,” li respondis. “Mi lavos miajn manojn post la danco.”
 
 
 Servanto diris al sia dormanta sinjoro:
 
-“Sinjoro! Sinjoro! Via bopatrino ˆus mortis!”
+“Sinjoro! Sinjoro! Via bopatrino ĵus mortis!”
 
-“Ho! Kiel malˆ
-
-gojon mi havos morgau, kiam mi vekiˆ
-
-gos!” respondis la bofilo.
+“Ho! Kiel malĝojon mi havos morgau, kiam mi vekiĝos!” respondis la bofilo.
 
 
-Fraulino surprizas sian servistinon puriganta siajn dentojn per ˆsia broso.
+Fraulino surprizas sian servistinon puriganta siajn dentojn per ŝia broso.
 
 “Kial vi tion faras?” demandis la fraulino.
 
@@ -1193,61 +959,39 @@ Sinjoro kiu celas ricevi la ordenon de bonfarado, diras ke li savis la vivon de 
 
 Edzo ricevas sian edzinon en stacidomo.
 
-Post kutimaj edzaj salutoj, ˆsi diras:
+Post kutimaj edzaj salutoj, ŝi diras:
 
 “Viaj gepatroj ne volis ke mi venu.”
 
 “Mi tion bone kredas”, respondas la edzo. “Ili tre amas min.”
 
 
-“La fromaˆ
+“La fromaĝo idiotigas tiun kiu manĝas ĝin.”
 
-go idiotigas tiun kiu manˆ
+“Ne diru sensencaĵon! Mi manĝas ĝin ĉiutage, kaj mi ne pensas ke mi estas idioto.”
 
-gas ˆ
-
-gin.”
-
-“Ne diru sensencaˆon! Mi manˆ
-
-gas ˆ
-
-gin ˆciutage, kaj mi ne pensas ke mi estas idioto.”
-
-“Efikoj de la fromaˆ
-
-go!”
+“Efikoj de la fromaĝo!”
 
 
-Lau diro de Milton, reˆ
+Lau diro de Milton, reĝo povas esti kronita je la aĝo dekkvarjara, sed li ne povas edziĝi ĝis kiam
 
-go povas esti kronita je la aˆ
-
-go dekkvarjara, sed li ne povas edziˆ
-
-gi ˆ
-
-gis kiam
-
-li estas dekokjara; ˆcar estas multe pli malfacile regi virinon ol regi regnon.
+li estas dekokjara; ĉar estas multe pli malfacile regi virinon ol regi regnon.
 
 
-Enirante en teatron, junulo puˆsas sinjorinon.
+Enirante en teatron, junulo puŝas sinjorinon.
 
-“Besto!” ˆsi ekkrias.
+“Besto!” ŝi ekkrias.
 
-“Pardonon!” petas per dolˆca voˆco la aludito.
+“Pardonon!” petas per dolĉa voĉo la aludito.
 
-“Vi mem, sinjoro,” reparolas la sinjorino, “mi kredis ke la puˆsanto estas mia edzo.”
+“Vi mem, sinjoro,” reparolas la sinjorino, “mi kredis ke la puŝanto estas mia edzo.”
 
 
-Malfeliˆca homo plendas pro tio ke neniu havas por li ˆ
-
-gentilaˆon, ˆcar li estas malriˆca. Amiko diras
+Malfeliĉa homo plendas pro tio ke neniu havas por li ĝentilaĵon, ĉar li estas malriĉa. Amiko diras
 
 al li:
 
-“Ne suferu! Tago alvenos en kiu ˆciuj trovantaj vin sur la stratoj vin salutos.”
+“Ne suferu! Tago alvenos en kiu ĉiuj trovantaj vin sur la stratoj vin salutos.”
 
 “Kiam?”
 
@@ -1266,71 +1010,51 @@ Ceestanto ekdiras:
 “Eble ni ambau eraras”, respondas la verkisto.
 
 
-“Edzineto, mi mortas. Mi petas de vi lastan favoron: post mia morto, edziniˆ
-
-gu kun mia frato.”
+“Edzineto, mi mortas. Mi petas de vi lastan favoron: post mia morto, edziniĝu kun mia frato.”
 
 “Ne eble, karega. Mi havas alian kompromison.”
 
 
 Post longa vizito:
 
-“Je Dio, sinjoro, ne prenu sur vin la ˆ
+“Je Dio, sinjoro, ne prenu sur vin la ĝenon eliri kun mi ĝis la pordo.”
 
-genon eliri kun mi ˆ
-
-gis la pordo.”
-
-“Ne estas ˆ
-
-geno, sinjoro, estas plezurego.”
+“Ne estas ĝeno, sinjoro, estas plezurego.”
 
 
-“Fraulino, mi kuraˆ
+“Fraulino, mi kuraĝas peti de vi...”
 
-gas peti de vi...”
+“Bedaurinde, sinjoro, mi jam promesis ĉiujn dancojn.”
 
-“Bedaurinde, sinjoro, mi jam promesis ˆciujn dancojn.”
-
-“Pardonu, fraulino, mi ne petas dancon, sed nur ke vi ekstaru, ˆcar vi sidas sur mia ˆcapelo.”
+“Pardonu, fraulino, mi ne petas dancon, sed nur ke vi ekstaru, ĉar vi sidas sur mia ĉapelo.”
 
 
-Kelkaj amikoj ludas. El du perdantoj, unu bruplendas kaj la alia silentas. Tiu ˆci diras al tiu:
+Kelkaj amikoj ludas. El du perdantoj, unu bruplendas kaj la alia silentas. Tiu ĉi diras al tiu:
 
-“Kial vi tiel krias? ˆ
-
-Cu vi ne vidas kiel mi perdas ne dirante vorton?”
+“Kial vi tiel krias? Ĉu vi ne vidas kiel mi perdas ne dirante vorton?”
 
 “Amiko,” diras la demandito, “vi silentas tial ke viaj doloroj estas pli grandaj ol miaj, kaj mutigas vin.”
 
 
-“Kiom edzeco ˆsanˆ
-
-gas la ideojn!”
+“Kiom edzeco ŝanĝas la ideojn!”
 
 
 Cu vere?”
 
-“Jes, kredu min. Kiam mi estis fianˆco, plaˆcis al mi ˆciuj virinoj, sen escepto.”
+“Jes, kredu min. Kiam mi estis fianĉo, plaĉis al mi ĉiuj virinoj, sen escepto.”
 
 “Kaj nun?”
 
-“Nun plaˆcas al mi ˆciuj virinoj, esceptante la mian.”
+“Nun plaĉas al mi ĉiuj virinoj, esceptante la mian.”
 
 
-Sinjoro invitis matenmanˆ
+Sinjoro invitis matenmanĝi senhontan amikon, kiu metis en sian poŝon kafkulereton. La sinjoro,
 
-gi senhontan amikon, kiu metis en sian poˆson kafkulereton. La sinjoro,
+kiu tion vidis, faris same kun alia kulereto, kaj diris al sia servanto kiam tiu ĉi senigis la tablon:
 
-kiu tion vidis, faris same kun alia kulereto, kaj diris al sia servanto kiam tiu ˆci senigis la tablon:
+“Petro, vi ne kalkulis la manĝilaron antau kaj post nia manĝado. Certe ne, ĉar tiu ĉi sinjoro kaj
 
-“Petro, vi ne kalkulis la manˆ
-
-gilaron antau kaj post nia manˆ
-
-gado. Certe ne, ˆcar tiu ˆci sinjoro kaj
-
-mi ˆsercis forkaˆsinte du kuleretojn. Jen estas unu en mia poˆso, kaj alia en poˆso de mia amiko. De nun, havu pli da zorgo.”
+mi ŝercis forkaŝinte du kuleretojn. Jen estas unu en mia poŝo, kaj alia en poŝo de mia amiko. De nun, havu pli da zorgo.”
 
 
 “Sinjoro! Kiam vi pagos al mi la veston kiun mi elfaris por vi?”
@@ -1343,9 +1067,7 @@ mi ˆsercis forkaˆsinte du kuleretojn. Jen estas unu en mia poˆso, kaj alia en
 Car, same kiel ili, vi faras demandojn kiujn mi ne scias kion respondi.”
 
 
-Post la edziˆ
-
-go:
+Post la edziĝo:
 
 “Matildo, mia bela, ni restos en la kamparo dum la tuta dauro de nia amo.”
 
@@ -1353,71 +1075,37 @@ go:
 “Plezure. Sed prenu bileton de iro kaj reveno.”
 
 
-Vulpo pasis iam tra korto en kiu estis pluvakvujo enhavante malmulte da akvo. ˆ
+Vulpo pasis iam tra korto en kiu estis pluvakvujo enhavante malmulte da akvo. Ĝian fundon
 
-Gian fundon
-
-rigardante, ˆ
-
-gi vidis en ˆ
-
-gi multajn fiˆsojn. Incitata de ˆ
-
-gia manˆ
-
-gegemo kaj inspirata de ˆ
-
-gia ruzeco,
+rigardante, ĝi vidis en ĝi multajn fiŝojn. Incitata de ĝia manĝegemo kaj inspirata de ĝia ruzeco,
 
 
-gi sin ˆetis en sitelon pendantan de ˆceno, kaj per sia pezo facile malsupreniris en la pluvakvujon, samtempe kiam altiˆ
+gi sin ĵetis en sitelon pendantan de ĉeno, kaj per sia pezo facile malsupreniris en la pluvakvujon, samtempe kiam altiĝis alia sitelo kunligita kun la dua ekstremaĵo de la ĉeno.
 
-gis alia sitelo kunligita kun la dua ekstremaˆo de la ˆceno.
-
-Manˆ
-
-ginte tiom da fiˆsoj kiom ˆ
-
-gi deziris, la vulpo decidis eliri el la akvujo, sed ˆ
-
-giaj penoj por la
+Manĝinte tiom da fiŝoj kiom ĝi deziris, la vulpo decidis eliri el la akvujo, sed ĝiaj penoj por la
 
 supreniro restis vanaj kaj senefikaj.
 
-Kiam ˆ
+Kiam ĝi senespere ploris sian malfeliĉon, katblekoj eldistris ĝin el ĝia ĉagreno. Ekvidinte savorimedon, la vulpo ekparolis flate kaj aminde:
 
-gi senespere ploris sian malfeliˆcon, katblekoj eldistris ˆ
-
-gin el ˆ
-
-gia ˆcagreno. Ekvidinte savorimedon, la vulpo ekparolis flate kaj aminde:
-
-“Karaj amikoj, ˆcu vi estas gekatoj? Estu feliˆcaj je viaj amoj. Mi estas fiˆso tiel amanta vian genton ke mi estas preta tuj oferi mian vivon kaj anka˘
+“Karaj amikoj, ĉu vi estas gekatoj? Estu feliĉaj je viaj amoj. Mi estas fiŝo tiel amanta vian genton ke mi estas preta tuj oferi mian vivon kaj ankaŭ
 
 u tiun de miaj kunvivantaj kamaradoj por
 
-via feliˆco. Eksaltu do en la sitelon kiun vi vidas super mi, kaj tuj vi alvenos en fenestrejon kie vi eterne ˆ
-
-guos la feliˆcaˆojn de geedza vivo.”
+via feliĉo. Eksaltu do en la sitelon kiun vi vidas super mi, kaj tuj vi alvenos en fenestrejon kie vi eterne ĝuos la feliĉaĵojn de geedza vivo.”
 
 La kato diris:
 
-“Mi estas maljuna kato kaj malmulte ˆsatas la danˆ
-
-gerajn aventurojn. Post pripensado, mi...”
+“Mi estas maljuna kato kaj malmulte ŝatas la danĝerajn aventurojn. Post pripensado, mi...”
 
 
-“Malkuraˆ
+“Malkuraĝulo!” blekrespondis ĝia Evo, kaj ambaŭ
 
-gulo!” blekrespondis ˆ
-
-gia Evo, kaj amba˘
-
-u saltis en la sitelon, kaj reciproke ˆcirka˘
+u saltis en la sitelon, kaj reciproke ĉirkaŭ
 
 u-prenitaj
 
-malsupreniris en la profundegaˆon.
+malsupreniris en la profundegaĵon.
 
 Samtempe la ruza vulpo saltis sur la malsupran sitelon, eliris el la pluvakvujo, kaj ankorau vivas dank’ al tiuj gekatoj simplanimaj....
 

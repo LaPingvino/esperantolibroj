@@ -82,7 +82,7 @@ Frato mia en la Sinjoro, Calvin! Kio ekstere, sur la stratoj de Parizo fariĝas,
 
 tiu de Johano Calvin. La voĉo estis lia, ja nur la voĉo: la ideo, la ĉion-renversa kristana filozofio estas tiu de la ĉefenestre meditanta Vulkano (Montras al Calvin.), de la Vezuvo preta al nova erupcio. Inkvizitoraj moŝtoj, ĉizu en vian memoron ke en la ĉi-jara tago de ĉiuj Sanktuloj, en la 1533a jaro de la Sinjoro, la dua ondo de la reformacio ekvojis al Romo. ĉi ties profanan pompon Luther nur ŝancelis, la mansfelda minista filo nur duo-ne ruinigis, sed la noyona gracila infano devigos ĝin al pompeja sorto. (responde al la rifuza gesto de Calvin) Ne interrompu min!
 
-La hodiaŭa tago, Majesto Francisko, sinjoro Ory kaj monaąj fratoj, dominikanoj —
+La hodiaŭa tago, Majesto Francisko, sinjoro Ory kaj monaĥj fratoj, dominikanoj —
 
 domini canes: hundoj de la Sinjoro — kar-melanoj, franciskanoj, estas la tago de la purigita evangelio, tiu de la venko de la Instruo levita el la ĉerko de la falsaj dogmoj en la sunlumon! Vivu!
 
@@ -432,7 +432,7 @@ Se mi ankoraŭ verkos ion, denove mi vokos vin al debato.
 Kaj vi denove retiros ĝin.
 
 
-Sen fanatika amaso, sola kun vi, sur grande-ga, eąnta placo — estus streĉe interese.
+Sen fanatika amaso, sola kun vi, sur grande-ga, eĥnta placo — estus streĉe interese.
 
 
 ĉu timigis vin la fanatika amaso?
@@ -633,7 +633,7 @@ DETEKTIVO Kio estis tio?
 
 Infektita aĵo. (Dum lavas al si la manojn.) Vi devas koni la regulojn de la publika higieno.
 
-DETEKTIVO ĉu vi konsideras ˛olera min aŭ kion mi skribis per ĉi tiu senkulpa plumo?
+DETEKTIVO ĉu vi konsideras ĥolera min aŭ kion mi skribis per ĉi tiu senkulpa plumo?
 
 
 Sinjoro detektivo, interpretu tion laŭ via plaĉo.
@@ -1002,7 +1002,7 @@ DE LA FONTAINE Vi nur ne lingvistikumu, tuj alvenos la juĝistaj moŝtoj. Kio no
 
 ĉu lingvistikumado? Hodiaŭ matene revenis la kanoniko, kiu ne eltenis la dioplaĉan vivon sen virino, surnajligis la sutanon kaj edziĝis en enevo ĉe la reformitoj. Tie eblas.
 
-Onidire tiom, ke poste ankaŭ divorci ne eblas. Sed apud la nova edzino li sekrete konservis ankaŭ siajn malnovajn opiniojn, pro kio la ĝenevanoj repelis lin en la monaęjon.
+Onidire tiom, ke poste ankaŭ divorci ne eblas. Sed apud la nova edzino li sekrete konservis ankaŭ siajn malnovajn opiniojn, pro kio la ĝenevanoj repelis lin en la monaĥjon.
 
 Depone li lasis tie la edzinon.
 
@@ -1280,7 +1280,7 @@ Tio estas pri eraroj koncernantaj la Triunu-on. Do vi ne konas ĝin. Tiam permes
 
 Superflue. Kiam Calvin estis arestita en Parizo, mi terure hontis ne povi helpi lin, do mi levis subite ĉi tiun libron de sur lia breto kaj diris al la leŭtenanto inkvizicia detektivo, ke
 
-ĝia aŭtoro estas mi, tio estas Calvin aŭ Lucanius; la vera, serĉata reformatoro … Se estas konsiderataj mia tiama anima konfuzo, junula ambicio kaj — mi konfesas — ankaŭ en-vio ĉar tuta Parizo eąs la nomon de Calvin …
+ĝia aŭtoro estas mi, tio estas Calvin aŭ Lucanius; la vera, serĉata reformatoro … Se estas konsiderataj mia tiama anima konfuzo, junula ambicio kaj — mi konfesas — ankaŭ en-vio ĉar tuta Parizo eĥs la nomon de Calvin …
 
 mi pensas, fariĝas komprenebla mia aŭdaco, sed kiam tio okazis kaj kiu tiam kredis min?
 
@@ -1654,7 +1654,7 @@ DE LA FONTAINE Eble ankaŭ tiuj.
 
 Neeble. Precipe. ĉar ili atendas mian morton. Diru al ili, La Fontaine, ke mia vivo estas senĉesa agonio, sed por ilia pleja ĉagre-no mi ne estas mortonta. Diru al ili, ke sep diversaj malsanoj turmentas min, interalie kronika podagro, nefrita koliko, gruzmal-sano, sendormeco kaj dujardeka kapdoloro; ke hodiaŭ matene mi vomis sangon, la dekan jaron mi jam ne matenmanĝas kaj sani-gas min per fastoj tridekseshoraj. Diru al ili, ke ne nur mi malsanas: mian edzinon ligas lito, poste Dio prenis al si niajn infanojn.
 
-Tiras-ŝiras min la Superestulo, sed mi scias, ke tio venas el Liaj manoj kaj tio konsolas min. Kaj mi ne mortos ĝis mi ne elfumumos tiujn el la urbo. Ek al laboro! La mona˛oj preĝas, babiladas, drinkas kiel funelo kaj postkuradas virinojn, ni — laboru iom! ĉu la kurieroj ekvojis?
+Tiras-ŝiras min la Superestulo, sed mi scias, ke tio venas el Liaj manoj kaj tio konsolas min. Kaj mi ne mortos ĝis mi ne elfumumos tiujn el la urbo. Ek al laboro! La monaĥoj preĝas, babiladas, drinkas kiel funelo kaj postkuradas virinojn, ni — laboru iom! ĉu la kurieroj ekvojis?
 
 DE LA FONTAINE En ĉiujn direktojn.
 
@@ -1667,7 +1667,7 @@ DE LA FONTAINE ĉiuj.
 (antaŭ la mapo) Prago?
 
 
-DE LA FONTAINE La ĉe˛oj postulas rean informon en la afero de la antaŭdestino.
+DE LA FONTAINE La ĉeĥoj postulas rean informon en la afero de la antaŭdestino.
 
 
 Sendu al ili ekzempleron de la Institutio.
@@ -1749,7 +1749,7 @@ DE LA FONTAINE Novan starpunkton …
 Episkopo de la Baume kontraŭorganizas ĉe la limoj de enevo. Ili sendu armilojn, ne 17 Cuius regio, eius religio (latine): Kies regio, ties religio.
 
 
-skolastikajn demandojn. Sinjoro profesoro Gerson havis tempon diserti, ĉu dumdorma polucio de fava bokmona˛o estas peko aŭ ne … Ni ne havas tempon por tiaĵoj. Skribu, mi ne apartenas al tiuj, kiuj atakas Romon ekskluzive pro privirinaj aferoj kiel Trojon tiuj malsaĝaj grekoj. Cetero?
+skolastikajn demandojn. Sinjoro profesoro Gerson havis tempon diserti, ĉu dumdorma polucio de fava bokmonaĥo estas peko aŭ ne … Ni ne havas tempon por tiaĵoj. Skribu, mi ne apartenas al tiuj, kiuj atakas Romon ekskluzive pro privirinaj aferoj kiel Trojon tiuj malsaĝaj grekoj. Cetero?
 
 DE LA FONTAINE Sinjoro Mikelo Servet venis duafoje renkonti vin.
 

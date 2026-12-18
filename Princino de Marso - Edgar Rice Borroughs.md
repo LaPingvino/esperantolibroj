@@ -233,7 +233,7 @@ La sovaĝulo, anstataŭ proksimiĝi, nur ekstaris kaj ga-pis al mi; poste dua so
 
 Ke post tiuj sovaĝuloj troviĝas ankoraŭ aliaj, evidentis el la fakto, ke tiuj plej proksimaj flustre sendis vortojn malantaŭen.
 
-Subite el la fono de la kaverno malantaŭ mi venis mallaŭta, sed klare aŭdebla ĝemado. La indianoj aŭdis ĝin, kaj fuĝis timege. Tiel freneze ili kunkuris por postlasi la neviditan estaĵon, ke almenaŭ unu falis de la rando al la rokoj malproksime malsupraj. Iliaj kriegoj e˛is kelktempe en la kanjono, poste la silento regis.
+Subite el la fono de la kaverno malantaŭ mi venis mallaŭta, sed klare aŭdebla ĝemado. La indianoj aŭdis ĝin, kaj fuĝis timege. Tiel freneze ili kunkuris por postlasi la neviditan estaĵon, ke almenaŭ unu falis de la rando al la rokoj malproksime malsupraj. Iliaj kriegoj eĥis kelktempe en la kanjono, poste la silento regis.
 
 La sono timeginta ilin ne ripetiĝis, sed mi sufiĉe aŭdis por pensi, kia teruraĵo troviĝas malantaŭ mi. Timo estas relativa afero; certe mi povas diri sen honto, ke se miaj sentoj dum la postaj minutoj estis sentoj de timo, do Dio protektu la timulon, ĉar certe timo en si mem estas grandega puno. ŝajnas al mi, kiu ĉiam kutimis plenforte kaj sankorpe batali, ke nenio estas pli terura ol tia travivaĵo, kuŝi paralizita antaŭ nekonata danĝero, kies nura sono sufiĉis por timkurigi aron da sovaĝaj indianoj kvazaŭ ŝafaron, kiun lupoj ĉasas.
 
@@ -1477,9 +1477,7 @@ NI PLANAS FORKURI
 
 La cetero de nia vojaĝo al Tark estis seneventa. Dum dudek tagoj ni survojis, transirante du marfundojn, kaj trapasante plurajn ruinajn civitojn, plejparte pli malgrandajn ol Korad. Dufoje ni transiris la famajn Marsajn akvovojojn, kiujn niaj Teraj astronomoj nomas kanaloj.
 
-Kiam ni proksimiĝis al ili, oni sendis militiston antaŭen kun forta binoklo, kaj se ne estis videbla ia arego de ruĝ-
-
-Marsanaj militistoj, ni proksimiĝis kiel eble plej proksime kaj kamploĝis ĝis mallumiĝo. Tiam ni malrapide aliris la kulturitan teron, kaj trovante unu el la grandaj larĝaj vojoj, kiuj transiras tiujn areojn je regulaj interspa-coj, silente kaj sinkaŝeme transiris al la senakva tero aliflanke. Necesis kvin horoj unuafoje por transiri senhalte, kaj duafoje tuta nokto, ĉar kiam la suno montris sin, ni nur ĵus forlasis la altmurajn kampojn.
+Kiam ni proksimiĝis al ili, oni sendis militiston antaŭen kun forta binoklo, kaj se ne estis videbla ia arego de ruĝMarsanaj militistoj, ni proksimiĝis kiel eble plej proksime kaj kamploĝis ĝis mallumiĝo. Tiam ni malrapide aliris la kulturitan teron, kaj trovante unu el la grandaj larĝaj vojoj, kiuj transiras tiujn areojn je regulaj interspa-coj, silente kaj sinkaŝeme transiris al la senakva tero aliflanke. Necesis kvin horoj unuafoje por transiri senhalte, kaj duafoje tuta nokto, ĉar kiam la suno montris sin, ni nur ĵus forlasis la altmurajn kampojn.
 
 ĉar ni transiris dum mallumo, mi malmulton povis vidi, krom kiam la pli proksima luno lumigis etajn pecojn de la pejzaĝo, montranta ĉirkaŭmuritajn kampojn kaj malaltajn, neorde konstruitajn domojn, sufiĉe similajn al niaj Teraj farmbienoj. Troviĝis multaj arboj, orde aranĝitaj, kaj kelkaj el ili estis tre altaj. En kelkaj el la
 
@@ -1987,9 +1985,7 @@ Kiam ili finaŭskultis mian historion, en kiu mankis ĉia aludo pri Deja Toris k
 
 ”Ne estas verŝajne, ke oni kredos vian historion antaŭ ol vi pruvos vian fidindecon, kaj gajnos amikojn inter la altrangaj nobeloj de la kortego. Plej bone estos por vi fari militan servon, ĉar ni Barsumanoj estas favoraj al milito, kaj rezervas niajn plej altajn distingojn kaj pre-miojn por la militistoj ”
 
-Kiam mi estis preta por forlasi, ili donis al mi malgrandan malsovaĝan virtoaton, de la speco kiun la ruĝ-
-
-Marsanoj uzas por rajdado. La besto estas samgranda kiel ĉevalo, kaj tute mildnatura, sed laŭ koloro kaj formo ĝuste kopio de sia sovaĝa kuzo.
+Kiam mi estis preta por forlasi, ili donis al mi malgrandan malsovaĝan virtoaton, de la speco kiun la ruĝMarsanoj uzas por rajdado. La besto estas samgranda kiel ĉevalo, kaj tute mildnatura, sed laŭ koloro kaj formo ĝuste kopio de sia sovaĝa kuzo.
 
 La fratoj donis al mi ruĝan oleon per kiu mi kovris mian tutan korpon, kaj unu el ili tondis mian hararon, jam tre longan, laŭ la modo, tiel ke mi povus sur Barsumo ŝajni ordinara ruĜMarsano. Oni donis al mi ankaŭ novajn metalon kaj ornamaĵojn laŭ la stilo de ĝentlemano de Zodanga anigita al la familio Ptor; la familia nomo de miaj bonfarantoj estis Ptor.
 
@@ -2474,9 +2470,7 @@ Li faris parolon al la konsilantaro. ”Johano Carter faris proponon, kiun mi pl
 
 Jen estis preteksto por batalo kaj militrabo, kaj ili leviĝis al la logaĵo kiel truto al falsmuso. Post duonhoro dudek rajdantoj disiris transen al mortintaj maroj por kun-voki la hordojn por la ekspedicio. Post tri tagoj ni ekmarŝis al Zodanga centmilope. En la unua vico mi rajdis, flanke de la eminenta Tars Tarkas, kun mia amata Ula.
 
-Ni marŝis nur en la nokto, aranĝante por loĝi dum la tagoj en forlasitaj civitoj, kie ĉiuj, ankaŭ la bestoj, restis endome dum la tagaj horoj. Dumvoje Tars Tarkas, pro sia ŝtatestra kapablo, varbis ankoraŭ kvindek mil militistojn el diversaj hordoj, tiel ke fine, dek tagojn post nia ekiro, ni haltis noktomeze ekster la granda muro de la civito de Zodanga kiel armeo nombranta cent kvindek mil. La batala potenco de tia hordo egalis al tiu de ruĝ-
-
-Marsanaro dekoble pli granda. Neniam en la historio de Barsumo, diris Tars Tarkas, antaŭe kunmarŝis tianombra verdmilitistaro. La tasko teni harmonion inter ili, ja estis grandega, kaj mi miris, kiam li alvenigis ilin ĝis la civito sen interna batalo.
+Ni marŝis nur en la nokto, aranĝante por loĝi dum la tagoj en forlasitaj civitoj, kie ĉiuj, ankaŭ la bestoj, restis endome dum la tagaj horoj. Dumvoje Tars Tarkas, pro sia ŝtatestra kapablo, varbis ankoraŭ kvindek mil militistojn el diversaj hordoj, tiel ke fine, dek tagojn post nia ekiro, ni haltis noktomeze ekster la granda muro de la civito de Zodanga kiel armeo nombranta cent kvindek mil. La batala potenco de tia hordo egalis al tiu de ruĝMarsanaro dekoble pli granda. Neniam en la historio de Barsumo, diris Tars Tarkas, antaŭe kunmarŝis tianombra verdmilitistaro. La tasko teni harmonion inter ili, ja estis grandega, kaj mi miris, kiam li alvenigis ilin ĝis la civito sen interna batalo.
 
 Sed kiam ni venis apud Zodanga, iliaj individuaj kve-reloj subiĝis pro la pli granda malamo al la ruĝaj homoj, speciale por la anoj de Zodanga, kiuj jam de jaroj sen-kompate militis kontraŭ la verdaj homoj, speciale aten-cante iliajn kovejojn.
 
@@ -2633,9 +2627,7 @@ La ebenaĵo antaŭ la civito iĝis vera buĉejo, antaŭ ol la lasta ano de Zodan
 Kiel du linioj flanke de la larĝaj avenuoj dense staris virinoj kaj infanoj, kaj kelkaj viroj, kies devoj necesigis ilian ĉeeston en la civito dum la batalado. Senĉesa aplaŭdo salutis nin, kaj oni ŝutis al ni donace ornamaĵojn de oro, plateno kaj arĝento. Miaj sovaĝaj Tarkanoj elvokis la plej grandan entuziasmon; neniam antaŭe okazis, ke
 
 
-verdaj militistoj trairis la pordojn de Heliumo, kaj la ruĝ-
-
-Marsanoj ĝojis, ke nun ili venas kiel amikoj kaj aliancanoj. Laŭte oni elkriis mian nomon, atestante, ke en Heliumo oni jam scias pri miaj modestaj servoj al Deja Toris.
+verdaj militistoj trairis la pordojn de Heliumo, kaj la ruĝMarsanoj ĝojis, ke nun ili venas kiel amikoj kaj aliancanoj. Laŭte oni elkriis mian nomon, atestante, ke en Heliumo oni jam scias pri miaj modestaj servoj al Deja Toris.
 
 Kiam ni alproksimiĝis al la belega palaco, aro da oficiroj renkontis nin kaj petis, ke Tars Tarkas kun siaj jedoj, kaj la jedakoj de liaj aliancanoj kun siaj jedoj, kune kun mi, deiĝu de siaj toatoj, kaj akompanu ilin por ricevi de Tardos Mors la esprimon de lia dankemo pro niaj servoj. Supre de la granda ŝtuparo, kiu kondukis al la ĉefpordego de la palaco, staris la reĝa aro, kaj kiam ni atingis la malsuprajn ŝtupojn, unu el ili venis por renkonti nin. Li estis preskaŭ perfekta specimeno de vire-co: altkreska, rektstatura kiel sago, kun belegaj muskoloj, kaj kun mieno de denaska reganto super la homoj.
 
@@ -2673,9 +2665,7 @@ Sur la trona estrado troviĝis Tardos Mors, kiu paŝis tien kaj reen kun streĉi
 
 ”Ne necesas akcenti la gravecon de tio por ni, Barsumanoj. Necesus monatoj da laboro por penetri tiujn gigantajn murojn. Ne ekzistus motivo por timo, se la motoro de la pumpilaro bone funkcius, kiel jam de pluraj jarcentoj ĝi funkciis. Sed fakte ni treege timas. La mezuriloj indikas rapide malpliiĝantan aerdenson sur ĉiuj regionoj de Barsumo. La motoro ĉesis funkcii. Sinjoroj, maksimume ni povos vivi ankoraŭ tri tagojn.”
 
-Dum pluraj minutoj regis absoluta silento. Poste leviĝis juna nobelo, kiu levis sian glavon alte super sian kapon, kaj parolis al Tardos Mors. ”La viroj de Heliumio ĉiam fieris, ke ili kapablas montri al Barsumo, kiel ruĝ-
-
-Marsanoj povas vivi, kaj nun venis por ni oportuna tempo montri al ili, kiel ili mortu. Ni reiru al niaj aferoj tiel, kvazaŭ kuŝus antaŭ ni ankoraŭ mil utilaj jaroj.” Sonoj de aplaŭdegado plenigis la ĉambregon, kaj por forigi la timojn de la ordinaraj homoj ni disiĝis kun ridetoj sur la vizaĝoj, malgraŭ tio, ke la ĉagreno mordis en niaj koroj.
+Dum pluraj minutoj regis absoluta silento. Poste leviĝis juna nobelo, kiu levis sian glavon alte super sian kapon, kaj parolis al Tardos Mors. ”La viroj de Heliumio ĉiam fieris, ke ili kapablas montri al Barsumo, kiel ruĝMarsanoj povas vivi, kaj nun venis por ni oportuna tempo montri al ili, kiel ili mortu. Ni reiru al niaj aferoj tiel, kvazaŭ kuŝus antaŭ ni ankoraŭ mil utilaj jaroj.” Sonoj de aplaŭdegado plenigis la ĉambregon, kaj por forigi la timojn de la ordinaraj homoj ni disiĝis kun ridetoj sur la vizaĝoj, malgraŭ tio, ke la ĉagreno mordis en niaj koroj.
 
 
 Reveninte al la palaco, mi trovis, ke la famo jam atingis al Deja Toris, tial mi rakontis al ŝi ĉion, kion mi aŭdis.

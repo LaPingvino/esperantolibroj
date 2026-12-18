@@ -233,7 +233,7 @@ Kvalitoj de vera serĉanto
 
 Ho Mia frato! Kiam vera serĉanto decidiĝas surpaŝi la
 
-padon de serĉado, kiu kondukas al la ekkono de la Praglora, li devas antaŭ ĉio purigi kaj poluri sian koron, la sidejon de la rivelado de la internaj misteroj de Dio, je la obskuriga polvo de ĉiu akirita klero kaj je la sugestoj de la enkorpiĝoj de satanaj ˛imeroj. Li devas purigi sian bruston, la sanktejon de fidela amo al la Amato, je ĉiu makulo kaj sanktigi sian animon je ĉio apartenanta al
+padon de serĉado, kiu kondukas al la ekkono de la Praglora, li devas antaŭ ĉio purigi kaj poluri sian koron, la sidejon de la rivelado de la internaj misteroj de Dio, je la obskuriga polvo de ĉiu akirita klero kaj je la sugestoj de la enkorpiĝoj de satanaj ĥimeroj. Li devas purigi sian bruston, la sanktejon de fidela amo al la Amato, je ĉiu makulo kaj sanktigi sian animon je ĉio apartenanta al
 
 akvo kaj argilo, je ĉiuj ombraj kaj efemeraj ligiĝoj. Li devas tiel purigi sian koron, ke neniu resto de amo aŭ
 
@@ -321,9 +321,7 @@ Vi demandis Min pri la naturo de la animo. Sciu vere, ke la animo estas signo de
 
 (Gleanings, 82: 1, p. 158-159)
 
-Sciu, ke la animo de la homo estas sanktigita kaj sendependa de ĉia kadukeco de korpo aŭ menso. Ke malsanulo montras signojn de malforteco, ŝuldigas al la malhelpoj, kiuj intervenas inter lia korpo kaj lia animo, ĉar la animo mem restas netuŝata de korpaj difektoj. Rigardu la lumon de la lampo. Kvankam ekstera objekto po-
-
-vas perturbi ĝian radiadon, la lumo mem plubrilas kun
+Sciu, ke la animo de la homo estas sanktigita kaj sendependa de ĉia kadukeco de korpo aŭ menso. Ke malsanulo montras signojn de malforteco, ŝuldigas al la malhelpoj, kiuj intervenas inter lia korpo kaj lia animo, ĉar la animo mem restas netuŝata de korpaj difektoj. Rigardu la lumon de la lampo. Kvankam ekstera objekto povas perturbi ĝian radiadon, la lumo mem plubrilas kun
 
 nereduktita intenso. Sammaniere, ĉiu malsano atakanta la korpon de la homo estas malhelpo, kiu detenas la
 
@@ -653,7 +651,7 @@ Antaŭsignoj de minacaj skuoj
 
 Ve, la ventoj de malespero blovadas el ĉiu direkto, kaj la malpaco, kiu dividas kaj afiktas la homaron, kreskadas
 
-ĉiutage. La signoj de okazontaj konvulsioj kająoso
+ĉiutage. La signoj de okazontaj konvulsioj kajĥoso
 
 estas nun distingeblaj, ĉar la aktuala ordo havas lament-indajn mankojn.
 

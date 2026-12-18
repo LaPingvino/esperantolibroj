@@ -7383,9 +7383,7 @@ vi ne plu deklamu,” diris la Grifo, kaj
 
 Alico tre volonte konsentis.
 
-“Ĉu ni provu alian parton de la Omar-
-
-Kvadrilo?” la Grifo daŭrigis. “Aŭ ĉu vi
+“Ĉu ni provu alian parton de la OmarKvadrilo?” la Grifo daŭrigis. “Aŭ ĉu vi
 
 preferas ke la Falsĥelonio kantu por ni?”
 

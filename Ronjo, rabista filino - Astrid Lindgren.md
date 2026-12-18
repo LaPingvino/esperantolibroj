@@ -262,7 +262,7 @@ Kaj subite ili estis tuj ĉe la ŝtono, kuriozaj, grizaj estaĵoj, kiuj minacis 
 
 Sed nun estis tro malfrue.
 
-ĉar nun ili komencis bati la ŝtonon per klaboj kaj bastonoj aŭ per kio ajn trovebla. Bruis kaj krakis kaj e˛is tiel malagrable en la arbara silento, kaj Ronjo kriis, ŝi timis pro sia vivo.
+ĉar nun ili komencis bati la ŝtonon per klaboj kaj bastonoj aŭ per kio ajn trovebla. Bruis kaj krakis kaj eĥis tiel malagrable en la arbara silento, kaj Ronjo kriis, ŝi timis pro sia vivo.
 
 Kiam ŝi kriis, la gnomoj ĉesis bati. Sed nun ŝi aŭdis ion pli malagrablan. Ili komencis grimpi la ŝtonon. De ĉiuj flankoj ili venis el la mallumo. ŝi aŭdis iliajn piedojn skrapi kaj ŝi aŭdis ilian murmuron:
 
@@ -270,7 +270,7 @@ Kiam ŝi kriis, la gnomoj ĉesis bati. Sed nun ŝi aŭdis ion pli malagrablan. I
 
 Tiam Ronjo senespere kriis multe pli forte kaj batis ĉirkaŭ si per la leda saketo. Baldaŭ ili atakos kaj mortmordos ŝin, tion ŝi sciis. ŝia unua tago en la arbaro estos ŝia lasta.
 
-Sed ĝuste en tiu momento ŝi aŭdis kriegon, kaj tiel furio-ze nur Matiso povis kriegi. Jes, jen li venas, ŝia Matiso, kun ĉiuj siaj rabistoj. Iliaj torĉoj lumis inter la arboj, kaj la kriego de Matiso e˛is en la arbaro:
+Sed ĝuste en tiu momento ŝi aŭdis kriegon, kaj tiel furio-ze nur Matiso povis kriegi. Jes, jen li venas, ŝia Matiso, kun ĉiuj siaj rabistoj. Iliaj torĉoj lumis inter la arboj, kaj la kriego de Matiso eĥis en la arbaro:
 
 
 ”Foriru, grizgnomoj. Flugu en funelon, aŭ vi mortos!”
@@ -1690,7 +1690,7 @@ Ronjo sciis, ke ŝi restis tro longe en la arbaro. Post kiam ŝi disiĝis de Bir
 
 Sed nek Matiso nek iu alia rimarkis aŭ atentis, kiam ŝi alvenis en la ŝtonhalon. Tie ili havis alian problemon.
 
-Sur felo antaŭ la fajro kußis Sturko, pala kaj kun fermitaj okuloj. Apud li kuŝis Loviso surgenue kaj prizorgis vundon sur lia kolo. ĉiuj aliaj rabistoj staris senkuraĝe ĉirkaŭe kaj rigardis. Nur Matiso trotis tien kaj reen sur la planko kiel kolerega urso. Li kriis kaj bruegis.
+Sur felo antaŭ la fajro kuŝis Sturko, pala kaj kun fermitaj okuloj. Apud li kuŝis Loviso surgenue kaj prizorgis vundon sur lia kolo. ĉiuj aliaj rabistoj staris senkuraĝe ĉirkaŭe kaj rigardis. Nur Matiso trotis tien kaj reen sur la planko kiel kolerega urso. Li kriis kaj bruegis.
 
 ”Ho, tiuj fekuloj de la Borka gento kaj iliaj fekrabistoj. Ho, tiuj banditoj. Ho, sed mi forigos ilin, unu post la alia, ĝis neniu el ili movos manon aŭ piedon plu en ĉi tiu vivo. Ho, ho!”
 
@@ -1702,7 +1702,7 @@ Ronjo komprenis, ke Matiso nun ne estas la ĝusta persono por interparolo. Estis
 
 Kaj li klarigis kial.
 
-”ĉe la Rabista pasejo Matiso kaj liaj facilmovaj knaboj estis kuŝantaj por embuski,” rakontis Kalva Petro. ”Kaj bonßan-ce venis multe da pasantoj, komercistoj kun grandaj pakaĵoj, manĝaĵoj kaj ledaĵoj, kaj krome multe da mono. Ili ne havis la prudenton sin defendi kaj tial ankaŭ perdis siajn havaĵojn.”
+”ĉe la Rabista pasejo Matiso kaj liaj facilmovaj knaboj estis kuŝantaj por embuski,” rakontis Kalva Petro. ”Kaj bonŝan-ce venis multe da pasantoj, komercistoj kun grandaj pakaĵoj, manĝaĵoj kaj ledaĵoj, kaj krome multe da mono. Ili ne havis la prudenton sin defendi kaj tial ankaŭ perdis siajn havaĵojn.”
 
 ”ĉu ili ne koleriĝis?” Ronjo demandis malvigle.
 
@@ -1727,7 +1727,7 @@ Ronjo sentis, ke furiozo naskiĝas en ŝi.
 
 ”Pri tio vi nur malmulton scias,” Ronjo diris.
 
-Poste ŝi eksidis apud Sturko. ∑i metis sian manon sur lian frunton kaj sentis, ke li havas febron. Li malfermis la okulojn kaj rigardis ŝin, kaj tiam li ridetis.
+Poste ŝi eksidis apud Sturko. Ŝi metis sian manon sur lian frunton kaj sentis, ke li havas febron. Li malfermis la okulojn kaj rigardis ŝin, kaj tiam li ridetis.
 
 ”Min oni ne forigos en la unua momento,” li diris iom fuŝbabile. Ronjo prenis lian manon kaj tenis ĝin en sia.
 
@@ -1738,7 +1738,7 @@ Longe ŝi sidis tie kaj tenis lian manon. ŝi ne verŝis larmojn.
 Sed interne ŝi ploris tre malgaje.
 
 
-Sturko havis vundofebron dum tri tagoj. Li estis tre malsana kaj kußis senkonscia. Loviso konis multajn kuracmetodojn kaj prizorgis lin kiel patrino per siaj herboj kaj paku-moj, kaj je surprizo de ĉiuj li ellitiĝis la kvaran tagon, malforta en la kruroj, sed sufiĉe vigla. La sago estis trafinta koltende-non, kaj dum la resaniĝo ĝi pli kaj pli kuntiriĝis. Pro tio la kapo de Sturko iom kliniĝis, kio donis al li iom malgajan aspekton, sed tamen li estis same vigla kaj ŝercema kiel ĉiam.
+Sturko havis vundofebron dum tri tagoj. Li estis tre malsana kaj kuŝis senkonscia. Loviso konis multajn kuracmetodojn kaj prizorgis lin kiel patrino per siaj herboj kaj paku-moj, kaj je surprizo de ĉiuj li ellitiĝis la kvaran tagon, malforta en la kruroj, sed sufiĉe vigla. La sago estis trafinta koltende-non, kaj dum la resaniĝo ĝi pli kaj pli kuntiriĝis. Pro tio la kapo de Sturko iom kliniĝis, kio donis al li iom malgajan aspekton, sed tamen li estis same vigla kaj ŝercema kiel ĉiam.
 
 ĉiuj rabistoj ĝojis, ke li travivis, kaj se ili vokis lin ”tordkapu-lo,” kiam ili volis ion de li, tio estis nur ŝerco. Kaj Sturko ne fariĝis malĝoja.
 
@@ -1868,7 +1868,7 @@ Matiso remetis ŝin kun puŝbruo. Nun li finridis kaj kolero plenigis lin tiel, 
 
 ”Tion mi diras al vi,” kriis Ronjo. ”Rabi vi rajtas, monon kaj objektojn kaj kiujn ajn aĵojn vi volas, sed homojn vi ne rajtas rabi, ĉar tiam mi ne plu volas esti via filino.”
 
-”Kiu parolas pri homoj?” Matiso diris, kaj lia voĉo estis nerekonebla. ”Mi kaptis serpentidon, pedikon, ßtelisthundi-don, kaj fine povos havi pacon en la kastelo de miaj prapatroj.
+”Kiu parolas pri homoj?” Matiso diris, kaj lia voĉo estis nerekonebla. ”Mi kaptis serpentidon, pedikon, ŝtelisthundi-don, kaj fine povos havi pacon en la kastelo de miaj prapatroj.
 
 Poste vi povas esti mia filino aŭ ne, laŭplaĉe.”
 
@@ -2244,7 +2244,7 @@ Ili restis ĉe la fajro dum la suno leviĝis, sub ili muĝis la rivero, kaj ĉir
 
 diris Ronjo.
 
-Kaj ŝi kriegis tiel, ke e˛is en la montaro.
+Kaj ŝi kriegis tiel, ke eĥis en la montaro.
 
 ”Unu aferon mi deziras pli ol ion alian,” Birk diris. ”Ke mi havu tempon havigi mian arbaleston, antaŭ ol vi logos ĉi tien la sovaĝajn harpiojn per viaj krioj.”
 
@@ -2696,7 +2696,7 @@ Ronjo karesis la ĉevalinon. ŝi volis kredi, ke Viva komprenis ŝiajn vortojn, 
 
 ”Ankaŭ vi danku ŝin.”
 
-Kaj tion Birk faris. Longe ili restis ĉe ŝi kaj kiam ili forlasis ŝin, ŝi postsekvis kelkajn paßojn en la luma somera vespero.
+Kaj tion Birk faris. Longe ili restis ĉe ŝi kaj kiam ili forlasis ŝin, ŝi postsekvis kelkajn paŝojn en la luma somera vespero.
 
 Estis kvazaŭ ŝi komprenus, ke nun estas fino de tiu stranga travivaĵo, kiun ŝi havis, kiu tute ne similis al ŝia vera ĉevalvivo.
 
@@ -2789,7 +2789,7 @@ Klipeto elsnufis.
 
 ”Vi ja ne kredas, ke via patrino estas stulta? Kie alie vi es-tu?”
 
-Li rigardis penseme al ŝi. Tie ŝi sidis, ilia Ronjo, ilia bela Ronjeto, kaj nur enßtopis en si panon, kvazaŭ tio estus ĉio, kio interesas ŝin en tiu ĉi vivo. Nun li devas prezenti sian veran komision, devas okazi ruze, tion Loviso estis dirinta, kaj li maltrankviliĝis, ĉar tre ruza ne estis Klipeto.
+Li rigardis penseme al ŝi. Tie ŝi sidis, ilia Ronjo, ilia bela Ronjeto, kaj nur enŝtopis en si panon, kvazaŭ tio estus ĉio, kio interesas ŝin en tiu ĉi vivo. Nun li devas prezenti sian veran komision, devas okazi ruze, tion Loviso estis dirinta, kaj li maltrankviliĝis, ĉar tre ruza ne estis Klipeto.
 
 ”Vi Ronjo,” li diris singarde. ”ĉu vi ne baldaŭ venos hejmen?”
 
@@ -2840,7 +2840,7 @@ Li rigardis petege al Ronjo.
 
 Ronjo skuis la kapon.
 
-”Mi neniam venos hejmen. Ne tiel longe, ke mi ne estas infano de Matiso. Tion vi povas saluti al li, tiel ke e˛os en la Matiskastelo.”
+”Mi neniam venos hejmen. Ne tiel longe, ke mi ne estas infano de Matiso. Tion vi povas saluti al li, tiel ke eĥos en la Matiskastelo.”
 
 ”Multan dankon,” diris Klipeto. ”Tiun saluton eĉ ne Kalva Petro kuraĝus alporti.”
 
@@ -3360,7 +3360,7 @@ Birk silentis kaj longe rigardis ŝin, poste li diris:
 
 ”ĉu vi scias, kion vi nun diras, Ronjo?”
 
-”Tion mi scias,” kriis Ronjo. ”Ke nenio povos disigi nin. Kaj tion vi ankaŭ scias, ßafkapulo.”
+”Tion mi scias,” kriis Ronjo. ”Ke nenio povos disigi nin. Kaj tion vi ankaŭ scias, ŝafkapulo.”
 
 Tiam Birk ridetis sian plej luman rideton, kaj li estis bela, kiam li ridetis.
 
@@ -3472,7 +3472,7 @@ Tie li devas loĝi, tion li komprenis, ankaŭ Ronjo. Alie la malamikeco en la Ma
 
 Por Matiso estis ankaŭ taŭge, ke Birk loĝis en sia hejmo.
 
-”Jes, jes,” li diris al Loviso. ”Tiu ßtelisthundeto povas veni kaj foriri ĉi tie laŭplaĉe. Ni ja invitis lin al ni. Sed estas ripozo ne vidi konstante lian ruĝan kapaĉon.”
+”Jes, jes,” li diris al Loviso. ”Tiu ŝtelisthundeto povas veni kaj foriri ĉi tie laŭplaĉe. Ni ja invitis lin al ni. Sed estas ripozo ne vidi konstante lian ruĝan kapaĉon.”
 
 La vivo en la Matiskastelo pasis, kaj tie nun denove estis
 
@@ -3481,7 +3481,7 @@ gaje. La rabistoj kantis kaj dancis kaj Matiso ridis sian bruan ridon same kiel 
 
 Sed sama kiel pli frue tamen ne estis la rabista vivo. La batalo kontraŭ la inspektistaj soldatoj akriĝis. Matiso sciis, ke nun ili vere minacas lin. Kaj kial, tion li rakontis al Ronjo:
 
-”Nur pro tio, ke en malluma nokto ni liberigis Peljon el la mizera kaptitejo, kie li sidis, kaj samtempe du el la ßtelisthundoj de Borko.”
+”Nur pro tio, ke en malluma nokto ni liberigis Peljon el la mizera kaptitejo, kie li sidis, kaj samtempe du el la ŝtelisthundoj de Borko.”
 
 ”Klipeto kredis, ke Peljo estis pendigota,” Ronjo diris.
 
@@ -3662,7 +3662,7 @@ Kaj dum Matiso obstine restis atendanta, Kalva Petro flustris la daŭrigon en ŝ
 
 ”Kiel bone,” Ronjo diris, kiam ŝi estis aŭdinta ĉion.
 
-Venis la nokto. Baldaŭ la tuta Matiskastelo kun la krudaj rabistoj dormis. Sed Matiso lamentis malfacile sur sia ripozejo. Loviso estis ŝmirinta ĉiujn liajn vundojn kaj bluaĵojn, sed ne helpis. Nun li havis tempon senti kaj la difektoj turmentis lin terure, se li nur movis la malgrandan piedfingron. Li ne havis eĉ dormeton, kaj ĉagrenis lin, ke Loviso dormas kviete kaj profunde. Fine li vekis ßin.
+Venis la nokto. Baldaŭ la tuta Matiskastelo kun la krudaj rabistoj dormis. Sed Matiso lamentis malfacile sur sia ripozejo. Loviso estis ŝmirinta ĉiujn liajn vundojn kaj bluaĵojn, sed ne helpis. Nun li havis tempon senti kaj la difektoj turmentis lin terure, se li nur movis la malgrandan piedfingron. Li ne havis eĉ dormeton, kaj ĉagrenis lin, ke Loviso dormas kviete kaj profunde. Fine li vekis ŝin.
 
 ”Doloras,” li diris,” kaj mia sola espero estas, ke tiu fekulo Borko turmentiĝas eĉ pli.”
 
@@ -3805,7 +3805,7 @@ Birk ridis.
 ”Ne, tion mi ja ĵuris. Sed mi demandas min, per kio ni nu-tru nin en nia vivo, vi kaj mi.”
 
 
-Nun ßi rakontis al Birk la fabelon pri la arĝentomonto de Kalva Petro, tiu, kiun la grizgnomo montris al li foje iam an-taŭ longe kiel danko por sia vivo.
+Nun ŝi rakontis al Birk la fabelon pri la arĝentomonto de Kalva Petro, tiu, kiun la grizgnomo montris al li foje iam an-taŭ longe kiel danko por sia vivo.
 
 ”Tie estas arĝentotabuloj grandaj kiel pugnoj,” Ronjo diris.
 

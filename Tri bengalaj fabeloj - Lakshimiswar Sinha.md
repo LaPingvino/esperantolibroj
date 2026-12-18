@@ -200,12 +200,8 @@ kun kiu mia filino edziniĝos? Kio estas ŝia sorto?” Bidhatapuruso ne volis r
 
 ”Mi ne povas helpi. Tamen estas tiel,” respondis Bidhatapuruso denove.
 
-Aŭdinte la sorton de sia filino, la diino preskaŭ fariĝis mal-
-
+Aŭdinte la sorton de sia filino, la diino preskaŭ fariĝis malsana. ŝi decidis transloĝiĝi de la ĉielo al la tera mondo kune kun sia sola filino.
 * En malnova hinda popola mito ekzistas tiu koncepto. Bidhatapuruso signifas Dion kun boma formo, kiu loĝas en sia ĉiela domo.
-
-
-sana. ŝi decidis transloĝiĝi de la ĉielo al la tera mondo kune kun sia sola filino.
 
 Iun tagon ili ekvojaĝis. Ili trapasis multajn vilaĝojn, multajn arbarojn. Estis somera tago. La filino fariĝis tre soifa pro la varmo. La patrino pensis, ke estas pli bone peni por atingi la jam videblan urbon por tie ricevi puran kaj freŝan akvon. Ili rapide promenadis. Baldaŭ survoje ili renkontis belan parkon.
 

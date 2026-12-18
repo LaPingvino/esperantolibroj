@@ -17,7 +17,7 @@ LA BLANKA MALSANO
 
 ### ***Triakta dramo***
 
-*El la ĉeą tradukis * Th. Kilian
+*El la ĉeĥ tradukis * Th. Kilian
 
 
 *Moraviaj Esperanto-Pioniroj, *
@@ -125,9 +125,7 @@ la lepra homaro kaj en ilia konflikto decidiĝas pri ĝiaj
 
 vivo kaj morto. Tiu, kiu reprezentas la volon al povo, ne
 
-lasas haltigi sin sur sia vojo per kompato al homaj doloro kaj teruro; kaj tiu, kiu luktas kun li en la nomo de humaneco kaj estimo al vivo, rifuzas sian helpon al suferantoj, ĉar li mem fatale akceptas la senkompatan mo-
-
-ralon de la batalo. Ankaŭ en la nomo de paco kaj humaneco oni mortigados kaj mortados po hekatomboj, se
+lasas haltigi sin sur sia vojo per kompato al homaj doloro kaj teruro; kaj tiu, kiu luktas kun li en la nomo de humaneco kaj estimo al vivo, rifuzas sian helpon al suferantoj, ĉar li mem fatale akceptas la senkompatan moralon de la batalo. Ankaŭ en la nomo de paco kaj humaneco oni mortigados kaj mortados po hekatomboj, se
 
 
 iam necesos decidi la konflikton per batalo. En mondo
@@ -136,7 +134,7 @@ de militoj eĉ la Paco devas esti kruda kaj necedema batalanto. Kaj male, la rep
 
 mem iĝas unu el tiuj, kiuj petegas homan helpon, dume
 
-la nehaltigebla meąnismo de la masakro, kiun li ekfunkciigis, sensente ruliĝas trans li. uste en tio vidis la
+la nehaltigebla meĥnismo de la masakro, kiun li ekfunkciigis, sensente ruliĝas trans li. uste en tio vidis la
 
 aŭtoro la senesperan pezon de la tutmonda konflikto,
 
@@ -1821,7 +1819,7 @@ de nia popolo —
 
 **LA KORTEGA KONSILANTO:** Kaj pro tio mi, simpla kuracisto, uzas tiun ĉi maloftan okazon, por fari mian
 
-humilan riverencon antaŭ la plej granda kuracisto, kiu sanigis nin el tutpopola lepro per senkompata, kelkfoje ˛irurgia, sed ĉiam saviga terapio. *Li*
+humilan riverencon antaŭ la plej granda kuracisto, kiu sanigis nin el tutpopola lepro per senkompata, kelkfoje ĥirurgia, sed ĉiam saviga terapio. *Li*
 
 *profunde kliniĝas antaŭ la* *MARŜALO*.
 
@@ -2184,7 +2182,7 @@ kun mi, Infanulo!
 **D-RO GALÉN:** Kial?
 
 
-**LA KORTEGA KONSILANTO:** Vi nur diros al mi la ęmian
+**LA KORTEGA KONSILANTO:** Vi nur diros al mi la ĥmian
 
 formulon kaj la precizan aplikon de via medikamento, kaj poste vi iros ripozi. Tio necesas al vi.
 
@@ -2827,9 +2825,7 @@ baldaŭ sukcesos limigi la pluan disvastiĝon de la
 Vere, tre plezure … Kaj per kio, mi petas vin —
 
 
-**LA KORTEGA KONSILANTO:** Tio estas ankoraŭ severe konfidenca, tamen — Koncize dirite, en la plej proksimaj tagoj aperos ordono, kiu enkondukos la devigan izoligon de la tiel nomataj lepruloj. Tio es-
-
-tas mia verko, sinjoro barono. La marŝalo mem
+**LA KORTEGA KONSILANTO:** Tio estas ankoraŭ severe konfidenca, tamen — Koncize dirite, en la plej proksimaj tagoj aperos ordono, kiu enkondukos la devigan izoligon de la tiel nomataj lepruloj. Tio estas mia verko, sinjoro barono. La marŝalo mem
 
 promesis, ke li subtenos ĝin. — Tio estas la plej
 
@@ -2847,9 +2843,7 @@ malsanulo, ĉiu, sur kiu montriĝos blanka makulo, estos transportota en gardata
 
 morti.
 
-**LA KORTEGA KONSILANTO:** Jes, sed sub kuracista kontrolo. La ĉeng-malsano estas infekta kaj ĉiu malsanulo disvastigas ĝin plu. Kontraŭ tio ni devas ŝirmi nin ceterajn, ŝatata barono. ĉiu sentimentale-
-
-co estus rekta krimo. Kiu provus fuĝi el la tendaro, tiun oni mortpafos. ĉiu regnano pli aĝa ol
+**LA KORTEGA KONSILANTO:** Jes, sed sub kuracista kontrolo. La ĉeng-malsano estas infekta kaj ĉiu malsanulo disvastigas ĝin plu. Kontraŭ tio ni devas ŝirmi nin ceterajn, ŝatata barono. ĉiu sentimentaleco estus rekta krimo. Kiu provus fuĝi el la tendaro, tiun oni mortpafos. ĉiu regnano pli aĝa ol
 
 kvardek jarojn submetos sin ĉiumonate al deviga kuracista esploro. Oni perforte subpremos la
 
@@ -3403,9 +3397,7 @@ Tio estas admirinda.
 
 **D-RO GALÉN** *embarasita kaj* *kortuŝita*: Mi dankas ĝentile, sinjoro … via ekscelenco.
 
-**LA MARŜALO:** Jen mi preparis projekton. — Nome mi volas fari el la malsanulejo ĉe Sankta Spirito instituton por kontraŭbatali la ĉeng-malsanon. Doktoro Galén, vi ekoficos tie kiel gvidanta kuracis-
-
-to.
+**LA MARŜALO:** Jen mi preparis projekton. — Nome mi volas fari el la malsanulejo ĉe Sankta Spirito instituton por kontraŭbatali la ĉeng-malsanon. Doktoro Galén, vi ekoficos tie kiel gvidanta kuracisto.
 
 **D-RO GALÉN:** Sed mi … Tio ne eblus, sinjoro … Nome mi
 
@@ -3695,9 +3687,7 @@ ricevis petskribon kun multaj milionoj da subskriboj —
 
 **LA MARŜALO:** Tion mi scias.
 
-**LA MINISTRO:** ŝia majesto terure timas la blankan malsanon; ĝi ekkaptis ŝian onklinon. — La reĝo laŭdire preparas alvokon al ĉiuj registaroj de la mondo, ke ili sendu delegitojn al konferenco pri daŭ-
-
-ra paco.
+**LA MINISTRO:** ŝia majesto terure timas la blankan malsanon; ĝi ekkaptis ŝian onklinon. — La reĝo laŭdire preparas alvokon al ĉiuj registaroj de la mondo, ke ili sendu delegitojn al konferenco pri daŭra paco.
 
 
 **LA MARŜALO:** Tio estus malagrabla. ĉu ne eblus antaŭinterveni —?
@@ -4273,7 +4263,7 @@ anstataŭi vin — dum la milito. Vi faris el vi la
 
 unusolan kapon. — Sen vi ni estos venkitaj. Sen
 
-vi ekestosąoso. Dio gardu nin antaŭ tio, kio
+vi ekestosĥoso. Dio gardu nin antaŭ tio, kio
 
 nun venus post vi!
 
@@ -4289,7 +4279,7 @@ devus fari tion al mi! Dio … ne devus … permesi
 
 tion … Jesuo Kristo, kion mi faru?
 
-**KRÜG: **Malebligi laąoson, sinjoro. Tio estas nun … via
+**KRÜG: **Malebligi laĥoson, sinjoro. Tio estas nun … via
 
 tasko. — Aneto —
 

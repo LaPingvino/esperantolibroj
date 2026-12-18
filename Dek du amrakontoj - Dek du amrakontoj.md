@@ -79,9 +79,9 @@ La leciono de amo
 
 Jam komenciĝis la printempo: degelis la neĝo, nudiĝis la tero, ekĝermis la herboj. Tiam ankaŭ la aliaj paŝtistoj kondukis siajn brutarojn al herbejoj, sed antaŭ ĉiuj
 
-˘loa kaj Dafniso, ĉar ili estis servantoj al pli granda dio**1**.
+Ĥloa kaj Dafniso, ĉar ili estis servantoj al pli granda dio**1**.
 
-Tuj ili kuris al la grotaj nimfoj, poste al Pajno kaj lia pino kaj fine al la kverko, apud kiu ili sidiĝis por gardi siajn brutojn — kaj por kisi unu la alian. Ili ankaŭ serĉis florojn por ornami la statuojn de la dioj per kronoj; la floroj ja ĵus aperis, nutrataj de la zefiro kaj varmigataj de la suno. Jam troviĝis violoj kaj narcisoj kaj anagaloj kaj ĉiuj fruaj verdaĵoj de la nova sezono. Kroninte la diojn, ˘loa kaj Dafniso prenis freŝan lakton de kaprinoj kaj ŝafinoj por fari trferon. Ili ankaŭ foroferis siajn unuajn ŝal-mojn, tiel kvazaŭ provokante la najtingalojn al kantado.
+Tuj ili kuris al la grotaj nimfoj, poste al Pajno kaj lia pino kaj fine al la kverko, apud kiu ili sidiĝis por gardi siajn brutojn — kaj por kisi unu la alian. Ili ankaŭ serĉis florojn por ornami la statuojn de la dioj per kronoj; la floroj ja ĵus aperis, nutrataj de la zefiro kaj varmigataj de la suno. Jam troviĝis violoj kaj narcisoj kaj anagaloj kaj ĉiuj fruaj verdaĵoj de la nova sezono. Kroninte la diojn, Ĥloa kaj Dafniso prenis freŝan lakton de kaprinoj kaj ŝafinoj por fari trferon. Ili ankaŭ foroferis siajn unuajn ŝal-mojn, tiel kvazaŭ provokante la najtingalojn al kantado.
 
 Tiuj milde muzikis en la boskoj, mallaŭte sonante sian plendan melodion, kvazaŭ ili post longa silento nur pene rememoris kiel kanti.
 
@@ -90,27 +90,27 @@ Tie blekis ŝafoj, tie saltis ŝafidoj, kiuj kliniĝante sub sian patrinon suĉi
 
 sur ilin aŭ bataladis inter si pri ili. ĉiu havis siajn proprajn inojn kaj zorge gardis, ke neniu alia kaŝe tuŝu ilin.
 
-Tiaj vidaĵoj ekscitis eĉ maljunulojn al amagoj; kaj la junuloj avidaj, kiuj jam de longa tempo serĉis la amon, ardis pro tio, kion ili aŭdis kaj sopiregis pro tio, kion ili vidis; ne sufiĉis por ili kisoj kaj ĉirkaŭbrakoj. Precipe Dafniso, kies deziro kreskis dum la vintra sidado endo-me, estis ĉiurilate pli aŭdaca ol antaŭe. Li petis, ke ˘loa permesu al li ĉion, kion li sopiris, kuŝante nuda apud li dum pli longa tempo ol pasintjare — ĉar tiu ago estis, laŭ lia nesperta scio, la sola rimedo kontraŭ amaj dolo-roj. Kiam ŝi fine demandis, kion pli li volas fari al ŝi ol kisi kaj ĉirkaŭbraki, li respondis: ”Tion, kion la virŝafoj faras al la ŝafinoj kaj la virkaproj al la kaprinoj. Vi ja vidas, ke post tiu ago la unuaj ne persekutas kaj la duaj ne fuĝas, sed ili kviete paŝtas sin unu apud la alia, kvazaŭ ili estus traspertintaj komunan ĝuon. Tiu ago nepre estas dolĉa kaj venkas la pikan doloron de la amo.” — ”Sed ĉu vi do ne vidas rilate la bestojn, ke kaj la maskloj kaj la inoj staras rekte kiam tio okazas — la maskloj ja saltas sur la dorson de la inoj. Tamen vi volas, ke mi kuŝu apud vi — kaj eĉ nuda? Ili estas multe pli hirtaj ol mi!”
+Tiaj vidaĵoj ekscitis eĉ maljunulojn al amagoj; kaj la junuloj avidaj, kiuj jam de longa tempo serĉis la amon, ardis pro tio, kion ili aŭdis kaj sopiregis pro tio, kion ili vidis; ne sufiĉis por ili kisoj kaj ĉirkaŭbrakoj. Precipe Dafniso, kies deziro kreskis dum la vintra sidado endo-me, estis ĉiurilate pli aŭdaca ol antaŭe. Li petis, ke Ĥloa permesu al li ĉion, kion li sopiris, kuŝante nuda apud li dum pli longa tempo ol pasintjare — ĉar tiu ago estis, laŭ lia nesperta scio, la sola rimedo kontraŭ amaj dolo-roj. Kiam ŝi fine demandis, kion pli li volas fari al ŝi ol kisi kaj ĉirkaŭbraki, li respondis: ”Tion, kion la virŝafoj faras al la ŝafinoj kaj la virkaproj al la kaprinoj. Vi ja vidas, ke post tiu ago la unuaj ne persekutas kaj la duaj ne fuĝas, sed ili kviete paŝtas sin unu apud la alia, kvazaŭ ili estus traspertintaj komunan ĝuon. Tiu ago nepre estas dolĉa kaj venkas la pikan doloron de la amo.” — ”Sed ĉu vi do ne vidas rilate la bestojn, ke kaj la maskloj kaj la inoj staras rekte kiam tio okazas — la maskloj ja saltas sur la dorson de la inoj. Tamen vi volas, ke mi kuŝu apud vi — kaj eĉ nuda? Ili estas multe pli hirtaj ol mi!”
 
 — Dafniso lasis snvinki; li do kiel kutime ekkuŝis apud ŝi kaj longtempe restis senmova. Sciante fari nenion el tio, kion li sopiris, li fine starigis ŝin kaj ĉirkaŭprenis ŝin de malantaŭe, volante imiti la virkaprojn. Sed
 
 
 lia embaraso nur kreskis, kaj li senespere sidiĝis kaj ekploris, ĉar li estis rilate amon eĉ pli nescia ol kaproj.
 
-Proksime al ili loĝis najbaro nome ˘romiso, kiu kul-turis propran bienon; li jam transpasis sian junaĝon. Li havis en sia domo virinon el la urbo, junan, belan kaj pli elegantan ol la kamparaj virinoj. ŝi nomiĝis Licenia. Tiu virino vidis Dafnison ĉiumatene pelanta siajn kaprojn survoje al la paŝtejo kaj ĉiuvespere en la kontraŭa direkto. ŝi ekdeziris havi lin kiel amanton kaj komencis logi lin per donacoj. Unufoje, kiam li estis sola, ŝi kaptis la okazon kaj donis al li ŝalmon kaj mielon en vaksokuko kaj dorsosakon el cerva haŭto. ŝi tamen ne kuraĝis diri ion vorte, ĉar ŝi konjektis lian amon al ˘loa. ŝi nome observis, ke li estas tre fidela al la knabino. Ankaŭ ŝi supozis tion per gestoj kaj ridoj, sed tiun matenon ŝi —
+Proksime al ili loĝis najbaro nome Ĥromiso, kiu kul-turis propran bienon; li jam transpasis sian junaĝon. Li havis en sia domo virinon el la urbo, junan, belan kaj pli elegantan ol la kamparaj virinoj. ŝi nomiĝis Licenia. Tiu virino vidis Dafnison ĉiumatene pelanta siajn kaprojn survoje al la paŝtejo kaj ĉiuvespere en la kontraŭa direkto. ŝi ekdeziris havi lin kiel amanton kaj komencis logi lin per donacoj. Unufoje, kiam li estis sola, ŝi kaptis la okazon kaj donis al li ŝalmon kaj mielon en vaksokuko kaj dorsosakon el cerva haŭto. ŝi tamen ne kuraĝis diri ion vorte, ĉar ŝi konjektis lian amon al Ĥloa. ŝi nome observis, ke li estas tre fidela al la knabino. Ankaŭ ŝi supozis tion per gestoj kaj ridoj, sed tiun matenon ŝi —
 
 pretekstante iri al najbarino akuŝanta — sekvis ilin kaj de embusko vidis ĉion, kion ili faris. Eĉ ne la larmoj de Dafniso restis nerimarkataj de ŝi. Kompato al la nesperta paro kaptis ŝin; ŝi elpensis oportunan metodon por helpi ilin kaj samtempe satigi sian propran deziron, uzante la jenan ruzon.
 
-La sekvan tagon ŝi denove ŝajnigis, ke ŝi vizitos la nas-kontinon, kaj montris sin tute malkaŝe apud la kverko, kie sidis Dafniso kaj ˘loa. Lerte imitante maltrankvilan virinon, ŝi kriis: ”Ho, savu min, Dafniso! Aglo forportis la plej belan el miaj dudek anseroj. Sed levinte tiel pezan
+La sekvan tagon ŝi denove ŝajnigis, ke ŝi vizitos la nas-kontinon, kaj montris sin tute malkaŝe apud la kverko, kie sidis Dafniso kaj Ĥloa. Lerte imitante maltrankvilan virinon, ŝi kriis: ”Ho, savu min, Dafniso! Aglo forportis la plej belan el miaj dudek anseroj. Sed levinte tiel pezan
 
 
 ŝarĝon, li ne havis forton por flugi al sia alta nestoroko
 
 — li falis kun la ansero en tiun ĉi arbaron.
 
-Tial mi je la Nimfoj kaj je Pajno petas vin: iru kun mi en la arbaron — ĉar sola mi ne kuraĝas iri — kaj helpu al mi savi la anseron. Ne permesu, ke la nombro mal-pliiĝu! Eble vi povos mortigi la aglon mem, tiel ke ĝi ne plu forrabos de vi ŝafidojn kaj kapridojn. Certe ˘loa volas gardi dume la bestojn — la kaproj ja ĉiuj konas ŝin, ĉar ŝi ĉiam estas kun vi”.
+Tial mi je la Nimfoj kaj je Pajno petas vin: iru kun mi en la arbaron — ĉar sola mi ne kuraĝas iri — kaj helpu al mi savi la anseron. Ne permesu, ke la nombro mal-pliiĝu! Eble vi povos mortigi la aglon mem, tiel ke ĝi ne plu forrabos de vi ŝafidojn kaj kapridojn. Certe Ĥloa volas gardi dume la bestojn — la kaproj ja ĉiuj konas ŝin, ĉar ŝi ĉiam estas kun vi”.
 
-Dafniso nenion suspektis; li tuj leviĝis, prenis sian bastonon kaj sekvis Licenian. ŝi kondukis lin kiel eble plej malproksimen for de ˘loa. Alveninte al la plej densa parto de la arbaro, ŝi instigis lin sidiĝi apud fonto kaj diris: ”Dafniso, vi amas ˘loan — tion mi eksciis sonĝe per la nimfoj. En la hieraŭa nokto ili rakontis al mi pri viaj larmoj kaj admonis al mi savi vin, instruante al vi la agojn de amo. Tio ne estas kisoj, nek ĉirkaŭbrakoj, nek kion faras la virŝafoj kaj virkaproj, sed estas eĉ pli dolĉaj kaj agrablaj saltoj kaj kliniĝoj, ĉar ili daŭras pli longe.
+Dafniso nenion suspektis; li tuj leviĝis, prenis sian bastonon kaj sekvis Licenian. ŝi kondukis lin kiel eble plej malproksimen for de Ĥloa. Alveninte al la plej densa parto de la arbaro, ŝi instigis lin sidiĝi apud fonto kaj diris: ”Dafniso, vi amas Ĥloan — tion mi eksciis sonĝe per la nimfoj. En la hieraŭa nokto ili rakontis al mi pri viaj larmoj kaj admonis al mi savi vin, instruante al vi la agojn de amo. Tio ne estas kisoj, nek ĉirkaŭbrakoj, nek kion faras la virŝafoj kaj virkaproj, sed estas eĉ pli dolĉaj kaj agrablaj saltoj kaj kliniĝoj, ĉar ili daŭras pli longe.
 
 Do, se vi volas liberiĝi de via doloro kaj sperti la ĝojojn kiujn vi serĉas, fariĝu mia lernema disĉiplo! ĉar mi, obe-ante al la komando de la nimfoj, volas instrui tion al vi”.
 
@@ -123,22 +123,22 @@ Kiam Licenia per tio trovis, ke li estas ankoraŭ pli naiva ol ŝi supozis, ŝi 
 
 ĝis tiam vane serĉis. Poste ŝi lasis al li fari la reston, ĉar la naturo mem inspiris lin.
 
-Post la leciono de amo Dafniso, ankoraŭ paŝtiste naiva, volis kuri al ˘loa por tuj praktiki tion, kion li lernis, kvazaŭ timante, ke li forgesos la arton se li malrapidos.
+Post la leciono de amo Dafniso, ankoraŭ paŝtiste naiva, volis kuri al Ĥloa por tuj praktiki tion, kion li lernis, kvazaŭ timante, ke li forgesos la arton se li malrapidos.
 
 Sed tiam Licenia retenis lin, dirante: ”Ankaŭ jenon vi devas lerni, Dafniso. Mi jam estas virino, kaj al mi tiun ĉi fojon okazis nenio nova, ĉar jam antaŭ longe alia viro instruis tion al mi, prenante kiel prezon mian virgecon.
 
-Sed kiam ˘loa kun vi luktos tiun lukton, ŝi krios kaj ploros kaj kuŝos en multa sango kvazaŭ mortigita. Tamen ne timu la sangon, kaj kiam vi estos persvadinta ŝin, konduku ŝin al tiu ĉi loko, por ke neniu aŭdu ŝin, se ŝi krios, kaj neniu vidu ŝin, se ŝi ploros, kaj ŝi lavu sin en la fonto, se ŝia sango fluos. Kaj ne forgesu, ke mi antaŭ
+Sed kiam Ĥloa kun vi luktos tiun lukton, ŝi krios kaj ploros kaj kuŝos en multa sango kvazaŭ mortigita. Tamen ne timu la sangon, kaj kiam vi estos persvadinta ŝin, konduku ŝin al tiu ĉi loko, por ke neniu aŭdu ŝin, se ŝi krios, kaj neniu vidu ŝin, se ŝi ploros, kaj ŝi lavu sin en la fonto, se ŝia sango fluos. Kaj ne forgesu, ke mi antaŭ
 
-˘loa faris vin viro!”
+Ĥloa faris vin viro!”
 
-Konsilinte tion Licenia foriris al alia parto de la arbaro, daŭre ŝajnigante serĉadi la anseron. Dafniso pense konsideris tion, kion ŝi estis dirinta, kaj ne plu sentis la antaŭan fervoron. Li ne kuraĝis postuli pli de ˘loa ol
+Konsilinte tion Licenia foriris al alia parto de la arbaro, daŭre ŝajnigante serĉadi la anseron. Dafniso pense konsideris tion, kion ŝi estis dirinta, kaj ne plu sentis la antaŭan fervoron. Li ne kuraĝis postuli pli de Ĥloa ol
 
 
-kisojn kaj ĉirkaŭbrakojn, volante ke ŝi nek kriu kiel pro malamiko, nek ploru kiel suferanto, nek sangu kiel mor-tigito. ĉar liaj spertoj antaŭ nelonge**2** igis lin timi la sangon: sango ja devenas nur de vundo. Decidinte ĝui nur la kutimajn plezurojn kun ŝi, li eliris el la arbaro. Kiam li venis al la loko kie ŝi sidis plektante violkronon, li mensoge deklaris, ke li tiris la anseron el la ungoj de la aglo. Poste li ĉirkaŭbrakis kaj kisis ŝin, kiel li faris kun Licenia en ilia ĝuado. ĉar tiom estas sendanĝere. ˘loa fiksis la kronon sur lian kapon kaj kisis liajn harojn, kiujn ŝi trovis pli bonodoraj ol violoj. Fine ŝi tiris el sia sako pecon de fruktokuko kaj kelkajn panojn, kiujn ŝi donis al li por manĝi. Dum li manĝadis la panon, ŝi el lia buŝo forprenis pecetojn, bekumante kiel birdido.
+kisojn kaj ĉirkaŭbrakojn, volante ke ŝi nek kriu kiel pro malamiko, nek ploru kiel suferanto, nek sangu kiel mor-tigito. ĉar liaj spertoj antaŭ nelonge**2** igis lin timi la sangon: sango ja devenas nur de vundo. Decidinte ĝui nur la kutimajn plezurojn kun ŝi, li eliris el la arbaro. Kiam li venis al la loko kie ŝi sidis plektante violkronon, li mensoge deklaris, ke li tiris la anseron el la ungoj de la aglo. Poste li ĉirkaŭbrakis kaj kisis ŝin, kiel li faris kun Licenia en ilia ĝuado. ĉar tiom estas sendanĝere. Ĥloa fiksis la kronon sur lian kapon kaj kisis liajn harojn, kiujn ŝi trovis pli bonodoraj ol violoj. Fine ŝi tiris el sia sako pecon de fruktokuko kaj kelkajn panojn, kiujn ŝi donis al li por manĝi. Dum li manĝadis la panon, ŝi el lia buŝo forprenis pecetojn, bekumante kiel birdido.
 
 **Longo**
 
-*(el ”Dafniso kaj ˘loa”)*
+*(el ”Dafniso kaj Ĥloa”)*
 
 *Tradukis Ebbe Vilborg*
 
@@ -151,11 +151,11 @@ Li nomiĝis Drummond, kaj li estis allogaspekta ĝen-tilema speco de persono, in
 
 Li estis alveninta la distrikton el Dio-scias-kie antaŭ tri jaroj je la unua de aŭgusto.
 
-La dometo, kiun li luprenis, nomiĝas Dro˛it, pro la malnova rompiĝinta ponto, kiu traarkas la apudan ri-vereton; kaj tiu nomo, kiel multaj aliaj nomoj en la land-lima regiono, ĝuste pruvas, ke la gaela iam estis parolata tra la tuta Skotlando — kiel en la montaro, tiel ankaŭ en la malaltaĵo.
+La dometo, kiun li luprenis, nomiĝas Droĥit, pro la malnova rompiĝinta ponto, kiu traarkas la apudan ri-vereton; kaj tiu nomo, kiel multaj aliaj nomoj en la land-lima regiono, ĝuste pruvas, ke la gaela iam estis parolata tra la tuta Skotlando — kiel en la montaro, tiel ankaŭ en la malaltaĵo.
 
-Dro˛it troviĝas ne pli ol kvindek metrojn for de la ŝoseo, kiu kondukas suden el Edinburgo ĝis Carter Bar ĉe la angla landlimo. i situas proksimume unu kilometron ekster la vilaĝo, kaj estas verŝajne, kvar kilometrojn malproksime de Ankrum — kaj tio, ĉu ne, estas alia brava gaela nomo.
+Droĥit troviĝas ne pli ol kvindek metrojn for de la ŝoseo, kiu kondukas suden el Edinburgo ĝis Carter Bar ĉe la angla landlimo. i situas proksimume unu kilometron ekster la vilaĝo, kaj estas verŝajne, kvar kilometrojn malproksime de Ankrum — kaj tio, ĉu ne, estas alia brava gaela nomo.
 
-Dro˛it staris neokupita dum longa tempo antaŭ ol Drummond luprenis ĝin; kaj nun, post lia foriro, ŝajnas, ke ĝi staros neokupita poreterne.
+Droĥit staris neokupita dum longa tempo antaŭ ol Drummond luprenis ĝin; kaj nun, post lia foriro, ŝajnas, ke ĝi staros neokupita poreterne.
 
 
 i estas sufiĉe senvalora posedaĵo: malnova ŝtonkon-struita dometo kun griza ardeza tegmento kaj duo de fenestretoj. Al ĝi apartenas proksimume unu akreo da grundo kaj du-tri kadukaj kromkonstruaĵoj, kaj jen ĉio.
@@ -172,20 +172,20 @@ Li vivis sola; almenaŭ, li vivis sola dum la unuaj du jaroj, pli-malpli — kaj
 
 altan, bravaspektan virinon, efektive, sed malmodestan sentaŭgulinon. Kaj ŝi loĝis kun li ĝis ili forlasis kune la lokon, kaj neniu scias, kien ili iris, aŭ kie ili nun estas.
 
-ŝi venis iun tagon en la vilaĝan butikon, aplomba kiel la vivo mem, por aĉeti kelkajn aferojn, kaj ŝi asertis, ke ŝi estas sinjorino Drummond, kaj ke ŝi loĝas ĉe Dro˛it.
+ŝi venis iun tagon en la vilaĝan butikon, aplomba kiel la vivo mem, por aĉeti kelkajn aferojn, kaj ŝi asertis, ke ŝi estas sinjorino Drummond, kaj ke ŝi loĝas ĉe Droĥit.
 
 
 Konsterna estis tiu impertinenteco, ĉar ŝi venis en tiun saman butikon, en la vespero de la ŝtormo; almozpetan-te; kaj poste, per la tripenco, kiun ŝi ricevis de Maljuna Bonŝanca Oliver, ŝi sidis en la apuda taverno Craw kun duonlitro da biero, ekde duono post la sepa ĝis la naŭa horo, je kiu horo Georgo forpelis ŝin. Pluvegis tiam, kaj blovis vento sufiĉe forta por renversi onin, sed kiun alternativon havis Georgo? — la naŭa horo estas la naŭa horo, kaj la leĝo estas la leĝo; kaj, finfine, oni facile konstatis, ke ŝi estas nur virino de la vojoj, speco de cigano, kiu kutimiĝis al la vetero kaj similaĵo. Tamen Georgo estas bonkora junulo, kaj li donis al ŝi buterpanon kun fromaĝo, kaj sespencon, kaj montris al ŝi la ĝustan vojon.
 
-Kaj jen ŝi estis, post kelkaj tagoj, loĝanta ĉe Dro˛it, kaj impertinente diranta, ke ŝi estas la edzino de tiu homo.
+Kaj jen ŝi estis, post kelkaj tagoj, loĝanta ĉe Droĥit, kaj impertinente diranta, ke ŝi estas la edzino de tiu homo.
 
 Kompreneble, loĝante tie, ŝi ne povis fari alie, ĉar ĉiu bone scias, ke en la dometo troviĝas nur unu ĉambro, kiu estas kuirejo kaj litoĉambro kaj ĉio kune.
 
-Estis facile konstati, kio estis okazinta: ŝi forlasis la tavernon de Georgo Craw je la naŭa, kaj ekiris laŭ la edinburga ŝoseo. ŝi certe vidis la lumon de la dometo, kiam ŝi proksimiĝis al Dro˛it, kaj aliris por almozpeti, kaj la homo akceptis ŝin en la domon. Sendube la junulo estis sufiĉe soleca, kaj ŝin ĝojigis la ŝirmado — tia virino ne havus skrupulojn iri al fremdulo por ricevi liton en tia nokto. Sed Drummond estus devinta forsendi ŝin frumatene, antaŭ ol oni ion rimarkus. Tio ne estus estinta tiel malbona; sed restadi tie, kaj veni inter decajn altmo-ralajn homojn kun tia galimatia preteksto, estis senhonte; kaj kulpis li same tiel, kiel ŝi.
+Estis facile konstati, kio estis okazinta: ŝi forlasis la tavernon de Georgo Craw je la naŭa, kaj ekiris laŭ la edinburga ŝoseo. ŝi certe vidis la lumon de la dometo, kiam ŝi proksimiĝis al Droĥit, kaj aliris por almozpeti, kaj la homo akceptis ŝin en la domon. Sendube la junulo estis sufiĉe soleca, kaj ŝin ĝojigis la ŝirmado — tia virino ne havus skrupulojn iri al fremdulo por ricevi liton en tia nokto. Sed Drummond estus devinta forsendi ŝin frumatene, antaŭ ol oni ion rimarkus. Tio ne estus estinta tiel malbona; sed restadi tie, kaj veni inter decajn altmo-ralajn homojn kun tia galimatia preteksto, estis senhonte; kaj kulpis li same tiel, kiel ŝi.
 
 Kiel ili sin aranĝis en tiu unua nokto, aŭ kio precize okazis, neniu povis scii, kompreneble, sed ĉiu povis di-veni. Kaj vere, ŝi estis bravaspekta virino …
 
-Sed jen la vero, kaj jen estas kiel ĝi efektiviĝis: Ekstere la ŝtormo blovadis, kaj la pluvo, kiu la tutan tagon neniam ĉesis, klakadis kontraŭ la fenestrovitrojn, minacante preskaŭ frakasi ilin. Sed en la dometo Dro˛it ĉio estis sufiĉe varmkomforta. En la kameno saltis kaj muĝis granda fajro el karboj kaj verdaĵo, ĵetante sian varmon kaj sian flagrantan lumon ĝis ĉiu angulo kaj niĉo de la unika ĉambrego.
+Sed jen la vero, kaj jen estas kiel ĝi efektiviĝis: Ekstere la ŝtormo blovadis, kaj la pluvo, kiu la tutan tagon neniam ĉesis, klakadis kontraŭ la fenestrovitrojn, minacante preskaŭ frakasi ilin. Sed en la dometo Droĥit ĉio estis sufiĉe varmkomforta. En la kameno saltis kaj muĝis granda fajro el karboj kaj verdaĵo, ĵetante sian varmon kaj sian flagrantan lumon ĝis ĉiu angulo kaj niĉo de la unika ĉambrego.
 
 La fera kaldrono, pendigita super la flamoj, komencis boli kaj kraĉi. Jim Drummond flankentiris ĝin kaj puŝis pli proksimen al la fajro la kuvegon plenan de akvo. De sub la lito li tiris longan stanan bankuvon.
 

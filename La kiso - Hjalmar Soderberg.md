@@ -152,12 +152,8 @@ En la krepusko mi vagis tien kaj reen sur la ferdeko, kun kuspita kolumo kaj la 
 
 Sed resti tie ekstere estis malvarme, kaj pensante ke mi jam sufiĉe frostiĝis, mi iris en la kajuton por fumantoj.
 
-Mi ankoraŭ imagas la interioron* el varmo kaj hejmeco, kiun renkontis mia rigardo kiam mi malfermis la pordon. La lumigita lampo malrapide balanciĝis tien kaj reen de la pla-fono kvazaŭ pendolo. Surtable vaporis kvar viskiaj grogoj; kvar cigaroj ardis, kaj kvar sinjoroj rakontadis fiajn anekdo-
-
+Mi ankoraŭ imagas la interioron* el varmo kaj hejmeco, kiun renkontis mia rigardo kiam mi malfermis la pordon. La lumigita lampo malrapide balanciĝis tien kaj reen de la pla-fono kvazaŭ pendolo. Surtable vaporis kvar viskiaj grogoj; kvar cigaroj ardis, kaj kvar sinjoroj rakontadis fiajn anekdotojn. Mi konis ilin ĉiujn kiel najbarojn ĉe la somera domo; unu direktoro de firmo, unu maljuna pastro, unu aktoro kaj unu komercisto de etaĵoj. Mi ĝentile riverencis kaj sidiĝis en angulo. Mi havis leĝeran impreson ke mia ĉeesto eble povus ŝajni superflua; sed aliflanke neniu povus ja postuli ke mi iru ekstere frostiĝante, kiam estas tiom da spaco en la kajuto.
 *) bildo aŭ imago pri dominterno, hejma vivo k.s.
-
-
-tojn. Mi konis ilin ĉiujn kiel najbarojn ĉe la somera domo; unu direktoro de firmo, unu maljuna pastro, unu aktoro kaj unu komercisto de etaĵoj. Mi ĝentile riverencis kaj sidiĝis en angulo. Mi havis leĝeran impreson ke mia ĉeesto eble povus ŝajni superflua; sed aliflanke neniu povus ja postuli ke mi iru ekstere frostiĝante, kiam estas tiom da spaco en la kajuto.
 
 Krome mi sciis, ke mi povus tute bone kontribui al la distro se necesus.
 
@@ -184,7 +180,7 @@ Kaj mi sentime daŭrigis:
 
 Kvar paroj da surprizitaj okuloj direktiĝis al mi, kaj estiĝis embarasa silento. Mi jam bedaŭris mian subitan kuraĝon.
 
-La direktoro disrompis la glacion de silento per facilanima rido, kiu estis nur malforta e˛o de la tondroj kiujn li eligis antaŭ kelkaj tagoj, kiam la ŝipestro rakontis la anekdoton.
+La direktoro disrompis la glacion de silento per facilanima rido, kiu estis nur malforta eĥo de la tondroj kiujn li eligis antaŭ kelkaj tagoj, kiam la ŝipestro rakontis la anekdoton.
 
 ”Hi-hi — jes, ĝi ne estas malbona...”
 
@@ -290,18 +286,18 @@ La friponeto plenkreskis kaj fariĝis granda trampo. Mi mem venis al la lernejo 
 tiu ĉi afero, mia firma intenco estas ridi pri li kaj diri, ke li estas stulta.
 
 
-LA BOVINOJ DE LA PARO˘ESTRO
+LA BOVINOJ DE LA PAROĤESTRO
 
 (1901)
 
 Dum dek jaroj mi ne vidis mian iaman studamikon, la
 
-pastron Torelius en Lerkila, ĝis ni en iu varma kaj bela somera vespero antaŭ nelonge renkontiĝis sur la trotuaro ekster la hotelo ’Grand’. Ni manĝadis en la sama pensiono en Upsalo, kie mi studis por mi ne memoras kio — probable la prepara — sed li studis por la fina kaj estis tre serioza juna viro, krom sabatvespere. ĉar li havis regulajn kutimojn kaj estis akurata pri ĉio, ankaŭ pri la junula petolado. Li cetere havis bonan kapon, kaj ĉar li krome venis el bona malnova pastra familio kaj havis pli ol unu episkopon, se ne kiel veran onklon, tamen kiel onklon laŭdiran, sekve ĉio okazis al li rapide, tiel ke li jam en sufiĉe juna aĝo posedis sufiĉe bonan pa-ro˛on. ĉio ĉi donis al li plejparte helan kaj harmonian opinion pri la kristanismo, kaj kiam mi nun vidis lin veni renkonte al mi laŭ la rando de la trotuaro kun la brakoj etenditaj, kvazaŭ pasus nura semajno post kiam ni disiĝis ekster Tad-dis, mi laŭ lia mieno povus kredi ke estas sabatvespero, se mi ne scius ke estas vendredo.
+pastron Torelius en Lerkila, ĝis ni en iu varma kaj bela somera vespero antaŭ nelonge renkontiĝis sur la trotuaro ekster la hotelo ’Grand’. Ni manĝadis en la sama pensiono en Upsalo, kie mi studis por mi ne memoras kio — probable la prepara — sed li studis por la fina kaj estis tre serioza juna viro, krom sabatvespere. ĉar li havis regulajn kutimojn kaj estis akurata pri ĉio, ankaŭ pri la junula petolado. Li cetere havis bonan kapon, kaj ĉar li krome venis el bona malnova pastra familio kaj havis pli ol unu episkopon, se ne kiel veran onklon, tamen kiel onklon laŭdiran, sekve ĉio okazis al li rapide, tiel ke li jam en sufiĉe juna aĝo posedis sufiĉe bonan pa-roĥon. ĉio ĉi donis al li plejparte helan kaj harmonian opinion pri la kristanismo, kaj kiam mi nun vidis lin veni renkonte al mi laŭ la rando de la trotuaro kun la brakoj etenditaj, kvazaŭ pasus nura semajno post kiam ni disiĝis ekster Tad-dis, mi laŭ lia mieno povus kredi ke estas sabatvespero, se mi ne scius ke estas vendredo.
 
 Ni sidiĝis ĉe tablo sub la granda sunŝirmilo de la kafejo kaj prezentigis al ni diversajn refreŝigaĵojn. Montriĝis ke pli rapide ol ni efektive atendis, ni atingis la fundon de niaj malnovaj rememoroj el la studado, kaj nia interparolo plejparte tuŝis la hodiaŭon. Mi eksciis, ke li jam estas duafoje edziĝinta, kaj ke lia dua edzeco ŝajnas fariĝi same feliĉa kiel la unua
 
 
-estus, se nia sinjoro tiel volus. Li parolis pri sia agrabla vivo en la kamparo, kiun li ne volus ŝanĝi kontraŭ io en la mondo. Li amis siajn paroąnojn, kaj li ankaŭ supozis, ke ili estimas lin. Ni ankaŭ iomete tanĝis la religiajn movadojn de la nuntempo, kaj mi inter alie demandis, ĉu lin multe ĝenas sek-tuloj en lia paro˛o.
+estus, se nia sinjoro tiel volus. Li parolis pri sia agrabla vivo en la kamparo, kiun li ne volus ŝanĝi kontraŭ io en la mondo. Li amis siajn paroĥnojn, kaj li ankaŭ supozis, ke ili estimas lin. Ni ankaŭ iomete tanĝis la religiajn movadojn de la nuntempo, kaj mi inter alie demandis, ĉu lin multe ĝenas sek-tuloj en lia paroĥo.
 
 ”Vi celas la disidentojn?” li diris. ”Ne, mi tiel ne povas diri.
 
@@ -311,7 +307,7 @@ Nun regas pli paca etoso, kaj kvankam mi ne povas diri ke mi efektive havas pli 
 
 Li interrompis sin kun iomete mistera aspekto, sed mi nenion plu demandis, kaj ni dum minuto silentis. Trotuare an-taŭ ni promenis kelkaj maldikaj jankioj inter grasaj stokhol-manoj, de Strömparterren sonis la lastaj taktoj el la himno de la Habsburga dinastio, ĝi lasis post si strangan kvieton, kaj tra la kvieto penetris blekado de bovino. i venis el unu el la in-sularaj ŝipoj kiuj ĵus albordiĝis ĉe la kajo; baldaŭ poste oni aŭdis la bovinon treti trans la ponteton, venis ankoraŭ unu, kaj oni vidis bienulon preterpasi, trenante la du bovinojn post si per ŝnurego.
 
-”Jen belaj bovinoj”, diris la paroęstro, ”kvankam ne tiel belaj kiel la miaj. Mi havas la plej grasajn kaj belajn en la tuta paro˛o. Sed bovinojn oni devas vidi en verda pejzaĝo por ilmpreni. Troviĝas nenio kion mi pli multe ŝatas ol miajn
+”Jen belaj bovinoj”, diris la paroĥstro, ”kvankam ne tiel belaj kiel la miaj. Mi havas la plej grasajn kaj belajn en la tuta paroĥo. Sed bovinojn oni devas vidi en verda pejzaĝo por ilmpreni. Troviĝas nenio kion mi pli multe ŝatas ol miajn
 
 
 bovinojn, el tio kio estas de tiu ĉi mondo, kompreneble. Cetere ankaŭ tio havas sian...”
@@ -322,7 +318,7 @@ bovinojn, el tio kio estas de tiu ĉi mondo, kompreneble. Cetere ankaŭ tio hava
 
 Jen aŭdu:
 
-Vi eble memoras ke la pasinta somero estis tre varma, precipe antaŭ Sankta Johano. Iutage mi faris promenon ĉirkaŭ mia posedaĵo, kiel kutime. Mi iris laŭ la randoj de la fosaĵoj, meze en la sunradiado, mi iris trans herbejon, kie miaj homoj estis falĉantaj fojnon, kaj venis al paŝtejo kie la bovinoj paŝtiĝis. Vi ne povas imagi kiel belaj ili estis tie inter la betul-trunkoj! Mi gratis al ili la frunton kaj parolis al ili kiel mi kutimas, al Majroza kaj al Somerflora kaj al Blankverta — ĝi estas mia sonorilbovino, ĝi ne havas kornojn kaj estas blanka kiel lakto — kaj al la bovo Herkulo, kiu estas la forto kaj la pieco unuiĝintaj. Troviĝas neniuj pli afablaj brutoj ol bovoj, se oni nur dekomence ne incitas ilin. Mi parolis al ili ĉiuj, kaj ili respondis al mi laŭ kapablo kaj blekis post mi kiam mi forlasis ilin. Mi eĉ parolis kun kredanta tajloro, kiun mi renkontis sur la deklivo, kaj kiu estis granda lumo inter la spiritaj vekitoj* de la paro˛o. Mi eĉ aŭdis diri ke li kutimas ekzorci.
+Vi eble memoras ke la pasinta somero estis tre varma, precipe antaŭ Sankta Johano. Iutage mi faris promenon ĉirkaŭ mia posedaĵo, kiel kutime. Mi iris laŭ la randoj de la fosaĵoj, meze en la sunradiado, mi iris trans herbejon, kie miaj homoj estis falĉantaj fojnon, kaj venis al paŝtejo kie la bovinoj paŝtiĝis. Vi ne povas imagi kiel belaj ili estis tie inter la betul-trunkoj! Mi gratis al ili la frunton kaj parolis al ili kiel mi kutimas, al Majroza kaj al Somerflora kaj al Blankverta — ĝi estas mia sonorilbovino, ĝi ne havas kornojn kaj estas blanka kiel lakto — kaj al la bovo Herkulo, kiu estas la forto kaj la pieco unuiĝintaj. Troviĝas neniuj pli afablaj brutoj ol bovoj, se oni nur dekomence ne incitas ilin. Mi parolis al ili ĉiuj, kaj ili respondis al mi laŭ kapablo kaj blekis post mi kiam mi forlasis ilin. Mi eĉ parolis kun kredanta tajloro, kiun mi renkontis sur la deklivo, kaj kiu estis granda lumo inter la spiritaj vekitoj* de la paroĥo. Mi eĉ aŭdis diri ke li kutimas ekzorci.
 
 Nu, li respondis al mi acide, kompreneble — kaj poste mi venis al la lago. i kuŝis brila kaj kvieta. Mi verdire havas tiun principon neniam bani min antaŭ Sankta Johano; sed nur kelkaj tagoj restis ĝis tiam, kaj mi estis ŝvita kaj varma. Mi ne povis deteni min. Tuj mi seniĝis de la vestoj, saltis en la ak-von kaj naĝis for. Sed estis pli malvarme ol mi atendis, kaj mi
 
@@ -342,11 +338,11 @@ La kutimo faras multon; la arboŝelo ne plu tiel severe frotis mian kompatindan 
 
 La knabinoj revenis el la lago, sed la instruistino hazarde surteriĝis iomete pli fore, kompreneble ĝuste kie kuŝis miaj vestaĵoj. ŝi venas kurante kaj rakontas pri sia trovo: ’Kuŝas vestoj de viro tie for, iu viro banas sin tute apude, sed kie li perdiĝis, li sendube naĝis longe for!’ Ili vestas sin urĝe, ili staras aŭskultante. Nenio aŭdeblas, kaj neniu videblas en la lago.
 
-Espereble li ne dronis, kaj kiu li povas esti? Oni devas pli zorge rigardi la vestaĵojn. La plej juna estas plej kuraĝa, ŝi ŝteliras tien kaj revenas raportante: ’Estas la paroęstro! Imagu se li dronis!’ ’Kiel tiam estos pri lia animo?’ demandas la instruistino. ’Ho, ne zorgu pri la animo’, respondas la plej juna knabino, samtempe kolera kaj plorvoĉa, ’mi lernis ĉe li por la konfirmacio antaŭ tri jaroj, kaj mi tre bone ŝatis lin, kvankam li ne havas la ĝustan kredon. Sed nia sinjoro certe ne estas tiel malica kiel vi!’
+Espereble li ne dronis, kaj kiu li povas esti? Oni devas pli zorge rigardi la vestaĵojn. La plej juna estas plej kuraĝa, ŝi ŝteliras tien kaj revenas raportante: ’Estas la paroĥstro! Imagu se li dronis!’ ’Kiel tiam estos pri lia animo?’ demandas la instruistino. ’Ho, ne zorgu pri la animo’, respondas la plej juna knabino, samtempe kolera kaj plorvoĉa, ’mi lernis ĉe li por la konfirmacio antaŭ tri jaroj, kaj mi tre bone ŝatis lin, kvankam li ne havas la ĝustan kredon. Sed nia sinjoro certe ne estas tiel malica kiel vi!’
 
 Subite ili tuj silentas kaj ekgapas kvazaŭ sorĉitaj supren al la arbo. Poste trivoĉa ŝriko, kaj en la sekvanta momento ili estis kvazaŭ forviŝitaj de vento.
 
-Mi fine venis malsupren el la arbo kaj vestis min. Mi estis relative trankvila. Kaj vi devas konsenti, ke mi verdire ne plu havis multon por perdi. Sendube neniam iu humila servanto de la Sinjoro estis tiel senkulpe en tiel duba situacio! Ne daŭris longe ĝis la tajloro venis al la loko kun du aliaj kredan-toj. Ili ĉiuj tri aspektis sufiĉe malgaje, sed en la okuloj de la tajloro brilis sekreta fajro. Vi povas imagi la kontentecon de tiu fripono je la penso ke li ekzorcos diablon el neniu malpli ol lia leĝa animzorganto, la paroęstro! Mi tamen feliĉe jam vestis min, kaj per tio reakiris tiun dignon, kiu nun povis tre utili al mi. Antaŭ ol la tajloro eĉ povis malfermi la buŝon mi diris al li, ke mi vizitos lin posttagmeze por ĉion klarigi, post kio mi per gesto adiaŭis ilin kaj foriris kun firma teniĝo.
+Mi fine venis malsupren el la arbo kaj vestis min. Mi estis relative trankvila. Kaj vi devas konsenti, ke mi verdire ne plu havis multon por perdi. Sendube neniam iu humila servanto de la Sinjoro estis tiel senkulpe en tiel duba situacio! Ne daŭris longe ĝis la tajloro venis al la loko kun du aliaj kredan-toj. Ili ĉiuj tri aspektis sufiĉe malgaje, sed en la okuloj de la tajloro brilis sekreta fajro. Vi povas imagi la kontentecon de tiu fripono je la penso ke li ekzorcos diablon el neniu malpli ol lia leĝa animzorganto, la paroĥstro! Mi tamen feliĉe jam vestis min, kaj per tio reakiris tiun dignon, kiu nun povis tre utili al mi. Antaŭ ol la tajloro eĉ povis malfermi la buŝon mi diris al li, ke mi vizitos lin posttagmeze por ĉion klarigi, post kio mi per gesto adiaŭis ilin kaj foriris kun firma teniĝo.
 
 Posttagmeze mi feliĉe renkontis unue la knabinon. ŝi staris ĉe arbedo en la ĝardeno manĝante nematurajn grosojn. La patro fakte havis bonan bienon kun ĉarma ĝardeno; li estis benita ankaŭ pri mondaĵoj kaj ŝparadis kaj aĉetis tiun ĉi bienon. Mi klarigis la tuton al ŝi, kaj la aminda infano tuj kredis min. ŝi estis la sola prudenta el ili ĉiuj. Unue ŝi pensis ke mi freneziĝis, ĉar mi nuda grimpis sur arbon; sed nun aŭdante
 
@@ -443,11 +439,8 @@ Denove mi vagis en neĝo. Mi ja intencis hejmeniri. Mi klopodis persvadi min mem
 
 mi iras la plej mallongan vojon. Mi oblikve transiris stratojn kaj turniĝis ĉe anguloj, sed kien ajn mi venis, ŝajnis al mi, ke mi ĵus pasis tie. ĉe stratlampo staris maljunulino etendante sian manon, sed kaŝante la vizaĝon. Mi preterpasis ŝin, sed samtempe instinkte palpis enpoŝe, ĉu mi havas moneron. Mi elpoŝigis arĝentan moneron, sed rigardante ĝin zorge mi trovis, ke ĝi estas malnova kaj trivita kaj ne plu valida. i portas la profilon de tiu reĝo, kiu regis en mia junaĝo, kaj ĉirkaŭ la rando troviĝas lia devizo, duone neniigita de tempo: Bono de l’ frataj popoloj*. Mi longe staris gapante al tiu malnova monero, kaj sentis bezonon plori.
 
-Nu ja, estis tiu epoko... La epoko de ora paco, kiel la hodiaŭaj poetoj ĝin nomis. Poste venis aliaj epokoj. Denove mi vidis antaŭ mi la ruĝan kazernon kaj la krudajn botojn de la fremdaj soldatoj. Kaj miaj infanoj kaj hejmo, kiujn mi ĵus serĉis? Ho, nun mi ĉion memoras. Mi estas maljuna kaj ĉion transvivis, mi ne havas infanojn nek hejmon. Mian filinon mi edukis laŭ miaj ideoj, sed plenkreskinte ŝi enamiĝis al misiis-to, edziniĝis al li kaj malaperis. Kaj mia filo — kiel estas, ĉu li ne volis fariĝi oficiro? Jes, efektive, sed tio tro malplaĉis al mi, kaj krome mi ne havis sufiĉe da mono por tio. Sed li militser-vis, kiam ekflamis la granda milito, kaj mortis pro malsato norde en Laponio. Se li estus oficiro, eble li almenaŭ ne mor-tus pro malsato. Sed ĉio ĉi okazis antaŭlonge, kaj mi ĝin memoras nur obtuze. Mi ĉion transvivis, kaj mi mem estas sonĝo. Kaj mi flustris al mi mem kelkajn vortojn, kiujn mi iam legis sur tombo, kiam mi pratempe en blua printempa vespe-
-
+Nu ja, estis tiu epoko... La epoko de ora paco, kiel la hodiaŭaj poetoj ĝin nomis. Poste venis aliaj epokoj. Denove mi vidis antaŭ mi la ruĝan kazernon kaj la krudajn botojn de la fremdaj soldatoj. Kaj miaj infanoj kaj hejmo, kiujn mi ĵus serĉis? Ho, nun mi ĉion memoras. Mi estas maljuna kaj ĉion transvivis, mi ne havas infanojn nek hejmon. Mian filinon mi edukis laŭ miaj ideoj, sed plenkreskinte ŝi enamiĝis al misiis-to, edziniĝis al li kaj malaperis. Kaj mia filo — kiel estas, ĉu li ne volis fariĝi oficiro? Jes, efektive, sed tio tro malplaĉis al mi, kaj krome mi ne havis sufiĉe da mono por tio. Sed li militser-vis, kiam ekflamis la granda milito, kaj mortis pro malsato norde en Laponio. Se li estus oficiro, eble li almenaŭ ne mor-tus pro malsato. Sed ĉio ĉi okazis antaŭlonge, kaj mi ĝin memoras nur obtuze. Mi ĉion transvivis, kaj mi mem estas sonĝo. Kaj mi flustris al mi mem kelkajn vortojn, kiujn mi iam legis sur tombo, kiam mi pratempe en blua printempa vespeĉar la novelo estas publikigita en 1904, la sonĝo do prezentas imagi-tan estontecon.
 *) Devizo de Oskar II, reĝo de Svedio kaj Norvegio inter 1872 kaj 1905.
-
-ĉar la novelo estas publikigita en 1904, la sonĝo do prezentas imagi-tan estontecon.
 
 
 ro iris sur tombejo kun ŝi, kiun mi tiutempe amis — mi flustris tiujn vortojn re kaj re al mi mem: Alles geht vorüber und wird zum Traum*.

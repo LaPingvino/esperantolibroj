@@ -3,9 +3,7 @@
 
 Rossumaj
 
-Universal-
-
-Robotoj
+UniversalRobotoj
 
 
 R. U. R.
@@ -306,7 +304,7 @@ vualon?
 
 **Helena**
 
-A˛ kompreneble, vi volas vidi — Pardonu!
+Aĥ kompreneble, vi volas vidi — Pardonu!
 
 **Domin**
 
@@ -856,7 +854,7 @@ De ĉi tie, el la uzino.
 
 **Helena**
 
-A˛, ĉu vi naskiĝis ĉi tie?
+Aĥ, ĉu vi naskiĝis ĉi tie?
 
 **Sulla**
 
@@ -1287,7 +1285,7 @@ tiel plu kaj tiel plu.
 
 **Domin**
 
-A˛, gardu Dio! Mi pensas nur, ke … ke ni
+Aĥ, gardu Dio! Mi pensas nur, ke … ke ni
 
 povus paroli pri aliaj aferoj. Ni estas ĉi tie nur kelkaj inter centmiloj da Robotoj, kaj
 
@@ -1453,7 +1451,7 @@ Kial vi pensas?
 
 **Busman**
 
-A˛, gardu Dio, fraŭlino Glory!
+Aĥ, gardu Dio, fraŭlino Glory!
 
 **Helena**
 
@@ -1676,7 +1674,7 @@ terrrure! Kion mi faris?
 
 **Alquist**
 
-A˛, gardu Dio, fraŭlino Glory. Mi petas,
+Aĥ, gardu Dio, fraŭlino Glory. Mi petas,
 
 sidiĝu.
 
@@ -2116,9 +2114,7 @@ komencante de Adamo. Adamo, Adamo!
 
 Vi ne plu manĝos vian panon kun ŝvitanta
 
-vizaĝo; vi ne plu sentos malsaton kaj soifon, laciĝon kaj humiligon; vi revenos paradizon, kie nutris vin la mano de la Sinjoro. Vi estos libera kaj suverena; vi ne ha-
-
-vos alian taskon, alian laboron, alian zorgon, ol pliperfektigi vin mem. Vi estos
+vizaĝo; vi ne plu sentos malsaton kaj soifon, laciĝon kaj humiligon; vi revenos paradizon, kie nutris vin la mano de la Sinjoro. Vi estos libera kaj suverena; vi ne havos alian taskon, alian laboron, alian zorgon, ol pliperfektigi vin mem. Vi estos
 
 estro de la kreaĵo.
 
@@ -2462,7 +2458,7 @@ Tio estas ĉe li la plej bona.
 
 **Helena**
 
-Vi estas — vi estas — a˛ mia Dio!
+Vi estas — vi estas — aĥ mia Dio!
 
 **Domin**
 
@@ -2882,7 +2878,7 @@ Tio ne estas tio. Enigu ree.
 
 **Helena**
 
-A˛, Harry — kial vi portas revolveron ĉe
+Aĥ, Harry — kial vi portas revolveron ĉe
 
 vi?
 
@@ -2997,7 +2993,7 @@ Mia? Harry, ĝi estas **kanona **ŝipo!
 
 **Domin**
 
-ĉu kanona? A˛, kia ideo! Tio estas nur iom
+ĉu kanona? Aĥ, kia ideo! Tio estas nur iom
 
 granda, fortika ŝipo, sciu.
 
@@ -3349,7 +3345,7 @@ Kvazaŭ ĉio estus morta, eĉ la aero —
 
 *silabumas*
 
-”Mi-li-to sur Bal-ka-no”. A˛ Jesuo, ree dia
+”Mi-li-to sur Bal-ka-no”. Aĥ Jesuo, ree dia
 
 puno! Nu tiu milito venos eĉ tien ĉi! ĉu tio
 
@@ -3507,7 +3503,7 @@ kulpa pri tio?
 
 *ŝi rektiĝas sin*
 
-A˛, mi sentas angoron!
+Aĥ, mi sentas angoron!
 
 *ŝi iras maldekstren renkonte al Alquist*
 
@@ -3902,7 +3898,7 @@ Ho, senfrukta floro! Tio estas la ĝusta vorto!
 
 *ŝi haltas ĉe la floroj de Hallemeier*
 
-A˛, floroj, ĉu estas inter vi ankaŭ senfruktaj? Ne, ne! Por kio vi florus poste?
+Aĥ, floroj, ĉu estas inter vi ankaŭ senfruktaj? Ne, ne! Por kio vi florus poste?
 
 *ŝi vokas*
 
@@ -4270,7 +4266,7 @@ sonĝanta, ŝanceliĝa, neviva — Dio mia, kiel
 
 ŝi povas esti bela, se ŝi ne amas? Mi rigardas ŝin kaj mi teruriĝas, kvazaŭ mi estus
 
-kreinta kriplulon. A˛, Helena, Robotino
+kreinta kriplulon. Aĥ, Helena, Robotino
 
 Helena, neniam do cia korpo viviĝos, ci ne
 
@@ -4288,7 +4284,7 @@ Ho silentu!
 
 **D-ro Gall**
 
-Kaj kelkafoje mi pensas: Se ci vekiĝus, Helena, nur por momento, a˛, kiel ci ekkrius
+Kaj kelkafoje mi pensas: Se ci vekiĝus, Helena, nur por momento, aĥ, kiel ci ekkrius
 
 pro teruro! Eble ci mortigus min, kiu kreis
 
@@ -4333,7 +4329,7 @@ Diru tion al mi!
 
 ĉar oni fabrikas Robotojn. ĉar abundas laborfortoj. ĉar la homo estas verdire malmodernaĵo. Estas ja preskaŭ, kvazaŭ — —
 
-e˛!
+eĥ!
 
 **Helena**
 
@@ -4487,7 +4483,7 @@ Senfruktaj floroj, ĉu jes?
 
 *ŝi deŝiradas folietojn kaj flustras*
 
-— A˛, mia Dio, do jes!
+— Aĥ, mia Dio, do jes!
 
 *ŝi forkuras maldekstren*
 
@@ -4776,13 +4772,9 @@ kiam vi alveturis.
 
 **D-ro Gall**
 
-Kaj harprecize post dek jaroj-
-
+Kaj harprecize post dek jarojBrrr haha, tio estas ebriiga kiel ĝojo.
 **Hallemeier **— ree alproksimiĝas ŝipo. Tial —
-
 *li malplenigas Ia glason*
-
-Brrr haha, tio estas ebriiga kiel ĝojo.
 
 **D-ro Gall**
 
@@ -4922,7 +4914,7 @@ Nu, estis varmege al ni sekve de tio, sinjorino Helena.
 
 **Domin**
 
-A˛ ne, infaneto, ĝin mi mendis jam antaŭ
+Aĥ ne, infaneto, ĝin mi mendis jam antaŭ
 
 duonjaro. Nur senintence, por ĉiuj okazoj.
 
@@ -4936,7 +4928,7 @@ Kial jam antaŭ duonjaro —
 
 **Domin**
 
-E˛, oni povis observi iajn signojn, ĉu ne?
+Eĥ, oni povis observi iajn signojn, ĉu ne?
 
 Tio signifas nenion. Sed ĉi tiun semajnon,
 
@@ -5287,7 +5279,7 @@ Tralegu ĉi tion, Domin.
 
 *malfermas la folion*
 
-A˛!
+Aĥ!
 
 **Hallemeier ** *dormeme*
 
@@ -5308,7 +5300,7 @@ La homoj.
 
 **Fabry**
 
-A˛ tiel. Certe. Tio estas … Pardonu, estus
+Aĥ tiel. Certe. Tio estas … Pardonu, estus
 
 rekomendinde, ke ni interkonsiliĝu pri io.
 
@@ -5442,7 +5434,7 @@ estas tiel urĝa.
 
 *li faliĝas en apogseĝon*
 
-Aąmikoj, kiel mi kurlaciĝis!
+Aĥmikoj, kiel mi kurlaciĝis!
 
 **Domin**
 
@@ -5619,7 +5611,7 @@ Mi ne scias. ŝi ekzercas ion novan.
 
 **Alquist**
 
-A˛, ĉu ŝi ekzercas ankoraŭ?
+Aĥ, ĉu ŝi ekzercas ankoraŭ?
 
 *paŭzo*
 
@@ -5806,7 +5798,7 @@ Tio estas Robotoj.
 
 **Busman**
 
-A˛ tiel. Domaĝe, ke mi ne vidas ilin.
+Aĥ tiel. Domaĝe, ke mi ne vidas ilin.
 
 *li eksidas al la tablo kaj malfermas la librojn* **Domin**
 
@@ -6299,7 +6291,7 @@ Helena, ĉu vi? Montru vin! ĉu vi vivas?
 
 *li prenas ŝin en siajn manojn*
 
-Se vi scius, kion mi sonĝis! A˛, estas terure esti morta!
+Se vi scius, kion mi sonĝis! Aĥ, estas terure esti morta!
 
 **Helena**
 
@@ -6571,7 +6563,7 @@ eble plej frue; vi, Domin, vi, Fabry, kaj mi, bravulo Busman.
 
 Vi plaĉas al mi! ĉu vi pensas eble, ke la
 
-estro de fabrikado estas la direktoro? A˛
+estro de fabrikado estas la direktoro? Aĥ
 
 ne, la fabrikadon estras la mendo. La tuta
 
@@ -7018,7 +7010,7 @@ Pro Dio, Harry!
 
 ŝi forbruligis ilin!
 
-*li ekgenuas al la kameno kaj rastas en ĝi* Nenio, nenio ol cindro. — A˛, jen!
+*li ekgenuas al la kameno kaj rastas en ĝi* Nenio, nenio ol cindro. — Aĥ, jen!
 
 *li eltiras bruldifektitan peceton da papero kaj* *legas*
 
@@ -7314,7 +7306,7 @@ Kion intencas Busman? Li restu kun ni!
 
 *paŭzo*
 
-**Hallemeier **U˛, sufoke! Komenciĝas — — —
+**Hallemeier **Uĥ, sufoke! Komenciĝas — — —
 
 **D-ro Gall**
 
@@ -7341,7 +7333,7 @@ Eble. i ŝvebas super ili … kiel vibrado.
 
 *alpaŝas al la fenestro*
 
-A˛ Jesuo … Fabry, tio estas terurega!
+Aĥ Jesuo … Fabry, tio estas terurega!
 
 **Fabry**
 
@@ -7545,7 +7537,7 @@ Ploru, Helena!
 
 *ĉe la fenestro*
 
-Vidu, Busman, neniu reĝo havis pli grandan tombopiramidon ol vi. Duonan miliardon sur la koro. — A˛, tio aspektas ja kvazaŭ plenmano da sekaj folioj sur mortigita
+Vidu, Busman, neniu reĝo havis pli grandan tombopiramidon ol vi. Duonan miliardon sur la koro. — Aĥ, tio aspektas ja kvazaŭ plenmano da sekaj folioj sur mortigita
 
 sciuro, kompatinda Busman!
 
@@ -7926,7 +7918,7 @@ Ree nokto. Se mi povus dormi! Dormi,
 
 sonĝi, vidi homojn. — — Kio, ĉu ankoraŭ
 
-ekzistas steloj? Pro kio ekzistas steloj, se ne ekzistas homoj? Ho, Dio, ĉu ili ne estingiĝis? — Malvarmetigu, a˛ malvarmetigu
+ekzistas steloj? Pro kio ekzistas steloj, se ne ekzistas homoj? Ho, Dio, ĉu ili ne estingiĝis? — Malvarmetigu, aĥ malvarmetigu
 
 mian frunton, maljuna nokto! Dia, ĉarma,
 
@@ -8069,7 +8061,7 @@ For, Robotoj! Ree vi plorpetos min! Ree vi
 
 petos, ke mi trovu al vi la fabrikan sekreton! Kio do, ĉu nun vi bezonas homon, ĉu
 
-nun li helpu al vi? — A˛, helpi! Domin, Fabry, Helena, vi vidas ja, ke mi faras, kion
+nun li helpu al vi? — Aĥ, helpi! Domin, Fabry, Helena, vi vidas ja, ke mi faras, kion
 
 mi povas! Se ne estas homoj, estu almenaŭ
 
@@ -8275,7 +8267,7 @@ vi volas esti homoj!
 
 **Alquist**
 
-A˛, Damon, nenio estas pli fremda al la
+Aĥ, Damon, nenio estas pli fremda al la
 
 homo, ol lia bildo.
 
@@ -8453,11 +8445,11 @@ La vivo pereos.
 
 mondo; eble ili etendas al ni la manojn
 
-plenajn da vivo. A˛, en ili estis tiom da
+plenajn da vivo. Aĥ, en ili estis tiom da
 
 volo vivi! Rigardu, eble ili revenos ankoraŭ; ili estas tiel proksime al ni, ili eble
 
-sieĝas nin; ili penadas trafosi sin al ni kiel en ŝakto. A˛, ĉu mi ne aŭdas ĉiam la
+sieĝas nin; ili penadas trafosi sin al ni kiel en ŝakto. Aĥ, ĉu mi ne aŭdas ĉiam la
 
 voĉojn, kiujn mi amis?
 
@@ -8749,9 +8741,9 @@ tio estas vi. Enverŝu akvon al mi, enverŝu!
 
 *li lavas siajn manojn*
 
-A˛, pura, malvarmiganta akvo! Malvarma
+Aĥ, pura, malvarmiganta akvo! Malvarma
 
-rivereto, kiel vi bonfaras! A˛, miaj manoj,
+rivereto, kiel vi bonfaras! Aĥ, miaj manoj,
 
 
 miaj manoj! ĉu vi naŭzos min ĝis la morto? — Nur enverŝu pli! Pli multe da akvo,
@@ -8806,7 +8798,7 @@ Ne serĉu! ĉio estas vane, vane, vane! Kial
 
 ankoraŭ tagiĝas? Ho — ho — ho, kion volas la nova tago sur la tombejo de la vivo?
 
-ĉesu brili, lumo! Ne aperu plu! — — A˛,
+ĉesu brili, lumo! Ne aperu plu! — — Aĥ,
 
 kiel silente estas, kiel silente estas! Kial vi silentiĝis, amataj voĉoj? Se mi — almenaŭ
 
@@ -8859,7 +8851,7 @@ Ne tuŝu min!
 
 *ŝi faligas epruveton*
 
-A˛, nun mi elverŝis tion!
+Aĥ, nun mi elverŝis tion!
 
 **Primus**
 
@@ -8918,7 +8910,7 @@ Mi ne komprenas.
 
 *ŝi iras al la fenestro*
 
-A˛, Primus, rigardu nur!
+Aĥ, Primus, rigardu nur!
 
 **Primus**
 
@@ -8961,7 +8953,7 @@ Kion vi volas?
 
 **Helena**
 
-ĉu vi aŭdas? Birdoj kantas. A˛, Primus, mi
+ĉu vi aŭdas? Birdoj kantas. Aĥ, Primus, mi
 
 volus esti birdo!
 
@@ -8977,7 +8969,7 @@ strange, mi ne scias, kion signifas tio.
 
 Mi estas kvazaŭ stulteta, mi perdis la kapon, la korpo doloras, la koro, ĉio doloras.
 
-— Kaj kio okazis al mi, a˛, tion mi ne diros
+— Kaj kio okazis al mi, aĥ, tion mi ne diros
 
 al vi! Primus, mi verŝajne estas mortonta!
 
@@ -9030,7 +9022,7 @@ Kio estas tie?
 
 **Helena**
 
-Nenio, dometo kaj ĝardeno. Kaj du hundoj. Se vi vidus, kiel ili lekas miajn manojn, kaj iliaj hundidoj, a˛, Primus, nenio eble
+Nenio, dometo kaj ĝardeno. Kaj du hundoj. Se vi vidus, kiel ili lekas miajn manojn, kaj iliaj hundidoj, aĥ, Primus, nenio eble
 
 estas pli bela! Vi prenas ilin sur la genuojn kaj lulas ilin kaj poste vi jam pensas pri nenio kaj zorgas pri nenio, ĝis la suno estas
 
@@ -9060,7 +9052,7 @@ Kredu al mi, Helena, mi estas pli forta ol
 
 *antaŭ la spegulo*
 
-ĉu efektive mi estas bela? A˛ tiuj terrruraj
+ĉu efektive mi estas bela? Aĥ tiuj terrruraj
 
 haroj, se mi povus ion igi en ilin! Tie en la
 
@@ -9085,7 +9077,7 @@ Primus, ĉu tio estas vi? Venu ĉi tien, por ke ni estu tie unu apud la alia! Je
 
 alian kapon ol mi, aliajn ŝultrojn, alian
 
-buŝon. — A˛, Primus, kial vi evitas min?
+buŝon. — Aĥ, Primus, kial vi evitas min?
 
 Kial mi devas kuradi post vi la tutan tagon? Kaj poste vi diras ankoraŭ, ke mi
 
@@ -9294,7 +9286,7 @@ forta ol ŝi.
 
 *sonorigas*
 
-A˛ Primus, kiel longe estas, kiam mi estis
+Aĥ Primus, kiel longe estas, kiam mi estis
 
 juna homo! Ne timu, al Helena nenio okazos.
 
@@ -9318,7 +9310,7 @@ Venu ĉi tien, knabino, **vidigu vin** al mi! ĉu vi do estas Helena?
 
 Ne timu, ne retiru vin. ĉu vi rememoras
 
-pri sinjorino Domin? A˛, Helena, kiajn harojn ŝi havis! Ne ne, vi ne volas min rigardi. Do kion, knabino, ĉu la sekcejo estas
+pri sinjorino Domin? Aĥ, Helena, kiajn harojn ŝi havis! Ne ne, vi ne volas min rigardi. Do kion, knabino, ĉu la sekcejo estas
 
 ordigita?
 
@@ -9351,7 +9343,7 @@ Primus?
 
 **Alquist**
 
-Nu kompreneble, kio grava? A˛, infano, vi
+Nu kompreneble, kio grava? Aĥ, infano, vi
 
 scipovas plori? Diru, kiom valoras ia Primus?
 
@@ -9496,9 +9488,7 @@ la vivo ne pereos! Kamaradoj, Helena, la
 
 vivo ne pereos! Ree ĝi komenciĝos el amo,
 
-komenciĝos nuda kaj malgranda; ĝi enradikiĝos en dezerto, kaj estos por ĝi nebezonata tio, kion ni faris kaj konstruis, nebezonataj estos la urboj kaj uzinoj, nebe-
-
-zonata nia arto, nebezonataj niaj pensoj,
+komenciĝos nuda kaj malgranda; ĝi enradikiĝos en dezerto, kaj estos por ĝi nebezonata tio, kion ni faris kaj konstruis, nebezonataj estos la urboj kaj uzinoj, nebezonata nia arto, nebezonataj niaj pensoj,
 
 kaj tamen ĝi ne pereos! Nur ni pereis. Disfalos la domoj kaj maŝinoj, disiĝos la sistemoj kaj la nomoj de eminentuloj defalos
 
@@ -9523,7 +9513,7 @@ i ne pereos!
 
 **KAREL ÂAPEK**
 
-La aŭtoro de ĉi tiu dramo estas en la pli nova ĉeą literaturo* verkisto, kiu akiris la plej grandan sukceson en- kaj eksterlande. En siaj dramoj li montras sin ne nur ŝatanta kuraĝan fabladon, spritplenan koncepton kaj utopiajn spekulaciojn, sed li submetas al ili ankaŭ entuziasmigitan idealismon, ardan mondan ideon kaj profundan senteman animon, kiajn ni apenaŭ atendus ĉe nur fantazia kaj kun bravura eleganteco prilaborita temo. Li komplete estras la draman kaj poezian tekni-kojn, li funde konas ĉiujn postulojn de viva sceneja arto, lia verkado havas do ĉiujn ŝancojn por atingi mondan sukceson, kiun li ankaŭ akiris grandmezure.
+La aŭtoro de ĉi tiu dramo estas en la pli nova ĉeĥ literaturo* verkisto, kiu akiris la plej grandan sukceson en- kaj eksterlande. En siaj dramoj li montras sin ne nur ŝatanta kuraĝan fabladon, spritplenan koncepton kaj utopiajn spekulaciojn, sed li submetas al ili ankaŭ entuziasmigitan idealismon, ardan mondan ideon kaj profundan senteman animon, kiajn ni apenaŭ atendus ĉe nur fantazia kaj kun bravura eleganteco prilaborita temo. Li komplete estras la draman kaj poezian tekni-kojn, li funde konas ĉiujn postulojn de viva sceneja arto, lia verkado havas do ĉiujn ŝancojn por atingi mondan sukceson, kiun li ankaŭ akiris grandmezure.
 
 Lia loko en la nova literaturo estas apude de H. G.
 
@@ -9534,16 +9524,16 @@ Chestertonon rememorigas lia akrosenta percepto de ĉiutaga romantiko. Kun ĉi t
 * nova en 1923, kiam ĉi tiu traduko origine aperis
 
 
-vivan spiritan kontakton kaj ili estas tial nova, fruktigan-ta kaj riĉiganta parto de la ĉeą kulturo.
+vivan spiritan kontakton kaj ili estas tial nova, fruktigan-ta kaj riĉiganta parto de la ĉeĥ kulturo.
 
-Lia unua tutvespera teatraĵo, la komedio ”La rabisto”, estas verŝajne la plej bona ĉeą komedio, freŝa arbara idilieto, sur kies fono evoluas romantika aventuro. En la drama prilaboro de la materio jam tiu ĉi ludo montras ĉiujn bonajn ecojn de la pliposta verkado de Âapek: fluan preskaŭ senpreparan dialogon, sentimentan poezion, delikatan pentradon eĉ de la malĉefaj figuroj, bon-humoron kaj spritecon.
+Lia unua tutvespera teatraĵo, la komedio ”La rabisto”, estas verŝajne la plej bona ĉeĥ komedio, freŝa arbara idilieto, sur kies fono evoluas romantika aventuro. En la drama prilaboro de la materio jam tiu ĉi ludo montras ĉiujn bonajn ecojn de la pliposta verkado de Âapek: fluan preskaŭ senpreparan dialogon, sentimentan poezion, delikatan pentradon eĉ de la malĉefaj figuroj, bon-humoron kaj spritecon.
 
 En la utopia dramo ”R.U. R.” la aŭtoro nepre forlasas la vilaĝan motivon kaj intimajn konfliktojn. Allogas lin pli profundaj problemoj, li penas solvi la homarajn de-mandojn de la nuna tempo. Lia kreanta mano konstruis ĉi tie firman dramon de grandioza idea kompono. i estas nur fantazio, sed eĉ la nerealaĵo sonas ĉi tie iel fak-te, ĉar estras ĝin sperte evoluinta logiko kaj profunda homaranismo. Kiel nobla estas la etiko de la teatraĵo, kiel delikate — en majstre grupigitaj scenoj — li lasas fine triumfi Naturon super Mekaniko, kiel netrudeme estas prezentata la simbolo de sociaj problemoj, kiel ho-me estas perceptita la interrilato de tiuj ses viroj al unu sola virino, kiel vastaj, kvankam ankoraŭ nebulplenaj perspektivoj malfermiĝas antaŭ ni en la harmonia finso-no de la teatraĵo! Parolas ĉi tie poeto de penetranta rigardo kaj fidema koro, kies homan partoprenon neas
 
 
 nek intelektaj ludoj nek komplika spekulaciemo de la scena konstruo.
 
-La aŭtoro sukcesis tiamaniere krei miton de la moderna vivo el utopia fabelo. La verko fariĝis fundamenta kreaĵo de la nova ĉeą dramverkado, pri kio la ĉeą teatra arto ĝis tiam vane luktis. i indas reprezenti la ĉeąn teatran kulturon eksterlande.
+La aŭtoro sukcesis tiamaniere krei miton de la moderna vivo el utopia fabelo. La verko fariĝis fundamenta kreaĵo de la nova ĉeĥ dramverkado, pri kio la ĉeĥ teatra arto ĝis tiam vane luktis. i indas reprezenti la ĉeĥn teatran kulturon eksterlande.
 
 Sekvis en la verkado de ĉapek serio de satiraj bildoj:
 
@@ -9585,7 +9575,7 @@ La aŭtoro klarigis la aferon tiel koncize, kiel estis eble.
 
 sklavo *(en la slavaj lingvoj, iom arkaisme)*
 
-***robota, rabota *** laboro *(ekz. slovake, ruse)*, servuta laboro *(ĉeę)*
+***robota, rabota *** laboro *(ekz. slovake, ruse)*, servuta laboro *(ĉeĥ)*
 
 (rim. M. M.)
 

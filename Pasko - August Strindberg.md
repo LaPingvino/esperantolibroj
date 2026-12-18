@@ -2190,9 +2190,7 @@ larmoj. Kaj tiuj paperoj … kun siaj stampoj,
 
 kiuj memorigas pri falsaj monbiletoj aŭ malliberejaj seruroj; kaj la ŝnuroj kaj la ruĝaj sigeloj … ili similas al la kvin vundoj de Jesuo …
 
-kaj la frazoj, kiuj ne havas finon — al la eternaj suferoj … Estas laboro por la Sankta vendredo … Hieraŭ lumis la suno, hieraŭ ni veturis kamparen, en la pensoj … Kristina … ima-
-
-gu, se ni devos resti tie ĉi dum la somero!
+kaj la frazoj, kiuj ne havas finon — al la eternaj suferoj … Estas laboro por la Sankta vendredo … Hieraŭ lumis la suno, hieraŭ ni veturis kamparen, en la pensoj … Kristina … imagu, se ni devos resti tie ĉi dum la somero!
 
 Kristina
 
@@ -2369,7 +2367,7 @@ Elis
 
 Vi estis en la vespera diservo, panjo!
 
-Sinjorino Heyst Jes, estis la urba subparoęstro; kaj mi ne ŝatas lin.
+Sinjorino Heyst Jes, estis la urba subparoĥstro; kaj mi ne ŝatas lin.
 
 Elis
 
@@ -2471,7 +2469,7 @@ Elis
 
 Enrompo? Tie ĉi en la urbo? Kie?
 
-Sinjorino Heyst Laŭdire estis, en la florvendejo en la Monaęja strato. ĉio estis tre stranga. Estis tiel: la
+Sinjorino Heyst Laŭdire estis, en la florvendejo en la Monaĥja strato. ĉio estis tre stranga. Estis tiel: la
 
 vendisto fermis sian butikon por iri al la preĝejo, kie lia filo, … eble estis la filino, estos
 
@@ -2861,7 +2859,7 @@ Hola! … Neniu respondo! … Hola! … Respondas per mia propra voĉo! … Kiu 
 
 Kiel strange! Mi aŭdas miajn proprajn vortojn
 
-kiel e˛on!
+kiel eĥon!
 
 Kristina
 

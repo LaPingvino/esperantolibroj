@@ -17,7 +17,7 @@ BENEDEK
 
 ### ***Historia portreto el milito 1866***
 
-*El la ĉeą tradukis*
+*El la ĉeĥ tradukis*
 
 Rudolf Fridrich
 
@@ -49,7 +49,7 @@ akiri al ĝi valoron per ideo aŭ afero, por kiu li ĝin oferas.
 La roma gladiatoro estis mortanta por rideto de la rigar-danta imperiestro, la unuaj kristanoj brulis pro deziro elverŝi sangon por Kristo, la krucmilitistoj mortadis sur la palestina sablo por Jeruzalemo, la mizere vestitaj sol-dataroj de la revolucia Francujo por libereco, egaleco kaj frateco, kaj nia bohema popola ario trafe karakterizas la deziron de bohema kompatinda simplulo: *my se dáme*
 
 
-*vôichni zabít* *za jenerála*” (ni lasos nin ĉiuj mortigi por la generalo) … Jes, se oni serĉas valoron de la vivo ekster la vivo, oni venas ofte eĉ al tragika komikeco. Kaj alie ne estos: cent milionoj da homoj vivas sur la mondo kaj
+*vŝichni zabít* *za jenerála*” (ni lasos nin ĉiuj mortigi por la generalo) … Jes, se oni serĉas valoron de la vivo ekster la vivo, oni venas ofte eĉ al tragika komikeco. Kaj alie ne estos: cent milionoj da homoj vivas sur la mondo kaj
 
 cent milionoj ne scias, en kio estas valoro de la vivo, serĉante ĝin ie ekstere — cetere, alie ja eĉ ne ekzistus historio de la homaro…
 
@@ -62,7 +62,7 @@ por soldato fenomeno rigardsorĉanta. La soldato povis kredi je dio, sed adori l
 Se tamen oni skribos ĝian historion, ĝuste kun Napoleon finiĝos unu periodo: Li estis la plej granda, sed an-kaŭ la lasta rigardsorĉanta aperaĵo de direktanto de bataloj. Kvazaŭ lia estaĵo disiĝus en apartajn elementojn kaj liaj sekvantoj vivus nur per unu el tiuj elementoj
 
 
-sufiĉanta al ili por la tuta vivo kaj ilia tasko. Alie dirite: Napoleon, kiel ĉiuj grandaj armeestroj, estis la lasta granda improvizanto de bataloj, post li la militado fa-riĝis ekzakta scienco. La epoko de fascinantaj poetoj de mortigado pasis, oni komencis mortigi alimaniere. Radetzky elirinta ĵus el la napoleonaj militoj estis ankoraŭ glora postsono de la pasinta epoko, la prusa Moltke estas tipo de la armeestro novepoka. Soldato-scienculo, preskaŭ matematikisto. Longe antaŭ la proklamo de milito li estas prilaborinta la planon de la tuta nombro da vagonoj sur fervojoj, kiuj direktiĝas al la limo, transpor-tojn de vunditoj, havas precizan priskribon de la tempe-ramento kaj karaktero de la malamikaj generaloj, li det-ale konas la animon kaj disciplinon de la divizioj, brigadoj kaj regimentoj de la malamiko, ĉar li estas palpinta per siaj palpiloj, bone pagataj spionoj, la tutan landon de la kontraŭulo de la kortego en la monarą restadejo ĝis la lasta malgrava garnizono — per unu vorto li estas ma-tematike preparita kaj sur marĝeno de sia plano li tro-vas respondon al ĉiuj eventualoj. Nenia improvizio, nenia poeziado — ĉio estas scienco, cifero kaj linio.
+sufiĉanta al ili por la tuta vivo kaj ilia tasko. Alie dirite: Napoleon, kiel ĉiuj grandaj armeestroj, estis la lasta granda improvizanto de bataloj, post li la militado fa-riĝis ekzakta scienco. La epoko de fascinantaj poetoj de mortigado pasis, oni komencis mortigi alimaniere. Radetzky elirinta ĵus el la napoleonaj militoj estis ankoraŭ glora postsono de la pasinta epoko, la prusa Moltke estas tipo de la armeestro novepoka. Soldato-scienculo, preskaŭ matematikisto. Longe antaŭ la proklamo de milito li estas prilaborinta la planon de la tuta nombro da vagonoj sur fervojoj, kiuj direktiĝas al la limo, transpor-tojn de vunditoj, havas precizan priskribon de la tempe-ramento kaj karaktero de la malamikaj generaloj, li det-ale konas la animon kaj disciplinon de la divizioj, brigadoj kaj regimentoj de la malamiko, ĉar li estas palpinta per siaj palpiloj, bone pagataj spionoj, la tutan landon de la kontraŭulo de la kortego en la monarĥ restadejo ĝis la lasta malgrava garnizono — per unu vorto li estas ma-tematike preparita kaj sur marĝeno de sia plano li tro-vas respondon al ĉiuj eventualoj. Nenia improvizio, nenia poeziado — ĉio estas scienco, cifero kaj linio.
 
 Rigardsorĉanta aperaĵo por soldatoj li absotute ne
 
@@ -103,7 +103,7 @@ La nomada soldata vivo estas praktika lernejo de oficiro. Per pilgrimado el unu 
 
 unufoje interparolis kun tia pli aĝa soldato, al kiu la naturo donis malfermitajn okulojn kaj orelojn, certe
 
-jesos al mi, ke tia soldata nomado tra la monar˛io estas la plej bona lernejo de la vivo, lernejo, kiun povas envii al li ĉiu civilulo. El Capua Benedek estis translokita al Graz, poste al Verona, al Milano, de tie al Lwów, kie li fariĝis adjutanto de la komandanta generalo, maljuna, parolema kaj oportuna sinjoro, de kiu li estis ne nur la dekstra mano, sed ankaŭ la kapo. Kaj tie li konatiĝis kun juna, sprita, klera, filigrana vidvino Julia von Woyna, li enamiĝis kaj edziĝis.
+jesos al mi, ke tia soldata nomado tra la monarĥio estas la plej bona lernejo de la vivo, lernejo, kiun povas envii al li ĉiu civilulo. El Capua Benedek estis translokita al Graz, poste al Verona, al Milano, de tie al Lwów, kie li fariĝis adjutanto de la komandanta generalo, maljuna, parolema kaj oportuna sinjoro, de kiu li estis ne nur la dekstra mano, sed ankaŭ la kapo. Kaj tie li konatiĝis kun juna, sprita, klera, filigrana vidvino Julia von Woyna, li enamiĝis kaj edziĝis.
 
 Tiu edziĝo alportis al li la nuran kaj daŭran feliĉon en
 
@@ -126,7 +126,7 @@ Tio estis la venko apud Gdow; la nomo de tiu urbo
 
 revenis en la vivon de Benedek ankoraŭ unufoje.
 
-La ar˛iduko Ferdinand, tiama galicia landestro kaj komandanta generalo, trovis, ke Benedek estas meritinta ordenon de Maria Theresia, la plej altan revon kaj lastan deziron de ĉiuj aŭstriaj soldatoj. Benedek petis do tiun ordenon, kiel estas ordonite per statutoj. Sed Aŭstrio de Metternich ne volis konfesi al Eŭropo, ke en Galicio estis malpacoj, kaj eĉ tiel gravaj malpacoj, ke iu povus akiri en ili ordenon de Maria Theresia. Tial la kortega militkonsilantaro aljuĝis al Benedek komandoran krucon de Leopold, sed eĉ tiu ŝajnis al la kanceliero Metternich tro krianta distingo, do li malaltigis ĝin al kavalira kruco de la sama ordeno.
+La arĥiduko Ferdinand, tiama galicia landestro kaj komandanta generalo, trovis, ke Benedek estas meritinta ordenon de Maria Theresia, la plej altan revon kaj lastan deziron de ĉiuj aŭstriaj soldatoj. Benedek petis do tiun ordenon, kiel estas ordonite per statutoj. Sed Aŭstrio de Metternich ne volis konfesi al Eŭropo, ke en Galicio estis malpacoj, kaj eĉ tiel gravaj malpacoj, ke iu povus akiri en ili ordenon de Maria Theresia. Tial la kortega militkonsilantaro aljuĝis al Benedek komandoran krucon de Leopold, sed eĉ tiu ŝajnis al la kanceliero Metternich tro krianta distingo, do li malaltigis ĝin al kavalira kruco de la sama ordeno.
 
 Kaj tiam okazis io eksterordinara en Aŭstrio. Benedek, kiam la ordeno alvenis, ĝin rifuzis. La generalo, kiu devis ĝin al li alpingli, tute konsternite sciigis ĉi tiun agon en Vieno. Kaj en Vieno — tio estis la antaŭmarta Aŭstrio
 
@@ -172,7 +172,7 @@ Ankaŭ Hungario bolis. Kamarado de Benedek, kolonelo Meszaros, estis nomita en k
 
 ke li povas akcepti tiun postenon kaj ke estus dezirinde, ke li ĝin akceptu. Sed samtempe sekrete oni konigis al li, ke plej bone estus, se li ne akceptus. Benedek do malakceptis. La malfeliĉulo Meszaros, kiu poste hazarde troviĝis en revolucio ne sciante kiamaniere, mortis post jaroj kiel ekzilulo en Anglujo — sorto, kiu certege estus renkontinta ankaŭ Benedekon, kaj se ne tiu, ankoraŭ ia pli malbona.
 
-En la jaro 1849 rekomenciĝis laboro en Italujo. En batalo apud Mortara, en divizio de ar˛iduko Albrecht li ree laboris kun vervo kaj entuziasmo — poste vespere li pe-netris en la urbon Mortara kaj vidante, ke li troviĝis en la centro de malamika armeo multe pli nombra, li ne
+En la jaro 1849 rekomenciĝis laboro en Italujo. En batalo apud Mortara, en divizio de arĥiduko Albrecht li ree laboris kun vervo kaj entuziasmo — poste vespere li pe-netris en la urbon Mortara kaj vidante, ke li troviĝis en la centro de malamika armeo multe pli nombra, li ne
 
 perdis la prudenton kaj minacordonis al ĝi — formeti la
 
@@ -181,7 +181,7 @@ armilojn. Kaj la surprizitaj Italoj obeis. Nun Benedek estis adorita heroo de la
 
 Du tagojn post tio estis la batalo apud Novara, batalo, kiu estis epilogo de la tuta militiro kaj kostis la tronon al Carlo Alberto. Benedek skribas pri ĝi, ke ”lia feliĉo similas al fabelo.” Li havas dekok vunditajn oficirojn en sia regimento, du kugloj traflugis lian mantelon, kartoĉa pafaĵo forŝiris pecon de lia pantalono. Se li ne havus la ordenon de Maria Theresia, nun li devus ĝin ricevi.
 
-Ar˛iduko Albrecht donis al li sabron, kiun estis havinta lia patro, ar˛iduko Karlo, en batalo apud Aspern kaj petis ŝanĝe la sabron de Benedek. Ambaŭ viroj ligis sin tiam per amikeco.
+Arĥiduko Albrecht donis al li sabron, kiun estis havinta lia patro, arĥiduko Karlo, en batalo apud Aspern kaj petis ŝanĝe la sabron de Benedek. Ambaŭ viroj ligis sin tiam per amikeco.
 
 Kun generala grado Benedek foriris de la itala batale-jo. Krom la maljuna marŝalo Aŭstrio ne havis soldaton pli popularan super li.
 
@@ -290,11 +290,11 @@ En oni vokis Benedekon en Vienon, al
 
 gravaj militistaj konferencoj. Milito en nordo kaj
 
-sudo de la monar˛io pendis en aero. Kaj tie la generalo eksciis por sia plej granda mirego, ke li estas elektita komandanto de la armeo norda, ke li devas batali kontraŭ la Prusoj. La plej terura tago de lia vivo proksimiĝadis, kaj al li estis konfidota tia rolo en okazontaĵoj!
+sudo de la monarĥio pendis en aero. Kaj tie la generalo eksciis por sia plej granda mirego, ke li estas elektita komandanto de la armeo norda, ke li devas batali kontraŭ la Prusoj. La plej terura tago de lia vivo proksimiĝadis, kaj al li estis konfidota tia rolo en okazontaĵoj!
 
 Li malakceptis ĝin. Li klarigis al la imperiestro, ke li ne posedas sufiĉajn strategiajn konojn, ke li neniam tro okupiĝis pri milita teorio, ke li ne scias konduki kvaron-milionan armeon da homoj, kaj, kio koncernas la nordan batalejon, ke li ne konas Bohemujon, eĉ ne scias, kie Elbo fluas. En la malvastaj italaj rilatoj li ĉion memfidas: tie li konas ĉiun arbon, ĉiun ŝtonon, kaj promesas al la imperiestro sukcesan defendon de la Venecia lando. En la nordo li garantias nenion.
 
-La situacio de la imperiestro estis grava. Liaj konsilan-toj kaj aliancanoj el la regno volis havi Benedekon komandanto en la nordo ĉiukondiĉe, li estis la plej populara aŭstria generalo, havis la fidon de soldatoj kaj oficiroj — ne nomi lin signifis en okazo de malvenko amason da pravigitaj riproĉoj kaj eble ankoraŭ pli malbo-najn aferojn. La dua eminenta aŭstria soldato, marŝalo ar˛iduko Albrecht, estis populara nek en la armeo nek inter la loĝantaro, nek ĉe la germanaj aliancanoj. Li havis ja malĝojan reputacion el la revolucio en Vieno 1848
+La situacio de la imperiestro estis grava. Liaj konsilan-toj kaj aliancanoj el la regno volis havi Benedekon komandanto en la nordo ĉiukondiĉe, li estis la plej populara aŭstria generalo, havis la fidon de soldatoj kaj oficiroj — ne nomi lin signifis en okazo de malvenko amason da pravigitaj riproĉoj kaj eble ankoraŭ pli malbo-najn aferojn. La dua eminenta aŭstria soldato, marŝalo arĥiduko Albrecht, estis populara nek en la armeo nek inter la loĝantaro, nek ĉe la germanaj aliancanoj. Li havis ja malĝojan reputacion el la revolucio en Vieno 1848
 
 kaj el la kruda provincestrado en Hungario en j. 1860…
 
@@ -302,7 +302,7 @@ Nomi imperiestran princon kiel komandanton de la armeo povis esti fatala en okaz
 
 impreson eĉ en Hungario — li estas ja denaske Hungariano…
 
-Dufoje traktis la ar˛iduko Albrecht kun Benedek, dufoje rifuzis la generalo ankaŭ al li, kiel antaŭ tio al la imperiestro, decide kaj klare, kaj pretigis sin reveni al Verona. Sed en la nokto antaŭ sia forveturo li estis vekita kaj petita de la imperiestra adjutanto grafo Creneville pri lasta interparolo. La adjutanto komunikis al la generalo la sciigon de la imperiestra sinjoro; ke la monar˛o pre-nus sur sin gravan respondecon, se kontraŭ voĉo de la publika opinio li nomus alian generalon komandanto!
+Dufoje traktis la arĥiduko Albrecht kun Benedek, dufoje rifuzis la generalo ankaŭ al li, kiel antaŭ tio al la imperiestro, decide kaj klare, kaj pretigis sin reveni al Verona. Sed en la nokto antaŭ sia forveturo li estis vekita kaj petita de la imperiestra adjutanto grafo Creneville pri lasta interparolo. La adjutanto komunikis al la generalo la sciigon de la imperiestra sinjoro; ke la monarĥo pre-nus sur sin gravan respondecon, se kontraŭ voĉo de la publika opinio li nomus alian generalon komandanto!
 
 Se tiu estus venkita, la imperiestro estus kulpa de tiu malfeliĉo kaj restus al li nenio alia ol abdiki la tronon. Ke sekve en la mano de Benedek estas la sorto de la imperiestro.
 
@@ -323,7 +323,7 @@ estis la komenco de mia malfeliĉo,” li tiam alskribis sur tiun leteron.
 Ankoraŭ unu rimedon li ekprenis en sia malbona situacio: li postulis, ke oni donu al li kiel komandanton de ĉefa stabo la eminentan teoriiston kaj strategiiston John, kiu estis servanta sub li ĝis tiam en Italujo. Sed ĝuste tiun ili ne donis al li dirante, ke estas necese, ke li restu
 
 
-en Italujo ĉe la ar˛iduko Albrecht kaj anstataŭ tiu oni sendis al li konsilanton de Albrecht Krismaniâon kaj aldonis Heniksteinon. Krismaniâ sciis meti en bonegan
+en Italujo ĉe la arĥiduko Albrecht kaj anstataŭ tiu oni sendis al li konsilanton de Albrecht Krismaniâon kaj aldonis Heniksteinon. Krismaniâ sciis meti en bonegan
 
 stilon siajn raportojn kaj planojn — liaj konaĵoj estis ba-zitaj sur la militiroj de Fridrich II., la taktiko kaj strate-gio de la napoleonaj militoj ankoraŭ ne ekzistis por li; Henikstein estis homo tre sprita, kiu sciis ekvidi la mal-fortecojn de homo granda kaj malgranda kaj moki pri ili.
 
@@ -345,17 +345,15 @@ parto kaj donis ordonon por marŝi kontraŭ la armeon de Fridrich Karl, kiu star
 
 ”Mi esperas, ke mi tamen venkos ilin,” diris Benedek
 
-al sia stabo. Li flaris pulvon, kaj la e˛o de liaj junaj jaroj evidente aŭdiĝis en lia animo …
+al sia stabo. Li flaris pulvon, kaj la eĥo de liaj junaj jaroj evidente aŭdiĝis en lia animo …
 
 Sed Krismaniâ opiniis, ke la ĉefa principo de la mili-to estas havi siajn fortojn kune, ke do estas necese atendi en Josefov, ĝis estos almarŝintaj ankoraŭ la ceteraj aŭstriaj taĉmentegoj — kaj Benedek, kiu havis pian respek-ton por ĉio, kio nur odoris doktrine, cedis. Jen estis la plej granda eraro de la tuta militiro. Nesufiĉaj korpusoj, lokumitaj kontraŭ la prusaj armeoj penetrantaj en Bohemujon, sub komando de nekapablaj kaj neobeemaj
 
 estroj, estis venkataj en ĉiuj flankoj. La Saksoj kaj la malfeliĉega Clam-Gallas — post batalo apud Magenta oni
 
-donis al li komandantecon en Bohemujo — estis venkitaj de princo Fridrich Karl, Rammingon venkis Steinmetz kaj la ar˛iduko Leopold, kiu komencis la batalon malgraŭ la klara malpermeso de la komandanto, perdis
+donis al li komandantecon en Bohemujo — estis venkitaj de princo Fridrich Karl, Rammingon venkis Steinmetz kaj la arĥiduko Leopold, kiu komencis la batalon malgraŭ la klara malpermeso de la komandanto, perdis
 
-apud la rivero Upa en kelkaj horoj 5000 homojn. Clam-
-
-Gallas estis tuj vokita al Vieno kaj al ar˛iduko Leopold oni donis subitan forpermeson ”pro malsano”. Kiel estro de la ĉefa stabo estis nomita Baumgartner.
+apud la rivero Upa en kelkaj horoj 5000 homojn. ClamGallas estis tuj vokita al Vieno kaj al arĥiduko Leopold oni donis subitan forpermeson ”pro malsano”. Kiel estro de la ĉefa stabo estis nomita Baumgartner.
 
 Kaj la kompatinda supera komandanto vidis, ke li estas venkita ne estinte en batalo. Li donis ordonon retiriĝi al Kralové Hradec (Königgraetz).
 
@@ -379,9 +377,9 @@ La aŭstria infanterio forkuradis. La artilerio kaj kavalerio ŝirmis ĝian reti
 
 Vespere je la 10-a horo li telegrafis al la imperiestro el Holice, ke la antaŭvidita kaj anoncita katastrofo okazis kaj ke la venkita armeo retiriĝas al Olomouc.
 
-Kaj la 11-an de julio oni komunikis al li, ke ar˛iduko Albrecht prenis sur sin la komandon de armeo …
+Kaj la 11-an de julio oni komunikis al li, ke arĥiduko Albrecht prenis sur sin la komandon de armeo …
 
-Ar˛iduko Albrecht, venkinto apud Custozza. Kun helpo de John li venkis la Italojn, la imperiestro cedis la Venecian provincon al Napoleon III., kiu ĝin donis al Italujo kaj la triumfanta armeo revenis el la sudo al la mal-gaja nordo. Ar˛iduko Albrecht donis ordonon, ke la
+Arĥiduko Albrecht, venkinto apud Custozza. Kun helpo de John li venkis la Italojn, la imperiestro cedis la Venecian provincon al Napoleon III., kiu ĝin donis al Italujo kaj la triumfanta armeo revenis el la sudo al la mal-gaja nordo. Arĥiduko Albrecht donis ordonon, ke la
 
 venkita armeo retiriĝu al Vieno.
 
@@ -394,18 +392,18 @@ Antaŭ ol Benedek akceptis la komandon de la nord
 
 a
 
-armeo, li kondiĉis, ke al neniu, krom la imperiestro, li estos respondeca pro la direktado de la milito, kia ajn estu ĝia rezulto. Tion oni al li certe promesis. Sed jen, li estis vokita antaŭ esploran komisionon, kiu stilformis serion da demandoj koncernantaj la tutan direktadon de la milito kaj precipe la batalon apud Kralové Hradec. Ti-ujn demandojn estis dissendinta en speciala cirkulero ar˛iduko Albrecht ankaŭ al ĉiuj subkomandantoj de Benedek por kritiki. La vivega edzino de la submarŝalo furiozis kaj volis, ke lia edzo parolu, ke li ĉion diru, ke li montru la dokumentojn. Sed la maljuna soldato fidis al la imperiestra promeso kaj kredis, ke lia soldata honoro estos al li konservita, okazu kio ajn. Obeeme li iris antaŭ la esploran komisionon konsistantan el kelkaj treege
+armeo, li kondiĉis, ke al neniu, krom la imperiestro, li estos respondeca pro la direktado de la milito, kia ajn estu ĝia rezulto. Tion oni al li certe promesis. Sed jen, li estis vokita antaŭ esploran komisionon, kiu stilformis serion da demandoj koncernantaj la tutan direktadon de la milito kaj precipe la batalon apud Kralové Hradec. Ti-ujn demandojn estis dissendinta en speciala cirkulero arĥiduko Albrecht ankaŭ al ĉiuj subkomandantoj de Benedek por kritiki. La vivega edzino de la submarŝalo furiozis kaj volis, ke lia edzo parolu, ke li ĉion diru, ke li montru la dokumentojn. Sed la maljuna soldato fidis al la imperiestra promeso kaj kredis, ke lia soldata honoro estos al li konservita, okazu kio ajn. Obeeme li iris antaŭ la esploran komisionon konsistantan el kelkaj treege
 
 
 maljunaj kaj tute sensignifaj generaloj, kunmetinte bra-kojn sur brusto staris antaŭ ili, respondis per frazoj kiel eble plej mallongaj, nur al demandoj plej necesaj kaj prenis sur sin la respondecon pri la tuta militiro. Sur sin nur. ĉar ankaŭ Henikstein, Krismaniâ kaj Clam-Gallas
 
 staris antaŭ la sama komisiono.
 
-Clam-Gallas, grafo kaj edzo de unu el la unuaj belulinoj en la monarą restadejo, kiu devenis el la familio de Dietrichstein, estis trovita de la komisiono tute sen-kulpa, propramana letero de la imperiestro dankis lin pro la fidela servado kaj la generalo revenis al aktiva servado en eminentan oficon.
+Clam-Gallas, grafo kaj edzo de unu el la unuaj belulinoj en la monarĥ restadejo, kiu devenis el la familio de Dietrichstein, estis trovita de la komisiono tute sen-kulpa, propramana letero de la imperiestro dankis lin pro la fidela servado kaj la generalo revenis al aktiva servado en eminentan oficon.
 
 Henikstein, Krismaniâ kaj Benedek estis trovitaj kulpaj, la militista juĝa senato pravigis la decidon, restis nur eldiri kondamnon — sed tio ne okazis; laŭ la imperiestra ordono la plua procedo estis ĉesigita.
 
-Ankaŭ la ar˛iduko Leopold resaniĝis kaj sen iu malhelpo reprenis la komandon super sia estinta armea korpuso.
+Ankaŭ la arĥiduko Leopold resaniĝis kaj sen iu malhelpo reprenis la komandon super sia estinta armea korpuso.
 
 Benedek foriris al Pensionopolon de la aŭstriaj soldatoj, al Graz. En seka stilo oni sciigis al li, ke li estas eksigita en pension. Kvardekkvar jarojn li estis servinta. Li foriris tien kun la tuta pezo de sia malfeliĉo, sed nerom-pite, lia soldata honoro estis ja en zorgemaj manoj kaj li kredis, ke venos tago, kiam ĉio estos klara. Unu afero doloris lin: ke la imperiestro lin ankoraŭ ne alvokis por
 
@@ -416,16 +414,16 @@ Malordoj de multaj jardekoj, malseriozeco, malzorgeco, putriĝanta sistemo kaj �
 
 Fine okazis io.
 
-La 19-an de novembro alveturis subite al Graz ar˛iduko Albrecht. Kortuŝa estis la renkonto de ambaŭ malnovaj amikoj, du armeestroj, la feliĉa kaj la malfeliĉa el du militiroj de tiu jaro. Kaj la feliĉa postulis ankoraŭ unu oferon. Ke Benedek silentu pri ĉio, kio okazis inter li kaj la monar˛o antaŭ la milito, ke li ne diru eĉ vorton el tio, kio estis traktata inter ili, ambaŭ armeestroj, ke li neniam donu ian klarigon, pravigon, malkaŝon nek skribe
+La 19-an de novembro alveturis subite al Graz arĥiduko Albrecht. Kortuŝa estis la renkonto de ambaŭ malnovaj amikoj, du armeestroj, la feliĉa kaj la malfeliĉa el du militiroj de tiu jaro. Kaj la feliĉa postulis ankoraŭ unu oferon. Ke Benedek silentu pri ĉio, kio okazis inter li kaj la monarĥo antaŭ la milito, ke li ne diru eĉ vorton el tio, kio estis traktata inter ili, ambaŭ armeestroj, ke li neniam donu ian klarigon, pravigon, malkaŝon nek skribe
 
 nek buŝe — kaj Benedek promesis silenti ne nur per sia
 
 
 honora sed ankaŭ subskribita vorto kaj per dokumento
 
-datumita en la sama tago, kiu poste estis almetita al la sekretaj skribaĵoj pri la milito en 1866. La ar˛iduko forveturis kaj ambaŭ amikoj estas vidintaj sin la lastan fojon en sia vivo.
+datumita en la sama tago, kiu poste estis almetita al la sekretaj skribaĵoj pri la milito en 1866. La arĥiduko forveturis kaj ambaŭ amikoj estas vidintaj sin la lastan fojon en sia vivo.
 
-Kiam mortis la generalo John, estro de la ĉefa stabo el la batalo apud Custozza 1866, ar˛iduko Albrecht elpe-tis la tutan korespondon kaj ĉiujn skribajn registrojn de la mortinto, kaj tiel okazis, ke la familio ne ricevis eĉ la privatajn leterojn. La marŝalo, kiu skrupule zorgis, ke lia bildo en la historio estu plej brilanta, evidente timis, ke iam povus aperi diversaj cirkonstancoj kaj ke li minimu-me devus partigi la gloron de la triumfo kun iu alia. Similan pentradon li preferis prudente malebligi, dum
+Kiam mortis la generalo John, estro de la ĉefa stabo el la batalo apud Custozza 1866, arĥiduko Albrecht elpe-tis la tutan korespondon kaj ĉiujn skribajn registrojn de la mortinto, kaj tiel okazis, ke la familio ne ricevis eĉ la privatajn leterojn. La marŝalo, kiu skrupule zorgis, ke lia bildo en la historio estu plej brilanta, evidente timis, ke iam povus aperi diversaj cirkonstancoj kaj ke li minimu-me devus partigi la gloron de la triumfo kun iu alia. Similan pentradon li preferis prudente malebligi, dum
 
 tempo estis.
 
@@ -442,9 +440,9 @@ Subite la okan de decembro de la sama jaro la gazeto *Wiener Zeitung* publikis t
 
 montrita kiel kulpanto de la malfeliĉa rezulto de la tuta militiro. ”Henikstein kaj Krismaniâ faris ĉion, kion ili povis, sed la ĉefa komandanto meritas punon pro ĉio,
 
-kio okazis. Perdo de konfido de lia plej alta imperiestra sinjoro, detruo de lia soldata reputacio ĉe samtempuloj kaj en la estonteco, ekkono de la senfina malfeliĉo kiu sub lia komando trafis la armeon kaj la tutan monar˛ion, devas cetere por viro tiel honorema kaj fiera, kiel Benedek ĉiam aperis, esti puno pli grava ol tiu, kiu lin povus trafi en plua juĝeja procedo.” En simila tono la tuta artikolo daŭriĝas.
+kio okazis. Perdo de konfido de lia plej alta imperiestra sinjoro, detruo de lia soldata reputacio ĉe samtempuloj kaj en la estonteco, ekkono de la senfina malfeliĉo kiu sub lia komando trafis la armeon kaj la tutan monarĥion, devas cetere por viro tiel honorema kaj fiera, kiel Benedek ĉiam aperis, esti puno pli grava ol tiu, kiu lin povus trafi en plua juĝeja procedo.” En simila tono la tuta artikolo daŭriĝas.
 
-Kaj post ĉi tiu ekfrapo la ĵurnaloj de la tuta monar˛io komencis. Satiro kaj humoro per vorto kaj bildo subte-nis la aferon. Benedek en momento fariĝis unu el la plej malsaĝaj, mokindaj kaj malseriozaj figuroj de la tuta monar˛io. Al la strata amaso, kiu post la milito en Vieno kriis al la imperiestra kaleŝego: *Abdanken! * (Abdiki!) oni devis ĵeti viktimon. Kaj ju pli glora ĝi estis, des pli efika ĝi devis esti. La amaso ĵetis sin sur ĝin, disŝiradis
+Kaj post ĉi tiu ekfrapo la ĵurnaloj de la tuta monarĥio komencis. Satiro kaj humoro per vorto kaj bildo subte-nis la aferon. Benedek en momento fariĝis unu el la plej malsaĝaj, mokindaj kaj malseriozaj figuroj de la tuta monarĥio. Al la strata amaso, kiu post la milito en Vieno kriis al la imperiestra kaleŝego: *Abdanken! * (Abdiki!) oni devis ĵeti viktimon. Kaj ju pli glora ĝi estis, des pli efika ĝi devis esti. La amaso ĵetis sin sur ĝin, disŝiradis
 
 ĝin, kriegadis pro la plezuro posedi ĝin kaj ĉesis pensi pluen. i estis kontenta.
 
@@ -463,18 +461,18 @@ Nur siajn amikojn Albrecht kaj John li ne povis pardoni. Ili ambaŭ estis inicia
 
 Kaj ne nur li mem silentis, eĉ al la aliaj li ordonis silenti. Lia intima amiko Müller, lia adjutanto el jaro 1866, ĉeestis, kiam Benedek bruligadis siajn paperojn. Müller konis ilin kaj sciis pri ĉio — post la morto de Benedek li diris, ke li devis konservi almenaŭ unu dokumenton. ĉar Benedek bruligis eĉ tion, kio estis skribita per la propra mano de lia plej alta soldata estro. Tiu Müller ankaŭ post morto de Benedek redonis al marŝalo Albrecht la
 
-sabron de ar˛iduko Karlo. Kiam la marŝalo volis ĝin lasi
+sabron de arĥiduko Karlo. Kiam la marŝalo volis ĝin lasi
 
 
 al li memore, li modeste rifuzis kun vortoj, ke ”tiu sabro neniam plu povas esti portata de soldato pli brava ol Benedek estis.” Kaj tiu Müller ankaŭ silentis kiel tombo
 
-— cetere la ar˛iduko Albrecht alvokis lin al sia servo kaj gardis lin serion da jaroj.
+— cetere la arĥiduko Albrecht alvokis lin al sia servo kaj gardis lin serion da jaroj.
 
 Post iu tempo revenis en la animon de Benedek ia
 
 malvarma kvieto. Li eliris promeni, rekomencis legi ĵur-nalojn, iris ĉasi, iafoje haltigis iun konatan oficiron kaj komencis interparolon kun li.
 
-Oni eĉ atingis ian alproksimiĝon kun la ar˛iduko Albrecht. La ar˛iduko nome faris de tempo al tempo paŝon. La servisto de Benedek ŝtelis al sia mastro solda-tajn ordenojn kaj malaperis. Albrecht aŭdinte pri tio sendis al li la siajn. Benedek dankis strikte soldate. Poste ar˛iduko verkis broŝureton ”Pri respondeco en mili-to”, esprimis sin tie laŭde pri Benedek kaj sendigis ĝin al li. Benedek ree dankis. En la jaro 1872 post fino de la imperiestraj manovroj en Galicio la ar˛iduko venis en urbon Gdow, ekmemoris tie pri la unua heroa ago de
+Oni eĉ atingis ian alproksimiĝon kun la arĥiduko Albrecht. La arĥiduko nome faris de tempo al tempo paŝon. La servisto de Benedek ŝtelis al sia mastro solda-tajn ordenojn kaj malaperis. Albrecht aŭdinte pri tio sendis al li la siajn. Benedek dankis strikte soldate. Poste arĥiduko verkis broŝureton ”Pri respondeco en mili-to”, esprimis sin tie laŭde pri Benedek kaj sendigis ĝin al li. Benedek ree dankis. En la jaro 1872 post fino de la imperiestraj manovroj en Galicio la arĥiduko venis en urbon Gdow, ekmemoris tie pri la unua heroa ago de
 
 Benedek kaj skribis la li koran leteron. Sed en fino li almetis: ”Mi malpermesas al Vi respondi… ” Tial Benedek ne respondis. Gdow — ĝi estis loko, kie Benedek kiel
 

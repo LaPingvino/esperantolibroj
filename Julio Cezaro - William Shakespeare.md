@@ -604,7 +604,7 @@ Mi, kiel la propatro nia brava
 
 Eneo el la brilflamanta Trojo,
 
-An˛ison la maljunan foje portis,
+Anĥison la maljunan foje portis,
 
 Tiele ankaŭ el Tiberaj ondoj
 
@@ -1490,7 +1490,7 @@ Kasko
 
 De ĉiuj estas li tre estimata:
 
-ĉeesto lia, kiel alęmio,
+ĉeesto lia, kiel alĥmio,
 
 ŝajnigos ĉion ajn, per ni ofendan,
 
@@ -4024,7 +4024,7 @@ Neniu, ho, neniu, Bruto.
 
 Bruto
 
-Neniun do mi ofendis. Mi ne estas farinta pli pri Cezaro, ol faros vi pri Bruto. La rakonto de lia morto restas enskribita sur la ar˛ivo en la Kapitolio; lia famo ne malesti-mita laŭ lia indo nek liaj ofendoj trograndi-gitaj, pro kiuj li mortiĝis.
+Neniun do mi ofendis. Mi ne estas farinta pli pri Cezaro, ol faros vi pri Bruto. La rakonto de lia morto restas enskribita sur la arĥivo en la Kapitolio; lia famo ne malesti-mita laŭ lia indo nek liaj ofendoj trograndi-gitaj, pro kiuj li mortiĝis.
 
 Eniras ANTONIO kaj aliaj, portantaj la
 

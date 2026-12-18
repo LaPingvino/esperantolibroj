@@ -8,7 +8,7 @@ Mi en li
 
 ## **MI EN LI**
 
-*El la ĉeą tradukis*
+*El la ĉeĥ tradukis*
 
 *Moraviaj Esperanto-Pioniroj*
 
@@ -29,9 +29,9 @@ MI EN LI
 
 La aŭtoro
 
-*Ladislan Vladyka apartenas el la juna ĉeą literatura*
+*Ladislan Vladyka apartenas el la juna ĉeĥ literatura*
 
-*generacio*. Lia debuto estis surprizo, ĉar ĝi ne estis ordinara: ĉe li montriĝis individueco. Epikisto de naturo, tute* *matura, akrevida kun trankvila opinio, li enportas kelkajn* *novajn sonojn en la ĉeąn prozon kaj la ĉefa el ili estas lia* *nesatigebla avideco pri observado kej lia ŝaŭmanta sensu-aleco kaŝita sub kiraso de malvarme priskribanta, nepar-*
+*generacio*. Lia debuto estis surprizo, ĉar ĝi ne estis ordinara: ĉe li montriĝis individueco. Epikisto de naturo, tute* *matura, akrevida kun trankvila opinio, li enportas kelkajn* *novajn sonojn en la ĉeĥn prozon kaj la ĉefa el ili estas lia* *nesatigebla avideco pri observado kej lia ŝaŭmanta sensu-aleco kaŝita sub kiraso de malvarme priskribanta, nepar-*
 
 *toprenanta stilo. Li celas la virinon. Vladyka estas la plej* *erotika aŭtoro de nia juna prozo, la plej akrevida esploranto* *de la virino, la plej bona fakulo koncerne supran tavolon de* *la mezklasa nova virino, kiu estas pli multe fiziologia, ĝu-ema kaj rafinita, ol estis ŝia antaŭulino en la antaŭmilita* *epoko. Vladyka malkovris ĉi tiun novan virinon por la lite-raturo. Li studas kaj prezentas ŝin en plej diversaj cirkonstancoj de ŝia vivo, plej volonte dum ŝia dolĉa nenionfara-do. Li penetras en ŝian animon, en ŝiajn kapricojn, en ŝiajn* *mediojn, plezurojn, kompreneble laŭ sia — iom monduma —*
 
@@ -77,9 +77,9 @@ Kolportistoj, disvendantaj ĉe stratanguloj tagmezajn
 
 unu piedo sur la alian, ili suprenlevadis ekscitite la manon tenantan la ĵurnalon, kaj kriis:
 
-”Sensacia trovaĵo en Koôíĝe! — Viktimo de periferio!
+”Sensacia trovaĵo en Koŝíĝe! — Viktimo de periferio!
 
-Morta kaj tute senvestigita junulino trovita sur la strato! ĉu nova Ômukëĝka?”
+Morta kaj tute senvestigita junulino trovita sur la strato! ĉu nova Ŝmukëĝka?”
 
 La preterpasantoj amasiĝadis ĉirkaŭ la kolportistoj kaj
 
@@ -94,11 +94,11 @@ imagoj. Sub dike presitaj titoloj nigris en la ĵurnaloj konciza priskribo de la
 *mezo* pruvis sian aktualemon kaj dediĉis al la trovaĵo konsiderindan parton de la unua paĝo:
 
 
-**!! Terura trovaĵo en Koôíĝe !! **
+**!! Terura trovaĵo en Koŝíĝe !! **
 
 *Hodiaŭ matene, proksimume post la sepa, pasantoj trovis*
 
-*apud la ŝoseo al Plzeñ malantaŭ Koôíĝe proksime de kruco,* *kiu staras ĉe la disvojiĝo apud la kasofabriko de Volañskë &* *Ko, kadavron de junulino tute sen vestoj kaj ŝuoj. La pasantoj kovris la kadavron per peco de sakŝtofo trovita proksime* *de ĝi kaj venigis policiston. Nia redaktoro, kiu senprokraste forveturis al la trovejo, telefonas al ni jenajn detalojn pri* *la terura trovaĵo:*
+*apud la ŝoseo al Plzeñ malantaŭ Koŝíĝe proksime de kruco,* *kiu staras ĉe la disvojiĝo apud la kasofabriko de Volañskë &* *Ko, kadavron de junulino tute sen vestoj kaj ŝuoj. La pasantoj kovris la kadavron per peco de sakŝtofo trovita proksime* *de ĝi kaj venigis policiston. Nia redaktoro, kiu senprokraste forveturis al la trovejo, telefonas al ni jenajn detalojn pri* *la terura trovaĵo:*
 
 *La trovejo de la kadavro de tiu kompatinda junulino* *situas proksimume kvar minutojn post la finstacio de la*
 
@@ -108,12 +108,12 @@ imagoj. Sub dike presitaj titoloj nigris en la ĵurnaloj konciza priskribo de la
 
 *Apud malgranda ŝtonkruco la irvojeto kondukas denove sur*
 
-*la ŝoseon, de kiu samloke deflankiĝas vojo al la brikfarejo de* *Beâka kaj pluen al la tombejo de Koôíĝe. Iom post la kruco* *malantaŭ arbustaĵo, kiu borderas la kamporandon super la*
+*la ŝoseon, de kiu samloke deflankiĝas vojo al la brikfarejo de* *Beâka kaj pluen al la tombejo de Koŝíĝe. Iom post la kruco* *malantaŭ arbustaĵo, kiu borderas la kamporandon super la*
 
 
 *muro, hodiaŭ matene preterpasantoj trovis nudan kadavron*
 
-*de junulino. La kadavro restis nerimarkita de pli fruaj pasantoj — oni devas mencii, ke de post la frumatenaj horoj* *trapasas tie al Praha granda aro da veturiloj kaj precipe* *konsiderinda nombro da laboristoj — al la policejo en Koôíĝe* *alportis la unuan sciigon iu junulo, kiu tamen diris, ke malantaŭ Klimentka oni trovis svenintan virinon, tute senvesti-gitan. *
+*de junulino. La kadavro restis nerimarkita de pli fruaj pasantoj — oni devas mencii, ke de post la frumatenaj horoj* *trapasas tie al Praha granda aro da veturiloj kaj precipe* *konsiderinda nombro da laboristoj — al la policejo en Koŝíĝe* *alportis la unuan sciigon iu junulo, kiu tamen diris, ke malantaŭ Klimentka oni trovis svenintan virinon, tute senvesti-gitan. *
 
 *El la policejo oni teletonis do senprokraste por venigi*
 
@@ -134,13 +134,13 @@ imagoj. Sub dike presitaj titoloj nigris en la ĵurnaloj konciza priskribo de la
 
 *nenio grava estis konstatita. *
 
-*Je la naŭa: Juĝa komisiono, kiu venis al la trovejo, konstatis morton de la junulino, sed la kadavro estis jam tute malvarma. Tial la komisiono ordonis veturigi la kadavron en la* *kadavrejon sur la tombejo en Koôíĝe, kie okazos sekcado. is* *nun oni ne sukcesis trovi eĉ la plej etan postsignon pri la fa-rintoj aŭ pri la farinto. *
+*Je la naŭa: Juĝa komisiono, kiu venis al la trovejo, konstatis morton de la junulino, sed la kadavro estis jam tute malvarma. Tial la komisiono ordonis veturigi la kadavron en la* *kadavrejon sur la tombejo en Koŝíĝe, kie okazos sekcado. is* *nun oni ne sukcesis trovi eĉ la plej etan postsignon pri la fa-rintoj aŭ pri la farinto. *
 
 *La loĝantoj de la proksimaj domoj kolportas indigne la*
 
 *opinion, ke temas eble pri abomeninda misuzo de la junu-*
 
-*lino, kiel okazis iam apud la bieno Ômukëĝka. Pli aĝaj legan-toj rememoros ankoraŭ ĉi tiun okazaĵon kaj ĝian finiĝon per* *verdikto de la asiztribunalo. Sed la iama periferio de Koôíĝe* *malaperis post la konstruo de novaj konstruaĵkolonioj kaj* *precipe de familiaj dometoj ne nur sur Ôumava, Pernikáĝka* *kaj apud Klikovka, sed ankaŭ sur la alia flanko de la valo* *sur Václavka, apud la ŝoseo al Jinonice, ja oni konstruis* *kolonion de familiaj dometoj eĉ post Cibulky en la direkto al* *Motol. Kaj en la lasta jaro estis konstruita tre vasta kolonio* *de malgrandaj ludomoj malantaŭ Václavka ĝis Cibulky kaj*
+*lino, kiel okazis iam apud la bieno Ŝmukëĝka. Pli aĝaj legan-toj rememoros ankoraŭ ĉi tiun okazaĵon kaj ĝian finiĝon per* *verdikto de la asiztribunalo. Sed la iama periferio de Koŝíĝe* *malaperis post la konstruo de novaj konstruaĵkolonioj kaj* *precipe de familiaj dometoj ne nur sur Ŝumava, Pernikáĝka* *kaj apud Klikovka, sed ankaŭ sur la alia flanko de la valo* *sur Václavka, apud la ŝoseo al Jinonice, ja oni konstruis* *kolonion de familiaj dometoj eĉ post Cibulky en la direkto al* *Motol. Kaj en la lasta jaro estis konstruita tre vasta kolonio* *de malgrandaj ludomoj malantaŭ Václavka ĝis Cibulky kaj*
 
 *suden ĝis la fervojo, kiu traveturas ĉi tie sub la monteto Vi-doule. *
 
@@ -153,11 +153,11 @@ imagoj. Sub dike presitaj titoloj nigris en la ĵurnaloj konciza priskribo de la
 
 *Senpere antaŭ la finredakto de la ĵurnalo nia redaktoro*
 
-*telefonas sensacian kaj — ni konfesas — ankaŭ sufiĉe strangan ŝanĝon en la okazaĵo en Koôíĝe:*
+*telefonas sensacian kaj — ni konfesas — ankaŭ sufiĉe strangan ŝanĝon en la okazaĵo en Koŝíĝe:*
 
 *Kiam oni levis la kadavron por povi meti ĝin sur la vetu-*
 
-*rilon, per kiu ĝi estis veturigota en kadavrejon sur la tombejo de Koôíĝe, deglitis de la vizaĝo de la kompatindulino la* *sakŝtofo, per kiu ĝi estis kovrita. En la sama momento virino kun malespera ekkrio trapenetris la kordonon de la po-*
+*rilon, per kiu ĝi estis veturigota en kadavrejon sur la tombejo de Koŝíĝe, deglitis de la vizaĝo de la kompatindulino la* *sakŝtofo, per kiu ĝi estis kovrita. En la sama momento virino kun malespera ekkrio trapenetris la kordonon de la po-*
 
 *licanoj kaj ĵetinte sin al la kadavro, pli frue ol oni kapablis* *malhelpi ŝin, ŝi ĉirkaŭbrakis kaj premis la kapon de la mortintino al sia brusto kaj kriis laŭte:*
 
@@ -206,7 +206,7 @@ imagoj. Sub dike presitaj titoloj nigris en la ĵurnaloj konciza priskribo de la
 
 *vi estis varma! Mia Manjo!” *
 
-*Votëpková sveninte falis teren kaj kelkaj viroj forportis ŝin* *en la proksiman Klimentka. La mortan junulinon oni veturigis en la kadavrejon en la tombejo de Koôíĝe. *
+*Votëpková sveninte falis teren kaj kelkaj viroj forportis ŝin* *en la proksiman Klimentka. La mortan junulinon oni veturigis en la kadavrejon en la tombejo de Koŝíĝe. *
 
 *Pliajn detalojn ni publikigos morgaŭ matene. *
 
@@ -226,7 +226,7 @@ preskaŭ je noktomezo, kiam policaj esploroj por la hodiaŭa tago estis finitaj.
 
 Kontraŭ ĉiuj atendoj de la esplororganoj estis konfirmitaj la vortoj de Karolina Votëpková, kiu rekonis la kadavron de sia filino.
 
-La tombisto de Koôíĝe, Zeman, kiu plenumas ĉi tiun
+La tombisto de Koŝíĝe, Zeman, kiu plenumas ĉi tiun
 
 servon jam pli ol dudek jarojn kaj kontraŭ kiu ĝis nun ne
 
@@ -330,7 +330,7 @@ en la tombejon.
 
 Proksimume post tri kvaronoj da horo venis multnombra taĉmento da policanoj, kiu devis esti venigita el
 
-Smíchov, ĉar el la policejo de Koôíĝe ĉeestis jam ĉiuj, al
+Smíchov, ĉar el la policejo de Koŝíĝe ĉeestis jam ĉiuj, al
 
 kiuj estis eble.
 
@@ -437,9 +437,7 @@ dumtage ili estas kvietaj, tamen dumnokte fremda homo ne kuraĝu veni ĉi tien.�
 
 ”Neniu, mi estas sola ĉi tie. Pasintjare mortis mia edzino, do venas ĉi tien por ordigi mian loĝejon maljuna
 
-Poláâková el Klikovka. Dumtage helpas min ĉi tie Vaô-
-
-ek. Eble vi konas lin, tio estas tiu idiotulo, kiu loĝas en
+Poláâková el Klikovka. Dumtage helpas min ĉi tie Vaŝek. Eble vi konas lin, tio estas tiu idiotulo, kiu loĝas en
 
 la kabaneto malsupre apud la ŝoseo. Kiam vi iris ĉi tien,
 
@@ -448,7 +446,7 @@ certe vi aŭdis la hundojn boji dekstraflanke tuj post la
 
 ŝtonrompejo proksime de la kruco. Estas tie proksimume kvin hundoj. Eble vi rimarkis la lignan budon faritan
 
-el tabuletoj; tie loĝas Vaôek. Li helpas min nur fosi tombojn. Jam du tagojn li ne estis ĉi tie.”
+el tabuletoj; tie loĝas Vaŝek. Li helpas min nur fosi tombojn. Jam du tagojn li ne estis ĉi tie.”
 
 ”Kie li estas, kial li ne montris sin ankoraŭ hodiaŭ ĉi
 
@@ -462,7 +460,7 @@ tie kaj nur tagmeze li venos en sian budon por nutri la
 
 hundojn.”
 
-”Diru, Zeman, ĉu la hundoj restus kvietaj, se Vaôek
+”Diru, Zeman, ĉu la hundoj restus kvietaj, se Vaŝek
 
 dumnokte venus ĉi tien?”
 
@@ -740,7 +738,7 @@ tomboj kaj apud unu el ili li eksidis sur benko.
 
 Sur la kampa vojo de la tombejo jen kaj jen iris reen
 
-al Koôíĝe scivoluloj, tamen multaj ankoraŭ restis ĉe la
+al Koŝíĝe scivoluloj, tamen multaj ankoraŭ restis ĉe la
 
 muro kaj ĉe la pordego. Iliaj staturoj malheliĝis kaj kunfandiĝis en nigriĝantan zonon, kiu borderis la tombejon
 
@@ -1567,10 +1565,10 @@ zorgojn dum la tuta tago kaj eĉ vespere mi ne trovas
 
 kvieton.”
 
-”Mi supozis, ke mona˛ino povus loĝi ĉi tie.”
+”Mi supozis, ke monaĥino povus loĝi ĉi tie.”
 
 
-”Unuflanke mi ne estas mona˛ino kaj aliflanke vi treege eraras. Vi ne povas imagi, kiel oni estas ligata per tia
+”Unuflanke mi ne estas monaĥino kaj aliflanke vi treege eraras. Vi ne povas imagi, kiel oni estas ligata per tia
 
 dometo; ĝi estas reto, certe ne peza, sed oni ne kapablas
 
@@ -2109,9 +2107,7 @@ froston oni sentis ektuŝi la dorson. ŝia voĉo penetris tra
 
 la aero super la seĝoj kvazaŭ damaskena glavo brilanta,
 
-elasta kaj senriproĉa tiel, ke eĉ bedaŭri oni devis la senmankecon, kiu memorigis perfektan motoron de aeroplano ĝoje bruanta alte super ni, ĝuste tiel alte por kompreni kaj nerefuteble koncepti, kiel perfekte ni estas glu-
-
-itaj sur la tero.
+elasta kaj senriproĉa tiel, ke eĉ bedaŭri oni devis la senmankecon, kiu memorigis perfektan motoron de aeroplano ĝoje bruanta alte super ni, ĝuste tiel alte por kompreni kaj nerefuteble koncepti, kiel perfekte ni estas gluitaj sur la tero.
 
 Aplaŭdo, multe da aplaŭdo kaj poste ankoraŭ aplaŭdo. Mazetti ŝanĝiĝis en birdon, kiu balanciĝas sur vergeto ĉiam riverencante.
 
@@ -2156,9 +2152,7 @@ tra koridoro, kiu neniel diferencis de aliaj koridoroj de
 
 ordinaraj ludomoj en Praha. Tamen ili ne turnis sin maldekstren al la ŝtuparo, sed la pordisto denove malfermis
 
-malgrandan pordeton en pordego kondukanta al ĝardeno. Li estingis lumon en la koridoro kaj gvidis la malgrandan societon tra la ĝardeno. En la mallumo ne estis konstateble, kiel vasta ĝi estas, nur la maldensaj su-
-
-proj de aliaj arboj reflektiĝis malhele sur la pli hela tono
+malgrandan pordeton en pordego kondukanta al ĝardeno. Li estingis lumon en la koridoro kaj gvidis la malgrandan societon tra la ĝardeno. En la mallumo ne estis konstateble, kiel vasta ĝi estas, nur la maldensaj suproj de aliaj arboj reflektiĝis malhele sur la pli hela tono
 
 de nuboj ete lumigataj per stratlanternoj. La gvidanto
 
@@ -2553,7 +2547,7 @@ sur pargeton sub veloj plenaj da volupto.
 
 ”Kia surprizo, Mandelinka ankaŭ ĉeestas!” vekiĝis la
 
-edzo de Míla el la spirita rigideco, kiun rezultigis ĉe li la fino de la lasta programero, en kiu ĵaluza ˘ino — surpri-zinte nudan adultulinon — alpikis ŝin al bambua kolono per ĵetita tranĉilo. La tranĉilo fiksiĝis en la korpo kaj
+edzo de Míla el la spirita rigideco, kiun rezultigis ĉe li la fino de la lasta programero, en kiu ĵaluza Ĥino — surpri-zinte nudan adultulinon — alpikis ŝin al bambua kolono per ĵetita tranĉilo. La tranĉilo fiksiĝis en la korpo kaj
 
 la sango elfluis sur ruĝetan kokson. La artifiko estis perfekte enscenigita kaj Horálek ne kapablis klarigi ĝin al si.
 
@@ -2718,7 +2712,7 @@ konfidanta sin humile al la ŝirmo kaj protekto de lia grasa flugilo.
 
 La singarde trinkanta Horálek komencis paroli pri la
 
-sceno de ĵaluza ˘ino kaj priskribis ĝin detale. Li klopodis diveni, kiel la artifiko estis aranĝita, sed li ne trovis klarigon.
+sceno de ĵaluza Ĥino kaj priskribis ĝin detale. Li klopodis diveni, kiel la artifiko estis aranĝita, sed li ne trovis klarigon.
 
 Li ekhavis la malfeliĉan ideon, turni sin al Kovaĝík kun
 
@@ -2728,9 +2722,9 @@ vidis la scenon.
 
 Kovaĝík deklaris do fiere, ke li divenis la ruzaĵon, kiu
 
-estis infane primitiva. Lin interesis pli multe la dancistino, ol la furioza ˘ino kaj tiamaniere, kiam — dum danco, kiu prezentis forkuron — la nuda knabino estis pelata de la ˘ino al la bambua barilo, li ne koncentris sian
+estis infane primitiva. Lin interesis pli multe la dancistino, ol la furioza Ĥino kaj tiamaniere, kiam — dum danco, kiu prezentis forkuron — la nuda knabino estis pelata de la Ĥino al la bambua barilo, li ne koncentris sian
 
-atenton al la ˘ino, kiu lerte logis al si la scivolon de la
+atenton al la Ĥino, kiu lerte logis al si la scivolon de la
 
 rigardantoj kaj la tranĉilon li ĵetis plentorte al alia knabino, kiu havante jam sur la brusto fiksita anstataŭaĵon
 
@@ -2804,12 +2798,12 @@ moŝto! Dum mi ĉeestas, nenio okazos al vi.”
 
 ”Mi daŭrigas. Via dubema rido, sinjoroj, estas tre konvena al mi. ĉu vi volas eble dubi pri mondkonata scienculo, kia estas Kravkov, la rusa profesoro? ĉu vi volas
 
-eble dubi, ke en munęna patologia instituto vivas profesoro Dormanns? Do, por ke mi ne tro streĉu vin. La
+eble dubi, ke en munĥna patologia instituto vivas profesoro Dormanns? Do, por ke mi ne tro streĉu vin. La
 
 profesoro, mi diras, profesoro Kravkov faris iajn eksperimentojn, inter alie li daŭrigis la vivon en homaj fingroj,
 
 
-kiujn oni fortranĉis de la mano. ĉi tiujn liajn eksperimentojn kontrolis la ĵus menciita munęna profesoro
+kiujn oni fortranĉis de la mano. ĉi tiujn liajn eksperimentojn kontrolis la ĵus menciita munĥna profesoro
 
 Dormanns kaj konfirmis ilin. Kion signifas tio?”
 
@@ -2886,7 +2880,7 @@ post kelka tempo Míla Horálková:
 
 antaŭ longa tempo aŭ eble en Praha?”
 
-”Hieraŭ en mia loĝejo. De post la trovo de la malfeliĉa knabino en Koôíĝe oni faras tiajn eksperimentojn,
+”Hieraŭ en mia loĝejo. De post la trovo de la malfeliĉa knabino en Koŝíĝe oni faras tiajn eksperimentojn,
 
 kiom mi scias, kelkloke en Praha.”
 
@@ -2937,7 +2931,7 @@ matenkantojn.
 
 Delikata maja pluvo ŝutiĝis el nuboj sur kampojn en la
 
-ĉirkaŭaĵo de Koôíĝe, la tero sur la kampa vojo ŝanĝiĝis en
+ĉirkaŭaĵo de Koŝíĝe, la tero sur la kampa vojo ŝanĝiĝis en
 
 ŝmiran koton, kiu gluiĝis al ŝuoj kvazaŭ tera pesilo. Kovaĝík, malseka de la kapo ĝis la kalkanoj, vadis tra la koto, ne povante malsupreniri sur la deklivo, kie liaj piedoj
 
@@ -3004,7 +2998,7 @@ Li resumis la rezulton de sia esplorado per unu vorto:
 
 Nemulte. La rezulto estis esence negativa, sed iom valora ĝi tamen estis. Li eksciis, kiuj ne povis partopreni la
 
-misteran okazaĵon sur la tombejo en Koôíĝe.
+misteran okazaĵon sur la tombejo en Koŝíĝe.
 
 Li estis nepre konvinkita, ke la farinto devas esti iu el
 
@@ -3078,7 +3072,7 @@ do la afero ŝajnis stranga al ili.
 
 Nenie mi trovis sakon kun simila signo, eĉ ne en la
 
-proksima parto de Koôíĝe.
+proksima parto de Koŝíĝe.
 
 Mi opinias certa, ke la sako estis alportita ĉi tien. Alia
 
@@ -3100,21 +3094,19 @@ Eta ekrideto saltis trans la lipojn de Hora.
 
 ”Vi ekkomprenos min tre baldaŭ. Mi esplorserĉis ĉie
 
-tie ĉi en sufiĉe vasta ĉirkaŭaĵo, sed ĝis nun ni ne sukcesis ekinterrilati kun tiel nomata Vaôek. Tio estas la tombeja helpanto, kiu tuj la alian tagon post trovo de la kadavro estis arestita, tamen denove liberlasita, ĉar li pru-
-
-vis sian alibion.”
+tie ĉi en sufiĉe vasta ĉirkaŭaĵo, sed ĝis nun ni ne sukcesis ekinterrilati kun tiel nomata Vaŝek. Tio estas la tombeja helpanto, kiu tuj la alian tagon post trovo de la kadavro estis arestita, tamen denove liberlasita, ĉar li pruvis sian alibion.”
 
 ”Do li estus povinta nur helpi.”
 
 ”Mi ne kredas. Tion faris homo treege inteligenta,
 
-ruza kaj tre singarda; sed tia Vaôek ne estas.”
+ruza kaj tre singarda; sed tia Vaŝek ne estas.”
 
 ”ĉu vi suspektas lin simple tial, ĉar li restis nestrekita en la listo?”
 
 ”Jes, li restis nestrekita, sed nun la suspektoj leviĝas el
 
-laąoso.”
+laĥoso.”
 
 
 La trankvileco kaj konv, kun kiuj Kovaĝík prononcis ĉi tiujn vortojn, rezultigis emocion.
@@ -3127,17 +3119,15 @@ ankaŭ nepre neniun pruvon, kiu parolus por lia senkulpeco.”
 
 ”Kaj lia alibio?”
 
-”Mi sukcesis konstati per alia persono, ke Vaôek,
+”Mi sukcesis konstati per alia persono, ke Vaŝek,
 
-kvankam li helpadis — kaj ne nur unufoje — en Malvazinky, tamen neniam dormis tie. ĉiun fojon li iris hejmen, sed ĝuste tiun nokton, kiam okazis la mistera afero, li dormis tie la unuan fojon. De post tiu tempo li dor-
+kvankam li helpadis — kaj ne nur unufoje — en Malvazinky, tamen neniam dormis tie. ĉiun fojon li iris hejmen, sed ĝuste tiun nokton, kiam okazis la mistera afero, li dormis tie la unuan fojon. De post tiu tempo li dormis tie kelkfoje. ĉu tio ne ŝajnas iom stranga al vi?”
 
-mis tie kelkfoje. ĉu tio ne ŝajnas iom stranga al vi?”
-
-”Nedisputeble; sed antaŭ momento vi parolis pri inteligenta, ruza kaj tre singarda farinto. ĉu tiun Vaôek vi
+”Nedisputeble; sed antaŭ momento vi parolis pri inteligenta, ruza kaj tre singarda farinto. ĉu tiun Vaŝek vi
 
 ne opinias tia?”
 
-”is nun ne, ni ankoraŭ ne renkontiĝis, mi evitas renkonti lin, ne sciante kial. Sed oni asertas, ke Vaôek estas
+”is nun ne, ni ankoraŭ ne renkontiĝis, mi evitas renkonti lin, ne sciante kial. Sed oni asertas, ke Vaŝek estas
 
 idioto, inertulo kaj strangulo, ja oni diras, ke li eĉ balbutas. ĉiuokaze li ŝajnas esti nesocietema, kion pruvas la
 
@@ -3156,7 +3146,7 @@ detalojn.”
 
 ”Mi diris tion tuj en la komenco, ja hodiaŭ mi estis
 
-jam tre ĉagrenita kaj nekontenta pri la rezulto. Mi konfesas malkaŝe, ke vere Vaôek aperas al mi en la antaŭaĵo,
+jam tre ĉagrenita kaj nekontenta pri la rezulto. Mi konfesas malkaŝe, ke vere Vaŝek aperas al mi en la antaŭaĵo,
 
 nur ĉi tie en la varma trankvilo de la ĉambro kaj dum la
 
@@ -3164,7 +3154,7 @@ interparolo. is nun li ne estis atingebla, do mi lasis lin
 
 al mi por konvena tempo; mi nur gardis lin.
 
-Se mi meditas pri la afero, neniu scias, de kie Vaôek
+Se mi meditas pri la afero, neniu scias, de kie Vaŝek
 
 estas, kaj la polico kontentiĝis tiam pri la sola pruvo de
 
@@ -3176,13 +3166,13 @@ La diskuto ekinteresis ankaŭ sinjoron Horálek, kaj tuj
 
 li faris projektojn:
 
-”Mi vizitos tiun Vaôek pro iu kialo. Li certe konas min,
+”Mi vizitos tiun Vaŝek pro iu kialo. Li certe konas min,
 
 mi iras ja tiel ofte preter lia budo. Eble li enlasos min. Mi iros, ni diru, aĉeti hundon.”
 
 Kovaĝík kontraŭdiris:
 
-”Vi ne sukcesos. Mi demandis la laboristojn el la brikfarejo, kiam mi klopodis komence konatiĝi kun Vaôek,
+”Vi ne sukcesos. Mi demandis la laboristojn el la brikfarejo, kiam mi klopodis komence konatiĝi kun Vaŝek,
 
 sed oni diris al mi, ke li neniun enlasas, pretekstante
 
@@ -3201,7 +3191,7 @@ Amara rideto ne volis malaperi de la lipoj de Kovaĝík.
 
 Li akceptis cigaredon, kiun sinjorino Míla proponis al li.
 
-”Estus oportune, rigardi tiun Vaôek de proksime.
+”Estus oportune, rigardi tiun Vaŝek de proksime.
 
 Kiam ajn mi iris preter lia budo, ĉiam ŝajnis al mi — mi
 
@@ -3227,23 +3217,23 @@ mia zorgo.”
 
 ”Mi dankas vin ĉiujn, tamen ne koleru, se mi ne povas akcepti vian afablecon. Du trionojn de la tago mi
 
-mem dediĉas al Vaôek, sed estus necese, organizi seninterrompan gardadon kaj ne forgesu, ke Vaôek dormas
+mem dediĉas al Vaŝek, sed estus necese, organizi seninterrompan gardadon kaj ne forgesu, ke Vaŝek dormas
 
 nun kelkfoje ankaŭ en Malvazinky kaj foriras el sia hejmo neregule.
 
 Estas dubinde, ĉu ni kapablos gardi kaj observi lin ĉie,
 
-kien ajn li iros. Mi atentigas, ke, kiom mi vidis, Vaôek
+kien ajn li iros. Mi atentigas, ke, kiom mi vidis, Vaŝek
 
 ĉiam iradis trans la kampon al Václavka, kutime rekte
 
 trans la herbejon, estus do tre malfacile postiri lin; li vidas bone, kiu sekvas lin. Vidu, ĝuste ĉi tiaj detaloj, efektive negravaj, metataj unu apud la alian, atentigas pri
 
-Vaôek.”
+Vaŝek.”
 
 Hora aldonis:
 
-”Mi ne povas nei, ke ĉi tiu mistera Vaôek streĉas mian
+”Mi ne povas nei, ke ĉi tiu mistera Vaŝek streĉas mian
 
 scivolon. Kion vi dirus, se mi dungus du virojn — kompreneble lertajn — el iu detektivinstituto kaj gardigus lin
 
@@ -3251,11 +3241,11 @@ seninterrompe?”
 
 ”Mi timas, ke tio vekus atenton. Sinjoro Hora, mi dankas vin, sed ĉi tiun aranĝon ni lasu ĝis la fino, se ni mem
 
-ne sukcesos ekinterrilati kun Vaôek.”
+ne sukcesos ekinterrilati kun Vaŝek.”
 
 Pli akceptebla estis propono de sinjorino Horálková:
 
-”Mi proponus, senkonsciigi iel la hundojn kaj trarigardi la budon, post kiam Vaôek foriros por dormi en
+”Mi proponus, senkonsciigi iel la hundojn kaj trarigardi la budon, post kiam Vaŝek foriros por dormi en
 
 Malvazinky. Mi supozas kompreneble, ke vi kunprenos
 
@@ -3269,7 +3259,7 @@ La edzo de Míla jesis:
 
 Kovaĝík trovis oportune interveni:
 
-”Sinjorina moŝto, la afero estas simpla kaj jam elprovita. La hundoj de Vaôek — bedaŭrinde — estas dresitaj
+”Sinjorina moŝto, la afero estas simpla kaj jam elprovita. La hundoj de Vaŝek — bedaŭrinde — estas dresitaj
 
 kaj akceptus nenion de vi. Mi ĵetadis frandaĵojn al ili, sed
 
@@ -3277,10 +3267,10 @@ kvazaŭ mi ĵetus ŝtonojn, ili fariĝis eĉ pli rabiaj. Krom tio
 
 mi havus ankoraŭ unu modestan atentigon. Eble, ke ni
 
-trotaksis tiun Vaôek kaj tial — supozeble — ne estus necese tuj en la komenco uzi drastajn rimedojn, kiujn eĉ
+trotaksis tiun Vaŝek kaj tial — supozeble — ne estus necese tuj en la komenco uzi drastajn rimedojn, kiujn eĉ
 
 
-Vaôek ne devus toleri, se oni nenion trovus ĉe li. Ni ne
+Vaŝek ne devus toleri, se oni nenion trovus ĉe li. Ni ne
 
 forgesu, ke poste la ĝusta krimulo estus bonege atentigita pri ni. Tion mi ne ŝatus. La tuta afero eble ŝajnas al
 
@@ -3296,15 +3286,15 @@ volus ripeti tion.”
 
 kaj estis bone komprenitaj. Ili denove interkonsiliĝis kaj
 
-fine interkonsentis, ke ili provos subŝovi al Vaôek la
+fine interkonsentis, ke ili provos subŝovi al Vaŝek la
 
 hundon de Horálek, kiu kondutas malbone, sed povus
 
-helpi ilin, se ĝi kamaradiĝus kun la ceteraj hundoj de Vaôek. Ili decidis, ke la ĝardenista helpanto, kiu prilaboras
+helpi ilin, se ĝi kamaradiĝus kun la ceteraj hundoj de Vaŝek. Ili decidis, ke la ĝardenista helpanto, kiu prilaboras
 
 la ĝardenojn de Hora kaj Horálek, venontan tagon forkondukos la hundon. Krome ili interkonsentis, ke ili komencos gardestari super la ŝtonrompejo troviĝanta
 
-apud la budo de Vaôek laŭeble tuj, kiam ĉesos pluvi kaj
+apud la budo de Vaŝek laŭeble tuj, kiam ĉesos pluvi kaj
 
 la tero iom sekiĝos. Tiel zorgema kaj delikata estis Kovaĝík, kiu timis, ke iu el la gardantoj ne rikoltu nazkataron kaj ne malebligu pluan gardadon pro tio.
 
@@ -3316,7 +3306,7 @@ La interkonsiliĝo finiĝis sufiĉe gaje kaj estis konfirmita
 
 per bona vino, kiun Hora venigis el sia vilao.
 
-Malgraŭ tio, ke dum ĉi tiu interkonsiliĝo Kovaĝík pensis antaŭ ĉio pri Vaôek, tamen li bone rimarkis, ke la
+Malgraŭ tio, ke dum ĉi tiu interkonsiliĝo Kovaĝík pensis antaŭ ĉio pri Vaŝek, tamen li bone rimarkis, ke la
 
 edzo de Míla ludas en sia hejmo konsiderinde malĉefan
 
@@ -3376,7 +3366,7 @@ vi?”
 
 ”Mi opinias, ke ne; cetere mi havas varman veston.”
 
-La loko estis bone elektita. De ĉi tie estis bela perspektivo ne nur al la budo de Vaôek, sed ankaŭ al parto de la
+La loko estis bone elektita. De ĉi tie estis bela perspektivo ne nur al la budo de Vaŝek, sed ankaŭ al parto de la
 
 strato al Motol, plue maldekstre al nova kolonio ”Na
 
@@ -3399,7 +3389,7 @@ Motol. Pli malproksiman perspektivon malhelpis monteto super la brikfarejo de Be
 
 lanterno ĉe la an gulo de la fabrikejo de Volañskë prilumas strion de la vojo al la brikfarejo kaj ankoraŭ sufiĉe
 
-la budon de Vaôek.”
+la budon de Vaŝek.”
 
 Kun intereso ŝi rigardis malsupren al la ligna budo,
 
@@ -3411,7 +3401,7 @@ turnis la kapon al Kovaĝík:
 
 ”Poste mi povas nur bedaŭri, ĉar mi volis resti ĉi tie pli
 
-longe. Antaŭhieraŭ Vaôek foriris posttagmeze kaj revenis sur la strato de la urbo proksimume je la deka vespere. Li lumigis lampon nur por mallonga tempo kaj
+longe. Antaŭhieraŭ Vaŝek foriris posttagmeze kaj revenis sur la strato de la urbo proksimume je la deka vespere. Li lumigis lampon nur por mallonga tempo kaj
 
 baldaŭ enlitiĝis. Hodiaŭ li forestis la tutan nokton kaj revenis nur je la deka matene; ŝajnas, ke li dormis ĝis vespere, nur tagmeze li nutris la hundojn, sed cetere li ne
 
@@ -3421,7 +3411,7 @@ montriĝis.”
 
 ”Mi forgesis rakonti al vi pri mia nova sukceso en mia
 
-strategio. Vaôek fumas cigaredojn, kiujn li havigas al si
+strategio. Vaŝek fumas cigaredojn, kiujn li havigas al si
 
 per knabo el la brikfarejo. Mi koruptis la bubon, kiu nun
 
@@ -3440,13 +3430,13 @@ Emociita ŝi ekprenis lian manon:
 
 ”Rigardu!”
 
-Malgranda kvarangula fenestro en la budo de Vaôek
+Malgranda kvarangula fenestro en la budo de Vaŝek
 
-lumiĝis. Ili ambaŭ ĉesis paroli, streĉe atendante, ĉu Vaôek eliros. En la fenestreto aperis kelkfoje ombro, kiel
+lumiĝis. Ili ambaŭ ĉesis paroli, streĉe atendante, ĉu Vaŝek eliros. En la fenestreto aperis kelkfoje ombro, kiel
 
-Vaôek paŝadis tra la budo. La hundoj komencis boji.
+Vaŝek paŝadis tra la budo. La hundoj komencis boji.
 
-Baldaŭ poste Vaôek eliris, manĝigis la hundojn, kaj
+Baldaŭ poste Vaŝek eliris, manĝigis la hundojn, kaj
 
 denove eniris la budon. La binoklo, kiun Kovaĝík metis
 
@@ -3624,9 +3614,7 @@ por enspezi ilin —”
 
 ”— atendu, ni ne kapablas egaligi niajn iom pli altajn
 
-elspezojn. Mi ne scias, kiel mi diru ĉi tiun delikatan aferon, por ke vi bone komprenu min. Nu, mia edzo ricevas akonto-pagojn je sia salajro ne dubante, ke la situacio en la borso denove pliboniĝos kaj li regajnos la tu-
-
-tan sumon.”
+elspezojn. Mi ne scias, kiel mi diru ĉi tiun delikatan aferon, por ke vi bone komprenu min. Nu, mia edzo ricevas akonto-pagojn je sia salajro ne dubante, ke la situacio en la borso denove pliboniĝos kaj li regajnos la tutan sumon.”
 
 ”Sinjoro Hora.”
 
@@ -3689,7 +3677,7 @@ peza.
 
 ”Mi opinias same; kaj ĝis vi vidos, ke Hora sur la kapo
 
-havas ŝvelaĵon, estu konvinkita, ke ĝi devenas de mi. Aŭskultu, ĉu Vaôek ne forkuris?”
+havas ŝvelaĵon, estu konvinkita, ke ĝi devenas de mi. Aŭskultu, ĉu Vaŝek ne forkuris?”
 
 ŝi babilis, plendis iom kaj iuj ŝiaj pensoj kuris pluen.
 
@@ -3714,7 +3702,7 @@ Poste ŝi embarasiĝis:
 
 ”Ne timu, ni estas sufiĉe malproksime. Kiom longe
 
-Vaôek jam havas vian hundon?”
+Vaŝek jam havas vian hundon?”
 
 ”Certe unu semajnon.”
 
@@ -3743,7 +3731,7 @@ vestas lin.”
 
 budo.”
 
-”Domaĝe, ke Vaôek ne scias pri tio, certe li farus al vi
+”Domaĝe, ke Vaŝek ne scias pri tio, certe li farus al vi
 
 ĉi tiun komplezon.”
 
@@ -3761,7 +3749,7 @@ Minuto sekvis minuton kaj Kovaĝík silente observadis.
 
 Poste li proponis binoklon al Míla:
 
-”Rigardu nun vi; ŝajnas, kvazaŭ Vaôek farus prelegon
+”Rigardu nun vi; ŝajnas, kvazaŭ Vaŝek farus prelegon
 
 al la hundo.”
 
@@ -3771,17 +3759,17 @@ kaj montras al ĝi ion, kion li tenas en la mano. Ho ne, lia
 
 mano estas malplena. La hundo sidas kviete kaj rigardas
 
-ĉiam en la sama direkto. Vaôek ĉirkaŭiras ĝin kaj la hundo rigardas ĉiam samdirekten. Tio estas stranga; rigardu mem!”
+ĉiam en la sama direkto. Vaŝek ĉirkaŭiras ĝin kaj la hundo rigardas ĉiam samdirekten. Tio estas stranga; rigardu mem!”
 
-”Vaôek ekpuŝis la hundon, ĝi falis flanken kaj restis
+”Vaŝek ekpuŝis la hundon, ĝi falis flanken kaj restis
 
-kviete kuŝanta ankaŭ pluen. Vaôek staras super ĝi kaj
+kviete kuŝanta ankaŭ pluen. Vaŝek staras super ĝi kaj
 
 observas ĝin. Nun li klinis sin al ĝi kaj frapis ĝin per la
 
 mano. La hundo leviĝis kaj tute senforta ĝi faris kelke da
 
-paŝoj. Nun la hundo kuŝiĝis teren kaj Vaôek, starante
+paŝoj. Nun la hundo kuŝiĝis teren kaj Vaŝek, starante
 
 proksime, rigardas ĝin. ĉu vi deziras la binoklon?”
 
@@ -3790,9 +3778,9 @@ proksime, rigardas ĝin. ĉu vi deziras la binoklon?”
 
 tamen daŭrigu indiki ĉion al mi.”
 
-”Fino! Vaôek lasis la hundon kaj eniris la budon. Ni
+”Fino! Vaŝek lasis la hundon kaj eniris la budon. Ni
 
-esperu, ke li revenos. Mi ne vidis ankoraŭ, ke Vaôek instruis al iu hundo ĉi tiun artifikaĵon.”
+esperu, ke li revenos. Mi ne vidis ankoraŭ, ke Vaŝek instruis al iu hundo ĉi tiun artifikaĵon.”
 
 ”ĉu entute li dresas hundojn?”
 
@@ -3810,13 +3798,13 @@ en la barejo.”
 
 ”Nun venas al mi ideo, ke ni konfiskigu la hundojn de
 
-Vaôek, ĉar ili ne havas hundmarkojn.”
+Vaŝek, ĉar ili ne havas hundmarkojn.”
 
 ”Pri tio mi ankaŭ pensis, sed mi konstatis, ke li enregistrigis ĉiujn hundojn ĉe la impostejo kaj la vian vi donacis al li kun la marko.”
 
 ”Mi parolis jam pri tio; tion faris la servistino, sed mi
 
-ne lasos ĝin al Vaôek, mi repostulos ĝin.”
+ne lasos ĝin al Vaŝek, mi repostulos ĝin.”
 
 La kvieto de la barejo malsupre transiris eĉ super la
 
@@ -3841,33 +3829,33 @@ Kovaĝík denove jam havis la binoklon ĉe la okuloj.
 
 ”Ne forgesu min.”
 
-”Do, Vaôek eksidis sur la kesto kaj vokis la hundon al
+”Do, Vaŝek eksidis sur la kesto kaj vokis la hundon al
 
 si. i obeas kvazaŭ maŝino. Li prenis ĝian kapon en siajn manojn kaj frotas ĝin inter la oreloj. ĵus la hundo
 
-foriris, ĝi haltis ĉe la buda parto kaj fosas nun per la piedoj. Jam ĝi revenis. i kuŝiĝis apud la piedoj de Vaôek,
+foriris, ĝi haltis ĉe la buda parto kaj fosas nun per la piedoj. Jam ĝi revenis. i kuŝiĝis apud la piedoj de Vaŝek,
 
 sed rigardas lin. Aŭskultu, tio estas stranga, li donis ja al
 
 ĝi nenian signon, kion ĝi faru. Míla, ŝajnas al mi, ke tamen vi alportis feliĉon al mi. Tio estas efektive kurioza;
 
-Vaôek nun eĉ ne moviĝas, li rigardas nur la hundon, kiu
+Vaŝek nun eĉ ne moviĝas, li rigardas nur la hundon, kiu
 
-iras al la buda pordo, ekprenas tie ian lignon kaj alportas ĝin ĝis la piedoj de Vaôek.”
+iras al la buda pordo, ekprenas tie ian lignon kaj alportas ĝin ĝis la piedoj de Vaŝek.”
 
-En la budo ekbojis hundoj kaj Vaôek eniris. La hundoj
+En la budo ekbojis hundoj kaj Vaŝek eniris. La hundoj
 
 tuj eksilentis.
 
 ”ĉu vi opinias, Jarĉjo, ke li minacis ilin kaj ili tiel timas lin?”
 
-”Mi ne vidis ankoraŭ, ke Vaôek estus batinta hundon.
+”Mi ne vidis ankoraŭ, ke Vaŝek estus batinta hundon.
 
 Temas pri alia afero. Mi mirus, se ni ne starus tre proksime ĉe tio, kion ni serĉas.”
 
 ĉi tiujn vortojn li parolis malrapide, kvazaŭ singarde
 
-kaj mediteme. Li ne atentis plu la hundon de Vaôek kaj
+kaj mediteme. Li ne atentis plu la hundon de Vaŝek kaj
 
 
 lin mem, metis la binoklon apud sin kaj enpensiĝinte li
@@ -3878,13 +3866,13 @@ fariĝis nervoza.
 
 ”ĉu vi trovis ion?”
 
-”Mi konjektas, ke jes. Vaôek ne dresas la hundon, tiel
+”Mi konjektas, ke jes. Vaŝek ne dresas la hundon, tiel
 
 oni ne dresas hundon. Li o r d o n a s al ĝi kaj ĝi obeas
 
 lin. Laŭŝajne tio estas sugesto. Kaj la hundoj en la budo
 
-silentas, ĉar Vaôek hipnotis ilin. Simile, kiel li hipnotis ĉi tiun hundon en la komenco; tial li povis ekpuŝi ĝin kaj
+silentas, ĉar Vaŝek hipnotis ilin. Simile, kiel li hipnotis ĉi tiun hundon en la komenco; tial li povis ekpuŝi ĝin kaj
 
 la hundo falis. Ni estas tre proksime — ŝajnas al mi, ke
 
@@ -3927,7 +3915,7 @@ eble rekte.”
 
 ”Eble, mi atingos la celon pli rapide. Vi atendu min; se
 
-ni vekos la atenton de Vaôek, ni devos forkuri laŭlonge
+ni vekos la atenton de Vaŝek, ni devos forkuri laŭlonge
 
 de la arbareto super la strato al Motol. ĉu vi volas?”
 
@@ -3939,13 +3927,13 @@ de la arbareto super la strato al Motol. ĉu vi volas?”
 
 Tuj poste Kovaĝík komencis gliti malsupren sur la glataj surfacoj de la ŝtonrompejo. Antaŭ ol li atingis pli ebenan fundon, li havis ambaŭ manplatojn frotvunditaj. Li
 
-haltis iom, esplorante, ĉu Vaôek aŭdis lin, poste li rampis singarde sur la tero al la baraĵo. Nerimarkita li atingis
+haltis iom, esplorante, ĉu Vaŝek aŭdis lin, poste li rampis singarde sur la tero al la baraĵo. Nerimarkita li atingis
 
-ĝin kaj tra unu el la multaj fendoj li ekvidis fine la serĉatan Vaôek je distanco de kelkaj paŝoj, sed pro ombro
+ĝin kaj tra unu el la multaj fendoj li ekvidis fine la serĉatan Vaŝek je distanco de kelkaj paŝoj, sed pro ombro
 
 li ne vidis bone lian vizaĝon.
 
-Vaôek rigardis rekte en la okulojn de la hundo, kiu
+Vaŝek rigardis rekte en la okulojn de la hundo, kiu
 
 sidis kontraŭ li je distanco de ne tute du metroj. La hundo sidis senmove kelkajn momentojn, poste li leviĝis
 
@@ -3955,15 +3943,15 @@ de Kovaĝík, ĉi tie — ne atentante Kovaĝíkon — ĝi eltiris
 
 el amasiĝinta formetajo malnovan balailon, alportis ĝin
 
-al Vaôek kaj metis ĝin apud liaj piedoj. La hundo denove eksidis antaŭ Vaôek kaj rigida ĝi atendis plian ordonon.
+al Vaŝek kaj metis ĝin apud liaj piedoj. La hundo denove eksidis antaŭ Vaŝek kaj rigida ĝi atendis plian ordonon.
 
 Super la ŝtonrompejo liberiĝis ŝtonoj kaj komencis
 
-brue faladi en la ŝtonrompejon. Vaôek lasis la hundon
+brue faladi en la ŝtonrompejon. Vaŝek lasis la hundon
 
 kaj stariĝis rapide, aŭskultante. Estis jam silente.
 
-Kovaĝík bone vidis, kiel Vaôek hezitis, ĉu li ĉesigu la
+Kovaĝík bone vidis, kiel Vaŝek hezitis, ĉu li ĉesigu la
 
 eksperimentojn. Fine li tamen lasis la hundon kuŝi kaj
 
@@ -3973,7 +3961,7 @@ Kovaĝík ne atendis plu ekkoninte jam pli frue, ke la
 
 ŝtonojn deĵetis Míla, kiu ne konis bone la irvojeton super la ŝtonrompejo. Li transkuris la distancon de la budo
 
-ĝis angulo de la ŝtonrompejo ĝustatempe, antaŭ ol Vaôek eliris el la budo; tiam jam ĉiuj hundoj ĉe la budo bojadis.
+ĝis angulo de la ŝtonrompejo ĝustatempe, antaŭ ol Vaŝek eliris el la budo; tiam jam ĉiuj hundoj ĉe la budo bojadis.
 
 Míla ne estis sur la destinita loko. Li devis do rapidi
 
@@ -3996,7 +3984,7 @@ Pri tia danĝero Kovaĝík ne pensis.
 tagoj estus sensence observi lin.”
 
 
-”Ni pripensu antaŭe la aferon. Mi vidis, ke Vaôek kuris tuj post vi kaj kondukis hundon ligitan al ŝnuro.”
+”Ni pripensu antaŭe la aferon. Mi vidis, ke Vaŝek kuris tuj post vi kaj kondukis hundon ligitan al ŝnuro.”
 
 ”ĉu vi aŭdas nenion?”
 
@@ -4006,7 +3994,7 @@ inferan bruegon.
 
 ”Mi aŭdas nenion! Kaj vi?”
 
-”Mi ankaŭ ne, sed la hundo, kiun kondukis Vaôek,
+”Mi ankaŭ ne, sed la hundo, kiun kondukis Vaŝek,
 
 bojis, kiam ili elkuris el la barejo.”
 
@@ -4014,13 +4002,13 @@ bojis, kiam ili elkuris el la barejo.”
 
 esti ĉi tie.”
 
-”Se oni konkludas laŭ la cirkonstanco, kiel Vaôek elkuris, li ne supozis, ke vi estas tiel proksime. Li opiniis,
+”Se oni konkludas laŭ la cirkonstanco, kiel Vaŝek elkuris, li ne supozis, ke vi estas tiel proksime. Li opiniis,
 
-ke iu estas ĉi tie supre, kaj mi supozas, ke li volas bari al li la vojon en la direkto al Koôíĝe.”
+ke iu estas ĉi tie supre, kaj mi supozas, ke li volas bari al li la vojon en la direkto al Koŝíĝe.”
 
 ”Vi povas esti prava, sed mi preferus, se ne estu tiel.
 
-Se almenaŭ la hundoj en la barejo silentus; dum tia bruego Vaôek venos kun la hundo al ni kaj ni ekvidos lin nur
+Se almenaŭ la hundoj en la barejo silentus; dum tia bruego Vaŝek venos kun la hundo al ni kaj ni ekvidos lin nur
 
 unu paŝon antaŭ ni.”
 
@@ -4030,7 +4018,7 @@ prefere glitu en la ŝtonrompejon?”
 
 ”Vi vundiĝus kaj la hundoj en la barejo bojus eĉ pli
 
-rabie. Vaôek tuj alvenus.”
+rabie. Vaŝek tuj alvenus.”
 
 Míla leviĝis.
 
@@ -4038,7 +4026,7 @@ Míla leviĝis.
 
 ”Kien, mi petas?”
 
-”Renkonte al Vaôek, ni ne hezitu!”
+”Renkonte al Vaŝek, ni ne hezitu!”
 
 
 ŝi ekprenis lian manon, sed poste li iris antaŭ ŝi. Tuj
@@ -4092,9 +4080,9 @@ poste spiregado de hundo, kiun sufokadis la kolŝnuro.
 
 La hundo eligis eĉ ne unu sonon, nur senpere ĉe la kuŝantoj ĝi ekmuĝis. Sed samtempe elradiis en la direkto
 
-al Vaôek kun la hundo blanka konuso da lumo el elektra lampeto.
+al Vaŝek kun la hundo blanka konuso da lumo el elektra lampeto.
 
-La lampeton tenis Míla tiel, ke la hundo kaj Vaôek silente kaj embarase staris en la mezo, nur la hundo murmuris.
+La lampeton tenis Míla tiel, ke la hundo kaj Vaŝek silente kaj embarase staris en la mezo, nur la hundo murmuris.
 
 Kaj sur la tero etendiĝis en la blankan lumkonuson du
 
@@ -4102,7 +4090,7 @@ paroj da kruroj, unu vira kaj unu malgranda kaj delikata en elegantaj ŝuetoj. S
 
 ŝuetoj kaj gvidis la okulojn supren, sed ĉe la genuoj finiĝis la rando de la lumkonuso.
 
-Vaôek ne estis malpli rabia ol la hundo, sed la amara
+Vaŝek ne estis malpli rabia ol la hundo, sed la amara
 
 kaj obstina trajto de lia vizaĝo tre baldaŭ ŝanĝiĝis, kiam
 
@@ -4110,13 +4098,13 @@ li ekvidis du delikatajn krurojn, brilantajn en la lumo de
 
 la lampeto kvazaŭ du brilaspektaj fiŝetoj.
 
-Vaôek staris malpli kolera, sed li staris kaj ne moviĝis.
+Vaŝek staris malpli kolera, sed li staris kaj ne moviĝis.
 
 Tiam eksonis tremanta kaj embarasita voĉo:
 
 ”Sinjoro, forkonduku la hundon, mi timas hundojn.”
 
-Vaôek serĉeme ekrigardis kontraŭ la lumon, poste li
+Vaŝek serĉeme ekrigardis kontraŭ la lumon, poste li
 
 altiris la hundon al si kaj, turninte sin senvorte, li foriris malsupren.
 
@@ -4203,11 +4191,11 @@ konsentis do, ke unu fojon ŝi venu denove vespere.
 
 Li sidis super la ŝtonrompejo sur sia kutima loko kaj
 
-studegis por la rigora ekzameno. La budo de Vaôek,
+studegis por la rigora ekzameno. La budo de Vaŝek,
 
 kvankam ĝi neniel ŝanĝiĝis, ne ĝenis lin en la studado.
 
-La vivo en ĝi kaj ĉirkaŭ ĝi simpliĝis, Vaôek alvenadis, foriradis kaj laboradis en la tombejoj de Koôíĝe aŭ Malvazinky kvazaŭ maŝino. La eksperimentoj — se li faris iajn
+La vivo en ĝi kaj ĉirkaŭ ĝi simpliĝis, Vaŝek alvenadis, foriradis kaj laboradis en la tombejoj de Koŝíĝe aŭ Malvazinky kvazaŭ maŝino. La eksperimentoj — se li faris iajn
 
 — okazis en la budo. La esploroj de Kovaĝík restis en la
 
@@ -4218,7 +4206,7 @@ La suno malleviĝis super Æepy, sed Míla ne venis.
 
 Kvankam li diris al si, ke ŝi nur ĝenas lin ĉi tie, li alkuli-miĝis al ŝia ĉeesto kaj ŝiaj ludemaj kaj facilanimaj paroloj, kiuj estis bonvena refreŝigo dum lia laboro. uste
 
-pro tio, ke hodiaŭ ŝi estis venonta vespere la unuan fojon post la renkontiĝo kun Vaôek kaj ĝuste pro tio, ke ŝi
+pro tio, ke hodiaŭ ŝi estis venonta vespere la unuan fojon post la renkontiĝo kun Vaŝek kaj ĝuste pro tio, ke ŝi
 
 hodiaŭ malfruis, li pensis pri ŝi: Horálek ne estis en Praha, tio ĝuste ebligis la kunvenon, li ne povis esti kaŭzo
 
@@ -4228,11 +4216,11 @@ antaŭtempe, ĉar li forveturis nur hieraŭ vespere al Vieno.
 
 Kvankam li iel timis la alvenon de Míla, tamen li fariĝis senpacienca. Li rigardis la poŝhorloĝon. Estis duono post la oka. La krepusko estis komenciĝonta.
 
-Gardi la budon ne estis necese, Vaôek foriris dum frua
+Gardi la budon ne estis necese, Vaŝek foriris dum frua
 
-posttagmezo al la tombejo en Koôíĝe kaj revenis proksimume je la sesa. Post netuta duonhoro li foriris verŝajne al Malvazinky. Li portis malgrandan paketon. Laŭ ĉi
+posttagmezo al la tombejo en Koŝíĝe kaj revenis proksimume je la sesa. Post netuta duonhoro li foriris verŝajne al Malvazinky. Li portis malgrandan paketon. Laŭ ĉi
 
-tiu cirkonstanco Kovaĝík konkludis, ke Vaôek pasigos la
+tiu cirkonstanco Kovaĝík konkludis, ke Vaŝek pasigos la
 
 nokton en Malvazinky.
 
@@ -4240,7 +4228,7 @@ Malheliĝis, kaj la studlibroj ne estis plu legeblaj. Kovaĝík fermis ilin kaj 
 
 ŝi ne venis.
 
-Lian meditadon interrompis paŝoj el direkto de la ŝoseo, ĉar iu rapide supreniris la deklivon. Singarde li ekprenis libron, li ne povis fidi al Vaôek. Sed aperis Míla,
+Lian meditadon interrompis paŝoj el direkto de la ŝoseo, ĉar iu rapide supreniris la deklivon. Singarde li ekprenis libron, li ne povis fidi al Vaŝek. Sed aperis Míla,
 
 emociita kaj sen ĉapelo; ŝiaj okuloj kaj vangoj brulis.
 
@@ -4269,7 +4257,7 @@ Denove ŝi rifuzis liajn manojn.
 
 ĉion.”
 
-”Kien vi volas? Estas tute egale, Vaôek foriris hodiaŭ
+”Kien vi volas? Estas tute egale, Vaŝek foriris hodiaŭ
 
 kaj mi supozas, ke li pasigos la nokton en Malvazinky.”
 
@@ -4296,7 +4284,7 @@ min, rakontu al mi ion pri vi kaj tio estos bela por mi.
 
 Karega Jarĉjo, forkonduku min de mi.”
 
-Li rakontis do al ŝi pri malgranda vilaĝeto sub Krkonoôe (Giganta Montaro), kie li naskiĝis, pri sia infanaĝo,
+Li rakontis do al ŝi pri malgranda vilaĝeto sub Krkonoŝe (Giganta Montaro), kie li naskiĝis, pri sia infanaĝo,
 
 pri buboj, kun kiuj li luktaĉis kaj kun kiuj li ŝteladis,
 
@@ -4412,9 +4400,7 @@ estis peko, sed kredu min, mi amis mian edzon; li estis
 
 estis lia peko. Mi supozis, ke estante kompaniano de
 
-bone prosperanta bankentrepreno, li havas ankaŭ konvenajn enspezojn; oni parolis ja multon pri brilegaj profitoj de la firmo, mi malŝparis senbride. Tiel mi kondukis la edzon tien, kie Hora volis havi lin. Kiam Hora ek-
-
-konis, ke estas oportuna momento, li venis kaj minacis
+bone prosperanta bankentrepreno, li havas ankaŭ konvenajn enspezojn; oni parolis ja multon pri brilegaj profitoj de la firmo, mi malŝparis senbride. Tiel mi kondukis la edzon tien, kie Hora volis havi lin. Kiam Hora ekkonis, ke estas oportuna momento, li venis kaj minacis
 
 min per ruinigo. Mi perdis la kapon, li surprizis min per
 
@@ -4532,7 +4518,7 @@ ekpalpi unu la alian kaj fine tamen ili kondukis sin je la
 
 manoj, kie la vojo permesis tion.
 
-En la kampoj antaŭ si oni rimarkis silueton de la tombeja muro en Koôíĝe kaj direktis sin al ĝi. ŝi demandis lin
+En la kampoj antaŭ si oni rimarkis silueton de la tombeja muro en Koŝíĝe kaj direktis sin al ĝi. ŝi demandis lin
 
 pri detaloj de la malgaja nokto, kiam oni trovis Manjon.
 
@@ -4558,9 +4544,9 @@ Poste ili aŭskultis timante eĉ ekspiri pli profunde. Malantaŭ la muro estis a
 
 Sur libera spaco antaŭ la kadavrejo li ekvidis blanketan korpon kuŝanta sur ĉerkportilo. Flanke kuŝis hundo
 
-kvazaŭ dormanta. Kiam li ekkonis, ke estas Vaôek, kiu
+kvazaŭ dormanta. Kiam li ekkonis, ke estas Vaŝek, kiu
 
-eliris el la kadavrejo, li ne atendis plu kaj kaŝis sin timan-te, ke Vaôek povus rimarki lntraŭ la firmamento
+eliris el la kadavrejo, li ne atendis plu kaj kaŝis sin timan-te, ke Vaŝek povus rimarki lntraŭ la firmamento
 
 heligita de luno.
 
@@ -4582,9 +4568,9 @@ apud la remizo? ĉu vi kuros tien?”
 
 kapablas.”
 
-”Sekve Vaôek denove forsavos sin.”
+”Sekve Vaŝek denove forsavos sin.”
 
-”ĉu tio do estis Vaôek?”
+”ĉu tio do estis Vaŝek?”
 
 ”Mi rekonis lin. ĉu vi atendus ĉi tie, mi reiros tien?”
 
@@ -4600,7 +4586,7 @@ pri io mi petas vin: Silentu!”
 
 Poste li kuris al la tombejo, rampis trans la muron de
 
-la flanko al Koôíĝe, por ke, kaŝita de tomboj kaj arboj, li
+la flanko al Koŝíĝe, por ke, kaŝita de tomboj kaj arboj, li
 
 venu nerimarkite laŭeble plej proksime al la kadavrejo.
 
@@ -4608,9 +4594,9 @@ La lastajn dudek metrojn li eble pli rampis ol iris.
 
 La luno bone prilumis la spacon antaŭ la kadavrejo,
 
-kie sur unu fino de la ĉerkportilo sidis Vaôek, vizaĝe
+kie sur unu fino de la ĉerkportilo sidis Vaŝek, vizaĝe
 
-kontraŭ li duone kuŝis, duone sidis juna laboristo. Vaôek
+kontraŭ li duone kuŝis, duone sidis juna laboristo. Vaŝek
 
 tenis lin je ambaŭ manoj, por ke li ne falu dorsen.
 
@@ -4619,7 +4605,7 @@ Kovaĝík rimarkis klare, ĉar li alproksimiĝis je kelkaj
 
 metroj, kiel de sur la vango de la senvesta laboristo strie
 
-fluas sango. Tio laŭŝajne malhelpis Vaôekon, ĉar li rekuŝigis la sangantan laboriston dorsen, deŝiris kelkajn
+fluas sango. Tio laŭŝajne malhelpis Vaŝekon, ĉar li rekuŝigis la sangantan laboriston dorsen, deŝiris kelkajn
 
 rubandojn de ĉemizo, kiun verŝajne li estis forpreninta
 
@@ -4631,15 +4617,15 @@ Post kelkaj minutoj malfermiĝis la okuloj de la laboristo.
 
 Ankaŭ de malproksime Kovaĝík rimarkis, ke la rigardo de la vundita laboristo estas rigardo de frenezulo. La
 
-revivigito elŝiris sin el la manoj de Vaôek kaj ekululis.
+revivigito elŝiris sin el la manoj de Vaŝek kaj ekululis.
 
-Vaôek surprizite foriris iom de la ĉerkportilo kaj malrapide retiriĝis al la kadavrejo sekvata de la rigardo de la
+Vaŝek surprizite foriris iom de la ĉerkportilo kaj malrapide retiriĝis al la kadavrejo sekvata de la rigardo de la
 
 strange murmuranta homo.
 
-Grandega salto, kiun faris la laboristo por atingi Vaôekon, finiĝis antaŭ la kadavreja pordo, malantaŭ kiu
+Grandega salto, kiun faris la laboristo por atingi Vaŝekon, finiĝis antaŭ la kadavreja pordo, malantaŭ kiu
 
-Vaôek enŝlosis sin.
+Vaŝek enŝlosis sin.
 
 Kio poste okazis, estis agoj de ono da terura sekundo.
 
@@ -4649,10 +4635,10 @@ kuŝantan sur la tero, provis disŝiri ĝin; poste li turnis ĝin kaj ĵetis en 
 
 kuregis sur ĉiuj kvar al la pordego, trans kiun li facile
 
-rampis kaj malaperis sur la vojo al Koôíĝe.
+rampis kaj malaperis sur la vojo al Koŝíĝe.
 
 
-Poste ankaŭ Vaôek elkuris el la kadavrejo kaj, atinginte la pordegon, transrampis ĝin kaj malaperis en la nokto.
+Poste ankaŭ Vaŝek elkuris el la kadavrejo kaj, atinginte la pordegon, transrampis ĝin kaj malaperis en la nokto.
 
 La unua penso, kiu elŝiris Kovaĝíkon el la teruro de ĉi
 
@@ -4691,7 +4677,7 @@ Klopodante rekonsciigi Mílan, li kaŭrigis sin al la tero,
 
 ĉar li ekaŭdis rapidajn piedfrapojn. Li supozis, ke tio
 
-estas Vaôek, sed li ne rekonis lin, ĉar la luno kaŝis sin
+estas Vaŝek, sed li ne rekonis lin, ĉar la luno kaŝis sin
 
 intertempe malantaŭ nuboj ariĝantaj laŭvice de oriento.
 
@@ -4737,7 +4723,7 @@ La tagmezaj ĵurnaloj skribis la sekvintan tagon esence
 
 jenon:
 
-*”La okazaĵo de la fino de aprilo, kiam apud la ŝoseo, kondukanta de Koôíĝe al Motol, oni trovis nudan knabinon, kiu* *la antaŭan tagon estis transportita kvazaŭ morta en la kadavrejon de la tombejo en Koôíĝe, ripetiĝis en sensacia maniero. *
+*”La okazaĵo de la fino de aprilo, kiam apud la ŝoseo, kondukanta de Koŝíĝe al Motol, oni trovis nudan knabinon, kiu* *la antaŭan tagon estis transportita kvazaŭ morta en la kadavrejon de la tombejo en Koŝíĝe, ripetiĝis en sensacia maniero. *
 
 *La polico montriĝis tiam — fine de aprilo — senforta. La*
 
@@ -4753,7 +4739,7 @@ jenon:
 
 *ĉirkaŭ la dekunua horo nokte oni vokis el la brikfarejo*
 
-*Klikovka la policon (la komisarejon en Koôíĝe), ke en la unua*
+*Klikovka la policon (la komisarejon en Koŝíĝe), ke en la unua*
 
 
 *vilao de la nova Kolonio Ladronka, kiu sola estas ĝis nun* *loĝata, okazis rabatako, dum kiu la atakinto estis mortpafita. *
@@ -4835,11 +4821,11 @@ jenon:
 
 *hundo mem luktaĉis kun la gardhundo, dum kio li bojis kaj* *ululis. ĉi tiu aserto rezultigis ridon ĉe la anoj de la komisiono. *
 
-*Ian konfuzon rezultigis la aserto de kelkaj laboristoj de la* *novkonstruaĵoj, ke en la mortinto ili rekonas sian kamaradon. Sed devas temi pri mireginde simila ulo, ĉar la koncer-nan laboriston, nomatan Smrâek, kiu mortis pro falo de trabaro, oni transportis ĝuste hieraŭ al la kadavrejo en Koôíĝe. *
+*Ian konfuzon rezultigis la aserto de kelkaj laboristoj de la* *novkonstruaĵoj, ke en la mortinto ili rekonas sian kamaradon. Sed devas temi pri mireginde simila ulo, ĉar la koncer-nan laboriston, nomatan Smrâek, kiu mortis pro falo de trabaro, oni transportis ĝuste hieraŭ al la kadavrejo en Koŝíĝe. *
 
 *Unu ano de la komisiono, verŝajne rememorante pri la*
 
-*trovo de morta junulino fine de la pasinta aprilo en Koôíĝe,* *sendis — pro ia antaŭsento — policanon al la tombejo por*
+*trovo de morta junulino fine de la pasinta aprilo en Koŝíĝe,* *sendis — pro ia antaŭsento — policanon al la tombejo por*
 
 *konstati, ĉu estas tie mortinto simila al la trovito. *
 
@@ -4862,7 +4848,7 @@ Jen la sciigoj de unu ĵurnalo, sed aperis ankaŭ pli akraj, esprimantaj senresp
 
 la fino de aprilo, ebligis al nekonata krimulo daŭrigi siajn krimojn.
 
-Plej grandan konfuzon rezultigis la okazaĵo kompreneble en Koôíĝe, kie en la proksimaj kolonioj oni sekurigis familiajn dometojn per barikadoj kaj hundojn oni
+Plej grandan konfuzon rezultigis la okazaĵo kompreneble en Koŝíĝe, kie en la proksimaj kolonioj oni sekurigis familiajn dometojn per barikadoj kaj hundojn oni
 
 kaŝis en tolaĵlavejoj, por ke ili ne fariĝu viktimoj de iu
 
@@ -5177,7 +5163,7 @@ Matene Kovaĝík sonorigis al la servistino kaj ordonis
 
 al ŝi, ke ŝi venigu senprokraste la hejmkuraciston de la
 
-familio Horálek. Je sia ĝojo li eksciis, ke tio estas doktoro Nesveda el Koôíĝe, lia bona konato.
+familio Horálek. Je sia ĝojo li eksciis, ke tio estas doktoro Nesveda el Koŝíĝe, lia bona konato.
 
 ĉi tiu povis nur aprobi, kion aranĝis Kovaĝík. Sed solvota estis la problemo, kiu restos ĉe Míla, kiun oni ne
 
@@ -5378,7 +5364,7 @@ La sekvantaj du tagoj alportis neniajn novaĵojn. Míla
 
 tiom malfortiĝis, ke ŝi estis kvazaŭ lanugero. Posttagmeze Kovaĝík eliris promeni; la unuan fojon post la fatala
 
-nokto denove li estis ekstere. Li iris ĝis super la ŝtonrompejon estante scivola, kio okazis kun Vaôek. Li ne dubis,
+nokto denove li estis ekstere. Li iris ĝis super la ŝtonrompejon estante scivola, kio okazis kun Vaŝek. Li ne dubis,
 
 ke denove oni arestis lin. En la barejo estis trankvile.
 
@@ -5388,7 +5374,7 @@ brikfarejo. Li malsupreniris al li esperante, ke li ekscios
 
 ion interesan.
 
-”ĉu vi vidis nian Vaôek?”
+”ĉu vi vidis nian Vaŝek?”
 
 ”Antaŭ nelonge li foriris al la tombejo.”
 
@@ -5402,14 +5388,14 @@ El nia familio ni estas hejme nur du, kvankam entute ni
 
 estas ses.”
 
-La malsano de Míla igis Kovaĝíkon forgesi pri Vaôek,
+La malsano de Míla igis Kovaĝíkon forgesi pri Vaŝek,
 
 
 unuvorte li ne havis tempon por li, tamen nun li estis
 
-kontenta, ke Vaôek ne estas arestita. Li ne havis plu tiom
+kontenta, ke Vaŝek ne estas arestita. Li ne havis plu tiom
 
-da intereso pri la persono de Vaôek, kiom pri liaj agoj. Li
+da intereso pri la persono de Vaŝek, kiom pri liaj agoj. Li
 
 promesis al si, ke eĉ unu paŝon li ne foriros de la loko
 
@@ -5421,17 +5407,17 @@ Enpensiĝinta li iris reen laŭlonge de la brikfarejo kaj
 
 levis la kapon nur, kiam li ekaŭdis ies paŝojn senpere
 
-antaŭ si. Tio estis Vaôek kaj la unuan fojon ili reciproke
+antaŭ si. Tio estis Vaŝek kaj la unuan fojon ili reciproke
 
-enrigardis siajn okulojn. Vaôek forturnis la kapon. Tiam
+enrigardis siajn okulojn. Vaŝek forturnis la kapon. Tiam
 
-denove Kovaĝík ekmeditis, ke li vidis lin jam ie, sed neniel li kapablis rememori, kie. Tamen li kredis, ke li renkontiĝis jam kun Vaôek ie en Praha.
+denove Kovaĝík ekmeditis, ke li vidis lin jam ie, sed neniel li kapablis rememori, kie. Tamen li kredis, ke li renkontiĝis jam kun Vaŝek ie en Praha.
 
 Li iris ĝis la tombejo, kie gardis iu fremda homo; la
 
 tombisto estis ankoraŭ en aresto. Revenante, li ne povis
 
-forgesi la renkontiĝon kun Vaôek, ĉiam pripensante, kie
+forgesi la renkontiĝon kun Vaŝek, ĉiam pripensante, kie
 
 li jam vidis lin.
 
@@ -5583,7 +5569,7 @@ li kelkajn rozojn el la bukedo devenanta supoze de Mandelinka.
 
 Li promesis al si, ke havante sufiĉe da libera tempo li
 
-observos nun Vaôekon pli bone. Kovaĝík ne plenumis ĉi
+observos nun Vaŝekon pli bone. Kovaĝík ne plenumis ĉi
 
 tiun promeson, kiun li donis al si, li falis en rondon de
 
@@ -5611,7 +5597,7 @@ tiom malvarma, motivante tion per la cirkonstanco, ke
 
 kaj kial ŝi malsaniĝis. ŝi ĉagreniĝas, ke ŝi parolis pri
 
-Vaôek, ĉar nun kaj la edzo kaj Hora, kiu denove trudis
+Vaŝek, ĉar nun kaj la edzo kaj Hora, kiu denove trudis
 
 sin al ili, ĝenas ŝin per demandoj. ŝi petis, ke ŝia kara Jarĉjo venu, ĉar ŝi sopiras je li.
 
@@ -5630,17 +5616,17 @@ taŭga riglilo sur la pordo al la loĝejo de Horálek. Li decidiĝis, ke nun ne 
 
 kvankam la letero malkaŝis la unuan ekkuron de sincereco de Míla, kiu tamen ankoraŭ tre baldaŭ bremsis.
 
-Li diris al si, ke morgaŭ li rekomencos spioni la misteran Vaôek kaj per tio estis finita por la hodiaŭa tago la
+Li diris al si, ke morgaŭ li rekomencos spioni la misteran Vaŝek kaj per tio estis finita por la hodiaŭa tago la
 
-afero de Koôíĝe.
+afero de Koŝíĝe.
 
 Frumatene li iris efektive al tramo numero naŭ, kiu
 
-veturigis lin ĝis fino de malnova Koôíĝe. Li ekokupis sian
+veturigis lin ĝis fino de malnova Koŝíĝe. Li ekokupis sian
 
 malnovan observejon kaj kontenta li enspiris la puran
 
-matenan aeron. La birdaro ˛ore kantis en la arbareto. Al
+matenan aeron. La birdaro ĥore kantis en la arbareto. Al
 
 Kovaĝík estis agrable, tial li kuŝiĝis dorsen malzorgante
 
@@ -5648,7 +5634,7 @@ sian observadon. Li disportadis siajn pensojn sur la
 
 branĉojn kaj ŝanĝadis ilin al birdoj de ĉiuj koloroj.
 
-ĉirkaŭ tagmezo hunda bojado vekis lin el malprofunda dormeto; li konjektis, ke Vaôek portas nutraĵon al la
+ĉirkaŭ tagmezo hunda bojado vekis lin el malprofunda dormeto; li konjektis, ke Vaŝek portas nutraĵon al la
 
 hundoj. Sed la bojado ne ĉesis. Kun ĉagrena scivolemo
 
@@ -5656,7 +5642,7 @@ Kovaĝík leviĝis por rigardi, kio okazas.
 
 Li estis efektive surprizita de tio, kion li vidis. En la
 
-budon de Vaôek penegis eniri Hora kaj Horálek, sed sensukcese. Vaôek ne estis hejme, nur la hundoj bonvenigis
+budon de Vaŝek penegis eniri Hora kaj Horálek, sed sensukcese. Vaŝek ne estis hejme, nur la hundoj bonvenigis
 
 ilin. Poste ili foriris hejmen laŭlonge de la brikfarejo.
 
@@ -5664,11 +5650,11 @@ ilin. Poste ili foriris hejmen laŭlonge de la brikfarejo.
 
 tutan posttagmezon ĝis la vespero, sed li ekvidis neniun
 
-plu, nek Vaôek-on, nek Horan, nek Horálkon. Vespere
+plu, nek Vaŝek-on, nek Horan, nek Horálkon. Vespere
 
 per fajfsignalo li venigis la bubon elirantan el la brikfarejo.
 
-ĉi tiu rakontis, ke du sinjoroj el la kolonio jam dufoje vizitis Vaôek-on, hieraŭ vespere ili estis almenaŭ unu
+ĉi tiu rakontis, ke du sinjoroj el la kolonio jam dufoje vizitis Vaŝek-on, hieraŭ vespere ili estis almenaŭ unu
 
 horon ĉe li.
 
@@ -5718,15 +5704,15 @@ edzo, sed li malbone komprenis min. Poste mi diris al li
 
 nenion plu, sed li fariĝis malkonfidema. La servistino
 
-raportis al mi, ke kun Hora ili vizitis tiun Vaôek. Mi petis la edzon dum la ĉeesto de Hora, ke li ne plu iru tien.
+raportis al mi, ke kun Hora ili vizitis tiun Vaŝek. Mi petis la edzon dum la ĉeesto de Hora, ke li ne plu iru tien.
 
-Hora ridis kaj rakontis al mi, ke Vaôek entute ne estas tia
+Hora ridis kaj rakontis al mi, ke Vaŝek entute ne estas tia
 
 malbonulo kaj ke tio, kion vi opinias pri li, estas nura
 
 elpensaĵo. Oni volis nur trankviligi min, mi scias.”
 
-”Kial kaj kiel ili sukcesis konatiĝi kun Vaôek?”
+”Kial kaj kiel ili sukcesis konatiĝi kun Vaŝek?”
 
 ”Hora elpensis tion. Iu bubo venis ĉi tien kaj demandis, ĉu nia hundo eble perdis la impostmarkon. Li diris,
 
@@ -5749,7 +5735,7 @@ supozas, ke ili iris demandi lin, kie li havas nian hundon.”
 
 li.”
 
-”Tio ne estas kredebla, ĉar tio, kion faras Vaôek, estas
+”Tio ne estas kredebla, ĉar tio, kion faras Vaŝek, estas
 
 laŭleĝe puninda; du prudentaj viroj devas konscii tion.”
 
@@ -5759,7 +5745,7 @@ laŭleĝe puninda; du prudentaj viroj devas konscii tion.”
 
 ”Ion plian vi ne scias? Kaj kio vin tiel timigis?”
 
-”El iliaj paroloj en la apuda ĉambro mi eksciis, antaŭhieraŭ, ke vespere ili intencas iri al Vaôek, ja ke ili eĉ interkonsentis iel kun li pri tio. Hora klopodis persvadi
+”El iliaj paroloj en la apuda ĉambro mi eksciis, antaŭhieraŭ, ke vespere ili intencas iri al Vaŝek, ja ke ili eĉ interkonsentis iel kun li pri tio. Hora klopodis persvadi
 
 mian edzon, ke li ne timu kaj senskrupule iru tien. Tio
 
@@ -5820,7 +5806,7 @@ La interparolo fariĝis pli gaja kaj pli trankvila. Kovaĝík
 
 estus ŝatinta demandi plu pri la vizitoj de ambaŭ viroj ĉe
 
-Vaôek, sed li mem estis kontenta, ke Míla forgesis ĉi tiun
+Vaŝek, sed li mem estis kontenta, ke Míla forgesis ĉi tiun
 
 aferon kaj ke sur ŝiaj ĝis nun kaviĝintaj vangoj aperas
 
@@ -5886,7 +5872,7 @@ El la korto eksonis brua bojado de hundoj.
 
 faras bruegon, li diris al mi, ke ili ne restos ĉi tie. Mi ne scias, kial li aĉetis ilin, kaj la edzo respondis elturniĝe-me al mi.”
 
-Kovaĝík ekpensis, ke temas pri donaco por Vaôek, sed
+Kovaĝík ekpensis, ke temas pri donaco por Vaŝek, sed
 
 li ne volis dum la ĉeesto de Míla paroli plu pri li.
 
@@ -5935,17 +5921,17 @@ ilin. Míla diris, ke Hora aĉetis ilin, kaj Horálek ludas do
 
 eble nur rolon de sendito. Sed rimarkinde estis, ke kun
 
-Horálek venis ankaŭ Vaôek: la kunveno estis do interkonsentita.
+Horálek venis ankaŭ Vaŝek: la kunveno estis do interkonsentita.
 
 Kiel estis rimarkeble eĉ de malproksime, Horálek
 
-estas bonhumora, kelkfoje li ekfrapis la ŝultron de Vaôek
+estas bonhumora, kelkfoje li ekfrapis la ŝultron de Vaŝek
 
 kaj dum la tuta vojo al la budo vigle gestadis per manoj.
 
-Male Vaôek iris apud li sufiĉe flegme.
+Male Vaŝek iris apud li sufiĉe flegme.
 
-Apud la barejo Vaôek transprenis la hundojn kaj eniris. En la barejo ekestis nepriskribebla bruego. La hundoj en la barejo ekatakis la novalvenintojn kaj Vaôek
+Apud la barejo Vaŝek transprenis la hundojn kaj eniris. En la barejo ekestis nepriskribebla bruego. La hundoj en la barejo ekatakis la novalvenintojn kaj Vaŝek
 
 devis multe penegi por trankviligi siajn subulojn. La dogojn li lasis alĉenigitaj, nur buŝkorbojn li deprenis de ili.
 
@@ -5953,7 +5939,7 @@ Mirige estis, kiel ankaŭ ĉi tiuj du hundoj, kiujn li havis
 
 en la manoj la unuan fojon, obeis lin je vorto.
 
-Tiun vesperon Vaôek restis en la budo kaj eliris nur
+Tiun vesperon Vaŝek restis en la budo kaj eliris nur
 
 kelkfoje por rigardi la novajn hundojn. La malnovajn li
 
@@ -5963,13 +5949,13 @@ Malsato devigis Kovaĝíkon forlasi sian observejon
 
 antaŭ la vespera krepusko.
 
-La sekvintan tagon Kovaĝík eksciis el la tagmezaj ĵurnaloj, ke iu Vaôek, pri kiu ĝis nun io pli detala ne estas
+La sekvintan tagon Kovaĝík eksciis el la tagmezaj ĵurnaloj, ke iu Vaŝek, pri kiu ĝis nun io pli detala ne estas
 
 konata, sed kiu estis okupita kiel helpanto en la tombejo
 
-de Koôíĝe kaj siatempe estis arestita en rilato al la trovita morta knabino en Koôíĝe, hodiaŭ nokte estis disŝiregita
+de Koŝíĝe kaj siatempe estis arestita en rilato al la trovita morta knabino en Koŝíĝe, hodiaŭ nokte estis disŝiregita
 
-de hundoj, kiujn li bredis en sia budo proksime al brikfarejo de Beâka en Koôíĝe.
+de hundoj, kiujn li bredis en sia budo proksime al brikfarejo de Beâka en Koŝíĝe.
 
 Posttagmeze la servistino alportis al Kovaĝík leteron
 
@@ -5979,10 +5965,10 @@ kiel li promesis. ŝi skribis:
 
 ”Ni estos solaj, mia edzo forveturas hodiaŭ. Mi estas
 
-pli trankvila; kiel vi certe scias jam, Vaôek estis disŝiregita de hundoj.”
+pli trankvila; kiel vi certe scias jam, Vaŝek estis disŝiregita de hundoj.”
 
 
-Ne estis gajige por Kovaĝík iri preter la budo de Vaôek.
+Ne estis gajige por Kovaĝík iri preter la budo de Vaŝek.
 
 Li venis malfrue, pri tio li ne dubis plu; la budon gardis
 
@@ -6009,7 +5995,7 @@ Li hezitis iom, antaŭ ol li kisis ŝin.
 
 ”Iom melankolia, tial ni bone interkompreniĝos.”
 
-”Kompatinda Vaôek. Mi bedaŭras lin.”
+”Kompatinda Vaŝek. Mi bedaŭras lin.”
 
 ”ĉu vi legis la hodiaŭajn tagmezajn ĵurnalojn?”
 
@@ -6021,9 +6007,9 @@ Li ree kunfaldis la gazeton kaj formetis ĝin.
 
 ”Laŭ via deziro! Oni sukcesis malkaŝi, kiu efektive
 
-estis tiu nia Vaôek. Vi ne divenus tion, eĉ se vi cerbumus
+estis tiu nia Vaŝek. Vi ne divenus tion, eĉ se vi cerbumus
 
-tre longe. La nomo de Vaôek estas Václav Polavskë. Li
+tre longe. La nomo de Vaŝek estas Václav Polavskë. Li
 
 loĝis ie en Vinohrady preskaŭ apud la bierfarejo. Li estis
 
@@ -6033,20 +6019,18 @@ unu el la plej bonaj disĉiploj — se li ne estis la plej bona
 
 grandan atenton de la sciencularo. Kiel mi diru tion al vi,
 
-li estas pli ol nia Steinach. Dum la lasta tempo Vaôek-
-
-Polavskë venis nur malofte al la instituto en la Kaŭlichdomo sur la Karlo-placo pretekstante preparojn por la
+li estas pli ol nia Steinach. Dum la lasta tempo VaŝekPolavskë venis nur malofte al la instituto en la Kaŭlichdomo sur la Karlo-placo pretekstante preparojn por la
 
 ekzameno. Efeklive li dungigis sin al tombistaj laboroj
 
-de Koôíĝe. ŝajnas, ke fine la tiel nomata sensacio de Koôíĝe estos klarigita.”
+de Koŝíĝe. ŝajnas, ke fine la tiel nomata sensacio de Koŝíĝe estos klarigita.”
 
 
-”ĉu vi supozas, ke Vaôek dungigis sin al tombistaj laboroj por povi …; tio estas terura.”
+”ĉu vi supozas, ke Vaŝek dungigis sin al tombistaj laboroj por povi …; tio estas terura.”
 
 ”La plej interesa cirkonstanco en la afero estas, ke mi
 
-mem konis lin; ankaŭ ni nomis lin Vaôek. Tial li ŝajnis al
+mem konis lin; ankaŭ ni nomis lin Vaŝek. Tial li ŝajnis al
 
 mi tiel konata kaj tial li forturnis la kapon, kiam mi renkontis lin apud la brikfarejo. Pli frue li estis ĉiam glatrazita, sed nun li portis barbon ĉe la tempioj; tio erarigis
 
@@ -6083,7 +6067,7 @@ al vi inviteton. Kaj jen, vi estas ĉi tie!”
 
 La komisaro, kiu arestis Kovaĝíkon en la tombejo en
 
-Koôíĝe, ne preterlasis skui nun lian manon kiel eble plej
+Koŝíĝe, ne preterlasis skui nun lian manon kiel eble plej
 
 amike.
 
@@ -6099,7 +6083,7 @@ li konis jam. Li eksciis, ke ili ŝatus paroli kun Horálek por ekscii ion pli d
 
 demandis, ĉu ne estus eble paroli kun la sinjorina moŝto, kiu certe ĉeestas.
 
-ĉi tiu entiro de Horálek en la aferon de Vaôek — kion
+ĉi tiu entiro de Horálek en la aferon de Vaŝek — kion
 
 cetere oni povis atendi — ne plaĉis al Kovaĝík; li timis, ke
 
@@ -6120,7 +6104,7 @@ aferoj ĝuste en interkonsento kun sia kompaniano, aliflanke, sed tion mi ne pov
 
 kiel mi aĉetis — sinroro Hora laŭdire mem aĉetis la koncernajn hundojn, kiuj plirapidigis la solvon de la dramo
 
-de Koôíĝe. Se vi demandus afable sinjoron Hora, eble vi
+de Koŝíĝe. Se vi demandus afable sinjoron Hora, eble vi
 
 ekscius baldaŭ pli multe ol ĉi tie de la sinjorina moŝto.
 
@@ -6316,7 +6300,7 @@ Verdire mi estas kulpa pri mia miriga forgesemo. Kaj
 
 nun mi ne scias, kion mi diru ĉe la polico. Mallonge: Mi
 
-ne kapablas rememori, kie mi aĉetis la dogojn, kiuj frutempe helpis al Vaôek en la alian mondon. Nun la estimata komisiono intencas dedukti iajn konkludojn el la
+ne kapablas rememori, kie mi aĉetis la dogojn, kiuj frutempe helpis al Vaŝek en la alian mondon. Nun la estimata komisiono intencas dedukti iajn konkludojn el la
 
 afero. ĉu eble vi rememoras afable la nomon de la homo, kiu kondukis la hundojn ĉi tien?”
 
@@ -6388,7 +6372,7 @@ En la manĝoĉambro atendis la emociita Míla kun demando en la okuloj. Li diris
 
 ”Ni atendu! Kiu scias, kiel evoluos la afero kaj kion li
 
-havas kun Vaôek.”
+havas kun Vaŝek.”
 
 Míla estis laca pro emocio, tial li invitis ŝin enlitiĝi kaj
 
@@ -6503,7 +6487,7 @@ daŭrigis, kvazaŭ tio estus vera.”
 
 demandoj, kiujn oni faris al mi, la polico supozas, ke
 
-Hora ludis gravan rolon en la tuta afero de Vaôek-Polavskë. Vi scias, ke mi ne ŝatas lin, tamen mi klopodis plifaciligi lian pozicion. Ne pro li mem, sed por ebligi sindefendon al via edzo.”
+Hora ludis gravan rolon en la tuta afero de Vaŝek-Polavskë. Vi scias, ke mi ne ŝatas lin, tamen mi klopodis plifaciligi lian pozicion. Ne pro li mem, sed por ebligi sindefendon al via edzo.”
 
 ”Do mia edzo ankaŭ!”
 
@@ -6531,7 +6515,7 @@ min.”
 
 kunveno je la dua horo kun docento ŝafaĝík en la biologia instituto sur la Karlo-placo.
 
-”ĉu en la instituto, kiun frekventis Vaôek?”
+”ĉu en la instituto, kiun frekventis Vaŝek?”
 
 ”Tute ĝuste; mi supozis, ke mi havas sufiĉajn sciojn en
 
@@ -6580,27 +6564,27 @@ vi dirus, ke mi estas prava.”
 
 okupas sin profesoro N. kaj kiujn klopodis solvi laŭ sia
 
-metodo la genia Vaôek. Jes, Polavskë estis geniulo. Ni ne
+metodo la genia Vaŝek. Jes, Polavskë estis geniulo. Ni ne
 
 atentas tion, kion la polico diros pri li.”
 
-”Do tio estis efektive eksperimentoj, kion faris Vaôek?”
+”Do tio estis efektive eksperimentoj, kion faris Vaŝek?”
 
 ”Nepre! Docento ŝafaĝík laboris kun li tiom, kiom da
 
-siaj esploroj konfidis Polavskë al li. Sed la eksperimentojn en Koôíĝe li entreprenis je propra risko, ĉar ili superis la tiel nomatajn leĝajn limojn. Ôafaĝík rakontis al mi
+siaj esploroj konfidis Polavskë al li. Sed la eksperimentojn en Koŝíĝe li entreprenis je propra risko, ĉar ili superis la tiel nomatajn leĝajn limojn. Ŝafaĝík rakontis al mi
 
 multon interesan pri Polavskë, pro kies malfeliĉa morto suferis la scienco nekompenseblan perdon eble por
 
 multaj jaroj. Verdire estas problemo, ĉu unu genieco povas esti anstataŭigata per alia.”
 
-”Sed, se hundoj ne estus disŝiregintaj Vaôekon, oni
+”Sed, se hundoj ne estus disŝiregintaj Vaŝekon, oni
 
 estus malliberigintaj lin en plej proksima tempo je kelke da jaroj.”
 
 ”Ankaŭ eble, pri tio ni eĉ ne pensis. Tio ne okazos plu.
 
-La scienca laboro de Vaôek iris riskan vojon, sur kiu ne
+La scienca laboro de Vaŝek iris riskan vojon, sur kiu ne
 
 sekvos lin baldaŭ iu alia. Domaĝe, ke el liaj eksperimentoj postrestis tiel malmulte.”
 
@@ -6633,24 +6617,24 @@ mem, afero, kiu meritas plej grandan respekton kaj estimon.
 
 La eksperimento estis riska kaj ne sukcesis tiom, ke
 
-Vaôek ne perdu la regon super la rabia besto, kiu krome
+Vaŝek ne perdu la regon super la rabia besto, kiu krome
 
-estis vundita. Sed la mortvundita Vaôek havis ankoraŭ
+estis vundita. Sed la mortvundita Vaŝek havis ankoraŭ
 
 tiom da forto por forigi ĉiujn postsignojn de sia eksperimento. Nur poste verŝajne ekatakegis lin ambaŭ hundoj, kiam li estis malfortigita pro sangoperdo kaj ne kapablis plu defendi sin. Nur la kadavro de unu hundo
 
-estas en niaj manoj. Vaôek estis tute disŝiregita, tiel ke
+estas en niaj manoj. Vaŝek estis tute disŝiregita, tiel ke
 
 dum la sekcado oni trovis nenion. Tamen docento ŝafaĝík havas kelkajn supozojn, ĉar estis permesite al li
 
 partopreni la sekcadon.
 
 
-Hodiaŭ posttagmeze ni daŭrigos la esplorojn. Ni posedas treege valoran gvidilon: kelkajn notojn fluge skribitajn de Vaôek sur kovrilo de ia publikaĵo dum ia eksperimento ĉe docento ŝafaĝík. Vaôek forgesis forigi ilin:
+Hodiaŭ posttagmeze ni daŭrigos la esplorojn. Ni posedas treege valoran gvidilon: kelkajn notojn fluge skribitajn de Vaŝek sur kovrilo de ia publikaĵo dum ia eksperimento ĉe docento ŝafaĝík. Vaŝek forgesis forigi ilin:
 
 por ni ili povas esti gvidlumo.”
 
-”Mi ne komprenas sufiĉe bone. Kion do celis Vaôek?”
+”Mi ne komprenas sufiĉe bone. Kion do celis Vaŝek?”
 
 ”Pramalnovan klopodon de la tuta homaro: malproksimigi morton. Li iris sian vojon, sed apogante sin je rezultoj de sciencaj esploroj kaj studoj de personoj, kiujn
 
@@ -6687,7 +6671,7 @@ Vi ne atentis eble gazetan sciigon, ke profesoro Wilhelm en Santiago en ĉilio p
 
 Samtempe estis ege plibonigita la stato de nervĉeloj. El
 
-tio li deduktas gravan signifon por la kuracado de ˛loretikaj statoj kaj de gravaj anemioj.
+tio li deduktas gravan signifon por la kuracado de ĥloretikaj statoj kaj de gravaj anemioj.
 
 Mi opinias, ke Polavskë, apogante sin je esploroj de
 
@@ -6743,7 +6727,7 @@ Tio signifus: La vivaj substancoj portas en si la tendencon je absoluta kvieto.
 
 Pri ĉi tiu limo inter la vivo kaj morto laboris Polavskë.
 
-Ôafaĝík apogante sin nun je la rezultoj de la agado de Polavskë en Koôíĝe ne hezitas deklari, ke Vaôek treege antaŭis nin; li atingis tion, kion eble ni ne atingos eĉ post
+Ŝafaĝík apogante sin nun je la rezultoj de la agado de Polavskë en Koŝíĝe ne hezitas deklari, ke Vaŝek treege antaŭis nin; li atingis tion, kion eble ni ne atingos eĉ post
 
 jaroj.
 
@@ -6809,17 +6793,17 @@ Knabo vokanoncis tie lundajn gazetojn kaj ofertis ilin
 
 kriante:
 
-”Pliaj viktimoj de la problemo de Koôíĝe.”
+”Pliaj viktimoj de la problemo de Koŝíĝe.”
 
 Li aĉetis la gazeton kaj sub dikpresita titolo li legis, ke
 
 dum la hodiaŭa nokto aliĝis nova tragika ero al la ĉeno
 
-de la okazaĵoj en Koôíĝe.
+de la okazaĵoj en Koŝíĝe.
 
 *La konata bankisto Hora, kiu estis jam menciita ankaŭ en*
 
-*la rilato al okazaĵoj en Koôíĝe kaj nun denove estis demandesplorata, mortpafis hodiaŭ en la nokto sian kompanianon* *Horálek. La edzino de Horálek suferis tre gravan nervŝokon. *
+*la rilato al okazaĵoj en Koŝíĝe kaj nun denove estis demandesplorata, mortpafis hodiaŭ en la nokto sian kompanianon* *Horálek. La edzino de Horálek suferis tre gravan nervŝokon. *
 
 *Pliaj detaloj en la lastaj sciigoj. *
 
@@ -6903,7 +6887,7 @@ akuzo — pro malhonestaj kialoj.
 
 La akuzo vaste priskribis la murdmanieron. Hora starigis ŝtupetaron el la ĝardeno al la fenestro de la dormoĉambro de Horálek kaj trapafinte du fenestrovitrojn li
 
-inside mortpafis sian kompanianon Horálek per du pafoj en la bruston, el kiuj unu trafis la koron. Post la murdo li mem akuzis sin ĉe la komisarejo en Koôíĝe.
+inside mortpafis sian kompanianon Horálek per du pafoj en la bruston, el kiuj unu trafis la koron. Post la murdo li mem akuzis sin ĉe la komisarejo en Koŝíĝe.
 
 Kiel motivon la akuzo indikis klopodon de la akuzito,
 
@@ -6911,7 +6895,7 @@ akiri la edzinon de la murdito, pri kio estos aŭdata kiel
 
 atestantino la servistino de la murdito, krome klopodo,
 
-venĝi sin pro denunco, kiun faris Horálek pri la akuzito en la konata afero en Koôíĝe finita per la morto de
+venĝi sin pro denunco, kiun faris Horálek pri la akuzito en la konata afero en Koŝíĝe finita per la morto de
 
 Václav Polavskë.
 
@@ -7001,7 +6985,7 @@ rekonsciiĝinte.
 
 Bruo de emocio plenigis la asizan ĉambregon, kiam
 
-estis vokita la servistino de Horálek, Mario Bartoôková,
+estis vokita la servistino de Horálek, Mario Bartoŝková,
 
 sur kies deklaroj estis fonditaj la motivoj de la akuzo.
 
@@ -7011,7 +6995,7 @@ post li, ŝi ĵuru, ke ŝi diros la veron kaj nenion ol la veron, al kio helpu �
 
 mano, kvazaŭ ŝi devus fali.
 
-”ĉu via nomo estas Mario Bartoôková, ĉu vi estas civitanrajta en Beroun, jes?”
+”ĉu via nomo estas Mario Bartoŝková, ĉu vi estas civitanrajta en Beroun, jes?”
 
 ”Mi petas, jes.”
 
@@ -7204,9 +7188,9 @@ Hora.”
 
 ”Bone, ni demandos ŝin pri tio. Atestantino, via demandesploro estas finita, tamen restu ĉi tie por la okazo, ke ni bezonos vin ankoraŭ.”
 
-Poste estis demandata Boòena Beránková, la kuiristino de Horálek. ŝi konfirmis la deklarojn de Bartoôková.
+Poste estis demandata Boòena Beránková, la kuiristino de Horálek. ŝi konfirmis la deklarojn de Bartoŝková.
 
-”Antaŭe vi diris al ni, Mario Bartoôková, ke en la dormoĉambro, kiam vi trovis sinjoron Horálek morta kaj
+”Antaŭe vi diris al ni, Mario Bartoŝková, ke en la dormoĉambro, kiam vi trovis sinjoron Horálek morta kaj
 
 sinjorinon sveninta, vi diris: ’Tion faris li.’ Kiun vi celis, dirante tion kaj kial vi diris tion?”
 
@@ -7249,7 +7233,7 @@ Inter la aŭskultantaro estis multaj personoj, kiuj konis
 
 Kovaĝíkon laŭnome el la tempo de la unua okazaĵo en
 
-Koôíĝe, sed ne malpli multaj estis ankaŭ tiuj, kiuj vidis lin en la societo de la mortinta Horálková kaj de ŝia edzo,
+Koŝíĝe, sed ne malpli multaj estis ankaŭ tiuj, kiuj vidis lin en la societo de la mortinta Horálková kaj de ŝia edzo,
 
 jen siatempe en la Nacia Teatro, kio estis nekutima, jen
 
@@ -7270,9 +7254,9 @@ sinjorino Horálková.
 
 Kovaĝík menciis, ke li estis hejma instruisto de Horálková, kiel poste studoj kondukis lin al alia laboro kaj
 
-fine, kiel la unua okazaĵo en Koôíĝe direktis lin en la
+fine, kiel la unua okazaĵo en Koŝíĝe direktis lin en la
 
-kamparon de Koôíĝe, kie denove li renkontiĝis kun sinjorino Horálková kaj tiam verdire li konatiĝis kun Horá-
+kamparon de Koŝíĝe, kie denove li renkontiĝis kun sinjorino Horálková kaj tiam verdire li konatiĝis kun Horá-
 
 lek, kun kiu antaŭ unu jaro li parolis nur kelke da vortoj.
 
@@ -7413,9 +7397,7 @@ pruvos certe vian aserton.”
 
 ”Se mi klarigu la agadon de sinjoro Hora, mi devas
 
-reiri al la tempo antaŭ la edziniĝo de sinjorino Horálková. Personoj, kiuj estis proksimaj al sinjorino Horálková, certe scias ankoraŭ, ke antaŭ pli ol unu jaro ŝi estis fianĉino de sinjoro Hora. Li estas kulpa, ke ne efek-
-
-tiviĝis la edziĝo. Inside sinjoro Hora poste sukcesis subŝovi sinjoron Horálek kiel novan svatanton, kiu ankaŭ —
+reiri al la tempo antaŭ la edziniĝo de sinjorino Horálková. Personoj, kiuj estis proksimaj al sinjorino Horálková, certe scias ankoraŭ, ke antaŭ pli ol unu jaro ŝi estis fianĉino de sinjoro Hora. Li estas kulpa, ke ne efektiviĝis la edziĝo. Inside sinjoro Hora poste sukcesis subŝovi sinjoron Horálek kiel novan svatanton, kiu ankaŭ —
 
 helpata de sinjoro Hora — fariĝis edzo.
 
@@ -7545,7 +7527,7 @@ vi konfesis vian kulpon kaj postulis esti kondamnita;
 
 nun subite vi asertas, ke Horálek mortpafis sin mem. Jen
 
-sur la tablo kuŝas la revolvero, kiun vi deponis en la polica gardistejo en Koôíĝe. ĉu estis mortpafita per ĝi Horá-
+sur la tablo kuŝas la revolvero, kiun vi deponis en la polica gardistejo en Koŝíĝe. ĉu estis mortpafita per ĝi Horá-
 
 lek?”
 
@@ -7749,7 +7731,7 @@ Polavskë. Tio estis la hundo, kun kiu Polavskë efektivigis la eksperimenton en
 
 Rekte ili ekatakis Polavskën, ke ili konas lian agadon
 
-en Koôíĝe kaj denuncos lin.
+en Koŝíĝe kaj denuncos lin.
 
 Komence Polavskë estis konsternita, sed laŭ niaj demandoj li konkludis baldaŭ, ke liaj eksperimentoj interesas nin pli multe, ol ke ni volus denunci lin ĉe la aŭtoritatoj. Li petis, ke ni lasu al li ankoraŭ kelke da tagoj
 
@@ -8330,7 +8312,7 @@ ruĝa, kiel mi premis ĝin al la muro.
 
 Sed Hora fariĝis prudenta. Li ŝanĝis la veston kaj antaŭtagmeze proksimume je la deka li eliris; kaj ni estis
 
-prezentontaj nin jam je la oka en Motol, kie Vaôek atendis nin.
+prezentontaj nin jam je la oka en Motol, kie Vaŝek atendis nin.
 
 Tuj kiam Hora eliris, mi aliĝis.
 
@@ -8446,7 +8428,7 @@ Hora uzis oportunan momenton por foriri, promesante, ke li revenos baldaŭ. Sed 
 
 timis, ke li faros ian malhonestaĵon je mia fizika konto.
 
-Ne okazis tiel; li diris al mi, ke li estis en Koôíĝe ĉe
+Ne okazis tiel; li diris al mi, ke li estis en Koŝíĝe ĉe
 
 Polavskë. Li promesis al Polavskë du hundojn por eksperimentoj, kvazaŭ por rekompenci lin, ke li efektivigis
 
@@ -8493,7 +8475,7 @@ de la flanko, li estis pala.
 
 Mi demandis iun homon, kial la homoj atendas ĉi tie:
 
-Li respondis mallonge: ’Hodiaŭ en la nokto hundoj disŝiregis Vaôek-on!’
+Li respondis mallonge: ’Hodiaŭ en la nokto hundoj disŝiregis Vaŝek-on!’
 
 Mi ekŝanceliĝis, sed Hora estis tiel forta, ke li apogis
 
@@ -8504,7 +8486,7 @@ kaj kien Hora kondukis min. La krepusko ĉirkaŭis min
 
 kaj mi estis senvola. Mi rekonsciiĝis nur en ia gastejeto
 
-en Koôíĝe, mi ne scias plu, kie tio estis. Mi rememoras
+en Koŝíĝe, mi ne scias plu, kie tio estis. Mi rememoras
 
 nur, ke Hora konsolis min; li certigis min, ke la afero
 

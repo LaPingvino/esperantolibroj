@@ -757,7 +757,7 @@ Sed ili vidis Emilon! Certe ili vidis lin, kiam li alvenis kun sia ’ĉepo’ k
 
 ”Jes, vere”, diris la patrino de Emilo. ”Sed kiel ni kaptu lin?”
 
-Jes, jen la demando! Se vi iam vizitis tian feston, kia tiu ĉe la ekzercejo de Hultsfred, vi komprenas kieląosa ĝi estas.
+Jes, jen la demando! Se vi iam vizitis tian feston, kia tiu ĉe la ekzercejo de Hultsfred, vi komprenas kielĥosa ĝi estas.
 
 Tuj kiam la soldatoj ĉesis sian ekzercadon kaj marŝis for, la granda ekzercejo pleniĝis per homoj. Estis tia miksamaso, ke oni apenaŭ povis trovi sin mem, por ne paroli pri tio, kiel trovi Emilon. Ne nur estis la patro kaj la patrino de Emilo, kiuj volis trovi lin, sed ankaŭ Alfredo. ĉar nun Alfredo estis libera kaj ne plu devis ekzercadi. Nun li volis esti kun Emilo kaj amuziĝi. Sed oni tutsimple ne kapablis trovi iun en la homamaso sur la ekzercejo de Hultsfred. Preskaŭ ĉiuj ĉirkaŭiris kaj serĉadis iun. Alfredo serĉis Emilon kaj Emilo serĉis Alfredon, la patrino de Emilo serĉis Emilon, Lina serĉis Alfredon, kaj la patro de Emilo serĉis la patrinon de Emilo, ĉar ŝi vere perdiĝis dum certa tempo kaj la patro de Emilo devis serĉi dum du horoj antaŭ ol li finfine trovis ŝin senespere fikspremitan inter du larĝaji, riĉaj farmistoj de Vimmerby.
 

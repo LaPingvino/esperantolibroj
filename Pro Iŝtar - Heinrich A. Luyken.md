@@ -36,7 +36,7 @@ Donu al mi nur en la koro radieton, trankvilon, kaj helpu al via sklavo ekpaŝi 
 
 Rimarkante la malaperon de la brila stelo, li subite rektiĝis kaj rigardis la orientan ĉielon. Ne pli frue ol tiam, li sentis, ke liaj membroj rigidiĝis de la malvarmo.
 
-— Unu duonon de Kaŝbuo plu, — li diris al si, — ĝis plena taglumo; du kaŝbuojn plu, kaj eble mi vidos Lemuelon, ˘aranidon, la senripozan agemulon, kiu tamen posedas tian mirindan animpa-con.
+— Unu duonon de Kaŝbuo plu, — li diris al si, — ĝis plena taglumo; du kaŝbuojn plu, kaj eble mi vidos Lemuelon, Ĥaranidon, la senripozan agemulon, kiu tamen posedas tian mirindan animpa-con.
 
 La granda taglumiganto plenumis preskaŭ kvaronon de sia flama vojo. La tranoktinto troviĝis jam kelke da mejloj for de sia soleca haltejo, kaj nun vigle iris suden laŭ longuzita karavanvojo, portante sian pezan mantelon per la lanco, metita trans la maldekstra ŝultro. Li surhavis blankan, zonitan tunikon kun mallongaj mani-koj, kiu lasis preskaŭ tute nudaj sunbrunigitajn brakojn kaj, malsupre de la genuoj, fortmuskolajn krurojn. Liaj piedoj estis vestitaj per ledaj sandaloj. ĉirkaŭ la muskolaĵo de la maldekstra brako li portis oran braceleton kvin centimetrojn larĝan, kaj ornamitan per seso da grandaj turkisoj; kaj ĉirkaŭ la kapo similan, sed malpli larĝan kaj malpli dikan strion, ordotenantan al li la kapoveston. Sur ĉi tiu strio brilis, en la mezo de la frunto, aro da belaj briliantoj en formo de
 
@@ -74,7 +74,7 @@ Lemuel rigardis la pli junan viron kun grava mieno. En liaj grizaj, penetremaj o
 
 estas je via dispono. Sed, ĉu vi estas inklina atenti mian konsilon?
 
-Jam ĉe mia lasta vizito en Betra˛ mi penis forpeli el via koro nubon
+Jam ĉe mia lasta vizito en Betraĥ mi penis forpeli el via koro nubon
 
 
 de malĝojo; sed nun eĉ pli malhela ombro kuŝas sur vi, kaj ŝajne ankoraŭ pli peza malfeliĉo premas al vi la koron. Via senorda barbo tion ja montras.
@@ -85,9 +85,9 @@ de malĝojo; sed nun eĉ pli malhela ombro kuŝas sur vi, kaj ŝajne ankoraŭ pl
 
 La viro kun la ora strio ĉirkaŭ la kapo ne tuj respondis. Li kondukis Lemuelon for de la karavano, je distanco de unu ŝtonĵeto; kaj dum kelka tempo la du viroj iris flankon ĉe flanko, ne parolante. La kapo de Omar estis klinita, kaj lia vizaĝo aspektis pensema, kvazaŭ li serĉas ĝustajn vortojn, por esprimi siajn neklarajn pensojn. Fine li ekparolis:
 
-— La suno trapasis ok stelbildojn de la zodiako, de kiam ni priparolis la staton de nia lando ĉe nokta fajro antaŭ mia tendo en Betra˛; kaj ni same opiniis, ke tiu stato estas priplorinda. Hodiaŭ ĝi, efektive la stato de la tuta mondo, estas ankoraŭ pli malbona ol tiam. ĉirkaŭrigardu! Krom nemultaj disaj fideluloj, la tuta mondo dronas en demonadoraĉo; kaj la morala stato konformiĝas al la
+— La suno trapasis ok stelbildojn de la zodiako, de kiam ni priparolis la staton de nia lando ĉe nokta fajro antaŭ mia tendo en Betraĥ; kaj ni same opiniis, ke tiu stato estas priplorinda. Hodiaŭ ĝi, efektive la stato de la tuta mondo, estas ankoraŭ pli malbona ol tiam. ĉirkaŭrigardu! Krom nemultaj disaj fideluloj, la tuta mondo dronas en demonadoraĉo; kaj la morala stato konformiĝas al la
 
-malvirtaj karakteroj de la falsaj dioj. ĉu vi iam aŭdis pri la malnova, pura kredo inter la disiĝintaj posteuloj de Jafet? Vi konstante travojaĝas la landojn de la ˘amidoj: la ˘aldeoj; la triboj loĝantaj laŭlonge de la orienta kaj suda marbordoj de Arabujo; la Egiptoj; la Kanaanidoj ktp. ĉu ili ne ĉiuj jam delonge forlasis la servon al la Eternulo, kaj tute perdiĝis en la plej absurdaj kaj malvirtaj kredar-oj? Restas la ŝemidoj. Kio fariĝis el la posteuloj de la grandaj patriarkoj, Abraham, Isaak kaj Izrael, la sanktuloj, al kiuj la okuloj de la fideluloj sin turnadis? La Izraelidoj ankoraŭ estas en la lando Egipta.
+malvirtaj karakteroj de la falsaj dioj. ĉu vi iam aŭdis pri la malnova, pura kredo inter la disiĝintaj posteuloj de Jafet? Vi konstante travojaĝas la landojn de la Ĥamidoj: la Ĥaldeoj; la triboj loĝantaj laŭlonge de la orienta kaj suda marbordoj de Arabujo; la Egiptoj; la Kanaanidoj ktp. ĉu ili ne ĉiuj jam delonge forlasis la servon al la Eternulo, kaj tute perdiĝis en la plej absurdaj kaj malvirtaj kredar-oj? Restas la ŝemidoj. Kio fariĝis el la posteuloj de la grandaj patriarkoj, Abraham, Isaak kaj Izrael, la sanktuloj, al kiuj la okuloj de la fideluloj sin turnadis? La Izraelidoj ankoraŭ estas en la lando Egipta.
 
 La Eternulo estas por ili preskaŭ nur nomo. La riĉaj kampoj grasigis al ili la koron; kaj ŝajnas, ke ili tute malatentas la altan destinon proponitan al ili.
 
@@ -167,7 +167,7 @@ malĝojo estas kaŭzata grandaparte de tro malvasta perspektivo. Via
 
 spirito estas katenita de memforĝitaj katenoj; kaj viaj pensoj tro multe loĝas en via propra interno. Vi estas juna kaj riĉa: vojaĝu tra la vasta, bela mondo, kiun Dio plenigis per belaĵoj kaj bonaĵoj por nia ĝuado kaj nia profito; kaj via animo malpeziĝos kaj feliĉiĝos.
 
-Eliĝu el la malvasta rutino de via vivo; eliĝu el vi mem! Kiom da tempo vi kaj viaj amikoj en Betra˛ senutile pasigas, plorĝemante pri la stato de la mondo, anstataŭ agi! Mi senpacienciĝas pri viaj sen-finaj, sencelaj diskutadoj pri senutilaj subtilaĵoj. Kian utilon iam donis al vi la longaj rezonadoj kaj harofendadoj kun Bildad, kun Zofar kaj Elifaz kaj aliaj? Ili paradas sian ekstere senmakulan justecon; kaj per sia malvastanimeco kaj sia malsincereco forpelas la nemultajn fidelulojn, kiuj ankoraŭ restas en via lando. Kaj dume vi ĉiuj fariĝas blindaj je la politikaj, socialaj kaj spiritaj danĝeroj ĉir-kaŭantaj vin. Kiam fine vi vekiĝos el viaj meditoj, vi estos tiel sen-helpaj, kiel vespertoj en sunlumo. ĉu iam venis en vian kapon suspekto, ke Ijob estis viktimo de konspiro de fanatika pastraro, kiu volas ĉiurimede elradikigi la kredon al Jehova, kaj firmigi adoron al Meroda˛ kaj Iŝtar kaj la tuta arego da malsuperaj dioj? Ili malsukcesis. Vin gardu, ho Omar, ke, celante vin, ili ne sukcesu!
+Eliĝu el la malvasta rutino de via vivo; eliĝu el vi mem! Kiom da tempo vi kaj viaj amikoj en Betraĥ senutile pasigas, plorĝemante pri la stato de la mondo, anstataŭ agi! Mi senpacienciĝas pri viaj sen-finaj, sencelaj diskutadoj pri senutilaj subtilaĵoj. Kian utilon iam donis al vi la longaj rezonadoj kaj harofendadoj kun Bildad, kun Zofar kaj Elifaz kaj aliaj? Ili paradas sian ekstere senmakulan justecon; kaj per sia malvastanimeco kaj sia malsincereco forpelas la nemultajn fidelulojn, kiuj ankoraŭ restas en via lando. Kaj dume vi ĉiuj fariĝas blindaj je la politikaj, socialaj kaj spiritaj danĝeroj ĉir-kaŭantaj vin. Kiam fine vi vekiĝos el viaj meditoj, vi estos tiel sen-helpaj, kiel vespertoj en sunlumo. ĉu iam venis en vian kapon suspekto, ke Ijob estis viktimo de konspiro de fanatika pastraro, kiu volas ĉiurimede elradikigi la kredon al Jehova, kaj firmigi adoron al Merodaĥ kaj Iŝtar kaj la tuta arego da malsuperaj dioj? Ili malsukcesis. Vin gardu, ho Omar, ke, celante vin, ili ne sukcesu!
 
 Omar rigardis sian amikon iom maltrankvile. Kun sincera respekto li respondis:
 
@@ -176,7 +176,7 @@ Omar rigardis sian amikon iom maltrankvile. Kun sincera respekto li respondis:
 agema, iom impulsema kaj, eble, kelkafoje eĉ senpacienca. Ni, en la trankvileco de nia kamparo estas pli meditemaj. Ni amas diskutojn. Vi ne amas ilin. Ofte mi pasigis feliĉajn kaj profitajn vesperojn antaŭ la tendo de Ijob, priparolante la profundajn aferojn de am-baŭ mondoj. Ne malofte tiam la malsaĝo de babilemuloj vidigis en bela lumo la saĝon kaj la virtojn de nia aminda amiko. Tamen mi devas konfesi, ke via parolo enhavas multon da vero kaj bonan konsilon. Mi konservos ĝin en mia koro. Sed mi nur aludis la aferojn,
 
 
-pri kiuj mi deziras konsiliĝi kun vi, kaj mi tre esperas, ke vi ne akompanos ĉi tiun karavanon al Babel, sed pasigos kelkan tempon kun ni en Betra˛. Ijob sopiras revidi vin. Liaj travivaĵoj kaj lia nuna prospero pli profundigis lian internan vivon; kaj lia ŝanĝita animstato sendube ĉarmos vin, malgraŭ via emo rigardi ĉion per la okuloj de praktikemulo.
+pri kiuj mi deziras konsiliĝi kun vi, kaj mi tre esperas, ke vi ne akompanos ĉi tiun karavanon al Babel, sed pasigos kelkan tempon kun ni en Betraĥ. Ijob sopiras revidi vin. Liaj travivaĵoj kaj lia nuna prospero pli profundigis lian internan vivon; kaj lia ŝanĝita animstato sendube ĉarmos vin, malgraŭ via emo rigardi ĉion per la okuloj de praktikemulo.
 
 Lemuel volonte konsentis, dirante, ke post seninterrompa vojaĝado en la daŭro de ses monatoj li bezonas ripozon, kaj ke la reviga trankvileco de la paŝtejoj en la lando Uc allogas lin tiel forte, kiel la plezuro revidi amatajn amikojn. Dum li parolis, stranga rideto flirtis trans lia vizaĝo. Omar vane penis diveni la signifon de tiu rideto, sed ne kuraĝis peti klarigon.
 
@@ -219,7 +219,7 @@ Ne atentante la senkulpigojn de la domomastro, la du viroj iris antaŭen en la k
 
 ovala lageto kun fontano, ĉirkaŭita de deko da negrandaj arboj. Tri flankojn de la korto formis vicoj da gastoĉambroj, plejparte nur senpordaj ĉeloj. Sur la dekstra, suda flanko, tamen, troviĝis nombro da pli grandaj kaj luksaj ĉambroj, antaŭ kiuj multekoloraj baldakenoj invite proponis agrablan ombron. Aretoj da viroj kuŝis sur molaj tapiŝoj en la ombro de la arboj aŭ de la baldakenoj, aŭ sidis sur la ŝtona rando de la lageto, vigle interparolante. Preskaŭ ĉiuj estis, supozeble, komercistoj, vendantoj kaj aĉetantoj, kiuj sin retiris tien, por pli oportune kaj trankvile fari siajn negocojn.
 
-ĉe unu flanko de la enirejo, laŭlonge de la korto, troviĝis vasta, publika ĉambro kun verando. ĉi tie sidis sur tapiŝoj disaj grupetoj da viroj. Ili estis komercistoj, farantaj kontraktojn sub la gvido de skribistoj, interpretistoj aŭ spertuloj pri la leĝaro de ˘ammu-rabi.
+ĉe unu flanko de la enirejo, laŭlonge de la korto, troviĝis vasta, publika ĉambro kun verando. ĉi tie sidis sur tapiŝoj disaj grupetoj da viroj. Ili estis komercistoj, farantaj kontraktojn sub la gvido de skribistoj, interpretistoj aŭ spertuloj pri la leĝaro de Ĥammu-rabi.
 
 La skribistoj lerte skribis la dokumentojn per grifeloj sur malseke mola, enkadrigita brikaĵo. Aliaj, pograndistoj, dungis kolportistojn, kiuj devis kvitanci liston de la vendotaj komercaĵoj, kaj surskribi la kondiĉojn de la interkonsento.
 
@@ -259,7 +259,7 @@ ekparolis la virino per belsona voĉo. La tono de la voĉo estis duone karesa, d
 
 — La Eternulo vin benu, Zalmuna, mia sinjorino, kaj prosperigu vian vojaĝon. Sed oni malĝuste informis vin. Mi ne intencas iri al Babel; mi venis ĉi tien por aĉetoj kaj por renkonti Lemuelon, mi-an malnovan amikon. Kune ni iros morgaŭ matene al mia domo en
 
-Betra˛.
+Betraĥ.
 
 
 Omar diris tion kun kelka maltrankvilo en la voĉo, kaj kun embaraso en la mieno. Distrite li palpis la borderaĵon de la ŝirmilotu-ko, kaj nur unu- aŭ dufoje ekrigardis la vizaĝon de Zalmuna, kva-zaŭ li timas ŝiajn sorĉajn, bluajn okulojn. Tamen li sopiregis per sia tuta koro, enrigardi, kaj atingi per la okuloj ĝis la animo mem de la virino, kaj esplori la tutan por li allogan, sed turmentan misteron de ŝia koro. La sinjorino, aliflanke, ne forprenis la okulojn for de lia vizaĝo; kaj facila, senĝena rideto ludis ĉirkaŭ ŝia ruĝa, belforma buŝo. Tiu rideto kune kun memfida mieno divenigus al rigardanto, ke jam prosperis al ŝi sondi liajn pensojn kaj lian koron, kaj ke ŝi ludas sian ludon konforme al tiu eltrovo. ĉe la mencio de la nomo Lemuel la rideto ĉirkaŭ ŝia buŝo transiris en malestiman kaj malple-zuran esprimon.
@@ -282,7 +282,7 @@ komercisto, famekonata en la tuta mondo pro sia honesteco kaj pro sia saĝeco. P
 
 La virino montris ioman senpaciencon; kaj kun malkontenta mieno, kvazaŭ de dorlotita infano, ŝi diris:
 
-— Kaj nun vi iros kun li al Betra˛, anstataŭ plenumi vian jam ofte
+— Kaj nun vi iros kun li al Betraĥ, anstataŭ plenumi vian jam ofte
 
 
 donitan promeson akompani min al Babel. Kiam vi fine plenumos
@@ -362,7 +362,7 @@ Jen venis el kelka malproksimeco bruaj sonoj de kanto el rondo
 
 da viroj, kaŭrantaj ĉirkaŭ fajro; jen eksonis laŭta ridado el alia grupo, kaj brua malpacado inter ebriaj karavanistoj el tria. En la korto de unu el la duaklasaj gastejoj dancis kaj kantis dubindaj virinoj, hierodulinoj el Uruk. En la gastejo de Modad regis malpli da tumulto ol la antaŭan nokton; kaj malkonvenaj scenoj preskaŭ tute malestis. ŝajnis, ke la admono de Omar estis bonefika. Aro da nesub-premeblaj Fenicianoj kaj Damaskanoj, kiuj trinkis fortan vinon el la montoj de Elam kaj mielakvon pli libere ol prudente, de tempo al tempo brue rompis la konvenecon de la loko, sed la Kadmonido
 
-laŭdinde penis subteni la kutiman dignon de sia gastejo. En unu parto de la vasta korto dudeko da gastoj ĉirkaŭis ˘aldean rakontis-ton, kiu ensorĉis la aŭskultantaron per vivecaj recitoj, en poezia
+laŭdinde penis subteni la kutiman dignon de sia gastejo. En unu parto de la vasta korto dudeko da gastoj ĉirkaŭis Ĥaldean rakontis-ton, kiu ensorĉis la aŭskultantaron per vivecaj recitoj, en poezia
 
 
 formo, pri fabelaj heroaĵoj de Gilgameŝ, la Sumera pratipo de Her-kuleso.
@@ -413,7 +413,7 @@ Lemuel atendis, ke Omar demandos, kiajn famojn oni aŭdas; sed
 
 ĉi tiu ne demandis. Iom poste Lemuel parolis plue:
 
-— ŝia domo en Betraęstas malgranda palaco. ĉu vi konas la
+— ŝia domo en Betraĥstas malgranda palaco. ĉu vi konas la
 
 internon de la domo?
 
@@ -488,7 +488,7 @@ Kiam post noktomezo Omar serĉis dormon sur kuŝejo, farita el
 Frumatene, la sekvintan tagon, Omar kaj Lemuel kune ekforiris al
 
 
-Betra˛; unu hejmen, la alia por pasigi ”kelkajn tagojn da ripozo kaj medito“ inter karaj amikoj. Sed ili ne vojaĝis duope. Viro el Babel, kiu prezentis sin per la nomo Ilu-ittia, petis permeson akompani ilin sur parto de la vojo. Li estis bone vestita, kaj havis ĝentilajn, delikatajn manierojn. Lia aspekto estis plaĉa kaj milda. Per montro de ne malgranda klereco kaj preciza scio pri tre multaj, komunin-teresaj aferoj, li igis sin tre agrabla kunulo en la daŭro de la unua
+Betraĥ; unu hejmen, la alia por pasigi ”kelkajn tagojn da ripozo kaj medito“ inter karaj amikoj. Sed ili ne vojaĝis duope. Viro el Babel, kiu prezentis sin per la nomo Ilu-ittia, petis permeson akompani ilin sur parto de la vojo. Li estis bone vestita, kaj havis ĝentilajn, delikatajn manierojn. Lia aspekto estis plaĉa kaj milda. Per montro de ne malgranda klereco kaj preciza scio pri tre multaj, komunin-teresaj aferoj, li igis sin tre agrabla kunulo en la daŭro de la unua
 
 
 duono de la kunvojaĝo. Evidente li estis viro de vasta sperto pri registaraj kaj internaciaj aferoj, kaj parolis kun aplombo de persono, kiu havas envidon en aferojn administrajn kaj politikajn. Sed ĉar la spirita stato de la tiama mondo estis elstare en la pensoj de Omar kaj Lemuel, la interparolo post kelka tempo turniĝis al tiu temo.
@@ -514,7 +514,7 @@ Omar interrompis la parolanton: — La Eternulo efektive promesis al la unuaj ge
 
 afable, sed eviteme la Babelano, kaj, sin turninte ree al Lemuel, li parolis plue, — Lemuel, mia amiko, ne tro facile kondamnu kiel
 
-blasfemulojn la homojn, kiuj sincere serĉas interrilatiĝon kun la Plejalta pere de dioj kaj diinoj, kiujn ili eble mem elektis. Kio estas blasfemo por unuj, estas religiaj penso kaj emocio por aliaj. Kredu, ke la ”blasfemo“ de religiuloj estas pristudinda. Multaj, kiujn vi kondamnas, en efektiveco adoras la Eternulon, kvankam ili timas kaj, sekve, ankaŭ servas diojn kaj diinojn, kiuj, en multaj okazoj, nur reprezentas ecojn de la plejalta dieco. Multaj kleruloj, cetere, vidas en la aventuroj kaj klopodoj de Gilgameŝ, kaj en la bataloj de Meroda˛, la printempa suno, kontraŭ Timat, la malbonulo, la eternan batalon kontraŭ pekaj emoj. Plue, en la diino Iŝtar vidas multaj homoj sopiron de la koro al ĉio bela kaj, — li aldiris kun milda rideto, — tute naturan deziron diigi tiun superegan, sanktan interrila-ton, la amon inter la viro kaj la virino. Por aliaj Iŝtar estas fonto de la plej delikataj kaj la plej sanktaj sentoj kaj imagoj, efektive de interna, morala kaj spirita vivo. Al la militemaj kaj ĉasamaj Asirianoj Iŝtar estas diino de la milito kaj de la ĉasado; emblemoj pli ol rea-laĵo, naskitaj de deziro esti brava, kaj venki.
+blasfemulojn la homojn, kiuj sincere serĉas interrilatiĝon kun la Plejalta pere de dioj kaj diinoj, kiujn ili eble mem elektis. Kio estas blasfemo por unuj, estas religiaj penso kaj emocio por aliaj. Kredu, ke la ”blasfemo“ de religiuloj estas pristudinda. Multaj, kiujn vi kondamnas, en efektiveco adoras la Eternulon, kvankam ili timas kaj, sekve, ankaŭ servas diojn kaj diinojn, kiuj, en multaj okazoj, nur reprezentas ecojn de la plejalta dieco. Multaj kleruloj, cetere, vidas en la aventuroj kaj klopodoj de Gilgameŝ, kaj en la bataloj de Merodaĥ, la printempa suno, kontraŭ Timat, la malbonulo, la eternan batalon kontraŭ pekaj emoj. Plue, en la diino Iŝtar vidas multaj homoj sopiron de la koro al ĉio bela kaj, — li aldiris kun milda rideto, — tute naturan deziron diigi tiun superegan, sanktan interrila-ton, la amon inter la viro kaj la virino. Por aliaj Iŝtar estas fonto de la plej delikataj kaj la plej sanktaj sentoj kaj imagoj, efektive de interna, morala kaj spirita vivo. Al la militemaj kaj ĉasamaj Asirianoj Iŝtar estas diino de la milito kaj de la ĉasado; emblemoj pli ol rea-laĵo, naskitaj de deziro esti brava, kaj venki.
 
 Kun montro de senpacienco Lemuel diris:
 
@@ -523,7 +523,7 @@ Kun montro de senpacienco Lemuel diris:
 kiel prudentaj homoj povas okulmalferme kredi tiajn doktrinojn;
 
 
-kiel homoj povas adori siajn kompatindajn kunhomojn, kiel diojn, ankoraŭ regatajn de la samaj malvirtoj. Ne nur tiajn ili adoras, sed ankaŭ ŝtipojn kaj ŝtonojn kaj stelojn en la ĉielo, kiuj ĉiuj estas sena-nimaj objektoj, kreitaj de la Eternulo. La racio kontraŭas tiujnąo-sajn sentotrompiĝojn.
+kiel homoj povas adori siajn kompatindajn kunhomojn, kiel diojn, ankoraŭ regatajn de la samaj malvirtoj. Ne nur tiajn ili adoras, sed ankaŭ ŝtipojn kaj ŝtonojn kaj stelojn en la ĉielo, kiuj ĉiuj estas sena-nimaj objektoj, kreitaj de la Eternulo. La racio kontraŭas tiujnĥo-sajn sentotrompiĝojn.
 
 — Nenio estas pli trompa, — rediris Ilu-ittia, — ol ampleksa di-raĵo, pretendanta la racion kiel patrinon. La racio limigas la animon, kiu serĉas diecon en ĉio dia.
 
@@ -548,7 +548,7 @@ IV
 
 Ijob akceptas fremdlandajn vizitantojn
 
-Vespera suno ĵetis longajn, groteskajn ombrojn de la vojaĝantoj kaj de iliaj bestoj sur la vojon, kiam la urbeto Betra˛, la celo de ilia vojaĝo, ekvidiĝis. Jam ili alproksimiĝis al la unuaj antaŭurbaj tendoj, en kiuj loĝis bonhavaj urbanoj. Dum la somero multaj preferis la plaĉegan, liberan aeron sub tendo pli ol la sufokecon en urbaj domoj. Apud la tendoj virinoj pretigis simplan vespermanĝon, dum gravmienaj viroj ripozis post la taga laboro, kaj feliĉkoraj infanoj ludis sur la herbejo. Plaĉa, alloga vidaĵo sin prezentis al la okuloj de la lacaj viroj, vigligante ilin per promeso pri dolĉa ripozo. Inter folioriĉaj arboj vidiĝis aretoj da blankaj domoj kun plataj tegmentoj, aspektantaj kiel ovoj en verdaj nestoj. ĉi tie kaj tie staris pli grandaj domoj, ĉirkaŭitaj de belaj ĝardenoj, kies ĉefa trajto estis aleoj da cipresoj. La malhela verdo de la cipresoj bele kontrastis la blankon de la muroj. La tuta pejzaĝo estis beligita de la surbiranta suno kaj prezentis treege ĉarman aspekton.
+Vespera suno ĵetis longajn, groteskajn ombrojn de la vojaĝantoj kaj de iliaj bestoj sur la vojon, kiam la urbeto Betraĥ, la celo de ilia vojaĝo, ekvidiĝis. Jam ili alproksimiĝis al la unuaj antaŭurbaj tendoj, en kiuj loĝis bonhavaj urbanoj. Dum la somero multaj preferis la plaĉegan, liberan aeron sub tendo pli ol la sufokecon en urbaj domoj. Apud la tendoj virinoj pretigis simplan vespermanĝon, dum gravmienaj viroj ripozis post la taga laboro, kaj feliĉkoraj infanoj ludis sur la herbejo. Plaĉa, alloga vidaĵo sin prezentis al la okuloj de la lacaj viroj, vigligante ilin per promeso pri dolĉa ripozo. Inter folioriĉaj arboj vidiĝis aretoj da blankaj domoj kun plataj tegmentoj, aspektantaj kiel ovoj en verdaj nestoj. ĉi tie kaj tie staris pli grandaj domoj, ĉirkaŭitaj de belaj ĝardenoj, kies ĉefa trajto estis aleoj da cipresoj. La malhela verdo de la cipresoj bele kontrastis la blankon de la muroj. La tuta pejzaĝo estis beligita de la surbiranta suno kaj prezentis treege ĉarman aspekton.
 
 La rajdantoj nun alproksimiĝis al loko, kie vojo el la okcidento aliĝis al ilia vojo. Samtempe alproksimiĝis al tiu vojforko, de la alia flanko, kvar vojaĝantoj, rajdantaj sur kameloj. Esplore rigardante la venantojn, Lemuel diris:
 
@@ -567,7 +567,7 @@ Omar kaj Lemuel haltis kaj salutis la fremdulojn per tiel profun-da riverenco, k
 
 Omar ekparolis: — En la nomo de la Eternulo, mi bonvenigas vin
 
-al Betra˛, ho fremduloj el malproksima lando Egipta!
+al Betraĥ, ho fremduloj el malproksima lando Egipta!
 
 Lemuel siaparte salutis ilin kun montro de granda respekto kaj
 
@@ -578,7 +578,7 @@ La kvar vojaĝantoj el la lando de la Nilo ankaŭ haltis momenton, kaj gravamien
 Por atingi la tendon de Ijob la vojaĝantoj devis trapasi la tutan urbon. La fremduloj ĉirkaŭrigardis kun granda intereso, komparan-te la aspekton de ĉio vidata kun similaj objektoj en sia propra lando. Ili estis por la vulgaruloj de la loko ne malpli grandaj interesaĵoj, ĉar nur malmultaj fremdlandaj vojaĝantoj maltrankviligis ĝian dor-meman serenecon. Preterpasinte aron da dometoj de malriĉuloj, la fremduloj ekvidis en kelka malproksimeco, sur altaĵeto, rimarkinde belan palacon, ne grandan, sed konstruitan, kun parada malŝpa-remo, el multekostaj materialoj. Larĝaj ŝtuparoj kaj terasoj alterne kondukis al kolonejo, ĉirkaŭanta parton de la domego. La glataj,
 
 
-poluritaj kolonoj kun riĉe ornamitaj kapiteloj kaj altaj frisoj estis el kalkŝtono, kaj montris influon de Egipta ar˛itekturo, dum la masiveco de la ĉefa konstruaĵo mem vidigis laboraĵon de Babela konstruisto. Tute glata, flanka muro sen pordo aŭ fenestroj, kiu sin prezentis al la vojaĝantoj, estis konstruita el kolorigitaj kaj brile emajlitaj brikegoj. Diversaj koloroj estis harmonie aranĝitaj laŭ longaj vicoj. La surbiranta suno moderigis kaj moligis la diverskolore-con de la muro, origante la pli helajn nuancojn, kaj lumigante la pli malhelajn. La sama sunlumo dolĉe rozkolorigis la blankecajn kalkŝtonojn, kaj donis al la tuta konstruaĵo magian, majestan aspekton.
+poluritaj kolonoj kun riĉe ornamitaj kapiteloj kaj altaj frisoj estis el kalkŝtono, kaj montris influon de Egipta arĥitekturo, dum la masiveco de la ĉefa konstruaĵo mem vidigis laboraĵon de Babela konstruisto. Tute glata, flanka muro sen pordo aŭ fenestroj, kiu sin prezentis al la vojaĝantoj, estis konstruita el kolorigitaj kaj brile emajlitaj brikegoj. Diversaj koloroj estis harmonie aranĝitaj laŭ longaj vicoj. La surbiranta suno moderigis kaj moligis la diverskolore-con de la muro, origante la pli helajn nuancojn, kaj lumigante la pli malhelajn. La sama sunlumo dolĉe rozkolorigis la blankecajn kalkŝtonojn, kaj donis al la tuta konstruaĵo magian, majestan aspekton.
 
 Hamul ekbridis sian kamelon, kaj kun silenta admiro rigardis la okulfrapan vidaĵon. Post kelke da momentoj li diris:
 
@@ -619,7 +619,7 @@ vireca kaj vigla vizaĝo tre imponis al liaj novaj konatoj. ĉiu trajto en
 
 ĝi montris majstrecon, dignon kaj trankvilecon, kvankam kelkaj linioj indikis, ke ankaŭ li iam suferis multajn animdolorojn. Post ne-longa medito Hamul ekparolis:
 
-— Kun granda deziro, ho Ijob, mi deziris vidi vian vizaĝon, kaj aŭdi la voĉon de la viro, kiun la Eternulo tiel mirinde honoris kaj benis. En tempoj pasintaj Li ofte parolis kun niaj prapatroj, vizaĝon kontraŭ vizaĝo, sed mi kredas, ke, de la tempo, kiam Li aŭdigis Sian voĉon al Izrael, Li ne vizitis homidojn, ĝis Li parolis kun vi. Survoje ni estis gastoj de via malproksima parenco Baraęl, Buzano, kaj de lia filo Elihu. De ili mi sciiĝis pri la mirindaj aferoj okazintaj ĉi tie, kaj avide mi aŭskultis. Vivovere la juna viro priskribis la disku-tadon inter vi, Ijob, kaj viaj animblindaj amikoj. Kun laŭdinda malkaŝemo li ankaŭ recitis siajn proprajn vortojn. Multaj el liaj pensoj estis ja bonaj kaj ĝustaj, aparte konsiderite. Tamen nun, post la subita interveno de la Eternulo, post Liaj detruaj argumentoj, kaj post traserĉa meditado, Elihu hontas sian malsaĝan memkonfidon, kaj
+— Kun granda deziro, ho Ijob, mi deziris vidi vian vizaĝon, kaj aŭdi la voĉon de la viro, kiun la Eternulo tiel mirinde honoris kaj benis. En tempoj pasintaj Li ofte parolis kun niaj prapatroj, vizaĝon kontraŭ vizaĝo, sed mi kredas, ke, de la tempo, kiam Li aŭdigis Sian voĉon al Izrael, Li ne vizitis homidojn, ĝis Li parolis kun vi. Survoje ni estis gastoj de via malproksima parenco Baraĥl, Buzano, kaj de lia filo Elihu. De ili mi sciiĝis pri la mirindaj aferoj okazintaj ĉi tie, kaj avide mi aŭskultis. Vivovere la juna viro priskribis la disku-tadon inter vi, Ijob, kaj viaj animblindaj amikoj. Kun laŭdinda malkaŝemo li ankaŭ recitis siajn proprajn vortojn. Multaj el liaj pensoj estis ja bonaj kaj ĝustaj, aparte konsiderite. Tamen nun, post la subita interveno de la Eternulo, post Liaj detruaj argumentoj, kaj post traserĉa meditado, Elihu hontas sian malsaĝan memkonfidon, kaj
 
 pentas pri sia senama juĝemo. Ho, Eternulo! — ekkriis Hamul kun ardo de profunda adoro en la okuloj, kvazaŭ li ne plu estas konscia pri la ĉeesto de aŭskultantoj, — kiel senfine pli alte staras Via saĝo, Via potenco, Via pureco super niaj malsaĝaj, pekemaj, mal-modestaj koroj! Ni, sensciuloj, ne scias la vojon de la ventoj, des malpli ni komprenas la misterajn vojojn de Viaj pensoj. Neesplore-blaj mirindaĵoj por ni estas la pluvo, la neĝo, la glacio; kiom malpli do ni scias pri la senlima potenco, per kiu Vi regas la gloron de la stelaro. Misteraj ja estas Viaj vojoj, sed elpensitaj en vero kaj amo.
 
@@ -1035,7 +1035,7 @@ Omar, sekrete babilante kun Nupta — tre kredeble pri la vizito de la fremdland
 
 La komercisto eklevis la manojn kun montro de granda surprizo kaj ekkriis:
 
-— Morgaŭ matene? Kien mi iru, virino? Kiun mi povus peti gastigi min, nekonatulon en Betra˛, se la servistoj de Zalmuna, mia no-blanima sinjorino, rifuzas eniron al mi, kiun ŝi efektive invitis? Mia eksteraĵo kaj la laceco de mia besto ja klare montras, ke mi venis de malproksime. La suno jam de duonkaŝbuo finis sian iradon, kaj
+— Morgaŭ matene? Kien mi iru, virino? Kiun mi povus peti gastigi min, nekonatulon en Betraĥ, se la servistoj de Zalmuna, mia no-blanima sinjorino, rifuzas eniron al mi, kiun ŝi efektive invitis? Mia eksteraĵo kaj la laceco de mia besto ja klare montras, ke mi venis de malproksime. La suno jam de duonkaŝbuo finis sian iradon, kaj
 
 maljuneco sopiras al dolĉa ripozo. Jes, mi foriros kaj kaŭros ie, laca kaj malsata, primeditante la sanktajn morojn de la gastamo en la multaj landoj, kiujn mi vizitadis, eĉ en landoj, kiuj ne estas sub la nobliga regado de la diino de la vespera stelo. Mi foriros, ja, kaŝante mian vizaĝon antaŭ mia kamelo, pro honto.
 
@@ -1050,7 +1050,7 @@ Almenaŭ en la foresto de Ajla…
 
 — Mi ne estas fremdulo por Zalmuna. Tamen tiel estu, virino.
 
-Jaŝab, ido de Joktan, la glora princo, neniam ankoraŭ humiliĝis an-taŭ virino por petaĉi kompaton. Mi skuos la polvon for de miaj ŝuoj kontraŭ Betra˛, kaj iros kaj faros por mi kaj mia kompatinda kamelo sternaĵon el folioj, meze de bestoj de la dezerto, pli gastamaj ol Betraąnoj. Paco estu kun ĉi tiu domo.
+Jaŝab, ido de Joktan, la glora princo, neniam ankoraŭ humiliĝis an-taŭ virino por petaĉi kompaton. Mi skuos la polvon for de miaj ŝuoj kontraŭ Betraĥ, kaj iros kaj faros por mi kaj mia kompatinda kamelo sternaĵon el folioj, meze de bestoj de la dezerto, pli gastamaj ol Betraĥnoj. Paco estu kun ĉi tiu domo.
 
 Dum Lemuel ankoraŭ parolis, li aŭdis strangan voĉon, kaj, momenton poste, ekvidis eĉ pli strangan vidaĵon: Pigmeo de nepropor-cia staturo kaj malplaĉega malbeleco survenis, kondukante per fera ĉeno preskaŭ plenkreskan panteron. Grandega kapo sidis ŝajne sen-kole inter larĝaj ŝultroj. Liaj nudaj harkovritaj brakoj atingis ĝis malsupre de la genuoj, kaj aspektis kiel brakoj de granda simio. Liaj kruroj, ankaŭ nudaj kaj abunde kovritaj de vilaj haroj, estis tre mallongaj kaj kurbaj. Malgraŭ lia eteco, la staturo de la viro supozigis eksterordinaran muskolforton. Estus malfacile diri, kiu el la trajtoj de lia senforma vizaĝo kontribuis la plej elstaran parton de lia mal-belegeco; ĉu lia vasta buŝo kun siaj neregulaj, malpuraj dentoj; aŭ ĉu lia larĝa tuberaĵa frunto. Certe estis, ke liaj okuloj, kvankam malgrandaj kaj enkavaj, ne estis kulpaj. Ili estis la sola, rimarkebla trajto, kiu penis kompensi lian alie malmoderan malbelecon. En ili bri-letis samtempe spriteco, petolemo kaj kelkafoje eĉ bonkoreco, tiel konsistigante rimarkindan kontraston kun la tuta cetera eksteraĵo de la vireto. Alparolante la beston, kiu per ĉiuj fortoj, sed vane, penis sin liberigi de sia gardisto, la pigmeo diris:
 
@@ -1193,11 +1193,11 @@ Sur la altaro vidiĝis bela, per multekostaj gemoj ornamita statueto de la diino
 i estis sufiĉe vasta ĉambro, kies meblaro kaj ekipaĵo indikis, ke
 
 
-ĝi estas destinita por la okupo de aferulo, krom tio, ke sur unu mu-ro, kovrita per emajlitaj kaheloj, troviĝis brilkolora bildo de granda monstro, la Babela drako. Tiu monstraĵo havis skvamokovritan korpon, kiel serpentego. La antaŭaj kruroj estis panteraj, kaj la malantaŭaj similis krurojn de ia birdego kun grandaj ungegohavaj piedoj. La kapo, portate de longe etendita, serpentosimila kolo, estis ekipita per rekta korno, kaj el ĝia buŝo elstaris duobla lango. ĉe la fino de longa, skvamohava vosto vidiĝis skorpia pikilo. En la mezo de la ĉambro troviĝis, krom tablo kaj du seĝoj, aro da aparatoj kaj iloj por fari kaj surskribi tabuletojn kaj cilindrojn. Du longajn mu-rojn okupis deponejoj por dokumentoj kaj ricevitaj leteroj, argilaj kaj papirusaj. Eklumiginte du lampojn, pendantajn de la plafono, Lemuel tuj atakis avide ĉi tiujn deponejojn. La konservejoj estis facilvideble dividitaj en fakojn por skribaĵoj rilatantaj al apartaj aferoj. La unuaj faketoj, kiujn Lemuel esploris, rilatis al komercaj aferoj, kontraktoj, posedaktoj, juristaj dokumentoj ktp. Poste li trovis, sur la sama flanko de la ĉambro, grandan kolekton da cilindroj, surhavantaj la komercan leĝaron de ˘ammu-rabi. ĉi tiuj objektoj, kvankam interesaj, ĉar ili montris la vastajn komercajn kaj publi-kajn rilatojn de Zalmuna, tamen ne tenis la atenton de Lemuel, kaj ilin li ne venis serĉi. Li do sin turnis al la alia deponejo, kaj trovis, ke la tuta kolekto sur tiu flanko rilatas al religiaj aferoj en diversaj landoj. Sed la amaso de la skribaĵoj estis granda kaj, pro la diverseco, konfuza. Egiptaj legendoj kaj doktrinaj traktatoj estis tie, skribitaj sur longaj papirusaj ruloj. En du aŭ tri fakoj kuŝis nigre poluritaj ŝtontabuletoj el la landoj Fenika kaj Midjana, kaj en kelke da aliaj granda nombro da tre antikvaj skribaĵoj de la Akkadoj kaj Sumeroj, kiuj estis por li plejparte nekompreneblaĵoj. Fine li eltrovis kun nemalgranda kontenteco tute freŝdatajn skribaĵojn el Babel kaj Elamujo, kiujn li fervore kaj rapide tralegis. Tuj li sciiĝis, ke Zalmuna, sub alinomo Zir-Nana, okupas tre altan kaj honoratan lokon en la pastrinaro, servanta al la diino Iŝtar en Babel. Altaj pastroj, eĉ ĉefpastroj, kies nomojn li rekonis, skribis al ŝi kun profunda respekto; aliaj raportis pri plenumitaj ordonoj.
+ĝi estas destinita por la okupo de aferulo, krom tio, ke sur unu mu-ro, kovrita per emajlitaj kaheloj, troviĝis brilkolora bildo de granda monstro, la Babela drako. Tiu monstraĵo havis skvamokovritan korpon, kiel serpentego. La antaŭaj kruroj estis panteraj, kaj la malantaŭaj similis krurojn de ia birdego kun grandaj ungegohavaj piedoj. La kapo, portate de longe etendita, serpentosimila kolo, estis ekipita per rekta korno, kaj el ĝia buŝo elstaris duobla lango. ĉe la fino de longa, skvamohava vosto vidiĝis skorpia pikilo. En la mezo de la ĉambro troviĝis, krom tablo kaj du seĝoj, aro da aparatoj kaj iloj por fari kaj surskribi tabuletojn kaj cilindrojn. Du longajn mu-rojn okupis deponejoj por dokumentoj kaj ricevitaj leteroj, argilaj kaj papirusaj. Eklumiginte du lampojn, pendantajn de la plafono, Lemuel tuj atakis avide ĉi tiujn deponejojn. La konservejoj estis facilvideble dividitaj en fakojn por skribaĵoj rilatantaj al apartaj aferoj. La unuaj faketoj, kiujn Lemuel esploris, rilatis al komercaj aferoj, kontraktoj, posedaktoj, juristaj dokumentoj ktp. Poste li trovis, sur la sama flanko de la ĉambro, grandan kolekton da cilindroj, surhavantaj la komercan leĝaron de Ĥammu-rabi. ĉi tiuj objektoj, kvankam interesaj, ĉar ili montris la vastajn komercajn kaj publi-kajn rilatojn de Zalmuna, tamen ne tenis la atenton de Lemuel, kaj ilin li ne venis serĉi. Li do sin turnis al la alia deponejo, kaj trovis, ke la tuta kolekto sur tiu flanko rilatas al religiaj aferoj en diversaj landoj. Sed la amaso de la skribaĵoj estis granda kaj, pro la diverseco, konfuza. Egiptaj legendoj kaj doktrinaj traktatoj estis tie, skribitaj sur longaj papirusaj ruloj. En du aŭ tri fakoj kuŝis nigre poluritaj ŝtontabuletoj el la landoj Fenika kaj Midjana, kaj en kelke da aliaj granda nombro da tre antikvaj skribaĵoj de la Akkadoj kaj Sumeroj, kiuj estis por li plejparte nekompreneblaĵoj. Fine li eltrovis kun nemalgranda kontenteco tute freŝdatajn skribaĵojn el Babel kaj Elamujo, kiujn li fervore kaj rapide tralegis. Tuj li sciiĝis, ke Zalmuna, sub alinomo Zir-Nana, okupas tre altan kaj honoratan lokon en la pastrinaro, servanta al la diino Iŝtar en Babel. Altaj pastroj, eĉ ĉefpastroj, kies nomojn li rekonis, skribis al ŝi kun profunda respekto; aliaj raportis pri plenumitaj ordonoj.
 
 Deko da cilindroj, konservitaj en aparta faketo, tuj ekscitis lian plej vivan intereson, kvankam ili estis skribitaj en la antikva lingvo de la Sumeroj, kiun tiam uzadis nur antikvistoj kaj pastroj en sekretaj komunikoj. Ili ĉiuj komenciĝis jene: — Avel-ilu, Kalu, al Zir-Na-na, Asipit, saluton… Lemuel povis deĉifri tro malmulte da vortoj por kompreni, eĉ supraĵe, la leterojn, sed li rimarkis en kelkaj el ili la nomojn de ”Ijob“ kaj ”Mag-Mada“, kaj unufojon la nomon ”Omar“.
 
-Lemuel tuj rekonis en Avel-ilu unu el la plej fanatikaj propagandistoj de la Iŝtar-kulto kaj plej atakemaj malamikoj de la origina, pura Jehova-kredo. Mag-Mada estis malbonfama estro de potenca ˘aldea bando da rabistoj, kun kiuj li havis jam pli ol unu neamikan renkonton. La kunigo de ĉi tiuj kvar nomoj: Avel-ilu, Mag-Mada, Ijob kaj Omar, kredigis al li, ne sen sento de singratula kontenteco, ke li ne eraris, sed ke li sin trovas sur ĝusta vojo malkovri la veran karakteron de la sorĉistino Zalmuna, kaj malplekti la misteron, kiu ĉirkaŭas la katastrofan malfeliĉon de Ijob.
+Lemuel tuj rekonis en Avel-ilu unu el la plej fanatikaj propagandistoj de la Iŝtar-kulto kaj plej atakemaj malamikoj de la origina, pura Jehova-kredo. Mag-Mada estis malbonfama estro de potenca Ĥaldea bando da rabistoj, kun kiuj li havis jam pli ol unu neamikan renkonton. La kunigo de ĉi tiuj kvar nomoj: Avel-ilu, Mag-Mada, Ijob kaj Omar, kredigis al li, ne sen sento de singratula kontenteco, ke li ne eraris, sed ke li sin trovas sur ĝusta vojo malkovri la veran karakteron de la sorĉistino Zalmuna, kaj malplekti la misteron, kiu ĉirkaŭas la katastrofan malfeliĉon de Ijob.
 
 Zalmuna, do, estas identa kun Zir-Nana, virga sindediĉintulino
 
@@ -1206,7 +1206,7 @@ de Iŝtar, pri kies kvazaŭ fabela beleco viroj ofte parolis kaj kantis.
 Lemuel neniam vidis tiun faman pastrinon, nek konis iun, kiu iam renkontis ŝin. Laŭ famo Zir-Nana posedis eksterordinarajn psikajn povojn. ĉi tiu kromnomo ne surprizis lin, ĉar virinoj en altaj pozicioj, sin dediĉante al la diino, ne malofte alprenis religiajn nomojn por kaŝi sian identecon. Lemuel jam antaŭe eltrovis ĉe bestofoiro en la lando de la ŝebaanoj, ke Zalmuna estas adoratino de rabistaro, kiu vendis tie brutaron de aparta raso. Suspektante, ke la brutoj estas, aŭ estis, propraĵo de Ijob, li faris pluajn esplorojn, kaj eltiris
 
 
-el ebria ano de la bando da rabistoj konfeson, ke tiel estas, kaj ricevis plue informon, ke foje, antaŭ kelke da monatoj, li portis leteron de sia estro al Zalmuna. Ion plu la viro ne volis malkovri. Tamen tiu eltrovo tiam decidigis Lemuelon daŭrigi sian esploron kaj por tiu celo viziti Betra˛on.
+el ebria ano de la bando da rabistoj konfeson, ke tiel estas, kaj ricevis plue informon, ke foje, antaŭ kelke da monatoj, li portis leteron de sia estro al Zalmuna. Ion plu la viro ne volis malkovri. Tamen tiu eltrovo tiam decidigis Lemuelon daŭrigi sian esploron kaj por tiu celo viziti Betraĥon.
 
 Lemuel metis la cilindraron en sian sakon kun la intenco, kiel
 
@@ -1232,13 +1232,13 @@ la komplikecon de la vojo de la luno, Ijob kaj Hamul sidis ĉe la pordo de la te
 Ili parolis pri la vojaĝoceloj de la Egiptujanoj al Babel: Hamul iris kiel famekonata spertulo, kiu volis kompari kalkulojn pri venonta eklipso kun similaj kalkuloj, faritaj de Babelaj astronomoj. La tri junaj viroj iris kiel gastoj-studentoj, interŝanĝe de seso da Babelaj studentoj, kiuj jam alvenis en Bubastis. Omar tre volonte akceptis proponon de Hamul akompani ilin, kaj pasigi kelke da tagoj kiel kungasto en la astrologia kolegio. Priparolinte tion, Hamul aldiris:
 
 
-— Sed tio, mia amiko, ne estas la sola celo de mia vojaĝo al la lulilo de ĉiu idolkulto; ĝi estas preskaŭ nur preteksto. Mi havas du multe pli gravajn celojn. Aŭskultu: Nur unu el la filoj de Noa daŭre iradis laŭ la vojo de la Eternulo, nome ŝem, la Potenculo; kaj el la filoj de ŝem nur du: Arfakŝad, prapatro de Abraham, kaj Lud, alinomita en Egiptujo: ĉefren aŭ Boen, kies pranepo mi estas. Tricent jarojn post la terura diluvo ŝem kaj lia grandnombra idaro invadis Egiptujon, kaj sen verŝo de sango subigis la landon. La celo de ilia militiro estis, elradikigi la idolkulton de la ˘amidoj kaj Kuŝidoj, kiuj jam delonge detronigis en siaj koroj la Eternulon. ĉi tiuj adoris pra-patraron, kiun pekema imago transformis en diaĵojn. Ili faris tion en la komenco sub la gvido de Nimrod, la Apostatulo, kiun oni nun adoras kiel dion, nomante lin Osiris. Kiel vi scias, ne tute prosperis al ŝem atingi sian celon, ĉar la malvirtaj koroj de multaj el la Egipta pastraro firme sin alkroĉis al sia nova kulto; amo al la peko jam tro profunde enradikiĝis en ilia animo.
+— Sed tio, mia amiko, ne estas la sola celo de mia vojaĝo al la lulilo de ĉiu idolkulto; ĝi estas preskaŭ nur preteksto. Mi havas du multe pli gravajn celojn. Aŭskultu: Nur unu el la filoj de Noa daŭre iradis laŭ la vojo de la Eternulo, nome ŝem, la Potenculo; kaj el la filoj de ŝem nur du: Arfakŝad, prapatro de Abraham, kaj Lud, alinomita en Egiptujo: ĉefren aŭ Boen, kies pranepo mi estas. Tricent jarojn post la terura diluvo ŝem kaj lia grandnombra idaro invadis Egiptujon, kaj sen verŝo de sango subigis la landon. La celo de ilia militiro estis, elradikigi la idolkulton de la Ĥamidoj kaj Kuŝidoj, kiuj jam delonge detronigis en siaj koroj la Eternulon. ĉi tiuj adoris pra-patraron, kiun pekema imago transformis en diaĵojn. Ili faris tion en la komenco sub la gvido de Nimrod, la Apostatulo, kiun oni nun adoras kiel dion, nomante lin Osiris. Kiel vi scias, ne tute prosperis al ŝem atingi sian celon, ĉar la malvirtaj koroj de multaj el la Egipta pastraro firme sin alkroĉis al sia nova kulto; amo al la peko jam tro profunde enradikiĝis en ilia animo.
 
 Sub dia inspiro ŝem konstruis tie la grandan piramidon, kaj pos-te sin retiris al Salem, kie en la daŭro de cent jaroj li servis al sia Dio kiel pastro kaj reĝo. Oni nomis lin tie Melkicedek. Liaj posteuloj, nomitaj de la Egiptoj diverse Hiksosoj aŭ paŝtistoj-reĝoj, aŭ Amŭŭ, aŭ Monâtiŭ, regis la landon en la daŭro de jarcentoj, sed pli kaj pli malamite de la Kuŝidoj, tiel ke ĉiu paŝtisto nun estas por ili abomenaĵo. Iom post iom ilia potenco malkreskis, sekve de malkreskan-ta fideleco al la Eternulo.
 
 La Egipta pastraro nun malkonfesas la homan originon de siaj
 
-dioj, precipe la identecon de Osiris kun Nimrod, filo de Kuŝ, kaj la identecon de Isis kun Semiramis, la edzino de Nimrod, kiujn la Babelanoj adoras sub la nomoj Bel-Meroda˛ kaj Iŝtar. Mi volas pruvi la identecon per antikvaj surskriboj sur rokoj en Babel kaj Elamujo. Jen, unu el miaj celoj. Sed pelas min tien plua afero, kiu fine
+dioj, precipe la identecon de Osiris kun Nimrod, filo de Kuŝ, kaj la identecon de Isis kun Semiramis, la edzino de Nimrod, kiujn la Babelanoj adoras sub la nomoj Bel-Merodaĥ kaj Iŝtar. Mi volas pruvi la identecon per antikvaj surskriboj sur rokoj en Babel kaj Elamujo. Jen, unu el miaj celoj. Sed pelas min tien plua afero, kiu fine
 
 
 decidigis min entrepreni ĉi tiun longan, lacigan vojaĝon. Kiel vi ankaŭ scias, de tempo al tempo venas en nian landon Babelaj kan-tistinoj, kiuj ofte estas efektive hierodulinoj. Multaj el ili estas belegaj virinoj, kiuj jam ofte delogis niajn gejunulojn for de la vojo de virto. Unu tia, treege bela knabino, kaptis la koron de la sola filo de mia lastenaskito. Li estis tiam junulo, kiu per siaj bonegaj talentoj kaj ŝajna amo al la virto estigis en ni grandan esperon, ke li helpos teni luma la torĉon de la vero. Ho ve! Li forlasis la hejman landon kaj postkuris la belan kantistinon. Tio okazis antaŭ dektri jaroj. La lastan novaĵon pri li ni ricevis de amika komercisto, kiu lin vidis du jarojn poste en Babel en vesto de ia pastra kolegio. Mia filo, la patro de la junulo, jam delonge malsana, mortis korrompite pro la apostateco de la amata filo. Antaŭ lia morto mi promesis al li, ke, se la Eternulo donos al mi sanon kaj forton, mi vojaĝos al Babel, por serĉi la perdiĝinton.
@@ -1326,7 +1326,7 @@ En la daŭro de pli ol unu horo plu Ajla sidis, preskaŭ senmove, en la apogseĝ
 
 Post kelka tempo la servistinoj certigis al Ajla — pri kio ŝi jam ne dubis — ke eĉ ne unu objekto en la domo forestas. La viroj, kiujn ŝi sendis en la urbeton, revenis kun malkontentiga informo: nur unu stulta virino kaj kelke da infanoj rimarkis, la pasintan vesperon, ian fremdulon, rajdantan sur kamelo, kies eksteraĵo iel akordis kun la priskribo, kiun la servistoj faris pri la mistere malaperinta gasto.
 
-Neniu lin vidis en la frua mateno trapasi la urbon. La postlasita besto estis ĝuste ordinara kamelo kun ordinaraj ekipaĵoj el la sudo de la lando Araba, kaj, elpelite el la bestejo, trankvile komencis manĝi herbon apud la vojo. Evidente ĝi ne sciis, kien iri, kaj tre kredeble ne apartenis al Betra˛.
+Neniu lin vidis en la frua mateno trapasi la urbon. La postlasita besto estis ĝuste ordinara kamelo kun ordinaraj ekipaĵoj el la sudo de la lando Araba, kaj, elpelite el la bestejo, trankvile komencis manĝi herbon apud la vojo. Evidente ĝi ne sciis, kien iri, kaj tre kredeble ne apartenis al Betraĥ.
 
 
 Omar kaj lia amikaro tre supriziĝis, kiam Lemuel sciigis al ili, ke subite fariĝis por li necese iri al Eridu, por konsulti sian amikon Sahiba pri ia grava afero, pri kiu li poste parolos malkaŝe. Li volis akompani Omaron kaj la gastojn el Egiptujo ĝis Uruk, de tie iri al Eridu, kaj post tri aŭ kvar tagoj serĉi ilin en la astrologia kolegio en Babel.
@@ -1507,7 +1507,7 @@ IX
 
 Aventura vojaĝo
 
-Nokta mallumo ankoraŭ kovris la loĝejojn de Betra˛, kaj pro
+Nokta mallumo ankoraŭ kovris la loĝejojn de Betraĥ, kaj pro
 
 funda silento regis ĉie, kiam ombreca figuro de azeno kun
 
@@ -1595,7 +1595,7 @@ Adaha ree haltis kaj kun maltrankvila koro ĉirkaŭrigardis, demandante sin, ĉu
 Okaze rigardante al arbareto en kelka malproksimeco de la vojo, Adaha ekvidis kun teruro dudekon da viroj sur ĉevaloj, elvenantaj, unu post alia, el inter la arboj. Ili rekte alrajdis al ŝi, kaj poste disiĝis ambaŭflanken, kredeble por malhelpi, ke ŝi ne forkuru. ĉi tiu an-taŭzorgo, tamen, estis tute nenecesa, ĉar la azeno ne povus forkuri; ĝi estis tro laca. Adaha ne dubis unu momenton, ke la rapide kaj
 
 
-minace alproksimiĝantaj viroj estas aro da ˘aldeaj rabistoj. Krom unu, ĉiuj estis kanajle aspektantaj uloj, kiuj ne hezitus fari ĉian per-fortaĵon. La esceptulo estis viro, kiun ŝi tuj supozis esti la estro de la bando pro lia pli fiera sinteno, lia pli bona ekipaĵo kaj pli inteligenta mieno, kvankam li estis unu el la plej junaj. Li estis belstatura viro kun plaĉa aspekto, efektive viro, kiun neniu, krom pro liaj kunuloj, suspektus esti rabisto.
+minace alproksimiĝantaj viroj estas aro da Ĥaldeaj rabistoj. Krom unu, ĉiuj estis kanajle aspektantaj uloj, kiuj ne hezitus fari ĉian per-fortaĵon. La esceptulo estis viro, kiun ŝi tuj supozis esti la estro de la bando pro lia pli fiera sinteno, lia pli bona ekipaĵo kaj pli inteligenta mieno, kvankam li estis unu el la plej junaj. Li estis belstatura viro kun plaĉa aspekto, efektive viro, kiun neniu, krom pro liaj kunuloj, suspektus esti rabisto.
 
 Granda surprizo sin montris sur lia vizaĝo kaj sur la maldelikataj, sunbrunigitaj vizaĝoj de la aliaj rabistoj, kiam ili vidis, ke juna, sendefenda virino estas la sola persono, kiun ili atakas. Kiam la juna estro sufiĉe alproksimiĝis, la signoj de surprizo ankoraŭ plifortiĝis; sed ne malpli evidenta sur lia vizaĝo estis malkaŝa sento de admiro. Li vidis antaŭ si mildan, sinjorinecan junulinon kun gracia, dignoplena sinteno, vojaĝantan tute sola en senhoma, kvazaŭ dezerta lando sur la plej bela azeno, kiun liaj okuloj iam trafis. Kaj tiu junulino estis surprize bela, kun dolĉaj, delikataj vizaĝotrajtoj kaj grandaj, esprimoplenaj okuloj! Sur la vizaĝo de la knabino liaj avidaj rigardoj ekvidis rapide ŝanĝiĝantajn emociojn: unue ĉagrenon kaj timon, kiujn ŝi volis forpeli, ŝajne, per forta peno sin trankviligi; eble per silenta ekpreĝo; poste ili vidis senparolan alvokon al kompato, aŭ al ia eta, en lia brusto restanta vira nobleco.
 
@@ -1630,11 +1630,11 @@ knabino ree alparolis la banditestron, ignorante, tamen, lian aver-ton:
 
 — ordonu al viaj viroj, ke ili lasu min preterpasi. Mi havas nenion, kio valorigus atakon kontraŭ sendefenda virino. Mi elmetas min al danĝeroj pro fideleco al mia sinjoro. — Adaha penis vesti sian parolon per trankvila digno, kaj doni al ĝi kortuŝan, eĉ facile karesan tonon.
 
-Tio preskaŭ prosperis al ŝi; tamen la viro, kiu staris tre proksime, vidis ne nur la petegan rigardon en ŝiaj belaj malhelaj okuloj, sed ankaŭ tremeton ĉirkaŭ ŝiaj belformaj, ankoraŭ iom infanaj lipoj, kaj rimarkis vibreton en ŝia voĉo. Kvankam viroj de lia gento kaj de lia vivmaniero ne havis emon elmontri subitajn emociojn, tuj evidentiĝis, ke li estas profunde kortuŝita. Adaha vidis, multe pli klare ol la malsentimentalaj, ˘aldeaj rabistoj, ke ĉi tiu dua alvoko iris ĝis la fundo de lia animo. Efektive ĝi tuŝis dormetantan kordon de vira nobleco, kiun eĉ vivado inter sangavida kanajlaro ne povis tute detrui, kaj pri kiu eble li mem ne estis konscia. Aventuramo allogis lin al rabista vivo, pli ol avareco, kaj ĉirkaŭis per sorĉo profesion, en kiu multege da homoj en la tempo de Ijob vidis nenion malnoblan. Sed Adaha ekvidis en la okuloj de la juna ĉefrabisto ion pli, kiu tremigis ŝian koron: subita ekflamiĝo de pasia amo. ŝi sentis konfuziĝon kaj timon eĉ pli grandan, ol kaŭzis al ŝi la minaca sintenado de la aliaj rabistoj.
+Tio preskaŭ prosperis al ŝi; tamen la viro, kiu staris tre proksime, vidis ne nur la petegan rigardon en ŝiaj belaj malhelaj okuloj, sed ankaŭ tremeton ĉirkaŭ ŝiaj belformaj, ankoraŭ iom infanaj lipoj, kaj rimarkis vibreton en ŝia voĉo. Kvankam viroj de lia gento kaj de lia vivmaniero ne havis emon elmontri subitajn emociojn, tuj evidentiĝis, ke li estas profunde kortuŝita. Adaha vidis, multe pli klare ol la malsentimentalaj, Ĥaldeaj rabistoj, ke ĉi tiu dua alvoko iris ĝis la fundo de lia animo. Efektive ĝi tuŝis dormetantan kordon de vira nobleco, kiun eĉ vivado inter sangavida kanajlaro ne povis tute detrui, kaj pri kiu eble li mem ne estis konscia. Aventuramo allogis lin al rabista vivo, pli ol avareco, kaj ĉirkaŭis per sorĉo profesion, en kiu multege da homoj en la tempo de Ijob vidis nenion malnoblan. Sed Adaha ekvidis en la okuloj de la juna ĉefrabisto ion pli, kiu tremigis ŝian koron: subita ekflamiĝo de pasia amo. ŝi sentis konfuziĝon kaj timon eĉ pli grandan, ol kaŭzis al ŝi la minaca sintenado de la aliaj rabistoj.
 
 Antaŭ ol la viro ĉe ŝia flanko povis formuli taŭgan respondon,
 
-stariĝis tumulto inter la rabistaro. Furioza disputo komenciĝis, kaj koleraj, eĉ ribelaj paroloj ĵetiĝis kontraŭ la estron. La vortojn de la disputado Adaha ne komprenis, ĉar ili estis parolataj en ˘aldea dialekto, kiun ŝi ne sciis; sed pri ilia signifo ŝi ne povis dubi eĉ unu momenton. Subpremante sian koleron kaj sian ĉagrenon, la estro
+stariĝis tumulto inter la rabistaro. Furioza disputo komenciĝis, kaj koleraj, eĉ ribelaj paroloj ĵetiĝis kontraŭ la estron. La vortojn de la disputado Adaha ne komprenis, ĉar ili estis parolataj en Ĥaldea dialekto, kiun ŝi ne sciis; sed pri ilia signifo ŝi ne povis dubi eĉ unu momenton. Subpremante sian koleron kaj sian ĉagrenon, la estro
 
 ĝentile diris al la tremetanta knabino:
 
@@ -1771,7 +1771,7 @@ Ekprenante la manon de la knabino, li diris espereme: — Se tio estas la sola m
 
 — Mi edukiĝis en la antikva kredo al Jehova, la Eternulo, kaj nun loĝas inter fervoraj kredantoj al Li, la sola, vera Dio. Mi tutkore partoprenas ilian fervoron.
 
-— Ho; figon por la tuta ˘aldea gediaro! Montru al mi, ke via
+— Ho; figon por la tuta Ĥaldea gediaro! Montru al mi, ke via
 
 Jehova estas la vera dio, kaj mi servos al Li kune kun vi ĝis la fino de miaj tagoj!
 
@@ -1862,7 +1862,7 @@ La ŝemido ensorĉis la tutan kolegianaron per sia eksterordinara scio pri la st
 
 Granda honoro atendis en la sekvanta tago la ĉefdirektoron de
 
-la kolegio kaj liajn gastojn. Altranga oficisto de la reĝa kortego venis kun komuniko, ke la reĝo deziras vidi ilin. Lia sankta moŝto, kiel la plej alta ĉefpastro kaj tera enkorpiĝo de Meroda˛, bonvolas honori per sia ĉeesto la solenan enkondukon de lia plej aĝa filo en la misterojn de la plej sekreta pastra kredo. Sur la vojo al la templo li permesos aŭdiencon al kelke da privilegiuloj. ĉi tiu neatendita sciigo kaŭzis ĝojon kaj ekscitiĝon ĉe la invititoj, kun escepto de Hamul, kiu trankvile kaj dignoplene respondis al la altrangulo:
+la kolegio kaj liajn gastojn. Altranga oficisto de la reĝa kortego venis kun komuniko, ke la reĝo deziras vidi ilin. Lia sankta moŝto, kiel la plej alta ĉefpastro kaj tera enkorpiĝo de Merodaĥ, bonvolas honori per sia ĉeesto la solenan enkondukon de lia plej aĝa filo en la misterojn de la plej sekreta pastra kredo. Sur la vojo al la templo li permesos aŭdiencon al kelke da privilegiuloj. ĉi tiu neatendita sciigo kaŭzis ĝojon kaj ekscitiĝon ĉe la invititoj, kun escepto de Hamul, kiu trankvile kaj dignoplene respondis al la altrangulo:
 
 — Mi tre volonte plenumos la afablan deziron de la reĝo.
 
@@ -1914,9 +1914,9 @@ La kortegano, kiu kondukis la fremdulojn, nun alparolis la reĝon:
 
 — Ho, reĝo, vivu eterne! Volu favorkore permesi, ke mi humile
 
-prezentu al vi jen Hamulon el la lando Egipta, kiu per la multenombreco de siaj jaroj kaj la granda saĝo de sia koro montras, ke la dioj rigardas lin kun aparta favoro. Lia mirinda scio pri la stela ĉielo kaj pri multaj aliaj aferoj superas eĉ la grandan sciadon de la ˘aldeoj.
+prezentu al vi jen Hamulon el la lando Egipta, kiu per la multenombreco de siaj jaroj kaj la granda saĝo de sia koro montras, ke la dioj rigardas lin kun aparta favoro. Lia mirinda scio pri la stela ĉielo kaj pri multaj aliaj aferoj superas eĉ la grandan sciadon de la Ĥaldeoj.
 
-Jen staras Noba˛, Zelofedad kaj Okran, liaj feliĉaj kunvojaĝantoj, kiuj, kune kun li, estas senditoj de la alta Egipta pastraro al la astrologia kolegio de via reĝa moŝto. Kaj jen estas amiko de Hamul, Omar, el la lando Uc, famekonata, tiel same pro sia diligenta ober-vado de la steloj, kiel pro siaj grandaj virtoj. Gamil-Sin, la ĉefdirektoro de la astrologia kolegio jam havis la honoron esti prezentata al la reĝo.
+Jen staras Nobaĥ, Zelofedad kaj Okran, liaj feliĉaj kunvojaĝantoj, kiuj, kune kun li, estas senditoj de la alta Egipta pastraro al la astrologia kolegio de via reĝa moŝto. Kaj jen estas amiko de Hamul, Omar, el la lando Uc, famekonata, tiel same pro sia diligenta ober-vado de la steloj, kiel pro siaj grandaj virtoj. Gamil-Sin, la ĉefdirektoro de la astrologia kolegio jam havis la honoron esti prezentata al la reĝo.
 
 
 Plenuminte sian komision, kaj ree riverencinte, la altrangulo sin retiris inter la korteganaron malantaŭ la prezentitaro. La reĝo respondis al la riverencoj de la ses viroj, kiam ili laŭvice prezentiĝis, per facila klino de la kapo kaj afabla rideto, kiu tamen ne povis tute kaŝi la malgajecon de lia koro. Unue li alparolis Hamulon. Dum la parolo li penis, pli ol unu fojon, konservi sian kutiman sintenadon de reĝa supereco, sed kontraŭvole profunda sento de respektego
@@ -1946,9 +1946,7 @@ esceptaj virtoj. Tiajn virojn mi bezonas en Babel. Pripensu tion.
 
 Honorinte per kelke da konvenaj vortoj Gamil-Sinon, la ĉefdirektoron de la kolegio, la reĝo ampleksis per la rigardo kaj svingo de la sceptro la vicon de la ĵus alparolitaj viroj, kaj diris plue:
 
-— Hodiaŭ vespere okazos festeno pro la honoro de princo Ilu-
-
-Zat, mia filo. Honoraj lokoj estos rezervitaj por vi ĉiuj. is la revido, do; bonfartu. — Respondinte al la saluto de la tuta grupo per facila klino de la kapo, la reĝo foriris, sekvate de granda nombro da oficistoj, korteganoj kaj aliaj altranguloj. La postrestantaj korteganoj fervore gratulis la invititojn pri la rimarkinda afableco de la reĝo.
+— Hodiaŭ vespere okazos festeno pro la honoro de princo IluZat, mia filo. Honoraj lokoj estos rezervitaj por vi ĉiuj. is la revido, do; bonfartu. — Respondinte al la saluto de la tuta grupo per facila klino de la kapo, la reĝo foriris, sekvate de granda nombro da oficistoj, korteganoj kaj aliaj altranguloj. La postrestantaj korteganoj fervore gratulis la invititojn pri la rimarkinda afableco de la reĝo.
 
 Vidante, ke la plimulto de la Babelanoj avide ĉirkaŭis Hamulon, por pli proksime konatiĝi kun tia eminentulo, Omar, ĉe oportuna okazo, forlasis la grupon, kaj eniris la apudan, malgrandan ĝardenon. Li volis esti sola, kaj pripensi la eksterordinaran parolon de la reĝo al li. Kiu menciis lian nomon al la reĝo? Kaj kio estas la celo de lia lakone esprimita invito, ekloĝi en Babel? ĉu tio estas aludo pri farota propono, ke li akceptu ian oficialan pozicion? Se jes, kian? La ideo estas ja fantazia, neebla! Tamen ĝi ludeme ensorĉis lin; kaj li ne volis tute elpuŝi ĝin el siaj pensoj.
 
@@ -1961,7 +1959,7 @@ En la brusto de Omar ekbatalis kontraŭaj inklinoj. is antaŭ nemultaj tagoj nen
 
 por komenci novan vivon en Babel. Lia meditema kaj trankvilama
 
-temperamento ĝis nun ligis lin forte al la kvietaj kampoj kaj la nai-vaj kamparanoj de Betra˛. Sed la konsiloj de lia saĝa amiko Lemuel, la instigadoj de Zalmuna, kaj la agrablaj interrilatoj kun la kolegi-anoj kaj korteganoj jam iome inklinigis lin rigardi kun malpli da malfavoro periodan transloĝiĝon al la ĉefurbo. Nun li ne povis ne senti, ke malgraŭ lia denatura sindetenemo, malgraŭ lia forta malamo kontraŭ la pli abomenaj formoj de la idolkulto, vivo en Babel proponus al li multajn allogaĵojn, eble tiun feliĉon, kiun li ja jam delonge vane serĉis. ĉu li ne povis, — li sin demandis, — vidi en tio kaj en la eksterordinara invito de la reĝo — se tia ĝi estas — mont-rilon de la Dia volo?
+temperamento ĝis nun ligis lin forte al la kvietaj kampoj kaj la nai-vaj kamparanoj de Betraĥ. Sed la konsiloj de lia saĝa amiko Lemuel, la instigadoj de Zalmuna, kaj la agrablaj interrilatoj kun la kolegi-anoj kaj korteganoj jam iome inklinigis lin rigardi kun malpli da malfavoro periodan transloĝiĝon al la ĉefurbo. Nun li ne povis ne senti, ke malgraŭ lia denatura sindetenemo, malgraŭ lia forta malamo kontraŭ la pli abomenaj formoj de la idolkulto, vivo en Babel proponus al li multajn allogaĵojn, eble tiun feliĉon, kiun li ja jam delonge vane serĉis. ĉu li ne povis, — li sin demandis, — vidi en tio kaj en la eksterordinara invito de la reĝo — se tia ĝi estas — mont-rilon de la Dia volo?
 
 Dum ĉi tiuj pensoj trapasis lian kapon, li ne estis sensenta pri la ĉarma beleco de la ĝardeno, en kiu li sin trovis. Lia animo estis tro impresebla de ĉio bela, por ne rimarki ĝin kaj plezuriĝi en la florbedoj, arte aranĝitaj fremdlandaj arboj kaj ombroriĉaj laŭboj. ĉir-kaŭrigardante kaj ĝuante la okulplaĉan vidaĵon, li eksentis facil-korecon kaj esperemon, kiuj ŝajnis al li mem strangaj.
 
@@ -1990,7 +1988,7 @@ subiteco de la renkonto igis ilin elmontri en la okuloj, kvazaŭ per mallonga ek
 
 — Jes, la tuta urbo parolas pri li.
 
-— Nu, li kaj liaj tri kunuloj, survoje al Babel, venis Betra˛on por viziti Ijobon, pri kies mirindaj travivaĵoj ili aŭdis. Ni kore inter-amikiĝis, kaj la aminda grandaĝulo tre petis min akompani ilin ĉi tien, kaj kune kun ili gasti en la reĝa astrologia kolegio.
+— Nu, li kaj liaj tri kunuloj, survoje al Babel, venis Betraĥon por viziti Ijobon, pri kies mirindaj travivaĵoj ili aŭdis. Ni kore inter-amikiĝis, kaj la aminda grandaĝulo tre petis min akompani ilin ĉi tien, kaj kune kun ili gasti en la reĝa astrologia kolegio.
 
 — ĉu kun permeso de via nobla gasto Lemuel? — Zalmuna demandis per voĉtono, sugestanta samtempe plendemon, petolemon
 
@@ -2027,7 +2025,7 @@ antaŭ li. ŝi surhavis longan, neĝeblankan kostumon kun mallarĝa skarlata bor
 
 Omar aspektis konfuzita. — Vi mirigas min, Zalmuna, — li diris.
 
-— Mi sciis, ke vi prezentiĝis al la reĝino; sed neniu en Betra˛ supo-zetas, ke vi estas intima amikino ŝia.
+— Mi sciis, ke vi prezentiĝis al la reĝino; sed neniu en Betraĥ supo-zetas, ke vi estas intima amikino ŝia.
 
 — Fanfaronante pri mia amikeco, mi detruus ĝin.
 
@@ -2063,7 +2061,7 @@ juĝu ilin tro severege. Viroj kun via spirita konsisto neniel povas kompreni la
 
 malsimila edukiteco. Ni ne parolu pri tiaj aferoj, kiuj nur koncernas la vulgarulojn. Ni povas okupi niajn pensojn per pli altaj aspiroj.
 
-En tiu momento ambaŭ subite rimarkis virinon, starantan dekkelke da paŝoj de ili, kiu videble volis paroli al Zalmuna. ŝi estis vestita per vesto tre simila al tiu, kiun portis la Betraąnino, krom
+En tiu momento ambaŭ subite rimarkis virinon, starantan dekkelke da paŝoj de ili, kiu videble volis paroli al Zalmuna. ŝi estis vestita per vesto tre simila al tiu, kiun portis la Betraĥnino, krom
 
 
 tio, ke ĝi ne havis broditan kolombon sur la ĉebrustaĵo. ĉe signo de Zalmuna la virino alproksimiĝis kaj diris humile:
@@ -2101,11 +2099,11 @@ montris, ke la reĝoj estis riĉaj patronoj de la artoj. Multaj multspe-caj murs
 — Supozeble la reĝa ĉevalejo, la azenejo kaj la bovejo estos por
 
 
-vi ne multe malpli interesaj, ol la palaco mem, ĉar ili enhavas la plej belajn bestarojn kie ajn troveblajn. Sed, por esti tute verema, mi devas mencii unu escepton. Antaŭ du tagoj, vojaĝante de Uruk ĉi tien, ni trafis tre belan kaj amindan knabinon, rajdantan sur la plej bela kaj la plej forta azeno, kiun mi iam vidis. i estis preskaŭ arĝenteblanka, kaj mi tre dubas, ĉu troviĝas tia belulo en la tuta reĝa azenejo. La knabino estis akompanata de bonekonata juna Uruka-no, kiu, oni diras, fariĝis estro de unu el la plej maltimaj ˘aldeaj rabistaroj. Jam ĉirkaŭas lin nimbo de mirrakontoj. Cetere, la reĝo bezonas novan intendanton por sia ĉevalejo, kaj ĉefekonomon super aro da disaj reĝaj bienoj. Tiu oficisto havus princan rangon.
+vi ne multe malpli interesaj, ol la palaco mem, ĉar ili enhavas la plej belajn bestarojn kie ajn troveblajn. Sed, por esti tute verema, mi devas mencii unu escepton. Antaŭ du tagoj, vojaĝante de Uruk ĉi tien, ni trafis tre belan kaj amindan knabinon, rajdantan sur la plej bela kaj la plej forta azeno, kiun mi iam vidis. i estis preskaŭ arĝenteblanka, kaj mi tre dubas, ĉu troviĝas tia belulo en la tuta reĝa azenejo. La knabino estis akompanata de bonekonata juna Uruka-no, kiu, oni diras, fariĝis estro de unu el la plej maltimaj Ĥaldeaj rabistaroj. Jam ĉirkaŭas lin nimbo de mirrakontoj. Cetere, la reĝo bezonas novan intendanton por sia ĉevalejo, kaj ĉefekonomon super aro da disaj reĝaj bienoj. Tiu oficisto havus princan rangon.
 
 Nenio donos al mi pli grandan plezuron, Omar, ol montri al vi morgaŭ aŭ postmorgaŭ tiujn vidindaĵojn. Hodiaŭ bedaŭrinde mi ne
 
-povos, ĉar mi devos ĉeesti, laŭ aparta ordono de la reĝo, la solenan ceremonion en la templo de Meroda˛, pri kiu sendube vi jam aŭdis.
+povos, ĉar mi devos ĉeesti, laŭ aparta ordono de la reĝo, la solenan ceremonion en la templo de Merodaĥ, pri kiu sendube vi jam aŭdis.
 
 Omar jam estis tiel ĉarmita de la eleganta kortegano, ke li tuj volonte akceptis la proponon. Per tio kuraĝigite, Ilu-ittia petis Omaron akompani lin al la templo, aldirante:
 
@@ -2114,7 +2112,7 @@ Omar jam estis tiel ĉarmita de la eleganta kortegano, ke li tuj volonte akcepti
 Al Omar, unuapense, malplaĉis ĉi tiu propono, kaj li ĝentile, sed iom heziteme malakceptis ĝin. Admona sento, ke sekreta vizito al
 
 
-idoltemplo kaj ĉeesto ĉe mistikaj ceremonioj ne akordas kun liaj principoj, maltrankviligis lin. Aliflanke instigis lin iri natura scivolemo kaj deziro observadi la pli kaj pli misteriĝantan virinon, kiu tiel plene ensorĉis lian koron. Ilu-ittia parolis ŝajne sen artifiko, sed konsentige kaj kun kelka aplombo de viro, kiu estas certa, ke li sukcesos. Omar fine cedis. Trapasinte la parkon kaj kelke da belaj stratoj, ili atingis pordegon kaj antaŭkonstruaĵon, dediĉitajn al Iŝtar, kiuj formis alirejon al vasta korto, en kiu staris la granda templo de Meroda˛. La muroj ĉe ambaŭ flankoj de la alirejo estis ĉirkaŭ kvardek futojn altaj, kaj estis kovritaj interne per dekkelke da vicoj da brile kolorigitaj kaj glazuritaj platoj kun desegnaĵoj, reprezentantaj alterne unikornon kaj drakon. La templo mem, same kiel la reĝa
+idoltemplo kaj ĉeesto ĉe mistikaj ceremonioj ne akordas kun liaj principoj, maltrankviligis lin. Aliflanke instigis lin iri natura scivolemo kaj deziro observadi la pli kaj pli misteriĝantan virinon, kiu tiel plene ensorĉis lian koron. Ilu-ittia parolis ŝajne sen artifiko, sed konsentige kaj kun kelka aplombo de viro, kiu estas certa, ke li sukcesos. Omar fine cedis. Trapasinte la parkon kaj kelke da belaj stratoj, ili atingis pordegon kaj antaŭkonstruaĵon, dediĉitajn al Iŝtar, kiuj formis alirejon al vasta korto, en kiu staris la granda templo de Merodaĥ. La muroj ĉe ambaŭ flankoj de la alirejo estis ĉirkaŭ kvardek futojn altaj, kaj estis kovritaj interne per dekkelke da vicoj da brile kolorigitaj kaj glazuritaj platoj kun desegnaĵoj, reprezentantaj alterne unikornon kaj drakon. La templo mem, same kiel la reĝa
 
 palaco, estis pli rimarkebla pro grandegeco kaj masiveco, ol pro beleco. Ambaŭ konsistis el vastaj, brikaj masoj, ĉirkaŭitaj per same masivaj muroj. Videble oni pensis iom malpezigi la aspekton, kaj malseverigi la unutonecon de la tuto per pilonoj kaj per malgrandaj turoj sur la muroj je regulaj interspacoj.
 
@@ -2173,7 +2171,7 @@ tuta daŭro de la tempo, kiam li portis la pastran mantelon, stranga maltrankvil
 
 da volpovo sukcese batali kontraŭ la deziroj, kiuj antaŭe instigis lin akcepti la proponon de la Babelano, kaj kontraŭ lia subtila influo.
 
-Ili eliris do el la templo de Meroda˛, kaj trapasis korton al granda turotemplo, staranta aparte, sed videble formanta parton de la tuta, vasta konstruaĵaro. La vidaĵo antaŭ ili estis tre bela kaj impona. Sep grandegaj, kvadrataj kaj diverskoloraj etaĝoj, kvazaŭ ŝtupe-goj, formis tre altan, piramidosimilan konstruaĵon, kronitan per ortegita kupolo. Aliro de unu vico al alia fariĝis per deklivaj pasej-oj. La sep etaĝoj estis ornamitaj per brile kolorigitaj kaheloj kun longaj vicoj da paneloj, similaj al fenestregoj. En la brila sunlumo la tuta turotemplo aspektis kiel grandega juvelo. El la sep etaĝoj nur du havis ĉambrojn, la kvina kaj la sepa; la aliaj estis masiva, aŭ preskaŭ masiva, masonaĵo. La korto inter la temploj estis en tiu momento tre kvieta; nur tri aŭ kvar blankevestitaj pastroj, ŝajne en profunda medito, trairis ĝin.
+Ili eliris do el la templo de Merodaĥ, kaj trapasis korton al granda turotemplo, staranta aparte, sed videble formanta parton de la tuta, vasta konstruaĵaro. La vidaĵo antaŭ ili estis tre bela kaj impona. Sep grandegaj, kvadrataj kaj diverskoloraj etaĝoj, kvazaŭ ŝtupe-goj, formis tre altan, piramidosimilan konstruaĵon, kronitan per ortegita kupolo. Aliro de unu vico al alia fariĝis per deklivaj pasej-oj. La sep etaĝoj estis ornamitaj per brile kolorigitaj kaheloj kun longaj vicoj da paneloj, similaj al fenestregoj. En la brila sunlumo la tuta turotemplo aspektis kiel grandega juvelo. El la sep etaĝoj nur du havis ĉambrojn, la kvina kaj la sepa; la aliaj estis masiva, aŭ preskaŭ masiva, masonaĵo. La korto inter la temploj estis en tiu momento tre kvieta; nur tri aŭ kvar blankevestitaj pastroj, ŝajne en profunda medito, trairis ĝin.
 
 Ilu-ittia kaj Omar supreniris la deklivojn ĝis la kvina etaĝo, kaj, pasinte tra preskaŭ nerimarkebla pordeto en unu el la paneloj, eniris malgrandan ĉambron, unu el kvar vicoj da flankaj ĉambroj, ĉir-kaŭantaj centran kapelon. La ĉambreto estis senluma, krom pro
 
@@ -2199,7 +2197,7 @@ dormantan kaj tamen ne aspektantan, kiel en natura dormo — li ne
 
 povis ne rilatigi ŝin en la pensoj al Zalmuna, kiom forte ajn li penis forpuŝi tiun malagrablan ideon.
 
-Ilu-ittia flustris: — Tio estas Zir-Nana, pastrino de eksterordinaraj kapabloj kaj beleco. Multaj vidas en ŝi la teran edzinon de Meroda˛. ŝi estas en sorĉodormo; kaj oni atendas sortodivenon pri Ilu-Zat, la princo, malkaŝotan al ŝi de la dio.
+Ilu-ittia flustris: — Tio estas Zir-Nana, pastrino de eksterordinaraj kapabloj kaj beleco. Multaj vidas en ŝi la teran edzinon de Merodaĥ. ŝi estas en sorĉodormo; kaj oni atendas sortodivenon pri Ilu-Zat, la princo, malkaŝotan al ŝi de la dio.
 
 Omar parolis tre mallaŭte: — Se vi ne nomus ŝin Zir-Nana, mi
 
@@ -2271,7 +2269,7 @@ malrapide malsupreniris sur la ŝtuparo en la mallumo. Estis mallumo ankaŭ en l
 
 — Ne, ne, — li diris al si, — tio ja ne povas esti.
 
-La du viroj atingis la korton antaŭ la templo de Meroda˛. Omar
+La du viroj atingis la korton antaŭ la templo de Merodaĥ. Omar
 
 aspektis malgaja kaj enpensa, kaj videble malinklina paroli. Ankaŭ Ilu-ittia estis enpensa, kaj lia kutima, gaja babilemo ŝajne forlasis lin. Li do, ignorante la seriozecon de la kunulo, ĝentile senkulpigis sin per tre urĝa afero en la reĝa palaco, pro kiu li nepre devis forrapidi. Li alvokis temploserviston, kaj ordonis al li konduki Omaron, kien ajn ĉi tiu deziros iri.
 
@@ -2282,13 +2280,13 @@ Lemuel kaj Adaha
 
 Decas, ke ni nun demandu al ni, kio okazis al Lemuel, de kiam
 
-li foriris de Betraąl Eridu. Sed sufiĉas por la malvolviĝo de
+li foriris de Betraĥl Eridu. Sed sufiĉas por la malvolviĝo de
 
 nia historio, renkonti lin ie inter Ur kaj Uruk sur la vojo al Babel. Sahiba, la ermito, volonte tradukis por li la kulpigajn cilindrojn, kaj skribis kopiojn de la traduko sur freŝaj tabuletoj.
 
 El tiuj korespondaĵoj tre klare evidentiĝis, ke Zalmuna ne nur
 
-aranĝis kaj kontrolis la samtempajn invadojn de la ˘aldea kaj Sabaana rabistaroj kontraŭ Ijobon, sed ankaŭ sekrete difektigis la ĉefajn angulkolonojn de la domo de Lotan, la plej aĝa filo de Ijob, kun la celo kaŭzi ĝian disfalegon ĉe la unua uragano el la dezerto. ĉu ŝi efektive iniciatis la tutan konspiradon, tion li ne povis konkludi el la leteroj, sed tio ne estis elbarita.
+aranĝis kaj kontrolis la samtempajn invadojn de la Ĥaldea kaj Sabaana rabistaroj kontraŭ Ijobon, sed ankaŭ sekrete difektigis la ĉefajn angulkolonojn de la domo de Lotan, la plej aĝa filo de Ijob, kun la celo kaŭzi ĝian disfalegon ĉe la unua uragano el la dezerto. ĉu ŝi efektive iniciatis la tutan konspiradon, tion li ne povis konkludi el la leteroj, sed tio ne estis elbarita.
 
 Trapasinte la antikvan urbon Ur, li trafis areton da malpli rapide rajdantaj vojaĝantoj, irantan al Uruk. Du el ili estis Babelanoj, konatoj de Lemuel. Ili estis anoj de sekreta societo, kies ĉefa celo estis subfosi la superregan povon de la reakcia, hereda ĉefpastraro, kaj detrui ĝian velkigan influon sur la politikon de la lando. Per tio oni esperis enkonduki pli liberan regadon, jam ekzistantan en Asirio; kaj fine, perforte forigi — per sanga revolucio, se necese, — la fremdan dinastion de la Kasidoj.
 
@@ -2330,9 +2328,9 @@ Lemuel, elseliĝinte, ekprenis la manon de la knabino, kiu tremetis de eksciteco
 
 rakontu al mi mallonge viajn travivaĵojn.
 
-— Volonte. Mi jam tiel ofte en la pensoj rakontis al vi kaj al Omar ĉion, kio okazis, de kiam vi foriris el Betra˛, ke mi ne bezonas ekskui al mi la memoron.
+— Volonte. Mi jam tiel ofte en la pensoj rakontis al vi kaj al Omar ĉion, kio okazis, de kiam vi foriris el Betraĥ, ke mi ne bezonas ekskui al mi la memoron.
 
-Tiam sekvis konciza rakonto pri la okazintaĵoj en Betra˛ kaj pri
+Tiam sekvis konciza rakonto pri la okazintaĵoj en Betraĥ kaj pri
 
 
 ŝiaj postaj aventuroj sur la vojo. Rilate al la unuaj, la knabino parolis kun eksterordinara envido kaj klereco, montrante, ke ŝi plene komprenas la elstarajn faktojn, kaj ĝuste taksas ilian gravecon; rilate al la duaj, ŝi parolis kun naiva simpleco, ne kaŝante antaŭ la patreca amiko sian elkomprenon pri la amo, kiun ŝi senkulpe estigis en la koro de la rabisto, nek la sentojn de dankemo kaj preskaŭ admiro, kiujn ŝi ne povis ne tributi al li pro lia konduto kontraŭ ŝi. Adaha finis sian rakonton per la vortoj:
@@ -2352,7 +2350,7 @@ Vidante maltrankvilan, demandan rigardon en la okuloj de la
 knabino, Lemuel aldiris: — Ne timu pri Omar, mia infano. Oni ne tuŝos lin tiel longe, kiel li nenion scias pri la malkovriĝo de la krima konspiro de la pastraro kaj pri la terura malvirteco de Zalmu-na. Lia nescio estas lia sendanĝereco. Pro tio mi kaŝis antaŭ li la
 
 
-celon de mia vizito al Betra˛ kaj la rezultaton de miaj esploroj tie.
+celon de mia vizito al Betraĥ kaj la rezultaton de miaj esploroj tie.
 
 Krom tio, li estas ja gasto de grava instituto kaj sekve sub la protek-tado de la sankta leĝo de gastamo. Sed ni povos priparoli ĉi tiujn aferojn sur nia longa vojo. Venu.
 
@@ -2515,7 +2513,7 @@ Starante sub duo da lampoj, pendantaj de plafontrabo, Zalmuna avide legis kaj re
 
 kaj timo. Post kelke da momentoj ŝi sidiĝis sur kanapo por streĉe mediti pri la embarasa situacio, en kiun ŝi subite ĵetiĝis.
 
-ŝi ne dubis unu momenton, ke la ruza ŝtelisto estis Lemuel, kaj ke lia celo estas malfermi la okulojn de Omar, kaj malkovri al la tuta mondo ŝiajn intrigojn. ŝia koro furioze batis ĉe la penso, ke Omar ekscios pri la parto, kiun ŝi prenis en la okazigo de la malfeliĉoj en Betra˛, kaj ke lia amo cedos lokon al la plej profunda abomeno. Tuj ŝi klare komprenis, ke ŝi povas trovi sendanĝerecon nur en la morto de Lemuel, okazigota, antaŭ ol li povos komuniki la novaĵon al sia intimulo. Zalmuna estis certa, ke Omar estos la unua persono, al kiu li sciigos sian eltrovon. Tiel same, kiel Ajla, ŝi rompis al si la kapon, kial Lemuel iris al Eridu, kaj kial li ne tuj informis Omaron kaj Ijobon. Fine ŝi konkludis, ke plej kredeble li ne sufiĉe komprenis la sekretan, antikvan skribaĵon, kaj volis serĉi en Eridu pluajn klarigojn.
+ŝi ne dubis unu momenton, ke la ruza ŝtelisto estis Lemuel, kaj ke lia celo estas malfermi la okulojn de Omar, kaj malkovri al la tuta mondo ŝiajn intrigojn. ŝia koro furioze batis ĉe la penso, ke Omar ekscios pri la parto, kiun ŝi prenis en la okazigo de la malfeliĉoj en Betraĥ, kaj ke lia amo cedos lokon al la plej profunda abomeno. Tuj ŝi klare komprenis, ke ŝi povas trovi sendanĝerecon nur en la morto de Lemuel, okazigota, antaŭ ol li povos komuniki la novaĵon al sia intimulo. Zalmuna estis certa, ke Omar estos la unua persono, al kiu li sciigos sian eltrovon. Tiel same, kiel Ajla, ŝi rompis al si la kapon, kial Lemuel iris al Eridu, kaj kial li ne tuj informis Omaron kaj Ijobon. Fine ŝi konkludis, ke plej kredeble li ne sufiĉe komprenis la sekretan, antikvan skribaĵon, kaj volis serĉi en Eridu pluajn klarigojn.
 
 Unu fakto iom senpezigis al ŝi la koron kaj enlasis esperon en
 
@@ -2564,7 +2562,7 @@ poeziemo, pli ol viron de superestrema volpovo, tian, kia li efektive estis. Lia
 
 kurba nazo tuj indikis viron sagacan, neflekseblan, severan; tamen viron de vizioj, kaj ne tute sen pli noblaj impulsoj.
 
-La du ĉefpastroj, sidantaj kontraŭ li, montris tre malsamajn ka-raktertrajtojn. Oni povis tuj vidi, ke ili devenis de alia gento. Ili apartenis al la Sumero-Akkada, hereda hierar˛io, dum Uzibitum, posteulo de la praloĝantoj de la lando, sin levis sole per genieco kaj volpovo, ŝtupon post ŝtupo, ĝis nedisputebla pozicio de estro de la ĉefpastraro. La heredaj pastroj havis multajn komunajn trajtojn. Ili havis tian saman rondan kapon kaj malaltan frunton; tian saman
+La du ĉefpastroj, sidantaj kontraŭ li, montris tre malsamajn ka-raktertrajtojn. Oni povis tuj vidi, ke ili devenis de alia gento. Ili apartenis al la Sumero-Akkada, hereda hierarĥio, dum Uzibitum, posteulo de la praloĝantoj de la lando, sin levis sole per genieco kaj volpovo, ŝtupon post ŝtupo, ĝis nedisputebla pozicio de estro de la ĉefpastraro. La heredaj pastroj havis multajn komunajn trajtojn. Ili havis tian saman rondan kapon kaj malaltan frunton; tian saman
 
 dikan, muskolan nukon kaj fieran sintenadon. Sed unu frapanta
 
@@ -2607,7 +2605,7 @@ Kun sento, kvazaŭ ŝi sufokiĝas, ŝi diris:
 
 Ree la ĉefo parolis; jam iom pli respekte kaj malpli severe: —
 
-Serio da ĉagrenaj okazaĵoj, la premanta ŝarĝo de nia politiko kaj precipe via danĝera malsukceso en Betra˛, Zir-Nana, forprenis momente al multokupitaj aferuloj emon al kortegaj ĝentilaĵoj. Pardonu.
+Serio da ĉagrenaj okazaĵoj, la premanta ŝarĝo de nia politiko kaj precipe via danĝera malsukceso en Betraĥ, Zir-Nana, forprenis momente al multokupitaj aferuloj emon al kortegaj ĝentilaĵoj. Pardonu.
 
 ŝankhatum enigme ekparolis: — Nur la plej senprokrasta kaj
 
@@ -2656,23 +2654,21 @@ Dirante tion, ŝi ĵetis al Ilu-ulba ekrigardon, kiu ŝajne faris el ata-kinto a
 
 — Laŭ la ricevita komuniko Lemuel intencis renkonti Omaron
 
-kaj la Egiptojn en Babel post nemultaj tagoj. Li do povas alveni tre baldaŭ. Efektive ni jam elfaris niajn planojn. De matenruĝo ĉiuj alirejoj al Babel estos zorge gardataj. Miaj kolegoj eltrovos ĉiujn amikojn de Lemuel, ĉiujn personojn, al kiuj li povos sin turni ĉi tie aŭ aliloke. Unu taĉmento da pastraj gvardianoj tuj iros al Eridu kaj alia al Betra˛, por serĉi lin. ĉiu persono, enironta la astrologian kolegion, estos severe esplorita. Ni scias, ke ni havas aferon kun lerta, rimedoplena viro, kaj ni ne kalkulas kun bonŝancoj.
+kaj la Egiptojn en Babel post nemultaj tagoj. Li do povas alveni tre baldaŭ. Efektive ni jam elfaris niajn planojn. De matenruĝo ĉiuj alirejoj al Babel estos zorge gardataj. Miaj kolegoj eltrovos ĉiujn amikojn de Lemuel, ĉiujn personojn, al kiuj li povos sin turni ĉi tie aŭ aliloke. Unu taĉmento da pastraj gvardianoj tuj iros al Eridu kaj alia al Betraĥ, por serĉi lin. ĉiu persono, enironta la astrologian kolegion, estos severe esplorita. Ni scias, ke ni havas aferon kun lerta, rimedoplena viro, kaj ni ne kalkulas kun bonŝancoj.
 
 Ambaŭ heredaj pastroj nun leviĝis, dirante, ke ili volas ne perdi pluan tempon, sed tuj alpreni rimedojn efektivigi la faritajn planojn.
 
 Uzibitum aprobis tion, kaj ankaŭ leviĝis. La unuaj adiaŭis Zalmunan kun malvarma ĝentileco, kaj eliris. Uzibitum sin turnis al la pastrino, kiu intertempe ankaŭ stariĝis, kaj diris:
 
-— La nokto preskaŭ pasis for. Mi bezonas iom da ripozo, Zir-
-
-Nana, antaŭ penoplena tago, kiu komenciĝos por mi ĉe matenruĝo.
+— La nokto preskaŭ pasis for. Mi bezonas iom da ripozo, ZirNana, antaŭ penoplena tago, kiu komenciĝos por mi ĉe matenruĝo.
 
 Mi ordonos al duo da eŭnukoj konduki vin al la palaco. Mi ne volas nun starigi malagrablan diskuton; sed volu memori, ke sekreta laboro por la partio, kiu kontraŭstaras niajn dezirojn, ne prosperi-gos la viajn. Tio sufiĉu. Adiaŭ!
 
 Kiam Zalmuna, sen plua aventuro, atingis la solecon de sia dormoĉambro en la reĝa palaco, ŝia kapo estis ankoraŭ pli konfuzita, ol antaŭe. ŝi klare vidis nur tion, ke ŝia vizito al la palaco de Uzibitum havis teruran malsukceson. ĉar por ŝi dormo estis neebla, ŝi proponis al si pasigi la restantajn horojn de la nokto per forta cer-bumado analizi la embarasajn cirkonstancojn, en kiuj ŝi sin trovas.
 
-La plej prema penso estis, ke la danĝero, ĉirkaŭanta Omaron, estas eĉ pli granda, ol ŝi supozis. — Mi tuj devos, — ŝi diris al si, — trovi rimedojn sekrete averti lin. — Sed unu planon post alia, kiun ŝia vigla cerbo sugestis, ŝi devis forĵeti kiel netaŭgan. — Kiun, — ŝi demandis sin malgaje, — kiun mi nun povas fidi? — La ĉefpastraro, kies karulino ŝi imagis sin esti, subite montris al ŝi malĝentilaĵojn pro ŝiaj malsukcesoj en Betra˛ kaj maldense vualitan malamikecon pro suspekto, ke ŝi favoras, kune kun la reĝino kaj ties politika partio, interligon, per reĝa edziĝo, kun Egiptujo anstataŭ kun Asirio.
+La plej prema penso estis, ke la danĝero, ĉirkaŭanta Omaron, estas eĉ pli granda, ol ŝi supozis. — Mi tuj devos, — ŝi diris al si, — trovi rimedojn sekrete averti lin. — Sed unu planon post alia, kiun ŝia vigla cerbo sugestis, ŝi devis forĵeti kiel netaŭgan. — Kiun, — ŝi demandis sin malgaje, — kiun mi nun povas fidi? — La ĉefpastraro, kies karulino ŝi imagis sin esti, subite montris al ŝi malĝentilaĵojn pro ŝiaj malsukcesoj en Betraĥ kaj maldense vualitan malamikecon pro suspekto, ke ŝi favoras, kune kun la reĝino kaj ties politika partio, interligon, per reĝa edziĝo, kun Egiptujo anstataŭ kun Asirio.
 
-Evidente ili forte suspektis, ke ŝiaj mistikaj eldiroj en la templo de Merodaęstis inspiritaj de la reĝino, pli ol de la dio. Ajla, kiun ŝi estis senrezerve fidinta, estis spionino de la pastraro super ŝi —
+Evidente ili forte suspektis, ke ŝiaj mistikaj eldiroj en la templo de Merodaĥstis inspiritaj de la reĝino, pli ol de la dio. Ajla, kiun ŝi estis senrezerve fidinta, estis spionino de la pastraro super ŝi —
 
 abomeninda perfidulino! Post kelka tempo, dolore meditante pri la kapriceco de la sorto, Zalmuna sin demandis kun miro: — Kiajn
 
@@ -2688,7 +2684,7 @@ XIV
 
 Ruzo kontraŭ ruzo
 
-La fondintoj kaj la konstruintoj de la astrologia kolegio elektis por ĝi, pli ol cent jarojn antaŭ la tempo de nia rakonto, belan, kvietan lokon ekster la limoj de la tiama urbo Babel. La situacio de la instituto sur la maldekstra bordo de la majesta rivero Eŭfrato, estis tre plaĉa. Vasta ĝardeno ĉirkaŭis konstruaĵaron, konsistantan el apartaj loĝejoj por la direktoroj kaj la studentoj, lernejoj, oficejoj kun grandaj ar˛ivoj, kaj, en kelka distanco sur altaĵeto, temploturo, kies supro servis kiel astronomia observejo. Alta muro, havanta nur unu grandan pordon kun bazaltaj Sedi aŭ genioj, apartigis la instituton de la ekstera mondo, kaj donis al ĝi, en la okuloj de la popolo, sanktan aspekton.
+La fondintoj kaj la konstruintoj de la astrologia kolegio elektis por ĝi, pli ol cent jarojn antaŭ la tempo de nia rakonto, belan, kvietan lokon ekster la limoj de la tiama urbo Babel. La situacio de la instituto sur la maldekstra bordo de la majesta rivero Eŭfrato, estis tre plaĉa. Vasta ĝardeno ĉirkaŭis konstruaĵaron, konsistantan el apartaj loĝejoj por la direktoroj kaj la studentoj, lernejoj, oficejoj kun grandaj arĥivoj, kaj, en kelka distanco sur altaĵeto, temploturo, kies supro servis kiel astronomia observejo. Alta muro, havanta nur unu grandan pordon kun bazaltaj Sedi aŭ genioj, apartigis la instituton de la ekstera mondo, kaj donis al ĝi, en la okuloj de la popolo, sanktan aspekton.
 
 Iom post iom la rapide kreskanta urbego ensorbis preskaŭ la
 
@@ -2712,7 +2708,7 @@ Surprizite la kamparano, aŭdinte sian propran nomon, returnis
 
 sin, kaj rigardis la nun ridetantan kadukulon kun miro. Momenton poste li ekkriis:
 
-— Lemuel! Per ĉiuj sanktaj patriar˛oj! Kia transformigo!
+— Lemuel! Per ĉiuj sanktaj patriarĥoj! Kia transformigo!
 
 — ŝ… ŝ, — faris Lemuel, — aŭskultu, Kedar. Ni povas interŝanĝi
 
@@ -2799,7 +2795,7 @@ En tiu momento malhelpis nian interparolon alproksimiĝo de
 
 viroj, kiuj volis paroli kun Omar, kaj bedaŭrinde mi ne havis pluan okazon interŝanĝi vorton, nek rigardon kun li. Mi rimarkis tiam, ke unu el la du junaj viroj sidas sur la randomuro, kiu ĉirkaŭas la plataĵon, tre proksime de la sola alirejo al ĝi. Gamil-Sin afable kondukis min ĝis la elirejo el la ĝardeno. Kiam ni alproksimiĝis al ĝi, tiu sama junulo kuratingis nin kaj diris: — Gamil-Sin, mia sinjoro, per-mesu al via servanto paroli. Via vizitanto estas viro de granda aĝo, kaj eble li ne konas la danĝeran retaĵon de Babelaj stratoj. Volonte mi kondukos lin al lia loĝejo. — Kie vi loĝas, mia bona amiko? — li demandis min. Jen ĝena momento. Sed mia kamparana simpleco
 
-savis min: — Junulo, — mi diris, — en la daŭro de mia sepdekjara vivo mi renkontis multajn danĝerojn; mi ne timis rabajn bestojn sur ebenaĵoj, nek ursojn sur montoj, kaj batalis kontraŭ ˘aldeaj rabistoj en arbaroj. Eĉ nun mi ne tremus antaŭ noktaj stratrabistoj, sed fidus mian fortan fraksenan bastonegon. Via propono, mia junulo,
+savis min: — Junulo, — mi diris, — en la daŭro de mia sepdekjara vivo mi renkontis multajn danĝerojn; mi ne timis rabajn bestojn sur ebenaĵoj, nek ursojn sur montoj, kaj batalis kontraŭ Ĥaldeaj rabistoj en arbaroj. Eĉ nun mi ne tremus antaŭ noktaj stratrabistoj, sed fidus mian fortan fraksenan bastonegon. Via propono, mia junulo,
 
 estas bonkora; mi dankas vin. — Dirinte tion, mi adiaŭis ilin. Trapasante la placon antaŭ la pordego, tiam plene lumigita de la luno, mi ekrigardis malantaŭen de tempo al tempo, por certigi min, ke neniu min sekvas.
 
@@ -2941,7 +2937,7 @@ En ŝi mi vidis animbelecon eĉ pli maloftan kaj pli brilan ol eksteran belecon.
 
 min el fatala malsaĝeco, kaj por kontraŭbatali la insidojn de la kon-spirantaro, li penis havigi al si pruvojn. Tio mirige prosperis al li.
 
-Dum sia vizito en Betra˛ li pasigis, sen mia scio, nokton en la domo de Zalmuna, alivestite kiel kolportisto, kaj traserĉis ŝian sekretan dokumentejon. La cilindroj kaj korespondaĵoj, kiujn li tie trovis, evidentigas, ekster ĉia dubo, ne nur ke Zalmuna estas alta pastrino de Iŝtar, kaj virga sindediĉintino, sed ankaŭ, ke ŝi helpis okazigi la rabirojn de ˘aldea kaj Sabaana bandoj kontraŭ Ijobon, kaj la falegon de la domo de Lotan, la plej aĝa filo de Ijob.
+Dum sia vizito en Betraĥ li pasigis, sen mia scio, nokton en la domo de Zalmuna, alivestite kiel kolportisto, kaj traserĉis ŝian sekretan dokumentejon. La cilindroj kaj korespondaĵoj, kiujn li tie trovis, evidentigas, ekster ĉia dubo, ne nur ke Zalmuna estas alta pastrino de Iŝtar, kaj virga sindediĉintino, sed ankaŭ, ke ŝi helpis okazigi la rabirojn de Ĥaldea kaj Sabaana bandoj kontraŭ Ijobon, kaj la falegon de la domo de Lotan, la plej aĝa filo de Ijob.
 
 Mirigite Hamul ekkriis: — Preskaŭ nekredebla rakonto! Sed, kiel vi sciiĝis pri tio, Omar?
 
@@ -2953,7 +2949,7 @@ Volonte mi irus antaŭ la ĉefpastrojn, kaj dirus: — Vidu, mi estas tiu, kiun 
 
 Kun serioza mieno Hamul respondis:
 
-— Via stranga rakonto, Omar, forprenas al mi la kutiman trankvilecon de la animo. En la daŭro de tre multaj jaroj mi malŝatis aferojn politikajn, kaj evitis intermiksiĝon en intrigoj de la malvirtuloj. Troviĝas ja en la lando Egipta similaj konspiroj de la fanatika hierar˛io kontraŭ herezuloj; kaj en pasintaj tagoj mi multe suferis pro Lia nomo. Sed dank’ al mia, de miaj prapatroj heredita sciado, kiu multe superas la komprenon de la pastroj Egiptaj kaj de la Babelaj saĝuloj, mi okupis en mia lando eksterordinaran pozicion, kvankam mia abomeno kontraŭ ĉia idolkulto ne estas kaŝita
+— Via stranga rakonto, Omar, forprenas al mi la kutiman trankvilecon de la animo. En la daŭro de tre multaj jaroj mi malŝatis aferojn politikajn, kaj evitis intermiksiĝon en intrigoj de la malvirtuloj. Troviĝas ja en la lando Egipta similaj konspiroj de la fanatika hierarĥio kontraŭ herezuloj; kaj en pasintaj tagoj mi multe suferis pro Lia nomo. Sed dank’ al mia, de miaj prapatroj heredita sciado, kiu multe superas la komprenon de la pastroj Egiptaj kaj de la Babelaj saĝuloj, mi okupis en mia lando eksterordinaran pozicion, kvankam mia abomeno kontraŭ ĉia idolkulto ne estas kaŝita
 
 antaŭ ili. Malgraŭ mia konata deveno de la malamegata ŝem, nomita de ili Nubti-Set aŭ Tifono, neniu kuraĝas min tuŝi. Oni traktas min ĉi tie kun eĉ pli miriga respekto. Se mi laŭte proklamus ĉe la pordego de urboj kontraŭ la malvirtoj de la lando kaj la malsaĝe-co de adorado al idoloj, tiam sur min ankaŭ sin elverŝus la kolero de la pastraro, kiel sur Lemuelon. Eble pli bone efikas protestado per malsama vivo. Ne tro afliktiĝu, Omar, pro la persekutoj de malvirtuloj. La Eternulo maldormas super Siaj fideluloj, kaj neniigas la planojn de ĉiuj, kiuj volas malutili al ili. Prefere rigardu ĉi tiun aflikton kiel signon de Dia favoro. Cetere vi ja trovis favoron en la okuloj de la reĝo; kaj mi ne volas kredi, ke li senkontraŭstare lasos vin fali en la manojn de fanatika pastraro.
 
@@ -3116,7 +3112,7 @@ Kun trankvila decideco, kiun la heredaj pastroj timis, Uzibitum respondis:
 
 loko, nek alvenis la plej oportuna tempo. La afero ne estas tiel urĝa.
 
-La reĝo estas ŝanceliĝema. Mankas al li oportuna kaŭzo, eĉ preteksto starigi publikan malpacon kontraŭ ni, — supoze, ke li havas la kuraĝon necesan. Dume ni zorge pesu la oportunaĵojn kaj la maloportunaĵojn; kaj decidu post deca primedito: unue, la okazintaĵoj en Betra˛, en la okazo, se ili diskoniĝus, ne helpus al ni gajni la sub-tenon de la popolo. La reĝo kaj lia kortego laŭte malaprobus ilin kun abomeno, pro politikaj motivoj. Due, per sia afableco kaj prudenta malavareco, okaze de la adeptigo de la princo, la reĝo plie firmigis sin en la favoro de la Babelanoj. La bruaj salutoj sur la stratoj nepridubeble tion montris. Trie, la politiko de la reĝa partio, nutrata, se ne iniciatita de tiu rampaĵo, Ilu-ittia, prosperis en la lasta tempo pli bone, ol vi ŝajne estas inklinaj konfesi. Kvare, la sekreta societo, estrata de Dingir, kiu volas detrui la pastran potencon eĉ pli, ol ĝi celas detrui la reĝan potencon, estas tro bone organizita.
+La reĝo estas ŝanceliĝema. Mankas al li oportuna kaŭzo, eĉ preteksto starigi publikan malpacon kontraŭ ni, — supoze, ke li havas la kuraĝon necesan. Dume ni zorge pesu la oportunaĵojn kaj la maloportunaĵojn; kaj decidu post deca primedito: unue, la okazintaĵoj en Betraĥ, en la okazo, se ili diskoniĝus, ne helpus al ni gajni la sub-tenon de la popolo. La reĝo kaj lia kortego laŭte malaprobus ilin kun abomeno, pro politikaj motivoj. Due, per sia afableco kaj prudenta malavareco, okaze de la adeptigo de la princo, la reĝo plie firmigis sin en la favoro de la Babelanoj. La bruaj salutoj sur la stratoj nepridubeble tion montris. Trie, la politiko de la reĝa partio, nutrata, se ne iniciatita de tiu rampaĵo, Ilu-ittia, prosperis en la lasta tempo pli bone, ol vi ŝajne estas inklinaj konfesi. Kvare, la sekreta societo, estrata de Dingir, kiu volas detrui la pastran potencon eĉ pli, ol ĝi celas detrui la reĝan potencon, estas tro bone organizita.
 
 Ni unue malfortigu la influon de Ilu-ittia, kaj kaptu Dingiron kaj liajn leŭtenantojn. Mi aŭdis, ke Dingir alvenis en Babel antaŭ nemultaj tagoj, ktp. ĉi tiuj konsideroj jam sufiĉe plipezas ĉiujn favo-rajn oportunaĵojn, kiuj sin povus prezenti hodiaŭ. ĉiuokaze mankas al ni hodiaŭ vespere la tempo por deca interkonsiliĝo, ĉar mi jam devas forrapidi, por ne malfrui. Adiaŭ.
 
@@ -3368,7 +3364,7 @@ Dingir respondis: — Tio havas aspekton de sana prudento. Sed
 
 kion vi povas sciigi al mi pri la sankta trio?
 
-Lemuel rakontis al la revoluciulo tiajn okazintaĵojn en Betra˛, pri kiuj li juĝis, ke li povas prudente paroli, ne malkovrante, tamen, la interrilatojn inter Omar kaj Zalmuna. Fininte la rakonton, Lemuel demandis:
+Lemuel rakontis al la revoluciulo tiajn okazintaĵojn en Betraĥ, pri kiuj li juĝis, ke li povas prudente paroli, ne malkovrante, tamen, la interrilatojn inter Omar kaj Zalmuna. Fininte la rakonton, Lemuel demandis:
 
 — ĉu ili vere pensas, ke ili povas servi al dio per tiaj malnoble-gaj faroj? Aliflanke, ĉu oni povas havi altan ideon pri la sankteco de dioj, kiuj bezonas tiajn servojn?
 
@@ -3412,7 +3408,7 @@ Senbrue la knabino ŝteliris el la tendo, selis sian azenon, kiu noktis en apuda
 
 ĉia preteksto, kiu venis al ŝi en la kapon, aspektis tro neverŝajna kaj suspektinda. Post kelka tempo ŝi rimarkis ĉe la dekstra flanko mal-plenan spacon en la arbaro, lumigitan de la suno, kiu jam sufiĉe alten leviĝis super la horizonto. Gaja kantado de birdoj, venanta el tiu direkto, allogis ŝin; kaj pensante, ke estas ankoraŭ tro frue en la mateno por prezenti al la kastelanoj kredindan rakonton, ŝi kondukis la azenon en tiun senarbejon. Cetere, ŝi povos tie manĝi la pe-con da hordea pano, kiun ŝi kunportis, kaj lasi la beston ĝui la su-kan herbon.
 
-Adaha neniam antaŭe estis en tia densa, bela arbaro; kaj neniam antaŭe ŝi aŭdis tian ravan ˛oron de birdoj. ŝi ankoraŭ ne vidis templon; sed al ŝia viveca imago la majestaj arboj kun siaj densaj, kvazaŭ tegmentonformantaj branĉoj, prezentis solenejon similan al tiaj grandaj temploj, pri kiuj ŝi tiel ofte aŭdis Nuptan kaj vizitantojn el Babel rakonti. Dum kelka tempo ŝi fordonis sin al la animaltigaj impresoj, kiujn faris sur ŝin la neordinara ĉirkaŭaĵo. La plumaj kantuloj ŝajne prezentis matenajn laŭdhimnojn al la Kreinto; kaj la tuta naturo en harmonia silento partoprenis la adorservon. Sed ne longe povis ĉi tiuj sorĉaĵoj forlogi la knabinon for de la pensoj, kiuj pre-madis ŝian koron. Senripozeco denove ekregis ŝin. Tiel pasis pli ol unu horo.
+Adaha neniam antaŭe estis en tia densa, bela arbaro; kaj neniam antaŭe ŝi aŭdis tian ravan ĥoron de birdoj. ŝi ankoraŭ ne vidis templon; sed al ŝia viveca imago la majestaj arboj kun siaj densaj, kvazaŭ tegmentonformantaj branĉoj, prezentis solenejon similan al tiaj grandaj temploj, pri kiuj ŝi tiel ofte aŭdis Nuptan kaj vizitantojn el Babel rakonti. Dum kelka tempo ŝi fordonis sin al la animaltigaj impresoj, kiujn faris sur ŝin la neordinara ĉirkaŭaĵo. La plumaj kantuloj ŝajne prezentis matenajn laŭdhimnojn al la Kreinto; kaj la tuta naturo en harmonia silento partoprenis la adorservon. Sed ne longe povis ĉi tiuj sorĉaĵoj forlogi la knabinon for de la pensoj, kiuj pre-madis ŝian koron. Senripozeco denove ekregis ŝin. Tiel pasis pli ol unu horo.
 
 Subite ŝajnis al ŝi, ke ŝi aŭdas bruon de hufoj frapantaj la vojon.
 
@@ -3654,7 +3650,7 @@ Akceptinte per balanceto de la kapo la solene eldiritan kaj senteble sinceran sa
 
 Estu do kontenta resti ĉe ni pli longe; kaj via animo ĝuu ĉi tie ripozon kaj la respektegon de mia popolo. Volonte mi loĝigos vin en mia palaco aŭ en la reĝa domo apud la rivero, laŭ via prefero.
 
-— Ne malplaĉu tio al la reĝo, — rediris Hamul. — La fino de miaj tagoj jam ne povas esti tre malproksime; kaj gravajn laborojn mi ankoraŭ volas fari. Unu el la celoj de mia longa vojaĝo ĉi tien estas esplorado pri la antikva historio de mia gento. Multaj postesignoj pri ĝi troviĝas en la lando ŝinear, precipe en la reĝaj arkivoj en Akkad kaj ˘alne. Bonvolu do, ho reĝo, doni al mi leterojn al la provin-cestroj de tiu lando, rajtigantajn min fari tiajn esplorojn. Volu kredi, nobla reĝo, ke mi neniel malŝatas vian grandan favorkorecon.
+— Ne malplaĉu tio al la reĝo, — rediris Hamul. — La fino de miaj tagoj jam ne povas esti tre malproksime; kaj gravajn laborojn mi ankoraŭ volas fari. Unu el la celoj de mia longa vojaĝo ĉi tien estas esplorado pri la antikva historio de mia gento. Multaj postesignoj pri ĝi troviĝas en la lando ŝinear, precipe en la reĝaj arkivoj en Akkad kaj Ĥalne. Bonvolu do, ho reĝo, doni al mi leterojn al la provin-cestroj de tiu lando, rajtigantajn min fari tiajn esplorojn. Volu kredi, nobla reĝo, ke mi neniel malŝatas vian grandan favorkorecon.
 
 — Mi kredas, ho Hamul. Leteroj estos donitaj al vi, — respondis la reĝo, aldirante kun rideto, — kondiĉe, ke vi revenos kaj sciigos al miaj kronikistoj la rezultatojn de viaj esploroj.
 
@@ -3742,7 +3738,7 @@ Tute sola rekonduki la korteganaron al ia kredo, kiom ajn supera kaj racia, estu
 
 — Ni eniru mian skribejon malantaŭ la kurteno. Tie ni povos pli oportune paroli, — diris Abidan, kaj kondukis Hamulon en tre lukse kaj komforte meblitan ĉambron. — ĉi tie mi pasigas multe da tempo, kiun mi dediĉas, krom miaj devoj kiel sekretario, al miaj amataj studoj pri matematikaj problemoj. La astrologoj en la kolegio ofte konfuziĝus sen mia kontrolo de iliaj malsimplaj kalkuloj. Sidiĝu, mi petas.
 
-— En tio vi trovos en Omar altvaloran helpon. Vi ja konas lin. Mi tre deziras, ke vi intime amikiĝu kun li, kaj pasigu multe da tempo en Betra˛, lia urbo. Tie troviĝas ankoraŭ nombro da lojaluloj.
+— En tio vi trovos en Omar altvaloran helpon. Vi ja konas lin. Mi tre deziras, ke vi intime amikiĝu kun li, kaj pasigu multe da tempo en Betraĥ, lia urbo. Tie troviĝas ankoraŭ nombro da lojaluloj.
 
 — Jes, mi konas Omaron, kaj alte estimas lin. Mi esperas, ke li akceptos la pozicion de ekonomo de la reĝaj bienoj, kiun la reĝo intencas proponi al li. Tiam ni sendube fariĝos intimaj amikoj. Efektive mi tion tre deziras.
 
@@ -3808,7 +3804,7 @@ dolora sceno inter la gereĝoj. Vokite tuj sin prezenti antaŭ la reĝo, la reĝ
 
 malrespektan agon. La viroj, kiuj plenumis vian ordonon, perdos la vivon. Sed mi aŭskultos vin; parolu.
 
-— Ho, mia dolĉa edzo, ne tiele koleriĝu kontraŭ la patrino de viaj filoj; kaj ne tiel severe punu virojn, kiuj endanĝerigis sin, por servi al reĝino! La ĉefpastroj volas mortigi Omaron pro tio, ke li scias pri iliaj hontindaj metodoj eldetrui la antikvan kulton al Jehova en Betra˛, en la lando Uc. Amikino mia amas lin per tuta sia koro. Kun larmoj kaj per vortoj brulantaj de pasio, ŝi petegis min helpi al ŝi; kaj ni, malsaĝaj virinoj, ne povis elpensi alian planon ol forsekretigi lin. Sciu, ho reĝo, ke Omar estis ĉirkaŭita en la astrologia kolegio de spionoj, dungitaj de la ĉefpastroj, kaj kiuj ombrumis ĉiujn liajn paŝojn. Do nur per reĝa ĉaro ni povis trompi ilin.
+— Ho, mia dolĉa edzo, ne tiele koleriĝu kontraŭ la patrino de viaj filoj; kaj ne tiel severe punu virojn, kiuj endanĝerigis sin, por servi al reĝino! La ĉefpastroj volas mortigi Omaron pro tio, ke li scias pri iliaj hontindaj metodoj eldetrui la antikvan kulton al Jehova en Betraĥ, en la lando Uc. Amikino mia amas lin per tuta sia koro. Kun larmoj kaj per vortoj brulantaj de pasio, ŝi petegis min helpi al ŝi; kaj ni, malsaĝaj virinoj, ne povis elpensi alian planon ol forsekretigi lin. Sciu, ho reĝo, ke Omar estis ĉirkaŭita en la astrologia kolegio de spionoj, dungitaj de la ĉefpastroj, kaj kiuj ombrumis ĉiujn liajn paŝojn. Do nur per reĝa ĉaro ni povis trompi ilin.
 
 Dum la reĝino parolis, la vizaĝo de la reĝo ankoraŭ pli kaj pli malsereniĝis. Lia vundita fiero kaj lia kolero ŝajne cedis lokon al granda maltrankvilo.
 
@@ -3848,7 +3844,7 @@ sincera surprizo sin montris sur ĝi. Afable li diris:
 
 Ilu-ittia riverencis kun la gracieco de delikata kortegano, kaj respondis:
 
-— La vortoj de la reĝo feliĉigas nin ambaŭ. Ilia bonkoreco kuraĝigas min sentime paroli. Hamul jam scias pri la deziro de la ĉefpastroj detrui Omaron kaj ĉiujn, kiuj povas atesti pri la sekretaj metodoj, uzitaj de ili, por elradikigi la Jehova-kulton en Betra˛ kaj en la tuta lando Uc. Mi mem sciigis al li, kie Omar nun troviĝas. Plue, Hamul ankaŭ ne estas nescia pri la klopodoj de la hereda hierarkio subfosi la potencon de la reĝa trono. Penu do, ho reĝo, konsentigi lin resti en nia lando, kaj dediĉi sian grandan saĝon al ĝia prospero. La reĝo ne povus trovi en la vasta mondo pli noblan, pli honestan kaj sentiman homon.
+— La vortoj de la reĝo feliĉigas nin ambaŭ. Ilia bonkoreco kuraĝigas min sentime paroli. Hamul jam scias pri la deziro de la ĉefpastroj detrui Omaron kaj ĉiujn, kiuj povas atesti pri la sekretaj metodoj, uzitaj de ili, por elradikigi la Jehova-kulton en Betraĥ kaj en la tuta lando Uc. Mi mem sciigis al li, kie Omar nun troviĝas. Plue, Hamul ankaŭ ne estas nescia pri la klopodoj de la hereda hierarkio subfosi la potencon de la reĝa trono. Penu do, ho reĝo, konsentigi lin resti en nia lando, kaj dediĉi sian grandan saĝon al ĝia prospero. La reĝo ne povus trovi en la vasta mondo pli noblan, pli honestan kaj sentiman homon.
 
 Ekvidante embarason kaj rifuzemon en la mieno de la avo, Iluittia fervore aldiris:
 
@@ -3877,7 +3873,7 @@ La krizo
 
 Apenaŭ komenciĝis la ordinara, matena aktiveco sur la stratoj
 
-de Babel; nur homoj, kies okupo devigis ilin frue forlasi siajn kuŝejojn, vidiĝis ekstere, dum multaj ankoraŭ sin dorlotis per dor-metado. Subite kolektiĝis antaŭ la pordego de la granda templo de Meroda˛ malgranda amaso da ekscititaj homoj, mallaŭte interpa-rolantaj. Scivoleme ili enrigardis la antaŭkorton, ne kuraĝante eniri.
+de Babel; nur homoj, kies okupo devigis ilin frue forlasi siajn kuŝejojn, vidiĝis ekstere, dum multaj ankoraŭ sin dorlotis per dor-metado. Subite kolektiĝis antaŭ la pordego de la granda templo de Merodaĥ malgranda amaso da ekscititaj homoj, mallaŭte interpa-rolantaj. Scivoleme ili enrigardis la antaŭkorton, ne kuraĝante eniri.
 
 Post kelke da minutoj deko da pastroj elvenis el la templo kun
 
@@ -3885,7 +3881,7 @@ vizaĝoj palaj de teruro: io eksterordinara okazis. Kio? La pastroj ne volis dis
 
 Iom post iom grandaj svarmoj da homoj amasiĝis sur la vastaj
 
-stratoj kaj placoj en la ĉirkaŭaĵoj de la palacoj kaj temploj; kaj diversaj, pli-malpli fantaziaj famoj rondiris en la urbego. Fine jena terura novaĵo diskoniĝis: Uzibitum, la granda ĉefpastro, sin mortigis! Oni trovis la malvarman, rigidiĝintan kadavron, pendanta de trabo en la templo de Meroda˛.
+stratoj kaj placoj en la ĉirkaŭaĵoj de la palacoj kaj temploj; kaj diversaj, pli-malpli fantaziaj famoj rondiris en la urbego. Fine jena terura novaĵo diskoniĝis: Uzibitum, la granda ĉefpastro, sin mortigis! Oni trovis la malvarman, rigidiĝintan kadavron, pendanta de trabo en la templo de Merodaĥ.
 
 Granda konsterno regis la popolon. El la tri ĉefpastroj Uzibitum estis la plej respektata kaj, eble la sola vere amata, ĉar li plene konis la popolon, kaj simpatiis kun ĝi. Por la pli pensemaj estis terura la penso, ke tia eminenta sanktulo povis fari tion, kion la homa koro ĉiam instinkte rigardis kiel krimon kontraŭ Dio. Neniu povis konjekti sufiĉan motivon: Uzibitum, krom okaza malsano, ne havis —
 
@@ -3907,7 +3903,7 @@ Kelkan tempon antaŭ la aranĝita aŭdienco, la heredaj ĉefpastroj,
 
 — Kredeble, — respondis Ilu-ulba, ĉagrenite kaj kun facila tono de riproĉo, — la popolaĉo amis lin pli, ol vi supozis. Certe, la okazaĵo skuis la tutan urbon, de la plej altaj klasoj ĝis la aĉuloj de la krimulaj kvartaloj.
 
-— Nu, ĉar la afero rilate al Betra˛ jam iris antaŭen ĝis la nuna oportuna stato, ni devas firmigi al ni la koron, kaj ne retiriĝi. Nun, ĉar Uzibitum ne povas malhelpi nin plu, ni atingos nian celon pli facile. Jam pli frue ol vi, Ilu-ulba, mi suspektis lin pri deziroj renversi nian politikon. Fine lia peno interrilatiĝi kun Dingir kaj ties danĝeraj revoluciuloj malebligis ĉian pacan kunlaboradon kun li.
+— Nu, ĉar la afero rilate al Betraĥ jam iris antaŭen ĝis la nuna oportuna stato, ni devas firmigi al ni la koron, kaj ne retiriĝi. Nun, ĉar Uzibitum ne povas malhelpi nin plu, ni atingos nian celon pli facile. Jam pli frue ol vi, Ilu-ulba, mi suspektis lin pri deziroj renversi nian politikon. Fine lia peno interrilatiĝi kun Dingir kaj ties danĝeraj revoluciuloj malebligis ĉian pacan kunlaboradon kun li.
 
 — Tia perfidulo, — diris Ilu-ulba patose, — ne indas okupi la plej altan pozicion en la lando. Ni zorgu, ke la kolegio elektu posteulon el la hereda pastraro; tamen mi timas, ke la malutilega influo de Uzibitum jam sin montros.
 
@@ -3962,7 +3958,7 @@ La reĝo tre malkontentiĝis pri la enigma kaj evidente evitema
 
 respondo de ŝankhatum, sed retenis akran rediron, kiu volis salti el liaj lipoj. Post momento ŝankhatum parolis plue:
 
-— Nia peto, ho reĝo, rilatas al unu Omar el Betraęn la lando
+— Nia peto, ho reĝo, rilatas al unu Omar el Betraĥn la lando
 
 Uc, kie loĝas ankaŭ, en bela palaco, Zir-Nana, la ĉefpastrino de Iŝtar. Tie, en la lando Uc, troviĝas multaj blasfemuloj, kiuj malŝate-gas niajn grandajn diojn, kaj penas forlogi iliajn adorantojn. La ĉefpastra kolegio de kelka tempo penis, per rimedoj inspiritaj de la dioj mem, elradikigi tiun herezon, kaj enplanti adoron al niaj dioj en tiuj regionoj, apud la Babela imperio. Omar, kiu estis gasto en la astrologia kolegio kune kun la Egiptaj vizitantoj, estas unu el la plej danĝeraj fervoruloj. Dum lia vizito li ricevis informon pri trovo de dokumentoj, rilatantaj al niaj klopodoj. Tiu informo povus, en liaj manoj, esti treege danĝera al nia kulto. Plue, Omar kun malpia aroganteco levis la okulojn al Zir-Nana, sindediĉintino; kaj ni timas, ke jam prosperis al li, kapti ŝian koron.
 
@@ -4045,7 +4041,7 @@ en la plej malgajaj meditoj. Li riproĉis sin pro la ŝanceliĝemo, kiu en la da
 Febra eksciteco regis en la granda urbo. ĉi tie kaj tie grupetoj da homoj kolektiĝis en kvietaj flankostratoj kaj kortoj, por priparoli,
 
 
-duonvoĉe, la strangajn, maltrankviligajn novaĵojn kaj famojn, kiuj dum la tuta tago traflugis ĝin. Neniu precize sciis, kio okazis; neniu komprenis la signifon de la misteraj okazantaĵoj. Gravmienaj oficistoj rapidis de la reĝa palaco al la domoj de altranguloj, kaj returne al la palaco; en la kortoj de la temploj amasiĝis piuloj, malgajaj kaj konfuzitaj, kune kun scivolemuloj kaj skandaluloj — sed ne en la loko de la terura malfeliĉo, la granda templo de Meroda˛, al kiu oni allasis nur rajtigitajn oficistojn. Moviĝado en la kazernoj kaj forgalopado de oficiroj sur rapidaj ĉevaloj al apudaj urboj, ankoraŭ pligrandigis la miradon. En unuj estiĝis malpreciza timo, ke la jam delonge bruletantaj revoluciaj konspiroj baldaŭ ekflamos; dum aliaj konjektis, ke milito kontraŭ fremda nacio tuj okazos. Aldone al ĉio ĉi tio, funebra spirito kaj mistera, silenta malĝojo ŝajne pendis kiel nigra nubo super la vasta urbo.
+duonvoĉe, la strangajn, maltrankviligajn novaĵojn kaj famojn, kiuj dum la tuta tago traflugis ĝin. Neniu precize sciis, kio okazis; neniu komprenis la signifon de la misteraj okazantaĵoj. Gravmienaj oficistoj rapidis de la reĝa palaco al la domoj de altranguloj, kaj returne al la palaco; en la kortoj de la temploj amasiĝis piuloj, malgajaj kaj konfuzitaj, kune kun scivolemuloj kaj skandaluloj — sed ne en la loko de la terura malfeliĉo, la granda templo de Merodaĥ, al kiu oni allasis nur rajtigitajn oficistojn. Moviĝado en la kazernoj kaj forgalopado de oficiroj sur rapidaj ĉevaloj al apudaj urboj, ankoraŭ pligrandigis la miradon. En unuj estiĝis malpreciza timo, ke la jam delonge bruletantaj revoluciaj konspiroj baldaŭ ekflamos; dum aliaj konjektis, ke milito kontraŭ fremda nacio tuj okazos. Aldone al ĉio ĉi tio, funebra spirito kaj mistera, silenta malĝojo ŝajne pendis kiel nigra nubo super la vasta urbo.
 
 
 XX
@@ -4095,7 +4091,7 @@ admiro, Tatnaj kun kelka maltrankvilo. La kuracisto respondis:
 Ni ne perdu altvaloran tempon, sinjoroj. Dum ŝankhatum kaj Iluulba traserĉas la palacon de Uzibitum, kaj, kredeble, elkovas novajn planojn, ni povas esplori… esplorindaĵojn en la templo. Mi rakontos al vi, Tatnaj, sur la vojo al la domo de Potipanea, kiel okazis, ke Zir-Nana, alinomita Zalmuna, la Belulino, kaj ŝiaj sanktaj kunkon-spirantoj pensas, ke mi estas malviva.
 
 
-Malpli ol unu horon poste tri viroj sin prezentis antaŭ flanka por-do de la granda templo de Meroda˛. Tatnaj, la reĝa kuracisto, kaj Potipanea, flavavizaĝa Egipto, en pastra vesto de sia lando (kiun porti li ne rajtis) staris ĉe la pordo, dum Lemuel, vulgarule vestite, sin tenis kelke da paŝoj malantaŭ ili, portante pezan sakon sur la dorso. Viro, laŭ aspekto temploservisto, kiu okaze malfermis la pordon, responde al ilia frapo, ne kuraĝis preni sur sin la respondecon enlasi ilin, sed volonte iris serĉi iun pli gravan personon. Dum la viro forestis, Lemuel flustris al Tatnaj:
+Malpli ol unu horon poste tri viroj sin prezentis antaŭ flanka por-do de la granda templo de Merodaĥ. Tatnaj, la reĝa kuracisto, kaj Potipanea, flavavizaĝa Egipto, en pastra vesto de sia lando (kiun porti li ne rajtis) staris ĉe la pordo, dum Lemuel, vulgarule vestite, sin tenis kelke da paŝoj malantaŭ ili, portante pezan sakon sur la dorso. Viro, laŭ aspekto temploservisto, kiu okaze malfermis la pordon, responde al ilia frapo, ne kuraĝis preni sur sin la respondecon enlasi ilin, sed volonte iris serĉi iun pli gravan personon. Dum la viro forestis, Lemuel flustris al Tatnaj:
 
 
 — Alprenu kuraĝan mienon, mia sinjoro, kaj donu al ili la tutan pezon de la digno de via alta ofico. Per ĝusta kvanto da aroganteco oni ordinare impresas la homojn — eĉ ruzulojn, kiuj mem uzadas la saman artifikon.
@@ -4207,7 +4203,7 @@ Dum momento Tatnaj staris senmove, konfuzite. Poste li reeniris la vestejon, sek
 Lemuel tiam rememoris la fremdulon, kiu akompanis lin kaj
 
 
-Omaron sur parto de la vojo de Padar al Betra˛. Post momenta medito li petis la reĝan kuraciston prokrasti la disvastigon de la novaĵo
+Omaron sur parto de la vojo de Padar al Betraĥ. Post momenta medito li petis la reĝan kuraciston prokrasti la disvastigon de la novaĵo
 
 ĝis la vespero. — Eble, — li aldiris, — mi volos fari uzon el mia eltrovo por miaj propraj celoj, antaŭ ol ĝi diskoniĝos.
 
@@ -4476,7 +4472,7 @@ lia kredo.
 
 Ju pli longe la reĝo meditis, des pli maltrankvila kaj malĝoja li fariĝis. Fine li sopiregis esti for el ĉiuj ĉi tiuj ĉagrenoj kaj konfuzoj.
 
-Li volis esti sola en ia malproksima templo de Meroda˛. Eble tie li trovos, senpere de la dio mem, inspiron kaj gvidon. Sed tio ja povis resti nur sopiro. Kion ajn nevole, li devos tuj kaj energie agi.
+Li volis esti sola en ia malproksima templo de Merodaĥ. Eble tie li trovos, senpere de la dio mem, inspiron kaj gvidon. Sed tio ja povis resti nur sopiro. Kion ajn nevole, li devos tuj kaj energie agi.
 
 Li do leviĝis, kiam la suno jam alproksimiĝis al la okcidenta horizonto, kaj eliris el la ĉambro, por havigi al si la plej freŝajn no-vaĵojn. La koridoro, kondukanta al tiu privata ĉambro de la reĝo, estis preskaŭ plena de altaj oficistoj, kiuj evidente atendis lian elve-non. Ili aspektis malgajaj kaj maltrankvilaj, kaj preskaŭ ne kuraĝis eĉ flustri vorton unu al la aliaj. Vidante, ke la reĝo kolere sulkigas la frunton, la plimulto el la korteganoj diskrete sin retiris en apu-dajn koridorojn aŭ ĉambrojn. Al la ĉambelano kaj al kvar ministroj la reĝo ordonis sekvi lin en la aŭdiencejon. Enirinte ĝin, la reĝo tuj sidiĝis sur la trono, kaj diris:
 
@@ -4560,7 +4556,7 @@ Iu en la amaso ekkriis: Malnoblege mortigita!
 
 Trankvile Ilu-ittia respondis:
 
-— Kredeble. Sed la leĝo de la granda reĝo ˘ammu-rabi diras, ke
+— Kredeble. Sed la leĝo de la granda reĝo Ĥammu-rabi diras, ke
 
 neniun oni rigardu kulpa antaŭ deca jura esploro. Kiom malpli virojn, kiuj okupas tiajn altajn, sanktajn oficojn! Jam preparoj fariĝis, por esplori tiun eksterordinaran aferon. Mi certigas vin, ke la koro de la reĝo estas ŝirita de granda doloro. Sed ankoraŭ pli forte ĉagrenas la bonan reĝon via tumulto, kiun la sankta mortinto certe malaprobus. Do, noblaj Babelanoj, montru vin indaj je la plej granda urbo en la mondo, indaj je la granda reĝo, kaj indaj je Uzibitum.
 
@@ -4648,7 +4644,7 @@ La neevitebla brueto, kiun ŝi faris, ŝajne vekis la korpremegatan virinon el d
 
 ”Zir-Nana al sia dolĉa, reĝa amikino sendas la lastajn salutojn.
 
-La reĝino de la ĉielo forprenu el via koro ĉiun malĝojon pro mia terura sorto. En la brakoj de la kompatema diino mi esperas trovi pardonon, forgeson, pacon. Omar ne estas plu. Tial la vivo estas por mi malamataĵo. Honeste mi penis servi al la dioj. Sed vanaj kaj malsaĝaj estis miaj penoj; kaj nun mi abomenas ilin. Regas min malespero, kiun nenio surtera povus malpezigi. Jam staras antaŭ mi pokalo, plenigita per cikuta veneno. Post nemultaj momentoj mia spirito estos for. Adiaŭ. Volu akcepti, kiel memorigilon al ama amikino, mian domon kaj mian bienon en Betra˛. Miaj Egiboj administru mian turkisominejon en Sinaj kaj mian bienon en Elasar pro la profito de Naama, filino de Omar. Ili donu decajn donacojn al mia servistaro, krom al Ajla, kiun la sep malbonaj dioj turmentu en am-baŭ mondoj. La tuta restaĵo de mia havo elspeziĝu pro la profito de la temploj de Iŝtar en Uruk kaj Babel.“
+La reĝino de la ĉielo forprenu el via koro ĉiun malĝojon pro mia terura sorto. En la brakoj de la kompatema diino mi esperas trovi pardonon, forgeson, pacon. Omar ne estas plu. Tial la vivo estas por mi malamataĵo. Honeste mi penis servi al la dioj. Sed vanaj kaj malsaĝaj estis miaj penoj; kaj nun mi abomenas ilin. Regas min malespero, kiun nenio surtera povus malpezigi. Jam staras antaŭ mi pokalo, plenigita per cikuta veneno. Post nemultaj momentoj mia spirito estos for. Adiaŭ. Volu akcepti, kiel memorigilon al ama amikino, mian domon kaj mian bienon en Betraĥ. Miaj Egiboj administru mian turkisominejon en Sinaj kaj mian bienon en Elasar pro la profito de Naama, filino de Omar. Ili donu decajn donacojn al mia servistaro, krom al Ajla, kiun la sep malbonaj dioj turmentu en am-baŭ mondoj. La tuta restaĵo de mia havo elspeziĝu pro la profito de la temploj de Iŝtar en Uruk kaj Babel.“
 
 Zalmuna leviĝis, kvazaŭ en revo, kaj kun mieno de anima laceco malmoligis la cilindrojn super la ardantaj lignokarboj. Poste ŝi metis la cilindrojn en silkan saketon, fermis ĝian buŝon per silka ŝnuro kaj sigelis la finaĵojn per sigelilo, pendanta de braceleto.
 
@@ -4658,7 +4654,7 @@ La komuniko estis skribita kaj preta por sia fatala vojo al la reĝa palaco. Ank
 
 Ne donante al la surprizita virino okazon diri eĉ unu vorton,
 
-Zalmuna sin turnis kaj reiris al la sankta tablo. Tie ŝi staris senmove dum kelke da minutoj, rigardante alterne la statueton kaj la pokalon, enhavantan la mortigan venenon. Treege maldolĉa penso turmentis ŝin: trinki la venenon signifus malvenkon por ŝi, kaj venkon por la Jehova-kultanoj, kiuj blasfemas Meroda˛on kaj la grandan diinon. Terura penso! Des pli terura, ĉar la bildo de la malamata Lemuel daŭre persekutis ŝin, kaj ĉar lia mordanta parolo ankoraŭ sonis en ŝiaj oreloj. Denove venis al ŝi la ĉagrena penso, ke inter la adorantoj de la ”Eternulo“ troviĝas homoj de elstara nobleco, kompare kun kiuj la ĉefpastroj kaj multaj aliaj aspektas kiel abomenaj malvirtuloj!
+Zalmuna sin turnis kaj reiris al la sankta tablo. Tie ŝi staris senmove dum kelke da minutoj, rigardante alterne la statueton kaj la pokalon, enhavantan la mortigan venenon. Treege maldolĉa penso turmentis ŝin: trinki la venenon signifus malvenkon por ŝi, kaj venkon por la Jehova-kultanoj, kiuj blasfemas Merodaĥon kaj la grandan diinon. Terura penso! Des pli terura, ĉar la bildo de la malamata Lemuel daŭre persekutis ŝin, kaj ĉar lia mordanta parolo ankoraŭ sonis en ŝiaj oreloj. Denove venis al ŝi la ĉagrena penso, ke inter la adorantoj de la ”Eternulo“ troviĝas homoj de elstara nobleco, kompare kun kiuj la ĉefpastroj kaj multaj aliaj aspektas kiel abomenaj malvirtuloj!
 
 Sur la vojo hejmen Zalmuna forte penis imagi ian ekstazon, kiun ŝi sentos en la solena soleco de sia buduaro antaŭ la statueto de la amata diino, kaj ĉe la penso pri baldaŭa unuiĝo kun ŝi. Tia rava sento tiam neniel volis veni. Nun ĝi estis eĉ pli malproksime de ŝi.
 
@@ -4676,9 +4672,9 @@ Subite ŝi vekiĝis, kvazaŭ el morta premsonĝo, forpuŝis la harpon kaj firmam
 
 XXIII
 
-Paca Betra˛
+Paca Betraĥ
 
-Kvar jaroj pasis, kaj duono. Kelkaj el la strangaj okazintaĵoj en Babel, kiuj okupis nian atenton dum sufiĉe longa tempo, diskoniĝis en Betra˛, kaj ankoraŭ vive restis en la memoro de la urbe-tanoj. La tragika morto de Omar, amata kaj respektata de ĉiuj; la sinmortigo de Zalmuna, la mistera belulino; la abomena krimo kontraŭ la potenca ĉefpastro Uzibitum; kaj fine, la sinakuza forkuro de liaj kolegoj estis oftaj temoj por gravaj diskutoj inter pensemaj viroj, kaj bonvenaj fontoj de flustritaj interrakontoj de ne malpli ba-bilemaj virinoj. Ankoraŭ la vulgaruloj priparolis la sortojn de Omar kaj Zalmuna kun kelka singardemo, se ne kun solena timo. Jam la imagema popolo vestis la tutan aferon per pli-malpli fantaziaj al-donaĵoj, eble semante per tio semojn por miraklaj legendoj.
+Kvar jaroj pasis, kaj duono. Kelkaj el la strangaj okazintaĵoj en Babel, kiuj okupis nian atenton dum sufiĉe longa tempo, diskoniĝis en Betraĥ, kaj ankoraŭ vive restis en la memoro de la urbe-tanoj. La tragika morto de Omar, amata kaj respektata de ĉiuj; la sinmortigo de Zalmuna, la mistera belulino; la abomena krimo kontraŭ la potenca ĉefpastro Uzibitum; kaj fine, la sinakuza forkuro de liaj kolegoj estis oftaj temoj por gravaj diskutoj inter pensemaj viroj, kaj bonvenaj fontoj de flustritaj interrakontoj de ne malpli ba-bilemaj virinoj. Ankoraŭ la vulgaruloj priparolis la sortojn de Omar kaj Zalmuna kun kelka singardemo, se ne kun solena timo. Jam la imagema popolo vestis la tutan aferon per pli-malpli fantaziaj al-donaĵoj, eble semante per tio semojn por miraklaj legendoj.
 
 La perdo de la amata amiko ĵetis Ijobon en profundan malĝojon.
 
@@ -4686,49 +4682,47 @@ La novaĵeroj pri la cirkonstancoj, okazigintaj lian morton, kiam ili iom post i
 
 Araba, kaj loĝas tie en trankvila sendanĝereco kune kun Lemuel en bieno apartenanta al la maljunulo.
 
-La plejaĝuloj de Betra˛ opiniis konsilinde, ke ambaŭ knabinoj
+La plejaĝuloj de Betraĥ opiniis konsilinde, ke ambaŭ knabinoj
 
 restu tie dum kelka tempo, ĝis oni povis esti certa, ke ĉiuj danĝeroj forpasis. Petite de la urba konsilantaro, Ijob volonte konsentis kon-troladi la administradon de la bienoj de Omar dum la neplenaĝo de ties filino.
 
 
 La reĝino de Babel ekposedis, laŭ leĝa procedo, la domegon kaj
 
-teraĵon, testamentitajn al ŝi de Zalmuna. Jam de du jaroj loĝis tie Hamul kaj Ilu-ittia, kiu, almenaŭ en Betra˛, ree uzis sian unuan nomon, Abidan. De la renkontiĝo kun sia grandaĝa parenco Ilu-ittia pli kaj pli naŭziĝis pro la ŝlimaj politikoj de Babel. Tion la gereĝoj klare vidis; kaj, por ne tute perdi lin, la reĝino proponis al Hamul kaj li, ke ili okupu la belan palaceton en Betra˛. Ilu-ittia daŭre servis al la reĝo kiel privata konsilisto, kaj tre ofte vojaĝis Babelon, kiam lia konsilo estis dezirata en malfacilaj aferoj. Lian politikan sintenon forte influis lia kunuleco kun Hamul kaj Ijob. La reĝo rimarkis tion kun kreskanta kontenteco. La elstara nobleco kaj la preskaŭ superhoma saĝo de la grandaĝulo tre imponis al li; kaj la famo pri la miriga historio kaj la sankteco de Ijob vekis en li vivan intereson, eble ion pli profundan. Efektive li jam promesis al Ilu-ittia viziti Betra-
-
-˛on la venontan printempon kune kun la reĝino kaj la princo IluZat.
+teraĵon, testamentitajn al ŝi de Zalmuna. Jam de du jaroj loĝis tie Hamul kaj Ilu-ittia, kiu, almenaŭ en Betraĥ, ree uzis sian unuan nomon, Abidan. De la renkontiĝo kun sia grandaĝa parenco Ilu-ittia pli kaj pli naŭziĝis pro la ŝlimaj politikoj de Babel. Tion la gereĝoj klare vidis; kaj, por ne tute perdi lin, la reĝino proponis al Hamul kaj li, ke ili okupu la belan palaceton en Betraĥ. Ilu-ittia daŭre servis al la reĝo kiel privata konsilisto, kaj tre ofte vojaĝis Babelon, kiam lia konsilo estis dezirata en malfacilaj aferoj. Lian politikan sintenon forte influis lia kunuleco kun Hamul kaj Ijob. La reĝo rimarkis tion kun kreskanta kontenteco. La elstara nobleco kaj la preskaŭ superhoma saĝo de la grandaĝulo tre imponis al li; kaj la famo pri la miriga historio kaj la sankteco de Ijob vekis en li vivan intereson, eble ion pli profundan. Efektive li jam promesis al Ilu-ittia viziti Betraĥon la venontan printempon kune kun la reĝino kaj la princo IluZat.
 
 La animoj de Hamul kaj Ijob kunligiĝis per la plej fortaj ligoj de ama amikeco. Unu trovis en la karaktero kaj en la travivaĵoj de la alia ion, kio ankoraŭ pliriĉigis lian internan vivon. Tiom da tempo, kiom Ijob povis apartigi de siaj multaferaj okupoj, li tre volonte pasigis en feliĉa kuneco kun la amata kaj respektegata amiko, en kiu li vidis kvazaŭ enkorpiĝon de dia saĝo, kaj kiu strange kunligis lin kun la longa vico da grandaj patriarkoj.
 
 En la administrado de sia tre rapide kreskanta havo kaj en la
 
-kontrolado de la bienoj de la mortinta Omar, Ijob ricevis tre kom-petentan kaj fidelan helpon de viro, kiu nelonge post la tragediaj okazintaĵoj en Babel alvenis en Betra˛, kaj petis de li ian humilan okupon. Li diris, ke lia nomo estas Oriel, sed insiste petis, ke oni ne faru demandojn pri lia deveno. ĉar Ijob urĝe bezonis servistojn, kaj la okupopetanto alie plaĉis al li, li dungis lin.
+kontrolado de la bienoj de la mortinta Omar, Ijob ricevis tre kom-petentan kaj fidelan helpon de viro, kiu nelonge post la tragediaj okazintaĵoj en Babel alvenis en Betraĥ, kaj petis de li ian humilan okupon. Li diris, ke lia nomo estas Oriel, sed insiste petis, ke oni ne faru demandojn pri lia deveno. ĉar Ijob urĝe bezonis servistojn, kaj la okupopetanto alie plaĉis al li, li dungis lin.
 
 
-La personeco de Oriel tuj kaŭzis en la malgranda urbo neordinaran scivolon. Efektive la Betraąnoj havis sufiĉan kaŭzon rigar-di lin kiel enigmon. Li estis juna aligentulo, kiu, malgraŭ sia senor-nama, preskaŭ malriĉula vesto, havis la aspekton de nobelo. Li estis malbabilema kaj pensema, ofte eĉ malgaja, kaj kutime tenis sin, kiom eble, aparte de la vilaĝanoj. Kvankam la viro ne rekte malkonfesis kredon je la dioj de Babel, li ne volis kunigi sin kun iliaj, jam ne multenombraj adorantoj. Pri Jehova li havis, en la komenco, nur tre ombrecan scion. Per konstanta ĝentileco kaj malofta servemo Oriel baldaŭ gajnis la bonvolon de ĉiuj, kun kiuj li havis aferon. Al tio helpis en ne malgranda mezuro lia vire bela vizaĝo, lia meditema mieno kaj strange revema rigardo el liaj esprimoplenaj okuloj.
+La personeco de Oriel tuj kaŭzis en la malgranda urbo neordinaran scivolon. Efektive la Betraĥnoj havis sufiĉan kaŭzon rigar-di lin kiel enigmon. Li estis juna aligentulo, kiu, malgraŭ sia senor-nama, preskaŭ malriĉula vesto, havis la aspekton de nobelo. Li estis malbabilema kaj pensema, ofte eĉ malgaja, kaj kutime tenis sin, kiom eble, aparte de la vilaĝanoj. Kvankam la viro ne rekte malkonfesis kredon je la dioj de Babel, li ne volis kunigi sin kun iliaj, jam ne multenombraj adorantoj. Pri Jehova li havis, en la komenco, nur tre ombrecan scion. Per konstanta ĝentileco kaj malofta servemo Oriel baldaŭ gajnis la bonvolon de ĉiuj, kun kiuj li havis aferon. Al tio helpis en ne malgranda mezuro lia vire bela vizaĝo, lia meditema mieno kaj strange revema rigardo el liaj esprimoplenaj okuloj.
 
-La virinoj, precipe la junaj virinoj de Betra˛, avidis sondi la misteron, ĉirkaŭantan la belan fremdulon, sed iom post iom, post paso de du ĝis tri jaroj, ili ĉesigis la penon.
+La virinoj, precipe la junaj virinoj de Betraĥ, avidis sondi la misteron, ĉirkaŭantan la belan fremdulon, sed iom post iom, post paso de du ĝis tri jaroj, ili ĉesigis la penon.
 
-La solaj personoj, kies kuneston Oriel ne evitadis, eĉ kelkafoje malkaŝe deziris, estis la intimaj amikoj de Ijob. Kiam ajn en la tendo de lia sinjoro, aŭ antaŭ ĝia pordo okazis diskutoj pri politikaj, filozofiaj aŭ religiaj aferoj, Oriel penadis sin okupi apude, kaj avide aŭskultis. Unu tagon, pli ol unu jaron post lia alveno, li konfesis al Ijob, ke jam delonge li sentis malŝaton al la dioj de sia lando; kaj ke, sciiĝinte pri adorantoj al Jehova en la lando Uc, kies vivo estas multe pli nobla kaj pura, ol la vivo ĝenerale de la adorantoj al la dioj de Babel, li decidiĝis ekloĝi en Betra˛ kaj aliĝi al la kultanoj de la Eternulo. Dirinte tion, li ree petis Ijobon ne fari demandojn pri lia deveno. Ijob tre ĝojis pri tiu decido, kaj de tiu tempo diligente penis instrui la junan viron pri la vojo de la vero, traktante lin kiel estimindan amikon kaj egalulon, kelkafoje eĉ kvazaŭ amatan filon.
+La solaj personoj, kies kuneston Oriel ne evitadis, eĉ kelkafoje malkaŝe deziris, estis la intimaj amikoj de Ijob. Kiam ajn en la tendo de lia sinjoro, aŭ antaŭ ĝia pordo okazis diskutoj pri politikaj, filozofiaj aŭ religiaj aferoj, Oriel penadis sin okupi apude, kaj avide aŭskultis. Unu tagon, pli ol unu jaron post lia alveno, li konfesis al Ijob, ke jam delonge li sentis malŝaton al la dioj de sia lando; kaj ke, sciiĝinte pri adorantoj al Jehova en la lando Uc, kies vivo estas multe pli nobla kaj pura, ol la vivo ĝenerale de la adorantoj al la dioj de Babel, li decidiĝis ekloĝi en Betraĥ kaj aliĝi al la kultanoj de la Eternulo. Dirinte tion, li ree petis Ijobon ne fari demandojn pri lia deveno. Ijob tre ĝojis pri tiu decido, kaj de tiu tempo diligente penis instrui la junan viron pri la vojo de la vero, traktante lin kiel estimindan amikon kaj egalulon, kelkafoje eĉ kvazaŭ amatan filon.
 
 Oftaj intimaj interparoloj kunligis la korojn de la du viroj. La respekto, kiun sentis la pli juna viro al la sanktulo, kreskadis preskaŭ
 
 
 ĝis adoro tiel same, kiel poste li ankaŭ respektegis la grandaĝulon, Hamul.
 
-La Betraąnoj do jam ĉesis rigardi Orielon kiel kuriozaĵon. Ili
+La Betraĥnoj do jam ĉesis rigardi Orielon kiel kuriozaĵon. Ili
 
 alkutimiĝis al lia sindetenemo kaj lia pensemo. Kiel intimulon de Ijob, de Hamul kaj, kvankam en ne tre granda mezuro, de Abidan, ili traktis lin kun granda respekto. Ankaŭ lia fideleco kaj la elstara lerteco, kun kiu li plenumis siajn administrajn devojn, plenigis ilin per admiro.
 
-Ofte okazis, ke Oriel forestis for el Betra˛, prizorgante aferojn de Ijob aŭ administrante malproksimajn partojn de la bieno de la mortinta Omar. Dum unu tia okazo trafis Betra˛on novaĵo, kiu ĉie kaŭzis ne malgrandan ekscitiĝon: per tuj venonta karavano el Dedan alvenos Naama kaj Adaha, akompanataj de Lemuel!
+Ofte okazis, ke Oriel forestis for el Betraĥ, prizorgante aferojn de Ijob aŭ administrante malproksimajn partojn de la bieno de la mortinta Omar. Dum unu tia okazo trafis Betraĥon novaĵo, kiu ĉie kaŭzis ne malgrandan ekscitiĝon: per tuj venonta karavano el Dedan alvenos Naama kaj Adaha, akompanataj de Lemuel!
 
-Post foresto en la daŭro de tiom da jaroj la sopiro de la knabinoj, revidi la amatan urbeton kaj la karajn amikojn tieajn, fariĝis treege forta; kaj fine prosperis al ili konsentigi la patrecan prizorganton konduki ilin al la malnova hejmo. La vundo, kiun kaŭzis en la koro de Lemuel la morto de Omar kaj de Hagaj ankoraŭ ne volis cikatriĝi. Dum longa tempo li sentis fortan malinklinon ree viziti la urbeton Betra˛, ĉar li ne povis liberigi sin de prema penso, ke li estas en kelka mezuro kulpa pri la morto de Omar. Li diradis al si, ke en la batalo kontraŭ la ĉefpastroj kaj Zalmuna li ja en aliaj rilatoj venkis; sed ofte li demandis sin malgaje, kiom efektive li gajnis per tiu venko por la aferoj, pro kiuj li tiel fervore bataladis. Tiam li ankoraŭ ne sciis, ke la insidaj klopodoj de la Babela pastraro en la lando Uc jam tute ĉesis, kaj ke la tuta malfidelularo, hontante pri la malnoblega konduto de la estroj de la Iŝtar-kulto, revenis al la simpla servado al Jehova, sekvate de multaj aligentaj idolanoj.
+Post foresto en la daŭro de tiom da jaroj la sopiro de la knabinoj, revidi la amatan urbeton kaj la karajn amikojn tieajn, fariĝis treege forta; kaj fine prosperis al ili konsentigi la patrecan prizorganton konduki ilin al la malnova hejmo. La vundo, kiun kaŭzis en la koro de Lemuel la morto de Omar kaj de Hagaj ankoraŭ ne volis cikatriĝi. Dum longa tempo li sentis fortan malinklinon ree viziti la urbeton Betraĥ, ĉar li ne povis liberigi sin de prema penso, ke li estas en kelka mezuro kulpa pri la morto de Omar. Li diradis al si, ke en la batalo kontraŭ la ĉefpastroj kaj Zalmuna li ja en aliaj rilatoj venkis; sed ofte li demandis sin malgaje, kiom efektive li gajnis per tiu venko por la aferoj, pro kiuj li tiel fervore bataladis. Tiam li ankoraŭ ne sciis, ke la insidaj klopodoj de la Babela pastraro en la lando Uc jam tute ĉesis, kaj ke la tuta malfidelularo, hontante pri la malnoblega konduto de la estroj de la Iŝtar-kulto, revenis al la simpla servado al Jehova, sekvate de multaj aligentaj idolanoj.
 
 Lemuel trapasis tempon, kiam regis lin malgajeco kaj deziro sin retiri de la mondo kaj ripozi. Lia sola ĝojo tiam estis la kunuleco de
 
 
 la knabinoj, Adaha kaj Naama, kies filina amo kaj sincera aldoniteco kompensis en ne malgranda mezuro la maldolĉajn travivaĵojn en Babel kaj la perdon de floranta komerco. Sed tiu kunuleco, aliflanke, sklavigis lian koron pli, ol li konsciis.
 
-Ijob estis irinta al Padar, por bonvenigi la malnovan amikon kaj liajn zorgatojn, alvenontajn per la granda karavano el la sudo, kaj konduki ilin al Betra˛, kie multaj amaj kaj scivolaj koroj sopire atendis ilin. En la posttagmezo aro da virinoj eliris el la urbeto, por renkonti la knabinojn sur la vojo.
+Ijob estis irinta al Padar, por bonvenigi la malnovan amikon kaj liajn zorgatojn, alvenontajn per la granda karavano el la sudo, kaj konduki ilin al Betraĥ, kie multaj amaj kaj scivolaj koroj sopire atendis ilin. En la posttagmezo aro da virinoj eliris el la urbeto, por renkonti la knabinojn sur la vojo.
 
 Fine, ĉirkaŭ la vespero, polvonubeto anoncis ilian alvenon. La
 
@@ -4745,9 +4739,9 @@ solaj en la ĉambro, kiun ili kune okupadis. Cedante al natura impulso, ili ĉir
 
 ĉiu paŝo, okazintaĵojn rilatantajn al li, aŭ apartajn kutimojn, karak-terizajn de li.
 
-La koro de Adaha estis plena de emocioj, kiujn ŝi vane penis analizi. Reve ŝi miris pri tio, ke ŝia malĝojo ne estas pli granda, ol ĝi efektive estis. is antaŭ kelke da monatoj ŝi imagadis, ke revidi la domon en Betra˛ denove disŝiros ŝian koron; ke ĉiam ŝi sentos sin treege malfeliĉa en ĝi. Soleneco kaj sincera malĝojo ja regis ŝin; sed la revoj, kiujn ŝi gastigadis kaj nutradis en la koro antaŭ la tragedio en Babel, nun ŝajnis al ŝi jam afero de malproksima pasinteco. Nun, kiam ŝi post preskaŭ kvin jaroj revidis la antaŭan hejmon, en kiu ŝi servadis kiel vartistino, ŝia amo al Omar, nobela grandsinjoro, aspektis al ŝi pli vana kaj pli aroganta, ol iam antaŭe, malgraŭ ke ŝi konsciis, ke la longa kunesto kun Lemuel kaj Naama en plena sam-stataneco, kaj vizitoj al riĉaj kaj respektataj parencoj en ŝia hejmlando estis levintaj ŝin sur pli altan socialan nivelon. Tiam ankoraŭ Adaha ne komprenis, ke la stato de ŝia koro estas sekvo de tiu beno-plena, saniga efiko, kiun tempopaso kaŭzas, precipe en la freŝa kaj elasta menso de sana junuleco. Kiam alproksimiĝis la tempo por
+La koro de Adaha estis plena de emocioj, kiujn ŝi vane penis analizi. Reve ŝi miris pri tio, ke ŝia malĝojo ne estas pli granda, ol ĝi efektive estis. is antaŭ kelke da monatoj ŝi imagadis, ke revidi la domon en Betraĥ denove disŝiros ŝian koron; ke ĉiam ŝi sentos sin treege malfeliĉa en ĝi. Soleneco kaj sincera malĝojo ja regis ŝin; sed la revoj, kiujn ŝi gastigadis kaj nutradis en la koro antaŭ la tragedio en Babel, nun ŝajnis al ŝi jam afero de malproksima pasinteco. Nun, kiam ŝi post preskaŭ kvin jaroj revidis la antaŭan hejmon, en kiu ŝi servadis kiel vartistino, ŝia amo al Omar, nobela grandsinjoro, aspektis al ŝi pli vana kaj pli aroganta, ol iam antaŭe, malgraŭ ke ŝi konsciis, ke la longa kunesto kun Lemuel kaj Naama en plena sam-stataneco, kaj vizitoj al riĉaj kaj respektataj parencoj en ŝia hejmlando estis levintaj ŝin sur pli altan socialan nivelon. Tiam ankoraŭ Adaha ne komprenis, ke la stato de ŝia koro estas sekvo de tiu beno-plena, saniga efiko, kiun tempopaso kaŭzas, precipe en la freŝa kaj elasta menso de sana junuleco. Kiam alproksimiĝis la tempo por
 
-reiri al Betra˛, kaj dum la longa vojaĝo la pensoj de Adaha sin okupis ne nur per malgajaj rememoroj pri Omar kaj pri la vaneco de knabinaj revoj. Venis al ŝi ankaŭ de tempo al tempo, komence iom kontraŭvole, la bildo de pli juna viro, de Benoe, la strange alloga rabistestro. Dum la longa karavano pene tiriĝis laŭ la antikva, polva vojo, sub brulanta somera suno, kaj dum la mensoj fariĝis tro obtuzaj por triviala interparolo, la juna virino ofte meditis kaj demandis sin, kio fariĝis kun tiu noblaspekta rabisto, tiu stranga miksaĵo de sovaĝeco kaj ĝentileco, de malnobla okupiteco kaj noblaj impulsoj: ĉu li efektive forlasis sian malbonan okupon, kaj ekloĝis en la lando Uc? ĉu vere ekscio pri Jehova povus tiele ŝanĝi la koron de homo, ke ĝi faris el idolana rabisto sinceran kaj noblan serviston de
+reiri al Betraĥ, kaj dum la longa vojaĝo la pensoj de Adaha sin okupis ne nur per malgajaj rememoroj pri Omar kaj pri la vaneco de knabinaj revoj. Venis al ŝi ankaŭ de tempo al tempo, komence iom kontraŭvole, la bildo de pli juna viro, de Benoe, la strange alloga rabistestro. Dum la longa karavano pene tiriĝis laŭ la antikva, polva vojo, sub brulanta somera suno, kaj dum la mensoj fariĝis tro obtuzaj por triviala interparolo, la juna virino ofte meditis kaj demandis sin, kio fariĝis kun tiu noblaspekta rabisto, tiu stranga miksaĵo de sovaĝeco kaj ĝentileco, de malnobla okupiteco kaj noblaj impulsoj: ĉu li efektive forlasis sian malbonan okupon, kaj ekloĝis en la lando Uc? ĉu vere ekscio pri Jehova povus tiele ŝanĝi la koron de homo, ke ĝi faris el idolana rabisto sinceran kaj noblan serviston de
 
 
 la Eternulo? ĉu vere ŝia Dio nun estas ankaŭ lia Dio, laŭ lia promeso? Pli ol unu fojon Adaha ekkonsciis pri fervora espero, ke Benoe plenumis sian promeson.
@@ -4769,7 +4763,7 @@ Li repagos.
 
 — Ne estas venĝo, mia patro, — respondis Lemuel ame, sin klinante antaŭ la jam tre malfortika Hiksoso, — kio min pelas, sed deziro helpi, ke ili ne faru pluan malutilon al la knabinoj.
 
-— Lemuel, — diris Abidan ĝentile, kun la kvieta parolmaniero de viro, kutiminta doni gravajn konsilojn, — ne veku dormantajn leonojn. Nenia danĝero minacas ilin de la flanko de la du virinoj, ili havus aferon kun la tuta urbeto Betra˛. Mi ne antaŭvidas atakon de ili. Kaj rilate vin, vi povas nun sentime rekomenci vian komercon en Babel, se tio estas via deziro.
+— Lemuel, — diris Abidan ĝentile, kun la kvieta parolmaniero de viro, kutiminta doni gravajn konsilojn, — ne veku dormantajn leonojn. Nenia danĝero minacas ilin de la flanko de la du virinoj, ili havus aferon kun la tuta urbeto Betraĥ. Mi ne antaŭvidas atakon de ili. Kaj rilate vin, vi povas nun sentime rekomenci vian komercon en Babel, se tio estas via deziro.
 
 Enpense Lemuel rigardis dum kelka tempo la suprojn de alta
 
@@ -4781,7 +4775,7 @@ Ne facile ja estas, tiel plene ŝanĝi sian vivmanieron. Sed en solena momento a
 
 gardi la vivon de la du knabinoj, kiuj al mi estas tre karaj. En la okazo, se mi post kelka tempo denove reprenos mian komercadon,
 
-mi ne vojaĝos malproksimen de Betra˛. Mia koro restos ĉi tie.
+mi ne vojaĝos malproksimen de Betraĥ. Mia koro restos ĉi tie.
 
 
 Adaha staris ĉe la ĉefa pordego de la bieno, kiu ree fariĝis ŝia hejmo. ŝi ŝirmis al si la okulojn per la mano kontraŭ ĝenaj radioj de la subiranta suno. Videble ŝi atendis iun kun maltrankvilo. La pasintaj kvar jaroj kaj duono ne pasis for sen rimarkebla efekto sur la eksteraĵo de la knabino. ŝi havis nun la aĝon de dudektri jaroj. ŝia figuro jam ne montris la knabinan, gracian nedikecon de la dekok-jarulino, kiun ni renkontis unue en la korto, portantan Naaman sur
@@ -4813,7 +4807,7 @@ mano, reiris al la domo. Adaha aŭskultis sen interrompo. Ne montriĝis sur ŝia
 
 — Oriel tamen estas iom stranga viro, Adaha. Li parolas, kvazaŭ li venis el malproksima lando. Ekzemple li diras: ”gatu“ anstataŭ
 
-”ątu“ kaj ”kibit“ anstataŭ ”˛ibet“. Sed, Adaha, kial vi aspektas tiel malgaja, kaj ne parolas? ĉu vi ankoraŭ koleras min? Mi pentas. Sed vi ne povas imagi kiel rapidege la tempo forflugis.
+”ĥtu“ kaj ”kibit“ anstataŭ ”ĥibet“. Sed, Adaha, kial vi aspektas tiel malgaja, kaj ne parolas? ĉu vi ankoraŭ koleras min? Mi pentas. Sed vi ne povas imagi kiel rapidege la tempo forflugis.
 
 — Ne, karulino, — mi ne koleras vin, — ame respondis Adaha. —
 
@@ -4829,7 +4823,7 @@ Kolerete la dommastrino diris: — Oriel devus ne tiel forkonduki la infanon. Ta
 
 — Ne.
 
-— Nu, kvankam li loĝas inter ni jam pli ol kvar jarojn, tre malmultaj komprenas lian spiriton, kun escepto, eble, de Ijob kaj ties intimuloj. Ijob efektive tre estimas kaj amas lin. Sendube iam Oriel estis idolano, sed nun li estas fidela servanto de Jehova. La junulinoj de Betra˛ sekvadas lin per sopiraj rigardoj; kaj la plej belaj sin ĵetus en liajn brakojn, tuj kiam li ekmalfermus ilin. Sed Oriel ne havas okulojn por belulinoj; li estas por ili ĝentila kaj afabla, sed —
+— Nu, kvankam li loĝas inter ni jam pli ol kvar jarojn, tre malmultaj komprenas lian spiriton, kun escepto, eble, de Ijob kaj ties intimuloj. Ijob efektive tre estimas kaj amas lin. Sendube iam Oriel estis idolano, sed nun li estas fidela servanto de Jehova. La junulinoj de Betraĥ sekvadas lin per sopiraj rigardoj; kaj la plej belaj sin ĵetus en liajn brakojn, tuj kiam li ekmalfermus ilin. Sed Oriel ne havas okulojn por belulinoj; li estas por ili ĝentila kaj afabla, sed —
 
 
 nenio pli. Neniu, eĉ la plej amindumindaj el ili, povus fanfaroni pri la plej eta kuraĝigo. Strangulo li estas.
@@ -4840,7 +4834,7 @@ vidis lin. — Tiam, penante aspekti egalanima, ŝi aldiris:
 
 — Vere, vi igas min dezirema, renkonti tiun mirindaĵon.
 
-La koro de Adaha estis strange ekscitita; kaj tuj kiam ŝi povis liberigi sin de la babilema domomastrino, ŝi rapidis al malmultuza-ta ĉambro, por pripensi la ĵus aŭditan novaĵon. Unu demando post alia sin prezentis al ŝi: ĉu tiu Oriel estas Benoe? — ŝia koro respondis per arda deziro, ke li estu ŝia iama, heroa savinto. — ĉu li venis ĉi tien, ne nur por ekloĝi inter Jehovanoj, sed ankaŭ pro ŝi? ĉu la kaŭzoj de lia sindetenemo antaŭ junulinoj en Betraęstas amo al
+La koro de Adaha estis strange ekscitita; kaj tuj kiam ŝi povis liberigi sin de la babilema domomastrino, ŝi rapidis al malmultuza-ta ĉambro, por pripensi la ĵus aŭditan novaĵon. Unu demando post alia sin prezentis al ŝi: ĉu tiu Oriel estas Benoe? — ŝia koro respondis per arda deziro, ke li estu ŝia iama, heroa savinto. — ĉu li venis ĉi tien, ne nur por ekloĝi inter Jehovanoj, sed ankaŭ pro ŝi? ĉu la kaŭzoj de lia sindetenemo antaŭ junulinoj en Betraĥstas amo al
 
 ŝi, kaj certeco, ke ŝi revenos? — Post kelka tempo tamen ŝi iom maltrankvile demandis sin, kial ili ankoraŭ ne renkontiĝis. ĉu li evitas ŝin? ĉu eble por doni al ŝi okazon aŭdi iom pri lia ŝanĝita vivo?
 
@@ -4882,7 +4876,7 @@ Adaha relevis la okulojn. Antaŭ ŝi staris viro, kiun ŝi facile rekonis, kvank
 
 ”mia lumo estas Dio“. Kedar donis al mi tiun novan nomon. ĉu vi
 
-ĝojas revidi min ĉi tie en Betra˛?
+ĝojas revidi min ĉi tie en Betraĥ?
 
 — Jes, mi ĝojas.
 

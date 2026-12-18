@@ -278,7 +278,7 @@ La postan matenon li vekiĝis en terura timo, pro la neeblo krii, ĉar li nun ta
 
 Sĝmund ekhaltis.
 
-—Vi estas senrespekta fibubo, li diris, tiel ke e˛is en la ĉambro, kaj Aslak eĉ pli multe fermis la okulojn. Sĝmund denove tien kaj reen iradis. Aslak sidis senmova dum momento.
+—Vi estas senrespekta fibubo, li diris, tiel ke eĥis en la ĉambro, kaj Aslak eĉ pli multe fermis la okulojn. Sĝmund denove tien kaj reen iradis. Aslak sidis senmova dum momento.
 
 —Sorĉumita ĝi estas, absolute, li diris. Kaj li strabe rigardis al li, por vidi la efikon de la vortoj.
 
@@ -336,7 +336,7 @@ La patrino ploris kaj ankaŭ ŝi kelkajn fojojn estis for.
 
 —Kio nun okazas? demandis Torbjĝrn.
 
-—A˛, Aslak kaŭzis la tutan aferon.
+—Aĥ, Aslak kaŭzis la tutan aferon.
 
 Iun tagon ili surprizis la etan Ingrid, kiam ŝi sidis kaj kantis:
 
@@ -372,9 +372,7 @@ La preĝejo okupas altan rangon en la animo de kamparano; soleca kaj sankta ĝi 
 
 Ekzistas ligo inter li kaj ili, kiun neniu konas.
 
-Antaŭe Torbjĝrn staris en la malfermita pordo kaj aŭskultis ilian sonadon, dum malsupre sur la strato en silenta kolono pretermigris la preĝej-irantoj. La patro aliĝis al ili, sed li mem ankoraŭ estis tro juna. Li tiam ligis multajn bildojn al la fortaj sonplenaj tonoj, kiuj, e˛-
-
-ante de roko al roko, sonadis kelkajn horojn inter la montoj.
+Antaŭe Torbjĝrn staris en la malfermita pordo kaj aŭskultis ilian sonadon, dum malsupre sur la strato en silenta kolono pretermigris la preĝej-irantoj. La patro aliĝis al ili, sed li mem ankoraŭ estis tro juna. Li tiam ligis multajn bildojn al la fortaj sonplenaj tonoj, kiuj, eĥante de roko al roko, sonadis kelkajn horojn inter la montoj.
 
 Tri pensoj neniam estis disigeblaj de la festa sonorado: . . . puraj, novaj vestoj; feste ornamitaj virinoj; bro-sitaj ĉevaloj kun brila rimenaro.
 
@@ -385,7 +383,7 @@ Kaj kiam nun venas la dimanĉo, en kiu la sonoriloj sonoradas pri lia feliĉo ka
 
 Iom pli aĝa, li devas paŝti la brutaron en la montaro.
 
-Sed kiam li, kun sia bestaro profunde sub si, en la bela, rosplena dimanĉmateno sidas sur la rokoj, kaj se tiam la muĝantaj tonoj de la preĝejsonoriloj superondante la sonoradon de lia brutaro, penetras al li, tiam sopiro kap-tas lian koron. ĉar kun tiuj tonoj venas de malsupre serenaj, agrablaj, tentaj pensoj . . . pensoj pri la konatoj, kiujn oni renkontas en la preĝejo, pri la ĝojo, kiam oni estas tie . . . pri la eĉ pli granda ĝojo post la reveno pro la bonaj manĝaĵoj hejme, pri la gefratoj kaj gepatroj, pri la gajaj ludoj sur la verda herbejo en la serenaj dimanĉvesperoj; kaj la eta koro iĝas ribela en la brusto. Tamen fine ĉiam revenas la penso, ke estas la preĝejaj sonoriloj, kiuj sonoradas. Li meditas kaj fine trovas en la memoro verson el iu psalmo. Li kantas la verson kaj sendas karesan rigardon valen, aldonas mallongan preĝon, ek-staras, estas feliĉa kaj blovas sian kornon tiel, ke eąs vaste en la montaro.
+Sed kiam li, kun sia bestaro profunde sub si, en la bela, rosplena dimanĉmateno sidas sur la rokoj, kaj se tiam la muĝantaj tonoj de la preĝejsonoriloj superondante la sonoradon de lia brutaro, penetras al li, tiam sopiro kap-tas lian koron. ĉar kun tiuj tonoj venas de malsupre serenaj, agrablaj, tentaj pensoj . . . pensoj pri la konatoj, kiujn oni renkontas en la preĝejo, pri la ĝojo, kiam oni estas tie . . . pri la eĉ pli granda ĝojo post la reveno pro la bonaj manĝaĵoj hejme, pri la gefratoj kaj gepatroj, pri la gajaj ludoj sur la verda herbejo en la serenaj dimanĉvesperoj; kaj la eta koro iĝas ribela en la brusto. Tamen fine ĉiam revenas la penso, ke estas la preĝejaj sonoriloj, kiuj sonoradas. Li meditas kaj fine trovas en la memoro verson el iu psalmo. Li kantas la verson kaj sendas karesan rigardon valen, aldonas mallongan preĝon, ek-staras, estas feliĉa kaj blovas sian kornon tiel, ke eĥs vaste en la montaro.
 
 ĉi tie en la silentaj montvaloj la preĝejo ankoraŭ havas specialan lingvon por ĉiu aĝo, sian specialan aspekton por ĉiu okulo. Multo eble leviĝis inter la preĝejo kaj la matura viro, sed nenio povas superi ĝin. En netuŝebla perfekteco ĝi staras antaŭ la konfirmoto; kun levita fingro, duone admonante, duone logante, antaŭ la junulo, kiu faris sian elekton; forte kaj larĝŝultre super la zorgoj de la viro; vaste kaj milde super la laca blankharulo.
 
@@ -658,7 +656,7 @@ Kial ankaŭ vi ne eniris? Ili kaptos ŝin for de antaŭ via nazo, tiu petolaĵo 
 
 Kaŭzita de tiuj moketadoj finfine ekestis ega interbatalo en arbaro proksime al la pastra domo. La nombro de tiuj, kontraŭ kiuj Torbjĝrn devis defendi sin, kreske-gis tiom, ke li baldaŭ havis tutan svarmon kontraŭ si. La knabinoj antaŭe iris kaj tial neniu ĉeestis, kiu povus esti disiginta ilin. La batalo pli kaj pli aĉiĝis. Cedi li ne volis.
 
-Pli kaj pli da kontraŭuloj ekatakis lin. Li devis defendi sin kiel eble plej bone. Multaj batoj disdoniĝis. Tiuj poste mem rakontis, kio okazis. La kaŭzo de la batalo koniĝis kaj multe de klaĉado estis en la paro˛o.
+Pli kaj pli da kontraŭuloj ekatakis lin. Li devis defendi sin kiel eble plej bone. Multaj batoj disdoniĝis. Tiuj poste mem rakontis, kio okazis. La kaŭzo de la batalo koniĝis kaj multe de klaĉado estis en la paroĥo.
 
 La venintan dimanĉon Torbjĝrn ne volis iri al la preĝejo, kaj kiam li la proksiman fojon estis ironta al la pastro, li ŝajnigis malsanon. Ingrid do iris sola. ĉe la reveno li demandis ŝin, kion Synnĝve diris. — Nenion, estis la respondo.
 
@@ -1347,13 +1345,13 @@ Ho,”
 
 —ĉu ili estas de li? demandis Ingrid kaj iom timigis. ŝi rigardis teren kaj silentis. Subite ŝi rimarkis iun malsupre sur la strato.
 
-—Rigardu . . . jen veturas iu de Granlien laŭ la paroą vojo. La okuloj de Synnĝve rigardis al la indikita direkto.
+—Rigardu . . . jen veturas iu de Granlien laŭ la paroĥ vojo. La okuloj de Synnĝve rigardis al la indikita direkto.
 
 —ĉu estas li? ŝi demandis.
 
 —Jes, estas Torbjĝrn; li veturas al la urbo.
 
-. . . Estis Torbjĝrn kaj li veturis al la urbo. La urbo estis malproksima, kaj ĉar la ŝarĝo estis peza, li veturis tre malrapide sur la polva vojo. Tiu situis tiel, ke ĝi estis videbla de la paŝtejo. Kiam li aŭdis vokojn el la supro, li tuj sciis, kiun koncernis la saluto. Li ekstaris sur li veturilo kaj revokis, ke e˛is de monto al monto. Tiam oni blovis al li per la korno. Li sidis kaj aŭskultis, kaj kiam la sonoj estis forfluintaj, li ekstaris kaj ree voksalutis. Tiel kontinuis tempeton kaj li sentis sin en ĝoja humoro. Li rigardis transen al Solbakken kaj estis al li, kvazaŭ ĝi neniam tiel pompe brilis en la sunlumo kiel ĝuste hodiaŭ.
+. . . Estis Torbjĝrn kaj li veturis al la urbo. La urbo estis malproksima, kaj ĉar la ŝarĝo estis peza, li veturis tre malrapide sur la polva vojo. Tiu situis tiel, ke ĝi estis videbla de la paŝtejo. Kiam li aŭdis vokojn el la supro, li tuj sciis, kiun koncernis la saluto. Li ekstaris sur li veturilo kaj revokis, ke eĥis de monto al monto. Tiam oni blovis al li per la korno. Li sidis kaj aŭskultis, kaj kiam la sonoj estis forfluintaj, li ekstaris kaj ree voksalutis. Tiel kontinuis tempeton kaj li sentis sin en ĝoja humoro. Li rigardis transen al Solbakken kaj estis al li, kvazaŭ ĝi neniam tiel pompe brilis en la sunlumo kiel ĝuste hodiaŭ.
 
 Sidante kaj rigardante supren, li tute forgesis la ĉevalon, kiu laŭ propra bontrovo paŝadis. Subite li vekiĝis. La ĉevalo estis saltinta flanken kun tia premo, ke unu direktilstango rompiĝis. Poste ĝi sovaĝe ekgalopis trans la
 
@@ -1567,7 +1565,7 @@ Torbjĝrn aŭskultis.
 
 —Kial vi ja venis ĉi tien? oni demandis, kaj devis estis la plorantino, ĉar la voĉo preskaŭ sufokiĝis en larmoj.
 
-—A˛ . . . ĉe kies edziniĝo mi do ludu, se ne ĉe via?
+—Aĥ . . . ĉe kies edziniĝo mi do ludu, se ne ĉe via?
 
 —Estas certe Lars Muzikisto, kiu kuŝas tie, pensis Torbjĝrn. — Sed tiu alia? ŝi certe estas la fianĉino.
 
@@ -1612,7 +1610,7 @@ Ree ŝi rompis la silenton.
 
 Tempeton ili silentis. Poste li diris:
 
-—Mi estas scivola, ĉu mi resaniĝos. A˛, estas ankaŭ tute indiferente al mi.
+—Mi estas scivola, ĉu mi resaniĝos. Aĥ, estas ankaŭ tute indiferente al mi.
 
 —Vi suferas, sed mi suferas pli. Kaj denove sekvis plorado.
 
@@ -1860,7 +1858,7 @@ La patro volis eniri por vidi lin, sed li reiris, veninte al la pordo.
 
 Denove venis la kuracisto, ankaŭ la morgaŭan tagon kaj ĉiujn postajn tagojn. Torbjĝrn nun povis paroli, sed li ankoraŭ ne moviĝu. Ingrid konstante sidis ĉe lia lito, same la patrino kaj la pli juna frato. Neniam li demandis ilin pri io, kaj ili ne direktis demandon al li. Neniam plu la patro eniris la ĉambron. Ili observis, ke Torbjĝrn konstatis tion. ĉiam kiam la pordo malfermiĝis, li interesiĝis. Ili supozis, ke tio venas de tio, ke li atendas la patron. Fine Ingrid demandis lin, ĉu li deziras vidi iun.
 
-—A˛, ili ne deziras vidi min, li respondis.
+—Aĥ, ili ne deziras vidi min, li respondis.
 
 Tion oni rakontis al Sĝmund. Li ne respondis, sed en ĉi tiu tago li ne estis hejme, kiam la kuracisto venis.
 
@@ -1887,7 +1885,7 @@ Sĝmund vigle levis la okulojn.
 
 Al Sĝmund venis larmoj en la okulojn. Li klopodis repremi ilin, sed ili tamen venis.
 
-—Mi preskaŭ hontas, ke mi tiel amas la knabon, li bal-butis. — Sed rigardu, doktoro, pli belkreska junulo ol li ne estas en la paro˛o.
+—Mi preskaŭ hontas, ke mi tiel amas la knabon, li bal-butis. — Sed rigardu, doktoro, pli belkreska junulo ol li ne estas en la paroĥo.
 
 La kuracisto sentis emocion.
 
@@ -1968,7 +1966,7 @@ En posttagmezo, ok tagojn post la hejmenvenigo de Ingrid, Synnĝve sentis sin pl
 
 Jam pasis tiom da tempo kaj ankoraŭ neniu sciigo. ŝi lasis la laboron kaj eksidis sur monteto, de kiu ŝi povis vidi la diversajn bienojn. Ili estis al ŝi speco de societo kaj sola ŝi ne plu volis esti. Kiam ŝi nun sidis tie, dormo kaptis ŝin. La suno brilis kaj tial ŝi havis maltrankvilan dormon. ŝi sonĝis, ke ŝi estas en Solbakken, supre en la subtegmenta ĉambreto, kie estis ŝiaj objektoj kaj kie ŝi kutime dormis. La floroj en la ĝardeno sendis al ŝi dolĉan odoron, sed ne tiun al kiu ŝi kutimiĝis, sed alian, kvazaŭ kiel de eriko. — De kio ĝi do venas, ŝi pensis kaj klinis la kapon el la malfermita fenestro. Jes, tie staris Torbjĝrn en la ĝardeno kaj plantis erikon. — Sed, karulo, kial vi faras tion? ŝi demandis.
 
-—A˛, la floroj ne volas prosperi ĉi tie, li diris kaj daŭrigis labori.
+—Aĥ, la floroj ne volas prosperi ĉi tie, li diris kaj daŭrigis labori.
 
 ŝi sentis kompaton al la floroj kaj petis lin reporti ilin al ŝi.
 
@@ -2075,7 +2073,7 @@ Sed kiam Synnĝve pensis pri la patro kaj memoris, kiel bona li ĉiam estis, ŝi
 
 —Sed, kara infano, kion vi havas?
 
-—A˛, mi ne bone scias . . . mi emociiĝis tiel . . . se survoje io okazus al li, singultis Synnĝve.
+—Aĥ, mi ne bone scias . . . mi emociiĝis tiel . . . se survoje io okazus al li, singultis Synnĝve.
 
 —Kiel vi nur povas paroli tiel! diris la patrino. — Kio povus okazi al li . . . ? La vojo estas bona ĝis la urbo . . .
 
@@ -2088,7 +2086,7 @@ Sed tiuj larmoj, kiuj tute ne volis ĉesi fluadi, donis al la patrino ion por pe
 
 —En la mondo estas multaj aferoj, kiujn porti estas malfacile, sed oni konsolu sin per la penso, ke povus esti eĉ multe pli malfacile.
 
-—A˛, tio estas mizera konsolo, diris Synnĝve kaj ploris korŝire.
+—Aĥ, tio estas mizera konsolo, diris Synnĝve kaj ploris korŝire.
 
 La patrino, kiu ne tute kuraĝis diri tion, kion ŝi havis en rezervo, nur respondis:
 
@@ -2103,7 +2101,7 @@ Karen Solbakken nun estis okupata saluti sian gregon.
 Unu bovino post la alia alvenis. Ili rekonis ŝin kaj blekis, ŝi karesis ilin, parolis kun ili kaj reĝojiĝis, kiam ŝi vidis, kiel bone ili ĉiuj fartas.
 
 
-—A˛ jes, ŝi diris. — La Sinjoro ne forlasas tiun, kiu ne forlasas Lin.
+—Aĥ jes, ŝi diris. — La Sinjoro ne forlasas tiun, kiu ne forlasas Lin.
 
 ŝi helpis al Synnĝve enpeli la brutaron, ĉar hodiaŭ Synnĝve ĉie progresis nur malrapide. La patrino aludis tion, sed helpis al ŝi ankaŭ ĉe la melkado, kvankam ŝi tial restis pli longe ol ŝi intencis. Kiam la lakto estis filtrita, la patrino pretigis sin por foriri. Synnĝve volis akompani ŝin parton de la vojo.
 
@@ -2199,7 +2197,7 @@ Kiam la postan matenon la paŝthundo ekbojis, la buboj vekiĝis kaj la bovinoj e
 
 Kiam la knaboj staris kaj mirigite provis diveni, kie ŝi povus esti . . . kiam ili konstatis, ke ŝi la tutan nokton ne estis en la lito . . . tiam aperis Synnĝve. ŝi estis pala kaj silenta. Sen diri vorton ŝi preparis la matenmanĝon por la buboj, metis al ili la provizojn por la tago en la ujojn kaj helpis ĉe la melkado.
 
-La nebulo kuŝis ankoraŭ preme sur la malalta montkresto. Sur la tuta ruĝbruna paŝtejo brilis roseroj en la eriko. Estis malvarmete. Kaj kiam la hundo bojis, e˛is de la najbaraj altaĵoj. La bovinoj estis ellasataj. Ili blekis en la freŝa aero. Bovino post bovino iris al la barilo. Tie sidis la hundo kaj akceptis ilin. i haltigis ilin ĝis kiam ĉiuj estis kune, tiam ĝi lasis ilin eliri. La sonoretado tintis trans la montkrestojn, la hundo bojis kuraĝe kaj la buboj konkursis per plej forta kornblovado.
+La nebulo kuŝis ankoraŭ preme sur la malalta montkresto. Sur la tuta ruĝbruna paŝtejo brilis roseroj en la eriko. Estis malvarmete. Kaj kiam la hundo bojis, eĥis de la najbaraj altaĵoj. La bovinoj estis ellasataj. Ili blekis en la freŝa aero. Bovino post bovino iris al la barilo. Tie sidis la hundo kaj akceptis ilin. i haltigis ilin ĝis kiam ĉiuj estis kune, tiam ĝi lasis ilin eliri. La sonoretado tintis trans la montkrestojn, la hundo bojis kuraĝe kaj la buboj konkursis per plej forta kornblovado.
 
 Tiun bruon Synnĝve forlasis kaj iris al la loko sur la deklivo, kie Ingrid kaj ŝi kutimis sidi. ŝi ne ploris. Tute silenta ŝi sidis, rigardis malproksimen kaj de tempo al tempo aŭskultis la bruon, kiu nun estis malproksima kaj harmonia.
 
@@ -2495,7 +2493,7 @@ tute malantaŭe . . .
 Aŭ la Granlien-anoj de nun iris pli rapide aŭ la Solbakken-anoj pli malrapide, ĉiukaze la distanco inter ili pli kaj pli grandiĝis. Fine ili apenaŭ povis vidi unuj la aliajn. ŝajne hodiaŭ estos amaskunveno en la preĝejo. La longa vojo estis plena de marŝantoj, veturantoj kaj raj-dantoj, kiuj celis la preĝejon. La ĉevaloj, kiuj nun en la aŭtuno estis bone nutritaj, ne kutimis esti kune tiom are,
 
 
-tial ili estis petolemaj kaj ekscititaj. Tio faris la veturadon vigla, sed danĝera. Ju pli oni proksimiĝis al la preĝejo, des pli da bruo aŭdiĝis de la ĉevaloj, ĉar ĉiu aliranta henis al la venintaj. Tiuj tiris je la bridoj, dancis sur la malantaŭaj piedoj kaj henadis al la alvenantoj. ĉiuj hun-doj el la paro˛o, kiuj tutsemajne vivis solaj hejme aŭs-kultante, faŭkante kaj provokante unuj la aliajn, nun renkontiĝis ĉe la preĝejo kaj tuj sovaĝe ekbatalis, kelkaj duope aliaj amase. La tuta ĉirkaŭa kamparo estis bata-lejo. La homoj staris apud la preĝeja muro kaj la domoj.
+tial ili estis petolemaj kaj ekscititaj. Tio faris la veturadon vigla, sed danĝera. Ju pli oni proksimiĝis al la preĝejo, des pli da bruo aŭdiĝis de la ĉevaloj, ĉar ĉiu aliranta henis al la venintaj. Tiuj tiris je la bridoj, dancis sur la malantaŭaj piedoj kaj henadis al la alvenantoj. ĉiuj hun-doj el la paroĥo, kiuj tutsemajne vivis solaj hejme aŭs-kultante, faŭkante kaj provokante unuj la aliajn, nun renkontiĝis ĉe la preĝejo kaj tuj sovaĝe ekbatalis, kelkaj duope aliaj amase. La tuta ĉirkaŭa kamparo estis bata-lejo. La homoj staris apud la preĝeja muro kaj la domoj.
 
 Ili flustre interbabilis kaj nur ŝtele rigardis sin reciproke. La vojo preter la muro ne estis larĝa kaj sur la alia flanko dense staris la domoj. La virinoj ĝenerale staris apud la muro kaj la viroj vidalvide apud la domoj. Nur pli malfrue ili iris aliflanken. Eĉ konatoj ŝajnigis neekko-non antaŭ la deca salutmomento, escepte, se novvenin-toj devis ekstari tiel proksime al ĉeestantoj, ke salutado ne estis evitebla. Sed tiam ili salutis per malmultaj vortoj, kun la vizaĝo duone forturnita. Poste ĉiuj ŝatis retiriĝi al la kutimaj lokoj.
 
@@ -2552,7 +2550,7 @@ Estis Sĝmund, kiu respondis:
 
 —Certe, diris Karen kaj ŝovis sin unu paŝon flanken, unu paŝon aliflanken kaj ankoraŭ unu, sed tiam ŝi re-stariĝis sur la malnova loko.
 
-—A˛ jes, ofte oni renkontas barojn, diris Sĝmund kaj li ne povis eviti rideton.
+—Aĥ jes, ofte oni renkontas barojn, diris Sĝmund kaj li ne povis eviti rideton.
 
 —Jes, tiel estas, diris Guttorm, sed lia edzino interrompis lin.
 
@@ -2893,7 +2891,7 @@ Marit rigardis unue lin kaj poste la aliajn; ioma ruĝiĝo rapidis trans ŝian v
 
 —Laŭdire oni facile povas gajni monon en Ameriko, diris Torbjĝrn, kiu sentis, ke estas pli bone, ne permesi halton en la interparolado.
 
-—A˛ . . . ja! diris la viro.
+—Aĥ . . . ja! diris la viro.
 
 —Sed Nordhaŭg estas bonega bieno, estis la opinio de Sĝmund.
 
@@ -3109,7 +3107,7 @@ La geedzoj reciproke rigardis sin. Tio daŭris certe tutan minuton.
 
 Tiam Synnĝve la unuan fojon levis la okulojn . . . al la patro . . . grandaj kaj dankemaj.
 
-—A˛ . . . jes, diris Karen post mallonga silento kaj nun pli forte frotis la tablon per la dikfingro. — Se mi kontraŭis tiel longe, estis certe pro bona kaŭzo . . . Miaj vortoj eble estis pli severaj ol mi mem . . . ŝi levis la okulojn kaj ridetis, sed la larmoj aperis.
+—Aĥ . . . jes, diris Karen post mallonga silento kaj nun pli forte frotis la tablon per la dikfingro. — Se mi kontraŭis tiel longe, estis certe pro bona kaŭzo . . . Miaj vortoj eble estis pli severaj ol mi mem . . . ŝi levis la okulojn kaj ridetis, sed la larmoj aperis.
 
 Nun Guttorm leviĝis.
 

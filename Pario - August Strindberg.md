@@ -91,7 +91,7 @@ S-ro B. Kompreneble!
 
 S-ro A. Pri tio vi estu certa! ĉar se mi jam volus fari falsajn mone-rojn, tiam — mi ne bezonus antaŭe elfosi oron! (paŭzo) ĉiaokaze estas strange: se iu alia farus tion, al kio mi ne povas devigi min mem, tiam mi lin absolvus; sed min mem mi ne povas absolvi! Mi povus fari brilan defendan paroladon
 
-por la ßtelisto, pruvi ke ĉi tiu oro estis res nullius aŭ nenies, ĉar ĝi venis en la teron dum tempo, kiam nenia poseda rajto ekzistis; ke ĝi ankaŭ nun estis posedata de neniu alia ol la plej frue veninta, ĉar la terposedanto ne estis ĝin kunkal-kulinta en la valoro de la posedaĵo, kaj tiel plu!
+por la ŝtelisto, pruvi ke ĉi tiu oro estis res nullius aŭ nenies, ĉar ĝi venis en la teron dum tempo, kiam nenia poseda rajto ekzistis; ke ĝi ankaŭ nun estis posedata de neniu alia ol la plej frue veninta, ĉar la terposedanto ne estis ĝin kunkal-kulinta en la valoro de la posedaĵo, kaj tiel plu!
 
 S-ro B. Kaj tion vi verŝajne farus tiel pli facile se — hm! — la ŝtelisto ne ŝtelis pro mizero, sed ekzemple pro manio kolekta-di, pro scienca intereso, pro ambicio posedi eltrovon. ĉu ne tiel?
 
@@ -246,7 +246,7 @@ S-ro A. Kaj nun vi komencas min nomi sinjoro! — Tio min timigas, ke vi post fi
 
 ĉu vi volas?
 
-S-ro B. (kun timemo) Jes, sed vi verßajne ne kredos, kion mi diros; mi tion rakontos, kaj vi vidos, ke mi ne estas ia ordinara krimulo, vi konvinkiĝos, ke ekzistas peketoj, kiuj estas, por tiel diri, nevolaj — (timeme) kiuj venas kvazaŭ per si mem —
+S-ro B. (kun timemo) Jes, sed vi verŝajne ne kredos, kion mi diros; mi tion rakontos, kaj vi vidos, ke mi ne estas ia ordinara krimulo, vi konvinkiĝos, ke ekzistas peketoj, kiuj estas, por tiel diri, nevolaj — (timeme) kiuj venas kvazaŭ per si mem —
 
 spontane — sen libera volo, kaj pri kiuj oni ne estas kulpa!
 
@@ -428,7 +428,7 @@ S-ro A. (rigardas en la spegulon post la dorso de sinjoro B.) Nun mi eltro-vis! 
 
 S-ro B. (maltrankvile) Kion strangan vi nun vidas?
 
-S-ro A. Mi vidas en la spegulo, ke vi estas ŝtelisto simpla, ordinara ŝtelisto! — ¬us kiam vi sidis en la blanka ĉemizo, mi nur rimarkis, ke io estas en malordo en mia librobretaro, sed mi ne povis kompreni kio, ĉar mi estis vin aŭskultanta kaj observanta. Nun, post kiam vi al mi fariĝis antipatia, mia rigardo akriĝis, kaj post kiam vi surmetis vian nigran jakon, kiu kontrastas kontraŭ la ruĝa dorso de la libro, kiu antaŭe ne vidiĝis pro viaj ruĝaj ŝelkoj, nun mi vidas, ke vi lernis vian historion pri falsado el la traktato de Bernheim pri inspiroj, kaj remetis la libron kun la supro malsupren. Vi sekve ŝtelis ankaŭ tiun historion!
+S-ro A. Mi vidas en la spegulo, ke vi estas ŝtelisto simpla, ordinara ŝtelisto! — ĵus kiam vi sidis en la blanka ĉemizo, mi nur rimarkis, ke io estas en malordo en mia librobretaro, sed mi ne povis kompreni kio, ĉar mi estis vin aŭskultanta kaj observanta. Nun, post kiam vi al mi fariĝis antipatia, mia rigardo akriĝis, kaj post kiam vi surmetis vian nigran jakon, kiu kontrastas kontraŭ la ruĝa dorso de la libro, kiu antaŭe ne vidiĝis pro viaj ruĝaj ŝelkoj, nun mi vidas, ke vi lernis vian historion pri falsado el la traktato de Bernheim pri inspiroj, kaj remetis la libron kun la supro malsupren. Vi sekve ŝtelis ankaŭ tiun historion!
 
 Pro tio mi opinias, ke mi havas la rajton konkludi, ke vi faris vian krimon pro mizero aŭ ĝuamo!
 
@@ -474,7 +474,7 @@ S-ro A. Lasu min vin rigardi! — Vi intencas skribi anoniman leteron al mia edz
 
 S-ro B. Jes, kaj tion vi ne povas malebligi! Min malliberigi, tion vi ne kuraĝas; sekve vi devas lasi min iri; kaj kiam mi estos irinta, mi povos fari kion mi volos!
 
-S-ro A. Ho vi diablo! Vi trafis mian A˛ilan kalkanon — ĉu vi volas min devigi fariĝi murdisto?
+S-ro A. Ho vi diablo! Vi trafis mian Aĥilan kalkanon — ĉu vi volas min devigi fariĝi murdisto?
 
 S-ro B. Tio vi ne povas fariĝi — malkuraĝulo!
 
@@ -484,10 +484,10 @@ S-ro A. Vi sekve ne kredas, ke mi prenis el la skatolo?
 
 S-ro B. Vi estis tro malkuraĝa! Same kiel vi estis tro malkuraĝa por rakonti al via edzino, ke ŝi edziniĝis kun murdinto!
 
-S-ro A. Vi estas alispeca homo ol mi — ĉu pli forta aŭ pli malfor-ta — tion mi ne scias — ĉu pli krima aŭ ne — tio min ne tuŝas! Sed ke vi estas pli malsaĝa, tio estas certa, ĉar vi estis malsaĝa, kiam vi skribis la nomon de alia anstataŭ peti almozon — kiel mi estis devigata fari; vi estis malsaĝa, kiam vi ŝtelis el mia libro — ĉu vi ne povis kompreni, ke mi legis miajn librojn? — Vi estis malsaĝa, kiam vi kredis, ke vi estas pli saĝa ol mi, kaj ke vi povos min delogi fariĝi ŝtelisto; vi estis malsaĝa, kiam vi opiniis, ke estos ekvilibro per tio, ke la mondo havos du ŝtelistojn anstataŭ unu, kaj vi estis plej malsaĝa, kiam vi imagis al vi, ke mi konstruis la feliĉon de mia vivo sen meti firme la fundamentan ßtonon!
+S-ro A. Vi estas alispeca homo ol mi — ĉu pli forta aŭ pli malfor-ta — tion mi ne scias — ĉu pli krima aŭ ne — tio min ne tuŝas! Sed ke vi estas pli malsaĝa, tio estas certa, ĉar vi estis malsaĝa, kiam vi skribis la nomon de alia anstataŭ peti almozon — kiel mi estis devigata fari; vi estis malsaĝa, kiam vi ŝtelis el mia libro — ĉu vi ne povis kompreni, ke mi legis miajn librojn? — Vi estis malsaĝa, kiam vi kredis, ke vi estas pli saĝa ol mi, kaj ke vi povos min delogi fariĝi ŝtelisto; vi estis malsaĝa, kiam vi opiniis, ke estos ekvilibro per tio, ke la mondo havos du ŝtelistojn anstataŭ unu, kaj vi estis plej malsaĝa, kiam vi imagis al vi, ke mi konstruis la feliĉon de mia vivo sen meti firme la fundamentan ŝtonon!
 
 
-Vi skribu anonimajn leterojn al mia edzino pri tio, ke ßia edzo estas murdinto — tion ßi sciis jam kiel fianĉino!
+Vi skribu anonimajn leterojn al mia edzino pri tio, ke ŝia edzo estas murdinto — tion ŝi sciis jam kiel fianĉino!
 
 ĉu nun vi cedas?
 

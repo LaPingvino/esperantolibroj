@@ -1,4 +1,4 @@
-*V Oôlak*
+*V Oŝlak*
 
 
 La malbabela
@@ -13,7 +13,7 @@ jaro
 LA MALBABELA JARO
 
 
-*V Oôlak*
+*V Oŝlak*
 
 
 ## **LA MALBABELA JARO**
@@ -34,7 +34,7 @@ Unuflanke la taglibro estas la plej ’natura’ formo de beletra esprimiĝo. i 
 
 ĝenro subtaksas. Aliflanke, ĝi havas avantaĝon kaj allogon de aŭtento, de spontaneo, se oni ĝin notas sincere kaj senspeku-lacie, nature.
 
-La risko, kiun eniras ĉiu aŭtoro, publikiganta siajn taglib-rajn notojn, troviĝas ne nur en malkovro de lia privata kaj foje eĉ intima eta mondo, sed precipe, ke literature ne tro spertaj aŭ eĉ iom naivaj legantoj (˛o, eĉ kelkaj recenzistoj!) tro fikse portretas en sia fantazio la imagon kaj karakteron de la aŭtoro laŭ tio, kion ili legis en lia taglibro. Por la aŭtoro multaj aferoj, kiujn li honeste notis, havis validon eble nur pormo-mente, probable la valido estis nur efemera, sed kelkiu bonkora naivulo simple identigas la legitan frazon kun la aŭtoro, senlige, kiom da tempo jam pasis inter la momento de notado kaj momento de legado. Tiel mi per unu okulo amuziĝis kaj
+La risko, kiun eniras ĉiu aŭtoro, publikiganta siajn taglib-rajn notojn, troviĝas ne nur en malkovro de lia privata kaj foje eĉ intima eta mondo, sed precipe, ke literature ne tro spertaj aŭ eĉ iom naivaj legantoj (ĥo, eĉ kelkaj recenzistoj!) tro fikse portretas en sia fantazio la imagon kaj karakteron de la aŭtoro laŭ tio, kion ili legis en lia taglibro. Por la aŭtoro multaj aferoj, kiujn li honeste notis, havis validon eble nur pormo-mente, probable la valido estis nur efemera, sed kelkiu bonkora naivulo simple identigas la legitan frazon kun la aŭtoro, senlige, kiom da tempo jam pasis inter la momento de notado kaj momento de legado. Tiel mi per unu okulo amuziĝis kaj
 
 per la alia preskaŭ triste ploris, kiam mi post la apero de mia unua taglibro *Jen la sablo el mia klepsidro*, ĉe iu recenzisto legis, ke mi estas bigoto. Li tion konkludis ne el komparo inter miaj vortoj kaj miaj agoj, ja li min ne konis kaj do tiun kom-paron ne povis tiri. Simple, ĉar mi menciis kelkloke nociojn el religia kampo, foje raportis pri mia religia praktiko ktp., la ĉarma fanatikulo de la ateisma religio tion jam komprenis kiel bigotado. Mi per tio ne volas diri aŭ eĉ pruvi, ke mi ne estas bigoto. Eble aŭ eĉ verŝajne mi tio estas. Nur: la simpatia simplulo de la alia riverflanko tion ne povas scii, ĉar li min ne konas — kaj eĉ se li tion scius kaj en sia prijuĝo pravus, tio ne estas temo de serioza recenzo. Oni ne recenzas aŭtorojn kaj ilian moralon, sed librojn kaj ilian kvaliton! Oni povas esti granda bigoto kaj ĉiuaspekta kanajlo kaj fabriki literaturajn perlojn. Inverse, oni povas esti perfekta karakterulo kaj tamen fabriki rubaĵon. Kiel jam trafe diris E. T. A. Hoffmann en sia brila romano *Mondperceptoj de la kato Muro*: ”Bonaj homoj —
 
@@ -53,7 +53,7 @@ lastaj dek jaroj multe ŝanĝiĝis. Mi ne forlasis mian tradician katolikan ekle
 
 malpuraĵoj sub tiu ĉi 2000-jara tegmento, starigita super la muroj, konstruitaj de niaj judaj fratoj mil jarojn pli frue, ĉi tie mi trovis plej multe da preteco helpi alian homon, akcepti lian malsamecon kaj rezigni pri taliona principo ’okulo kontraŭ okulo’. La eklezia komunumo, al kiu mi apartenas, ne
 
-diferenciĝas de la cetera mondo en kanajlaĵoj, foje eĉ ekstremaj banditaĵoj. Sed ĝi — laŭ miaj spertoj kaj informoj — dis-tingiĝas en pintoj de homa boneco, kian reprezentis ekzemple la pasintjare mortinta patrino Terezia el Kalikato. Tamen mi nuntempe perceptas religion multe pli loze kaj liberpen-se ol mi tion faris siatempe. Dogmoj kaj eklezia disciplino, speciale eĉ la eklezia juro (por mi en la senco de Kristo vere perversa fenomeno) ne interesas min multe. Mi estas kristano kaj katoliko, ĉar mi vivas en limigita mondo. Sed Dio estas nek kristano nek katoliko. Li ne demandas pri religia aparteno, li demandas pri aparteno de niaj koroj: ĉu ni solidariĝas kun la prirabita kaj batita vojaĝanto, marŝinta el Jerusalemo al Jeri˛o kaj procedas kiel Samariano (Lk 10, 25-38) aŭ ni solidariĝas kun la tiamaj — kaj nuntempaj — klerikuloj kaj po-polgvidantoj, kiuj ignoris la prirabitan kaj batitan homon kaj rigardis siajn gravajn negocojn. Mi ne scias, ĉu ĉiuj punktoj de la kristana kredo post nia morto montriĝos pravaj. Sed tio ne gravas. Dion ne interesas nia teologio, sed nia korinklino.
+diferenciĝas de la cetera mondo en kanajlaĵoj, foje eĉ ekstremaj banditaĵoj. Sed ĝi — laŭ miaj spertoj kaj informoj — dis-tingiĝas en pintoj de homa boneco, kian reprezentis ekzemple la pasintjare mortinta patrino Terezia el Kalikato. Tamen mi nuntempe perceptas religion multe pli loze kaj liberpen-se ol mi tion faris siatempe. Dogmoj kaj eklezia disciplino, speciale eĉ la eklezia juro (por mi en la senco de Kristo vere perversa fenomeno) ne interesas min multe. Mi estas kristano kaj katoliko, ĉar mi vivas en limigita mondo. Sed Dio estas nek kristano nek katoliko. Li ne demandas pri religia aparteno, li demandas pri aparteno de niaj koroj: ĉu ni solidariĝas kun la prirabita kaj batita vojaĝanto, marŝinta el Jerusalemo al Jeriĥo kaj procedas kiel Samariano (Lk 10, 25-38) aŭ ni solidariĝas kun la tiamaj — kaj nuntempaj — klerikuloj kaj po-polgvidantoj, kiuj ignoris la prirabitan kaj batitan homon kaj rigardis siajn gravajn negocojn. Mi ne scias, ĉu ĉiuj punktoj de la kristana kredo post nia morto montriĝos pravaj. Sed tio ne gravas. Dion ne interesas nia teologio, sed nia korinklino.
 
 La fascino de la kristana religio por mi estas ĝuste, ke oni la tutan kristanan kredon povas resumi per du frazetoj: unu
 
@@ -85,9 +85,7 @@ de ni kristanoj, kies religia sekto ili efektive estas: la celo kon-sekras la ri
 
 atribuas honestan intencon kaj rekonas, ke en iu senco ilia afero baldaŭ denove fariĝos aktuala. Mi vidas la perspektivon de la homaro en sintezo de kristana spirita direktiĝo kaj baza komunisma ideo. Finfine la samon en sia sociinstruo jam
 
-kelkfoje predikis ankaŭ la nuna papo Johano Paŭlo II-a. La ĉefa problemo kaj eraro de Marx estis, laŭ mia trovo, ke li kontraŭstaris ĝuste tion, kio estas la baza kondiĉo, ke socialismo kaj komunismo ne estu terora koncentrejo, sed humanisma ĝardeno, kiun ĉiu pura homa animo alsopiras. Komunismo sen religio, sen la spirita dimensio estas nepre teroro; kristanismo sen vivpraktika realiĝo en la senco de komunismo estas nepre nur aro da dogmoj kaj preskriboj. La homaro atendas aventuron de la granda sintezo. Mi pledas por ĝi, kredante, ke same la kapitalisma, kiel ankaŭ la bolŝevisma trajnoj veturas en la direkto de abismo. La diferenco estas nur, ke en la unua kaj dua klasoj de la kapitalismaj vagonoj oni povas komforte veturi kaj bone manĝi kaj trinki en la re-storacia vagono, dum en la bolŝevisma oni veturas en brut-
-
-vagonoj kun minimuma kaj ekstreme malkomforta vivbazo.
+kelkfoje predikis ankaŭ la nuna papo Johano Paŭlo II-a. La ĉefa problemo kaj eraro de Marx estis, laŭ mia trovo, ke li kontraŭstaris ĝuste tion, kio estas la baza kondiĉo, ke socialismo kaj komunismo ne estu terora koncentrejo, sed humanisma ĝardeno, kiun ĉiu pura homa animo alsopiras. Komunismo sen religio, sen la spirita dimensio estas nepre teroro; kristanismo sen vivpraktika realiĝo en la senco de komunismo estas nepre nur aro da dogmoj kaj preskriboj. La homaro atendas aventuron de la granda sintezo. Mi pledas por ĝi, kredante, ke same la kapitalisma, kiel ankaŭ la bolŝevisma trajnoj veturas en la direkto de abismo. La diferenco estas nur, ke en la unua kaj dua klasoj de la kapitalismaj vagonoj oni povas komforte veturi kaj bone manĝi kaj trinki en la re-storacia vagono, dum en la bolŝevisma oni veturas en brutvagonoj kun minimuma kaj ekstreme malkomforta vivbazo.
 
 Sed la fino estas la sama.
 
@@ -102,12 +100,12 @@ ke neniu, kiu tie vivas, perdos de siaj rajtoj kaj valoroj. Mi kredas, ke la baz
 
 En tiu senco ĉiu nacia ŝtato, kiu sur sia konstitucia nivelo proklamas la ŝtaton afero de certa nacio, dum aliaj povas en bona okazo ricevi certajn rajtojn kaj protekton, por mi ne estas akceptebla. En tiu senco mi ne estas feliĉa, ke la nova slovena ŝtato, al kies estiĝo ankaŭ mi kontribuis mian mode-stan parton, ne sekvas tiun ĉi idealon, sed komprenas sin sa-me, kiel Francio, Britio, Italio ktp. kiel ŝtato de certa etno, slovena, dum por aliaj (Hungaroj, Italoj) estas rezervitaj apar-taj minoritataj rajtoj. Bone, mi devas agnoski, ke tiuj du etnaj grupoj ĝuas en Slovenio rajtojn, pri kiuj ekzemple Slovenoj en Italio povus nur sonĝi. Bedaŭrinde Slovenio ne jam kontentige solvis la problemon de Germanoj (ĉirkaŭ mil), de Romaoj kaj de Sudslavoj, kiuj venis en Slovenion, kiam ĝi estis parto de Jugoslavio. Mia prefero estas, ke ne la sloveneco kiel nun aŭ jugoslaveco kiel antaŭe aŭ aŭstreco kiel antaŭ la unua
 
-mondmilito, estu la centra karakterizilo de la ŝtato, sed ke tio estu la pli bona kaj pli konsekvence ekzekutita leĝo, egale valida por ĉiuj. Se mi do unuflanke rekonas la rajton de ĉiu popolo fondi propran ŝtaton, mi aliflanke deziras, ke tiu ŝtato ne estu religie, nacie aŭ lingve ekskluziva. En tiu senco mi sekvas la ideon de Zamenhof, kiu postulis egalecon por ĉiuj loĝantoj de certa ŝtato, senkonsidere ilian specifon. Kompreneble: se mi aŭskultas la prelegon de iu ĉeą samideano, en kiu li tuj post la sendependiĝo denuncis Slovenojn kiel faŝistojn kaj naciistojn, mi devas bedaŭri certan mankon de
+mondmilito, estu la centra karakterizilo de la ŝtato, sed ke tio estu la pli bona kaj pli konsekvence ekzekutita leĝo, egale valida por ĉiuj. Se mi do unuflanke rekonas la rajton de ĉiu popolo fondi propran ŝtaton, mi aliflanke deziras, ke tiu ŝtato ne estu religie, nacie aŭ lingve ekskluziva. En tiu senco mi sekvas la ideon de Zamenhof, kiu postulis egalecon por ĉiuj loĝantoj de certa ŝtato, senkonsidere ilian specifon. Kompreneble: se mi aŭskultas la prelegon de iu ĉeĥ samideano, en kiu li tuj post la sendependiĝo denuncis Slovenojn kiel faŝistojn kaj naciistojn, mi devas bedaŭri certan mankon de
 
 inteligento kaj honesto. La sama sinjoro tamen ne estas preta
 
 
-rezigni pri sia propra, ĉeą ŝtato kaj sin mem tial ne tenas naciisma faŝisto. Same mi devas ridi, kiam mi aŭdas ’kosmo-politajn’ konsilojn de kelkaj Francoj aŭ Britoj, kies registaroj francigis kaj angligis tutajn popolojn kaj eĉ en sonĝoj ne estus pretaj rezigni pri sia elstare nacia ŝtato, ke naciaj problemoj nuntempe efektive ne ekzistas plu kaj ke Slovenoj, Kroatoj, Albanoj, Estonoj, Ukrajnoj ktp. prefere rezignu pri la ideo, fondi propran ŝtaton.
+rezigni pri sia propra, ĉeĥ ŝtato kaj sin mem tial ne tenas naciisma faŝisto. Same mi devas ridi, kiam mi aŭdas ’kosmo-politajn’ konsilojn de kelkaj Francoj aŭ Britoj, kies registaroj francigis kaj angligis tutajn popolojn kaj eĉ en sonĝoj ne estus pretaj rezigni pri sia elstare nacia ŝtato, ke naciaj problemoj nuntempe efektive ne ekzistas plu kaj ke Slovenoj, Kroatoj, Albanoj, Estonoj, Ukrajnoj ktp. prefere rezignu pri la ideo, fondi propran ŝtaton.
 
 Tamen mi ankaŭ ĉikampe intertempe lernis. Mi insistas, ke
 
@@ -144,14 +142,14 @@ montriĝis eminenta konanto de la Slovena reformacio en la
 
 16-a jarcento kaj ankaŭ de nia aktuala kulturo.
 
-Kun Marija mi iom antaŭ la fino de la aranĝo forveturis al Labako por viziti la grandan ekspozicion pri Jozefo Pleânik, granda ar˛itekto, postlasinta bone legeblajn spurojn en Vieno kaj Prago (aranĝo de Hradâani laŭ la invito de la ŝtatestro Masarik) kaj donis sian artan marksignon al Labako en la periodo inter ambaŭ mondmilitoj. Bedaŭrinde la komunista reĝimo post la milito detrue ŝanĝis la vizaĝon de Labako; la plej nobla verko de Pleânik, la cementeriaj konstruaĵoj Òale disfalas pro la neglekta sinteno de la urba administracio.
+Kun Marija mi iom antaŭ la fino de la aranĝo forveturis al Labako por viziti la grandan ekspozicion pri Jozefo Pleânik, granda arĥitekto, postlasinta bone legeblajn spurojn en Vieno kaj Prago (aranĝo de Hradâani laŭ la invito de la ŝtatestro Masarik) kaj donis sian artan marksignon al Labako en la periodo inter ambaŭ mondmilitoj. Bedaŭrinde la komunista reĝimo post la milito detrue ŝanĝis la vizaĝon de Labako; la plej nobla verko de Pleânik, la cementeriaj konstruaĵoj Òale disfalas pro la neglekta sinteno de la urba administracio.
 
 Nature, ankaŭ tiu ĉi ekspozicio ne ekestis en Labako, sed
 
 en Parizo — kaj nur de tie ĝi povis veni al la naskiĝurbo de Pleânik.
 
 
-En Slovenio oni multe diskutas pri la ”evento” okaze de la nuna kristnaska tempo. La ĉefepiskopo d-ro Ôuôtar rajtis la unuan fojon post la milito en du minutoj paroli tra la radiostacio de Labako al siaj kredantoj. Ankaŭ la ceteraj progra-meroj kaj gazetartikoloj iel ĉirkaŭe tuŝis la temon. Eĉ la prezidanto de la Socialista ligo, la iom propraspeca Jozefo Smole publike gratulis al ĉiuj, kiuj ”intime flegas la tradicion de la kristnaska festokutimo”.
+En Slovenio oni multe diskutas pri la ”evento” okaze de la nuna kristnaska tempo. La ĉefepiskopo d-ro Ŝuŝtar rajtis la unuan fojon post la milito en du minutoj paroli tra la radiostacio de Labako al siaj kredantoj. Ankaŭ la ceteraj progra-meroj kaj gazetartikoloj iel ĉirkaŭe tuŝis la temon. Eĉ la prezidanto de la Socialista ligo, la iom propraspeca Jozefo Smole publike gratulis al ĉiuj, kiuj ”intime flegas la tradicion de la kristnaska festokutimo”.
 
 Kelkaj trovas en tio grandan esperon kaj stimulon. Mi bedaŭras, ke la eklezio tiel malkare disvendadas sian 40-jaran ekzilstaton en propra patrujo. La folklorigado de kristnasko ja estas en intereso de reĝimo; apude ĝi tiamaniere akiras en eksterlando la malmultekostan reputacion de ”demokratia”
 
@@ -185,7 +183,7 @@ Tamen, mi ne ĝemu; la vera aŭtoro de niaj vivnoveloj estas kaj restas la grand
 
 Nur post unu duonmonato mi ricevis la leteron de mia amiko Rebula el Triesto. La Itala poŝtfunkciado plej klare pruvas, kio estas perdita okaze de la disfalo de Aŭstra imperio …
 
-Aloizo en sia letero analizas la 13-an numeron de Celovôki Zvon. Laŭvice, en siaj preskaŭ Grekaj, malfacile legeblaj literoj. Tia amanto de la antikva Greka lingvo li kiel gimnaziano
+Aloizo en sia letero analizas la 13-an numeron de Celovŝki Zvon. Laŭvice, en siaj preskaŭ Grekaj, malfacile legeblaj literoj. Tia amanto de la antikva Greka lingvo li kiel gimnaziano
 
 
 komencis traduki *Tiel parolis Zaratustro* de Nietzsche el la Germana al la malnovgreka … Humanisma sporto, okazinta dum la bataloj de la II-a mondmilito …
@@ -294,11 +292,11 @@ servos signalpistolo …
 
 Vespere mi veturis — kun nuraj 40 km/h averaĝe pro la
 
-neĝo surstrate — al la vilaĝo Leôe/Lesach ĉe St. Jakobo en la valo Roò. Oni festos la 95-an naskiĝtagon de kamparano kaj slovena popola poeto Antonio Gabrielo. Samtempe estos prezentata lia poemlibro, ĵus aperinta ĉe Mohorjeva kaj redaktita kaj komentita de mi.
+neĝo surstrate — al la vilaĝo Leŝe/Lesach ĉe St. Jakobo en la valo Roò. Oni festos la 95-an naskiĝtagon de kamparano kaj slovena popola poeto Antonio Gabrielo. Samtempe estos prezentata lia poemlibro, ĵus aperinta ĉe Mohorjeva kaj redaktita kaj komentita de mi.
 
 En la granda salono de la gastejo kunvenis pli ol 50 homoj
 
-— preskaŭ ĉiuj parencoj de la omaĝata oldulo. ĉeestis ankaŭ la loka kant˛oro, kiu komencis la programon per Slovenaj
+— preskaŭ ĉiuj parencoj de la omaĝata oldulo. ĉeestis ankaŭ la loka kantĥoro, kiu komencis la programon per Slovenaj
 
 popolaj kantoj. Sekvis la parolo de iu vilaĝano, bone konan-ta ĉiujn tradiciojn. En simpatia dialekto li skizis la vivon de la celebrata poeto. Post tio mi komentis lian poezion, trovante en ĝi unu el lastaj aŭtentaj rimvoĉoj de la popolo. — Mi tion laŭte ne diris, sed estas fakto, ke la popolo pli kaj pli ĉesas ekzisti, anstataŭata de aliaj kategorioj, kiuj kulture ne povas esti same produktivaj. Bedaŭrinde precipe la popolo anstataŭiĝas per la t.n. kanajlaro, kiu cetere volas esti vidata kaj agnoskata kiel vera popolo, sed ne havas eĉ unu kvaliton de
 
@@ -306,7 +304,7 @@ popolaj kantoj. Sekvis la parolo de iu vilaĝano, bone konan-ta ĉiujn tradicioj
 
 Post mi parolis d-ro Feinig, klarigante — ankaŭ en bela slovena dialekto de Roò la signifon de hejmaj kaj vilaĝaj nomoj en la ĉirkaŭo.
 
-Maldekstre de mi sidis la moderna Karintia poeto Gustavo Januô, kies poemoj aperis ankaŭ en la Germana lingvo, tra-dukitaj de Petro Handke; kontraŭ mi sidis la vilaĝestro Gres-sel kun sia edzino, kiu prezentis por mi interesan ekzemplon de karintia nacia sindromo. Kun ni li glate parolis en la slovena lingvo, en bela loka dialekto, laŭ kiu ĉiu supozus, ke
+Maldekstre de mi sidis la moderna Karintia poeto Gustavo Januŝ, kies poemoj aperis ankaŭ en la Germana lingvo, tra-dukitaj de Petro Handke; kontraŭ mi sidis la vilaĝestro Gres-sel kun sia edzino, kiu prezentis por mi interesan ekzemplon de karintia nacia sindromo. Kun ni li glate parolis en la slovena lingvo, en bela loka dialekto, laŭ kiu ĉiu supozus, ke
 
 
 temas pri ano de la slovena popolgrupo. Tamen la impreso
@@ -370,7 +368,7 @@ kun la propono de nia eldonejo interŝanĝi libroeldonaĵojn.
 
 Tiel ni eble vendus kelkajn ekzemplerojn de *Medjugorje * en la orienteŭropa merkato.
 
-Posttagmeze mi devis transpreni en iu vilaĝo en Roò la antikvan bibliotekon, kiun heredis Mohorjeva de iu forpasinta paroęstro. Inter la libroj interesa slovena traduko de du gravaj tekstoj de Kant: *Pri la sento de majesto kaj beleco* kaj *Pri* *eterna paco*. Mi legis ilin antaŭ preskaŭ 20 jaroj. Nun mi povos tralegi tion denove.
+Posttagmeze mi devis transpreni en iu vilaĝo en Roò la antikvan bibliotekon, kiun heredis Mohorjeva de iu forpasinta paroĥstro. Inter la libroj interesa slovena traduko de du gravaj tekstoj de Kant: *Pri la sento de majesto kaj beleco* kaj *Pri* *eterna paco*. Mi legis ilin antaŭ preskaŭ 20 jaroj. Nun mi povos tralegi tion denove.
 
 ***14-an de ***
 
@@ -466,9 +464,9 @@ Dum certa tempo niaj radoj bone kaptis la ŝosean supraĵon. Poste ni devis munt
 
 Sed tie troviĝis ankaŭ grupo da gastlaboristoj el jugoslavia sudo, kiuj tuj venis nin helpi. Ankaŭ la profesoro kaj mi eliris; mi sidis sur la kovrilo antaŭe, por ke la radoj pli firme tuŝu la stratsurfacon, aliaj puŝis. La radoj komencis kunkapti. Mi diris al Johano, ke li senĝene veturu sola ĝis la doganejo supre, ni ja venos piede. Li fakte sukcesis. Tiuokaze min ekregis iom malica ideo, ke mi almenaŭ iomete punu la sinjoron profesoron por lia senkonsidera obstino. Mi komencis iri tiel rapide, kiel mia fizika stato permesis. Mi devis konstati, ke mia kuniranto ne estas sen certa fizika trejno. Li tenis la paŝon kun mi, nur lia spirado denuncis, ke li ne havis facilan ek-zercon.
 
-Fine mi denove troviĝis en la veturilo de Johano kaj descende, sur la Slovenia flanko, ni veturis multe pli facile. Ni komencis diskuti pri niaj kulturaj kutimaĵoj. ekzemple pri la ĉijara Preôeren-premio, kiun ricevis la verkisto Paŭlo Zidar, ankaŭ kunlaboranto de Mohorjeva kaj mia preskaŭ amika
+Fine mi denove troviĝis en la veturilo de Johano kaj descende, sur la Slovenia flanko, ni veturis multe pli facile. Ni komencis diskuti pri niaj kulturaj kutimaĵoj. ekzemple pri la ĉijara Preŝeren-premio, kiun ricevis la verkisto Paŭlo Zidar, ankaŭ kunlaboranto de Mohorjeva kaj mia preskaŭ amika
 
-konatulo. Ni iom aĉe parolis pri lia ĉiama hipo˛ondrio kaj cetera stranginklino. La profesoro diris, ke Zidar estis lia lernanto en la gimnazio kaj ke li bone konas la profundan kaŭzon de lia konduto.
+konatulo. Ni iom aĉe parolis pri lia ĉiama hipoĥondrio kaj cetera stranginklino. La profesoro diris, ke Zidar estis lia lernanto en la gimnazio kaj ke li bone konas la profundan kaŭzon de lia konduto.
 
 Dum la dua mondmilito — rakontis la profesoro — Zidar
 
@@ -530,7 +528,7 @@ estas, ke ekzistas centoj da lingvoj kaj kulturoj, kiuj ne disponas eĉ pri tiaj
 
 Sed la reala vivo estas tia, ke la hodiaŭa Angla generacio havas eble tiom komune kun ŝekspiro, kiom la modernaj
 
-Grekoj havas komune kun Platono kaj Ajs˛ilo. Escepte en
+Grekoj havas komune kun Platono kaj Ajsĥilo. Escepte en
 
 ambaŭ kazoj de kelkaj plej kleraj personoj, kiuj speciale okupiĝas pri literaturo. Se vi ne kredas, bonvolu iri kun la tekstoj de ŝekspiro al iu ajn publika loko, kie kunvenas junaj Angloj kaj ekzamenu ilin per tiuj teatraĵoj enmane. Sed fiaskas tiusence ne nur la legantara parto, same fiaskas ankaŭ la kreada, verkista parto. Kiel ĉe esperantistoj, ankaŭ ĉe modernaj Anglaj verkistoj vi vane serĉos ion kompareblan kun ŝekspiro. Se oni do vendadas la hodiaŭan Anglan lingvon kaj
 
@@ -591,27 +589,21 @@ Mi verŝajne neniam scios, ĉu pravis Voltaire aŭ Hersch.
 
 ***25-an de ***
 
-Kun mia ĉefo mi veturis trans la limo al Meòiôka dolina en Slovenio por foti la okazaĵojn el la libro de la pastro Stückler, kiu baldaŭ aperos.
+Kun mia ĉefo mi veturis trans la limo al Meòiŝka dolina en Slovenio por foti la okazaĵojn el la libro de la pastro Stückler, kiu baldaŭ aperos.
 
 Sur la jugoslavia doganejo oficis juna malĉarma doganistino, kiu turmentis la vojaĝantojn laŭvice. Ankaŭ ĉe ni ŝi ne konis kompaton. De inĝ-o Kattnig ŝi postulis ne nur, ke li montru la monujon, sed ankaŭ, ke li malplenigu ĉiujn siajn poŝojn. Humiliga procedo, kvazaŭ temus pri valora monva-luto kaj ne pri la ridinde malvaloraj dinaroj.
 
 ***3-an de ***
 
-Negoca veturo al Labako. Unue la eldonejo Mladinska knjiga, kie mi kun la redaktoro Marko Urôiâ pritraktis la deta-35
+Negoca veturo al Labako. Unue la eldonejo Mladinska knjiga, kie mi kun la redaktoro Marko Urŝiâ pritraktis la detaNi parolis, nature, ankaŭ pri du eksplodaj aferoj en la hodiaŭa momento de Slovenio: pri la apero de iaspeca Slovena nacia programo kaj postulo por la sendependo de Slovena
 
-
-Ni parolis, nature, ankaŭ pri du eksplodaj aferoj en la hodiaŭa momento de Slovenio: pri la apero de iaspeca Slovena nacia programo kaj postulo por la sendependo de Slovena
-
-respubliko en *Nova revija* — kaj la trovo, ke la afiŝo por celebri la ”naskiĝjaron” de la jam antaŭ sep jaroj formortinta jugoslavia oligar˛o Tito, estas plena kopio de nazia afiŝo el la jaro 1936. Estas memorinde, ke ĉiuj ideologiaj komisionoj
+respubliko en *Nova revija* — kaj la trovo, ke la afiŝo por celebri la ”naskiĝjaron” de la jam antaŭ sep jaroj formortinta jugoslavia oligarĥo Tito, estas plena kopio de nazia afiŝo el la jaro 1936. Estas memorinde, ke ĉiuj ideologiaj komisionoj
 
 agnoskis la afiŝon kiel plej oportunan — kaj nur en la lasta momento iu malkovris la veron pri la nazia origino. Nature, neniu rekonos, ke ĉio rezultiĝas el la profunda ideologia kaj spirita parenceco de ambaŭ totalismaj sistemoj.
 
 Ni iris trinki kafon. ĵus antaŭ la frandejo de Supermarket kiel elsub la tero subite aperis Ronjo. Ni nur ŝerce parolis pri la hazardo, ĉar ĝi tio ne estas, do ni iris kafumi triope. Ni iom parolis pri ŝia nova okupo. Post kelkaj monatoj ŝi vojaĝos al Usono, kie ŝi ricevis por du jaroj la postenon de lektoro de la slovena lingvo en la universitato Yale. Post kvin jaroj da Parizo tio ŝajnas jam ĝuste Dia donaco.
 
-Ne mankis ankaŭ mia vizito ĉe Andreo kaj Antonio. An-
-
-
-Estis bona lia komputilo, sed eĉ pli bonaj estis liaj kuiritaj hejmecaj kolbasoj kun hejma ruĝa vino.
+Ne mankis ankaŭ mia vizito ĉe Andreo kaj Antonio. AnEstis bona lia komputilo, sed eĉ pli bonaj estis liaj kuiritaj hejmecaj kolbasoj kun hejma ruĝa vino.
 
 
 ***5-an de ***
@@ -810,7 +802,7 @@ Mi bedaŭrinde ne povis resti pli ol unu horon — mi povis
 nur koridore babili kun kelkaj redaktoroj de *Nova revija*, kiuj tie kunvenis. ĉiuj timas ian stalinisman kaj serbcentrisman puĉon.
 
 
-En la bela preĝejo de ursulinaj mona˛inoj mi eksidis en iu benko meze de la navo. Venis ambaŭ filoj de Zdravka kun siaj familioj. La liturgio estis bela, kvankam la pastro dum la prediko iom tro babilemis.
+En la bela preĝejo de ursulinaj monaĥinoj mi eksidis en iu benko meze de la navo. Venis ambaŭ filoj de Zdravka kun siaj familioj. La liturgio estis bela, kvankam la pastro dum la prediko iom tro babilemis.
 
 Dum la komunio, kiam mi retroiris de la altaro, mi en la
 
@@ -891,7 +883,7 @@ Eble estus bone traduki ĝin en Esperanton kaj en la slovenan lingvon. La ”ple
 
 Temas pri la edzino amilja, en la jaro 1943 en iu kirgiza vilaĝo, kies edzo servas militon en la kontraŭgermana fronto.
 
-Foje revenas de la fronto la soldato Danijar por reakiri sanon. Li helpas en la vilaĝa kol˛ozo prizorgi grejnaron por la bezonoj surfronte. Dume la forpuŝa konduto de amilja rilate al Danijar transformiĝas al forta ampasio. Fine la paro fuĝas el la vilaĝo, kiun firme regas la tradicio de islamo. La rakonton sprite rakontas la — ankoraŭ knabo — frato de la
+Foje revenas de la fronto la soldato Danijar por reakiri sanon. Li helpas en la vilaĝa kolĥozo prizorgi grejnaron por la bezonoj surfronte. Dume la forpuŝa konduto de amilja rilate al Danijar transformiĝas al forta ampasio. Fine la paro fuĝas el la vilaĝo, kiun firme regas la tradicio de islamo. La rakonton sprite rakontas la — ankoraŭ knabo — frato de la
 
 edzo de amilja.
 
@@ -925,7 +917,7 @@ Posttagmeze mi kompilis du tajpitajn paĝojn pri la vivo de la pentristo Jozefo 
 
 ***5-an de ***
 
-En Labako la kunsido de la redakta komitato de *CZ*. Loĝejo de Andreo. De la muro rigardas tri abstraktaj bildoj de Vesel-ka Ôorli; sur la tablo niaj konkretaj paperoj kaj konkreta kafo.
+En Labako la kunsido de la redakta komitato de *CZ*. Loĝejo de Andreo. De la muro rigardas tri abstraktaj bildoj de Vesel-ka Ŝorli; sur la tablo niaj konkretaj paperoj kaj konkreta kafo.
 
 La plej tikla temo: mia intervjuo kun la malagrabla kaj —
 
@@ -948,10 +940,7 @@ Ni tuŝis ankaŭ la lastan numeron de *Nova revija*, de la fa-ma 57-a numero. Se
 
 ***9-an de ***
 
-Kun la manskribo en aktujo mi frue matene veturis al Mari-
-
-
-Sur la doganejo oni min demandis pri kunportataj varoj.
+Kun la manskribo en aktujo mi frue matene veturis al Maribor. Sur la doganejo oni min demandis pri kunportataj varoj.
 
 Mi deklaris la kafon. Poste oni ordonis al mi malfermi la va-lizujon de mia veturilo.
 
@@ -966,7 +955,7 @@ Apenaŭ ni komencis diskuti pri la libro, eniris iu aĉa verkisto L.F., kiu neni
 
 ’konferenco’ de la Slovena kompartio — kaj kiel li tie, okaze de la memorkunveno, rajtos paroli kiel la tria … S-ro Avsenak ŝerce diris, ke li kantos la ”Te Deum … ”; kaj ankaŭ mi ne povis resti en silento. Mi en nerimarkebla ironio diris, ke okazas interesa koincido, se la ”lasta” konferenco okazos en la sama loko kiel la unua. Povra F. englutis la ofendon kaj provis rideti.
 
-Dume venis ankaŭ la tradukisto de la libro Franc Ôrimpf.
+Dume venis ankaŭ la tradukisto de la libro Franc Ŝrimpf.
 
 Ni iris al lia hejmo por tagmanĝi. La dommastrino aparte por mi preparis ian specialan stirian strudlon. Mi bedaŭris, ke la ŝoforado ne permesis al mi plian konsumadon de la bona stiria vino. Ni parolis pri Hesse, kiun li multe tradukis, kaj pri Berdjajev, kiun li multe legas.
 
@@ -1004,7 +993,7 @@ En la oficejo aperis permeso, ke por la eldonejo povas esti aĉetata elektronika
 
 Posttagmeze venis armeo da redaktoroj el la eldonejo Mladinska knjiga el Labako. Ni iris unue al la restoracio Virunum por priparoli la negocaĵojn. Inter ili troviĝis ankaŭ mia traduko de la noveloj de Tagoro: *La malsata ŝtono*, kiun mi prizorgis duone el la angla kaj duone el la Esperanta fontoj. La libro aperos omaĝe al la centjariĝo de Esperanto.
 
-Post la ’serioza’ parto ni veturis unue al la seminaria gimnazio Pleôivec, kie nia pentristo Valentin Oman provizas la preĝejan presbiterion per freskoj laŭ lia speciala maniero kaj tekniko. Returne ni haltis ĉe la t.n. duka trono, sur kiu la iamaj Karintiaj dukoj disdonis feŭdojn kaj prijuĝis la konflik-tojn. En la unua tempo slovenlingve, poste pli kaj pli germanlingve. ĉirkaŭ la trono estas starigita alta fera barilo, sur la informa tabulo en kelkaj lingvoj — nur ne en la slovena —
+Post la ’serioza’ parto ni veturis unue al la seminaria gimnazio Pleŝivec, kie nia pentristo Valentin Oman provizas la preĝejan presbiterion per freskoj laŭ lia speciala maniero kaj tekniko. Returne ni haltis ĉe la t.n. duka trono, sur kiu la iamaj Karintiaj dukoj disdonis feŭdojn kaj prijuĝis la konflik-tojn. En la unua tempo slovenlingve, poste pli kaj pli germanlingve. ĉirkaŭ la trono estas starigita alta fera barilo, sur la informa tabulo en kelkaj lingvoj — nur ne en la slovena —
 
 staras ĉio ebla, nur ne la fakto, ke sur tiu ĉi ŝtona trono sidis
 
@@ -1098,9 +1087,7 @@ kvazaŭsentimentoj. Post unu aŭ du semajnoj ŝi verŝajne denove ĵuros, kiel �
 
 Antaŭ ol la aŭstria kanceliero d-ro Vranitzky flugis al Usono, li promesis, ke li ne staros antaŭ Schultz kaj Reagan kiel grac-petanto, sed kiel reprezentanto de la suverena kaj egalrajta respubliko Aŭstrio.
 
-Sed, starante antaŭ la mikrofonoj flanke de Schultz en-
-
-Vaŝingtono, li preferis demonstri sian scion de la Angla ol la suverenecon kaj egalrajtecon de Aŭstrio ankaŭ sur la lingva kampo. Se li jam ne volis paroli en sia gepatra lingvo aŭ en la ceteraj lingvoj, parolataj en Aŭstrio, kiel slovena, kroata, ĉeą
+Sed, starante antaŭ la mikrofonoj flanke de Schultz enVaŝingtono, li preferis demonstri sian scion de la Angla ol la suverenecon kaj egalrajtecon de Aŭstrio ankaŭ sur la lingva kampo. Se li jam ne volis paroli en sia gepatra lingvo aŭ en la ceteraj lingvoj, parolataj en Aŭstrio, kiel slovena, kroata, ĉeĥ
 
 
 aŭ hungara, li almenaŭ povus paroli france, por montri la
@@ -1147,7 +1134,7 @@ Sed ĝenerale la artikolo estis relative afabla kaj favora al
 
 Esperanto. Eble la origino de kelkaj netrafaj asertoj troviĝas ĉe la peranto el niaj propraj vicoj, kiu ŝin provizis per faktoj kaj komentarioj.
 
-Aloizo skribas en sia letero el Triesto: ”Novica, da se âlo-veôtvo pripravlja na kriòanje âloveka s ôimpanzom, se mi zdi v bistvu straônejŝa, kakor novica o atomski bombi, kacetih in gulagih. Satan je torej sedel kar v biogenetiâne laboratorije.”
+Aloizo skribas en sia letero el Triesto: ”Novica, da se âlo-veŝtvo pripravlja na kriòanje âloveka s ŝimpanzom, se mi zdi v bistvu straŝnejŝa, kakor novica o atomski bombi, kacetih in gulagih. Satan je torej sedel kar v biogenetiâne laboratorije.”
 
 (La novaĵo, ke la homaro sin preparas por la kruciĝo de la homo kun ŝimpanzo, ŝajnas al mi esence pli terura ol la no-vaĵo pri atombombo, koncentrejoj kaj gulagoj. Satano do eksidis rekte en la genetikaj laboratorioj.)
 
@@ -1265,7 +1252,7 @@ Aparte acida li estis kontraŭ kelkaj facilanimaj aŭtoroj kiel ekz. Alberto Mor
 
 Post la bongusta bufedo ni tri, Aloizo, Marija kaj mi iris al la hejmo de Johano M. por tie fini ĉion per bona kafo, ĝenti-le proponita de Milica.
 
-Interese estis aŭdi anekdoton pri la poeto Òupanâiâ. Antaŭ la milito iu Franca literatursciencisto eldonis ampleksan Francan libron pri Òupanâiâ. Jam sur la kovrilo li metis sur-skribon, ke Slovenoj nur laŭ la postulo de tradicio honoras Preôernon kiel la plej gravan slovenan poeton — fakte tio
+Interese estis aŭdi anekdoton pri la poeto Òupanâiâ. Antaŭ la milito iu Franca literatursciencisto eldonis ampleksan Francan libron pri Òupanâiâ. Jam sur la kovrilo li metis sur-skribon, ke Slovenoj nur laŭ la postulo de tradicio honoras Preŝernon kiel la plej gravan slovenan poeton — fakte tio
 
 estas Òupanâiâ. La libro, nature, estis sendita ankaŭ al la pri-traktita poeto. Sed tuj, kiam li tralegis la troigajn vortojn sur la kovrilo de tiu franca libro, li fermis kaj neniam plu legis ĝin.
 
@@ -1309,7 +1296,7 @@ mi ne montris emocion, sed trankvile kaj kun afabla humoro starigis miajn demand
 
 Fine mi lin demandis, ĉu li estus preta, post kiam li jam
 
-parolis en la viena parlamento en la slovena, kroata, ĉeą kaj hungara lingvoj, okaze de 100-jariĝo de Esperanto, diri kelkajn frazojn ankaŭ en la internacia lingvo. Li senhezite promesis fari tion. ĉe bona okazo li gratulos al la Esperantomo-vado en Aŭstrio.
+parolis en la viena parlamento en la slovena, kroata, ĉeĥ kaj hungara lingvoj, okaze de 100-jariĝo de Esperanto, diri kelkajn frazojn ankaŭ en la internacia lingvo. Li senhezite promesis fari tion. ĉe bona okazo li gratulos al la Esperantomo-vado en Aŭstrio.
 
 Post la farita laboro li montris al ni sian domon. La ideo estis, ke inter du familioj: la juna de la deputito, kaj la maljuna de la gepatroj de lia edzino, troviĝu ne nur bona ebleco komuniki, sed ankaŭ certa barilo por povi vivi sian apartan, senĝenan vivon. Kiam estas dezirata kontakto, tiu ĉi aŭ alia partnero devas malsupreniri unu ŝtuparon kaj supreniri la
 
@@ -1354,7 +1341,7 @@ La meso en Esperanto estas hodiaŭ la sola kompleta katolika aranĝo, se la grek
 
 ŝtupojn en la ’Stiegenkirche’ — ŝtupara preĝejo. La hostio estis bakita el plenvalora faruno, do brunkolora. La prediko trafis nian temaron kaj la kvintesencon de la legaĵo: pri la semoj, kiuj perdiĝas kaj nur kelkaj el ili donas fruktojn.
 
-Kelkajn cent metrojn for de tiu preĝejo troviĝas jam delonge ’Esperantoplatz’. La urbaj aŭtoritatoj igis ĝin bele renovigi por la hodiaŭa starigo de la monumento ’La Espero’ de la skulptisto Jesper Neergaard el Danujo. Ludis la polica oręstro de la urbo Graz: nian ’La Espero’ kaj la belan aŭstrian himnon de Mozart kun teksto de Pavla von Preradoviĉ.
+Kelkajn cent metrojn for de tiu preĝejo troviĝas jam delonge ’Esperantoplatz’. La urbaj aŭtoritatoj igis ĝin bele renovigi por la hodiaŭa starigo de la monumento ’La Espero’ de la skulptisto Jesper Neergaard el Danujo. Ludis la polica orĥstro de la urbo Graz: nian ’La Espero’ kaj la belan aŭstrian himnon de Mozart kun teksto de Pavla von Preradoviĉ.
 
 Post kiam d-ro Perko esprimis ĉiujn konvenajn dankeldirojn, ekoratoris d-ro Lapenna. Unu certa frazo impresigis min forte: ”ĉiuj parolas nur pri la paco, sed neniu preskaŭ pri la libero. Temas pri du homaj valoroj, kiuj kondiĉigas kaj subtenas sin reciproke. Ili neniel estas en kontraŭdiro. Sed, se mi iam devus elekti inter la paco sub maljusteco kaj tiranio — kaj libereco, eĉ se en cirkonstancoj de milita interbatalo, almenaŭ mi persone elektus liberecon kaj preferus vivi en milito, sed kiel libera homo!”
 
@@ -1379,10 +1366,7 @@ ne venis. ĉu temas pri la bedaŭrinda akompana ombro de
 
 neprofesieco en Esperantujo?
 
-Tiom pli kontentiga la prezento de la ĉarma bonkora sor-
-
-
-Komence iom ĝenis ŝia voĉo, kiu en alta pozicio fariĝis kva-zaŭ histerieta. Sed la enhavo, la proverba brita sprito, kiu ĉe ŝi ne nur proverbis, baldaŭ forgesigis la ĝenajn trajtojn de ŝia voĉo kaj forta angla akcento. Povas esti, ke ŝia prezento pli poeziis, kvankam eldirita prozlingve, ol kelkaj eroj de la pri-traktita poezio mem …
+Tiom pli kontentiga la prezento de la ĉarma bonkora sorKomence iom ĝenis ŝia voĉo, kiu en alta pozicio fariĝis kva-zaŭ histerieta. Sed la enhavo, la proverba brita sprito, kiu ĉe ŝi ne nur proverbis, baldaŭ forgesigis la ĝenajn trajtojn de ŝia voĉo kaj forta angla akcento. Povas esti, ke ŝia prezento pli poeziis, kvankam eldirita prozlingve, ol kelkaj eroj de la pri-traktita poezio mem …
 
 ŝi ne demonstris ian intelektulan strebon, kvankam elstara intelektulo ne nur en Esperantujo, sed en Britio mem. Unu el
 
@@ -1415,7 +1399,7 @@ rilate publikon?”
 
 Post tiu ĉi punkto, en la paŭzo, mi proponis al d-ro de Zilah, ke la anoj de FAT iel konvenu, almenaŭ por kune trinki kafon. En tiu momento li prezentis min al juna paro el la sa-ma loko en Francio, el Metz. Kiam la juna, dolĉe ĉarma viri-no kun infane virga vizaĝo, kun io anĝela en si, aŭdis mian nomon, ŝi en surpriza ekscito diris: ”Vi do estas tiu … mi legis ĉiujn viajn kontribuaĵojn en Simpozio, Horizonto kaj Etnismo.”
 
-Mi senvorte gapis al tiu fea vizaĝo, konsumante la vokalojn desur ŝiaj lipoj, kiuj povis esti nur orientslavaj. Sed ŝi ŝparis la ĉefan surprizeksplodon por la fino: ”Mi tamen konfidu al vi, ke mi — sub la pseŭdonimo, kiu ĉiam ŝanĝiĝas, verkis tiun recenzon pri la *Sonetkrono * de Preôeren en *La Gazeto*.”
+Mi senvorte gapis al tiu fea vizaĝo, konsumante la vokalojn desur ŝiaj lipoj, kiuj povis esti nur orientslavaj. Sed ŝi ŝparis la ĉefan surprizeksplodon por la fino: ”Mi tamen konfidu al vi, ke mi — sub la pseŭdonimo, kiu ĉiam ŝanĝiĝas, verkis tiun recenzon pri la *Sonetkrono * de Preŝeren en *La Gazeto*.”
 
 ”Do vi venas el Ukrajnio?” mi konsterne demandis, kvazaŭ
 
@@ -1476,7 +1460,7 @@ Ni adiaŭis kun duone ŝerca mankiso, dankesprimo por bela vespero kun tiu inter
 
 Antaŭtagmeze mi veturis al Struga por vidi mian komputilon.
 
-La komuniko inter la komputilo kaj mia elektronika skribmaŝino ankoraŭ ne funkciis perfekte. Mi tiucele ankaŭ aĉetis turklingvan tajpradon, ĉar ĝi enhavas la supersignon ’ ˘ ’; cetere ne memstaran, sed super la litero ’g’; se oni forfajlas la bazan literon, restas la bezonata supersigno por miaj espe-rantlingvaj tekstoj …
+La komuniko inter la komputilo kaj mia elektronika skribmaŝino ankoraŭ ne funkciis perfekte. Mi tiucele ankaŭ aĉetis turklingvan tajpradon, ĉar ĝi enhavas la supersignon ’ Ĥ ’; cetere ne memstaran, sed super la litero ’g’; se oni forfajlas la bazan literon, restas la bezonata supersigno por miaj espe-rantlingvaj tekstoj …
 
 Posttagmeze mi forveturis hejmen al Prevalje. La familio
 
@@ -1550,7 +1534,7 @@ Laŭ li niaj sciencoj progresas en senĉesa farado kaj korektado de eraroj. Homa
 
 Laŭ Popper oni ne akiras la scion ĉiam dekomence; la ĝermoj de la scio estas al ni jam ennaskiĝintaj.
 
-Oni ankaŭ ne ricevas informojn pasive, simple malfermante siajn sensojn, sed pli laŭ la maniero de vespertoj, kiuj emitas al la ĉirkaŭo ultrasonerojn; kaptante e˛on ili nur ”vidas”
+Oni ankaŭ ne ricevas informojn pasive, simple malfermante siajn sensojn, sed pli laŭ la maniero de vespertoj, kiuj emitas al la ĉirkaŭo ultrasonerojn; kaptante eĥon ili nur ”vidas”
 
 objektojn.
 
@@ -1703,7 +1687,7 @@ kaj kun kapelano de Slovenj Gradec mi en eta ’popola’ Fiat 750 suprenveturis
 
 La legaĵo pri la patriarko Abrahamo, kiu supreniris la monton Horeb kaj tie vidis Dion nek en fajro nek en fulmo nek en ŝtormo, sed en flustrado de la malforta vento, tre konvenis al mia vojo. La homaro volas vidi la ĉeeston de Dio en ekster-ordinaraj kaj fortegaj fenomenoj. Kaj preskaŭ ĉiuj neglektas la kampon de delikato kaj afablo, kie Dio multe pli evidentas.
 
-En la benkoj sidis simplaj kampulaj kaptukoj kaj deĉapelitaj kalvaĵoj kaj grizharaĵoj. Iliaj preĝaj respondoj estis samaj kiel en pariza Noterdamo aŭ katedralo de Kolonjo. La katolika eklezio faras el tiuj simplaj homoj civitanojn de la tuta mondo. Post la ceremonio Johano kaj mi promenis ĝis la tombo de la iom forgesita slovena verkisto Franc Ksaver Meôko (1874-1964). Li deĵoris en multaj lokoj de Karintio kaj estis persekutita fare de kontraŭslovenaj aktivistoj dum la aŭstro-hungara imperio kaj speciale eĉ de la nazioj. Post la dua mondmilito li administris la paro˛on de Sele kaj ĉi tie en la edena ĉirkaŭaĵo kaj trankvilo li verkis sian lirikecan prozon.
+En la benkoj sidis simplaj kampulaj kaptukoj kaj deĉapelitaj kalvaĵoj kaj grizharaĵoj. Iliaj preĝaj respondoj estis samaj kiel en pariza Noterdamo aŭ katedralo de Kolonjo. La katolika eklezio faras el tiuj simplaj homoj civitanojn de la tuta mondo. Post la ceremonio Johano kaj mi promenis ĝis la tombo de la iom forgesita slovena verkisto Franc Ksaver Meŝko (1874-1964). Li deĵoris en multaj lokoj de Karintio kaj estis persekutita fare de kontraŭslovenaj aktivistoj dum la aŭstro-hungara imperio kaj speciale eĉ de la nazioj. Post la dua mondmilito li administris la paroĥon de Sele kaj ĉi tie en la edena ĉirkaŭaĵo kaj trankvilo li verkis sian lirikecan prozon.
 
 Sur la ligna krucifikso sur lia tombo estas tabuleto, sur kiu tekstas:
 
@@ -1717,12 +1701,12 @@ Sur la ligna krucifikso sur lia tombo estas tabuleto, sur kiu tekstas:
 
 *Ovene roòa, sveti kriò ostane, *
 
-*na svetu mine vse, ostane duôa, *
+*na svetu mine vse, ostane duŝa, *
 
 
 *otroci, le mnogokrat molite zame, *
 
-*ko grob preraste òe zelena ruôa. *
+*ko grob preraste òe zelena ruŝa. *
 
 En provizora traduko tio signifas jenon:
 
@@ -1976,7 +1960,7 @@ D-ro Dvorak telefonis el Ulmo. Nia sankta eklezio ĵetas lin el la ofico, ĉar t
 
 Kiamaniere helpi al li? Restas mia foje sola helpaparato:
 
-rozario kun siaj globaj nukleoj, kiuj en la manoj de malpotenca kredanto foje komencas evolui fortegan nuklean energion de transcenda speco … Tamen mi provos telefoni al slovena eksministro pri kulturo, ke li laŭ sia trovo kaj povo interve-nu por la malfeliĉa intelektulo, kiu doktoriĝis en Prago pri ĉeąj lingvo kaj beletro, sed ne estis inda fariĝi en propra universitato en Labako eĉ adjunkto en la slavistika kaj boęmistika fako …
+rozario kun siaj globaj nukleoj, kiuj en la manoj de malpotenca kredanto foje komencas evolui fortegan nuklean energion de transcenda speco … Tamen mi provos telefoni al slovena eksministro pri kulturo, ke li laŭ sia trovo kaj povo interve-nu por la malfeliĉa intelektulo, kiu doktoriĝis en Prago pri ĉeĥj lingvo kaj beletro, sed ne estis inda fariĝi en propra universitato en Labako eĉ adjunkto en la slavistika kaj boĥmistika fako …
 
 ***19-an de ***
 
@@ -2013,7 +1997,7 @@ Vespere mi prenis la kapon de mia edzino en ambaŭ manojn kaj kisis ŝin kiel de
 
 edzino, sed io tia ŝajne okazas.
 
-ĉirkaŭ la kamparana domo, kie mi travivis mian infanaĝon, ludas nun niaj malgrandaj knaboj Simĉjo kaj Peĉjo. Mateo kolektas uzitan paperon por ion salajri, Helena legas la romanon *Egiptano Sinuę* de la eminenta finna verkisto Mika Waltari. Kaj mi kaŝe amindumas kun mia propra edzino, al
+ĉirkaŭ la kamparana domo, kie mi travivis mian infanaĝon, ludas nun niaj malgrandaj knaboj Simĉjo kaj Peĉjo. Mateo kolektas uzitan paperon por ion salajri, Helena legas la romanon *Egiptano Sinuĥ* de la eminenta finna verkisto Mika Waltari. Kaj mi kaŝe amindumas kun mia propra edzino, al
 
 kiu la jaroj kaj suferoj surmetis specialan ĉarmon kaj belecon.
 
@@ -2024,7 +2008,7 @@ da feliĉo apartenas al la vivanta homa estaĵo, ĉu ĝi ne enkondukas novan, pl
 
 ***23-an de ***
 
-La Slovaka-aŭstra filmo *Die tausendjährige Biene* (La miljara abelo) de la reĝisoro Juraj Jakubisko laŭ la romano de la sol-vaka aŭtoro Peter Jaroô belege prezentis la finon de la pasinta jarcento kaj la finan ĉapitron de la duobla monarkio. Kvankam la politiko de la imperia registaro enhavis multajn mal-raciajn elementojn, tio estis nenio kompare al la teruro, kiun alportis la faŝisma kaj poste komunisma epoko.
+La Slovaka-aŭstra filmo *Die tausendjährige Biene* (La miljara abelo) de la reĝisoro Juraj Jakubisko laŭ la romano de la sol-vaka aŭtoro Peter Jaroŝ belege prezentis la finon de la pasinta jarcento kaj la finan ĉapitron de la duobla monarkio. Kvankam la politiko de la imperia registaro enhavis multajn mal-raciajn elementojn, tio estis nenio kompare al la teruro, kiun alportis la faŝisma kaj poste komunisma epoko.
 
 ***24-an de ***
 
@@ -2163,7 +2147,7 @@ La unuan prelegon dum nia slovena simpozio Draga faris
 
 d-ro Rudolph M. Sussel sub la titolo God bless Slovenia!
 
-La preleganto estas redaktoro de slovene kaj angle redaktita gazeto en Klevelando en Usono: *Ameriôka domovina*. Li prezentis la situacion de la slovenaj elmigrintoj en Usono post tri generacioj. Li, kvankam ano de la jam tria en Usono naskiĝinta generacio, surprize por ni, parolis perfektan slovenan lingvon.
+La preleganto estas redaktoro de slovene kaj angle redaktita gazeto en Klevelando en Usono: *Ameriŝka domovina*. Li prezentis la situacion de la slovenaj elmigrintoj en Usono post tri generacioj. Li, kvankam ano de la jam tria en Usono naskiĝinta generacio, surprize por ni, parolis perfektan slovenan lingvon.
 
 Imponis lia — amerike tipa — estimo de faktoj, de realo. Li klare diris, ke li mem unue estas Amerikano kaj nur en dua vico ido de slovena popolo. Nature, ke miaj al tia sinteno ne
 
@@ -2186,7 +2170,7 @@ La bongusta tagmanĝo okazis por nia rondo ĉe Rebula.
 
 Gulaŝo kun pastaĵo, salato, deserto, glaciaĵo, kavo, vino, interparolo de teologio ĝis satanologio, kies specialisto pli kaj pli fariĝas Aloizo … ĉeestis ankaŭ la simpatia preleganto d-ro Fink el Bonaero. Kvankam naskiĝinta en Argentino kaj fininta tieajn lernejojn kaj studadon, lia slovena lingvo estas komplete ĝusta kaj se ajna spuro de fremda akcento.
 
-Je la 16-a horo komenciĝis lia ’danĝera’ prelego sub la titolo: Kun la poeto Preôeren sub la (steloj de la) suda kruco.
+Je la 16-a horo komenciĝis lia ’danĝera’ prelego sub la titolo: Kun la poeto Preŝeren sub la (steloj de la) suda kruco.
 
 Kulturo, eĉ certa poezio en liaj prelegaj frazoj — bonega, unuaranga produkto. Politiko, filozofio kaj teologio tamen amatoreca, kvankam la aŭtoro prelegas internacian juron en sia universitato en Bonaero.
 
@@ -2224,7 +2208,7 @@ ekzistas ia minimuma ebleco, ke iam iu frenezulo resaniĝus kaj post certa tempo
 
 Kvankam mi diskutis kun Andreo ĝis la 2-ahoro, mi ĝustatempe leviĝis por partopreni diservon kaj mi eĉ vekis Andreon.
 
-Post la matenmanĝa kafo en la hoteleto, en kiu ni tranoktis, mi tuj troviĝis en la prelega salono, kie okazis ankaŭ la meso. Kuncelebris tri sacerdotoj: la ĉefa celebranto estis d-ro J. Zdeôar el Munkeno, kie li pastras inter slovenaj elmigrintoj en Bavario.
+Post la matenmanĝa kafo en la hoteleto, en kiu ni tranoktis, mi tuj troviĝis en la prelega salono, kie okazis ankaŭ la meso. Kuncelebris tri sacerdotoj: la ĉefa celebranto estis d-ro J. Zdeŝar el Munkeno, kie li pastras inter slovenaj elmigrintoj en Bavario.
 
 Estis iel kortuŝa situacio. En la unua vico sidis dum la liturgio kune: la iama komunista komisaro de partizana brigado
 
@@ -2237,7 +2221,7 @@ dum la tuta tempo formis amikan paron, al kiu neniam mankis interesa komunika te
 
 La prelego post la diservo vekis grandan intereson. D-ro
 
-Bruno Koroôak, franciskana patro kaj teologia profesoro de Urbaniana kaj Antonianum el Romo, prelegis pri eskatologiaj demandoj. Li diris multon surprize novan, inter alie ankaŭ, ke la opinio pri la eterna daŭro de la infero estas laŭ Sankta skribo senbaza.
+Bruno Koroŝak, franciskana patro kaj teologia profesoro de Urbaniana kaj Antonianum el Romo, prelegis pri eskatologiaj demandoj. Li diris multon surprize novan, inter alie ankaŭ, ke la opinio pri la eterna daŭro de la infero estas laŭ Sankta skribo senbaza.
 
 Li starigis tezon, ke homa ’mio’ tuj post la morto venas
 
@@ -2336,7 +2320,7 @@ Kaj en la sama tempero la sovetia ministro pri eksteraj aferoj ŝevardnadze kont
 
 En la hodiaŭa poŝtaĵo amika letero de mia nova fratino el
 
-Francio. ŝi invitas min helpi en sia lukto kontraŭ la sennaciismo en Francio. ŝi ankaŭ promesas kontribui al nia revuo *Celovôki Zvon*: kulturajn interesaĵojn el Ukrajnio.
+Francio. ŝi invitas min helpi en sia lukto kontraŭ la sennaciismo en Francio. ŝi ankaŭ promesas kontribui al nia revuo *Celovŝki Zvon*: kulturajn interesaĵojn el Ukrajnio.
 
 Posttagmeze venis ĵurnalisto de ORF Karintio, por intervjui min, okaze de centjariĝo de Esperanto por la germanlingva programo. Estis juna viro, scianta ĝuste nenion pri la temo. Denove montriĝis, ke nula scio pli bonas ol iometa supraĵa kono. La portantoj de plej stultaj antaŭjuĝoj kontraŭ Esperanto estas kutime la kvinlecionuloj. Li starigis simplajn demandojn kaj ankaŭ mi respondis tre simple. Ne nur el la
 
@@ -2414,7 +2398,7 @@ Lapenna — kiu tiom pli ĝenas, kiom pli oni admiras la scion kaj civilan kura�
 
 ***Vendredo, 25-an de ***
 
-Jam antaŭtagmeze venis Marteno el Podkloôter. Apud kelkaj
+Jam antaŭtagmeze venis Marteno el Podkloŝter. Apud kelkaj
 
 kutimaj presaĵoj li alportis iom da ĉagreno je mia konto. En lia fervojista grupo oni volis organizi novan esperantokurson.
 
@@ -2532,7 +2516,7 @@ angle, opiniante, ke ĉiuj ŝmprenas, estante kleraj homoj.
 
 Post tri kvar frazoj en preskaŭ primitiva angla, iu elpaŝis kun la peto, ke ŝi preferu paroli germanlingve kun postsekva traduko en la italan.
 
-Post la aliaj ankaŭ mi estis invitita diri salutajn vortojn. Mi dankis elkore al ĉiuj, kiuj jam parolis, ja la ĵus prezentita lingva kaj tradukaąoso konfirmis mian esperantismon pli ol iu
+Post la aliaj ankaŭ mi estis invitita diri salutajn vortojn. Mi dankis elkore al ĉiuj, kiuj jam parolis, ja la ĵus prezentita lingva kaj tradukaĥoso konfirmis mian esperantismon pli ol iu
 
 ajn brila argumento teoria. Mi diris, ke esperantistoj deĵoras en la preteco, ĉiam peri kaj servi al la interkompreno inter diversaj etnoj. La samon mi ripetis en Esperanto, slovena kaj germana lingvoj.
 
@@ -2566,7 +2550,7 @@ peteldiroj, okazintaj en kvin lingvoj, sed ne en la Internacia, mi mian peton si
 
 Kortuŝa estis la ĉiokaza legaĵo antaŭ la evangelio: ĝi tuŝis la fundamentan ŝtonon, kiun la masonistoj demetis kaj rifuzis uzi, sed tamen sur ĝi konstruiĝas la Krista reĝlando. Sen-dube sur la lingva nivelo Esperanto estas tiaspeca neglektita ŝtono …
 
-Dum la tagmanĝo — kiel lerte priservis nin iu pli aĝa viro, kiu verŝajne estis emerita gimnazia profesoro, dediĉanta nun sian tempon al la monaka familio — mi sidis apud du reprezentantoj el Kroatio. La virino, Katica, estas lingva reviziisto kaj redaktoro en la katolika eldonejo Krôĝanska sadaônjost, do mia profesia kolegino. Belvizaĝa virino kun okuloj, kiuj anoncis bonkorecon, havanta humuron. Ni parolis pri la situacio en Kroatio. La viro diris, ke preskaŭ ĉiu Kroato deziras sendependecon de la kroata ŝtato, sed nun tio ne jam estas ebla. Kun la regantaj komunistoj oni devas ludi ruzan ŝak-partion, ĉe kiu la potenculo retenu la impreson, ke li havas perspektivon, kvankam li paŝon post paŝo perdas la figurojn.
+Dum la tagmanĝo — kiel lerte priservis nin iu pli aĝa viro, kiu verŝajne estis emerita gimnazia profesoro, dediĉanta nun sian tempon al la monaka familio — mi sidis apud du reprezentantoj el Kroatio. La virino, Katica, estas lingva reviziisto kaj redaktoro en la katolika eldonejo Krŝĝanska sadaŝnjost, do mia profesia kolegino. Belvizaĝa virino kun okuloj, kiuj anoncis bonkorecon, havanta humuron. Ni parolis pri la situacio en Kroatio. La viro diris, ke preskaŭ ĉiu Kroato deziras sendependecon de la kroata ŝtato, sed nun tio ne jam estas ebla. Kun la regantaj komunistoj oni devas ludi ruzan ŝak-partion, ĉe kiu la potenculo retenu la impreson, ke li havas perspektivon, kvankam li paŝon post paŝo perdas la figurojn.
 
 ***Lundo, 5-an de ***
 
@@ -2623,7 +2607,7 @@ La gvidanto de la tibeta popolo Dalajlamo el sia ekzilo en Bharato vokis sian po
 
 Ion similan baldaŭ bezonos la nacioj en Jugoslavio. Radiostacio ĵus raportas, ke tiu malbonŝanca ŝtato troviĝas sojle de la decida krizo. Generaloj minacas per puĉo, kvazaŭ dekoj da jam okazintaj puĉoj ne montrus klare, ke militistoj ne estas samtempe bonaj juraj, ekonomiaj kaj socialaj administrantoj.
 
-Vespere mi reiris la oficejon por ordigi la korespondencon de *Celovôki Zvon*. Interesaj leteroj de miaj korespondentoj kaj
+Vespere mi reiris la oficejon por ordigi la korespondencon de *Celovŝki Zvon*. Interesaj leteroj de miaj korespondentoj kaj
 
 
 de mi mem jam konsistigus dikan libron, en kiu oni povus re-konstrui parton de la slovena kultura kaj politika epoko en la lastaj kvin jaroj.
@@ -2733,10 +2717,7 @@ En la persa golfo la usona militistaro atakis la persan tero-lean plategon kaj �
 Paveliĝ, kiu, por subteni solidare sian aliancanon Hitler, sam-tiel proklamis militan staton kontraŭ Usono.
 
 
-Nia eldonejo ricevis manuskripton kun jena modesta de-
-
-
-Kiamaniere klarigi al li, ke tio ne sufiĉas eĉ por pozitiva abiturienta ekzameno? Naŭze stulta ambicio de diletantoj!
+Nia eldonejo ricevis manuskripton kun jena modesta deKiamaniere klarigi al li, ke tio ne sufiĉas eĉ por pozitiva abiturienta ekzameno? Naŭze stulta ambicio de diletantoj!
 
 Vespere mi volis demonstri mian komputilon, sed bedaŭrinde mi ankoraŭ ne sufiĉe sciis pri ĝi. Miaj plej multaj ko-mandoj estis responditaj per la surskribo: Bad command or
 
@@ -2761,7 +2742,7 @@ la bonapartisman metodon de ĝia unuigado. Kiam oni akceptos la plurkulturecon k
 
 Malfrue en nokto rondtabla televida diskuto, gvidita de
 
-prof. Lendvai, pri la fenomeno de eŭrokomunismo. La ĉe˛o
+prof. Lendvai, pri la fenomeno de eŭrokomunismo. La ĉeĥo
 
 Pelikan, aŭstria komunisto Wimmer kaj prof. Francois Bondy, bona konanto de la temo.
 
@@ -2940,7 +2921,7 @@ tion faris la slovenaj komunistoj en la jaro 1939 — kaj en tia societo ni sinc
 
 Venis verkisto V. Habjan el Labako. La iama komunisto kaj
 
-partizana komisaro, kiu ĵus verkis biografion pri la slovena episkopo Slomôek … Estas interese aŭdi liajn spritajn ko-mentojn, kiuj ĉefe trafas nin, falsajn kristanojn. Ne malpli bongusta estas lia botelo de blanka vino el slovena Stirio, duklando de niaj vinspecoj.
+partizana komisaro, kiu ĵus verkis biografion pri la slovena episkopo Slomŝek … Estas interese aŭdi liajn spritajn ko-mentojn, kiuj ĉefe trafas nin, falsajn kristanojn. Ne malpli bongusta estas lia botelo de blanka vino el slovena Stirio, duklando de niaj vinspecoj.
 
 F I N O
 
@@ -2953,7 +2934,7 @@ Redakta rimarko
 
 *Vilako* estas Villach/Beljak, urbo en suda Karintio, Aŭstrio *Celeo* estas Celje (iam ankaŭ germane Cilli), urbo en Stirio, Slovenio
 
-*Karintio* estas Kärnten/Koroôka, unu el 9 federaciaj landoj de Aŭstrio, en kiu vivas apud Germanoj ankaŭ ĉ. 50.000
+*Karintio* estas Kärnten/Koroŝka, unu el 9 federaciaj landoj de Aŭstrio, en kiu vivas apud Germanoj ankaŭ ĉ. 50.000
 
 Slovenoj. El ili ĉ. 14.000 sin formale deklaras Slovenoj.
 

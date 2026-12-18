@@ -488,7 +488,7 @@ De kelka tempo en la supra parto de mia vizaĝo, en la du supernazaj, plataj ŝv
 
 ”Hu, kiel solena li estas,” iu interrompis.
 
-”Li parolas kvazaŭ antaŭurba paroęstro,” menciis iu alia. ”Vane, neniam li havis stilon!”
+”Li parolas kvazaŭ antaŭurba paroĥstro,” menciis iu alia. ”Vane, neniam li havis stilon!”
 
 La fingroj de la voĉleganto trakuris la gazet tabulon.
 
@@ -499,7 +499,7 @@ La fingroj de la voĉleganto trakuris la gazet tabulon.
 Mi ne povas trovi vortojn por la sentoj tumultantaj en
 
 
-mia animo: mi dezirus, ke per mia animo mi povu rakonti al vi, kian raviĝon mi sentas, ke mi ekposedis ĉi tiun novan absolutan Veron, kiu min surprizas kaj elle-vas el mia propra memo. Nova mondo malfermiĝis an-taŭ mi, — ĉi tiu mondo ne havas limojn kaj barojn: ĝi estas pli alta imperio de la spirito. Centmiloj da impresoj svarmas kaj tumultas en mia ebria cerbo: mia imago pale refalis en la malplenon, tra kies malvasta faŭko mi elleviĝis en la liberon. Komprenu min: pri ĉio mi scias, ankaŭ pri tio, kion ne atingas miaj sensoj. Supren mi turnas la vizaĝon — kaj senlimaj, mole ondantaj ima-goj kovras mian cerbon, ĉar iun senfinan, molan platon mi sentas, en senfina malproksimo. Malsupren mi turnas la kapon: kaj centspecaj impresoj min surprizas, sen ke mi etendus la manon. Mi proksimiĝas al vi: kaj subite fremda frostotremo trakuras mian korpon —: mi vin eksentis ne sensinte. Iuj longaj, etendiĝemaj, flirtantaj aĵoj vi estas; vi kunvolviĝas kaj apartiĝas: mi timas vin. Ebria narkoto min kaptas. Mia cerbo ne plu eltenas la kolosan ąoson de konceptoj kaj impresoj — mi volus krii kaj etendadi la manon. En pli altan, pli vastan sferon de la Ekzisto, ŝajnas, ke mi venis: pli proksimen al la rezide-jo de la senfina Ideo. Nova vivdestino malfermas sin por mi — niaj vojoj ĉi tie disiras. Talp-Uliaj fratoj — mi be-daŭras kaj kompatas vin. Novan, neniam aŭditan, ankoraŭ ne kreitan, nekonatan vorton serĉas mia menso,
+mia animo: mi dezirus, ke per mia animo mi povu rakonti al vi, kian raviĝon mi sentas, ke mi ekposedis ĉi tiun novan absolutan Veron, kiu min surprizas kaj elle-vas el mia propra memo. Nova mondo malfermiĝis an-taŭ mi, — ĉi tiu mondo ne havas limojn kaj barojn: ĝi estas pli alta imperio de la spirito. Centmiloj da impresoj svarmas kaj tumultas en mia ebria cerbo: mia imago pale refalis en la malplenon, tra kies malvasta faŭko mi elleviĝis en la liberon. Komprenu min: pri ĉio mi scias, ankaŭ pri tio, kion ne atingas miaj sensoj. Supren mi turnas la vizaĝon — kaj senlimaj, mole ondantaj ima-goj kovras mian cerbon, ĉar iun senfinan, molan platon mi sentas, en senfina malproksimo. Malsupren mi turnas la kapon: kaj centspecaj impresoj min surprizas, sen ke mi etendus la manon. Mi proksimiĝas al vi: kaj subite fremda frostotremo trakuras mian korpon —: mi vin eksentis ne sensinte. Iuj longaj, etendiĝemaj, flirtantaj aĵoj vi estas; vi kunvolviĝas kaj apartiĝas: mi timas vin. Ebria narkoto min kaptas. Mia cerbo ne plu eltenas la kolosan ĥoson de konceptoj kaj impresoj — mi volus krii kaj etendadi la manon. En pli altan, pli vastan sferon de la Ekzisto, ŝajnas, ke mi venis: pli proksimen al la rezide-jo de la senfina Ideo. Nova vivdestino malfermas sin por mi — niaj vojoj ĉi tie disiras. Talp-Uliaj fratoj — mi be-daŭras kaj kompatas vin. Novan, neniam aŭditan, ankoraŭ ne kreitan, nekonatan vorton serĉas mia menso,
 
 
 per kiu mi esprimu mian kompaton kaj feliĉon, adiaŭe, antaŭ ol anime mi forirus de vi. Mi elkuros en la liberon
@@ -514,7 +514,7 @@ La voĉleganto eksilentis kaj metis la tabulojn de la
 
 Subite estiĝis silento; eĉ ne unu voĉon oni povis aŭdi ĉirkaŭ la ”malglata tablo”; nur la signal-harpoj muĝis, kun surda, susuranta muĝo, ki el tiuj rondaj konkoj, kiuj kroĉiĝas sur la bordo de la sal-odora maro al la ŝuoj de la Talp-Ulianoj.
 
-”Lumo . . .” iu ekparolis poste acide kaj sen kuraĝo, kvazaŭ malfrua, malbonhumora e˛o.
+”Lumo . . .” iu ekparolis poste acide kaj sen kuraĝo, kvazaŭ malfrua, malbonhumora eĥo.
 
 Je ĉi tiu vorto ĉiu revekiĝis el tiu stranga, fremda sento, kiun faris la efiko de la kurioza artikoleto. Ili ekmoviĝis. Sinfon faris rapidan kaj koleran mangeston: la universitata profesoro malagrable ekridis.
 
@@ -547,10 +547,7 @@ Post ĉi tio oni ja ne povis multe rezoni.
 
 Poste amplene ili flaris kaj palpis unu la alian. Pli da vortoj ne sonis. Nur la verkisto pensis pri Genius kaj konstatis, ke rezulte li estas nedisciplinita frenezulo. La muzikisto meditis pri sia morgaŭa prezentado. La ĵurnalisto pensis pri tio, ke ĉion ĉi oni povus fruktuzi. La ce-teraj klopodis pensi pri tio, pri kio pensis la universitata profesoro, kaj tial ili malŝate ridetis. La universitata profesoro estis tre kontenta pri si kaj pensis pri nenio.
 
-En apogseĝo, ĉe la fino de la tablo, mute kaj senmove sidis inter ili Genius kaj kun man-apogita tempio, kun revema rideto sur la duonfermitaj lipoj, rigardis la Talp-37
-
-
-Ulianojn, kiel ilia plata kaj glata frunto malplene direktiĝas al la fajro de la lucerno brulanta sur la mezo de la tablo.
+En apogseĝo, ĉe la fino de la tablo, mute kaj senmove sidis inter ili Genius kaj kun man-apogita tempio, kun revema rideto sur la duonfermitaj lipoj, rigardis la TalpUlianojn, kiel ilia plata kaj glata frunto malplene direktiĝas al la fajro de la lucerno brulanta sur la mezo de la tablo.
 
 
 Cezaro kaj Abu Kair
@@ -681,13 +678,13 @@ Post ok jaroj, en aŭtuna tago, pro negoca afero mi ĵetiĝis denove en Berlinon
 Nun mi ne plu estas poeto, kaj mi ne povas esprimi la neesprimeblan: per fremdaj kaj malplenaj vortoj mi povas diri nur tiom, ke dum tiuj ĉi tri tagoj, ŝajnas, mi ne vivis en la estanteco, sed en la memoroj de tiuj du jaroj, kies koloron kaj parfumon mi perdis tiel nereporteble, kiel mortinto sian vivon. Kies manon oni detranĉis, tiu pensas eble kun tiel obtuza turmento kaj envio pri tio, ke iam, se oni batis lian manon, ĝi sciis dolori; tiel same mi memoris tiujn ĉagrenojn, kiuj hodiaŭ ne plu estas en mi — kaj pri kiuj nun mi eksciis, ke en ili estas entena-ta ĉio, kio estas en la vivo blindig-brile kaj morte bela, en ili troviĝis tiu pleno de la ekzisto, por kies unu momento
 
 
-pasis miliono da jaroj, por ke klariĝu la senco de malpleno kająoso: la juneco kaj fido je mi mem.
+pasis miliono da jaroj, por ke klariĝu la senco de malpleno kajĥoso: la juneco kaj fido je mi mem.
 
 Tiu ĉagreno ne plu ekzistas, kaj mi, paŝadante sur Friedrichstrasse, pene meditis por reciti en mian memoron almenaŭ tiujn lokojn kaj eventojn en ilia sensignifa realo, al kiuj ĝi plektiĝis. En tiu kafejo mi sidis foje, aten-dante iun . . . tie, sub la ponto mi renkontis Dionizon, post lia sinmortiga provo . . . en tiu poŝtoficejo mi eks-pedigis la plej belajn leterojn, kiujn mi foje nur sciis skribi kaj kiuj perdiĝis. ĉio ĉi estis kune, sed obtuze mi sentis, ke ion, kio estas plej grava, kio kuntenas ĉion, ke ion mi forgesis.
 
 Mi forgesis ĝin, sed ŝajnas, ke la sekreta, pli forta sento kaj volo de mia subkonscia memo klare sciis ĝin. Alie mi ne povas kompreni, kiel mi venis en la proksimon de Lessing-Teatro, kie malantaŭ fenestro de la kafejo en la mallarĝa kaj vulgara strateto subite mi ekvidis Felikson Stahl.
 
-Certe mi senkonscie lin serĉis, kaj tute instinkte, ĉar ja kiel mi estus povinta scii, ke ankaŭ hodiaŭ li sidas ĝuste tie, ĉe la sama tablo, kiel antaŭ ok jaroj, ĉiutage? Kio okazis de post nia disiĝo al Felikso Stahl, tion mi ne sciis kaj eĉ ne povis scii — sed kiomfoje li venis en mian memoron, ĉiam, kvazaŭ memkomprenebla afero, mi decidis en mi, ke Felikso Stahl aŭ ne plu vivas, aŭ se li vivas, li ne vivas la vivon de homoj: eble li estas en frenezulejo, aŭ en monaęjo, aŭ ĵetiĝis tamen en Afrikon, aŭ, kiel mi sciu, li ŝanĝiĝis je birdo, fariĝis vulturo, hieno, krokodilo, apro aŭ kio ajn. Tiun masivan kaj eksplode-man forton de vivo, de malluma, disŝira kaj malespera kaj senkonscia sopiro kaj sindono kaj ekstazo, kiu loĝis en Felikso Stahl, oni ne povis imagi kadrita en la fluon de tempo, tagoj kaj jaroj. Kaj nun, ekvidante lin, mi preferis forgesi, ke ok jaroj pasis de tiam kaj ke ne hieraŭ mi vidis lin laste, ol kredi, ke Felikso Stahl povis tratranĉi la rizmonton de tri mil tagoj kaj tri mil noktoj, ne bruligin-te ĉion ĉirkaŭ si, la tutan mondon, kvazaŭ ardaĵo ĵetita en sekiĝintan arbaron — aŭ, ne dismetiĝinte, ne forva-poriĝinte kiel akvo kaj aero venintaj en faŭkon de vul-kano. Sed jen, Felikso Stahl estis ĉi tie, kaj kun li tiuj du jaroj, la travagitaj noktoj, la frumatenaj promenoj, la longaj silentoj, la senbridaj, nervozaj ridegoj pri imagi-taj figuroj kaj grimacbildoj, kiujn ni desegnis ĉirkaŭ ni en la aeron, en kies eltrovo li estis nelacigebla kaj kiuj tiel svarmis ĉirkaŭ ni, kiel sur mezepokaj gravuraĵoj la inferaj monstroj kaj gnomoj kaj diablidoj.
+Certe mi senkonscie lin serĉis, kaj tute instinkte, ĉar ja kiel mi estus povinta scii, ke ankaŭ hodiaŭ li sidas ĝuste tie, ĉe la sama tablo, kiel antaŭ ok jaroj, ĉiutage? Kio okazis de post nia disiĝo al Felikso Stahl, tion mi ne sciis kaj eĉ ne povis scii — sed kiomfoje li venis en mian memoron, ĉiam, kvazaŭ memkomprenebla afero, mi decidis en mi, ke Felikso Stahl aŭ ne plu vivas, aŭ se li vivas, li ne vivas la vivon de homoj: eble li estas en frenezulejo, aŭ en monaĥjo, aŭ ĵetiĝis tamen en Afrikon, aŭ, kiel mi sciu, li ŝanĝiĝis je birdo, fariĝis vulturo, hieno, krokodilo, apro aŭ kio ajn. Tiun masivan kaj eksplode-man forton de vivo, de malluma, disŝira kaj malespera kaj senkonscia sopiro kaj sindono kaj ekstazo, kiu loĝis en Felikso Stahl, oni ne povis imagi kadrita en la fluon de tempo, tagoj kaj jaroj. Kaj nun, ekvidante lin, mi preferis forgesi, ke ok jaroj pasis de tiam kaj ke ne hieraŭ mi vidis lin laste, ol kredi, ke Felikso Stahl povis tratranĉi la rizmonton de tri mil tagoj kaj tri mil noktoj, ne bruligin-te ĉion ĉirkaŭ si, la tutan mondon, kvazaŭ ardaĵo ĵetita en sekiĝintan arbaron — aŭ, ne dismetiĝinte, ne forva-poriĝinte kiel akvo kaj aero venintaj en faŭkon de vul-kano. Sed jen, Felikso Stahl estis ĉi tie, kaj kun li tiuj du jaroj, la travagitaj noktoj, la frumatenaj promenoj, la longaj silentoj, la senbridaj, nervozaj ridegoj pri imagi-taj figuroj kaj grimacbildoj, kiujn ni desegnis ĉirkaŭ ni en la aeron, en kies eltrovo li estis nelacigebla kaj kiuj tiel svarmis ĉirkaŭ ni, kiel sur mezepokaj gravuraĵoj la inferaj monstroj kaj gnomoj kaj diablidoj.
 
 Ankaŭ lia vizaĝo koloriĝis, kiam mi sidiĝis apud li. Li malmulte ŝanĝiĝis. Li dikiĝis, sed mirige, pro tio nur pli-profundiĝis la malnovaj kaj konataj sulkoj, — fositaj de tiu mania, obstina pasio, pro kiu la vizaĝo de Felikso Stahl kelkfoje kvazaŭ sekiĝis kaj rigidiĝis.
 
@@ -1133,7 +1130,7 @@ Kiam ŝi ŝirmalfermis ĝin, la edzo jam staris en la pordo. La ŝtono, antaŭ o
 
 ĝis ĝi ekfalis.
 
-”Johano . . . vi . . . sed tiel do . . .ą —ą —ą! Nu jen — vi komplotis! Bona ŝerco . . . !"
+”Johano . . . vi . . . sed tiel do . . .ĥ —ĥ —ĥ! Nu jen — vi komplotis! Bona ŝerco . . . !"
 
 Silento.
 

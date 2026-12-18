@@ -97,9 +97,9 @@ Kaj eĉ nun, post dek ses jaroj, kiam la vento plezure portas la revemajn kantoj
 
 i venas el inter la arboj, kaj forŝvebas inter ili. Arbustoj ektremas pro ĝi, ĝi traondas herbojn, kaj profundega silento descendas post ĝi al Brezina.
 
-La koro de la ŝafomastro batas pli forte, li eklevas la kapon. ĉu denove aŭdiĝos la vorto ”Tomaso” per tiu konata, iama voĉo, kiun eble antaŭ dek ses jaroj forkaptis la e˛o de sur tiuj belaj, ruĝaj lipoj, kiujn la vermoj sube, en la nigra tero muelis en cindrokoloran polvon.
+La koro de la ŝafomastro batas pli forte, li eklevas la kapon. ĉu denove aŭdiĝos la vorto ”Tomaso” per tiu konata, iama voĉo, kiun eble antaŭ dek ses jaroj forkaptis la eĥo de sur tiuj belaj, ruĝaj lipoj, kiujn la vermoj sube, en la nigra tero muelis en cindrokoloran polvon.
 
-Kaj dum dek ses jaroj la e˛o de Brezina ĉiam pludo-nis tiun voĉon; arbaro al arbaro, rojo al rojo transŝuŝis
+Kaj dum dek ses jaroj la eĥo de Brezina ĉiam pludo-nis tiun voĉon; arbaro al arbaro, rojo al rojo transŝuŝis
 
 ĝin, kiel nun, kiam ĝi same revenas el sia granda rondi-ro en la orelojn de Olej, en la mezon de lia koro…
 

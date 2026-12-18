@@ -160,7 +160,7 @@ Kaj ili estas ruzaj: se ili pensas, ke ili ricevos ian ĝenon, ili sendas delega
 
 ”Ha! ĉiuj vivas en Londono, aŭ en Parizo, aŭ en Novjorko,” — diris la junulo, kvazaŭ tio estus argumento.
 
-Kaj lia malcerta kaj speciala entuziasmo pri la neko-nataj indianoj trovis profundan ree˛on en la koro de la virino. ŝi estis subjugita de stulta romantikismo pli nere-aleca ol tiu de knabino. ŝi sentis, ke estas ŝia sorto vagadi en la sekretajn rifuĝejojn de tiuj montaraj indianoj, misteraj kaj mirindaj.
+Kaj lia malcerta kaj speciala entuziasmo pri la neko-nataj indianoj trovis profundan reeĥon en la koro de la virino. ŝi estis subjugita de stulta romantikismo pli nere-aleca ol tiu de knabino. ŝi sentis, ke estas ŝia sorto vagadi en la sekretajn rifuĝejojn de tiuj montaraj indianoj, misteraj kaj mirindaj.
 
 ŝi kaŝis sian sekreton. La junulo estis forironta kaj ŝia edzo kuniris ĝis Torreon pro komercaj kaŭzoj: li fores-tos dum kelkaj tagoj. Sed antaŭ la foriro ŝi paroligis la edzon pri la indianoj, pri la vagantaj triboj, kiuj similis al la navajoj ankoraŭ libere vagantaj: pri la jakioj de Sonora; kaj pri la diversaj grupoj en la valoj de la ŝtato de Chihuahua.
 
@@ -178,11 +178,9 @@ Malgraŭ tio ke Lederman parolis tiel senrespekte, estis evidente, ke li sentis 
 ŝi tamen havis sian ĉevalon kaj ŝi revis, ke ŝi estas libera, kiel ŝi estis kiel junulino, inter la kaliforniaj montetoj.
 
 
-ŝia filino, naŭjara, troviĝis nun en malgranda mona˛-
+ŝia filino, naŭjara, troviĝis nun en malgranda monaĥinejo en la hispana minista urbeto duonmalplena, kvin mejlojn for.
 
-inejo en la hispana minista urbeto duonmalplena, kvin mejlojn for.
-
-”Manuel,” la virino diris al la servisto, ”mi iras per ĉevalo al la mona˛inejo por viziti Margaritan kaj porti al ŝi kelkajn objektojn. Eble mi restos dum la nokto en la mona˛inejo. Atentu pri Freddy kaj ke ĉio estas en ordo ĝis mia reveno.”
+”Manuel,” la virino diris al la servisto, ”mi iras per ĉevalo al la monaĥinejo por viziti Margaritan kaj porti al ŝi kelkajn objektojn. Eble mi restos dum la nokto en la monaĥinejo. Atentu pri Freddy kaj ke ĉio estas en ordo ĝis mia reveno.”
 
 ”ĉu mi venu kun vi, per la ĉevalo de la mastro, ĉu eble Juan?” la servisto demandis.
 
@@ -1185,14 +1183,14 @@ Malproksime la trahakaĵon trais malalta fervoja digo, sur kiu promenis garda so
 
 —Mi ne esperis vin renkonti ĉi tie, — diris Sofio Petrovna, rigardante teren, kaj tuŝante per ombrela pinto terkuŝantajn foliojn, — kaj nun mi estas ĝoja, ke ni renkontiĝis. Mi bezonas paroli kun vi serioze kaj definitive.
 
-Mi petas vin, Johano Miąjloviĉ, se vi efektive ŝatas kaj estimas min, ĉesu viajn persekutojn! Vi iras post mi kiel ombro, ĉiam rigardas min malbonolkule, parolas pri
+Mi petas vin, Johano Miĥjloviĉ, se vi efektive ŝatas kaj estimas min, ĉesu viajn persekutojn! Vi iras post mi kiel ombro, ĉiam rigardas min malbonolkule, parolas pri
 
 
 amo, skribas strangajn leterojn kaj … kaj mi ne scias, kiam tio ĉi finiĝos! Nu, ĉu ĝi estas necesa, mia dio?
 
 Iljin silentis, Sofio Petrovna iris kelkajn paŝojn kaj daŭrigis:
 
-—Kaj tia forta ŝanĝo okazis dum du-tri semajnoj, post kvinjara konateco. Tio ĉi sajnas al mi stranga, Johano Miąjloviĉ.
+—Kaj tia forta ŝanĝo okazis dum du-tri semajnoj, post kvinjara konateco. Tio ĉi sajnas al mi stranga, Johano Miĥjloviĉ.
 
 Sofio Petrovna deflanke ekrigardis la najbaron. Li atente, fermetante la okulojn, rigardis la lanugsimilajn nubojn. La esprimo de lia vizaĝo estis nekontenta, kapri-ca kaj distrita, kiel ĉe homo, kiu suferas kaj samtempe estas devigata aŭskulti bagatelon.
 
@@ -1204,7 +1202,7 @@ Iljin nekontente ekĝemetis kaj diris:
 
 —Jes, jes … Mi amas la edzon, estimas kaj certe ŝatas la trankvilecon de la familio. Mi pli volonte dezirus esti mortigita, ol kaŭzi malfeliĉon al Andreo kaj al lia filino
 
-… Kaj mi petas vin, Johano Miąjloviĉ, lasu min trankvila. Ni estu, kiel antaŭe, bonaj amikoj, kaj la ĝemetojn,
+… Kaj mi petas vin, Johano Miĥjloviĉ, lasu min trankvila. Ni estu, kiel antaŭe, bonaj amikoj, kaj la ĝemetojn,
 
 
 kiuj ne konvenas al vi, lasu. Nu, estas decidite kaj finite! Neniun vorton plu pri tio ĉi. Ni parolu pri alio.
@@ -1468,7 +1466,7 @@ Tio ĉi estis ŝia lasta espero. Ne ricevinte respondon, ŝi eliris. Estis venta
 
 ŝi sufokiĝis, ruĝiĝis pro honto, ne sentis siajn piedojn, sed tio, kio ŝin puŝis antaŭen, estis pli forta ol ŝia honto, ol prudento, ol timo …
 
-Anton ĉe˛ov
+Anton ĉeĥov
 
 M. Novodereĵkin
 

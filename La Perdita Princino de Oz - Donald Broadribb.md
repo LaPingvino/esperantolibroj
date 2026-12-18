@@ -41,10 +41,7 @@ por evoluigi la imagadon de infanoj. Mi kredas tion.
 
 Inter la leteroj kiujn mi ricevas de infanoj estas
 
-multaj kun sugestoj pri “kion priverki en la sekva Oz-
-
-
-Libro”. Kelkaj el la proponataj ideoj estas interesegaj,
+multaj kun sugestoj pri “kion priverki en la sekva OzLibro”. Kelkaj el la proponataj ideoj estas interesegaj,
 
 aliaj estas tro ekstravagancaj por konsidero-eĉ en
 
@@ -103,9 +100,7 @@ en KALIFORNIO,
 
 2 La Problemoj de Glinda la Bona . . .30
 
-3 Rabo Trafas Kuknjon la Kuketo-
-
-Kuiristinon . . . . . . . . . . . . . . . .38
+3 Rabo Trafas Kuknjon la KuketoKuiristinon . . . . . . . . . . . . . . . .38
 
 4 Inter la Palpbrumoj . . . . . . . . . . . . . . . . . . . . . . . . . . . . .57
 
@@ -662,9 +657,7 @@ dum ĉiuj en la kastelo dormadis. Glindan tio ŝokis
 
 kaj ĉagrenis. Kiu farus tian fian aŭdacan agon? Kaj
 
-kiu volus forpreni de ŝi ŝian Grandan Arkivo-
-
-Libron?
+kiu volus forpreni de ŝi ŝian Grandan ArkivoLibron?
 
 La Sorĉistino pensmeditadis dum iom da tempo,
 
@@ -838,9 +831,7 @@ vojetoj kunligantaj la domojn.
 
 Tie, dum la mateno kiam Ozma tiom strange
 
-malaperis de la Smeralda Urbo, Kuknjo la Kuketo-
-
-Kuiristino trovis ke ŝia diamantornamita ora telerlavujo estis ŝtelita, kaj ŝi tiom alarmis pro la perdo kaj
+malaperis de la Smeralda Urbo, Kuknjo la KuketoKuiristino trovis ke ŝia diamantornamita ora telerlavujo estis ŝtelita, kaj ŝi tiom alarmis pro la perdo kaj
 
 kriis kaj lamentis tiom laŭte ke multaj Jipoj grupiĝis
 
@@ -1087,9 +1078,7 @@ respondi al la virino sen perfidi sin.
 
 nenio iam ŝteliĝis en la Lando de la Jipoj.”
 
-“Ni jam scias tion,” respondis Kuknjo la Kuketo-
-
-Kuiristino, senpacience.
+“Ni jam scias tion,” respondis Kuknjo la KuketoKuiristino, senpacience.
 
 “Sekve,” pludiris la Ranulo, “ĉi tiu ŝtelo fariĝas tre
 
@@ -1267,9 +1256,7 @@ ke aliaj vidu liajn belegajn vestaĵojn kaj aŭskultu
 
 liajn solenajn parolojn, kaj jen kialo foriri de la
 
-Lando de la Jipoj. Do li diris al Kuknjo la Kuketo-
-
-Kuiristino:
+Lando de la Jipoj. Do li diris al Kuknjo la KuketoKuiristino:
 
 “*Mi* akompanos vin, estimata virino,” kio multe
 
@@ -1283,9 +1270,7 @@ la veturon, pluraj Jipoj kiuj estis junaj kaj kuraĝaj tuj
 
 decidis kuniri; do la sekvan matenon post la
 
-matenmanĝo la Ranulo kaj Kuknjo la Kuketo-
-
-Kuiristino kaj naŭ el la Jipoj komencis gliti
+matenmanĝo la Ranulo kaj Kuknjo la KuketoKuiristino kaj naŭ el la Jipoj komencis gliti
 
 malsupren sur la flanko de la monto. La dornarbustoj
 
@@ -1461,9 +1446,7 @@ malantaŭaj kruroj li faris grandegan salton.
 
 La Perdita Princino de Oz
 
-Trans la abismon li flugis, kun la Kuketo-
-
-Kuiristino sur sia dorso, kaj li tiom forte saltis—por
+Trans la abismon li flugis, kun la KuketoKuiristino sur sia dorso, kaj li tiom forte saltis—por
 
 certigi ke li ne enfalos—ke li flugis trans multajn
 
@@ -1491,9 +1474,7 @@ kiun mi povas aldoni al la longa listo de agoj kiujn
 
 mi povas fari.”
 
-“Certe vi bonege ransaltas,” diris la Kuketo-
-
-Kuiristino, admire; “sed, kiel vi diris, vi estas
+“Certe vi bonege ransaltas,” diris la KuketoKuiristino, admire; “sed, kiel vi diris, vi estas
 
 multmaniere miriga. Se ni renkontos homojn ĉi tie
 
@@ -1736,9 +1717,7 @@ potenca ol ia Sorĉisto. Dependu de *mi*. Se via
 
 telerlavujo estas ie en la mondo mi nepre trovos ĝin.”
 
-“Se ne, mia koro rompiĝos,” deklaris la Kuketo-
-
-Kuiristino lamentovoĉe.
+“Se ne, mia koro rompiĝos,” deklaris la KuketoKuiristino lamentovoĉe.
 
 Dum kelka tempo la Ranulo plumarŝadis silente.
 
@@ -1983,9 +1962,7 @@ mistero povus ekzisti?
 
 “Ozma ne forirus volonte, sen sciigi tion al ni,”
 
-deklaris Doroteo; “kaj ŝi ne ŝtelus la Grandan Arkivo-
-
-Libron de Glinda, nek la magion de la Sorĉisto, ĉar
+deklaris Doroteo; “kaj ŝi ne ŝtelus la Grandan ArkivoLibron de Glinda, nek la magion de la Sorĉisto, ĉar
 
 ŝi povus havi ilin kiam ajn, nur per peto. Mi certas
 
@@ -3264,12 +3241,9 @@ Miksĉifonan Knabinon.”
 
 “*Mi* revidos ŝin,” deklaris la Vuzo. “Ĉifoneroj estas
 
-malnova amiko mia kaj, se vere ekzistas Kardo-
-
-
 Ĉapitro Sep
 
-manĝantoj kaj Gigantoj preter tiuj turboj, ŝi bezonos
+malnova amiko mia kaj, se vere ekzistas Kardomanĝantoj kaj Gigantoj preter tiuj turboj, ŝi bezonos
 
 protektanton. Do, ĝis!”
 
@@ -4640,17 +4614,13 @@ venis.
 
 Ĉapitro Naŭ
 
-alvenigu mian drakoĉaron,” diris la Alta Koko-
-
-Lorum. “Kiam ajn mi faras ordonon ĝi estas muzika,
+alvenigu mian drakoĉaron,” diris la Alta KokoLorum. “Kiam ajn mi faras ordonon ĝi estas muzika,
 
 ĉar tio estas multe pli agrabla maniero ordoni al
 
 servistoj ol per malvarmaj, severaj vortoj.”
 
-“Ĉu tiu via drako mordas?” demandis Buton-
-
-Brilo.
+“Ĉu tiu via drako mordas?” demandis ButonBrilo.
 
 “Jadi, ne! Ĉu vi kredas ke mi riskus la sekurecon
 
@@ -4688,9 +4658,7 @@ aŭtomobilo kaj kiu faras muĝan sonon dum ĝi
 
 malrapide proksimiĝas.
 
-Kiam ĝi haltis antaŭ la domo de la Alta Koko-
-
-Lorum Toto bojis kolere kontraŭ la sternita besto, sed
+Kiam ĝi haltis antaŭ la domo de la Alta KokoLorum Toto bojis kolere kontraŭ la sternita besto, sed
 
 eĉ malgranda Trot povis vidi ke la drako ne vivas.
 
@@ -4872,9 +4840,7 @@ mondon.”
 
 “Ĉiuj kune?” demandis Buton-Brilo miroplene.
 
-“Ĉiu individuo povus fari tion,” diris la Alta Koko-
-
-Lorum.
+“Ĉiu individuo povus fari tion,” diris la Alta KokoLorum.
 
 “Ĉu vi aŭdis pri magiistoj inter ili?” demandis la
 
@@ -6226,9 +6192,7 @@ per unu kruro li levis lin en la aeron kaj ĵetis lin
 
 kapantaŭen tra malferman fenestron.
 
-“Nun, diru al mi,” li diris, turnante sin al Buton-
-
-Brilo, “ĉu via viro en Filadelfio povus diserigi
+“Nun, diru al mi,” li diris, turnante sin al ButonBrilo, “ĉu via viro en Filadelfio povus diserigi
 
 marmoron per siaj fingroj?”
 
@@ -6293,9 +6257,7 @@ apogis sin per la urba muro li kolapsigis ĝin kaj ni
 
 devis rekonstrui ĝin.”
 
-“Kiu estas la Ŝufaristo Ugu?” demandis Buton-
-
-Brilo scivole, ĉar li nun memoris ke la birdo kaj la
+“Kiu estas la Ŝufaristo Ugu?” demandis ButonBrilo scivole, ĉar li nun memoris ke la birdo kaj la
 
 kuniklo pretendis ke la Ŝufaristo Ugu sorĉigis la
 
@@ -6472,9 +6434,7 @@ ni nenion aŭdis
 
 pri la Ranulo kaj
 
-Kuknjo la Kuketo-
-
-Kuiristino, kiuj forlasis la Landon de la Jipoj por serĉi
+Kuknjo la KuketoKuiristino, kiuj forlasis la Landon de la Jipoj por serĉi
 
 la diamantornamitan oran telerlavujon kiu estis
 
@@ -6909,9 +6869,7 @@ estas sur alta monto sudoriente de via lando.”
 
 “Mi ne scias kio li estas, sed li estas tre rimarkinda
 
-kaj multe edukita ulo,” respondis la Kuketo-
-
-Kuiristino. “Li loĝas de multaj jaroj inter la Jipoj, kiuj
+kaj multe edukita ulo,” respondis la KuketoKuiristino. “Li loĝas de multaj jaroj inter la Jipoj, kiuj
 
 trovas lin tiom saĝa kaj inteligenta ke ili ĉiam
 
@@ -6962,9 +6920,7 @@ manĝis. Kiam ili finis ŝi diris:
 
 “Kien vi nun iros?”
 
-“Ni ankoraŭ ne decidis,” respondis la Kuketo-
-
-Kuiristino.
+“Ni ankoraŭ ne decidis,” respondis la KuketoKuiristino.
 
 “Nia plano,” klarigis la Ranulo, laŭ sia pompa
 
@@ -7498,9 +7454,7 @@ poppafilojn kaj aliaj longajn lancojn sur kies teniloj
 
 gajkoloraj rubandoj estis ligitaj. Centoj da ili, entute,
 
-kaj ili rapide cirklumis la Ranulon kaj la Kuketo-
-
-Kuiristinon sed tenis sin iom for kaj lasis grandan
+kaj ili rapide cirklumis la Ranulon kaj la KuketoKuiristinon sed tenis sin iom for kaj lasis grandan
 
 liberan spacon en kiu la kaptitoj povis stari.
 
@@ -7904,9 +7858,7 @@ La Ranulon multe malkvietigis la bildo de la
 
 magiisto plenigis ŝian akompananton per duboj. Sed
 
-li ne volis rompi sian promeson helpi la Kuketo-
-
-Kuiristinon kaj forte ĝeminte pro rezignacio li
+li ne volis rompi sian promeson helpi la KuketoKuiristinon kaj forte ĝeminte pro rezignacio li
 
 demandis al la Reĝo:
 
@@ -8018,12 +7970,9 @@ forestos. Se iu el vi miskondutos, mi sendos lin al iu
 
 knabino aŭ knabo en Usono kiel ludilon.”
 
-Tiu terura minaco solenaspektigis ĉiujn ludil-
-
-
 Ĉapitro Dek Ses
 
-ursojn. Ili certigis al la Reĝo, per ĥoro de muĝoj, ke
+Tiu terura minaco solenaspektigis ĉiujn ludilursojn. Ili certigis al la Reĝo, per ĥoro de muĝoj, ke
 
 ili bone kondutos. Do la granda Lavenda Urso prenis
 
@@ -8320,9 +8269,7 @@ Ranulo, kaj li transgrimpis la monteton por trovi
 
 Kuknjon kaj la ludilursojn. La Miksĉifona Knabino
 
-akompanis lin kaj kiam ili atingis la Kuketo-
-
-Kuiristinon kaj la Lavendan Urson kaj la Palruĝan
+akompanis lin kaj kiam ili atingis la KuketoKuiristinon kaj la Lavendan Urson kaj la Palruĝan
 
 Urson estis malfacile scii kiu el la grupo estis plej
 
@@ -8586,9 +8533,7 @@ antaŭ ol tro proksimiĝi al lia kastelo.”
 
 “Ĉu la Malgranda Palruĝa Urso povus informi
 
-nin pri kion li faris je Ozma?” demandis Buton-
-
-Brilo.
+nin pri kion li faris je Ozma?” demandis ButonBrilo.
 
 “Certe,” respondis la Lavenda Urso; “mi demandos
 
@@ -9242,12 +9187,9 @@ da maltrankvilo al siaj amikoj ne estas havinda. *Mi*
 
 neniam perdiĝas.”
 
-“Se vi perdiĝus,” diris Toto, “neniu maltrankvil-
-
-
 Ĉapitro Dudek
 
-iĝus. Mi opinias ke Buton-Brilo estas tre bonfortuna
+“Se vi perdiĝus,” diris Toto, “neniu maltrankviliĝus. Mi opinias ke Buton-Brilo estas tre bonfortuna
 
 knabo, ĉar li ĉiam retroviĝas.”
 
@@ -10062,9 +10004,7 @@ Betinjo kaj Trot; Toto konstante sekvis la kalkanojn
 
 de sia malgranda mastrino. Post ili estis la Leono, la
 
-Vuzo kaj la Segĉevalo; poste Kuknjo la Kuketo-
-
-Kuiristino kaj Buton-Brilo; poste la Lavenda Urso
+Vuzo kaj la Segĉevalo; poste Kuknjo la KuketoKuiristino kaj Buton-Brilo; poste la Lavenda Urso
 
 portanta la Palruĝan Urson, kaj fine la Ranulo kaj la
 
@@ -10354,9 +10294,7 @@ piedon per la trunketo de la lustro; la Sorĉisto
 
 grimpis trans lin kaj kuŝis sur la kupolo kun la piedoj
 
-sur la ŝultroj de la Ranulo; sekvis la Kuketo-
-
-Kuiristino; post tio Buton-Brilo grimpis al la ŝultroj
+sur la ŝultroj de la Ranulo; sekvis la KuketoKuiristino; post tio Buton-Brilo grimpis al la ŝultroj
 
 de la virino; sekve Doroteo grimpis, kaj Betinjo kaj
 
@@ -10370,9 +10308,7 @@ sufiĉe por ke Ĉifoneroj tuŝu la bretojn.
 
 vokis la Reĝo de la Ursoj, kaj li komencis grimpadi
 
-la korpojn de la aliaj. Sed kiam li atingis la Kuketo-
-
-Kuiristinon liaj molaj piedoj tiklis ŝian flankon tiel ke
+la korpojn de la aliaj. Sed kiam li atingis la KuketoKuiristinon liaj molaj piedoj tiklis ŝian flankon tiel ke
 
 ŝi torde movetis sin kaj renversis la tutan vicon.
 

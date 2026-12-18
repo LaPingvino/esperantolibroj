@@ -145,7 +145,7 @@ preter Anka kaj Gregorio. Tiam ankaŭ la aliaj tien rigardis; Pjotruĉan, kiu ja
 
 —Tamen oni memoras pri ni. Ekzistas ankoraŭ en ĉi tiu
 
-mondo bonaj Jakutoj! — ekĝemis longharulo, simila al Tunguzo. — Eĉ pri vi, Biterąj, oni ne forgesis … Rigardu, oni sendis al vi ĉemizeton … tute bonan ĉemizeton oni sendis al vi
+mondo bonaj Jakutoj! — ekĝemis longharulo, simila al Tunguzo. — Eĉ pri vi, Biterĥj, oni ne forgesis … Rigardu, oni sendis al vi ĉemizeton … tute bonan ĉemizeton oni sendis al vi
 
 — li aldonis, eltirante el la pakaĵoj malgrandan infanan ĉemizeton kalikotan. Kun bonkora rideto li donis ĝin al la nuda, malgranda knabino, moviĝema kiel simieto.
 
@@ -158,15 +158,15 @@ La virino kolere lin rigardis, deturnis sin, sed ŝi ne ellasis la akiron el sia
 
 II
 
-La ruĝaj briloj de la fajro rampis sur la malalta plafono kaj sur la klinitaj muroj de la jurto, kovritaj per fulgo, ĵetante sur ilin grandegajn monstrajn ombrojn de la figuroj sidan-taj ĉirkaŭ la fajrujo. Oni kuiris la vespermanĝon kaj ĉiuj malsanuloj kolektiĝis por observi ĉi tiun gravan laboron. Eĉ Salban kaj lia edzino Kutuja˛sit — du vivaj, preskaŭ senkarnaj skeletoj — sidis ĉe la kaldronoj, tremante kaj mallaŭte ĝemante, kaj rigardis avide la bolantan akvon.
+La ruĝaj briloj de la fajro rampis sur la malalta plafono kaj sur la klinitaj muroj de la jurto, kovritaj per fulgo, ĵetante sur ilin grandegajn monstrajn ombrojn de la figuroj sidan-taj ĉirkaŭ la fajrujo. Oni kuiris la vespermanĝon kaj ĉiuj malsanuloj kolektiĝis por observi ĉi tiun gravan laboron. Eĉ Salban kaj lia edzino Kutujaĥsit — du vivaj, preskaŭ senkarnaj skeletoj — sidis ĉe la kaldronoj, tremante kaj mallaŭte ĝemante, kaj rigardis avide la bolantan akvon.
 
-—Vi ankoraŭ ne mortis, maljunaj putruloj?… La morto ne povas trovi vin, aŭ vin timas … Vane oni nutras vin, — mokis ilin la altkreska virino, la sama, kiu proprigis al si la ĉemizon de Biterąj.
+—Vi ankoraŭ ne mortis, maljunaj putruloj?… La morto ne povas trovi vin, aŭ vin timas … Vane oni nutras vin, — mokis ilin la altkreska virino, la sama, kiu proprigis al si la ĉemizon de Biterĥj.
 
 —Ne peku, Mergenj, ankaŭ vin ĝi trovos …
 
 —i serĉu! Mi ne timas ĝin! Ne dolĉe estas loĝi ĉi tie kun vi.
 
-—i vin elturmentos, vi sufiĉe suferos … La manoj, piedoj defalos al vi … Vi ĉesos estri … vi humiliĝos, — ekĝemis Kutuja˛sit.
+—i vin elturmentos, vi sufiĉe suferos … La manoj, piedoj defalos al vi … Vi ĉesos estri … vi humiliĝos, — ekĝemis Kutujaĥsit.
 
 —Antaŭe mi mortos, mi ne atendos, — rediris Mergenj.
 
@@ -235,9 +235,9 @@ maljuste agis kontraŭ vi, ke nun vi venĝas vin al ili kaj disportas la infekto
 
 —i jam estas kuirita! Rigardu, ĝi bolas kaj tuj elfluos —
 
-ekkriis Biterąj kaj montris la kaldronojn per la mano. ĉiuj turnis sin tien.
+ekkriis Biterĥj kaj montris la kaldronojn per la mano. ĉiuj turnis sin tien.
 
-Oni elverŝis la ”enhavon” en grandegan lignan pladon, kaj la malsanuloj, sidiĝinte ĉirkaŭ la tablo, komencis vice ĉerpi per kuleroj. Nur Salban kaj Kutuja˛sit manĝis aparte el malgrandaj vazoj, ĉar la komuna nutraĵo estis tro varmega por iliaj vunditaj lipoj kaj la aliaj manĝis tro rapide.
+Oni elverŝis la ”enhavon” en grandegan lignan pladon, kaj la malsanuloj, sidiĝinte ĉirkaŭ la tablo, komencis vice ĉerpi per kuleroj. Nur Salban kaj Kutujaĥsit manĝis aparte el malgrandaj vazoj, ĉar la komuna nutraĵo estis tro varmega por iliaj vunditaj lipoj kaj la aliaj manĝis tro rapide.
 
 —Dio donu sanon al Pjotruĉan, ke li venis … Ree ni mal-satus. Hieraŭ ni manĝis la lastan fiŝon! — diris Fluo, lekante la kuleron.
 
@@ -260,7 +260,7 @@ Ili atente aŭskultis, ĉar ĉio tio estis grava ankaŭ por ili. Poste Anka rako
 
 —Vi aŭdas, Gregorio … La viroj ĉiam kaj ĉie gajnas — eĉ ĉe la lepruloj … Tie ĉi ili ne pagas por la virinoj … — ridis Mergenj.
 
-Anka demande rigardis ŝin, sed Mergenj jam leviĝis por kolekti kaj lavi la vazojn. ŝi maldelikate reprenis la vazon de Biterąj, kiu lekis ĝin avide, kie ajn povis atingi ŝia lango.
+Anka demande rigardis ŝin, sed Mergenj jam leviĝis por kolekti kaj lavi la vazojn. ŝi maldelikate reprenis la vazon de Biterĥj, kiu lekis ĝin avide, kie ajn povis atingi ŝia lango.
 
 —Vi faros truon en la vazo! Donu!… La infano time etendis al ŝi la maldikajn manetojn, kiuj fleksiĝis sub la pezo de la vazo, kaj ŝi kuris al sia protektanto Fluo.
 
@@ -302,7 +302,7 @@ Fluo eksilentis kaj indigne rigardis ŝin.
 
 —Vi estas prava, prava!… Ili estu sanaj. Dio ilin benu, sed ni ankaŭ volas morti liberaj … — ĉiuj konsentis kaj disiris.
 
-Anka malligis sian pakaĵon kaj komencis tondi kaj kudri ion por la edzo. Mergenj ankaŭ kudris ion. La geedzoj Salban ĝemis en silenta angulo, kaj Fluo flikis la retojn ĉe la fajrujo kaj rakontis al Biterąj per raŭka voĉo:
+Anka malligis sian pakaĵon kaj komencis tondi kaj kudri ion por la edzo. Mergenj ankaŭ kudris ion. La geedzoj Salban ĝemis en silenta angulo, kaj Fluo flikis la retojn ĉe la fajrujo kaj rakontis al Biterĥj per raŭka voĉo:
 
 —”Malgranda Dika Maljunulino, kiu posedis kvin bovinojn, eliris matene serĉi la brutojn sur la kampo. Tie ŝi trovis floron kun kvin branĉetoj kaj, rompinte neniun, ŝi alportis ĝin hejmen, metis sur la kusenon kaj zorge kovris. Poste ŝi sidiĝis por melki la bovinojn. Subite … eksonoris sonoriletoj, la tondilo falis teren. La maljunulino ektremis, la lakto elfluis teren.
 
@@ -313,20 +313,20 @@ Kaj la floro … ĝi kuŝas kiel antaŭe. Triafoje si mallaŭte alproksimiĝis k
 
 — el fandita arĝento, ŝia nazo — el forĝita arĝento … Kiam ŝi parolas, ŝajnas, ke papilio flirtas sur ŝiaj vangoj; kiam ŝi glu-tas, ŝajnas, ke hirundo flugas en ŝia gorĝo. Tra la blanka vesto brilas la lunsimila korpo, tra la travidebla vesto brilas la korpo amata.
 
-Post iom da tempo ˘aĝit-Bergenj, la filo de ”Glora sanga okulo” iris en la grandan, malluman arbaron. Subite li ekvidis: apud la domo de Dika Maljunulino, kiu posedis kvin bovinojn, sciuro sidas sur lariko. Li komencis celi kaj bone pafi. De la frua mateno ĝis la malluma vespero li ne trafis eĉ unu fojon. La suno subiris. En tiu tempo lia sago falis en la kamentubon de la jurto. ”Maljunulino, redonu al mi la sagon,”
+Post iom da tempo Ĥaĝit-Bergenj, la filo de ”Glora sanga okulo” iris en la grandan, malluman arbaron. Subite li ekvidis: apud la domo de Dika Maljunulino, kiu posedis kvin bovinojn, sciuro sidas sur lariko. Li komencis celi kaj bone pafi. De la frua mateno ĝis la malluma vespero li ne trafis eĉ unu fojon. La suno subiris. En tiu tempo lia sago falis en la kamentubon de la jurto. ”Maljunulino, redonu al mi la sagon,”
 
 li petas. Neniu respondis. Varmega sango ruĝigis liajn vangojn, ruĝa sango kolorigis lian frunton, de la flanko kolera penso alsaltis, de poste aroganta penso alflugis, li ĵetis sin en la jurton. Li ekvidis la virgulinon; li ekvidis ŝin kaj svenis; poste li reviviĝis, enamiĝis, elkuris el la jurto, saltis sur la ĉevalon kaj galopis hejmen: ”Gepatroj miaj, diris li, Maljunulino, kiu posedas kvin bovinojn, havas belegan knabinon! Prenu ŝin kaj donu al mi” … La patro sendis naŭ militistojn sur naŭ ĉevaloj. Ili galope rajdis en la arbaron, rapide eniris en la jurton, ekrigardis kaj svenis pro la beleco de la knabino … Ili reviviĝis, eliris; la plej eminenta restis … ”Malgranda Maljunulino, kiom vi postulas por via filino?” …
 
 Fluo interrompis la rakonton kaj enpensiĝis. La virinoj portis en la jurton la litaĵon, kiun ili tage aerumis ekstere.
 
-—Iru dormi, Biterąj. La vundoj doloras min, mi ne rakontos plu. Morgaŭ la vetero ŝanĝiĝos: ni havos degelon aŭ ven-ton …
+—Iru dormi, Biterĥj. La vundoj doloras min, mi ne rakontos plu. Morgaŭ la vetero ŝanĝiĝos: ni havos degelon aŭ ven-ton …
 
-Biterąj obee iris en la angulon, kie ŝi dormis kun Fluo sur
+Biterĥj obee iris en la angulon, kie ŝi dormis kun Fluo sur
 
 
 benko. Antaŭ la fajrujo Fluo longe lavis en varma akvo kaj bandaĝis siajn kripligitajn piedojn. Laca kaj suferanta li falis sur la liton kaj tuj ekdormis.
 
-—Vi dormas, Fluo! Ne dormu, karulo … Vi ne aŭdas — vekis lin post momento Biterąj. — Fluo, bona Fluo … Ne dormu, mi timas …
+—Vi dormas, Fluo! Ne dormu, karulo … Vi ne aŭdas — vekis lin post momento Biterĥj. — Fluo, bona Fluo … Ne dormu, mi timas …
 
 —Kio okazis? — demandis dormetante Fluo. — Bruego …
 
@@ -358,7 +358,7 @@ Nun ni estas devigataj pli multe hejti kaj malgraŭ tio la malvarmo turmentas ni
 
 —Mi mem suferas. Vi forgesas, ke en la fino de la laboroj sur miaj manoj ulceroj aperis …
 
-—Tio estas vera! ĉiu memoras nur pri si mem!… La malsanulo similas la hundon … Kia frosto?!… Kiel terure la artikoj kaj tendenoj doloras min … Kiam venos la morto? — ĝemis Kutuja˛sit ĉe la faĵrujo, etendante la vunditajn manojn al la apenaŭ bruletanta fajro …
+—Tio estas vera! ĉiu memoras nur pri si mem!… La malsanulo similas la hundon … Kia frosto?!… Kiel terure la artikoj kaj tendenoj doloras min … Kiam venos la morto? — ĝemis Kutujaĥsit ĉe la faĵrujo, etendante la vunditajn manojn al la apenaŭ bruletanta fajro …
 
 —Mi varmigos por vi akvon — diris delikate Anka.
 
@@ -387,7 +387,7 @@ Kaj nun ni estas ĉi tie! Malaperis niaj riĉaĵoj, nia juneco pasis kiel la fum
 
 Li nenion respondis kaj revenis al la kutima dormema indiferenteco.
 
-La krakado de la fajro kaj la ĝemoj de Salbran sonis monotone kiel tik! tak! de horloĝo kaj en kontraŭa angulo Biterąj murmuretis mallaŭte kiel grilo, en la orelon de Fluo.
+La krakado de la fajro kaj la ĝemoj de Salbran sonis monotone kiel tik! tak! de horloĝo kaj en kontraŭa angulo Biterĥj murmuretis mallaŭte kiel grilo, en la orelon de Fluo.
 
 —Fluo, kio estas festo?… Kion tiam la homoj faras? Kial ili ridas?… Rakontu, Fluo, mia arĝenta, mia bona … Hodiaŭ tiel silente estas ĉe ni, neniu parolas … La koro batas … Estas tiel malgaje, malĝoje …
 
@@ -408,7 +408,7 @@ eksilentis kaj kovris la nudan dorson de la knabineto per la basko de sia ĉifon
 
 ĝin por mi … Anka estas bona … Por kio ŝi venis?
 
-—Kial? pro malsaĝeco, kaj nun ŝi ne povas reveni … ĉar ni ĉiuj estas malbenitaj, Biterąj!
+—Kial? pro malsaĝeco, kaj nun ŝi ne povas reveni … ĉar ni ĉiuj estas malbenitaj, Biterĥj!
 
 —Malbenitaj?… De kiu?…
 
@@ -418,7 +418,7 @@ eksilentis kaj kovris la nudan dorson de la knabineto per la basko de sia ĉifon
 
 —Vi estas malsaĝa, vi estas malgranda. Kiam vi fariĝos grandaĝa …
 
-—Nur vin, Fluo, mi ĉiam kisos … Salban kaj Kutuja˛sit
+—Nur vin, Fluo, mi ĉiam kisos … Salban kaj Kutujaĥsit
 
 abomene odoras kaj estas teruraj … Mergenjon mi timas …
 
@@ -456,7 +456,7 @@ La festeno sukcesis. ĉe la brila fajro ili fine sufiĉe varmigis siajn malvarma
 
 la varmego. Larmoj de kontenteco plenigis iliajn fermetitajn okulojn. La rigidiĝintaj tendenoj fariĝis ree elastaj, la malsanaj artikoj ĉesis dolori. Ili kuiris tutan monton da fiŝoj.
 
-—Dio sendas ĝojon ankaŭ en nian animon … — murmuretis Kutuja˛sit.
+—Dio sendas ĝojon ankaŭ en nian animon … — murmuretis Kutujaĥsit.
 
 Ebriaj pro la sateco ili tuj profunde ekdormis. Por ne longe, por kelke da horoj eksilentis eĉ la ĝemoj.
 
@@ -468,7 +468,7 @@ La aliaj ankaŭ levis la kapojn.
 
 emoj, sed aliaj … ne iliaj ĝemoj, ĝemoj plenaj de forto kaj batalo, flugis el la malluma angulo de Mergenj.
 
-—Anka, iru al ŝi — murmuretis Gregorio per tremanta voĉo. La Jakutino rapide vestis sin, ekbruligis la fajron kaj malaperis en la malluma angulo. La krioj ĉesis unu momenton, sed poste ili ree eksonis grincantaj, koleraj, petegantaj helpon. Biterąj timigita kaptis forte la manon de Fluo.
+—Anka, iru al ŝi — murmuretis Gregorio per tremanta voĉo. La Jakutino rapide vestis sin, ekbruligis la fajron kaj malaperis en la malluma angulo. La krioj ĉesis unu momenton, sed poste ili ree eksonis grincantaj, koleraj, petegantaj helpon. Biterĥj timigita kaptis forte la manon de Fluo.
 
 —Fluo mi timas! ŝi tiel krias!… Kaj nun io alia krias … Fluo, Fluo!… Mia Dio … Infaneto krias … Anka alportis etulon al la fajrujo kaj ĝi krias, tiel krias … ĉu ankaŭ ĝin oni elpelis el la mondo, ke ĝi tiel krias, Fluo?…
 
@@ -556,15 +556,15 @@ Aŭskultu maljunulino: hodiaŭ nokte la lastaj fingroj defalis de miaj manoj. Nu
 
 infanon!… ĝemis Salban.
 
-—Kompreneble mi faros tion! ĉu mi ne faras tion jam de longe. La fingroj taŭgis por nenio … Ne malĝoju, — konsolis lin Kutuja˛sit.
+—Kompreneble mi faros tion! ĉu mi ne faras tion jam de longe. La fingroj taŭgis por nenio … Ne malĝoju, — konsolis lin Kutujaĥsit.
 
 —Vi estas prava, tamen domaĝe estas. Mi ne povas rigar-di ilin, kiam ili kuŝas sur la planko … ĵetu ilin en la fajron.
 
 —Por kio?… Ili haladzos kaj malpurigos la fajron … La fajron oni ne devas malŝati — murmuris Gregorio …
 
-—Ho miaj manoj, miaj fortaj manoj … Nun mi estas kvazaŭ arbo, karbigita de la fulmo! ĉu vi memoras, Kutuja˛sit, la tempon, kiam ni falĉis sur nia herbejo? ĉu mi tiam pensis, ke mi mortos ĉi tie? Mi, la plej lerta falĉisto en la tuta ĉir-kaŭaĵo!… ĉu vi memoras, maljunulino, kiel feliĉe ni vivis? La najbaroj vizitis nin, alportis novaĵojn … Nun nigra nokto kovris niajn pupilojn … Ni edukis du filojn, du filinojn, sed ni scias nenion pri ili. En la komenco ili venis por etendi la manojn al ni almenaŭ de malproksime, sed nun ni ne scias, ĉu ili havas idojn, aŭ mortis mem? La pesto ilin …
+—Ho miaj manoj, miaj fortaj manoj … Nun mi estas kvazaŭ arbo, karbigita de la fulmo! ĉu vi memoras, Kutujaĥsit, la tempon, kiam ni falĉis sur nia herbejo? ĉu mi tiam pensis, ke mi mortos ĉi tie? Mi, la plej lerta falĉisto en la tuta ĉir-kaŭaĵo!… ĉu vi memoras, maljunulino, kiel feliĉe ni vivis? La najbaroj vizitis nin, alportis novaĵojn … Nun nigra nokto kovris niajn pupilojn … Ni edukis du filojn, du filinojn, sed ni scias nenion pri ili. En la komenco ili venis por etendi la manojn al ni almenaŭ de malproksime, sed nun ni ne scias, ĉu ili havas idojn, aŭ mortis mem? La pesto ilin …
 
-—Ne malbenu, Sablan! — detenis lin Kutuja˛sit.
+—Ne malbenu, Sablan! — detenis lin Kutujaĥsit.
 
 —Manĝaĵo restis por du tagoj, se ni manĝos kiel homoj, sed se ni ne faros tion, — mi ne scias, — komencis solene
 
@@ -622,7 +622,7 @@ Fluo momenton meditis, poste li kolere metis sur la kapon la ĉifitan peltan ĉa
 
 —Vi ankaŭ povus labori, vi ja estas sana! — diris Fluo, kiu perdis sian kutiman toleremon.
 
-—Mi? Kial vi ne vokas vian Biterąj? ŝi ankaŭ estas sana!
+—Mi? Kial vi ne vokas vian Biterĥj? ŝi ankaŭ estas sana!
 
 —Malgranda infano, senforta …
 
@@ -639,7 +639,7 @@ de la pasia virino; kiam neniu respondis al ŝi, ŝi kaptis la plorantan etulon,
 
 —Suĉu, monstro kaj kresku! Vi fariĝu timigilo kaj venĝu miajn turmentojn …
 
-Fluo kaj Anka, senbrue malfermante kaj fermante la pordon, portis senĉese lignon en la jurton kiel formikoj. Biterąj time trapasis la ĉambron kaj iris post ili.
+Fluo kaj Anka, senbrue malfermante kaj fermante la pordon, portis senĉese lignon en la jurton kiel formikoj. Biterĥj time trapasis la ĉambron kaj iris post ili.
 
 Miloj da sunaj radioj, rebrilantaj de la neĝaj kristaloj, ŝin blindigis; momenton ŝi staris senmove en ilia aŭreolo, nuda kiel bronza statueto, malgranda kiel bastoneto, maldika, sed aminda pro natura gracio, kiu penetris, Dio scias per kia vojo,
 
@@ -684,7 +684,7 @@ La lepruloj kuiris la lastan vespermanĝon kaj kuŝiĝis, por
 
 En la silentiĝinta jurto oni aŭdis nur la ĝemojn de Salban.
 
-Li ne povis eĉ kuŝi, ĉar grandega, ĵus aperinta vundo, okupis lian tutan dorson kaj ekstreme doloris lin, krom tio li havis putran manon. Li duone sidis sur la benko, apogante la nukon al ĝia dorso, kaj ĝemis pli kaj pli plende. Kutuja˛sit, kiu ne malpli suferis, leviĝis de tempo al tempo por doni al li akvon aŭ lavi liajn vundojn, ŝtopitajn per la malfluidiĝinta sango. Tiam la malsanulo silentis momenton aŭ murmuretis al la edzino vortojn de la amo kiel en iliaj junaj jaroj … Neniu alia kuraĝis aliri al li. Eĉ Fluo deturnis kun timego la okulojn de ĉi tiu pentraĵo de la propra estonteco. Neniu iris eksteren.
+Li ne povis eĉ kuŝi, ĉar grandega, ĵus aperinta vundo, okupis lian tutan dorson kaj ekstreme doloris lin, krom tio li havis putran manon. Li duone sidis sur la benko, apogante la nukon al ĝia dorso, kaj ĝemis pli kaj pli plende. Kutujaĥsit, kiu ne malpli suferis, leviĝis de tempo al tempo por doni al li akvon aŭ lavi liajn vundojn, ŝtopitajn per la malfluidiĝinta sango. Tiam la malsanulo silentis momenton aŭ murmuretis al la edzino vortojn de la amo kiel en iliaj junaj jaroj … Neniu alia kuraĝis aliri al li. Eĉ Fluo deturnis kun timego la okulojn de ĉi tiu pentraĵo de la propra estonteco. Neniu iris eksteren.
 
 Ili forte fermis la pordon kaj rekonis la tagojn per sunaj radioj, kiuj penetris tra la glaciaj fenestroj kaj metis ĉielarkoko-lorajn makulojn sur la argilan plankon kaj sur la senmovajn
 
@@ -792,11 +792,11 @@ Ili demandis ŝin pri nenio; malgaja kaj silenta ŝi bandaĝis
 
 la vundon, petante nenies helpon. Nokte ŝi deliris. ŝiaj ĝemoj fariĝis nun sovaĝa kanto, kun kiu subite kuniĝis la blekoj de la lupoj, disŝirantaj ekstere la korpon de Salban. La terura
 
-˛oro jam ne silentiĝis, ĝi fariĝis nur pli aŭ malpli laŭta … Malbenoj, senhontaj vortoj sonis en la angulo de Mergenj, mik-sitaj kun hundaj, brutaj kaj ĉevalaj blekoj … La malsanuloj ne kredis plu, ke tio estas virinaj ĝemoj. En la mallumo aperis antaŭ ili teruraj fantomoj: la dioj de la pesto kaj malfeliĉo …
+ĥoro jam ne silentiĝis, ĝi fariĝis nur pli aŭ malpli laŭta … Malbenoj, senhontaj vortoj sonis en la angulo de Mergenj, mik-sitaj kun hundaj, brutaj kaj ĉevalaj blekoj … La malsanuloj ne kredis plu, ke tio estas virinaj ĝemoj. En la mallumo aperis antaŭ ili teruraj fantomoj: la dioj de la pesto kaj malfeliĉo …
 
 —Ili venis, ili venis … moki nian mizeron!…
 
-Kutuja˛sit ankaŭ ne povis deteni sin kaj komencis kriegi …
+Kutujaĥsit ankaŭ ne povis deteni sin kaj komencis kriegi …
 
 Gregorio kaj Anka sentis, ke spasmo premas ilian gorĝon …
 
@@ -857,7 +857,7 @@ La fiŝoj gaje saltas inter la glacioj. Ofte, kiam post varmega tago la ĉielru�
 
 buŝegojn, restas senmovaj por spiri la bonodoran vivigan aeron per la brankoj, lacaj de la vintra ŝlima malbonodoro de la profundegaĵoj! Tage la ludado de la fiŝoj senĉese aperigas rondojn sur la akvo.
 
-Sur la bordo de la lago Fluo gudris boaton. Li ŝutis sur la fendojn pistitan larikan rezinon kaj enpremis ĝin per varme-gigita fero. Facila venteto disportis malproksimen la dolĉan odoron. ĉe la fajro Biterąj sidis kun krono da flavaj nordaj anemonoj sur la kapo. Tio estis ŝia sola vesto. ŝi apogis la ku-butojn sur la genuoj, tenis la kapon sur la manplatoj kaj aŭskultis atente la malgajan, mallaŭtan kanteton de la fiŝkaptisto, kiu kuniĝis kun la potenca printempa ˛oro de la lagoj kaj arbaroj:
+Sur la bordo de la lago Fluo gudris boaton. Li ŝutis sur la fendojn pistitan larikan rezinon kaj enpremis ĝin per varme-gigita fero. Facila venteto disportis malproksimen la dolĉan odoron. ĉe la fajro Biterĥj sidis kun krono da flavaj nordaj anemonoj sur la kapo. Tio estis ŝia sola vesto. ŝi apogis la ku-butojn sur la genuoj, tenis la kapon sur la manplatoj kaj aŭskultis atente la malgajan, mallaŭtan kanteton de la fiŝkaptisto, kiu kuniĝis kun la potenca printempa ĥoro de la lagoj kaj arbaroj:
 
 Pale brilas nova luno.
 
@@ -900,7 +900,7 @@ Fluo ekridis.
 
 La fiŝkaptisto kaj la infano nevole ekrigardis la malprok-siman bordon de la lago, kie apenaŭ videbla fumo pendis super la arbaro.
 
-—Vi havas ankoraŭ tempon, Biterąj … Eble Dio sendos al vi iun ne tute malsanan kiel Gregorio … Nun helpu al mi treni la boaton en la akvon, ni veturos meti retojn.
+—Vi havas ankoraŭ tempon, Biterĥj … Eble Dio sendos al vi iun ne tute malsanan kiel Gregorio … Nun helpu al mi treni la boaton en la akvon, ni veturos meti retojn.
 
 Pale brilas nova luno …
 
@@ -916,15 +916,15 @@ eksilentis.
 
 —Psst!… Ni ne bruu … Sidiĝu ĉi tie malantaŭe kaj ne mo-viĝu, ne moviĝu … Vi min dronigos.
 
-La akrepinta boato rapidis facile kiel hirundo, sur la nigra akvo al la mezo de la lago, al la glacioj. Tie Fluo turnis la boaton kaj komencis elĵeti la retojn, kiuj kuŝis volvitaj sur ĝia fundo. Biterąj klinis la kapon al la rando kaj observis scivole, kiel ŝanceliĝas ŝia figuro en la akva spegulo de la lago, kiel tremas sur ŝia kapo la flavaj anemonoj. Fluo havis tre ruzan planon; ĉar la fiŝoj varmiĝis ĉe la bordo, li intencis bari al ili la vojon al la profundaĵo kaj poste subite ektimigi ilin. Li estis certa, ke ili forkuros blinde kaj ne evitos la embuskon. Li plene sukcesis. Kiam ili bruis, kantis kaj plaŭdis en la barita loko, ili vidis de malproksime, kiel la betulaj naĝiloj de la reto subakviĝas kaj dronas, kiel malklariĝas la akvo. La akiro estis ekstreme riĉa. Baldaŭ la boato ektremis pro la batoj de la vostoj de la grandegaj ezokoj, eltiritaj el la akvo. La monstroj larĝe malfermis la buŝegojn, penante ion ekmordi antaŭ la morto. Sed Biterąj tute ne intencis meti tien la fingron. La plataj, arĝentoskvamaj fiŝoj kun la bierkoloraj okuloj saltis furioze en la boato kiel arĝentaj moneroj, skuataj en kribri-lo. Unu ezokon Fluo pli longe tenis en la mano.
+La akrepinta boato rapidis facile kiel hirundo, sur la nigra akvo al la mezo de la lago, al la glacioj. Tie Fluo turnis la boaton kaj komencis elĵeti la retojn, kiuj kuŝis volvitaj sur ĝia fundo. Biterĥj klinis la kapon al la rando kaj observis scivole, kiel ŝanceliĝas ŝia figuro en la akva spegulo de la lago, kiel tremas sur ŝia kapo la flavaj anemonoj. Fluo havis tre ruzan planon; ĉar la fiŝoj varmiĝis ĉe la bordo, li intencis bari al ili la vojon al la profundaĵo kaj poste subite ektimigi ilin. Li estis certa, ke ili forkuros blinde kaj ne evitos la embuskon. Li plene sukcesis. Kiam ili bruis, kantis kaj plaŭdis en la barita loko, ili vidis de malproksime, kiel la betulaj naĝiloj de la reto subakviĝas kaj dronas, kiel malklariĝas la akvo. La akiro estis ekstreme riĉa. Baldaŭ la boato ektremis pro la batoj de la vostoj de la grandegaj ezokoj, eltiritaj el la akvo. La monstroj larĝe malfermis la buŝegojn, penante ion ekmordi antaŭ la morto. Sed Biterĥj tute ne intencis meti tien la fingron. La plataj, arĝentoskvamaj fiŝoj kun la bierkoloraj okuloj saltis furioze en la boato kiel arĝentaj moneroj, skuataj en kribri-lo. Unu ezokon Fluo pli longe tenis en la mano.
 
-—Rigardu Biterąj … i estas kiel ni … De tiu ĉi fiŝo deve-nas nia malsano … — diris li kaj donis al la knabineton fiŝon kovritan de cikatroj, vunditan, kun ŝvelinta kapo kiel ĉe la lepruloj. La fiŝo malforte baraktis en la mano de la infano kaj minace rigardis ŝin persiaj koleraj, malklaraj okuloj …
+—Rigardu Biterĥj … i estas kiel ni … De tiu ĉi fiŝo deve-nas nia malsano … — diris li kaj donis al la knabineton fiŝon kovritan de cikatroj, vunditan, kun ŝvelinta kapo kiel ĉe la lepruloj. La fiŝo malforte baraktis en la mano de la infano kaj minace rigardis ŝin persiaj koleraj, malklaraj okuloj …
 
 —Mi ellasos ĝin, Fluo … Mi ĝmpatas …
 
 —Ne ellasu, ne ellasu!… Ni devas porti ĝin sur la bordon kaj enterigi …
 
-—Domaĝe estas … — murmuretis Biterąj.
+—Domaĝe estas … — murmuretis Biterĥj.
 
 —Jes, jes … ĝi pereigis nin. Kiam iu manĝas tian fiŝon, li malsaniĝas. Li ne scias, kion li manĝis, ĉar ankaŭ ili havas en la komenco nur malgrandajn makulojn. Oni devas enterigi
 
@@ -965,9 +965,9 @@ Gregorio sidis konsternita.
 
 —Eble ankaŭ vi iros, Mergenj? — demandis naive Fluo. —
 
-Laboro sufiĉos por ĉiuj … tranĉi vergaĵon, porti stangojn kaj bastonojn, dispecigi branĉetojn. Ankaŭ Biterąjon ni prenos kun ni, por ke ŝi bruligu fajron. Sed vi devas prepari por ŝi ĉemizeton, por ke la kuloj ne piku ŝin tro dolore …
+Laboro sufiĉos por ĉiuj … tranĉi vergaĵon, porti stangojn kaj bastonojn, dispecigi branĉetojn. Ankaŭ Biterĥjon ni prenos kun ni, por ke ŝi bruligu fajron. Sed vi devas prepari por ŝi ĉemizeton, por ke la kuloj ne piku ŝin tro dolore …
 
-—Bela plano! — murmuris Mergenj. — Sed kiu restos hejme por flegi Kutuja˛siton!?
+—Bela plano! — murmuris Mergenj. — Sed kiu restos hejme por flegi Kutujaĥsiton!?
 
 —Mi bezonas neniun … — ekĝemis la maljunulino. — Pli
 
@@ -981,7 +981,7 @@ Kaj iru!…
 
 malgaja. En la sekvinta tago ĉe la matenmanĝo ŝi diris kun delikata rideto:
 
-—Jen kion ni faros: vi Fluo kun Anka kaj Biterąj iros bari la rivereton, mi kun Gregorio detranĉos vergaĵon, alportos en la jurton kaj komencos plekti korbojn fiŝkaptilajn, Ni ja ne posedas ilin; kiamaniere ni kaptos fiŝojn?…
+—Jen kion ni faros: vi Fluo kun Anka kaj Biterĥj iros bari la rivereton, mi kun Gregorio detranĉos vergaĵon, alportos en la jurton kaj komencos plekti korbojn fiŝkaptilajn, Ni ja ne posedas ilin; kiamaniere ni kaptos fiŝojn?…
 
 —Vi estas prava. Sed ni povas plekti vespere. Por du viroj bagatelo estas fari du korbojn.
 
@@ -997,7 +997,7 @@ Mergenj nenion diris; si ĵetis la kuleron kaj iris en la angulon. ŝi ne iris k
 
 —Sensencaĵo! — ridis Anka, ruĝiĝinta kaj feliĉa.
 
-Ili iris tra marĉoj, tra vergaĵoj ankoraŭ senfoliaj, sed jam kovritaj de arĝentaj floroj. Biterąj iris malantaŭe kaj kantis kiel birdeto; ĉe ĉiu marĉaĵo ŝi rigardis sin en la akvo por re-vidi la malpuran ĉifonon, kiun Anka donis al ŝi anstataŭ ĉemizo. La anasoj, kiuj jam kuniĝis pare, flugis de iliaj piedoj; la blankaj, jam griziĝantaj perdrikoj leviĝis kun krio de la arbetoj, kie ili manĝis la junajn burĝonojn, kaj sidiĝis sur la suproj de la altaj larikoj. La varma vento blovis iliajn vizaĝojn, pelis sur la ĉielo blankajn nubojn, skuis la arbojn kaj forpelis la kulojn. La flaviĝintaj, maljunaj kanejoj murmuretis sub ĝia blovo, kvazaŭ plendante, ke ili ne povas fariĝi ree verdaj, ke baldaŭ ilin sufokos la junaj, de malsupre kreskantaj genera-cioj.
+Ili iris tra marĉoj, tra vergaĵoj ankoraŭ senfoliaj, sed jam kovritaj de arĝentaj floroj. Biterĥj iris malantaŭe kaj kantis kiel birdeto; ĉe ĉiu marĉaĵo ŝi rigardis sin en la akvo por re-vidi la malpuran ĉifonon, kiun Anka donis al ŝi anstataŭ ĉemizo. La anasoj, kiuj jam kuniĝis pare, flugis de iliaj piedoj; la blankaj, jam griziĝantaj perdrikoj leviĝis kun krio de la arbetoj, kie ili manĝis la junajn burĝonojn, kaj sidiĝis sur la suproj de la altaj larikoj. La varma vento blovis iliajn vizaĝojn, pelis sur la ĉielo blankajn nubojn, skuis la arbojn kaj forpelis la kulojn. La flaviĝintaj, maljunaj kanejoj murmuretis sub ĝia blovo, kvazaŭ plendante, ke ili ne povas fariĝi ree verdaj, ke baldaŭ ilin sufokos la junaj, de malsupre kreskantaj genera-cioj.
 
 Pala kaj travidebla verdaĵo, kiel nebulo, ora de la suno, ĉir-kaŭis la arbetojn kaj arbojn, pendis super la tero, rebrilis kun la ĉiela bluaĵo en la pura rivero, kiu rapidis en sia kurba kuŝu-jo el lago en lagon.
 
@@ -1005,7 +1005,7 @@ La lepruloj haltis ĉe la bordo, kie dika, nigra stango elsta-ris el la akvo, tr
 
 —Tie ĉi ni baros, tie ĉi estas malplej larĝe kaj malplej profunde.
 
-Biterąj ekbruligis la fajron, la viroj dehakis arbojn kaj trenis ilin al la bordo, Ili konstruis malgrandan floseton kaj enbatis la unuan stangon. Poste ili metis sur la stangon ponteton kaj enbatis la duan; tiamaniere paŝo post paŝo ili celis al la mezo de la rivero. Anka rigardis kun timo, kiel la malfor-laj pontetoj balanciĝas sub ili, kiel la fluo elŝiras el iliaj manoj la trabojn kaj turnas ilin, kiel ĝi minacas ĉiumomente deĵeti en la akvon la homojn kaj ilian konstruaĵon. La malfortaj nigraj trabaĵoj rebrilis en la travidebla akvo kiel aranea reto, sur kiu rampis mallertaj, duone nudaj homaj figuroj.
+Biterĥj ekbruligis la fajron, la viroj dehakis arbojn kaj trenis ilin al la bordo, Ili konstruis malgrandan floseton kaj enbatis la unuan stangon. Poste ili metis sur la stangon ponteton kaj enbatis la duan; tiamaniere paŝo post paŝo ili celis al la mezo de la rivero. Anka rigardis kun timo, kiel la malfor-laj pontetoj balanciĝas sub ili, kiel la fluo elŝiras el iliaj manoj la trabojn kaj turnas ilin, kiel ĝi minacas ĉiumomente deĵeti en la akvon la homojn kaj ilian konstruaĵon. La malfortaj nigraj trabaĵoj rebrilis en la travidebla akvo kiel aranea reto, sur kiu rampis mallertaj, duone nudaj homaj figuroj.
 
 —Pro Dio!… vi ne falu en akvon! — murmuretis Anka.
 
@@ -1017,9 +1017,9 @@ is la vespero ili atingis apenaŭ la mezon de la rivero, Ili revenis lacaj hejme
 
 —Eĉ vespermanĝon ŝi ne kuiris por ni, la malbenita hommanĝantino! — koleris Fluo.
 
-En la malluma jurto estis tute silente. Kutuja˛sit vekiĝis, kiam ili jam estis ekbruligintaj la fajron.
+En la malluma jurto estis tute silente. Kutujaĥsit vekiĝis, kiam ili jam estis ekbruligintaj la fajron.
 
-—Mi ekdormis de malsato … — senkulpigis sin la maljunulino. — Mergenj prenis la manĝaĵon. ŝi prenis ankaŭ nian plej bonan kaldronon, hakilon, tranĉilon, ŝi ligis ĉion kune kaj foriris. Mi demandis ŝin, kien ŝi iras kaj kiam ŝi revenos, ŝi respondis nenion … nenion, kvazaŭ mi estus hundo, ne ho-mo … Mi parolas al ŝi … kaj ŝi prenis nian plej bonan kaldronon, tranĉilon, hakilon … — ripetis la malĝojiĝinta Kutuja˛sit.
+—Mi ekdormis de malsato … — senkulpigis sin la maljunulino. — Mergenj prenis la manĝaĵon. ŝi prenis ankaŭ nian plej bonan kaldronon, hakilon, tranĉilon, ŝi ligis ĉion kune kaj foriris. Mi demandis ŝin, kien ŝi iras kaj kiam ŝi revenos, ŝi respondis nenion … nenion, kvazaŭ mi estus hundo, ne ho-mo … Mi parolas al ŝi … kaj ŝi prenis nian plej bonan kaldronon, tranĉilon, hakilon … — ripetis la malĝojiĝinta Kutujaĥsit.
 
 —ŝi prenis la tranĉilon, hakilon, kaldronon- balbutis Fluo, serĉante en la anguloj de la jurto. — ŝi prenis ankaŭ mian
 
@@ -1044,16 +1044,16 @@ Li volis tuj konstrui floson kaj veturi por repreni la retojn, metitajn en la la
 
 —Baldaŭ la kuloj aperos, kaj ni ne havas provizojn!
 
-—ŝi prenis la plej bonan kaldronon, hakilon, tranĉilon, ŝi ligis ĉion kune … Mi diras al ŝi: restu — rakontis dekafoje Kutuja˛sit.
+—ŝi prenis la plej bonan kaldronon, hakilon, tranĉilon, ŝi ligis ĉion kune … Mi diras al ŝi: restu — rakontis dekafoje Kutujaĥsit.
 
-Biterąj serĉis en ĉiuj anguloj kiel muso. Eble Mergenj, pensis la knabino, lasis la ŝtelitan ĉemizon.
+Biterĥj serĉis en ĉiuj anguloj kiel muso. Eble Mergenj, pensis la knabino, lasis la ŝtelitan ĉemizon.
 
 
 VI
 
 Nokte, kiam la suno ne varmigas, kaj la nuboj sur la ĉie-lo ne malhelpas la vaporiĝon, la elspiraĵo de la lagoj, tuŝinte la lastajn glaciojn, falas sur la landon, densiĝas kaj kovras la ĉirkaŭaĵon per neĝa nebulo. ia bukloriĉa supraĵo similas vilan ŝafidfelon. Tra la blanka kovrilo briletas la mallumaj makuloj de la montetoj, promontoroj, kaj terkoloj. La nigraj pintoj de la arboj elstaras super la nebulo kiel strangaj aeraj insuloj. ĉio estas blanka kaj silenta kiel vintre, sed samtempe varma kaj moviĝema. Jen duone degelinta glacio perdas la ekvilibron kaj falas en la akvon; ĝia rando disŝiras la nebulon, kaj la arĝente nigraj ondoj de la lago ekbrilas tra la fendo. Jen vico da anasoj brue kaj gaje naĝas, serĉante nutraĵon; neniu danĝero minacas ilin sub la nebula kovrilo. Silente estas en la aero. La agloj, vulturoj kaj mevoj dormetas en siaj kaŝejoj, kovritaj de la perla roso. Sur la pala ĉielo la steloj pale briletas. La ĉielruĝo aperas kaj komencas kolorigi la nebulojn;
 
-ĝi grandiĝas, fariĝas pli potenca, disvastiĝas pli kaj pli malproksime, la fajra brilo kovras la tutan horizonton. Fine de tie, kie la leviĝanta suno sin kaŝas, elsaltas grandega ora radio. La steloj estingiĝas. Facila venteto pelas la nebulon. Al la unua radio aliĝas dua, tria … tutaj garboj da rapidaj, oraj, blindi-gantaj radioj. La nebuloj maldensiĝas, brilas la lagoj, iliaj verdaj bordoj gaje ridetas. La birdaj ˛oroj komencas laŭte kanti. La vento dispelas la glaciojn sur la lago; ili puŝas unu la
+ĝi grandiĝas, fariĝas pli potenca, disvastiĝas pli kaj pli malproksime, la fajra brilo kovras la tutan horizonton. Fine de tie, kie la leviĝanta suno sin kaŝas, elsaltas grandega ora radio. La steloj estingiĝas. Facila venteto pelas la nebulon. Al la unua radio aliĝas dua, tria … tutaj garboj da rapidaj, oraj, blindi-gantaj radioj. La nebuloj maldensiĝas, brilas la lagoj, iliaj verdaj bordoj gaje ridetas. La birdaj ĥoroj komencas laŭte kanti. La vento dispelas la glaciojn sur la lago; ili puŝas unu la
 
 
 alian, brilante en la suno. Kaj tiamaniere ĉiutage ĝis la glacio degelos.
@@ -1062,9 +1062,9 @@ Ordinare la loĝantoj de la jurto ne eliradis eksteren dum nebula vetero, ĉar l
 
 Sed ĉifoje la scivolo venkis kaj Fluo iris antaŭ la leviĝo de la suno por rigardi la fiŝkaptilan korbon, kiun li metis hieraŭ.
 
-Biterąj, kiel ordinare, sekvis lin. Ankoraŭ ne tute vekiĝinte kaj parolante malmulte ili rampis en la nebuloj laŭ la malnovaj postesignoj. Malfortaj voĉoj de la vekiĝanta tago flugis al ili de la lagoj kaj de la tajgo.
+Biterĥj, kiel ordinare, sekvis lin. Ankoraŭ ne tute vekiĝinte kaj parolante malmulte ili rampis en la nebuloj laŭ la malnovaj postesignoj. Malfortaj voĉoj de la vekiĝanta tago flugis al ili de la lagoj kaj de la tajgo.
 
-—Mia Fluo, se ni kaptos tiom da fiŝoj, ke ni ne povos porti ilin? Kion ni faros? — murmuretis mallaŭte Biterąj, tremante pro malvarmo.
+—Mia Fluo, se ni kaptos tiom da fiŝoj, ke ni ne povos porti ilin? Kion ni faros? — murmuretis mallaŭte Biterĥj, tremante pro malvarmo.
 
 —Ne diru tion! Neniu fiŝkaptisto tion dirus!… Ne timu; nenion ni restigos, se Dio donos al ni riĉan akiron.
 
@@ -1082,7 +1082,7 @@ Fluo bonkore etendis malantaŭe la manon kaj donis al ŝi unu fingron; ili povis
 
 —Silentu, tio estas kolimbo, kiu ridegas!
 
-Ili estis jam proksime de la rivereto. La monotona bruo de la akvo scigis ilin pri ĝi. Subite Fluo haltis kaj atente aŭskultis, Biterąj kvazaŭ algluiĝis al lia piedo.
+Ili estis jam proksime de la rivereto. La monotona bruo de la akvo scigis ilin pri ĝi. Subite Fluo haltis kaj atente aŭskultis, Biterĥj kvazaŭ algluiĝis al lia piedo.
 
 —Nun, ĉu vi aŭdas?
 
@@ -1095,13 +1095,13 @@ La knabino genufleksis pro teruro. La Jakuto atente rigardis la blankajn vapora�
 
 La nebulo tie ĉi senĉese tremis, iris antaŭen kaj malantaŭen, leviĝis aŭ falis ĉifita. en la rivereton. Nun Fluo jam povis vidi la stangojn de la baro, la ponteton, kaj sur ĝi malluman, grandan, malklaran figuron, kliniĝantan al la akvo … Samtempe li aŭdis plaŭdon, krakon kaj laŭtan ĝemon.
 
-—Urso! — murmuretis la terurita Jakuto, Biterąj ektremis.
+—Urso! — murmuretis la terurita Jakuto, Biterĥj ektremis.
 
 —Silentu! Ne kriu!… i manĝos nin ambaŭ.
 
 En la komenco ili rampis malrapide kaj singarde, poste ili kuris kiel sago.
 
-—Ni rapidu, ĝis la nebulo malaperos … Kuru Biterąj!… —
+—Ni rapidu, ĝis la nebulo malaperos … Kuru Biterĥj!… —
 
 kriis li al la knabino.
 
@@ -1113,7 +1113,7 @@ kriis li al la knabino.
 
 —Tio estas indiferenta! Nun, kiam ĝi trovis la baron … Va-na estis nia laboro! — plendis Fluo.
 
-—Vana estis nia laboro!… — ripetis malgaje Anka kaj Kutuja˛sit.
+—Vana estis nia laboro!… — ripetis malgaje Anka kaj Kutujaĥsit.
 
 —Nun ĝi staros garde sur la baro … Eble ĝi venos eĉ en la
 
@@ -1122,11 +1122,11 @@ provizejon! Nun ili estas malsataj, ne estas beroj kaj radikoj
 
 … la junaj anasidoj, perdrikidoj kaj leporidoj estas ankoraŭ malgrandaj … Kiam ĝi trovis niajn fiŝojn, ĝi ilin ne lasos plu……
 
-Timigitaj ili sidis en la jurto, bruligante fajron. Biterąj ofte iris antaŭ la sojlon kaj revenis, ĝoje murmuretante:
+Timigitaj ili sidis en la jurto, bruligante fajron. Biterĥj ofte iris antaŭ la sojlon kaj revenis, ĝoje murmuretante:
 
 —i ne iras, mi aŭdas nenion …
 
-—Eble ĝi manĝis Mergenjon … — ĝemis Kutuja˛sit.
+—Eble ĝi manĝis Mergenjon … — ĝemis Kutujaĥsit.
 
 —Facile estas por urso manĝi izolan virinon …
 
@@ -1250,10 +1250,10 @@ Anka turnis sin subite, ĉar Gregorio atente rigardis per strangaj okuloj la riv
 
 —Mi restos … — diris Anka post momento. — Se vi permesos, mi restos.
 
-La fiŝkapto estis tre sukcesa. Ili kaptis precipe grandegajn, verdetajn ezokojn kun ruĝaj vostoj kaj brankoj. La tutan tagon la loĝantoj de la jurto purigis kaj lavis la fiŝojn, kiujn ili intencis fumaĵi. Eĉ Kutuja˛sit alrampis el la jurto; ŝi sidis ĉe
+La fiŝkapto estis tre sukcesa. Ili kaptis precipe grandegajn, verdetajn ezokojn kun ruĝaj vostoj kaj brankoj. La tutan tagon la loĝantoj de la jurto purigis kaj lavis la fiŝojn, kiujn ili intencis fumaĵi. Eĉ Kutujaĥsit alrampis el la jurto; ŝi sidis ĉe
 
 
-la fajro kaj kun Biterąj vete rostis sur la karboj la grasajn ezokajn internaĵojn. Oni permesis tion, ĉar oni havis tro multe da ili. Vespere la virinoj kaj Gregorio portis la akiron hejmen, ĉar tie pli facile estis kaŝi la fiŝojn dum la pluvo. Fluo restis por gardi la baron.
+la fajro kaj kun Biterĥj vete rostis sur la karboj la grasajn ezokajn internaĵojn. Oni permesis tion, ĉar oni havis tro multe da ili. Vespere la virinoj kaj Gregorio portis la akiron hejmen, ĉar tie pli facile estis kaŝi la fiŝojn dum la pluvo. Fluo restis por gardi la baron.
 
 Mergenj ne venis plu. Oni vidis ŝin nur kelke da fojoj de malproksime sur la lago kiel punkteton.
 
@@ -1261,7 +1261,7 @@ Kelke da tagoj pasis. La kvanto da fiŝoj ne plimalgrandiĝis, sed la kuloj aper
 
 —ŝi ne venos … ŝi mem ne scias, kie kaŝi sntraŭ la kuloj … — ili diris pri Mergenj.
 
-ĉiutage unu el la viroj iris al la baro kaj revenis kun korbo plena de fiŝoj. Biterąj ĉiam atendis lin, starante sur la plata tegmento de la jurto.
+ĉiutage unu el la viroj iris al la baro kaj revenis kun korbo plena de fiŝoj. Biterĥj ĉiam atendis lin, starante sur la plata tegmento de la jurto.
 
 Li venas, li venas!
 
@@ -1280,7 +1280,7 @@ kantis ŝi per sia delikata voĉo … Sed foje ŝi subite interrompis la kanton 
 ĉiuj ĵetis sin al la pordo. Gregorio Prenis hakilon. Sed sur la vojeto krom Fluo neniu estis; li iris rapide, kolere svingis la
 
 
-manojn, sed sen ia dubo tio estis li, ne la diablino. Sed kial Biterąj vidis ŝin? ĉu Mergenj sorĉe malaperis?
+manojn, sed sen ia dubo tio estis li, ne la diablino. Sed kial Biterĥj vidis ŝin? ĉu Mergenj sorĉe malaperis?
 
 —ĉu tio estas vi, Fluo?
 
@@ -1345,7 +1345,7 @@ Gregorio etendis antaŭ si la manojn:
 
 —Putru, malbenita putrulo! Morgaŭ komencu! Vi ĉiuj memoru, ke nun mi ne indulgos vin … Kiam vi ne ekzistos plu, mi kaptos por mi knabeton … mi lin ŝtelos! Mi estas ankoraŭ juna … mi lin edukos por mi … Vi pensas, abomena kadavro, ke vi estas trezoro! ĉar frenezulino, kiun neniu volis havi, alkuris al li, li imagis, ke li taŭgas por io! Putru … pereu! Mi pereigos vin ĉiujn, por ke via malbeno malaperu kun vi …
 
-Tiam mi iros malproksimen … Neniu devigos min vivi en venenita loko! La malsato tordu viajn internaĵojn, vi manĝu la putran viandon de Kutuja˛sit kiel buteron, vi leku ŝiajn mal-junajn ostojn kiel sukeron kaj ĉesu ofendi aliajn malfeliĉulojn! …
+Tiam mi iros malproksimen … Neniu devigos min vivi en venenita loko! La malsato tordu viajn internaĵojn, vi manĝu la putran viandon de Kutujaĥsit kiel buteron, vi leku ŝiajn mal-junajn ostojn kiel sukeron kaj ĉesu ofendi aliajn malfeliĉulojn! …
 
 Gregorio desaltis de la litaĵo, ĉar en la okuloj de Mergenj terura fajro ekbrilis; li surpaŝis la hakilon, kuŝantan apud la litaĵo, kaj eltiris sian tranĉilon. La virino saltis trans la fajron.
 
@@ -1375,7 +1375,7 @@ admonis lin Fluo.
 
 —Tio estas indiferenta por mi! Vi estas kulpaj pri ĉio …
 
-Dume Mergenj, ne vidante plu Gregorion, vagis pli kaj pli kuraĝe ĉirkaŭ la jurto. Iafoje eĉ ŝajnis, ke ŝi eniros. Foje ŝi renkontis en la arbaro Biterąjon, kiu kolektis branĉaĵon.
+Dume Mergenj, ne vidante plu Gregorion, vagis pli kaj pli kuraĝe ĉirkaŭ la jurto. Iafoje eĉ ŝajnis, ke ŝi eniros. Foje ŝi renkontis en la arbaro Biterĥjon, kiu kolektis branĉaĵon.
 
 —Kiel fartas Gregorio?… Kial li ne eliras? Kio okazis ĉe vi.
 
@@ -1427,18 +1427,18 @@ La Jakuto leviĝis sur la lito kaj rigardis lin suspekte.
 
 —Iru, Anka, iru! — ekkriis Fluo, — petu pri boato, pri retoj.
 
-—Rakontu ĉion al la komunumo. Ili sciu, ke ni pereas, ke la diablino volas nin mortigi, — ĝemis Kutuja˛sit.
+—Rakontu ĉion al la komunumo. Ili sciu, ke ni pereas, ke la diablino volas nin mortigi, — ĝemis Kutujaĥsit.
 
 —Petu ankaŭ pri la bovinoj, — aldonis Gregorio. Ili ja estas nia propraĵo. Diru, ke se oni ne redonos ilin, ni ĉiuj venos por ili …
 
 —Kiam ni havos retojn kaj boaton — fanfaronis Fluo — mi trovos tian kaŝejon, ke eĉ la diablo ne penetros tien … Mi ve-tas, ke la inferanino furioziĝos, krevos de kolero, sed ŝi kom-prenos, ke ekzistas homoj pli saĝaj ol ŝi … Jes! La viro ĉiam estas viro, la virino ne povas lin egali! Tiam ni veturos, kien ni deziros, ni metos la retojn, kie ni volos …
 
-—Sed mi prenos kun mi Biterąjon — interrompis lin Anka. — Mi timas iri sola. Kiam la knabineto estos kun mi, ili
+—Sed mi prenos kun mi Biterĥjon — interrompis lin Anka. — Mi timas iri sola. Kiam la knabineto estos kun mi, ili
 
 
 devos min indulgi … ĉar kiu rekondukus la infanon … La kompato moligos iliajn korojn …
 
-—ĉu vi iros, Biterąĵ?
+—ĉu vi iros, Biterĥĵ?
 
 La knabineto kaŝis sin post la kameno kaj ne respondis.
 
@@ -1448,7 +1448,7 @@ La knabineto kaŝis sin post la kameno kaj ne respondis.
 
 La mondo estas vasta kaj gaja … Hundoj, ĉevaloj, bovinoj …
 
-— logis ŝin Kutuja˛sit.
+— logis ŝin Kutujaĥsit.
 
 —Eble oni donacos ion al vi? Eble oni donos kupran ringon, aŭ ĉirkaŭkolon, aŭ stanajn orelringojn? Tie, kien vi iras, riĉaj Jakutoj loĝas …
 
@@ -1456,13 +1456,13 @@ La mondo estas vasta kaj gaja … Hundoj, ĉevaloj, bovinoj …
 
 —Iru tia, iru, ili vidos nian mizeron, ili kompatos nin … —
 
-ĝemis Kutuja˛sit.
+ĝemis Kutujaĥsit.
 
 —Sensencaĵo!… La kuloj mortigos ŝin — kriis Fluo. Mi ne permesas!
 
 —Mi kovros ŝin per mia tuko, kaj tie ĉe la homoj mi ĝin demetos, — diris Anka.
 
-Ili decidis, ke Anka kaj Biterąj iros al la princo, kiam ek-ventos.
+Ili decidis, ke Anka kaj Biterĥj iros al la princo, kiam ek-ventos.
 
 La vojo al la princo estis malfacila kaj longa: dudek verstoj aŭ eble pli multe tra marĉoj, lagoj kaj riveretoj. La trairejojn Anka tute ne konis. La viroj penis ĉiamaniere klarigi al ŝi la direkton de la vojo. Ili desegnis kartojn sur la tero kaj ripetis centfoje:
 
@@ -1500,9 +1500,9 @@ estas … tiom da vojo … Ne eble estas … la friponino mortigus nin — murmu
 
 —Ni iru, sed kien? Gregorio diris, mi memoras, ke ni devas iri al la okcidento, tien do …
 
-Ili iris. En la virga tajgo nenie vojo estis. La malsekaj, verdaj, flavruĝaj, blankaj muskoj dispremiĝis sub iliaj piedoj, malkovrante la glaciiĝintajn marĉojn. Sur la senarbaj lokoj estis ankoraŭ pli danĝere, ĉar tie la marĉoj degelis. Anka kaj Biterąj rampis en la kota akvo, kiu atingis ĝis la genuoj, eĉ
+Ili iris. En la virga tajgo nenie vojo estis. La malsekaj, verdaj, flavruĝaj, blankaj muskoj dispremiĝis sub iliaj piedoj, malkovrante la glaciiĝintajn marĉojn. Sur la senarbaj lokoj estis ankoraŭ pli danĝere, ĉar tie la marĉoj degelis. Anka kaj Biterĥj rampis en la kota akvo, kiu atingis ĝis la genuoj, eĉ
 
-ĝis la zono. Post longa penado ili venis malfrue post la tagmezo al grandega lago, kies nigraj, brilaj ondoj bruegis, leviĝis alte kaj falis sur la platan bordon … Tiu ĉi bordo estis ŝlima kaj maldika kiel fadeno, kaj post ĝi aliaj lagoj kaj lagetoj bruegis kaj furiozis. Surdigitaj, lacaj, senfortaj, la vojaĝantinoj decidis tie ĉi ripozi kaj varmigi sin, sed sur la mallarĝa bordo ne eble estis ekbruligi fajron. Ilidevis iom reiri. Fine post malgranda monteto ili kuiris en kruĉeto teon, t. e. sovaĝajn herbojn kaj manĝis iom da fumaĵita fiŝo, kiun Anka portis en sitelo el betula ŝelo. Post la vespermanĝo ili kuraĝiĝis kaj ekiris sur la maldika tera fadeno inter la ondoj de la furiozantaj lagoj. i estis la sola vojo al la sudo. La tera rubando fariĝis tiel mallarĝa, ke ili haltis de teruro, antaŭ ol ili kuraĝis kuri tra la ŝaŭmo, ĵetata de lago al lago. La grandegaj ondoj saltis minace kaj oni ne povis scii, kie falos iliaj grizaj piedegoj; Anka kaj Biterąj timis, ke la potenca elemento dronigos ilin, kaj kuris rapide kiel timigitaj perdrikoj, premiĝante unu al la alia.
+ĝis la zono. Post longa penado ili venis malfrue post la tagmezo al grandega lago, kies nigraj, brilaj ondoj bruegis, leviĝis alte kaj falis sur la platan bordon … Tiu ĉi bordo estis ŝlima kaj maldika kiel fadeno, kaj post ĝi aliaj lagoj kaj lagetoj bruegis kaj furiozis. Surdigitaj, lacaj, senfortaj, la vojaĝantinoj decidis tie ĉi ripozi kaj varmigi sin, sed sur la mallarĝa bordo ne eble estis ekbruligi fajron. Ilidevis iom reiri. Fine post malgranda monteto ili kuiris en kruĉeto teon, t. e. sovaĝajn herbojn kaj manĝis iom da fumaĵita fiŝo, kiun Anka portis en sitelo el betula ŝelo. Post la vespermanĝo ili kuraĝiĝis kaj ekiris sur la maldika tera fadeno inter la ondoj de la furiozantaj lagoj. i estis la sola vojo al la sudo. La tera rubando fariĝis tiel mallarĝa, ke ili haltis de teruro, antaŭ ol ili kuraĝis kuri tra la ŝaŭmo, ĵetata de lago al lago. La grandegaj ondoj saltis minace kaj oni ne povis scii, kie falos iliaj grizaj piedegoj; Anka kaj Biterĥj timis, ke la potenca elemento dronigos ilin, kaj kuris rapide kiel timigitaj perdrikoj, premiĝante unu al la alia.
 
 —Anka, mi tremas de teruro. Kial vi prenis min?
 
@@ -1523,11 +1523,11 @@ Ili iris. En la virga tajgo nenie vojo estis. La malsekaj, verdaj, flavruĝaj, b
 ŝajnis al ili, ke la arbaro tute ne proksimiĝas. Ili iris kaj iris, kaj ĝi la estis same malgranda, same nebula. La monotona bruego de la lago tute malklarigis iliajn pensojn. Anka volis sidiĝi kaj lasi la ondojn superakvi ŝin. Per la senforta pendiĝo de la manoj, per la faletanta irado de la infano ŝi divenis, ke
 
 
-ankaŭ Biterąj deziris tion, tiam ŝi premis la dentojn, fermetis la okulojn kaj iris rapide tra la nudaj marĉoj ĝis ia ŝanĝo, blovo de la vento, izola arbo aŭ mevo forkuranta de superakvi-ta sablaĵo, rekonsciigis ŝin.
+ankaŭ Biterĥj deziris tion, tiam ŝi premis la dentojn, fermetis la okulojn kaj iris rapide tra la nudaj marĉoj ĝis ia ŝanĝo, blovo de la vento, izola arbo aŭ mevo forkuranta de superakvi-ta sablaĵo, rekonsciigis ŝin.
 
 Malsekaj, kovritaj de koto, tute senfortaj, ili fine venis vespere al la arbaro. La vento kvietiĝis; la malgrandaj lagoj mallaŭtiĝis, sed la grandegulo, ĉirkaŭ kiu ili vagis de la tagmezo, bruegis kaj batis la bordojn kiel antaŭe. Cetere, ankaŭ ĝi ne ĵetis plu en la aeron la malvarman, pluvan polvon.
 
-—Dankon al Dio! Ni ne pereos … Oni ne vidas homojn, sed eble ni ne pereos — diris Anka. — Rigardu, Biterąj, ĉu fajro ie ne brilas … Bone rigardu … Malfermu larĝe la okulojn …
+—Dankon al Dio! Ni ne pereos … Oni ne vidas homojn, sed eble ni ne pereos — diris Anka. — Rigardu, Biterĥj, ĉu fajro ie ne brilas … Bone rigardu … Malfermu larĝe la okulojn …
 
 —Kion helpos la fajro, oni ja ne enlasos nin … Oni sendos kontraŭ ni mordemajn hundojn aŭ ĉevalojn, por ke ili dispre-mu nin per la piedoj.
 
@@ -1545,7 +1545,7 @@ La jurto estis malriĉa, sen provizejo, sen ĉirkaŭbaro. Sur la deklivo de la p
 
 —Tie ĉi loĝas malriĉuloj!… Eble tio estas somerloĝejo? Oni vidas nek bovinon, nek hundon … ĉu ni eniros, aŭ ne? — meditis Anka.
 
-—Ne, ne!… Ni iru for … — murmuretis Biterąj, tirante
+—Ne, ne!… Ni iru for … — murmuretis Biterĥj, tirante
 
 ŝian manon.
 
@@ -1561,7 +1561,7 @@ Estis tre malvarme. La espero vidi la fajron, sin sekigi, trinki ion varman, ven
 
 —ŝelik, ŝelik!… Leviĝu knabo, ekbruligu fajron … Homoj venis …
 
-Li devis ripeti la ordonon kelkfoje: fine la knabo vekiĝis el profunda dormo, leviĝis de la benko kaj ĵetis lignon sur la bruletantajn karbojn … Anka ekblovis kaj la hela flamo oris ŝian vizaĝon kaj la figuron de Biterąj, ŝia sendisiĝa kunuli-no.
+Li devis ripeti la ordonon kelkfoje: fine la knabo vekiĝis el profunda dormo, leviĝis de la benko kaj ĵetis lignon sur la bruletantajn karbojn … Anka ekblovis kaj la hela flamo oris ŝian vizaĝon kaj la figuron de Biterĥj, ŝia sendisiĝa kunuli-no.
 
 —De kie vi iras kaj kien? — demandis la maljuna Jakuto, ne leviĝante de la lito.
 
@@ -1582,7 +1582,7 @@ Anka silentis.
 
 —Kial vi eniris en la jurton … Iru ambaŭ al la pordo …
 
-—Al la pordo — ripetis aliaj voĉoj kaj ĉiuj loĝantoj de la jurto eliris el la mallumaj anguloj kaj ĉirkaŭis la fajron. Ili estis tri: maljunulo, maljunulino kaj knabo. Biterąj rimarkis, ke la maljuna paro havis ne nur harojn blankajn kiel lakto, sed an-kaŭ blankajn okulojn. La knabo havis ankaŭ blankajn, mal-klarajn okulojn kaj kiam li iris, li palpis per la manoj ĉirkaŭ si.
+—Al la pordo — ripetis aliaj voĉoj kaj ĉiuj loĝantoj de la jurto eliris el la mallumaj anguloj kaj ĉirkaŭis la fajron. Ili estis tri: maljunulo, maljunulino kaj knabo. Biterĥj rimarkis, ke la maljuna paro havis ne nur harojn blankajn kiel lakto, sed an-kaŭ blankajn okulojn. La knabo havis ankaŭ blankajn, mal-klarajn okulojn kaj kiam li iris, li palpis per la manoj ĉirkaŭ si.
 
 Maldikaj, nudaj, sulkiĝintaj ili sidis antaŭ la fajrujo kaj turnis la vizaĝojn al la venintoj. Iliaj blankaj okuloj terure brilis ĉe la lumo de la fajro. La knabineto apenaŭ spiris pro timo.
 
@@ -1638,7 +1638,7 @@ Anka ekrigardis, kien li montris per la mano, kaj ekvidis super la akvoj, super 
 
 —Mi ne povas … Mi devas rapidi al la retoj, eble la ventego ilin intermiksis.
 
-Ili iris solaj. La ĉirkaŭaĵo estis pli kaj pli seka, gaja; la belaj arboj mirigis Biterąjon; ŝi volis senĉese krii kaj demandi; la zorga vizaĝo de Anka detenis ŝian ĝojon. sed kiam ili renkontis du bestojn kun kornoj sur la kapoj, du grandajn monst-rojn, kiuj ronkante, piedbatante kaj svingante la vostojn, kuris en la arbetaĵo, la knabineto ne povis plu sin deteni kaj kaptis la manon de la virino …
+Ili iris solaj. La ĉirkaŭaĵo estis pli kaj pli seka, gaja; la belaj arboj mirigis Biterĥjon; ŝi volis senĉese krii kaj demandi; la zorga vizaĝo de Anka detenis ŝian ĝojon. sed kiam ili renkontis du bestojn kun kornoj sur la kapoj, du grandajn monst-rojn, kiuj ronkante, piedbatante kaj svingante la vostojn, kuris en la arbetaĵo, la knabineto ne povis plu sin deteni kaj kaptis la manon de la virino …
 
 —Rigardu! kio tio estas?
 
@@ -1650,7 +1650,7 @@ Ili iris solaj. La ĉirkaŭaĵo estis pli kaj pli seka, gaja; la belaj arboj mir
 
 Ju pli multe da signoj de proksima homa loĝejo ili renkontis, — lignon, ĉirkaŭbarojn, signojn ĉevalajn kaj brutajn, des pli granda fariĝis la timo de Anka.
 
-Fine tra la arbetaĵo ili ekvidis maldensejon kaj sur ĝi konstruaĵojn kaj fumon de la kamentuboj. Anka demetis de Biterąj la tukon.
+Fine tra la arbetaĵo ili ekvidis maldensejon kaj sur ĝi konstruaĵojn kaj fumon de la kamentuboj. Anka demetis de Biterĥj la tukon.
 
 —Poste mi redonos al vi, nun ili vidu, ke vi havas nenion.
 
@@ -1702,11 +1702,11 @@ Anka plorante rakontis sian tutan historion.
 
 Antaŭ la forveturo la muljuna Jakuto ordonis, ke oni donu nutraĵon al la venintoj. ĉiuj ĵetis al ili donacojn, la virinoj ĵetis tukojn, ĉemizojn, ŝuojn, varmajn vestojn.
 
-—Surmetu la ĉemizon, surmetu! — ili kriis al Biterąj, kiu estis ravita de la preskaŭ nova ĉemizo, sed ne sciis, kion fari kun ĝi. Eĉ kelkajara etulo, alrampis al la fajro kaj ĵetis al la knabineto lerte skulptitajn ludilojn.
+—Surmetu la ĉemizon, surmetu! — ili kriis al Biterĥj, kiu estis ravita de la preskaŭ nova ĉemizo, sed ne sciis, kion fari kun ĝi. Eĉ kelkajara etulo, alrampis al la fajro kaj ĵetis al la knabineto lerte skulptitajn ludilojn.
 
 —Brave, Murun! Li ankaŭ volas ion donaci … Prenu infano, tio estas bovinoj.
 
-Biterąj avide kaptis kaj kaŝis ilin; ŝiaj okuloj brilis, ŝi estis ravita, feliĉa.
+Biterĥj avide kaptis kaj kaŝis ilin; ŝiaj okuloj brilis, ŝi estis ravita, feliĉa.
 
 Kiam la princo venis, la virino kaj infano sataj, ripozintaj sidis sur la sama loko post la fajro kaj gaje babilis kun amaso da scivoluloj, kiuj venis unu post la alia. Anka ekvidis la princon kaj tuj rememoriĝis pri la pasintaj kaj ree ŝin atendantaj doloroj. Sinceraj larmoj ekfluis el ŝiaj okuloj, kiam ŝi komencis rakonti al li ilian komunan mizeron.
 
@@ -1726,7 +1726,7 @@ Kiam la princo venis, la virino kaj infano sataj, ripozintaj sidis sur la sama l
 
 —Sufiĉe! Li redonos unu kun ido. Mi ripetos al li mian ordonon. Nun vi foriru. Oni veturigos vin tra la lago, por ke vi ne vagu tro multe inter homoj. Malpli longa estos via vojo!…
 
-Fortika, malgaja Jakuto atendis ĉe la bordo en boato. Apude alia boato staris, iom pli granda, por du personoj. En ĝin Anka metis la donacitajn manĝaĵon, retojn kaj vestojn. Anka puŝis la boaton sur la akvon, sidiĝis kun Biterąj kaj prenis remilon. La Jakuto ligis ilian boaton al la sia, veturis antaŭe kaj tiamaniere trenis ilin. La ondoj delikate balancis la vojaĝantojn. La Jakutoj, kiuj kolektiĝis sur la bordo, kriis al ili kon-solajn kaj kompatajn vortojn.
+Fortika, malgaja Jakuto atendis ĉe la bordo en boato. Apude alia boato staris, iom pli granda, por du personoj. En ĝin Anka metis la donacitajn manĝaĵon, retojn kaj vestojn. Anka puŝis la boaton sur la akvon, sidiĝis kun Biterĥj kaj prenis remilon. La Jakuto ligis ilian boaton al la sia, veturis antaŭe kaj tiamaniere trenis ilin. La ondoj delikate balancis la vojaĝantojn. La Jakutoj, kiuj kolektiĝis sur la bordo, kriis al ili kon-solajn kaj kompatajn vortojn.
 
 La vento preskaŭ tute malfortiĝis. Ili glitis rapide sur la travideblaj ondoj, oritaj de la suno. Malantaŭe paliĝis, malgrandiĝis kaj malaperis la verdaj arbaroj, kie la ”homoj” loĝis, kie kreskis grandaj arboj, kie riĉa vivo bolis, kie oni aŭdis ne sole plorojn kaj ĝemojn … Anka returnis sin, por ankoraŭ unu fojon rigardi ĉion tion, kaj ekvidis larĝan fumon, rampantan sur la tero. Oni bruligis la lokon, kie ili sidis!
 
@@ -1753,7 +1753,7 @@ Sed lia memfido daŭris ne longe. Post kelke da tagoj li revenis kolera kaj konf
 
 —ŝi trovis! — diris li ĉe la sojlo.
 
-—ĉu ŝi ŝtelis ilin?… Ree ni havas nenion! — kriis ĉiuj ˛ore.
+—ĉu ŝi ŝtelis ilin?… Ree ni havas nenion! — kriis ĉiuj ĥore.
 
 —Tiel malsaĝa mi ne estas! ĉiun reton mi ĵetis en alia loko
 
@@ -1837,17 +1837,17 @@ Trairinte la duonon da vojo, ŝi eksentis, ke ŝi ne povos plu iri, ke ŝi falos
 —Domaĝe estas! ŝi putriĝos, kiel vi! — murmuretis li kolere.
 
 
-Nur nun Biterąj eksciis, kiel agrable estas havi kunulon.
+Nur nun Biterĥj eksciis, kiel agrable estas havi kunulon.
 
 La malgranda ”Bovĉjo” estis tiel ridinda, kiam li ne volis transpaŝi la altan sojlon de la jurto, li tiel mallerte etendis siajn malgraciajn piedojn, ke oni devis kontraŭvole ridi. Li havis plej diversajn kaj neatendatajn kapricojn. Iafoje li subite komencis turniĝi kaj rondiri ĉirkaŭ la knabino kaj tiri la ŝnu-ron, per kiu ŝi kondukis lin al la trinkejo. Tiam ankaŭ lia malgranda sinjorino devis turniĝi kiel turnludilo, kaj ŝiaj nigraj haroj suprenflugis, kvazaŭ korvoj. Same kiel antaŭe ili estis la solaj objektoj, kiuj povis suprenflugi de ŝi dum ŝia kurado, ĉar la ĉemizeton — la belan bluan ĉemizeton kun ruĝa kolumo —
 
 tuj post la reveno hejmen ŝi demetis kaj kaŝis ”por la festoj”.
 
-Bovĉjo havis ankaŭ aliajn, eksterordinarajn kaj rimarkin-dajn kutimojn. Dum la ŝajne plej furioza kurado kaj petola-do li iafoje haltis sen ia kaŭzo, larĝe disstarigis la kurbajn piedojn, levis la orelojn grandajn kiel ŝoveliloj kaj rigardis tute malplenan lokon per okuloj, larĝe malfermitaj de miro. Sendube li ion vidis tie, sed Biterąj vane penis ekscii, kio tio estis. En tiaj okazoj ŝi genufleksis antaŭ la amiko, ĉirkaŭprenis per siaj maldikaj manetoj la moviĝeman, varman nukon kaj, kisante la malsekan buŝegon, diris:
+Bovĉjo havis ankaŭ aliajn, eksterordinarajn kaj rimarkin-dajn kutimojn. Dum la ŝajne plej furioza kurado kaj petola-do li iafoje haltis sen ia kaŭzo, larĝe disstarigis la kurbajn piedojn, levis la orelojn grandajn kiel ŝoveliloj kaj rigardis tute malplenan lokon per okuloj, larĝe malfermitaj de miro. Sendube li ion vidis tie, sed Biterĥj vane penis ekscii, kio tio estis. En tiaj okazoj ŝi genufleksis antaŭ la amiko, ĉirkaŭprenis per siaj maldikaj manetoj la moviĝeman, varman nukon kaj, kisante la malsekan buŝegon, diris:
 
 —Malsaĝa Bovĉjo! Estas nenio, trankviliĝu. Ni iru en la jurton, ĉar Anka baldaŭ alpelos Patrinjon!
 
-Ilia amikeco tiel grandiĝis, ke Biterąj metis al Bovĉjo en la
+Ilia amikeco tiel grandiĝis, ke Biterĥj metis al Bovĉjo en la
 
 
 trogon ”por ĉiam” la belajn, skulptitajn ludilojn donacitajn al ŝi. ŝi eĉ volis dormi kun li eli lia angulo post la kameno, sed Anka ne konsentis.
@@ -1856,7 +1856,7 @@ trogon ”por ĉiam” la belajn, skulptitajn ludilojn donacitajn al ŝi. ŝi e�
 
 Via ronkado timigus lin kaj li povus sufokiĝi per la ŝnuro aŭ rompi la piedon. La bruto ankaŭ devas havi liberantempon.
 
-Biterąj tre bone sciis, kio estas ”libera tempo”, ĉar ŝi preskaŭ neniam havis ĝin, precipe post la alveno de la bovino. Al la devo balai la ĉambron, porti akvon, kolekti vergaĵon, okzaIon, herbojn, berojn, aliĝis la zorgado pri la bovino. ĉiam la knabino devis scii, kie ŝi estas. Kiam ŝi ne vidis la bovinon de la plata tegmento de la jurto, ŝi iris en la arbetaĵon, sur la marĉojn, kie ankoraŭ multe da kuloj estis. La granda, varma korpo de la besto, longa, moviĝema vosto, brilaj kornoj, fra-pantaj hufoj, ruĝa lango, nigraj, elstarantaj okuloj, rapidaj senpaciencaj movoj, kiam ŝi pelis for la insektojn aŭ kuris en la jurton blekante kaj balancante la mamojn, — ĉio tio senĉese plenigis la infanon per timo, kiun eĉ la amo al Bovĉjo ne povis forigi. — ”ŝi ja estas lia patrinjo!” — trankviligis ŝi sin mem. Sed malgraŭ tio, kiam ŝi devis peli la erarintan bovinon hejmen, ŝi prenis grandan branĉon kaj, kaŝinte sin post la arboj, ŝi laŭte kriis:
+Biterĥj tre bone sciis, kio estas ”libera tempo”, ĉar ŝi preskaŭ neniam havis ĝin, precipe post la alveno de la bovino. Al la devo balai la ĉambron, porti akvon, kolekti vergaĵon, okzaIon, herbojn, berojn, aliĝis la zorgado pri la bovino. ĉiam la knabino devis scii, kie ŝi estas. Kiam ŝi ne vidis la bovinon de la plata tegmento de la jurto, ŝi iris en la arbetaĵon, sur la marĉojn, kie ankoraŭ multe da kuloj estis. La granda, varma korpo de la besto, longa, moviĝema vosto, brilaj kornoj, fra-pantaj hufoj, ruĝa lango, nigraj, elstarantaj okuloj, rapidaj senpaciencaj movoj, kiam ŝi pelis for la insektojn aŭ kuris en la jurton blekante kaj balancante la mamojn, — ĉio tio senĉese plenigis la infanon per timo, kiun eĉ la amo al Bovĉjo ne povis forigi. — ”ŝi ja estas lia patrinjo!” — trankviligis ŝi sin mem. Sed malgraŭ tio, kiam ŝi devis peli la erarintan bovinon hejmen, ŝi prenis grandan branĉon kaj, kaŝinte sin post la arboj, ŝi laŭte kriis:
 
 —Hot! hot!
 
@@ -1865,7 +1865,7 @@ La bovino mire ŝin rigardis kaj iris malrapide al la jurto, alvokante per bleko
 —Miaj okuloj ankoraŭ vidas vin. Mi ankoraŭ sentas vian
 
 
-odoron antaŭ mia morto … Sed Salban ne ĝisvivis, ne ĝisvivis!… — plendis Kutuja˛sit.
+odoron antaŭ mia morto … Sed Salban ne ĝisvivis, ne ĝisvivis!… — plendis Kutujaĥsit.
 
 Ilia vivo ekfluis pli rapide, novaj esperoj vizitis iliajn korojn, revenis la antaŭaj kutimoj. Gregorio falĉis la tutan tagon. An-ka rastis kaj sekigis la fojnon. Cetere, kion ŝi ne faris? De la tago, kiam ŝi akiris la bovinon, la dezirego labori konsumis ŝin.
 
@@ -1904,7 +1904,7 @@ Gregorio, instigita de la edzino, ekinteresiĝis pri la mastrumaj laboroj kaj zo
 
 Neniu malhelpis ilin. Kontraŭe, unu tagon ili trovis ĉe la bordo la propran boaton kaj en ĝi la remilon kaj tri retojn sur la fundo. En la beko de la boato estis metita malgranda, ligna kruco.
 
-La okazo tre ekscitis ĉiujn kaj timigis Ankan. ŝi nevolonte parolis pri ĝi. Foje, kiam ŝi forestis, Kutuja˛sit scivole demandis Gregorion:
+La okazo tre ekscitis ĉiujn kaj timigis Ankan. ŝi nevolonte parolis pri ĝi. Foje, kiam ŝi forestis, Kutujaĥsit scivole demandis Gregorion:
 
 —Kion vi dirus, se ŝi … revenus?
 
@@ -1917,9 +1917,9 @@ La okazo tre ekscitis ĉiujn kaj timigis Ankan. ŝi nevolonte parolis pri ĝi. F
 
 —En ĉiu okazo estu singarda, Gregorio! — ĝemis la maljunulino.
 
-Ree la ombro de tiu virino ekpendis super ilia vivo kiel nigra nubo. Anka ne lasis plu la edzon al la rivereto, ŝi mem kun Biterąj iris al la baro.
+Ree la ombro de tiu virino ekpendis super ilia vivo kiel nigra nubo. Anka ne lasis plu la edzon al la rivereto, ŝi mem kun Biterĥj iris al la baro.
 
-Unu tagon ŝi revenis kun multepeza korbo, plena de fiŝoj, kiam ŝi rimarkis apud ilia propra boato alian, fremdan. ŝi ne amis la surprizojn, ŝia koro ekbatis pli rapide. En la jurto Fluo sidis ĉe la tablo kaj senĝene babilis kun Kutuĵa˛sit.
+Unu tagon ŝi revenis kun multepeza korbo, plena de fiŝoj, kiam ŝi rimarkis apud ilia propra boato alian, fremdan. ŝi ne amis la surprizojn, ŝia koro ekbatis pli rapide. En la jurto Fluo sidis ĉe la tablo kaj senĝene babilis kun Kutuĵaĥsit.
 
 —Vi vivas, Fluo? Kaj ni jam enterigis vin! — ekkriis Anka kun sincera ĝojo.
 
@@ -1939,7 +1939,7 @@ Fluo gratis la mentonon kaj deturnis la vizaĝon de ŝia rigardo.
 
 —ĉe vi pli bone estas! — respondis li evite kaj montris la malfermitan pordon, post kiu sur la herbejo la falĉilo de Gregorio sonis.
 
-—Kuru, Biterąj … voku la mastron! Diru, ke Fluo venis …
+—Kuru, Biterĥj … voku la mastron! Diru, ke Fluo venis …
 
 —Reviviĝinta?
 
@@ -1979,7 +1979,7 @@ diris plende Fluo. — Donu la falĉilon, Gregorio, mi provos, ĉu mi ne forgesi
 Li restis ĉe ili ĝis la vespero. Li atente rigardis la bovinon kaj donis kelkajn saĝajn konsilojn; li karesis Bovĉjon, kisis
 
 
-Biterąjon kaj donacis al ŝi grasan fumaĵitan fiŝon. Anka verŝis al li iom da lakto en sitelon el betula ŝelo.
+Biterĥjon kaj donacis al ŝi grasan fumaĵitan fiŝon. Anka verŝis al li iom da lakto en sitelon el betula ŝelo.
 
 —Eble vi restos dum la nokto?… Ventas, leviĝos altaj ondoj!… — ili logis lin.
 
@@ -2023,7 +2023,7 @@ Se la riproĉoj kaj la kolero ne ĉesis, Anka prenis lian manon kaj kondukis lin
 
 ŝi ne permesis preni la provizojn, kolektitajn por la vintro, ŝi eĉ pligrandigis ilin.
 
-—Benita estu la mano, kiu sendis ŝin por malgrandigi niajn dolorojn! — laŭte preĝis Kutuja˛sit, senĉese tremanta de la malvarmo.
+—Benita estu la mano, kiu sendis ŝin por malgrandigi niajn dolorojn! — laŭte preĝis Kutujaĥsit, senĉese tremanta de la malvarmo.
 
 Sed tio ne daŭris longe. Foje vespere la pordo subite malfermiĝis kaj Fluo kovrita de koto aperis en la jurto. Post li eniris Mergenj, maldikiĝinta, kun okuloj brilantaj kiel du torĉoj.
 
@@ -2038,9 +2038,7 @@ angulon kaj ĵetis la ligaĵon kun sia havo sur la antaŭan lokon.
 
 Ili akceptis ŝin; ĉu eble estis rifuzi? Ili tute ne intencis venĝi al ŝi ŝiajn atakojn. La domo apartenas al tiuj, kiuj bezonas varmon kaj rifuĝejon. Cetere ili ne povus kontraŭstari. Mergenj ekscitita, helpata de Fluo, kuraĝus ĉion fari.
 
-Sed kune kun ŝi malĝojo eniris en la jurton. ŝi nenion faris; kiel ordinare, ŝi parolis malmulte; la tutan tagon ŝi sidis ĉe la fajrujo kaj malŝpare bruligis vergaĵon, kiun Biterąj portis sur siaj maldikaj ŝultroj. La altkreska figuro de Mergenj, la severaj trajtoj de ŝia vizaĝo, la akraj brilaj okuloj silentigis ĉiun paroladon; ili parolis libere nur malantaŭ la pordo, kiam Mergenj ĉeestis, Fluo ne ŝercis. Anka tremis ĉiam, kiam la rigardo de la krimulino trafis ŝian vizaĝon aŭ fingrojn. La dolĉa bonkoreco, kiu antaŭ nelonge beligis la vizaĝon de la feliĉa mastrino, velkis kaj malaperis; ĝi ne konsolis plu la malfeliĉulojn dum la plej doloraj momentoj. ŝiaj antaŭzorgaj intencoj renkontis ĉiam diversajn neforigeblajn malhelpojn. Kutuja˛-
-
-sit ofte ne havis akvon por siaj vundoj, ĉar Mergenj bezonis la vazon; la vestoj ne estis ĝustatempe rebonigitaj, ĉar Anka povis kudri nur ĉe la fajro, ŝi do devis atendi, ĝis Mergenj foriros de la kameno. ĉiu pli laŭta parolado, vekinta Mergenjon, kaŭzis riveron da malbenoj kaj insultoj. Biterąj ne sciis, kiam ŝi devis balai la ĉambron, ĉar Mergenj ekstreme koleris pro la polvo. Insultita, batita kaj timigita, la knabineto ne kuraĝis iafore iri al sia kuŝejo. Malgraŭ la malpermeso de Anka, ŝi tiam ekdormis, apogante la vizaĝeton al la dorso de Bovĉjo.
+Sed kune kun ŝi malĝojo eniris en la jurton. ŝi nenion faris; kiel ordinare, ŝi parolis malmulte; la tutan tagon ŝi sidis ĉe la fajrujo kaj malŝpare bruligis vergaĵon, kiun Biterĥj portis sur siaj maldikaj ŝultroj. La altkreska figuro de Mergenj, la severaj trajtoj de ŝia vizaĝo, la akraj brilaj okuloj silentigis ĉiun paroladon; ili parolis libere nur malantaŭ la pordo, kiam Mergenj ĉeestis, Fluo ne ŝercis. Anka tremis ĉiam, kiam la rigardo de la krimulino trafis ŝian vizaĝon aŭ fingrojn. La dolĉa bonkoreco, kiu antaŭ nelonge beligis la vizaĝon de la feliĉa mastrino, velkis kaj malaperis; ĝi ne konsolis plu la malfeliĉulojn dum la plej doloraj momentoj. ŝiaj antaŭzorgaj intencoj renkontis ĉiam diversajn neforigeblajn malhelpojn. Kutujaĥsit ofte ne havis akvon por siaj vundoj, ĉar Mergenj bezonis la vazon; la vestoj ne estis ĝustatempe rebonigitaj, ĉar Anka povis kudri nur ĉe la fajro, ŝi do devis atendi, ĝis Mergenj foriros de la kameno. ĉiu pli laŭta parolado, vekinta Mergenjon, kaŭzis riveron da malbenoj kaj insultoj. Biterĥj ne sciis, kiam ŝi devis balai la ĉambron, ĉar Mergenj ekstreme koleris pro la polvo. Insultita, batita kaj timigita, la knabineto ne kuraĝis iafore iri al sia kuŝejo. Malgraŭ la malpermeso de Anka, ŝi tiam ekdormis, apogante la vizaĝeton al la dorso de Bovĉjo.
 
 Dume Mergenj, en la varma jurto kaj ĉirkaŭita de oportu-naĵoj, rapide resaniĝis. Post unu semajno ŝi ordonis, ke oni montru al ŝi ŝiajn riĉaĵojn, kiujn Fluo dum du tagoj transportis de la insulo. ŝi havis grandajn provizojn da fiŝa oleo kaj da sekigitaj fiŝoj, fine vestojn, vazojn, armilojn, — ĉion tion ŝi ŝtelis en la loĝejoj de fiŝkaptistoj, kiuj forlasis la hejmon dum la kaptado. ŝi rigardis ĉion fiere kiel batalisto.
 
@@ -2118,16 +2116,16 @@ Fluo, kiu timis, ke la virinoj batos unu la alian, miris pro la trankvilo de Ank
 
 mi komencos kun Gregorio haki stangojn kaj trabojn …
 
-Gregorio, al kiu Anka komunikis siajn intencojn, flame ek-laboris. Dum kelke da tagoj ili starigis la stangojn kaj metis la tabulojn. Anka kaj Biterąj ŝmiris la murojn per argilo kaj surĵetis teron ĝis la tegmento.
+Gregorio, al kiu Anka komunikis siajn intencojn, flame ek-laboris. Dum kelke da tagoj ili starigis la stangojn kaj metis la tabulojn. Anka kaj Biterĥj ŝmiris la murojn per argilo kaj surĵetis teron ĝis la tegmento.
 
 La eta jurto havis kamenon, du fenestretojn, plankon parte
 
 
 kovritan per tabuloj, parte per argilo. i estis tiel malgranda, ke la bovino preskaŭ tute ĝin plenigis. Nur inter la kameno kaj trogo estis malgranda spaco, kie oni povis starigi kuŝejon por du homoj. Mergenj ĉion rimarkis, sed ŝi silentis. Ankaŭ ŝi havis planojn por la tempo, kiam Anka kuŝos graveda en la stalo. Sur la tegmenton de la jurto kaj sur la nordan muron ili ĵetis fojnon, provizon, kiun ili bezonis por la brutoj. Baldaŭ ili solene enkondukis Bovĉjon kaj lian patrinon en la novan loĝejon, kaj en la sekvinta tago Gregorio kaj Anka transportis en la stalon siajn litaĵojn.
 
-En la komenco ili pasigis tie nur la noktojn; poste ili pli kaj pli frue kuris en sian dometon; pli kaj pli longe brulis en ĝia kameno gaja fajreto. Biterąj sidis tie senĉese; ŝi eĉ dormus tie, se ne mankus libera loko. Sed la jurto intence pro la varmo estis konstruita tiel malgranda, ke restis nur mallarĝa, malalta trairo inter la muro kaj la flanko de la bruto. Sed tio detenis nek Biterąjon, nek Fluon, kiu vizitis la najbarojn ”de tempo al tempo”. Por regali la gastojn, la geedzoj kuiris teon el arbaraj herboj. Mergenj tutajn longajn vesperojn pasigis sola en la jurto kaj nur la ĝemoj de Kutuja˛sit rompis la tom-ban silenton de la forlasita domo.
+En la komenco ili pasigis tie nur la noktojn; poste ili pli kaj pli frue kuris en sian dometon; pli kaj pli longe brulis en ĝia kameno gaja fajreto. Biterĥj sidis tie senĉese; ŝi eĉ dormus tie, se ne mankus libera loko. Sed la jurto intence pro la varmo estis konstruita tiel malgranda, ke restis nur mallarĝa, malalta trairo inter la muro kaj la flanko de la bruto. Sed tio detenis nek Biterĥjon, nek Fluon, kiu vizitis la najbarojn ”de tempo al tempo”. Por regali la gastojn, la geedzoj kuiris teon el arbaraj herboj. Mergenj tutajn longajn vesperojn pasigis sola en la jurto kaj nur la ĝemoj de Kutujaĥsit rompis la tom-ban silenton de la forlasita domo.
 
-Sed de ekstere ridoj kaj gaja babilado flugis. Tiam Mergenj komencis longan, malĝojan kaj sovaĝan kanton, per kiu ŝi kvazaŭ volus silentigi la najbarojn; pli ofte ŝi iris eksteren, aŭskultis avide la paroladojn, fine vokis Biterąjon kaj Fluon, pretekstante, ke estas jam malfrue, ke jam venis tempo dormi.
+Sed de ekstere ridoj kaj gaja babilado flugis. Tiam Mergenj komencis longan, malĝojan kaj sovaĝan kanton, per kiu ŝi kvazaŭ volus silentigi la najbarojn; pli ofte ŝi iris eksteren, aŭskultis avide la paroladojn, fine vokis Biterĥjon kaj Fluon, pretekstante, ke estas jam malfrue, ke jam venis tempo dormi.
 
 —Morgaŭ vi ree leviĝos por la laboro tagmeze. Sufiĉe jam vi babilis!
 
@@ -2160,7 +2158,7 @@ Sed ŝi konis iun, por kiu ŝi estus bona kaj cedema.
 
 —Silentu kaj iru for!
 
-ĉiuj tagoj similis unu la alian: la sama izoleco, krakado de la fajro en la kameno, ĝemoj de Kutuja˛sit, kaj ekstere bru-ado de voĉoj. Iu rakontas fabelojn kaj kantas, lerte imitante voĉojn de homoj, herooj, mirindaj ĉevaloj, potencaj malami-koj kaj … dioj.
+ĉiuj tagoj similis unu la alian: la sama izoleco, krakado de la fajro en la kameno, ĝemoj de Kutujaĥsit, kaj ekstere bru-ado de voĉoj. Iu rakontas fabelojn kaj kantas, lerte imitante voĉojn de homoj, herooj, mirindaj ĉevaloj, potencaj malami-koj kaj … dioj.
 
 ŝajnis al ŝi, ke ŝi rekonas la voĉon de Gregorio. Li malofte rakontis fabelojn. ŝi tre volonte aŭskultis lin. ŝi eliris antaŭ la
 
@@ -2183,7 +2181,7 @@ Kial vi aŭskultas tiel avide?
 
 Tion ĉi li ofte kantis al ŝi.
 
-Mergenj vivege malfermis la pordon. Lumigitaj de la fajro ili sidis avide aŭskultante. Fluo kaj Biterąj apogis la vizaĝojn sur la manplatoj. Anka ne deturnis de la edzo la okulojn. Neniu rimarkis, ke iu rigardas en la jurton. Nur la bovino turnis la kornojn al Mergenj kaj ŝiaj okuloj ekbrilis.
+Mergenj vivege malfermis la pordon. Lumigitaj de la fajro ili sidis avide aŭskultante. Fluo kaj Biterĥj apogis la vizaĝojn sur la manplatoj. Anka ne deturnis de la edzo la okulojn. Neniu rimarkis, ke iu rigardas en la jurton. Nur la bovino turnis la kornojn al Mergenj kaj ŝiaj okuloj ekbrilis.
 
 —Fluo, tuj venu! — subite eksonis raŭka voĉo kaj tremigis la korojn de la ĉeestantoj.
 
@@ -2194,7 +2192,7 @@ Mergenj vivege malfermis la pordon. Lumigitaj de la fajro ili sidis avide aŭsku
 —Kio okazis? — demandis Fluo, gratante la kapon, kiam li venis en la jurton kaj rigardis en la fajrajn okulojn de la virino.
 
 
-—Dum la tuta tago mi ne aŭdas homan voĉon … Mi ne vidas homan vizaĝon … ĉiam la krioj kaj ĝemoĵ de mortiĝanta Kutuja˛sit!… Kaj vi tie festenas!… Sufiĉe!… Mi ne permesos!…
+—Dum la tuta tago mi ne aŭdas homan voĉon … Mi ne vidas homan vizaĝon … ĉiam la krioj kaj ĝemoĵ de mortiĝanta Kutujaĥsit!… Kaj vi tie festenas!… Sufiĉe!… Mi ne permesos!…
 
 Vi dufoje trinkas teon … al la aliaj lakto kaj butero mankas …
 
@@ -2218,14 +2216,14 @@ Diru al ili, ke mi volas, ordonas, ke ili ree loĝu kun ni, ke alie mi elpelos l
 
 … Antaŭe vi volis preni ŝian edzon, nun la bovinon … Mi pensis, ke vi jam fariĝis pli bona …
 
-ŝi ekridis kaj forpuŝis lin. En la jurton time eniris Biterąj.
+ŝi ekridis kaj forpuŝis lin. En la jurton time eniris Biterĥj.
 
 —Vi estas malsaĝa. Ni vidos, kion diros morgaŭ via bela pupo.
 
 ŝi iris en la angulon kaj deĵetis la vestojn. Fluo senvestigis sin kaj meditis.
 
 
-—Kion ŝi celas? Ne eble estas kompreni la virinon!… Ili estas tute malsaĝaj. Morgaŭ sendube ili elŝiros harojn unu al la alia … Mi devas antaŭsciigi Gregorion. Jen mia konsilo: en la stalo dormu Anka kun Biterąj, kaj Gregorio ĉi tie … tiam Anka kvazaŭ forestus … aŭ Mergenj dormu tie, tio estus plej bona. …
+—Kion ŝi celas? Ne eble estas kompreni la virinon!… Ili estas tute malsaĝaj. Morgaŭ sendube ili elŝiros harojn unu al la alia … Mi devas antaŭsciigi Gregorion. Jen mia konsilo: en la stalo dormu Anka kun Biterĥj, kaj Gregorio ĉi tie … tiam Anka kvazaŭ forestus … aŭ Mergenj dormu tie, tio estus plej bona. …
 
 La plano trankviligis lin. Laca de la laboro, li tuj profunde ekdormis.
 
@@ -2242,27 +2240,27 @@ Malvarma tremo kuris sur ŝia dorso.
 
 stalo aperis antaŭ ŝiaj okuloj, kvazaŭ fantomo … Delikata fu-ma strio supreniris el la kamentubo.
 
-Sovaĝa ĝojo ekbrilis en ŝiaj okuloj kaj ŝi revenis en la jurton. ŝi atente aŭskultis kaj konvinkiĝinte, ke Fluo dormas, ke Kutuja˛sit ne ĝemas pli laŭte ol ordinare, ŝi kaptis la brulaĵon, elkuris kaj enŝovis ĝin en la fojnon, kiu kovris la nordan muron de la stalo. Poste ŝi rapide revenis, sed ne povis resti en la jurto. ŝi ree elkuris ekscitita kaj forgesis fermi la pordon. La sangaj langoj de la fajro jam lekis la murojn kaj la tegmenton de la stalo. La matena venteto disblovis la flamojn. Mergenj rapide alrulis trabon kaj baris la pordon. Preskaŭ en la sama momento la brutoj ekblekis, pala vizaĝo kaj manoj aperis en la fenestreto, eksonis fortega frapado al la pordo kaj terura laŭta krio:
+Sovaĝa ĝojo ekbrilis en ŝiaj okuloj kaj ŝi revenis en la jurton. ŝi atente aŭskultis kaj konvinkiĝinte, ke Fluo dormas, ke Kutujaĥsit ne ĝemas pli laŭte ol ordinare, ŝi kaptis la brulaĵon, elkuris kaj enŝovis ĝin en la fojnon, kiu kovris la nordan muron de la stalo. Poste ŝi rapide revenis, sed ne povis resti en la jurto. ŝi ree elkuris ekscitita kaj forgesis fermi la pordon. La sangaj langoj de la fajro jam lekis la murojn kaj la tegmenton de la stalo. La matena venteto disblovis la flamojn. Mergenj rapide alrulis trabon kaj baris la pordon. Preskaŭ en la sama momento la brutoj ekblekis, pala vizaĝo kaj manoj aperis en la fenestreto, eksonis fortega frapado al la pordo kaj terura laŭta krio:
 
 —Savu!… Brulas!… Malfermu!…
 
-Fluo, Biterąj, eĉ Kutuja˛sit elkuris el la jurto. — Kie brulas? Kio brulas? — ripetis ili sensence, kvankam tute proksime de ili staris la flama amaso. En ĝia interno bruis akraj voĉoj de doloro kaj malespero, plendaj blekoj de la brutoj kaj la terura batalo pro la vivo. Fine Fluo rimarkis la baritan pordon, saltis al ĝi. Kvankam la flamoj, kvazaŭ serpentoj, volvis sin ĉirkaŭ liaj nudaj brakoj, li forpuŝis la trabon kaj malfermis la pordon. En la sama momento granda kapo de bovino aperis, sed la bruto ne povis jam eliri, falis kaj ĝia korpo ŝtopis la pordon. Fluo penis ŝin eltiri; li batis, ŝiris ŝin, sed la malfeliĉa besto ne povis leviĝi, ĝi nur tremis kaj blekis. Subite, kvazaŭ puŝita eksteren, la bovino ĵetis sin antaŭen kaj ŝia brusto ekbatis la kadron de la pordo. La duone forbrulinta muro ŝanceliĝis kaj ĝiaj traboj falis sur Fluon kaj la bovinon. Amaso da brulaĵoj kovris ilin. Nur la piedoj de la malfeliĉulo, liaj vunditaj piedoj restis liberaj. Li penis leviĝi kaj liberiĝi el la terura kaptilo. Mergenj rapidis al li kaj, forgesinte pri la danĝero, komencis disĵeti la brulantan lignon.
+Fluo, Biterĥj, eĉ Kutujaĥsit elkuris el la jurto. — Kie brulas? Kio brulas? — ripetis ili sensence, kvankam tute proksime de ili staris la flama amaso. En ĝia interno bruis akraj voĉoj de doloro kaj malespero, plendaj blekoj de la brutoj kaj la terura batalo pro la vivo. Fine Fluo rimarkis la baritan pordon, saltis al ĝi. Kvankam la flamoj, kvazaŭ serpentoj, volvis sin ĉirkaŭ liaj nudaj brakoj, li forpuŝis la trabon kaj malfermis la pordon. En la sama momento granda kapo de bovino aperis, sed la bruto ne povis jam eliri, falis kaj ĝia korpo ŝtopis la pordon. Fluo penis ŝin eltiri; li batis, ŝiris ŝin, sed la malfeliĉa besto ne povis leviĝi, ĝi nur tremis kaj blekis. Subite, kvazaŭ puŝita eksteren, la bovino ĵetis sin antaŭen kaj ŝia brusto ekbatis la kadron de la pordo. La duone forbrulinta muro ŝanceliĝis kaj ĝiaj traboj falis sur Fluon kaj la bovinon. Amaso da brulaĵoj kovris ilin. Nur la piedoj de la malfeliĉulo, liaj vunditaj piedoj restis liberaj. Li penis leviĝi kaj liberiĝi el la terura kaptilo. Mergenj rapidis al li kaj, forgesinte pri la danĝero, komencis disĵeti la brulantan lignon.
 
 Subite la vento ekblovis pli forte, el la interno de la domo elflugis nuboj de nigra fumo kaj sangaj flamoj, kiel multpikila lango de grandega drako, ĉirkaŭis Mergenjon; samtempe la tuta konstruaĵo, jam kliniĝinta al ŝi, ŝanceliĝis kaj disfalis. La ĉefa trabo de la tegmento trafis ŝian bruston, renversis ŝin kaj premegis al la tero. Furioze ĝemegante ŝi tordiĝis en la brulanta lignaro. Fine ŝi silentiĝis.
 
-La leviĝanta suno oris la grizajn fumojn de la brulo kaj la figurojn de Biterąj kaj Kutuja˛sit ŝtoniĝintajn de teruro.
+La leviĝanta suno oris la grizajn fumojn de la brulo kaj la figurojn de Biterĥj kaj Kutujaĥsit ŝtoniĝintajn de teruro.
 
 
 XII
 
-Kutuja˛sit tuj revenis en la jurton, kuŝiĝis kaj ne leviĝis plu. ŝi mortis post kelkaj tagoj. Biterąj restis sola, preskaŭ senkonscia de teruro. ŝi havis nutraĵon en la provizejo, tre proksime, sed ŝi timis iri preter la mortintoj. ŝi nutris sin per muskoj, beroj de sovaĝa rozo, radikoj, kiujn ŝi povis kolekti proksime de la jurto. ŝi maldikiĝis, paliĝis, perdis la fortojn. La tempon liberan de la ĉasado kaj de la kolektadode la beroj, ŝi pasigis en la jurto, kvankam la malbonodoro de la putranta korpo de Kutuja˛sit venenigis la aeron. Fine la sorto sendis al ŝi liberanton. Foje vespere ŝi rimarkis lin, kiam ŝi revenis kun sitelo da akvo. i estis besto nigra kaj granda kiel la bovino. La knabineto ektremis de ĝojo. En la komenco ŝajnis al ŝi, ke ĝi efektive estas ilia bovino, ke nenio okazis, ke tuj Anka kaj Gregorio venos. Sed la gasto havis haroriĉan, trian-gulan buŝegon kaj grandajn ungegojn, posedis nek kornojn, nek voston. Rimarkinte ŝin, la besto haltis, sidiĝis kaj komencis grati sin per la posta piedo post la orelo. Biterąj tuj saltis en la jurton, rapide fermis la pordon kaj rigardis tra la fenestreto, kio okazos. La bruo timigis la beston, ĝi ekstaris sur la postaj piedoj kaj rigardis ĉirkaŭe. Estis silente, mallume, nur la lago, purpura de la vespera ĉielruĝo, bruis en la malproksimo; la gasto do trankviliĝis, aliris al la forbrulinta jurto, puŝis per la buŝego la nigriĝintan kapon de Mergenj kaj
+Kutujaĥsit tuj revenis en la jurton, kuŝiĝis kaj ne leviĝis plu. ŝi mortis post kelkaj tagoj. Biterĥj restis sola, preskaŭ senkonscia de teruro. ŝi havis nutraĵon en la provizejo, tre proksime, sed ŝi timis iri preter la mortintoj. ŝi nutris sin per muskoj, beroj de sovaĝa rozo, radikoj, kiujn ŝi povis kolekti proksime de la jurto. ŝi maldikiĝis, paliĝis, perdis la fortojn. La tempon liberan de la ĉasado kaj de la kolektadode la beroj, ŝi pasigis en la jurto, kvankam la malbonodoro de la putranta korpo de Kutujaĥsit venenigis la aeron. Fine la sorto sendis al ŝi liberanton. Foje vespere ŝi rimarkis lin, kiam ŝi revenis kun sitelo da akvo. i estis besto nigra kaj granda kiel la bovino. La knabineto ektremis de ĝojo. En la komenco ŝajnis al ŝi, ke ĝi efektive estas ilia bovino, ke nenio okazis, ke tuj Anka kaj Gregorio venos. Sed la gasto havis haroriĉan, trian-gulan buŝegon kaj grandajn ungegojn, posedis nek kornojn, nek voston. Rimarkinte ŝin, la besto haltis, sidiĝis kaj komencis grati sin per la posta piedo post la orelo. Biterĥj tuj saltis en la jurton, rapide fermis la pordon kaj rigardis tra la fenestreto, kio okazos. La bruo timigis la beston, ĝi ekstaris sur la postaj piedoj kaj rigardis ĉirkaŭe. Estis silente, mallume, nur la lago, purpura de la vespera ĉielruĝo, bruis en la malproksimo; la gasto do trankviliĝis, aliris al la forbrulinta jurto, puŝis per la buŝego la nigriĝintan kapon de Mergenj kaj
 
 
 komencis disŝiri ŝian korpon. La tutan nokton ĝi bruis kaj rulis la trabojn.
 
 Matene sur la loko, kie la mortintoj estis, kuŝis nur blankaj ostoj kaj sangaj restaĵoj, disĵetitaj inter la karboj. La urso dormis apude, enŝovinte la buŝegon inter la piedegojn. Du tagojn ĝi festenis antaŭ la pordo de la jurto. En la lasta nokto oni ĝin malhelpis, sed ĝi ne foriris. Matene la knabineto ree ekvidis ĝin sur la sama loko. i dormis en la suno … Soifo kaj malsato ekstreme ŝin turmentis, sed ŝi ne kuraĝis eliri … Preskaŭ senviva ŝi sidiĝis en anguleto kaj sonĝis pri la verdaj arbaroj, pri la lando ĉe la grandega lago, kie feliĉaj homoj loĝas, kie libere kuras infanoj, kaj bovidoj … Murmuro en la fenestro vekis ŝin. Piedego armita per ungegoj kaj granda, haroriĉa buŝego preskaŭ samtempe enŝovis sin, sed la truo estis tro malgranda … La okuloj de la urso kolere ekbrilis, ĝi eliĝis … Sed ĝi ne cedis … i iris ĉirkaŭ la jurto kaj piedfrapis sur la herboj. Fine ĝi saltis mallerte sur la tegmenton, kiu ekkrakis sub ĝia pezo … i gratis, fosis la teron, dispuŝis la trabojn; post momento ili disiĝis, falis internen, kaj en la hela truo aperis kapo kun sangaj okuloj.
 
-La besto rigardis en la jurton kaj malleviĝis internen. i haltis sur la planko, skuis de si la polvon, etendis la nazon, ekflaris kaj iris rekte al la lito de Kutuja˛sit. Sed subite ĝia rigardo renkontis la okulojn de Biterąj, kiuj brilis kiel du ru-benoj …
+La besto rigardis en la jurton kaj malleviĝis internen. i haltis sur la planko, skuis de si la polvon, etendis la nazon, ekflaris kaj iris rekte al la lito de Kutujaĥsit. Sed subite ĝia rigardo renkontis la okulojn de Biterĥj, kiuj brilis kiel du ru-benoj …
 
 i stariĝis sur la postaj piedoj, ekronkis kaj, stariginte la harojn, furioze spiregante, ĝi iris terura al la knabineto … ŝi ne moviĝis, ne kriis, eĉ ne ekĝemis, kiam ĝia piedego ekpre-megis ŝian maldikan korpeton al la benko.
 

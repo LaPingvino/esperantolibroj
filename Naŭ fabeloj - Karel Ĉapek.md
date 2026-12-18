@@ -22,9 +22,9 @@ NAŭ FABELOJ
 
 **de Josef Âapek**
 
-*El la ĉeą tradukis*
+*El la ĉeĥ tradukis*
 
-Josef Vondrouôek
+Josef Vondrouŝek
 
 
 *@omnibus.se*
@@ -423,7 +423,7 @@ Dum la princidino ankoraŭ dormis, la avino estis jam
 
 longe hejme, ĝojante, ke ŝi alportis tiom da mono, ke ŝi
 
-lasis Jurkan en la plej bonaj manoj, sed pleje ŝi ĝojis, ĉar transportisto ĵus alveturigis el la najbara regno ŝian ne-peton Vaôek.
+lasis Jurkan en la plej bonaj manoj, sed pleje ŝi ĝojis, ĉar transportisto ĵus alveturigis el la najbara regno ŝian ne-peton Vaŝek.
 
 
 **2**
@@ -782,11 +782,11 @@ la nigra kato sub la jako deflankiĝis supren al Vinohrady.
 
 Post unu horo alkuris ĉiosciulo, ke la sinjoro kun la
 
-nigra kato sub la jako sidas en gastejo en Straônice ĉe
+nigra kato sub la jako sidas en gastejo en Straŝnice ĉe
 
 glaso da biero.
 
-Sagazzi, ŝovsin, Leonov kaj Morney ensaltis en la preparitan aŭton kaj flugveturis al Straônice.
+Sagazzi, ŝovsin, Leonov kaj Morney ensaltis en la preparitan aŭton kaj flugveturis al Straŝnice.
 
 ”Knaboj,” diris Sagazzi, kiam ili alveturis tien, ”krimulon tiel ruzegan ni devas kapti per ruzo. Lasu min agi.”
 
@@ -804,7 +804,7 @@ belegaj, eĉ se iom melankoliaj okuloj. ”Jen li,” tuj komprenis la detektivo
 
 ”Sinjoro signor kavaliro,” li komencis hakparoli al li
 
-en misa ĉeą lingvo, ”mi vendas ŝnurojn, belajn, firmajn
+en misa ĉeĥ lingvo, ”mi vendas ŝnurojn, belajn, firmajn
 
 
 ŝnurojn, ili estas nedisŝireblaj, ŝnuroj kvazaŭ ferajn.”
@@ -1035,7 +1035,7 @@ pordo elflugis blanka kolombineto kun teneraj okuloj
 
 kaj ĉirkaŭflugadis mian kapon.”
 
-”A˛,” ekkriis ĉiuj; nur Morney diris ”Well.”
+”Aĥ,” ekkriis ĉiuj; nur Morney diris ”Well.”
 
 ”Per sabro mi dishakis tiun kolombineton,” daŭrigis la
 
@@ -1067,7 +1067,7 @@ Sciemulo, ĉieestinto kaj ĉiosciulo longe konsultiĝis,
 
 kiel agi kontraŭ la magiisto. Dume ili elfumis kvintalon
 
-da tabako, formanĝis kaj eltrinkis ĉion, kio estis ricevebla en Straônice, sed nenion elpensis. Fine ĉiosciulo diris: ”Knaboj, tiel ne eblas. Ni devas nin iom aerumi.”
+da tabako, formanĝis kaj eltrinkis ĉion, kio estis ricevebla en Straŝnice, sed nenion elpensis. Fine ĉiosciulo diris: ”Knaboj, tiel ne eblas. Ni devas nin iom aerumi.”
 
 Ili iris do eksteren, kaj apenaŭ ili venis antaŭ la gastejon, kiun alian ili tie vidis, ol la magiiston mem. Li sidis tie kaj tre scivole rigardis, kion ili faros.
 
@@ -1420,9 +1420,7 @@ per sia rapida flugilo la firmamenton, mi sciis, ke eble
 
 inter ili estas la magiisto, kiu akompanas min. Kiam
 
-fiŝeto fiksis la okulojn je mi el la marprofundo, mi sentis, ke eble li rigardas min per siaj okuloj. Kaj kiam hirundoj transflugante la maron malsupreniĝis sur velstangojn de nia ŝipo, mi estis preskaŭ certa, ke tiu blan-
-
-ka inter ili, tiu plej bela el ĉiuj, estis li.
+fiŝeto fiksis la okulojn je mi el la marprofundo, mi sentis, ke eble li rigardas min per siaj okuloj. Kaj kiam hirundoj transflugante la maron malsupreniĝis sur velstangojn de nia ŝipo, mi estis preskaŭ certa, ke tiu blanka inter ili, tiu plej bela el ĉiuj, estis li.
 
 Kaj estante jam en Aleksandrio, mi veturis sur la sankta rivero Nilo malsupren al Kairo. i estas urbo tiel granda, ke ĝi mem en si ne orientiĝus, se oni ne estus
 
@@ -1622,9 +1620,7 @@ tiun vian leteron.”
 
 zigzagoj aspektantaj kiel sekreta skribo. Poste el Bombajo mi trajnis en Kalikaton. En Hindio estas en la trajnoj bankuvoj anstataŭ sidiloj, por ke ne estu al oni tiel
 
-varme. Ni veturis tra dezertoj kaj arbaregoj. En densejoj mi vidis brili terurajn tigro-okulojn kaj en rivervadejoj mi renkontiĝis kun la saĝa rigardo de majestaj okuloj de blanka elefanto. Reĝa aglo devancadis nian traj-
-
-non kaj iriza papilio flirtis ĉe trajnfenestroj. En ĉio ĉi,
+varme. Ni veturis tra dezertoj kaj arbaregoj. En densejoj mi vidis brili terurajn tigro-okulojn kaj en rivervadejoj mi renkontiĝis kun la saĝa rigardo de majestaj okuloj de blanka elefanto. Reĝa aglo devancadis nian trajnon kaj iriza papilio flirtis ĉe trajnfenestroj. En ĉio ĉi,
 
 knaboj, mi sentis la proksimecon de la magiisto.
 
@@ -1666,11 +1662,11 @@ bastmatoj. Kaj sur ĝi tri brunaj histrionoj, malajoj, kaj
 
 ridrikanas je mi, kvazaŭ mi estus manĝebla. ’Nia nania
 
-pę ęm agasaki,’ hastparolas al mi unu el ili. ’A˛, ci
+pĥ ĥm agasaki,’ hastparolas al mi unu el ili. ’Aĥ, ci
 
 pulĉinelo,’ mi diras, ’kiel mi komprenu cin?’ ’Nia nania
 
-pę ęm Nagasaki,’ plu li klakparolas kaj ridas je mi laŭ
+pĥ ĥm Nagasaki,’ plu li klakparolas kaj ridas je mi laŭ
 
 maniero, pri kiu li eble opinias, ke ĝi estas ĉarma. Sed
 
@@ -1889,7 +1885,7 @@ al vi. Se mi dirus tion al vi, mi malkaŝus mian planon, kaj
 
 vi eskapus al mi.’
 
-’A˛,’ lamentis la magiisto, ’kompatu jam: Mi ne plu
+’Aĥ,’ lamentis la magiisto, ’kompatu jam: Mi ne plu
 
 povas dormi pro nura scivolemo, kio estas via plano.’
 
@@ -2055,7 +2051,7 @@ sub la jakon por reĝustigi kaj bandaĝi ĝian krureton.”
 
 ci diras, estas mensogo! Alkonduku ĉi tien atestanton, la
 
-gastejestron el Straônice!”
+gastejestron el Straŝnice!”
 
 Oni alkondukkis do tiun atestanton.
 
@@ -2158,7 +2154,7 @@ ia ĉielo? Sed ankaŭ mi havas belan sonĝon, kvazaŭ mi
 
 estus en la paradizo.”
 
-”Tio ne estas sonĝo,” diris la ŝtelisto, ”knaboj, ĉio estas palpebla; ĝuste mi palpas la lilian floron. A˛, se mi
+”Tio ne estas sonĝo,” diris la ŝtelisto, ”knaboj, ĉio estas palpebla; ĝuste mi palpas la lilian floron. Aĥ, se mi
 
 rajtus ĝin pluki!”
 
@@ -2189,7 +2185,7 @@ la okulojn kaj diris mallaŭte: ”Ne, sinjoro, ne al mi!”
 
 ”ĉar, sinjoro, mi ne meritas ĝin. Mi malriĉigis multajn,
 
-multajn homojn. A˛, sinjoro, kiel mi povus ĝui vinon?”
+multajn homojn. Aĥ, sinjoro, kiel mi povus ĝui vinon?”
 
 Tiam ekbrilis la okuloj de la magiisto, sed li mem diris
 
@@ -2201,7 +2197,7 @@ tablotukon.
 
 ”Sinjoro,” ekkriis malespere la murdinto, ”kial la vino
 
-rememorigas al mi la sangon? A˛, kial mi verŝis la sangon de senkulpulo! Ve al mi plej mizera!”
+rememorigas al mi la sangon? Aĥ, kial mi verŝis la sangon de senkulpulo! Ve al mi plej mizera!”
 
 La magiisto diris nenion, sed liaj okuloj ekflamis ankoraŭ pli hele. Kiam li estis verŝanta vinon al la batiĝulo, tiu ekkriis: ”Sinjoro, kion mi havu kun vino? Mi batmor-tigadis homojn pro senbridemo kaj lamigis ilin nur pro
 
@@ -2223,7 +2219,7 @@ La magiisto ekridetis kaj alpaŝis al la incendiinto:
 
 ”Mia sinjoro,” oponis la incendiinto, ”mi bruligis tegmenton super la kapo de tiuj, kiuj bonfaris al mi; nun ili
 
-estas almozuloj kaj petas pri peco da pano. A˛, se mi
+estas almozuloj kaj petas pri peco da pano. Aĥ, se mi
 
 povus prefere refreŝigi tiujn, kiujn mi maljustumis!”
 
@@ -2376,7 +2372,7 @@ Vaŝek ekruĝis kaj rapidis diri: ”Mi ne volas, princidino. La avino havas tio
 
 la princidino.
 
-”Tute ne,” diris Vaŝek, ”ni havas tiom da bu˛toj, laŭplaĉe.”
+”Tute ne,” diris Vaŝek, ”ni havas tiom da buĥtoj, laŭplaĉe.”
 
 ”Aŭ — aŭ —” pripensis la princidino, ”ĉu vi volus elekti iun el miaj ludiloj?”
 
@@ -2586,7 +2582,7 @@ pli rapide, ŝulitek vipkrakas, Ferdo kaj ĵano, nome ambaŭ ĉevaloj de nia avo
 
 glore kuras en la vilaĝon kaj elskuas nuran belodoron de
 
-la didonaco. Tiel infanoj, veturadis la mortinta Nukseto tra la tuta paro˛o.
+la didonaco. Tiel infanoj, veturadis la mortinta Nukseto tra la tuta paroĥo.
 
 Jes, tiutempe ankoraŭ estis neniuj deĉenigitaj aŭtomobiloj; tiam oni veturadis lante, orde kaj por ke tio estu
 
@@ -3051,9 +3047,7 @@ mi rondflugas kaj kveras, kaj kion mi havas por tiu laboro? Eĉ ne manplenon da 
 
 ĝuste sin lavis kaj kombis kaj nur la tutan tagon insultis: ke laŭdire en Dejvice estas enuo kaj tedo, pa, aliaj
 
-birdoj, tiuj onidire por la vintro forflugas suden, ekzemple al Riviero aŭ Egiptio, kiel sturnoj kaj cikonioj kaj hirundoj kaj najtingaloj, nur la pasero laboregu la tutan vivon en Dejvice. ’Kaj tiel ni ne lasos tion,’ krietis tiu pase-ro nomiĝanta Joĉjo; ’se povas flugi en Egiption ia hirun-
-
-do loĝanta ĉe la angulo, kial, hometoj, mi ne flugu tien?
+birdoj, tiuj onidire por la vintro forflugas suden, ekzemple al Riviero aŭ Egiptio, kiel sturnoj kaj cikonioj kaj hirundoj kaj najtingaloj, nur la pasero laboregu la tutan vivon en Dejvice. ’Kaj tiel ni ne lasos tion,’ krietis tiu pase-ro nomiĝanta Joĉjo; ’se povas flugi en Egiption ia hirundo loĝanta ĉe la angulo, kial, hometoj, mi ne flugu tien?
 
 Kaj nepre mi flugos tien, sciu, nur mi enpakos mian
 
@@ -3070,9 +3064,7 @@ mi eskapos aŭ fuĝos antaŭ ili, scias? scias? scias vi? Kaj
 
 kiam mi venkos ĉiujn, mi edziĝos al riĉa amerikanino kaj
 
-poste mi aĉetos palacon de Valdŝejn kaj tie sur la tegmento mi faros al mi neston, sed ne el ia ordinara pajlo, se el rizpajlo kaj marzolano kaj ratafio kaj el marherbo kaj ĉevalkrinoj kaj sciuraj vostetoj, he!’ — Tiel fanfa-
-
-ronis tiu pasero kaj ĉiumatene bruis, ke Dejvice’n li havas ĝisloke kaj ke li flugos al Riviero.”
+poste mi aĉetos palacon de Valdŝejn kaj tie sur la tegmento mi faros al mi neston, sed ne el ia ordinara pajlo, se el rizpajlo kaj marzolano kaj ratafio kaj el marherbo kaj ĉevalkrinoj kaj sciuraj vostetoj, he!’ — Tiel fanfaronis tiu pasero kaj ĉiumatene bruis, ke Dejvice’n li havas ĝisloke kaj ke li flugos al Riviero.”
 
 ”Kaj ĉu li flugis?” demandis la merlo de la pino.
 
@@ -3088,17 +3080,17 @@ tintaĵo aŭ mono por povi tranokti en gastejo, vi scias, ke
 
 la paseroj de ĉiam estas proletoj, ĉar dum la tuta tago ili
 
-nur flugetas sur tegmentoj. Mallonge, pasero Joĉjo atingis nur Kardaôova’n Æeâice kaj pluen li ne povis, li havis eĉ ne moneraĉon; eĉ li ĝojis, kiam la paserestro en
+nur flugetas sur tegmentoj. Mallonge, pasero Joĉjo atingis nur Kardaŝova’n Æeâice kaj pluen li ne povis, li havis eĉ ne moneraĉon; eĉ li ĝojis, kiam la paserestro en
 
 Kardaŝova Æeâice amike diris al li: ’Ci vagema fripono,
 
-ci nenifarulo, ĉu ci opinias, ke en Kardaôova Æeâice ni
+ci nenifarulo, ĉu ci opinias, ke en Kardaŝova Æeâice ni
 
 havas sufiĉe da ĉevalbuloj kaj ĉeval-ekstrementoj por ĉia
 
 vagulo, vagabondo aŭ senhejmulo? Se ci volas, ke ni
 
-permesu al ci restadon en Kardaôova Æeâice, ci rajtas
+permesu al ci restadon en Kardaŝova Æeâice, ci rajtas
 
 beki nek sur la placo, nek antaŭ gastejo, ankaŭ ne sur
 
@@ -3111,7 +3103,7 @@ remizeto ĉe la konskripcia numero kvindek sep. Jen subskribu la konskripcian li
 
 plu.’ — Tiel okazis, ke pasero Joĉjo el Dejvice, anstataŭ
 
-flugi al Riviero, restis en Kardaôova Æeâice.”
+flugi al Riviero, restis en Kardaŝova Æeâice.”
 
 ”ĉu li estas tie ĝis nun?” demandis la kolombo.
 
@@ -3119,19 +3111,19 @@ flugi al Riviero, restis en Kardaôova Æeâice.”
 
 tiu rakontis al mi pri li. Onidire nur li mokas la paserojn
 
-en Kardaôova Æeâice kaj nur brupepas: kia nura enuo kaj
+en Kardaŝova Æeâice kaj nur brupepas: kia nura enuo kaj
 
-tedo estas al pasero en Kardaôova Æeâice, nek tramon
+tedo estas al pasero en Kardaŝova Æeâice, nek tramon
 
 oni tie havas kiel en Dejvice, nek tiom da aŭtoj, nek
 
 sportejojn de Slavia kaj Sparta, nu, totale nenion; por
 
-nenio en la mondo li volas morti pro enuo en Kardaôova Æeâice, li havas ja inviton al Riviero kaj nur atendas,
+nenio en la mondo li volas morti pro enuo en Kardaŝova Æeâice, li havas ja inviton al Riviero kaj nur atendas,
 
 kiam venos al li mono el Dejvice. Kaj li tiom satparolis
 
-pri Dejvice kaj Riviero, ke ankaŭ en Kardaôova Æeâice la
+pri Dejvice kaj Riviero, ke ankaŭ en Kardaŝova Æeâice la
 
 paseroj komencis kredi, ke aliloke ili fartus pli bone, kaj
 
@@ -3176,7 +3168,7 @@ ke ĝi tion lernis; nur ĉiu hirundoj venu rigardi, ĝi montros al ili, kiel oni
 
 kaj ne el koto, kiel tion la malsaĝaj hirundoj faris ĝis
 
-nun. Kunflugis do ĉiuj hirundoj de Mnichovo Hradiôte
+nun. Kunflugis do ĉiuj hirundoj de Mnichovo Hradiŝte
 
 kaj Âaslav kaj Pĝelouâ, el Âesky Brod kaj Nymburk, jes
 
@@ -3204,7 +3196,7 @@ beketon kaj ek, jam ĝi flugis kun ĝi reen. Sed ĉar en la
 
 beketo estas humide, la kalko en la buŝo komencis dehidratiĝi kaj sibli kaj bruldolori. La hirundo ektimis, faligis la kalkograjneton kaj ekkriis: ’Nu do vi scias, kiel la kalko dehidratiĝas. Ajajaj, ĝi bruldoloras! Hu,hu, pikas!
 
-Oj, oj, oj, aąą˛, lalala ho, ve hu hu huj huj ho ve brr
+Oj, oj, oj, aĥĥĥ, lalala ho, ve hu hu huj huj ho ve brr
 
 uf ho ajajaj, fi, do tiel oni dehidratigas la kalkon!’ Kiam
 
@@ -3337,14 +3329,14 @@ pantofloj, brave manĝis kaj trinkis, kurte, li penadis en
 
 sia konsiderinda aĝo kaj respektinda dikeco tiel ĉarme,
 
-ke ĉiuj ĝojis pro li. Li havis, homo, la plej heroan ventron en la tuta paro˛o; ja, nia paro˛o ankaŭ fieris pri li.
+ke ĉiuj ĝojis pro li. Li havis, homo, la plej heroan ventron en la tuta paroĥo; ja, nia paroĥo ankaŭ fieris pri li.
 
-Iu tia alia en la paro˛o ne ekzistis: tiel dika kaj ruĝa, tiel ŝultrolarĝa kaj balanciranta, kun faltoj ĉirkaŭ la okuloj
+Iu tia alia en la paroĥo ne ekzistis: tiel dika kaj ruĝa, tiel ŝultrolarĝa kaj balanciranta, kun faltoj ĉirkaŭ la okuloj
 
 kaj kun tia rondeta nazo kaj dubla mentono.
 
 
-Ankaŭ en la aliaj paro˛oj ne ekzistis iu tia. Kiam li
+Ankaŭ en la aliaj paroĥoj ne ekzistis iu tia. Kiam li
 
 veturis al la vendoplaco en Hradec Králové, ĉiuj rigardis
 
@@ -3364,7 +3356,7 @@ tabakujon, kiu ampleksis funton da flartabako. Tiel li tie
 
 staris inter transportistoj kaj kampistoj, inter muelistojkaj muelejaj ĉarpentisatoj kaj parolis kaj rakontis, aŭ
 
-sidis en gastejo, se lin la kruroj doloris, kaj tie ili parolis kaj babilis kaj ŝercis. A˛, tiaj malnovmodaj kaj solidaj homoj ne plu ekzistas! Sed al mia praavo okazis aferoj
+sidis en gastejo, se lin la kruroj doloris, kaj tie ili parolis kaj babilis kaj ŝercis. Aĥ, tiaj malnovmodaj kaj solidaj homoj ne plu ekzistas! Sed al mia praavo okazis aferoj
 
 tute neordinaraj, kiaj nun ne plu okazas.
 
@@ -3430,9 +3422,7 @@ opinias, tute nenion ĝi pensis. La praavo do salutis: ”Bonan amuzon al vi ĉi
 
 fromaĝetojn kaj bieron. Kaj tiam unu el la rabistoj, kiu
 
-ĝuste ĝue regalis sin per eskapoloj, manĝante kun ili alterne kukumojn, glaciaĵon kaj kremtubetojn, diris: ”Bonan apetiton!” kaj la avo bele respondis: ”Ankaŭ kaj same,” ĉar li ŝatis bonkonduton. Sed kompreneble, la ra-
-
-bistoj, vidinte, kia honestulo falis en iliajn manojn, ne
+ĝuste ĝue regalis sin per eskapoloj, manĝante kun ili alterne kukumojn, glaciaĵon kaj kremtubetojn, diris: ”Bonan apetiton!” kaj la avo bele respondis: ”Ankaŭ kaj same,” ĉar li ŝatis bonkonduton. Sed kompreneble, la rabistoj, vidinte, kia honestulo falis en iliajn manojn, ne
 
 bonintencis kun li kaj volis je lia konto malnoble amuziĝi.
 
@@ -3505,7 +3495,7 @@ Poste ekkantis la Granda Arkifripono:
 
 *se kaptos cin oni, cia fino.” *
 
-La ˛oro:
+La ĥoro:
 
 *”ŝancon do havu sur tiu vojo, *
 
@@ -3521,7 +3511,7 @@ Gorĝotranĉulo:
 
 *ve al ci, se en kaptil’!” *
 
-La ˛oro:
+La ĥoro:
 
 *”Ul’ frata, frato, ek al foro, *
 
@@ -3538,13 +3528,13 @@ La Sanga Jiro:
 
 *Kaj cian vivon ŝatu.” *
 
-La ˛oro:
+La ĥoro:
 
 *”Adiaŭ, nia kamarilo, *
 
 *revidos ni nin sub pendumilo!” *
 
-Tiel kantis la rabistoj kaj tintigis ˛ore plenigitajn glasojn, dum la praavo tremis, ke ili povas kanti tiel teruran
+Tiel kantis la rabistoj kaj tintigis ĥore plenigitajn glasojn, dum la praavo tremis, ke ili povas kanti tiel teruran
 
 kanton kaj esti dume tiel gajaj. Rapide li meditis, kion
 
@@ -3647,11 +3637,11 @@ rabistoj, kiuj emas ŝerci, ne eblas ŝerci. Al la povra praavo restis nenio ali
 
 ĝemegante demeti siajn kotplenajn tibiingojn. Estis ege
 
-malfacile, nu jes! hejme ĉiam helpis lin dum la senbotigado la praavino, kaj kiam la praavino ne sufiĉis, do ankoraŭ la ceteraj virinoj el la dometo, maljuna Ôulitková
+malfacile, nu jes! hejme ĉiam helpis lin dum la senbotigado la praavino, kaj kiam la praavino ne sufiĉis, do ankoraŭ la ceteraj virinoj el la dometo, maljuna Ŝulitková
 
-kaj ankaŭ iam Maria Ôulitková kaj ankaŭ Anna kaj eble
+kaj ankaŭ iam Maria Ŝulitková kaj ankaŭ Anna kaj eble
 
-ankaŭ Roza kaj foje ankaŭ Ôulitek kaj Zelinka, kaj nun
+ankaŭ Roza kaj foje ankaŭ Ŝulitek kaj Zelinka, kaj nun
 
 li mem devis senbotiĝi! Fine la malfeliĉaj botoj estis for
 
@@ -3763,7 +3753,7 @@ turkon, urson, tamburiston, ĵongliston, paĝion kaj gurdiston. Li haltis en la 
 
 okulon, rigardis ĉirkaŭe kaj diris: ”Ah!” La vorto estas
 
-angla kaj ĉeę same signifas a˛! Poste li daŭrigis kun
+angla kaj ĉeĥ same signifas aĥ! Poste li daŭrigis kun
 
 angla trankvilo: ”Survoje surprizis nin tempesto, kaj mi
 
@@ -3788,7 +3778,7 @@ pri diverso instruita, de la efektiva homo preskaŭ nerekonebla. La tempesto res
 
 eta teatro survoje al la plej brilaj reĝaj kaj dukaj kortegoj, de kiuj mi havas multegajn laŭdajn rekonojn, ordenojn kaj distingojn.”
 
-”A˛,” ekmiris la Lordo, ”kion scias viaj moveblaj pupoj?”
+”Aĥ,” ekmiris la Lordo, ”kion scias viaj moveblaj pupoj?”
 
 ”Via ekselenco,” gibiĝis Lotrando kompleze, ”majstro
 
@@ -3800,9 +3790,7 @@ kaj mi permesos al mi plenhumile prezenti al vi mian
 
 tutan teatron.”
 
-Lordo Haveloko surokuligis la duan monoklon kaj eksidis meze de sia sekvantaro. Lotrando denove riverencis ĝis la planko kaj proklamis: ”Unu speciala prezentado por Lia Ekselenco Lordo Haveloko!” Li ektiris la fra-
-
-keton kaj kun sia blanka kravato kaj blankaj gantoj alpaŝis al Kokoteta, kiu staris tie en sia baletvesto senmove, eĉ ne palpebrumante, kiel vaksmanekeno en vitrino.
+Lordo Haveloko surokuligis la duan monoklon kaj eksidis meze de sia sekvantaro. Lotrando denove riverencis ĝis la planko kaj proklamis: ”Unu speciala prezentado por Lia Ekselenco Lordo Haveloko!” Li ektiris la fraketon kaj kun sia blanka kravato kaj blankaj gantoj alpaŝis al Kokoteta, kiu staris tie en sia baletvesto senmove, eĉ ne palpebrumante, kiel vaksmanekeno en vitrino.
 
 Lotrando ŝajnigis premi sur ŝia dorso ian sekretan butonon, ekkriis ”Baletistinoj!” kaj jen! Kokoteta — la ruza
 
@@ -3814,7 +3802,7 @@ dancatingite sian lokon, denove ekskuis la maldikan
 
 krureton, mallevis la manon kaj senmove haltis.
 
-”A˛,” diris la Lordo, ”tio estas tre bela.”
+”Aĥ,” diris la Lordo, ”tio estas tre bela.”
 
 Tuj poste Lotrando alpaŝis al Tranĉemulo, alivestita je
 
@@ -3826,7 +3814,7 @@ tremigis la turkon. La turko krucmetis la manojn sur la
 
 brusto, trifoje riverencis kaj prononcis ĉiam klare la turkan saluton: ”Salam Alejkum.”
 
-”A˛,” ekmiris la Lordo, ”ankaŭ tio estas tre bela.”
+”Aĥ,” ekmiris la Lordo, ”ankaŭ tio estas tre bela.”
 
 Poste Lotrando funkciigis la Sangan Juron, kiu estis
 
@@ -3834,7 +3822,7 @@ prezentanta ĉinon. Ankaŭ en la ĉino io ekbruetis kaj
 
 skuigis lin, poste li levis la manojn kun altenlevitaj montrofingroj, trifoje riverencis kaj trifoje salutis: ”ĉi ĉu ha, ĉiri miri ho.”
 
-”A˛,” esprimiĝis la Lordo. ”Bela ĉino.”
+”Aĥ,” esprimiĝis la Lordo. ”Bela ĉino.”
 
 
 Tiel do prezentis Lotrando al la Lordo sian tutan teatron: Gorĝotranĉulon kun liuto, kiu pinĉis kanteton,
@@ -3843,7 +3831,7 @@ poste kavaliro Arkifripono ekgenuis, ĵuris kaj aklamis
 
 trifoje ”Hura”, la ĵonglisto Granda Fripono faris kapriolon, la urso Dinamito murmuris kaj mallerte turniĝis ĉirkaŭe, la tamburisto ŝtelulo dume tamburis kaj la gurdisto Longstang turnis krankon de gurdo.
 
-”A˛,” diris la Lordo. ”Belaj moveblaj pupoj. Kion vi
+”Aĥ,” diris la Lordo. ”Belaj moveblaj pupoj. Kion vi
 
 postulas por ili, majstro Figurini?”
 
@@ -3867,7 +3855,7 @@ nobla proksimeco.”
 
 Lordo Haveloko tre kontentigita volis jam leviĝi de la
 
-seĝo, sed tiam lia vido malkovris mian praavon starantan en angulo en siaj striitaj ŝtrumpoj, kun malpurigita vizaĝo kaj surdorse kun pendigita tabuleto. ”A˛,”
+seĝo, sed tiam lia vido malkovris mian praavon starantan en angulo en siaj striitaj ŝtrumpoj, kun malpurigita vizaĝo kaj surdorse kun pendigita tabuleto. ”Aĥ,”
 
 ekmiris la Lordo, ”kaj kion scias ĉi tiu pupo, majstro Figurini?”
 
@@ -3890,7 +3878,7 @@ antaŭ tempeto la rabistoj mem instruis lin. Li komencis
 
 antaŭ ĉiuj subite piedpinte ŝoviĝi kiel ŝtelisto —
 
-Lotrando mutiĝis, la Lordo mire alokulis la trian monoklon, ekkriis ”Ah,” kaj kun li ekkriis ”A˛” lia tuta akompanantaro.
+Lotrando mutiĝis, la Lordo mire alokulis la trian monoklon, ekkriis ”Ah,” kaj kun li ekkriis ”Aĥ” lia tuta akompanantaro.
 
 Kaj la praavo ŝteliste ŝoviĝis unue al ŝtelulo, trapalpis
 
@@ -3910,7 +3898,7 @@ lian vestaĵon kaj elpoŝigadis ĉiujn liajn dirkojn, borilojn, ĉizilojn, kaj b
 
 *kiu volas, al ni voj’.” *
 
-”A˛, diris Lordo Haveloko kaj kun li la tuta akompanantaro. La unua adjutanta lorda detektivo ŝerlok Holmes pintigis la orelojn: li komencis senti, ke temas pri io.
+”Aĥ, diris Lordo Haveloko kaj kun li la tuta akompanantaro. La unua adjutanta lorda detektivo ŝerlok Holmes pintigis la orelojn: li komencis senti, ke temas pri io.
 
 Kaj nun la praavo komencis kanti la duan strofon de
 
@@ -3932,7 +3920,7 @@ braceletojn, horloĝojn kaj ringojn. Tio estis preskaŭ tuta
 
 oraĵista butiko.
 
-”A˛,” ekkriis Lordo Haveloko kun kun li la tuta akompanantaro. La dua adjutanta detektivo de la Lordo, Stuart Webbs, pintigis la orelojn: li komencis antaŭvidi, ke
+”Aĥ,” ekkriis Lordo Haveloko kun kun li la tuta akompanantaro. La dua adjutanta detektivo de la Lordo, Stuart Webbs, pintigis la orelojn: li komencis antaŭvidi, ke
 
 temas pri io.
 
@@ -3950,7 +3938,7 @@ kaj estis eltiranta de sub la vestaĵo de Gorĝotranĉulo
 
 murdilojn, tranĉilojn kaj pistolojn kaj ponardojn.
 
-”A˛,” ekkriis Lordo Haveloko kun ku li la tuta akompanantaro. La tria adjutanta detektivo de la Lordo, Joe
+”Aĥ,” ekkriis Lordo Haveloko kun ku li la tuta akompanantaro. La tria adjutanta detektivo de la Lordo, Joe
 
 Deebs, pintigis la orelojn: li komencis senti, ke temas pri
 
@@ -3958,9 +3946,7 @@ io.
 
 Mia dika praavo kantante tiel ĉiujn strofojn de la kanto traserĉis unu rabiston post la alia kaj forprenadis de
 
-ili ilian ŝtelistan ilaron kaj ŝtelitajn objektojn kaj murdarmilojn kaj ĉion ĉi li estis metanta teren. Lordo Haveloko ĉiam ekkriis ”A˛” kaj kun li tuta lia akompanantaro kaj sinsekve pintigis la orelojn ankaŭ la adjutnataj lor-
-
-daj detektivoj Higgs, Lutz, Leblanc kaj Pitt.
+ili ilian ŝtelistan ilaron kaj ŝtelitajn objektojn kaj murdarmilojn kaj ĉion ĉi li estis metanta teren. Lordo Haveloko ĉiam ekkriis ”Aĥ” kaj kun li tuta lia akompanantaro kaj sinsekve pintigis la orelojn ankaŭ la adjutnataj lordaj detektivoj Higgs, Lutz, Leblanc kaj Pitt.
 
 Lotrandon la praavo lasis por la fino. Li elpoŝigis de li
 
@@ -4017,7 +4003,7 @@ do al vi, ke ili ekzistas, kaj kiaj! Tiel ekzemple ĝuste
 
 ĉe ni, kie ni naskiĝis, loĝis unu en rivero Úpa sub la flubaro, kaj unu estis en Havlovice apud la ligna ponto, kaj
 
-unu restadis en la rivereto Radeâ, li estis germano germana, eĉ ne unu ĉeąn vorton li sciis; foje li venis al mia
+unu restadis en la rivereto Radeâ, li estis germano germana, eĉ ne unu ĉeĥn vorton li sciis; foje li venis al mia
 
 paĉjo, por eltirigi sian denton, kaj rekompence alportis
 
@@ -4077,7 +4063,7 @@ griza, ĝi ne plu estas tiel supla, kiel ungvento. Sur tia
 bela malseka loko ili kunsidas do kaj rakontas, kio nova:
 
 
-ke tie en Suchovrôice oni faras reguligon, do tiea nikso,
+ke tie en Suchovrŝice oni faras reguligon, do tiea nikso,
 
 nome la maljuna Jireâek, devas de tie transloĝiĝi; ke la
 
@@ -4087,13 +4073,11 @@ poteto kostas minimume tri kronojn kaj krome ĝi estas
 
 varaĉo; plej bone forlasi la metion kaj ekfari ion alian.
 
-Kaj tiam la niksoj rakontas, kiel nikso Faltys el Jaromëôl,
+Kaj tiam la niksoj rakontas, kiel nikso Faltys el Jaromëŝl,
 
 tiu rufa, komencis komerci kaj vendas mineralakvojn,
 
-kaj la lama Slepánek iĝis instalisto kaj faras akvokondukilojn, kaj aliaj bonhaviĝis per alia metio. Memkomprene, infanoj, nikso povas fari nur tian metion, en kiu estas io de la akvo; li povas esti akvokonkuranto aŭ suba-
-
-kvisto, li povas pentri akvarelojn, li povas havi akvarion
+kaj la lama Slepánek iĝis instalisto kaj faras akvokondukilojn, kaj aliaj bonhaviĝis per alia metio. Memkomprene, infanoj, nikso povas fari nur tian metion, en kiu estas io de la akvo; li povas esti akvokonkuranto aŭ subakvisto, li povas pentri akvarelojn, li povas havi akvarion
 
 aŭ esti okupata ĉe akvoturo, li povas inspekti akvofalon
 
@@ -4334,7 +4318,7 @@ sian varon. Kaj veturante tra arbaro, iom li timas la rabistojn, sed por ne vidi
 
 kanteton. Kaj subite elpaŝas el la arbaro ulo kiel monto,
 
-pli larĝa ol sinjoro Ômejkal aŭ sinjoro Jahelka, se ankoraŭ je du kapoj pli alta, kaj krome plenbarba, ke pro la
+pli larĝa ol sinjoro Ŝmejkal aŭ sinjoro Jahelka, se ankoraŭ je du kapoj pli alta, kaj krome plenbarba, ke pro la
 
 
 nura barbo li ne vidas sian buŝon; do tia ulaĉo stariĝas
@@ -4351,7 +4335,7 @@ diras al vi, tiu Lotrando estis nenio alia al pendumoto.
 
 Sed ĉar longe-vaste estis neniu rabisto (nur apud
 
-Marôov estis alia, sed tiu estis fuŝulo kompare al Lotrando), la rabista metio de Lotrando prosperis ege bone, tiel
+Marŝov estis alia, sed tiu estis fuŝulo kompare al Lotrando), la rabista metio de Lotrando prosperis ege bone, tiel
 
 ke li estis pli riĉa ol ia kavaliro, aŭ fabrikanto. ĉar li havis etan fileton, diris al si la maljuna rabisto: ”Pa, mi sendos lin ien studi, kostu eĉ plurajn milojn, tion mi povas
 
@@ -4365,7 +4349,7 @@ poŝtukon, kiel decas kaj konvenas. Mi estas ja nur rabisto, sed mia filo estu k
 
 Li diris tion, prenis la etan Lotrandon antaŭ sin sur
 
-ĉevalon kaj jam galopis al Broumov. Tie li demetis la fileton de la ĉevalo antaŭ monaęjo de patroj benediktanoj
+ĉevalon kaj jam galopis al Broumov. Tie li demetis la fileton de la ĉevalo antaŭ monaĥjo de patroj benediktanoj
 
 kaj terure tintegante la spronojn li iris rekte al la patro
 
@@ -4391,11 +4375,11 @@ grafidoj ka aliaj riĉaj junuletoj en la konvento ĉe la sinjoroj patroj; kaj la
 
 ”pitŝen” kaj ”gorsamadinr” germane, kaj patro Dominiko enkapigis al li diversajn francajn ”treŝarme” kaj ”silvuple”, kaj sinjoro patro Amadeo instruis al li ĉiujn komplimentojn, menuetojn kaj bonmanierojn kaj sinjoro
 
-˛orestro Kraupner instruis lin mungi, ke ĝi sonu delikate
+ĥorestro Kraupner instruis lin mungi, ke ĝi sonu delikate
 
 kiel fluto aŭ subtile kiel ŝalmo, kaj ne, ke ĝi trumpetu
 
-kiel kontrafagono, trombono, jerią trumpeto, piŝto aŭ
+kiel kontrafagono, trombono, jeriĥ trumpeto, piŝto aŭ
 
 aŭto, tiel kiel trumpetadis la maljuna Lotrando; koncize, ili instruis al li la plej delikatajn manierojn kaj noblaĵojn kiel al vera kavaliro. Ja, la juna Lotrando estis en
 
@@ -4418,9 +4402,7 @@ patro-pordisto enlasis lin, li diris krudvoĉe, ke li veturas por la juna sinjor
 
 por ke li transprenu lian metion. La juna Lotrando do
 
-larmokule adiaŭis la respektindajn patrojn benediktanojn, same ankaŭ la ceterajn junajn sinjoretojn kaj studentojn, kaj veturis kun la bubego al Brendy, cerbumante, kian metion la patro volas postlasi al li, kaj promes-
-
-ante al si, ke li ĝin gvidos diplaĉe, noble kaj kun modela
+larmokule adiaŭis la respektindajn patrojn benediktanojn, same ankaŭ la ceterajn junajn sinjoretojn kaj studentojn, kaj veturis kun la bubego al Brendy, cerbumante, kian metion la patro volas postlasi al li, kaj promesante al si, ke li ĝin gvidos diplaĉe, noble kaj kun modela
 
 ĝentileco al ĉiuj homoj.
 
@@ -4443,7 +4425,7 @@ via kverado. Mi opiniis, ke mi postlasos al vi sufiĉe grandan havaĵon, por ke 
 
 bubo, kiaj mizeraj jaroj estis nun por nia metio.”
 
-”A˛, patro,” ĝemis la juna Lotrando, ”mi ne antaŭvidis, ke vi suferas mankon.”
+”Aĥ, patro,” ĝemis la juna Lotrando, ”mi ne antaŭvidis, ke vi suferas mankon.”
 
 ”Nu jes,” murmuris la maljuna, ”Sciu, mi havas podagron kaj mi ne povis foiri malproksimen de ĉi tie. Kaj
 
@@ -4518,15 +4500,13 @@ embarase, ”mi estas ĉi tie, sinjoro kolego, hodiaŭ unuafoje. Nome mi transpr
 
 patro.”
 
-”Ha,” diris tolvendisto Klingo, ”de la maljuna Lotrando el Brendy, ĉu? i estas malnova, renoma rabista firmo. Tre solida entrepreno, sinjoro Lotrando. Mi gratulas vin. Sed sciu, mi estis ega bona amiko kun via mor-
-
-tinta patro. Antaŭ nelonge ni renkontiĝis kaj li diris:
+”Ha,” diris tolvendisto Klingo, ”de la maljuna Lotrando el Brendy, ĉu? i estas malnova, renoma rabista firmo. Tre solida entrepreno, sinjoro Lotrando. Mi gratulas vin. Sed sciu, mi estis ega bona amiko kun via mortinta patro. Antaŭ nelonge ni renkontiĝis kaj li diris:
 
 ’Sciu Sanga Klingo, ni estas najbaroj kaj kolegoj, ni dividos tion bonintence; la ŝoseo de Kostelec ĝis Trutnov
 
 estos via kaj sur ĝi rabos nur vi.’ Tiel li tion diris, kaj je tio ni mandonis, jes.”
 
-”A˛, milfoje mi petas pardonon,” ekskuis sin ĝentile la
+”Aĥ, milfoje mi petas pardonon,” ekskuis sin ĝentile la
 
 juna Lotrando. ” Vere mi ne sciis, ke ĉi tie estas via ĉasdistrikto. Eksterordinare mi bedaŭras, ke mi metis ĉi
 
@@ -4676,7 +4656,7 @@ rabisto atakis oran kaleŝon, sed en ĝi sidis princidino el
 
 Ratiboĝice kaj estis tiel bela, ke Lotrando enamiĝis al ŝi
 
-kaj prenis de ŝi nur — kaj ankoraŭ mildmaniere — parfumitan tuketon. Kaj memkomprene, la bonodoro ne satigis lian bandon en Brendy. Kaj alifoje apud Suchovrôice
+kaj prenis de ŝi nur — kaj ankoraŭ mildmaniere — parfumitan tuketon. Kaj memkomprene, la bonodoro ne satigis lian bandon en Brendy. Kaj alifoje apud Suchovrŝice
 
 li atakis viandiston kondukanta bovinon al Úpice en
 
@@ -4732,7 +4712,7 @@ en Zálesí. Tiel la ĝentila rabisto igis akcizisto sur ŝoseo
 
 kaj atakis veturilojn kaj keleŝojn, por plenhoneste enkasigadi dukrejcaran akcizon.
 
-Multajn jarojn poste la sinjoro prioro veturis el Broumov per kabrioleto al Úpice vizite al sinjoro paroęstro.
+Multajn jarojn poste la sinjoro prioro veturis el Broumov per kabrioleto al Úpice vizite al sinjoro paroĥstro.
 
 Jam anticipe li ĝojis, ke ĉe la akcizejo en Zálesí li vidos
 
@@ -4970,7 +4950,7 @@ estas sinjoro Boura, policisto, ke li devas obei. Li gratfrotis sin, ekĝemis ka
 
 lin en karcero; sed tiun kofreton dume oni ŝlosis, ĝis venos matene sinjoro juĝisto.
 
-Matene oni venigis la vagabondon antaŭ sinjoron juĝiston; kaj tiu ja estis, ververe, sinjoro konsilisto Ôulc, —
+Matene oni venigis la vagabondon antaŭ sinjoron juĝiston; kaj tiu ja estis, ververe, sinjoro konsilisto Ŝulc, —
 
 ankaŭ tiun la kapo ne plu doloras.
 
@@ -5036,7 +5016,7 @@ en arestejo por ege longa tempo. Pasis vintro kaj pasis
 
 printempo, kaj ankoraŭ oni trovis neniun, kiu postulus
 
-la monon; kaj tial sinjoro konsilisto Ôulc, sinjoro policisto Boura kaj la ceteraj sinjoroj de la tribunalo kaj polico opiniis, ke Francisko Grafo, senhejma vagabondo kaj
+la monon; kaj tial sinjoro konsilisto Ŝulc, sinjoro policisto Boura kaj la ceteraj sinjoroj de la tribunalo kaj polico opiniis, ke Francisko Grafo, senhejma vagabondo kaj
 
 sen daŭra okupo, plurfoje punita kaj entute malornamo
 
@@ -5073,7 +5053,7 @@ iu fremda sinjoro, plenpolvita kaj spireganta. ”Jam trovite,” li elvortis.
 
 ”Kiu estas trovita?” demandis la sinjoro juĝisto severvoĉe.
 
-”Tiu ĉapelo,” diris la fremdulo, ”homoj, kiaąoso ĝi
+”Tiu ĉapelo,” diris la fremdulo, ”homoj, kiaĥoso ĝi
 
 estis! Mi iras do, jam unu jaro pasis, tra Podmêsteâko,
 
@@ -5171,11 +5151,11 @@ Sed dume mia ĉapelo, fripono, surĉcevaliĝis kaj galopis
 
 orienten. Memkomprene, mi post ĝin. Kaj en Orenburg
 
-ĝi entrajniĝis kaj veturis al Omsk kaj trans la tutan Siberion, sed en Irkutsk ĝi perdiĝis al mi; onidire tie ĝi havigis al si monon, sed poste ĝin kaptis rabistaj ˛un˛uzoj
+ĝi entrajniĝis kaj veturis al Omsk kaj trans la tutan Siberion, sed en Irkutsk ĝi perdiĝis al mi; onidire tie ĝi havigis al si monon, sed poste ĝin kaptis rabistaj ĥunĥuzoj
 
 kaj prirabis pri ĉio, ĝi savis nur sian puran vivon. Poste
 
-mi renkontis ĝin sustrate en Blagoveôâensko, sed ĝi, ruzulo, eskapis kaj ruliĝis tra la tuta Manĉurio al la ĉina
+mi renkontis ĝin sustrate en Blagoveŝâensko, sed ĝi, ruzulo, eskapis kaj ruliĝis tra la tuta Manĉurio al la ĉina
 
 
 Maro. Sur la marbordo mi atingis ĝin, ĉar ĝi timis la
@@ -5194,9 +5174,9 @@ parte en portiloj, sur ĉevaloj aŭ kameloj, ĝis denove en
 
 Taŝkento ĝi entrajniĝis kaj veturis reen al Orenburg. De
 
-tie ĝi veturis al ˘arkovo kaj Odeso, kaj de tie en Hungarion, poste ĝi turniĝis al Olomouc kaj Âeská Tĝebová kaj
+tie ĝi veturis al Ĥarkovo kaj Odeso, kaj de tie en Hungarion, poste ĝi turniĝis al Olomouc kaj Âeská Tĝebová kaj
 
-al Tëniôtê kaj fine denove ĉi tien. Kaj ĉi tie antaŭ kvin
+al Tëniŝtê kaj fine denove ĉi tien. Kaj ĉi tie antaŭ kvin
 
 minutoj mi kaptis ĝin sur la placo, ĝuste kiam ĝi volis iri
 
@@ -5380,7 +5360,7 @@ Ni estas, mia kara ege raraj.”
 
 ne estas. Kiu diris al ci, ke ci estas blanka korniko?”
 
-”Hieraŭ diris tion al mi sinjoro konsilisto Ôulc el la
+”Hieraŭ diris tion al mi sinjoro konsilisto Ŝulc el la
 
 tribunalo, kaj iu fremda sinjoro, kaj sinjoro policisto
 
@@ -5507,7 +5487,7 @@ Foje ankaŭ ili tiel fumis kaj babilis, kiam el la patrolado revenis iu policist
 en kiuj kazoj vi intervenis en la nomo de la leĝo.” ”
 
 
-”Hodiaŭ nokte ne okazis multo,” diris sinjoro Halaburd, ”En strato Ôtŭpánská batiĝis du katoj; ilin do en la
+”Hodiaŭ nokte ne okazis multo,” diris sinjoro Halaburd, ”En strato Ŝtŭpánská batiĝis du katoj; ilin do en la
 
 nomo de la leĝo mi dispelis kaj admonis. Poste en Òitná strato elfalis el nesto juna pasero, domicile en numero 23. Mi venigis estingistojn el la Malnova Urbo, ke ili
 
@@ -5548,9 +5528,7 @@ sciuron, ke ĝi forlasu la hejmon kaj ne kulpiĝu pri tiaj
 
 krimoj, deliktoj kaj misfaroj, kiel estas atenco de posedaĵo, rompado de la publika ordo, perforto kaj ŝtelistado. Post tio la sciuro diris: ’Pa.’ Tiam mi demetis la zonon kaj mantelon kaj surgrimpis la salikon. Kiam mi
 
-estis ĉe la truo post elfalinta nodo, en kiu sinjoro Kalvbarb havas sian loĝejon, la sciuro komencis plori: ’Sinjoro policisto, mi petas vin , ne arestu min! Mi nur kaŝiĝis ĉi tie ĉe sinjoro Kalvbarb, ĉar pluvis kaj en mian loĝe-
-
-jon venas akvo.’ — ’Neniajn parolojn, sinjorineto,’ mi
+estis ĉe la truo post elfalinta nodo, en kiu sinjoro Kalvbarb havas sian loĝejon, la sciuro komencis plori: ’Sinjoro policisto, mi petas vin , ne arestu min! Mi nur kaŝiĝis ĉi tie ĉe sinjoro Kalvbarb, ĉar pluvis kaj en mian loĝejon venas akvo.’ — ’Neniajn parolojn, sinjorineto,’ mi
 
 diris post tio, ’prenu viajn kvin aĵojn aŭ fagogruktojn kaj
 
@@ -5574,20 +5552,20 @@ en la novaj dometoj tiaj aperaĵoj, estaĵoj aŭ kiel oni tion
 
 nomas, supernaturaj fenomenoj ne ekzistas.”
 
-”ĉi tie ili estas multaj,” diris la plej aĝa policisto. ”Kaj iam, kiom da ili estis! Ekzemple apud la Ôítkov-baraĵo
+”ĉi tie ili estas multaj,” diris la plej aĝa policisto. ”Kaj iam, kiom da ili estis! Ekzemple apud la Ŝítkov-baraĵo
 
 aperis nikso, jam ekde komenco de la mondo. Neniam
 
 la polico havis kun li malfacilaĵojn, tia ordema nikso li
 
-estis. Nikso en Libe estas olda fripono, sed tiu el Ôítkov
+estis. Nikso en Libe estas olda fripono, sed tiu el Ŝítkov
 
 
 estis ege brava ulo. Ja la akvotura ofico en urbo Prago
 
 nomumis lin supera urba nikso kaj pagis al li monatan
 
-salajron. Tiu nikso el Ôítkov gardis Vultavon, por ke ĝi ne
+salajron. Tiu nikso el Ŝítkov gardis Vultavon, por ke ĝi ne
 
 sekiĝu; inundojn li ne kaŭzis, tiujn faras provincaj niksoj el Supra Vultavo, ekzemple de Vydra, Krumlov kaj
 
@@ -5597,11 +5575,9 @@ postulu de urbo Prago por siaj servoj titolon kaj salajron
 
 de magistrata konsilisto; kaj kiam en la urbodomo oni
 
-diris al li, ke tio ne eblas, ĉar li ne havas la necesan alt-lernejan klerecon, ofendiĝis tiu nikso el Ôtítkov kaj elloĝiĝis el Prago. Nun laŭdire li estas ĉe la akvo en
+diris al li, ke tio ne eblas, ĉar li ne havas la necesan alt-lernejan klerecon, ofendiĝis tiu nikso el Ŝtítkov kaj elloĝiĝis el Prago. Nun laŭdire li estas ĉe la akvo en
 
-Dresdeno. Memkomprene, ĉiuj eblaj niksoj en Germanio ĝis Hamburgo estas ĝisostaj ĉe˛oj. Kaj ekde tiu tempo apud la baraĵo Ôtítkov estas neniu nikso. Tial en Prago estas malmulte da akvo. Kaj ankaŭ sur la Karol-pla-
-
-co dancis nokte Vaglumoj. Sed ĉar ĝi misefikis kaj la homoj ilin timis, la praga komunumo interkonsentis kun
+Dresdeno. Memkomprene, ĉiuj eblaj niksoj en Germanio ĝis Hamburgo estas ĝisostaj ĉeĥoj. Kaj ekde tiu tempo apud la baraĵo Ŝtítkov estas neniu nikso. Tial en Prago estas malmulte da akvo. Kaj ankaŭ sur la Karol-placo dancis nokte Vaglumoj. Sed ĉar ĝi misefikis kaj la homoj ilin timis, la praga komunumo interkonsentis kun
 
 ili, ke eli transloĝiĝos al Stromovka kaj tie ili flamigados kaj matene estingados okupito el la gasfabriko. Sed la
 
@@ -5609,16 +5585,14 @@ okupito, kiu ilin flamigadis, dum la milito rekrutiĝis, kaj
 
 la Vaglumojn oni forgesis. Kio koncernas Najadon, nur
 
-en Stromovka ili estis dek sep; sed tri el ili iris al baleto, unu iris al filmo kaj unu edziniĝis al iu fervojisto el Stĝeôovice. Tri Najadoj estas en la Kinskë-ĝardeno, du
+en Stromovka ili estis dek sep; sed tri el ili iris al baleto, unu iris al filmo kaj unu edziniĝis al iu fervojisto el Stĝeŝovice. Tri Najadoj estas en la Kinskë-ĝardeno, du
 
 aktivas en Gróbovka kaj unu restadas en Jelení pĝíkop
 
 (Cervo-fosaĵo). La urba ĝardenisto el Rieger-Parko volis
 
 
-iun Najadon domiciligi en sia parko, sed ial ŝi ne hejmiĝis tie; mi opinias, ke tie estis por ŝi tro venteme. Police enregistritaj koboldoj, apartenantaj al publikaj konstruaĵoj, parkoj, monaęjoj kaj bibliotekoj, estas en Pra-
-
-go tricent kvardek sep, ne kalkulante diabletojn en privataj domoj, pri kiuj ni ne havas evidencon. — En Prago estis abundego da fantomoj, sed nun ili estas nuligitaj, ĉar science estis pruvite, ke ekzistas neniuj fantomoj.
+iun Najadon domiciligi en sia parko, sed ial ŝi ne hejmiĝis tie; mi opinias, ke tie estis por ŝi tro venteme. Police enregistritaj koboldoj, apartenantaj al publikaj konstruaĵoj, parkoj, monaĥjoj kaj bibliotekoj, estas en Prago tricent kvardek sep, ne kalkulante diabletojn en privataj domoj, pri kiuj ni ne havas evidencon. — En Prago estis abundego da fantomoj, sed nun ili estas nuligitaj, ĉar science estis pruvite, ke ekzistas neniuj fantomoj.
 
 Nur en la Malnova Kvartalo homoj sekrete kaj kontraŭleĝe kaŝas en la subtegmento kelkajn antikvajn fantomojn, kion diris al mi kolego el la malnovkvartala komisarejo. Kaj nun, miasence, ja ĉio.”
 
@@ -5653,7 +5627,7 @@ Tion dirinte li zonis sin per ofica sabro kaj iris al la
 
 Juda Fornaro. Mi opinias, ke tiel agus ĉiu el ni.”
 
-”Mi samopinias,” diris policisto Bambas. ”Sed en Dejvice kaj Stĝeôovice mi havis neniun drakon. Do plu.”
+”Mi samopinias,” diris policisto Bambas. ”Sed en Dejvice kaj Stĝeŝovice mi havis neniun drakon. Do plu.”
 
 ”Kolego Vokoun,” daŭirigis policisto Kubát, ”zonis sin
 
@@ -5792,9 +5766,7 @@ blenda drako, kaj kontraŭ ĝi ĉiu sabro estas malforta,
 
 sed mi rimarkis, ke la draka postnuko estas iom pli mola, por ke ĝi povu fleksiĝi. Do kiam mi diros ’tri’, vi ĉiuj devas sabri ĝian postnukon. Sed unue la estingistoj devas estingi la drakon, por ke ĝi ne bruldifektu nian uniformon.’ Apenaŭ li tion findiris, kiam tra ra ra alveturis
 
-al la Juda Fornaro sep motor-estingiloj kun sep fajrobrigadanoj. ’Fajro-brigadanoj, atentu,’ brave ekvokis policisto Vokoun, ’kiam mi diros ’tri’, ĉiu el vi komencos surŝpruci unu drakan kapaĉon; vi devas direkti en la gor-
-
-ĝegon, kie la drako havas la tonsilojn, ĉar tra ili la fajro eliĝas. Do, atentu: unu, du, tri!’ Kaj dirinte, ’tri’ la fajrobrigadanoj ekis sep akvofluojn direkte en la sep drakofaŭkojn, el kiuj flagris fajro kiel el aŭtogeno. ŝŝŝ, kiel ĝi ŝuŝis! La drako bavis, snufis, tuskraĉis kaj gruntis, anhelis, furiozis siblis kaj raŭkegis kaj vokis ’panjo’ kaj voste bategis ĉirkaŭ si, sed la fajrobrigadanoj ne cedis kaj ŝprucigis kaj ŝprucigis, ĝis el la sep drakokapoj anstataŭ
+al la Juda Fornaro sep motor-estingiloj kun sep fajrobrigadanoj. ’Fajro-brigadanoj, atentu,’ brave ekvokis policisto Vokoun, ’kiam mi diros ’tri’, ĉiu el vi komencos surŝpruci unu drakan kapaĉon; vi devas direkti en la gorĝegon, kie la drako havas la tonsilojn, ĉar tra ili la fajro eliĝas. Do, atentu: unu, du, tri!’ Kaj dirinte, ’tri’ la fajrobrigadanoj ekis sep akvofluojn direkte en la sep drakofaŭkojn, el kiuj flagris fajro kiel el aŭtogeno. ŝŝŝ, kiel ĝi ŝuŝis! La drako bavis, snufis, tuskraĉis kaj gruntis, anhelis, furiozis siblis kaj raŭkegis kaj vokis ’panjo’ kaj voste bategis ĉirkaŭ si, sed la fajrobrigadanoj ne cedis kaj ŝprucigis kaj ŝprucigis, ĝis el la sep drakokapoj anstataŭ
 
 la flagranta fajro eltorentis vaporo kiel el lokomotivo, ne
 
@@ -5823,7 +5795,7 @@ drako kaj fortrenis min senhalte ĝis ĉi tie.’
 ’Kaj tra kie, fraŭlino, vi flugis?’ demandis kolego Vokoun.
 
 
-’Trans Alĝerion kaj Malton kaj Zábêhlice kaj Straônice
+’Trans Alĝerion kaj Malton kaj Zábêhlice kaj Straŝnice
 
 ĝis ĉi tie, dum tridek du horoj, dek sep minutoj kaj kvin
 
@@ -5843,17 +5815,17 @@ sur unu piedo kaj kriis: ’Ora bubino, fine mi vin trovas!’
 
 ’Atendu, via moŝto,’interrompis llego Vokoun,
 
-’Per via aŭto vi veturis tra strato kun malpermesita rapideco, komprenite? Vi pagos sep ĉe˛oslovakajn kronojn punpage.’
+’Per via aŭto vi veturis tra strato kun malpermesita rapideco, komprenite? Vi pagos sep ĉeĥoslovakajn kronojn punpage.’
 
 La murciana reĝo komencis traserĉi la poŝojn kaj
 
 murmuris: ’Mi freneza, ja mi kunprenis sepcent ormonerojn, piastrojn kaj dukatojn, mil pesetojn, trimil sescent frankojn, tricent talerojn, okcent dudek markojn
 
-kaj mil ducent ĉe˛oslovakajn kronojn, naŭdek kvin helerojn, kaj nun en la poŝoj mi havas nek monereton nek
+kaj mil ducent ĉeĥoslovakajn kronojn, naŭdek kvin helerojn, kaj nun en la poŝoj mi havas nek monereton nek
 
 helereton nek groŝeton nek speson. Plej verŝajne dumvoje ĉion mi elspezis pro benzino kaj punpagoj pro la
 
-nepermesita rapido. Brava kavaliro, la sep ĉe˛oslovakajn
+nepermesita rapido. Brava kavaliro, la sep ĉeĥoslovakajn
 
 kronojn mi sendos pere de mia veziro.’ Post kio la murciana reĝo tusetis, metis la manon brusten kaj daŭrigis
 
@@ -5943,11 +5915,11 @@ fabelon pri la drako en la Juda Fornaro, ĉiuj policistoj
 
 dum iom da tempo silente fumetis; verŝajne ili pensis pri
 
-la murciana tabako. Poste aŭdiĝis policisto ˘odêra: ”Se
+la murciana tabako. Poste aŭdiĝis policisto Ĥodêra: ”Se
 
-kolego Kubát rakontis al vi pri la drako el Ôitkov, mi rakontos al vi pri hidro el la strato Vojtêôská. Foje mi iris
+kolego Kubát rakontis al vi pri la drako el Ŝitkov, mi rakontos al vi pri hidro el la strato Vojtêŝská. Foje mi iris
 
-patrole tra strato Vojtêôská kaj subite mi vidis en angulo
+patrole tra strato Vojtêŝská kaj subite mi vidis en angulo
 
 ĉe la preĝejo grandan ovon. i estis tiel granda, ek eĉ ne
 
@@ -5963,7 +5935,7 @@ en fera forneto, ke tie estis varme kiel en bakujo, kiel en
 
 forno, kiel en sekigejo. ’Ha hoj, Pour,’ mi diris, ’ĉi tie vi havas varmon kiel diabla avino. Mi raportas, ke en la
 
-strato Vojtêôská mi trovis ian ovon.’ ’Do, metu ĝin ien,’
+strato Vojtêŝská mi trovis ian ovon.’ ’Do, metu ĝin ien,’
 
 diris kolego Pour, ’kaj sidiĝu; kaj mi raportos al vi, kian
 
@@ -6002,15 +5974,13 @@ gruntis je si kaj ektrinkis la lakton, ĝis ili verŝmalsekigis la tutan oficejo
 
 hidron an sia oficejo, kie estis deponitaj ĉiuj perditaj kaj retrovitaj aĵoj el tuta Prago, kaj en ĉiujn ĵurnalojn li donis la jenan anonceton:
 
-*Drakido, ĵus eloviĝinta, estis trovita en Vojŭôská-strato. *
+*Drakido, ĵus eloviĝinta, estis trovita en Vojŭŝská-strato. *
 
 *i estas sepkapa, flave kaj nigre striita. ia posedanto* *anonciĝu ĉe la polica direkcio, fako perdoj-trovoj. *
 
 Kiam matene kolego Pour eniris en sian oficejon, li
 
-diris nenion pli ol: ’Jenjenjen huhu ve ufuf damne miltondroj, ĉe ĉiuj diabloj, por ke mi ne sakru!’ i, la hidro, forvoris dum la nokto ĉiujn aĵojn, kiujn iu en Prago perdis aŭ trovis, do ringojn kaj horloĝojn, monujojn, mansaketojn kaj notlibrojn, pilkojn kaj krajonojn kaj cirkelgarniturojn kaj gantojn kaj krome ĉiujn oficialajn doku-
-
-mentojn, aktojn, protokolojn kaj listojn, mallonge ĉion,
+diris nenion pli ol: ’Jenjenjen huhu ve ufuf damne miltondroj, ĉe ĉiuj diabloj, por ke mi ne sakru!’ i, la hidro, forvoris dum la nokto ĉiujn aĵojn, kiujn iu en Prago perdis aŭ trovis, do ringojn kaj horloĝojn, monujojn, mansaketojn kaj notlibrojn, pilkojn kaj krajonojn kaj cirkelgarniturojn kaj gantojn kaj krome ĉiujn oficialajn dokumentojn, aktojn, protokolojn kaj listojn, mallonge ĉion,
 
 kio estis en la oficejo de Pour, eĉ la pipon de Pour, ŝovelilon por karbo kaj liniilon, per kiu Pour liniis siajn listojn: la hidro formanĝis tiom, ke ĝi estis duoble pli granda kaj kelkaj ĝiaj kapoj naŭzis.
 
@@ -6218,9 +6188,9 @@ fraŭlino sendas al vi sciigon, ke vi veturu en lian reĝolandon por surtroniĝi
 
 trajnon.’
 
-Kaj jen la fino de la kazo kun la hidro el Vojtêôská
+Kaj jen la fino de la kazo kun la hidro el Vojtêŝská
 
-strato,” findiris policisto ˘odêra. ”Se vi ne volas kredi,
+strato,” findiris policisto Ĥodêra. ”Se vi ne volas kredi,
 
 demandu kolegon Pour.”
 
@@ -6237,9 +6207,7 @@ kaj ogroj kaj arbohakistoj kaj niksoj, kial ankaŭ foje ne
 
 povus esti fabelo pri poŝtisto? Tia poŝtoficejo estas ja
 
-preskau kiel ensorĉita loko; vi havas tie nurajn surskribojn, kiel ”estas malpermesite fumi”, kaj ”kunpreni hundojn estas malpermesite” kaj multajn aliajn avertajn tabuletojn — mi diras al vi, tiom da publikigoj kaj malper-
-
-mesoj havas en siaj oficejoj nek sorĉistoj, nek drakoj.
+preskau kiel ensorĉita loko; vi havas tie nurajn surskribojn, kiel ”estas malpermesite fumi”, kaj ”kunpreni hundojn estas malpermesite” kaj multajn aliajn avertajn tabuletojn — mi diras al vi, tiom da publikigoj kaj malpermesoj havas en siaj oficejoj nek sorĉistoj, nek drakoj.
 
 Jam el tio videblas, ke poŝto estas loko mistera kaj potenca. Kaj poste, infanoj, kiu iam vidis, kio okazas en
 
@@ -6314,7 +6282,7 @@ kanibala reĝolando,” aŭdiĝis la sepa koboldo. ”Kie ĝi
 
 estas?”
 
-”Tio estas trans Beneôov,” diris la oka pigmeo. ”Alskribu tien, kolego, kanibala reĝolando, fervojstacio Malsupra Trebizon, la lasta poŝto Katkastelo. Per aerpoŝto. Nu
+”Tio estas trans Beneŝov,” diris la oka pigmeo. ”Alskribu tien, kolego, kanibala reĝolando, fervojstacio Malsupra Trebizon, la lasta poŝto Katkastelo. Per aerpoŝto. Nu
 
 kaj ni estas pretaj. Kio estus, sinjoroj, se nun ni iom kart-ludus?”
 
@@ -6524,9 +6492,7 @@ panjo registritan leteron; tiu sinjoro tion aŭdis kaj diris:
 
 ”Nu certe tiu estas stultulo, imbecilo, ekscesulo, mallertulo, dromedaro, sentaŭgulo kaj ŝtipo, kiu sendas leteron kaj eĉ ne surskribas adreson.”
 
-”Tute ne,” diris sinjoro poŝtestro, ”da tiaj leteroj, sinjoro, ni ricevas amason dum la jaro. Vi ne kredus, sinjoro, kiel la homoj estas distraj. Ili skribas leteron, sinjoro, kaj poste kuregas kun ĝi al poŝto kaj forgesas, sin-
-
-joro, rigardi, ke ili ankoraŭ ne surskribis adreson. Ajaj,
+”Tute ne,” diris sinjoro poŝtestro, ”da tiaj leteroj, sinjoro, ni ricevas amason dum la jaro. Vi ne kredus, sinjoro, kiel la homoj estas distraj. Ili skribas leteron, sinjoro, kaj poste kuregas kun ĝi al poŝto kaj forgesas, sinjoro, rigardi, ke ili ankoraŭ ne surskribis adreson. Ajaj,
 
 sinjoro, tio okazas pli ofte, ol vi opinias.”
 
@@ -6669,9 +6635,9 @@ tiu regiono eble vivas ia fraŭlino Marinja, atendanta letereton de iu sinjoro �
 
 Rakovník kaj regionojn Plzeñ kaj Domañlice kaj Písekregionon kaj regionojn Budêjovice, Pfielouâ, Tábor kaj
 
-Âáslav kaj administran distrikton Gradecian kaj distriktojn Jiâín kaj Boleslav; li estis en Kutná Hora, Litomyôl,
+Âáslav kaj administran distrikton Gradecian kaj distriktojn Jiâín kaj Boleslav; li estis en Kutná Hora, Litomyŝl,
 
-Tĝebo , Vod any, Suôice, Pfiíbram, Kladno kaj Mladá Boleslav kaj en Votice kaj en Trutnov kaj Sobotka kaj Turnov kaj en Slanë kaj en Pelhĝimov, eĉ en Dobruôka kaj
+Tĝebo , Vod any, Suŝice, Pfiíbram, Kladno kaj Mladá Boleslav kaj en Votice kaj en Trutnov kaj Sobotka kaj Turnov kaj en Slanë kaj en Pelhĝimov, eĉ en Dobruŝka kaj
 
 Úpice kaj en Hronov kaj ĉe Sep Kabanoj, ankaŭ en Krá-
 
@@ -6979,7 +6945,7 @@ Granda doktora fabelo
 
 Pasis jam ege multe da tempo, kiam sur la monto
 
-Hejôovina praktikis la sorĉistan metion la magiisto
+Hejŝovina praktikis la sorĉistan metion la magiisto
 
 Magiaŝo. Kiel vi scias, estas magiistoj bonaj, kiujn oni
 
@@ -6995,7 +6961,7 @@ estas neniel agrabla najbareco, kaj eĉ se la homoj ĵuris
 
 per sia animo, ke ili ne kredas je magiistoj, tamen la
 
-monton Hejôovina prefere ili evitadis; ili nur elturniĝadis
+monton Hejŝovina prefere ili evitadis; ili nur elturniĝadis
 
 dirante, ke ĝi estas tro kruta — kompreneble ili ne konfesus timon pro Magiaŝo!
 
@@ -7027,7 +6993,7 @@ transversiĝis en la faringo.
 
 Kiam Vincek tion ekvidis, ege li ektimis, ke eble la
 
-mastro Magiaŝo sufokiĝos, kaj diris kunsenteme: ”Sinjorĉefo, atendu ĉi tie, mi kuregas al Hronov por doktoro.” Kaj jam li hastis de Hejôovina malsupren — domaĝe, ke tie neniu estis, por mezuri lian rapidecon; certe
+mastro Magiaŝo sufokiĝos, kaj diris kunsenteme: ”Sinjorĉefo, atendu ĉi tie, mi kuregas al Hronov por doktoro.” Kaj jam li hastis de Hejŝovina malsupren — domaĝe, ke tie neniu estis, por mezuri lian rapidecon; certe
 
 ĝi estus mondrekordo en longdistanca kuro.
 
@@ -7038,7 +7004,7 @@ rapide elŝutis el si: ”Sinjoro doktoro, venu tuj kaj rapide
 
 al sinjoro sorĉisto Magiaŝo, aŭ li sufokiĝos. Uf, uf, tiel mi kurlaciĝis!”
 
-”Al Magiaŝo sur Hejôovina?’ murmuretis la doktoro el
+”Al Magiaŝo sur Hejŝovina?’ murmuretis la doktoro el
 
 Hronov. ”Hu, maleme mi volas, sed kiam nepre li bezonas min, kion fari.” Kaj li iris. Sciu, doktoro al neniu povas rifuzi sian helpon, eĉ se oni venigus lin al rabisto
 
@@ -7048,7 +7014,7 @@ tia profesio ĝi estas, la doktorado.
 
 Kaj la doktoro el Hronov kunpremis la doktoran valizon, en kiu estas doktoraj skalpeloj kaj tenajlo por dentoj kaj bandaĝoj kaj pulvoroj kaj ungventoj kaj lignoplaketoj pro frakturoj kaj aliaj doktoraj instrumentoj, kaj
 
-iris post Vincek al Hejôovina. ”Nur ni ne venu malfrue,”
+iris post Vincek al Hejŝovina. ”Nur ni ne venu malfrue,”
 
 zorgis senĉese la lentuga Vincek kaj tial ili iris unu du
 
@@ -7116,7 +7082,7 @@ Kion Magiaŝo povis fari? Li kapsignis al la lentuga
 
 Vincek kaj Vincek trifoje ektrampis, por bone kuri, kaj
 
-jam li galopis de Hejôovina malsupren. Nome al Hoĝiâky. Kaj al Úpice. Kaj al Kostelec. Ni lasu lin intertempe kuri.
+jam li galopis de Hejŝovina malsupren. Nome al Hoĝiâky. Kaj al Úpice. Kaj al Kostelec. Ni lasu lin intertempe kuri.
 
 
 **PRI LA SOLIMANA PRINCIDINO**
@@ -7182,9 +7148,7 @@ filinon, Zubejda estis ŝia nomo; kaj la princidino nenial
 
 komencis malsani kaj malsaneti kaj tusetadis, ŝi konsumiĝis kaj estis pereanta kaj magriĝanta kaj paliĝanta,
 
-ŝi afliktiĝis kaj ĝemis, ke estis dolore tion rigardi. Memkomprene, la sultano tuj venigis al ŝi siajn kortegajn sorĉistojn, desorĉistojn, magiistojn, herbodrogistinojn, aŭguristinojn, magojn kaj astrologojn, ĉarlatanojn kaj te-
-
-riakistojn, banistojn kaj vundflegistojn kaj kuracadistojn, sed neniu el ili povis resanigi la princidinon. Se tio estus ĉe ni, mi dirus, ke la bubino suferis pro anemio,
+ŝi afliktiĝis kaj ĝemis, ke estis dolore tion rigardi. Memkomprene, la sultano tuj venigis al ŝi siajn kortegajn sorĉistojn, desorĉistojn, magiistojn, herbodrogistinojn, aŭguristinojn, magojn kaj astrologojn, ĉarlatanojn kaj teriakistojn, banistojn kaj vundflegistojn kaj kuracadistojn, sed neniu el ili povis resanigi la princidinon. Se tio estus ĉe ni, mi dirus, ke la bubino suferis pro anemio,
 
 pleŭrito kaj bronkito; sed en la Solimana lando ne estas
 
@@ -7437,9 +7401,7 @@ malhelan salonon per ĉiela brilo. La lum-inundo preskaŭ brilblindigis la princ
 
 ke la princidino enspiris profunde kaj kun ĝojo. Kaj al tiu
 
-peĉ-aromo ekbonodoris tie ankoraŭ io kion la princidino ĝis nun ne konis — kio ĝi estas? ŝi leviĝis kaj iris rigardi tra la fenestro: anstataŭ la humida ombro, senarbejo ardanta en la tagmeza sunbrilo kaj tie sidas gran-
-
-da oĉjo kaj kun ega apetito manĝas ion nigran kaj ion
+peĉ-aromo ekbonodoris tie ankoraŭ io kion la princidino ĝis nun ne konis — kio ĝi estas? ŝi leviĝis kaj iris rigardi tra la fenestro: anstataŭ la humida ombro, senarbejo ardanta en la tagmeza sunbrilo kaj tie sidas granda oĉjo kaj kun ega apetito manĝas ion nigran kaj ion
 
 blankan; kaj tio estis ĝuste tio, kio al la princidino tiel
 
@@ -7666,7 +7628,7 @@ Foje aŭtune venis al mi en konsultejon maljunulo,
 
 havis verdan fraketon kaj sur la kolo ruĝan tukon, kaj
 
-ĝemaĉis, tusis, ternis, snufis, ĝemis, remungis kaj nazparolis: ’Sinjoro do˛toro, mi kaptis ian malvarmumon
+ĝemaĉis, tusis, ternis, snufis, ĝemis, remungis kaj nazparolis: ’Sinjoro doĥtoro, mi kaptis ian malvarmumon
 
 aŭ kataron; ĉi tie min premas kaj tie pikas, la lumboj doloras, en la artikoj lancinas, mi tusas, mire, ke mi ne ŝiriĝas kaj nazkataron mi havas kiel trabon; mi petus do pri
 
@@ -7713,7 +7675,7 @@ iam pri varmaj fontoj?’
 
 ĉi tie neniuj estas.’
 
-’ĉi tie ne,’ mi diris, ’sed ili estas en Teplice kaj Píôany
+’ĉi tie ne,’ mi diris, ’sed ili estas en Teplice kaj Píŝany
 
 kaj ankaŭ aliloke, kaj ili estas profunde en la tero. Kaj la varmaj fontoj, sciu, estas kreitaj ĝuste por la maljunaj kaj reŭmatismaj niksoj. Simple en tia varma fonto vi loksidiĝos kiel nikso varmakva kaj dume vi kuracos vian
 
@@ -7824,7 +7786,7 @@ misfaro? ĉi-foje tiu via rondodanco kostis vin multon,
 
 ĉu? Jen, tion vi havas el tiuj viaj dancamuzoj!’
 
-’A˛, doktoro,’ ekveis tio hela sur la herbokovrejo, ’se
+’Aĥ, doktoro,’ ekveis tio hela sur la herbokovrejo, ’se
 
 vi scius, kiel la krureto min doloras!’
 
@@ -7842,7 +7804,7 @@ nomataj duraj radioj — en la manojn oni ne povas ŝin
 
 preni, maldensa ŝi estas kiel zefiro, kiel lumo, kiel nebulo, kaj nun rektigu ŝin iel, firmligu kaj bandaĝu! Mi diris al vi, tio estis ege misa filigranado. Mi provis bandaĝi ŝin per araneaĵo, sed la najado ĝemis: ’Ve, ĝi tranĉdoloras kiel ŝnuroj!’ Mi volis firmigi la rompitan krureton per
 
-petalo de pomfloro, kaj ŝi ekploris, a˛, ĝi premdoloras
+petalo de pomfloro, kaj ŝi ekploris, aĥ, ĝi premdoloras
 
 kiel ŝtono!
 
@@ -8029,7 +7991,7 @@ Kion povis fari la sorĉisto Magiaŝo? Li dankis bele al
 
 la kvar doktoroj, enpakis siajn sorĉaĵojn kaj transloĝiĝis
 
-el Hejôovina sur la dezerton Saharo. Ekde tiu tempo
+el Hejŝovina sur la dezerton Saharo. Ekde tiu tempo
 
 estas ĉe ni nek sorĉisto nek nigrosorĉisto, kaj tio estas
 
@@ -8042,7 +8004,7 @@ Klarigoj
 
 *ahoj*
 
-(ĉeę) saluton
+(ĉeĥ) saluton
 
 *akcizo*
 
@@ -8159,7 +8121,7 @@ specio de ĝardena planto
 
 bruna pulvorigita spico
 
-*Coęt, Ko eluh, Tilden*
+*Coĥt, Ko eluh, Tilden*
 
 mondfamaj tenisistoj
 
@@ -8380,7 +8342,7 @@ grupo de korteganoj de reĝo
 
 solvaĵo de fenolo en akvo, uzata por seninfektigo
 
-*Karlôtejn*
+*Karlŝtejn*
 
 (ankaŭ Karl v Tën) reĝa kastelo fondita en la 14 jc.
 
@@ -8771,11 +8733,9 @@ kondutanta dolĉe kaj amike
 
 duonvarma-duonmalvarma
 
-*Teplice, Pieô Èany*
+*Teplice, Pieŝ Èany*
 
-(slange: *PíôÈany*) mondfamaj banurboj en ĉe-
-
-˛oslovakio
+(slange: *PíŝÈany*) mondfamaj banurboj en ĉeĥoslovakio
 
 *teriako*
 
@@ -8831,9 +8791,9 @@ Karel Âapek (1890 — 1938)
 
 naskiĝis kiel la plej juna el tri infanoj de kuracisto. Âapek studis filozofion, filologion, etiketon kaj historion de belartoj en la fakultato de la Karol-universitato en Prago, kaj aŭskultis prelegojn en la berlina universitato kaj
 
-la pariza Sorbono. En la jaro 1915 li doktoriĝis pri filozofio. Kiel unua li enkondukis per siaj tradukoj la modernan francan poezion en la ĉeąn kulturon kaj influis
+la pariza Sorbono. En la jaro 1915 li doktoriĝis pri filozofio. Kiel unua li enkondukis per siaj tradukoj la modernan francan poezion en la ĉeĥn kulturon kaj influis
 
-junan generacion de ĉeąj poetoj. Fine li decidiĝis por la
+junan generacion de ĉeĥj poetoj. Fine li decidiĝis por la
 
 ĵurnalista kariero kaj laboris ĝis la fino de sia vivo en la redakcio de *Lidové noviny* (Popola ĵurnalo), liberala kaj kulture altnivela gazeto, treege ŝatata de la inteligentu-laro. Tie Âapek publicadis siajn felietonojn, rakontojn,
 
@@ -8846,7 +8806,7 @@ kontraŭ faŝismo. El multaj liaj verkoj ni citu liajn vojaĝpriskribojn, en kiu
 
 *Hordubal*, *Meteoro*, *Ordinara Vivo* (en E-manuskripto).
 
-Karel Âapek estas mondkonata ĉeą verkisto, li kaj liaj
+Karel Âapek estas mondkonata ĉeĥ verkisto, li kaj liaj
 
 verkoj estas amataj ne nur en la tuta Eŭropo, sed en la
 
@@ -8857,11 +8817,11 @@ Josef Âapek (1887-1945)
 
 la pli aĝa frato de Karel Âapek, estas precipe klasikulo de
 
-la moderna ĉeą pentroarto kaj ilustrado, sed li apartenas ankaŭ al gravaj verkistoj. Kun Karel li kunaŭtoris
+la moderna ĉeĥ pentroarto kaj ilustrado, sed li apartenas ankaŭ al gravaj verkistoj. Kun Karel li kunaŭtoris
 
 la dramon *El la vivo de insektoj*, liaj gravaj memstaraj verkoj estas *La ombro de filiko* (1930) kaj *Lamanta pilgri-manto* (1936). Por la infanoj li verkis ĉarman libreton *Rakontado pri hundeto kaj katineto* kaj la fabelon *Pri la* *dika praavo kaj ŝtelistoj, * kiun ni prezentas en ĉi tiu vo-lumo. Li ankaŭ elpensis la nomon roboto por artefarita
 
-homo, kiun uzis Karel Âapek en la dramo *R.U.R. * kaj tiel mondfamigis. Josef Âapek ilustris multajn librojn de ĉeąj aŭtoroj. En 1939 li estis arestita de Gestapo, ses jarojn li travivis en kelkaj koncentrejoj kaj dum unu transporto li mortis pro tifo.
+homo, kiun uzis Karel Âapek en la dramo *R.U.R. * kaj tiel mondfamigis. Josef Âapek ilustris multajn librojn de ĉeĥj aŭtoroj. En 1939 li estis arestita de Gestapo, ses jarojn li travivis en kelkaj koncentrejoj kaj dum unu transporto li mortis pro tifo.
 
 *Miroslav Malovec*
 

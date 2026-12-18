@@ -497,7 +497,7 @@ falis malvarme sur la lastajn formortantajn fajrerojn de mia
 
 kolero. ĉiuj diris, ke mi estas malbona kaj eble ili pravis: ĉar ĉu mi antaŭ nelonge ne pensis malsatmortigi min? Tio sen
 
-kontraŭdiro estis krimo, kaj ĉu mi estis preta morti? Kaj ĉu la tombokelo sub la ˛orejo de Gatesheadpreĝejo estas tia alloga fino? En tiun tombokelon estis ankaŭ metita la ĉerko de
+kontraŭdiro estis krimo, kaj ĉu mi estis preta morti? Kaj ĉu la tombokelo sub la ĥorejo de Gatesheadpreĝejo estas tia alloga fino? En tiun tombokelon estis ankaŭ metita la ĉerko de
 
 sinjoro Reed; pensante pri tio, min iom post iom kaptis granda teruro. Mi ne bone povis rememori lin, sed sciis, ke li estis mia propra onklo — la frato de mia patrino — ke li estis
 
@@ -533,7 +533,7 @@ subpremitojn; kaj tiel kaptis min la penso, ke la spirito de
 
 sinjoro Reed, turmentata de la maljusteco farata al la infano
 
-de lia fratino, povus eliri el sia restadejo, nome: el la ĉerko sub la ˛orejo de la preĝejo aŭ el la nekonata mondo de la mortin-toj.
+de lia fratino, povus eliri el sia restadejo, nome: el la ĉerko sub la ĥorejo de la preĝejo aŭ el la nekonata mondo de la mortin-toj.
 
 Mi forviŝis miajn larmojn kaj subpremis miajn singultojn,
 
@@ -1151,9 +1151,7 @@ nur tre malbonajn sentojn.
 
 Tiel pasis novembro, decembro kaj duono de januaro.
 
-Kristnasko kaj novjaro estis festataj en Gateshead kun la kutima ĝojo; donacoj estis donacataj reciproke kaj okazis festenoj kaj vesperaj festoj. Mi ĉeestis neniun feston, miaj amuzaĵoj konsistis en tio, ke mi ĉiutage povis rigardi kiel estis ornam-vestataj Eliza kaj Georgiana, kiel ili malsupreniris vesti-
-
-taj per muslinaj jupoj kun fajre ruĝaj zonoj kaj arte frizitaj haroj; kaj poste, kiel oni malsupre ludis pianon aŭ harpon, aŭ
+Kristnasko kaj novjaro estis festataj en Gateshead kun la kutima ĝojo; donacoj estis donacataj reciproke kaj okazis festenoj kaj vesperaj festoj. Mi ĉeestis neniun feston, miaj amuzaĵoj konsistis en tio, ke mi ĉiutage povis rigardi kiel estis ornam-vestataj Eliza kaj Georgiana, kiel ili malsupreniris vestitaj per muslinaj jupoj kun fajre ruĝaj zonoj kaj arte frizitaj haroj; kaj poste, kiel oni malsupre ludis pianon aŭ harpon, aŭ
 
 kiel iris supren-malsupren la kelisto kaj la livreo-vestita servisto, aŭ kiel tintadis la glasoj kaj tasetoj, kiam la trinkaĵoj estis disportitaj kaj prezentitaj. Kelkfoje, kiam malfermiĝis la pordo de la salono, mi malklare aŭdis la obtuzan interparoladon. Kiam ĉio tio tedis min, mi foriris de la plej supra ŝtupo por direkti min al la infanĉambro, kie estis silente kaj kvie-te; tie mi estis iom malĝoja, sed ne mizera. En la vero mi tute ne aspiris esti ĉe tiuj homoj; ĉar en ilia societo neniu min
 
@@ -2225,7 +2223,7 @@ nun. Apenaŭ mi sciis, kie mi troviĝas. ŝajnis al mi, ke Gateshead kaj mia ĝi
 
 estanteco estis malklara kaj stranga, kaj mi ne povis diveni,
 
-kion donos la estonteco. Mi ĉirkaŭrigardis la monaęj-aspektan ĝardenon kaj poste rigardis la eksteran parton de la domo
+kion donos la estonteco. Mi ĉirkaŭrigardis la monaĥj-aspektan ĝardenon kaj poste rigardis la eksteran parton de la domo
 
 — granda konstruaĵo, kies duono aspektis grize kaj malnove,
 
@@ -2475,9 +2473,7 @@ mi posttagmeze je la tria horo du metrojn da muslina banderolo kun fadeno, kudri
 en angulo kaj borderi. Je tiu horo preskaŭ ĉiuj aliaj sidis kud-rantaj; sed unu klaso staris ankoraŭ ĉirkaŭ fraŭlino Scatcherd
 
 
-kaj legis, kaj ĉar estis ĉie silente, mi povis aŭdi, pri kio temas la kurso kaj samtempe, kion ĉiu knabino scias pri ĝi kaj la rimarkojn de fraŭlino Scatcherd, kiu nun instruis la anglan historion. Inter la knabinoj, kiuj laŭvice legis, mi rimarkis ankaŭ mian konatinon el la verando. ĉe la komenciĝo de la leciono ŝi ŝidis ĉe la fronto de la klaso, sed ĉar ŝi malbone prononcis kelkajn vortojn, aŭ ne atentis la interpunkcion, ŝi de-
-
-vis eksidi sur la plej malantaŭa loko. Eĉ en tiu loko de malhonoro fraŭlino Scatcherd sen interrompo ŝin atentis. ĉiufoje
+kaj legis, kaj ĉar estis ĉie silente, mi povis aŭdi, pri kio temas la kurso kaj samtempe, kion ĉiu knabino scias pri ĝi kaj la rimarkojn de fraŭlino Scatcherd, kiu nun instruis la anglan historion. Inter la knabinoj, kiuj laŭvice legis, mi rimarkis ankaŭ mian konatinon el la verando. ĉe la komenciĝo de la leciono ŝi ŝidis ĉe la fronto de la klaso, sed ĉar ŝi malbone prononcis kelkajn vortojn, aŭ ne atentis la interpunkcion, ŝi devis eksidi sur la plej malantaŭa loko. Eĉ en tiu loko de malhonoro fraŭlino Scatcherd sen interrompo ŝin atentis. ĉiufoje
 
 ŝi parolis al ŝi en la sekvanta maniero:
 
@@ -2554,7 +2550,7 @@ Se antaŭ ne longe mi estus foririnta de bona hejmo kaj karaj gepatroj, ĉi tiu 
 
 adiaŭon. Tiam ĉi tiu vento estus agordinta min malĝoje kaj ĉi
 
-tiu duonlumaąoso estus malkvietiginta mian animan ripozon. Sed nun ĉio tio ekscitis min kaj senzorge, febre mi deziris, ke la vento muĝu ankoraŭ pli laŭte kaj ke la krepusko kaj
+tiu duonlumaĥoso estus malkvietiginta mian animan ripozon. Sed nun ĉio tio ekscitis min kaj senzorge, febre mi deziris, ke la vento muĝu ankoraŭ pli laŭte kaj ke la krepusko kaj
 
 konfuzo ŝanĝiĝu je mallumo kaj tumulto. Saltante trans pupitrojn kaj rampante sub tabloj mi faris al mi vojon al unu el
 
@@ -2882,7 +2878,7 @@ mi mem la duonan porcion; sed la alian mi preskaŭ ĉiam devis parte cedi al ali
 
 La dimanĉ-vesperon ni pasigis lernante parkere la katekismon kaj la kvinan, sesan kaj sepan ĉapitrojn de Sankta Mateo; kaj aŭskultante longan predikon, kiu estis laŭtlegata de
 
-fraŭlino Miller, kies nesubpremeblaj oscedoj pruvis ŝian lacecon. Multfoje okazanta interrompo de ĉi tiu prelegado estis la ludado de la rolo de Eŭti˛o1. Tion plenumis dekduo da
+fraŭlino Miller, kies nesubpremeblaj oscedoj pruvis ŝian lacecon. Multfoje okazanta interrompo de ĉi tiu prelegado estis la ludado de la rolo de Eŭtiĥo1. Tion plenumis dekduo da
 
 pli malgrandaj knabinoj, kiuj kaptitaj de dormo falis teren, ne el la tria etaĝo sed el la kvara benko, post kio ili estis forpor-tataj preskaŭ senkonsciaj. La resanigilo aplikata konsistis en
 
@@ -2896,18 +2892,14 @@ plilongiginta sian restadon ĉe sia amiko, la ĉefdiakono. Lia
 
 foresto estis al mi tre agrabla. Ne estas necese diri, ke mi timis lian revenon, sed fine li venis. Iun tagmezon (mi estis
 
-tiam tri semajnojn en Lowood), kiam mi estis kalkulanta longan adicion sur ardeztabulo, mia rigardo, kiu vagis tra la fe-
-
+tiam tri semajnojn en Lowood), kiam mi estis kalkulanta longan adicion sur ardeztabulo, mia rigardo, kiu vagis tra la fenestro, estis kaptita de longa preteriranta figuro. Instinkte mi rekonis tiun maldikan viron, kaj kiam kelkajn minutojn poste
 1 ĉefherezulo, el la V-a jarcento. Batalinte kontraŭ la nestorianismo li subite dediĉis sin al la kontraŭa doktrino kaj publike instruis, ke de post la enkarniĝo restis en Jesuo Kristo nenio krom la dia naturo sub la formo de la homa korpo. Lia doktrino estis kondamnita per la episkopa kunveno de Kalcedono (378-454). Tradukinto.
-
-
-nestro, estis kaptita de longa preteriranta figuro. Instinkte mi rekonis tiun maldikan viron, kaj kiam kelkajn minutojn poste
 
 ekstaris samtempe la tuta lernejo kun la instruistinoj, mi ne
 
 plu bezonis rigardi supren por scii, kies alvenon ili salutis en tia maniero. Longaj paŝoj mezuris la instrusalonon kaj momenton poste staris flanke de fraŭlino Temple, kiu ankaŭ
 
-stariĝis, tiu sama nigra kolono, kiu tiel minace estis rigardinta al mi, kiam li staris sur la fajrejtapiŝo en Gateshead. Mi rigardis flanken al tiu peco de ar˛itekturo. Jes, mi bone vidis lin; tio estis sinjoro Brocklehurst, vestita per surtuto butonumita ĝis la kolo kaj li ŝajnis esti pli longa, pli mallarĝa kaj pli rigida ol iam.
+stariĝis, tiu sama nigra kolono, kiu tiel minace estis rigardinta al mi, kiam li staris sur la fajrejtapiŝo en Gateshead. Mi rigardis flanken al tiu peco de arĥitekturo. Jes, mi bone vidis lin; tio estis sinjoro Brocklehurst, vestita per surtuto butonumita ĝis la kolo kaj li ŝajnis esti pli longa, pli mallarĝa kaj pli rigida ol iam.
 
 Mi havis kaŭzojn esti konsternita pro ĉi tiu aperaĵo. Mi tre
 
@@ -3903,9 +3895,7 @@ ol ŝi mortos — mi volis doni al ŝi lastan kison kaj paroli kun
 
 Malsuprenirinte ŝtuparon, mi trairis parton de la konstruaĵo malsupre kaj mi sukcesis malfermi senbrue du pordojn
 
-kaj refermi ilin; poste mi venis al dua ŝtuparo, mi ĝin supreniris kaj veninte supren, mi vidis la ĉambron de fraŭlino Temple rekte antaŭ mi. Lumo penetris tra la ŝlosiltruo, kaj malsupre sur la koridoron; profunda silento regis ĉie ĉirkaŭe. Atin-
-
-ginte la pordon mi vidis, ke ĝi estas malfermetita; verŝajne
+kaj refermi ilin; poste mi venis al dua ŝtuparo, mi ĝin supreniris kaj veninte supren, mi vidis la ĉambron de fraŭlino Temple rekte antaŭ mi. Lumo penetris tra la ŝlosiltruo, kaj malsupre sur la koridoron; profunda silento regis ĉie ĉirkaŭe. Atinginte la pordon mi vidis, ke ĝi estas malfermetita; verŝajne
 
 por enirigi freŝan aeron en la malfreŝan ĉambron. Estante tro
 
@@ -4217,7 +4207,7 @@ streĉis miajn pensojn por trovi respondon kaj por trovi ĝin
 
 rapide. Ili laboris pli kaj pli diligente; mi sentis mian pulson en mia kapo kaj en miaj tempioj, sed preskaŭ unu horon ĝi
 
-frapadis kvazaŭ enąoso, kaj ĉiuj ĝiaj klopodoj efikis nenion.
+frapadis kvazaŭ enĥoso, kaj ĉiuj ĝiaj klopodoj efikis nenion.
 
 Febre ekscitita per tiu senutila laboro mi ellitiĝis kaj refoje iris tien kaj reen en mia ĉambro, tiris flanken la kurtenon, rigardis la stelojn, tremetis pro la malvarmo kaj denove enlitiĝis.
 
@@ -4346,9 +4336,7 @@ imagi, kiel ĝi aspektas precize. Millcote, —shire; mi pripensis, kion mi memo
 
 rememoris. La graflando kuŝis sepdek mejlojn pli proksime al
 
-Londono ol la izolita domo, kie mi nun loĝis. Tio estis io rekomendinda por mi. Mi aspiris iri al loko plenbrua kaj plenmova. Millcote estis granda fabrikurbo, kuŝanta apud la bordoj de la rivero A—; sen dubo tie regus laŭta bruo kaj gran-
-
-da moviĝo. Des pli bone. Tio kaŭzus tutan ŝanĝon al mi. Mia
+Londono ol la izolita domo, kie mi nun loĝis. Tio estis io rekomendinda por mi. Mi aspiris iri al loko plenbrua kaj plenmova. Millcote estis granda fabrikurbo, kuŝanta apud la bordoj de la rivero A—; sen dubo tie regus laŭta bruo kaj granda moviĝo. Des pli bone. Tio kaŭzus tutan ŝanĝon al mi. Mia
 
 imago ne estas ĉarmigita de altaj fumturoj kaj fumnuboj —
 
@@ -5144,9 +5132,7 @@ atenta; ŝi ne estis kutimiĝinta fari regulajn taskojn. Mi komprenis, ke estus 
 
 kaj poste reirigis ŝin al la vartistino. Poste mi intencis fari an-taŭ la matenmanĝo kelkajn desegnaĵojn, kopiotaj de ŝi.
 
-Kiam mi supreniris por preni miajn paperujon kaj krajonojn, sinjorino Fairfax vokis min: ”La matena leciono sendube pasis.” ŝi estis en ĉambro, kies duobla pordo staris malfermita; mi eniris, kiam ŝi diris al mi tion. i estis vasta, grava salono kun ruĝaj seĝoj kaj kurtenoj, turka tapiŝo, kverka pane-
-
-laro, granda fenestro el bele pentrita vitro kaj alta plafono
+Kiam mi supreniris por preni miajn paperujon kaj krajonojn, sinjorino Fairfax vokis min: ”La matena leciono sendube pasis.” ŝi estis en ĉambro, kies duobla pordo staris malfermita; mi eniris, kiam ŝi diris al mi tion. i estis vasta, grava salono kun ruĝaj seĝoj kaj kurtenoj, turka tapiŝo, kverka panelaro, granda fenestro el bele pentrita vitro kaj alta plafono
 
 kun bone pentritaj figuroj. Sinjorino Fairfax estis senpolviganta belajn vazojn el ruĝa kristalo, starantajn sur la bufedo.
 
@@ -5317,7 +5303,7 @@ kiun mi estus atendinta en tia senbrua loĝejo — nome rido.
 
 Tiu rido estis stranga — klara, rigida, sen ĝojo. Mi haltis. La sono ankaŭ haltis momenton. Subite ĝi aŭdiĝis pli laŭte, —
 
-ĉar unue ĝi estis sufiĉe klara, sed mallaŭta. i transiris en laŭtan ridegadon, kiu ŝajnis veki e˛on en ĉiuj tiuj solecaj ĉambroj, kvankam ĝi venis nur el unu; mi povis montri la pordon,
+ĉar unue ĝi estis sufiĉe klara, sed mallaŭta. i transiris en laŭtan ridegadon, kiu ŝajnis veki eĥon en ĉiuj tiuj solecaj ĉambroj, kvankam ĝi venis nur el unu; mi povis montri la pordon,
 
 el kiu venis tiu sono.
 
@@ -5448,10 +5434,7 @@ kiam mi aŭdis ĝin por la unua fojo. Samtempe mi tiam aŭdis
 
 ŝian strangan murmuradon, kiu sonis ankoraŭ pli strange ol
 
-ŝia ridado. Pasis tagoj dum kiuj ŝi silentis, sed dum aliaj tagoj mi ne povis klarigi la sonojn, kiujn ŝi eligis. Kelkfoje mi vidis ŝin, kiam ŝi, ekzemple, eliris sian ĉambron kun telero aŭ plado en la mano, sin direktis al la kuirejo kaj reiris tuj poste kun (ho, romantika leganto, pardonu al mi, ke mi diras la nefal-sitan veron) kruĉo da biero. ŝia apero daŭre estingis la scivolemon, kiun estis vekinta ŝiaj specialecoj. ŝi havis akrajn vizaĝtrajtojn kaj nenio ĉe ŝi povis kaŭzi certan intereson. Kelkajn fojojn mi klopodis komenci kun ŝi interparolon, sed ŝaj-
-
-
-ne ŝi ne estis tre parolema. ĉiu tia klopodo estis haltigata de unusilaba respondo.
+ŝia ridado. Pasis tagoj dum kiuj ŝi silentis, sed dum aliaj tagoj mi ne povis klarigi la sonojn, kiujn ŝi eligis. Kelkfoje mi vidis ŝin, kiam ŝi, ekzemple, eliris sian ĉambron kun telero aŭ plado en la mano, sin direktis al la kuirejo kaj reiris tuj poste kun (ho, romantika leganto, pardonu al mi, ke mi diras la nefal-sitan veron) kruĉo da biero. ŝia apero daŭre estingis la scivolemon, kiun estis vekinta ŝiaj specialecoj. ŝi havis akrajn vizaĝtrajtojn kaj nenio ĉe ŝi povis kaŭzi certan intereson. Kelkajn fojojn mi klopodis komenci kun ŝi interparolon, sed ŝajne ŝi ne estis tre parolema. ĉiu tia klopodo estis haltigata de unusilaba respondo.
 
 La aliaj samhejmanoj, nome John kaj lia edzino, Leah la laboristino, kaj Sophie, la franca vartistino, estis honestaj homoj, sed neniu el ili superis la kutimajn. Kun Sophie mi kutime parolis france kaj kelkfoje mi faris al ŝi demandojn pri
 
@@ -5473,7 +5456,7 @@ mi enpoŝtigu la leteron en Hay; la distanco ĉirkaŭ dumejla
 
 estus por mi agrabla post-tagmeza promeno. Post kiam mi sidigis Adèle en ŝian malgrandan apogseĝon antaŭ la kamenfajro de sinjorino Fairfax, kaj doninte al ŝi la plej belan vaks-pupon, kiun mi kutime konservis envolvita en arĝentpapero
 
-en tirkesto, por ludi kun ĝi, kaj krome libron kun rakontoj, mi ekpromenis post kiam mi per kiso respondis la adiaŭajn vortojn de Adèle: Revenez bientôt ma bonne amie, ma chère mademoiselle Jeannette.1
+en tirkesto, por ludi kun ĝi, kaj krome libron kun rakontoj, mi ekpromenis post kiam mi per kiso respondis la adiaŭajn vortojn de Adèle: Revenez bientŝt ma bonne amie, ma chère mademoiselle Jeannette.1
 
 1 Revenu baldaŭ, mia bona amikino, mia kara fraŭlino Jeannette
 
@@ -5574,7 +5557,7 @@ la vojo; ili estis glitintaj sur la glacio kovranta la ŝtonojn. La hundo reveni
 
 tiu danĝera situacio, kaj aŭdante la laŭtan spiregadon de la
 
-ĉevalo, ĝi bojis tiel laŭte, ke tio vekis la e˛ojn de la sterniĝantaj montetoj en la vespera silento. La hundo ĉirkaŭflaris
+ĉevalo, ĝi bojis tiel laŭte, ke tio vekis la eĥojn de la sterniĝantaj montetoj en la vespera silento. La hundo ĉirkaŭflaris
 
 la teren ĵetitojn kaj rapidis al mi; nur tion ĝi povis fari, ĉar alia helpo ne estis en la proksimeco. Mi obeis la hundon kaj kuris al la vojaĝanto, kiu jam penis liberigi sin de la ĉevalo, kuŝanta sur li. Li faris tiel fortajn klopodojn, ke mi pensis, ke li ne sentas grandan doloron; sed malgraŭ tio mi demandis lin:
 
@@ -5755,11 +5738,7 @@ de la poŝtoficejo; tiun novan vizaĝon mi vidis dum mia tuta
 
 reiro hejmen, rapide malsuprenirante la monteton. Reveninte
 
-al la krado, mi haltis momenton, rigardis returne kaj aŭskultis, imagante, ke refoje tintadas sur la vojo la hufoj de ĉevalo, kaj ke eble duafoje mi vidos rajdanton, envolvitan en mantelo, sekvatan de Newfoundlanda hundo aspektanta kiel Gy-
-
-trash. Antaŭ mi nur la kradon kaj salikon mi vidis, alte leviĝantaj en la lunlumo; mi aŭdis nur malfortan venteton, murmuranta inter la arboj de Thornfield, kuŝanta je mejla distanco; kaj rigardante malsupren en la direkto de la brueto, mi vi-
-
-dis, ke ĉe la antaŭaĵo de la kastelo en unu el la ĉambroj estis bruligita lampo. i rememorigis min pri tio, ke mi revenos
+al la krado, mi haltis momenton, rigardis returne kaj aŭskultis, imagante, ke refoje tintadas sur la vojo la hufoj de ĉevalo, kaj ke eble duafoje mi vidos rajdanton, envolvitan en mantelo, sekvatan de Newfoundlanda hundo aspektanta kiel Gytrash. Antaŭ mi nur la kradon kaj salikon mi vidis, alte leviĝantaj en la lunlumo; mi aŭdis nur malfortan venteton, murmuranta inter la arboj de Thornfield, kuŝanta je mejla distanco; kaj rigardante malsupren en la direkto de la brueto, mi vidis, ke ĉe la antaŭaĵo de la kastelo en unu el la ĉambroj estis bruligita lampo. i rememorigis min pri tio, ke mi revenos
 
 malfrue kaj mi rapidis pluen.
 
@@ -6117,13 +6096,13 @@ nun mi vidis nur la loĝantojn de Thornfield.”
 
 estis multaj nek elektitaj.”
 
-” Vi vivis kiel mona˛ino; sendube vi estas bone dresita pri
+” Vi vivis kiel monaĥino; sendube vi estas bone dresita pri
 
 religiaj formalaĵoj. Brocklehurst, la direktoro de Lowood, kiel mi aŭdis, estas ja predikisto?”
 
 ”Jes, sinjoro.”
 
-”Kaj ĉiuj tiuj knabinoj tre certe adoris lin, kiel mona˛inejo
+”Kaj ĉiuj tiuj knabinoj tre certe adoris lin, kiel monaĥinejo
 
 plena je monahinoj adoras sian ĉefinon.”
 
@@ -6378,9 +6357,7 @@ kune metis sinjoron Edward en malfacilan situacion, kiel li
 
 nomas tion, por ke li riĉiĝu; sed neniam mi eksciis, kio estis
 
-tiu situacio; tamen lia karaktero ne povis kontraŭbatali la ĉagrenon, kiun li spertis pro tio. Li ne estas pardonema. Li vivas en malamikeco kun siaj parencoj kaj multajn jarojn rondvagadas en la mondo. Mi ne kredas, ke li pasigis en Thorn-
-
-field du sinsekvantajn semajnojn post la morto de sia frato,
+tiu situacio; tamen lia karaktero ne povis kontraŭbatali la ĉagrenon, kiun li spertis pro tio. Li ne estas pardonema. Li vivas en malamikeco kun siaj parencoj kaj multajn jarojn rondvagadas en la mondo. Mi ne kredas, ke li pasigis en Thornfield du sinsekvantajn semajnojn post la morto de sia frato,
 
 kiu ne postlasis testamenton kaj ne estas mirige, ke li evitas
 
@@ -6454,16 +6431,13 @@ al mi netolereble pasigi la tutan vesperon kun tia infano. Ne
 
 metu la seĝon pli malproksimen, fraŭlino Eyre, sidiĝu, kie mi
 
-lokis la seĝon, nome se plaĉas al vi. La diablo prenu tiujn ĝentilaĵojn, mi konstante forgesas pri ili. Ankaŭ mi ne amas sim-
+lokis la seĝon, nome se plaĉas al vi. La diablo prenu tiujn ĝentilaĵojn, mi konstante forgesas pri ili. Ankaŭ mi ne amas simplanimajn maljunajn virinojn. Mi devas tamen atenti mian,
 
-I Mia skatolo! Mia skatolo!
+1 Mia skatolo! Mia skatolo!
 
 2 Estu trankvila kaj senbrua infano, ĉu vi komprenas?
 
 3 Ho ĉielo! Kiel bela ĝi estas!
-
-
-planimajn maljunajn virinojn. Mi devas tamen atenti mian,
 
 ne estus bone malatenti ŝin, ŝi estas Fairfax-animo, almenaŭ
 
@@ -7000,10 +6974,7 @@ speciala — kaŭzojn, kiujn mi eble — ne, kiujn mi certe komunikos al vi post
 
 parolu pri tio. Intertempe mi antaŭscias, ke miaj plej delikataj sentoj estas ricevontaj bategon. Mi antaŭsentas tion; restu por vidi ĉu mia antaŭdiro veriĝos.”
 
-Baldaŭ ni aŭdis la piedeton de Adèle en la koridoro. ŝi eniris ĝuste kiel ŝia adoptinto estis antaŭdirinta. Jupo rozkolora el atlaso, tre mallonga kaj borderita kiel eble plej larĝe, anstataŭis la brunan jupeton, kiun ŝi portis antaŭ kelkaj minutoj; ŝiajn krurojn vestis ŝtrumpoj el silko kaj ŝiaj piedoj por-196
-
-
-tis blankajn sandalojn el atlaso, sur sia frunto ŝi havis girlandon el rozoburĝonoj.
+Baldaŭ ni aŭdis la piedeton de Adèle en la koridoro. ŝi eniris ĝuste kiel ŝia adoptinto estis antaŭdirinta. Jupo rozkolora el atlaso, tre mallonga kaj borderita kiel eble plej larĝe, anstataŭis la brunan jupeton, kiun ŝi portis antaŭ kelkaj minutoj; ŝiajn krurojn vestis ŝtrumpoj el silko kaj ŝiaj piedoj portis blankajn sandalojn el atlaso, sur sia frunto ŝi havis girlandon el rozoburĝonoj.
 
 ”Est-ce que ma robe va bien?” (ĉu mia jupo vestas min bone?) ŝi ekkriis kurante al ni. ”Et mes souliers? Et mes bas?” (kaj miaj ŝuoj kaj miaj ŝtrumpoj?) ”Tenez, je crois que je vais danser!” (atendu, mi dancos) kaj etendante sian jupeton, ŝi faris
 
@@ -7071,9 +7042,7 @@ Proksimiginte ĝin al siaj lipoj kaj elspirinte la havanan bonodoran fumon en la
 
 ”En tiuj tagoj mi eĉ amis bombonojn, fraŭlino Eyre, kaj mi
 
-kraketis — pardonu al mi la vorton — mi kraketis alterne ĉokoladkonfitaĵon kaj fumis mian cigaron, rigardis la veturilojn, kiuj ruliĝis laŭ la eminentaj stratoj de la najbara operejo, kiam mi ekvidis elegantan veturilon fermitan kaj tiratan de elegantaj anglaj ĉevaloj. En la hela gaslumo mi tuj rekonis la ”voitu-re”, kiun mi estis donacinta al Céline. ŝi revenis; kompreneble mia koro forte batis pro malpacienco kontraŭ la fera krado, sur kiu mi apogis min. Kiel mi atendis, la veturilo ekhal-
-
-tis antaŭ la domo de la hotelo; mia flamo — tio estas la vera
+kraketis — pardonu al mi la vorton — mi kraketis alterne ĉokoladkonfitaĵon kaj fumis mian cigaron, rigardis la veturilojn, kiuj ruliĝis laŭ la eminentaj stratoj de la najbara operejo, kiam mi ekvidis elegantan veturilon fermitan kaj tiratan de elegantaj anglaj ĉevaloj. En la hela gaslumo mi tuj rekonis la ”voitu-re”, kiun mi estis donacinta al Céline. ŝi revenis; kompreneble mia koro forte batis pro malpacienco kontraŭ la fera krado, sur kiu mi apogis min. Kiel mi atendis, la veturilo ekhaltis antaŭ la domo de la hotelo; mia flamo — tio estas la vera
 
 nomo por enamiĝinto je dancistino — malsupreniris. Kvankam ŝi estis envolvita en mantelo — superflua ŝarĝo en tia
 
@@ -7341,9 +7310,7 @@ Kvankam mi jam estingis mian kandelon kaj kuŝis sur mia
 
 lito, mi ne povis dormi, ĉar daŭre mi vidis antaŭ mi la rigardon en la aleo, kie li rakontis, ke lia sorto leviĝis antaŭ li kaj obstine demandis al li, ĉu li kuraĝos voli esti feliĉa en Thornfield.
 
-”Kial ne?” mi demandis al mi; ”kio fremdigos lin de lia hejmo? ĉu li baldaŭ denove foriros el ĝi? Sinjorino Fairfax rakontis, ke neniam li restis pli longe ĉi tie ol du semajnojn, kaj nun li jam ok semajnojn loĝis en la kastelo. Estus por mi malĝoja ŝanĝo, kiam li foriros: kiel senĝoja estos tiam la sunbri-
-
-lo, kiel malĝojaj estos por mi la belaj tagoj, kiam li forestos en la printempo, en la somero kaj en la aŭtuno!”
+”Kial ne?” mi demandis al mi; ”kio fremdigos lin de lia hejmo? ĉu li baldaŭ denove foriros el ĝi? Sinjorino Fairfax rakontis, ke neniam li restis pli longe ĉi tie ol du semajnojn, kaj nun li jam ok semajnojn loĝis en la kastelo. Estus por mi malĝoja ŝanĝo, kiam li foriros: kiel senĝoja estos tiam la sunbrilo, kiel malĝojaj estos por mi la belaj tagoj, kiam li forestos en la printempo, en la somero kaj en la aŭtuno!”
 
 Mi ne scias, ĉu mi endormiĝis post tiuj meditoj; subite mi
 
@@ -7798,9 +7765,7 @@ klaraj vortoj sciigis al mi ŝian kulpon. Kiuj misterplenaj kaŭzoj decidigis li
 
 el la plej malaltaj el siaj subuloj kaj eĉ tiel, ke li ne kuraĝis akuzi ŝin publike, nek puni ŝin, post kiam ŝi minacis lian vivon.
 
-Se Grace estus juna kaj bela, mi kredus, ke pli delikata sento ol timo aŭ singardo influis lin rilate al ŝi; sed ĉar ŝi estis malbela kaj malagrabla kaj maljuna, tiu supozo estus absurda. ”Kaj tamen,” mi pensis plue, ”ŝi estis antaŭe juna, kvankam nur proksimume samaĝa kiel ŝia mastro; sinjorino Fair-
-
-fax antaŭe rakontis al mi, ke Grace servis jam multajn jarojn
+Se Grace estus juna kaj bela, mi kredus, ke pli delikata sento ol timo aŭ singardo influis lin rilate al ŝi; sed ĉar ŝi estis malbela kaj malagrabla kaj maljuna, tiu supozo estus absurda. ”Kaj tamen,” mi pensis plue, ”ŝi estis antaŭe juna, kvankam nur proksimume samaĝa kiel ŝia mastro; sinjorino Fairfax antaŭe rakontis al mi, ke Grace servis jam multajn jarojn
 
 en la domo. Mi ne povas kredi, ke iam ŝi estis bela. Sed eble
 
@@ -8079,9 +8044,7 @@ belajn, plej klarajn kolorojn; elektu vian plej delikatan kamelharpenikon; pentr
 
 imago povas sorĉi al vi, pentru ĝin per la plej delikataj koloroj laŭ la priskribo, kiun faris sinjorino Fairfax pri Blanche
 
-Ingram. Ne forgesu pri la karbonigraj harbukloj, pri la orientaj okuloj — kion? Vi volas uzi kiel ekzemplojn, tiujn de sinjo-ro Rochester? — Ordonu! — Ne ĝemu! — Ne estu sentimentala! — Ne bedaŭru! — Mi atendas nur prudenton kaj decidemon. Revoku antaŭ via imago la majestajn kaj tamen har-
-
-moniajn liniojn, la grekan nukon, la antikvan bruston; klare
+Ingram. Ne forgesu pri la karbonigraj harbukloj, pri la orientaj okuloj — kion? Vi volas uzi kiel ekzemplojn, tiujn de sinjo-ro Rochester? — Ordonu! — Ne ĝemu! — Ne estu sentimentala! — Ne bedaŭru! — Mi atendas nur prudenton kaj decidemon. Revoku antaŭ via imago la majestajn kaj tamen harmoniajn liniojn, la grekan nukon, la antikvan bruston; klare
 
 pentru la rondan ravan brakon kaj la delikatan manon; ne
 
@@ -8208,7 +8171,7 @@ kaj ovokremon, garni desert-telerojn kaj lardi ĉasaĵojn.
 
 La societo estis atendata ĵaŭdon posttagmeze, sufiĉe frue
 
-por manĝi je la sesa horo. En la antaŭiranta tempo mi ne havis okazon cerbumi pri miaj ˛imeroj, kaj mi kredas, ke mi
+por manĝi je la sesa horo. En la antaŭiranta tempo mi ne havis okazon cerbumi pri miaj ĥimeroj, kaj mi kredas, ke mi
 
 estis same ĝoja kaj okupita kiel ĉiuj aliaj en la domo — esceptinte Adèlon. Sed de tempo al tempo mia gajeco estis premata kaj kontraŭ mia volo mi refalis en la regionon de la dubo
 
@@ -8236,12 +8199,8 @@ Plej strange estis, ke neniu en la tuta domo, krom mi mem,
 
 ŝajnis miri pri ŝiaj kutimoj kaj ke neniu rimarkis ilin. Neniu
 
-parolis pri ŝia ofico aŭ okupo; neniu kompatis ŝin pro ŝia soleco. Unu fojon mi aŭdis parton de interparolo pri Grace in-
-
+parolis pri ŝia ofico aŭ okupo; neniu kompatis ŝin pro ŝia soleco. Unu fojon mi aŭdis parton de interparolo pri Grace inter Leah kaj unu el la laboristinoj. Leah diris ion, kion mi ne komprenis kaj la laboristino respondis:
 1 Kutimo de la maljunaj virinoj en tiu epoko, 1847. Rimarko de la tradukinto
-
-
-ter Leah kaj unu el la laboristinoj. Leah diris ion, kion mi ne komprenis kaj la laboristino respondis:
 
 ”Supozeble ŝi ricevas altan salajron?”
 
@@ -8284,9 +8243,7 @@ en la salono la okuloj renkontis ĉie vazojn kun alilandaj floroj el la varmejo.
 
 La posttagmezo venis. Sinjorino Fairfax surmetis sian plej
 
-bonan nigran veston el atlaso, siajn gantojn, sian oran horloĝon kun ĉeno, ĉar ŝi devos ricevi la gastojn, konduki la sinjorinojn en iliajn ĉambrojn, kaj tiel plu. — Ankaŭ Adèle volis esti bele vestita, kvankam mi opiniis, ke ŝi havos malmul-
-
-tan ŝancon esti enkondukita al la societo, almenaŭ tiun tagon.
+bonan nigran veston el atlaso, siajn gantojn, sian oran horloĝon kun ĉeno, ĉar ŝi devos ricevi la gastojn, konduki la sinjorinojn en iliajn ĉambrojn, kaj tiel plu. — Ankaŭ Adèle volis esti bele vestita, kvankam mi opiniis, ke ŝi havos malmultan ŝancon esti enkondukita al la societo, almenaŭ tiun tagon.
 
 Intertempe, por fari al ŝi plezuron, mi permesis, ke Sophie
 
@@ -8381,7 +8338,7 @@ Tre singarde elirante mian kaŝejon mi serĉis malantaŭan
 
 ĉio estis fajro, varmego kaj movo; la supo kaj la fiŝoj estis en la lasta stadio de perfektiĝo, kaj la kuiristino sin klinis super la patoj en korpa kaj anima situacio, kiu minacis finiĝi per
 
-tuja forbruliĝo. En la servista ĉambro staris kaj sidis du vetu-rigistoj antaŭ la fajro; la ĉambristinoj estis supozeble supre ĉe siaj mastrinoj; la nove dungitaj servistinoj kuris tien kaj reen diligente laborante. Trapuŝante min tra tiuąoso, mi fine
+tuja forbruliĝo. En la servista ĉambro staris kaj sidis du vetu-rigistoj antaŭ la fajro; la ĉambristinoj estis supozeble supre ĉe siaj mastrinoj; la nove dungitaj servistinoj kuris tien kaj reen diligente laborante. Trapuŝante min tra tiuĥoso, mi fine
 
 1 Ili ŝanĝas la tualetojn.
 
@@ -8657,12 +8614,8 @@ kun la delikata sinjorino Dent pri botaniko. ŝajnis, ke sinjorino Dent ne studi
 
 amas la florojn, ”precipe la sovaĝajn.” Sed fraŭlino Ingram
 
-estis tre penetrinta en tiun sciencon, kaj kun mieno de konantino ŝi fiermiene nomis preskaŭ ĉiujn laŭvice. Mi tuj rimarkis, ke ŝi mokas sinjorinon Dent pro ties nesciado, kva-
-
+estis tre penetrinta en tiun sciencon, kaj kun mieno de konantino ŝi fiermiene nomis preskaŭ ĉiujn laŭvice. Mi tuj rimarkis, ke ŝi mokas sinjorinon Dent pro ties nesciado, kvazaŭ persekutante ŝin kiel ĉasisto persekutas cervon dum
 1 Diano estis la bela diino de ĉasado
-
-
-zaŭ persekutante ŝin kiel ĉasisto persekutas cervon dum
 
 granda pelĉasado. Tiu pelĉasado eble estus sprita kaj sagaca,
 
@@ -8900,12 +8853,8 @@ ne diras tion, ĉar mi mem suferis multe pro ili! Ne, mi ĉiam
 
 petolaĵon ni ŝpinis kontraŭ madame Joubert. Fraŭlino Wilson
 
-estis kompatinda, malsanema, malĝoja, plorema estaĵo, mal-
-
+estis kompatinda, malsanema, malĝoja, plorema estaĵo, malmultvorte, ne penindis venki ŝin; kaj fraŭlino Grey estis kruta kaj sensentema, ŝi ne sentis la petolaĵojn. Sed tiu kompatinda madame Joubert! Mi vidas ankoraŭ ŝian frenezan furiozecon post kiam ni elĉerpis ŝian paciencon, kiam ni disverŝis
 1 Des pli malbone!
-
-
-multvorte, ne penindis venki ŝin; kaj fraŭlino Grey estis kruta kaj sensentema, ŝi ne sentis la petolaĵojn. Sed tiu kompatinda madame Joubert! Mi vidas ankoraŭ ŝian frenezan furiozecon post kiam ni elĉerpis ŝian paciencon, kiam ni disverŝis
 
 nian teon, dispecetigis niajn buterpanojn, ĵetis niajn librojn
 
@@ -9557,12 +9506,8 @@ la veturilon. Sed ne eliris sinjoro Rochester, sed altkreska elegante aspektanta
 
 Nun aŭdiĝis ekstere en la halo mallonga interparolado, kaj
 
-tuj poste eniris la fremdulo. Li sin klinis profunde antaŭ sin-
-
+tuj poste eniris la fremdulo. Li sin klinis profunde antaŭ sinjorino Ingram, kiun sendube li rigardis kiel la plej maljunan
 1 Jen sinjoro Rochester, kiu revenas!
-
-
-jorino Ingram, kiun sendube li rigardis kiel la plej maljunan
 
 el la ĉeestantinoj.
 
@@ -10396,7 +10341,7 @@ vortojn, li konvulsie ĉirkaŭprenis mian brakon; la rideto formortis de liaj li
 
 el liaj lipoj kvazaŭ aŭtomato ilin diris. ”Mason! — okcidenta
 
-Hindujo l” li ripetis; trifoje li meąnike ripetis la vortojn kaj paliĝis kiel mortinto. Li ŝajnis apenaŭ scii, kion li faras, kaj kio okazas ĉirkaŭ li.
+Hindujo l” li ripetis; trifoje li meĥnike ripetis la vortojn kaj paliĝis kiel mortinto. Li ŝajnis apenaŭ scii, kion li faras, kaj kio okazas ĉirkaŭ li.
 
 ”ĉu vi sentas vin malsana, sinjoro?” demandis mi.
 

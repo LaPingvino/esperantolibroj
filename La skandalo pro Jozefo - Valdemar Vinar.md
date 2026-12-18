@@ -68,7 +68,7 @@ Kia malvero! Pesto trafu mian sinjorinon! Jes, malveron ŝi parolas al sinjoro P
 
 ĉio tute aliebla, mi bone konas la veron. ĉu vi volas mi parolu la veron? Sed poste vi mutas, vi ne perfidas al sinjorino, ĉu? Se sinjorino scias ke mi parolas, mi plej multe punita, eble per morto — fakte, ĉu vi ne kredas?
 
-Mi ege timas sinjorinon, ŝi multe severa kaj nebonko-ra. Mi nur iomete misfaras kaj ŝi forte koleras kaj krias kaj batpunas. Nur aŭdu: foje mi kombas kaj subite kom-bilo falas el mia mano. Neŝate mi faris, fakte. Sed ŝi tuj kaptas skurĝon kaj vipas, ĝis mia sango elfluas. Mi ploras pro doloro. Ankoraŭ nun restas cikatreto sur mia femuro, vi povas palpi, jen provu — pli supre — ankoraŭ pli, jes, tie —˛i, ˛i, lasu jam, tiklas! …
+Mi ege timas sinjorinon, ŝi multe severa kaj nebonko-ra. Mi nur iomete misfaras kaj ŝi forte koleras kaj krias kaj batpunas. Nur aŭdu: foje mi kombas kaj subite kom-bilo falas el mia mano. Neŝate mi faris, fakte. Sed ŝi tuj kaptas skurĝon kaj vipas, ĝis mia sango elfluas. Mi ploras pro doloro. Ankoraŭ nun restas cikatreto sur mia femuro, vi povas palpi, jen provu — pli supre — ankoraŭ pli, jes, tie —ĥi, ĥi, lasu jam, tiklas! …
 
 
 Ankoraŭ aŭdu: Iam poste mi sola en sinjorina ĉambro. Kuŝas multaj ujoj bonodoraj sur tableto. Mi prenas unu flakonon, malŝtopas, flaras parfumon — bela bonodoro … Subite sinjorino venas, vidas kaj tuj kriaĉas: lasu, ci malpura negrino, nenio por ci! — Sciu, ŝi abomenas min pro mia nigra haŭto. ĉu mi kulpas la haŭton? Pro kio helhaŭtuloj pensas ke ni malpli bonaj?
@@ -359,7 +359,7 @@ Neniam elfontos lakto el mia mamo por satigi etulon —
 
 tombo vivanta mi estas, vulkano senerupcia …
 
-A˛, vi malbeninda obstinulo — sufokiĝu per via orgoj-la troĉasteco, putru ĝismorte en la malliberejo, kie vin arestigis tiu grasventra idioto — neniam plu mi volas vidi vin, neniam pri vi aŭdi! Jen, kion vi faris el mi — ĉu vi ne bedaŭras? —
+Aĥ, vi malbeninda obstinulo — sufokiĝu per via orgoj-la troĉasteco, putru ĝismorte en la malliberejo, kie vin arestigis tiu grasventra idioto — neniam plu mi volas vidi vin, neniam pri vi aŭdi! Jen, kion vi faris el mi — ĉu vi ne bedaŭras? —
 
 
 ĉiuj iru for! For de mi — neniu al mi parolu pri Joze-fo! Eĉ aŭdi lian nomon mi ne povas … Jozefo, Jozefo —
@@ -397,7 +397,7 @@ miaj fratoj. Ili antaŭtimis probable, ke mi ne estiĝu ĉef-heredonto de l’pa
 
 Tamen mi almenaŭ komprenis, kial paĉjo Jakobo estas tie morozulo, daŭre nubmiena kaj vortŝparema. Versimile memriproĉoj turmentis lin kaj pentigis pro tiu fia peko. Probable ĝuste tial li alkutimiĝis ĉiuokaze emfazi la severecon de Eternulo kaj nepran devon de ni ĉiuj senescepte obeadi Liajn ordonojn.
 
-A˛, paĉjo, kiomfoje ni knaboj devis reaŭskulti vian
+Aĥ, paĉjo, kiomfoje ni knaboj devis reaŭskulti vian
 
 rakontadon pri praavo Abraham, kiu — obea al la ordo-no de Eternulo — volontis ofermortigi sian propran file-ton Izaak! Laŭdire nur lastamomente aŭdiĝis laŭtvoĉa malpermeso de Disinjoro: Ne faru! … Kia turmenta ekzameno! Damne, ĉu la Eternulo fakte estas tiel kruele-ga, tiel malica? Ja kian animtorturon la praavo devis sperti, kondukante sian knabeton al la oferaltaro por buĉi lin kvazaŭ brutaĉon — kaj kia angoro kredeble atakis la povran etulon, post kiam la patro kateninte lin prenis tranĉilegon, preta finfari la ferocan fiagon! …
 
@@ -425,11 +425,11 @@ fremda nesto, kies hejmloĝantoj ĉiel al mi malsimilis.
 
 Ilian sintenon mi ofte konsideris stranga eĉ nekompre-nebla.
 
-Foje mi nevidata gvate spektis fraton Isaąr, dum li
+Foje mi nevidata gvate spektis fraton Isaĥr, dum li
 
 kaŭris en vepro masturbante. Tiutempe mi ankoraŭ ne
 
-komprenis la sencon de lia konduto, kiu ŝajnis al mi ridinda kaj laŭtkrie mi mokis lin. Isaąr furioziĝis, kaptis min kaj ege batpunis. Veplorante mi kuris al la patro por plende al li sciigi la okazintaĵon. Paĉjo ekkoleris, venigis Isaąron, akre riproĉis lin kaj plej severe al li malperme-sis masturbadon, asertante ke lia pisilo ĉesos funkcii kaj defalos, se li traktos ĝin tiel malĉaste. Mi tiam ĝojis pro la satisfakcio — sed poste mi ekkonis, ke la malsimpatio de l’frataro kontraŭ mi ankoraŭ pli profundiĝis ekde tiu evento.
+komprenis la sencon de lia konduto, kiu ŝajnis al mi ridinda kaj laŭtkrie mi mokis lin. Isaĥr furioziĝis, kaptis min kaj ege batpunis. Veplorante mi kuris al la patro por plende al li sciigi la okazintaĵon. Paĉjo ekkoleris, venigis Isaĥron, akre riproĉis lin kaj plej severe al li malperme-sis masturbadon, asertante ke lia pisilo ĉesos funkcii kaj defalos, se li traktos ĝin tiel malĉaste. Mi tiam ĝojis pro la satisfakcio — sed poste mi ekkonis, ke la malsimpatio de l’frataro kontraŭ mi ankoraŭ pli profundiĝis ekde tiu evento.
 
 Memkomprene, mi malkaŝis la aferon al panjo kaj
 
@@ -439,9 +439,9 @@ Suspire mi aŭskultis la impresan rakontadon pri la ĝisfunda ruinigo de Sodomo 
 
 Tiel mi sciiĝis pri la senkompata puno, kiu trafis So-domon kaj Gomoron — sed kion signifas ”malĉaste konduti” mi tamen ne komprenis.
 
-Samtiel ne tute komprenita restis por mi la malbonfama evento masakra en Sięm. Nur memoras mi, ke
+Samtiel ne tute komprenita restis por mi la malbonfama evento masakra en Siĥm. Nur memoras mi, ke
 
-miaj fratoj Simeon kaj Levi ununokte rehejmiĝis en ŝir-pecigitaj vestoj, ege sangante el abundaj vundoj. Multajn tagojn daŭris ilia resaniĝo, tamen pri la kialo de la akcidento oni parolis nur en duonlaŭtaj aludoj. Kiam mi demandis panjon, kio verdire okazis, ŝi ĉirkaŭfrazis kaj flankenturnis parolon, asertante, ke temas pri afero, kiun mi ne ankoraŭ komprenus. Nur sufiĉe pli poste mi eksciis, ke iuj junuloj el Sięm atencis tiam nian fratinon Dina por sekse misuzi ŝin — kaj pro tiu krimo Simeon kaj Levi, atakinte la urbon, venĝorekompence masakris ties viroseksajn enloĝantojn.
+miaj fratoj Simeon kaj Levi ununokte rehejmiĝis en ŝir-pecigitaj vestoj, ege sangante el abundaj vundoj. Multajn tagojn daŭris ilia resaniĝo, tamen pri la kialo de la akcidento oni parolis nur en duonlaŭtaj aludoj. Kiam mi demandis panjon, kio verdire okazis, ŝi ĉirkaŭfrazis kaj flankenturnis parolon, asertante, ke temas pri afero, kiun mi ne ankoraŭ komprenus. Nur sufiĉe pli poste mi eksciis, ke iuj junuloj el Siĥm atencis tiam nian fratinon Dina por sekse misuzi ŝin — kaj pro tiu krimo Simeon kaj Levi, atakinte la urbon, venĝorekompence masakris ties viroseksajn enloĝantojn.
 
 Vidu, panjo, ĉu mi, damne, povas feliĉi, sciante ke
 
@@ -635,7 +635,7 @@ Sed vane. Dum sendormaj noktoj mi ade renversiĝis en mia lito deflanke alflanke
 
 eĉ invitis min kunĝuadi la seksvolupton — duondormis mi kaj duonrevis … Kaj en tiu strange labila animstato, kiam la spirito ŝvebas inter maldormo kaj eksonĝo, en mia ekscitita fantazio riveliĝis malpudoraj seksludoj, en kiuj ni ambaŭ kunaktoris, senĝene uzante plej variajn teknikojn de geiĝo, pri kiuj mi mem eĉ ne sciis, ĉu ili estas entute realigeblaj; tamen senbride mi fikciis, dume praktikante malĉastan memtuŝadon laŭ la metodo de
 
-frato Isaąr, kiun mi iame primokis …
+frato Isaĥr, kiun mi iame primokis …
 
 La libido tute superregis min. Pri nenio alia ol pri ŝi mi kapablis pensi, kvazaŭ obsedita mi kondutis. Preskaŭ ĉiunokte mi ripetadis la pasioplenan riton de fiktiva kuniĝo, ĉiam strebante pleje prokrasti la momenton de supera delico. Feliĉe mi konstatis, ke la iama averto de l’patro pruviĝis blaga, ĉar mia virorgano tute ne defalis, sed funkciis perfekte.
 
@@ -869,7 +869,7 @@ Kaj nun jam rapidu, amiko! Mi deziras al vi sukceson en via nova posteno. Kaj ta
 ĝi povas utili al la prospero de la tuta imperio. Dieca nia faraono, la Plej Supera Estro de l’vaste vasta mondo vivu poreterne kaj daŭre bonfartu ankaŭ postmorte! —
 
 
-A˛, kiom da diplomata inĝenio oni devas disipi por
+Aĥ, kiom da diplomata inĝenio oni devas disipi por
 
 montri sin lojala kortegano …
 
@@ -882,7 +882,7 @@ GENEZO, XLI, 44-45
 
 *(En traduko de Zamenhof:*
 
-*Kaj Faraono diris al Jozef: Mi estas Faraono; sed sen* *via ordono neniu levos sian manon aŭ sian piedon en la* *tuta Egipta lando. Kaj Faraono donis al Jozef la nomon* *Cafnat-Panea˛, kaj li donis al li kiel edzinon Asnaton,* *filinon de Poti-Fera, pastro el On. Kaj Jozef komencis* *veturadon tra la Egipta lando.)*
+*Kaj Faraono diris al Jozef: Mi estas Faraono; sed sen* *via ordono neniu levos sian manon aŭ sian piedon en la* *tuta Egipta lando. Kaj Faraono donis al Jozef la nomon* *Cafnat-Paneaĥ, kaj li donis al li kiel edzinon Asnaton,* *filinon de Poti-Fera, pastro el On. Kaj Jozef komencis* *veturadon tra la Egipta lando.)*
 
 
 Korpogvardia veterano
@@ -1002,23 +1002,23 @@ Pri la aŭtoro
 
 Valda Vinaĝ naskiĝis la 31-an de en la
 
-hungara urbo Kaposvár. Liaj gepatroj estis ĉe˛oj
+hungara urbo Kaposvár. Liaj gepatroj estis ĉeĥoj
 
 kaj nur dumvojaĝa hazardo kaŭzis, ke li enspiris la unuan aergluton en tiu ĉi loko. Post baldaŭa morto de lia patro, la patrino de la juna Vladimir nur malfacile vivtenis sin kaj sian filon, sed tamen li povis frekventi gimnazion en Praha, kiun li finis per abiturienta ekzameno en la j.
 
 1937.
 
-Jam ekde studentaj jaroj datiĝas liaj unuaj provoj aŭtoraj kaj teatraj. Li grupigis kelkajn gejunulojn, kiuj sub la nomo ”La tago” komencis ludi sur la ”malgranda sce-nejo” en la strato Smeâky en Praha. V. Vinaĝ mem skribis por la aktora grupo teatrajn tekstojn, sprite kritikajn unuaktajn aktualaĵojn kaj ŝercajn versaĵojn. Li mem an-kaŭ aktoris kaj sub lia kapabla reĝisorado komencis tiam kelkaj el la nuntempe konataj ĉeąj geaktoroj.
+Jam ekde studentaj jaroj datiĝas liaj unuaj provoj aŭtoraj kaj teatraj. Li grupigis kelkajn gejunulojn, kiuj sub la nomo ”La tago” komencis ludi sur la ”malgranda sce-nejo” en la strato Smeâky en Praha. V. Vinaĝ mem skribis por la aktora grupo teatrajn tekstojn, sprite kritikajn unuaktajn aktualaĵojn kaj ŝercajn versaĵojn. Li mem an-kaŭ aktoris kaj sub lia kapabla reĝisorado komencis tiam kelkaj el la nuntempe konataj ĉeĥj geaktoroj.
 
-V. Vinaĝ poste fariĝis redaktoro kaj kunlaboranto de la ĉeą radioelsendado. Post la dua mondmilito li de-diĉis sin plene al teatra laboro. Li estis aktoro, poste reĝisoro en teatroj en Liberec, Plzeñ kaj laste en Cheb. Dum siaj laborjaroj, jam kiel reĝisoro, li sukcese elstudis Filmartan Akademion en Praha (FAMU) kaj verkis kelkajn
+V. Vinaĝ poste fariĝis redaktoro kaj kunlaboranto de la ĉeĥ radioelsendado. Post la dua mondmilito li de-diĉis sin plene al teatra laboro. Li estis aktoro, poste reĝisoro en teatroj en Liberec, Plzeñ kaj laste en Cheb. Dum siaj laborjaroj, jam kiel reĝisoro, li sukcese elstudis Filmartan Akademion en Praha (FAMU) kaj verkis kelkajn
 
-ĉe˛lingvajn faklibrojn pri filmaj kaj filozofiaj temoj.
+ĉeĥlingvajn faklibrojn pri filmaj kaj filozofiaj temoj.
 
-V. Vinaĝ esperantistiĝis en la j. 1949. Post eĉ ne unu jaro studado li sukcesis ĉe la ekzamenoj de ĉe-instruisto kaj ĉe la ekzamenoj de tiama EAĈSR pri kapablo instrui Esperanton. Li tuj komencis tradukadi el la ĉeą litera-turo kaj ankaŭ reverki literaturaĵojn laŭ fremdlingvaj motivoj. En postaj jaroj maturiĝis ankaŭ lia origina Es-peranta verkado, kion pruvis gajnitaj premioj en diversaj literaturaj konkursoj. Krom prozaĵoj kaj poeziaĵoj li verkis kelkajn unupersonajn dramojn, kiuj estis sukcese prezentitaj far ĉeą aktorino Eva Seemannová. La plej sukcesa el tiuj estas ”ĉerande de l’abismo”, kiun E. Se-emanová elstudis sub la reĝisora gvido de la aŭtoro kaj multfoje ĝin prezentis en ĉe˛oslovakio, GDR kaj Neder-lando en Esperanto kaj ankaŭ ĉe˛lingve en ĉe˛oslovakio. La dramo estis tradukita ankaŭ en la nederlandan lingvon far René Kok.
+V. Vinaĝ esperantistiĝis en la j. 1949. Post eĉ ne unu jaro studado li sukcesis ĉe la ekzamenoj de ĉe-instruisto kaj ĉe la ekzamenoj de tiama EAĈSR pri kapablo instrui Esperanton. Li tuj komencis tradukadi el la ĉeĥ litera-turo kaj ankaŭ reverki literaturaĵojn laŭ fremdlingvaj motivoj. En postaj jaroj maturiĝis ankaŭ lia origina Es-peranta verkado, kion pruvis gajnitaj premioj en diversaj literaturaj konkursoj. Krom prozaĵoj kaj poeziaĵoj li verkis kelkajn unupersonajn dramojn, kiuj estis sukcese prezentitaj far ĉeĥ aktorino Eva Seemannová. La plej sukcesa el tiuj estas ”ĉerande de l’abismo”, kiun E. Se-emanová elstudis sub la reĝisora gvido de la aŭtoro kaj multfoje ĝin prezentis en ĉeĥoslovakio, GDR kaj Neder-lando en Esperanto kaj ankaŭ ĉeĥlingve en ĉeĥoslovakio. La dramo estis tradukita ankaŭ en la nederlandan lingvon far René Kok.
 
 **ĉefaj sukcesoj de V. Vinaĝ:**
 
-*ĉeąj fabeloj* — libro aperinta en Japanio en 1962
+*ĉeĥj fabeloj* — libro aperinta en Japanio en 1962
 
 *Voĉoj el mallumo* — parafrazoj el poeziaĵoj de naturaj gentoj (manuskripto)
 
@@ -1029,7 +1029,7 @@ V. Vinaĝ esperantistiĝis en la j. 1949. Post eĉ ne unu jaro studado li sukces
 
 Premioj en la Literaturaj Konkursoj en Bydgoszcz kaj en Internaciaj Floraj Ludoj en Barcelona
 
-Valda Vinaĝ kiel verkisto batalis por la plej noblaj homaj ideoj, por toleremo, komprenemo kaj por paca kunvivado. Li estis ne nur bona esperantisto, verkisto kaj reĝisoro, sed antaŭ ĉio bona homo kaj fervora batalan-to por paco. Tial la esperantistoj en ĉe˛oslovakio estis profunde kortuŝitaj, kiam estis anoncita lia neatendita forpaso la 1-an de en la urbo Cheb.
+Valda Vinaĝ kiel verkisto batalis por la plej noblaj homaj ideoj, por toleremo, komprenemo kaj por paca kunvivado. Li estis ne nur bona esperantisto, verkisto kaj reĝisoro, sed antaŭ ĉio bona homo kaj fervora batalan-to por paco. Tial la esperantistoj en ĉeĥoslovakio estis profunde kortuŝitaj, kiam estis anoncita lia neatendita forpaso la 1-an de en la urbo Cheb.
 
 
 www.omnibus.se/

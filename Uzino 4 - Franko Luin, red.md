@@ -183,7 +183,7 @@ Episkopo Poppo ne kapablis manĝi ĉion, kion oni metis antaŭ lin, kaj nun li s
 Reĝo Harald ŝatis tiun diron kaj frapis al si la femu-rojn kaj falis en tian ridon, ke skuiĝis la ĉefbenko; kaj kiam liaj kunuloj kaj tiuj de Styrbjörn vidis siajn mas-trojn ridi, ili ĉiuj kunridis, ankaŭ tiuj, kiuj nenion aŭdis, tiel ke la tuta halo tremis. Sed la kunuloj de reĝo Sven tion malŝatis; kaj li mem fariĝis pala pro furiozo kaj ion murmuris kaj mordis al si la lipharojn kaj aspektis danĝera, kvazaŭ li estus preta sin ĵeti de la sidloko kaj fariĝi perfortema. Styrbjörn sidis antaŭenklinita kaj rigardis al li per siaj palaj okuloj, kiujn neniu palpebrumo fermis,
 
 
-kaj ridetis; kaj estis nun granda malkvieto en la halo, kaj ŝajnis, ke marŝas la julpaco renkonte aląoso. La episkopo etendis siajn manojn kaj ion kriis, kion aŭdis neniu, kaj viroj tenis unu la aliajn sub rigardo trans la tabloj kaj palpis por plej proksima frapilo. Sed la du amu-zistoj de reĝo Harald, du nanaj ejraj viroj, kiuj havis vastan famon pro siaj artifikoj, nun saltis sur la tablon de la reĝo, en buntaj kamizoloj kaj kun plumoj en la haroj, kaj komencis flugile bati per siaj larĝaj manikoj kaj ŝveligis la bruston kaj alte levis la piedojn kaj etendis la kolon kaj kriis unu al la alia kiel kokoj, tiel ke ĉiuj pensis, ke ili neniam aŭdis kokon krii same bone; kaj baldaŭ ĉiuj jam forgesis sian koleron kaj sidis senpovaj pro rido ĉe iliaj artifikoj. Kaj tiel finiĝis la unua festentago.
+kaj ridetis; kaj estis nun granda malkvieto en la halo, kaj ŝajnis, ke marŝas la julpaco renkonte alĥoso. La episkopo etendis siajn manojn kaj ion kriis, kion aŭdis neniu, kaj viroj tenis unu la aliajn sub rigardo trans la tabloj kaj palpis por plej proksima frapilo. Sed la du amu-zistoj de reĝo Harald, du nanaj ejraj viroj, kiuj havis vastan famon pro siaj artifikoj, nun saltis sur la tablon de la reĝo, en buntaj kamizoloj kaj kun plumoj en la haroj, kaj komencis flugile bati per siaj larĝaj manikoj kaj ŝveligis la bruston kaj alte levis la piedojn kaj etendis la kolon kaj kriis unu al la alia kiel kokoj, tiel ke ĉiuj pensis, ke ili neniam aŭdis kokon krii same bone; kaj baldaŭ ĉiuj jam forgesis sian koleron kaj sidis senpovaj pro rido ĉe iliaj artifikoj. Kaj tiel finiĝis la unua festentago.
 
 En la sekvanta tago, kiam oni jam manĝis, kaj la torĉoj estis enportitaj, rakontis Sigurd Buesson pri tio, kion li travivis ĉe Hjörungavåg, kaj kiel utilis liaj longaj haroj.
 
@@ -1193,7 +1193,7 @@ Ili eniris mallarĝan, malhelan koridoron, malgrandi-gon de la vojeto tie ekster
 
 Se Jan komprenis la kaŝitan kritikon en la rimarko de Hagson, li ne montris tion per sia mieno. Li estis ĉiukaze prezentita por la unua pedelo Lans, kiu estis estro super la pedeloj kaj kiu diris, ke Froman unue lernu rekoni la homojn kaj orientiĝi kaj tial sekvu kun Hagson dumtempe, kaj la duan pedelon Larsson, kiu estris super la stampilo AERPOŜTE kaj zorgis, ke leteroj kaj leterko-pioj eniru la ĝustan lokon en la truaktujoj.
 
-La cetera prezentado malaperis en laąoso de homoj, kiuj alfluis el ĉiuj direktoj. Froman rimarkis du aferojn: ĉiuj havis sulkitajn fruntojn kaj tenis ion en la mano: pipon, gazeton, cigaredon, aktujon aŭ mansakon. Kvieta babilado plenigis la aeron.
+La cetera prezentado malaperis en laĥoso de homoj, kiuj alfluis el ĉiuj direktoj. Froman rimarkis du aferojn: ĉiuj havis sulkitajn fruntojn kaj tenis ion en la mano: pipon, gazeton, cigaredon, aktujon aŭ mansakon. Kvieta babilado plenigis la aeron.
 
 Unu aŭ alia fraŭlino ĵetis rigardon al Froman, jen ĉio.
 
@@ -1336,7 +1336,7 @@ La infano komencis mallaŭte paroli: ”Mi ne volas morti, estas pli bele vivi �
 
 La profesoro kisis la malgrandan, fermitan manon; la infano parolis plue, mallaŭte kaj per disrompitaj frazoj:
 
-”Neniu min povas resanigi, escepte unu: la mirakla virgulino ĉe la lago … Jes! fratino Herta diris al mi, vi scias, la bela pala fratino en la mona˛inejo … Foje vespere ŝi kondukis min al koridoro, kiam la luno brilis rekte tiel hele tra la altaj fenestroj … Jes! ŝi diris al mi en la orelon: La virgulino de la lago loĝas tie trans la akvo, sur rokpin-to en kapelo … Orgenludon kaj kandellumon ŝi tre amas, pro tio brulas tie tage kaj nokte cent kandeloj, kaj la orgeno ludas. ŝi havas potencon super la vivo de junaj knabinoj, kaj en la ĉielo oni neniam rifuzas peton de ŝi
+”Neniu min povas resanigi, escepte unu: la mirakla virgulino ĉe la lago … Jes! fratino Herta diris al mi, vi scias, la bela pala fratino en la monaĥinejo … Foje vespere ŝi kondukis min al koridoro, kiam la luno brilis rekte tiel hele tra la altaj fenestroj … Jes! ŝi diris al mi en la orelon: La virgulino de la lago loĝas tie trans la akvo, sur rokpin-to en kapelo … Orgenludon kaj kandellumon ŝi tre amas, pro tio brulas tie tage kaj nokte cent kandeloj, kaj la orgeno ludas. ŝi havas potencon super la vivo de junaj knabinoj, kaj en la ĉielo oni neniam rifuzas peton de ŝi
 
 … Kiam juna knabino kuŝas mortonta, oni devas tien sendi pian virinon kaj anonci la danĝeron … La pia virino devas alporti donace tiom da dikaj vakskandeloj, kiom da jaroj havas la juna knabino, poste ŝi devas meti orumitan kronon sur ŝian kapon kaj rampi sur la genuoj ĉirkaŭ la Maria-altaro kaj preĝi sep ’estu benata’.”
 

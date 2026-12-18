@@ -1768,9 +1768,7 @@ Ajna jam rakontis ĉion gravan en la rilato inter ŝi kaj avino.
 
 Sed iel ŝi implikis sin mem en la rakonto, kaj io pelis ŝin ankoraŭ diri ion. En ŝi sufoke premas sento, kiu ĉiam restis preskaŭ tute kaŝita.
 
-Malrapide kaj hezite venas tremantaj vortoj pri senpatreco, pri manko de kompreno, pri soleco kaj sopiroj. En la rondo de la kamaradoj estis vivo pli feliĉa, konsolo por senhejmulino. Sed tamen restis vundo, vundo kiu fermiĝis kaj cika-
-
-triĝis sed tamen restis kaj doloris, doloris …
+Malrapide kaj hezite venas tremantaj vortoj pri senpatreco, pri manko de kompreno, pri soleco kaj sopiroj. En la rondo de la kamaradoj estis vivo pli feliĉa, konsolo por senhejmulino. Sed tamen restis vundo, vundo kiu fermiĝis kaj cikatriĝis sed tamen restis kaj doloris, doloris …
 
 ŝi ne rigardis Erikon, kiam ŝi parolis, sed li rigardis ŝin, kaj la malmola, voloplena trajto en lia vizaĝo moliĝis, kaj ĝi fariĝis tre milda. Kiam ŝi ĉesis paroli, ŝi levis la okulojn kaj rigardis lin kun mieno kvazaŭ ŝi estus dirinta ion, kion ŝi ne devus diri.
 
@@ -1960,7 +1958,7 @@ La nemultaj homoj, kiujn ili vidas, ne tre diferencas en sia
 
 aspekto de la homoj en Torento. Tamen ili donas alian impreson, ŝajnas pli trankvilaj kaj memfidaj, pli seriozaj eĉ se ili estas gajaj, pli solidaj.
 
-Post du horoj ili haltas antaŭ najbarparoą preĝejo, kiu
+Post du horoj ili haltas antaŭ najbarparoĥ preĝejo, kiu
 
 staras preskaŭ ĉe la vojo. Ili veturis nur dekkvin kilometrojn, sed la tutan tempon ili veturis malrapide, kaj kelkajn fojojn ili haltis, ĉar Arne volis fari skizojn.
 
@@ -2638,7 +2636,7 @@ ricevos helpon, venos la vico ankaŭ de aliaj landoj kaj de ni.
 
 —Povas esti. Sed vi preskaŭ ne estis ekster la limoj de nia
 
-paro˛o. Tiu tuta afero estas por vi nura abstraktaĵo.
+paroĥo. Tiu tuta afero estas por vi nura abstraktaĵo.
 
 —Abstrakta pli malpli, certe. Sed ĉu abstrakta afero estas
 

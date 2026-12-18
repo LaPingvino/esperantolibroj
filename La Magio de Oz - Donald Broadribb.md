@@ -779,12 +779,9 @@ lia talio, kaj blankan hararon
 
 kiu pintiĝis sur la supro de lia
 
-kapo. Li surportis malhel-
-
-
 Ĉapitro Tri
 
-grizajn tre striktajn vestojn, kaj liaj poŝoj ŝvelis kvazaŭ
+kapo. Li surportis malhelgrizajn tre striktajn vestojn, kaj liaj poŝoj ŝvelis kvazaŭ
 
 plenigite per io.
 
@@ -2918,12 +2915,7 @@ alteriĝis por averti la arbarajn bestojn ke la Ozuloj
 
 pretas militi ilin kaj sklavigi ilin, tiel ke ili fariĝos
 
-laborbestoj por ĉiam kaj obeos nur la volon de siaj du-
-
-
-La Magio de Oz
-
-kruraj estroj.”
+laborbestoj por ĉiam kaj obeos nur la volon de siaj dukruraj estroj.”
 
 Nelaŭta muĝo de kolero leviĝis de la Koncilio de
 
@@ -5686,9 +5678,7 @@ truon kaj kaŭriĝis en la kavo, tiel ke liaj okuloj
 
 ĝuste atingis la randon de la truo per kiu li eniris,
 
-kaj de tie li rigardis la formojn de la du Le-Sim-
-
-Agoj.
+kaj de tie li rigardis la formojn de la du Le-SimAgoj.
 
 
 La Magio de Oz
@@ -8491,9 +8481,7 @@ severe. “Ozma mokos vin, kiam ni atingos ŝian
 
 palacon, kaj ankaŭ la Birdotimigilo, kaj la Stana
 
-Lignohakisto, kaj Tiktoko, kaj la Vilulo, kaj Buton-
-
-Brilo, kaj la Miksĉifona Knabino, kaj—”
+Lignohakisto, kaj Tiktoko, kaj la Vilulo, kaj ButonBrilo, kaj la Miksĉifona Knabino, kaj—”
 
 “Kaj la Palruĝa Katido,” aldonis Doroteo.
 

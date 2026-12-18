@@ -351,12 +351,12 @@ mi la eksservutula pasio, kriis ankaŭ lastfoje sinjoro Günther. Kvankam eĉ mi
 
 Bedaŭrinde, li diras la veron. Sinjoro Kolhaas havas apud vi palmodimanĉan odoron …
 
-NAGELSCHMIDT Vi uzas la vortojn de ŝia moŝto Elinjo. ŝi ka-rakterizas la naturon de Mikelo kiel palmodimanĉan. Ankaŭ al tiu pedikulo vi e˛is
+NAGELSCHMIDT Vi uzas la vortojn de ŝia moŝto Elinjo. ŝi ka-rakterizas la naturon de Mikelo kiel palmodimanĉan. Ankaŭ al tiu pedikulo vi eĥis
 
 vort-post-vorte sinjorinon Elinjo.
 
 
-Mi ne hontas esti la e˛o de sinjorino Elinjo.
+Mi ne hontas esti la eĥo de sinjorino Elinjo.
 
 ŝi ja estas tiu de nia Sinjor’ Kristo …
 
@@ -368,12 +368,12 @@ NAGELSCHMIDT Kaj mi?
 NAGELSCHMIDT Kiam mi asertas: la regantoj ne estas la ma-stroj de la glavo, do de la publika potenco,
 
 
-sed ties servistoj. Sekve ili ne rajtus fari ajnon, kio ĝuste plaĉas al ili. Kies e˛o mi estas,
+sed ties servistoj. Sekve ili ne rajtus fari ajnon, kio ĝuste plaĉas al ili. Kies eĥo mi estas,
 
 Maria, asertante tion?
 
 
-Asertante tion vi estas la e˛o de via kapo
+Asertante tion vi estas la eĥo de via kapo
 
 propra, falonta en la polvon. Grinco de viaj
 
@@ -395,7 +395,7 @@ ne estas justa, la kristana komunumo devas
 
 se oni senfeligas kaj senplumigas ĉion, kio
 
-vivas, Miąo tri …
+vivas, Miĥo tri …
 
 KOLHAAS
 
@@ -646,9 +646,7 @@ malestimis la kamparanojn; por kiuj li ja tradukis la Biblion nacilingven, se ne
 
 kamparanoj? Eĉ kiam li turnis sntraŭ
 
-ili, li defendis iliajn interesojn, nian reformitan kredon. Se tiam Luther — male al Münzer — ne gajnus al si la apogon de la feŭdularo, ĉi tiu deviĝus apogi sin sur la armefor-
-
-toj de la papo kaj nia nacia afero estus definitive perdita. Tiukaze vi nun sidus en la prizono de la papistoj.
+ili, li defendis iliajn interesojn, nian reformitan kredon. Se tiam Luther — male al Münzer — ne gajnus al si la apogon de la feŭdularo, ĉi tiu deviĝus apogi sin sur la armefortoj de la papo kaj nia nacia afero estus definitive perdita. Tiukaze vi nun sidus en la prizono de la papistoj.
 
 NAGELSCHMIDT Estas liberaj, kiuj sidas en malliberejo. ĉar ili faris, kion ili devis fari. Ni estas sklavoj, Mikelo: sklavoj de la malbona konscienco.
 
@@ -829,7 +827,7 @@ Tuta nesto da kolomboj.
 
 Ankaŭ aliformaj, mi diris. ŝiaj okuloj estas
 
-kiel la lagetoj en ˘eŝbon, ĉe la multpopola
+kiel la lagetoj en Ĥeŝbon, ĉe la multpopola
 
 pordego. ŝiaj haroj estas kiel aro da kaprinoj, deirantaj sur la deklivo de la monto Gilead. ŝiaj dentoj estas aro da ŝafinoj, kiuj elvenas al la lavejo; ĉiuj estas en paroj, kaj ne
 
@@ -1274,9 +1272,7 @@ pereos. Ankaŭ tion diris Li. ĉu mi povas peti
 
 ion de vi? Domaĝu, se eblas, la bonan famon
 
-de mia domo! Vi frapas la flankon al tribunala servisto; nature, vi fuĝas al mi. Ne miskomprenu min: venu kiel en propran hejmon. Sed ĉiu tribunala servisto frapita sur-
-
-buŝe rakontas al sia estro: la amiko de Mikelo Kolhaas faris tion. Vin oni persekutas kaj
+de mia domo! Vi frapas la flankon al tribunala servisto; nature, vi fuĝas al mi. Ne miskomprenu min: venu kiel en propran hejmon. Sed ĉiu tribunala servisto frapita surbuŝe rakontas al sia estro: la amiko de Mikelo Kolhaas faris tion. Vin oni persekutas kaj
 
 al mi kaj miaj ĉevaloj venĝos sin. Lastan fojon iu bruligis la orelojn de la stelfrunta beja
 
@@ -2427,9 +2423,7 @@ amas. ĉi tie ni sidis kun Henriko, atendis vin
 
 ĉiun vesperon. Kiel du statuoj ni nur rigardis
 
-la vojon. La patrinstatuo eĉ kantis. Mi muzikigis la sesan verson de la tria ĉapitro. Henriko ridis pri mi. Vi okulserĉas la fumkolonon, li diris, kaj mi mian patron. (Zumkan-
-
-tas.) Kiu estas li, kiu venas el la dezerto, kiel
+la vojon. La patrinstatuo eĉ kantis. Mi muzikigis la sesan verson de la tria ĉapitro. Henriko ridis pri mi. Vi okulserĉas la fumkolonon, li diris, kaj mi mian patron. (Zumkantas.) Kiu estas li, kiu venas el la dezerto, kiel
 
 kolono de fumo? ĉu bela?
 
@@ -2988,9 +2982,7 @@ Pardonu tiujn, kiuj kulpis kontraŭ vi.
 Kaj ŝia lasta deziro, sciigi tion al vi.
 
 
-(Transprenas la pendujon kun kolĉeno.) Di-
-
-Sinjoro, kiam?
+(Transprenas la pendujon kun kolĉeno.) Dio! Sinjoro, kiam?
 
 
 ŝi mortis je la kvara matene. La internan
@@ -3678,9 +3670,7 @@ Dio mian paciencon …
 Anstataŭ du mi donos dekdu ĉevalojn …
 
 
-ĉu vi proponas marĉandon? Dum la intertraktado perdiĝis ĉio mia. Dum la observado de la leĝoj. Dum la laŭdado de la superularo. Dum la humilaj peticiadoj kaj espera-
-
-doj. Nun mi mem prenas la leĝon en la manon, la leĝon, kiu devus gardi min. Miajn
+ĉu vi proponas marĉandon? Dum la intertraktado perdiĝis ĉio mia. Dum la observado de la leĝoj. Dum la laŭdado de la superularo. Dum la humilaj peticiadoj kaj esperadoj. Nun mi mem prenas la leĝon en la manon, la leĝon, kiu devus gardi min. Miajn
 
 rajtojn. (Elĵetas brulantan torĉon tra la fenestro.)
 
@@ -3822,9 +3812,7 @@ ricevi laŭleĝan rekompencon pere de la superularo?
 Mi provis, via pastra moŝto …
 
 
-Hezite kaj senpacience, kun anticipa malfido, intermiksante oficiston kun provincestro, identigante tribunalajn servistojn misgvidantajn vian aferon kun la ekzistanta hie-
-
-rar˛io. ĉu jam enkapiĝis al vi, kiel longan
+Hezite kaj senpacience, kun anticipa malfido, intermiksante oficiston kun provincestro, identigante tribunalajn servistojn misgvidantajn vian aferon kun la ekzistanta hierarĥio. ĉu jam enkapiĝis al vi, kiel longan
 
 kalvarion vi ekiris pro via miopeco ĉi-tere
 
@@ -3981,9 +3969,7 @@ malhavas la intencon kompari min kun viro,
 
 antaŭ kiu nun mi staras, kiun dekomence mi
 
-akceptis en mian koron, kun Marteno Luther. Mi ne havas instruojn; mi povis doni nenion grandan, valoran al la homoj, kies retiron iu ajn postulus de mi. Sed kiom nesigni-
-
-fa estas mia persono: tiom terura kaj neriparebla estas mia perdo. Vi certe pravas: ĉio ĉi
+akceptis en mian koron, kun Marteno Luther. Mi ne havas instruojn; mi povis doni nenion grandan, valoran al la homoj, kies retiron iu ajn postulus de mi. Sed kiom nesignifa estas mia persono: tiom terura kaj neriparebla estas mia perdo. Vi certe pravas: ĉio ĉi
 
 grandas kiel polvero en via potenca vero.
 
@@ -4389,9 +4375,7 @@ trudo de la cirkonstancoj rezultas, ke …
 
 Estu la potenco facila al vi! Ripozu trankvile!
 
-(Müller eliras. Sur la scenejo restas nur la koncernitoj de la pendumado. Armita gardisto, ekzekutisto, konfidito por la kontrolo de la ekzekuto ktp. Dum la pendumilo estas surloke stari-
-
-gata, Nagelschmidt rigardas Mikelon senespere, kun malpleniĝinta rigardo.)
+(Müller eliras. Sur la scenejo restas nur la koncernitoj de la pendumado. Armita gardisto, ekzekutisto, konfidito por la kontrolo de la ekzekuto ktp. Dum la pendumilo estas surloke starigata, Nagelschmidt rigardas Mikelon senespere, kun malpleniĝinta rigardo.)
 
 
 Vi plenkreskigos Henrikon, ĉu ne? (Li pendigas la amuleton ĉirkaŭ la kolon de Karolo.) La

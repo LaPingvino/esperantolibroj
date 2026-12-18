@@ -17,7 +17,7 @@ Kabe
 
 I
 
-i estis unu el tiuj dometoj, kiuj ŝajnas rideto de la kamparo, aŭ ĝia e˛o, falinta inter la urbajn stratojn kaj do-mojn. Malgranda, blanka, kun balkoneto sur du kolonoj, ĝi staris en nezorgata ĝardeno, kiu ĝuste pro la nezorgado ŝajnis verda kaj freŝa densejo. i tute ne posedis korton; de la strato apartigis ĝin parto de la ĝardeno kaj tabula ĉirkaŭba-rilo tiel alta, ke oni povis vidi nek de la strato la dometon, nek de la fenestroj de la dometo la straton. De malproksime —
+i estis unu el tiuj dometoj, kiuj ŝajnas rideto de la kamparo, aŭ ĝia eĥo, falinta inter la urbajn stratojn kaj do-mojn. Malgranda, blanka, kun balkoneto sur du kolonoj, ĝi staris en nezorgata ĝardeno, kiu ĝuste pro la nezorgado ŝajnis verda kaj freŝa densejo. i tute ne posedis korton; de la strato apartigis ĝin parto de la ĝardeno kaj tabula ĉirkaŭba-rilo tiel alta, ke oni povis vidi nek de la strato la dometon, nek de la fenestroj de la dometo la straton. De malproksime —
 
 angulo kvieta kaj hela; de proksime — preskaŭ ruino, kies muroj kurbaj de maljuneco, malzorge blankigitaj per kalko, duone kaŝiĝis en la verdaĵo de supren rampanta fazeolo.
 
@@ -62,7 +62,7 @@ Li iris en la komenco kun klinita kapo, sed poste li levis ĝin por rigardi kaj 
 
 ĉarma anguleto, li pensis, kvankam malgranda kaj en malgranda urbo. Sed eble ĝi estas ĉarma ĝuste tial, ke ĝin pleni-gas tia silento, kian ne eblas trovi en la grandaj urboj, eĉ en la plimulto da grandaj princaj kamparoj.
 
-Longe vivi en tia loko povus nur mona˛o, sed mallonga
+Longe vivi en tia loko povus nur monaĥo, sed mallonga
 
 gastado estus agrabla. Tia kvieto trankviligas kaj igas sonĝi.
 
@@ -362,7 +362,7 @@ Levante la palpebrojn, li demandis.
 Per rapida gesto ŝi montris la ĝardenon malantaŭ la krado.
 
 
-—Ekzemple, tia ĝardeno! Ho Dio, kiom da fojoj sidante ĉi tie mi pensis pri la feliĉo povi ĉiam, kiam oni tion deziras, promeni kaj sidi sub tiaj arboj, rigardi la belajn florojn, loĝi en domo de tiel bela ar˛itekturo … Mi estas jam feliĉa, kiam mi sidas ĉi tie kaj nur rigardas la silueton de ĉi tiu palaco kun linioj tiel harmoniaj kaj elegantaj, la arbojn, la herbaron … En aprilo tiom da violoj ornamas la herbaron, ke la verdaĵo mal-aperas sub ili, ĉio estas violkolora, kaj la bonodoro atingas eĉ nian dometon …
+—Ekzemple, tia ĝardeno! Ho Dio, kiom da fojoj sidante ĉi tie mi pensis pri la feliĉo povi ĉiam, kiam oni tion deziras, promeni kaj sidi sub tiaj arboj, rigardi la belajn florojn, loĝi en domo de tiel bela arĥitekturo … Mi estas jam feliĉa, kiam mi sidas ĉi tie kaj nur rigardas la silueton de ĉi tiu palaco kun linioj tiel harmoniaj kaj elegantaj, la arbojn, la herbaron … En aprilo tiom da violoj ornamas la herbaron, ke la verdaĵo mal-aperas sub ili, ĉio estas violkolora, kaj la bonodoro atingas eĉ nian dometon …
 
 —Vi estas tre sentema al beleco …
 
@@ -1143,7 +1143,7 @@ rezeda tufo en glaso. La du infanoj sidis ĉe ambaŭ flankoj de la patro; Klaro 
 La vizaĝo de la maljuna oficisto estis longa kaj osta, ĝia
 
 
-koloro estis flava. La duone acida, duone apatia mieno montris homon ˛ronike malsanan kaj plenumantan neamatan
+koloro estis flava. La duone acida, duone apatia mieno montris homon ĥronike malsanan kaj plenumantan neamatan
 
 oficon. Nur la okuloj, same bierkoloraj kiel la okuloj de Klaro, kun longaj okulharoj, rigardis iafoje sub la sulkoplena frunto inteligente kaj malsevere.
 

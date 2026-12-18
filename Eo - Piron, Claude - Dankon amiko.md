@@ -3,7 +3,7 @@ Claude Piron
 
 Pro Esperanto - Vieno
 
-Hungara Esperanto-Asocio - Budapeˆsto
+Hungara Esperanto-Asocio - Budapeŝto
 
 
 ## 1990
@@ -26,19 +26,13 @@ Respondeca redaktoro: Vilmos Benczik
 [http://www.lujz.org/libro/](http://www.lujz.org/libro/)
 
 
-La libro aˆ
-
-ceteblas ˆ
-
-ce:
+La libro aĉeteblas ĉe:
 
 retbutiko de FEL: [http://www.esperanto.be/fel/](http://www.esperanto.be/fel/)
 
-a˘
+aŭ
 
-u ˆ
-
-ce libroservo de via tutmonda/landa/loka asocio.
+u ĉe libroservo de via tutmonda/landa/loka asocio.
 
 Pri aliaj verkoj de Claude Piron:
 
@@ -53,105 +47,81 @@ Katalogo de 20.000-voluma biblioteko de Internacia Esperanto-Muzeo:
 
 “Mia mono! Mia tuta mono malaperis!”
 
-Juna Rikardo preska˘
+Juna Rikardo preskaŭ
 
-u ploris ˆce tiu terura konstato. Li rondrigardis. En la dormejo, li estis sola.
+u ploris ĉe tiu terura konstato. Li rondrigardis. En la dormejo, li estis sola.
 
-Videble, ne nur lia mono malaperis, sed anka˘
+Videble, ne nur lia mono malaperis, sed ankaŭ
 
-u Janˆcjo. Timiga penso lin trafis: ˆcu tiu prenis ˆ
+u Janĉjo. Timiga penso lin trafis: ĉu tiu prenis ĝin?
 
-gin?
+Estis apenaŭ
 
-Estis apena˘
+u kredeble. Janĉjo, tiu plaĉa, helpema amiko ...
 
-u kredeble. Janˆcjo, tiu plaˆca, helpema amiko ...
+Ne tuj li rimarkis la paperon, sur kiu lia nomo estis skribita. Kiam li ekvidis ĝin, lia koro ekbatis
 
-Ne tuj li rimarkis la paperon, sur kiu lia nomo estis skribita. Kiam li ekvidis ˆ
+kun iom da espero: letero de Janĉjo, kiu, sendube, ĉion kontentige klarigos.
 
-gin, lia koro ekbatis
-
-kun iom da espero: letero de Janˆcjo, kiu, sendube, ˆcion kontentige klarigos.
-
-Ne longe vivis la espero. La skribaˆo rapide ˆ
-
-gin disbatis morta:
+Ne longe vivis la espero. La skribaĵo rapide ĝin disbatis morta:
 
 “Kara Rikardo,
 
-“Normale mi devus forkuri kun via mono kaj veturbileto sen diri al vi ion ajn. Sed miaj amikaj sentoj tion malhelpas, kaj mi volas skribi adia˘
+“Normale mi devus forkuri kun via mono kaj veturbileto sen diri al vi ion ajn. Sed miaj amikaj sentoj tion malhelpas, kaj mi volas skribi adiaŭ
 
 uon al vi. Mi sentas devon instrui vin
 
-pri la vivo. Se je la aˆ
-
-go de 21 jaroj vi ankora˘
+pri la vivo. Se je la aĝo de 21 jaroj vi ankoraŭ
 
 u ne komprenis la riskojn, al kiuj vi vin elmetas,
 
-iu devas vin lernigi. Ni hazarde renkontiˆ
-
-gis nur anta˘
+iu devas vin lernigi. Ni hazarde renkontiĝis nur antaŭ
 
 u tri tagoj. Vi sciis nenion pri mi.
 
 Tamen vian tutan vivon vi rakontis kaj... montris al mi vian tutan monon.
 
-“Sciu, ke ne sufiˆ
+“Sciu, ke ne sufiĉas aspekti fidinde por esti fidinda. Oni ne fidu nekonaton, kaj oni ne
 
-cas aspekti fidinde por esti fidinda. Oni ne fidu nekonaton, kaj oni ne
+konas homon post nur tri tagoj. Dum mi skribas ĉi tion, vi dormas pace, eĉ kun rideto sur
 
-konas homon post nur tri tagoj. Dum mi skribas ˆ
+via kara, honesta vizaĝo. Sed la okazo estas tro bela. Mi iras for. Dankon pro la mono.
 
-ci tion, vi dormas pace, eˆ
+Ankaŭ
 
-c kun rideto sur
-
-via kara, honesta vizaˆ
-
-go. Sed la okazo estas tro bela. Mi iras for. Dankon pro la mono.
-
-Anka˘
-
-u la bileto utilos, dankon. Espereble vi memoros mian instruon. Adia˘
+u la bileto utilos, dankon. Espereble vi memoros mian instruon. Adiaŭ
 
 u!”
 
 
 ##
 
-Iu alia verˆsajne kolerus. Sed ne Rikardo. Li nur ploris. Ne gravis, ke oni rigardas lin viro, ˆcar li estas 21-jara, kaj ke, la˘
+Iu alia verŝajne kolerus. Sed ne Rikardo. Li nur ploris. Ne gravis, ke oni rigardas lin viro, ĉar li estas 21-jara, kaj ke, laŭ
 
-udire, viro devas povi elporti malfacilaˆojn sen plori. Rikardo ne sentis sin
+udire, viro devas povi elporti malfacilaĵojn sen plori. Rikardo ne sentis sin
 
-hejme en sia 21-jareco. Li sentis sin tiel eta! Feliˆce, ke troviˆ
+hejme en sia 21-jareco. Li sentis sin tiel eta! Feliĉe, ke troviĝis neniu en la dormejo de la junulgastejo.
 
-gis neniu en la dormejo de la junulgastejo.
+Se ĉeestus aliuloj, li ne allasus sin plori. Sed sola li estis, kaj povis esti si mem.
 
-Se ˆceestus aliuloj, li ne allasus sin plori. Sed sola li estis, kaj povis esti si mem.
-
-“La aˆculo!” li fine diris malla˘
+“La aĉulo!” li fine diris mallaŭ
 
 ute, sed en tiu esprirno estis pli da kompato al si ol da kolero al
 
-Janˆcjo. Li estis kiel homo, kiu ricevis baton sur la kapon kaj dum kelka tempo ne plu povas pensi.
+Janĉjo. Li estis kiel homo, kiu ricevis baton sur la kapon kaj dum kelka tempo ne plu povas pensi.
 
 La ideo turni sin al la polico venis al li nur malrapide.
 
 
 ##
 
-“Vi do eˆc ne konas lian familian nomon?”
+“Vi do eĉ ne konas lian familian nomon?”
 
-“Ne. Mi nur scias, ke li nomiˆ
-
-gas Janˆcjo.”
+“Ne. Mi nur scias, ke li nomiĝas Janĉjo.”
 
 “Nigra hararo iom longa, brunaj okuloj. Kompreneble. Se vi scius, kiom da tiaj estas...! Alta, vi diris. Kiom?”
 
-Precizeco neniam troviˆ
-
-gis inter la ˆcefaj ecoj, per kiuj eblas priskribi la rikardan personecon. Li
+Precizeco neniam troviĝis inter la ĉefaj ecoj, per kiuj eblas priskribi la rikardan personecon. Li
 
 hezitis. Por kontentigi la policanon, li diris ion ajn:
 
@@ -168,41 +138,33 @@ La malafabla rigardo policana ne estis facile elportebla. Refoje la knabo diris 
 
 “Eble 70 kilogramojn.”
 
-“Nu, bone. Estas plej dubinde, ke ni trovos lin, sed... kiu scias?” la policano diris. Kaj kvaza˘
+“Nu, bone. Estas plej dubinde, ke ni trovos lin, sed... kiu scias?” la policano diris. Kaj kvazaŭ
 
 u
 
-tio ne estus per si mem jam sufiˆce senesperiga, li aldonis: “ ˆ
+tio ne estus per si mem jam sufiĉe senesperiga, li aldonis: “ Ĉiaokaze, kun la baldaŭ
 
-Ciaokaze, kun la balda˘
+ua renkontiĝo de
 
-ua renkontiˆ
-
-go de
-
-ˆstatestroj en nia urbo, ni povos fari nenion anta˘
+ŝtatestroj en nia urbo, ni povos fari nenion antaŭ
 
 u kelkaj tagoj.”
 
-Al Rikardo la situacio tute ne plaˆcis. Li venis por ricevi helpon, kaj oni rilatis al li preska˘
+Al Rikardo la situacio tute ne plaĉis. Li venis por ricevi helpon, kaj oni rilatis al li preskaŭ
 
 u
 
-malafable. Dum li bezonis kompaton, tiu policano estis kvaza˘
+malafable. Dum li bezonis kompaton, tiu policano estis kvazaŭ
 
 u senkora. La knabo sentis sin iu
 
-speciala, sed por lia vid-al-vid-ulo li estis nur unu inter miloj da similuloj. La ˆstatestra renkontiˆ
+speciala, sed por lia vid-al-vid-ulo li estis nur unu inter miloj da similuloj. La ŝtatestra renkontiĝo
 
-go
+ne helpis. Pro ĝi ĉiuj nervoj estis streĉitaj en la polico.
 
-ne helpis. Pro ˆ
+“Kion mi nun faru?” li demandis. “Mi ne havas monon por reveturi hejmen, aŭ
 
-gi ˆciuj nervoj estis streˆcitaj en la polico.
-
-“Kion mi nun faru?” li demandis. “Mi ne havas monon por reveturi hejmen, a˘
-
-u eˆc por telefoni.”
+u eĉ por telefoni.”
 
 “Nu, knabeto, ne estas mia problemo. Mi ne scias. Iru al via konsulejo, eble.”
 
@@ -211,412 +173,280 @@ u eˆc por telefoni.”
 
 Eble kelkaj konsulejoj helpas al la junuloj, kiujn trafis bato de la sorto, sed ne tiulanda.
 
-“Ne estas nia tasko solvi la problemojn de malsaˆ
+“Ne estas nia tasko solvi la problemojn de malsaĝaj samland-anoj,” la konsula funkciulo seke
 
-gaj samland-anoj,” la konsula funkciulo seke
+respondis al la klarigoj de Rikardo. “Nia lando ne estas tiel riĉa, ke ĝi disdonu monon al ĉiuj petantoj.
 
-respondis al la klarigoj de Rikardo. “Nia lando ne estas tiel riˆca, ke ˆ
+Se ni tion konsentus, la informo baldaŭ
 
-gi disdonu monon al ˆciuj petantoj.
+u disvastiĝus, kaj la sekvo estus, ke oftiĝus malzorgemo. “Kial
 
-Se ni tion konsentus, la informo balda˘
-
-u disvastiˆ
-
-gus, kaj la sekvo estus, ke oftiˆ
-
-gus malzorgemo. “Kial
-
-atenti pri niaj aferoj,” la vojaˆ
-
-gantoj pensus, “se ni ion perdos, la konsulejo repagos al ni”. Ne,
+atenti pri niaj aferoj,” la vojaĝantoj pensus, “se ni ion perdos, la konsulejo repagos al ni”. Ne,
 
 ne. Tio ne estus allasebla.”
 
 
 ##
 
-Rikardo sentis sin pli kaj pli senespera. Kia senelireja situacio! Li naskiˆ
+Rikardo sentis sin pli kaj pli senespera. Kia senelireja situacio! Li naskiĝis en sufiĉe riĉa familio,
 
-gis en sufiˆce riˆca familio,
+sed tio nun neniom helpas. Eĉ se li povus telefoni hejmen... Tion li povus, fakte, eĉ sen mono, dank’al tiu aranĝo, ke la alvokito pagas... Sed tio ne utilus: liaj gepatroj nun vojaĝas ie en la
 
-sed tio nun neniom helpas. Eˆc se li povus telefoni hejmen... Tion li povus, fakte, eˆc sen mono, dank’al tiu aranˆ
+mondo, kaj li tute ne scius, kiel malkovri ilian nunan troviĝejon.
 
-go, ke la alvokito pagas... Sed tio ne utilus: liaj gepatroj nun vojaˆ
+Li komencis malsati. En normalaj kondiĉoj, li facile povus malhavi manĝon multhore. Juna sana
 
-gas ie en la
+korpo povas elporti multajn mankojn. Sed la simpla penso, ke li povas havigi al si nek manĝon nek
 
-mondo, kaj li tute ne scius, kiel malkovri ilian nunan troviˆ
+liton, igis lian deziron manĝi speciale viva kaj dolora.
 
-gejon.
+Ne povante elteni plu, li decidis peti helpon de la preterpasantoj. Li prezentadis al ili malfer-mitan manon kaj kvazaŭ
 
-Li komencis malsati. En normalaj kondiˆcoj, li facile povus malhavi manˆ
+u plorpete provadis tuŝi ilian koron, klarigante per malmultaj vortoj sian
 
-gon multhore. Juna sana
+bedaŭ
 
-korpo povas elporti multajn mankojn. Sed la simpla penso, ke li povas havigi al si nek manˆ
-
-gon nek
-
-liton, igis lian deziron manˆ
-
-gi speciale viva kaj dolora.
-
-Ne povante elteni plu, li decidis peti helpon de la preterpasantoj. Li prezentadis al ili malfer-mitan manon kaj kvaza˘
-
-u plorpete provadis tuˆsi ilian koron, klarigante per malmultaj vortoj sian
-
-beda˘
-
-urindan situacion. Sed neniu prenis lin serioze. Eble li aperis tro sana, tro bonfarta. A˘
+urindan situacion. Sed neniu prenis lin serioze. Eble li aperis tro sana, tro bonfarta. Aŭ
 
 u li ne
 
-sciis, kiamaniere uzi sian voˆcon por veki la kompaton, kiu tradukiˆ
-
-gus per dono. Kia ajn la kialo, li
+sciis, kiamaniere uzi sian voĉon por veki la kompaton, kiu tradukiĝus per dono. Kia ajn la kialo, li
 
 ne sukcesis.
 
-“La sola solvo estas ˆ
+“La sola solvo estas ŝteli”, li ekpensis. Estis somero. La vetero plej belis. Paŝante sen preciza
 
-steli”, li ekpensis. Estis somero. La vetero plej belis. Paˆsante sen preciza
-
-celo, li alvenis al vasta vendejo ekstera, kie kamparanoj unu apud la alia proponis dezirvekajn manˆ
-
-gaˆojn al malrapide irantaj promenantoj. ˆ
-
-Stelo de unu frukto tie, de alia tie ˆci, montriˆ
-
-gis pli
+celo, li alvenis al vasta vendejo ekstera, kie kamparanoj unu apud la alia proponis dezirvekajn manĝaĵojn al malrapide irantaj promenantoj. Ŝtelo de unu frukto tie, de alia tie ĉi, montriĝis pli
 
 facila ol li komence imagis.
 
-Rikardo estis ˆ
+Rikardo estis ĝenerale plej honesta, kaj normale, ĉe tia neakceptinda faraĉo, voĉo leviĝus el la
 
-generale plej honesta, kaj normale, ˆce tia neakceptinda faraˆco, voˆco leviˆ
+korfundo por aŭ
 
-gus el la
-
-korfundo por a˘
-
-utoritate esprimi sian malkontenton al li. Sed ˆci-foje ˆ
-
-gi silentis. La malsincereco
+utoritate esprimi sian malkontenton al li. Sed ĉi-foje ĝi silentis. La malsincereco
 
 
 ##
 
-de Janˆcjo, la malvarmeco de la policano, la konsuleja nehelpemo kaj la ˆstonaj koroj de l’surstrataj petitoj kvaza˘
+de Janĉjo, la malvarmeco de la policano, la konsuleja nehelpemo kaj la ŝtonaj koroj de l’surstrataj petitoj kvazaŭ
 
-u pravigis ˆstelon.
+u pravigis ŝtelon.
 
-Tiuj unuaj sukcesoj kuraˆ
+Tiuj unuaj sukcesoj kuraĝigis lin plu iri samvoje: se li kaptos sufiĉe da mono, li povos reveturi
 
-gigis lin plu iri samvoje: se li kaptos sufiˆce da mono, li povos reveturi
+al la malproksima, ege dezirata hejmlando. La stacidoma monŝanĝejo por tio montriĝos perfekta.
 
-al la malproksima, ege dezirata hejmlando. La stacidoma monˆsanˆ
+Tien multaj gejunuloj el ĉiuj landoj alvenas lacege, iom dormante, kaj ne atentas siajn havaĵojn.
 
-gejo por tio montriˆ
+Pensite, farite. Post nelonge, Rikardo staris en la homplena stacidomo, apud la monŝanĝejo, kie
 
-gos perfekta.
-
-Tien multaj gejunuloj el ˆciuj landoj alvenas lacege, iom dormante, kaj ne atentas siajn havaˆojn.
-
-Pensite, farite. Post nelonge, Rikardo staris en la homplena stacidomo, apud la monˆsanˆ
-
-gejo, kie
-
-longa aro da junaj homoj bonorde atendis unu malanta˘
+longa aro da junaj homoj bonorde atendis unu malantaŭ
 
 u la alia.
 
-Rikardo atente observis. Kiam prezentiˆ
+Rikardo atente observis. Kiam prezentiĝis bonega okazo — knabino metis sian videble plenan
 
-gis bonega okazo — knabino metis sian videble plenan
+monujon en plej taŭ
 
-monujon en plej ta˘
+ugan lokon, kaj ĉesis atenti ĝin por turni la vizaĝon al siaj kunuloj brue ridantaj
 
-ugan lokon, kaj ˆcesis atenti ˆ
-
-gin por turni la vizaˆ
-
-gon al siaj kunuloj brue ridantaj
-
-— li etendis la brakon por ˆ
-
-gin kapti kaj... ...kaptis lin ˆce la ˆsultro peza, forta mano, a˘
+— li etendis la brakon por ĝin kapti kaj... ...kaptis lin ĉe la ŝultro peza, forta mano, aŭ
 
 utoritata.
 
 
 ##
 
-“Ne prenu ˆ
+“Ne prenu ĝin!” diris voĉo.
 
-gin!” diris voˆco.
-
-Malrapide, Rikardo turnis la kapon al la parolinto. Estis alta junulo, forta, larˆ
-
-gaˆsultra. Rikardo,
+Malrapide, Rikardo turnis la kapon al la parolinto. Estis alta junulo, forta, larĝaŝultra. Rikardo,
 
 kiu ne dubis, ke li vidos policiston, nekredeme rigardis tiun grandan knabon, kies okuloj ridetis al li.
 
 “Kial vi faris tion?” li demandis.
 
-La grandulo levis la ˆsultrojn.
+La grandulo levis la ŝultrojn.
 
 
 ##
 
-“Mi observis vin dum kelka tempo. La˘
+“Mi observis vin dum kelka tempo. Laŭ
 
-u via maniero rigardi, la˘
+u via maniero rigardi, laŭ
 
-u via vizaˆ
+u via vizaĝo, estis klare, kion vi
 
-go, estis klare, kion vi
-
-celas. Sed mi dubas, ˆcu vi vere sukcesus. Mi decidis protekti vntra˘
+celas. Sed mi dubas, ĉu vi vere sukcesus. Mi decidis protekti vntraŭ
 
 u vi mem. Nu, venu kun mi.
 
-Ni iru trinki kafon en malpli brua loko, kie vi povos klarigi al mi, kial vi, videble neniam ˆstelinta, havis la strangan ideon same videble ekmalhonesti.”
+Ni iru trinki kafon en malpli brua loko, kie vi povos klarigi al mi, kial vi, videble neniam ŝtelinta, havis la strangan ideon same videble ekmalhonesti.”
 
 Ili eliris el la stacidomo kaj post kelkminuta promenado trovis trankvilan trinkejon, en kiu ili eksidis.
 
 Rakontante la tutan aferon, Rikardo nur malfacile povis superi sian emon plori, tiel kompatinda li sentis sin. Sekvis longa silento, dum kiu la grandulo zorge pripensis.
 
-“Nu, mi ne estas sufiˆce riˆca por pagi al vi reveturan bileton,” li fine diris. “Sed mi povas portempe havigi al vi dormˆcambron. Mi loˆ
+“Nu, mi ne estas sufiĉe riĉa por pagi al vi reveturan bileton,” li fine diris. “Sed mi povas portempe havigi al vi dormĉambron. Mi loĝas ĉe maljuna sinjorino, kiu forestas dum la tuta somero. Ŝi do ne
 
-gas ˆce maljuna sinjorino, kiu forestas dum la tuta somero. ˆ
+kontraŭ
 
-Si do ne
-
-kontra˘
-
-ustaros, se mi lasos vin uzi la etan ˆcambron, kiun ˆsi dum la lernejjaro luas al studento. Mi fidas, ke vi tenos ˆ
-
-gin pura.”
+ustaros, se mi lasos vin uzi la etan ĉambron, kiun ŝi dum la lernejjaro luas al studento. Mi fidas, ke vi tenos ĝin pura.”
 
 “Vi savas min! Kiel mi povos esprimi mian dankon?”
 
-“Tion ni vidos poste. Nun necesas, ke vi manˆ
-
-gu, ˆcar vi diris, ke vi ege malsatas. Sed ni ankora˘
+“Tion ni vidos poste. Nun necesas, ke vi manĝu, ĉar vi diris, ke vi ege malsatas. Sed ni ankoraŭ
 
 u
 
-ne prezentis nin reciproke. Mi nomiˆ
-
-gas Milan. Kio estas via nomo?”
+ne prezentis nin reciproke. Mi nomiĝas Milan. Kio estas via nomo?”
 
 
 ##
 
-“Ej, bonkora hundo! Kion vi faras en ˆci tiu urboparto je tia frua horo? Vi aspektas zorgplena!”
+“Ej, bonkora hundo! Kion vi faras en ĉi tiu urboparto je tia frua horo? Vi aspektas zorgplena!”
 
 
 ##
 
 “Sandro! Kia plezuro vin renkonti! Jes, mi havas zorgojn kaj ne scias, kiel elturni min el malfacila situacio...”
 
-“ ...en kiun refoje metis vin via tro bona koro, ˆcu ne?”
+“ ...en kiun refoje metis vin via tro bona koro, ĉu ne?”
 
 Milan silente kapjesis.
 
 “Prave la amikoj kromnomas vin bonkora hundo. Kiam do vi komprenos, ke ne estas via respondeco savi la tutan homaron? Lasu la homojn solvi mem siajn problemojn...”
 
-“A˘
+“Aŭ
 
-uskultu, ˆci-foje, vere ne eblis. Jen pri kio temas.” Kaj li rakontis pri Rikardo.
+uskultu, ĉi-foje, vere ne eblis. Jen pri kio temas.” Kaj li rakontis pri Rikardo.
 
-“Nu, diru al li, ke nun sufiˆcas,” Sandro proponis post la detala raporto. “Diru, ke tri tagoj viakoste estas la plejo, kiun vi povas akcepti. Vi loˆ
+“Nu, diru al li, ke nun sufiĉas,” Sandro proponis post la detala raporto. “Diru, ke tri tagoj viakoste estas la plejo, kiun vi povas akcepti. Vi loĝigis lin, vi manĝigis lin, vi estas nur studento
 
-gigis lin, vi manˆ
+kaj ne el riĉa familio, kiel li. Kion li faras en la vivo?”
 
-gigis lin, vi estas nur studento
-
-kaj ne el riˆca familio, kiel li. Kion li faras en la vivo?”
-
-“Anka˘
+“Ankaŭ
 
 u li estas studento. Pri filozofio.”
 
 “Kompreneble! Tiuj filozofoj havas kapon plenan je plej strangaj pensoj, sed agi praktike ili tute ne scipovas.”
 
-“Vi pravas, almena˘
+“Vi pravas, almenaŭ
 
 u pri tiu Rikardo. Li ne agas por solvi siajn problemojn. Li nur sidas tie,
 
-preska˘
+preskaŭ
 
-u ploranta, kvaza˘
+u ploranta, kvazaŭ
 
-u solvo venos el la ˆcielo, se li nur montros sin sufiˆce kompatinda.”
+u solvo venos el la ĉielo, se li nur montros sin sufiĉe kompatinda.”
 
 “Vi ne faras al li bonan servon prizorgante lin. Sendu lin for. Li lernu vivi!”
 
-“Mi devas diri, ke mi iom koleras kontra˘
+“Mi devas diri, ke mi iom koleras kontraŭ
 
-u mi mem. Li atendas, ke mi decidu, kion manˆ
+u mi mem. Li atendas, ke mi decidu, kion manĝi, kion
 
-gi, kion
-
-fari. Li konstante sekvas min, kien ajn mi iras. Tio komencas pezi. ˆ
-
-Ci-matene, mi sukcesis seniˆ
-
-gi je
+fari. Li konstante sekvas min, kien ajn mi iras. Tio komencas pezi. Ĉi-matene, mi sukcesis seniĝi je
 
 
 ##
 
-li, nur ˆcar estis tre frue kaj li ankora˘
+li, nur ĉar estis tre frue kaj li ankoraŭ
 
-u dormis, kiam mi eliris el la loˆ
+u dormis, kiam mi eliris el la loĝejo.”
 
-gejo.”
+“Vi estas stranga. Vi ĵus diris, ke vi koleras kontraŭ
 
-“Vi estas stranga. Vi ˆus diris, ke vi koleras kontra˘
+u vi mem. Ŝajnas al mi, ke vi devus koleri
 
-u vi mem. ˆ
+kontraŭ
 
-Sajnas al mi, ke vi devus koleri
+u li. Kriaĉu al li, ke sufiĉas nun, ke li trouzas vian bonkorecon, ke vi ne plu elportas lin!”
 
-kontra˘
-
-u li. Kriaˆcu al li, ke sufiˆcas nun, ke li trouzas vian bonkorecon, ke vi ne plu elportas lin!”
-
-“Tion mi ne povus. Eble estas strange, sed mi ne koleras kontra˘
+“Tion mi ne povus. Eble estas strange, sed mi ne koleras kontraŭ
 
 u li. Mi kompatas lin. Li estas
 
 tiel sendefenda en la vivo...”
 
-“Jen vi refoje lasas vian kompatemon direkti vin kaj konduki vin al malsaˆ
+“Jen vi refoje lasas vian kompatemon direkti vin kaj konduki vin al malsaĝaj decidoj!”
 
-gaj decidoj!”
+“Sed, se mi forĵetos lin, li... li... nu, mi ne scias, kion li faros, sed povus esti io tre danĝera. Eble
 
-“Sed, se mi forˆetos lin, li... li... nu, mi ne scias, kion li faros, sed povus esti io tre danˆ
+la afero finiĝos per sinmortigo.”
 
-gera. Eble
+“Nu, se tiel, estos lia decido, ne via. Vi ne respondecas pri ĝi. Vi faris vian devon, eĉ pli. Se li
 
-la afero finiˆ
-
-gos per sinmortigo.”
-
-“Nu, se tiel, estos lia decido, ne via. Vi ne respondecas pri ˆ
-
-gi. Vi faris vian devon, eˆc pli. Se li
-
-ne kapablas vivi sola, kial li vojaˆ
-
-gis al malproksima lando? Kial li ne atentis sian monon? Vi jam
+ne kapablas vivi sola, kial li vojaĝis al malproksima lando? Kial li ne atentis sian monon? Vi jam
 
 helpis lin pli ol necesis. Sendu lin for!”
 
 “Kiel malvarmkora vi estas! Ne. Neniam mi povus.”
 
-“Se tiel, akceptu lin tutkore. Fakte, nun, vi ne akceptas lin, vi trovas lin neelporteble ˆ
+“Se tiel, akceptu lin tutkore. Fakte, nun, vi ne akceptas lin, vi trovas lin neelporteble ĝena.
 
-gena.
-
-Sed samtempe vi lin ne malakceptas. Vi havas rilate al li du sin-kontra˘
+Sed samtempe vi lin ne malakceptas. Vi havas rilate al li du sin-kontraŭ
 
 udirajn sintenojn. Tial vi
 
 suferas.”
 
-“Vi pravas, sed viaj diroj, eˆc se plej ˆ
+“Vi pravas, sed viaj diroj, eĉ se plej ĝustaj, tute ne helpas min. Mi ne povas min ŝanĝi. Mi ne
 
-gustaj, tute ne helpas min. Mi ne povas min ˆsanˆ
-
-gi. Mi ne
-
-povus diri al li, ke mi rifuzas plu havi lin ˆce mi. Aliflanke mi amegas mian liberecon, kaj la konstanta ˆceesto de tiu ploremulo kondukas miajn nervojn al... al... kiel diri?... al koler-eksplodo.”
+povus diri al li, ke mi rifuzas plu havi lin ĉe mi. Aliflanke mi amegas mian liberecon, kaj la konstanta ĉeesto de tiu ploremulo kondukas miajn nervojn al... al... kiel diri?... al koler-eksplodo.”
 
 
 ##
 
-“ ˆ
+“ Ĝuste tion mi diris al vi: koleru, kaj li forkuros!”
 
-Guste tion mi diris al vi: koleru, kaj li forkuros!”
+“Sed tiam mi ege malfeliĉos. Mi ne kuraĝos rigardi mian vizaĝon spegule. Mi diros al mi: vi estas
 
-“Sed tiam mi ege malfeliˆcos. Mi ne kuraˆ
+aĉulo, kiu devis helpi malfeliĉulon, kaj, prefere ol fari vian devon, vi irigis lin for.”
 
-gos rigardi mian vizaˆ
-
-gon spegule. Mi diros al mi: vi estas
-
-aˆculo, kiu devis helpi malfeliˆculon, kaj, prefere ol fari vian devon, vi irigis lin for.”
-
-“Kompatinda! Vi preska˘
+“Kompatinda! Vi preskaŭ
 
 u igas mmpati vin! Sed mi ne estas bonkora hundo kaj lasos vin
 
-solvi mem vian problemon. Saluton, Milan, mi esperas, ke vi tamen trovos vojon al saˆ
-
-geco.”
+solvi mem vian problemon. Saluton, Milan, mi esperas, ke vi tamen trovos vojon al saĝeco.”
 
 
 ##
 
-Kiam Rikardo konstatis, ke li estas sola en la loˆ
+Kiam Rikardo konstatis, ke li estas sola en la loĝejo, lin kaptis sento de timo. Lia unua penso
 
-gejo, lin kaptis sento de timo. Lia unua penso
+estis tute stulta — “Li foriris! Ĉu ankaŭ
 
-estis tute stulta — “Li foriris! ˆ
-
-Cu anka˘
-
-u li ˆstelis mian monon?” — sed ˆ
-
-gi ne povis da˘
+u li ŝtelis mian monon?” — sed ĝi ne povis daŭ
 
 uri longe: kion
 
 oni ne havas, tion neniu povas preni.
 
-Sonis la porda sonorileto. Rikardo hezitis. ˆ
+Sonis la porda sonorileto. Rikardo hezitis. Ĉu li kapablos respondi al tio, kion la persono demandos? Oni sonorigis duafoje. Ne tre memcerta, li tamen iris malfermi.
 
-Cu li kapablos respondi al tio, kion la persono demandos? Oni sonorigis duafoje. Ne tre memcerta, li tamen iris malfermi.
+Staris antaŭ
 
-Staris anta˘
+u li junulino kun vizaĝo ridetanta.
 
-u li junulino kun vizaˆ
+“Oni diris al mi, ke ĉambro haveblas ĉi tie. Kontraŭ
 
-go ridetanta.
+u pago, kompreneble,” ŝi muzik-voĉis.
 
-“Oni diris al mi, ke ˆcambro haveblas ˆci tie. Kontra˘
-
-u pago, kompreneble,” ˆsi muzik-voˆcis.
-
-Rikardo ruˆ
-
-giˆ
-
-gis. Li ne komprenis, kial. Eble, ˆcar ˆsi estis bela.
+Rikardo ruĝiĝis. Li ne komprenis, kial. Eble, ĉar ŝi estis bela.
 
 “Nu, nu...” li komencis, sed li vere ne sciis, kion respondi.
 
-ˆ
+Ŝi antaŭ
 
-Si anta˘
+ueniris tri paŝojn, tiel enirante, kun apenaŭ
 
-ueniris tri paˆsojn, tiel enirante, kun apena˘
-
-u a˘
+u aŭ
 
 udebla “Permesu”.
 
-“Belan loˆ
-
-gejon vi havas!” ˆ
-
-Si rondrigardis. “ ˆ
-
-Cambro ˆci tie perfekte ta˘
+“Belan loĝejon vi havas!” Ŝi rondrigardis. “ Ĉambro ĉi tie perfekte taŭ
 
 ugus por mi.”
 
@@ -634,121 +464,71 @@ La junulo iom retrovis la kapablon paroli.
 “Verdire, mi ne scias. Mi...”
 
 
-Cu vi loˆ
-
-gas ˆci tie senpage?” ˆsi interrompis. “Tio estus eˆc pli bela!”
+Cu vi loĝas ĉi tie senpage?” ŝi interrompis. “Tio estus eĉ pli bela!”
 
 
-Si ekridis, kaj la knabo opiniis, ke neniam li a˘
+Si ekridis, kaj la knabo opiniis, ke neniam li aŭ
 
 udis ridon tiel belsonan. Lia koro batis rapidege.
 
-Li malfermis la buˆson, sed neniu sono elvenis. ˆ
+Li malfermis la buŝon, sed neniu sono elvenis. Ŝi rigardis lin plu. Li sentis sin ĝenata, kaj plena je
 
-Si rigardis lin plu. Li sentis sin ˆ
+nekonataj sentoj, samtempe timigaj kaj plaĉaj. Teruro kaj ĝojo lin okupis kune. Lia vizaĝo transiĝis
 
-genata, kaj plena je
+de ruĝo al palo, de palo al ruĝo, kaj dum ĝi elmontris esprimon de pleja maltrankvilo, ĝi iel tamen
 
-nekonataj sentoj, samtempe timigaj kaj plaˆcaj. Teruro kaj ˆ
+sukcesis lumiĝi per ia rideto.
 
-gojo lin okupis kune. Lia vizaˆ
-
-go transiˆ
-
-gis
-
-de ruˆ
-
-go al palo, de palo al ruˆ
-
-go, kaj dum ˆ
-
-gi elmontris esprimon de pleja maltrankvilo, ˆ
-
-gi iel tamen
-
-sukcesis lumiˆ
-
-gi per ia rideto.
-
-“Nu, nu, kio okazas al vi? ˆ
-
-Cu estas io ne en ordo?”
+“Nu, nu, kio okazas al vi? Ĉu estas io ne en ordo?”
 
 
-Sia voˆco ˆci-foje estis patrina. Rikardo sentis fortan deziron, ke ˆsi kisu lin, ke ˆsi tenu lin en siaj brakoj.
+Sia voĉo ĉi-foje estis patrina. Rikardo sentis fortan deziron, ke ŝi kisu lin, ke ŝi tenu lin en siaj brakoj.
 
-“Kompatindulo!” ˆsi diris, kaj tiu vorto sonis feliˆcige al liaj oreloj.
+“Kompatindulo!” ŝi diris, kaj tiu vorto sonis feliĉige al liaj oreloj.
 
-“ˆ
+“Ŝi kompatas min, ŝi havas bonan koron!” li pensis, “eble eĉ si komencas ami min?”
 
-Si kompatas min, ˆ
-
-si havas bonan koron!” li pensis, “eble eˆ
-
-c si komencas ami min?”
-
-Verdire, io simila al komenco de amo legiˆ
-
-gis en ˆsiaj okuloj, kiam, enirante la kuirejon, ˆsi eˆc pli
+Verdire, io simila al komenco de amo legiĝis en ŝiaj okuloj, kiam, enirante la kuirejon, ŝi eĉ pli
 
 patrinece proponis:
 
-“Venu sidi ˆce la tablo. Mi preparos kafon. Kaj vi rakontos al mi.”
+“Venu sidi ĉe la tablo. Mi preparos kafon. Kaj vi rakontos al mi.”
 
 
 ##
 
 
-Si rapide trovis mem, kie estas la kafo, la tasoj, la sukero. Eˆc kuketojn ˆsi el ie prenis kaj metis sur la tablon. La junulo rigardis ˆsin, mire kaj admire. ˆ
+Si rapide trovis mem, kie estas la kafo, la tasoj, la sukero. Eĉ kuketojn ŝi el ie prenis kaj metis sur la tablon. La junulo rigardis ŝin, mire kaj admire. Ĉiu ŝia movo disradiis plej altan kapablecon
 
-Ciu ˆsia movo disradiis plej altan kapablecon
+problemsolvi. Ŝi estis viva ekzemplo de agado praktika, trafa, laŭ
 
-problemsolvi. ˆ
+ucela. Krome, la tutan tempon ŝi
 
-Si estis viva ekzemplo de agado praktika, trafa, la˘
+ridetis tiun mirindan, kortuŝan rideton, neforgeseble.
 
-ucela. Krome, la tutan tempon ˆsi
+Kaj ŝia kafo! Kiel ŝi sukcesis fari ion tiel diecan? Ŝi ja uzis la samajn aferojn, kiel Milan. Jes ja,
 
-ridetis tiun mirindan, kortuˆsan rideton, neforgeseble.
-
-Kaj ˆsia kafo! Kiel ˆsi sukcesis fari ion tiel diecan? ˆ
-
-Si ja uzis la samajn aferojn, kiel Milan. Jes ja,
-
-li trovis la kafon de Milan plaˆca, sed nur ˆ
-
-gis ˆci-momente, nur dum li ankora˘
+li trovis la kafon de Milan plaĉa, sed nur ĝis ĉi-momente, nur dum li ankoraŭ
 
 u ne havis okazon provi
 
-tiun ˆci...
+tiun ĉi...
 
-“Nu, finu vian kuketon, trinku iom pli da kafo, kaj rakontu al mi, ˆcu konsentite?” ˆsi diris, kvaza˘
+“Nu, finu vian kuketon, trinku iom pli da kafo, kaj rakontu al mi, ĉu konsentite?” ŝi diris, kvazaŭ
 
 u
 
 al infano.
 
-Kvarafoje Rikardo raportis la fi-agadon de Janˆcjo. Li ankora˘
+Kvarafoje Rikardo raportis la fi-agadon de Janĉjo. Li ankoraŭ
 
 u ne alvenis al la momento, kiam li
 
-troviˆ
+troviĝis ĉe la stacidoma monŝanĝejo, kiam la loĝeja pordo malfermiĝis.
 
-gis ˆce la stacidoma monˆsanˆ
+“Nu, kio okazas ĉi tie? Kiu vi estas?” Milan elparolis, kaj aŭ
 
-gejo, kiam la loˆ
-
-geja pordo malfermiˆ
-
-gis.
-
-“Nu, kio okazas ˆci tie? Kiu vi estas?” Milan elparolis, kaj a˘
-
-udiˆ
-
-gis, ke liaj nervoj ankora˘
+udiĝis, ke liaj nervoj ankoraŭ
 
 u ne
 
@@ -756,209 +536,153 @@ retrovis plenan trankvilecon.
 
 La knabino respondis per sia muzika rido.
 
-“Mi nomiˆ
+“Mi nomiĝas Katarina”, ŝi klarigis. “Oni diris al mi, ke la sinjorino, kiu loĝas ĉi tie, luas ĉambrojn
 
-gas Katarina”, ˆsi klarigis. “Oni diris al mi, ke la sinjorino, kiu loˆ
+al studentoj dum la lernejjaro, kaj ankaŭ
 
-gas ˆci tie, luas ˆcambrojn
+u somere al vojaĝantoj, kaj mi venis informiĝi.”
 
-al studentoj dum la lernejjaro, kaj anka˘
+“Ne estas ĉambro libera nun...” komencis Milan, kaj tuj li sin demandis, ĉu li parolas saĝe. Ju
 
-u somere al vojaˆ
-
-gantoj, kaj mi venis informiˆ
-
-gi.”
-
-“Ne estas ˆcambro libera nun...” komencis Milan, kaj tuj li sin demandis, ˆcu li parolas saˆ
-
-ge. Ju
-
-pli li rigardis Katarinan, des pli ˆsi aperis bela. Estus stulte lasi Rikardon ˆci tie kaj rifuzi loˆ
-
-gejon al
+pli li rigardis Katarinan, des pli ŝi aperis bela. Estus stulte lasi Rikardon ĉi tie kaj rifuzi loĝejon al
 
 
 ##
 
-tiu rimarkinda belulino, des pli, ˆcar ˆsi evidente havas personecon eman al ˆ
+tiu rimarkinda belulino, des pli, ĉar ŝi evidente havas personecon eman al ĝojo, dum kun filozofo
 
-gojo, dum kun filozofo
+Rikardo la ridoj ne tro oftis. Sed ŝi reparolis, antaŭ
 
-Rikardo la ridoj ne tro oftis. Sed ˆsi reparolis, anta˘
-
-u ol li havis la tempon bonorde aranˆ
-
-gi siajn
+u ol li havis la tempon bonorde aranĝi siajn
 
 pensojn:
 
-“Pri la ˆcambro ni reparolos poste, se vi permesos. Mi nun ˆsatus a˘
+“Pri la ĉambro ni reparolos poste, se vi permesos. Mi nun ŝatus aŭ
 
-uskulti ˆ
-
-gisfine la aventurojn de
+uskulti ĝisfine la aventurojn de
 
 nia Rikardeto.”
 
-Rikardo kaj Milan estis ˆciurilate plej malsamaj. Sed en tiu momento iliaj sentoj eksimilis. Amba˘
+Rikardo kaj Milan estis ĉiurilate plej malsamaj. Sed en tiu momento iliaj sentoj eksimilis. Ambaŭ
 
 u
 
-ekvidis en la alia iun danˆ
-
-geran ulon, kapablan forˆsteli al si amon, kiu, plej evidente, ne al tiu estis
+ekvidis en la alia iun danĝeran ulon, kapablan forŝteli al si amon, kiu, plej evidente, ne al tiu estis
 
 destinita.
 
 
-Ce Rikardo, tiu sento kondukis al nenio praktika, sed en Milan iˆ
+Ce Rikardo, tiu sento kondukis al nenio praktika, sed en Milan iĝis klare, ke li devas seniĝi je sia
 
-gis klare, ke li devas seniˆ
+kunloĝanto. Por tio necesas sendi lin...
 
-gi je sia
-
-kunloˆ
-
-ganto. Por tio necesas sendi lin...
-
-“...Labori,” ekdiris Katarina, nekonscia, ke ˆsi ˆ
-
-guste vortigas la ideon, al kiu Milan estis alvenanta.
+“...Labori,” ekdiris Katarina, nekonscia, ke ŝi ĝuste vortigas la ideon, al kiu Milan estis alvenanta.
 
 “Labori vi devas. Tio estas la plej simpla solvo. Kion vi kapablas fari?”
 
-Rikardo restis momenton kun buˆso malfermita, kvaza˘
+Rikardo restis momenton kun buŝo malfermita, kvazaŭ
 
-u nekomprene, anta˘
+u nekomprene, antaŭ
 
 u ol li sukcesis respondi:
 
 “Nenion.”
 
-“Nu, tio simpligas la problemon. Vi do povas fari ion ajn!” ˆsi diris ridante.
+“Nu, tio simpligas la problemon. Vi do povas fari ion ajn!” ŝi diris ridante.
 
 
-Cu vi neniam perlaboris monon?” Milan demandis. “Eˆc dum la ferioj?”
+Cu vi neniam perlaboris monon?” Milan demandis. “Eĉ dum la ferioj?”
 
-“Ne. Miaj gepatroj estas sufiˆce riˆcaj, kaj mi kapablas fari nenion.”
+“Ne. Miaj gepatroj estas sufiĉe riĉaj, kaj mi kapablas fari nenion.”
 
 Katarina intervenis:
 
 
 ##
 
-“Nu, Milan, vi certe jam laboris, ˆcu ne? Diru al m, kiu estis la plej bone pagata okupo, kiun vi havis?”
+“Nu, Milan, vi certe jam laboris, ĉu ne? Diru al m, kiu estis la plej bone pagata okupo, kiun vi havis?”
 
 “Mi estis gardisto.”
 
 “Gardisto? Kia?”
 
-“Nu, ekzistas ˆci-lande firmao, nomata Sekuriks, kiu uzas gardistojn; ili rondiradas en la urbo por kontroli ˆciaspecajn aferojn ˆce diversaj laborlokoj, ˆcefe magazenoj. La gardisto ricevas uniformon, kiu iom similas polican. Li devas kontroli, ˆcu la pordoj estas ˆslositaj, kaj raporti, se io aspektas nenormala. Li krome devas enskribi sian pason je tiu, tiu kaj aliaj lokoj per speciala en-mure lokita aparato, kiu mem notas la daton kaj horon. Tiel eblas scii, ke la gardisto pasis je la ˆ
+“Nu, ekzistas ĉi-lande firmao, nomata Sekuriks, kiu uzas gardistojn; ili rondiradas en la urbo por kontroli ĉiaspecajn aferojn ĉe diversaj laborlokoj, ĉefe magazenoj. La gardisto ricevas uniformon, kiu iom similas polican. Li devas kontroli, ĉu la pordoj estas ŝlositaj, kaj raporti, se io aspektas nenormala. Li krome devas enskribi sian pason je tiu, tiu kaj aliaj lokoj per speciala en-mure lokita aparato, kiu mem notas la daton kaj horon. Tiel eblas scii, ke la gardisto pasis je la ĝusta horo kaj
 
-gusta horo kaj
-
-vere estis tie, kie li devis. Tio uzigas ˆcefe por kontrolo kontra˘
+vere estis tie, kie li devis. Tio uzigas ĉefe por kontrolo kontraŭ
 
 u fajro.”
 
 Milan replenigis sian tason per kafo.
 
-“Laboro kiel Sekuriks-gardisto havas multajn bonajn flankojn,” li da˘
+“Laboro kiel Sekuriks-gardisto havas multajn bonajn flankojn,” li daŭ
 
-urigis. “ ˆ
+urigis. “ Ĝi estas bone pagata,
 
-Gi estas bone pagata,
+ĉar la uloj en tiu firmao neniam trovas tiom da homoj, kiom ili bezonas; mi ne scias, kial; eble ĉar multaj imagas, ke estas danĝere. Antaŭ
 
-ˆcar la uloj en tiu firmao neniam trovas tiom da homoj, kiom ili bezonas; mi ne scias, kial; eble ˆcar multaj imagas, ke estas danˆ
+u kvar tagoj ili telefonis al mi por demandi, ĉu mi akceptus
 
-gere. Anta˘
+relabori por ili. Eble tio rilatas al la kunveno de la ŝtatestroj. Estu kiel ajn, mi respondis nee. Nun mi ferias, kaj miaj nervoj bezonas tempon senlaboran. Do, Rikardo, verŝajne vi ricevos la laboron, se vi iros prezenti vin, ĉefe se mi aldonos prezent-leteron dirantan, ke mi konas vin, kaj ke vi estas tute fidinda. Vi vidos, tiu laboro enhavas neniun problemon. Dank’al la uniformo la homoj lasas
 
-u kvar tagoj ili telefonis al mi por demandi, ˆcu mi akceptus
-
-relabori por ili. Eble tio rilatas al la kunveno de la ˆstatestroj. Estu kiel ajn, mi respondis nee. Nun mi ferias, kaj miaj nervoj bezonas tempon senlaboran. Do, Rikardo, verˆsajne vi ricevos la laboron, se vi iros prezenti vin, ˆcefe se mi aldonos prezent-leteron dirantan, ke mi konas vin, kaj ke vi estas tute fidinda. Vi vidos, tiu laboro enhavas neniun problemon. Dank’al la uniformo la homoj lasas
-
-vin trankvila. Ili ˆ
-
-generale opinias, ke vi estas policano.”
+vin trankvila. Ili ĝenerale opinias, ke vi estas policano.”
 
 
 ##
 
 “Sed mi estas alilandano kaj ne havas laborpermeson,” kriis Rikardo, forte tenanta sin je la lasta motivo, kiu pravigus lian rifuzon labori.
 
-“Tio ne estas problemo,” trankvile respondis la ˆciam praktika Katarina, kaj ˆsi malfermis sian sakon.
+“Tio ne estas problemo,” trankvile respondis la ĉiam praktika Katarina, kaj ŝi malfermis sian sakon.
 
-“Jen,” ˆsi diris, eltirante ofic-aspektajn paperojn. “Ni bezonas nur vian foton. La ceteron mi mem aranˆ
-
-gos. Certe troviˆ
-
-gas skribmaˆsino ˆci tie, ˆcu ne?”
+“Jen,” ŝi diris, eltirante ofic-aspektajn paperojn. “Ni bezonas nur vian foton. La ceteron mi mem aranĝos. Certe troviĝas skribmaŝino ĉi tie, ĉu ne?”
 
 “Sed... Kiel eblas?” Rikardo miris.
 
-“Nu, anka˘
+“Nu, ankaŭ
 
-u mi estas eksterlandanino. Jam pasintjare mi venis ˆci tien somere, kaj mi demandis
+u mi estas eksterlandanino. Jam pasintjare mi venis ĉi tien somere, kaj mi demandis
 
-en la koncerna oficejo, ˆcu eblas portempe labori. Mi ricevis trimonatan laborpermeson. Dum mi estis tie, la funkciulon oni vokis aliloken. Mi utiligis lian du-minutan foreston por al-mi-igi kelkajn el tiuj dokumentoj. Ili ˆciam povas utili, ˆcu ne? Kiu scias, kiam similaˆoj povas helpi? Kapti tiajn okazojn, kiam la sorto ilin prezentas, jen mia principo. Fakte, mi pravis. ˆ
-
-Ci-jare, la ˆstato decidis ne
+en la koncerna oficejo, ĉu eblas portempe labori. Mi ricevis trimonatan laborpermeson. Dum mi estis tie, la funkciulon oni vokis aliloken. Mi utiligis lian du-minutan foreston por al-mi-igi kelkajn el tiuj dokumentoj. Ili ĉiam povas utili, ĉu ne? Kiu scias, kiam similaĵoj povas helpi? Kapti tiajn okazojn, kiam la sorto ilin prezentas, jen mia principo. Fakte, mi pravis. Ĉi-jare, la ŝtato decidis ne
 
 plu havigi portempan laborpermeson al eksterlandaj studentoj, pro la enlanda senlaboreco.”
 
 “Sed la stampo kaj la...”
 
-“Lasu min fari. Mi konas la necesajn metodojn. Stampon mi facile transigos de unu dokumento al alia per rimedo mia, ege simpla, kiu mirigos vin, kiam vi vidos min fari. Estos facile; ˆcio, kion
+“Lasu min fari. Mi konas la necesajn metodojn. Stampon mi facile transigos de unu dokumento al alia per rimedo mia, ege simpla, kiu mirigos vin, kiam vi vidos min fari. Estos facile; ĉio, kion
 
-mi bezonas jam troviˆ
+mi bezonas jam troviĝas en ĉi tiu kuirejo. Mi tion konstatis traserĉante por pretigi la kafon. Kaj la
 
-gas en ˆci tiu kuirejo. Mi tion konstatis traserˆcante por pretigi la kafon. Kaj la
-
-subskribojn mi refaros perfekte. Mi estas fakulino pri malveraj dokumentoj. ˆ
-
-Cu vi havas foton?”
+subskribojn mi refaros perfekte. Mi estas fakulino pri malveraj dokumentoj. Ĉu vi havas foton?”
 
 “Ne.”
 
 “Do, iru tuj.”
 
-“Sed se vi diras, ke oni decidis ne havigi laborpermeson al eksterlandaj junuloj, via dokumento, eˆc se perfekta, valoros nenion!”
+“Sed se vi diras, ke oni decidis ne havigi laborpermeson al eksterlandaj junuloj, via dokumento, eĉ se perfekta, valoros nenion!”
 
-“Vi ne bone atentis min! Mi parolis nur pri studentoj. Vi ne estos studento. Vi estos juna eksterlandano, kiu vivas ˆci-lande jam de jaroj kun siaj gepatroj, kaj volas ˆsanˆ
+“Vi ne bone atentis min! Mi parolis nur pri studentoj. Vi ne estos studento. Vi estos juna eksterlandano, kiu vivas ĉi-lande jam de jaroj kun siaj gepatroj, kaj volas ŝanĝi la laboron, ĉar li ek
 
-gi la laboron, ˆcar li ek
+de la infanaĝo deziras fariĝi gardisto. La fakto, ke vi perfekte parolas la lingvon, helpos ilin kredi
 
-de la infanaˆ
-
-go deziras fariˆ
-
-gi gardisto. La fakto, ke vi perfekte parolas la lingvon, helpos ilin kredi
-
-ˆcion ˆci. Rapide sciigu al mi viajn naskiˆ
-
-g-daton kaj lokon, kaj... nu, ni vidu, kiujn informojn ili volas.
+ĉion ĉi. Rapide sciigu al mi viajn naskiĝ-daton kaj lokon, kaj... nu, ni vidu, kiujn informojn ili volas.
 
 Post tio, vi tuj iru fotigi vin.”
 
 
 ##
 
-Estis la unua nokte. En sia gardista uniformo, Rikardo sentis sin stranga, kvaza˘
+Estis la unua nokte. En sia gardista uniformo, Rikardo sentis sin stranga, kvazaŭ
 
 u li teatrus, kaj
 
-kvaza˘
+kvazaŭ
 
-u, pro nekomprenebla kialo, li akceptis rolon, kiu tute ne ta˘
+u, pro nekomprenebla kialo, li akceptis rolon, kiu tute ne taŭ
 
 ugas al li.
 
-Verdire, kiam li decidis proponi sin al Sekuriks — ˆcar li ne plu eltenis la kunan insiston de Milan kaj Katarina — li estis certa, ke tiu firmao malakceptos lin. Lia tro juna aˆ
+Verdire, kiam li decidis proponi sin al Sekuriks — ĉar li ne plu eltenis la kunan insiston de Milan kaj Katarina — li estis certa, ke tiu firmao malakceptos lin. Lia tro juna aĝo, lia timema aspekto,
 
-go, lia timema aspekto,
-
-lia videbla manko de praktikaj kapabloj ebligos tuj konstati — li opiniis — ke li ne ta˘
+lia videbla manko de praktikaj kapabloj ebligos tuj konstati — li opiniis — ke li ne taŭ
 
 ugas por tia
 
@@ -967,136 +691,104 @@ alt-respondeca okupo.
 
 ##
 
-Sed tiel ne estis. La oficisto apena˘
+Sed tiel ne estis. La oficisto apenaŭ
 
-u rigardis lin. Sekuriks bezonis gardistojn, gardisto prezentiˆ
+u rigardis lin. Sekuriks bezonis gardistojn, gardisto prezentiĝis,
 
-gis,
+homo juna, sana, sufiĉe alta, normale forta, kion pli vi dezirus? Krome, letero de eksgardisto, kiu ĉiam laboris plej kontentige, varme priskribis la bonajn ecojn de ĉi tiu novulo. Ni proponas tian pagon, vi faros tion kaj tion ĉi, ĉu vi povas komenci jam ĉi-nokte? Nu bone, perfekte, mankis al ni unu gardisto kaj necesus devigi aliajn longigi siajn laborhorojn, kion ili ne ŝatas, nek ni, cetere, ĉar ni tiam devas pagi pli... La afero estis rapide aranĝita. Antaŭ
 
-homo juna, sana, sufiˆce alta, normale forta, kion pli vi dezirus? Krome, letero de eksgardisto, kiu ˆciam laboris plej kontentige, varme priskribis la bonajn ecojn de ˆci tiu novulo. Ni proponas tian pagon, vi faros tion kaj tion ˆci, ˆcu vi povas komenci jam ˆci-nokte? Nu bone, perfekte, mankis al ni unu gardisto kaj necesus devigi aliajn longigi siajn laborhorojn, kion ili ne ˆsatas, nek ni, cetere, ˆcar ni tiam devas pagi pli... La afero estis rapide aranˆ
+u ol li havis la tempon konsciiĝi, kio
 
-gita. Anta˘
+okazas, Rikardo retrovis sin kun uniformo kaj precizaj indikaĵoj pri tio, kion li faru ĉi-nokte.
 
-u ol li havis la tempon konsciiˆ
+Fakte, la laboro ne estis vere malplaĉa. Malŝlosi pordojn, reŝlosi ilin, promeni sur stratoj senhomaj sub la amika rigardo de patrineca luno, reeniri domon, signi sian pason ĉe la tiucela surmura aparato, nenio el ĉio ĉi estis terura. Eble Katarina kaj Milan pravis. Eble tiu laboro estis la plej bona maniero pagi al si reveturon hejmen, aŭ
 
-gi, kio
-
-okazas, Rikardo retrovis sin kun uniformo kaj precizaj indikaˆoj pri tio, kion li faru ˆci-nokte.
-
-Fakte, la laboro ne estis vere malplaˆca. Malˆslosi pordojn, reˆslosi ilin, promeni sur stratoj senhomaj sub la amika rigardo de patrineca luno, reeniri domon, signi sian pason ˆce la tiucela surmura aparato, nenio el ˆcio ˆci estis terura. Eble Katarina kaj Milan pravis. Eble tiu laboro estis la plej bona maniero pagi al si reveturon hejmen, a˘
-
-u eˆc — kiu scias? — pluan ferian restadon en alia ankora˘
+u eĉ — kiu scias? — pluan ferian restadon en alia ankoraŭ
 
 u nekonata
 
 lando, kien Katarina akceptus sekvi lin. Rikardo komends konsideri la vivon kun pli trankvila filozofio.
 
-Li rigardis la paperon, kiu enhavis la sinsekvon de liaj taskoj. “Nun al Plinov.” li legis. Plinov estis ˆciovendejo, grandega milfaka magazeno, kie eblas aˆceti ion ajn. Rikardo devis pasi la˘
+Li rigardis la paperon, kiu enhavis la sinsekvon de liaj taskoj. “Nun al Plinov.” li legis. Plinov estis ĉiovendejo, grandega milfaka magazeno, kie eblas aĉeti ion ajn. Rikardo devis pasi laŭ
 
 u difinita
 
-vojiro sur ˆciu etaˆ
+vojiro sur ĉiu etaĝo kaj en diversaj lokoj marki sian ĉeeston per la horskriba aparato.
 
-go kaj en diversaj lokoj marki sian ˆceeston per la horskriba aparato.
-
-Estis precizigite al li, ke la kontrolon li devas fari en mallumo, kun nur poˆslampo, por tuj povi vidi fajron komenciˆ
-
-gantan. Estis strange trapasi tiujn vastajn etaˆ
-
-gojn nokte, en mallumo, sen renkonti
+Estis precizigite al li, ke la kontrolon li devas fari en mallumo, kun nur poŝlampo, por tuj povi vidi fajron komenciĝantan. Estis strange trapasi tiujn vastajn etaĝojn nokte, en mallumo, sen renkonti
 
 
 ##
 
-iun ajn, dum tage homoj ˆci tie multegas.
+iun ajn, dum tage homoj ĉi tie multegas.
 
-Alvenante sur la kvinan etaˆ
-
-gon, la junulo a˘
+Alvenante sur la kvinan etaĝon, la junulo aŭ
 
 udis bruon, kiu ne aperis tute normala. Li mallumigis
 
-sian poˆslampon kaj staris senmova, provante kompreni, pri kio temas. Jes, li ne misa˘
+sian poŝlampon kaj staris senmova, provante kompreni, pri kio temas. Jes, li ne misaŭ
 
 udis, ne estis
 
-ludo de lia imago, sed reala bruo, kaj super la loko, el kie la sono venis, videblis malforta lumo: tie iu uzis poˆslampon.
+ludo de lia imago, sed reala bruo, kaj super la loko, el kie la sono venis, videblis malforta lumo: tie iu uzis poŝlampon.
 
-Rikardo sentis sian koron bati kun nekutima forto. Plej silente li proksimiˆ
+Rikardo sentis sian koron bati kun nekutima forto. Plej silente li proksimiĝis, singarde, malrapide,
 
-gis, singarde, malrapide,
+por ne riski konigi sian venon per fuŝa ektuŝo al io nevidebla. Li vidis la ombron de homo, kiu faris lon en plej kaŝa, ŝtela maniero. Li ektimis.
 
-por ne riski konigi sian venon per fuˆsa ektuˆso al io nevidebla. Li vidis la ombron de homo, kiu faris lon en plej kaˆsa, ˆstela maniero. Li ektimis.
+Same senbrue, kiel li venis, li paŝis reen kaj iris al la suba etaĝo, kie li povis neĝenate telefoni. Li
 
-Same senbrue, kiel li venis, li paˆsis reen kaj iris al la suba etaˆ
-
-go, kie li povis neˆ
-
-genate telefoni. Li
-
-ja sciis, ke Milan kaj Katarina troviˆ
-
-gas en proksima restoracio-dancejo. Por kuraˆ
-
-gigi lin, anta˘
+ja sciis, ke Milan kaj Katarina troviĝas en proksima restoracio-dancejo. Por kuraĝigi lin, antaŭ
 
 u lia
 
 timplena foriro al la nokta laboro, ili diris al li, ke ili estos tie, meze de la urboparto, kiun li devas prizorgi, kaj tie restos malfrue post noktomezo.
 
-“Milan? Dank’al Dio vi ankora˘
+“Milan? Dank’al Dio vi ankoraŭ
 
-u ˆceestas!”
+u ĉeestas!”
 
-“Kio okazas? Vi sonas, kvaza˘
+“Kio okazas? Vi sonas, kvazaŭ
 
-u vi ˆus ekvidis la diablon.”
+u vi ĵus ekvidis la diablon.”
 
-“A˘
+“Aŭ
 
-uskultu, Milan, vi devas helpi min. Mi timas. Mi estas en Plinov. Kiam mi alvenis al la kvina etaˆ
+uskultu, Milan, vi devas helpi min. Mi timas. Mi estas en Plinov. Kiam mi alvenis al la kvina etaĝo, mi aŭ
 
-go, mi a˘
+udis nenormalan bruon. Poste, mi proksimiĝis kaj vidis... Mi vidis nur ombron, sed ne
 
-udis nenormalan bruon. Poste, mi proksimiˆ
-
-gis kaj vidis... Mi vidis nur ombron, sed ne
-
-povas esti dubo. Estas homo tie, kiu kaˆse faras ion. Eble li ˆstelas, eble... Kiel mi povus scii? Helpu min, Milan, kion mi faru?”
+povas esti dubo. Estas homo tie, kiu kaŝe faras ion. Eble li ŝtelas, eble... Kiel mi povus scii? Helpu min, Milan, kion mi faru?”
 
 
 ##
 
-“Arestu lin. Certe, se li laboras en senhoma magazeno ˆce tia lumo, li faras ion, kion li ne rajtas fari. Se li estus tie rajte, Sekuriks anta˘
+“Arestu lin. Certe, se li laboras en senhoma magazeno ĉe tia lumo, li faras ion, kion li ne rajtas fari. Se li estus tie rajte, Sekuriks antaŭ
 
 uinformus vin. Iru lin aresti!”
 
 “Aresti! Mi, aresti homon! Kiel oni faras? Mi neniam kapablus.”
 
-“Rikardo, ne infanu, vi estas viro a˘
+“Rikardo, ne infanu, vi estas viro aŭ
 
-u kio? Estas plej simple. Paˆsu, unue senbrue, ˆ
+u kio? Estas plej simple. Paŝu, unue senbrue, ĝis plej proksime
 
-gis plej proksime
+al li, kaj poste rapide antaŭ
 
-al li, kaj poste rapide anta˘
+uen kun la lumo de via poŝlampo al li direktita tiamaniere, ke ĝi igu lin
 
-uen kun la lumo de via poˆslampo al li direktita tiamaniere, ke ˆ
+senvida. Tiam vi diru per aŭ
 
-gi igu lin
-
-senvida. Tiam vi diru per a˘
-
-utoritata voˆco: Kion vi faras ˆci tie? Mi arestas vin.”
+utoritata voĉo: Kion vi faras ĉi tie? Mi arestas vin.”
 
 “Sed se li havas armilon, eble li mortigos min!”
 
 
 Cu Sekuriks ne donis al vi precizigojn, kiel agi en tia okazo?”
 
-“Jes, sed tiu ulo parolis tiel rapide kaj vortigis al mi tiom da detaloj pri tiom da aferoj samtempe, ke mi ne kapablas memori. Fakte, mi ne vere a˘
+“Jes, sed tiu ulo parolis tiel rapide kaj vortigis al mi tiom da detaloj pri tiom da aferoj samtempe, ke mi ne kapablas memori. Fakte, mi ne vere aŭ
 
-uskultis. Min timigis la fakto, ke, kontra˘
+uskultis. Min timigis la fakto, ke, kontraŭ
 
 u mia
 
@@ -1105,238 +797,174 @@ atendo, ili akceptas min.”
 
 Cu vi mem ne havas armilon?”
 
-“Jes, ili donis al mi. Sed mi ne scias, kiel uzi ˆ
-
-gin, kaj, se mi bone memoras, mi praktike ne rajtas
+“Jes, ili donis al mi. Sed mi ne scias, kiel uzi ĝin, kaj, se mi bone memoras, mi praktike ne rajtas
 
 
-gin utiligi. Eble eˆc estas nenio en ˆ
+gin utiligi. Eble eĉ estas nenio en ĝi, mi ne rigardis. Tiuj aferoj timigas min.”
 
-gi, mi ne rigardis. Tiuj aferoj timigas min.”
+“Nu, elprenu vian armilon. Tenu ĝin dekstramane. Alproksimiĝu kiel mi diris. Kaj kiam vi estos
 
-“Nu, elprenu vian armilon. Tenu ˆ
+tute proksime, direktu la poŝlampan lumon al liaj okuloj dirante: mi estas armita, vi ne povas elsavi vin, miaj kunuloj vin observas...”
 
-gin dekstramane. Alproksimiˆ
-
-gu kiel mi diris. Kaj kiam vi estos
-
-tute proksime, direktu la poˆslampan lumon al liaj okuloj dirante: mi estas armita, vi ne povas elsavi vin, miaj kunuloj vin observas...”
-
-“Kunuloj! ˆ
-
-Cu vi akceptas veni min helpi?”
+“Kunuloj! Ĉu vi akceptas veni min helpi?”
 
 
 ##
 
-“Ne, ne, tio ne estas necesa. Diru tion nur por timigi lin. Li ne povas scii, ˆcu vi diras la veron a˘
+“Ne, ne, tio ne estas necesa. Diru tion nur por timigi lin. Li ne povas scii, ĉu vi diras la veron aŭ
 
-u ne, sed eˆc se li iom dubos, li ne riskos sian vivon pro ebla mis-ideo. Kuraˆ
-
-gon, Rikardo, mi estas
+u ne, sed eĉ se li iom dubos, li ne riskos sian vivon pro ebla mis-ideo. Kuraĝon, Rikardo, mi estas
 
 certa, ke vian devon vi bonege faros.”
 
-“Klik” a˘
+“Klik” aŭ
 
 udigis la telefona aparato: Milan ne lasis al Rikardo la tempon respondi.
 
-Reirante supren, la juna gardisto esperis, ke la kaˆs-aganto estos for. Fakte, tiu estis foriranta: poˆslampo ete lumigis vojon, kiun ombro sekvis singarde. Li celis la lokon, kie staris Rikardo, por malsupreniri la˘
+Reirante supren, la juna gardisto esperis, ke la kaŝ-aganto estos for. Fakte, tiu estis foriranta: poŝlampo ete lumigis vojon, kiun ombro sekvis singarde. Li celis la lokon, kie staris Rikardo, por malsupreniri laŭ
 
-u tiu sama ˆstuparo, kiun la knabo ˆus uzis. Malvarma pro timo, la knabo kapablis
+u tiu sama ŝtuparo, kiun la knabo ĵus uzis. Malvarma pro timo, la knabo kapablis
 
-fari neniun movon. Li nur staris tie, kun buˆso malfermita, koro batanta, kaj pensoj disflugantaj en nearanˆ
+fari neniun movon. Li nur staris tie, kun buŝo malfermita, koro batanta, kaj pensoj disflugantaj en nearanĝebla malordo.
 
-gebla malordo.
+Tamen finfine unu ideo sukcesis eltiri sin klara super la pensa senordo: “Mi devas lumigi la poŝlampon kaj direkti ĝin al liaj okuloj.”
 
-Tamen finfine unu ideo sukcesis eltiri sin klara super la pensa senordo: “Mi devas lumigi la poˆ
+Ve! Antaŭ
 
-slampon kaj direkti ˆ
-
-gin al liaj okuloj.”
-
-Ve! Anta˘
-
-u ol Rikardo faris la necesan moveton, lin trafis la lumo de la alia poˆslampulo, kiu tuj diris per voˆco plena je danˆ
-
-gera a˘
+u ol Rikardo faris la necesan moveton, lin trafis la lumo de la alia poŝlampulo, kiu tuj diris per voĉo plena je danĝera aŭ
 
 utoritato:
 
-“Kiu vi estas? Kion vi faras ˆci tie?”
+“Kiu vi estas? Kion vi faras ĉi tie?”
 
 Nur tiam Rikardo lumigis sian lampon. La alia surhavis la saman uniformon kiel li! Sekuriks-ulo!
 
-“Mi arestas vin!” tiu diris. Li estis iom malpli alta ol Rikardo kaj korpe ne pli forta, sed li havis tian naturan a˘
+“Mi arestas vin!” tiu diris. Li estis iom malpli alta ol Rikardo kaj korpe ne pli forta, sed li havis tian naturan aŭ
 
-utoritaton, ke nia amiko tute certe ne povus superforti lin. La ideo lin albati, a˘
+utoritaton, ke nia amiko tute certe ne povus superforti lin. La ideo lin albati, aŭ
 
 u
 
-simple diri ion, eˆc ne trapasis la kapon rikardan.
+simple diri ion, eĉ ne trapasis la kapon rikardan.
 
 
 ##
 
-“Levu la manojn!” la alia diris. Kaj dum Rikardo, kiel fileto faranta, kion la patro diris, eˆc ne pridubante ties pravecon, altigis sian man-paron, la ulo rapidmove prenis la armilon de la knabo.
+“Levu la manojn!” la alia diris. Kaj dum Rikardo, kiel fileto faranta, kion la patro diris, eĉ ne pridubante ties pravecon, altigis sian man-paron, la ulo rapidmove prenis la armilon de la knabo.
 
-“Malsupren!” Li plu diris, signante per la armilo, ke ˆcia rifuzo havus danˆ
-
-gerajn sekvojn.
+“Malsupren!” Li plu diris, signante per la armilo, ke ĉia rifuzo havus danĝerajn sekvojn.
 
 
-Safide, Rikardo lasis la uniformulon konduki lin al la subtera parto de la konstruaˆo.
+Safide, Rikardo lasis la uniformulon konduki lin al la subtera parto de la konstruaĵo.
 
-“Nun mi vokos la policon,” la ulo diris kun stranga, supereca rideto. “Ilin interesos ekscii, kion vi, kiel malvera gardisto, planis fari ˆci tie.”
+“Nun mi vokos la policon,” la ulo diris kun stranga, supereca rideto. “Ilin interesos ekscii, kion vi, kiel malvera gardisto, planis fari ĉi tie.”
 
-La ulo eliris kaj ˆslosis la pordon. Sola, la knabo sentis fortan emon plori, sed apena˘
+La ulo eliris kaj ŝlosis la pordon. Sola, la knabo sentis fortan emon plori, sed apenaŭ
 
-u malsekiˆ
-
-gis
+u malsekiĝis
 
 liaj okuloj. Ial, neniu ploro venis.
 
 
 ##
 
-Dum Rikardo tiel bele rolis kiel arestanto, dis-opinioj ne tre amike esprimiˆ
-
-gis en la tuj apuda
+Dum Rikardo tiel bele rolis kiel arestanto, dis-opinioj ne tre amike esprimiĝis en la tuj apuda
 
 dancejo.
 
-“Restu ˆci tie, se vi volas, sed mi ne lasos lin sola kontra˘
+“Restu ĉi tie, se vi volas, sed mi ne lasos lin sola kontraŭ
 
-u ˆstelisto eble danˆ
-
-gera,” Katarina diris
+u ŝtelisto eble danĝera,” Katarina diris
 
 decidplene.
 
-Milan ne tuj respondis. Li ne ˆ
+Milan ne tuj respondis. Li ne ĝuste komprenis kial, sed tiu ideo ne plaĉis al li. Fine, li eligis
 
-guste komprenis kial, sed tiu ideo ne plaˆcis al li. Fine, li eligis
+kelkajn vortojn, kiujn li kvazaŭ
 
-kelkajn vortojn, kiujn li kvaza˘
+u prenis el la buŝo de Sandro, la amiko matene renkontita:
 
-u prenis el la buˆso de Sandro, la amiko matene renkontita:
+“Se ni konstante kuros helpi lin ĉe la plej simpla problemo, li neniam fariĝos vera viro, li restos
 
-“Se ni konstante kuros helpi lin ˆce la plej simpla problemo, li neniam fariˆ
-
-gos vera viro, li restos
-
-plorema infaneto, eˆc se li estas korpe pli forta ol multaj, perfekte kapabla sin defendi.”
+plorema infaneto, eĉ se li estas korpe pli forta ol multaj, perfekte kapabla sin defendi.”
 
 
 ##
 
-Sed Katarina nur levis la ˆsultrojn.
+Sed Katarina nur levis la ŝultrojn.
 
-“Mi iras,” ˆsi diris. “Faru la˘
+“Mi iras,” ŝi diris. “Faru laŭ
 
-u via plaˆco.”
+u via plaĉo.”
 
-Milan nur povis iri kun ˆsi.
+Milan nur povis iri kun ŝi.
 
-“Estas la tuj apuda konstruaˆo,” ˆsi pluparolis. “Ne povus esti pli proksime.”
+“Estas la tuj apuda konstruaĵo,” ŝi pluparolis. “Ne povus esti pli proksime.”
 
-Post kelkaj momentoj ili la˘
+Post kelkaj momentoj ili laŭ
 
 uiris la muron de Plinov.
 
-“Help!” sonis voˆco de ie sube, kaj a˘
+“Help!” sonis voĉo de ie sube, kaj aŭ
 
-udiˆ
-
-gis bruo, kvaza˘
+udiĝis bruo, kvazaŭ
 
 u iu batus ion.
 
 “Estas Rikardo!” Katarina diris. “Kiel ni povas...?”
 
-“Venu,” Milan respondis ekkurante, “mi memoras, kiun pordon uzas la Sekuriks-gardistoj. Anka˘
+“Venu,” Milan respondis ekkurante, “mi memoras, kiun pordon uzas la Sekuriks-gardistoj. Ankaŭ
 
 u
 
-mi iam sekuriksis ˆci tic. Certe ˆ
+mi iam sekuriksis ĉi tic. Certe ĝi estos malŝlosita. Jen, ni alvenas.”
 
-gi estos malˆslosita. Jen, ni alvenas.”
+Sed iom antaŭ
 
-Sed iom anta˘
+u ol li ektuŝis la pordon, ĉi-lasta malfermiĝis mem, Milan mire konstatis, ke elpaŝas
 
-u ol li ektuˆsis la pordon, ˆci-lasta malfermiˆ
+ulo vestita per Sekuriks-uniformo, kaj ke tiu ulo havas vizaĝon, kiun, fote, la polico vaste diskonigis:
 
-gis mem, Milan mire konstatis, ke elpaˆsas
-
-ulo vestita per Sekuriks-uniformo, kaj ke tiu ulo havas vizaˆ
-
-gon, kiun, fote, la polico vaste diskonigis:
-
-teroristo, kiu respondecas pri la morto de pluraj dekoj da homoj pro eksplodo, kiun li okazigis tagmeze, anta˘
+teroristo, kiu respondecas pri la morto de pluraj dekoj da homoj pro eksplodo, kiun li okazigis tagmeze, antaŭ
 
 u kelkaj semajnoj, en loko plena je preterpasantoj.
 
-Li provis kapti lin, sed la alia sendis al li baton tiel fortan, ke Milan falis sur la trotuaron. La junulo tamen ne perdis tempon. Kelkaj momentetoj sufiˆcis, por ke li restarigu sin kaj ekkuru post la teroristo.
+Li provis kapti lin, sed la alia sendis al li baton tiel fortan, ke Milan falis sur la trotuaron. La junulo tamen ne perdis tempon. Kelkaj momentetoj sufiĉis, por ke li restarigu sin kaj ekkuru post la teroristo.
 
 
 ##
 
-Katarina, dume, pasis en la ˆciovendejon. ˆ
-
-Si sukcesis fari lumon kaj direktis sin la˘
+Katarina, dume, pasis en la ĉiovendejon. Ŝi sukcesis fari lumon kaj direktis sin laŭ
 
 u la sonoj al
 
-la malsupra loko, kie Rikardo estis enˆslosita. Feliˆce, la ˆslosilo estis en la pordo. Tiun ˆsi do facile malfermis.
+la malsupra loko, kie Rikardo estis enŝlosita. Feliĉe, la ŝlosilo estis en la pordo. Tiun ŝi do facile malfermis.
 
 “Katarina!”
 
-Li ˆetis sin al ˆsi, ektenis ˆsin en siaj brakoj. ˆ
-
-Gis kiso li ne kuraˆ
-
-gis iri, kvankam li forte emis.
+Li ĵetis sin al ŝi, ektenis ŝin en siaj brakoj. Ĝis kiso li ne kuraĝis iri, kvankam li forte emis.
 
 “Rakontu! Kio okazis?”
 
-Amba˘
+Ambaŭ
 
-u informis la alian pri la ˆusaj okazaˆoj.
+u informis la alian pri la ĵusaj okazaĵoj.
 
 “Sed li estas Sekuriks-gardisto!”
 
-“Tute ne! Vera gardisto tiel ne agus. Kiam li faligis Milan, estis klare, ke li volas plej rapide forkuri. Honestulo ne farus simile. Li sukcesis havigi al si uniformon, ˆ
-
-guste ˆcar li anta˘
+“Tute ne! Vera gardisto tiel ne agus. Kiam li faligis Milan, estis klare, ke li volas plej rapide forkuri. Honestulo ne farus simile. Li sukcesis havigi al si uniformon, ĝuste ĉar li antaŭ
 
 uvidis la
 
-riskon renkonti iun kiel vin. Li sciis, ke tio estigos hezitmomenton, kiun li povos sukcese uzi. Sed ni ne perdu tempon. Tiu ulo estas danˆ
-
-gera. ˆ
-
-Sajnas al mi, ke mi jam vidis lian vizaˆ
-
-gon. Ial ˆ
-
-gi elvokas
+riskon renkonti iun kiel vin. Li sciis, ke tio estigos hezitmomenton, kiun li povos sukcese uzi. Sed ni ne perdu tempon. Tiu ulo estas danĝera. Ŝajnas al mi, ke mi jam vidis lian vizaĝon. Ial ĝi elvokas
 
 ion mortigan. Kie li estis? Kion li faris? Ni iru tuj kontroli.”
 
-Rikardo bone memoris la lokon, kie troviˆ
+Rikardo bone memoris la lokon, kie troviĝis la ombro, kiam li malkovris la ulon. Ili tien iris.
 
-gis la ombro, kiam li malkovris la ulon. Ili tien iris.
+“Rigardu, tio... tiu afero, kiun li fiksis sub la montrotablo tie ĉi. .. Ĉu tio ne estas... Mi memoras,
 
-“Rigardu, tio... tiu afero, kiun li fiksis sub la montrotablo tie ˆci. .. ˆ
-
-Cu tio ne estas... Mi memoras,
-
-kial lia vizaˆ
-
-go ˆsajnis konata! Estas unu el tiuj teroristoj, kiujn la polico serˆcas. Fotoj de li aperis ˆcie en la lando. ˆ
-
-Cu vi ne vidis? En la stacidomo ili estas sur ˆciu muro, kun indiko, ke se iu povas
+kial lia vizaĝo ŝajnis konata! Estas unu el tiuj teroristoj, kiujn la polico serĉas. Fotoj de li aperis ĉie en la lando. Ĉu vi ne vidis? En la stacidomo ili estas sur ĉiu muro, kun indiko, ke se iu povas
 
 
 ##
@@ -1345,25 +973,19 @@ doni al la polico informon, kondukantan al trovo, li ricevos mi-ne-memoras-kiom 
 
 “Katarina, mi petegas vin, tion ne faru!”
 
-La sono de la rikarda voˆco mirigis la knabinon, tiel timplena ˆ
+La sono de la rikarda voĉo mirigis la knabinon, tiel timplena ĝi estis.
 
-gi estis.
+“Sed... ni ne povas lasi ĉi tion... kial ne telefoni?”
 
-“Sed... ni ne povas lasi ˆci tion... kial ne telefoni?”
-
-“Mia laborpermeso! ˆ
-
-Gi estas malvera! Se la polico esploros, pridemandos min, ˆ
-
-gi certe kontrolos
+“Mia laborpermeso! Ĝi estas malvera! Se la polico esploros, pridemandos min, ĝi certe kontrolos
 
 kaj...”
 
-“Ili tion ne rimarkos, a˘
+“Ili tion ne rimarkos, aŭ
 
 u ne konsideros.”
 
-“Mi timas. Mi prezentis min al la polico, kiam Janˆcjo ˆstelis mian monon kaj mian veturbileton.
+“Mi timas. Mi prezentis min al la polico, kiam Janĉjo ŝtelis mian monon kaj mian veturbileton.
 
 Ili do jam scias pri mi.”
 
@@ -1371,13 +993,11 @@ Ili do jam scias pri mi.”
 
 “Je la nomo de Dio, mi petegas vin, Katarina, lasu min ekster tiu afero.”
 
-“Nu, mi provos ne enmiksi vin, sed ni havas respondecon anta˘
+“Nu, mi provos ne enmiksi vin, sed ni havas respondecon antaŭ
 
-u la multaj personoj, kiujn tiu aˆo
+u la multaj personoj, kiujn tiu aĵo
 
-povas mortigi. ˆ
-
-Ciaokaze, vi devas tuj informi la centran oficejon de Sekuriks. Vi ne povas ˆsajnigi,
+povas mortigi. Ĉiaokaze, vi devas tuj informi la centran oficejon de Sekuriks. Vi ne povas ŝajnigi,
 
 ke okazis nenio.”
 
@@ -1391,220 +1011,162 @@ Kaj post momenteto:
 ##
 
 
-Cu mi devos diri la veron? Ke mi ne defendis min? Ke mi lin lasis enˆslosi min ie subtere? Mi tuj perdos mian laboron!”
+Cu mi devos diri la veron? Ke mi ne defendis min? Ke mi lin lasis enŝlosi min ie subtere? Mi tuj perdos mian laboron!”
 
-“Nu, la veron ni povas aranˆ
+“Nu, la veron ni povas aranĝi. Ni povas diri, ke vi provis kapti lin, sed ke li sukcesis sin kaŝi en
 
-gi. Ni povas diri, ke vi provis kapti lin, sed ke li sukcesis sin kaˆsi en
+la magazeno, kaj poste forkuri, sed ke, vidante la lokon, kie li kaŝfaris ion, vi iris kontroli kaj trovis ĉi tiun aĵon.”
 
-la magazeno, kaj poste forkuri, sed ke, vidante la lokon, kie li kaˆsfaris ion, vi iris kontroli kaj trovis ˆci tiun aˆon.”
-
-“Vi pravas. Mi estas morte tima, sed mi komprenas, ke nenion alian mi povas fari. Mi iros telefoni. ˆ
-
-Cu vi bonvolas veni kun mi? Via apudstaro estas ege necesa.”
+“Vi pravas. Mi estas morte tima, sed mi komprenas, ke nenion alian mi povas fari. Mi iros telefoni. Ĉu vi bonvolas veni kun mi? Via apudstaro estas ege necesa.”
 
 
 ##
 
-Milan apena˘
+Milan apenaŭ
 
-u komencis postkuri la teroriston, jam oni atakis lin de malanta˘
+u komencis postkuri la teroriston, jam oni atakis lin de malantaŭ
 
 ue. La postkurato ja
 
-ne laboris sola. Du kunuloj atendis lin ekstere. Ilia tasko estis kontroli la diversajn pordojn de la ˆciovendejo, por la okazo, se iu el ties gravuloj venus kaj per ˆslosilo enirus tra unu el ili.
+ne laboris sola. Du kunuloj atendis lin ekstere. Ilia tasko estis kontroli la diversajn pordojn de la ĉiovendejo, por la okazo, se iu el ties gravuloj venus kaj per ŝlosilo enirus tra unu el ili.
 
 
-Car la magazeno estis grandega kaj havis enirejojn ˆce kvar stratoj, ili devis konstante rondpaˆsi ˆ
+Car la magazeno estis grandega kaj havis enirejojn ĉe kvar stratoj, ili devis konstante rondpaŝi ĝin. Ili konis la horojn de la Sekuriksvojiro kaj laŭ
 
-gin. Ili konis la horojn de la Sekuriksvojiro kaj la˘
+u ilia plano la ĉefo devis eniri la konstruaĵon post
 
-u ilia plano la ˆcefo devis eniri la konstruaˆon post
+paso de la gardisto. Ili kompreneble ne povis scii, ke ĉi-nokte la gardisto estas komencanto, homo ne tre praktika, kiu ne povis ne malfrui en sia rondirado. Kiam Rikardo eniris, ambaŭ
 
-paso de la gardisto. Ili kompreneble ne povis scii, ke ˆci-nokte la gardisto estas komencanto, homo ne tre praktika, kiu ne povis ne malfrui en sia rondirado. Kiam Rikardo eniris, amba˘
+u kunuloj troviĝis
 
-u kunuloj troviˆ
-
-gis
-
-ˆce la alia flanko de la granda magazeno, tiel ke ili ne povis vidi lin, sed ili trankvilpaˆse alvenis al la flanko, kie ilia ˆcefo eniris, ˆ
-
-gustatempe por mire konstati, ke tiu kure foriras kaj ke iu eksekvas lin.
+ĉe la alia flanko de la granda magazeno, tiel ke ili ne povis vidi lin, sed ili trankvilpaŝe alvenis al la flanko, kie ilia ĉefo eniris, ĝustatempe por mire konstati, ke tiu kure foriras kaj ke iu eksekvas lin.
 
 
 ##
 
-Ilia interveno estis rapida kaj trafa. Post kelkaj momentoj, Milan kuˆsis sur la trotuaro, senkonscia kaj kun videblaj batmarkoj.
+Ilia interveno estis rapida kaj trafa. Post kelkaj momentoj, Milan kuŝis sur la trotuaro, senkonscia kaj kun videblaj batmarkoj.
 
 
 ##
 
-“Mi havas ideon,” Katarina diris. “Eble ˆ
-
-gi ebligos al vi rilati pli malfrue kun la polico. A˘
+“Mi havas ideon,” Katarina diris. “Eble ĝi ebligos al vi rilati pli malfrue kun la polico. Aŭ
 
 u eble
 
-eˆc tute ne.” ˆ
+eĉ tute ne.” Ĉi-lastan parton ŝi ne kredis, sed, laŭ
 
-Ci-lastan parton ˆsi ne kredis, sed, la˘
-
-u ˆsia opinio, ne gravis malveri, se tio povis remeti
+u ŝia opinio, ne gravis malveri, se tio povis remeti
 
 iom da trankvilo en la koron de la tremanta knabo.
 
-“Ideon, ˆcu? Kiun?!”
+“Ideon, ĉu? Kiun?!”
 
-“Vi iru da˘
+“Vi iru daŭ
 
 urigi vian gardistan kontrol-iron. Mi telefonos al Sekuriks, ke vi eliris por postkuri
 
-teroriston, sed vi komprenis, ke vi ne havas ˆsancon lin trafi. Tiam vi vidis min, kiun vi konas kaj fidas, kaj petis min telefoni al Sekuriks kaj al la polico, restante ˆci tie por montri, kie troviˆ
+teroriston, sed vi komprenis, ke vi ne havas ŝancon lin trafi. Tiam vi vidis min, kiun vi konas kaj fidas, kaj petis min telefoni al Sekuriks kaj al la polico, restante ĉi tie por montri, kie troviĝas tiu
 
-gas tiu
+suspektinda afero. Dume vi daŭ
 
-suspektinda afero. Dume vi da˘
-
-urigas vian noktan gardo-iron, pri kiu vi nun kontra˘
+urigas vian noktan gardo-iron, pri kiu vi nun kontraŭ
 
 uvole malfruis.
 
 Tiel ili rilatos nur kun mi, kaj plej alte estimos vin: post tia aventuro, via unua penso ja estis nur via respondeco de Sekuriks-gardisto.”
 
-“Da˘
+“Daŭ
 
-urigi, mi, nun, post ˆcio ˆci, ˆcu? Sed mi apena˘
+urigi, mi, nun, post ĉio ĉi, ĉu? Sed mi apenaŭ
 
 u kapablas pensi!”
 
-“Des pli bone! Ne pensu. Nur reprenu vian paperon kun la indiko de la sinsekvaj taskoj, iru al la domo, kie vi devas iri post Plinov, kaj da˘
+“Des pli bone! Ne pensu. Nur reprenu vian paperon kun la indiko de la sinsekvaj taskoj, iru al la domo, kie vi devas iri post Plinov, kaj daŭ
 
 urigu plu.”
 
-“Almena˘
+“Almenaŭ
 
-u tiel mi ne devos mem telefoni al Sekuriks a˘
+u tiel mi ne devos mem telefoni al Sekuriks aŭ
 
-u al la polico! Dankon, Katarina, ˆsajnas al
+u al la polico! Dankon, Katarina, ŝajnas al
 
-mi, ke via ideo estas bona. ˆ
-
-Cu vi tiel ˆciam pravas?”
+mi, ke via ideo estas bona. Ĉu vi tiel ĉiam pravas?”
 
 
 ##
 
-“Eble ne tute ˆciam, sed ofte, kara, plej ofte.”
+“Eble ne tute ĉiam, sed ofte, kara, plej ofte.”
 
-Dum Rikardo paˆsis for, senpezigita pro la eblo ne telefoni mem al tiuj timigaj oficejoj, la vorto
+Dum Rikardo paŝis for, senpezigita pro la eblo ne telefoni mem al tiuj timigaj oficejoj, la vorto
 
-“kara” plaˆce resonis en liaj oreloj.
+“kara” plaĉe resonis en liaj oreloj.
 
 
 ##
 
-Sola en la vastega magazeno, Katarina decidis ne telefoni tuj. Tiuj teroristoj tute certe volas, ke la eksplodo okazu iam dumtage, kiam estos multegaj homoj en la proksimaˆo. Tion ili faris jam dufoje, tion ili certe ree faras. Sekve, ne estas urˆ
-
-ge informi la policon a˘
+Sola en la vastega magazeno, Katarina decidis ne telefoni tuj. Tiuj teroristoj tute certe volas, ke la eksplodo okazu iam dumtage, kiam estos multegaj homoj en la proksimaĵo. Tion ili faris jam dufoje, tion ili certe ree faras. Sekve, ne estas urĝe informi la policon aŭ
 
 u la Sekuriksan centran
 
-oficejon. Ju pli malfrue ili ekscios pri la afero, des pli longe ili lasos Rikardon trankvila. Kaj la komforton de tiu aminda ˆsafido oni plej serioze atentu.
+oficejon. Ju pli malfrue ili ekscios pri la afero, des pli longe ili lasos Rikardon trankvila. Kaj la komforton de tiu aminda ŝafido oni plej serioze atentu.
 
-Samtempe, disaj sentoj interbatiˆ
+Samtempe, disaj sentoj interbatiĝis en la koro de Rikardo, dum li paŝis de konstruaĵo al konstruaĵo
 
-gis en la koro de Rikardo, dum li paˆsis de konstruaˆo al konstruaˆo
+laŭ
 
-la˘
-
-u la papero, sur kiu priskribiˆ
-
-gis la sinsekvo de liaj noktaj taskoj. “Espereble ˆ
-
-si atendas anta˘
+u la papero, sur kiu priskribiĝis la sinsekvo de liaj noktaj taskoj. “Espereble ŝi atendas antaŭ
 
 u ol
 
-voki la policon”, li pensis, timante la momenton troviˆ
+voki la policon”, li pensis, timante la momenton troviĝi vid-al-vide de policano, kiun eble interesos
 
-gi vid-al-vide de policano, kiun eble interesos
+lia laborpermeso. Sed la kontraŭ
 
-lia laborpermeso. Sed la kontra˘
+ua penso lin okupis same: “Nun, tiu aminda kuraĝulino troviĝas
 
-ua penso lin okupis same: “Nun, tiu aminda kuraˆ
+tute sola en tiu danĝera loko, kie eksplodo riskas okazi de minuto al minuto. Espereble ŝi
 
-gulino troviˆ
+vokos la policon tuj, por ke ili rapide liberigu ŝin de tiu plej timinda danĝero.”
 
-gas
+Ankaŭ
 
-tute sola en tiu danˆ
+u sur alia kampo la knabo havis sentojn reciproke kontraŭ
 
-gera loko, kie eksplodo riskas okazi de minuto al minuto. Espereble ˆ
-
-si
-
-vokos la policon tuj, por ke ili rapide liberigu ˆ
-
-sin de tiu plej timinda danˆ
-
-gero.”
-
-Anka˘
-
-u sur alia kampo la knabo havis sentojn reciproke kontra˘
-
-udirajn. “Kial mi faras ˆ
-
-ci tiun
+udirajn. “Kial mi faras ĉi tiun
 
 rondiradon? Kial mi ne malaperas tuj? Mi povus reiri hejmen petveture. Tiel la polico ne
 
 scius pri mia nevera laborpermeso. Kompreneble mi ne ricevus la monon de Sekuriks, sed
 
-kiom valoras mono, se oni ekscios, ke ˆ
+kiom valoras mono, se oni ekscios, ke ĝi estis ricevita per nehonesta rimedo? Jes, sed petveturi
 
-gi estis ricevita per nehonesta rimedo? Jes, sed petveturi
+estas riska afero. Oni povas atendi dum horoj, kaj neniu aŭ
 
-estas riska afero. Oni povas atendi dum horoj, kaj neniu a˘
+uto haltas. Kaj cetere mi malŝatas
 
-uto haltas. Kaj cetere mi malˆ
-
-satas
-
-peti, mi neniam petveturis, mi ne estas tia homo, kiu sukcesas en similaj aferoj. Kaj krome la pago de Sekuriks estas grava. Valoras atendi ˆ
-
-gin. Ne, ne. Mi ne foriru. Mi faru mian
+peti, mi neniam petveturis, mi ne estas tia homo, kiu sukcesas en similaj aferoj. Kaj krome la pago de Sekuriks estas grava. Valoras atendi ĝin. Ne, ne. Mi ne foriru. Mi faru mian
 
 laboron plej zorgeme. Cetere, se mi malaperus, mi perdus Katarinan.”
 
-La penso pri Katarina redonis al li kuraˆ
+La penso pri Katarina redonis al li kuraĝon. La laborpermesa problemo iĝis eta, eta. Kaj eĉ se la
 
-gon. La laborpermesa problemo iˆ
+polico malkovros lian fi-agon, eĉ se oni enŝlosos lin en malliberejo, Katarina venos viziti lin, alporti al li oranĝojn...
 
-gis eta, eta. Kaj eˆc se la
-
-polico malkovros lian fi-agon, eˆc se oni enˆslosos lin en malliberejo, Katarina venos viziti lin, alporti al li oranˆ
-
-gojn...
-
-Kaj post tiu penso, kiu igis lin rideti, teruro ree kaptis lin. Sed kion fari? Kiam oni sentas sin senpova, oni turnas sin al Dio. “Dio, Dio mia,” li malla˘
+Kaj post tiu penso, kiu igis lin rideti, teruro ree kaptis lin. Sed kion fari? Kiam oni sentas sin senpova, oni turnas sin al Dio. “Dio, Dio mia,” li mallaŭ
 
 utis, “mi petegas vin, faru, ke Katarina tuj
 
-voku la policon, ke tiu eksplodaˆo ne ekfunkciu, dum ˆsi troviˆ
+voku la policon, ke tiu eksplodaĵo ne ekfunkciu, dum ŝi troviĝas tie sendefende.”
 
-gas tie sendefende.”
-
-Tiel plu iris Rikardo, kaptata jen de timo, jen de espero, jen ree time tremanta, jen repensanta pri sia amo... Dancis la sentoj en li dancon plej ofte ne plaˆcan. Kaj li paˆsis plu kaj plu sub la luno.
+Tiel plu iris Rikardo, kaptata jen de timo, jen de espero, jen ree time tremanta, jen repensanta pri sia amo... Dancis la sentoj en li dancon plej ofte ne plaĉan. Kaj li paŝis plu kaj plu sub la luno.
 
 
 ##
 
-Sur la stratoj senhomaj je tiu nokta horo, taksio, revenanta de malproksima veturado, subite haltis. Sur la trotuaro ja kuˆsis juna viro, ˆsajne malbonfarta. La ˆsoforo ela˘
+Sur la stratoj senhomaj je tiu nokta horo, taksio, revenanta de malproksima veturado, subite haltis. Sur la trotuaro ja kuŝis juna viro, ŝajne malbonfarta. La ŝoforo elaŭ
 
-utiˆ
-
-gis, iris al la kuˆsanta
+utiĝis, iris al la kuŝanta
 
 homo.
 
@@ -1613,60 +1175,46 @@ homo.
 
 “Batita! Videble tiu estis atakita kaj batita! Li estas senkonscia, sed li vivas.”
 
-La ˆsoforo rondrigardis, esperante vidi iun, kiu povus helpi. Malplaˆcis al li lasi la junulon sola surtrotuare, dum li iras telefoni al la polico. Sed la strato estis plu senhoma.
+La ŝoforo rondrigardis, esperante vidi iun, kiu povus helpi. Malplaĉis al li lasi la junulon sola surtrotuare, dum li iras telefoni al la polico. Sed la strato estis plu senhoma.
 
-Feliˆce, telefono troviˆ
+Feliĉe, telefono troviĝis ne tre malproksime. Post nelonge, la polico estis informita. Plu pasis
 
-gis ne tre malproksime. Post nelonge, la polico estis informita. Plu pasis
+kelkaj minutoj kaj jen polica aŭ
 
-kelkaj minutoj kaj jen polica a˘
+uto, kun turniĝanta lumo sur ĝi, rapidege alvenis al la loko, kie la
 
-uto, kun turniˆ
+taksiŝoforo atendis.
 
-ganta lumo sur ˆ
+Milan estis eliĝanta el sia nekonscia stato. Li sukcesis sidigi sin.
 
-gi, rapidege alvenis al la loko, kie la
+“Nenio serioza,” diris unu el la du ĵus alvenintaj policistoj, post rapida kontrolo. “Nenio ŝajnas rompita. Ili trafis vin nur supraĵe.”
 
-taksiˆsoforo atendis.
+“Supraĵe, ĉu vere?” Milan respondis. “La doloro, kiun mi sentas, ne ŝajnas al mi supraĵa. Ŝajnas,
 
-Milan estis eliˆ
+kvazaŭ
 
-ganta el sia nekonscia stato. Li sukcesis sidigi sin.
-
-“Nenio serioza,” diris unu el la du ˆus alvenintaj policistoj, post rapida kontrolo. “Nenio ˆsajnas rompita. Ili trafis vin nur supraˆe.”
-
-“Supraˆe, ˆcu vere?” Milan respondis. “La doloro, kiun mi sentas, ne ˆsajnas al mi supraˆa. ˆ
-
-Sajnas,
-
-kvaza˘
-
-u mia kapo balda˘
+u mia kapo baldaŭ
 
 u eksplodos.”
 
 
 Cu vi sentas vin kapabla rakonti, kio okazis?”
 
-“Nu, mi provis haltigi tiun teroriston, li ˆetis min teren, mi tamen tuj restariˆ
+“Nu, mi provis haltigi tiun teroriston, li ĵetis min teren, mi tamen tuj restariĝis, kuris post li,
 
-gis, kuris post li,
+sed tiam aliaj atakis min de malantaŭ
 
-sed tiam aliaj atakis min de malanta˘
+ue, mi ne vidis ilin, eĉ ne scias, kiom da ili estis. Tre rapide ili
 
-ue, mi ne vidis ilin, eˆc ne scias, kiom da ili estis. Tre rapide ili
+havigis al mi baton, ege dolorigan — eĉ se laŭ
 
-havigis al mi baton, ege dolorigan — eˆc se la˘
+u kelkaj nur supraĵan — kiu faligis min senkonscien.”
 
-u kelkaj nur supraˆan — kiu faligis min senkonscien.”
+“Teroristo, ĉu? Kiu?”
 
-“Teroristo, ˆcu? Kiu?”
+“Nu, mi ne scias la nomon, sed lia foto troviĝas ĉie en la urbo, en la tuta lando, fakte. Polico
 
-“Nu, mi ne scias la nomon, sed lia foto troviˆ
-
-gas ˆcie en la urbo, en la tuta lando, fakte. Polico
-
-serˆcas lin.”
+serĉas lin.”
 
 
 ##
@@ -1674,15 +1222,13 @@ serˆcas lin.”
 
 Cu vi estas certa? Kie vi provis haltigi lin?”
 
-“Mi eble ne estus certa, se mi nur vidus lin pasi kure, kiam li eliris el la magazeno, sed post la batoj, kiujn mi ricevis, ne plu estas dubo. Se aliaj fiuloj havus similan vizaˆ
-
-gon, estus vere plej
+“Mi eble ne estus certa, se mi nur vidus lin pasi kure, kiam li eliris el la magazeno, sed post la batoj, kiujn mi ricevis, ne plu estas dubo. Se aliaj fiuloj havus similan vizaĝon, estus vere plej
 
 mirige.”
 
 “Li eliris el magazeno, vi diris. El kiu?”
 
-“Plinov. Mi estis tie kun knabino. Kiam ni alvenis ˆce pordo, li eliris, preska˘
+“Plinov. Mi estis tie kun knabino. Kiam ni alvenis ĉe pordo, li eliris, preskaŭ
 
 u kure. Mi tuj rekonis
 
@@ -1690,148 +1236,96 @@ lin. Mi provis lin haltigi, sed ne sukcesis, kaj...”
 
 “Kun knabino? Kie estas nun tiu knabino?”
 
-“Mi ne scias. Si eble eniris la ˆciovendejon. Ni iris helpi Sekuriks-gardiston, kiu, ˆsajne, estis enˆslosita tie.”
+“Mi ne scias. Si eble eniris la ĉiovendejon. Ni iris helpi Sekuriks-gardiston, kiu, ŝajne, estis enŝlosita tie.”
 
-“Enˆslosita? Sekuriks-gardisto? Kion vi rakontas?”
+“Enŝlosita? Sekuriks-gardisto? Kion vi rakontas?”
 
-La dua policisto tre malla˘
+La dua policisto tre mallaŭ
 
 ute komunikis sian opinion en orelon de la unua:
 
-“La bato, kiu lin trafis, verˆsajne malbonigis lian kapon...”
+“La bato, kiu lin trafis, verŝajne malbonigis lian kapon...”
 
-“Nu,” reparolis la unua, “ˆcu vi kapablas stari? Jes? Bone! Ni iru al Plinov por vidi, ˆcu eblas igi la aferon pli klara, kaj eble eˆc anka˘
+“Nu,” reparolis la unua, “ĉu vi kapablas stari? Jes? Bone! Ni iru al Plinov por vidi, ĉu eblas igi la aferon pli klara, kaj eble eĉ ankaŭ
 
 u trovi vian kunulinon. Venu kun ni.”
 
 
 ##
 
-Feliˆca troviˆ
-
-gi sola en tiu vastega magazeno, Katarina promenis en ˆ
-
-gi, observante, interesiˆ
-
-gante
+Feliĉa troviĝi sola en tiu vastega magazeno, Katarina promenis en ĝi, observante, interesiĝante
 
 
 ##
 
-pri tio kaj tio ˆci, fojfoje eˆc dancante en la pasejoj, kiuj tage ˆciam plenplenis je moviˆ
+pri tio kaj tio ĉi, fojfoje eĉ dancante en la pasejoj, kiuj tage ĉiam plenplenis je moviĝantoj, sed kiuj
 
-gantoj, sed kiuj
+aspektis nekredeble larĝaj ĉi-nokte pro la senhomeco.
 
-aspektis nekredeble larˆ
+Sed jen ŝi aŭ
 
-gaj ˆci-nokte pro la senhomeco.
-
-Sed jen ˆsi a˘
-
-udis, kvaza˘
+udis, kvazaŭ
 
 u pluraj homoj envenus.
 
-“Milan! Mi forgesis pri Milan!” ˆsi ekpensis. “Certe li kaptis tiun teroriston kaj ˆ
+“Milan! Mi forgesis pri Milan!” ŝi ekpensis. “Certe li kaptis tiun teroriston kaj ĉion rakontis
 
-cion rakontis
-
-al la polico. Ili do venas por vidi la eksplodaˆon. Kaj mi eˆ
-
-c ne telefonis al Sekuriks! Tio aperos
+al la polico. Ili do venas por vidi la eksplodaĵon. Kaj mi eĉ ne telefonis al Sekuriks! Tio aperos
 
 suspekta. Mi devas telefoni tuj.”
 
-Feliˆce, ˆsi rapide trovis telefonon, kaj post kelkaj provoj sukcesis ricevi komunikiˆ
+Feliĉe, ŝi rapide trovis telefonon, kaj post kelkaj provoj sukcesis ricevi komunikiĝon kun la ekstero.
 
-gon kun la ekstero.
+“Sekuriks,” diris dormema voĉo, post kiam la longa sonorado finfine ĉesis.
 
-“Sekuriks,” diris dormema voˆco, post kiam la longa sonorado finfine ˆcesis.
-
-“Mi estas en Plinov,” Katarina diris, “mi telefonas nome de via gardisto. Li trafis teroriston, kiun la polico serˆcas, kaj...” ˆ
-
-Si rakontis la tutan aferon, kun la ˆsanˆ
-
-goj, kiujn ˆsi trovis metindaj.
+“Mi estas en Plinov,” Katarina diris, “mi telefonas nome de via gardisto. Li trafis teroriston, kiun la polico serĉas, kaj...” Ŝi rakontis la tutan aferon, kun la ŝanĝoj, kiujn ŝi trovis metindaj.
 
 “Bone, mi tuj informos la policon. Restu tie. Vi certe tuj ricevos ties viziton,” la sekuriks-ulo finis.
 
-La˘
+Laŭ
 
-u la bruoj, Katarina komprenis, ke oni serˆcas ˆsin. ˆ
+u la bruoj, Katarina komprenis, ke oni serĉas ŝin. Ŝi decidis plej diskrete reiri al la loko, kie la
 
-Si decidis plej diskrete reiri al la loko, kie la
+eksplodaĵo troviĝis, kaj tie malkaŝi sin. Ŝi nun estis sur la sepa etaĝo, kaj la homoj, kiuj envenis la
 
-eksplodaˆo troviˆ
+ĉiovendejon, aŭ
 
-gis, kaj tie malkaˆsi sin. ˆ
+udeble traserĉis etaĝon post etaĝo, komencante de malsupre. Ŝi rapide ŝtuparis ĝis la
 
-Si nun estis sur la sepa etaˆ
+kvina, kie la teroristo faris sian kaŝan laboron, kaj tie bonvenigis la policanojn, sekvatajn de Milan, kies vizaĝo montris batsignojn.
 
-go, kaj la homoj, kiuj envenis la
-
-ˆciovendejon, a˘
-
-udeble traserˆcis etaˆ
-
-gon post etaˆ
-
-go, komencante de malsupre. ˆ
-
-Si rapide ˆstuparis ˆ
-
-gis la
-
-kvina, kie la teroristo faris sian kaˆsan laboron, kaj tie bonvenigis la policanojn, sekvatajn de Milan, kies vizaˆ
-
-go montris batsignojn.
-
-“Kion vi faras ˆci tie, nokte, en ˆslosita magazeno?” suspekteme demandis unu el la policanoj.
+“Kion vi faras ĉi tie, nokte, en ŝlosita magazeno?” suspekteme demandis unu el la policanoj.
 
 
 ##
 
 “Mi atendas vin.”
 
-“Kiel vi povas atendi nin? Ni eˆc ne estis informitaj pri via ˆceesto!”
+“Kiel vi povas atendi nin? Ni eĉ ne estis informitaj pri via ĉeesto!”
 
-Precize je tiu momento ekvivis la portebla radio-aparato, elsenda kaj riceva, kiun la alia policano surhavis. La interparolo ne estis tre a˘
+Precize je tiu momento ekvivis la portebla radio-aparato, elsenda kaj riceva, kiun la alia policano surhavis. La interparolo ne estis tre aŭ
 
-udebla por la aliaj ˆceestantoj, sed tuj li klarigis:
+udebla por la aliaj ĉeestantoj, sed tuj li klarigis:
 
-“Oni petas nin veni al la kvina etaˆ
-
-go de Plinov. Tie atendas nin knabino, kiu havas ion gravan
+“Oni petas nin veni al la kvina etaĝo de Plinov. Tie atendas nin knabino, kiu havas ion gravan
 
 por diri.”
 
-“Strange, ke nur nun ni iˆ
+“Strange, ke nur nun ni iĝis informitaj,” diris la alia.
 
-gis informitaj,” diris la alia.
+“Ho, vi scias,” Katarina respondis ridete, “tiu Sekuriks-ulo ŝajnis tiel dormema, li diris, ke li sciigos al la polico, sed mi min demandis, ĉu estas saĝe fidi lin. Tamen li tiom ripetis “estas nia
 
-“Ho, vi scias,” Katarina respondis ridete, “tiu Sekuriks-ulo ˆsajnis tiel dormema, li diris, ke li sciigos al la polico, sed mi min demandis, ˆcu estas saˆ
+tasko kontakti la policon, ne faru al vi zorgojn”, ke mi ne kuraĝis mem voki vian oficejon.”
 
-ge fidi lin. Tamen li tiom ripetis “estas nia
+“Ha! Sekuriks! Kompreneble!” la policanoj pli malpli samtempe diris. “Tiuj kredas sin pli fortaj ol la vera polico kaj ĉiam volas solvi la problemojn mem, eĉ kiam ili ne kapablas... Sed diru do al ni, kial vi telefonis al Sekuriks kaj kion vi faras ĉi tie.”
 
-tasko kontakti la policon, ne faru al vi zorgojn”, ke mi ne kuraˆ
+Refoje, la raporto de Katarina ne plene prezentis la veron, sed ĝi estis kredebla, kaj ĝusta pri la
 
-gis mem voki vian oficejon.”
+detaloj, kiuj riskus enhavi gravegajn sekvojn. Kiam ŝi montris la aĵon, kiun la teroristo fiksis sub montrotablo, la policaj vizaĝoj alprenis plej seriozan esprimon. Tuj la policestro estis informita, kaj
 
-“Ha! Sekuriks! Kompreneble!” la policanoj pli malpli samtempe diris. “Tiuj kredas sin pli fortaj ol la vera polico kaj ˆciam volas solvi la problemojn mem, eˆc kiam ili ne kapablas... Sed diru do al ni, kial vi telefonis al Sekuriks kaj kion vi faras ˆci tie.”
+post neimageble mallonga daŭ
 
-Refoje, la raporto de Katarina ne plene prezentis la veron, sed ˆ
-
-gi estis kredebla, kaj ˆ
-
-gusta pri la
-
-detaloj, kiuj riskus enhavi gravegajn sekvojn. Kiam ˆsi montris la aˆon, kiun la teroristo fiksis sub montrotablo, la policaj vizaˆ
-
-goj alprenis plej seriozan esprimon. Tuj la policestro estis informita, kaj
-
-post neimageble mallonga da˘
-
-ureto alvenis fakulo pri eksplodaˆoj kaj suspektindaj objektoj.
+ureto alvenis fakulo pri eksplodaĵoj kaj suspektindaj objektoj.
 
 
 ##
@@ -1839,470 +1333,328 @@ ureto alvenis fakulo pri eksplodaˆoj kaj suspektindaj objektoj.
 
 Ci tiu estos facila,” diris al si Rikardo, enirante ne tre grandan magazenon, porsemajne fermitan
 
-“pro subita forpaso de la estro”, la˘
+“pro subita forpaso de la estro”, laŭ
 
-u skribaˆo fiksita sur la pordo.
+u skribaĵo fiksita sur la pordo.
 
-Sed apena˘
+Sed apenaŭ
 
-u li estas en ˆ
+u li estas en ĝi, jam lin ekkaptas nova timo. Ŝajnas, ke io bruas, kaj tiuj bruoj strange
 
-gi, jam lin ekkaptas nova timo. ˆ
-
-Sajnas, ke io bruas, kaj tiuj bruoj strange
-
-similas tiujn, kiujn li mem faris, kiam li estis enˆslosita. Ne ekzistas tiom da malsamaj manieroj alvoki helpon!
+similas tiujn, kiujn li mem faris, kiam li estis enŝlosita. Ne ekzistas tiom da malsamaj manieroj alvoki helpon!
 
 
-Sranko. Muroˆsranko, fakte. Jes, el ˆ
+Sranko. Muroŝranko, fakte. Jes, el ĝi la batbruoj venas. Ŝlosilo troviĝas en la ŝrankopordo. Kun
 
-gi la batbruoj venas. ˆ
+koro batanta, Rikardo malŝlosas, malfermas kaj vidas viron, kies korpo ne povas moviĝi pro tre
 
-Slosilo troviˆ
-
-gas en la ˆsrankopordo. Kun
-
-koro batanta, Rikardo malˆslosas, malfermas kaj vidas viron, kies korpo ne povas moviˆ
-
-gi pro tre
-
-serioze farita ligado: la manoj estas fiksitaj unu al la alia ˆce la dorso, kaj anka˘
+serioze farita ligado: la manoj estas fiksitaj unu al la alia ĉe la dorso, kaj ankaŭ
 
 u la malsupran parton
 
-de la kruroj oni ligis. Tuko sur la buˆso malebligas parolon, kaj, mirige, mankas al la viro pantalono.
+de la kruroj oni ligis. Tuko sur la buŝo malebligas parolon, kaj, mirige, mankas al la viro pantalono.
 
-La aero, kiu trafas la nazon de la knabo, tiel aˆce malpuras, ke lia unua movo estas forturni sin.
+La aero, kiu trafas la nazon de la knabo, tiel aĉe malpuras, ke lia unua movo estas forturni sin.
 
-Nur per tre malfacila kunpreno de la tutaj troveblaj kuraˆ
-
-go kaj volforto li sukcesas reveni al la viro
+Nur per tre malfacila kunpreno de la tutaj troveblaj kuraĝo kaj volforto li sukcesas reveni al la viro
 
 kaj liberigi lin.
 
-Kiam tiu ekparolas, lia voˆco plenas je kolero:
+Kiam tiu ekparolas, lia voĉo plenas je kolero:
 
-“Pli ol dudek kvar horojn! ˆ
+“Pli ol dudek kvar horojn! Ĉu vi povas imagi? Pli ol dudek kvar horojn mi restis en tiu lokaĉo.
 
-Cu vi povas imagi? Pli ol dudek kvar horojn mi restis en tiu lokaˆco.
-
-Sen manˆ
-
-gi, sen trinki, sen povi iri necesejen. Fi! Mi fermu la pordon. Pri la purigo ni aranˆ
-
-gos poste.
+Sen manĝi, sen trinki, sen povi iri necesejen. Fi! Mi fermu la pordon. Pri la purigo ni aranĝos poste.
 
 Iru al la fenestreto tien, bonvolu, kaj envenigu iom da pura aero. Elteni tian malpurecon mi ne plu povas. Kaj nun trinki,” li aldonas, kaj li iras preni por si grandan glason da biero.
 
 
 ##
 
-Rikardo estis tiel trafita de la neatendita trovo, ke li nur rigardegas plu, senvorte, kun la malfermita buˆso, kiun li kutime elmontras, kiam timo a˘
+Rikardo estis tiel trafita de la neatendita trovo, ke li nur rigardegas plu, senvorte, kun la malfermita buŝo, kiun li kutime elmontras, kiam timo aŭ
 
-u nekompreno forprenas de li ˆcian kapablon funkcii.
+u nekompreno forprenas de li ĉian kapablon funkcii.
 
 “Ki... ki... kio o... okazis al vi?” li fine sukcesas elparoli.
 
-“La teroristo atakis min. Tiu, kies foto malbeligas ˆciun straton de ˆci tiu urbaˆco. Mi apena˘
+“La teroristo atakis min. Tiu, kies foto malbeligas ĉiun straton de ĉi tiu urbaĉo. Mi apenaŭ
 
 u vidis
 
-lin, sed tamen sufiˆce por lin rekoni. Sed tuj mi estis senkonsciigita. Mi vekiˆ
-
-gis ligite kaj enˆslosite,
+lin, sed tamen sufiĉe por lin rekoni. Sed tuj mi estis senkonsciigita. Mi vekiĝis ligite kaj enŝlosite,
 
 sen pantalono.”
 
-“Tion mi komprenas eˆc malpli ol la ceteron. Kial diable igi vin senpantalona?”
+“Tion mi komprenas eĉ malpli ol la ceteron. Kial diable igi vin senpantalona?”
 
-“Uniformon li volis. Li prenis anka˘
+“Uniformon li volis. Li prenis ankaŭ
 
 u la jakon. Li ial bezonis mian uniformon de Sekuriks-gardisto.”
 
 
-Cu anka˘
+Cu ankaŭ
 
 u vi estas Sekuriks-ano? Nekredeble!”
 
-“Kion vi trovas nekredebla? Mi ne estas malpli ta˘
+“Kion vi trovas nekredebla? Mi ne estas malpli taŭ
 
-uga por tiu belaˆca funkcio ol vi, knabeto! A˘
+uga por tiu belaĉa funkcio ol vi, knabeto! Aŭ
 
 u
 
-ˆcu vi trovas min fi-garda, ˆcar mi lasis ilin superforti min?”
+ĉu vi trovas min fi-garda, ĉar mi lasis ilin superforti min?”
 
-“Ne, ne, mi...” komencis Rikardo, time, ˆcar tiu viro estis alta, larˆ
+“Ne, ne, mi...” komencis Rikardo, time, ĉar tiu viro estis alta, larĝa kaj dika fortegulo, kiun kolero
 
-ga kaj dika fortegulo, kiun kolero
+igis eĉ pli danĝera. Sed li ne havis la tempon fini, jam la alia interrompe parolis:
 
-igis eˆc pli danˆ
+“Ne kredu min pli fuŝa ol vin. Via nuna sinteno ne vidigas vin alte kapabla gardisto. Vi staras tie kiel ulo, kies pensilo ĉesis funkcii.”
 
-gera. Sed li ne havis la tempon fini, jam la alia interrompe parolis:
+“Mi trovas en vi nenion malbonan. Kaj mi ne dubas, ke mi estas ĉiurilate malpli kapabla ol vi.
 
-“Ne kredu min pli fuˆsa ol vin. Via nuna sinteno ne vidigas vin alte kapabla gardisto. Vi staras tie kiel ulo, kies pensilo ˆcesis funkcii.”
-
-“Mi trovas en vi nenion malbonan. Kaj mi ne dubas, ke mi estas ˆciurilate malpli kapabla ol vi.
-
-Ne. Vi min miskomprenis. Kiam mi uzis la vorton nekredebla, mi simple volis diri, ke mi ne facile komprenas, kial nia firmao lasis vin en tiu ˆsranko sen zorgi pri vi dum pli ol dudek kvar horoj.”
+Ne. Vi min miskomprenis. Kiam mi uzis la vorton nekredebla, mi simple volis diri, ke mi ne facile komprenas, kial nia firmao lasis vin en tiu ŝranko sen zorgi pri vi dum pli ol dudek kvar horoj.”
 
 
 ##
 
-“Videblas, ke vi estas novulo. Min tio ne mirigas. Sekuriks estas en tre malfacila situado. Mankas viroj, kiuj akceptas fari tiun laboron. Domˆstelistoj, fajrofarantoj kaj teroristoj pli kaj pli multas, kaj fariˆ
+“Videblas, ke vi estas novulo. Min tio ne mirigas. Sekuriks estas en tre malfacila situado. Mankas viroj, kiuj akceptas fari tiun laboron. Domŝtelistoj, fajrofarantoj kaj teroristoj pli kaj pli multas, kaj fariĝas pli kaj pli sentimaj...”
 
-gas pli kaj pli sentimaj...”
+“Sed,” Rikardo interrompis, “se vi ne faris vian tutan rondiradon, la centra oficejo tion eksciis jam frumatene. Ili sciis, kiun vojiron vi devis sekvi. Kial ili ne serĉis vin?”
 
-“Sed,” Rikardo interrompis, “se vi ne faris vian tutan rondiradon, la centra oficejo tion eksciis jam frumatene. Ili sciis, kiun vojiron vi devis sekvi. Kial ili ne serˆcis vin?”
+“Ili ne havas sufiĉe da homoj por fari la tutan laboron, kaj serĉi min ne alportas al ili monon, do estas por ili malpli grava tasko ol kontentigi la protekto-petantojn. Eble ili opiniis, ke mi ien forveturis kun mono ŝtelita dum mia rondirado. Kiu scias?”
 
-“Ili ne havas sufiˆce da homoj por fari la tutan laboron, kaj serˆci min ne alportas al ili monon, do estas por ili malpli grava tasko ol kontentigi la protekto-petantojn. Eble ili opiniis, ke mi ien forveturis kun mono ˆstelita dum mia rondirado. Kiu scias?”
+“Tamen, se ili ne havas sufiĉan personaron por serĉi malaperintan gardiston, ili povas transdoni la aferon al la polico!”
 
-“Tamen, se ili ne havas sufiˆcan personaron por serˆci malaperintan gardiston, ili povas transdoni la aferon al la polico!”
+“Polico! Knabo, sciu, ke mi siatempe anis al la polico. Mi konas tiun mondon. Kiam ili eksciis, ke mi ekspolicano malaperis, miaj ekskunuloj tute certe reagis per ĝojega ridado. Kiam ili scios, ke
 
-“Polico! Knabo, sciu, ke mi siatempe anis al la polico. Mi konas tiun mondon. Kiam ili eksciis, ke mi ekspolicano malaperis, miaj ekskunuloj tute certe reagis per ˆ
+mi estis ligita en ŝranko dum dudek kvar horoj, senpantalone, ilia ridego altiĝos ĝis neniam trafitaj
 
-gojega ridado. Kiam ili scios, ke
-
-mi estis ligita en ˆsranko dum dudek kvar horoj, senpantalone, ilia ridego altiˆ
-
-gos ˆ
-
-gis neniam trafitaj
-
-suproj, ˆ
-
-gis ili preska˘
+suproj, ĝis ili preskaŭ
 
 u mortos pro rido. Tian humuron ili havas.”
 
 “Tamen...”
 
-“Cetere, anka˘
+“Cetere, ankaŭ
 
-u al la polico mankas homoj. Ili ne sukcesas plenumi ˆciujn gravajn taskojn. kiujn
+u al la polico mankas homoj. Ili ne sukcesas plenumi ĉiujn gravajn taskojn. kiujn
 
-ili devus. Kaj vi scias pri tiu renkontiˆ
+ili devus. Kaj vi scias pri tiu renkontiĝo de ŝtatestroj, kiu okazos morgaŭ
 
-go de ˆstatestroj, kiu okazos morga˘
+u. Pro ĝi la polico petis la
 
-u. Pro ˆ
-
-gi la polico petis la
-
-helpon de Sekuriks, ˆcar ˆ
-
-gi ne havas — multe mankas ˆ
-
-gis tio — tiom da homoj, kiom ˆ
-
-gi bezonus,
+helpon de Sekuriks, ĉar ĝi ne havas — multe mankas ĝis tio — tiom da homoj, kiom ĝi bezonus,
 
 
 ##
 
-kiuj kapablas plenumi gardfunkciojn en tia riskoplena situacio. La polico komencos serˆci min, post kiam la ˆstatestroj reflugis sialanden. ˆ
+kiuj kapablas plenumi gardfunkciojn en tia riskoplena situacio. La polico komencos serĉi min, post kiam la ŝtatestroj reflugis sialanden. Ĝi ne povas ĉion fari, do ĝi komencas per la tasko, kiun ĝi
 
-Gi ne povas ˆcion fari, do ˆ
+opinias plej grava. Por mi, mi gravas pli ol ŝtatestro, sed mi dubas, ĉu multaj samopinias kun mi.”
 
-gi komencas per la tasko, kiun ˆ
+“Kaj Sekuriks pensis, ke, se vi ne malaperis ien kun mono aŭ
 
-gi
+u kun bela riĉa virino, mi certe trovos
 
-opinias plej grava. Por mi, mi gravas pli ol ˆstatestro, sed mi dubas, ˆcu multaj samopinias kun mi.”
+vin, ĉar mi faras la saman rondiradon.”
 
-“Kaj Sekuriks pensis, ke, se vi ne malaperis ien kun mono a˘
+“Prave. Vi komencas kompreni, kiel ilia kapo funkcias. Ili pensis, ke, kio ajn okazis al mi, mi verŝajne povos elteni unu tagnokton. Tamen ni ne estu tro aĉ-opiniaj pri ili. Kion ili povas fari, sen pli da gardistoj, se la polico ne povas helpi tuj?”
 
-u kun bela riˆca virino, mi certe trovos
+“Nu, jes, finfine, la nekredeblaĵo fariĝas pli kredebla. Sed ne pro tio pli plaĉa. Mi dekomence ne
 
-vin, ˆcar mi faras la saman rondiradon.”
+estis tre ema akcepti tiun ĉi laboron, kaj mi ne povas diri, ke la ĉi-noktaj okazaĵoj grandigas mian amon al ĝi. Tamen, kion mi faru nun? Mi treege malfruas en mia vojiro.”
 
-“Prave. Vi komencas kompreni, kiel ilia kapo funkcias. Ili pensis, ke, kio ajn okazis al mi, mi verˆsajne povos elteni unu tagnokton. Tamen ni ne estu tro aˆc-opiniaj pri ili. Kion ili povas fari, sen pli da gardistoj, se la polico ne povas helpi tuj?”
+“Rapidu for, kaj finu ĝin. Mi tuj raportos mem pri mi, kaj pri la fakto, ke vi min liberigis. Diru
 
-“Nu, jes, finfine, la nekredeblaˆo fariˆ
-
-gas pli kredebla. Sed ne pro tio pli plaˆca. Mi dekomence ne
-
-estis tre ema akcepti tiun ˆci laboron, kaj mi ne povas diri, ke la ˆci-noktaj okazaˆoj grandigas mian amon al ˆ
-
-gi. Tamen, kion mi faru nun? Mi treege malfruas en mia vojiro.”
-
-“Rapidu for, kaj finu ˆ
-
-gin. Mi tuj raportos mem pri mi, kaj pri la fakto, ke vi min liberigis. Diru
-
-al mi, knabo: kiel vi nomiˆ
-
-gas?”
+al mi, knabo: kiel vi nomiĝas?”
 
 
 ##
 
-En la terorista loˆ
+En la terorista loĝejo, tri viroj ĵetis al si reciproke vortaĉojn.
 
-gejo, tri viroj ˆetis al si reciproke vortaˆcojn.
-
-“Sufiˆcas!” a˘
+“Sufiĉas!” aŭ
 
 utoritatis la Unua. “Mi plu surhavos la uniformon.”
 
 “Vi jam devus esti for de longe,” la Dua malkontentis. “Mi ne komprenas viajn strangajn ideojn.
 
-Normale vestita, en veturilo, vi jam estus ekster ˆcia danˆ
-
-gero, ke polico kaptus vin...”
+Normale vestita, en veturilo, vi jam estus ekster ĉia danĝero, ke polico kaptus vin...”
 
 
 ##
 
-“Kun gardista uniformo, vi estos tuj rekonebla,” aldonis la Tria, same aˆc-voˆce.
+“Kun gardista uniformo, vi estos tuj rekonebla,” aldonis la Tria, same aĉ-voĉe.
 
 
-Guste ne. Uniformulon sur biciklo ˆciuj vidas, sed memoras neniu. Nu, mi estas la ˆcefo, kaj sufiˆcas kun tiu ˆci diskuto.
+Guste ne. Uniformulon sur biciklo ĉiuj vidas, sed memoras neniu. Nu, mi estas la ĉefo, kaj sufiĉas kun tiu ĉi diskuto.
 
-Montriˆ
+Montriĝas, ke vi ne povas kompreni, sed tio nenion ŝanĝas. Mi ne akceptas pluan diskutadon.”
 
-gas, ke vi ne povas kompreni, sed tio nenion ˆsanˆ
+“Uniformo! Ili ne povas kompreni”, li plu pensis, dum streĉa silento ekpezis en la ĉambro. Li ĉiam havis fortan amon al uniformoj. Jam kiam li estis nur dekjara, kaj lia dudekjara frato revenis hejmen soldate vestita, li sentis egan admiron, kiun ne vere ĝenis la fakto, ke tiu frato konstante
 
-gas. Mi ne akceptas pluan diskutadon.”
+parolis pri li plej malestime. Kaj kiam tiu fariĝis policisto, kiel bela li aspektis en sia uniformo! Li
 
-“Uniformo! Ili ne povas kompreni”, li plu pensis, dum streˆca silento ekpezis en la ˆcambro. Li ˆciam havis fortan amon al uniformoj. Jam kiam li estis nur dekjara, kaj lia dudekjara frato revenis hejmen soldate vestita, li sentis egan admiron, kiun ne vere ˆ
+plu alparolis la frateton de alte, kvazaŭ
 
-genis la fakto, ke tiu frato konstante
+u ĉi-lasta estis io fuŝita de la naturo, kaj tio kolerigis la knabon,
 
-parolis pri li plej malestime. Kaj kiam tiu fariˆ
+sed en la koleron kiom da admiro enmiksiĝis! Kaj kun la admiro venis dezirego foje montri al la
 
-gis policisto, kiel bela li aspektis en sia uniformo! Li
-
-plu alparolis la frateton de alte, kvaza˘
-
-u ˆci-lasta estis io fuˆsita de la naturo, kaj tio kolerigis la knabon,
-
-sed en la koleron kiom da admiro enmiksiˆ
-
-gis! Kaj kun la admiro venis dezirego foje montri al la
-
-frato sian valoron. La pliaˆ
-
-gulo trovadis plezuron en la arto, kiun li pli kaj pli perfektigis, ridindigi
+frato sian valoron. La pliaĝulo trovadis plezuron en la arto, kiun li pli kaj pli perfektigis, ridindigi
 
 la frateton, sed tio nur fortigis en la knabo la volon sekvi la vojon de la frato, por iutage povi diri:
 
-“Rigardu. Mi ne estas neniulo. Anka˘
+“Rigardu. Mi ne estas neniulo. Ankaŭ
 
 u mi havas uniformon. Kaj oni trovas min pli bona ol vin.”
 
-Sed pro iu fuˆso, kiun kapdoktoro priskribis malhoneste, la pli juna frato ne restis longe soldato.
+Sed pro iu fuŝo, kiun kapdoktoro priskribis malhoneste, la pli juna frato ne restis longe soldato.
 
-La polico malakceptis lin, ˆcar li estis iom tro malalta. En la ekzameno por fariˆ
+La polico malakceptis lin, ĉar li estis iom tro malalta. En la ekzameno por fariĝi fervoja kontrolisto
 
-gi fervoja kontrolisto
-
-li malsukcesis. La dogana servo rifuzis lin nejuste, ricevinte raporton pri lia sinteno dum la tempo soldata. Kaj tiam lian fraton policiston mortigis iu aˆculo... Nun, kiam li havas belan uniformon, kaj plenumas konstante grandfarojn, kiuj igas la mondon paroli pri li, kaj lin senti sin grava, oni ne
+li malsukcesis. La dogana servo rifuzis lin nejuste, ricevinte raporton pri lia sinteno dum la tempo soldata. Kaj tiam lian fraton policiston mortigis iu aĉulo... Nun, kiam li havas belan uniformon, kaj plenumas konstante grandfarojn, kiuj igas la mondon paroli pri li, kaj lin senti sin grava, oni ne
 
 forprenu de li la plezuron trabicikli la regionon uniforme!
 
-Estas mirinde, kiom oni povas esprimi senparole. Dum la Unua perdiˆ
+Estas mirinde, kiom oni povas esprimi senparole. Dum la Unua perdiĝis en siaj memoroj kaj
 
-gis en siaj memoroj kaj
-
-konsideroj pri uniformoj, la Dua kaj Tria rigardis sin reciproke kaj interˆsanˆ
-
-gis per la okuloj, fojfoje
+konsideroj pri uniformoj, la Dua kaj Tria rigardis sin reciproke kaj interŝanĝis per la okuloj, fojfoje
 
 helpataj de diskreta manmovo, ideojn plej interesajn.
 
-Kiam la ˆcefo videble eliˆ
+Kiam la ĉefo videble eliĝis el sia dolĉa-maldolĉa baniĝo en silenta pensado, la Dua ekparolis:
 
-gis el sia dolˆca-maldolˆca baniˆ
-
-go en silenta pensado, la Dua ekparolis:
-
-“Mi pripensadis, dum vi restis longe senparola, kaj finfine mi ˆsanˆ
-
-gis mian opinion. Aperas nun
+“Mi pripensadis, dum vi restis longe senparola, kaj finfine mi ŝanĝis mian opinion. Aperas nun
 
 al mi, ke vi pravas. Sur biciklo, kun gardista uniformo, vi estos malpli rimarkebla.”
 
-“Jes,” aldonis la Tria, “anka˘
+“Jes,” aldonis la Tria, “ankaŭ
 
 u mi nun samopinias. Krome, la fakto, ke ne tuj vi forkuris, helpos.
 
-Eˆc polico serˆcanta vin ne zorgos pri gardisto malrapide biciklanta tiel malfrue post la okazaˆoj. Nun, kiam via vizaˆ
+Eĉ polico serĉanta vin ne zorgos pri gardisto malrapide biciklanta tiel malfrue post la okazaĵoj. Nun, kiam via vizaĝo estas tute senhara, vi ne plu similas viajn fotojn. Kaj ĉar neniu povas suspekti, ke vi havas uniformon...”
 
-go estas tute senhara, vi ne plu similas viajn fotojn. Kaj ˆcar neniu povas suspekti, ke vi havas uniformon...”
-
-“Vi estas certaj, ke vi mortigis tiun ulon, kiu provis min haltigi ˆce la eliro el Plinov?”
+“Vi estas certaj, ke vi mortigis tiun ulon, kiu provis min haltigi ĉe la eliro el Plinov?”
 
 “Jes, tute certaj. Ne havu zorgojn pri tiu.”
 
-“Bone. Nu, ˆcio nun estas en ordo. Mi tuj forbiciklos. Vi konas viajn devojn pri la sekvo. Agu precize la˘
+“Bone. Nu, ĉio nun estas en ordo. Mi tuj forbiciklos. Vi konas viajn devojn pri la sekvo. Agu precize laŭ
 
-u ili. Mi fidas vin. ˆ
-
-Gis!”
+u ili. Mi fidas vin. Ĝis!”
 
 Li ne estis for de tre longe, kiam la Dua ektelefonis:
 
-“Polico, ˆcu? Mi vidis la teroriston, kies foto troviˆ
+“Polico, ĉu? Mi vidis la teroriston, kies foto troviĝas ĉie en la lando. Li surhavas gardistan
 
-gas ˆcie en la lando. Li surhavas gardistan
-
-uniformon kaj trankvile biciklas. Direkte al la maro, ˆsajnas al mi. Anta˘
+uniformon kaj trankvile biciklas. Direkte al la maro, ŝajnas al mi. Antaŭ
 
 u kelkaj minutoj li pasis
 
 
 ##
 
-preter la Centra Teatro. Atentu, li ne plu havas eˆc unu haron sur sia vizaˆ
-
-go, sed eˆc tiel li estas plene
+preter la Centra Teatro. Atentu, li ne plu havas eĉ unu haron sur sia vizaĝo, sed eĉ tiel li estas plene
 
 rekonebla.”
 
-“Bone,” diris la Tria. “Nun ni rapide transiru al la kaˆsejo, kiun li ne konas. Finfine ni estos senigitaj de tiu ulo, kiu fariˆ
-
-gis pli kaj pli danˆ
-
-gera kun siaj uniform-insisto kaj nekapablo konsideri
+“Bone,” diris la Tria. “Nun ni rapide transiru al la kaŝejo, kiun li ne konas. Finfine ni estos senigitaj de tiu ulo, kiu fariĝis pli kaj pli danĝera kun siaj uniform-insisto kaj nekapablo konsideri
 
 la realon.”
 
-Dume, en la policejo, la juna viro, kiu ˆus refermis la telefonon, deklaris sin senkomprena:
+Dume, en la policejo, la juna viro, kiu ĵus refermis la telefonon, deklaris sin senkomprena:
 
-“Imagu! Se lia informo estas ˆ
+“Imagu! Se lia informo estas ĝusta, li rajtas ricevi multegon da mono, kaj li eĉ ne diris sian
 
-gusta, li rajtas ricevi multegon da mono, kaj li eˆc ne diris sian
+nomon, aŭ
 
-nomon, a˘
-
-u de kie li telefonas. Homoj fariˆ
-
-gas strangaj, kiam ili rilatas kun la polico.”
+u de kie li telefonas. Homoj fariĝas strangaj, kiam ili rilatas kun la polico.”
 
 
 ##
 
-Rikardo turnis sin. Iu kuris post li, kaj li forte sentis la neceson esti plej singarda. Sed li tuj malstreˆciˆ
+Rikardo turnis sin. Iu kuris post li, kaj li forte sentis la neceson esti plej singarda. Sed li tuj malstreĉiĝis. Estis la fortulo, kiun li liberigis el la ŝranko.
 
-gis. Estis la fortulo, kiun li liberigis el la ˆsranko.
-
-“Tie ˆci vi jam estas! Diable! Vi rapidas!” tiu diris.
+“Tie ĉi vi jam estas! Diable! Vi rapidas!” tiu diris.
 
 “Vi rapidas ne malpli,” Rikardo rebatis. “Kio okazas? Kial vi ne iris dormi tuj?”
 
-“Se vi scius, kiom mi tion deziras! Sed ili ne lasis min. Post kiam vi foriris, mi kompreneble tuj telefonis al Sekuriks. Ili opiniis, ke vi ankora˘
+“Se vi scius, kiom mi tion deziras! Sed ili ne lasis min. Post kiam vi foriris, mi kompreneble tuj telefonis al Sekuriks. Ili opiniis, ke vi ankoraŭ
 
-u ˆceestas, kaj volis urˆ
+u ĉeestas, kaj volis urĝe paroli kun vi. Mi diris, ke
 
-ge paroli kun vi. Mi diris, ke
+mi tuj iros transdoni ilian komunikon, kio ajn ĝi estu, sed ke mi unue devas raporti, kio okazis al
 
-mi tuj iros transdoni ilian komunikon, kio ajn ˆ
-
-gi estu, sed ke mi unue devas raporti, kio okazis al
-
-mi. Estas grave, ke ili sciu, al kiaj danˆ
-
-geroj ni elmetas nin. Tio donos al ili pli sanajn ideojn pri la
+mi. Estas grave, ke ili sciu, al kiaj danĝeroj ni elmetas nin. Tio donos al ili pli sanajn ideojn pri la
 
 monvaloro de nia laboro.”
 
 
 ##
 
-“Kaj kio estas tiu informo, kiun vi devas transdoni al mi tiel urˆ
+“Kaj kio estas tiu informo, kiun vi devas transdoni al mi tiel urĝe?”
 
-ge?”
-
-“Mi ne scias, al kio ˆ
-
-gi rilatas. Estas simple, ke tuj post via rondirado vi iru al la ˆcefpolicejo, kie
+“Mi ne scias, al kio ĝi rilatas. Estas simple, ke tuj post via rondirado vi iru al la ĉefpolicejo, kie
 
 oni atendas vin.”
 
-La junulo ektremis. Malplaˆcaj pensoj pri lia laborpermeso envenis lin neforˆeteble.
+La junulo ektremis. Malplaĉaj pensoj pri lia laborpermeso envenis lin neforĵeteble.
 
 
 ##
 
-Fakte, la etoso en la ˆcefpolicejo estis tute alia, ol li atendis. Troviˆ
+Fakte, la etoso en la ĉefpolicejo estis tute alia, ol li atendis. Troviĝis tie multaj homoj. Ĉiu gazeto
 
-gis tie multaj homoj. ˆ
+ŝajne havis tie raportiston kaj fotiston. Se konsideri la voĉojn kaj la aspekton de la vizaĝoj, ĉiuj
 
-Ciu gazeto
-
-ˆsajne havis tie raportiston kaj fotiston. Se konsideri la voˆcojn kaj la aspekton de la vizaˆ
-
-goj, ˆciuj
-
-ˆceestantoj jam trinkis pli — kaj ne akvon — ol oni normale imagus ebla en tia loko.
+ĉeestantoj jam trinkis pli — kaj ne akvon — ol oni normale imagus ebla en tia loko.
 
 “Berto! Alportu plian botelon!” iu kriis, dum apudulo lia diris, direktante al Rikardo okulojn iom mis-celajn: “Je via sano, knabo, je via sano!”
 
-Iu sentis sin devigita prezenti al Rikardo la ˆcefrolulojn:
+Iu sentis sin devigita prezenti al Rikardo la ĉefrolulojn:
 
-“S-ro Ipsilón, ˆcefˆcefo de Sekuriks. S-ro Ikso, estrestro de la polico. Sinjoro Zo, ˆcefestro de Plinov, la konata magazenego.”
+“S-ro Ipsilón, ĉefĉefo de Sekuriks. S-ro Ikso, estrestro de la polico. Sinjoro Zo, ĉefestro de Plinov, la konata magazenego.”
 
-Nur tiam Rikardo rimarkis, ke anka˘
+Nur tiam Rikardo rimarkis, ke ankaŭ
 
-u Katarina kaj Milan ˆceestas. Li aliris ilin.
+u Katarina kaj Milan ĉeestas. Li aliris ilin.
 
-“Kio okazas? ˆ
+“Kio okazas? Ĉu ili perdis la kapon?”
 
-Cu ili perdis la kapon?”
-
-“Tute ne. Ili feliˆcas, kaj esprimas sian feliˆcon en iom nedigna maniero, sed ne pro tio malpli valora. Atentu. Iu ˆsajnas deziri alparoli la ˆceestantaron.”
+“Tute ne. Ili feliĉas, kaj esprimas sian feliĉon en iom nedigna maniero, sed ne pro tio malpli valora. Atentu. Iu ŝajnas deziri alparoli la ĉeestantaron.”
 
 
 ##
 
-Ruˆ
-
-gvizaˆ
-
-gulo staris, kun glaso en la mano, kaj per malprecizaj mansignoj provis estigi iom da
+Ruĝvizaĝulo staris, kun glaso en la mano, kaj per malprecizaj mansignoj provis estigi iom da
 
 silento.
 
-“Iom da atento, mi petas, geamikoj,” li diris, kaj malrapide la bruo etiˆ
+“Iom da atento, mi petas, geamikoj,” li diris, kaj malrapide la bruo etiĝis.
 
-gis.
+“Mi trinkas je la sano de tri gejunuloj, dank’al kiuj ni sukcesis kapti la plej danĝeran ulon el bando
 
-“Mi trinkas je la sano de tri gejunuloj, dank’al kiuj ni sukcesis kapti la plej danˆ
-
-geran ulon el bando
-
-de teroristoj, kiujn ni longe serˆcadis. Tiu bando, kiel vi scias, respondecas pri la morto de multaj homoj, kiuj faris nenion malbonan, sed nur malbonˆsance troviˆ
-
-gis surloke, kiam eksplodo destinita
+de teroristoj, kiujn ni longe serĉadis. Tiu bando, kiel vi scias, respondecas pri la morto de multaj homoj, kiuj faris nenion malbonan, sed nur malbonŝance troviĝis surloke, kiam eksplodo destinita
 
 teruri la popolon neatendeble okazis en strato multhoma.”
 
 “Vivu, vivu!” iu kriis.
 
-“Kiel vi anka˘
+“Kiel vi ankaŭ
 
-u scias, mono estis proponita por tiuj, kies precizaj informoj ebligos al la polico kapti unu el tiuj mortigistoj. Nu, nome de la ˆstato, kaj en mia funkcio de polica parolperanto, mi havas la grandegan plezuron transdoni al niaj tri kuraˆ
+u scias, mono estis proponita por tiuj, kies precizaj informoj ebligos al la polico kapti unu el tiuj mortigistoj. Nu, nome de la ŝtato, kaj en mia funkcio de polica parolperanto, mi havas la grandegan plezuron transdoni al niaj tri kuraĝuloj ĉekon, kiu signas la dankemon de nia tuta
 
-guloj ˆcekon, kiu signas la dankemon de nia tuta
-
-loˆ
-
-gantaro pri ilia grandfaro. Dank’al ili ni kaptis la aˆculon, kaj certe ni balda˘
+loĝantaro pri ilia grandfaro. Dank’al ili ni kaptis la aĉulon, kaj certe ni baldaŭ
 
 u kaptos la aliajn en la
 
-bando. Krome, dank’al tiuj gejunuloj ni sukcesis malebligi, ke okazu terura eksplodo en Plinov, kun neimageblaj, sed certe suferplenaj sekvoj por la personoj, kiuj troviˆ
+bando. Krome, dank’al tiuj gejunuloj ni sukcesis malebligi, ke okazu terura eksplodo en Plinov, kun neimageblaj, sed certe suferplenaj sekvoj por la personoj, kiuj troviĝos ĉi-posttagmeze je la kvara
 
-gos ˆci-posttagmeze je la kvara
+en tiu ĉiovendejo. Kaj, kompreneble, por iliaj familioj. Alproksimiĝu, geamikoj, ĉu vi deziras unu
 
-en tiu ˆciovendejo. Kaj, kompreneble, por iliaj familioj. Alproksimiˆ
+ĉekon por la tri, aŭ
 
-gu, geamikoj, ˆcu vi deziras unu
-
-ˆcekon por la tri, a˘
-
-u tri samvalorajn ˆcekojn?”
+u tri samvalorajn ĉekojn?”
 
 “Al mi...” komencis Rikardo.
 
@@ -2313,203 +1665,147 @@ u tri samvalorajn ˆcekojn?”
 
 “Nu, nu,” dubemis Milan.
 
-“Dankon, geamikoj,” la policano elparolis pli malla˘
+“Dankon, geamikoj,” la policano elparolis pli mallaŭ
 
-ute, “sed pardonu, ne estas sufiˆce da loko por
+ute, “sed pardonu, ne estas sufiĉe da loko por
 
-skribi tri nomojn, kaj tio eble estigus malfacilaˆojn ˆce la banko. Mi do faros tri ˆcekojn.” Lia voˆco rela˘
+skribi tri nomojn, kaj tio eble estigus malfacilaĵojn ĉe la banko. Mi do faros tri ĉekojn.” Lia voĉo relaŭ
 
-utiˆ
+utiĝis por diri: “Mi gratulas vin. Ni ĉiuj trinku je ilia sano.”
 
-gis por diri: “Mi gratulas vin. Ni ˆciuj trinku je ilia sano.”
-
-La glasoj malpleniˆ
-
-gis, dum manoj batis manojn por brue esprimi ˆcies ˆ
-
-gojon kaj estimon al la tri
+La glasoj malpleniĝis, dum manoj batis manojn por brue esprimi ĉies ĝojon kaj estimon al la tri
 
 gejunuloj.
 
 Alta maldikulo ekstaris.
 
-“Mi estras Plinov,” li diris. “Kaj mi volas montri mian dankemon al la Sekuriks-gardisto, kies kuraˆ
+“Mi estras Plinov,” li diris. “Kaj mi volas montri mian dankemon al la Sekuriks-gardisto, kies kuraĝo ebligis, ke ne okazu la terura mortigado preparita por ĉi tiu posttagmezo. Venu ĉi tien, junulo. Jen ĉeko por vi.”
 
-go ebligis, ke ne okazu la terura mortigado preparita por ˆci tiu posttagmezo. Venu ˆci tien, junulo. Jen ˆceko por vi.”
+“Sed...,” komencis Rikardo, al kiu ĉies okuloj estis turnitaj, dum li pensis pri sia ne speciale kuraĝa restado en la enŝlositejo.
 
-“Sed...,” komencis Rikardo, al kiu ˆcies okuloj estis turnitaj, dum li pensis pri sia ne speciale kuraˆ
-
-ga restado en la enˆslositejo.
-
-Feliˆce, Katarina tuj vidis, kion li pensas. “Iru kaj prenu, ni partigos poste,” ˆsi diris apena˘
+Feliĉe, Katarina tuj vidis, kion li pensas. “Iru kaj prenu, ni partigos poste,” ŝi diris apenaŭ
 
 u
 
-a˘
+aŭ
 
-udeble en lian orelon. Rikardo, ˆciam obeema, iris kaj prenis.
+udeble en lian orelon. Rikardo, ĉiam obeema, iris kaj prenis.
 
 Kaj jen ekparolis la direktoro de Sekuriks:
 
-“Mi estas ˆ
+“Mi estas ĝoja kaj feliĉa, ke vi estas ano de la granda Sekuriks-familio,” li solene elparolis.
 
-goja kaj feliˆca, ke vi estas ano de la granda Sekuriks-familio,” li solene elparolis.
-
-“Dank’al vi oni ˆcie en la lando parolos plej estime pri nia firmao. Anka˘
+“Dank’al vi oni ĉie en la lando parolos plej estime pri nia firmao. Ankaŭ
 
 u mi forte deziras signi per
 
-plej realeca dono la dankemon de Sekuriks al unu el ˆ
-
-giaj multaj kuraˆ
-
-guloj. Venu morga˘
+plej realeca dono la dankemon de Sekuriks al unu el ĝiaj multaj kuraĝuloj. Venu morgaŭ
 
 u al mia
 
 
 ##
 
-oficejo, knabo, kaj vi ricevos ion, kion vi neniam forgesos. Dume, mi proponas, ke ni ˆciuj trinku pli je via sano.”
+oficejo, knabo, kaj vi ricevos ion, kion vi neniam forgesos. Dume, mi proponas, ke ni ĉiuj trinku pli je via sano.”
 
-Pliafoje, trbruoj sonis tra la ˆcambro.
+Pliafoje, trbruoj sonis tra la ĉambro.
 
-“Nu, gesinjoroj,” la policestro alparolis la ˆceestantaron, “ˆsajnas al mi, ke ni multe laboris. Estas nun ege malfrue, kaj mi ne dubas, ke vi ˆciuj konsentos, se mi proponos, ke ni iru dormi. Gratulon al niaj savintoj, dankon al vi sinjoroj gravuloj, kaj bonan nokton al ˆciuj, kiom da nokto restas.”
+“Nu, gesinjoroj,” la policestro alparolis la ĉeestantaron, “ŝajnas al mi, ke ni multe laboris. Estas nun ege malfrue, kaj mi ne dubas, ke vi ĉiuj konsentos, se mi proponos, ke ni iru dormi. Gratulon al niaj savintoj, dankon al vi sinjoroj gravuloj, kaj bonan nokton al ĉiuj, kiom da nokto restas.”
 
 
-Ciuj brue disiˆ
-
-gis.
+Ciuj brue disiĝis.
 
 
 ##
 
-“Kion li donis al vi?” Katarina demandis sci-soife. “A˘
+“Kion li donis al vi?” Katarina demandis sci-soife. “Aŭ
 
-u pli ˆ
+u pli ĝuste, kiom?”
 
-guste, kiom?”
+“Neniom,” Rikardo respondis. “Li estis plej realisma. Li diris: mi ne povis aspekti nedonema antaŭ
 
-“Neniom,” Rikardo respondis. “Li estis plej realisma. Li diris: mi ne povis aspekti nedonema anta˘
-
-u la aliaj, sed nia firmao ne estas sufiˆce riˆca por grandsinjori al vi kiel la ˆstato a˘
+u la aliaj, sed nia firmao ne estas sufiĉe riĉa por grandsinjori al vi kiel la ŝtato aŭ
 
 u Plinov; mi
 
 preparis por vi paperon, kiu povos helpi al vi en la vivo.”
 
-“Paperon! Nur paperon! Kio estas sur ˆ
+“Paperon! Nur paperon! Kio estas sur ĝi?”
 
-gi?”
+“Estas skribite, ke mi estis speciale altvalora kunlaboranto de Sekuriks, ke en la kadro de miaj funkcioj mi antaŭ
 
-“Estas skribite, ke mi estis speciale altvalora kunlaboranto de Sekuriks, ke en la kadro de miaj funkcioj mi anta˘
+usavis la vivon de multegaj personoj dank’al miaj kuraĝo kaj rapida penskapablo,
 
-usavis la vivon de multegaj personoj dank’al miaj kuraˆ
-
-go kaj rapida penskapablo,
-
-kaj tiel plu kaj tiel plu. Kiel studanto pri filozofio, tio ege helpos min. Estas granda helpo por kompreni, kiel malproksime la vort-esprimoj kuˆsas rilate al la vero. Imagu! Li eˆc parolas tiuletere pri mia celtrafa, praktika aliro al la problemoj kaj pri mia sentima sinteno ˆce danˆ
-
-gero!”
+kaj tiel plu kaj tiel plu. Kiel studanto pri filozofio, tio ege helpos min. Estas granda helpo por kompreni, kiel malproksime la vort-esprimoj kuŝas rilate al la vero. Imagu! Li eĉ parolas tiuletere pri mia celtrafa, praktika aliro al la problemoj kaj pri mia sentima sinteno ĉe danĝero!”
 
 
 ##
 
-“Nu, ne gravas. La mono, kiun vi ricevis, pagos vian reveturon hejmen, kaj restos al vi ankora˘
+“Nu, ne gravas. La mono, kiun vi ricevis, pagos vian reveturon hejmen, kaj restos al vi ankoraŭ
 
 u
 
-multo. Kiel al mi kaj al Milan, cetere. Kia nekredebla bonˆsanco!”
+multo. Kiel al mi kaj al Milan, cetere. Kia nekredebla bonŝanco!”
 
-“La monon, kiun mi ricevis de Plinov, ni devas tripartigi. Estus nejuste, ke nur mi ricevu ˆ
+“La monon, kiun mi ricevis de Plinov, ni devas tripartigi. Estus nejuste, ke nur mi ricevu ĝin,
 
-gin,
+pro tio, ke mi estis la gardisto, dum Milan kaj vi montriĝis multe pli kuraĝaj...”
 
-pro tio, ke mi estis la gardisto, dum Milan kaj vi montriˆ
-
-gis multe pli kuraˆ
-
-gaj...”
-
-“Bele! Vi estas plej aminda. Dankon, Rikardo kara. Diru, kion vi volas fari nun? ˆ
-
-Cu vi tuj reiros
+“Bele! Vi estas plej aminda. Dankon, Rikardo kara. Diru, kion vi volas fari nun? Ĉu vi tuj reiros
 
 hejmen?”
 
-“Mi ne scias, mi ankora˘
+“Mi ne scias, mi ankoraŭ
 
-u ne decidis. Mi ankora˘
+u ne decidis. Mi ankoraŭ
 
 u ne kapablas akcepti la realecon de tio, kion
 
-mi travivis. Konsciiˆ
+mi travivis. Konsciiĝi, ke mi nun estas riĉeta, dum antaŭ
 
-gi, ke mi nun estas riˆceta, dum anta˘
-
-uhiera˘
+uhieraŭ
 
 u mi havis precize nenion, ne estas
 
 facile.”
 
-“Nu, mi ˆciam havas praktikan kapon. Kion vi opinias pri la ideo, ke ni kune faru longan vojaˆ
+“Nu, mi ĉiam havas praktikan kapon. Kion vi opinias pri la ideo, ke ni kune faru longan vojaĝon
 
-gon
+tra Eŭ
 
-tra E˘
+uropo kaj Ameriko? Aŭ
 
-uropo kaj Ameriko? A˘
+u ĉu vi preferas agi saĝe kaj ne tuŝi tiun monon, krom por la vojaĝo
 
-u ˆcu vi preferas agi saˆ
+vialanden, kaj teni ĝin en iu sendanĝera loko kiel banko por la okazo, se oni ree priŝtelus vin?”
 
-ge kaj ne tuˆsi tiun monon, krom por la vojaˆ
-
-go
-
-vialanden, kaj teni ˆ
-
-gin en iu sendanˆ
-
-gera loko kiel banko por la okazo, se oni ree priˆstelus vin?”
-
-“Ne, ne. Tia seriozulo mi ne estas. Mi multe preferas la vojaˆ
-
-gon kun vi. Sed ˆcu... ˆcu... ˆcu Milan
+“Ne, ne. Tia seriozulo mi ne estas. Mi multe preferas la vojaĝon kun vi. Sed ĉu... ĉu... ĉu Milan
 
 kunveturos?”
 
 
 Si ekridis.
 
-“Anka˘
+“Ankaŭ
 
-u vi reagas kiel bonkora hundo! Vi scias, ˆcu ne?, ke tiel oni kromnomas amikon Milan. Vi tute ne deziras, ke li venu, sed vi sentas vin devigita lin inviti, ˆcar li ricevis kelkajn batojn sur la kapon, dum vi trankvile sidis en sendanˆ
-
-gera loko funde de konstruaˆo. Ne. Milan estas bona knabo,
+u vi reagas kiel bonkora hundo! Vi scias, ĉu ne?, ke tiel oni kromnomas amikon Milan. Vi tute ne deziras, ke li venu, sed vi sentas vin devigita lin inviti, ĉar li ricevis kelkajn batojn sur la kapon, dum vi trankvile sidis en sendanĝera loko funde de konstruaĵo. Ne. Milan estas bona knabo,
 
 
 ##
 
-kaj saˆ
+kaj saĝa. Li provis kredigi al mi, ke mi estas la virino en lia vivo, sed mi komprenigis al li, kiom li mispensas. Mi amas vin, kaj volas esti kun vi. Al Milan mi sentas ŝaton, estimon, amikecon, sed tio estas io tute alia. La fakto, ke li ne volis iri helpi vin, dum vi troviĝis sola kun tiu terura ulo
 
-ga. Li provis kredigi al mi, ke mi estas la virino en lia vivo, sed mi komprenigis al li, kiom li mispensas. Mi amas vin, kaj volas esti kun vi. Al Milan mi sentas ˆsaton, estimon, amikecon, sed tio estas io tute alia. La fakto, ke li ne volis iri helpi vin, dum vi troviˆ
+en Plinov, montras, ke li ne povus esti taŭ
 
-gis sola kun tiu terura ulo
+uga viro por mi. Tion mi klarigis, kaj li estas sufiĉe saĝa
 
-en Plinov, montras, ke li ne povus esti ta˘
-
-uga viro por mi. Tion mi klarigis, kaj li estas sufiˆce saˆ
-
-ga
-
-por konsenti, ke estas pli bone forgesi min tuj, anta˘
+por konsenti, ke estas pli bone forgesi min tuj, antaŭ
 
 u ol esti forte korligita, ol post multaj kunaj
 
-travivaˆoj. Li estas plej bona knabo, sed ne tiajn mi povas vere ami, dum vi... vi bezonas praktikan kunulinon, decideman, kapablan ˆcion fari sukcese, unuvorte, vi bezonas min.”
+travivaĵoj. Li estas plej bona knabo, sed ne tiajn mi povas vere ami, dum vi... vi bezonas praktikan kunulinon, decideman, kapablan ĉion fari sukcese, unuvorte, vi bezonas min.”
 
-“Kaj vi bezonas min, ˆcu ne? Milan estas multe tro memstara por vi. Vi bezonas doni, helpi, servi... kaj anka˘
+“Kaj vi bezonas min, ĉu ne? Milan estas multe tro memstara por vi. Vi bezonas doni, helpi, servi... kaj ankaŭ
 
 u direkti. Jes, jes. Mi komprenas nun. Vi estas bonkora hundino.”
 
@@ -2523,76 +1819,42 @@ Kara Rikardo!
 
 Eble vi rekonas mian skribon, kaj miras ricevi leteron de mi. Nu, mi skribas por montri, ke mi konscias, ke mia instruo vere agis instrue.
 
-Mi legis pri vi, kaj eˆ
-
-c vidis vian foton en gazeto. Vi iˆ
-
-gis tutmonde konata. Sendube la
+Mi legis pri vi, kaj eĉ vidis vian foton en gazeto. Vi iĝis tutmonde konata. Sendube la
 
 fakto, ke mankis al vi scioj pri la arto gardi sin, igis vin akcepti la rolon de gardisto.
 
 
 ##
 
-Mi ˆ
+Mi ĝojas pri via belega komenco en tiu okupo. Savi la landon el terorismo en sia unua
 
-gojas pri via belega komenco en tiu okupo. Savi la landon el terorismo en sia unua
+labortago, tio estas vere rimarkinda grandfaro. Konante vin, kaj alportinte mian malgrandan helpon al tiu sukceso, mi ne povis resti silenta. Mi devis skribi al vi por esprimi mian kun-senton, kaj ankaŭ
 
-labortago, tio estas vere rimarkinda grandfaro. Konante vin, kaj alportinte mian malgrandan helpon al tiu sukceso, mi ne povis resti silenta. Mi devis skribi al vi por esprimi mian kun-senton, kaj anka˘
+u mian grandan ĝojon, ke vi ne nur nenion perdis pro mi, sed eĉ multon pli
 
-u mian grandan ˆ
-
-gojon, ke vi ne nur nenion perdis pro mi, sed eˆ
-
-c multon pli
-
-ricevis. Vi estas ege pli riˆ
-
-ca nun, ol kiam vi ekkonis min, ˆ
-
-cu ne? Gratulon! Kaj espereble vi
+ricevis. Vi estas ege pli riĉa nun, ol kiam vi ekkonis min, ĉu ne? Gratulon! Kaj espereble vi
 
 sentas iom da dankemo al mi.
 
-Se vi foje pasos en la proksimeco de ˆ
+Se vi foje pasos en la proksimeco de ĉi tiu mia loĝloko, bonvolu viziti min. Mi ne diras,
 
-ci tiu mia loˆ
+ke mi redonos al vi tion, kion mi prenis. Tio ne estus justa, ĉar ĉiu serioza instruo, kiu
 
-gloko, bonvolu viziti min. Mi ne diras,
+kondukas al reala sukceso, valoras pagon, kaj ĉi-okaze vi pagis malmulte rilate al tio, kion vi
 
-ke mi redonos al vi tion, kion mi prenis. Tio ne estus justa, ˆ
-
-car ˆ
-
-ciu serioza instruo, kiu
-
-kondukas al reala sukceso, valoras pagon, kaj ˆ
-
-ci-okaze vi pagis malmulte rilate al tio, kion vi
-
-ricevis. Sed mi plezurus revidi vin, kaj a˘
+ricevis. Sed mi plezurus revidi vin, kaj aŭ
 
 udi de vi la rakonton de viaj tiunoktaj aventuroj.
 
-Eble mia espero revidi vin estas nerealisma. Se jes, mi tion beda˘
+Eble mia espero revidi vin estas nerealisma. Se jes, mi tion bedaŭ
 
-uros. Eble eˆ
+uros. Eble eĉ, nun kiam
 
-c, nun kiam
+vi havas miajn familian nomon kaj adreson, vi tuj iros porti ĉi tiun leteron al la polico, al
 
-vi havas miajn familian nomon kaj adreson, vi tuj iros porti ˆ
+kiu vi certe raportis pri la ŝtelo. Mi prenas tiun riskon sur min, ĉar mi sentas al vi fortan
 
-ci tiun leteron al la polico, al
-
-kiu vi certe raportis pri la ˆ
-
-stelo. Mi prenas tiun riskon sur min, ˆ
-
-car mi sentas al vi fortan
-
-amikiˆ
-
-gemon.
+amikiĝemon.
 
 Mi esperas, ke vi fartas bone, kaj deziras al vi
 
@@ -2601,6 +1863,4 @@ cion bonan,
 
 via,
 
-Janˆ
-
-cjo
+Janĉjo

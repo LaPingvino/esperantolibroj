@@ -115,11 +115,11 @@ malbono. 10 Kaj rivero eliras el Eden, por akvoprovizi la ĝardenon,
 
 kaj de tie ĝi dividiĝas kaj fariĝas kvar ĉefpartoj. 11 La nomo de unu
 
-estas Piŝon; ĝi estas tiu, kiu ĉirkaŭas la tutan landon ˘avila, kie estas la oro. 12 Kaj la oro de tiu lando estas bona; tie troviĝas bedelio kaj la ŝtono onikso. 13 Kaj la nomo de la dua rivero estas Gi˛on; ĝi
+estas Piŝon; ĝi estas tiu, kiu ĉirkaŭas la tutan landon Ĥavila, kie estas la oro. 12 Kaj la oro de tiu lando estas bona; tie troviĝas bedelio kaj la ŝtono onikso. 13 Kaj la nomo de la dua rivero estas Giĥon; ĝi
 
 estas tiu, kiu ĉirkaŭas la tutan landon Etiopujo. 14 Kaj la nomo de
 
-la tria rivero estas ˘idekel; ĝi estas tiu, kiu fluas antaŭ Asirio. Kaj la kvara rivero estas Eŭfrato. 15 Kaj Dio la Eternulo prenis la homon
+la tria rivero estas Ĥidekel; ĝi estas tiu, kiu fluas antaŭ Asirio. Kaj la kvara rivero estas Eŭfrato. 15 Kaj Dio la Eternulo prenis la homon
 
 kaj enloĝigis lin en la ĝardeno Edena, por ke li prilaboradu ĝin kaj
 
@@ -250,11 +250,11 @@ mortigu lin iu, kiu lin renkontos.
 
 16 Kaj Kain foriris de antaŭ la Eternulo, kaj loĝiĝis en la lando
 
-Nod, oriente de Eden. 17 Kaj Kain ekkonis sian edzinon, kaj ŝi gravediĝis, kaj ŝi naskis ˘ano˛on. Kaj li konstruis urbon, kaj li donis al
+Nod, oriente de Eden. 17 Kaj Kain ekkonis sian edzinon, kaj ŝi gravediĝis, kaj ŝi naskis Ĥanoĥon. Kaj li konstruis urbon, kaj li donis al
 
-la urbo nomon laŭ la nomo de sia filo: ˘ano˛. 18 Kaj al ˘ano˛ naskiĝis Irad, kaj al Irad naskiĝis Me˛ujael, kaj al Me˛ujael naskiĝis
+la urbo nomon laŭ la nomo de sia filo: Ĥanoĥ. 18 Kaj al Ĥanoĥ naskiĝis Irad, kaj al Irad naskiĝis Meĥujael, kaj al Meĥujael naskiĝis
 
-Metuŝael, kaj al Metuŝael naskiĝis Leme˛. 19 Kaj Leme˛ prenis al si
+Metuŝael, kaj al Metuŝael naskiĝis Lemeĥ. 19 Kaj Lemeĥ prenis al si
 
 du edzinojn: unu havis la nomon Ada, kaj la dua havis la nomon
 
@@ -262,11 +262,11 @@ Cila. 20 Kaj Ada naskis Jabalon; li estis la patro de tiuj, kiuj loĝas en tendo
 
 estis la patro de ĉiuj, kiuj ludas harpon kaj fluton. 22 Cila ankaŭ naskis Tubal-Kainon, forĝanton de diversaj majstraĵoj el kupro kaj
 
-fero. Kaj la fratino de Tubal-Kain estis Naama. 23 Kaj Leme˛ diris al
+fero. Kaj la fratino de Tubal-Kain estis Naama. 23 Kaj Lemeĥ diris al
 
 siaj edzinoj Ada kaj Cila:
 
-Aŭskultu mian voĉon, edzinoj de Leme˛,
+Aŭskultu mian voĉon, edzinoj de Lemeĥ,
 
 Atentu mian parolon!
 
@@ -277,7 +277,7 @@ Kaj junulon por tubero al mi;
 
 24 Se sepoble estos venĝite por Kain,
 
-Por Lemeęstos sepdek-sepoble.
+Por Lemeĥstos sepdek-sepoble.
 
 25 Kaj denove Adam ekkonis sian edzinon, kaj ŝi naskis filon, kaj
 
@@ -317,37 +317,37 @@ Kenan vivis, post kiam naskiĝis al li Mahalalel, okcent kvardek jarojn, kaj nas
 
 jarojn, kaj naskiĝis al li filoj kaj filinoj. 17 Kaj la tuta vivo de Mahalalel estis okcent naŭdek kvin jaroj, kaj li mortis.
 
-18 Kaj Jared vivis cent sesdek du jarojn, kaj naskiĝis al li ˘ano˛.
+18 Kaj Jared vivis cent sesdek du jarojn, kaj naskiĝis al li Ĥanoĥ.
 
-19 Kaj Jared vivis, post kiam naskiĝis al li ˘ano˛, okcent jarojn, kaj
+19 Kaj Jared vivis, post kiam naskiĝis al li Ĥanoĥ, okcent jarojn, kaj
 
 naskiĝis al li filoj kaj filinoj. 20 Kaj la tuta vivo de Jared estis naŭcent sesdek du jaroj, kaj li mortis.
 
-21 Kaj ˘ano˛ vivis sesdek kvin jarojn, kaj naskiĝis al li Metuŝela˛. 22 Kaj ˘ano˛ iradis kun Dio, post kiam naskiĝis al li Metuŝela˛,
+21 Kaj Ĥanoĥ vivis sesdek kvin jarojn, kaj naskiĝis al li Metuŝelaĥ. 22 Kaj Ĥanoĥ iradis kun Dio, post kiam naskiĝis al li Metuŝelaĥ,
 
 tricent jarojn, kaj naskiĝis al li filoj kaj filinoj. 23 Kaj la tuta vivo de
 
-˘anoęstis tricent sesdek kvin jaroj. 24 Kaj ˘ano˛ iradis kun Dio;
+Ĥanoĥstis tricent sesdek kvin jaroj. 24 Kaj Ĥanoĥ iradis kun Dio;
 
 kaj li malaperis, ĉar Dio lin prenis.
 
-25 Kaj Metuŝela˛ vivis cent okdek sep jarojn, kaj naskiĝis al li Leme˛. 26 Kaj Metuŝela˛ vivis, post kiam naskiĝis al li Leme˛, sepcent
+25 Kaj Metuŝelaĥ vivis cent okdek sep jarojn, kaj naskiĝis al li Lemeĥ. 26 Kaj Metuŝelaĥ vivis, post kiam naskiĝis al li Lemeĥ, sepcent
 
-okdek du jarojn, kaj naskiĝis al li filoj kaj filinoj. 27 Kaj la tuta vivo de Metuŝelaęstis naŭcent sesdek naŭ jaroj, kaj li mortis.
+okdek du jarojn, kaj naskiĝis al li filoj kaj filinoj. 27 Kaj la tuta vivo de Metuŝelaĥstis naŭcent sesdek naŭ jaroj, kaj li mortis.
 
-28 Kaj Leme˛ vivis cent okdek du jarojn, kaj naskiĝis al li filo.
+28 Kaj Lemeĥ vivis cent okdek du jarojn, kaj naskiĝis al li filo.
 
 Kaj li donis al li la nomon Noa, dirante: ĉi tiu konsolos nin en niaj
 
 faroj kaj en la laboroj de niaj manoj sur la tero, kiun la Eternulo
 
-malbenis. 30 Kaj Leme˛ vivis, post kiam naskiĝis al li Noa, kvincent
+malbenis. 30 Kaj Lemeĥ vivis, post kiam naskiĝis al li Noa, kvincent
 
-naŭdek kvin jarojn, kaj naskiĝis al li filoj kaj filinoj. 31 Kaj la tuta vivo de Lemeęstis sepcent sepdek sep jaroj, kaj li mortis.
+naŭdek kvin jarojn, kaj naskiĝis al li filoj kaj filinoj. 31 Kaj la tuta vivo de Lemeĥstis sepcent sepdek sep jaroj, kaj li mortis.
 
 32 Kaj Noa havis la aĝon de kvincent jaroj, kaj al Noa naskiĝis
 
-ŝem, ˘am, kaj Jafet.
+ŝem, Ĥam, kaj Jafet.
 
 
 ĉapitro
@@ -368,7 +368,7 @@ la okuloj de la Eternulo.
 
 9 Jen estas la historio de Noa: Noa estis homo virta kaj senmakula en sia generacio; kun Dio Noa iradis. 10 Kaj naskiĝis al Noa tri
 
-filoj: ŝem, ˘am, kaj Jafet. 11 Kaj la tero malvirtiĝis antaŭ Dio, kaj la tero pleniĝis de maljustaĵoj. 12 Kaj Dio vidis la teron, ke ĝi malvirtiĝis, ĉar ĉiu karno malvirtigis sian vojon sur la tero.
+filoj: ŝem, Ĥam, kaj Jafet. 11 Kaj la tero malvirtiĝis antaŭ Dio, kaj la tero pleniĝis de maljustaĵoj. 12 Kaj Dio vidis la teron, ke ĝi malvirtiĝis, ĉar ĉiu karno malvirtigis sian vojon sur la tero.
 
 13 Kaj Dio diris al Noa: La fino de ĉiu karno venis antaŭ Min, ĉar
 
@@ -411,7 +411,7 @@ aperturoj de la ĉielo malfermiĝis. 12 Kaj estis pluvo sur la tero dum
 
 kvardek tagoj kaj kvardek noktoj. 13 uste en tiu tago eniris en la
 
-arkeon Noa, kaj ŝem kaj ˘am kaj Jafet, la filoj de Noa, kaj la edzino de Noa, kaj la tri edzinoj de liaj filoj kune kun ili; 14 ili, kaj ĉiuj bestoj laŭ siaj specoj, kaj ĉiuj brutoj laŭ siaj specoj, kaj ĉiuj rampaĵoj, kiuj rampas sur la tero, laŭ siaj specoj, kaj ĉiuj flugaĵoj laŭ siaj specoj, ĉiuj birdoj, ĉiuj flugilhavantoj. 15 Kaj eniris al Noa en la arkeon po du el ĉiu karno, kiu havas en si spiriton de vivo. 16 Kaj la venintoj, virbesto kaj ino el ĉiu karno, eniris, kiel ordonis al ili Dio; kaj la Eternulo fermis post ili. 17 Kaj estis diluvo dum kvardek tagoj sur
+arkeon Noa, kaj ŝem kaj Ĥam kaj Jafet, la filoj de Noa, kaj la edzino de Noa, kaj la tri edzinoj de liaj filoj kune kun ili; 14 ili, kaj ĉiuj bestoj laŭ siaj specoj, kaj ĉiuj brutoj laŭ siaj specoj, kaj ĉiuj rampaĵoj, kiuj rampas sur la tero, laŭ siaj specoj, kaj ĉiuj flugaĵoj laŭ siaj specoj, ĉiuj birdoj, ĉiuj flugilhavantoj. 15 Kaj eniris al Noa en la arkeon po du el ĉiu karno, kiu havas en si spiriton de vivo. 16 Kaj la venintoj, virbesto kaj ino el ĉiu karno, eniris, kiel ordonis al ili Dio; kaj la Eternulo fermis post ili. 17 Kaj estis diluvo dum kvardek tagoj sur
 
 la tero; kaj multiĝis la akvo kaj levis la arkeon, kaj ĝi estis alte super la tero. 18 Kaj la akvo fortiĝis sur la tero, kaj la arkeo naĝis sur la supraĵo de la akvo. 19 Kaj la akvo treege fortiĝis kaj tre multiĝis
 
@@ -503,11 +503,11 @@ vi kaj ĉiu viva ekzistaĵo el ĉiu karno, kaj la akvo ne fariĝos plu diluvo, p
 
 ekzistaĵo el ĉiu karno, kiu estas sur la tero. 17 Kaj Dio diris al Noa: ĉi tio estas la signo de la interligo, kiun Mi starigis inter Mi kaj ĉiu karno, kiu estas sur la tero.
 
-18 Kaj la filoj de Noa, kiuj eliris el la arkeo, estis: ŝem, ˘am, kaj
+18 Kaj la filoj de Noa, kiuj eliris el la arkeo, estis: ŝem, Ĥam, kaj
 
-Jafet; kaj ˘am estis la patro de Kanaan. 19 Tio estis la tri filoj de Noa; kaj de ili diskreskis la tuta loĝantaro de la tero.
+Jafet; kaj Ĥam estis la patro de Kanaan. 19 Tio estis la tri filoj de Noa; kaj de ili diskreskis la tuta loĝantaro de la tero.
 
-20 Kaj Noa komencis terkultivan laboron kaj plantis vinberĝardenon. 21 Kaj li trinkis el la vino kaj ebriiĝis, kaj nudiĝis en sia ten-do. 22 Kaj ˘am, la patro de Kanaan, vidis la nudecon de sia patro,
+20 Kaj Noa komencis terkultivan laboron kaj plantis vinberĝardenon. 21 Kaj li trinkis el la vino kaj ebriiĝis, kaj nudiĝis en sia ten-do. 22 Kaj Ĥam, la patro de Kanaan, vidis la nudecon de sia patro,
 
 kaj li diris tion al siaj du fratoj ekstere. 23 Kaj ŝem kaj Jafet prenis la veston kaj metis ĝin sur siajn ŝultrojn, kaj iris dorsdirekte kaj kovris la nudecon de sia patro; kaj iliaj vizaĝoj estis turnitaj malantaŭen, kaj la nudecon de sia patro ili ne vidis. 24 Kaj Noa vekiĝis de
 
@@ -536,47 +536,45 @@ vivo de Noa estis naŭcent kvindek jaroj, kaj li mortis.
 
 ĉapitro
 
-1 Jen estas la generaciaro de la filoj de Noa: ŝem, ˘am, kaj Jafet. Kaj naskiĝis al ili filoj post la diluvo.
+1 Jen estas la generaciaro de la filoj de Noa: ŝem, Ĥam, kaj Jafet. Kaj naskiĝis al ili filoj post la diluvo.
 
-2 La filoj de Jafet: Gomer kaj Magog kaj Madaj kaj Javan kaj Tubal kaj Meŝe˛ kaj Tiras. 3 Kaj la filoj de Gomer: Aŝkenaz kaj Rifat kaj Togarma. 4 Kaj la filoj de Javan: Eliŝa kaj Tarŝiŝ, Kitim kaj Dodanim.
+2 La filoj de Jafet: Gomer kaj Magog kaj Madaj kaj Javan kaj Tubal kaj Meŝeĥ kaj Tiras. 3 Kaj la filoj de Gomer: Aŝkenaz kaj Rifat kaj Togarma. 4 Kaj la filoj de Javan: Eliŝa kaj Tarŝiŝ, Kitim kaj Dodanim.
 
 5 De ĉi tiuj dissemiĝis la insuloj da popoloj en siaj landoj, ĉiu laŭ sia lingvo, laŭ siaj gentoj kaj nacioj.
 
-6 Kaj la filoj de ˘am: Kuŝ kaj Micraim kaj Put kaj Kanaan. 7 Kaj
+6 Kaj la filoj de Ĥam: Kuŝ kaj Micraim kaj Put kaj Kanaan. 7 Kaj
 
-la filoj de Kuŝ: Seba kaj ˘avila kaj Sabta kaj Raama kaj Sabteą; kaj
+la filoj de Kuŝ: Seba kaj Ĥavila kaj Sabta kaj Raama kaj Sabteĥ; kaj
 
 la filoj de Raama; ŝeba kaj Dedan. 8 Kaj Kuŝ naskigis Nimrodon, kiu
 
 komencis esti potenca sur la tero. 9 Li estis potenca ĉasisto antaŭ la
 
-Eternulo; tial oni diras: Kiel Nimrod, potenca ĉasisto antaŭ la Eternulo. 10 Kaj la komenco de lia regno estis Babel kaj Ere˛ kaj Akad
+Eternulo; tial oni diras: Kiel Nimrod, potenca ĉasisto antaŭ la Eternulo. 10 Kaj la komenco de lia regno estis Babel kaj Ereĥ kaj Akad
 
-kaj Kalne en la lando ŝinar. 11 El ĉi tiu lando li eliris en Asirion kaj konstruis la urbojn Nineve kaj Re˛obot kaj Kala˛, 12 kaj Resen inter Nineve kaj Kala˛ (ĝi estis la granda urbo). 13 Kaj Micraim naskigis la Ludidojn kaj la Anamidojn kaj la Lehabidojn kaj la Naftu˛idojn 14 kaj la Patrusidojn kaj la Kaslu˛idojn (de kiuj devenis la Filiŝtoj) kaj la Kaftoridojn.
+kaj Kalne en la lando ŝinar. 11 El ĉi tiu lando li eliris en Asirion kaj konstruis la urbojn Nineve kaj Reĥobot kaj Kalaĥ, 12 kaj Resen inter Nineve kaj Kalaĥ (ĝi estis la granda urbo). 13 Kaj Micraim naskigis la Ludidojn kaj la Anamidojn kaj la Lehabidojn kaj la Naftuĥidojn 14 kaj la Patrusidojn kaj la Kasluĥidojn (de kiuj devenis la Filiŝtoj) kaj la Kaftoridojn.
 
-15 Kaj de Kanaan naskiĝis Cidon, lia unuenaskito, kaj ˘et, 16 kaj
+15 Kaj de Kanaan naskiĝis Cidon, lia unuenaskito, kaj Ĥet, 16 kaj
 
-la Jebusidoj kaj la Amoridoj kaj la Girgaŝidoj 17 kaj la ˘ividoj kaj la Arkidoj kaj la Sinidoj 18 kaj la Arvadidoj kaj la Cemaridoj kaj la ˘a-matidoj; kaj poste la gentoj Kanaanaj disiĝis. 19 Kaj la limoj de la
+la Jebusidoj kaj la Amoridoj kaj la Girgaŝidoj 17 kaj la Ĥividoj kaj la Arkidoj kaj la Sinidoj 18 kaj la Arvadidoj kaj la Cemaridoj kaj la Ĥa-matidoj; kaj poste la gentoj Kanaanaj disiĝis. 19 Kaj la limoj de la
 
-Kanaanidoj estis de Cidon ĝis Gerar kaj Gaza, ĝis Sodom kaj Gomora, Adma kaj Ceboim ĝis Laŝa. 20 Tio estas la filoj de ˘am laŭ siaj
+Kanaanidoj estis de Cidon ĝis Gerar kaj Gaza, ĝis Sodom kaj Gomora, Adma kaj Ceboim ĝis Laŝa. 20 Tio estas la filoj de Ĥam laŭ siaj
 
 gentoj kaj lingvoj, en siaj landoj kaj nacioj.
 
 21 Naskiĝis infanoj ankoraŭ al ŝem, la patro de ĉiuj Eberidoj, pli
 
-maljuna frato de Jafet. 22 La filoj de ŝem: Elam kaj Aŝur kaj Arpa˛-
+maljuna frato de Jafet. 22 La filoj de ŝem: Elam kaj Aŝur kaj Arpaĥŝad kaj Lud kaj Aram. 23 Kaj la filoj de Aram: Uc kaj Ĥul kaj Geter
 
-ŝad kaj Lud kaj Aram. 23 Kaj la filoj de Aram: Uc kaj ˘ul kaj Geter
-
-kaj Maŝ. 24 Kaj al Arpa˛ŝad naskiĝis ŝela˛, kaj al ŝela˛ naskiĝis
+kaj Maŝ. 24 Kaj al Arpaĥŝad naskiĝis ŝelaĥ, kaj al ŝelaĥ naskiĝis
 
 Eber. 25 Kaj al Eber naskiĝis du filoj: la nomo de unu estis Peleg, ĉar dum lia vivo dividiĝis la tero; kaj la nomo de lia frato estis Joktan.
 
-26 Kaj al Joktan naskiĝis Almodad kaj ŝelef kaj ˘acarmavet kaj Jera˛
+26 Kaj al Joktan naskiĝis Almodad kaj ŝelef kaj Ĥacarmavet kaj Jeraĥ
 
 27 kaj Hadoram kaj Uzal kaj Dikla 28 kaj Obal kaj Abimael kaj ŝeba
 
-29 kaj Ofir kaj ˘avila kaj Jobab. ĉiuj ĉi tiuj estis filoj de Joktan. 30 Kaj ilia loĝloko estis de Meŝa ĝis Sefar, la orienta monto. 31 Tio estas la filoj de ŝem laŭ siaj gentoj kaj lingvoj, en siaj landoj, laŭ siaj nacioj.
+29 kaj Ofir kaj Ĥavila kaj Jobab. ĉiuj ĉi tiuj estis filoj de Joktan. 30 Kaj ilia loĝloko estis de Meŝa ĝis Sefar, la orienta monto. 31 Tio estas la filoj de ŝem laŭ siaj gentoj kaj lingvoj, en siaj landoj, laŭ siaj nacioj.
 
 32 Tio estas la gentoj de la filoj de Noa, laŭ siaj generacioj, en siaj nacioj; kaj de ili disiĝis la popoloj sur la tero post la diluvo.
 
@@ -599,17 +597,17 @@ Eternulo konfuzis la lingvon de la tuta tero kaj de tie la Eternulo
 
 disigis ilin sur la supraĵon de la tuta tero.
 
-10 Jen estas la generaciaro de ŝem: ŝem havis la aĝon de cent jaroj, kaj naskiĝis al li Arpa˛ŝad, du jarojn post la diluvo. 11 Kaj ŝem
+10 Jen estas la generaciaro de ŝem: ŝem havis la aĝon de cent jaroj, kaj naskiĝis al li Arpaĥŝad, du jarojn post la diluvo. 11 Kaj ŝem
 
-vivis post la naskiĝo de Arpa˛ŝad kvincent jarojn, kaj naskiĝis al li
+vivis post la naskiĝo de Arpaĥŝad kvincent jarojn, kaj naskiĝis al li
 
 filoj kaj filinoj.
 
-12 Kaj Arpa˛ŝad vivis tridek kvin jarojn, kaj naskiĝis al li ŝela˛.
+12 Kaj Arpaĥŝad vivis tridek kvin jarojn, kaj naskiĝis al li ŝelaĥ.
 
-13 Kaj Arpa˛ŝad vivis post la naskiĝo de ŝela˛ kvarcent tri jarojn, kaj naskiĝis al li filoj kaj filinoj.
+13 Kaj Arpaĥŝad vivis post la naskiĝo de ŝelaĥ kvarcent tri jarojn, kaj naskiĝis al li filoj kaj filinoj.
 
-14 Kaj ŝela˛ vivis tridek jarojn, kaj naskiĝis al li Eber. 15 Kaj ŝela˛
+14 Kaj ŝelaĥ vivis tridek jarojn, kaj naskiĝis al li Eber. 15 Kaj ŝelaĥ
 
 vivis post la naskiĝo de Eber kvarcent tri jarojn, kaj naskiĝis al li filoj kaj filinoj.
 
@@ -625,36 +623,36 @@ vivis post la naskiĝo de Reu ducent naŭ jarojn, kaj naskiĝis al li filoj kaj 
 
 filoj kaj filinoj.
 
-22 Kaj Serug vivis tridek jarojn, kaj naskiĝis al li Na˛or. 23 Kaj Serug vivis post la naskiĝo de Na˛or ducent jarojn, kaj naskiĝis al li
+22 Kaj Serug vivis tridek jarojn, kaj naskiĝis al li Naĥor. 23 Kaj Serug vivis post la naskiĝo de Naĥor ducent jarojn, kaj naskiĝis al li
 
 filoj kaj filinoj.
 
-24 Kaj Na˛or vivis dudek naŭ jarojn, kaj naskiĝis al li Tera˛. 25 Kaj
+24 Kaj Naĥor vivis dudek naŭ jarojn, kaj naskiĝis al li Teraĥ. 25 Kaj
 
-Na˛or vivis post la naskiĝo de Tera˛ cent dek naŭ jarojn, kaj naskiĝis al li filoj kaj filinoj.
+Naĥor vivis post la naskiĝo de Teraĥ cent dek naŭ jarojn, kaj naskiĝis al li filoj kaj filinoj.
 
 
-26 Kaj Tera˛ vivis sepdek jarojn, kaj naskiĝis al li Abram, Na˛or,
+26 Kaj Teraĥ vivis sepdek jarojn, kaj naskiĝis al li Abram, Naĥor,
 
 kaj Haran.
 
-27 Kaj jen estas la generaciaro de Tera˛: al Tera˛ naskiĝis Abram,
+27 Kaj jen estas la generaciaro de Teraĥ: al Teraĥ naskiĝis Abram,
 
-Na˛or, kaj Haran; kaj al Haran naskiĝis Lot. 28 Kaj Haran mortis
+Naĥor, kaj Haran; kaj al Haran naskiĝis Lot. 28 Kaj Haran mortis
 
-antaŭ sia patro Teraęn sia lando de naskiĝo, en Ur la ˘aldea.
+antaŭ sia patro Teraĥn sia lando de naskiĝo, en Ur la Ĥaldea.
 
-Kaj Abram kaj Na˛or prenis al si edzinojn; la nomo de la edzino de
+Kaj Abram kaj Naĥor prenis al si edzinojn; la nomo de la edzino de
 
-Abram estis Saraj, kaj la nomo de la edzino de Na˛or estis Milka,
+Abram estis Saraj, kaj la nomo de la edzino de Naĥor estis Milka,
 
 filino de Haran, kiu estis la patro de Milka kaj la patro de Jiska.
 
-Kaj Saraj estis senfrukta kaj ne havis infanon. 31 Kaj Tera˛ prenis
+Kaj Saraj estis senfrukta kaj ne havis infanon. 31 Kaj Teraĥ prenis
 
-sian filon Abram kaj sian nepon Lot, filo de Haran, kaj sian bofilinon Saraj, edzino de lia filo Abram; kaj ili eliris kune el Ur la ˘aldea, por iri en la landon Kanaanan; kaj ili venis ĝis ˘aran kaj enloĝiĝis tie. 32 Kaj Teraątingis la aĝon de ducent kvin jaroj, kaj Tera˛
+sian filon Abram kaj sian nepon Lot, filo de Haran, kaj sian bofilinon Saraj, edzino de lia filo Abram; kaj ili eliris kune el Ur la Ĥaldea, por iri en la landon Kanaanan; kaj ili venis ĝis Ĥaran kaj enloĝiĝis tie. 32 Kaj Teraĥtingis la aĝon de ducent kvin jaroj, kaj Teraĥ
 
-mortis en ˘aran.
+mortis en Ĥaran.
 
 ĉapitro
 
@@ -668,11 +666,11 @@ viajn malbenantojn Mi malbenos, kaj beniĝos per vi ĉiuj gentoj de
 
 la tero. 4 Kaj Abram iris, kiel la Eternulo diris al li, kaj kun li iris Lot.
 
-Kaj Abram havis la aĝon de sepdek kvin jaroj, kiam li eliris el ˘aran.
+Kaj Abram havis la aĝon de sepdek kvin jaroj, kiam li eliris el Ĥaran.
 
 5 Kaj Abram prenis sian edzinon Saraj kaj sian nevon Lot, kaj ilian
 
-tutan havon, kiun ili akiris, kaj la homojn, kiujn ili akiris en ˘aran; kaj ili eliris, por iri al la lando Kanaana; kaj ili venis en la landon Kanaanan. 6 Kaj Abram trapasis la landon ĝis la loko ŝeęm, ĝis la
+tutan havon, kiun ili akiris, kaj la homojn, kiujn ili akiris en Ĥaran; kaj ili eliris, por iri al la lando Kanaana; kaj ili venis en la landon Kanaanan. 6 Kaj Abram trapasis la landon ĝis la loko ŝeĥm, ĝis la
 
 kverko More; kaj la Kanaanidoj tiam loĝis en la lando. 7 Kaj la Eternulo aperis al Abram, kaj diris: Al via idaro Mi donos ĉi tiun teron.
 
@@ -739,14 +737,14 @@ Abram, post kiam Lot apartiĝis de li: Levu viajn okulojn, kaj rigardu de la lok
 
 okcidenten; 15 ĉar la tutan teron, kiun vi vidas, Mi donos al vi kaj al via idaro por eterne. 16 Kaj Mi faros vian idaron kiel polvo de la tero; se iu povos kalkuli la polvon de la tero, li kalkulos ankaŭ vian idaron. 17 Leviĝu, trairu la landon laŭlonge kaj laŭlarĝe, ĉar al vi Mi ĝin donos. 18 Kaj Abram forprenis sian tendon, kaj iris kaj ekloĝis en la
 
-arbareto Mamre, kiu estas en ˘ebron; kaj li konstruis tie altaron al
+arbareto Mamre, kiu estas en Ĥebron; kaj li konstruis tie altaron al
 
 la Eternulo.
 
 
 ĉapitro
 
-1 Kaj estis en la tempo de Amrafel, reĝo de ŝinar, Arjo˛, reĝo de
+1 Kaj estis en la tempo de Amrafel, reĝo de ŝinar, Arjoĥ, reĝo de
 
 Elasar, Kedorlaomer, reĝo de Elam, kaj Tidal, reĝo de Gojim; 2 ili
 
@@ -756,11 +754,11 @@ de Bela, kiu estas Coar. 3 ĉiuj ĉi tiuj kunvenis en la valo Sidim, kiu
 
 nun estas la Sala Maro. 4 Dek du jarojn ili servis al Kedorlaomer, kaj
 
-en la dek-tria ili ribeliĝis. 5 Kaj en la dek-kvara jaro venis Kedorlaomer, kaj la reĝoj, kiuj estis kun li, kaj ili venkobatis la Rafaidojn en Aŝterot-Karnaim, kaj la Zuzidojn en Ham, kaj la Emidojn en ŝave-Kirjataim, 6 kaj la ˘oridojn sur ilia monto Seir ĝis El-Paran, kiu estas ĉe la dezerto. 7 Kaj ili reiris kaj venis al En-Miŝpat, kiu estas Kadeŝ, kaj venkobatis la tutan kampon de la Amalekidoj, kaj ankaŭ la
+en la dek-tria ili ribeliĝis. 5 Kaj en la dek-kvara jaro venis Kedorlaomer, kaj la reĝoj, kiuj estis kun li, kaj ili venkobatis la Rafaidojn en Aŝterot-Karnaim, kaj la Zuzidojn en Ham, kaj la Emidojn en ŝave-Kirjataim, 6 kaj la Ĥoridojn sur ilia monto Seir ĝis El-Paran, kiu estas ĉe la dezerto. 7 Kaj ili reiris kaj venis al En-Miŝpat, kiu estas Kadeŝ, kaj venkobatis la tutan kampon de la Amalekidoj, kaj ankaŭ la
 
-Amoridojn, kiuj loĝis en ˘acacon-Tamar. 8 Kaj eliris la reĝo de Sodom kaj la reĝo de Gomora kaj la reĝo de Adma kaj la reĝo de Ceboim, kaj la reĝo de Bela, kiu estas Coar, kaj komencis batalon kontraŭ ili en la valo Sidim, 9 kontraŭ Kedorlaomer, reĝo de Elam, kaj
+Amoridojn, kiuj loĝis en Ĥacacon-Tamar. 8 Kaj eliris la reĝo de Sodom kaj la reĝo de Gomora kaj la reĝo de Adma kaj la reĝo de Ceboim, kaj la reĝo de Bela, kiu estas Coar, kaj komencis batalon kontraŭ ili en la valo Sidim, 9 kontraŭ Kedorlaomer, reĝo de Elam, kaj
 
-Tidal, reĝo de Gojim, kaj Amrafel, reĝo de ŝinar, kaj Arjo˛, reĝo de
+Tidal, reĝo de Gojim, kaj Amrafel, reĝo de ŝinar, kaj Arjoĥ, reĝo de
 
 Elasar; kvar reĝoj kontraŭ kvin. 10 Kaj en la valo Sidim estis multe
 
@@ -774,7 +772,7 @@ frato de Eŝkol kaj frato de Aner, kiuj estis en interligo kun Abram.
 
 14 Kaj Abram aŭdis, ke lia frato estas kaptita, kaj li elkondukis siajn ekzercitojn, naskitajn en lia domo, tricent dek ok, kaj persekutis ĝis
 
-Dan. 15 Kaj li dividis sntraŭ ili en la nokto, li kaj liaj domanoj, kaj venkobatis ilin, kaj persekutis ilin ĝis ˘oba, kiu estas maldekstre de Damasko. 16 Kaj li revenigis la tutan havon, kaj ankaŭ sian
+Dan. 15 Kaj li dividis sntraŭ ili en la nokto, li kaj liaj domanoj, kaj venkobatis ilin, kaj persekutis ilin ĝis Ĥoba, kiu estas maldekstre de Damasko. 16 Kaj li revenigis la tutan havon, kaj ankaŭ sian
 
 fraton Lot kaj lian havon li revenigis, kaj ankaŭ la virinojn kaj la
 
@@ -816,7 +814,7 @@ Damasko. 3 Kaj Abram diris: Al mi Vi ne donis ja idaron, kaj jen mia
 
 domano estos mia heredanto. 4 Kaj tiam la Eternulo diris al li jene:
 
-ĉi tiu ne estos via heredanto; nur tiu, kiu eliros el via internaĵo, estos via heredanto. 5 Kaj Li elirigis lin eksteren, kaj diris: Rigardu al la ĉielo kaj kalkulu la stelojn, se vi povas ilin kalkuli. Kaj Li diris al li: Tiel estos via idaro. 6 Kaj li kredis al la Eternulo; kaj tio estis kalkulita al li kiel virto. 7 Kaj Li diris al li: Mi estas la Eternulo, kiu elirigis vin el Ur la ˘aldea, por doni al vi ĉi tiun landon kiel posedaĵon.
+ĉi tiu ne estos via heredanto; nur tiu, kiu eliros el via internaĵo, estos via heredanto. 5 Kaj Li elirigis lin eksteren, kaj diris: Rigardu al la ĉielo kaj kalkulu la stelojn, se vi povas ilin kalkuli. Kaj Li diris al li: Tiel estos via idaro. 6 Kaj li kredis al la Eternulo; kaj tio estis kalkulita al li kiel virto. 7 Kaj Li diris al li: Mi estas la Eternulo, kiu elirigis vin el Ur la Ĥaldea, por doni al vi ĉi tiun landon kiel posedaĵon.
 
 8 Kaj li diris: Ho Eternulo, mia Sinjoro, per kio mi povas scii, ke mi
 
@@ -846,7 +844,7 @@ En tiu tago la Eternulo faris interligon kun Abram, dirante: Al via
 
 idaro Mi donos ĉi tiun landon, de la rivero de Egiptujo ĝis la granda rivero, la rivero Eŭfrato: 19 la Kenidojn kaj la Kenizidojn kaj la
 
-Kadmonidojn 20 kaj la ˘etidojn kaj la Perizidojn kaj la Rafaidojn
+Kadmonidojn 20 kaj la Ĥetidojn kaj la Perizidojn kaj la Rafaidojn
 
 kaj la Amoridojn kaj la Kanaanidojn kaj la Girgaŝidojn kaj la Jebusidojn.
 
@@ -1112,11 +1110,11 @@ nun.
 
 Kadeŝ kaj ŝur; kaj li loĝis kiel fremdulo en Gerar. 2 Kaj Abraham
 
-diris pri sia edzino Sara: ŝi estas mia fratino. Kaj Abimele˛, reĝo de
+diris pri sia edzino Sara: ŝi estas mia fratino. Kaj Abimeleĥ, reĝo de
 
-Gerar, sendis kaj prenis Saran. 3 Kaj Dio venis al Abimele˛ nokte en
+Gerar, sendis kaj prenis Saran. 3 Kaj Dio venis al Abimeleĥ nokte en
 
-la sonĝo, kaj diris al li: Vi mortos pro la virino, kiun vi prenis, ĉar ŝi estas edzino de edzo. 4 Sed Abimele˛ ne alproksimiĝis al ŝi, kaj
+la sonĝo, kaj diris al li: Vi mortos pro la virino, kiun vi prenis, ĉar ŝi estas edzino de edzo. 4 Sed Abimeleĥ ne alproksimiĝis al ŝi, kaj
 
 li diris: Mia Sinjoro! ĉu vi mortigos ankaŭ senkulpan popolon? 5 Li
 
@@ -1124,16 +1122,16 @@ diris ja al mi: ŝi estas mia fratino; kaj ŝi ankaŭ diris al mi: Li estas mia 
 
 mi faris tion. 6 Kaj Dio diris al li en la sonĝo: Mi ankaŭ scias, ke en senkulpeco de via koro vi tion faris, kaj tial Mi detenis vin, ke vi ne peku kontraŭ Mi, tial Mi ne lasis, ke vi kuntuŝiĝu kun ŝi. 7 Kaj nun
 
-redonu la edzinon al la edzo, ĉar li estas profeto, kaj li preĝos pri vi, kaj vi restos viva; sed se vi ne redonos, tiam sciu, ke vi mortos, vi kaj ĉiuj viaj. 8 Kaj Abimele˛ leviĝis frue matene, kaj li vokis ĉiujn siajn
+redonu la edzinon al la edzo, ĉar li estas profeto, kaj li preĝos pri vi, kaj vi restos viva; sed se vi ne redonos, tiam sciu, ke vi mortos, vi kaj ĉiuj viaj. 8 Kaj Abimeleĥ leviĝis frue matene, kaj li vokis ĉiujn siajn
 
 
-sklavojn kaj rakontis ĉion ĉi tion al iliaj oreloj; kaj la homoj tre ektimis. 9 Kaj Abimele˛ vokis Abrahamon, kaj diris al li: Kion vi faris
+sklavojn kaj rakontis ĉion ĉi tion al iliaj oreloj; kaj la homoj tre ektimis. 9 Kaj Abimeleĥ vokis Abrahamon, kaj diris al li: Kion vi faris
 
 al ni? kaj per kio mi pekis antaŭ vi, ke vi venigis sur min kaj sur
 
 mian regnon grandan pekon? aferojn, kiuj ne estas farataj, vi faris
 
-kontraŭ mi. 10 Kaj Abimele˛ diris al Abraham: Kion vi vidis, kiam
+kontraŭ mi. 10 Kaj Abimeleĥ diris al Abraham: Kion vi vidis, kiam
 
 vi faris tiun aferon? 11 Kaj Abraham diris: Mi pensis, ke ne ekzistas
 
@@ -1141,17 +1139,17 @@ timo antaŭ Dio en ĉi tiu loko, kaj ke oni mortigos min pro mia edzino. 12 Kaj 
 
 tiun komplezon, en kian ajn lokon ni venos, diru pri mi: Li estas mia
 
-frato. 14 Kaj Abimele˛ prenis ŝafojn kaj bovojn kaj sklavojn kaj sklavinojn kaj donis al Abraham, kaj li redonis al li lian edzinon Sara.
+frato. 14 Kaj Abimeleĥ prenis ŝafojn kaj bovojn kaj sklavojn kaj sklavinojn kaj donis al Abraham, kaj li redonis al li lian edzinon Sara.
 
-15 Kaj Abimele˛ diris: Jen mia lando estas antaŭ vi; kie plaĉas al vi,
+15 Kaj Abimeleĥ diris: Jen mia lando estas antaŭ vi; kie plaĉas al vi,
 
 tie loĝiĝu. 16 Kaj al Sara li diris: Jen mi donis mil arĝentajn monerojn al via frato; tio estu al vi kovro por la okuloj antaŭ ĉiuj, kiuj
 
-estas kun vi, kaj antaŭ ĉiuj vi estas pravigita. 17 Kaj Abraham ekpreĝis al Dio; kaj Dio sanigis Abimele˛on kaj lian edzinon kaj liajn
+estas kun vi, kaj antaŭ ĉiuj vi estas pravigita. 17 Kaj Abraham ekpreĝis al Dio; kaj Dio sanigis Abimeleĥon kaj lian edzinon kaj liajn
 
 sklavinojn, kaj ili komencis naski. 18 ĉar la Eternulo estis ŝlosinta
 
-ĉiujn uterojn en la domo de Abimele˛ pro Sara, la edzino de Abraham.
+ĉiujn uterojn en la domo de Abimeleĥ pro Sara, la edzino de Abraham.
 
 ĉapitro
 
@@ -1199,23 +1197,23 @@ Dio malfermis ŝiajn okulojn, kaj ŝi ekvidis puton kun akvo, kaj ŝi iris kaj p
 estis kun la knabo, kaj li grandiĝis kaj loĝis en la dezerto kaj fariĝis arkpafisto. 21 Kaj li loĝis en la dezerto Paran; kaj lia patrino prenis al li edzinon el la lando Egipta.
 
 
-22 Kaj en tiu tempo Abimele˛ kaj lia militestro Pi˛ol diris al Abraham jene: Dio estas kun vi en ĉio, kion vi faras; 23 nun ĵuru do al
+22 Kaj en tiu tempo Abimeleĥ kaj lia militestro Piĥol diris al Abraham jene: Dio estas kun vi en ĉio, kion vi faras; 23 nun ĵuru do al
 
 mi per Dio, ke vi ne agos malfidele kun mi, nek kun mia filo, nek
 
 kun mia nepo; ke tiel same favorkore, kiel mi agis kun vi, vi agos
 
-kun mi, kaj kun la lando, en kiu vi loĝas kiel fremdulo. 24 Kaj Abraham diris: Mi ĵuras. 25 Kaj Abraham riproĉis Abimele˛on pro la
+kun mi, kaj kun la lando, en kiu vi loĝas kiel fremdulo. 24 Kaj Abraham diris: Mi ĵuras. 25 Kaj Abraham riproĉis Abimeleĥon pro la
 
-akva puto, kiun perforte forprenis la sklavoj de Abimele˛. 26 Kaj
+akva puto, kiun perforte forprenis la sklavoj de Abimeleĥ. 26 Kaj
 
-Abimele˛ diris: Mi ne scias, kiu faris tion, kaj ankaŭ vi ne diris al mi; mi eĉ ne aŭdis pri tio ĝis hodiaŭ. 27 Kaj Abraham prenis ŝafojn kaj
+Abimeleĥ diris: Mi ne scias, kiu faris tion, kaj ankaŭ vi ne diris al mi; mi eĉ ne aŭdis pri tio ĝis hodiaŭ. 27 Kaj Abraham prenis ŝafojn kaj
 
-bovojn kaj donis al Abimele˛, kaj ili ambaŭ starigis inter si interligon. 28 Kaj Abraham starigis sep ŝafidojn aparte. 29 Kaj Abimele˛
+bovojn kaj donis al Abimeleĥ, kaj ili ambaŭ starigis inter si interligon. 28 Kaj Abraham starigis sep ŝafidojn aparte. 29 Kaj Abimeleĥ
 
 diris al Abraham: Por kio estas tiuj sep ŝafidoj, kiujn vi starigis apar-te? 30 Kaj tiu diris: Sep ŝafidojn prenu el mia mano, por ke ili estu
 
-por mi atesto, ke mi elfosis tiun puton. 31 Tial tiu loko havas la nomon Beer-ŝeba, ĉar tie ili ambaŭ ĵuris. 32 Kaj ili starigis interligon en Beer-ŝeba. Kaj Abimele˛ kaj lia militestro Pi˛ol leviĝis kaj reiris en
+por mi atesto, ke mi elfosis tiun puton. 31 Tial tiu loko havas la nomon Beer-ŝeba, ĉar tie ili ambaŭ ĵuris. 32 Kaj ili starigis interligon en Beer-ŝeba. Kaj Abimeleĥ kaj lia militestro Piĥol leviĝis kaj reiris en
 
 la landon de la Filiŝtoj. 33 Kaj Abraham plantis tamariskon en Beerŝeba, kaj preĝis tie al la Eternulo, la Dio eterna. 34 Kaj Abraham
 
@@ -1273,27 +1271,27 @@ ili leviĝis kaj iris kune al Beer-ŝeba; kaj Abraham loĝis en Beer-ŝeba.
 20 Post tiuj okazintaĵoj oni sciigis al Abraham, dirante: Jen ankaŭ
 
 
-Milka naskis infanojn al via frato Na˛or: 21 la unuenaskiton Uc, kaj
+Milka naskis infanojn al via frato Naĥor: 21 la unuenaskiton Uc, kaj
 
 lian fraton Buz, kaj Kemuelon, la patron de Aram; 22 kaj Kesedon
 
-kaj ˘azon kaj Pildaŝon kaj Jidlafon kaj Betuelon. 23 Kaj de Betuel
+kaj Ĥazon kaj Pildaŝon kaj Jidlafon kaj Betuelon. 23 Kaj de Betuel
 
-naskiĝis Rebeka. ĉi tiujn ok naskis Milka al Na˛or, la frato de Abraham. 24 Kaj lia kromvirino, nome Reuma, ankaŭ naskis: Teba˛on
+naskiĝis Rebeka. ĉi tiujn ok naskis Milka al Naĥor, la frato de Abraham. 24 Kaj lia kromvirino, nome Reuma, ankaŭ naskis: Tebaĥon
 
-kaj Gaąmon kaj Taąŝon kaj Maaąn.
+kaj Gaĥmon kaj Taĥŝon kaj Maaĥn.
 
 ĉapitro
 
-1 Kaj la vivo de Sara estis cent dudek sep jaroj; tiom estis la jaroj de la vivo de Sara. 2 Kaj Sara mortis en Kirjat-Arba, kiu estas ˘ebron,
+1 Kaj la vivo de Sara estis cent dudek sep jaroj; tiom estis la jaroj de la vivo de Sara. 2 Kaj Sara mortis en Kirjat-Arba, kiu estas Ĥebron,
 
 en la lando Kanaana. Kaj Abraham venis, por funebri pri Sara kaj
 
-plori pri ŝi. 3 Kaj Abraham leviĝis for de sia mortintino, kaj diris al la filoj de ˘et jene: 4 Fremdulo kaj pasloĝanto mi estas ĉe vi; donu
+plori pri ŝi. 3 Kaj Abraham leviĝis for de sia mortintino, kaj diris al la filoj de Ĥet jene: 4 Fremdulo kaj pasloĝanto mi estas ĉe vi; donu
 
 al mi posedotan lokon por tombo inter vi, por ke mi enterigu mian
 
-mortintinon, kiu estas antaŭ mi. 5 Kaj la filoj de ˘et respondis al
+mortintinon, kiu estas antaŭ mi. 5 Kaj la filoj de Ĥet respondis al
 
 Abraham, dirante al li: 6 Aŭskultu nin, nia sinjoro! vi estas princo
 
@@ -1301,15 +1299,15 @@ de Dio inter ni; en la plej elektitaj niaj tomboj enterigu vian mortintinon; nen
 
 mortintinon. 7 Kaj Abraham leviĝis, kaj profunde kliniĝis antaŭ la
 
-popolo de la lando, antaŭ la filoj de ˘et. 8 Kaj li diris al ili jene: Se plaĉas al vi, ke mi enterigu mian mortintinon, kiu estas antaŭ mi,
+popolo de la lando, antaŭ la filoj de Ĥet. 8 Kaj li diris al ili jene: Se plaĉas al vi, ke mi enterigu mian mortintinon, kiu estas antaŭ mi,
 
-tiam aŭskultu min kaj petu por mi Efronon, la filon de Coąr, 9 ke
+tiam aŭskultu min kaj petu por mi Efronon, la filon de Coĥr, 9 ke
 
 li donu al mi la duoblan kavernon, kiun li havas en la fino de sia
 
-kampo; por plena sumo da mono li donu ĝin al mi inter vi por tomba posedaĵo. 10 Kaj Efron sidis inter la filoj de ˘et, kaj respondis
+kampo; por plena sumo da mono li donu ĝin al mi inter vi por tomba posedaĵo. 10 Kaj Efron sidis inter la filoj de Ĥet, kaj respondis
 
-Efron la ˘etido al Abraham aŭdeble por la filoj de ˘et, antaŭ ĉiuj,
+Efron la Ĥetido al Abraham aŭdeble por la filoj de Ĥet, antaŭ ĉiuj,
 
 kiuj venis en la pordegon de lia urbo, dirante: 11 Ne, mia sinjoro,
 
@@ -1332,15 +1330,15 @@ estas inter mi kaj vi? enterigu vian mortintinon. 16 Kaj Abraham
 
 aŭskultis Efronon, kaj Abraham pesis al Efron la monon, pri kiu li
 
-parolis aŭdeble por la filoj de ˘et, kvarcent siklojn da arĝento, uzata en la komerco. 17 Kaj la kampo de Efron kun la duobla kaverno,
+parolis aŭdeble por la filoj de Ĥet, kvarcent siklojn da arĝento, uzata en la komerco. 17 Kaj la kampo de Efron kun la duobla kaverno,
 
-kiu estis antaŭ Mamre, la kampo kaj la kaverno sur ĝi kaj ĉiuj arboj sur la kampo, inter ĉiuj ĝiaj limoj ĉirkaŭe, fariĝis 18 posedaĵo de Abraham antaŭ la okuloj de la filoj de ˘et, de ĉiuj, kiuj venis en la
+kiu estis antaŭ Mamre, la kampo kaj la kaverno sur ĝi kaj ĉiuj arboj sur la kampo, inter ĉiuj ĝiaj limoj ĉirkaŭe, fariĝis 18 posedaĵo de Abraham antaŭ la okuloj de la filoj de Ĥet, de ĉiuj, kiuj venis en la
 
-pordegon de lia urbo. 19 Kaj post tio Abraham enterigis sian edzinon Sara en la duobla kaverno de la kampo, antaŭ Mamre, kiu estas ˘ebron, en la lando Kanaana. 20 Kaj la kampo kaj la kaverno sur
+pordegon de lia urbo. 19 Kaj post tio Abraham enterigis sian edzinon Sara en la duobla kaverno de la kampo, antaŭ Mamre, kiu estas Ĥebron, en la lando Kanaana. 20 Kaj la kampo kaj la kaverno sur
 
 ĝi fariĝis tomba posedaĵo de Abraham, kiun li akiris de la filoj de
 
-˘et.
+Ĥet.
 
 ĉapitro
 
@@ -1359,7 +1357,7 @@ filo Isaak. 5 Kaj la sklavo diris al li: Eble la virino ne volos iri kun mi en �
 
 el kiu vi eliris? 6 Kaj Abraham diris al li: Gardu vin, ne revenigu mian filon tien. 7 La Eternulo, la Dio de la ĉielo, kiu prenis min el la domo de mia patro kaj el mia patrujo, kaj diris al mi kaj ĵuris al mi, dirante: Al via idaro Mi donos ĉi tiun landon—Li sendos sian anĝelon
 
-antaŭ vi, kaj vi prenos edzinon por mia filo el tie. 8 Kaj se la virino ne volos iri kun vi, tiam vi fariĝos libera de ĉi tiu mia ĵuro; nur mian filon ne revenigu tien. 9 Kaj la sklavo metis sian manon sub la femuron de sia sinjoro Abraham kaj ĵuris al li pri tiu afero. 10 Kaj la sklavo prenis dek kamelojn el la kameloj de sia sinjoro, kaj li iris; kaj ĉiaj bonaĵoj de lia sinjoro estis en liaj manoj. Kaj li leviĝis kaj iris Mezopotamion, al la urbo Na˛or. 11 Kaj li genuigis la kamelojn ekstere de la urbo, ĉe puto kun akvo, en vespera tempo, en la tempo,
+antaŭ vi, kaj vi prenos edzinon por mia filo el tie. 8 Kaj se la virino ne volos iri kun vi, tiam vi fariĝos libera de ĉi tiu mia ĵuro; nur mian filon ne revenigu tien. 9 Kaj la sklavo metis sian manon sub la femuron de sia sinjoro Abraham kaj ĵuris al li pri tiu afero. 10 Kaj la sklavo prenis dek kamelojn el la kameloj de sia sinjoro, kaj li iris; kaj ĉiaj bonaĵoj de lia sinjoro estis en liaj manoj. Kaj li leviĝis kaj iris Mezopotamion, al la urbo Naĥor. 11 Kaj li genuigis la kamelojn ekstere de la urbo, ĉe puto kun akvo, en vespera tempo, en la tempo,
 
 kiam eliras la virinoj, por ĉerpi akvon. 12 Kaj li diris: Ho Eternulo,
 
@@ -1367,7 +1365,7 @@ Dio de mia sinjoro Abraham, sukcesigu min hodiaŭ kaj faru favorkoraĵon al mia 
 
 akvo, kaj la filinoj de la urbanoj eliras, por ĉerpi akvon; 14 kaj la junulinon, al kiu mi diros: Volu klini vian kruĉon, ke mi trinku, kaj ŝi
 
-diros: Trinku, kaj mi trinkigos ankaŭ viajn kamelojn—ŝin Vi destinis por Via sklavo Isaak; kaj per tio mi sciiĝos, ke Vi faris favorkoraĵon al mia sinjoro. 15 Kaj antaŭ ol li finis paroli, jen eliras Rebe-ka, kiu estis naskita al Betuel, la filo de Milka, edzino de Na˛or,
+diros: Trinku, kaj mi trinkigos ankaŭ viajn kamelojn—ŝin Vi destinis por Via sklavo Isaak; kaj per tio mi sciiĝos, ke Vi faris favorkoraĵon al mia sinjoro. 15 Kaj antaŭ ol li finis paroli, jen eliras Rebe-ka, kiu estis naskita al Betuel, la filo de Milka, edzino de Naĥor,
 
 frato de Abraham; kaj ŝia kruĉo estis sur ŝia ŝultro. 16 Kaj la junulino estis tre belaspekta, virgulino, kiun ankoraŭ ne ekkonis viro. Kaj
 
@@ -1384,7 +1382,7 @@ du braceletojn por ŝiaj manoj, havantajn la pezon de dek sikloj da
 
 oro. 23 Kaj li diris: Kies filino vi estas? volu diri al mi; ĉu en la domo de via patro estas loko por ni, por tradormi la nokton? 24 Kaj ŝi diris al li: Mi estas filino de Betuel, filo de Milka, kiun ŝi naskis al
 
-Na˛or. 25 Kaj ŝi diris al li: Ankaŭ da pajlo kaj da furaĝo ni havas
+Naĥor. 25 Kaj ŝi diris al li: Ankaŭ da pajlo kaj da furaĝo ni havas
 
 multe, kaj ankaŭ lokon, por ke vi tradormu la nokton. 26 Kaj la viro
 
@@ -1437,7 +1435,7 @@ sinjoro. 45 Antaŭ ol mi finis paroli en mia koro, jen Rebeka eliras, kaj ŝia k
 
 ĉerpis. Kaj mi diris al ŝi: Volu trinkigi min. 46 Kaj rapide ŝi deprenis sian kruĉon de la ŝultro, kaj diris: Trinku, kaj ankaŭ viajn kamelojn
 
-mi trinkigos. Kaj mi trinkis, kaj ankaŭ la kamelojn ŝi trinkigis. 47 Kaj mi demandis ŝin, kaj mi diris: Kies filino vi estas? Kaj ŝi diris: Filino de Betuel, filo de Na˛or, kiun naskis al li Milka. Kaj mi metis la
+mi trinkigos. Kaj mi trinkis, kaj ankaŭ la kamelojn ŝi trinkigis. 47 Kaj mi demandis ŝin, kaj mi diris: Kies filino vi estas? Kaj ŝi diris: Filino de Betuel, filo de Naĥor, kiun naskis al li Milka. Kaj mi metis la
 
 ringon sur ŝian nazon kaj la braceletojn sur ŝiajn manojn. 48 Kaj mi
 
@@ -1491,11 +1489,11 @@ ekamis ŝin. Kaj Isaak konsoliĝis pri sia patrino.
 
 ŝi naskis al li Zimranon kaj Jokŝanon kaj Medanon kaj Midjanon kaj
 
-Jiŝbakon kaj ŝua˛on. 3 Kaj de Jokŝan naskiĝis ŝeba kaj Dedan. Kaj
+Jiŝbakon kaj ŝuaĥon. 3 Kaj de Jokŝan naskiĝis ŝeba kaj Dedan. Kaj
 
 la filoj de Dedan estis la Aŝuridoj, Letuŝidoj, kaj Leumidoj. 4 Kaj la
 
-filoj de Midjan estis Efa kaj Efer kaj ˘ano˛ kaj Abida kaj Eldaa. ĉiuj
+filoj de Midjan estis Efa kaj Efer kaj Ĥanoĥ kaj Abida kaj Eldaa. ĉiuj
 
 ĉi tiuj estis la filoj de Ketura. 5 Kaj Abraham fordonis ĉion, kion li
 
@@ -1509,9 +1507,9 @@ Abraham, kiujn li travivis, estis cent sepdek kvin jaroj. 8 Kaj Abraham konsumi�
 
 de vivo, kaj li alkolektiĝis al sia popolo. 9 Kaj enterigis lin liaj filoj Isaak kaj Iŝmael en la duobla kaverno, kiu troviĝas antaŭ Mamre,
 
-sur la kampo de Efron, filo de Coąr, la ˘etido. 10 Sur la kampo,
+sur la kampo de Efron, filo de Coĥr, la Ĥetido. 10 Sur la kampo,
 
-kiun aĉetis Abraham de la filoj de ˘et, tie estas enterigitaj Abraham
+kiun aĉetis Abraham de la filoj de Ĥet, tie estas enterigitaj Abraham
 
 kaj lia edzino Sara. 11 Kaj post la morto de Abraham Dio benis lian
 
@@ -1523,7 +1521,7 @@ Hagar, la Egiptino, sklavino de Sara, naskis al Abraham; 13 kaj jen
 
 estas la nomoj de la filoj de Iŝmael, laŭ iliaj nomoj kaj generacioj:
 
-Nebajot, la unuenaskita de Iŝmael, kaj Kedar kaj Adbeel kaj Mibsam 14 kaj Miŝma kaj Duma kaj Masa, 15 ˘adad kaj Tema, Jetur,
+Nebajot, la unuenaskita de Iŝmael, kaj Kedar kaj Adbeel kaj Mibsam 14 kaj Miŝma kaj Duma kaj Masa, 15 Ĥadad kaj Tema, Jetur,
 
 Nafiŝ, kaj Kedma. 16 Tio estas la filoj de Iŝmael, kaj tio estas iliaj
 
@@ -1531,7 +1529,7 @@ nomoj en iliaj vilaĝoj kaj tendaroj, dek du princoj super siaj gentoj.
 
 17 Kaj la daŭro de la vivo de Iŝmael estis cent tridek sep jaroj; kaj li konsumiĝis kaj mortis kaj alkolektiĝis al sia popolo. 18 Kaj ili loĝis
 
-de ˘avila ĝis ŝur, kiu estas antaŭ Egiptujo, sur la vojo al Asirio.
+de Ĥavila ĝis ŝur, kiu estas antaŭ Egiptujo, sur la vojo al Asirio.
 
 Antaŭ ĉiuj siaj fratoj li loĝis.
 
@@ -1572,7 +1570,7 @@ diris: Jen mi tuj mortos; por kio do mi bezonas la unuenaskitecon?
 
 1 Estis malsato en la lando, krom la antaŭa malsato, kiu estis en la
 
-tempo de Abraham. Kaj Isaak iris al Abimele˛, la reĝo de la Filiŝtoj, en Gerar. 2 Kaj la Eternulo aperis al li, kaj diris: Ne iru Egiptujon, loĝu en la lando, pri kiu Mi diros al vi. 3 Vivu kiel fremdulo en
+tempo de Abraham. Kaj Isaak iris al Abimeleĥ, la reĝo de la Filiŝtoj, en Gerar. 2 Kaj la Eternulo aperis al li, kaj diris: Ne iru Egiptujon, loĝu en la lando, pri kiu Mi diros al vi. 3 Vivu kiel fremdulo en
 
 ĉi tiu lando, kaj Mi estos kun vi, kaj Mi benos vin; ĉar al vi kaj al via idaro Mi donos ĉiujn ĉi tiujn landojn, kaj Mi plenumos la ĵuron,
 
@@ -1588,19 +1586,19 @@ mia fratino; ĉar li timis diri: Mia edzino; por ke la homoj de la loko
 
 ne mortigu lin pro Rebeka, ĉar ŝi estis belaspekta. 8 Unu fojon, kiam
 
-li estis tie jam de longa tempo, Abimele˛, la reĝo de la Filiŝtoj, rigardis tra la fenestro, kaj vidis, ke Isaak amuziĝas kun sia edzino
+li estis tie jam de longa tempo, Abimeleĥ, la reĝo de la Filiŝtoj, rigardis tra la fenestro, kaj vidis, ke Isaak amuziĝas kun sia edzino
 
-Rebeka. 9 Tiam Abimele˛ vokis Isaakon, kaj diris: Jen, ŝi estas ja via
+Rebeka. 9 Tiam Abimeleĥ vokis Isaakon, kaj diris: Jen, ŝi estas ja via
 
-edzino; kial do vi diris: ŝi estas mia fratino? Kaj Isaak diris al li: ĉar mi pensis, ke eble mi mortos pro ŝi. 10 Kaj Abimele˛ diris: Kion do
+edzino; kial do vi diris: ŝi estas mia fratino? Kaj Isaak diris al li: ĉar mi pensis, ke eble mi mortos pro ŝi. 10 Kaj Abimeleĥ diris: Kion do
 
 vi faris al ni! preskaŭ jam kuŝiĝis unu el la popolo kun via edzino,
 
-kaj vi venigus sur nin krimon. 11 Kaj Abimele˛ faris ordonon al la
+kaj vi venigus sur nin krimon. 11 Kaj Abimeleĥ faris ordonon al la
 
 tuta popolo jene: Kiu tuŝos ĉi tiun viron aŭ lian edzinon, tiu mortos. 12 Kaj Isaak semis en tiu lando, kaj havis en tiu jaro centoblemezuran rikolton; kaj la Eternulo lin benis. 13 Kaj tiu homo grandiĝis kaj ĉiam pli kaj pli grandiĝadis, ĝis li fariĝis tre granda. 14 Kaj li havis tre multe da brutoj malgrandaj kaj brutoj grandaj kaj grandan servistaron; kaj la Filiŝtoj enviis lin. 15 Kaj ĉiujn putojn, kiujn elfosis la sklavoj de lia patro en la tempo de lia patro Abraham, la
 
-Filiŝtoj ŝtopis kaj plenigis ilin per tero. 16 Tiam Abimele˛ diris al
+Filiŝtoj ŝtopis kaj plenigis ilin per tero. 16 Tiam Abimeleĥ diris al
 
 
 Isaak: Foriru de ni, ĉar vi fariĝis multe pli forta ol ni. 17 Kaj Isaak foriris de tie kaj aranĝis siajn tendojn en la valo de Gerar, kaj tie li ekloĝis. 18 Kaj Isaak denove elfosis la akvoputojn, kiujn oni elfosis
@@ -1613,7 +1611,7 @@ ili lia patro. 19 Kaj la sklavoj de Isaak fosis en la valo kaj trovis tie puton 
 
 paŝtistoj de Isaak, dirante: Al ni apartenas la akvo. Kaj oni donis al
 
-la puto la nomon Esek, ĉar oni disputis pri ĝi. 21 Kaj ili elfosis alian puton, kaj ankaŭ pri ĝi ili disputis; kaj oni donis al ĝi la nomon Sit-na. 22 Kaj ili foriĝis de tie kaj elfosis alian puton, kaj pri ĝi oni ne disputis. Kaj li donis al ĝi la nomon Re˛obot, dirante: Nun la Eternulo donis al ni vastan lokon, kaj ni multiĝos sur la tero. 23 Kaj de
+la puto la nomon Esek, ĉar oni disputis pri ĝi. 21 Kaj ili elfosis alian puton, kaj ankaŭ pri ĝi ili disputis; kaj oni donis al ĝi la nomon Sit-na. 22 Kaj ili foriĝis de tie kaj elfosis alian puton, kaj pri ĝi oni ne disputis. Kaj li donis al ĝi la nomon Reĥobot, dirante: Nun la Eternulo donis al ni vastan lokon, kaj ni multiĝos sur la tero. 23 Kaj de
 
 tie li formigris al Beer-ŝeba. 24 Kaj aperis al li la Eternulo en tiu
 
@@ -1625,9 +1623,9 @@ Abraham, Mia servanto. 25 Kaj li konstruis tie altaron kaj preĝis al
 
 la Eternulo. Kaj li aranĝis tie sian tendon, kaj la sklavoj de Isaak
 
-elfosis tie puton. 26 Kaj Abimele˛ iris al li el Gerar, kaj ankaŭ lia
+elfosis tie puton. 26 Kaj Abimeleĥ iris al li el Gerar, kaj ankaŭ lia
 
-amiko A˛uzat kaj lia militestro Pi˛ol. 27 Kaj Isaak diris al ili: Por kio vi venis al mi? vi min ja malamas kaj forpelis min de vi. 28 Kaj ili
+amiko Aĥuzat kaj lia militestro Piĥol. 27 Kaj Isaak diris al ili: Por kio vi venis al mi? vi min ja malamas kaj forpelis min de vi. 28 Kaj ili
 
 diris: Ni vidis, ke la Eternulo estas kun vi; tial ni diris: Estu ĵuro inter ni, inter ni kaj vi, kaj ni faru interligon kun vi, 29 ke vi ne faru al ni malbonon, kiel ni vin ne tuŝis kaj kiel ni faris al vi nur bonon kaj
 
@@ -1638,9 +1636,9 @@ lasis vin foriri en paco; vi estas nun benito de la Eternulo. 30 Kaj li faris po
 
 Beer-ŝeba ĝis hodiaŭ.
 
-34 Kiam Esav havis la aĝon de kvardek jaroj, li prenis kiel edzinojn Jehuditon, filinon de Beeri la ˘etido, kaj Basmaton, filinon de
+34 Kiam Esav havis la aĝon de kvardek jaroj, li prenis kiel edzinojn Jehuditon, filinon de Beeri la Ĥetido, kaj Basmaton, filinon de
 
-Elon la ˘etido. 35 Kaj ili multe ĉagrenis Isaakon kaj Rebekan.
+Elon la Ĥetido. 35 Kaj ili multe ĉagrenis Isaakon kaj Rebekan.
 
 ĉapitro
 
@@ -1753,7 +1751,7 @@ patro; kaj Esav diris en sia koro: Baldaŭ venos la tagoj de funebro
 
 pro mia patro, tiam mi mortigos mian fraton Jakob. 42 Kaj oni raportis al Rebeka la vortojn de ŝia pli maljuna filo Esav; tiam ŝi sendis kaj vokis sian pli junan filon Jakob, kaj diris al li: Jen via frato Esav minacas mortigi vin; 43 tial nun, mia filo, aŭskultu mian voĉon;
 
-kaj leviĝu, forkuru al mia frato Laban en ˘aran; 44 kaj loĝu ĉe li
+kaj leviĝu, forkuru al mia frato Laban en Ĥaran; 44 kaj loĝu ĉe li
 
 kelkan tempon, ĝis kvietiĝos la furiozo de via frato; 45 ĝis la kolero
 
@@ -1761,9 +1759,9 @@ de via frato deturniĝos de vi, kaj li forgesos, kion vi faris al li. Tiam mi se
 
 tago?
 
-46 Kaj Rebeka diris al Isaak: Tedis al mi la vivo pro la ˘etidinoj;
+46 Kaj Rebeka diris al Isaak: Tedis al mi la vivo pro la Ĥetidinoj;
 
-se Jakob prenos edzinon el ĉi tiuj ˘etidinoj, el la filinoj de la lando, tiam por kio mi vivu?
+se Jakob prenos edzinon el ĉi tiuj Ĥetidinoj, el la filinoj de la lando, tiam por kio mi vivu?
 
 ĉapitro
 
@@ -1786,11 +1784,11 @@ sian patron kaj sian patrinon kaj iris Mezopotamion: 8 tiam Esav
 
 vidis, ke ne plaĉas la filinoj Kanaanaj al lia patro Isaak. 9 Kaj Esav
 
-iris al Iŝmael kaj prenis al si Maąlaton, filinon de Iŝmael, filo de
+iris al Iŝmael kaj prenis al si Maĥlaton, filinon de Iŝmael, filo de
 
 Abraham, fratinon de Nebajot, kiel edzinon krom siaj aliaj edzinoj.
 
-10 Tiam Jakob eliris el Beer-ŝeba kaj iris en la direkto al ˘aran.
+10 Tiam Jakob eliris el Beer-ŝeba kaj iris en la direkto al Ĥaran.
 
 11 Li venis al iu loko kaj restis tie, por pasigi la nokton, ĉar la suno subiris. Kaj li prenis unu el la ŝtonoj de tiu loko kaj metis ĝin sub
 
@@ -1831,11 +1829,11 @@ tiam oni deruladis la ŝtonon de sur la aperturo kaj trinkigadis la
 
 ŝafojn kaj denove remetadis la ŝtonon sur ĝian lokon, sur la aperturon de la puto. 4 Kaj Jakob diris al ili: Fratoj miaj, ke kie vi estas?
 
-Kaj ili diris: Ni estas el ˘aran. 5 Kaj li diris al ili: ĉu vi konas Laba-non, filon de Na˛or? Kaj ili diris: Ni konas. 6 Kaj li diris al ili: ĉu li bone fartas? Kaj ili diris: Li fartas bone, kaj jen lia filino Raęl venas kun la ŝafoj. 7 Kaj li diris: De la tago restas ja ankoraŭ multe, ankoraŭ ne estas la tempo, por kolekti la gregojn; trinkigu la ŝafojn kaj iru, paŝtu. 8 Kaj ili diris: Ni ne povas, ĝis kolektiĝos ĉiuj gregoj kaj oni derulos la ŝtonon de sur la aperturo de la puto kaj ni trinkigos
+Kaj ili diris: Ni estas el Ĥaran. 5 Kaj li diris al ili: ĉu vi konas Laba-non, filon de Naĥor? Kaj ili diris: Ni konas. 6 Kaj li diris al ili: ĉu li bone fartas? Kaj ili diris: Li fartas bone, kaj jen lia filino Raĥl venas kun la ŝafoj. 7 Kaj li diris: De la tago restas ja ankoraŭ multe, ankoraŭ ne estas la tempo, por kolekti la gregojn; trinkigu la ŝafojn kaj iru, paŝtu. 8 Kaj ili diris: Ni ne povas, ĝis kolektiĝos ĉiuj gregoj kaj oni derulos la ŝtonon de sur la aperturo de la puto kaj ni trinkigos
 
-la ŝafojn. 9 Dum li ankoraŭ parolis kun ili, venis Raęl kun la ŝafoj
+la ŝafojn. 9 Dum li ankoraŭ parolis kun ili, venis Raĥl kun la ŝafoj
 
-de sia patro, ĉar ŝi paŝtis ilin. 10 Kaj kiam Jakob ekvidis Raęlon, la
+de sia patro, ĉar ŝi paŝtis ilin. 10 Kaj kiam Jakob ekvidis Raĥlon, la
 
 filinon de Laban, frato de lia patrino, kaj la ŝafojn de Laban, frato
 
@@ -1843,9 +1841,9 @@ de lia patrino, tiam Jakob alproksimiĝis, derulis la ŝtonon de sur la
 
 aperturo de la puto, kaj trinkigis la ŝafojn de Laban, la frato de lia
 
-patrino. 11 Kaj Jakob kisis Raęlon kaj laŭte ekploris. 12 Kaj Jakob
+patrino. 11 Kaj Jakob kisis Raĥlon kaj laŭte ekploris. 12 Kaj Jakob
 
-diris al Raęl, ke li estas parenco de ŝia patro kaj filo de Rebeka. Kaj ŝi kuris kaj diris al sia patro. 13 Kaj kiam Laban aŭdis la sciigon pri Jakob, filo de lia fratino, li kuris al li renkonte kaj ĉirkaŭprenis lin kaj kisis lin kaj venigis lin en sian domon. Kaj tiu rakontis al Laban
+diris al Raĥl, ke li estas parenco de ŝia patro kaj filo de Rebeka. Kaj ŝi kuris kaj diris al sia patro. 13 Kaj kiam Laban aŭdis la sciigon pri Jakob, filo de lia fratino, li kuris al li renkonte kaj ĉirkaŭprenis lin kaj kisis lin kaj venigis lin en sian domon. Kaj tiu rakontis al Laban
 
 ĉion. 14 Kaj Laban diris al li: Vi estas ja mia osto kaj mia karno! Kaj li loĝis ĉe li tutan monaton. 15 Kaj Laban diris al Jakob: ĉu pro tio,
 
@@ -1853,13 +1851,13 @@ ke vi estas mia parenco, vi devas servi min senpage? diru al mi, kion
 
 mi devas pagi al vi? 16 Sed Laban havis du filinojn; la nomo de la pli
 
-maljuna estis Lea, kaj la nomo de la pli juna estis Raęl. 17 La okuloj de Lea estis malsanaj, sed Raęl estis belforma kaj belvizaĝa.
+maljuna estis Lea, kaj la nomo de la pli juna estis Raĥl. 17 La okuloj de Lea estis malsanaj, sed Raĥl estis belforma kaj belvizaĝa.
 
-Kaj Jakob ekamis Raęlon, kaj diris: Mi servos vin sep jarojn pro
+Kaj Jakob ekamis Raĥlon, kaj diris: Mi servos vin sep jarojn pro
 
-Raęl, via pli juna filino. 19 Tiam Laban diris: Pli bone estas, ke mi
+Raĥl, via pli juna filino. 19 Tiam Laban diris: Pli bone estas, ke mi
 
-donu ŝin al vi, ol ke mi donu ŝin al alia viro; loĝu ĉe mi. 20 Kaj Jakob servis pro Raęl sep jarojn, kaj ili estis en liaj okuloj kiel kelke da tagoj, ĉar li amis ŝin. 21 Kaj Jakob diris al Laban: Donu mian edzinon, ĉar finiĝis mia tempo, kaj mi envenos al ŝi. 22 Kaj Laban kunvenigis ĉiujn homojn de tiu loko kaj faris festenon. 23 Sed vespere
+donu ŝin al vi, ol ke mi donu ŝin al alia viro; loĝu ĉe mi. 20 Kaj Jakob servis pro Raĥl sep jarojn, kaj ili estis en liaj okuloj kiel kelke da tagoj, ĉar li amis ŝin. 21 Kaj Jakob diris al Laban: Donu mian edzinon, ĉar finiĝis mia tempo, kaj mi envenos al ŝi. 22 Kaj Laban kunvenigis ĉiujn homojn de tiu loko kaj faris festenon. 23 Sed vespere
 
 li prenis sian filinon Lea kaj enirigis ŝin al li; kaj tiu envenis al ŝi.
 
@@ -1867,7 +1865,7 @@ Kaj Laban donis sian sklavinon Zilpa al Lea kiel sklavinon. 25 Sed
 
 matene montriĝis, ke tio estas Lea. Tiam li diris al Laban: Kion do
 
-vi faris al mi! ĉu ne pro Raęl mi servis vin? kial do vi min trompis?
+vi faris al mi! ĉu ne pro Raĥl mi servis vin? kial do vi min trompis?
 
 26 Tiam Laban diris: En nia loko ne estas moro, ke oni donu la pli
 
@@ -1877,15 +1875,15 @@ mi donos al vi ankaŭ tiun, pro servo, kiun vi servos ĉe mi ankoraŭ
 
 aliajn sep jarojn. 28 Kaj Jakob faris tiel kaj pasigis semajnon kun ĉi
 
-tiu. Kaj Laban donis al li sian filinon Raęl kiel edzinon. 29 Kaj Laban donis al sia filino Raęl sian sklavinon Bilha kiel sklavinon.
+tiu. Kaj Laban donis al li sian filinon Raĥl kiel edzinon. 29 Kaj Laban donis al sia filino Raĥl sian sklavinon Bilha kiel sklavinon.
 
-Kaj Jakob envenis ankaŭ al Raęl, kaj li amis Raęlon pli ol Lean,
+Kaj Jakob envenis ankaŭ al Raĥl, kaj li amis Raĥlon pli ol Lean,
 
 kaj li servis ĉe li ankoraŭ aliajn sep jarojn.
 
 31 Kiam la Eternulo vidis, ke Lea estas malamata, Li malŝlosis ŝian
 
-uteron; sed Raęl estis senfrukta. 32 Kaj Lea gravediĝis kaj naskis
+uteron; sed Raĥl estis senfrukta. 32 Kaj Lea gravediĝis kaj naskis
 
 filon, kaj ŝi donis al li la nomon Ruben, ĉar ŝi diris: La Eternulo vidis mian mizeron, kaj nun mia edzo min amos. 33 Kaj ŝi denove gravediĝis kaj naskis filon. Kaj ŝi diris: La Eternulo aŭdis, ke mi estas
 
@@ -1898,19 +1896,19 @@ al li la nomon Jehuda. Kaj ŝi ĉesis naski.
 
 ĉapitro
 
-1 Kiam Raęl vidis, ke ŝi ne naskas al Jakob, ŝi enviis sian fratinon,
+1 Kiam Raĥl vidis, ke ŝi ne naskas al Jakob, ŝi enviis sian fratinon,
 
 kaj ŝi diris al Jakob: Donu al mi infanojn, ĉar alie mi mortos. 2 Kaj
 
-Jakob forte ekkoleris Raęlon, kaj li diris: ĉu mi anstataŭas Dion,
+Jakob forte ekkoleris Raĥlon, kaj li diris: ĉu mi anstataŭas Dion,
 
 kiu rifuzis al vi frukton de ventro? 3 Kaj ŝi diris: Jen estas mia sklavino Bilha; envenu al ŝi, ke ŝi nasku sur miaj genuoj kaj ke mi ankaŭ ricevu filojn per ŝi. 4 Kaj ŝi donis al li sian sklavinon Bilha kiel edzinon, kaj Jakob envenis al ŝi. 5 Kaj Bilha gravediĝis kaj naskis al
 
-Jakob filon. 6 Kaj Raęl diris: Dio min juĝis kaj aŭdis mian voĉon kaj
+Jakob filon. 6 Kaj Raĥl diris: Dio min juĝis kaj aŭdis mian voĉon kaj
 
-donis al mi filon; tial ŝi donis al li la nomon Dan. 7 Kaj Bilha, la sklavino de Raęl, denove gravediĝis kaj naskis duan filon al Jakob.
+donis al mi filon; tial ŝi donis al li la nomon Dan. 7 Kaj Bilha, la sklavino de Raĥl, denove gravediĝis kaj naskis duan filon al Jakob.
 
-Tiam Raęl diris: Per Dia lukto mi luktis kun mia fratino, kaj mi
+Tiam Raĥl diris: Per Dia lukto mi luktis kun mia fratino, kaj mi
 
 venkis; kaj ŝi donis al li la nomon Naftali. 9 Kiam Lea vidis, ke ŝi
 
@@ -1920,9 +1918,9 @@ mia bono; ĉar la virinoj diros, ke estas al mi bone. Kaj ŝi donis al li la nom
 
 trovis mandragorojn sur la kampo, kaj li alportis ilin al sia patrino
 
-Lea. Kaj Raęl diris al Lea: Donu al mi el la mandragoroj de via filo.
+Lea. Kaj Raĥl diris al Lea: Donu al mi el la mandragoroj de via filo.
 
-15 Sed tiu diris al ŝi: ĉu ne sufiĉas al vi, ke vi prenis mian edzon, kaj vi volas preni ankaŭ la mandragorojn de mia filo? Tiam Raęl diris: Nu, li kuŝu kun vi ĉi tiun nokton por la mandragoroj de via filo.
+15 Sed tiu diris al ŝi: ĉu ne sufiĉas al vi, ke vi prenis mian edzon, kaj vi volas preni ankaŭ la mandragorojn de mia filo? Tiam Raĥl diris: Nu, li kuŝu kun vi ĉi tiun nokton por la mandragoroj de via filo.
 
 16 Kiam Jakob venis de la kampo vespere, Lea eliris al li renkonte,
 
@@ -1933,13 +1931,13 @@ filo. Kaj li kuŝis kun ŝi en tiu nokto. 17 Kaj Dio aŭdis Lean, kaj ŝi graved
 
 al mi rekompencon por tio, ke mi donis mian sklavinon al mia edzo;
 
-kaj ŝi donis al li la nomon Isaąr. 19 Kaj Lea denove gravediĝis kaj
+kaj ŝi donis al li la nomon Isaĥr. 19 Kaj Lea denove gravediĝis kaj
 
 naskis sesan filon al Jakob. 20 Kaj Lea diris: Havigis al mi Dio bonan
 
 havon; nun mia edzo loĝos ĉe mi, ĉar mi naskis al li ses filojn. Kaj
 
-ŝi donis al li la nomon Zebulun. 21 Kaj poste ŝi naskis filinon, kaj ŝi donis al ŝi la nomon Dina. 22 Kaj Dio rememoris Raęlon, kaj Dio
+ŝi donis al li la nomon Zebulun. 21 Kaj poste ŝi naskis filinon, kaj ŝi donis al ŝi la nomon Dina. 22 Kaj Dio rememoris Raĥlon, kaj Dio
 
 elaŭdis ŝin kaj malŝlosis ŝian uteron. 23 Kaj ŝi gravediĝis kaj naskis
 
@@ -1947,7 +1945,7 @@ filon. Kaj ŝi diris: Dio forprenis mian malhonoron. 24 Kaj ŝi donis al
 
 li la nomon Jozef, dirante: La Eternulo aldonos al mi alian filon.
 
-25 Kiam Raęl naskis Jozefon, Jakob diris al Laban: Forliberigu
+25 Kiam Raĥl naskis Jozefon, Jakob diris al Laban: Forliberigu
 
 min, kaj mi iros al mia loko kaj al mia lando. 26 Donu miajn edzinojn kaj miajn infanojn, pro kiuj mi servis vin, kaj mi iros; ĉar vi
 
@@ -1990,7 +1988,7 @@ riĉa, kaj li havis multe da brutoj kaj sklavinojn kaj sklavojn kaj kamelojn kaj
 
 1 Li aŭdis, ke la filoj de Laban parolis jene: Jakob forprenis la tutan havon de nia patro, kaj el la havo de nia patro li akiris la tutan riĉecon. 2 Kaj Jakob vidis laŭ la vizaĝo de Laban, ke li ne estas rilate al li tia, kia li estis hieraŭ kaj antaŭhieraŭ. 3 Kaj la Eternulo diris al Jakob: Reiru en la landon de viaj patroj kaj en vian naskiĝlandon, kaj
 
-Mi estos kun vi. 4 Tiam Jakob sendis kaj vokis Raęlon kaj Lean sur
+Mi estos kun vi. 4 Tiam Jakob sendis kaj vokis Raĥlon kaj Lean sur
 
 
 la kampon al sia brutaro; 5 kaj li diris al ili: Mi vidas laŭ la vizaĝo de via patro, ke li ne estas rilate al mi tia, kia li estis hieraŭ kaj an-taŭhieraŭ; sed la Dio de mia patro estis kun mi. 6 Vi scias, ke per ĉiuj miaj fortoj mi servis vian patron. 7 Sed via patro trompis min kaj
@@ -2007,7 +2005,7 @@ brutoj pasiiĝis, mi levis miajn okulojn kaj vidis en sonĝo, ke la virbestoj, k
 
 diris: Jen mi estas. 12 Kaj li diris: Levu viajn okulojn kaj vidu: ĉiuj virbestoj, kiuj leviĝis sur la brutojn, estas striitaj, mikskoloraj, kaj makulitaj, ĉar Mi vidis ĉion, kion Laban faras al vi. 13 Mi estas la Dio el Bet-El, kie vi verŝis oleon sur la monumenton kaj kie vi faris sanktan promeson al Mi. Nun leviĝu, eliru el ĉi tiu lando kaj reiru en la
 
-landon de via naskiĝo. 14 Kaj Raęl kaj Lea respondis kaj diris al li:
+landon de via naskiĝo. 14 Kaj Raĥl kaj Lea respondis kaj diris al li:
 
 ĉu ni havas ankoraŭ parton kaj heredon en la domo de nia patro?
 
@@ -2017,7 +2015,7 @@ patro, apartenas al ni kaj al niaj infanoj. Kaj nun ĉion, kion Dio al
 
 vi diris, faru. 17 Jakob leviĝis, kaj metis siajn infanojn kaj siajn edzinojn sur la kamelojn. 18 Kaj li forkondukis sian tutan brutaron kaj
 
-sian tutan havon, kiun li akiris, sian propraĵon, kiun li akiris en Mezopotamio, por iri al sia patro Isaak en la landon Kanaanan. 19 Laban estis foririnta, por tondi siajn ŝafojn; tiam Raęl ŝtelis la domajn diojn de sia patro. 20 Jakob trompis la atenton de Laban la Siriano,
+sian tutan havon, kiun li akiris, sian propraĵon, kiun li akiris en Mezopotamio, por iri al sia patro Isaak en la landon Kanaanan. 19 Laban estis foririnta, por tondi siajn ŝafojn; tiam Raĥl ŝtelis la domajn diojn de sia patro. 20 Jakob trompis la atenton de Laban la Siriano,
 
 ne dirante al li, ke li forkuras. 21 Kaj li rapide foriris kun ĉio, kion li havis. Kaj li transpasis la Riveron kaj direktiĝis al la monto Gilead.
 
@@ -2046,7 +2044,7 @@ Tiam Jakob respondis kaj diris al Laban: Mi timis; mi pensis, ke eble
 
 vi forrabos de mi viajn filinojn. 32 Sed tiu, ĉe kiu vi trovos viajn diojn, mortu. En la ĉeesto de niaj parencoj serĉu ĉe mi tion, kio estas
 
-via, kaj prenu al vi. Jakob ne sciis, ke Raęl ilin ŝtelis. 33 Tiam Laban eniris en la tendon de Jakob kaj en la tendon de Lea kaj en la tendon de la du sklavinoj, kaj li ne trovis. Kaj li eliris el la tendo de Lea kaj eniris en la tendon de Raęl. 34 Sed Raęl prenis la domajn diojn kaj metis ilin sub la selon de la kamelo kaj sidiĝis sur ili. Kaj
+via, kaj prenu al vi. Jakob ne sciis, ke Raĥl ilin ŝtelis. 33 Tiam Laban eniris en la tendon de Jakob kaj en la tendon de Lea kaj en la tendon de la du sklavinoj, kaj li ne trovis. Kaj li eliris el la tendo de Lea kaj eniris en la tendon de Raĥl. 34 Sed Raĥl prenis la domajn diojn kaj metis ilin sub la selon de la kamelo kaj sidiĝis sur ili. Kaj
 
 Laban palpe esploris la tutan tendon kaj ne trovis. 35 Kaj ŝi diris al
 
@@ -2104,7 +2102,7 @@ vidu, ke Dio estas atestanto inter mi kaj vi. 51 Kaj Laban diris al Jakob: Jen e
 
 starigis inter mi kaj vi; 52 atesto estu ĉi tiu monteto, kaj atesto estu la memorsigno, ke mi ne transiros al vi trans ĉi tiun monteton kaj
 
-vi ne transiros al mi trans ĉi tiun monteton kaj trans la memorsignon por malbono. 53 La Dio de Abraham kaj la Dio de Na˛or juĝu
+vi ne transiros al mi trans ĉi tiun monteton kaj trans la memorsignon por malbono. 53 La Dio de Abraham kaj la Dio de Naĥor juĝu
 
 inter ni, la Dio de ilia patro. Kaj Jakob ĵuris al li per la Timo de sia patro Isaak. 54 Kaj Jakob oferbuĉis oferon sur la monto, kaj li invi-tis siajn parencojn manĝi panon; kaj ili manĝis panon kaj tradormis
 
@@ -2116,7 +2114,7 @@ infanojn kaj siajn filinojn kaj benis ilin, kaj foriris; kaj Laban reiris al sia
 
 1 Kaj Jakob iris sian vojon. Kaj renkontiĝis kun li anĝeloj de Dio.
 
-Kaj Jakob diris, kiam li ilin vidis: Tio estas militistaro de Dio; kaj li donis al tiu loko la nomon Maąnaim.
+Kaj Jakob diris, kiam li ilin vidis: Tio estas militistaro de Dio; kaj li donis al tiu loko la nomon Maĥnaim.
 
 3 Jakob sendis antaŭ si senditojn al sia frato Esav, en la landon
 
@@ -2188,9 +2186,9 @@ la nomon Penuel, dirante: ĉar mi vidis Dion vizaĝon kontraŭ vizaĝo, kaj mia 
 
 1 Jakob levis siajn okulojn, kaj vidis, ke jen venas Esav kaj kun li
 
-kvarcent homoj. Tiam li dividis la infanojn de Lea kaj de Raęl kaj
+kvarcent homoj. Tiam li dividis la infanojn de Lea kaj de Raĥl kaj
 
-de la du sklavinoj. 2 Kaj li starigis la sklavinojn kaj iliajn infanojn antaŭe, Lean kun ŝiaj infanoj poste, kaj Raęlon kun Jozef en la
+de la du sklavinoj. 2 Kaj li starigis la sklavinojn kaj iliajn infanojn antaŭe, Lean kun ŝiaj infanoj poste, kaj Raĥlon kun Jozef en la
 
 fino. 3 Kaj li mem pasis preter ilin, kaj kliniĝis ĝis la tero sep fojojn, antaŭ ol li atingis sian fraton. 4 Sed Esav kuris al li renkonte kaj ĉir-kaŭprenis lin, kaj ĵetis sin sur lian kolon kaj kisis lin; kaj ili ploris.
 
@@ -2200,7 +2198,7 @@ diris: Kiuj estas ĉe vi ĉi tiuj? Jakob respondis: La infanoj, kiujn Dio favore
 
 iliaj infanoj, kaj profunde kliniĝis. 7 Poste alproksimiĝis ankaŭ Lea
 
-kaj ŝiaj infanoj kaj kliniĝis; fine alproksimiĝis Jozef kaj Raęl kaj
+kaj ŝiaj infanoj kaj kliniĝis; fine alproksimiĝis Jozef kaj Raĥl kaj
 
 kliniĝis. 8 Tiam Esav diris: Kio estas tiu tuta taĉmento, kiun mi renkontis? Kaj Jakob respondis: Por akiri la favoron de mia sinjoro.
 
@@ -2221,36 +2219,36 @@ vojon al Seir. 17 Kaj Jakob ekiris al Sukot kaj konstruis al si domon,
 
 kaj por siaj brutoj li faris kabanojn; tial la loko ricevis la nomon Sukot. 18 Veninte el Mezopotamio, Jakob alvenis bonstate en la urbo
 
-de ŝeęm, kiu estas en la lando Kanaana; kaj li starigis sian tendaron antaŭ la urbo. 19 Kaj la kampoparton, sur kiu li starigis sian tendon, li aĉetis el la manoj de la filoj de ˘amor, la patro de ŝeęm,
+de ŝeĥm, kiu estas en la lando Kanaana; kaj li starigis sian tendaron antaŭ la urbo. 19 Kaj la kampoparton, sur kiu li starigis sian tendon, li aĉetis el la manoj de la filoj de Ĥamor, la patro de ŝeĥm,
 
 por cent kesitoj. 20 Kaj li starigis tie altaron, kaj li nomis ĝin El, la Dio de Izrael.
 
 ĉapitro
 
-1 Dina, la filino de Lea, kiun ŝi naskis al Jakob, eliris, por vidi la filinojn de la lando. 2 Kaj vidis ŝin ŝeęm, filo de ˘amor la ˘ivido,
+1 Dina, la filino de Lea, kiun ŝi naskis al Jakob, eliris, por vidi la filinojn de la lando. 2 Kaj vidis ŝin ŝeĥm, filo de Ĥamor la Ĥivido,
 
-princo de la lando, kaj li prenis ŝin kaj kuŝis kun ŝi kaj faris al ŝi per-fortaĵon. 3 Kaj algluiĝis lia animo al Dina, la filino de Jakob, kaj li ekamis la junulinon kaj parolis al la koro de la junulino. 4 Kaj ŝeęm
+princo de la lando, kaj li prenis ŝin kaj kuŝis kun ŝi kaj faris al ŝi per-fortaĵon. 3 Kaj algluiĝis lia animo al Dina, la filino de Jakob, kaj li ekamis la junulinon kaj parolis al la koro de la junulino. 4 Kaj ŝeĥm
 
-diris al sia patro ˘amor jene: Prenu por mi ĉi tiun knabinon kiel
+diris al sia patro Ĥamor jene: Prenu por mi ĉi tiun knabinon kiel
 
 edzinon. 5 Jakob aŭdis, ke li senhonorigis lian filinon Dina; sed liaj
 
 filoj estis kun liaj brutoj sur la kampo, tial Jakob silentis ĝis ilia veno.
 
-6 Kaj ˘amor, la patro de ŝeęm, eliris al Jakob, por paroli kun li.
+6 Kaj Ĥamor, la patro de ŝeĥm, eliris al Jakob, por paroli kun li.
 
 
-Sed la filoj de Jakob venis de la kampo. Kiam ili aŭdis, la viroj ĉagre-niĝis kaj forte koleriĝis, ke li faris malnoblaĵon en Izrael, kuŝinte kun la filino de Jakob, kio ne devis esti farata. 8 ˘amor ekparolis al ili, dirante: ŝeęm, mia filo, deziregas per sia animo vian filinon; donu
+Sed la filoj de Jakob venis de la kampo. Kiam ili aŭdis, la viroj ĉagre-niĝis kaj forte koleriĝis, ke li faris malnoblaĵon en Izrael, kuŝinte kun la filino de Jakob, kio ne devis esti farata. 8 Ĥamor ekparolis al ili, dirante: ŝeĥm, mia filo, deziregas per sia animo vian filinon; donu
 
 ŝin al li kiel edzinon. 9 Kaj boparenciĝu kun ni: viajn filinojn donu
 
 al ni, kaj niajn filinojn prenu al vi. 10 Kaj loĝu kun ni, kaj la lando estos antaŭ vi; loĝu kaj faru negocojn kaj akiru posedaĵojn en ĝi.
 
-Kaj ŝeęm diris al ŝia patro kaj al ŝiaj fratoj: Estu favoraj al mi; kaj kion vi diros al mi, mi donos. 12 Postulu de mi tre grandan doton kaj
+Kaj ŝeĥm diris al ŝia patro kaj al ŝiaj fratoj: Estu favoraj al mi; kaj kion vi diros al mi, mi donos. 12 Postulu de mi tre grandan doton kaj
 
-donacojn, kaj mi donos, kion vi diros al mi; nur donu al mi la junulinon kiel edzinon. 13 Kaj la filoj de Jakob respondis al ŝeęm kaj al
+donacojn, kaj mi donos, kion vi diros al mi; nur donu al mi la junulinon kiel edzinon. 13 Kaj la filoj de Jakob respondis al ŝeĥm kaj al
 
-lia patro ˘amor ruze, kaj parolis tiel pro tio, ke li senhonorigis ilian fratinon Dina; 14 kaj ili diris al ili: Ni ne povas fari tion kaj doni nian fratinon al viro, kiu ne estas cirkumcidita; ĉar tio estus por ni
+lia patro Ĥamor ruze, kaj parolis tiel pro tio, ke li senhonorigis ilian fratinon Dina; 14 kaj ili diris al ili: Ni ne povas fari tion kaj doni nian fratinon al viro, kiu ne estas cirkumcidita; ĉar tio estus por ni
 
 hontindaĵo. 15 Nur tiam ni donos al vi nian konsenton, se vi estos
 
@@ -2258,9 +2256,9 @@ kiel ni kaj cirkumcidos ĉe vi ĉiun virseksulon. 16 Tiam ni donos niajn filinoj
 
 vin, tiam ni prenos nian filinon kaj foriros. 18 Ilia parolo plaĉis al
 
-˘amor, kaj al ŝeęm, la filo de ˘amor. 19 Kaj la junulo ne prokrastis fari la aferon, ĉar li deziris la filinon de Jakob; kaj li estis la plej honorata inter ĉiuj domanoj de sia patro. 20 Kaj ˘amor kaj lia filo
+Ĥamor, kaj al ŝeĥm, la filo de Ĥamor. 19 Kaj la junulo ne prokrastis fari la aferon, ĉar li deziris la filinon de Jakob; kaj li estis la plej honorata inter ĉiuj domanoj de sia patro. 20 Kaj Ĥamor kaj lia filo
 
-ŝeęm venis al la pordego de sia urbo, kaj ekparolis al la loĝantoj
+ŝeĥm venis al la pordego de sia urbo, kaj ekparolis al la loĝantoj
 
 de sia urbo, dirante: 21 Tiuj homoj estas pacaj kun ni; tial ili loĝu en la lando kaj faru en ĝi negocojn; la lando estas ja grandspaca por ili.
 
@@ -2271,11 +2269,11 @@ esti unu popolo, se ni cirkumcidos ĉe ni ĉiun virseksulon, kiel ili
 estas cirkumciditaj. 23 Ilia akiritaĵo kaj havaĵo kaj ĉiuj iliaj brutoj fariĝos ja niaj, se ni nur donos al ili nian konsenton kaj ili loĝos kun
 
 
-ni. 24 Kaj obeis al ˘amor kaj al lia filo ŝeęm ĉiuj elirantaj el la pordego de lia urbo; kaj cirkumcidiĝis ĉiuj virseksuloj, ĉiuj elirantaj el la pordego de lia urbo. 25 En la tria tago, kiam ili estis malsanaj, du filoj de Jakob, Simeon kaj Levi, fratoj de Dina, prenis ĉiu sian glavon kaj venis sentime en la urbon kaj mortigis ĉiujn virseksulojn.
+ni. 24 Kaj obeis al Ĥamor kaj al lia filo ŝeĥm ĉiuj elirantaj el la pordego de lia urbo; kaj cirkumcidiĝis ĉiuj virseksuloj, ĉiuj elirantaj el la pordego de lia urbo. 25 En la tria tago, kiam ili estis malsanaj, du filoj de Jakob, Simeon kaj Levi, fratoj de Dina, prenis ĉiu sian glavon kaj venis sentime en la urbon kaj mortigis ĉiujn virseksulojn.
 
-Kaj ˘amoron kaj lian filon ŝeęm ili mortigis per glavo, kaj prenis
+Kaj Ĥamoron kaj lian filon ŝeĥm ili mortigis per glavo, kaj prenis
 
-Dinan el la domo de ŝeęm kaj eliris. 27 La filoj de Jakob venis al la
+Dinan el la domo de ŝeĥm kaj eliris. 27 La filoj de Jakob venis al la
 
 mortigitoj, kaj prirabis la urbon pro tio, ke ili senhonorigis ilian fratinon. 28 Iliajn ŝafojn kaj iliajn bovojn kaj iliajn azenojn kaj ĉion, kio estis en la urbo, kaj tion, kio estis sur la kampo, ili prenis. 29 Kaj ilian tutan riĉon kaj ĉiujn iliajn infanojn kaj iliajn edzinojn ili malliberigis, kaj rabis ĉion, kio estis en la domoj. 30 Tiam Jakob diris al Simeon kaj al Levi: Vi afliktis min kaj faris min malaminda por la loĝantoj de la lando, por la Kanaanidoj kaj Perizidoj. Mi havas ja malmulte da homoj; kiam ili kolektiĝos kontraŭ mi kaj venkobatos min,
 
@@ -2289,7 +2287,7 @@ fremdajn diojn, kiuj estas inter vi, kaj puriĝu kaj ŝanĝu viajn vestojn.
 
 3 Kaj ni leviĝu, kaj ni iru al Bet-El; kaj mi faros tie altaron al Dio, kiu atentis min en la tago de mia mizero, kaj estis kun mi sur la vojo,
 
-kiun mi iris. 4 Kaj ili donis al Jakob ĉiujn fremdajn diojn, kiuj estis en iliaj manoj, kaj la ringojn, kiuj estis en iliaj oreloj; kaj Jakob en-fosis ilin sub la kverko, kiu estis apud ŝeęm. 5 Kaj ili ekiris. Kaj timo de Dio venis sur la urbojn, kiuj estis ĉirkaŭ ili, kaj ili ne persekutis
+kiun mi iris. 4 Kaj ili donis al Jakob ĉiujn fremdajn diojn, kiuj estis en iliaj manoj, kaj la ringojn, kiuj estis en iliaj oreloj; kaj Jakob en-fosis ilin sub la kverko, kiu estis apud ŝeĥm. 5 Kaj ili ekiris. Kaj timo de Dio venis sur la urbojn, kiuj estis ĉirkaŭ ili, kaj ili ne persekutis
 
 
 la filojn de Jakob. 6 Jakob venis al la urbo Luz, kiu estas en la lando Kanaana kaj havas ankaŭ la nomon Bet-El, li kaj ĉiuj homoj, kiuj
@@ -2298,7 +2296,7 @@ estis kun li. 7 Kaj li konstruis tie altaron, kaj donis al la loko la nomon El-B
 
 Tiam mortis Debora, la mamnutrintino de Rebeka, kaj oni ŝin enterigis apud Bet-El, sub la kverko. Kaj tiu loko ricevis la nomon
 
-Alon-Ba˛ut.
+Alon-Baĥut.
 
 9 Kaj denove Dio aperis al Jakob, kiam li revenis el Mezopotamio,
 
@@ -2316,15 +2314,15 @@ Kaj Dio forleviĝis de li sur la loko, kie Li parolis kun li. 14 Jakob starigis 
 
 ŝtonan; kaj li verŝis sur ĝin verŝoferon kaj verŝis sur ĝin oleon. 15 Kaj al la loko, kie Dio parolis kun li, Jakob donis la nomon Bet-El. 16 Kaj ili forlasis Bet-Elon. Kiam restis ankoraŭ negranda interspaco, por
 
-veni al Efrata, Raęl naskis, kaj ŝia akuŝiĝo estis malfacila. 17 Dum
+veni al Efrata, Raĥl naskis, kaj ŝia akuŝiĝo estis malfacila. 17 Dum
 
 ŝia akuŝiĝa suferado la akuŝistino diris al ŝi: Ne timu, ĉar ankaŭ ĉi
 
-tiu ĉe vi estas filo. 18 Dum la elirado de ŝia animo, ĉar ŝi estis mortanta, ŝi donis al li la nomon Ben-Oni; sed lia patro donis al li la nomon Benjamen. 19 Kaj Raęl mortis, kaj oni enterigis ŝin sur la vojo
+tiu ĉe vi estas filo. 18 Dum la elirado de ŝia animo, ĉar ŝi estis mortanta, ŝi donis al li la nomon Ben-Oni; sed lia patro donis al li la nomon Benjamen. 19 Kaj Raĥl mortis, kaj oni enterigis ŝin sur la vojo
 
-al Efrata, kiu estas Bet-Leęm. 20 Kaj Jakob starigis monumenton
+al Efrata, kiu estas Bet-Leĥm. 20 Kaj Jakob starigis monumenton
 
-super ŝia tombo. Tio estas la tomba monumento de Raęl ĝis la
+super ŝia tombo. Tio estas la tomba monumento de Raĥl ĝis la
 
 nuna tago. 21 Kaj Izrael formigris, kaj starigis sian tendon transe de
 
@@ -2333,11 +2331,9 @@ la turo Eder. 22 En la tempo, kiam Izrael loĝis en tiu lando, Ruben
 iris kaj kuŝis kun Bilha, la kromvirino de lia patro. Kaj pri tio aŭdis Izrael.
 
 
-La filoj de Jakob estis dek du: 23 la filoj de Lea: Ruben, la unuenaskito de Jakob, kaj Simeon kaj Levi kaj Jehuda kaj Isaąr kaj Zebulun; 24 la filoj de Raęl: Jozef kaj Benjamen; 25 kaj la filoj de Bilha, sklavino de Raęl: Dan kaj Naftali; 26 kaj la filoj de Zilpa, skla-
+La filoj de Jakob estis dek du: 23 la filoj de Lea: Ruben, la unuenaskito de Jakob, kaj Simeon kaj Levi kaj Jehuda kaj Isaĥr kaj Zebulun; 24 la filoj de Raĥl: Jozef kaj Benjamen; 25 kaj la filoj de Bilha, sklavino de Raĥl: Dan kaj Naftali; 26 kaj la filoj de Zilpa, sklavino de Lea: Gad kaj Aŝer. Tio estas la filoj de Jakob, kiuj naskiĝis
 
-vino de Lea: Gad kaj Aŝer. Tio estas la filoj de Jakob, kiuj naskiĝis
-
-al li en Mezopotamio. 27 Kaj Jakob venis al sia patro Isaak en Mamre, al Kirjat-Arba (tio estas ˘ebron), kie vivis fremdule Abraham kaj
+al li en Mezopotamio. 27 Kaj Jakob venis al sia patro Isaak en Mamre, al Kirjat-Arba (tio estas Ĥebron), kie vivis fremdule Abraham kaj
 
 Isaak. 28 Isaak havis la aĝon de cent okdek jaroj. 29 Kaj Isaak konsumiĝis kaj mortis kaj alkolektiĝis al sia popolo, estante maljuna kaj
 
@@ -2345,13 +2341,13 @@ sata de vivo. Kaj lin enterigis liaj filoj Esav kaj Jakob.
 
 ĉapitro
 
-1 Jen estas la generaciaro de Esav, kiu ankaŭ estas Edom. 2 Esav prenis siajn edzinojn el la Kanaanidinoj: Adan, filinon de Elon la ˘etido, kaj Oholibaman, filinon de Ana, filino de Cibeon la ˘ivido, 3 kaj
+1 Jen estas la generaciaro de Esav, kiu ankaŭ estas Edom. 2 Esav prenis siajn edzinojn el la Kanaanidinoj: Adan, filinon de Elon la Ĥetido, kaj Oholibaman, filinon de Ana, filino de Cibeon la Ĥivido, 3 kaj
 
 Basmaton, filinon de Iŝmael, fratinon de Nebajot. 4 Kaj Ada naskis
 
 al Esav Elifazon, kaj Basmat naskis Reuelon. 5 Kaj Oholibama naskis
 
-Jeuŝon kaj Jalamon kaj Kora˛on. Tio estas la filoj de Esav, kiuj naskiĝis al li en la lando Kanaana. 6 Kaj Esav prenis siajn edzinojn kaj
+Jeuŝon kaj Jalamon kaj Koraĥon. Tio estas la filoj de Esav, kiuj naskiĝis al li en la lando Kanaana. 6 Kaj Esav prenis siajn edzinojn kaj
 
 siajn filojn kaj siajn filinojn kaj ĉiujn siajn domanojn kaj sian havon kaj ĉiujn siajn brutojn kaj sian tutan akiritaĵon, kiun li akiris en la lando Kanaana; kaj foriris en alian landon, for de sia frato Jakob.
 
@@ -2366,58 +2362,56 @@ Kenaz. 12 Kaj Timna estis kromvirino de Elifaz, filo de Esav, kaj ŝi
 
 naskis al Elifaz Amalekon. Tio estas la filoj de Ada, edzino de Esav.
 
-13 Kaj jen estas la filoj de Reuel: Naąt kaj Zera˛, ŝama kaj Miza.
+13 Kaj jen estas la filoj de Reuel: Naĥt kaj Zeraĥ, ŝama kaj Miza.
 
 Tio estas la filoj de Basmat, edzino de Esav. 14 Kaj jen estas la filoj de Oholibama, filino de Ana, filino de Cibeon, edzino de Esav: ŝi
 
-naskis al Esav Jeuŝon kaj Jalamon kaj Kora˛on. 15 Jen estas la ĉefoj
+naskis al Esav Jeuŝon kaj Jalamon kaj Koraĥon. 15 Jen estas la ĉefoj
 
-de la filoj de Esav: la filoj de Elifaz, unuenaskito de Esav: ĉefo Teman, ĉefo Omar, ĉefo Cefo, ĉefo Kenaz, 16 ĉefo Kora˛, ĉefo Gatam,
+de la filoj de Esav: la filoj de Elifaz, unuenaskito de Esav: ĉefo Teman, ĉefo Omar, ĉefo Cefo, ĉefo Kenaz, 16 ĉefo Koraĥ, ĉefo Gatam,
 
 ĉefo Amalek. Tio estas la ĉefoj de Elifaz en la lando de Edom. Tio
 
-estas la filoj de Ada. 17 Kaj jen estas la filoj de Reuel, filo de Esav: ĉefo Naąt, ĉefo Zera˛, ĉefo ŝama, ĉefo Miza. Tio estas la ĉefoj de
+estas la filoj de Ada. 17 Kaj jen estas la filoj de Reuel, filo de Esav: ĉefo Naĥt, ĉefo Zeraĥ, ĉefo ŝama, ĉefo Miza. Tio estas la ĉefoj de
 
 Reuel en la lando de Edom. Tio estas la filoj de Basmat, edzino de
 
 Esav. 18 Kaj jen estas la filoj de Oholibama, edzino de Esav: ĉefo
 
-Jeuŝ, ĉefo Jalam, ĉefo Kora˛. Tio estas la ĉefoj de Oholibama, filino
+Jeuŝ, ĉefo Jalam, ĉefo Koraĥ. Tio estas la ĉefoj de Oholibama, filino
 
 de Ana, edzino de Esav. 19 Tio estas la filoj de Esav, kaj tio estas iliaj ĉefoj. Tio estas Edom.
 
-20 Jen estas la filoj de Seir la ˘orido, kiuj loĝis en la lando: Lotan
+20 Jen estas la filoj de Seir la Ĥorido, kiuj loĝis en la lando: Lotan
 
 kaj ŝobal kaj Cibeon kaj Ana 21 kaj Diŝon kaj Ecer kaj Diŝan. Tio
 
-estas la ĉefoj de la ˘oridoj, filoj de Seir, en la lando de Edom. 22 La filoj de Lotan estis: ˘ori kaj Hemam; kaj la fratino de Lotan estis
+estas la ĉefoj de la Ĥoridoj, filoj de Seir, en la lando de Edom. 22 La filoj de Lotan estis: Ĥori kaj Hemam; kaj la fratino de Lotan estis
 
-Timna. 23 Kaj jen estas la filoj de ŝobal: Alvan kaj Manaąt kaj Ebal,
+Timna. 23 Kaj jen estas la filoj de ŝobal: Alvan kaj Manaĥt kaj Ebal,
 
 ŝefo kaj Onam. 24 Kaj jen estas la infanoj de Cibeon: Aja kaj Ana. Tio
 
-estas tiu Ana, kiu trovis la varmajn akvojn en la dezerto, kiam li paŝtis la azenojn de sia patro Cibeon. 25 Kaj jen estas la infanoj de Ana: Diŝon, kaj Oholibama, filino de Ana. 26 Kaj jen estas la filoj de Diŝon: ˘emdan kaj Eŝban kaj Jitran kaj Keran. 27 Jen estas la filoj de
+estas tiu Ana, kiu trovis la varmajn akvojn en la dezerto, kiam li paŝtis la azenojn de sia patro Cibeon. 25 Kaj jen estas la infanoj de Ana: Diŝon, kaj Oholibama, filino de Ana. 26 Kaj jen estas la filoj de Diŝon: Ĥemdan kaj Eŝban kaj Jitran kaj Keran. 27 Jen estas la filoj de
 
 Ecer: Bilhan kaj Zaavan kaj Akan. 28 Jen estas la filoj de Diŝan: Uc
 
-kaj Aran. 29 Jen estas la ĉefoj de la ˘oridoj: ĉefo Lotan, ĉefo ŝobal,
+kaj Aran. 29 Jen estas la ĉefoj de la Ĥoridoj: ĉefo Lotan, ĉefo ŝobal,
 
-ĉefo Cibeon, ĉefo Ana, 30 ĉefo Diŝon, ĉefo Ecer, ĉefo Diŝan. Tio estas la ĉefoj de la ˘oridoj, laŭ la ordo de ilia ĉefeco en la lando Seir.
+ĉefo Cibeon, ĉefo Ana, 30 ĉefo Diŝon, ĉefo Ecer, ĉefo Diŝan. Tio estas la ĉefoj de la Ĥoridoj, laŭ la ordo de ilia ĉefeco en la lando Seir.
 
 
 31 Kaj jen estas la reĝoj, kiuj reĝis en la lando de Edom, antaŭ ol
 
-aperis reĝoj ĉe la Izraelidoj: 32 En Edom reĝis Bela, filo de Beor, kaj la nomo de lia urbo estis Dinhaba. 33 Kiam Bela mortis, ekreĝis anstataŭ li Jobab, filo de Zeraęl Bocra. 34 Kiam mortis Jobab, ekreĝis
+aperis reĝoj ĉe la Izraelidoj: 32 En Edom reĝis Bela, filo de Beor, kaj la nomo de lia urbo estis Dinhaba. 33 Kiam Bela mortis, ekreĝis anstataŭ li Jobab, filo de Zeraĥl Bocra. 34 Kiam mortis Jobab, ekreĝis
 
-anstataŭ li ˘uŝam el la lando de la Temananoj. 35 Kiam mortis ˘uŝam, ekreĝis anstataŭ li Hadad, filo de Bedad, kiu venkobatis la
+anstataŭ li Ĥuŝam el la lando de la Temananoj. 35 Kiam mortis Ĥuŝam, ekreĝis anstataŭ li Hadad, filo de Bedad, kiu venkobatis la
 
 Midjanidojn sur la kampo de Moab; kaj la nomo de lia urbo estis
 
 Avit. 36 Kiam mortis Hadad, ekreĝis antataŭ li Samla el Masreka.
 
-Kiam mortis Samla, ekreĝis anstataŭ li ŝaul el Re˛obot ĉe la Rivero. 38 Kiam mortis ŝaul, ekreĝis anstataŭ li Baal-˘anan, filo de A˛-
-
-bor. 39 Kiam mortis Baal-˘anan, filo de A˛bor, ekreĝis anstataŭ li
+Kiam mortis Samla, ekreĝis anstataŭ li ŝaul el Reĥobot ĉe la Rivero. 38 Kiam mortis ŝaul, ekreĝis anstataŭ li Baal-Ĥanan, filo de Aĥbor. 39 Kiam mortis Baal-Ĥanan, filo de Aĥbor, ekreĝis anstataŭ li
 
 Hadar; la nomo de lia urbo estis Pau, kaj la nomo de lia edzino estis Mehetabel, filino de Matred, filino de Me-Zahab. 40 Kaj jen estas la nomoj de la ĉefoj de Esav, laŭ iliaj gentoj, lokoj, kaj nomoj:
 
@@ -2454,11 +2448,11 @@ patro kaj al siaj fratoj; kaj lia patro faris al li riproĉon, kaj diris al li: 
 
 viaj fratoj venos, por kliniĝi antaŭ vi ĝis la tero? 11 Kaj liaj fratoj lin enviis, sed lia patro konservis en la memoro la aferon. 12 Liaj fratoj
 
-iris paŝti la ŝafojn de sia patro en ŝeęm. 13 Kaj Izrael diris al Jozef: Viaj fratoj paŝtas ja en ŝeęm; venu do, mi sendos vin al ili. Kaj tiu
+iris paŝti la ŝafojn de sia patro en ŝeĥm. 13 Kaj Izrael diris al Jozef: Viaj fratoj paŝtas ja en ŝeĥm; venu do, mi sendos vin al ili. Kaj tiu
 
 respondis al li: Jen mi estas. 14 Kaj Izrael diris al li: Iru, rigardu, kiel fartas viaj fratoj kaj kiel fartas la ŝafoj, kaj alportu al mi respondon.
 
-Kaj li forsendis lin el la valo de ˘ebron, kaj tiu venis ŝeęmon.
+Kaj li forsendis lin el la valo de Ĥebron, kaj tiu venis ŝeĥmon.
 
 Kaj iu viro trovis lin, kaj vidis, ke li erarvagas sur la kampo; kaj la viro demandis lin: Kion vi serĉas? 16 Kaj li diris: Miajn fratojn mi
 
@@ -2492,7 +2486,7 @@ disŝirita estas Jozef! 34 Kaj Jakob disŝiris siajn vestojn kaj metis sakaĵon 
 
 1 En tiu tempo Jehuda apartiĝis for de siaj fratoj, kaj ekloĝis apud
 
-iu Adulamano, kiu estis nomata ˘ira. 2 Kaj Jehuda vidis tie filinon
+iu Adulamano, kiu estis nomata Ĥira. 2 Kaj Jehuda vidis tie filinon
 
 de iu Kanaanido, nomata ŝua, kaj li prenis ŝin kaj envenis al ŝi. 3 Kaj ŝi gravediĝis kaj naskis filon; kaj li donis al li la nomon Er. 4 Kaj ŝi denove gravediĝis kaj naskis filon, kaj ŝi donis al li la nomon Onan.
 
@@ -2508,7 +2502,7 @@ por ne doni idaron al sia frato. 10 Kaj malplaĉis al la Eternulo tio,
 
 kion li faris, kaj Li mortigis ankaŭ lin. 11 Tiam Jehuda diris al sia
 
-bofilino Tamar: Restu kiel vidvino en la domo de via patro, ĝis grandiĝos mia filo ŝela. ĉar li timis, ke eble li ankaŭ mortos, kiel liaj fratoj. Kaj Tamar iris kaj ekloĝis en la domo de sia patro. 12 Pasis multe da tempo, kaj mortis la filino de ŝua, la edzino de Jehuda. Kiam Jehuda konsoliĝis, li iris Timnan, al la tondantoj de liaj ŝafoj, li kaj lia amiko, ˘ira la Adulamano. 13 Kaj oni sciigis al Tamar, dirante: Jen
+bofilino Tamar: Restu kiel vidvino en la domo de via patro, ĝis grandiĝos mia filo ŝela. ĉar li timis, ke eble li ankaŭ mortos, kiel liaj fratoj. Kaj Tamar iris kaj ekloĝis en la domo de sia patro. 12 Pasis multe da tempo, kaj mortis la filino de ŝua, la edzino de Jehuda. Kiam Jehuda konsoliĝis, li iris Timnan, al la tondantoj de liaj ŝafoj, li kaj lia amiko, Ĥira la Adulamano. 13 Kaj oni sciigis al Tamar, dirante: Jen
 
 via bopatro iras Timnan, por tondi siajn ŝafojn. 14 Tiam ŝi demetis
 
@@ -2545,7 +2539,7 @@ naski, montriĝis, ke ĝemeloj estas en ŝia ventro. 28 Kaj kiam ŝi estis naska
 
 29 Sed kiam li retiris sian manon, eliris lia frato. Kaj ŝi diris: Kial vi faris por vi traŝiron? Kaj oni donis al li la nomon Perec. 30 Poste eliris lia frato, kiu havis sur sia mano la ruĝan fadenon. Kaj oni donis al
 
-li la nomon Zera˛.
+li la nomon Zeraĥ.
 
 
 ĉapitro
@@ -2576,9 +2570,7 @@ ili: Rigardu, li venigis al ni Hebreon, por moki nin; ĉi tiu venis al mi, por k
 
 sklavo, la Hebreo, kiun vi venigis al ni, venis al mi, por petoli kun
 
-mi; 18 sed kiam mi laŭte ekkriis, li lasis sian veston ĉe mi kaj elkuris el la domo. 19 Kiam lia sinjoro aŭdis la vortojn de sia edzino, kiujn ŝi diris al li, parolante: Tiel agis kun mi via sklavo—tiam li forte ekkoleris. 20 Kaj la sinjoro de Jozef prenis lin kaj fordonis lin en malliberejon, en la lokon, kie la malliberuloj de la reĝo estis tenataj; kaj li estis tie en la malliberejo. 21 Kaj la Eternulo estis kun Jozef kaj estis favorkora al li kaj havigis al li la favoron de la estro de la malliberejo. 22 Kaj la estro de la malliberejo transdonis en la manojn de Jozef ĉiujn malliberulojn, kiuj estis en la malliberejo; kaj ĉio, kion ili tie faris, estis farata sub lia kontrolo. 23 La estro de la malliberejo rigardis nenion, kio estis sub lia disponado, ĉar la Eter-
-
-nulo estis kun li; kaj ĉion, kion li faris, la Eternulo sukcesigis.
+mi; 18 sed kiam mi laŭte ekkriis, li lasis sian veston ĉe mi kaj elkuris el la domo. 19 Kiam lia sinjoro aŭdis la vortojn de sia edzino, kiujn ŝi diris al li, parolante: Tiel agis kun mi via sklavo—tiam li forte ekkoleris. 20 Kaj la sinjoro de Jozef prenis lin kaj fordonis lin en malliberejon, en la lokon, kie la malliberuloj de la reĝo estis tenataj; kaj li estis tie en la malliberejo. 21 Kaj la Eternulo estis kun Jozef kaj estis favorkora al li kaj havigis al li la favoron de la estro de la malliberejo. 22 Kaj la estro de la malliberejo transdonis en la manojn de Jozef ĉiujn malliberulojn, kiuj estis en la malliberejo; kaj ĉio, kion ili tie faris, estis farata sub lia kontrolo. 23 La estro de la malliberejo rigardis nenion, kio estis sub lia disponado, ĉar la Eternulo estis kun li; kaj ĉion, kion li faris, la Eternulo sukcesigis.
 
 ĉapitro
 
@@ -2704,7 +2696,7 @@ ringon de sia mano kaj metis ĝin sur la manon de Jozef; kaj li vestis lin per b
 
 li veturigis lin sur sia dua ĉaro; kaj oni kriis antaŭ li: Genuiĝu! Kaj li estrigis lin super la tuta Egipta lando. 44 Kaj Faraono diris al Jozef: Mi estas Faraono; sed sen via ordono neniu levos sian manon
 
-aŭ sian piedon en la tuta Egipta lando. 45 Kaj Faraono donis al Jozef la nomon Cafnat-Panea˛, kaj li donis al li kiel edzinon Asnaton,
+aŭ sian piedon en la tuta Egipta lando. 45 Kaj Faraono donis al Jozef la nomon Cafnat-Paneaĥ, kaj li donis al li kiel edzinon Asnaton,
 
 filinon de Poti-Fera, pastro el On. Kaj Jozef komencis veturadon tra
 
@@ -3012,31 +3004,31 @@ kiujn sendis Faraono, por alveturigi lin. 6 Kaj ili prenis siajn brutojn, kaj si
 
 8 Jen estas la nomoj de la filoj de Izrael, kiuj venis Egiptujon: Jakob kaj liaj filoj. La unuenaskito de Jabob, Ruben. 9 Kaj la filoj de
 
-Ruben: ˘ano˛ kaj Palu kaj ˘ecron kaj Karmi. 10 Kaj la filoj de Simeon: Jemuel kaj Jamin kaj Ohad kaj Ja˛in kaj Coąr, kaj ŝaul, filo de
+Ruben: Ĥanoĥ kaj Palu kaj Ĥecron kaj Karmi. 10 Kaj la filoj de Simeon: Jemuel kaj Jamin kaj Ohad kaj Jaĥin kaj Coĥr, kaj ŝaul, filo de
 
-Kanaanidino. 11 Kaj la filoj de Levi: Gerŝon, Kehat, kaj Merari. 12 Kaj la filoj de Jehuda: Er kaj Onan kaj ŝela kaj Perec kaj Zera˛; sed Er
+Kanaanidino. 11 Kaj la filoj de Levi: Gerŝon, Kehat, kaj Merari. 12 Kaj la filoj de Jehuda: Er kaj Onan kaj ŝela kaj Perec kaj Zeraĥ; sed Er
 
 kaj Onan mortis en la lando Kanaana. Kaj la filoj de Perec estis:
 
-˘ecron kaj ˘amul. 13 Kaj la filoj de Isaąr: Tola kaj Puva kaj Job kaj
+Ĥecron kaj Ĥamul. 13 Kaj la filoj de Isaĥr: Tola kaj Puva kaj Job kaj
 
-ŝimron. 14 Kaj la filoj de Zebulun: Sered kaj Elon kaj Ja˛leel. 15 Tio
+ŝimron. 14 Kaj la filoj de Zebulun: Sered kaj Elon kaj Jaĥleel. 15 Tio
 
-estas la filoj de Lea, kiujn ŝi naskis al Jakob en Mezopotamio, kaj lia filino Dina. La nombro de ĉiuj animoj de liaj filoj kaj filinoj estis tridek tri. 16 Kaj la filoj de Gad: Cifjon kaj ˘agi, ŝuni kaj Ecbon, Eri kaj Arod kaj Areli. 17 Kaj la filoj de Aŝer: Jimna kaj Jiŝva kaj Jiŝvi kaj Ber-nia, kaj Sera˛, ilia fratino; kaj la filoj de Beria: ˘eber kaj Malkiel.
+estas la filoj de Lea, kiujn ŝi naskis al Jakob en Mezopotamio, kaj lia filino Dina. La nombro de ĉiuj animoj de liaj filoj kaj filinoj estis tridek tri. 16 Kaj la filoj de Gad: Cifjon kaj Ĥagi, ŝuni kaj Ecbon, Eri kaj Arod kaj Areli. 17 Kaj la filoj de Aŝer: Jimna kaj Jiŝva kaj Jiŝvi kaj Ber-nia, kaj Seraĥ, ilia fratino; kaj la filoj de Beria: Ĥeber kaj Malkiel.
 
-Tio estas la filoj de Zilpa, kiun Laban donis al sia filino Lea; kaj ŝi naskis ilin al Jakob, dek ses animojn. 19 La filoj de Raęl, edzino de
+Tio estas la filoj de Zilpa, kiun Laban donis al sia filino Lea; kaj ŝi naskis ilin al Jakob, dek ses animojn. 19 La filoj de Raĥl, edzino de
 
 Jakob: Jozef kaj Benjamen. 20 Kaj al Jozef en la lando Egipta naskiĝis
 
-Manase kaj Efraim, kiujn naskis al li Asnat, filino de Poti-Fera, pastro el On. 21 Kaj la filoj de Benjamen: Bela kaj Beęr kaj Aŝbel, Gera
+Manase kaj Efraim, kiujn naskis al li Asnat, filino de Poti-Fera, pastro el On. 21 Kaj la filoj de Benjamen: Bela kaj Beĥr kaj Aŝbel, Gera
 
-kaj Naaman, E˛i kaj Roŝ, Mupim kaj ˘upim kaj Ard. 22 Tio estas la
+kaj Naaman, Eĥi kaj Roŝ, Mupim kaj Ĥupim kaj Ard. 22 Tio estas la
 
-filoj de Raęl, kiuj naskiĝis al Jakob, kune dek kvar animoj. 23 Kaj la
+filoj de Raĥl, kiuj naskiĝis al Jakob, kune dek kvar animoj. 23 Kaj la
 
-filoj de Dan: ˘uŝim. 24 Kaj la filoj de Naftali: Ja˛ceel kaj Guni kaj
+filoj de Dan: Ĥuŝim. 24 Kaj la filoj de Naftali: Jaĥceel kaj Guni kaj
 
-Jecer kaj ŝilem. 25 Tio estas la filoj de Bilha, kiun donis Laban al sia filino Raęl; ŝi naskis ilin al Jakob, kune sep animojn. 26 La nombro
+Jecer kaj ŝilem. 25 Tio estas la filoj de Bilha, kiun donis Laban al sia filino Raĥl; ŝi naskis ilin al Jakob, kune sep animojn. 26 La nombro
 
 de ĉiuj animoj, kiuj venis kun Jakob en Egiptujon, kiuj eliris el lia
 
@@ -3153,12 +3145,12 @@ streĉis siajn fortojn kaj sidiĝis sur la lito. 3 Kaj Jakob diris al Jozef: Dio
 
 faros vin amaso da popoloj, kaj Mi donos ĉi tiun landon al via idaro post vi kiel eternan posedaĵon. 5 Kaj nun viaj du filoj, kiuj naskiĝis al vi en la lando Egipta antaŭ mia alveno al vi en Egiptujon, estas miaj; Efraim kaj Manase estu al mi, kiel Ruben kaj Simeon. 6 Sed
 
-viaj infanoj, kiuj naskiĝos al vi post ili, estu viaj; per la nomo de siaj fratoj ili estos nomataj en sia hereda parto. 7 Kiam mi venis el Mezopotamio, mortis ĉe mi Raęl en la lando Kanaana, dum la vojo,
+viaj infanoj, kiuj naskiĝos al vi post ili, estu viaj; per la nomo de siaj fratoj ili estos nomataj en sia hereda parto. 7 Kiam mi venis el Mezopotamio, mortis ĉe mi Raĥl en la lando Kanaana, dum la vojo,
 
 kiam restis ankoraŭ iom da tero ĝis Efrata; kaj mi enterigis ŝin tie
 
 
-sur la vojo al Efrata, kiu estas nomata ankaŭ Bet-Leęm. 8 Kaj Izrael
+sur la vojo al Efrata, kiu estas nomata ankaŭ Bet-Leĥm. 8 Kaj Izrael
 
 ekvidis la filojn de Jozef, kaj diris: Kiuj estas ĉi tiuj? 9 Kaj Jozef diris al sia patro: Ili estas miaj filoj, kiujn donis al mi Dio ĉi tie. Kaj tiu diris: Alkonduku ilin al mi, kaj mi benos ilin. 10 La okuloj de Izrael
 
@@ -3284,7 +3276,7 @@ Kaj la dentoj blankaj de lakto.
 
 Kaj lia limo atingos Cidonon.
 
-14 Isaąr estas fortosta azeno;
+14 Isaĥr estas fortosta azeno;
 
 Li kuŝos inter la baraĵoj.
 
@@ -3369,13 +3361,13 @@ Kaj vespere li dividos rabaĵon.
 
 28 Tio estas ĉiuj dek du triboj de Izrael; kaj tio estas, kion diris al ili ilia patro; kaj li benis ilin, ĉiun per aparta beno li benis. 29 Kaj li ordonis al ili, kaj diris al ili: Mi alkolektiĝas al mia popolo; enterigu min apud miaj patroj en la kaverno, kiu troviĝas sur la kampo
 
-de Efron la ˘etido, 30 en la duobla kampa kaverno, kiu troviĝas antaŭ Mamre en la lando Kanaana kaj kiun Abraham aĉetis kune kun
+de Efron la Ĥetido, 30 en la duobla kampa kaverno, kiu troviĝas antaŭ Mamre en la lando Kanaana kaj kiun Abraham aĉetis kune kun
 
-la kampo de Efron la ˘etido kiel tomban posedaĵon. 31 Tie oni enterigis Abrahamon kaj lian edzinon Sara, tie oni enterigis Isaakon
+la kampo de Efron la Ĥetido kiel tomban posedaĵon. 31 Tie oni enterigis Abrahamon kaj lian edzinon Sara, tie oni enterigis Isaakon
 
 kaj lian edzinon Rebeka, kaj tie mi enterigis Lean, 32 sur la kampo
 
-kaj en la kaverno sur ĝi, kiuj estas aĉetitaj de el la filoj de ˘et. 33 Kaj Jakob finis la ordonadon al siaj filoj, kaj li kunigis siajn piedojn sur la lito, kaj mortis kaj alkolektiĝis al sia popolo.
+kaj en la kaverno sur ĝi, kiuj estas aĉetitaj de el la filoj de Ĥet. 33 Kaj Jakob finis la ordonadon al siaj filoj, kaj li kunigis siajn piedojn sur la lito, kaj mortis kaj alkolektiĝis al sia popolo.
 
 ĉapitro
 
@@ -3399,7 +3391,7 @@ Kanaana vidis la funebron sur la placo Atad, ili diris: i estas granda funebro �
 
 estas transe de Jordan. 12 Kaj liaj infanoj faris kun li, kiel li ordonis al ili. 13 Kaj liaj filoj forportis lin en la landon Kanaanan, kaj enterigis lin en la kampa duobla kaverno, kiun Abraham aĉetis kune
 
-kun la kampo kiel tomban posedaĵon de el Efron la ˘etido, antaŭ
+kun la kampo kiel tomban posedaĵon de el Efron la Ĥetido, antaŭ
 
 Mamre.
 
@@ -3415,7 +3407,7 @@ ploris, kiam ili parolis al li. 18 Kaj iris liaj fratoj mem kaj ĵetis sin teren
 
 mi nutros vin kaj viajn infanojn. Kaj li konsolis ilin kaj parolis al ili kore.
 
-22 Kaj Jozef loĝis en Egiptujo, li kaj la domo de lia patro; kaj Jozef vivis cent dek jarojn. 23 Kaj Jozef vidis ĉe Efraim infanojn ĝis la tria generacio; ankaŭ la infanoj de Ma˛ir, filo de Manase, naskiĝis
+22 Kaj Jozef loĝis en Egiptujo, li kaj la domo de lia patro; kaj Jozef vivis cent dek jarojn. 23 Kaj Jozef vidis ĉe Efraim infanojn ĝis la tria generacio; ankaŭ la infanoj de Maĥir, filo de Manase, naskiĝis
 
 sur la genuoj de Jozef. 24 Kaj Jozef diris al siaj fratoj: Mi mortas, sed Dio rememoros vin, kaj elkondukos vin el ĉi tiu lando en la landon,
 
@@ -3430,7 +3422,7 @@ Eliro – Dua libro de Moseo
 
 1 Jen estas la nomoj de la filoj de Izrael, kiuj venis Egiptujon kun
 
-Jakob; ĉiu venis kun siaj domanoj: 2 Ruben, Simeon, Levi, kaj Jehuda; 3 Isaąr, Zebulun, kaj Benjamen; 4 Dan kaj Naftali, Gad kaj Aŝer.
+Jakob; ĉiu venis kun siaj domanoj: 2 Ruben, Simeon, Levi, kaj Jehuda; 3 Isaĥr, Zebulun, kaj Benjamen; 4 Dan kaj Naftali, Gad kaj Aŝer.
 
 5 Kaj la nombro de ĉiuj animoj, kiuj eliris el la lumbo de Jakob, estis sepdek; kaj Jozef estis jam en Egiptujo. 6 Kaj mortis Jozef kaj ĉiuj liaj fratoj kaj tiu tuta generacio. 7 Kaj la Izraelidoj fruktis kaj diskreskis kaj multiĝis kaj treege fortiĝis, kaj la lando pleniĝis de ili.
 
@@ -3507,7 +3499,7 @@ interligon kun Abraham, Isaak, kaj Jakob. 25 Kaj Dio rigardis la Izraelidojn, ka
 
 1 Moseo paŝtis la ŝafojn de Jitro, sia bopatro, pastro Midjana. Kaj li
 
-forkondukis la ŝafojn en malproksiman parton de la dezerto kaj venis al la Dia monto ˘oreb. 2 Kaj aperis al li anĝelo de la Eternulo en
+forkondukis la ŝafojn en malproksiman parton de la dezerto kaj venis al la Dia monto Ĥoreb. 2 Kaj aperis al li anĝelo de la Eternulo en
 
 flama fajro el la mezo de arbetaĵo. Kaj li vidis, ke jen la arbetaĵo brulas en la fajro, kaj tamen la arbetaĵo ne forbrulas. 3 Kaj Moseo diris: Mi iros kaj rigardos tiun grandan fenomenon, kial la arbetaĵo ne
 
@@ -3523,9 +3515,9 @@ kaŭze de ĝiaj premantoj; Mi scias ĝiajn suferojn. 8 Kaj Mi malsupreniris, por
 
 lando en landon bonan kaj vastan, en landon, en kiu fluas lakto kaj
 
-mielo, sur la lokon de la Kanaanidoj kaj la ˘etidoj kaj la Amoridoj
+mielo, sur la lokon de la Kanaanidoj kaj la Ĥetidoj kaj la Amoridoj
 
-kaj la Perizidoj kaj la ˘ividoj kaj la Jebusidoj. 9 Nun la krioj de la
+kaj la Perizidoj kaj la Ĥividoj kaj la Jebusidoj. 9 Nun la krioj de la
 
 Izraelidoj venis al Mi; kaj Mi vidis la turmentojn, per kiuj la Egiptoj turmentas ilin. 10 Iru do, Mi sendos vin al Faraono, kaj elkonduku Mian popolon la Izraelidojn el Egiptujo. 11 Kaj Moseo diris al
 
@@ -3546,15 +3538,13 @@ la Dio de viaj patroj, la Dio de Abraham, la Dio de Isaak, kaj la Dio
 
 de Jakob, sendis min al vi. Tia estas Mia nomo por eterne, kaj tia estas memoraĵo pri Mi por ĉiuj generacioj. 16 Iru, kaj kunvenigu la ĉefojn de Izrael, kaj diru al ili: La Eternulo, la Dio de viaj patroj, aperis al mi, la Dio de Abraham, Isaak, kaj Jakob, kaj Li diris: Mi atentis vin, kaj tion, kio estas farita al vi en Egiptujo. 17 Kaj Mi diris: Mi elirigos vin el la mizero de Egiptujo en la landon de la Kanaanidoj kaj
 
-la ˘etidoj kaj la Amoridoj kaj la Perizidoj kaj la ˘ividoj kaj la Jebusidoj, en landon, en kiu fluas lakto kaj mielo. 18 Kaj ili aŭskultos vian voĉon, kaj vi venos, vi kaj la ĉefoj de Izrael, al la reĝo de Egiptujo, kaj vi diros al li: La Eternulo, la Dio de la Hebreoj, vokis nin; lasu
+la Ĥetidoj kaj la Amoridoj kaj la Perizidoj kaj la Ĥividoj kaj la Jebusidoj, en landon, en kiu fluas lakto kaj mielo. 18 Kaj ili aŭskultos vian voĉon, kaj vi venos, vi kaj la ĉefoj de Izrael, al la reĝo de Egiptujo, kaj vi diros al li: La Eternulo, la Dio de la Hebreoj, vokis nin; lasu
 
 do nin iri vojon de tri tagoj en la dezerton, por ke ni faru oferon al
 
 la Eternulo, nia Dio. 19 Sed Mi scias, ke la reĝo de Egiptujo ne permesos al vi iri, se ne devigos lin forta mano. 20 Kaj Mi etendos Mian
 
-manon, kaj Mi batos Egiptujon per ĉiuj Miaj mirakloj, kiujn Mi faros meze de ĝi; kaj poste li lasos vin iri. 21 Kaj Mi donos al tiu popolo favoron de la Egiptoj; kaj kiam vi iros, vi ne iros kun malplenaj manoj. 22 ĉiu virino petos de sia najbarino kaj de sia samdoma-
-
-nino vazojn arĝentajn kaj vazojn orajn kaj vestojn; kaj vi metos tion
+manon, kaj Mi batos Egiptujon per ĉiuj Miaj mirakloj, kiujn Mi faros meze de ĝi; kaj poste li lasos vin iri. 21 Kaj Mi donos al tiu popolo favoron de la Egiptoj; kaj kiam vi iros, vi ne iros kun malplenaj manoj. 22 ĉiu virino petos de sia najbarino kaj de sia samdomanino vazojn arĝentajn kaj vazojn orajn kaj vestojn; kaj vi metos tion
 
 sur viajn filojn kaj sur viajn filinojn, kaj vi senhavigos la Egiptojn.
 
@@ -3672,9 +3662,7 @@ popolo, kaj Vi ne savis Vian popolon.
 
 1 Sed la Eternulo diris al Moseo: Nun vi vidos, kion Mi faros al Faraono; ĉar pro mano forta li foririgos ilin kaj pro mano forta li elpelos ilin el sia lando.
 
-2 Kaj Dio ekparolis al Moseo kaj diris al li: Mi estas la ETERNU-
-
-LO. 3 Mi aperis al Abraham, al Isaak, kaj al Jakob kiel Dio la Plejpotenca, sed Mian nomon ETERNULO Mi ne sciigis al ili. 4 Mi starigis Mian interligon kun ili, ke Mi donos al ili la landon Kanaanan,
+2 Kaj Dio ekparolis al Moseo kaj diris al li: Mi estas la ETERNULO. 3 Mi aperis al Abraham, al Isaak, kaj al Jakob kiel Dio la Plejpotenca, sed Mian nomon ETERNULO Mi ne sciigis al ili. 4 Mi starigis Mian interligon kun ili, ke Mi donos al ili la landon Kanaanan,
 
 la landon de ilia migrado, en kiu ili loĝis kiel fremduloj. 5 Kaj Mi
 
@@ -3695,22 +3683,20 @@ Faraono, la reĝo de Egiptujo, ke li ellasu la Izraelidojn el sia lando.
 
 aŭskultas min, kiel do min aŭskultos Faraono? kaj mi havas nelertajn lipojn. 13 Sed la Eternulo ekparolis al Moseo kaj Aaron, kaj donis al ili ordonojn por la Izraelidoj, kaj por Faraono, reĝo de Egiptujo, por elirigi la Izraelidojn el la lando Egipta.
 
-14 Jen estas la ĉefoj de iliaj familioj: la filoj de Ruben, unuenaskito de Izrael: ˘ano˛ kaj Palu, ˘ecron kaj Karmi. Tio estas la familioj de
+14 Jen estas la ĉefoj de iliaj familioj: la filoj de Ruben, unuenaskito de Izrael: Ĥanoĥ kaj Palu, Ĥecron kaj Karmi. Tio estas la familioj de
 
-Ruben. 15 Kaj la filoj de Simeon: Jemuel kaj Jamin kaj Ohad kaj Ja˛in
+Ruben. 15 Kaj la filoj de Simeon: Jemuel kaj Jamin kaj Ohad kaj Jaĥin
 
-kaj Coąr, kaj ŝaul, filo de Kanaanidino. Tio estas la familioj de Simeon. 16 Kaj jen estas la nomoj de la filoj de Levi laŭ ilia naskiĝo: Gerŝon kaj Kehat kaj Merari. La daŭro de la vivo de Levi estis cent tridek sep jaroj. 17 La filoj de Gerŝon: Libni kaj ŝimei, kun iliaj famili-oj. 18 Kaj la filoj de Kehat: Amram kaj Jichar kaj ˘ebron kaj Uziel.
+kaj Coĥr, kaj ŝaul, filo de Kanaanidino. Tio estas la familioj de Simeon. 16 Kaj jen estas la nomoj de la filoj de Levi laŭ ilia naskiĝo: Gerŝon kaj Kehat kaj Merari. La daŭro de la vivo de Levi estis cent tridek sep jaroj. 17 La filoj de Gerŝon: Libni kaj ŝimei, kun iliaj famili-oj. 18 Kaj la filoj de Kehat: Amram kaj Jichar kaj Ĥebron kaj Uziel.
 
-La daŭro de la vivo de Kehat estis cent tridek tri jaroj. 19 Kaj la filoj de Merari: Ma˛li kaj Muŝi. Tio estas la familioj de Levi laŭ ilia naskiĝo. 20 Amram prenis al si sian onklinon Joębed kiel edzinon, kaj
+La daŭro de la vivo de Kehat estis cent tridek tri jaroj. 19 Kaj la filoj de Merari: Maĥli kaj Muŝi. Tio estas la familioj de Levi laŭ ilia naskiĝo. 20 Amram prenis al si sian onklinon Joĥbed kiel edzinon, kaj
 
 ŝi naskis al li Aaronon kaj Moseon. La daŭro de la vivo de Amram
 
-estis cent tridek sep jaroj. 21 Kaj la filoj de Jichar: Kora˛ kaj Nefeg kaj Zi˛ri. 22 Kaj la filoj de Uziel: Miŝael kaj Elcafan kaj Sitri. 23 Aaron prenis al si Eliŝeban, filinon de Aminadab kaj fratinon de Na˛-
-
-ŝon, kiel edzinon, kaj ŝi naskis al li Nadabon kaj Abihun, Eleazaron
+estis cent tridek sep jaroj. 21 Kaj la filoj de Jichar: Koraĥ kaj Nefeg kaj Ziĥri. 22 Kaj la filoj de Uziel: Miŝael kaj Elcafan kaj Sitri. 23 Aaron prenis al si Eliŝeban, filinon de Aminadab kaj fratinon de Naĥŝon, kiel edzinon, kaj ŝi naskis al li Nadabon kaj Abihun, Eleazaron
 
 
-kaj Itamaron. 24 Kaj la filoj de Kora˛: Asir kaj Elkana kaj Abiasaf. Tio estas la familioj de la Kora˛idoj. 25 Eleazar, la filo de Aaron, prenis al si edzinon el la filinoj de Putiel, kaj ŝi naskis al li Pineąson. Tio estas la ĉefoj de la Leviidoj laŭ iliaj familioj. 26 Tio estas tiuj Aaron kaj Moseo, al kiuj la Eternulo diris: Elirigu la Izraelidojn el la lando Egipta laŭ iliaj taĉmentoj. 27 Tio estas ili, kiuj parolis al Faraono, reĝo de Egiptujo, por elirigi la Izraelidojn el Egiptujo; tio estas Moseo kaj Aaron.
+kaj Itamaron. 24 Kaj la filoj de Koraĥ: Asir kaj Elkana kaj Abiasaf. Tio estas la familioj de la Koraĥidoj. 25 Eleazar, la filo de Aaron, prenis al si edzinon el la filinoj de Putiel, kaj ŝi naskis al li Pineĥson. Tio estas la ĉefoj de la Leviidoj laŭ iliaj familioj. 26 Tio estas tiuj Aaron kaj Moseo, al kiuj la Eternulo diris: Elirigu la Izraelidojn el la lando Egipta laŭ iliaj taĉmentoj. 27 Tio estas ili, kiuj parolis al Faraono, reĝo de Egiptujo, por elirigi la Izraelidojn el Egiptujo; tio estas Moseo kaj Aaron.
 
 28 En tiu tago, kiam la Eternulo parolis al Moseo en la lando
 
@@ -4212,7 +4198,7 @@ eliris el Egiptujo, el la domo de sklaveco; ĉar per forta mano la Eternulo elko
 
 eliras, en la monato Abib. 5 Kaj kiam la Eternulo venigos vin en la
 
-landon de la Kanaanidoj kaj la ˘etidoj kaj la Amoridoj kaj la ˘ividoj kaj la Jebusidoj, pri kiu Li ĵuris al viaj patroj, ke Li donos al vi, en la landon, en kiu fluas lakto kaj mielo, tiam servu ĉi tiun servon
+landon de la Kanaanidoj kaj la Ĥetidoj kaj la Amoridoj kaj la Ĥividoj kaj la Jebusidoj, pri kiu Li ĵuris al viaj patroj, ke Li donos al vi, en la landon, en kiu fluas lakto kaj mielo, tiam servu ĉi tiun servon
 
 en ĉi tiu monato. 6 Dum sep tagoj manĝu macojn, kaj en la sepa
 
@@ -4263,7 +4249,7 @@ la fajra kolono dum la nokto.
 
 ĉapitro
 
-1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 Diru al la Izraelidoj, ke ili iru returne, kaj starigu sian tendaron antaŭ Pi-Ha˛irot, inter
+1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 Diru al la Izraelidoj, ke ili iru returne, kaj starigu sian tendaron antaŭ Pi-Haĥirot, inter
 
 Migdol kaj la maro, apud Baal-Cefon; tie ili stariĝu tendare super
 
@@ -4278,7 +4264,7 @@ tiam la koro de Faraono kaj de liaj servantoj turniĝis kontraŭ la popolon, kaj
 koron de Faraono, la reĝo de Egiptujo, kaj li postkuris la Izraelidojn;
 
 
-sed la Izraelidojn elirigis mano alta. 9 La Egiptoj postkuris ilin, kaj ĉiuj ĉevaloj kaj ĉaroj de Faraono kaj liaj rajdantoj kaj lia militistaro atingis ilin, kiam ili staris tendare super la maro, apud Pi-Ha˛irot antaŭ Baal-Cefon. 10 Kiam Faraono alproksimiĝis, tiam la Izraelidoj
+sed la Izraelidojn elirigis mano alta. 9 La Egiptoj postkuris ilin, kaj ĉiuj ĉevaloj kaj ĉaroj de Faraono kaj liaj rajdantoj kaj lia militistaro atingis ilin, kiam ili staris tendare super la maro, apud Pi-Haĥirot antaŭ Baal-Cefon. 10 Kiam Faraono alproksimiĝis, tiam la Izraelidoj
 
 levis siajn okulojn, kaj ekvidis, ke jen la Egiptoj iras post ili; kaj ili tre ektimis, kaj la Izraelidoj ekkriis al la Eternulo. 11 Kaj ili diris al Moseo: ĉu ne ekzistis tomboj en Egiptujo, ke vi prenis nin, por
 
@@ -4603,7 +4589,7 @@ Eternulo diris al Moseo: Preteriru antaŭ la popolo, kaj prenu kun
 
 vi kelkajn el la ĉefoj de Izrael, kaj vian bastonon, per kiu vi frapis la riveron, prenu en vian manon, kaj iru. 6 Jen Mi staros antaŭ vi tie
 
-super roko sur ˘oreb; kaj vi frapos la rokon, kaj eliros el ĝi akvo, kaj la popolo trs. Kaj Moseo faris tiel antaŭ la okuloj de la ĉefoj de
+super roko sur Ĥoreb; kaj vi frapos la rokon, kaj eliros el ĝi akvo, kaj la popolo trs. Kaj Moseo faris tiel antaŭ la okuloj de la ĉefoj de
 
 Izrael. 7 Kaj li donis al tiu loko la nomon Masa kaj Meriba, pro la
 
@@ -4613,9 +4599,9 @@ malpaco de la Izraelidoj, kaj pro tio, ke ili provis la Eternulon, dirante: ĉu 
 
 kiel diris al li Moseo, kaj batalis kontraŭ la Amalekidoj; kaj Moseo,
 
-Aaron, kaj ˘ur supreniris sur la supron de la monteto. 11 Kaj ĉiufoje, kiam Moseo levis sian manon, venkis Izrael; kaj kiam li mallevis sian manon, venkis Amalek. 12 Sed la manoj de Moseo estis
+Aaron, kaj Ĥur supreniris sur la supron de la monteto. 11 Kaj ĉiufoje, kiam Moseo levis sian manon, venkis Izrael; kaj kiam li mallevis sian manon, venkis Amalek. 12 Sed la manoj de Moseo estis
 
-pezaj; tial ili prenis ŝtonon kaj metis ĝin sub lin, kaj li sidiĝis sur ĝi; kaj Aaron kaj ˘ur subtenis liajn manojn, unu de unu flanko, la dua
+pezaj; tial ili prenis ŝtonon kaj metis ĝin sub lin, kaj li sidiĝis sur ĝi; kaj Aaron kaj Ĥur subtenis liajn manojn, unu de unu flanko, la dua
 
 de la dua flanko; kaj liaj manoj estis en ĝusta teniĝo ĝis la subiro de la suno. 13 Kaj Josuo senfortigis Amalekon kaj lian popolon per la
 
@@ -4735,9 +4721,7 @@ pli kaj pli forta; Moseo paroladis, kaj Dio respondadis al li per voĉo.
 
 20 Kaj la Eternulo malsupreniris sur la monton Sinaj, sur la supron
 
-de la monto; kaj la Eternulo vokis Moseon sur la supron de la monto, kaj Moseo supreniris. 21 Kaj la Eternulo diris al Moseo: Iru malsupren, avertu la popolon, ke ili ne translimiĝu perforte al la Eternulo, por vidi, ĉar tiam multaj el ili falus. 22 Eĉ la pastroj, kiuj alproksimiĝos al la Eternulo, sanktigu sin, por ke la Eternulo ne fra-
-
-kasu ilin. 23 Kaj Moseo diris al la Eternulo: La popolo ne povas supreniri sur la monton Sinaj, ĉar Vi avertis nin, dirante: Faru limon
+de la monto; kaj la Eternulo vokis Moseon sur la supron de la monto, kaj Moseo supreniris. 21 Kaj la Eternulo diris al Moseo: Iru malsupren, avertu la popolon, ke ili ne translimiĝu perforte al la Eternulo, por vidi, ĉar tiam multaj el ili falus. 22 Eĉ la pastroj, kiuj alproksimiĝos al la Eternulo, sanktigu sin, por ke la Eternulo ne frakasu ilin. 23 Kaj Moseo diris al la Eternulo: La popolo ne povas supreniri sur la monton Sinaj, ĉar Vi avertis nin, dirante: Faru limon
 
 ĉirkaŭ la monto, kaj sanktigu ĝin. 24 Sed la Eternulo diris al li: Iru
 
@@ -5046,7 +5030,7 @@ vizaĝo kaj aŭskultu lian voĉon; ne incitu lin, ĉar li ne pardonos vian
 
 pekon; ĉar Mia nomo estas en li. 22 Sed se vi aŭskultos lian voĉon,
 
-kaj faros ĉion, kion Mi diros, tiam Mi malamikos kontraŭ viaj malamikoj kaj premos viajn premantojn. 23 Kiam Mia anĝelo iros antaŭ vi, kaj Mi venigos vin al la Amoridoj, la ˘etidoj, la Perizidoj, la Kanaanidoj, la ˘ividoj, kaj la Jebusidoj, kaj Mi ilin ekstermos: 24 ne
+kaj faros ĉion, kion Mi diros, tiam Mi malamikos kontraŭ viaj malamikoj kaj premos viajn premantojn. 23 Kiam Mia anĝelo iros antaŭ vi, kaj Mi venigos vin al la Amoridoj, la Ĥetidoj, la Perizidoj, la Kanaanidoj, la Ĥividoj, kaj la Jebusidoj, kaj Mi ilin ekstermos: 24 ne
 
 adoru iliajn diojn kaj ne servu ilin, kaj ne agu kiel ili agas, sed frakasu ilin kaj detruu iliajn statuojn. 25 Kaj servu la Eternulon, vian
 
@@ -5058,7 +5042,7 @@ antaŭ vi, kaj Mi konfuzos ĉiun popolon, al kiu vi venos, kaj ĉiujn
 
 viajn malamikojn Mi turnos al vi dorse. 28 Kaj Mi sendos krabrojn
 
-antaŭ vi, kaj ili forpelos la ˘ividojn kaj la Kanaanidojn kaj la ˘etidojn de antaŭ vi. 29 Mi ne forpelos ilin de antaŭ vi en unu jaro, por
+antaŭ vi, kaj ili forpelos la Ĥividojn kaj la Kanaanidojn kaj la Ĥetidojn de antaŭ vi. 29 Mi ne forpelos ilin de antaŭ vi en unu jaro, por
 
 ke la tero ne fariĝu senhoma kaj por ke ne multiĝu kontraŭ vi la
 
@@ -5109,7 +5093,7 @@ ordonojn, kiujn Mi skribis, por instrui ilin. 13 Kaj leviĝis Moseo kaj
 
 lia servanto Josuo, kaj Moseo supreniris sur la monton de Dio.
 
-Kaj al la ĉefoj li diris: Restu ĉi tie, ĝis ni revenos al vi; kaj jen Aaron kaj ˘ur estas kun vi; kiu havas ian aferon, tiu venu al ili. 15 Kaj Moseo supreniris sur la monton, kaj nubo kovris la monton. 16 Kaj la
+Kaj al la ĉefoj li diris: Restu ĉi tie, ĝis ni revenos al vi; kaj jen Aaron kaj Ĥur estas kun vi; kiu havas ian aferon, tiu venu al ili. 15 Kaj Moseo supreniris sur la monton, kaj nubo kovris la monton. 16 Kaj la
 
 majesto de la Eternulo loĝis sur la monto Sinaj, kaj la nubo ĝvris dum ses tagoj; kaj Li vokis Moseon en la sepa tago el interne de
 
@@ -5298,9 +5282,7 @@ de la altaro, kiam oni ĝin portos. 8 Interne malplena faru ĝin el tabuloj; kie
 
 9 Kaj faru korton por la tabernaklo; sur la flanko suda estu kurtenoj por la korto, el tordita bisino; unu flanko havu la longon de
 
-cent ulnoj; 10 kaj ĝiaj dudek kolonoj kaj iliaj dudek bazoj estu el kupro; la hokoj de la kolonoj kaj iliaj ligiloj estu el arĝento. 11 Tiel same ankaŭ sur la norda flanko laŭlonge estu kurtenoj, havantaj la longon de cent ulnoj; kaj dudek kolonoj, kaj por ili dudek bazoj el kupro; la hokoj de la kolonoj kaj iliaj ligiloj estu el arĝento. 12 Sed laŭ-
-
-larĝe de la korto, sur la flanko okcidenta, estu kurtenoj, havantaj la
+cent ulnoj; 10 kaj ĝiaj dudek kolonoj kaj iliaj dudek bazoj estu el kupro; la hokoj de la kolonoj kaj iliaj ligiloj estu el arĝento. 11 Tiel same ankaŭ sur la norda flanko laŭlonge estu kurtenoj, havantaj la longon de cent ulnoj; kaj dudek kolonoj, kaj por ili dudek bazoj el kupro; la hokoj de la kolonoj kaj iliaj ligiloj estu el arĝento. 12 Sed laŭlarĝe de la korto, sur la flanko okcidenta, estu kurtenoj, havantaj la
 
 longon de kvindek ulnoj; dek kolonoj, kaj por ili dek bazoj. 13 Kaj
 
@@ -5335,7 +5317,7 @@ faru por Aaron vestojn, por sanktigi lin, ke li estu Mia pastro. 4 Kaj
 
 jen estas la vestoj, kiujn ili devas fari: surbrustaĵo, efodo, tuniko,
 
-˛itono teksita, cidaro, kaj zono. Kaj ili faru sanktajn vestojn por via frato Aaron kaj por liaj filoj, ke li estu Mia pastro. 5 Kaj ili prenu
+ĥitono teksita, cidaro, kaj zono. Kaj ili faru sanktajn vestojn por via frato Aaron kaj por liaj filoj, ke li estu Mia pastro. 5 Kaj ili prenu
 
 oron, kaj bluan, purpuran, kaj ruĝan teksaĵon, kaj bisinon.
 
@@ -5395,9 +5377,9 @@ maniero: SANKTA AL LA ETERNULO. 37 Kaj alfortikigu ĝin per
 
 laĉo el blua ŝtofo, ke ĝi estu sur la cidaro; sur la antaŭa flanko de la cidaro ĝi devas esti. 38 i estu sur la frunto de Aaron; kaj Aaron portados la pekon kontraŭ la sanktaĵoj, kiujn sanktigos la Izraelidoj en
 
-ĉiuj siaj sanktaj donoj; kaj ĝi estos sur lia frunto ĉiam, por ke la Eternulo ilin favoru. 39 Kaj teksu la ˛itonon el bisino, kaj faru la cidaron el bisino, kaj faru broditan zonon. 40 Kaj por la filoj de Aaron
+ĉiuj siaj sanktaj donoj; kaj ĝi estos sur lia frunto ĉiam, por ke la Eternulo ilin favoru. 39 Kaj teksu la ĥitonon el bisino, kaj faru la cidaron el bisino, kaj faru broditan zonon. 40 Kaj por la filoj de Aaron
 
-faru ˛itonojn, kaj faru por ili zonojn, kaj mitrojn faru por ili, por
+faru ĥitonojn, kaj faru por ili zonojn, kaj mitrojn faru por ili, por
 
 honoro kaj ornamo. 41 Kaj vestu per ili vian fraton Aaron kaj liajn
 
@@ -5417,14 +5399,14 @@ por servi en la sanktejo; por ke ili ne faru pekon kaj ne mortu. Eterna leĝo ĝ
 
 3 Kaj metu ilin en unu korbon, kaj venigu ilin en la korbo, kaj ankaŭ la bovidon kaj la du virŝafojn. 4 Kaj Aaronon kaj liajn filojn alvenigu al la pordo de la tabernaklo de kunveno, kaj lavu ilin per
 
-akvo. 5 Kaj prenu la vestojn, kaj metu sur Aaronon la ˛itonon kaj la
+akvo. 5 Kaj prenu la vestojn, kaj metu sur Aaronon la ĥitonon kaj la
 
 tunikon de la efodo kaj la efodon kaj la surbrustaĵon, kaj zonu lin
 
 per la zono de la efodo. 6 Kaj metu la cidaron sur lian kapon, kaj
 
 
-metu la sanktan kronon sur la cidaron. 7 Kaj prenu la oleon de sanktoleado, kaj verŝu sur lian kapon kaj sanktoleu lin. 8 Kaj liajn filojn alvenigu, kaj vestu ilin per la ˛itonoj. 9 Kaj zonu ilin per zono, Aaronon kaj liajn filojn, kaj alligu sur ili mitrojn, por ke al ili apartenu la pastreco laŭ eterna leĝo; kaj konsekru Aaronon kaj liajn filojn.
+metu la sanktan kronon sur la cidaron. 7 Kaj prenu la oleon de sanktoleado, kaj verŝu sur lian kapon kaj sanktoleu lin. 8 Kaj liajn filojn alvenigu, kaj vestu ilin per la ĥitonoj. 9 Kaj zonu ilin per zono, Aaronon kaj liajn filojn, kaj alligu sur ili mitrojn, por ke al ili apartenu la pastreco laŭ eterna leĝo; kaj konsekru Aaronon kaj liajn filojn.
 
 Kaj alvenigu la bovidon antaŭ la tabernaklon de kunveno, kaj Aaron kaj liaj filoj metu siajn manojn sur la kapon de la bovido. 11 Kaj
 
@@ -5527,9 +5509,7 @@ kornojn; kaj faru al ĝi oran kronon ĉirkaŭe. 4 Kaj du orajn ringojn
 
 faru al ĝi sub ĝia krono, sur ĝiaj du lateroj; sur du flankoj faru ilin; kaj ili estu ingoj por stangoj, per kiuj oni portu ĝin. 5 Kaj faru la
 
-stangojn el akacia ligno, kaj tegu ilin per oro. 6 Kaj starigu ĝin antaŭ la kurteno, kiu estas antaŭ la kesto de atesto, kontraŭ la fermoplato de la kesto de atesto, kie Mi aperados al vi. 7 Kaj Aaron incensadu sur ĝi aroman incenson; ĉiumatene, kiam li ordigos la lucer-
-
-nojn, li incensu. 8 Kaj kiam Aaron ekbruligos la lucernojn ĉirkaŭ
+stangojn el akacia ligno, kaj tegu ilin per oro. 6 Kaj starigu ĝin antaŭ la kurteno, kiu estas antaŭ la kesto de atesto, kontraŭ la fermoplato de la kesto de atesto, kie Mi aperados al vi. 7 Kaj Aaron incensadu sur ĝi aroman incenson; ĉiumatene, kiam li ordigos la lucernojn, li incensu. 8 Kaj kiam Aaron ekbruligos la lucernojn ĉirkaŭ
 
 vespero, li incensu; ĝi estu ĉiama incensado antaŭ la Eternulo en
 
@@ -5610,9 +5590,9 @@ por vi. 37 Kaj laŭ la incensaĵo, kiun vi faros, ne faru al vi alian similan; s
 
 1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 Jen, Mi vokis per la
 
-nomo Becalelon, filon de Uri, filo de ˘ur, el la tribo de Jehuda; 3 kaj Mi plenigis lin per Dia spirito, per saĝo kaj prudento kaj scio kaj ĉia arto, 4 por pripensi ideojn, por labori el oro kaj el arĝento kaj el kupro, 5 kaj por ĉizi ŝtonojn por enkadrigo, kaj por ĉizi lignon, por fari ĉian laboron. 6 Kaj jen Mi donis al li kiel helpanton Oholiabon, filon
+nomo Becalelon, filon de Uri, filo de Ĥur, el la tribo de Jehuda; 3 kaj Mi plenigis lin per Dia spirito, per saĝo kaj prudento kaj scio kaj ĉia arto, 4 por pripensi ideojn, por labori el oro kaj el arĝento kaj el kupro, 5 kaj por ĉizi ŝtonojn por enkadrigo, kaj por ĉizi lignon, por fari ĉian laboron. 6 Kaj jen Mi donis al li kiel helpanton Oholiabon, filon
 
-de A˛isama˛, el la tribo de Dan; kaj en la koron de ĉiu kompetentulo Mi enmetis saĝon, por ke ili faru ĉion, kion Mi ordonis al vi:
+de Aĥisamaĥ, el la tribo de Dan; kaj en la koron de ĉiu kompetentulo Mi enmetis saĝon, por ke ili faru ĉion, kion Mi ordonis al vi:
 
 la tabernaklon de kunveno kaj la keston de atesto kaj la fermoplaton sur ĝi kaj ĉiujn apartenaĵojn de la tabernaklo, 8 kaj la tablon kaj
 
@@ -5718,7 +5698,7 @@ bovidon, kiun faris Aaron.
 
 2 Kaj Mi sendos antaŭ vi anĝelon, kaj Mi forpelos la Kanaanidojn,
 
-la Amoridojn kaj la ˘etidojn kaj la Perizidojn, la ˘ividojn kaj la Jebusidojn. 3 Iru al lando, en kiu fluas lakto kaj mielo. Mi ne iros meze de vi; ĉar vi estas popolo malmolnuka, kaj Mi eble ekstermus vin
+la Amoridojn kaj la Ĥetidojn kaj la Perizidojn, la Ĥividojn kaj la Jebusidojn. 3 Iru al lando, en kiu fluas lakto kaj mielo. Mi ne iros meze de vi; ĉar vi estas popolo malmolnuka, kaj Mi eble ekstermus vin
 
 
 dum la vojo. 4 Kaj la popolo aŭdis tiun malbonan sciigon, kaj ili ekfunebris, kaj neniu metis sur sin siajn ornamaĵojn. 5 Kaj la Eternulo diris al Moseo: Diru al la Izraelidoj: Vi estas popolo malmolnuka; se Mi nur unu momenton irus meze de vi, Mi vin ekstermus;
@@ -5727,7 +5707,7 @@ nun demetu de vi viajn ornamaĵojn, kaj Mi rigardos, kion Mi faru
 
 kun vi. 6 Kaj la Izraelidoj demetis de si siajn ornamaĵojn antaŭ la
 
-monto ˘oreb.
+monto Ĥoreb.
 
 7 Moseo prenis la tabernaklon, kaj starigis ĝin ekster la tendaro,
 
@@ -5802,9 +5782,7 @@ al li la Eternulo, kaj li prenis en siajn manojn la du ŝtonajn tabelojn.
 
 5 Kaj la Eternulo malleviĝis en nubo, kaj Moseo stariĝis apud Li tie
 
-kaj alvokis la nomon de la Eternulo. 6 Kaj la Eternulo preteriris antaŭ li, kaj li ekkriis: Eternulo, Eternulo, Dio indulgema kaj kompatema, multepacienca, favorkora, kaj verema; 7 kiu konservas favorkorecon por miloj, pardonas kulpon kaj krimon kaj pekon, sed an-
-
-taŭ kiu neniu estas senkulpa; kiu punas la kulpon de patroj sur filoj
+kaj alvokis la nomon de la Eternulo. 6 Kaj la Eternulo preteriris antaŭ li, kaj li ekkriis: Eternulo, Eternulo, Dio indulgema kaj kompatema, multepacienca, favorkora, kaj verema; 7 kiu konservas favorkorecon por miloj, pardonas kulpon kaj krimon kaj pekon, sed antaŭ kiu neniu estas senkulpa; kiu punas la kulpon de patroj sur filoj
 
 kaj nepoj, en la tria kaj kvara generacioj! 8 Kaj rapide Moseo kliniĝis
 
@@ -5816,7 +5794,7 @@ tuta tero nek ĉe iuj gentoj; kaj la tuta popolo, en kies mezo vi estas, vidos l
 
 vi. 11 Observu tion, kion Mi ordonas al vi hodiaŭ. Jen Mi forpelas
 
-antaŭ vi la Amoridojn kaj la Kanaanidojn kaj la ˘etidojn kaj la Perizidojn kaj la ˘ividojn kaj la Jebusidojn. 12 Gardu vin, ke vi ne faru interligon kun la loĝantoj de la lando, en kiun vi venos, por ke tio
+antaŭ vi la Amoridojn kaj la Kanaanidojn kaj la Ĥetidojn kaj la Perizidojn kaj la Ĥividojn kaj la Jebusidojn. 12 Gardu vin, ke vi ne faru interligon kun la loĝantoj de la lando, en kiun vi venos, por ke tio
 
 ne fariĝu falilo inter vi; 13 sed iliajn altarojn detruu kaj iliajn statuojn rompu kaj iliajn sanktajn stangojn dishaku. 14 ĉar vi ne devas
 
@@ -5888,9 +5866,7 @@ al la Eternulo; ĉiu, kiu faros en ĝi laboron, estu mortigita. 3 Ne bruligu faj
 
 la Eternulo: ĉiu memvole alportu la oferdonon por la Eternulo: oron
 
-kaj arĝenton kaj kupron, 6 kaj bluan teksaĵon kaj purpuran kaj ruĝan, kaj bisinon kaj kapran lanon, 7 kaj virŝafajn felojn ruĝe kolorigitajn, kaj antilopajn felojn, kaj akacian lignon, 8 kaj oleon por lumigado, kaj aromaĵojn por la sankta oleo kaj por la bonodoraj incensoj, 9 kaj ŝtonojn oniksajn kaj ŝtonojn enkadrigeblajn por la efo-
-
-do kaj por la surbrustaĵo. 10 Kaj ĉiu el vi, kiu estas kompetentulo,
+kaj arĝenton kaj kupron, 6 kaj bluan teksaĵon kaj purpuran kaj ruĝan, kaj bisinon kaj kapran lanon, 7 kaj virŝafajn felojn ruĝe kolorigitajn, kaj antilopajn felojn, kaj akacian lignon, 8 kaj oleon por lumigado, kaj aromaĵojn por la sankta oleo kaj por la bonodoraj incensoj, 9 kaj ŝtonojn oniksajn kaj ŝtonojn enkadrigeblajn por la efodo kaj por la surbrustaĵo. 10 Kaj ĉiu el vi, kiu estas kompetentulo,
 
 venu kaj faru ĉion, kion ordonis la Eternulo: 11 la tabernaklon kaj
 
@@ -5937,11 +5913,11 @@ alportis oferon al la Eternulo.
 
 30 Kaj Moseo diris al la Izraelidoj: Jen, la Eternulo vokis per la
 
-nomo Becalelon, filon de Uri, filo de ˘ur, el la tribo de Jehuda; 31 kaj Li plenigis lin per Dia spirito, per saĝo kaj prudento, kaj scio kaj per ĉia arto, 32 por pripensi ideojn, por labori el oro kaj el arĝento kaj
+nomo Becalelon, filon de Uri, filo de Ĥur, el la tribo de Jehuda; 31 kaj Li plenigis lin per Dia spirito, per saĝo kaj prudento, kaj scio kaj per ĉia arto, 32 por pripensi ideojn, por labori el oro kaj el arĝento kaj
 
 el kupro, 33 kaj por ĉizi ŝtonojn por enkadrigo, kaj por ĉizi lignon,
 
-por fari ĉian artistan laboron. 34 Kaj Li donis al li la kapablon instrui, al li kaj al Oholiab, filo de A˛isama˛, el la tribo de Dan. 35 Li plenigis ilin per kompetenteco por farado de ĉia majstra laboro, por ĉia
+por fari ĉian artistan laboron. 34 Kaj Li donis al li la kapablon instrui, al li kaj al Oholiab, filo de Aĥisamaĥ, el la tribo de Dan. 35 Li plenigis ilin per kompetenteco por farado de ĉia majstra laboro, por ĉia
 
 talenta brodado sur teksaĵo blua kaj purpura kaj ruĝa kaj sur bisino, por teksado de ĉia laboraĵo kaj pripensado de ideoj.
 
@@ -6120,7 +6096,7 @@ kvar kupraj bazoj; iliaj hokoj estis el arĝento, iliaj kapoj estis tegitaj per 
 
 21 Jen estas la kalkulo pri la tabernaklo, la tabernaklo de atesto,
 
-kiu estis kalkulita laŭ la ordono de Moseo, por la servo de la Levidoj, sub la kontrolo de Itamar, filo de la pastro Aaron. 22 Kaj Becalel, filo de Uri, filo de ˘ur, el la tribo de Jehuda, faris ĉion, kion ordonis la Eternulo al Moseo; 23 kaj kun li Oholiab, filo de A˛isama˛,
+kiu estis kalkulita laŭ la ordono de Moseo, por la servo de la Levidoj, sub la kontrolo de Itamar, filo de la pastro Aaron. 22 Kaj Becalel, filo de Uri, filo de Ĥur, el la tribo de Jehuda, faris ĉion, kion ordonis la Eternulo al Moseo; 23 kaj kun li Oholiab, filo de Aĥisamaĥ,
 
 el la tribo de Dan, artista skulptisto, teksisto, kaj brodisto sur blua, purpura, kaj ruĝa teksaĵo, kaj sur bisino.
 
@@ -6130,10 +6106,7 @@ oro, kiu estis alportita kiel oferdonoj, prezentis la kvanton de dudek naŭ kika
 
 prezentis la kvanton de cent kikaroj kaj mil sepcent sepdek kvin
 
-sikloj laŭ la sankta siklo: 26 po unu bek’o, tio estas po duono de siklo laŭ la sankta siklo, por ĉiu kapo, de ĉiuj, kiuj trapasis la kalkulon, kiuj havis la aĝon de dudek jaroj kaj pli, de sescent tri mil kvincent kvindek homoj. 27 Cent kikaroj da arĝento estis uzitaj por elfandi la bazojn de la sanktejo kaj la bazojn de la kurteno; cent ba-
-
-
-zoj el cent kikaroj, po unu kikaro por bazo. 28 Kaj el mil sepcent
+sikloj laŭ la sankta siklo: 26 po unu bek’o, tio estas po duono de siklo laŭ la sankta siklo, por ĉiu kapo, de ĉiuj, kiuj trapasis la kalkulon, kiuj havis la aĝon de dudek jaroj kaj pli, de sescent tri mil kvincent kvindek homoj. 27 Cent kikaroj da arĝento estis uzitaj por elfandi la bazojn de la sanktejo kaj la bazojn de la kurteno; cent bazoj el cent kikaroj, po unu kikaro por bazo. 28 Kaj el mil sepcent
 
 sepdek kvin sikloj estis faritaj hokoj por la kolonoj kaj estis tegitaj iliaj kapoj kaj estis faritaj ligaĵoj inter ili. 29 Kaj da oferdonita kupro estis sepdek kikaroj kaj du mil kvarcent sikloj. 30 Kaj li faris el ĝi la bazojn por la pordo de la tabernaklo de kunveno kaj la kupran altaron kaj la kupran kradon por ĝi kaj ĉiujn apartenaĵojn de la altaro,
 
@@ -6199,7 +6172,7 @@ la tuniko, ĉirkaŭe inter la granatoj; 26 tintilon kaj granaton, tintilon
 
 kaj granaton sur la malsupra rando de la tuniko, ĉirkaŭe, por la servado; kiel la Eternulo ordonis al Moseo.
 
-27 Kaj ili faris la ˛itonon el bisino, teksitan, por Aaron kaj liaj filoj, 28 kaj la cidaron el bisino, kaj la ornamajn mitrojn el bisino, kaj la
+27 Kaj ili faris la ĥitonon el bisino, teksitan, por Aaron kaj liaj filoj, 28 kaj la cidaron el bisino, kaj la ornamajn mitrojn el bisino, kaj la
 
 linajn pantalonojn el tordita bisino, 29 kaj la zonon el tordita bisino kaj el blua, purpura, kaj ruĝa teksaĵo, broditan; kiel la Eternulo
 
@@ -6264,7 +6237,7 @@ ke ĝi estu sankta. 10 Kaj sanktoleu la altaron de bruloferoj kun ĉiuj
 
 12 Kaj alkonduku Aaronon kaj liajn filojn al la eniro de la tabernaklo de kunveno, kaj lavu ilin per akvo. 13 Kaj vestu Aaronon per la
 
-sanktaj vestoj kaj sanktoleu lin kaj sanktigu lin, ke li estu Mia pastro. 14 Kaj liajn filojn alkonduku, kaj vestu ilin per ˛itonoj. 15 Kaj
+sanktaj vestoj kaj sanktoleu lin kaj sanktigu lin, ke li estu Mia pastro. 14 Kaj liajn filojn alkonduku, kaj vestu ilin per ĥitonoj. 15 Kaj
 
 sanktoleu ilin, kiel vi sanktoleis ilian patron, ke ili estu Miaj pastroj; kaj ilia sanktoleiteco estu por ili por eterna pastreco en iliaj generacioj. 16 Kaj Moseo faris konforme al ĉio, kion la Eternulo al li ordonis; tiel li faris.
 
@@ -6745,15 +6718,13 @@ sur la monto Sinaj, kiam Li ordonis al la Izraelidoj en la dezerto Sinaja, ke il
 
 1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 Prenu Aaronon kaj
 
-liajn filojn kune kun li kaj la vestojn kaj la sanktan oleon kaj bovidon por pekofero kaj du virŝafojn kaj korbon da macoj. 3 Kaj la tutan komunumon kunvenigu ĉe la eniro de la tabernaklo de kunveno. 4 Kaj Moseo faris, kiel la Eternulo al li ordonis; kaj la komunu-
-
-mo kolektiĝis ĉe la eniro de la tabernaklo de kunveno. 5 Kaj Moseo
+liajn filojn kune kun li kaj la vestojn kaj la sanktan oleon kaj bovidon por pekofero kaj du virŝafojn kaj korbon da macoj. 3 Kaj la tutan komunumon kunvenigu ĉe la eniro de la tabernaklo de kunveno. 4 Kaj Moseo faris, kiel la Eternulo al li ordonis; kaj la komunumo kolektiĝis ĉe la eniro de la tabernaklo de kunveno. 5 Kaj Moseo
 
 diris al la komunumo: Jen estas tio, kion la Eternulo ordonis fari.
 
 Kaj Moseo alvenigis Aaronon kaj liajn filojn, kaj li lavis ilin per akvo.
 
-7 Kaj li metis sur lin la ˛itonon kaj zonis lin per zono kaj vestis lin per la tuniko kaj metis sur lin la efodon kaj zonis lin per la zono de
+7 Kaj li metis sur lin la ĥitonon kaj zonis lin per zono kaj vestis lin per la tuniko kaj metis sur lin la efodon kaj zonis lin per la zono de
 
 la efodo kaj alfortikigis per ĝi la efodon sur li. 8 Kaj li metis sur lin la surbrustaĵon, kaj sur la surbrustaĵon la signojn de lumo kaj de
 
@@ -6763,14 +6734,12 @@ la Eternulo ordonis al Moseo. 10 Kaj Moseo prenis la sanktan oleon, kaj sanktole
 
 ĝian piedestalon, por sanktigi ilin. 12 Kaj li verŝis iom el la sankta
 
-oleo sur la kapon de Aaron, kaj li ŝmiris lin, por sanktigi lin. 13 Kaj Moseo alvenigis la filojn de Aaron kaj vestis ilin per ˛itonoj kaj zonis ilin per zonoj kaj alligis sur ili mitrojn, kiel la Eternulo ordonis al Moseo. 14 Kaj li alkondukis la propekan bovidon, kaj Aaron kaj
+oleo sur la kapon de Aaron, kaj li ŝmiris lin, por sanktigi lin. 13 Kaj Moseo alvenigis la filojn de Aaron kaj vestis ilin per ĥitonoj kaj zonis ilin per zonoj kaj alligis sur ili mitrojn, kiel la Eternulo ordonis al Moseo. 14 Kaj li alkondukis la propekan bovidon, kaj Aaron kaj
 
 liaj filoj metis siajn manojn sur la kapon de la propeka bovido. 15 Kaj Moseo ĝin buĉis, kaj li prenis iom el la sango kaj metis per sia fingro sur la kornojn de la altaro ĉirkaŭe kaj pekliberigis la altaron; kaj la ceteran sangon li elverŝis ĉe la bazo de la altaro, kaj sanktigis ĉi tiun, por pekliberigi ĝin. 16 Kaj li prenis la tutan sebon, kiu estis sur la internaĵoj, kaj la reton de la hepato, kaj ambaŭ renojn kaj ilian sebon,
 
 
-kaj Moseo bruligis tion sur la altaro. 17 Kaj la bovidon kaj ĝian felon kaj ĝian karnon kaj ĝian malpuraĵon li forbruligis per fajro ekster la tendaro, kiel la Eternulo ordonis al Moseo. 18 Kaj li alkondukis la virŝafon de brulofero; kaj Aaron kaj liaj filoj metis siajn ma-
-
-nojn sur la kapon de la virŝafo. 19 Kaj Moseo ĝin buĉis, kaj aspergis
+kaj Moseo bruligis tion sur la altaro. 17 Kaj la bovidon kaj ĝian felon kaj ĝian karnon kaj ĝian malpuraĵon li forbruligis per fajro ekster la tendaro, kiel la Eternulo ordonis al Moseo. 18 Kaj li alkondukis la virŝafon de brulofero; kaj Aaron kaj liaj filoj metis siajn manojn sur la kapon de la virŝafo. 19 Kaj Moseo ĝin buĉis, kaj aspergis
 
 per la sango la altaron ĉirkaŭe. 20 Kaj la virŝafon li dishakis en partojn, kaj Moseo ekbruligis la kapon kaj la partojn kaj la grason.
 
@@ -6891,7 +6860,7 @@ Eternulo, kiam Li diris: Per Miaj proksimuloj Mi sanktiĝos kaj antaŭ la tuta p
 
 alvokis Miŝaelon kaj Elcafanon, filojn de Uziel, onklo de Aaron, kaj
 
-li diris al ili: Aliru, elportu viajn fratojn el la sanktejo ekster la tendaron. 5 Kaj ili aliris kaj elportis ilin en iliaj ˛itonoj ekster la tendaron, kiel diris Moseo. 6 Kaj Moseo diris al Aaron kaj al liaj filoj Eleazar kaj Itamar: Viajn kapojn ne nudigu kaj viajn vestojn ne disŝiru,
+li diris al ili: Aliru, elportu viajn fratojn el la sanktejo ekster la tendaron. 5 Kaj ili aliris kaj elportis ilin en iliaj ĥitonoj ekster la tendaron, kiel diris Moseo. 6 Kaj Moseo diris al Aaron kaj al liaj filoj Eleazar kaj Itamar: Viajn kapojn ne nudigu kaj viajn vestojn ne disŝiru,
 
 por ke vi ne mortu kaj por ke Li ne koleru la tutan komunumon; sed
 
@@ -6984,7 +6953,7 @@ por vi.
 
 kaj la geko kaj la monitoro kaj la uromastiko kaj la sk kaj la
 
-ąmeleono. 31 Tiuj estas la malpuraj por vi inter ĉiuj rampaĵoj; ĉiu,
+ĥmeleono. 31 Tiuj estas la malpuraj por vi inter ĉiuj rampaĵoj; ĉiu,
 
 kiu ektuŝos ilin post ilia morto, estos malpura ĝis la vespero. 32 Kaj
 
@@ -7466,15 +7435,13 @@ estas sur la kesto, por ke li ne mortu; ĉar en nubo Mi aperados super la fermop
 
 bovido por pekofero kaj kun virŝafo por brulofero. 4 Sanktan linan
 
-˛itonon li surmetu sur sin, kaj linaj pantalonoj estu sur lia korpo,
+ĥitonon li surmetu sur sin, kaj linaj pantalonoj estu sur lia korpo,
 
 kaj per lina zono li zonu sin, kaj linan cidaron li havu sur la kapo:
 
 tio estas sanktaj vestoj. Kaj li banu en akvo sian korpon kaj surmetu
 
-ilin sur sin. 5 Kaj de la komunumo de la Izraelidoj li prenu du kaprojn por pekofero kaj unu virŝafon por brulofero. 6 Kaj Aaron alportos sian bovidon de pekofero, kaj pekliberigos sin kaj sian domon. 7 Kaj li prenos la du kaprojn, kaj starigos ilin antaŭ la Eternu-
-
-lo, ĉe la pordo de la tabernaklo de kunveno. 8 Kaj Aaron faros lotojn pri la du kaproj: unu loton por la Eternulo kaj la duan loton por
+ilin sur sin. 5 Kaj de la komunumo de la Izraelidoj li prenu du kaprojn por pekofero kaj unu virŝafon por brulofero. 6 Kaj Aaron alportos sian bovidon de pekofero, kaj pekliberigos sin kaj sian domon. 7 Kaj li prenos la du kaprojn, kaj starigos ilin antaŭ la Eternulo, ĉe la pordo de la tabernaklo de kunveno. 8 Kaj Aaron faros lotojn pri la du kaproj: unu loton por la Eternulo kaj la duan loton por
 
 Azazel. 9 Kaj Aaron alportos la kapron, sur kiun falis la loto por la
 
@@ -7647,7 +7614,7 @@ alproksimiĝu, por malkovri ŝian nudecon. 20 Kaj kun la edzino de
 
 via proksimulo ne kuŝu pro semo, malpuriĝante kun ŝi. 21 Kaj el via
 
-idaro ne fordonu oferon al Mole˛, kaj ne malhonoru la nomon de
+idaro ne fordonu oferon al Moleĥ, kaj ne malhonoru la nomon de
 
 via Dio: Mi estas la Eternulo. 22 Kaj kun virseksulo ne kuŝu, kiel oni
 
@@ -7754,17 +7721,15 @@ kaj ĉiujn Miajn decidojn kaj plenumu ilin: Mi estas la Eternulo.
 
 ĉapitro
 
-1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 Al la Izraelidoj diru: ĉiu el la Izraelidoj, kaj el la fremduloj, kiuj loĝas inter la Izraelidoj, kiu donos iun el siaj idoj al Mole˛, mortu; la popolo de la lando
+1 Kaj la Eternulo ekparolis al Moseo, dirante: 2 Al la Izraelidoj diru: ĉiu el la Izraelidoj, kaj el la fremduloj, kiuj loĝas inter la Izraelidoj, kiu donos iun el siaj idoj al Moleĥ, mortu; la popolo de la lando
 
 mortigu lin per ŝtonoj. 3 Mi turnos Mian vizaĝon kontraŭ tiun homon, kaj Mi ekstermos lin el inter lia popolo pro tio, ke el siaj idoj
 
-li donis al Mole˛, por malpurigi Mian sanktejon kaj malhonori Mian sanktan nomon. 4 Kaj se la popolo de la lando kovros siajn okulojn for de tiu homo, kiam li donos iun el siaj idoj al Mole˛, kaj ne
+li donis al Moleĥ, por malpurigi Mian sanktejon kaj malhonori Mian sanktan nomon. 4 Kaj se la popolo de la lando kovros siajn okulojn for de tiu homo, kiam li donos iun el siaj idoj al Moleĥ, kaj ne
 
 mortigos lin: 5 tiam Mi turnos Mian vizaĝon kontraŭ tiun homon
 
-kaj kontraŭ lian familion, kaj Mi ekstermos lin, kaj ĉiujn, kiuj malĉastos, imitante lin en la malĉastado por Mole˛, el inter ilia popolo. 6 Kaj se iu animo sin turnos al magiistoj kaj sorĉistoj, por malĉasti sub ilia gvido, tiam Mi turnos Mian vizaĝon kontraŭ tiun ani-
-
-mon kaj ekstermos ĝin el inter ĝia popolo. 7 Sanktigu vin kaj estu
+kaj kontraŭ lian familion, kaj Mi ekstermos lin, kaj ĉiujn, kiuj malĉastos, imitante lin en la malĉastado por Moleĥ, el inter ilia popolo. 6 Kaj se iu animo sin turnos al magiistoj kaj sorĉistoj, por malĉasti sub ilia gvido, tiam Mi turnos Mian vizaĝon kontraŭ tiun animon kaj ekstermos ĝin el inter ĝia popolo. 7 Sanktigu vin kaj estu
 
 sanktaj, ĉar Mi estas la Eternulo, via Dio. 8 Kaj observu Miajn leĝojn
 
@@ -8173,9 +8138,7 @@ jaro; ne semu, kaj ne rikoltu tion, kio mem elkreskis, kaj ne deprenu la berojn 
 
 estas, sankta ĝi estu por vi; de la kampo manĝu ĝiajn produktaĵojn.
 
-13 En tiu jubilea jaro ĉiu revenu al sia posedaĵo. 14 Kaj se vi ion vendos al via proksimulo, aŭ se vi aĉetos el la manoj de via proksimulo, unu ne malprofitigu la alian. 15 Laŭ la kalkulo de la jaroj post la jubileo aĉetu de via proksimulo; laŭ la kalkulo de la jaroj de produk-tado li vendu al vi. 16 Laŭ la multeco de la jaroj pligrandigu la prezon, kaj ju pli malmultaj estas la jaroj, des pli malgrandigu la prezon; ĉar la nombron de la rikoltoj li vendas al vi. 17 Kaj ne malprofi-
-
-tigu unu la alian, kaj timu vian Dion; ĉar Mi estas la Eternulo, via
+13 En tiu jubilea jaro ĉiu revenu al sia posedaĵo. 14 Kaj se vi ion vendos al via proksimulo, aŭ se vi aĉetos el la manoj de via proksimulo, unu ne malprofitigu la alian. 15 Laŭ la kalkulo de la jaroj post la jubileo aĉetu de via proksimulo; laŭ la kalkulo de la jaroj de produk-tado li vendu al vi. 16 Laŭ la multeco de la jaroj pligrandigu la prezon, kaj ju pli malmultaj estas la jaroj, des pli malgrandigu la prezon; ĉar la nombron de la rikoltoj li vendas al vi. 17 Kaj ne malprofitigu unu la alian, kaj timu vian Dion; ĉar Mi estas la Eternulo, via
 
 Dio. 18 Kaj plenumu Miajn leĝojn, kaj Miajn decidojn observu kaj
 
@@ -8421,7 +8384,7 @@ taksos, tiel ĝi restu. 15 Sed se la dediĉinto volos elaĉeti sian domon, tiam 
 
 taksado devas esti proporcia al ĝia semitaĵo: pro semitaĵo en la
 
-kvanto de ˛omero da hordeo estu la takso kvindek sikloj da arĝento. 17 Se de jubilea jaro li dediĉas sian kapon, tiam la afero restu laŭ via taksado. 18 Sed se post la jubilea jaro li dediĉos sian kampon,
+kvanto de ĥomero da hordeo estu la takso kvindek sikloj da arĝento. 17 Se de jubilea jaro li dediĉas sian kapon, tiam la afero restu laŭ via taksado. 18 Sed se post la jubilea jaro li dediĉos sian kampon,
 
 tiam la pastro kalkulu al li la monon laŭ la jaroj, kiuj restas ĝis la
 
@@ -8493,13 +8456,13 @@ la nomoj de la viroj, kiuj staros kun vi: de Ruben staru Elicur, filo
 
 de ŝedeur; 6 de Simeon, ŝelumiel, filo de Curiŝadaj; 7 de Jehuda,
 
-Na˛ŝon, filo de Aminadab; 8 de Isaąr, Netanel, filo de Cuar; 9 de
+Naĥŝon, filo de Aminadab; 8 de Isaĥr, Netanel, filo de Cuar; 9 de
 
-Zebulun, Eliab, filo de ˘elon; 10 de la filoj de Jozef: de Efraim, Eliŝa-ma, filo de Amihud; de Manase, Gamliel, filo de Pedacur; 11 de Benjamen, Abidan, filo de Gideoni; 12 de Dan, A˛iezer, filo de Amiŝadaj;
+Zebulun, Eliab, filo de Ĥelon; 10 de la filoj de Jozef: de Efraim, Eliŝa-ma, filo de Amihud; de Manase, Gamliel, filo de Pedacur; 11 de Benjamen, Abidan, filo de Gideoni; 12 de Dan, Aĥiezer, filo de Amiŝadaj;
 
-13 de Aŝer, Pagiel, filo de O˛ran; 14 de Gad, Eljasaf, filo de Deuel;
+13 de Aŝer, Pagiel, filo de Oĥran; 14 de Gad, Eljasaf, filo de Deuel;
 
-de Naftali, A˛ira, filo de Enan. 16 Tio estas la distingitoj el la komunumo, la estroj de la triboj de siaj patroj, la ĉefoj de la miloj de Izrael. 17 Kaj Moseo kaj Aaron prenis tiujn virojn, cititajn laŭ iliaj nomoj.
+de Naftali, Aĥira, filo de Enan. 16 Tio estas la distingitoj el la komunumo, la estroj de la triboj de siaj patroj, la ĉefoj de la miloj de Izrael. 17 Kaj Moseo kaj Aaron prenis tiujn virojn, cititajn laŭ iliaj nomoj.
 
 18 Kaj la tutan komunumon ili kunvenigis en la unua tago de la dua
 
@@ -8530,9 +8493,9 @@ militkapablaj, 25 prezentis en la tribo de Gad la nombron de kvardek kvin mil se
 
 sepdek kvar mil sescent.
 
-28 La filoj de Isaąr laŭ sia deveno, laŭ siaj familioj, laŭ siaj patrodomoj, laŭ la nombro da nomoj, en la aĝo de dudek jaroj kaj pli,
+28 La filoj de Isaĥr laŭ sia deveno, laŭ siaj familioj, laŭ siaj patrodomoj, laŭ la nombro da nomoj, en la aĝo de dudek jaroj kaj pli,
 
-ĉiuj militkapablaj, 29 prezentis en la tribo de Isaąr la nombron de
+ĉiuj militkapablaj, 29 prezentis en la tribo de Isaĥr la nombron de
 
 kvindek kvar mil kvarcent.
 
@@ -8612,11 +8575,11 @@ de sia patrodomo; iom malproksime ĉirkaŭ la tabernaklo de kunveno ili starigu 
 
 tendare la standardo de la tendaro de Jehuda, laŭ iliaj taĉmentoj;
 
-kaj la princo de la Jehudaidoj estas Na˛ŝon, filo de Aminadab; 4 kaj
+kaj la princo de la Jehudaidoj estas Naĥŝon, filo de Aminadab; 4 kaj
 
-lia taĉmento kaj ĝiaj kalkulitoj estas sepdek kvar mil sescent. 5 Apude staru la tribo de Isaąr; kaj la princo de la Isaąridoj estas Netanel, filo de Cuar; 6 kaj lia taĉmento kaj ĝiaj kalkulitoj estas kvindek kvar mil kvarcent. 7 Poste la tribo de Zebulun; kaj la princo de
+lia taĉmento kaj ĝiaj kalkulitoj estas sepdek kvar mil sescent. 5 Apude staru la tribo de Isaĥr; kaj la princo de la Isaĥridoj estas Netanel, filo de Cuar; 6 kaj lia taĉmento kaj ĝiaj kalkulitoj estas kvindek kvar mil kvarcent. 7 Poste la tribo de Zebulun; kaj la princo de
 
-la Zebulunidoj estas Eliab, filo de ˘elon; 8 kaj lia taĉmento kaj ĝiaj
+la Zebulunidoj estas Eliab, filo de Ĥelon; 8 kaj lia taĉmento kaj ĝiaj
 
 kalkulitoj estas kvindek sep mil kvarcent. 9 ĉiuj kalkulitoj de la tendaro de Jehuda estas cent okdek ses mil kvarcent laŭ iliaj taĉmentoj; ili elmoviĝu la unuaj.
 
@@ -8639,9 +8602,7 @@ Levidoj inter la tendaroj; kiel ili staros tendare, tiel ili elmoviĝu, ĉiu la�
 
 18 La standardo de la tendaro de Efraim, laŭ iliaj taĉmentoj, estu
 
-okcidente; kaj la princo de la Efraimidoj estas Eliŝama, filo de Amihud; 19 kaj lia taĉmento kaj ĝiaj kalkulitoj estas kvardek mil kvincent. 20 Apude estu la tribo de Manase; kaj la princo de la Manaseidoj estas Gamliel, filo de Pedacur; 21 kaj lia taĉmento kaj ĝiaj kalku-
-
-litoj estas tridek du mil ducent. 22 Poste la tribo de Benjamen; kaj
+okcidente; kaj la princo de la Efraimidoj estas Eliŝama, filo de Amihud; 19 kaj lia taĉmento kaj ĝiaj kalkulitoj estas kvardek mil kvincent. 20 Apude estu la tribo de Manase; kaj la princo de la Manaseidoj estas Gamliel, filo de Pedacur; 21 kaj lia taĉmento kaj ĝiaj kalkulitoj estas tridek du mil ducent. 22 Poste la tribo de Benjamen; kaj
 
 la princo de la Benjamenidoj estas Abidan, filo de Gideoni; 23 kaj lia
 
@@ -8649,17 +8610,17 @@ taĉmento kaj ĝiaj kalkulitoj estas tridek kvin mil kvarcent. 24 ĉiuj
 
 kalkulitoj de la tendaro de Efraim estas cent ok mil cent laŭ iliaj taĉmentoj; ili elmoviĝu la triaj.
 
-25 La standardo de la tendaro de Dan estu norde, laŭ iliaj taĉmentoj; kaj la princo de la Danidoj estas A˛iezer, filo de Amiŝadaj;
+25 La standardo de la tendaro de Dan estu norde, laŭ iliaj taĉmentoj; kaj la princo de la Danidoj estas Aĥiezer, filo de Amiŝadaj;
 
 26 kaj lia taĉmento kaj ĝiaj kalkulitoj estas sesdek du mil sepcent.
 
 Apude staru tendare la tribo de Aŝer; kaj la princo de la Aŝeridoj
 
-estas Pagiel, filo de O˛ran; 28 kaj lia taĉmento kaj ĝiaj kalkulitoj
+estas Pagiel, filo de Oĥran; 28 kaj lia taĉmento kaj ĝiaj kalkulitoj
 
 estas kvardek unu mil kvincent. 29 Poste la tribo de Naftali; kaj la
 
-princo de la Naftaliidoj estas A˛ira, filo de Enan; 30 kaj lia taĉmento kaj ĝiaj kalkulitoj estas kvindek tri mil kvarcent. 31 ĉiuj kalkulitoj de la tendaro de Dan estas cent kvindek sep mil sescent; ili elmoviĝu
+princo de la Naftaliidoj estas Aĥira, filo de Enan; 30 kaj lia taĉmento kaj ĝiaj kalkulitoj estas kvindek tri mil kvarcent. 31 ĉiuj kalkulitoj de la tendaro de Dan estas cent kvindek sep mil sescent; ili elmoviĝu
 
 la lastaj kun siaj standardoj.
 
@@ -8705,7 +8666,7 @@ homo ĝis bruto; Miaj ili estu: Mi estas la Eternulo.
 
 14 Kaj la Eternulo ekparolis al Moseo en la dezerto Sinaj, dirante: 15 Prikalkulu la Levidojn laŭ iliaj patrodomoj, laŭ iliaj familioj; ĉiun virseksulon en la aĝo de unu monato kaj pli prikalkulu. 16 Kaj
 
-Moseo prikalkulis ilin laŭ la diro de la Eternulo, kiel estis ordonite. 17 Kaj jenaj estis la filoj de Levi laŭ iliaj nomoj: Gerŝon kaj Kehat kaj Merari. 18 Kaj jen estas la nomoj de la filoj de Gerŝon laŭ iliaj familioj: Libni kaj ŝimei. 19 Kaj la filoj de Kehat laŭ iliaj familioj: Amram kaj Jichar, ˘ebron kaj Uziel. 20 Kaj la filoj de Merari laŭ iliaj familioj: Ma˛li kaj Muŝi. Tio estas la familioj de Levi laŭ iliaj patrodomoj.
+Moseo prikalkulis ilin laŭ la diro de la Eternulo, kiel estis ordonite. 17 Kaj jenaj estis la filoj de Levi laŭ iliaj nomoj: Gerŝon kaj Kehat kaj Merari. 18 Kaj jen estas la nomoj de la filoj de Gerŝon laŭ iliaj familioj: Libni kaj ŝimei. 19 Kaj la filoj de Kehat laŭ iliaj familioj: Amram kaj Jichar, Ĥebron kaj Uziel. 20 Kaj la filoj de Merari laŭ iliaj familioj: Maĥli kaj Muŝi. Tio estas la familioj de Levi laŭ iliaj patrodomoj.
 
 21 De Gerŝon la familio de la Libniidoj kaj la familio de la ŝimeiidoj; tio estas la familioj de la Gerŝonidoj. 22 Iliaj kalkulitoj laŭ la nombro de ĉiuj virseksuloj en la aĝo de unu monato kaj pli prezen-tas la nombron de sep mil kvincent. 23 La familioj de la Gerŝonidoj
 
@@ -8723,7 +8684,7 @@ tabernaklo kaj ĉirkaŭ la altaro, kaj la ŝnuroj kun ĉiuj aranĝaĵoj.
 
 27 Kaj de Kehat estas la familio de la Amramidoj kaj la familio de
 
-la Jicharidoj kaj la familio de la ˘ebronidoj kaj la familio de la Uzielidoj; tio estas la familioj de la Kehatidoj. 28 Laŭ la nombro de ĉiuj virseksuloj en la aĝo de unu monato kaj pli ili estas ok mil sescent,
+la Jicharidoj kaj la familio de la Ĥebronidoj kaj la familio de la Uzielidoj; tio estas la familioj de la Kehatidoj. 28 Laŭ la nombro de ĉiuj virseksuloj en la aĝo de unu monato kaj pli ili estas ok mil sescent,
 
 plenumantaj gardadon de la sanktejo. 29 La familioj de la Kehatidoj
 
@@ -8734,11 +8695,11 @@ de Uziel. 31 Kaj sub ilia gardado estu la kesto kaj la tablo kaj la kandelabro k
 
 estroj de la Levidoj estas Eleazar, filo de la pastro Aaron; li kontrolas la plenumantojn de la gardado de la sanktejo.
 
-33 De Merari estas la familio de la Ma˛liidoj kaj la familio de la
+33 De Merari estas la familio de la Maĥliidoj kaj la familio de la
 
 Muŝiidoj; tio estas la familioj de Merari. 34 Kaj iliaj kalkulitoj laŭ la nombro de ĉiuj virseksuloj en la aĝo de unu monato kaj pli estas ses
 
-mil ducent. 35 Kaj la estro de la patrodomo de la familioj de Merari estas Curiel, filo de Abiąil; ili devas havi siajn tendojn flanke de la tabernaklo, norde. 36 Kaj sub la kontrolo kaj gardado de la filoj de Merari estas la tabuloj de la tabernaklo kaj ĝiaj stangoj kaj ĝiaj kolonoj kaj ĝiaj bazoj kaj ĉiuj ĝiaj vazoj kaj ĝia tuta aranĝaĵo, 37 kaj la kolonoj de la korto ĉirkaŭe kaj iliaj bazoj kaj iliaj najloj kaj iliaj ŝnuroj. 38 Kaj antaŭ la tabernaklo, en la antaŭa parto de la tabernaklo
+mil ducent. 35 Kaj la estro de la patrodomo de la familioj de Merari estas Curiel, filo de Abiĥil; ili devas havi siajn tendojn flanke de la tabernaklo, norde. 36 Kaj sub la kontrolo kaj gardado de la filoj de Merari estas la tabuloj de la tabernaklo kaj ĝiaj stangoj kaj ĝiaj kolonoj kaj ĝiaj bazoj kaj ĉiuj ĝiaj vazoj kaj ĝia tuta aranĝaĵo, 37 kaj la kolonoj de la korto ĉirkaŭe kaj iliaj bazoj kaj iliaj najloj kaj iliaj ŝnuroj. 38 Kaj antaŭ la tabernaklo, en la antaŭa parto de la tabernaklo
 
 de kunveno, oriente, havos siajn tendojn Moseo kaj Aaron kaj liaj
 
@@ -8791,9 +8752,7 @@ jaroj, ĉiujn kapablajn por servi, por fari laboron en la tabernaklo de
 
 kunveno. 4 Tio estas la servado de la Kehatidoj en la tabernaklo de
 
-kunveno, en la plejsanktejo. 5 Aaron kaj liaj filoj eniru, kiam la tendaro devos elmoviĝi, kaj ili deprenu la kovrantan kurtenon kaj kovru per ĝi la keston de atesto. 6 Kaj ili metu sur ĝin tegon el antilopaj feloj, kaj ili sternu supre bluan tukon, kaj ili enmetu ĝiajn stan-
-
-gojn. 7 Kaj sur la tablo de la panoj de propono ili sternu bluan tukon, kaj ili metu sur ĝin la pladojn kaj la kulerojn kaj la tasojn kaj
+kunveno, en la plejsanktejo. 5 Aaron kaj liaj filoj eniru, kiam la tendaro devos elmoviĝi, kaj ili deprenu la kovrantan kurtenon kaj kovru per ĝi la keston de atesto. 6 Kaj ili metu sur ĝin tegon el antilopaj feloj, kaj ili sternu supre bluan tukon, kaj ili enmetu ĝiajn stangojn. 7 Kaj sur la tablo de la panoj de propono ili sternu bluan tukon, kaj ili metu sur ĝin la pladojn kaj la kulerojn kaj la tasojn kaj
 
 la pokalojn de la verŝoferoj; kaj ĝia konstanta pano estu sur ĝi. 8 Kaj ili sternu sur tio ruĝan tukon kaj kovru ĝin per tego el antilopaj
 
@@ -9079,7 +9038,7 @@ sur la ŝultroj ili devis porti. 10 Kaj la estroj alportis oferojn por in-aŭgur
 
 la estroj alportis sian oferon antaŭ la altaron. 11 Kaj la Eternulo diris al Moseo: Po unu estro en tago ili alportu sian oferon por la inaŭguro de la altaro.
 
-12 En la unua tago la alportanto de sia ofero estis Na˛ŝon, filo de
+12 En la unua tago la alportanto de sia ofero estis Naĥŝon, filo de
 
 Aminadab, de la tribo de Jehuda. 13 Kaj lia ofero estis: unu arĝenta
 
@@ -9094,9 +9053,9 @@ de incenso; 15 unu bovido, unu virŝafo, unu jaraĝa ŝafido por brulofero; 16 u
 
 virŝafoj, kvin virkaproj, kvin jaraĝaj ŝafidoj. Tio estis la ofero de
 
-Na˛ŝon, filo de Aminadab.
+Naĥŝon, filo de Aminadab.
 
-18 En la dua tago alportis Natanel, filo de Cuar, estro de Isaąr.
+18 En la dua tago alportis Natanel, filo de Cuar, estro de Isaĥr.
 
 19 Li alportis sian oferon, kiu estis: unu arĝenta plado, havanta la pezon de cent tridek sikloj, unu arĝenta kaliko de sepdek sikloj, laŭ la
 
@@ -9108,7 +9067,7 @@ pekofero; 23 kaj por pacofero du bovoj, kvin virŝafoj, kvin virkaproj,
 
 kvin jaraĝaj ŝafidoj. Tio estis la ofero de Netanel, filo de Cuar.
 
-24 En la tria tago—la estro de la Zebulunidoj, Eliab, filo de ˘elon.
+24 En la tria tago—la estro de la Zebulunidoj, Eliab, filo de Ĥelon.
 
 25 Lia ofero: unu arĝenta plado, havanta la pezon de cent tridek sikloj, unu arĝenta kaliko de sepdek sikloj, laŭ la sankta siklo, ambaŭ
 
@@ -9120,7 +9079,7 @@ unu jaraĝa ŝafido por brulofero; 28 unu kapro por pekofero; 29 kaj
 
 por pacofero du bovoj, kvin virŝafoj, kvin virkaproj, kvin jaraĝaj
 
-ŝafidoj. Tio estis la ofero de Eliab, filo de ˘elon.
+ŝafidoj. Tio estis la ofero de Eliab, filo de Ĥelon.
 
 30 En la kvara tago—la estro de la Rubenidoj, Elicur, filo de ŝedeur. 31 Lia ofero: unu arĝenta plado, havanta la pezon de cent tridek sikloj, unu arĝenta kaliko de sepdek sikloj, laŭ la sankta siklo,
 
@@ -9192,7 +9151,7 @@ unu virŝafo, unu jaraĝa ŝafido por brulofero; 64 unu kapro por pekofero; 65 k
 
 kvin jaraĝaj ŝafidoj. Tio estis la ofero de Abidan, filo de Gideoni.
 
-66 En la deka tago—la estro de la Danidoj, A˛iezer, filo de Amiŝadaj. 67 Lia ofero: unu arĝenta plado, havanta la pezon de cent tridek
+66 En la deka tago—la estro de la Danidoj, Aĥiezer, filo de Amiŝadaj. 67 Lia ofero: unu arĝenta plado, havanta la pezon de cent tridek
 
 sikloj, unu arĝenta kaliko de sepdek sikloj, laŭ la sankta siklo, ambaŭ plenaj de delikata faruno, miksita kun oleo, por farunofero;
 
@@ -9200,11 +9159,9 @@ unu ora kulero deksikla, plena de incenso; 69 unu bovido, unu virŝafo, unu jara
 
 por pacofero du bovoj, kvin virŝafoj, kvin virkaproj, kvin jaraĝaj
 
-ŝafidoj. Tio estis la ofero de A˛iezer, filo de Amiŝadaj.
+ŝafidoj. Tio estis la ofero de Aĥiezer, filo de Amiŝadaj.
 
-72 En la dek-unua tago—la estro de la Aŝeridoj, Pagiel, filo de O˛-
-
-ran. 73 Lia ofero: unu arĝenta plado, havanta la pezon de cent tridek sikloj, unu arĝenta kaliko de sepdek sikloj, laŭ la sankta siklo,
+72 En la dek-unua tago—la estro de la Aŝeridoj, Pagiel, filo de Oĥran. 73 Lia ofero: unu arĝenta plado, havanta la pezon de cent tridek sikloj, unu arĝenta kaliko de sepdek sikloj, laŭ la sankta siklo,
 
 ambaŭ plenaj de delikata faruno, miksita kun oleo, por farunofero;
 
@@ -9212,9 +9169,9 @@ ambaŭ plenaj de delikata faruno, miksita kun oleo, por farunofero;
 
 virŝafo, unu jaraĝa ŝafido por brulofero; 76 unu kapro por pekofero; 77 kaj por pacofero du bovoj, kvin virŝafoj, kvin virkaproj, kvin
 
-jaraĝaj ŝafidoj. Tio estis la ofero de Pagiel, filo de O˛ran.
+jaraĝaj ŝafidoj. Tio estis la ofero de Pagiel, filo de Oĥran.
 
-78 En la dek-dua tago—la estro de la Naftaliidoj, A˛ira, filo de
+78 En la dek-dua tago—la estro de la Naftaliidoj, Aĥira, filo de
 
 Enan. 79 Lia ofero: unu arĝenta plado, havanta la pezon de cent tridek sikloj, unu arĝenta kaliko de sepdek sikloj, laŭ la sankta siklo,
 
@@ -9225,7 +9182,7 @@ ambaŭ plenaj de delikata faruno, miksita kun oleo, por farunofero;
 
 virŝafo, unu jaraĝa ŝafido por brulofero; 82 unu kapro por pekofero; 83 kaj por pacofero du bovoj, kvin virŝafoj, kvin virkaproj, kvin
 
-jaraĝaj ŝafidoj. Tio estis la ofero de A˛ira, filo de Enan.
+jaraĝaj ŝafidoj. Tio estis la ofero de Aĥira, filo de Enan.
 
 84 Tia estis la inaŭgura dono de la altaro, en la tago, en kiu ĝi estis sanktoleita, de la estroj de Izrael: dek du arĝentaj pladoj, dek du
 
@@ -9264,9 +9221,7 @@ el inter la Izraelidoj kaj purigu ilin. 7 Kaj tiel agu kun ili, por purigi ilin:
 
 kaj lavu siajn vestojn kaj purigu sin. 8 Kaj ili prenu bovidon kaj al
 
-ĝi farunoferon, delikatan farunon, miksitan kun oleo, kaj duan bovidon prenu por pekofero. 9 Kaj venigu la Levidojn antaŭ la tabernaklon de kunveno, kaj kunvenigu la tutan komunumon de la Izraelidoj. 10 Kaj alvenigu la Levidojn antaŭ la Eternulon, kaj la Izraeli-
-
-doj metu siajn manojn sur la Levidojn. 11 Kaj Aaron faru super la Levidoj skuon antaŭ la Eternulo en la nomo de la Izraelidoj, por ke ili
+ĝi farunoferon, delikatan farunon, miksitan kun oleo, kaj duan bovidon prenu por pekofero. 9 Kaj venigu la Levidojn antaŭ la tabernaklon de kunveno, kaj kunvenigu la tutan komunumon de la Izraelidoj. 10 Kaj alvenigu la Levidojn antaŭ la Eternulon, kaj la Izraelidoj metu siajn manojn sur la Levidojn. 11 Kaj Aaron faru super la Levidoj skuon antaŭ la Eternulo en la nomo de la Izraelidoj, por ke ili
 
 komencu fari la servon al la Eternulo. 12 Kaj la Levidoj metu siajn
 
@@ -9276,9 +9231,7 @@ el la dua bruloferon al la Eternulo, por pekliberigi la Levidojn. 13 Kaj starigu
 
 Izraelidoj, kaj la Levidoj apartenu al Mi. 15 Kaj post tio la Levidoj
 
-eniros, por servi en la tabernaklo de kunveno, kiam vi estos puriginta ilin kaj plenuminta super ili la skuon. 16 ĉar ili estas fordonitaj al Mi el inter la Izraelidoj; anstataŭ ĉiuj utermalfermintoj unuenaskitoj el ĉiuj Izraelidoj Mi prenis ilin por Mi. 17 ĉar al Mi apart-
-
-enas ĉiuj unuenaskitoj de la Izraelidoj, el la homoj kaj el la brutoj;
+eniros, por servi en la tabernaklo de kunveno, kiam vi estos puriginta ilin kaj plenuminta super ili la skuon. 16 ĉar ili estas fordonitaj al Mi el inter la Izraelidoj; anstataŭ ĉiuj utermalfermintoj unuenaskitoj el ĉiuj Izraelidoj Mi prenis ilin por Mi. 17 ĉar al Mi apartenas ĉiuj unuenaskitoj de la Izraelidoj, el la homoj kaj el la brutoj;
 
 en la tago, en kiu Mi batis ĉiujn unuenaskitojn en la lando Egipta,
 
@@ -9399,13 +9352,13 @@ al la ordono de la Eternulo per Moseo. 14 Kaj unue elmoviĝis la
 
 standardo de la tendaro de la Jehudaidoj laŭ iliaj taĉmentoj, kaj
 
-super ĝia taĉmento estis Na˛ŝon, filo de Aminadab. 15 Kaj super la
+super ĝia taĉmento estis Naĥŝon, filo de Aminadab. 15 Kaj super la
 
-taĉmento de la tribo de la Isaąridoj estis Netanel, filo de Cuar.
+taĉmento de la tribo de la Isaĥridoj estis Netanel, filo de Cuar.
 
 Kaj super la taĉmento de la tribo de la Zebulunidoj estis Eliab, filo
 
-de ˘elon. 17 Kaj oni dismetis la tabernaklon, kaj elmoviĝis la filoj de Gerŝon kaj la filoj de Merari, portantaj la tabernaklon. 18 Kaj elmoviĝis la standardo de la tendaro de Ruben laŭ iliaj taĉmentoj, kaj
+de Ĥelon. 17 Kaj oni dismetis la tabernaklon, kaj elmoviĝis la filoj de Gerŝon kaj la filoj de Merari, portantaj la tabernaklon. 18 Kaj elmoviĝis la standardo de la tendaro de Ruben laŭ iliaj taĉmentoj, kaj
 
 super ĝia taĉmento estis Elicur, filo de ŝedeur. 19 Kaj super la taĉmento de la tribo de la Simeonidoj estis ŝelumiel, filo de Curiŝadaj.
 
@@ -9421,13 +9374,13 @@ de la tribo de la Manaseidoj estis Gamliel, filo de Pedacur. 24 Kaj super la ta�
 
 Gideoni. 25 Kaj elmoviĝis la standardo de la tendaro de la Danidoj,
 
-la finulo de ĉiuj tendaroj, laŭ iliaj taĉmentoj, kaj super ĝia taĉmento estis A˛iezer, filo de Amiŝadaj. 26 Kaj super la taĉmento de la tribo
+la finulo de ĉiuj tendaroj, laŭ iliaj taĉmentoj, kaj super ĝia taĉmento estis Aĥiezer, filo de Amiŝadaj. 26 Kaj super la taĉmento de la tribo
 
-de la Aŝeridoj estis Pagiel, filo de O˛ran. 27 Kaj super la taĉmento
+de la Aŝeridoj estis Pagiel, filo de Oĥran. 27 Kaj super la taĉmento
 
-de la tribo de la Naftaliidoj estis A˛ira, filo de Enan. 28 Tiaj estis la marŝoj de la Izraelidoj laŭ iliaj taĉmentoj. Kaj ili elmoviĝis.
+de la tribo de la Naftaliidoj estis Aĥira, filo de Enan. 28 Tiaj estis la marŝoj de la Izraelidoj laŭ iliaj taĉmentoj. Kaj ili elmoviĝis.
 
-29 Kaj Moseo diris al ˘obab, filo de Reuel la Midjanido, la bopatro de Moseo: Ni vojiras al tiu loko, pri kiu la Eternulo diris: in Mi donos al vi; iru kun ni, kaj ni faros al vi bonon, ĉar la Eternulo promesis bonon al Izrael. 30 Sed tiu diris al li: Mi ne iros, sed al mia lando kaj al mia parencaro mi iros. 31 Kaj li diris: Ho, ne forlasu nin; ĉar vi scias, kie ni povas starigi tendaron en la dezerto, kaj vi estos por
+29 Kaj Moseo diris al Ĥobab, filo de Reuel la Midjanido, la bopatro de Moseo: Ni vojiras al tiu loko, pri kiu la Eternulo diris: in Mi donos al vi; iru kun ni, kaj ni faros al vi bonon, ĉar la Eternulo promesis bonon al Izrael. 30 Sed tiu diris al li: Mi ne iros, sed al mia lando kaj al mia parencaro mi iros. 31 Kaj li diris: Ho, ne forlasu nin; ĉar vi scias, kie ni povas starigi tendaron en la dezerto, kaj vi estos por
 
 
 ni kiel okuloj; 32 se vi iros kun ni, tiam la bonon, kiun la Eternulo
@@ -9536,13 +9489,13 @@ unutaga irado sur la dua flanko, ĉirkaŭ la tendaro kaj en denseco de
 
 du ulnoj super la tero. 32 Kaj la popolo staris tiun tutan tagon kaj la tutan nokton kaj la tutan morgaŭan tagon kaj kolektis la koturnojn;
 
-kiu kolektis plej malmulte, kolektis dek ˛omerojn; kaj ili diskuŝigis
+kiu kolektis plej malmulte, kolektis dek ĥomerojn; kaj ili diskuŝigis
 
 ilin al si ĉirkaŭ la tendaro. 33 Kiam la viando estis ankoraŭ inter iliaj dentoj kaj ankoraŭ ne estis konsumita, ekflamis kontraŭ la popolo
 
 la kolero de la Eternulo, kaj la Eternulo frapis la popolon per tre
 
-granda frapo. 34 Kaj oni donis al tiu loko la nomon Kibrot-Hataava, ĉar tie oni enterigis la homojn, kiuj kapricis. 35 De Kibrot-Hataava la popolo ekvojiris al ˘acerot kaj restis en ˘acerot.
+granda frapo. 34 Kaj oni donis al tiu loko la nomon Kibrot-Hataava, ĉar tie oni enterigis la homojn, kiuj kapricis. 35 De Kibrot-Hataava la popolo ekvojiris al Ĥacerot kaj restis en Ĥacerot.
 
 ĉapitro
 
@@ -9575,7 +9528,7 @@ dum sep tagoj ekster la tendaro, kaj poste ŝi revenu. 15 Kaj Mirjam
 
 estis enŝlosita ekster la tendaro dum sep tagoj; kaj la popolo ne
 
-elmoviĝis, ĝis Mirjam revenis. 16 Poste la popolo ekvojiris de ˘acerot kaj haltis tendare en la dezerto Paran.
+elmoviĝis, ĝis Mirjam revenis. 16 Poste la popolo ekvojiris de Ĥacerot kaj haltis tendare en la dezerto Paran.
 
 ĉapitro
 
@@ -9587,13 +9540,13 @@ po unu viro el ĉiu tribo de iliaj patroj sendu, ĉiu estu eminentulo inter ili.
 
 la Eternulo; ĉiuj ili estis eminentuloj inter la Izraelidoj. 4 Kaj jen estas iliaj nomoj: el la tribo de Ruben, ŝamua, filo de Zakur; 5 el la
 
-tribo de Simeon, ŝafat, filo de ˘ori; 6 el la tribo de Jehuda, Kaleb,
+tribo de Simeon, ŝafat, filo de Ĥori; 6 el la tribo de Jehuda, Kaleb,
 
-filo de Jefune; 7 el la tribo de Isaąr, Jigal, filo de Jozef; 8 el la tribo de Efraim, Hoŝea, filo de Nun; 9 el la tribo de Benjamen, Palti, filo
+filo de Jefune; 7 el la tribo de Isaĥr, Jigal, filo de Jozef; 8 el la tribo de Efraim, Hoŝea, filo de Nun; 9 el la tribo de Benjamen, Palti, filo
 
 de Rafu; 10 el la tribo de Zebulun, Gadiel, filo de Sodi; 11 el la tribo de Jozef, el la tribo de Manase, Gadi, filo de Susi; 12 el la tribo de
 
-Dan, Amiel, filo de Gemali; 13 el la tribo de Aŝer, Setur, filo de Miąel; 14 el la tribo de Naftali, Na˛bi, filo de Vofsi; 15 el la tribo de Gad, Geuel, filo de Ma˛i. 16 Tio estas la nomoj de la viroj, kiujn Moseo sendis, por esplorrigardi la landon. Kaj Moseo donis al Hoŝea,
+Dan, Amiel, filo de Gemali; 13 el la tribo de Aŝer, Setur, filo de Miĥel; 14 el la tribo de Naftali, Naĥbi, filo de Vofsi; 15 el la tribo de Gad, Geuel, filo de Maĥi. 16 Tio estas la nomoj de la viroj, kiujn Moseo sendis, por esplorrigardi la landon. Kaj Moseo donis al Hoŝea,
 
 filo de Nun, la nomon Josuo. 17 Kaj Moseo sendis ilin, por esplorrigardi la landon Kanaanan, kaj diris al ili: Iru tien tra la Sudo kaj
 
@@ -9612,11 +9565,11 @@ malgrandnombra aŭ grandnombra; 19 kaj kia estas la tero, sur kiu
 
 tempo de maturiĝado de vinberoj. 21 Kaj ili iris kaj esplorrigardis la
 
-landon de la dezerto Cin ĝis Re˛ob antaŭ ˘amat. 22 Kaj ili iris tra
+landon de la dezerto Cin ĝis Reĥob antaŭ Ĥamat. 22 Kaj ili iris tra
 
-la Sudo, kaj venis ĝis ˘ebron, kie loĝis A˛iman, ŝeŝaj, kaj Talmaj,
+la Sudo, kaj venis ĝis Ĥebron, kie loĝis Aĥiman, ŝeŝaj, kaj Talmaj,
 
-idoj de Anak. (˘ebron estis konstruita sep jarojn antaŭ ol Coan de
+idoj de Anak. (Ĥebron estis konstruita sep jarojn antaŭ ol Coan de
 
 Egiptujo.) 23 Kaj ili venis ĝis la valo Eŝkol, kaj ili detranĉis tie branĉon kun unu peniko da vinberoj, kaj ili ekportis ĝin sur stango duope; ankaŭ iom da granatoj kaj da figoj. 24 Al tiu loko oni donis la
 
@@ -9628,7 +9581,7 @@ la fruktojn de la lando. 27 Kaj ili rakontis al li, kaj diris: Ni venis en la la
 
 mielo, kaj jen estas ĝiaj fruktoj; 28 sed forta estas la popolo, kiu loĝas en la lando, kaj la urboj estas fortikigitaj, tre grandaj; kaj ankaŭ la idojn de Anak ni vidis tie. 29 Amalek loĝas en la suda parto de la
 
-lando, kaj la ˘etidoj kaj Jebusidoj kaj Amoridoj loĝas sur la monto, kaj la Kanaanidoj loĝas apud la maro kaj sur la bordo de Jordan.
+lando, kaj la Ĥetidoj kaj Jebusidoj kaj Amoridoj loĝas sur la monto, kaj la Kanaanidoj loĝas apud la maro kaj sur la bordo de Jordan.
 
 30 Kaj Kaleb trankviligis la popolon antaŭ Moseo, kaj diris: Ni iros,
 
@@ -9715,9 +9668,7 @@ la dezerto. 34 Laŭ la nombro de la tagoj, dum kiuj vi esplorrigardis
 
 la landon, kvardek tagoj, po jaro pro ĉiu tago, vi portos la punon
 
-pro via malbonago dum kvardek jaroj, por ke vi ekkonu Mian malfavoron. 35 Mi, la Eternulo, tion diris: tion Mi faros al tiu tuta malbona komunumo, kiu ribelis kontraŭ Mi; en ĉi tiu dezerto ili pereos kaj ĉi tie ili mortos. 36 Kaj la viroj, kiujn Moseo sendis, por esplorrigardi la landon, kaj kiuj revenis kaj murmurigis kontraŭ li la tu-
-
-tan komunumon, disvastigante malbonan famon pri la lando—
+pro via malbonago dum kvardek jaroj, por ke vi ekkonu Mian malfavoron. 35 Mi, la Eternulo, tion diris: tion Mi faros al tiu tuta malbona komunumo, kiu ribelis kontraŭ Mi; en ĉi tiu dezerto ili pereos kaj ĉi tie ili mortos. 36 Kaj la viroj, kiujn Moseo sendis, por esplorrigardi la landon, kaj kiuj revenis kaj murmurigis kontraŭ li la tutan komunumon, disvastigante malbonan famon pri la lando—
 
 tiuj viroj, kiuj disvastigis malbonan famon pri la lando, mortis de
 
@@ -9737,7 +9688,7 @@ kun vi. 44 Sed ili obstinis, kaj iris sur la supron de la monto; tamen
 
 la kesto de la interligo de la Eternulo kaj Moseo ne eliris el la tendaro. 45 Kaj malsupreniris la Amalekidoj kaj la Kanaanidoj, kiuj loĝis
 
-sur la monto, kaj batis ilin kaj persekutis ilin ĝis ˘orma.
+sur la monto, kaj batis ilin kaj persekutis ilin ĝis Ĥorma.
 
 
 ĉapitro
@@ -9818,18 +9769,18 @@ ke Mi estu via Dio. Mi estas la Eternulo, via Dio.
 
 ĉapitro
 
-1 Kaj entreprenis Kora˛, filo de Jichar, filo de Kehat, ido de Levi, kaj Datan kaj Abiram, filoj de Eliab, kaj On, filo de Pelet, idoj de Ruben, 2 kaj stariĝis antaŭ Moseo, kaj kun ili el la Izraelidoj ducent
+1 Kaj entreprenis Koraĥ, filo de Jichar, filo de Kehat, ido de Levi, kaj Datan kaj Abiram, filoj de Eliab, kaj On, filo de Pelet, idoj de Ruben, 2 kaj stariĝis antaŭ Moseo, kaj kun ili el la Izraelidoj ducent
 
 kvindek viroj, estroj de la komunumo, vokataj al la kunvenoj; homoj eminentaj; 3 kaj ili kolektiĝis kontraŭ Moseo kaj kontraŭ Aaron,
 
-kaj diris al ili: Sufiĉe por vi! la tuta komunumo, ĉiuj estas ja sanktaj, kaj inter ili estas la Eternulo; kial do vi estrigas vin super la komunumo de la Eternulo? 4 Kaj Moseo tion aŭdis, kaj ĵetis sin vizaĝaltere. 5 Kaj li ekparolis al Kora˛ kaj al lia tuta anaro, dirante: Mor-gaŭ la Eternulo montros, kiu estas Lia kaj kiu estas sankta, por ke
+kaj diris al ili: Sufiĉe por vi! la tuta komunumo, ĉiuj estas ja sanktaj, kaj inter ili estas la Eternulo; kial do vi estrigas vin super la komunumo de la Eternulo? 4 Kaj Moseo tion aŭdis, kaj ĵetis sin vizaĝaltere. 5 Kaj li ekparolis al Koraĥ kaj al lia tuta anaro, dirante: Mor-gaŭ la Eternulo montros, kiu estas Lia kaj kiu estas sankta, por ke
 
 Li alproksimigu lin al Si; kaj kiun Li elektos, tiun Li alproksimigos
 
-al Si. 6 Faru jenon: prenu al vi incensujojn, Kora˛ kaj lia tuta anaro, 7 kaj metu sur ilin fajron kaj metu sur ilin incenson antaŭ la
+al Si. 6 Faru jenon: prenu al vi incensujojn, Koraĥ kaj lia tuta anaro, 7 kaj metu sur ilin fajron kaj metu sur ilin incenson antaŭ la
 
 
-Eternulo morgaŭ; kaj kiun la Eternulo elektos, tiu estos la sanktulo. Estas troe, ho Levidoj! 8 Kaj Moseo diris al Kora˛: Aŭskultu do,
+Eternulo morgaŭ; kaj kiun la Eternulo elektos, tiu estos la sanktulo. Estas troe, ho Levidoj! 8 Kaj Moseo diris al Koraĥ: Aŭskultu do,
 
 idoj de Levi: 9 ĉu ne sufiĉas al vi, ke la Dio de la Izraelidoj distingis vin inter la komunumo de Izrael, por alproksimigi vin al Si, por ke
 
@@ -9846,7 +9797,7 @@ ili diris: Ni ne iros! 13 ĉu ne sufiĉas, ke el lando, en kiu fluas lakto kaj m
 
 vinberĝardenoj! ĉu vi volas blindigi la okulojn de ĉi tiuj homoj? ni
 
-ne iros. 15 Kaj tio tre kolerigis Moseon, kaj li diris al la Eternulo: Ne turnu Vin al ilia ofero; eĉ unu azenon mi ne prenis de ili, kaj al neniu el ili mi faris ian malbonon. 16 Kaj Moseo diris al Kora˛: Vi kaj
+ne iros. 15 Kaj tio tre kolerigis Moseon, kaj li diris al la Eternulo: Ne turnu Vin al ilia ofero; eĉ unu azenon mi ne prenis de ili, kaj al neniu el ili mi faris ian malbonon. 16 Kaj Moseo diris al Koraĥ: Vi kaj
 
 via tuta anaro estu antaŭ la Eternulo morgaŭ, vi kaj ili kaj Aaron.
 
@@ -9854,7 +9805,7 @@ via tuta anaro estu antaŭ la Eternulo morgaŭ, vi kaj ili kaj Aaron.
 
 ĉiu sian incensujon kaj metis sur ĝin fajron kaj ŝutis sur ĝin incenson, kaj ili stariĝis ĉe la pordo de la tabernaklo de kunveno, ankaŭ
 
-Moseo kaj Aaron. 19 Kaj kunvenigis kontraŭ ili Kora˛ la tutan anaron ĉe la pordo de la tabernaklo de kunveno; kaj montriĝis la majesto de la Eternulo al la tuta komunumo.
+Moseo kaj Aaron. 19 Kaj kunvenigis kontraŭ ili Koraĥ la tutan anaron ĉe la pordo de la tabernaklo de kunveno; kaj montriĝis la majesto de la Eternulo al la tuta komunumo.
 
 20 Kaj la Eternulo ekparolis al Moseo kaj al Aaron, dirante:
 
@@ -9867,11 +9818,11 @@ karno! unu pekis, kaj Vi volas koleri la tutan komunumon? 23 Kaj la
 
 Eternulo ekparolis al Moseo, dirante: 24 Diru al la komunumo jene:
 
-Foriru de ĉirkaŭ la loĝejo de Kora˛, Datan, kaj Abiram. 25 Kaj Moseo leviĝis kaj iris al Datan kaj Abiram, kaj post li iris la plejaĝuloj de Izrael. 26 Kaj li diris al la komunumo: Foriru do de la tendoj de
+Foriru de ĉirkaŭ la loĝejo de Koraĥ, Datan, kaj Abiram. 25 Kaj Moseo leviĝis kaj iris al Datan kaj Abiram, kaj post li iris la plejaĝuloj de Izrael. 26 Kaj li diris al la komunumo: Foriru do de la tendoj de
 
 tiuj malbonaj homoj, kaj tuŝu nenion, kio apartenas al ili, por ke vi
 
-ne pereu pro ĉiuj iliaj pekoj. 27 Kaj ili foriris de ĉirkaŭ la loĝejo de Kora˛, Datan, kaj Abiram; sed Datan kaj Abiram eliris, kaj staris ĉe
+ne pereu pro ĉiuj iliaj pekoj. 27 Kaj ili foriris de ĉirkaŭ la loĝejo de Koraĥ, Datan, kaj Abiram; sed Datan kaj Abiram eliris, kaj staris ĉe
 
 la pordo de siaj tendoj kune kun siaj edzinoj, filoj, kaj malgrandaj
 
@@ -9887,7 +9838,7 @@ la sorto, kiu povas trafi ĉiun homon, tiam ne la Eternulo sendis min.
 
 buŝon, kaj englutos ilin, kaj ĉion, kio apartenas al ili, kaj ili vivaj malsupreniros en ŝeolon, tiam sciu, ke ĉi tiuj homoj blasfemis kontraŭ la Eternulo. 31 Apenaŭ li finis paroli ĉion tion, disfendiĝis la
 
-tero, kiu estis sub ili; 32 kaj la tero malfermis sian buŝon kaj englutis ilin kaj iliajn domojn kaj ĉiujn homojn de Kora˛ kaj la tutan havon. 33 Kaj ili, kaj ĉio, kio apartenis al ili, malsupreniris vivaj en ŝeolon, kaj fermiĝis super ili la tero, kaj ili forpereis el inter la komunumo. 34 Kaj ĉiuj Izraelidoj, kiuj estis ĉirkaŭ ili, forkuris ĉe ilia krio; ĉar ili diris: Ke nin ankaŭ la tero ne englutu. 35 Kaj fajro eliris de la Eternulo, kaj ĝi forbruligis tiujn ducent kvindek homojn, kiuj alportis la incenson. 36 Kaj la Eternulo ekparolis al Moseo, dirante:
+tero, kiu estis sub ili; 32 kaj la tero malfermis sian buŝon kaj englutis ilin kaj iliajn domojn kaj ĉiujn homojn de Koraĥ kaj la tutan havon. 33 Kaj ili, kaj ĉio, kio apartenis al ili, malsupreniris vivaj en ŝeolon, kaj fermiĝis super ili la tero, kaj ili forpereis el inter la komunumo. 34 Kaj ĉiuj Izraelidoj, kiuj estis ĉirkaŭ ili, forkuris ĉe ilia krio; ĉar ili diris: Ke nin ankaŭ la tero ne englutu. 35 Kaj fajro eliris de la Eternulo, kaj ĝi forbruligis tiujn ducent kvindek homojn, kiuj alportis la incenson. 36 Kaj la Eternulo ekparolis al Moseo, dirante:
 
 Diru al Eleazar, filo de la pastro Aaron, ke li levu la incensujon el
 
@@ -9896,25 +9847,21 @@ la brulintaĵo, sed la fajron disĵetu malproksimen; ĉar sanktiĝis 38 la
 incensujoj de tiuj, kiuj per sia vivo pagis pro la peko; kaj oni faru el ili tavoletojn, por tegi la altaron; ĉar oni alportis ilin antaŭ la Eternulon, kaj ili sanktiĝis; kaj ili estu memoriga signo por la Izraelidoj.
 
 
-39 Kaj Eleazar, la pastro, prenis la kuprajn incensujojn, kiujn alportis la bruligitaj, kaj tavoligis ilin, por tegi la altaron 40 memorige por la Izraelidoj, ke laiko, kiu ne estas el la idoj de Aaron, ne alproksimiĝu, por incensi antaŭ la Eternulo, por ke li ne fariĝu kiel Kora˛ kaj lia
+39 Kaj Eleazar, la pastro, prenis la kuprajn incensujojn, kiujn alportis la bruligitaj, kaj tavoligis ilin, por tegi la altaron 40 memorige por la Izraelidoj, ke laiko, kiu ne estas el la idoj de Aaron, ne alproksimiĝu, por incensi antaŭ la Eternulo, por ke li ne fariĝu kiel Koraĥ kaj lia
 
 anaro, kiel diris la Eternulo al li per Moseo.
 
 41 Kaj en la sekvanta tago la tuta komunumo de la Izraelidoj ekmurmuris kontraŭ Moseo kaj kontraŭ Aaron, dirante: Vi mortigis
 
-la popolon de la Eternulo. 42 Kaj kiam kolektiĝis la komunumo kontraŭ Moseo kaj kontraŭ Aaron, ili turniĝis al la tabernaklo de kunveno; kaj jen kovris ĝin la nubo kaj aperis la majesto de la Eternulo. 43 Kaj eniris Moseo kaj Aaron en la antaŭan parton de la taber-
-
-naklo de kunveno. 44 Kaj la Eternulo ekparolis al Moseo, dirante:
+la popolon de la Eternulo. 42 Kaj kiam kolektiĝis la komunumo kontraŭ Moseo kaj kontraŭ Aaron, ili turniĝis al la tabernaklo de kunveno; kaj jen kovris ĝin la nubo kaj aperis la majesto de la Eternulo. 43 Kaj eniris Moseo kaj Aaron en la antaŭan parton de la tabernaklo de kunveno. 44 Kaj la Eternulo ekparolis al Moseo, dirante:
 
 Foriĝu el inter ĉi tiu komunumo, kaj Mi pereigos ilin en momento.
 
 Sed ili ĵetiĝis vizaĝaltere. 46 Kaj Moseo diris al Aaron: Prenu vian
 
-incensujon kaj metu sur ĝin fajron de la altaro kaj ŝutu sur ĝin incenson kaj iru rapide al la komunumo kaj pekliberigu ĝin; ĉar eliris kolero de antaŭ la Eternulo, komenciĝis la frapado. 47 Tiam Aaron prenis, kiel diris Moseo, kaj kuris en la mezon de la komunu-
+incensujon kaj metu sur ĝin fajron de la altaro kaj ŝutu sur ĝin incenson kaj iru rapide al la komunumo kaj pekliberigu ĝin; ĉar eliris kolero de antaŭ la Eternulo, komenciĝis la frapado. 47 Tiam Aaron prenis, kiel diris Moseo, kaj kuris en la mezon de la komunumo; kaj jen komenciĝis jam la frapado en la popolo. Kaj li metis la
 
-mo; kaj jen komenciĝis jam la frapado en la popolo. Kaj li metis la
-
-incenson kaj pekliberigis la popolon. 48 Li stariĝis inter la mortintoj kaj la vivantoj, kaj la frapado ĉesiĝis. 49 Kaj la nombro de la mortintoj de la frapado estis dek kvar mil sepcent, krom tiuj, kiuj mortis pro Kora˛. 50 Kaj Aaron revenis al Moseo al la pordo de la tabernaklo de kunveno; kaj la frapado ĉesiĝis.
+incenson kaj pekliberigis la popolon. 48 Li stariĝis inter la mortintoj kaj la vivantoj, kaj la frapado ĉesiĝis. 49 Kaj la nombro de la mortintoj de la frapado estis dek kvar mil sepcent, krom tiuj, kiuj mortis pro Koraĥ. 50 Kaj Aaron revenis al Moseo al la pordo de la tabernaklo de kunveno; kaj la frapado ĉesiĝis.
 
 ĉapitro
 
@@ -10019,9 +9966,7 @@ kiun Mi donas al vi de ili kiel posedaĵon, tiam levu el ĝi oferdonon
 
 por la Eternulo, dekonaĵon el la dekonaĵo. 27 Kaj estos kalkulata al
 
-vi via oferdono, kiel greno el la garbejo kaj kiel abundaĵo el la vinpremejo. 28 Tiamaniere vi ankaŭ alportos oferdonon al la Eternulo el ĉiuj viaj dekonaĵoj, kiujn vi prenos de la Izraelidoj; kaj vi donos el ili la oferdonon, destinitan por la Eternulo, al la pastro Aa-
-
-ron. 29 El ĉiuj ricevataj donacoj alportu oferdonon al la Eternulo, el
+vi via oferdono, kiel greno el la garbejo kaj kiel abundaĵo el la vinpremejo. 28 Tiamaniere vi ankaŭ alportos oferdonon al la Eternulo el ĉiuj viaj dekonaĵoj, kiujn vi prenos de la Izraelidoj; kaj vi donos el ili la oferdonon, destinitan por la Eternulo, al la pastro Aaron. 29 El ĉiuj ricevataj donacoj alportu oferdonon al la Eternulo, el
 
 ĉio plej bona en ĝi ĝian parton konsekritan. 30 Kaj diru al ili: Kiam
 
@@ -10183,7 +10128,7 @@ manon, tiam mi detruos iliajn urbojn. 3 Kaj la Eternulo elaŭskultis
 
 la voĉon de Izrael kaj fordonis la Kanaanidojn; kaj oni pereigis ilin
 
-kaj iliajn urbojn kaj donis al la loko la nomon ˘orma.
+kaj iliajn urbojn kaj donis al la loko la nomon Ĥorma.
 
 4 Kaj ili elmoviĝis de la monto Hor laŭ la vojo al la Ruĝa Maro,
 
@@ -10205,10 +10150,7 @@ Moseo faris kupran serpenton kaj metis ĝin sur stangon; kaj se serpento mordis 
 
 viva. 10 Kaj la Izraelidoj elmoviĝis, kaj starigis sian tendaron en
 
-Obot. 11 Kaj ili elmoviĝis el Obot, kaj starigis sian tendaron en Ije-
-
-
-Abarim en la dezerto, kiu estas kontraŭ Moab, en la oriento. 12 De
+Obot. 11 Kaj ili elmoviĝis el Obot, kaj starigis sian tendaron en IjeAbarim en la dezerto, kiu estas kontraŭ Moab, en la oriento. 12 De
 
 tie ili elmoviĝis, kaj starigis sian tendaron en la valo de Zared. 13 De tie ili elmoviĝis, kaj starigis sian tendaron apud tiu parto de Arnon
 
@@ -10238,32 +10180,32 @@ Boris eminentuloj de la popolo,
 
 Per la sceptro, per siaj bastonoj.
 
-Kaj el tiu dezerto al Matana, 19 kaj el Matana al Naąliel, kaj el
+Kaj el tiu dezerto al Matana, 19 kaj el Matana al Naĥliel, kaj el
 
-Naąliel al Bamot, 20 kaj el Bamot al la valo, kiu estas sur la kampo de Moab, ĉe la supro de Pisga, kiu estas turnita al la dezerto.
+Naĥliel al Bamot, 20 kaj el Bamot al la valo, kiu estas sur la kampo de Moab, ĉe la supro de Pisga, kiu estas turnita al la dezerto.
 
-21 Kaj Izrael sendis senditojn al Si˛on, reĝo de la Amoridoj, por
+21 Kaj Izrael sendis senditojn al Siĥon, reĝo de la Amoridoj, por
 
 diri: 22 Mi dezirus trairi vian landon; ni ne devojiĝos sur kampon aŭ
 
-en vinberĝardenon, ni ne trs akvon el puto; laŭ la ĉefa publika vojo ni iros, ĝis ni trapasos viajn limojn. 23 Sed Si˛on ne permesis al Izrael trapasi liajn limojn; kaj Si˛on kolektis sian tutan popolon
+en vinberĝardenon, ni ne trs akvon el puto; laŭ la ĉefa publika vojo ni iros, ĝis ni trapasos viajn limojn. 23 Sed Siĥon ne permesis al Izrael trapasi liajn limojn; kaj Siĥon kolektis sian tutan popolon
 
 kaj eliris kontraŭ Izraelon en la dezerton kaj venis ĝis Jahac kaj ekbatalis kontraŭ Izrael. 24 Kaj Izrael frapis lin per la glavo, kaj ekposedis lian landon de Arnon ĝis Jabok, ĝis la Amonidoj; ĉar forta estis
 
 la limo de la Amonidoj. 25 Kaj Izrael prenis ĉiujn tiujn urbojn; kaj
 
 
-Izrael ekloĝis en ĉiuj urboj de la Amoridoj, en ˘eŝbon kaj en ĉiuj
+Izrael ekloĝis en ĉiuj urboj de la Amoridoj, en Ĥeŝbon kaj en ĉiuj
 
-ĝiaj dependantaĵoj. 26 ĉar ˘eŝbon estis la urbo de Si˛on, la reĝo de
+ĝiaj dependantaĵoj. 26 ĉar Ĥeŝbon estis la urbo de Siĥon, la reĝo de
 
-la Amoridoj, kaj li militis kontraŭ la antaŭa reĝo de Moab kaj prenis el lia mano lian tutan landon ĝis Arnon. 27 Tial diras alegoriistoj: Iru ˘eŝbonon;
+la Amoridoj, kaj li militis kontraŭ la antaŭa reĝo de Moab kaj prenis el lia mano lian tutan landon ĝis Arnon. 27 Tial diras alegoriistoj: Iru Ĥeŝbonon;
 
-Konstruiĝu kaj fortikiĝu la urbo de Si˛on.
+Konstruiĝu kaj fortikiĝu la urbo de Siĥon.
 
-28 ĉar fajro eliris el ˘eŝbon,
+28 ĉar fajro eliris el Ĥeŝbon,
 
-Flamo el la urbo de Si˛on;
+Flamo el la urbo de Siĥon;
 
 i formanĝis Ar-Moabon,
 
@@ -10277,11 +10219,11 @@ Li faris el siaj filoj forkurintojn
 
 Kaj el siaj filinoj kaptitinojn
 
-De la reĝo de la Amoridoj Si˛on.
+De la reĝo de la Amoridoj Siĥon.
 
-30 Ni faligis ilin; pereis ˘eŝbon ĝis Dibon;
+30 Ni faligis ilin; pereis Ĥeŝbon ĝis Dibon;
 
-Kaj ni ruinigis ilin ĝis Nofa˛,
+Kaj ni ruinigis ilin ĝis Nofaĥ,
 
 Kiu estas apud Medba.
 
@@ -10289,16 +10231,16 @@ Kiu estas apud Medba.
 
 kaj lia tuta popolo, por batali ĉe Edrei. 34 Kaj la Eternulo diris al Moseo: Ne timu lin, ĉar en vian manon Mi fordonos lin kaj lian tutan
 
-popolon kaj lian landon, kaj vi agos kun li, kiel vi agis kun Si˛on,
+popolon kaj lian landon, kaj vi agos kun li, kiel vi agis kun Siĥon,
 
-la reĝo de la Amoridoj, kiu loĝis en ˘eŝbon. 35 Kaj ili venkobatis lin
+la reĝo de la Amoridoj, kiu loĝis en Ĥeŝbon. 35 Kaj ili venkobatis lin
 
 kaj liajn filojn kaj lian tutan popolon, ĝis neniu restis; kaj ili ekposedis lian landon.
 
 
 ĉapitro
 
-1 Kaj la Izraelidoj elmoviĝis, kaj haltis tendare en la stepoj de Moab, transe de Jordan, kontraŭ Jeri˛o.
+1 Kaj la Izraelidoj elmoviĝis, kaj haltis tendare en la stepoj de Moab, transe de Jordan, kontraŭ Jeriĥo.
 
 2 Balak, filo de Cipor, vidis ĉion, kion Izrael faris al la Amoridoj.
 
@@ -10398,7 +10340,7 @@ diris al Bileam: Mi sendis ja al vi, por voki vin; kial do vi ne iris al mi? ĉu
 
 enmetos en mian buŝon, tion mi diros. 39 Kaj Bileam iris kun Balak,
 
-kaj ili venis al Kirjat-˘ucot. 40 Kaj Balak buĉis bovojn kaj ŝafojn, kaj sendis al Bileam, kaj al la ĉefoj, kiuj estis kun li. 41 En la sekvanta mateno Balak prenis Bileamon kaj surkondukis lin sur la altaĵojn de
+kaj ili venis al Kirjat-Ĥucot. 40 Kaj Balak buĉis bovojn kaj ŝafojn, kaj sendis al Bileam, kaj al la ĉefoj, kiuj estis kun li. 41 En la sekvanta mateno Balak prenis Bileamon kaj surkondukis lin sur la altaĵojn de
 
 Baal, kaj li ekvidis de tie la finan parton de la popolo.
 
@@ -10682,11 +10624,9 @@ Izrael. 4 Kaj la Eternulo diris al Moseo: Prenu ĉiujn estrojn de la popolo kaj 
 
 de Izrael la furiozo de la kolero de la Eternulo. 5 Kaj Moseo diris al
 
-la juĝistoj de Izrael: Mortigu ĉiu siajn homojn, kiuj aliĝis al Baal-
+la juĝistoj de Izrael: Mortigu ĉiu siajn homojn, kiuj aliĝis al BaalPeor. 6 Kaj jen iu el la Izraelidoj venis kaj alkondukis al siaj fratoj Midjanidinon antaŭ la okuloj de Moseo kaj antaŭ la okuloj de la
 
-Peor. 6 Kaj jen iu el la Izraelidoj venis kaj alkondukis al siaj fratoj Midjanidinon antaŭ la okuloj de Moseo kaj antaŭ la okuloj de la
-
-tuta komunumo de Izrael, dum ili ploris ĉe la pordo de la tabernaklo de kunveno. 7 Kiam tion vidis Pineąs, filo de Eleazar, la filo de
+tuta komunumo de Izrael, dum ili ploris ĉe la pordo de la tabernaklo de kunveno. 7 Kiam tion vidis Pineĥs, filo de Eleazar, la filo de
 
 la pastro Aaron, li leviĝis el inter la komunumo kaj prenis ponardegon en sian manon. 8 Kaj li iris post la Izraelido en la dormejon,
 
@@ -10694,7 +10634,7 @@ kaj trapikis ilin ambaŭ, la Izraelidon kaj la virinon tra ŝia ventro; kaj tiam
 
 mortintoj per la punfrapado estis dudek kvar mil.
 
-10 Kaj la Eternulo ekparolis al Moseo, dirante: 11 Pineąs, filo de
+10 Kaj la Eternulo ekparolis al Moseo, dirante: 11 Pineĥs, filo de
 
 Eleazar, la filo de la pastro Aaron, deturnis Mian koleregon de la
 
@@ -10713,31 +10653,31 @@ Peor.
 
 1 Kaj post la punfrapado la Eternulo ekparolis al Moseo, kaj al Eleazar, filo de la pastro Aaron, dirante: 2 Kalkulu la tutan komunumon
 
-de la Izraelidoj en la aĝo de dudek jaroj kaj pli, laŭ iliaj patrodomoj, ĉiujn militkapablajn en Izrael. 3 Kaj ekparolis al ili Moseo kaj la pastro Eleazar sur la stepoj de Moab apud la Jerią Jordan, dirante:
+de la Izraelidoj en la aĝo de dudek jaroj kaj pli, laŭ iliaj patrodomoj, ĉiujn militkapablajn en Izrael. 3 Kaj ekparolis al ili Moseo kaj la pastro Eleazar sur la stepoj de Moab apud la Jeriĥ Jordan, dirante:
 
 Kalkulu la popolon en la aĝo de dudek jaroj kaj pli, kiel la Eternulo ordonis al Moseo kaj al la Izraelidoj, kiuj eliris el la lando Egipta.
 
-5 Ruben, la unuenaskito de Izrael. La filoj de Ruben: de ˘ano˛,
+5 Ruben, la unuenaskito de Izrael. La filoj de Ruben: de Ĥanoĥ,
 
-la familio de la ˘ano˛idoj; de Palu, la familio de la Paluidoj; 6 de
+la familio de la Ĥanoĥidoj; de Palu, la familio de la Paluidoj; 6 de
 
-˘ecron, la familio de la ˘ecronidoj; de Karmi, la familio de la Karmiidoj. 7 Tio estas la familioj de la Rubenidoj; kaj ilia nombro estas
+Ĥecron, la familio de la Ĥecronidoj; de Karmi, la familio de la Karmiidoj. 7 Tio estas la familioj de la Rubenidoj; kaj ilia nombro estas
 
 kvardek tri mil sepcent tridek. 8 Kaj la filoj de Palu: Eliab. 9 Kaj la filoj de Eliab: Nemuel kaj Datan kaj Abiram; tio estas tiuj Datan kaj
 
 Abiram, eminentuloj de la komunumo, kiuj ribelis kontraŭ Moseo
 
-kaj Aaron en la anaro de Kora˛, kiam ili ribelis kontraŭ la Eternulo 10 kaj la tero malfermis sian buŝon kaj englutis ilin kaj Kora˛on
+kaj Aaron en la anaro de Koraĥ, kiam ili ribelis kontraŭ la Eternulo 10 kaj la tero malfermis sian buŝon kaj englutis ilin kaj Koraĥon
 
 ĉe la morto de la anaro, kiam la fajro ekstermis la ducent kvindek
 
-homojn, kaj ili fariĝis averto. 11 Sed la filoj de Kora˛ ne mortis.
+homojn, kaj ili fariĝis averto. 11 Sed la filoj de Koraĥ ne mortis.
 
 12 La filoj de Simeon laŭ iliaj familioj: de Nemuel, la familio de
 
-la Nemuelidoj; de Jamin, la familio de la Jaminidoj; de Ja˛in, la familio de la Ja˛inidoj; 13 de Zera˛, la familio de la Zera˛idoj; de ŝaul, la familio de la ŝaulidoj. 14 Tio estas la familioj de la Simeonidoj, dudek du mil ducent.
+la Nemuelidoj; de Jamin, la familio de la Jaminidoj; de Jaĥin, la familio de la Jaĥinidoj; 13 de Zeraĥ, la familio de la Zeraĥidoj; de ŝaul, la familio de la ŝaulidoj. 14 Tio estas la familioj de la Simeonidoj, dudek du mil ducent.
 
-15 La filoj de Gad laŭ iliaj familioj: de Cefon, la familio de la Cefonidoj; de ˘agi, la familio de la ˘agiidoj; de ŝuni, la familio de la
+15 La filoj de Gad laŭ iliaj familioj: de Cefon, la familio de la Cefonidoj; de Ĥagi, la familio de la Ĥagiidoj; de ŝuni, la familio de la
 
 ŝuniidoj; 16 de Ozni, la familio de la Ozniidoj; de Eri, la familio de
 
@@ -10748,33 +10688,33 @@ la Eriidoj; 17 de Arod, la familio de la Arodidoj; de Areli, la familio de la Ar
 
 lando Kanaana. 20 Kaj la filoj de Jehuda laŭ iliaj familioj estis: de
 
-ŝela, la familio de la ŝelaidoj; de Perec, la familio de la Perecidoj; de Zera˛, la familio de la Zera˛idoj. 21 Kaj la filoj de Perec estis: de
+ŝela, la familio de la ŝelaidoj; de Perec, la familio de la Perecidoj; de Zeraĥ, la familio de la Zeraĥidoj. 21 Kaj la filoj de Perec estis: de
 
-˘ecron, la familio de la ˘ecronidoj; de ˘amul, la familio de la ˘amulidoj. 22 Tio estas la familioj de Jehuda, laŭ ilia nombro sepdek
+Ĥecron, la familio de la Ĥecronidoj; de Ĥamul, la familio de la Ĥamulidoj. 22 Tio estas la familioj de Jehuda, laŭ ilia nombro sepdek
 
 ses mil kvincent.
 
-23 La filoj de Isaąr laŭ iliaj familioj: de Tola, la familio de la Tolaidoj; de Puva, la familio de la Puvaidoj; 24 de Jaŝub, la familio de
+23 La filoj de Isaĥr laŭ iliaj familioj: de Tola, la familio de la Tolaidoj; de Puva, la familio de la Puvaidoj; 24 de Jaŝub, la familio de
 
 la Jaŝubidoj; de ŝimron, la familio de la ŝimronidoj. 25 Tio estas la
 
-familioj de Isaąr, laŭ ilia nombro sesdek kvar mil tricent.
+familioj de Isaĥr, laŭ ilia nombro sesdek kvar mil tricent.
 
 26 La filoj de Zebulun laŭ iliaj familioj: de Sered, la familio de la
 
-Seredidoj; de Elon, la familio de la Elonidoj; de Ja˛leel, la familio de la Ja˛leelidoj. 27 Tio estas la familioj de la Zebulunidoj, laŭ ilia nombro sesdek mil kvincent.
+Seredidoj; de Elon, la familio de la Elonidoj; de Jaĥleel, la familio de la Jaĥleelidoj. 27 Tio estas la familioj de la Zebulunidoj, laŭ ilia nombro sesdek mil kvincent.
 
-28 La filoj de Jozef laŭ iliaj familioj: Manase kaj Efraim. 29 La filoj de Manase: de Ma˛ir, la familio de la Ma˛iridoj; kaj de Ma˛ir naskiĝis Gilead; de Gilead, la familio de la Gileadidoj. 30 Jen estas la
+28 La filoj de Jozef laŭ iliaj familioj: Manase kaj Efraim. 29 La filoj de Manase: de Maĥir, la familio de la Maĥiridoj; kaj de Maĥir naskiĝis Gilead; de Gilead, la familio de la Gileadidoj. 30 Jen estas la
 
-filoj de Gilead: de Iezer, la familio de la Iezeridoj; de ˘elek, la familio de la ˘elekidoj; 31 kaj de Asriel, la familio de la Asrielidoj; kaj de ŝeęm, la familio de la ŝeęmidoj; 32 kaj de ŝemida, la familio de la
+filoj de Gilead: de Iezer, la familio de la Iezeridoj; de Ĥelek, la familio de la Ĥelekidoj; 31 kaj de Asriel, la familio de la Asrielidoj; kaj de ŝeĥm, la familio de la ŝeĥmidoj; 32 kaj de ŝemida, la familio de la
 
-ŝemidaidoj; kaj de ˘efer, la familio de la ˘eferidoj. 33 Kaj Celofąd,
+ŝemidaidoj; kaj de Ĥefer, la familio de la Ĥeferidoj. 33 Kaj Celofĥd,
 
-filo de ˘efer, ne havis filojn, sed nur filinojn; kaj la nomoj de la filinoj de Celofąd estis: Ma˛la kaj Noa kaj ˘ogla kaj Milka kaj Tirca. 34 Tio estas la familioj de Manase, laŭ ilia nombro kvindek du
+filo de Ĥefer, ne havis filojn, sed nur filinojn; kaj la nomoj de la filinoj de Celofĥd estis: Maĥla kaj Noa kaj Ĥogla kaj Milka kaj Tirca. 34 Tio estas la familioj de Manase, laŭ ilia nombro kvindek du
 
 mil sepcent.
 
-35 Jen estas la filoj de Efraim laŭ iliaj familioj: de ŝutela˛, la familio de la ŝutela˛idoj; de Beęr, la familio de la Beęridoj; de Taąn, la familio de la Taąnidoj. 36 Kaj jen estas la filoj de ŝutela˛: de Eran, la familio de la Eranidoj. 37 Tio estas la familioj de la filoj de
+35 Jen estas la filoj de Efraim laŭ iliaj familioj: de ŝutelaĥ, la familio de la ŝutelaĥidoj; de Beĥr, la familio de la Beĥridoj; de Taĥn, la familio de la Taĥnidoj. 36 Kaj jen estas la filoj de ŝutelaĥ: de Eran, la familio de la Eranidoj. 37 Tio estas la familioj de la filoj de
 
 
 Efraim, laŭ ilia nombro tridek du mil kvincent. Tio estas la filoj de
@@ -10783,25 +10723,25 @@ Jozef laŭ iliaj familioj.
 
 38 La filoj de Benjamen laŭ iliaj familioj: de Bela, la familio de la
 
-Belaidoj; de Aŝbel, la familio de la Aŝbelidoj; de A˛iram, la familio
+Belaidoj; de Aŝbel, la familio de la Aŝbelidoj; de Aĥiram, la familio
 
-de la A˛iramidoj; 39 de ŝefufam, la familio de la ŝefufamidoj; de ˘ufam la familio de la ˘ufamidoj. 40 Kaj la filoj de Bela estis: Ard kaj
+de la Aĥiramidoj; 39 de ŝefufam, la familio de la ŝefufamidoj; de Ĥufam la familio de la Ĥufamidoj. 40 Kaj la filoj de Bela estis: Ard kaj
 
 Naaman; de Ard, la familio de la Ardidoj; de Naaman, la familio de
 
 la Naamanidoj. 41 Tio estas la filoj de Benjamen laŭ iliaj familioj, kaj ilia nombro estis kvardek kvin mil sescent.
 
-42 Jen estas la filoj de Dan laŭ iliaj familioj: de ŝuąm, la familio
+42 Jen estas la filoj de Dan laŭ iliaj familioj: de ŝuĥm, la familio
 
-de la ŝuąmidoj. Tio estas la familioj de Dan laŭ iliaj familioj. 43 ĉiuj familioj de la ŝuąmidoj prezentis la nombron de sesdek kvar mil
+de la ŝuĥmidoj. Tio estas la familioj de Dan laŭ iliaj familioj. 43 ĉiuj familioj de la ŝuĥmidoj prezentis la nombron de sesdek kvar mil
 
 kvarcent.
 
-44 La filoj de Aŝer laŭ iliaj familioj: de Jimna, la familio de la Jimnaidoj; de Jiŝvi, la familio de la Jiŝviidoj; de Beria, la familio de la Beriaidoj. 45 De la filoj de Beria: de ˘eber, la familio de la ˘eberi-doj; de Malkiel, la familio de la Malkielidoj. 46 Kaj la nomo de la
+44 La filoj de Aŝer laŭ iliaj familioj: de Jimna, la familio de la Jimnaidoj; de Jiŝvi, la familio de la Jiŝviidoj; de Beria, la familio de la Beriaidoj. 45 De la filoj de Beria: de Ĥeber, la familio de la Ĥeberi-doj; de Malkiel, la familio de la Malkielidoj. 46 Kaj la nomo de la
 
-filino de Aŝer estis Sera˛. 47 Tio estas la familioj de la filoj de Aŝer, laŭ ilia nombro kvindek tri mil kvarcent.
+filino de Aŝer estis Seraĥ. 47 Tio estas la familioj de la filoj de Aŝer, laŭ ilia nombro kvindek tri mil kvarcent.
 
-48 La filoj de Naftali laŭ iliaj familioj: de Ja˛ceel, la familio de la Ja˛ceelidoj; de Guni, la familio de la Guniidoj; 49 de Jecer, la familio de la Jeceridoj; de ŝilem la familio de la ŝilemidoj. 50 Tio estas la familioj de Naftali laŭ iliaj familioj, kaj ilia nombro estis kvardek
+48 La filoj de Naftali laŭ iliaj familioj: de Jaĥceel, la familio de la Jaĥceelidoj; de Guni, la familio de la Guniidoj; 49 de Jecer, la familio de la Jeceridoj; de ŝilem la familio de la ŝilemidoj. 50 Tio estas la familioj de Naftali laŭ iliaj familioj, kaj ilia nombro estis kvardek
 
 kvin mil kvarcent.
 
@@ -10819,11 +10759,11 @@ la familio de la Gerŝonidoj; de Kehat, la familio de la Kehatidoj; de
 
 Merari, la familio de la Merariidoj. 58 Jen estas la familioj de Levi:
 
-la familio de la Libniidoj, la familio de la ˘ebronidoj, la familio de
+la familio de la Libniidoj, la familio de la Ĥebronidoj, la familio de
 
-la Ma˛liidoj, la familio de la Muŝiidoj, la familio de la Kora˛idoj. Kaj de Kehat naskiĝis Amram. 59 Kaj la nomo de la edzino de Amram
+la Maĥliidoj, la familio de la Muŝiidoj, la familio de la Koraĥidoj. Kaj de Kehat naskiĝis Amram. 59 Kaj la nomo de la edzino de Amram
 
-estis Joębed, filino de Levi, kiu estis naskita al Levi en Egiptujo; kaj ŝi naskis al Amram Aaronon kaj Moseon kaj ilian fratinon Mirjam.
+estis Joĥbed, filino de Levi, kiu estis naskita al Levi en Egiptujo; kaj ŝi naskis al Amram Aaronon kaj Moseon kaj ilian fratinon Mirjam.
 
 60 Kaj al Aaron naskiĝis Nadab kaj Abihu kaj Eleazar kaj Itamar.
 
@@ -10833,7 +10773,7 @@ la Eternulon. 62 Kaj la nombro de iliaj kalkulitoj estis dudek tri mil, ĉiuj vi
 
 63 Tio estas la nombro, kiun kalkulis Moseo kaj la pastro Eleazar,
 
-kiuj kalkulis la Izraelidojn sur la stepoj de Moab ĉe la Jerią Jordan.
+kiuj kalkulis la Izraelidojn sur la stepoj de Moab ĉe la Jeriĥ Jordan.
 
 64 Kaj inter ili estis neniu el tiuj, kiujn kalkulis Moseo kaj la pastro Aaron, kiam ili kalkulis la Izraelidojn en la dezerto Sinaj. 65 ĉar la
 
@@ -10841,18 +10781,16 @@ Eternulo diris pri ili: Ili mortos en la dezerto. Kaj restis el ili neniu, krom 
 
 ĉapitro
 
-1 Kaj aliris la filinoj de Celofąd, filo de ˘efer, filo de Gilead, filo de Ma˛ir, filo de Manase, el la familioj de Manase, filo de Jozef; kaj jen estas la nomoj de liaj filinoj: Ma˛la kaj Noa kaj ˘ogla kaj Milka kaj
+1 Kaj aliris la filinoj de Celofĥd, filo de Ĥefer, filo de Gilead, filo de Maĥir, filo de Manase, el la familioj de Manase, filo de Jozef; kaj jen estas la nomoj de liaj filinoj: Maĥla kaj Noa kaj Ĥogla kaj Milka kaj
 
 Tirca; 2 kaj ili stariĝis antaŭ Moseo kaj antaŭ la pastro Eleazar kaj
 
 
 antaŭ la estroj kaj la tuta komunumo ĉe la pordo de la tabernaklo
 
-de kunveno, kaj diris: 3 Nia patro mortis en la dezerto, kaj li ne estis inter la anaro, kiu ribelis kontraŭ la Eternulo en la anaro de Kora˛; sed pro sia peko li mortis, kaj filojn li ne havis. 4 Kial malaperu la nomo de nia patro el inter la familio, ĉar li ne havis filon? Do-
+de kunveno, kaj diris: 3 Nia patro mortis en la dezerto, kaj li ne estis inter la anaro, kiu ribelis kontraŭ la Eternulo en la anaro de Koraĥ; sed pro sia peko li mortis, kaj filojn li ne havis. 4 Kial malaperu la nomo de nia patro el inter la familio, ĉar li ne havis filon? Donu al ni posedaĵon inter la fratoj de nia patro. 5 Kaj Moseo prezentis
 
-nu al ni posedaĵon inter la fratoj de nia patro. 5 Kaj Moseo prezentis
-
-ilian aferon antaŭ la Eternulon. 6 Kaj la Eternulo diris al Moseo jene: 7 Prave parolas la filinoj de Celofąd; efektive donu al ili heredan
+ilian aferon antaŭ la Eternulon. 6 Kaj la Eternulo diris al Moseo jene: 7 Prave parolas la filinoj de Celofĥd; efektive donu al ili heredan
 
 posedaĵon inter la fratoj de ilia patro, kaj transirigu la posedaĵon de ilia patro al ili. 8 Kaj al la Izraelidoj diru jene: Se iu mortos, ne havante filon, tiam transirigu lian posedaĵon al lia filino; 9 kaj se li ne havas filinon, tiam donu lian posedaĵon al liaj fratoj; 10 kaj se li ne havas fratojn, donu lian posedaĵon al la fratoj de lia patro; 11 kaj se lia patro ne havas fratojn, donu lian posedaĵon al lia proksima parenco el lia familio, ke li heredu ĝin. Kaj tio estu por la Izraelidoj
 
@@ -11014,9 +10952,7 @@ konstanta brulofero kaj ĝia farunofero kaj iliaj verŝoferoj.
 
 jaraĝajn ŝafidojn sendifektajn; 21 kaj ilian farunoferon kaj iliajn verŝoferojn por la bovidoj, por la virŝafoj, kaj por la ŝafidoj, laŭ ilia nombro, laŭ la regularo; 22 kaj unu virkapron pekoferan, krom la konstanta brulofero kaj ĝia farunofero kaj ĝia verŝofero.
 
-23 Kaj en la kvara tago: dek bovidojn, du virŝafojn, dek kvar jaraĝajn ŝafidojn sendifektajn; 24 ilian farunoferon kaj iliajn verŝoferojn por la bovidoj, por la virŝafoj, kaj por la ŝafidoj, laŭ ilia nombro, laŭ la regularo; 25 kaj unu virkapron pekoferan, krom la kon-
-
-stanta brulofero, ĝia farunofero, kaj ĝia verŝofero.
+23 Kaj en la kvara tago: dek bovidojn, du virŝafojn, dek kvar jaraĝajn ŝafidojn sendifektajn; 24 ilian farunoferon kaj iliajn verŝoferojn por la bovidoj, por la virŝafoj, kaj por la ŝafidoj, laŭ ilia nombro, laŭ la regularo; 25 kaj unu virkapron pekoferan, krom la konstanta brulofero, ĝia farunofero, kaj ĝia verŝofero.
 
 26 Kaj en la kvina tago: naŭ bovidojn, du virŝafojn, dek kvar jaraĝajn ŝafidojn sendifektajn; 27 kaj ilian farunoferon kaj iliajn verŝoferojn por la bovidoj, por la virŝafoj, kaj por la ŝafidoj, laŭ ilia nombro, laŭ la regularo; 28 kaj unu virkapron pekoferan, krom la konstanta brulofero kaj ĝia farunofero kaj ĝia verŝofero.
 
@@ -11096,19 +11032,19 @@ Midjan. 4 Po mil el tribo, el ĉiuj triboj de Izrael, sendu en militon.
 
 5 Kaj oni eligis el la miloj de la Izraelidoj, po mil el ĉiu tribo, dek du mil armitojn por milito. 6 Kaj Moseo sendis ilin, po mil el tribo, en
 
-militon, ilin kaj Pineąson, filon de la pastro Eleazar, en militon, kaj la sanktaj vazoj kaj alarmaj trumpetoj estis en lia mano. 7 Kaj ili
+militon, ilin kaj Pineĥson, filon de la pastro Eleazar, en militon, kaj la sanktaj vazoj kaj alarmaj trumpetoj estis en lia mano. 7 Kaj ili
 
 militis kontraŭ Midjan, kiel la Eternulo ordonis al Moseo, kaj ili
 
 mortigis ĉiujn virseksulojn. 8 Kaj la reĝojn de Midjan ili mortigis
 
-inter la aliaj mortigitoj: Evin, Rekemon, Curon, ˘uron, kaj Reban,
+inter la aliaj mortigitoj: Evin, Rekemon, Curon, Ĥuron, kaj Reban,
 
 la kvin reĝojn de Midjan, kaj Bileamon, filon de Beor, ili mortigis
 
 per glavo. 9 Kaj la Izraelidoj prenis en malliberecon la virinojn Midjanajn kaj iliajn infanojn; kaj ĉiujn iliajn brutojn kaj ilian tutan posedaĵon kaj havon ili rabis. 10 Kaj ĉiujn iliajn urbojn en iliaj lokoj de loĝado kaj ĉiujn iliajn kastelojn ili forbruligis per fajro. 11 Kaj ili prenis la tutan kaptitaĵon kaj rabitaĵon, kiel la homojn, tiel ankaŭ la
 
-brutojn. 12 Kaj ili venigis al Moseo kaj al la pastro Eleazar kaj al la komunumo de la Izraelidoj la kaptitojn kaj la prenitaĵon kaj la rabitaĵon en la tendaron sur la stepoj de Moab apud la Jerią Jordan.
+brutojn. 12 Kaj ili venigis al Moseo kaj al la pastro Eleazar kaj al la komunumo de la Izraelidoj la kaptitojn kaj la prenitaĵon kaj la rabitaĵon en la tendaron sur la stepoj de Moab apud la Jeriĥ Jordan.
 
 13 Kaj eliris Moseo kaj la pastro Eleazar kaj ĉiuj estroj de la komunumo renkonte al ili ekster la tendaron. 14 Kaj Moseo ekkoleris
 
@@ -11186,7 +11122,7 @@ Izraelidoj antaŭ la Eternulo.
 
 brutaroj. 2 Kaj venis la filoj de Gad kaj la filoj de Ruben, kaj diris al Moseo kaj al la pastro Eleazar kaj al la estroj de la komunumo jene:
 
-3 Atarot kaj Dibon kaj Jazer kaj Nimra kaj ˘eŝbon kaj Eleale kaj
+3 Atarot kaj Dibon kaj Jazer kaj Nimra kaj Ĥeŝbon kaj Eleale kaj
 
 Sibma kaj Nebo kaj Beon— 4 tiu lando, kiun la Eternulo venkobatis antaŭ la komunumo de Izrael—estas lando bona por brutaroj,
 
@@ -11239,7 +11175,7 @@ Jordan. 33 Kaj Moseo donis al ili, al la filoj de Gad kaj al la filoj de
 
 Ruben, kaj al duono de la tribo de Manase, filo de Jozef, la regnon
 
-de Si˛on, reĝo de la Amoridoj, kaj la regnon de Og, reĝo de Baŝan,
+de Siĥon, reĝo de la Amoridoj, kaj la regnon de Og, reĝo de Baŝan,
 
 la landon kun ĝiaj urboj laŭ la limoj de la urboj de la lando ĉirkaŭe.
 
@@ -11249,17 +11185,17 @@ la landon kun ĝiaj urboj laŭ la limoj de la urboj de la lando ĉirkaŭe.
 
 Bet-Haranon, fortikigitajn urbojn, kaj baraĵojn por ŝafoj. 37 Kaj la
 
-filoj de Ruben rekonstruis ˘eŝbonon kaj Elealen kaj Kirjataimon,
+filoj de Ruben rekonstruis Ĥeŝbonon kaj Elealen kaj Kirjataimon,
 
 kaj Nebon kaj Baal-Meonon, kies nomojn oni ŝanĝis, kaj Sibman;
 
-kaj ili donis nomojn al la urboj, kiujn ili konstruis. 39 Kaj la filoj de Ma˛ir, filo de Manase, iris Gileadon kaj militakiris ĝin, kaj forpelis
+kaj ili donis nomojn al la urboj, kiujn ili konstruis. 39 Kaj la filoj de Maĥir, filo de Manase, iris Gileadon kaj militakiris ĝin, kaj forpelis
 
-la Amoridojn, kiuj estis tie. 40 Kaj Moseo donis Gileadon al Ma˛ir,
+la Amoridojn, kiuj estis tie. 40 Kaj Moseo donis Gileadon al Maĥir,
 
 filo de Manase, kaj tiu ekloĝis tie. 41 Kaj Jair, filo de Manase, iris kaj militakiris iliajn vilaĝojn, kaj li donis al ili la nomon Vilaĝoj de Jair.
 
-42 Kaj Noba˛ iris kaj militakiris Kenaton kaj ĝiajn vilaĝojn, kaj donis al ĝi la nomon Noba˛, laŭ sia nomo.
+42 Kaj Nobaĥ iris kaj militakiris Kenaton kaj ĝiajn vilaĝojn, kaj donis al ĝi la nomon Nobaĥ, laŭ sia nomo.
 
 ĉapitro
 
@@ -11275,10 +11211,10 @@ Eternulo mortigis inter ili; kaj super iliaj dioj la Eternulo faris juĝon.
 
 5 Kaj la Izraelidoj eliris el Rameses kaj haltis tendare en Sukot. 6 Kaj ili eliris el Sukot, kaj haltis tendare en Etam, kiu estas ĉe la rando
 
-de la dezerto. 7 Kaj ili eliris el Etam, kaj turnis sin al Pi-Ha˛irot, kiu estas kontraŭ Baal-Cefon, kaj ili haltis tendare antaŭ Migdol. 8 Kaj
+de la dezerto. 7 Kaj ili eliris el Etam, kaj turnis sin al Pi-Haĥirot, kiu estas kontraŭ Baal-Cefon, kaj ili haltis tendare antaŭ Migdol. 8 Kaj
 
 
-ili eliris el Pi-Ha˛irot kaj transiris meze de la maro en la dezerton,
+ili eliris el Pi-Haĥirot kaj transiris meze de la maro en la dezerton,
 
 kaj ili iris tritagan vojon tra la dezerto Etam kaj haltis tendare en
 
@@ -11294,19 +11230,17 @@ haltis tendare en Refidim, kaj tie ne estis akvo por la popolo por
 
 trinki. 15 Kaj ili eliris el Refidim kaj haltis en la dezerto Sinaj. 16 Kaj ili eliris el la dezerto Sinaj kaj haltis tendare en Kibrot-Hataava.
 
-Kaj ili eliris el Kibrot-Hataava kaj haltis tendare en ˘acerot. 18 Kaj
+Kaj ili eliris el Kibrot-Hataava kaj haltis tendare en Ĥacerot. 18 Kaj
 
-ili eliris el ˘acerot kaj haltis tendare en Ritma. 19 Kaj ili eliris el Ritma kaj haltis tendare en Rimon-Perec. 20 Kaj ili eliris el Rimon-Perec kaj haltis tendare en Libna. 21 Kaj ili eliris el Libna kaj haltis tendare en Risa. 22 Kaj ili eliris el Risa kaj haltis tendare en Kehelata.
+ili eliris el Ĥacerot kaj haltis tendare en Ritma. 19 Kaj ili eliris el Ritma kaj haltis tendare en Rimon-Perec. 20 Kaj ili eliris el Rimon-Perec kaj haltis tendare en Libna. 21 Kaj ili eliris el Libna kaj haltis tendare en Risa. 22 Kaj ili eliris el Risa kaj haltis tendare en Kehelata.
 
-Kaj ili eliris el Kehelata kaj haltis tendare ĉe la monto ŝefer. 24 Kaj ili foriris de la monto ŝefer kaj haltis tendare en ˘arada. 25 Kaj ili
+Kaj ili eliris el Kehelata kaj haltis tendare ĉe la monto ŝefer. 24 Kaj ili foriris de la monto ŝefer kaj haltis tendare en Ĥarada. 25 Kaj ili
 
-eliris el ˘arada kaj haltis tendare en Makhelot. 26 Kaj ili eliris el
+eliris el Ĥarada kaj haltis tendare en Makhelot. 26 Kaj ili eliris el
 
-Makhelot kaj haltis tendare en Taąt. 27 Kaj ili eliris el Taąt kaj
+Makhelot kaj haltis tendare en Taĥt. 27 Kaj ili eliris el Taĥt kaj
 
-haltis tendare en Tera˛. 28 Kaj ili eliris el Tera˛ kaj haltis tendare en Mitka. 29 Kaj ili eliris el Mitka kaj haltis tendare en ˘aŝmona. 30 Kaj ili eliris el ˘aŝmona kaj haltis tendare en Moserot. 31 Kaj ili eliris el Moserot kaj haltis tendare en Bene-Jaakan. 32 Kaj ili eliris el Bene-Jaakan kaj haltis tendare en ˘or-Hagidgad. 33 Kaj ili eliris el ˘or-
-
-Hagidgad kaj haltis tendare en Jotbata. 34 Kaj ili eliris el Jotbata kaj haltis tendare en Abrona. 35 Kaj ili eliris el Abrona kaj haltis tendare en Ecjon-Geber. 36 Kaj ili eliris el Ecjon-Geber kaj haltis tendare en
+haltis tendare en Teraĥ. 28 Kaj ili eliris el Teraĥ kaj haltis tendare en Mitka. 29 Kaj ili eliris el Mitka kaj haltis tendare en Ĥaŝmona. 30 Kaj ili eliris el Ĥaŝmona kaj haltis tendare en Moserot. 31 Kaj ili eliris el Moserot kaj haltis tendare en Bene-Jaakan. 32 Kaj ili eliris el Bene-Jaakan kaj haltis tendare en Ĥor-Hagidgad. 33 Kaj ili eliris el ĤorHagidgad kaj haltis tendare en Jotbata. 34 Kaj ili eliris el Jotbata kaj haltis tendare en Abrona. 35 Kaj ili eliris el Abrona kaj haltis tendare en Ecjon-Geber. 36 Kaj ili eliris el Ecjon-Geber kaj haltis tendare en
 
 la dezerto Cin (tio estas Kadeŝ). 37 Kaj ili eliris el Kadeŝ, kaj haltis tendare ĉe la monto Hor, ĉe la rando de la lando de Edom. 38 Kaj la
 
@@ -11319,17 +11253,15 @@ ili foriris de la monto Hor kaj haltis tendare en Calmona. 42 Kaj ili
 
 eliris el Calmona kaj haltis tendare en Punon. 43 Kaj ili eliris el Punon kaj haltis tendare en Obot. 44 Kaj ili eliris el Obot, kaj haltis
 
-tendare en Ije-Abarim, ĉe la limo de Moab. 45 Kaj ili eliris el Ije-
-
-Abarim kaj haltis tendare en Dibon-Gad. 46 Kaj ili eliris el Dibon-
+tendare en Ije-Abarim, ĉe la limo de Moab. 45 Kaj ili eliris el IjeAbarim kaj haltis tendare en Dibon-Gad. 46 Kaj ili eliris el Dibon-
 
 Gad kaj haltis tendare en Almon-Diblataim. 47 Kaj ili eliris el Almon-Diblataim, kaj haltis tendare ĉe la montoj Abarim, antaŭ Nebo. 48 Kaj ili foriris de la montoj Abarim, kaj haltis tendare en la
 
-stepoj de Moab, ĉe la Jerią Jordan. 49 Kaj ili aranĝis sian tendaron
+stepoj de Moab, ĉe la Jeriĥ Jordan. 49 Kaj ili aranĝis sian tendaron
 
 ĉe Jordan, de Bet-Jeŝimot ĝis Abel-ŝitim, en la stepoj de Moab.
 
-Kaj la Eternulo ekparolis al Moseo en la stepoj de Moab ĉe la Jerią
+Kaj la Eternulo ekparolis al Moseo en la stepoj de Moab ĉe la Jeriĥ
 
 Jordan, dirante: 51 Parolu al la Izraelidoj, kaj diru al ili: Kiam vi transiros Jordanon en la landon Kanaanan, 52 tiam forpelu de antaŭ vi
 
@@ -11356,15 +11288,15 @@ vi de la fino de la Sala Maro oriente; 4 kaj la suda limo turniĝos ĉe
 
 vi al la altaĵo Akrabim kaj iros tra Cin, kaj ĝiaj elstaraĵoj iros suden
 
-ĝis Kadeŝ-Barnea kaj atingos ĝis ˘acar-Adar kaj pasos tra Acmon;
+ĝis Kadeŝ-Barnea kaj atingos ĝis Ĥacar-Adar kaj pasos tra Acmon;
 
 5 kaj de Acmon la limo turniĝos al la Egipta torento, kaj ĝiaj elstaraĵoj estos ĝis la maro. 6 Kaj por okcidenta limo estu por vi la Granda Maro kiel limo; tio estos por vi la limo okcidenta. 7 Kaj tia estu
 
-por vi la limo norda: de la Granda Maro vi tiros ĝin al vi ĝis la monto Hor; 8 de la monto Hor tiru ĝin ĝis ˘amat, kaj la elstaraĵoj de la
+por vi la limo norda: de la Granda Maro vi tiros ĝin al vi ĝis la monto Hor; 8 de la monto Hor tiru ĝin ĝis Ĥamat, kaj la elstaraĵoj de la
 
 limo iros al Cedad; 9 kaj la limo iros ĝis Zifron, kaj ĝiaj elstaraĵoj iros
 
-ĝis ˘acar-Enan; tio estu por vi la limo norda. 10 Kaj la limon orientan vi tiros al vi de ˘acar-Enan ĝis ŝefam; 11 de ŝefam la limo iros
+ĝis Ĥacar-Enan; tio estu por vi la limo norda. 10 Kaj la limon orientan vi tiros al vi de Ĥacar-Enan ĝis ŝefam; 11 de ŝefam la limo iros
 
 ĝis Ribla, orienten de Ain; poste la limo iros malsupren kaj tuŝos la
 
@@ -11374,7 +11306,7 @@ bordon de la maro Kineret oriente; 12 kaj pluen la limo iros ĝis Jordan, kaj ĝ
 
 ordonis doni al naŭ triboj kaj al duontribo; 14 ĉar la tribo de la Rubenidoj laŭ iliaj patrodomoj, kaj la tribo de la Gadidoj laŭ iliaj patrodomoj, kaj duono de la tribo de la Manaseidoj prenis sian parton; 15 la du triboj kaj la duontribo prenis sian parton transe de la
 
-Jerią Jordan, oriente, sur la flanko de sunleviĝo.
+Jeriĥ Jordan, oriente, sur la flanko de sunleviĝo.
 
 16 Kaj la Eternulo ekparolis al Moseo, dirante: 17 Jen estas la nomoj de la viroj, kiuj disdividos inter vi la landon: Eleazar, la pastro, kaj Josuo, filo de Nun. 18 Kaj po unu estro el ĉiu tribo prenu por la
 
@@ -11383,13 +11315,13 @@ dividado de la lando. 19 Kaj jen estas la nomoj de la viroj: por la tribo
 
 de Jehuda, Kaleb, file de Jefune; 20 kaj por la tribo de la Simeonidoj, ŝemuel, filo de Amihud; 21 por la tribo de Benjamen, Elidad, filo de
 
-Kislon; 22 kaj por la tribo de la Danidoj, la estro Buki, filo de Jogli; 23 por la filoj de Jozef: por la tribo de la Manaseidoj, la estro ˘aniel, filo de Efod, 24 kaj por la tribo de la Efraimidoj, la estro Kemuel, filo de ŝiftan; 25 kaj por la tribo de la Zebulunidoj, la estro Elicafan, filo de Parna˛; 26 kaj por la tribo de la Isaąridoj, la estro Paltiel, filo de Azan; 27 kaj por la tribo de la Aŝeridoj, la estro A˛ihud, filo de ŝelomi; 28 kaj por la tribo de la Naftaliidoj, la estro Pedahel, filo de Amihud. 29 Tio estas tiuj, al kiuj la Eternulo ordonis, ke ili disdonu la
+Kislon; 22 kaj por la tribo de la Danidoj, la estro Buki, filo de Jogli; 23 por la filoj de Jozef: por la tribo de la Manaseidoj, la estro Ĥaniel, filo de Efod, 24 kaj por la tribo de la Efraimidoj, la estro Kemuel, filo de ŝiftan; 25 kaj por la tribo de la Zebulunidoj, la estro Elicafan, filo de Parnaĥ; 26 kaj por la tribo de la Isaĥridoj, la estro Paltiel, filo de Azan; 27 kaj por la tribo de la Aŝeridoj, la estro Aĥihud, filo de ŝelomi; 28 kaj por la tribo de la Naftaliidoj, la estro Pedahel, filo de Amihud. 29 Tio estas tiuj, al kiuj la Eternulo ordonis, ke ili disdonu la
 
 posedaĵojn al la Izraelidoj en la lando Kanaana.
 
 ĉapitro
 
-1 Kaj la Eternulo ekparolis al Moseo en la stepoj de Moab ĉe la Jerią Jordan, dirante: 2 Ordonu al la Izraelidoj, ke ili donu al la Levidoj el siaj posedaĵoj urbojn por loĝi; ankaŭ la kampojn ĉirkaŭ tiuj
+1 Kaj la Eternulo ekparolis al Moseo en la stepoj de Moab ĉe la Jeriĥ Jordan, dirante: 2 Ordonu al la Izraelidoj, ke ili donu al la Levidoj el siaj posedaĵoj urbojn por loĝi; ankaŭ la kampojn ĉirkaŭ tiuj
 
 urboj donu al la Levidoj. 3 Kaj la urboj estos por ili por loĝi, kaj la kampoj estos por iliaj brutoj kaj por ilia havo kaj por ĉiuj iliaj bezonoj de la vivo. 4 Kaj la kampoj de tiuj urboj, kiujn vi donos al la
 
@@ -11471,14 +11403,14 @@ la Eternulo, restas inter la Izraelidoj.
 
 ĉapitro
 
-1 Kaj aliris la familiestroj de la familio de Gilead, filo de Ma˛ir, filo de Manase, el la familioj de la Jozefidoj, kaj ekparolis antaŭ Moseo
+1 Kaj aliris la familiestroj de la familio de Gilead, filo de Maĥir, filo de Manase, el la familioj de la Jozefidoj, kaj ekparolis antaŭ Moseo
 
-kaj antaŭ la eminentuloj, la familiestroj de la Izraelidoj; 2 kaj ili diris: Al nia sinjoro la Eternulo ordonis disdoni la teron kiel posedaĵon per loto al la Izraelidoj, kaj al nia sinjoro la Eternulo ordonis doni la parton de nia frato Celofąd al liaj filinoj. 3 Sed se ili fariĝos
+kaj antaŭ la eminentuloj, la familiestroj de la Izraelidoj; 2 kaj ili diris: Al nia sinjoro la Eternulo ordonis disdoni la teron kiel posedaĵon per loto al la Izraelidoj, kaj al nia sinjoro la Eternulo ordonis doni la parton de nia frato Celofĥd al liaj filinoj. 3 Sed se ili fariĝos
 
 
 edzinoj de iu el la filoj de alia tribo de la Izraelidoj, tiam ilia pose-daĵo estos forprenita el la posedaĵo de niaj patroj, kaj aliĝos al la posedaĵo de tiu tribo, al kiu ili ekapartenos, kaj el nia lote ricevita posedaĵo ĝi estos forprenita. 4 Kaj kiam eĉ estos jubilea jaro ĉe la Izraelidoj, ilia posedaĵo restos aligita al la posedaĵo de tiu tribo, al kiu ili apartenos; kaj el la posedaĵo de la tribo de niaj patroj ilia posedaĵo restos forprenita. 5 Tiam Moseo donis ordonon al la Izraelidoj
 
-laŭ la instrukcio de la Eternulo, dirante: Prave parolas la tribo de la Jozefidoj. 6 Jen kion ordonis la Eternulo koncerne la filinojn de Celofąd: Ili povas fariĝi edzinoj de tiuj, kiuj plaĉos al ili, sed nur en familio el la tribo de siaj patroj ili edziniĝu; 7 por ke ne transiru
+laŭ la instrukcio de la Eternulo, dirante: Prave parolas la tribo de la Jozefidoj. 6 Jen kion ordonis la Eternulo koncerne la filinojn de Celofĥd: Ili povas fariĝi edzinoj de tiuj, kiuj plaĉos al ili, sed nur en familio el la tribo de siaj patroj ili edziniĝu; 7 por ke ne transiru
 
 hereda posedaĵo de la Izraelidoj el unu tribo en alian tribon, ĉar ĉiu
 
@@ -11486,15 +11418,15 @@ el la Izraelidoj devas resti fortike ĉe la posedaĵo de la tribo de liaj patroj
 
 posedaĵo ne transiru el unu tribo en alian tribon, sed ĉiu tribo de
 
-la Izraelidoj restu fortike ĉe sia posedaĵo. 10 Kiel la Eternulo ordonis al Moseo, tiel faris la filinoj de Celofąd; 11 kaj Ma˛la, Tirca kaj
+la Izraelidoj restu fortike ĉe sia posedaĵo. 10 Kiel la Eternulo ordonis al Moseo, tiel faris la filinoj de Celofĥd; 11 kaj Maĥla, Tirca kaj
 
-˘ogla kaj Milka kaj Noa, la filinoj de Celofąd, edziniĝis kun filoj
+Ĥogla kaj Milka kaj Noa, la filinoj de Celofĥd, edziniĝis kun filoj
 
 de siaj onkloj. 12 En la familioj de la filoj de Manase, filo de Jozef, ili edziniĝis, kaj ilia posedaĵo restis en la tribo de la familio de ilia patro.
 
 13 Tio estas la ordonoj kaj la leĝoj, kiujn la Eternulo donis per
 
-Moseo al la Izraelidoj en la stepoj de Moab, ĉe la Jerią Jordan.
+Moseo al la Izraelidoj en la stepoj de Moab, ĉe la Jeriĥ Jordan.
 
 
 Readmono – Kvina libro de
@@ -11505,17 +11437,17 @@ Moseo
 
 1 Jen estas la vortoj, kiujn diris Moseo al la tuta Izrael transe de Jordan, en la dezerto, en la stepo antaŭ Suf, inter Paran kaj Tofel kaj
 
-Laban kaj ˘acerot kaj Di-Zahab, 2 dek unu tagojn malproksime de
+Laban kaj Ĥacerot kaj Di-Zahab, 2 dek unu tagojn malproksime de
 
-˘oreb, sur la vojo de la monto Seir al Kadeŝ-Barnea. 3 Tio estis en
+Ĥoreb, sur la vojo de la monto Seir al Kadeŝ-Barnea. 3 Tio estis en
 
 la kvardeka jaro, en la dek-unua monato, en la unua tago de la monato, Moseo parolis al la Izraelidoj konforme al ĉio, kion la Eternulo
 
-ordonis al li por ili. 4 Post kiam li venkobatis Si˛onon, la reĝon de
+ordonis al li por ili. 4 Post kiam li venkobatis Siĥonon, la reĝon de
 
-la Amoridoj, kiu loĝis en ˘eŝbon, kaj Ogon, la reĝon de Baŝan, kiu
+la Amoridoj, kiu loĝis en Ĥeŝbon, kaj Ogon, la reĝon de Baŝan, kiu
 
-loĝis en Aŝtarot kaj en Edrei; 5 transe de Jordan, en la lando de Moab, Moseo komencis klarigi ĉi tiun instruon, kaj diris: 6 La Eternulo, nia Dio, diris al ni sur ˘oreb jene: Sufiĉe vi loĝis sur ĉi tiu monto; 7 turniĝu kaj elmoviĝu, kaj iru sur la monton de la Amoridoj kaj al
+loĝis en Aŝtarot kaj en Edrei; 5 transe de Jordan, en la lando de Moab, Moseo komencis klarigi ĉi tiun instruon, kaj diris: 6 La Eternulo, nia Dio, diris al ni sur Ĥoreb jene: Sufiĉe vi loĝis sur ĉi tiu monto; 7 turniĝu kaj elmoviĝu, kaj iru sur la monton de la Amoridoj kaj al
 
 ĉiuj iliaj najbaroj en la stepo, sur la monto kaj en la valo kaj en la
 
@@ -11540,7 +11472,7 @@ fremdulo. 17 Ne distingu vizaĝojn ĉe la juĝo; malgrandan kaj grandan egale a�
 
 aferon, kiu estos malfacila por vi, venigu al mi, kaj mi ĝin aŭskultos. 18 Kaj mi donis al vi ordonon en tiu tempo pri ĉio, kion vi devas fari.
 
-19 Kaj ni foriris de ˘oreb, kaj trairis tiun tutan grandan kaj teruran dezerton, kiun vi vidis, sur la vojo al la monto de la Amoridoj,
+19 Kaj ni foriris de Ĥoreb, kaj trairis tiun tutan grandan kaj teruran dezerton, kiun vi vidis, sur la vojo al la monto de la Amoridoj,
 
 kiel ordonis al ni la Eternulo, nia Dio; kaj ni venis al Kadeŝ-Barnea.
 
@@ -11584,7 +11516,7 @@ nek malbonon, ili venos tien, kaj al ili Mi donos ĝin, kaj ili ekposedos ĝin. 
 Ruĝa Maro. 41 Kaj vi respondis kaj diris al mi: Ni pekis antaŭ la Eternulo; ni iros kaj batalos, konforme al ĉio, kion ordonis al ni la Eternulo, nia Dio; kaj ĉiu el vi zonis sin per siaj bataliloj, kaj vi pretigis vin, por iri sur la monton. 42 Sed la Eternulo diris al mi: Diru al ili: Ne iru kaj ne batalu, ĉar Mi ne estas inter vi; por ke vi ne estu frapitaj de viaj malamikoj. 43 Kaj mi diris al vi, sed vi ne aŭskultis; kaj vi malobeis la vortojn de la Eternulo, kaj vi estis malhumilaj kaj iris sur la monton. 44 Tiam eliris kontraŭ vin la Amoridoj, kiuj loĝis sur
 
 
-tiu monto, kaj ili pelis vin tiel, kiel faras la abeloj, kaj batis vin sur Seir ĝis ˘orma. 45 Kaj vi revenis kaj ploris antaŭ la Eternulo; sed la
+tiu monto, kaj ili pelis vin tiel, kiel faras la abeloj, kaj batis vin sur Seir ĝis Ĥorma. 45 Kaj vi revenis kaj ploris antaŭ la Eternulo; sed la
 
 Eternulo ne aŭskultis vian voĉon kaj ne atentis vin. 46 Kaj vi loĝis en Kadeŝ longan tempon, la tempon, dum kiu vi loĝis.
 
@@ -11624,7 +11556,7 @@ La Emidoj antaŭe loĝis tie, popolo granda kaj grandnombra, kaj altkreska kiel 
 
 kiel la Anakidojn; kaj la Moabidoj nomas ilin Emidoj. 12 Kaj sur Seir
 
-loĝis antaŭe la ˘oridoj; sed la Esavidoj forpelis ilin kaj ekstermis ilin de antaŭ si kaj ekloĝis sur ilia loko, kiel agis Izrael kun la lando de
+loĝis antaŭe la Ĥoridoj; sed la Esavidoj forpelis ilin kaj ekstermis ilin de antaŭ si kaj ekloĝis sur ilia loko, kiel agis Izrael kun la lando de
 
 
 sia posedaĵo, kiun la Eternulo donis al ili.) 13 Nun leviĝu kaj transiru la valon Zared. Kaj ni transiris la valon Zared. 14 Kaj la tempo,
@@ -11641,28 +11573,28 @@ ili malamikaĵon kaj ne batalu kontraŭ ili, ĉar Mi ne donos al vi heredaĵon e
 
 Zamzumoj; 21 tio estis popolo granda kaj grandnombra, kaj altkreska kiel la Anakidoj; sed la Eternulo ekstermis ilin antaŭ ili, kaj ili
 
-forpelis ilin kaj ekloĝis sur ilia loko; 22 kiel Li faris por la Esavidoj, kiuj loĝas sur Seir, antaŭ kiuj Li ekstermis la ˘oridojn, kaj ili forpelis ilin kaj loĝis sur ilia loko ĝis la nuna tago. 23 Kaj la Avidojn, kiuj loĝis en vilaĝoj ĝis Gaza, ekstermis la Kaftoridoj, kiuj eliris el Kaftor, kaj ili ekloĝis sur ilia loko.) 24 Leviĝu, elmoviĝu kaj transiru la torenton Arnon; rigardu, Mi transdonas en vian manon Si˛onon, la reĝon de
+forpelis ilin kaj ekloĝis sur ilia loko; 22 kiel Li faris por la Esavidoj, kiuj loĝas sur Seir, antaŭ kiuj Li ekstermis la Ĥoridojn, kaj ili forpelis ilin kaj loĝis sur ilia loko ĝis la nuna tago. 23 Kaj la Avidojn, kiuj loĝis en vilaĝoj ĝis Gaza, ekstermis la Kaftoridoj, kiuj eliris el Kaftor, kaj ili ekloĝis sur ilia loko.) 24 Leviĝu, elmoviĝu kaj transiru la torenton Arnon; rigardu, Mi transdonas en vian manon Siĥonon, la reĝon de
 
-˘eŝbon, la Amoridon, kaj lian landon; komencu ekposedi kaj militu kontraŭ li. 25 De la nuna tago Mi komencos ĵetadi teruron kaj
+Ĥeŝbon, la Amoridon, kaj lian landon; komencu ekposedi kaj militu kontraŭ li. 25 De la nuna tago Mi komencos ĵetadi teruron kaj
 
 timon antaŭ vi sur la popolojn sub la tuta ĉielo; tiuj, kiuj aŭdos la
 
 famon pri vi, ektremos kaj ektimos antaŭ vi.
 
-26 Kaj mi sendis senditojn el la dezerto Kedemot al Si˛on, la reĝo
+26 Kaj mi sendis senditojn el la dezerto Kedemot al Siĥon, la reĝo
 
-de ˘eŝbon, kun vortoj de paco, dirante: 27 Mi dezirus iri tra via lando; mi iros nur laŭ la vojo, mi ne forflankiĝos dekstren nek maldekstren; 28 manĝaĵon vendu al mi pro mono, kaj mi manĝos, kaj
+de Ĥeŝbon, kun vortoj de paco, dirante: 27 Mi dezirus iri tra via lando; mi iros nur laŭ la vojo, mi ne forflankiĝos dekstren nek maldekstren; 28 manĝaĵon vendu al mi pro mono, kaj mi manĝos, kaj
 
 
 akvon donu al mi pro mono, kaj mi trs: nur per miaj piedoj mi
 
 trairos— 29 kiel faris al mi la Esavidoj, kiuj loĝas sur Seir, kaj la Moabidoj, kiuj loĝas en Ar—ĝis mi transiros Jordanon en la landon,
 
-kiun la Eternulo, nia Dio, donas al ni. 30 Sed ne volis Si˛on, la reĝo
+kiun la Eternulo, nia Dio, donas al ni. 30 Sed ne volis Siĥon, la reĝo
 
-de ˘eŝbon, tralasi nin, ĉar la Eternulo, via Dio, obstinigis lian spiriton kaj malcedemigis lian koron, por transdoni lin en vian manon,
+de Ĥeŝbon, tralasi nin, ĉar la Eternulo, via Dio, obstinigis lian spiriton kaj malcedemigis lian koron, por transdoni lin en vian manon,
 
-kiel nun. 31 Kaj la Eternulo diris al mi: Rigardu, Mi komencas transdoni al vi Si˛onon kaj lian landon; komencu posedpreni lian landon. 32 Kaj Si˛on eliris kontraŭ nin, li kaj lia tuta popolo, por batalo apud Jahac. 33 Kaj transdonis lin la Eternulo, nia Dio, al ni, kaj ni
+kiel nun. 31 Kaj la Eternulo diris al mi: Rigardu, Mi komencas transdoni al vi Siĥonon kaj lian landon; komencu posedpreni lian landon. 32 Kaj Siĥon eliris kontraŭ nin, li kaj lia tuta popolo, por batalo apud Jahac. 33 Kaj transdonis lin la Eternulo, nia Dio, al ni, kaj ni
 
 venkobatis lin kaj liajn filojn kaj lian tutan popolon. 34 Kaj ni militakiris en tiu tempo ĉiujn liajn urbojn, kaj ni ekstermis en ĉiu urbo
 
@@ -11680,20 +11612,20 @@ bordo de la torento Jabok, kaj al la urboj de la monto, kaj al ĉio, pri kio mal
 
 Edrei. 2 Kaj la Eternulo diris al mi: Ne timu lin; ĉar en vian manon
 
-Mi transdonis lin kaj lian tutan popolon kaj lian landon, kaj vi faros al li, kiel vi faris al Si˛on, la reĝo de la Amoridoj, kiu loĝis en
+Mi transdonis lin kaj lian tutan popolon kaj lian landon, kaj vi faros al li, kiel vi faris al Siĥon, la reĝo de la Amoridoj, kiu loĝis en
 
-˘eŝbon. 3 Kaj la Eternulo, nia Dio, transdonis en nian manon ankaŭ Ogon, la reĝon de Baŝan, kaj lian tutan popolon; kaj ni batis lin
+Ĥeŝbon. 3 Kaj la Eternulo, nia Dio, transdonis en nian manon ankaŭ Ogon, la reĝon de Baŝan, kaj lian tutan popolon; kaj ni batis lin
 
 
 tiel, ke neniu restis ĉe li. 4 Kaj ni militakiris tiam ĉiujn liajn urbojn; ne estis urbo, kiun ni ne prenis de ili: sesdek urbojn, la tutan distrikton de Argob, la regnon de Og la Baŝana. 5 ĉiuj tiuj urboj estis fortikigitaj per alta muro, per pordegoj kaj rigliloj, krom la tre multaj
 
-urboj ne fortikigitaj. 6 Kaj ni ekstermis ilin, kiel ni faris al Si˛on, la reĝo de ˘eŝbon, ni ekstermis en ĉiu urbo la virojn, la virinojn, kaj
+urboj ne fortikigitaj. 6 Kaj ni ekstermis ilin, kiel ni faris al Siĥon, la reĝo de Ĥeŝbon, ni ekstermis en ĉiu urbo la virojn, la virinojn, kaj
 
 la infanojn; 7 sed ĉiujn brutojn kaj la rabaĵon el la urboj ni prenis al ni, kiel militakiraĵon. 8 Kaj ni prenis tiam el la manoj de la du reĝoj de la Amoridoj la landon, kiu estas transe de Jordan, de la torento
 
-Arnon ĝis la monto ˘ermon (9 la Cidonanoj nomas ˘ermonon Sirjon, kaj la Amoridoj nomas ĝin Senir), 10 ĉiujn urbojn sur la ebenaĵo,
+Arnon ĝis la monto Ĥermon (9 la Cidonanoj nomas Ĥermonon Sirjon, kaj la Amoridoj nomas ĝin Senir), 10 ĉiujn urbojn sur la ebenaĵo,
 
-kaj la tutan Gileadon kaj la tutan Baŝanon ĝis Salą kaj Edrei, urboj de la regno de Og la Baŝana. (11 ĉar nur Og, la reĝo de Baŝan,
+kaj la tutan Gileadon kaj la tutan Baŝanon ĝis Salĥ kaj Edrei, urboj de la regno de Og la Baŝana. (11 ĉar nur Og, la reĝo de Baŝan,
 
 estis restinta el la resto de la Rafaidoj. Jen estas lia lito, fera lito, jen
 
@@ -11709,9 +11641,9 @@ Manase, la tutan distrikton de Argob. (La tutan tiun Baŝanon oni
 
 nomas lando de Rafaidoj. 14 Jair, filo de Manase, prenis la tutan
 
-distrikton de Argob ĝis la limo de la Geŝuridoj kaj Maaątidoj, kaj
+distrikton de Argob ĝis la limo de la Geŝuridoj kaj Maaĥtidoj, kaj
 
-li donis al Baŝan laŭ sia nomo la nomon Vilaĝoj de Jair, tiel estas ĝis nun.) 15 Kaj al Ma˛ir mi donis Gileadon. 16 Kaj al la Rubenidoj kaj
+li donis al Baŝan laŭ sia nomo la nomon Vilaĝoj de Jair, tiel estas ĝis nun.) 15 Kaj al Maĥir mi donis Gileadon. 16 Kaj al la Rubenidoj kaj
 
 al la Gadidoj mi donis de Gilead ĝis la torento Arnon, kun la mezo
 
@@ -11759,7 +11691,7 @@ justajn, kiel la tuta ĉi tiu instruo, kiun mi donas al vi hodiaŭ? 9 Nur gardu 
 
 kiujn vidis viaj okuloj, kaj ke ili ne eliru el via koro dum via tuta
 
-vivo; kaj rakontu al viaj filoj kaj al la filoj de viaj filoj 10 pri la tago, en kiu vi staris antaŭ la Eternulo, via Dio, ĉe ˘oreb, kiam la Eternulo diris al mi: Kunvenigu al Mi la popolon, kaj Mi aŭdigos al ili
+vivo; kaj rakontu al viaj filoj kaj al la filoj de viaj filoj 10 pri la tago, en kiu vi staris antaŭ la Eternulo, via Dio, ĉe Ĥoreb, kiam la Eternulo diris al mi: Kunvenigu al Mi la popolon, kaj Mi aŭdigos al ili
 
 Miajn vortojn, per kiuj ili lernos timi Min dum la tuta tempo, kiun
 
@@ -11772,7 +11704,7 @@ ilin sur du ŝtonaj tabeloj. 14 Kaj al mi la Eternulo en tiu tempo ordonis instr
 animojn: ĉar vi vidis nenian figuron en tiu tago, kiam la Eternulo
 
 
-parolis al vi sur ˘oreb el meze de la fajro; 16 vi do ne malĉastiĝu, kaj ne faru al vi ian skulptaĵon, bildon de ia idolo, figuron de viro aŭ
+parolis al vi sur Ĥoreb el meze de la fajro; 16 vi do ne malĉastiĝu, kaj ne faru al vi ian skulptaĵon, bildon de ia idolo, figuron de viro aŭ
 
 virino, 17 figuron de bruto, kiu estas sur la tero, figuron de la flugilhava birdo, kiu flugas sub la ĉielo, 18 figuron de io, kio rampas sur
 
@@ -11843,13 +11775,13 @@ forkurinte al unu el tiuj urboj, li restu viva: 43 Becer en la dezerto, sur la e
 
 44 Kaj jen estas la instruo, kiun Moseo proponis al la Izraelidoj;
 
-45 jen estas la atestoj kaj la leĝoj kaj la reguloj, kiujn Moseo eldiris al la Izraelidoj post ilia eliro el Egiptujo, 46 transe de Jordan, en la valo kontraŭ Bet-Peor, en la lando de Si˛on, reĝo de la Amoridoj,
+45 jen estas la atestoj kaj la leĝoj kaj la reguloj, kiujn Moseo eldiris al la Izraelidoj post ilia eliro el Egiptujo, 46 transe de Jordan, en la valo kontraŭ Bet-Peor, en la lando de Siĥon, reĝo de la Amoridoj,
 
-kiu loĝis en ˘eŝbon kaj kiun venkobatis Moseo kaj la Izraelidoj post
+kiu loĝis en Ĥeŝbon kaj kiun venkobatis Moseo kaj la Izraelidoj post
 
 sia eliro el Egiptujo; 47 kaj ili ekposedis lian landon, kaj la landon de Og, reĝo de Baŝan, la du reĝoj de la Amoridoj, kiuj estis transe de
 
-Jordan, sur la flanko de sunleviĝo, 48 de Aroer, kiu estas sur la bordo de la torento Arnon, ĝis la monto Sion (kiu ankaŭ nomiĝas ˘ermon); 49 kaj la tutan stepon transe de Jordan oriente kaj ĝis la maro
+Jordan, sur la flanko de sunleviĝo, 48 de Aroer, kiu estas sur la bordo de la torento Arnon, ĝis la monto Sion (kiu ankaŭ nomiĝas Ĥermon); 49 kaj la tutan stepon transe de Jordan oriente kaj ĝis la maro
 
 de la stepo ĉe la bazo de Pisga.
 
@@ -11859,7 +11791,7 @@ de la stepo ĉe la bazo de Pisga.
 
 Izrael, la leĝojn kaj la regulojn, kiujn mi diras en viajn orelojn hodiaŭ, kaj lernu ilin kaj observu plenumi ilin. 2 La Eternulo, nia Dio,
 
-faris kun ni interligon sur ˘oreb. 3 Ne kun niaj patroj la Eternulo
+faris kun ni interligon sur Ĥoreb. 3 Ne kun niaj patroj la Eternulo
 
 faris tiun interligon, sed kun ni, kun ni, kiuj nun ĉi tie ĉiuj vivas.
 
@@ -12016,9 +11948,9 @@ la Eternulo, nia Dio, kiel Li ordonis al ni.
 
 1 Kiam la Eternulo venigos vin en la landon, al kiu vi iras, por ekposedi ĝin, kaj Li forpelos antaŭ vi grandnombrajn popolojn, la
 
-˘etidojn kaj la Girgaŝidojn kaj la Amoridojn kaj la Kanaanidojn kaj
+Ĥetidojn kaj la Girgaŝidojn kaj la Amoridojn kaj la Kanaanidojn kaj
 
-la Perizidojn kaj la ˘ividojn kaj la Jebusidojn, sep popolojn pli
+la Perizidojn kaj la Ĥividojn kaj la Jebusidojn, sep popolojn pli
 
 grandnombrajn kaj pli fortajn ol vi; 2 kaj kiam la Eternulo, via Dio,
 
@@ -12117,9 +12049,7 @@ kiam vi manĝos kaj satiĝos kaj konstruos bonajn domojn kaj enloĝiĝos, 13 kaj
 
 havos multe da arĝento kaj oro kaj via tuta havo grandiĝos, 14 tiam
 
-ne altiĝu via koro, kaj ne forgesu la Eternulon, vian Dion, kiu elkondukis vin el la lando Egipta, el la domo de sklaveco; 15 kaj kiu trakondukis vin tra la granda kaj terura dezerto, kie estis serpentoj, aspidoj kaj skorpioj kaj sekaj lokoj senakvaj; kaj kiu eligis por vi ak-
-
-von el granita roko; 16 kaj kiu nutris vin en la dezerto per manao,
+ne altiĝu via koro, kaj ne forgesu la Eternulon, vian Dion, kiu elkondukis vin el la lando Egipta, el la domo de sklaveco; 15 kaj kiu trakondukis vin tra la granda kaj terura dezerto, kie estis serpentoj, aspidoj kaj skorpioj kaj sekaj lokoj senakvaj; kaj kiu eligis por vi akvon el granita roko; 16 kaj kiu nutris vin en la dezerto per manao,
 
 kiun ne konis viaj patroj, por humiligi vin kaj por elprovi vin, por
 
@@ -12154,7 +12084,7 @@ ekposedi ĉi tiun landon; pro la malvirteco de ĉi tiuj popoloj la Eternulo forp
 
 vi estas popolo malmolnuka. 7 Memoru, ne forgesu, kiel vi kolerigis la Eternulon, vian Dion, en la dezerto; de post la tago, en kiu vi
 
-eliris el la lando Egipta, ĝis via veno al ĉi tiu loko, vi estis malobeemaj kontraŭ la Eternulo. 8 Kaj ĉe ˘oreb vi incitis la Eternulon, kaj
+eliris el la lando Egipta, ĝis via veno al ĉi tiu loko, vi estis malobeemaj kontraŭ la Eternulo. 8 Kaj ĉe Ĥoreb vi incitis la Eternulon, kaj
 
 la Eternulo ekkoleris kontraŭ vi tiel, ke Li volis ekstermi vin. 9 Kiam mi supreniris sur la monton, por preni la ŝtonajn tabelojn, la tabelojn de la interligo, kiun la Eternulo faris kun vi, kaj mi restis sur la
 
@@ -12190,9 +12120,7 @@ prenis kaj forbruligis ĝin per fajro kaj disbatis ĝin, disfrakasante tiel, ke 
 torenton, kiu defluas de la monto. 22 Ankaŭ en Tabera kaj en Masa
 
 
-kaj en Kibrot-Hataava vi kolerigis la Eternulon. 23 Kaj kiam la Eternulo sendis vin el Kadeŝ-Barnea, dirante: Iru kaj ekposedu la landon, kiun Mi donas al vi; tiam vi malobeis la vortojn de la Eternulo, via Dio, kaj vi ne kredis al Li kaj ne aŭskultis Lian voĉon. 24 Ma-
-
-lobeemaj vi estis kontraŭ la Eternulo de la tago, kiam mi ekkonis
+kaj en Kibrot-Hataava vi kolerigis la Eternulon. 23 Kaj kiam la Eternulo sendis vin el Kadeŝ-Barnea, dirante: Iru kaj ekposedu la landon, kiun Mi donas al vi; tiam vi malobeis la vortojn de la Eternulo, via Dio, kaj vi ne kredis al Li kaj ne aŭskultis Lian voĉon. 24 Malobeemaj vi estis kontraŭ la Eternulo de la tago, kiam mi ekkonis
 
 vin. 25 Mi do kuŝis antaŭ la Eternulo dum la kvardek tagoj kaj kvardek noktoj, kiujn mi kuŝis; ĉar la Eternulo intencis ekstermi vin.
 
@@ -12404,9 +12332,7 @@ brutoj, kiujn la Eternulo donis al vi, kiel mi ordonis al vi, kaj manĝu en viaj
 
 kiel oni manĝas gazelon kaj cervon; malpurulo kaj purulo egale povas tion manĝi. 23 Nur detenu vin, ke vi ne manĝu la sangon; ĉar la
 
-sango estas la animo, kaj vi ne devas manĝi la animon kun la viando; 24 ne manĝu ĝin, sur la teron elverŝu ĝin, kiel akvon; 25 ne manĝu ĝin, por ke estu bone al vi kaj al viaj idoj post vi, se vi faros plaĉantaĵon antaŭ la okuloj de la Eternulo. 26 Sed viajn sanktaĵojn, ki-
-
-ujn vi havos, kaj viajn promesitaĵojn portu, kaj venu sur la lokon,
+sango estas la animo, kaj vi ne devas manĝi la animon kun la viando; 24 ne manĝu ĝin, sur la teron elverŝu ĝin, kiel akvon; 25 ne manĝu ĝin, por ke estu bone al vi kaj al viaj idoj post vi, se vi faros plaĉantaĵon antaŭ la okuloj de la Eternulo. 26 Sed viajn sanktaĵojn, kiujn vi havos, kaj viajn promesitaĵojn portu, kaj venu sur la lokon,
 
 kiun elektos la Eternulo. 27 Kaj oferfaru viajn bruloferojn, la viandon kaj la sangon, sur la altaro de la Eternulo, via Dio; sed la sango
 
@@ -12759,7 +12685,7 @@ vi. 13 Senmakula estu antaŭ la Eternulo, via Dio; 14 ĉar tiuj popoloj,
 
 kiujn vi forpelas, aŭskultas antaŭdiristojn kaj aŭguristojn; sed al vi
 
-ne tion donis la Eternulo, via Dio. 15 Profeton al via mezo, el viaj fratoj, similan al mi, starigos por vi la Eternulo, via Dio; lin aŭskultu, 16 konforme al tio, kion vi petis de la Eternulo, via Dio, ĉe ˘oreb en
+ne tion donis la Eternulo, via Dio. 15 Profeton al via mezo, el viaj fratoj, similan al mi, starigos por vi la Eternulo, via Dio; lin aŭskultu, 16 konforme al tio, kion vi petis de la Eternulo, via Dio, ĉe Ĥoreb en
 
 la tago de la kunveno, dirante: Mi ne aŭdu plu la voĉon de la Eternulo, mia Dio, kaj ĉi tiun grandan fajron mi ne vidu plu, por ke mi
 
@@ -12869,9 +12795,9 @@ ne apartenas al la urboj de tiuj popoloj. 16 Sed al tiuj urboj de tiuj
 
 popoloj, kiujn la Eternulo, via Dio, donas al vi kiel posedaĵon, lasu
 
-la vivon al neniu animo; 17 sed ekstermu ilin: la ˘etidojn kaj la
+la vivon al neniu animo; 17 sed ekstermu ilin: la Ĥetidojn kaj la
 
-Amoridojn, la Kanaanidojn kaj la Perizidojn, la ˘ividojn kaj la Jebusidojn, kiel ordonis al vi la Eternulo, via Dio; 18 por ke ili ne instruu al vi fari simile al ĉiuj iliaj abomenaĵoj, kiujn ili faris por siaj dioj, kaj por ke vi ne peku antaŭ la Eternulo, via Dio.
+Amoridojn, la Kanaanidojn kaj la Perizidojn, la Ĥividojn kaj la Jebusidojn, kiel ordonis al vi la Eternulo, via Dio; 18 por ke ili ne instruu al vi fari simile al ĉiuj iliaj abomenaĵoj, kiujn ili faris por siaj dioj, kaj por ke vi ne peku antaŭ la Eternulo, via Dio.
 
 19 Se vi dum longa tempo sieĝos urbon, por militakiri ĝin kaj preni ĝin, ne ruinigu ĝiajn arbojn, levante kontraŭ ilin hakilon; ĉar vi
 
@@ -13307,7 +13233,7 @@ donas al vi hodiaŭ.
 
 11 Kaj Moseo ordonis al la popolo en tiu tago, dirante: 12 ĉi tiuj
 
-stariĝu, por beni la popolon, sur la monto Gerizim, kiam vi transiros Jordanon: Simeon kaj Levi kaj Jehuda kaj Isaąr kaj Jozef kaj
+stariĝu, por beni la popolon, sur la monto Gerizim, kiam vi transiros Jordanon: Simeon kaj Levi kaj Jehuda kaj Isaĥr kaj Jozef kaj
 
 Benjamen. 13 Kaj ĉi tiuj stariĝu por malbenado sur la monto Ebal:
 
@@ -13528,7 +13454,7 @@ sklavinojn, sed neniu aĉetos.
 
 1 Tio estas la vortoj de la interligo, kiun la Eternulo ordonis al Moseo fari kun la Izraelidoj en la lando de Moab, krom la interligo,
 
-kiun Li faris kun ili sur ˘oreb.
+kiun Li faris kun ili sur Ĥoreb.
 
 2 Kaj Moseo vokis al ĉiuj Izraelidoj, kaj diris al ili: Vi vidis ĉion,
 
@@ -13545,7 +13471,7 @@ vin dum kvardek jaroj en la dezerto; ne sentaŭgiĝis viaj vestoj sur
 
 vi, kaj viaj ŝuoj ne sentaŭgiĝis sur via piedo. 6 Panon vi ne manĝis,
 
-kaj vinon kaj ebriigaĵojn vi ne trinkis; por ke vi sciu, ke Mi, la Eternulo, estas via Dio. 7 Kaj vi venis al ĉi tiu loko; kaj eliris Si˛on, reĝo de ˘eŝbon, kaj Og, reĝo de Baŝan, kontraŭ nin milite, kaj ni venkobatis ilin; 8 kaj ni prenis ilian landon, kaj ni donis ĝin kiel posedaĵon al la Rubenidoj kaj al la Gadidoj kaj al duono de la tribo de
+kaj vinon kaj ebriigaĵojn vi ne trinkis; por ke vi sciu, ke Mi, la Eternulo, estas via Dio. 7 Kaj vi venis al ĉi tiu loko; kaj eliris Siĥon, reĝo de Ĥeŝbon, kaj Og, reĝo de Baŝan, kontraŭ nin milite, kaj ni venkobatis ilin; 8 kaj ni prenis ilian landon, kaj ni donis ĝin kiel posedaĵon al la Rubenidoj kaj al la Gadidoj kaj al duono de la tribo de
 
 Manase. 9 Observu do la vortojn de ĉi tiu interligo kaj plenumu ilin,
 
@@ -13652,7 +13578,7 @@ viaj patroj, al Abraham, al Isaak, kaj al Jakob, ke Li donos al ili.
 
 1 Kaj Moseo iris kaj parolis ĉi tiujn vortojn al la tuta Izrael. 2 Kaj li diris al ili: Mi havas hodiaŭ la aĝon de cent dudek jaroj, mi ne povas plu eliri nek eniri; kaj la Eternulo diris al mi: Vi ne transiros ĉi tiun Jordanon. 3 La Eternulo, via Dio, mem iros antaŭ vi; Li ekstermos tiujn popolojn antaŭ vi, kaj vi heredos ilin; Josuo iros antaŭ vi,
 
-kiel la Eternulo diris. 4 Kaj la Eternulo faros al ili, kiel Li faris al Si˛on kaj al Og, reĝoj de la Amoridoj, kaj al ilia lando, kiujn Li ekstermis. 5 Kaj la Eternulo transdonos ilin al vi, kaj vi agos kun ili laŭ
+kiel la Eternulo diris. 4 Kaj la Eternulo faros al ili, kiel Li faris al Siĥon kaj al Og, reĝoj de la Amoridoj, kaj al ilia lando, kiujn Li ekstermis. 5 Kaj la Eternulo transdonos ilin al vi, kaj vi agos kun ili laŭ
 
 
 ĉiuj ordonoj, kiujn mi donis al vi. 6 Estu fortaj kaj kuraĝaj, ne timu
@@ -14032,7 +13958,7 @@ estas por vi; sed ĝi estas via vivo, kaj per ĉi tiu afero vi longe vivos sur l
 
 48 Kaj la Eternulo ekparolis al Moseo en la sama tago, dirante:
 
-Supreniru sur ĉi tiun monton Abarim, sur la monton Nebo, kiu estas en la lando Moaba, kontraŭ Jeri˛o; kaj rigardu la landon Kanaanan, kiun Mi donas al la Izraelidoj kiel posedaĵon; 50 kaj mortu sur
+Supreniru sur ĉi tiun monton Abarim, sur la monton Nebo, kiu estas en la lando Moaba, kontraŭ Jeriĥo; kaj rigardu la landon Kanaanan, kiun Mi donas al la Izraelidoj kiel posedaĵon; 50 kaj mortu sur
 
 la monto, sur kiun vi supreniras, kaj alkolektiĝu al via popolo, kiel
 
@@ -14181,7 +14107,7 @@ Tio estas la miloj de Manase.
 
 oju, Zebulun, ĉe via eliro;
 
-Kaj Isaąr, en viaj tendoj.
+Kaj Isaĥr, en viaj tendoj.
 
 19 La popolojn ili vokas sur la monton;
 
@@ -14271,13 +14197,13 @@ Kaj vi paŝados sur iliaj altaĵoj.
 
 1 Kaj Moseo supreniris de la stepo de Moab sur la monton Nebo,
 
-sur la supron de Pisga, kiu estas kontraŭ Jeri˛o. Kaj la Eternulo
+sur la supron de Pisga, kiu estas kontraŭ Jeriĥo. Kaj la Eternulo
 
 montris al li la tutan landon Gilead, ĝis Dan, 2 kaj la tutan teron de
 
 Naftali kaj la teron de Efraim kaj Manase kaj la tutan teron de Jehuda ĝis la ekstrema maro, 3 kaj la teron sudan kaj la distrikton de
 
-la valo de Jeri˛o, la urbo de Palmoj, ĝis Coar. 4 Kaj la Eternulo diris al li: Jen estas la lando, pri kiu Mi ĵuris al Abraham, al Isaak, kaj al Jakob, dirante: Al via idaro Mi ĝin donos. Mi vidigis ĝin al vi per
+la valo de Jeriĥo, la urbo de Palmoj, ĝis Coar. 4 Kaj la Eternulo diris al li: Jen estas la lando, pri kiu Mi ĵuris al Abraham, al Isaak, kaj al Jakob, dirante: Al via idaro Mi ĝin donos. Mi vidigis ĝin al vi per
 
 viaj okuloj, sed tien vi ne eniros. 5 Kaj mortis tie Moseo, la servanto de la Eternulo, en la lando Moaba, laŭ la diro de la Eternulo. 6 Kaj li estas enterigita en la valo en la lando Moaba, kontraŭ Bet-Peor;
 
@@ -14315,7 +14241,7 @@ tuta popolo, en la landon, kiun Mi donas al ili, al la Izraelidoj. 3 ĉiun lokon
 
 diris al Moseo. 4 De la dezerto kaj de ĉi tiu Lebanon ĝis la granda
 
-rivero, la rivero Eŭfrato, la tuta lando de la ˘etidoj, ĝis la Granda
+rivero, la rivero Eŭfrato, la tuta lando de la Ĥetidoj, ĝis la Granda
 
 Maro okcidente, estu viaj limoj. 5 Neniu rezistos al vi dum via tuta
 
@@ -14338,9 +14264,7 @@ tiam vi havos feliĉon sur viaj vojoj, kaj tiam vi havos sukceson. 9 Jen Mi ordo
 la tendaro, kaj ordonu al la popolo, dirante: Pretigu por vi manĝaĵon, ĉar post tri tagoj vi transiros ĉi tiun Jordanon, por iri ekposedi la landon, kiun la Eternulo, via Dio, donas al vi kiel posedaĵon.
 
 
-12 Kaj al la Rubenidoj kaj al la Gadidoj kaj al la duontribo de Manase, Josuo diris jene: 13 Memoru la aferon, kiun ordonis al vi Moseo, servanto de la Eternulo, dirante: La Eternulo, via Dio, ripozigis vin, kaj donis al vi ĉi tiun teron; 14 viaj edzinoj, viaj infanoj, kaj viaj brutoj restos sur la tero, kiun donis al vi Moseo transe de Jordan; kaj vi iru armitaj antaŭ viaj fratoj, ĉiuj, kiuj taŭgas por la mi-
-
-lito, kaj helpu ilin, 15 ĝis la Eternulo ripozigos viajn fratojn, kiel vin, kaj ili ankaŭ ekposedos la teron, kiun la Eternulo, via Dio, donas al
+12 Kaj al la Rubenidoj kaj al la Gadidoj kaj al la duontribo de Manase, Josuo diris jene: 13 Memoru la aferon, kiun ordonis al vi Moseo, servanto de la Eternulo, dirante: La Eternulo, via Dio, ripozigis vin, kaj donis al vi ĉi tiun teron; 14 viaj edzinoj, viaj infanoj, kaj viaj brutoj restos sur la tero, kiun donis al vi Moseo transe de Jordan; kaj vi iru armitaj antaŭ viaj fratoj, ĉiuj, kiuj taŭgas por la milito, kaj helpu ilin, 15 ĝis la Eternulo ripozigos viajn fratojn, kiel vin, kaj ili ankaŭ ekposedos la teron, kiun la Eternulo, via Dio, donas al
 
 ili; tiam vi reiros sur la teron de via posedado, kaj vi posedos ĝin,
 
@@ -14352,7 +14276,7 @@ ne aŭskultos viajn vortojn en ĉio, kion vi ordonis al li, estos mortigita. Nur
 
 ĉapitro
 
-1 Kaj Josuo, filo de Nun, sendis el ŝitim du esplorrigardantojn sekrete, dirinte: Iru, pririgardu la landon kaj Jeri˛on. Kaj ili iris, kaj venis en la domon de malĉastistino, kies nomo estis Raąb, kaj ili dormis tie. 2 Kaj oni diris al la reĝo de Jeri˛o jene: Jen venis ĉi tien en la nokto viroj el la Izraelidoj, por esplorrigardi la landon. 3 Tiam la reĝo de Jeri˛o sendis al Raąb, por diri: Elirigu la virojn, kiuj venis
+1 Kaj Josuo, filo de Nun, sendis el ŝitim du esplorrigardantojn sekrete, dirinte: Iru, pririgardu la landon kaj Jeriĥon. Kaj ili iris, kaj venis en la domon de malĉastistino, kies nomo estis Raĥb, kaj ili dormis tie. 2 Kaj oni diris al la reĝo de Jeriĥo jene: Jen venis ĉi tien en la nokto viroj el la Izraelidoj, por esplorrigardi la landon. 3 Tiam la reĝo de Jeriĥo sendis al Raĥb, por diri: Elirigu la virojn, kiuj venis
 
 al vi, kiuj venis en vian domon; ĉar por esplorrigardi la tutan landon ili venis. 4 Sed la virino prenis la du virojn kaj kaŝis ilin, kaj diris: Efektive venis al mi la viroj, sed mi ne scias, el kie ili estas; 5 kaj kiam en la mallumo oni estis fermontaj la pordegon, la viroj eliris; mi ne
 
@@ -14361,7 +14285,7 @@ scias, kien la viroj iris; postkuru ilin rapide, ĉar vi kuratingos ilin.
 
 Sed ŝi suprenirigis ilin sur la tegmenton, kaj kaŝis ilin en la trunkoj de lino, kiuj kuŝis ĉe ŝi sur la tegmento. 7 La viroj postkuris ilin en la direkto al Jordan ĝis la transirejo; kaj la pordegon oni fermis, post kiam eliris la postkurantoj. 8 Kaj antaŭ ol la kaŝitoj kuŝiĝis, ŝi supreniris al ili sur la tegmenton, 9 kaj ŝi diris al la viroj: Mi scias, ke la Eternulo transdonis al vi la landon, kaj ke teruro pri vi falis sur nin kaj ke timuliĝis antaŭ vi ĉiuj loĝantoj de la lando; 10 ĉar ni aŭdis, ke la Eternulo sekigis antaŭ vi la akvon de la Ruĝa Maro, kiam vi eliris el Egiptujo, kaj kiel vi agis kun la du reĝoj de la Amoridoj, kiuj
 
-estis transe de Jordan, kun Si˛on kaj kun Og, kiujn vi ekstermis.
+estis transe de Jordan, kun Siĥon kaj kun Og, kiujn vi ekstermis.
 
 Ni aŭdis, kaj ektimis nia koro, kaj en neniu restis kuraĝo antaŭ vi;
 
@@ -14410,7 +14334,7 @@ la popolo. 7 Kaj la Eternulo diris al Josuo: En ĉi tiu tago Mi komencos altigi 
 
 rando de la akvo de Jordan, tiam stariĝu en Jordan.
 
-9 Kaj Josuo diris al la Izraelidoj: Aliru ĉi tien, kaj aŭskultu la vortojn de la Eternulo, via Dio. 10 Kaj Josuo diris: Per tio vi ekscios, ke la vivanta Dio estas inter vi, kaj ke Li forpelos de antaŭ vi la Kanaanidojn kaj la ˘etidojn kaj la ˘ividojn kaj la Perizidojn kaj la Girgaŝidojn kaj la Amoridojn kaj la Jebusidojn: 11 jen la kesto de interligo de la Sinjoro de la tuta tero transiros antaŭ vi Jordanon. 12 Kaj
+9 Kaj Josuo diris al la Izraelidoj: Aliru ĉi tien, kaj aŭskultu la vortojn de la Eternulo, via Dio. 10 Kaj Josuo diris: Per tio vi ekscios, ke la vivanta Dio estas inter vi, kaj ke Li forpelos de antaŭ vi la Kanaanidojn kaj la Ĥetidojn kaj la Ĥividojn kaj la Perizidojn kaj la Girgaŝidojn kaj la Amoridojn kaj la Jebusidojn: 11 jen la kesto de interligo de la Sinjoro de la tuta tero transiros antaŭ vi Jordanon. 12 Kaj
 
 nun prenu al vi dek du virojn el la triboj de Izrael, po unu viro el ĉiu tribo. 13 Kaj kiam la plandoj de la piedoj de la pastroj, kiuj portas la keston de la Eternulo, la Sinjoro de la tuta tero, haltos en la akvo de Jordan, la akvo de Jordan detiriĝos, la akvo, kiu fluas de supre; kaj
 
@@ -14430,7 +14354,7 @@ Adam, kiu estas apud Cartan; kaj la akvo, kiu fluis al la maro de la
 
 stepo, al la Sala Maro, tute foriris. Kaj la popolo transiris kontraŭ
 
-Jeri˛o. 17 Kaj la pastroj, kiuj portis la keston de interligo de la Eternulo, staris forte sur seka tero meze de Jordan, kaj la tuta Izrael iris trans seka tero, ĝis la tuta popolo transiris Jordanon.
+Jeriĥo. 17 Kaj la pastroj, kiuj portis la keston de interligo de la Eternulo, staris forte sur seka tero meze de Jordan, kaj la tuta Izrael iris trans seka tero, ĝis la tuta popolo transiris Jordanon.
 
 ĉapitro
 
@@ -14455,7 +14379,7 @@ staris la piedoj de la pastroj, kiuj portis la keston de interligo; kaj ili rest
 
 popolo rapide transiris. 11 Kaj kiam la tuta popolo transiris, tiam
 
-transiris la kesto de la Eternulo kaj la pastroj antaŭ la popolo. 12 Kaj la Rubenidoj kaj la Gadidoj kaj la duontribo de Manase transiris armitaj antaŭ la Izraelidoj, kiel diris al ili Moseo. 13 ĉirkaŭ kvardek mil armitaj militistoj transiris antaŭ la Eternulo por la milito, sur la stepon de Jeri˛o. 14 En tiu tago la Eternulo altigis Josuon antaŭ la okuloj de la tuta Izrael; kaj ili komencis timi lin, kiel ili timis Moseon dum lia tuta vivo.
+transiris la kesto de la Eternulo kaj la pastroj antaŭ la popolo. 12 Kaj la Rubenidoj kaj la Gadidoj kaj la duontribo de Manase transiris armitaj antaŭ la Izraelidoj, kiel diris al ili Moseo. 13 ĉirkaŭ kvardek mil armitaj militistoj transiris antaŭ la Eternulo por la milito, sur la stepon de Jeriĥo. 14 En tiu tago la Eternulo altigis Josuon antaŭ la okuloj de la tuta Izrael; kaj ili komencis timi lin, kiel ili timis Moseon dum lia tuta vivo.
 
 15 Kaj la Eternulo diris al Josuo jene: 16 Ordonu al la pastroj, kiuj
 
@@ -14466,7 +14390,7 @@ ordonis al la pastroj, dirante: Supreniru el Jordan. 18 Kaj kiam la pastroj, kiu
 
 la akvo de Jordan reiris al sia loko kaj ekfluis kiel antaŭe laŭ ĉiuj siaj bordoj. 19 Kaj la popolo eliris el Jordan en la deka tago de la unua
 
-monato, kaj ili starigis sian tendaron en Gilgal, oriente de Jeri˛o.
+monato, kaj ili starigis sian tendaron en Gilgal, oriente de Jeriĥo.
 
 Kaj la dek du ŝtonojn, kiujn ili prenis el Jordan, Josuo starigis en
 
@@ -14499,13 +14423,13 @@ Gilgal ĝis hodiaŭ.
 
 10 Kaj la Izraelidoj staris tendare en Gilgal, kaj faris la Paskon en
 
-la dek-kvara tago de la monato vespere sur la stepo de Jeri˛o. 11 Kaj
+la dek-kvara tago de la monato vespere sur la stepo de Jeriĥo. 11 Kaj
 
 ili manĝis el la produktoj de la tero en la sekvanta tago post la Pasko, macojn kaj rostitajn grajnojn en la sama tago. 12 Kaj la manao
 
 ĉesis fali en la sekvanta tago, post kiam ili manĝis el la produktoj de la tero; kaj la Izraelidoj ne plu havis manaon, sed ili manĝis la produktojn de la lando Kanaana en tiu jaro.
 
-13 Kaj okazis, ke kiam Josuo estis apud Jeri˛o, li levis siajn okulojn, kaj ekvidis, ke jen viro staras antaŭ li kaj en sia mano li tenas nudigitan glavon. Kaj Josuo aliris al li, kaj diris al li: ĉu vi estas nia, aŭ ĉu el niaj malamikoj? 14 Kaj tiu diris: Ne, mi estas militestro de
+13 Kaj okazis, ke kiam Josuo estis apud Jeriĥo, li levis siajn okulojn, kaj ekvidis, ke jen viro staras antaŭ li kaj en sia mano li tenas nudigitan glavon. Kaj Josuo aliris al li, kaj diris al li: ĉu vi estas nia, aŭ ĉu el niaj malamikoj? 14 Kaj tiu diris: Ne, mi estas militestro de
 
 la Eternulo, mi nun venis. Tiam Josuo ĵetis sin vizaĝaltere kaj faris
 
@@ -14516,7 +14440,7 @@ piedoj; ĉar la loko, sur kiu vi staras, estas sankta. Kaj Josuo faris tiel.
 
 ĉapitro
 
-1 (Kaj Jeri˛o estis fermita kaj ŝlosita kontraŭ la Izraelidoj; neniu eliris, kaj neniu eniris.) 2 Kaj la Eternulo diris al Josuo: Vidu, Mi transdonis en vian manon Jeri˛on kaj ĝian reĝon kaj ĝiajn fortajn militistojn. 3 ĉirkaŭiru la urbon ĉiuj militistoj, ĉirkaŭiru la urbon unu
+1 (Kaj Jeriĥo estis fermita kaj ŝlosita kontraŭ la Izraelidoj; neniu eliris, kaj neniu eniris.) 2 Kaj la Eternulo diris al Josuo: Vidu, Mi transdonis en vian manon Jeriĥon kaj ĝian reĝon kaj ĝiajn fortajn militistojn. 3 ĉirkaŭiru la urbon ĉiuj militistoj, ĉirkaŭiru la urbon unu
 
 fojon; tiel faru dum ses tagoj. 4 Kaj sep pastroj portu sep trumpetojn jubileajn antaŭ la kesto; kaj en la sepa tago ĉirkaŭiru la urbon
 
@@ -14550,7 +14474,7 @@ urbon en la sama maniero sep fojojn; en tiu sola tago ili ĉirkaŭiris
 
 la urbon sep fojojn. 16 Kaj ĉe la sepa fojo, kiam la pastroj trumpetis per la trumpetoj, Josuo diris al la popolo: Ekkriu, ĉar la Eternulo transdonis al vi la urbon. 17 Kaj la urbo estu sub anatemo de la
 
-Eternulo, ĝi kaj ĉio, kio estas en ĝi; nur la malĉastistino Raąb restu
+Eternulo, ĝi kaj ĉio, kio estas en ĝi; nur la malĉastistino Raĥb restu
 
 viva, ŝi kaj ĉiu, kiu estas kun ŝi en la domo; ĉar ŝi kaŝis la senditojn, kiujn ni sendis. 18 Sed vi gardu vntraŭ la anatemitaĵo, por ke
 
@@ -14560,26 +14484,26 @@ faligu anatemon sur la tendaron de Izrael kaj ne malfeliĉigu ĝin.
 
 Kaj la tuta arĝento kaj oro, kaj ĉiuj vazoj kupraj kaj feraj, estu sanktigitaj al la Eternulo; en la trezorejon de la Eternulo ili venos. 20 Kaj la popolo ekkriis, kaj oni ektrumpetis per trumpetoj. Kaj kiam la popolo ekaŭdis la sonadon de la trumpeto, la popolo ekkriis per laŭta voĉo; kaj la muro falis malsupren, kaj la popolo eniris en la urbon, ĉiu rekte antaŭen, kaj ili prenis la urbon. 21 Kaj ili ekstermis per glavo ĉion, kio estis en la urbo, la virojn kaj virinojn, junulojn kaj
 
-maljunulojn, bovojn kaj ŝafojn kaj azenojn. 22 Kaj al la du viroj, kiuj esplorrigardis la landon, Josuo diris: Iru en la domon de la malĉastistino, kaj elkonduku el tie la virinon, kaj ĉiujn, kiuj estas ĉe ŝi, kiel vi ĵuris al ŝi. 23 Kaj la junuloj esplorrigardintoj iris, kaj elkondukis Raąbon kaj ŝian patron kaj ŝian patrinon kaj ŝiajn fratojn, kaj ĉiujn, kiuj estis ĉe ŝi, kaj ŝian tutan familion ili elkondukis, kaj starigis ilin ekster la tendaron de Izrael. 24 Kaj la urbon oni forbruligis
+maljunulojn, bovojn kaj ŝafojn kaj azenojn. 22 Kaj al la du viroj, kiuj esplorrigardis la landon, Josuo diris: Iru en la domon de la malĉastistino, kaj elkonduku el tie la virinon, kaj ĉiujn, kiuj estas ĉe ŝi, kiel vi ĵuris al ŝi. 23 Kaj la junuloj esplorrigardintoj iris, kaj elkondukis Raĥbon kaj ŝian patron kaj ŝian patrinon kaj ŝiajn fratojn, kaj ĉiujn, kiuj estis ĉe ŝi, kaj ŝian tutan familion ili elkondukis, kaj starigis ilin ekster la tendaron de Izrael. 24 Kaj la urbon oni forbruligis
 
 per fajro, kaj ĉion, kio estis en ĝi; nur la arĝenton kaj oron kaj la
 
 kuprajn kaj ferajn vazojn oni donis en la trezorejon de la domo de
 
-la Eternulo. 25 Kaj la malĉastistinon Raąb, kaj la domon de ŝia patro, kaj ĉiujn, kiuj estis kun ŝi, Josuo lasis vivaj, kaj ŝi restis inter
+la Eternulo. 25 Kaj la malĉastistinon Raĥb, kaj la domon de ŝia patro, kaj ĉiujn, kiuj estis kun ŝi, Josuo lasis vivaj, kaj ŝi restis inter
 
 
-Izrael ĝis nun; ĉar ŝi kaŝis la senditojn, kiujn Josuo sendis por esplorrigardi Jeri˛on. 26 Kaj en tiu tempo Josuo faris ĵuron, dirante:
+Izrael ĝis nun; ĉar ŝi kaŝis la senditojn, kiujn Josuo sendis por esplorrigardi Jeriĥon. 26 Kaj en tiu tempo Josuo faris ĵuron, dirante:
 
-Malbenita antaŭ la Eternulo estu tiu viro, kiu restarigos kaj konstruos ĉi tiun urbon Jeri˛o. Sur sia unuenaskito li ĝin fondos, kaj sur sia plej juna filo li starigos ĝiajn pordegojn. 27 Kaj la Eternulo estis kun Josuo, kaj li estis fama sur la tuta lando.
+Malbenita antaŭ la Eternulo estu tiu viro, kiu restarigos kaj konstruos ĉi tiun urbon Jeriĥo. Sur sia unuenaskito li ĝin fondos, kaj sur sia plej juna filo li starigos ĝiajn pordegojn. 27 Kaj la Eternulo estis kun Josuo, kaj li estis fama sur la tuta lando.
 
 ĉapitro
 
-1 Sed la Izraelidoj pekis kontraŭ la anatemo; Aąn, filo de Karmi,
+1 Sed la Izraelidoj pekis kontraŭ la anatemo; Aĥn, filo de Karmi,
 
-filo de Zabdi, filo de Zera˛, el la tribo de Jehuda, prenis el la anatemitaĵo, kaj la kolero de la Eternulo ekflamis kontraŭ la Izraelidoj.
+filo de Zabdi, filo de Zeraĥ, el la tribo de Jehuda, prenis el la anatemitaĵo, kaj la kolero de la Eternulo ekflamis kontraŭ la Izraelidoj.
 
-2 Kaj Josuo sendis virojn el Jeri˛o al Aj, kiu estis apud Bet-Aven,
+2 Kaj Josuo sendis virojn el Jeriĥo al Aj, kiu estis apud Bet-Aven,
 
 oriente de Bet-El, kaj li diris al ili jene: Iru kaj esplorrigardu la landon. Kaj la viroj iris kaj esplorrigardis Ajon. 3 Kaj ili revenis al Josuo, kaj diris al li: Ne iru la tuta popolo, nur du mil aŭ tri mil viroj iru kaj venkobatu Ajon; ne lacigu tien la tutan popolon, ĉar ili estas
 
@@ -14605,15 +14529,15 @@ aliros laŭ la domoj; kaj la domo, kiun montros la Eternulo, aliros laŭ
 
 apartaj homoj. 15 Kaj tiun, ĉe kiu montriĝos la anatemitaĵo, oni forbruligu per fajro, lin kaj ĉion, kio apartenas al li; ĉar li agis kontraŭ la interligo de la Eternulo, kaj ĉar li faris malnoblaĵon en Izrael.
 
-16 Kaj Josuo leviĝis frue matene, kaj alirigis Izraelon laŭ liaj triboj; kaj la montro falis sur la tribon de Jehuda. 17 Kaj li alirigis la tribon de Jehuda, kaj la montro falis sur la familion de la Zera˛idoj;
+16 Kaj Josuo leviĝis frue matene, kaj alirigis Izraelon laŭ liaj triboj; kaj la montro falis sur la tribon de Jehuda. 17 Kaj li alirigis la tribon de Jehuda, kaj la montro falis sur la familion de la Zeraĥidoj;
 
-kaj li alirigis la familion de la Zera˛idoj laŭ apartaj homoj, kaj la
+kaj li alirigis la familion de la Zeraĥidoj laŭ apartaj homoj, kaj la
 
-montro falis sur Zabdin. 18 Kaj li alirigis lian domon laŭ apartaj homoj, kaj la montro falis sur Aąnon, filon de Karmi, filo de Zabdi,
+montro falis sur Zabdin. 18 Kaj li alirigis lian domon laŭ apartaj homoj, kaj la montro falis sur Aĥnon, filon de Karmi, filo de Zabdi,
 
-filo de Zera˛, el la tribo de Jehuda. 19 Tiam Josuo diris al Aąn: Mia
+filo de Zeraĥ, el la tribo de Jehuda. 19 Tiam Josuo diris al Aĥn: Mia
 
-filo! donu gloron al la Eternulo, Dio de Izrael, kaj faru al Li konfeson, kaj diru al mi, kion vi faris; ne kaŝu antaŭ mi. 20 Kaj Aąn respondis al Josuo, kaj diris: Efektive, mi pekis antaŭ la Eternulo, Dio
+filo! donu gloron al la Eternulo, Dio de Izrael, kaj faru al Li konfeson, kaj diru al mi, kion vi faris; ne kaŝu antaŭ mi. 20 Kaj Aĥn respondis al Josuo, kaj diris: Efektive, mi pekis antaŭ la Eternulo, Dio
 
 de Izrael, kaj tiel kaj tiel mi faris. 21 Mi vidis inter la militakiraĵo belan ŝinaran mantelon, kaj ducent siklojn da arĝento, kaj unu
 
@@ -14621,15 +14545,13 @@ stangeton da oro, havantan la pezon de kvindek sikloj, kaj mi ekdeziris ilin kaj
 
 tendo kaj la arĝento estas sub tio. 23 Kaj ili prenis tion el meze de
 
-la tendo, kaj alportis al Josuo kaj al ĉiuj Izraelidoj, kaj elmetis tion antaŭ la Eternulo. 24 Kaj Josuo kune kun la tuta Izrael prenis Aą-
-
-non, filon de Zera˛, kaj la arĝenton kaj la mantelon kaj la stangeton da oro, kaj liajn filojn kaj liajn filinojn, kaj liajn bovojn kaj liajn azenojn kaj liajn ŝafojn, kaj lian tendon, kaj ĉion, kio apartenis al li, kaj elkondukis ilin en la valon A˛or. 25 Kaj Josuo diris: Pro tio, ke vi malĝojigis nin, la Eternulo malĝojigos vin en ĉi tiu tago. Kaj la tuta
+la tendo, kaj alportis al Josuo kaj al ĉiuj Izraelidoj, kaj elmetis tion antaŭ la Eternulo. 24 Kaj Josuo kune kun la tuta Izrael prenis Aĥnon, filon de Zeraĥ, kaj la arĝenton kaj la mantelon kaj la stangeton da oro, kaj liajn filojn kaj liajn filinojn, kaj liajn bovojn kaj liajn azenojn kaj liajn ŝafojn, kaj lian tendon, kaj ĉion, kio apartenis al li, kaj elkondukis ilin en la valon Aĥor. 25 Kaj Josuo diris: Pro tio, ke vi malĝojigis nin, la Eternulo malĝojigos vin en ĉi tiu tago. Kaj la tuta
 
 Izrael mortigis lin per ŝtonoj; kaj oni forbruligis ilin per fajro, kaj ĵetis sur ilin ŝtonojn. 26 Kaj oni amasigis super li grandan amason da
 
 ŝtonoj, kiu restis ĝis hodiaŭ. Kaj malaperis la flama kolero de la
 
-Eternulo. Pro tio tiu loko havas la nomon valo A˛or ĝis hodiaŭ.
+Eternulo. Pro tio tiu loko havas la nomon valo Aĥor ĝis hodiaŭ.
 
 ĉapitro
 
@@ -14637,7 +14559,7 @@ Eternulo. Pro tio tiu loko havas la nomon valo A˛or ĝis hodiaŭ.
 
 kaj lian landon. 2 Kaj agu kun Aj kaj kun ĝia reĝo, kiel vi agis kun
 
-Jeri˛o kaj kun ĝia reĝo; nur ilian militakiraĵon kaj iliajn brutojn vi
+Jeriĥo kaj kun ĝia reĝo; nur ilian militakiraĵon kaj iliajn brutojn vi
 
 povas rabi por vi. Faru insidon malantaŭ la urbo. 3 Kaj leviĝis Josuo
 
@@ -14707,11 +14629,11 @@ infanoj, kaj fremduloj, kiuj estis inter ili.
 
 1 Kaj kiam aŭdis ĉiuj reĝoj, kiuj loĝis trans Jordan, sur la monto kaj
 
-en la valo, kaj sur la tuta bordo de la Granda Maro kontraŭ Lebanon, la ˘etidoj, kaj la Amoridoj, la Kanaanidoj, la Perizidoj, la ˘ividoj, kaj la Jebusidoj, 2 ili kolektiĝis kune, por militi unuanime kontraŭ Josuo kaj kontraŭ Izrael.
+en la valo, kaj sur la tuta bordo de la Granda Maro kontraŭ Lebanon, la Ĥetidoj, kaj la Amoridoj, la Kanaanidoj, la Perizidoj, la Ĥividoj, kaj la Jebusidoj, 2 ili kolektiĝis kune, por militi unuanime kontraŭ Josuo kaj kontraŭ Izrael.
 
-3 Kaj la loĝantoj de Gibeon aŭdis, kion faris Josuo al Jeri˛o kaj al
+3 Kaj la loĝantoj de Gibeon aŭdis, kion faris Josuo al Jeriĥo kaj al
 
-Aj, 4 kaj ili ankaŭ faris ruzaĵon: ili iris kaj provizis sin per manĝaĵoj, kaj metis malnovajn sakojn sur siajn azenojn kaj malnovajn disŝiritajn kaj flikitajn vinsakojn; 5 kaj ŝuoj malnovaj kaj flikitaj estis sur iliaj piedoj, kaj vestoj malnovaj estis sur ili, kaj ilia tuta pano estis malfreŝa kaj ŝimiĝinta. 6 Kaj ili iris al Josuo en la tendaron ĉe Gilgal, kaj diris al li kaj al la tuta Izrael: El lando malproksima ni venis; faru do kun ni interligon. 7 Kaj la Izraelidoj diris al la ˘ividoj: Eble vi
+Aj, 4 kaj ili ankaŭ faris ruzaĵon: ili iris kaj provizis sin per manĝaĵoj, kaj metis malnovajn sakojn sur siajn azenojn kaj malnovajn disŝiritajn kaj flikitajn vinsakojn; 5 kaj ŝuoj malnovaj kaj flikitaj estis sur iliaj piedoj, kaj vestoj malnovaj estis sur ili, kaj ilia tuta pano estis malfreŝa kaj ŝimiĝinta. 6 Kaj ili iris al Josuo en la tendaron ĉe Gilgal, kaj diris al li kaj al la tuta Izrael: El lando malproksima ni venis; faru do kun ni interligon. 7 Kaj la Izraelidoj diris al la Ĥividoj: Eble vi
 
 loĝas apude de ni; kiel do ni povas fari kun vi interligon? 8 Kaj ili
 
@@ -14720,9 +14642,9 @@ diris al Josuo: Ni estas viaj sklavoj. Kaj Josuo diris al ili: Kiuj vi estas? ka
 
 Lian gloron, kaj ĉion, kion Li faris en Egiptujo, 10 kaj ĉion, kion Li
 
-faris al la du reĝoj de la Amoridoj transe de Jordan, al Si˛on, reĝo
+faris al la du reĝoj de la Amoridoj transe de Jordan, al Siĥon, reĝo
 
-de ˘eŝbon, kaj al Og, reĝo de Baŝan, kiu loĝis en Aŝtarot. 11 Kaj diris al ni niaj plejaĝuloj kaj ĉiuj loĝantoj de nia lando jene: Prenu en viajn manojn manĝaĵon por la vojo, kaj iru renkonte al ili, kaj diru al
+de Ĥeŝbon, kaj al Og, reĝo de Baŝan, kiu loĝis en Aŝtarot. 11 Kaj diris al ni niaj plejaĝuloj kaj ĉiuj loĝantoj de nia lando jene: Prenu en viajn manojn manĝaĵon por la vojo, kaj iru renkonte al ili, kaj diru al
 
 ili: Ni estas viaj sklavoj; faru do kun ni interligon. 12 ĉi tiu nia pano estis varma, kiam ni prenis ĝin provize el niaj domoj en la tago, en
 
@@ -14757,15 +14679,15 @@ la altaro de la Eternulo, ĝis la nuna tago, sur la loko, kiun Li elektos.
 
 1 Kiam Adoni-Cedek, reĝo de Jerusalem, aŭdis, ke Josuo prenis Ajon
 
-kaj ekstermis ĝin; ke kiel li agis kun Jeri˛o kaj kun ĝia reĝo, tiel li agis kun Aj kaj kun ĝia reĝo; kaj ke la loĝantoj de Gibeon faris pacon kun Izrael kaj restis inter ili: 2 tiam ili tre ektimis; ĉar Gibeon estis urbo granda, kiel unu el la reĝaj urboj, kaj ĝi estis pli granda
+kaj ekstermis ĝin; ke kiel li agis kun Jeriĥo kaj kun ĝia reĝo, tiel li agis kun Aj kaj kun ĝia reĝo; kaj ke la loĝantoj de Gibeon faris pacon kun Izrael kaj restis inter ili: 2 tiam ili tre ektimis; ĉar Gibeon estis urbo granda, kiel unu el la reĝaj urboj, kaj ĝi estis pli granda
 
 ol Aj, kaj ĉiuj ĝiaj loĝantoj estis homoj fortaj. 3 Kaj Adoni-Cedek,
 
-reĝo de Jerusalem, sendis al Hoham, reĝo de ˘ebron, kaj al Piram,
+reĝo de Jerusalem, sendis al Hoham, reĝo de Ĥebron, kaj al Piram,
 
-reĝo de Jarmut, kaj al Jafia, rego de La˛iŝ, kaj al Debir, reĝo de Eglon, por diri: 4 Venu al mi kaj helpu min, ke ni venkobatu Gibeonon
+reĝo de Jarmut, kaj al Jafia, rego de Laĥiŝ, kaj al Debir, reĝo de Eglon, por diri: 4 Venu al mi kaj helpu min, ke ni venkobatu Gibeonon
 
-pro tio, ke ĝi faris pacon kun Josuo kaj kun la Izraelidoj. 5 Kaj kuniĝis kaj iris la kvin reĝoj de la Amoridoj, la reĝo de Jerusalem, la reĝo de ˘ebron, la reĝo de Jarmut, la reĝo de La˛iŝ, la reĝo de Eglon, ili
+pro tio, ke ĝi faris pacon kun Josuo kaj kun la Izraelidoj. 5 Kaj kuniĝis kaj iris la kvin reĝoj de la Amoridoj, la reĝo de Jerusalem, la reĝo de Ĥebron, la reĝo de Jarmut, la reĝo de Laĥiŝ, la reĝo de Eglon, ili
 
 kaj ilia tuta militistaro; kaj ili starigis tendarojn ĉirkaŭ Gibeon kaj ekmilitis kontraŭ ĝi. 6 Tiam la loĝantoj de Gibeon sendis al Josuo en
 
@@ -14780,11 +14702,11 @@ Josuo eliris el Gilgal, li kaj la tuta militistaro kun li, kaj ĉiuj milito-taŭ
 
 manon Mi transdonis ilin; neniu el ili povos rezisti antaŭ vi. 9 Kaj
 
-Josuo venis al ili neatendite; la tutan nokton li iris el Gilgal. 10 Kaj la Eternulo konfuzegis ilin antaŭ Izrael, kaj ĉi tiu batis ilin per granda venkobato en Gibeon, kaj persekutis ilin laŭ la vojo, kiu suprenkondukas al Bet-˘oron, kaj batis ilin ĝis Azeka kaj ĝis Makeda.
+Josuo venis al ili neatendite; la tutan nokton li iris el Gilgal. 10 Kaj la Eternulo konfuzegis ilin antaŭ Izrael, kaj ĉi tiu batis ilin per granda venkobato en Gibeon, kaj persekutis ilin laŭ la vojo, kiu suprenkondukas al Bet-Ĥoron, kaj batis ilin ĝis Azeka kaj ĝis Makeda.
 
 Kaj kiam ili, forkurante de la Izraelidoj, estis sur la deklivo de Bet-
 
-˘oron, la Eternulo ĵetadis sur ilin grandajn ŝtonojn el la ĉielo, ĝis
+Ĥoron, la Eternulo ĵetadis sur ilin grandajn ŝtonojn el la ĉielo, ĝis
 
 Azeka, kaj ili mortis; pli granda estis la nombro de tiuj, kiuj mortis
 
@@ -14825,7 +14747,7 @@ en Makedan sendifekta, kaj neniu movis sian langon kontraŭ la
 
 Izraelidojn, 22 tiam Josuo diris: Malfermu la aperturon de la kaverno, kaj elkonduku al mi tiujn kvin reĝojn el la kaverno. 23 Kaj oni
 
-faris tiel, kaj oni elkondukis al li tiujn kvin reĝojn el la kaverno: la reĝon de Jerusalem, la reĝon de ˘ebron, la reĝon de Jarmut, la reĝon de La˛iŝ, la reĝon de Eglon. 24 Kaj kiam oni elkondukis tiujn
+faris tiel, kaj oni elkondukis al li tiujn kvin reĝojn el la kaverno: la reĝon de Jerusalem, la reĝon de Ĥebron, la reĝon de Jarmut, la reĝon de Laĥiŝ, la reĝon de Eglon. 24 Kaj kiam oni elkondukis tiujn
 
 reĝojn al Josuo, tiam Josuo alvokis ĉiujn Izraelidojn, kaj diris al la
 
@@ -14837,7 +14759,7 @@ kontraŭ kiuj vi militas. 26 Kaj poste Josuo frapis ilin, kaj mortigis ilin, kaj
 
 glavo, ankaŭ ĝian reĝon; kaj li ekstermis ilin kaj ĉion vivantan, kio
 
-estis en ĝi; li lasis neniun restanton. Kaj li agis kun la reĝo de Makeda, kiel li agis kun la reĝo de Jeri˛o.
+estis en ĝi; li lasis neniun restanton. Kaj li agis kun la reĝo de Makeda, kiel li agis kun la reĝo de Jeriĥo.
 
 29 Kaj Josuo kune kun la tuta Izrael transiris el Makeda al Libna,
 
@@ -14845,25 +14767,25 @@ kaj militis kontraŭ Libna. 30 Kaj la Eternulo transdonis ankaŭ ĝin kaj
 
 ĝian reĝon en la manon de Izrael; kaj li per glavo batis ĝin kaj ĉion
 
-vivantan, kio estis en ĝi; li lasis en ĝi neniun restanton. Kaj li agis kun ĝia reĝo, kiel li agis kun la reĝo de Jeri˛o.
+vivantan, kio estis en ĝi; li lasis en ĝi neniun restanton. Kaj li agis kun ĝia reĝo, kiel li agis kun la reĝo de Jeriĥo.
 
-31 Kaj Josuo kune kun la tuta Izrael transiris el Libna al La˛iŝ, kaj
+31 Kaj Josuo kune kun la tuta Izrael transiris el Libna al Laĥiŝ, kaj
 
-starigis tendaron ĉirkaŭ ĝi, kaj militis kontraŭ ĝi. 32 Kaj la Eternulo transdonis La˛iŝon en la manon de Izrael, kaj li prenis ĝin en la
+starigis tendaron ĉirkaŭ ĝi, kaj militis kontraŭ ĝi. 32 Kaj la Eternulo transdonis Laĥiŝon en la manon de Izrael, kaj li prenis ĝin en la
 
 dua tago, kaj per glavo ekstermis ĝin kaj ĉion vivantan en ĝi, simile al ĉio, kion li faris al Libna.
 
-33 Tiam venis Horam, reĝo de Gezer, por alporti helpon al La˛iŝ;
+33 Tiam venis Horam, reĝo de Gezer, por alporti helpon al Laĥiŝ;
 
 sed Josuo venkobatis lin kaj lian popolon tiel, ke li lasis al li neniun restanton.
 
-34 Kaj Josuo kune kun la tuta Izrael transiris el La˛iŝ al Eglon, kaj
+34 Kaj Josuo kune kun la tuta Izrael transiris el Laĥiŝ al Eglon, kaj
 
 starigis tendaron ĉirkaŭ ĝi, kaj militis kontraŭ ĝi. 35 Kaj ili prenis ĝin en tiu tago, kaj ekstermis ĝin per glavo, kaj ĉion vivantan en ĝi li
 
-ekstermis en tiu tago, simile al ĉio, kion li faris al La˛iŝ.
+ekstermis en tiu tago, simile al ĉio, kion li faris al Laĥiŝ.
 
-36 Kaj Josuo kune kun la tuta Izrael iris el Eglon al ˘ebron, kaj
+36 Kaj Josuo kune kun la tuta Izrael iris el Eglon al Ĥebron, kaj
 
 militis kontraŭ ĝi. 37 Kaj ili prenis ĝin, kaj per glavo ekstermis ĝin kaj
 
@@ -14873,7 +14795,7 @@ li lasis neniun restanton, simile al ĉio, kion li faris al Eglon; kaj li ekster
 
 38 Kaj Josuo kune kun la tuta Izrael iris returne al Debir, kaj militis kontraŭ ĝi. 39 Kaj li prenis ĝin kaj ĝian reĝon kaj ĉiujn ĝiajn urbojn, kaj batis ilin per glavo, kaj ekstermis ĉion vivantan, kio estis
 
-en ĝi; li lasis neniun restanton; kiel li faris al ˘ebron, tiel li faris al Debir kaj al ĝia reĝo, kaj kiel li faris al Libna kaj al ĝia reĝo.
+en ĝi; li lasis neniun restanton; kiel li faris al Ĥebron, tiel li faris al Debir kaj al ĝia reĝo, kaj kiel li faris al Libna kaj al ĝia reĝo.
 
 40 Kaj Josuo venkobatis la tutan landon sur la monto, kaj la sudan kaj la malaltan kaj la deklivan, kaj ĉiujn iliajn reĝojn; li lasis neniun restanton, kaj li ekstermis ĉion vivantan, kiel ordonis la Eternulo, Dio de Izrael. 41 Kaj Josuo batis ilin de Kadeŝ-Barnea ĝis Gaza,
 
@@ -14884,13 +14806,13 @@ iliajn landojn Josuo prenis per unu fojo; ĉar la Eternulo, Dio de Izrael, batal
 
 ĉapitro
 
-1 Kiam tion aŭdis Jabin, reĝo de ˘acor, li sendis al Jobab, reĝo de
+1 Kiam tion aŭdis Jabin, reĝo de Ĥacor, li sendis al Jobab, reĝo de
 
-Madon, kaj al la reĝo de ŝimron kaj al la reĝo de A˛ŝaf, 2 kaj al la
+Madon, kaj al la reĝo de ŝimron kaj al la reĝo de Aĥŝaf, 2 kaj al la
 
-reĝoj, kiuj loĝis norde sur la monto, kaj sur la stepo sude de Kinerot, kaj sur la malaltaĵo, kaj en Nafot-Dor apud la maro, 3 al la Kanaanidoj oriente kaj okcidente, kaj al la Amoridoj kaj ˘etidoj kaj
+reĝoj, kiuj loĝis norde sur la monto, kaj sur la stepo sude de Kinerot, kaj sur la malaltaĵo, kaj en Nafot-Dor apud la maro, 3 al la Kanaanidoj oriente kaj okcidente, kaj al la Amoridoj kaj Ĥetidoj kaj
 
-Perizidoj, kaj Jebusidoj sur la monto, kaj al la ˘ividoj sub ˘ermon
+Perizidoj, kaj Jebusidoj sur la monto, kaj al la Ĥividoj sub Ĥermon
 
 en la lando Micpa. 4 Kaj eliris ili kaj ilia tuta militistaro kun ili, granda nombro da homoj, kiel la sablo sur la bordo de la maro, kaj tre
 
@@ -14904,11 +14826,11 @@ Merom, kaj ĵetis sin sur ilin. 8 Kaj la Eternulo transdonis ilin en la
 
 manojn de la Izraelidoj, kaj ĉi tiuj batis ilin, kaj persekutis ilin ĝis Granda Cidon kaj ĝis Misrefot-Maim, kaj ĝis la valo de Micpe oriente, kaj batis ilin tiel, ke ili lasis al ili neniun restanton. 9 Kaj Josuo agis kun ili tiel, kiel diris al li la Eternulo: iliajn ĉevalojn li lamigis, kaj iliajn ĉarojn li forbruligis per fajro.
 
-10 Kaj en tiu tempo Josuo iris returne, kaj prenis ˘acoron, kaj
+10 Kaj en tiu tempo Josuo iris returne, kaj prenis Ĥacoron, kaj
 
-ĝian reĝon li mortigis per glavo; ĉar ˘acor antaŭe estis la ĉefa el ĉiuj tiuj regnoj. 11 Kaj ili mortigis per glavo ĉion vivantan, kio estis en ĝi; ili ekstermis tiel, ke restis neniu animo; kaj ˘acoron li forbruligis
+ĝian reĝon li mortigis per glavo; ĉar Ĥacor antaŭe estis la ĉefa el ĉiuj tiuj regnoj. 11 Kaj ili mortigis per glavo ĉion vivantan, kio estis en ĝi; ili ekstermis tiel, ke restis neniu animo; kaj Ĥacoron li forbruligis
 
-per fajro. 12 Kaj ĉiujn urbojn de tiuj reĝoj kaj ĉiujn iliajn reĝojn Josuo prenis, kaj mortigis ilin per glavo, ekstermis ilin, kiel ordonis Moseo, servanto de la Eternulo. 13 Sed ĉiujn urbojn, kiuj staris sur montetoj, la Izraelidoj ne forbruligis; nur ˘acoron solan Josuo forbruligis. 14 Kaj la tutan akireblaĵon el tiuj urboj kaj la brutojn la Izraelidoj rabis al si; nur ĉiujn homojn ili mortigis per glavo, ĝis ili ekstermis ilin, restigante neniun animon. 15 Kiel la Eternulo ordonis al Sia
+per fajro. 12 Kaj ĉiujn urbojn de tiuj reĝoj kaj ĉiujn iliajn reĝojn Josuo prenis, kaj mortigis ilin per glavo, ekstermis ilin, kiel ordonis Moseo, servanto de la Eternulo. 13 Sed ĉiujn urbojn, kiuj staris sur montetoj, la Izraelidoj ne forbruligis; nur Ĥacoron solan Josuo forbruligis. 14 Kaj la tutan akireblaĵon el tiuj urboj kaj la brutojn la Izraelidoj rabis al si; nur ĉiujn homojn ili mortigis per glavo, ĝis ili ekstermis ilin, restigante neniun animon. 15 Kiel la Eternulo ordonis al Sia
 
 servanto Moseo, tiel Moseo ordonis al Josuo, kaj tiel faris Josuo; li
 
@@ -14918,11 +14840,11 @@ mankigis nenion el ĉio, kion la Eternulo ordonis al Moseo.
 
 tutan sudan parton kaj la tutan landon Goŝen kaj la malaltaĵon kaj
 
-la stepon kaj la monton de Izrael kun ĝia bazo; 17 de la monto ˘alak, kiu leviĝas en la direkto al Seir, ĝis Baal-Gad en la valo de Lebanon, sub la monto ˘ermon; kaj ĉiujn iliajn reĝojn li prenis, kaj
+la stepon kaj la monton de Izrael kun ĝia bazo; 17 de la monto Ĥalak, kiu leviĝas en la direkto al Seir, ĝis Baal-Gad en la valo de Lebanon, sub la monto Ĥermon; kaj ĉiujn iliajn reĝojn li prenis, kaj
 
 batis ilin kaj mortigis ilin. 18 Dum longa tempo Josuo militis kontraŭ
 
-ĉiuj tiuj reĝoj. 19 Ne ekzistis urbo, kiu faris pacon kun la Izraelidoj, krom la ˘ividoj, loĝantoj en Gibeon; ĉiujn ili prenis per milito.
+ĉiuj tiuj reĝoj. 19 Ne ekzistis urbo, kiu faris pacon kun la Izraelidoj, krom la Ĥividoj, loĝantoj en Gibeon; ĉiujn ili prenis per milito.
 
 ĉar de la Eternulo venis la obstiniĝo de ilia koro al milito kontraŭ
 
@@ -14930,7 +14852,7 @@ Izrael, por ekstermi ilin, por ke ne estu indulgo por ili, sed por ekstermi ilin
 
 21 Kaj en tiu tempo venis Josuo, kaj ekstermis la Anakidojn sur
 
-la monto, en ˘ebron, en Debir, en Anab, kaj sur la tuta monto de
+la monto, en Ĥebron, en Debir, en Anab, kaj sur la tuta monto de
 
 Jehuda kaj sur la monto de Izrael; kun iliaj urboj Josuo ekstermis
 
@@ -14944,9 +14866,9 @@ donis ĝin kiel heredan posedaĵon al Izrael, laŭ iliaj partoj, laŭ iliaj trib
 
 ĉapitro
 
-1 Kaj jen estas la reĝoj de la lando, kiujn venkobatis la Izraelidoj, kaj kies landon ili ekposedis transe de Jordan oriente, de la torento Arnon ĝis la monto ˘ermon, kaj la tutan stepon en la oriento: 2 Si˛on,
+1 Kaj jen estas la reĝoj de la lando, kiujn venkobatis la Izraelidoj, kaj kies landon ili ekposedis transe de Jordan oriente, de la torento Arnon ĝis la monto Ĥermon, kaj la tutan stepon en la oriento: 2 Siĥon,
 
-reĝo de la Amoridoj, kiu loĝis en ˘eŝbon, kaj regis de Aroer, kiu
+reĝo de la Amoridoj, kiu loĝis en Ĥeŝbon, kaj regis de Aroer, kiu
 
 
 troviĝas sur la bordo de la torento Arnon, la mezon de la valo, kaj
@@ -14959,11 +14881,11 @@ la Sala Maro, oriente en la direkto al Bet-Jeŝimot, kaj sude la bazon
 
 de la deklivo de Pisga; 4 kaj la regiono de Og, reĝo de Baŝan, restinto el la Rafaidoj, kiu loĝis en Aŝtarot kaj Edrei, 5 kaj regis la monton
 
-˘ermon kaj Saląn kaj la tutan Baŝanon ĝis la limo de la Geŝuridoj
+Ĥermon kaj Salĥn kaj la tutan Baŝanon ĝis la limo de la Geŝuridoj
 
-kaj Maaątidoj, kaj duonon de Gilead ĝis la limo de Si˛on, reĝo de
+kaj Maaĥtidoj, kaj duonon de Gilead ĝis la limo de Siĥon, reĝo de
 
-˘eŝbon. 6 Moseo, servanto de la Eternulo, kaj la Izraelidoj venkobatis ilin; kaj Moseo, servanto de la Eternulo, donis la landon kiel
+Ĥeŝbon. 6 Moseo, servanto de la Eternulo, kaj la Izraelidoj venkobatis ilin; kaj Moseo, servanto de la Eternulo, donis la landon kiel
 
 posedaĵon al la Rubenidoj kaj al la Gadidoj kaj al la duontribo de
 
@@ -14973,23 +14895,23 @@ Manase.
 
 Izraelidoj transe de Jordan, okcidente, de Baal-Gad en la valo de
 
-Lebanon, ĝis la monto ˘alak, kiu leviĝas en la direkto al Seir; kaj
+Lebanon, ĝis la monto Ĥalak, kiu leviĝas en la direkto al Seir; kaj
 
-Josuo donis ĝin al la triboj de Izrael kiel posedaĵon laŭ iliaj partoj; 8 sur la monto kaj sur la malaltaĵo kaj en la stepo kaj sur la deklivoj kaj en la dezerto kaj sude, la ˘etidoj, la Amoridoj, kaj la Kanaanidoj, la Perizidoj, la ˘ividoj, kaj la Jebusidoj: 9 la reĝo de Jeri˛o, unu; la reĝo de Aj, kiu estas flanke de Bet-El, unu; 10 la reĝo de Jerusalem, unu; la reĝo de ˘ebron, unu; 11 la reĝo de Jarmut, unu; la
+Josuo donis ĝin al la triboj de Izrael kiel posedaĵon laŭ iliaj partoj; 8 sur la monto kaj sur la malaltaĵo kaj en la stepo kaj sur la deklivoj kaj en la dezerto kaj sude, la Ĥetidoj, la Amoridoj, kaj la Kanaanidoj, la Perizidoj, la Ĥividoj, kaj la Jebusidoj: 9 la reĝo de Jeriĥo, unu; la reĝo de Aj, kiu estas flanke de Bet-El, unu; 10 la reĝo de Jerusalem, unu; la reĝo de Ĥebron, unu; 11 la reĝo de Jarmut, unu; la
 
-reĝo de La˛iŝ, unu; 12 la reĝo de Eglon, unu; la reĝo de Gezer, unu;
+reĝo de Laĥiŝ, unu; 12 la reĝo de Eglon, unu; la reĝo de Gezer, unu;
 
-13 la reĝo de Debir, unu; la reĝo de Geder, unu; 14 la reĝo de ˘orma,
+13 la reĝo de Debir, unu; la reĝo de Geder, unu; 14 la reĝo de Ĥorma,
 
 unu; la reĝo de Arad, unu; 15 la reĝo de Libna, unu; la reĝo de Adulam, unu; 16 la reĝo de Makeda, unu; la reĝo de Bet-El, unu; 17 la
 
-reĝo de Tapua˛, unu; la reĝo de ˘efer, unu; 18 la reĝo de Afek, unu;
+reĝo de Tapuaĥ, unu; la reĝo de Ĥefer, unu; 18 la reĝo de Afek, unu;
 
-la reĝo de Laŝaron, unu; 19 la reĝo de Madon, unu; la reĝo de ˘acor,
+la reĝo de Laŝaron, unu; 19 la reĝo de Madon, unu; la reĝo de Ĥacor,
 
-unu; 20 la reĝo de ŝimron-Meron, unu; la reĝo de A˛ŝaf, unu; 21 la
+unu; 20 la reĝo de ŝimron-Meron, unu; la reĝo de Aĥŝaf, unu; 21 la
 
-reĝo de Taana˛, unu; la reĝo de Megido, unu; 22 la reĝo de Kedeŝ,
+reĝo de Taanaĥ, unu; la reĝo de Megido, unu; 22 la reĝo de Kedeŝ,
 
 unu; la reĝo de Jokneam ĉe Karmel, unu; 23 la reĝo de Dor en Nafot-Dor, unu; la reĝo de la popoloj en Gilgal, unu; 24 la reĝo de Tirca, unu. La nombro de ĉiuj reĝoj estis tridek unu.
 
@@ -15003,13 +14925,13 @@ tre multe por ekposedi. 2 Jen estas la tero, kiu restas: ĉiuj regionoj
 
 de la Filiŝtoj, kaj la tuta lando de la Geŝuridoj; 3 komencante de
 
-ŝi˛or, kiu estas antaŭ Egiptujo, ĝis la limoj de Ekron norde, kiu estas alkalkulata al la lando de la Kanaanidoj; kvin regantoj Filiŝtaj: de Gaza, kaj de Aŝdod, de Aŝkelon, de Gat, kaj de Ekron; 4 kaj la Avidoj sude; la tuta lando de la Kanaanidoj, kaj Meara de la Cidonanoj,
+ŝiĥor, kiu estas antaŭ Egiptujo, ĝis la limoj de Ekron norde, kiu estas alkalkulata al la lando de la Kanaanidoj; kvin regantoj Filiŝtaj: de Gaza, kaj de Aŝdod, de Aŝkelon, de Gat, kaj de Ekron; 4 kaj la Avidoj sude; la tuta lando de la Kanaanidoj, kaj Meara de la Cidonanoj,
 
 ĝis Afek, ĝis la limoj de la Amoridoj; 5 kaj la lando de la Gebalanoj,
 
-kaj la tuta Lebanon oriente de Baal-Gad, sub la monto ˘ermon, ĝis
+kaj la tuta Lebanon oriente de Baal-Gad, sub la monto Ĥermon, ĝis
 
-˘amat; 6 ĉiuj loĝantoj de la montoj, de Lebanon ĝis Misrefot-Maim,
+Ĥamat; 6 ĉiuj loĝantoj de la montoj, de Lebanon ĝis Misrefot-Maim,
 
 ĉiuj Cidonanoj. Mi forpelos ilin de antaŭ la Izraelidoj; dividu ĉion
 
@@ -15023,12 +14945,9 @@ Aroer, kiu estas sur la bordo de la torento Arnon, kaj la urbon, kiu
 
 estas meze de la valo, kaj la tutan ebenaĵon Medba ĝis Dibon; 10 kaj
 
-ĉiujn urbojn de Si˛on, reĝo de la Amoridoj, kiu regis en ˘eŝbon, ĝis
+ĉiujn urbojn de Siĥon, reĝo de la Amoridoj, kiu regis en Ĥeŝbon, ĝis
 
-la limo de la Amonidoj; 11 kaj Gileadon, kaj la regionon de la Geŝuridoj kaj Maaątidoj, kaj la tutan monton ˘ermon, kaj la tutan Baŝanon ĝis Salą; 12 la tutan regnon de Og en Baŝan, kiu regis en Aŝtarot kaj Edrei. Li restis el la Rafaidoj. Kaj Moseo venkobatis ilin, kaj forpelis ilin. 13 Sed la Izraelidoj ne forpelis la Geŝuridojn kaj la Ma-430
-
-
-aątidojn; kaj la Geŝuridoj kaj la Maahatidoj restis inter la Izraelidoj ĝis nun. 14 Nur al la tribo de Levi li ne donis heredan parton; la
+la limo de la Amonidoj; 11 kaj Gileadon, kaj la regionon de la Geŝuridoj kaj Maaĥtidoj, kaj la tutan monton Ĥermon, kaj la tutan Baŝanon ĝis Salĥ; 12 la tutan regnon de Og en Baŝan, kiu regis en Aŝtarot kaj Edrei. Li restis el la Rafaidoj. Kaj Moseo venkobatis ilin, kaj forpelis ilin. 13 Sed la Izraelidoj ne forpelis la Geŝuridojn kaj la Maaĥtidojn; kaj la Geŝuridoj kaj la Maahatidoj restis inter la Izraelidoj ĝis nun. 14 Nur al la tribo de Levi li ne donis heredan parton; la
 
 fajroferoj de la Eternulo, Dio de Izrael, estas ilia hereda parto, kiel Li diris al li.
 
@@ -15036,17 +14955,17 @@ fajroferoj de la Eternulo, Dio de Izrael, estas ilia hereda parto, kiel Li diris
 
 16 Kaj ilia regiono estis de Aroer, kiu estas sur la bordo de la torento Arnon, kaj la urbo, kiu estas meze de la valo, kaj la tuta ebenaĵo
 
-ĝis Medba, 17 ˘eŝbon, kaj ĉiuj ĝiaj urboj, kiuj estas sur la ebenaĵo,
+ĝis Medba, 17 Ĥeŝbon, kaj ĉiuj ĝiaj urboj, kiuj estas sur la ebenaĵo,
 
 Dibon kaj Bamot-Baal kaj Bet-Baal-Meon 18 kaj Jahac kaj Kedemot
 
-kaj Mefaat 19 kaj Kirjataim kaj Sibma kaj Ceret-ŝaąr sur la monto
+kaj Mefaat 19 kaj Kirjataim kaj Sibma kaj Ceret-ŝaĥr sur la monto
 
 Emek 20 kaj Bet-Peor kaj la deklivoj de Pisga kaj Bet-Jeŝimot, 21 kaj
 
-ĉiuj urboj de la ebenaĵo, kaj la tuta regno de Si˛on, reĝo de la Amoridoj, kiu regis en ˘eŝbon, kaj kiun mortigis Moseo, kiel ankaŭ la
+ĉiuj urboj de la ebenaĵo, kaj la tuta regno de Siĥon, reĝo de la Amoridoj, kiu regis en Ĥeŝbon, kaj kiun mortigis Moseo, kiel ankaŭ la
 
-Midjanajn princojn Evi kaj Rekem kaj Cur kaj ˘ur kaj Reba, princojn de Si˛on, kiuj loĝis en la lando. 22 Kaj Bileamon, filon de Beor,
+Midjanajn princojn Evi kaj Rekem kaj Cur kaj Ĥur kaj Reba, princojn de Siĥon, kiuj loĝis en la lando. 22 Kaj Bileamon, filon de Beor,
 
 la sorĉiston, mortigis la Izraelidoj per glavo kune kun la aliaj mortigitoj. 23 Kaj limo de la Rubenidoj estis Jordan kaj ĝia regiono. Tio
 
@@ -15054,9 +14973,9 @@ estas la posedaĵo de la Rubenidoj laŭ iliaj familioj, la urboj kaj iliaj vila�
 
 24 Kaj Moseo donis al la tribo de Gad, al la Gadidoj, laŭ iliaj familioj. 25 Kaj ilia regiono estis Jazer, kaj ĉiuj urboj de Gilead, kaj duono de la lando de la Amonidoj, ĝis Aroer, kiu estas antaŭ Raba;
 
-kaj de ˘eŝbon ĝis Ramat-Micpe, kaj Betonim; kaj de Maąnaim ĝis
+kaj de Ĥeŝbon ĝis Ramat-Micpe, kaj Betonim; kaj de Maĥnaim ĝis
 
-la limo de Debir; 27 kaj en la valo, Bet-Haram kaj Bet-Nimra kaj Sukot kaj Cafon, la restaĵo de la regno de Si˛on, reĝo de ˘eŝbon; limo
+la limo de Debir; 27 kaj en la valo, Bet-Haram kaj Bet-Nimra kaj Sukot kaj Cafon, la restaĵo de la regno de Siĥon, reĝo de Ĥeŝbon; limo
 
 estis Jordan ĝis la fino de la maro Kineret, transe de Jordan, oriente. 28 Tio estas la posedaĵo de la Gadidoj laŭ iliaj familioj, la urboj kaj iliaj vilaĝoj.
 
@@ -15065,17 +14984,17 @@ estis Jordan ĝis la fino de la maro Kineret, transe de Jordan, oriente. 28 Tio 
 la duontribo de Manase laŭ iliaj familioj. 30 Kaj ilia regiono estis: de
 
 
-Maąnaim la tuta Baŝan, la tuta regno de Og, reĝo de Baŝan, kaj
+Maĥnaim la tuta Baŝan, la tuta regno de Og, reĝo de Baŝan, kaj
 
 ĉiuj Vilaĝoj de Jair, kiuj estas en Baŝan, sesdek urboj; 31 kaj duono
 
 de Gilead, kaj Aŝtarot kaj Edrei, urboj de la regno de Og en Baŝan,
 
-estis donitaj al la idoj de Ma˛ir, filo de Manase, al duono de la idoj
+estis donitaj al la idoj de Maĥir, filo de Manase, al duono de la idoj
 
-de Ma˛ir laŭ iliaj familioj.
+de Maĥir laŭ iliaj familioj.
 
-32 Tio estas, kion Moseo disdividis sur la stepoj de Moab, transe de Jordan, antaŭ Jeri˛o, oriente. 33 Sed al la tribo de Levi Moseo
+32 Tio estas, kion Moseo disdividis sur la stepoj de Moab, transe de Jordan, antaŭ Jeriĥo, oriente. 33 Sed al la tribo de Levi Moseo
 
 ne donis posedaĵon: la Eternulo, Dio de Izrael, estas ilia hereda parto, kiel Li diris al ili.
 
@@ -15104,9 +15023,9 @@ hodiaŭ mi estas tiel forta, kiel en la tago, kiam Moseo min sendis;
 
 kiom da forto mi tiam havis, tiom mi nun havas por la milito, por
 
-eliri kaj eniri. 12 Donu do al mi nun ĉi tiun monton, pri kiu la Eternulo parolis en tiu tago; ĉar vi aŭdis en tiu tago, ke tie estas Anakidoj kaj grandaj kaj fortikigitaj urboj; eble la Eternulo estos kun mi kaj mi forpelos ilin, kiel diris la Eternulo. 13 Tiam Josuo benis lin, kaj donis ˘ebronon al Kaleb, filo de Jefune, kiel posedaĵon. 14 Tial ˘ebron fariĝis posedaĵo de Kaleb, filo de Jefune, la Kenizido, ĝis la nuna tago; pro tio, ke li obeis la Eternulon, Dion de Izrael. 15 Kaj la
+eliri kaj eniri. 12 Donu do al mi nun ĉi tiun monton, pri kiu la Eternulo parolis en tiu tago; ĉar vi aŭdis en tiu tago, ke tie estas Anakidoj kaj grandaj kaj fortikigitaj urboj; eble la Eternulo estos kun mi kaj mi forpelos ilin, kiel diris la Eternulo. 13 Tiam Josuo benis lin, kaj donis Ĥebronon al Kaleb, filo de Jefune, kiel posedaĵon. 14 Tial Ĥebron fariĝis posedaĵo de Kaleb, filo de Jefune, la Kenizido, ĝis la nuna tago; pro tio, ke li obeis la Eternulon, Dion de Izrael. 15 Kaj la
 
-nomo de ˘ebron antaŭe estis urbo de Arba, granda homo inter la
+nomo de Ĥebron antaŭe estis urbo de Arba, granda homo inter la
 
 Anakidoj. Kaj la tero trankviliĝis de milito.
 
@@ -15114,18 +15033,16 @@ Anakidoj. Kaj la tero trankviliĝis de milito.
 
 1 La lotaĵo de la tribo de la Jehudaidoj laŭ iliaj familioj estis: ĉe la limo de Edom la dezerto Cin, sude, en la suda fino de la lando. 2 Ilia
 
-suda limo estis de la fino de la Sala Maro, de la golfo, kiu direktiĝas suden. 3 Kaj ĝi iras de sude al la altaĵo Akrabim kaj pasas tra Cin kaj leviĝas de sude ĝis Kadeŝ-Barnea kaj pasas tra ˘ecron kaj leviĝas ĝis
+suda limo estis de la fino de la Sala Maro, de la golfo, kiu direktiĝas suden. 3 Kaj ĝi iras de sude al la altaĵo Akrabim kaj pasas tra Cin kaj leviĝas de sude ĝis Kadeŝ-Barnea kaj pasas tra Ĥecron kaj leviĝas ĝis
 
 Adar kaj turniĝas al Karka 4 kaj pasas tra Acmon kaj iras al la torento Egipta; kaj la fino de la limo estas la maro. Tio estu por vi la limo suda. 5 Kaj la limo oriente estas la Sala Maro ĝis la fino de Jordan;
 
 kaj la limo de la flanko norda estas de la golfo de la maro ĉe la fino
 
-de Jordan; 6 kaj la limo leviĝas al Bet-˘ogla kaj pasas norde al Bet-
-
-Araba, kaj la limo leviĝas al la ŝtono de Bohan, filo de Ruben. 7 Kaj
+de Jordan; 6 kaj la limo leviĝas al Bet-Ĥogla kaj pasas norde al BetAraba, kaj la limo leviĝas al la ŝtono de Bohan, filo de Ruben. 7 Kaj
 
 
-la limo leviĝas al Debir de la valo A˛or, kaj norde ĝi turniĝas al Gilgal, kiu estas kontraŭ la altaĵo Adumim, kiu estas sude de la torento;
+la limo leviĝas al Debir de la valo Aĥor, kaj norde ĝi turniĝas al Gilgal, kiu estas kontraŭ la altaĵo Adumim, kiu estas sude de la torento;
 
 kaj la limo pasas al la akvo En-ŝemeŝ kaj finiĝas ĉe En-Rogel. 8 Kaj
 
@@ -15135,7 +15052,7 @@ monto, kiu estas okcidente kontraŭ la valo de Hinom, kiu estas ĉe
 
 la fino de la valo Refaim norde. 9 Kaj de la supro de la monto la limo
 
-turniĝas al la fonto de la akvo Neftoa˛ kaj iras al la urboj de la monto Efron; kaj la limo turniĝas al Baala, kiu estas Kirjat-Jearim. 10 Kaj la limo turniĝas de Baala okcidenten al la monto ŝeir, kaj iras preter la norda flanko de la monto Jearim, kiu estas Kesalon, kaj malleviĝas al Bet-ŝemeŝ kaj iras al Timna; 11 kaj la limo iras preter la
+turniĝas al la fonto de la akvo Neftoaĥ kaj iras al la urboj de la monto Efron; kaj la limo turniĝas al Baala, kiu estas Kirjat-Jearim. 10 Kaj la limo turniĝas de Baala okcidenten al la monto ŝeir, kaj iras preter la norda flanko de la monto Jearim, kiu estas Kesalon, kaj malleviĝas al Bet-ŝemeŝ kaj iras al Timna; 11 kaj la limo iras preter la
 
 norda flanko de Ekron; kaj la limo turniĝas al ŝikron kaj pasas tra
 
@@ -15147,13 +15064,13 @@ la limo de la Jehudaidoj ĉirkaŭe, laŭ iliaj familioj.
 
 13 Kaj al Kaleb, filo de Jefune, estis donita parto meze de la Jehudaidoj, laŭ la diro de la Eternulo al Josuo, la urbo de Arba, patro de
 
-Anak (tio estas ˘ebron). 14 Kaj Kaleb elpelis el tie la tri filojn de
+Anak (tio estas Ĥebron). 14 Kaj Kaleb elpelis el tie la tri filojn de
 
-Anak: ŝeŝaj kaj A˛iman kaj Talmaj, la naskitojn de Anak. 15 Kaj de
+Anak: ŝeŝaj kaj Aĥiman kaj Talmaj, la naskitojn de Anak. 15 Kaj de
 
-tie li iris al la loĝantoj de Debir; la nomo de Debir antaŭe estis Kirjat-Sefer. 16 Kaj Kaleb diris: Kiu venkobatos Kirjat-Seferon kaj prenos ĝin, al tiu mi donos mian filinon A˛sa kiel edzinon. 17 Kaj prenis ĝin Otniel, filo de Kenaz, frato de Kaleb; kaj li donis al li sian
+tie li iris al la loĝantoj de Debir; la nomo de Debir antaŭe estis Kirjat-Sefer. 16 Kaj Kaleb diris: Kiu venkobatos Kirjat-Seferon kaj prenos ĝin, al tiu mi donos mian filinon Aĥsa kiel edzinon. 17 Kaj prenis ĝin Otniel, filo de Kenaz, frato de Kaleb; kaj li donis al li sian
 
-filinon A˛sa kiel edzinon. 18 Kaj kiam ŝi venis, ŝi instigis lin peti de ŝia patro kampon. Kaj ŝi malsupreniĝis de la azeno, kaj Kaleb diris
+filinon Aĥsa kiel edzinon. 18 Kaj kiam ŝi venis, ŝi instigis lin peti de ŝia patro kampon. Kaj ŝi malsupreniĝis de la azeno, kaj Kaleb diris
 
 al ŝi: Kio estas al vi? 19 Kaj ŝi diris: Donu al mi benon; ĉar vi donis al mi teron sudflankan, tial donu al mi ankaŭ akvofontojn. Kaj li donis al ŝi fontojn suprajn kaj fontojn malsuprajn.
 
@@ -15164,33 +15081,33 @@ al ŝi: Kio estas al vi? 19 Kaj ŝi diris: Donu al mi benon; ĉar vi donis al mi
 
 limo de Edom sude, estis: Kabceel kaj Eder kaj Jagur 22 kaj Kina kaj
 
-Dimona kaj Adada 23 kaj Kedeŝ kaj ˘acor kaj Jitnan, 24 Zif kaj Telem kaj Bealot 25 kaj ˘acor-˘adata kaj Keriot-˘ecron (tio estas ˘acor), 26 Amam kaj ŝema kaj Molada 27 kaj ˘acar-Gada kaj ˘eŝmon
+Dimona kaj Adada 23 kaj Kedeŝ kaj Ĥacor kaj Jitnan, 24 Zif kaj Telem kaj Bealot 25 kaj Ĥacor-Ĥadata kaj Keriot-Ĥecron (tio estas Ĥacor), 26 Amam kaj ŝema kaj Molada 27 kaj Ĥacar-Gada kaj Ĥeŝmon
 
-kaj Bet-Pelet 28 kaj ˘acar-ŝual kaj Beer-ŝeba kaj Bizjotja, 29 Baala
+kaj Bet-Pelet 28 kaj Ĥacar-ŝual kaj Beer-ŝeba kaj Bizjotja, 29 Baala
 
-kaj Ijim kaj Ecem 30 kaj Eltolad kaj Kesil kaj ˘orma 31 kaj Ciklag kaj
+kaj Ijim kaj Ecem 30 kaj Eltolad kaj Kesil kaj Ĥorma 31 kaj Ciklag kaj
 
-Madmana kaj Sansana 32 kaj Lebaot kaj ŝili˛im kaj Ain kaj Rimon.
+Madmana kaj Sansana 32 kaj Lebaot kaj ŝiliĥim kaj Ain kaj Rimon.
 
 La nombro de ĉiuj urboj estis dudek naŭ kaj iliaj vilaĝoj.
 
-33 Sur la malaltaĵo: Eŝtaol kaj Corea kaj Aŝna 34 kaj Zanoa˛ kaj
+33 Sur la malaltaĵo: Eŝtaol kaj Corea kaj Aŝna 34 kaj Zanoaĥ kaj
 
-En-Ganim, Tapua˛ kaj Enam, 35 Jarmut kaj Adulam, So˛o kaj Azeka
+En-Ganim, Tapuaĥ kaj Enam, 35 Jarmut kaj Adulam, Soĥo kaj Azeka
 
 36 kaj ŝaaraim kaj Aditaim kaj Gedera kaj Gederotaim: dek kvar
 
 urboj kaj iliaj vilaĝoj.
 
-37 Cenan kaj ˘adaŝa kaj Migdal-Gad 38 kaj Dilan kaj Micpe kaj
+37 Cenan kaj Ĥadaŝa kaj Migdal-Gad 38 kaj Dilan kaj Micpe kaj
 
-Jokteel, 39 La˛iŝ kaj Bockat kaj Eglon 40 kaj Kabon kaj La˛mas kaj
+Jokteel, 39 Laĥiŝ kaj Bockat kaj Eglon 40 kaj Kabon kaj Laĥmas kaj
 
 Kitliŝ 41 kaj Gederot, Bet-Dagon kaj Naama kaj Makeda: dek ses urboj kaj iliaj vilaĝoj.
 
-42 Libna kaj Eter kaj Aŝan 43 kaj Jifta˛ kaj Aŝna kaj Necib 44 kaj
+42 Libna kaj Eter kaj Aŝan 43 kaj Jiftaĥ kaj Aŝna kaj Necib 44 kaj
 
-Keila kaj A˛zib kaj Mareŝa: naŭ urboj kaj iliaj vilaĝoj.
+Keila kaj Aĥzib kaj Mareŝa: naŭ urboj kaj iliaj vilaĝoj.
 
 45 Ekron kaj ĝiaj urbetoj kaj ĝiaj vilaĝoj. 46 De Ekron ĝis la maro
 
@@ -15200,22 +15117,22 @@ Keila kaj A˛zib kaj Mareŝa: naŭ urboj kaj iliaj vilaĝoj.
 
 vilaĝoj, ĝis la torento Egipta; kaj la Granda Maro estas la limo.
 
-48 Kaj sur la monto: ŝamir kaj Jatir kaj So˛o 49 kaj Dana kaj Kirjat-Sana (tio estas Debir) 50 kaj Anab kaj Eŝtemo kaj Anim 51 kaj Goŝen kaj ˘olon kaj Gilo: dek unu urboj kaj iliaj vilaĝoj.
+48 Kaj sur la monto: ŝamir kaj Jatir kaj Soĥo 49 kaj Dana kaj Kirjat-Sana (tio estas Debir) 50 kaj Anab kaj Eŝtemo kaj Anim 51 kaj Goŝen kaj Ĥolon kaj Gilo: dek unu urboj kaj iliaj vilaĝoj.
 
-52 Arab kaj Duma kaj Eŝan 53 kaj Janum kaj Bet-Tapua˛ kaj Afeka
+52 Arab kaj Duma kaj Eŝan 53 kaj Janum kaj Bet-Tapuaĥ kaj Afeka
 
 
-54 kaj ˘umta kaj Kirjat-Arba (tio estas ˘ebron) kaj Cior; naŭ urboj
+54 kaj Ĥumta kaj Kirjat-Arba (tio estas Ĥebron) kaj Cior; naŭ urboj
 
 kaj iliaj vilaĝoj.
 
-55 Maon, Karmel kaj Zif kaj Juta 56 kaj Jizreel kaj Jokdeam kaj Zanoa˛, 57 Kain, Gibea kaj Timna: dek urboj kaj iliaj vilaĝoj.
+55 Maon, Karmel kaj Zif kaj Juta 56 kaj Jizreel kaj Jokdeam kaj Zanoaĥ, 57 Kain, Gibea kaj Timna: dek urboj kaj iliaj vilaĝoj.
 
-58 ˘al˛ul, Bet-Cur kaj Gedor 59 kaj Maarat kaj Bet-Anot kaj Eltekon: ses urboj kaj iliaj vilaĝoj.
+58 Ĥalĥul, Bet-Cur kaj Gedor 59 kaj Maarat kaj Bet-Anot kaj Eltekon: ses urboj kaj iliaj vilaĝoj.
 
 60 Kirjat-Baal (tio estas Kirjat-Jearim) kaj Raba: du urboj kaj iliaj vilaĝoj.
 
-61 En la dezerto: Bet-Araba kaj Midin kaj Seąą 62 kaj Nibŝan
+61 En la dezerto: Bet-Araba kaj Midin kaj Seĥĥ 62 kaj Nibŝan
 
 kaj la Urbo de Salo kaj En-Gedi: ses urboj kaj iliaj vilaĝoj.
 
@@ -15227,23 +15144,23 @@ povis forpeli; kaj la Jebusidoj restis kun la Jehudaidoj en Jerusalem
 
 ĉapitro
 
-1 Kaj la loto por la Jozefidoj donis: de Jordan kontraŭ Jeri˛o, ĉe la
+1 Kaj la loto por la Jozefidoj donis: de Jordan kontraŭ Jeriĥo, ĉe la
 
-akvo de Jeri˛o, orienten, la dezerton, kiu etendiĝas de Jeri˛o ĝis la
+akvo de Jeriĥo, orienten, la dezerton, kiu etendiĝas de Jeriĥo ĝis la
 
 monto Bet-El. 2 Kaj la limo iras de Bet-El ĝis Luz, kaj transiras ĝis
 
 la limo de la Arkanoj al Atarot; 3 kaj ĝi malleviĝas okcidenten al la
 
-limo de la Jafletidoj, ĝis la limo de la malsupra Bet-˘oron kaj ĝis
+limo de la Jafletidoj, ĝis la limo de la malsupra Bet-Ĥoron kaj ĝis
 
 Gezer; kaj ĝi finiĝas ĉe la maro. 4 Tion ricevis kiel posedaĵon Manase
 
-kaj Efraim, filoj de Jozef. 5 Kaj la regiono de la Efraimidoj estis laŭ iliaj familioj: la limo de ilia posedaĵo oriente estis de Atrot-Adar ĝis la supra Bet-˘oron. 6 Kaj la limo iras al la maro ĉe Mi˛metat norde;
+kaj Efraim, filoj de Jozef. 5 Kaj la regiono de la Efraimidoj estis laŭ iliaj familioj: la limo de ilia posedaĵo oriente estis de Atrot-Adar ĝis la supra Bet-Ĥoron. 6 Kaj la limo iras al la maro ĉe Miĥmetat norde;
 
-kaj la limo turniĝas orienten ĉe Taanat-ŝilo, kaj trapasas ĝin orienten al Janoa˛. 7 Kaj ĝi malleviĝas de Janoaąl Atarot kaj Naara, kaj
+kaj la limo turniĝas orienten ĉe Taanat-ŝilo, kaj trapasas ĝin orienten al Janoaĥ. 7 Kaj ĝi malleviĝas de Janoaĥl Atarot kaj Naara, kaj
 
-tuŝas Jeri˛on, kaj finiĝas ĉe Jordan. 8 De Tapua˛ la limo iras okcidenten al la torento Kana, kaj finiĝas ĉe la maro. Tio estas la posedaĵo de la tribo de la Efraimidoj laŭ iliaj familioj; 9 kaj la urboj, kiuj
+tuŝas Jeriĥon, kaj finiĝas ĉe Jordan. 8 De Tapuaĥ la limo iras okcidenten al la torento Kana, kaj finiĝas ĉe la maro. Tio estas la posedaĵo de la tribo de la Efraimidoj laŭ iliaj familioj; 9 kaj la urboj, kiuj
 
 
 estas apartigitaj por la Efraimidoj meze de la posedaĵo de la Manaseidoj, ĉiuj urboj kun iliaj vilaĝoj. 10 Kaj ili ne forpelis la Kanaanidojn, kiuj loĝis en Gezer; kaj la Kanaanidoj restis meze de la Efraimidoj ĝis la nuna tago, servante kiel tributuloj.
@@ -15252,32 +15169,32 @@ estas apartigitaj por la Efraimidoj meze de la posedaĵo de la Manaseidoj, ĉiuj
 
 1 Kaj la loto donis al la tribo de Manase, ĉar li estas la unuenaskito
 
-de Jozef; al Ma˛ir, unuenaskito de Manase kaj patro de Gilead, ĉar
+de Jozef; al Maĥir, unuenaskito de Manase kaj patro de Gilead, ĉar
 
-li estis homo militema, estis donitaj Gilead kaj Baŝan. 2 Estis donite ankaŭ al la ceteraj filoj de Manase laŭ iliaj familioj: al la filoj de Abiezer kaj al la filoj de ˘elek kaj al la filoj de Asriel kaj al la filoj de ŝeęm kaj al la filoj de ˘efer kaj al la filoj de ŝemida. Tio estas
+li estis homo militema, estis donitaj Gilead kaj Baŝan. 2 Estis donite ankaŭ al la ceteraj filoj de Manase laŭ iliaj familioj: al la filoj de Abiezer kaj al la filoj de Ĥelek kaj al la filoj de Asriel kaj al la filoj de ŝeĥm kaj al la filoj de Ĥefer kaj al la filoj de ŝemida. Tio estas
 
 la naskitoj de Manase, filo de Jozef, la virseksuloj, laŭ iliaj familioj.
 
-3 Sed Celofąd, filo de ˘efer, filo de Gilead, filo de Ma˛ir, filo de
+3 Sed Celofĥd, filo de Ĥefer, filo de Gilead, filo de Maĥir, filo de
 
 Manase, ne havis filojn, sed nur filinojn; jen estas la nomoj de liaj
 
-filinoj: Ma˛la, kaj Noa, ˘ogla, Milka, kaj Tirca. 4 Kaj ili aliris al la pastro Eleazar, kaj al Josuo, filo de Nun, kaj al la estroj, dirante: La Eternulo ordonis al Moseo doni al ni posedaĵon meze de niaj fratoj. Kaj li donis al ili, konforme al la diro de la Eternulo, posedaĵon inter la fratoj de ilia patro. 5 Kaj Manase ricevis dek parcelojn, krom la lando Gileada kaj Baŝana, kiu estas transe de Jordan; 6 ĉar la filinoj de Manase ricevis posedaĵon inter liaj filoj, kaj la lando Gileada estis por la ceteraj filoj de Manase. 7 Kaj la limo de Manase estis de Aŝer ĝis Mi˛metat, kiu estas kontraŭ ŝeęm; kaj la limo iras
+filinoj: Maĥla, kaj Noa, Ĥogla, Milka, kaj Tirca. 4 Kaj ili aliris al la pastro Eleazar, kaj al Josuo, filo de Nun, kaj al la estroj, dirante: La Eternulo ordonis al Moseo doni al ni posedaĵon meze de niaj fratoj. Kaj li donis al ili, konforme al la diro de la Eternulo, posedaĵon inter la fratoj de ilia patro. 5 Kaj Manase ricevis dek parcelojn, krom la lando Gileada kaj Baŝana, kiu estas transe de Jordan; 6 ĉar la filinoj de Manase ricevis posedaĵon inter liaj filoj, kaj la lando Gileada estis por la ceteraj filoj de Manase. 7 Kaj la limo de Manase estis de Aŝer ĝis Miĥmetat, kiu estas kontraŭ ŝeĥm; kaj la limo iras
 
-dekstren, al la loĝantoj de En-Tapua˛. 8 Manase ricevis la landon
+dekstren, al la loĝantoj de En-Tapuaĥ. 8 Manase ricevis la landon
 
-Tapua˛; sed la urbon Tapua˛ ĉe la limo de Manase ricevis la Efraimidoj. 9 Kaj la limo malsupreniras al la torento Kana, sude de la
+Tapuaĥ; sed la urbon Tapuaĥ ĉe la limo de Manase ricevis la Efraimidoj. 9 Kaj la limo malsupreniras al la torento Kana, sude de la
 
 torento. Tiuj urboj apartenas al Efraim meze de la urboj de Manase.
 
 Kaj la limo de Manase estas norde de la torento, kaj finiĝas ĉe la
 
 
-maro. 10 La suda parto apartenis al Efraim, kaj la norda parto apartenis al Manase, kaj la maro estis lia limo. Kaj kun Aŝer ili kuntuŝiĝis norde, kaj kun Isaąr oriente. 11 ĉe Isaąr kaj Aŝer apartenis al Manase Bet-ŝean kaj ĝiaj urbetoj, kaj Jibleam kaj ĝiaj urbetoj, kaj la
+maro. 10 La suda parto apartenis al Efraim, kaj la norda parto apartenis al Manase, kaj la maro estis lia limo. Kaj kun Aŝer ili kuntuŝiĝis norde, kaj kun Isaĥr oriente. 11 ĉe Isaĥr kaj Aŝer apartenis al Manase Bet-ŝean kaj ĝiaj urbetoj, kaj Jibleam kaj ĝiaj urbetoj, kaj la
 
 loĝantoj de Dor kaj de ĝiaj urbetoj, kaj la loĝantoj de En-Dor kaj de
 
-ĝiaj urbetoj, kaj la loĝantoj de Taana˛ kaj de ĝiaj urbetoj, kaj la
+ĝiaj urbetoj, kaj la loĝantoj de Taanaĥ kaj de ĝiaj urbetoj, kaj la
 
 loĝantoj de Megido kaj de ĝiaj urbetoj, kaj la triobla altaĵo. 12 La filoj de Manase ne povis preni tiujn urbojn; kaj la Kanaanidoj plue restis en tiu lando. 13 Sed kiam la Izraelidoj plifortiĝis, ili faris la Kanaanidojn tributuloj, sed ne forpelis ilin.
 
@@ -15323,20 +15240,20 @@ Kaj Josuo faris al ili lotadon en ŝilo antaŭ la Eternulo, kaj Josuo dividis ti
 
 11 Kaj eliris la loto de la tribo de la Benjamenidoj, laŭ iliaj familioj; kaj la limoj de ilia lotita parto estis inter la Jehudaidoj kaj la Jozefidoj. 12 Kaj ilia limo norde estas de Jordan, kaj la limo leviĝas
 
-al la norda flanko de Jeri˛o, kaj leviĝas sur la monton okcidente, kaj
+al la norda flanko de Jeriĥo, kaj leviĝas sur la monton okcidente, kaj
 
-finiĝas en la dezerto Bet-Aven. 13 Kaj de tie la limo iras la Luz, al la suda flanko de Luz (tio estas Bet-El); kaj la limo plue iras al Atrot-Adar, sur la monton, kiu estas sude de la malsupra Bet-˘oron.
+finiĝas en la dezerto Bet-Aven. 13 Kaj de tie la limo iras la Luz, al la suda flanko de Luz (tio estas Bet-El); kaj la limo plue iras al Atrot-Adar, sur la monton, kiu estas sude de la malsupra Bet-Ĥoron.
 
 Kaj la limo turniĝas kaj dekliniĝas okcidenten, suden de la monto,
 
-kiu estas sude de Bet-˘oron; kaj ĝi finiĝas ĉe Kirjat-Baal (tio estas
+kiu estas sude de Bet-Ĥoron; kaj ĝi finiĝas ĉe Kirjat-Baal (tio estas
 
 Kirjat-Jearim), urbo de la Jehudaidoj. Tio estas la flanko okcidenta.
 
 15 Kaj la suda flanko komenciĝas de la fino de Kirjat-Jearim; kaj la
 
 
-limo iras okcidenten, kaj finiĝas ĉe la fonto de la akvo Neftoa˛.
+limo iras okcidenten, kaj finiĝas ĉe la fonto de la akvo Neftoaĥ.
 
 Kaj la limo malleviĝas al la fino de la monto, kiu estas antaŭ la valo
 
@@ -15348,13 +15265,13 @@ al En-Rogel. 17 Kaj ĝi turniĝas de norde, kaj eliras al En-ŝemeŝ, kaj
 
 iras al Gelilot, kiu estas kontraŭ la altaĵo Adumim; kaj ĝi malleviĝas
 
-al la ŝtono de Bohan, filo de Ruben. 18 Kaj ĝi iras preter la stepo norden, kaj malleviĝas sur la stepon. 19 Kaj la limo iras preter Bet-˘ogla norden; kaj la limo finiĝas ĉe la golfo de la Sala Maro norde, ĉe la
+al la ŝtono de Bohan, filo de Ruben. 18 Kaj ĝi iras preter la stepo norden, kaj malleviĝas sur la stepon. 19 Kaj la limo iras preter Bet-Ĥogla norden; kaj la limo finiĝas ĉe la golfo de la Sala Maro norde, ĉe la
 
 suda fino de Jordan. Tio estas la limo suda. 20 Kaj Jordan limas sur
 
 la flanko orienta. Tio estas la posedaĵo de la Benjamenidoj laŭ ĝiaj
 
-limoj ĉirkaŭe, laŭ iliaj familioj. 21 Kaj la urboj de la tribo de la Benjamenidoj laŭ iliaj familioj estis: Jeri˛o kaj Bet-˘ogla kaj Emek-Kecic 22 kaj Bet-Araba kaj Cemaraim kaj Bet-El 23 kaj Avim kaj Para kaj
+limoj ĉirkaŭe, laŭ iliaj familioj. 21 Kaj la urboj de la tribo de la Benjamenidoj laŭ iliaj familioj estis: Jeriĥo kaj Bet-Ĥogla kaj Emek-Kecic 22 kaj Bet-Araba kaj Cemaraim kaj Bet-El 23 kaj Avim kaj Para kaj
 
 Ofra 24 kaj Kefer-Amona kaj Ofni kaj Geba: dek du urboj kaj iliaj
 
@@ -15366,52 +15283,50 @@ Moca 27 kaj Rekem kaj Jirpeel kaj Tarala 28 kaj Cela, Elef, kaj la Jebusidoj (ti
 
 1 Kaj la dua loto eliris por Simeon, por la tribo de la Simeonidoj, laŭ iliaj familioj. Kaj ilia posedaĵo estis meze de la posedaĵo de la Jehudaidoj. 2 Apartenis al ili en ilia posedaĵo: Beer-ŝeba (kun ŝeba) kaj
 
-Molada 3 kaj ˘acar-ŝual kaj Bala kaj Ecem 4 kaj Eltolad kaj Betul kaj
+Molada 3 kaj Ĥacar-ŝual kaj Bala kaj Ecem 4 kaj Eltolad kaj Betul kaj
 
-˘orma 5 kaj Ciklag kaj Bet-Markabot kaj ˘acar-Susa 6 kaj Bet-Lebaot kaj ŝaruęn: dek tri urboj kaj iliaj vilaĝoj. 7 Ain, Rimon kaj Eter kaj Aŝan: kvar urboj kaj iliaj vilaĝoj. 8 Kaj ĉiuj vilaĝoj, kiuj estas ĉir-kaŭ tiuj urboj, ĝis Baalat-Beer, Ramat sude. Tio estas la posedaĵo de
+Ĥorma 5 kaj Ciklag kaj Bet-Markabot kaj Ĥacar-Susa 6 kaj Bet-Lebaot kaj ŝaruĥn: dek tri urboj kaj iliaj vilaĝoj. 7 Ain, Rimon kaj Eter kaj Aŝan: kvar urboj kaj iliaj vilaĝoj. 8 Kaj ĉiuj vilaĝoj, kiuj estas ĉir-kaŭ tiuj urboj, ĝis Baalat-Beer, Ramat sude. Tio estas la posedaĵo de
 
 
 la tribo de la Simeonidoj, laŭ iliaj familioj. 9 El la landpeco de la Jehudaidoj estis la posedaĵo de la Simeonidoj; ĉar la parto de la Jehudaidoj estis tro granda por ili, tial la Simeonidoj ricevis posedaĵon
 
 meze de ilia posedaĵo.
 
-10 Kaj la tria loto eliris por la Zebulunidoj, laŭ iliaj familioj; kaj la limo de ilia posedaĵo estis ĝis Sarid. 11 Kaj ilia limo iras ĝis la maro kaj Marala, kaj kuntuŝiĝas kun Dabeŝet, kaj kuntuŝiĝas kun la torento, kiu estas antaŭ Jokneam. 12 Kaj ĝi iras returne de Sarid orienten, al la flanko de sunleviĝo, ĝis la limo de Kislot-Tabor; kaj ĝi iras al Dabrat, kaj leviĝas al Jafia. 13 Kaj de tie ĝi iras orienten, al la flanko de sunleviĝo, tra Gat-˘efer kaj Et-Kacin, kaj eliras al Rimon-Metoar
+10 Kaj la tria loto eliris por la Zebulunidoj, laŭ iliaj familioj; kaj la limo de ilia posedaĵo estis ĝis Sarid. 11 Kaj ilia limo iras ĝis la maro kaj Marala, kaj kuntuŝiĝas kun Dabeŝet, kaj kuntuŝiĝas kun la torento, kiu estas antaŭ Jokneam. 12 Kaj ĝi iras returne de Sarid orienten, al la flanko de sunleviĝo, ĝis la limo de Kislot-Tabor; kaj ĝi iras al Dabrat, kaj leviĝas al Jafia. 13 Kaj de tie ĝi iras orienten, al la flanko de sunleviĝo, tra Gat-Ĥefer kaj Et-Kacin, kaj eliras al Rimon-Metoar
 
-kaj Nea. 14 Kaj la limo turniĝas de nordo al ˘anaton, kaj finiĝas en
+kaj Nea. 14 Kaj la limo turniĝas de nordo al Ĥanaton, kaj finiĝas en
 
-la valo Jifta˛-El. 15 Kaj Katat, kaj Nahalal kaj ŝimron kaj Jidala kaj
+la valo Jiftaĥ-El. 15 Kaj Katat, kaj Nahalal kaj ŝimron kaj Jidala kaj
 
-Bet-Leęm: dek du urboj kaj iliaj vilaĝoj. 16 Tio estas la posedaĵo de
+Bet-Leĥm: dek du urboj kaj iliaj vilaĝoj. 16 Tio estas la posedaĵo de
 
 la Zebulunidoj, laŭ iliaj familioj, tiuj urboj kaj iliaj vilaĝoj.
 
-17 Por Isaąr eliris la kvar loto, por la Isaąridoj, laŭ iliaj familioj. 18 Kaj ilia limo estis: Jizreel kaj Kesulot kaj ŝunem 19 kaj ˘afaraim kaj ŝion kaj Anaąrat 20 kaj Rabit kaj Kiŝjon kaj Abec 21 kaj Remet
+17 Por Isaĥr eliris la kvar loto, por la Isaĥridoj, laŭ iliaj familioj. 18 Kaj ilia limo estis: Jizreel kaj Kesulot kaj ŝunem 19 kaj Ĥafaraim kaj ŝion kaj Anaĥrat 20 kaj Rabit kaj Kiŝjon kaj Abec 21 kaj Remet
 
-kaj En-Ganim kaj En-˘ada kaj Bet-Pacec. 22 Kaj la limo kuntuŝiĝas
+kaj En-Ganim kaj En-Ĥada kaj Bet-Pacec. 22 Kaj la limo kuntuŝiĝas
 
-al Tabor kaj ŝaącima kaj Bet-ŝemeŝ; kaj ilia limo finiĝas ĉe Jordan:
+al Tabor kaj ŝaĥcima kaj Bet-ŝemeŝ; kaj ilia limo finiĝas ĉe Jordan:
 
-dek ses urboj kaj iliaj vilaĝoj. 23 Tio estas la posedaĵo de la tribo de la Isaąridoj, laŭ iliaj familioj, la urboj kaj iliaj vilaĝoj.
+dek ses urboj kaj iliaj vilaĝoj. 23 Tio estas la posedaĵo de la tribo de la Isaĥridoj, laŭ iliaj familioj, la urboj kaj iliaj vilaĝoj.
 
-24 Kaj la kvina loto eliris por la tribo de la Aŝeridoj, laŭ iliaj familioj. 25 Kaj ilia limo estis: ˘elkat kaj ˘ali kaj Beten kaj A˛ŝaf 26 kaj Alamele˛ kaj Amad kaj Miŝal. Kaj ĝi kuntuŝiĝas al Karmel okcidente, kaj al ŝi˛or-Libnat. 27 Kaj ĝi returniĝas oriente al Bet-Dagon, kaj kuntuŝiĝas al Zebulun kaj al la valo Jifta˛-El norde, al Bet-Emek kaj
+24 Kaj la kvina loto eliris por la tribo de la Aŝeridoj, laŭ iliaj familioj. 25 Kaj ilia limo estis: Ĥelkat kaj Ĥali kaj Beten kaj Aĥŝaf 26 kaj Alameleĥ kaj Amad kaj Miŝal. Kaj ĝi kuntuŝiĝas al Karmel okcidente, kaj al ŝiĥor-Libnat. 27 Kaj ĝi returniĝas oriente al Bet-Dagon, kaj kuntuŝiĝas al Zebulun kaj al la valo Jiftaĥ-El norde, al Bet-Emek kaj
 
-Neiel, kaj eliras al Kabul maldekstre. 28 Kaj Ebron kaj Re˛ob kaj ˘amon kaj Kana ĝis Granda Cidon. 29 Kaj la limo returniĝas al Rama
+Neiel, kaj eliras al Kabul maldekstre. 28 Kaj Ebron kaj Reĥob kaj Ĥamon kaj Kana ĝis Granda Cidon. 29 Kaj la limo returniĝas al Rama
 
-kaj al la fortikigita urbo Tiro; kaj la limo returniĝas al ˘osa, kaj finiĝas ĉe la maro, de ˘ebel ĝis A˛zib; 30 kaj Uma kaj Afek kaj Re˛ob:
+kaj al la fortikigita urbo Tiro; kaj la limo returniĝas al Ĥosa, kaj finiĝas ĉe la maro, de Ĥebel ĝis Aĥzib; 30 kaj Uma kaj Afek kaj Reĥob:
 
 dudek du urboj kaj iliaj vilaĝoj. 31 Tio estas la posedaĵo de la tribo
 
 de la Aŝeridoj, laŭ iliaj familioj, tiuj urboj kaj iliaj vilaĝoj.
 
-32 Por la Naftaliidoj eliris la sesa loto, por la Naftaliidoj, laŭ iliaj familioj. 33 Kaj ilia limo estis de ˘elef, de la kverkaro ĉe Caananim,
+32 Por la Naftaliidoj eliris la sesa loto, por la Naftaliidoj, laŭ iliaj familioj. 33 Kaj ilia limo estis de Ĥelef, de la kverkaro ĉe Caananim,
 
 Adami-Nekeb, kaj Jabneel, ĝis Lakum; kaj ĝi finiĝas ĉe Jordan. 34 Kaj
 
-la limio turniĝas okcidenten al Aznot-Tabor, kaj eliras de tie al ˘ukok, kaj kuntuŝiĝas al Zebulun sude, kaj al Aŝer ĝi kuntuŝiĝas okcidente, kaj al Jehuda ĉe Jordan oriente. 35 Kaj fortikigitaj urboj: Cidim, Cer kaj ˘amat, Rakat kaj Kineret 36 kaj Adama kaj Rama kaj
+la limio turniĝas okcidenten al Aznot-Tabor, kaj eliras de tie al Ĥukok, kaj kuntuŝiĝas al Zebulun sude, kaj al Aŝer ĝi kuntuŝiĝas okcidente, kaj al Jehuda ĉe Jordan oriente. 35 Kaj fortikigitaj urboj: Cidim, Cer kaj Ĥamat, Rakat kaj Kineret 36 kaj Adama kaj Rama kaj
 
-˘acor 37 kaj Kedeŝ kaj Edrei kaj En-˘acor 38 kaj Jiron kaj Migdal-
-
-El, ˘orem kaj Bet-Anat kaj Bet-ŝemeŝ: dek naŭ urboj kaj iliaj vilaĝoj. 39 Tio estas la posedaĵo de la tribo de la Naftaliidoj, laŭ iliaj familioj, la urboj kaj iliaj vilaĝoj.
+Ĥacor 37 kaj Kedeŝ kaj Edrei kaj En-Ĥacor 38 kaj Jiron kaj MigdalEl, Ĥorem kaj Bet-Anat kaj Bet-ŝemeŝ: dek naŭ urboj kaj iliaj vilaĝoj. 39 Tio estas la posedaĵo de la tribo de la Naftaliidoj, laŭ iliaj familioj, la urboj kaj iliaj vilaĝoj.
 
 40 Por la tribo de la Danidoj, laŭ iliaj familioj, eliris la sepa loto.
 
@@ -15429,7 +15344,7 @@ kaj enloĝiĝis en ĝi, kaj donis al Leŝem la nomon Dan, laŭ la nomo
 
 de Dan, ilia patro. 48 Tio estas la posedaĵo de la tribo de la Danidoj, laŭ iliaj familioj, tiuj urboj kaj iliaj vilaĝoj. 49 Kaj ili finis la dividadon de la lando laŭ ĝiaj limoj; kaj la Izraelidoj donis al Josuo, filo de Nun, heredan posedaĵon inter si. 50 Laŭ la ordono de la Eternulo ili
 
-donis al li la urbon, kiun li petis, Timnat-Sera˛ sur la monto de
+donis al li la urbon, kiun li petis, Timnat-Seraĥ sur la monto de
 
 Efraim; kaj li konstruis la urbon kaj loĝis en ĝi.
 
@@ -15464,11 +15379,9 @@ la morto de la granda pastro, kiu estos en tiu tempo. Tiam la mortiginto reiru, 
 
 el kiu li forkuris. 7 Kaj ili konsekris la urbon Kedeŝ en Galileo, sur
 
-la monto de Naftali, kaj ŝeęm, sur la monto de Efraim, kaj Kirjat-
+la monto de Naftali, kaj ŝeĥm, sur la monto de Efraim, kaj KirjatArba (tio estas Ĥebron), sur la monto de Jehuda. 8 Kaj transe de
 
-Arba (tio estas ˘ebron), sur la monto de Jehuda. 8 Kaj transe de
-
-Jordan, oriente de Jeri˛o, ili donis: Becer, en la dezerto, sur la ebenaĵo, de la tribo de Ruben, kaj Ramot en Gilead, de la tribo de Gad,
+Jordan, oriente de Jeriĥo, ili donis: Becer, en la dezerto, sur la ebenaĵo, de la tribo de Ruben, kaj Ramot en Gilead, de la tribo de Gad,
 
 kaj Golan en Baŝan, de la tribo de Manase. 9 Tiuj urboj estis destinitaj por ĉiuj Izraelidoj, kaj por la fremduloj, kiuj loĝas inter ili, por ke tien povu forkuri ĉiu, kiu mortigis homon per eraro, kaj por ke
 
@@ -15489,7 +15402,7 @@ kaj iliajn ĉirkaŭaĵojn.
 
 dek tri urboj. 5 Kaj al la ceteraj filoj de Kehat estis donitaj de la familioj de la tribo de Efraim kaj de la tribo de Dan kaj de la duontribo de Manase, per loto, dek urboj.
 
-6 Kaj al la filoj de Gerŝon estis donitaj de la familioj de la tribo de Isaąr kaj de la tribo de Aŝer kaj de la tribo de Naftali kaj de la duontribo de Manase en Baŝan, per loto, dek tri urboj.
+6 Kaj al la filoj de Gerŝon estis donitaj de la familioj de la tribo de Isaĥr kaj de la tribo de Aŝer kaj de la tribo de Naftali kaj de la duontribo de Manase en Baŝan, per loto, dek tri urboj.
 
 7 Al la filoj de Merari, laŭ iliaj familioj, estis donitaj de la tribo de Ruben kaj de la tribo de Gad kaj de la tribo de Zebulun dek du urboj.
 
@@ -15497,7 +15410,7 @@ dek tri urboj. 5 Kaj al la ceteraj filoj de Kehat estis donitaj de la familioj d
 
 de la tribo de la Jehudaidoj kaj de la tribo de la Simeonidoj tiujn urbojn, kies nomojn ili difinis. 10 Al la filoj de Aaron el la familioj de la Kehatidoj, el la Levidoj—ĉar ilia estis la loto unua— 11 al ili oni
 
-donis la urbon de Arba, patro de Anak (tio estas, la urbon ˘ebron),
+donis la urbon de Arba, patro de Anak (tio estas, la urbon Ĥebron),
 
 sur la monto de Jehuda, kaj ĝiajn suburbaĵojn ĉirkaŭ ĝi. 12 Kaj la
 
@@ -15506,7 +15419,7 @@ kampon de la urbo kaj ĝiajn vilaĝojn oni donis al Kaleb, filo de Jefune, kiel 
 13 Kaj al la filoj de la pastro Aaron oni donis la urbon de rifuĝo
 
 
-por mortiginto ˘ebron kaj ĝiajn ĉirkaŭaĵojn, kaj Libna kaj ĝiajn ĉirkaŭaĵojn, 14 kaj Jatir kaj ĝiajn ĉirkaŭaĵojn, kaj Eŝtemoa kaj ĝiajn ĉir-kaŭaĵojn, 15 kaj ˘olon kaj ĝiajn ĉirkaŭaĵojn, kaj Debir kaj ĝiajn ĉirkaŭaĵojn, 16 kaj Ain kaj ĝiajn ĉirkaŭaĵojn, kaj Juta kaj ĝiajn ĉirkaŭaĵojn, Bet-ŝemeŝ kaj ĝiajn ĉirkaŭaĵojn: naŭ urbojn de tiuj du triboj.
+por mortiginto Ĥebron kaj ĝiajn ĉirkaŭaĵojn, kaj Libna kaj ĝiajn ĉirkaŭaĵojn, 14 kaj Jatir kaj ĝiajn ĉirkaŭaĵojn, kaj Eŝtemoa kaj ĝiajn ĉir-kaŭaĵojn, 15 kaj Ĥolon kaj ĝiajn ĉirkaŭaĵojn, kaj Debir kaj ĝiajn ĉirkaŭaĵojn, 16 kaj Ain kaj ĝiajn ĉirkaŭaĵojn, kaj Juta kaj ĝiajn ĉirkaŭaĵojn, Bet-ŝemeŝ kaj ĝiajn ĉirkaŭaĵojn: naŭ urbojn de tiuj du triboj.
 
 17 Kaj de la tribo de Benjamen: Gibeon kaj ĝiajn ĉirkaŭaĵojn, Geba
 
@@ -15516,31 +15429,29 @@ kaj ĝiajn ĉirkaŭaĵojn, 18 Anatot kaj ĝiajn ĉirkaŭaĵojn, kaj Almon kaj
 
 20 Kaj por la familioj de la Kehatidoj, la Levidoj, la restintaj el la
 
-Kehatidoj, la urboj de ilia loto estis de la tribo de Efraim. 21 Kaj oni donis al ili la rifuĝurbon por mortiginto ŝeęm kaj ĝiajn ĉirkaŭaĵojn, sur la monto de Efraim, kaj Gezer kaj ĝiajn ĉirkaŭaĵojn, 22 kaj
+Kehatidoj, la urboj de ilia loto estis de la tribo de Efraim. 21 Kaj oni donis al ili la rifuĝurbon por mortiginto ŝeĥm kaj ĝiajn ĉirkaŭaĵojn, sur la monto de Efraim, kaj Gezer kaj ĝiajn ĉirkaŭaĵojn, 22 kaj
 
-Kibcaim kaj ĝiajn ĉirkaŭaĵojn, kaj Bet-˘oron kaj ĝiajn ĉirkaŭaĵojn:
+Kibcaim kaj ĝiajn ĉirkaŭaĵojn, kaj Bet-Ĥoron kaj ĝiajn ĉirkaŭaĵojn:
 
 kvar urbojn. 23 Kaj de la tribo de Dan: Elteke kaj ĝiajn ĉirkaŭaĵojn,
 
-Gibeton kaj ĝiajn ĉirkaŭaĵojn, 24 Ajalon kaj ĝiajn ĉirkaŭaĵojn, Gat-
+Gibeton kaj ĝiajn ĉirkaŭaĵojn, 24 Ajalon kaj ĝiajn ĉirkaŭaĵojn, GatRimon kaj ĝiajn ĉirkaŭaĵojn: kvar urbojn. 25 Kaj de la duontribo de
 
-Rimon kaj ĝiajn ĉirkaŭaĵojn: kvar urbojn. 25 Kaj de la duontribo de
-
-Manase: Taana˛ kaj ĝiajn ĉirkaŭaĵojn, kaj Gat-Rimon kaj ĝiajn ĉirkaŭaĵojn; du urbojn. 26 La nombro de ĉiuj urboj kun iliaj ĉirkaŭaĵoj
+Manase: Taanaĥ kaj ĝiajn ĉirkaŭaĵojn, kaj Gat-Rimon kaj ĝiajn ĉirkaŭaĵojn; du urbojn. 26 La nombro de ĉiuj urboj kun iliaj ĉirkaŭaĵoj
 
 por la familioj de la restintaj Kehatidoj estis dek.
 
 27 Kaj al la Gerŝonidoj, el la familioj de la Levidoj, oni donis de
 
-la duontribo de Manase la rifuĝurbon por mortiginto Golan en Baŝan kaj ĝiajn ĉirkaŭaĵojn, kaj Beeŝtera kaj ĝiajn ĉirkaŭaĵojn: du urbojn. 28 Kaj de la tribo de Isaąr: Kiŝjon kaj ĝiajn ĉirkaŭaĵojn, Dabrat kaj ĝiajn ĉirkaŭaĵojn, 29 Jarmut kaj ĝiajn ĉirkaŭaĵojn, En-Ganim
+la duontribo de Manase la rifuĝurbon por mortiginto Golan en Baŝan kaj ĝiajn ĉirkaŭaĵojn, kaj Beeŝtera kaj ĝiajn ĉirkaŭaĵojn: du urbojn. 28 Kaj de la tribo de Isaĥr: Kiŝjon kaj ĝiajn ĉirkaŭaĵojn, Dabrat kaj ĝiajn ĉirkaŭaĵojn, 29 Jarmut kaj ĝiajn ĉirkaŭaĵojn, En-Ganim
 
 kaj ĝiajn ĉirkaŭaĵojn: kvar urbojn. 30 Kaj de la tribo de Aŝer: Miŝal
 
-kaj ĝiajn ĉirkaŭaĵojn, Abdon kaj ĝiajn ĉirkaŭaĵojn, 31 ˘elkat kaj ĝiajn ĉirkaŭaĵojn, kaj Re˛ob kaj ĝiajn ĉirkaŭaĵojn: kvar urbojn. 32 Kaj de
+kaj ĝiajn ĉirkaŭaĵojn, Abdon kaj ĝiajn ĉirkaŭaĵojn, 31 Ĥelkat kaj ĝiajn ĉirkaŭaĵojn, kaj Reĥob kaj ĝiajn ĉirkaŭaĵojn: kvar urbojn. 32 Kaj de
 
 la tribo de Naftali la rifuĝurbon por mortiginto Kedeŝ en Galileo kaj
 
-ĝiajn ĉirkaŭaĵojn, kaj ˘amot-Dor kaj ĝiajn ĉirkaŭaĵojn, kaj Kartan
+ĝiajn ĉirkaŭaĵojn, kaj Ĥamot-Dor kaj ĝiajn ĉirkaŭaĵojn, kaj Kartan
 
 
 kaj ĝiajn ĉirkaŭaĵojn: tri urbojn. 33 La nombro de ĉiuj urboj de la
@@ -15559,7 +15470,7 @@ de la tribo de Zebulun: Jokneam kaj ĝiajn ĉirkaŭaĵojn, Karta kaj
 
 tribo de Gad: la rifuĝurbon por mortiginto Ramot en Gilead kaj
 
-ĝiajn ĉirkaŭaĵojn, kaj Maąnaim kaj ĝiajn ĉirkaŭaĵojn, 39 ˘eŝbon kaj
+ĝiajn ĉirkaŭaĵojn, kaj Maĥnaim kaj ĝiajn ĉirkaŭaĵojn, 39 Ĥeŝbon kaj
 
 ĝiajn ĉirkaŭaĵojn, Jazer kaj ĝiajn ĉirkaŭaĵojn: kune kvar urbojn. 40 La nombro de ĉiuj urboj, kiujn lote ricevis la Merariidoj, laŭ iliaj familioj, la restintaj el la familioj de la Levidoj, estis dek du.
 
@@ -15606,7 +15517,7 @@ aŭdis, tiam la tuta komunumo de la Izraelidoj kolektiĝis en ŝilo, por
 iri kontraŭ ilin milite.
 
 
-13 Kaj la Izraelidoj sendis al la Rubenidoj kaj la Gadidoj kaj la duontribo de Manase en la landon Gilead Pineąson, filon de la pastro Eleazar, 14 kaj kun li dek ĉefojn, po unu ĉefo el tribo, el ĉiuj triboj de Izrael; kaj ĉiu el ili estis estro de patrodomo inter la miloj de Izrael. 15 Kaj ili venis al la Rubenidoj kaj la Gadidoj kaj la duontribo de Manase en la landon Gilead, kaj ekparolis al ili, dirante: 16 Tiel diras la tuta komunumo de la Eternulo: Kio estas ĉi tiu krimo, kiun
+13 Kaj la Izraelidoj sendis al la Rubenidoj kaj la Gadidoj kaj la duontribo de Manase en la landon Gilead Pineĥson, filon de la pastro Eleazar, 14 kaj kun li dek ĉefojn, po unu ĉefo el tribo, el ĉiuj triboj de Izrael; kaj ĉiu el ili estis estro de patrodomo inter la miloj de Izrael. 15 Kaj ili venis al la Rubenidoj kaj la Gadidoj kaj la duontribo de Manase en la landon Gilead, kaj ekparolis al ili, dirante: 16 Tiel diras la tuta komunumo de la Eternulo: Kio estas ĉi tiu krimo, kiun
 
 vi faris kontraŭ la Dio de Izrael, forturniĝinte hodiaŭ de la Eternulo, konstruinte al vi altaron kaj ribelante hodiaŭ kontraŭ la Eternulo?
 
@@ -15622,9 +15533,7 @@ transiru en la landon de la posedaĵo de la Eternulo, en kiu staras la
 
 loĝejo de la Eternulo, kaj prenu posedaĵon inter ni; sed kontraŭ la
 
-Eternulo ne ribelu, kaj kontraŭ ni ne ribelu, konstruante al vi altaron krom la altaro de la Eternulo, nia Dio. 20 Jen, Aąn, filo de Zera˛, faris krimon koncerne la anatemitaĵon, kaj la kolero estis kontraŭ la tuta komunumo de Izrael, kaj ne li sola mortis pro sia kri-
-
-mo.
+Eternulo ne ribelu, kaj kontraŭ ni ne ribelu, konstruante al vi altaron krom la altaro de la Eternulo, nia Dio. 20 Jen, Aĥn, filo de Zeraĥ, faris krimon koncerne la anatemitaĵon, kaj la kolero estis kontraŭ la tuta komunumo de Izrael, kaj ne li sola mortis pro sia krimo.
 
 21 Kaj respondis la Rubenidoj kaj la Gadidoj kaj la duontribo de
 
@@ -15649,9 +15558,9 @@ Malproksima de ni estas la deziro ribeli kontraŭ la Eternulo kaj defali hodiaŭ
 
 estas antaŭ Lia tabernaklo.
 
-30 Kaj la pastro Pineąs, kaj la ĉefoj de la komunumo, kaj la milestroj de Izrael, kiuj estis kun li, aŭdis la vortojn, kiujn diris la Rubenidoj kaj la Gadidoj kaj la Manaseidoj, kaj tio plaĉis al ili. 31 Kaj la pastro Pinaąs, filo de Eleazar, diris al la Rubenidoj kaj la Gadidoj kaj la Manaseidoj: Nun ni scias, ke la Eternulo estas inter ni, ĉar vi ne faris kontraŭ la Eternulo tiun krimon; vi savis la Izraelidojn
+30 Kaj la pastro Pineĥs, kaj la ĉefoj de la komunumo, kaj la milestroj de Izrael, kiuj estis kun li, aŭdis la vortojn, kiujn diris la Rubenidoj kaj la Gadidoj kaj la Manaseidoj, kaj tio plaĉis al ili. 31 Kaj la pastro Pinaĥs, filo de Eleazar, diris al la Rubenidoj kaj la Gadidoj kaj la Manaseidoj: Nun ni scias, ke la Eternulo estas inter ni, ĉar vi ne faris kontraŭ la Eternulo tiun krimon; vi savis la Izraelidojn
 
-kontraŭ la mano de la Eternulo. 32 Kaj la pastro Pineąs, filo de
+kontraŭ la mano de la Eternulo. 32 Kaj la pastro Pineĥs, filo de
 
 Eleazar, kaj la ĉefoj reiris de la Rubenidoj kaj la Gadidoj el la lando Gilead en la landon Kanaanan, al la Izraelidoj, kaj alportis al ili
 
@@ -15703,11 +15612,11 @@ al vi, tiel la Eternulo venigos sur vin ĉion malbonan, ĝis Li ekstermos vin de
 
 ĉapitro
 
-1 Kaj Josuo kunvenigis ĉiujn tribojn de Izrael en ŝeęmon, kaj alvokis la plejaĝulojn de Izrael kaj iliajn ĉefojn kaj juĝistojn kaj observistojn; kaj ili stariĝis antaŭ Dio. 2 Kaj Josuo diris al la tuta popolo: Tiel diris la Eternulo, Dio de Izrael: Transe de la Rivero loĝis viaj
+1 Kaj Josuo kunvenigis ĉiujn tribojn de Izrael en ŝeĥmon, kaj alvokis la plejaĝulojn de Izrael kaj iliajn ĉefojn kaj juĝistojn kaj observistojn; kaj ili stariĝis antaŭ Dio. 2 Kaj Josuo diris al la tuta popolo: Tiel diris la Eternulo, Dio de Izrael: Transe de la Rivero loĝis viaj
 
-patroj en la tempo antikva, Tera˛, patro de Abraham kaj patro de
+patroj en la tempo antikva, Teraĥ, patro de Abraham kaj patro de
 
-Na˛or; kaj ili servis al aliaj dioj. 3 Sed Mi prenis vian patron Abraham de trans la Rivero kaj kondukis lin tra la tuta lando Kanaana,
+Naĥor; kaj ili servis al aliaj dioj. 3 Sed Mi prenis vian patron Abraham de trans la Rivero kaj kondukis lin tra la tuta lando Kanaana,
 
 kaj Mi multigis lian idaron, kaj Mi donis al li Isaakon. 4 Kaj Mi donis al Isaak Jakobon kaj Esavon; kaj Mi donis al Esav la monton Seir,
 
@@ -15722,7 +15631,7 @@ vi ekposedis ilian landon, kaj Mi ekstermis ilin antaŭ vi. 9 Kaj leviĝis Balak
 
 sendis kaj alvokis Bileamon, filon de Beor, por malbeni vin. 10 Sed
 
-Mi ne volis aŭskulti Bileamon; kaj li benis vin, kaj Mi savis vin el liaj manoj. 11 Kaj vi transiris Jordanon kaj venis al Jeri˛o; kaj militis kontraŭ vi la loĝantoj de Jeri˛o, la Amoridoj kaj la Perizidoj kaj la Kanaanidoj kaj la ˘etidoj kaj la Girgaŝidoj, la ˘ividoj kaj la Jebusidoj; sed Mi transdonis ilin en viajn manojn. 12 Kaj Mi sendis antaŭ vi
+Mi ne volis aŭskulti Bileamon; kaj li benis vin, kaj Mi savis vin el liaj manoj. 11 Kaj vi transiris Jordanon kaj venis al Jeriĥo; kaj militis kontraŭ vi la loĝantoj de Jeriĥo, la Amoridoj kaj la Perizidoj kaj la Kanaanidoj kaj la Ĥetidoj kaj la Girgaŝidoj, la Ĥividoj kaj la Jebusidoj; sed Mi transdonis ilin en viajn manojn. 12 Kaj Mi sendis antaŭ vi
 
 krabrojn, kaj ili forpelis de vi la du reĝojn de la Amoridoj; ne per via glavo, kaj ne per via pafarko. 13 Kaj Mi donis al vi landon, pri kiu vi ne laboris, kaj urbojn, kiujn vi ne konstruis, kaj vi loĝas en ili; de
 
@@ -15752,7 +15661,7 @@ inter vi, kaj turnu vian koron al la Eternulo, Dio de Izrael. 24 Kaj la popolo d
 
 voĉon ni obeos. 25 Kaj Josuo faris interligon kun la popolo en tiu
 
-tago, kaj donis al ĝi leĝojn kaj regulojn en ŝeęm.
+tago, kaj donis al ĝi leĝojn kaj regulojn en ŝeĥm.
 
 26 Kaj Josuo skribis tiujn vortojn en la libron de instruo de Dio,
 
@@ -15766,13 +15675,13 @@ estis apud la sanktejo de la Eternulo. 27 Kaj Josuo diris al la tuta popolo: Jen
 
 Eternulo, havante la aĝon de cent dek jaroj. 30 Kaj oni enterigis lin
 
-inter la limoj de lia posedaĵo en Timnat-Sera˛, kiu estas sur la monto de Efraim, norde de la monto Gaaŝ. 31 Kaj Izrael servis al la Eternulo dum la tuta vivo de Josuo, kaj dum la tuta vivo de la plejaĝuloj,
+inter la limoj de lia posedaĵo en Timnat-Seraĥ, kiu estas sur la monto de Efraim, norde de la monto Gaaŝ. 31 Kaj Izrael servis al la Eternulo dum la tuta vivo de Josuo, kaj dum la tuta vivo de la plejaĝuloj,
 
-kiuj vivis longe post Josuo, kaj kiuj sciis ĉiujn farojn de la Eternulo, kiujn Li faris al Izrael. 32 Kaj la ostojn de Jozef, kiujn la Izraelidoj kunportis el Egiptujo, oni enterigis en ŝeęm, sur la kampoparto, kiun Jakob aĉetis de la filoj de ˘amor, patro de ŝeęm, pro
+kiuj vivis longe post Josuo, kaj kiuj sciis ĉiujn farojn de la Eternulo, kiujn Li faris al Izrael. 32 Kaj la ostojn de Jozef, kiujn la Izraelidoj kunportis el Egiptujo, oni enterigis en ŝeĥm, sur la kampoparto, kiun Jakob aĉetis de la filoj de Ĥamor, patro de ŝeĥm, pro
 
 cent kesitoj, kaj kiu fariĝis posedaĵo de la filoj de Jozef. 33 Kaj Eleazar, filo de Aaron, mortis; kaj oni enterigis lin sur la monteto de
 
-Pineąs, lia filo, la monteto, kiu estis donita al li sur la monto de
+Pineĥs, lia filo, la monteto, kiu estis donita al li sur la monto de
 
 Efraim.
 

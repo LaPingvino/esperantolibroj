@@ -63,9 +63,7 @@ emeritiĝo li fariĝis vizitanta Fratulo en la Universitato de
 
 Tasmanio, kiu faris lin Honora Doktoro pri Juro, kaj Administranto de Aŭstralia Instituto pri Internaciaj Aferoj.
 
-D-ro Harry estas Eksprezidanto de Aŭstralia Esperanto-
-
-Asocio kaj membro de la Honora Patrona Komitato de UEA.
+D-ro Harry estas Eksprezidanto de Aŭstralia EsperantoAsocio kaj membro de la Honora Patrona Komitato de UEA.
 
 Aliaj libroj liaj en Esperanto inkluzivas *Aventuroj en Esper-*
 
@@ -281,12 +279,8 @@ al kampara hejmo, kie oni bonvenigis ilin kiel heroojn. Kiam ili estis forironta
 
 retroiris, embarasite, la alia Soldato riproĉis sian amikon: “Tio estis iom
 
-kruda. Vi certe blagas”. “Vi pravas” respondis la unua, “fakte ŝi estas ter-
-
+kruda. Vi certe blagas”. “Vi pravas” respondis la unua, “fakte ŝi estas terura, sed kiam oni estas ambasadoro por sia lando, oni nepre devas esti
 1 Oni nomis Aŭstraliajn soldatojn “fosistoj” ĉar en Belgio ili devis konstante fosi por ripari tranĉeojn.
-
-
-ura, sed kiam oni estas ambasadoro por sia lando, oni nepre devas esti
 
 ĝentila”.
 
@@ -349,9 +343,7 @@ mi estis en Munkeno, mi vizitis la Urbestron kaj inspektis la lokojn kie
 
 okazos la Olimpiko la sekvan jaron. La Urbestro, D-ro Vogel, kiu jam
 
-vizitis Aŭstralion por ĉeesti vinfeston en la Valo Barossa, en Sud-
-
-Aŭstralio, estis optimisma rilate la preparojn por la Ludoj. “La ĉefa stadio
+vizitis Aŭstralion por ĉeesti vinfeston en la Valo Barossa, en SudAŭstralio, estis optimisma rilate la preparojn por la Ludoj. “La ĉefa stadio
 
 tamen estos preta por la inaŭgura ceremonio,” li diris. “La jaro 1972 estos
 
@@ -560,9 +552,7 @@ Princo Albert. Kiam li revenis hejmen Johano ŝajne havis zorgojn: “Estis
 
 ulo ĉirkaŭglitanta sur la glitejo, kaj mi renversis lin. La Princo kaj la Princino ridegis. Ili diris ke li estas ilia sekurec-gardisto. Mi esperas, paĉjo, ke mi ne ruinigis vian karieron”!
 
-En Ĝenevo mi konatiĝis kun kelkaj eminentuloj de la Esperanto-
-
-Movado, ekzemple Hans Jakob, la administranto de la fonduso Hodler kaj
+En Ĝenevo mi konatiĝis kun kelkaj eminentuloj de la EsperantoMovado, ekzemple Hans Jakob, la administranto de la fonduso Hodler kaj
 
 de la biblioteko nun en Roterdamo. Unu vesperon mia edzino kaj mi tagmanĝis kun Harold Macmillan, la Brita Ministro pri Eksterlandaj Aferoj,
 
@@ -996,9 +986,7 @@ esti provizore lia privata sekretario. Evatt estis tre postulema persono. Li
 
 nepre devis havi pli bonan ĉambron kaj pli bonajn komunikilojn kun la
 
-ĉefministro ol rivala ministro “Ponardisto” Joĉjo Beasley el Nova Sud-
-
-Kimrio. Ankaŭ li deziris instrui al la Departemento ĝian subecan rolon.
+ĉefministro ol rivala ministro “Ponardisto” Joĉjo Beasley el Nova SudKimrio. Ankaŭ li deziris instrui al la Departemento ĝian subecan rolon.
 
 Por tio li instrukciis al mi akiri el la Departemento kopion de ĉiu telegramo, “en” kaj “el”, el la pasinta jaro. Kiam mi transigis tiun ukazon al
 
@@ -1107,9 +1095,7 @@ de nova grupo da lernantoj—bluan kanguruon!
 
 La alia ĉefa tasko de Glasgow estis pritrakti la politikajn aspektojn de
 
-la Reciproka Helpoprogramo, la Kanada ekvivalento de la Usona Prunto-
-
-Luo. Dum la milito Kanado provizis multe da militmaterialo al la kontraŭfaŝistaj alianculoj. La Kanadanoj konstruis du ŝipojn por porti varojn
+la Reciproka Helpoprogramo, la Kanada ekvivalento de la Usona PruntoLuo. Dum la milito Kanado provizis multe da militmaterialo al la kontraŭfaŝistaj alianculoj. La Kanadanoj konstruis du ŝipojn por porti varojn
 
 al Aŭstralio, kiel parton de la tielnomita “Ŝiplineo de la Parkoj”, ĉar la
 
@@ -1429,9 +1415,7 @@ lando, kaj ankaŭ montru la ampleksan fonon de la projekto. Li instrukciis
 
 ke Aŭstralio koncentru sin je vere signifaj programoj por la ekonomia
 
-evoluo kaj ne frivole elspezetu monon per multaj, politike motivitaj, malgrandaj donacoj. En li partoprenis en kunveno de la Konsulta Komitato de la Plano de Kolombo (Helpo por Sud- kaj Sudorient-
-
-Azio) en la Domo Lancaster en Londono. Li apenaŭ eniris la konstruaĵon
+evoluo kaj ne frivole elspezetu monon per multaj, politike motivitaj, malgrandaj donacoj. En li partoprenis en kunveno de la Konsulta Komitato de la Plano de Kolombo (Helpo por Sud- kaj SudorientAzio) en la Domo Lancaster en Londono. Li apenaŭ eniris la konstruaĵon
 
 kiam lian atenton kaptis Fraŭlino Tashi Dorji, la ĉarma reprezentanto de
 
@@ -2569,9 +2553,7 @@ Angloj kaj Nordamerikanoj kelkfoje rigardas la Aŭstralian kiel formon de la Lon
 
 ĉefa trajto de “Strine” (la Aŭstraliana dialekto).
 
-Kolonelo W.R. Hodgson, kiam li estis Aŭstralia reprezentanto en Nov-
-
-Jorko, penis kontakti Kanadajn amikojn nomatajn “Beamish”. La telefonfraŭlino ne povis kompreni lian Aŭstralian prononcon. Li ripetis la
+Kolonelo W.R. Hodgson, kiam li estis Aŭstralia reprezentanto en NovJorko, penis kontakti Kanadajn amikojn nomatajn “Beamish”. La telefonfraŭlino ne povis kompreni lian Aŭstralian prononcon. Li ripetis la
 
 nomon—Beamish, kaj literumis BI I AJ EM AJ ES EĈ. La fraŭlino ripetis
 
@@ -2979,17 +2961,13 @@ laboro de kirurgo”, diris la kuracisto.
 
 “Ha”, diris la diplomato, “sed el kie venis la ĥaoso?”.
 
-Shirley Temple Black (la nomo signifas “Nigra”), mondfama kiel filmostelo en sia infanaĝo, kandidatis por la Respublika Partio en San-
-
-Mateo, distrikto proksima al San-Francisko. Ŝin venkis veterana
+Shirley Temple Black (la nomo signifas “Nigra”), mondfama kiel filmostelo en sia infanaĝo, kandidatis por la Respublika Partio en SanMateo, distrikto proksima al San-Francisko. Ŝin venkis veterana
 
 Demokrato, kio estigis la ĵurnaltitolon: “Bona ŝipo sukeraĵo alfundigita de
 
 Usona Marsoldataro”. Shirley, post deĵoro kiel ambasadoro, fariĝis ĉefo de
 
-la Ceremoniarsekcio de la Departemento pri Eksterlandaj Aferoj (Ŝtat-
-
-Departemento). La diplomatoj bone kondutadis pro timo de “nigra” alrigardo.
+la Ceremoniarsekcio de la Departemento pri Eksterlandaj Aferoj (ŜtatDepartemento). La diplomatoj bone kondutadis pro timo de “nigra” alrigardo.
 
 La iama ĉefministro de Kanado Mike Pearson estis unu el la pioniraj
 
@@ -3096,9 +3074,7 @@ Kelkaj diplomatoj komprenas la Anglan pli bone ol ili agnoskas.
 
 Huang Hua, la Ĉina ambasadoro ĉe Unuiĝintaj Nacioj, estis revokita al
 
-Pekino por fariĝi Ministro pri Eksterlandaj Aferoj. Antaŭ ol foriri el Nov-
-
-Jorko, li telefonis al Ambasadoro Scranton, la Usona reprezentanto, por
+Pekino por fariĝi Ministro pri Eksterlandaj Aferoj. Antaŭ ol foriri el NovJorko, li telefonis al Ambasadoro Scranton, la Usona reprezentanto, por
 
 diri “Ĝis revido”. Li petis pardonon pro la interrompo dum la Dankotaga
 

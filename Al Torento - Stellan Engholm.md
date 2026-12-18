@@ -1197,7 +1197,7 @@ En la komenco de la vintro li fine sendis al ŝi mallongan leteron. Post kelkaj 
 
 Neniu estis hejme, kaj la malvasta ĉambreto ŝajnis al li kiel oazo de silento kaj trankvilo en la senĉesa bruado de la urbo.
 
-Ekstere e˛is la voĉoj de maristoj, havenlaboristoj kaj aliaj for-tuloj, kaj tiam kaj tiam akra sono de frakasitaj boteloj tranĉis la aeron. Sed tamen estis relative trankvile.
+Ekstere eĥis la voĉoj de maristoj, havenlaboristoj kaj aliaj for-tuloj, kaj tiam kaj tiam akra sono de frakasitaj boteloj tranĉis la aeron. Sed tamen estis relative trankvile.
 
 Li bruligis sian pipon, eksidis apud la fenestro kaj malfermis la koverton. Li ekridetis preskaŭ petole kaj diris al si mem: “Nun mi imagu, ke ni sidas ĉe la Martira fonto, kaj ke vi parolas al mi pri viaj zorgoj kaj doloroj. ” Kaj li komencis legi:
 
@@ -1301,7 +1301,7 @@ VI.
 
 Li iradas sur la stratoj de la granda urbo, rigardas kaj meditas.
 
-Estas vespero, la mateno de la granda urbo. La malforta lumo de la subiranta suno jam forpaliĝis sur la senfinaj dezer-toj de tegmenta lado. Krepuskiĝas. Kaj subite ekbrilas en la krepusketo la milmil artefaritaj sunoj de tiu ĉi artefarita mondo. La urbo vekiĝas. La vivo plivigliĝas, okuloj ekbrilas en la lumo de nova tago de ĝojo kaj amuzo. La milvoĉa ˛oro de susurantaj kaj trumpetantaj aŭtoj kantadas sian himnon al la vekiĝo de nova tago en tiu mondo, kiun la homa penso kreis laŭ sia deziro.
+Estas vespero, la mateno de la granda urbo. La malforta lumo de la subiranta suno jam forpaliĝis sur la senfinaj dezer-toj de tegmenta lado. Krepuskiĝas. Kaj subite ekbrilas en la krepusketo la milmil artefaritaj sunoj de tiu ĉi artefarita mondo. La urbo vekiĝas. La vivo plivigliĝas, okuloj ekbrilas en la lumo de nova tago de ĝojo kaj amuzo. La milvoĉa ĥoro de susurantaj kaj trumpetantaj aŭtoj kantadas sian himnon al la vekiĝo de nova tago en tiu mondo, kiun la homa penso kreis laŭ sia deziro.
 
 Tiel li pensas.
 

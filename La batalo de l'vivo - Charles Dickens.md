@@ -130,7 +130,7 @@ filino, ŝia kvieta karaktero, kiu tamen estis ligita kun tiom da konstanteco ka
 
 Al la doktoro neniam venis en la kapon demandi, ĉu liaj
 
-infanoj iel penas fari el ĝi aferon seriozan. Sed por tio ĉi li estis filozofo. Estante de naturo homo kun mola kaj varma koro, li per okazo venis al tiu ordinara ŝtono de la saĝuloj (multe pli facile trovebla ol tiu, kiun sercas la alęmiistoj), kiu ofte fariĝas falilo por bonkoraj homoj kaj havas la malagra-blan econ, ke ĝi turnas oron en malpuran fandaĵon kaj ĉiun multekostan objekton en ion tute senutilan.
+infanoj iel penas fari el ĝi aferon seriozan. Sed por tio ĉi li estis filozofo. Estante de naturo homo kun mola kaj varma koro, li per okazo venis al tiu ordinara ŝtono de la saĝuloj (multe pli facile trovebla ol tiu, kiun sercas la alĥmiistoj), kiu ofte fariĝas falilo por bonkoraj homoj kaj havas la malagra-blan econ, ke ĝi turnas oron en malpuran fandaĵon kaj ĉiun multekostan objekton en ion tute senutilan.
 
 ”Britain!” ekkriis la doktoro. ”Britain! Kie vi estas?”
 
@@ -437,7 +437,7 @@ Juĝante laŭ la eksteraĵo, estis tre kredeble, ke la kaleŝo pre-terveturos an
 
 Mi ne volas rakonti, kiel lin turmentis la timo, ofte renkontata ĉe homoj de lia stato, kiuj ne kutimis uzi la plumon — la timo, ke li ne povas subskribi per sia nomo dokumenton,
 
-skribitan ne de li mem, sen elmeti sin al ia ankoraŭ ne konata danĝero aŭ devontigi sin sen scio al pagado de grandegaj sumoj; mi ne rakontos, kiel li alproksimiĝis al la dokumentoj nur kun protestoj kaj devigita de la doktoro kaj insiste volis ilin antaŭe trarigardi antaŭ ol li subskribis (la artifika karaktero de la skribaĵo, ne parolante jam pri la juristaj esprimoj, estis por li kiel io ˛ina) kaj turni la folion, por vidi, ĉu sur la dua paĝo ne estas skribita io danĝera; kaj kiel post la subskribo de sia nomo li fariĝis tute malfeliĉa, kiel iu, kiu fordonis sian havon kaj siajn rajtojn. Mi ne povas ankaŭ rakonti detale, kiel la blua paperujo, kiu konservis lian subskribon, havis por li poste misteran altiran forton, tiel ke li ne povis ĝin forlasi.
+skribitan ne de li mem, sen elmeti sin al ia ankoraŭ ne konata danĝero aŭ devontigi sin sen scio al pagado de grandegaj sumoj; mi ne rakontos, kiel li alproksimiĝis al la dokumentoj nur kun protestoj kaj devigita de la doktoro kaj insiste volis ilin antaŭe trarigardi antaŭ ol li subskribis (la artifika karaktero de la skribaĵo, ne parolante jam pri la juristaj esprimoj, estis por li kiel io ĥina) kaj turni la folion, por vidi, ĉu sur la dua paĝo ne estas skribita io danĝera; kaj kiel post la subskribo de sia nomo li fariĝis tute malfeliĉa, kiel iu, kiu fordonis sian havon kaj siajn rajtojn. Mi ne povas ankaŭ rakonti detale, kiel la blua paperujo, kiu konservis lian subskribon, havis por li poste misteran altiran forton, tiel ke li ne povis ĝin forlasi.
 
 Mi ne rakontos ankaŭ, kiel Clemency Newcome, tute ekster
 
@@ -535,7 +535,7 @@ kuntiradus la brovojn en serioza meditado super komplikitaj punktoj de leĝoj. L
 
 Snitchey kaj Craggs ambaŭ estis edzigitaj. Snitchey kaj
 
-Craggs estis la plej bonaj amikoj en la mondo kaj havis reciproke efektivan konfidon; sed, kiel ofte okazas en la vivo, sinjorino Snitchey el principo rigardadis sinjoron Craggs kun okuloj suspektemaj, kaj tion ĉi saman rilate la sinjoron Snitchey faradis sinjorino Craggs. ”Kun via Snitchey,” iafoje diradis la laste dirita sinjorino al sinjoro Craggs, ”mi tute ne scias, kion vi volas kun via Snitchey. Vi fidas tro multe vian Snitchey, mi diras, kaj mi nur volus, ke vi neniam en alia maniero konvinkiĝu je tio ĉi.” Reciproke sinjorino Snitchey ripetadis al sia edzo, ke se li iam de iu estos kondukita sur malĝustan vojon, ĝi estos per tiu ĉi homo, kaj ke se iu havas malvereman okulon, ĝi estas Craggs. Malgraŭ tio ĉi ili tamen entute estis tre bonaj amikoj; kaj inter sinjorino Snitchey kaj sinjorino Craggs estis malvasta ligo defenda kaj ataka kontraŭ la oficejo, kiu en iliaj okuloj estis ĉambro de suspektaĵoj kaj komuna malamiko plena je danĝeraj kaj misteraj ma˛inacioj.
+Craggs estis la plej bonaj amikoj en la mondo kaj havis reciproke efektivan konfidon; sed, kiel ofte okazas en la vivo, sinjorino Snitchey el principo rigardadis sinjoron Craggs kun okuloj suspektemaj, kaj tion ĉi saman rilate la sinjoron Snitchey faradis sinjorino Craggs. ”Kun via Snitchey,” iafoje diradis la laste dirita sinjorino al sinjoro Craggs, ”mi tute ne scias, kion vi volas kun via Snitchey. Vi fidas tro multe vian Snitchey, mi diras, kaj mi nur volus, ke vi neniam en alia maniero konvinkiĝu je tio ĉi.” Reciproke sinjorino Snitchey ripetadis al sia edzo, ke se li iam de iu estos kondukita sur malĝustan vojon, ĝi estos per tiu ĉi homo, kaj ke se iu havas malvereman okulon, ĝi estas Craggs. Malgraŭ tio ĉi ili tamen entute estis tre bonaj amikoj; kaj inter sinjorino Snitchey kaj sinjorino Craggs estis malvasta ligo defenda kaj ataka kontraŭ la oficejo, kiu en iliaj okuloj estis ĉambro de suspektaĵoj kaj komuna malamiko plena je danĝeraj kaj misteraj maĥinacioj.
 
 Kaj tamen de tiu ĉi oficejo Snitchey kaj Craggs ricevadis sian mielon. Tie ĉi ili staradis iafoje en belaj vesperoj apud la fenestro de sia ĉambro de interparoloj, kiu eliradis sur la malnovan kampon de batalo, kaj miradis (sed ordinare nur kiam la ĵurintaj juĝantoj sidadis, la amasaj okupoj faradis ilin sen-timentalaj) la malsaĝecon de la homoj, kiuj ne povas ĉiam vivi inter si en paco kaj sian disputon trankvile fini en juĝejo. Tie ĉi tagoj, semajnoj, monatoj kaj jaroj pasadis super ili, kaj sole ilia juĝa kalendaro, la iom post iom pli malgrandiĝanta nombro de la kupraj najloj en la ledaj seĝoj kaj la kreskanta amaso de la paperoj sur la tablo atestadis tion ĉi. Tie ĉi preskaŭ tri jaroj pasintaj de la tago de l’matenmanĝo en la ĝardeno, mal-multigis la najlojn kaj multigis la amasojn da papero, kiam ili en unu vespero sidis kune en negoca interparolado.
 
@@ -1579,7 +1579,7 @@ duan manon kaj balancante la kapon rerigardis en la pasintajn jarojn, kiel oni r
 
 ”Kaj tiel,” helpis la fremdulo …
 
-”Kaj tiel,” diris Clemency, meąnike ripetante liajn vortojn kaj ne ŝanĝante sian pozicion kaj manieron de parolado. ”Tiel ili fine fariĝis edzo kaj edzino. Ili estis edzigitaj en la tago de ŝia naskiĝo — la tago morgaŭ revenos — tre trankvile, sed kontente kaj feliĉe. Sinjoro Alfred diris unu vesperon, kiam ili promenadis en la frukta ĝardeno: ’Grace, ĉu fari nian edziĝon en la tago de naskiĝo de Marion?’ Kaj tiel fariĝis.”
+”Kaj tiel,” diris Clemency, meĥnike ripetante liajn vortojn kaj ne ŝanĝante sian pozicion kaj manieron de parolado. ”Tiel ili fine fariĝis edzo kaj edzino. Ili estis edzigitaj en la tago de ŝia naskiĝo — la tago morgaŭ revenos — tre trankvile, sed kontente kaj feliĉe. Sinjoro Alfred diris unu vesperon, kiam ili promenadis en la frukta ĝardeno: ’Grace, ĉu fari nian edziĝon en la tago de naskiĝo de Marion?’ Kaj tiel fariĝis.”
 
 
 ”Kaj ili vivas feliĉe unu kun la alia?” demandis la fremdu-lo.

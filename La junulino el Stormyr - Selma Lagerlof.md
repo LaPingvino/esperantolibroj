@@ -159,7 +159,7 @@ Neniu kredu, ke la junulino mem, kiu ĵus travivis tiel penigan momenton tie ĉe
 
 Kiam ŝi fine elvenis, la ĉareto de Gudmund Erlandsson staris ĉevaligita antaŭ la ŝtuparo. Gudmund sidis en la ĉareto kun la bridoj en la manoj kaj li ŝajnis atendi iun. Tuj kiam li vidis ŝin inter la homoj amase elirantaj el la kunsidejo, li kriis al ŝi: ”Venu ĉi tien, Helga! Vi povas veturi kun mi, ĉar ni havas la saman vojon.”
 
-Kvankam ŝi aŭdis sian nomon, ŝi ne povis kredi, ke oni vo-kas ŝin. Ne estas eble, ke Gudmund Erlandsson volas ŝin veturigi. Li estis la plej bela viro de la tuta paro˛o. Juna kaj bela, de bona familio kaj la favorato de ĉiuj homoj. Fakte ŝi ne povis kredi, ke li volus interrilati kun ŝi.
+Kvankam ŝi aŭdis sian nomon, ŝi ne povis kredi, ke oni vo-kas ŝin. Ne estas eble, ke Gudmund Erlandsson volas ŝin veturigi. Li estis la plej bela viro de la tuta paroĥo. Juna kaj bela, de bona familio kaj la favorato de ĉiuj homoj. Fakte ŝi ne povis kredi, ke li volus interrilati kun ŝi.
 
 
 Kun kaptuko tute ŝovita antaŭen super la frunto ŝi preter-rapidis lin kaj nek rigardis supren, nek respondis. ”ĉu vi ne aŭdas, Helga, ke vi povas veturi kun mi?” Gudmund diris kaj estis en lia voĉo vere afabla esprimo. Sed ŝi povis neniel enigi en sian kapon, ke Gudmund bonvolas al ŝi. ŝi kredis, ke li volos iamaniere moki ŝin, kaj ŝi nur atendis, ke tiuj, kiuj troviĝas apude, komencos rideti kaj ridegi. ŝi rigardis lin timeme kaj indigne, kaj preskaŭ duonkuris de la kunsidejo por ne aŭdi la komencotan ridegon.
@@ -189,7 +189,7 @@ Por la unua fojo Gudmund ĉeestis kunsidon, ŝajnis al li, ke li aŭdas kaj eksc
 
 Tiun saman tagon, malfrue vespere, Gudmund alvenis al
 
-Stormyr. Stormyr estis farmeto sur deklivo de arbara altaĵo, kiu ĉirkaŭis la paro˛on. La tien kondukanta vojo estis ĉeva-le veturebla nur vintre, kiam neĝo ĉion kovris, kaj Gudmund estis devigata tien piediri. Estis malfacile malgraŭ tio antaŭeniri. Li preskaŭ rompis la krurojn pro ŝtonoj kaj trunkoj, kaj estis necese transvadi riveretojn, kiuj transfluis la vojon en multaj lokoj. Se ne estus klarega lunbrilo, li ne trovus la vojon al la farmeto, kaj li pripensis la penigan vojon, kiun Helga devis iri tiun saman tagon.
+Stormyr. Stormyr estis farmeto sur deklivo de arbara altaĵo, kiu ĉirkaŭis la paroĥon. La tien kondukanta vojo estis ĉeva-le veturebla nur vintre, kiam neĝo ĉion kovris, kaj Gudmund estis devigata tien piediri. Estis malfacile malgraŭ tio antaŭeniri. Li preskaŭ rompis la krurojn pro ŝtonoj kaj trunkoj, kaj estis necese transvadi riveretojn, kiuj transfluis la vojon en multaj lokoj. Se ne estus klarega lunbrilo, li ne trovus la vojon al la farmeto, kaj li pripensis la penigan vojon, kiun Helga devis iri tiun saman tagon.
 
 La farmeto de Stormyr kuŝis sur kulturejo, proksimume
 
@@ -239,7 +239,7 @@ Al tio la patrino nenion respondis, sed komencis paroli pri aliaj aferoj. Oni ri
 Gudmund nun komencis rakonti, kiel li trovis pretekston por viziti la bienon de la skabeno de Elvåkra, kaj ke li renkontis Hildur. Li rakontis, kion ŝi diris pri la ĉevalo kaj la ĉareto, kaj estis facile videble, ke li ĝojas pro la renkonto. Ankaŭ la patrino estis tre kontenta. Sidante tie senmova en la ĉambro,
 
 
-ŝi konstante planis la estontecon de sia filo, kaj ŝi unua proponis, ke li provu havigi la belan filinon de la skabeno kiel edzinon. ŝi estis la plejeble oportuna. La skabeno estis vere respektinda kamparano. Li posedis la plej grandan bienon de la paro˛o, kaj multe da potenco kaj mono li havis. Estis fakte absurde esperi, ke li kontentiĝos je bofilo, kiu ne havas pli da riĉaĵo ol Gudmund, sed estis ankaŭ eble, ke li adaptiĝos al tio, kion deziros lia filino. Kaj ke Gudmund sukcesos havigi Hildur, se li volos, pri tio la patrino estis sufiĉe certa.
+ŝi konstante planis la estontecon de sia filo, kaj ŝi unua proponis, ke li provu havigi la belan filinon de la skabeno kiel edzinon. ŝi estis la plejeble oportuna. La skabeno estis vere respektinda kamparano. Li posedis la plej grandan bienon de la paroĥo, kaj multe da potenco kaj mono li havis. Estis fakte absurde esperi, ke li kontentiĝos je bofilo, kiu ne havas pli da riĉaĵo ol Gudmund, sed estis ankaŭ eble, ke li adaptiĝos al tio, kion deziros lia filino. Kaj ke Gudmund sukcesos havigi Hildur, se li volos, pri tio la patrino estis sufiĉe certa.
 
 Estis la unua fojo, ke Gudmund komprenigis al la patrino, ke tiu opinio enradikiĝis en li, kaj ili nun longe parolis pri Hildur kaj pri ĉiuj riĉaĵoj kaj profitaĵoj, kiujn dote ricevos tiu, kiu havigos ŝin. Sed baldaŭ la interparolo ĉesis pro tio, ke la patrino jam denove meditis. ”ĉu vi povus venigi Helgan? Mi ja volas vidi ŝin, antaŭ ol mi dungas ŝin,” ŝi diris fine. — ”Estas bone, ke vi bonvolas zorgi pri ŝi, patrino,” diris Gudmund, pensante por si mem, ke se la patrino ricevos flegistinon, je kiu ŝi kontentiĝos, lia edzino vivos pli agrable en lia gepatra hejmo. — ”Vi vidos, ke la junulino plaĉos al vi,” li daŭrigis. —
 
@@ -448,7 +448,7 @@ Sed plej mirinde ĉe la tuta forloĝiĝo estis, ke la mastro mem, la maljuna Erl
 
 La patro de Gudmund estis malalta, malgrasa viro kun sen-hara verto kaj belaj, saĝaj okuloj. Li estis tre apartema kaj tiel neparolema, ke kelkfoje la tutan tagon li ne diris eĉ vorton.
 
-Tiel longe ke ĉio okazis laŭorde, oni lin preskaŭ ne rimarkis, sed kiam io estis en malordo, li ĉiam alvenis kaj diris kaj faris ĝuste tion, kio estis dirota kaj farota por ĉion ordigi. Li estis speciale kapabla kiel kalkulisto kaj ĝuis grandan konfi-don flanke de la viroj de la paro˛o. Li ricevis ĉiaspecajn ko-munumajn komisiojn, kaj oni lin ŝatis pli ol multajn grandajn bienulojn kun grandaj riĉaĵoj.
+Tiel longe ke ĉio okazis laŭorde, oni lin preskaŭ ne rimarkis, sed kiam io estis en malordo, li ĉiam alvenis kaj diris kaj faris ĝuste tion, kio estis dirota kaj farota por ĉion ordigi. Li estis speciale kapabla kiel kalkulisto kaj ĝuis grandan konfi-don flanke de la viroj de la paroĥo. Li ricevis ĉiaspecajn ko-munumajn komisiojn, kaj oni lin ŝatis pli ol multajn grandajn bienulojn kun grandaj riĉaĵoj.
 
 Erland Erlandson do hejmenveturigis Helgan kaj ne permesis al ŝi eliri en la deklivoj. Kiam ili alvenis al Stormyr, li longe sidis en la dometo, parolis kun la gepatroj de Helga kaj rakontis al ili, kiel kontentaj je ŝi estis ĉiam li kaj sinjorino Ingeborg. Nur sekve de tio, ke de nun ili ne bezonos tiom da servistoj, ili forsendis ĝin. Do ŝin kiel plej junan ili maldungis.
 
@@ -506,7 +506,7 @@ Tiam li malpliigis la rapidecon. Helga daŭre iris rapide kiel antaŭe, kaj ili 
 
 v
 
-Estis decidite, ke la geedziĝon de Gudmund kaj Hildur oni solenu en Elvåkra la duan pentekostan tagon. La vend-redon antaŭ Pentekosto Gudmund veturis al la urbo por aĉeti diversajn aĵojn por bonveniga festeno, kiun oni festos en Närlunda la tagon post la geedziĝo. En la urbo li okaze trafis kelkajn aliajn junulojn el sia paro˛o. Ili sciis, ke estas la lasta vojaĝo de Gudmund al la urbo antaŭ la geedziĝo, kaj tion ili pretekstis por aranĝi grandan trinkfestenon. ĉiuj deziris, ke Gudmund trinku, kaj fine ili sukcesis ebriigi lin ĝis plena sen-helpeco.
+Estis decidite, ke la geedziĝon de Gudmund kaj Hildur oni solenu en Elvåkra la duan pentekostan tagon. La vend-redon antaŭ Pentekosto Gudmund veturis al la urbo por aĉeti diversajn aĵojn por bonveniga festeno, kiun oni festos en Närlunda la tagon post la geedziĝo. En la urbo li okaze trafis kelkajn aliajn junulojn el sia paroĥo. Ili sciis, ke estas la lasta vojaĝo de Gudmund al la urbo antaŭ la geedziĝo, kaj tion ili pretekstis por aranĝi grandan trinkfestenon. ĉiuj deziris, ke Gudmund trinku, kaj fine ili sukcesis ebriigi lin ĝis plena sen-helpeco.
 
 Li revenis hejmen sabaton matene tiel malfrue, ke lia patro kaj la servisto jam foriris al la laboro, kaj li dormis ĝis malfrue posttagmeze. Leviĝinte li rimarkis, kiam li surmetis la vestojn, ke la jako estis disŝirita en kelkaj lokoj. ”ŝajnas, ke mi partoprenis interbatalon la pasintan nokton,” li diris, penante memori, kion li faris. Li ja memoris, ke li forlasis la gastejon ĉirkaŭ la dekunua kune kun la kamaradoj, sed kien ili tiam iris, tion li ne povis memori. ŝajnis al li kiel se li penus trarigardi vastan mallumon. Li ne sciis, ĉu ili nur ĉirkaŭmigris sur la stratoj aŭ ĉu ili eniris domon. Li ne memoris, ĉu li mem aŭ iu alia surmetis la jungaĵon sur la ĉevalon, kaj li nenion memoris pri la tuta hejmeniro.
 
@@ -850,7 +850,7 @@ Tiam la viro ekiris, sed Helga restis ĉe la vojrando kiel an-taŭe. Nu, ili do 
 ŝi sentis sin neordinare forlasita. Antaŭe dum la tago ŝi spertis tiom da fervoro. ŝi tute ne pensis pri si mem, nur pri tio, ke la geedziĝo de Gudmund kaj Hildur realiĝu. Sed nun ŝi sentis, kiel forlasita ŝi estas. Kaj estas dolorige povi fari nenion por tiuj, kiujn ni amas. Nun Gudmund ŝin ne bezonas,
 
 
-kaj ŝian propran infanon ŝia patrino faris sia. ∑i apenaŭ per-mesas al ŝi mem rigardi ĝin.
+kaj ŝian propran infanon ŝia patrino faris sia. Ŝi apenaŭ per-mesas al ŝi mem rigardi ĝin.
 
 ŝi pensis, ke ŝi devas leviĝi kaj hejmeniri. Sed la deklivoj ŝajnis al ŝi longaj kaj penigaj. ŝi ne sciis, kiel ilin supreniri.
 

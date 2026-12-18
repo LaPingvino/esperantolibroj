@@ -36,7 +36,7 @@ La saman tagon vespere Vinicius, irante tra Forumo hejmen, rimarkis ĉe la eniro
 
 —En kiu mondo vi vivas? Do mi unua anoncas al vi la no-vaĵon? Jes! Estu preta por postmorgaŭ matene. Pizo kun olivoleo ne helpis, ŝalo ĉirkaŭ la dika nuko ne helpis kaj la Kuprobarba raŭkiĝis. Sekve de tio ĉia prokrasto estas esceptita. Li malavaras malbenojn al Romo kaj al ĝia aero, li volus ĝin samniveligi kun la tero aŭ detrui per fajro, kaj li sopiras al la maro plej baldaŭ. Li diras, ke tiuj odoroj, kiujn la vento portas el la mallarĝaj stratetoj, puŝos lin en tombon. Hodiaŭ oni faris grandegajn oferdonojn en ĉiuj temploj, ke li reakiru la voĉon — kaj ve al Romo, precipe al la senato, se li ĝin baldaŭ ne reakiros.
 
-—Sencele estus tiam veturi Aąjon.
+—Sencele estus tiam veturi Aĥjon.
 
 —ĉu do nia dia cezaro posedas nur tiun ĉi solan talenton?
 
@@ -101,7 +101,7 @@ Li diris tion tiel senzorge, kun tia vigleco kaj tiel gaje, ke ĉio tio frapis P
 
 Dirinte tion li sidiĝis, metis la brakon sur la apogilon de la seĝo, la kapon sur la brakon, kaj komencis paroli kun vizaĝo plena de ĝojridetoj kaj kun luma rigardo:
 
-—ĉu vi memoras, kiel ni estis kune ĉe Aulus Plautius kaj kiel vi tie vidis unuafoje dian knabinon, kiun vi mem nomis Aŭroro kaj printempo? ĉu vi memoras tiun Psi˛on, tiun senkomparan, tiun plej belan el la knabinoj kaj el viaj diinoj?
+—ĉu vi memoras, kiel ni estis kune ĉe Aulus Plautius kaj kiel vi tie vidis unuafoje dian knabinon, kiun vi mem nomis Aŭroro kaj printempo? ĉu vi memoras tiun Psiĥon, tiun senkomparan, tiun plej belan el la knabinoj kaj el viaj diinoj?
 
 Petronius rigardis lin kun tia mirego, kvazaŭ li volus kontroli, ĉu lia kapo estas en ordo.
 
@@ -187,7 +187,7 @@ Kaj Vinicius respondis kun tia fervoro, kvazaŭ li mem an-kaŭ jam estus baptita
 
 —Mi? — diris Petronius. — Ne, je la filo de Leto! mi ĝin ne akceptos, eĉ se estus en ĝi vero kaj saĝeco tiel homa kiel dia.
 
-Tio postulus penon, kaj mi ne ŝatas fari al mi penojn … Tio postulus rezignojn, kaj mi ŝatas rezigni nenion en la vivo. Al via naturo, simila al fajro kaj bolaĵo, ĉiam povis okazi io simila, sed al mi? mi havas miajn ĝemojn, miajn kameojn, miajn vazojn kaj mian Eunicen. Je Olimpo mi ne kredas, sed mi ĝin aranĝas al mi sur la tero kaj mi floros, ĝis kiam trapafos min la sagoj de la dia pafarkisto, aŭ ĝis kiam la cezaro ordonos al mi distranĉi miajn vejnojn. Mi tro ŝatas oportunan triclinium kaj la aromon de violoj. Mi ŝatas eĉ niajn diojn kiel retorikajn parolturnojn, kaj Aąjon, kien mi intencas iri en aŭgusto, Pe-riodonico, Herkulo, Nero! …
+Tio postulus penon, kaj mi ne ŝatas fari al mi penojn … Tio postulus rezignojn, kaj mi ŝatas rezigni nenion en la vivo. Al via naturo, simila al fajro kaj bolaĵo, ĉiam povis okazi io simila, sed al mi? mi havas miajn ĝemojn, miajn kameojn, miajn vazojn kaj mian Eunicen. Je Olimpo mi ne kredas, sed mi ĝin aranĝas al mi sur la tero kaj mi floros, ĝis kiam trapafos min la sagoj de la dia pafarkisto, aŭ ĝis kiam la cezaro ordonos al mi distranĉi miajn vejnojn. Mi tro ŝatas oportunan triclinium kaj la aromon de violoj. Mi ŝatas eĉ niajn diojn kiel retorikajn parolturnojn, kaj Aĥjon, kien mi intencas iri en aŭgusto, Pe-riodonico, Herkulo, Nero! …
 
 Dirinte tion li gajiĝis ĉe la nura penso, ke li povus akcepti
 
@@ -211,7 +211,7 @@ Kaj, depreninte la florkronojn, li komencis kune kun Eunice prepari sin al hejme
 
 jam la tasko de Petronius. Hodiaŭ, en la tago de ĝojo, mi faris donacojn al ĉiuj sklavoj, kaj tiujn, kiuj servis en mia domo dudek jarojn, mi kondukos morgaŭ al la pretoro por ilin liberigi. Vi, mia kara, devus tion aprobi, ĉar ŝajnas al mi, ke ĝi estas konforma al tiu dolĉa instruo, kiun vi konfesas, kaj due, ĉar mi faris ĝin por vi. Mi diros al ili morgaŭ, ke al vi ili ŝuldas la liberecon, ke ili estu al vi dankaj kaj gloru vian nomon.
 
-Aliflanke mi sklavigas min mem al vi kaj al la feliĉo, kaj estu mi neniam liberigita! Malbenita estu Antiumo kaj la vojaĝoj de Ahenobarbus. Trioble, kvaroble feliĉa mi estas, ke mi ne estas tiel saĝa kiel Petronius, ĉar eble mi devus iri Aąjon.
+Aliflanke mi sklavigas min mem al vi kaj al la feliĉo, kaj estu mi neniam liberigita! Malbenita estu Antiumo kaj la vojaĝoj de Ahenobarbus. Trioble, kvaroble feliĉa mi estas, ke mi ne estas tiel saĝa kiel Petronius, ĉar eble mi devus iri Aĥjon.
 
 Dume la memoro pri vi dolĉigos al mi la momentojn de la foresto. Kiomfoje mi povos liberiĝi, mi sidos sur ĉevalon kaj rapidos en Romon por ĝojigi la okulojn per via vido kaj la orelojn per via dolĉa voĉo. Kiomfoje mi ne povos, mi sendos sklavon kun letero kaj demando pri vi. Mi salutas vin, dia, kaj ĉirkaŭprenas viajn piedojn. Ne koleru, ke mi nomas vin dia.
 
@@ -230,14 +230,14 @@ En tiu tago frumatene paŝtistoj el Kampanio, vestitaj sur-femure per kapraj fel
 
 povu la sekvantan tagon post la alveno en Antiumon havi sian kutiman banon en ilia lakto. La popolaĉo kun rido kaj kontenteco rigardis la longajn orelojn de la bestoj balancantaj sin meze de polvaj nuboj kaj kun ĝojo aŭskultis la fajfadon de vipoj kaj sovaĝajn kriojn de la paŝtistoj. Post la trapaso de la azeninoj aroj da servistoj kuris sur la vojon, kaj zorgeme ĝin puriginte, komencis ŝuti sur ĝin florojn kaj piniajn pinglojn.
 
-En la amaso oni ripetis al si reciproke kun certa sento de fiereco, ke la tuta vojo, ĝis Antiumo, estis tiel surŝutota per floroj, kiujn oni kolektis el privataj ĝardenoj en la ĉirkaŭaĵoj kaj aĉetis por alta prezo de vendistinoj ĉe Porta Mugionis. Laŭgrade kiel la matenaj horoj pasis, la amaso kreskis ĉiumomente. Kelkaj kunprenis eĉ siajn tutajn familiojn, kaj por ke la tempo ne ŝajnu al ili tro longa, ili dismetis manĝoprovizojn sur la ŝtonoj, destinitaj por novkonstruata templo de Cereso, kaj manĝis la prandium sub la libera ĉielo. Aliloke formiĝis grupoj, en kiuj la ĉefan voĉon havis spertuloj. Okaze de la forveturo de la cezaro oni interparolis pri liaj estontaj vojaĝoj kaj pri vojaĝoj ĝenerale; ĉe tio maristoj kaj longeservintaj soldatoj rakontis mirindaĵojn pri la landoj, pri kiuj ili aŭdis en siaj malproksimaj serviroj, kaj en kiuj ne staris ĝis nun piedo de romano. La urbanoj, kiuj neniam en la vivo estis ekster Via Appia, aŭskultis kun admiro pri la mirindaĵoj de Hindujo kaj Arabujo, pri la ar˛ipelagoj ĉirkaŭantaj Britujon, kie sur unu insulo Briareo katenis la dormantan Saturnon kaj kie loĝis spiritoj, pri la Hiperboreaj landoj, pri glaciiĝintaj maroj, pri la siblado kaj muĝo, kiujn aŭdigis la akvoj de la oceano en la momento, kiam la subiranta suno profundiĝis en la ondaron.
+En la amaso oni ripetis al si reciproke kun certa sento de fiereco, ke la tuta vojo, ĝis Antiumo, estis tiel surŝutota per floroj, kiujn oni kolektis el privataj ĝardenoj en la ĉirkaŭaĵoj kaj aĉetis por alta prezo de vendistinoj ĉe Porta Mugionis. Laŭgrade kiel la matenaj horoj pasis, la amaso kreskis ĉiumomente. Kelkaj kunprenis eĉ siajn tutajn familiojn, kaj por ke la tempo ne ŝajnu al ili tro longa, ili dismetis manĝoprovizojn sur la ŝtonoj, destinitaj por novkonstruata templo de Cereso, kaj manĝis la prandium sub la libera ĉielo. Aliloke formiĝis grupoj, en kiuj la ĉefan voĉon havis spertuloj. Okaze de la forveturo de la cezaro oni interparolis pri liaj estontaj vojaĝoj kaj pri vojaĝoj ĝenerale; ĉe tio maristoj kaj longeservintaj soldatoj rakontis mirindaĵojn pri la landoj, pri kiuj ili aŭdis en siaj malproksimaj serviroj, kaj en kiuj ne staris ĝis nun piedo de romano. La urbanoj, kiuj neniam en la vivo estis ekster Via Appia, aŭskultis kun admiro pri la mirindaĵoj de Hindujo kaj Arabujo, pri la arĥipelagoj ĉirkaŭantaj Britujon, kie sur unu insulo Briareo katenis la dormantan Saturnon kaj kie loĝis spiritoj, pri la Hiperboreaj landoj, pri glaciiĝintaj maroj, pri la siblado kaj muĝo, kiujn aŭdigis la akvoj de la oceano en la momento, kiam la subiranta suno profundiĝis en la ondaron.
 
 Inter la popolaĉo facile trovis kredon similaj famoj, kiujn kredis eĉ tiaj homoj kiel Plinio kaj Tacito. Oni ankaŭ rakontis pri
 
 
 tiu ŝipo, vizitota de la cezaro, ke ĝi portas provizon da triti-ko por du jaroj, ne kalkulante kvarcent vojaĝantojn, samnom-bran ŝipanaron kaj multege da sovaĝaj bestoj, uzotaj en la someraj cirkoludoj. Tio elvokis ĝeneralan simpation por la cezaro, kiu ne nur nutris, sed ankaŭ amuzis la popolon. Oni do preparis sin por fervora salutado.
 
-Dume aperis taĉmento da numidaj rajdistoj, apartenantaj al la pretoria militistaro. Ili estis vestitaj per flavaj vestoj, ruĝaj zonoj kaj grandegaj orelringoj, ĵetantaj orajn brilojn sur iliajn nigrajn vizaĝojn. La pintoj de iliaj bambuaj lancoj brilis en la suno kiel flametoj. Post ilia trapaso komenciĝis irado, simila al procesio. La amasoj premis sin por rigardi la irantaron de pli proksime, sed alvenis taĉmentoj da piedaj pretorianoj kaj viciĝinte laŭlonge ĉe ambaŭ flankoj de la pordego, baris al-paŝon al la vojo. Antaŭe iris veturiloj portantaj tendojn el purpuro, ruĝajn kaj violkolorajn, kaj tendojn el neĝblanka byssus, trateksita per oraj fadenoj, kaj orientajn tapiŝojn, kaj citronlignajn tablojn, kaj pecojn da mozaikoj, kaj kuirejajn vazojn, kaj kaĝojn kun birdoj el Oriento, Sudo kaj Okcidento, kies langoj aŭ cerboj estis destinitaj sur la cezaran tablon, kaj amforojn kun vino, kaj korbojn kun fruktoj. Sed la objektojn, kiuj povus suferi fleksiĝon aŭ rompiĝon en la veturiloj, portis piedirantaj sklavoj. Oni vidis centojn da homoj, por-tantajn vazojn kaj statuetojn el korinta kupro; oni vidis apartajn sklavojn kun etruriaj vazoj, apartajn kun la grekaj, apartajn kun ujoj oraj, arĝentaj aŭ faritaj el aleksandria vitro. Dividis ilin malgrandaj taĉmentoj da pretorianoj piedaj kaj rajdaj, kaj ĉiun grupon da sklavoj estris gardistoj, armitaj per vipoj, finitaj per pecoj da plumbo kaj fero, anstataŭ la klakŝnuroj. La irantaro, konsistanta el homoj, portantaj kun atento kaj zorgema respekto diversajn objektojn, aspektis kvazaŭ ia solena religia procesio, kaj tiu simileco iĝis ankoraŭ pli klara, kiam oni komencis porti muzikajn instrumentojn de la cezaro kaj de la kortego. Oni vidis tie harpojn, liutojn grekajn, liutojn hebreajn kaj egiptajn, lirojn, formingojn, citrojn, ŝal-mojn, longajn fleksformajn kornojn kaj cimbalojn. Rigardante tiun maron da instrumentoj, brilantaj en la suno de oro, bronzo, multekostaj ŝtonoj kaj perlamoto, oni povus kredi, ke Apolono aŭ Bak˛o vojaĝas en la mondon. Poste aperis luksaj carrucĝ, plenaj de akrobatoj, dancistoj, dancistinoj, ariĝintaj en pentrindaj grupoj, kun tirsoj en la manoj. Post ili veturis sklavoj, destinitaj ne por servo, sed por lukso, nome knabetoj kaj malgrandaj knabinoj, elektitaj en la tuta Grekujo kaj Malgranda Azio, longharaj aŭ kun volviĝantaj bukloj, tenataj per oraj retoj, similaj al amoroj, kun vizaĝoj belegaj, sed tute kovritaj per dika tavolo da kosmetikaĵoj, por ke la vento de Kampanio ne brunigu iliajn delikatajn haŭtojn.
+Dume aperis taĉmento da numidaj rajdistoj, apartenantaj al la pretoria militistaro. Ili estis vestitaj per flavaj vestoj, ruĝaj zonoj kaj grandegaj orelringoj, ĵetantaj orajn brilojn sur iliajn nigrajn vizaĝojn. La pintoj de iliaj bambuaj lancoj brilis en la suno kiel flametoj. Post ilia trapaso komenciĝis irado, simila al procesio. La amasoj premis sin por rigardi la irantaron de pli proksime, sed alvenis taĉmentoj da piedaj pretorianoj kaj viciĝinte laŭlonge ĉe ambaŭ flankoj de la pordego, baris al-paŝon al la vojo. Antaŭe iris veturiloj portantaj tendojn el purpuro, ruĝajn kaj violkolorajn, kaj tendojn el neĝblanka byssus, trateksita per oraj fadenoj, kaj orientajn tapiŝojn, kaj citronlignajn tablojn, kaj pecojn da mozaikoj, kaj kuirejajn vazojn, kaj kaĝojn kun birdoj el Oriento, Sudo kaj Okcidento, kies langoj aŭ cerboj estis destinitaj sur la cezaran tablon, kaj amforojn kun vino, kaj korbojn kun fruktoj. Sed la objektojn, kiuj povus suferi fleksiĝon aŭ rompiĝon en la veturiloj, portis piedirantaj sklavoj. Oni vidis centojn da homoj, por-tantajn vazojn kaj statuetojn el korinta kupro; oni vidis apartajn sklavojn kun etruriaj vazoj, apartajn kun la grekaj, apartajn kun ujoj oraj, arĝentaj aŭ faritaj el aleksandria vitro. Dividis ilin malgrandaj taĉmentoj da pretorianoj piedaj kaj rajdaj, kaj ĉiun grupon da sklavoj estris gardistoj, armitaj per vipoj, finitaj per pecoj da plumbo kaj fero, anstataŭ la klakŝnuroj. La irantaro, konsistanta el homoj, portantaj kun atento kaj zorgema respekto diversajn objektojn, aspektis kvazaŭ ia solena religia procesio, kaj tiu simileco iĝis ankoraŭ pli klara, kiam oni komencis porti muzikajn instrumentojn de la cezaro kaj de la kortego. Oni vidis tie harpojn, liutojn grekajn, liutojn hebreajn kaj egiptajn, lirojn, formingojn, citrojn, ŝal-mojn, longajn fleksformajn kornojn kaj cimbalojn. Rigardante tiun maron da instrumentoj, brilantaj en la suno de oro, bronzo, multekostaj ŝtonoj kaj perlamoto, oni povus kredi, ke Apolono aŭ Bakĥo vojaĝas en la mondon. Poste aperis luksaj carrucĝ, plenaj de akrobatoj, dancistoj, dancistinoj, ariĝintaj en pentrindaj grupoj, kun tirsoj en la manoj. Post ili veturis sklavoj, destinitaj ne por servo, sed por lukso, nome knabetoj kaj malgrandaj knabinoj, elektitaj en la tuta Grekujo kaj Malgranda Azio, longharaj aŭ kun volviĝantaj bukloj, tenataj per oraj retoj, similaj al amoroj, kun vizaĝoj belegaj, sed tute kovritaj per dika tavolo da kosmetikaĵoj, por ke la vento de Kampanio ne brunigu iliajn delikatajn haŭtojn.
 
 Kaj denove sekvis pretoriana taĉmento, konsistanta el grandegaj sikambroj, barbohavaj, bluokulaj, kun haroj helaj aŭ ruĝetaj. Antaŭ ili standardistoj, nomataj imaginarii, portis la romajn aglojn, tabulojn kun surskriboj, statuetojn de la dioj germanaj kaj romaj, fine statuetojn kaj bustojn de la cezaro.
 
@@ -565,12 +565,12 @@ Nero enpensiĝis, kaj post momento li diris:
 
 —ĉu mi bedaŭras? … Je la lama edzo de Venuso, tute ne!
 
-Kaj mi diros al vi, kial! Jen Trojo ne forbrulus, se Prometeo ne estus donacinta fajron al la homoj kaj se la grekoj ne estus vokintaj Priamon al milito; kaj se ne estus fajro, Es˛ilo ne
+Kaj mi diros al vi, kial! Jen Trojo ne forbrulus, se Prometeo ne estus donacinta fajron al la homoj kaj se la grekoj ne estus vokintaj Priamon al milito; kaj se ne estus fajro, Esĥilo ne
 
 
 verkus sian Prometeon, same kiel, sen la milito, Homero ne verkus Iliadon. Mi preferas, ke ekzistas Prometeo kaj Iliado, ol ke konserviĝus urbaĉo, verŝajne mizera kaj malpura, en kiu nun sendube sidus iu aĉa provincestro kaj tedus vin per kon-fliktoj kun la loka areopago.
 
-—Jen, kion signifas paroli prudente, — respondis la cezaro. — Por poezio kaj arto oni rajtas kaj devas oferi ĉion. Feliĉaj la aąjanoj, kiuj havigis al Homero la temon por Iliado, kaj feliĉa Priamo, kiu rigardis la pereon de la patrujo! Kaj mi? mi neniam vidis brulantan urbon.
+—Jen, kion signifas paroli prudente, — respondis la cezaro. — Por poezio kaj arto oni rajtas kaj devas oferi ĉion. Feliĉaj la aĥjanoj, kiuj havigis al Homero la temon por Iliado, kaj feliĉa Priamo, kiu rigardis la pereon de la patrujo! Kaj mi? mi neniam vidis brulantan urbon.
 
 Sekvis momento da silento, kiun interrompis Tigellinus.
 
@@ -621,9 +621,9 @@ oscedante. Ni frenezas, kuras al abismo, io nekonata venas al ni el la estonteco
 
 —Ankaŭ nun mi sopiras Romon.
 
-—Jes! ĉar vi ekamis kristanan vestpastrinon, kiu loĝas en Transtibro. Nek mi ĝin primiras, nek mi ĝin riproĉas al vi. Mi miras pli multe, ke malgraŭ tiu instruo, pri kiu vi diras, ke ĝi estas maro da feliĉo, kaj malgraŭ tiu amo, kiu estas baldaŭ kronota, malĝojo ne malaperas de via vizaĝo. Pomponia Grĝcina estas ĉiam malgaja, kaj vi, de la tempo, kiam vi iĝis kristano, ĉesis rideti. Ne penu mnvinki, ke ĝi estas gaja instruo. El Romo vi revenis eĉ pli malgaja ol antaŭe. Se tia estas via kristana amo, je la helaj bukloj de Bak˛o! mi ne sekvos vian ekzemplon.
+—Jes! ĉar vi ekamis kristanan vestpastrinon, kiu loĝas en Transtibro. Nek mi ĝin primiras, nek mi ĝin riproĉas al vi. Mi miras pli multe, ke malgraŭ tiu instruo, pri kiu vi diras, ke ĝi estas maro da feliĉo, kaj malgraŭ tiu amo, kiu estas baldaŭ kronota, malĝojo ne malaperas de via vizaĝo. Pomponia Grĝcina estas ĉiam malgaja, kaj vi, de la tempo, kiam vi iĝis kristano, ĉesis rideti. Ne penu mnvinki, ke ĝi estas gaja instruo. El Romo vi revenis eĉ pli malgaja ol antaŭe. Se tia estas via kristana amo, je la helaj bukloj de Bakĥo! mi ne sekvos vian ekzemplon.
 
-—i estas alia afero, — respondis Vinicius, — mi ĵuras al vi ne je la bukloj de Bak˛o, sed je la animo de mia patro, ke neniam en la antaŭa tempo mi eĉ antaŭgustumis tian feliĉon, kian mi spiras hodiaŭ. Sed mi sopiras senlime kaj — ĝi estas pli stranga — kiam mi estas for de Ligia, ŝajnas al mi, ke super ŝi pezas ia danĝero. Mi ne scias, kia ĝi estas, nek de kie ĝi povus veni, sed mi ĝin antaŭsentas, kiel oni antaŭsentas ful-motondron.
+—i estas alia afero, — respondis Vinicius, — mi ĵuras al vi ne je la bukloj de Bakĥo, sed je la animo de mia patro, ke neniam en la antaŭa tempo mi eĉ antaŭgustumis tian feliĉon, kian mi spiras hodiaŭ. Sed mi sopiras senlime kaj — ĝi estas pli stranga — kiam mi estas for de Ligia, ŝajnas al mi, ke super ŝi pezas ia danĝero. Mi ne scias, kia ĝi estas, nek de kie ĝi povus veni, sed mi ĝin antaŭsentas, kiel oni antaŭsentas ful-motondron.
 
 —Mi promesas dum du tagoj havigi por vi permeson forlasi Antiumon por tiel longe, kiel vi volos. Poppĝa estas iel pli
 
@@ -671,7 +671,7 @@ Ili iris kune sur terason, pavimitan per alabastro kaj surŝutitan per safranoj.
 
 —ĉi tie oni spiras pli libere, — diris Nero. — Mia animo estas tuŝita kaj malgaja, kvankam mi vidas, ke kun tio, kion mi prove kantis, mi povas prezentiĝi publike, kaj ke ĝi estos triumfo, kian neniu romano iam ĝis nun atingis.
 
-—Vi povas prezentigi ĉi tie, en Romo kaj en Aąjo. Mi vin admiris per la tuta koro kaj menso, dia! — respondis Petronius.
+—Vi povas prezentigi ĉi tie, en Romo kaj en Aĥjo. Mi vin admiris per la tuta koro kaj menso, dia! — respondis Petronius.
 
 
 —Mi scias. Vi estas tro maldiligenta por lacigi vin per laŭdoj. Kaj vi estas sincera kiel Tulius Senecio, sed pli kompetenta ol li. Diru al mi, kion vi opinias pri muziko?
@@ -727,7 +727,7 @@ homo, ĉar nur ĉi maniere mi povas esti plej granda kiel artisto.
 
 —Kion vi intencas fari?
 
-—Vi vidos ĝin, vi vidos pli baldaŭ ol vi supozas. Dume sciu, ke ekzistas du Neroj: unu tia, kian la homoj konas en mi, la alia — artisto, kiun konas nur vi sola kaj kiu, se li detruas kiel morto, aŭ diboĉas kiel Bak˛o, faras ĝin tia, ke li volas sufoki la vulgarecon kaj mizerecon de la ordinara vivo kaj ke li volas ĝin elsarki, se li eĉ devus uzi fajron aŭ feron … Ho, kiel vulgara estos ĉi tiu mondo, kiam mi ne estos en ĝi plu! … Neniu ankoraŭ divenas, eĉ ne vi, mia kara, kia artisto mi estas.
+—Vi vidos ĝin, vi vidos pli baldaŭ ol vi supozas. Dume sciu, ke ekzistas du Neroj: unu tia, kian la homoj konas en mi, la alia — artisto, kiun konas nur vi sola kaj kiu, se li detruas kiel morto, aŭ diboĉas kiel Bakĥo, faras ĝin tia, ke li volas sufoki la vulgarecon kaj mizerecon de la ordinara vivo kaj ke li volas ĝin elsarki, se li eĉ devus uzi fajron aŭ feron … Ho, kiel vulgara estos ĉi tiu mondo, kiam mi ne estos en ĝi plu! … Neniu ankoraŭ divenas, eĉ ne vi, mia kara, kia artisto mi estas.
 
 Sed ĝuste tial mi suferas kaj sincere al vi diras, ke la animo estas en mi iafoje tiel malgaja kiel tiuj cipresoj, kiuj nigras tie antaŭ mi. Malfacile estas al homo porti la ŝarĝon de la plej granda povo kaj de la plej granda talento …
 
@@ -858,7 +858,7 @@ Post Ardeo ŝajnis al li, ke la ĉielo en la nordorienta flanko kovriĝas per ro
 Kaj jen la momento venis! Povas esti, ke tie, en la urbo, krom la fajrego furiozas buĉado kaj milito. Eble eĉ la pretorianoj
 
 
-atakis la urbon kaj murdas laŭ ordono de la cezaro. Kaj la haroj leviĝis subite sur la kapo de Vinicius. Li rememoris ĉiujn interparolojn pri bruloj de urboj, per kiuj oni de certa tempo kun stranga obstineco okupis sin en la kortego de la cezaro, li rememoris liajn plendojn, ke li devas priskribi brulantan urbon, neniam vidinte veran urbobrulon, lian males-timan respondon al Tigellinus, kiu proponis bruligi Antiumon aŭ artefaritan lignan urbon, fine liajn plendojn pro Ro-mo kaj pro la malbonodoraj stratetoj de Suburra. Jes! La cezaro mem ordonis bruligi la urbon! Li sola povis decidiĝi je tio, same kiel la sola Tigellirius povis entrepreni plenumon de tia ordono. Kaj se Romo brulas laŭ la ordono de la cezaro, kiu povas garantii, ke ankaŭ la loĝantaro ne estos laŭ lia ordono murdita? La monstro estis kapabla ankaŭ al tia faro. Sekve brulo, ribelo de la sklavoj kaj buĉado! ia teruraąoso! ia el-kateniĝo de detruaj elementoj kaj de homa furiozo, kaj en ĉio tio — Ligia! La ĝemoj de Vinicius miksis sin kun la stertora-do kaj ĝemoj de la ĉevalo, kiu, kurante la vojon leviĝanta senĉese supren ĝis Aricio, galopis jam per la lasta spiro. — Kiu ŝin elŝiros el la brulanta urbo kaj kiu povas ŝin savi? ĉe tiu penso Vinicius, kuŝiĝinte tute plate sur la ĉevalo, enigis la fingrojn en siajn harojn, preta mordi pro doloro la ĉevalan nukon. Sed en tiu momento iu rajdanto, ankaŭ kuranta kiel ventego, sed de la kontraŭa direkto, al Antiumo, kriis, pasante preter li: ”Romo pereas!” kaj kuris pluen. La orelojn de Vinicius atingis nur ankoraŭ la vorto ”dioj”, ĉar la ceteron obtu-zigis la bruo de la ĉevalaj hufumoj. Sed tiu vorto rekonsciigis lin. La dioj! Vinicius levis subite la kapon kaj, etendinte la brakojn al la ĉielo, inkrustita per steloj, komencis preĝi: ”Ne vin mi alvokas, vi, kies temploj flamas, sed Vin, Sinjoro! Vi
+atakis la urbon kaj murdas laŭ ordono de la cezaro. Kaj la haroj leviĝis subite sur la kapo de Vinicius. Li rememoris ĉiujn interparolojn pri bruloj de urboj, per kiuj oni de certa tempo kun stranga obstineco okupis sin en la kortego de la cezaro, li rememoris liajn plendojn, ke li devas priskribi brulantan urbon, neniam vidinte veran urbobrulon, lian males-timan respondon al Tigellinus, kiu proponis bruligi Antiumon aŭ artefaritan lignan urbon, fine liajn plendojn pro Ro-mo kaj pro la malbonodoraj stratetoj de Suburra. Jes! La cezaro mem ordonis bruligi la urbon! Li sola povis decidiĝi je tio, same kiel la sola Tigellirius povis entrepreni plenumon de tia ordono. Kaj se Romo brulas laŭ la ordono de la cezaro, kiu povas garantii, ke ankaŭ la loĝantaro ne estos laŭ lia ordono murdita? La monstro estis kapabla ankaŭ al tia faro. Sekve brulo, ribelo de la sklavoj kaj buĉado! ia teruraĥoso! ia el-kateniĝo de detruaj elementoj kaj de homa furiozo, kaj en ĉio tio — Ligia! La ĝemoj de Vinicius miksis sin kun la stertora-do kaj ĝemoj de la ĉevalo, kiu, kurante la vojon leviĝanta senĉese supren ĝis Aricio, galopis jam per la lasta spiro. — Kiu ŝin elŝiros el la brulanta urbo kaj kiu povas ŝin savi? ĉe tiu penso Vinicius, kuŝiĝinte tute plate sur la ĉevalo, enigis la fingrojn en siajn harojn, preta mordi pro doloro la ĉevalan nukon. Sed en tiu momento iu rajdanto, ankaŭ kuranta kiel ventego, sed de la kontraŭa direkto, al Antiumo, kriis, pasante preter li: ”Romo pereas!” kaj kuris pluen. La orelojn de Vinicius atingis nur ankoraŭ la vorto ”dioj”, ĉar la ceteron obtu-zigis la bruo de la ĉevalaj hufumoj. Sed tiu vorto rekonsciigis lin. La dioj! Vinicius levis subite la kapon kaj, etendinte la brakojn al la ĉielo, inkrustita per steloj, komencis preĝi: ”Ne vin mi alvokas, vi, kies temploj flamas, sed Vin, Sinjoro! Vi
 
 
 mem suferis, Vi sola estas kompatema! Vi sola komprenis la homan doloron! Vi venis en la mondon por instrui al la homoj kompaton, do elmontru ĝin nun. Se Vi estas tia kiel diras Petro kaj Paŭlo, savu al mi Ligian. Prenu ŝin sur la brakojn kaj elportu el la flamoj. Vi ĝin povas. Redonu ŝin al mi kaj mi donos al Vi mian sangon. Kaj se por mi Vin ĝin ne volas fari, faru tion por ŝi. ŝi Vin amas kaj fidas al Vi. Vi promesas vivon post la morto kaj feliĉon, sed la feliĉo post la morto ne pasos preter ŝi, kaj ŝi ne volas ankoraŭ morti. Lasu ŝin vivi. Prenu ŝin sur la brakojn kaj elportu el Romo. Vi povas, se nur Vi ne malvolas …”
@@ -984,7 +984,7 @@ krom lana zonaĵo ĉirkaŭ la koksoj, teruraj figuroj el suspekt-indaj kvartaloj
 
 ĝi rajtas rekompenci al si la jarojn de suferoj kaj mizero. Meze de tiu ondanta homamaso, en la lumo de la tago kaj de la brulego tie kaj ie brilis la kaskoj de pretorianoj, sub kies gardon rifuĝis pli trankvilaj loĝantoj, kaj kiuj multloke devis iri atake kontraŭ la brutsimilan sovaĝularon. Vinicius vidis en sia vivo atakprenatajn urbojn, sed neniam liaj okuloj rigardis spektaklon, en kiu malespero, doloro, larmoj, ĝemoj, sovaĝa
 
-ĝojo, frenezo, furiozo kaj senbrideco miksiĝis kune en tian senlimanąoson. Kaj super tiu ondanta, freneza homamaso bruegis la brulo, flamis sur la montoj la plej granda urbo de la mondo, sendante en la konfuzon sian fajran spiron kaj kovrante ĝin per fumoj, tra kiuj oni ne plu vidis la bluon de la ĉielo. La juna tribuno, kun plej granda tortostreĉo endanĝeri-gante ĉiumomente la vivon, atingis fine ĝis Porta Appia, sed tie li vidis, ke tra la kvartalo Porra Capena li ne povos penetri en la urbon, ne nur pro la homamaso, sed ankaŭ pro terura varmego, de kiu tuj post la pordego tremis la aero. Krome la ponto apud Porta Trigenia, kontraŭ la templo Bonĝ Deĝ, ankoraŭ ne ekzistis, volante do penetri trans Tibron, oni devis trapremi sin ĝis la ponto de Sublicius, tio estas pasi preter Aventino, la urboparto surverŝita de maro da flamoj. Tio estis tute neebla. Vinicius komprenis, ke li devas reiri en la direkton al Ustrino, tie flankiĝi de la Appia vojo, transriveriĝi an-taŭ la urbo kaj atingi la vojon Portuensis, kiu kondukis rekte al Transtibro. Ankaŭ tio ne estis facila afero kaŭze de la ĉiam pli granda interpremo reganta sur Via Appia. Trabati al si tie la vojon oni povus nur eble per glavo, sed Vinicius ne havis armilon, ĉar li forveturis el Antiumo tiel, kiel la novaĵo pri la brulo trafis lin en la cezara palaco. Tamen ĉe la Fonto de Merkuro li vidis konatan centestron de pretorianoj, kiu fronte de keldeko da soldatoj baris aliron al la teritorio de la templo. Vinicius ordonis al la centestro, ke li sekvu lin, kaj tiu, rekoninte la tribunon kaj aŭgustanon, ne kuraĝis kontraŭstari al la ordono.
+ĝojo, frenezo, furiozo kaj senbrideco miksiĝis kune en tian senlimanĥoson. Kaj super tiu ondanta, freneza homamaso bruegis la brulo, flamis sur la montoj la plej granda urbo de la mondo, sendante en la konfuzon sian fajran spiron kaj kovrante ĝin per fumoj, tra kiuj oni ne plu vidis la bluon de la ĉielo. La juna tribuno, kun plej granda tortostreĉo endanĝeri-gante ĉiumomente la vivon, atingis fine ĝis Porta Appia, sed tie li vidis, ke tra la kvartalo Porra Capena li ne povos penetri en la urbon, ne nur pro la homamaso, sed ankaŭ pro terura varmego, de kiu tuj post la pordego tremis la aero. Krome la ponto apud Porta Trigenia, kontraŭ la templo Bonĝ Deĝ, ankoraŭ ne ekzistis, volante do penetri trans Tibron, oni devis trapremi sin ĝis la ponto de Sublicius, tio estas pasi preter Aventino, la urboparto surverŝita de maro da flamoj. Tio estis tute neebla. Vinicius komprenis, ke li devas reiri en la direkton al Ustrino, tie flankiĝi de la Appia vojo, transriveriĝi an-taŭ la urbo kaj atingi la vojon Portuensis, kiu kondukis rekte al Transtibro. Ankaŭ tio ne estis facila afero kaŭze de la ĉiam pli granda interpremo reganta sur Via Appia. Trabati al si tie la vojon oni povus nur eble per glavo, sed Vinicius ne havis armilon, ĉar li forveturis el Antiumo tiel, kiel la novaĵo pri la brulo trafis lin en la cezara palaco. Tamen ĉe la Fonto de Merkuro li vidis konatan centestron de pretorianoj, kiu fronte de keldeko da soldatoj baris aliron al la teritorio de la templo. Vinicius ordonis al la centestro, ke li sekvu lin, kaj tiu, rekoninte la tribunon kaj aŭgustanon, ne kuraĝis kontraŭstari al la ordono.
 
 Vinicius mem prenis la komandon de la taĉmento, kaj forgesinte ĉi momente la instruojn de Paŭlo pri amo al proksimulo, li puŝis kaj distranĉis antaŭ si la amason kun rapideco pereiga por multaj, kiuj ne sciis flankiĝi ĝustatempe. Postkuris lin malbenoj kaj hajlo da ŝtonoj, sed li ne atentis tion, dezirante rapide penetri en pli liberajn lokojn. Tamen ili povis antaŭeniĝi nur treege malfacile. La homoj, kiuj jam lokiĝis tendare, ne volis cedi la vojon al la soldatoj, laŭte insultante la cezaron kaj la pretorianojn. Ialoke la amaso alprenis minacan sintenon. La orelojn de Vinicius atingis voĉoj, akuzantaj Neron pri fajrigo de la urbo. Oni malkaŝe minacis morton al li kaj al Poppĝa. La krioj: ”sannio!”, ”histrio!” (arlekeno, aktoro) ”patrinmortiginto!” aŭdiĝis ĉirkaŭe. Kelkaj vokis, ke oni lin trenu en Tibron, aliaj, ke Romo elmontris sufiĉe da pacienco. Evidente estis, ke la minacoj povas ŝanĝi sin en malkaŝan ribelon, kiu, se nur troviĝus gvidanto, povus ĉiumomente eksplodi. Dume la furiozo kaj malespero de la amasoj turnis sntraŭ la pretorianojn, kiuj ankaŭ tial ne povis eliĝi el la interpremo, ke la vojon baris tutaj montoj da objektoj, rapide elĵetitaj el la brulo: kestoj kaj bareloj kun manĝaĵoj,
 
@@ -1000,12 +1000,12 @@ Sed tiuj pensoj, eksplodinte el lia kapo kiel hajlo da fajreroj el brulanta domo
 Transtibro estis tamen ankaŭ plena de fumo kaj de forku-rantaj amasoj, tra kiuj estis pli malfacile penetri en la fundon
 
 
-de la kvartalo tial, ke la homoj, havante pli da tempo, elportis kaj savis pli da objektoj. La ĉefa Havena vojo mem estis multloke ŝtopita per ili, kaj apud la Naumachia de Aŭgusto ili levis sin en tutaj amasoj. Pli malvastaj stratetoj, kie pli dense amasiĝis la fumoj, estis simple neenireblaj. La loĝantoj forkuris el ili milope. Vinicius vidis envoje terurajn bildojn. Plurfoje du homaj riveroj, fluantaj el kontraŭaj direktoj, preme-gis unu la alian kaj batalis je vivo aŭ morto. Familioj perdiĝis en la tumulto, patrinoj malespere vokis siajn infanojn. La haroj de Vinicius hirtiĝis je la penso, kio devis okazi pli proksime al la fajro. Meze de la krioj kająoso malfacile estis ion demandi aŭ kompreni la vokojn. Iafoje el trans la rivero al-ruliĝis novaj ondegoj da fumoj nigraj kaj tiel pezaj, ke ili ruliĝis tuj super la tero, tiel kovrante la domojn, personojn kaj ĉiujn objektojn, kiel ilvras nokto. Sed vento, kaŭzita de la brulo, disblovis ilin, kaj tiam Vinicius povis antaŭeniĝi al la strateto, ĉe kiu staris la domo de Linus. La varmo de la julia tago, fortigita de la ardo, radianta el la brulantaj kvartaloj, iĝis neelportebla. La fumo mordis la okulojn, al la brustoj mankis spiro. Eĉ tiuj loĝantoj, kiuj, esperante, ke la fajro ne transportiĝos trans la riveron, restis ĝis nun en siaj hejmoj, komencis ilin forlasi kaj la amasego kreskis kun ĉiu horo. La pretorianoj, akompanantaj Viniciuson, restis malantaŭe. En la interpremo iu vundis per martelo lian ĉevalon, kiu komencis svingi la sangantan kapon, levi sin sur la postaj piedoj kaj malobei la rajdanton. Oni ankaŭ konis laŭ lia riĉa tuniko aŭgustanon kaj tuj aŭdiĝis ĉirkaŭe la krioj: ”Morton al Nero kaj al liaj bruligistoj!” Venis momento de gravega danĝero, ĉar centoj da manoj etendis sin al Vinicius, sed la timigita ĉevalo forportis lin, hufpremante la homojn, kaj samtempe alfluis
+de la kvartalo tial, ke la homoj, havante pli da tempo, elportis kaj savis pli da objektoj. La ĉefa Havena vojo mem estis multloke ŝtopita per ili, kaj apud la Naumachia de Aŭgusto ili levis sin en tutaj amasoj. Pli malvastaj stratetoj, kie pli dense amasiĝis la fumoj, estis simple neenireblaj. La loĝantoj forkuris el ili milope. Vinicius vidis envoje terurajn bildojn. Plurfoje du homaj riveroj, fluantaj el kontraŭaj direktoj, preme-gis unu la alian kaj batalis je vivo aŭ morto. Familioj perdiĝis en la tumulto, patrinoj malespere vokis siajn infanojn. La haroj de Vinicius hirtiĝis je la penso, kio devis okazi pli proksime al la fajro. Meze de la krioj kajĥoso malfacile estis ion demandi aŭ kompreni la vokojn. Iafoje el trans la rivero al-ruliĝis novaj ondegoj da fumoj nigraj kaj tiel pezaj, ke ili ruliĝis tuj super la tero, tiel kovrante la domojn, personojn kaj ĉiujn objektojn, kiel ilvras nokto. Sed vento, kaŭzita de la brulo, disblovis ilin, kaj tiam Vinicius povis antaŭeniĝi al la strateto, ĉe kiu staris la domo de Linus. La varmo de la julia tago, fortigita de la ardo, radianta el la brulantaj kvartaloj, iĝis neelportebla. La fumo mordis la okulojn, al la brustoj mankis spiro. Eĉ tiuj loĝantoj, kiuj, esperante, ke la fajro ne transportiĝos trans la riveron, restis ĝis nun en siaj hejmoj, komencis ilin forlasi kaj la amasego kreskis kun ĉiu horo. La pretorianoj, akompanantaj Viniciuson, restis malantaŭe. En la interpremo iu vundis per martelo lian ĉevalon, kiu komencis svingi la sangantan kapon, levi sin sur la postaj piedoj kaj malobei la rajdanton. Oni ankaŭ konis laŭ lia riĉa tuniko aŭgustanon kaj tuj aŭdiĝis ĉirkaŭe la krioj: ”Morton al Nero kaj al liaj bruligistoj!” Venis momento de gravega danĝero, ĉar centoj da manoj etendis sin al Vinicius, sed la timigita ĉevalo forportis lin, hufpremante la homojn, kaj samtempe alfluis
 
 
 nova ondo da nigra fumo kaj kovris la straton per krepusko.
 
-Vinicius, vidante, ke li ne trarajdos, desaltis fine sur la teron kaj komencis piedkuri, glitante apud la muroj kaj iafoje atendante, ke la forkuranta amaso pasu preter li. En la animo li diris al si, ke tio estas vanaj penoj. Ligia povis jam esti ekster la urbo, ŝi povis ĉi momente savi sin per forkuro: pli facile estus retrovi pinglon ĉe marbordo ol ŝin en tiu interpremo kaj ąoso. Li volis tamen eĉ por la prezo de la vivo atingi la domon de Linus. Iafoje li haltis kaj frotis la okulojn. Forŝirinte la randon de sia tuniko, li ŝirmis per ĝi la nazon kaj la buŝon kaj kuris pluen. Laŭgrade kiel li proksimiĝis al la rivero, la varmego kreskis terure. Vinicius, sciante, ke la brulo komenciĝis ĉe la Granda cirko, kredis komence, ke tiu ardo venas de
+Vinicius, vidante, ke li ne trarajdos, desaltis fine sur la teron kaj komencis piedkuri, glitante apud la muroj kaj iafoje atendante, ke la forkuranta amaso pasu preter li. En la animo li diris al si, ke tio estas vanaj penoj. Ligia povis jam esti ekster la urbo, ŝi povis ĉi momente savi sin per forkuro: pli facile estus retrovi pinglon ĉe marbordo ol ŝin en tiu interpremo kaj ĥoso. Li volis tamen eĉ por la prezo de la vivo atingi la domon de Linus. Iafoje li haltis kaj frotis la okulojn. Forŝirinte la randon de sia tuniko, li ŝirmis per ĝi la nazon kaj la buŝon kaj kuris pluen. Laŭgrade kiel li proksimiĝis al la rivero, la varmego kreskis terure. Vinicius, sciante, ke la brulo komenciĝis ĉe la Granda cirko, kredis komence, ke tiu ardo venas de
 
 ĝiaj restaĵoj, de Forum Boarium kaj de Velabrum, kiuj, kuŝan-te proksime, ankaŭ estis sendube poseditaj de flamoj. Sed la varmego iĝis jam neelportebla. Iu forkuranto, la lasta, kiun Vinicius rimarkis, maljunulo kun lambastonoj, kriis: ”Ne proksimiĝu al la ponto de Cestius! la tuta insulo brulas!”
 
@@ -1037,7 +1037,7 @@ Jam duafoje, kiam lia tuta atento estis koncentrita en la penso pri Ligia, tiuj 
 i estis tamen mallonga, momenta impreso, ĉar pli terura eĉ ol la muĝo de sovaĝaj bestoj, la krakbruo de la brulo devigis lin pensi pri io alia. Ligia ne respondis, vere, al lia voko, sed ŝi povis trovi sin en tiu fajrominacata konstruaĵo, sveninta aŭ sufokata de fumo. Vinicius saltis internen. La malgranda atrium estis malplena kaj malluma de fumo. Palpe serĉante la pordon, kondukanta al la cubicula, li rimarkis
 
 
-flagrantan flameton de lampo kaj, proksimiĝinte, vidis la lararium, en kiu anstataŭ laroj estis kruco. Sub tiu kruco brulis la meĉlampo. La kapon de la juna kate˛izato fulmrapide trakuris la penso, ke tiu kruco sendas al li la lumon, kun kiu li povas retrovi Ligian, li prenis do la lampon kaj komencis serĉi la cubicula. Trovinte unu el ili, li flankigis la kurtenon kaj, lumiginte la ejon per la lampo, komencis rigardi.
+flagrantan flameton de lampo kaj, proksimiĝinte, vidis la lararium, en kiu anstataŭ laroj estis kruco. Sub tiu kruco brulis la meĉlampo. La kapon de la juna kateĥizato fulmrapide trakuris la penso, ke tiu kruco sendas al li la lumon, kun kiu li povas retrovi Ligian, li prenis do la lampon kaj komencis serĉi la cubicula. Trovinte unu el ili, li flankigis la kurtenon kaj, lumiginte la ejon per la lampo, komencis rigardi.
 
 Sed ankaŭ tie estis neniu. Vinicius tamen estis certa, ke li trafis en la cubiculum de Ligia, ĉar sur najloj, enbatitaj en la muron, pendis ŝiaj vestoj, kaj sur la lito kuŝis capitium, tio estas alfigura tolaĵo, kiun la virinoj portis senpere sur la korpo.
 
@@ -1079,7 +1079,7 @@ Tiam Vinicius, kiu aŭtaŭe de la mateno vidis la brutsimi-lajn amasojn, bataloj
 
 —Rekompencu vin … Kristo.
 
-—Glorata estu Lia nomo! — vokis la tuta ˛oro da voĉoj.
+—Glorata estu Lia nomo! — vokis la tuta ĥoro da voĉoj.
 
 —Linus? … demandis Vinicius.
 
@@ -1141,7 +1141,7 @@ Kaj tial, dum iuj petegis de la dioj la almozon de kompato, aliaj blasfemis al i
 Ili montriĝis senfortaj, do oni insultis ilin. Aliflanke okazis, ke kiam sur Via Asinaria montriĝis taĉmento da egiptaj pastroj, transkondukantaj statuon de Izido, kiun oni savis el la templo staranta proksime de Porta Cĝlimontana, la amaso ĵetis sin inter la taĉmenton, kromjungis sin al la veturilo, altiris ĝin ĝis
 
 
-la Appia pordego kaj, kaptinte la statuon, lokis ĝin en la templon de Marso, konfuzinte ĉe tio la pastrojn de tiu lasta dio, kiuj kuraĝis kontraŭstari. En alia lokoj oni alvokis Serapison, Baalon aŭ Jehovon, kies konfesantoj, svarminte el la stratetoj en la ĉirkaŭaĵoj de Suburra kaj Transtibro, plenigis per krioj kaj vokoj la kampojn kuŝantajn apud la muroj. En iliaj krioj sonis tamen kvazaŭ tonoj de triumfo, tial do, dum iuj el la loĝantoj miksis sin kun la ˛oro gloranta la ”Sinjoron de la mondo”, aliaj, indignitaj pro tiu ĝoja bruado, penis ĝin perforte silentigi. Tie kaj ie oni aŭdis agofortajn virojn, maljunulojn, virinojn kaj infanojn, kantantajn kantojn strangajn kaj sole-najn, kies signifon oni ne povis kompreni, sed en kiuj ripetiĝis ĉiumomente la vortoj: ”Jen venas la juĝisto en la tago de koler’ kaj detruo”. Tiel la moviĝema kaj sendorma homa ondo ĉirkaŭis la brulantan urbon, simile al maltrankvila maro.
+la Appia pordego kaj, kaptinte la statuon, lokis ĝin en la templon de Marso, konfuzinte ĉe tio la pastrojn de tiu lasta dio, kiuj kuraĝis kontraŭstari. En alia lokoj oni alvokis Serapison, Baalon aŭ Jehovon, kies konfesantoj, svarminte el la stratetoj en la ĉirkaŭaĵoj de Suburra kaj Transtibro, plenigis per krioj kaj vokoj la kampojn kuŝantajn apud la muroj. En iliaj krioj sonis tamen kvazaŭ tonoj de triumfo, tial do, dum iuj el la loĝantoj miksis sin kun la ĥoro gloranta la ”Sinjoron de la mondo”, aliaj, indignitaj pro tiu ĝoja bruado, penis ĝin perforte silentigi. Tie kaj ie oni aŭdis agofortajn virojn, maljunulojn, virinojn kaj infanojn, kantantajn kantojn strangajn kaj sole-najn, kies signifon oni ne povis kompreni, sed en kiuj ripetiĝis ĉiumomente la vortoj: ”Jen venas la juĝisto en la tago de koler’ kaj detruo”. Tiel la moviĝema kaj sendorma homa ondo ĉirkaŭis la brulantan urbon, simile al maltrankvila maro.
 
 Sed nenion helpis la malespero, nek la blasfemoj, nek la kantoj. La malfeliĉo ŝajnis nevenkebla, kompleta kaj senindulga kiel Fato. Apud la Amfiteatro de Pompejus brulis la magazenoj de kanabo kaj ŝnuroj, da kiuj multege oni bezonis por la cirkoj, arenoj kaj ĉiaspecaj maŝinoj, uzataj ĉe cirkoludoj, kaj kune brulis apudaj konstruaĵoj, entenantaj barelojn kun peĉo, per kiu oni ŝmiris la ŝnurojn. Dum kelkaj horoj la tuta parto de la urbo, trans kiu kuŝis la kampo de Marso, lumis per tiel hele flava flamo, ke al la rigardantoj, duonkon-sciaj pro teruro, ŝajnis, ke la ordo de tago kaj nokto estas an-kaŭ konfuzita kaj ke ili vidas la brilon de la suno. Sed poste sangoruĝa, unuaspekta brulo superis ĉiujn aliajn kolorojn de la flamoj. El la maro da fajro ŝprucis al la brulruĝa ĉielo kvazaŭ grandegaj fontanoj kaj flamaj kolonoj, disblovante sin supre en fajrajn tufojn kaj pJumojn; la vento forkaptis ilin,
 
@@ -1210,7 +1210,7 @@ Aliaj freneziĝis, aliaj hurlis pro malespero, sed mi vidis ankaŭ tiajn, kiuj h
 
 multaj malbonuloj, kiuj ne scias taksi la bonfarecon de via milda regado kaj tiujn justajn legojn, laŭ kiuj vi forprenas de ĉiuj, kion ili havas, kaj proprigas ĝin al vi. La homoj ne scias paciĝi kun la volo de la dioj.
 
-Vinicius estis tro absorbita per la propraj pensoj por rimarki la ironion, vibrantan en la vortoj de Chilo. Tremo de teruro trakuris lin je la nura penso, ke Ligia povus troviĝi meze de tiuąoso, sur tiuj teruraj stratoj, kie oni dispremis sur la tero homajn internaĵojn. Do, kvankam pli ol dek fojojn li jam demandis de Chilo ĉion, kion tiu povis scii, li turniĝis al li ankoraŭ foje:
+Vinicius estis tro absorbita per la propraj pensoj por rimarki la ironion, vibrantan en la vortoj de Chilo. Tremo de teruro trakuris lin je la nura penso, ke Ligia povus troviĝi meze de tiuĥoso, sur tiuj teruraj stratoj, kie oni dispremis sur la tero homajn internaĵojn. Do, kvankam pli ol dek fojojn li jam demandis de Chilo ĉion, kion tiu povis scii, li turniĝis al li ankoraŭ foje:
 
 —ĉu vi ilin vidis en Ostriano per la propraj okuloj?
 
@@ -1334,7 +1334,7 @@ Kaj Petro metis la manon sur lian kapon.
 
 La urbo brulis senĉese. La Granda cirko falis en rubojn, kaj poste en la kvartaloj, kiuj unuaj komencis bruli, falegis tutaj stratoj kaj stratetoj. Post ĉiu tia falo fajraj kolonoj leviĝis momente ĝis la ĉielo. La vento ŝanĝiĝis kaj blovis nun kun grandega forto flanke de la maro, portante al Celio, al Eskvilino kaj Viminalo ondojn da fajro, brulaĵoj kaj karbopecoj.
 
-Oni jam tamen komencis pensi pri savo. Laŭ la ordono de Tigellinus, kiu en la tria tago alkuris el Antiumo, oni komencis detrui la domojn sur Eskvilino, por ke la fajro, renkontinte malplenajn lokojn, mem estingiĝu. i estis tamen vana helpo, entreprenita por savi la ceteron de la urbo, ĉar pri savo de tio, kio jam estis brulanta, oni eĉ ne povis pensi. Oni decidis ankaŭ antaŭgardi kontraŭ pluaj sekvoj de la katastrofo. Kune kun Romo pereis ĝiaj senlimaj riĉaĵoj, pereis la tuta havaĵo de la civitanoj, tiel ke ĉirkaŭ la muroj tendovagis nun centmiloj da kompletaj mizeruloj. Jam en la dua tago malsato sentigis sin al tiu homamaso, ĉar la grandegaj provizoj da nutraĵo, kolektitaj en la urbo, brulis kune kun ĝi, kaj en la ĝenerala ąoso kaj malordiĝo de la oficoj neniu pensis ĝis nun pri venigo de novaj provizoj. Nur post la alveno de Tigellinus oni sendis en Ostion la konformajn ordonojn, sed dume la popolo komencis alpreni ĉiam pli minacan sintenon.
+Oni jam tamen komencis pensi pri savo. Laŭ la ordono de Tigellinus, kiu en la tria tago alkuris el Antiumo, oni komencis detrui la domojn sur Eskvilino, por ke la fajro, renkontinte malplenajn lokojn, mem estingiĝu. i estis tamen vana helpo, entreprenita por savi la ceteron de la urbo, ĉar pri savo de tio, kio jam estis brulanta, oni eĉ ne povis pensi. Oni decidis ankaŭ antaŭgardi kontraŭ pluaj sekvoj de la katastrofo. Kune kun Romo pereis ĝiaj senlimaj riĉaĵoj, pereis la tuta havaĵo de la civitanoj, tiel ke ĉirkaŭ la muroj tendovagis nun centmiloj da kompletaj mizeruloj. Jam en la dua tago malsato sentigis sin al tiu homamaso, ĉar la grandegaj provizoj da nutraĵo, kolektitaj en la urbo, brulis kune kun ĝi, kaj en la ĝenerala ĥoso kaj malordiĝo de la oficoj neniu pensis ĝis nun pri venigo de novaj provizoj. Nur post la alveno de Tigellinus oni sendis en Ostion la konformajn ordonojn, sed dume la popolo komencis alpreni ĉiam pli minacan sintenon.
 
 La domon apud Aqua Appia, en kiu dume loĝis Tigellinus, ĉirkaŭis amasoj da virinoj, kriantaj de mateno ĝis malfrua
 
@@ -1371,7 +1371,7 @@ La fajro atingis dume ĝis Via Nomentana, kaj de ĝi, kun aliiĝo de la vento, t
 
 ses mil pretorianoj, starigitaj batalorde laŭlonge de la vojo, gardis la trankvilecon kaj sekurecon de lia enventuro, tenante kune en certa distanco la ekscititan popolon. La popolo insultis, vere, kriis kaj fajfis je la vido de la cezara anaro, sed ne kuraĝis ĝin ataki. En multaj lokoj aŭdiĝis tamen eĉ aplaŭdoj de ĉifonuloj, kiuj, nenion posedinte, nenion perdis en la brulo, kaj esperis disdonadon de greno, olivoleo, vestoj kaj mono pli malavaran ol ordinare. Fine same la kriojn kaj fajfojn kiel la aplaŭdojn, superbruis la sono de trumpetoj kaj kojnoj, kiujn oni blovis laŭ la ordono de Tigellinus. Nero, pasinte la Ostian pordegon, haltis momente kaj diris: ”Senhejma reĝo de la senhejma gento, kien mi metu nokte mian kapon!”, kaj poste, pasinte tra Clivus Dalphini, li surpaŝis per ŝtuparo pretigita por li la Appian advedukton, kaj post li aŭgustanoj kaj
 
-˛oro de kantistoj, portantaj citrojn, liutojn kaj aliajn muzikajn instrumentojn.
+ĥoro de kantistoj, portantaj citrojn, liutojn kaj aliajn muzikajn instrumentojn.
 
 Kaj ĉiuj retenis la spiron en la brustoj, atendante, ĉu li ne eldiros iajn grandajn vortojn, kiujn por la propra sekureco oni devus memori. Sed li staris solena, silenta, vestita per purpura mantelo kaj per krono el oraj laŭroj, rigardante la furiozan potencon de la flamoj. Kiam Terpnos donis al li oran liuton, li levis la okulojn al la brulruĝa ĉielo, kvazaŭ atendante inspiron.
 
@@ -1386,10 +1386,10 @@ Kaj li levis la manojn supren kaj batinte la kordojn, kantis la vortojn de Priam
 
 —Nesto de miaj patroj, ho lulilo kara! …
 
-En la libera aero, ĉe la bruo de la brulo kaj ĉe la malproksima murmuro de milhomaj amasoj lia voĉo ŝajnis strange pala, tremanta, malforta, kaj la akompano de la ˛oro sonis kiel zumado de muso. Tamen la senatanoj, oficistoj kaj aŭgustanoj, ariĝintaj sur la akvedukto, klinis la kapojn, aŭskultante en silenta admiro Kaj li kantis longe kaj agordis sin ĉiam
+En la libera aero, ĉe la bruo de la brulo kaj ĉe la malproksima murmuro de milhomaj amasoj lia voĉo ŝajnis strange pala, tremanta, malforta, kaj la akompano de la ĥoro sonis kiel zumado de muso. Tamen la senatanoj, oficistoj kaj aŭgustanoj, ariĝintaj sur la akvedukto, klinis la kapojn, aŭskultante en silenta admiro Kaj li kantis longe kaj agordis sin ĉiam
 
 
-pli funebre. En la momentoj, kiam li ĉesis por kapti la spiron, la ˛oro ripetis la lastajn versojn, post kio denove, per gesto lernita de Aliturus, Nero deĵetis de la ŝultro sian tragikan syrma, frapis la kordojn kaj kantis plu. Fininte la antaŭe kompo-nitan kanton, li komencis improvizi, serĉante grandajn kom-parojn en la spektaklo, kiu etendis sin antaŭ li. Kaj lia vizaĝo komencis iĝi jen pala, jen ruĝa. Ne tuŝis lia la pereo de la pa-trourbo, sed li ekstaziĝis kaj emociiĝis pro la patoso de la propraj vortoj tiagrade, ke li subite faligis kun tinto la liuton al la piedoj kaj, ĉirkaŭvolvinte sin per la syrma, restis kvazaŭ ŝtoniĝinta, simila al unu el tiuj statuoj de Niobidoj, kiuj ornamis la korton de Palatino.
+pli funebre. En la momentoj, kiam li ĉesis por kapti la spiron, la ĥoro ripetis la lastajn versojn, post kio denove, per gesto lernita de Aliturus, Nero deĵetis de la ŝultro sian tragikan syrma, frapis la kordojn kaj kantis plu. Fininte la antaŭe kompo-nitan kanton, li komencis improvizi, serĉante grandajn kom-parojn en la spektaklo, kiu etendis sin antaŭ li. Kaj lia vizaĝo komencis iĝi jen pala, jen ruĝa. Ne tuŝis lia la pereo de la pa-trourbo, sed li ekstaziĝis kaj emociiĝis pro la patoso de la propraj vortoj tiagrade, ke li subite faligis kun tinto la liuton al la piedoj kaj, ĉirkaŭvolvinte sin per la syrma, restis kvazaŭ ŝtoniĝinta, simila al unu el tiuj statuoj de Niobidoj, kiuj ornamis la korton de Palatino.
 
 
 Post mallonga momento da silento tondris uragano da aplaŭdoj. Sed de malproksime respondis al ĝi muĝado de la amaso. Nun neniu jam dubis, ke la cezaro mem ordonis bruligi la urbon por fari al si spektaklon kaj kanti ĉe ĝi kantojn.
@@ -1604,7 +1604,7 @@ Fine li komencis rakonti al ŝi, kiel li alkuris el Antiumo, kiel li serĉis ŝi
 
 —Sed nun, — li diris, — kiam mi vin retrovis, mi ne lasos vin ĉi tie, kontraŭ tiu fajro kaj la furiozaj amasoj. Homoj murdas sin reciproke apud la muroj, sklavoj ribelas kaj rabas. Dio sola scias, kiaj novaj plagoj povas ankoraŭ frapi Romon. Sed mi savos vin, Ligia, kaj mi savos vin ĉiujn. Ho mia kara! … ĉu vi volas, Ligia, kaj vi ĉiuj, iri kun mi Antiumon? Tie ni prenos ŝipon kaj veturos Sicilion. Miaj posedaĵoj estas viaj posedaĵoj, miaj domoj estas viaj domoj. Aŭskultu min! En Sicilio ni trovos la Aulusojn, mi redonos vin al Pomponia kaj poste prenos vin el ŝiaj manoj. Vi ja, carissima, ne timas min plu. Bapto ankoraŭ ne lavis min, sed demandu Petron, ĉu antaŭ momento, irante al vi, mi ne diris, ke mi volas esti vera konfesanto de Kristo, kaj ĉu mi lin ne petis, ke li baptu min, eĉ en tiu ĉi kabano de la fosisto. Fidu al mi, Ligia, kaj vi ĉiuj fidu al mi.
 
-Ligia aŭskultis kun lumanta vizaĝo liajn vortojn. ĉiuj ili ĉi tie, antaŭe pro persekutoj flanke de la judoj, kaj nun pro la brulo kająoso, kaŭzita de la katastrofo, vivis efektive en senĉesa necerteco kaj timo. Forveturo en la trankvilan Sicilion prezentus finon de ĉiuj maltrankviloj kaj kune komencus
+Ligia aŭskultis kun lumanta vizaĝo liajn vortojn. ĉiuj ili ĉi tie, antaŭe pro persekutoj flanke de la judoj, kaj nun pro la brulo kajĥoso, kaŭzita de la katastrofo, vivis efektive en senĉesa necerteco kaj timo. Forveturo en la trankvilan Sicilion prezentus finon de ĉiuj maltrankviloj kaj kune komencus
 
 
 novan epokon de feliĉo en ilia vivo. Plie, se Vinicius volus kunpreni nur Ligian solan, ŝi certe kontraŭstarus al la tento, ne volante forlasi Petron la apostolon kaj Linuson, sed Vinicius diris ja al ili: ”Iru kun mi! miaj posedaĵoj estas viaj posedaĵoj, miaj domoj estas viaj domoj!”
@@ -1792,7 +1792,7 @@ Petronius jam estis dironta: ”Nomu min prefekto de la pretorio, kaj mi transdo
 
 Li do diris:
 
-—Mi konsilas veturi Aąjon.
+—Mi konsilas veturi Aĥjon.
 
 —Ha, — respondis Nero, — mi atendis de vi ion pli. La senato min malamegas. Se mi forveturos, kiu povas garantii, ke ili ne ribelos kontraŭ mi kaj ne proklamos iun alian cezaro?
 
@@ -1803,7 +1803,7 @@ La popolo estis al mi iam fidela, sed nun ĝi sekvos ilin … Je Hadeso! se tiu 
 
 Sed Nero komencis plendi:
 
-—Kion mi havas de Romo kaj de la romanoj? Oni aŭskultus min en Aąjo. ĉi tie ĉirkaŭas min nur perfido. ĉiuj min forlasas! kaj vi ankaŭ estas pretaj min perfidi! Mi scias tion, mi scias! Vi eĉ ne pensas, kion diros pri vi la postaj generacioj, se vi forlasos tian artiston kiel mi.
+—Kion mi havas de Romo kaj de la romanoj? Oni aŭskultus min en Aĥjo. ĉi tie ĉirkaŭas min nur perfido. ĉiuj min forlasas! kaj vi ankaŭ estas pretaj min perfidi! Mi scias tion, mi scias! Vi eĉ ne pensas, kion diros pri vi la postaj generacioj, se vi forlasos tian artiston kiel mi.
 
 ĉe tio li manfrapis la frunton kaj kriis:
 
@@ -1856,7 +1856,7 @@ Li komencis tamen paroli facilmaniere kaj senzorge, kiel li parolis ordinare, kr
 —Vi trovis do la viktimojn! Bone! Vi povas eĉ sendi ilin sur arenojn aŭ vesti per la ”doloraj tunikoj”. Ankaŭ bone! Sed aŭskultu min: vi havas la aŭtoritaton, vi havas la pretorianojn, vi havas la forton, estu do sinceraj, tiam almenaŭ, kiam neniu vin aŭdas. Trompu la popolon, sed ne vin mem. Transdonu al la popolo la kristanojn, kondamnu ilin al torturoj laŭ via plaĉo, havu tamen la kuraĝon diri al vi, ke ne ili bruligis Romon! … Fi! Vi nomas min arbitro de eleganteco, do mi de-klaras, ke mi malamas mizerajn komediojn. Fi! Ha kiel ĉio tio memorigas al mi la teatrajn budojn apud Porta Asinaria, kie la aktoroj, por distri la antaŭurban publikon, ludas diojn kaj
 
 
-reĝojn, kaj post la spektaklo trinkas acidan vinon kun cepo aŭ ricevas batojn. Estu vere dioj kaj reĝoj, ĉar mi diras al vi, ke vi povas al vi permesi tion. Koncerne vin, cezaro, vi minacis nin per la juĝo de la postaj generacioj, sed pensu, ke ili juĝos vin ankaŭ. Je la dia Klio! Nero la mondreganto, Nero la dio bruligis Romon, ĉar li estis tiel potenca sur la tero kiel Zeŭso sur Olimpo. Nero la poeto tiel amis poezion, ke li oferis por ĝi la patrujon! De la komenco de la mondo neniu faris ion similan. Mi petegas vin, en la nomo de la naŭ Libetridoj, ne rezignu tian gloron, ĉar kantoj pri vi sonos ĝis la fino de la jarcentoj. Kio estos kompare kun vi Priamo? kio Agamemno-no? kio A˛ilo? kio la dioj mem? Ne gravas, ĉu la bruligo de Romo estas faro bona, sed ĝi estas granda kaj eksterordinara! Kaj krome mi diras al vi, ke la popolo ne levos kontraŭ vin la manon. Malvere! Havu kuraĝon! gardu vin de faroj malin-daj je vi, ĉar minacas al vi nur tio, ke la postaj generacioj povos diri: ”Nero bruligis Romon, sed estante malgrandanima cezaro kaj malgrandanima poeto, li malkonfesis sian grandan faron pro timo kaj ŝarĝis per la kulpo senkulpulojn!”
+reĝojn, kaj post la spektaklo trinkas acidan vinon kun cepo aŭ ricevas batojn. Estu vere dioj kaj reĝoj, ĉar mi diras al vi, ke vi povas al vi permesi tion. Koncerne vin, cezaro, vi minacis nin per la juĝo de la postaj generacioj, sed pensu, ke ili juĝos vin ankaŭ. Je la dia Klio! Nero la mondreganto, Nero la dio bruligis Romon, ĉar li estis tiel potenca sur la tero kiel Zeŭso sur Olimpo. Nero la poeto tiel amis poezion, ke li oferis por ĝi la patrujon! De la komenco de la mondo neniu faris ion similan. Mi petegas vin, en la nomo de la naŭ Libetridoj, ne rezignu tian gloron, ĉar kantoj pri vi sonos ĝis la fino de la jarcentoj. Kio estos kompare kun vi Priamo? kio Agamemno-no? kio Aĥilo? kio la dioj mem? Ne gravas, ĉu la bruligo de Romo estas faro bona, sed ĝi estas granda kaj eksterordinara! Kaj krome mi diras al vi, ke la popolo ne levos kontraŭ vin la manon. Malvere! Havu kuraĝon! gardu vin de faroj malin-daj je vi, ĉar minacas al vi nur tio, ke la postaj generacioj povos diri: ”Nero bruligis Romon, sed estante malgrandanima cezaro kaj malgrandanima poeto, li malkonfesis sian grandan faron pro timo kaj ŝarĝis per la kulpo senkulpulojn!”
 
 La vortoj de Petronius forte impresis ordinare Neron, sed ĉi foje Petronius mem ne faris al si iluziojn, ĉal li komprenis, ke tio, kion li diras, estas la lasta rimedo, kiu povas, vere, en favora okazo savi la kristanojn, sed pli certe ankoraŭ povas pereigi lin mem. Li ne hezitis tamen, ĉar li faris ĝin por Vinicius, kiun li amis, kaj por la hazardo, per kiu li ludis. ”La kuboj estas ĵetitaj,” li diris al si, ”kaj mi vidos, kiom la timo pri la propra kapo superos en la simio la gloramon.”
 
@@ -1915,9 +1915,9 @@ Petronius revenis hejmen, kaj Nero kun Tigellinus trairis en la atrium de Poppĝ
 
 Estis tie du rabenoj el Transtibro, vestitaj per longaj, solenaj vestoj, kun mitroj sur la kapoj, juna skribisto, ilia helpanto, kaj Chilo. Je la vido de la cezaro la pastroj paliĝis pro emocio kaj, levinte la manojn al la nivelo de la ŝultroj, klinis ĝis ili la kapojn.
 
-—Saluton al vi, monar˛o de monar˛oj kaj reĝo de reĝoj, —
+—Saluton al vi, monarĥo de monarĥoj kaj reĝo de reĝoj, —
 
-diris la pli aĝa. — Saluton al vi, reganto de la tero, zorganto de la elektita popolo kaj cezaro, leono inter la homoj, kies regado estas kiel la suna lumo kaj kiel libana cedro kaj kiel palmo kaj tiel jerią balzamo! …
+diris la pli aĝa. — Saluton al vi, reganto de la tero, zorganto de la elektita popolo kaj cezaro, leono inter la homoj, kies regado estas kiel la suna lumo kaj kiel libana cedro kaj kiel palmo kaj tiel jeriĥ balzamo! …
 
 —Vi ne nomas min dio? — demandis la cezaro.
 
@@ -2152,7 +2152,7 @@ Se oni sendos ne pli ol dek homojn por ŝin kapti, — li pensis,
 
 La eniro de Eunice interrompis lian meditadon. Je ŝia vido ĉiuj liaj embarasoj kaj zorgoj malaperis for. Li forgesis la cezaron, la malfavoron, kiu lin trafis, la malnoblajn aŭgustanojn, la persekutadon, minacantan al la kristanoj, Viniciuson kaj Ligian, kaj rigardis sole ŝin per okuloj de estetikulo, kiu adoras belan formon, kaj de amanto, al kiu el tiu formo spiras amo. ŝi, vestita per travidebla Coa vestis, el sub kiu trabri-lis ŝia roza korpo, estis efektive belega kiel diino. Sentante sin krom tio adorata kaj amante lin per la tuta animo, ĉiam avida je liaj karesoj, ŝi komencis flami de ĝojo, kvazaŭ ne kon-kubino ŝi estus, sed senkulpa knabino.
 
-—Kion vi diros, ˘arito? — demandis Petronius, etendante al ŝi la brakojn.
+—Kion vi diros, Ĥarito? — demandis Petronius, etendante al ŝi la brakojn.
 
 Kaj ŝi, klinante al li sian oran kapon, respondis:
 
@@ -2464,7 +2464,7 @@ Kaj, preminte la manon al Petronius, li diris al li:
 
 —Venu, — respondis Petronius.
 
-En la sama momento sub la tero kaj trans la dikaj muroj aŭdigis kantado. La kanto, komence malklara kaj obtuza, kreskis ĉiam pli. Voĉoj viraj, virinaj kaj infanaj ligis sin en unu harmonian ˛oron. La tuta malliberejo komencis en la silento de la krepusko kanti kiel harpo. Sed tio ne estis voĉoj de plendo, nek de malespero. Kontraŭe, sonis en ili ĝojo kaj triumfo.
+En la sama momento sub la tero kaj trans la dikaj muroj aŭdigis kantado. La kanto, komence malklara kaj obtuza, kreskis ĉiam pli. Voĉoj viraj, virinaj kaj infanaj ligis sin en unu harmonian ĥoron. La tuta malliberejo komencis en la silento de la krepusko kanti kiel harpo. Sed tio ne estis voĉoj de plendo, nek de malespero. Kontraŭe, sonis en ili ĝojo kaj triumfo.
 
 La soldatoj rigardis sin reciproke kun miro. Sur la ĉielo aperis la unuaj oraj kaj rozaj briloj de la tagiĝo.
 
@@ -2480,7 +2480,7 @@ devis partopreni la tuta loka loĝantaro. Oni venigis elefantojn kaj tigrojn el 
 
 La ĝojekscitita popolo helpis al la vigiloj kaj pretorianoj kapti la kristanojn. Tio ne estis afero malfacila, ĉar tutaj iliaj aroj, tendostarantaj ankoraŭ kune kun la aliaj loĝantoj meze de la ĝardenoj, laŭte konfesis sian kredon. Kiam oni ilin ĉir-kaŭis, ili surgenuiĝis kaj, kantante kantojn, lasis sin forkapti sen ia kontraŭstaro. Sed ilia pacienco grandigis nur la koleron de la popolo, kiu, ne komprenante ĝian kialon, atribuis
 
-ĝin al ilia ŝtonkoreco kaj krimobstineco. Furiozo ekregis la persekutantojn. Okazis iafoje, ke la amaso rabis kristanojn el la manoj de soldatoj kaj disŝiris ilin per la propraj manoj; virinojn oni trenis je la haroj en malliberejojn; al infanoj oni frakasis la kapojn kontraŭ ŝtonoj. Miloj da homoj tage kaj nokte trakuris hurlante la stratojn. Oni serĉis novajn viktimojn inter ruinoj, en kamenoj kaj en keloj. Antaŭ la malliberejoj, ĉe fajroj, ĉirkaŭ bareloj kun vino, oni dancis bakąjn dancojn. Vespere oni aŭskultis kun ravekscito tondrosimilajn muĝojn, kiuj sonis tra la tuta urbo. La malliberejoj estis plenegaj de miloj da homoj. kaj ĉiutage ankoraŭ la stratamaso kaj la pretorianoj alpelis novajn viktimojn. Kompato estingiĝis. ŝajnis, ke la homoj forgesis paroli kaj en sovaĝa frenezo memoris nur unu solan krion: ”la kristanojn al leonoj!”
+ĝin al ilia ŝtonkoreco kaj krimobstineco. Furiozo ekregis la persekutantojn. Okazis iafoje, ke la amaso rabis kristanojn el la manoj de soldatoj kaj disŝiris ilin per la propraj manoj; virinojn oni trenis je la haroj en malliberejojn; al infanoj oni frakasis la kapojn kontraŭ ŝtonoj. Miloj da homoj tage kaj nokte trakuris hurlante la stratojn. Oni serĉis novajn viktimojn inter ruinoj, en kamenoj kaj en keloj. Antaŭ la malliberejoj, ĉe fajroj, ĉirkaŭ bareloj kun vino, oni dancis bakĥjn dancojn. Vespere oni aŭskultis kun ravekscito tondrosimilajn muĝojn, kiuj sonis tra la tuta urbo. La malliberejoj estis plenegaj de miloj da homoj. kaj ĉiutage ankoraŭ la stratamaso kaj la pretorianoj alpelis novajn viktimojn. Kompato estingiĝis. ŝajnis, ke la homoj forgesis paroli kaj en sovaĝa frenezo memoris nur unu solan krion: ”la kristanojn al leonoj!”
 
 
 Venis strange varmegaj tagoj kaj noktoj tiel sufokaj, kiaj estis neniam antaŭe: la aero mem estis kvazaŭ saturita per furiozo, sango kaj krimo.
@@ -2629,7 +2629,7 @@ Poste, turninte sin en la direkton, de kie aŭdiĝis la unua plendo, li komencis
 
 —Kial vi plendas? … Dio mem subiĝis al sufero kaj morto, kaj vi volas, ke Li vin ŝirmu kontraŭ ĝi? Ho malgrandfiduloj!
 
-ĉu vi ne komprenis Lian instruon, ĉu nur tiun solan vivon Li promesis al vi? Jen Li venas al vi kaj diras: ”Iru Mian vojon”, jen Li levas vin al Si, kaj vi kroĉiĝas permane al la tero, vokante: ”Sinjoro, savu!” Mi, polvo antaŭ Dio, sed antaŭ vi apostolo de Dio kaj Lia reprezentanto, diras al vi en la nomo de Kristo: Ne morto estas antaŭ vi, sed vivo, ne torturoj, sed senlimaj ĝojoj, ne ĝemoj kaj larmoj, sed kantado, ne mallibereco, sed regado! Mi, apostolo de Dio, diras al vi, vidvino: via filo ne mortos, sed naskiĝos en gloro al eterna vivo kaj vi kuniĝos kun li! Al vi, patro, al kiu la kaptistoj malhonorigis la senkul-pajn filinojn, mi promesas, ke vi retrovos ilin pli blankaj ol la lilioj de ˘ebrono! Al vi, patrinoj, kiujn oni forkaptos de la infanoj, al vi, kiuj perdos la patrojn, al vi, kiuj plendas, al vi, kiuj rigardos la morton de viaj amatoj, al vi, zorgoplenaj, malfeliĉaj, teruritaj, kaj al al vi, mortontaj en la nomo de Kristo, mi diras, ke vi leviĝos kvazaŭ el dormo al feliĉa maldormo kaj
+ĉu vi ne komprenis Lian instruon, ĉu nur tiun solan vivon Li promesis al vi? Jen Li venas al vi kaj diras: ”Iru Mian vojon”, jen Li levas vin al Si, kaj vi kroĉiĝas permane al la tero, vokante: ”Sinjoro, savu!” Mi, polvo antaŭ Dio, sed antaŭ vi apostolo de Dio kaj Lia reprezentanto, diras al vi en la nomo de Kristo: Ne morto estas antaŭ vi, sed vivo, ne torturoj, sed senlimaj ĝojoj, ne ĝemoj kaj larmoj, sed kantado, ne mallibereco, sed regado! Mi, apostolo de Dio, diras al vi, vidvino: via filo ne mortos, sed naskiĝos en gloro al eterna vivo kaj vi kuniĝos kun li! Al vi, patro, al kiu la kaptistoj malhonorigis la senkul-pajn filinojn, mi promesas, ke vi retrovos ilin pli blankaj ol la lilioj de Ĥebrono! Al vi, patrinoj, kiujn oni forkaptos de la infanoj, al vi, kiuj perdos la patrojn, al vi, kiuj plendas, al vi, kiuj rigardos la morton de viaj amatoj, al vi, zorgoplenaj, malfeliĉaj, teruritaj, kaj al al vi, mortontaj en la nomo de Kristo, mi diras, ke vi leviĝos kvazaŭ el dormo al feliĉa maldormo kaj
 
 
 kvazaŭ el nokto en la tagiĝo de Dio. En la nomo de Kristo, falu la vualo de viaj okuloj kaj ekflamu viaj koroj!
@@ -2820,7 +2820,7 @@ Tuj eksvarmis ĉirkaŭ li vizioj. ŝajnis al li, ke en nokto li portas en la bra
 
 Poste la bildoj komencis miksi sin antaŭ liaj okuloj. Li vidis sonĝe Neron kaj Popĝan, tenanta en la brakoj la malgrandan Rufiuson kun sanganta frunto, kiun lavis Petronius, kaj Tigellinuson, surŝutantan per cindro tablojn, kovritajn per multekostaj manĝaĵoj, kaj Viteliuson, glutegantan tiujn manĝaĵojn, kaj multajn aliajn aŭgustanojn, sidantajn ĉe la festeno.
 
-Li mem kuŝis apud Ligia, sed inter la tabloj paŝis leonoj, de kies palflavaj barboj gutis sango. Ligia petis, ke li ŝin elkonduku, sed lin regis senforteco tiel granda, ke li ne povis eĉ moviĝi. Poste en liaj vizioj sekvisąoso ankoraŭ pli granda, kaj fine ĉio profundiĝis en plenan mallumon.
+Li mem kuŝis apud Ligia, sed inter la tabloj paŝis leonoj, de kies palflavaj barboj gutis sango. Ligia petis, ke li ŝin elkonduku, sed lin regis senforteco tiel granda, ke li ne povis eĉ moviĝi. Poste en liaj vizioj sekvisĥoso ankoraŭ pli granda, kaj fine ĉio profundiĝis en plenan mallumon.
 
 El la profunda dormo vekis lin nur la suna brulego kaj la krioj, kiuj sonis tuj apud la loko, kie li sidis. Vinicius frotis la okulojn: la strato svarmis de homoj, sed du kuristoj, vestitaj per flavaj tunikoj, dispuŝis per longaj kanoj la amason, kriante kaj farante lokon por luksa portilo, kiun portis kvar egiptaj sklavoj.
 
@@ -2962,7 +2962,7 @@ Sed en la tria tago la cezaro ordonis al ŝi veni al festeno, do, vestinte sin p
 
 Antaŭ ol la Flaviusoj starigis Koloseon, oni konstruis la amfiteatrojn en Romo plejparte el ligno, kaj tial preskaŭ ĉiuj forbrulis en la fajrego. Nero tamen, por aranĝi la prome-sitajn cirkoludojn, ordonis starigi kelkajn novajn kaj inter ili unu grandegan, por kies konstruo oni komencis, tuj post la estingo de la fajro, venigi per la maro kaj Tibro potencajn ar-botrunkojn, dehakitajn sur la deklivoj de Atlaso. ĉar la ludoj devis superi ĉiujn antaŭajn per sia brileco kaj nombro de viktimoj, oni aldonis vastajn tenejojn por la homoj kaj bestoj.
 
-Miloj da metiistoj laboris ĉe la konstruado tage kaj nokte. Oni konstruis kaj ornamis senripoze. La popolo rakontis al si mirindaĵojn pri la apogoj, inkrustitaj per bronzo, sukceno, eburo, perlamoto kaj ŝelo de transmaraj testudoj. Kanaloj, kon-dukitaj laŭlonge de la vicoj, plenigotaj per glacia akvo, celis konservi en la konstruaĵo agrablan malvarmon eĉ dum plej brula vetero. Grandega purpura velarium ŝirmis kontraŭ la sunradioj. Inter la vicoj oni starigis incensilojn por bruligi arabajn aromaĵojn; supre oni lokis aparatojn surŝprucontajn la rigardantojn per safrana akvo kaj verbeno. La famaj ar˛i-tektoj, Severus kaj Celer, streĉis sian tutan scion por starigi amfiteatron senkomparan kaj kune povantan enteni tian nombron da scivoluloj, kian povis ĝis nun enteni neniu el la konataj amfiteatroj.
+Miloj da metiistoj laboris ĉe la konstruado tage kaj nokte. Oni konstruis kaj ornamis senripoze. La popolo rakontis al si mirindaĵojn pri la apogoj, inkrustitaj per bronzo, sukceno, eburo, perlamoto kaj ŝelo de transmaraj testudoj. Kanaloj, kon-dukitaj laŭlonge de la vicoj, plenigotaj per glacia akvo, celis konservi en la konstruaĵo agrablan malvarmon eĉ dum plej brula vetero. Grandega purpura velarium ŝirmis kontraŭ la sunradioj. Inter la vicoj oni starigis incensilojn por bruligi arabajn aromaĵojn; supre oni lokis aparatojn surŝprucontajn la rigardantojn per safrana akvo kaj verbeno. La famaj arĥi-tektoj, Severus kaj Celer, streĉis sian tutan scion por starigi amfiteatron senkomparan kaj kune povantan enteni tian nombron da scivoluloj, kian povis ĝis nun enteni neniu el la konataj amfiteatroj.
 
 Tial do en la tago, en kiu devis komenciĝi la unua ludus
 
@@ -2974,7 +2974,7 @@ kaj denove formiĝis partioj jen de samnitoj, jen de gaŭloj, jen de mirmilonoj,
 
 Multajn el ili oni konis persone kaj ĉiumomente aŭdiĝis la krioj: ”Saluton, Furnius! saluton, Leo! saluton, Maximus! saluton, Diomedes!” Junaj knabinoj levis al ili okulojn plenajn de amo, kaj ili serĉis rigarde, kiu estas la plej bela, kaj parolis al ili per ŝercaj vortoj, kvazaŭ neniu zorgo pezus super ili, sendante mankisojn aŭ vokante: ”Karesu, antaŭ ol la morto min karesos!” Poste ili malaperis en la pordegoj, el kiuj multaj estis neniam reelirontaj. Sed ĉiam novaj kaŭzoj distris la atenton de la amaso. Post la gladiatoroj iris mastigophori, t. e.
 
-homoj armitaj per vipoj, kies devo estis vipi kaj stimuli la batalantojn. Poste muloj tiris al la spoliarium tutajn vicojn da veturiloj, sur kiuj estis metitaj amasoj da lignaj ĉerkoj. Je tiu vido ĝojis la popolo, konjektante el ilia nombro pri la grandeco de la spektaklo. Plue pasis homoj, kiuj devis finmortigi la vunditojn, alivestitaj tiel, ke ĉiu similis al ˘arono aŭ al Merkuro, poste homoj gardantaj ordon en la cirko, disdonan-taj la sidlokojn, poste sklavoj disportantaj manĝaĵojn kaj malvarmajn trinkaĵojn, fine pretorianoj, kiujn ĉiu cezaro ĉiam havis apude en amfiteatro.
+homoj armitaj per vipoj, kies devo estis vipi kaj stimuli la batalantojn. Poste muloj tiris al la spoliarium tutajn vicojn da veturiloj, sur kiuj estis metitaj amasoj da lignaj ĉerkoj. Je tiu vido ĝojis la popolo, konjektante el ilia nombro pri la grandeco de la spektaklo. Plue pasis homoj, kiuj devis finmortigi la vunditojn, alivestitaj tiel, ke ĉiu similis al Ĥarono aŭ al Merkuro, poste homoj gardantaj ordon en la cirko, disdonan-taj la sidlokojn, poste sklavoj disportantaj manĝaĵojn kaj malvarmajn trinkaĵojn, fine pretorianoj, kiujn ĉiu cezaro ĉiam havis apude en amfiteatro.
 
 Oni malfermis fine la vomitoria kaj la amasoj ĵetegis sin internen. Sed tiel multegaj estis la alvenintoj, ke ili fluis kaj
 
@@ -3091,7 +3091,7 @@ sed inter la ludantoj estis ankaŭ tiaj, kiuj vetodonis konsi-derindajn sumojn p
 Efektive, kiam aŭdiĝis la timigaj sonoj de la trumpetoj, en la amfiteatro ekregis la silento de atendo. Miloj da okuloj di-1 Peractum est.
 
 
-rektis sin al la granda pordego, al kiu proksimiĝis homo, alivestita kiel ˘arono, kaj meze de la ĝenerala silento frapis ĝin trifoje per martelo, kvazaŭ vokante al morto tiujn, kiuj estis kaŝitaj post ĝi. Poste malfermiĝis malrapide ambaŭ duonoj de la pordego, montrante nigran faŭkon, el kiu sur la luman arenon komencis eliri la gladiatoroj. Ili iris taĉmente, po dudek kvin homoj, aparte tracianoj aparte mirmilonoj, samnitoj, gaŭloj, ĉiuj peze armitaj, kaj fine retiarii, tenantaj en unu ma-no reton, en la alia tridenton. Je ilia vido tie kaj ie sur la benkoj aŭdiĝis aplaŭdoj, kiuj baldaŭ ŝanĝis sin en unu grandan kaj daŭran uraganon. De supre ĝis malsupre oni vidis brilantajn vizaĝojn, aplaŭdantajn manojn kaj buŝojn, el kiuj eliĝis krioj. Ili dume ĉirkaŭiris la tutan arenon per paŝo egalritma kaj elasta, flagrante per glavoj kaj riĉaj armaĵoj, poste haltis antaŭ la imperiestra podio, fieraj, trankvilaj kaj brilaj. Akra sono de korno silentigis la aplaŭdojn; tiam la luktistoj etendis supren la dekstrajn brakojn kaj levante la okulojn kaj la kapojn al la cezaro, komencis voki, aŭ pli ĝuste, kanti per tiriĝemaj voĉoj:
+rektis sin al la granda pordego, al kiu proksimiĝis homo, alivestita kiel Ĥarono, kaj meze de la ĝenerala silento frapis ĝin trifoje per martelo, kvazaŭ vokante al morto tiujn, kiuj estis kaŝitaj post ĝi. Poste malfermiĝis malrapide ambaŭ duonoj de la pordego, montrante nigran faŭkon, el kiu sur la luman arenon komencis eliri la gladiatoroj. Ili iris taĉmente, po dudek kvin homoj, aparte tracianoj aparte mirmilonoj, samnitoj, gaŭloj, ĉiuj peze armitaj, kaj fine retiarii, tenantaj en unu ma-no reton, en la alia tridenton. Je ilia vido tie kaj ie sur la benkoj aŭdiĝis aplaŭdoj, kiuj baldaŭ ŝanĝis sin en unu grandan kaj daŭran uraganon. De supre ĝis malsupre oni vidis brilantajn vizaĝojn, aplaŭdantajn manojn kaj buŝojn, el kiuj eliĝis krioj. Ili dume ĉirkaŭiris la tutan arenon per paŝo egalritma kaj elasta, flagrante per glavoj kaj riĉaj armaĵoj, poste haltis antaŭ la imperiestra podio, fieraj, trankvilaj kaj brilaj. Akra sono de korno silentigis la aplaŭdojn; tiam la luktistoj etendis supren la dekstrajn brakojn kaj levante la okulojn kaj la kapojn al la cezaro, komencis voki, aŭ pli ĝuste, kanti per tiriĝemaj voĉoj:
 
 ”Ave, cĝsar imperator!
 
@@ -3151,12 +3151,12 @@ Lannio konvulsiis dum ioma tempo kiel buĉita bovo, kaj batis la sablon per la p
 Merkuro ne bezonis kontroli per ardanta feraĵo, ĉu li vivas ankoraŭ. Tuj oni forigis lin kaj ekluktis aliaj paroj, post kies paso flamis nur la batalo de la tutaj taĉmentoj. La popolo partoprenis ĝin per la animo, koro kaj okuloj: ĝi kriegis, muĝis, fajfis, aplaŭdis, ridis, stimulis la batalantojn, frenezis. Sur la
 
 
-areno la gladiatoroj, dividitaj en du partiojn, batalis kun la furiozo de sovaĝaj bestoj: brusto frapis bruston, korpoj kuntordis sin en morta ĉirkaŭbrako, krakis en la artikoj potencaj kruroj, glavoj dronis en brustoj kaj ventroj, palaj buŝoj ŝprucigis sangon sur la sablon. Kelkdek novulojn ekregis en la fino tia teruro, ke elŝirinte sin el laąoso, ili komencis forkuri, sed la mastigophori repelis ilin en la batalon per siaj plumbofinitaj vipoj. Sur la sablo formiĝis grandaj, malhelaj makuloj; ĉiam pli da nudaj kaj armitaj korpoj kuŝis unu apud alia sur la sablo kiel garboj. Vivantoj batalis sur la kadavroj, falpuŝiĝis pro armaĵoj, ŝildoj, vundis la piedojn per rompitaj armiloj kaj falis. La popolo frenezis pro ĝojo, ebriiĝis per morto, spiris ĝin, satigis per ĝia bildo la okulojn kaj kun volupto sorbis en la pulmojn ĝiajn odorojn.
+areno la gladiatoroj, dividitaj en du partiojn, batalis kun la furiozo de sovaĝaj bestoj: brusto frapis bruston, korpoj kuntordis sin en morta ĉirkaŭbrako, krakis en la artikoj potencaj kruroj, glavoj dronis en brustoj kaj ventroj, palaj buŝoj ŝprucigis sangon sur la sablon. Kelkdek novulojn ekregis en la fino tia teruro, ke elŝirinte sin el laĥoso, ili komencis forkuri, sed la mastigophori repelis ilin en la batalon per siaj plumbofinitaj vipoj. Sur la sablo formiĝis grandaj, malhelaj makuloj; ĉiam pli da nudaj kaj armitaj korpoj kuŝis unu apud alia sur la sablo kiel garboj. Vivantoj batalis sur la kadavroj, falpuŝiĝis pro armaĵoj, ŝildoj, vundis la piedojn per rompitaj armiloj kaj falis. La popolo frenezis pro ĝojo, ebriiĝis per morto, spiris ĝin, satigis per ĝia bildo la okulojn kaj kun volupto sorbis en la pulmojn ĝiajn odorojn.
 
 La venkitoj kuŝis preskaŭ ĉiuj mortaj. Apenaŭ kelkaj vunditoj genuiiĝis en la mezo de la areno kaj, ŝanceliĝante, etendis la manojn al la rigardantoj, petante kompaton. Al la ven-kintoj oni disdonis premiojn, laŭrokronojn, olivarbajn branĉetojn, kaj sekvis momento de ripozo, kiu laŭ la ordono de la ĉiopova cezaro ŝanĝis sin en festenon. En la incensiloj oni bruligis aromaĵojn. ŝprucigistoj pluvigis sur la popolon roson safranan kaj violan. Oni disportis malvarmajn trinkaĵojn, ros-titajn viandojn, dolĉajn kukaĵojn, vinon, olivoleon kaj fruk-tojn. La popolo manĝegis, interbabilis kaj kriis honore al la cezaro por lin inklinigi al des pli granda malavareco. Efektive, kiam oni satigis la malsaton kaj soifon, centoj da sklavoj enportis korbojn, plenajn de donacoj; knabetoj, alivestitaj kiel amoroj, elprenis el ili diversajn objektojn kaj disĵetis ambaŭmane inter la benkojn. En la momento, kiam estis disdonataj loteriaj tesserĝ, komenciĝis batalo: la homoj interpuŝis sin,
 
 
-renversis, piedpremis unu aliajn, vokis helpon, saltis trans benkovicoj kaj sufokiĝis en la terura interpremo, ĉar kiu ricevis feliĉan numeron, povis gajni eĉ domon kun ĝardeno, sklavon, luksan vestaĵon aŭ maloftan sovaĝan beston, kiun li poste vendis en amfiteatron. Pro tiuj kaŭzoj iĝis tiająosoj, ke multfoje pretorianoj devis enkonduki ordon, kaj post ĉiu disdonado oni elportis el la rigardejo homojn kun rompitaj brakoj, kruroj, aŭ mortsufokitajn en la interpremo.
+renversis, piedpremis unu aliajn, vokis helpon, saltis trans benkovicoj kaj sufokiĝis en la terura interpremo, ĉar kiu ricevis feliĉan numeron, povis gajni eĉ domon kun ĝardeno, sklavon, luksan vestaĵon aŭ maloftan sovaĝan beston, kiun li poste vendis en amfiteatron. Pro tiuj kaŭzoj iĝis tiajĥosoj, ke multfoje pretorianoj devis enkonduki ordon, kaj post ĉiu disdonado oni elportis el la rigardejo homojn kun rompitaj brakoj, kruroj, aŭ mortsufokitajn en la interpremo.
 
 La pli riĉaj el la rigardantoj tamen ne partoprenis en la batalo pro la tesserĝ. La aŭgustanoj amuzis sin ĉi foje per la vido de Chilo kaj per mokado je vanaj penoj, kiujn li faris por montri al la homoj, ke batalon kaj sangoverŝadon li povas rigardi egale kiel ĉiu alia. Vane tamen la malfeliĉa greko kuntiris la brovojn, mordis la lipojn kaj premis la pugnojn tiel, ke la ungoj eniĝis en la manojn. Same lia greka naturo, kiel lia persona timemo ne elportis tiajn spektaklojn. Lia vizaĝo paliĝis, gutoj da ŝvito perlokovris la frunton, la lipoj bluigis, en-profundiĝis la okuloj, la dentoj komencis klaki kaj la korpon atakis tremado. Post la batalo li iom rekonsciiĝis, kaj kiam oni lin mokpikis, regis lin subita kolero kaj malespere li komencis respondi la pikojn.
 
@@ -3212,7 +3212,7 @@ Venis la vico por la kristanoj. Sed ĉar tio estis por la popolo nova spektaklo 
 
 Dume la suno leviĝis alten kaj ĝiaj radioj, filtritaj tra la purpura velarium, plenigis la amfiteatron per sanga lumo. La sablo alprenis fajran koloron kaj en tiuj briloj, en la homaj vizaĝoj, same kiel en la malplena spaco de la areno, pleniĝonta post momento per homa sufero kaj besta furiozo, estis io timiga. ŝajnis, ke en la aero ŝvebas teruro kaj morto. La amaso, ordinare gaja, sub la influo de la malamo, obstinis en silento. La vizaĝoj havis malamikan esprimon.
 
-Subite la prefekto donis la signon: tiam aperis la sama maljunulo, alivestita kiel ˘arono, kiu vokis al morto la gladiatorojn, kaj trairinte per malrapidaj paŝoj la tutan arenon, en profunda silento li denove frapis trifoje la pordegon per la martelo.
+Subite la prefekto donis la signon: tiam aperis la sama maljunulo, alivestita kiel Ĥarono, kiu vokis al morto la gladiatorojn, kaj trairinte per malrapidaj paŝoj la tutan arenon, en profunda silento li denove frapis trifoje la pordegon per la martelo.
 
 En la tuta amfiteatro aŭdiĝis la murmuro:
 
@@ -3225,7 +3225,7 @@ Ekgrincis la feraj kradoj: en la mallumaj malfermaĵoj sonis la ordinaraj krioj 
 
 Tiam mirego ekregis la popolon. La kondamnitoj kantis kun okuloj levitaj al la velarium. Oni vidis vizaĝojn palajn, sed kvazaŭ inspiritajn. ĉiuj komprenis, ke tiuj homoj ne petas kompaton kaj ke ili ŝajnas vidi nek la cirkon, nek la popolon, nek la senaton, nek la cezaron. Christus regnat! sonis ĉiam pli laŭte, kaj sur la benkoj, for, ĝis la supro, inter la vicoj de la rigardantoj tiu kaj iu demandis sin mem: kio okazas ĉi tie kaj kiu estas tiu Christus, kiu regas en la buŝoj de tiuj mortontoj? Sed dume oni malfermis alian kradon kaj sur la arenon enkuris kun sovaĝa impeto kaj bojado tutaj aroj da hundoj: flavharaj grandegaj molosoj el Peloponezo, striaj hundoj el Pireneoj kaj lupsimilaj hundegoj el Hibernio, intence malsatigitaj, kun kaviĝintaj flankoj kaj sangaj okuloj. Muĝado kaj hurlado plenigis la tutan amfiteatron. La kristanoj, fininte la kanton, genuis senmove, kvazaŭ ŝtoniĝintaj, ripetante nur per unu
 
-ĝema ˛oro: ”Pro Christo! pro Christo!” La hundoj, flarinte homojn en la bestaj feloj kaj mirigitaj per ilia senmoveco, ne kuraĝis tuj ĵeti sin sur ilin. Kelkaj levis sin sur la murojn de la loĝioj, kvazaŭ ili volus atingi la rigardantojn, aliaj kuris ronde, ekscite bojante, kvazaŭ ili persekutus iun nevideblan beston. La popolo koleriĝis. Ekkriegis miloj da voĉoj: kelkaj el la rigardantoj imitis la muĝadon de bestoj, aliaj bojis kiel hundoj, aliaj instigis ilin en ĉiuj lingvoj. La amfiteatro ektremis de la kriegoj. La incititaj hundoj komencis jen ĵeti sin al la genuantoj, jen resalti ankoraŭ, ĝis fine unu el la molosoj enigis la dentegojn en la ŝultron de virino genuanta fronte kaj subtiris ŝin al si.
+ĝema ĥoro: ”Pro Christo! pro Christo!” La hundoj, flarinte homojn en la bestaj feloj kaj mirigitaj per ilia senmoveco, ne kuraĝis tuj ĵeti sin sur ilin. Kelkaj levis sin sur la murojn de la loĝioj, kvazaŭ ili volus atingi la rigardantojn, aliaj kuris ronde, ekscite bojante, kvazaŭ ili persekutus iun nevideblan beston. La popolo koleriĝis. Ekkriegis miloj da voĉoj: kelkaj el la rigardantoj imitis la muĝadon de bestoj, aliaj bojis kiel hundoj, aliaj instigis ilin en ĉiuj lingvoj. La amfiteatro ektremis de la kriegoj. La incititaj hundoj komencis jen ĵeti sin al la genuantoj, jen resalti ankoraŭ, ĝis fine unu el la molosoj enigis la dentegojn en la ŝultron de virino genuanta fronte kaj subtiris ŝin al si.
 
 Tiam dekoj da ili ĵetis sin en la mezon, kvazaŭ tra elrom-paĵo. La amaso ĉesis muĝi por rigardi kun pli granda atento.
 
@@ -3286,7 +3286,7 @@ De la plej alta vico de la amfiteatro rigardis ilin Petro la apostolo. Neniu lin
 Kaj li krucosignis ilin, unu post alia, aron post aro, kun amo tiel granda, kvazaŭ ili estus liaj infanoj, kiujn li transdonas rekte en la manojn de Kristo. Subite la cezaro, ĉu pro sangebrieco, aŭ volante, ke la spektaklo superu ĉion, kion ĝis nun oni vidis en Romo, flustris kelkajn vortojn al la urboprefekto, kaj tiu, forlasinte la podion, direktis sin tuj al la cunicula. Kaj eĉ la popolo jam miris, kiam ĝi vidis post momento denove la malfermiĝantajn kradojn. Oni ellasis nun ĉiaspecajn bestojn: tigrojn el apud Eŭfrato, numidajn panterojn, ursojn,
 
 
-lupojn, hienojn kaj ŝakalojn. La tutan arenon kovris kvazaŭ moviĝanta ondo de feloj striitaj, flavaj, lloraj, malhelaj, brunaj kaj makulkoloraj. Iĝisąoso, en kiu la okuloj povis plu nenion distingi, krom terura renversiĝado kaj interplektado de bestaj dorsoj. La spektaklo ĉesis simili realaĵon kaj ŝanĝis sin kvazaŭ en orgion de sango, kvazaŭ en teruran sonĝon, kvazaŭ en monstran vizion de frenezulo. La mezuro tropleniĝis. Meze de muĝoj, hurloj kaj blekoj tie kaj ie sur la benkoj de la rigardantoj aŭdiĝis akraj, spasmaj ridoj de virinoj, kies fortoj fine elĉerpiĝis.
+lupojn, hienojn kaj ŝakalojn. La tutan arenon kovris kvazaŭ moviĝanta ondo de feloj striitaj, flavaj, lloraj, malhelaj, brunaj kaj makulkoloraj. Iĝisĥoso, en kiu la okuloj povis plu nenion distingi, krom terura renversiĝado kaj interplektado de bestaj dorsoj. La spektaklo ĉesis simili realaĵon kaj ŝanĝis sin kvazaŭ en orgion de sango, kvazaŭ en teruran sonĝon, kvazaŭ en monstran vizion de frenezulo. La mezuro tropleniĝis. Meze de muĝoj, hurloj kaj blekoj tie kaj ie sur la benkoj de la rigardantoj aŭdiĝis akraj, spasmaj ridoj de virinoj, kies fortoj fine elĉerpiĝis.
 
 La homojn kaptis teruro. La vizaĝoj ombrokovriĝis. Multaj voĉoj komencis krii: ”sufiĉe! sufiĉe!”
 
@@ -3307,13 +3307,13 @@ Poste li batis la kordojn kaj komencis kanti:
 
 ”Ho luma filo de Latono,
 
-Estr’ de Tenedo, Killo, ˘rizo,
+Estr’ de Tenedo, Killo, Ĥrizo,
 
 Kial la sanktan Ilionon,
 
 Al via gard’ snfidintan,
 
-Al aąjana venĝ’ vi donis.
+Al aĥjana venĝ’ vi donis.
 
 Kaj lasis la altarojn sanktajn.
 
@@ -3449,7 +3449,7 @@ Kaj Chilo, kiu, rekonsciiĝinte en la freŝa aero, revenis la amfiteatron por ĉ
 
 —Jen mi estas, ho radia ido de la suno kaj de la luno. Mi estis malsana, sed via kanto resanigis min.
 
-—Mi sendos vin en Aąjon, — diris Nero. — Vi certe scias pri ĉiu monero, kiu estos tie en ĉiu templo.
+—Mi sendos vin en Aĥjon, — diris Nero. — Vi certe scias pri ĉiu monero, kiu estos tie en ĉiu templo.
 
 —Faru ĝin, Zeŭso, kaj la dioj havigos al vi tian tributon, kian neniam ili al iu havigis.
 
@@ -3779,7 +3779,7 @@ Kaj ili, starante sub la remparo, ŝirmitaj kontraŭ la vento kaj glaciaj ĵeta�
 
 —La hajlo ne daŭros longe, — diris Petronius. — Ni devas atendi, eĉ ĝis tagiĝo.
 
-Ili atendis efektive, aŭskultante, ĉu ne atingos ilin e˛o de la portantaro. La hajlo pasis, vere, sed tuj poste komencis muĝi pluvego. Iafoje blovis vento kaj portis de la Malbonodoraj kavoj teruran odoron de la putrantaj korpoj, kiujn oni enterigis malprofunde kaj malzorge. Subite Niger diris:
+Ili atendis efektive, aŭskultante, ĉu ne atingos ilin eĥo de la portantaro. La hajlo pasis, vere, sed tuj poste komencis muĝi pluvego. Iafoje blovis vento kaj portis de la Malbonodoraj kavoj teruran odoron de la putrantaj korpoj, kiujn oni enterigis malprofunde kaj malzorge. Subite Niger diris:
 
 —Mi vidas en la nebulo lumeton … unu, du, tri … Tio estas torĉoj!
 
@@ -3844,7 +3844,7 @@ Post la virgulinoj oni vidis Muciuson Scĝvolan, kies mano, fiksita al tripiedo 
 
 Tiuj kaŝis sin en la interbenkoj aŭ en la malpli altaj vicoj, kaj dume oni ebenigis la arenon kaj komencis fosi en ĝi kavojn, unu apud alia, vice, tra la tuta areno, de rando al rando, tiel ke ilia lasta vico troviĝis dekkelkajn paŝojn de la cezara podio. El ekster la cirko audiĝis bruo de la popolo, krioj kaj aplaŭdoj, kaj tie kun febra rapideco oni faris preparojn al la novaj turmentoj. Subite malfermiĝis la cunicula kaj el ĉiu malfermaĵoj, kondukantaj sur la arenon, oni komencis elpeli arojn da kristanoj, nudaj kaj portantaj krucojn sur la ŝultroj.
 
-Eksvarmis de ili la tuta amfiteatro. Kuris maljunuloj, klinitaj sub la pezo de la traboj, apud ili fortaĝaj viroj, virinoj kun disligitaj haroj, sub kiuj ili penis kaŝi sian nudecon, nematu-raj knabetoj kaj tute malgrandaj infanoj. La krucoj estis pliparte, kiel ankaŭ la viktimoj, ornamitaj per floroj. La cirka servistaro, vipante la malfeliĉulojn per batiloj, devigis ilin meti la krucojn apud la pretaj kavoj kaj mem viciĝi apude. Tiel devis perei tiuj, kiujn pro manko de tempo oni ne elpuŝis sur la arenon viktime al la hundoj kaj sovaĝaj bestoj. Nun kaptis ilin nigraj sklavoj kaj, metante la viktimojn dorse sur la trabojn, komencis alnajli iliajn manojn al la krucbrakoj fervore kaj rapide, por ke la popolo, reveninte post la interrompo, trovu jam ĉiujn krucojn starigitajn. En la tuta amfiteatro aŭdigis nun la frapbruo de marteloj, kies e˛oj rebatis sin de la pli altaj vicoj, atingis eĉ la placon, ĉirkaŭantan la amfiteatron, kaj venis eĉ sub la tendon, en kiu la cezaro gastigis la vestpa-trinojn kaj la korteganojn. Tie oni trinkis vinon, ŝercis pro Chilo kaj flustris strangajn vortojn en la orelojn de la pastrinoj de Vesto; sur la areno dume svarmis laboro, najloj profundiĝis en la manojn kaj piedojn de la kristanoj, grincis la rosiloj, ebenigantaj per tero la kavojn, en kiujn oni metis la krucojn.
+Eksvarmis de ili la tuta amfiteatro. Kuris maljunuloj, klinitaj sub la pezo de la traboj, apud ili fortaĝaj viroj, virinoj kun disligitaj haroj, sub kiuj ili penis kaŝi sian nudecon, nematu-raj knabetoj kaj tute malgrandaj infanoj. La krucoj estis pliparte, kiel ankaŭ la viktimoj, ornamitaj per floroj. La cirka servistaro, vipante la malfeliĉulojn per batiloj, devigis ilin meti la krucojn apud la pretaj kavoj kaj mem viciĝi apude. Tiel devis perei tiuj, kiujn pro manko de tempo oni ne elpuŝis sur la arenon viktime al la hundoj kaj sovaĝaj bestoj. Nun kaptis ilin nigraj sklavoj kaj, metante la viktimojn dorse sur la trabojn, komencis alnajli iliajn manojn al la krucbrakoj fervore kaj rapide, por ke la popolo, reveninte post la interrompo, trovu jam ĉiujn krucojn starigitajn. En la tuta amfiteatro aŭdigis nun la frapbruo de marteloj, kies eĥoj rebatis sin de la pli altaj vicoj, atingis eĉ la placon, ĉirkaŭantan la amfiteatron, kaj venis eĉ sub la tendon, en kiu la cezaro gastigis la vestpa-trinojn kaj la korteganojn. Tie oni trinkis vinon, ŝercis pro Chilo kaj flustris strangajn vortojn en la orelojn de la pastrinoj de Vesto; sur la areno dume svarmis laboro, najloj profundiĝis en la manojn kaj piedojn de la kristanoj, grincis la rosiloj, ebenigantaj per tero la kavojn, en kiujn oni metis la krucojn.
 
 Sed inter la viktimoj, por kiuj nur post momento devis veni la vico, estis Crispus. La leonoj ne havis tempon lin disŝiri, do oni destinis al li krucon, kaj li, ĉiam preta al morto, ĝojis, pensante, ke venas lia horo. Li aspektis hodiaŭ alie, ĉar lia seka korpo estis tute nudigita, nur hedera zonaĵo kovris liajn koksojn, kaj sur la kapo li havis kronon el rozoj. Sed en liaj okuloj brilis ĉiam la sama, nevenkebla energio kaj la sama vizaĝo, severa kaj fanatika, rigardis el sub la kronaĵo. Ne ŝanĝiĝis an-kaŭ lia koro, ĉar kiel iam en la cuniculum, li minacis dian koleron al la kunfratoj, ĉirkaŭkudritaj per feloj, same ankaŭ hodiaŭ li admonis ilin severe, anstataŭ konsoli.
 
@@ -3930,7 +3930,7 @@ En la kruca arbaro la pli malfortaj komencis jam ankaŭ endormiĝi por eterne.
 
 ĈAPITRO LIX
 
-Sinjoro, — diris Chilo, — nun la maro estas kiel olivoleo kaj la ondoj ŝajnas dormi … Ni iru Aąjon. Tie vin atendas la famo de Apolono, tie vin atendas laŭrokronoj, triumfoj, tie la homoj adoros vin kiel dion kaj la dioj vin akceptos kiel sian egalulon, dum ĉi tie …
+Sinjoro, — diris Chilo, — nun la maro estas kiel olivoleo kaj la ondoj ŝajnas dormi … Ni iru Aĥjon. Tie vin atendas la famo de Apolono, tie vin atendas laŭrokronoj, triumfoj, tie la homoj adoros vin kiel dion kaj la dioj vin akceptos kiel sian egalulon, dum ĉi tie …
 
 Kaj li interrompis, ĉar lia malsupra lipo komencis tremi tiel forte, ke la vortoj ŝanĝiĝis en nekompreneblajn sonojn.
 
@@ -3959,7 +3959,7 @@ de la cezaro. — Mi ilin aranĝas, kaj mi mokas ĉiujn kristanajn diojn. Vestin
 
 Sed la cezaro, kiun kuraĝigis la maltima certeco de Tigellinus, komencis ridi kaj diris, montrante la maljunan grekon:
 
-—Rigardu, kiel aspektas ido de A˛ilo!
+—Rigardu, kiel aspektas ido de Aĥilo!
 
 Efektive Chilo aspektis terure. La lastaj haroj sur lia kranio tute blankiĝis, en la vizaĝo ŝtoniĝis la esprimo de ia terura maltrankvilo, timo kaj premiteco. Iafoje li ŝajnis ankaŭ kvazaŭ konsternita kaj duone konscia. Ofte li ne respondis al demandoj, alifoje li iĝis kolera kaj tiel aroganta, ke la aŭgustanoj preferis lin ne inciti.
 
@@ -4388,14 +4388,14 @@ komencis ŝuti mirhon kaj aloon en incensilojn, speciale pretigitajn inter la pa
 
 Sed ankoraŭ en la komenco de la spektaklo inter la popolo aperis la cezaro sur brilega cirka kvadrigo, jungita per kvar blankaj ĉevaloj, vestita mem per la kostumo de ĉaristo el la partio de la Verduloj, al kiu apartenis tiel li kiel lia kortego.
 
-Post li sekvis aliaj veturiloj, plenaj de korteganoj en brilaj vestoj, senatanoj, pastroj kaj nudaj bakąntinoj kun florkronoj sur la kapoj kaj kruĉoj da vino en la manoj, parte ebriaj kaj eligantaj sovaĝajn sonojn. Apud ili muzikistoj, alivestitaj kiel faŭnoj kaj satirusoj, ludis citrojn, formingojn, fajfilojn kaj kornojn. Sur aliaj veturiloj sidis matronoj kaj romaj junulinoj, ankaŭ ebriaj kaj duonnudaj. Apud la kvadrigoj ŝnurdancistoj skuis tirsojn, ornamitajn per rubandoj; aliaj batis tambure-tojn, aliaj ŝutis florojn. La tuta brila sekvantaro, kriegante: evoe! antaŭeniĝis sur la plej larĝa ĝardena vojo, meze de fumoj kaj meze de la homaj torĉoj. La cezaro, havante apude Tigellinuson kaj Chilon, per kies teruro li deziris amuzi sin, kondukis mem la ĉevalojn kaj, veturante paŝon post paŝo, rigardis la brulantajn korpojn kaj kune aŭskultis la kriojn de la popolo. Starante sur la alta, ora kvadrigo, ĉirkaŭite de ho-ma ondo, kiu riverencis lin ĝis la piedoj, en la briloj de la fajro.
+Post li sekvis aliaj veturiloj, plenaj de korteganoj en brilaj vestoj, senatanoj, pastroj kaj nudaj bakĥntinoj kun florkronoj sur la kapoj kaj kruĉoj da vino en la manoj, parte ebriaj kaj eligantaj sovaĝajn sonojn. Apud ili muzikistoj, alivestitaj kiel faŭnoj kaj satirusoj, ludis citrojn, formingojn, fajfilojn kaj kornojn. Sur aliaj veturiloj sidis matronoj kaj romaj junulinoj, ankaŭ ebriaj kaj duonnudaj. Apud la kvadrigoj ŝnurdancistoj skuis tirsojn, ornamitajn per rubandoj; aliaj batis tambure-tojn, aliaj ŝutis florojn. La tuta brila sekvantaro, kriegante: evoe! antaŭeniĝis sur la plej larĝa ĝardena vojo, meze de fumoj kaj meze de la homaj torĉoj. La cezaro, havante apude Tigellinuson kaj Chilon, per kies teruro li deziris amuzi sin, kondukis mem la ĉevalojn kaj, veturante paŝon post paŝo, rigardis la brulantajn korpojn kaj kune aŭskultis la kriojn de la popolo. Starante sur la alta, ora kvadrigo, ĉirkaŭite de ho-ma ondo, kiu riverencis lin ĝis la piedoj, en la briloj de la fajro.
 
 kun ora laŭrokrono de cirka venkinto, li superkreskis la korteganojn, la amasojn, kaj ŝajnis grandegulo. Liaj monstraj
 
 
 brakoj, etenditaj por teni la kondukilojn, ŝajnis beni la popolon. En la vizaĝo kaj en la duonfermitaj okuloj li havis rideton, kaj li brilis super la homoj kiel la suno, aŭ kiel dio, terura, sed grandioza kaj potenca.
 
-Iafoje li haltis por rigardi pli precize jen iun virgulinon, kies sino komencis siblokraki en la fajro, jen konvulsie torditan vizaĝon de infano, kaj denove li veturis pluen, kondukante post si la frenezan kaj senbridan sekvantaron. Iafoje li salutis la popolon, aŭ, klininte sin posten, kuntiris la kondukilojn kaj interparolis kun Tigellinus. Fine, atinginte grandegan fon-tanon, starantan en la mezo de du kruciĝantaj vojoj, li deiris de la kvadrigo kaj, doninte signon al la akompanantoj, miksis sin kun la amaso. Oni salutis lin per krioj kaj aplaŭdoj. La bakąntinoj, nimfoj, senatanoj, aŭgustanoj, pastroj, faŭnoj, satirusoj kaj soldatoj ĉirkaŭis lin tuj per freneza rondo, kaj li, havante unuflanke Tigellinuson, aliflanke Chilon, pasis ĉirkaŭ la fontano, apud kiu brulis kelkdek torĉoj, haltante antaŭ ĉiu, farante rimarkojn pri la viktimoj, aŭ mokante la maljunan grekon, sur kies vizaĝo bildis sin senlima malespero. Fine ili ekstaris antaŭ alta masto, ornamita per mirtoj kaj ĉirkaŭplektita per konvolvuloj. Ruĝaj flamlangoj atingis la genuojn de la viktimo, sed la vizaĝon oni ne povis distingi, ĉar freŝaj brulantaj branĉetoj vualis ĝin per fumo. Post momento tamen facila nokta vento forblovis la fumojn kaj malkovris kapon de maljunulo kun longa barbo falanta surbrusten.
+Iafoje li haltis por rigardi pli precize jen iun virgulinon, kies sino komencis siblokraki en la fajro, jen konvulsie torditan vizaĝon de infano, kaj denove li veturis pluen, kondukante post si la frenezan kaj senbridan sekvantaron. Iafoje li salutis la popolon, aŭ, klininte sin posten, kuntiris la kondukilojn kaj interparolis kun Tigellinus. Fine, atinginte grandegan fon-tanon, starantan en la mezo de du kruciĝantaj vojoj, li deiris de la kvadrigo kaj, doninte signon al la akompanantoj, miksis sin kun la amaso. Oni salutis lin per krioj kaj aplaŭdoj. La bakĥntinoj, nimfoj, senatanoj, aŭgustanoj, pastroj, faŭnoj, satirusoj kaj soldatoj ĉirkaŭis lin tuj per freneza rondo, kaj li, havante unuflanke Tigellinuson, aliflanke Chilon, pasis ĉirkaŭ la fontano, apud kiu brulis kelkdek torĉoj, haltante antaŭ ĉiu, farante rimarkojn pri la viktimoj, aŭ mokante la maljunan grekon, sur kies vizaĝo bildis sin senlima malespero. Fine ili ekstaris antaŭ alta masto, ornamita per mirtoj kaj ĉirkaŭplektita per konvolvuloj. Ruĝaj flamlangoj atingis la genuojn de la viktimo, sed la vizaĝon oni ne povis distingi, ĉar freŝaj brulantaj branĉetoj vualis ĝin per fumo. Post momento tamen facila nokta vento forblovis la fumojn kaj malkovris kapon de maljunulo kun longa barbo falanta surbrusten.
 
 Je tiu vido Chilo subite kuntordiĝis kiel vundita rampaĵo, kaj el lia buŝo eliĝis krio, simila pli al grakado ol al homa voĉo:
 
@@ -4432,7 +4432,7 @@ Kaj li montris per la fingro Neron.
 Sekvis momento da silento. La korteganoj rigidiĝis. Chilo staris ĉiam kun etendita, tremanta brako kaj kun fingro turnita al la cezaro. Subite ekregis konfuzo. La popolo, kvazaŭ ondo, puŝata de subita vento, ĵetis sin al la maljunulo, volante rigardi lin pli bone. Tie kaj ie aŭdiĝis la voĉoj: ”Kaptu lin”
 
 
-aliloke: ”Ve al ni!” En la amaso eksonis fajfoj kaj krioj: ”Ahenobarbus! patrinmurdinto! brulmetinto!” La malordo kreskis kun ĉiu momento. La bakąntinoj, kriegante tutgorĝe, komencis rifuĝi sur la veturilojn. Subite kelkaj konsumitaj palisoj renversiĝis, disŝutante ĉirkaŭen fajrerojn kaj pligrandig-ante laąoson. Blinda, svarma ondo de popolo kaptis Chilon kaj kunportis lin en la fundon de la ĝardeno.
+aliloke: ”Ve al ni!” En la amaso eksonis fajfoj kaj krioj: ”Ahenobarbus! patrinmurdinto! brulmetinto!” La malordo kreskis kun ĉiu momento. La bakĥntinoj, kriegante tutgorĝe, komencis rifuĝi sur la veturilojn. Subite kelkaj konsumitaj palisoj renversiĝis, disŝutante ĉirkaŭen fajrerojn kaj pligrandig-ante laĥoson. Blinda, svarma ondo de popolo kaptis Chilon kaj kunportis lin en la fundon de la ĝardeno.
 
 ĉie jam la palisoj komencis konsumiĝi kaj fali laŭlarĝen de la stratoj, plenigante la aleojn per fumo, fajreroj, brulodoro de ligno kaj per la odoro de homa graso. Estingiĝis la lumoj pli kaj malpli proksime. En la ĝardenoj mallumiĝis. La amasoj, maltrankvilaj, malserenaj kaj timigitaj premis sin al la pordegoj. La famo pri tio, kio okazis, pasis de buŝo al buŝo, ŝanĝata kaj pligrandigata. Kelkaj rakontis, ke la cezaro svenis, aliaj, ke li mem konfesis, ke li ordonis bruligi Romon, triaj, ke li grave malsaniĝis, aliaj fine, ke oni forportis lin, kvazaŭ mortintan, sur veturilo. Tie kaj ie aŭdiĝis voĉoj de kompato por la kristanoj: ”Ne ili bruligis Romon, kia do estis la racio de tiom da sango, torturoj kaj maljusteco? ĉu la dioj ne venĝos pro la senkulpuloj, kaj kiaj piacula kapablos elpeti ilian pardonon?”
 
@@ -4597,7 +4597,7 @@ Je la krepusko efektive la tuta konstruaĵo superpleniĝis; la aŭgustanoj kun T
 Oni do flustris al si reciproke en la orelojn, ke la cezaro, reveninte el la ĝardeno, furioziĝis kaj ne povis endormiĝi, ke
 
 
-atakis lin fantomoj kaj strangaj vizioj, pro kiuj en la sekvinta tago li anoncis sian baldaŭan vojaĝon en Aąjon. Aliaj tamen neis ĝin, asertante, ke nun li montriĝos des pli senindulga por la kristanoj. Ne mankis tamen ankaŭ timuloj, kiuj antaŭvidis, ke la akuzo, kiun Chilo ĵetis en la vizaĝon de la cezaro kontraŭ la amasoj, povas havi plej malbonajn sekvojn. Estis fine ankaŭ tiaj, kiuj en la nomo de humaneco petis Tigellinuson, ke li ĉesigu pluan persekutadon.
+atakis lin fantomoj kaj strangaj vizioj, pro kiuj en la sekvinta tago li anoncis sian baldaŭan vojaĝon en Aĥjon. Aliaj tamen neis ĝin, asertante, ke nun li montriĝos des pli senindulga por la kristanoj. Ne mankis tamen ankaŭ timuloj, kiuj antaŭvidis, ke la akuzo, kiun Chilo ĵetis en la vizaĝon de la cezaro kontraŭ la amasoj, povas havi plej malbonajn sekvojn. Estis fine ankaŭ tiaj, kiuj en la nomo de humaneco petis Tigellinuson, ke li ĉesigu pluan persekutadon.
 
 —Rigardu, kien vi iras, — diris Barcus Soranus. — Vi volis kontentigi la venĝon de la popolo kaj inspiri al ĝi la konvn, ke la puno atingis la kulpulojn, dume la efiko estas tute kontraŭa.
 
@@ -4727,7 +4727,7 @@ Sed Scĝvinus ŝanĝis la temon kaj komencis neatendite glori Pison. Li gloris l
 
 —Ne al mi, sed al Vinicius, — diris Petronius. — Pro Vinicius mi volus savi knabinon, sed mi ne povas, ĉar mi perdis la favoron de Ahenobarbus.
 
-—Kiel do? ĉu vi ne rimarkas, ke la cezaro denove proksimiĝas al vi kaj komencas kun vi paroli? Kaj mi diros al vi, kial. Nome li planas denove iri Aąjon, kie li intencas kanti grekajn kantojn, de li mem komponitajn. Li flamas al tiu vojaĝo, sed kune tremas, pensante pri la mokemo de la grekoj. Li imagas, ke povas lin trafi aŭ plej granda triumfo, aŭ plej granda falo. Li bezonas bonan konsilon, kaj li scias, ke neniu kapablus al li konsili pli bone ol vi. Jen estas la kaŭzo, pro kiu vi reakiras la favoron.
+—Kiel do? ĉu vi ne rimarkas, ke la cezaro denove proksimiĝas al vi kaj komencas kun vi paroli? Kaj mi diros al vi, kial. Nome li planas denove iri Aĥjon, kie li intencas kanti grekajn kantojn, de li mem komponitajn. Li flamas al tiu vojaĝo, sed kune tremas, pensante pri la mokemo de la grekoj. Li imagas, ke povas lin trafi aŭ plej granda triumfo, aŭ plej granda falo. Li bezonas bonan konsilon, kaj li scias, ke neniu kapablus al li konsili pli bone ol vi. Jen estas la kaŭzo, pro kiu vi reakiras la favoron.
 
 —Lucanus povus min anstataŭi.
 
@@ -4764,11 +4764,11 @@ Scĝvinus, aŭdinte tion, rompis eburan bastonon, kiun li tenis en la mano kaj r
 
 —Malbona sorĉo trafu ĉi tiun bastonon … Mi estos hodiaŭ ĉe Tigellinus kaj poste en la festeno ĉe Nerva. Vi ja ankaŭ ĉeestos? En ĉiu okazo, ĝis la revido postmorgaŭ en la amfiteatro, kie oni prezentos la reston de la kristanoj! … is la revido!
 
-—Postmorgaŭ! — ripetis Petronius, restinte sola. — Ni ne havas do tempon por perdi. Ahenobarbus efektive bezonos min en Aąjo, eble do li konsideros je mi.
+—Postmorgaŭ! — ripetis Petronius, restinte sola. — Ni ne havas do tempon por perdi. Ahenobarbus efektive bezonos min en Aĥjo, eble do li konsideros je mi.
 
 Kaj li decidis provi lastan rimedon.
 
-Efektive dum la festeno ĉe Nerva la cezaro mem postulis, ke Petronius kuŝu kontraŭ li, ĉar li volis paroli kun li pri Aąjo kaj pri la urboj, kie li povus prezentiĝi kun la perspektivoj de plej granda sukceso. Plej multe gravis al li ĉi momente la ate-nanoj, kiujn li timis. La aliaj aŭgustanoj aŭskultis tiun interparolon kun koncentrita atento, por, kaptinte fragmentetojn el la frazoj de Petronius, prezenti ilin poste kiel la proprajn.
+Efektive dum la festeno ĉe Nerva la cezaro mem postulis, ke Petronius kuŝu kontraŭ li, ĉar li volis paroli kun li pri Aĥjo kaj pri la urboj, kie li povus prezentiĝi kun la perspektivoj de plej granda sukceso. Plej multe gravis al li ĉi momente la ate-nanoj, kiujn li timis. La aliaj aŭgustanoj aŭskultis tiun interparolon kun koncentrita atento, por, kaptinte fragmentetojn el la frazoj de Petronius, prezenti ilin poste kiel la proprajn.
 
 —ŝajnas al mi, ke mi ĝis nun ne vivis, — diris Nero, — kaj ke mi naskiĝos nur en Grekujo.
 
@@ -5029,7 +5029,7 @@ Al Nero, malgraŭ lia tuta incito, ekplaĉis tiu ideo, kaj ĝi plaĉis al li duo
 
 —Vi ne bezonas vin nomi. ĉiu en Romo divenos sen tio, pri kio temas, kaj el Romo la famoj disvastiĝas tra la tuta mondo.
 
-—Kaj vi estas certa, ke tio plaĉos en Aąjo?
+—Kaj vi estas certa, ke tio plaĉos en Aĥjo?
 
 —Je Polukso! — kriis Petronius.
 
@@ -5197,7 +5197,7 @@ Nazarius ne aŭdis respondon, sed la orelojn de Petro atingis voĉo malgaja kaj 
 
 La apostolo kuŝis surtere, kun vizaĝo en la polvo, senmova kaj silenta. Al Nazarius ŝajnis jam, ke li svenis aŭ mortis, sed li leviĝis fine, per la tremantaj manoj prenis la pilgriman bastonon kaj, nenion dirante, returniĝis al la sep montetoj de la urbo.
 
-Kaj la knabo, vidante tion, ripetis kiel e˛o:
+Kaj la knabo, vidante tion, ripetis kiel eĥo:
 
 —Quo vadis, Domine? …
 
@@ -5213,7 +5213,7 @@ Paŭlo Johano, Linus kaj ĉiuj kredantoj akceptis lin kun miro kaj timo des pli 
 
 Kaj ankoraŭ en la sama vespero li iris en la tombejon en Ostriano por instrui kaj bapti tiujn, kiuj volis baniĝi en la akvo de la vivo.
 
-De tiam li venis tien ĉiutage, kaj post li venis amasoj, ĉiutage pli grandaj. ŝajnis, ke el ĉiu martira larmo naskiĝas novaj konfesantoj kaj ke ĉiu ĝemo sur la areno e˛iĝas en miloj da brustoj. La cezaro vadis en sango, Romo kaj la tuta idolana mondo frenezis. Sed tiuj, kiuj jam havis sufiĉe da krimoj kaj frenezaĵoj, tiuj, kiujn oni piedpremis, tiuj, kies vivo estis konstanta malbonsorto kaj sufero, ĉiuj premitoj, ĉiuj malĝojantoj, ĉiuj malfeliĉuloj venis por aŭskulti la strangan ra-konton pri Dio, kiu pro amo al la homoj lasis sin krucumi por elaĉeti iliajn kulpojn.
+De tiam li venis tien ĉiutage, kaj post li venis amasoj, ĉiutage pli grandaj. ŝajnis, ke el ĉiu martira larmo naskiĝas novaj konfesantoj kaj ke ĉiu ĝemo sur la areno eĥiĝas en miloj da brustoj. La cezaro vadis en sango, Romo kaj la tuta idolana mondo frenezis. Sed tiuj, kiuj jam havis sufiĉe da krimoj kaj frenezaĵoj, tiuj, kiujn oni piedpremis, tiuj, kies vivo estis konstanta malbonsorto kaj sufero, ĉiuj premitoj, ĉiuj malĝojantoj, ĉiuj malfeliĉuloj venis por aŭskulti la strangan ra-konton pri Dio, kiu pro amo al la homoj lasis sin krucumi por elaĉeti iliajn kulpojn.
 
 Trovante Dion, kiun ili povis ami, ili trovis tion, kion al
 
@@ -5234,7 +5234,7 @@ vizaĝo de la maljunulo estis tiom da sereneco kaj tia ĝojo de
 
 Tiel estis efektive. La fiŝkaptisto, ordinare humila kaj klinita, iris nun rekta, superanta per la kresko la soldatojn, plena de digno. Neniam oni vidis en lia sinteno tian majestecon.
 
-ŝajnis, ke tio estas monar˛o, kiu paŝas antaŭen, ĉirkaŭita de siaj soldatoj kaj popolo. De ĉiuj flankoj sonis la voĉoj: ”Jen Petro foriras al la Sinjoro”. ĉiuj kvazaŭ forgesis, ke atendas lin turmento kaj morto. Ili iris solene, sed trankvile, sentante, ke de post la morto sur Golgoto okazis ĝis nun nenio egale granda, kaj ke kiel la unua elaĉetis la tutan mondon, tiel tiu elaĉetos tiun ĉi urbon.
+ŝajnis, ke tio estas monarĥo, kiu paŝas antaŭen, ĉirkaŭita de siaj soldatoj kaj popolo. De ĉiuj flankoj sonis la voĉoj: ”Jen Petro foriras al la Sinjoro”. ĉiuj kvazaŭ forgesis, ke atendas lin turmento kaj morto. Ili iris solene, sed trankvile, sentante, ke de post la morto sur Golgoto okazis ĝis nun nenio egale granda, kaj ke kiel la unua elaĉetis la tutan mondon, tiel tiu elaĉetos tiun ĉi urbon.
 
 Je la vido de la maljunulo pasantoj haltis envoje kun miro, kaj la konfesantoj, metante la manojn sur iliajn ŝultrojn, diris per trankvilaj voĉoj: ”Rigardu, kiel mortas la justulo, kiu konis Kriston kaj predikis amon en la mondo”. Kaj ili meditis, poste foriris, dirante al si: ”Vere, tiu ne povis esti maljusta.”
 
@@ -5321,7 +5321,7 @@ Petronius ricevis la leteron de Vinicius en Kumoj, kien li estis irinta kun la a
 
 Petronius sciis, ke li devas en ĝi perei, kaj li komprenis la kaŭzojn. Laŭgrade kiel la cezaro falis ĉiutage pli malalten en la rolo de komedianto, arlekeno kaj ĉaristo, laŭgrade kiel li profundigis ĉiam pli en degeneran, abomenan kaj kune krudan diboĉadon, la altgusta ”arbiter elegantiĝ” iĝis por li nur ŝarĝo.
 
-Eĉ kiam Petronius silentis, Nero vidis en lia silento mallaŭdon, kiam li laŭdis, li vidis mokon. La brila patricio incitis lian memamon kaj ekscitis ĵaluzon. Liaj riĉaĵoj kaj mirindaj artverkoj iĝis objekto de avido tiel de la regnestro kiel de la ĉiopova ministro. Oni ŝparis lin ĝis nun pro la vojaĝo en Aąjon, en kiu lia gusto, lia kompetenteco pri la grekaj aferoj povis esti utilaj. Sed iom post iom Tigellinus komencis persvadi al la cezaro, ke Carinas eĉ superas per la gusto kaj scio Petroniuson kaj ke li scipovos aranĝi en Aąjo cirkoludojn, akcep-tojn, kaj triumfojn pli bone ol Petronius. De tiu momento Petronius estis perdita. Oni ne kuraĝis tamen sendi al li la verdikton en Romo. Same la cezaro kiel Tigellinus memoris, ke tiu kvazaŭ malhardita estetikulo, ”ŝanĝanta nokton en tagon”, okupita nur per voluptoj, arto kaj festenoj, kiam li estis prokonsulo en Bitinio kaj poste konsulo en la metropolo, montris mirindan laboremon kaj energion. Oni opiniis lin kapabla al ĉio, kaj oni sciis, ke en Romo li posedas amon ne nur de la
+Eĉ kiam Petronius silentis, Nero vidis en lia silento mallaŭdon, kiam li laŭdis, li vidis mokon. La brila patricio incitis lian memamon kaj ekscitis ĵaluzon. Liaj riĉaĵoj kaj mirindaj artverkoj iĝis objekto de avido tiel de la regnestro kiel de la ĉiopova ministro. Oni ŝparis lin ĝis nun pro la vojaĝo en Aĥjon, en kiu lia gusto, lia kompetenteco pri la grekaj aferoj povis esti utilaj. Sed iom post iom Tigellinus komencis persvadi al la cezaro, ke Carinas eĉ superas per la gusto kaj scio Petroniuson kaj ke li scipovos aranĝi en Aĥjo cirkoludojn, akcep-tojn, kaj triumfojn pli bone ol Petronius. De tiu momento Petronius estis perdita. Oni ne kuraĝis tamen sendi al li la verdikton en Romo. Same la cezaro kiel Tigellinus memoris, ke tiu kvazaŭ malhardita estetikulo, ”ŝanĝanta nokton en tagon”, okupita nur per voluptoj, arto kaj festenoj, kiam li estis prokonsulo en Bitinio kaj poste konsulo en la metropolo, montris mirindan laboremon kaj energion. Oni opiniis lin kapabla al ĉio, kaj oni sciis, ke en Romo li posedas amon ne nur de la
 
 
 popolo, sed ankaŭ de la pretorianoj. Neniu el la konfidatoj de la cezaro povis antaŭvidi, kiel li kondutus en tiu okazo, ŝajnis do pli prudente logi lin el la urbo kaj atingi lin nur en provinco.
@@ -5352,7 +5352,7 @@ Nur du filozofojn mi volas koni; unu nomas sin Pyrrho, la alia Anakreonto. La ce
 Ne, feliĉa edzo de reĝidino-Aŭroro! Via instruo ne estas por mi. ĉu mi amu la bitinianojn, kiuj portas mian portilon,
 
 
-la egiptanojn, kiuj hejtas en mia banejo, Ahenobarbuson kaj Tigellinuson? Je la blankaj genuoj de ˘aritoj mi ĵuras al vi, ke se mi eĉ volus, mi ne povus. En Romo estas minimume cent miloj da homoj, havantaj aŭ malegalajn skapolojn, aŭ dikajn genuojn, aŭ trosekajn krurojn, aŭ rondajn okulojn, aŭ tro-grandajn kapojn. ĉu vi ordonas al mi ami ankaŭ ilin? Kie mi trovu tiun amon, se mi ne sentas ĝin en la koro? Kaj se via dio volas, ke mi amu ilin ĉiujn, kial en sia ĉiopovo li ne donis al ili la formon, ekzemple, de la Niobidoj, kiujn vi vidis sur Palatino? Kiu amas belon, samfakte ne povas ami malbelon. Alia afero estas ne kredi je niaj dioj, sed oni povas ilin ami, kiel amis ilin Fidiaso, kaj Praksitelo, kaj Mirono, kaj Skopaso, kaj Liziaso.
+la egiptanojn, kiuj hejtas en mia banejo, Ahenobarbuson kaj Tigellinuson? Je la blankaj genuoj de Ĥaritoj mi ĵuras al vi, ke se mi eĉ volus, mi ne povus. En Romo estas minimume cent miloj da homoj, havantaj aŭ malegalajn skapolojn, aŭ dikajn genuojn, aŭ trosekajn krurojn, aŭ rondajn okulojn, aŭ tro-grandajn kapojn. ĉu vi ordonas al mi ami ankaŭ ilin? Kie mi trovu tiun amon, se mi ne sentas ĝin en la koro? Kaj se via dio volas, ke mi amu ilin ĉiujn, kial en sia ĉiopovo li ne donis al ili la formon, ekzemple, de la Niobidoj, kiujn vi vidis sur Palatino? Kiu amas belon, samfakte ne povas ami malbelon. Alia afero estas ne kredi je niaj dioj, sed oni povas ilin ami, kiel amis ilin Fidiaso, kaj Praksitelo, kaj Mirono, kaj Skopaso, kaj Liziaso.
 
 Se mi eĉ volus iri tien, kien vi mndukas, mi ne povus, kaj ĉar mi ne volas, tial mi duoble ne povas. Vi kredas, kiel Paŭlo el Tarso, ke iam, trans Stikso, sur iuj Elizeaj kampoj vi vidos vian Kriston. Bone! Li mem diru al vi tiam, ĉu li akceptus min kune kun miaj ĝemoj, kun mia vazo el murho, kun miaj eldonaĵoj de Sosiusoj kaj kun mia Orharulino? ĉe la penso pri tio mi sentas inklinon al rido, mia kara, ĉar eĉ Paŭlo el Tarso diris ja al mi, ke por Kristo oni devas rezigni la rozkronojn, la festenojn kaj voluptojn. Li promesis al mi, vere, alian feliĉon, sed mi respondis, ke por tio mi estas tro maljuna, ke miaj okuloj ĉiam trovos plezuron en la vido de rozoj, kaj ke la odoro de violoj ĉiam estos al mi pli agrabla: ol la odoro de malpura ’proksimulo’ el Suburra.
 
@@ -5403,7 +5403,7 @@ Sur lia vizaĝo ne vidiĝis eĉ plej eta zorgo. La servistoj sciis, ke la festen
 
 Al la citristoj kaj kantistoj li ordonis pagi malavare antaŭ la festeno, kaj fine, sidiĝinte en la ĝardeno sub fago, tra kies foliaro penetris la sunaj radioj, puntokovrantaj la teron per lumaj makuloj, li vokis al si Eunicen.
 
-ŝi venis, blanke vestita, kun mirta branĉeto inter la haroj, belega kiel ˘arito, kaj li sidigis ŝin apud si kaj, facile tuŝinte per la fingroj ŝian tempion, komencis rigardi ŝin kun tia admiro, kun kia artkonanto rigardas dian statuon, verkon de majstra skulptilo.
+ŝi venis, blanke vestita, kun mirta branĉeto inter la haroj, belega kiel Ĥarito, kaj li sidigis ŝin apud si kaj, facile tuŝinte per la fingroj ŝian tempion, komencis rigardi ŝin kun tia admiro, kun kia artkonanto rigardas dian statuon, verkon de majstra skulptilo.
 
 —Eunice, — li diris al ŝi, — ĉu vi scias, ke jam delonge vi ne estas sklavino?
 
@@ -5433,13 +5433,13 @@ Kaj la knabino, rigardante lin kun korŝira rideto, flustris:
 
 Vespere la gastoj, kiuj ofte jam ĉeestis la festenojn ĉe Petronius kaj sciis, ke kompare kun ili eĉ la festenoj ĉe la cezaro ŝajnas enuaj kaj barbaraj, komencis alveni amase, kaj al neniu venis eĉ la penso, ke ĝi povus esti la lasta symposium.
 
-Multaj sciis, vere, ke super la eleganta arbitro pendis la nuboj de la cezara malfavoro, sed ĝi okazis jam tiom da fojoj kaj tiom da fojoj Petronius sciis dispeli ilin per unu lerta ago aŭ per unu kuraĝa vorto, ke efektive neniu supozis, ke minacas lin grava danĝero. Lia gaja vizaĝo kaj la kutima senzorga rideto plikonfirmis ĉiujn en tiu konv. La belega Eunice, al kiu li diris, ke li volas morti serene, kaj por kiu ĉiu lia vorto estis kvazaŭ vorto de orakolo, havis en siaj diaj trajtoj kom-pletan trankvilon kaj en la pupiloj iajn strangajn brilojn, kiujn oni povis konsideri ĝojo. En la pordo de la triclinium servoknaboj kun haroj en oraj retoj metis rozkronojn sur la kapojn de la venintoj, kune avertante ilin laŭ la kutimo, ke ili transpaŝu la sojlon per la dekstra piedo. En la salono oni sentis facilan aromon de violoj; lumoj brilis en diverskoloraj aleksandriaj vitraĵoj. Apud la benkoj staris grekaj knabinoj, kies tasko estis surŝprucigi per bonodoraĵoj la piedojn de la gastoj. ĉe la muroj citristoj kaj atenaj kantistoj atendis la signon de sia ˛orestro.
+Multaj sciis, vere, ke super la eleganta arbitro pendis la nuboj de la cezara malfavoro, sed ĝi okazis jam tiom da fojoj kaj tiom da fojoj Petronius sciis dispeli ilin per unu lerta ago aŭ per unu kuraĝa vorto, ke efektive neniu supozis, ke minacas lin grava danĝero. Lia gaja vizaĝo kaj la kutima senzorga rideto plikonfirmis ĉiujn en tiu konv. La belega Eunice, al kiu li diris, ke li volas morti serene, kaj por kiu ĉiu lia vorto estis kvazaŭ vorto de orakolo, havis en siaj diaj trajtoj kom-pletan trankvilon kaj en la pupiloj iajn strangajn brilojn, kiujn oni povis konsideri ĝojo. En la pordo de la triclinium servoknaboj kun haroj en oraj retoj metis rozkronojn sur la kapojn de la venintoj, kune avertante ilin laŭ la kutimo, ke ili transpaŝu la sojlon per la dekstra piedo. En la salono oni sentis facilan aromon de violoj; lumoj brilis en diverskoloraj aleksandriaj vitraĵoj. Apud la benkoj staris grekaj knabinoj, kies tasko estis surŝprucigi per bonodoraĵoj la piedojn de la gastoj. ĉe la muroj citristoj kaj atenaj kantistoj atendis la signon de sia ĥorestro.
 
 La vazaro brilis de lukso, sed tiu lukso ne pikis la okulojn, pezis al neniu kaj ŝajnis flori el si mem. Gajeco kaj libereco verŝis sin tra la salono kun la aromo de violoj. La gastoj, enirante ĉi tien, sentis, ke ne pendos super ili trudo, nek minaco, kiel okazis ĉe la cezaro, kie nesufiĉe altajn aŭ nesufiĉe tra-fajn laŭdojn oni povis pagi per la vivo. Baldaŭ do, je la vido de la lumoj, de hederornamitaj kruroj, de vinoj, glacitenataj en neĝa litaĵo kaj de rafinitaj maĝoj, gajiĝis la koroj de la festenantoj. Interparoloj komencis zumi vigle, kiel zumas abe-la aro super florkovrita pomarbo. Nur iafoje interrompis ilin eksplodo de gaja rido, iafoje murmuro de laŭdoj, iafoje tro laŭta kiso, metita sur blankan brakon.
 
 La gastoj, trinkante vinon, verŝis el la pokaloj po kelke da gutoj al la senmortaj dioj por havigi ilian zorgemon kaj afa-blecon al la mastro. Negrave, ke multaj el ili ne kredis je la dioj. Tiel ordonis la moro kaj superstiĉo. Petronius, kuŝante apud Eunice, interparolis pri romaj novaĵoj, pri plej novaj eksedziĝoj, pri amo, amaĵoj, pri vetkuroj, pri Spiculus, kiu famiĝis lastatempe sur la areno, kaj pri la plej novaj libroj, kiuj aperis ĉe Atractus kaj ĉe la Sosiusoj. Verŝetante la vinon, li diris, ke li verŝas ĝin nur honore al la cipra diino, kiu estas pli malnova kaj pli granda ol ĉiuj dioj, la sole senmorta, ĉia-ma kaj reganta.
 
-Lia interparolo estis kiel luma radio, kiu lumigas ĉiam alian objekton, aŭ kiel somera venteto, kiu tuŝas la florojn en ĝardeno. Fine li mansignis al la ˛orestro, kaj je tiu signo facile ekzumis la citroj, dum junaj voĉoj eksonis akompane. Poste dancistinoj el Koso, samlandaninoj de Eunice, komencis fulmeti per siaj rozaj korpoj de sub travideblaj vualoj. Fine egipta aŭguristo komencis aŭguri al la gastoj ilian estontecon laŭ moviĝado de ĉielarke koloraj doradoj, fermitaj en kristala vazo.
+Lia interparolo estis kiel luma radio, kiu lumigas ĉiam alian objekton, aŭ kiel somera venteto, kiu tuŝas la florojn en ĝardeno. Fine li mansignis al la ĥorestro, kaj je tiu signo facile ekzumis la citroj, dum junaj voĉoj eksonis akompane. Poste dancistinoj el Koso, samlandaninoj de Eunice, komencis fulmeti per siaj rozaj korpoj de sub travideblaj vualoj. Fine egipta aŭguristo komencis aŭguri al la gastoj ilian estontecon laŭ moviĝado de ĉielarke koloraj doradoj, fermitaj en kristala vazo.
 
 Sed kiam ili estis jam sataj de tiuj amuzoj, Petronius leviĝis iom de sia siria kuseno kaj diris en senzorga tono:
 
@@ -5477,7 +5477,7 @@ Sed Petronius ekridis per rido tiel sincera kaj gaja, kvazaŭ
 
 ĝi estus plej senkulpa ŝerco, poste li kondukis la rigardon sur la ĉeestantoj kaj diris:
 
-—oju kaj forpelu la timon. Neniu bezonas fanfaroni, ke li aŭskultis ĉi tiun leteron, kaj mi mem fanfaronos per ĝi eble nur al ˘arono en la momento de la transveturo.
+—oju kaj forpelu la timon. Neniu bezonas fanfaroni, ke li aŭskultis ĉi tiun leteron, kaj mi mem fanfaronos per ĝi eble nur al Ĥarono en la momento de la transveturo.
 
 Poste li kapsignis al greka kuracisto kaj etendis al li la brakon. La lerta greko en unu momento ĉirkaŭligis ĝin per ora ligilo kaj distranĉis la vejnon ĉe la fleksoloko de la mano. La sango ŝprucis sur la kusenon kaj surverŝis Eunicen, kiu, sub-apoginte la kapon de Petronius, kliniĝis super li kaj diris:
 
@@ -5494,7 +5494,7 @@ Poste li aldonis:
 
 Kaj ŝi etendis al la kuracisto sian rozan brakon, kaj post momento ŝia sango komencis miksi sin kaj unuiĝi kun lia.
 
-Sed li donis signon al la ˛orestro, kaj denove sonis la citroj kaj la voĉoj. Oni kantis unue ”Harmodioson” kaj poste aŭdiĝis kanto de Anakreonto, en kiu la poeto plendas, ke li trovis foje ĉe sia pordo frostotremantan kaj plorantan la infanon de Afrodito: li kunprenis ĝin, varmigis, sekigis ĝiajn flugilojn, sed
+Sed li donis signon al la ĥorestro, kaj denove sonis la citroj kaj la voĉoj. Oni kantis unue ”Harmodioson” kaj poste aŭdiĝis kanto de Anakreonto, en kiu la poeto plendas, ke li trovis foje ĉe sia pordo frostotremantan kaj plorantan la infanon de Afrodito: li kunprenis ĝin, varmigis, sekigis ĝiajn flugilojn, sed
 
 ĝi, sendanka, trapafis rekompence lian koron per sia sago, kaj de tiam forlasis lin la trankvilo …
 
@@ -5518,12 +5518,12 @@ EPILOGO
 
 Komence la ribelo de la gaŭlaj legioj sub la komando de Vindex ne ŝajnis tre minaca. La cezaro havis apenaŭ la tridek unuan jaron de la vivo kaj neniu kuraĝis esperi, ke la mondo povus jam baldaŭ esti libera de la inkubo premeganta
 
-ĝin. Oni rememoris, ke en la legioj jam plurfoje, eĉ dum la an-taŭaj regadoj, okazis ribeloj, kiuj tamen pasis, ne kaŭzante ŝangon de la regnestro. Tiel en la tempo de Tiberius Drusus subpremis la ribelon de la panoniaj legioj kaj Germanicus la ribelon de la apudrejnaj. ”Kiu povus, cetere,” — diris la homoj, — ”regi post Nero, se preskaŭ ĉiuj idoj de la dia Aŭgusto pereis dum lia regado?” Aliaj, rigardante kolosojn, pre-zentantajn lin kiel Herkulon, imagis malgraŭvole, ke neniu forto superos tian potencon. Estis ankaŭ tiaj, kiuj, de kiam li iris Aąjon, sopiris lian revenon, ĉar Helius kaj Politetes, al kiuj li konfidis la regadon en Romo, regis eĉ pli sange ol li mem.
+ĝin. Oni rememoris, ke en la legioj jam plurfoje, eĉ dum la an-taŭaj regadoj, okazis ribeloj, kiuj tamen pasis, ne kaŭzante ŝangon de la regnestro. Tiel en la tempo de Tiberius Drusus subpremis la ribelon de la panoniaj legioj kaj Germanicus la ribelon de la apudrejnaj. ”Kiu povus, cetere,” — diris la homoj, — ”regi post Nero, se preskaŭ ĉiuj idoj de la dia Aŭgusto pereis dum lia regado?” Aliaj, rigardante kolosojn, pre-zentantajn lin kiel Herkulon, imagis malgraŭvole, ke neniu forto superos tian potencon. Estis ankaŭ tiaj, kiuj, de kiam li iris Aĥjon, sopiris lian revenon, ĉar Helius kaj Politetes, al kiuj li konfidis la regadon en Romo, regis eĉ pli sange ol li mem.
 
-Neniu estis certa pri sia vivo kaj havaĵo. La leĝo ĉesis defendi. Estingiĝis la homa digno kaj virto, malfirmiĝis la familiaj ligoj, kaj la malnobliĝintaj koroj eĉ ne kuraĝis allasi al si esperon. El Grekujo venis e˛oj pri senekzemplaj triumfoj de la cezaro, pri miloj da kronoj, kiujn li akiris, kaj pri miloj da konkurantoj, kiujn li venkis. La mondo ŝajnis orgio, sanga kaj arlekena, sed kune enradikiĝis la konv, ke venis la fino de virto kaj de seriozaj aferoj, ke alvenis la tempo de danco,
+Neniu estis certa pri sia vivo kaj havaĵo. La leĝo ĉesis defendi. Estingiĝis la homa digno kaj virto, malfirmiĝis la familiaj ligoj, kaj la malnobliĝintaj koroj eĉ ne kuraĝis allasi al si esperon. El Grekujo venis eĥoj pri senekzemplaj triumfoj de la cezaro, pri miloj da kronoj, kiujn li akiris, kaj pri miloj da konkurantoj, kiujn li venkis. La mondo ŝajnis orgio, sanga kaj arlekena, sed kune enradikiĝis la konv, ke venis la fino de virto kaj de seriozaj aferoj, ke alvenis la tempo de danco,
 
 
-muziko, diboĉo, sango, kaj ke de nun tiel jam devas flui la vivo. La cezaro mem, al kiu la ribelo malfermis la vojon al novaj raboj, nemulte zorgis pri la ribelantaj legioj kaj pri Vindex, kaj ofte eĉ esprimis sian ĝojon pro tio. Li ankaŭ ne volis forlasi Aąjon, kaj nur kiam Helius sciigis lin, ke plua prokrasto povas kaŭzi al li perdon de la regno, li vojaĝis al Neapolo.
+muziko, diboĉo, sango, kaj ke de nun tiel jam devas flui la vivo. La cezaro mem, al kiu la ribelo malfermis la vojon al novaj raboj, nemulte zorgis pri la ribelantaj legioj kaj pri Vindex, kaj ofte eĉ esprimis sian ĝojon pro tio. Li ankaŭ ne volis forlasi Aĥjon, kaj nur kiam Helius sciigis lin, ke plua prokrasto povas kaŭzi al li perdon de la regno, li vojaĝis al Neapolo.
 
 Tie denove li ludis kaj kantis, lasante preter la oreloj la novaĵojn pri ĉiam pli minaca sinsekvo de la okazoj. Vane Tigellinus klarigis al li, ke la antaŭaj ribeloj de la legioj ne havis ĉefon, dum nun estras ĝin viro, devenanta de la malnovaj akvitaniaj reĝoj, kaj krome militisto glora kaj sperta. ”ĉi tie,”
 
@@ -5644,7 +5644,7 @@ Ave Cĝsar, imperator — Estu salutata Cezaro, armeestro Morituri te salutant! 
 
 balneator — banisto
 
-bak˛iko — ebria danco, dediĉita al la vindio Bak˛o bulla — lada skatoleto, enhavanta amuleton, kiun patrici-idoj portis sur la kolo
+bakĥiko — ebria danco, dediĉita al la vindio Bakĥo bulla — lada skatoleto, enhavanta amuleton, kiun patrici-idoj portis sur la kolo
 
 byssus —ŝtofo farita el lino aŭ kotono capitium — korsaĵo, vesto kovranta la bruston
 
@@ -5694,7 +5694,7 @@ exomis — mallonga tuniko sen manikoj, kiun plejparte portis laboristoj
 
 extra humanum gaudium — ĝojo pli granda ol ĉe iu ajn homo
 
-evoe! — ĝojkrio dum festo de Bak˛o
+evoe! — ĝojkrio dum festo de Bakĥo
 
 familia — hejmservistaro konsistanta el sklavoj fauces — mallarĝaj irejoj, koridoroj flava coma — flava haro
 
@@ -5843,7 +5843,7 @@ tablinum — skriboĉambro en malantaŭa parto de la domo tepidarium — varma p
 theurgus — sorĉisto, vidiganta diojn kaj fantomojn togo — ceremonia vira vesto de romanoj, konsistanta el vasta lana tuko, kiun oni drapire volvis ĉirkaŭ la korpo tribunus — tribuno, militestro, popolestro triclinium — manĝoĉambro, sofo sur kiu oni duonkuŝis dum manĝado
 
 
-thyrsus — tirso, bastono de Bak˛o, bastono ĉirkaŭvolvita de hedero kaj folioj de vinberujoj
+thyrsus — tirso, bastono de Bakĥo, bastono ĉirkaŭvolvita de hedero kaj folioj de vinberujoj
 
 unctuarium — parto de vaporbanejo, kie oni balzamis la banintojn
 

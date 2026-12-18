@@ -4553,12 +4553,7 @@ eblis misrekoni ilin, ĉar ili estis malsimilaj al ĉiuj aliaj
 
 vivantoj.
 
-Vut sidis sur la planko kien li falis, ĉirkaŭ-
-
-
-La Stana Lignohakisto de Oz
-
-gapante, kaj la posedantoj de la grandaj okuloj
+Vut sidis sur la planko kien li falis, ĉirkaŭ gapante, kaj la posedantoj de la grandaj okuloj
 
 reciprokis lian gapon, silente kaj senmove. Fine unu
 
@@ -7186,9 +7181,7 @@ La Stana Lignohakisto de Oz
 
 Nimi Ami loĝis kun la Fisorĉistino, kaj ĉe la alia
 
-rando de la arboj staras la dometo de mia amiko Tu-
-
-Tond, la fama stanisto kiu faris mian aktualan belan
+rando de la arboj staras la dometo de mia amiko TuTond, la fama stanisto kiu faris mian aktualan belan
 
 formon.”
 
@@ -7471,9 +7464,7 @@ komencis dishaki min. Kiam mi perdis miajn
 
 krurojn mi iris al Tu-Tond, kaj li faris por mi
 
-stanajn krurojn. Kiam mi perdis miajn brakojn, Tu-
-
-Tond faris por mi stanajn brakojn, kaj kiam mi
+stanajn krurojn. Kiam mi perdis miajn brakojn, TuTond faris por mi stanajn brakojn, kaj kiam mi
 
 perdis mian kapon li faris por mi ĉi tiun belan
 
@@ -7870,9 +7861,7 @@ min multe interesis lia agado.”
 
 Soldato. “Mi kutimis porti ĉiujn miajn partojn, kiujn
 
-detranĉis la sorĉita glavo, ĉi tien al la stanisto, kaj Tu-
-
-Tond metis ilin en la barelon.”
+detranĉis la sorĉita glavo, ĉi tien al la stanisto, kaj TuTond metis ilin en la barelon.”
 
 “Mi demandas al mi,” diris Vut, “ĉu tiuj neuzitaj
 
@@ -8513,9 +8502,7 @@ brakon.”
 
 “Kiu estas Hakbat?” demandis Vut.
 
-“Ho, ĉu mi ne parolis al vi pri Hakbat?” kriis Tu-
-
-Tond. “Kompreneble ne! Kaj li estas vera kuriozaĵo.
+“Ho, ĉu mi ne parolis al vi pri Hakbat?” kriis TuTond. “Kompreneble ne! Kaj li estas vera kuriozaĵo.
 
 Vin interesos aŭdi pri Hakbat. Jen kiel li estiĝis:
 
@@ -9249,12 +9236,7 @@ vin per mia glavo.”
 
 per ĉagrenita voĉo.
 
-“Jes ja,” ili ambaŭ respondis, kaj la Stana Ligno-
-
-
-La Stana Lignohakisto de Oz
-
-hakisto pludiris: “La Birdotimigilo estas nia amiko,
+“Jes ja,” ili ambaŭ respondis, kaj la Stana Lignohakisto pludiris: “La Birdotimigilo estas nia amiko,
 
 kaj li estus senutila sen sia pajloplenigaĵo. Do, ĉar ni
 

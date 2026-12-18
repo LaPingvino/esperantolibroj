@@ -1,7 +1,7 @@
 FOJE Eĉ PENSI ESTAS UO
 
 
-*V Oôlak*
+*V Oŝlak*
 
 Foje eĉ
 
@@ -10,7 +10,7 @@ pensi
 estas ĝuo
 
 
-*V Oôlak*
+*V Oŝlak*
 
 **FOJE EĈPENSI ESTAS UO**
 
@@ -337,7 +337,7 @@ kiu grado kaj povo troviĝas super mi kaj kiom probable sub mi, sed sub la rigar
 
 Dio al siaj ne preparis nur multajn ejojn, por ĉiu laŭ lia mezuro kaj maniero, sed li preparis ankaŭ multajn enirejojn, multajn vojojn al tiuj ejoj, kaj unu el tiuj vojoj, unu el tiuj enirejoj, estas ankaŭ la filozofio. Sed la filozofio, instruata de Dio kaj de liaj saĝuloj, diferencas de la filozofio, instruata de la mondeca homo en ĉiuj eblaj institutoj: *”Mi ludas sur lia mondo-tero; kaj mia ĝojo estas* *inter la homidoj.” * (Sent 8, 31) — diras Saĝeco pri si mem en la sentencoj, atribuitaj al la reĝo Salomono. Kiu povus imagi: la saĝo el la buŝo homa mienas mortseri-oze, morne kaj hermetike — sed la saĝo Dia petole ludas kaj ĝojas en la homa societo . . .
 
-La fonto de la vera saĝo estas, kiel diras multaj citaĵoj el Salomono, Sira˛o kaj aliaj, ”timo antaŭ Dio”; Sinjoro pridonacas per sia saĝo tiun, kiu respektas lian leĝon. La frukto de la saĝo estas tamen ĝojo kaj ludo: la ĝojo de la senkulpa kaj la ludo de la gaja homo. Kontraŭe okazas ĉe la homa saĝo. i ne venas el la respekto al la Dia leĝo, sed el la homa orgojlo. Kaj ĝia frukto estas malgaja kaj
+La fonto de la vera saĝo estas, kiel diras multaj citaĵoj el Salomono, Siraĥo kaj aliaj, ”timo antaŭ Dio”; Sinjoro pridonacas per sia saĝo tiun, kiu respektas lian leĝon. La frukto de la saĝo estas tamen ĝojo kaj ludo: la ĝojo de la senkulpa kaj la ludo de la gaja homo. Kontraŭe okazas ĉe la homa saĝo. i ne venas el la respekto al la Dia leĝo, sed el la homa orgojlo. Kaj ĝia frukto estas malgaja kaj
 
 
 amara. iaj predikantoj mienas amare aŭ acide, serioze, kvazaŭ ili parolus de la plej alta pozicio . . .
@@ -436,7 +436,7 @@ La lasta afero, laŭ kiu la filozofo sin distingas de aliaj homoj, estas envere 
 
 Ne stoika aŭ heroeca ignorado de la morto, kian konas ankaŭ militestroj, diktatoroj kaj demagogoj, sed simple akceptado. Ignori la morton estas la de la filozofio plej malproksima sinteno, ja tio signifas, preni la morton por io malbona kaj malica, kio simple estas erarego. Ignori la morton estas erarego ankaŭ tial, ĉar ignori la faktojn signifas por la vera filozofo malindan sintenon. Tiu, kiu opinias la morton malbona kaj malica, faras pli bone, se li antaŭ ĝi efektive timas kaj provas ĝin prokrasti, tiel la eraro duoniĝus, tia duonfilozofo tamen estus pli bona ol la stoikuloj, kiujn mi pro iliaj verkoj admiras, sed pro ilia sinteno al la morto mi ilmpatas.
 
-Se la filozofo devas ion bone kompreni — kaj se estas iu, kiu tion bone komprenu — do la filozofo devas vere bone kompreni, ke la morto ne estas io malbona kaj malica, ke ĝi efektive estas lia amiko, ja ĉiuj Diaj servistoj estas liaj amikoj, kaj la morto estas same la Dia servisto, ĝi eĉ speciale. La filozofo devas do scii, kion sciis kaj sentis la slovena klasika poeto Francisko Preôeren (1800-1849), en tiu ĉi soneto certe pli filozofo ol la plimulto de slovenaj kaj aliaj profesiaj filozofoj:
+Se la filozofo devas ion bone kompreni — kaj se estas iu, kiu tion bone komprenu — do la filozofo devas vere bone kompreni, ke la morto ne estas io malbona kaj malica, ke ĝi efektive estas lia amiko, ja ĉiuj Diaj servistoj estas liaj amikoj, kaj la morto estas same la Dia servisto, ĝi eĉ speciale. La filozofo devas do scii, kion sciis kaj sentis la slovena klasika poeto Francisko Preŝeren (1800-1849), en tiu ĉi soneto certe pli filozofo ol la plimulto de slovenaj kaj aliaj profesiaj filozofoj:
 
 
 *Vi, afabla mort’, tro longe ne atendu for:* *ja vi ŝlosil’, vi pord’, vi la feliĉa strato estas,* *kondukanta nin el l’urbo de l’dolor’,* *sur lokon, kie temp’ la ĉenojn putre rompas . . . *
@@ -513,7 +513,7 @@ apartenas ankaŭ liaj ”kolegoj” ĉe la komunisma flanko kaj kies honto ne es
 
 La fabelo pri la filozofo sur la trono restas fabelo.
 
-Kiam iu provas ĝin fari realo, li faras el fabelo teruran krimrakonton. Kiel diras slovena kristana filozofo Jozefo Hlebô, neniu inteligenta homo emus vivi en la ŝtato, gvidata de filozofoj. Ne en la respubliko de Platono, ne en *Utopio * de Tomaso Moro (spite al lia sankteco — sed se li vere devus gvidi la ŝtaton konforme al sia Utopio, li ne fariĝus saktulo!), nek en iu ajn alia de tia speco. Kiel ni diris jam komence, la loko de la filozofo estas tie, kie sidas la kortega arlekeno. Tio estas ultima ratio de tio, kion la filozofo povas donaci al la ŝtato — kaj tio estas la plej granda graco, kiun la ŝtato povas donaci al la filozofo.
+Kiam iu provas ĝin fari realo, li faras el fabelo teruran krimrakonton. Kiel diras slovena kristana filozofo Jozefo Hlebŝ, neniu inteligenta homo emus vivi en la ŝtato, gvidata de filozofoj. Ne en la respubliko de Platono, ne en *Utopio * de Tomaso Moro (spite al lia sankteco — sed se li vere devus gvidi la ŝtaton konforme al sia Utopio, li ne fariĝus saktulo!), nek en iu ajn alia de tia speco. Kiel ni diris jam komence, la loko de la filozofo estas tie, kie sidas la kortega arlekeno. Tio estas ultima ratio de tio, kion la filozofo povas donaci al la ŝtato — kaj tio estas la plej granda graco, kiun la ŝtato povas donaci al la filozofo.
 
 Antaŭ ĉio, se la filozofo estas vera filozofo, do ne ideologo, la simio de la filozofo, li ne dividos naivan kon-vn de ajnaj ”pragmatikuloj” kaj aliaj akciistoj, inkluzive de la faŭstecaj, laŭ kiuj la ago estas antaŭ la vorto, kiel diras la malfeliĉa heroo ku vendita animo — kaj post li ĉiuj aliaj. ĉiu, kiu akceptas tiun plej grandan stultaĵon
 
@@ -631,7 +631,7 @@ Senkompate, sed honeste ĝi diras, kiom valoras alt-ranga posteno kaj je kiu pre
 
 ĝi finfluas, ĉiuj etapoj antaŭe, eĉ se ili daŭris dum jarde-koj, estas nur plu momentoj, ne pli ol efemeraj momentoj — de falsa percepto, ke oni estas tre grava kaj sidas sur tre signifa pozicio.
 
-”Piôi slava, beri slama!” (Skribu gloro, legu pajlo) po-eziis slovena klasikulo Oton Òupanâiâ (1878-1949). An-kaŭ pri tio instruas la filozofio. Ne nepre tiu el la lerneja benko aŭ el aprobitaj libroj, sed certe la filozofio en la origina signifo de la vorto. Kiel triste detruiĝas la kolo-noj de la gloro en polvon kutime jam en la vivotempo de la homo, kiu ĝin postkuris kaj por certa tempo ĝin eventuale atingis! Nur en unu gloro oni povas vere loĝi: ”en la gloro de Dio Patro”, kiu ne estas la homa, nur imagita, sed aŭtenta Dia gloro, daŭranta poreterne!
+”Piŝi slava, beri slama!” (Skribu gloro, legu pajlo) po-eziis slovena klasikulo Oton Òupanâiâ (1878-1949). An-kaŭ pri tio instruas la filozofio. Ne nepre tiu el la lerneja benko aŭ el aprobitaj libroj, sed certe la filozofio en la origina signifo de la vorto. Kiel triste detruiĝas la kolo-noj de la gloro en polvon kutime jam en la vivotempo de la homo, kiu ĝin postkuris kaj por certa tempo ĝin eventuale atingis! Nur en unu gloro oni povas vere loĝi: ”en la gloro de Dio Patro”, kiu ne estas la homa, nur imagita, sed aŭtenta Dia gloro, daŭranta poreterne!
 
 La homo, kiu malproksimas de la filozofio, atribuas al la nocio ”havi” ion pli grandan, pli profundan, pli fortan kaj daŭran ol estas la nocio ”esti”. La latina vorto *habeo* venas el la verbo *capere * kun signifo: kapti — kaj tiel konceptas la nocion ”havi” ĉiuj aliaj hindeŭropaj lingvoj.
 
@@ -1003,7 +1003,7 @@ Valoro de juveloj kreskas kun ilia rareco — sed naciojn oni prijuĝas laŭ ili
 Tiun, kiu serĉas, oni baldaŭ trovas . . .
 
 
-Kie estas la tempo, kiam oni la falsitan mielon produktis el sukero? Nuntempe oni faras ĝin el saąrino . . .
+Kie estas la tempo, kiam oni la falsitan mielon produktis el sukero? Nuntempe oni faras ĝin el saĥrino . . .
 
 
 Argumento por verki: ke oni troviĝas survoje trans la dezerto kaj oni postlasas al tiu, kiu sekvas, mesaĝojn, kie troviĝas sabloŝtormoj, kie oazoj kaj akvofontoj . . .
@@ -1060,7 +1060,7 @@ Estas vere: la tempo laboras kontraŭ la kredo — sed la eterno laboras por ĝi
 Diktatoro principe ne povas esti grandeca ŝtatgvidanto, same kiel ne povas esti granda muzikisto la dirigento, kiu unu post la alia silentigus ĉiujn instrumentojn en la
 
 
-orkestro kaj ĉiujn voĉojn en la ˛oro kaj oni fine povus aŭdi nur plu la fajfadon de lia dirigenta bastono . . .
+orkestro kaj ĉiujn voĉojn en la ĥoro kaj oni fine povus aŭdi nur plu la fajfadon de lia dirigenta bastono . . .
 
 
 Sensenco estas la ne jam komprenita formo de la senco.
@@ -1204,7 +1204,7 @@ fratino de la Reĝo de Nova Tero kaj Nova Jerusalemo, do kompetenta regi, ja ĉi
 por esti reganto sufiĉas, ke oni havas reĝan originon!
 
 
-Marx pravis pli ol probable li kredis mem, sed certe multe pli ol pensis liaj adeptoj, kiuj lian frazon: ”La religio estas la opiumo de la popolo” ĉiam denove distribuis el ilia malamikeco al la religio kaj eklezio. La religio efektive estas la opiumo. Nur, oni demandu sin, kio en la opiumo povus esti malbona? ĉu la beleco, la filino de Dio, foje ne narkotas nin ĝis la larmoj, kiuj neniel larmoj de la perdo estas? La homo, kiu soifas je justeco, ĉu li ne iĝas siamaniere narkotita, se neatendite okazas al li justo? ĉu la voko ”heureka” de Ar˛imedo ne signifas feliĉan narkotiĝon pro la rekono de la vero? Kaj la amo mem, ĉu ĝi ne estas la plej forta el ĉiuj narkotaĵoj, ĉu ni ĉiuj ne narkotiĝas per ĝi ĝis la rando de la esto? La religio estas la opiumo, ĉar ni kristanoj estas la potencitaj kaj konsekventaj epikuranoj. Nia celo estas: la plej alta narkoteco en la eterno, nomata de ni — la beateco de la savitoj . . .
+Marx pravis pli ol probable li kredis mem, sed certe multe pli ol pensis liaj adeptoj, kiuj lian frazon: ”La religio estas la opiumo de la popolo” ĉiam denove distribuis el ilia malamikeco al la religio kaj eklezio. La religio efektive estas la opiumo. Nur, oni demandu sin, kio en la opiumo povus esti malbona? ĉu la beleco, la filino de Dio, foje ne narkotas nin ĝis la larmoj, kiuj neniel larmoj de la perdo estas? La homo, kiu soifas je justeco, ĉu li ne iĝas siamaniere narkotita, se neatendite okazas al li justo? ĉu la voko ”heureka” de Arĥimedo ne signifas feliĉan narkotiĝon pro la rekono de la vero? Kaj la amo mem, ĉu ĝi ne estas la plej forta el ĉiuj narkotaĵoj, ĉu ni ĉiuj ne narkotiĝas per ĝi ĝis la rando de la esto? La religio estas la opiumo, ĉar ni kristanoj estas la potencitaj kaj konsekventaj epikuranoj. Nia celo estas: la plej alta narkoteco en la eterno, nomata de ni — la beateco de la savitoj . . .
 
 
 Inter la filozofo, vera filozofo, kaj (nur) profesoro pri filozofio estas la diferenco kiel inter la amanto kaj gine-kologo. Dum la unua kapablas sian aferon realigi, la dua scias klarigi, kiamaniere la unua faras sian negocon . . .
@@ -1241,7 +1241,7 @@ La afero, kiun oni forgesas, estas forgesinda . . .
 
 Pri la aŭtoro
 
-V Oôlak naskiĝis 23. 6. 1947 en la urbo Slovenj Gradec en Slovenio. Post studado de politikaj sciencoj en Labako (Ljubljana) li praktikis diversajn profe-siojn, kiel: instruisto, ĵurnalisto, kultura organizanto, preseja kompostisto, ministo, tradukisto, preseja korek-tisto, eldoneja redaktoro ksm.
+V Oŝlak naskiĝis 23. 6. 1947 en la urbo Slovenj Gradec en Slovenio. Post studado de politikaj sciencoj en Labako (Ljubljana) li praktikis diversajn profe-siojn, kiel: instruisto, ĵurnalisto, kultura organizanto, preseja kompostisto, ministo, tradukisto, preseja korek-tisto, eldoneja redaktoro ksm.
 
 Ek de la jaro 1982 li vivas en Klaŭdiforumo (Klagenfurt/Celovec) en Aŭstrio kaj laboras kiel andragogo kaj tradukisto ĉe Katolika agado de la karintia diocezo.
 
@@ -1249,7 +1249,7 @@ Ek de la jaro 1982 li vivas en Klaŭdiforumo (Klagenfurt/Celovec) en Aŭstrio ka
 
 Dum 16 jaroj li estis sekretario kaj en lastaj jaroj ĉe-fredaktoro de la literatura revuo *Celovŝki Zvon*, kiu en Klaŭdiforumo aperis en slovena lingvo. Li verkas en slovena, germana kaj internacia lingvoj.
 
-Aperis romanoj, taglibroj, poezia kolekto, filozofiaj libroj kaj sennombre da kontribuoj en slovenaj, aŭstraj kaj esperantaj publikaĵoj. Li tradukas el la angla, germana kaj Esperanto en slovenan kaj inverse el la slovena kaj germana en Esperanton. Gravaj aŭtoroj, de li tradu-kitaj: Tagore, Privat, Ôtimec, de Zilah, Herder, Watzla-wick, Rebula, Haecker, Novalis, Kant, Goll ka. En 1996
+Aperis romanoj, taglibroj, poezia kolekto, filozofiaj libroj kaj sennombre da kontribuoj en slovenaj, aŭstraj kaj esperantaj publikaĵoj. Li tradukas el la angla, germana kaj Esperanto en slovenan kaj inverse el la slovena kaj germana en Esperanton. Gravaj aŭtoroj, de li tradu-kitaj: Tagore, Privat, Ŝtimec, de Zilah, Herder, Watzla-wick, Rebula, Haecker, Novalis, Kant, Goll ka. En 1996
 
 li eldonis en slovena lingvo libron pri Esperanto *Pojasni-lo prijateljem o esperantu* (Klarigo al amikoj pri Esperanto).
 

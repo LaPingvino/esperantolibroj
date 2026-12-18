@@ -503,10 +503,7 @@ ankoraŭ postrestis gajaj memoroj el la ĉasista tempo, kaj por fari al si amuzo
 
 Fine la ĉasemo de la sinjoroj komencis direkti sntraŭ ili mem, kaj unu faris ataketon kontraŭ la turo de alia. La kamparanoj ĉiam suferis pro tio, ĉar iliajn kampojn la ĉeva-loj de la sinjoroj pieddifektis; ĉar la sinjoroj ankaŭ asociigis kun tiuj bestoj, kiuj superis ilin laŭ fortoj. La kamparanoj mal-havantaj armilojn, nenion kapablis kontraŭ armitaj viroj kaj sovaĝaj bestoj. Sed ili plendis al Lasse. ĉi tiu, kiu jam longe vidis la ĉiam pligrandiĝantan konfuziĝon de la aferoj, trovis nenian rimedon ol armi la kamparanojn por helpe de ili kaj sia propra soldataro puni la sinjorojn. Kaj tion li do faris.
 
-Post tio nur restis la realigo de liaj intencoj, kaj li igis la popolon elekti lin ĉefo super ĉiuj ĉefoj, t. e. reĝo. Por doni al la entrepreno pli da brilo, li aranĝis grandan kronadon. Vestita per ruĝa lupopelto kun erinaca felo kun plumoj de garoloj, li igis Uffkan ŝmiri lin per gudro ĉirkaŭ la buŝo sur granda herbejo, post kio la tuta popolo devis konfesi la inferan dogmaron per nova ĵuro kaj ĵuri, ke Lasse estas sendito de Dio kaj ke la dinastio Hulling devenas el Jafeto, la filo de Noa-44
-
-
-˛o. Pro tio ĉiuj aliaj turĉefoj estu obeemaj al li kaj donu al li imposton. Tiu ĉi lasta devo ne estis malfacila por ili, ĉar ili faris nenion alian ol trudi al siaj kamparanoj novan imposton.
+Post tio nur restis la realigo de liaj intencoj, kaj li igis la popolon elekti lin ĉefo super ĉiuj ĉefoj, t. e. reĝo. Por doni al la entrepreno pli da brilo, li aranĝis grandan kronadon. Vestita per ruĝa lupopelto kun erinaca felo kun plumoj de garoloj, li igis Uffkan ŝmiri lin per gudro ĉirkaŭ la buŝo sur granda herbejo, post kio la tuta popolo devis konfesi la inferan dogmaron per nova ĵuro kaj ĵuri, ke Lasse estas sendito de Dio kaj ke la dinastio Hulling devenas el Jafeto, la filo de Noaĥo. Pro tio ĉiuj aliaj turĉefoj estu obeemaj al li kaj donu al li imposton. Tiu ĉi lasta devo ne estis malfacila por ili, ĉar ili faris nenion alian ol trudi al siaj kamparanoj novan imposton.
 
 Kaj tiel Lasse I de la dinastio Hulling estis ŝmirita, reĝo pro la graco de Dio. Sed por doni pli da brilo al la reĝa nomo li sub-skribis Lasse I Hugo de Hulling Jafetido.
 

@@ -20,7 +20,7 @@ BRAZILA S PIRITISMA FEDERACIO
 
 k a j
 
-2 0 9 4 1 — R i o - d e - ¬ a n e j r o — R J
+2 0 9 4 1 — R i o - d e - ĵ a n e j r o — R J
 
 Brazilo
 
@@ -84,9 +84,9 @@ Atributoj de Dio ...............................................................
 Panteismo ............................................................................
 
 
-ÆAPITRO II – *Øeneralaj elementoj de la universo * .............................
+ÆAPITRO II – *Ĝeneralaj elementoj de la universo * .............................
 
-Konado de la principo de la ekzista¼oj .....................................
+Konado de la principo de la ekzistaĵoj .....................................
 
 
 Spirito kaj materio ................................................................
@@ -103,7 +103,7 @@ Universa spaco .................................................................
 Formado de la mondoj ..........................................................
 
 
-Formado de la vivantaj esta¼oj ...............................................
+Formado de la vivantaj estaĵoj ...............................................
 
 
 Loĝatigo de la Tero. Adamo ..................................................
@@ -122,7 +122,7 @@ Konsideroj kaj konsentaj asertoj en la Biblio pri la mondkreado ................
 
 ÆAPITRO IV – *La vivoprincipo* ........................................................
 
-Organaj kaj neorganaj esta¼oj .................................................
+Organaj kaj neorganaj estaĵoj .................................................
 
 
 Vivo kaj morto .....................................................................
@@ -201,7 +201,7 @@ Sekso de la Spiritoj ...........................................................
 
 Parenceco, genealogia deveno ...............................................
 
-Fizikaj kaj moralaj simila¼oj ..................................................
+Fizikaj kaj moralaj similaĵoj ..................................................
 
 Denaskaj ideoj .....................................................................
 
@@ -251,9 +251,9 @@ La dormo kaj la sonĝoj ........................................................
 
 Spiritaj vizitoj inter vivantaj personoj .....................................
 
-Kaþita transiĝo de la penso ....................................................
+Kaŝita transiĝo de la penso ....................................................
 
-Letargio, katalepsio, þajnaj mortoj ..........................................
+Letargio, katalepsio, ŝajnaj mortoj ..........................................
 
 Somnambulismo ..................................................................
 
@@ -270,7 +270,7 @@ vidado .........................................................................
 
 Penetrado de la Spiritoj en nian penson ...................................
 
-Kaþita influo de la Spiritoj sur niajn pensojn kaj farojn .............
+Kaŝita influo de la Spiritoj sur niajn pensojn kaj farojn .............
 
 Demonposeditoj ...................................................................
 
@@ -290,7 +290,7 @@ La Spiritoj dum la bataloj .....................................................
 
 Kontraktoj ...........................................................................
 
-Kaþita potenco. Talismanoj. Sorĝistoj .....................................
+Kaŝita potenco. Talismanoj. Sorĝistoj .....................................
 
 Beno kaj malbeno .................................................................
 
@@ -298,7 +298,7 @@ Beno kaj malbeno ...............................................................
 
 ÆAPITRO XI – *La tri naturaj regnoj *.................................................
 
-La mineraloj kaj la vegeta¼oj ..................................................
+La mineraloj kaj la vegetaĵoj ..................................................
 
 La bestoj kaj la homo ............................................................
 
@@ -357,9 +357,9 @@ Instinkto de memkonservado .................................................
 
 Rimedoj por memkonservado ................................................
 
-Øuado de surteraj riĝa¼oj .......................................................
+Ĝuado de surteraj riĝaĵoj .......................................................
 
-Necesa¼oj kaj superflua¼oj .....................................................
+Necesaĵoj kaj superfluaĵoj .....................................................
 
 Memvolaj sindetenoj. Pentabstinoj .........................................
 
@@ -440,7 +440,7 @@ Teoria resumo pri la instigilo de la homaj agoj ........................
 
 Justeco kaj naturaj rajtoj ........................................................
 
-Rajto de propreco. Þtelo ........................................................
+Rajto de propreco. Ŝtelo ........................................................
 
 Karitato kaj amo al proksimulo ..............................................
 
@@ -455,7 +455,7 @@ Pasioj .........................................................................
 Egoismo ..............................................................................
 
 
-Karakteriza¼oj de la virta homo ..............................................
+Karakterizaĵoj de la virta homo ..............................................
 
 Konado de si mem ................................................................
 
@@ -512,23 +512,23 @@ ALLAN KARDEC * estis la pseŭdonimo de * Hippolyte Léon Denizard Rivail *, nask
 *En 1855, kiam la manifestiĝoj de la Spiritoj komencis* *esti studataj, Kardec ilin serioze ekatentis; lia genio tie* *tuj ekvidis faktojn, kiuj ekstreme interesus la homon,* *kaj la principon de novaj naturaj leĝoj, nome de la*
 
 
-*“Société Parisienne des études spirites”, kies ekskluziva* *celo estis la studado de ĝio ajn, kio povus helpi la* *progreson de tiu ¼us naskita scienco. *
+*“Société Parisienne des études spirites”, kies ekskluziva* *celo estis la studado de ĝio ajn, kio povus helpi la* *progreson de tiu ĵus naskita scienco. *
 
 *Nenion li konkludis sen longa observado; kaj de sia* *zorga, skrupula observado li deduktis la leĝojn de la tiel* *nomataj spiritismaj fenomenoj. Li pruvis, ke “supernaturaj” faktoj neniel ekzistas, ĝar, efektive, ĝiuj fenomenoj* *enteniĝas en la Naturo mem. *
 
-*La 31-an de la Spirito de Allan Kardec* *forlasis sian karceron. Dum sia tuta vivo li tenis standar-don kun la devizo: “laboro, solidareco, toleremo”; kaj* *por Spiritismo li starigis la principon: “Ekster karitato* *ekzistas nenia savo”. Li ja komprenis la naturajn leĝojn:* *ni penu sekvi liajn paþosignojn. *
+*La 31-an de la Spirito de Allan Kardec* *forlasis sian karceron. Dum sia tuta vivo li tenis standar-don kun la devizo: “laboro, solidareco, toleremo”; kaj* *por Spiritismo li starigis la principon: “Ekster karitato* *ekzistas nenia savo”. Li ja komprenis la naturajn leĝojn:* *ni penu sekvi liajn paŝosignojn. *
 
-*“La Libro de la Spiritoj” sidigis la bazon de la tuta* *grandioza konstrua¼o, kaj tial la “Federaĉão Espírita* *Brasileira”, dezirante diskonigi tra la mondo la verk aron* PREZENTO
+*“La Libro de la Spiritoj” sidigis la bazon de la tuta* *grandioza konstruaĵo, kaj tial la “Federaĉão Espírita* *Brasileira”, dezirante diskonigi tra la mondo la verk aron* PREZENTO
 
 
 *de la “kodiginto de Spiritismo”, elektis ne nur ĝi tiun* *verkon, sed ankaŭ, kompreneble, Esperanton, por ties* *diskonigo. *
 
 LA TRADUKINTO
 
-*Rio-de-¬anejro, la 31-an de . (*)*
+*Rio-de-ĵanejro, la 31-an de . (*)*
 
 
-( * ) Tiu ĝi traduko estas farita por konkurso, kies juĝado postulis longan tempon, ĝar la Eminentaj Juĝintoj, S-roj A. Caetano Coutinho kaj Carlos Domingues, pacience komparis ĝiun frazon de la originalo kun ĝiu el la tri plej bonaj tradukoj al ili prezentitaj; tial ĝi aperas antaŭ la publiko tri jarojn post tiu dato. La du aliaj tradukoj, juĝitaj ankaŭ bonaj kaj premiitaj, estis faritaj de Iþmael Gomes Braga, en Rio-de-¬anejro, kaj Victor Luís Cao, en Montevideo, Urugvajo.
+( * ) Tiu ĝi traduko estas farita por konkurso, kies juĝado postulis longan tempon, ĝar la Eminentaj Juĝintoj, S-roj A. Caetano Coutinho kaj Carlos Domingues, pacience komparis ĝiun frazon de la originalo kun ĝiu el la tri plej bonaj tradukoj al ili prezentitaj; tial ĝi aperas antaŭ la publiko tri jarojn post tiu dato. La du aliaj tradukoj, juĝitaj ankaŭ bonaj kaj premiitaj, estis faritaj de Iŝmael Gomes Braga, en Rio-de-ĵanejro, kaj Victor Luís Cao, en Montevideo, Urugvajo.
 
 *La Eldonistoj*
 
@@ -560,32 +560,32 @@ Laŭ la opinio de kelkaj homoj, la animo estas la principo de la organa materia 
 
 Aliaj kredas, ke la animo estas la principo de intelekto, la universa aganto, el kiu ĝiu estulo sorbas ioman parton.
 
-Laŭ la penso de tiuj, en la tuta universo ekzistas unu sola animo, dis¼etanta erojn al la diversaj estuloj dotitaj per intelekto, dum ties vivo; ĝiu el tiuj eroj, post morto, revenas al la komuna fonto, kie ĝi miksiĝas kun la tuto, same kiel la riveroj kaj riveretoj refluas en la maron, el kiu ili fontis.
+Laŭ la penso de tiuj, en la tuta universo ekzistas unu sola animo, disĵetanta erojn al la diversaj estuloj dotitaj per intelekto, dum ties vivo; ĝiu el tiuj eroj, post morto, revenas al la komuna fonto, kie ĝi miksiĝas kun la tuto, same kiel la riveroj kaj riveretoj refluas en la maron, el kiu ili fontis.
 
 Æi tiu opinio diferencas de la antaŭa per tio, ke, laŭ ĝi, estas en ni io krom materio kaj ke io restas post morto; sed tio estus, pli aŭ malpli, kvazaŭ ĝio forfiniĝus, ĝar, jam ne havante individuecon, ni ne plu konscius pri ni mem.
 
 Laŭ tiu opinio, la universa animo estus Dio kaj ĝiu vivanto estus parto de la dia Estulo: ĝi tio estas ia modifita formo de *panteismo*.
 
-Aliaj, fine, asertas, ke la animo estas io morala, malsama, sendependa de la materio kaj konservanta sian individuecon post morto. Sen kontraŭdiro, ĝi tiu estas la plej ĝenerala signifo, ĝar, kun unu aŭ alia nomo, la ideo pri tiu esta¼o, postvivanta la korpon, troviĝas en la stato de kredo instinkta kaj nedependa de ĝiu instruado, en ĝiuj popoloj, kia ajn estas la grado de ties civiliziteco. Æi tiu doktrino, laŭ kiu la animo estas *kaŭzo kaj ne efiko*, estas tiu de la *spi-ritualistoj*.
+Aliaj, fine, asertas, ke la animo estas io morala, malsama, sendependa de la materio kaj konservanta sian individuecon post morto. Sen kontraŭdiro, ĝi tiu estas la plej ĝenerala signifo, ĝar, kun unu aŭ alia nomo, la ideo pri tiu estaĵo, postvivanta la korpon, troviĝas en la stato de kredo instinkta kaj nedependa de ĝiu instruado, en ĝiuj popoloj, kia ajn estas la grado de ties civiliziteco. Æi tiu doktrino, laŭ kiu la animo estas *kaŭzo kaj ne efiko*, estas tiu de la *spi-ritualistoj*.
 
 ENKONDUKO
 
 
-Ne diskutante la meriton de tiuj opinioj kaj konsiderante nur la lingvan flankon de la demando, ni diras, ke tiuj tri signifoj de la vorto *animo* formas tri malsamajn ideojn, ĝiu el kiuj postulus apartan vorton. Øi estas trisenca vorto, kiun ĝiu homo povas, ja prave, difini laŭ sia vidpunkto; neperfekteco troviĝas en la idiomo, kiu havas unu solan vorton por tri ideoj. Por forigi ĝian konfuzon, oni devus limigi la signifon de la vorto *animo* je unu el tiuj tri ideoj; la elekto ne gravas: la tuta demando estas interkompreniĝo, pure konvencia afero. Þajnas al ni pli logike konsideri tiun vorton laŭ ĝia plej vulgara signifo; pro tio, ni nomas ANIMO
+Ne diskutante la meriton de tiuj opinioj kaj konsiderante nur la lingvan flankon de la demando, ni diras, ke tiuj tri signifoj de la vorto *animo* formas tri malsamajn ideojn, ĝiu el kiuj postulus apartan vorton. Ĝi estas trisenca vorto, kiun ĝiu homo povas, ja prave, difini laŭ sia vidpunkto; neperfekteco troviĝas en la idiomo, kiu havas unu solan vorton por tri ideoj. Por forigi ĝian konfuzon, oni devus limigi la signifon de la vorto *animo* je unu el tiuj tri ideoj; la elekto ne gravas: la tuta demando estas interkompreniĝo, pure konvencia afero. Ŝajnas al ni pli logike konsideri tiun vorton laŭ ĝia plej vulgara signifo; pro tio, ni nomas ANIMO
 
-*la nematerian kaj individuan estulon, kiu loĝas en ni kaj* *kiu postvivas la korpon*. Eĝ se ĝi ne ekzistus kaj estus nura imaga¼o, ni bezonus ian vorton por nomi tiun estulon.
+*la nematerian kaj individuan estulon, kiu loĝas en ni kaj* *kiu postvivas la korpon*. Eĝ se ĝi ne ekzistus kaj estus nura imagaĵo, ni bezonus ian vorton por nomi tiun estulon.
 
 Æe manko de aparta vorto por ĝiu el la du aliaj punktoj, ni nomas:
 
-*Vivoprincipo* la principon de la materia organa vivo, kia ajn estas ties origino, komunan al ĝiuj vivantaj esta¼oj, ekde la vegeta¼oj ĝis la homo. Æar povas esti vivo sen konsidero al pensokapablo, tial la vivoprincipo estas io distingiĝa kaj sendependa. La vorto *vivipovo* ne esprimus saman ideon. Unuj opinias, ke la vivoprincipo estas propreco de la materio, efiko okazanta tiam, kiam la materio troviĝas en iuj difinitaj cirkonstancoj; aliaj — kaj tiu ĝi estas la plej ĝenerala ideo —, ke ĝi kuþas en iu speciala, universe dissemita fluida¼o, el kiu ĝiu estulo sorbas kaj asimilas ioman parton dum sia vivo, same kiel ni vidas la inertajn korpojn ensorbi lumon; ĝi estus do la *vivofluida¼o*, kiu, laŭ iuj opinioj, estus neniu alia ol la elektra fluida¼o vivigita, ankaŭ nomata *magneta fluida¼o*, *nerva fluida¼o* k.a.
+*Vivoprincipo* la principon de la materia organa vivo, kia ajn estas ties origino, komunan al ĝiuj vivantaj estaĵoj, ekde la vegetaĵoj ĝis la homo. Æar povas esti vivo sen konsidero al pensokapablo, tial la vivoprincipo estas io distingiĝa kaj sendependa. La vorto *vivipovo* ne esprimus saman ideon. Unuj opinias, ke la vivoprincipo estas propreco de la materio, efiko okazanta tiam, kiam la materio troviĝas en iuj difinitaj cirkonstancoj; aliaj — kaj tiu ĝi estas la plej ĝenerala ideo —, ke ĝi kuŝas en iu speciala, universe dissemita fluidaĵo, el kiu ĝiu estulo sorbas kaj asimilas ioman parton dum sia vivo, same kiel ni vidas la inertajn korpojn ensorbi lumon; ĝi estus do la *vivofluidaĵo*, kiu, laŭ iuj opinioj, estus neniu alia ol la elektra fluidaĵo vivigita, ankaŭ nomata *magneta fluidaĵo*, *nerva fluidaĵo* k.a.
 
-Kiel ajn la afero estas, unu fakto ekzistas, kiu ne povus esti malakceptita, ĝar ĝi rezultas el observado, nome, ke la organaj estuloj havas en si ian forton, kiu naskas la fenomenon “vivo”, dum tiu forto ekzistas; ke la materia vivo estas komuna al ĝiuj organaj esta¼oj, kaj ne dependas de intelekto aŭ de penso; ke intelekto kaj penso estas kapabloj de certaj organaj specoj; fine, ke el la organaj specoj, dotitaj per intelekto kaj penso, unu posedas specialan moralan senton, kiu havigas al ĝi nediskuteblan superecon antaŭ la ceteraj: la homa speco. (1)
+Kiel ajn la afero estas, unu fakto ekzistas, kiu ne povus esti malakceptita, ĝar ĝi rezultas el observado, nome, ke la organaj estuloj havas en si ian forton, kiu naskas la fenomenon “vivo”, dum tiu forto ekzistas; ke la materia vivo estas komuna al ĝiuj organaj estaĵoj, kaj ne dependas de intelekto aŭ de penso; ke intelekto kaj penso estas kapabloj de certaj organaj specoj; fine, ke el la organaj specoj, dotitaj per intelekto kaj penso, unu posedas specialan moralan senton, kiu havigas al ĝi nediskuteblan superecon antaŭ la ceteraj: la homa speco. (1)
 
 Oni komprenas, ke, kun pli ol unu signifo, la vorto *animo* malakordas nek kun materialismo, nek kun panteismo. Spiritualisto mem povas tute bone kompreni animon laŭ iu ajn el la du unuaj difinoj, sen ia malutilo por la individua nemateria estulo, al kiu li donos alian nomon. Tiu vorto reprezentas do nenian ekskluzivan opinion: ĝi estas ia Proteo, kiun ĝiu alprenas laŭ sia plaĝo, kaj jen la fonto de tiom da diskutoj.
 
 Oni ankaŭ forigus konfuzon, eĝ se estus uzata la vorto *animo* en la tri nomitaj okazoj, per la almeto de iu kvalita vorto, kiu precize difinus la vidpunkton, laŭ kiu ĝi estas rigardata, aŭ la uzon, kiun oni faras el ĝi. Tiu estus do ĝenerala vorto, kiu reprezentus, samtempe, la principon de la materia vivo, de la intelekto kaj de la moralo, kaj kies sencoj distingiĝus inter si per atributo, kiel, ekzemple, la gasoj distingiĝas unuj de aliaj per la aldono de vortoj: hidrogeno, oksigeno, nitrogeno k.a.
 
-Oni povus do diri — kaj eble estus plej bone: la *vivo-animo*, por esprimi la principon de la materia vivo; la *intelekta animo*, por esprimi la intelekto-principon; kaj la *spirita* *animo (2)*, por esprimi la principon de nia individueco post morto. Kiel oni vidas, ĝio ĝi estas nura demando pri vortoj, sed ja tre grava demando por interkompreniĝado. El ĝi tiu vidpunkto, la *vivo-animo* estas komuna al ĝiuj organhavaj esta¼oj: vegeta¼oj, bestoj kaj homoj; la *intelekta animo* estas propra al bestoj kaj al homoj; kaj la *spirita animo* apartenas nur al la homo.
+Oni povus do diri — kaj eble estus plej bone: la *vivo-animo*, por esprimi la principon de la materia vivo; la *intelekta animo*, por esprimi la intelekto-principon; kaj la *spirita* *animo (2)*, por esprimi la principon de nia individueco post morto. Kiel oni vidas, ĝio ĝi estas nura demando pri vortoj, sed ja tre grava demando por interkompreniĝado. El ĝi tiu vidpunkto, la *vivo-animo* estas komuna al ĝiuj organhavaj estaĵoj: vegetaĵoj, bestoj kaj homoj; la *intelekta animo* estas propra al bestoj kaj al homoj; kaj la *spirita animo* apartenas nur al la homo.
 
 Ni kredis necese insisti pri ĝi tiuj klarigoj, des pli, ĝar la spiritisma doktrino sin esence bazas sur la ekzisto, en ni, de iu estulo ne dependanta de la materio kaj postvivanta la korpon. Æar ni ofte uzados, en ĝi tiu verko, la vorton *animo*, tial estis grave fiksi la signifon, kiun ni atribuas al ĝi, por ke okazu nenia miskompreno.
 
@@ -594,7 +594,7 @@ Ni alvenas nun al la ĝefa objekto de ĝi tiu prepara
 instruado.
 
 
-( 1 ) Øustadire”specaro” aŭ”genro”. — *La Trad*.
+( 1 ) Ĝustadire”specaro” aŭ”genro”. — *La Trad*.
 
 ( 2 ) En la franca originalo: “âme spirite”, t.e. tute rigorsence “spiritisma animo”;mi tamen preferis “spirita animo”,mi ne scias,ĝu prave. — *La Trad*.
 
@@ -603,58 +603,58 @@ III
 
 Kiel ĝiu nova afero, la spiritisma doktrino havas siajn adeptojn kaj siajn kontraŭulojn.
 
-Ni provos respondi kelkajn kontraŭdirojn de ĝi tiuj lastaj, ekzamenante la valoron de la motivoj, sur kiuj ili sin apogas; tamen ni ne arogas al ni esperi konvinki ĝiujn, ĝar multaj kredas, ke la lumo estas farita nur por ili. Ni turnas nin al la personoj bonvolemaj, sen antaŭe pretaj aŭ, spite ĝion, neþanĝeblaj ideoj, sed sincere dezirantaj instruiĝi; al tiuj ni pruvos, ke la plimulto de la kontraŭdira¼oj, prezentataj kontraŭ la spiritisma doktrino, originas de nekompleta observado kaj de tro rapida kaj senpripensa juĝo.
+Ni provos respondi kelkajn kontraŭdirojn de ĝi tiuj lastaj, ekzamenante la valoron de la motivoj, sur kiuj ili sin apogas; tamen ni ne arogas al ni esperi konvinki ĝiujn, ĝar multaj kredas, ke la lumo estas farita nur por ili. Ni turnas nin al la personoj bonvolemaj, sen antaŭe pretaj aŭ, spite ĝion, neŝanĝeblaj ideoj, sed sincere dezirantaj instruiĝi; al tiuj ni pruvos, ke la plimulto de la kontraŭdiraĵoj, prezentataj kontraŭ la spiritisma doktrino, originas de nekompleta observado kaj de tro rapida kaj senpripensa juĝo.
 
 Ni rememorigu unue, en malmultaj vortoj, la kreskantan serion de la fenomenoj, el kiuj rezultis ĝi tiu doktrino.
 
-La unua observata fakto estis la movado de pluraj objektoj; ĝi estis ordinare nomata *turniĝantaj tabloj* aŭ *danco* *de la tabloj*. Þajnas, ke tiu fenomeno estis rimarkita unue en Ameriko aŭ, pli bone, ke ĝi renoviĝis en tiu regiono, ĝar la historio pruvas, ke ĝi okazadis jam en la plej antikva tempo; ĝi fariĝis kune kun strangaj cirkonstancoj, kiaj eksterordinaraj bruetoj, frapoj sen ia konata evidenta kaŭzo. De tie ĝi rapide disvastiĝis tra Eŭropo kaj aliaj partoj de la mondo. Komence, ĝi estis akceptita kun granda nekredemo; sed la multeco de la eksperimentoj baldaŭ disfandis la dubojn pri ties realeco.
+La unua observata fakto estis la movado de pluraj objektoj; ĝi estis ordinare nomata *turniĝantaj tabloj* aŭ *danco* *de la tabloj*. Ŝajnas, ke tiu fenomeno estis rimarkita unue en Ameriko aŭ, pli bone, ke ĝi renoviĝis en tiu regiono, ĝar la historio pruvas, ke ĝi okazadis jam en la plej antikva tempo; ĝi fariĝis kune kun strangaj cirkonstancoj, kiaj eksterordinaraj bruetoj, frapoj sen ia konata evidenta kaŭzo. De tie ĝi rapide disvastiĝis tra Eŭropo kaj aliaj partoj de la mondo. Komence, ĝi estis akceptita kun granda nekredemo; sed la multeco de la eksperimentoj baldaŭ disfandis la dubojn pri ties realeco.
 
 Se tiu fenomeno limigus sin al la movado de materiaj
 
-objektoj, ĝi povus do esti klarigita kiel efiko de kaŭzo pure fizika. Tro nesciaj ni ankoraŭ estas, ke ni konus ĝiajn kaþitajn naturajn agantojn, kiel ankaŭ ĝiujn proprecojn de tiuj jam al ni familiaraj; cetere, la elektro ĝiutage kreskigas la multenombrajn rimedojn, kiujn ĝi havigas al la homo, kaj þajnas destinita heligi la sciencon per nova lumo. Ne estus do neeble, ke la elektro, modifita de certaj cirkonstancoj, aŭ de alia nekonata aganto, estus la kaŭzo de tiu movado.
+objektoj, ĝi povus do esti klarigita kiel efiko de kaŭzo pure fizika. Tro nesciaj ni ankoraŭ estas, ke ni konus ĝiajn kaŝitajn naturajn agantojn, kiel ankaŭ ĝiujn proprecojn de tiuj jam al ni familiaraj; cetere, la elektro ĝiutage kreskigas la multenombrajn rimedojn, kiujn ĝi havigas al la homo, kaj ŝajnas destinita heligi la sciencon per nova lumo. Ne estus do neeble, ke la elektro, modifita de certaj cirkonstancoj, aŭ de alia nekonata aganto, estus la kaŭzo de tiu movado.
 
 La kunsido de multe da homoj — kio pligrandigus la agpovon
 
-— laŭþajne apogis tiun teorion, ĝar oni povus rigardi tiun kolekton kiel multoblan pilon, kies potenco estus rekte proporcia al la nombro de ties elementoj.
+— laŭŝajne apogis tiun teorion, ĝar oni povus rigardi tiun kolekton kiel multoblan pilon, kies potenco estus rekte proporcia al la nombro de ties elementoj.
 
 La ronda movado havis nenion eksterordinaran, ĝar ĝi
 
 troviĝas en la Naturo mem; ĝiuj astroj movas sin ronde; oni
 
 
-povus do sin trovi antaŭ malgrandmezura kopio de la ĝenerala movado de l' universo aŭ, pli ĝustadire, ke ia ĝis tiam nekonata faktoro povis okaze naski ĝe la malgrandaj objektoj, en difinitaj kondiĝoj, ian energion similan al tiu, kiu puþas la mondojn.
+povus do sin trovi antaŭ malgrandmezura kopio de la ĝenerala movado de l' universo aŭ, pli ĝustadire, ke ia ĝis tiam nekonata faktoro povis okaze naski ĝe la malgrandaj objektoj, en difinitaj kondiĝoj, ian energion similan al tiu, kiu puŝas la mondojn.
 
-Sed tiu movado ne ĝiam estis ronda; ofte ĝi estis intermita kaj tute neregula; la objekto estis vigle skuata, ren-versata, trenata en ia ajn direkto kaj, kontraŭ ĝiuj leĝoj de la statiko, levata de sur la planko kaj senapoge tenata en la aero. En tiuj faktoj estis nenio, kio ne povus esti klarigita per la influo de iu fizika nevidebla aganto. Æu ni ne vidas, ke la elektro faligas konstrua¼ojn, elradikigas arbojn, malproksimen ¼etas, altiras aŭ repuþas la plej pezajn korpojn?
+Sed tiu movado ne ĝiam estis ronda; ofte ĝi estis intermita kaj tute neregula; la objekto estis vigle skuata, ren-versata, trenata en ia ajn direkto kaj, kontraŭ ĝiuj leĝoj de la statiko, levata de sur la planko kaj senapoge tenata en la aero. En tiuj faktoj estis nenio, kio ne povus esti klarigita per la influo de iu fizika nevidebla aganto. Æu ni ne vidas, ke la elektro faligas konstruaĵojn, elradikigas arbojn, malproksimen ĵetas, altiras aŭ repuŝas la plej pezajn korpojn?
 
 La strangaj bruetoj kaj krakoj — se oni akceptas, ke
 
-ili ne estis unu el la ordinaraj efikoj de la dilato de la ligno aŭ de ia alia hazarda kaŭzo — povus ja origini el la densiĝo de iu kaþita fluida¼o: ĝu la elektro ne okazigas la plej fortajn bruegojn?
+ili ne estis unu el la ordinaraj efikoj de la dilato de la ligno aŭ de ia alia hazarda kaŭzo — povus ja origini el la densiĝo de iu kaŝita fluidaĵo: ĝu la elektro ne okazigas la plej fortajn bruegojn?
 
-Øis tie ĝi, kiel oni vidas, ĝion povus enhavi la kampo de la pure fiziologiaj kaj fizikaj faktoj. Ne elirante el ĝi tiu klaso da ideoj, oni tie havis temon por studado serioza kaj inda je la atento de la scienculoj. Kial tio ne okazis?
+Ĝis tie ĝi, kiel oni vidas, ĝion povus enhavi la kampo de la pure fiziologiaj kaj fizikaj faktoj. Ne elirante el ĝi tiu klaso da ideoj, oni tie havis temon por studado serioza kaj inda je la atento de la scienculoj. Kial tio ne okazis?
 
-Æagrenas diri: tio venas de kaŭzoj, pruvantaj, inter miloj da similaj faktoj, la frivolecon de la homa spirito. La vulgareco de la objekto, ĝefe uzata ĝe la unuaj eksperimentoj, eble kunhelpis por tiu indiferenteco. Kian influon ofte havis iu vorto sur la plej gravan aferon! Ne konsiderante, ke la movado povus esti komunikata al iu ajn objekto, oni daŭrigadis plu la eksperimentojn per la tabloj, sendube pro tio, ĝar tiu ĝi meblo estas la plej oportuna, kaj ĝar oni pli nature sidas ĝirkaŭ tablo ol ĝirkaŭ alia meblo. Nu, la superaj homoj estas kelkafoje tiel infanecaj, ke ne estus neeble, ke certaj eminentaj spiritoj opiniis nedigne okupiĝi pri tio, kion oni interkonsentis nomi la *danco de la tabloj*. Estas probable, ke, se la fenomeno, rimarkita de Galvani, estus rimarkita de nekleraj homoj kaj ricevus burleskan nomon, ĝi ankoraŭ malþatinde kuþus apud la magia vergeto. Efektive, kiu scienculo ne opinius, ke li malaltiĝus de sia piedestalo, se li okupiĝus pri la *danco de la ranoj*?
+Æagrenas diri: tio venas de kaŭzoj, pruvantaj, inter miloj da similaj faktoj, la frivolecon de la homa spirito. La vulgareco de la objekto, ĝefe uzata ĝe la unuaj eksperimentoj, eble kunhelpis por tiu indiferenteco. Kian influon ofte havis iu vorto sur la plej gravan aferon! Ne konsiderante, ke la movado povus esti komunikata al iu ajn objekto, oni daŭrigadis plu la eksperimentojn per la tabloj, sendube pro tio, ĝar tiu ĝi meblo estas la plej oportuna, kaj ĝar oni pli nature sidas ĝirkaŭ tablo ol ĝirkaŭ alia meblo. Nu, la superaj homoj estas kelkafoje tiel infanecaj, ke ne estus neeble, ke certaj eminentaj spiritoj opiniis nedigne okupiĝi pri tio, kion oni interkonsentis nomi la *danco de la tabloj*. Estas probable, ke, se la fenomeno, rimarkita de Galvani, estus rimarkita de nekleraj homoj kaj ricevus burleskan nomon, ĝi ankoraŭ malŝatinde kuŝus apud la magia vergeto. Efektive, kiu scienculo ne opinius, ke li malaltiĝus de sia piedestalo, se li okupiĝus pri la *danco de la ranoj*?
 
 
-Tamen kelkaj personoj, tiel modestaj, ke ili konsentis, ke la Naturo eble ankoraŭ ne eldiris sian lastan vorton pri la afero, deziris vidi, por malþarĝo de la konscienco; sed okazis, ke la fenomeno ne ĝiam respondadis al ilia espero; kaj,ĝar ĝi ne okazis konstante laŭ ilia volo kaj en ilia maniero de eksperimentado, tial ili konkludis malkonfirme. Spite al ilia juĝodecido, la tabloj ne ĝesas turniĝadi, kaj ni povas diri kiel Galileo: *ili tamen sin movas*! Ni diros plie: “la faktoj multiĝis en tia maniero, ke ili hodiaŭ jam havas siajn rajtojn, kaj la tuta demando temas nur pri tio, ke oni trovu pri ili ian racian klarigon.”
+Tamen kelkaj personoj, tiel modestaj, ke ili konsentis, ke la Naturo eble ankoraŭ ne eldiris sian lastan vorton pri la afero, deziris vidi, por malŝarĝo de la konscienco; sed okazis, ke la fenomeno ne ĝiam respondadis al ilia espero; kaj,ĝar ĝi ne okazis konstante laŭ ilia volo kaj en ilia maniero de eksperimentado, tial ili konkludis malkonfirme. Spite al ilia juĝodecido, la tabloj ne ĝesas turniĝadi, kaj ni povas diri kiel Galileo: *ili tamen sin movas*! Ni diros plie: “la faktoj multiĝis en tia maniero, ke ili hodiaŭ jam havas siajn rajtojn, kaj la tuta demando temas nur pri tio, ke oni trovu pri ili ian racian klarigon.”
 
 Æu oni povas ion konkludi kontraŭan al la realeco de iu fenomeno el tio, ke ĝi ne okazas en ĝiam sama maniero, laŭ la volo kaj la postuloj de observanto? Æu la elektraj kaj la kemiaj fenomenoj ne konformiĝas al difinitaj kondiĝoj?
 
-Æu do ni ilin neu, ĝar ili ne fariĝas ekster tiuj kondiĝoj? Æu estas do io miriga, ke la movado de la objektoj, fare de l' homa fluida¼o, postulas ankaŭ difinitajn kondiĝojn? kaj ke tiu fenomeno ne okazas tiam, kiam la eksperimentanto, el sia vidpunkto, volas ĝin efektivigi laŭ sia kaprico aŭ submeti ĝin al la leĝoj de l' konataj fenomenoj, ne konsiderante, ke, pri novaj faktoj, povas kaj devas ekzisti novaj leĝoj? Nu, por ekkoni tiujn leĝojn, oni bezonas studadi la kondiĝojn, en kiuj la faktoj efektiviĝas, kaj tiu studado ne povas esti farata alie, ol per zorga, persista, ofte longega observado.
+Æu do ni ilin neu, ĝar ili ne fariĝas ekster tiuj kondiĝoj? Æu estas do io miriga, ke la movado de la objektoj, fare de l' homa fluidaĵo, postulas ankaŭ difinitajn kondiĝojn? kaj ke tiu fenomeno ne okazas tiam, kiam la eksperimentanto, el sia vidpunkto, volas ĝin efektivigi laŭ sia kaprico aŭ submeti ĝin al la leĝoj de l' konataj fenomenoj, ne konsiderante, ke, pri novaj faktoj, povas kaj devas ekzisti novaj leĝoj? Nu, por ekkoni tiujn leĝojn, oni bezonas studadi la kondiĝojn, en kiuj la faktoj efektiviĝas, kaj tiu studado ne povas esti farata alie, ol per zorga, persista, ofte longega observado.
 
-Sed, kontraŭdiras kelkaj personoj, ofte kuþas en tio evidenta fripona¼o. Ni unue demandas, ĝu ili estas certaj pri fripona¼oj; ĝu ili ne prenis por fripona¼oj efikojn, kiujn ili ne kapablis klarigi al si, tiel same, kiel kampulo prenis por lerta iluziisto kleran fizikiston, kiu faradis siajn eksperimentojn. Eĝ se oni konsentas, ke ia iluzio ja kelkafoje okazis, ĝu tio estus do motivo por neado de la fakto? Æu ni neu la Fizikon, ĝar kelkaj iluziistoj sin pretende titolas fizikistoj?
+Sed, kontraŭdiras kelkaj personoj, ofte kuŝas en tio evidenta friponaĵo. Ni unue demandas, ĝu ili estas certaj pri friponaĵoj; ĝu ili ne prenis por friponaĵoj efikojn, kiujn ili ne kapablis klarigi al si, tiel same, kiel kampulo prenis por lerta iluziisto kleran fizikiston, kiu faradis siajn eksperimentojn. Eĝ se oni konsentas, ke ia iluzio ja kelkafoje okazis, ĝu tio estus do motivo por neado de la fakto? Æu ni neu la Fizikon, ĝar kelkaj iluziistoj sin pretende titolas fizikistoj?
 
-Oni devas ĝiam konsideri la karakteron de l' personoj kaj la intereson, kiun ili havus, trompi. Æu tio estus nura þerco?
+Oni devas ĝiam konsideri la karakteron de l' personoj kaj la intereson, kiun ili havus, trompi. Æu tio estus nura ŝerco?
 
-Oni povas ja amuziĝi dum momento; sed longedaŭra þerco estus tiel teda por la trompanto kiel por la trompato. Cetere, en tiu þerctrompo, disvastiĝanta de unu al la alia rando de la mondo kaj praktikata de plej seriozaj, dignaj kaj kleraj homoj, estus ja io tiel eksterordinara kiel la fenomeno mem.
+Oni povas ja amuziĝi dum momento; sed longedaŭra ŝerco estus tiel teda por la trompanto kiel por la trompato. Cetere, en tiu ŝerctrompo, disvastiĝanta de unu al la alia rando de la mondo kaj praktikata de plej seriozaj, dignaj kaj kleraj homoj, estus ja io tiel eksterordinara kiel la fenomeno mem.
 
 
 IV
 
 Se la fenomenoj, pri kiuj ni okupas nin, limigus sin al la movado de objektoj, ili restus, kiel ni diris, sur la kampo de la fizikaj sciencoj; sed tio ne okazis; estis destinite, ke ili konduku nin sur la vojon de strangaj faktoj. Per ni ne scias kies iniciato, oni kredis, ke oni eltrovis, ke la impulso donata al la objektoj ne estis nura efiko de ia mekanika, blinda forto, sed ke, en tiu movado, evidentiĝis la enmiksiĝo de ia inteligenta kaŭzo.
 
-De la momento, kiam ĝi tiu vojo estis malfermita, oni ekhavis tute novan kampon por observado; leviĝis la vualo, kiu kaþis al ni multajn misterojn. Æu, efektive, ekzistas ia inteligenta potenco? Jen la demando. Se tia potenco ekzistas, kio ĝi estas, kia ĝia naturo, kiu ĝia origino? Æu ĝi estas super la homaro? Jen aliaj demandoj, devenantaj de la unua.
+De la momento, kiam ĝi tiu vojo estis malfermita, oni ekhavis tute novan kampon por observado; leviĝis la vualo, kiu kaŝis al ni multajn misterojn. Æu, efektive, ekzistas ia inteligenta potenco? Jen la demando. Se tia potenco ekzistas, kio ĝi estas, kia ĝia naturo, kiu ĝia origino? Æu ĝi estas super la homaro? Jen aliaj demandoj, devenantaj de la unua.
 
-La unuaj inteligentaj manifesta¼oj okazis pere de tabloj, kiuj sin klinadis kaj frapadis certan nombron da fojoj per unu el siaj piedoj, kaj kiuj tiel respondadis jes aŭ ne, laŭ interkonsento, al la faritaj demandoj. Øis ĝi tiu punkto, nenio nepre konvinkus la skeptikulojn, ĝar oni povus tie supozi ian efikon de hazardo. Poste, oni ricevis pli longajn respondojn, per la literoj de la alfabeto: la meblo faris difinitan nombron da frapoj, rilatan al la numero de ĝiu litero de la alfabeto, kaj tiel estis formataj vortoj kaj frazoj, respondantaj al la faritaj demandoj. La ĝusteco de la respondoj kaj ilia interrilateco kun la demandoj kaŭzis miregon. Demandite pri lia naturo, la mistera estulo, kiu tiel respondadis, deklaris, ke li estas Spirito aŭ Genio; li eldiris sian nomon kaj donis plurajn informojn pri sia persono. Æi tiu cirkonstanco estas tre grava. Neniu ekpensis pri la Spiritoj por klarigi la fenomenon; ĝi tiu mem malkaþis sian kaŭzon. Ofte, en la ekzaktaj sciencoj, oni elpensas hipotezojn por ekhavi bazon por sia rezonado; sed tia ne estas la nuna okazo.
+La unuaj inteligentaj manifestaĵoj okazis pere de tabloj, kiuj sin klinadis kaj frapadis certan nombron da fojoj per unu el siaj piedoj, kaj kiuj tiel respondadis jes aŭ ne, laŭ interkonsento, al la faritaj demandoj. Ĝis ĝi tiu punkto, nenio nepre konvinkus la skeptikulojn, ĝar oni povus tie supozi ian efikon de hazardo. Poste, oni ricevis pli longajn respondojn, per la literoj de la alfabeto: la meblo faris difinitan nombron da frapoj, rilatan al la numero de ĝiu litero de la alfabeto, kaj tiel estis formataj vortoj kaj frazoj, respondantaj al la faritaj demandoj. La ĝusteco de la respondoj kaj ilia interrilateco kun la demandoj kaŭzis miregon. Demandite pri lia naturo, la mistera estulo, kiu tiel respondadis, deklaris, ke li estas Spirito aŭ Genio; li eldiris sian nomon kaj donis plurajn informojn pri sia persono. Æi tiu cirkonstanco estas tre grava. Neniu ekpensis pri la Spiritoj por klarigi la fenomenon; ĝi tiu mem malkaŝis sian kaŭzon. Ofte, en la ekzaktaj sciencoj, oni elpensas hipotezojn por ekhavi bazon por sia rezonado; sed tia ne estas la nuna okazo.
 
 Tia procedo por korespondado estis longedaŭra kaj maloportuna. La Spirito — kaj tio estas ankaŭ notinda fakto —
 
@@ -663,7 +663,7 @@ indikis alian rimedon. Unu el tiuj nevideblaj estuloj konsilis la almeton de kra
 
 vortojn, frazojn kaj tutajn paroladojn de multe da paĝoj, temantajn pri la plej altaj demandoj pri filozofio, moralo, metafiziko, psikologio ktp; kaj tiel rapide, kiel se oni skribus per la mano.
 
-Tiu konsilo estis donita samtempe en Ameriko, en Franclando kaj en pluraj aliaj landoj. Jen la vortoj, per kiuj ĝi estis donita en Parizo, la 10-an de , al unu el la plej fervoraj adeptoj de la doktrino, jam de longe, ekde 1849, sin okupinta pri la alvokado de la Spiritoj: “Alportu el la apuda ĝambro korbeton; ligu al ĝi krajonon; metu ĝi tiun sur la paperon kaj, sur la randon de l' korbeto, viajn fingrojn”. Post kelkaj momentoj, la korbo ekmoviĝis, kaj la krajono tre legeble skribis jenan frazon: “Mi absolute malpermesas al vi komuniki al iu ajn, kion mi ¼us diris; la venontan fojon, kiam mi skribos, mi skribos pli bone”.
+Tiu konsilo estis donita samtempe en Ameriko, en Franclando kaj en pluraj aliaj landoj. Jen la vortoj, per kiuj ĝi estis donita en Parizo, la 10-an de , al unu el la plej fervoraj adeptoj de la doktrino, jam de longe, ekde 1849, sin okupinta pri la alvokado de la Spiritoj: “Alportu el la apuda ĝambro korbeton; ligu al ĝi krajonon; metu ĝi tiun sur la paperon kaj, sur la randon de l' korbeto, viajn fingrojn”. Post kelkaj momentoj, la korbo ekmoviĝis, kaj la krajono tre legeble skribis jenan frazon: “Mi absolute malpermesas al vi komuniki al iu ajn, kion mi ĵus diris; la venontan fojon, kiam mi skribos, mi skribos pli bone”.
 
 Æar la objekto, al kiu oni adaptas krajonon, estas nura ilo, tial ĝia naturo kaj formo tute ne gravas; oni serĝis ĝian plej oportunan pozicion; fakte, multaj homoj uzas por tio tabuleton.
 
@@ -671,12 +671,12 @@ La korbeto, aŭ la tabuleto, povas esti ekmovata nur sub la influo de personoj, 
 
 V
 
-Poste oni konstatis, ke la korbo, aŭ la tabuleto, estis nura alpenda¼o de la mano kaj ke la mediumo, prenante mem la krajonon, skribis laŭ nevola, kvazaŭ febra impulso.
+Poste oni konstatis, ke la korbo, aŭ la tabuleto, estis nura alpendaĵo de la mano kaj ke la mediumo, prenante mem la krajonon, skribis laŭ nevola, kvazaŭ febra impulso.
 
-Per ĝi tiu rimedo, la komunika¼oj fariĝis pli rapide, pli facile kaj pli komplete; ĝi tiu estas la hodiaŭ plej ĝenerala procedo, des pli, ĝar la nombro da personoj dotitaj per tia kapablo estas grandega kaj pliiĝas ĝiutage. La sperto, fine, konigis aliajn formojn de tiu kapablo, kaj oni eksciis, ke la komunika¼oj povas ankaŭ okazi per la parolo, aŭdado, vidado, palpado k.a., kaj eĝ per rekta skribado de la Spiritoj, tio estas, sen ia helpo de la mano de l' mediumo, aŭ de krajono.
+Per ĝi tiu rimedo, la komunikaĵoj fariĝis pli rapide, pli facile kaj pli komplete; ĝi tiu estas la hodiaŭ plej ĝenerala procedo, des pli, ĝar la nombro da personoj dotitaj per tia kapablo estas grandega kaj pliiĝas ĝiutage. La sperto, fine, konigis aliajn formojn de tiu kapablo, kaj oni eksciis, ke la komunikaĵoj povas ankaŭ okazi per la parolo, aŭdado, vidado, palpado k.a., kaj eĝ per rekta skribado de la Spiritoj, tio estas, sen ia helpo de la mano de l' mediumo, aŭ de krajono.
 
 
-Post tiu konstato, restis esplori esencan punkton, nome la rolon de la mediumo ĝe la respondoj kaj la parton, kiun li tie povas preni mekanike kaj morale. Du ĝefaj cirkonstancoj, kiujn ne devus preterlasi atentema observanto, povas solvi la demandon. La unua estas la maniero, kiel la korbo sin movas sub la influo de l' mediumo, ĝe la nura kontakto de liaj fingroj kun ĝia rando; la ekzameno pruvas la neeblecon de ia ajn direktado. Tiu neebleco estas pli evidenta, kiam du aŭ tri personoj apogas kune la manojn sur la korbo; estus necesa vere eksterordinara akordo de movoj, kaj, krom tio, absoluta identeco de pensoj, por ke tiuj personoj povu doni saman respondon al la farita demando. Alia fakto, ne malpli stranga, kreskigas la embarason, nome la radikala modifo de skribkaraktero, laŭ la sin manifestanta Spirito; kaj ĝiufoje, kiam iu Spirito revenas, lia skribkaraktero refariĝas (3). La mediumo devus do ekzerciĝi en la þanĝo de sia skribkaraktero en dekoj da manieroj kaj, precipe, bone memori tiun, kiu apartenas al tiu aŭ tiu alia Sp irito.
+Post tiu konstato, restis esplori esencan punkton, nome la rolon de la mediumo ĝe la respondoj kaj la parton, kiun li tie povas preni mekanike kaj morale. Du ĝefaj cirkonstancoj, kiujn ne devus preterlasi atentema observanto, povas solvi la demandon. La unua estas la maniero, kiel la korbo sin movas sub la influo de l' mediumo, ĝe la nura kontakto de liaj fingroj kun ĝia rando; la ekzameno pruvas la neeblecon de ia ajn direktado. Tiu neebleco estas pli evidenta, kiam du aŭ tri personoj apogas kune la manojn sur la korbo; estus necesa vere eksterordinara akordo de movoj, kaj, krom tio, absoluta identeco de pensoj, por ke tiuj personoj povu doni saman respondon al la farita demando. Alia fakto, ne malpli stranga, kreskigas la embarason, nome la radikala modifo de skribkaraktero, laŭ la sin manifestanta Spirito; kaj ĝiufoje, kiam iu Spirito revenas, lia skribkaraktero refariĝas (3). La mediumo devus do ekzerciĝi en la ŝanĝo de sia skribkaraktero en dekoj da manieroj kaj, precipe, bone memori tiun, kiu apartenas al tiu aŭ tiu alia Sp irito.
 
 La dua cirkonstanco rezultas de la naturo mem de la
 
@@ -704,11 +704,11 @@ Ili formas la spiritan mondon, kiel ni la korpan dum nia surtera vivo.
 
 Por pli facile respondi kelkajn kontraŭdirojn, ni resumos ĝi tie, per malmultaj vortoj, la plej reliefajn punktojn de la doktrino, kiun ili instruis al ni.
 
-“Dio estas eterna, neþanĝema, nemateria, unika, ĝiopova, superege justa kaj bona.
+“Dio estas eterna, neŝanĝema, nemateria, unika, ĝiopova, superege justa kaj bona.
 
-“Li kreis la universon, kiu ampleksas ĝiujn animitajn kaj neanimitajn, materiajn kaj nemateriajn esta¼ojn.
+“Li kreis la universon, kiu ampleksas ĝiujn animitajn kaj neanimitajn, materiajn kaj nemateriajn estaĵojn.
 
-“La materiaj esta¼oj konsistigas la videblan aŭ korpan mondon; kaj la nemateriaj la nevideblan aŭ spiritan, tio estas la mondon de la Spiritoj.
+“La materiaj estaĵoj konsistigas la videblan aŭ korpan mondon; kaj la nemateriaj la nevideblan aŭ spiritan, tio estas la mondon de la Spiritoj.
 
 “La spirita mondo estas la mondo normala, primitiva,
 
@@ -718,24 +718,24 @@ eterna, antaŭekzistanta kaj postvivanta ĝion.
 
 ekzisti aŭ esti neniam ekzistinta, sen ia modifo de la esenco mem de la spirita mondo.
 
-“La Spiritoj por kelka tempo portas pereeman materian envolva¼on, kies detruo, ĝe la morto, reliberigas ilin.
+“La Spiritoj por kelka tempo portas pereeman materian envolvaĵon, kies detruo, ĝe la morto, reliberigas ilin.
 
 
-“El inter la diversaj specoj de korpaj esta¼oj, Dio destinis la homan superspecon por la enkarniĝo de la Spiritoj atingintaj ioman evoluogradon; tio havigas al la homaro moralan kaj intelektan pozicion super ĝiuj ceteraj specoj.
+“El inter la diversaj specoj de korpaj estaĵoj, Dio destinis la homan superspecon por la enkarniĝo de la Spiritoj atingintaj ioman evoluogradon; tio havigas al la homaro moralan kaj intelektan pozicion super ĝiuj ceteraj specoj.
 
-“La animo estas enkarniĝinta Spirito, kies envolva¼o estas la korpo.
+“La animo estas enkarniĝinta Spirito, kies envolvaĵo estas la korpo.
 
-“Estas en la homo tri partoj: 1-a, la korpo aŭ materia esta¼o, analoga je tiu de la bestoj kaj animita de la sama vivoprincipo; 2-a, la animo aŭ nemateria esta¼o, Spirito enkarniĝinta en la korpon; 3-a, la ligilo, altenanta la animon al la korpo, la meza principo inter la materio kaj la Spirito.
+“Estas en la homo tri partoj: 1-a, la korpo aŭ materia estaĵo, analoga je tiu de la bestoj kaj animita de la sama vivoprincipo; 2-a, la animo aŭ nemateria estaĵo, Spirito enkarniĝinta en la korpon; 3-a, la ligilo, altenanta la animon al la korpo, la meza principo inter la materio kaj la Spirito.
 
 “La homo havas do du naturojn: pro sia korpo, li estas samnatura kiel la bestoj, kies instinktojn li posedas; pro sia animo, li estas samnatura kiel la Spiritoj.
 
-“La ligilo aŭ *perispirito*, kiu tenas la Spiriton ĝe la korpo, estas kvazaŭa duonmateria envolva¼o. La morto estas la eldetruo de la malpli delikata tegilo; la Spirito konservas la duan, kiu estas por li etera korpo kaj kiun, en sia ordinara stato, ni ne vidas, sed kiu povas okaze fariĝi videbla, eĝ tuþebla, kiel ĝe la fenomenoj nomataj apera¼oj.
+“La ligilo aŭ *perispirito*, kiu tenas la Spiriton ĝe la korpo, estas kvazaŭa duonmateria envolvaĵo. La morto estas la eldetruo de la malpli delikata tegilo; la Spirito konservas la duan, kiu estas por li etera korpo kaj kiun, en sia ordinara stato, ni ne vidas, sed kiu povas okaze fariĝi videbla, eĝ tuŝebla, kiel ĝe la fenomenoj nomataj aperaĵoj.
 
-“La Spirito ne estas do ia abstrakta, nedifinita esta¼o, kiun oni povus akcepti nur per la penso, sed esta¼o reala, difinita kaj, kelkafoje, perceptebla per la *vida*, *aŭda* kaj *palpa* sentumoj.
+“La Spirito ne estas do ia abstrakta, nedifinita estaĵo, kiun oni povus akcepti nur per la penso, sed estaĵo reala, difinita kaj, kelkafoje, perceptebla per la *vida*, *aŭda* kaj *palpa* sentumoj.
 
 “La Spiritoj apartenas al diversaj klasoj kaj estas egalaj nek pri povo, pri inteligenteco, pri saĝo, nek pri moraleco.
 
-Tiuj unuaklasaj estas superaj Spiritoj, distingiĝantaj de la ceteraj pro siaj perfekteco, konoj, proksimeco al Dio, pureco de sentoj kaj amo al bono: ili estas la anĝeloj aŭ puraj Spiritoj. La ceteraj klasoj pli kaj pli malproksimiĝas de tiu perfekteco; tiuj, apartenantaj al la malsuperaj gradoj, estas inklinaj al la plimulto de niaj pasioj: malamo, envio, ¼aluzo, fiero k.a.; ili plezuras ĝe la malbono. Kelkaj Spiritoj estas nek tre bonaj, nek tre malbonaj; ili estas pli malordigemaj kaj turmentemaj ol malicaj, kaj tial iliaj dis-tingiloj estas petolado kaj senlogikeco: ili estas la amuziĝemaj aŭ frivolaj Spiritoj.
+Tiuj unuaklasaj estas superaj Spiritoj, distingiĝantaj de la ceteraj pro siaj perfekteco, konoj, proksimeco al Dio, pureco de sentoj kaj amo al bono: ili estas la anĝeloj aŭ puraj Spiritoj. La ceteraj klasoj pli kaj pli malproksimiĝas de tiu perfekteco; tiuj, apartenantaj al la malsuperaj gradoj, estas inklinaj al la plimulto de niaj pasioj: malamo, envio, ĵaluzo, fiero k.a.; ili plezuras ĝe la malbono. Kelkaj Spiritoj estas nek tre bonaj, nek tre malbonaj; ili estas pli malordigemaj kaj turmentemaj ol malicaj, kaj tial iliaj dis-tingiloj estas petolado kaj senlogikeco: ili estas la amuziĝemaj aŭ frivolaj Spiritoj.
 
 “La Spiritoj ne eterne apartenas al sama ordo. Æiuj progresas, trapasante la diversajn gradojn de la spirita hierarkio. Tiu progreso fariĝas per enkarniĝado, kiu estas ordonata al unuj kiel puno kaj al aliaj kiel misio. La materia ENKONDUKO
 
@@ -761,7 +761,7 @@ vivo estas provo, kiun ili devas fari multe da fojoj, ĝis ili atingos la absolu
 “La enkarniĝintaj Spiritoj loĝas la plurajn globojn de la universo; tiuj ne-enkarniĝintaj aŭ vagantaj okupas neniun ( * ) Inter ĝi tiu doktrino pri reenkarniĝado kaj tiu pri metempsikozo, kiel akceptas iuj sektoj, estas karakteriza diferenco, kiu estos baldaŭ klarigita en ĝi tiu verko.
 
 
-difinitan, limigitan regionon; ili estas ĝie en la spaco kaj ĝe nia flanko, ili vidas kaj tuþas nin ĝiumomente; ili estas tuta nevidebla homamaso, sin movanta ĝirkaŭ ni.
+difinitan, limigitan regionon; ili estas ĝie en la spaco kaj ĝe nia flanko, ili vidas kaj tuŝas nin ĝiumomente; ili estas tuta nevidebla homamaso, sin movanta ĝirkaŭ ni.
 
 “La Spiritoj havas sur la morala, eĝ sur la fizika mondo, senĝesan influon; ili agas sur la materion kaj la penson, kaj estas unu el la potencoj de la Naturo, kaŭzo efika de granda nombro da ĝis antaŭ nelonge ne klarigitaj, aŭ
 
@@ -771,24 +771,24 @@ apenaŭ klarigitaj, fenomenoj, kiujn nur Spiritismo racie interpretas.
 
 La bonaj Spiritoj admonas nin al bono, kuraĝigas nin ĝe la provoj de la vivo kaj helpas nin elteni ĝi tiujn brave kaj rezignacie; la malbonaj pelas nin en malbonon: estas por ili plezuro vidi nin fali kaj identiĝi kun ili.
 
-“La komunikiĝoj de la Spiritoj kun la homoj estas kaþit-aj aŭ malkaþaj. La unuaj fariĝas per la bona aŭ malbona influo, kiujn ni preterkonscie ricevas de la Spiritoj; en ĝi tiu okazo, nia sagaceco devas distingi bonajn de malbonaj inspiroj. La malkaþaj komunikiĝoj estas tiuj farataj per skribado, per parolo aŭ per aliaj materialaj rimedoj, plej ofte helpe de mediumoj, kiuj servas kiel iloj ĝe tiuj manifestiĝoj.
+“La komunikiĝoj de la Spiritoj kun la homoj estas kaŝit-aj aŭ malkaŝaj. La unuaj fariĝas per la bona aŭ malbona influo, kiujn ni preterkonscie ricevas de la Spiritoj; en ĝi tiu okazo, nia sagaceco devas distingi bonajn de malbonaj inspiroj. La malkaŝaj komunikiĝoj estas tiuj farataj per skribado, per parolo aŭ per aliaj materialaj rimedoj, plej ofte helpe de mediumoj, kiuj servas kiel iloj ĝe tiuj manifestiĝoj.
 
 “La Spiritoj sin manifestas propravole aŭ per elvoko.
 
-Oni povas elvoki ĝiajn Spiritojn: tiujn, kiuj animis senfam-ajn homojn, same kiel tiujn de plej kleraj personoj, kiu ajn estis la epoko, kiam ili vivis; tiujn de niaj parencoj, amikoj aŭ malamikoj, kaj de ili ricevi, per skribitaj aŭ parolaj komunika¼oj, konsilojn, informojn pri ilia transtomba situacio, iliajn pensojn pri ni, kaj ankaŭ la konigojn, kiujn estas al ili permesite fari al ni.
+Oni povas elvoki ĝiajn Spiritojn: tiujn, kiuj animis senfam-ajn homojn, same kiel tiujn de plej kleraj personoj, kiu ajn estis la epoko, kiam ili vivis; tiujn de niaj parencoj, amikoj aŭ malamikoj, kaj de ili ricevi, per skribitaj aŭ parolaj komunikaĵoj, konsilojn, informojn pri ilia transtomba situacio, iliajn pensojn pri ni, kaj ankaŭ la konigojn, kiujn estas al ili permesite fari al ni.
 
-“La Spiritojn altiras ilia simpatio por la morala karaktero de la rondo ilin vokanta; la Superaj sentas plezuron en la seriozaj kunsidoj, kie regas amo al bono kaj sincera deziro por instruiĝo kaj pliboniĝo. Ilia ĝeestado forpelas la malsuperajn Spiritojn; ĝi tiuj, kontraŭe, trovas liberan eniron kaj agas sen ia embaraso ĝe personoj frivolaj aŭ instigataj nur de scivolo, kaj ĝie, kie regas malnoblaj instinktoj. Anstataŭ bonaj konsiloj kaj utilaj instruoj, ni nenion devas atendi de ili krom bagatela¼oj, mensogoj, trivialaj sprita¼oj aŭ mistifikoj, ĝar, ofte, ili alprenas respektindajn nomojn, por pli bone konduki nin en eraron.
+“La Spiritojn altiras ilia simpatio por la morala karaktero de la rondo ilin vokanta; la Superaj sentas plezuron en la seriozaj kunsidoj, kie regas amo al bono kaj sincera deziro por instruiĝo kaj pliboniĝo. Ilia ĝeestado forpelas la malsuperajn Spiritojn; ĝi tiuj, kontraŭe, trovas liberan eniron kaj agas sen ia embaraso ĝe personoj frivolaj aŭ instigataj nur de scivolo, kaj ĝie, kie regas malnoblaj instinktoj. Anstataŭ bonaj konsiloj kaj utilaj instruoj, ni nenion devas atendi de ili krom bagatelaĵoj, mensogoj, trivialaj spritaĵoj aŭ mistifikoj, ĝar, ofte, ili alprenas respektindajn nomojn, por pli bone konduki nin en eraron.
 
 
 “La distingo inter la bonaj kaj la malbonaj Spiritoj estas tre facila: la parolo de la Superaj Spiritoj estas ĝiam digna, nobla, stampita de plej alta moralo kaj libera de ĝia triviala pasio; iliaj konsiloj spiras plej puran saĝon kaj celas ĝiam nian perfektigon kaj la bonon de la homaro.
 
-“La parolo de la malsuperaj Spiritoj estas, kontraŭe, senkonsekvenca, ofte triviala, eĝ maldelikata; kelkafoje ili diras ion bonan kaj veran, sed, plej ofte, falsa¼ojn kaj absurda¼ojn, pro malico aŭ neklereco; ili moktrompas la kredemon kaj amuziĝas per la naiveco de siaj demandantoj, flatante ties vantamon, nutrante ties dezirojn per falsaj esperoj. Resume, la seriozaj komunika¼oj, laŭ la tuta signifo de la vorto, okazas nur en seriozaj rondoj, kie regas intima konsento pri pensoj kun celo al bono.
+“La parolo de la malsuperaj Spiritoj estas, kontraŭe, senkonsekvenca, ofte triviala, eĝ maldelikata; kelkafoje ili diras ion bonan kaj veran, sed, plej ofte, falsaĵojn kaj absurdaĵojn, pro malico aŭ neklereco; ili moktrompas la kredemon kaj amuziĝas per la naiveco de siaj demandantoj, flatante ties vantamon, nutrante ties dezirojn per falsaj esperoj. Resume, la seriozaj komunikaĵoj, laŭ la tuta signifo de la vorto, okazas nur en seriozaj rondoj, kie regas intima konsento pri pensoj kun celo al bono.
 
 “La moralo de l' Superaj Spiritoj resume konsistas, kiel tiu de la Kristo, en la jena evangelia maksimo: “Æion ajn do, kion vi deziras, ke la homoj faru al vi, vi ankaŭ faru al ili”(4); tio estas, fari ĝiam bonon, neniam malbonon.
 
 Æiu trovas en ĝi tiu principo ĝeneralan regulon por konduto, ĝe siaj eĝ plej malgravaj agoj.
 
-“La Spiritoj instruas al ni, ke egoismo, malhumileco, voluptamo estas pasioj, kiuj proksimigas nin al la besta naturo, farante nin sklavoj de la materio; ke homo, kiu, jam en ĝi tiu mondo, sin liberigas de la materio, for¼etante de si la mondumajn vanta¼ojn kaj amante sian proksimulon, alproksimiĝas al la spirita naturo; ke ĝiu el ni devas esti utila, laŭ la kapabloj kaj rimedoj, kiujn Dio disponigis al ni por nin elprovi; ke la forta kaj multpova þuldas apogon kaj protekton al la malforta, ĝar tiu, kiu misuzas sian forton kaj potencon por subpremi sian similulon, atencas la leĝon de Dio. Ili instruas, fine, ke en la mondo de la Spiritoj, kie nenio povas esti kaþita, hipokritulo estos senmaskigita kaj ĝiuj liaj malnobla¼oj estos malkovritaj; ke la neevitebla kaj ĝiumomenta ĝeesto de tiuj, kiujn ni malutilis, ( 4 ) Mateo, ĝap. 7, par. 12: el “La Nova Testamento
+“La Spiritoj instruas al ni, ke egoismo, malhumileco, voluptamo estas pasioj, kiuj proksimigas nin al la besta naturo, farante nin sklavoj de la materio; ke homo, kiu, jam en ĝi tiu mondo, sin liberigas de la materio, forĵetante de si la mondumajn vantaĵojn kaj amante sian proksimulon, alproksimiĝas al la spirita naturo; ke ĝiu el ni devas esti utila, laŭ la kapabloj kaj rimedoj, kiujn Dio disponigis al ni por nin elprovi; ke la forta kaj multpova ŝuldas apogon kaj protekton al la malforta, ĝar tiu, kiu misuzas sian forton kaj potencon por subpremi sian similulon, atencas la leĝon de Dio. Ili instruas, fine, ke en la mondo de la Spiritoj, kie nenio povas esti kaŝita, hipokritulo estos senmaskigita kaj ĝiuj liaj malnoblaĵoj estos malkovritaj; ke la neevitebla kaj ĝiumomenta ĝeesto de tiuj, kiujn ni malutilis, ( 4 ) Mateo, ĝap. 7, par. 12: el “La Nova Testamento
 
 de N. S. kaj S. Jesuo Kristo”, eld. 1926, de la Brita kaj Alilanda Biblia Societo (Lon dono). — *La Aŭtoro citas nur* *parton de la paragrafo. La tuto estas: “Æion ajn do, kion vi* *deziras, ke la homoj faru al vi, vi ankaŭ faru al ili; ĝar ĝi* *tio estas la leĝo kaj la profetoj”. — La Trad*.
 
@@ -797,7 +797,7 @@ estas unu el la punoj al ni difinitaj; ke de la supereco aŭ malsupereco de la S
 
 “Sed ili ankaŭ diras al ni, ke ne ekzistas neripareblaj eraroj: ĝia eraro povas esti estingita per kompensa puno.
 
-La homo trovas por tio rimedojn en siaj pluraj ekzistadoj, kiuj ebligas al li antaŭeniri sur la vojo de la progreso, laŭ sia deziro kaj penoj, ĝis la perfekteco — lia fina limþtono.”
+La homo trovas por tio rimedojn en siaj pluraj ekzistadoj, kiuj ebligas al li antaŭeniri sur la vojo de la progreso, laŭ sia deziro kaj penoj, ĝis la perfekteco — lia fina limŝtono.”
 
 Jen la resumo de la spiritisma doktrino, laŭ instruo de la Superaj Spiritoj. Ni vidu nun la argumentojn prezentatajn kontraŭ ĝi.
 
@@ -806,14 +806,14 @@ Jen la resumo de la spiritisma doktrino, laŭ instruo de la Superaj Spiritoj. Ni
 
 Por multaj homoj, la kontraŭstaro de la korporacioj de scienculoj estas — se ne pruvo — almenaŭ peza konjekto malfavora al la koncernata afero. Ni ne troviĝas inter tiuj, kiuj indigne krias kontraŭ la scienculoj, ĝar ni ne volas, ke oni diru, ke ni donas al ili la hufobaton de la azeno; male, ni ilin alte estimas kaj sentus grandan honoron sidante en ilia rondo; sed ilia opinio ne povus, en ĝiaj cirkonstancoj, esti neapelaciebla juĝo.
 
-De la momento, kiam la sciencularo flanke lasas la materialan observadon de la faktoj, kiujn temas klarigi, la kampo estas malfermita al konjektoj; ĝiu alportas sian sistemeton, kiun li nepre volas starigi super la ceteraj kaj kiun li subtenas obstine. Æu ni ne vidas, ĝiutage, la plej malakordantajn opiniojn alterne plej vigle rekomendataj kaj for¼etataj, jen forpuþataj kiel absurdaj eraroj, jen proklamataj kiel nerefuteblaj vera¼oj? La faktoj, jen la vera kriterio de niaj juĝoj, la nerebatebla argumento; se faktoj mankas, dubo estas do la opinio de saĝulo.
+De la momento, kiam la sciencularo flanke lasas la materialan observadon de la faktoj, kiujn temas klarigi, la kampo estas malfermita al konjektoj; ĝiu alportas sian sistemeton, kiun li nepre volas starigi super la ceteraj kaj kiun li subtenas obstine. Æu ni ne vidas, ĝiutage, la plej malakordantajn opiniojn alterne plej vigle rekomendataj kaj forĵetataj, jen forpuŝataj kiel absurdaj eraroj, jen proklamataj kiel nerefuteblaj veraĵoj? La faktoj, jen la vera kriterio de niaj juĝoj, la nerebatebla argumento; se faktoj mankas, dubo estas do la opinio de saĝulo.
 
 Pri tre konataj aferoj la opinio de la scienculoj estas, pro justa motivo, fidinda, ĝar ili ja scias pli multe kaj pli bone ol la vulgarularo; sed, koncerne novajn principojn, nekonatajn aferojn, ilia vidmaniero estas ĝiam nur hipoteza, ĝar ili ne estas malpli influataj de antaŭjuĝoj ol la ceteraj homoj; mi ja diras, ke scienculo havas pli da antaŭjuĝoj ol iu alia homo, ĝar tute natura inklino igas lin ĝion enfermi en sia fako; matematikisto vidas pruvojn nur en algebra ENKONDUKO
 
 
 demonstracio; kemiisto ĝion atribuas al la agado de l' elementoj, ktp. Æiu homo, sin dediĝanta al iu fako, ligas al ĝi ĝiujn siajn ideojn; ekster sia kampo, li ofte perdas sian ekvilibron, ĝar li volas ĝion trakti per sama provilo: tio estas rezultato de la homa malforteco. Volonte kaj fidplene mi konsultus kemiiston pri iu demando pri analizo, fizikiston pri la povo de la elektro, mekanikiston pri iu mova forto; sed ili permesos al mi, sen ia ofendo al la estimo, kiun postulas ilia speciala scio, ke mi ne same rigardu ilian nean opinion pri Spiritismo, opinion, kiu valoras ne pli ol tiu de arkitekto pri iu muzika demando.
 
-La vulgaraj sciencoj kuþas sur la proprecoj de la materio, kiun oni povas laŭvole eksperimenti kaj manipuli; la spiritismaj fenomenoj sin bazas sur la agado de intelektaj estuloj, posedantaj volon propran kaj ĝiumomente montrantaj al ni, ke ili ne estas submetitaj al nia kaprico.
+La vulgaraj sciencoj kuŝas sur la proprecoj de la materio, kiun oni povas laŭvole eksperimenti kaj manipuli; la spiritismaj fenomenoj sin bazas sur la agado de intelektaj estuloj, posedantaj volon propran kaj ĝiumomente montrantaj al ni, ke ili ne estas submetitaj al nia kaprico.
 
 La observoj ne povas do esti farataj en sama maniero; ili postulas specialajn kondiĝojn kaj alian deirpunkton; voli ilin subigi al niaj ordinaraj procedoj de esplorado estas krei neekzistantajn analogiojn. La ĝustasenca scienco estas nekompetenta, kiel scienco mem, pri la afero Spiritismo: ĝi havas kun ĝi tiu nenion komunan, kaj ĝia juĝo, ĝu favora aŭ kontraŭa, neniom pezus. Spiritismo estas rezultato de persona konvinkiteco, kiun la kleruloj povas havi kiel tute simplaj individuoj. Sed voli transdoni tiun demandon al la scienco valorus tiel same,kiel komisii al kunsidantaj fizikistoj aŭ astronomoj la decidon pri la ekzisto de la animo. Efektive, Spiritismo estas entenata en du konceptoj, nome: la ekzisto de la animo kaj ties stato post la morto; nu, estas supermezure nelogike pensi, ke iu homo estas nepre granda psi-kologo pro tio, ĝar li estas altmerita matematikisto aŭ eminenta anatomiisto. Dissekcante la korpon, la anatomiisto serĝas la animon, kaj, ĝar li ne trovas ĝin sub sia sekcilo, kiel iu nervo, aŭ ĝar li ne vidas ĝin elvaporiĝi, kiel iu gaso, li tial konkludas, ke ĝi ne ekzistas, pro tio, ke li rigardas el ekskluzive materiala vidpunkto: ĝu sekvu de tio, ke li estas prava, kontraŭ la universala opinio? Tute ne. Oni vidas do, ke Spiritismo ne troviĝas en la sfero de kompetenteco de la scienco.
 
@@ -822,13 +822,13 @@ Kiam la spiritismaj kredoj estos vulgarigitaj, kiam ili estos ĝenerale akceptit
 
 malproksime, se ni rigardas la rapidecon, kun kiu ili disvastiĝas —, okazos al ili tio sama, kio al ĝiuj novaj ideoj, komence trovintaj barojn; la kleruloj kapitulacos ĝe la evidenteco kaj ilin rekonos sub la forto de la cirkonstancoj.
 
-Øis tiam, neĝustatempe oni distrus tiujn homojn de iliaj apartaj laboroj, por ilin devigi trakti aferojn fremdajn al iliaj okupoj kaj programo. Dume, tiuj, kiuj, sen antaŭa ĝisfunda studado de la demando, sin deklaras kontraŭ ĝi kaj mokas ĝiun, kiu opinias malsame ol ili, forgesas, ke tio sama okazis al la plimulto de la grandaj eltrovoj, kiuj honorindigas la homaron. Ili riskas vidi siajn nomojn pluigi la liston de la kleraj forpuþantoj de la novaj ideoj kaj enskribitaj ĝe tiuj de la membroj de la scioplena akademio, kiu, en 1752, ricevis per tondra ridegado la memuaron de Franklin pri la fulmoforigiloj; efektive, tiuj sinjoroj ĝin opiniis neinda esti metita inter la komunika¼ojn al ili adresatajn; aŭ ili estus inter tiuj akademianoj, kiuj igis Franclandon perdi la profiton, kiun donus al ĝi la iniciato de la vapornavigacio, deklarante, ke la sistemo de Fulton estas nerealigebla revo; kaj tamen tiuj estis demandoj, pri kiuj ili estis kompetentaj.
+Ĝis tiam, neĝustatempe oni distrus tiujn homojn de iliaj apartaj laboroj, por ilin devigi trakti aferojn fremdajn al iliaj okupoj kaj programo. Dume, tiuj, kiuj, sen antaŭa ĝisfunda studado de la demando, sin deklaras kontraŭ ĝi kaj mokas ĝiun, kiu opinias malsame ol ili, forgesas, ke tio sama okazis al la plimulto de la grandaj eltrovoj, kiuj honorindigas la homaron. Ili riskas vidi siajn nomojn pluigi la liston de la kleraj forpuŝantoj de la novaj ideoj kaj enskribitaj ĝe tiuj de la membroj de la scioplena akademio, kiu, en 1752, ricevis per tondra ridegado la memuaron de Franklin pri la fulmoforigiloj; efektive, tiuj sinjoroj ĝin opiniis neinda esti metita inter la komunikaĵojn al ili adresatajn; aŭ ili estus inter tiuj akademianoj, kiuj igis Franclandon perdi la profiton, kiun donus al ĝi la iniciato de la vapornavigacio, deklarante, ke la sistemo de Fulton estas nerealigebla revo; kaj tamen tiuj estis demandoj, pri kiuj ili estis kompetentaj.
 
-Se do tiuj akademioj, konsistantaj el la kremo de la kleruloj en la mondo, havis nenion krom sarkasmo kaj malþato kontraŭ ideoj, kiujn ili ne komprenis, ideoj, kiuj, post kelkaj jaroj, revoluciigis la sciencon, la morojn kaj la industrion, kial esperi, ke afero fremda al iliaj kutimaj okupoj ricevos pli da favoro?
+Se do tiuj akademioj, konsistantaj el la kremo de la kleruloj en la mondo, havis nenion krom sarkasmo kaj malŝato kontraŭ ideoj, kiujn ili ne komprenis, ideoj, kiuj, post kelkaj jaroj, revoluciigis la sciencon, la morojn kaj la industrion, kial esperi, ke afero fremda al iliaj kutimaj okupoj ricevos pli da favoro?
 
 Tiuj eraroj de kelkaj homoj, kies memoron tiuj eraroj faras inda je bedaŭro, ne povus ja senigi ilin je la meritoj, kiujn, pri aliaj aferoj, nia estimo rekonas ĝe ili; sed, ĝu iu bezonas ian oficialan diplomon, por havi naturan saĝon, kaj ĝu, ekster la akademioj, ekzistas nur frenezuloj aŭ stultuloj?
 
-Oni bonvolu ekrigardi, kiuj estas la adeptoj de la spiritisma doktrino; oni vidu, ĝu inter ili estas nur malkleraj homoj kaj ĝu la grandega nombro da meritaj homoj, sin dediĝantaj al ĝi, lasas, ke ĝi estu malþate lokita en la vicon de la kredoj de naivaj maljunulinoj. La karaktero kaj klereco de ĝiaj adeptoj indas, ke oni diru: ĝar tiaj homoj asertas, tial en ĝi nepre estas io reala.
+Oni bonvolu ekrigardi, kiuj estas la adeptoj de la spiritisma doktrino; oni vidu, ĝu inter ili estas nur malkleraj homoj kaj ĝu la grandega nombro da meritaj homoj, sin dediĝantaj al ĝi, lasas, ke ĝi estu malŝate lokita en la vicon de la kredoj de naivaj maljunulinoj. La karaktero kaj klereco de ĝiaj adeptoj indas, ke oni diru: ĝar tiaj homoj asertas, tial en ĝi nepre estas io reala.
 
 Ni ankoraŭfoje diras: se la faktoj, pri kiuj ni okupas nin, estus nura mekanika movado de la korpoj, la esplorado de la fizika kaŭzo de tiu fenomeno troviĝus do en la kampo ENKONDUKO
 
@@ -837,7 +837,7 @@ mem de la scienco; sed, ĝar temas pri manifestiĝoj ekster la leĝoj konataj de
 
 La homo, kiu kredas sian prudenton neerarema, estas
 
-tre proksima de eraro; eĝ tiuj, kiuj havas plej falsajn ideojn, apogas sin sur sia prudento, kaj ĝuste pro tio ili forpuþas ĝion, kio þajnas al ili neebla. Æiuj, iam for¼etintaj la mirindajn elpensa¼ojn, pro kiuj hodiaŭ fieras la homaro, serĝadis, por tio, helpon ĝe tiu juĝisto. Tiel okazas, ĝar tio, kion oni nomas prudento, estas ofte nenio alia ol maskita fiero; kaj kiu opinias sin neerarema, tiu pavas, kvazaŭ li estus la egalulo de Dio. Ni do turnas nin al la personoj, kiuj, pli saĝaj, ne dubas pri tio, kion ili ankoraŭ ne vidis, kaj kiuj, juĝante la estontecon laŭ la pasinteco, ne kredas, ke la homo jam alvenis al sia apogeo, nek ke la Naturo jam turnis al li la lastan paĝon de sia libro.
+tre proksima de eraro; eĝ tiuj, kiuj havas plej falsajn ideojn, apogas sin sur sia prudento, kaj ĝuste pro tio ili forpuŝas ĝion, kio ŝajnas al ili neebla. Æiuj, iam forĵetintaj la mirindajn elpensaĵojn, pro kiuj hodiaŭ fieras la homaro, serĝadis, por tio, helpon ĝe tiu juĝisto. Tiel okazas, ĝar tio, kion oni nomas prudento, estas ofte nenio alia ol maskita fiero; kaj kiu opinias sin neerarema, tiu pavas, kvazaŭ li estus la egalulo de Dio. Ni do turnas nin al la personoj, kiuj, pli saĝaj, ne dubas pri tio, kion ili ankoraŭ ne vidis, kaj kiuj, juĝante la estontecon laŭ la pasinteco, ne kredas, ke la homo jam alvenis al sia apogeo, nek ke la Naturo jam turnis al li la lastan paĝon de sia libro.
 
 
 ## **VIII**
@@ -847,11 +847,11 @@ Ni aldiru, ke la studado de iu doktrino, kiel la spiritisma, kiu kondukas nin al
 
 Kio karakterizas seriozan studadon, tio estas la interligo observata en ĝi. Æu oni miru, ke oni ne ricevas saĝan respondon pri aferoj, ja gravaj, kiam ili estas prezentataj senelekte kaj abrupte, meze de amaso da sensencaj demandoj?
 
-Cetere, iu demando estas ofte kompleksa kaj, por esti klarigita, postulas preparajn aŭ aldonajn demandojn. Kiu deziras akiri iun sciencon, tiu devas fari pri ĝi metodan studadon, komenci de la komenco, kaj sekvi la interrilaton kaj la disvolviĝon de la ideoj. Æu ekscius pli multe iu, kiu sin turnus al klerulo kun ia okaza demando rilata al scienco, ne konante de ĝi tiu eĝ unu vorton? Æu la klerulo povus, eĝ kun plej granda volonto, doni ian kontentigan respondon? Tiu seninterrilata respondo estus nepre nekompleta kaj do preskaŭ ĝiam nekomprenebla, aŭ povus þajni absurda kaj sensenca. Øuste tio sama okazas al niaj rilatoj kun la Spiritoj.
+Cetere, iu demando estas ofte kompleksa kaj, por esti klarigita, postulas preparajn aŭ aldonajn demandojn. Kiu deziras akiri iun sciencon, tiu devas fari pri ĝi metodan studadon, komenci de la komenco, kaj sekvi la interrilaton kaj la disvolviĝon de la ideoj. Æu ekscius pli multe iu, kiu sin turnus al klerulo kun ia okaza demando rilata al scienco, ne konante de ĝi tiu eĝ unu vorton? Æu la klerulo povus, eĝ kun plej granda volonto, doni ian kontentigan respondon? Tiu seninterrilata respondo estus nepre nekompleta kaj do preskaŭ ĝiam nekomprenebla, aŭ povus ŝajni absurda kaj sensenca. Ĝuste tio sama okazas al niaj rilatoj kun la Spiritoj.
 
 Se iu deziras instruiĝi en ilia lernejo, tiu devas ricevi kurson sub ilia gvidado; sed, same kiel ĝe ni, li devas elekti siajn instruistojn kaj diligente laboradi.
 
-Ni jam diris, ke la Superaj Spiritoj venas nur al seriozaj kunsidoj kaj precipe al tiuj, kie regas perfekta akordo de pensoj kaj sentoj por la bono. Frivoleco kaj vantaj demandoj mallogas ilin, same kiel, ĝe la homoj, ili mallogas la saĝulojn. La kampo estas, tiam, malfermita al la amaso de la mensogemaj kaj malseriozaj spiritoj, ĝiam embuske atendantaj iun okazon por mokþerci kaj ridi nian naivecon. Kio, en tiaj kunvenoj, fariĝas al serioza demando? Øi ja ekhavas respondon; sed, de kiu? Estas tute same, kiel se oni proponus al aro da gajvivantoj jenajn demandojn: kio estas animo? kio estas morto? kaj aliajn tiajn aferojn. Se vi volas seriozajn respondojn, estu mem seriozaj laŭ la tuta signifo de la vorto kaj konformiĝu al ĝiuj necesaj kondiĝoj; nur tiel vi havos grandajn rezultatojn; estu, plie, laboremaj kaj persistaj en viaj studoj, alie la Superaj Spiritoj vin forlasas, kiel faras instruisto rilate siajn maldiligentajn lernantojn.
+Ni jam diris, ke la Superaj Spiritoj venas nur al seriozaj kunsidoj kaj precipe al tiuj, kie regas perfekta akordo de pensoj kaj sentoj por la bono. Frivoleco kaj vantaj demandoj mallogas ilin, same kiel, ĝe la homoj, ili mallogas la saĝulojn. La kampo estas, tiam, malfermita al la amaso de la mensogemaj kaj malseriozaj spiritoj, ĝiam embuske atendantaj iun okazon por mokŝerci kaj ridi nian naivecon. Kio, en tiaj kunvenoj, fariĝas al serioza demando? Ĝi ja ekhavas respondon; sed, de kiu? Estas tute same, kiel se oni proponus al aro da gajvivantoj jenajn demandojn: kio estas animo? kio estas morto? kaj aliajn tiajn aferojn. Se vi volas seriozajn respondojn, estu mem seriozaj laŭ la tuta signifo de la vorto kaj konformiĝu al ĝiuj necesaj kondiĝoj; nur tiel vi havos grandajn rezultatojn; estu, plie, laboremaj kaj persistaj en viaj studoj, alie la Superaj Spiritoj vin forlasas, kiel faras instruisto rilate siajn maldiligentajn lernantojn.
 
 
 ## **IX**
@@ -859,11 +859,11 @@ Ni jam diris, ke la Superaj Spiritoj venas nur al seriozaj kunsidoj kaj precipe 
 La movado de la objektoj estas elpruvita fakto; restas nur scii, ĝu en tiu movado ekzistas, aŭ ne, inteligenta manifestado kaj, se jes, kiu estas la origino de tia manifestado.
 
 
-Ni ne parolas pri la inteligenta movado de iuj objektoj, nek pri la parolaj komunika¼oj, nek, ankaŭ, pri tiuj skribitaj de la mediumo mem; tiaj manifestiĝoj, evidentaj al homoj, kiuj vidis kaj funde esploris la aferon, ne estas, unuavide, sufiĝe sendependaj de la volo, ke novica observanto estus plene konvinkita. Ni parolos do nur pri la skriba¼o ricevita per iu ajn objekto provizita per krajono, ekzemple korbo, tabuleto k.a. La maniero, kiel la fingroj de l' mediumo sin apogas sur la objekto, kiel ni jam diris, estas tia, ke oni sentime invitus la plej rafinitan lertulon, iel ajn influi la skribadon. Sed ni konsentu, ke, per miregiga lerteco, la mediumo povas trompi la plej akrajn okulojn; kiel oni klarigus la respondojn, kiam tiuj ĝi troviĝas ekster la ideoj kaj la konoj de la mediumo? Oni bonvolu rimarki, ke ili ne estas unusilabaj respondoj, sed, ofte, ke ili okupas multe da paĝoj, skribataj kun plej miriga rapideco, pri afero, ĝu difinita, ĝu elektita de la Spirito mem. El sub la mano de la mediumo plej fremda al literaturo elfluas kelkafoje poezia¼oj kun tiaj superbeleco kaj pureco, ke la plej bonaj poetoj ne rifuzus subskribi ilin. Kio ankoraŭ pliigas la eksterordinarecon de tiuj faktoj, tio estas, ke ili okazas ĝie kaj ke la nombro da mediumoj supermezure kreskas. Æu tiuj faktoj estas realaj aŭ ne? Al ĝi tiu demando ni havas unu solan respondon: vidu kaj observu; okazoj al vi ne mankos; sed plej grave estas, ke vi observadu ofte, dum longa tempo kaj laŭ la postulataj kondiĝoj.
+Ni ne parolas pri la inteligenta movado de iuj objektoj, nek pri la parolaj komunikaĵoj, nek, ankaŭ, pri tiuj skribitaj de la mediumo mem; tiaj manifestiĝoj, evidentaj al homoj, kiuj vidis kaj funde esploris la aferon, ne estas, unuavide, sufiĝe sendependaj de la volo, ke novica observanto estus plene konvinkita. Ni parolos do nur pri la skribaĵo ricevita per iu ajn objekto provizita per krajono, ekzemple korbo, tabuleto k.a. La maniero, kiel la fingroj de l' mediumo sin apogas sur la objekto, kiel ni jam diris, estas tia, ke oni sentime invitus la plej rafinitan lertulon, iel ajn influi la skribadon. Sed ni konsentu, ke, per miregiga lerteco, la mediumo povas trompi la plej akrajn okulojn; kiel oni klarigus la respondojn, kiam tiuj ĝi troviĝas ekster la ideoj kaj la konoj de la mediumo? Oni bonvolu rimarki, ke ili ne estas unusilabaj respondoj, sed, ofte, ke ili okupas multe da paĝoj, skribataj kun plej miriga rapideco, pri afero, ĝu difinita, ĝu elektita de la Spirito mem. El sub la mano de la mediumo plej fremda al literaturo elfluas kelkafoje poeziaĵoj kun tiaj superbeleco kaj pureco, ke la plej bonaj poetoj ne rifuzus subskribi ilin. Kio ankoraŭ pliigas la eksterordinarecon de tiuj faktoj, tio estas, ke ili okazas ĝie kaj ke la nombro da mediumoj supermezure kreskas. Æu tiuj faktoj estas realaj aŭ ne? Al ĝi tiu demando ni havas unu solan respondon: vidu kaj observu; okazoj al vi ne mankos; sed plej grave estas, ke vi observadu ofte, dum longa tempo kaj laŭ la postulataj kondiĝoj.
 
 Kion respondas la kontraŭuloj ĝe la evidenteco? Vi estas, ili diras, moketrompataj de ĝarlatanoj aŭ implikitaj en iluzio.
 
-Unue, ni diros, ke ĝarlatanismo ne trovas lokon tie, kie ne estas ia intereso; ĝarlatanoj ne laboras senpage. Tio estus do, maksimume, mistifiko. Sed, pro kia stranga koincido tiuj trompistoj akordiĝus ĝie en la mondo, por agi sam-maniere, estigi la samajn efikojn kaj doni, pri la samaj demandoj, en diversaj idiomoj, respondojn identajn, se ne laŭforme, almenaŭ laŭsence? Kiel kaj celante kion, gravaj, seriozaj, honorindaj, instruitaj personoj riskus sian nomon en tiaj artifika¼oj? Kiel la infanoj povus havi la paciencon kaj la lertecon necesajn al tiuj fenomenoj? ĝar, efektive, se la mediumoj ne estas pasivaj iloj, ili devus do posedi lertecon kaj instruitecon, neakordigeblajn kun iuj aĝoj kaj socialaj pozicioj.
+Unue, ni diros, ke ĝarlatanismo ne trovas lokon tie, kie ne estas ia intereso; ĝarlatanoj ne laboras senpage. Tio estus do, maksimume, mistifiko. Sed, pro kia stranga koincido tiuj trompistoj akordiĝus ĝie en la mondo, por agi sam-maniere, estigi la samajn efikojn kaj doni, pri la samaj demandoj, en diversaj idiomoj, respondojn identajn, se ne laŭforme, almenaŭ laŭsence? Kiel kaj celante kion, gravaj, seriozaj, honorindaj, instruitaj personoj riskus sian nomon en tiaj artifikaĵoj? Kiel la infanoj povus havi la paciencon kaj la lertecon necesajn al tiuj fenomenoj? ĝar, efektive, se la mediumoj ne estas pasivaj iloj, ili devus do posedi lertecon kaj instruitecon, neakordigeblajn kun iuj aĝoj kaj socialaj pozicioj.
 
 
 Oni rebate diras, ke, se la observantoj ne estas mokataj de friponoj, ili estas ja trompataj de ia iluzio. Laŭ rigora rezonado, la kvalito de la atestantoj iom valoras; nu, jen la ĝusta tempo por demandi, ĝu la spiritisma doktrino, nom-branta hodiaŭ milionojn da adeptoj, rekrutigas ilin nur inter nekleruloj? La fenomenoj, sur kiuj ĝi staras, estas tiel eksterordinaraj, ke ili tute nature naskas dubon; sed, kio estus neakceptebla, tio estas la pretendo de iuj nekredemuloj je monopolo de la komuna saĝo, tiel, ke, respektante nek la decregulojn nek la moralan valoron de siaj kontraŭuloj, ili senceremonie alnomas stultaj ĝiujn, kiuj ne samopinias kiel ili. Por saĝaj personoj la opinio de instruitaj homoj, kiuj longan tempon vidadis, studadis kaj meditadis pri iu afero, estos ĝiam, se ne pruvo, almenaŭ favora supozo; ĝar, efektive, tiu afero indis la atenton de seriozaj homoj, kiuj havas nek intereson disvastigi eraron, nek tempon por ba-gateloj.
@@ -871,18 +871,18 @@ Oni rebate diras, ke, se la observantoj ne estas mokataj de friponoj, ili estas 
 
 ## **X**
 
-El la kontraŭdiroj kelkaj estas pli versimilaj, almenaŭ þajne, ĝar fondataj sur la observado kaj prezentataj de respektindaj personoj.
+El la kontraŭdiroj kelkaj estas pli versimilaj, almenaŭ ŝajne, ĝar fondataj sur la observado kaj prezentataj de respektindaj personoj.
 
-Unu el ili baziĝas sur la parolo de iuj Spiritoj, parolo, kiu ne þajnas inda je la nobleco, kiun, laŭ ĝenerala supozo, havas supernaturaj estuloj. Se oni bonvolos denove legi la supre prezentitan resumon de l' doktrino, oni tie rimarkos, ke la Spiritoj mem deklaras, ke ili estas egalaj nek pri scio, nek pri moralaj ecoj, kaj ke oni ne prenu laŭlitere ĝion, kion ili diras. La saĝaj homoj distingu la bonan de la malbona. Tiuj, kiuj el ĝi tio, konkludas, ke ni havas aferon nur kun malicaj Spiritoj, kies sola intenco estas trompi nin, certe ne konas la komunika¼ojn faratajn en kunsidoj, kien venas nur Superaj Spiritoj; alie, tiuj personoj ne tiel pensus. Estas bedaŭrinde, ke la sorto faris al ili tian malbonan servon, ke ĝi montris al ili nur la malnoblan flankon de la mondo de la Spiritoj; ĝar ni ja ne volas supozi, ke ia simpatia inklino altiras al ili, prefere je la bonaj, la malbonajn, la mensogajn kaj tiujn Spiritojn, kies parolo estas indignige triviala. Oni povus, maksimume, konkludi, ke la solideco de l' principoj de tiuj personoj ne estas sufiĝe granda por forpeli malbonon, ENKONDUKO
+Unu el ili baziĝas sur la parolo de iuj Spiritoj, parolo, kiu ne ŝajnas inda je la nobleco, kiun, laŭ ĝenerala supozo, havas supernaturaj estuloj. Se oni bonvolos denove legi la supre prezentitan resumon de l' doktrino, oni tie rimarkos, ke la Spiritoj mem deklaras, ke ili estas egalaj nek pri scio, nek pri moralaj ecoj, kaj ke oni ne prenu laŭlitere ĝion, kion ili diras. La saĝaj homoj distingu la bonan de la malbona. Tiuj, kiuj el ĝi tio, konkludas, ke ni havas aferon nur kun malicaj Spiritoj, kies sola intenco estas trompi nin, certe ne konas la komunikaĵojn faratajn en kunsidoj, kien venas nur Superaj Spiritoj; alie, tiuj personoj ne tiel pensus. Estas bedaŭrinde, ke la sorto faris al ili tian malbonan servon, ke ĝi montris al ili nur la malnoblan flankon de la mondo de la Spiritoj; ĝar ni ja ne volas supozi, ke ia simpatia inklino altiras al ili, prefere je la bonaj, la malbonajn, la mensogajn kaj tiujn Spiritojn, kies parolo estas indignige triviala. Oni povus, maksimume, konkludi, ke la solideco de l' principoj de tiuj personoj ne estas sufiĝe granda por forpeli malbonon, ENKONDUKO
 
 
-kaj ke, trovante plezuron en la kontentigo de ilia sciemo pri la afero, la malbonaj Spiritoj profitas ilian humoron por enþteliĝi en ties medion, kaj la bonaj do foriĝas.
+kaj ke, trovante plezuron en la kontentigo de ilia sciemo pri la afero, la malbonaj Spiritoj profitas ilian humoron por enŝteliĝi en ties medion, kaj la bonaj do foriĝas.
 
 Juĝi laŭ tiuj faktoj la demandon pri la Spiritoj estus tiel nelogike, kiel teksi la karakteron de iu popolo laŭ tio, kio estas dirata aŭ farata en kunsido de senpripensaj aŭ de mal-bonfamaj individuoj, kun kiuj nek saĝaj nek dignaj homoj havas iajn rilatojn. Tiuj personoj troviĝas en la situacio de fremdlandano, kiu, alveninte al granda ĝefurbo tra la plej malbelan antaŭurbon, taksus ĝiujn loĝantojn laŭ la moroj kaj parolo de tiu mizera kvartalo. En la mondo de la Spiritoj estas ankaŭ bona socio kaj malbona socio; tiuj personoj bonvolu studi, kio okazas en la rondo de l' eminentaj Spiritoj, kaj ili konvinkiĝos, ke la ĝiela urbo enhavas ankaŭ ion krom la feĝo de sia loĝantaro. Sed, ili demandas, ĝu tiuj elektitaj Spiritoj venas al nia medio? Al tio ni respondas: ne restu en la antaŭurbo; vidu, observu kaj, poste, vi juĝos; la faktoj sin proponas al ĝiu ajn; escepte, se al tiuj personoj aplikiĝas la jenaj vortoj de Jesuo: “Vidante, ili ne rimarkas, kaj aŭdante, ili ne aŭdas nek komprenas”. (5)
 
-Modifita formo de tiu opinio estas, ke oni vidas en la komunika¼oj de la Spiritoj kaj en ĝiuj materialaj faktoj, kiujn ili kaŭzas, nur la enmiksiĝon de ia diabla potenco, nova Proteo, kiu prenus sur sin ĝiajn formojn por nin pli bone trompi.
+Modifita formo de tiu opinio estas, ke oni vidas en la komunikaĵoj de la Spiritoj kaj en ĝiuj materialaj faktoj, kiujn ili kaŭzas, nur la enmiksiĝon de ia diabla potenco, nova Proteo, kiu prenus sur sin ĝiajn formojn por nin pli bone trompi.
 
-Tiun ni ne kredas inda je serioza ekzameno, kaj tial ni ne perdos tempon ĝin atentante; ĝin refutas niaj ¼usaj paroloj.
+Tiun ni ne kredas inda je serioza ekzameno, kaj tial ni ne perdos tempon ĝin atentante; ĝin refutas niaj ĵusaj paroloj.
 
 Ni aldiras nur, ke, se estus tiel, oni devus konfesi, ke la diablo estas iafoje tre saĝa, tre prudenta kaj, precipe, tre morala, alie oni konsentus la ekziston de bonaj diabloj.
 
@@ -898,9 +898,9 @@ nur kun la permeso de Dio; kiel kredi, sen malpieco, ke Li permesas nur malbonon
 
 ## **XI**
 
-Stranga afero, iuj diras, estas tiu, ke oni parolas nur pri Spiritoj de konataj personoj, kaj oni demandas sin, kial ili solaj aperas. Tio estas eraro, devenanta, kiel multaj aliaj, de supra¼a observo. El la memvole venantaj Spiritoj, estas pli da nekonataj ol da famaj, kaj tiuj donas al si ian ajn nomon, ofte alegorian aŭ karakterizan. Rilate tiujn, kiujn oni elvokas, estas tre nature, ke, krom iu parenco aŭ amiko, oni sin turnas ankaŭ al siaj konatoj, prefere ol nekonatoj; la nomoj de distingiĝaj personoj estas pli frapaj, kaj tial ili tiras al si la atenton pli ol aliaj.
+Stranga afero, iuj diras, estas tiu, ke oni parolas nur pri Spiritoj de konataj personoj, kaj oni demandas sin, kial ili solaj aperas. Tio estas eraro, devenanta, kiel multaj aliaj, de supraĵa observo. El la memvole venantaj Spiritoj, estas pli da nekonataj ol da famaj, kaj tiuj donas al si ian ajn nomon, ofte alegorian aŭ karakterizan. Rilate tiujn, kiujn oni elvokas, estas tre nature, ke, krom iu parenco aŭ amiko, oni sin turnas ankaŭ al siaj konatoj, prefere ol nekonatoj; la nomoj de distingiĝaj personoj estas pli frapaj, kaj tial ili tiras al si la atenton pli ol aliaj.
 
-Oni opinias strange ankaŭ, ke la Spiritoj de eminentuloj kontentigas familiare nian peton al ili kaj atentas kelkafoje aferojn banalajn kompare kun la demandoj, pri kiuj ili sin okupadis dum sia vivo. Tio neniel mirigas iun ajn sciantan, ke la potenco aŭ la þatateco, kiun tiuj personoj ĝuis en ĝi tiu mondo, havigas al ili nenian superecon en la spirita mondo; la Spiritoj konfirmas do jenajn vortojn el la Evangelio: “Multaj unuaj estos lastaj, kaj lastaj estos unuaj”(6), kio devus esti komprenata kiel aludo al la pozicio, kiun ĝiu el ni okupos inter ili; tiel, iu homo, kiu estis la unua sur la Tero, eble estos tie unu el la lastaj; tiu, antaŭ kiu ni kurbiĝis dum lia vivo, povas do sin prezenti, ĝe sia manifestiĝo, kiel plej humila metiisto, ĝar, lasinte la vivon, li forlasis sian tutan grandecon; kaj la plej potenca monar¶o eble tie staras sub la plej malaltranga el siaj soldatoj.
+Oni opinias strange ankaŭ, ke la Spiritoj de eminentuloj kontentigas familiare nian peton al ili kaj atentas kelkafoje aferojn banalajn kompare kun la demandoj, pri kiuj ili sin okupadis dum sia vivo. Tio neniel mirigas iun ajn sciantan, ke la potenco aŭ la ŝatateco, kiun tiuj personoj ĝuis en ĝi tiu mondo, havigas al ili nenian superecon en la spirita mondo; la Spiritoj konfirmas do jenajn vortojn el la Evangelio: “Multaj unuaj estos lastaj, kaj lastaj estos unuaj”(6), kio devus esti komprenata kiel aludo al la pozicio, kiun ĝiu el ni okupos inter ili; tiel, iu homo, kiu estis la unua sur la Tero, eble estos tie unu el la lastaj; tiu, antaŭ kiu ni kurbiĝis dum lia vivo, povas do sin prezenti, ĝe sia manifestiĝo, kiel plej humila metiisto, ĝar, lasinte la vivon, li forlasis sian tutan grandecon; kaj la plej potenca monar¶o eble tie staras sub la plej malaltranga el siaj soldatoj.
 
 
 ## **XII**
@@ -908,15 +908,15 @@ Oni opinias strange ankaŭ, ke la Spiritoj de eminentuloj kontentigas familiare 
 Fakto pruvita per observado kaj konfirmita de la Spiritoj mem estas tio, ke la malsuperaj Spiritoj ofte sin pave prezentas kun la plej konataj kaj respektataj nomoj. Kiu ( 6 ) Mateo, ĝap. 19, par. 30, el sama verko. — *La Trad*.
 
 
-povas certigi al ni, ke tiuj, asertantaj, ke ili estis iam, ekzemple, Sokrato, Julio Cezaro, Karlo Granda, Fénelon, Napoleono, Washington k.a., animis efektive la korpojn de tiuj personoj? Æi tiu dubo þancelas kelkajn tre fervorajn adeptojn de la spiritisma doktrino; ili konsentas la venon kaj la manifestiĝon de la Spiritoj, sed ne scias, kiel identigi ĝi tiujn. Tiu kontrolo estas ja tre malfacila; sed, se ĝi ne estas farebla tiel aŭtentike kiel per iu akto de vivoregistriĝo, oni povas ĝin fari per konjekto, laŭ pluraj signoj.
+povas certigi al ni, ke tiuj, asertantaj, ke ili estis iam, ekzemple, Sokrato, Julio Cezaro, Karlo Granda, Fénelon, Napoleono, Washington k.a., animis efektive la korpojn de tiuj personoj? Æi tiu dubo ŝancelas kelkajn tre fervorajn adeptojn de la spiritisma doktrino; ili konsentas la venon kaj la manifestiĝon de la Spiritoj, sed ne scias, kiel identigi ĝi tiujn. Tiu kontrolo estas ja tre malfacila; sed, se ĝi ne estas farebla tiel aŭtentike kiel per iu akto de vivoregistriĝo, oni povas ĝin fari per konjekto, laŭ pluraj signoj.
 
 Kiam sin manifestas al ni la Spirito de iu, kiun ni persone konis, ekzemple de parenco aŭ amiko, precipe se li mortis antaŭ nelonge, lia parolo ĝenerale akordas kun lia karaktero, kiun ni iam konis; tio estas ja memiga signo; sed dubo jam preskaŭ ne estas ebla, kiam la Spirito traktas privatajn aferojn kaj rememorigas familiajn okazojn, konatajn nur de lia dialoganto. Iu filo certe ne eraros pri la parolo de sia patro aŭ patrino, nek la gepatroj pri tiu de sia filo. Æe tiuj intimaj rememorigoj okazas iafoje faktoj, kiuj, pro sia mirindeco, konvs la plej obstinan nekredemulon.
 
-La plej nesentema skeptikulo estas ofte terurita de la ne-atenditaj malkaþoj, kiujn li aŭdas.
+La plej nesentema skeptikulo estas ofte terurita de la ne-atenditaj malkaŝoj, kiujn li aŭdas.
 
-Alia tre karakteriza cirkonstanco kunhelpas por la identigo. Ni diris, ke la skribkaraktero de la mediumo ĝenerale þanĝiĝas laŭ la venanta Spirito kaj ke tiu skribkaraktero estas tute sama ĝiufoje, kiam sin prezentas la sama Spirito; oni ofte konstatis, ke la skribkaraktero de la homoj, antaŭ nelonge mortintaj, tre similas tiun, kiun ili havis dum sia vivo; la subskriboj estas kelkafoje absolute fidelaj. Vere ni ne prezentas ĝi tiun fakton kiel regulon kaj precipe kiel ion konstantan; ni ĝin citas nur kiel ion ja notindan.
+Alia tre karakteriza cirkonstanco kunhelpas por la identigo. Ni diris, ke la skribkaraktero de la mediumo ĝenerale ŝanĝiĝas laŭ la venanta Spirito kaj ke tiu skribkaraktero estas tute sama ĝiufoje, kiam sin prezentas la sama Spirito; oni ofte konstatis, ke la skribkaraktero de la homoj, antaŭ nelonge mortintaj, tre similas tiun, kiun ili havis dum sia vivo; la subskriboj estas kelkafoje absolute fidelaj. Vere ni ne prezentas ĝi tiun fakton kiel regulon kaj precipe kiel ion konstantan; ni ĝin citas nur kiel ion ja notindan.
 
-Nur la Spiritoj, atingintaj iun difinitan gradon da pureco, estas liberigitaj de ĝia korpa influo; sed, kiam ili ne troviĝas tute “senmateriiĝintaj” (kiel ili sin esprimas), ili konservas la plimulton de la ideoj, de la inklinoj kaj eĝ de la manioj, kiujn ili havis sur la Tero, kaj tio estas ankoraŭ unu rimedo por ilia rekono; sed oni trovas tiun rimedon precipe en multego da detalaj faktoj, kiujn nur atenta kaj senĝesa observado povas malkaþi. Prezentas sin verkistoj kaj diskutas siajn proprajn verkojn aŭ doktrinojn, kiujn ili parte aprobas aŭ kondamnas; aliaj Spiritoj rememoras nesciatajn aŭ
+Nur la Spiritoj, atingintaj iun difinitan gradon da pureco, estas liberigitaj de ĝia korpa influo; sed, kiam ili ne troviĝas tute “senmateriiĝintaj” (kiel ili sin esprimas), ili konservas la plimulton de la ideoj, de la inklinoj kaj eĝ de la manioj, kiujn ili havis sur la Tero, kaj tio estas ankoraŭ unu rimedo por ilia rekono; sed oni trovas tiun rimedon precipe en multego da detalaj faktoj, kiujn nur atenta kaj senĝesa observado povas malkaŝi. Prezentas sin verkistoj kaj diskutas siajn proprajn verkojn aŭ doktrinojn, kiujn ili parte aprobas aŭ kondamnas; aliaj Spiritoj rememoras nesciatajn aŭ
 
 malmulte konatajn okazojn de sia vivo aŭ de sia morto; oni
 
@@ -925,29 +925,29 @@ konstatas ĝion, resume, kio estas almenaŭ moralaj pruvoj pri identeco, la sola
 
 Se do, en kelkaj okazoj, oni povas, ĝis certa grado,
 
-fari la identigon de la elvokita spirito, motivo ne ekzistas por tio, ke oni ne povas same sukcesi ĝe aliaj okazoj; se, rilate al personoj de longe mortintaj, oni ne disponas je la samaj rimedoj por kontrolo, restas ĝiam ilia parolmaniero kaj karaktero; ĝar, certe, la Spirito de virta homo ne parolas kiel tiu de iu malica aŭ diboĝema. Koncerne la Spiritojn, kiuj alprenas respektindajn nomojn, ilia parolo kaj maksimoj ilin tuj senvualigas; kiu dirus, ke li estas ekzemple Fénelon kaj ofendus, kvankam okaze, la komunan saĝon kaj la moralon, tiu malkovrus tuj sian fripona¼on. Se, kontraŭe, liaj pensoj estas ĝiam puraj, konsekvencaj kaj konstante sur la alta nivelo de l' karaktero de Fénelon, ne estas do motivo por ia dubo pri lia identeco; alie, oni devus konsenti, ke iu Spirito, predikanta nur bonon, povas konscie mensogi, cetere sen ia profito. La sperto instruas al ni, ke la samgradaj kaj samkarakteraj Spiritoj, nutrantaj samajn sentojn, kolektiĝas en grupojn kaj familiojn; nu, la nombro da Spiritoj estas nekalkulebla, kaj tro malaltaj ni estas, ke ni ilin ĝiujn konus: la plimulto el ili havas ja nomojn nekonatajn de ni. Iu Spirito samkategoria kiel Fénelon povas do veni anstataŭ li, ofte komisiite de li; tiu Spirito sin prezentas kun la nomo de tiu, kiu lin sendis, ĝar li ja povas anstataŭi sian samrangulon, kaj ĝar ni bezonas ian nomon por fiksi niajn ideojn; efektive, ne gravas, ĝu iu Spirito estas aŭ ne tiu de Fénelon; se li diras al ni edifajn vortojn kaj parolas al ni, kiel parolus Fénelon, li estas do bona Spirito; la nomo, kun kiu li sin prezentas, estas indiferenta, kaj estas ofte nenio alia ol rimedo por la fiksado de niaj ideoj. Ion saman ni ne diras pri la intimaj elvokoj; sed en ĝi tiu okazo, kiel ni diris, la identeco povas esti kontrolata per pli aŭ malpli evidentaj pruvoj.
+fari la identigon de la elvokita spirito, motivo ne ekzistas por tio, ke oni ne povas same sukcesi ĝe aliaj okazoj; se, rilate al personoj de longe mortintaj, oni ne disponas je la samaj rimedoj por kontrolo, restas ĝiam ilia parolmaniero kaj karaktero; ĝar, certe, la Spirito de virta homo ne parolas kiel tiu de iu malica aŭ diboĝema. Koncerne la Spiritojn, kiuj alprenas respektindajn nomojn, ilia parolo kaj maksimoj ilin tuj senvualigas; kiu dirus, ke li estas ekzemple Fénelon kaj ofendus, kvankam okaze, la komunan saĝon kaj la moralon, tiu malkovrus tuj sian friponaĵon. Se, kontraŭe, liaj pensoj estas ĝiam puraj, konsekvencaj kaj konstante sur la alta nivelo de l' karaktero de Fénelon, ne estas do motivo por ia dubo pri lia identeco; alie, oni devus konsenti, ke iu Spirito, predikanta nur bonon, povas konscie mensogi, cetere sen ia profito. La sperto instruas al ni, ke la samgradaj kaj samkarakteraj Spiritoj, nutrantaj samajn sentojn, kolektiĝas en grupojn kaj familiojn; nu, la nombro da Spiritoj estas nekalkulebla, kaj tro malaltaj ni estas, ke ni ilin ĝiujn konus: la plimulto el ili havas ja nomojn nekonatajn de ni. Iu Spirito samkategoria kiel Fénelon povas do veni anstataŭ li, ofte komisiite de li; tiu Spirito sin prezentas kun la nomo de tiu, kiu lin sendis, ĝar li ja povas anstataŭi sian samrangulon, kaj ĝar ni bezonas ian nomon por fiksi niajn ideojn; efektive, ne gravas, ĝu iu Spirito estas aŭ ne tiu de Fénelon; se li diras al ni edifajn vortojn kaj parolas al ni, kiel parolus Fénelon, li estas do bona Spirito; la nomo, kun kiu li sin prezentas, estas indiferenta, kaj estas ofte nenio alia ol rimedo por la fiksado de niaj ideoj. Ion saman ni ne diras pri la intimaj elvokoj; sed en ĝi tiu okazo, kiel ni diris, la identeco povas esti kontrolata per pli aŭ malpli evidentaj pruvoj.
 
-Estas vere, ke la reciproka anstataŭo de la Spiritoj povas kaŭzi multe da eraroj kaj ofte da mistifikoj; tio estas malfacila¼o en la praktika spiritismo; sed ni neniam diris, ke ĝi tiu scienco estas facila afero, nek ke oni povas ĝin lerni senpene, kvazaŭ ludante, same kiel, cetere, oni tiel lernas nenian alian sciencon. Ni senlace ripetadas, ke ĝi postulas persistan, kelkafoje tre longan studadon; oni ne povas ar-ENKONDUKO
+Estas vere, ke la reciproka anstataŭo de la Spiritoj povas kaŭzi multe da eraroj kaj ofte da mistifikoj; tio estas malfacilaĵo en la praktika spiritismo; sed ni neniam diris, ke ĝi tiu scienco estas facila afero, nek ke oni povas ĝin lerni senpene, kvazaŭ ludante, same kiel, cetere, oni tiel lernas nenian alian sciencon. Ni senlace ripetadas, ke ĝi postulas persistan, kelkafoje tre longan studadon; oni ne povas ar-ENKONDUKO
 
 
 bitre elnaski la faktojn: oni devas atendi, ĝis ili venos mem, kaj ili ofte fariĝas en malplej antaŭpensitaj cirkonstancoj.
 
-En la okuloj de atentema kaj pacienca esploranto, la faktoj svarmas, ĝar li konstatas milojn da karakterizaj nuancoj, kiuj estas por li lumradioj. Tio sama okazas al la vulgaraj sciencoj: supra¼e rigardema homo vidas en floro nur formon elegantan, sed klerulo trovas en ĝi trezorojn por sia penso.
+En la okuloj de atentema kaj pacienca esploranto, la faktoj svarmas, ĝar li konstatas milojn da karakterizaj nuancoj, kiuj estas por li lumradioj. Tio sama okazas al la vulgaraj sciencoj: supraĵe rigardema homo vidas en floro nur formon elegantan, sed klerulo trovas en ĝi trezorojn por sia penso.
 
 
 ## **XIII**
 
-La supre faritaj rimarkoj igas nin diri kelkajn vortojn pri alia malfacila¼o, nome la neakordo de paroloj de la Spiritoj.
+La supre faritaj rimarkoj igas nin diri kelkajn vortojn pri alia malfacilaĵo, nome la neakordo de paroloj de la Spiritoj.
 
-Æar la Spiritoj tre diferencas inter si per konoj kaj moraleco, estas klare, ke iu demando povas esti de ili traktata en rekte kontraŭaj manieroj, laŭ la rango, kiun ili okupas, same kiel, se ĝi estus submetita alterne al klerulo, al malklerulo kaj al triviala þerculo. Esenca punkto estas, kiel ni diris, ke ni sciu, al kiu ni nin turnas.
+Æar la Spiritoj tre diferencas inter si per konoj kaj moraleco, estas klare, ke iu demando povas esti de ili traktata en rekte kontraŭaj manieroj, laŭ la rango, kiun ili okupas, same kiel, se ĝi estus submetita alterne al klerulo, al malklerulo kaj al triviala ŝerculo. Esenca punkto estas, kiel ni diris, ke ni sciu, al kiu ni nin turnas.
 
-Sed, oni aldiras, kiel Spiritoj rekonataj kiel superaj ne ĝiam akordas? Ni diros, unue, ke, krom la ¼us citita kaŭzo, ankaŭ aliaj povas iel influi la respondojn, sen konsidero, por momento, pri la rango de la Spiritoj: jen ĝefa punkto, kies klarigon liveros al ni la studado. Tial ni diras, ke tiuj studoj postulas senĝesan atenton, profundan observadon kaj precipe, kiel ĝiuj ceteraj sciencoj, metodon kaj persistemon. Oni bezonas jarojn por fariĝi mezbona kuracisto kaj tri kvaronojn de sia vivo por esti klerulo; kaj oni volus en kelkaj horoj scipovi la sciencon pri la senlimo! Neniu do iluziiĝu.
+Sed, oni aldiras, kiel Spiritoj rekonataj kiel superaj ne ĝiam akordas? Ni diros, unue, ke, krom la ĵus citita kaŭzo, ankaŭ aliaj povas iel influi la respondojn, sen konsidero, por momento, pri la rango de la Spiritoj: jen ĝefa punkto, kies klarigon liveros al ni la studado. Tial ni diras, ke tiuj studoj postulas senĝesan atenton, profundan observadon kaj precipe, kiel ĝiuj ceteraj sciencoj, metodon kaj persistemon. Oni bezonas jarojn por fariĝi mezbona kuracisto kaj tri kvaronojn de sia vivo por esti klerulo; kaj oni volus en kelkaj horoj scipovi la sciencon pri la senlimo! Neniu do iluziiĝu.
 
-La studado de Spiritismo estas grandega; ĝi tuþas ĝiajn demandojn de la metafiziko kaj de la sociala ordo; ĝi estas tuta mondo, malfermiĝanta antaŭ ni; ĝu oni do miru, ke oni bezonas tempon, multege da tempo, por akiri tiujn konojn?
+La studado de Spiritismo estas grandega; ĝi tuŝas ĝiajn demandojn de la metafiziko kaj de la sociala ordo; ĝi estas tuta mondo, malfermiĝanta antaŭ ni; ĝu oni do miru, ke oni bezonas tempon, multege da tempo, por akiri tiujn konojn?
 
 Tamen la neakordo ne ĝiam estas tiel reala, kiel ĝi
 
-þajnas. Æu ni ne vidas ĝiutage, ke homoj, praktikantaj komunan sciencon, malsame difinas certan aferon, ĝu uzante aliajn vortojn, ĝu rigardante la demandon el diversaj vidpunktoj, kvankam la fundamenta ideo estas unu sola?
+ŝajnas. Æu ni ne vidas ĝiutage, ke homoj, praktikantaj komunan sciencon, malsame difinas certan aferon, ĝu uzante aliajn vortojn, ĝu rigardante la demandon el diversaj vidpunktoj, kvankam la fundamenta ideo estas unu sola?
 
 Kiu povos, tiu kalkulu la ĝis nun aperintajn difinojn pri gra-matiko! Ni aldiru, ke la formo de respondo ofte dependas de la formo de demando. Estus do infana aserto, ke ekzistas
 
@@ -958,9 +958,9 @@ La Superaj Spiritoj neniel atentas la formon mem; la fundo de la penso estas la 
 
 Ni konsideru ekzemple la difinon pri animo. Æar tiu ĝi vorto ne havas fiksan signifon, tial la Spiritoj povas, same kiel ni, malakordi pri siaj difinmanieroj; unu povas diri, ke ĝi estas la principo de la vivo; dua, nomi ĝin animfajrero; tria, aserti, ke ĝi estas io interna; kvara, ke ĝi estas io ekstera, ktp.; kaj ĝiuj estas pravaj laŭ siaj respektivaj vidpunktoj.
 
-Oni povus eĝ kredi, ke kelkaj el ili estas adeptoj de materialismaj teorioj, kio, tamen, ne estas vera. Io sama okazas kun la difinoj de *Dio*, nome, ke Li estas la principo de ĝiuj a¼oj, la Kreinto de l' universo, la superega intelekto, la senlimo, la Granda Spirito ktp. ktp.; sed, unuvorte, Li estas ĝiam la sama Dio. Ni menciu, fine, la klasigon de la Spiritoj. Æar ili formas seninterrompan serion, ekde la malsupera ĝis la plej alta þtupo, ilia klasigo estas laŭvola; unu eble ordigas ilin en tri klasojn, dua en kvin, dek aŭ dudek, laŭ sia bontrovo, kaj pro tio neniu eraras. Æiuj homaj sciencoj prezentas similajn ekzemplojn; ĝiu klerulo havas sian propran sistemon; la sistemoj þanĝiĝas, sed la scienco ne varias.
+Oni povus eĝ kredi, ke kelkaj el ili estas adeptoj de materialismaj teorioj, kio, tamen, ne estas vera. Io sama okazas kun la difinoj de *Dio*, nome, ke Li estas la principo de ĝiuj aĵoj, la Kreinto de l' universo, la superega intelekto, la senlimo, la Granda Spirito ktp. ktp.; sed, unuvorte, Li estas ĝiam la sama Dio. Ni menciu, fine, la klasigon de la Spiritoj. Æar ili formas seninterrompan serion, ekde la malsupera ĝis la plej alta ŝtupo, ilia klasigo estas laŭvola; unu eble ordigas ilin en tri klasojn, dua en kvin, dek aŭ dudek, laŭ sia bontrovo, kaj pro tio neniu eraras. Æiuj homaj sciencoj prezentas similajn ekzemplojn; ĝiu klerulo havas sian propran sistemon; la sistemoj ŝanĝiĝas, sed la scienco ne varias.
 
-Oni studu botanikon ĝu laŭ la sistemo de Linneu, ĝu laŭ Jussieu, ĝu laŭ Tournefort — tute egale, oni scipovos botanikon. Ni do ne atribuu al pure konvenciaj aferoj gravecon pli grandan, ol kiel ili indas, sed, kontraŭe, havu por ni tutan valoron tio, kio estas vere serioza; ofte pripensado igas nin ektrovi, en iu þajne absurda afero, ian analogecon, ne per-ceptitan ĝe la unua ekzameno.
+Oni studu botanikon ĝu laŭ la sistemo de Linneu, ĝu laŭ Jussieu, ĝu laŭ Tournefort — tute egale, oni scipovos botanikon. Ni do ne atribuu al pure konvenciaj aferoj gravecon pli grandan, ol kiel ili indas, sed, kontraŭe, havu por ni tutan valoron tio, kio estas vere serioza; ofte pripensado igas nin ektrovi, en iu ŝajne absurda afero, ian analogecon, ne per-ceptitan ĝe la unua ekzameno.
 
 
 ## **XIV**
@@ -974,7 +974,7 @@ Estas vero, ke la ortografio de la Spiritoj ne ĝiam estas neriproĝinda; sed on
 
 ratajn de pli ol unu klerulo sur la Tero, erarojn, kiuj tute ne kompromitas iliajn meritojn. Sed estas en ĝi tiu fakto pli grava demando. Por la Spiritoj, ĝefe por la Superaj Spiritoj, la ideo estas ĝio, la formo nenio estas. Liberigitaj el la materio, ili uzas parolon rapidan kiel la penso, ĝar la penso mem flugas ja senpere al la celo; ili certe sentas sin embarasitaj, kiam, por komunikiĝi kun ni, ili devas uzi la longajn, implikajn formojn de l' homa lingvo, kaj precipe pro tio, ke la homa lingvo estas tro nesufiĝa kaj neperfekta, por precize traduki iliajn ideojn. Tion ili mem diras; kaj estas ja kurioze, vidi la rimedojn, kiujn ili ofte uzas por forigi tiun maloportunan baron. Okazus same kun ni, se ni devus esprimi nin en iu lingvo kun pli longaj vortoj kaj frazoj, kaj pli malriĝa je esprimoj ol tiu, kiun ni praktikas.
 
-Same embarasita estas geniulo, kiu senpacienciĝas pro la mal-rapideco de sia plumo, ĝiam kuranta post lia penso. Estas do kompreneble, ke la Spiritoj malmulte atentas la infanecan demandon pri ortografio, precipe tiam, kiam temas pri grava kaj serioza instruo. Æu ne estas ja miregige, ke ili sin esprimas indiferente en ĝiuj lingvoj kaj ke ili komprenas ĝiujn idiomojn? Oni do ne konkludu, ke la konvencia korekteco de iu lingvo estas por ili fremda afero; ili ĝin observas tiam, kiam necese: ekzemple, ofte poezia¼o diktita de ili riskus sentime la kritikon de la plej rigora puristo, *malgraŭ la* *neklereco de la mediumo*.
+Same embarasita estas geniulo, kiu senpacienciĝas pro la mal-rapideco de sia plumo, ĝiam kuranta post lia penso. Estas do kompreneble, ke la Spiritoj malmulte atentas la infanecan demandon pri ortografio, precipe tiam, kiam temas pri grava kaj serioza instruo. Æu ne estas ja miregige, ke ili sin esprimas indiferente en ĝiuj lingvoj kaj ke ili komprenas ĝiujn idiomojn? Oni do ne konkludu, ke la konvencia korekteco de iu lingvo estas por ili fremda afero; ili ĝin observas tiam, kiam necese: ekzemple, ofte poeziaĵo diktita de ili riskus sentime la kritikon de la plej rigora puristo, *malgraŭ la* *neklereco de la mediumo*.
 
 
 ## **XV**
@@ -992,16 +992,16 @@ sendifekta; kaj, sin malliginte de la materio, li ne malpli plene ĝuas ĝiujn s
 
 Æiaj grandaj zorgoj de la spirito povas kaŭzi frenezecon; la sciencoj, la artoj, la religio mem liveras sian kontribuon.
 
-La frenezeco havas kiel ĝefan kaŭzon ian organan inklinon de la cerbo, inklinon, kiu faras ĝi tiun pli aŭ malpli tuþebla por certaj impresoj. Se ja ekzistas tia inklino, ĝi tiu prenos formon de ĝefa zorgo, kiu fariĝos do prempenso. Tiu prempenso povas esti tiu pri la Spiritoj, ĝe homo sin dediĝanta al ties studado, same kiel ĝi povas esti pri Dio, la anĝeloj, la diablo, la riĝeco, la potenco, iu arto, iu scienco, la pa-trineco, iu politika aŭ socia sistemo. Estas probable, ke religia frenezulo estus spiritisma frenezulo, se Spiritismo estus lia ĝefa absorba okupo, same kiel homo, freneziĝinta pro Spiritismo, perdus pro alia kaŭzo la prudenton, laŭ la cirkonstancoj.
+La frenezeco havas kiel ĝefan kaŭzon ian organan inklinon de la cerbo, inklinon, kiu faras ĝi tiun pli aŭ malpli tuŝebla por certaj impresoj. Se ja ekzistas tia inklino, ĝi tiu prenos formon de ĝefa zorgo, kiu fariĝos do prempenso. Tiu prempenso povas esti tiu pri la Spiritoj, ĝe homo sin dediĝanta al ties studado, same kiel ĝi povas esti pri Dio, la anĝeloj, la diablo, la riĝeco, la potenco, iu arto, iu scienco, la pa-trineco, iu politika aŭ socia sistemo. Estas probable, ke religia frenezulo estus spiritisma frenezulo, se Spiritismo estus lia ĝefa absorba okupo, same kiel homo, freneziĝinta pro Spiritismo, perdus pro alia kaŭzo la prudenton, laŭ la cirkonstancoj.
 
 Mi diras do, ke Spiritismo ĝuas nenian privilegion rilate al ĝi tiu demando; kaj mi kuraĝas eĝ diri: bone komprenate, Spiritismo estas antaŭgardilo kontraŭ freneziĝo.
 
-El la plej multenombraj kaŭzoj de cerba supereksciteco ni menciu la elreviĝojn, la malfeliĝa¼ojn, la kontraŭatajn korinklinojn, kiuj estas ankaŭ la plej ordinaraj kaŭzoj de memmortigoj. Nu, la vera spiritisto rigardas la ĝimondajn aferojn el tiel alta vidpunkto; tiuj aferoj þajnas al li tiel malgrandaj kaj bagatelaj, kompare kun la lin atendanta estonteco; la vivo estas por li tiel mallonga, tiel rapidfluga, ke la ĝagrenoj estas, en liaj okuloj, nenio krom neagrablaj okaza¼etoj de vojaĝo. Tio, kio portus al alia persono veran afekcion, lin apenaŭ tuþas. Li, cetere, scias, ke la ĝagrenoj estas provoj utilaj al lia progresado, se li ilin suferas sen plendo, ĝar li estos iam rekompencita laŭ la kuraĝo, kun kiu li ilin eltenis.
+El la plej multenombraj kaŭzoj de cerba supereksciteco ni menciu la elreviĝojn, la malfeliĝaĵojn, la kontraŭatajn korinklinojn, kiuj estas ankaŭ la plej ordinaraj kaŭzoj de memmortigoj. Nu, la vera spiritisto rigardas la ĝimondajn aferojn el tiel alta vidpunkto; tiuj aferoj ŝajnas al li tiel malgrandaj kaj bagatelaj, kompare kun la lin atendanta estonteco; la vivo estas por li tiel mallonga, tiel rapidfluga, ke la ĝagrenoj estas, en liaj okuloj, nenio krom neagrablaj okazaĵetoj de vojaĝo. Tio, kio portus al alia persono veran afekcion, lin apenaŭ tuŝas. Li, cetere, scias, ke la ĝagrenoj estas provoj utilaj al lia progresado, se li ilin suferas sen plendo, ĝar li estos iam rekompencita laŭ la kuraĝo, kun kiu li ilin eltenis.
 
-Liaj konvj naskas do en li, rezignacion, kiu lin þirmas kontraŭ malespero kaj, sekve, kontraŭ konstanta kaŭzo de freneziĝo kaj memmortigo. Li scias ankaŭ, el la komunika¼oj de la Spiritoj, la sorton de tiuj, kiuj memvole malplidaŭrigas sian vivon, kaj tiam tiu bildo estas sufiĝe efekta por igi lin pripensi; tial la nombro de la homoj, kiuj pro Spiritismo estas haltigataj sur tiu pereiga deklivo, estas ja grandega. Jen unu el la rezultatoj de ĝi tiu doktrino. La nekredemaj ridu tiom, kiom ili volas; mi deziras al ili la ENKONDUKO
+Liaj konvj naskas do en li, rezignacion, kiu lin ŝirmas kontraŭ malespero kaj, sekve, kontraŭ konstanta kaŭzo de freneziĝo kaj memmortigo. Li scias ankaŭ, el la komunikaĵoj de la Spiritoj, la sorton de tiuj, kiuj memvole malplidaŭrigas sian vivon, kaj tiam tiu bildo estas sufiĝe efekta por igi lin pripensi; tial la nombro de la homoj, kiuj pro Spiritismo estas haltigataj sur tiu pereiga deklivo, estas ja grandega. Jen unu el la rezultatoj de ĝi tiu doktrino. La nekredemaj ridu tiom, kiom ili volas; mi deziras al ili la ENKONDUKO
 
 
-konsolojn, havigatajn de ĝi tiu doktrino al tiuj, kiuj klopodas por esplori ĝiajn misterajn profunda¼ojn.
+konsolojn, havigatajn de ĝi tiu doktrino al tiuj, kiuj klopodas por esplori ĝiajn misterajn profundaĵojn.
 
 En la nombron de la kaŭzoj de freneziĝo ni enkalkulu
 
@@ -1012,22 +1012,22 @@ ankoraŭ la timegon; la timego al la diablo jam difektis pli ol unu cerbon. Æu 
 
 Restas al ni ankoraŭ ekzameni du kontraŭdirojn, la solajn, kiuj ja meritas tian nomon, ĝar ili sin bazas sur raciaj teorioj. Ambaŭ konsentas la realecon de ĝiuj materiaj kaj moralaj fenomenoj, sed malakceptas la partoprenon de la Spiritoj.
 
-Laŭ la unua el tiuj teorioj, ĝiaj manifesta¼oj, atribu-ataj al la Spiritoj, estus nenio alia ol magnetismaj efikoj; la mediumoj estus en stato, kiun oni povus nomi ekscitita somnambulismo, fenomeno, kiun povas atesti ĝiu homo stud-anta magnetismon. En tia stato, la intelektaj kapabloj havas nenormalan amplekson; la sfero de la intuiciaj perceptoj pli-vastiĝas trans la limojn de nia ordinara perceptokapablo.
+Laŭ la unua el tiuj teorioj, ĝiaj manifestaĵoj, atribu-ataj al la Spiritoj, estus nenio alia ol magnetismaj efikoj; la mediumoj estus en stato, kiun oni povus nomi ekscitita somnambulismo, fenomeno, kiun povas atesti ĝiu homo stud-anta magnetismon. En tia stato, la intelektaj kapabloj havas nenormalan amplekson; la sfero de la intuiciaj perceptoj pli-vastiĝas trans la limojn de nia ordinara perceptokapablo.
 
 Tiam, la mediumo ĝerpus el si mem, dank'al sia klarvideco, ĝion, kion li diras, kaj ĝiujn konojn, kiujn li transdiras al ni, eĝ pri aferoj fremdaj al li en lia kutima stato.
 
 Ni tute ne malakceptas la potencon de somnambulismo,
 
-kies mireginda¼ojn ni vidis kaj kies ĝiujn fazojn ni studis dum pli ol tridek-kvin jaroj; ni konsentas, ke, efektive, multaj spiritismaj manifestiĝoj povas esti klarigataj en ĝi tiu maniero; sed seninterrompa kaj atenta observado prezentas multegon da faktoj, kie la kunhelpo de la mediumo, alia ol tiu, kiun li havas kiel pasiva ilo, estas absolute neebla. Al tiuj, kiuj same opinias, ni diros tiel, kiel al la aliaj: “Vidu kaj observu, ĝar vi certe ne ĝion vidis”. Ni plie, kiel kontraŭparolon, prezentos al ili du konsiderojn, tiritajn el ilia teorio mem. El kie venis la spiritisma doktrino? Æu ĝi estas ia sistemo, kiun imagis kelkaj homoj por klarigi la faktojn?
+kies miregindaĵojn ni vidis kaj kies ĝiujn fazojn ni studis dum pli ol tridek-kvin jaroj; ni konsentas, ke, efektive, multaj spiritismaj manifestiĝoj povas esti klarigataj en ĝi tiu maniero; sed seninterrompa kaj atenta observado prezentas multegon da faktoj, kie la kunhelpo de la mediumo, alia ol tiu, kiun li havas kiel pasiva ilo, estas absolute neebla. Al tiuj, kiuj same opinias, ni diros tiel, kiel al la aliaj: “Vidu kaj observu, ĝar vi certe ne ĝion vidis”. Ni plie, kiel kontraŭparolon, prezentos al ili du konsiderojn, tiritajn el ilia teorio mem. El kie venis la spiritisma doktrino? Æu ĝi estas ia sistemo, kiun imagis kelkaj homoj por klarigi la faktojn?
 
-Tute ne. Kiu do ĝin malkaþis? Øuste tiuj mediumoj, kies mensklarecon vi laŭdegas. Se do tiu mensklareco estas tia, kia vi ĝin supozas, kial ili atribuus al Spiritoj tion, kion ili estus elĝerpintaj el si mem? Kiel ili donus tiajn valoregajn, logikajn, superbelajn instruojn, pri la naturo de tiuj eksterhomaj intelektoj? Unu el du jenaj hipotezoj: aŭ ili estas klarmensaj, aŭ ne; se ili estas tiaj kaj se oni fidas ilian veremon, oni ne povus, sen memkontraŭdiro, akcepti, ke ili mensogas. Due, se ĝiuj fenomenoj originus el la mediumo, ili estus do egalaj ĝe la sama individuo, kaj oni ne vidus unu saman homon uzi tute kontrastajn parolojn, nek laŭvice eldiri la plej interkontraŭajn esprimojn. Tiu varieco de la manifestiĝoj, ricevataj per la mediumo, pruvas la diversecon de ties originoj; se do oni ne povas trovi tiujn fontojn ĝe la mediumo mem, estas nepre necese ilin serĝi ekster li.
+Tute ne. Kiu do ĝin malkaŝis? Ĝuste tiuj mediumoj, kies mensklarecon vi laŭdegas. Se do tiu mensklareco estas tia, kia vi ĝin supozas, kial ili atribuus al Spiritoj tion, kion ili estus elĝerpintaj el si mem? Kiel ili donus tiajn valoregajn, logikajn, superbelajn instruojn, pri la naturo de tiuj eksterhomaj intelektoj? Unu el du jenaj hipotezoj: aŭ ili estas klarmensaj, aŭ ne; se ili estas tiaj kaj se oni fidas ilian veremon, oni ne povus, sen memkontraŭdiro, akcepti, ke ili mensogas. Due, se ĝiuj fenomenoj originus el la mediumo, ili estus do egalaj ĝe la sama individuo, kaj oni ne vidus unu saman homon uzi tute kontrastajn parolojn, nek laŭvice eldiri la plej interkontraŭajn esprimojn. Tiu varieco de la manifestiĝoj, ricevataj per la mediumo, pruvas la diversecon de ties originoj; se do oni ne povas trovi tiujn fontojn ĝe la mediumo mem, estas nepre necese ilin serĝi ekster li.
 
 Laŭ aliaj opinioj, la mediumo estas ja la fonto de la manifestiĝoj; sed, anstataŭ el si mem, kiel volas la kreintoj de la somnambulisma teorio, li rikoltas ilin el la ĝirkaŭa medio. La mediumo estus do ia spegulo, kie kopiiĝus ĝiuj ideoj, ĝiuj pensoj kaj konoj de la lin ĝirkaŭantaj personoj: li dirus nenion, kio ne estus konata almenaŭ de kelkaj kunsidantoj. Oni ne povus nei — kaj tiu estas ja principo de la doktrino — la influon de la ĝeestantoj sur la karakteron de l' manifestiĝoj; sed tiu influo estas tre malsama, ol kiel oni supozas; de tia supozo ĝis la konkludo, ke la mediumo estas nura e¶o de la pensoj de siaj kunestantoj, la distanco estas grandega, kiel nediskuteble pruvas miloj da faktoj.
 
 Tio estas do grava eraro, ankoraŭfoje montranta la danĝeron de tro fruaj konkludoj. Ne povante nei la ekziston de iu fenomeno, kies verecon la vulgara scienco ne kontrolas, kaj ne volante konsenti la ĝeeston de Spiritoj, tiuj personoj klarigas tiun fenomenon laŭ sia propra maniero. Ilia teorio ENKONDUKO
 
 
-estus verþajna, se ĝi povus enkalkuli ĝiujn faktojn; sed tiel ne okazas. Kiam oni, ĝis evidenteco, pruvas al ili, ke iuj komunika¼oj de la mediumo estas tute fremdaj al la pensoj, al la konoj, eĝ al la opinioj de ĝiuj ĝeestantoj; ke tiuj komunika¼oj estas ofte spontaneaj kaj kontraŭas ĝiajn antaŭjuĝojn, — tiuj personoj ne senkuraĝiĝas pro tia bagatelo.
+estus verŝajna, se ĝi povus enkalkuli ĝiujn faktojn; sed tiel ne okazas. Kiam oni, ĝis evidenteco, pruvas al ili, ke iuj komunikaĵoj de la mediumo estas tute fremdaj al la pensoj, al la konoj, eĝ al la opinioj de ĝiuj ĝeestantoj; ke tiuj komunikaĵoj estas ofte spontaneaj kaj kontraŭas ĝiajn antaŭjuĝojn, — tiuj personoj ne senkuraĝiĝas pro tia bagatelo.
 
 La disradiado, ili diras, etendiĝas multe trans la rondon, kiu nin senpere ĝirkaŭas; la mediumo estas la respegulejo de la tuta homaro, kaj tiel, se li ne ĝerpas siajn inspirojn apud si mem, li ilin serĝas malproksime, en la urbo, en la lando, en la tuta terglobo kaj eĝ en aliaj sferoj.
 
@@ -1035,9 +1035,9 @@ Mi ne opinias, ke tiu teorio havigas klarigon pli simplan kaj pli probablan, ol 
 
 Ni ankoraŭ ripetas — kaj ĝi tiu estas esenca punkto,
 
-pri kiu ne estas impertinente insisti —, ke la somnambulisma teorio kaj tiu, kiun oni povus nomi reflekta, estas elpensitaj de la homo; ili estas individuaj opinioj, kreitaj por klarigo de iu fakto; kontraŭe, la doktrino pri la Spiritoj ne estas homa koncepto; ĝi estas diktita de la intelektuloj mem sin manifestantaj, tiam, kiam neniu tion ekpensis kaj kiam la ĝenerala opinio ĝin forpuþadis; nu, ni demandas, el kie la mediumoj tiris doktrinon, ekzistantan en la penso de neniu persono sur la Tero? Ni demandas ankoraŭ, pro kia stranga koincido miloj da mediumoj, loĝantaj en ĝiuj regionoj de la terglobo kaj sin neniam vidintaj, akordiĝas por diri ion saman? Se la mediumo, kiu la unua aperis en Franclando, estis influita de opinioj jam akceptitaj en Ameriko, pro kia stranga¼o li iris ĝerpi tiujn ideojn je ĝirkaŭ dek mil kilo-metroj trans la maron, el popolo fremda laŭ moroj kaj lingvo, anstataŭ ilin preni ĝirkaŭ si?
+pri kiu ne estas impertinente insisti —, ke la somnambulisma teorio kaj tiu, kiun oni povus nomi reflekta, estas elpensitaj de la homo; ili estas individuaj opinioj, kreitaj por klarigo de iu fakto; kontraŭe, la doktrino pri la Spiritoj ne estas homa koncepto; ĝi estas diktita de la intelektuloj mem sin manifestantaj, tiam, kiam neniu tion ekpensis kaj kiam la ĝenerala opinio ĝin forpuŝadis; nu, ni demandas, el kie la mediumoj tiris doktrinon, ekzistantan en la penso de neniu persono sur la Tero? Ni demandas ankoraŭ, pro kia stranga koincido miloj da mediumoj, loĝantaj en ĝiuj regionoj de la terglobo kaj sin neniam vidintaj, akordiĝas por diri ion saman? Se la mediumo, kiu la unua aperis en Franclando, estis influita de opinioj jam akceptitaj en Ameriko, pro kia strangaĵo li iris ĝerpi tiujn ideojn je ĝirkaŭ dek mil kilo-metroj trans la maron, el popolo fremda laŭ moroj kaj lingvo, anstataŭ ilin preni ĝirkaŭ si?
 
-Sed estas alia cirkonstanco, pri kiu oni ankoraŭ ne pensis, kiel oni devus. La unuaj manifestiĝoj, ne nur en Franclando, sed ankaŭ en Ameriko, ne okazis per skribado nek per parolo, sed per frapoj respondaj al la literoj de la alfabeto, kaj tiel ekestis vortoj kaj frazoj. Øuste per ĝi tiu rimedo la sin prezentantaj estuloj diris, ke ili estas Spiritoj. Konsekvence, se oni povus supozi la kunhelpon de la mediumo ĝe la parolaj aŭ skribitaj komunika¼oj, tion supozi oni ne povus koncerne la frapojn, kies signifo ne povus esti antaŭe konata.
+Sed estas alia cirkonstanco, pri kiu oni ankoraŭ ne pensis, kiel oni devus. La unuaj manifestiĝoj, ne nur en Franclando, sed ankaŭ en Ameriko, ne okazis per skribado nek per parolo, sed per frapoj respondaj al la literoj de la alfabeto, kaj tiel ekestis vortoj kaj frazoj. Ĝuste per ĝi tiu rimedo la sin prezentantaj estuloj diris, ke ili estas Spiritoj. Konsekvence, se oni povus supozi la kunhelpon de la mediumo ĝe la parolaj aŭ skribitaj komunikaĵoj, tion supozi oni ne povus koncerne la frapojn, kies signifo ne povus esti antaŭe konata.
 
 Ni povus citi multe da faktoj, elmontrantaj, ĝe la sin manifestanta estulo, evidentan individuecon kaj absolutan sendependecon de la volo. Ni do invitas la aliopinianojn por pli detala observado; se ili deziros studadi sen antaŭe preta juĝo kaj ne tiri konkludojn, antaŭ ol ili vidos ĝion, ili konfesos la nesufiĝecon de sia teorio por klarigi la kaŭzon de ĝio. Ni limigos nin al du jenaj demandoj: Kial la estulo sin manifestanta, kiu ajn li estas, rifuzas respondi kelkajn demandojn pri perfekte konataj aferoj, ekzemple, pri la nomo aŭ la aĝo de la demandanto, pri tio, kion li tenas en la mano, kion li faris la antaŭtagon, kion li intencas fari morgaŭ, ktp.?
 
@@ -1045,7 +1045,7 @@ Se la mediumo estas la spegulo de la penso de l' ĝeestantoj, nenio estus do pli
 
 La kontraŭuloj rebatas tiun argumenton, demandante
 
-siavice, kial la Spiritoj, kiuj devas scii ĝion, ne povas diri tiel simplajn aferojn, laŭ la aksiomo: Kiu riveron tranaĝas, tiu rivereton travadas; kaj ili konkludas, ke tio ne estas ago de Spiritoj. Se malklerulo aŭ þercemulo demandus erudician akademion, ekzemple, kial estas lumtago je tagmezo, ĝu iu kredas, ke tiaj kunsidantoj donus al si la penon serioze respondi? Kaj, ĝu estus logike konkludi el ilia silento, aŭ el la ironioj, per kiuj ili superþutus la demandinton, ke tiuj homoj estas, sen ia escepto, azenoj? Nu, ĝuste pro tio, ke ili estas superaj, la bonaj Spiritoj ne respondas senvalorajn, ridindajn demandojn kaj ne volontas esti eldemandataj, kvazaŭ juĝatoj en tribunalo; tial ili aŭ silentas aŭ konsilas pli seriozajn aferojn.
+siavice, kial la Spiritoj, kiuj devas scii ĝion, ne povas diri tiel simplajn aferojn, laŭ la aksiomo: Kiu riveron tranaĝas, tiu rivereton travadas; kaj ili konkludas, ke tio ne estas ago de Spiritoj. Se malklerulo aŭ ŝercemulo demandus erudician akademion, ekzemple, kial estas lumtago je tagmezo, ĝu iu kredas, ke tiaj kunsidantoj donus al si la penon serioze respondi? Kaj, ĝu estus logike konkludi el ilia silento, aŭ el la ironioj, per kiuj ili superŝutus la demandinton, ke tiuj homoj estas, sen ia escepto, azenoj? Nu, ĝuste pro tio, ke ili estas superaj, la bonaj Spiritoj ne respondas senvalorajn, ridindajn demandojn kaj ne volontas esti eldemandataj, kvazaŭ juĝatoj en tribunalo; tial ili aŭ silentas aŭ konsilas pli seriozajn aferojn.
 
 Ni demandas, fine, kial, iafoje, la Spiritoj venas aŭ foriras en iu difinita momento, kaj, post tiu momento, nek preĝoj nek petoj igas ilin reveni? Se la mediumo agus nur per la mensa impulso de la alestantoj, estas do evidente, ke, en ĝi tiu okazo, la kunagado de ĝiuj voloj devus stimuli lian mensklarecon. Se do li ne cedas al ties deziro, kiu estas cetere plifortigita de lia volo mem, li do obeas influon alian ol lian propran kaj de liaj ĝirkaŭantoj, influon, kiu tiel elmontras ja sian sendependecon kaj individuecon.
 
@@ -1054,16 +1054,16 @@ XVII
 
 Se la skeptikeco koncerne la spiritisman doktrinon ne rezultas el sistema kontraŭstaro, en kiu ekzistas ia intereso, ĝi originas preskaŭ ĝiam el nekompleta kono de la faktoj; tio tamen ne malhelpas, ke iuj homoj arogas al si decidi la demandon, kvazaŭ ili ĝin perfekte konus. Oni povas esti tre sagaca, eĝ tre instruita, kaj ne havi komunan saĝon; nu, la unua signo de neperfekta juĝado ĝe iu persono estas opinii neerarema sian propran juĝon. Multaj homoj vidas ĝe la spiritismaj manifestiĝoj nur kuriozan aferon; ni esperas, ke, per la legado de ĝi tiu libro, ili trovos en tiuj eksterordinaraj fenomenoj ion alian ol simplan tempopasigilon.
 
-La spiritisma scienco entenas du partojn, nome: la unuan, eksperimentan, kiu pritraktas la ĝeneralajn manifestiĝojn; la duan, filozofian, kiu studas la inteligentajn manifestiĝojn. Tiu, kiu observas nur la unuan, estas kvazaŭ iu, kiu konus fi-zikon nur per amuzaj eksperimentoj, ne esplorinte ĝisfunde tiun sciencon. La vera spiritisma doktrino troviĝas en la instruado donata de la Spiritoj, kaj la konoj, enhavataj en tiu instruado, estas tro gravaj, por esti akiritaj sen ia serioza, metoda studado, farata en silento kaj solerestado; efektive, nur tiel oni povas rimarki grandegan nombron da faktoj kaj nuancoj, kiujn pretervidas supra¼a observanto, kaj kiuj ebligas iun opinion. Se ĝi tiu libro havus nenian alian rezultaton, ol montri la seriozan flankon de la demando kaj instigi studojn sur ĝi tiu kampo, ĝi do jam multe farus; kaj mi gratulus min, ke mi estas elektita por farota¼o, pri kiu, cetere, mi pretendas nenian personan meriton: la principoj, entenataj en ĝi tiu verko, ne estas krea¼oj miaj, sed, pli ĝuste, ĝia tuta merito apartenas al la Spiritoj, kiuj ĝin diktis. Mi esperas, ke ĝi donos ankoraŭ unu rezultaton, nome gvidi la lernovolajn homojn, montrante al ili, en ĝi tiu studado, grandan, superan celon: la individuan kaj la socian progresadon, kaj indiki al ili la vojon, kiun ili ekprenu al tiu celo.
+La spiritisma scienco entenas du partojn, nome: la unuan, eksperimentan, kiu pritraktas la ĝeneralajn manifestiĝojn; la duan, filozofian, kiu studas la inteligentajn manifestiĝojn. Tiu, kiu observas nur la unuan, estas kvazaŭ iu, kiu konus fi-zikon nur per amuzaj eksperimentoj, ne esplorinte ĝisfunde tiun sciencon. La vera spiritisma doktrino troviĝas en la instruado donata de la Spiritoj, kaj la konoj, enhavataj en tiu instruado, estas tro gravaj, por esti akiritaj sen ia serioza, metoda studado, farata en silento kaj solerestado; efektive, nur tiel oni povas rimarki grandegan nombron da faktoj kaj nuancoj, kiujn pretervidas supraĵa observanto, kaj kiuj ebligas iun opinion. Se ĝi tiu libro havus nenian alian rezultaton, ol montri la seriozan flankon de la demando kaj instigi studojn sur ĝi tiu kampo, ĝi do jam multe farus; kaj mi gratulus min, ke mi estas elektita por farotaĵo, pri kiu, cetere, mi pretendas nenian personan meriton: la principoj, entenataj en ĝi tiu verko, ne estas kreaĵoj miaj, sed, pli ĝuste, ĝia tuta merito apartenas al la Spiritoj, kiuj ĝin diktis. Mi esperas, ke ĝi donos ankoraŭ unu rezultaton, nome gvidi la lernovolajn homojn, montrante al ili, en ĝi tiu studado, grandan, superan celon: la individuan kaj la socian progresadon, kaj indiki al ili la vojon, kiun ili ekprenu al tiu celo.
 
-Ni finu per lasta konsidero. Sondante la spacon, kelkaj astronomoj eltrovis, inter la dissemitaj ĝielaj korpoj, malplena¼ojn þajne ne konformajn al la leĝoj de la tuto; ili suspektis, ke tiuj malplena¼oj devas esti okupitaj de globoj, kiujn iliaj okuloj ne atingis. Aliflanke, ili observis kelkajn efikojn, kies kaŭzo estis al ili nekonata, kaj ili diris: tie devas troviĝi iu
+Ni finu per lasta konsidero. Sondante la spacon, kelkaj astronomoj eltrovis, inter la dissemitaj ĝielaj korpoj, malplenaĵojn ŝajne ne konformajn al la leĝoj de la tuto; ili suspektis, ke tiuj malplenaĵoj devas esti okupitaj de globoj, kiujn iliaj okuloj ne atingis. Aliflanke, ili observis kelkajn efikojn, kies kaŭzo estis al ili nekonata, kaj ili diris: tie devas troviĝi iu
 
 
-mondo, ĝar tiu malplena¼o ne povas ekzisti; tiuj efikoj devas havi ian kaŭzon. Juĝante do la kaŭzon laŭ ties efiko, ili povis kalkuli la elementojn de tiu kaŭzo, kaj poste la faktoj pravigis iliajn antaŭvidojn. Ni apliku ĝi tiun rezonadon al alia klaso da ideoj.
+mondo, ĝar tiu malplenaĵo ne povas ekzisti; tiuj efikoj devas havi ian kaŭzon. Juĝante do la kaŭzon laŭ ties efiko, ili povis kalkuli la elementojn de tiu kaŭzo, kaj poste la faktoj pravigis iliajn antaŭvidojn. Ni apliku ĝi tiun rezonadon al alia klaso da ideoj.
 
-Se oni observas la serion de la esta¼oj, oni konstatas, ke ili formas seninterrompan ĝenon, ekde la senviva materio ĝis la plej inteligenta homo. Sed, inter la homo kaj Dio —
+Se oni observas la serion de la estaĵoj, oni konstatas, ke ili formas seninterrompan ĝenon, ekde la senviva materio ĝis la plej inteligenta homo. Sed, inter la homo kaj Dio —
 
-kiu estas la “alfa” kaj la “Omega” de ĝiuj a¼oj (7) —, kia supermezura malplena¼o! Æu estas laŭracie supozi, ke ĝe la homo finiĝas la eroj de tiu ĝeno, kaj ke li, sen mezaj gradoj, trapaþas la distancon inter si kaj la senlimo? La prudento diras al ni, ke inter la homo kaj Dio devas ekzisti aliaj ĝeneroj, same kiel ĝi diris al la astronomoj, ke, inter la konataj mondoj, devas troviĝi aliaj mondoj nekonataj. Kiu filozofio plenigis tiun mankon? Spiritismo montras al ni, ke tiu spaco estas okupita de la ĝiurangaj estuloj de la nevidebla mondo; kaj tiuj estuloj estas neniuj aliaj, ol la Spiritoj de la homoj, atingintaj la diversajn nivelojn sur la þtuparo, kiu kondukas al la perfekteco; tiel, ĝio estas unu sola ĝeno, ekde la unua ĝis la lasta ero. Vi, kiuj neas la ekziston de la Spiritoj, plenigu do la spacon, kiun la Spiritoj okupas; kaj vi, kiuj mokas ilin, estu tiel kuraĝaj kaj ridu je la verkoj kaj je la ĝiopoveco de Dio!
+kiu estas la “alfa” kaj la “Omega” de ĝiuj aĵoj (7) —, kia supermezura malplenaĵo! Æu estas laŭracie supozi, ke ĝe la homo finiĝas la eroj de tiu ĝeno, kaj ke li, sen mezaj gradoj, trapaŝas la distancon inter si kaj la senlimo? La prudento diras al ni, ke inter la homo kaj Dio devas ekzisti aliaj ĝeneroj, same kiel ĝi diris al la astronomoj, ke, inter la konataj mondoj, devas troviĝi aliaj mondoj nekonataj. Kiu filozofio plenigis tiun mankon? Spiritismo montras al ni, ke tiu spaco estas okupita de la ĝiurangaj estuloj de la nevidebla mondo; kaj tiuj estuloj estas neniuj aliaj, ol la Spiritoj de la homoj, atingintaj la diversajn nivelojn sur la ŝtuparo, kiu kondukas al la perfekteco; tiel, ĝio estas unu sola ĝeno, ekde la unua ĝis la lasta ero. Vi, kiuj neas la ekziston de la Spiritoj, plenigu do la spacon, kiun la Spiritoj okupas; kaj vi, kiuj mokas ilin, estu tiel kuraĝaj kaj ridu je la verkoj kaj je la ĝiopoveco de Dio!
 
 Allan Kardec.
 
@@ -1079,15 +1079,15 @@ scienco, sin ĝie manifestas kaj montras, ke ilia kaŭzo estas iu libera kaj int
 
 La prudento diras, ke inteligenta efiko nepre havas kiel kaŭzon inteligentan povon, kaj la faktoj pruvas, ke tiu povo kapablas smuniki kun la homoj per materialaj signoj.
 
-Tiu povo, demandite pri sia naturo, deklaris, ke ĝi apartenas al la mondo de la spiritaj estuloj, forlasintaj la homan korpan envolva¼on. Tiel estis konigita la doktrino pri la Spiritoj.
+Tiu povo, demandite pri sia naturo, deklaris, ke ĝi apartenas al la mondo de la spiritaj estuloj, forlasintaj la homan korpan envolvaĵon. Tiel estis konigita la doktrino pri la Spiritoj.
 
-La komunika¼oj inter la spirita kaj la korpa mondoj
+La komunikaĵoj inter la spirita kaj la korpa mondoj
 
-troviĝas en la naturo mem kaj tute ne estas supernatura¼oj; tial iliajn postesignojn ni trovas ĝe ĝiuj popoloj kaj en ĝiuj tempoj; hodiaŭ ili estas ĝeneralaj kaj evidentaj al ni ĝiuj.
+troviĝas en la naturo mem kaj tute ne estas supernaturaĵoj; tial iliajn postesignojn ni trovas ĝe ĝiuj popoloj kaj en ĝiuj tempoj; hodiaŭ ili estas ĝeneralaj kaj evidentaj al ni ĝiuj.
 
 La Spiritoj sciigas, ke estas alveninta la tempo difinita de la Providenco por universala manifestado kaj ke, kiel adjutantoj de Dio kaj plenumantoj de Lia volo, ili havas la mision instrui la homojn kaj klarvidigi ties konsciencojn; tiel malfermiĝas nova epoko por la rebonigo de la homaro.
 
-Æi tiu libro estas la kolekto de iliaj instruoj; ĝi estas skribita laŭ la ordono kaj diktado de la Superaj Spiritoj, por ke estu starigitaj la bazoj de racia filozofio, libera de la antaŭjuĝoj de ia sistemeco; ĝi enhavas nenion alian ol la esprimon de ilia penso kaj nenion ne submetitan al ilia ekzameno. Nur la metoda ordigo de la aferoj, la rimarkigoj kaj la formo de kelkaj partoj de la redakta¼o reprezentas la laboron de tiu, kiu ricevis la mision publikigi ĝi tiun libron.
+Æi tiu libro estas la kolekto de iliaj instruoj; ĝi estas skribita laŭ la ordono kaj diktado de la Superaj Spiritoj, por ke estu starigitaj la bazoj de racia filozofio, libera de la antaŭjuĝoj de ia sistemeco; ĝi enhavas nenion alian ol la esprimon de ilia penso kaj nenion ne submetitan al ilia ekzameno. Nur la metoda ordigo de la aferoj, la rimarkigoj kaj la formo de kelkaj partoj de la redaktaĵo reprezentas la laboron de tiu, kiu ricevis la mision publikigi ĝi tiun libron.
 
 El la Spiritoj, kunhelpintaj por la farado de ĝi tiu verko, pluraj vivis dum diversaj tempoj sur la Tero, kie ili predik-adis kaj praktikadis virton kaj saĝon; aliaj, laŭ sia nomo, apartenis al neniu persono, kies memoron la historio konservis; sed ilian superecon atestas la pureco de ilia doktrino kaj ilia identeco kun tiuj, kiuj havis alte estimatajn nomojn.
 
@@ -1095,7 +1095,7 @@ Jen la vortoj per kiuj ili donis, skribe kaj pere de
 
 pluraj mediumoj, la mision skribi ĝi tiun libron:
 
-“Okupiĝu, kun zorgo kaj persistemo, pri la laboro, kiun vi entreprenis kun nia helpo, ĝar tiu laboro estas nia. En ĝin ni metis la fundamentojn de la nova konstrua¼o, kiu nun ekstaras kaj kiu iam kolektos ĝiujn homojn en unu saman senton de amo kaj karitato; sed, antaŭ ol diskonigi ĝin, ni ĝin kune revizios, por ekzameni ĝiujn ĝiajn detalojn.
+“Okupiĝu, kun zorgo kaj persistemo, pri la laboro, kiun vi entreprenis kun nia helpo, ĝar tiu laboro estas nia. En ĝin ni metis la fundamentojn de la nova konstruaĵo, kiu nun ekstaras kaj kiu iam kolektos ĝiujn homojn en unu saman senton de amo kaj karitato; sed, antaŭ ol diskonigi ĝin, ni ĝin kune revizios, por ekzameni ĝiujn ĝiajn detalojn.
 
 “Ni estos kun vi ĝiam, kiam vi petos, por helpi vin en via laboro, ĝar ĝi tiu misio estas nur parto de tiu, konfidita al vi kaj jam al vi sciigita de unu el ni.
 
@@ -1111,13 +1111,13 @@ pluraj mediumoj, la mision skribi ĝi tiun libron:
 ANTAÝPAROLO
 
 
-podas por dissemi dubon, pro malico aŭ neklereco; sed iradu ĝiam, kredu je Dio kaj paþu plu fidplene: ni staros apud vi, por vin subteni; kaj alproksimiĝas la tempo, kiam la vero ĝie elþprucos.
+podas por dissemi dubon, pro malico aŭ neklereco; sed iradu ĝiam, kredu je Dio kaj paŝu plu fidplene: ni staros apud vi, por vin subteni; kaj alproksimiĝas la tempo, kiam la vero ĝie elŝprucos.
 
-“La vantemo de iuj homoj, kiuj flatas al si ĝion scii kaj volas ĝion klarigi laŭ sia maniero, naskos neakordajn opiniojn; sed tiuj, kiuj havos en la okuloj la grandan principon de Jesuo, kuniĝos en la sama sento de amo al bono kaj interplektiĝos per frata ligilo, kiu ampleksos la tutan mondon: ili flanke lasos la bagatelajn diskutojn pri vortoj, por okupi sin pri esencaj aferoj; kaj la fundo de l' doktrino estos ĝiam la sama por ĝiuj, kiuj ricevos komunika¼ojn de la Superaj Spiritoj.
+“La vantemo de iuj homoj, kiuj flatas al si ĝion scii kaj volas ĝion klarigi laŭ sia maniero, naskos neakordajn opiniojn; sed tiuj, kiuj havos en la okuloj la grandan principon de Jesuo, kuniĝos en la sama sento de amo al bono kaj interplektiĝos per frata ligilo, kiu ampleksos la tutan mondon: ili flanke lasos la bagatelajn diskutojn pri vortoj, por okupi sin pri esencaj aferoj; kaj la fundo de l' doktrino estos ĝiam la sama por ĝiuj, kiuj ricevos komunikaĵojn de la Superaj Spiritoj.
 
-“Nur kun persistemo vi sukcesos rikolti la frukton de viaj laboroj. La plezuro, kiun vi ĝuos vidante, ke la doktrino disetendiĝas kaj estas bone komprenata, estos al vi rekompenco, kies valoron vi konos eble pli ĝuste en la estonteco ol nun. Ne ĝagrenu vin do la dornoj kaj þtonoj, kiujn la nekredemaj kaj la malbonaj dis¼etos sur vian vojon; konservu vian fidon: kun fido vi venos al la celo, kaj vi ĝiam indos helpon.
+“Nur kun persistemo vi sukcesos rikolti la frukton de viaj laboroj. La plezuro, kiun vi ĝuos vidante, ke la doktrino disetendiĝas kaj estas bone komprenata, estos al vi rekompenco, kies valoron vi konos eble pli ĝuste en la estonteco ol nun. Ne ĝagrenu vin do la dornoj kaj ŝtonoj, kiujn la nekredemaj kaj la malbonaj disĵetos sur vian vojon; konservu vian fidon: kun fido vi venos al la celo, kaj vi ĝiam indos helpon.
 
-“Memoru, ke la bonaj Spiritoj helpas nur tiujn, kiuj servas Dion kun humileco kaj sinforgesemo, kaj forlasas iun ajn, kiu penas trovi, sur la vojo al la ĝielo, ian altigilon por teraj aferoj; tiuj Spiritoj foriras de apud la fiera kaj la ambicia. Fiero kaj ambicio estos ĝiam baro inter la homo kaj Dio; ili estas vualo, kaþanta la ĝielajn radiojn, kaj Dio ne povas, per blindulo, igi kompreni lumon.”
+“Memoru, ke la bonaj Spiritoj helpas nur tiujn, kiuj servas Dion kun humileco kaj sinforgesemo, kaj forlasas iun ajn, kiu penas trovi, sur la vojo al la ĝielo, ian altigilon por teraj aferoj; tiuj Spiritoj foriras de apud la fiera kaj la ambicia. Fiero kaj ambicio estos ĝiam baro inter la homo kaj Dio; ili estas vualo, kaŝanta la ĝielajn radiojn, kaj Dio ne povas, per blindulo, igi kompreni lumon.”
 
 *Skta Johano, la Evangeliisto, Skta Aŭgusteno, Skta* *Vincento de Paŭlo, Skta Ludoviko, La Spirito de Vero,* *Sokrato, Platono, Fénelon, Franklin, Swedenborg k.a. *
 
@@ -1139,7 +1139,7 @@ UNUA PARTO
 
 “Dio estas la superega intelekto, primara kaŭzo de
 
-ĝiuj esta¼oj.” (*)
+ĝiuj estaĵoj.” (*)
 
 *2. Kion oni komprenu kiel senfinon? *
 
@@ -1161,7 +1161,7 @@ homoj, nesufiĝa por difini aferojn superajn ol ilia
 
 intelekto.”
 
-Dio estas senfina laŭ Sia perfekteco, sed senfino estas abstrakta¼o; diri, ke Dio estas *la senfino*, estas preni la atri-buton por la kaŭzo mem kaj difini ion nekonatan per io ankoraŭ malpli konata.
+Dio estas senfina laŭ Sia perfekteco, sed senfino estas abstraktaĵo; diri, ke Dio estas *la senfino*, estas preni la atri-buton por la kaŭzo mem kaj difini ion nekonatan per io ankoraŭ malpli konata.
 
 **Pruvoj pri la ekzisto de Dio**
 
@@ -1171,13 +1171,13 @@ Dio estas senfina laŭ Sia perfekteco, sed senfino estas abstrakta¼o; diri, ke 
 
 estas efiko sen ia kaŭzo. Serĝu la kaŭzon de ĝio, kio ne estas homa faro, kaj via prudento respondos al vi.”
 
-Por kredi je Dio, sufiĝas ekrigardi la krea¼ojn. La universo ekzistas, kaj havas do ian kaŭzon. Dubi pri la ekzisto de Dio estus tiel same, kiel nei, ke ĝiu efiko havas ian kaŭzon, kaj aserti, ke la nenio povis ion naski.
+Por kredi je Dio, sufiĝas ekrigardi la kreaĵojn. La universo ekzistas, kaj havas do ian kaŭzon. Dubi pri la ekzisto de Dio estus tiel same, kiel nei, ke ĝiu efiko havas ian kaŭzon, kaj aserti, ke la nenio povis ion naski.
 
 *5. Kian konsekvencon ni tiru el la intuicia sento,* *kiun ĝiuj homoj portas, pri la ekzisto de Dio? *
 
 “Ke Dio ja ekzistas; ĝar, alie, kia estus la origino
 
-de tia sento, se ĝi tiu estus tute senbaza? Øi estas
+de tia sento, se ĝi tiu estus tute senbaza? Ĝi estas
 
 ankoraŭ konsekvenco de la principo, ke ne ekzistas efiko sen ia kaŭzo.”
 
@@ -1192,21 +1192,21 @@ DIO
 
 *7. Æu povus esti trovita la primara kaŭzo de la*
 
-*kreado de la a¼oj ĝe la intimaj proprecoj de la materio? *
+*kreado de la aĵoj ĝe la intimaj proprecoj de la materio? *
 
 “Kia estus do la kaŭzo de tiuj proprecoj? Necesas
 
 ĝiam ia primara kaŭzo.”
 
-Atribui la komencan formadon de la a¼oj al la intimaj proprecoj de la materio estus preni la efikon por la kaŭzo, ĝar tiuj proprecoj estas ankaŭ efiko, kiu nepre devas havi ian kaŭzon.
+Atribui la komencan formadon de la aĵoj al la intimaj proprecoj de la materio estus preni la efikon por la kaŭzo, ĝar tiuj proprecoj estas ankaŭ efiko, kiu nepre devas havi ian kaŭzon.
 
 *8. Kion ni pensu pri la opinio, kiu atribuas la unuan* *formadon al ia okaza kombino de la materio, alivorte,* *al la hazardo? *
 
-“Alia absurdo! Kia saĝa homo povas rigardi hazardon kiel intelektan esta¼on? Krom tio, kio estas
+“Alia absurdo! Kia saĝa homo povas rigardi hazardon kiel intelektan estaĵon? Krom tio, kio estas
 
 hazardo? Nenio.”
 
-La harmonio, kontrolanta la mekanismon de la universo, evidentigas antaŭdifinitajn kombinojn kaj celojn, kaj ĝuste pro tio ĝi montras la ekziston de iu intelekta potenco. Atribui la komencan formadon al hazardo estus sensenca¼o, ĝar hazardo estas blinda kaj ne povas naski la efikojn de intelekto.
+La harmonio, kontrolanta la mekanismon de la universo, evidentigas antaŭdifinitajn kombinojn kaj celojn, kaj ĝuste pro tio ĝi montras la ekziston de iu intelekta potenco. Atribui la komencan formadon al hazardo estus sensencaĵo, ĝar hazardo estas blinda kaj ne povas naski la efikojn de intelekto.
 
 Intelekta hazardo jam ne estus hazardo.
 
@@ -1220,12 +1220,12 @@ arbon ekkonas”. Nu! Rigardu la frukton kaj serĝu ties arbon. Nekredemo naski�
 
 homo akceptas nenion super si, kaj pro tio li sin nomas forta spirito. Kompatinda estulo, kiun ekblovo de Dio povas neniigi!”
 
-La povo de iu intelekto estas juĝata laŭ ties faroj; ĝar neniu homo povas ja krei tion, kion la Naturo kreas, tial la primara kaŭzo de la kreita¼aro povas esti nenio alia, ol ia intelekto supera ol la homaro.
+La povo de iu intelekto estas juĝata laŭ ties faroj; ĝar neniu homo povas ja krei tion, kion la Naturo kreas, tial la primara kaŭzo de la kreitaĵaro povas esti nenio alia, ol ia intelekto supera ol la homaro.
 
-Kiaj ajn estas la mirinda¼oj, farataj de la homa intelekto, tiu ĝi havas, siavice, ian kaŭzon; kaj ju pli grandaj
+Kiaj ajn estas la mirindaĵoj, farataj de la homa intelekto, tiu ĝi havas, siavice, ian kaŭzon; kaj ju pli grandaj
 
 
-la faroj de tiu intelekto, des pli granda devas esti la primara kaŭzo. Øuste tiu superega intelekto estas la primara kaŭzo de ĝiuj a¼oj, kia ajn estas la nomo, kiun la homo donas al ĝi.
+la faroj de tiu intelekto, des pli granda devas esti la primara kaŭzo. Ĝuste tiu superega intelekto estas la primara kaŭzo de ĝiuj aĵoj, kia ajn estas la nomo, kiun la homo donas al ĝi.
 
 
 ## **Atributoj de Dio**
@@ -1244,34 +1244,34 @@ la faroj de tiu intelekto, des pli granda devas esti la primara kaŭzo. Øuste t
 
 La malgrandeco de la homaj kapabloj ne ebligas al la
 
-homo kompreni la intiman naturon de Dio. Dum la infaneco de la homaro, la homo ofte ne distingas la Kreinton je la kreito kaj rigardas Lin kiel estulon kun samaj neperfekta¼oj; sed, laŭmezure kiel elvolviĝas la morala sento, la homa penso pli bone penetras la fundon de la ekzista¼oj, kaj la homo formas al si pri Dio ideon pli ĝustan kaj konforman al la sana prudento, kvankam ja nekompleta estas tiu ideo.
+homo kompreni la intiman naturon de Dio. Dum la infaneco de la homaro, la homo ofte ne distingas la Kreinton je la kreito kaj rigardas Lin kiel estulon kun samaj neperfektaĵoj; sed, laŭmezure kiel elvolviĝas la morala sento, la homa penso pli bone penetras la fundon de la ekzistaĵoj, kaj la homo formas al si pri Dio ideon pli ĝustan kaj konforman al la sana prudento, kvankam ja nekompleta estas tiu ideo.
 
-*12. Se ni ne povas koni la intiman naturon de Dio,* *ĝu ni kapablas almenaŭ prezenti al ni kelkajn el Liaj* *perfekta¼oj? *
+*12. Se ni ne povas koni la intiman naturon de Dio,* *ĝu ni kapablas almenaŭ prezenti al ni kelkajn el Liaj* *perfektaĵoj? *
 
 “Jes, kelkajn. Proporcie kiel li liberiĝas de la jugo de l' materio, la homo ilin pli bone komprenas, li ilin duonvidas per la penso.”
 
 *13. Kiam ni diras, ke Dio estas eterna, senfina; *
 
-*neþanĝema, nemateria, unika, ĝiopova, superege justa kaj* *bona, ĝu ni ne havas kompletan ideon pri Liaj atributoj? *
+*neŝanĝema, nemateria, unika, ĝiopova, superege justa kaj* *bona, ĝu ni ne havas kompletan ideon pri Liaj atributoj? *
 
 “El via vidpunkto, jes, ĝar vi kredas, ke vi ĝion
 
 ĝirkaŭkomprenas; sed sciu, ke multe da aferoj staras
 
-super la kompreno de l' plej inteligenta homo, kaj por tiuj via lingvo, limigita al viaj ideoj kaj sentoj, ne havas taŭgajn esprimojn. La prudento diras al vi, efektive, ke Dio nepre posedas tiujn perfekta¼ojn en plej alta grado, DIO
+super la kompreno de l' plej inteligenta homo, kaj por tiuj via lingvo, limigita al viaj ideoj kaj sentoj, ne havas taŭgajn esprimojn. La prudento diras al vi, efektive, ke Dio nepre posedas tiujn perfektaĵojn en plej alta grado, DIO
 
 
-ĝar, en la okazo, se mankus al Li eĝ unu sola, aŭ se tiu ne estus senlima, Li jam ne estus supera ol ĝio kaj, sekve, Li ne estus Dio. Por stari super ĝiuj ekzista¼oj, Dio ne povas submetiĝi al ia ajn sortovico, nek havi ian ajn el la neperfekta¼oj, kiujn konceptas la homa imagpovo.”
+ĝar, en la okazo, se mankus al Li eĝ unu sola, aŭ se tiu ne estus senlima, Li jam ne estus supera ol ĝio kaj, sekve, Li ne estus Dio. Por stari super ĝiuj ekzistaĵoj, Dio ne povas submetiĝi al ia ajn sortovico, nek havi ian ajn el la neperfektaĵoj, kiujn konceptas la homa imagpovo.”
 
-Dio estas *eterna*; se Li estus iam komenciĝinta, Li do estus elveninta el la nenio, aŭ estus kreita de iu antaŭa estulo. Tiel, ni iom post iom paþas al la senlimo kaj al la eterno.
+Dio estas *eterna*; se Li estus iam komenciĝinta, Li do estus elveninta el la nenio, aŭ estus kreita de iu antaŭa estulo. Tiel, ni iom post iom paŝas al la senlimo kaj al la eterno.
 
-Li estas *neþanĝema*; se Li povus ricevi aliiĝojn, la leĝoj de la universo havus neniom da fikseco.
+Li estas *neŝanĝema*; se Li povus ricevi aliiĝojn, la leĝoj de la universo havus neniom da fikseco.
 
-Li estas *nemateria*; tio estas, lia naturo diferencas de ĝio, kion ni nomas materio; alie Li ne estus neþanĝema, ĝar Li devus sperti la aliiĝojn de la materio.
+Li estas *nemateria*; tio estas, lia naturo diferencas de ĝio, kion ni nomas materio; alie Li ne estus neŝanĝema, ĝar Li devus sperti la aliiĝojn de la materio.
 
 Li estas *unika*; se ekzistus pli ol unu Dio, estus do pli ol unu penso kaj pluraj potencoj en la aranĝo de l' universo.
 
-Li estas *ĝiopova*; ĝar Li estas unika. Se Li ne havus la superegan potencon, ekzistus iu alia pli aŭ tiel pova kiel Li; Li ne estus farinta ĝiujn a¼ojn, kaj tiuj, kiujn Li ne estus farinta, estus verko de alia dio.
+Li estas *ĝiopova*; ĝar Li estas unika. Se Li ne havus la superegan potencon, ekzistus iu alia pli aŭ tiel pova kiel Li; Li ne estus farinta ĝiujn aĵojn, kaj tiuj, kiujn Li ne estus farinta, estus verko de alia dio.
 
 Li estas *superege justa kaj bona*. La providenca saĝeco de la diaj leĝoj elmontriĝas ĝe la plej malgrandaj aferoj, kiel ĝe la plej grandaj; kaj tiu saĝeco ne lasas, ke ni dubu pri la justeco kaj boneco de Dio.
 
@@ -1287,15 +1287,15 @@ ne kaŭzo; Li ne povas esti samtempe ambaŭ.
 “Dio ekzistas, vi tion ne povas pridubi, kaj tio estas esenca afero; kredu min, ne iru pluen; ne enprofundiĝu en labirinton, el kiu vi ne povus eltiriĝi; tio ne farus vin pli bonaj, sed eble iom pli fieraj, ĝar vi pensus ion scii, dum, en efektiveco, vi scius nenion. Flanke lasu do ĝiujn tiajn sistemojn; multe da aliaj aferoj vin pli rekte
 
 
-koncernas, komencante de vi mem; studu viajn proprajn neperfekta¼ojn, por ilin forskui de vi; tio estus al vi pli utila, ol deziri esplori tion, kio estas mem nepenetrebla.”
+koncernas, komencante de vi mem; studu viajn proprajn neperfektaĵojn, por ilin forskui de vi; tio estus al vi pli utila, ol deziri esplori tion, kio estas mem nepenetrebla.”
 
-*15. Kion pensi pri la opinio, laŭ kiu ĝiuj korpoj en* *la Naturo, ĝiuj esta¼oj, ĝiuj globoj de la universo, estas* *partoj de Dio kaj konsistigas, kune, Dion mem; alivorte,* *kion pensi pri la panteisma doktrino? *
+*15. Kion pensi pri la opinio, laŭ kiu ĝiuj korpoj en* *la Naturo, ĝiuj estaĵoj, ĝiuj globoj de la universo, estas* *partoj de Dio kaj konsistigas, kune, Dion mem; alivorte,* *kion pensi pri la panteisma doktrino? *
 
 “Ne povante fariĝi Dio, la homo volas almenaŭ esti
 
 parto de Dio.”
 
-*16. Tiuj, kiuj praktikas tiun doktrinon, pretendas* *trovi en ĝi la demonstracion pri kelkaj el la atributoj de* *Dio. Æar la mondo estas senlima, Dio estas, ĝuste pro tio,* *senlima; ĝar la perfekta malplena¼o aŭ nenio ekzistas* *en neniu loko, Dio estas ĝie; ĝar Li estas ĝie, tial Li* *havigas al ĝiuj naturaj fenomenoj inteligentan kaŭzon* *pro tio, ke ĝio estas neforigeble konsista parto de Dio. *
+*16. Tiuj, kiuj praktikas tiun doktrinon, pretendas* *trovi en ĝi la demonstracion pri kelkaj el la atributoj de* *Dio. Æar la mondo estas senlima, Dio estas, ĝuste pro tio,* *senlima; ĝar la perfekta malplenaĵo aŭ nenio ekzistas* *en neniu loko, Dio estas ĝie; ĝar Li estas ĝie, tial Li* *havigas al ĝiuj naturaj fenomenoj inteligentan kaŭzon* *pro tio, ke ĝio estas neforigeble konsista parto de Dio. *
 
 *Kion ni povas prezenti kontraŭ tiu rezonado? *
 
@@ -1305,23 +1305,23 @@ malfacile konstati la absurdecon de tiu rezonado.”
 
 Tiu doktrino faras el Dio materian estulon, kiu, kvankam Li havas superegan intelekton, estus, en grandaj mezuroj, tio, kio ni estas en malgrandaj.
 
-Nu, se estus tiel, kaj ĝar la materio senĝese aliformiĝas, Dio estus neniel starema; Li povus sperti ĝiajn sortoþanĝojn kaj eĝ havi ĝiajn homajn bezonojn; mankus al Li la neþanĝemo, unu el la esencaj atributoj de la Dia Potenco. La proprecoj de la materio ne povas harmonii kun la ideo pri Dio, sen malaltigo de Dio en nia penso, kaj ĝiaj subtila¼oj de sofismo ne sukcesos solvi la problemon pri Lia intima naturo.
+Nu, se estus tiel, kaj ĝar la materio senĝese aliformiĝas, Dio estus neniel starema; Li povus sperti ĝiajn sortoŝanĝojn kaj eĝ havi ĝiajn homajn bezonojn; mankus al Li la neŝanĝemo, unu el la esencaj atributoj de la Dia Potenco. La proprecoj de la materio ne povas harmonii kun la ideo pri Dio, sen malaltigo de Dio en nia penso, kaj ĝiaj subtilaĵoj de sofismo ne sukcesos solvi la problemon pri Lia intima naturo.
 
-Ni ne scias ĝion, kio Li estas, sed ni scias tion, kio Li ne povas ne esti. Panteismo estas tute kontraŭa al la plej esencaj kvalitoj de Dio kaj ne distingas inter kreinto kaj kreito, ĝuste tiel, kiel se oni volus, ke lerte elpensita maþino estus neforigebla parto de la mekanikisto, kiu ĝnstruis.
+Ni ne scias ĝion, kio Li estas, sed ni scias tion, kio Li ne povas ne esti. Panteismo estas tute kontraŭa al la plej esencaj kvalitoj de Dio kaj ne distingas inter kreinto kaj kreito, ĝuste tiel, kiel se oni volus, ke lerte elpensita maŝino estus neforigebla parto de la mekanikisto, kiu ĝnstruis.
 
 La inteligenteco de Dio elmontriĝas en Liaj verkoj, same kiel tiu de pentristo ĝe liaj bildoj; sed la verkoj de Dio ne estas Dio mem, same kiel bildo ne estas la pentristo, ĝnceptinta kaj farinta.
 
 ÆAPITRO II
 
-**ØENERALAJ ELEMENTOJ DE LA UNIVERSO**
+**ĜENERALAJ ELEMENTOJ DE LA UNIVERSO**
 
-*1. Konado de la principo de la ekzista¼oj. — 2. Spirito* *kaj materio. — 3. Proprecoj de la materio. —*
+*1. Konado de la principo de la ekzistaĵoj. — 2. Spirito* *kaj materio. — 3. Proprecoj de la materio. —*
 
 *4. Universa spaco. *
 
-**Konado de la principo de la ekzista¼oj**
+**Konado de la principo de la ekzistaĵoj**
 
-*17. Æu estas donite al la homo koni la principon de* *la ekzista¼oj? *
+*17. Æu estas donite al la homo koni la principon de* *la ekzistaĵoj? *
 
 “Ne; Dio ne permesas, ke ĝio estu konigita al la
 
@@ -1329,7 +1329,7 @@ homo sur la Tero.”
 
 *18. Æu la homo povos iam penetri la misteron de*
 
-*la a¼oj, kiuj estas kaþitaj antaŭ li? *
+*la aĵoj, kiuj estas kaŝitaj antaŭ li? *
 
 “La vualo iom post iom leviĝas antaŭ li, laŭ tio, kiel li puriĝas; sed, por kompreni iujn aferojn, li bezonas kapablojn, kiujn li ankoraŭ ne posedas.”
 
@@ -1337,22 +1337,22 @@ homo sur la Tero.”
 
 “La scienco estas donita al li por lia progreso sur
 
-ĝiuj kampoj; sed li ne povas transpaþi la limojn difinitajn de Dio.”
+ĝiuj kampoj; sed li ne povas transpaŝi la limojn difinitajn de Dio.”
 
 Ju pli profunde estas al la homo permesite eniĝi en
 
 tiujn misterojn, des pli granda devas esti lia admiro je la potenco kaj saĝeco de la Kreinto; sed, ĝu pro fiero, ĝu pro malforteco, lia intelekto mem lin ofte enretigas en iluzion; li amasigas sistemojn sur sistemojn, sed ĝiu pasanta tago
 
 
-montras al li, kiom da eraroj li akceptis kiel vera¼ojn, kaj kiom da vera¼oj li forpuþis kiel erarojn. Jen aliaj elreviĝoj por lia malhumileco.
+montras al li, kiom da eraroj li akceptis kiel veraĵojn, kaj kiom da veraĵoj li forpuŝis kiel erarojn. Jen aliaj elreviĝoj por lia malhumileco.
 
-*20. Æu, krom la sciencaj esploroj, estas permesite* *al la homo ankaŭ ricevi pli altrangajn komunika¼ojn pri* *tio, kion liaj sentumoj ne kapablas atesti? *
+*20. Æu, krom la sciencaj esploroj, estas permesite* *al la homo ankaŭ ricevi pli altrangajn komunikaĵojn pri* *tio, kion liaj sentumoj ne kapablas atesti? *
 
 “Jes; kiam Dio konsideras tion utila, Li povas
 
 malkovri al la homo tion, kion la scienco ne konigas.”
 
-Øuste per tiaj komunika¼oj la homo ricevas, inter difinitaj limoj, la ekkonon de sia pasinteco kaj de sia estonta destino.
+Ĝuste per tiaj komunikaĵoj la homo ricevas, inter difinitaj limoj, la ekkonon de sia pasinteco kaj de sia estonta destino.
 
 
 ## **Spirito kaj materio**
@@ -1377,7 +1377,7 @@ scio; sed la materio ekzistas ankaŭ en statoj nekonataj de vi; ĝi povas, ekzem
 
 El ĝi tiu vidpunkto, oni povas diri, ke la materio estas la elemento, la perilo, per kiu kaj sur kiun la spirito agas.
 
-ØENERALAJ ELEMENTOJ DE LA UNIVERSO
+ĜENERALAJ ELEMENTOJ DE LA UNIVERSO
 
 
 *23. Kio estas spirito? *
@@ -1396,7 +1396,7 @@ El ĝi tiu vidpunkto, oni povas diri, ke la materio estas la elemento, la perilo
 
 ambaŭ konfuziĝas en komuna principo, kaj tial ambaŭ
 
-estas por vi kvazaŭ unu sola a¼o.”
+estas por vi kvazaŭ unu sola aĵo.”
 
 *25. Æu la spirito estas sendependa de la materio,* *aŭ ĝu li estas nura propreco de la materio, same kiel* *koloroj rilate al la lumo kaj sono al la aero? *
 
@@ -1408,7 +1408,7 @@ spirito devas kuniĝi kun la materio, por ke ĝi tiu ekhavu intelekton.”
 
 “Por via kompreno, ĝi estas necesa, ĝar vi ne havas
 
-tian fiziologian organiza¼on, ke vi perceptus spiriton sen materio; viaj sentumoj ne estas faritaj por tio.”
+tian fiziologian organizaĵon, ke vi perceptus spiriton sen materio; viaj sentumoj ne estas faritaj por tio.”
 
 *26. Æu oni povas koncepti spiriton sen materio, kaj* *materion sen spirito? *
 
@@ -1418,20 +1418,20 @@ tian fiziologian organiza¼on, ke vi perceptus spiriton sen materio; viaj sentum
 
 *universo, nome: materio kaj spirito? *
 
-“Jes, kaj super ĝio Dio, la Kreinto, la Patro de ĝiuj esta¼oj. Tiuj tri elementoj estas la principo de ĝio, kio estas: ili formas la universan trion. Sed, al la materia elemento estas necese aldoni la universan fluida¼on, kiu estas la perilo inter la spirito kaj la ĝustasenca materio, ĝar tiu ĝi estas tro maldelikata, por ke la spirito efiku sur ĝin. Kvankam, ĝis ioma grado, oni povas enklasigi la universan fluida¼on en la materian elementon, tiu fluida¼o
+“Jes, kaj super ĝio Dio, la Kreinto, la Patro de ĝiuj estaĵoj. Tiuj tri elementoj estas la principo de ĝio, kio estas: ili formas la universan trion. Sed, al la materia elemento estas necese aldoni la universan fluidaĵon, kiu estas la perilo inter la spirito kaj la ĝustasenca materio, ĝar tiu ĝi estas tro maldelikata, por ke la spirito efiku sur ĝin. Kvankam, ĝis ioma grado, oni povas enklasigi la universan fluidaĵon en la materian elementon, tiu fluidaĵo
 
 
-tamen distingiĝas per apartaj proprecoj; se ĝi estus ja materio, ne estus motivo por tio, ke ankaŭ la spirito ne estus materio. Øi staras inter spirito kaj materio; per siaj nenombreblaj kombinoj kun la materio, kaj, sub la ago de la spirito, ĝi kapablas naski la senfinan plurecon de la ekzista¼oj, de kiuj vi konas nur malgrandan parton.
+tamen distingiĝas per apartaj proprecoj; se ĝi estus ja materio, ne estus motivo por tio, ke ankaŭ la spirito ne estus materio. Ĝi staras inter spirito kaj materio; per siaj nenombreblaj kombinoj kun la materio, kaj, sub la ago de la spirito, ĝi kapablas naski la senfinan plurecon de la ekzistaĵoj, de kiuj vi konas nur malgrandan parton.
 
-Kiel elemento, servanta al la spirito, la universa, primitiva aŭ elementa fluida¼o estas la principo, sen kiu la materio ne nur troviĝus en konstanta disdividado, sed ankaŭ
+Kiel elemento, servanta al la spirito, la universa, primitiva aŭ elementa fluidaĵo estas la principo, sen kiu la materio ne nur troviĝus en konstanta disdividado, sed ankaŭ
 
 neniam havus la proprecojn, kiujn la pezoforto donas al la korpoj.”
 
-*— Æu tiu fluida¼o estus tiu, kiun ni nomas elektro? *
+*— Æu tiu fluidaĵo estus tiu, kiun ni nomas elektro? *
 
 “Ni diris, ke ĝi povas sperti sennombrajn kombinojn;
 
-tio, kion vi nomas elektra fluida¼o, magneta fluida¼o, estas modifitaj formoj de la universa fluida¼o, kiu,
+tio, kion vi nomas elektra fluidaĵo, magneta fluidaĵo, estas modifitaj formoj de la universa fluidaĵo, kiu,
 
 ĝustadire, estas nenio alia ol materio pli perfekta, pli subtila, kaj kiu povas esti konsiderata sendependa.”
 
@@ -1439,22 +1439,22 @@ tio, kion vi nomas elektra fluida¼o, magneta fluida¼o, estas modifitaj formoj 
 
 “Vortoj al ni nemulte gravas: la vortaro de via lingvo koncernas vin, por ke vi interkompreniĝu. Viaj diskutoj ekestas preskaŭ ĝiam de la malsama maniero, en kiu vi komprenas samajn vortojn, ĝar via lingvo estas tro
 
-nekompleta por esprimi aferojn, kiuj ne tuþas viajn
+nekompleta por esprimi aferojn, kiuj ne tuŝas viajn
 
 sentumojn.”
 
-Evidenta fakto superstaras ĝiujn hipotezojn: ni vidas materion, kiu ne estas intelekta, kaj intelektan principon sen-dependan de materio. La origino kaj la kunrilato de ĝi tiuj du aferoj estas de ni nekonataj. Æu ili havas aŭ ne iun komunan originon kaj punktojn de necesa kontakto; ĝu la intelekto havas propran ekziston, ĝu ĝi estas propreco aŭ nura efiko; ĝu ĝi estas, kiel opinias kelkaj homoj, elflua¼o de Dio — jen, kion ni nescias. Super ĝio ĝi, ni vidas intelekton, kiu staras super ĝiuj ceteraj, kiu ilin regas kaj kiu de ili distingiĝas per esencaj atributoj. Tiu superega intelekto
+Evidenta fakto superstaras ĝiujn hipotezojn: ni vidas materion, kiu ne estas intelekta, kaj intelektan principon sen-dependan de materio. La origino kaj la kunrilato de ĝi tiuj du aferoj estas de ni nekonataj. Æu ili havas aŭ ne iun komunan originon kaj punktojn de necesa kontakto; ĝu la intelekto havas propran ekziston, ĝu ĝi estas propreco aŭ nura efiko; ĝu ĝi estas, kiel opinias kelkaj homoj, elfluaĵo de Dio — jen, kion ni nescias. Super ĝio ĝi, ni vidas intelekton, kiu staras super ĝiuj ceteraj, kiu ilin regas kaj kiu de ili distingiĝas per esencaj atributoj. Tiu superega intelekto
 
 — jen, kion ni nomas Dio.
 
-ØENERALAJ ELEMENTOJ DE LA UNIVERSO
+ĜENERALAJ ELEMENTOJ DE LA UNIVERSO
 
 
 ## **Proprecoj de la materio**
 
 *29. Æu la pezeco estas esenca atributo de la materio? *
 
-“Jes, de la materio, kia vi ĝmprenas; sed, ne de la materio konsiderata kiel universa fluida¼o. La subtila, etereca materio, konsistiganta tiun fluida¼on, estas de vi rigardata kiel senpeza, kvankam ĝi estas ja la principo de via peza materio.”
+“Jes, de la materio, kia vi ĝmprenas; sed, ne de la materio konsiderata kiel universa fluidaĵo. La subtila, etereca materio, konsistiganta tiun fluidaĵon, estas de vi rigardata kiel senpeza, kvankam ĝi estas ja la principo de via peza materio.”
 
 Pezeco estas relativa propreco; ekster la altirosferoj de la mondoj ne ekzistas pezoj, same kiel ekzistas nek suproj, nek malsuproj.
 
@@ -1487,7 +1487,7 @@ de la organoj difinitaj por ilin percepti.”
 
 diras, ke ĝio estas en la tuto.” *(*)*
 
-*— Tiu teorio, laŭþajne, pravigas la personojn, kiuj* *akceptas en la materio nur du esencajn proprecojn: la* *forton kaj la movadon, kaj kiuj rigardas ĝiujn ceterajn* *proprecojn kiel duarangajn efikojn, variantajn laŭ la* *intenseco de la forto kaj la direkto de la movado, ĝu ne? *
+*— Tiu teorio, laŭŝajne, pravigas la personojn, kiuj* *akceptas en la materio nur du esencajn proprecojn: la* *forton kaj la movadon, kaj kiuj rigardas ĝiujn ceterajn* *proprecojn kiel duarangajn efikojn, variantajn laŭ la* *intenseco de la forto kaj la direkto de la movado, ĝu ne? *
 
 “Æi tiu opinio estas ĝusta. Estas necese aldiri: ankaŭ laŭ la kunaranĝo de la molekuloj, kiel vi vidas ekzemple en maldiafana korpo, kiu povas fariĝi travidebla, kaj kontraŭe.”
 
@@ -1495,18 +1495,18 @@ diras, ke ĝio estas en la tuto.” *(*)*
 
 “Sendube la molekuloj havas formon, sed, kiu ĝi estas, vi ne kapablas koncepti.”
 
-*— Æu tiu formo estas konstanta aŭ þanĝema? *
+*— Æu tiu formo estas konstanta aŭ ŝanĝema? *
 
 “Konstanta ĝe la primitivaj elementaj molekuloj, sed
 
-þanĝema ĝe la duarangaj, kiuj estas nuraj kolektoj de la unuaj; tio, kion vi nomas molekulo, staras ankoraŭ tro malproksime de la elementa molekulo.”
+ŝanĝema ĝe la duarangaj, kiuj estas nuraj kolektoj de la unuaj; tio, kion vi nomas molekulo, staras ankoraŭ tro malproksime de la elementa molekulo.”
 
 
 ( * ) Æi tiu principo klarigas la fenomenon, konatan de ĝiuj hipnotigistoj, nome: havigi, per la potenco de l' volo, al iu ajn substanco, ekzemple al la akvo, tre malsamajn proprecojn, iun difinitan guston, kaj eĝ la aktivajn kvalitojn de aliaj substancoj. Æar, efektive, ekzistas unu sola primitiva elemento kaj la proprecoj de l' korpoj estas nenio alia ol rezulto de la modifoj de tiu elemento, tial sekvas, ke la malplej danĝera substanco havas tian saman prin cipon, kian la plej malsaniga. Tiel, la akvo, kiu konsistas el unu volumo da oksigeno kaj du volumoj da hidrogeno, fariĝas detruema, se ĝia kvanto da oksigeno estas duobligita. Simila aliiĝo povas fariĝi per la magneta agado direktata de la volo.
 
-Oksigeno, hidrogeno, nitrogeno, karbono kaj ĝiuj korpoj, kiujn ni konsideras simplaj, estas nur modifa¼oj de unu primitiva substanco. Pro nia nuna neebleco percepti - alie ol per la penso - tiun primitivan materion, tiuj korpoj, el nia vidpunkto, estas veraj elementoj, kaj ni povas, sen ia malutilo, ilin tiaj konsideri, ĝis nova tempo.
+Oksigeno, hidrogeno, nitrogeno, karbono kaj ĝiuj korpoj, kiujn ni konsideras simplaj, estas nur modifaĵoj de unu primitiva substanco. Pro nia nuna neebleco percepti - alie ol per la penso - tiun primitivan materion, tiuj korpoj, el nia vidpunkto, estas veraj elementoj, kaj ni povas, sen ia malutilo, ilin tiaj konsideri, ĝis nova tempo.
 
-ØENERALAJ ELEMENTOJ DE LA UNIVERSO
+ĜENERALAJ ELEMENTOJ DE LA UNIVERSO
 
 
 ## **Universa spaco**
@@ -1517,18 +1517,18 @@ Oksigeno, hidrogeno, nitrogeno, karbono kaj ĝiuj korpoj, kiujn ni konsideras si
 
 Tio konfuzas vian prudenton, mi ja scias, kaj tamen tiu sama prudento diras al vi, ke alie ne povus esti. Io sama okazas kun la senfino ĝe ĝiuj aferoj; ne sur via malgranda sfero vi kapablas kompreni la senfinon.”
 
-Se ni supozus ian limon en la spaco, kiel ajn malproksima la penso ĝnceptus, la prudento dirus al ni, ke, trans tiu limo, io nepre ekzistas; kaj tiel, ĝiam kaj ĝiam ankoraŭ la supozata limo plue þoviĝas, ĝar, eĝ se ni trovus la absolutan malplena¼on, ĝi tiu estus ankoraŭ spaco.
+Se ni supozus ian limon en la spaco, kiel ajn malproksima la penso ĝnceptus, la prudento dirus al ni, ke, trans tiu limo, io nepre ekzistas; kaj tiel, ĝiam kaj ĝiam ankoraŭ la supozata limo plue ŝoviĝas, ĝar, eĝ se ni trovus la absolutan malplenaĵon, ĝi tiu estus ankoraŭ spaco.
 
 *36. Æu la absoluta vakuo ekzistas ie en la universa spaco? *
 
-“Ne, nenio estas malplena; kion vi kredas malplena¼o, tio estas okupita de materio, kiun ne atingas viaj sentumoj kaj viaj aparatoj.”
+“Ne, nenio estas malplena; kion vi kredas malplenaĵo, tio estas okupita de materio, kiun ne atingas viaj sentumoj kaj viaj aparatoj.”
 
 ÆAPITRO III
 
 
 ## **LA KREADO**
 
-*1. Formado de la mondoj. - 2. Formado de la vivantaj* *esta¼oj. – 3. Loĝatigo de la Tero. Adamo. – 4. *
+*1. Formado de la mondoj. - 2. Formado de la vivantaj* *estaĵoj. – 3. Loĝatigo de la Tero. Adamo. – 4. *
 
 *Diverseco de la homaj rasoj. – 5. Plureco de la*
 
@@ -1537,15 +1537,15 @@ Se ni supozus ian limon en la spaco, kiel ajn malproksima la penso ĝnceptus, la
 
 ## **Formado de la mondoj**
 
-La universo entenas la senfinas nombron de la mondoj, kiujn ni vidas, kaj de la mondoj, kiujn ni ne vidas, ĝiujn animitajn kaj neanimitajn esta¼ojn, ĝiujn astrojn, sin movant-ajn en la spaco, kaj ankaŭ la fluida¼ojn, kiuj ĝin plenigas.
+La universo entenas la senfinas nombron de la mondoj, kiujn ni vidas, kaj de la mondoj, kiujn ni ne vidas, ĝiujn animitajn kaj neanimitajn estaĵojn, ĝiujn astrojn, sin movant-ajn en la spaco, kaj ankaŭ la fluidaĵojn, kiuj ĝin plenigas.
 
 37 *. Æu la universo estas kreita aŭ ekzistas ekde la* *tuta eterna tempo, kiel Dio? *
 
 “Sen ia dubo ĝi ne povus ekesti mem, kaj, se ĝi
 
-ekzistus ekde la tuta eterna tempo, kiel Dio, ĝi do ne estus farita¼o de Dio.”
+ekzistus ekde la tuta eterna tempo, kiel Dio, ĝi do ne estus faritaĵo de Dio.”
 
-La prudento diras al ni, ke la universo ne faris sin mem kaj ke, ĝar ĝi ne povas esti ia hazarda¼o, ĝi devas do esti farita¼o de Dio.
+La prudento diras al ni, ke la universo ne faris sin mem kaj ke, ĝar ĝi ne povas esti ia hazardaĵo, ĝi devas do esti faritaĵo de Dio.
 
 38. *Kiel Dio kreis la universon? *
 
@@ -1568,7 +1568,7 @@ mi volas diri, tiun influon, kiun oni vulgare atribuas al ili; ĝar ĝiuj ĝiela
 
 *ĝu la materio, ĝnsistiganta, povas denome dissplitiĝi* *en la spaco? *
 
-“Jes. Dio renovigas la mondojn, same kiel Li renovigas la vivajn esta¼ojn.”
+“Jes. Dio renovigas la mondojn, same kiel Li renovigas la vivajn estaĵojn.”
 
 *42. Æu ni povas scii, kiom da tempo daŭris la*
 
@@ -1578,15 +1578,15 @@ mi volas diri, tiun influon, kiun oni vulgare atribuas al ili; ĝar ĝiuj ĝiela
 
 ja freneza estus tiu, kiu provus ekkoni la nombron da jarcentoj, kiun daŭris tiu formado.”
 
-**Formado de la vivantaj esta¼oj**
+**Formado de la vivantaj estaĵoj**
 
 *43. Kiam la Tero komencis esti loĝata? *
 
 “En la komenco ĝio estas ¶aoso; la elementoj estis
 
-interkonfuzitaj. Iom post iom, ĝiu a¼o eksidis sur sia loko kaj, tiam, aperis la vivantaj esta¼oj, konformaj al la stato de la globo.”
+interkonfuzitaj. Iom post iom, ĝiu aĵo eksidis sur sia loko kaj, tiam, aperis la vivantaj estaĵoj, konformaj al la stato de la globo.”
 
-*44. El kie venis tiuj vivantaj esta¼oj sur la Teron? *
+*44. El kie venis tiuj vivantaj estaĵoj sur la Teron? *
 
 “Ili jam ekzistadis tie en ĝermformo kaj nur atendis
 
@@ -1594,7 +1594,7 @@ interkonfuzitaj. Iom post iom, ĝiu a¼o eksidis sur sia loko kaj, tiam, aperis 
 ( 8 ) Genezo, ĝap. I, par. 3, el “La Malnova Testamento”, trad. de L. L. Zamenhof. – * La Trad. *
 
 
-la momenton favoran al ilia elkoviĝo. La organaj principoj kuniĝis tuj, kiam ĝesis la forto, kiu tenis ilin disigitaj, kaj estigis la ĝermojn de ĝiuj vivantaj esta¼oj; la ĝermoj konservis sin en latenta kaj inerta stato, kiel la krizalido kaj la semoj de la vegeta¼oj, ĝis la momento favora al la elvolviĝo de ĝiu speco; tiam, la esta¼oj de ĝiu speco kuniĝis kaj multobliĝis.”
+la momenton favoran al ilia elkoviĝo. La organaj principoj kuniĝis tuj, kiam ĝesis la forto, kiu tenis ilin disigitaj, kaj estigis la ĝermojn de ĝiuj vivantaj estaĵoj; la ĝermoj konservis sin en latenta kaj inerta stato, kiel la krizalido kaj la semoj de la vegetaĵoj, ĝis la momento favora al la elvolviĝo de ĝiu speco; tiam, la estaĵoj de ĝiu speco kuniĝis kaj multobliĝis.”
 
 *45. Kie troviĝis la organaj elementoj antaŭ la*
 
@@ -1606,9 +1606,9 @@ meze inter la Spiritoj aŭ en aliaj planedoj, atendante la kreadon de la Tero, p
 
 nova globo.”
 
-La kemio montras al ni, ke la molekuloj de la neorganikaj korpoj kuniĝas por formi kristalojn kun konstanta reguleco, laŭ ĝiu speco, tuj kiam ili troviĝas en la postulataj kondiĝoj. La malplej granda aliiĝo de tiuj kondiĝoj sufiĝas por malhelpi la kuniĝon de la elementoj aŭ, almenaŭ, la regulan kunaranĝon, kiu formas la kristalon. Kial ne okazus same kun la organaj elementoj? Ni konservas dum jaroj plantosemojn, kiuj elvolviĝas nur en iu difinita temperaturo kaj en favora medio; oni vidis grajnojn de tritiko ĝermi post multaj jarcentoj. Ekzistas do en tiuj semoj ia *latenta * vivoprincipo, atendanta nur la oportunan okazon por sia elvolviĝo. Æu tio, kio ĝiutage okazadas antaŭ niaj okuloj, ne povus fariĝi ekde la origino de l’ terglobo? Æu tia formado de la vivaj esta¼oj, elirintaj el la ¶aoso per la forto mem de la Naturo, iel malpliigus la grandecon de Dio? Kontraŭe: ĝi plikonformiĝas al la ideo, kiun ni havas pri Lia potenco, kiu agas sur sennombrajn mondojn laŭ eternaj leĝoj. Tiu teorio, en vereco, ne solvas la demandon pri la origino de la elementoj de la vivo; sed Dio havas Siajn misterojn kaj difinis limojn al niaj esploroj.
+La kemio montras al ni, ke la molekuloj de la neorganikaj korpoj kuniĝas por formi kristalojn kun konstanta reguleco, laŭ ĝiu speco, tuj kiam ili troviĝas en la postulataj kondiĝoj. La malplej granda aliiĝo de tiuj kondiĝoj sufiĝas por malhelpi la kuniĝon de la elementoj aŭ, almenaŭ, la regulan kunaranĝon, kiu formas la kristalon. Kial ne okazus same kun la organaj elementoj? Ni konservas dum jaroj plantosemojn, kiuj elvolviĝas nur en iu difinita temperaturo kaj en favora medio; oni vidis grajnojn de tritiko ĝermi post multaj jarcentoj. Ekzistas do en tiuj semoj ia *latenta * vivoprincipo, atendanta nur la oportunan okazon por sia elvolviĝo. Æu tio, kio ĝiutage okazadas antaŭ niaj okuloj, ne povus fariĝi ekde la origino de l’ terglobo? Æu tia formado de la vivaj estaĵoj, elirintaj el la ¶aoso per la forto mem de la Naturo, iel malpliigus la grandecon de Dio? Kontraŭe: ĝi plikonformiĝas al la ideo, kiun ni havas pri Lia potenco, kiu agas sur sennombrajn mondojn laŭ eternaj leĝoj. Tiu teorio, en vereco, ne solvas la demandon pri la origino de la elementoj de la vivo; sed Dio havas Siajn misterojn kaj difinis limojn al niaj esploroj.
 
-*46. Æu ankoraŭ hodiaŭ spontanee naskiĝas esta¼oj? *
+*46. Æu ankoraŭ hodiaŭ spontanee naskiĝas estaĵoj? *
 
 “Jes; sed la primitiva ĝermo jam ekzistadis en
 
@@ -1619,7 +1619,7 @@ LA KREADO
 
 grandega nombro da vermoj, atendantaj, por sia elkresko, nur la putran fermentadon necesan al ilia ekzistado?
 
-Øi estas malgranda mondo, kiu dormadas kaj kiu venas
+Ĝi estas malgranda mondo, kiu dormadas kaj kiu venas
 
 en la vivon.”
 
@@ -1627,19 +1627,19 @@ en la vivon.”
 
 “Jes, kaj ĝi ekaperis ĝe sia momento; ĝuste pro tio
 
-oni diras, ke la homo estas formita el þlimo de la Tero.”
+oni diras, ke la homo estas formita el ŝlimo de la Tero.”
 
 *48. Æu ni povas scii la momenton, kiam aperis la*
 
-*homo kaj aliaj esta¼oj vivantaj sur la Tero? *
+*homo kaj aliaj estaĵoj vivantaj sur la Tero? *
 
 “Ne; ĝiuj viaj kalkuloj estas ¶imeroj.”
 
 *49. Se la ĝermo de la homa specaro troviĝis inter la* *organaj elementoj de la terglobo, kial ne ekestas hodiaŭ,* *memvole, homoj, kiel ĝe sia origino? *
 
-“La principo de la ekzista¼oj kuþas en la sekretoj
+“La principo de la ekzistaĵoj kuŝas en la sekretoj
 
-de Dio; tamen, oni povas diri, ke la homoj, tuj post sia disvastiĝo sur la Tero, ensorbis la elementojn necesajn al ilia formado, kaj transigas tiujn elementojn pluen, laŭ la leĝoj de reproduktado. Io sama okazis al la ceteraj specoj de vivantaj esta¼oj.”
+de Dio; tamen, oni povas diri, ke la homoj, tuj post sia disvastiĝo sur la Tero, ensorbis la elementojn necesajn al ilia formado, kaj transigas tiujn elementojn pluen, laŭ la leĝoj de reproduktado. Io sama okazis al la ceteraj specoj de vivantaj estaĵoj.”
 
 **Loĝatigo de la Tero. Adamo**
 
@@ -1657,7 +1657,7 @@ mil jarojn antaŭ la Kristo.”
 
 La homo, kiun la tradicio nomas Adamo, estis unu el
 
-tiuj, postvivintaj, en iu regiono, kelkajn el la grandaj kata-klismoj, kiuj, dum pluraj epokoj, skuegis la supra¼on de la terglobo; tiu homo fariĝis la trunko de unu el la rasoj nun vivantaj sur la Tero. La naturaj leĝoj kontraŭas al tio, ke la progresoj de la homaro, konstatitaj multe antaŭ la veno de la Kristo, povis fariĝi en kelkaj jarcentoj, kiel devus okazi, se la homo estus sur la tero nur de la tempo de la
+tiuj, postvivintaj, en iu regiono, kelkajn el la grandaj kata-klismoj, kiuj, dum pluraj epokoj, skuegis la supraĵon de la terglobo; tiu homo fariĝis la trunko de unu el la rasoj nun vivantaj sur la Tero. La naturaj leĝoj kontraŭas al tio, ke la progresoj de la homaro, konstatitaj multe antaŭ la veno de la Kristo, povis fariĝi en kelkaj jarcentoj, kiel devus okazi, se la homo estus sur la tero nur de la tempo de la
 
 
 tiel nomata Adamo. Kelkaj personoj, pli prave, konsideras Adamon mito aŭ alegorio, reprezentanta la unuajn aĝojn de la mondo.
@@ -1707,9 +1707,9 @@ Tamen multaj homoj taksas sin alte estimindaj kaj reve kredas ĝi tiun planedeto
 LA KREADO
 
 
-Dio loĝatigis la mondojn per vivaj esta¼oj, kiuj ĝiuj kunhelpas al la plenumado de Liaj providencaj projektoj.
+Dio loĝatigis la mondojn per vivaj estaĵoj, kiuj ĝiuj kunhelpas al la plenumado de Liaj providencaj projektoj.
 
-Kredi, ke la vivaj esta¼oj estus limigitaj tie, kie ni loĝas en la universo, estus dubi pri la Dia saĝeco, kiu nenion faras senutilan. Dio destinis tiujn mondojn al celo pli serioza ol simpla amuzo por niaj okuloj. Krom tio, nenio pravigas, ĝu pro la pozicio, la amplekso aŭ la fizika strukturo de la Tero, la supozon, ke nur la Tero havas la privilegion esti loĝata, kun escepto de miloj da similaj mondoj.
+Kredi, ke la vivaj estaĵoj estus limigitaj tie, kie ni loĝas en la universo, estus dubi pri la Dia saĝeco, kiu nenion faras senutilan. Dio destinis tiujn mondojn al celo pli serioza ol simpla amuzo por niaj okuloj. Krom tio, nenio pravigas, ĝu pro la pozicio, la amplekso aŭ la fizika strukturo de la Tero, la supozon, ke nur la Tero havas la privilegion esti loĝata, kun escepto de miloj da similaj mondoj.
 
 *56. Æu la fizika strukturo de la globoj estas la*
 
@@ -1719,9 +1719,9 @@ Kredi, ke la vivaj esta¼oj estus limigitaj tie, kie ni loĝas en la universo, e
 
 *57. Se la fizika strukturo de la mondoj ne estas*
 
-*la sama, ĝu do sekvas, ke la esta¼oj, tie vivantaj, havas* *malsamajn fiziologiajn organiza¼ojn? *
+*la sama, ĝu do sekvas, ke la estaĵoj, tie vivantaj, havas* *malsamajn fiziologiajn organizaĵojn? *
 
-“Sendube, same kiel viaj fiþoj estas faritaj por vivi en la akvo, kaj la birdoj en la aero.”
+“Sendube, same kiel viaj fiŝoj estas faritaj por vivi en la akvo, kaj la birdoj en la aero.”
 
 *58. Æu al la mondoj plej malproksimaj de la suno*
 
@@ -1729,9 +1729,9 @@ Kredi, ke la vivaj esta¼oj estus limigitaj tie, kie ni loĝas en la universo, e
 
 “Æu vi do kredas, ke ekzistas neniaj fontoj de lumo
 
-kaj varmo krom la suno? Æu neniom valoras la elektro, kiu, en iuj mondoj, ludas rolon de vi nekonatan, multe pli gravan ol sur la Tero? Cetere, ni ne diris, ke ĝiuj esta¼oj havas tian saman organismon, kiel vi, aŭ ke ili posedas organojn egalajn al la viaj.”
+kaj varmo krom la suno? Æu neniom valoras la elektro, kiu, en iuj mondoj, ludas rolon de vi nekonatan, multe pli gravan ol sur la Tero? Cetere, ni ne diris, ke ĝiuj estaĵoj havas tian saman organismon, kiel vi, aŭ ke ili posedas organojn egalajn al la viaj.”
 
-La kondiĝo de ekzistado de la esta¼oj, loĝantaj la plurajn mondojn, devas konformiĝi al la medio, kien tiuj esta¼oj estas vokataj por vivi. Se ni estus neniam vidintaj fiþojn, ni ne komprenus, kiel iu estajo povus vivi en akvo. Tio sama okazas al la ceteraj mondoj, sendube posedantaj elementojn de ni nekonatajn. Æu ni ne vidas, sur la Tero, la longajn polus-ajn noktojn, lumigatajn de la elektro de la nordaj aŭroroj?
+La kondiĝo de ekzistado de la estaĵoj, loĝantaj la plurajn mondojn, devas konformiĝi al la medio, kien tiuj estaĵoj estas vokataj por vivi. Se ni estus neniam vidintaj fiŝojn, ni ne komprenus, kiel iu estajo povus vivi en akvo. Tio sama okazas al la ceteraj mondoj, sendube posedantaj elementojn de ni nekonatajn. Æu ni ne vidas, sur la Tero, la longajn polus-ajn noktojn, lumigatajn de la elektro de la nordaj aŭroroj?
 
 Æu ne estus ja eble, ke en iuj mondoj la elektro abundas pli ol sur la Tero, kaj ke ĝi tie havas ĝeneralan agadon, kies efikojn ni ne komprenas? Tiuj mondoj povas do havi en si mem la fontojn de lumo kaj varmo, necesajn al tieaj loĝantoj.
 
@@ -1741,52 +1741,50 @@ La kondiĝo de ekzistado de la esta¼oj, loĝantaj la plurajn mondojn, devas kon
 
 ## **la mondkreado**
 
-59. La popoloj, laŭ sia instruiteco, faria la si tre mal-akordajn ideojn pri la mondkreado. La prudento, apogita sur la scienco, rekonis la neverþajnecon de kelkaj teorioj; la teorio, donata de la Spiritoj, konfirmas la opinion, jam de longe akceptitan de la plej kleraj homoj.
+59. La popoloj, laŭ sia instruiteco, faria la si tre mal-akordajn ideojn pri la mondkreado. La prudento, apogita sur la scienco, rekonis la neverŝajnecon de kelkaj teorioj; la teorio, donata de la Spiritoj, konfirmas la opinion, jam de longe akceptitan de la plej kleraj homoj.
 
-La kontraŭdiro, kiun oni povas prezenti rilate tiun teorion, estas, ke tiu teorio ne akordas kun la teksto de l’ sanktaj libroj; sed pli profunda studado portas la konkludon, ke tiu malakordo estas pli þajna ol reala kaj rezultas de la interpreto de ofte alegoria esprimo.
+La kontraŭdiro, kiun oni povas prezenti rilate tiun teorion, estas, ke tiu teorio ne akordas kun la teksto de l’ sanktaj libroj; sed pli profunda studado portas la konkludon, ke tiu malakordo estas pli ŝajna ol reala kaj rezultas de la interpreto de ofte alegoria esprimo.
 
 La demando, ĝu Adamo estis la unua homo kaj unika
 
-patro de la surtera homaro, ne estas la sola, pri kiu la religiaj kredoj devis sin modifi. La turniĝado de la Tero þajnis, iam, tiel kontraŭa al la sankta teksto, ke en tiu aserto oni trovis pretekston por ĝiaj persekutoj; tamen la Tero turniĝas spite al la anatemoj; kaj neniu hodiaŭ tion povus refuti, sen malprofito por sia prudento mem.
+patro de la surtera homaro, ne estas la sola, pri kiu la religiaj kredoj devis sin modifi. La turniĝado de la Tero ŝajnis, iam, tiel kontraŭa al la sankta teksto, ke en tiu aserto oni trovis pretekston por ĝiaj persekutoj; tamen la Tero turniĝas spite al la anatemoj; kaj neniu hodiaŭ tion povus refuti, sen malprofito por sia prudento mem.
 
 La Biblio diras ankaŭ, ke la mondo estas kreita en ses tagoj kaj ke tiu kreado datiĝas de kvar mil jaroj antaŭ la naskiĝo de la Kristo. Antaŭ tiu tempo la Tero ne ekzistis; ĝi estas tirita el la nenio; la teksto estas formala. Sed, jen, la pozitiva scienco, la nefleksebla scienco pruvas la malon.
 
-La formado de la terglobo troviĝas stampita per neelviþ-
+La formado de la terglobo troviĝas stampita per neelviŝeblaj signoj en la fosiliaj tavolaroj, kaj estas pruvite, ke la ses tagoj de la mondkreado estas ses periodoj, ĝiu el kiuj eble de centoj da jarmiloj. Tio ĝi ne estas ia sistemo, ia doktrino, ia izola opinio, sed fakto tiel reala kiel la movado de la Tero, kiun la teologio ne povas ne akcepti: evidenta pruvo pri la eraro, en kiun oni povas fali, se oni prenas laŭlitere la esprimojn de ofte figura dirmaniero. Æu ni do konkludo, ke la Biblio eraras? Ne, sed, kontraŭe, ke la homoj ĝin erare interpretis.
 
-eblaj signoj en la fosiliaj tavolaroj, kaj estas pruvite, ke la ses tagoj de la mondkreado estas ses periodoj, ĝiu el kiuj eble de centoj da jarmiloj. Tio ĝi ne estas ia sistemo, ia doktrino, ia izola opinio, sed fakto tiel reala kiel la movado de la Tero, kiun la teologio ne povas ne akcepti: evidenta pruvo pri la eraro, en kiun oni povas fali, se oni prenas laŭlitere la esprimojn de ofte figura dirmaniero. Æu ni do konkludo, ke la Biblio eraras? Ne, sed, kontraŭe, ke la homoj ĝin erare interpretis.
-
-Sondante la arkivojn de la Tero, la scienco konstatis la ordon, laŭ kiu la vivantaj esta¼oj aperis sur la supra¼o de l’ planedo; tiu ordo akordas kun la indikita en la Genezo, kun tiu diferenco, ke tiu apero, anstataŭ esti mirakle elþprucinta el la manoj de Dio en kelkaj horoj, fariĝis, ĝiam per Lia LA KREADO
+Sondante la arkivojn de la Tero, la scienco konstatis la ordon, laŭ kiu la vivantaj estaĵoj aperis sur la supraĵo de l’ planedo; tiu ordo akordas kun la indikita en la Genezo, kun tiu diferenco, ke tiu apero, anstataŭ esti mirakle elŝprucinta el la manoj de Dio en kelkaj horoj, fariĝis, ĝiam per Lia LA KREADO
 
 
 volo, laŭ la leĝo pri la naturaj fortoj, en kelke da jarmili-onoj. Æu, pro tio, Dio estas malpli granda kaj malpli pova?
 
 Æu Lia verko estas malpli bela pro tio, ke ĝi ne havas la prestiĝon de l’ subiteco? Certe, ne; oni farus pri Dio tre mi-zeran ideon, se oni ne rekonus Lian ĝiopovecon super la eternaj leĝoj, al kiuj la mondoj obeas. La scienco tute ne malaltigas la Dian verkon, sed, male, ĝi prezentas al ni tiun verkon kun aspekto pli grandioza kaj pli konforma al tio, kion ni scias pri la potenco kaj majesteco de Dio, ĝar tiu verko estas ja plenumita sen nuligo de la naturaj leĝoj.
 
-Konsentante pri ĝi tiu parto kun Moseo, la scienco starigis la homon sur la lastan lokon en la ordo de l’ kreado de la vivantaj esta¼oj; sed Moseo diris, ke la universala diluvo okazis en la jaro 1650 a.K., kaj la geologio asertas, ke tiu granda kataklismo fariĝis, antaŭ ol aperis la homo, ĝar ne estas ĝis hodiaŭ trovitaj, sur la primitivaj tavoloj, pstesignoj de homo kaj de samkategoriaj bestoj – laŭ la fizika vidpunkto; sed nenio pruvas, ke tio estas neebla; multaj eltrovoj jam naskis dubojn pri tiu scienca aserto; povos dio okazi, ke oni baldaŭ ekhavos la materialan certecon pri tiu antaŭeco de la homa raso kaj, tiam, oni konstatos, ke, pri tiu, kiel pri aliaj temoj, la biblia teksto estas figuro.
+Konsentante pri ĝi tiu parto kun Moseo, la scienco starigis la homon sur la lastan lokon en la ordo de l’ kreado de la vivantaj estaĵoj; sed Moseo diris, ke la universala diluvo okazis en la jaro 1650 a.K., kaj la geologio asertas, ke tiu granda kataklismo fariĝis, antaŭ ol aperis la homo, ĝar ne estas ĝis hodiaŭ trovitaj, sur la primitivaj tavoloj, pstesignoj de homo kaj de samkategoriaj bestoj – laŭ la fizika vidpunkto; sed nenio pruvas, ke tio estas neebla; multaj eltrovoj jam naskis dubojn pri tiu scienca aserto; povos dio okazi, ke oni baldaŭ ekhavos la materialan certecon pri tiu antaŭeco de la homa raso kaj, tiam, oni konstatos, ke, pri tiu, kiel pri aliaj temoj, la biblia teksto estas figuro.
 
-La demando kuþas en tio, scii, ĝu la geologia kataklismo estas tiu sama travivita de Noa; nu, la tempo necesa al la formado de l’ fosiliaj tavoloj ne allasas konfuzon; kaj, kiam aperos signoj pri la ekzisto de la homo antaŭ la granda katastrofo, tiam estos pruvite, aŭ ke Adamo ne estis la unua homo, aŭ ke lia kreado perdiĝas en la nokto de l’ tempo.
+La demando kuŝas en tio, scii, ĝu la geologia kataklismo estas tiu sama travivita de Noa; nu, la tempo necesa al la formado de l’ fosiliaj tavoloj ne allasas konfuzon; kaj, kiam aperos signoj pri la ekzisto de la homo antaŭ la granda katastrofo, tiam estos pruvite, aŭ ke Adamo ne estis la unua homo, aŭ ke lia kreado perdiĝas en la nokto de l’ tempo.
 
 Kontraŭ la evidenteco, konjektoj estas neeblaj; estos do necese akcepti la fakton, kiel estas akceptitaj la movado de la Tero kaj la ses periodoj de la mondkreado.
 
-La ekzisto de la homo antaŭ la geologia diluvo estas ja ankoraŭ hipoteza; sed ni vidos tuj, ke ĝi ne estas tiel hipoteza kiel ĝi þajnas. Se ni konsentus, ke la homo aperis, la unuan fojon sur la Tero, kvar mil jarojn antaŭ la Kristo, kaj ke post 1650 jaroj la tuta homa raso estis detruita, escepte de unu sola familio, rezultas do, ke la loĝatigo de la Tero datiĝas nur de la tempo de Noa, tio estas, de 2350 jaroj antaŭ nia epoko. Nu, kiam la hebreoj migris en Egipton, en la dek-oka jarcento a.K., ili trovis tiun landon jam tre loĝata
+La ekzisto de la homo antaŭ la geologia diluvo estas ja ankoraŭ hipoteza; sed ni vidos tuj, ke ĝi ne estas tiel hipoteza kiel ĝi ŝajnas. Se ni konsentus, ke la homo aperis, la unuan fojon sur la Tero, kvar mil jarojn antaŭ la Kristo, kaj ke post 1650 jaroj la tuta homa raso estis detruita, escepte de unu sola familio, rezultas do, ke la loĝatigo de la Tero datiĝas nur de la tempo de Noa, tio estas, de 2350 jaroj antaŭ nia epoko. Nu, kiam la hebreoj migris en Egipton, en la dek-oka jarcento a.K., ili trovis tiun landon jam tre loĝata
 
 
 kaj kun tre progresinta civilizacio. La historio diras, ke en tiu tempo Hindujo kaj aliaj landoj estis same prosperaj; ĝi tie ni rezonas sen konsidero pri la kronologio de iuj popoloj, datiĝanta de multe pli antaŭa epoko. Oni devus do konsenti, ke, de la dudek-kvara ĝis la dek-oka jarcento a.K. – aŭ dum la daŭro de 600 jaroj - , ne nur la idaro de unu sola homo povis loĝatigi ĝiujn tiam konatajn grandegajn region-ojn – se oni supozas, ke la ceteraj estis ankoraŭ senhomaj - , sed ankaŭ, ke, dum tiel mallonga intertempo, la homa genro supreniris de la absoluta bruteco de l’ primitiva stato ĝis la plej alta grado da intelekta elvolviĝo: tio kontraŭas ĝiujn antropologiajn leĝojn.
 
-La diverseco de la rasoj konfirmas ĝi tiun opinion. La klimato kaj la kutimoj sendube modifas la fizikan karakteron; sed oni scias, ĝis kie ĝi tiuj kaŭzoj povas influi, kaj la fiziologia ekzameno pruvas, ke ekzistas inter iuj rasoj strukturaj diferencoj, pli profundaj, ol kiajn naskus la klimato. La kunmiksiĝo de rasoj produktas la mezajn tipojn; ĝi iom post iom forviþas, sed ne kreas la ekstremajn karakterojn; ĝi naskas nur variojn; nu, por kunmiksiĝo de rasoj, estus nepre necesaj malsamaj rasoj; sed, kiel klarigi la ekziston de tiuj rasoj, se oni donas al ili originon komunan kaj tiel proksiman en la tempo? Kiel konsenti, ke, en kelkaj jarcentoj, iuj idoj de Noa ĝis tia grado alliĝis, ke ili estigis, ekzemple, la etiopian rason? Tia metamorfozo ne estas pli akceptebla ol la hipotezo pri iu komuna origino de lupo kaj þafo, de elefanto kaj afido, de birdo kaj fiþo. Ni rediras: nenio superas la evidentecon de l’ faktoj. Æio, kontraŭe, klariĝas, se oni akceptas la ekziston de la homo antaŭ la epoko, dum kiu oni ĝenerale kredas, ke li vivis, kaj la plurecon de fontoj de la rasoj; ke Adamo, vivinta antaŭ ses mil jaroj, loĝatigis nur ankoraŭ senhoman regionon; ke la diluvo, ĝe Noa, estis parta katastrofo, kiun oni konfusas kun la geologia kataklismo; kaj fine, se oni konsideras la alegorian formon, karakterizan de la orienta stilo, trovatan en la sanktaj libroj de ĝiu popolo. Ne estas do saĝe akuzi frivole, kiel falsajn, doktrinojn, kiu povas, pli aŭ malpli frue, kiel tiom da aliaj, ankoraŭ disbati siajn kontraŭantojn. La religiaj doktrinoj, anstataŭ perei, gloriĝas irante þultro ĝe þultro kun la scienco: jen la sola rimedo, kiun ili uzu, por prezenti al la skeptikuloj neniun vundeblan flankon.
+La diverseco de la rasoj konfirmas ĝi tiun opinion. La klimato kaj la kutimoj sendube modifas la fizikan karakteron; sed oni scias, ĝis kie ĝi tiuj kaŭzoj povas influi, kaj la fiziologia ekzameno pruvas, ke ekzistas inter iuj rasoj strukturaj diferencoj, pli profundaj, ol kiajn naskus la klimato. La kunmiksiĝo de rasoj produktas la mezajn tipojn; ĝi iom post iom forviŝas, sed ne kreas la ekstremajn karakterojn; ĝi naskas nur variojn; nu, por kunmiksiĝo de rasoj, estus nepre necesaj malsamaj rasoj; sed, kiel klarigi la ekziston de tiuj rasoj, se oni donas al ili originon komunan kaj tiel proksiman en la tempo? Kiel konsenti, ke, en kelkaj jarcentoj, iuj idoj de Noa ĝis tia grado alliĝis, ke ili estigis, ekzemple, la etiopian rason? Tia metamorfozo ne estas pli akceptebla ol la hipotezo pri iu komuna origino de lupo kaj ŝafo, de elefanto kaj afido, de birdo kaj fiŝo. Ni rediras: nenio superas la evidentecon de l’ faktoj. Æio, kontraŭe, klariĝas, se oni akceptas la ekziston de la homo antaŭ la epoko, dum kiu oni ĝenerale kredas, ke li vivis, kaj la plurecon de fontoj de la rasoj; ke Adamo, vivinta antaŭ ses mil jaroj, loĝatigis nur ankoraŭ senhoman regionon; ke la diluvo, ĝe Noa, estis parta katastrofo, kiun oni konfusas kun la geologia kataklismo; kaj fine, se oni konsideras la alegorian formon, karakterizan de la orienta stilo, trovatan en la sanktaj libroj de ĝiu popolo. Ne estas do saĝe akuzi frivole, kiel falsajn, doktrinojn, kiu povas, pli aŭ malpli frue, kiel tiom da aliaj, ankoraŭ disbati siajn kontraŭantojn. La religiaj doktrinoj, anstataŭ perei, gloriĝas irante ŝultro ĝe ŝultro kun la scienco: jen la sola rimedo, kiun ili uzu, por prezenti al la skeptikuloj neniun vundeblan flankon.
 
 ÆAPITRO IV
 
 
 ## **LA VIVOPRINCIPO**
 
-*1. Organaj kaj neorganaj esta¼oj. – 2. Vivo kaj*
+*1. Organaj kaj neorganaj estaĵoj. – 2. Vivo kaj*
 
 *morto. – 3. Intelekto kaj instinkto. *
 
-**Organaj kaj neorganaj esta¼oj**
+**Organaj kaj neorganaj estaĵoj**
 
-La organaj esta¼oj estas tiuj, enhavantaj iun fonton de intima aktiveco, kiu donas al ili la vivon; ili naskiĝas, kreskas, sin reproduktas per si mem kaj mortas, estas provizitaj per specialaj organoj por la plenumado de la agoj de la vivo necesaj al ilia konservado. Tiaj estas la homoj, la bestoj kaj la vegeta¼oj. La neorganaj esta¼oj estas ĝiuj, kiuj ne posedas vivoforton nek proprajn movojn, kaj kiuj konsistas el simpla densiĝo de la materio: tiaj estas la mineraloj, inter aliaj la akvo, la aero k. c.
+La organaj estaĵoj estas tiuj, enhavantaj iun fonton de intima aktiveco, kiu donas al ili la vivon; ili naskiĝas, kreskas, sin reproduktas per si mem kaj mortas, estas provizitaj per specialaj organoj por la plenumado de la agoj de la vivo necesaj al ilia konservado. Tiaj estas la homoj, la bestoj kaj la vegetaĵoj. La neorganaj estaĵoj estas ĝiuj, kiuj ne posedas vivoforton nek proprajn movojn, kaj kiuj konsistas el simpla densiĝo de la materio: tiaj estas la mineraloj, inter aliaj la akvo, la aero k. c.
 
 *60. Æu unu sama forto kunigas la elementojn de la* *materio en la organaj kaj en la neorganaj korpoj? *
 
@@ -1807,13 +1805,13 @@ korpoj ĝi troviĝas vivigita.”
 “Ties kuniĝo kun la vivoprincipo.”
 
 
-*63. Æu la vivoprincipio kuþas en ia aparta aganto,* *aŭ ĝu ĝi estas propreco de la organa materio; unuvorte,* *ĝu ĝi estas efiko aŭ kaŭzo? *
+*63. Æu la vivoprincipio kuŝas en ia aparta aganto,* *aŭ ĝu ĝi estas propreco de la organa materio; unuvorte,* *ĝu ĝi estas efiko aŭ kaŭzo? *
 
 “Tiel efiko, kiel kaŭzo. La vivo estas efiko de la
 
 influo de iu aganto sur la materion; tiu aganto, sen
 
-la materio, ne estas vivo, same kiel la materio ne povas vivi sen tiu aganto. Æi tiu donas vivon al ĝiuj esta¼oj, kiuj ĝin ensorbas kaj asimilas.”
+la materio, ne estas vivo, same kiel la materio ne povas vivi sen tiu aganto. Æi tiu donas vivon al ĝiuj estaĵoj, kiuj ĝin ensorbas kaj asimilas.”
 
 *64. Ni jam vidis, ke spirito kaj materio estas du* *elementoj, konsistigantaj la universon; ĝu la vivoprincipo* *estas ia tria elemento? *
 
@@ -1823,28 +1821,28 @@ al la strukturo de la universo; sed ĝi siavice originas de la universa materio,
 
 cetere, ne primitivaj elementoj, ĝar ĝiuj venas el unu sama principo.”
 
-*– Þajnas do, ke la vivoforto ne estiĝas el tute alia* *primitiva aganto, sed el aparta propreco de la universa* *materio, aparta propeco, rezultanta de certaj modifoj;* *ĝu ne? *
+*– Ŝajnas do, ke la vivoforto ne estiĝas el tute alia* *primitiva aganto, sed el aparta propreco de la universa* *materio, aparta propeco, rezultanta de certaj modifoj;* *ĝu ne? *
 
-“Øi estas la sekvo de tio, kion ni diris.”
+“Ĝi estas la sekvo de tio, kion ni diris.”
 
 *65. Æu la vivoprincipio troviĝas en iu el la de ni* *konataj korpoj? *
 
-“Øia fonto esta la universa fluida¼o; ĝi estas tio,
+“Ĝia fonto esta la universa fluidaĵo; ĝi estas tio,
 
-kion vi nomas vivigita magneta aŭ elektra fluida¼o. Øi estas la perilo, la ligilo, inter spirito kaj materio.”
+kion vi nomas vivigita magneta aŭ elektra fluidaĵo. Ĝi estas la perilo, la ligilo, inter spirito kaj materio.”
 
-*66. Æu la vivoprincipio estas la sama en ĝiuj organaj* *esta¼oj? *
+*66. Æu la vivoprincipio estas la sama en ĝiuj organaj* *estaĵoj? *
 
-“Jes, sed modifita laŭ la specoj. Øi estas tio, kio donas al ili movokapablon kaj agpovon, kaj kio diferencigas ilin de la inerta materio; ĝar la movado de la materio ne estas vivo; la materio ricevas, ne komunikas, movon.”
+“Jes, sed modifita laŭ la specoj. Ĝi estas tio, kio donas al ili movokapablon kaj agpovon, kaj kio diferencigas ilin de la inerta materio; ĝar la movado de la materio ne estas vivo; la materio ricevas, ne komunikas, movon.”
 
 *67. Æu la vivoforto estas konstanta atributo de la* *vivoaganto, aŭ ĝu ĝi elvolviĝas nur per la funkciado de* *l’ organoj? *
 
 LA VIVOPRINCIPO
 
 
-“Øi elvolviĝas nur kun la korpo. Æu ni ne diris, ke
+“Ĝi elvolviĝas nur kun la korpo. Æu ni ne diris, ke
 
-tiu aganto sen la materio ne estas vivo? La kuniĝo de la du a¼oj estas necesa, por ke estu vivo.”
+tiu aganto sen la materio ne estas vivo? La kuniĝo de la du aĵoj estas necesa, por ke estu vivo.”
 
 *– Æu oni povas diri, ke la vivoforto estas en latenta* *stato, kiam la vivoaganto ne estas ligita al la korpo? *
 
@@ -1859,46 +1857,46 @@ La vivoprincipo estas la mova forto de la organaj korp-oj. Samtempe, kiam la viv
 
 *68. Kiu esta la kaŭzo de la morto de l’ organaj*
 
-*esta¼oj? *
+*estaĵoj? *
 
 “La elĝerpiĝo de la organoj.”
 
-*– Æu ni povas kompari la morton al la ĝeso de la* *movo de difektita maþino? *
+*– Æu ni povas kompari la morton al la ĝeso de la* *movo de difektita maŝino? *
 
-“Jes; se la maþino estas malbone muntita, ĝia risorto rompiĝas; se la korpo estas malsana, la vivo estingiĝas.”
+“Jes; se la maŝino estas malbone muntita, ĝia risorto rompiĝas; se la korpo estas malsana, la vivo estingiĝas.”
 
 *69. Kial iu lezo ĝe la koro, prefere ol iu difekto en* *alia organo, kaŭzas la morton? *
 
-“La koro estas vivomaþino, sed ĝi ne estas la sola
+“La koro estas vivomaŝino, sed ĝi ne estas la sola
 
 organo, kies difekto kaŭzas morton; ĝin estas nur unu el la esencaj radoj.”
 
-*70. Kio fariĝas la materio kaj la vivoprincipo de la* *organaj esta¼oj okaze de ties morto? *
+*70. Kio fariĝas la materio kaj la vivoprincipo de la* *organaj estaĵoj okaze de ties morto? *
 
 “La inerta materio malkomponiĝas kaj formas aliajn
 
 korpojn; la vivoprincipo revenas al la fluida maso.”
 
-Æe la morto de l’ organa esta¼o, la elementoj, kiuj ĝnsistigis, faras inter si novajn kombinojn por konstrui aliajn esta¼ojn; ĝi tiuj elprenas el la universa fonto la principon de
+Æe la morto de l’ organa estaĵo, la elementoj, kiuj ĝnsistigis, faras inter si novajn kombinojn por konstrui aliajn estaĵojn; ĝi tiuj elprenas el la universa fonto la principon de
 
 
 la vivo kaj de la aktiveco, kiun ili sorbas kaj asimilas, kaj kiun ili redonas al tiu fonto, kiam ili ĝesas vivi.
 
-La organoj estas kvazaŭ penetritaj per vivofluida¼o; ĝi tiu havigas al ĝiuj partoj de la organismo agokapablon, kiu, en iuj lezoj, rekunigas tiujn partojn kaj restarigas momente ĝesintajn funkciojn. Sed, kiam la elementoj, nepre necesaj al la harmonia funkciado de la organoj, estas detruitaj aŭ treege difektitaj, la vivofluida¼o ne kapablas komuniki al ili la vivomovadon, kaj la esta¼o mortas.
+La organoj estas kvazaŭ penetritaj per vivofluidaĵo; ĝi tiu havigas al ĝiuj partoj de la organismo agokapablon, kiu, en iuj lezoj, rekunigas tiujn partojn kaj restarigas momente ĝesintajn funkciojn. Sed, kiam la elementoj, nepre necesaj al la harmonia funkciado de la organoj, estas detruitaj aŭ treege difektitaj, la vivofluidaĵo ne kapablas komuniki al ili la vivomovadon, kaj la estaĵo mortas.
 
 La organoj pli aŭ malpli intense reagas unuj kontraŭ
 
-la aliaj; de la koncerto de l’ tuto rezultas ilia agado reciproka. Kiam ia ajn kaŭzo rompas tiun koncerton, iliaj funkcioj haltas, same kiel la funkciado de maþino, kies esencaj pecoj estas difektitaj. Tute same, horloĝo konsumiĝas de la uzado aŭ elartikiĝas de akcidento: ĝia mova forto jam ne kapablas ĝin plu funkciigi.
+la aliaj; de la koncerto de l’ tuto rezultas ilia agado reciproka. Kiam ia ajn kaŭzo rompas tiun koncerton, iliaj funkcioj haltas, same kiel la funkciado de maŝino, kies esencaj pecoj estas difektitaj. Tute same, horloĝo konsumiĝas de la uzado aŭ elartikiĝas de akcidento: ĝia mova forto jam ne kapablas ĝin plu funkciigi.
 
-En elektra aparato ni havas pli ekzaktan bildon de la vivo kaj de la morto. Tiu aparato gardas elektron, kiel ĝiuj korpoj el la Naturo, en latenta stato. La elektraj fenomenoj sin manifestas nur tiam, kiam la fluida¼o estas incitita de ia speciala kaŭzo; tiam, ni povus diri, ke la aparato kvazaŭ vivas. Tuj kiam ĝesas tiu kaŭzo, la fenomeno ĝesas: la aparato reprenas sian inertecon. La organaj korpoj estus do kvazaŭaj piloj aŭ elektraj aparatoj, kie la aktiveco de la fluida¼o estigas la fenomenon de la vivo: la ĝeso de tiu aktiveco alportas la morton.
+En elektra aparato ni havas pli ekzaktan bildon de la vivo kaj de la morto. Tiu aparato gardas elektron, kiel ĝiuj korpoj el la Naturo, en latenta stato. La elektraj fenomenoj sin manifestas nur tiam, kiam la fluidaĵo estas incitita de ia speciala kaŭzo; tiam, ni povus diri, ke la aparato kvazaŭ vivas. Tuj kiam ĝesas tiu kaŭzo, la fenomeno ĝesas: la aparato reprenas sian inertecon. La organaj korpoj estus do kvazaŭaj piloj aŭ elektraj aparatoj, kie la aktiveco de la fluidaĵo estigas la fenomenon de la vivo: la ĝeso de tiu aktiveco alportas la morton.
 
-La kvanto da vivofluida¼o ne estas la sama en ĝiuj organaj esta¼oj; ĝi diversas laŭ la specoj kaj ne estas konstanta, tiel en unu individuo, kiel en la individuoj de unu sama speco.
+La kvanto da vivofluidaĵo ne estas la sama en ĝiuj organaj estaĵoj; ĝi diversas laŭ la specoj kaj ne estas konstanta, tiel en unu individuo, kiel en la individuoj de unu sama speco.
 
-Kelkaj estas, por tiel diri, saturitaj de vivofluida¼o, dum aliaj apenaŭ havas sufiĝan kvanton; de tio rezultas, ke iuj havas pli aktivan, pli rezistan kaj, iamaniere, superabund-an vivon.
+Kelkaj estas, por tiel diri, saturitaj de vivofluidaĵo, dum aliaj apenaŭ havas sufiĝan kvanton; de tio rezultas, ke iuj havas pli aktivan, pli rezistan kaj, iamaniere, superabund-an vivon.
 
-La vivofluida¼o elĝerpiĝas; ĝi povas fariĝi nesufiĝa por la konservado de l’ vivo, se ĝi ne estos refreþigita per ensorbo kaj asimilado de substancoj ĝin enhavantaj.
+La vivofluidaĵo elĝerpiĝas; ĝi povas fariĝi nesufiĝa por la konservado de l’ vivo, se ĝi ne estos refreŝigita per ensorbo kaj asimilado de substancoj ĝin enhavantaj.
 
-La vivofluida¼o transiĝas de unu en alian individuon. Tiu, kiu havas pli multe, povas ĝin liveri al iu, kiu havas malpli multe, kaj, ĝe iuj okazoj, reanimi baldaŭ estingiĝontan vivon.
+La vivofluidaĵo transiĝas de unu en alian individuon. Tiu, kiu havas pli multe, povas ĝin liveri al iu, kiu havas malpli multe, kaj, ĝe iuj okazoj, reanimi baldaŭ estingiĝontan vivon.
 
 LA VIVOPRINCIPO
 
@@ -1907,29 +1905,29 @@ LA VIVOPRINCIPO
 
 *71. Æu la intelekto estas atributo de la vivoprincipo? *
 
-“Ne, ĝar la vegeta¼oj vivas, sed ne pensas: ili havas nur organan vivon. Intelekto kaj materio estas nedependaj unu de la dua, ĝar iu korpo povas vivi sen intelekto; sed la intelekto povas sin manifesti nur pere de la materiaj organoj; estas necesa la kuniĝo de la spirito, por ke la vivigita materio ricevu intelekton.”
+“Ne, ĝar la vegetaĵoj vivas, sed ne pensas: ili havas nur organan vivon. Intelekto kaj materio estas nedependaj unu de la dua, ĝar iu korpo povas vivi sen intelekto; sed la intelekto povas sin manifesti nur pere de la materiaj organoj; estas necesa la kuniĝo de la spirito, por ke la vivigita materio ricevu intelekton.”
 
-La intelekto estas speciala kapablo, propra al iuj klasoj da organaj esta¼oj; ĝi donas al ĝi tiuj, kune kun la penso, la volon agi, la konscion pri ilia ekzistado kaj individueco, kaj la rimedojn, por ke ili starigu rilatojn kun la ekstera mondo kaj prizorgu siajn bezonojn.
+La intelekto estas speciala kapablo, propra al iuj klasoj da organaj estaĵoj; ĝi donas al ĝi tiuj, kune kun la penso, la volon agi, la konscion pri ilia ekzistado kaj individueco, kaj la rimedojn, por ke ili starigu rilatojn kun la ekstera mondo kaj prizorgu siajn bezonojn.
 
-Estas do distingeblaj: 1-e, la senanimaj esta¼oj, konsistantaj sole el materio, sen vivoforto kaj intelekto, nome la mineraloj; 2-e, la vivigitaj senpensaj esta¼oj, formitaj el materio kaj dotitaj per vivoforto, sed ne per intelekto; 3-e, la animitaj pensokapablaj esta¼oj, formitaj el materio, dotitaj per vivoforto kaj, krom tio, posedantaj la intelekto-principon, kiu havigas al ili la kapablon pensi.
+Estas do distingeblaj: 1-e, la senanimaj estaĵoj, konsistantaj sole el materio, sen vivoforto kaj intelekto, nome la mineraloj; 2-e, la vivigitaj senpensaj estaĵoj, formitaj el materio kaj dotitaj per vivoforto, sed ne per intelekto; 3-e, la animitaj pensokapablaj estaĵoj, formitaj el materio, dotitaj per vivoforto kaj, krom tio, posedantaj la intelekto-principon, kiu havigas al ili la kapablon pensi.
 
 *72. Kiu estas la fonto de la intelekto? *
 
 “Ni jam diris: la universa intelekto.”
 
-*– Æu oni povus diri, ke ĝiu esta¼o ĝerpas ioman*
+*– Æu oni povus diri, ke ĝiu estaĵo ĝerpas ioman*
 
 *kvanton da intelekto el la universa fonto kaj ĝin asimilas,* *same kiel li ĝerpas kaj asimilas la principon de la materia* *vivo? *
 
 “Tio estas nura komparo, sed ne ĝusta, ĝar intelekto
 
-estas kapablo propra al ĝiu esta¼o kaj estas ĝia morala individueco. Cetere, vi jam scias, ke ekzistas aferoj, kiujn penetri ne estas donite al la homo, kaj ĝi tiu afero estas unu el ili.”
+estas kapablo propra al ĝiu estaĵo kaj estas ĝia morala individueco. Cetere, vi jam scias, ke ekzistas aferoj, kiujn penetri ne estas donite al la homo, kaj ĝi tiu afero estas unu el ili.”
 
 *73. Æu instinkto estas nedependa de intelekto? *
 
 “Ne ĝustasence nedependa, ĝar instinkto estas
 
-kvazaŭa intelekto. Instinkto estas senrezona intelekto; per ĝi la esta¼oj estas instigataj prizorgi siajn bezonojn.”
+kvazaŭa intelekto. Instinkto estas senrezona intelekto; per ĝi la estaĵoj estas instigataj prizorgi siajn bezonojn.”
 
 
 *74. Æu oni povas difini ian limon inter instinkto kaj* *intelekto, tio estas, indiki, kie finiĝas unu kaj komenciĝas* *la dua? *
@@ -1948,13 +1946,13 @@ flanken metas. La instinkto povas konduki ankaŭ al bono; ĝi estas tio, kio nin
 
 *danto? *
 
-“Øi estus tia, se ĝin ne forklinus malbona edukado,
+“Ĝi estus tia, se ĝin ne forklinus malbona edukado,
 
 fiero kaj egoismo. La instinkto ne rezonas; la prudento permesas elekton kaj havigas al la homo liberan volon.”
 
 Instinkto estas komenca intelekto, kiu diferencas de la ĝustasenca intelekto per tio, ke ĝiaj manifestiĝoj estas preskaŭ ĝiam spontaneaj, dum tiuj de intelekto rezultas de maturiĝinta decido.
 
-La manifestiĝoj de la instinkto diversas laŭ la specoj kaj bezonoj. Æe la esta¼oj, kiuj konscias kaj perceptas la eksterajn aferojn, instinkto kuniĝas kun intelekto, tio estas, al volo kaj libereco.
+La manifestiĝoj de la instinkto diversas laŭ la specoj kaj bezonoj. Æe la estaĵoj, kiuj konscias kaj perceptas la eksterajn aferojn, instinkto kuniĝas kun intelekto, tio estas, al volo kaj libereco.
 
 DUA PARTO
 
@@ -1974,24 +1972,24 @@ DUA PARTO
 
 *76. Kian difinon oni povas doni pri la Spiritoj? (1)*
 
-“Oni povas diri, ke ili estas la intelektaj estuloj de la kreita¼aro. Ili okupas la universon ekster la materia mondo.”
+“Oni povas diri, ke ili estas la intelektaj estuloj de la kreitaĵaro. Ili okupas la universon ekster la materia mondo.”
 
-*77. Æu la Spiritoj estas kreita¼oj diferencaj de Dio,* *aŭ ĝu ili estas eliĝa¼oj aŭ partoj de Dio, kaj, pro tio,* *nomataj idoj de Dio? *
+*77. Æu la Spiritoj estas kreitaĵoj diferencaj de Dio,* *aŭ ĝu ili estas eliĝaĵoj aŭ partoj de Dio, kaj, pro tio,* *nomataj idoj de Dio? *
 
-“Dio mia! Ili estas Lia verko, ĝuste tiel, kiel maþino estas fabrika¼o de la homo; tiu maþino estas produkto ( 1 ) Ni uzas tie ĝi la vorton *Spirito * por difini individue la eksterkorpajn estulojn, ne la intelektan elementon de la universo.
+“Dio mia! Ili estas Lia verko, ĝuste tiel, kiel maŝino estas fabrikaĵo de la homo; tiu maŝino estas produkto ( 1 ) Ni uzas tie ĝi la vorton *Spirito * por difini individue la eksterkorpajn estulojn, ne la intelektan elementon de la universo.
 
 
-de la homo, sed ĝi ne estas la homo mem. Vi scias, ke, kiam iu faras ion belan. kaj utilan, tiu nomas ĝin sia ido, sia krea¼o. Nu! Tio sama okazas rilate al Dio: ni estas Liaj idoj, ĝar ni estas Lia verko.”
+de la homo, sed ĝi ne estas la homo mem. Vi scias, ke, kiam iu faras ion belan. kaj utilan, tiu nomas ĝin sia ido, sia kreaĵo. Nu! Tio sama okazas rilate al Dio: ni estas Liaj idoj, ĝar ni estas Lia verko.”
 
 *78. Æu la Spiritoj havis ian komencon aŭ ekzistas,* *kiel Dio, ekde la tuta eterna tempo? *
 
-“Se la Spiritoj ne estus ricevintaj ian komencon, ili do estus egalaj al Dio; ili estas Liaj krea¼oj kaj
+“Se la Spiritoj ne estus ricevintaj ian komencon, ili do estus egalaj al Dio; ili estas Liaj kreaĵoj kaj
 
 subordigitaj al Lia valo. Dio ekzistas ekde la tuta eterno
 
 - tio estas neneigebla; sed, kiam kaj kiel Li kreis nin, tion ni tute ne scias. Vi povas diri, ke ni ne havis
 
-komencon, se, tion dirante, vi deziras esprimi, ke Dio, ĝar eterna, certe kreadis senhalte; sed, kiam kaj kiel ĝiu el ni estis farita, neniu scias: ĝuste tie kuþas la mistero.”
+komencon, se, tion dirante, vi deziras esprimi, ke Dio, ĝar eterna, certe kreadis senhalte; sed, kiam kaj kiel ĝiu el ni estis farita, neniu scias: ĝuste tie kuŝas la mistero.”
 
 *79. Æar ekzistas du ĝeneralaj elementoj en la universo, nome la intelekta kaj la materia, ĝu oni povus diri,* *ke la Spiritoj konsistas el la intelekta elemento, same* *kiel la inertaj korpoj konsistas el la materia? *
 
@@ -1999,7 +1997,7 @@ komencon, se, tion dirante, vi deziras esprimi, ke Dio, ĝar eterna, certe kread
 
 *80. Æu la kreado de la Spiritoj estas kontinua aŭ* *okazis nur ĝe la origino de la tempo? *
 
-“Øi estas kontinua, tio estas, Dio neniam ĝesis
+“Ĝi estas kontinua, tio estas, Dio neniam ĝesis
 
 kreadi.”
 
@@ -2007,7 +2005,7 @@ kreadi.”
 
 *unuj de la aliaj? *
 
-“Dio kreis ilin, kiel ĝiujn esta¼ojn, per Sia volo; sed, mi ripetas, ilia origino estas mistero.”
+“Dio kreis ilin, kiel ĝiujn estaĵojn, per Sia volo; sed, mi ripetas, ilia origino estas mistero.”
 
 *82. Æu estas ĝuste aserti, ke la Spiritoj estas*
 
@@ -2018,7 +2016,7 @@ kreadi.”
 kaj kiam oni posedas nesufiĝan lingvon? Æu iu denaska blindulo povas difini lumon? Nemateria ne estas la ĝusta vorto; senkorpa estus pli ĝusta: ĝar vi devas ja kompreni, PRI LA SPIRITOJ
 
 
-ke, estante krea¼o, la Spirito devas esti io ; ĝi estas kvintesenca materio, sed sen io analoga sur la Tero, kaj tiel etereca, ke ĝi ne tuþas viajn sentumojn.”
+ke, estante kreaĵo, la Spirito devas esti io ; ĝi estas kvintesenca materio, sed sen io analoga sur la Tero, kaj tiel etereca, ke ĝi ne tuŝas viajn sentumojn.”
 
 Ni diras, ke la Spiritoj estas nemateriaj, ĝar ilia esenco diferencas de ĝio, kion ni konas kun la nomo materio. Popolo el blinduloj havus neniajn esprimojn por priskribi lumon kaj ties efikojn. Denaska blindulo kredas, ke li havas ĝiajn perceptojn per la orelo, la odorsento, la gusto kaj la palpado; sed li ne komprenas ideojn, kiujn li ricevus per la al li mankanta sentumo. Tiel ankaŭ, pri la esenco de la trans-homaj estuloj ni estas veraj blinduloj. Ni ne kapablas difini ilin, krom per komparoj, ĝiam neperfektaj, aŭ per granda peno de nia imagpovo.
 
@@ -2043,7 +2041,7 @@ saman kiel klerulo. Ni diras, ke la ekzistado de la Spiritoj ne finiĝas, kaj nu
 
 intelektoj.”
 
-*85. Kiu nome el tiuj du mondoj: la spirita kaj la* *korpa, estas la ĝefa inter la ekzista¼oj? *
+*85. Kiu nome el tiuj du mondoj: la spirita kaj la* *korpa, estas la ĝefa inter la ekzistaĵoj? *
 
 “La spirita mondo, kiu antaŭekzistas kaj transvivas
 
@@ -2068,7 +2066,7 @@ kaj influas sur vin, sen via konscio. La Spiritoj estas unu el la potencoj de la
 
 *88. Æu la Spiritoj havas difinitan, limigitan kaj* *konstantan formon? *
 
-“En viaj okuloj, ne; en la niaj, jes; ili estas, se vi volas tiel diri, ia flamo, ia luma¼o aŭ ia etereca fajrero.”
+“En viaj okuloj, ne; en la niaj, jes; ili estas, se vi volas tiel diri, ia flamo, ia lumaĵo aŭ ia etereca fajrero.”
 
 *— Æu tia flamo aŭ fajrero havas koloron? *
 
@@ -2093,7 +2091,7 @@ PRI LA SPIRITOJ
 
 *90. Æu la Spirito, iranta de loko al loko, konscias* *pri la distanco trairata, pri la spaco traflugata; aŭ ĝu li* *sin subite transportas al la loko, kien li volas iri? *
 
-“Okazas ambaŭ aferoj; la Spirito povas ja, se li volas, koni la distancon, kiun li trairas, sed tiu distanco povas ankaŭ tute forviþiĝi; tio dependas de lia volo kaj ankaŭ de lia pli aŭ malpli rafinita naturo.”
+“Okazas ambaŭ aferoj; la Spirito povas ja, se li volas, koni la distancon, kiun li trairas, sed tiu distanco povas ankaŭ tute forviŝiĝi; tio dependas de lia volo kaj ankaŭ de lia pli aŭ malpli rafinita naturo.”
 
 *91. Æu la materio ne estas baro kontraŭ la trapaso* *de la Spiritoj? *
 
@@ -2103,7 +2101,7 @@ PRI LA SPIRITOJ
 
 “La Spirito sin ne disdividas; sed ĝiu estas centro
 
-disradianta en pluraj direktoj, kaj tial þajnas, ke li estas samtempe en pluraj lokoj. Vi vidas la sunon, kiu estas unu sola, disradii ĝirkaŭ sin kaj dis¼eti lumon tre
+disradianta en pluraj direktoj, kaj tial ŝajnas, ke li estas samtempe en pluraj lokoj. Vi vidas la sunon, kiu estas unu sola, disradii ĝirkaŭ sin kaj disĵeti lumon tre
 
 malproksimen; malgraŭ tio, ĝi ne diseriĝas.”
 
@@ -2113,7 +2111,7 @@ malproksimen; malgraŭ tio, ĝi ne diseriĝas.”
 
 Æiu Spirito estas unuo nedividebla, tamen kapablanta
 
-disetendi la penson en diversajn lokojn, sen ia disrompo. Nur laŭ tiu ĝi senco oni komprenu la kapablon de ĝieestado, atribuatan al la Spiritoj. Tiel same, fajrero ¼etas malproksimen sian lumon kaj estas videbla el ĝiuj punktoj sur la horizonto.
+disetendi la penson en diversajn lokojn, sen ia disrompo. Nur laŭ tiu ĝi senco oni komprenu la kapablon de ĝieestado, atribuatan al la Spiritoj. Tiel same, fajrero ĵetas malproksimen sian lumon kaj estas videbla el ĝiuj punktoj sur la horizonto.
 
 Tiel, ankaŭ, iu persono, sin ne delokante nek sin disdividante, povas transsendi ordonojn, signojn kaj movojn al pluraj lokoj.
 
@@ -2129,15 +2127,15 @@ Tiel, ankaŭ, iu persono, sin ne delokante nek sin disdividante, povas transsend
 
 rigardo, sed ankoraŭ tre maldelikata por la nia; sufiĝe etereca tamen, por ke la Spirito povu altiĝi en la atmosfero kaj transiri de loko al loko.”
 
-Kiel ĝermo de frukto estas ĝirkaŭita de la perispermo, tiel ankaŭ la Spirito, ĝustadirite, estas kovrita de envolva¼o, kiun, por komparo, oni povas nomi *perispirito. *
+Kiel ĝermo de frukto estas ĝirkaŭita de la perispermo, tiel ankaŭ la Spirito, ĝustadirite, estas kovrita de envolvaĵo, kiun, por komparo, oni povas nomi *perispirito. *
 
 *94. El kie la Spirito ĝerpas tiun duonmaterian*
 
-*envolva¼on? *
+*envolvaĵon? *
 
-“El la universa fluida¼o, ĝirkaŭanta ĝiun globon.
+“El la universa fluidaĵo, ĝirkaŭanta ĝiun globon.
 
-Pro tio la perispirita envolva¼o ne estas la sama en ĝiuj mondoj ; pasante de unu al alia mondo, la Spirito þanĝas sian envolva¼on, same kiel vi þanĝas vian veston.”
+Pro tio la perispirita envolvaĵo ne estas la sama en ĝiuj mondoj ; pasante de unu al alia mondo, la Spirito ŝanĝas sian envolvaĵon, same kiel vi ŝanĝas vian veston.”
 
 *— Tial, kiam Spiritoj, loĝantaj superajn mond-*
 
@@ -2147,7 +2145,7 @@ Pro tio la perispirita envolva¼o ne estas la sama en ĝiuj mondoj ; pasante de 
 
 diris.”
 
-*95. Æu la duonmateria envolva¼o de la Spirito prenas* *difinitajn formojn kaj estas perceptebla? *
+*95. Æu la duonmateria envolvaĵo de la Spirito prenas* *difinitajn formojn kaj estas perceptebla? *
 
 “Jes; formon, laŭ la plaĝo de la Spirito; li prenas
 
@@ -2173,7 +2171,7 @@ konsideras iliajn ĝeneralajn karakterojn, oni povas ilin redukti al tri ĝefaj 
 
 “Oni povas loki en la unuan ordon tiujn, alvenintajn
 
-al la perfekteco: la Spiritojn purajn; en la duan tiujn, troviĝantajn en la mezo de la þtuparo : la deziro al bono estas ilia absorba zorgo. Tiuj lastgradaj ankoraŭ troviĝas ĝe la komenco de sia suprenirado : la neperfektaj Spiritoj ; ĝi tiujn karakterizas neklereco, inklino al malbono kaj ĝiaj malnoblaj pasioj, kiuj malrapidigas ilian progreson.”
+al la perfekteco: la Spiritojn purajn; en la duan tiujn, troviĝantajn en la mezo de la ŝtuparo : la deziro al bono estas ilia absorba zorgo. Tiuj lastgradaj ankoraŭ troviĝas ĝe la komenco de sia suprenirado : la neperfektaj Spiritoj ; ĝi tiujn karakterizas neklereco, inklino al malbono kaj ĝiaj malnoblaj pasioj, kiuj malrapidigas ilian progreson.”
 
 *98. La duaordaj Spiritoj nutras nur la deziron al* *bono; ĝu ili havas ankaŭ la kapablon ĝin praktiki? *
 
@@ -2185,17 +2183,17 @@ al la perfekteco: la Spiritojn purajn; en la duan tiujn, troviĝantajn en la mez
 
 kontraŭe, plezuras per la malbono kaj ĝojas tiam, kiam ili havas okazon ĝin fari. Krom tiuj, estas ankaŭ la
 
-frivolaj aŭ gajpetolemaj Spiritoj, pli malpacigemaj ol malbonaj, pli inklinaj al þerco ol ĝustadire al malico, plezurantaj trompi kaj kaŭzi negravajn ĝagrenojn, pro kiuj ili ridas.”
+frivolaj aŭ gajpetolemaj Spiritoj, pli malpacigemaj ol malbonaj, pli inklinaj al ŝerco ol ĝustadire al malico, plezurantaj trompi kaj kaŭzi negravajn ĝagrenojn, pro kiuj ili ridas.”
 
 
 ## **Spirita hierarkio**
 
-100. *Antaŭkomencaj rimarkoj. *- La klasigo de la Spiritoj sin bazas sur la grado da progreso, ĝe kiu ili respektive troviĝas, sur la akiritaj kapabloj kaj sur la neperfekta¼oj, de kiuj ili devas sin liberigi. Æi tiu klasigo estas tamen neniel absoluta; ĝiu kategorio prezentas
+100. *Antaŭkomencaj rimarkoj. *- La klasigo de la Spiritoj sin bazas sur la grado da progreso, ĝe kiu ili respektive troviĝas, sur la akiritaj kapabloj kaj sur la neperfektaĵoj, de kiuj ili devas sin liberigi. Æi tiu klasigo estas tamen neniel absoluta; ĝiu kategorio prezentas
 
-difinitan karakteron nur tiam, kiam konsiderata rilate al la tuto; de unu al alia grado la transiro estas apenaŭ sentebla, kaj sur la limoj la nuanco elviþiĝas, same kiel okazas al la naturaj regnoj, al la ĝielarkaj koloroj, aŭ, ankoraŭ, al la fazoj de la homa vivo. Oni povas do starigi pli aŭ malpli grandan nombron da klasoj, laŭ la prismo, tra kiu oni rigardas la demandon.
+difinitan karakteron nur tiam, kiam konsiderata rilate al la tuto; de unu al alia grado la transiro estas apenaŭ sentebla, kaj sur la limoj la nuanco elviŝiĝas, same kiel okazas al la naturaj regnoj, al la ĝielarkaj koloroj, aŭ, ankoraŭ, al la fazoj de la homa vivo. Oni povas do starigi pli aŭ malpli grandan nombron da klasoj, laŭ la prismo, tra kiu oni rigardas la demandon.
 
 
-Okazas ĝi tie tio sama, kio al ĝiuj sistemoj de sciencaj klasigoj : tiuj sistemoj povas esti pli aŭ malpli kompletaj, pli aŭ malpli raciaj aŭ oportunaj por la kompreno; tamen, kiaj ajn ili estas, ili ne modifas la fundon mem de la scienco. Demandite pri ĝi tiu afero, la Spiritoj povis do neakordi pri la nombro de la kategorioj ; sed tio estas bagatela¼o. Kelkaj homoj faris el tiu þajna neakordeco armilon, ne pensante pri tio, ke la Spiritoj alligas nenian gravecon al pure konvenciaj aferoj. Por la Spiritoj penso estas ĝio: ili lasas al ni formon, elekton de vortoj, klasig-ojn, unuvorte, sistemojn.
+Okazas ĝi tie tio sama, kio al ĝiuj sistemoj de sciencaj klasigoj : tiuj sistemoj povas esti pli aŭ malpli kompletaj, pli aŭ malpli raciaj aŭ oportunaj por la kompreno; tamen, kiaj ajn ili estas, ili ne modifas la fundon mem de la scienco. Demandite pri ĝi tiu afero, la Spiritoj povis do neakordi pri la nombro de la kategorioj ; sed tio estas bagatelaĵo. Kelkaj homoj faris el tiu ŝajna neakordeco armilon, ne pensante pri tio, ke la Spiritoj alligas nenian gravecon al pure konvenciaj aferoj. Por la Spiritoj penso estas ĝio: ili lasas al ni formon, elekton de vortoj, klasig-ojn, unuvorte, sistemojn.
 
 Ni ankoraŭ faru jenan konsideron, kiun oni neniam
 
@@ -2205,7 +2203,7 @@ Nu, en la mondo de la Spiritoj, tiuj posedantaj nevastajn konojn estas, kiel la 
 
 kompetenteco kaj moralo, kiuj distingigas tiujn superajn estulojn, same kiel faras neinstruita homo rilate la
 
-civilizitajn personojn. Eĝ la Spiritoj, kapablaj tion fari, povas neakordi pri detaloj, precipe tiam, kiam disdividado estas neniel absoluta. Linneu, Jussieu, Tournefort, ĝiu havis sian apartan metodon, sed la botaniko pro tio ne sanĝiĝis, ĝar ja ili ne elpensis la vegeta¼ojn, nek ties karakterojn, sed nur observadis analogiojn kaj laŭ ĝi tiuj ili formis grupojn aŭ klasojn. Ne alimaniere ni agis; ni elpensis nek la Spiritojn, nek ties karakterojn; ni vidis kaj observis; ni juĝis ilin laŭ iliaj vortoj kaj agoj, kaj poste ni klasigis ilin laŭ iliaj similecoj, nin bazante sur la informoj donitaj de ili mem.
+civilizitajn personojn. Eĝ la Spiritoj, kapablaj tion fari, povas neakordi pri detaloj, precipe tiam, kiam disdividado estas neniel absoluta. Linneu, Jussieu, Tournefort, ĝiu havis sian apartan metodon, sed la botaniko pro tio ne sanĝiĝis, ĝar ja ili ne elpensis la vegetaĵojn, nek ties karakterojn, sed nur observadis analogiojn kaj laŭ ĝi tiuj ili formis grupojn aŭ klasojn. Ne alimaniere ni agis; ni elpensis nek la Spiritojn, nek ties karakterojn; ni vidis kaj observis; ni juĝis ilin laŭ iliaj vortoj kaj agoj, kaj poste ni klasigis ilin laŭ iliaj similecoj, nin bazante sur la informoj donitaj de ili mem.
 
 PRI LA SPIRITOJ
 
@@ -2214,15 +2212,15 @@ La Spiritoj ordinare konsentas tri ĝefajn kategoriojn aŭ tri grandajn grupojn.
 
 kategorio, fine, enkalkulas la purajn Spiritojn, tiujn, kiuj jam atingis la superegan gradon da perfekteco.
 
-Æi tiu klasigo þajnas al ni perfekte racia kaj prezentas tre difinitajn karakterojn; restis al ni nur reliefigi, per sufiĝa nombro da subkategorioj, la ĝefajn nuancojn de la tuto. Tion ni faris kun la helpo de la Spiritoj, kies bonvolaj instruoj neniam mankis al ni.
+Æi tiu klasigo ŝajnas al ni perfekte racia kaj prezentas tre difinitajn karakterojn; restis al ni nur reliefigi, per sufiĝa nombro da subkategorioj, la ĝefajn nuancojn de la tuto. Tion ni faris kun la helpo de la Spiritoj, kies bonvolaj instruoj neniam mankis al ni.
 
-Laŭ ĝi tiu klasigo estas facile difini la ordon kaj la gradon da supereco aŭ malsupereco de la Spiritoj, kun kiuj ni povas rilati, kaj, sekve, taksi la gradon da fido kaj estimo, kiujn ili indas de ni; ĝi estas kvazaŭ la þlosilo de la spiritisma scienco, ĝar, konigante al ni la intelektajn kaj moralajn malegala¼ojn de la Spiritoj, nur ĝi klarigas la anomaliojn ĝe la komunika¼oj. Ni devas tamen rimar-kigi, ke la Spiritoj ne ĝiam apartenas al tiu aŭ tiu alia klaso; ĝar iliaj progresoj fariĝas nur iom post iom -
+Laŭ ĝi tiu klasigo estas facile difini la ordon kaj la gradon da supereco aŭ malsupereco de la Spiritoj, kun kiuj ni povas rilati, kaj, sekve, taksi la gradon da fido kaj estimo, kiujn ili indas de ni; ĝi estas kvazaŭ la ŝlosilo de la spiritisma scienco, ĝar, konigante al ni la intelektajn kaj moralajn malegalaĵojn de la Spiritoj, nur ĝi klarigas la anomaliojn ĝe la komunikaĵoj. Ni devas tamen rimar-kigi, ke la Spiritoj ne ĝiam apartenas al tiu aŭ tiu alia klaso; ĝar iliaj progresoj fariĝas nur iom post iom -
 
 kaj ofte en unu direkto pli ol en alia -, tial ili povas kunigi en si la karakterojn de pluraj kategorioj, kion estas facile konstati per iliaj agoj kaj parolo.
 
 **Tria ordo – Neperfektaj Spiritoj**
 
-101. ØENERALAJ KARAKTEROJ. — Regado de la materio super la spirito; inklino al malbono; neklereco, fiero, egoismo kaj ĝiaj malnoblaj pasioj devenantaj de tiuj.
+101. ĜENERALAJ KARAKTEROJ. — Regado de la materio super la spirito; inklino al malbono; neklereco, fiero, egoismo kaj ĝiaj malnoblaj pasioj devenantaj de tiuj.
 
 Ili havas intuicion pri Dio, sed Lin ne komprenas.
 
@@ -2241,13 +2239,13 @@ Iliaj konoj pri la aferoj de la spirita mondo estas
 
 tre malvastaj, kaj la malmulto, kiun ili scias, miksiĝas kun la ideoj kaj antaŭjuĝoj de la enkorpa vivo. Ili
 
-kapablas doni al ni nur falsajn kaj nekompletajn ideojn; sed atenta observanto ofte trovas en iliaj komunika¼oj, kvankam neperfektaj, konfirmon pri la grandaj vera¼oj, instruataj de la Superaj Spiritoj.
+kapablas doni al ni nur falsajn kaj nekompletajn ideojn; sed atenta observanto ofte trovas en iliaj komunikaĵoj, kvankam neperfektaj, konfirmon pri la grandaj veraĵoj, instruataj de la Superaj Spiritoj.
 
-Ilia karaktero elmontriĝas per ilia parolo. Æiu Spirito, ellasanta en siaj komunika¼oj malbonan penson, povas
+Ilia karaktero elmontriĝas per ilia parolo. Æiu Spirito, ellasanta en siaj komunikaĵoj malbonan penson, povas
 
 esti klasigita en la trian ordon; sekve, ĝia malbona penso, inspirata al ni, venas de iu Spirito de tiu ordo.
 
-Ili vidas la feliĝon de la bonuloj, kaj tio estas por ili senĝesa turmento, ĝar ili suferas ĝiajn ĝagrenojn, kiujn envio kaj ¼aluzo povas naski.
+Ili vidas la feliĝon de la bonuloj, kaj tio estas por ili senĝesa turmento, ĝar ili suferas ĝiajn ĝagrenojn, kiujn envio kaj ĵaluzo povas naski.
 
 Ili konservas la memoron kaj percepton de la suferoj
 
@@ -2261,39 +2259,39 @@ estas inklinaj al malbono kaj el tio faras la objekton de siaj okupoj. Kiel Spir
 
 malfortaj por cedi al iliaj sugestoj, celante ties ruiniĝon; ili ĝojas malrapidigante la progreson de tiuj malfortuloj, tio estas, igante tiujn ĝi fali sub la travivataj provoj.
 
-Estas simple ekkoni la nepurajn Spiritojn per la parolo de iliaj komunika¼oj; la trivialeco kaj la maldelikateco de PRI LA SPIRITOJ
+Estas simple ekkoni la nepurajn Spiritojn per la parolo de iliaj komunikaĵoj; la trivialeco kaj la maldelikateco de PRI LA SPIRITOJ
 
 
-la esprimoj, ĝe la Spiritoj kiel ĝe la homoj, estas ĝiam signo de morala, krom ankaŭ intelekta malsupereco. Iliaj komunika¼oj elmontras la malnoblecon de iliaj inklinoj, kaj, se ili intencas nin trompi, uzante saĝan parolon, ili fine elperfidas ties originon, ĝar ili ne povas tenadi la farson longatempe.
+la esprimoj, ĝe la Spiritoj kiel ĝe la homoj, estas ĝiam signo de morala, krom ankaŭ intelekta malsupereco. Iliaj komunikaĵoj elmontras la malnoblecon de iliaj inklinoj, kaj, se ili intencas nin trompi, uzante saĝan parolon, ili fine elperfidas ties originon, ĝar ili ne povas tenadi la farson longatempe.
 
 Iuj popoloj faris el ili malicajn diojn; aliaj ilin nomas demonoj, malbonaj genioj kaj Spiritoj de malbono.
 
 La vivantaj estuloj, kiujn ili, kiam enkarniĝintaj,
 
-animas, estas inklinaj al ĝiaj malvirtoj, kiuj naskas la malþatindajn kaj malnobligajn pasiojn: voluptamon, kruelecon, friponecon, hipokritecon, avidecon, hontindan avarecon. Tiuj homoj praktikas malbonon por simpla
+animas, estas inklinaj al ĝiaj malvirtoj, kiuj naskas la malŝatindajn kaj malnobligajn pasiojn: voluptamon, kruelecon, friponecon, hipokritecon, avidecon, hontindan avarecon. Tiuj homoj praktikas malbonon por simpla
 
-plezuro, plej ofte sen ia motivo, kaj, pro malamo al bono, ili preskaŭ ĝiam elektas siajn viktimojn en la rondo de honestuloj. Ili estas malfeliĝegoj por la homaro, kia ajn ilia socia pozicio, kaj ilia supra¼a lako el civiliziteco ne þirmas ilntraŭ honto kaj malhonoro.
+plezuro, plej ofte sen ia motivo, kaj, pro malamo al bono, ili preskaŭ ĝiam elektas siajn viktimojn en la rondo de honestuloj. Ili estas malfeliĝegoj por la homaro, kia ajn ilia socia pozicio, kaj ilia supraĵa lako el civiliziteco ne ŝirmas ilntraŭ honto kaj malhonoro.
 
 103. *Naŭa klaso. — * FRIVOLAJ SPIRITOJ —
 
-Tiuj estas nekleraj, þerctrompemaj, nekonsekvencaj kaj mokemaj. Ili enmiksiĝas en ĝion, ĝion respondas, tute ne atentante la veron. Ili prezuras kaŭzante negravajn ĝagrenojn kaj negrandajn ĝojojn, naskante ĝikanojn,
+Tiuj estas nekleraj, ŝerctrompemaj, nekonsekvencaj kaj mokemaj. Ili enmiksiĝas en ĝion, ĝion respondas, tute ne atentante la veron. Ili prezuras kaŭzante negravajn ĝagrenojn kaj negrandajn ĝojojn, naskante ĝikanojn,
 
-þerce kondukante en eraron per trompoj kaj petola¼oj.
+ŝerce kondukante en eraron per trompoj kaj petolaĵoj.
 
 Al ĝi tiu klaso apartenas la Spiritoj vulgare konataj kiel *gajpetoluloj, gnomoj * kaj *koboldoj. * Ili staras sub la dependo de la Superaj Spiritoj, kiuj ilin uzas, kiel ni niajn servistojn.
 
 En la komunikiĝoj kun la homoj, ilia parolo estas,
 
-iafoje, sprita kaj þerca, sed preskaŭ ĝiam supra¼a; ili profitas la maniojn kaj la ridindan flankon de la personoj, por tiujn reliefigi morde kaj sarkasme. Se ili alprenas supozajn nomojn, tion ili plej ofte faras pli por amuzo ol pro malico.
+iafoje, sprita kaj ŝerca, sed preskaŭ ĝiam supraĵa; ili profitas la maniojn kaj la ridindan flankon de la personoj, por tiujn reliefigi morde kaj sarkasme. Se ili alprenas supozajn nomojn, tion ili plej ofte faras pli por amuzo ol pro malico.
 
 104. *Oka klaso — * PSEÝDO-KLERAJ SPIRITOJ
 
 — Tiuj havas vastan scion, sed ili vante kredas, ke ili scias pli, ol kiom reale. Farinte kelkajn progresojn, el
 
 
-diversaj vidpunktoj, ili þajnigas, en sia parolo, ian seriozecon, kiu povas trompi nin pri iliaj kapabloj kaj konoj; sed tio plej ofte estas nenio krom rebildo de la antaŭjuĝoj kaj sistemaj ideoj de ilia surtera vivado; ĝi estas ia miksa¼o el kelkaj vera¼oj kun plej absurdaj
+diversaj vidpunktoj, ili ŝajnigas, en sia parolo, ian seriozecon, kiu povas trompi nin pri iliaj kapabloj kaj konoj; sed tio plej ofte estas nenio krom rebildo de la antaŭjuĝoj kaj sistemaj ideoj de ilia surtera vivado; ĝi estas ia miksaĵo el kelkaj veraĵoj kun plej absurdaj
 
-eraroj, kie travidiĝas tromemfido, fiero, ¼aluzo kaj
+eraroj, kie travidiĝas tromemfido, fiero, ĵaluzo kaj
 
 obstineco, de kiuj ili ankoraŭ ne povis sin liberigi.
 
@@ -2301,22 +2299,20 @@ obstineco, de kiuj ili ankoraŭ ne povis sin liberigi.
 
 Tiuj ne estas sufiĝe bonaj por fari bonon, nek sufiĝe malbonaj por fari malbonon; ili kliniĝas tiel al unu kiel al la dua flanko, kaj ne altiĝas super la vulgaran kondiĝon de la homaro, ĝu morale, ĝu intelekte. Ili sentas sin alligitaj al la aferoj de la mondo, kies banalajn ĝojojn ili resopiras.
 
-106. *Sesa klaso — * FRAPANTAJ KAJ MALORDIG-
+106. *Sesa klaso — * FRAPANTAJ KAJ MALORDIGEMAJ SPIRITOJ — Æi tiuj Spiritoj, ĝustadire, ne formas klason distingiĝantan per personaj kvalitoj; ili povas aparteni al iu ajn el la klasoj de la tria ordo. Ili manifestas sian ĝeeston ofte per senteblaj kaj fizikaj efikoj, kiaj, ekzemple, frapoj, movado kaj nenormala delokiĝo de
 
-EMAJ SPIRITOJ — Æi tiuj Spiritoj, ĝustadire, ne formas klason distingiĝantan per personaj kvalitoj; ili povas aparteni al iu ajn el la klasoj de la tria ordo. Ili manifestas sian ĝeeston ofte per senteblaj kaj fizikaj efikoj, kiaj, ekzemple, frapoj, movado kaj nenormala delokiĝo de
-
-solidaj korpoj, agitado de la aero ktp. Pli ol la ceteraj, ili montras alligon al la materio, kaj þajnas esti la agantoj de la ĝefaj þanĝoj de la elementoj de l’ terglobo, per sia efiko sur la aero, la akvo, la fajro, la malmolaj korpoj kaj la profunda¼oj de la Tero. Oni konstatas, ke tiuj fenomenoj ne devenas de ia hazarda kaj fizika kaŭzo
+solidaj korpoj, agitado de la aero ktp. Pli ol la ceteraj, ili montras alligon al la materio, kaj ŝajnas esti la agantoj de la ĝefaj ŝanĝoj de la elementoj de l’ terglobo, per sia efiko sur la aero, la akvo, la fajro, la malmolaj korpoj kaj la profundaĵoj de la Tero. Oni konstatas, ke tiuj fenomenoj ne devenas de ia hazarda kaj fizika kaŭzo
 
 tiam, kiam tiuj faktoj havas intencan kaj inteligentan karakteron. Æiuj Spiritoj kapablas okazigi tiajn fenomenojn, sed la Superaj Spiritoj ilin ordinare komisias al la malsuperaj, pli taŭgaj por materialaj ol por intelektaj aferoj. Kiam la Superaj Spiritoj opinias, ke tiaspecaj manifestiĝoj estas utilaj, ili uzas tiujn Spiritojn kiel siajn helpantojn.
 
 **Dua ordo — Bonaj Spiritoj**
 
-107. ØENERALAJ KARAKTEROJ. — Regado de la
+107. ĜENERALAJ KARAKTEROJ. — Regado de la
 
 spirito super la materio, deziro al bono. Iliaj kvalitoj kaj PRI LA SPIRITOJ
 
 
-ilia kapableco praktiki bonon rilatas kun la þtupo, kiun ili atingis: unuj posedas scion, aliaj saĝon kaj bonecon, kaj la plej progresintaj havas kune la scion kaj la
+ilia kapableco praktiki bonon rilatas kun la ŝtupo, kiun ili atingis: unuj posedas scion, aliaj saĝon kaj bonecon, kaj la plej progresintaj havas kune la scion kaj la
 
 moralajn kvalitojn. Æat ili ankoraŭ ne tute senmateriiĝis, tial ili konservas pli aŭ malpli nete, laŭ sia rango, postsignojn de la enkorpa vivo, elmontratajn ĝu per la parolo, ĝu per la kutimoj, en kiuj sin trovas eĝ kelkaj el iliaj manioj; alie, ili estus Spiritoj perfektaj.
 
@@ -2336,7 +2332,7 @@ La homoj, en kiujn ili estas enkarniĝintaj, estas
 
 bonaj kaj korfavoraj kontraŭ siaj similuloj; ili neniam enlasas en sian koron malamon, resenton, envion aŭ
 
-¼aluzon, kaj faras bonon pro amo al bono.
+ĵaluzon, kaj faras bonon pro amo al bono.
 
 Al ĝi tiu ordo apartenas la Spiritoj, nomataj de la
 
@@ -2353,7 +2349,7 @@ direkto.
 109. *Kvara klaso. — * ERUDICIAJ SPIRITOJ — Kio distingas ilin, tio estas speciale la amplekso de iliaj konoj.
 
 
-Ili okupiĝas malpli pri la moralaj ol pri la sciencaj demandoj, por kiuj ili havas pli grandan kapablecon; sed ili rigardas la sciencon nur el la vidpunkto de ĝia utileco, ne enþovante en ĝin la pasiojn, proprajn al la neperfektaj Spiritoj.
+Ili okupiĝas malpli pri la moralaj ol pri la sciencaj demandoj, por kiuj ili havas pli grandan kapablecon; sed ili rigardas la sciencon nur el la vidpunkto de ĝia utileco, ne enŝovante en ĝin la pasiojn, proprajn al la neperfektaj Spiritoj.
 
 110. *Tria klaso — * KLERAJ SPIRITOJ — Plej altaj moralaj kvalitoj formas ilian distingan karakteron. Ili ne posedas senlimajn konojn, sed intelektan kapablecon tian, ke ili faras ĝustan juĝon pri homoj kaj aferoj.
 
@@ -2365,18 +2361,18 @@ superbela; ĝia supereco faras ilin, pli ol la ceterajn, kapablaj doni al ni tre
 
 **Unua ordo — Puraj Spiritoj**
 
-112. ØENERALAJ KARAKTEROJ. — Nenia influo de la
+112. ĜENERALAJ KARAKTEROJ. — Nenia influo de la
 
 materio sur la spiriton. Intelekta supereco, kun absoluta moraleco, kompare kun la Spiritoj de la ceteraj ordoj.
 
-113. *Unua klaso *— KLASO UNIKA — Ili iris ĝiujn þtupojn de la hierarkio kaj seniĝis je ĝiuj nepura¼oj de la materio. Atinginte la perfektecon eblan al iu kreito, ili jam ne devas sperti provojn kaj suferojn. Ne devante reenkarniĝi en pereemajn korpojn, ili vivas la eternan vivon en la sino de Dio.
+113. *Unua klaso *— KLASO UNIKA — Ili iris ĝiujn ŝtupojn de la hierarkio kaj seniĝis je ĝiuj nepuraĵoj de la materio. Atinginte la perfektecon eblan al iu kreito, ili jam ne devas sperti provojn kaj suferojn. Ne devante reenkarniĝi en pereemajn korpojn, ili vivas la eternan vivon en la sino de Dio.
 
 PRI LA SPIRITOJ
 
 
 Ili ĝuas nedifekteblan feliĝon, ĝar ilin jam ne
 
-turmentas bezonoj kaj alterna¼oj de la materiala vivo; sed tiu feliĝo ne estas la ĝuado de ia *monotona senfareco,* *travivata ĝe eterna rigardado. * Ili estas la komisiitoj kaj adjutantoj de Dio, kies ordonojn ili plenumas, por la tenado de la universa harmonio. Ili reĝas super ĝiuj
+turmentas bezonoj kaj alternaĵoj de la materiala vivo; sed tiu feliĝo ne estas la ĝuado de ia *monotona senfareco,* *travivata ĝe eterna rigardado. * Ili estas la komisiitoj kaj adjutantoj de Dio, kies ordonojn ili plenumas, por la tenado de la universa harmonio. Ili reĝas super ĝiuj
 
 Spiritoj malsuperaj ol ili, helpas ties perfektiĝon kaj difinas iliajn komisiojn. Subteni la homojn ĝe ties doloroj, admoni ilin al bono aŭ al pago de la eraroj, kiuj
 
@@ -2397,9 +2393,9 @@ estus tiu, kiu volus ilin ĝiam havi al sia dispono.
 
 *115. Æu el la Spiritoj kelkaj estas kreitaj bonaj kaj* *aliaj, malbonaj? *
 
-“Dio kreis ĝiujn Spiritojn simplaj kaj sensciaj. Al ĝiu el ili Dio donis mision, por ke ĝiu Spirito sin instruu kaj iom post iom atingu la perfektecon per konado de vero, kaj por proksimigi ĝiujn al Li. La eterna kaj senþanĝa feliĝo konsistas en tiu perfekteco. La Spiritoj akiras tiujn konojn trapasante la provojn, kiujn Dio trudas al ili; unuj akceptas tiujn provojn obeeme, kaj tiel ili pli rapide venas al la ekstrema¼o de sia destino; sed aliaj travivas siajn provojn nur murmurante, kaj tial, pro sia kulpo mem, ili restas malproksimaj de la perfekteco kaj de la promesita feliĝo.”
+“Dio kreis ĝiujn Spiritojn simplaj kaj sensciaj. Al ĝiu el ili Dio donis mision, por ke ĝiu Spirito sin instruu kaj iom post iom atingu la perfektecon per konado de vero, kaj por proksimigi ĝiujn al Li. La eterna kaj senŝanĝa feliĝo konsistas en tiu perfekteco. La Spiritoj akiras tiujn konojn trapasante la provojn, kiujn Dio trudas al ili; unuj akceptas tiujn provojn obeeme, kaj tiel ili pli rapide venas al la ekstremaĵo de sia destino; sed aliaj travivas siajn provojn nur murmurante, kaj tial, pro sia kulpo mem, ili restas malproksimaj de la perfekteco kaj de la promesita feliĝo.”
 
-*— Laŭ tio, þajnas, ke, ĝe sia origino, la Spiritoj estas* *kiel la infanoj, sensciaj kaj nespertaj, sed kiuj, iom post*
+*— Laŭ tio, ŝajnas, ke, ĝe sia origino, la Spiritoj estas* *kiel la infanoj, sensciaj kaj nespertaj, sed kiuj, iom post*
 
 
 *iom, ekhavas la al ili mankantajn konojn, tra la sinsekvaj* *fazoj de la vivo; ĝu ne? *
@@ -2414,7 +2410,7 @@ finon, kaj tiu de la Spiritoj daŭras plu ĝis la senfino.”
 
 *malsuperaj ordoj? *
 
-“Ne; ĝiuj estos fine perfektaj; ili þanĝiĝas, sed tiu þanĝiĝo postulas tempon, ĝar, kiel ni jam diris, justa kaj kompatema patro ne povas eterne tenadi siajn filojn en ekzilejo. Æu vi volus do, ke Dio, tiel granda, tiel bona, tiel justa, estu pli malbona ol la homoj?”
+“Ne; ĝiuj estos fine perfektaj; ili ŝanĝiĝas, sed tiu ŝanĝiĝo postulas tempon, ĝar, kiel ni jam diris, justa kaj kompatema patro ne povas eterne tenadi siajn filojn en ekzilejo. Æu vi volus do, ke Dio, tiel granda, tiel bona, tiel justa, estu pli malbona ol la homoj?”
 
 *117. Æu dependas de la Spiritoj akceli siajn progresojn al la perfekteco? *
 
@@ -2428,11 +2424,11 @@ da tempo, laŭ sia deziro kaj submetiĝo al la volo de Dio.
 
 “Ne; laŭmezure kiel ili antaŭeniras, ili komprenas
 
-tion, kio tenadis ilin malproksimaj de la perfekteco. Kiam iu Spirito finas unu provon, li posedas la scion, kiun li ĝerpis el ĝi, kaj li tiun neniam forgesas. Eble li restas sur la sama loko, sed li neniam retropaþas.”
+tion, kio tenadis ilin malproksimaj de la perfekteco. Kiam iu Spirito finas unu provon, li posedas la scion, kiun li ĝerpis el ĝi, kaj li tiun neniam forgesas. Eble li restas sur la sama loko, sed li neniam retropaŝas.”
 
 *119. Æu Dio ne povus evitigi al la Spiritoj la provojn,* *kiujn ili devas sperti, por atingi la unuan ordon? *
 
-“Se la Spiritoj estus kreitaj perfektaj, ili do ne havus meriton, por ĝui la bona¼ojn de tiu perfekteco. Kie estus la merito sen klopodo? Cetere, la malegaleco, ekzistanta inter ili, estas necesa al iliaj personecoj; kaj la misio, kiun ili plenumas ĝe tiuj malsamaj gradoj, troviĝas en la
+“Se la Spiritoj estus kreitaj perfektaj, ili do ne havus meriton, por ĝui la bonaĵojn de tiu perfekteco. Kie estus la merito sen klopodo? Cetere, la malegaleco, ekzistanta inter ili, estas necesa al iliaj personecoj; kaj la misio, kiun ili plenumas ĝe tiuj malsamaj gradoj, troviĝas en la
 
 projektoj de la Providenco por la universa harmonio.”
 
@@ -2474,9 +2470,9 @@ La kauzo ne troviĝas en la Spirito mem, sed ekster li, tio estas, en la influoj
 
 “Kiel tro kuraĝaj vi estas, ke vi petas de Dio
 
-kontentigon pri Liaj agoj! Æu vi kapablas penetri Liajn intencojn? Tamen al vi mem vi povas diri: la saĝeco de Dio kuþas en la elektolibereco, kiun Li lasas al ĝiu Spirito, ĝar ĝiu havas la meriton el siaj faroj.”
+kontentigon pri Liaj agoj! Æu vi kapablas penetri Liajn intencojn? Tamen al vi mem vi povas diri: la saĝeco de Dio kuŝas en la elektolibereco, kiun Li lasas al ĝiu Spirito, ĝar ĝiu havas la meriton el siaj faroj.”
 
-*124. Æar ekzistas Spiritoj, de la komenco paþantaj* *sur la vojo de absoluta bono, kaj aliaj sur tiu de absoluta* *malbono, ĝu tial sendube ekzistas mezaj gradoj inter tiuj* *du ekstremoj? *
+*124. Æar ekzistas Spiritoj, de la komenco paŝantaj* *sur la vojo de absoluta bono, kaj aliaj sur tiu de absoluta* *malbono, ĝu tial sendube ekzistas mezaj gradoj inter tiuj* *du ekstremoj? *
 
 “Jes, certe, kaj tiuj estas la granda plimulto.”
 
@@ -2505,7 +2501,7 @@ aliaj malbonaj homoj ekde sia infaneco, tiel ankaŭ ekzistas bonaj kaj malbonaj 
 
 *128. Æu la estuloj, kiujn ni nomas * anĝeloj, ĝefanĝel-oj *kaj * serafoj *, formas apartan kategorion, kun naturo* *malsama ol tiu de la ceteraj Spiritoj? *
 
-“Ne; ili estas puraj Spiritoj: tiuj plej alte starantaj en la hierarkio, havantaj ĝiajn perfekta¼ojn.”
+“Ne; ili estas puraj Spiritoj: tiuj plej alte starantaj en la hierarkio, havantaj ĝiajn perfektaĵojn.”
 
 La vorto *anĝelo * naskas en ni ordinare la ideon pri morala perfekteco; tamen ĝi ofte estas uzata ankaŭ por difini ĝiujn bonajn kaj malbonajn estulojn, vivantajn ekster la homaro. Oni diras ekzemple: la bona kaj la malbona anĝelo, la anĝelo de lumo kaj la anĝelo de mallumo; en ĝi tiu okazo
 
@@ -2528,7 +2524,7 @@ kaj ke, longan tempon antaŭ ol ĝi ekzistis, multe da Spiritoj estis jam atingi
 *131. Æu ekzistas demonoj, laŭ la vulgara senco de* *tiu vorto? *
 
 
-“Se ili ekzistus, ili estus kreitoj de Dio; nu, ĝu Dio estus bona kaj justa, se Li kreus estulojn, kiuj estu malfeliĝaj, eterne inklinaj al malbono? Se ekzistas demonoj, ili loĝas vian malsuperan planedon kaj aliajn similajn; neniuj aliaj ol la hipokrituloj faras el Dio justa malbonan kaj venĝeman Dion, kaj pensas, ke ili plaĝas al Li per la abomena¼oj, kiujn ili faras en Lia nomo.”
+“Se ili ekzistus, ili estus kreitoj de Dio; nu, ĝu Dio estus bona kaj justa, se Li kreus estulojn, kiuj estu malfeliĝaj, eterne inklinaj al malbono? Se ekzistas demonoj, ili loĝas vian malsuperan planedon kaj aliajn similajn; neniuj aliaj ol la hipokrituloj faras el Dio justa malbonan kaj venĝeman Dion, kaj pensas, ke ili plaĝas al Li per la abomenaĵoj, kiujn ili faras en Lia nomo.”
 
 Nur laŭ sia hodiaŭa senco la vorto *demonoj * kuntrenas la ideon de malbonaj Spiritoj, ĝar la greka vorto *daimon,* de kiu tiu venis signifas *genio, intelekto, * kaj estis uzata por senkorpaj estuloj, indiferente ĝu bonaj aŭ malbonaj.
 
@@ -2539,13 +2535,13 @@ La unua kondiĝo de iu ajn doktrino estas ĝia logikeco; nu, la doktrino pri la 
 “Tuj post la aflikto de tiuj tagoj la suno mallumiĝos, kaj la luno ne donos sian lumon, kaj la steloj falos el la PRI LA SPIRITOJ
 
 
-ĝielo, kaj la potencoj de la ĝielo þanceliĝos. Vere mi diras al vi: ĝi tiu generacio ne forpasos, ĝis ĝio tio plenumiĝos.” (9) Æu ni ne vidis la *formon * de la biblia teksto kontraŭdirita de la scienco, koncerne la mondkreadon kaj la movon de la Tero? Æu ne okazus io sama al certaj metaforoj, uzataj de la Kristo, kiu devis paroli laŭ la tempo kaj lokoj? La Kristo ne povus konscie diri nevera¼on; sekve, se en lia parolo estas esprimoj þajne neakordaj kun la racio, ni do ilin aŭ ne komprenas aŭ neĝuste interpretas.
+ĝielo, kaj la potencoj de la ĝielo ŝanceliĝos. Vere mi diras al vi: ĝi tiu generacio ne forpasos, ĝis ĝio tio plenumiĝos.” (9) Æu ni ne vidis la *formon * de la biblia teksto kontraŭdirita de la scienco, koncerne la mondkreadon kaj la movon de la Tero? Æu ne okazus io sama al certaj metaforoj, uzataj de la Kristo, kiu devis paroli laŭ la tempo kaj lokoj? La Kristo ne povus konscie diri neveraĵon; sekve, se en lia parolo estas esprimoj ŝajne neakordaj kun la racio, ni do ilin aŭ ne komprenas aŭ neĝuste interpretas.
 
 La homoj agis rilate al la demonoj same, kiel rilate al la anĝeloj; kiel la homoj kredis, ekde la tuta eterno, je perfektaj estuloj, tiel ankaŭ ili prenis la malsuperajn Spiritojn por estuloj eterne malbonaj. Kiel domonojn oni devas do kompreni la nepurajn Spiritojn, el kiuj multaj valoras ne pli ol tiuj ĝustadire tiel nomataj, tamen kun la diferenco, ke tia stato estas por la nepuraj Spiritoj nur pasema. Tiuj ĝi estas neperfektaj Spiritoj, murmurantaj kontraŭ siaj provoj kaj, pro tio, al ili submetitaj por pli da tempo; sed, siavice, ili atingos la celon, kiam ili tion deziros. Oni povus do akcepti la vorton *demono * laŭ ĝi tiu limigita senco; sed, kiel hodiaŭ komprenata, ĝi povus konduki en eraron, ĝar tiel oni kredus la ekziston de estuloj kreitaj speciale por malbono.
 
 Satano estas evidente la personigo de malbono sub alegoria formo, ĝar oni ne povas konsenti malbonan estulon, kiu batalus, potenco kontraŭ potenco, kontraŭ Dio, kaj kies sola okupo estus spite malhelpi al la Diaj decidoj. Æar li bezonas figurojn kaj imagojn, kiuj lin impresu, tial la homo imagis al si senkorpajn estulojn kun materia formo kaj atributoj, kiuj prezentus ties bonajn kaj malbonajn kvalitojn.
 
-Tial, la antikvuloj, dezirante personigi la tempon, pentris ĝin kiel maljunulon kun falĝilo kaj sablohorloĝo; ĝin reprezenti kiel junulon, estus sensenca¼o; same okazas kun la alegorioj de Riĝeco, Vero k.a. La modernuloj reprezentis la anĝelojn, aŭ purajn Spiritojn, kiel disradiantajn figurojn, kun blankaj flugiloj, emblemo de pureco; Satanon kun kornoj, ungegoj kaj la atributoj de la besta naturo, emblemoj de la mal-
+Tial, la antikvuloj, dezirante personigi la tempon, pentris ĝin kiel maljunulon kun falĝilo kaj sablohorloĝo; ĝin reprezenti kiel junulon, estus sensencaĵo; same okazas kun la alegorioj de Riĝeco, Vero k.a. La modernuloj reprezentis la anĝelojn, aŭ purajn Spiritojn, kiel disradiantajn figurojn, kun blankaj flugiloj, emblemo de pureco; Satanon kun kornoj, ungegoj kaj la atributoj de la besta naturo, emblemoj de la mal-
 
 
 ( 9 ) Mateo, ĝap. 24, par. 29 kaj 34. — La Trad.
@@ -2554,7 +2550,7 @@ Tial, la antikvuloj, dezirante personigi la tempon, pentris ĝin kiel maljunulon
 noblaj pasioj. La vulgarularo, kiu prenas la aferojn laŭlitere, vidis en tiuj emblemoj realan individuon, tiel same, kiel oni iam vidis Saturnon en la alegorio de la Tempo.
 
 
-**ENKARNIØO DE LA SPIRITOJ**
+**ENKARNIĜO DE LA SPIRITOJ**
 
 *1. Celo de la enkarniĝo. - 2. Pri la animo - 3.Materialismo*
 
@@ -2573,9 +2569,9 @@ La agado de la korphavaj estuloj estas necesa al la irado de l’universo; sed D
 
 “Æiuj estas kreataj simplaj kaj sensciaj; ili instruiĝas dum la bataloj kaj ĝagrenoj de la enkorpa vivo. Dio, kiu estas justa, ne povus fari kelkajn feliĝaj, sen suferoj kaj laborado, kaj, sekve, sen meritoj.”
 
-*— Kian profiton do tiras la Spirito el tio, ke li sekvis* *la vojon de bono, se tia konduto ne þparas al li la suferojn* *de la enkorpa vivo? *
+*— Kian profiton do tiras la Spirito el tio, ke li sekvis* *la vojon de bono, se tia konduto ne ŝparas al li la suferojn* *de la enkorpa vivo? *
 
-“Li alvenos pli rapide al la supro; cetere, la suferoj dum la vivo estas ofte rezultoj de la neperfekta¼oj de la Spirito; ju malpli da neperfekta¼oj li havas, des malpli grandaj estas liaj turmentoj; tiu, kiu ne estas enviema, ¼aluza, avara aŭ ambicia, ne elportas la sekvojn de tiuj malvirtoj.”
+“Li alvenos pli rapide al la supro; cetere, la suferoj dum la vivo estas ofte rezultoj de la neperfektaĵoj de la Spirito; ju malpli da neperfektaĵoj li havas, des malpli grandaj estas liaj turmentoj; tiu, kiu ne estas enviema, ĵaluza, avara aŭ ambicia, ne elportas la sekvojn de tiuj malvirtoj.”
 
 
 ## **Pri la animo**
@@ -2592,7 +2588,7 @@ La agado de la korphavaj estuloj estas necesa al la irado de l’universo; sed D
 
 “Jes, animoj kaj Spiritoj estas unu kaj sama afero.
 
-Antaŭ ol ligiĝi al korpo, la animo estas unu el la intelektaj estuloj, kiuj loĝas la nevideblan mondon kaj kiuj surmetas momentan karnan envolva¼on por sin purigi kaj sin
+Antaŭ ol ligiĝi al korpo, la animo estas unu el la intelektaj estuloj, kiuj loĝas la nevideblan mondon kaj kiuj surmetas momentan karnan envolvaĵon por sin purigi kaj sin
 
 instrui.”
 
@@ -2604,24 +2600,24 @@ instrui.”
 
 “Duonmateria, tio estas, meznatura inter Spirito kaj
 
-korpo. Tio estas nepre necesa, por ke ili povu sin reciproke komuniki. Øuste per tiu ligilo la Spirito influas sur la materion, kaj kontraŭe.”
+korpo. Tio estas nepre necesa, por ke ili povu sin reciproke komuniki. Ĝuste per tiu ligilo la Spirito influas sur la materion, kaj kontraŭe.”
 
 La homo konsistas do el tri esencaj partoj:
 
-1-a: La korpo, aŭ materia esta¼o, simila al tiu de la bestoj kaj animita de la sama vivoprincipo.
+1-a: La korpo, aŭ materia estaĵo, simila al tiu de la bestoj kaj animita de la sama vivoprincipo.
 
-ENKARNIØO DE LA SPIRITOJ
+ENKARNIĜO DE LA SPIRITOJ
 
 
 2-a: La animo, enkarniĝinta Spirito, kies loĝejo estas la korpo.
 
-3-a: La meza principo, aŭ *perispirito, * duonmateria substanco, servanta al la Spirito kiel unua envolva¼o kaj liganta animon al korpo. Tiaj estas, en frukto, la ĝermo, la perispermo kaj la þelo.
+3-a: La meza principo, aŭ *perispirito, * duonmateria substanco, servanta al la Spirito kiel unua envolvaĵo kaj liganta animon al korpo. Tiaj estas, en frukto, la ĝermo, la perispermo kaj la ŝelo.
 
 *136. Æu la animo estas sendependa de la vivo-*
 
 *principo? *
 
-“Korpo estas nura envolva¼o; ni ne ĝesos tion
+“Korpo estas nura envolvaĵo; ni ne ĝesos tion
 
 rediradi.”
 
@@ -2631,7 +2627,7 @@ rediradi.”
 
 forlasas ĝin. Antaŭ la naskiĝo ankoraŭ ne estas definitiva kuniĝo de la animo kun la korpo; sed, post kiam tiu
 
-kuniĝo estas farita, la morto de la korpo disþiras la ligilojn, kiuj ĝin tenas ĝe la animo, kaj ĝi tiu ĝin forlasas.
+kuniĝo estas farita, la morto de la korpo disŝiras la ligilojn, kiuj ĝin tenas ĝe la animo, kaj ĝi tiu ĝin forlasas.
 
 La organa vivo povas vivigi senaniman korpon, sed la
 
@@ -2664,13 +2660,13 @@ La vorto *animo * estas uzata por tre malsimilaj aferoj.
 
 Kelkaj tiel nomas la vivoprincipon, kaj, laŭ ĝi tiu signifo, estas ĝuste diri, *metafore*, ke animo estas ia fajrero, eliĝinta el la granda Tuto. Æi tiuj lastaj vortoj vidigas la universan fonton de la vivoprincipo, el kiu ĝiu estulo prenas iun parton kaj kiu revenas al la fluidmaso post la morto.
 
-Tia ideo neniel forpuþas tiun pri iu morala esta¼o aparta, nedependa de la materio, konservanta sian individuecon. Øuste tiu esta¼o estas ankaŭ nomata *animo*, kaj, laŭ ĝi tiu signifo, oni povas diri, ke animo estas enkarniĝinta Spirito. Donante pri la animo malsamajn difinojn, la Spiritoj parolis laŭ la senco, kiun ili atribuas al tiu vorto, kaj laŭ la teraj ideoj, de kiuj ili estis ankoraŭ influataj. Tio estas rezultato de la nesufiĝeco de la homa lingvo, kiu ne posedas unu vorton por ĝiu ideo; de tio venis granda nombro da eraroj kaj diskutoj: jen kial la Superaj Spiritoj diras, ke ni penu unue precizigi la signifon de niaj vortoj. (1)
+Tia ideo neniel forpuŝas tiun pri iu morala estaĵo aparta, nedependa de la materio, konservanta sian individuecon. Ĝuste tiu estaĵo estas ankaŭ nomata *animo*, kaj, laŭ ĝi tiu signifo, oni povas diri, ke animo estas enkarniĝinta Spirito. Donante pri la animo malsamajn difinojn, la Spiritoj parolis laŭ la senco, kiun ili atribuas al tiu vorto, kaj laŭ la teraj ideoj, de kiuj ili estis ankoraŭ influataj. Tio estas rezultato de la nesufiĝeco de la homa lingvo, kiu ne posedas unu vorton por ĝiu ideo; de tio venis granda nombro da eraroj kaj diskutoj: jen kial la Superaj Spiritoj diras, ke ni penu unue precizigi la signifon de niaj vortoj. (1)
 
 *140. Kion ni pensu pri la teorio, asertanta, ke la* *animo estas disdividita en tiom da partoj, kiom da* *muskoloj, kaj ke tiel ĝi direktas ĝiun el la funkcioj de la* *korpo? *
 
 “Tio ankoraŭ dependas de la signifo, laŭ kiu oni
 
-prenas la vorton *animo *; se oni ĝnsideras kiel la vivofluida¼on, tiu teorio estas ĝusta; se kiel la enkarniĝintan Spiriton, oni eraras. Ni diris, ke la Spirito estas nedividebla; ĝi komunikas movon al la organoj pere de la intera fluida¼o, tamen sen diseriĝo.”
+prenas la vorton *animo *; se oni ĝnsideras kiel la vivofluidaĵon, tiu teorio estas ĝusta; se kiel la enkarniĝintan Spiriton, oni eraras. Ni diris, ke la Spirito estas nedividebla; ĝi komunikas movon al la organoj pere de la intera fluidaĵo, tamen sen diseriĝo.”
 
 *— Malgraŭ tio, kelkaj Spiritoj donis tiun difinon... *
 
@@ -2678,21 +2674,21 @@ prenas la vorton *animo *; se oni ĝnsideras kiel la vivofluida¼on, tiu teorio 
 
 la kaŭzo.”
 
-La animo agas pere de la organoj, kaj ĝi tiuj funkcias per la vivofluida¼o, kiu sin dividas inter ili, pli abunde ĝe tiuj, kiuj estas la centroj de movoj. Sed tiu ĝi klarigo ne povas konveni al animo konsiderata kiel Spirito, kiu loĝas la korpon dum la vivo kaj kiu forlasas la korpon ĝe la morto.
+La animo agas pere de la organoj, kaj ĝi tiuj funkcias per la vivofluidaĵo, kiu sin dividas inter ili, pli abunde ĝe tiuj, kiuj estas la centroj de movoj. Sed tiu ĝi klarigo ne povas konveni al animo konsiderata kiel Spirito, kiu loĝas la korpon dum la vivo kaj kiu forlasas la korpon ĝe la morto.
 
 
 ( 1 ) Vidu, en la Enkonduko, § 11, la klarigon pri la v o r t o *a n i m o . *
 
-ENKARNIØO DE LA SPIRITOJ
+ENKARNIĜO DE LA SPIRITOJ
 
 
 *141. Æu estas io vera en la opinio, ke la animo estas* *ekstera kaj ĝirkaŭas la korpon? *
 
 “La animo ne estas entenata en la korpo, kiel birdo
 
-en kaĝo; ĝi disradias kaj sin manifestas ekstere, kiel lumo tra vitra globo, aŭ kiel sono ĝirkaŭ sona centro; nur laŭ ĝi tiu senco oni povas diri, ke la animo estas ekstera, sed, neniel, ia envolva¼o de la korpo. La animo posedas du envolva¼ojn, el kiuj unu, subtila, malpeza, kiun vi nomas *perispirito*; la dua, maldelikata, materia, peza – la korpo. La animo estas la centro de tiuj ĝi
+en kaĝo; ĝi disradias kaj sin manifestas ekstere, kiel lumo tra vitra globo, aŭ kiel sono ĝirkaŭ sona centro; nur laŭ ĝi tiu senco oni povas diri, ke la animo estas ekstera, sed, neniel, ia envolvaĵo de la korpo. La animo posedas du envolvaĵojn, el kiuj unu, subtila, malpeza, kiun vi nomas *perispirito*; la dua, maldelikata, materia, peza – la korpo. La animo estas la centro de tiuj ĝi
 
-envolva¼oj, kiel ĝermo en la kerno; tion ni jam diris.”
+envolvaĵoj, kiel ĝermo en la kerno; tion ni jam diris.”
 
 *142. Kion pensi pri tiu alia teorio, laŭ kiu la animo* *ĝe la infano, iom post ion kompletiĝas en ĝiu fazo de la* *vivo? *
 
@@ -2721,7 +2717,7 @@ Oni jam iafoje kredis la Teron animhava; ni devas per tio kompreni la aron de la
 
 *145. Multaj antikvaj kaj modernaj filozofoj longan tempon* *diskutadis pri la psikologia scienco: kial ili ne atingis la* *veron? *
 
-“Tiuj homoj estis la pioniroj de la eterna spiritisma doktrino; ili preparadis la vojojn. Ili estis homoj, kaj povis erari, ĝar ili prenis siajn proprajn ideojn por la lumo; sed iliaj eraroj mem utilas por elstarigi la veron, ĝar tiuj eraroj elmontras la por kaj la kontraŭ; cetere, inter tiuj eraroj troviĝas grandaj vera¼oj, kiujn vi komprenos per kompara studado.”
+“Tiuj homoj estis la pioniroj de la eterna spiritisma doktrino; ili preparadis la vojojn. Ili estis homoj, kaj povis erari, ĝar ili prenis siajn proprajn ideojn por la lumo; sed iliaj eraroj mem utilas por elstarigi la veron, ĝar tiuj eraroj elmontras la por kaj la kontraŭ; cetere, inter tiuj eraroj troviĝas grandaj veraĵoj, kiujn vi komprenos per kompara studado.”
 
 *146. Æu la animo okupas ian difinitan, limigitan lokon en* *la korpo? *
 
@@ -2729,7 +2725,7 @@ Oni jam iafoje kredis la Teron animhava; ni devas per tio kompreni la aron de la
 
 *— Kion ni pensu pri la opinio de personoj, kiuj lokas la* *animon en ian vivocentron? *
 
-“Tio signifas, ke la Spirito loĝas precipe en tiu parto de via organismo, ĝar al tiu parto venas ĝiaj sentoj. La personoj, kiuj lokas ĝin en la punkton, de ili rigardatan kiel centron de la vivoforto, konfuzas ĝin kun la vivofluida¼o aŭ vivoprincipo.
+“Tio signifas, ke la Spirito loĝas precipe en tiu parto de via organismo, ĝar al tiu parto venas ĝiaj sentoj. La personoj, kiuj lokas ĝin en la punkton, de ili rigardatan kiel centron de la vivoforto, konfuzas ĝin kun la vivofluidaĵo aŭ vivoprincipo.
 
 Oni tamen povas diri, ke la sidejo de la animo troviĝas precipe en la organoj, servantaj por la intelektaj kaj moralaj manifestiĝoj.”
 
@@ -2738,12 +2734,12 @@ Oni tamen povas diri, ke la sidejo de la animo troviĝas precipe en la organoj, 
 
 *147. Kial la anatomiistoj, la fiziologiistoj kaj ĝenerale, la* *homoj, kiuj enprofundiĝas en la naturajn sciencojn, sin* *preskaŭ ĝiam lasas treni en materialismon? *
 
-ENKARNIØO DE LA SPIRITOJ
+ENKARNIĜO DE LA SPIRITOJ
 
 
 “Fiziologiisto pri ĝio konkludas el tio, kion li vidas.
 
-Fiereco de la homoj, kiuj vante kredas, ke ili ĝion scias, kaj kiuj ne konsentas, ke io kuþas for de ilia komprenpovo! Ilia scio faras ilin tromemfidaj; ili pensas, ke la Naturo havas neniajn sekretojn por ili.”
+Fiereco de la homoj, kiuj vante kredas, ke ili ĝion scias, kaj kiuj ne konsentas, ke io kuŝas for de ilia komprenpovo! Ilia scio faras ilin tromemfidaj; ili pensas, ke la Naturo havas neniajn sekretojn por ili.”
 
 *148. Æu ne estas ja bedaŭrinde, ke materialismo*
 
@@ -2755,23 +2751,23 @@ Fiereco de la homoj, kiuj vante kredas, ke ili ĝion scias, kaj kiuj ne konsenta
 
 studoj: tia falsa konkludo estas tirata de la homo, ĝar tiu ĝi povas misuzi ĝion, eĝ la plej bonajn aferojn. Krom tio, la nenio teruras ilin pli, ol kiel ili deziras kredigi; tiaj fortaj spiritoj estas pli fanfaronaj ol kuraĝaj. Multaj estas materialistoj, ĝar ili trovas nenion, kio povus plenigi la abismon, malfermitan antaŭ iliaj okuloj; proponu al ili ankron por sinsavo, kaj vi vidos ilin al ĝi plej avide alkroĝiĝi.”
 
-Pro stranga eraro de la intelekto, kelkaj personoj vidas en la organaj estuloj nur la agadon de la materio kaj al ĝi tiu atribuas ĝiajn niajn agojn. Ili vidas en la homa korpo nenion alian ol ian elektran maþinon; ili studis la mekanismon de la vivo nur tra la funkciado de la organoj; ili vidis, ke ĝi ofte estingiĝas pro la nura rompiĝo de iu fadeno, kaj nenion vidis krom tiu fadeno; ili ekzamenis, ĝu io ankoraŭ restas, kaj trovante nur materion – nun inertan -, ne vidante ian animon forflugi kaj ne povante ĝin palpi, ili do konkludis, ke ĝio kuþis en la proprecoj de l’materio kaj, sekve, ke post la morto restas nur penso nula. Bedaŭrinda konsekvenco, se tiel estus; la homo havus fundamenton por pensi ekskluzive pri si mem kaj por meti super ĝion la kontentigon de la materiaj ĝuoj; ĝiuj sociaj ligiloj disrompiĝus, kaj pereus fatale la plej sanktaj amoj. Feliĝe, tiaj ideoj tute ne estas ĝeneralaj; oni povas eĝ diri, ke ili ampleksas tre malgrandan rondon kaj estas nur individuaj opinioj, ĝar ili nenie formis ian doktrinon. Socio fondita sur tiaj bazoj en-havus en si mem la ĝermon de dissolviĝo, kaj ĝiaj anoj baldaŭ sin disbuĝus reciproke, kiel sovaĝaj bestoj.
+Pro stranga eraro de la intelekto, kelkaj personoj vidas en la organaj estuloj nur la agadon de la materio kaj al ĝi tiu atribuas ĝiajn niajn agojn. Ili vidas en la homa korpo nenion alian ol ian elektran maŝinon; ili studis la mekanismon de la vivo nur tra la funkciado de la organoj; ili vidis, ke ĝi ofte estingiĝas pro la nura rompiĝo de iu fadeno, kaj nenion vidis krom tiu fadeno; ili ekzamenis, ĝu io ankoraŭ restas, kaj trovante nur materion – nun inertan -, ne vidante ian animon forflugi kaj ne povante ĝin palpi, ili do konkludis, ke ĝio kuŝis en la proprecoj de l’materio kaj, sekve, ke post la morto restas nur penso nula. Bedaŭrinda konsekvenco, se tiel estus; la homo havus fundamenton por pensi ekskluzive pri si mem kaj por meti super ĝion la kontentigon de la materiaj ĝuoj; ĝiuj sociaj ligiloj disrompiĝus, kaj pereus fatale la plej sanktaj amoj. Feliĝe, tiaj ideoj tute ne estas ĝeneralaj; oni povas eĝ diri, ke ili ampleksas tre malgrandan rondon kaj estas nur individuaj opinioj, ĝar ili nenie formis ian doktrinon. Socio fondita sur tiaj bazoj en-havus en si mem la ĝermon de dissolviĝo, kaj ĝiaj anoj baldaŭ sin disbuĝus reciproke, kiel sovaĝaj bestoj.
 
 
-La homo havas instinkte la penson, ke por li ĝio ne forfiniĝas kun la vivo; li sentas timegon antaŭ la nenio; vane li penas stari kontraŭ la penso pri sia estonteco: kiam alvenas la ekstrema momento, malmultaj estas tiuj, kiuj ne demandas sin mem, kio ili fariĝos, ĝar la ideo lasi la vivon senrevene estas iel frakasa. Kiu, efektive, povus rigardi indiferente absolutan, eternan disiĝon je ĝio, kion li amis? Kiu, sen ia terursento, povus vidi malfermiĝi, antaŭ liaj okuloj, la sen-mezuran abismon de la nenio, kien estus entombigitaj por eterne ĝiaj liaj kapabloj, ĝiuj liaj esperoj, kaj diri al si mem: Nu! Post mi, nenio, nenio krom la malplena¼o; ĝio senhelpe elfiniĝas; post kelkaj tagoj mia persono forviþiĝos de la memoro de miaj postvivantoj; tre rapide malaperos ĝia paþosigno de mia irado sur la Tero; eĝ la bono, kiun mi disdonis, estos forgesita de la sendankuloj, kiujn mi helpis; kaj ekzistos nenio, por kompensi miajn penojn, ekzistas nenia alia perspektivo ol jena: mia korpo dentskrapata de vermoj!
+La homo havas instinkte la penson, ke por li ĝio ne forfiniĝas kun la vivo; li sentas timegon antaŭ la nenio; vane li penas stari kontraŭ la penso pri sia estonteco: kiam alvenas la ekstrema momento, malmultaj estas tiuj, kiuj ne demandas sin mem, kio ili fariĝos, ĝar la ideo lasi la vivon senrevene estas iel frakasa. Kiu, efektive, povus rigardi indiferente absolutan, eternan disiĝon je ĝio, kion li amis? Kiu, sen ia terursento, povus vidi malfermiĝi, antaŭ liaj okuloj, la sen-mezuran abismon de la nenio, kien estus entombigitaj por eterne ĝiaj liaj kapabloj, ĝiuj liaj esperoj, kaj diri al si mem: Nu! Post mi, nenio, nenio krom la malplenaĵo; ĝio senhelpe elfiniĝas; post kelkaj tagoj mia persono forviŝiĝos de la memoro de miaj postvivantoj; tre rapide malaperos ĝia paŝosigno de mia irado sur la Tero; eĝ la bono, kiun mi disdonis, estos forgesita de la sendankuloj, kiujn mi helpis; kaj ekzistos nenio, por kompensi miajn penojn, ekzistas nenia alia perspektivo ol jena: mia korpo dentskrapata de vermoj!
 
 Æu tiu ĝi bildo ne estas iel terura kaj glacia? La religio instruas, ke tiel ne povas okazi kaj la prudento tion konfirmas; sed tiu estonta ekzistado – nebuleca kaj nepreciza
 
 – havas nenion, kio kontentigus nian amon al la certeco; jen, kio ĝe multaj naskas dubon. Ni havas animon, sed kio estas tiu animo? Æu ĝi havas ian formon, ian ajn aspekton?
 
-Æu ĝi estas difinita aŭ nedifinita esta¼o? Iuj diras, ke ĝi estas blovo de Dio, aliaj fajrero, aliaj parto de la granda Tuto, la principo de la vivo kaj de la intelekto; sed, kian profiton havigas al ni ĝio ĝi? Kio helpas nin, ke ni havas animon, se, post ĝi tiu vivo, ĝi disfandiĝas en la senlima spaco, kiel la akvogutoj de oceano? Æu la perdo de l’ individueco ne egalvaloras al la nenio? Oni diras ankaŭ, ke ĝi estas nemateria; sed io nemateria ne povas havi difinitajn ampleksojn: por ni ĝi estas nenio. La religio instruas, ke ni estos feliĝaj aŭ malfeliĝaj, laŭ la bono aŭ la malbono, kiun ni faris; sed kia estas tiu feliĝo, nin atendanta en la sino de Dio? Æu ĝi estas la beateco, la eterna adorado, dum kiu ni havas nenian alian okupon, ol eldiri laŭdojn al la Kreinto? Æu la flamoj de l’infero estas reala¼o aŭ figuro?
+Æu ĝi estas difinita aŭ nedifinita estaĵo? Iuj diras, ke ĝi estas blovo de Dio, aliaj fajrero, aliaj parto de la granda Tuto, la principo de la vivo kaj de la intelekto; sed, kian profiton havigas al ni ĝio ĝi? Kio helpas nin, ke ni havas animon, se, post ĝi tiu vivo, ĝi disfandiĝas en la senlima spaco, kiel la akvogutoj de oceano? Æu la perdo de l’ individueco ne egalvaloras al la nenio? Oni diras ankaŭ, ke ĝi estas nemateria; sed io nemateria ne povas havi difinitajn ampleksojn: por ni ĝi estas nenio. La religio instruas, ke ni estos feliĝaj aŭ malfeliĝaj, laŭ la bono aŭ la malbono, kiun ni faris; sed kia estas tiu feliĝo, nin atendanta en la sino de Dio? Æu ĝi estas la beateco, la eterna adorado, dum kiu ni havas nenian alian okupon, ol eldiri laŭdojn al la Kreinto? Æu la flamoj de l’infero estas realaĵo aŭ figuro?
 
-La eklezio mem donas al ĝi ĝi tiun lastan sencon; en kio do konsistas la suferoj en la infero? Kie situacias tiu tur-mentejo? Unuvorte: kion oni faras kaj vidas en tiu mondo, nin ĝiujn atendanta? Oni diras, ke neniu el tie iam revenis, ENKARNIØO DE LA SPIRITOJ
+La eklezio mem donas al ĝi ĝi tiun lastan sencon; en kio do konsistas la suferoj en la infero? Kie situacias tiu tur-mentejo? Unuvorte: kion oni faras kaj vidas en tiu mondo, nin ĝiujn atendanta? Oni diras, ke neniu el tie iam revenis, ENKARNIĜO DE LA SPIRITOJ
 
 
-por ion sciigi. Tio estas eraro; la misio de Spiritismo estas ĝuste, klarigi al ni tiun estontecon, ebligi al ni, ĝis certa grado, ĝin tuþi per la fingro kaj vidi per la okuloj, jam ne per rezonado, sed per faktoj.
+por ion sciigi. Tio estas eraro; la misio de Spiritismo estas ĝuste, klarigi al ni tiun estontecon, ebligi al ni, ĝis certa grado, ĝin tuŝi per la fingro kaj vidi per la okuloj, jam ne per rezonado, sed per faktoj.
 
-Dank’al la komunika¼oj de la Spiritoj, tiu estonteco jam ne estas ia supozo, ia probabla¼o, kiun ĝiu povas mem fantazii, kiun la poetoj beligas per siaj fikcioj aŭ ornamas per trompaj alegoriaj imagoj; tiu estonteco estas evidenta reala¼o, ĝar la transtombaj estuloj mem venas al ni priskribi sian situacion kaj diri, kion ili faras; kaj tiel, ili ebligas al ni, se oni povas tiel diri, ĝeesti ĝiujn okazetojn de ilia nova vivo kaj an-taŭscii nian neeviteblan sorton, laŭ niaj meritoj. Æu estas en tio io kontraŭreligia? Male, ĝar la nekredemuloj tie trovas kredon, kaj la timemuloj refreþigilon por sia fervoro kaj fido. Spiritismo estas do la plej pova helpanto de la religio; kaj, se ĝi ekzistas, tion permesas Dio, por ke ĝi revigligu niajn esperojn þanceliĝantajn kaj rekonduku nin sur la vojon de bono per la perspektivo de la estonteco.
+Dank’al la komunikaĵoj de la Spiritoj, tiu estonteco jam ne estas ia supozo, ia probablaĵo, kiun ĝiu povas mem fantazii, kiun la poetoj beligas per siaj fikcioj aŭ ornamas per trompaj alegoriaj imagoj; tiu estonteco estas evidenta realaĵo, ĝar la transtombaj estuloj mem venas al ni priskribi sian situacion kaj diri, kion ili faras; kaj tiel, ili ebligas al ni, se oni povas tiel diri, ĝeesti ĝiujn okazetojn de ilia nova vivo kaj an-taŭscii nian neeviteblan sorton, laŭ niaj meritoj. Æu estas en tio io kontraŭreligia? Male, ĝar la nekredemuloj tie trovas kredon, kaj la timemuloj refreŝigilon por sia fervoro kaj fido. Spiritismo estas do la plej pova helpanto de la religio; kaj, se ĝi ekzistas, tion permesas Dio, por ke ĝi revigligu niajn esperojn ŝanceliĝantajn kaj rekonduku nin sur la vojon de bono per la perspektivo de la estonteco.
 
 ÆAPITRO III
 
@@ -2791,7 +2787,7 @@ Dank’al la komunika¼oj de la Spiritoj, tiu estonteco jam ne estas ia supozo, 
 
 *morto? *
 
-“Øi fariĝas denove Spirito, tio estas, ĝi revenas al
+“Ĝi fariĝas denove Spirito, tio estas, ĝi revenas al
 
 la mondo de la Spiritoj, kiun ĝi iam provizore forlasis.”
 
@@ -2803,7 +2799,7 @@ estus, se ĝi ne konservus tiun proprecon?”
 
 *— Kiel la animo pruvas sian individuecon, se ĝi jam* *ne havas sian materian korpon? *
 
-“La animo konservas ankoraŭ fluida¼on, ĝian propra¼on, kiun ĝi prenas el la atmosfero de sia planedo kaj kiu donas al ĝi la aspekton de ĝia lasta enkarniĝo, nome la perispiriton.”
+“La animo konservas ankoraŭ fluidaĵon, ĝian propraĵon, kiun ĝi prenas el la atmosfero de sia planedo kaj kiu donas al ĝi la aspekton de ĝia lasta enkarniĝo, nome la perispiriton.”
 
 *— Æu la animo kunportas nenion el ĝi tiu mondo? *
 
@@ -2822,15 +2818,15 @@ aŭ de amareco, laŭ tio, kiel la animo uzis sian vivon; ju pli pura ĝi estas, 
 
 *152. Kian pruvon ni povas ricevi pri la individueco* *de la animo post la morto? *
 
-“Æu vi ne havas tiun pruvon per la komunika¼oj,
+“Æu vi ne havas tiun pruvon per la komunikaĵoj,
 
-kiujn vi ricevas? Se vi ne estas blindaj, vi vidos; se vi ne estas surdaj, vi aŭdos, ĝar tre ofte parolas al vi iu voĝo, kiu malkaþas la ĝeeston de iu estulo ĝe vi.”
+kiujn vi ricevas? Se vi ne estas blindaj, vi vidos; se vi ne estas surdaj, vi aŭdos, ĝar tre ofte parolas al vi iu voĝo, kiu malkaŝas la ĝeeston de iu estulo ĝe vi.”
 
 La homoj, kiuj pensas, ke ĝe la morto la animo revenas al la universa tuto, eraras, se, tiel dirante, ili opinias, ke, simila al akvoguto falanta en oceanon, la animo perdas sian individuecon; tamen ilia opinio estas ĝusta, se ili konsideras la *universan tuton* kiel la aron de la senkorpaj estuloj, ĝar unu el la elementoj de tiu aro estas ĝiu animo aŭ Spirito.
 
 Se la animoj estus kunmiksitaj en la maso, ili havus
 
-do la kvalitojn de la tuto, kaj nenio ilin distingus unujn de la aliaj; ili ne havus intelekton nek kvalitojn proprajn; tamen ni vidas, kontraŭe, ke en ĝiuj siaj komunika¼oj ili elmontras konscion pri sia memo kaj apartan volon. La nekalkulebla diverseco, kiun ili prezentas el ĝiuj vidpunktoj, estas ja la logika sekvo de iliaj individuecoj. Se post la morto ekzistus la tiel nomata granda Tuto, kiu ensorbus en si la individuojn, tiu Tuto estus do unuforma, kaj la komunika¼oj, kiujn ni ricevus el la nevidebla mondo, estus sekve identaj. Sed, ĝar sin manifestas al ni estuloj bonaj kaj malbonaj, kleraj kaj neinstruitaj, feliĝaj kaj malfeliĝaj; kun ĝiaj karakteroj, tio estas, gajaj kaj malgajaj, frivolaj kaj seriozaj, k.a.; tial, estas evidente, ke ili estas malsamaj estuloj.
+do la kvalitojn de la tuto, kaj nenio ilin distingus unujn de la aliaj; ili ne havus intelekton nek kvalitojn proprajn; tamen ni vidas, kontraŭe, ke en ĝiuj siaj komunikaĵoj ili elmontras konscion pri sia memo kaj apartan volon. La nekalkulebla diverseco, kiun ili prezentas el ĝiuj vidpunktoj, estas ja la logika sekvo de iliaj individuecoj. Se post la morto ekzistus la tiel nomata granda Tuto, kiu ensorbus en si la individuojn, tiu Tuto estus do unuforma, kaj la komunikaĵoj, kiujn ni ricevus el la nevidebla mondo, estus sekve identaj. Sed, ĝar sin manifestas al ni estuloj bonaj kaj malbonaj, kleraj kaj neinstruitaj, feliĝaj kaj malfeliĝaj; kun ĝiaj karakteroj, tio estas, gajaj kaj malgajaj, frivolaj kaj seriozaj, k.a.; tial, estas evidente, ke ili estas malsamaj estuloj.
 
 La individueco ankoraŭ plievidentiĝas tiam, kiam tiuj estuloj pruvas sian identecon per nepridiskuteblaj signoj, per konfirmeblaj personaj detaloj rilataj al ilia surtera vivo;
 
@@ -2878,9 +2874,9 @@ REVENO EL LA ENKORPA VIVO AL LA SPIRITA VIVO
 
 “Ne; la animo malligiĝas iom post iom kaj ne liberiĝas kvazaŭ enkaĝigita birdo, subite redonita al libereco.
 
-Tiuj du statoj tuþas unu alian kaj konfuziĝas; tiel, la Spirito iom post iom malimplikiĝas el siaj ligiloj; *ĝi tiuj* *malstreĝiĝas, ne, ĝustadire, þiriĝas. *”
+Tiuj du statoj tuŝas unu alian kaj konfuziĝas; tiel, la Spirito iom post iom malimplikiĝas el siaj ligiloj; *ĝi tiuj* *malstreĝiĝas, ne, ĝustadire, ŝiriĝas. *”
 
-Dum la vivo la Spirito estas ligita al la korpo per sia duonmateria envolva¼o – la perispirito; la morto estas detruo nur de la korpo, kaj ne de tiu dua envolva¼o, kiu disiĝas de la korpo, kiam tie ĝesas la organa vivo. La observado pruvas, ke, ĝe la momento de morto, la liberiĝo de la perispirito ne estas tuj kompleta; ĝi okazas laŭgrade kaj pli aŭ malpli rapide, laŭ la individuo; ĝe kelkaj tiu liberiĝo estas tre rapida, kaj oni povas diri, ke la momento de la morto estas ankaŭ tiu de la liberiĝo, kun intertempo de kelkaj horoj; ĝe aliaj, precipe ĝe tiuj, kies vivo estis *tre materieca* *kaj voluptama, * tiu ellaso estas tre malrapida kaj daŭras iafoje tagojn, semajnojn kaj eĝ monatojn; tio tamen ne signifas, ke en la korpo ankoraŭ restas ia vivoforto, aŭ ke reveno al la vivo estas ebla, sed nuran inklinon reciprokan inter la korpo kaj la Spirito; tiu inklino estas ĝiam proporcia al la graveco, kiun, dum la vivo, la Spirito alligis al la materio.
+Dum la vivo la Spirito estas ligita al la korpo per sia duonmateria envolvaĵo – la perispirito; la morto estas detruo nur de la korpo, kaj ne de tiu dua envolvaĵo, kiu disiĝas de la korpo, kiam tie ĝesas la organa vivo. La observado pruvas, ke, ĝe la momento de morto, la liberiĝo de la perispirito ne estas tuj kompleta; ĝi okazas laŭgrade kaj pli aŭ malpli rapide, laŭ la individuo; ĝe kelkaj tiu liberiĝo estas tre rapida, kaj oni povas diri, ke la momento de la morto estas ankaŭ tiu de la liberiĝo, kun intertempo de kelkaj horoj; ĝe aliaj, precipe ĝe tiuj, kies vivo estis *tre materieca* *kaj voluptama, * tiu ellaso estas tre malrapida kaj daŭras iafoje tagojn, semajnojn kaj eĝ monatojn; tio tamen ne signifas, ke en la korpo ankoraŭ restas ia vivoforto, aŭ ke reveno al la vivo estas ebla, sed nuran inklinon reciprokan inter la korpo kaj la Spirito; tiu inklino estas ĝiam proporcia al la graveco, kiun, dum la vivo, la Spirito alligis al la materio.
 
 Estas, en efektiveco, logike kompreni, ke, ju pli la Spirito identiĝas kun la materio, des pli malfacile li ĝin forlasas; kaj ke la intelekta kaj morala aktiveco, la nobleco de la pensoj, estigas ian komencon de liberiĝo eĝ dum la vivo de l’korpo: kiam la morto alvenas, tiam la liberiĝo okazas preskaŭ tuj.
 
@@ -2895,15 +2891,15 @@ Tiuj observoj ankoraŭ pruvas, ke la ligiteco, en iuj individuoj, inter animo ka
 korpon; al ĝi tiu restas nur la organa vivo. La homo jam ne konscias pri si kaj tamen ankoraŭ restas al li vivbloveto.
 
 
-La korpo estas maþino, kiun la koro funkciigas; ĝi ekzistas dum la koro circuligas la sangon en la vejnoj, kaj por tio ĝi ne bezonas animon.”
+La korpo estas maŝino, kiun la koro funkciigas; ĝi ekzistas dum la koro circuligas la sangon en la vejnoj, kaj por tio ĝi ne bezonas animon.”
 
 *157. Æu, en la momento de la morto, la animo havas* *ian aspiron aŭ ekstazon, kiu igas ĝin duonvidi la mondon,* *kien ĝi estas transironta? *
 
-“Ofte la animo sentas, ke kvazaŭ þiriĝas la ligiloj,
+“Ofte la animo sentas, ke kvazaŭ ŝiriĝas la ligiloj,
 
-ĝin tenantaj ĝe la korpo; *ĝi tiam kiel eble klopodas por* *ilin tute þiri. * Jam parte liberigite el la materio, ĝi vidas la estontecon, etendiĝantan antaŭ ĝi, kaj anticipe ĝuas la staton de Spirito.”
+ĝin tenantaj ĝe la korpo; *ĝi tiam kiel eble klopodas por* *ilin tute ŝiri. * Jam parte liberigite el la materio, ĝi vidas la estontecon, etendiĝantan antaŭ ĝi, kaj anticipe ĝuas la staton de Spirito.”
 
-*158. Æu la ekzemplo pri la raŭpo, kiu unue treniĝas* *sur la tero, poste sin enfermas en la krizalidon en stato* *de þajna morto, post kiu ĝi renaskiĝas por brila ekzistado,* *povas havigi al ni ian ideon pri la surtera vivo, la tombo* *kaj, fine, nia nova ekzistado? *
+*158. Æu la ekzemplo pri la raŭpo, kiu unue treniĝas* *sur la tero, poste sin enfermas en la krizalidon en stato* *de ŝajna morto, post kiu ĝi renaskiĝas por brila ekzistado,* *povas havigi al ni ian ideon pri la surtera vivo, la tombo* *kaj, fine, nia nova ekzistado? *
 
 “En malgrandaj mezuroj. La figuro estas bona;
 
@@ -2964,7 +2960,7 @@ antaŭe komprenis sian situacion; sed la farado de bono kaj la bona konscienco t
 
 Æe la momento de la morto, ĝio estas komence konfuzo: la animo bezonas iom da tempo por sin orienti; ĝi estas kvazaŭ perpleksa, en la stato de iu homo, kiu vekiĝus de profunda dormado kaj penus al si klarigi sian situacion.
 
-La klareco de la ideoj kaj la memoro pri la pasinteco revenas al ĝi laŭ tio, kiel malpliiĝas la influo de la materio, kiun ĝi ¼us forlasis, kaj kiel disbloviĝas la kvazaŭa nebulo, malklariganta ĝiajn pensojn.
+La klareco de la ideoj kaj la memoro pri la pasinteco revenas al ĝi laŭ tio, kiel malpliiĝas la influo de la materio, kiun ĝi ĵus forlasis, kaj kiel disbloviĝas la kvazaŭa nebulo, malklariganta ĝiajn pensojn.
 
 La tempo de konsterniteco, sekvanta la morton, estas
 
@@ -2974,10 +2970,10 @@ Tiu konsterniteco prezentas apartajn cirkonstancojn, laŭ la karaktero de la ind
 
 Æe la perfortaj mortoj, per memmortigo, ekzekuto, akcidento, apopleksio, vundoj k.a., la Spirito estas surprizita, forte ekmiras, kaj ne kredas la morton; tiun iluzion li tenas persiste; kvankam li vidas la korpon kaj scias, ke ĝi estas lia, li ne komprenas, kial li estas for de ĝi; li serĝas siajn karulojn, parolas al ili kaj ne komprenas, kial ili ne atentas lin. Tiu iluzio daŭras ĝis la plena disiĝo de la perispirito.
 
-Nur tiam, la Spirito rekonas sin mem kaj ekscias, ke li jam ne apartenas al la rondo de l’ surteraj vivantoj. Tiu fenomeno estas facile klarigebla. Surprize trafite de la morto, la Spirito estas konfuzita pro la abrupta þanĝo, okazinta en li; por li, morto estas ankoraŭ sinonimo de eldetruo, de nuligo, kaj, ĝar li pensas, vidas kaj aŭdas, tial li kredas, ke li ne estas mortinta. Pligrandigas lian iluzion tio, ke li vidas sin kun ia korpo, kiu, laŭ la formo, estas simila al la antaŭa, sed kies eterecan strukturon li ankoraŭ ne havis tempon por studi; li opinias tiun korpon solida kaj kompakta, kiel la unua; kaj, kiam oni atentigas lin al tio, li miras, ke li ne REVENO EL LA ENKORPA VIVO AL LA SPIRITA VIVO
+Nur tiam, la Spirito rekonas sin mem kaj ekscias, ke li jam ne apartenas al la rondo de l’ surteraj vivantoj. Tiu fenomeno estas facile klarigebla. Surprize trafite de la morto, la Spirito estas konfuzita pro la abrupta ŝanĝo, okazinta en li; por li, morto estas ankoraŭ sinonimo de eldetruo, de nuligo, kaj, ĝar li pensas, vidas kaj aŭdas, tial li kredas, ke li ne estas mortinta. Pligrandigas lian iluzion tio, ke li vidas sin kun ia korpo, kiu, laŭ la formo, estas simila al la antaŭa, sed kies eterecan strukturon li ankoraŭ ne havis tempon por studi; li opinias tiun korpon solida kaj kompakta, kiel la unua; kaj, kiam oni atentigas lin al tio, li miras, ke li ne REVENO EL LA ENKORPA VIVO AL LA SPIRITA VIVO
 
 
-povas sin palpi. Tiu fenomeno estas analoga al tiu, kiu okazas kun la nespertaj somnambuloj, kiuj ne kredas, ke ili estas dormantaj. Por tiuj, la dormado estas sinonimo de ĝeso de funkciado de la kapabloj; nu, ĝar ili vidas kaj pensas libere, tial ili kredas, ke ili ne dormas. Iuj spiritoj prezentas ĝi tiun aspekton, eĝ tiam, kiam la morto ne venis abrupte; sed tiu aparta okazo estas pli ofta ĝe tiuj, kiuj, kvankam malsanaj, ankoraŭ ne pensis pri morto. Oni tiam vidas la kuriozan spektaklon, ke iu Spirito ĝeestas siajn proprajn fu-nebrajn ceremoniojn, kiel se tiuj ĝi koncernus alian personon, kaj pri tio li parolas kvazaŭ pri afero, kiu lin ne tuþas, ĝis la momento, kiam li komprenas la veron.
+povas sin palpi. Tiu fenomeno estas analoga al tiu, kiu okazas kun la nespertaj somnambuloj, kiuj ne kredas, ke ili estas dormantaj. Por tiuj, la dormado estas sinonimo de ĝeso de funkciado de la kapabloj; nu, ĝar ili vidas kaj pensas libere, tial ili kredas, ke ili ne dormas. Iuj spiritoj prezentas ĝi tiun aspekton, eĝ tiam, kiam la morto ne venis abrupte; sed tiu aparta okazo estas pli ofta ĝe tiuj, kiuj, kvankam malsanaj, ankoraŭ ne pensis pri morto. Oni tiam vidas la kuriozan spektaklon, ke iu Spirito ĝeestas siajn proprajn fu-nebrajn ceremoniojn, kiel se tiuj ĝi koncernus alian personon, kaj pri tio li parolas kvazaŭ pri afero, kiu lin ne tuŝas, ĝis la momento, kiam li komprenas la veron.
 
 La konsterniteco, sekvanta la morton, estas neniel peniga por virta homo: por ĝi tiu ĝi estas trankvila kaj tute simila al la impreso post normala vekiĝo. Sed por tiu, kies konscienco ne estas pura, la konsterniteco estas plena de angoro kaj maltrankvileco, kiuj pliiĝas laŭmezure, kiel li sin rekonas.
 
@@ -2992,7 +2988,7 @@ La konsterniteco, sekvanta la morton, estas neniel peniga por virta homo: por ĝ
 
 *– 3. Enkarniĝo en diversaj mondoj. – 4. Iompost-*
 
-*ioma transmigrado. – 5. Sorto de la infanoj post la* *morto. – 6. Seksoj de la Spiritoj. – 7. Parenceco,* *genealogia deveno. – 8. Fizikaj kaj moralaj simila¼oj. *
+*ioma transmigrado. – 5. Sorto de la infanoj post la* *morto. – 6. Seksoj de la Spiritoj. – 7. Parenceco,* *genealogia deveno. – 8. Fizikaj kaj moralaj similaĵoj. *
 
 *– 9. Denaskaj ideoj. *
 
@@ -3016,7 +3012,7 @@ ekzistado.”
 
 asertantaj al vi ion kontraŭan, volas tenadi vin en nescieco, en kiu ili mem troviĝas: jen ilia deziro.”
 
-*— Þajnas, ke de tio rezultas, ke la animo, forlasinte* *la korpon, ekprenas alian; alivorte, ke ĝi eniĝas en novan* *korpon; ĝu ni tiel komprenu tiun principon? *
+*— Ŝajnas, ke de tio rezultas, ke la animo, forlasinte* *la korpon, ekprenas alian; alivorte, ke ĝi eniĝas en novan* *korpon; ĝu ni tiel komprenu tiun principon? *
 
 “Evidente.”
 
@@ -3031,15 +3027,15 @@ sen tio, kie estus justeco?”
 
 *168. Æu la nombro de la enkorpaj ekzistadoj estas* *limigita, aŭ ĝu la Spirito eterne reenkarniĝas? *
 
-“Kun ĝiu nova ekzistado la Spirito faras unu paþon
+“Kun ĝiu nova ekzistado la Spirito faras unu paŝon
 
-antaŭen sur la vojo de l’ progresado; sed, seniĝinte je ĝiaj malpura¼oj, li ne plu bezonas la provojn de enkorpa vivo.”
+antaŭen sur la vojo de l’ progresado; sed, seniĝinte je ĝiaj malpuraĵoj, li ne plu bezonas la provojn de enkorpa vivo.”
 
 *169. Æu la nombro de la enkarniĝoj estas la sama*
 
 *por ĝiuj Spiritoj? *
 
-“Ne; Spirito, kiu rapide iras, þparas al si multe da
+“Ne; Spirito, kiu rapide iras, ŝparas al si multe da
 
 provoj. Tamen tiuj sinsekvaj enkarniĝoj estas ĝiam tre multenombraj, ĝar la progresado havas nenian limon.”
 
@@ -3057,7 +3053,7 @@ krimoj.”
 
 Æiuj spiritoj inklinas al perfekteco, kaj Dio liveras al ili la rimedojn ĝin atingi per la provoj de la enkorpa vivo; per Sia justeco, Li donas al ili la eblon fari, en novaj ekzistadoj, *tion, kion ili ne povis fari aŭ elplenumi ĝe unua provo. *
 
-Ne harmonius kun la justeco, nek kun la boneco de Dio, forpuþi por ĝiam tiujn, kies pliboniĝo eble renkontis barojn, nedependajn de ilia volo kaj devenantajn de la medio mem, en kiu ili troviĝas. Se la sorto de la homo estus neþanĝeble fiksita post la morto, Dio do ne taksus ĝies agojn per sama pesilo kaj ne traktus ĝiujn senpartie.
+Ne harmonius kun la justeco, nek kun la boneco de Dio, forpuŝi por ĝiam tiujn, kies pliboniĝo eble renkontis barojn, nedependajn de ilia volo kaj devenantajn de la medio mem, en kiu ili troviĝas. Se la sorto de la homo estus neŝanĝeble fiksita post la morto, Dio do ne taksus ĝies agojn per sama pesilo kaj ne traktus ĝiujn senpartie.
 
 
 La doktrino pri la reenkarniĝo, tio estas, tiu, laŭ kiu estas konsentataj pluraj sinsekvaj ekzistadoj al la homo, estas la sola konforma al la ideo, kiun ni faras pri la justeco de Dio rilate al la homoj starantaj sur malsupera morala nivelo; la sola, kiu povas klarigi al ni la estontecon kaj firmigi niajn esperojn, ĝar ĝi havigas al ni la rimedon por elpago de niaj eraroj per novaj provoj. Tion la prudento montras kaj la Spiritoj instruas al ni.
@@ -3078,7 +3074,7 @@ Tero ne estas la unua nek la lasta; ĝi estas unu el la plej materiecaj kaj malp
 
 *pasas de unu al alia mondo, aŭ ĝu ĝi povas havi plurajn* *ekzistadojn sur la sama globo? *
 
-“Øi povas revivi plurajn fojojn sur la sama globo,
+“Ĝi povas revivi plurajn fojojn sur la sama globo,
 
 se ĝi ne estos sufiĝe antaŭeniĝinta por transpasi al iu supera globo.”
 
@@ -3109,9 +3105,9 @@ venas por iu misio, per kiu oni progresas tie, kiel en alia ajn mondo.”
 
 *— Æu oni ne estus pli feliĝa, restante kiel Spirito? *
 
-“Ne, tute ne; oni restus sur la sama þtupo, kaj ĝiuj
+“Ne, tute ne; oni restus sur la sama ŝtupo, kaj ĝiuj
 
-deziras paþi al Dio.”
+deziras paŝi al Dio.”
 
 *176. Æu, post sia enkarniĝo en aliaj mondoj, la*
 
@@ -3148,7 +3144,7 @@ deziras paþi al Dio.”
 
 “La Spiritoj povas resti sur la sama nivelo, sed ili
 
-neniam returne paþas; ilia puno estas, ke ili ne antaŭeniras kaj devas rekomenci la misuzitajn ekzistadojn en medio konvena al ilia naturo.”
+neniam returne paŝas; ilia puno estas, ke ili ne antaŭeniras kaj devas rekomenci la misuzitajn ekzistadojn en medio konvena al ilia naturo.”
 
 *— Kiuj estas tiuj, devantaj rekomenci saman ekzistadon? *
 
@@ -3170,22 +3166,22 @@ aliaj malpli progresintaj.”
 
 “Sendube ili havas korpojn, ĝar estas nepre necese,
 
-ke la Spirito estu vestita per ia materio por agi sur la materion, sed tia envolva¼o estas pli aŭ malpli kruda, laŭ la purecogrado atingita; tie estas la diferenco inter la mondoj, kiujn ni devas sinsekve loĝi: estas multe da
+ke la Spirito estu vestita per ia materio por agi sur la materion, sed tia envolvaĵo estas pli aŭ malpli kruda, laŭ la purecogrado atingita; tie estas la diferenco inter la mondoj, kiujn ni devas sinsekve loĝi: estas multe da
 
-loĝejoj en la domo de nia Patro, kaj, sekve, multe da þtupoj en la hierarkio de l’ perfektiĝo. Kelkaj scias tion, kaj pri tio konscias sur la Tero; same al aliaj tute ne okazas.”
+loĝejoj en la domo de nia Patro, kaj, sekve, multe da ŝtupoj en la hierarkio de l’ perfektiĝo. Kelkaj scias tion, kaj pri tio konscias sur la Tero; same al aliaj tute ne okazas.”
 
 *182. Æu ni povas ekzakte koni la fizikan kaj moralan* *staton de aliaj mondoj? *
 
-“Ni, Spiritoj, povas respondi nur laŭ la þtupo, kie
+“Ni, Spiritoj, povas respondi nur laŭ la ŝtupo, kie
 
-vi troviĝas; tio estas, ne bone estas, ke tiajn aferojn ni malkaþu al ĝiuj, ĝar ne ĝiuj estas kapablaj ilmpreni kaj *tiu malkaþo multajn konfuzus. *”
+vi troviĝas; tio estas, ne bone estas, ke tiajn aferojn ni malkaŝu al ĝiuj, ĝar ne ĝiuj estas kapablaj ilmpreni kaj *tiu malkaŝo multajn konfuzus. *”
 
 
-Proporcie kiel la Spirito plipuriĝas, ankaŭ la korpo, kiu lin vestas, alproksimiĝas al la spirita naturo. La materio estas malpli densa kaj jam ne pene treniĝas sur la tersu-pra¼o; la fizikaj bezonoj estas malpli krudaj, kaj la vivaj estuloj ne bezonas sin reciproke buĝadi por sia nutrado. La Spirito estas pli libera kaj havas, pri malproksimaj aferoj, perceptojn de ni nekonatajn; li vidas per la korpaj okuloj tion, kion ni povas vidi nur per la penso.
+Proporcie kiel la Spirito plipuriĝas, ankaŭ la korpo, kiu lin vestas, alproksimiĝas al la spirita naturo. La materio estas malpli densa kaj jam ne pene treniĝas sur la tersu-praĵo; la fizikaj bezonoj estas malpli krudaj, kaj la vivaj estuloj ne bezonas sin reciproke buĝadi por sia nutrado. La Spirito estas pli libera kaj havas, pri malproksimaj aferoj, perceptojn de ni nekonatajn; li vidas per la korpaj okuloj tion, kion ni povas vidi nur per la penso.
 
 La plipuriĝo de la Spiritoj portas moralan perfektiĝon al la homoj, en kiujn ili enkarniĝas. La bestaj pasioj mal-plifortiĝas kaj egoismo cedas lokon al frateca sento. Tial, en la mondoj superaj ol la Tero, militoj ne okazas; malamoj kaj malkonsentoj ne havas pravon de ekzisto, ĝar neniu pensas malutili sian similulon. Dank’ al intuicio pri la estonteco, al la trankvileco, kiun al ili ĝuigas konscienco sen iaj riproĝoj, morto kaŭzas al ili neniom da zorgo: ili vidas ĝin veni sen ia timo kaj ĝin rigardas kiel simplan aliiĝon.
 
-Þajnas, ke la daŭro de la vivo, en la mondoj, estas konforma al la fizika kaj morala supereco, kaj tio estas ja laŭracia. Ju malpli materieca estas la korpo, des malpli facile ĝi ricevas sortoþanĝojn, kiuj ĝin malordigas; ju pli pura estas la Spirito, des malpli da pasioj lnsumas. Tio estas ankoraŭ unu favoro de la Providenco, kiu en tiu maniero deziras malpliigi la suferojn de la Spirito.
+Ŝajnas, ke la daŭro de la vivo, en la mondoj, estas konforma al la fizika kaj morala supereco, kaj tio estas ja laŭracia. Ju malpli materieca estas la korpo, des malpli facile ĝi ricevas sortoŝanĝojn, kiuj ĝin malordigas; ju pli pura estas la Spirito, des malpli da pasioj lnsumas. Tio estas ankoraŭ unu favoro de la Providenco, kiu en tiu maniero deziras malpliigi la suferojn de la Spirito.
 
 *183. Æu, transirinte de unu al alia mondo, la Spirito* *ekvivas novan infanaĝon? *
 
@@ -3214,13 +3210,13 @@ Tiel, la hodiaŭaj rasoj de la Tero iam malaperos kaj
 
 estos anstataŭataj de ĝiam pli perfektaj estuloj; tiuj progresintaj rasoj sekvos la nunan, same kiel ĝi tiu venis post aliaj malpli alte starantaj.
 
-*186. Æu estas mondoj, kie la Spirito, ĝesante loĝi* *materian korpon, havas kiel envolva¼on nur la perispiriton? *
+*186. Æu estas mondoj, kie la Spirito, ĝesante loĝi* *materian korpon, havas kiel envolvaĵon nur la perispiriton? *
 
-“Jes; tiu envolva¼o mem fariĝas tiel etereca, ke, por vi, ĝi kvazaŭ ne ekzistus; tiu estas la stato de la puraj Spiritoj.”
+“Jes; tiu envolvaĵo mem fariĝas tiel etereca, ke, por vi, ĝi kvazaŭ ne ekzistus; tiu estas la stato de la puraj Spiritoj.”
 
-*— De tio, laŭþajne, rezultas, ke ekzistas nenia difinita* *limo inter la stato ĝe la lastaj enkarniĝoj kaj tiu de pura* *Spirito. . . *
+*— De tio, laŭŝajne, rezultas, ke ekzistas nenia difinita* *limo inter la stato ĝe la lastaj enkarniĝoj kaj tiu de pura* *Spirito. . . *
 
-“Jes, tia limo ne ekzistas; la diferenco iom post iom forviþiĝas kaj fariĝas nesentebla, kia estas la transiĝo de nokto en lumtagon.”
+“Jes, tia limo ne ekzistas; la diferenco iom post iom forviŝiĝas kaj fariĝas nesentebla, kia estas la transiĝo de nokto en lumtagon.”
 
 *187. Æu la substanco de la perispirito estas la sama* *sur ĝiuj globoj? *
 
@@ -3236,15 +3232,15 @@ al alia mondo, la Spirito sin tegas per la materio propra al ĝiu el tiuj mondoj
 ( 1 ) Laŭ la Spiritoj, el ĝiuj globoj, konsistigantaj nian planedan sistemon, la *Tero * estas unu el tiuj, kiuj havas fizike kaj morale malpli progresintajn loĝantojn; *Marso * estas malsupera ol ĝi kaj *Jupitero * tre supera, el ĝiuj vidpunktoj. La PLURECO DE LA EKZISTADOJ
 
 
-*S u n o * ne estas mondo loĝata de korpaj esta¼oj, sed kunvenejo de Superaj Spiritoj, kiuj el tie disradias, per la penso, al la aliaj mondoj, kiujn ili regas pere de malpli alte starantaj Spiritoj; kun tiuj ĝi ili komunikiĝas per la universa fluida¼o. Laŭ sia fizika strukturo, la suno estus fonto de elektro; þajnas, ke ĝiuj aliaj sunoj troviĝas en identaj kondiĝoj.
+*S u n o * ne estas mondo loĝata de korpaj estaĵoj, sed kunvenejo de Superaj Spiritoj, kiuj el tie disradias, per la penso, al la aliaj mondoj, kiujn ili regas pere de malpli alte starantaj Spiritoj; kun tiuj ĝi ili komunikiĝas per la universa fluidaĵo. Laŭ sia fizika strukturo, la suno estus fonto de elektro; ŝajnas, ke ĝiuj aliaj sunoj troviĝas en identaj kondiĝoj.
 
 La volumenoj kaj la distancoj, en kiuj tiuj mondoj troviĝas for de la suno, havas nenian nepran rilaton kun ilia rango, ĝar, se estus tiel, Venuso estus pli progresinta ol la Tero, aj Saturno malpli ol Jupitero.
 
-Multaj Spiritoj, animintaj personojn konatajn sur la Tero, diris, ke ili reenkarniĝis en Jupitero, unu el la mondoj plej proksimaj al la perfekteco, kaj miris, ke ili vidis, sur tiu tiel altnivela planedo, homojn, kiujn la ĝenerala opinio, sur la Tero, ne lokis sur la saman þtupon. Tio havas nenion surprizan, se oni pripensas, ke kelkaj Spiritoj, loĝantaj Jupiteron, eble estis senditaj al la Tero por misio, kiu, el la socia vidpunkto, ne havigus al ili la unuan rangon; due, ke, inter sia ekzistado sur la Tero kaj sia nuna en Jupitero, eble ili havis aliajn, per kiuj ili progresis; trie, fine, ke en tiu mondo, kiel en la nia, ekzistas pluraj gradoj da disvolviĝo, kaj ke inter tiuj gradoj povas esti tia distanco, kia, ĝe ni, inter sovaĝulo kaj civilizita homo. Æar iu Spirito loĝas Jupiteron, de tio do ne sekvas, ke li estas sur la nivelo de la plej altaj estuloj de tiu mondo, same kiel oni ne staras nepre sur la nivelo de akademiano nur pro tio, ke oni vivas en Parizo.
+Multaj Spiritoj, animintaj personojn konatajn sur la Tero, diris, ke ili reenkarniĝis en Jupitero, unu el la mondoj plej proksimaj al la perfekteco, kaj miris, ke ili vidis, sur tiu tiel altnivela planedo, homojn, kiujn la ĝenerala opinio, sur la Tero, ne lokis sur la saman ŝtupon. Tio havas nenion surprizan, se oni pripensas, ke kelkaj Spiritoj, loĝantaj Jupiteron, eble estis senditaj al la Tero por misio, kiu, el la socia vidpunkto, ne havigus al ili la unuan rangon; due, ke, inter sia ekzistado sur la Tero kaj sia nuna en Jupitero, eble ili havis aliajn, per kiuj ili progresis; trie, fine, ke en tiu mondo, kiel en la nia, ekzistas pluraj gradoj da disvolviĝo, kaj ke inter tiuj gradoj povas esti tia distanco, kia, ĝe ni, inter sovaĝulo kaj civilizita homo. Æar iu Spirito loĝas Jupiteron, de tio do ne sekvas, ke li estas sur la nivelo de la plej altaj estuloj de tiu mondo, same kiel oni ne staras nepre sur la nivelo de akademiano nur pro tio, ke oni vivas en Parizo.
 
 La kondiĝoj pri grandaĝeco ankaŭ ne estas ĝie la samaj, kiaj sur la Tero, kaj la aĝoj ankaŭ ne estas kompareblaj. La Spirito de iu persono mortinta jam de multaj jaroj diris, ke li estas enkarniĝinta, de ses monatoj, en mondo, kies nomon ni ne konas. Demandite, kian aĝon li havas en tiu mondo, li respondis: “Mi ne povas kalkuli ĝin, ĝar ni ne kalkulas kiel vi; cetere, la vivmaniero ne estas la sama; oni ĝi tie elvolviĝas multe pli rapide; tamen, kvankam mi estas tie jam de ses el viaj monatoj, mi povas diri, ke, rilate la intelekton, mi havas tridek jarojn laŭ la kalkulmaniero sur la Tero.”
 
-Multaj analogaj respondoj estas donitaj de aliaj Spiritoj, kaj tio estas neniel neverþajna. Æu ni ne vidas sur la Tero, ke tiom da bestoj ricevas en kelkaj monatoj sian normalan disvolviĝon? Kial ne okazus same al la homo en aliaj sferoj?
+Multaj analogaj respondoj estas donitaj de aliaj Spiritoj, kaj tio estas neniel neverŝajna. Æu ni ne vidas sur la Tero, ke tiom da bestoj ricevas en kelkaj monatoj sian normalan disvolviĝon? Kial ne okazus same al la homo en aliaj sferoj?
 
 Ni rimarkigu, plie, ke la elvolviĝo, kiun la surteraj homoj havas aĝante tridek jarojn, eble estas nur ia infanaĝo, kompare kun la kresko, kiun li devas atingi. Estas signo de forta
 
@@ -3279,27 +3275,27 @@ animoj; ili portas pasiojn.”
 
 La vivo de la Spirito, en sia tuta daŭro, trapasas tiajn samajn fazojn, kiajn ni vidas en la enkorpa vivo; li iom post iom transiras de la embriostato al la infaneco, kaj de ĝi tiu li venas, per sinsekvaj fazoj, al la plenaĝeco, kiu estas la perfekteco; estas tamen jenaj diferencoj, nome, ke li ne konas malfortiĝon nek kadukecon, kiel en la enkorpa vivo; ke lia vivo, kiu havis komencon, neniam finiĝas; ke li bezonas grandegan tempon, laŭ nia kalkulmaniero, por pasi de la spirita infanaĝo al plena elkresko; kaj ke lia progreso ne fariĝas en unu sola sfero, sed en pluraj mondoj.
 
-La vivo de la Spirito konsistas do el vico da enkorpaj ekzistadoj, el kiuj ĝiu estas por li okazo por unu paþo antaŭen, same kiel ĝiu enkorpa ekzistado konsistas el vico da tagoj, en ĝiu el kiuj la homo pliigas sian sperton kaj instruitecon.
+La vivo de la Spirito konsistas do el vico da enkorpaj ekzistadoj, el kiuj ĝiu estas por li okazo por unu paŝo antaŭen, same kiel ĝiu enkorpa ekzistado konsistas el vico da tagoj, en ĝiu el kiuj la homo pliigas sian sperton kaj instruitecon.
 
 
-miopeco, pri ĝio preni nin por tipoj de la kreita¼aro, kaj estas sur tre malaltan nivelon loki Dion, kredi, ke, krom ni, nenio ekzistas, kio estus ebla al Li.
+miopeco, pri ĝio preni nin por tipoj de la kreitaĵaro, kaj estas sur tre malaltan nivelon loki Dion, kredi, ke, krom ni, nenio ekzistas, kio estus ebla al Li.
 
 
 Sed, same kiel en la vivo de la homo kelkaj tagoj estas sen-fruktaj, en tiu de la Spirito kelkaj enkorpaj ekzistadoj estas senrezultaj, kiam li ne scias tiri el ili profiton.
 
 *192. Æu, ekde ĝi tiu vivo, per perfekta konduto, *
 
-*oni povas tuj transsalti ĝiujn þtupojn kaj fariĝi pura* *Spirito, ne paþante sur la interaj niveloj? *
+*oni povas tuj transsalti ĝiujn ŝtupojn kaj fariĝi pura* *Spirito, ne paŝante sur la interaj niveloj? *
 
 “Ne, ĝar tio, kion la homo opinias perfekta, estas
 
-ankoraŭ malproksima de la perfekteco; ekzistas kvalitoj, kiujn li tute ne konas kaj kiujn li neniel komprenas. Li povas esti tiel perfekta, kiel tion ebligas lia tera naturo, sed tio ne estas la absoluta perfekteco. Infano, kiel ajn frumatura ĝi estas, devas travivi junaĝon, antaŭ ol veni al matureco; tiel same, malsanulo trapasas la fazon de resaniĝado, antaŭ ol tute rericevi la sanon. Krom tio, la Spirito devas antaŭenpaþi pri scio kaj moraleco; se li progresis en unu sola direkto, li devas progresi en la dua, por atingi la supron de la þtuparo; sed, ju pli antaŭen la homo iras dum sia nuna vivo, des malpli daŭraj kaj penigaj estos liaj sekvantaj provoj.”
+ankoraŭ malproksima de la perfekteco; ekzistas kvalitoj, kiujn li tute ne konas kaj kiujn li neniel komprenas. Li povas esti tiel perfekta, kiel tion ebligas lia tera naturo, sed tio ne estas la absoluta perfekteco. Infano, kiel ajn frumatura ĝi estas, devas travivi junaĝon, antaŭ ol veni al matureco; tiel same, malsanulo trapasas la fazon de resaniĝado, antaŭ ol tute rericevi la sanon. Krom tio, la Spirito devas antaŭenpaŝi pri scio kaj moraleco; se li progresis en unu sola direkto, li devas progresi en la dua, por atingi la supron de la ŝtuparo; sed, ju pli antaŭen la homo iras dum sia nuna vivo, des malpli daŭraj kaj penigaj estos liaj sekvantaj provoj.”
 
 *— Æu la homo povas almenaŭ certigi al si, ekde ĝi* *tiu vivo, malpli amaran estontan ekzistadon? *
 
 “Jes, sendube; li povas malpliigi la longecon kaj la
 
-malfacila¼ojn de sia vojo. *Nur la maldiligenta restadas* *ĝiam sur la sama loko. *”
+malfacilaĵojn de sia vojo. *Nur la maldiligenta restadas* *ĝiam sur la sama loko. *”
 
 *193. Æu iu homo povas, en siaj novaj ekzistadoj, *
 
@@ -3319,7 +3315,7 @@ malfacila¼ojn de sia vojo. *Nur la maldiligenta restadas* *ĝiam sur la sama lo
 
 “Jes, se ĝi pentis: en ĝi tiu okazo, tio estas rekompenco.”
 
-La irado de la Spiritoj estas ĝiam progresa, neniam re-gresa; ili iom post iom altiĝas en la hierarkio kaj neniam defalas de la þtupo, kiun ili jam atingis. En siaj pluraj
+La irado de la Spiritoj estas ĝiam progresa, neniam re-gresa; ili iom post iom altiĝas en la hierarkio kaj neniam defalas de la ŝtupo, kiun ili jam atingis. En siaj pluraj
 
 
 enkorpaj ekzistadoj, ili povas malsupreniri kiel homoj, sed ne kiel Spiritoj. Kaj tiel, la animo de iu altpotenculo de la Tero povas poste enkorpiĝi en plej malaltrangan metiiston, kaj kontraŭe, ĝar la pozicioj en la homa socio estas ofte kontraŭproporciaj al la grado de la moralaj sentoj. Herodo estis reĝo kaj Jesuo estis ĝarpentisto.
@@ -3328,7 +3324,7 @@ enkorpaj ekzistadoj, ili povas malsupreniri kiel homoj, sed ne kiel Spiritoj. Ka
 
 “Kiu tiel pensas, tiu kredas nenion; la ekpenso mem
 
-pri ia eterna puno lin ankaŭ ne bridas, ĝar lia prudento repuþas tian punon, kaj tiu ekpenso kondukas al absoluta nekredemo. Se estus pasintatempe uzataj nur raciaj
+pri ia eterna puno lin ankaŭ ne bridas, ĝar lia prudento repuŝas tian punon, kaj tiu ekpenso kondukas al absoluta nekredemo. Se estus pasintatempe uzataj nur raciaj
 
 rimedoj, por direkti la homojn, ne ekzistus tiom da
 
@@ -3336,7 +3332,7 @@ skeptikuloj. Neperfekta Spirito povas, efektive, tiel pensi, kiel vi diras, dum 
 
 La homo, troviĝanta en malbona pozicio, deziras ĝin
 
-þanĝi kiel eble plej rapide. Tiu, kiu estas konvinkita, ke la suferoj en ĝi tiu vivo rezultas de liaj neperfekta¼oj, penos certigi al si novan malpli ĝagrenan vivon; kaj ĝi tiu penso lin deklinos de la vojo de malbono pli rapide, ol la penso pri la eterna fajro, kiun li ne kredas.
+ŝanĝi kiel eble plej rapide. Tiu, kiu estas konvinkita, ke la suferoj en ĝi tiu vivo rezultas de liaj neperfektaĵoj, penos certigi al si novan malpli ĝagrenan vivon; kaj ĝi tiu penso lin deklinos de la vojo de malbono pli rapide, ol la penso pri la eterna fajro, kiun li ne kredas.
 
 *196. Æar la Spiritoj ne povas perfektiĝi krom per* *la afliktoj de la enkorpa ekzistado, ĝu do sekvas, ke la* *materia vivo estas ia * elpurigejo * aŭ * fandilo *, kiun la estuloj* *de la spirita mondo devas trapasi por veni al la perfekteco? *
 
@@ -3353,7 +3349,7 @@ putras: jen la tuta demando.”
 
 En la suko de l’ vinbero ni trovas materian komparon
 
-inter la sinsekvaj gradoj de la puriĝado de la animo. Tiu suko enhavas fluida¼on, nome alkoholon; sed ĝi tiu estas malfortigita de granda nombro da fremdaj substancoj, modifantaj ties esencon; la alkoholo atingas sian absolutan purecon nur post ripetataj distiladoj, ĝe ĝiu el kiuj ĝi seniĝas je iu malpura¼o.
+inter la sinsekvaj gradoj de la puriĝado de la animo. Tiu suko enhavas fluidaĵon, nome alkoholon; sed ĝi tiu estas malfortigita de granda nombro da fremdaj substancoj, modifantaj ties esencon; la alkoholo atingas sian absolutan purecon nur post ripetataj distiladoj, ĝe ĝiu el kiuj ĝi seniĝas je iu malpuraĵo.
 
 La distililo estas la korpo, kien la animo devas eniri por sin purigi; la fremdaj substancoj estas kvazaŭ la perispirito, kiu ankaŭ sin purigas, proporcie kiel la Spirito alproksimiĝas al la perfekteco.
 
@@ -3363,7 +3359,7 @@ La distililo estas la korpo, kien la animo devas eniri por sin purigi; la fremda
 
 “Iafoje li estas eĝ multe pli progresinta, ĝar li eble vivis multe pli kaj posedas pli da sperto, precipe se li progresis.”
 
-*— Æu do la Spirito de iu infano povas stari sur þtupo* *pli alta, ol tiu de ĝia patro mem? *
+*— Æu do la Spirito de iu infano povas stari sur ŝtupo* *pli alta, ol tiu de ĝia patro mem? *
 
 “Tio estas tre ofta; ĝu vi tion ne vidas tiom da fojoj sur la Tero?”
 
@@ -3388,11 +3384,11 @@ Spirito enkarniĝinta en ĝin, la kompletigo de iu antaŭa ekzistado, interrompi
 
 “Li rekomencas nova ekzistadon.”
 
-Se la homo havus unu solan ekzistadon, kaj se, post ĝi tiu, lia estonta sorto estus por ĝiam fiksita, kian strangan meriton havus la duono de l’ homa gento, mortanta ĝe infanaĝo, por, sen ia peno, ĝui la eternan feliĝon? Kun kia rajto tiu duono estus sendevigita elporti la ofte tiel akrajn kondiĝojn, trudatajn al la alia duono? Tia aranĝo de la aferoj ne povus konformiĝi al la justeco de Dio. Per la reenkarniĝado estas egaleco por ĝiuj; la estonteco apartenas al ĝiuj, sen ia escepto aŭ favoro al iu ajn; la trenpaþaj povas plendi nur kontraŭ si mem. La homo devas ricevi la meriton de siaj agoj, ĝar li por tiuj respondas.
+Se la homo havus unu solan ekzistadon, kaj se, post ĝi tiu, lia estonta sorto estus por ĝiam fiksita, kian strangan meriton havus la duono de l’ homa gento, mortanta ĝe infanaĝo, por, sen ia peno, ĝui la eternan feliĝon? Kun kia rajto tiu duono estus sendevigita elporti la ofte tiel akrajn kondiĝojn, trudatajn al la alia duono? Tia aranĝo de la aferoj ne povus konformiĝi al la justeco de Dio. Per la reenkarniĝado estas egaleco por ĝiuj; la estonteco apartenas al ĝiuj, sen ia escepto aŭ favoro al iu ajn; la trenpaŝaj povas plendi nur kontraŭ si mem. La homo devas ricevi la meriton de siaj agoj, ĝar li por tiuj respondas.
 
 Cetere, ne estas racie konsideri la infanaĝon normala stato de senkulpeco. Æu ni ne vidas infanojn kun la plej fiaj instinktoj, en aĝo, kiun la edukado ankoraŭ ne povis influi?
 
-Æu ni ne vidas kelkajn, kiuj ĝe sia naskiĝo, kvazaŭ kunportas hipokritecon, perfidemon, eĝ la instinkton de þtelo kaj murdo, spite al la bonaj ekzemploj ilin ĝirkaŭantaj? La civila leĝo deklaras ilin senkulpaj pro siaj krimoj, ĝar ĝi rekonas, ke ili kondutas sensaĝe; kaj ĝi ja pravas, ĝar, efektive, infanoj kondutas prefere laŭ sia instinkto, ol laŭ antaŭdecidita intenco; sed, de kie povas deveni tiuj instinktoj tiel malsamaj ĝe infanoj samaĝaj, egale edukataj kaj elmetataj al samaj influoj? De kie venas tia tro frua malico, se ne de la malsupereco de la Spirito, ĝar la edukado ja neniel influis? Malvirtaj infanoj estas tiaj, ĝar iliaj Spiritoj estas malmulte progresintaj; kaj tial, ili suferas la sekvojn, ne de siaj infanaj agoj, sed de tiuj faritaj dum antaŭaj ekzistadoj; tial, la leĝo estas la sama por ĝiuj kaj la justeco de Dio ĝiujn ampleksas.
+Æu ni ne vidas kelkajn, kiuj ĝe sia naskiĝo, kvazaŭ kunportas hipokritecon, perfidemon, eĝ la instinkton de ŝtelo kaj murdo, spite al la bonaj ekzemploj ilin ĝirkaŭantaj? La civila leĝo deklaras ilin senkulpaj pro siaj krimoj, ĝar ĝi rekonas, ke ili kondutas sensaĝe; kaj ĝi ja pravas, ĝar, efektive, infanoj kondutas prefere laŭ sia instinkto, ol laŭ antaŭdecidita intenco; sed, de kie povas deveni tiuj instinktoj tiel malsamaj ĝe infanoj samaĝaj, egale edukataj kaj elmetataj al samaj influoj? De kie venas tia tro frua malico, se ne de la malsupereco de la Spirito, ĝar la edukado ja neniel influis? Malvirtaj infanoj estas tiaj, ĝar iliaj Spiritoj estas malmulte progresintaj; kaj tial, ili suferas la sekvojn, ne de siaj infanaj agoj, sed de tiuj faritaj dum antaŭaj ekzistadoj; tial, la leĝo estas la sama por ĝiuj kaj la justeco de Dio ĝiujn ampleksas.
 
 
 ## **Sekso de la Spiritoj**
@@ -3409,7 +3405,7 @@ fiziologia konstruo. Ekzistas inter ili amo kaj simpatio, sed fonditaj sur simil
 
 *202. Æu, kiam la Spirito estas nur Spirito, li preferas* *eniĝi en korpon de viro aŭ en tiun de virino? *
 
-“Tio malmulte tuþas la Spiriton: ĝi dependas de la
+“Tio malmulte tuŝas la Spiriton: ĝi dependas de la
 
 provoj, kiujn li devas elporti.”
 
@@ -3425,9 +3421,9 @@ La Spiritoj enkarniĝas en virojn aŭ virinojn pro tio, ke ili ne havas sekson; 
 
 “Ne povas esti alie. La sinsekvado de la enkorpaj
 
-ekzistadoj estigas, inter la Spiritoj, ligilojn, kiuj havas sian originon en iliaj antaŭaj ekzistadoj; de tio ekestas ofte simpatioj inter vi kaj iuj Spiritoj þajne fremdaj al vi.”
+ekzistadoj estigas, inter la Spiritoj, ligilojn, kiuj havas sian originon en iliaj antaŭaj ekzistadoj; de tio ekestas ofte simpatioj inter vi kaj iuj Spiritoj ŝajne fremdaj al vi.”
 
-*205. En la okuloj de kelkaj personoj, la doktrino* *pri la reenkarniĝo þajnas detrui la familioligilojn, ĝar tiu*
+*205. En la okuloj de kelkaj personoj, la doktrino* *pri la reenkarniĝo ŝajnas detrui la familioligilojn, ĝar tiu*
 
 
 *doktrino asertas, ke tiuj ligiloj originas de tempo antaŭ* *la nuna ekzistado. . . *
@@ -3442,15 +3438,15 @@ Se la parenceco estas ja fondita sur antaŭaj estimoj, la ligiloj inter la anoj 
 
 la malhumilecon: kion la plimulto opinias honorinda ĝe siaj prauloj, tio estas la titoloj, la pozicio kaj la riĝeco.
 
-Iu hontus, ke lia avo estis honesta þuisto; sed li fierus, se li devenus de diboĝa nobelo. Tamen, kion ajn oni diras aŭ faras, neniu malhelpos, ke la aferoj estu tiaj, kiaj ili estas, ĝar Dio ne konformigis la leĝojn de la Naturo al la vantamo de la homoj.”
+Iu hontus, ke lia avo estis honesta ŝuisto; sed li fierus, se li devenus de diboĝa nobelo. Tamen, kion ajn oni diras aŭ faras, neniu malhelpos, ke la aferoj estu tiaj, kiaj ili estas, ĝar Dio ne konformigis la leĝojn de la Naturo al la vantamo de la homoj.”
 
 *206. Æar ekzistas nenia devenrilato inter la Spiritoj* *de la anoj de unu sama familio, ĝu la kulto por la* *prapatroj estas do ridinda afero? *
 
 “Certe ne, ĝar estas ĝiam agrable aparteni al familio, en kiun enkarniĝis altaj Spiritoj. Kvankam la Spiritoj ne devenas unuj de aliaj, tamen ili nepre estimas tiujn, al ili altenatajn per familioligiloj; ilin ofte altiras al iu familio simpatio aŭ antaŭaj ligiloj; sed, estu certaj, la Spiritojn de viaj prapatroj neniom honoras la kulto, kiun vi al ili faras pro fiero; iliaj meritoj falas sur vin nur tiam, kiam vi klopodas por sekvi la bonajn ekzemplojn, kiujn ili donis al vi; nur tiam via memoro povas esti al ili ne nur plaĝa, sed ankaŭ utila.”
 
-**Fizikaj kaj moralaj simila¼oj**
+**Fizikaj kaj moralaj similaĵoj**
 
-*207. La gepatroj heredigas al siaj idoj ian fizikan* *simila¼on; ĝu ili heredigas ankaŭ ian moralan simila¼on? *
+*207. La gepatroj heredigas al siaj idoj ian fizikan* *similaĵon; ĝu ili heredigas ankaŭ ian moralan similaĵon? *
 
 
 “Ne, ĝar gepatroj kaj idoj havas malsamajn animojn
@@ -3459,7 +3455,7 @@ aŭ Spiritojn. Korpo devenas de korpo, sed Spirito ne
 
 devenas de Spirito. Æe la samrasanoj estas sole sangsameco.”
 
-*— El kio originas la moralaj simila¼oj, kelkafoje* *ekzistantaj inter geopatroj kaj ties idoj? *
+*— El kio originas la moralaj similaĵoj, kelkafoje* *ekzistantaj inter geopatroj kaj ties idoj? *
 
 “Tiuj estas reciproke simpatiantaj Spiritoj, altirataj, unuj al la aliaj, de la simileco de siaj inklinoj mem.”
 
@@ -3486,7 +3482,7 @@ al ili konfiditan: tio estas ilia devo; malbonaj idoj estas provo por siaj gepat
 *212. Æu en la individuoj, kies korpoj estas kunligitaj* *kaj havas kelkajn komunajn organojn, estas du Spiritoj,* *aŭ alivorte, du animoj? *
 
 
-“Jes, sed tiel similaj, ke ili preskaŭ ĝiam þajnas al vi unu sola.”
+“Jes, sed tiel similaj, ke ili preskaŭ ĝiam ŝajnas al vi unu sola.”
 
 *213. Æar la Spiritoj enkarniĝas en dunaskitojn pro* *simpatio, de kio venas la malamo kelkafoje konstatata* *inter ili? *
 
@@ -3516,7 +3512,7 @@ bonaj, noblaj Spiritoj elektas por enkarniĝo kruelan, fian popolon? Ne; la Spir
 
 “Jes, tio povas okazi; sed, progresinte, li aliiĝas.
 
-Ankaŭ lia socia pozicio povas jam ne esti la sama; se el mastro li fariĝas sklavo, liaj gustoj estas tute malsamaj, kaj vi lin apenaŭ rekonas. Æar la Spirito estas la sama en siaj pluraj enkarniĝoj, liaj manifestiĝoj povas tial prezenti inter si analoga¼ojn, tamen modifitajn de la kutimoj de lia nova pozicio, ĝis rimarkinda perfektiĝo PLURECO DE LA EKZISTADOJ
+Ankaŭ lia socia pozicio povas jam ne esti la sama; se el mastro li fariĝas sklavo, liaj gustoj estas tute malsamaj, kaj vi lin apenaŭ rekonas. Æar la Spirito estas la sama en siaj pluraj enkarniĝoj, liaj manifestiĝoj povas tial prezenti inter si analogaĵojn, tamen modifitajn de la kutimoj de lia nova pozicio, ĝis rimarkinda perfektiĝo PLURECO DE LA EKZISTADOJ
 
 
 tute aliigos lian karakteron; ĝar, anstataŭ fiera kaj malbona, li povas esti humila kaj bonkora, se li pentis.”
@@ -3533,11 +3529,11 @@ Treege malbela homo havas ĝiam ion, kio faras lin plaĝe-miena, se li entenas b
 
 aliflanke, ekzistas tre belaj vizaĝoj, pri kiuj vi ekhavas nenian senton, aŭ kontraŭ kiuj vi eksentas eĝ abomenon.
 
-Vi eble kredas, ke nur belstrukturaj korpoj estas envolva¼oj de perfektaj Spiritoj; sed rimarku, ke vi ĝiutage renkontas noblajn homojn sub monstraj ekstera¼oj. Eĝ
+Vi eble kredas, ke nur belstrukturaj korpoj estas envolvaĵoj de perfektaj Spiritoj; sed rimarku, ke vi ĝiutage renkontas noblajn homojn sub monstraj eksteraĵoj. Eĝ
 
 tiam, kiam ne ekzistas forta simileco inter vizaĝaj trajtoj, la egaleco de gustoj kaj inklinoj povas do naski la tiel nomatan familiomienon.”
 
-La korpo, kiu vestas la animon en nova enkarniĝo, nenian *nepran * analogion havas kun tiu, kiun la animo iam forlasis, ĝar la animo ĝin prenis eble el alia trunko; estus tial absurdo konkludi, ke en la sinsekvado de la ekzistadoj, estus ia korpa simileco, kiu estus nur hazarda. Tamen la kvalitoj de la Spirito ofte modifas la organojn, al li servant-ajn por liaj manifestoj, kaj stampas sur la vizaĝo, eĝ sur la gestoj, ian distingilon. Efektive, sub la plej modesta vesto oni povas malkovri esprimon de grandeco kaj digno, dum, sub la mantelo de potenca suvereno, oni iafoje vidas esprimon de malnobleco kaj malvirto. Kelkaj personoj, devenintaj de malaltega pozicio, akiras senpene la kutimojn kaj manierojn de la socio, kaj tial þajnas, ke ili tie denove *renkontas * sian elementon; aliaj, malgraŭ sia deveno kaj edukado, kvazaŭ sentas sin fremdaj kaj konfuzitaj en tiu rondo. Kiel klarigi ĝi tiun fakton, alie ol tiel, ke ĝi estas kopio de la antaŭa pozicio de la Spirito?
+La korpo, kiu vestas la animon en nova enkarniĝo, nenian *nepran * analogion havas kun tiu, kiun la animo iam forlasis, ĝar la animo ĝin prenis eble el alia trunko; estus tial absurdo konkludi, ke en la sinsekvado de la ekzistadoj, estus ia korpa simileco, kiu estus nur hazarda. Tamen la kvalitoj de la Spirito ofte modifas la organojn, al li servant-ajn por liaj manifestoj, kaj stampas sur la vizaĝo, eĝ sur la gestoj, ian distingilon. Efektive, sub la plej modesta vesto oni povas malkovri esprimon de grandeco kaj digno, dum, sub la mantelo de potenca suvereno, oni iafoje vidas esprimon de malnobleco kaj malvirto. Kelkaj personoj, devenintaj de malaltega pozicio, akiras senpene la kutimojn kaj manierojn de la socio, kaj tial ŝajnas, ke ili tie denove *renkontas * sian elementon; aliaj, malgraŭ sia deveno kaj edukado, kvazaŭ sentas sin fremdaj kaj konfuzitaj en tiu rondo. Kiel klarigi ĝi tiun fakton, alie ol tiel, ke ĝi estas kopio de la antaŭa pozicio de la Spirito?
 
 
 ## **Denaskaj ideoj**
@@ -3566,7 +3562,7 @@ pozicioj estas iafoje tre malsamaj, kaj la Spirito eble progresis dum la tempo i
 
 “Memoro de la pasinteco; antaŭa progreso de la
 
-animo, sed pri kiu la individuo ne konscias. El kio, laŭ via opinio, venus tiaj kapabloj? La korpo þanĝiĝas, sed la Spirito estas la sama, kvankam li þanĝas sian veston.”
+animo, sed pri kiu la individuo ne konscias. El kio, laŭ via opinio, venus tiaj kapabloj? La korpo ŝanĝiĝas, sed la Spirito estas la sama, kvankam li ŝanĝas sian veston.”
 
 *220. Kiam iu Spirito translokiĝas en alian korpon,* *ĝu li povas perdi iujn intelektajn kapablojn, ekzemple:* *jam ne senti guston por la artoj? *
 
@@ -3600,7 +3596,7 @@ Konservante la intuicion pri sia spirita stato, la Spirito havas instinktan kons
 
 222. La dogmo de la reenkarniĝado, diras kelkaj
 
-personoj, ne estas nova; jam Pitagoro ĝin akceptis. Ni neniam diris, ke la spiritisma doktrino estas moderna elpensa¼o; kiel leĝo de la Naturo, Spiritismo certe ekzistas ekde la origino de la tempo, kaj ĝiam, en ĝi tiu libro, ni penadis elmontri, ke oni trovas postesignojn de tiu
+personoj, ne estas nova; jam Pitagoro ĝin akceptis. Ni neniam diris, ke la spiritisma doktrino estas moderna elpensaĵo; kiel leĝo de la Naturo, Spiritismo certe ekzistas ekde la origino de la tempo, kaj ĝiam, en ĝi tiu libro, ni penadis elmontri, ke oni trovas postesignojn de tiu
 
 doktrino en la plej malproksima antikveco. Pitagoro, kiel sciate, ne estis la aŭtoro de la sistemo pri la metempsikozo; li ĝi tiun ektrovis ĝe la hindaj filozofoj kaj en Egiptujo, kie ĝi ekzistadis jam de nememorebla dato. La ideo pri la transmigrado de la animoj estis do vulgara kredo, akceptata de la plej eminentaj homoj. Kiel ĝi venis al ili? Æu per revelacio aŭ per intuicio? Ni tion ne scias; sed, ne grave kiel, iu ideo ne trapasas la aĝojn kaj ne sukcesas esti adoptata de eminentaj intelektuloj, se ĝi ne havas seriozan fundamenton. La malnoveco de tiu
 
@@ -3610,16 +3606,16 @@ Tamen, kiel ankaŭ sciate, ekzistas inter la metempsikozo, akceptata de la antik
 
 Instruante la dogmon de la plureco de l’enkorpaj
 
-ekzistadoj, la Spiritoj do refreþigas doktrinon jam ekzis-KONSIDEROJ PRI LA PLURECO DE LA EKZISTADOJ
+ekzistadoj, la Spiritoj do refreŝigas doktrinon jam ekzis-KONSIDEROJ PRI LA PLURECO DE LA EKZISTADOJ
 
 
 tantan dum la unua aĝo de la mondo kaj konservatan
 
-ĝis niaj tagoj en la intima penso de multaj homoj; sed la Spiritoj ĝin prezentas al ni de vidpunkto plu racia, pli konforma al la gradaj leĝoj de la Naturo kaj pli akorda kun la saĝeco de l’ Kreinto, sen la akcesora¼oj de la superstiĝo. Notinda cirkonstanco estas tio, ke ne estas legata nur en ĝi tiu libro tio, kion ili instruadis en la laste pasintaj jaroj: antaŭ la publikigo de ĝi tiu verko, nombraj samspecaj komunika¼oj estis ricevitaj en pluraj
+ĝis niaj tagoj en la intima penso de multaj homoj; sed la Spiritoj ĝin prezentas al ni de vidpunkto plu racia, pli konforma al la gradaj leĝoj de la Naturo kaj pli akorda kun la saĝeco de l’ Kreinto, sen la akcesoraĵoj de la superstiĝo. Notinda cirkonstanco estas tio, ke ne estas legata nur en ĝi tiu libro tio, kion ili instruadis en la laste pasintaj jaroj: antaŭ la publikigo de ĝi tiu verko, nombraj samspecaj komunikaĵoj estis ricevitaj en pluraj
 
 landoj, kaj ili poste refariĝadis en rimarkinda maniero.
 
-Estus nun eble la oportuna okazo por ĝi tie ekzameni, kial ne ĝiuj Spiritoj þajnas interakordi pri tiu ĝi punkto; ni poste revenos al ĝi.
+Estus nun eble la oportuna okazo por ĝi tie ekzameni, kial ne ĝiuj Spiritoj ŝajnas interakordi pri tiu ĝi punkto; ni poste revenos al ĝi.
 
 Ni ekzamenu la aferon tra alia prismo, apartigante
 
@@ -3627,29 +3623,29 @@ Ni ekzamenu la aferon tra alia prismo, apartigante
 
 Ni loku nin provizore sur neŭtrala kampo, tio estas, ni konsentu egalan probablecon al la hipotezo pri la plureco kaj al tiu pri la unueco de la enkorpaj ekzistadoj; kaj ni vidu, al kiu flanko nin klinos la racio kaj nia intereso mem.
 
-Kelkaj personoj forpuþas la ideon pri la reenkarniĝado pro la sola motivo, ke ĝi ne konvenas al ili: ili diras, ke jam al ili sufiĝas unu ekzistado kaj ke ili ne dezirus komenci alian similan; estas eĝ homoj, kiujn la sola ekpenso, reaperi sur la Tero, rabiigas de indignego.
+Kelkaj personoj forpuŝas la ideon pri la reenkarniĝado pro la sola motivo, ke ĝi ne konvenas al ili: ili diras, ke jam al ili sufiĝas unu ekzistado kaj ke ili ne dezirus komenci alian similan; estas eĝ homoj, kiujn la sola ekpenso, reaperi sur la Tero, rabiigas de indignego.
 
 Nur pri unu afero ni ilin demandas, nome: ĝu ili pensas, ke Dio aŭdis ilian opinion kaj konsultis iliajn gustojn, por starigi la leĝojn de la universo. Nu, unu estas vera el la du jenaj hipotezoj: la reenkarniĝado aŭ ekzistas, aŭ ne ekzistas. Se ĝi ekzistas, oni do ĝin vane kontraŭbatalos; oni ja devas sin submeti al ĝi, kaj Dio petos nenies
 
-permeson por tiel agi. Þajnas al ni, ke ni aŭdas malsanulon diri: “hodiaŭ mi multe suferis, kaj mi ne volas morgaŭ suferi plu”. Kiom ajn granda estas lia malbona humoro, li devas ne malpli suferi la morgaŭon kaj la sekvantajn
+permeson por tiel agi. Ŝajnas al ni, ke ni aŭdas malsanulon diri: “hodiaŭ mi multe suferis, kaj mi ne volas morgaŭ suferi plu”. Kiom ajn granda estas lia malbona humoro, li devas ne malpli suferi la morgaŭon kaj la sekvantajn
 
 
-tagojn, ĝis li tute resaniĝos. Se tiuj personoj devas korpe revivi, ili nepre revivos kaj reenkarniĝos; ili vane ribelus, same kiel knabo, ne volanta iri al lernejo, aŭ kondamnito, en malliberejon, devas senrimede obei. Tiaj kontraŭdiroj estas tro naivaj por indi seriozan ekzamenon. Ni tamen diros al tiuj personoj, por ilin trankviligi, ke la spiritisma doktrino pri la reenkarniĝado ne estas tiel terura kiel þajnas, kaj ke, se ili ĝin profunde studus, ili ĝin ne tiel timus; ili scius, ke la kondiĝoj de tiu nova ekzistado dependas nur de ili mem: tiu ekzistado estos feliĝa aŭ malfeliĝa, laŭ iliaj faroj en tiu ĝi mondo; Kaj ke *ili povas,* *en ĝi tiu vivo, leviĝi tiel alten, ke ili ne bezonas timi refali* *en la þlimon. *
+tagojn, ĝis li tute resaniĝos. Se tiuj personoj devas korpe revivi, ili nepre revivos kaj reenkarniĝos; ili vane ribelus, same kiel knabo, ne volanta iri al lernejo, aŭ kondamnito, en malliberejon, devas senrimede obei. Tiaj kontraŭdiroj estas tro naivaj por indi seriozan ekzamenon. Ni tamen diros al tiuj personoj, por ilin trankviligi, ke la spiritisma doktrino pri la reenkarniĝado ne estas tiel terura kiel ŝajnas, kaj ke, se ili ĝin profunde studus, ili ĝin ne tiel timus; ili scius, ke la kondiĝoj de tiu nova ekzistado dependas nur de ili mem: tiu ekzistado estos feliĝa aŭ malfeliĝa, laŭ iliaj faroj en tiu ĝi mondo; Kaj ke *ili povas,* *en ĝi tiu vivo, leviĝi tiel alten, ke ili ne bezonas timi refali* *en la ŝlimon. *
 
 Ni supozas, ke ni parolas al personoj, kredantaj ian
 
-ajn estontecon post la morto, kaj ne al tiuj, preferantaj la nenion kiel perspektivon, nek al tiuj, asertantaj, ke la animo dissolviĝos en la universa tuta¼o, kiel la pluvogutoj en oceano, kio estas entute pli aŭ malpli la sama unu.
+ajn estontecon post la morto, kaj ne al tiuj, preferantaj la nenion kiel perspektivon, nek al tiuj, asertantaj, ke la animo dissolviĝos en la universa tutaĵo, kiel la pluvogutoj en oceano, kio estas entute pli aŭ malpli la sama unu.
 
 Se do vi kredas ian ajn estontecon, vi certe ne akceptas, ke ĝi estas la sama por ĝiuj; alie, kia estus la utileco de la bono? Kial bridi sin mem? Kial ne kontentigi ĝiajn pasiojn, ĝiajn dezirojn, eĝ kun malutilo por alia homo, se la fina rezultato estus sama? Vi kredas, ke tiu estonteco estos ja pli aŭ malpli feliĝa, laŭ tio, kion vi estos farinta dum la vivo; se tiel estas, ĝu vi havas la deziron esti en tiu estonteco kiel eble plej feliĝa, ĝar tiu feliĝo daŭros la eternan tempon? Æu vi flatus al vi esti unu el la plej perfektaj homoj, jam ekzistintaj sur la Tero, kaj, pro tio, vi pretendus tuj la eternan feliĝon de la elektitoj? Ne.
 
-Vi konsentas, ke estas homoj pli bonaj ol vi, kun rajto je pli bona loko; kaj tiel pensante, vi ne rigardas vin en la rondo de la sendignuloj. Nu! loku vin per la penso, por unu momento, en tiu meza pozicio, kiun vi rajtas, ĝar vi tion ja konsentas; kaj prezentu al vi, ke iu diras al vi: Vi suferas, vi ne estas tiel feliĝa, kiel vi povus esti, dum ĝe vi aliaj homoj ĝuas perfektan, kompletan feliĝon; ĝu vi volas interþanĝi vian pozicion kontraŭ la ilia? —
+Vi konsentas, ke estas homoj pli bonaj ol vi, kun rajto je pli bona loko; kaj tiel pensante, vi ne rigardas vin en la rondo de la sendignuloj. Nu! loku vin per la penso, por unu momento, en tiu meza pozicio, kiun vi rajtas, ĝar vi tion ja konsentas; kaj prezentu al vi, ke iu diras al vi: Vi suferas, vi ne estas tiel feliĝa, kiel vi povus esti, dum ĝe vi aliaj homoj ĝuas perfektan, kompletan feliĝon; ĝu vi volas interŝanĝi vian pozicion kontraŭ la ilia? —
 
 KONSIDEROJ PRI LA PLURECO DE LA EKZISTADOJ
 
 
 Sendube, vi respondos; kion mi faru por tio? — Tre
 
-malmulte: rekomencu tion, kion vi fuþis, kaj klopodu por ĝin pli bone fari. — Æu vi hezitus ĝin akcepti, eĝ je la kosto de multe da ekzistadoj plenaj de suferoj? Ni faru pli prozan komparon. Se al homo, kiu, ne troviĝante en ekstrema mizero, suferus tamen pro la troa nesufiĝeco de siaj vivrimedoj, oni dirus: Jen grandega riĝa¼o; vi povas ĝin profiti, sed por tio vi devas penege labori dum unu minuto. Eĝ se li estus la plej maldiligenta homo sur la Tero, li ne hezitus diri: Mi laboru unu minuton, du minutojn, unu horon, tutan tagon, se tio estas necesa; kiom tio valoras kompare kun la abundeco ĝis la fino
+malmulte: rekomencu tion, kion vi fuŝis, kaj klopodu por ĝin pli bone fari. — Æu vi hezitus ĝin akcepti, eĝ je la kosto de multe da ekzistadoj plenaj de suferoj? Ni faru pli prozan komparon. Se al homo, kiu, ne troviĝante en ekstrema mizero, suferus tamen pro la troa nesufiĝeco de siaj vivrimedoj, oni dirus: Jen grandega riĝaĵo; vi povas ĝin profiti, sed por tio vi devas penege labori dum unu minuto. Eĝ se li estus la plej maldiligenta homo sur la Tero, li ne hezitus diri: Mi laboru unu minuton, du minutojn, unu horon, tutan tagon, se tio estas necesa; kiom tio valoras kompare kun la abundeco ĝis la fino
 
 de mia vivo? Nu, kio estas la daŭro de enkorpa vivo rilate al la eterna tempo? Malpli ol unu minuto, malpli ol unu sekundo.
 
@@ -3659,7 +3655,7 @@ superege bona, ne devas trudi al la homo la rekomencon de vico da mizeroj kaj su
 
 kelke da momentoj da eraro, ol donante al la kreito la rimedojn por kompenso de eraroj? “Du fabrikistoj havis po
 
-unu laboristo, kiu povis aspiri al la pozicio de asociinto de sia mastro; sed okazis, ke foje tiuj du laboristoj tre malbone uzis sian tagon kaj meritis maldungon. Unu el la fabrikistoj ja maldungis sian laboriston, malgraŭ ĝiuj ties petegoj, kaj, ne ektrovinte plu laboron, la kompatinda mortis de mizero. La dua fabrikisto diris al la sia: Vi perdis unu tagon kaj, kiel kompenson, vi þuldas al mi alian; vi fuþis vian laboron kaj vi þuldas al mi la kompenson de tiu malprofito; mi permesas al vi ĝin rekomenci; klopodu por ĝin bone plenumi, kaj vi ĝiam povos aspiri al la supera pozicio, kiun mi promesis al vi.” Æu estas necese demandi, kiu el la du fabrikistoj estis pli humana?
+unu laboristo, kiu povis aspiri al la pozicio de asociinto de sia mastro; sed okazis, ke foje tiuj du laboristoj tre malbone uzis sian tagon kaj meritis maldungon. Unu el la fabrikistoj ja maldungis sian laboriston, malgraŭ ĝiuj ties petegoj, kaj, ne ektrovinte plu laboron, la kompatinda mortis de mizero. La dua fabrikisto diris al la sia: Vi perdis unu tagon kaj, kiel kompenson, vi ŝuldas al mi alian; vi fuŝis vian laboron kaj vi ŝuldas al mi la kompenson de tiu malprofito; mi permesas al vi ĝin rekomenci; klopodu por ĝin bone plenumi, kaj vi ĝiam povos aspiri al la supera pozicio, kiun mi promesis al vi.” Æu estas necese demandi, kiu el la du fabrikistoj estis pli humana?
 
 Æu Dio, kiu estas la kompatemo mem, estus malpli
 
@@ -3705,28 +3701,28 @@ naskiĝis tiuj infanoj?
 
 Se vi adoptas hotentotan suĝinfanon, kaj se vi ĝin edukas en viaj plej famaj liceoj, ĝu vi iam faros ĝin ia Laplace aŭ ia Newton?
 
-Ni demandas: kiu la filozofio, kiu la teozofio, kapabla solvi tiujn problemojn? La animoj, ĝe sia naskiĝo, estas aŭ egalaj, aŭ neegalaj: se ili estas egalaj, kial ili prezentas tiel malsamajn kapablojn? Æu oni dirus, ke tio dependas de la organismo? ĝi-okaze, tiu estas la plej monstra kaj la plej malmorala doktrino. La homo estas nenio alia ol maþino, ol marioneto de la materio; li jam ne respondas pri sia faroj; ĝion li povas atribui al siaj fizikaj neperfekta¼oj. Se la animoj estas neegalaj, tio okazas, ĝar Dio ilin tiaj kreis; sed, kial do tiu denaska supereco favor-donita al kelkaj? Æu tia partieco konformiĝas al la justeco kaj amo, kiun Li dediĝas egale al ĝiuj Siaj kreitoj?
+Ni demandas: kiu la filozofio, kiu la teozofio, kapabla solvi tiujn problemojn? La animoj, ĝe sia naskiĝo, estas aŭ egalaj, aŭ neegalaj: se ili estas egalaj, kial ili prezentas tiel malsamajn kapablojn? Æu oni dirus, ke tio dependas de la organismo? ĝi-okaze, tiu estas la plej monstra kaj la plej malmorala doktrino. La homo estas nenio alia ol maŝino, ol marioneto de la materio; li jam ne respondas pri sia faroj; ĝion li povas atribui al siaj fizikaj neperfektaĵoj. Se la animoj estas neegalaj, tio okazas, ĝar Dio ilin tiaj kreis; sed, kial do tiu denaska supereco favor-donita al kelkaj? Æu tia partieco konformiĝas al la justeco kaj amo, kiun Li dediĝas egale al ĝiuj Siaj kreitoj?
 
 Ni akceptu, kontraŭe, sinsekvadon de progresaj antaŭaj ekzistadoj, kaj ĝio estos klarigita. La homoj kunportas, ĝe sia naskiĝo, la intuicion pri tio, kion ili akiris; ili estas plu aŭ malpli progresintaj, laŭ la nombro de siaj ekzistadoj, laŭ tio, kiel ili troviĝas pli aŭ malpli proksimaj al sia deirpunkto, same kiel, en rondo el diversaĝaj individuoj, ĝiu havas disvolvitecon proporcian al la nombro da
 
 vivitaj jaroj; la sinsekvaj ekzistadoj estas, rilate al la vivo de la animo, tio, kio la jaroj estas rilate al la korpo.
 
-Kolektu iutage mil individuojn, aĝantajn ekde unu ĝis okdek jaroj; imagu, ke vualo estas ¼etita sur ĝiujn antaŭajn jarojn kaj ke vi opinias, ke ili ĝiuj naskiĝis en unu sama tago; vi kompreneble demandos, kial iuj estas altaj
+Kolektu iutage mil individuojn, aĝantajn ekde unu ĝis okdek jaroj; imagu, ke vualo estas ĵetita sur ĝiujn antaŭajn jarojn kaj ke vi opinias, ke ili ĝiuj naskiĝis en unu sama tago; vi kompreneble demandos, kial iuj estas altaj
 
 
-kaj aliaj malaltaj, iuj junaj kaj aliaj maljunaj, iuj instruitaj kaj aliaj malkleraj; sed, se la nubo, kaþanta al vi la pasintecon, aerdisiĝos; se vi ekscios, ke iliaj vivoj estis ĝis tiam pli aŭ malpli longaj, — ĝio estos tuj
+kaj aliaj malaltaj, iuj junaj kaj aliaj maljunaj, iuj instruitaj kaj aliaj malkleraj; sed, se la nubo, kaŝanta al vi la pasintecon, aerdisiĝos; se vi ekscios, ke iliaj vivoj estis ĝis tiam pli aŭ malpli longaj, — ĝio estos tuj
 
 klarigita. Dio, per Sia justeco, ne povus krei iujn animojn pli, kaj aliajn malpli perfektaj; sed, laŭ la doktrino pri la plureco de l’ ekzistadoj, la malegaleco, kiun ni konstatas inter la animoj, neniel kontraŭas la plej rigoran justecon: ni vidas nur la nunecon, sed ne la pasintecon.
 
-Æu tiu ĝi rezonado kuþas sur ia sistemo, sur ia senbaza supozo? Ne; ni ekiras de nepridiskutebla, evidenta fakto, nome, de la malegaleco de la kapabloj kaj de la intelekta kaj morala nivelo; kaj ni konstatas, ke tiu fakto estas klarigebla per neniu ajn en la vulgaraj teorioj; kontraste kun ĝi tiuj, ilia klarigo estas simpla, natura kaj logika per la alia teorio. Æu estas racie preferi la teoriojn, kiuj ne klarigas la faktojn, ol tiun, kiu donas al ni pri tiuj faktoj logikan klarigon?
+Æu tiu ĝi rezonado kuŝas sur ia sistemo, sur ia senbaza supozo? Ne; ni ekiras de nepridiskutebla, evidenta fakto, nome, de la malegaleco de la kapabloj kaj de la intelekta kaj morala nivelo; kaj ni konstatas, ke tiu fakto estas klarigebla per neniu ajn en la vulgaraj teorioj; kontraste kun ĝi tiuj, ilia klarigo estas simpla, natura kaj logika per la alia teorio. Æu estas racie preferi la teoriojn, kiuj ne klarigas la faktojn, ol tiun, kiu donas al ni pri tiuj faktoj logikan klarigon?
 
 Koncerne la sesan demandon, oni sendube dirus, ke
 
-la hotentoto estas malsuperrasa; sed, ni demandus, ĝu la hotentoto estas homo aŭ ne? Se li estas homo, kial do Dio rifuzis al li kaj al liaj samrasuloj la privilegiojn, per kiuj Li favoris la blankan rason? Se li ne estas homo, kial oni do klopodas, por lin kristanigi? La spiritisma doktrino ampleksas pli vastajn horizontojn; por ĝi ne ekzistas pluraj specoj de homoj: ekzistas nur homoj, kies spiritoj estas pli aŭ malpli progresintaj, sed povantaj antaŭenpaþi. Æu tio ne estas pli konforma al la justeco de Dio?
+la hotentoto estas malsuperrasa; sed, ni demandus, ĝu la hotentoto estas homo aŭ ne? Se li estas homo, kial do Dio rifuzis al li kaj al liaj samrasuloj la privilegiojn, per kiuj Li favoris la blankan rason? Se li ne estas homo, kial oni do klopodas, por lin kristanigi? La spiritisma doktrino ampleksas pli vastajn horizontojn; por ĝi ne ekzistas pluraj specoj de homoj: ekzistas nur homoj, kies spiritoj estas pli aŭ malpli progresintaj, sed povantaj antaŭenpaŝi. Æu tio ne estas pli konforma al la justeco de Dio?
 
-Ni ¼us ekzamenis la animon en ĝia pasinteco kaj
+Ni ĵus ekzamenis la animon en ĝia pasinteco kaj
 
-nuneco; se ni ĝnsideros en ĝia estonteco, ni troviĝos antaŭ samaj malfacila¼oj.
+nuneco; se ni ĝnsideros en ĝia estonteco, ni troviĝos antaŭ samaj malfacilaĵoj.
 
 1-e. Se nia nuna ekzistado, konsiderata kiel la sola, devas decidi pri nia sorto, kiuj estos do, en la venonta vivo, la respektivaj pozicioj de sovaĝulo kaj de civilizita homo? Æu ili staros sur la sama nivelo, aŭ ĝu ili havos malsaman kvanton da eterna feliĝo?
 
@@ -3745,7 +3741,7 @@ homojn; sed, se unu estas instruita, aliflanke milionoj mortas ĝiutage, antaŭ 
 
 5-e. Kia estas la sorto de l’infanoj mortantaj antaŭ
 
-ol ili povis fari bonon aŭ malbonon? Se ili estos lokitaj ĝe la elektitoj, kial do tia favoro donita al iu, nenion farinta por ĝin meriti? Per kia privilegio estos al ili þparataj la ĝagrenoj de la vivo?
+ol ili povis fari bonon aŭ malbonon? Se ili estos lokitaj ĝe la elektitoj, kial do tia favoro donita al iu, nenion farinta por ĝin meriti? Per kia privilegio estos al ili ŝparataj la ĝagrenoj de la vivo?
 
 Æu ekzistas iu doktrino, kapabla solvi ĝi tiujn problemojn? Konsentu pri la sinsekvaj ekzistadoj, kaj ĝio estos klarigita konforme al la justeco de Dio. Kion oni ne
 
@@ -3762,7 +3758,7 @@ doktrino pri la reenkarniĝado ne estas akceptita de
 la roma eklezio; tio estus la renverso de la religio. Ne estas nia celo pritrakti nun ĝi tiun demandon; sufiĝas al ni, ke ni ja pruvis, ke la teorio pri la reenkarniĝado estas eminente morala kaj racia, kaj tio, kio estas morala kaj racia, ne povas kontraŭi religion, kiu proklamas Dion
 
 
-kiel la plej altgradan bonecon kaj prudenton. Kio fariĝus la religio, se, kontraŭ la universala opinio kaj la atesto de la scienco, ĝi obstinus kontraŭ la evidenteco kaj forpuþus de sia sino iun, kiu ne kredus la movadon de la suno kaj la ses tagojn de l’mondkreado? Kian krediton ĝi meritus, kian aŭtoritaton havus ĝe la kulturitaj popoloj iu religio fondita sur evidentaj eraroj, prezentataj kiel sanktaj dogmoj? Kiam la vero elmontriĝis, la eklezio saĝe akceptis la evidentecon. Se estas pruvite, ke tiom da ekzistantaj aferoj estus neeblaj sen la reenkarniĝado; se kelkaj dogmaj demandoj ne povas esti klarigitaj alie ol per ĝi tiu rimedo, urĝas do ĝi tiun akcepti, kaj rekoni, ke estas nur þajna la kontraŭeco inter ĝi tiu doktrino kaj tiuj dogmoj. Poste ni montros, ke la religio estas eble malpli malproksima de tiu doktrino, ol kiel oni pensas; kaj ke pro tio la religio ne perdus pli, ol kiom ĝi perdis pro la konstato de l’ turniĝo de la Tero kaj de l’ geologiaj periodoj, kiuj, laŭ la unua ekrigardo, þajnis kontraŭi la sanktajn tekstojn. Krom tio, la principo de la reenkarniĝado elstaras el pluraj pecoj de la Sanktaj Skriboj, kaj troviĝas tute klare en la Evangelio:
+kiel la plej altgradan bonecon kaj prudenton. Kio fariĝus la religio, se, kontraŭ la universala opinio kaj la atesto de la scienco, ĝi obstinus kontraŭ la evidenteco kaj forpuŝus de sia sino iun, kiu ne kredus la movadon de la suno kaj la ses tagojn de l’mondkreado? Kian krediton ĝi meritus, kian aŭtoritaton havus ĝe la kulturitaj popoloj iu religio fondita sur evidentaj eraroj, prezentataj kiel sanktaj dogmoj? Kiam la vero elmontriĝis, la eklezio saĝe akceptis la evidentecon. Se estas pruvite, ke tiom da ekzistantaj aferoj estus neeblaj sen la reenkarniĝado; se kelkaj dogmaj demandoj ne povas esti klarigitaj alie ol per ĝi tiu rimedo, urĝas do ĝi tiun akcepti, kaj rekoni, ke estas nur ŝajna la kontraŭeco inter ĝi tiu doktrino kaj tiuj dogmoj. Poste ni montros, ke la religio estas eble malpli malproksima de tiu doktrino, ol kiel oni pensas; kaj ke pro tio la religio ne perdus pli, ol kiom ĝi perdis pro la konstato de l’ turniĝo de la Tero kaj de l’ geologiaj periodoj, kiuj, laŭ la unua ekrigardo, ŝajnis kontraŭi la sanktajn tekstojn. Krom tio, la principo de la reenkarniĝado elstaras el pluraj pecoj de la Sanktaj Skriboj, kaj troviĝas tute klare en la Evangelio:
 
 “Kaj dum ili malsupreniris de la monto (post la
 
@@ -3780,11 +3776,11 @@ Cetere, kia ajn estas la opinio, kiun ĝiu havas pri
 
 la reenkarniĝado, ĝu oni ĝin akceptas aŭ ne, oni ĝin devas nepre elporti en la okazo, se ĝi ekzistas, spite al ĝia kontraŭa kredo. La esenca punkto estas, ke la instruado de la Spiritoj estas eminente kristana, ĝar ĝi apogas sin sur la senmorteco de la animo, sur la estontaj suferoj aŭ rekompencoj, sur la justeco de Dio, sur la libera volo de la homo kaj sur la moralo de la Kristo; tiu instruado ne estas do kontraŭreligia.
 
-Ni rezonis, kiel ni diris, flanken metante la instruadon de la Spiritoj, instruadon, kiu, por iuj personoj, havas nenian aŭtoritaton. Ni, kaj multaj aliaj, adoptis la opinion pri la plureco de la ekzistadoj, ne sole pro tio, ke ĝi venis de la Spiritoj, sed ankaŭ pro tio, ke ĝi þajnis al ni la plej logika kaj ke ĝi estas la sola, kiu solvas demandojn, ĝis nun nesolvitajn.
+Ni rezonis, kiel ni diris, flanken metante la instruadon de la Spiritoj, instruadon, kiu, por iuj personoj, havas nenian aŭtoritaton. Ni, kaj multaj aliaj, adoptis la opinion pri la plureco de la ekzistadoj, ne sole pro tio, ke ĝi venis de la Spiritoj, sed ankaŭ pro tio, ke ĝi ŝajnis al ni la plej logika kaj ke ĝi estas la sola, kiu solvas demandojn, ĝis nun nesolvitajn.
 
 Eĝ se ĝi estus veninta de simpla mortulo, mi ĝin
 
-estus tute same adoptinta, kaj por ĝi mi ne hezitus rezigni miajn ideojn mem; de tiam, kiam estas pruvite, ke iu ideo estas falsa, la digno pli perdos ol profitos, obstinante en la falsa ideo. Mi estus ĝin forpuþinta, kvankam ĝi venus de la Spiritoj, se ĝi þajnus al mi kontraŭa al la racio, same kiel mi tiom da aliaj for¼etis; ĝar mi scias, laŭ propra sperto, ke ne devas esti blinde akceptata ĝio, kio venas de la Spiritoj, kiel ankaŭ ne ĝio estas akceptata, kio venas de la homoj. La unua merito de tiu opinio, laŭ mia juĝo, estas ĝia logikeco; alia merito estas, ke ĝi estas konfirmata de la faktoj, cetere faktoj pozitivaj kaj, se oni povas tiel diri, materiaj, kiujn atenta kaj metoda studado povas montri al iu ajn, kiu prenas sur sin la taskon ilin pacience kaj persiste observadi, kaj ĝe kiuj nenia dubo estas allasebla. Kiam tiuj faktoj estos tiel vulgarigitaj kiel la formado kaj la movado de la Tero, ĝiuj nepre devos kapitulaci antaŭ la evidenteco; kaj
+estus tute same adoptinta, kaj por ĝi mi ne hezitus rezigni miajn ideojn mem; de tiam, kiam estas pruvite, ke iu ideo estas falsa, la digno pli perdos ol profitos, obstinante en la falsa ideo. Mi estus ĝin forpuŝinta, kvankam ĝi venus de la Spiritoj, se ĝi ŝajnus al mi kontraŭa al la racio, same kiel mi tiom da aliaj forĵetis; ĝar mi scias, laŭ propra sperto, ke ne devas esti blinde akceptata ĝio, kio venas de la Spiritoj, kiel ankaŭ ne ĝio estas akceptata, kio venas de la homoj. La unua merito de tiu opinio, laŭ mia juĝo, estas ĝia logikeco; alia merito estas, ke ĝi estas konfirmata de la faktoj, cetere faktoj pozitivaj kaj, se oni povas tiel diri, materiaj, kiujn atenta kaj metoda studado povas montri al iu ajn, kiu prenas sur sin la taskon ilin pacience kaj persiste observadi, kaj ĝe kiuj nenia dubo estas allasebla. Kiam tiuj faktoj estos tiel vulgarigitaj kiel la formado kaj la movado de la Tero, ĝiuj nepre devos kapitulaci antaŭ la evidenteco; kaj
 
 ties kontraŭantoj tiam vidos, ke estis nulaj ĝiuj iliaj argumentoj.
 
@@ -3863,7 +3859,7 @@ vagado; tiu tempo povas longe daŭradi, sed ĝi estas neniam eterna; pli aŭ mal
 
 *— Æu tiu daŭro dependas nur de la volo de la Spirito,* *aŭ ĝu ĝi povas esti al li ordonata por pekelpago? *
 
-“Øi estas decido de la libera volo; la Spiritoj tute
+“Ĝi estas decido de la libera volo; la Spiritoj tute
 
 klare scias, kion ili faras; sed ekzistas ankau tiaj, por kiuj la vagado estas puno ordonita de Dio; aliaj petas, ke tiu intertempo estu plilongigita, por ke ili daŭrigu studojn, kiuj nur en la spiritostato povas esti farataj kun profito.”
 
@@ -3892,7 +3888,7 @@ altiĝi. Ili vidas, observas tion, kio okazas en la trakurataj lokoj; ili aŭdas
 
 *228. Æu la Spiritoj konservas kelkajn el la homaj* *pasioj? *
 
-“La Superaj Spiritoj forlasas kun sia envolva¼o la
+“La Superaj Spiritoj forlasas kun sia envolvaĵo la
 
 malnoblajn pasiojn kaj konservas nur bonecon; sed
 
@@ -3961,7 +3957,7 @@ de tie foriri al la loko, kien ili devas direktiĝi. Prezentu al vi migrantajn b
 
 *estuloj? *
 
-“Ne; ilia supra¼o estas sennaska; iliaj loĝantoj
+“Ne; ilia supraĵo estas sennaska; iliaj loĝantoj
 
 bezonas nenion.”
 
@@ -3971,24 +3967,24 @@ bezonas nenion.”
 
 *— Tiuj mondoj devas do havi neniajn naturajn*
 
-*bela¼ojn, ĝu ne? *
+*belaĵojn, ĝu ne? *
 
-“La Naturo estas esprimata per la bela¼oj de l’
+“La Naturo estas esprimata per la belaĵoj de l’
 
-senlima spaco, ne malpli mirindaj ol tiuj, kiujn vi nomas naturaj bela¼oj.”
+senlima spaco, ne malpli mirindaj ol tiuj, kiujn vi nomas naturaj belaĵoj.”
 
 *— Æar la stato de tiuj mondoj estas provizora, ĝu tial* *nia Tero estos iam unu el ili? *
 
-“Øi jam estis tia.”
+“Ĝi jam estis tia.”
 
 *— En kiu epoko? *
 
 “Dum sia formado.”
 
-Nenio estas senutila en la Naturo; ĝiu a¼o havas sian celon, sian destinon; la malplena¼o ne ekzistas, ĝio estas okupita, la vivo estas ĝie. Dum la longega vico da jarcentoj, antaŭintaj la aperon de la homo sur la Tero; dum tiuj treniĝantaj periodoj de transiĝo, atestataj de la geologiaj tavoloj; eĝ antaŭ la ekesto de la unuaj organaj esta¼oj, — sur ĝi tiu maso senforma, en ĝi tiu ¶aoso, kie la elementoj konfuziĝis, estis tamen vivo; estuloj, ne havantaj niajn bezonojn kaj fizikajn sensacojn, tie trovis rifuĝon. Dio volis, ke, eĝ en tia neperfekta stato, la Tero utilu por io. Kiu do kuraĝus diri, ke, el tiom da miloj da mondoj cirkulantaj en la senlima spaco, unu sola, unu el plej malgrandaj, perdita en tia tumultego, havas la ekskluzivan privilegion esti loĝata? Kia estus do la utileco de la ceteraj? Æu Dio ilin eble faris por
+Nenio estas senutila en la Naturo; ĝiu aĵo havas sian celon, sian destinon; la malplenaĵo ne ekzistas, ĝio estas okupita, la vivo estas ĝie. Dum la longega vico da jarcentoj, antaŭintaj la aperon de la homo sur la Tero; dum tiuj treniĝantaj periodoj de transiĝo, atestataj de la geologiaj tavoloj; eĝ antaŭ la ekesto de la unuaj organaj estaĵoj, — sur ĝi tiu maso senforma, en ĝi tiu ¶aoso, kie la elementoj konfuziĝis, estis tamen vivo; estuloj, ne havantaj niajn bezonojn kaj fizikajn sensacojn, tie trovis rifuĝon. Dio volis, ke, eĝ en tia neperfekta stato, la Tero utilu por io. Kiu do kuraĝus diri, ke, el tiom da miloj da mondoj cirkulantaj en la senlima spaco, unu sola, unu el plej malgrandaj, perdita en tia tumultego, havas la ekskluzivan privilegion esti loĝata? Kia estus do la utileco de la ceteraj? Æu Dio ilin eble faris por
 
 
-la sola celo plezurigi la rigardon de la homoj? Absurda supozo, ne konforma al la saĝo, kiu sin manifestas ĝe ĝiuj Liaj verkoj, kaj neakceptebla konjekto, se oni ekspensas pri tiom da aliaj mondoj, ekzistantaj ekster la vidpovo de niaj okuloj. Neniu kontraŭdiros, ke, en tiu ideo pri mondoj ankoraŭ ne taŭgaj por la materia vivo kaj, tamen, loĝataj de vivaj esta¼oj konvenaj al tia medio, estas io granda kaj superbela, en kio oni eble trovos la solvon de pli ol unu problemo.
+la sola celo plezurigi la rigardon de la homoj? Absurda supozo, ne konforma al la saĝo, kiu sin manifestas ĝe ĝiuj Liaj verkoj, kaj neakceptebla konjekto, se oni ekspensas pri tiom da aliaj mondoj, ekzistantaj ekster la vidpovo de niaj okuloj. Neniu kontraŭdiros, ke, en tiu ideo pri mondoj ankoraŭ ne taŭgaj por la materia vivo kaj, tamen, loĝataj de vivaj estaĵoj konvenaj al tia medio, estas io granda kaj superbela, en kio oni eble trovos la solvon de pli ol unu problemo.
 
 **Perceptoj, sensacoj kaj suferoj de la Spiritoj**
 
@@ -4002,7 +3998,7 @@ korpo estis kvazaŭa vualo, ilin ombranta. La intelekto estas atributo de la Spi
 
 “Ju pli ili alproksimiĝas al la perfekteco, des pli ili scias; se ili estas superaj, ili multe scias; la malsuperaj pli aŭ malpli bone scias ion pri ĝiuj aferoj.”
 
-*239. Æu la Spiritoj konas la principon de la ekzista¼oj? *
+*239. Æu la Spiritoj konas la principon de la ekzistaĵoj? *
 
 “Laŭ sia rango kaj pureco; la malsuperaj Spiritoj
 
@@ -4012,12 +4008,12 @@ ne scias pli ol la homoj.”
 
 “Ne, kaj ĝuste tio faras, ke vi ne ĝiam komprenas nin, kiam temas pri difino de datoj aŭ epokoj.”
 
-La Spiritoj vivas ekster la tempo, kia ni ĝmprenas; por ili, daŭro kvazaŭ nuliĝas; kaj la jarcentoj, tiel longaj por ni, estas por ili nur kvazaŭ momentoj perdiĝantaj en la eterno, same kiel la malegala¼oj de grundo kvazaŭ eben-iĝas kaj malaperas antaŭ la okuloj de homo, kiu leviĝas en la spaco.
+La Spiritoj vivas ekster la tempo, kia ni ĝmprenas; por ili, daŭro kvazaŭ nuliĝas; kaj la jarcentoj, tiel longaj por ni, estas por ili nur kvazaŭ momentoj perdiĝantaj en la eterno, same kiel la malegalaĵoj de grundo kvazaŭ eben-iĝas kaj malaperas antaŭ la okuloj de homo, kiu leviĝas en la spaco.
 
 
 *241. Æu la Spiritoj faras pri la nuneco ideon pli* *precizan kaj ĝustan ol ni? *
 
-“Proksimume tiel, kiel iu, kiu vidas klare, faras pri la a¼oj ideon pli precizan ol blindulo. La Spiritoj vidas tion, kion vi ne vidas; ili juĝas en malsama maniero ol vi; sed, mi ankoraŭfoje diras, tio dependas de ilia ordo.”
+“Proksimume tiel, kiel iu, kiu vidas klare, faras pri la aĵoj ideon pli precizan ol blindulo. La Spiritoj vidas tion, kion vi ne vidas; ili juĝas en malsama maniero ol vi; sed, mi ankoraŭfoje diras, tio dependas de ilia ordo.”
 
 *242. Kiel la Spiritoj ekkonas sian pasitencon? Æu* *tiu kono havas nenian limon por ili? *
 
@@ -4031,7 +4027,7 @@ nuneco, ĝuste tiel, kiel vi memoras ion, kio vin ĝagrenis dum via ekzilo. Esta
 
 “Tio ankaŭ dependas de ilia perfekteco; ili ofte ĝin
 
-apenaŭ duonvidas, *sed estas ne ĝiam permesite al ili* *ĝin malkaþi *; kiam ili ĝin vidas, ĝi þajnas al ili kvazaŭ nuna. La Spirito vidas la estontecon ĝiam pli klare, proporcie kiel li altiĝas al Dio. Post la morto, la animo vidas kaj kaptas, per sola rigardo, *siajn pasintajn migradojn,* sed ĝi ne povas vidi, kion Dio al ĝi destinas; por tio, ĝi devas sin tute doni al Li post multe da ekzistadoj.”
+apenaŭ duonvidas, *sed estas ne ĝiam permesite al ili* *ĝin malkaŝi *; kiam ili ĝin vidas, ĝi ŝajnas al ili kvazaŭ nuna. La Spirito vidas la estontecon ĝiam pli klare, proporcie kiel li altiĝas al Dio. Post la morto, la animo vidas kaj kaptas, per sola rigardo, *siajn pasintajn migradojn,* sed ĝi ne povas vidi, kion Dio al ĝi destinas; por tio, ĝi devas sin tute doni al Li post multe da ekzistadoj.”
 
 *— Æu la Spiritoj, atingintaj la perfektecon, havas* *plenan konon pri la estonteco? *
 
@@ -4056,13 +4052,13 @@ mem ne havas antaŭsentojn, kiuj estas ja sekretaj avertoj, konsilantaj al vi fa
 
 *— Æu al la malsuperaj Spiritoj la ordono estas donata* *rekte de Dio aŭ pere de aliaj Spiritoj? *
 
-“Øi ne venas al ili rekte de Dio mem; por komunikiĝi
+“Ĝi ne venas al ili rekte de Dio mem; por komunikiĝi
 
 kun Li, oni bezonas specialan indon. Dio transsendas al ili Siajn ordonojn pere de Spiritoj, pli alte starantaj per instruiteco kaj perfekteco.”
 
 *245. Æu la vidpovo de la Spiritoj estas limigita, kia* *tiu de la korpaj estuloj? *
 
-“Ne; la vidpovo kuþas en ili mem.”
+“Ne; la vidpovo kuŝas en ili mem.”
 
 *246. Æu la Spiritoj bezonas lumon por vidi? *
 
@@ -4078,12 +4074,12 @@ penso, tial oni povas diri, ke li vidas ĝie samtempe; lia penso povas disradii 
 
 ampleksi.”
 
-La vidkapablo de la Spiritoj estas propreco esenca de ilia naturo kaj ekzistanta en ilia memo, same kiel lumo enteniĝas en ĝiuj partoj de luma korpo; ĝi estas ia universa lumeco, etendiĝanta al ĝio, ampleksanta samtempe spacon, tempon kaj a¼ojn, kaj por kiu ne ekzistas mallumo nek materiaj baroj. Oni ja komprenas, ke tiel devas okazi; ĝar, ĝe la homo, vidado fariĝas per funkciado de organo impresita de lumo, tial, kiam ĝi tiu mankas, la homo troviĝas en malLA SPIRITA VIVO
+La vidkapablo de la Spiritoj estas propreco esenca de ilia naturo kaj ekzistanta en ilia memo, same kiel lumo enteniĝas en ĝiuj partoj de luma korpo; ĝi estas ia universa lumeco, etendiĝanta al ĝio, ampleksanta samtempe spacon, tempon kaj aĵojn, kaj por kiu ne ekzistas mallumo nek materiaj baroj. Oni ja komprenas, ke tiel devas okazi; ĝar, ĝe la homo, vidado fariĝas per funkciado de organo impresita de lumo, tial, kiam ĝi tiu mankas, la homo troviĝas en malLA SPIRITA VIVO
 
 
 lumo; ĝe la Spirito, ĝar la vidkapablo estas atributo propra al li, sen ia bezono de iu ekstera faktoro, tial vidado ne dependas de lumo. (Vidu *Æieestado*, § 92.)
 
-*248. Æu la Spirito vidas la a¼ojn tiel distinge kiel ni? *
+*248. Æu la Spirito vidas la aĵojn tiel distinge kiel ni? *
 
 “Pli distinge, ĝar lia rigardo penetras tion, kion la via ne kapablas penetri; nenio ĝin baras.”
 
@@ -4106,11 +4102,11 @@ lumo; ĝe la Spirito, ĝar la vidkapablo estas atributo propra al li, sen ia bez
 kompare kun la ĝiela muziko, kun tiu harmonio, pri kiu nenio sur la Tero povas havigi al vi ian ideon? Unu estas rilate al la dua, same kiel kanto de sovaĝulo rilate dolĝan melodion. Tamen la vulgaraj Spiritoj povas iom plezuri aŭdante vian muzikon, ĝar ili ankoraŭ ne estas kapablaj kompreni alian pli belan. La muziko prezentas al la Spiritoj supermezuran ĝarmon, ĝar ilia sentemo estas tre alta; ni povas aŭdi la ĝielan muzikon, kiu estas ĝio, kion la spirita imagemo povas koncepti pri io plej bela kaj milda.”
 
 
-*252. Æu la Spiritojn tuþas la bela¼oj de la Naturo? *
+*252. Æu la Spiritojn tuŝas la belaĵoj de la Naturo? *
 
-“La naturaj bela¼oj de la mondoj estas tiel diversaj
+“La naturaj belaĵoj de la mondoj estas tiel diversaj
 
-ke ni tute ne kapablas ilni. Jes, tiuj bela¼oj tuþas la Spiritojn, laŭ ties kapablo ilin taksi kaj kompreni; por la Superaj Spiritoj ekzistas tutobela¼oj, ĝe kiuj, por tiel diri, malaperas la detalobela¼oj.”
+ke ni tute ne kapablas ilni. Jes, tiuj belaĵoj tuŝas la Spiritojn, laŭ ties kapablo ilin taksi kaj kompreni; por la Superaj Spiritoj ekzistas tutobelaĵoj, ĝe kiuj, por tiel diri, malaperas la detalobelaĵoj.”
 
 *253. Æu la Spiritoj spertas niajn fizikajn bezonojn* *kaj suferojn? *
 
@@ -4147,13 +4143,13 @@ La animo havas percepton pri tiu doloro: tiu percepto estas la efiko. La memoro,
 
 animo; la animo povas nek frostiĝi, nek brulkonsumiĝi.
 
-Æu ni ne vidas ĝiutage, ke la memoro aŭ la timo pri ia malsano faras tian efikon, kian la realo, kaj eĝ okazigas morton? Æiu scias, ke la personoj, el kiuj estas amputita iu membro, sentas dolorojn en tiu jam neekzistanta parto de la korpo. Certe, ne tiu membro estas la sidejo, eĝ ne la deirpunkto de la doloro: okazas nura impreso, konservata de la cerbo – nenio pli. Oni povas do dredi, ke io simila fariĝas pri la suferoj de la Spirito post la morto de l’ korpo. Pli profunda studado pri la perispirito, kiu ludas tiel gravan rolon en ĝiuj spiritismaj fenomenoj, kiaj la vaporecaj aŭ la palpeblaj apera¼oj; la stato de la spirito ĝe la momento de la morto; lia tiel ofta sento, ke li ankoraŭ vivas; la tiel impresa bildo pri la memmortigintoj, pri la ekzekutitoj, pri tiuj vivintaj en la þlimo de l’materiaj ĝuoj, kaj multaj aliaj faktoj – ¼etis lumon sur ĝi tiun demandon kaj donis okazon por klarigoj, kies resumo
+Æu ni ne vidas ĝiutage, ke la memoro aŭ la timo pri ia malsano faras tian efikon, kian la realo, kaj eĝ okazigas morton? Æiu scias, ke la personoj, el kiuj estas amputita iu membro, sentas dolorojn en tiu jam neekzistanta parto de la korpo. Certe, ne tiu membro estas la sidejo, eĝ ne la deirpunkto de la doloro: okazas nura impreso, konservata de la cerbo – nenio pli. Oni povas do dredi, ke io simila fariĝas pri la suferoj de la Spirito post la morto de l’ korpo. Pli profunda studado pri la perispirito, kiu ludas tiel gravan rolon en ĝiuj spiritismaj fenomenoj, kiaj la vaporecaj aŭ la palpeblaj aperaĵoj; la stato de la spirito ĝe la momento de la morto; lia tiel ofta sento, ke li ankoraŭ vivas; la tiel impresa bildo pri la memmortigintoj, pri la ekzekutitoj, pri tiuj vivintaj en la ŝlimo de l’materiaj ĝuoj, kaj multaj aliaj faktoj – ĵetis lumon sur ĝi tiun demandon kaj donis okazon por klarigoj, kies resumo
 
 estas jena:
 
-La perispirito estas ligilo, kuniganta la Spiriton kun la materio de l’ korpo; ĝi estas ĝerpata el la ĝirkaŭa medio, el la universa fluida¼o, kaj havas komunajn
+La perispirito estas ligilo, kuniganta la Spiriton kun la materio de l’ korpo; ĝi estas ĝerpata el la ĝirkaŭa medio, el la universa fluidaĵo, kaj havas komunajn
 
-proprecojn kun la elektro, kun la magneta fluida¼o kaj, ĝis ioma grado, kun la inerta materio. Oni povus diri, ke ĝi estas la kvintesenco de la materio. Øi estas la principo de la organa vivo, sed ne de la intelekta vivo: la intelekta vivo kuþas en la Spirito. Krom tio, ĝi estas la sidejo de
+proprecojn kun la elektro, kun la magneta fluidaĵo kaj, ĝis ioma grado, kun la inerta materio. Oni povus diri, ke ĝi estas la kvintesenco de la materio. Ĝi estas la principo de la organa vivo, sed ne de la intelekta vivo: la intelekta vivo kuŝas en la Spirito. Krom tio, ĝi estas la sidejo de
 
 
 la eksteraj sensacoj. En la korpo, tiuj sensacoj estas lokitaj en la organoj, kiuj servas al ili kiel kanaloj. Tuj kiam la korpo estas eldetruita, la sensacoj sin manifestas ĝie. Jen, kial la Spirito ne diras, ke li suferas ĝe la kapo aŭ ĝe la piedoj. Estas grave ne konfuzi la sensacojn de la perispirito, kiam ĝi tiu estas libera, kun tiuj de la korpo: ĝi tiujn lastajn ni povas preni nur por komparo, neniam pro analogio. Liberigite el la korpo, la Spirito povas suferi, sed tia sufero ne estas korpa, nek, ankaŭ, ekskluzive morala, kia la konsciencoriproĝo, ĝar li ja plendas pro varmo aŭ malvarmo; la Spirito ne suferas pli dum vintro ol dum somero: ni jam vidis ilin trapasi flamojn, sentante nenion penigan; ni do konkludas, ke temperaturo kaŭzas al ili nenian impreson. La doloro, kiun ili spertas, ne estas doloro ĝustadire fizika, sed ia nedifinita intima sento, kiun la Spirito mem ne ĝiam povas kompreni, ĝuste pro tio, ke tia doloro havas neniun difinitan lokon kaj ne estas kaŭzata de eksteraj faktoroj: ĝi estas pli imaga ol reala; sed, eĝ tia, ĝi ja turmentas. Tamen ĝi kelkafoje estas pli ol memoro, kiel ni baldaŭ vidos.
@@ -4169,15 +4165,15 @@ mortinga; kaj li diris plu: *tamen mi sentas, ke la vermoj* *dismordas min*. Nu,
 havis antaŭ si, prefere, la vizion pri tio, kio okazadis en la LA SPIRITA VIVO
 
 
-korpo, al kiu li estis ankoraŭ ligita per la perispirito; kaj tiun iluzion li prenis kiel reala¼on. Lia sento ne estis ankaŭ memoro, ĝar, dum sia vivo, li estis neniam
+korpo, al kiu li estis ankoraŭ ligita per la perispirito; kaj tiun iluzion li prenis kiel realaĵon. Lia sento ne estis ankaŭ memoro, ĝar, dum sia vivo, li estis neniam
 
 dismordata de vermoj: ĝi estis tiumomenta sensaco.
 
 Oni do vidas la konkludojn, kiujn oni povas tiri el
 
-la faktoj, kiam ĝi tiuj estas atente observataj. Dum sia vivo, la korpo ricevas la eksterajn impresojn kaj ilin transigas al la Spirito pere de la perispirito, kiu estas probable, tio, kion oni nomas nerva fluida¼o. La mortinta korpo nenion sentas, ĝar en ĝi jam ne estas Spirito nek perispirito. La perispirito, liberigite el la korpo, ricevas la sensacon; sed, ĝar ĝi tiu ne venas per iu difinita organo, tial ĝi disetendiĝas en la tutan perispiriton. Nu, la perispirito estas ja nenio alia ol transigilo, ĝar ja nur la Spirito konscias pri sensacoj; se povus do ekzisti perispirito sen Spirito, ĝi ne sentus pli ol la mortinta korpo; tiel same, se la Spirito ne havus perispiriton, lin tuþus nenia ajn peniga sensaco: ĝuste tio okazas al la tute elpurigitaj Spiritoj. Ni scias, ke, ju pli puraj la Spirito fariĝas, des pli etereca la esenco de la perispirito; el tio sekvas, ke la influo de la materio malpliiĝas, laŭmezure kiel la Spirito progresas; alivorte, laŭ tio, kiel lia perispirito fariĝas malpli kruda.
+la faktoj, kiam ĝi tiuj estas atente observataj. Dum sia vivo, la korpo ricevas la eksterajn impresojn kaj ilin transigas al la Spirito pere de la perispirito, kiu estas probable, tio, kion oni nomas nerva fluidaĵo. La mortinta korpo nenion sentas, ĝar en ĝi jam ne estas Spirito nek perispirito. La perispirito, liberigite el la korpo, ricevas la sensacon; sed, ĝar ĝi tiu ne venas per iu difinita organo, tial ĝi disetendiĝas en la tutan perispiriton. Nu, la perispirito estas ja nenio alia ol transigilo, ĝar ja nur la Spirito konscias pri sensacoj; se povus do ekzisti perispirito sen Spirito, ĝi ne sentus pli ol la mortinta korpo; tiel same, se la Spirito ne havus perispiriton, lin tuŝus nenia ajn peniga sensaco: ĝuste tio okazas al la tute elpurigitaj Spiritoj. Ni scias, ke, ju pli puraj la Spirito fariĝas, des pli etereca la esenco de la perispirito; el tio sekvas, ke la influo de la materio malpliiĝas, laŭmezure kiel la Spirito progresas; alivorte, laŭ tio, kiel lia perispirito fariĝas malpli kruda.
 
-Sed, oni diros, tiel la agrablaj, kiel la malagrablaj sensacoj, estas transigataj de la perispirito al la Spirito; nu, se la pura Spirito estas neatingebla por unuj, li devas esti ankaŭ netuþebla por aliaj. Jes, certe, rilate al sensacoj, venantaj nur de la influo de la materio, kiun ni konas; la sono de niaj muzikinstrumentoj, la parfumo de niaj floroj faras ĝe la Spirito nenian impreson, kaj tamen estas en li intimaj, nedireble ĝarmaj sensacoj, pri kiuj ni povas fari nenian ideon, ĝar tiujn sensacojn ni difinus tiel bone, kiel denaskaj blinduloj la lumon;
+Sed, oni diros, tiel la agrablaj, kiel la malagrablaj sensacoj, estas transigataj de la perispirito al la Spirito; nu, se la pura Spirito estas neatingebla por unuj, li devas esti ankaŭ netuŝebla por aliaj. Jes, certe, rilate al sensacoj, venantaj nur de la influo de la materio, kiun ni konas; la sono de niaj muzikinstrumentoj, la parfumo de niaj floroj faras ĝe la Spirito nenian impreson, kaj tamen estas en li intimaj, nedireble ĝarmaj sensacoj, pri kiuj ni povas fari nenian ideon, ĝar tiujn sensacojn ni difinus tiel bone, kiel denaskaj blinduloj la lumon;
 
 ni scias, ke tio fariĝas, sed kiel? Ni scio tion ne trafas.
 
@@ -4186,9 +4182,9 @@ Ni scias, ke en la Spirito ekzistas percepto, sensaco, aŭdado kaj vidado; ke ti
 
 individuo; sed, ni ree demandas, per kia perilo? Ni tion ne scias. La Spiritoj mem tion ne povus klarigi al ni, ĝar nia lingvo ne taŭgas por esprimi ideojn, kiajn ni ne havas; tiel same, la lingvo de sovaĝuloj ne havas vortojn por reprezenti niajn artojn, niajn sciencojn kaj niajn filozofiajn doktrinojn.
 
-Kiam ni diras, ke la Spiritojn ne tuþas la impresoj
+Kiam ni diras, ke la Spiritojn ne tuŝas la impresoj
 
-de nia materio, ni parolas pri la tre superaj Spiritoj, kies etereca envolva¼o havas nenion analogan sur la Tero.
+de nia materio, ni parolas pri la tre superaj Spiritoj, kies etereca envolvaĵo havas nenion analogan sur la Tero.
 
 Tio ne okazas kun tiuj, kies perispirito estas pli densa; ĝi tiuj perceptas niajn sonojn kaj odorojn, sed ne per parto de sia memo, kiel tiam, kiam ili estis enkarniĝintaj.
 
@@ -4202,29 +4198,29 @@ de nia lumo. La vidkapablo estas esenca atributo de la animo: por ĝi tiu ne ekz
 
 eksterkorpa vivo tiu malhelpo iom post iom neniiĝas,
 
-proporcie kiel la duonmateria envolva¼o malplidensiĝas.
+proporcie kiel la duonmateria envolvaĵo malplidensiĝas.
 
-Tio envolva¼o, eligita el la medio, diversas laŭ la
+Tio envolvaĵo, eligita el la medio, diversas laŭ la
 
-naturo de la mondoj. Transpasante de unu al alia mondo, la Spiritoj þanĝas sia envolva¼on, same kiel ni þanĝas nian veston pasante de vintro al somero, aŭ de l’ poluso al la ekvatoro. Kiam ili venas vizite al ni, la pli altrangaj Spiritoj prenas la teran perispiriton, kaj tiam iliaj perceptoj fariĝas tiel, kiel ĝe niaj vulgaraj Spiritoj; sed LA SPIRITA VIVO
+naturo de la mondoj. Transpasante de unu al alia mondo, la Spiritoj ŝanĝas sia envolvaĵon, same kiel ni ŝanĝas nian veston pasante de vintro al somero, aŭ de l’ poluso al la ekvatoro. Kiam ili venas vizite al ni, la pli altrangaj Spiritoj prenas la teran perispiriton, kaj tiam iliaj perceptoj fariĝas tiel, kiel ĝe niaj vulgaraj Spiritoj; sed LA SPIRITA VIVO
 
 
 ili ĝiuj, superaj aŭ malsuperaj, aŭdas kaj sentas nur tion, kion ili volas aŭdi kaj senti. Kvankam la Spiritoj ne havas sensorganojn, tamen ili povas laŭvole fari
 
-siajn perceptojn aktivaj aŭ nulaj; la sola, kion ili estas devigataj aŭdi, estas la konsiloj de la bonaj Spiritoj. La vidpovo estas ĝiam akra, sed ili povas reciproke fariĝi nevideblaj por aliaj. Laŭ sia rango, ili povas sin kaþi de tiuj, kiuj estas malsuperaj ol ili, sed neniam de siaj superuloj. Æe la unuaj momentoj, sekvantaj la morton, la vidado de la Spirito estas ĝiam malklara kaj konfuza; ĝi klariĝas, laŭmezure kiel la Spirito sin liberigas, kaj povas ekhavi tian saman klarecon, kian ĝi havis dum la vivo, krom ankaŭ la penetrado en korpojn maldiafanajn por ni. Koncerne la trafpovon de la vidado tra la senlima spaco, en la estontecon kaj la pasintecon, tio dependas de la pureco kaj rango de la Spirto.
+siajn perceptojn aktivaj aŭ nulaj; la sola, kion ili estas devigataj aŭdi, estas la konsiloj de la bonaj Spiritoj. La vidpovo estas ĝiam akra, sed ili povas reciproke fariĝi nevideblaj por aliaj. Laŭ sia rango, ili povas sin kaŝi de tiuj, kiuj estas malsuperaj ol ili, sed neniam de siaj superuloj. Æe la unuaj momentoj, sekvantaj la morton, la vidado de la Spirito estas ĝiam malklara kaj konfuza; ĝi klariĝas, laŭmezure kiel la Spirito sin liberigas, kaj povas ekhavi tian saman klarecon, kian ĝi havis dum la vivo, krom ankaŭ la penetrado en korpojn maldiafanajn por ni. Koncerne la trafpovon de la vidado tra la senlima spaco, en la estontecon kaj la pasintecon, tio dependas de la pureco kaj rango de la Spirto.
 
 Tiu teorio, oni diros, estas nemulte trankviliga. Ni
 
-pensis, ke, liberigite el nia maldelikata envolva¼o – sidejo de niaj doloroj –, niaj suferoj tuj forfiniĝus; sed, jen vi diras al ni, ke ni suferados plu; ĝu en tiu aŭ en tiu alia maniero, ni entute suferos. Ve! Jes, ni eble ankoraŭ suferados multe kaj longan tempon; sed ni povas ankaŭ ne plu suferi, eĝ de post la momento, kiam ni lasas la enkorpan vivon.
+pensis, ke, liberigite el nia maldelikata envolvaĵo – sidejo de niaj doloroj –, niaj suferoj tuj forfiniĝus; sed, jen vi diras al ni, ke ni suferados plu; ĝu en tiu aŭ en tiu alia maniero, ni entute suferos. Ve! Jes, ni eble ankoraŭ suferados multe kaj longan tempon; sed ni povas ankaŭ ne plu suferi, eĝ de post la momento, kiam ni lasas la enkorpan vivon.
 
-La suferoj en ĝi tiu mondo estas kelkafoje nedependaj de ni, sed multaj estas rezultatoj de nia volo mem. Oni reen paþu al ilia origino, kaj oni konstatos, ke la plimulto el ili devenas de kaŭzoj, kiujn oni povus eviti. Kiom da suferoj, kiom da malsanoj la homo ricevas el siaj ekscesoj, el sia ambicio, unuvorte, el siaj malnoblaj pasioj! La homo, kiu ĝiam sobre vivus, kiu nenion trouzus, kaj kiu estus ĝiam simpla pri siaj gustoj kaj modesta pri siaj deziroj, evitigus al si multajn ĝagrenojn. Tio sama okazas al la Spirito: liaj suferoj estas ĝiam rezultato de la maniero, kiel li vivis sur la Tero; certe, li jam ne suferos de podagro aŭ de reŭmatismo, sed li spertos aliajn suferojn, ne pli mildajn ol tiuj. Ni jam vidis, ke liaj suferoj
+La suferoj en ĝi tiu mondo estas kelkafoje nedependaj de ni, sed multaj estas rezultatoj de nia volo mem. Oni reen paŝu al ilia origino, kaj oni konstatos, ke la plimulto el ili devenas de kaŭzoj, kiujn oni povus eviti. Kiom da suferoj, kiom da malsanoj la homo ricevas el siaj ekscesoj, el sia ambicio, unuvorte, el siaj malnoblaj pasioj! La homo, kiu ĝiam sobre vivus, kiu nenion trouzus, kaj kiu estus ĝiam simpla pri siaj gustoj kaj modesta pri siaj deziroj, evitigus al si multajn ĝagrenojn. Tio sama okazas al la Spirito: liaj suferoj estas ĝiam rezultato de la maniero, kiel li vivis sur la Tero; certe, li jam ne suferos de podagro aŭ de reŭmatismo, sed li spertos aliajn suferojn, ne pli mildajn ol tiuj. Ni jam vidis, ke liaj suferoj
 
 
-estas rezultato de la ligiteco, ankoraŭ ekzistanta inter li kaj la materio; ke, ju pli liberigita li estas el la influo de la materio, aŭ alivorte, ju pli malbrutigita, des malpli da penigaj sensacoj li havas; nu, dependas de li mem liberigi sin de tiu influo, tuj ekde ĝi tiu vivo; li havas liberan volon, kaj do la povon fari aŭ ne fari; li bridu siajn bestajn pasiojn, li forpuþu de si malamon, ¼aluzon kaj fieron; lin ne sklavigu egoismo; li purigo sian animon per bonaj sentoj; li praktiku bonon; li ne atribuu al la
+estas rezultato de la ligiteco, ankoraŭ ekzistanta inter li kaj la materio; ke, ju pli liberigita li estas el la influo de la materio, aŭ alivorte, ju pli malbrutigita, des malpli da penigaj sensacoj li havas; nu, dependas de li mem liberigi sin de tiu influo, tuj ekde ĝi tiu vivo; li havas liberan volon, kaj do la povon fari aŭ ne fari; li bridu siajn bestajn pasiojn, li forpuŝu de si malamon, ĵaluzon kaj fieron; lin ne sklavigu egoismo; li purigo sian animon per bonaj sentoj; li praktiku bonon; li ne atribuu al la
 
-ĝimondaj aferoj gravecon pli grandan, ol kian ili indas; kaj, tiel farante, eĝ ankoraŭ en la korpa tega¼o, li estos jam purigita kaj liberigita el la materio, kaj lasante tiun tega¼on, li jam ne ricevos ties influon. Se li tiel kondutos, la suferoj, kiujn li iam travivis, postlasos ĝe li nenian penigan memoron; pri tiuj restos ĝe li nenia malagrabla impreso, ĝar ili tuþis nur la korpon, ne la Spiriton: li ĝojas, ke li vidas sin libera de ili, kaj la trankvileco de lia konscienco lin antaŭgardos kontraŭ ĝia morala sufero.
+ĝimondaj aferoj gravecon pli grandan, ol kian ili indas; kaj, tiel farante, eĝ ankoraŭ en la korpa tegaĵo, li estos jam purigita kaj liberigita el la materio, kaj lasante tiun tegaĵon, li jam ne ricevos ties influon. Se li tiel kondutos, la suferoj, kiujn li iam travivis, postlasos ĝe li nenian penigan memoron; pri tiuj restos ĝe li nenia malagrabla impreso, ĝar ili tuŝis nur la korpon, ne la Spiriton: li ĝojas, ke li vidas sin libera de ili, kaj la trankvileco de lia konscienco lin antaŭgardos kontraŭ ĝia morala sufero.
 
-Ni demandis milojn da Spiritojn , el ĝiuj klasoj de la socio, el ĝiuj sociaj pozicioj; ni studadis ilin dum ĝiuj fazoj de ilia spirita vivo, ekde la momento, kiam ili forlasis la korpon; ni sekvis ilin, paþo post paþo, en tiu transtomba vivo, por observi la þanĝojn, okazantajn ĝe ili, ĝe iliaj ideoj, ĝe iliaj sensacoj; kaj, en ĝi tiu rilato, ne la plej vulgaraj homoj liveris al ni malplej valorajn studotemojn.
+Ni demandis milojn da Spiritojn , el ĝiuj klasoj de la socio, el ĝiuj sociaj pozicioj; ni studadis ilin dum ĝiuj fazoj de ilia spirita vivo, ekde la momento, kiam ili forlasis la korpon; ni sekvis ilin, paŝo post paŝo, en tiu transtomba vivo, por observi la ŝanĝojn, okazantajn ĝe ili, ĝe iliaj ideoj, ĝe iliaj sensacoj; kaj, en ĝi tiu rilato, ne la plej vulgaraj homoj liveris al ni malplej valorajn studotemojn.
 
 Nu, ni ĝiam vidis, ke la suferoj estas kunrilataj kun la konduto, kies sekvojn la Spiritoj elportas, kaj ke tiu nova ekzistado estas fonto de nedirebla feliĝo por tiuj, laŭirintaj la bonan vojon; de tio sekvas, ke tiuj, kiuj suferas, tion mem volis, kaj ke, tiel en la alia mondo, kiel en ĝi tiu, ili devas plendi nur kaj sole kontraŭ si mem.
 
@@ -4244,7 +4240,7 @@ Nu, ni ĝiam vidis, ke la suferoj estas kunrilataj kun la konduto, kies sekvojn 
 
 krom Li starigis ĝiujn leĝojn, al kiuj la universo obeas.
 
-Vi nun demandos, kial Li starigis unu leĝon prefere ol alian? Donante al la Spirito liberecon pri elekto, Dio þarĝas la Spiriton per la tuta respondeco pri agoj kaj sekvoj. Nenio embarasas ties estontecon; al la Spirito estas permesate sekvi la vojon tiel de bono, kiel de
+Vi nun demandos, kial Li starigis unu leĝon prefere ol alian? Donante al la Spirito liberecon pri elekto, Dio ŝarĝas la Spiriton per la tuta respondeco pri agoj kaj sekvoj. Nenio embarasas ties estontecon; al la Spirito estas permesate sekvi la vojon tiel de bono, kiel de
 
 malbono. Se li falas, restas tamen al li la konsolo, ke ne ĝio estas forfinita por li, ĝar Dio, per Sia boneco, lasas al li la liberecon rekomenci tion, kio ne estis laŭdeve plenumita. Cetere, estas necese distingi tion, kio venas el la volo de Dio, de tio, kion faras la volo de la homo.
 
@@ -4271,11 +4267,11 @@ scias, ke vi devas tre zorgi, ĝar vi riskas fali; sed vi ne scias, kien vi falo
 
 superaj mondoj, kien malbono ne estas allasata kaj kie, tial, vivas nur bonaj Spiritoj. Klopodu, por ke la Tero troviĝu plej baldaŭ en tiuj kondiĝoj.”
 
-*261. Æu la Spirito, dum la provoj, al kiuj li devas* *sin submeti, por atingi la perfektecon, devos sperti ĝiajn* *tentojn? Æu li devas travivi ĝiajn cirkonstancojn, kiuj* *povos veki en li fieron, ¼aluzon, avarecon, voluptamon k.a.? *
+*261. Æu la Spirito, dum la provoj, al kiuj li devas* *sin submeti, por atingi la perfektecon, devos sperti ĝiajn* *tentojn? Æu li devas travivi ĝiajn cirkonstancojn, kiuj* *povos veki en li fieron, ĵaluzon, avarecon, voluptamon k.a.? *
 
 “Certe ne; ĝar vi scias, ke iuj laŭiras, ekde sia
 
-komenco, vojon, kiu evitigas al ili multajn provojn; sed tiu, lasanta snduki sur malbona vojo, riskas ĝiajn danĝerojn proprajn al tiu vojo. Iu Spirito povas, ekzemple, peti riĝecon, kaj tiu ĝi provo povas esti donita al li; tiam, laŭ sia karaktero, li povas fariĝi avara aŭ malavara, egoista aŭ komplezema, aŭ fordoniĝi al ĝiaj volupta¼oj; sed tio ne signifas, ke li devas nepre trapasi ĝiujn tiujn inklinojn.”
+komenco, vojon, kiu evitigas al ili multajn provojn; sed tiu, lasanta snduki sur malbona vojo, riskas ĝiajn danĝerojn proprajn al tiu vojo. Iu Spirito povas, ekzemple, peti riĝecon, kaj tiu ĝi provo povas esti donita al li; tiam, laŭ sia karaktero, li povas fariĝi avara aŭ malavara, egoista aŭ komplezema, aŭ fordoniĝi al ĝiaj voluptaĵoj; sed tio ne signifas, ke li devas nepre trapasi ĝiujn tiujn inklinojn.”
 
 *262. Kiel povas la Spirito, ĝe sia komenco, simpla,* *senscia, sensperta, elekti plenkonscie ian ekzistadon, kaj* *kial li devas respondi por tiu elekto? *
 
@@ -4284,7 +4280,7 @@ komenco, vojon, kiu evitigas al ili multajn provojn; sed tiu, lasanta snduki sur
 vojon, same kiel vi faras al infano, ekde ties lulilo; sed Dio iom post iom igas la Spiriton fari mem sia elekton, LA SPIRITA VIVO
 
 
-laŭmezure kiel ties libera volo disvolviĝas; kaj tiam, tiu Spirito ofte dekliniĝas kaj ekpaþas malbonan vojon, se li ne aŭdas la konsilojn de la bonaj Spiritoj; jen, kion oni povus nomi la falo de la homo.”
+laŭmezure kiel ties libera volo disvolviĝas; kaj tiam, tiu Spirito ofte dekliniĝas kaj ekpaŝas malbonan vojon, se li ne aŭdas la konsilojn de la bonaj Spiritoj; jen, kion oni povus nomi la falo de la homo.”
 
 *— Kiam la Spirito posedas sian liberan volon, ĝu la* *elekto de la enkorpa ekzistado dependas ĝiam ekskluzive* *de lia volo, aŭ ĝu tiu ekzistado povas esti al li ordonata* *de Dio, por kulpelpago? *
 
@@ -4307,30 +4303,30 @@ Li povas ordoni iun ekzistadon al iu Spirito en la okazo, se ĝi tiu, pro sia ma
 “Certe kelkaj tiaj ekzistas, sed nur inter tiuj, kies moralo ankoraŭ malmulte disvolviĝis; *la sufero venos* *propramove, kaj ili ĝin pli longe elportos*. Pli aŭ malpli
 
 
-frue, ili komprenos, ke la plena satigo de la brutaj pasioj havas por ili bedaurindajn rezultatojn, kiujn ili suferados dum tempo, kiu þajnos al ili eterna; kaj Dio povas lasi ilin en tiu stato, ĝis ili komprenos siajn erarojn kaj petos ĝi tiujn elaĝeti per profitaj suferoj.”
+frue, ili komprenos, ke la plena satigo de la brutaj pasioj havas por ili bedaurindajn rezultatojn, kiujn ili suferados dum tempo, kiu ŝajnos al ili eterna; kaj Dio povas lasi ilin en tiu stato, ĝis ili komprenos siajn erarojn kaj petos ĝi tiujn elaĝeti per profitaj suferoj.”
 
-*266. Æu ne þajnas nature, ke estu elektataj la*
+*266. Æu ne ŝajnas nature, ke estu elektataj la*
 
 *malplej penigaj provoj? *
 
 “Laŭ via opinio, jes; laŭ tiu de la Spirito, ne; kiam li estas libera de la materio, la iluzio ĝesas, kaj tiam li pensas alie.”
 
-La homo, sur la Tero, sub la influo de la korpaj ideoj, vidas nur la penigan flankon de la provoj; tial, þajnus al li tute natura la elekto de tiuj, kiuj, laŭ lia vidpunkto, povas kuniĝi kun la materiaj ĝuoj; sed, en la spirita vivo, li komparas tiujn pasemajn kaj bestajn ĝuojn kun la senþanĝa feliĝo, kiun li duonvidas; kaj, ĝe tio, kiom valoras por li kelkaj nedaŭraj suferoj? La Spirito povas do elekti la plej severan provon kaj, sekve, la plej malfacilan ekzistadon, esperante pli rapide veni al pli bona stato, same kiel malsanulo elektas ofte la plej malagrablan medikamenton, por pli rapide resaniĝi. Tiu, kiu volas alligi sian nomon al la eltrovo de nekonata lando, ne elektas vojon tapiþitan per floroj; tiu scias la danĝerojn, kiujn li riskos, sed ankaŭ la gloron, kiu lin atendas, se li sukcesos.
+La homo, sur la Tero, sub la influo de la korpaj ideoj, vidas nur la penigan flankon de la provoj; tial, ŝajnus al li tute natura la elekto de tiuj, kiuj, laŭ lia vidpunkto, povas kuniĝi kun la materiaj ĝuoj; sed, en la spirita vivo, li komparas tiujn pasemajn kaj bestajn ĝuojn kun la senŝanĝa feliĝo, kiun li duonvidas; kaj, ĝe tio, kiom valoras por li kelkaj nedaŭraj suferoj? La Spirito povas do elekti la plej severan provon kaj, sekve, la plej malfacilan ekzistadon, esperante pli rapide veni al pli bona stato, same kiel malsanulo elektas ofte la plej malagrablan medikamenton, por pli rapide resaniĝi. Tiu, kiu volas alligi sian nomon al la eltrovo de nekonata lando, ne elektas vojon tapiŝitan per floroj; tiu scias la danĝerojn, kiujn li riskos, sed ankaŭ la gloron, kiu lin atendas, se li sukcesos.
 
-La doktrino pri la libereco je elekto de niaj ekzistadoj kaj provoj jam ne þajnas eksterordinara, se ni konsideras, ke la Spiritoj, kiel senmateriaj, rigardas la aferojn en maniero malsama ol ni. Ili vidas la celon, aferon por ili multe pli seriozan, ol la nedaŭraj ĝuoj en ĝi tiu mondo; post ĝiu ekzistado, ili vidas la faritan paþon kaj komprenas, kiom ankoraŭ restas al ili marþi, por atingi tiun celon; jen, kial ili sin volonte submetas al ĝiaj sortovicoj de la enkorpa vivo kaj petas mem tiujn, kiuj povas ilin pli rapide irigi. Ne estas do mirige, ke la Spirito ne ĝiam preferas la plej glatan ekzistadon. En sia neperfekta stato, li ne povas ĝui tiun senĝagrenan vivon; li ĝin duonvidas, kaj, por ĝin rajti, li penas perfektiĝi.
+La doktrino pri la libereco je elekto de niaj ekzistadoj kaj provoj jam ne ŝajnas eksterordinara, se ni konsideras, ke la Spiritoj, kiel senmateriaj, rigardas la aferojn en maniero malsama ol ni. Ili vidas la celon, aferon por ili multe pli seriozan, ol la nedaŭraj ĝuoj en ĝi tiu mondo; post ĝiu ekzistado, ili vidas la faritan paŝon kaj komprenas, kiom ankoraŭ restas al ili marŝi, por atingi tiun celon; jen, kial ili sin volonte submetas al ĝiaj sortovicoj de la enkorpa vivo kaj petas mem tiujn, kiuj povas ilin pli rapide irigi. Ne estas do mirige, ke la Spirito ne ĝiam preferas la plej glatan ekzistadon. En sia neperfekta stato, li ne povas ĝui tiun senĝagrenan vivon; li ĝin duonvidas, kaj, por ĝin rajti, li penas perfektiĝi.
 
 Æu ni cetere ne vidas ĝiutage ekzemplojn de similaj
 
 elektoj? Kion faras la homo, kiu dum unu parto de sia vivo LA SPIRITA VIVO
 
 
-seninterrompe, senĝese laboradas, por kolekti tion necesan al sia bonstato, krom trudi al si mem taskon, por pli bona estonteco? Kion faras militisto, plenumanta danĝeran entre-prenon, vojaĝanto spitanta gravajn danĝerojn por la intereso de la scienco aŭ de sia riĝeco, krom elporti volontajn provojn, el kiuj, se ili sukcesos, venos al ili honoro kaj profito? Al kio la homo sin ne submetas kaj kion li ne riskas pro sia intereso aŭ gloro? Æu ĝiaj konkursoj ne estas ankaŭ provoj, al kiuj la homo sin volonte submetas, celante altiĝi en la elektita kariero? Neniu havigas al si altan socian pozicion en la sciencoj, en la artoj aŭ en la industrio alie, ol trapasante la vicon de la malsuperaj pozicioj, kiuj estas ja provoj. La homa vivo estas do kopia¼o de la spirita vivo; tie ni retrovas, en malgrandaj mezuroj, ĝiujn samajn okazetojn. Se do en la homa vivo ni ofte elektas la plej krudajn provojn, kun la deziro atingi pli altan celon, kial la Spirito, kiu pli malproksime vidas kaj por kiu la enkorpa vivo nenio alia estas ol rapidfluga interokaza¼o, ne elektu laborplenan, lacigan ekzistadon, se ĝi lin nepre kondukos al la eterna feliĝo?
+seninterrompe, senĝese laboradas, por kolekti tion necesan al sia bonstato, krom trudi al si mem taskon, por pli bona estonteco? Kion faras militisto, plenumanta danĝeran entre-prenon, vojaĝanto spitanta gravajn danĝerojn por la intereso de la scienco aŭ de sia riĝeco, krom elporti volontajn provojn, el kiuj, se ili sukcesos, venos al ili honoro kaj profito? Al kio la homo sin ne submetas kaj kion li ne riskas pro sia intereso aŭ gloro? Æu ĝiaj konkursoj ne estas ankaŭ provoj, al kiuj la homo sin volonte submetas, celante altiĝi en la elektita kariero? Neniu havigas al si altan socian pozicion en la sciencoj, en la artoj aŭ en la industrio alie, ol trapasante la vicon de la malsuperaj pozicioj, kiuj estas ja provoj. La homa vivo estas do kopiaĵo de la spirita vivo; tie ni retrovas, en malgrandaj mezuroj, ĝiujn samajn okazetojn. Se do en la homa vivo ni ofte elektas la plej krudajn provojn, kun la deziro atingi pli altan celon, kial la Spirito, kiu pli malproksime vidas kaj por kiu la enkorpa vivo nenio alia estas ol rapidfluga interokazaĵo, ne elektu laborplenan, lacigan ekzistadon, se ĝi lin nepre kondukos al la eterna feliĝo?
 
-Tiuj, asertantaj, ke, se al la homo estus donite elekti sian ekzistadon, ĝiuj estus do princoj aŭ milionuloj, estas kiel miopuloj, vidantaj nur tion, kion ili tuþas, aŭ kiel frandemaj knaboj, kiuj, demandite pri la profesio, kiun ili preferas, respondas: pasteĝisto aŭ konfitisto.
+Tiuj, asertantaj, ke, se al la homo estus donite elekti sian ekzistadon, ĝiuj estus do princoj aŭ milionuloj, estas kiel miopuloj, vidantaj nur tion, kion ili tuŝas, aŭ kiel frandemaj knaboj, kiuj, demandite pri la profesio, kiun ili preferas, respondas: pasteĝisto aŭ konfitisto.
 
-Tiel same, vojaĝanto, sur la fundo de valo malklarigita de densa nebulego, ne vidas la longecon nek la ekstrema¼ojn de sia vojo; alveninte al la supro de l’ monto, li mezuras per rigardo la laŭiritan vojon kaj tiun, kiun li ankoraŭ paþos; li vidas sian celon, la malfacila¼ojn, kiujn li devas ankoraŭ venki, kaj povas pli certe plani la rimedojn por tien alveni.
+Tiel same, vojaĝanto, sur la fundo de valo malklarigita de densa nebulego, ne vidas la longecon nek la ekstremaĵojn de sia vojo; alveninte al la supro de l’ monto, li mezuras per rigardo la laŭiritan vojon kaj tiun, kiun li ankoraŭ paŝos; li vidas sian celon, la malfacilaĵojn, kiujn li devas ankoraŭ venki, kaj povas pli certe plani la rimedojn por tien alveni.
 
-La enkarniĝinta Spirito estas komparebla kun la vojaĝanto ĝe la malsupro de l’ monto; sen la ĝenaj teraj ligiloj, li superrigardas la ĝirkaŭa¼on, kiel la vojaĝanto sur la supro de la monto. Por la vojaĝanto, la celo estas ripozo post laceco; por la Spirito, ĝi estas la superega feliĝo post provoj kaj afliktoj.
+La enkarniĝinta Spirito estas komparebla kun la vojaĝanto ĝe la malsupro de l’ monto; sen la ĝenaj teraj ligiloj, li superrigardas la ĝirkaŭaĵon, kiel la vojaĝanto sur la supro de la monto. Por la vojaĝanto, la celo estas ripozo post laceco; por la Spirito, ĝi estas la superega feliĝo post provoj kaj afliktoj.
 
 Æiuj Spiritoj diras, ke, en sia vagado, ili esploras, studas, observas, por poste fari sian elekton. Æu ni ne havas ankaŭ ekzemplon pri ĝi tiu fakto dum la enkorpa vivo? Æu ni ne serĝas, ofte dum jaroj, la karieron, kiun ni poste libere
 
@@ -4353,7 +4349,7 @@ tiun elekton; sed, mi ripetas, li povas fari ĝin dum sia materia vivo, ĝar la 
 
 “Sendube; la materio tion deziras por sia ĝuado, kaj
 
-la Spirito tion volas, por sperti ties alterna¼ojn.”
+la Spirito tion volas, por sperti ties alternaĵojn.”
 
 *268. Æu la Spirito devas konstante trapasi plurajn* *provojn, ĝis la perfekta pureco? *
 
@@ -4368,7 +4364,7 @@ li do falas; li povas ankaŭ elekti iun neniom fruktodonan al li, ekzemple, se l
 
 *270. De kio dependas la naturaj inklinoj de kelkaj* *personoj al iu kariero kaj ilia volo praktiki iun profesion* *prefere ol alian? *
 
-“Þajnas al mi, ke vi mem kapablas respondi tiun
+“Ŝajnas al mi, ke vi mem kapablas respondi tiun
 
 demandon. Æu tio ne estas sekvo de ĝio, kion ni jam diris rilate la elekton de la provoj kaj la progreson efektivigitan en antaŭa ekzistado?”
 
@@ -4378,7 +4374,7 @@ demandon. Æu tio ne estas sekvo de ĝio, kion ni jam diris rilate la elekton de
 
 Spiritoj samkategoriaj kiel kanibaloj aŭ malsuperaj ol ĝi tiuj.”
 
-Ne scias, ke niaj kanibaloj ne troviĝas sur la plej malalta þtupo de la hierarkio, kaj ke ekzistas mondoj, kie bruteco kaj krueleco estas ankoraŭ pli grandaj. La Spiritoj de tiuj mondoj estas do ankoraŭ malsuperaj ol tiuj plej malalte starantaj en nia mondo; tial, veni vivi ĝe niaj sovaĝuloj estas por tiuj jam progreso, same kiel progreso estus por niaj kanibaloj praktiki ĝe ni profesion, kiu ilin devigus fluigi sangon. Ke la Spiritoj de tiuj mondoj ne celas pli alten, estas klarigeble per tio, ke ilia malsupereco ne ebligas al ili kompreni pli grandan progreson. La Spirito povas nur iom post iom paþi; li ne povas transiri per unu eksalto la distancon inter barbareco kaj civilizacio; kaj per tio evidentiĝas la neceso de reenkarniĝado, ja konforma al la justeco de Dio. Alie, kia estus la sorto de tiuj milionoj da homoj, ĝiutage mortantaj sur la lasta vico de malalteco, se ne estus al ili donataj la rimedoj, por ke ili atingu pli altan nivelon?
+Ne scias, ke niaj kanibaloj ne troviĝas sur la plej malalta ŝtupo de la hierarkio, kaj ke ekzistas mondoj, kie bruteco kaj krueleco estas ankoraŭ pli grandaj. La Spiritoj de tiuj mondoj estas do ankoraŭ malsuperaj ol tiuj plej malalte starantaj en nia mondo; tial, veni vivi ĝe niaj sovaĝuloj estas por tiuj jam progreso, same kiel progreso estus por niaj kanibaloj praktiki ĝe ni profesion, kiu ilin devigus fluigi sangon. Ke la Spiritoj de tiuj mondoj ne celas pli alten, estas klarigeble per tio, ke ilia malsupereco ne ebligas al ili kompreni pli grandan progreson. La Spirito povas nur iom post iom paŝi; li ne povas transiri per unu eksalto la distancon inter barbareco kaj civilizacio; kaj per tio evidentiĝas la neceso de reenkarniĝado, ja konforma al la justeco de Dio. Alie, kia estus la sorto de tiuj milionoj da homoj, ĝiutage mortantaj sur la lasta vico de malalteco, se ne estus al ili donataj la rimedoj, por ke ili atingu pli altan nivelon?
 
 Kial Dio rifuzus al ili la favorojn, konsentatajn al la ceteraj homoj?
 
@@ -4395,7 +4391,7 @@ Tiaj individuoj prezentas al ni la bedaŭrindan spektaklon de sovaĝeco ĝe la c
 
 “Jes, sed tio dependas de la speco de puno; mastro,
 
-kiu estis nehumana kontraŭ siaj sklavoj, povos, siavice, fariĝi sklavo kaj suferi bruta¼ojn tiajn, kiajn li iam suferigis. Tiu, kiu estris dum iu epoko, povos, dum nova ekzistado, obei tiujn samajn homojn, kiuj humile kliniĝis al lia volo. Tio estas puno, kiun Dio povas dikti, se la homo misuzis sian potencon. Iu bona Spirito povas ankaŭ elekti ekzistadon multinfluan ĝe tiaj popoloj, por instigi ilian progreson; en ĝi tiu okazo, tio estas misio.”
+kiu estis nehumana kontraŭ siaj sklavoj, povos, siavice, fariĝi sklavo kaj suferi brutaĵojn tiajn, kiajn li iam suferigis. Tiu, kiu estris dum iu epoko, povos, dum nova ekzistado, obei tiujn samajn homojn, kiuj humile kliniĝis al lia volo. Tio estas puno, kiun Dio povas dikti, se la homo misuzis sian potencon. Iu bona Spirito povas ankaŭ elekti ekzistadon multinfluan ĝe tiaj popoloj, por instigi ilian progreson; en ĝi tiu okazo, tio estas misio.”
 
 
 ## **Transtombaj interrilatoj**
@@ -4455,7 +4451,7 @@ Tia estas granda urbo, kie la homoj de ĝiuj klasoj kaj pozicioj sin reciproke v
 ( 1 2 ) Mateo, ĝap. 23, par. 12 – *La Trad***. **
 
 
-miksante; kie la sociaj rondoj ekestas el la analogeco de gustoj; kie virto kaj malvirto sin intertuþas, sed sen ia parolo.
+miksante; kie la sociaj rondoj ekestas el la analogeco de gustoj; kie virto kaj malvirto sin intertuŝas, sed sen ia parolo.
 
 *279. Æu ĝiuj Spiritoj povas veni unuj al aliaj? *
 
@@ -4479,11 +4475,11 @@ Spiritojn, atingi la plej altan bonon; ili volas, ke aliaj suferu tion, kion ili
 
 “Ili vidas kaj komprenas sin reciproke; parolo estas
 
-materiala: ĝi estas bildo de la Spirito. La universa fluida¼o estigas inter ili konstantan komunikon; ĝi estas la
+materiala: ĝi estas bildo de la Spirito. La universa fluidaĵo estigas inter ili konstantan komunikon; ĝi estas la
 
 transigilo de la penso, tia, kia la aero rilate la sonon; ia speco de universa telegrafo, interliganta ĝiujn mondojn kaj ebliganta al la Spiritoj sin reciproke korespondi el unu al alia mondo.”
 
-*283. Æu la Spiritoj povas reciproke kaþi siajn pensojn? Æu ili povas eviti unuj la aliajn? *
+*283. Æu la Spiritoj povas reciproke kaŝi siajn pensojn? Æu ili povas eviti unuj la aliajn? *
 
 “Ne; por ili ĝio estas nuda, precipe tiam, kiam ili
 
@@ -4506,7 +4502,7 @@ faras ilin estuloj diferencaj unuj de aliaj, kiel la korpoj distingigas la homoj
 
 kvazaŭ en libro; vidante la pasintecon de niaj amikoj kaj malamikoj, ni vidas ilian transiron de vivo al morto.”
 
-*286. Kiam la animo forlasas sian morteman resta¼on,* *ĝu ĝi vidas tuj siajn parencojn kaj amikojn, kiuj iris pli* *frue ol ĝi en la spiritan mondon? *
+*286. Kiam la animo forlasas sian morteman restaĵon,* *ĝu ĝi vidas tuj siajn parencojn kaj amikojn, kiuj iris pli* *frue ol ĝi en la spiritan mondon? *
 
 “Ne ĝiam tuj; ĝar, kiel ni jam diris, ĝi bezonas iom
 
@@ -4518,7 +4514,7 @@ da tempo por certiĝi pri sia stato kaj por forskui la materian vualon.”
 
 “La animo de justulo, kiel amata frato, de longe
 
-atendata; tiu de malbonulo, kiel malþatata individuo.”
+atendata; tiu de malbonulo, kiel malŝatata individuo.”
 
 *288. Kian senton ekhavas la malpuraj Spiritoj, *
 
@@ -4590,7 +4586,7 @@ malbonaj, ili povas konservi resenton kaj, iafoje, persekuti vin eĝ dum alia ek
 
 *296. Æu la individua korinklino de la Spiritoj estas* *aliiĝema? *
 
-“Ne, ĝar pri tio ili ne povas erari; *ili jam ne havas* *la maskon, post kiu hipokriteco sin kaþas*, kaj tial la korinklino de la puraj Spiritoj estas nevariema. La amo, ilin kuniganta, estas por ili fonto de superega feliĝo.”
+“Ne, ĝar pri tio ili ne povas erari; *ili jam ne havas* *la maskon, post kiu hipokriteco sin kaŝas*, kaj tial la korinklino de la puraj Spiritoj estas nevariema. La amo, ilin kuniganta, estas por ili fonto de superega feliĝo.”
 
 *297. Æu la korinklino, kiun du homoj dediĝis unu*
 
@@ -4627,7 +4623,7 @@ duono de alia, tiam, kiam ili ne estus kune, ĝiu el ili estus nekompleta.”
 
 parolas pri tiuj, kiuj jam atingis la perfektecon. En la malsuperaj sferoj, kiam iu Spirito plialtiĝas, li ne plu sentas simpation por tiuj, kiujn li forlasis.”
 
-*301. Æu du, sin reciproke simpatiantaj Spiritoj estas la alpleniga¼o unu de la dua, aŭ ĝu tiu simpatio estas* *nura rezultato de perfekta identeco? *
+*301. Æu du, sin reciproke simpatiantaj Spiritoj estas la alplenigaĵo unu de la dua, aŭ ĝu tiu simpatio estas* *nura rezultato de perfekta identeco? *
 
 “La simpatio, altiranta iun Spiriton al alia, rezultas de perfekta akordeco de inklinoj kaj instinktoj; se unu devus kompletigi la duan, li do perdus sian individuecon.”
 
@@ -4659,13 +4655,13 @@ La teorio pri la “eternaj duonoj” estas figuro pri la kuniĝo de du sin reci
 
 “Jes, tio estas, vivinte plurajn fojojn kiel homo, li memoras, kio li estis, kaj mi asertas al vi, ke li iafoje ridas kaj bedaŭras sin mem.”
 
-Tute same, kiel matura homo ridas siajn junulajn freneza¼ojn aŭ siajn infanjarajn senvalora¼ojn.
+Tute same, kiel matura homo ridas siajn junulajn frenezaĵojn aŭ siajn infanjarajn senvaloraĵojn.
 
 *305. Æu la memoro pri la enkorpa ekzistado sin*
 
 *prezentas al la Spirito komplete kaj subite post la morto? *
 
-“Ne; ĝi venas iom post iom, kiel io sin elþovanta
+“Ne; ĝi venas iom post iom, kiel io sin elŝovanta
 
 el nebulego, kaj proporcie kiel li streĝas sian atenton al gi.”
 
@@ -4677,32 +4673,32 @@ el nebulego, kaj proporcie kiel li streĝas sian atenton al gi.”
 
 “Li povas, sen ia manko, memori ĝiajn detalojn kaj
 
-malgrava¼ojn, tiel de la okazoj kiel de la pensoj; sed, kiam tio estas neniel utila, li tion ne faras.”
+malgravaĵojn, tiel de la okazoj kiel de la pensoj; sed, kiam tio estas neniel utila, li tion ne faras.”
 
 
 *— Æu li vidas la celon de la surtera vivado rilate* *la estontan vivon? *
 
 “Certe li tiun celon vidas kaj komprenas pli bone,
 
-ol tiam, kiam li troviĝis en karno; li komprenas la neceson de l’puriĝo por la atingo de la supro; kaj li scias, ke en ĝiu ekzistado li seniĝas je kelkaj malpura¼oj.”
+ol tiam, kiam li troviĝis en karno; li komprenas la neceson de l’puriĝo por la atingo de la supro; kaj li scias, ke en ĝiu ekzistado li seniĝas je kelkaj malpuraĵoj.”
 
 *307. Kiel la pasinta vivo de iu Spirito estas stampita* *sur lia memoro? Æu tio fariĝas per penado de lia imagpovo* *nŭ kiel bildo antaŭ liaj okuloj? *
 
 “Ambaŭ aferoj okazas; ĝiuj faktoj, kies memoro
 
-interesas lin, kvazaŭ ĝeestas; la ceteraj troviĝas en pli aŭ malpli densa nebulo ĝe lia penso, aŭ estas tute forgesitaj. Ju pli liberigita el la materio, des malpli gravaj la Spirito konsideras la materialajn aferojn. Vi ofte elvokas vagantan Spiriton, kiu ¼us forlasis la Teron kaj kiu tamen ne memoras la nomojn de la homoj, kiujn li amis, nek
+interesas lin, kvazaŭ ĝeestas; la ceteraj troviĝas en pli aŭ malpli densa nebulo ĝe lia penso, aŭ estas tute forgesitaj. Ju pli liberigita el la materio, des malpli gravaj la Spirito konsideras la materialajn aferojn. Vi ofte elvokas vagantan Spiriton, kiu ĵus forlasis la Teron kaj kiu tamen ne memoras la nomojn de la homoj, kiujn li amis, nek
 
-multajn aliajn apartajn aferojn, kiuj þajnas al vi gravaj: tiel okazas pro tio, ke ili havas por li malmultan valoron kaj, tial, ili falas en forgeson. Tio, kion li bone memoras, estas la ĝefaj faktoj, kontribuintaj por lia plialtiĝo.”
+multajn aliajn apartajn aferojn, kiuj ŝajnas al vi gravaj: tiel okazas pro tio, ke ili havas por li malmultan valoron kaj, tial, ili falas en forgeson. Tio, kion li bone memoras, estas la ĝefaj faktoj, kontribuintaj por lia plialtiĝo.”
 
-*308. Æu la Spirito memoras ĝiujn ekzistadojn, kiuj* *antaŭiris tiun ¼us finitan? *
+*308. Æu la Spirito memoras ĝiujn ekzistadojn, kiuj* *antaŭiris tiun ĵus finitan? *
 
-“Lia tuta pasinteco sterniĝas antaŭ li, kiel antaŭ vojaĝanto liaj marþaj distancoj; sed, kiel ni diris, la
+“Lia tuta pasinteco sterniĝas antaŭ li, kiel antaŭ vojaĝanto liaj marŝaj distancoj; sed, kiel ni diris, la
 
 Spirito ne tute memoras ĝiujn siajn agojn; li ilin memoras laŭ ties influo sur lia nuna stato. Koncerne liajn unuajn ekzistadojn, – kiuj povas esti konsiderataj la infanaĝo de la Spirito – tiuj perdiĝas en la spaco, malaperas en la forgesonokto.”
 
-*309. Kia la Spirito opinias la korpon, kiun li ¼us* *forlasis? *
+*309. Kia la Spirito opinias la korpon, kiun li ĵus* *forlasis? *
 
-“Senvalora vesto, *kiu lin ĝenis*, kaj li ĝojas vidante sin sen tia þarĝo.”
+“Senvalora vesto, *kiu lin ĝenis*, kaj li ĝojas vidante sin sen tia ŝarĝo.”
 
 *— Kian senton li havas, vidante sian korpon*
 
@@ -4721,7 +4717,7 @@ io, tute negrava al li.”
 
 vidpunkto, el kiu li observas la surterajn aferojn.”
 
-*311. Æu la respekto, kiun ni havas por la materiaj* *a¼oj apartenintaj al la Spirito, altiras lian atenton al* *tiuj objektoj kaj lin plezurigas? *
+*311. Æu la respekto, kiun ni havas por la materiaj* *aĵoj apartenintaj al la Spirito, altiras lian atenton al* *tiuj objektoj kaj lin plezurigas? *
 
 “Æiam plaĝas al la Spirito, ke oni memoras lin; liaj
 
@@ -4741,7 +4737,7 @@ valoron de l’feliĝo, kiun ili povas ĝui kiel Spiritoj.”
 
 plezuroj, kiuj respondas al la nepureco de ilia naturo kaj kiujn ili nun pagas per suferoj. Por la Superaj Spiritoj, la eterna feliĝo estas miloble preferinda, ol la momentaj plezuroj sur la Tero.”
 
-Tiel ankaŭ, matura homo malþatas tion, kio ĝarmis liajn infanajn jarojn.
+Tiel ankaŭ, matura homo malŝatas tion, kio ĝarmis liajn infanajn jarojn.
 
 *314. Æu homo, kiu komencis grandajn laborojn por*
 
@@ -4762,7 +4758,7 @@ rango; iafoje li malaprobas tion, kion li plej admiris.”
 
 “Tio dependas de lia rango aŭ de la misio, kiun li
 
-estas plenumonta. Tio, kio þajnas al vi mirinda, iafoje tre malmulte valoras por iuj Siritoj; ĝi tiuj ĝin rigardas tiel, kiel klerulo taksas verkon de senspertulo. Li
+estas plenumonta. Tio, kio ŝajnas al vi mirinda, iafoje tre malmulte valoras por iuj Siritoj; ĝi tiuj ĝin rigardas tiel, kiel klerulo taksas verkon de senspertulo. Li
 
 ekzamenas tion, kio elmontras noblecon kaj progresojn de la enkarniĝintaj Spiritoj.”
 
@@ -4772,7 +4768,7 @@ ekzamenas tion, kio elmontras noblecon kaj progresojn de la enkarniĝintaj Spiri
 
 Spiritoj, patrolando estas la universo; sur la Tero, ilia patrolando estas tie, kie ili trovas pli da simpatiaj personoj.”
 
-La situacio de la Spiritoj kaj ilia maniero taksi la aferojn diversas senfine, laŭ la grado da morala kaj intelekta elvolviĝo. Ordinare, la superklasaj Spiritoj nedaŭre haltas sur la Tero; ĝio, kio tie okazas, estas tiel bagatela, kompare kun la grandiozaj aferoj en la senlima spaco; ĝio, kion la homoj juĝas plej grava, estas por tiuj Spiritoj tiel infaneca, ke ili trovas en nia mondo malmultajn alloga¼ojn, escepte, se ili estas ĝi tien vokitaj por helpi la progresadon de la homaro. La mezklasaj Spiritoj ofte restadas ĝe ni pli da tempo, kvankam ili konsideras la aferojn el vidpunkto pli alta ol tiam, kiam ili estis enkarniĝintaj. La vulgaraj Spiritoj, se tiel diri, trovas ĝi tie sian hejmon, kaj estas la plimulto de l’ loĝantaro de la nevidebla mondo; ili havas proksimume, la samajn ideojn, la samajn gustojn, la samajn inklinojn, kiujn ili havis en la korpa envolva¼o; ili enmiksiĝas en niajn kunvenojn, en niajn negocojn kaj amuzojn, kaj en tiuj ili pli aŭ malpli aktive partoprenas, laŭ sia karaktero.
+La situacio de la Spiritoj kaj ilia maniero taksi la aferojn diversas senfine, laŭ la grado da morala kaj intelekta elvolviĝo. Ordinare, la superklasaj Spiritoj nedaŭre haltas sur la Tero; ĝio, kio tie okazas, estas tiel bagatela, kompare kun la grandiozaj aferoj en la senlima spaco; ĝio, kion la homoj juĝas plej grava, estas por tiuj Spiritoj tiel infaneca, ke ili trovas en nia mondo malmultajn allogaĵojn, escepte, se ili estas ĝi tien vokitaj por helpi la progresadon de la homaro. La mezklasaj Spiritoj ofte restadas ĝe ni pli da tempo, kvankam ili konsideras la aferojn el vidpunkto pli alta ol tiam, kiam ili estis enkarniĝintaj. La vulgaraj Spiritoj, se tiel diri, trovas ĝi tie sian hejmon, kaj estas la plimulto de l’ loĝantaro de la nevidebla mondo; ili havas proksimume, la samajn ideojn, la samajn gustojn, la samajn inklinojn, kiujn ili havis en la korpa envolvaĵo; ili enmiksiĝas en niajn kunvenojn, en niajn negocojn kaj amuzojn, kaj en tiuj ili pli aŭ malpli aktive partoprenas, laŭ sia karaktero.
 
 Ne povante kontentigi siajn pasiojn, ili ĝuigas kaj instigas la homojn, sin donantajn al tiuj pasioj. El tiaj Spiritoj estas kelkaj pli seriozaj, kiuj vidas kaj observas la aferojn de nia mondo, por instrui sin kaj perfektiĝi.
 
@@ -4796,11 +4792,11 @@ sekvantaj.)
 
 ## **ceremonioj. **
 
-*320. Æu la Spiritojn tuþas la memoro de tiuj, kiujn* *ili amis sur la Tero? *
+*320. Æu la Spiritojn tuŝas la memoro de tiuj, kiujn* *ili amis sur la Tero? *
 
 “Multe pli, ol kiel vi pensas; tiu memoro pligrandigas ilian feliĝon, se ili estas jam feliĝaj; se ili estas malfeliĝaj, gi estas senpezigilo.”
 
-*321. Æu la tago de la Mortintoj havas por la Spiritoj* *ian pli solenan karakteron? Æu la Spiritoj sin pretigas por* *viziti la personojn, venantajn preĝi ĝe iliaj mortresta¼oj? *
+*321. Æu la tago de la Mortintoj havas por la Spiritoj* *ian pli solenan karakteron? Æu la Spiritoj sin pretigas por* *viziti la personojn, venantajn preĝi ĝe iliaj mortrestaĵoj? *
 
 “La spiritoj respondas la alvokon de via penso, en
 
@@ -4833,28 +4829,28 @@ pri la forestanta Spirito: ĝi estas bildo. Mi jam diris al vi: nur preĝo sankt
 
 *starigitaj statuoj aŭ monumentoj, ĝeestas tiujn solenojn* *kaj ĝi tiujn plezure vidas? *
 
-“Multaj ĝeestas, kiam ili povas; sed ilin tuþas malpli tiuj honoroj ol la memoro.”
+“Multaj ĝeestas, kiam ili povas; sed ilin tuŝas malpli tiuj honoroj ol la memoro.”
 
 *325. Kiel klarigi la deziron de kelkaj personoj, ke* *ili estu entombigitaj en difinitan lokon, prefere ol en* *alian? Æu ili pli volonte venus al tiu loko post sia morto? *
 
-*Kaj, ĝu tiu graveco, ligita al materiala a¼o estus signo* *de malsupereco de la Spirito? *
+*Kaj, ĝu tiu graveco, ligita al materiala aĵo estus signo* *de malsupereco de la Spirito? *
 
-“Alligiteco de la Spirito al iuj lokoj: morala malsupereco. Al supera homo ne gravas unu loko sur la Tero pli ol alia. Æu li ne scias, ke lia animo iam kuniĝos kun siaj amatoj, eĝ se liaj ostoj kuþas malproksime de ties ostoj?”
+“Alligiteco de la Spirito al iuj lokoj: morala malsupereco. Al supera homo ne gravas unu loko sur la Tero pli ol alia. Æu li ne scias, ke lia animo iam kuniĝos kun siaj amatoj, eĝ se liaj ostoj kuŝas malproksime de ties ostoj?”
 
 *— Æu la kolekto, en unu sama loko, de la mort-*
 
-*resta¼oj de ĝiuj anoj de unu familio devas esti konsiderata* *io vanta? *
+*restaĵoj de ĝiuj anoj de unu familio devas esti konsiderata* *io vanta? *
 
 “Ne; ĝi estas pia kutimo kaj atesto pri simpatio al
 
 la personoj, kiujn oni amis; kvankam tiu kunigo malmulte gravas al la Spiritoj, ĝi estas tamen utila al la homoj: la memoroj estas pli intime kolektitaj.”
 
-*326. Æu la animo, reveninta al la spirita vivo, estas* *tuþata de la honoroj al ĝiaj mortresta¼oj? *
+*326. Æu la animo, reveninta al la spirita vivo, estas* *tuŝata de la honoroj al ĝiaj mortrestaĵoj? *
 
 
 “Atinginte certan stadion, la Spirito jam ne portas
 
-la surterajn vanta¼ojn kaj komprenas la bagatelecon de ĝiuj tiuj aferoj; sed, sciu, multaj Spiritoj, en la momentoj sekvantaj la materian morton, ekhavas grandan plezuron el la honoroj al ili farataj, aŭ tre ĝagreniĝas pro la forlaso de iliaj envolva¼oj, ĝar ili ankoraŭ tenas kelkajn el la ĝimondaj konvencioj.”
+la surterajn vantaĵojn kaj komprenas la bagatelecon de ĝiuj tiuj aferoj; sed, sciu, multaj Spiritoj, en la momentoj sekvantaj la materian morton, ekhavas grandan plezuron el la honoroj al ili farataj, aŭ tre ĝagreniĝas pro la forlaso de iliaj envolvaĵoj, ĝar ili ankoraŭ tenas kelkajn el la ĝimondaj konvencioj.”
 
 *327. Æu la Spirito alestas al siaj funebraj ceremonioj? *
 
@@ -4872,11 +4868,11 @@ personojn.”
 
 “Preskaŭ ĝiam; Dio tiel volas, por lia instruo kaj
 
-por la puno de la kulpuloj. Tiam li taksas la valoron de iliaj certigoj pri estimo; ĝiuj sentoj estas malkaþitaj antaŭ li, kaj lia elreviĝo, ĝe la senhonta avidegemo de tiuj, kiuj inter si distranĝas liajn havo¼ojn, klarigas al li la sentojn de liaj heredantoj; sed, ties vico ankaŭ venos.”
+por la puno de la kulpuloj. Tiam li taksas la valoron de iliaj certigoj pri estimo; ĝiuj sentoj estas malkaŝitaj antaŭ li, kaj lia elreviĝo, ĝe la senhonta avidegemo de tiuj, kiuj inter si distranĝas liajn havoĵojn, klarigas al li la sentojn de liaj heredantoj; sed, ties vico ankaŭ venos.”
 
 *329. Æu la instinkta respekto, kiun la homo, en ĝiuj* *tempoj kaj ĝe ĝiuj popoloj, havas por la mortintoj,* *rezultas de lia intuicio pri la estonta vivo? *
 
-“Øi estas natura sekvo de tiu intuicio; sen ĝi tiu,
+“Ĝi estas natura sekvo de tiu intuicio; sen ĝi tiu,
 
 la respekto por la mortintoj estus neniel pravigebla.”
 
@@ -4972,11 +4968,11 @@ granda kaj, precipe, pli daŭra. Per morto, la Spirito sin tiras de sklaveco; pe
 
 *340. Æu la Spirito rigardas kiel solenan la momenton* *de sia enkarniĝo? Æu li plenumas ĝi tiun agon, kiel aferon* *seriozan kaj gravan por li? *
 
-“Li tiam troviĝas kiel homo, eniranta en þipon por
+“Li tiam troviĝas kiel homo, eniranta en ŝipon por
 
 danĝera vojaĝo kaj ne scianta, ĝu li renkontos la morton en la ondoj, kiujn li alfrontos.”
 
-Vojaĝanto, enþipiĝante, scias la danĝerojn, kiujn li riskas, sed li ne scias, ĝu la þipo dronos; io sama okazas kun la Spirito: li konas la specon de suferoj, al kiuj li sin submetas, sed li ne scias ĝu li falos.
+Vojaĝanto, enŝipiĝante, scias la danĝerojn, kiujn li riskas, sed li ne scias, ĝu la ŝipo dronos; io sama okazas kun la Spirito: li konas la specon de suferoj, al kiuj li sin submetas, sed li ne scias ĝu li falos.
 
 Kiel la morto de la korpo estas ia renaskiĝo por la Spirito, tiel ankaŭ la reenkarniĝo estas por li kvazaŭa morto aŭ, pli bone, ekzilo kaj malliberigo. Li lasas la spiritan mondon por la korpa mondo, kiel la homo lasas la korpan mondon por la spirita. La Spirito scias, ke li ja enkarniĝos, kiel la homo scias, ke li nepre mortos; sed ambaŭ ekkonas tiujn faktojn nur ĝe la lasta momento, kiam sonas la difinita horo. Tiam, ĝe tiu kriza momento, konsterno ekposedas la Spiriton, kiel okazas al agonianta homo, kaj tiu konsterno daŭras ĝis la ilo de lia nova ekzistado estos tute elformita.
 
@@ -5018,7 +5014,7 @@ embriigo, sed ĝi estas kompleta nur ĝe naskiĝo. Tuj de post la embriigo, la S
 “La ligiteco estas definitiva laŭ tio, ke alia Spirito ne povas anstataŭi tiun asignitan al tiu korpo; sed, ĝar
 
 
-la ligiloj de tiu kuneco estas ankoraŭ tre malfortaj, tial ili facile þiriĝas kaj eĝ povas þiriĝi pro la volo de la Spirito, se ĝi tiu þanĝas sian decidon fronte al la elektitaj provoj; sed, tiam, la infano ne vivos.”
+la ligiloj de tiu kuneco estas ankoraŭ tre malfortaj, tial ili facile ŝiriĝas kaj eĝ povas ŝiriĝi pro la volo de la Spirito, se ĝi tiu ŝanĝas sian decidon fronte al la elektitaj provoj; sed, tiam, la infano ne vivos.”
 
 *346. Kion faras la Spirito, se la elektita korpo*
 
@@ -5028,7 +5024,7 @@ la ligiloj de tiu kuneco estas ankoraŭ tre malfortaj, tial ili facile þiriĝas
 
 *— Kiu estas la utileco de tiuj tro fruaj mortoj? *
 
-“Ili preskaŭ ĝiam havas kiel kaŭzon la neperfekta¼ojn de la materio.”
+“Ili preskaŭ ĝiam havas kiel kaŭzon la neperfektaĵojn de la materio.”
 
 *347. Kiel utila povas esti al la Spirito enkarniĝo en* *korpon, kiu mortas malmultajn tagojn post sia naskiĝo? *
 
@@ -5048,7 +5044,7 @@ la ligiloj de tiu kuneco estas ankoraŭ tre malfortaj, tial ili facile þiriĝas
 
 sia vivo? Æu li dezirus, ke ĝi estu alia? jes; ĝu li bedaŭras sian elekton? ne; li ne scias, ke li faris tian elekton.
 
-La Spirito, en iu korpo, ne povas penti elekton, kiun li ne konscias; sed li povas trovi la þarĝon tro peza; kaj, se li ĝin kredas super liaj fortoj, jen li sin mortigas.”
+La Spirito, en iu korpo, ne povas penti elekton, kiun li ne konscias; sed li povas trovi la ŝarĝon tro peza; kaj, se li ĝin kredas super liaj fortoj, jen li sin mortigas.”
 
 *351. Æu, dum la tempo de post embriigo ĝis naskiĝo,* *la Spirito plene posedas ĝiujn siajn kapablojn? *
 
@@ -5057,25 +5053,25 @@ La Spirito, en iu korpo, ne povas penti elekton, kiun li ne konscias; sed li pov
 
 li ankoraŭ ne estas enkarniĝinta, sed nur alligita. Konfuzo komencas posedi la Spiriton jam de post la momento de la embriigo; tio avertas al li, ke alvenis la horo komenci novan ekzistadon. Tiu konfuzo ĝiam pliiĝas ĝis la naskiĝo: dum tiu intertempo, lia stato estas simila al tiu de enkarniĝinta Spirito dum la dormado de l’ korpo.
 
-Proporcie kiel la horo de naskiĝo alproksimiĝas, liaj ideoj kaj lia memoro pri la pasinteco iom post iom forviþiĝas; kiel homo, li jam tute ne konscias pri sia pasinteco, sed tiu memoro iom post iom revenas, kiam li estas denove en la spirita mondo.”
+Proporcie kiel la horo de naskiĝo alproksimiĝas, liaj ideoj kaj lia memoro pri la pasinteco iom post iom forviŝiĝas; kiel homo, li jam tute ne konscias pri sia pasinteco, sed tiu memoro iom post iom revenas, kiam li estas denove en la spirita mondo.”
 
 *352. Æu, en la momento de l’ naskiĝo, la Spirito*
 
 *tuj reekhavas plene siajn kapablojn? *
 
-“Ne; la kapabloj disvolviĝas laŭgrade, kun la organoj. Øi estas por li nova ekzistado, kaj li bezonas lerni uzi siajn ilojn: liaj ideoj revenas al li iom post iom, kiel okazas al homo, kiu, eliĝinte el dormado, troviĝas en pozicio malsama ol tiu, en kiu li kuþiĝis la antaŭan
+“Ne; la kapabloj disvolviĝas laŭgrade, kun la organoj. Ĝi estas por li nova ekzistado, kaj li bezonas lerni uzi siajn ilojn: liaj ideoj revenas al li iom post iom, kiel okazas al homo, kiu, eliĝinte el dormado, troviĝas en pozicio malsama ol tiu, en kiu li kuŝiĝis la antaŭan
 
 nokton.”
 
-*353. Pro tio, ke la ligiteco de Spirito al korpo estas* *kompleta kaj definitiva nur post naskiĝo, ĝu do ni* *konsideru feton animhava esta¼o? *
+*353. Pro tio, ke la ligiteco de Spirito al korpo estas* *kompleta kaj definitiva nur post naskiĝo, ĝu do ni* *konsideru feton animhava estaĵo? *
 
 “La Spirito, ĝin devanta animi, troviĝas ekster ĝi;
 
-sekve, ĝustadire, feto ne havas animon, ĝar enkarniĝo estas ankoraŭ farota; tamen la Spirito jam estas ligita al la esta¼o, kiun li devas okupi.”
+sekve, ĝustadire, feto ne havas animon, ĝar enkarniĝo estas ankoraŭ farota; tamen la Spirito jam estas ligita al la estaĵo, kiun li devas okupi.”
 
 *354. Kiel klarigi la vivon en utero? *
 
-“Øi estas, kia la vivo de vegeta¼o. La ido vivas tiam bestan vivon. La homo havas en si la bestan kaj la
+“Ĝi estas, kia la vivo de vegetaĵo. La ido vivas tiam bestan vivon. La homo havas en si la bestan kaj la
 
 vegetan vivon, kiujn li kompletigas per la spirita.”
 
@@ -5094,17 +5090,17 @@ nur por la gepatroj, sed ankaŭ por la Spirito, difinita por tiu enkarniĝo.”
 
 difinita: por tiuj, nenio devus elrealiĝi. Nur pro la gepatroj do tiu infano venis al la mondo.”
 
-*— Æu tia esta¼o povas naskiĝi post laŭregula tempo? *
+*— Æu tia estaĵo povas naskiĝi post laŭregula tempo? *
 
 “Jes, kelkafoje, sed ĝi ne povas vivi.”
 
 *— Æu ĝiu infano, postvivanta sian naskiĝon, havas* *nepre en si enkarniĝintan Spiriton? *
 
-“Kio ĝi estus sen Spirito? Øi ne estus homo.”
+“Kio ĝi estus sen Spirito? Ĝi ne estus homo.”
 
 *357. Kiaj estas por la Spirito la sekvoj de aborto? *
 
-“Øi estas nula ekzistado, kiun li devas rekomenci.”
+“Ĝi estas nula ekzistado, kiun li devas rekomenci.”
 
 *358. Æu memvola aborto estas krimo, kiel ajn longa* *la tempo, pasinta de post la embriigo? *
 
@@ -5112,11 +5108,11 @@ difinita: por tiuj, nenio devus elrealiĝi. Nur pro la gepatroj do tiu infano ve
 
 patrino, aŭ iu alia persono, faros ĝiam krimon senigante je vivo idon antaŭ ties naskiĝo, ĝar tio malebligas al iu animo sperti la provojn, kies ilo estus la korpo de la naskiĝonto.”
 
-*359. Æu, en la okazo, se la vivo de patrino estus* *en danĝero pro la naskiĝo de sia ido, estas krimo pereigi* *ĝi tiun por savi þin? *
+*359. Æu, en la okazo, se la vivo de patrino estus* *en danĝero pro la naskiĝo de sia ido, estas krimo pereigi* *ĝi tiun por savi ŝin? *
 
 “Estas preferinde pereigi la ankoraŭ ne ekzistantan
 
-esta¼on, ol tiun jam vivantan.”
+estaĵon, ol tiun jam vivantan.”
 
 *360. Æu estas pravigeble, ke oni konsideras feton* *tiel atentinda kiel la korpon de infano, postvivinta sian* *naskiĝon? *
 
@@ -5124,7 +5120,7 @@ esta¼on, ol tiun jam vivantan.”
 
 malserioze aferojn, kiujn vi devas respekti. Kial ne
 
-respekti la krea¼ojn, kelkafoje nekompletajn laŭ la volo mem de Dio? Tio estas parto de Liaj projektoj, kiujn
+respekti la kreaĵojn, kelkafoje nekompletajn laŭ la volo mem de Dio? Tio estas parto de Liaj projektoj, kiujn
 
 neniu rajtas prijuĝi.”
 
@@ -5135,7 +5131,7 @@ neniu rajtas prijuĝi.”
 
 “Tiuj estas la kapabloj de la Spirito, en lin enkarniĝinta; ju pli pura estas la Spirito, des pli inklina al bono estas la homo.”
 
-*— Æu, laŭþajne, el tio rezultas, ke en virta homo* *estas bona Spirito, kaj en malvirta homo estas malbona* *Spirito? *
+*— Æu, laŭŝajne, el tio rezultas, ke en virta homo* *estas bona Spirito, kaj en malvirta homo estas malbona* *Spirito? *
 
 “Jes; sed diru, prefere, neperfekta Spirito, por ke
 
@@ -5165,17 +5161,17 @@ homo tiujn kapablojn, laŭ sia rango. La homo ne enhavas du Spiritojn.”
 
 “Tio vidigas, ke la enkarniĝinta Spirito ne estas
 
-sufiĝe pura, kaj ke la homo cedas al la influo de aliaj pli neperfektaj Spiritoj. La Spirito suprenmarþas per gradetaj paþoj, sed lia progreso ne efektiviĝas samtempe en ĝiuj direktoj; dum iu fazo li povas antaŭeniri pri scio; dum alia, pri moralo.”
+sufiĝe pura, kaj ke la homo cedas al la influo de aliaj pli neperfektaj Spiritoj. La Spirito suprenmarŝas per gradetaj paŝoj, sed lia progreso ne efektiviĝas samtempe en ĝiuj direktoj; dum iu fazo li povas antaŭeniri pri scio; dum alia, pri moralo.”
 
 *366. Kion ni pensu pri la opinio, laŭ kiu la intelektaj* *kaj moralaj kvalitoj de la homo estas rezultato de pluraj* *Spiritoj en lin enkarniĝintaj, el kiuj ĝiuj havas iun* *specialan kapablon? *
 
 “Pripensante, oni ja rekonas, ke tio estas absurdo.
 
-La Spirito iam havos ĝiajn kapablojn; por povi progresi, li devas havi unu solan volon; se la homo estus kunmiksa¼o el Spiritoj, unu sola volo ja ne ekzistus; ne estus en li individueco, ĝar, en la momento de l’ morto, ĝiuj tiuj Spiritoj dispeliĝus, kvazau bando da birdoj, forflugantaj el kaĝo. La homo ofte plendas pro tio, ke li ne komprenas iujn aferojn, kaj tamen estas kurioze vidi, kiel li multigas la malfacila¼ojn, kvankam li havas sub la mano klarigon tiel simplan, kiel naturan. Akcepti tiun opinion estus preni efikon por kaŭzo kaj pensi rilate al homo tion, kion la idolanoj pensadis rilate al Dio. La idolanoj kredis je tiom da dioj, kiom da fenomenoj ili observadis en la
+La Spirito iam havos ĝiajn kapablojn; por povi progresi, li devas havi unu solan volon; se la homo estus kunmiksaĵo el Spiritoj, unu sola volo ja ne ekzistus; ne estus en li individueco, ĝar, en la momento de l’ morto, ĝiuj tiuj Spiritoj dispeliĝus, kvazau bando da birdoj, forflugantaj el kaĝo. La homo ofte plendas pro tio, ke li ne komprenas iujn aferojn, kaj tamen estas kurioze vidi, kiel li multigas la malfacilaĵojn, kvankam li havas sub la mano klarigon tiel simplan, kiel naturan. Akcepti tiun opinion estus preni efikon por kaŭzo kaj pensi rilate al homo tion, kion la idolanoj pensadis rilate al Dio. La idolanoj kredis je tiom da dioj, kiom da fenomenoj ili observadis en la
 
 universo; sed, eĝ en ilia medio, la saĝaj vidis en tiuj fenomenoj nur efikojn kaŭzatajn de unu sola Dio.”
 
-La fizika kaj la morala mondoj prezentas al ni, en ĝi tiu rilato, multenombrajn punktojn por komparo. Oni kredis la plurecon de la materio, dum oni observadis nur supra¼e la fenomenojn; hodiaŭ oni komprenas, ke tiuj tiel diversaspecaj fenomenoj povas ja esti nuraj modifoj de unu sola elementa materio. La pluraj kapabloj estas manifestiĝoj de unu sama kaŭzo, nome la animo aŭ la enkarniĝinta Spirito, kaj ne de pluraj animoj; tiel same, la sonoj de orgeno estas rezultato de l’ sama aero, kaj ne de tiom da specoj de aero, kiom da eligitaj sonoj. El tia sistemo rezultus, ke, kiam iu homo perdas aŭ akiras iujn kapablojn, iujn inklinojn, ĝi tiu fakto estus kaŭzita de la veno aŭ foriro de la Spiritoj, havantaj tiujn kvalitojn; tio farus el homo esta¼on kompleksan, sen
+La fizika kaj la morala mondoj prezentas al ni, en ĝi tiu rilato, multenombrajn punktojn por komparo. Oni kredis la plurecon de la materio, dum oni observadis nur supraĵe la fenomenojn; hodiaŭ oni komprenas, ke tiuj tiel diversaspecaj fenomenoj povas ja esti nuraj modifoj de unu sola elementa materio. La pluraj kapabloj estas manifestiĝoj de unu sama kaŭzo, nome la animo aŭ la enkarniĝinta Spirito, kaj ne de pluraj animoj; tiel same, la sonoj de orgeno estas rezultato de l’ sama aero, kaj ne de tiom da specoj de aero, kiom da eligitaj sonoj. El tia sistemo rezultus, ke, kiam iu homo perdas aŭ akiras iujn kapablojn, iujn inklinojn, ĝi tiu fakto estus kaŭzita de la veno aŭ foriro de la Spiritoj, havantaj tiujn kvalitojn; tio farus el homo estaĵon kompleksan, sen
 
 individueco kaj do sen prirespondeco... Cetere, kontraŭas tiun teorion la multenombraj manifestiĝoj, per kiuj la Spiritoj pruvas al ni sian personecon kaj identecon.
 
@@ -5184,7 +5180,7 @@ individueco kaj do sen prirespondeco... Cetere, kontraŭas tiun teorion la multe
 
 *367. Æu la Spirito, ligiĝinte al korpo, identiĝas kun* *la materio? *
 
-“La materio estas nura envolva¼o de la Spirito, kiel
+“La materio estas nura envolvaĵo de la Spirito, kiel
 
 vesto rilate la korpon. La Spirito, ligiĝinte al korpo, konservas la atributojn de sia spirita naturo.”
 
@@ -5195,11 +5191,11 @@ vesto rilate la korpon. La Spirito, ligiĝinte al korpo, konservas la atributojn
 
 “La manifestiĝo de liaj kapabloj dependas de la al li servantaj organoj; ili estas ĝiam malfortigitaj de la krudeco de l’ materio.”
 
-*— Æu la materia envolva¼o estas do malhelpo je la* *libera manifestiĝo de la kapabloj de la Spirito, same kiel* *maldiafana vitro malhelpas la liberan disradiadon de* *lumo? *
+*— Æu la materia envolvaĵo estas do malhelpo je la* *libera manifestiĝo de la kapabloj de la Spirito, same kiel* *maldiafana vitro malhelpas la liberan disradiadon de* *lumo? *
 
 “Jes; kiel tre maldiafana vitro.”
 
-Ni povas ankoraŭ kompari la influon de la kruda materio de la korpo sur la Spiriton kun tiu de þlima akvo, kiu embarasas la movojn de korpo, naĝanta en ĝi.
+Ni povas ankoraŭ kompari la influon de la kruda materio de la korpo sur la Spiriton kun tiu de ŝlima akvo, kiu embarasas la movojn de korpo, naĝanta en ĝi.
 
 *369. Æu la libera manifestiĝo de la animkapabloj*
 
@@ -5226,7 +5222,7 @@ alkalkuli la influon de la materio, kiu pli aŭ malpli malfaciligas al la Spirit
 La Spirito, ĝe sia enkarniĝo, kunportas iujn naturajn inklinojn; sed, se ni akceptas por ĝiu el ili respondan organon en la cerbo, la amplekso de tiuj organoj estus efiko, ne kaŭzo. Se la kapabloj havus originon ĝe la organoj, la homo
 
 
-estus do ia maþino, sen libera volo kaj respondeco pri siaj agoj. Estus necese konsenti, ke la plej grandaj genioj, kleruloj, poetoj, artistoj, estas genioj nur pro tio, ke la hazardo havigis al ili specialajn organojn; el tio sekvas, ke, sen tiuj organoj, ili ne estus genioj kaj ke, kontraŭe, la lasta stultulo povus esti ia Newton, ia Vergilio aŭ ia Rafaelo, en la okazo, se li havus tiajn organojn. Tiaj supozoj estas ankoraŭ pli absurdaj, kiam aplikitaj al la moralaj kvalitoj.
+estus do ia maŝino, sen libera volo kaj respondeco pri siaj agoj. Estus necese konsenti, ke la plej grandaj genioj, kleruloj, poetoj, artistoj, estas genioj nur pro tio, ke la hazardo havigis al ili specialajn organojn; el tio sekvas, ke, sen tiuj organoj, ili ne estus genioj kaj ke, kontraŭe, la lasta stultulo povus esti ia Newton, ia Vergilio aŭ ia Rafaelo, en la okazo, se li havus tiajn organojn. Tiaj supozoj estas ankoraŭ pli absurdaj, kiam aplikitaj al la moralaj kvalitoj.
 
 Tiel, laŭ tia sistemo, se Vincento de Paŭlo estus dotita de la Naturo per tiu aŭ tiu alia organo, li estus krimulo; kaj al la plej granda krimulo mankus nur tiu organo, por ke li estu ia Vincento de Paŭlo. Se oni, kontraŭe, konsentas, ke la specialaj organoj – se tiuj okaze ekzistas – rezultas kaj elvolviĝas per la praktikado de la kapablo, kiel la muskoloj per ekzercado, ĝio do estas racie klara. Ni prenu ekzemplon, tiel veran, ke ĝi estas jam banala. Per iuj fizikaj signoj oni ekkonas drinkeman homon; ĝu li estas drinkema pro tiuj signoj, aŭ ĝu tiuj signoj elmontriĝas pro la drinkemo? Oni povas sekve aserti, ke la organoj ricevas la stampilon de la kapabloj.
 
@@ -5342,7 +5338,7 @@ sonĝoj de infano ne havas la karakteron de tiuj de plenaĝulo; la objekto de ĝ
 
 “Tiel devas esti, ĝar li estas tiam liberigita el
 
-la karna envolva¼o; tamen li reekhavas sian antaŭan mensklarecon nur tiam, kiam tiu disiĝo estas elfarita, tio estas, tiam, kiam jam ekzistas nenia ligiteco inter Spirito kaj korpo.”
+la karna envolvaĵo; tamen li reekhavas sian antaŭan mensklarecon nur tiam, kiam tiu disiĝo estas elfarita, tio estas, tiam, kiam jam ekzistas nenia ligiteco inter Spirito kaj korpo.”
 
 *382. Æu la enkarniĝinta Spirito suferas, dum*
 
@@ -5358,13 +5354,13 @@ konforma al la projektoj de la Providenco; *ĝi estas* *ripozoperiodo por la Spi
 
 la personoj, al kiuj estas komisiita la edukado de la infano.”
 
-*384. Kial la unuaj krioj de ¼usnaskito esprimas*
+*384. Kial la unuaj krioj de ĵusnaskito esprimas*
 
 *doloron? *
 
 “Por veki la intereson de ĝia patrino kaj la zorgojn, kiujn ĝi bezonas. Æu vi ne opinias, ke, se ĝiaj krioj esprimus nur ĝojon, tiam, kiam ĝi ankoraŭ ne kapablas paroli, oni do ne tre atentus ĝiajn bezonojn? Admiru, en ĝio la saĝecon de l’ Providenco.”
 
-*385. De kio venas la þanĝo de karaktero en iuj*
+*385. De kio venas la ŝanĝo de karaktero en iuj*
 
 *aĝoj, precipe ĝe la fino de maturiĝo? Æu tio estas ia aliiĝo* *de la Spirito? *
 
@@ -5372,7 +5368,7 @@ la personoj, al kiuj estas komisiita la edukado de la infano.”
 
 sin montras tia, kia li estis.
 
-“Vi ne konas la sekreton, kiun la infanoj kaþas en
+“Vi ne konas la sekreton, kiun la infanoj kaŝas en
 
 sia senmaliceco; vi ne scias, kio ili estas, kio ili estis, kio ili estos; kaj tamen vi sentas por ili amon kaj
 
@@ -5393,9 +5389,9 @@ ekzistadoj; kaj, por ke ili ne akuzu Lin pro troa severeco, Li tial havigas al i
 
 mienon; ankaŭ, kaj precipe, pro la gepatroj, kies amo estas necesa al la malforteco de la idoj; tiu amo treege malpliiĝus ĝe neobeema kaj malafabla karaktero; sed,
 
-opiniante, ke ili estas bonaj kaj mildaj, la gepatroj dediĝas al ili sian tutan koron kaj ilin superþutas per plej
+opiniante, ke ili estas bonaj kaj mildaj, la gepatroj dediĝas al ili sian tutan koron kaj ilin superŝutas per plej
 
-delikataj zorgoj. Sed, kiam la idoj jam ne bezonas tiajn protekton kaj helpon, al ili malavare donatajn dum dek-kvin aŭ dudek jaroj, tiam ilia reala, individua karaktero plene kaj nude reaperas: ĝi restas ankoraŭ bona, se ĝi estis esence bona, sed ĝi ĝiam elmontras nuancojn, kaþitajn dum la frua infanaĝo.
+delikataj zorgoj. Sed, kiam la idoj jam ne bezonas tiajn protekton kaj helpon, al ili malavare donatajn dum dek-kvin aŭ dudek jaroj, tiam ilia reala, individua karaktero plene kaj nude reaperas: ĝi restas ankoraŭ bona, se ĝi estis esence bona, sed ĝi ĝiam elmontras nuancojn, kaŝitajn dum la frua infanaĝo.
 
 “Kiel vi vidas, Dio kondukas ĝion sur la plej bona
 
@@ -5423,7 +5419,7 @@ kreis kaj laŭ kiuj iras la universo.”
 
 “Rekoni unu la duan, ne; sed sin reciproke altiri,
 
-jes; multaj intimaj amikrilatoj, fonditaj sur sincera korinklino, havas ne alian kaŭzon. Du homoj reciproke alproksimiĝas pro þajne hazardaj cirkonstancoj, sed, vere, pro la altiro de du Spiritoj, *serĝantaj unu la duan en la* *homamaso. *”
+jes; multaj intimaj amikrilatoj, fonditaj sur sincera korinklino, havas ne alian kaŭzon. Du homoj reciproke alproksimiĝas pro ŝajne hazardaj cirkonstancoj, sed, vere, pro la altiro de du Spiritoj, *serĝantaj unu la duan en la* *homamaso. *”
 
 *— Æu estus por ili pli agrable, se ili sin reciproke* *rekonus? *
 
@@ -5444,7 +5440,7 @@ tempon, kiun ili pasigis kune.” (392)
 
 reciproke serĝas kvazaŭ instinkte, eĝ se ili ne interkonat-aĝis kiel homoj.”
 
-*388. Æu niaj þajne hazardaj renkontoj kun iuj*
+*388. Æu niaj ŝajne hazardaj renkontoj kun iuj*
 
 *personoj ne estas ankaŭ efiko de ia speco de simpatio-rilatoj? *
 
@@ -5468,9 +5464,9 @@ ke ili ne simpatias unu la duan; antipatio povas deveni de nesimileco de pensoj;
 
 “Æe ambaŭ, sed kaŭzoj kaj efikoj estas malsamaj.
 
-Malbona Spirito antipatias ĝiun, kiu povas lin juĝi kaj senmaskigi; vidante iun, je la unua fojo, li tuj eksentas, ke tiu persono lin malþatos; lia forpuþo fariĝas malamo, ¼aluzo, kaj sufloras al li la deziron fari al tiu persono malbonon. La bona Spirito sentas naŭzon kontraŭ la
+Malbona Spirito antipatias ĝiun, kiu povas lin juĝi kaj senmaskigi; vidante iun, je la unua fojo, li tuj eksentas, ke tiu persono lin malŝatos; lia forpuŝo fariĝas malamo, ĵaluzo, kaj sufloras al li la deziron fari al tiu persono malbonon. La bona Spirito sentas naŭzon kontraŭ la
 
-malbona, ĝar li scias, ke ĝi tiu lin ne komprenos kaj ke ili ne havas komunajn sentojn; sed, forta pro sia supereco, li ne portas malamon nek ¼aluzon kontrau la malbona:
+malbona, ĝar li scias, ke ĝi tiu lin ne komprenos kaj ke ili ne havas komunajn sentojn; sed, forta pro sia supereco, li ne portas malamon nek ĵaluzon kontrau la malbona:
 
 ĝi tiun li nur evitas kaj bedaŭras.”
 
@@ -5483,7 +5479,7 @@ malbona, ĝar li scias, ke ĝi tiu lin ne komprenos kaj ke ili ne havas komunajn
 
 “La homo ne povas nek devas ĝion scii; Dio, per
 
-Sia saĝeco, tiel volas. Sen la vualo, kaþanta al li iujn
+Sia saĝeco, tiel volas. Sen la vualo, kaŝanta al li iujn
 
 
 aferojn, la homo estus kvazaŭ blindigita, kiel iu, kiu subite transpasus de mallumo en lumon. *Per la forgeso* *de sia pasinteco, li pli bone konservas sian memon*.”
@@ -5496,7 +5492,7 @@ aferojn, la homo estus kvazaŭ blindigita, kiel iu, kiu subite transpasus de mal
 
 inteligenteco kaj pli klare povas distingi bonon de malbono.
 
-Kiu estus lia merito en la okazo, se li memorus sian tutan pasintecon? Kiam la Spirito revenas al sia primitiva vivo (la spirita vivo), lia tuta pasinta vivo disvolviĝas antaŭ li: li vidas la erarojn, kiujn li faradis kaj kiuj estas la kaŭzo de lia suferado, kaj tion, kion li povus esti farinta por ilin eviti: li komprenas la justecon de sia pozicio kaj serĝas, tiam, ekzistadon, en kiu li povos plibonigi tiun finitan. Li penas ricevi suferojn similajn al tiuj, kiujn li jam spertis, aŭ la luktojn, kiujn li opinias plej taŭgaj por lia progresado, kaj petas la Superajn Spiritojn, ke ili helpu lin ĝe lia nova tasko; ĝar li scias, ke la Spirito, elektita kiel lia gvidanto dum tiu nova ekzistado, penos igi lmpensi siajn erarojn, inspirante al li ian *intuicion * pri tiuj eraroj. Pro tiu intuicio mem vi instinkte rezistas kontraŭ krima penso aŭ deziro, vin ofte subite atakanta; plej ofte vi atribuas tiun reziston al la principoj, kiujn vi ricevis de viaj gepatroj; tamen vere ĝi estas voĝo de via konscienco, voĝo, kiu estas memoro pri via pasinteco, voĝo avertanta vin, ke vi ne falu denove, ke vi ne refaru samajn erarojn. Se la Spirito, paþanta en tiu nova ekzistado, kuraĝe elportas kaj superas siajn provojn, li
+Kiu estus lia merito en la okazo, se li memorus sian tutan pasintecon? Kiam la Spirito revenas al sia primitiva vivo (la spirita vivo), lia tuta pasinta vivo disvolviĝas antaŭ li: li vidas la erarojn, kiujn li faradis kaj kiuj estas la kaŭzo de lia suferado, kaj tion, kion li povus esti farinta por ilin eviti: li komprenas la justecon de sia pozicio kaj serĝas, tiam, ekzistadon, en kiu li povos plibonigi tiun finitan. Li penas ricevi suferojn similajn al tiuj, kiujn li jam spertis, aŭ la luktojn, kiujn li opinias plej taŭgaj por lia progresado, kaj petas la Superajn Spiritojn, ke ili helpu lin ĝe lia nova tasko; ĝar li scias, ke la Spirito, elektita kiel lia gvidanto dum tiu nova ekzistado, penos igi lmpensi siajn erarojn, inspirante al li ian *intuicion * pri tiuj eraroj. Pro tiu intuicio mem vi instinkte rezistas kontraŭ krima penso aŭ deziro, vin ofte subite atakanta; plej ofte vi atribuas tiun reziston al la principoj, kiujn vi ricevis de viaj gepatroj; tamen vere ĝi estas voĝo de via konscienco, voĝo, kiu estas memoro pri via pasinteco, voĝo avertanta vin, ke vi ne falu denove, ke vi ne refaru samajn erarojn. Se la Spirito, paŝanta en tiu nova ekzistado, kuraĝe elportas kaj superas siajn provojn, li
 
 plinobliĝas kaj estas promociita en la hierarkio de la Spiritoj, kiam li revenas en ilian rondon.”
 
@@ -5511,12 +5507,12 @@ Niaj instinktaj inklinoj estas memoro pri la pasinteco; kontraŭ tiuj inklinoj n
 
 “Al tio estas necese doni du malsamajn respondojn.
 
-El tiuj mondoj, pri kiuj vi parolas, estas kelkaj, kies loĝantoj tre klare kaj precize memoras siajn pasintajn ekzistadojn; vi komprenas, ke tiuj estuloj povas kaj scias taksi la feliĝon, kiun Dio permesas al ili ĝui; sed estas aliaj mondoj, kies loĝantoj, starantaj, kiel vi diras, en kondiĝoj pli bonaj ol viaj, ne havas malpli da ĝagrenoj, eĝ ne malpli da malfeliĝa¼oj; tiuj ne taksas sian feliĝon, ĝar ili ne memoras ankoraŭ pli malfeliĝan staton. Tamen, se ili ĝin ne tasas kiel homoj, ili ĝin taksas kiel Spiritoj.”
+El tiuj mondoj, pri kiuj vi parolas, estas kelkaj, kies loĝantoj tre klare kaj precize memoras siajn pasintajn ekzistadojn; vi komprenas, ke tiuj estuloj povas kaj scias taksi la feliĝon, kiun Dio permesas al ili ĝui; sed estas aliaj mondoj, kies loĝantoj, starantaj, kiel vi diras, en kondiĝoj pli bonaj ol viaj, ne havas malpli da ĝagrenoj, eĝ ne malpli da malfeliĝaĵoj; tiuj ne taksas sian feliĝon, ĝar ili ne memoras ankoraŭ pli malfeliĝan staton. Tamen, se ili ĝin ne tasas kiel homoj, ili ĝin taksas kiel Spiritoj.”
 
-Æu tiu forgeso pri la pasintaj ekzistadoj, precipe tiam, kiam ili estis penigaj, ne estas io providenca, en kio elmontriĝas la Dia saĝeco? Nur en la superaj mondoj, kie la memoro pri la malfeliĝaj ekzistadoj estas nur malbela sonĝo, ili estas revokataj. Æu, en la malsuperaj mondoj, la unuaj malfeliĝa¼oj ne estus pliakrigitaj per la memoro pri ĝiuj, kiujn ni jam elportis? Ni do konkludu, ke ĝio, kion Dio faris,
+Æu tiu forgeso pri la pasintaj ekzistadoj, precipe tiam, kiam ili estis penigaj, ne estas io providenca, en kio elmontriĝas la Dia saĝeco? Nur en la superaj mondoj, kie la memoro pri la malfeliĝaj ekzistadoj estas nur malbela sonĝo, ili estas revokataj. Æu, en la malsuperaj mondoj, la unuaj malfeliĝaĵoj ne estus pliakrigitaj per la memoro pri ĝiuj, kiujn ni jam elportis? Ni do konkludu, ke ĝio, kion Dio faris,
 
 
-estas bone farita, kaj ke ne koncernas nin kritiki Liajn farita¼ojn nek diri la manieron, en kiu Li devus direkti la universon.
+estas bone farita, kaj ke ne koncernas nin kritiki Liajn faritaĵojn nek diri la manieron, en kiu Li devus direkti la universon.
 
 La memoro pri niaj antaŭaj individuecoj kunportus tre gravajn malutilojn; ĝi povus, ĝe iuj okazoj, nin treege humiligi; ĝe aliaj, flamigi nian fieron kaj, tial, bridi nian liberan volon. Dio donis al ni, por nia perfektiĝo, tion ĝuste necesan kaj sufiĝan, nome la voĝon de l’ konscienco kaj niajn instinktajn inklinojn; Li forprenis de ni nur tion, kio povus nin malutili. Ni ankoraŭ aldiru, ke, se ni memorus niajn antaŭajn farojn, ni do ankaŭ memorus tiujn de aliulo, kaj ke tiu ekkono povus plej malagrable efiki sur la sociaj interrilatoj; ĝar nia pasinteco ne ĝiam havigas al ni motivojn por gloro, tial ni ofte devas ĝoji, ke vualo estas sternita sur ĝi. Tio akordas perfekte kun la doktrino de la Spiritoj pri la mondoj superaj ol nia. En tiuj mondoj, kie regas nur bono, la memoro pri la pasinteco estas neniom dolora, kaj tial iliaj loĝantoj memoras siajn antaŭajn ekzistadojn, kiel ni memoras tion, kion ni faris hieraŭ. Ilia vivo en la malsuperaj mondoj, kiel ni diris, estas por ili nenio pli ol malbela sonĝo.
 
@@ -5559,7 +5555,7 @@ pli klara ĝe la loĝantoj de superordaj mondoj.”
 
 ne kapablas venki la provon, li do povas esti kondukata al novaj eraroj, kiuj rezultas el la elektita pozicio; sed, entute, tiuj eraroj elmontras prefere haltostaton ol
 
-postenpaþon, ĝar la Spirito povas antaŭenmarþi aŭ halti, neniam inversiri.”
+postenpaŝon, ĝar la Spirito povas antaŭenmarŝi aŭ halti, neniam inversiri.”
 
 *399. Æar la sortovicoj de la enkorpa vivo estas*
 
@@ -5573,10 +5569,10 @@ inklinoj estas pli certa signo, ĝar la provoj, kiujn la Spirito spertas, rilata
 
 Atinginte la limtempon difinitan de la Providenco por lia vaga vivo, la Spirito elektas mem la provojn, al kiuj li volas sin submeti, por plirapidigi sian progreson; tio estas, li elektas la specon de ekzistado, kiun li opinias plej taŭga por tiu celo; tiuj provoj ĝiam rilatas kun la eraroj, kiujn li devas kompensi. Se li venkas, li altiĝas; se li falas, li devas rekomenci.
 
-La Spirito ĝiam mastras sian liberan volon; dank’al tiu libereco, li, en sia spirita stato, elektas la provojn de sia enkorpa vivo, kaj, en homa korpo, li prenas siajn decidojn, por bono aŭ por malbono. Rifuzi al la homo la liberan volon estus redukti lin al maþino.
+La Spirito ĝiam mastras sian liberan volon; dank’al tiu libereco, li, en sia spirita stato, elektas la provojn de sia enkorpa vivo, kaj, en homa korpo, li prenas siajn decidojn, por bono aŭ por malbono. Rifuzi al la homo la liberan volon estus redukti lin al maŝino.
 
 
-De kiam li reeniras la enkorpan vivon, la Spirito perdas provizore memoron pri siaj antaŭaj ekzistadoj, kiel se ia vualo ilin kaþus; tamen li iafoje ilin neprecize konscias, kaj, ĝe iuj cirkonstancoj, ili povas ja esti malkaþitaj al li; sed tio okazas nur laŭ la volo de Superaj Spiritoj, kiuj tion faras propramove, por utila celo, kaj neniam por kontentigo de vanta scivolemo.
+De kiam li reeniras la enkorpan vivon, la Spirito perdas provizore memoron pri siaj antaŭaj ekzistadoj, kiel se ia vualo ilin kaŝus; tamen li iafoje ilin neprecize konscias, kaj, ĝe iuj cirkonstancoj, ili povas ja esti malkaŝitaj al li; sed tio okazas nur laŭ la volo de Superaj Spiritoj, kiuj tion faras propramove, por utila celo, kaj neniam por kontentigo de vanta scivolemo.
 
 La estontaj ekzistadoj povas en nenia ajn okazo esti
 
@@ -5592,15 +5588,15 @@ La sortovicoj de la enkorpa vivo estas samtempe puno
 
 pro la pasintaj eraroj kaj provoj por la estonteco. Ili nin plipurigas kaj altigas, se ni ilin nur elportas kun rezignacio kaj sen murmuro.
 
-La speco de la sortoþanĝoj kaj provoj, kiujn ni spertas, povas ankaŭ klarigi al ni, kio ni estis kaj kion ni faris, same kiel, sur la Tero, ni taksas la kulpecon de krimulo laŭ la puno, kiun la leĝo diktas al li. Tiel, fierulo ricevos, kiel humiligan punon, subalternan ekzistadon; avarulo kaj riĝulo, misuzinta siajn hava¼ojn, estos punitaj per mizero; tiu, kiu estis nehumana kontraŭ siaj similuloj, per kruela¼oj; tirano, per sklaveco; malbona filo, per sendankeco de siaj idoj; mal-diligentulo, per peza laborado, ktp.
+La speco de la sortoŝanĝoj kaj provoj, kiujn ni spertas, povas ankaŭ klarigi al ni, kio ni estis kaj kion ni faris, same kiel, sur la Tero, ni taksas la kulpecon de krimulo laŭ la puno, kiun la leĝo diktas al li. Tiel, fierulo ricevos, kiel humiligan punon, subalternan ekzistadon; avarulo kaj riĝulo, misuzinta siajn havaĵojn, estos punitaj per mizero; tiu, kiu estis nehumana kontraŭ siaj similuloj, per kruelaĵoj; tirano, per sklaveco; malbona filo, per sendankeco de siaj idoj; mal-diligentulo, per peza laborado, ktp.
 
 ÆAPITRO VIII
 
-**LIBERIØO DE LA ANIMO**
+**LIBERIĜO DE LA ANIMO**
 
-*1. La dormo kaj la sonĝoj. – 2. Spiritaj vizitoj inter* *vivantaj personoj. – 3. Kaþita transiĝo de la penso. *
+*1. La dormo kaj la sonĝoj. – 2. Spiritaj vizitoj inter* *vivantaj personoj. – 3. Kaŝita transiĝo de la penso. *
 
-*– 4. Letargio, katalepsio; þajnaj mortoj – 5. *
+*– 4. Letargio, katalepsio; ŝajnaj mortoj – 5. *
 
 *Somnambulismo – 6. Ekstazo. – 7. Duobla vidado. *
 
@@ -5608,11 +5604,11 @@ La speco de la sortoþanĝoj kaj provoj, kiujn ni spertas, povas ankaŭ klarigi 
 
 **La dormo kaj la sonĝoj**
 
-*400. Æu enkarniĝinta Spirito restadas volonte en sia* *korpa envolva¼o? *
+*400. Æu enkarniĝinta Spirito restadas volonte en sia* *korpa envolvaĵo? *
 
 “Tio estas kiel demandi, ĝu malliberulo volonte
 
-restadas en karcero. Enkarniĝinta Spirito senĝese sopiras je libereco, kaj, ju pli maldelikata estas lia envolva¼o, des pli forte li deziras ĝin forlasi.”
+restadas en karcero. Enkarniĝinta Spirito senĝese sopiras je libereco, kaj, ju pli maldelikata estas lia envolvaĵo, des pli forte li deziras ĝin forlasi.”
 
 *401. Æu la animo ripozas dum dormo, kiel la korpo? *
 
@@ -5629,11 +5625,11 @@ Spirito havas pli da kapabloj, ol dum maldormo; li
 
 memoras sian pasintecon kaj, iafoje, antaŭvidas sian
 
-estontecon; li ekhavas pli grandan povon kaj kapablas komunikiĝi kun aliaj Spiritoj, *tiel en ĝi tiu, kiel en alia* *mondo*. Vi diras kelkafoje: mi havis strangan sonĝon, teruran sonĝon, sed sen ia verþajno; vi eraras: tia
+estontecon; li ekhavas pli grandan povon kaj kapablas komunikiĝi kun aliaj Spiritoj, *tiel en ĝi tiu, kiel en alia* *mondo*. Vi diras kelkafoje: mi havis strangan sonĝon, teruran sonĝon, sed sen ia verŝajno; vi eraras: tia
 
-sonĝo estas ofte memoro pri lokoj kaj a¼oj, kiujn vi
+sonĝo estas ofte memoro pri lokoj kaj aĵoj, kiujn vi
 
-jam vidis aŭ iam vidos. Æar la korpo estas malvigligita, tial la Spirito penas þiri la ligilojn kaj komencas esploradon de la pasinta kaj de la estonta tempo.
+jam vidis aŭ iam vidos. Æar la korpo estas malvigligita, tial la Spirito penas ŝiri la ligilojn kaj komencas esploradon de la pasinta kaj de la estonta tempo.
 
 “Kompatindaj homoj, vi, kiuj tiom malmulte konas
 
@@ -5659,14 +5655,14 @@ Ankaŭ tio devas instrui vin ne timi la morton, ĝar vi mortas ĝiutage, kiel as
 
 parolas al vi –, tiuj, dum dormo, iras al mondoj pli
 
-malaltaj ol la Tero, al kiuj malnovaj amikoj ilin vokas, aŭ al plezuroj pli malnoblaj ol tiuj, kiujn ili ĝi tie trovas; ili iras sorbi doktrinojn pli trivialajn, pli abomenajn, pli malutilajn, ol tiuj praktikataj de ili ĝe vi. La origino de simpatio inter la terloĝantoj kuþas ĝuste sur tiu fakto, ke, vekiĝante, oni sin sentas alligita per la koro al tiuj, LIBERIØO DE LA ANIMO
+malaltaj ol la Tero, al kiuj malnovaj amikoj ilin vokas, aŭ al plezuroj pli malnoblaj ol tiuj, kiujn ili ĝi tie trovas; ili iras sorbi doktrinojn pli trivialajn, pli abomenajn, pli malutilajn, ol tiuj praktikataj de ili ĝe vi. La origino de simpatio inter la terloĝantoj kuŝas ĝuste sur tiu fakto, ke, vekiĝante, oni sin sentas alligita per la koro al tiuj, LIBERIĜO DE LA ANIMO
 
 
-kun kiuj oni ¼us pasigis ok aŭ naŭ horojn da feliĝo aŭ plezuro. Kio ankaŭ klarigas neforigeblajn antipatiojn inter la homoj estas tio, ke ni intime scias, ke la antipatiataj personoj havas konsciencon alian ol la nia, ĝar ni konas tiujn personojn, eĝ se neniam antaŭe ni ilin vidis per niaj okuloj mem. Tio ankoraŭ klarigas nian indiferentecon, ĝar al iu ne interesas novaj amikoj, kiam li scias, ke aliaj homoj lin amas kaj al li sin donas. Resume, dormo havas sur la vivon influon pli grandan, ol vi supozas.
+kun kiuj oni ĵus pasigis ok aŭ naŭ horojn da feliĝo aŭ plezuro. Kio ankaŭ klarigas neforigeblajn antipatiojn inter la homoj estas tio, ke ni intime scias, ke la antipatiataj personoj havas konsciencon alian ol la nia, ĝar ni konas tiujn personojn, eĝ se neniam antaŭe ni ilin vidis per niaj okuloj mem. Tio ankoraŭ klarigas nian indiferentecon, ĝar al iu ne interesas novaj amikoj, kiam li scias, ke aliaj homoj lin amas kaj al li sin donas. Resume, dormo havas sur la vivon influon pli grandan, ol vi supozas.
 
 “Per dormo la enkarniĝintaj Spiritoj ĝiam kontaktas
 
-kun la spirita mondo; ĝuste pro tio la Superaj Spiritoj konsentas, sen tro granda malvolonto, enkarniĝi sur la Tero. Dio volis, ke, dum sia kontakto kun la malvirto, ili povu iri refreþiĝi ĝe la fonto de bono, por ke ili, kiuj ĝi tien venas por instrui siajn fratojn, ankaŭ ne forfalu.
+kun la spirita mondo; ĝuste pro tio la Superaj Spiritoj konsentas, sen tro granda malvolonto, enkarniĝi sur la Tero. Dio volis, ke, dum sia kontakto kun la malvirto, ili povu iri refreŝiĝi ĝe la fonto de bono, por ke ili, kiuj ĝi tien venas por instrui siajn fratojn, ankaŭ ne forfalu.
 
 Dormo estas la pordo, kiun Dio malfermis al iliaj ĝielaj amikoj; ĝi estas la senlaciga amuzo post laboro, dum ili atendas la grandan finan elliberiĝon, kiu ilin rekondukos al ĝies vera patrujo.
 
@@ -5689,7 +5685,7 @@ korpo, memoro pri tiu dua vivo, pri kiu mi antaŭ nelonge parolis al vi.
 
 “Penu zorge distingi tiujn du specojn de sonĝoj inter tiuj, kiujn vi memoras; sen tio, vi falus en nekonsekvenc-ojn kaj erarojn, kiuj pereigus vian fidon.”
 
-La sonĝoj estas rezultato de l’ liberiĝo de la animo, kiu fariĝas malpli dependa pro la interrompo de la aktiva kaj socia vivo. De tio ekestas ia malpreciza klarvideco, kiu ampleksas la lokojn plej malproksimajn aŭ neniam antaŭe viditajn, kaj iafoje aliajn mondojn. De tio, ankaŭ, la memoro, kiu pentras en la cerbo la faktojn, okazintajn dum la nuna aŭ la antaŭaj ekzistadoj; la strangaj bildoj de tio, kio fariĝas aŭ fariĝis en nekonataj mondoj, kunmiksitaj kun aferoj de la nuna mondo, konsistigas tiajn strangajn, konfuzajn tuta¼ojn, kiuj, laŭþajne, havas nenian sencon kaj interligitecon.
+La sonĝoj estas rezultato de l’ liberiĝo de la animo, kiu fariĝas malpli dependa pro la interrompo de la aktiva kaj socia vivo. De tio ekestas ia malpreciza klarvideco, kiu ampleksas la lokojn plej malproksimajn aŭ neniam antaŭe viditajn, kaj iafoje aliajn mondojn. De tio, ankaŭ, la memoro, kiu pentras en la cerbo la faktojn, okazintajn dum la nuna aŭ la antaŭaj ekzistadoj; la strangaj bildoj de tio, kio fariĝas aŭ fariĝis en nekonataj mondoj, kunmiksitaj kun aferoj de la nuna mondo, konsistigas tiajn strangajn, konfuzajn tutaĵojn, kiuj, laŭŝajne, havas nenian sencon kaj interligitecon.
 
 La mallogikeco de la sonĝoj estas klarigata ankaŭ per la mankantaj punktoj, estigitaj de nekompleta memorado pri tio, kion ni vidis dum dormo. Io sama okazus al rakonto, el kiu oni senelekte fortranĝus frazojn aŭ partojn de frazoj; se kunigitaj, la restintaj fragmentoj havus nenian logikan signifon.
 
@@ -5705,20 +5701,20 @@ la korpo, ĝar la Spirito sin senĝese movas. Dum dormo de la korpo, la Spirito 
 
 “La sonĝoj ne estas tiel veraj, kiel pretendas la
 
-“antaŭdiristoj de la sorto”, ĝar estas absurdo kredi, ke sonĝo pri iu afero antaŭsciigas tiun aŭ tiun alian okazon; ili estas veraj koncerne tion, ke ili prezentas al la Spirito realajn bildojn, kiuj tamen ofte ne rilatas kun la okazoj LIBERIØO DE LA ANIMO
+“antaŭdiristoj de la sorto”, ĝar estas absurdo kredi, ke sonĝo pri iu afero antaŭsciigas tiun aŭ tiun alian okazon; ili estas veraj koncerne tion, ke ili prezentas al la Spirito realajn bildojn, kiuj tamen ofte ne rilatas kun la okazoj LIBERIĜO DE LA ANIMO
 
 
 de la enkorpa vivo. Iafoje, kiel ni diris, sonĝo estas memoro, kaj povas ankaŭ esti ia antaŭsento de la
 
 estonteco, kiam Dio tion permesas, aŭ, ankoraŭ, vido de tio, kio farigas, ĝe tiu momento, en alia loko, kien la animo transflugis. Æu vi ne havas multenombrajn ekzemplojn pri la aperado, en sonĝo, de personoj, kiuj venas sciigi al parencoj aŭ amikoj, kio okazas al ili, aperantoj?
 
-Kio alia estas tiuj apera¼oj, ol la animoj aŭ Spiritoj de tiuj personoj, komunikiĝantaj kun la via? Kiam vi estas certaj, ke ja efektiviĝis tio, kion vi vidis en sonĝo, ĝu tio ne pruvas, ke via imagemo neniom influis sur tiun fakton, precipe en la okazo, se ĝi tiu ne okupis vian penson en maldormo?”
+Kio alia estas tiuj aperaĵoj, ol la animoj aŭ Spiritoj de tiuj personoj, komunikiĝantaj kun la via? Kiam vi estas certaj, ke ja efektiviĝis tio, kion vi vidis en sonĝo, ĝu tio ne pruvas, ke via imagemo neniom influis sur tiun fakton, precipe en la okazo, se ĝi tiu ne okupis vian penson en maldormo?”
 
-*405. Ni vidas en sonĝo multajn aferojn, kiuj þajnas* *antaŭsentoj kaj kiuj tamen ne plenumiĝas; kial tio? *
+*405. Ni vidas en sonĝo multajn aferojn, kiuj ŝajnas* *antaŭsentoj kaj kiuj tamen ne plenumiĝas; kial tio? *
 
 “Ili povas efektiviĝi por la Spirito, kvankam ne por
 
-la korpo; tio estas, la Spirito vidas tion, kion li deziras, *ĝar li iras al ĝi. * Oni ne forgesu, ke dum dormo la animo troviĝas pli aŭ malpli sub influo de la materio, kaj ke, sekve, ĝi neniam tute liberiĝas de la teraj ideoj; el tio rezultas, ke la absorbaj zorgoj de la homo en maldormo povas havigi al la vida¼o la þajnon de tio, kion oni deziras aŭ timas; jen tio, kion oni vere povas nomi efiko de la imagemo. Kiam oni estas tre okupita de iu ideo, oni
+la korpo; tio estas, la Spirito vidas tion, kion li deziras, *ĝar li iras al ĝi. * Oni ne forgesu, ke dum dormo la animo troviĝas pli aŭ malpli sub influo de la materio, kaj ke, sekve, ĝi neniam tute liberiĝas de la teraj ideoj; el tio rezultas, ke la absorbaj zorgoj de la homo en maldormo povas havigi al la vidaĵo la ŝajnon de tio, kion oni deziras aŭ timas; jen tio, kion oni vere povas nomi efiko de la imagemo. Kiam oni estas tre okupita de iu ideo, oni
 
 rilatigas al ĝi ĝion, kion oni vidas.”
 
@@ -5743,7 +5739,7 @@ Ankaŭ duondormo, aŭ nura malvigleco de la sentumoj,
 
 ofte prezentas al la Spirito tiajn bildojn, kiajn la sonĝo.
 
-*408. Iafoje þajnas, ke ni aŭdas, en ni mem, distinge* *prononcatajn vortojn, sen ia ajn ia ajn rilato kun tio, kio nin* *okupas; kiu estas ties kaŭzo? *
+*408. Iafoje ŝajnas, ke ni aŭdas, en ni mem, distinge* *prononcatajn vortojn, sen ia ajn ia ajn rilato kun tio, kio nin* *okupas; kiu estas ties kaŭzo? *
 
 “Jes, kaj vi aŭdas eĝ tutajn frazojn, precipe tiam,
 
@@ -5753,13 +5749,13 @@ malforta e¶o de iu Spirito, deziranta komunikiĝi kun vi.”
 
 *409. En stato, kiu ankoraŭ ne estas duondormo, *
 
-*kun fermitaj okuloj, ni ofte vidas klare bildojn, figurojn,* *kies plej malgrandajn detalojn ni povas rimarki; ĝu tio* *estas vizio aŭ imaga¼o? *
+*kun fermitaj okuloj, ni ofte vidas klare bildojn, figurojn,* *kies plej malgrandajn detalojn ni povas rimarki; ĝu tio* *estas vizio aŭ imagaĵo? *
 
 “Æar tiam la korpo estas iom malvigla, tial la Spirito penas rompi siajn katenojn: li transflugas kaj vidas; se la dormo estus kompleta, tio estus sonĝo.”
 
 *410. Dum dormo, aŭ duondormo, naskiĝas ĝe ni*
 
-*ideoj, kiuj þajnas al ni tre bonaj, sed kiuj, malgraŭ la* *penoj, kiujn ni faras, por ilin rememori, tute forviþiĝas:* *el kio venas tiuj ideoj? *
+*ideoj, kiuj ŝajnas al ni tre bonaj, sed kiuj, malgraŭ la* *penoj, kiujn ni faras, por ilin rememori, tute forviŝiĝas:* *el kio venas tiuj ideoj? *
 
 “Ili rezultas el la libereco de la Spirito, kiu, ĝe tiu momento, pli perfekte ĝuas siajn kapablojn. Ofte, ankaŭ, ili estas konsiloj, kiujn aliaj Spiritoj donas al vi.”
 
@@ -5773,7 +5769,7 @@ la Spirito ilin memoras, kaj la ideo revenas en la oportuna momento, kiel subita
 
 *kiam li estas for de la materio kaj agas kiel Spirito, scias* *la horon de sia morto? *
 
-LIBERIØO DE LA ANIMO
+LIBERIĜO DE LA ANIMO
 
 
 “Li ofte ĝin antaŭsentas; alifoje li gin klare konscias, kaj tiu konscio havigas al li, dum maldormo, la intuicion pri tiu horo; tiel estas klarigita la fakto, ke iuj personoj kelkafoje antaŭvidas tre precize sian morton.”
@@ -5789,7 +5785,7 @@ kiel nelibera balono al sia fosto; nu, same kiel la skuoj de la balono malfirmig
 
 ## **Spiritaj vizitoj inter vivantaj personoj**
 
-*413. El la principo pri la liberiĝo de la animo dum* *dormo, þajnas rezulti, ke ni havas duoblan samtempan* *ekzistadon, nome: la korpan, kiun ni vivas por eksteraj* *interrilatoj, kaj la animan, por internaj interrilatoj; ĝu* *tio estas ĝusta? *
+*413. El la principo pri la liberiĝo de la animo dum* *dormo, ŝajnas rezulti, ke ni havas duoblan samtempan* *ekzistadon, nome: la korpan, kiun ni vivas por eksteraj* *interrilatoj, kaj la animan, por internaj interrilatoj; ĝu* *tio estas ĝusta? *
 
 “Kiam la animo estas libera, la vivo de la korpo
 
@@ -5803,7 +5799,7 @@ senkonscie, havi amikojn en alia lando. La fakto, ke vi iras, dum dormo, al amik
 
 *415. Kiu povas esti la utileco de tiuj noktaj vizitoj,* *se oni ilin ne memoras? *
 
-“Ordinare, kiam vi vekiĝas, restas en vi ia intuicio, kaj tiu estas ofte la origino de iuj ideoj venantaj per si mem, sen ia þajna kaŭzo, sed, fakte, ne aliaj ol tiuj, kiujn vi ĝerpas ĝe tiuj kunvenoj.”
+“Ordinare, kiam vi vekiĝas, restas en vi ia intuicio, kaj tiu estas ofte la origino de iuj ideoj venantaj per si mem, sen ia ŝajna kaŭzo, sed, fakte, ne aliaj ol tiuj, kiujn vi ĝerpas ĝe tiuj kunvenoj.”
 
 
 *416. Æu la homo povas, per sia volo, nepre okazigi* *spiritajn vizitojn? Æu li povas, ekzemple, diri, ĝe enlitiĝo:* *ĝi tiun nokton mi volas spirite renkontiĝi kun tiaulo, lin* *alparoli kaj diri al li tion aŭ tion alian? *
@@ -5832,7 +5828,7 @@ Kiel
 
 estu rigardataj la ligiloj de amikeco
 
-faritaj dum antaŭaj ekzistadoj. Ni kunportas, ĝe vekiĝo, ian intuicion pri la ideoj, elprenitaj el tiuj kaþitaj interparoladoj, sed ni ne scias ties fonton.
+faritaj dum antaŭaj ekzistadoj. Ni kunportas, ĝe vekiĝo, ian intuicion pri la ideoj, elprenitaj el tiuj kaŝitaj interparoladoj, sed ni ne scias ties fonton.
 
 *418. Æu iu persono, kiu kredus, ke unu el liaj amikoj* *mortis, en la okazo, se tiu ankoraŭ vivas, povus lin* *spirite renkonti kaj, tiel, ekscii, ke li ja vivas? Æu, tiam,* *tiu persono povus, vekiĝante, havi intuicion pri tio? *
 
@@ -5841,15 +5837,15 @@ faritaj dum antaŭaj ekzistadoj. Ni kunportas, ĝe vekiĝo, ian intuicion pri la
 amikon kaj ekkoni ties staton; se al tiu persono ne estas altrudite, kiel provon, kredi la morton de sia amiko, li eksentos ties ekzistadon, same kiel li povos antaŭsenti ties morton.”
 
 
-**Kaþita transiĝo de la penso**
+**Kaŝita transiĝo de la penso**
 
 *419. Kiel klarigi, ke unu sama ideo – iu elpenso,* *ekzemple – ekestas samtempe en pluraj lokoj? *
 
 “Ni jam diris, ke dum dormo la Spiritoj interkomunikiĝas; nu, kiam la homo vekiĝas, la Spirito memoras, kion li lernis, kaj tial la homo kredas, ke li tion elpensis.
 
-Tial, pluraj personoj povas ion samtempe elpensi. Kiam vi diras, ke iu ideo þvebas en la aero, vi uzas figuron pli ĝustan, ol kiel vi kredas; ĝiu senkonscie kunhelpas por disvastigi tiun ideon.”
+Tial, pluraj personoj povas ion samtempe elpensi. Kiam vi diras, ke iu ideo ŝvebas en la aero, vi uzas figuron pli ĝustan, ol kiel vi kredas; ĝiu senkonscie kunhelpas por disvastigi tiun ideon.”
 
-En ĝi tiu maniero, nia Spirito ofte malkaþas al aliaj Spiritoj, sen nia konscio mem, tion, kio nin absorbe okupis dum maldormo.
+En ĝi tiu maniero, nia Spirito ofte malkaŝas al aliaj Spiritoj, sen nia konscio mem, tion, kio nin absorbe okupis dum maldormo.
 
 *420. Æu la Spiritoj povas interkomunikiĝi, kiam la* *korpo tute maldormas? *
 
@@ -5867,7 +5863,7 @@ sin interkomunikas kaj vidas la penson unu de la dua, eĝ tiam, kiam la korpoj n
 
 Inter Spiritoj, renkontantaj unu alian, ekestas komunikado de pensoj, kiu faras, ke du homoj sin reciproke vidu kaj komprenu, sen ia bezono de eksteraj lingvosignoj. Oni povus diri, ke ili alparolas unu alian per la lingvo de la Spiritoj.
 
-**Letargio, katalepsio, þajnaj mortoj**
+**Letargio, katalepsio, ŝajnaj mortoj**
 
 *422. La letargiuloj kaj katalepsiuloj ordinare vidas* *kaj aŭdas tion, kio okazas ĝirkaŭ ili, sed ili ne kapablas*
 
@@ -5884,7 +5880,7 @@ konscias sin mem, sed li ne povas komunikiĝi.”
 
 nenormala stato de la organoj havigas al vi la pruvon, ke ekzistas en la homo io krom korpo, ĝar tiu ĝi ĝesas funkcii, kaj la Spirito agas.”
 
-*423. Æu, dum letargio, la Spirito povas tiel foriĝi* *de la korpo, ke ĝi tiu þajnas mortinta, kaj poste reveni* *en la korpon? *
+*423. Æu, dum letargio, la Spirito povas tiel foriĝi* *de la korpo, ke ĝi tiu ŝajnas mortinta, kaj poste reveni* *en la korpon? *
 
 “Dum letargio la korpo ne estas mortinta, ĝar daŭras
 
@@ -5894,11 +5890,11 @@ plu kelkaj el ĝiaj funkcioj; la vivoforto troviĝas en latenta stato, kiel en k
 
 “Jes, sendube, kaj vi ĝiutage havas pruvon pri tio.
 
-La magnetismo estas ofte, ĝe tiuj okazoj, potenca rimedo, ĝar ĝi havigas al la korpo la vivofluida¼on, mankantan al ĝi tiu kaj tiam nesufiĝan, por pluigi la funkciadon de la organoj.”
+La magnetismo estas ofte, ĝe tiuj okazoj, potenca rimedo, ĝar ĝi havigas al la korpo la vivofluidaĵon, mankantan al ĝi tiu kaj tiam nesufiĝan, por pluigi la funkciadon de la organoj.”
 
 Letargio kaj katalepsio havas komunan principon, kiu
 
-estas la momenta perdo de la sento- kaj movo-kapabloj pro ia fiziologia, ankoraŭ ne klarigita kaŭzo; sed ili diferencas unu de la dua per tio, ke, ĝe letargio, la interrompo de la vivofortoj estas ĝenerala kaj havigas al la korpo ĝiujn eksterajn signojn de morto; ĝe katalepsio, tiu interrompo estas loka: ĝi povas atingi pli aŭ malpli grandan parton de la korpo, sed la intelekto daŭre kapablas sin libere ma-LIBERIØO DE LA ANIMO
+estas la momenta perdo de la sento- kaj movo-kapabloj pro ia fiziologia, ankoraŭ ne klarigita kaŭzo; sed ili diferencas unu de la dua per tio, ke, ĝe letargio, la interrompo de la vivofortoj estas ĝenerala kaj havigas al la korpo ĝiujn eksterajn signojn de morto; ĝe katalepsio, tiu interrompo estas loka: ĝi povas atingi pli aŭ malpli grandan parton de la korpo, sed la intelekto daŭre kapablas sin libere ma-LIBERIĜO DE LA ANIMO
 
 
 nifesti: tial, ne eble estas konfuzi katalepsion kun morto.
@@ -5922,24 +5918,24 @@ troviĝante en ia speco de katalepsio, la materiaj organoj ne plu ricevas la *ek
 
 provizore forlasi la korpon, kiu estas tute allasita al ripozo nepre necesa al la materio. Somnanbulismo okazas tiam, kiam la Spirito, absorbe okupita de iu afero,
 
-komencas ian ajn agon, kiu postulas helpon de la korpo; tiam li uzas la korpon, same kiel li uzas tablon aŭ ian alian materian objekton por siaj fizikaj manifestiĝoj, aŭ vian manon por siaj skribaj komunika¼oj. En la sonĝoj, pri kiuj oni konscias, la organoj, inkluzive de tiuj de la memoro, vekiĝante, ricevas neperfekte la impresojn,
+komencas ian ajn agon, kiu postulas helpon de la korpo; tiam li uzas la korpon, same kiel li uzas tablon aŭ ian alian materian objekton por siaj fizikaj manifestiĝoj, aŭ vian manon por siaj skribaj komunikaĵoj. En la sonĝoj, pri kiuj oni konscias, la organoj, inkluzive de tiuj de la memoro, vekiĝante, ricevas neperfekte la impresojn,
 
 alportatajn de la eksteraj objektoj aŭ kaŭzoj; tiujn
 
-impresojn ili komunikas al la Spirito, kiu, tiam en ripozo, ekhavas sensaciojn nur konfuzajn, nekonsekvencajn, sen ia laŭþajna kaŭzo, ĝar tiuj sensacoj estas miksitaj kun neprecizaj memoroj ne nur el ĝi tiu, sed ankaŭ el antaŭaj ekzistadoj. Estas tial facile kompreni, kial la somnambuloj nenion memoras el tiu stato, kaj ankaŭ la sonĝoj, kies memoron oni konservas, estas plej ofte sensencaj. Mi diras plej ofte, ĝar la sonĝoj estas eble sekvo de preciza memoro pri faktoj, okazintaj dum iu antaŭa ekzistado, kaj eĝ, kelkafoje, ia intuicio pri la estonteco.”
+impresojn ili komunikas al la Spirito, kiu, tiam en ripozo, ekhavas sensaciojn nur konfuzajn, nekonsekvencajn, sen ia laŭŝajna kaŭzo, ĝar tiuj sensacoj estas miksitaj kun neprecizaj memoroj ne nur el ĝi tiu, sed ankaŭ el antaŭaj ekzistadoj. Estas tial facile kompreni, kial la somnambuloj nenion memoras el tiu stato, kaj ankaŭ la sonĝoj, kies memoron oni konservas, estas plej ofte sensencaj. Mi diras plej ofte, ĝar la sonĝoj estas eble sekvo de preciza memoro pri faktoj, okazintaj dum iu antaŭa ekzistado, kaj eĝ, kelkafoje, ia intuicio pri la estonteco.”
 
 
 *426. Æu la tiel nomata magneta somnambulismo*
 
 *havas ian rilaton kun la natura somnambulismo? *
 
-“Øi estas tio sama, kiel la dua, kun tiu diferenco,
+“Ĝi estas tio sama, kiel la dua, kun tiu diferenco,
 
 ke ĝi estas nenatura.”
 
-*427. Kia estas la faktoro, nomata magneta fluida¼o? *
+*427. Kia estas la faktoro, nomata magneta fluidaĵo? *
 
-“Vivofluida¼o, vivigita elektro, kiuj estas modifitaj formoj de l’ universa fluida¼o.”
+“Vivofluidaĵo, vivigita elektro, kiuj estas modifitaj formoj de l’ universa fluidaĵo.”
 
 *428. Kiu estas la kaŭzo de la somnambulisma*
 
@@ -5959,7 +5955,7 @@ Somnambulo ofte diras al vi, ke li vidas per la frunto, per genuo ktp., ĝar vi,
 
 “Unue, al la neperfektaj Spiritoj ne estas eble ĝion
 
-vidi kaj ĝion scii; vi ja scias, ke ili ankoraŭ portas viajn erarojn kaj antaŭjuĝojn; krom tio, kiam ligitaj al la materio, ili ne ĝuas ĝiujn siajn spiritokapablojn. Dio donis al la homo la klarvidecon por utila kaj serioza celo, kaj ne, por ke ĝi malkaþu al li tion, kion li ne devas scii; jen, kial la somnambuloj ne povas ĝion diri.”
+vidi kaj ĝion scii; vi ja scias, ke ili ankoraŭ portas viajn erarojn kaj antaŭjuĝojn; krom tio, kiam ligitaj al la materio, ili ne ĝuas ĝiujn siajn spiritokapablojn. Dio donis al la homo la klarvidecon por utila kaj serioza celo, kaj ne, por ke ĝi malkaŝu al li tion, kion li ne devas scii; jen, kial la somnambuloj ne povas ĝion diri.”
 
 *431. Kiu estas la fonto de la denaskaj ideoj de*
 
@@ -5968,15 +5964,15 @@ vidi kaj ĝion scii; vi ja scias, ke ili ankoraŭ portas viajn erarojn kaj anta�
 
 “Povas okazi, ke somnambulo posedas pli da konoj,
 
-ol kiel vi kredas; kio fariĝas estas tio, ke tiuj konoj ne sin manifestas, ĝar lia envolva¼o estas tro dika, ke li povu ilin memori. Sed, entute, kio estas somnambulo?
+ol kiel vi kredas; kio fariĝas estas tio, ke tiuj konoj ne sin manifestas, ĝar lia envolvaĵo estas tro dika, ke li povu ilin memori. Sed, entute, kio estas somnambulo?
 
 Kiel ni, Spirito, kiu enkarniĝis en la materion, por
 
-plenumi sian mision, kaj kiun tiu stato vekas el la letargio, en kiu li vivas. Ni jam ofte diris al vi, ke ni revivadas plurajn fojojn: la reenkarniĝo igas lin materiale perdi tion, kion li lernis dum antaŭa ekzistado; troviĝante en stato, kiun vi nomas *krizo* , li memoras tion, kion li scias, sed ne ĝiam tute; li scias, sed li ne povus diri, de kie li scias, nek kiel li posedas tiujn konojn. Kiam la krizo forpasis, tiuj memoroj tute elviþiĝas, kaj li revenas en mallumon.”
+plenumi sian mision, kaj kiun tiu stato vekas el la letargio, en kiu li vivas. Ni jam ofte diris al vi, ke ni revivadas plurajn fojojn: la reenkarniĝo igas lin materiale perdi tion, kion li lernis dum antaŭa ekzistado; troviĝante en stato, kiun vi nomas *krizo* , li memoras tion, kion li scias, sed ne ĝiam tute; li scias, sed li ne povus diri, de kie li scias, nek kiel li posedas tiujn konojn. Kiam la krizo forpasis, tiuj memoroj tute elviŝiĝas, kaj li revenas en mallumon.”
 
 La sperto montras, ke la somnambuloj ricevas ankaŭ
 
-komunika¼ojn el aliaj Spiritoj, kiuj inspiras al ili tion, kion tiuj homoj devas diri; tial la Spiritoj helpas iliajn nesufiĝajn kapablojn; tio estas vidata precipe ĝe la medicinaj receptoj: la Spirito de la somnambulo vidas la malsanon kaj alia indikas al li la kuracilon. Tiu duobla ago estas iafoje evidenta kaj elmontriĝas, krom tio, per jenaj tre oftaj esprimoj: *oni * ordonas al mi, ke mi diru, aŭ *oni * malpermesas al mi tion diri, k.a. Æe tiu ĝi lasta okazo, estas ĝiam danĝere insisti ĝe li, ke li faru nepermesitan malkaþon, ĝar tiam oni malfermas pordon al frivolaj Spiritoj, kiuj pri ĝio parolas sen ia skrupulo kaj sen ia atento al vero.
+komunikaĵojn el aliaj Spiritoj, kiuj inspiras al ili tion, kion tiuj homoj devas diri; tial la Spiritoj helpas iliajn nesufiĝajn kapablojn; tio estas vidata precipe ĝe la medicinaj receptoj: la Spirito de la somnambulo vidas la malsanon kaj alia indikas al li la kuracilon. Tiu duobla ago estas iafoje evidenta kaj elmontriĝas, krom tio, per jenaj tre oftaj esprimoj: *oni * ordonas al mi, ke mi diru, aŭ *oni * malpermesas al mi tion diri, k.a. Æe tiu ĝi lasta okazo, estas ĝiam danĝere insisti ĝe li, ke li faru nepermesitan malkaŝon, ĝar tiam oni malfermas pordon al frivolaj Spiritoj, kiuj pri ĝio parolas sen ia skrupulo kaj sen ia atento al vero.
 
 *432. Kiel oni klarigu la transvidadon ĝe iuj som-*
 
@@ -5990,14 +5986,14 @@ okazas dum somnambulismo.”
 
 *somnambulisma klarvideco dependas de la fiziologia* *strukturo de la korpo aŭ de la naturo de la enkarniĝinta* *Spirito? *
 
-“De ambaŭ; laŭ la fiziologia organiza¼o, la Spirito
+“De ambaŭ; laŭ la fiziologia organizaĵo, la Spirito
 
 pli aŭ malpli facile liberiĝas de la materio.”
 
 
 *434. Æu la kapabloj, kiujn somnambulo havas, estas* *tiaj, kiaj la kapabloj de la Spirito post morto? *
 
-“Øis certa grado, ĝar oni devas alkalkuli la influon
+“Ĝis certa grado, ĝar oni devas alkalkuli la influon
 
 de la materio, al kiu la Spirito estas ligita.”
 
@@ -6009,7 +6005,7 @@ Spiritojn; tio dependas de la grado kaj de la speco de ilia klarvideco; sed ili 
 
 ili forte miras pro tiu fakto kaj kredas, ke ili vidas vivantajn homojn.”
 
-La saman iluzion spertas, ĝe la momento de morto, tiuj, kiuj kredas, ke ili ankoraŭ vivas. Nenio ĝirkaŭ ili þajnas, en iliaj okuloj, þanĝita; la Spiritoj kvazaŭ havas korpojn egalajn al la niaj; kaj sian propran korpon ili prenas por efektiva korpo.
+La saman iluzion spertas, ĝe la momento de morto, tiuj, kiuj kredas, ke ili ankoraŭ vivas. Nenio ĝirkaŭ ili ŝajnas, en iliaj okuloj, ŝanĝita; la Spiritoj kvazaŭ havas korpojn egalajn al la niaj; kaj sian propran korpon ili prenas por efektiva korpo.
 
 *436. Æu somnambulo, vidanta malproksimen, vidas*
 
@@ -6028,7 +6024,7 @@ altenata al la korpo per sia ligilo; ĝuste ĝi tiu estas la transigilo de ĝiaj
 
 *kapablo, influas la staton de lia Spirito post morto? *
 
-“Øi forte influas, same kiel la uzado, bona aŭ
+“Ĝi forte influas, same kiel la uzado, bona aŭ
 
 malbona, de ĝiuj kapabloj, per kiuj Dio dotis la homon.”
 
@@ -6059,18 +6055,18 @@ de ekstazulo estas ankoraŭ pli sendependa, ol tiu de somnambulo.”
 
 “Jes, li povus morti; kaj tial oni devas lin revoki
 
-per ĝiaj rimedoj, kapablaj lin reteni sur la Tero, precipe igante lmpreni, ke, se li rompus siajn katenojn, li farus sian plej bonan paþon, por ne resti tie, kie li kredas, ke li estus feliĝa.”
+per ĝiaj rimedoj, kapablaj lin reteni sur la Tero, precipe igante lmpreni, ke, se li rompus siajn katenojn, li farus sian plej bonan paŝon, por ne resti tie, kie li kredas, ke li estus feliĝa.”
 
 *443. Estas aferoj, kiujn ekstazulo kredas, ke li*
 
-*vidas, kaj kiuj estas evidente krea¼oj de imagemo, impresita de la teraj kredoj kaj antaŭjuĝoj. Æu do ne ĝio, kion* *li vidas, estas reala? *
+*vidas, kaj kiuj estas evidente kreaĵoj de imagemo, impresita de la teraj kredoj kaj antaŭjuĝoj. Æu do ne ĝio, kion* *li vidas, estas reala? *
 
 “Por li, ĝio, kion li vidas, estas reala; sed, ĝar lia Spirito estas ĝiam sub influo de la teraj ideoj, li tion
 
 
 eble vidas en sia propra maniero, aŭ, plibone dirite, li esprimas sin per lingvo konforma al liaj antaŭjuĝoj kaj al ideoj, en kiuj li estas edukita, aŭ, ankaŭ, al viaj ideoj, por ke li estu bone komprenata. Precipe el ĝi tiu vidpunkto li povas erari.”
 
-*444. Kiom da fido indas la malkaþoj de ekstazulo? *
+*444. Kiom da fido indas la malkaŝoj de ekstazulo? *
 
 “Ekstazulo povas tre ofte erari, precipe tiam, kiam
 
@@ -6109,7 +6105,7 @@ vi nomas *duobla vidado*, la Spirito troviĝas ankoraŭ pli libera, kvankam la k
 
 malpli materiaj ol la via, la Spiritoj pli facile malligiĝas de la materio kaj interkomunikiĝas nur per la penso,
 
-tamen ne flanken metante la parolon; tial, duobla vidado LIBERIØO DE LA ANIMO
+tamen ne flanken metante la parolon; tial, duobla vidado LIBERIĜO DE LA ANIMO
 
 
 estas, ĝe la plimulto el ili, seninterrompa kapablo. Ilia normala stato povas esti komparata kun tiu de viaj
@@ -6126,7 +6122,7 @@ nomas “antaŭdiristoj de la sorto”, el kiuj kelkaj posedas tiun kapablon; vi
 
 “Jes; laboro alportas ĝiam progreson; kaj la vualo,
 
-kaþanta la misterojn, aerdisiĝas.”
+kaŝanta la misterojn, aerdisiĝas.”
 
 *— Æu tiu kapablo dependas de la fiziologia strukturo? *
 
@@ -6134,7 +6130,7 @@ kaþanta la misterojn, aerdisiĝas.”
 
 duobla vidado; estas organismoj tute ne taŭgaj por ĝi.”
 
-*451. El kio venas la fakto, ke duobla vidado þajnas* *ia hereda¼o en iuj familioj? *
+*451. El kio venas la fakto, ke duobla vidado ŝajnas* *ia heredaĵo en iuj familioj? *
 
 “Simileco de fiziologia konstruo, kiu transiĝas tiel
 
@@ -6148,7 +6144,7 @@ de unu al alia familiano.
 
 afekcio, povas ĝin kaŭzi. La korpo troviĝas iafoje en aparta stato, kiu ebligas al la Spirito vidi, kion vi ne povas vidi per la korpaj okuloj.”
 
-La tempoj de krizo kaj de malfeliĝegoj, la grandaj afe-kcioj, resume ĝiaj kaŭzoj de morala superekscitado, iafoje naskas duoblan vidadon. Þajnas, ke, ĝe la danĝero, la Providenco havigas al ni la rimedon por ĝin deturni. Æiuj sektoj kaj ĝiuj persekutataj partioj prezentas al ni pri tio grandnombrajn ekzemplojn.
+La tempoj de krizo kaj de malfeliĝegoj, la grandaj afe-kcioj, resume ĝiaj kaŭzoj de morala superekscitado, iafoje naskas duoblan vidadon. Ŝajnas, ke, ĝe la danĝero, la Providenco havigas al ni la rimedon por ĝin deturni. Æiuj sektoj kaj ĝiuj persekutataj partioj prezentas al ni pri tio grandnombrajn ekzemplojn.
 
 
 *453. Æu la personoj dotitaj per duobla vidado ĝiam* *konscias pri ĝi? *
@@ -6193,24 +6189,24 @@ neniu jam povas pridubi, malgraŭ la miregiga flanko de ĝiaj fenomenoj. Kion do
 tiom da aliaj aferoj, ĝi estas artefarita? La ĝarlatanoj, oni diras, ĝin ekspluatas; tiu estas ankoraŭ unu motivo, por ke oni ĝin ne lasu en iliaj manoj. Kiam la scienco ĝin alproprigos al si, la ĝarlatanoj havos multe malpli da fidindeco ĝe la vulgarularo. Dume, ĝar la somnambulismo, ĝu natura aŭ nenatura, estas fakto, kaj, ĝar kontraŭ
 
 
-faktoj valoras neniaj ajn argumentoj, tial ĝi antaŭenpaþas, spite al la malvolonto de iuj, eĝ en la scienco mem, kien ĝi penetras tra multego da pordetoj, anstataŭ tien eniri tra la ĝefa pordo; kiam ĝi tie agos per sia tuta povo, oni nepre devos rekoni ĝian civitan rajton.
+faktoj valoras neniaj ajn argumentoj, tial ĝi antaŭenpaŝas, spite al la malvolonto de iuj, eĝ en la scienco mem, kien ĝi penetras tra multego da pordetoj, anstataŭ tien eniri tra la ĝefa pordo; kiam ĝi tie agos per sia tuta povo, oni nepre devos rekoni ĝian civitan rajton.
 
-Por Spiritismo, somnambulismo estas pli ol fiziologia fenomeno: ĝi estas lumo, ¼etita sur la psikologion. Øuste per somnambulismo oni povas studi la animon, ĝar en
+Por Spiritismo, somnambulismo estas pli ol fiziologia fenomeno: ĝi estas lumo, ĵetita sur la psikologion. Ĝuste per somnambulismo oni povas studi la animon, ĝar en
 
 tiu fenomeno la animo montriĝas sen ia vualo; nu unu el la fenomenoj, karakterizantaj la animon, estas klarvideco, nedependa de la vidorganoj. Tiuj, kiuj kontraŭdiras tiun fakton, sin bazas sur tio, ke somnambulo ne ĝiam vidas tiel, kaj laŭ la volo de la eksperimentanto, kiel per la okuloj. Æu estas ja mirige, ke, se la rimedoj estas
 
 malsamaj, la efikoj ne estas samaj? Æu estus racie postuli identajn efikojn tiam, kiam la ilo jam ne ekzistas? La animo havas siajn proprecojn, kiel la okuloj havas la siajn; oni devas do taksi tiujn proprecojn laŭ ili mem, kaj ne laŭ ia analogio.
 
-La kaŭzo de la klarvideco de magnetisma somnambulo kaj de natura somnambulo estas idente la sama: *ĝi estas atributo de la animo, * kapablo, kiu estas esence propra al ĝiuj partoj de tiu senkorpa esta¼o vivanta en ni, kaj kiu ne havas aliajn limojn, ol tiujn asignitajn al la animo mem. Somnambulo vidas ĝie, kien lia animo povas translokiĝi, kiel ajn granda la distanco.
+La kaŭzo de la klarvideco de magnetisma somnambulo kaj de natura somnambulo estas idente la sama: *ĝi estas atributo de la animo, * kapablo, kiu estas esence propra al ĝiuj partoj de tiu senkorpa estaĵo vivanta en ni, kaj kiu ne havas aliajn limojn, ol tiujn asignitajn al la animo mem. Somnambulo vidas ĝie, kien lia animo povas translokiĝi, kiel ajn granda la distanco.
 
-Æe la transvidado, la somnambulo ne vidas la a¼ojn el la punkto, kie troviĝas lia korpo, kvazaŭ per ia teleskopo.
+Æe la transvidado, la somnambulo ne vidas la aĵojn el la punkto, kie troviĝas lia korpo, kvazaŭ per ia teleskopo.
 
-Li ilin vidas tute apude, tiel, kiel se li starus sur la loko, kie ili troviĝas, ĝar, en efektiveco, lia animo tie estas; tial, lia korpo estas kvazaŭ nuligita kaj þajnas sensenta, ĝis la momento, kiam la animo ĝin reposedas. Tiu parta malligiĝo de la animo je la korpo estas nenormala stato, kiu povas pli aŭ malpli, sed ne senfine, daŭri; ĝi estas la kaŭzo, kial la korpo sentas sin laca post kelka tempo, precipe, se la aimo sin donas al intensa laboro.
+Li ilin vidas tute apude, tiel, kiel se li starus sur la loko, kie ili troviĝas, ĝar, en efektiveco, lia animo tie estas; tial, lia korpo estas kvazaŭ nuligita kaj ŝajnas sensenta, ĝis la momento, kiam la animo ĝin reposedas. Tiu parta malligiĝo de la animo je la korpo estas nenormala stato, kiu povas pli aŭ malpli, sed ne senfine, daŭri; ĝi estas la kaŭzo, kial la korpo sentas sin laca post kelka tempo, precipe, se la aimo sin donas al intensa laboro.
 
 
 Æar la vidpovo de la animo aŭ Spirito ne estas limigita kaj havas nenian difinitan sidejon, tial oni klarigas, kial la somnambuloj ne povas asigni al tiu kapablo iun
 
-specialan organon; ili vidas pro tio, ke ili vidas, ne sciante kial, nek kiel, ĝar, kiel Spiritoj, ilia vidado havas neniun difinitan fokuson. *Se ili parolas pri siaj korpoj *þajnas al ili, ke tiu fokuso troviĝas en la centroj, kie la
+specialan organon; ili vidas pro tio, ke ili vidas, ne sciante kial, nek kiel, ĝar, kiel Spiritoj, ilia vidado havas neniun difinitan fokuson. *Se ili parolas pri siaj korpoj *ŝajnas al ili, ke tiu fokuso troviĝas en la centroj, kie la
 
 vivaktiveco estas plej granda, precipe en la cerbo, en la epigastra regiono aŭ en la organo, kiu, laŭ ilia opinio, estas la punkto, kie la Spirito *plej persiste * alteniĝas al la korpo.
 
@@ -6220,9 +6216,9 @@ senlima. La Spirito, eĝ tiam, kiam tute libera, havas limigitajn kapablojn kaj 
 
 Des malpli oni povas kalkuli je ĝia neeraremo, ju pli deturnita ĝi estas de la celo, kiun la naturo proponis al si, kaj ju pli oni faras el ĝi objekton de scivolemo kaj *de eksperimentoj. *
 
-En la libera stato, kiun li ĝuas, la Spirito de somnambulo pli facile komunikiĝas kun aliaj *enkarniĝintaj* aŭ *ne-enkarniĝintaj * Spiritoj; tiu interkomunikado fariĝas per kontakto de la fluida¼oj, konsistigantaj la perispirit-ojn kaj servantaj por la transsendado de la penso, kiel la elektra drato. Somnambulo ne bezonas do, ke la penso sin manifestu per parolo: li ĝin sentas kaj divenas; tio faras somnambulon treege impresema kaj inklina al la
+En la libera stato, kiun li ĝuas, la Spirito de somnambulo pli facile komunikiĝas kun aliaj *enkarniĝintaj* aŭ *ne-enkarniĝintaj * Spiritoj; tiu interkomunikado fariĝas per kontakto de la fluidaĵoj, konsistigantaj la perispirit-ojn kaj servantaj por la transsendado de la penso, kiel la elektra drato. Somnambulo ne bezonas do, ke la penso sin manifestu per parolo: li ĝin sentas kaj divenas; tio faras somnambulon treege impresema kaj inklina al la
 
-influoj de la lin ĝirkaŭanta morala atmosfero. Ankaŭ pro tio, granda amaso da ĝeestantoj kaj, precipe, da pli aŭ malpli malvolontaj videmuloj, esence malutilas la disvolviĝon de la kapabloj de somnambulo; en tia medio, efektive, tiuj kapabloj kvazaŭ sin refaldas sur sin mem; ili sin plene disfaldas nur en intima kaj simpatia rondo. *La* *ĝeesto de malvolontaj aŭ antipatiaj personoj faras sur la* LIBERIØO DE LA ANIMO
+influoj de la lin ĝirkaŭanta morala atmosfero. Ankaŭ pro tio, granda amaso da ĝeestantoj kaj, precipe, da pli aŭ malpli malvolontaj videmuloj, esence malutilas la disvolviĝon de la kapabloj de somnambulo; en tia medio, efektive, tiuj kapabloj kvazaŭ sin refaldas sur sin mem; ili sin plene disfaldas nur en intima kaj simpatia rondo. *La* *ĝeesto de malvolontaj aŭ antipatiaj personoj faras sur la* LIBERIĜO DE LA ANIMO
 
 
 *somnambulon saman efikon, kian la kontakto de mano* *kun sensitivo. *
@@ -6233,13 +6229,13 @@ kaj sian korpon: ili estas, se tiel diri, du estuloj, reprezentantaj lian duobla
 
 La Spirito ricevas novan provizon da konoj kaj da
 
-sperto dum ĝiu el siaj enkorpaj ekzistadoj. Li ilin parte forgesas dum li estas en tre maldelikata materio; *sed,* *kiel Spirito, li ilin memoras. * Tial, iuj somnambuloj elmontras konojn superajn al ilia instruiteco kaj eĝ al iliaj þajnaj intelektaj kapabloj. La intelekta kaj scienca malsupereco de somnambulo, dum maldormo, neniel do
+sperto dum ĝiu el siaj enkorpaj ekzistadoj. Li ilin parte forgesas dum li estas en tre maldelikata materio; *sed,* *kiel Spirito, li ilin memoras. * Tial, iuj somnambuloj elmontras konojn superajn al ilia instruiteco kaj eĝ al iliaj ŝajnaj intelektaj kapabloj. La intelekta kaj scienca malsupereco de somnambulo, dum maldormo, neniel do
 
-igas supozi la konojn, kiujn li povas montri dum mensklareco. Laŭ la cirkonstancoj kaj la celo atingota, li povas ĝerpi tiujn konojn el sia ekzistado mem, el sia klarvideco de la ĝeestantaj a¼oj aŭ el la konsiloj, kiujn li ricevas de aliaj Spiritoj; sed, ĝar lia Spirito mem povas esti pli aŭ malpli evoluinta, tial li povas fari pli aŭ malpli ĝustajn asertojn.
+igas supozi la konojn, kiujn li povas montri dum mensklareco. Laŭ la cirkonstancoj kaj la celo atingota, li povas ĝerpi tiujn konojn el sia ekzistado mem, el sia klarvideco de la ĝeestantaj aĵoj aŭ el la konsiloj, kiujn li ricevas de aliaj Spiritoj; sed, ĝar lia Spirito mem povas esti pli aŭ malpli evoluinta, tial li povas fari pli aŭ malpli ĝustajn asertojn.
 
 Per la fenomenoj de somnambulismo, tiel de la natura, kiel de la magnetisma, la Providenco donas al ni la
 
-nerefuteblan pruvon pri la ekzistado kaj sendependeco de la animo, kaj igas nin ĝeesti la superbelan spektaklon de ties liberiĝo; Li tiel malfermas antaŭ ni la libron de nia destino. Kiam somnambulo priskribas tion, kio okazas malproksime de li, estas evidente, ke li ja vidas, sed tute ne per la okuloj de la korpo; li vidas sin mem en tiu loko kaj sentas sin tien translokita; tie estas do io lia, kaj, ĝar tio ne povas esti lia korpo, ĝi devas esti lia animo aŭ Spirito. Dum la homo implikiĝas en la subtila¼oj de abstrakta kaj nekomprenebla metafiziko, avide serĝante
+nerefuteblan pruvon pri la ekzistado kaj sendependeco de la animo, kaj igas nin ĝeesti la superbelan spektaklon de ties liberiĝo; Li tiel malfermas antaŭ ni la libron de nia destino. Kiam somnambulo priskribas tion, kio okazas malproksime de li, estas evidente, ke li ja vidas, sed tute ne per la okuloj de la korpo; li vidas sin mem en tiu loko kaj sentas sin tien translokita; tie estas do io lia, kaj, ĝar tio ne povas esti lia korpo, ĝi devas esti lia animo aŭ Spirito. Dum la homo implikiĝas en la subtilaĵoj de abstrakta kaj nekomprenebla metafiziko, avide serĝante
 
 
 la kaŭzon de nia morala ekzistado, Dio ĝiutage proponas al ni, antaŭ niaj okuloj kaj sub niaj manoj, la plej
@@ -6266,26 +6262,26 @@ preskaŭ kompleta; restas al ĝi, por tiel diri, nur la organa vivo, kaj oni sen
 
 En tiu stato, ĝiuj teraj pensoj malaperas, por cedi
 
-lokon al tiu elpurigita sento, kiu estas la esenco mem de nia nemateria esta¼o. Tute fordonite al tiu ravega rigardado, ekstazulo konsideras la vivon nur kiel momentan halton; por li, bona¼oj kaj malbona¼oj, la surteraj maldelikataj ĝojoj kaj vanta¼oj estas nur bagatelaj
+lokon al tiu elpurigita sento, kiu estas la esenco mem de nia nemateria estaĵo. Tute fordonite al tiu ravega rigardado, ekstazulo konsideras la vivon nur kiel momentan halton; por li, bonaĵoj kaj malbonaĵoj, la surteraj maldelikataj ĝojoj kaj vantaĵoj estas nur bagatelaj
 
 okazetoj de vojaĝo, kies finon li plezure vidas.
 
 Fariĝas al ekstazuloj tute same, kiel al somnambuloj: ilia mensklareco povas esti pli aŭ malpli perfekta, kaj iliaj Spiritoj mem, laŭ siaj niveloj, estas ankaŭ pli aŭ malpli kapablaj koni kaj kompreni la aferojn. Iafoje
 
-estas en ili prefere ekzaltiteco ol vera mensklareco, aŭ, plu ĝuste dirite, la ekzaltiteco malutilas la mensklarecon; tial iliaj konigoj estas ofte miksa¼oj el vera¼oj kaj eraroj, el superbelaj kaj absurdaj, eĝ ridindaj, aferoj. Malsuperaj Spiritoj ofte profitas el tiu ekzaltiteco – kiu estas ĝiam LIBERIØO DE LA ANIMO
+estas en ili prefere ekzaltiteco ol vera mensklareco, aŭ, plu ĝuste dirite, la ekzaltiteco malutilas la mensklarecon; tial iliaj konigoj estas ofte miksaĵoj el veraĵoj kaj eraroj, el superbelaj kaj absurdaj, eĝ ridindaj, aferoj. Malsuperaj Spiritoj ofte profitas el tiu ekzaltiteco – kiu estas ĝiam LIBERIĜO DE LA ANIMO
 
 
-kaŭzo de malfortiĝo, kiam oni ne scias ĝin subigi –, por superforti ekstazulon; kaj por tio ili sin vestas per *þajnoj,* kiuj lin daŭre tenados kun ideoj kaj antaŭjuĝoj, kiujn li nutras en sia maldormostato. Tio estas rifo, sed ĝi ne ĝiam staras; koncernas nin juĝi la demandon malvarme kaj taksi la malkaþojn de ekstazuloj per la pesilo de l’ prudento.
+kaŭzo de malfortiĝo, kiam oni ne scias ĝin subigi –, por superforti ekstazulon; kaj por tio ili sin vestas per *ŝajnoj,* kiuj lin daŭre tenados kun ideoj kaj antaŭjuĝoj, kiujn li nutras en sia maldormostato. Tio estas rifo, sed ĝi ne ĝiam staras; koncernas nin juĝi la demandon malvarme kaj taksi la malkaŝojn de ekstazuloj per la pesilo de l’ prudento.
 
 La liberiĝo de la animo iafoje okazas dum maldormo
 
-kaj naskas la tiel nomatan *duoblan vidadon, * kiu havigas al homoj per ĝi dotitaj la kapablon vidi, aŭdi kaj senti *trans la limoj de niaj sentumoj. * Tiuj homoj perceptas forestantajn a¼ojn ie ajn, kien la animo etendas sian agopovon; ili vidas, se oni povas tiel diri, per sia ordinara sentumo kaj kvazaŭ per okuliluzio.
+kaj naskas la tiel nomatan *duoblan vidadon, * kiu havigas al homoj per ĝi dotitaj la kapablon vidi, aŭdi kaj senti *trans la limoj de niaj sentumoj. * Tiuj homoj perceptas forestantajn aĵojn ie ajn, kien la animo etendas sian agopovon; ili vidas, se oni povas tiel diri, per sia ordinara sentumo kaj kvazaŭ per okuliluzio.
 
 Æe la momento, kiam okazas la fenomeno de duobla
 
 vidado, la fiziologia stato estas aliigita; la okuloj havas ian neprecizan rigardon: la ekstazulo rigardas, tamen ne vidante; lia tuta mieno reflektas ian ekzaltitecon. Oni konstatas, ke la vidorganoj ne partoprenas en la fakto, pro tio, ke li ne ĝesas vidi, kvankam liaj okuloj estas daŭre fermitaj.
 
-Tiu kapablo þajnas al ĝiaj posedantoj tiel natura kiel la ordinara vidpovo; ĝi estas, laŭ ilia opinio, atributo de la propra memo kaj þajnas al ili neniel eksterordinara afero. Forgeso plej ofte sekvas tiun paseman klarvidecon, kies memoro, ĝiam pli nepreciza, fine malaperas, kiel tiu pri sonĝo.
+Tiu kapablo ŝajnas al ĝiaj posedantoj tiel natura kiel la ordinara vidpovo; ĝi estas, laŭ ilia opinio, atributo de la propra memo kaj ŝajnas al ili neniel eksterordinara afero. Forgeso plej ofte sekvas tiun paseman klarvidecon, kies memoro, ĝiam pli nepreciza, fine malaperas, kiel tiu pri sonĝo.
 
 La potenco de la duobla vidado varias ekde konfuza
 
@@ -6307,13 +6303,13 @@ konsideri supernaturaj.
 
 ## **KORPA MONDO**
 
-*1. Penetrado de la Spiritoj en nian penson. – 2. Kaþita* *influo de la Spiritoj sur niajn pensojn kaj farojn. *
+*1. Penetrado de la Spiritoj en nian penson. – 2. Kaŝita* *influo de la Spiritoj sur niajn pensojn kaj farojn. *
 
 *– 3. Demonposeditoj. – 4. Konvulsiuloj – 5. Sin-*
 
 *donemo de la Spiritoj al iuj homoj. – 6. Gardantaj* *anĝeloj. Protektantaj, familiaraj aŭ simpatiantaj* *Spiritoj. – 7. Antaŭsentoj. – 8. Influo de la Spiritoj* *sur la okazojn de la vivo. – 9. Agado de la Spiritoj ĝe* *la naturaj fenomenoj. – 10. La Spiritoj dum la*
 
-*bataloj. – 11. Kontraktoj – 12. Kaþita potenco. *
+*bataloj. – 11. Kontraktoj – 12. Kaŝita potenco. *
 
 *Talismanoj. Sorĝistoj. – 13. Beno kaj malbeno. *
 
@@ -6325,14 +6321,14 @@ konsideri supernaturaj.
 
 *457. Æu la Spiritoj povas koni niajn plej sekretajn* *pensojn? *
 
-“Ofte ill konas eĝ tion, kion vi dezirus kaþi de vi
+“Ofte ill konas eĝ tion, kion vi dezirus kaŝi de vi
 
-mem; nek faroj, nek pensoj povas esti kaþitaj antaŭ ili.”
+mem; nek faroj, nek pensoj povas esti kaŝitaj antaŭ ili.”
 
-*— Se estas tiel, þajnas pli facile kaþi ion al vivanta* *persono, ol al tiu sama persono post ties morto, ĝu ne? *
+*— Se estas tiel, ŝajnas pli facile kaŝi ion al vivanta* *persono, ol al tiu sama persono post ties morto, ĝu ne? *
 
 
-“Certe; kaj kiam vi kredas, ke vi estas kaþitaj, vi
+“Certe; kaj kiam vi kredas, ke vi estas kaŝitaj, vi
 
 tiam havas ofte ĝe vi amason da Spiritoj, vin observantaj.”
 
@@ -6342,7 +6338,7 @@ tiam havas ofte ĝe vi amason da Spiritoj, vin observantaj.”
 
 ĝagrenetoj, kiujn ili suferigas al vi, kaj mokas viajn momentojn da senpacienco; la seriozaj Spiritoj bedaŭras viajn malsukcesojn kaj klopodas por helpi vin.”
 
-**Kaþita influo de la Spiritoj sur niajn pensojn**
+**Kaŝita influo de la Spiritoj sur niajn pensojn**
 
 
 ## **kaj farojn**
@@ -6380,9 +6376,9 @@ Se estus iel utila al ni la kapablo klare distingi niajn pensojn proprajn je tiu
 
 *ĝiam bona; ĝu tio estas ĝusta? *
 
-“Øi povas esti bona aŭ malbona, laŭ la naturo de la
+“Ĝi povas esti bona aŭ malbona, laŭ la naturo de la
 
-enkarniĝinta Spirito. Øi estas ĝiam bona tiam, kiam
+enkarniĝinta Spirito. Ĝi estas ĝiam bona tiam, kiam
 
 la koncernata persono aŭdas la bonajn inspirojn.”
 
@@ -6392,7 +6388,7 @@ la koncernata persono aŭdas la bonajn inspirojn.”
 
 bonon; koncernas vin la distingo.”
 
-*465. Por kia celo la neperfektaj Spiritoj enpuþas* *nin en malbonon? *
+*465. Por kia celo la neperfektaj Spiritoj enpuŝas* *nin en malbonon? *
 
 “Por igi vin suferi, kiel ili.”
 
@@ -6423,7 +6419,7 @@ Tiel Dio lasas al nia konscienco la elekton de la vojo, kiun konvenas al ni sekv
 
 “Jes, ĝar tiuj sin alligas nur al homoj, ilin alvokantaj per siaj deziroj aŭ altirantaj per siaj pensoj.”
 
-*468. Æu la Spiritoj, kies influo estas forpuþata de* *mia volo, rezignas siajn provojn? *
+*468. Æu la Spiritoj, kies influo estas forpuŝata de* *mia volo, rezignas siajn provojn? *
 
 “Kion vi volas, ke ili faru? Se nenio estas farebla,
 
@@ -6446,26 +6442,26 @@ instruis al vi: Sinjoro! ne konduku nin en tenton, sed liberigu nin de la malbon
 li ĝin faras, tiel li agas propravole, kaj, sekve, li suferas la sekvojn el sia ago. Dio povas permesi al iu Spirito AGADO DE LA SPIRITOJ EN LA KORP A MONDO
 
 
-tian konduton, por vin elprovi, sed Li tion ne ordonas al tiu Spirito; vian liberan volon koncernas forpuþi lin.”
+tian konduton, por vin elprovi, sed Li tion ne ordonas al tiu Spirito; vian liberan volon koncernas forpuŝi lin.”
 
 *471. Kiam ni spertas senton de korpremateco, de*
 
 *nedifinebla maltrankvilego aŭ de intima ĝojo sen ia konata* *kaŭzo, ĝu ĝi venas nur de iu okaza humoro? *
 
-“Øi estas, efektive, ĝiam efiko de la komunika¼oj,
+“Ĝi estas, efektive, ĝiam efiko de la komunikaĵoj,
 
-kiujn vi senkonscie ricevas de la Spiritoj, aŭ kiujn vi interþanĝis kun ili dum via dormo.”
+kiujn vi senkonscie ricevas de la Spiritoj, aŭ kiujn vi interŝanĝis kun ili dum via dormo.”
 
 *472. Æu la Spiritoj, dezirantaj igi nin peki, nur* *profitas la cirkonstancojn, en kiuj ni troviĝas, aŭ ĝu ili* *povas naski tiujn cirkonstancojn? *
 
-“Ili profitas la cirkonstancojn, sed ili, ofte, ankaŭ estigas la okazojn, enpelante vin, sen via konscio, en la objekton de via deziro. Ekzemple: iu homo trovas sur sia vojo kelkan monsumon; ne kredu, ke ĝi tiun alportis la Spiritoj al tiu loko; sed ili povas venigi al la homo la penson iri en tiu direkto kaj, tiam, ili enblovas la deziron ekposedi la trovita¼on, dum aliaj Spiritoj inspiras al li la penson redoni tiun sumon al ties laŭrajta posedanto.
+“Ili profitas la cirkonstancojn, sed ili, ofte, ankaŭ estigas la okazojn, enpelante vin, sen via konscio, en la objekton de via deziro. Ekzemple: iu homo trovas sur sia vojo kelkan monsumon; ne kredu, ke ĝi tiun alportis la Spiritoj al tiu loko; sed ili povas venigi al la homo la penson iri en tiu direkto kaj, tiam, ili enblovas la deziron ekposedi la trovitaĵon, dum aliaj Spiritoj inspiras al li la penson redoni tiun sumon al ties laŭrajta posedanto.
 
 Same okazas al ĝiuj ceteraj tentoj.”
 
 
 ## **Demonposeditoj**
 
-*473. Æu iu Spirito povas momente vesti sin per la* *envolva¼o de vivanta homo, tio estas, enþteliĝi en animitan* *korpon kaj agi anstataŭ kaj en la loko de la Spirito* *enkarniĝinta en tiun korpon? *
+*473. Æu iu Spirito povas momente vesti sin per la* *envolvaĵo de vivanta homo, tio estas, enŝteliĝi en animitan* *korpon kaj agi anstataŭ kaj en la loko de la Spirito* *enkarniĝinta en tiun korpon? *
 
 “Spirito ne eniras en korpon, kiel oni eniras en domon; li sin identigas kun enkarniĝinta Spirito, havanta samajn bonajn kaj malbonajn kvalitojn, kiel li, por ke ili agadu kune; sed ne alia, ol la enkarniĝinta Spirito mem, agas sur la materion, kiu lin vestas. Spirito ne povas anstataŭi iun enkarniĝintan, ĝar Spirito kaj korpo estas kunligitaj ĝis la tempo difinita por finiĝo de la materia ekzistado.”
 
@@ -6486,7 +6482,7 @@ nepre fari.”
 
 *476. Æu ne povas okazi, ke la ensorĝiteco, kaŭzita* *de malbona Spirito, estas tia, ke la subigita persono ĝin* *tute ne ekrimarkas? Æu tiam iu tria persono povus ĝesigi* *tiun subecon, kaj, en ĝi tiu okazo, kiajn kondiĝojn tiu* *interhelpanto devus plenumi? *
 
-“Se tiu tria persono estas virta homo, lia volo povas esti helpo, ĝar ĝi vokas la bonajn Spiritojn por kunlaboro; ju pli *virta * iu estas, des pli grandan povon tiu havas super la neperfektaj Spiritoj por ilin forpeli, kaj super la bonaj por ilin altiri. Tamen tiu persono estus senpotenca, se la *subigito * ne volonte akceptus tiun helpon; kelkaj homoj plezuras en dependeco, kiu flatas iliajn gustojn kaj dezirojn. Æiuokaze, kiu ne havas senmakulan koron, tiu neniom influas sur tiu situacio; la bonaj Spiritoj lin malþatas, kaj la malbonaj lin ne timas.”
+“Se tiu tria persono estas virta homo, lia volo povas esti helpo, ĝar ĝi vokas la bonajn Spiritojn por kunlaboro; ju pli *virta * iu estas, des pli grandan povon tiu havas super la neperfektaj Spiritoj por ilin forpeli, kaj super la bonaj por ilin altiri. Tamen tiu persono estus senpotenca, se la *subigito * ne volonte akceptus tiun helpon; kelkaj homoj plezuras en dependeco, kiu flatas iliajn gustojn kaj dezirojn. Æiuokaze, kiu ne havas senmakulan koron, tiu neniom influas sur tiu situacio; la bonaj Spiritoj lin malŝatas, kaj la malbonaj lin ne timas.”
 
 *477. Æu la formuloj de ekzorcizo iel efikas sur la* *malbonajn Spiritojn? *
 
@@ -6515,7 +6511,7 @@ kontentigo de deziro. Dio helpas tiujn, kiuj agadas, ne tiujn, kiuj limigas sin 
 
 “Tio dependas de la interpreto. Se vi nomas *demono* malbonan Spiriton, kiu subjugigas iun individuon, kiam la influo de tiu spirito estos nuligita, tiam demono estos do vere elpelita. Se vi atribuas malsanon al demono,
 
-kiam vi restarigos la sanon, tiam vi diros, ke vi elpelis demonon. Iu afero povas esti vera aŭ falsa, laŭ la signifo, kiun vi atribuas al la vortoj. La plej grandaj vera¼oj povas þajni absurdaj, kiam oni rigardas nur la formon kaj kiam oni prenas alegorion por la realo. Æi tion
+kiam vi restarigos la sanon, tiam vi diros, ke vi elpelis demonon. Iu afero povas esti vera aŭ falsa, laŭ la signifo, kiun vi atribuas al la vortoj. La plej grandaj veraĵoj povas ŝajni absurdaj, kiam oni rigardas nur la formon kaj kiam oni prenas alegorion por la realo. Æi tion
 
 komprenu bone kaj konservu en via memoro: ĝi havas
 
@@ -6531,7 +6527,7 @@ komprenu bone kaj konservu en via memoro: ĝi havas
 estas la ĝefa fonto de tiuj fenomenoj; sed la ĝarlatanoj
 
 
-ofte ekspluatis kaj trograndigis tiujn efikojn, kaj tial ĝi tiuj fariĝis mokata¼o.”
+ofte ekspluatis kaj trograndigis tiujn efikojn, kaj tial ĝi tiuj fariĝis mokataĵo.”
 
 *— Kiaj, ordinare, estas la Spiritoj, kunagantaj ĝe* *tiuj fenomenoj? *
 
@@ -6553,7 +6549,7 @@ El la strangaj kapabloj, kiujn oni rimarkas ĝe konvulsiuloj, oni facile rekonas
 
 aganta, same kiel iuj substancoj, sur la nervan sistemon.
 
-Æe aliaj, la ekzaltiteco de la penso malakrigas la sentemon, ĝar þajnas, ke la vivo forlasis la korpon kaj koncentriĝas en la Spirito. Æu vi ne scias, ke, kiam la Spirito estas profunde okupita de iu afero, la korpo nenion sentas, nenion vidas, nenion aŭdas?”
+Æe aliaj, la ekzaltiteco de la penso malakrigas la sentemon, ĝar ŝajnas, ke la vivo forlasis la korpon kaj koncentriĝas en la Spirito. Æu vi ne scias, ke, kiam la Spirito estas profunde okupita de iu afero, la korpo nenion sentas, nenion vidas, nenion aŭdas?”
 
 La fanatika ekzaltiteco kaj la entuziasmo ofte prezentas, dum torturoj, ekzemplon pri la trankvileco kaj sangmal-AGADO DE LA SPIRITOJ EN LA KORP A MONDO
 
@@ -6580,11 +6576,11 @@ aŭ plibonigeblaj; la malsuperaj inkliniĝas al la malvirtaj aŭ tiuj, kiuj povo
 
 sed, kiam iu Spirito alkroĝiĝas al iu persono, tion li faras ne ĝiam pro amo, ĝar kun tiu alligiteco povas miksiĝi memoro pri la homaj pasioj.”
 
-*486. Æu la Spiritoj interesiĝas pri niaj malfeliĝa¼oj* *kaj prospero? Æu tiuj, kiuj nin amas, sentas ĝagrenon* *pro la malbona¼oj, nin vundantaj dum nia vivo? *
+*486. Æu la Spiritoj interesiĝas pri niaj malfeliĝaĵoj* *kaj prospero? Æu tiuj, kiuj nin amas, sentas ĝagrenon* *pro la malbonaĵoj, nin vundantaj dum nia vivo? *
 
 “La bonaj Spiritoj faras ĝian bonon, kiu estas ebla
 
-al ili, kaj ĝojas pri viaj ĝojoj. Ili ĝagreniĝas pro viaj suferoj, kiam vi tiujn ne rezignacie eltenas, ĝar, tiam, la suferoj estas por vi senrezultaj; en ĝi tiu okazo, vi estas kiel malsanulo, for¼etanta la maldolĝan medikamenton, kiu povus lin resanigi.”
+al ili, kaj ĝojas pri viaj ĝojoj. Ili ĝagreniĝas pro viaj suferoj, kiam vi tiujn ne rezignacie eltenas, ĝar, tiam, la suferoj estas por vi senrezultaj; en ĝi tiu okazo, vi estas kiel malsanulo, forĵetanta la maldolĝan medikamenton, kiu povus lin resanigi.”
 
 
 *487. Kiaj estas niaj suferoj, plej afliktantaj la* *Spiritojn: ĝu la fizikaj aŭ la moralaj? *
@@ -6595,7 +6591,7 @@ devenas ĝio. La Spiritoj ridas la suferojn pro imago, naskiĝantajn el fiero ka
 
 Æar ili scias, ke la enkorpa vivo estas pasema kaj ke la ĝagrenoj, ĝin akompanantaj, estas rimedoj, kiujn havas la homo por atingi pli bonan staton, tial la Spiritoj pli afliktiĝas pro la moralaj kaŭzoj, nin tenantaj malproksime de tiu stato, ol pro niaj fizikaj suferoj, kiuj estas nur momentaj.
 
-La Spiritoj konsideras ne tre gravaj la suferojn, kiuj tuþas nur niajn mondajn ideojn, same kiel ni koncerne la bagatelajn ĝagrenojn de nia infanaĝo.
+La Spiritoj konsideras ne tre gravaj la suferojn, kiuj tuŝas nur niajn mondajn ideojn, same kiel ni koncerne la bagatelajn ĝagrenojn de nia infanaĝo.
 
 La Spirito, kiu vidas en la ĝagrenoj de la vivo rimedon por nia progreso, konsideras tiujn la momenta krizo, kiu savos la malsanulon. Li partoprenas en niaj suferoj, kiel ni en tiuj de niaj amikoj; sed, ĝar li vidas la aferojn el pli alta vidpunkto, li ilin taksas en maniero malsama ol ni; la bonaj Spiritoj relevas nian kuraĝon pro intereso pri nia estonteco, sed la malbonaj nin ekscitas ĝis malespero, celante kompromiti nian venontan situacion.
 
@@ -6603,11 +6599,11 @@ La Spirito, kiu vidas en la ĝagrenoj de la vivo rimedon por nia progreso, konsi
 
 “Sendube, kaj ili ofte protektas vin kiel Spiritoj, laŭ sia povo.”
 
-*—Kaj, ĝu ilin tuþas la amo, kiun ni portas plu*
+*—Kaj, ĝu ilin tuŝas la amo, kiun ni portas plu*
 
 *por li? *
 
-“Øi ilin profunde tuþas, sed, aliflanke, ili forgesas tiujn, kiuj ilin forgesas.”
+“Ĝi ilin profunde tuŝas, sed, aliflanke, ili forgesas tiujn, kiuj ilin forgesas.”
 
 **Gardantaj anĝeloj. Protektantaj, familiaraj aŭ**
 
@@ -6659,20 +6655,20 @@ akceptis tiun taskon, sed li elektas laŭvole la estulojn, kun kiuj li simpatias
 
 *495. Æu la protektanta Spirito iafoje ne forlasas* *sian zorgaton, kiam ĝi tiu ribelas kontraŭ liaj konsiloj? *
 
-“Li foriĝas, kiam li vidas, ke liaj konsiloj estas vanaj, kaj kiam li konstatas, ke lia zorgato pli volonte ricevas la influon de malsuperaj Spiritoj; sian zorgaton li neniam forlasas, kaj ĝiam al li parolas, sed la homo þtopas al si la orelojn. La protektanto revenas tuj, kiam alvokita.
+“Li foriĝas, kiam li vidas, ke liaj konsiloj estas vanaj, kaj kiam li konstatas, ke lia zorgato pli volonte ricevas la influon de malsuperaj Spiritoj; sian zorgaton li neniam forlasas, kaj ĝiam al li parolas, sed la homo ŝtopas al si la orelojn. La protektanto revenas tuj, kiam alvokita.
 
 
 “Jen doktrino, kiu, pro siaj ĝarmo kaj dolĝeco, devus konverti la plej nekredemajn homojn: la doktrino pri la gardantaj anĝeloj. Pensi, ke vi havas ĝiam ĝe vi estulojn superajn ol vi, ĝiam pretajn vnsili, vin kuraĝigi helpi vin surgrimpi la krutan monton de bono; scii, ke ili estas amikoj pli certaj kaj sindonaj, ol la plej intimaj amikoj, kiujn vi povus ekhavi sur la Tero; ĝu ĝi ne estas tre konsolanta ideo? Tiuj estuloj troviĝas tie laŭ ordono de Dio, kiu ilin starigis ĝe vi; pro amo al Li ili tie restadas kaj plenumas sian belan, kvankam penigan, mision. Kie ajn vi estas, tie estas ja via gardanta anĝelo ĝe vi: en karceroj, en hospitaloj, en diboĝejoj, en via soleco, nenio disigas vin je tiu amiko, kiun vi ne povas vidi, sed el kiu via animo ricevas la plej dolĝan admonojn kaj aŭdas saĝajn konsilojn.
 
-“Ha, se vi pli bone konus tiun vera¼on! Kiel ofte ĝi
+“Ha, se vi pli bone konus tiun veraĵon! Kiel ofte ĝi
 
 vin helpus ĝe viaj krizaj momentoj; kiom da fojoj ĝi vin forsavus de malbonaj Spiritoj! Sed, en la granda tago, tiu bonanĝelo al multaj el vi diros: “Æu mi ne diris al vi tion? Sed vi ĝin ne faris; ĝu mi ne montris al vi la
 
-abismon? Sed vi vin ¼etis en ĝin; ĝu mi ne igis vian
+abismon? Sed vi vin ĵetis en ĝin; ĝu mi ne igis vian
 
-konsciencon aŭdi la voĝon de vero? kaj, ĝu vi ne obeis la konsilojn de mansogo?” Ha! Demandu viajn gardanĝelojn; starigu inter vi kaj ili tiun dolĝan intimecon, regantan inter bonaj amikoj. Ne ekpensu kaþi de ili ion ajn, ĝar ili vidas per la okuloj de Dio, kaj vi ne povas ilin trompi.
+konsciencon aŭdi la voĝon de vero? kaj, ĝu vi ne obeis la konsilojn de mansogo?” Ha! Demandu viajn gardanĝelojn; starigu inter vi kaj ili tiun dolĝan intimecon, regantan inter bonaj amikoj. Ne ekpensu kaŝi de ili ion ajn, ĝar ili vidas per la okuloj de Dio, kaj vi ne povas ilin trompi.
 
-Pensu pri la estonteco; penu antaŭeniri dum ĝi tiu vivo, kaj viaj suferoj estos malpli daŭraj, viaj ekzistadoj estos pli feliĝaj. Nu, fratoj, kuraĝon! For¼etu, unu fojon por ĝiam, la antaŭjuĝojn kaj la kaþitajn pensojn; ekpaþu sur la nova vojo, etendiĝanta antaŭ vi; iradu, iradu! vi havas gvidantojn, sekvu ilin; la celon vi ne povos maltrafi, ĝar tiu celo estas Dio mem.
+Pensu pri la estonteco; penu antaŭeniri dum ĝi tiu vivo, kaj viaj suferoj estos malpli daŭraj, viaj ekzistadoj estos pli feliĝaj. Nu, fratoj, kuraĝon! Forĵetu, unu fojon por ĝiam, la antaŭjuĝojn kaj la kaŝitajn pensojn; ekpaŝu sur la nova vojo, etendiĝanta antaŭ vi; iradu, iradu! vi havas gvidantojn, sekvu ilin; la celon vi ne povos maltrafi, ĝar tiu celo estas Dio mem.
 
 “Al tiuj, kiuj kredus neeble, ke vere altrangaj Spiritoj altrudus al si tiel penigan kaj ĝiumomentan taskon, ni diros, ke ni influas viajn animojn, eĝ se multajn milionojn da mejloj ni staras for de vi; por ni, la spaco estas AGADO DE LA SPIRITOJ EN LA KORP A MONDO
 
@@ -6683,24 +6679,24 @@ kiel nenio, kaj, kvankam ni loĝas alian mondon, tamen niaj Spiritoj konservas l
 
 “Ne timu lacigi nin per viaj demandoj: kontraŭe,
 
-penu esti ĝiam en rilato kun ni; tiel vi estos pli fortaj kaj pli feliĝaj. Øuste tiuj komunika¼oj de ĝiu homo kun sia familiara Spirito faras ĝiujn homojn mediumoj,
+penu esti ĝiam en rilato kun ni; tiel vi estos pli fortaj kaj pli feliĝaj. Ĝuste tiuj komunikaĵoj de ĝiu homo kun sia familiara Spirito faras ĝiujn homojn mediumoj,
 
 mediumoj hodiaŭ nekonataj, sed kiuj iam sin evidente
 
-montros kaj disiros, kiel senlima oceano, por subpremi nekredemon kaj neklerecon. Homoj, vi kiuj estas instruitaj, instruu; vi, talentuloj, eduku viajn fratojn. Æu vi scias, kiun verkon vi tiel faras? tiun de la Kristo, tiun, kiun Dio ordonas al vi. Por kio alia Li dotis vin per intelekto kaj scio, krom por tio, ke vi ilin disdonu al viaj fratoj, por ke ĝi tiuj antaŭenpaþu sur la vojo al la eterna feliĝego?
+montros kaj disiros, kiel senlima oceano, por subpremi nekredemon kaj neklerecon. Homoj, vi kiuj estas instruitaj, instruu; vi, talentuloj, eduku viajn fratojn. Æu vi scias, kiun verkon vi tiel faras? tiun de la Kristo, tiun, kiun Dio ordonas al vi. Por kio alia Li dotis vin per intelekto kaj scio, krom por tio, ke vi ilin disdonu al viaj fratoj, por ke ĝi tiuj antaŭenpaŝu sur la vojo al la eterna feliĝego?
 
 *Skta Ludoviko, Skta Aŭgusteno.” *
 
-La doktrino pri la gardantaj anĝeloj, prizorgantaj siajn protektatojn malgraŭ la distanco inter la mondoj, estas neniel neverþajna; kontraŭe, ĝi estas granda kaj superbela. Æu vi ne vidas, sur la Tero, patron gvidi sian filon, kvankam for de li, kaj lin helpi per siaj konsiloj, pere de korespondado?
+La doktrino pri la gardantaj anĝeloj, prizorgantaj siajn protektatojn malgraŭ la distanco inter la mondoj, estas neniel neverŝajna; kontraŭe, ĝi estas granda kaj superbela. Æu vi ne vidas, sur la Tero, patron gvidi sian filon, kvankam for de li, kaj lin helpi per siaj konsiloj, pere de korespondado?
 
-Kio do stranga estus, ke Spiritoj povas gvidi la homojn, kiujn ili ekprenis sub sian protekton, de unu al alia mondo, se, por ili, la intermondaj distancoj estas malpli grandaj ol, sur la Tero, tiuj interkontinentaj? Æu ili, cetere, ne disponas je la universa fluida¼o, interliganta la mondojn kaj faranta ĝi tiujn solidaraj, granda transportilo de la pensoj, kiel, ĝe ni, la aero transportas la sonon?
+Kio do stranga estus, ke Spiritoj povas gvidi la homojn, kiujn ili ekprenis sub sian protekton, de unu al alia mondo, se, por ili, la intermondaj distancoj estas malpli grandaj ol, sur la Tero, tiuj interkontinentaj? Æu ili, cetere, ne disponas je la universa fluidaĵo, interliganta la mondojn kaj faranta ĝi tiujn solidaraj, granda transportilo de la pensoj, kiel, ĝe ni, la aero transportas la sonon?
 
 *496. Æu la Spirito, kiu forlasas sian zorgaton kaj* *kiu do ne plu faras al li bonon, povas lin malutili? *
 
 
 “La bonaj Spiritoj neniam malutilas; tion fari ili
 
-lasas al siaj anstataŭantoj; tiam vi kulpigas la sorton pro la malfeliĝa¼oj, vin frakasantaj, kaj tamen vi mem estas la sola kulpa.”
+lasas al siaj anstataŭantoj; tiam vi kulpigas la sorton pro la malfeliĝaĵoj, vin frakasantaj, kaj tamen vi mem estas la sola kulpa.”
 
 *497. Æu la protektanta Spirito povas lasi sian*
 
@@ -6728,12 +6724,12 @@ konduki sin mem, same kiel al lernanto ankaŭ venas
 
 tempo, kiam li jam ne bezonas instruiston; sed tio ne okazas sur via Tero.”
 
-*501. Kial la influo de la Spiritoj sur nian ekzistadon* *estas kaþita, kaj kial, protektante nin, ili tion ne faras* *en klare perceptebla maniero? *
+*501. Kial la influo de la Spiritoj sur nian ekzistadon* *estas kaŝita, kaj kial, protektante nin, ili tion ne faras* *en klare perceptebla maniero? *
 
 
 “Se vi kalkulus je ilia apogo, vi ne agus per propra
 
-ekmovo, kaj via Spirito ne progresus. La Spirito bezonas sperton por antaŭeniri , kaj, ofte, estas necese, ke li ekhavu tiun sperton per sia propra penado; estas necese, ke li ekzercu siajn fortojn, ĝar, alie, li estus kiel infano, kiun oni neniam lasus iri sola. La agado de la Spiritoj, dezirantaj al vi bonon, estas ĝiam tia, ke ĝi lasas al vi liberan volon; ĝar, se vi ne respondus por via konduto, vi do ne antaaŭenpaþus sur la vojo, kiu devas konduki vin al Dio. Ne vidante iun, kiu lin subtenus, la homo konfidas sian iradon al siaj fortoj mem; tamen lia gvidanto
+ekmovo, kaj via Spirito ne progresus. La Spirito bezonas sperton por antaŭeniri , kaj, ofte, estas necese, ke li ekhavu tiun sperton per sia propra penado; estas necese, ke li ekzercu siajn fortojn, ĝar, alie, li estus kiel infano, kiun oni neniam lasus iri sola. La agado de la Spiritoj, dezirantaj al vi bonon, estas ĝiam tia, ke ĝi lasas al vi liberan volon; ĝar, se vi ne respondus por via konduto, vi do ne antaaŭenpaŝus sur la vojo, kiu devas konduki vin al Dio. Ne vidante iun, kiu lin subtenus, la homo konfidas sian iradon al siaj fortoj mem; tamen lia gvidanto
 
 prizorgas lin kaj de tempo al tempo atentigas lin al
 
@@ -6819,7 +6815,7 @@ la ekzistado estas materieca, estas tro katenita al la korpo, por povi sin tute 
 
 *511. Æu, krom la protektanto, ne estas ankaŭ iu*
 
-*malbona Spirito ligita al ĝiu homo, por lin enpuþi en* *malbonon kaj havigi al li okazon heziti inter la farado* *de bono kaj tiu de malbono? *
+*malbona Spirito ligita al ĝiu homo, por lin enpuŝi en* *malbonon kaj havigi al li okazon heziti inter la farado* *de bono kaj tiu de malbono? *
 
 “Ligita ne estas la ĝusta vorto. Estas ja vere, ke la malbonaj Spiritoj penas deturni nin de la bona vojo, ĝiam, kiam ili trovas oportunan okazon; sed, kiam unu el tiuj sin alligas al iu homo, li tion faras propramove, ĝar li esperas esti aŭdata; ekflagras, tiam, inter bono kaj
 
@@ -6838,7 +6834,7 @@ Spiritojn, kiuj kun li simpatias, lin amas kaj por li interesiĝas, kiel ankaŭ 
 “Iafoje ili plenumas provizoran mision, sed plej ofte ili estas altirataj de simileco de pensoj kaj sentoj, tiel por bono, kiel por malbono.”
 
 
-*— Æu de tio, laŭþajne, rezultas, ke la simpatiantaj* *Spiritoj povas esti bonaj aŭ malbonaj? *
+*— Æu de tio, laŭŝajne, rezultas, ke la simpatiantaj* *Spiritoj povas esti bonaj aŭ malbonaj? *
 
 “Jes; la homo, kia ajn estas lia karaktero, ĝiam trovas Spiritojn, kiuj kun li simpatias.”
 
@@ -6856,13 +6852,13 @@ La familiaraj Spiritoj aliĝas al iuj personoj per pli aŭ malpli daŭraj ligilo
 
 La simpatiantaj Spiritoj estas tiuj, kiujn ni altiras per niaj apartaj inklinoj kaj per ia simileco de gustoj kaj sentoj, tiel por bono, kiel por malbono. La daŭro de iliaj rilatoj kun ni preskaŭ ĝiam dependas de la cirkonstancoj.
 
-La malbona genio estas neperfekta aŭ malica Spirito, kiu sin alkroĝas al la homo por deturni ĝi tiun de la bono, sed kiu agas propravole, kaj ne por misio. Lia alligiteco estas kunrilata kun la pli aŭ malpli granda facileco, kiun li trovas ĝe la individuo. Æi tiu ĝiam libere decidas mem lin aŭdi aŭ forpuþi.
+La malbona genio estas neperfekta aŭ malica Spirito, kiu sin alkroĝas al la homo por deturni ĝi tiun de la bono, sed kiu agas propravole, kaj ne por misio. Lia alligiteco estas kunrilata kun la pli aŭ malpli granda facileco, kiun li trovas ĝe la individuo. Æi tiu ĝiam libere decidas mem lin aŭdi aŭ forpuŝi.
 
-*515. Kion ni pensu pri personoj, kiuj laŭþajne*
+*515. Kion ni pensu pri personoj, kiuj laŭŝajne*
 
-*alligiĝas al iuj homoj, por ilin fatale enpuþi en perdon,* *aŭ por ilin gvidi sur la vojo de bono? *
+*alligiĝas al iuj homoj, por ilin fatale enpuŝi en perdon,* *aŭ por ilin gvidi sur la vojo de bono? *
 
-“Iuj personoj ja influas aliajn per kvazaŭa sorĝo, kiu þajnas nekontraŭebla. Kiam tio okazas en la direkto de AGADO DE LA SPIRITOJ EN LA KORP A MONDO
+“Iuj personoj ja influas aliajn per kvazaŭa sorĝo, kiu ŝajnas nekontraŭebla. Kiam tio okazas en la direkto de AGADO DE LA SPIRITOJ EN LA KORP A MONDO
 
 
 malbono, ĝi estas faro da malbonaj Spiritoj, kiuj uzas la servon de enkarniĝintaj, ankaŭ malbonaj, Spiritoj, por pli bona subjugigo. Dio permesas tion por via elprovo.”
@@ -6916,7 +6912,7 @@ En la modernaj socioj, la artoj, industrioj, urboj kaj landoj havas siajn patron
 
 Æe la popoloj, la faktoroj, altirantaj la Spiritojn, estas la moroj, la kutimoj, la superreganta karaktero, precipe la leĝoj, ĝar la karaktero de iu nacio troviĝas en ties leĝoj.
 
-La homoj, kiuj surtronigas justecon en sia medio, kontraŭbatalas la influon de la malbonaj Spiritoj. Æie, kie la leĝoj ordonas maljusta¼ojn, kontraŭajn al humaneco, la bonaj Spiritoj estas malpli multaj; kaj la malbonaj, tien alkurantaj, nutras ĝe la popolo ties proprajn ideojn kaj paralizas la bonajn influojn, perditajn en la amaso, kiel spiko izolita meze de rubusujoj. Per studado de la moroj de la popoloj aŭ de iu ajn kolekto da homoj, estas do facile fari al si ideon pri la kaþita loĝantaro, enmiksiĝanta en ties pensojn kaj agojn.
+La homoj, kiuj surtronigas justecon en sia medio, kontraŭbatalas la influon de la malbonaj Spiritoj. Æie, kie la leĝoj ordonas maljustaĵojn, kontraŭajn al humaneco, la bonaj Spiritoj estas malpli multaj; kaj la malbonaj, tien alkurantaj, nutras ĝe la popolo ties proprajn ideojn kaj paralizas la bonajn influojn, perditajn en la amaso, kiel spiko izolita meze de rubusujoj. Per studado de la moroj de la popoloj aŭ de iu ajn kolekto da homoj, estas do facile fari al si ideon pri la kaŝita loĝantaro, enmiksiĝanta en ties pensojn kaj agojn.
 
 
 ( 1 3 ) En la latina kaj portugala lingvoj, “hejmo” estas *lar, * pl. *lares – La Trad. *
@@ -6926,9 +6922,9 @@ La homoj, kiuj surtronigas justecon en sia medio, kontraŭbatalas la influon de 
 
 *522. Æu antaŭsento estas ĝiam averto de la protektanta Spirito? *
 
-“Antaŭsento estas intima kaj kaþita konsilo de iu
+“Antaŭsento estas intima kaj kaŝita konsilo de iu
 
-Spirito, vin estimanta. Øi troviĝas ankaŭ en la intuicio de la elekto, kiun ĝiu faris; ĝi estas voĝo de instinkto.
+Spirito, vin estimanta. Ĝi troviĝas ankaŭ en la intuicio de la elekto, kiun ĝiu faris; ĝi estas voĝo de instinkto.
 
 Antaŭ ol enkarniĝi, la Spirito ekkonas la ĝefajn fazojn de sia ekzistado, tio estas, la specon de provoj, kiujn li prenas sur sin; kiam ĝi tiuj havas elstaran karakteron, la Spirito konservas pri ili ian kvazaŭan impreson en sia konscienco; kaj tiu impreso, kiu estas la voĝo de instinkto, vekiĝante ĝe la alproksimiĝo de l’ momento, fariĝas
 
@@ -6942,7 +6938,7 @@ Spiriton, aŭ petu Dion, Sinjoron de ni ĝiuj, ke Li sendu al vi unu el Siaj kur
 
 *524. Æu la avertoj de la protektantaj Spiritoj celas* *nur nian moralan konduton aŭ ankaŭ tiun, kiun ni devas* *havi en nia privata vivo? *
 
-“Æion; ili penas igi vin vivi kiel eble plej bone; sed ofte vi þtopas al vi la orelojn kontrau la bonaj konsiloj, kaj vi estas malfeliĝaj pro via kulpo mem.”
+“Æion; ili penas igi vin vivi kiel eble plej bone; sed ofte vi ŝtopas al vi la orelojn kontrau la bonaj konsiloj, kaj vi estas malfeliĝaj pro via kulpo mem.”
 
 La protektantaj Spiritoj helpas nin per siaj konsiloj, per la voĝo de la konscienco, kiun ili instigas paroli en ni; sed, ĝar ni ne ĝiam alligas al tiu voĝo la necesan gravecon, tial ili donas al ni pli rektajn konsilojn, pere de niaj samrondanoj. Æiu persono ekzamenu la multajn feliĝajn aŭ malfeliĝajn cirkonstancojn de sia vivo: li vidos, ke, ĝe multaj okazoj, li ricevis konsilojn, el kiuj li ne ĝiam profitis, kaj ke li estus evitinta multe da ĝagrenetoj, se li sekvus tiujn konsilojn.
 
@@ -6959,9 +6955,9 @@ La protektantaj Spiritoj helpas nin per siaj konsiloj, per la voĝo de la konsci
 
 “Jes, sed ili neniam agas ekster la naturaj leĝoj.”
 
-Ni erare prezentas al ni, ke la agado de la Spiritoj sin manifestas nur per eksterordinaraj fenomenoj; ni volus, ke ili venu al ni kun mirakloj, kaj ni ilin reprezentas ĝiam, kvazaŭ ili havus magian vergeton en la mano. Sed tiel ne okazas; jen kial ilia agado þajnas al ni kaþita kaj kial tio, kio fariĝas per ilia helpo, þajnas al ni tute natura. Ekzemple, ili povas okazigi renkontiĝon de du homoj, kiuj þajne renkontis unu la alian pro nura hazardo; inspiri al iu persono la ideon pasi tra difinita loko; atentigi lin al iu punkto, se tiu rigardo havigos tion, kion ili deziras, ktp.; resume, ilia interhelpo fariĝas en tia maniero, ke la homo, kredante obei nur sian ekmovon mem, ĝiam tenadas sian liberan volon.
+Ni erare prezentas al ni, ke la agado de la Spiritoj sin manifestas nur per eksterordinaraj fenomenoj; ni volus, ke ili venu al ni kun mirakloj, kaj ni ilin reprezentas ĝiam, kvazaŭ ili havus magian vergeton en la mano. Sed tiel ne okazas; jen kial ilia agado ŝajnas al ni kaŝita kaj kial tio, kio fariĝas per ilia helpo, ŝajnas al ni tute natura. Ekzemple, ili povas okazigi renkontiĝon de du homoj, kiuj ŝajne renkontis unu la alian pro nura hazardo; inspiri al iu persono la ideon pasi tra difinita loko; atentigi lin al iu punkto, se tiu rigardo havigos tion, kion ili deziras, ktp.; resume, ilia interhelpo fariĝas en tia maniero, ke la homo, kredante obei nur sian ekmovon mem, ĝiam tenadas sian liberan volon.
 
-*526. Æar la Spiritoj kapablas agi sur la materion,* *ĝu ili povas naski difinitajn efikojn por la realigo de iu* *okaza¼o? Ekzemple: iu homo devas morti; li supreniras* *þtupetaron, ĝi tiu rompiĝas kaj la homo mortas; ĝu la* *þtupetaro rompiĝis per influo de la Spirtoj, por ke estu* *plenumita la destino de tiu homo? *
+*526. Æar la Spiritoj kapablas agi sur la materion,* *ĝu ili povas naski difinitajn efikojn por la realigo de iu* *okazaĵo? Ekzemple: iu homo devas morti; li supreniras* *ŝtupetaron, ĝi tiu rompiĝas kaj la homo mortas; ĝu la* *ŝtupetaro rompiĝis per influo de la Spirtoj, por ke estu* *plenumita la destino de tiu homo? *
 
 “Estas ja vere, ke la Spiritoj agas sur la materion,
 
@@ -6969,7 +6965,7 @@ sed nur por plenumi la naturajn leĝojn, ne por ĝi tiujn nuligi per la okazigo,
 
 neatendita kaj kontraŭa al tiuj leĝoj. Rilate vian
 
-ekzemplon, la þtupetaro rompiĝis, ĝar ĝi estis vermokonsumita aŭ ne estis sufiĝe fortika, por elporti la pezon de la homo; se tiu homo estis destinita morti pro tiu kaŭzo, la Spiritoj povus inspiri al li la penson supreniri la þtupetaron, kiu, sub lia pezo, rompiĝos; tiam, la morto estos tute natura efiko, kaj nenia miraklo estas necesa por tiu celo.”
+ekzemplon, la ŝtupetaro rompiĝis, ĝar ĝi estis vermokonsumita aŭ ne estis sufiĝe fortika, por elporti la pezon de la homo; se tiu homo estis destinita morti pro tiu kaŭzo, la Spiritoj povus inspiri al li la penson supreniri la ŝtupetaron, kiu, sub lia pezo, rompiĝos; tiam, la morto estos tute natura efiko, kaj nenia miraklo estas necesa por tiu celo.”
 
 *527. Ni ekprenu alian ekzemplon, kie la natura stato* *de la materio neniel partoprenas. Iu homo devas morti* AGADO DE LA SPIRITOJ EN LA KORP A MONDO
 
@@ -6982,9 +6978,9 @@ arbon kaj ĝe tiu momento, ĝar tiel devus okazi laŭ la naturaj leĝoj, ne pro 
 
 arbon, kiun la fulmo frapos; la arbo estus nepre frapita de la fulmo, sendepende de tio, ĝu la homo estus, aŭ ne, sub ĝi.”
 
-*528. Malbone intencanta homo direktas ¼eta¼on*
+*528. Malbone intencanta homo direktas ĵetaĵon*
 
-*kontraŭ iun personon, sed la ¼eta¼o ĝi tiun ne trafas. *
+*kontraŭ iun personon, sed la ĵetaĵo ĝi tiun ne trafas. *
 
 *Æu bonfarema Spirito povus esti deturninta la objekton? *
 
@@ -6992,11 +6988,11 @@ arbon, kiun la fulmo frapos; la arbo estus nepre frapita de la fulmo, sendepende
 
 Spirito inspiros al li la penson sin deturni, aŭ povos ankaŭ konfuzi lian malamikon, tiel, ke ĝi tiu ne ĝuste celu; ĝar, de post la momento, kiam ĝi ekmoviĝis, la
 
-¼eta¼o nepre sekvos sian direkton.”
+ĵetaĵo nepre sekvos sian direkton.”
 
 *529. Kion ni pensu pri la sorĝitaj kugloj, pri kiuj* *iuj legendoj parolas kaj kiuj fatale trafas sian celon? *
 
-“Tio estas nura imaga¼o; la homo amas la mireginda¼ojn kaj sin ne kontentigas kun tiuj de la Naturo.”
+“Tio estas nura imagaĵo; la homo amas la miregindaĵojn kaj sin ne kontentigas kun tiuj de la Naturo.”
 
 *— Æu la Spiritoj, direktantaj la okazojn de la vivo,* *povas esti malhelpataj de aliaj, dezirantaj la kontraŭon? *
 
@@ -7039,20 +7035,20 @@ La sperto pruvas, ke iuj Spiritoj daŭrigas plu sian venĝon en sekvanta ekzista
 
 *532. Æu la Spiritoj havas la povon deturni la*
 
-*malbona¼ojn for de iuj personoj kaj altiri al ĝi tiuj* *prosperon? *
+*malbonaĵojn for de iuj personoj kaj altiri al ĝi tiuj* *prosperon? *
 
-“Ne tute, ĝar kelkaj malbona¼oj troviĝas en la
+“Ne tute, ĝar kelkaj malbonaĵoj troviĝas en la
 
 dekretoj de l’ Providenco; sed ili povas mildigi viajn dolorojn, donante al vi paciencon kaj rezignacion.
 
-“Sciu ankaŭ, ke ofte dependas de vi tiujn malbona¼ojn forklini aŭ, almenaŭ, malpliakrigi; Dio dotis vin per intelekto, por ke vi ĝin uzu, kaj precipe pro tio la Spiritoj venas helpe al vi, kun inspirado de favoraj
+“Sciu ankaŭ, ke ofte dependas de vi tiujn malbonaĵojn forklini aŭ, almenaŭ, malpliakrigi; Dio dotis vin per intelekto, por ke vi ĝin uzu, kaj precipe pro tio la Spiritoj venas helpe al vi, kun inspirado de favoraj
 
 pensoj; sed ili helpas nur tiujn, kiuj scias helpi sin mem; AGADO DE LA SPIRITOJ EN LA KORP A MONDO
 
 
 ĝi tiu estas la senco de jenaj vortoj: Serĝu, kaj vi trovos; frapu, kaj estos malfermite al vi. (14)
 
-“Sciu, plie, ke tio, kio þajnas al vi malbono, ne ĝiam estas malbono; ofte devas veni de ĝi bono, kiu estos pli granda ol la malbono; kaj tion vi ne komprenas, ĝar
+“Sciu, plie, ke tio, kio ŝajnas al vi malbono, ne ĝiam estas malbono; ofte devas veni de ĝi bono, kiu estos pli granda ol la malbono; kaj tion vi ne komprenas, ĝar
 
 vi pensas nur pri la nuna momento aŭ pri via persono
 
@@ -7074,7 +7070,7 @@ senpripensa peto.”
 
 sed plej ofte tiujn favorojn havigas la Spiritoj, dezirantaj treni vin en malbonon kaj trovantaj, por tiu celo, facilan rimedon en la plezuroj, kiujn la riĝeco ĝuigas.”
 
-*534. Kiam la malhelpoj þajnas fatale kontraŭi niajn* *projektojn, ĝu ilin kaŭzas la influo de iu Spirito? *
+*534. Kiam la malhelpoj ŝajnas fatale kontraŭi niajn* *projektojn, ĝu ilin kaŭzas la influo de iu Spirito? *
 
 “Kelkafoje Spiritoj, sed aliajn fojojn, ja pli ofte, via nekapablo. La pozicio kaj la karaktero tre influas. Se vi obstinas sur vojo, kiu ne estas la via, la Spiritoj havas kun tio nenion komunan: via malbona genio estas vi
 
@@ -7120,9 +7116,9 @@ permeso de Dio.”
 
 “Evidente; ne povus esti alie; Dio ne agas mem sur
 
-la materion; Li havas sindonajn perantojn sur ĝiuj þtupoj de la monda hierarkio.”
+la materion; Li havas sindonajn perantojn sur ĝiuj ŝtupoj de la monda hierarkio.”
 
-*537. La mitologio de la antikvuloj estis tute fondita* *sur la spiritismaj ideoj, kun la diferenco, ke la antikvuloj* *rigardis la Spiritojn kiel diojn; nu, ili prezentas al ni* *tiujn diojn aŭ Spiritojn kun specialaj atributoj: iuj prenis* *sur sin la regadon de la ventoj, aliaj, de la fulmo, ankoraŭ* *aliaj la direktadon de la vegeta¼aro, ktp. Æu tiu kredo* *estis senfundamenta? *
+*537. La mitologio de la antikvuloj estis tute fondita* *sur la spiritismaj ideoj, kun la diferenco, ke la antikvuloj* *rigardis la Spiritojn kiel diojn; nu, ili prezentas al ni* *tiujn diojn aŭ Spiritojn kun specialaj atributoj: iuj prenis* *sur sin la regadon de la ventoj, aliaj, de la fulmo, ankoraŭ* *aliaj la direktadon de la vegetaĵaro, ktp. Æu tiu kredo* *estis senfundamenta? *
 
 “Ne; ĝi havas fundamenton, tamen ĝi neniel atingas
 
@@ -7151,7 +7147,7 @@ la klarigon pri ĝiuj tiuj fenomenoj, kaj tiam vi ilin pli bone komprenos.”
 
 intelekta rolo: unuj ordonas, aliaj obeas; tiuj, kiuj plenumas materialajn aferojn, estas ĝiam malaltrangaj, tiel ĝe la Spiritoj, kiel ĝe la homoj.”
 
-*539. Æu dum la fariĝo de fenomenoj, ekzemple, dum* *þtormoj, agas unu sola Spirito aŭ kolekto da Spiritoj? *
+*539. Æu dum la fariĝo de fenomenoj, ekzemple, dum* *ŝtormoj, agas unu sola Spirito aŭ kolekto da Spiritoj? *
 
 “Multnombra kolekto da ili.”
 
@@ -7163,13 +7159,13 @@ intelekta rolo: unuj ordonas, aliaj obeas; tiuj, kiuj plenumas materialajn afero
 
 al vi tiujn miriadojn da bestetoj, kiuj iom post iom
 
-elkreskigas el la maro insulojn kaj arkipelagojn; ĝu vi kredas, ke en tio ne estas ia providenca celo kaj ke tiu aliiĝo de la globosupra¼o ne estas necesa al la ĝenerala harmonio? Tamen tiun laboregon faras mikroskopaj
+elkreskigas el la maro insulojn kaj arkipelagojn; ĝu vi kredas, ke en tio ne estas ia providenca celo kaj ke tiu aliiĝo de la globosupraĵo ne estas necesa al la ĝenerala harmonio? Tamen tiun laboregon faras mikroskopaj
 
 bestetoj, kiuj, samtempe kiam ili kontentigas siajn
 
 vivbezonojn, estas, senkonscie, iloj de Dio. Nu, en sama maniero la Spiritoj, eĝ la malplej progresintaj, estas utilaj al la tuto; dum ili *faras sian provon * sur la vivoscenejo, kaj antaŭ ol plene konscii siajn farojn kaj havi liberan volon, ili kunhelpas por iuj fenomenoj, kies senkonsciaj faktoroj ili estas; ili komence plenumas; poste kiam ilia intelekto estos pli elvolviĝinta, ili ordonos kaj direktos la aferojn de la materia mondo. Tiel, ĝio estas utila, ekde la primitiva atomo ĝis la ĝefanĝelo, kiu ankaŭ
 
-komenciĝis de la atomo; mirinda leĝo de harmonio, kies tuta¼on via malvasta spirito ne povas ĝirkaŭpreni.”
+komenciĝis de la atomo; mirinda leĝo de harmonio, kies tutaĵon via malvasta spirito ne povas ĝirkaŭpreni.”
 
 
 ## **La Spiritoj dum la bataloj**
@@ -7188,7 +7184,7 @@ Pro tio la antikvuloj prezentis la diojn kiel partianojn de tiu aŭ de tiu alia 
 
 “Vi ja scias, ke kelkaj Spiritoj penas nur instigi
 
-malpacon kaj detruadon; por ili, milito estas milito; ilin apenaŭ tuþas la justeco de la afero.”
+malpacon kaj detruadon; por ili, milito estas milito; ilin apenaŭ tuŝas la justeco de la afero.”
 
 *543. Æu iuj Spiritoj povas influi generalon ĝe la* *konceptado de siaj militplanoj? *
 
@@ -7213,7 +7209,7 @@ kiu igas lnduti kun kvazaŭa certeco; tiu inspiro venas al li de la Spiritoj lin
 “Kelkaj interesiĝas, aliaj iras for.”
 
 
-Dum bataloj okazas same, kiel ĝe ĝiuj okazoj de perforta morto: ĝe la unua momento, la Spirito estas surprizita, kvazaŭ senkonscia; li ne kredas sian morton; þajnas al li, ke li ankoraŭ partoprenas en la konflikto; nur iom post iom la realeco de lia situacio komencas formiĝi antaŭ li.
+Dum bataloj okazas same, kiel ĝe ĝiuj okazoj de perforta morto: ĝe la unua momento, la Spirito estas surprizita, kvazaŭ senkonscia; li ne kredas sian morton; ŝajnas al li, ke li ankoraŭ partoprenas en la konflikto; nur iom post iom la realeco de lia situacio komencas formiĝi antaŭ li.
 
 *547. Æu la Spiritoj, sin interbatalintaj dum la vivo,* *post la morto sin reciproke rekonas kiel malamikojn kaj* *ankoraŭ obstine furiozas unuj kontraŭ aliaj? *
 
@@ -7235,9 +7231,9 @@ laŭ sia karaktero, li povas ankoraŭ konservi pli aŭ malpli fortajn postesigno
 
 “Malmutaj mortoj estas efektive subitaj. Plej ofte
 
-la Spirito, kies korpo estas ¼us mortvundita, ne tuj
+la Spirito, kies korpo estas ĵus mortvundita, ne tuj
 
-konscias pri la okazinta¼o; kiam li komencas koni sian staton, tiam oni povas vidi la Spiriton, sin movantan ĝe la kadavro. Tio þajnas tiel natura, ke la vidado de la mortinta korpo kaŭzas al li nenian malagrablan efikon; ĝar la vivo estas tute transiĝinta en la Spiriton, tial nur ĝi tiu altiras la atenton; nur al li oni parolas, aŭ al li oni ordonas.”
+konscias pri la okazintaĵo; kiam li komencas koni sian staton, tiam oni povas vidi la Spiriton, sin movantan ĝe la kadavro. Tio ŝajnas tiel natura, ke la vidado de la mortinta korpo kaŭzas al li nenian malagrablan efikon; ĝar la vivo estas tute transiĝinta en la Spiriton, tial nur ĝi tiu altiras la atenton; nur al li oni parolas, aŭ al li oni ordonas.”
 
 
 ## **Kontraktoj**
@@ -7261,7 +7257,7 @@ La dependeco, en kiu la homo iafoje troviĝas, de la malsuperaj Spiritoj, venas 
 
 “Æiaj fabeloj entenas instruon kaj moralan signifon;
 
-via eraro kuþas sur tio, ke vi ilin interpretas laŭlitere.
+via eraro kuŝas sur tio, ke vi ilin interpretas laŭlitere.
 
 Tiu estas ankaŭ alegorio, kiu povas esti klarigita jene: homo, kiu elvokas Spiritojn por kunhelpo, por de ili ricevi riĝecon aŭ iun alian favoron, murmuras kontraŭ la
 
@@ -7270,7 +7266,7 @@ Providenco; li rezignas la mision, kiun li ricevis, kaj la suferojn, kiujn li de
 Tio ne rezultigas, ke lia animo estas destinita por ĝiam al pereo; sed, ĝar, anstataŭ liberiĝi de la materio, li pli kaj pli al ĝi alkroĝiĝas, tial, la plezurojn, kiujn li ĝuos sur la Tero, li ne ĝuos en la mondo de la Spiritoj; tio daŭras, ĝis li elaĝetos siajn erarojn per novaj suferoj, eble pli grandaj kaj pli penigaj. Pro sai amo al la materiaj plezuroj, li sin metas sub la arbitron de malpuraj Spiritoj; tio estas ja senparola kontrakto, kiu trenas lin en perdon, sed kiun li facile rompos per kunhelpo de bonaj Spiritoj, se li tion firme volas.”
 
 
-**Kaþita potenco. Talismanoj. Sorĝistoj. **
+**Kaŝita potenco. Talismanoj. Sorĝistoj. **
 
 *551. Æu malica homo, helpate de malbona Spirito*
 
@@ -7290,7 +7286,7 @@ verajn leĝojn de la Naturo. La okazoj rakontataj estas faktoj naturaj, neĝuste
 
 *553. Kiu povas esti la efiko de formuloj kaj rimedoj,* *per kiuj iuj personoj flatas al si disponi je la volo de la* *Spiritoj? *
 
-“Ties efiko estas ridindigi tiujn personojn, se ili agas sincere; en la kontraŭa okazo, ili estas friponoj indaj je puno. Æiaj formuloj estas ¼ongla¼oj; nenia rita parolo, nenia kabala signo aŭ talismano havas ian influon sur la Spiritojn, ĝar ĝi tiuj estas altirataj nur de la penso, kaj ne de materiaj a¼oj.”
+“Ties efiko estas ridindigi tiujn personojn, se ili agas sincere; en la kontraŭa okazo, ili estas friponoj indaj je puno. Æiaj formuloj estas ĵonglaĵoj; nenia rita parolo, nenia kabala signo aŭ talismano havas ian influon sur la Spiritojn, ĝar ĝi tiuj estas altirataj nur de la penso, kaj ne de materiaj aĵoj.”
 
 *— Æu iuj Spiritoj ne diktis mem kabalajn formulojn? *
 
@@ -7313,13 +7309,13 @@ dotitaj per iuj kapabloj, kiaj la magnetisma povo aŭ la duobla vidado; kaj, ĝa
 
 supernatura potenco. Æu viaj eminentaj scienculoj ne estas tiel ofte prenataj por sorĝistoj, en la okuloj de nekleraj homoj?”
 
-Spiritismo kaj magnetismo havigas al ni la þlosilon
+Spiritismo kaj magnetismo havigas al ni la ŝlosilon
 
 de granda nombro da fenomenoj, pri kiuj la nekleruloj teksis nekalkuleblajn fabelojn, kie la faktoj estis troigataj de la imagemo. Perfekta konado de tiuj du sciencoj, kiuj, se tiel diri, estas unu sola, montras la realecon de la aferoj kaj ties veran kaŭzon; ĝi estas do la plej bona antaŭgardilo kontraŭ la superstiĝaj ideoj, ĝar ĝi vidigas tion eblan kaj tion neeblan, tion, troviĝantan en la leĝoj de l’ Naturo, kaj tion, kio estas nura ridinda kredo.
 
 *556. Æu iuj personoj posedas ja la naturdoton*
 
-*resanigi per nura tuþado? *
+*resanigi per nura tuŝado? *
 
 “La magnetisma potenco povas atingi tiun gradon,
 
@@ -7357,7 +7353,7 @@ La spirita vivo en la spaco estas konstanta okupiteco, sed neniel peniga, kiel s
 
 *559. Æu la malsuperaj kaj neperfektaj Spiritoj ankaŭ* *ludas ian utilan rolon en la universo? *
 
-“Æiu havas sian apartan taskon. Æu la plej malaltranga masonhelpisto ne kunlaboras por konstrua¼o
+“Æiu havas sian apartan taskon. Æu la plej malaltranga masonhelpisto ne kunlaboras por konstruaĵo
 
 tiom, kiom la arkitekto mem?” (540)
 
@@ -7379,11 +7375,11 @@ Sed , kiel diras La Predikanto, por ĝio estas tempo (15); unu plenumas hodiaŭ 
 OKUPOJ KAJ MISIOJ DE LA SPIRITOJ
 
 
-*561. Æu la funkcioj, kiujn la Spiritoj plenumas en* *la strukturo de la universo, estas senþanĝaj por ĝiu el* *ili, kaj estas ekskluzivaj taskoj de iuj klasoj? *
+*561. Æu la funkcioj, kiujn la Spiritoj plenumas en* *la strukturo de la universo, estas senŝanĝaj por ĝiu el* *ili, kaj estas ekskluzivaj taskoj de iuj klasoj? *
 
-“Æiuj Spiritoj devas paþi la plurajn gradojn de la
+“Æiuj Spiritoj devas paŝi la plurajn gradojn de la
 
-hierarkio, por perfektiĝi. Dio, kiu estas justa, ne volis doni al iuj la scion sen ia peno, kontraste kun aliaj, ĝin ekhavantaj nur per þvitado.”
+hierarkio, por perfektiĝi. Dio, kiu estas justa, ne volis doni al iuj la scion sen ia peno, kontraste kun aliaj, ĝin ekhavantaj nur per ŝvitado.”
 
 Tio sama okazas al la homoj: neniu atingas la plej altan gradon da lerteco pri iu arto, ne ekhavante la necesajn konojn, ĝerpitajn el la praktikado de la plej elementaj partoj de tiu arto.
 
@@ -7417,10 +7413,10 @@ naturo. Æu vi konfidas al manlaboristo, aŭ al malklerulo, la laborojn de intel
 
 “Jes; sed tiu stato estas nedaŭra kaj dependas de
 
-la kresko de ilia intelekto. Certe, kelkaj el ili, kiel iuj homoj, vivas nur por si, sed tiu senfareco ilin peze þarĝas,
+la kresko de ilia intelekto. Certe, kelkaj el ili, kiel iuj homoj, vivas nur por si, sed tiu senfareco ilin peze ŝarĝas,
 
 
-kaj, pli aŭ malpli frue, la deziro progresi igas ilin senti la bezonon agi kaj la plezuron esti utilaj. Ni parolas pri la Spiritoj, jam konsciantaj sin mem kaj ĝuantaj sian liberan volon; ĝar, en sia komenca fazo, ili estas kiel ¼us naskitaj infanoj, agantaj pli laŭ instinkto, ol laŭ difinita volo.”
+kaj, pli aŭ malpli frue, la deziro progresi igas ilin senti la bezonon agi kaj la plezuron esti utilaj. Ni parolas pri la Spiritoj, jam konsciantaj sin mem kaj ĝuantaj sian liberan volon; ĝar, en sia komenca fazo, ili estas kiel ĵus naskitaj infanoj, agantaj pli laŭ instinkto, ol laŭ difinita volo.”
 
 *565. Æu la Spiritoj ekzamenas la belartajn verkojn* *kaj interesiĝas pri ĝi tiuj? *
 
@@ -7430,7 +7426,7 @@ kaj, pli aŭ malpli frue, la deziro progresi igas ilin senti la bezonon agi kaj 
 
 “Æiuj aferoj intermiksiĝas por ĝenerala celo. Se li
 
-estas bona, li interesiĝas pri tiuj verkoj des pli, ĝar lia intereso helpas la animojn supreniri al Dio. Cetere, vi forgesas, ke Spirito, praktikinta iun arton dum ekzistado, en kiu vi lnis, eble praktikis alian en antaŭa ekzistado, ĝar estas necese, ke li sciu ĝion, por esti perfekta; tial, laŭ lia progresonivelo, eble li havas nenian difinitan fakon; ĝuste tiu estis mia intenco, dirante, ke ĝiuj aferoj intermiksiĝas por ĝenerala celo. Notu ankaŭ, ke, tio, kion en via malmulte progresinta mondo vi opinias superbela, nenio estas krom infana¼o en pli progresintaj mondoj.
+estas bona, li interesiĝas pri tiuj verkoj des pli, ĝar lia intereso helpas la animojn supreniri al Dio. Cetere, vi forgesas, ke Spirito, praktikinta iun arton dum ekzistado, en kiu vi lnis, eble praktikis alian en antaŭa ekzistado, ĝar estas necese, ke li sciu ĝion, por esti perfekta; tial, laŭ lia progresonivelo, eble li havas nenian difinitan fakon; ĝuste tiu estis mia intenco, dirante, ke ĝiuj aferoj intermiksiĝas por ĝenerala celo. Notu ankaŭ, ke, tio, kion en via malmulte progresinta mondo vi opinias superbela, nenio estas krom infanaĵo en pli progresintaj mondoj.
 
 Kial vi volas, ke Spiritoj, loĝantaj tiujn mondojn, kie ekzistas artoj de vi nekonataj, admiru ion, kio estas nura verko de lernanto? Mi jam diris: ili ekzamenas tion, kio pruvas progreson.”
 
@@ -7457,7 +7453,7 @@ La Spiritoj zorgas pri la ĝimondaj aferoj laŭ sia pli aŭ malpli alta grado da
 
 fazoj; por iuj vagantaj Spiritoj, tio estas grava okupo.”
 
-*569. En kio konsistas la misioj, per kiuj povas esti* *þargataj la vagantaj Spiritoj? *
+*569. En kio konsistas la misioj, per kiuj povas esti* *ŝargataj la vagantaj Spiritoj? *
 
 “Ili estas tiel multaj, ke estus neeble ilin priskribi; cetere, kelkajn el tiuj misioj vi ne povas kompreni. La Spiritoj plenumas la volon de Dio, kaj vi ne povas penetri ĝiujn Liajn projektojn.”
 
@@ -7474,7 +7470,7 @@ scias, por kiu celo ili laboras.”
 
 *571. Æu nur la Superaj Spiritoj plenumas misiojn? *
 
-“La graveco de la misioj estas rilata kun la kapabloj kaj la rango de la Spirito. Portisto de depeþoj ankaŭ plenumas mision, kvankam malsame, ol generalo.”
+“La graveco de la misioj estas rilata kun la kapabloj kaj la rango de la Spirito. Portisto de depeŝoj ankaŭ plenumas mision, kvankam malsame, ol generalo.”
 
 *572. Æu misio estas ordonata al la Spirito aŭ*
 
@@ -7511,13 +7507,13 @@ kiuj senkuraĝiĝas antaŭ peniga vivo. Dio tion permesas; poste kaj per sia pro
 OKUPOJ KAJ MISIOJ DE LA SPIRITOJ
 
 
-malbona¼ojn de sia senutileco kaj petos mem kompensi la perditan tempon. Eble, ankaŭ, ili elektis pli utilan vivon, sed, komencinte sian laboradon, ili malfervoriĝas kaj lasas sin treni de la sugestioj de Spiritoj, instigantaj ilin al senfareco.”
+malbonaĵojn de sia senutileco kaj petos mem kompensi la perditan tempon. Eble, ankaŭ, ili elektis pli utilan vivon, sed, komencinte sian laboradon, ili malfervoriĝas kaj lasas sin treni de la sugestioj de Spiritoj, instigantaj ilin al senfareco.”
 
-*575. La ordinaraj okupoj þajnas al ni pli bone*
+*575. La ordinaraj okupoj ŝajnas al ni pli bone*
 
 *devoj, ol ĝustadire misioj. La misioj, laŭ la ideo ligita* *al ĝi tiu vorto, havas malpli ekskluzivan kaj, precipe,* *malpli personan karakteron. El ĝi tiu vidpunkto, kiel oni* *povas konstati, ke iu homo havas ja realan mision sur* *la Tero? *
 
-“Per liaj grandaj farita¼oj, per la progresoj, kiujn
+“Per liaj grandaj faritaĵoj, per la progresoj, kiujn
 
 li havigas al siaj similuloj.”
 
@@ -7546,17 +7542,17 @@ puno; kaj poste li ricevos la sekvojn de l’ malbono, kiun li kaŭzis.”
 
 “Æu Dio ne scias, ĝu Lia generalo venkos aŭ estos
 
-venkita? Li scias, estu certaj pri tio, kaj Liaj planoj, *kiam ili estas gravaj, * ne kuþas sur tiuj, kiuj eble lasos sian laboron nefinita. La tuta demando estas, por vi, koni la estontecon; tiun konon Dio sola posedas; al vi ĝi ne estas permesita.”
+venkita? Li scias, estu certaj pri tio, kaj Liaj planoj, *kiam ili estas gravaj, * ne kuŝas sur tiuj, kiuj eble lasos sian laboron nefinita. La tuta demando estas, por vi, koni la estontecon; tiun konon Dio sola posedas; al vi ĝi ne estas permesita.”
 
 *580. Æu Spirito, enkarniĝinta por misio, sentas tiajn* *samajn timojn, kiajn Spirito, kiu ĝin plenumas kiel* *provon? *
 
 “Ne; li havas sperton.”
 
-*581. La homoj, kiuj estas la lumigiloj de la homaro,* *kiuj ĝin spirite klarvidigas per sia genio, certe plenumas* *mision; sed, en tiu nombro kelkaj eraras kaj, flanke de* *grandaj vera¼oj, disvastigas grandajn falsa¼ojn. Kiel ni* *konsideru ilian mision? *
+*581. La homoj, kiuj estas la lumigiloj de la homaro,* *kiuj ĝin spirite klarvidigas per sia genio, certe plenumas* *mision; sed, en tiu nombro kelkaj eraras kaj, flanke de* *grandaj veraĵoj, disvastigas grandajn falsaĵojn. Kiel ni* *konsideru ilian mision? *
 
-“Kiel mision fuþitan de ili mem. Ili staras tro malalte rilate al la tasko, kiun ili entreprenis. Oni tamen konsideru la cirkonstancojn; la geniuloj devas paroli
+“Kiel mision fuŝitan de ili mem. Ili staras tro malalte rilate al la tasko, kiun ili entreprenis. Oni tamen konsideru la cirkonstancojn; la geniuloj devas paroli
 
-konforme al sia epoko, kaj iu instruo, kiu þajnas erara aŭ infaneca en multe progresinta epoko, povus esti sufiĝa tiam, kiam ĝi estis diskonigata.”
+konforme al sia epoko, kaj iu instruo, kiu ŝajnas erara aŭ infaneca en multe progresinta epoko, povus esti sufiĝa tiam, kiam ĝi estis diskonigata.”
 
 *582. Æu oni povas konsideri patrecon kiel mision? *
 
@@ -7617,26 +7613,26 @@ La malpuraj aŭ neperfektaj Spiritoj atendas, en suferoj kaj turmentoj, la momen
 
 ## **LA TRI NATURAJ REGNOJ**
 
-*1. La mineraloj kaj la vegeta¼oj. - 2 La bestoj kaj* *la homo. - 3. Metempsikozo. *
+*1. La mineraloj kaj la vegetaĵoj. - 2 La bestoj kaj* *la homo. - 3. Metempsikozo. *
 
-**La mineraloj kaj la vegeta¼oj**
+**La mineraloj kaj la vegetaĵoj**
 
-*585. Kion vi pensas pri la divido de la Naturo en* *tri regnojn aŭ pli bone, en du klasojn, nome, la organajn* *kaj la neorganajn esta¼ojn? Kelkaj faras el la homa genro* *kvaran klason. Kiu nome el tiuj klasifikoj estas preferinda? *
+*585. Kion vi pensas pri la divido de la Naturo en* *tri regnojn aŭ pli bone, en du klasojn, nome, la organajn* *kaj la neorganajn estaĵojn? Kelkaj faras el la homa genro* *kvaran klason. Kiu nome el tiuj klasifikoj estas preferinda? *
 
 “Æiaj klasifikoj estas bonaj; tio dependas de la
 
-vidpunkto. El la materia vidpunkto, ekzistas nur organaj kaj neorganaj esta¼oj; el la morala, estas evidente kvar gradoj.”
+vidpunkto. El la materia vidpunkto, ekzistas nur organaj kaj neorganaj estaĵoj; el la morala, estas evidente kvar gradoj.”
 
 Tiuj kvar gradoj havas ja distingiĝajn karakterojn,
 
-kvankam iliaj limoj þajne konfuziĝas. La inerta materio, kiu konsistigas la mineralan regnon, enhavas nur mekanikan forton; la vegeta¼oj, konsistantaj el inerta materio, estas dotitaj per vivipovo; la bestoj, konsistantaj el inerta materio, dotitaj per vivipovo, havas plie ian instinktan, limigitan intelekton, kaj konscias sian ekzistadon kaj individuecon; la homo, kun ĝio, kio estas trovata en la vegeta¼oj kaj bestoj, surperregas ĝiujn ceterajn klasojn per speciala, nedifinita intelekto, kiu havigas al li konscion pri sia estonteco, la percepton de la ekstermateriaj aferoj kaj la konon de Dio.
+kvankam iliaj limoj ŝajne konfuziĝas. La inerta materio, kiu konsistigas la mineralan regnon, enhavas nur mekanikan forton; la vegetaĵoj, konsistantaj el inerta materio, estas dotitaj per vivipovo; la bestoj, konsistantaj el inerta materio, dotitaj per vivipovo, havas plie ian instinktan, limigitan intelekton, kaj konscias sian ekzistadon kaj individuecon; la homo, kun ĝio, kio estas trovata en la vegetaĵoj kaj bestoj, surperregas ĝiujn ceterajn klasojn per speciala, nedifinita intelekto, kiu havigas al li konscion pri sia estonteco, la percepton de la ekstermateriaj aferoj kaj la konon de Dio.
 
-*586. Æu la vegeta¼oj konscias sian ekzistadon? *
+*586. Æu la vegetaĵoj konscias sian ekzistadon? *
 
 
-“Ne, la vegeta¼oj ne pensas; ili havas nur la organan vivon.”
+“Ne, la vegetaĵoj ne pensas; ili havas nur la organan vivon.”
 
-*587. Æu la vegeta¼oj spertas sensacojn? ĝu ili*
+*587. Æu la vegetaĵoj spertas sensacojn? ĝu ili*
 
 *suferas tiam, kiam ili estas stumpigataj? *
 
@@ -7644,48 +7640,48 @@ kvankam iliaj limoj þajne konfuziĝas. La inerta materio, kiu konsistigas la mi
 
 materio, sed ili havas neniajn perceptojn; ili do ne spertas dolorsenton.”
 
-*588. Æu la forto, altiranta la vegeta¼ojn unuj al* *aliaj, estas sendependa de ilia volo? *
+*588. Æu la forto, altiranta la vegetaĵojn unuj al* *aliaj, estas sendependa de ilia volo? *
 
-“Jes, ĝar ili ne pensas. Øi estas mekanika forto de la materio, aganta sur la materion kaj al kiu la vegeta¼oj ne povus kontraŭi.”
+“Jes, ĝar ili ne pensas. Ĝi estas mekanika forto de la materio, aganta sur la materion kaj al kiu la vegetaĵoj ne povus kontraŭi.”
 
-*589. Iuj vegeta¼oj, kiaj, ekzemple, sensitivo kaj* *dioneo(16) havas movojn, kiuj elmontras grandan*
+*589. Iuj vegetaĵoj, kiaj, ekzemple, sensitivo kaj* *dioneo(16) havas movojn, kiuj elmontras grandan*
 
-* sentemecon kaj, en kelkaj okazoj, kvazaŭan volon; la* *dioneo havas lobojn, kiuj kaptas muþon, eksidantan* *sur ĝi por ĝerpi ties sukon; ĝi þajne insidas kontraŭ la* *insekto, kiun ĝi poste mortigas. Æu tiuj vegeta¼oj estas* *dotitaj per pensokapablo? ĝu ili havas ian volon kaj* *formas apartan klason inter la vegeta¼a kaj la besta* *regno? ĝu ili estas transiĝa fazo de unu al la dua klaso? *
+* sentemecon kaj, en kelkaj okazoj, kvazaŭan volon; la* *dioneo havas lobojn, kiuj kaptas muŝon, eksidantan* *sur ĝi por ĝerpi ties sukon; ĝi ŝajne insidas kontraŭ la* *insekto, kiun ĝi poste mortigas. Æu tiuj vegetaĵoj estas* *dotitaj per pensokapablo? ĝu ili havas ian volon kaj* *formas apartan klason inter la vegetaĵa kaj la besta* *regno? ĝu ili estas transiĝa fazo de unu al la dua klaso? *
 
 “Æio estas transiĝo en la Naturo, ĝuste pro tio, ke
 
 ne ekzistas du egalaj aferoj, kvankam ĝiuj kune teniĝas.
 
-La vegeta¼oj ne pensas kaj do ne posedas volon. Nek la ostro, kiu malfermiĝas, nek iu ajn el la zoofitoj estas dotitaj per pensokapablo; en ili estas nur blinda, natura instinkto.”
+La vegetaĵoj ne pensas kaj do ne posedas volon. Nek la ostro, kiu malfermiĝas, nek iu ajn el la zoofitoj estas dotitaj per pensokapablo; en ili estas nur blinda, natura instinkto.”
 
 La homa organismo liveras al ni ekzemplojn pri analogaj movoj sen partopreno de la volo, kiaj estas trovataj ĝe la digestaj kaj cirkuladaj funkcioj; la piloro kuntiriĝas ĝe kontakto de iuj korpoj, kiuj tial ne povas ĝin trapasi. Okazas probable io sama al la sensitivo, kies movoj neniel kondiĝas percepton kaj des malpli volon.
 
 
-( 1 6 ) “Dionœa muscipula”, dikotila vegeta¼o, ordo de la violaloj, genro drozera, familio de la drozeracoj. - La Trad.
+( 1 6 ) “Dionœa muscipula”, dikotila vegetaĵo, ordo de la violaloj, genro drozera, familio de la drozeracoj. - La Trad.
 
 LA TRI NATURAJ REGNOJ
 
 
-*590. Æu la vegeta¼oj, kiel la bestoj, ne havas ian* *instinkton de memkonservado, kiu instigas ilin serĝi tion,* *kio povas esti al ili utilaj, kaj eviti tion, kio ilin povas* *malutili? *
+*590. Æu la vegetaĵoj, kiel la bestoj, ne havas ian* *instinkton de memkonservado, kiu instigas ilin serĝi tion,* *kio povas esti al ili utilaj, kaj eviti tion, kio ilin povas* *malutili? *
 
-“La vegeta¼oj havas, se oni tiel povas diri, kvazaŭan instinkton; tio dependas de la amplekso, kiun oni asignas al tiu vorto; sed ĝi estas pure mekanika. Kiam, ĝe la kemiaj laboroj, vi vidas du korpojn kuniĝi, tio fariĝas pro tio, ke ili konvenas unu al la dua, tio estas, ĝar estas inter ili la tiel nomata kombiniĝemo; tion vi ne nomas instinkto.”
+“La vegetaĵoj havas, se oni tiel povas diri, kvazaŭan instinkton; tio dependas de la amplekso, kiun oni asignas al tiu vorto; sed ĝi estas pure mekanika. Kiam, ĝe la kemiaj laboroj, vi vidas du korpojn kuniĝi, tio fariĝas pro tio, ke ili konvenas unu al la dua, tio estas, ĝar estas inter ili la tiel nomata kombiniĝemo; tion vi ne nomas instinkto.”
 
-*591. Æu, en la superaj mondoj, la vegeta¼oj estas,* *kiel la ceteraj individuoj, pli perfektaj? *
+*591. Æu, en la superaj mondoj, la vegetaĵoj estas,* *kiel la ceteraj individuoj, pli perfektaj? *
 
-“Æio estas pli perfekta; sed la vegeta¼oj estas ĝiam
+“Æio estas pli perfekta; sed la vegetaĵoj estas ĝiam
 
-ankoraŭ vegeta¼oj, kiel la bestoj kaj la homoj ĝiam ankoraŭ bestoj kaj homoj.”
+ankoraŭ vegetaĵoj, kiel la bestoj kaj la homoj ĝiam ankoraŭ bestoj kaj homoj.”
 
 
 ## **La bestoj kaj la homo**
 
 *592. Se ni faras komparon inter la homo kaj la*
 
-*bestoj rilate la inteligentecon, þajnas malfacile streki iun* *limon, ĝar iuj bestoj estas, en ĝi tiu rilato, evidente* *superaj al iuj homoj. Æu tiu limlinio povas esti precize* *desegnita? *
+*bestoj rilate la inteligentecon, ŝajnas malfacile streki iun* *limon, ĝar iuj bestoj estas, en ĝi tiu rilato, evidente* *superaj al iuj homoj. Æu tiu limlinio povas esti precize* *desegnita? *
 
 “Pri tiu punkto viaj filozofoj ankoraŭ ne akordas;
 
-unuj asertas, ke homo estas besto; aliaj, ke besto estas homo; ili ĝiuj malpravas; la homo estas aparta estulo; kiu iafoje tre malaltiĝas aŭ tre altiĝas. Koncerne la fiziologian organiza¼on, la homo estas tia, kiaj la bestoj, kaj malpli bone provizita, ol multaj el ĝi tiuj; la Naturo donis al la bestoj ĝion, kion la homo devas *elpensi per* *sia intelekto, * por kontentigi siajn vivbezonojn kaj sian konservadon; lia korpo eldetruiĝas, kiel tiu de la bestoj, estas vere, sed lia Spirito havas destinon, kiun nur li povas kompreni, ĝar nur la homo estas tute libera.
+unuj asertas, ke homo estas besto; aliaj, ke besto estas homo; ili ĝiuj malpravas; la homo estas aparta estulo; kiu iafoje tre malaltiĝas aŭ tre altiĝas. Koncerne la fiziologian organizaĵon, la homo estas tia, kiaj la bestoj, kaj malpli bone provizita, ol multaj el ĝi tiuj; la Naturo donis al la bestoj ĝion, kion la homo devas *elpensi per* *sia intelekto, * por kontentigi siajn vivbezonojn kaj sian konservadon; lia korpo eldetruiĝas, kiel tiu de la bestoj, estas vere, sed lia Spirito havas destinon, kiun nur li povas kompreni, ĝar nur la homo estas tute libera.
 
 Bedaŭrindaj homoj, vi, kiuj malaltiĝas ĝis sub la bruto!
 
@@ -7696,24 +7692,24 @@ Bedaŭrindaj homoj, vi, kiuj malaltiĝas ĝis sub la bruto!
 
 “Tio estas alia vidpunkto. Estas ja vere, ke instinkto superstaras ĝe la plimulto de la bestoj ; sed, ĝu vi ne vidas kelkajn, agantajn laŭ difinita volo? Tio estas intelekto, kvankam malgranda.”
 
-Krom laŭ instinkto, oni ne povus ne akcepti, ke la bestoj kondutas ankaŭ laŭ kunordigitaj agoj, elmontrantaj volon en difinita direkto kaj laŭ la cirkonstancoj. Estas do ĝe ili ia intelekto, kies agado estas pli koncentrita sur la rimedojn kontentigi la fiziologiajn bezonojn kaj prizorgi la memkonservadon. Inter ili, estas rimarkata nenia eltrova¼o, nenia plibonigo: kia ajn estas la arto, kiun ni admiras ĝe iliaj farita¼oj, tion, kion ili iam faradis, ili ankoraŭ hodiaŭ faras, nek pli bone, nek pli malbone, kaj laŭ konstantaj, senþanĝaj formoj kaj proporcioj. Birdido, izolita de siaj samspeculoj, konstruas sian neston laŭ la sama modelo de ĝi tiuj, ne ricev-inte por tio ian ajn instruon. Se kelkaj bestoj estas iamaniere dreseblaj, tamen ilia intelekta elvolviĝo, ĝiam tenata en malvastaj limoj, naskiĝas el la agado de la homo sur flekseblan naturon, ĝar ili prezentas nenian propramovan progreson; sed tiu elvolviĝo estas ja efemera kaj ekskluzive individua, ĝar, redonite al si mem, besto baldaŭ revenas en la limojn difinitajn de la Naturo.
+Krom laŭ instinkto, oni ne povus ne akcepti, ke la bestoj kondutas ankaŭ laŭ kunordigitaj agoj, elmontrantaj volon en difinita direkto kaj laŭ la cirkonstancoj. Estas do ĝe ili ia intelekto, kies agado estas pli koncentrita sur la rimedojn kontentigi la fiziologiajn bezonojn kaj prizorgi la memkonservadon. Inter ili, estas rimarkata nenia eltrovaĵo, nenia plibonigo: kia ajn estas la arto, kiun ni admiras ĝe iliaj faritaĵoj, tion, kion ili iam faradis, ili ankoraŭ hodiaŭ faras, nek pli bone, nek pli malbone, kaj laŭ konstantaj, senŝanĝaj formoj kaj proporcioj. Birdido, izolita de siaj samspeculoj, konstruas sian neston laŭ la sama modelo de ĝi tiuj, ne ricev-inte por tio ian ajn instruon. Se kelkaj bestoj estas iamaniere dreseblaj, tamen ilia intelekta elvolviĝo, ĝiam tenata en malvastaj limoj, naskiĝas el la agado de la homo sur flekseblan naturon, ĝar ili prezentas nenian propramovan progreson; sed tiu elvolviĝo estas ja efemera kaj ekskluzive individua, ĝar, redonite al si mem, besto baldaŭ revenas en la limojn difinitajn de la Naturo.
 
 *594. Æu la bestoj havas ian lingvon? *
 
-“Se vi intencas diri lingvon, konsistantan el silaboj kaj vortoj, ne; sed, rimedon por interkomunikiĝo, jes; ili diras unu al aliaj multe pli da aferoj, ol kiel al vi þajnas; tamen ilia lingvo, kiel iliaj ideoj, estas limigita al propraj bezonoj.”
+“Se vi intencas diri lingvon, konsistantan el silaboj kaj vortoj, ne; sed, rimedon por interkomunikiĝo, jes; ili diras unu al aliaj multe pli da aferoj, ol kiel al vi ŝajnas; tamen ilia lingvo, kiel iliaj ideoj, estas limigita al propraj bezonoj.”
 
-*- Kelkaj bestoj estas senvoĝaj: ĝu tiuj, laŭþajne,* *ne havas ian lingvon? *
+*- Kelkaj bestoj estas senvoĝaj: ĝu tiuj, laŭŝajne,* *ne havas ian lingvon? *
 
 “Ili interkompreniĝas per aliaj rimedoj. Æu vi, homoj, vin reciproke komunikas nur per la parolo? Kaj kion vi diras pri mutuloj? La bestoj havas interrilatan vivon LA TRI NATURAJ REGNOJ
 
 
-kaj posedas rimedojn por averti unuj la aliajn kaj por esprimi siajn sensacojn. Æu vi kredas, ke fiþoj ne interkompreniĝas? La homo ne posedas ekskluzivan privilegion de lingvo; tiu de la bestoj estas instinkta kaj limigita en la rondo de iliaj bezonoj kaj ideoj, dum tiu de la homo estas pliperfektigebla kaj taŭga por ĝiuj konceptoj de lia intelekto.”
+kaj posedas rimedojn por averti unuj la aliajn kaj por esprimi siajn sensacojn. Æu vi kredas, ke fiŝoj ne interkompreniĝas? La homo ne posedas ekskluzivan privilegion de lingvo; tiu de la bestoj estas instinkta kaj limigita en la rondo de iliaj bezonoj kaj ideoj, dum tiu de la homo estas pliperfektigebla kaj taŭga por ĝiuj konceptoj de lia intelekto.”
 
-Efektive, la fiþoj amase migrantaj, la.hirundoj, obeantaj al sia gvidanto, nepre havas iajn rimedojn por sin reciproke averti, kompreni, akordi. Verþajne tio fariĝas per pli akra vidpovo, kiu ebligas al ili distingi signojn, kiujn unuj faras al la aliaj; eble, ankaŭ, la akvo estas medio, transsendanta inter ili iujn vibrojn. Æiaokaze, estas nekontesteble, ke ili havas rimedojn por interkompreniĝo, same kiel ĝiuj senvoĝaj bestoj, komune laborantaj. Æu, laŭ tio, estas mirige, ke la Spiritoj povas komunikiĝi inter si sen helpo de parolo? (282) *595. Æu la bestoj havas la liberan volon de siaj*
+Efektive, la fiŝoj amase migrantaj, la.hirundoj, obeantaj al sia gvidanto, nepre havas iajn rimedojn por sin reciproke averti, kompreni, akordi. Verŝajne tio fariĝas per pli akra vidpovo, kiu ebligas al ili distingi signojn, kiujn unuj faras al la aliaj; eble, ankaŭ, la akvo estas medio, transsendanta inter ili iujn vibrojn. Æiaokaze, estas nekontesteble, ke ili havas rimedojn por interkompreniĝo, same kiel ĝiuj senvoĝaj bestoj, komune laborantaj. Æu, laŭ tio, estas mirige, ke la Spiritoj povas komunikiĝi inter si sen helpo de parolo? (282) *595. Æu la bestoj havas la liberan volon de siaj*
 
 *agoj? *
 
-“La bestoj ne estas nuraj maþinoj, kiel vi kredas;
+“La bestoj ne estas nuraj maŝinoj, kiel vi kredas;
 
 sed ilia libereco de agado estas limigita al iliaj bezonoj, kaj ne komparebla al tiu de la homo. Æar ili multe
 
@@ -7734,7 +7730,7 @@ instinkto de imitado; la simioj imitas la gestojn, iuj birdoj imitas la voĝon.�
 *- Æu tia principo estas animo simila al la homa? *
 
 
-“Øi estas ankaŭ animo, se vi tiel volas ĝin nomi;
+“Ĝi estas ankaŭ animo, se vi tiel volas ĝin nomi;
 
 *tio dependas de la signifo, kiun vi atribuas al tiu vorto;* sed ĝi estas malsupera al tiu de la homo. Inter la animo de la bestoj kaj tiu de la homo estas distanco tiel granda, kiel inter la homa animo kaj Dio.”
 
@@ -7754,13 +7750,13 @@ memo. La intelekta vivo restas en latenta stato.”
 
 *600. Æar la animo de besto postvivas la korpon, ĝu* *tial, post la morto, ĝi troviĝas en vagado, kiel la homa? *
 
-“Øi estas en iaspeca vagado, ĝar ĝi ne troviĝas
+“Ĝi estas en iaspeca vagado, ĝar ĝi ne troviĝas
 
 alligita al iu korpo, sed ĝi ne estas *vaganta Spirito. *
 
 Vaganta Spirito estas estulo, pensanta kaj aganta laŭ sia propra volo; tiu de la bestoj ne havas saman kapablon; la ĝefa atributo de la Spirito estas la konscio pri si mem.
 
-La Spirito de besto estas, post ties morto, klasigata de la Spiritoj, komisiitaj por tiu afero, kaj estas preskaŭ tuj utiligata; ĝi ne havas libertempon, por interrilati kun aliaj kreita¼oj.”
+La Spirito de besto estas, post ties morto, klasigata de la Spiritoj, komisiitaj por tiu afero, kaj estas preskaŭ tuj utiligata; ĝi ne havas libertempon, por interrilati kun aliaj kreitaĵoj.”
 
 *601. Æu la bestoj sekvas ian evoluoleĝon, kiel la* *homoj? *
 
@@ -7783,9 +7779,9 @@ por ili kulpelpago.”
 
 *“* Ne; la homo estas por ili ia dio, same kiel pasintatempe la Spiritoj estis dioj por la homoj.”
 
-*604. Æar la bestoj, eĝ la plej progresintaj en la* *superaj mondoj, estas ĝiam malsuperaj al la homo, el tio* *rezultas, ke Dio kreis intelektajn esta¼ojn, por eterne* *destinitajn al malsupereco; ĝu tio ne þajnas nekonforma* *al la unueco de Liaj planoj kaj al la progresado de la* *krea¼oj, rimarkata en ĝiu j Liaj verkoj? *
+*604. Æar la bestoj, eĝ la plej progresintaj en la* *superaj mondoj, estas ĝiam malsuperaj al la homo, el tio* *rezultas, ke Dio kreis intelektajn estaĵojn, por eterne* *destinitajn al malsupereco; ĝu tio ne ŝajnas nekonforma* *al la unueco de Liaj planoj kaj al la progresado de la* *kreaĵoj, rimarkata en ĝiu j Liaj verkoj? *
 
-“Æiuj aferoj sin interĝenas en la Naturo per ligiloj, kiujn vi ankoraŭ ne povas percepti; la aferoj þajne plej akre kontrastaj havas kontaktopunktojn, kiujn la homo, en sia nuna stato, neniom komprenas. Li povas ilin
+“Æiuj aferoj sin interĝenas en la Naturo per ligiloj, kiujn vi ankoraŭ ne povas percepti; la aferoj ŝajne plej akre kontrastaj havas kontaktopunktojn, kiujn la homo, en sia nuna stato, neniom komprenas. Li povas ilin
 
 duonvidi per peno de sia intelekto; sed nur tiam, kiam lia intelekto havos sian tutan kreskon kaj estos liberigita el ĝiuj antaŭjuĝoj de fiero kaj malklereco, li povos klare vidi la verkon de Dio; dume, liaj malvastaj ideoj ebligas al li vidi la aferojn nur tra mizera, mallarĝa prismo. Sciu, ke Dio ne povas kontraŭi Sin mem, kaj ke en la Naturo ĝiuj aferoj harmonias per ĝeneralaj leĝoj, kiuj neniam sin deturnas de la superega saĝeco de l' Kreinto.”
 
@@ -7800,7 +7796,7 @@ duonvidi per peno de sia intelekto; sed nur tiam, kiam lia intelekto havos sian 
 
 havas siajn instinktojn, kiuj estas rezultato de la sensaco de l' organoj. Estas ja en li duobla naturo, nome la besta kaj la spirita; koncerne la korpon, li estas samnatura kiel la bestoj kaj havas ties instinktojn; koncerne la animon, li estas samnatura kiel la Spiritoj.”
 
-*- Se estas tiel, ĝu la Spirito devas ne nur seniĝi* *je siaj propraj neperfekta¼oj, sed ankaŭ kontraŭbatali la* *influon de l' materio? *
+*- Se estas tiel, ĝu la Spirito devas ne nur seniĝi* *je siaj propraj neperfektaĵoj, sed ankaŭ kontraŭbatali la* *influon de l' materio? *
 
 “Jes, ju malpli evoluinta li estas, des pli streĝitaj la ligiloj inter Spirito kaj materio; ĝu vi ne vidas tion?
 
@@ -7810,7 +7806,7 @@ unu sola en ĝiu estulo. La animo de besto kaj tiu de
 
 homo estas malsamaj, kaj tial la animo de unu ne povas alligiĝi al korpo kreita por la dua. Sed, kvankam la homo ne havas bestan animon, kiu, pro siaj pasioj, lin defaligas ĝis la nivelo de la bestoj, tamen li havas korpon, kiu lin ofte malaltigas ĝis tiu nivelo, ĝar lia korpo estas dotita per vivoforto, kiu havas instinktojn; sed tiuj instinktoj estas neintelektaj kaj limigas sin al la konservado de la korpo.”
 
-La Spirito, enkarniĝante en homon, alportas al ĝi tiu la intelektan kaj moralan principon, kiu faras lin supera al la bestoj. La du naturoj, ekzistantaj en la homo, havigas al liaj pasioj du malsamajn fontojn: unuj devenas de la instinktoj de la besta naturo; aliaj, de la nepura¼oj de la Spirito en lin enkarniĝinta kaj pli aŭ malpli simpatianta la krudecon de la bestaj apetitoj. Sin purigante, la Spirito iom post iom forþovas de si la influon de l' materio; sub tiu influo, li al-paþas al bruto; liberigite de ĝi, li altiĝas al sia vera destino.
+La Spirito, enkarniĝante en homon, alportas al ĝi tiu la intelektan kaj moralan principon, kiu faras lin supera al la bestoj. La du naturoj, ekzistantaj en la homo, havigas al liaj pasioj du malsamajn fontojn: unuj devenas de la instinktoj de la besta naturo; aliaj, de la nepuraĵoj de la Spirito en lin enkarniĝinta kaj pli aŭ malpli simpatianta la krudecon de la bestaj apetitoj. Sin purigante, la Spirito iom post iom forŝovas de si la influon de l' materio; sub tiu influo, li al-paŝas al bruto; liberigite de ĝi, li altiĝas al sia vera destino.
 
 *606. El kio la bestoj ĝerpas la intelektan principon,* *kiu konsistigas la apartan specon de ilia animo? *
 
@@ -7829,13 +7825,13 @@ ellaboradon, kiu ĝin altigas super tiu, kiu animas la bruton.”
 
 kiun vi nomas homa periodo.”
 
-*- Þajnus do, ke la animo estis la intelektoprincipo* *de la malsuperaj individuoj de la kreita¼aro. *
+*- Ŝajnus do, ke la animo estis la intelektoprincipo* *de la malsuperaj individuoj de la kreitaĵaro. *
 
-“Æu ni ne diris, ke en la Naturo ĝiuj aferoj sin interligas kaj celas unuecon? Øuste en tiuj esta¼oj, el kiuj vi
+“Æu ni ne diris, ke en la Naturo ĝiuj aferoj sin interligas kaj celas unuecon? Ĝuste en tiuj estaĵoj, el kiuj vi
 
 ankoraŭ konas tre malmultajn, la intelektoprincipo estas formata, iom post iom individuiĝas kaj provas siajn fortojn por la vivo, kiel ni diris. Tio estas iamaniere prepara laboro, kiel tiu de ĝermado, laboro, post kiu la intelektoprincipo transformiĝas kaj fariĝas *spirito. * Tiam komenciĝas por li la homa periodo kaj, kun ĝi tiu, la konscio pri la estonteco, la distingo de bono je malbono, la
 
-respondeco por la faroj, same kiel la infanstadion sekvas knabeco, juneco kaj, fine, matureco. Cetere, en tia origino, estas nenio, kio humiligus la homon. Æu la grandaj genioj sentos sin humiligitaj pro tio, ke ili iam estis senformaj fetoj en la patrinaj ventroj? Se io devas humiligi la homon, tio estas lia malsupereco ĝe Dio, lia nekapableco sondi la profundon de Liaj projektoj kaj la saĝecon de la leĝoj, al kiuj obeas la harmonio de la universo. Rekonu la grandecon de Dio en tiu mireginda harmonio, kiu faras solidaraj ĝiujn aferojn en la Naturo. Kredi, ke Dio faris ion sen ia celo kaj kreis intelektajn esta¼ojn sen ia estonteco, estus blasfemi Lian bonecon, per kiu Li suverþas ĝiujn Siajn krea¼ojn.”
+respondeco por la faroj, same kiel la infanstadion sekvas knabeco, juneco kaj, fine, matureco. Cetere, en tia origino, estas nenio, kio humiligus la homon. Æu la grandaj genioj sentos sin humiligitaj pro tio, ke ili iam estis senformaj fetoj en la patrinaj ventroj? Se io devas humiligi la homon, tio estas lia malsupereco ĝe Dio, lia nekapableco sondi la profundon de Liaj projektoj kaj la saĝecon de la leĝoj, al kiuj obeas la harmonio de la universo. Rekonu la grandecon de Dio en tiu mireginda harmonio, kiu faras solidaraj ĝiujn aferojn en la Naturo. Kredi, ke Dio faris ion sen ia celo kaj kreis intelektajn estaĵojn sen ia estonteco, estus blasfemi Lian bonecon, per kiu Li suverŝas ĝiujn Siajn kreaĵojn.”
 
 *- Æu tiu homa periodo komenciĝas sur nia Tero? *
 
@@ -7860,24 +7856,24 @@ tempon, kiun li pasigis en la patrina ventro. Jen, kial la Spiritoj diras, ke il
 
 “Tio dependas de la distanco inter la du periodoj
 
-kaj de la progreso, kiun li faris. Dum kelkaj generacioj povas troviĝi en li ia pli aŭ malpli profunda postesigno de la primitiva stato, ĝar en la Naturo nenio fariĝas per abrupta transiĝo; ekzistas ĝiam eroj, interligantaj la ekstrema¼ojn de la ĝeno de l' esta¼oj kaj de la okazoj; sed tiuj postesignoj elviþiĝas kun la evoluado de la libera volo. La unuaj progresoj efektiviĝas malrapide, ĝar volo ilin ankoraŭ ne helpas; ili ĝiam pli rapide kreskas, laŭproporcie, kiel la Spirito pli perfekte konscias pri si mem.”
+kaj de la progreso, kiun li faris. Dum kelkaj generacioj povas troviĝi en li ia pli aŭ malpli profunda postesigno de la primitiva stato, ĝar en la Naturo nenio fariĝas per abrupta transiĝo; ekzistas ĝiam eroj, interligantaj la ekstremaĵojn de la ĝeno de l' estaĵoj kaj de la okazoj; sed tiuj postesignoj elviŝiĝas kun la evoluado de la libera volo. La unuaj progresoj efektiviĝas malrapide, ĝar volo ilin ankoraŭ ne helpas; ili ĝiam pli rapide kreskas, laŭproporcie, kiel la Spirito pli perfekte konscias pri si mem.”
 
-*610. Æu do eraris la Spiritoj, asertintaj, ke la homo* *estas aparta esta¼o en la kreita¼aro? *
+*610. Æu do eraris la Spiritoj, asertintaj, ke la homo* *estas aparta estaĵo en la kreitaĵaro? *
 
 “Ne; sed la demando ne estis ankoraŭ profunde
 
-studita kaj, krome, estas aferoj, kiuj devas atendi sian oportunan tempon. La homo estas, efektive, aparta esta¼o, ĝar, krom kapabloj, distingantaj de ĝiuj ceteraj esta¼oj, li havas ankaŭ malsaman destinon. La homaro estas la
+studita kaj, krome, estas aferoj, kiuj devas atendi sian oportunan tempon. La homo estas, efektive, aparta estaĵo, ĝar, krom kapabloj, distingantaj de ĝiuj ceteraj estaĵoj, li havas ankaŭ malsaman destinon. La homaro estas la
 
-speco de esta¼oj, kiun Dio elektis por enkarniĝo de tiuj, *kiuj Lin povas koni.” *
+speco de estaĵoj, kiun Dio elektis por enkarniĝo de tiuj, *kiuj Lin povas koni.” *
 
 
 ## **Metempsikozo**
 
-*611. Æu la fakto, ke la vivantaj esta¼oj komune*
+*611. Æu la fakto, ke la vivantaj estaĵoj komune*
 
 *originas el la intelektoprincipo, ne estas konfirmo de la* *doktrino pri metempsikozo? *
 
-“Du a¼oj povas havi saman originon kaj poste tute
+“Du aĵoj povas havi saman originon kaj poste tute
 
 ne simili unu al la dua. Kiu rekonus arbon, kun ĝiaj
 
@@ -7893,7 +7889,7 @@ Oni do ne povas diri, ke tiu homo estas la enkarniĝinta figuro de tiu alia best
 
 “Li do malprogresus, kaj la Spirito ne malantaüen
 
-paþas. Rivero ne refluas supren al sia fonto.” (118)
+paŝas. Rivero ne refluas supren al sia fonto.” (118)
 
 *613. Kiel ajn malĝusta estas la ideo ligita al la* *metempsikozo, ĝu ĝi ne estus rezultato de la intuicia sento* *pri la pluraj ekzistadoj de la homo? *
 
@@ -7903,25 +7899,25 @@ en multaj aliaj ; sed la homo falsis ĝin, kiel ankaŭ la plimulton de siaj intu
 
 La metempsikozo estus vera, se oni ĝin rigardus kiel
 
-transiĝon de la animo ekde malsupera ĝis supera stato, kie la animo ricevus progresojn, kiuj aliigus ties naturon; sed tiu doktrino estas falsa, koncerne la rektan transmigradon de besto en homon kaj inverse, ĝar tiu kontrenus la ideon pri malantaŭenirado aŭ kunmiksiĝo; nu, ĝar tia kunmiksiĝo ne povas okazi inter malsamspecaj korpaj esta¼oj, tial sekvas, ke tiuj specoj troviĝas en neidentigeblaj gradoj kaj ke tio
+transiĝon de la animo ekde malsupera ĝis supera stato, kie la animo ricevus progresojn, kiuj aliigus ties naturon; sed tiu doktrino estas falsa, koncerne la rektan transmigradon de besto en homon kaj inverse, ĝar tiu kontrenus la ideon pri malantaŭenirado aŭ kunmiksiĝo; nu, ĝar tia kunmiksiĝo ne povas okazi inter malsamspecaj korpaj estaĵoj, tial sekvas, ke tiuj specoj troviĝas en neidentigeblaj gradoj kaj ke tio
 
 
-sama devas fariĝi pri la Spiritoj ilin animantaj. Se sama Spirito povus ilin alterne animi, el tio do sekvus naturident-eco, kiu ebligus materian reproduktadon. La reenkarniĝado, instruata de la Spiritoj, sin bazas, kontraŭe, sur la supreniranta marþo de la Naturo kaj sur la progresado de la homo interne de sia speco mem, kio neniom malpliigas lian dignon.
+sama devas fariĝi pri la Spiritoj ilin animantaj. Se sama Spirito povus ilin alterne animi, el tio do sekvus naturident-eco, kiu ebligus materian reproduktadon. La reenkarniĝado, instruata de la Spiritoj, sin bazas, kontraŭe, sur la supreniranta marŝo de la Naturo kaj sur la progresado de la homo interne de sia speco mem, kio neniom malpliigas lian dignon.
 
 Kio lin malaltigas, tio estas la misuzado, kiun li faras, de la kapabloj, al li donitaj de Dio por lia altiĝo. Kiel ajn la afero estas, la malnoveco kaj la universaleco de la doktrino pri metempsikozo, kiel ankaŭ la eminentaj homoj, kiuj ĝin akceptis, pruvas, ke la principo pri reenkarniĝado havas siajn radikojn en la Naturo mem; tiuj argumentoj ĝin prefere apogas ol kontraŭas.
 
-La deirpunkto de la Spirito estas unu el tiuj demandoj, ligitaj al la origino de la ekzista¼oj kaj troviĝantaj en la sekreto de Dio. Ne estas donite al la homo koni tiujn demandojn en absoluta maniero; pri tio li povas nur fari supozojn, formuli pli-malpli probablajn sistemojn. Al la Spiritoj mem multege mankas, ke ili konu ĝion; pri tio, kion ili nescias, ili povas ankaŭ eldiri pli aŭ malpli saĝajn opiniojn.
+La deirpunkto de la Spirito estas unu el tiuj demandoj, ligitaj al la origino de la ekzistaĵoj kaj troviĝantaj en la sekreto de Dio. Ne estas donite al la homo koni tiujn demandojn en absoluta maniero; pri tio li povas nur fari supozojn, formuli pli-malpli probablajn sistemojn. Al la Spiritoj mem multege mankas, ke ili konu ĝion; pri tio, kion ili nescias, ili povas ankaŭ eldiri pli aŭ malpli saĝajn opiniojn.
 
-Ne ĝiuj pensas en sama maniero, ekzemple pri la rilatoj inter homo kaj bestoj. Laŭ la opinio de kelkaj, la Spirito atingas la homan periodon nur, post kiam li sin elpreparis kaj ricevis individuecon ĝe la pluraj gradoj de la malsuperaj esta¼oj. Aliaj opinias, ke la Spirito de la homo ĝiam apartenis al la homa raso, ne trapasinte la bestan vicon.
+Ne ĝiuj pensas en sama maniero, ekzemple pri la rilatoj inter homo kaj bestoj. Laŭ la opinio de kelkaj, la Spirito atingas la homan periodon nur, post kiam li sin elpreparis kaj ricevis individuecon ĝe la pluraj gradoj de la malsuperaj estaĵoj. Aliaj opinias, ke la Spirito de la homo ĝiam apartenis al la homa raso, ne trapasinte la bestan vicon.
 
-La unua el ĝi tiuj sistemoj havas la meriton, ke ĝi solvas la demandon pri la estonteco de la bestoj, kiuj, tiel, estus la unuaj eroj de la ĝeno el pensokapablaj esta¼oj; la dua estas pli konforma al la homa digno, kaj ni povas ĝin resumi jene.
+La unua el ĝi tiuj sistemoj havas la meriton, ke ĝi solvas la demandon pri la estonteco de la bestoj, kiuj, tiel, estus la unuaj eroj de la ĝeno el pensokapablaj estaĵoj; la dua estas pli konforma al la homa digno, kaj ni povas ĝin resumi jene.
 
-La pluraj specoj de bestoj ne devenas *intelekte * unuj de la aliaj pere de progresado; ekzemple, la spirito de ostro ne aliformiĝas sinsekve en tiun de fiþo, de birdo, de kvarpiedulo kaj de kvarmanulo; ĝiu speco estas, fizike kaj morale, *absoluta * tipo, kaj ĝiu el ĝiaj individuoj ĝerpas el la universa fonto la kvanton da intelektoprincipo, kìun li bezonas, laŭ la perfekteco de siaj organoj kaj la laboro, kiun li devas plenumi ĝe la naturaj fenomenoj; tiun elĝerpitan kvanton li, ĝe sia morto, redonas al la origina maso. La bestoj de mondoj pli progresintaj ol la nia (vidu § 188) konsistigas ankaŭ malsamajn rasojn, konformajn al la bezonoj de tiuj LA TRI NATURAJ REGNOJ
+La pluraj specoj de bestoj ne devenas *intelekte * unuj de la aliaj pere de progresado; ekzemple, la spirito de ostro ne aliformiĝas sinsekve en tiun de fiŝo, de birdo, de kvarpiedulo kaj de kvarmanulo; ĝiu speco estas, fizike kaj morale, *absoluta * tipo, kaj ĝiu el ĝiaj individuoj ĝerpas el la universa fonto la kvanton da intelektoprincipo, kìun li bezonas, laŭ la perfekteco de siaj organoj kaj la laboro, kiun li devas plenumi ĝe la naturaj fenomenoj; tiun elĝerpitan kvanton li, ĝe sia morto, redonas al la origina maso. La bestoj de mondoj pli progresintaj ol la nia (vidu § 188) konsistigas ankaŭ malsamajn rasojn, konformajn al la bezonoj de tiuj LA TRI NATURAJ REGNOJ
 
 
-mondoj kaj al la progresostadio de la homoj, al kiuj ili helpas; sed ili tute ne devenas de la teraj bestoj, el spirita vidpunkto. Same ne estas pri la homo. El fiziologia vidpunkto, li estas evidente ero de la ĝeno de l' vivantaj esta¼oj; sed el la morala, okazas rompo de kontinueco inter homo kaj besto; la homo posedas propran animon aŭ Spiriton, dian fajreron, kiu havigas al li moralan kaj intelektan kapablojn, mankantajn al la bestoj; troviĝas en li la precipa esta¼o, antaŭekzistanta kaj postvivanta la korpon, kaj ĝiam konservanta sian individuecon. Kiu estas la origino de la Spirito?
+mondoj kaj al la progresostadio de la homoj, al kiuj ili helpas; sed ili tute ne devenas de la teraj bestoj, el spirita vidpunkto. Same ne estas pri la homo. El fiziologia vidpunkto, li estas evidente ero de la ĝeno de l' vivantaj estaĵoj; sed el la morala, okazas rompo de kontinueco inter homo kaj besto; la homo posedas propran animon aŭ Spiriton, dian fajreron, kiu havigas al li moralan kaj intelektan kapablojn, mankantajn al la bestoj; troviĝas en li la precipa estaĵo, antaŭekzistanta kaj postvivanta la korpon, kaj ĝiam konservanta sian individuecon. Kiu estas la origino de la Spirito?
 
-kie estas lia deirpunkto? ĝu li ekestas el la intelektoprincipo individuiĝinta? Tio estas mistero, kiun oni vane penus penetri kaj pri kiu, kiel ni jam diris, oni povas nur imagi sistemojn. Kio estas konstanta, kaj kio rezultas samtempe el la rezonado kaj el la eksperimenta praktiko, tio estas la postvivo de la Spirito, la konservo de lia individueco post morto, lia progresokapablo, lia feliĝa aŭ malfeliĝa stato rilata al lia pozicio sur la vojo de bono, kaj ĝiuj moralaj vera¼oj, kiuj estas la konsekvenco de tiu principo. Koncerne la misterajn rilatojn inter homo kaj bestoj, tio, ni ripetas, estas sekreto de Dio, kiel multaj aliaj aferoj, kies *nuna* kono neniel influus nian progreson kaj pri kiuj estus senutile insisti.
+kie estas lia deirpunkto? ĝu li ekestas el la intelektoprincipo individuiĝinta? Tio estas mistero, kiun oni vane penus penetri kaj pri kiu, kiel ni jam diris, oni povas nur imagi sistemojn. Kio estas konstanta, kaj kio rezultas samtempe el la rezonado kaj el la eksperimenta praktiko, tio estas la postvivo de la Spirito, la konservo de lia individueco post morto, lia progresokapablo, lia feliĝa aŭ malfeliĝa stato rilata al lia pozicio sur la vojo de bono, kaj ĝiuj moralaj veraĵoj, kiuj estas la konsekvenco de tiu principo. Koncerne la misterajn rilatojn inter homo kaj bestoj, tio, ni ripetas, estas sekreto de Dio, kiel multaj aliaj aferoj, kies *nuna* kono neniel influus nian progreson kaj pri kiuj estus senutile insisti.
 
 __________
 
@@ -7930,7 +7926,7 @@ TRIA PARTO
 **Moralaj Leĝoj**
 
 
-**DIA AÝ NATURA LEØO**
+**DIA AÝ NATURA LEĜO**
 
 *1. Karakteroj de la natura leĝo. – 2. Origino kaj* *konado de la natura leĝo. – 3. Bono kaj malbono. *
 
@@ -7946,7 +7942,7 @@ sola vera por la feliĝo de la homo; ĝi indikas al la homo, kion li devas fari 
 
 *615. Æu la leĝo de Dio estas eterna? *
 
-“Øi estas eterna kaj senþanĝa, kiel Dio mem.”
+“Ĝi estas eterna kaj senŝanĝa, kiel Dio mem.”
 
 *616. Æu Dio estus iam ordoninta al la homoj ion, *
 
@@ -7954,11 +7950,11 @@ sola vera por la feliĝo de la homo; ĝi indikas al la homo, kion li devas fari 
 
 “Dio neniam eraras; nur la homoj estas devigataj
 
-þanĝi siajn leĝojn, ĝar tiuj ĝi estas neperfektaj; sed la leĝoj de Dio estas perfektaj. La harmonio, reganta
+ŝanĝi siajn leĝojn, ĝar tiuj ĝi estas neperfektaj; sed la leĝoj de Dio estas perfektaj. La harmonio, reganta
 
 la materian kaj la moralan mondojn, estas fondita sur la leĝoj, kiujn Dio starigis ekde la komenciĝo de la tempo.”
 
-DIA AÝ NATURA LEØO
+DIA AÝ NATURA LEĜO
 
 
 *617. Kiajn aferojn entenas la diaj leĝoj? Æu ili*
@@ -8000,7 +7996,7 @@ La justeco de la pluraj enkarniĝoj de la Spirito estas konsekvenco de ĝi tiu p
 
 *komprenas la leĝon de Dio pli bone ol post sia enkarniĝo? *
 
-“Øi komprenas tiun leĝon laŭ nivelo, kiun ĝi
+“Ĝi komprenas tiun leĝon laŭ nivelo, kiun ĝi
 
 atingis, kaj pri tiu leĝo ĝi konservas intuician memoron post sia kuniĝo kun la korpo; sed la malnoblaj instinktoj de la homo igas ĝin ofte forgesi tiun leĝon.”
 
@@ -8024,13 +8020,13 @@ Ilin estas Superaj Spiritoj, enkarniĝintaj speciale por progresigi la homaron.�
 
 *623. Æu tiuj, kiuj intencis instrui al la homoj la* *leĝon de Dio, iafoje ne eraris kaj ilin ofte ne devojigis* *per falsaj principoj? *
 
-“Tiuj, ne inspirataj de Dio kaj, pro ambicio, prenintaj sur sin mision, kiun ili mem ne ricevis, certe deklinis la homojn de la ĝusta vojo; tamen, ĝar ili estis geniuloj, tial inter la eraroj mem, kiujn ili diskonigis, estas iafoje trovataj grandaj vera¼oj.”
+“Tiuj, ne inspirataj de Dio kaj, pro ambicio, prenintaj sur sin mision, kiun ili mem ne ricevis, certe deklinis la homojn de la ĝusta vojo; tamen, ĝar ili estis geniuloj, tial inter la eraroj mem, kiujn ili diskonigis, estas iafoje trovataj grandaj veraĵoj.”
 
 *624. Kia estas la vera profeto? *
 
 “La vera profeto estas virtulo inspirata de Dio. Oni
 
-povas ekkoni lin per liaj paroloj kaj agoj. Dio ne uzas buþon de mensogulo por instrui veron.”
+povas ekkoni lin per liaj paroloj kaj agoj. Dio ne uzas buŝon de mensogulo por instrui veron.”
 
 
 *625. Kiu estas la plej perfekta tipo, kiun Dio donis* *al la homo, kiel ties gvidanton kaj modelon? *
@@ -8058,7 +8054,7 @@ Se kelkaj personoj, kiuj arogis al si instrui al la homo la leĝon de Dio, iafoj
 
 ke la vero estu komprenebla por ĝiuj. Estas nepre necese klarigi kaj disvolvi tiujn leĝojn, ĝar tre malmulte da homoj ilmprenas kaj malpli multaj ilin praktikas.
 
-Nia misio estas malfermi la okulojn de la homaro, por konfuzi fierulojn kaj senmaskigi hipokritulojn: tiujn, kiuj afektas virton kaj religiemon, por subkaþi honteginda¼ojn. La instruado de la Spiritoj devas esti klara kaj nedubasenca, por ke neniu povu preteksti nescion kaj ĝiu povu ĝnsideri kaj juĝi per sia propra prudento. Ni estas komisiitaj, por prepari la regnon de bono, anoncitan de Jesuo; jen, kial estas necese, ke neniu povu interpreti la leĝon de Dio laŭ la kaprico de siaj pasioj, aŭ falsi la sencon de leĝo, tute farita el amo kaj kompato.”
+Nia misio estas malfermi la okulojn de la homaro, por konfuzi fierulojn kaj senmaskigi hipokritulojn: tiujn, kiuj afektas virton kaj religiemon, por subkaŝi hontegindaĵojn. La instruado de la Spiritoj devas esti klara kaj nedubasenca, por ke neniu povu preteksti nescion kaj ĝiu povu ĝnsideri kaj juĝi per sia propra prudento. Ni estas komisiitaj, por prepari la regnon de bono, anoncitan de Jesuo; jen, kial estas necese, ke neniu povu interpreti la leĝon de Dio laŭ la kaprico de siaj pasioj, aŭ falsi la sencon de leĝo, tute farita el amo kaj kompato.”
 
 *628. Kial la vero ne ĝiam estis komprenebla por*
 
@@ -8068,11 +8064,11 @@ Nia misio estas malfermi la okulojn de la homaro, por konfuzi fierulojn kaj senm
 
 “Neniam, kiel hodiaŭ, Dio permesis alla homo ricevi
 
-tiel kompletajn komunika¼ojn. En antikva tempo, kiel vi scias, iuj individuoj posedis tion, kion ili konsideris sanktega scio, el kiu ili faris misterion kontraŭ la tiel rigardataj profanuloj. Vi devas kompreni, laŭ via scio pri la leĝoj rilataj al tiuj fenomenoj, ke tiuj individuoj ricevis nenion pli, ol disajn vera¼ojn meze en dubasenca, plej ofte emblema, tuto. Tamen, por studemulo, nenia
+tiel kompletajn komunikaĵojn. En antikva tempo, kiel vi scias, iuj individuoj posedis tion, kion ili konsideris sanktega scio, el kiu ili faris misterion kontraŭ la tiel rigardataj profanuloj. Vi devas kompreni, laŭ via scio pri la leĝoj rilataj al tiuj fenomenoj, ke tiuj individuoj ricevis nenion pli, ol disajn veraĵojn meze en dubasenca, plej ofte emblema, tuto. Tamen, por studemulo, nenia
 
 antikva filozofia sistemo, nenia tradicio aŭ religio estas flanken metinda, ĝar ĝiuj entenas ĝermojn de grandaj
 
-vera¼oj; kvankam ĝi tiuj þajnas interkontraŭaj, kvankam efektive disþutitaj inter senbazaj akcesora¼oj, tamen ili estas facile kunordigeblaj, dank’al la þlosilo, kiun Spiritismo donas al ni, por klarigo de sennombraj aferoj; se tiuj aferoj þajnas ĝis nun senmotivaj, hodiaŭ ilia realeco estas elpruvita en nerefutebla maniero. Ne flanke lasu do tiajn materialojn, el kiuj vi povas ĝerpi studindajn aferojn kaj kiuj povas forte kunhelpi por via instruado.”
+veraĵoj; kvankam ĝi tiuj ŝajnas interkontraŭaj, kvankam efektive disŝutitaj inter senbazaj akcesoraĵoj, tamen ili estas facile kunordigeblaj, dank’al la ŝlosilo, kiun Spiritismo donas al ni, por klarigo de sennombraj aferoj; se tiuj aferoj ŝajnas ĝis nun senmotivaj, hodiaŭ ilia realeco estas elpruvita en nerefutebla maniero. Ne flanke lasu do tiajn materialojn, el kiuj vi povas ĝerpi studindajn aferojn kaj kiuj povas forte kunhelpi por via instruado.”
 
 
 ## **Bono kaj malbono**
@@ -8081,7 +8077,7 @@ vera¼oj; kvankam ĝi tiuj þajnas interkontraŭaj, kvankam efektive disþutitaj
 
 “Moralo esta la regulo por bona konduto, tio estas
 
-la distingo inter bono kaj malbono. Øi sin bazas sur
+la distingo inter bono kaj malbono. Ĝi sin bazas sur
 
 observado de la leĝo de Dio. La homo bone kondutas,
 
@@ -8103,7 +8099,7 @@ malbono estas ĝio dekliniĝanta de tiu leĝo. Sekve, fari bonon estas konformi�
 
 “Jesuo diris: vidu, kion vi volus,ke oni faru, aŭ ne
 
-faru, al vi: ĝio estas entenata en ĝi tiu principo. Laŭ ĝi tiu vera¼o, vi ne eraros.”
+faru, al vi: ĝio estas entenata en ĝi tiu principo. Laŭ ĝi tiu veraĵo, vi ne eraros.”
 
 *633. La regulo pri bono kaj malbono, kiu povus*
 
@@ -8113,20 +8109,20 @@ faru, al vi: ĝio estas entenata en ĝi tiu principo. Laŭ ĝi tiu vera¼o, vi n
 
 malbone. Nu: Dio havigas al vi rimedon, por mezuri
 
-viajn bezonojn. Kiam vi superpaþas tiun mezuron, vi estos punita. Same okazas rilate ĝion ceteran. La natura leĝo fiksas la limon de la homaj bezonoj; ĝiam, kiam homo
+viajn bezonojn. Kiam vi superpaŝas tiun mezuron, vi estos punita. Same okazas rilate ĝion ceteran. La natura leĝo fiksas la limon de la homaj bezonoj; ĝiam, kiam homo
 
-transpaþas tiun limon, li estas punata per sufero. Se la homo aŭdus, pri ĝiuj aferoj, tiuj voĝon dirantan al li sufiĝe!, li evitus la plimulton de siaj suferoj, pro kiuj li kulpigas la Naturon.”
+transpaŝas tiun limon, li estas punata per sufero. Se la homo aŭdus, pri ĝiuj aferoj, tiuj voĝon dirantan al li sufiĝe!, li evitus la plimulton de siaj suferoj, pro kiuj li kulpigas la Naturon.”
 
 
 *634. Kial malbono troviĝas en la naturo de la afer-oj? Mi parolas pri la morala malbono. Æu Dio ne povus esti* *kreinta la homaron en pli bonaj kondiĝoj? *
 
 “Ni jam tion diris al vi: la Spiritoj estas kreitaj
 
-simplaj kaj sensciaj (115). Dio lasas al la homo elekti sian vojon; des pli malbone por la homo, se ĝiu tiu ekpaþas la malbonan: lia migrado estos pli longa. Se ne ekzistus montoj, la homo ne komprenus, ke oni povas supreniri
+simplaj kaj sensciaj (115). Dio lasas al la homo elekti sian vojon; des pli malbone por la homo, se ĝiu tiu ekpaŝas la malbonan: lia migrado estos pli longa. Se ne ekzistus montoj, la homo ne komprenus, ke oni povas supreniri
 
 kaj malsupreniri; kaj, se ne estus rokoj, li ne komprenus la ekziston de mamolaj korpoj. Estas nepre necese, ke la Spirito ekhavu sperton, kaj por tio li devas koni bonon kaj malbonon: jen la celo de l’ kuniĝo de Spirito kun korpo.” (119)
 
-*635. La diversaj sociaj posicioj kreas novajn bezonojn, kiuj ne estas samaj por ĝiuj homoj. Æu do la natura* *leĝo þajnus ne esti unuforma regulo? *
+*635. La diversaj sociaj posicioj kreas novajn bezonojn, kiuj ne estas samaj por ĝiuj homoj. Æu do la natura* *leĝo ŝajnus ne esti unuforma regulo? *
 
 “Tiuj diversaj pozicioj troviĝas en la Naturo kaj
 
@@ -8138,7 +8134,7 @@ La kondiĝoj de ekzistado de la homo diversas laŭ tempo kaj loko; el tio rezult
 
 *636. Æu bono kaj malbono estas absolutaj por ĝiuj* *homoj? *
 
-“La leĝo de Dio estas unusama por ĝiuj; sed malbono dependas precipe de la volo, kiun oni sentas ĝin fari. Bono estas ĝiam bono, kaj malbono estas ĝiam malbono, kia ajn estas la pozicio de la homo; la diferenco kuþas sur la grado da respondeco.”
+“La leĝo de Dio estas unusama por ĝiuj; sed malbono dependas precipe de la volo, kiun oni sentas ĝin fari. Bono estas ĝiam bono, kaj malbono estas ĝiam malbono, kia ajn estas la pozicio de la homo; la diferenco kuŝas sur la grado da respondeco.”
 
 *637. Æu sovaĝulo, cedanta al sia instinkto manĝi*
 
@@ -8151,9 +8147,9 @@ estas des pli kulpa, ju pli li scias, kion li faras.”
 
 La cirkonstancoj aljuĝas al bono kaj malbono relativan gravecon. La homo faras erarojn, kiuj, pro tio, ke ili rezultas de la pozicio, kien la socio lin lokis, ne estas malpli riproĝindaj; sed lia respondeco estas proporcia al la rimedoj, je kiuj li disponas, por kompreni bonon kaj malbonon.
 
-Tial, instruita homo, kiu faras simplan maljusta¼on, estas pli kulpa, en la okuloj de Dio, ol neklera sovaĝulo, sin donanta al siaj instinktoj.
+Tial, instruita homo, kiu faras simplan maljustaĵon, estas pli kulpa, en la okuloj de Dio, ol neklera sovaĝulo, sin donanta al siaj instinktoj.
 
-*638. Malbono þajnas kelkafoje rezultado de la forto* *de la cirkonstancoj. Tia estas, ekzemple, ĝe iuj okazoj,* *la bezono detrui, eĝ niajn similulojn. Æu oni povas diri,* *eĝ tiam, ke oni dekliniĝis de la leĝo de Dio? *
+*638. Malbono ŝajnas kelkafoje rezultado de la forto* *de la cirkonstancoj. Tia estas, ekzemple, ĝe iuj okazoj,* *la bezono detrui, eĝ niajn similulojn. Æu oni povas diri,* *eĝ tiam, ke oni dekliniĝis de la leĝo de Dio? *
 
 “Kvankam bezona, tio tamen estas ĝiam ankoraŭ
 
@@ -8167,7 +8163,7 @@ instigis aliajn fari.”
 
 *640. Æu tiu, kiu ne faras malbonon, sed kiu profitas* *el la malbono praktikita de alia, estas egale kulpa? *
 
-“Li estas tiel kulpa, kiel se li ĝin farus; profiti el malbono estas kiel partopreni en ĝi. Eble li þanĝis sian decidon ĝe la faro; sed, se li, ĝin trovinte plenumita, ĝin uzas, li do ĝin aprobas; kaj li ĝin estus praktikinta, se li povus aŭ se li kuraĝus.”
+“Li estas tiel kulpa, kiel se li ĝin farus; profiti el malbono estas kiel partopreni en ĝi. Eble li ŝanĝis sian decidon ĝe la faro; sed, se li, ĝin trovinte plenumita, ĝin uzas, li do ĝin aprobas; kaj li ĝin estus praktikinta, se li povus aŭ se li kuraĝus.”
 
 
 *641. Æu la deziro je malbono estas tiel riproĝinda* *kiel la malbono mem? *
@@ -8213,7 +8209,7 @@ Tiuj estas Spiritoj, kiuj havis forton kontraŭstari kaj kiuj, samtempe, ricevis
 *kondiĝoj; aŭ alivorte, ĝu la merito, rezultanta el la farado* *de bono, havas plurajn gradojn? *
 
 
-“La merito de bono kuþas sur la malfacileco de ties
+“La merito de bono kuŝas sur la malfacileco de ties
 
 farado; neniom da merito estas en tio, ke oni ĝin faras sen ia peno, tiam, kiam ĝi neniom kostas. Dio pli estimas malriĝulon, kiu dividas kun alia sian solan pecon da pano, ol riĝulon, kiu donas nur el sia abundo. Tiel parolis Jesuo pri la kodranto de l’ vidvino.” (17)
 
@@ -8241,7 +8237,7 @@ __________
 ( 1 7 ) Marko, ĝap. 12, par. 42-44. – *La Trad. *
 
 
-**I – LEØO DE ADORADO**
+**I – LEĜO DE ADORADO**
 
 *1. Celo de la adorado. – 2. Ekstera adorado. – 3. Kontempla vivo. – 4. La preĝo. – 5. Politeismo –*
 
@@ -8258,7 +8254,7 @@ al Li nian animon.”
 
 *650. Æu adorado rezultas de kunnaskita sento aŭ de* *instruado? *
 
-“Øi estas kunnaskita sento, kia la sento je Dio. La
+“Ĝi estas kunnaskita sento, kia la sento je Dio. La
 
 konscio pri sia propra malforteco devigas la homon kliniĝi antaŭ Tiu, kiu lin povas protekti.”
 
@@ -8270,11 +8266,11 @@ komprenas, ke ilin superstaras Plejalta Estulo.”
 
 *652. Æu oni povas konsideri adoradon kiel venintan* *el la natura leĝo? *
 
-“Øi troviĝas en la natura leĝo, ĝar ĝi rezultas el
+“Ĝi troviĝas en la natura leĝo, ĝar ĝi rezultas el
 
 sento kunnaskita kun la homo; tial, ĝi estas trovata ĝe ĝiuj popoloj, kvankam sub diversaj formoj.”
 
-LEØO DE ADORADO
+LEĜO DE ADORADO
 
 
 ## **Ekstera adorado**
@@ -8287,7 +8283,7 @@ neniam forgesu, ke Majstro vin rigardas.”
 
 *— Æu la ekstera adorado estas utila? *
 
-“Jes, se ĝi ne estas nura þajniga¼o. Estas ĝiam utile doni bonan ekzemplon; sed tiuj, kiuj tion faras nur pro afekto kaj memamo, kaj kies konduto estas tute kontraŭa al ties þajna pieco, donas pli malbonan ol bonan
+“Jes, se ĝi ne estas nura ŝajnigaĵo. Estas ĝiam utile doni bonan ekzemplon; sed tiuj, kiuj tion faras nur pro afekto kaj memamo, kaj kies konduto estas tute kontraŭa al ties ŝajna pieco, donas pli malbonan ol bonan
 
 ekzemplon, kaj faras pli da malbono, ol kiel ili pensas.”
 
@@ -8301,13 +8297,13 @@ sia koro, sincere, farante bonon kaj evitante malbonon, ol tiujn, kiuj kredas, k
 
 al Si ĝiujn, kiuj sekvas Liajn leĝojn, kia ajn estas la maniero, en kiu ili esprimas tiujn leĝojn.
 
-“Kiu nur parade elmontras piecon, tiu estas hipokritulo; tiu, kies adorado estas nur afekta¼o kaj kontraŭas ties konduton, donas malbonan ekzemplon.
+“Kiu nur parade elmontras piecon, tiu estas hipokritulo; tiu, kies adorado estas nur afektaĵo kaj kontraŭas ties konduton, donas malbonan ekzemplon.
 
-“Kiu sin malkaþe deklaras kristano, sed kiu estas
+“Kiu sin malkaŝe deklaras kristano, sed kiu estas
 
-fiera, enviema kaj ¼aluzema, kruda kaj malpardonema
+fiera, enviema kaj ĵaluzema, kruda kaj malpardonema
 
-kontraŭ aliulo, aŭ ambicia je ĝimondaj hava¼oj, mi diras al vi, tiu havas religion sur siaj lipoj, ne en la koro; Dio, ĝion vidanta, diras: tiu, kiu konas la veron, estas centoble pli kulpa pro la malbono, kiun li faras, ol
+kontraŭ aliulo, aŭ ambicia je ĝimondaj havaĵoj, mi diras al vi, tiu havas religion sur siaj lipoj, ne en la koro; Dio, ĝion vidanta, diras: tiu, kiu konas la veron, estas centoble pli kulpa pro la malbono, kiun li faras, ol
 
 malklera sovaĝulo de dezerto, kaj laŭ tio li estos traktita en la tago de juĝado. Se preterpasanta blindulo vin
 
@@ -8326,7 +8322,7 @@ ankoraŭfoje diras al vi: kantoj venas al Dio, se nur ili traspasas la pordon de
 
 estas regulo. Kiu celas nur respekti la aliulajn kredojn, tiu ne agas malbone; li kondutas pli bone, ol tiu, kiu ilin ridindigas, ĝar al ĝi tiu mankus karitato; sed, kiu
 
-praktikas religion pro intereso aŭ ambicio, tiu estas malþatinda en la okuloj de Dio kaj de la homoj. Ne povas plaĝi al Dio homoj, kiuj þajnigas humiligon antaŭ Li, nur por voki al si la aprobon de la socio.”
+praktikas religion pro intereso aŭ ambicio, tiu estas malŝatinda en la okuloj de Dio kaj de la homoj. Ne povas plaĝi al Dio homoj, kiuj ŝajnigas humiligon antaŭ Li, nur por voki al si la aprobon de la socio.”
 
 *— Æu la kune farata preĝo estas preferinda ol la* *individua? *
 
@@ -8358,7 +8354,7 @@ faras meritan en la okuloj de Dio, ĝar ties vivo estas tute persona kaj senutil
 
 ĝar, por Li, intenco estas ĝio, kaj la preĝo elkora estas preferinda al la preĝo legata, kiel ajn bela ĝi tiu estas, kiam ĝi tiun oni legas pli per la lipoj ol per la penso.
 
-Preĝo plaĝas al Dio, kiam farata kun fido, fervoro kaj sincereco; sed ne kredu, ke Dio estas tuþata de homo
+Preĝo plaĝas al Dio, kiam farata kun fido, fervoro kaj sincereco; sed ne kredu, ke Dio estas tuŝata de homo
 
 vanta, fiera kaj egoista, escepte se ties preĝo esprimas sinceran penton kaj veran humiliĝon.”
 
@@ -8376,17 +8372,17 @@ Per la preĝo la homo povas proponi al si tri aferojn: laŭdi, peti, danki.”
 
 “Plej grave ne estas multe preĝadi, sed bone preĝi.
 
-Tiuj personoj kredas, ke la tuta merito kuþas sur la
+Tiuj personoj kredas, ke la tuta merito kuŝas sur la
 
-multeco de la preĝoj, kaj tamen ili ignoras siajn proprajn riproĝinda¼ojn. Por tiuj, la preĝo esta ia okupo, ia
+multeco de la preĝoj, kaj tamen ili ignoras siajn proprajn riproĝindaĵojn. Por tiuj, la preĝo esta ia okupo, ia
 
 tempopasigilo, sed ne *memstudado*. Ne la rimedo estas senefika, sed la maniero, kiel ĝi estas aplikata.”
 
 *661. Æu ni povas profite peti de Dio pardonon pri* *niaj eraroj? *
 
-“Dio scias distingi bonon de malbono: preĝo ne kaþas
+“Dio scias distingi bonon de malbono: preĝo ne kaŝas
 
-erarojn. Kiu petas Dion pardoni liajn erarojn, tiu estos pardonita, se nur li þanĝas sian konduton. La bonaj faroj estas la plej bona el la preĝoj, ĝar faroj valoras pli ol vortoj.”
+erarojn. Kiu petas Dion pardoni liajn erarojn, tiu estos pardonita, se nur li ŝanĝas sian konduton. La bonaj faroj estas la plej bona el la preĝoj, ĝar faroj valoras pli ol vortoj.”
 
 
 *662. Æu oni povas utile preĝi por alia persono? *
@@ -8399,26 +8395,26 @@ Ni havas en ni mem, per la penso kaj volo, agopovon,
 
 kiu etendiĝas multe trans la limojn de nia korpa sfero. Preĝo por alia persono estas ago de tiu volo. Se ĝi estas varma kaj sincera, ĝi povas alvoki bonajn Spiritojn por kunhelpo, por ke ĝi tiuj inspiru bonajn pensojn al tiu, por kiu oni preĝas, kaj donu al tiu la korpan kaj animan forton, kiun li bezonas. Sed, ankoraŭ en ĝi tiu okazo, la preĝo elkora estas ĝio; tiu, kiun eldiras nur lipoj, estas parolo en dezerto.
 
-*663. ** **Æu la preĝoj, kiujn ni faras por ni mem, povas* *þanĝi la naturon de niaj provoj kaj deklini ties iradon? *
+*663. ** **Æu la preĝoj, kiujn ni faras por ni mem, povas* *ŝanĝi la naturon de niaj provoj kaj deklini ties iradon? *
 
-“Viaj provoj kuþas sur la manoj de Dio, kaj kelkaj
+“Viaj provoj kuŝas sur la manoj de Dio, kaj kelkaj
 
 devas esti elplenumitaj ĝis la fino; sed Dio ĝiam
 
-konsideras vian rezignacion. La preĝo altiras al vi bonajn Spiritojn, kiuj havigas al vi forton, por kuraĝe elteni viajn provojn, kaj tial la provoj þajnas al vi pli mildaj.
+konsideras vian rezignacion. La preĝo altiras al vi bonajn Spiritojn, kiuj havigas al vi forton, por kuraĝe elteni viajn provojn, kaj tial la provoj ŝajnas al vi pli mildaj.
 
-Kiel ni diris, preĝo neniam estas senutila, kiam bone farata, ĝar ĝi havigas forton, kaj tio estas jam granda rezultato. “Dion fidu, sed senfare ne sidu”: vi ja tion scias. Cetere, Dio ne povas þanĝi la ordon de la universo laŭ ĝies bontrovo, ĝar tio, kio estas granda malbono, el via mallarĝa vidpunkto kaj el tiu de via efemera vivo, estas ofte granda bono en tiu ĝenerala ordo; kaj, plie, kiom da malbonoj la homo mem kaŭzas al si, pro sia
+Kiel ni diris, preĝo neniam estas senutila, kiam bone farata, ĝar ĝi havigas forton, kaj tio estas jam granda rezultato. “Dion fidu, sed senfare ne sidu”: vi ja tion scias. Cetere, Dio ne povas ŝanĝi la ordon de la universo laŭ ĝies bontrovo, ĝar tio, kio estas granda malbono, el via mallarĝa vidpunkto kaj el tiu de via efemera vivo, estas ofte granda bono en tiu ĝenerala ordo; kaj, plie, kiom da malbonoj la homo mem kaŭzas al si, pro sia
 
 neantaŭzorgemo aŭ siaj eraroj! Li estas punata pro
 
-sia propra peko. Tamen la justaj petoj estas elaŭdataj pli ofte, ol kiel vi pensas; vi kredas, ke Dio ne aŭdis vin, ĝar Li ne konsentis al vi miraklon, kaj tamen Li vin helpas per rimedoj tiel naturaj, ke tiuj þajnas al vi hazarda¼o aŭ efiko de la forto de l’ cirkonstancoj; ofte, ankaŭ, Li inspiras al vi la penson necesan, por ke vi eltiriĝu mem de via embaraso.”
+sia propra peko. Tamen la justaj petoj estas elaŭdataj pli ofte, ol kiel vi pensas; vi kredas, ke Dio ne aŭdis vin, ĝar Li ne konsentis al vi miraklon, kaj tamen Li vin helpas per rimedoj tiel naturaj, ke tiuj ŝajnas al vi hazardaĵo aŭ efiko de la forto de l’ cirkonstancoj; ofte, ankaŭ, Li inspiras al vi la penson necesan, por ke vi eltiriĝu mem de via embaraso.”
 
 
 *664. Æu estas utile preĝi por la mortintoj kaj por* *la suferantaj Spiritoj? En ĝi tiu okazo, kiel niaj preĝoj* *povas mildigi al ili la dolorojn kaj malplidaŭrigi ilian* *suferon? Æu niaj preĝoj kapablas fleksi la justecon de* *Dio? *
 
-“Preĝo ne povas havi kiel efikon þanĝi la planojn
+“Preĝo ne povas havi kiel efikon ŝanĝi la planojn
 
-de Dio; sed la animo, por kiu oni preĝas, sentas sin, pro tio, malpli þarĝita, ĝar nia preĝo estas atesto de intereso kaj ĝar la malfeliĝulo sin ĝiam sentas senpezigita, kiam li trovas helpemajn animojn, kiuj kompatas liajn dolorojn. Krom tio, oni per la preĝo admonas tiun animon al pento kaj al la deziro fari la necesajn paþojn por esti feliĝa; jen, kiel oni povas malplidaŭrigi ĝiajn suferojn, se ĝi, siavice, kunhelpas per sia volonteco. Tiu deziro je pliboniĝo, stimulita de la preĝo, altiras al la suferanta animo pli bonajn Spiritojn, kiuj venas ĝin lumigi, ĝnsoli kaj en ĝi burĝonigi esperon. Jesuo preĝadis por la devojiĝintaj þafoj; per tio li montris, ke vi estus kulpaj, se vi ne same farus por tiuj, kiuj plej bezonas preĝon.”
+de Dio; sed la animo, por kiu oni preĝas, sentas sin, pro tio, malpli ŝarĝita, ĝar nia preĝo estas atesto de intereso kaj ĝar la malfeliĝulo sin ĝiam sentas senpezigita, kiam li trovas helpemajn animojn, kiuj kompatas liajn dolorojn. Krom tio, oni per la preĝo admonas tiun animon al pento kaj al la deziro fari la necesajn paŝojn por esti feliĝa; jen, kiel oni povas malplidaŭrigi ĝiajn suferojn, se ĝi, siavice, kunhelpas per sia volonteco. Tiu deziro je pliboniĝo, stimulita de la preĝo, altiras al la suferanta animo pli bonajn Spiritojn, kiuj venas ĝin lumigi, ĝnsoli kaj en ĝi burĝonigi esperon. Jesuo preĝadis por la devojiĝintaj ŝafoj; per tio li montris, ke vi estus kulpaj, se vi ne same farus por tiuj, kiuj plej bezonas preĝon.”
 
 *665. Kion pensi pri la opinio, malakceptanta preĝon* *por mortintoj, pro tio, ke ĝi ne estas ordonita de la* *Evangelio? *
 
@@ -8435,7 +8431,7 @@ persono, kiu donis al li tiun ateston de koralligiteco aŭ de kompato; sekve, ek
 
 “Oni povas preĝi al la bonaj Spiritoj, kiel al perantoj de Dio kaj plenumantoj de Lia volo; sed la povo de la Spiritoj rilatas kun ilia rango kaj ĝiam dependas de
 
-l’ Sinjoro de ĝiuj ekzista¼oj; sen Lia permeso nenio fariĝas; tial, la preĝoj, direktataj al tiuj Spiritoj, efikas nur tiam, kiam bonvole akceptitaj de Dio.”
+l’ Sinjoro de ĝiuj ekzistaĵoj; sen Lia permeso nenio fariĝas; tial, la preĝoj, direktataj al tiuj Spiritoj, efikas nur tiam, kiam bonvole akceptitaj de Dio.”
 
 
 ## **Politeismo**
@@ -8444,7 +8440,7 @@ l’ Sinjoro de ĝiuj ekzista¼oj; sen Lia permeso nenio fariĝas; tial, la pre�
 
 “La penso pri unu sola Dio, ĝe la homo, povus rezulti nur el la elvolviĝo de ties ideoj. Nekapabla, en sia
 
-neklereco, koncepti nematerian estulon, sen ia difinita formo, agantan sur la materion, la homo aljuĝis al tiu estulo atributojn de la korpa naturo, tio estas, formon kaj figuron; kaj de tiam, el ĝio, kio, en liaj okuloj, superis la amplekson de la ordinara intelekto, li faris dion. Æio, kion li ne komprenis, ne povus ne esti farita¼o de ia supernatura potenco; kaj de tiu supozo ĝis la kredo je tiom da potencoj, kiom da efikoj observataj, estis distanco de unu paþo. Sed, en ĝiuj tempoj, klarvidaj homoj komprenis le neeblecon de tia multego da potencoj en la regado de l’ mondo, sen ia supera direktanto, kaj tial ili leviĝis super la vulgarularon ĝis la penso pri unu sola Dio.”
+neklereco, koncepti nematerian estulon, sen ia difinita formo, agantan sur la materion, la homo aljuĝis al tiu estulo atributojn de la korpa naturo, tio estas, formon kaj figuron; kaj de tiam, el ĝio, kio, en liaj okuloj, superis la amplekson de la ordinara intelekto, li faris dion. Æio, kion li ne komprenis, ne povus ne esti faritaĵo de ia supernatura potenco; kaj de tiu supozo ĝis la kredo je tiom da potencoj, kiom da efikoj observataj, estis distanco de unu paŝo. Sed, en ĝiuj tempoj, klarvidaj homoj komprenis le neeblecon de tia multego da potencoj en la regado de l’ mondo, sen ia supera direktanto, kaj tial ili leviĝis super la vulgarularon ĝis la penso pri unu sola Dio.”
 
 
 (∗ ) Respondo donita de la Spirito de M. Monot, protestanta pastro en Parizo, mortinta en . La antaŭan respondon, n. 664, donis la Spirito de Skta Ludoviko.
@@ -8454,11 +8450,11 @@ neklereco, koncepti nematerian estulon, sen ia difinita formo, agantan sur la ma
 
 “Sendube, ĝar, se la homo nomadis *dio* ĝion
 
-superhoman, la Spiritoj estis do, en iliaj okuloj, dioj, kaj tial, kiam iu homo distingiĝis inter ĝiuj ceteraj pro siaj faroj, pro sia genio aŭ por ia kaþita povo, nekomprenebla por la vulgarularo, oni faradis lin dio kaj lin kultadis post lia morto.” (603)
+superhoman, la Spiritoj estis do, en iliaj okuloj, dioj, kaj tial, kiam iu homo distingiĝis inter ĝiuj ceteraj pro siaj faroj, pro sia genio aŭ por ia kaŝita povo, nekomprenebla por la vulgarularo, oni faradis lin dio kaj lin kultadis post lia morto.” (603)
 
-La vorto *dio* havis, inter la antikvuloj, tre ampleksan signifon; ĝi ne estis, kiel nun, personigo de l’ Sinjoro de la Naturo, sed ĝenerala kvalifiko, donata al ĝiu estulo, staranta ekster la kondiĝoj de la homaro; nu, ĝar la spiritismaj manifestiĝoj konigis al la antikvaj homoj la ekzistadon de senkorpaj estuloj, agantaj kiel potenco de l’ Naturo, tial la homoj nomis tiujn estulojn *dioj*, kiel ni tiujn nomas *Spiritoj*; tio estas nura demando pri vortoj, kun tiu diferenco, ke, en sia neklereco, intence tenata de la interesatoj en ĝi, ili starigis al la “dioj” multprofitajn templojn kaj altarojn; el nia vidpunkto, tiuj estuloj estas nuraj kreitoj kiel ni, pli aŭ malpli perfektaj, jam seniĝintaj je sia tera envolva¼o. Se ni zorge studos la plurajn atributojn de la paganaj dioj, ni facile rekonos en ili ĝiujn atributojn de niaj Spiritoj sur ĝiuj þtupoj de la spirita hierarkio, ilian fizikan staton en la superaj mondoj, ĝiujn proprecojn de la perispirito kaj la rolon, kiun ili ludas en la surteraj aferoj.
+La vorto *dio* havis, inter la antikvuloj, tre ampleksan signifon; ĝi ne estis, kiel nun, personigo de l’ Sinjoro de la Naturo, sed ĝenerala kvalifiko, donata al ĝiu estulo, staranta ekster la kondiĝoj de la homaro; nu, ĝar la spiritismaj manifestiĝoj konigis al la antikvaj homoj la ekzistadon de senkorpaj estuloj, agantaj kiel potenco de l’ Naturo, tial la homoj nomis tiujn estulojn *dioj*, kiel ni tiujn nomas *Spiritoj*; tio estas nura demando pri vortoj, kun tiu diferenco, ke, en sia neklereco, intence tenata de la interesatoj en ĝi, ili starigis al la “dioj” multprofitajn templojn kaj altarojn; el nia vidpunkto, tiuj estuloj estas nuraj kreitoj kiel ni, pli aŭ malpli perfektaj, jam seniĝintaj je sia tera envolvaĵo. Se ni zorge studos la plurajn atributojn de la paganaj dioj, ni facile rekonos en ili ĝiujn atributojn de niaj Spiritoj sur ĝiuj ŝtupoj de la spirita hierarkio, ilian fizikan staton en la superaj mondoj, ĝiujn proprecojn de la perispirito kaj la rolon, kiun ili ludas en la surteraj aferoj.
 
-Veninte, por lumigi la mondon per sia dia lumo, la Kristanismo ne povis tamen detrui ion, kio troviĝas en la Naturo, sed igis ree tributi adoradon al la Estulo, al kiu adorado estas ja þuldata. Rilate la Spiritojn, la memoro pri ili daŭradis sub diversaj nomoj, laŭ la popoloj; iliaj manifestiĝoj, kiuj neniam ĝesis, estis interpretataj en diversaj manieroj kaj ofte ekspluatataj sub mistero; dum la religio vidis en iliaj manifestiĝoj miraklajn fenomenojn, la nekredemuloj vidis nur ¼ongla¼ojn. Hodiaŭ, dank’ al pli serioza, klare farata studado, Spiritismo, seniĝinte je superstiĝaj ideoj, ĝin nebuligintaj dum jarcentoj, malkaþas al ni unu el la plej grandaj kaj plej majestaj principoj de la naturo.
+Veninte, por lumigi la mondon per sia dia lumo, la Kristanismo ne povis tamen detrui ion, kio troviĝas en la Naturo, sed igis ree tributi adoradon al la Estulo, al kiu adorado estas ja ŝuldata. Rilate la Spiritojn, la memoro pri ili daŭradis sub diversaj nomoj, laŭ la popoloj; iliaj manifestiĝoj, kiuj neniam ĝesis, estis interpretataj en diversaj manieroj kaj ofte ekspluatataj sub mistero; dum la religio vidis en iliaj manifestiĝoj miraklajn fenomenojn, la nekredemuloj vidis nur ĵonglaĵojn. Hodiaŭ, dank’ al pli serioza, klare farata studado, Spiritismo, seniĝinte je superstiĝaj ideoj, ĝin nebuligintaj dum jarcentoj, malkaŝas al ni unu el la plej grandaj kaj plej majestaj principoj de la naturo.
 
 
 ## **Oferoj**
@@ -8469,7 +8465,7 @@ Veninte, por lumigi la mondon per sia dia lumo, la Kristanismo ne povis tamen de
 
 “Unue, pro tio, ke li ne komprenis Dion kiel fonton
 
-de boneco; ĝe la primitivaj popoloj la materio superregadis la Spiriton; ili sin tute fordonadis al la instinktoj de la bruto kaj estis ordinare kruelaj, ĝar en ili la morala sento ankoraŭ ne elvolviĝis. Due, pro tio, ke la primitiva homo devis nature kredi, ke animita kreita¼o multe pli valoras, en la okuloj de Dio, ol materia korpo. Jen tio, kio igis lin oferbuĝi unue bestojn kaj poste homojn, ĝar, laŭ lia falsa kredo, la premio el la ofero estus proporcia al la graveco de l’ ofera¼o. En la materiala vivo, tia, kiel vi plejparte ĝin praktikas, se vi faras donacon al iu persono, vi ĝiam elektas ion des pli valoran, ju pli altaj la amikeco kaj la estimo, kiujn vi volas atesti. Ion saman eble sentis tiuj nekleraj homoj rilate al Dio.”
+de boneco; ĝe la primitivaj popoloj la materio superregadis la Spiriton; ili sin tute fordonadis al la instinktoj de la bruto kaj estis ordinare kruelaj, ĝar en ili la morala sento ankoraŭ ne elvolviĝis. Due, pro tio, ke la primitiva homo devis nature kredi, ke animita kreitaĵo multe pli valoras, en la okuloj de Dio, ol materia korpo. Jen tio, kio igis lin oferbuĝi unue bestojn kaj poste homojn, ĝar, laŭ lia falsa kredo, la premio el la ofero estus proporcia al la graveco de l’ oferaĵo. En la materiala vivo, tia, kiel vi plejparte ĝin praktikas, se vi faras donacon al iu persono, vi ĝiam elektas ion des pli valoran, ju pli altaj la amikeco kaj la estimo, kiujn vi volas atesti. Ion saman eble sentis tiuj nekleraj homoj rilate al Dio.”
 
 — *Æu la oferoj de bestoj okazis do pli frue ol la* *homaj? *
 
@@ -8479,7 +8475,7 @@ de boneco; ĝe la primitivaj popoloj la materio superregadis la Spiriton; ili si
 
 “Ne, sed el falsa ideo, ke ili plaĝus al Dio. Vidu la historion pri Abraham (18). Kun la kreskado de l’ tempo, la homoj trouzadis tian konduton, mortigante siajn
 
-militkaptitojn kaj eĝ apartajn malamikojn. Cetere, Dio neniam postulis oferojn, ĝu de bestoj au de homoj; Li ne povas ricevi honoron el la senutila detruo de Lia propra krea¼o.”
+militkaptitojn kaj eĝ apartajn malamikojn. Cetere, Dio neniam postulis oferojn, ĝu de bestoj au de homoj; Li ne povas ricevi honoron el la senutila detruo de Lia propra kreaĵo.”
 
 *670. Æu la homaj oferoj, farataj kun pia intenco,* *povas iamaniere plaĝi al Dio? *
 
@@ -8497,32 +8493,32 @@ ofermortigante unu el siaj similuloj; tiam Dio konsideris nur la penson, ne la f
 
 *671. Kion ni pensu pri la militoj nomataj sanktaj? *
 
-*Æu la sento, kiu igas la fanatikajn popolojn, kun la intenco* *plaĝi al Dio, kiel eble eksterni alikredanojn, laŭþajne* *havis tian saman originon, kian la sento, ilin iam instiginta* *oferi siajn similulojn? *
+*Æu la sento, kiu igas la fanatikajn popolojn, kun la intenco* *plaĝi al Dio, kiel eble eksterni alikredanojn, laŭŝajne* *havis tian saman originon, kian la sento, ilin iam instiginta* *oferi siajn similulojn? *
 
 “Ili estas instigataj de malbonaj Spiritoj, kaj, farante militon kontraŭ siaj fratoj, ili kontraŭas la volon de Dio, kiu ordonis, ke oni amu sian similulon kiel sin mem.
 
 Se ĝiuj religioj, aŭ plibone, se ĝiuj popoloj adoras la saman Dion, kiel ajn ĝi tiu estas nomata, kial oni faru eksterman militon kontraŭ alireligianoj aŭ kontraŭ tiuj, kiuj ankoraŭ ne atingis la evoluostadion de la kleraj popoloj? Estas pardonindaj la popoloj, ne kredantaj la parolon de tiu, kiun la Spirito de Dio animis, de tiu sendita de Dio mem, precipe pro tio, ke ili ne vidis nek ĝeestis lian farojn; kiel do vi volas, ke ili kredu ian parolon de paco, se vi iras ĝin prediki al ili kun armilo en la mano? Estas devo klarvidigi tiujn popolojn kaj
 
-klopodi, por ke ili konu la doktrinon de la Disendito per persvado kaj mildeco, ne perforte kaj verþante ies sangon.
+klopodi, por ke ili konu la doktrinon de la Disendito per persvado kaj mildeco, ne perforte kaj verŝante ies sangon.
 
 Vi plejparte ne kredas niajn komunikojn kun iuj
 
 mortemuloj; kial vi volas, ke fremduloj kredu vin, fidante vian parolon, kiam viaj agoj malkonfirmas la doktrinon, kiun vi predikas?”
 
-*672. Æu la oferdono de terprodukta¼oj al Dio havis,* *en Liaj okuloj, pli da merito ol la ofero de bestoj? *
+*672. Æu la oferdono de terproduktaĵoj al Dio havis,* *en Liaj okuloj, pli da merito ol la ofero de bestoj? *
 
 “Mi jam respondis al vi dirante, ke Dio juĝis la
 
 intencon, kaj ke la fakto ne multe gravis al Li. Evidente,
 
 
-plaĝis al Li la oferdono de terprodukta¼oj pli, ol la ofero de sango de viktimoj. Kiel ni jam diris al vi kaj ĝiam ripetas, preĝo dirata el la fundo de l’ koro centoble pli
+plaĝis al Li la oferdono de terproduktaĵoj pli, ol la ofero de sango de viktimoj. Kiel ni jam diris al vi kaj ĝiam ripetas, preĝo dirata el la fundo de l’ koro centoble pli
 
 plaĝas al Dio, ol ĝiaj ajn oferdonoj. Mi ripetas ankoraŭ ke intenco estas ĝio, fakto nenio estas.”
 
 *673. Æu oni ne povus fari tiujn oferdonojn pli*
 
-*agrablaj al Dio, se ili estus destinataj al la malplisuferigo* *de personoj, al kiuj mankas la porviva¼oj? Æu, tiam, la* *ofero de bestoj, farata por utila celo, ne estus merita ago,* *kontraste kun tio, ke ĝi estis superrajta kutimo, kiam ĝi* *taŭgis por nenio aŭ utilis nur al personoj, al kiuj nenio* *mankis? Æu ne estus ja pie, se ni donus al malriĝuloj la* *unuajn el la hava¼oj, kiujn Dio konsentas al ni sur la Tero? *
+*agrablaj al Dio, se ili estus destinataj al la malplisuferigo* *de personoj, al kiuj mankas la porvivaĵoj? Æu, tiam, la* *ofero de bestoj, farata por utila celo, ne estus merita ago,* *kontraste kun tio, ke ĝi estis superrajta kutimo, kiam ĝi* *taŭgis por nenio aŭ utilis nur al personoj, al kiuj nenio* *mankis? Æu ne estus ja pie, se ni donus al malriĝuloj la* *unuajn el la havaĵoj, kiujn Dio konsentas al ni sur la Tero? *
 
 “Dio ĝiam benas tiujn, kiuj faras bonon; mildigi la
 
@@ -8530,13 +8526,13 @@ suferojn de la malriĝuloj kaj afliktitoj estas la plej bona rimedo Lin honori. 
 
 malaprobas la ceremoniojn, kiuj vi faras por preĝi al Li, sed multe da mono povus esti aplikata pli utile, ol kiel ĝi estas. Dio amas simplecon ĝe ĝiuj aferoj. Homo,
 
-þatanta ekstera¼on pli ol esencon, estas malproksimevida Spirito; juĝu mem, ĝu Dio devas konsideri pli grava la formon, ol la fundon.”
+ŝatanta eksteraĵon pli ol esencon, estas malproksimevida Spirito; juĝu mem, ĝu Dio devas konsideri pli grava la formon, ol la fundon.”
 
 *____________*
 
 ÆAPITRO III
 
-**II – LEØO DE LABORO**
+**II – LEĜO DE LABORO**
 
 *1. Neceso de laboro. – 2. Limo de laboro. Ripozo. *
 
@@ -8557,15 +8553,15 @@ okupo estas laboro.”
 
 *676. Kial laboro estas altrudata al la homo? *
 
-“Øi estas sekvo de lia korpa naturo. Øi estas puno
+“Ĝi estas sekvo de lia korpa naturo. Ĝi estas puno
 
 kaj samtempe rimedo por la pliperfektigo de la intelekto.
 
-Sen laboro la homo restus en la infaneco de la intelekto; tial, li þuldas sian nutradon, sekurecon kaj bonfarton nur al sia laboro kaj aktiveco. Al tiu, kies korpo estas
+Sen laboro la homo restus en la infaneco de la intelekto; tial, li ŝuldas sian nutradon, sekurecon kaj bonfarton nur al sia laboro kaj aktiveco. Al tiu, kies korpo estas
 
 malfortika, Dio donis, kiel kompenson, intelekton, kies uzado estas ankaŭ laboro.”
 
-*677. Kial la Naturo prizorgas mem ĝiujn necesa¼ojn* *de la bestoj? *
+*677. Kial la Naturo prizorgas mem ĝiujn necesaĵojn* *de la bestoj? *
 
 “En la Naturo ĝio laboras; la bestoj laboras kiel vi, sed ilia laboro, kiel ilia intelekto, estas limigita al la prizorgo de memkonservado; jen, kial laboro alportas
 
@@ -8580,17 +8576,17 @@ duoblan celon: konservadon de la korpo kaj elvolviĝon de la pensado, ankaŭ nec
 
 *679. Æu homo, posedanta sufiĝajn porvivajn hav-*
 
-*a¼ojn, estas sendevigita observi la leĝon de laboro? *
+*aĵojn, estas sendevigita observi la leĝon de laboro? *
 
 “Eble sendevigita fari materialan laboron; sed ne
 
-liberigita de la devo esti utila en la limoj de siaj rimedoj kaj pliperfektigi sian aŭ aliulan intelekton: ankaŭ tio estas laboro. Se homo, al kiu Dio donis hava¼ojn sufiĝajn por ties ekzistado, ne estas devigita sin nutri en la þvito de sia vizaĝo, lia devo esti utila al siaj similuloj estas des pli granda, ĝar la parto, kiun li anticipe ricevis, havigas al li pli da libertempo por fari bonon.”
+liberigita de la devo esti utila en la limoj de siaj rimedoj kaj pliperfektigi sian aŭ aliulan intelekton: ankaŭ tio estas laboro. Se homo, al kiu Dio donis havaĵojn sufiĝajn por ties ekzistado, ne estas devigita sin nutri en la ŝvito de sia vizaĝo, lia devo esti utila al siaj similuloj estas des pli granda, ĝar la parto, kiun li anticipe ricevis, havigas al li pli da libertempo por fari bonon.”
 
 *680. Æu ne ekzistas homoj tute nekapablaj labori,* *kaj kies ekzistado estas neutila? *
 
 “Dio estas justa: Li kondamnas nur tiun, kies ekzistado estas memvole neutila, ĝar tiu vivas el la laborado de aliaj. Dio volas, ke ĝiu estu utila laŭ siaj kapabloj.” (643) *681. Æu la leĝo de la Naturo trudas al filoj la devon* *labori por siaj gepatroj? *
 
-“Certe, kiel gepatroj devas labori por siaj filoj; tial Dio faris la filan amon kaj la patran amon natura sento, LEØO DE LABORO
+“Certe, kiel gepatroj devas labori por siaj filoj; tial Dio faris la filan amon kaj la patran amon natura sento, LEĜO DE LABORO
 
 
 por ke, per tiu reciproka korinklino, la anoj de sama familio estu instigitaj al reciproka helpo; tio estas tre malofte konstata en via nuna socio.” (205)
@@ -8600,7 +8596,7 @@ por ke, per tiu reciproka korinklino, la anoj de sama familio estu instigitaj al
 
 *682. Æar ripozo post laboro estas necesa, ĝu ĝi ne* *estas ankaŭ leĝo de la Naturo? *
 
-“Sendube; ripozo utilas al la refreþigo de la fortoj
+“Sendube; ripozo utilas al la refreŝigo de la fortoj
 
 de l’ korpo, kaj estas ankaŭ necesa, por lasi iom pli da libereco al la intelekto, kiu, tiel, altiĝas super la materion.”
 
@@ -8643,9 +8639,9 @@ ekonomia scienco nenio estas krom teorio: ĝi estas edukado, ne la intelekta, se
 
 *edukiteco estas la*
 
-*tuta¼o de akiritaj kutimoj*. Se ni pensas pri la multego da individuoj, ĝiutage puþataj en la torenton de loĝantaro, sen iaj principoj, sen ia brido, donitaj al siaj propraj instinktoj, ĝu ni miru la ruinigajn sekvojn de tiaj cirkonstancoj? Kiam tiu arto estos konata, komprenata kaj praktikata, tiam la homo enkondukos en la socion kutimojn je *ordo * kaj *antaŭ-*
+*tutaĵo de akiritaj kutimoj*. Se ni pensas pri la multego da individuoj, ĝiutage puŝataj en la torenton de loĝantaro, sen iaj principoj, sen ia brido, donitaj al siaj propraj instinktoj, ĝu ni miru la ruinigajn sekvojn de tiaj cirkonstancoj? Kiam tiu arto estos konata, komprenata kaj praktikata, tiam la homo enkondukos en la socion kutimojn je *ordo * kaj *antaŭ-*
 
-*zorgo * por si mem kaj por siaj samrondanoj, je *respekto por* *la þatindaj aferoj*; kutimojn, kiuj ebligos al li travivi malpli pene la sufertagojn, kiujn li ne povos eviti. Senordeco kaj neantaŭzorgo estas du kanceroj, kiujn nur
+*zorgo * por si mem kaj por siaj samrondanoj, je *respekto por* *la ŝatindaj aferoj*; kutimojn, kiuj ebligos al li travivi malpli pene la sufertagojn, kiujn li ne povos eviti. Senordeco kaj neantaŭzorgo estas du kanceroj, kiujn nur
 
 *bone komprenata*
 
@@ -8655,7 +8651,7 @@ edukado povas elsarki; en *tia * edukado troviĝas la deirpunkto, la reala fakto
 
 ÆAPITRO IV
 
-**III – LEØO DE REPRODUKTADO**
+**III – LEĜO DE REPRODUKTADO**
 
 *1. Loĝantaro de la terglobo. – 2. Sinsekvado kaj*
 
@@ -8663,7 +8659,7 @@ edukado povas elsarki; en *tia * edukado troviĝas la deirpunkto, la reala fakto
 
 **Loĝantaro de la terglobo**
 
-*686. Æu la reproduktado de la vivantaj esta¼oj estas* *leĝo de la Naturo? *
+*686. Æu la reproduktado de la vivantaj estaĵoj estas* *leĝo de la Naturo? *
 
 “Tio estas evidenta; sen reproduktado la korpa
 
@@ -8686,7 +8682,7 @@ ekvilibron; Li nenion faras senutilan; la homo, vidante nur unu angulon de la bi
 kiel aliaj iam prenos vian lokon.”
 
 
-*689. Æu la nunaj homoj estas novaj kreita¼oj aŭ*
+*689. Æu la nunaj homoj estas novaj kreitaĵoj aŭ*
 
 *perfektiĝintaj idoj de la primitivaj estuloj? *
 
@@ -8696,7 +8692,7 @@ la perfekteco. La nuna homa raso, kiu, pro sia kreskado, pli kaj pli invadas la 
 
 estingiĝantajn rasojn, havos, siavice, sian periodon de malpliiĝo kaj malapero. Aliaj pliperfektiĝintaj rasoj ĝin anstataŭos, devenintaj de la nunaj, same kiel la hodiaŭaj civilizitaj homoj venis de la brutaj, sovaĝaj estuloj de la primitivaj tempoj.”
 
-*690. Æu, el la pure fiziologia vidpunkto, la korpoj* *de la nuna raso estas ia speciala krea¼o aŭ originas el la* *primitivaj korpoj pere de reproduktado? *
+*690. Æu, el la pure fiziologia vidpunkto, la korpoj* *de la nuna raso estas ia speciala kreaĵo aŭ originas el la* *primitivaj korpoj pere de reproduktado? *
 
 “La origino de la rasoj perdiĝas en la nokto de l’
 
@@ -8708,7 +8704,7 @@ tempoj; sed, ĝar ili ĝiuj apartenas al la granda homa familio, kia ajn estas �
 
 intelekta forto; hodiaŭ okazas kontraŭe: la homo agas pli per intelekto ol per la korpa forto, kaj tamen li sukcesas fari centoble, ĝar li eksciis profiti el la potencoj de l’ Naturo: tion ne faras la bestoj.”
 
-*692. Æu la perfektiĝo de la bestaj kaj vegeta¼aj*
+*692. Æu la perfektiĝo de la bestaj kaj vegetaĵaj*
 
 *rasoj per sciencaj rimedoj kontraŭas la leĝon de la* *Naturo? Æu estas pli konforme al ĝi tiu leĝo lasi la aferojn iradi sian normalajn vojon? *
 
@@ -8718,7 +8714,7 @@ intelekta forto; hodiaŭ okazas kontraŭe: la homo agas pli per intelekto ol per
 
 *rasoj, nur instigate de persona sento, kaj sole por* *plimultigi siajn ĝuojn; ĝu tio ne malpliigas lian meriton? *
 
-LEØO DE REPRODUKTADO
+LEĜO DE REPRODUKTADO
 
 
 “Ne gravas, ke lia merito estas nula, se nur fariĝas
@@ -8734,15 +8730,15 @@ progreso. Dependas de li fari sian laboron merita per la intenco. Cetere, per ti
 
 “Æio, kio malhelpas la iradon de la Naturo, kontraŭas la ĝeneralan leĝon.”
 
-*— Tamen estas kelkaj specoj de vivantaj esta¼oj, *
+*— Tamen estas kelkaj specoj de vivantaj estaĵoj, *
 
-*bestoj kaj vegeta¼oj, kies senlima reproduktado estus* *malutila al aliaj specoj, kaj la homo mem estus baldaŭ* *ties viktimo; ĝu la homo, haltigante tian reproduktadon,* *agas riproĝinde? *
+*bestoj kaj vegetaĵoj, kies senlima reproduktado estus* *malutila al aliaj specoj, kaj la homo mem estus baldaŭ* *ties viktimo; ĝu la homo, haltigante tian reproduktadon,* *agas riproĝinde? *
 
-“Dio konsentis al la homo potencon super ĝiuj vivantaj esta¼oj; tiun potencon la homo devas uzi por
+“Dio konsentis al la homo potencon super ĝiuj vivantaj estaĵoj; tiun potencon la homo devas uzi por
 
 bono, sed li ĝin neniam misuzu. Li povas reguligi la
 
-reproduktadon laŭ siaj bezonoj, sed li ĝin ne malhelpu senbezone. La intelekta agado de la homo estas kontraŭpezilo starigita de Dio, por ke estu tenata la ekvilibro inter la fortoj de l’ Naturo; tio ankoraŭ distingigas la homon je la bestoj, ĝar li agas konscie; sed ankaŭ la bestoj kunhelpas por tiu ekvilibro, ĝar la instinkto de detruado, al ili donita, igas ilin, por sia memkonservado, bridi la ekscesan, eble danĝeran, kreskadon de la bestaj kaj vegeta¼aj specoj, per kiuj ili sin nutras.”
+reproduktadon laŭ siaj bezonoj, sed li ĝin ne malhelpu senbezone. La intelekta agado de la homo estas kontraŭpezilo starigita de Dio, por ke estu tenata la ekvilibro inter la fortoj de l’ Naturo; tio ankoraŭ distingigas la homon je la bestoj, ĝar li agas konscie; sed ankaŭ la bestoj kunhelpas por tiu ekvilibro, ĝar la instinkto de detruado, al ili donita, igas ilin, por sia memkonservado, bridi la ekscesan, eble danĝeran, kreskadon de la bestaj kaj vegetaĵaj specoj, per kiuj ili sin nutras.”
 
 *694. Kion ni pensu pri la moroj, havantaj kiel*
 
@@ -8757,7 +8753,7 @@ kaj montras, kiel alkroĝita la homo estas al la materio.”
 
 *695. Æu la edzeco, tio estas, la daŭra kunesteco de* *du estuloj, kontraŭas la leĝon de la Naturo? *
 
-“Øi estas progreso en la irado de la homaro.”
+“Ĝi estas progreso en la irado de la homaro.”
 
 *686. Kiu estus la efiko de la forigo de edzeco el la* *homa socio? *
 
@@ -8767,9 +8763,9 @@ La libera kaj okaza kuniĝo de la seksoj estas la natura stato. Edzeco estas unu
 
 *697. Æu la absoluta nerompebleco de edzeco troviĝas* *en la leĝo de la Naturo aŭ nur en la homa leĝo? *
 
-“Øi estas homa leĝo, tre kontraŭanta la naturan. Sed
+“Ĝi estas homa leĝo, tre kontraŭanta la naturan. Sed
 
-la homoj povas modifi siajn leĝojn; nur la naturaj estas neþanĝeblaj.”
+la homoj povas modifi siajn leĝojn; nur la naturaj estas neŝanĝeblaj.”
 
 *698. Æu la memvola fraŭleco estas perfektecostato* *merita en la okuloj de Dio? *
 
@@ -8789,10 +8785,10 @@ ju pli granda la ofero, des pli granda la merito.”
 
 Dio ne povas kontraŭi Sin mem, nek juĝi malbona iun
 
-ajn el Siaj faroj; Li do ne povas vidi indon en la malobeo al Lia leĝo; sed, se fraŭleco ne estas mem merita stato, ĝi ja estas merita tiam, kiam ĝi estas, sekve de rezigno de la LEØO DE REPRODUKTADO
+ajn el Siaj faroj; Li do ne povas vidi indon en la malobeo al Lia leĝo; sed, se fraŭleco ne estas mem merita stato, ĝi ja estas merita tiam, kiam ĝi estas, sekve de rezigno de la LEĜO DE REPRODUKTADO
 
 
-familiaj plezuroj, ofero profita al la homaro. Æia persona ofero, celanta bonon, kaj *sen kaþita penso pri egoismo*, altigas la homon super sia materia kondiĝo.
+familiaj plezuroj, ofero profita al la homaro. Æia persona ofero, celanta bonon, kaj *sen kaŝita penso pri egoismo*, altigas la homon super sia materia kondiĝo.
 
 
 ## **Poligamio**
@@ -8817,13 +8813,13 @@ Poligamio devas esti konsiderata kiel aparta kutimo aŭ leĝaro konvena al iuj m
 
 ÆAPITRO V
 
-**IV – LEØO DE MEMKONSERVADO**
+**IV – LEĜO DE MEMKONSERVADO**
 
 *1. Instinkto de memkonservado. – 2. Rimedoj por*
 
-*memkonservado. – 3. Øuado de surteraj riĝa¼oj. –*
+*memkonservado. – 3. Ĝuado de surteraj riĝaĵoj. –*
 
-*4. Necesa¼oj kaj superflua¼oj. – 5. Memvolaj*
+*4. Necesaĵoj kaj superfluaĵoj. – 5. Memvolaj*
 
 *sindetenoj. Pentabstinoj. *
 
@@ -8834,11 +8830,11 @@ Poligamio devas esti konsiderata kiel aparta kutimo aŭ leĝaro konvena al iuj m
 
 *de la Naturo? *
 
-“Sendube; ĝi estas donata al ĝiuj vivaj esta¼oj, kia
+“Sendube; ĝi estas donata al ĝiuj vivaj estaĵoj, kia
 
-ajn la grado de ties intelekto; ĝe unuj, tiu instinkto estas nur maþineca; ĝe aliaj, ĝi estas pripensata.”
+ajn la grado de ties intelekto; ĝe unuj, tiu instinkto estas nur maŝineca; ĝe aliaj, ĝi estas pripensata.”
 
-*703.Por kiu celo Dio dotis ĝiujn vivajn esta¼ojn per* *instinkto de memkonservado? *
+*703.Por kiu celo Dio dotis ĝiujn vivajn estaĵojn per* *instinkto de memkonservado? *
 
 “Æar ĝiuj devas kunhelpi por la plenumado de la
 
@@ -8849,7 +8845,7 @@ planoj de l’ Providenco; jen, kial Dio donis al ili la neceson vivi. Krome, la
 
 *704. Æu, diktante al la homo la neceson vivi, Dio* *ĝiam donis al li la koncernajn rimedojn? *
 
-“Jes, se la homo ne trovas tiajn rimedojn, li do ilin ne komprenas. Dio ne povus dikti al la homo la neceson LEØO DE MEMKONSERVADO
+“Jes, se la homo ne trovas tiajn rimedojn, li do ilin ne komprenas. Dio ne povus dikti al la homo la neceson LEĜO DE MEMKONSERVADO
 
 
 vivi, ne doninte al li la rimedojn por tio; jen, kial Li igas la Teron produkti ĝion necesan al ĝiuj ĝiaj loĝantoj, ĝar nur la necesa estas utila: la superflua neniam estas tia.”
@@ -8860,25 +8856,25 @@ vivi, ne doninte al li la rimedojn por tio; jen, kial Li igas la Teron produkti 
 
 tamen ĝi estas bonega patrino. Ofte, ankaŭ, li akuzas la Naturon pro tio, kio estas rezultato nur de lia propra nesperteco aŭ neantaŭvidemo. La Tero ĝiam produktus
 
-tion necesan, se la homo kontentiĝus per ĝiaj produktoj Se ĝi ne kontentigas ĝiujn liajn bezonojn, tio okazas, ĝar la homo uzas por aferoj superfluaj tion, kion li devus uzi por siaj necesaj. Vidu arabon en dezerto; li ĝiam trovas ian porviva¼on, ĝar li ne kreas al si fiktivajn bezonojn; sed, kiam iu homo vante disperdas duonon de la produktoj por kontentigo de fantazioj, ĝu, tiam, li miru, ke ki nenion havas por la morgaŭa tago, kaj ĝu li prave lamentu, kiam li troviĝas sen io ajn ĝe momento de
+tion necesan, se la homo kontentiĝus per ĝiaj produktoj Se ĝi ne kontentigas ĝiujn liajn bezonojn, tio okazas, ĝar la homo uzas por aferoj superfluaj tion, kion li devus uzi por siaj necesaj. Vidu arabon en dezerto; li ĝiam trovas ian porvivaĵon, ĝar li ne kreas al si fiktivajn bezonojn; sed, kiam iu homo vante disperdas duonon de la produktoj por kontentigo de fantazioj, ĝu, tiam, li miru, ke ki nenion havas por la morgaŭa tago, kaj ĝu li prave lamentu, kiam li troviĝas sen io ajn ĝe momento de
 
 ĝenerala malsato? Vere, mi diras al vi, ne la Naturo
 
 estas neantaŭzorgema, sed la homo, kiu ne scias reguligi sian vivon.”
 
-*706. Æu ni komprenu kiel surterajn riĝa¼ojn nur la* *grundproduktojn? *
+*706. Æu ni komprenu kiel surterajn riĝaĵojn nur la* *grundproduktojn? *
 
 “La grundo estas la primara fonto, el kiu elfluas
 
-ĝiuj ceteraj rimedoj, ĝar, fine, tiuj rimedoj nenio estas krom transforma¼oj de la grundproduktoj; komprenu do
+ĝiuj ceteraj rimedoj, ĝar, fine, tiuj rimedoj nenio estas krom transformaĵoj de la grundproduktoj; komprenu do
 
-kiel terriĝa¼ojn ĝion, kion la homo povas ĝui en ĝi tiu mondo.”
+kiel terriĝaĵojn ĝion, kion la homo povas ĝui en ĝi tiu mondo.”
 
 *707. Ofte mankas vivrimedoj al iuj individuoj, eĝ* *meze en la lin ĝirkaŭanta abundeco; kion ni respondigu* *por ĝi tiu fakto? *
 
 “La egoismon de la homoj, kiuj ne ĝiam faras, kion
 
-ili devas; due, pli ofte, ilin mem. “Serĝu, kaj vi trovos”: ĝi tiuj vortoj ne signifas, ke estas sufiĝe rigardi la teron por trovi la dezirata¼on, sed ke estas necese ĝi tiun varme, senhalte, ne mole, serĝadi, ne malkuraĝiĝante pro la
+ili devas; due, pli ofte, ilin mem. “Serĝu, kaj vi trovos”: ĝi tiuj vortoj ne signifas, ke estas sufiĝe rigardi la teron por trovi la dezirataĵon, sed ke estas necese ĝi tiun varme, senhalte, ne mole, serĝadi, ne malkuraĝiĝante pro la
 
 
 baroj, kiuj ofte estas nur rimedoj por elprovi viajn
@@ -8887,7 +8883,7 @@ konstantecon, paciencon kaj firmecon.” (534)
 
 La civilizacio plimultigas la bezonojn, sed, aliflanke, ĝi plinombrigas la fontojn el laboro kaj la vivrimedojn; tamen, ni devas konfesi, ke, en ĝi tiu rilato, multo devas ankoraŭ esti farata; kiam la homo estos plenuminta sian verkon, neniu povos diri, ke mankas al li la bezonata rimedo, krom pro sia propra kulpo. La malfeliĝo, trafanta multajn homojn, venas de tio, ke ili ne iras la vojon difinitan por ili de la Naturo; tiam mankas al ili inteligenteco por la bonsukceso.
 
-En ĝi tiu mondo estas loko por ĝiu, sed kondiĝe, ke ĝiu okupu la sian, ne la aliulan lokon. La Naturo ne povas respondi por la malbona¼oj de la socia organizo, nek por la sekvoj de la ambicio kaj de la memamo de la homoj.
+En ĝi tiu mondo estas loko por ĝiu, sed kondiĝe, ke ĝiu okupu la sian, ne la aliulan lokon. La Naturo ne povas respondi por la malbonaĵoj de la socia organizo, nek por la sekvoj de la ambicio kaj de la memamo de la homoj.
 
 Tamen oni devus esti blinda, por ne konfesi la progreson, kiu, el ĝi tiu vidpunkto, estas jam farita ĝe pli evoluintaj popoloj. Dank’ al la laŭdindaj klopodoj, kiujn la filantropio kaj la scienco ne ĝesas kune faradi por plibonigo de la materiala stato de la homoj, kaj malgraŭ la senĝesa kreskado de la loĝantaroj, la nesufiĝeco de la produktado estas nun, almenaŭ grandparte, malpli akra, kaj la nunaj plej malfeliĝegaj jaroj ne estas kompareblaj kun la pasinta-tempaj; la publika higieno, tiu tiel esenca faktoro de forto kaj sano, nekonata de niaj prapatroj, estas objekto de bone orientata prizorgado; malfeliĝo kaj suferado trovas mildigon, kaj la scienco kunhelpas en ĝiaj manieroj por la plibonigo de nia farto. Æu tio signifas, ke la perfekteco estas jam atingita? Certe ne; sed tio, kio estas ĝis nun farita, jam montras, kion la homo, kun persisteco, povas fari, se nur li estos su-fiĝe saĝa, por havigi al si la feliĝon el pozitivaj, seriozaj aferoj; ne el utopioj, kiuj igas lin malantaŭeniri, anstataŭ progresi.
 
@@ -8895,7 +8891,7 @@ Tamen oni devus esti blinda, por ne konfesi la progreson, kiu, el ĝi tiu vidpun
 
 “Tio estas ofte kruela provo, kiun la homo devas
 
-sperti, kaj pri kiu li ja sciis, ke li ĝin travivos; lia merito LEØO DE MEMKONSERVADO
+sperti, kaj pri kiu li ja sciis, ke li ĝin travivos; lia merito LEĜO DE MEMKONSERVADO
 
 
 venos de lia submetiĝo al la volo de Dio, se lia intelekto havigos al li nenian rimedon elturniĝi el tia malfacila situacio. Se estas decidite, ke morto lin trafos, li devas sen murmuro rezignacii pri sia sorto, pensante, ke sonis la horo de l’ vera liberiĝo, kaj ke la *lastmomenta* *malespero povas igi lin perdi la frukton de sia rezignacio*.”
@@ -8912,13 +8908,13 @@ punita.”
 
 *710. Æu en la mondoj, kies organizo estas pli*
 
-*perfekta, la vivantaj estuloj bezonas nutra¼on? *
+*perfekta, la vivantaj estuloj bezonas nutraĵon? *
 
-“Jes, sed iliaj nutra¼oj rilatas kun ilia naturo. Tiuj nutra¼oj ne estus sufiĝe kernecaj por viaj maldelikataj stomakoj; tiel same, iliaj stomakoj ne povus digesti viajn nutra¼ojn.”
+“Jes, sed iliaj nutraĵoj rilatas kun ilia naturo. Tiuj nutraĵoj ne estus sufiĝe kernecaj por viaj maldelikataj stomakoj; tiel same, iliaj stomakoj ne povus digesti viajn nutraĵojn.”
 
-**Øuado de surteraj riĝa¼oj**
+**Ĝuado de surteraj riĝaĵoj**
 
-*711. Æu la uzado de la surteraj riĝa¼oj estas rajto* *de ĝiuj homoj? *
+*711. Æu la uzado de la surteraj riĝaĵoj estas rajto* *de ĝiuj homoj? *
 
 “Tiu rajto estas rezulto de la neceso vivi. Dio ne
 
@@ -8928,7 +8924,7 @@ plenumado.”
 
 *712. Por kio Dio faris alloga la ĝuadon de la*
 
-*materiaj hava¼oj? *
+*materiaj havaĵoj? *
 
 “Por admoni la homon al la plenumado de sia misio,
 
@@ -8941,7 +8937,7 @@ kaj ankaŭ por lin elprovi per la tento.”
 kontraŭ ekscesoj.”
 
 
-Se la homo estus stimulata uzi la surterajn riĝa¼ojn nur de ties utileco, lia indiferenteco por ili povus kompromiti la harmonion de la universo; Dio ligis al tiuj riĝa¼oj la logecon de l’ plezuro, kiu instigas la homon plenumi la planojn de la Providenco. Per tiu logeco Dio volis ankaŭ lin elprovi per la tento, kiu kondukas la homon al ekscesoj, kontraŭ kiuj lia prudento devas lin antaŭgardi.
+Se la homo estus stimulata uzi la surterajn riĝaĵojn nur de ties utileco, lia indiferenteco por ili povus kompromiti la harmonion de la universo; Dio ligis al tiuj riĝaĵoj la logecon de l’ plezuro, kiu instigas la homon plenumi la planojn de la Providenco. Per tiu logeco Dio volis ankaŭ lin elprovi per la tento, kiu kondukas la homon al ekscesoj, kontraŭ kiuj lia prudento devas lin antaŭgardi.
 
 *713. Æu la ĝuoj havas limojn, difinitajn de la naturo? *
 
@@ -8957,7 +8953,7 @@ Se la homo estus stimulata uzi la surterajn riĝa¼ojn nur de ties utileco, lia 
 
 Homo, kiu serĝas la rafinecon de siaj ĝuoj en ĝiaspecaj ekscesoj, havigas al si mem lokon sub la bestoj, ĝar tiuj ĝi scias sin bridi ĝe la kontentigo de siaj bezonoj. Li flanke lasas la prudenton, kiun Dio donis al li kiel gvidanton; ju pli grandaj estas liaj ekscesoj, des pli da supereco li konsentas al sia besta naturo super la spirita. Malsanoj, inva-lideco, eĝ morto, rezultatoj de liaj ekscesoj, estas samtempe la puno pro la malobeo je la leĝo de Dio.
 
-**Necesa¼oj kaj superflua¼oj**
+**Necesaĵoj kaj superfluaĵoj**
 
 *715. Kiel la homo povas koni la limon de siaj*
 
@@ -8969,28 +8965,28 @@ propraj sperto kaj kostopago.”
 
 *716. Æu la Naturo ne difinis la limojn de niaj*
 
-*bezonoj per nia fiziologia organiza¼o? *
+*bezonoj per nia fiziologia organizaĵo? *
 
 “Jes, sed la homo estas nesatigebla. La Naturo
 
-difinis la limon de liaj bezonoj per lia organismo, sed LEØO DE MEMKONSERVADO
+difinis la limon de liaj bezonoj per lia organismo, sed LEĜO DE MEMKONSERVADO
 
 
 malvirto modifis lian strukturon kaj igis lin krei bezonojn, ja ne realajn.”
 
 *717. Kion ni pensu pri homoj, kiuj akaparas la*
 
-*terriĝa¼ojn por havi superflue, malprofite por tiuj, al kiuj* *mankas tio necesa? *
+*terriĝaĵojn por havi superflue, malprofite por tiuj, al kiuj* *mankas tio necesa? *
 
 “Tiuj aviduloj ne konas la leĝon de Dio, kaj nepre
 
 respondos por la senhaveco, kiun ili igis aliajn suferi.”
 
-La limo inter necesa¼oj kaj superflua¼oj estas neniel absoluta. La civilizacio kreis bezonojn, kiujn sovaĝulo ne havas, kaj la Spiritoj, kiuj inspiris tiujn regulojn, ne volas, ke civilizita homo vivu kiel sovaĝulo. Æio estas relativa, kaj koncernas la prudenton doni al ĝiu afero ĝian propran parton.
+La limo inter necesaĵoj kaj superfluaĵoj estas neniel absoluta. La civilizacio kreis bezonojn, kiujn sovaĝulo ne havas, kaj la Spiritoj, kiuj inspiris tiujn regulojn, ne volas, ke civilizita homo vivu kiel sovaĝulo. Æio estas relativa, kaj koncernas la prudenton doni al ĝiu afero ĝian propran parton.
 
 La civilizacio disvolvas la moralan senton kaj samtempe la filantropiemon, kiu instigas la homojn al reciproka helpo.
 
-Tiuj, vivantaj el aliula manko de vivnecesa¼oj, ekspluatas, por sia profito propra, la bona¼ojn de la civilizacio; de civilizitaj homoj ili havas nur la eksteran formon, same kiel ekzistas personoj, kiuj de religiaj havas nur maskon.
+Tiuj, vivantaj el aliula manko de vivnecesaĵoj, ekspluatas, por sia profito propra, la bonaĵojn de la civilizacio; de civilizitaj homoj ili havas nur la eksteran formon, same kiel ekzistas personoj, kiuj de religiaj havas nur maskon.
 
 
 ## **Memvolaj sindetenoj. Pentabstinoj**
@@ -9022,21 +9018,21 @@ merito.”
 *riton? *
 
 
-“Jes, la sindeteno de neutilaj plezuroj, ĝar tiu liberigas la homon el la materio kaj altigas la animon. Merite estas rezisti al tento, kiu instigas al ekscesoj kaj al ĝuado de senutila¼oj; estas depreni de tio necesa, por doni al tiuj, havantaj nesufiĝe. Se sindeteno estas nur vanta þajnigo, ĝi estas mokata¼o.”
+“Jes, la sindeteno de neutilaj plezuroj, ĝar tiu liberigas la homon el la materio kaj altigas la animon. Merite estas rezisti al tento, kiu instigas al ekscesoj kaj al ĝuado de senutilaĵoj; estas depreni de tio necesa, por doni al tiuj, havantaj nesufiĝe. Se sindeteno estas nur vanta ŝajnigo, ĝi estas mokataĵo.”
 
 *721 La vivo el asketaj abstinoj estas praktikata* *ekde plej malproksima antikveco kaj ĝe pluraj popoloj:* *ĝu tia vivo havas ian indon el iu vidpunkto? *
 
 “Demandu, al *kiu *ĝi utilas, kaj vi ricevos respondon.
 
-Se ĝi utilas nur al tiu, kiu ĝndukas kaj lin neebligas fari bonon, ĝi estas do egoismo, kia ajn estas la preteksto, per kiu oni ĝin belaspektigas. Elporti mankon de porviva¼oj kaj laboradi por aliaj, jen la vera pentabstinado laŭ la kristana karitato.”
+Se ĝi utilas nur al tiu, kiu ĝndukas kaj lin neebligas fari bonon, ĝi estas do egoismo, kia ajn estas la preteksto, per kiu oni ĝin belaspektigas. Elporti mankon de porvivaĵoj kaj laboradi por aliaj, jen la vera pentabstinado laŭ la kristana karitato.”
 
-*722. Æu abstinado de iuj nutra¼oj, ordonata ĝe*
+*722. Æu abstinado de iuj nutraĵoj, ordonata ĝe*
 
 *pluraj popoloj, sin bazas sur la prudento? *
 
 “Æio, kio povas nutri la homon, sen malutilo por lia
 
-sano, estas permesita; sed kelkaj leĝdonantoj eble malpermesis la uzadon de iuj nutra¼oj, celante ion utilan; kaj, por plikredindigi siajn leĝojn, ili ĝi tiujn prezentis kiel ordonojn de Dio.”
+sano, estas permesita; sed kelkaj leĝdonantoj eble malpermesis la uzadon de iuj nutraĵoj, celante ion utilan; kaj, por plikredindigi siajn leĝojn, ili ĝi tiujn prezentis kiel ordonojn de Dio.”
 
 *723. Æu nutrado per besta karno kontraŭas la leĝon* *de la Naturo? *
 
@@ -9046,22 +9042,22 @@ alie la homo pereas. La leĝo de memkonservado diktas
 
 al la homo la devon tenadi siajn fortojn kaj sanon, por plenumi la leĝon de laboro. Li devas do sin nutri per rimedo, kiun lia strukturo postulas.”
 
-*724. Æu abstinado de besta aŭ alia nutra¼o, kiel*
+*724. Æu abstinado de besta aŭ alia nutraĵo, kiel*
 
 *pekelpago, estas merita? *
 
-“Jes, se la persono sin detenas de tiu nutra¼o por
+“Jes, se la persono sin detenas de tiu nutraĵo por
 
-helpi alian; sed Dio ne vidas pentabstinadon tie, kie ne estas *serioza* kaj *utila* seniĝo; kaj tial ni diras, ke tiuj, kiuj nur þajne abstinas, estas hipokrituloj.” (720)
+helpi alian; sed Dio ne vidas pentabstinadon tie, kie ne estas *serioza* kaj *utila* seniĝo; kaj tial ni diras, ke tiuj, kiuj nur ŝajne abstinas, estas hipokrituloj.” (720)
 
 *725. Kion pensi pri stumpigoj, kiujn la homo faras ĝe sia* *propra korpo aŭ ĝe tiu de bestoj? *
 
-LEØO DE MEMKONSERVADO
+LEĜO DE MEMKONSERVADO
 
 
 “Kial ĝi tiu demando? Demandu vin mem, ĝu io estas
 
-utila. Kio estas senutila, tio ne povas plaĝi al Dio, kaj kio estas malutila, tio Lin ĝiam malplaĝas. Estu certaj, ke tuþas Dion nur tiaj sentoj, kiuj altigas la animon ĝis Li; nur praktikante la dian leĝon, sed ne malobeante ĝin, vi povas forskui la teran materion.”
+utila. Kio estas senutila, tio ne povas plaĝi al Dio, kaj kio estas malutila, tio Lin ĝiam malplaĝas. Estu certaj, ke tuŝas Dion nur tiaj sentoj, kiuj altigas la animon ĝis Li; nur praktikante la dian leĝon, sed ne malobeante ĝin, vi povas forskui la teran materion.”
 
 *726. Æar la suferoj en ĝi tiu mondo altigas nin laŭ* *tio, kiel ni ilin elportas, ĝu ni tial nin altigas ankaŭ per* *tiuj, kiujn ni memvole trudas al ni mem? *
 
@@ -9069,7 +9065,7 @@ utila. Kio estas senutila, tio ne povas plaĝi al Dio, kaj kio estas malutila, t
 
 naturaj, ĝar tiuj venas de Dio; la memvolaj suferoj
 
-neniom helpas, kiam el ili rezultas nenia profito por alia persono. Æu vi kredas, ke tiuj, kiuj mallongigas sian vivon per superhomaj rigoroj, kiel faras la budhanaj pastroj, la fakiroj kaj iuj fanatikuloj de pluraj sektoj, antaŭenpaþas sur sia vojo? Kial ili prefere ne laboras por siaj similuloj? Ili vestu mizerulon, konsolu plorantojn, laboru por malsanuloj, elportu necesmankojn por plimild-igi la suferadon de malfeliĝuloj; tiel, ilia vivo estas utila kaj plaĝas al Dio. Kiu trudas al si memvolajn suferojn, pensante nur pri si mem, tiu estas egoisto; kiu suferas por aliula bono, tiu praktikas karitaton: jen la ordonoj de la Kristo.”
+neniom helpas, kiam el ili rezultas nenia profito por alia persono. Æu vi kredas, ke tiuj, kiuj mallongigas sian vivon per superhomaj rigoroj, kiel faras la budhanaj pastroj, la fakiroj kaj iuj fanatikuloj de pluraj sektoj, antaŭenpaŝas sur sia vojo? Kial ili prefere ne laboras por siaj similuloj? Ili vestu mizerulon, konsolu plorantojn, laboru por malsanuloj, elportu necesmankojn por plimild-igi la suferadon de malfeliĝuloj; tiel, ilia vivo estas utila kaj plaĝas al Dio. Kiu trudas al si memvolajn suferojn, pensante nur pri si mem, tiu estas egoisto; kiu suferas por aliula bono, tiu praktikas karitaton: jen la ordonoj de la Kristo.”
 
 *727. Æar neniu devas trudi al si memvolajn sufer-*
 
@@ -9077,13 +9073,13 @@ neniom helpas, kiam el ili rezultas nenia profito por alia persono. Æu vi kreda
 
 “La instinkto de memkonservado estas donita al ĝiuj
 
-estuloj kontraŭ danĝeroj kaj suferoj. Skurĝu vian Spiriton, ne vian korpon, humiligu vian fieron, sufoku vian egoismon, kiu estas kiel serpento, mordanta vian koron; tiel vi faros por via progresado pli multe, ol kiel vi farus per rigora¼oj jam ne konformaj al ĝi tiu jarcento.”
+estuloj kontraŭ danĝeroj kaj suferoj. Skurĝu vian Spiriton, ne vian korpon, humiligu vian fieron, sufoku vian egoismon, kiu estas kiel serpento, mordanta vian koron; tiel vi faros por via progresado pli multe, ol kiel vi farus per rigoraĵoj jam ne konformaj al ĝi tiu jarcento.”
 
 *____________*
 
 ÆAPITRO VI
 
-**V – LEØO DE DETRUADO**
+**V – LEĜO DE DETRUADO**
 
 *1. Necesa detruado kaj ekscesa detruado. – 2. Detruantaj malfeliĝegoj. – 3. Militoj. – 4. Hommortigo. *
 
@@ -9102,11 +9098,11 @@ kaj rekreiĝi, ĝar tio, kion vi nomas detruado, estas nenio alia ol transformad
 
 “La kreitoj de Dio estas iloj, kiujn Li uzas por
 
-plenumo de Liaj planoj. Por sin nutri, la vivantaj estuloj sin reciproke detruas, por la duobla celo, daŭrigi la ekvilibron de reproduktado, kiu povus fariĝi tro granda, kaj utiligi la resta¼ojn de la ekstera envolva¼o. Sed ĝiam detruata estas nenio krom tiu envolva¼o, kiu estas nur akcesora, ne la esenca parto de la pensokapabla estulo; la esenca parto estas la intelekta, nedetruebla principo, kiu sin iom post iom preparas per la sinsekvaj meta-morfozoj, kiujn ĝi travivas.”
+plenumo de Liaj planoj. Por sin nutri, la vivantaj estuloj sin reciproke detruas, por la duobla celo, daŭrigi la ekvilibron de reproduktado, kiu povus fariĝi tro granda, kaj utiligi la restaĵojn de la ekstera envolvaĵo. Sed ĝiam detruata estas nenio krom tiu envolvaĵo, kiu estas nur akcesora, ne la esenca parto de la pensokapabla estulo; la esenca parto estas la intelekta, nedetruebla principo, kiu sin iom post iom preparas per la sinsekvaj meta-morfozoj, kiujn ĝi travivas.”
 
-*729. Æar detruado estas necesa al la reorganizado* *de la estuloj, por kio do la Naturo ilin þirmas per* *rimedoj de antaŭgardo kaj memkonservado? *
+*729. Æar detruado estas necesa al la reorganizado* *de la estuloj, por kio do la Naturo ilin ŝirmas per* *rimedoj de antaŭgardo kaj memkonservado? *
 
-LEØO DE DETRU ADO
+LEĜO DE DETRU ADO
 
 
 “Por eviti, ke detruo okazu antaŭ la ĝusta momento.
@@ -9123,7 +9119,7 @@ intelekta principo; tial Dio konsentis al ĝiuj estuloj la neceson vivi kaj sin 
 
 plidaŭrigo de sia vivo, por elplenumi sian taskon; tial Dio donis al li instinkton de memkonservado, kaj tiu
 
-instinkto lin subtenas ĝe liaj provoj; sen tio li ofte senkuraĝiĝus. La sekreta voĝo, iganta lin forpuþi la
+instinkto lin subtenas ĝe liaj provoj; sen tio li ofte senkuraĝiĝus. La sekreta voĝo, iganta lin forpuŝi la
 
 morton, diras al li, ke li povas ankoraŭ fari ion por sia progresado. Danĝero, lin minacanta, estas averto, por ke li profitu la prokraston, kiun Dio konsentas al li, sed li, kormalmola, pli ofte esprimas sian dankon al sia sorto, ol al sia Kreinto.”
 
@@ -9137,7 +9133,7 @@ Naturo, por ke estu tenata la ekvilibro kaj unuj servu kiel kompensmaso al aliaj
 
 *mondoj? *
 
-“Øi estas konforma al la pli aŭ malpli materieca
+“Ĝi estas konforma al la pli aŭ malpli materieca
 
 stato de la mondoj; ĝi ĝesas tie, kie la fizika kaj morala statoj estas plipurigitaj. En la mondoj pli progresintaj ol la via, la vivkondiĝoj estas tute aliaj.”
 
@@ -9160,7 +9156,7 @@ abomeno al detruado kreskas samgrade kiel la intelekta kaj la morala elvolviĝo.
 
 *limojn de bezonoj kaj de sekureco; pri ĝasado, ekzemple,* *tiam, kiam ĝi celas nur la plezuron senprofite detrui? *
 
-“Øi estas atesto pri la potenco de la besta super la
+“Ĝi estas atesto pri la potenco de la besta super la
 
 spirita naturo. Æia detruo, transpasanta la limojn de bezonoj, estas malobeo je la leĝo de Dio. La bestoj detruas nur por siaj bezonoj, sed la homo, kiu havas liberan
 
@@ -9195,7 +9191,7 @@ malbono. Sed la homo ne profitas el ili; estas do necese puni lin pro la fiero k
 
 korpon, sed post sia morto li pensas alie, ĝar, kiel ni jam diris, la vivo de l’ korpo malmulte valoras; unu
 
-jarcento de via mondo estas *fulmodaŭro en la eterna* *tempo*; la suferoj dum kelkaj monatoj aŭ kelkaj tagoj, laŭ via kalkulmaniero, neniom gravas; ili estas instruoj, kiuj iam utilos al vi. La Spiritoj: jen la reala mondo, antaŭekzistanta kaj postvivanta ĝion (85); tiuj estas la idoj de Dio kaj la objekto de Lia prizorgo; korpoj estas nur vesta¼oj, kun kiuj ili aperas en ĝi tiu mondo. Æe grandaj malfeliĝegoj, disfalĝantaj la homojn, okazas same kiel en milito, dum kiu sin difektas, disþiras aŭ perdas la uniformoj de la armeo. La ĝeneralo pli zorge atentas siajn soldatojn, ol liajn vestojn.”
+jarcento de via mondo estas *fulmodaŭro en la eterna* *tempo*; la suferoj dum kelkaj monatoj aŭ kelkaj tagoj, laŭ via kalkulmaniero, neniom gravas; ili estas instruoj, kiuj iam utilos al vi. La Spiritoj: jen la reala mondo, antaŭekzistanta kaj postvivanta ĝion (85); tiuj estas la idoj de Dio kaj la objekto de Lia prizorgo; korpoj estas nur vestaĵoj, kun kiuj ili aperas en ĝi tiu mondo. Æe grandaj malfeliĝegoj, disfalĝantaj la homojn, okazas same kiel en milito, dum kiu sin difektas, disŝiras aŭ perdas la uniformoj de la armeo. La ĝeneralo pli zorge atentas siajn soldatojn, ol liajn vestojn.”
 
 — *Sed, ĝu la viktimoj de tiuj malfeliĝegoj ne estas* *ja viktimoj? *
 
@@ -9207,10 +9203,10 @@ malmulte ĝi valoras kompare kun la senfino, oni do ne alligus al ĝi tiom da gr
 
 Se ni povus nin levi per la penso tiel alten, ke ni ekstarus super la homaro kaj, de tie, se ni ĝin tutan ĝirkaŭrigardus, tiuj tiel teruraj malfeliĝegoj aspektus al ni kiel nuraj pasemaj ventegoj en la destino de la mondo.
 
-*739. Æu la detruantaj malfeliĝegoj havas ian utilecon* *el fizika vidpunkto, malgraŭ la malbona¼oj, kiujn ili* *kaŭzas? *
+*739. Æu la detruantaj malfeliĝegoj havas ian utilecon* *el fizika vidpunkto, malgraŭ la malbonaĵoj, kiujn ili* *kaŭzas? *
 
 
-“Jes, ili iafoje þanĝas la staton de iu lando; sed la bonon, rezultantan el ili, ofte sentas nur estontaj
+“Jes, ili iafoje ŝanĝas la staton de iu lando; sed la bonon, rezultantan el ili, ofte sentas nur estontaj
 
 generacioj.”
 
@@ -9224,13 +9220,13 @@ homo okazon, ne nur ekzerci sian intelekton kaj elmontri paciencon kaj submetiĝ
 
 “Jes, parte, sed ne tiel, kiel oni ordinare pensas.
 
-Multaj malfeliĝegoj estas rezultatoj de la neantaŭvidemo de la homo; proporcie kiel li akiras konojn kaj sperton, li povas ilin deturni, tio estas, ilin antaŭhaltigi, se li scias serĝesplori ties kaŭzojn. Sed inter la malbona¼oj, turmentantaj la homaron, kelkaj ĝeneralaj malbona¼oj troviĝas en la dekretoj de l’ Providenco, kaj ties efikon ĝiu individuo ricevas pli aŭ malpli intense; kontraŭ tiuj la homo povas prezenti nur sian submetiĝon al la volo de Dio; kaj iafoje tiuj malbona¼oj pligraviĝas pro la homa nezorgemo.”
+Multaj malfeliĝegoj estas rezultatoj de la neantaŭvidemo de la homo; proporcie kiel li akiras konojn kaj sperton, li povas ilin deturni, tio estas, ilin antaŭhaltigi, se li scias serĝesplori ties kaŭzojn. Sed inter la malbonaĵoj, turmentantaj la homaron, kelkaj ĝeneralaj malbonaĵoj troviĝas en la dekretoj de l’ Providenco, kaj ties efikon ĝiu individuo ricevas pli aŭ malpli intense; kontraŭ tiuj la homo povas prezenti nur sian submetiĝon al la volo de Dio; kaj iafoje tiuj malbonaĵoj pligraviĝas pro la homa nezorgemo.”
 
-Inter la ruinigaj malfeliĝegoj, naturaj kaj ne dependantaj de la homo, estu menciitaj, en la unua vico, pesto, malsato, inundoj kaj veteraj þanĝiĝoj, fatalaj por la terprodukta¼oj.
+Inter la ruinigaj malfeliĝegoj, naturaj kaj ne dependantaj de la homo, estu menciitaj, en la unua vico, pesto, malsato, inundoj kaj veteraj ŝanĝiĝoj, fatalaj por la terproduktaĵoj.
 
 Sed, ĝu jam la homo ne trovis en la scienco, en la artverkoj, en la perfektiĝo de l’ terkulturado, en la kulturalternado kaj irigacio, en la studado de la higienaj kondiĝoj, la rimedojn por nuligi aŭ, almenaŭ, malpligravigi multe da detruoj?
 
-Æu iuj regionoj, iam dezertigitaj de teruraj malfeliĝegoj, ne estas hodiaŭ þirmataj kontraŭ ĝi tiuj? Kiom multe do faros la homo por sia materia bonfarto tiam, kiam li scios uzi ĝiujn rimedojn de sia intelekto kaj kunigi kun la prizorgo de sia persona konservado la senton de vera bonkoreco kontraŭ siaj similuloj! (707)
+Æu iuj regionoj, iam dezertigitaj de teruraj malfeliĝegoj, ne estas hodiaŭ ŝirmataj kontraŭ ĝi tiuj? Kiom multe do faros la homo por sia materia bonfarto tiam, kiam li scios uzi ĝiujn rimedojn de sia intelekto kaj kunigi kun la prizorgo de sia persona konservado la senton de vera bonkoreco kontraŭ siaj similuloj! (707)
 
 
 ## **Militoj**
@@ -9259,7 +9255,7 @@ praktikos la leĝon de Dio; tiam, ĝiuj popoloj estos fratoj.”
 
 — *Se milito devas havi kiel efikon la atingon al* *libereco, kiel do ĝi ofte celas kaj rezultigas servutigon? *
 
-“Tio estas nedaŭra servutigo, por *treti * la popolojn kaj igi ilin pli rapide paþi.”
+“Tio estas nedaŭra servutigo, por *treti * la popolojn kaj igi ilin pli rapide paŝi.”
 
 *735. Kia ni konsidiru homon, kiu krakigas militon* *por sia profito propra? *
 
@@ -9299,7 +9295,7 @@ atakanto, oni devas tion fari.”
 
 “Ne, kiam li estas perforte devigita tion fari; sed
 
-li respondos por la kruela¼oj, kiujn li faras, same kiel estos al li kredititaj liaj humanaj sentoj.”
+li respondos por la kruelaĵoj, kiujn li faras, same kiel estos al li kredititaj liaj humanaj sentoj.”
 
 *750. Kiu estas pli kulpa antaŭ Dio: ĝu la pa-*
 
@@ -9330,7 +9326,7 @@ instinkto de detruado, ĝar, se detruo estas kelkafoje necesa, krueleco neniam e
 
 *primitivaj popoloj? *
 
-“Æe la primitivaj popoloj, kiaj vi ilin nomas, materio superregas Spiriton; ili sin fordonas al la bestaj instinktoj; kaj, ĝar ili havas neniajn bezonojn krom tiuj de la LEØO DE DETRU ADO
+“Æe la primitivaj popoloj, kiaj vi ilin nomas, materio superregas Spiriton; ili sin fordonas al la bestaj instinktoj; kaj, ĝar ili havas neniajn bezonojn krom tiuj de la LEĜO DE DETRU ADO
 
 
 korpa vivo, ili tial zorgas nur pri sia persona konservado: tio faras ilin kruelaj. Cetere, la popoloj, kies progreso estas neperfekta, troviĝas sub la potenco de ankaŭ
@@ -9349,15 +9345,15 @@ influon.”
 
 *755. Kial, meze en plej evoluinta civilizacio, troviĝas estuloj iafoje tiel kruelaj kiel la sovaĝuloj? *
 
-“Tute same, kiel ĝe arbo þarĝita de bonaj fruktoj,
+“Tute same, kiel ĝe arbo ŝarĝita de bonaj fruktoj,
 
-estas trovataj ankaŭ abortuloj. Ili estas kvazaŭ sovaĝuloj, havantaj de civilizitoj nur vestojn, lupoj, devojiĝintaj inter þafojn. Malaltklasaj kaj tre malmulte progresintaj Spiritoj povas enkarniĝi inter multe progresintaj homoj, kun la espero ankaŭ antaŭenpaþi; sed se la provo estas tro malfacila, la primitiva naturo superfortas lin.”
+estas trovataj ankaŭ abortuloj. Ili estas kvazaŭ sovaĝuloj, havantaj de civilizitoj nur vestojn, lupoj, devojiĝintaj inter ŝafojn. Malaltklasaj kaj tre malmulte progresintaj Spiritoj povas enkarniĝi inter multe progresintaj homoj, kun la espero ankaŭ antaŭenpaŝi; sed se la provo estas tro malfacila, la primitiva naturo superfortas lin.”
 
 *756. Æu la socio el virtuloj estos iam liberigita el* *la malicaj estuloj? *
 
 “Homaro progresas; tiuj homoj, regataj de instinkto
 
-de malbono kaj nekonvene vivantaj ĝe virtuloj, iom post iom malaperos, same kiel malbona grajno estas apartigata el la bona en ventolkorbo, kaj renaskiĝos kun alia envolva¼o; sed, ĝar ili akiris sperton, ili tial pli ĝuste komprenos bonon kaj malbonon. Ekzemplon pri tio prezentas al vi vegeta¼oj kaj bestoj: la arton ilin perfektigi la homo jam elpensis, kaj ĝe ili novajn kvalitojn li aperigas. Nu: la perfektiĝo estas elfinita nur post multe da generacioj.
+de malbono kaj nekonvene vivantaj ĝe virtuloj, iom post iom malaperos, same kiel malbona grajno estas apartigata el la bona en ventolkorbo, kaj renaskiĝos kun alia envolvaĵo; sed, ĝar ili akiris sperton, ili tial pli ĝuste komprenos bonon kaj malbonon. Ekzemplon pri tio prezentas al vi vegetaĵoj kaj bestoj: la arton ilin perfektigi la homo jam elpensis, kaj ĝe ili novajn kvalitojn li aperigas. Nu: la perfektiĝo estas elfinita nur post multe da generacioj.
 
 Jen la bildo de l’ pluraj ekzistadoj de la homo.”
 
@@ -9374,13 +9370,13 @@ barbaroj. Atinginte pli altan kaj *pli moralan * civilizitecon, la homo kompreno
 
 *758. Æu duelo povas esti konsiderata murdo de tiu,* *kiu, konante sian propran malfortecon, estas pli aŭ malpli* *certa, ke li mortos? *
 
-“Øi estas memmortigo.”
+“Ĝi estas memmortigo.”
 
-– *Kaj, kiam la þancoj estas egalaj, ĝu ĝi estas murdo* *aŭ memmortigo? *
+– *Kaj, kiam la ŝancoj estas egalaj, ĝu ĝi estas murdo* *aŭ memmortigo? *
 
 “Tiel unu, kiel la dua.”
 
-En ĝiuj okazoj, eĝ en tiu, en kiu la þancoj estas egalaj, duelanto estas kulpa: unue, ĝar li, malvarme kaj tute intence, atencas la vivon de sia similulo; due, ĝar li riskas sian propran vivon senutile kaj sen ies profito.
+En ĝiuj okazoj, eĝ en tiu, en kiu la ŝancoj estas egalaj, duelanto estas kulpa: unue, ĝar li, malvarme kaj tute intence, atencas la vivon de sia similulo; due, ĝar li riskas sian propran vivon senutile kaj sen ies profito.
 
 *759. Kian valoron havas, pri duelo, la tiel nomata* honorsento *? *
 
@@ -9395,7 +9391,7 @@ kaj ĝiu jarcento havas, pri tio, sian apartan vidpunkton; kiam la homoj estos p
 konsento, ke oni ilin mortigu, ili kompensos ofendojn.”
 
 
-Estas pli da nobleco kaj vera honoro en tio, ke ni konfesas nian kulpon, se ni malpravas, aŭ ke ni pardonas, se ni pravas, kaj, en ĝiuj okazoj, en tio, ke ni ignoras la insult-ojn, kiuj ne povas nin tuþi.
+Estas pli da nobleco kaj vera honoro en tio, ke ni konfesas nian kulpon, se ni malpravas, aŭ ke ni pardonas, se ni pravas, kaj, en ĝiuj okazoj, en tio, ke ni ignoras la insult-ojn, kiuj ne povas nin tuŝi.
 
 
 ## **Puno de morto**
@@ -9410,7 +9406,7 @@ estos pli instruitaj, puno de morto estos tute forstrekita de sur la Tero; tiam,
 
 estu juĝataj de homoj. Mi parolas pri tempo, kiu ankoraŭ estas tre malproksime de vi.”
 
-La socia progresado sendube ne estas tute kontentiga; sed oni estus maljusta kontraŭ la hodiaŭa socio, se oni ne vidus progreson en tio, ke, ĝe la plej kleraj popoloj, puno de morto estas malpli ofte aplikata, kaj en la naturo de la krimoj, al kiuj tiu puno estas diktata. Se oni komparas la garantiojn, per kiuj, ĝe tiuj popoloj, la Justico penas þirmi la akuzaton, kaj la humanecon de ĝia konduto kontraŭ li, eĝ post elpruvo de lia kulpeco, kun tio, kio, antaŭ nelonge, estis kutimo, oni ne povas ne rekoni la progresovojon, kiun laŭiras la homaro.
+La socia progresado sendube ne estas tute kontentiga; sed oni estus maljusta kontraŭ la hodiaŭa socio, se oni ne vidus progreson en tio, ke, ĝe la plej kleraj popoloj, puno de morto estas malpli ofte aplikata, kaj en la naturo de la krimoj, al kiuj tiu puno estas diktata. Se oni komparas la garantiojn, per kiuj, ĝe tiuj popoloj, la Justico penas ŝirmi la akuzaton, kaj la humanecon de ĝia konduto kontraŭ li, eĝ post elpruvo de lia kulpeco, kun tio, kio, antaŭ nelonge, estis kutimo, oni ne povas ne rekoni la progresovojon, kiun laŭiras la homaro.
 
 *761. La leĝo de memkonservado havigas al la homo*
 
@@ -9427,13 +9423,13 @@ Cetere, al krimulo oni devas malfermi, kaj ne fermi, la pordon de pento.”
 necesa, ĝiam, kiam li ne trovas ion alian pli bonan;
 
 
-laŭgrade, kiel li sin instruas, li pli bone komprenas, kio estas justa aŭ maljusta, kaj forpuþas de si la ekscesojn faratajn, en la nomo de justeco, dum lia tempo de
+laŭgrade, kiel li sin instruas, li pli bone komprenas, kio estas justa aŭ maljusta, kaj forpuŝas de si la ekscesojn faratajn, en la nomo de justeco, dum lia tempo de
 
 neklereco.”
 
 *763. Æu la limigo de la okazoj, ĝe kiuj estas aplikata* *puno de morto, estas signo de progresado de l’ civilizacio? *
 
-“Æu vi povas dubi pri tio? Æu via Spirito ne indignas, legante la rakonton pri la homaj disbuĝadoj, iam farataj en la nomo de justeco kaj eĝ, ofte, honore al Dio; pri la turmentegoj, kiujn oni igis sperti kondamniton, eĝ akuzaton, por eltiri el li, per troaj suferoj, la konfeson de krimo, kiuj li, ofte, ne faris? Nu! Se vi estus tiam vivinta, ĝio ĝi þajnus al vi tute natura, kaj eble, se vi estus juĝanto, vu estus farinta tion saman. Tiel, kio þajnis justa en iu tempo, tio þajnas barbara en alia. Nur la diaj leĝoj estas eternaj; la homaj þanĝiĝas kun la progresado; ili ankoraŭ þanĝiĝos plu, ĝis ili harmonios kun la diaj leĝoj.”
+“Æu vi povas dubi pri tio? Æu via Spirito ne indignas, legante la rakonton pri la homaj disbuĝadoj, iam farataj en la nomo de justeco kaj eĝ, ofte, honore al Dio; pri la turmentegoj, kiujn oni igis sperti kondamniton, eĝ akuzaton, por eltiri el li, per troaj suferoj, la konfeson de krimo, kiuj li, ofte, ne faris? Nu! Se vi estus tiam vivinta, ĝio ĝi ŝajnus al vi tute natura, kaj eble, se vi estus juĝanto, vu estus farinta tion saman. Tiel, kio ŝajnis justa en iu tempo, tio ŝajnas barbara en alia. Nur la diaj leĝoj estas eternaj; la homaj ŝanĝiĝas kun la progresado; ili ankoraŭ ŝanĝiĝos plu, ĝis ili harmonios kun la diaj leĝoj.”
 
 *764. Jesuo diris: Æiuj, kiuj glavon prenas, per glavo* *pereos (19). Æu tiuj vortoj ne konfirmas la egalan* *repunon, kaj ĝu la morto, diktita al murdinto, ne estas* *la apliko de tiu puno? *
 
@@ -9455,7 +9451,7 @@ ______________
 
 ÆAPITRO VII
 
-**VI – LEØO DE SOCIO**
+**VI – LEĜO DE SOCIO**
 
 *1. Neceso de la societa vivo. - 2. Izolvivado. Silentpromeso. – 3. Familioligiloj. *
 
@@ -9482,14 +9478,14 @@ fari, ĝar li ne posedas ĝiajn kapablojn; li bezonas la kontakton de aliaj homo
 
 Neniu homo havas kompletajn kapablojn; per la societa kolektiĝo la homoj sin reciproke kompletigas, por certigi al si bonfarton kaj por progresadi. Ili havas reciprokajn bezonojn, kaj tial ili estas destinitaj vivi ne izole, sed societe.
 
-LEØO DE SOCIO
+LEĜO DE SOCIO
 
 
 ## **Izolvivado. Silentpromeso**
 
 *769. Oni konceptas, ke, kiel ĝenerala principo, la* *societa vivo estas natura; sed, ĝar ĝiuj gustoj estas ankaŭ* *naturaj, kial la absoluta izoleco estas riproĝinda gusto,* *se la homo povas en tiu stato trovi plezuron? *
 
-“Øi estas plezuro de egoisto. Estas ankaŭ homoj,
+“Ĝi estas plezuro de egoisto. Estas ankaŭ homoj,
 
 trovantaj plezuron en ebrieco; ĝu ili indas vian aprobon?
 
@@ -9526,9 +9522,9 @@ havas la duoblan meriton, ekstari super la materiaj ĝuoj kaj fari bonon per la 
 kaj kial Dio ĝnsentis al la homo. Dio kondamnas la misuzon, ne la uzadon de la kapabloj, per kiuj Li dotis la homon. Silento estas utila, ĝar per silento vi retiriĝas en vin mem; via Spirito fariĝas pli libera kaj tiel povas ekkomunikiĝi kun ni; sed fari *silentpromeson * estas
 
 
-freneza¼o. Sendube, la homoj, kiuj rigardas tiujn
+frenezaĵo. Sendube, la homoj, kiuj rigardas tiujn
 
-propravolajn rezignojn kiel virta¼ojn, havas ja bonan intencon; sed ili eraras, ĝar ili ne sufiĝe komprenas la verajn leĝojn de Dio.”
+propravolajn rezignojn kiel virtaĵojn, havas ja bonan intencon; sed ili eraras, ĝar ili ne sufiĝe komprenas la verajn leĝojn de Dio.”
 
 La promeso je absoluta silentado, kiel ankaŭ tiu je solerestado, forigas la homon de la societaj interrilatoj, kiuj povas havigi al li okazon fari bonon kaj plenumi la leĝon de progreso.
 
@@ -9539,7 +9535,7 @@ La promeso je absoluta silentado, kiel ankaŭ tiu je solerestado, forigas la hom
 
 “La bestoj vivas la materialan, ne la moralan vivon.
 
-La karesemo de patrino por siaj idoj havas kiel principon la instinkton de konservado de la estuloj, kiujn þi naskis; kiam tiuj estuloj povas jam prizorgi sian propran vivon, tiam þia tasko estas elfinita, la Naturo nenion plu postulas de þi; tial þi ilin forlasas, por zorgi pri novaj naskitoj.”
+La karesemo de patrino por siaj idoj havas kiel principon la instinkton de konservado de la estuloj, kiujn ŝi naskis; kiam tiuj estuloj povas jam prizorgi sian propran vivon, tiam ŝia tasko estas elfinita, la Naturo nenion plu postulas de ŝi; tial ŝi ilin forlasas, por zorgi pri novaj naskitoj.”
 
 *774. Iuj personoj, el la fakto, ke la bestoj estas* *forlasataj de siaj gepatroj, konkludas, ke la familioligiloj* *inter la homoj simple rezultas el societaj moroj kaj ne* *el natura leĝo; kion ni pensu pri tio? *
 
@@ -9555,7 +9551,7 @@ voli similigi lin al ĝi tiuj? La homo havas ion alian krom fiziologiaj bezonoj,
 
 ÆAPITRO VIII
 
-**VII – LEØO DE PROGRESO**
+**VII – LEĜO DE PROGRESO**
 
 *1. Natura stato. - 2. Irado de la progreso. – 3. Degenerintaj popoloj. – 4. Civilizacio. – 5. Progreso de* *la homa leĝaro. – 6. Influo de Spiritismo sur la*
 
@@ -9583,17 +9579,17 @@ La natura stato estas la infaneco de la homaro kaj la deirpunkto de ties intelek
 
 “Kion fari? tiu estas feliĝo de bruto; iuj personoj
 
-ne komprenas alian. Øi estas feliĝo, kia tiu de bestoj.
+ne komprenas alian. Ĝi estas feliĝo, kia tiu de bestoj.
 
 Infanoj ankaŭ estas pli feliĝaj ol plenaĝuloj.”
 
-*778. Æu la homo povas retropaþi en la naturan*
+*778. Æu la homo povas retropaŝi en la naturan*
 
 *staton? *
 
 “Ne; la homo devas senĝese progresadi kaj ne povas
 
-reveni al sia infaneco. Li progresas, ĝar Dio tion volas; pensi, ke la homo povas retropaþi al sia primitiva
+reveni al sia infaneco. Li progresas, ĝar Dio tion volas; pensi, ke la homo povas retropaŝi al sia primitiva
 
 kondiĝo, estus nei la leĝon de progreso.”
 
@@ -9622,18 +9618,18 @@ li do povas elekti. La elvolviĝo de la libera volo sekvas tiun de intelekto kaj
 
 “La kompleta progreso estas la celo; sed la popoloj,
 
-kiel la individuoj, ĝin trafas nur paþo post paþo. Øis la morala sento elvolviĝos ĝe ili, ili povas uzi sian intelekton, eĝ por fari malbonon. Moraleco kaj intelekto estas du fortoj, kiuj nur post multe da tempo sin ekvilibras.”
+kiel la individuoj, ĝin trafas nur paŝo post paŝo. Ĝis la morala sento elvolviĝos ĝe ili, ili povas uzi sian intelekton, eĝ por fari malbonon. Moraleco kaj intelekto estas du fortoj, kiuj nur post multe da tempo sin ekvilibras.”
 
 (365-751)
 
-LEØO DE PROGRESO
+LEĜO DE PROGRESO
 
 
 *781. Æu estas eble al la homo haltigi la iradon de* *la progreso? *
 
 “Ne, sed li povas ĝin iafoje malhelpi.”
 
-— *Kion pensi pri la homoj, penantaj haltigi la iradon* *de l’ progreso kaj igi la homaron retropaþi? *
+— *Kion pensi pri la homoj, penantaj haltigi la iradon* *de l’ progreso kaj igi la homaron retropaŝi? *
 
 “Kompatindaj estuloj, kiujn Dio punos; ili estos
 
@@ -9641,13 +9637,13 @@ renversitaj de la torento, kiun ili vane volas bari.”
 
 Æar progreso estas kondiĝo de la homa naturo, neniu
 
-do kapablas ĝntraŭstari. Øi estas *viva forto*, kiun la malbonaj leĝoj povas ĝeni, sed ne bridi. Kiam tiuj leĝoj fariĝas neakordigeblaj kun tiu forto, ĝi tiu disbatas ilin kaj ĝiujn homojn, kiuj penas ilnservi; kaj tiel estos plu, ĝis la homo konformigos siajn leĝojn al la dia justeco, kiu volas bonon por ĝiuj, ne leĝojn faritajn de fortulo malprofite por malfortulo.
+do kapablas ĝntraŭstari. Ĝi estas *viva forto*, kiun la malbonaj leĝoj povas ĝeni, sed ne bridi. Kiam tiuj leĝoj fariĝas neakordigeblaj kun tiu forto, ĝi tiu disbatas ilin kaj ĝiujn homojn, kiuj penas ilnservi; kaj tiel estos plu, ĝis la homo konformigos siajn leĝojn al la dia justeco, kiu volas bonon por ĝiuj, ne leĝojn faritajn de fortulo malprofite por malfortulo.
 
 *782. Æu iuj homoj bonafide ne embarasas la*
 
 *progreson, pri kiu ili pensas, ke ili ĝin favoras, ĝar ili* *ĝin rigardas el sia vidpunkto, kaj ofte tie, kie ĝi ne estas? *
 
-“Bagatela þtoneto sub rado de l’ veturilo, sed kiu ne malhelpas ties antaŭeniron.”
+“Bagatela ŝtoneto sub rado de l’ veturilo, sed kiu ne malhelpas ties antaŭeniron.”
 
 *783. Æu la perfektiĝo de la homaro iras ĝiam*
 
@@ -9657,7 +9653,7 @@ do kapablas ĝntraŭstari. Øi estas *viva forto*, kiun la malbonaj leĝoj povas
 
 La homo ne povas eterne restadi en neklereco, ĝar li
 
-devas trafi la celon, difinitan de la Providenco; li sin instruas per la forto de la okazoj. La moralaj, kiel la sociaj, revo-lucioj iom post iom enfiltriĝas en liajn ideojn; ili ĝermas dum jarcentoj, poste ili subite ekkrevas kaj frakasas la el-konsumitan konstrua¼on de l’ pasinteco, jam ne harmoniantan kun la novaj bezonoj kaj aspiroj.
+devas trafi la celon, difinitan de la Providenco; li sin instruas per la forto de la okazoj. La moralaj, kiel la sociaj, revo-lucioj iom post iom enfiltriĝas en liajn ideojn; ili ĝermas dum jarcentoj, poste ili subite ekkrevas kaj frakasas la el-konsumitan konstruaĵon de l’ pasinteco, jam ne harmoniantan kun la novaj bezonoj kaj aspiroj.
 
 La homo ofte vidas en tiuj skuegoj nur la momentajn
 
@@ -9668,28 +9664,28 @@ admiras la planojn de la Providenco, kiu el malbono naskas bonon. Tiel same vent
 
 *784. La malico de la homo estas granda; ĝu ne*
 
-*þajnas, ke li kankre iradas anstataŭ antaŭenpaþi, almenaŭ* *el la morala vidpunkto? *
+*ŝajnas, ke li kankre iradas anstataŭ antaŭenpaŝi, almenaŭ* *el la morala vidpunkto? *
 
-“Vi eraras; atente observu la tuton, kaj vi vidos, ke la homo antaŭeniras: li pli ĝuste komprenas, kio estas nekonvena, kaj ĝiutage reformas maljusta¼ojn. Malbono devas esti ekscesa, por ke la homo sentu la neceson de bono kaj de reformoj.”
+“Vi eraras; atente observu la tuton, kaj vi vidos, ke la homo antaŭeniras: li pli ĝuste komprenas, kio estas nekonvena, kaj ĝiutage reformas maljustaĵojn. Malbono devas esti ekscesa, por ke la homo sentu la neceson de bono kaj de reformoj.”
 
 *785. Kiu estas la plej granda baro al la progreso? *
 
-“Fiero kaj egoismo; mi parolas pri la morala progreso, ĝar la intelekta ĝiam antaŭeniras; þajnas ja,
+“Fiero kaj egoismo; mi parolas pri la morala progreso, ĝar la intelekta ĝiam antaŭeniras; ŝajnas ja,
 
-unuavide, ke ĝi pliintensigas la aktivecon de tiuj malvirtoj; efektive, ĝi kreskigas avidemon kaj amon je riĝa¼oj, kaj ĝi tiuj, siavice, instigas la homon al la esploroj, kiuj faras lian Spiriton pli klarvida. Tiel ĝiuj aferoj interligiĝas, en la morala, kiel en la fizika mondo, kaj el malbono povas naskiĝi bono; sed tiu stato de la aferoj daŭras nur sian propran tempon; ĝi þanĝiĝas laŭ tio, kiel la homo pli bone komprenas, ke, krom ĝuado de la surteraj
+unuavide, ke ĝi pliintensigas la aktivecon de tiuj malvirtoj; efektive, ĝi kreskigas avidemon kaj amon je riĝaĵoj, kaj ĝi tiuj, siavice, instigas la homon al la esploroj, kiuj faras lian Spiriton pli klarvida. Tiel ĝiuj aferoj interligiĝas, en la morala, kiel en la fizika mondo, kaj el malbono povas naskiĝi bono; sed tiu stato de la aferoj daŭras nur sian propran tempon; ĝi ŝanĝiĝas laŭ tio, kiel la homo pli bone komprenas, ke, krom ĝuado de la surteraj
 
-hava¼oj, ankaŭ ekzistas treege pli granda kaj pli daŭra feliĝo.” (Vidu *Egoismo*, ĝap. XII.)
+havaĵoj, ankaŭ ekzistas treege pli granda kaj pli daŭra feliĝo.” (Vidu *Egoismo*, ĝap. XII.)
 
-Estas du specoj de progreso, sin reciproke subtenantaj kaj tamen ne irantaj flanko ĝe flanko: la intelekta kaj la morala progreso. Æe la civilizitaj popoloj, la unua ricevas, dum ĝi tiu jarcento (20), ĝiajn dezirindajn favorhelpojn, kiuj ĝin levis ĝis neniam antaŭe konata þtupo. Multo mankas al la dua, por ke ĝi atingu saman nivelon; sed, malgraŭ tio, ( 2 0 ) Kompreneble, la XIX-a, kiam vivis A. Kardec.
+Estas du specoj de progreso, sin reciproke subtenantaj kaj tamen ne irantaj flanko ĝe flanko: la intelekta kaj la morala progreso. Æe la civilizitaj popoloj, la unua ricevas, dum ĝi tiu jarcento (20), ĝiajn dezirindajn favorhelpojn, kiuj ĝin levis ĝis neniam antaŭe konata ŝtupo. Multo mankas al la dua, por ke ĝi atingu saman nivelon; sed, malgraŭ tio, ( 2 0 ) Kompreneble, la XIX-a, kiam vivis A. Kardec.
 
-Tiun ĝi libron Kardec skribis antaŭ pli ol cent jaroj. Dum ĝi tiu tempo, scienco kaj tekniko progresis multe pli ol en la antaŭa jarmilo kaj donis al la homaro milojn da bona¼oj: fonografo, radiofonio, aviado, utiligo de l’ atomenergio k . a .
+Tiun ĝi libron Kardec skribis antaŭ pli ol cent jaroj. Dum ĝi tiu tempo, scienco kaj tekniko progresis multe pli ol en la antaŭa jarmilo kaj donis al la homaro milojn da bonaĵoj: fonografo, radiofonio, aviado, utiligo de l’ atomenergio k . a .
 
 - *La Trad*.
 
-LEØO DE PROGRESO
+LEĜO DE PROGRESO
 
 
-se oni komparas la hodiaŭajn sociajn morojn kun tiuj en la pasintaj jarcentoj, oni devus ja esti blinda, por ne konfesi ties progreson. Kaj, kial la supreniranta marþado haltus prefere rilate al moraleco, ol al intelekto? Kial ne estos inter la dek-naŭa kaj la dudek-kvara jarcento tiom da diferenco, kiom inter la dek-kvara kaj la dek-naŭa? Tion pridubi estus kiel aserti, ke la homaro troviĝas en la apogeo de perfekteco
+se oni komparas la hodiaŭajn sociajn morojn kun tiuj en la pasintaj jarcentoj, oni devus ja esti blinda, por ne konfesi ties progreson. Kaj, kial la supreniranta marŝado haltus prefere rilate al moraleco, ol al intelekto? Kial ne estos inter la dek-naŭa kaj la dudek-kvara jarcento tiom da diferenco, kiom inter la dek-kvara kaj la dek-naŭa? Tion pridubi estus kiel aserti, ke la homaro troviĝas en la apogeo de perfekteco
 
 - kio estus absurdo -, aŭ ke ĝi estas morale neperfektigebla – kion la sperto malkonfirmas.
 
@@ -9708,7 +9704,7 @@ loĝis dometaĝon; vi riĝiĝas kaj ĝin forlasas por loĝi palacon. Poste venas
 
 vian lokon en la domaĝo, kaj li forte ekĝojas, ĝar
 
-li iam havis nenian þirmejon. Nu! eksciu, ke la Spiritoj, enkarniĝintaj en tiun degenerintan popolon, ne estas tiuj mem, kiuj ĝin formis dum ĝia glortempo; tiuj, jam
+li iam havis nenian ŝirmejon. Nu! eksciu, ke la Spiritoj, enkarniĝintaj en tiun degenerintan popolon, ne estas tiuj mem, kiuj ĝin formis dum ĝia glortempo; tiuj, jam
 
 progresintaj, foriris en pli perfektajn loĝejojn kaj progresis plu, dum aliaj, malpli pregresintaj, venis al tiu
 
@@ -9729,7 +9725,7 @@ loko, kiun ili, siavice, iam forlasos.”
 
 homo, kia vi nun estas.”
 
-*788. La popoloj estas kolektivaj individuoj, kiuj,* *kiel la individuoj mem, travivas infanecon, plenaĝecon* *kaj kadukecon; ĝu tiu vera¼o, konfirmita de la historio,* *ne povas igi pensi, ke la plej progresintaj ĝijarcentaj* *popoloj ankaŭ kadukiĝos kaj estingiĝos, kiel la antikvaj? *
+*788. La popoloj estas kolektivaj individuoj, kiuj,* *kiel la individuoj mem, travivas infanecon, plenaĝecon* *kaj kadukecon; ĝu tiu veraĵo, konfirmita de la historio,* *ne povas igi pensi, ke la plej progresintaj ĝijarcentaj* *popoloj ankaŭ kadukiĝos kaj estingiĝos, kiel la antikvaj? *
 
 “La popoloj, vivantaj nur la korpan vivon, tiuj, kies grandeco sin bazas sur forto kaj sur la vasteco de la teritorio, kiujn ili okupas, naskiĝas, kreskas kaj mortas, ĝar la forto de iu popolo elĝerpiĝas kiel la homa; tiuj, kies egoismaj leĝoj kontraŭas la progreson de la lumoj kaj de la karitato, mortas, ĝar lumo forbalaas mallumon, karitato neniigas egoismon; sed la popoloj, kiel la
 
@@ -9745,16 +9741,16 @@ la popoloj praktikos reciprokan karitaton, kiel la
 
 individuoj, de homo al homo; tiel ili vivos feliĝaj kaj en paco, ĝar neniu ekpensos fari malbonon al sia najbaro, nek vivi je ties kostopago.”
 
-La homaro progresas per la individuoj, kiuj iom post iom pliboniĝas kaj instruiĝas; kiam ĝi tiuj estas plinombraj, ili superregas kaj kuntrenas la ceterajn. Iam kaj iam aperas inter ili jen geniuloj, antaŭenpuþantaj la homaron, jen estroj, iloj de Dio, kiuj en kelkaj jaroj igas ĝin antaŭenpaþi plurajn jarcentojn.
+La homaro progresas per la individuoj, kiuj iom post iom pliboniĝas kaj instruiĝas; kiam ĝi tiuj estas plinombraj, ili superregas kaj kuntrenas la ceterajn. Iam kaj iam aperas inter ili jen geniuloj, antaŭenpuŝantaj la homaron, jen estroj, iloj de Dio, kiuj en kelkaj jaroj igas ĝin antaŭenpaŝi plurajn jarcentojn.
 
-La progreso de la popoloj ankoraŭ plievidentigas la justecon de la reenkarniĝado. La virtuloj faras laŭdindajn klo-LEØO DE PROGRESO
+La progreso de la popoloj ankoraŭ plievidentigas la justecon de la reenkarniĝado. La virtuloj faras laŭdindajn klo-LEĜO DE PROGRESO
 
 
-podojn, por morale kaj intelekte peli iun nacion; tiel aliiĝinte, tiu nacio estos certe pli feliĝa en ĝi tiu mondo kaj en la alia; sed, dum sia malrapida irado tra la jarcentoj, miloj da individuoj ĝiutage mortas; kiu estos la sorto de tiuj, falantaj sur la vojon? Æu ilia relativa malsupereco tenos ilin for de la feliĝo, destinita al la laste venintaj? Aŭ, ĝu ilia feliĝo estas relativa? Tian maljusta¼on la dia juĝo ne povus dikti.
+podojn, por morale kaj intelekte peli iun nacion; tiel aliiĝinte, tiu nacio estos certe pli feliĝa en ĝi tiu mondo kaj en la alia; sed, dum sia malrapida irado tra la jarcentoj, miloj da individuoj ĝiutage mortas; kiu estos la sorto de tiuj, falantaj sur la vojon? Æu ilia relativa malsupereco tenos ilin for de la feliĝo, destinita al la laste venintaj? Aŭ, ĝu ilia feliĝo estas relativa? Tian maljustaĵon la dia juĝo ne povus dikti.
 
-Per la plureco de ekzistadoj, la rajto je feliĝo estas sama por ĝiuj: progreso estas rifuzita al neniu; ĝar tiuj, kiuj vivis en tempo de barbareco, eble revenos en tempo de civilizacio, por vivi ĝe la sama aŭ ĝe alia popolo, tial ĝiuj profitas el la supreniranta marþado.
+Per la plureco de ekzistadoj, la rajto je feliĝo estas sama por ĝiuj: progreso estas rifuzita al neniu; ĝar tiuj, kiuj vivis en tempo de barbareco, eble revenos en tempo de civilizacio, por vivi ĝe la sama aŭ ĝe alia popolo, tial ĝiuj profitas el la supreniranta marŝado.
 
-Sed la doktrino de la unusoleco de ekzistadoj prezentus ĝi tie ankoraŭ unu malfacila¼on. Laŭ tiu doktrino, la animo estas kreita ĝe la naskiĝo de la homo; sekve, se iu homo progresis pli ol alia, tio signifas, ke Dio kreis por la unua pli perfektan animon. Kial tia favoro? Kian meriton tiu homo havas, li, kiu ne vivis pli ol alia, ofte ja malpli, por esti dotita per supera animo? Sed ankoraŭ ne tie kuþas la ĝefa malfacila¼o. Iu nacio evoluas, en mil jaroj, de barbara al civilizita stato. Se la homoj vivus mil jarojn, oni komprenus, ke, dum tiu periodo, ili havus tempon por progresi; sed ili mortas ĝiutage, en plej diversaj aĝoj; ili senĝese anstataŭas unuj aliajn, tiel, ke ĝiu tago vidas aperon kaj malaperon de homoj.
+Sed la doktrino de la unusoleco de ekzistadoj prezentus ĝi tie ankoraŭ unu malfacilaĵon. Laŭ tiu doktrino, la animo estas kreita ĝe la naskiĝo de la homo; sekve, se iu homo progresis pli ol alia, tio signifas, ke Dio kreis por la unua pli perfektan animon. Kial tia favoro? Kian meriton tiu homo havas, li, kiu ne vivis pli ol alia, ofte ja malpli, por esti dotita per supera animo? Sed ankoraŭ ne tie kuŝas la ĝefa malfacilaĵo. Iu nacio evoluas, en mil jaroj, de barbara al civilizita stato. Se la homoj vivus mil jarojn, oni komprenus, ke, dum tiu periodo, ili havus tempon por progresi; sed ili mortas ĝiutage, en plej diversaj aĝoj; ili senĝese anstataŭas unuj aliajn, tiel, ke ĝiu tago vidas aperon kaj malaperon de homoj.
 
 En la fino de mil jaroj, jam ne estas trovataj postesignoj de la unuaj loĝantoj; la nacio, pasintatempe barbara, estas nun civilizita: kio progresis? ĝu la antaŭe barbaraj individuoj?
 
@@ -9770,9 +9766,9 @@ La animoj, venantaj en la tempo de civilizacio, havis sian infanecon kiel ĝiuj 
 
 kaj antaŭe staras
 
-pro jam farita progreso; ili venas, altirate de medio, kiun ili simpatias kaj konforma al ilia nuna stato; tiel, la zorgoj por la civilizo de iu popolo ne rezultigas estontan kreadon de pli perfektaj animoj, sed altiras animojn jam progresintajn, ĝu tiuj jam vivis ĝe tiu popolo dum ties barbareco, aŭ venas de alia loko. Jen la þlosilo de l’ progreso
+pro jam farita progreso; ili venas, altirate de medio, kiun ili simpatias kaj konforma al ilia nuna stato; tiel, la zorgoj por la civilizo de iu popolo ne rezultigas estontan kreadon de pli perfektaj animoj, sed altiras animojn jam progresintajn, ĝu tiuj jam vivis ĝe tiu popolo dum ties barbareco, aŭ venas de alia loko. Jen la ŝlosilo de l’ progreso
 
-de la tuta homaro; kiam ĝiuj popoloj staros sur la sama nivelo por la sento de bono, tiam la Tero estos kunvenejo nur de bonaj Spiritoj, kiuj vivos frate kunigitaj; kaj la malbonaj, tie sentante ĝenon kaj forpuþadon, iros serĝi en malsuperaj mondoj sian konvenan rondon, ĝis ili indos reveni al la aliformigita mondo, el kiu ili eliris. La vulgara teorio havas ankaŭ kiel konsekvencon, ke la laboroj por socia plibonigo profitigas nur la nunajn kaj la estontajn generaciojn; la rezultato de tiuj laboroj estas nula por la pasintaj generacioj, kiuj faris la eraron veni tro frue kaj kiuj ĝiam ankoraŭ estos tiaj, kiaj iliaj barbara¼oj ebligis al ili esti. Laŭ la doktrino de la Spiritoj, la antaŭaj progresoj estas utilaj ankaŭ al tiuj generacioj, kiuj revenas, por vivi en pli bonaj kondiĝoj kaj kiuj tial povas pliperfektiĝi en la naskejo de la civilizacio. (222)
+de la tuta homaro; kiam ĝiuj popoloj staros sur la sama nivelo por la sento de bono, tiam la Tero estos kunvenejo nur de bonaj Spiritoj, kiuj vivos frate kunigitaj; kaj la malbonaj, tie sentante ĝenon kaj forpuŝadon, iros serĝi en malsuperaj mondoj sian konvenan rondon, ĝis ili indos reveni al la aliformigita mondo, el kiu ili eliris. La vulgara teorio havas ankaŭ kiel konsekvencon, ke la laboroj por socia plibonigo profitigas nur la nunajn kaj la estontajn generaciojn; la rezultato de tiuj laboroj estas nula por la pasintaj generacioj, kiuj faris la eraron veni tro frue kaj kiuj ĝiam ankoraŭ estos tiaj, kiaj iliaj barbaraĵoj ebligis al ili esti. Laŭ la doktrino de la Spiritoj, la antaŭaj progresoj estas utilaj ankaŭ al tiuj generacioj, kiuj revenas, por vivi en pli bonaj kondiĝoj kaj kiuj tial povas pliperfektiĝi en la naskejo de la civilizacio. (222)
 
 
 ## **Civilizacio**
@@ -9789,7 +9785,7 @@ de infaneco al matureco.”
 
 la verkon de Dio.”
 
-*791. Æu la civilizacio iam elpuriĝos ĝis tia grado,* *ke ĝi ekstermos la malbona¼ojn de ĝi kaŭzitajn? *
+*791. Æu la civilizacio iam elpuriĝos ĝis tia grado,* *ke ĝi ekstermos la malbonaĵojn de ĝi kaŭzitajn? *
 
 “Jes, tiam, kiam moraleco estos tiel evoluinta kiel
 
@@ -9805,7 +9801,7 @@ ricevi tiun bonon.”
 
 “Jes, kaj tial, ĝar ĝiuj kapabloj de la Spirito ne
 
-samtempe progresas; tempo estas bezona por ĝio. Vi ne LEØO DE PROGRESO
+samtempe progresas; tempo estas bezona por ĝio. Vi ne LEĜO DE PROGRESO
 
 
 povas atendi perfektajn fruktojn el nekompleta civilizacio.”
@@ -9816,13 +9812,13 @@ povas atendi perfektajn fruktojn el nekompleta civilizacio.”
 
 “Vi ĝin ekkonas per ĝia morala evoluostadio. Vi
 
-opinias vin multe progresintaj, ĝar vi jam faris grandajn eltrovojn kaj mirindajn elpensa¼ojn; ĝar vi loĝas pli bonajn domojn kaj portas pli bonajn vestojn, ol la sovaĝuloj; sed vi rajtos diri, ke vi estas vere civilizitaj nur tiam, kiam vi forpuþos de via socio la malvirtojn, kiuj ĝin malhonoras, kaj kiam vi vivos kiel fratoj, reciproke
+opinias vin multe progresintaj, ĝar vi jam faris grandajn eltrovojn kaj mirindajn elpensaĵojn; ĝar vi loĝas pli bonajn domojn kaj portas pli bonajn vestojn, ol la sovaĝuloj; sed vi rajtos diri, ke vi estas vere civilizitaj nur tiam, kiam vi forpuŝos de via socio la malvirtojn, kiuj ĝin malhonoras, kaj kiam vi vivos kiel fratoj, reciproke
 
 praktikantaj la kristanan karitaton; ĝis tiam vi estos nur kleraj popoloj, laŭirantaj la unuan fazon de civilizacio.”
 
-La civilizacio havas siajn þtupojn, kiel ĝiaj aferoj. Nekompleta civilizacio estas transiĝostato, naskanta malbona¼ojn proprajn, nekonantajn en la primitiva stato; malgraŭ tio, ĝi ja estas natura, necesa progreso, kunportanta la kuracilon kontraŭ la malbona¼o, kiun ĝi kaŭzas. Laŭ tio, kiel ĝi pliperfektiĝas, la civilizacio detruas kelkajn el la malbona¼oj, kiujn ĝi naskis; tiuj malbona¼oj tute malaperos ĝe la ekstaro de la morala progreso.
+La civilizacio havas siajn ŝtupojn, kiel ĝiaj aferoj. Nekompleta civilizacio estas transiĝostato, naskanta malbonaĵojn proprajn, nekonantajn en la primitiva stato; malgraŭ tio, ĝi ja estas natura, necesa progreso, kunportanta la kuracilon kontraŭ la malbonaĵo, kiun ĝi kaŭzas. Laŭ tio, kiel ĝi pliperfektiĝas, la civilizacio detruas kelkajn el la malbonaĵoj, kiujn ĝi naskis; tiuj malbonaĵoj tute malaperos ĝe la ekstaro de la morala progreso.
 
-El du popoloj, atingintaj la supron de la socia þtuparo, oni povas diri, ke estas la pli civilizita, laŭ la vera senco de l’ vorto, tiu, ĝe kiu troviĝas malpli da egoismo, voluptamo kaj fiero; kies anoj estas pli intelektaj kaj moralaj ol materiecaj; kie la intelekto povas pli libere disvolviĝi; ĝe kiu oni trovas pli da reciprokaj boneco, sincereco, bonfaremo kaj grandanimeco; kie la antaŭjuĝoj pri kasto kaj naskiĝo estas malpli enradikiĝintaj, ĝar tiaj antaŭjuĝoj estas nekonformaj al la vera amo al la proksimulo; kies leĝoj kreas nenian privilegion kaj estas la samaj tiel por la lasta, kiel por la unua el la homoj; ĝe kiu juĝo estas farata kun malpli da partieco; ĝe kiu la vivo, la kredoj kaj la opinioj de la homo estas pli respektataj; ĝe kiu la nombro da malfeliĝuloj estas malpli granda; kaj, fine, ĝe kiu la bonvolema homo estas ĝiam certa, ke porviva¼oj neniam mankos al li.
+El du popoloj, atingintaj la supron de la socia ŝtuparo, oni povas diri, ke estas la pli civilizita, laŭ la vera senco de l’ vorto, tiu, ĝe kiu troviĝas malpli da egoismo, voluptamo kaj fiero; kies anoj estas pli intelektaj kaj moralaj ol materiecaj; kie la intelekto povas pli libere disvolviĝi; ĝe kiu oni trovas pli da reciprokaj boneco, sincereco, bonfaremo kaj grandanimeco; kie la antaŭjuĝoj pri kasto kaj naskiĝo estas malpli enradikiĝintaj, ĝar tiaj antaŭjuĝoj estas nekonformaj al la vera amo al la proksimulo; kies leĝoj kreas nenian privilegion kaj estas la samaj tiel por la lasta, kiel por la unua el la homoj; ĝe kiu juĝo estas farata kun malpli da partieco; ĝe kiu la vivo, la kredoj kaj la opinioj de la homo estas pli respektataj; ĝe kiu la nombro da malfeliĝuloj estas malpli granda; kaj, fine, ĝe kiu la bonvolema homo estas ĝiam certa, ke porvivaĵoj neniam mankos al li.
 
 
 **Progreso de la homa leĝaro**
@@ -9841,7 +9837,7 @@ de la plej fortaj, kiuj ilin faris por sia profito propra.
 
 Estis ja necese modifi tiujn leĝojn, laŭmezure kiel la homoj pli bone komprenis justecon. La homaj leĝoj estas ĝiam pli staremaj laŭ tio, kiel ili pli proksimiĝas al la vera justeco, tio estas, kiel ili ampleksas ĝiujn homojn kaj identiĝas kun la natura leĝo.”
 
-La civilizacio havigis al la homo novajn bezonojn, rilatajn al lia socia pozicio. Øi devis do reguligi per homaj leĝoj la rajtojn kaj devojn de tiu pozicio; sed, sub la influo de la pasioj, la homo ofte kreadis imagajn rajtojn kaj devojn, kiujn la natura leĝo kondamnas kaj kiujn la popoloj forstrekas de siaj kodoj, proporcie kiel ili progresas. La natura leĝo estas neþanĝema kaj la sama por ĝiuj; la homa leĝo estas variema kaj progresema; nur ĝi tiu povis, en la frua tempo de la socioj, sankcii la rajton de l’ plej forta.
+La civilizacio havigis al la homo novajn bezonojn, rilatajn al lia socia pozicio. Ĝi devis do reguligi per homaj leĝoj la rajtojn kaj devojn de tiu pozicio; sed, sub la influo de la pasioj, la homo ofte kreadis imagajn rajtojn kaj devojn, kiujn la natura leĝo kondamnas kaj kiujn la popoloj forstrekas de siaj kodoj, proporcie kiel ili progresas. La natura leĝo estas neŝanĝema kaj la sama por ĝiuj; la homa leĝo estas variema kaj progresema; nur ĝi tiu povis, en la frua tempo de la socioj, sankcii la rajton de l’ plej forta.
 
 *796. Æu la severeco de la punleĝoj ne estas ja nepre* *necesa ĝe la nuna stato de la socio? *
 
@@ -9851,7 +9847,7 @@ La civilizacio havigis al la homo novajn bezonojn, rilatajn al lia socia pozicio
 
 “Tio venas tute nature pro la cirkonstancoj kaj sub
 
-la influo de virtaj homoj, kondukantaj la popolojn sur la LEØO DE PROGRESO
+la influo de virtaj homoj, kondukantaj la popolojn sur la LEĜO DE PROGRESO
 
 
 vojo de progreso. La homo jam multajn leĝojn reformis kaj ankoraŭ multajn aliajn reformos. Atendu!”
@@ -9864,7 +9860,7 @@ vojo de progreso. La homo jam multajn leĝojn reformis kaj ankoraŭ multajn alia
 
 epokon en la historio de la homaro, ĝar ĝi troviĝas en la Naturo kaj tempo venis, kiam ĝi devas okupi lokon inter la homaj okazoj; tamen ĝi devas elporti grandajn batalojn, prefere kontraŭ intereso ol kontraŭ konvinkiteco, ĝar estus senutile ignori, ke al iuj personoj interesas kontraŭbatali ĝin, iuj pro memamo, aliaj pro tute materiaj kaŭzoj; sed tiuj kontraŭuloj, troviĝante pli kaj pli izolitaj, estos fine devigitaj pensi kiel ĝiuj, alie ili vokos al si mokridon.”
 
-La ideoj transformiĝas nur kun la kreskado de la tempo, neniam subite; ili malvigliĝas de generacio al generacio kaj fine, iom post iom, malaperas kun tiuj, kiuj ilin subtenadis kaj kiujn anstataŭas aliaj individuoj, konvinkitaj, pri novaj principoj, kiel okazas al politikaj ideoj. Vidu paganismon; hodiaŭ neniu persono certe praktikas la religiajn ideojn de tiuj tempoj; tamen plurajn jarcentojn post la apero de Kristanismo, ili lasis postesignojn, kiujn nur la kompleta renovigo de la rasoj povis forviþi. Tio sama okazos al Spiritismo; ĝi faras multe da progresoj, sed ekzistos ankoraŭ, dum du aŭ tri generacioj, ia fermentanta nekredemo, kiun nur la tempo forpelos. Tamen ĝia dissemado estos pli rapida ol tiu de Kristanismo, ĝar ĝi tiu mem, sur kiu ĝi sin apogas, tra-batas al ĝi vojon. Kristanismo devis detrui; Spiritismo devas nur konstrui.
+La ideoj transformiĝas nur kun la kreskado de la tempo, neniam subite; ili malvigliĝas de generacio al generacio kaj fine, iom post iom, malaperas kun tiuj, kiuj ilin subtenadis kaj kiujn anstataŭas aliaj individuoj, konvinkitaj, pri novaj principoj, kiel okazas al politikaj ideoj. Vidu paganismon; hodiaŭ neniu persono certe praktikas la religiajn ideojn de tiuj tempoj; tamen plurajn jarcentojn post la apero de Kristanismo, ili lasis postesignojn, kiujn nur la kompleta renovigo de la rasoj povis forviŝi. Tio sama okazos al Spiritismo; ĝi faras multe da progresoj, sed ekzistos ankoraŭ, dum du aŭ tri generacioj, ia fermentanta nekredemo, kiun nur la tempo forpelos. Tamen ĝia dissemado estos pli rapida ol tiu de Kristanismo, ĝar ĝi tiu mem, sur kiu ĝi sin apogas, tra-batas al ĝi vojon. Kristanismo devis detrui; Spiritismo devas nur konstrui.
 
 *799. En kia maniero Spiritismo povas kunhelpi por* *la progreso? *
 
@@ -9879,15 +9875,15 @@ vera intereso. Æar la estonta vivo jam ne estas vualita de la dubo, la homo tia
 
 “Tiu apenaŭ konus la homojn, kiu kredus, ke ia ajn
 
-kaŭzo povus ilin aliigi kvazaŭ per magio. La ideoj sin iom post iom modifas laŭ la individuoj, kaj estas bezonaj kelkaj generacioj, por ke estu tute forviþitaj la postesignoj de malnovaj kutimoj. La transformado povas fariĝi
+kaŭzo povus ilin aliigi kvazaŭ per magio. La ideoj sin iom post iom modifas laŭ la individuoj, kaj estas bezonaj kelkaj generacioj, por ke estu tute forviŝitaj la postesignoj de malnovaj kutimoj. La transformado povas fariĝi
 
-nur kun la kreskado de la tempo, grade, paþo post paþo; ĝe ĝiu generacio leviĝas parto de la vualo; Spiritismo venas ĝin tutan disþiri; sed, intertempe, se ĝia efiko estus nur, ke iu korektus almenaŭ unu solan el siaj malvirtetoj, ĝi jam igus tiun homon fari grandan paþon antaŭen kaj alportus al li grandan utilon, ĝar tiu unua paþo plifaciligus aliajn.”
+nur kun la kreskado de la tempo, grade, paŝo post paŝo; ĝe ĝiu generacio leviĝas parto de la vualo; Spiritismo venas ĝin tutan disŝiri; sed, intertempe, se ĝia efiko estus nur, ke iu korektus almenaŭ unu solan el siaj malvirtetoj, ĝi jam igus tiun homon fari grandan paŝon antaŭen kaj alportus al li grandan utilon, ĝar tiu unua paŝo plifaciligus aliajn.”
 
 *801. * *Kial la Spiritoj ne instruadis ĝiam kiel hodiaŭ? *
 
 “Vi ne instruas al infanoj tion saman, kion al
 
-plenaĝuloj, kaj vi ne donas al ¼usnaskito nutra¼on, kiun ĝi ne povas digesti; por ĝiu afero estas tempo difinita.
+plenaĝuloj, kaj vi ne donas al ĵusnaskito nutraĵon, kiun ĝi ne povas digesti; por ĝiu afero estas tempo difinita.
 
 Ili instruis multe da aferoj, kiujn la homoj ne komprenis aŭ falsis, sed kiujn hodiaŭ la homoj povas kompreni. Per sia instruado, kvankam nekompleta, ili preparis la grundon por semo, kiu estas nun fruktonta.”
 
@@ -9895,18 +9891,18 @@ Ili instruis multe da aferoj, kiujn la homoj ne komprenis aŭ falsis, sed kiujn 
 
 “Vi volus miraklojn; Dio ilin abunde dissemas sub
 
-viaj paþoj, kaj inter vi estas homoj, kiuj Lin malkonfesas.
+viaj paŝoj, kaj inter vi estas homoj, kiuj Lin malkonfesas.
 
-Æu la Kristo mem konvinkis siajn samtempulojn per siaj mireginda¼oj? Æu vi ne vidas hodiaŭ homojn, kiuj neas LEØO DE PROGRESO
+Æu la Kristo mem konvinkis siajn samtempulojn per siaj miregindaĵoj? Æu vi ne vidas hodiaŭ homojn, kiuj neas LEĜO DE PROGRESO
 
 
 la plej evidentajn faktojn, okazantajn antaŭ iliaj okuloj?
 
-Æu iuj ne diras, ke ili ne kredus, eĝ se ili vidus tiujn faktojn? Ne; ne per mireginda¼oj Dio volas konverti la homojn; per Sia bonkoreco, Li volas lasi al ili la meriton konvinkiĝi mem per sia prudento.”
+Æu iuj ne diras, ke ili ne kredus, eĝ se ili vidus tiujn faktojn? Ne; ne per miregindaĵoj Dio volas konverti la homojn; per Sia bonkoreco, Li volas lasi al ili la meriton konvinkiĝi mem per sia prudento.”
 
 ÆAPITRO IX
 
-**VIII - LEØO DE EGALECO**
+**VIII - LEĜO DE EGALECO**
 
 *1. Natura egaleco. – 2. Malegaleco de kapabloj. –*
 
@@ -9921,7 +9917,7 @@ la plej evidentajn faktojn, okazantajn antaŭ iliaj okuloj?
 
 “Jes, ĝiuj iras al sama celo, kaj Dio faris Siajn
 
-leĝojn por ĝiuj. Vi ofte diras: la suno lumas por ĝiuj; vi per tio esprimas vera¼on pli grandan kaj pli ĝeneralan, ol kiel vi pensas.”
+leĝojn por ĝiuj. Vi ofte diras: la suno lumas por ĝiuj; vi per tio esprimas veraĵon pli grandan kaj pli ĝeneralan, ol kiel vi pensas.”
 
 Æiuj homoj estas submetitaj al la samaj naturaj leĝoj; ĝiuj naskiĝas same malfortaj, estas elmetataj al samaj doloroj, kaj la korpo de riĝulo neniiĝas tiel, kiel tiu de malriĝulo.
 
@@ -9934,7 +9930,7 @@ Neniun homon Dio dotis per natura supereco, ĝu pri naskiĝo, ĝu pri morto: ĝi
 
 *homoj? *
 
-“Dio kreis ĝiujn Spiritojn egalaj, sed ĝiu el ili jam vivis pli aŭ malpli da tempo, kaj, sekve, ĝiu akiris pli LEØO DE EGALECO
+“Dio kreis ĝiujn Spiritojn egalaj, sed ĝiu el ili jam vivis pli aŭ malpli da tempo, kaj, sekve, ĝiu akiris pli LEĜO DE EGALECO
 
 
 aŭ malpli da kapabloj; la diferenco venas de la grado de ĝies sperto kaj dependas ankaŭ de ĝies volo, kiu estas ja lia libera volo; de tio rezultas, ke iuj pli rapide perfektiĝas kaj tial ricevas kapablojn malsamajn, ol aliaj. La diverseco de kapabloj estas necesa, por ke ĝiu povu
@@ -9943,7 +9939,7 @@ kunlabori por la realigo de la Providencaj projektoj, en la limoj de siaj intele
 
 *805. Æu, transpasante de supera al malsupera mondo,* *la Spirito plene konservas la akiritajn kapablojn? *
 
-“Jes, ni tion jam diris; progresinta Spirito ne refalas; en sia spirita stato, li povas elekti envolva¼on malpli delikatan aŭ pozicion malpli altan, ol tiu, kiun li jam havis; sed ĝio ĝi estas farata ĝiam por utili al li kiel instruo kaj por helpi lin progresi.” (180)
+“Jes, ni tion jam diris; progresinta Spirito ne refalas; en sia spirita stato, li povas elekti envolvaĵon malpli delikatan aŭ pozicion malpli altan, ol tiu, kiun li jam havis; sed ĝio ĝi estas farata ĝiam por utili al li kiel instruo kaj por helpi lin progresi.” (180)
 
 La diverseco de kapabloj de la homo ne originas do el intima naturo de lia kreado, sed el la grado da perfektiĝo, kiun atingis la enkarniĝintaj Spiritoj. Dio ne kreis la mal-egalecon de kapabloj, sed permesis, ke la diversaj gradoj da elvolviĝo unu kun alia kontaktu, por ke la pli progresintaj povu helpi la malpli rapidantajn, kaj ankaŭ, por ke la homoj, bezonante reciprokan helpon, plenumu la leĝon de karitato, kiu devas ilin unuigi.
 
@@ -9952,7 +9948,7 @@ La diverseco de kapabloj de la homo ne originas do el intima naturo de lia kread
 
 *806. Æu la malegaleco de sociaj kondiĝoj estas leĝo* *de la Naturo? *
 
-“Ne; ĝi estas farita¼o de la homo, ne de Dio.”
+“Ne; ĝi estas faritaĵo de la homo, ne de Dio.”
 
 *— Æu tia malegaleco iam forpasos? *
 
@@ -9973,7 +9969,7 @@ sangon; nur la Spirito estas pli aŭ malpli pura, kaj tio ne dependas de la soci
 
 *808. Æu la malegaleco de riĝecoj ne originas el la* *malegaleco de kapabloj, kiu ebligas al iuj pli da akiro-rimedoj ol al aliaj? *
 
-“Jes kaj ne; kaj ruzeco kaj þtelemo, kion vi diras
+“Jes kaj ne; kaj ruzeco kaj ŝtelemo, kion vi diras
 
 pri ĝi tiuj?”
 
@@ -9981,20 +9977,20 @@ pri ĝi tiuj?”
 
 *malnoblaj pasioj. *
 
-“Kion vi scias pri tio? Iru returne al ties fonto, kaj vidu, ĝu tiu ĝi estas ĝiam pura. Æu vi scias, ĝu tiu riĝeco komenciĝis per uzurpado aŭ per maljusta¼o? Ni flanke
+“Kion vi scias pri tio? Iru returne al ties fonto, kaj vidu, ĝu tiu ĝi estas ĝiam pura. Æu vi scias, ĝu tiu riĝeco komenciĝis per uzurpado aŭ per maljustaĵo? Ni flanke
 
-lasu momente ties originon, kiu eble estis nebona: ĝu vi kredas, ke la avidemo je hava¼oj, eĝ se tiuj estas plej bone akiritaj, la sekretaj deziroj ilin pli frue ekposedi, estas laŭdindaj sentoj? Jen, kion Dio juĝas, kaj mi certigas al vi, ke Lia juĝo estas pli severa ol tiu de la homoj.”
+lasu momente ties originon, kiu eble estis nebona: ĝu vi kredas, ke la avidemo je havaĵoj, eĝ se tiuj estas plej bone akiritaj, la sekretaj deziroj ilin pli frue ekposedi, estas laŭdindaj sentoj? Jen, kion Dio juĝas, kaj mi certigas al vi, ke Lia juĝo estas pli severa ol tiu de la homoj.”
 
 *809. Se iu riĝeco havas malbonan originon, ĝu ties* *heredintoj estas respondaj por tio? *
 
-“Sendube ili ne respondas por malbono, farita de aliaj, des malpli, ĝar ili povas ja ne scii tiun fakton; sed sciu, ke ofte riĝeco estas donata al iu homo, nur por havigi al li okazon kompensi maljusta¼on. Feliĝa li estas, se li tion komprenas! Se li tiel agas en la nomo de tiu, kiu LEØO DE EGALECO
+“Sendube ili ne respondas por malbono, farita de aliaj, des malpli, ĝar ili povas ja ne scii tiun fakton; sed sciu, ke ofte riĝeco estas donata al iu homo, nur por havigi al li okazon kompensi maljustaĵon. Feliĝa li estas, se li tion komprenas! Se li tiel agas en la nomo de tiu, kiu LEĜO DE EGALECO
 
 
-faris la maljusta¼on, la kompenso estos alkalkulita
+faris la maljustaĵon, la kompenso estos alkalkulita
 
 al ambaŭ, ĝar, ofte, ĝuste la maljustulo instigas al tiu kompenso.”
 
-*810. Ne deturnante nin de l' leĝeco, ni povas disponi* *je niaj hava¼oj en pli aŭ malpli justa maniero. Æu ni* *respondas, post nia morto, por la disponoj, kiujn. ni faris? *
+*810. Ne deturnante nin de l' leĝeco, ni povas disponi* *je niaj havaĵoj en pli aŭ malpli justa maniero. Æu ni* *respondas, post nia morto, por la disponoj, kiujn. ni faris? *
 
 “Æia ago produktas siajn fruktojn: la fruktoj de la
 
@@ -10010,7 +10006,7 @@ de karakteroj ĝin malebligas.”
 
 *— Tamen kelkaj homoj kredas, ke en tiu egaleco*
 
-*troviĝas la kuracilo por la malbona¼oj de l' socio; kion* *vi pensas pri tio? *
+*troviĝas la kuracilo por la malbonaĵoj de l' socio; kion* *vi pensas pri tio? *
 
 “La homoj, tiel pensantaj, estas inklinaj al sistemoj aŭ estas ambiciaj ; ili ne komprenas, ke la egaleco, kiun ili revas, estus tre rapide detruita de la fonto de l'
 
@@ -10045,13 +10041,13 @@ vi scias, tiuj provoj estas elektataj de la Spiritoj mem, kiuj ilin ofte ne venk
 
 *815. Kiu el la du jenaj provoj estas la pli danĝera* *al la homo: ĝu malriĝeco aŭ riĝeco? *
 
-“Tiel danĝera estas la unua kiel la dua. Mizero naskas *murmuradon * kontraŭ la Providenco; riĝeco puþas al ĝiaj ekscesoj.”
+“Tiel danĝera estas la unua kiel la dua. Mizero naskas *murmuradon * kontraŭ la Providenco; riĝeco puŝas al ĝiaj ekscesoj.”
 
 *816. Riĝulo estas elmetata al pli da tentoj; sed, ĝu* *li ne havas pli da rimedoj por fari bonon*
 
-“Øuste tiun li ne ĝiam faras; li fariĝas egoisto, fiera, nesatigebla; liaj bezonoj kreskas kun lia riĝeco, kaj li pensas, ke al li sola neniam sufiĝas tio, kion li havas.”
+“Ĝuste tiun li ne ĝiam faras; li fariĝas egoisto, fiera, nesatigebla; liaj bezonoj kreskas kun lia riĝeco, kaj li pensas, ke al li sola neniam sufiĝas tio, kion li havas.”
 
-Alta pozicio en ĝi tiu mondo kaj aŭtoritato super similuloj estas provoj tiel grandaj kaj glitigaj kiel mizero, ĝar, ju pli riĝa kaj pova estas la homo, *des pli da devoj li havas* *por plenumi * kaj pli multenombraj estas la rimedoj, je kiuj li disponas, por fari bonon kaj malbonon. Dio elprovas malriĝulon per rezignacio kaj riĝulon per la uzado, kiun ĝi tiu faras, de siaj hava¼oj kaj potenco.
+Alta pozicio en ĝi tiu mondo kaj aŭtoritato super similuloj estas provoj tiel grandaj kaj glitigaj kiel mizero, ĝar, ju pli riĝa kaj pova estas la homo, *des pli da devoj li havas* *por plenumi * kaj pli multenombraj estas la rimedoj, je kiuj li disponas, por fari bonon kaj malbonon. Dio elprovas malriĝulon per rezignacio kaj riĝulon per la uzado, kiun ĝi tiu faras, de siaj havaĵoj kaj potenco.
 
 Riĝeco kaj potenco naskas ĝiajn pasiojn, kiuj alligas nin al la materio kaj malproksimigas nin de la spirita perfekteco; tial Jesuo diris: Estas pli facile por kamelo iri tra trueton de kudrilo, ol por riĝulo eniri en la regnon de Dio. (21) ( 266 ) **Egaleco de rajtoj de viro kaj de virino**
 
@@ -10060,7 +10056,7 @@ Riĝeco kaj potenco naskas ĝiajn pasiojn, kiuj alligas nin al la materio kaj ma
 
 ( 2 1 ) Mateo, ĝap. 19, par. 24 - *La Trad*.
 
-LEØO DE EGALECO
+LEĜO DE EGALECO
 
 
 “Æu Dio ne konsentis al ambaŭ povon kompreni
@@ -10071,25 +10067,25 @@ bonon kaj malbonon, kaj kapablon progresi?”
 
 *virino en iuj landoj*
 
-“El la maljusta kaj kruela potenco de viro super þi.
+“El la maljusta kaj kruela potenco de viro super ŝi.
 
-Øi rezultas el la sociaj konvencioj kaj el la misuzo de forto kontraŭ malforto. Inter la homoj malmulte progresintaj el la morala vidpunkto, forto naskas rajton.”
+Ĝi rezultas el la sociaj konvencioj kaj el la misuzo de forto kontraŭ malforto. Inter la homoj malmulte progresintaj el la morala vidpunkto, forto naskas rajton.”
 
 *819. Por kia celo virino estas fizike malpli forta ol* *viro? *
 
-“Por ke estu al þi asignitaj apartaj funkcioj. Viron
+“Por ke estu al ŝi asignitaj apartaj funkcioj. Viron
 
-koncernas krudaj laboroj, ĝar li estas la pli forta; virinon, mildaj laboroj ; kaj ambaŭ estas kreitaj por sin reciproke helpi ĝe la provoj de vivo plena de amara¼oj.”
+koncernas krudaj laboroj, ĝar li estas la pli forta; virinon, mildaj laboroj ; kaj ambaŭ estas kreitaj por sin reciproke helpi ĝe la provoj de vivo plena de amaraĵoj.”
 
-*820. Æu la fizika malforteco de virino ne lokas þin* *nature sub la ordonpotencon de viro? *
+*820. Æu la fizika malforteco de virino ne lokas ŝin* *nature sub la ordonpotencon de viro? *
 
 “Dio donis al iuj forton, por protekto je la malforta, kaj ne por servutigo.”
 
-Dio konformiĝis la strukturon de ĝiu estulo al la funkcioj, kiujn ĝiu devas plenumi. Se Li dotis virinon per malpli da fizika fonto, Li tamen konsentis al þi, samtempe, pli grandan sentemecon, konforman al la delikateco de I' patrinaj funkcioj kaj al la malforteco de la estuletoj, konfidataj al þiaj zorgoj.
+Dio konformiĝis la strukturon de ĝiu estulo al la funkcioj, kiujn ĝiu devas plenumi. Se Li dotis virinon per malpli da fizika fonto, Li tamen konsentis al ŝi, samtempe, pli grandan sentemecon, konforman al la delikateco de I' patrinaj funkcioj kaj al la malforteco de la estuletoj, konfidataj al ŝiaj zorgoj.
 
 *821. Æu la funkcioj, al kiuj la virino estas destinita* *de la Naturo, estas tiel gravaj kiel tiuj koncernantaj la* *viron? *
 
-“Jes, kaj ja pli gravaj; ĝuste þi havigas al viro la
+“Jes, kaj ja pli gravaj; ĝuste ŝi havigas al viro la
 
 unuajn ekkonojn pri la vivo.”
 
@@ -10102,7 +10098,7 @@ aliaj tion, kion vi ne volus, ke ili faru al vi.”
 *— Æu do, por ke ĝi estu perfekte justa, leĝaro devas* *konsenti egalecon de rajtoj al viro kaj al virino? *
 
 
-“De rajtoj, jes; de funkcioj, ne; estas necese, ke ĝiu havu sian difinitan lokon; viro okupiĝu pri la ekstera, virino pri la interna aktiveco: ĝiu laŭ siaj kapabloj. La homa leĝo, se ĝi volas esti justa, devas starigi egalecon de rajtoj de ambaŭ seksoj ; ĝia privilegio, konsentita al unu aŭ al la dua, kontraŭas justecon. La *emancipado de virino* *sekvas la progreson de civilizacio*; þia sklaveco iras duope kun barbareco. Cetere, seksoj ekzistas nur pro la fiziologia strukturo; kaj, ĝar la Spiritoj povas preni la unuan aŭ la duan, tial, inter seksoj estas en ĝi tiu rilato nenia diferenco; kaj do ili devas ĝui samajn rajtojn.”
+“De rajtoj, jes; de funkcioj, ne; estas necese, ke ĝiu havu sian difinitan lokon; viro okupiĝu pri la ekstera, virino pri la interna aktiveco: ĝiu laŭ siaj kapabloj. La homa leĝo, se ĝi volas esti justa, devas starigi egalecon de rajtoj de ambaŭ seksoj ; ĝia privilegio, konsentita al unu aŭ al la dua, kontraŭas justecon. La *emancipado de virino* *sekvas la progreson de civilizacio*; ŝia sklaveco iras duope kun barbareco. Cetere, seksoj ekzistas nur pro la fiziologia strukturo; kaj, ĝar la Spiritoj povas preni la unuan aŭ la duan, tial, inter seksoj estas en ĝi tiu rilato nenia diferenco; kaj do ili devas ĝui samajn rajtojn.”
 
 **Egaleco antaŭ la tombo**
 
@@ -10114,7 +10110,7 @@ aliaj tion, kion vi ne volus, ke ili faru al vi.”
 
 “Fiereco de liaj parencoj, dezirantaj glori sin mem.
 
-Ho, jes, ne ĝiam nur pro amo al la mortinto estas farataj tiaj elmontra¼oj : sed pro memamo kaj por parade montri sian riĝecon. Æu vi kredas, ke la memoro pri kara estulo estas malpli daŭra en koro de malriĝulo, ĝar tiu ĝi povas ornami lian tombon nur per unu sola floro? Æu vi kredas, ke marmoro evitigas forgeson al tiu, kies vivo estis
+Ho, jes, ne ĝiam nur pro amo al la mortinto estas farataj tiaj elmontraĵoj : sed pro memamo kaj por parade montri sian riĝecon. Æu vi kredas, ke la memoro pri kara estulo estas malpli daŭra en koro de malriĝulo, ĝar tiu ĝi povas ornami lian tombon nur per unu sola floro? Æu vi kredas, ke marmoro evitigas forgeson al tiu, kies vivo estis
 
 senutila sur la Tero?”
 
@@ -10128,16 +10124,16 @@ senutila sur la Tero?”
 
 Tombo estas la loko, kie ĝiuj homoj renkontas unu alian; tie neripareble finiĝas ĝiuj homaj diferencoj. Vane riĝulo penas eternigi sian memoron per luksegaj monumentoj: la tempo ilin eldetruos, kiel la korpon; tiel volas la Naturo.
 
-LEØO DE EGALECO
+LEĜO DE EGALECO
 
 
-La memoro pri liaj bonaj aŭ malbonaj agoj estos malpli pereema ol lia tombo; la parado de funebraj ceremonioj ne lavos lin de liaj honteginda¼oj, nek lin levos eĝ je unu þtupo en la spirita hierarkio. (320 kaj sekv.)
+La memoro pri liaj bonaj aŭ malbonaj agoj estos malpli pereema ol lia tombo; la parado de funebraj ceremonioj ne lavos lin de liaj hontegindaĵoj, nek lin levos eĝ je unu ŝtupo en la spirita hierarkio. (320 kaj sekv.)
 
 _________
 
 ÆAPITRO X
 
-**IX - LEØO DE LIBERECO**
+**IX - LEĜO DE LIBERECO**
 
 *1. Natura libereco. - 2. Sklaveco. - 3. Libereco de* *pensado. - 4. Libereco de konscienco. - 5. Libera* *volo. - 6. Fatalo. - 7. Konado* *de la estonteco. —*
 
@@ -10170,23 +10166,23 @@ kune, tiam ekzistas rajtoj, kiujn ili devas respekti, kaj do ili jam ne havas ab
 
 kaj egoismo kontraŭas ties plenumon. Ili scias, kio estas ĝusta, se iliaj principoj ne estas ia komedio laŭplane ludata, sed ili tion ne faras.”
 
-LEØO DE LIBERECO
+LEĜO DE LIBERECO
 
 
 *— Æu, en alia vivo, estos konsiderataj favore al ili* *la principoj, kiujn ili predikis sur la Tero? *
 
 “Ju pli inteligenta estas iu, por kompreni iun
 
-principon, des malpli inda je senkulpigo li estas, se li ne aplikas ĝin al si mem. Mi diras al vi, ja vere, ke simplanima, sed sincera homo, staras pli antaŭe sur la vojo al Dio, ol tiu, penanta þajni tia, kia li ne estas.”
+principon, des malpli inda je senkulpigo li estas, se li ne aplikas ĝin al si mem. Mi diras al vi, ja vere, ke simplanima, sed sincera homo, staras pli antaŭe sur la vojo al Dio, ol tiu, penanta ŝajni tia, kia li ne estas.”
 
 
 ## **Sklaveco**
 
-*829. Æu estas homoj, destinitaj de la Naturo esti* *propra¼o de aliaj homoj? *
+*829. Æu estas homoj, destinitaj de la Naturo esti* *propraĵo de aliaj homoj? *
 
 “Æia absoluta subeco de homo antaŭ homo kontraŭas
 
-la leĝon de Dio. Sklavigo estas perforta¼o; sklaveco
+la leĝon de Dio. Sklavigo estas perfortaĵo; sklaveco
 
 malaperos laŭ tio, kiel la homaro progresas, same kiel iom post iom malaperos ĝiaj superrajtaj kutimoj.” (22) Homa leĝo, rekonanta sklavecon, estas kontraŭnatura,
 
@@ -10194,7 +10190,7 @@ malaperos laŭ tio, kiel la homaro progresas, same kiel iom post iom malaperos �
 
 *830. Kiam sklaveco estas unu el la moroj de iu*
 
-*popolo, ĝu tiam estas riproĝindaj la homoj, kiuj profitas* *el ĝi, ĝar ili faras nenion alian, ol konformiĝi al kutimo,* *kiu þajnas al ili natura? *
+*popolo, ĝu tiam estas riproĝindaj la homoj, kiuj profitas* *el ĝi, ĝar ili faras nenion alian, ol konformiĝi al kutimo,* *kiu ŝajnas al ili natura? *
 
 “Malbono estas ĝiam malbono, kaj neniaj sofismoj
 
@@ -10210,7 +10206,7 @@ Nun, en 1945, tiu antaŭdiro de la Spiritoj estas plenumita.
 - *La Trad. *
 
 
-tial la homo eble sincere profitis el ĝi, kiel el afero, kiu þajnis al li tute natura; sed de tiam, kiam lia prudento, pli elvolviĝinta kaj, precipe, klarigita de la lumoj de Kristanismo, montris al li en sklavo estulon egalan al li antaŭ Dio, li jam ne indas senkulpigon.”
+tial la homo eble sincere profitis el ĝi, kiel el afero, kiu ŝajnis al li tute natura; sed de tiam, kiam lia prudento, pli elvolviĝinta kaj, precipe, klarigita de la lumoj de Kristanismo, montris al li en sklavo estulon egalan al li antaŭ Dio, li jam ne indas senkulpigon.”
 
 *831. Æu la natura malegaleco de kapabloj ne metas* *iujn homajn rasojn sub la jugon de pli inteligentaj rasoj? *
 
@@ -10218,7 +10214,7 @@ tial la homo eble sincere profitis el ĝi, kiel el afero, kiu þajnis al li tute
 
 por ilin plibrutigi per sklavigo. La homoj tre longe
 
-konsideradis iujn homajn rasojn laborbestoj, havantaj brakojn kaj manojn, kaj kredis, ke ili rajtas vendi ĝi tiujn kiel þarĝobestojn. Ili arogas al si pli puran sangon; malsaĝaj, kiuj vidas nur materion! Ne la sango, sed la Spirito, povas esti pli aŭ malpli pura.” (361-803)
+konsideradis iujn homajn rasojn laborbestoj, havantaj brakojn kaj manojn, kaj kredis, ke ili rajtas vendi ĝi tiujn kiel ŝarĝobestojn. Ili arogas al si pli puran sangon; malsaĝaj, kiuj vidas nur materion! Ne la sango, sed la Spirito, povas esti pli aŭ malpli pura.” (361-803)
 
 *832. Estas homoj, kiuj traktas humane siajn sklavojn, kiuj lasas ĝi tiujn malhavi nenion kaj kiuj pensas,* *ke libereco elmetus la sklavojn al pli granda mizero;* *kion vi diras pri tio? *
 
@@ -10226,7 +10222,7 @@ konsideradis iujn homajn rasojn laborbestoj, havantaj brakojn kaj manojn, kaj kr
 
 interesojn; ili traktas zorge ankaŭ siajn bovojn kaj
 
-ĝevalojn, por pli granda profito ĝe la merkato. Ili ne estas tiel kulpaj, kiel tiuj malbone traktantaj siajn sklavojn; sed, eĝ tiel, ili ne malpli disponas je siaj sklavoj kiel je komerca¼o kaj senigas tiujn bedaŭrindajn estulojn je la rajto esti sia propra mastro.”
+ĝevalojn, por pli granda profito ĝe la merkato. Ili ne estas tiel kulpaj, kiel tiuj malbone traktantaj siajn sklavojn; sed, eĝ tiel, ili ne malpli disponas je siaj sklavoj kiel je komercaĵo kaj senigas tiujn bedaŭrindajn estulojn je la rajto esti sia propra mastro.”
 
 
 ## **Libereco de pensado**
@@ -10270,7 +10266,7 @@ reguligas per siaj leĝoj la sociajn interrilatojn; Dio, per la leĝoj de la Nat
 
 “Devigi la homojn konduti alie, ol kiel ili pensas,
 
-tio estas, fari ilin hipokritaj. Libereco de konscienco estas unu el la karakteriza¼oj de l' vera civilizacio kaj de l' progreso.”
+tio estas, fari ilin hipokritaj. Libereco de konscienco estas unu el la karakterizaĵoj de l' vera civilizacio kaj de l' progreso.”
 
 *838. Æu ĝia kredo estas respektinda, eĝ en la okazo,* *se ĝi estas rekonata kiel malvera? *
 
@@ -10310,7 +10306,7 @@ la ekzemplo de Jesuo, *per mildeco kaj persvado, * ne perforte, ĝar tio estus p
 
 *843. Æu la homo havas liberan volon de siaj agoj? *
 
-“Æar li havas liberecon de pensado, tial li estas libera agi. Sen libera volo, la homo estus ia maþino.”
+“Æar li havas liberecon de pensado, tial li estas libera agi. Sen libera volo, la homo estus ia maŝino.”
 
 *844. Æu la homo ĝuas liberan volon de post sia*
 
@@ -10323,7 +10319,7 @@ estas volo fari. Dum la unuaj tempoj de la vivo, libereco estas preskaŭ nula; �
 
 *845. Æu la instinktaj antaŭinklinoj de la homo, ĝe* *ties naskiĝo, ne malhelpas la praktikadon de la libera* *volo? *
 
-“La instinktaj antaŭinklinoj estas tiuj de la Spirito antaŭ enkarniĝo; laŭ tio, ĝu li pli aŭ malpli progresis, tiuj antaŭinklinoj povas puþi lin al riproĝindaj agoj, por kiuj lin kunhelpos Spiritoj simpatiantaj tiujn inklinojn; sed nekontraŭstarebla puþo estas neebla, kiam oni volas resti. Memoru, ke kion oni volas, tion oni povas.” (361) *846. Æu la fiziologia strukturo ne havas ian influon* *sur la agojn dum la vivo, kaj, se ĝi iel influas, ĝu ĝi ne* *malutilas la liberan volon? *
+“La instinktaj antaŭinklinoj estas tiuj de la Spirito antaŭ enkarniĝo; laŭ tio, ĝu li pli aŭ malpli progresis, tiuj antaŭinklinoj povas puŝi lin al riproĝindaj agoj, por kiuj lin kunhelpos Spiritoj simpatiantaj tiujn inklinojn; sed nekontraŭstarebla puŝo estas neebla, kiam oni volas resti. Memoru, ke kion oni volas, tion oni povas.” (361) *846. Æu la fiziologia strukturo ne havas ian influon* *sur la agojn dum la vivo, kaj, se ĝi iel influas, ĝu ĝi ne* *malutilas la liberan volon? *
 
 “Efektive, la Spirito ricevas influon de la materio,
 
@@ -10358,7 +10354,7 @@ por kontentigi brutajn pasiojn: anstataŭ unu, li faras du erarojn.”
 
 justa: Li pesas ĝion, sed Li lasas al vi la respondecon pri la malmulto da peno, kiun vi faras, por venki la
 
-kontraŭa¼ojn.”
+kontraŭaĵojn.”
 
 
 ## **Fatalo**
@@ -10369,7 +10365,7 @@ kontraŭa¼ojn.”
 
 faris, ĝe sia enkarniĝo, de tiu aŭ tiu alia provo; ĝin elektinte, li kreas al si ian destinon, kiu estas nepra sekvo de la pozicio, kiun li okupas; mi parolas pri la fizikaj provoj, ĝar, rilate la moralajn provojn kaj la tentojn, la Spirito, tenante sian liberan volon pri bono kaj malbono, ĝiam decidas mem cedi aŭ kontraŭstari. Bona Spirito,
 
-vidante lin malfortiĝi, povas kuri helpe al li, sed ne povas influi, por superforti lian volon. Malbona, tio estas, malsupera Spirito, montrante, trograndigante ian fizikan danĝeron ĝe li, povas lnsterni kaj timigi ; sed la LEØO DE LIBERECO
+vidante lin malfortiĝi, povas kuri helpe al li, sed ne povas influi, por superforti lian volon. Malbona, tio estas, malsupera Spirito, montrante, trograndigante ian fizikan danĝeron ĝe li, povas lnsterni kaj timigi ; sed la LEĜO DE LIBERECO
 
 
 volo de la enkarniĝinta Spirito ne ĝesas esti libera de ĝia baro.”
@@ -10380,7 +10376,7 @@ volo de la enkarniĝinta Spirito ne ĝesas esti libera de ĝia baro.”
 
 La ĝustaj aŭ falsaj ideoj, kiujn ni prezentas al ni pri la aferoj, faras, ke ni sukcesu aŭ fiasku, laŭ nia karaktero kaj socia pozicio. Ni trovas aferon pli simpla kaj malpli humiliganta nian memamon atribui niajn fiaskojn al la sorto aŭ destino, ol al nia nezorgemo mem. Se la influo de Spiritoj iafoje kunagas por tio, ni povas ĝiam eviti tiun influon, forpelante la ideojn, kiujn ili enblovas, kiam tiuj ideoj estas malbonaj.
 
-*853. Iuj personoj, laŭþajne, sin forsavas de pereiga* *danĝero nur por fali en alian; ili kvazaŭ ne povus eviti* *morton. Æu ne estas en tio ia fatalo? *
+*853. Iuj personoj, laŭŝajne, sin forsavas de pereiga* *danĝero nur por fali en alian; ili kvazaŭ ne povus eviti* *morton. Æu ne estas en tio ia fatalo? *
 
 “Nenio estas fatala, laŭ la ĝusta senco de l' vorto,
 
@@ -10423,7 +10419,7 @@ vidas, ke ties sekvoj estas plej ofte puno pro iu kulpo aŭ pro *iu malzorgita d
 
 “La homo ofte antaŭsentas sian finon, same kiel li
 
-povas antaŭsenti, ke li ankoraŭ ne mortos. Tiu antaŭsento venas al li de liaj protektantaj Spiritoj, kiuj lin avertas, ke li sin preparu por foriri, aŭ kiuj plivigligas lian kuraĝon en la momentoj, kiam ĝi estas plej necesa al li. Tiu antaŭsento povas ankaŭ veni de lia intuicio pri la elektita ekzistado aŭ de la misio, kiun li akceptis kaj pri kiu li scias, ke li ĝin devas plenumi.” (411-522) LEØO DE LIBERECO
+povas antaŭsenti, ke li ankoraŭ ne mortos. Tiu antaŭsento venas al li de liaj protektantaj Spiritoj, kiuj lin avertas, ke li sin preparu por foriri, aŭ kiuj plivigligas lian kuraĝon en la momentoj, kiam ĝi estas plej necesa al li. Tiu antaŭsento povas ankaŭ veni de lia intuicio pri la elektita ekzistado aŭ de la misio, kiun li akceptis kaj pri kiu li scias, ke li ĝin devas plenumi.” (411-522) LEĜO DE LIBERECO
 
 
 *858. Kial la personoj, antaŭsentantaj sian morton,* *ĝin ordinare timas malpli, ol la ceteraj? *
@@ -10450,7 +10446,7 @@ povantaj influi la moralecon, ĝar ili estas utilaj al via perfektiĝo kaj instr
 
 *antaŭhaltigi okazojn, kiuj nepre fariĝus, kaj inverse? *
 
-*“* Jes, li povas, se tiu þajna deklino estas parto de la vivo, kiun li elektis. Krome, por fari bonon, kiel ĝi devas esti farata, kaj ĝar la bono estas la sola celo de la vivo, li povas antaŭforigi malbonon, precipe tiun, el kiu povus rezulti pli granda malbono.”
+*“* Jes, li povas, se tiu ŝajna deklino estas parto de la vivo, kiun li elektis. Krome, por fari bonon, kiel ĝi devas esti farata, kaj ĝar la bono estas la sola celo de la vivo, li povas antaŭforigi malbonon, precipe tiun, el kiu povus rezulti pli granda malbono.”
 
 *861. Æu iu, kiu hommortigas, scias, jam ĝe la elekto* *de sia ekzistado, ke li fariĝos murdinto? *
 
@@ -10465,9 +10461,9 @@ Se la Spirito scius anticipe, ke, kiel homo, li devos ja murdi, el tio sekvus, k
 
 nome: la materialajn okazojn de la vivo kaj la agojn de la morala vivo. Se fatalo ekzistas kelkafoje, ĝi troviĝas en la materialaj okazoj, nedependantaj de via volo kaj el la homo mem; ĝi tiu povas do ilin libere plenumi aŭ ne; por tiuj agoj *neniam * ekzistas ia fatalo.”
 
-*862. Estas personoj, al kiuj nenio prosperas; þajnas,* *ke ia koboldo ilin persekutas ĝe ĝiuj iliaj entreprenoj; ĝu* *oni ne povus nomi tion fatalo? *
+*862. Estas personoj, al kiuj nenio prosperas; ŝajnas,* *ke ia koboldo ilin persekutas ĝe ĝiuj iliaj entreprenoj; ĝu* *oni ne povus nomi tion fatalo? *
 
-“Øi estas fatalo, se vi volas uzi tiun nomon, sed tiu fatalo dependas de la speco de la elektita vivo, ĝar tiuj personoj volis sperti provon de vivo plena de elreviĝoj, por ekzerci paciencon kaj rezignacion. Tamen ne kredu, ke tiu fatalo estas absoluta; ĝi ofte rezultas el la malĝusta vojo, kiun tiuj personoj prenis kaj kiu ne estas konforma al ties intelekto kaj kapabloj. Homo, kiu volas tranaĝi riveron, ne sciante naĝi, tre riskas droni; same okazas ĝe la plimulto de la okazoj en la vivo. Se la homo provus fari nur tion konforman al liaj kapabloj, li preskaŭ ĝiam sukcesus; lin pereigas memamo kaj ambicio, kiuj instigas lin eliri el sia vojo kaj rigardi kiel naturan inklinon tion, kio estas nur deziro kontentigi iajn pasiojn. Sekve de tio, li fiaskas, kaj li sola estas kulpa; sed, anstataŭ plendi kontraŭ si mem, li prefere kulpigas sian sorton. Iu,
+“Ĝi estas fatalo, se vi volas uzi tiun nomon, sed tiu fatalo dependas de la speco de la elektita vivo, ĝar tiuj personoj volis sperti provon de vivo plena de elreviĝoj, por ekzerci paciencon kaj rezignacion. Tamen ne kredu, ke tiu fatalo estas absoluta; ĝi ofte rezultas el la malĝusta vojo, kiun tiuj personoj prenis kaj kiu ne estas konforma al ties intelekto kaj kapabloj. Homo, kiu volas tranaĝi riveron, ne sciante naĝi, tre riskas droni; same okazas ĝe la plimulto de la okazoj en la vivo. Se la homo provus fari nur tion konforman al liaj kapabloj, li preskaŭ ĝiam sukcesus; lin pereigas memamo kaj ambicio, kiuj instigas lin eliri el sia vojo kaj rigardi kiel naturan inklinon tion, kio estas nur deziro kontentigi iajn pasiojn. Sekve de tio, li fiaskas, kaj li sola estas kulpa; sed, anstataŭ plendi kontraŭ si mem, li prefere kulpigas sian sorton. Iu,
 
 ekzemple, estus bona laboristo kaj honeste perlaborus siajn vivrimedojn; tamen li estos poetaĝo kaj tial mortos de malsato. Loko estus por ĝiuj, se ĝiu konus sian ĝustan lokon.”
 
@@ -10482,18 +10478,18 @@ ili lamentas? Ne pri la sociaj moroj ili devus plendi, sed ja kontraŭ sia malsa
 
 sekvigas, ke oni senbezone maltimu la publikan opinion, kiel kondutas iuj personoj, pli bone afektantaj originalecon, ol praktikantaj veran filozofion; estas tiom da malsaĝo en tio, ke iu lasas la publikon ridi lin aŭ rigardi lin kiel kuriozan beston, kiom da saĝo en tio, ke iu memvole
 
-kaj ne murmurante malsupreniras, se li ne povas stari plu sur la supro de la þtuparo.”
+kaj ne murmurante malsupreniras, se li ne povas stari plu sur la supro de la ŝtuparo.”
 
-*864. Se estas personoj, al kiuj la sorto kontraŭas,* *aliaj estas laŭþajne favorataj de ĝi, ĝar ĝio prosperas al* *ili; kio estas la kaŭzo de tio? *
+*864. Se estas personoj, al kiuj la sorto kontraŭas,* *aliaj estas laŭŝajne favorataj de ĝi, ĝar ĝio prosperas al* *ili; kio estas la kaŭzo de tio? *
 
-“Øi okazas ofte, ĝar tiuj lastaj scias pli bone profiti la cirkonstancojn; sed, ankaŭ, tio povas esti speco de provo; la sukceso ilin ebriigas; ili fidas sian destinon, kaj ofte ili poste pagas tiujn samajn sukcesojn per kruelaj kontraŭa¼oj, kiujn ili povus eviti per singardo.”
+“Ĝi okazas ofte, ĝar tiuj lastaj scias pli bone profiti la cirkonstancojn; sed, ankaŭ, tio povas esti speco de provo; la sukceso ilin ebriigas; ili fidas sian destinon, kaj ofte ili poste pagas tiujn samajn sukcesojn per kruelaj kontraŭaĵoj, kiujn ili povus eviti per singardo.”
 
-*865. Kiel klarigi la þancon, kiu favoras iujn personojn ĝe cirkonstancoj, sur kiujn ne influas volo nek* *intelekto: ekzemple, en ludo? *
+*865. Kiel klarigi la ŝancon, kiu favoras iujn personojn ĝe cirkonstancoj, sur kiujn ne influas volo nek* *intelekto: ekzemple, en ludo? *
 
-“Iuj Spiritoj anticipe elektis iajn specojn de plezuroj; la ilin favoranta þanco estas tento. Tiu, kiu gajnas kiel homo, perdas kiel Spirito ; ĝi estas provo por lia fiero kaj avidemo.”
+“Iuj Spiritoj anticipe elektis iajn specojn de plezuroj; la ilin favoranta ŝanco estas tento. Tiu, kiu gajnas kiel homo, perdas kiel Spirito ; ĝi estas provo por lia fiero kaj avidemo.”
 
 
-*866. Æu la fatalo, kiu laŭþajne direktas la materialajn destinojn de nia vivo, estus do ankoraŭ unu efiko* *de nia libera volo? *
+*866. Æu la fatalo, kiu laŭŝajne direktas la materialajn destinojn de nia vivo, estus do ankoraŭ unu efiko* *de nia libera volo? *
 
 “Vi mem elektis vian provon: ju pli akra ĝi estas,
 
@@ -10507,27 +10503,27 @@ feliĝuloj, ĝar la Spiritoj, plejparte, serĝas provon plej fruktodonan al ili.
 
 “Malnova superstiĝo, kiu kvazaŭ alligis la stelojn
 
-al la destino de ĝiu homo; alegorio, kiun iuj personoj faras la malsaĝa¼on akcepti laŭvorte.”
+al la destino de ĝiu homo; alegorio, kiun iuj personoj faras la malsaĝaĵon akcepti laŭvorte.”
 
 
 ## **Konado de la estonteco**
 
-*868. Æu la estonteco povas esti malkaþita al la*
+*868. Æu la estonteco povas esti malkaŝita al la*
 
 *homo? *
 
-“Kiel principo, la estonteco estas kaþita al la homo, kaj nur en maloftaj, esceptaj okazoj Dio permesas, ke ĝi estu malkaþita.”
+“Kiel principo, la estonteco estas kaŝita al la homo, kaj nur en maloftaj, esceptaj okazoj Dio permesas, ke ĝi estu malkaŝita.”
 
-*869. Kial la estonteco estas kaþita al la homo? *
+*869. Kial la estonteco estas kaŝita al la homo? *
 
 “Se la homo konus sian estontecon, li ne atentus la
 
 nunecon kaj ne kondutus kun sama libereco; ĝar li estus posedita de la ideo, ke, se io devas okazi, li ne bezonas sin okupi pri ĝi, aŭ li penus ĝin deturni. Dio ne volis, ke tiel estu, por ke ĝiu kunlaboru por la plenumo de la aferoj, *eĝ de tiuj, kiujn la homo volus kontraŭstari: * tial, vi mem, ofte senkonscie, preparas la okazojn, fariĝantajn dum la irado de via vivo.”
 
-*870. Æar estas utile, ke la estonteco estas nekonata,* *kial Dio iafoje permesas ĝian malkaþon? *
+*870. Æar estas utile, ke la estonteco estas nekonata,* *kial Dio iafoje permesas ĝian malkaŝon? *
 
 
-“Tio fariĝas, kiam tiu antaŭa konigo devas plifaciligi, anstataŭ kontraŭi, la plenumon de iu afero, per tio, ke ĝi instigas agi en alia maniero, ol kiel oni agus sen tiu malkaþo. Krome, ĝi tio ofte estas provo. La perspektivo de iu okazo povas elveki pli aŭ malpli bonajn pensojn; se iu homo scios, ekzemple, ke li estas ricevonta hereda¼on, je kiu li ne kalkulis, eble la sento de ambicio, la ĝojo pliigi siajn surterajn ĝuojn, la sopiro ekposedi pli frue, lndukos al la deziro, ke mortu la persono, kiu postlasos al li sian riĝecon; aŭ, ankoraŭ, tiu perspektivo naskos en li bonajn sentojn kaj noblanimajn pensojn.
+“Tio fariĝas, kiam tiu antaŭa konigo devas plifaciligi, anstataŭ kontraŭi, la plenumon de iu afero, per tio, ke ĝi instigas agi en alia maniero, ol kiel oni agus sen tiu malkaŝo. Krome, ĝi tio ofte estas provo. La perspektivo de iu okazo povas elveki pli aŭ malpli bonajn pensojn; se iu homo scios, ekzemple, ke li estas ricevonta heredaĵon, je kiu li ne kalkulis, eble la sento de ambicio, la ĝojo pliigi siajn surterajn ĝuojn, la sopiro ekposedi pli frue, lndukos al la deziro, ke mortu la persono, kiu postlasos al li sian riĝecon; aŭ, ankoraŭ, tiu perspektivo naskos en li bonajn sentojn kaj noblanimajn pensojn.
 
 Se la antaŭdiro ne efektiviĝas, tio estas ankoraŭ provo, tio estas, provo pri la maniero, kiel li eltenos sian elreviĝon; sed, ĝiuokaze, li ja ricevos la premion aŭ la punon de la bonaj aŭ malbonaj pensoj, kiujn naskis en li la kredo je tiu fakto.”
 
@@ -10539,11 +10535,11 @@ perfekta kaj kompleta (119) ; kial la homo travivas
 
 infanecon, antaŭ ol atingi maturecon (379). La provo ne celas sciigi Dion pri la merito de tiu homo, ĝar Dio
 
-perfekte scias lian valoron; sed þarĝi tiun homon per la tuta respondeco por sia agado, ĝar la homo povas libere agi tiel aŭ tiel alie. Æar la homo elektas mem inter bono kaj malbono, tial la provo havas kiel efikon elmeti lin al la tento je malbono kaj doni al li la tutan meriton el sia kontraŭstaro; nu, kvankam Dio anticipe ja scias, ĝu la homo sukcesos aŭ ne, tamen Li ne povas, laŭ Sia
+perfekte scias lian valoron; sed ŝarĝi tiun homon per la tuta respondeco por sia agado, ĝar la homo povas libere agi tiel aŭ tiel alie. Æar la homo elektas mem inter bono kaj malbono, tial la provo havas kiel efikon elmeti lin al la tento je malbono kaj doni al li la tutan meriton el sia kontraŭstaro; nu, kvankam Dio anticipe ja scias, ĝu la homo sukcesos aŭ ne, tamen Li ne povas, laŭ Sia
 
 justeco, puni aŭ rekompenci pro ne plenumita ago.” (258) Same okazas ĝe la homoj. Kiel ajn kapabla estas lernanto, kiel ajn granda estas la certeco pri lia sukceso, oni donas al li nenian rangon sen ekzameno, tio estas, ne prov-ante liajn konojn. Juĝisto kondamnas akuzaton nur pro elplenumita ago, kaj ne pro la supozo, ke la akuzato povas aŭ devas elplenumi tiun agon.
 
-Ju pli oni pensas pri la sekvoj, kiuj rezultus, por la homo, el la konado de sia estonteco, des pli oni konfesas, kiel saĝa estis la Providenco, kaþante al li tiun estontecon.
+Ju pli oni pensas pri la sekvoj, kiuj rezultus, por la homo, el la konado de sia estonteco, des pli oni konfesas, kiel saĝa estis la Providenco, kaŝante al li tiun estontecon.
 
 La certeco pri feliĝa okazo lin sidigus en neaktiveco; tiu pri ia malfeliĝajo lin malkuraĝigus; ĝu en la unua, ĝu en la dua hipotezo, liaj fortoj paraliziĝus. Tial la estonteco estas konigata al la homo nur kiel *celo, * kiun li devas trafi per siaj klopodoj, tamen ne konante la sinsekvajn fazojn, kiujn li devas trapasi ĝis tie. La konado de ĝiaj okazetoj de la irado forprenus de li la iniciatemon kaj la uzadon de la libera volo: ĝi igus lin lasi sin kuntreni kun la fatala torento de l' okazoj, ne uzante siajn kapablojn. Kiam la sukceso de iu entrepreno estas certa, oni jam ne zorgas pri tiu afero.
 
@@ -10555,13 +10551,13 @@ resumita en la jena maniero. La homo ne estas fatale
 
 kondukata en malbonon; la agoj, kiujn li faras, ne estas al li anticipe ordonataj; la krimoj, kiujn li plenumas, ne rezultas el ia dekreto de la destino. Li povas, kiel provon kaj pekelpagon, elekti ekzistadon, en kiu li estas instigita al krimo, ĝu de la medio, kie li troviĝas, ĝu de la
 
-fariĝintaj cirkonstancoj; sed li ĝiam decidas mem cedi aŭ ne. Libera volo konsistas do, dum la spirita stato, en la elekto de la ekzistado kaj de la provoj; kaj, dum la enkorpa stato, en la kapablo cedi aŭ kontraŭstari al la en-puþoj, al kiuj ni memvole nin submetis. Koncernas la
+fariĝintaj cirkonstancoj; sed li ĝiam decidas mem cedi aŭ ne. Libera volo konsistas do, dum la spirita stato, en la elekto de la ekzistado kaj de la provoj; kaj, dum la enkorpa stato, en la kapablo cedi aŭ kontraŭstari al la en-puŝoj, al kiuj ni memvole nin submetis. Koncernas la
 
 edukadon kontraŭbatali tiujn malnoblajn inklinojn; ĝi tion profite faros tiam, kiam ĝi sin bazos sur la ĝisfunda studado de la morala naturo de la homo. Per konado de la leĝoj, kiujn tiu morala naturo obeas, oni fine modifos ĝi tiun naturon, same kiel oni modifas intelekton per instruado kaj temperamenton per higieno.
 
 La Spirito, malligita de la materio kaj vaganta en
 
-la spaco, elektas siajn estontajn materiajn ekzistadojn LEØO DE LIBERECO
+la spaco, elektas siajn estontajn materiajn ekzistadojn LEĜO DE LIBERECO
 
 
 laŭ la grado da perfektiĝo, kiun li atingis, kaj precipe en tio, kiel ni diris, konsistas la libera volo. Tiu libereco ne nuliĝas pro enkarniĝo; se la homo cedas al la influo de la materio, lin sekve frakasas la provoj, kiujn li mem elektis; kaj ĝuste por tio, ke ili helpu lin venki tiujn provojn, li petas subtenon de Dio kaj de bonaj Spiritoj.
@@ -10580,7 +10576,7 @@ instinkte ne rezignas, malgraŭ la opinio de kelkaj
 
 obstinuloj, la plej belan privilegion de sia speco, nome la liberecon de pensado.
 
-La fatalo, kiel oni ĝin ordinare komprenas, supozigas la antaŭan, neforigeblan decidon pri ĝiaj okazoj dum la vivo, kia ajn estas la graveco de tiuj okazoj. Se tia estus la strukturo de la aferoj, la homo estus do ia senvola maþino. Por kio utilus al li intelekto, se li estus konstante superregata, ĝe ĝiuj siaj agoj, de la potenco de la destino?
+La fatalo, kiel oni ĝin ordinare komprenas, supozigas la antaŭan, neforigeblan decidon pri ĝiaj okazoj dum la vivo, kia ajn estas la graveco de tiuj okazoj. Se tia estus la strukturo de la aferoj, la homo estus do ia senvola maŝino. Por kio utilus al li intelekto, se li estus konstante superregata, ĝe ĝiuj siaj agoj, de la potenco de la destino?
 
 Tia doktrino, se ĝi estus vera, havus kiel efikon la tutan detruadon de la morala libereco; la homo havus pri ĝio nenian respondecon kaj do ne ekzistus bono, malbono,
 
@@ -10605,9 +10601,9 @@ Laŭ la ordinara doktrino, la homo tirus ĝiajn instinktojn el si mem; liaj inst
 
 dirante, ke li ne estas kulpa pro sia naturo. La Spiritisma doktrino estas evidente pli morala; ĝi akceptas, ke la homo posedas plene liberan volon; kaj, dirante al li, ke, se li faras malbonon, li do cedas al fremda malbona
 
-inspiro, ĝi þarĝas lin per la tuta respondeco por sia ago, ĝar ĝi rekonas en li kapablon rezisti; tio estas evidente pli facila, ol se li devus batali kontraŭ sia propra naturo.
+inspiro, ĝi ŝarĝas lin per la tuta respondeco por sia ago, ĝar ĝi rekonas en li kapablon rezisti; tio estas evidente pli facila, ol se li devus batali kontraŭ sia propra naturo.
 
-Tial, laŭ la Spiritisma doktrino, estas nenia nekontraŭstarebla forlogo: la homo povas ĝiam þtopi al si la orelojn al la kaþita voĝo, kiu, en lia interno, instigas lin al malbono, same kiel li povas ilin þtopi al materia voĝo de lia alparolanto ; ĝi tie li sukcesas per sia volo, petante LEØO DE LIBERECO
+Tial, laŭ la Spiritisma doktrino, estas nenia nekontraŭstarebla forlogo: la homo povas ĝiam ŝtopi al si la orelojn al la kaŝita voĝo, kiu, en lia interno, instigas lin al malbono, same kiel li povas ilin ŝtopi al materia voĝo de lia alparolanto ; ĝi tie li sukcesas per sia volo, petante LEĜO DE LIBERECO
 
 
 de Dio la necesan forton kaj helpon de la bonaj Spiritoj.
@@ -10624,7 +10620,7 @@ rezultas evidente el la tuta instruado, farata de la
 
 Spiritoj; ne nur ĝi estas superbele morala, sed ankaŭ ĝi altigas la homon antaŭ si mem; ĝi montras, ke li
 
-povas forskui obsedantan jugon, same kiel li fermas sian domon al ĝenuloj ; li ne estas ia maþino, funkcianta per energio sendependa de ĝia volo, sed li ja estas racia estulo, kiu aŭdas, juĝas kaj elektas libere inter du konsiloj. Eĝ plue: malgraŭ tio, la homo ne seniĝas je sia iniciatemo; li ne malpli libere agas laŭ sia bontrovo, ĝar, entute, li estas nur enkarniĝinta Spirito, konservanta, sub la korpa envolva¼o, la bonajn kaj la malbonajn kvalitojn, kiujn li posedis kiel Spirito. Niaj eraroj primare originas do el la neperfekteco de nia Spirito mem, kiu ankoraŭ ne atingis la moralan superecon, iam atingotan, sed kiu, malgraŭ tio, posedas ja sian liberan volon. La enkorpa vivo estas donata al li, por ke li forpelu de si la neperfekta¼ojn per provoj, kiujn li spertas dum tiu vivo; ĝuste tiuj neperfekta¼oj faras lin pli malforta kaj atingebla por la inspiroj de aliaj neperfektaj Spiritoj, kiuj profitas liajn vundajn lokojn por lin faligi en la batalo. Se el tiu batalo li eliras kiel venkinto, li plialtiĝas; se li malsukcesas, li restas tia, kia li estis, nek pli bona, nek pli malbona : tiu estis provo, kiu devas esti rekomencita, kaj tio povas longe daŭri. Ju pli li puriĝas, des pli malpliiĝas liaj malfortaj flankoj kaj des malpli da facileco li konsentas al fremda instigo al malbono; lia morala
+povas forskui obsedantan jugon, same kiel li fermas sian domon al ĝenuloj ; li ne estas ia maŝino, funkcianta per energio sendependa de ĝia volo, sed li ja estas racia estulo, kiu aŭdas, juĝas kaj elektas libere inter du konsiloj. Eĝ plue: malgraŭ tio, la homo ne seniĝas je sia iniciatemo; li ne malpli libere agas laŭ sia bontrovo, ĝar, entute, li estas nur enkarniĝinta Spirito, konservanta, sub la korpa envolvaĵo, la bonajn kaj la malbonajn kvalitojn, kiujn li posedis kiel Spirito. Niaj eraroj primare originas do el la neperfekteco de nia Spirito mem, kiu ankoraŭ ne atingis la moralan superecon, iam atingotan, sed kiu, malgraŭ tio, posedas ja sian liberan volon. La enkorpa vivo estas donata al li, por ke li forpelu de si la neperfektaĵojn per provoj, kiujn li spertas dum tiu vivo; ĝuste tiuj neperfektaĵoj faras lin pli malforta kaj atingebla por la inspiroj de aliaj neperfektaj Spiritoj, kiuj profitas liajn vundajn lokojn por lin faligi en la batalo. Se el tiu batalo li eliras kiel venkinto, li plialtiĝas; se li malsukcesas, li restas tia, kia li estis, nek pli bona, nek pli malbona : tiu estis provo, kiu devas esti rekomencita, kaj tio povas longe daŭri. Ju pli li puriĝas, des pli malpliiĝas liaj malfortaj flankoj kaj des malpli da facileco li konsentas al fremda instigo al malbono; lia morala
 
 forto kreskas kun lia altiĝo, kaj la malbonaj Spiritoj foriras de li.
 
@@ -10639,14 +10635,14 @@ _________
 
 ÆAPITRO XI
 
-**X - LEØO DE JUSTECO, AMO KAJ**
+**X - LEĜO DE JUSTECO, AMO KAJ**
 
 
 ## **KARITATO**
 
 *1. Justeco kaj naturaj rajtoj. - 2. Rajto de propreco. *
 
-*Þtelo. - 3. Karitato kaj amo al proksimulo. -*
+*Ŝtelo. - 3. Karitato kaj amo al proksimulo. -*
 
 *4. Patrina amo kaj fila amo. *
 
@@ -10655,13 +10651,13 @@ _________
 
 *873. Æu la sento de justeco troviĝas en la Naturo,* *aŭ ĝu ĝi rezultas el akiritaj ideoj? *
 
-“Øi troviĝas en la Naturo en tia maniero, ke vi
+“Ĝi troviĝas en la Naturo en tia maniero, ke vi
 
 indignas nur pro la penso pri maljusteco. Sendube, la morala progreso pliigas tiun senton, sed ĝin ne naskas: Dio metis ĝin en la koron de la homo; jen, kial vi ofte trovas ĝe simplanimaj, nekleraj homoj pli ĝustajn ekkonojn de justeco, ol ĝe tre instruitaj homoj.”
 
 *874. Se justeco estas leĝo de la Naturo, kial la*
 
-*maniero kompreni ĝin diversas inter la homoj tiom, ke* *iu opinias justa tion, kio þajnas maljusta al alia? *
+*maniero kompreni ĝin diversas inter la homoj tiom, ke* *iu opinias justa tion, kio ŝajnas maljusta al alia? *
 
 “Tio okazas, ĝar enmiksiĝas en la aferon pasioj, kiuj modifas tiun senton, same kiel la plimulton de aliaj
 
@@ -10678,7 +10674,7 @@ naturaj sentoj; pasioj igas vidi la faktojn tra falsa prismo.”
 
 la homoj kreis leĝojn konformajn al iliaj moroj kaj
 
-karakteroj, tial tiuj leĝoj starigis rajtojn, kiuj povis þanĝiĝi kun la progreso de la civilizacio. Vidu, ĝu viaj hodiaŭaj leĝoj, cetere neperfektaj, akceptas tiajn samajn rajtojn, kiajn tiuj mezepokaj; tamen tiuj kadukaj rajtoj, kiuj aspektas hodiaŭ monstraj, þajnis justaj kaj naturaj en tiu epoko. Rajto, starigita de la homo, ne ĝiam estas do konforma al justeco; krom tio, ĝi kontrolas nur iujn sociajn interrilatojn, dum, en la privata vivo, ekzistas sennombraj agoj, koncernantaj nur kaj sole al la tribunalo de la konscienco.”
+karakteroj, tial tiuj leĝoj starigis rajtojn, kiuj povis ŝanĝiĝi kun la progreso de la civilizacio. Vidu, ĝu viaj hodiaŭaj leĝoj, cetere neperfektaj, akceptas tiajn samajn rajtojn, kiajn tiuj mezepokaj; tamen tiuj kadukaj rajtoj, kiuj aspektas hodiaŭ monstraj, ŝajnis justaj kaj naturaj en tiu epoko. Rajto, starigita de la homo, ne ĝiam estas do konforma al justeco; krom tio, ĝi kontrolas nur iujn sociajn interrilatojn, dum, en la privata vivo, ekzistas sennombraj agoj, koncernantaj nur kaj sole al la tribunalo de la konscienco.”
 
 *876. Krom la rajto starigita de la homa leĝo, kiu* *estas la bazo de justeco fondita sur la natura leĝo? *
 
@@ -10686,19 +10682,19 @@ karakteroj, tial tiuj leĝoj starigis rajtojn, kiuj povis þanĝiĝi kun la prog
 
 justeco, pro la deziro, kiun ĝiu havas, vidi respektataj siajn rajtojn. Æe la necerteco pri tio, kion li devas fari al sia similulo, en iu cirkonstanco, la homo demandu sin mem, kiel li dezirus, ke oni kondutu kontraŭ li en tia cirkonstanco. Dio ne povus doni al homo gvidanton pli fidindan, ol ties konscienco mem.”
 
-La kriterio de la vera justeco kuþas efektive en tio, ke oni deziru al la aliaj tion, kion oni dezirus al si mem, kaj ne, ke oni deziru al si tion, kion oni dezirus al la aliaj : tiuj du esprimoj tute ne estas egalaj. Æar ne estas nature deziri malbonon al si mem - se oni prenas la personan deziron kiel deirpunkton -, tial oni estas certa, ke oni deziras al la proksimulo nur bonon. En ĝiu tempo kaj en ĝiaj kredoj, la homo ĝiam penadis superstarigi sian personan rajton: *la* *superbeleco de la kristana religio troviĝas en tio, ke ĝi faris* *la personan rajton la bazo de la rajto de l' proksimulo. *
+La kriterio de la vera justeco kuŝas efektive en tio, ke oni deziru al la aliaj tion, kion oni dezirus al si mem, kaj ne, ke oni deziru al si tion, kion oni dezirus al la aliaj : tiuj du esprimoj tute ne estas egalaj. Æar ne estas nature deziri malbonon al si mem - se oni prenas la personan deziron kiel deirpunkton -, tial oni estas certa, ke oni deziras al la proksimulo nur bonon. En ĝiu tempo kaj en ĝiaj kredoj, la homo ĝiam penadis superstarigi sian personan rajton: *la* *superbeleco de la kristana religio troviĝas en tio, ke ĝi faris* *la personan rajton la bazo de la rajto de l' proksimulo. *
 
-*877. Æu la neceso, kiun la homo havas, vivi en socio,* *þarĝas lin per apartaj devoj? *
+*877. Æu la neceso, kiun la homo havas, vivi en socio,* *ŝarĝas lin per apartaj devoj? *
 
 
 ( 2 3 ) Mateo, ĝap. 7, par. 12. - *La Trad. *
 
-LEØO DE JUSTECO, AMO KAJ KARITATO
+LEĜO DE JUSTECO, AMO KAJ KARITATO
 
 
 “Jes, kaj la unua el ĝiuj estas respekti la rajtojn
 
-de siaj similuloj ; kiu respektas tiujn rajtojn, tiu estas ĝiam justa. En via mondo, kie tiom da homoj malþatas
+de siaj similuloj ; kiu respektas tiujn rajtojn, tiu estas ĝiam justa. En via mondo, kie tiom da homoj malŝatas
 
 la leĝojn de justeco, ĝiu faras revenĝojn, kaŭzon de la malordo kaj konfuziteco de via socio. La socia vivo kreas reciprokajn rajtojn kaj altrudas reciprokajn devojn.”
 
@@ -10722,7 +10718,7 @@ Estas grave atentigi al tio, por ke la homoj, kredantaj sin superaj, konu siajn 
 
 praktikus ankaŭ la amon al la proksimulo kaj la karitaton, sen kiuj ne ekzistas vera justeco.”
 
-**Rajto de propreco. Þtelo**
+**Rajto de propreco. Ŝtelo**
 
 *880. Kiu estas la unua el ĝiuj naturaj rajtoj de la* *homo? *
 
@@ -10737,11 +10733,11 @@ similulo, kaj fari ion ajn, kio povus endanĝerigi ties enkorpan ekzistadon.”
 
 *882. Æu la homo rajtas defendi tion, kion li amasigis* *per sia laboro? *
 
-“Dio diris: Ne þtelu (24); kaj Jesuo: Redonu al
+“Dio diris: Ne ŝtelu (24); kaj Jesuo: Redonu al
 
-Cezaro la propra¼on de Cezaro.” (25)
+Cezaro la propraĵon de Cezaro.” (25)
 
-Tio, kion la homo kolektas per *honesta * laboro, estas laŭrajta propra¼o, kiun li rajtas defendi, ĝar la propra¼o, frukto de laborado, estas natura rajto tiel sankta, kiel la rajto labori kaj vivi.
+Tio, kion la homo kolektas per *honesta * laboro, estas laŭrajta propraĵo, kiun li rajtas defendi, ĝar la propraĵo, frukto de laborado, estas natura rajto tiel sankta, kiel la rajto labori kaj vivi.
 
 *883. Æu la deziro posedi troviĝas en la Naturo? *
 
@@ -10757,9 +10753,9 @@ profito aŭ por nura kontentigo de siaj pasioj. Æu vi
 
 kredas, ke tio plaĝas al Dio? Tiu, kontraŭe, amasiganta, per sia laboro por utili al siaj similuloj, praktikas la leĝon de amo kaj karitato, kaj lia laboro estas benata de Dio.”
 
-*884. Kia estas la karaktero de la laŭrajta propra¼o? *
+*884. Kia estas la karaktero de la laŭrajta propraĵo? *
 
-“Estas laŭrajta nur propra¼o, akirita sen ies malprofito.” (808)
+“Estas laŭrajta nur propraĵo, akirita sen ies malprofito.” (808)
 
 Æar la leĝo de amo kaj justeco malpermesas, ke ni faru al aliulo tion, kion ni ne dezirus, ke oni faru al ni, tial ĝi malaprobas ĝian ajn akirorimedon kontraŭan al ĝi.
 
@@ -10768,14 +10764,14 @@ kredas, ke tio plaĝas al Dio? Tiu, kontraŭe, amasiganta, per sia laboro por ut
 
 ( 2 5 ) Mateo, ĝap. 22, par. 21. - *La Trad. *
 
-LEØO DE JUSTECO, AMO KAJ KARITATO
+LEĜO DE JUSTECO, AMO KAJ KARITATO
 
 
 *885. Æu la rajto de propreco estas senlima? *
 
-*“* Sendube, ĝio ajn, laŭrajte akirita, estas propra¼o; sed, kiel ni diris, ĝar la homa leĝaro estas neperfekta, tial ĝi ofte rekonas konvenciajn rajtojn, kiujn la natura justeco malaprobas. Øuste pro tio la homoj reformas
+*“* Sendube, ĝio ajn, laŭrajte akirita, estas propraĵo; sed, kiel ni diris, ĝar la homa leĝaro estas neperfekta, tial ĝi ofte rekonas konvenciajn rajtojn, kiujn la natura justeco malaprobas. Ĝuste pro tio la homoj reformas
 
-siajn leĝojn, proporcie kiel progreso fariĝas kaj kiel ili pli bone komprenas justecon. Kio þajnas perfekta dum
+siajn leĝojn, proporcie kiel progreso fariĝas kaj kiel ili pli bone komprenas justecon. Kio ŝajnas perfekta dum
 
 iu jarcento, tio aspektas barbare dum la jarcento
 
@@ -10786,17 +10782,17 @@ sekvanta.” (795)
 
 *886. Kiu estas la vera senco de la vorto * karitato *,* *kiel Jesuo ĝmprenis? *
 
-“Bonvolo por ĝiuj, indulgemo kontraŭ aliulaj neperfekta¼oj, pardono de la ofendoj.”
+“Bonvolo por ĝiuj, indulgemo kontraŭ aliulaj neperfektaĵoj, pardono de la ofendoj.”
 
-Amo kaj karitato estas la kompletiga¼o de la leĝo de
+Amo kaj karitato estas la kompletigaĵo de la leĝo de
 
 justeco, ĝar ami la proksimulon estas fari al li ĝian bonon, kiu estas al ni ebla kaj kiun ni dezirus, ke oni faru al ni.
 
 Tiu estas la senco de la vortoj de Jesuo: *Amu vin reciproke*, *kiel fratoj*.
 
-Karitato, laŭ Jesuo, ne limigas sin al almozo; ĝi ampleksas ĝiajn niajn rilatojn kun niaj similuloj, ĝu malsuperaj, egalaj aŭ superaj al ni. Øi ordonas al ni indulgemon, ĝar ankaŭ ni mem ĝi tiun bezonas; ĝi malpermesas al ni humiligi malfeliĝulon, kontraŭe de tio, kio estas tre ofte farata.
+Karitato, laŭ Jesuo, ne limigas sin al almozo; ĝi ampleksas ĝiajn niajn rilatojn kun niaj similuloj, ĝu malsuperaj, egalaj aŭ superaj al ni. Ĝi ordonas al ni indulgemon, ĝar ankaŭ ni mem ĝi tiun bezonas; ĝi malpermesas al ni humiligi malfeliĝulon, kontraŭe de tio, kio estas tre ofte farata.
 
-Se sin prezentas riĝa homo, oni donas al li milojn da honoroj, oni regalas lin per miloj da flata¼oj; se, kontraŭe, tiu estas malriĝa, þajnas kvazaŭ neniu bezonas sin ĝeni pro li. Nu, ju pli bedaŭrinda estas lia pozicio, des pli multe oni devas sin deteni pliigi lian malfeliĝon per humiligo. Vere bona homo penas altigi malsuperulon antaŭ ties propraj okuloj, kaj tial li malpligrandigas la distancon inter ambaŭ.
+Se sin prezentas riĝa homo, oni donas al li milojn da honoroj, oni regalas lin per miloj da flataĵoj; se, kontraŭe, tiu estas malriĝa, ŝajnas kvazaŭ neniu bezonas sin ĝeni pro li. Nu, ju pli bedaŭrinda estas lia pozicio, des pli multe oni devas sin deteni pliigi lian malfeliĝon per humiligo. Vere bona homo penas altigi malsuperulon antaŭ ties propraj okuloj, kaj tial li malpligrandigas la distancon inter ambaŭ.
 
 *887. Jesuo ankaŭ diris: Amu viajn malamikojn (26) . *
 
@@ -10838,20 +10834,20 @@ bonfaro. La plej necesbezona ne ĝiam estas tiu, kiu petas; la timo de humiliĝo
 
 ( 2 7 ) Mateo, ĝap. 6, par. 3. - *La Trad. *
 
-LEØO DE JUSTECO, AMO KAJ KARITATO
+LEĜO DE JUSTECO, AMO KAJ KARITATO
 
 
 “Amu vin reciproke, jen la tuta leĝo: dia leĝo, laŭ
 
-kiu Dio regas la mondojn. Amo estas la leĝo de altiro por la vivantaj kaj organaj esta¼oj ; altiro estas la leĝo de amo por la neorgana materio.
+kiu Dio regas la mondojn. Amo estas la leĝo de altiro por la vivantaj kaj organaj estaĵoj ; altiro estas la leĝo de amo por la neorgana materio.
 
 “Neniam forgesu, ke la Spirito, kia ajn estas lia
 
 grado da progreso kaj lia situacio, ĝu li estas reenkarniĝinta aŭ vaganta, troviĝas *ĝiam * inter iu supera, kiu lin gvidas kaj perfektigas, kaj iu malsupera, kontraŭ kiu li havas samajn devojn. Estu do bonfaremaj, ne nur
 
-prenante el via poþo monereton, kiun vi malvarme donas al tiu, kiu kuraĝas peti de vi, sed ankaŭ irante renkonte al kaþitaj mizeroj. Estu indulgemaj kontraŭ la malbona¼oj de viaj similuloj ; anstataŭ malþati neklerecon kaj malvirton, instruu kaj moraligu ilin; estu mildaj
+prenante el via poŝo monereton, kiun vi malvarme donas al tiu, kiu kuraĝas peti de vi, sed ankaŭ irante renkonte al kaŝitaj mizeroj. Estu indulgemaj kontraŭ la malbonaĵoj de viaj similuloj ; anstataŭ malŝati neklerecon kaj malvirton, instruu kaj moraligu ilin; estu mildaj
 
-kaj grandanimaj kontraŭ ĝiuj plej malgrandaj esta¼oj de la Naturo, kaj tiel vi obeos la leĝon de Dio.”
+kaj grandanimaj kontraŭ ĝiuj plej malgrandaj estaĵoj de la Naturo, kaj tiel vi obeos la leĝon de Dio.”
 
 *Skta Vincento de Paŭlo. *
 
@@ -10902,20 +10898,20 @@ permesis, ke iliaj idoj prenu detempe de sia lulilo: ili do rikoltas frukton el 
 
 *1. Virtoj kaj malvirtoj. - 2. Pasioj. - 3. Egoismo.—*
 
-*4. Karakteriza¼oj de la virta homo. - 5. Konado de* *si mem. *
+*4. Karakterizaĵoj de la virta homo. - 5. Konado de* *si mem. *
 
 
 ## **Virtoj kaj malvirtoj**
 
 *893. Kiu estas la plej merita el ĝiuj virtoj? *
 
-“Æiuj virtoj havas sian meriton, ĝar ĝiuj estas signoj de progreso sur la vojo de l' bono. Virto ekzistas ĝiufoje, kiam estas kontraŭstaro al la forlogo de la malnoblaj inklinoj; sed la superbeleco de virto konsistas en la ofero de l' persona intereso por la bono de la proksimulo, sen ia kaþita penso; la plej merita virto estas tiu bazita sur la plej neprofitama karitato.”
+“Æiuj virtoj havas sian meriton, ĝar ĝiuj estas signoj de progreso sur la vojo de l' bono. Virto ekzistas ĝiufoje, kiam estas kontraŭstaro al la forlogo de la malnoblaj inklinoj; sed la superbeleco de virto konsistas en la ofero de l' persona intereso por la bono de la proksimulo, sen ia kaŝita penso; la plej merita virto estas tiu bazita sur la plej neprofitama karitato.”
 
 *894. Iuj personoj faras bonon pro spontanea ekmovo,* *ne bezonante superi ian ajn kontraŭan senton; ĝu ili estas* *tiel meritaj, kiel tiuj, kiuj devas batali kontraŭ sia propra* *naturo kaj kiuj ĝin venkas? *
 
 “Æe tiuj, ne bezonantaj batali, progreso estas jam
 
-farita: ili batalis pasintatempe kaj venkis; tial la bonaj sentoj postulas de ili nenian penon, kaj iliaj agoj þajnas al ili tute naturaj: bono fariĝis ĝe ili kvazaŭ kutimo.
+farita: ili batalis pasintatempe kaj venkis; tial la bonaj sentoj postulas de ili nenian penon, kaj iliaj agoj ŝajnas al ili tute naturaj: bono fariĝis ĝe ili kvazaŭ kutimo.
 
 Oni devas do honori ilin kiel spertajn batalantojn, kiuj permilitis siajn rangojn.
 
@@ -10932,23 +10928,23 @@ ilin admiras des pli, ĝar ili estas maloftaj; sed sciu, ke, en la mondoj pli pr
 
 *kiuj neniu povus erari kiu estas la plej karakteriza signo* *de neperfekteco? *
 
-“Øi estas la persona intereso. La moralaj kvalitoj
+“Ĝi estas la persona intereso. La moralaj kvalitoj
 
-estas ofte kiel oruma¼o sur kupra objekto: ĝi ne rezistas al provilo. Iu homo povas posedi realajn kvalitojn, pro kiuj la mondo lin kredus virtulo; sed tiuj kvalitoj,
+estas ofte kiel orumaĵo sur kupra objekto: ĝi ne rezistas al provilo. Iu homo povas posedi realajn kvalitojn, pro kiuj la mondo lin kredus virtulo; sed tiuj kvalitoj,
 
-kvankam ili estas progreso, ne ĝiam eltenas iajn provojn, kaj sufiĝas iafoje tuþi lian personan intereson, por ke ties fundo estu malkaþita. Vera sinforgesemo estas tiel malofta sur la Tero, ke, kiam ĝi aperas, ĝi estas rigardata kiel stranga fenomeno.
+kvankam ili estas progreso, ne ĝiam eltenas iajn provojn, kaj sufiĝas iafoje tuŝi lian personan intereson, por ke ties fundo estu malkaŝita. Vera sinforgesemo estas tiel malofta sur la Tero, ke, kiam ĝi aperas, ĝi estas rigardata kiel stranga fenomeno.
 
 “La alligiteco al materiaj aferoj estas senduba signo de malsupereco, ĝar, ju pli la homo sin krampas al
 
-ĝimondaj hava¼oj, des malpli li komprenas sian destinon; per sinforgesemo, kontraŭe, li pruvas, ke li vidas la estontecon el pli alta, punkto.”
+ĝimondaj havaĵoj, des malpli li komprenas sian destinon; per sinforgesemo, kontraŭe, li pruvas, ke li vidas la estontecon el pli alta, punkto.”
 
-*896. Estas personoj abnegaciemaj sen ia distingo,* *malþparantaj siajn hava¼ojn sen ia profito, manke de* *prudenta uzado; ĝu tiuj personoj havas ian meriton? *
+*896. Estas personoj abnegaciemaj sen ia distingo,* *malŝparantaj siajn havaĵojn sen ia profito, manke de* *prudenta uzado; ĝu tiuj personoj havas ian meriton? *
 
 “Ili estas meritaj pro sia abnegaciemo, sed ne pro
 
-la bono, kiun ili povus fari. Sinforgesemo estas virto, sed senpripensa malþparemo estas ĝiam almenaŭ neprudento.
+la bono, kiun ili povus fari. Sinforgesemo estas virto, sed senpripensa malŝparemo estas ĝiam almenaŭ neprudento.
 
-Riĝeco ne estas donata al kelkaj homoj por esti dis¼etata en la vento, same kiel al aliaj ne por esti tenata en þranko: ĝi estas deponita¼o, pri kiu ili devas prezenti siajn kalkulojn, ĝar ili iam respondos por la tuta bono, kies farado estis en iliaj manoj, sed kiun ili ne faris, kaj, MORALA PERFEKTECO
+Riĝeco ne estas donata al kelkaj homoj por esti disĵetata en la vento, same kiel al aliaj ne por esti tenata en ŝranko: ĝi estas deponitaĵo, pri kiu ili devas prezenti siajn kalkulojn, ĝar ili iam respondos por la tuta bono, kies farado estis en iliaj manoj, sed kiun ili ne faris, kaj, MORALA PERFEKTECO
 
 
 ankaŭ, por ĝiuj larmoj, kiujn ili povus sekigi per mono, kiun ili donis al homoj, ĝin ne bezonantaj.”
@@ -10963,9 +10959,9 @@ abnegacie.”
 
 *— Tamen ĝiu havas la tre naturan deziron progresi,* *por sin tiri el la peniga stato de ĝi tiu vivo; la Spiritoj* *mem instruas nin fari bonon por ĝi tiu celo; ĝu estas do* *ne konsilinde pensi, ke, farante bonon, oni rajtas esperi* *pli ol sur la Tero? *
 
-“Ne, tute certe; sed tiu, kiu faras bonon sen ia kaþita penso kaj pro la sola plezuro plaĝi Dion kaj sian
+“Ne, tute certe; sed tiu, kiu faras bonon sen ia kaŝita penso kaj pro la sola plezuro plaĝi Dion kaj sian
 
-suferantan proksimulon, staras jam sur progresoþtupo, kiu ebligos al li atingi feliĝon pli rapide ol lia frato, kiu, pli pozitivema, faras bonon intence, ne instigate de la natura varmo de sia koro.” (894)
+suferantan proksimulon, staras jam sur progresoŝtupo, kiu ebligos al li atingi feliĝon pli rapide ol lia frato, kiu, pli pozitivema, faras bonon intence, ne instigate de la natura varmo de sia koro.” (894)
 
 *— Æu oni ne devas, en ĝi tiu rilato, distingi inter* *bono, kiun oni povas fari al sia proksimulo, kaj la zorgo,* *kiun oni havas, korekti siajn proprajn malvirtetojn? Ni* *konceptas, ke fari bonon, esperante, ke ĝi estos kreditita* *al ni en alia vivo, estas ago nemulte meritiga; sed, ĝu* *nrekti, venki niajn pasiojn, plibonigi nian karakteron,* *celante alproksimiĝi al la bonaj Spiritoj kaj altiĝi, estas* *ankaŭ signo de malsupereco? *
 
@@ -10986,7 +10982,7 @@ viajn fratojn; due, via Spirito pli rapide leviĝos, se li jam intelekte progres
 
 *899. El du riĝaj homoj, unu naskiĝis en luksa*
 
-*superabundeco kaj neniam spertis ian bezonon; la dua* *þuldas sian riĝecon al sia laborado; ambaŭ uzas siajn* *hava¼ojn nur kaj sole por sia persona ĝuado: kiu estas* *la pli kulpa? *
+*superabundeco kaj neniam spertis ian bezonon; la dua* *ŝuldas sian riĝecon al sia laborado; ambaŭ uzas siajn* *havaĵojn nur kaj sole por sia persona ĝuado: kiu estas* *la pli kulpa? *
 
 “Tiu, kiu spertis suferojn, ĝar li jam scias, kio estas sufero; li konas la doloron, kiun li tamen ne mildigas kaj kiun li ofte tute ne memoras.”
 
@@ -10996,7 +10992,7 @@ viajn fratojn; due, via Spirito pli rapide leviĝos, se li jam intelekte progres
 
 “Tio estas kompromiso kun malhonesta konscienco.”
 
-*901. El du avaruloj, la unua rifuzas al si mem la* *necesa¼ojn de la vivo kaj mortas de mizero sur sia propra* *trezoro; la dua kondutas avare nur kontraŭ aliaj homoj:* *li malþparas por sia profito; di sin deturnas de ĝia ajn* *ofereto, kiun postulus iu servo aŭ io utila al alia homo,* *kaj, kontraste kun tio, nenion li opinias malfacila, por* *kontentigi siajn gustojn kaj pasiojn. Se oni petas de li* *komplezon, li estas ĝiam okupita; por ia propra kaprico* *tamen nenio mankas al li. Kiu estas la pli kulpa, kaj* *kiu ricevos la pli malbonan lokon en la mondo de la Spiritoj? *
+*901. El du avaruloj, la unua rifuzas al si mem la* *necesaĵojn de la vivo kaj mortas de mizero sur sia propra* *trezoro; la dua kondutas avare nur kontraŭ aliaj homoj:* *li malŝparas por sia profito; di sin deturnas de ĝia ajn* *ofereto, kiun postulus iu servo aŭ io utila al alia homo,* *kaj, kontraste kun tio, nenion li opinias malfacila, por* *kontentigi siajn gustojn kaj pasiojn. Se oni petas de li* *komplezon, li estas ĝiam okupita; por ia propra kaprico* *tamen nenio mankas al li. Kiu estas la pli kulpa, kaj* *kiu ricevos la pli malbonan lokon en la mondo de la Spiritoj? *
 
 “Tiu, kiu ĝuas: li estas pli egoista ol avara; la alia jam ricevis parton de sia puno.”
 
@@ -11007,13 +11003,13 @@ MORALA PERFEKTECO
 
 “Æia sento estas sendube laŭdinda, se nur ĝi estas
 
-pura; sed, ĝu tiu deziro estas ĝiam malegoisma kaj ne entenas ian personan kaþitan penson? Æu la unua persono, al kiu iu deziras komplezi, ne estas ofte ĝuste li mem?”
+pura; sed, ĝu tiu deziro estas ĝiam malegoisma kaj ne entenas ian personan kaŝitan penson? Æu la unua persono, al kiu iu deziras komplezi, ne estas ofte ĝuste li mem?”
 
 *903. Æu oni kondutas nedece, se oni studas la aliulajn* *malvirtetojn? *
 
 “Se oni tion faras, por ilin kritiki kaj diskonigi, oni estas tre kulpa, ĝar tio estas manko de karitato; se por persona profito kaj por eviti ilin, tio povas, en iuj okazoj, esti utila; sed oni ne forgesu, ke indulgemo por aliulaj vundaj lokoj estas unu el la virtoj entenataj en karitato.
 
-Antaŭ ol riproĝi aliulajn neperfekta¼ojn, konstatu, ĝu oni ne povus diri tion saman pri vi. Klopodu, por ke vi havu la kvalitojn kontraŭajn al la neperfekta¼oj, kiujn vi riproĝas ĝe alia homo : tio estas la rimedo, por ke vi fariĝu supera al li; se vi riproĝas lian avarecon, estu donema; se lian fieron, estu humila kaj modesta; se lian severecon, estu kormilda; se lian malnoblecon, estu noblanima ĝe ĝiuj viaj agoj; unuvorte, kondutu tiel, ke ne povu esti dirataj kontraŭ vi la jenaj vortoj de Jesuo: Kial vi
+Antaŭ ol riproĝi aliulajn neperfektaĵojn, konstatu, ĝu oni ne povus diri tion saman pri vi. Klopodu, por ke vi havu la kvalitojn kontraŭajn al la neperfektaĵoj, kiujn vi riproĝas ĝe alia homo : tio estas la rimedo, por ke vi fariĝu supera al li; se vi riproĝas lian avarecon, estu donema; se lian fieron, estu humila kaj modesta; se lian severecon, estu kormilda; se lian malnoblecon, estu noblanima ĝe ĝiuj viaj agoj; unuvorte, kondutu tiel, ke ne povu esti dirataj kontraŭ vi la jenaj vortoj de Jesuo: Kial vi
 
 rigardas la lignereton, kiu estas en la okulo de via frato, kaj ne pripensas la trabon, kiu estas en via propra
 
@@ -11029,7 +11025,7 @@ okulo?” (28)
 ( 2 8 ) Luko, ĝap. 6, par. 41. - *La Trad. *
 
 
-“Tio ne ĝiam estas utila; se li skribas ion þatindan, profitu el liaj ideoj ; se li agas malbone, tio estas demando pri konscienco, koncernanta lin mem. Cetere, se li deziras pruvi sian sincerecon, li devas do apogi sian instruon
+“Tio ne ĝiam estas utila; se li skribas ion ŝatindan, profitu el liaj ideoj ; se li agas malbone, tio estas demando pri konscienco, koncernanta lin mem. Cetere, se li deziras pruvi sian sincerecon, li devas do apogi sian instruon
 
 per sia propra ekzemplo.”
 
@@ -11047,7 +11043,7 @@ intelekton por kompreni; ne praktikante la maksimojn, kiujn ili lernigis al alia
 
 *907. Æar la principo de pasioj troviĝas en la Naturo,* *ĝu tial ĝi estas malbona per si mem? *
 
-“Ne; pasio kuþas en eksceso ligita. kun la volo, ĝar
+“Ne; pasio kuŝas en eksceso ligita. kun la volo, ĝar
 
 tiu principo estas donita. al la homo por la bono, kaj pasioj povas instigi lin al grandaj faroj ; kio kaŭzas malbonon, tio estas la misuzo, kiun la homo faras, de pasioj.”
 
@@ -11058,9 +11054,9 @@ tiu principo estas donita. al la homo por la bono, kaj pasioj povas instigi lin 
 
 La pasioj estas leviloj, kiuj dekobligas la fortojn de la homo kaj kiuj helpas lin plenumi la projektojn de la Providenco; sed, se, anstataŭ ilin direkti, la homo sin lasas direkti de ili, li do falas en ekscesojn, kaj la sama forto, kiu en liaj manoj povus naski bonon, refalas sur lin kaj lin frakasas.
 
-Æiaj pasioj havas sian principon en iu sento aŭ natura bezono. La principo de pasioj estas do nenia malbono, ĝar ĝi kuþas sur unu el la providencaj kondiĝoj de nia ekzistado.
+Æiaj pasioj havas sian principon en iu sento aŭ natura bezono. La principo de pasioj estas do nenia malbono, ĝar ĝi kuŝas sur unu el la providencaj kondiĝoj de nia ekzistado.
 
-La ĝustasenca pasio estas la trograndigo de iu bezono aŭ sento; ĝi kuþas en la eksceso, ne en la kaŭzo; kaj tiu eksceso fariĝas malbono, kiam ĝi rezultigas alian malbonon.
+La ĝustasenca pasio estas la trograndigo de iu bezono aŭ sento; ĝi kuŝas en la eksceso, ne en la kaŭzo; kaj tiu eksceso fariĝas malbono, kiam ĝi rezultigas alian malbonon.
 
 Æia pasio, alproksimiganta la homon al la besta naturo, deturnas lin de la spirita naturo.
 
@@ -11098,24 +11094,24 @@ Se iu pensas, ke li ne povas superforti siajn pasiojn, tio okazas, ĝar la Spiri
 
 *913. Kiu el la malvirtoj povas esti rigardata kiel* *radika? *
 
-“Tion ni jam ofte diris, nome, *egoismo: * de ĝi venas ĝia malbono. Studu ĝiajn malvirtojn, kaj vi vidos, ke sur la fundo de ili ĝiuj kuþas egoismo; vi ilin vane kontraŭbatalos; ne prosperos al vi ilin eltiri, ĝis vi atakos la malbonon ĝe ties radiko, ĝis vi eldetruos ties kaŭzon.
+“Tion ni jam ofte diris, nome, *egoismo: * de ĝi venas ĝia malbono. Studu ĝiajn malvirtojn, kaj vi vidos, ke sur la fundo de ili ĝiuj kuŝas egoismo; vi ilin vane kontraŭbatalos; ne prosperos al vi ilin eltiri, ĝis vi atakos la malbonon ĝe ties radiko, ĝis vi eldetruos ties kaŭzon.
 
 Æiuj viaj penoj estu direktataj al tiu celo, ĝar en egoismo troviĝas la vera kancero de la socio. Æiu homo, deziranta, ekde ĝi tiu vivo, proksimiĝi al la morala perfekteco, devas elsarki el sia koro ĝian senton de egoismo, ĝar egoismo estas neakordigebla kun justeco, amo kaj karitato: ĝi nuligas ĝiujn ceterajn kvalitojn.”
 
-*914. Æar egoismo sin bazas sur la persona intereso,* *tial þajnas tre malfacile ĝin tute elradikigi el la homa* *koro; ĝu oni sukcesos tion fari? *
+*914. Æar egoismo sin bazas sur la persona intereso,* *tial ŝajnas tre malfacile ĝin tute elradikigi el la homa* *koro; ĝu oni sukcesos tion fari? *
 
-“Ju pli la homoj sin instruas pri la spiritaj aferoj, des malpli ili þatas la materiajn aferojn; estas ankaŭ necese reformi la homajn konvenciojn, kiuj tenadas kaj ekscitas egoismon. Tio dependas de edukado.”
+“Ju pli la homoj sin instruas pri la spiritaj aferoj, des malpli ili ŝatas la materiajn aferojn; estas ankaŭ necese reformi la homajn konvenciojn, kiuj tenadas kaj ekscitas egoismon. Tio dependas de edukado.”
 
 *915. Æar egoismo estas esence propra al la homaro,* *ĝu tial ĝi ne estos ĝiam malhelpo je la regado de la* *absoluta bono sur la Tero? *
 
 
 “Certe egoismo estas via plej granda malbono, sed
 
-ĝi rezultas el la malsupereco de la Spiritoj enkarniĝintaj sur la Tero, kaj ne el la homaro mem ; nu, pli kaj pli puriĝante per siaj sinsekvaj enkarniĝoj, la Spiritoj iom post iom seniĝas je egoismo, kiel same je aliaj malpura¼oj. Æu ne ekzistas, jam nun sur la Tero, homoj tute neegoistaj kaj praktikantaj karitaton? Estas multe pli da tiaj, ol kiel vi pensas, sed vi konas nur malmultajn, ĝar virto ne serĝas la brilan de l' taglumo; se ekzistas unu, kial ne ekzistus deko da tiaj? se deko, kial ne milo, kaj tiel plu?”
+ĝi rezultas el la malsupereco de la Spiritoj enkarniĝintaj sur la Tero, kaj ne el la homaro mem ; nu, pli kaj pli puriĝante per siaj sinsekvaj enkarniĝoj, la Spiritoj iom post iom seniĝas je egoismo, kiel same je aliaj malpuraĵoj. Æu ne ekzistas, jam nun sur la Tero, homoj tute neegoistaj kaj praktikantaj karitaton? Estas multe pli da tiaj, ol kiel vi pensas, sed vi konas nur malmultajn, ĝar virto ne serĝas la brilan de l' taglumo; se ekzistas unu, kial ne ekzistus deko da tiaj? se deko, kial ne milo, kaj tiel plu?”
 
 *916. Egoismo, anstataŭ malpliiĝi, kreskas kun la*
 
-*civilizacio, kiu, laŭþajne, ĝin instigas kaj nutras; kiel iu* *kaŭzo povas detrui sian efikon? *
+*civilizacio, kiu, laŭŝajne, ĝin instigas kaj nutras; kiel iu* *kaŭzo povas detrui sian efikon? *
 
 “Ju pli granda estas malbono, des pli abomeninda ĝi
 
@@ -11123,11 +11119,11 @@ fariĝas; estis necese, ke egoismo faru multon da malbono, por ke oni komprenu l
 
 *solidareco; * tiam la. forta estos la subtenanto de la malforta, kaj ne ties subpremanto; kaj jam ne estos
 
-vidataj homoj sen vivnecesa¼oj, ĝar ĝiuj praktikos la leĝon de justeco. Tiu estos la regno de bono, kiun la Spiritoj estas komisiitaj prepari.” (784)
+vidataj homoj sen vivnecesaĵoj, ĝar ĝiuj praktikos la leĝon de justeco. Tiu estos la regno de bono, kiun la Spiritoj estas komisiitaj prepari.” (784)
 
 *917. Kiu estas la rimedo por detrui egoismon? *
 
-“El ĝiuj homaj neperfekta¼oj la plej malfacile elradik-igebla estas egoismo, ĝar tiu ĝi naskiĝas el la influo de la materio, de kiu la homo, *ankoraŭ tre proksima de sia* *origino, * ne povis liberiĝi; por la daŭrado de tiu influo ĝio kunhelpas: leĝoj, socia organismo kaj edukado.
+“El ĝiuj homaj neperfektaĵoj la plej malfacile elradik-igebla estas egoismo, ĝar tiu ĝi naskiĝas el la influo de la materio, de kiu la homo, *ankoraŭ tre proksima de sia* *origino, * ne povis liberiĝi; por la daŭrado de tiu influo ĝio kunhelpas: leĝoj, socia organismo kaj edukado.
 
 Egoismo malfortiĝos ĝe la supereco de la morala vivo
 
@@ -11139,23 +11135,23 @@ pikvundo, kiun li ricevas de la egoismo de aliaj, ĝar li sentas la neceson pren
 
 La principo de karitato kaj de frateco estu la bazo de la sociaj konvencioj, de la *leĝaj * rilatoj inter popoloj kaj inter homoj; tiam, la homo pensos malpli pri sia propra persono, kiam li vidos, ke aliaj ankaŭ pensas pri li; li ricevos la moraligan influon de l' ekzemplo kaj de l'
 
-kontakto. Æe la hodiaŭa superabundeco de egoismo, oni devas esti vere virta, por abnegacii sian personecon profite de aliaj, kiuj ofte ne dankas tian nobla¼on; precipe al tiuj, posedantaj tian virton, la ĝiela regno estas malfermita; precipe tiujn atendas la feliĝo de la elektitoj, ĝar vere mi diras al vi, en la tago de juĝado, kiu ajn pensis nur pri si mem, tiu estos flanken pelita kaj suferos de sia izoleco.” (785)
+kontakto. Æe la hodiaŭa superabundeco de egoismo, oni devas esti vere virta, por abnegacii sian personecon profite de aliaj, kiuj ofte ne dankas tian noblaĵon; precipe al tiuj, posedantaj tian virton, la ĝiela regno estas malfermita; precipe tiujn atendas la feliĝo de la elektitoj, ĝar vere mi diras al vi, en la tago de juĝado, kiu ajn pensis nur pri si mem, tiu estos flanken pelita kaj suferos de sia izoleco.” (785)
 
 *Fénelon. *
 
-Oni faras sendube laŭdindajn klopodojn, por antaŭenigi la homaron; hodiaŭ oni kuraĝigas, stimulas, honoras la bonajn sentojn pli, ol en neniu alia epoko; kaj tamen la mordanta vermo nomata egoismo estas ĝiam ankoraŭ la kancero de la socio. Øi estas reala malbono, refalanta sur la tutan mondon kaj kies viktimo ĝiu pli aŭ malpli estas; necese estas do ĝntraŭbatali, same kiel oni alfrontas epidemian malsanon. Por tio estas necese procedi kiel la kuracistoj: iri returne al la origino. Oni serĝu en ĝiuj partoj de la socia organismo, ekde la familio ĝis la popoloj, ekde ka-bano ĝis palaco, ĝiajn kaŭzojn, ĝiajn influojn, kaþitajn aŭ evidentajn, kiuj ekscitas, nutras kaj elvolvas la senton de MORALA PERFEKTECO
+Oni faras sendube laŭdindajn klopodojn, por antaŭenigi la homaron; hodiaŭ oni kuraĝigas, stimulas, honoras la bonajn sentojn pli, ol en neniu alia epoko; kaj tamen la mordanta vermo nomata egoismo estas ĝiam ankoraŭ la kancero de la socio. Ĝi estas reala malbono, refalanta sur la tutan mondon kaj kies viktimo ĝiu pli aŭ malpli estas; necese estas do ĝntraŭbatali, same kiel oni alfrontas epidemian malsanon. Por tio estas necese procedi kiel la kuracistoj: iri returne al la origino. Oni serĝu en ĝiuj partoj de la socia organismo, ekde la familio ĝis la popoloj, ekde ka-bano ĝis palaco, ĝiajn kaŭzojn, ĝiajn influojn, kaŝitajn aŭ evidentajn, kiuj ekscitas, nutras kaj elvolvas la senton de MORALA PERFEKTECO
 
 
 egoismo: kiam la kaŭzoj estos konataj, la kuracilo sin prezentos mem; tiam oni devos nur ilntraŭbatali, se ne ĝiujn samtempe, almenaŭ parte; kaj, iom post iom, la veneno estos eltirita. La resanigo eble estos longedaŭra, ĝar la kaŭzoj estas multenombraj; sed ĝi ne estas neebla. Tiun celon oni trafos cetere nur atakante la malbonon ĝe ties radiko, tio estas, per edukado; ne per tiu edukado, celanta fari instruitajn homojn, sed per tiu, celanta fari homojn virtajn.
 
-Edukado, se bone komprenata, estas la þlosilo de l' morala progreso; kiam oni konos la arton direkti karakterojn, tiel bone kiel la arton direkti intelektojn, oni povos korekti la karakterojn tute same, kiel oni korektas misformajn arbet-ojn; sed tiu arto postulas grandan takton, multe da sperto kaj profundan observadon; estas grava eraro kredi, ke su-fiĝas scio, por ĝia praktikado. Kiu sekvas la kreskadon de infano, ido ĝu de riĝulo, ĝu de malriĝulo, de post ĝia naskiĝo, observante ĝiajn malutilajn influojn, kiuj agas sur ĝin pro la malforteco, senzorgeco kaj neklereco de ĝiaj direk-tantoj, vidante kiel ofte la rimedoj uzataj por ĝia moraligo tute maltrafas, tiu ne povas miri pro tiom da malbonaj flankoj en la socio. Oni faru por moralo tiom, kiom oni faras por intelekto, kaj oni vidos, ke, se ekzistas rezistemaj naturoj, estas ankaŭ aliaj, cetere multe pli, ol kiel oni kredas, kiuj atendas nur bonan kulturadon por produkti belajn fruktojn. (872)
+Edukado, se bone komprenata, estas la ŝlosilo de l' morala progreso; kiam oni konos la arton direkti karakterojn, tiel bone kiel la arton direkti intelektojn, oni povos korekti la karakterojn tute same, kiel oni korektas misformajn arbet-ojn; sed tiu arto postulas grandan takton, multe da sperto kaj profundan observadon; estas grava eraro kredi, ke su-fiĝas scio, por ĝia praktikado. Kiu sekvas la kreskadon de infano, ido ĝu de riĝulo, ĝu de malriĝulo, de post ĝia naskiĝo, observante ĝiajn malutilajn influojn, kiuj agas sur ĝin pro la malforteco, senzorgeco kaj neklereco de ĝiaj direk-tantoj, vidante kiel ofte la rimedoj uzataj por ĝia moraligo tute maltrafas, tiu ne povas miri pro tiom da malbonaj flankoj en la socio. Oni faru por moralo tiom, kiom oni faras por intelekto, kaj oni vidos, ke, se ekzistas rezistemaj naturoj, estas ankaŭ aliaj, cetere multe pli, ol kiel oni kredas, kiuj atendas nur bonan kulturadon por produkti belajn fruktojn. (872)
 
-La homo volas esti feliĝa, kaj tiu sento troviĝas en la Naturo; tial li senĝese klopodas, por plibonigi sian pozicion sur la Tero, kaj serĝas la kaŭzon de siaj suferoj, por ilin ĝesigi. Kiam li bone komprenos, ke egoismo estas unu el tiuj kaŭzoj, tiu faktoro, naskanta fieron, ambicion, avidemon, envion, malamon, ¼aluzon, je kiuj li ĝe ĝiu paþo puþiĝas; tiu faktoro, alportanta konfuzon al ĝiuj sociaj interrilatoj, enblovanta malpacojn, detruanta fidojn, deviganta ĝiun ĝiam singarde stari kontraŭ sia najbaro; fine, tiu, faranta el amiko malamikon; tiam li ankaŭ komprenos, ke tiu malvirto estas neakordigebla kun lia propra feliĝo kaj eĝ, ni povas aldiri kun lia sekureco; ju pli li suferos pro tiu malvirto, des pli da neceso li sentos ĝntraŭbatali, same kiel li luktas kontraŭ pesto, pereigaj bestoj kaj ĝiuj ceteraj malfeliĝegoj; lin instigos al tio lia propra intereso. (784)
+La homo volas esti feliĝa, kaj tiu sento troviĝas en la Naturo; tial li senĝese klopodas, por plibonigi sian pozicion sur la Tero, kaj serĝas la kaŭzon de siaj suferoj, por ilin ĝesigi. Kiam li bone komprenos, ke egoismo estas unu el tiuj kaŭzoj, tiu faktoro, naskanta fieron, ambicion, avidemon, envion, malamon, ĵaluzon, je kiuj li ĝe ĝiu paŝo puŝiĝas; tiu faktoro, alportanta konfuzon al ĝiuj sociaj interrilatoj, enblovanta malpacojn, detruanta fidojn, deviganta ĝiun ĝiam singarde stari kontraŭ sia najbaro; fine, tiu, faranta el amiko malamikon; tiam li ankaŭ komprenos, ke tiu malvirto estas neakordigebla kun lia propra feliĝo kaj eĝ, ni povas aldiri kun lia sekureco; ju pli li suferos pro tiu malvirto, des pli da neceso li sentos ĝntraŭbatali, same kiel li luktas kontraŭ pesto, pereigaj bestoj kaj ĝiuj ceteraj malfeliĝegoj; lin instigos al tio lia propra intereso. (784)
 
 
 Egoismo estas fonto de ĝiaj malvirtoj, kiel karitato estas fonto de ĝiaj virtoj; eldetrui la unuan kaj plifortigi la duan, jen la celo, kiun devas iri ĝiuj klopodoj de la homo, se ĝi tiu deziras certigi sian feliĝon tiel sur la Tero, kiel en estonta vivo.
 
-**Karakteriza¼oj de la virta homo**
+**Karakterizaĵoj de la virta homo**
 
 *918. Per kiaj signoj oni povas konstati ĝe la homo* *la realan progreson, kiu lin altigos en la spirita hierarkio? *
 
@@ -11173,11 +11169,11 @@ Li estas bona, humana kaj korfavora por ĝiuj, ĝar li
 
 rigardas ĝiujn homojn kiel siajn fratojn, sen ia distingo je rasoj aŭ kredoj.
 
-Se Dio donis al li potencon kaj riĝecon, li konsideras ĝi tiujn kiel *deponita¼on, * kiun li devas uzi por bono; li ne fieras pro tio, ĝar li scias, ke Dio, kiu ilin donis al li, povas ankaŭ ilin de li forpreni.
+Se Dio donis al li potencon kaj riĝecon, li konsideras ĝi tiujn kiel *deponitaĵon, * kiun li devas uzi por bono; li ne fieras pro tio, ĝar li scias, ke Dio, kiu ilin donis al li, povas ankaŭ ilin de li forpreni.
 
 Se la socia ordo metis aliajn homojn sub lian estrecon, li traktas ilin milde kaj bonvole, ĝar ili estas egalaj al li antaŭ Dio; li uzas sian aŭtoritaton por ilin moraligi kaj ne por ilin subpremi per sia malhumileco.
 
-Li estas indulgema kontraŭ la neperfekta¼oj de sia proksimulo, ĝar li scias, ke li mem ankaŭ bezonas indulgemon, kaj li memoras jenajn vortojn de la Kristo: *Kiu el vi estas* *senpeka, tiu unua ¼etu sur þin þtonon*. (29)
+Li estas indulgema kontraŭ la neperfektaĵoj de sia proksimulo, ĝar li scias, ke li mem ankaŭ bezonas indulgemon, kaj li memoras jenajn vortojn de la Kristo: *Kiu el vi estas* *senpeka, tiu unua ĵetu sur ŝin ŝtonon*. (29)
 
 
 ( 2 9 ) Johano, ĝap. 8, par. 7. - *La Trad. *
@@ -11190,7 +11186,7 @@ Fine, li respektas ĝe siaj similuloj ĝiajn rajtojn, donatajn de la leĝoj de l
 
 ## **Konado de si mem**
 
-*919. Kiu estas la praktika rimedo plej efika, por ke* *la homo pliboniĝu en ĝi tiu vivo kaj rezistu kontraŭ la* *puþo en malbonon.? *
+*919. Kiu estas la praktika rimedo plej efika, por ke* *la homo pliboniĝu en ĝi tiu vivo kaj rezistu kontraŭ la* *puŝo en malbonon.? *
 
 “Antikva saĝulo jam diris: *Konu vin mem.” *
 
@@ -11202,29 +11198,29 @@ Fine, li respektas ĝe siaj similuloj ĝiajn rajtojn, donatajn de la leĝoj de l
 
 vidi, kio devas ĝe mi esti reformita. Homo, kiu ĝiunokte rememorus siajn tiutagajn agojn kaj demandus sin, kion bonan aŭ malbonan li faris, petante al Dio kaj al sia gardanĝelo, ke ili lumigu lin, ekhavus grandan forton por sia perfektiĝo; ĝar, kredu, Dio lin helpus. Demandu do vin mem, kion vi faris kaj por kia celo vi kondutis ĝe tiu aŭ ĝe tiu alia cirkonstanco; ĝu vi faris ion, kion vi opinias riproĝinda ĝe aliulo aŭ kion vi ne kuraĝus konfesi.
 
-Demandu plie: se estus laŭ la volo de Dio, ke mi estu alvokita nun, ĝu, enirante en la spiritan mondon, kie nenio estas kaþita, mi devus timi ies rigardon? Ekzamenu, kion vi eble faris unue kontraŭ Dio, due kontraŭ via proksimulo, fine kontraŭ vi mem. La respondoj portos
+Demandu plie: se estus laŭ la volo de Dio, ke mi estu alvokita nun, ĝu, enirante en la spiritan mondon, kie nenio estas kaŝita, mi devus timi ies rigardon? Ekzamenu, kion vi eble faris unue kontraŭ Dio, due kontraŭ via proksimulo, fine kontraŭ vi mem. La respondoj portos
 
 trankvilecon al via konscienco aŭ indikon de iu malbono, kiun vi devas forigi.
 
 
-“La konado de si mem estas do la þlosilo de l'
+“La konado de si mem estas do la ŝlosilo de l'
 
 individua pliboniĝo; sed, vi diros, kiel oni juĝu sin mem?
 
 Æu oni ne havas la iluzion de l' memamo, kiu malpligravigas la erarojn kaj faras ilin pardonindaj? Avarulo
 
-opinias sin nur þparema kaj antaŭvidema; fierulo pensas, ke estas ĝe li simpla digno. Tio estas ja vera; sed vi havas provilon, kiu ne povas trompi vin. Kiam vi hezitas taksi la valoron de unu el viaj agoj, demandu vin, kia vi ĝin opinius, se ĝin farus alia persono; se vi ĝin riproĝas ĝe alia persono, ĝi do ne povus estis pli digna ĝe vi, ĝar la juĝo de Dio ne havas du malsamajn mezurilojn. Penu ankaŭ ekscii, kion la aliaj homoj pensas pri viaj agoj, kaj ne malþatu la opinion de viaj malamikoj, ĝar ĝi tiuj havas nenian intereson falsi la veron, kaj ofte Dio metas ilin ĝe via flanko, kiel spegulon, por ke ili admonu vin pli sincere, ol kiel tion farus amiko. Kiu serioze volas perfektiĝi, tiu esploru do sian konsciencon, por elþiri el si la malbonajn inklinojn, same kiel li elradikigas la malutilajn herbojn en sia ĝardeno; li komparu la aktivon kun la pasivo de sia morala tago, same kiel komercisto bilancas siajn gajnojn kaj perdojn; kaj mi asertas al vi, ke la unua komparo estos pli profita ol la dua. Se li povas diri, ke lia tago estis bona, li povas do pace dormi kaj sentime atendi la vekiĝon de alia vivo.
+opinias sin nur ŝparema kaj antaŭvidema; fierulo pensas, ke estas ĝe li simpla digno. Tio estas ja vera; sed vi havas provilon, kiu ne povas trompi vin. Kiam vi hezitas taksi la valoron de unu el viaj agoj, demandu vin, kia vi ĝin opinius, se ĝin farus alia persono; se vi ĝin riproĝas ĝe alia persono, ĝi do ne povus estis pli digna ĝe vi, ĝar la juĝo de Dio ne havas du malsamajn mezurilojn. Penu ankaŭ ekscii, kion la aliaj homoj pensas pri viaj agoj, kaj ne malŝatu la opinion de viaj malamikoj, ĝar ĝi tiuj havas nenian intereson falsi la veron, kaj ofte Dio metas ilin ĝe via flanko, kiel spegulon, por ke ili admonu vin pli sincere, ol kiel tion farus amiko. Kiu serioze volas perfektiĝi, tiu esploru do sian konsciencon, por elŝiri el si la malbonajn inklinojn, same kiel li elradikigas la malutilajn herbojn en sia ĝardeno; li komparu la aktivon kun la pasivo de sia morala tago, same kiel komercisto bilancas siajn gajnojn kaj perdojn; kaj mi asertas al vi, ke la unua komparo estos pli profita ol la dua. Se li povas diri, ke lia tago estis bona, li povas do pace dormi kaj sentime atendi la vekiĝon de alia vivo.
 
 “Faru do al vi mem klarajn, precizajn demandojn,
 
-kaj ne timu ilin multobligi; oni povas ja malþpari kelkajn minutojn por atingi eternan feliĝon. Æu vi ne laboradas ĝiujn tagojn, por ekhavi rimedojn, kiuj certigus al vi ripozon en maljuneco? Æu tiu ripozo ne estas la objekto de ĝiuj viaj deziroj, la celo, kiu igas vin elporti ĝiajn laciĝojn kaj momentajn rezignojn? Nu! kiom valoras tiu kelktaga ripozo, ĝiam malkvietigita de l' korpaj malsanoj, kompare kun tiu, kiu atendas virtulon? Æu ĝi ne valoras ja kelkajn penojn? Mi scias, ke multaj diras, ke la nuneco estas pozitiva, kaj necerta la estonteco; nu, jen ĝuste la penso, kiun ni estas komisiitaj por detrui ĝe vi, ĝar ni volas igi vmpreni tiun estontecon en tia maniero, MORALA PERFEKTECO
+kaj ne timu ilin multobligi; oni povas ja malŝpari kelkajn minutojn por atingi eternan feliĝon. Æu vi ne laboradas ĝiujn tagojn, por ekhavi rimedojn, kiuj certigus al vi ripozon en maljuneco? Æu tiu ripozo ne estas la objekto de ĝiuj viaj deziroj, la celo, kiu igas vin elporti ĝiajn laciĝojn kaj momentajn rezignojn? Nu! kiom valoras tiu kelktaga ripozo, ĝiam malkvietigita de l' korpaj malsanoj, kompare kun tiu, kiu atendas virtulon? Æu ĝi ne valoras ja kelkajn penojn? Mi scias, ke multaj diras, ke la nuneco estas pozitiva, kaj necerta la estonteco; nu, jen ĝuste la penso, kiun ni estas komisiitaj por detrui ĝe vi, ĝar ni volas igi vmpreni tiun estontecon en tia maniero, MORALA PERFEKTECO
 
 
 ke ĝi restigu nenian dubon ĝe via animo; tial, ni vokis vian atenton al fenomenoj tiaj, ke viaj sentumoj estu impresitaj, kaj ankaŭ tial ni nun donas al vi instruojn, kiujn ĝiu el vi havas la taskon diskonigi. Por nenia alia celo, ol ĝi tiu, ni diktis La Libron de la Spiritoj.”
 
 *Sankta Aŭgusteno. *
 
-Multe da eraroj, kiujn ni faras, estas nerimarkataj de ni; se, efektive, laŭ la konsilo de Sankta Aŭgusteno, ni pli ofte demandus nian konsciencon, ni vidus, kiel ofte ni agas malbone sen ia konscio, pro tio, ĝar ni ne studas la esencon kaj la instigilon de niaj agoj. La demanda formo estas pli preciza ol ia maksimo, kiu, ofte, ne estas aplikebla al la okazo, ĝe kiu ni troviĝas. La demando postulas kategoriajn respondojn per jes aŭ ne, sen allaso de ia ajn alternativo; tiuj respondoj estas ankoraŭ personaj argumentoj, kaj laŭ ties sumo ni povas konjekte kalkuli, kiom da bono kaj da malbono kuþas en ni.
+Multe da eraroj, kiujn ni faras, estas nerimarkataj de ni; se, efektive, laŭ la konsilo de Sankta Aŭgusteno, ni pli ofte demandus nian konsciencon, ni vidus, kiel ofte ni agas malbone sen ia konscio, pro tio, ĝar ni ne studas la esencon kaj la instigilon de niaj agoj. La demanda formo estas pli preciza ol ia maksimo, kiu, ofte, ne estas aplikebla al la okazo, ĝe kiu ni troviĝas. La demando postulas kategoriajn respondojn per jes aŭ ne, sen allaso de ia ajn alternativo; tiuj respondoj estas ankoraŭ personaj argumentoj, kaj laŭ ties sumo ni povas konjekte kalkuli, kiom da bono kaj da malbono kuŝas en ni.
 
 *_________*
 
@@ -11234,7 +11230,7 @@ KVARA PARTO
 ## **Esperoj kaj Konsoloj**
 
 
-**SURTERAJ SUFEROJ KAJ ØUOJ**
+**SURTERAJ SUFEROJ KAJ ĜUOJ**
 
 *1. Relativaj feliĝo kaj malfeliĝo. – 2. Perdo de amataj* *personoj. – 3. Elreviĝoj. Nedankemo. Rompitaj*
 
@@ -11258,7 +11254,7 @@ malbonojn kaj esti tiel feliĝa kiel eble sur la Tero.”
 
 malfeliĝo. Praktikante la leĝon de Dio, li evitigas al si multe da malbonoj kaj ĝuas feliĝon tiel grandan, kiel ebligas lia maldelikata vivo.”
 
-SURTERAJ SUFEROJ KAJ ØUOJ
+SURTERAJ SUFEROJ KAJ ĜUOJ
 
 
 Homo, profunde konvinkita pri sia estonta destino, vidas en sia enkorpa vivo nur nedaŭran haltotempon; ĝi estas por li momenta halto en hotelaĝo. Li facile konsoliĝas pri kelkaj pasemaj ĝenoj de vojaĝo, kiu lndukos al pozicio des pli komforta, ju pli bone li pretiĝis por ĝi.
@@ -11267,11 +11263,11 @@ Ni estas punataj jam ekde ĝi tiu vivo pro la malobeo
 
 je la leĝoj de la enkorpa ekzistado, per la malbonoj, kiuj estas rezultato de tiu malobeo kaj de niaj propraj ekscesoj.
 
-Se ni iras returne al la origino de la tiel nomataj surteraj malfeliĝa¼oj, ni vidas, ke la plimulto el ili rezultas el unua dekliniĝo for de la rekta vojo. Æe ĝi tiu dekliniĝo, ni ekpaþas malbonan vojon kaj, falo post falo, ni enabismiĝas en malfeliĝon.
+Se ni iras returne al la origino de la tiel nomataj surteraj malfeliĝaĵoj, ni vidas, ke la plimulto el ili rezultas el unua dekliniĝo for de la rekta vojo. Æe ĝi tiu dekliniĝo, ni ekpaŝas malbonan vojon kaj, falo post falo, ni enabismiĝas en malfeliĝon.
 
 *922. La surtera feliĝo estas rilata al ĝies pozicio;* *kio sufiĝas por la feliĝo de unu, tio estas la malfeliĝo de* *alia. Æu tamen estas ia feliĝomezurilo, komuna al ĝiuj* *homoj? *
 
-“Por la materia vivo, tiu estas posedo de porviva¼oj; por la morala vivo, ĝi estas bona konscienco kaj fido je la estonteco.”
+“Por la materia vivo, tiu estas posedo de porvivaĵoj; por la morala vivo, ĝi estas bona konscienco kaj fido je la estonteco.”
 
 *923. Æu tio, kio estas superflua por unu, ne estas* *necesa al aliaj, kaj inverse, laŭ la pozicioj? *
 
@@ -11279,14 +11275,14 @@ Se ni iras returne al la origino de la tiel nomataj surteraj malfeliĝa¼oj, ni 
 
 ambicio kaj ĝiuj viaj ridindaj kapricoj, kiujn la estonteco traktos laŭmerite, kiam vi komprenos la veron. Sendube, homo, kiu havis kvindek mil sterlingajn funtojn da rento kaj kiu vidas ĝi tiun malpliigita nur ĝis dek, opinias sin tre malfeliĝa, ĝar li jam ne povas paradi kiel iam, tenadi tion, kion li nomas sia pozicio, havi servistojn kaj
 
-ĝevalojn, kontentigi ĝiajn pasiojn ktp. Li kredas, ke mankas al li vivnecesa¼oj; sed, tute sincere, ĝu vi
+ĝevalojn, kontentigi ĝiajn pasiojn ktp. Li kredas, ke mankas al li vivnecesaĵoj; sed, tute sincere, ĝu vi
 
 opinias tiun homon bedaŭrinda, dum ĝirkaŭ li tiom da
 
-personoj mortas de malsato kaj malvarmo, sen ia rifuĝejo, kie ili kuþigus sian kapon? Saĝulo, por esti feliĝa, rigardas malsupren, neniam supren, krom por altigi sian animon direkte al la senlimo.” (715)
+personoj mortas de malsato kaj malvarmo, sen ia rifuĝejo, kie ili kuŝigus sian kapon? Saĝulo, por esti feliĝa, rigardas malsupren, neniam supren, krom por altigi sian animon direkte al la senlimo.” (715)
 
 
-*924. Kelkaj malbona¼oj ne dependas de persona*
+*924. Kelkaj malbonaĵoj ne dependas de persona*
 
 *konduto kaj trafas eĝ la plej justan homon; ĝu oni ne* *havas ian rimedon por sin gardi kontraŭ ili? *
 
@@ -11296,21 +11292,21 @@ elteni *sen murmuro*, se li volas progresi; sed li ĝiam ricevas konsolon el sia
 
 *925. Kial Dio favoras per riĝeco iujn homojn, kiuj* *laŭšajne ĝin ne meritis? *
 
-“Øi estas favoro en la okuloj de personoj, vidantaj
+“Ĝi estas favoro en la okuloj de personoj, vidantaj
 
 nur la nunecon; sed, komprenu bone, riĝeco estas ofte provo pli danĝera ol mizero.” (814 kaj sekv.)
 
 *926. Æu la civilizacio, kreante novajn bezonojn, ne* *kaŭzas novajn afliktojn? *
 
-“La ĝimondaj malbona¼oj estas rilataj kun la *fiktivaj* bezonoj, kiujn vi kreas. Kiu scias limigi siajn dezirojn kaj sen envio vidas sian superulon, tiu evitigas al si multe da elreviĝoj en ĝi tiu vivo. La plej riĝa estas tiu, kiu havas malplej da bezonoj.
+“La ĝimondaj malbonaĵoj estas rilataj kun la *fiktivaj* bezonoj, kiujn vi kreas. Kiu scias limigi siajn dezirojn kaj sen envio vidas sian superulon, tiu evitigas al si multe da elreviĝoj en ĝi tiu vivo. La plej riĝa estas tiu, kiu havas malplej da bezonoj.
 
 “Vi envias la ĝuojn de homoj, kiuj šajnas al vi la
 
 ĝimondaj feliĝuloj; sed, ĝu vi scias, kio estas destinita al ili? Se ili ĝuas nur por si mem, ili estas do egoistoj, kaj ili vidos la duan flankon de l’ medalo. Prefere, bedaŭru ilin. Dio iafoje permesas, ke malbonulo prosperu, sed ties feliĝo ne estas enviinda, ĝar tiu ĝin pagos per amaraj larmoj. Se justulo estas malfeliĝa, tio estas provo, kiu estos al li kreditita, se li ĝin kuraĝe eltenas. Memoru jenajn vortojn de Jesuo: Feliĝaj estas la plorantoj, ĝar ili konsoliĝos.” (30)
 
-*927. Certe superflua¼o ne estas nepre bezona al*
+*927. Certe superfluaĵo ne estas nepre bezona al*
 
-*feliĝo, sed tion saman oni ne povas diri pri la vivnecesa¼oj; * *nu, ĝu la malfeliĝo de tiuj, al kiuj mankas la necesaj* *vivrimedoj, ne estas reala? *
+*feliĝo, sed tion saman oni ne povas diri pri la vivnecesaĵoj; * *nu, ĝu la malfeliĝo de tiuj, al kiuj mankas la necesaj* *vivrimedoj, ne estas reala? *
 
 
 ( 3 0 ) Mateo, ĝap. 5, par. 4. – *La Trad. *
@@ -11318,11 +11314,11 @@ nur la nunecon; sed, komprenu bone, riĝeco estas ofte provo pli danĝera ol miz
 
 “Homo estas vere malfeliĝa nur tiam, kiam mankas
 
-al li la necesa¼oj por vivo kaj sano. Tiu manko estas eble lia kulpo, kaj tiam li devas plendi nur kontraŭ si mem; se ĝi estas aliula kulpo, la respondeco falas do sur ĝian kaŭzinton.”
+al li la necesaĵoj por vivo kaj sano. Tiu manko estas eble lia kulpo, kaj tiam li devas plendi nur kontraŭ si mem; se ĝi estas aliula kulpo, la respondeco falas do sur ĝian kaŭzinton.”
 
 *928. Laŭ la aparta karaktero de ĝiu el la naturaj* *kapabloj, Dio evidente indikas ĝies profesian alvokiĝon. *
 
-*Æu multaj malbona¼oj ne venas de tio, ke oni ne aŭdas* *tiun alvokiĝon? *
+*Æu multaj malbonaĵoj ne venas de tio, ke oni ne aŭdas* *tiun alvokiĝon? *
 
 “Estas vere; kaj ofte ĝuste la gepatroj, pro fiero
 
@@ -11330,11 +11326,11 @@ aŭ avareco, devigas siajn filojn forlasi la vojon difinitan de la Naturo, kaj, 
 
 *— Æu vi do opinius dece, ke filo de homo, alte*
 
-*staranta en la socio, farus, ekzemple, lignoþuojn, se tiu* *junulo havus kapablon por la dirita metio? *
+*staranta en la socio, farus, ekzemple, lignoŝuojn, se tiu* *junulo havus kapablon por la dirita metio? *
 
 “Oni ne falu en absurdon, nek ion troigu: la
 
-civilizacio havas siajn bezonojn. Kial filo de alte staranta homo, kiel vi diras, farus lignoþuojn, se li povas okupi sin pri io alia? Tiu junulo certe taŭgas por io, laŭ siaj kapabloj, se nur ili ne estas misuzataj. Ekzemple, anstataŭ malbona advokato, li povus eble esti bona mekanikisto aŭ alia profesiulo.”
+civilizacio havas siajn bezonojn. Kial filo de alte staranta homo, kiel vi diras, farus lignoŝuojn, se li povas okupi sin pri io alia? Tiu junulo certe taŭgas por io, laŭ siaj kapabloj, se nur ili ne estas misuzataj. Ekzemple, anstataŭ malbona advokato, li povus eble esti bona mekanikisto aŭ alia profesiulo.”
 
 La delokigo de la homoj ekster ilian intelektan sferon estas, certe, unu el plej oftaj kaŭzoj de elreviĝoj. La nekapableco por la elektita kariero estas neelĝerpebla fonto de flaskoj; al tiu nekapableco aliĝas la memamo, kiu malhelpas al la falinta homo serĝi rimedon en pli humila profesio; kaj jen, ĝi prezentas al li memmortigon kiel ekstreman vojon por sinsavo de situacio, kiun li opinias humiliĝo. *Se morala* *edukado estus lin levinta super la ridindajn interkonsentojn* *de fiero, li neniam estus surprizita kun malplenaj manoj*.
 
@@ -11355,13 +11351,13 @@ devas perei de malsato.”
 
 Æe saĝa kaj antaŭvidema socia organizado, ne povas
 
-manki porviva¼oj al la homo, krom pro lia propra kulpo; sed liaj kulpoj rezultas mem de la medio, kie li troviĝas.
+manki porvivaĵoj al la homo, krom pro lia propra kulpo; sed liaj kulpoj rezultas mem de la medio, kie li troviĝas.
 
 Kiam li praktikos la leĝon de Dio, la homo havos socian ordon fonditan sur justeco kaj solidareco, kaj ankaŭ li mem estos pli bona. (793)
 
 *931. Kial, en la socio, la suferantaj klasoj estas pli* *multenombraj ol la feliĝaj klasoj? *
 
-“Neniu el la sociaj klasoj estas tute feliĝa, kaj tio, kion vi kredas feliĝo, ofte kaþas korþirajn ĝagrenojn: suferado estas ĝie. Tamen, por respondi vian penson, mi diras, ke la klasoj, kiujn vi nomas suferantaj, estas pli multenombraj pro tio, ĝar la Tero estas loko por
+“Neniu el la sociaj klasoj estas tute feliĝa, kaj tio, kion vi kredas feliĝo, ofte kaŝas korŝirajn ĝagrenojn: suferado estas ĝie. Tamen, por respondi vian penson, mi diras, ke la klasoj, kiujn vi nomas suferantaj, estas pli multenombraj pro tio, ĝar la Tero estas loko por
 
 kulpelpago. Kiam la homo estos farinta el ĝi la restadejon de bono kaj de la bonaj Spiritoj, li jam ne estos malfeliĝa en tiu loĝejo, kaj ĝi estos por li la surtera paradizo.”
 
@@ -11378,21 +11374,21 @@ kiam ĝi tiuj volos, ili konsistigos la plej fortan parton.”
 
 *materiaj suferoj, ĝu li kauzas ankaŭ siajn moralajn* *dolorojn? *
 
-“Multe pli, ĝar la materiaj suferoj iafoje ne dependas de la volo; sed la ofendita fiero, la fiaskinta ambicio, la angoro de avareco, envio, ¼aluzo, unuvorte ĝiaj pasioj, estas turmentegoj por la animo.
+“Multe pli, ĝar la materiaj suferoj iafoje ne dependas de la volo; sed la ofendita fiero, la fiaskinta ambicio, la angoro de avareco, envio, ĵaluzo, unuvorte ĝiaj pasioj, estas turmentegoj por la animo.
 
-“Envio kaj ¼aluzo! Feliĝaj estas la homoj, kiuj ne konas tiujn mordantajn vermojn! Kun envio kaj ¼aluzo
+“Envio kaj ĵaluzo! Feliĝaj estas la homoj, kiuj ne konas tiujn mordantajn vermojn! Kun envio kaj ĵaluzo
 
 ne povas ekzisti trankvileco, nenia ripozo estas ebla al la homo: la objektoj de lia avideco, de lia malamo, de lia spitiĝo ekstaras antaŭ li kvazaŭ fantomoj, kiuj allasas al li neniam ripozon kaj lin persekutas eĝ dum lia dormo.
 
-Enviulo kaj ¼aluzulo troviĝas en stato de konstanta febro.
+Enviulo kaj ĵaluzulo troviĝas en stato de konstanta febro.
 
 Æu tiu estas dezirinda situacio, kaj ĝu vi ne komprenas, ke la homo, kun siaj pasioj, kreas al si memvolajn
 
 turmentojn, kaj ke la Tero fariĝas por li vera infero?”
 
-Pluraj esprimoj pentras energie la efikojn de iuj pasioj; oni diras: þvelinta de fiero, morti de envio, forvelki de ¼a-luzoj aŭ de spitiĝo, perdi pro ĝi tiuj la apetiton ktp.; ĝi tiuj figuroj formas tre veran bildon. Iafoje envio havas ja nenian difinitan objekton. Ekzistas personoj nature enviemaj pri ĝio, kio altiĝas, pri ĝio, kio elstaras el la vulgara vico, kvankam ili havas pri tio nenian rektan intereson, sed nur pro tio, ke ili ne povas ĝin atingi; ĝio, kio staras super ilia horizonto, ilin kvazaŭ blindigas, kaj, se ili estus plimulto en la socio, ili volus ĝion malaltigi ĝis ilia nivelo. Øi estas envio ligita kun senvaloreco.
+Pluraj esprimoj pentras energie la efikojn de iuj pasioj; oni diras: ŝvelinta de fiero, morti de envio, forvelki de ĵa-luzoj aŭ de spitiĝo, perdi pro ĝi tiuj la apetiton ktp.; ĝi tiuj figuroj formas tre veran bildon. Iafoje envio havas ja nenian difinitan objekton. Ekzistas personoj nature enviemaj pri ĝio, kio altiĝas, pri ĝio, kio elstaras el la vulgara vico, kvankam ili havas pri tio nenian rektan intereson, sed nur pro tio, ke ili ne povas ĝin atingi; ĝio, kio staras super ilia horizonto, ilin kvazaŭ blindigas, kaj, se ili estus plimulto en la socio, ili volus ĝion malaltigi ĝis ilia nivelo. Ĝi estas envio ligita kun senvaloreco.
 
-La homo estas ofte malfeliĝa nur pro la graveco, kiun li alligas al la ĝimondaj aferoj; kaŭzas lian malfeliĝon nenio alia, ol fiaskintaj vantemo, ambicio kaj avideco. Sed, se li lokas sin super la malvastan rondon de la materia vivo, se li direktas siajn pensojn al la senlimo, kiu estas lia destino, la sortovicoj de la homaro þajnas al li tiel bagatelaj kaj infanecaj, kiel la ĝagrenoj de knabeto, ploranta pro la perdo de ludilo, kiun li faris sia superega feliĝo.
+La homo estas ofte malfeliĝa nur pro la graveco, kiun li alligas al la ĝimondaj aferoj; kaŭzas lian malfeliĝon nenio alia, ol fiaskintaj vantemo, ambicio kaj avideco. Sed, se li lokas sin super la malvastan rondon de la materia vivo, se li direktas siajn pensojn al la senlimo, kiu estas lia destino, la sortovicoj de la homaro ŝajnas al li tiel bagatelaj kaj infanecaj, kiel la ĝagrenoj de knabeto, ploranta pro la perdo de ludilo, kiun li faris sia superega feliĝo.
 
 Kiu vidas feliĝon nur en la kontentigo de sia fiero kaj de siaj bestaj apetitoj, tiu estas malfeliĝa, kiam li ne povas
 
@@ -11425,26 +11421,26 @@ La eblo komunikiĝi kun la Spiritoj estas dolĝega konsolo, ĝar ĝi havigas al 
 
 Ili helpas nin per siaj konsiloj, atestas al ni sian amon kaj la ĝojon, kiun ili sentas pro nia memoro pri ili. Estas por ni plezuro scii, ke ili estas feliĝaj, ekkoni *de ili mem * la detalojn de ilia nova ekzistado, kaj ekhavi la certecon, ke ni iutage estos kun ili. (31)
 
-*936. Kiel la senkonsolaj doloroj de l’ postvivantoj* *tuþas la Spiritojn, kiujn oni priploras? *
+*936. Kiel la senkonsolaj doloroj de l’ postvivantoj* *tuŝas la Spiritojn, kiujn oni priploras? *
 
-“La Spiriton tuþas la memoro kaj resopiro de tiuj,
+“La Spiriton tuŝas la memoro kaj resopiro de tiuj,
 
 kiujn li amis, sed senĝesa, malprudenta doloro lin penige impresas, ĝar li vidas en tiu troa doloro nefidon je l’
 
 estonteco kaj je Dio, kaj do baron kontraŭ la progreso kaj eble kontraŭ la kuniĝo.”
 
-Æar la Spirito estas pli feliĝa en la spaco ol sur la Tero, bedaŭri, ke li forlasis ĝi tiun vivon, estas kiel bedaŭri lian fe-liĝon. Du amikoj estas enþlositaj en sama karcero; ambaŭ estas iam reĝuontaj liberecon, sed unu ĝin ricevas la unua.
+Æar la Spirito estas pli feliĝa en la spaco ol sur la Tero, bedaŭri, ke li forlasis ĝi tiun vivon, estas kiel bedaŭri lian fe-liĝon. Du amikoj estas enŝlositaj en sama karcero; ambaŭ estas iam reĝuontaj liberecon, sed unu ĝin ricevas la unua.
 
 Æu estus laŭkaritate, se tiu, kiu ankoraŭ restas, ĝagreniĝus pro tio, ke lia amiko estas liberigita pli frue ol li? Æu en li ne estus pli bone egoismo ol amikeco, ke li volas, ke la amiko dividu plue kun li malliberecon kaj suferojn? Io sama okazas al du homoj, sin reciproke amantaj sur la Tero; kiu la unua foriras, tiu estas jam liberigita; ni devas lin gratuli kaj pacience atendadi, ĝis ankaŭ nia horo sonos.
 
 Ni faros pri ĝi tiu temo alian komparon. Vi havas amik-on, kiu, ĝe via flanko, troviĝas en tre peniga situacio; lia sano kaj interesoj postulas, ke li foriru en alian landon, kie estos al li pli bone, laŭ ĝiuj vidpunktoj. Li ĝesos dum kelka tempo esti ĝe vi, sed li estos en konstanta korespondado kun vi; la disiĝo estos nur materia. Æu vi bedaŭros lian foriron, se ĝi celas lian propran utilon?
 
-La Spiritisma doktrino, pro la evidentaj pruvoj, kiujn ĝi donas pri la estonta vivo, pri la ĝeesto, ĝe ni, de tiuj, ( 3 1 ) Voki difinitajn Spiritojn ne plu estas uzate, kiel en la tempo de Kardec. Nun oni preferas atendi spontaneajn komunika¼ojn de la Spiritoj, kiuj venas ĝu memvole, ĝu kondukataj de siaj gvidantoj. – *La Trad. *
+La Spiritisma doktrino, pro la evidentaj pruvoj, kiujn ĝi donas pri la estonta vivo, pri la ĝeesto, ĝe ni, de tiuj, ( 3 1 ) Voki difinitajn Spiritojn ne plu estas uzate, kiel en la tempo de Kardec. Nun oni preferas atendi spontaneajn komunikaĵojn de la Spiritoj, kiuj venas ĝu memvole, ĝu kondukataj de siaj gvidantoj. – *La Trad. *
 
 
 kiujn ni amas, pri la daŭrado de ilia amo kaj prizorgado; pro la rilatoj, kiujn per ĝi ni povas tenadi kun ili, havigas al ni superegan konsolon ĝe unu el plej pravigeblaj kaŭzoj de doloro. Laŭ Spiritismo, ĝesas solerestado kaj forlasiteco; la plej izolita homo ĝiam havas amikojn ĝirkaŭ si, kun kiuj li povas interparoli.
 
-Ni senpacience eltenas la afliktojn de la vivo; ili þajnas al ni tiel netolereblaj, ke ni ne komprenas, kiel ni povas ilin elporti; kaj tamen, se ni ilin kuraĝe eltenis, se ni sciis altrudi silenton al niaj plendoj, ni ja nin rigardos feliĝaj, kiam ni estos liberaj de l’ tera karcero, same kiel malsanulo, suferanta, opinios sin feliĝa, kiam denove sana, pro tio, ke li rezignacie submetiĝis al dolora kuracado.
+Ni senpacience eltenas la afliktojn de la vivo; ili ŝajnas al ni tiel netolereblaj, ke ni ne komprenas, kiel ni povas ilin elporti; kaj tamen, se ni ilin kuraĝe eltenis, se ni sciis altrudi silenton al niaj plendoj, ni ja nin rigardos feliĝaj, kiam ni estos liberaj de l’ tera karcero, same kiel malsanulo, suferanta, opinios sin feliĝa, kiam denove sana, pro tio, ke li rezignacie submetiĝis al dolora kuracado.
 
 **Elreviĝoj. Nedankemo. Rompitaj korligiĝoj**
 
@@ -11458,7 +11454,7 @@ kaj la malfidelajn amikojn: ili estos pli malfeliĝaj ol vi.
 
 Nedankemo estas ido de egoismo, kaj egoismo poste trovos korojn sensentajn, kia estis la lia. Ekpensu pri tiuj, kiuj faris pli da bono ol vi, kiuj meritis pli ol vi, kaj kiuj tamen ricevis maldankon kiel pagon. Memoru, ke Jesuo mem
 
-estis primokata kaj malþatata dum sia vivo, traktata
+estis primokata kaj malŝatata dum sia vivo, traktata
 
 kiel frenezulo kaj trompisto, kaj ne miru, ke tio sama okazos al vi. Estu la bono, kiun vi faras, via rekompenco en ĝi tiu mondo, kaj ne atentu, kion diras la homoj, kiuj ricevis vian komplezon. Nedankemo estas provo por via persisto en bonfaro; tio estos kreditita al vi, kaj tiuj, kiuj vin ne dankos, estos punitaj des pli severe, ju pli granda estos ilia sendankeco.”
 
@@ -11466,7 +11462,7 @@ kiel frenezulo kaj trompisto, kaj ne miru, ke tio sama okazos al vi. Estu la bon
 
 *estas donataj por hardi la koron kaj ĝin fermi al sentemo? *
 
-“Tio estus eraro; ĝar korsentema homo, kiel vi diras, estas ĝiam feliĝa pro la bono, kiun li faras. Li scias, ke, se tiuj, al kiuj li komplezis, ne memoros tiun servon en SURTERAJ SUFEROJ KAJ ØUOJ
+“Tio estus eraro; ĝar korsentema homo, kiel vi diras, estas ĝiam feliĝa pro la bono, kiun li faras. Li scias, ke, se tiuj, al kiuj li komplezis, ne memoros tiun servon en SURTERAJ SUFEROJ KAJ ĜUOJ
 
 
 ĝi tiu vivo, ili ĝin nepre memoros en alia ekzistado; kaj ke sendankulo hontos pri sia kulpo kaj pro ĝi sentos
@@ -11489,10 +11485,10 @@ amata. Unu el plej grandaj plezuroj, kiuj povas esti konsentataj al li sur la Te
 
 “Vi ne komprenas do, ke tio estas puno, sed ĝi estas
 
-pasema. Cetere, kiom da personoj kredas, ĝar trompitaj de þajnoj, ke ili freneze amegas! kaj, kiam ili devas vivi kun la amataj homoj, ili baldaŭ konstatas, ke ilia sento estis nenio alia ol materia, blinda entuziasmo! Ne sufiĝas, ke vi estas enamiĝinta en iun personon, kiu plaĝas al vi, kaj pri kiu vi kredas, ke en li ekzistas bonaj kvalitoj; nur reale vivante kun li, vi povas lin taksi. Ankaŭ ekzistas
+pasema. Cetere, kiom da personoj kredas, ĝar trompitaj de ŝajnoj, ke ili freneze amegas! kaj, kiam ili devas vivi kun la amataj homoj, ili baldaŭ konstatas, ke ilia sento estis nenio alia ol materia, blinda entuziasmo! Ne sufiĝas, ke vi estas enamiĝinta en iun personon, kiu plaĝas al vi, kaj pri kiu vi kredas, ke en li ekzistas bonaj kvalitoj; nur reale vivante kun li, vi povas lin taksi. Ankaŭ ekzistas
 
 
-kiom da tiaj kuniĝoj, pri kiuj komence þajnas, ke ili neniam estos simpatiaj; tamen, kiam ili sin reciproke pli bone konas kaj studas, tiuj personoj fine amas unu la duan kun dolĝa, daŭra amo, ĝar ĝi kuþas sur estimo!
+kiom da tiaj kuniĝoj, pri kiuj komence ŝajnas, ke ili neniam estos simpatiaj; tamen, kiam ili sin reciproke pli bone konas kaj studas, tiuj personoj fine amas unu la duan kun dolĝa, daŭra amo, ĝar ĝi kuŝas sur estimo!
 
 Oni ne forgesu, ke ne la korpo, sed la Spirito amas, kaj ke, kiam la materia iluzio disbloviĝas, tiam la Spirito vidas la realon.
 
@@ -11527,18 +11523,18 @@ Oni penas konvinki ilin, en ilia infaneco, ke ekzistas ia infero kaj ia paradizo
 
 kun *la fido*, li estas certa pri la estonteco; *la espero* promesas al li pli bonan vivon, kaj *la karitato*, kies leĝon li praktikis, havigas al li la certecon, ke, en la mondo, kien li estas enironta, li trovos neniun estulon, kies rigardon li timus.” (730)
 
-La voluptama homo, pli alligita al la korpa vivo ol al la vivo spirita, havas, sur la Tero, materiajn suferojn kaj ĝuojn; lia feliĝo konsistas en la forpasema kontentigo de ĝiuj siaj deziroj. Lia animo, konstante absorbita kaj skuata de la alterna¼oj de la vivo, troviĝas en ĝiamaj angoro kaj turmentado. La morto lin teruregas, ĝar li pridubas sian estontecon kaj postlasas sur la Tero ĝiujn siajn korinklinojn kaj esperojn.
+La voluptama homo, pli alligita al la korpa vivo ol al la vivo spirita, havas, sur la Tero, materiajn suferojn kaj ĝuojn; lia feliĝo konsistas en la forpasema kontentigo de ĝiuj siaj deziroj. Lia animo, konstante absorbita kaj skuata de la alternaĵoj de la vivo, troviĝas en ĝiamaj angoro kaj turmentado. La morto lin teruregas, ĝar li pridubas sian estontecon kaj postlasas sur la Tero ĝiujn siajn korinklinojn kaj esperojn.
 
 La morala homo, tiu, kiu altiĝis super la fiktivajn bezonojn kreitajn de la pasioj, ĝuas, jam en ĝi tiu mondo, plezurojn nekonatajn de la materieca homo. La modereco de liaj deziroj havigas al lia Spirito trankvilecon kaj serenecon.
 
-Feliĝa pro la bono, kiun li faras, li ne spertas disreviĝojn; kaj la ĝagrenoj apenaŭ tuþas lian animon, en kiu ili
+Feliĝa pro la bono, kiun li faras, li ne spertas disreviĝojn; kaj la ĝagrenoj apenaŭ tuŝas lian animon, en kiu ili
 
 postlasas nenian doloran signon.
 
-*942. Æu iuj homoj ne trovus iom vulgaraj la konsilojn por feliĝo sur la Tero; kaj, ĝu ili ne vidus en tiuj* *paroloj tion, kion ili nomas banalaj ĝenerala¼oj, gurditaj*
+*942. Æu iuj homoj ne trovus iom vulgaraj la konsilojn por feliĝo sur la Tero; kaj, ĝu ili ne vidus en tiuj* *paroloj tion, kion ili nomas banalaj ĝeneralaĵoj, gurditaj*
 
 
-*vera¼oj? Æu ili ne dirus, ke la sekreto por feliĝo konsistas* *resume en tio, ke oni sciu elteni sian malfeliĝon? *
+*veraĵoj? Æu ili ne dirus, ke la sekreto por feliĝo konsistas* *resume en tio, ke oni sciu elteni sian malfeliĝon? *
 
 “Multaj tion diras; sed okazas al ili tiel same, kiel al iuj malsanuloj, al kiuj kuracisto ordonas dieton: ili volus resaniĝi sen kuraciloj kaj kun pluaj misdigestoj.”
 
@@ -11552,7 +11548,7 @@ trosatiĝo.
 
 “Por homo, aplikanta siajn kapablojn al utila celo
 
-kaj *laŭ siaj naturaj inklinoj*, laboro estas neniel senĝarma, kaj la vivo pli rapide fluadas; li eltenas des pli pacience kaj rezignacie la sortoþanĝojn, ĝar li agas kun okuloj turnitaj al la pli firma kaj daŭra feliĝo, lin atendanta.”
+kaj *laŭ siaj naturaj inklinoj*, laboro estas neniel senĝarma, kaj la vivo pli rapide fluadas; li eltenas des pli pacience kaj rezignacie la sortoŝanĝojn, ĝar li agas kun okuloj turnitaj al la pli firma kaj daŭra feliĝo, lin atendanta.”
 
 *944. Æu la homo rajtas disponi je sia propra vivo? *
 
@@ -11568,7 +11564,7 @@ estas malobeo je ĝi tiu leĝo.”
 
 *havas kiel kaŭzon la naŭzon al la vivo? *
 
-“Malsaĝaj! Kial ili ne laboras? La ekzistado ne estus al ili peza þarĝo.”
+“Malsaĝaj! Kial ili ne laboras? La ekzistado ne estus al ili peza ŝarĝo.”
 
 *946. Kion pensi pri memmortiginto, celanta sin*
 
@@ -11576,9 +11572,9 @@ estas malobeo je ĝi tiu leĝo.”
 
 “Kompatindaj Spiritoj, ne havantaj kuraĝon por
 
-elteni la mizera¼ojn de l’ ekzistado! Dio helpas tiujn, kiuj suferas, kaj ne tiujn, kiuj havas nek energion, nek kuraĝon. La afliktoj de la vivo estas provoj aŭ kulpelpag-oj; feliĝaj tiuj, ilin senplende elportantaj, ĝar ili estos rekompencitaj! Kontraŭe, ve al tiuj, esperantaj sinsavon el tio, kion, en sia malpieco, ili nomas hazardo aŭ þanco!
+elteni la mizeraĵojn de l’ ekzistado! Dio helpas tiujn, kiuj suferas, kaj ne tiujn, kiuj havas nek energion, nek kuraĝon. La afliktoj de la vivo estas provoj aŭ kulpelpag-oj; feliĝaj tiuj, ilin senplende elportantaj, ĝar ili estos rekompencitaj! Kontraŭe, ve al tiuj, esperantaj sinsavon el tio, kion, en sia malpieco, ili nomas hazardo aŭ ŝanco!
 
-Hazardo aŭ þanco – mi uzas ilian esprimon – povas ja
+Hazardo aŭ ŝanco – mi uzas ilian esprimon – povas ja
 
 
 ilin kelkatempe favori, sed nur por montri al ili, poste kaj pli kruele, la senvalorecon de tiuj vortoj.”
@@ -11595,7 +11591,7 @@ murdo.”
 
 “Li estas memmortiganto, sed la homoj, kiuj tion
 
-kaŭzis kaj kiuj povus tion antaŭhaltigi, estas pli kulpaj ol li, kaj indulgo lin atendas. Tamen ne kredu, ke li estos senkulpigita, se li ne havis karakterfirmecon kaj persistemon, kaj se li ne uzis sian tutan intelekton por sin eltiri el sia malfacila situacio. Precipe, ve al li, se lia malespero naskiĝas el fiero; mi volas diri, se li estas unu el tiuj homoj, kies fiero paralizas la intelekton, el tiuj, kiuj hontus šuldi sian ekzistadon al la laboro de siaj propraj manoj kaj kiuj prefere mortas de malsato, ol rezignas tion, kion ili nomas sia socia pozicio! Æu ne estas centoble pli noble kaj digne alfronti la malprosperon, spiti la kritikon de vanta, egoista mondo, kiu montras bonvolon nur al tiuj, nenion bezonantaj, kaj kiu turnas al vi la dorson, se vi bezonas ĝian komplezon? Oferi la vivon pro konsidero al tia mondo estas stulta¼o, ĝar ĝi neniel atentas tiun oferon.”
+kaŭzis kaj kiuj povus tion antaŭhaltigi, estas pli kulpaj ol li, kaj indulgo lin atendas. Tamen ne kredu, ke li estos senkulpigita, se li ne havis karakterfirmecon kaj persistemon, kaj se li ne uzis sian tutan intelekton por sin eltiri el sia malfacila situacio. Precipe, ve al li, se lia malespero naskiĝas el fiero; mi volas diri, se li estas unu el tiuj homoj, kies fiero paralizas la intelekton, el tiuj, kiuj hontus šuldi sian ekzistadon al la laboro de siaj propraj manoj kaj kiuj prefere mortas de malsato, ol rezignas tion, kion ili nomas sia socia pozicio! Æu ne estas centoble pli noble kaj digne alfronti la malprosperon, spiti la kritikon de vanta, egoista mondo, kiu montras bonvolon nur al tiuj, nenion bezonantaj, kaj kiu turnas al vi la dorson, se vi bezonas ĝian komplezon? Oferi la vivon pro konsidero al tia mondo estas stultaĵo, ĝar ĝi neniel atentas tiun oferon.”
 
 *948. Æu memmortigo, celanta evitigi honton pro*
 
@@ -11614,13 +11610,13 @@ Dio juĝas, kaj, laŭ la kaŭzo, Li iafoje povas mildigi Sian severecon.”
 
 “Kiu tiel kondutas, tiu ne kondutas bone, sed li tion kredas, kaj Dio ĝin bone konsideros, ĝar ĝi estas pago, kiun la homo altrudas al si mem. Tiu intenco malpligrav-igas lian eraron; sed la homo ja eraris. Cetere, forigu de via socio maljustajn kutimojn kaj interkonsentojn, kaj ne okazos plu tiaj memmortigoj.”
 
-Homo, tranĝanta mem sian vivon, por evitigi al si honton pro malnobla ago, pruvas, ke li pli þatas la estimon de siaj similuloj ol tiun de Dio, ĝar li eniros en la spiritan vivon þarĝita de maljusta¼oj, kaj li flanken metis la rimedojn por ĝi tiujn kompensi dum sia vivo. Dio estas ofte malpli severa ol la homoj; Li pardonas la sinceran pentanton kaj enskribas en nian krediton la kompenson, kiun ni faras; memmortiginto nenion kompensas.
+Homo, tranĝanta mem sian vivon, por evitigi al si honton pro malnobla ago, pruvas, ke li pli ŝatas la estimon de siaj similuloj ol tiun de Dio, ĝar li eniros en la spiritan vivon ŝarĝita de maljustaĵoj, kaj li flanken metis la rimedojn por ĝi tiujn kompensi dum sia vivo. Dio estas ofte malpli severa ol la homoj; Li pardonas la sinceran pentanton kaj enskribas en nian krediton la kompenson, kiun ni faras; memmortiginto nenion kompensas.
 
 *950. Kion pensi pri homo, sin mortiginta kun la*
 
 *espero pli rapide veni en pli bonan vivon? *
 
-“Freneza¼o! li faru bonon, kaj li estos pli certa tien alveni; ĝar, per memmortigo, li malfruigas sian eniron en pli bonan mondon, kaj li mem petos veni *kompletigi* *ĝi tiun vivon*, kiun li tranĝis pro falsa ideo. Eraro, kia ajn ĝi estas, neniam malfermas la sanktejon de la
+“Frenezaĵo! li faru bonon, kaj li estos pli certa tien alveni; ĝar, per memmortigo, li malfruigas sian eniron en pli bonan mondon, kaj li mem petos veni *kompletigi* *ĝi tiun vivon*, kiun li tranĝis pro falsa ideo. Eraro, kia ajn ĝi estas, neniam malfermas la sanktejon de la
 
 elektitoj.”
 
@@ -11632,12 +11628,12 @@ elektitoj.”
 
 la ofero de l’ vivo ne estas memmortigo; sed Dio
 
-malaprobas ĝian senutilan oferon kaj ĝin ne povas plezure vidi, se fiero ĝin makulas. Ofero estas merita nur pro sinforgeso, kaj tiu, kiu ĝin faras, havas iafoje ian kaþitan penson, kiu malpliigas la valoron de la ofero en la okuloj de Dio.”
+malaprobas ĝian senutilan oferon kaj ĝin ne povas plezure vidi, se fiero ĝin makulas. Ofero estas merita nur pro sinforgeso, kaj tiu, kiu ĝin faras, havas iafoje ian kaŝitan penson, kiu malpliigas la valoron de la ofero en la okuloj de Dio.”
 
-Æia ofero, kiun homo faras malprofite por sia propra fe-liĝo, estas ago treege merita en la okuloj de Dio, ĝar ĝi estas apliko de la leĝo de karitato. Nu, ĝar la vivo estas SURTERAJ SUFEROJ KAJ ØUOJ
+Æia ofero, kiun homo faras malprofite por sia propra fe-liĝo, estas ago treege merita en la okuloj de Dio, ĝar ĝi estas apliko de la leĝo de karitato. Nu, ĝar la vivo estas SURTERAJ SUFEROJ KAJ ĜUOJ
 
 
-la surtera hava¼o, kiun la homo plej þatas, tiu, kiu rezignas ĝin por la bono de siaj similuloj, faras nenian atencon: li faras oferon. Sed, antaŭ ol tion fari, la homo devas pripensi, ĝu lia vivo ne povus esti pli utila ol lia morto.
+la surtera havaĵo, kiun la homo plej ŝatas, tiu, kiu rezignas ĝin por la bono de siaj similuloj, faras nenian atencon: li faras oferon. Sed, antaŭ ol tion fari, la homo devas pripensi, ĝu lia vivo ne povus esti pli utila ol lia morto.
 
 *952. Æu homo, pereanta kiel viktimo de la eksceso* *de pasioj, kiuj, laŭ lia propra konscio, plifruigos lian* *morton, sed kiujn li jam ne kapablas kontraŭstari, ĝar* *la kutimo aliigis ilin en efektivajn fiziologiajn bezonojn,* *faras memmortigon? *
 
@@ -11659,7 +11655,7 @@ kaj manko de kuraĝo, estas ĝe li ankaŭ forgeso pri Dio.”
 
 “Oni estas ĝiam kulpa, kiam oni ne atendas la limon
 
-difinitan de Dio. Cetere, kiu povas esti certa, malgraŭ þajnoj, ke alvenis lia horo foriri kaj ke, ĝe la lasta momento, ne venos ia neatendita helpo?”
+difinitan de Dio. Cetere, kiu povas esti certa, malgraŭ ŝajnoj, ke alvenis lia horo foriri kaj ke, ĝe la lasta momento, ne venos ia neatendita helpo?”
 
 *— Oni konceptas, ke, en ordinaraj cirkonstancoj, *
 
@@ -11676,7 +11672,7 @@ al la volo de l’ Kreinto.”
 ĝiam, al la cirkonstancoj.”
 
 
-*954. Æu malprudenta¼o, senbezone kompromitanta*
+*954. Æu malprudentaĵo, senbezone kompromitanta*
 
 *la vivon, estas riproĝinda? *
 
@@ -11694,7 +11690,7 @@ pozitiva konscio fari malbonon.”
 
 malproksimiĝas de li por multe pli da tempo, ĝar Dio
 
-ne povas rekompenci malkuraĝa¼on, nek la insulton, kiun oni faras al Li, pridubante Lian zorgon. Ili pagos tiun momenton da frenezeco per ĝagrenoj pli grandaj ol tiuj, kiujn ili esperas malplidaŭrigi, kaj ili ne havos, kompense de tiuj ĝagrenoj, la plezuron, kiun ili esperis.” (934 kaj sekv.)
+ne povas rekompenci malkuraĝaĵon, nek la insulton, kiun oni faras al Li, pridubante Lian zorgon. Ili pagos tiun momenton da frenezeco per ĝagrenoj pli grandaj ol tiuj, kiujn ili esperas malplidaŭrigi, kaj ili ne havos, kompense de tiuj ĝagrenoj, la plezuron, kiun ili esperis.” (934 kaj sekv.)
 
 *957. Kiuj estas, entute, la sekvoj de memmortigo*
 
@@ -11713,21 +11709,21 @@ L. Zamenhof – Red. J. Dietterle, Leipzig, 1929 – pĝ 556.
 
 dependas de la cirkonstancoj; iuj elpagas sian kulpon tuj, aliaj en nova ekzistado, kiu estos pli malbona ol tiu, kies kuron ili interrompis.”
 
-La observado montras, efektive, ke la sekvoj de memmortigo ne ĝiam estas samaj; sed kelkaj estas komunaj al ĝiuj okazoj de perforta morto, kaj rezultato de abrupta tranĝo de vivo. Unue, la ligilo, kuniganta la Spiriton kun la korpo, estas pli daŭra kaj persista, ĝar tiu ligilo preskaŭ ĝiam havas sian plenan fortikecon ĝe la momento, kiam ĝi estas þirita; ĝe natura morto, ĝi iom post iom malfortiĝas, kaj ofte malfariĝas eĝ pli frue ol la plena estingiĝo de la vivo.
+La observado montras, efektive, ke la sekvoj de memmortigo ne ĝiam estas samaj; sed kelkaj estas komunaj al ĝiuj okazoj de perforta morto, kaj rezultato de abrupta tranĝo de vivo. Unue, la ligilo, kuniganta la Spiriton kun la korpo, estas pli daŭra kaj persista, ĝar tiu ligilo preskaŭ ĝiam havas sian plenan fortikecon ĝe la momento, kiam ĝi estas ŝirita; ĝe natura morto, ĝi iom post iom malfortiĝas, kaj ofte malfariĝas eĝ pli frue ol la plena estingiĝo de la vivo.
 
 La sekvoj de tiu perforto estas la plidaŭrigo de la konsterniteco de la Spirito kaj la iluzio, kiu, dum pli aŭ malpli longa tempo, igas la Spiriton kredi, ke li ankoraŭ apartenas al la rondo de la vivantoj (155 kaj 165).
 
-La kuniĝemo, persistanta inter Spirito kaj korpo, naskas, ĝe iuj memmortigintoj, ian reefikon de la stato de la korpo sur la Spiriton; kaj tial ĝi tiu sentas, kontraŭvole, la efikojn de la putrado de l’ materio kaj spertas angorojn kaj terura¼ojn; tiu stato povas daŭri tiel longe, kiel devus daŭri la vivo interrompita. Tiu efiko ne estas ĝenerala, sed en nenia okazo la memmortiginto evitas la sekvojn de sia malkuraĝeco; kaj, pli aŭ malpli frue, li, iel aŭ iel alie, elpagos sian kulpon. Iuj Spiritoj, iam tre malfeliĝaj sur la Tero, diris, ke ili sin mortigis en sia antaŭa ekzistado kaj ke ili volonte submetiĝis al novaj provoj, por vidi, ĝu ili tiujn elportos pli rezignacie. Æe kelkaj ekzistas ia ligiteco al la materio, de kiu ili vane penas liberiĝi por iri en pli bonajn mondojn, kies eniro estas al ili malpermesita; la plimulto bedaŭras, ke ili faris ion senutilan, ĝar el tio ili ricevis nur disreviĝojn.
+La kuniĝemo, persistanta inter Spirito kaj korpo, naskas, ĝe iuj memmortigintoj, ian reefikon de la stato de la korpo sur la Spiriton; kaj tial ĝi tiu sentas, kontraŭvole, la efikojn de la putrado de l’ materio kaj spertas angorojn kaj teruraĵojn; tiu stato povas daŭri tiel longe, kiel devus daŭri la vivo interrompita. Tiu efiko ne estas ĝenerala, sed en nenia okazo la memmortiginto evitas la sekvojn de sia malkuraĝeco; kaj, pli aŭ malpli frue, li, iel aŭ iel alie, elpagos sian kulpon. Iuj Spiritoj, iam tre malfeliĝaj sur la Tero, diris, ke ili sin mortigis en sia antaŭa ekzistado kaj ke ili volonte submetiĝis al novaj provoj, por vidi, ĝu ili tiujn elportos pli rezignacie. Æe kelkaj ekzistas ia ligiteco al la materio, de kiu ili vane penas liberiĝi por iri en pli bonajn mondojn, kies eniro estas al ili malpermesita; la plimulto bedaŭras, ke ili faris ion senutilan, ĝar el tio ili ricevis nur disreviĝojn.
 
 Religio, moralo, ĝiaj filozofioj malaprobas memmortigon, kiel ion kontraŭan al la leĝo de l’ Naturo; ili ĝiuj diras al ni, kiel principon, ke neniu rajtas memvole malplidaŭrigi sian vivon; sed, kial neniu tion rajtas? Kial la homo ne povas libere meti finon al siaj suferoj? Estis destinite al Spiritismo pruvi, per la ekzemplo de homoj, kiuj falis sur la vojo, ke tiu ago estas ne nur eraro, sed ankaŭ malobeo je
 
 
-leĝo morala – konsidero ne multe peza por iuj individuoj –, kaj, ankaŭ, stultega¼o, ĝar el ĝi oni neniom profitas: kontraŭe, oni perdas; tion instruas al ni ne teorio, sed la faktoj, kiujn Spiritismo metas sub niajn okulojn.
+leĝo morala – konsidero ne multe peza por iuj individuoj –, kaj, ankaŭ, stultegaĵo, ĝar el ĝi oni neniom profitas: kontraŭe, oni perdas; tion instruas al ni ne teorio, sed la faktoj, kiujn Spiritismo metas sub niajn okulojn.
 
 ____________
 
 
-**ESTONTAJ SUFEROJ KAJ ØUOJ**
+**ESTONTAJ SUFEROJ KAJ ĜUOJ**
 
 *1. La nenio. Estonta vivo. – 2. Intuicio pri la estontaj* *suferoj kaj ĝuoj. – 3. Partopreno de Dio en la punoj* *kaj rekompencoj. – 4. Eco de la estontaj suferoj*
 
@@ -11761,7 +11757,7 @@ momento? La demando estas grava, ĝar ne temas pri kelkaj jaroj, sed pri eterna 
 
 La ideo pri la nenio havas ion abomenan por la prudento. Veninte al la ekstrema momento, la homo plej indiferenta dum sia vivo demandas sin mem, kio li fariĝos, kaj li pretervole eknutras ian esperon.
 
-Kredi je Dio kaj ne akcepti estontan vivon estus sensenca¼o. La sento de pli bona vivo troviĝas en ĝies konscienco: ne vane Dio ĝin tien metis.
+Kredi je Dio kaj ne akcepti estontan vivon estus sensencaĵo. La sento de pli bona vivo troviĝas en ĝies konscienco: ne vane Dio ĝin tien metis.
 
 La estonta vivo kuntrenas la konservadon de nia individueco post la morto; kion helpus al ni, efektive, postvivi la korpon, se nia morala esenco devus diseriĝi en la spac-oceano? La rezultado estus por ni tiu sama, kia la nenio.
 
@@ -11771,7 +11767,7 @@ La estonta vivo kuntrenas la konservadon de nia individueco post la morto; kion 
 
 *popoloj, pri estontaj punoj kaj rekompencoj? *
 
-“Øi estas ĝiam ankoraŭ sama afero: antaŭsento de
+“Ĝi estas ĝiam ankoraŭ sama afero: antaŭsento de
 
 la realo, portata al la homo de la Spiritio enkarniĝinta en lin, ĝar, ja atentu, ne vane ia intima voĝo parolas al vi; via eraro estas, ke vi ne aŭdas ĝin tiel, kiel vi devas.
 
@@ -11785,14 +11781,14 @@ Se vi tion ekpensus mature, kaj ofte, vi fariĝus pli bonaj.”
 
 “Da skeptikuloj ekzistas malpli, ol kiel oni kredas;
 
-multaj, pro fiero, þajnigas sin fortaj spiritoj dum sia vivo, sed, ĝe la momento de morto, ili ne tiel þvele
+multaj, pro fiero, ŝajnigas sin fortaj spiritoj dum sia vivo, sed, ĝe la momento de morto, ili ne tiel ŝvele
 
 fanfaronas.”
 
-Por la estonta vivo respondas niaj agoj. Prudento kaj justeco asertas, ke, ĝe la disdivido de l’ feliĝo, kiun ĝiu as-ESTONTAJ SUFEROJ KAJ ØUOJ
+Por la estonta vivo respondas niaj agoj. Prudento kaj justeco asertas, ke, ĝe la disdivido de l’ feliĝo, kiun ĝiu as-ESTONTAJ SUFEROJ KAJ ĜUOJ
 
 
-piras, bonaj kaj malbonaj ne povus esti interkonfuzitaj. Ne estas akcepteble, ke Dio volas, ke iuj senpene ĝuu bona¼ojn, kiujn aliaj atingas nur per penado kaj persisto.
+piras, bonaj kaj malbonaj ne povus esti interkonfuzitaj. Ne estas akcepteble, ke Dio volas, ke iuj senpene ĝuu bonaĵojn, kiujn aliaj atingas nur per penado kaj persisto.
 
 La ideo, kiun Dio havigas al ni pri Sia justeco kaj boneco, laŭ la saĝeco de Siaj leĝoj, ne lasas al ni kredi, ke justulo kaj malvirtulo estas samnivelaj en Liaj okuloj; nek dubi, ke ili iam ricevos, la unua la rekompencon, la dua la punon, respektive de l’ bono aŭ de l’ malbono, kiun ili faris; tial, nia denaska sento de justeco estigas en ni intuicion pri la estontaj punoj kaj premioj.
 
@@ -11802,7 +11798,7 @@ La ideo, kiun Dio havigas al ni pri Sia justeco kaj boneco, laŭ la saĝeco de S
 
 *estas tro granda kaj ni tro malgrandaj, por ke ĝiu aparta* *individuo havu ian valoron en Liaj okuloj? *
 
-“Dio zorgas pri ĝiuj esta¼oj, kiujn Li kreis, kiel ajn malgrandaj ili estas; nenio estas tro bagatela por Lia boneco.”
+“Dio zorgas pri ĝiuj estaĵoj, kiujn Li kreis, kiel ajn malgrandaj ili estas; nenio estas tro bagatela por Lia boneco.”
 
 *964. Æu Dio bezonas atenti ĝiun el niaj agoj, por* *nin rekompenci aŭ puni? Æu la plimulto de tiuj agoj ne* *estas sensignifaj por Li? *
 
@@ -11812,9 +11808,9 @@ farojn: se vi malobeas tiujn leĝojn, vi kulpas. Sendube, kiam iu homo faras ian
 
 vin; sed Li difinis limon al la nutrobezono; malsanoj kaj ofte morto estas rezultatoj de ekscesoj: jen la puno; ĝi tiu rezultas el malobeo je la leĝo. Okazas same pri ĝio.”
 
-Æiuj niaj agoj estas submetitaj al la leĝoj de Dio, ĝiu el niaj agoj, *kiel ajn malgrava ĝi þajnas al ni*, povas esti malobeo je tiuj leĝoj. Se ni ricevas la sekvojn de tiu malobeo, ni do plendu nur kontraŭ ni mem, ĝar ni mem estas la kaŭzintoj de nia estonta feliĝo aŭ malfeliĝo.
+Æiuj niaj agoj estas submetitaj al la leĝoj de Dio, ĝiu el niaj agoj, *kiel ajn malgrava ĝi ŝajnas al ni*, povas esti malobeo je tiuj leĝoj. Se ni ricevas la sekvojn de tiu malobeo, ni do plendu nur kontraŭ ni mem, ĝar ni mem estas la kaŭzintoj de nia estonta feliĝo aŭ malfeliĝo.
 
-Æi tiu vera¼o fariĝas sentebla per jena apologo:
+Æi tiu veraĵo fariĝas sentebla per jena apologo:
 
 “Unu patro donis al sia filo edukadon kaj instruadon, tio estas, la rimedojn, por ke la junulo sciu konduti. Li donis al ĝi tiu kampon por kultivado, kaj diris: Jen vi havas la
 
@@ -11847,14 +11843,14 @@ konceptoj dependas ankaŭ de tio, kion oni instruis al li; pri tio reformo estas
 
 “Via parolo estas ankoraŭ tro nekompleta por esprimi
 
-tion, kio troviĝas trans via komprenpovo; komparoj estis ESTONTAJ SUFEROJ KAJ ØUOJ
+tion, kio troviĝas trans via komprenpovo; komparoj estis ESTONTAJ SUFEROJ KAJ ĜUOJ
 
 
-do necesaj, kaj tiujn imagojn kaj figurojn vi prenis por la reala¼o; sed, proporcie kiel la homo kleriĝas, lia penso komprenas aferojn, kiujn parolo ne povas esprimi.”
+do necesaj, kaj tiujn imagojn kaj figurojn vi prenis por la realaĵo; sed, proporcie kiel la homo kleriĝas, lia penso komprenas aferojn, kiujn parolo ne povas esprimi.”
 
 *967. En kio konsistas la feliĝo de la bonaj Spiritoj? *
 
-“En tio, ke ili konas ĝiujn aferojn, ne portas malamon, ¼aluzon, envion, ambicion, ian ajn el la pasioj, naskantaj la malfeliĝon de la homoj. La amo, ilin interliganta, estas por ili fonto de superega feliĝo. Ili ne spertas bezonojn, suferojn kaj afliktojn de la materia vivo; ili estas feliĝaj pro la bono, kiun ili faras; cetere, la feliĝo de la Spiritoj estas difinita laŭ ilia nivelo. Estas vere, ke nur la puraj Spiritoj ĝuas la superegan feliĝon, sed ne ĝiuj ceteraj estas malfeliĝaj; inter la malbonaj kaj la perfektaj
+“En tio, ke ili konas ĝiujn aferojn, ne portas malamon, ĵaluzon, envion, ambicion, ian ajn el la pasioj, naskantaj la malfeliĝon de la homoj. La amo, ilin interliganta, estas por ili fonto de superega feliĝo. Ili ne spertas bezonojn, suferojn kaj afliktojn de la materia vivo; ili estas feliĝaj pro la bono, kiun ili faras; cetere, la feliĝo de la Spiritoj estas difinita laŭ ilia nivelo. Estas vere, ke nur la puraj Spiritoj ĝuas la superegan feliĝon, sed ne ĝiuj ceteraj estas malfeliĝaj; inter la malbonaj kaj la perfektaj
 
 ekzistas multego da gradoj, ĝe kiuj la ĝuoj rilatas kun la morala stato. Tiuj, sufiĝe progresintaj, komprenas la feliĝon de tiuj alvenintaj pli frue ol ili, kaj ĝin aspiras, sed tio estas motivo por fervoro, ne por envio; ili scias, ke ĝin atingi dependas de ili mem; ili klopodas por tiu celo, sed kun la trankvileco de pura konscienco; kaj ili sentas sin feliĝaj, ke ili ne devas suferi kiel la malbonaj.”
 
@@ -11868,14 +11864,14 @@ kontentigi tiujn bezonojn, tio estas turmento.”
 
 “Tio estas alegorio, pentranta ilian konon de la
 
-perfekta¼oj de Dio, ĝar ili Lin vidas kaj komprenas; sed tiun, kiel ankaŭ multajn aliajn alegoriojn, oni ne prenu laŭlitere. Æio en la Naturo, ekde sablero, prikantas, tio estas, proklamas la potencon, la saĝecon kaj la bonecon de Dio; sed ne kredu, ke la feliĝegaj Spiritoj staras en absorba rigardado por la tuta eterno: tiu estus stultega, teda feliĝo; ĝi estus, krome, feliĝo de egoisto, ĝar ilia
+perfektaĵoj de Dio, ĝar ili Lin vidas kaj komprenas; sed tiun, kiel ankaŭ multajn aliajn alegoriojn, oni ne prenu laŭlitere. Æio en la Naturo, ekde sablero, prikantas, tio estas, proklamas la potencon, la saĝecon kaj la bonecon de Dio; sed ne kredu, ke la feliĝegaj Spiritoj staras en absorba rigardado por la tuta eterno: tiu estus stultega, teda feliĝo; ĝi estus, krome, feliĝo de egoisto, ĝar ilia
 
 
-ekzistado estus senfina neutila¼o. Ili jam ne spertas la ĝagrenojn de la enkorpa ekzistado: tio estas jam ĝuo; krom tio, kiel ni diris, ili konas kaj scias ĝiujn aferojn; ili uzas sian sperton, por helpi la progreson de aliaj Spiritoj: tio estas ilia okupo kaj samtempe plezuro.”
+ekzistado estus senfina neutilaĵo. Ili jam ne spertas la ĝagrenojn de la enkorpa ekzistado: tio estas jam ĝuo; krom tio, kiel ni diris, ili konas kaj scias ĝiujn aferojn; ili uzas sian sperton, por helpi la progreson de aliaj Spiritoj: tio estas ilia okupo kaj samtempe plezuro.”
 
 *970. En kio konsistas la suferoj de la malsuperaj* *Spiritoj? *
 
-“Tiuj suferoj estas tiel diversaj kiel iliaj kaŭzoj; ili estas proporciaj al la grado da malsupereco, same kiel la ĝuoj al la grado da supereco. Jen resume, kion tiuj Spiritoj suferas: envii ĝion, kio mankas al ili, por ke ili estu feliĝaj, kaj ne povi ĝin ekhavi; rigardi la feliĝon, kaj ne povi ĝin atingi; sopiro, ¼aluzo, kolero, afliktego pro tio, kio malebligas al ili feliĝaj; konsciencoriproĝoj, nedirebla morala premateco. Ili deziregas ĝiajn ĝuojn kaj ne povas ĝi tiujn kontentigi: jen, kio ilin turmentas.
+“Tiuj suferoj estas tiel diversaj kiel iliaj kaŭzoj; ili estas proporciaj al la grado da malsupereco, same kiel la ĝuoj al la grado da supereco. Jen resume, kion tiuj Spiritoj suferas: envii ĝion, kio mankas al ili, por ke ili estu feliĝaj, kaj ne povi ĝin ekhavi; rigardi la feliĝon, kaj ne povi ĝin atingi; sopiro, ĵaluzo, kolero, afliktego pro tio, kio malebligas al ili feliĝaj; konsciencoriproĝoj, nedirebla morala premateco. Ili deziregas ĝiajn ĝuojn kaj ne povas ĝi tiujn kontentigi: jen, kio ilin turmentas.
 
 *971. Æu la influo, kiun la Spiritoj havas unuj sur* *aliajn, ĝiam estas bona? *
 
@@ -11895,7 +11891,7 @@ ankoraŭ ekzistas en la penso de la malsuperaj Spiritoj; la malbonaj konservas t
 
 *— Sed, kion helpas tiuj pasioj, se ili jam ne havas* *realan objeton? *
 
-ESTONTAJ SUFEROJ KAJ ØUOJ
+ESTONTAJ SUFEROJ KAJ ĜUOJ
 
 
 “Jen ĝuste la turmentego de la Spiritoj: avarulo
@@ -11910,11 +11906,11 @@ turmentegoj, per kiuj iuj krimoj estas punataj; eĝ tiu, ilin suferanta, apenaŭ
 
 La homo faras pri la suferoj kaj ĝuoj post la morto
 
-pli aŭ malpli altan koncepton, laŭ la amplekso de sia intelekto. Ju pli li evoluas, des pli tiu koncepto altiĝas kaj perdas sian materian karakteron; li komprenas la aferojn en pli racia maniero kaj ne plu prenas laŭvorte la imagojn de figura parolo. La prudento, vidante pli klare kaj montrante al ni, ke la animo estas tute spirita esta¼o, asertas, pro tio mem, ke la animon ne povas tuþi impresoj esence propraj al la materio, sed el tio ne sekvas, ke la animo estas þirmita kontraŭ suferoj, nek ke ĝi ne ricevas punon pro siaj
+pli aŭ malpli altan koncepton, laŭ la amplekso de sia intelekto. Ju pli li evoluas, des pli tiu koncepto altiĝas kaj perdas sian materian karakteron; li komprenas la aferojn en pli racia maniero kaj ne plu prenas laŭvorte la imagojn de figura parolo. La prudento, vidante pli klare kaj montrante al ni, ke la animo estas tute spirita estaĵo, asertas, pro tio mem, ke la animon ne povas tuŝi impresoj esence propraj al la materio, sed el tio ne sekvas, ke la animo estas ŝirmita kontraŭ suferoj, nek ke ĝi ne ricevas punon pro siaj
 
 eraroj. (237)
 
-La komunika¼oj de la Spiritoj havas kiel rezultaton
+La komunikaĵoj de la Spiritoj havas kiel rezultaton
 
 montri al ni la estontan staton de l’ animo, ne teorie, sed reale; ili metas antaŭ niajn okulojn ĝiajn okazojn de la transtomba vivo; sed, santempe, ili prezentas tiujn okazojn kiel tute logikajn sekvojn de la surtera vivo; kaj, kvankam senigitaj je la fantazia pompo, kreita de la homa imagemo, tamen ili ne estas malpli penigaj por la homoj, kiuj misuzis siajn kapablojn. La diverseco de tiuj sekvoj estas nekalkulebla; sed oni povas diri, entute, ke ĝiu estas punata laŭ sia peko: unuj, per la senĝesa vido de la farita malbono; aliaj, per konsciencoriproĝoj, timo, honto, dubo, izoleco, mallumo, lamkuneco de siaj amatoj; ktp.
 
@@ -11929,7 +11925,7 @@ montri al ni la estontan staton de l’ animo, ne teorie, sed reale; ili metas a
 
 tiuj ĝin instruantaj. Se vi instruas aferojn, kiujn la prudento poste malakceptas, vi faras impreson, kiu estas nek longedaŭra nek edifa.”
 
-Ne kapablante, per sia parolo, prezenti al si la naturon mem de tiuj suferoj, la homo trovis nenian imagon, kiu estus pli energia ol la fajro, ĝar, por li, fajro estas la tipo de l’ plej kruela turmento kaj la simbolo de l’ plej forta ago; jen, kial la kredo je eterna fajro jam troviĝis en plej malproksima antikveco, kaj tiun kredon la modernaj popoloj heredis de l’ antikvaj: ankaŭ pro tio, en figura parolo, oni diras: la fajro de l’ pasioj, bruli de amo, de ¼aluzo, ktp.
+Ne kapablante, per sia parolo, prezenti al si la naturon mem de tiuj suferoj, la homo trovis nenian imagon, kiu estus pli energia ol la fajro, ĝar, por li, fajro estas la tipo de l’ plej kruela turmento kaj la simbolo de l’ plej forta ago; jen, kial la kredo je eterna fajro jam troviĝis en plej malproksima antikveco, kaj tiun kredon la modernaj popoloj heredis de l’ antikvaj: ankaŭ pro tio, en figura parolo, oni diras: la fajro de l’ pasioj, bruli de amo, de ĵaluzo, ktp.
 
 *975. Æu la malsuperaj Spiritoj komprenas la feliĝon* *de l’ justulo? *
 
@@ -11939,10 +11935,10 @@ Ne kapablante, per sia parolo, prezenti al si la naturon mem de tiuj suferoj, la
 
 si: *li estas kvazaŭ elirinta el nebulego * kaj vidas la distancon inter si kaj la feliĝo; tiam, li pli multe suferas, ĝar li komprenas, kiel kulpa li estas.Por li, *jam ekzistas* *nenia iluzio*: li vidas la realecon de la aferoj.”
 
-La Spirito, dum sia vagado en la spaco, kaptas por unu rigardo unuflanke ĝiujn siajn pasintajn ekzistadojn, aliflanke la promesitan estontecon, kaj komprenas, kiom multe li devas paþi por ĝin atingi. Tiel same vojaĝanto, alveninta al la supro de monto, vidas la vojon iritan kaj la ankoraŭ irotan ĝis la celo.
+La Spirito, dum sia vagado en la spaco, kaptas por unu rigardo unuflanke ĝiujn siajn pasintajn ekzistadojn, aliflanke la promesitan estontecon, kaj komprenas, kiom multe li devas paŝi por ĝin atingi. Tiel same vojaĝanto, alveninta al la supro de monto, vidas la vojon iritan kaj la ankoraŭ irotan ĝis la celo.
 
 
-*976. Æu la vida¼o, prezentata de la suferantaj*
+*976. Æu la vidaĵo, prezentata de la suferantaj*
 
 *Spiritoj, ne afliktas la bonan? Kia do estas la feliĝo* *de ĝi tiuj, se ĝi estas tiel malserenigita? *
 
@@ -11958,7 +11954,7 @@ malfruigas, ol pro la suferoj mem, kiuj estas nur
 
 pasemaj.”
 
-*977. Æar la Spiritoj ne povas kaþi pensojn*
+*977. Æar la Spiritoj ne povas kaŝi pensojn*
 
 *unuj antaŭ aliaj, kaj ĝar estas konataj ĝiuj iliaj agoj* *dum la vivo, ĝu el tio sekvas, ke kulpulo estas ĝiam apud* *sia viktimo? *
 
@@ -11975,7 +11971,7 @@ Kiam ni troviĝas en la mondo de la Spiritoj, kie nia
 tuta pasinteco estas senvuala, bono kaj malbono, kiujn ni faris, estas egale konataj. Vane penos tiu, kiu faris malbonon, sin tiri el la rigardo de siaj viktimoj: ties neevitebla ĝeesto estos por li puno kaj senĝesa konsciencoriproĝo, ĝis li kompensos siajn erarojn; kontraŭe, virtulo trovos ĝie nur amikajn kaj bonvolajn rigardojn.
 
 
-Por maliculo ne ekzistas, sur la Tero, pli granda turmento, ol la ĝeesto de liaj viktimoj; jen, kial li kiel eble plej evitas ilin. Kio estos al li tiam, kiam, sen la iluzio de l’ pasioj, li komprenos la malbonon, kiun li faris; kiam li vidos malkaþitaj siajn plej sekretajn agojn kaj senmaskigita sian hipokritecon; kiam li ne povos forkuri de la rigardo de siaj viktimoj? Dum la animo de maliculo estas turmentata de homo, de ĝagreno, de konsciencoriproĝoj, tiu de justulo ĝuas perfektan serenecon.
+Por maliculo ne ekzistas, sur la Tero, pli granda turmento, ol la ĝeesto de liaj viktimoj; jen, kial li kiel eble plej evitas ilin. Kio estos al li tiam, kiam, sen la iluzio de l’ pasioj, li komprenos la malbonon, kiun li faris; kiam li vidos malkaŝitaj siajn plej sekretajn agojn kaj senmaskigita sian hipokritecon; kiam li ne povos forkuri de la rigardo de siaj viktimoj? Dum la animo de maliculo estas turmentata de homo, de ĝagreno, de konsciencoriproĝoj, tiu de justulo ĝuas perfektan serenecon.
 
 *978. Æu la memoro de la okazaj eraroj, kiujn la*
 
@@ -11995,13 +11991,13 @@ tiam ĝuas perfektan feliĝon, kiam ĝi estas tute pura; sed por tiu jam alte st
 
 Animo, veninta al ia alta grado da pureco, jam ĝuas
 
-feliĝon; ia sento de dolĝa kontenteco ĝin penetras; ĝi plezuras pro ĝio, kion ĝi vidas, pro ĝio, kio ĝin ĝirkaŭas; leviĝas la vualo, kaþinta al ĝi la misterojn kaj mireginda¼ojn de l’ kreita¼aro, kaj la diaj perfekta¼oj aperas al ĝi kun sia tuta lumegeco.
+feliĝon; ia sento de dolĝa kontenteco ĝin penetras; ĝi plezuras pro ĝio, kion ĝi vidas, pro ĝio, kio ĝin ĝirkaŭas; leviĝas la vualo, kaŝinta al ĝi la misterojn kaj miregindaĵojn de l’ kreitaĵaro, kaj la diaj perfektaĵoj aperas al ĝi kun sia tuta lumegeco.
 
 *980. Æu la simpatioligilo inter samordaj Spiritoj estas* *por ili fonto de feliĝo? *
 
 “La ligiteco de sin reciproke simpatiantaj Spiritoj
 
-*por la bono * estas por ili unu el la plej grandaj ĝuoj, ĝar ili ne timas vidi tiun ligitecon nubigita de egoismo. Ili formas, en la tute spirita mondo, samsentajn familiojn, kaj en tio konsistas la spirita feliĝo; same kiel en ĝi tiu mondo vi grupiĝas laŭ kategorioj kaj plezuras, kiam vi estas kunigitaj. La pura, sincera amo, kiun ili sentas ESTONTAJ SUFEROJ KAJ ØUOJ
+*por la bono * estas por ili unu el la plej grandaj ĝuoj, ĝar ili ne timas vidi tiun ligitecon nubigita de egoismo. Ili formas, en la tute spirita mondo, samsentajn familiojn, kaj en tio konsistas la spirita feliĝo; same kiel en ĝi tiu mondo vi grupiĝas laŭ kategorioj kaj plezuras, kiam vi estas kunigitaj. La pura, sincera amo, kiun ili sentas ESTONTAJ SUFEROJ KAJ ĜUOJ
 
 
 unu por alia, estas fonto de feliĝo, ĝar tie ne ekzistas falsaj amikoj nek hipokrituloj.”
@@ -12020,7 +12016,7 @@ Estas evidente, ekzemple, ke ĝe tiu, deziranta la morton nur pro tio, ke li vid
 
 *982. Æu oni devas praktiki Spiritismon kaj kredi*
 
-*la manifesta¼ojn de la Spiritoj, por certigi sian sorton* *en la estonta vivo? *
+*la manifestaĵojn de la Spiritoj, por certigi sian sorton* *en la estonta vivo? *
 
 “Se estus tiel, ĝiuj, kiuj ne kredas aŭ ne havis
 
@@ -12043,7 +12039,7 @@ la afliktoj de la vivo estas por ĝi sufero; sed nur la korpo suferas materie.
 
 tio ne estas ĝiam vera. Kiel Spirito, li jam ne havas fiziologiajn dolorojn; sed, laŭ la faritaj eraroj, li povas havi moralajn, ja pli tranĝajn, dolorojn, kaj en la nova ekzistado esti ankoraŭ pli malfeliĝa. Malbona riĝulo petos almozon kaj baraktos en ĝiaj rimedmankoj de mizero;
 
-fierulo, en ĝiaj humiliĝoj; kiu misuzas sian aŭtoritaton kaj traktas siajn subulojn malþate kaj krude, tiu vidos sin devigita obei mastron pli severan, ol kia li estis. Æiaj suferoj kaj afliktoj en la vivo estas elpago de kulpoj en alia ekzistado, se ili ne estas ja rezultato de kulpoj en la nuna vivo. Kiam vi estos elirinta el ĝi tie, vi komprenos mian parolon. (273, 393, 399)
+fierulo, en ĝiaj humiliĝoj; kiu misuzas sian aŭtoritaton kaj traktas siajn subulojn malŝate kaj krude, tiu vidos sin devigita obei mastron pli severan, ol kia li estis. Æiaj suferoj kaj afliktoj en la vivo estas elpago de kulpoj en alia ekzistado, se ili ne estas ja rezultato de kulpoj en la nuna vivo. Kiam vi estos elirinta el ĝi tie, vi komprenos mian parolon. (273, 393, 399)
 
 “Homo, opinianta sin feliĝa sur la Tero, pro tio, ĝar li povas kontentigi siajn pasiojn, malplej klopodas por pliboniĝi. Li ofte pagas, jam en ĝi tiu vivo, tiun efemeran feliĝon, sed li ĝin certe elpagos en alia ankaŭ materia ekzistado.”
 
@@ -12058,7 +12054,7 @@ aŭ elektitaj de vi mem, en via spirita stato kaj antaŭ la enkarniĝo de via Sp
 
 *985. Æu reenkarniĝo de la animo en malpli materieca* *mondo estas rekompenco? *
 
-“Øi estas rezultato de ties plipluriĝo; ĝar, laŭ tio, kiel ili plipuriĝas, la Spiritoj enkarniĝas en ĝiam pli perfektaj mondoj, ĝis ili tute formetos la materion kaj forlavos de si ĝiajn makulojn, por eterne ĝuadi la feliĝon de l’ puraj Spiritoj, en la sino de Dio.”
+“Ĝi estas rezultato de ties plipluriĝo; ĝar, laŭ tio, kiel ili plipuriĝas, la Spiritoj enkarniĝas en ĝiam pli perfektaj mondoj, ĝis ili tute formetos la materion kaj forlavos de si ĝiajn makulojn, por eterne ĝuadi la feliĝon de l’ puraj Spiritoj, en la sino de Dio.”
 
 En la mondoj, kie la ekzistado estas malpli materieca ol sur la Tero, la bezonoj estas pli delikataj kaj ĝiuj fiziologiaj suferoj estas malpli akraj. La homoj jam ne nutras la malnoblajn pasiojn, kiuj, en la malsuperaj mondoj, faras el ili reciprokajn malamikojn. Havante nenian motivon por malama aŭ envio, ili vivas en komuna paco, ĝar ili praktikas la leĝon de justeco, amo kaj karitato; ili ne konas ĝagrenojn kaj zorgojn, kiujn naskas envio, fiero kaj egoismo, kaj kiuj estas la turmento de nia surtera ekzistado. (172-182) *986. Æu Spirito, progresinta en sia surtera ekzistado,* *povas okaze reenkarniĝi en la sama mondo? *
 
@@ -12070,16 +12066,16 @@ En la mondoj, kie la ekzistado estas malpli materieca ol sur la Tero, la bezonoj
 
 *materio? *
 
-“Æar li faris neniun paþon al perfekteco, tial li devas rekomenci ekzistadon identan al tiu, kiun li finis; li restas samloke, kaj tiel li povas plidaŭrigi la suferojn de l’ kulpelpago.”
+“Æar li faris neniun paŝon al perfekteco, tial li devas rekomenci ekzistadon identan al tiu, kiun li finis; li restas samloke, kaj tiel li povas plidaŭrigi la suferojn de l’ kulpelpago.”
 
 *988. Estas personoj, kies vivo fluas tute kviete, kiuj,* *bezonante mem fari nenion, estas tute senzorgaj. Æu tiu* *feliĝa vivo pruvas, ke ili devas pagi nenian kulpon el* *antaŭa ekzistado? *
 
 “Æu vi konas multajn tiajn? Se vi tion kredas, vi do
 
-eraras; tiu kvieteco estas ofte nur þajna. Ili eble elektis tian ekzistadon; sed tiam, kiam ili ĝin finas, ili rimarkas, ke gi ne helpis ilin progresi kaj , same kiel mallaboremulo ,
+eraras; tiu kvieteco estas ofte nur ŝajna. Ili eble elektis tian ekzistadon; sed tiam, kiam ili ĝin finas, ili rimarkas, ke gi ne helpis ilin progresi kaj , same kiel mallaboremulo ,
 
 
-ili bedaŭras la perditan tempon. Konvinkiĝu, ke la Spirito povas ekhavi konojn kaj altrangiĝi nur per aktiveco; se li dormadas en senzorgeco, li ne antaŭenpaþas. Li similas homon, kiu, laŭ viaj kutimoj, bezonas labori, sed kiu iras promeni aŭ kuþiĝi, kun la intenco fari nenion.
+ili bedaŭras la perditan tempon. Konvinkiĝu, ke la Spirito povas ekhavi konojn kaj altrangiĝi nur per aktiveco; se li dormadas en senzorgeco, li ne antaŭenpaŝas. Li similas homon, kiu, laŭ viaj kutimoj, bezonas labori, sed kiu iras promeni aŭ kuŝiĝi, kun la intenco fari nenion.
 
 *Eksciu ankaŭ, ke ĝiu respondos por la memvola senutileco* *de sia ekzistado; tiu senutileco estas ĝiam fatala por lia* *venonta feliĝo*. La kiomo da estonta feliĝo estas proporcia al la kiomo da bono, kiun oni faris; tiu da malfeliĝo estas proporcia al la farita malbono kaj al la nombro da homoj, kiujn oni faris malfeliĝaj.”
 
@@ -12102,16 +12098,16 @@ enkorpa stato, tiam, kiam vi klare komprenos la diferencon inter bono kaj malbon
 
 *991. Kiu estas la sekvo de pento en la spirita stato? *
 
-“La deziro je nova ekzistado, por plipuriĝo. La Spirito komprenas la neperfekta¼ojn, kiuj neebligas al li esti feliĝa, kaj tial li deziras novan ekzistadon, en kiu li elpagus siajn erarojn.” (332-975)
+“La deziro je nova ekzistado, por plipuriĝo. La Spirito komprenas la neperfektaĵojn, kiuj neebligas al li esti feliĝa, kaj tial li deziras novan ekzistadon, en kiu li elpagus siajn erarojn.” (332-975)
 
 *992.Kiu estas la sekvo de pento en la enkorpa*
 
 *stato? *
 
-*“* Progresi *jam de la nuna vivo*, se oni tiam havas tempon, por kompensi siajn erarojn. Kiam la konscienco faras ian riproĝon kaj montras ian neperfekta¼on, oni ĝiam povas pliboniĝi.”
+*“* Progresi *jam de la nuna vivo*, se oni tiam havas tempon, por kompensi siajn erarojn. Kiam la konscienco faras ian riproĝon kaj montras ian neperfektaĵon, oni ĝiam povas pliboniĝi.”
 
 
-*993. Æu ne ekzistas homoj, havantaj nur instinkton* *de malbono kaj netuþeblaj por pento? *
+*993. Æu ne ekzistas homoj, havantaj nur instinkton* *de malbono kaj netuŝeblaj por pento? *
 
 *“* Mi diris al vi, ke oni devas senĝese progresadi.
 
@@ -12137,10 +12133,10 @@ La bonaj Spiritoj laboras ĝuste por lumigi al ili, kaj en tiu laboro vi mem pov
 
 tion, kio povus ilin malpli suferigi. Kiom da personoj, inter vi, preferas morti de mizero, ol labori!”
 
-*996. Se la Spiritoj vidas la malbonon, alportatan* *al ili de iliaj neperfekta¼oj, kiel oni klarigu, ke iuj pligrav-igas sian situacion kaj plidaŭrigas sian malsuperecon,* *farante malbonon kiel Spiritoj, deklinante la homojn for* *de la bona vojo? *
+*996. Se la Spiritoj vidas la malbonon, alportatan* *al ili de iliaj neperfektaĵoj, kiel oni klarigu, ke iuj pligrav-igas sian situacion kaj plidaŭrigas sian malsuperecon,* *farante malbonon kiel Spiritoj, deklinante la homojn for* *de la bona vojo? *
 
 
-“Tiel kondutas la Spiritoj, kies pento malfrue fariĝas. La pentinta Spirito povas poste lasi sin treni de aliaj pli malaltrangaj Spiritoj sur la vojon de malbono.” (971) *997. Oni vidas Spiritojn evidente malsuperajn, tamen* *kapablajn havi bonajn sentojn kaj esti tuþataj de la* *preĝoj, kiujn oni faras por ili. Kial aliaj, þajne pli* *evoluintaj, montras obstinon kaj cinikecon, kiujn nenio* *povas venki? *
+“Tiel kondutas la Spiritoj, kies pento malfrue fariĝas. La pentinta Spirito povas poste lasi sin treni de aliaj pli malaltrangaj Spiritoj sur la vojon de malbono.” (971) *997. Oni vidas Spiritojn evidente malsuperajn, tamen* *kapablajn havi bonajn sentojn kaj esti tuŝataj de la* *preĝoj, kiujn oni faras por ili. Kial aliaj, ŝajne pli* *evoluintaj, montras obstinon kaj cinikecon, kiujn nenio* *povas venki? *
 
 *“* Preĝo efikas nur sur pentintan Spiriton; sur tiun, kiu, instigita de fiero, ribelas kontraŭ Dio kaj persiste portas, eĝ troigas, siajn delirojn, kiel faras malfeliĝaj Spiritoj, preĝo neniom efikas, kaj neniom povos efiki, ĝis iometo da pento naskiĝos.” (664).
 
@@ -12150,7 +12146,7 @@ Oni ne forgesu, ke la Spirito, post la morto de l’ korpo ne subite aliformiĝa
 
 *aŭ en la spirita stato? *
 
-“Øi fariĝas dum la enkorpa ekzistado per la provoj,
+“Ĝi fariĝas dum la enkorpa ekzistado per la provoj,
 
 al kiuj la Spirito estas submetata, kaj dum la spirita vivo per la moralaj suferoj konformaj al lia relativa malsupereco.”
 
@@ -12173,7 +12169,7 @@ estos do pli longedaŭra kaj pli peniga.”
 
 “Jes, kompensante ilin; sed ne kredu, ke vi ilin
 
-elaĝetas per kelkaj infanecaj rezignoj aŭ postlasante viajn hava¼ojn, por disdonado post via morto, tiam, kiam vi jam nenion bezonos. Dio ne konsideras bagatelan, ĝiam facilan, penton, kiu kostas neniom, krom frapi al si la bruston. La perdo de fingreto en la plenumo de iu servo, estingas pli da eraroj, ol la turmentado de pentozono dum jaroj, por nenia alia celo, ol la profito *propra*. (726)
+elaĝetas per kelkaj infanecaj rezignoj aŭ postlasante viajn havaĵojn, por disdonado post via morto, tiam, kiam vi jam nenion bezonos. Dio ne konsideras bagatelan, ĝiam facilan, penton, kiu kostas neniom, krom frapi al si la bruston. La perdo de fingreto en la plenumo de iu servo, estingas pli da eraroj, ol la turmentado de pentozono dum jaroj, por nenia alia celo, ol la profito *propra*. (726)
 
 “Malbono povas esti kompensata nur per bono, kaj
 
@@ -12183,21 +12179,21 @@ homon *nek je lia fiereco, nek je liaj materiaj interesoj*.
 
 “Kion helpas al li, por lia senkulpigo, redoni post
 
-sia morto malnoble akiritan hava¼on, tiam, kiam ĝi tiu estas al li senutila kaj li ĝin ĝissate uzis?
+sia morto malnoble akiritan havaĵon, tiam, kiam ĝi tiu estas al li senutila kaj li ĝin ĝissate uzis?
 
 “Kion helpas al li la rezigno de iuj vantaj ĝuoj, de
 
-iuj superflua¼oj, se la malbono, kiun li faris al aliulo, estas ĝiam ankoraŭ la sama?
+iuj superfluaĵoj, se la malbono, kiun li faris al aliulo, estas ĝiam ankoraŭ la sama?
 
 “Kion helpas al li, fine, humiliĝi antaŭ Dio, se li
 
 konservas sian fierecon ĝe la homoj?” (720-721).
 
-*1001. Æu neniam meriton havas nia ago certigi, post* *nia morto, utilan uzon de niaj hava¼oj? *
+*1001. Æu neniam meriton havas nia ago certigi, post* *nia morto, utilan uzon de niaj havaĵoj? *
 
 “Nenian meriton – ne estas la ĝusta esprimo; tio
 
-valoras ja pli ol nenio; sed, bedaŭrinde, homo, kiu donas nur ĝe sia morto, estas ofte pli egoista ol grandanima; li volas ekhavi la honoron el la bono, ne havante la penon ĝin fari. Tiu, kiu dum sia vivo seniĝas je siaj hava¼oj, ricevas duoblan profiton, nome: la meriton pro la ofero kaj la plezuron vidi la homojn kiujn lia bonfaremo faris feliĝaj. Sed, jen egoismo flustras al li: tion, kion vi donas, vi mem elprenas el via ĝuado; kaj, ĝar la voĝo de egoismo superfortas tiun de sinforgeso kaj de karitato, tial li sin detenas, pretekstante siajn bezonojn kaj la postulojn de sia pozicio. Ve! bedaŭru homon, kiu ne konas la plezuron doni; tiu vere ne estas favorita per unu el plej puraj kaj delikataj plezuroj. Submetante lin al la provo de riĝeco, tiel malfacila kaj danĝera por la estonteco de tiu Spirito, Dio volis doni al li, kiel kompenson, la feliĝon
+valoras ja pli ol nenio; sed, bedaŭrinde, homo, kiu donas nur ĝe sia morto, estas ofte pli egoista ol grandanima; li volas ekhavi la honoron el la bono, ne havante la penon ĝin fari. Tiu, kiu dum sia vivo seniĝas je siaj havaĵoj, ricevas duoblan profiton, nome: la meriton pro la ofero kaj la plezuron vidi la homojn kiujn lia bonfaremo faris feliĝaj. Sed, jen egoismo flustras al li: tion, kion vi donas, vi mem elprenas el via ĝuado; kaj, ĝar la voĝo de egoismo superfortas tiun de sinforgeso kaj de karitato, tial li sin detenas, pretekstante siajn bezonojn kaj la postulojn de sia pozicio. Ve! bedaŭru homon, kiu ne konas la plezuron doni; tiu vere ne estas favorita per unu el plej puraj kaj delikataj plezuroj. Submetante lin al la provo de riĝeco, tiel malfacila kaj danĝera por la estonteco de tiu Spirito, Dio volis doni al li, kiel kompenson, la feliĝon
 
 
 de malavareco, kiun la homo povas ĝui jam en ĝi tiu
@@ -12232,13 +12228,13 @@ puriĝo de la Spirito, tial la daŭro kaj speco de liaj suferoj dependas de la t
 
 *Sankta Ludoviko*.
 
-*1005. Æu al suferanta Spirito la tempo þajnas tiel* *longa aŭ malpli longa, ol kiel se li vivus? *
+*1005. Æu al suferanta Spirito la tempo ŝajnas tiel* *longa aŭ malpli longa, ol kiel se li vivus? *
 
-“Øi þajnas al li prefere pli longa: dormo ne ekzistas por li. Nur por Spiritoj, atingintaj ioman gradon de puriĝo, la tempo kvazaŭ nuliĝas, por tiel diri, kompare kun la senfino.” (240)
+“Ĝi ŝajnas al li prefere pli longa: dormo ne ekzistas por li. Nur por Spiritoj, atingintaj ioman gradon de puriĝo, la tempo kvazaŭ nuliĝas, por tiel diri, kompare kun la senfino.” (240)
 
 *1006. Æu la daŭro de l’ suferoj de la Spirito povas* *esti eterna? *
 
-*“* Sendube; se li estus eterne malbona, tio estas, se li neniam pentus nek pliboniĝus, li do eterne suferadus; ESTONTAJ SUFEROJ KAJ ØUOJ
+*“* Sendube; se li estus eterne malbona, tio estas, se li neniam pentus nek pliboniĝus, li do eterne suferadus; ESTONTAJ SUFEROJ KAJ ĜUOJ
 
 
 sed Dio ne kreis estulojn, kiuj por ĝiam sin dediĝus al malbono; Li kreis ilin simplaj kaj sensciaj, kaj ĝiuj devas progresi en pli aŭ malpli longa tempo, laŭ sia volo. La volo povas pli aŭ malpli frui, same kiel ekzistas pli aŭ malpli frumaturaj infanoj; sed ĝi, pli aŭ malpli frue, ja venos, pro la nekontraŭebla bezono, kiun la Spirito sentas, eltiriĝi el malsupereco kaj esti feliĝa. La leĝo pri la daŭro de l’ suferoj estas do eminente saĝa kaj milda, ĝar ĝi dependigas tiun daŭron de la penoj de la Spirito;
@@ -12276,15 +12272,15 @@ momentoj da eraro ne estus la neado de l’ boneco de Dio.
 Kio, efektive, estas la daŭro de l’ vivo, eĝ se centjara,
 
 
-kompare kun la eterneco? Eterneco! ĝu vi bone komprenas ĝi tiun vorton? Suferoj, senfinaj, senesperaj turmentoj, pro kelkaj eraroj! Æu vi prudento ne forpuþas tian
+kompare kun la eterneco? Eterneco! ĝu vi bone komprenas ĝi tiun vorton? Suferoj, senfinaj, senesperaj turmentoj, pro kelkaj eraroj! Æu vi prudento ne forpuŝas tian
 
-penson? Ke la antikvuloj vidis en la Sinjoro de l’ universo teruran, ¼aluzan, venĝeman Dion, oni konceptas; en sia neklereco, ili asignis al Dio la homajn pasiojn; sed tia ne estas la Dio de la kristanoj, Dio, kiu lokas amon, karitaton, korpardonon, forgeson de l’ ofendoj en la vicon de la unuaj virtoj: ĝu Dio mem povus ne havi la kvalitojn, kiujn Li faras devo de la homoj? Æu oni sin mem ne
+penson? Ke la antikvuloj vidis en la Sinjoro de l’ universo teruran, ĵaluzan, venĝeman Dion, oni konceptas; en sia neklereco, ili asignis al Dio la homajn pasiojn; sed tia ne estas la Dio de la kristanoj, Dio, kiu lokas amon, karitaton, korpardonon, forgeson de l’ ofendoj en la vicon de la unuaj virtoj: ĝu Dio mem povus ne havi la kvalitojn, kiujn Li faras devo de la homoj? Æu oni sin mem ne
 
 kontraŭdiras, asignante al Li senfinan bonecon kaj
 
 senliman venĝemon? Vi diras, ke Li, antaŭ ĝio, estas
 
-justa, kaj ke la homo ne komprenas Lian justecon; sed justeco ne forpuþas bonecon, kaj Dio ne estus bona, se Li kondamnus al teruraj eternaj suferoj la plimulton de Siaj kreitoj. Æu Li povus devigi Siajn idojn praktiki justecon, se Li ne estus doninta al ili la rimedojn por ĝia kompreno? Cetere, ĝu la superbeleco de l’ justeco, ligita kun la boneco, ne kuþas en tio, ke la daŭro de suferoj dependas de la penoj, kiujn kulpulo faras por sia pliboniĝo? Tie kuþas la vereco de jenaj vortoj: Kia ago, tia pago.”
+justa, kaj ke la homo ne komprenas Lian justecon; sed justeco ne forpuŝas bonecon, kaj Dio ne estus bona, se Li kondamnus al teruraj eternaj suferoj la plimulton de Siaj kreitoj. Æu Li povus devigi Siajn idojn praktiki justecon, se Li ne estus doninta al ili la rimedojn por ĝia kompreno? Cetere, ĝu la superbeleco de l’ justeco, ligita kun la boneco, ne kuŝas en tio, ke la daŭro de suferoj dependas de la penoj, kiujn kulpulo faras por sia pliboniĝo? Tie kuŝas la vereco de jenaj vortoj: Kia ago, tia pago.”
 
 *Sankta Aŭgusteno*.
 
@@ -12292,20 +12288,20 @@ justa, kaj ke la homo ne komprenas Lian justecon; sed justeco ne forpuþas bonec
 
 kontraŭbatali, por neniigi la ideon pri eterneco de suferoj; ĝi estas penso blasfema kontraŭ la justeco kaj boneco de Dio kaj fonto plej multe produktanta nekredemon,
 
-materialismon kaj indiferentecon, kiuj invadis la popolojn, de post kiam ilia intelekto komencis elvolviĝi. La Spirito, apenaŭ klerigita, eĝ nur ekmalkrudigita, tuj komprenis tiun monstran maljustecon; lia prudento ĝin repuþas, kaj tamen li malofte ne konfuzas en sama kondamno la punon, kiu lin indignigas, kaj la Dion, al kiu li ĝin atribuas; de tio originis la sennombraj malbona¼oj, falintaj sur vin kaj kontraŭ kiuj ni venis porti al vi helpon. La tasko, al ESTONTAJ SUFEROJ KAJ ØUOJ
+materialismon kaj indiferentecon, kiuj invadis la popolojn, de post kiam ilia intelekto komencis elvolviĝi. La Spirito, apenaŭ klerigita, eĝ nur ekmalkrudigita, tuj komprenis tiun monstran maljustecon; lia prudento ĝin repuŝas, kaj tamen li malofte ne konfuzas en sama kondamno la punon, kiu lin indignigas, kaj la Dion, al kiu li ĝin atribuas; de tio originis la sennombraj malbonaĵoj, falintaj sur vin kaj kontraŭ kiuj ni venis porti al vi helpon. La tasko, al ESTONTAJ SUFEROJ KAJ ĜUOJ
 
 
-kiu ni atentigas vin, estos al vi des pli facila, ĝar ĝiuj aŭtoritatuloj, sur kiuj sin apogas la defendantoj de tiu kredo, sin detenis deklari sian formalan opinion; nek la episkopaj kunvenoj, nek la ekleziaj patraj moþtoj decidis tiun gravan demandon. Se, laŭ la evangeliistoj mem, kaj se oni prenas laŭvorte la emblemajn parolojn de la Kristo, ĝi tiu minacis la kulpulojn per neniam estingiĝanta fajro, per fajro eterna, nenio, aliflanke, en liaj vortoj pruvas, ke Dio ilin *por eterne * kondamnis.
+kiu ni atentigas vin, estos al vi des pli facila, ĝar ĝiuj aŭtoritatuloj, sur kiuj sin apogas la defendantoj de tiu kredo, sin detenis deklari sian formalan opinion; nek la episkopaj kunvenoj, nek la ekleziaj patraj moŝtoj decidis tiun gravan demandon. Se, laŭ la evangeliistoj mem, kaj se oni prenas laŭvorte la emblemajn parolojn de la Kristo, ĝi tiu minacis la kulpulojn per neniam estingiĝanta fajro, per fajro eterna, nenio, aliflanke, en liaj vortoj pruvas, ke Dio ilin *por eterne * kondamnis.
 
-“Kompatindaj elvojiĝintaj þafoj, sciu vidi, ke venas
+“Kompatindaj elvojiĝintaj ŝafoj, sciu vidi, ke venas
 
-al vi la bona Paþtisto, kiu, anstataŭ voli forpeli vin por ĝiam de si, venas mem renkonte al vi, por rekonduki vin en la þafejon. Erarintaj filoj, forlasu vian memvolan ekzilon; direktu viajn paþojn al la Patra domo: la Patro aletendas al vi Siajn brakojn kaj estas ĝiam preta festi vian revenon en la familion.”
+al vi la bona Paŝtisto, kiu, anstataŭ voli forpeli vin por ĝiam de si, venas mem renkonte al vi, por rekonduki vin en la ŝafejon. Erarintaj filoj, forlasu vian memvolan ekzilon; direktu viajn paŝojn al la Patra domo: la Patro aletendas al vi Siajn brakojn kaj estas ĝiam preta festi vian revenon en la familion.”
 
 *Lamennais*
 
 “Malpacoj pro vortoj! malpacoj pro vortoj! ĝu vi
 
-ankoraŭ ne verþigis sufiĝe da sango? Æu estas ankoraŭ necese refajrigi la punbrulejojn? Oni diskutas pri la esprimoj; eterneco de suferoj, eterneco de punoj; ĝu vi do ne scias, ke tio, kion vi hodiaŭ komprenas kiel
+ankoraŭ ne verŝigis sufiĝe da sango? Æu estas ankoraŭ necese refajrigi la punbrulejojn? Oni diskutas pri la esprimoj; eterneco de suferoj, eterneco de punoj; ĝu vi do ne scias, ke tio, kion vi hodiaŭ komprenas kiel
 
 *eternecon*, ne havis la saman signifon ĝe la antikvuloj?
 
@@ -12320,7 +12316,7 @@ kaj per ĝia helpo neniu sincera homo komprenos alie la eternecon de l’ punoj.
 
 povas krei tian elementon, kapablan detrui liajn verkojn.
 
-Homano, homaro! ne plu penetrigu vian malbrilan rigardon en la profunda¼ojn de l’ Tero, por tie serĝi punojn; ploru, esperu, elpagu viajn kulpojn kaj rifuĝu en la ideon pri iu Dio intime bona, absolute potenca, esence justa.”
+Homano, homaro! ne plu penetrigu vian malbrilan rigardon en la profundaĵojn de l’ Tero, por tie serĝi punojn; ploru, esperu, elpagu viajn kulpojn kaj rifuĝu en la ideon pri iu Dio intime bona, absolute potenca, esence justa.”
 
 *Platono*.
 
@@ -12328,7 +12324,7 @@ Homano, homaro! ne plu penetrigu vian malbrilan rigardon en la profunda¼ojn de 
 
 kompromitas tiun ideon, lasante penetri en la Spiriton de la kreito, ke en ĝi tiu estas pli da kompatemo, mildeco, amo kaj vera justeco, ol kian vi konsentas al la Superega Estulo; vi eĝ nuligas la ideon pri la infero, farante ĝi tiun ridinda kaj neakceptebla por viaj kredoj, kia estas, por viaj koroj, la terurega spektaklo de l’ mezepokaj ekzekutistoj, punbrulejoj kaj turmentoj! Kiel! ĝu nun, kiam la tempo de l’ blindaj revenĝoj estas por ĝiam
 
-forviþita de la homaj leĝaroj, vi esperas ilin ideale konservi? Ho, kredu min, kredu min, fratoj per Dio kaj Jesuo-Kristo, aŭ rezignaciu pri la pereo, en viaj manoj, de ĝiuj viaj dogmoj prefere, ol pri ilia variemo; aŭ viajn dogmojn revivigu, elmetante ilin al la bonfaraj efluvoj, per kiuj la bonaj Spiritoj ilin nun surverþas. La ideo pri la infero kun ĝiaj ardaj fornegoj, kun ĝiaj kaldronegoj entenantaj ĝiam bolantan fluida¼on, povis esti tolerata, tio estas, pardoninda en fera jarcento; sed en la dek-naŭa ESTONTAJ SUFEROJ KAJ ØUOJ
+forviŝita de la homaj leĝaroj, vi esperas ilin ideale konservi? Ho, kredu min, kredu min, fratoj per Dio kaj Jesuo-Kristo, aŭ rezignaciu pri la pereo, en viaj manoj, de ĝiuj viaj dogmoj prefere, ol pri ilia variemo; aŭ viajn dogmojn revivigu, elmetante ilin al la bonfaraj efluvoj, per kiuj la bonaj Spiritoj ilin nun surverŝas. La ideo pri la infero kun ĝiaj ardaj fornegoj, kun ĝiaj kaldronegoj entenantaj ĝiam bolantan fluidaĵon, povis esti tolerata, tio estas, pardoninda en fera jarcento; sed en la dek-naŭa ESTONTAJ SUFEROJ KAJ ĜUOJ
 
 
 jarcento, ĝi jam nenio estas krom vana fantomo, taŭga maksimume, por timigi infanojn; cetere, kiam pli aĝaj, ĝi tiuj ne plu kredas tian fantomon. Persistante en tiu teruriga mitologio, vi naskas nekredemon, kaŭzon de
@@ -12341,7 +12337,7 @@ reflamigi, revivigi la veran punan sankcion, sub formoj konformaj al viaj moroj,
 
 “Kio estas, efektive, kulpulo? Tiu, kiu, per ia deklin-iĝo, per falsa movo de sia animo, sin deturnas de la celo de la Kreado, nome, de la harmonia kulturado de belo, de bono, idealigitaj de l’ homa pratipo, de l’ Dio-Homo, de Jesuo-Kristo.
 
-“Kio estas puno? Øi estas la natura sekvo de tiu
+“Kio estas puno? Ĝi estas la natura sekvo de tiu
 
 falsa movo; iomo da doloroj necesaj al tio, ke la homo abomenu sian kriplecon, per la provo de sufero. Puno
 
@@ -12360,26 +12356,26 @@ Oni penas admoni la homon al bono kaj deturni lin de
 malbono per allogo de rekompencoj kaj per timo al punoj;
 
 
-sed, se tiuj punoj estas prezentataj en tia maniero, ke la prudento rifuzas ilin kredi, ili do havas sur la homon nenian influon; kontraŭe, li ĝion forpuþos, nome la formon kaj la fundon. Se, male, oni prezentas al li la estontecon en logika maniero, li do ĝin jam ne forpuþas. Spiritismo donas al li tiun klarigon.
+sed, se tiuj punoj estas prezentataj en tia maniero, ke la prudento rifuzas ilin kredi, ili do havas sur la homon nenian influon; kontraŭe, li ĝion forpuŝos, nome la formon kaj la fundon. Se, male, oni prezentas al li la estontecon en logika maniero, li do ĝin jam ne forpuŝas. Spiritismo donas al li tiun klarigon.
 
 La doktrino pri la eterneco de suferoj, laŭ sia absoluta senco, faras el la Superega Estulo malpardoneman Dion.
 
-Æu estus logike diri, ke regnestro estas tre bona, tre korfavora, tre indulgema; ke li volas nur la feliĝon de siaj regat-oj, sed ke, samtempe, li estas ¼aluza, venĝema, neflekseble rigora, kaj ke li punas per akraj turmentegoj tri kvaronojn de siaj subuloj pro ia ofendo aŭ malobeo je liaj leĝoj, tiujn samajn homojn, kiuj eraris pro tio, ĝar ili ne konis tiujn leĝojn? Æu tio ne estus memkontraŭa¼o? Nu, ĝu Dio povus esti malpli bona, ol kia estus homo?
+Æu estus logike diri, ke regnestro estas tre bona, tre korfavora, tre indulgema; ke li volas nur la feliĝon de siaj regat-oj, sed ke, samtempe, li estas ĵaluza, venĝema, neflekseble rigora, kaj ke li punas per akraj turmentegoj tri kvaronojn de siaj subuloj pro ia ofendo aŭ malobeo je liaj leĝoj, tiujn samajn homojn, kiuj eraris pro tio, ĝar ili ne konis tiujn leĝojn? Æu tio ne estus memkontraŭaĵo? Nu, ĝu Dio povus esti malpli bona, ol kia estus homo?
 
-Ankoraŭ unu memkontraŭa¼o ekzistas ĝi tie. Æar Dio
+Ankoraŭ unu memkontraŭaĵo ekzistas ĝi tie. Æar Dio
 
 scias ĝion, Li tial sciis, kreante iun animon, ke ĝi eraros; ĝi estis do, de post sia ekesto, destinita al eterna malfeliĝo: ĝu tio estas ebla, laŭracia? Laŭ la doktrino pri la relativaj punoj ĝio estas klarigita. Dio ja sciis, ke tiu animo eraros, sed Li havigas al ĝi la rimedojn, por instruiĝi per sia propra sperto, per siaj propraj eraroj; estas necese, ke ĝi kompensu siajn erarojn, por sin pli firme teni ĝe la bono; sed la pordo de espero ne estas fermita al ĝi por ĝiam, kaj Dio la momenton de liberiĝo dependigas de la penoj, kiujn ĝi faras, por atingi tiun celon. Jen, kion ĝiu povas kompreni, kion la plej skrupula logiko povas akcepti. Se la estontaj suferoj estus prezentitaj el ĝi tiu vidpunkto, ekzistus multe malpli da skeptikuloj.
 
-La vorto *eterna * estas ofte uzata, en la vulgara parolo, kiel figuro, por esprimi ion longedaŭran, kies finon oni ne antaŭvidas, kvankam oni ja scias, ke tiu fino ekzistas. Ni diras, ekzemple, la eternaj glacioj de l’ altaj montoj, de l’ polusoj, kvankam ni scias, unuflanke, ke la fizika mondo eble finiĝos kaj, duaflanke, ke la stato de tiuj regionoj povas þanĝiĝi pro la normala delokiĝo de la akso aŭ pro ia kataklismo. “Eterna”, ĝi tie, ne signifas “ĝiama ĝis senfino”.
+La vorto *eterna * estas ofte uzata, en la vulgara parolo, kiel figuro, por esprimi ion longedaŭran, kies finon oni ne antaŭvidas, kvankam oni ja scias, ke tiu fino ekzistas. Ni diras, ekzemple, la eternaj glacioj de l’ altaj montoj, de l’ polusoj, kvankam ni scias, unuflanke, ke la fizika mondo eble finiĝos kaj, duaflanke, ke la stato de tiuj regionoj povas ŝanĝiĝi pro la normala delokiĝo de la akso aŭ pro ia kataklismo. “Eterna”, ĝi tie, ne signifas “ĝiama ĝis senfino”.
 
-Kiam ni suferas pro longedaŭra malsano, ni diras, ke nia doloro estas eterna; kio do eksterordinara estas en tio, ke Spiritoj, suferantaj jam de multaj jaroj, jarcentoj eĝ jar-ESTONTAJ SUFEROJ KAJ ØUOJ
+Kiam ni suferas pro longedaŭra malsano, ni diras, ke nia doloro estas eterna; kio do eksterordinara estas en tio, ke Spiritoj, suferantaj jam de multaj jaroj, jarcentoj eĝ jar-ESTONTAJ SUFEROJ KAJ ĜUOJ
 
 
-miloj, parolas en tia maniero? Ni precipe ne forgesu, ke, ĝar ilia malsupereco ne ebligas al ili vidi la ekstrema¼on de l’ vojo, ili tial kredas, ke ili por ĝiam suferados, kaj tio estas puno.
+miloj, parolas en tia maniero? Ni precipe ne forgesu, ke, ĝar ilia malsupereco ne ebligas al ili vidi la ekstremaĵon de l’ vojo, ili tial kredas, ke ili por ĝiam suferados, kaj tio estas puno.
 
-Cetere, la doktrino pri la materia fajro, la fornegoj kaj turmentoj, prenitaj el la Tartaro de l’ paganismo, estas hodiaŭ tute forlasita de la alta teologio; nur en lernejoj tiuj te-ruregaj alegoriaj bildoj estas ankoraŭ montrataj, kiel efektivaj reala¼oj, de iuj homoj pli fervoraj ol instruitaj; kaj tio ja riproĝinde, ĝar tiuj junaj imagemoj, tuj kiam ili estas liberiĝintaj de sia teruro, povos pligrandigi la nombron da nekredantoj. La teologio hodiaŭ rekonas, ke la vorto *fajro* estis uzata laŭ figura senco, kaj ke oni devas kompreni ĝin kiel fajron moralan (947). Tiuj, sekvintaj, kiel ni, la okazojn de la vivo kaj la transtombajn suferojn, per la komunika¼oj de la Spiritoj, povis konvinkiĝi, ke, kvankam tiuj suferoj estas neniel materiaj, ili tamen ne estas malpli akraj.
+Cetere, la doktrino pri la materia fajro, la fornegoj kaj turmentoj, prenitaj el la Tartaro de l’ paganismo, estas hodiaŭ tute forlasita de la alta teologio; nur en lernejoj tiuj te-ruregaj alegoriaj bildoj estas ankoraŭ montrataj, kiel efektivaj realaĵoj, de iuj homoj pli fervoraj ol instruitaj; kaj tio ja riproĝinde, ĝar tiuj junaj imagemoj, tuj kiam ili estas liberiĝintaj de sia teruro, povos pligrandigi la nombron da nekredantoj. La teologio hodiaŭ rekonas, ke la vorto *fajro* estis uzata laŭ figura senco, kaj ke oni devas kompreni ĝin kiel fajron moralan (947). Tiuj, sekvintaj, kiel ni, la okazojn de la vivo kaj la transtombajn suferojn, per la komunikaĵoj de la Spiritoj, povis konvinkiĝi, ke, kvankam tiuj suferoj estas neniel materiaj, ili tamen ne estas malpli akraj.
 
-Koncerne ties daŭron mem, iuj teologiistoj jam ekakceptas ĝin laŭ ĝia supre dirita limigita senco; kaj ili opinias, ke, efektive, la vorto *eterna* povas esti komprenata rilate al la suferoj mem, kiel rezultato de senþanĝa leĝo, kaj ne rilate al ilia aplikado al ĝiu individuo. En la tago, kiam la religio akceptos ĝi tiun interpreton, same kiel iujn aliajn, ankaŭ rezultintajn el la progreso de l’ lumo, ĝi revokos al si multe da elvojiĝintaj þafoj.
+Koncerne ties daŭron mem, iuj teologiistoj jam ekakceptas ĝin laŭ ĝia supre dirita limigita senco; kaj ili opinias, ke, efektive, la vorto *eterna* povas esti komprenata rilate al la suferoj mem, kiel rezultato de senŝanĝa leĝo, kaj ne rilate al ilia aplikado al ĝiu individuo. En la tago, kiam la religio akceptos ĝi tiun interpreton, same kiel iujn aliajn, ankaŭ rezultintajn el la progreso de l’ lumo, ĝi revokos al si multe da elvojiĝintaj ŝafoj.
 
 **Reviviĝo de la karno**
 
@@ -12387,7 +12383,7 @@ Koncerne ties daŭron mem, iuj teologiistoj jam ekakceptas ĝin laŭ ĝia supre 
 
 “Kiel vi volus, ke estu alie? Okazas al tiuj vortoj
 
-tio sama, kiel al aliaj, kiuj þajnas malsaĝaj en la okuloj de iuj personoj nur pro tio, ĝar ili estas prenataj
+tio sama, kiel al aliaj, kiuj ŝajnas malsaĝaj en la okuloj de iuj personoj nur pro tio, ĝar ili estas prenataj
 
 laŭlitere, kaj pro tiu motivo ili kondukas al nekredemo; sed donu al ili pli logikan interpreton, kaj la homoj, kiujn vi nomas liberpensuloj, ilin senpene akceptos, ĝar ja tiuj estas meditemaj homoj; efektive, pri tio ne eraru,
 
@@ -12404,7 +12400,7 @@ La doktrino pri la plureco de l’ ekzistadoj estas konforma al la justeco de Di
 
 “Evidente; tiu doktrino estas cetere rezultato de
 
-multaj aferoj, kiuj estas nerimarkitaj kaj kiuj estos post nelonge komprenataj laŭ ĝi tiu senco; oni baldaŭ konfesos, ke Spiritismo elstaras, sur ĝiu paþo, el la teksto mem de la Sanktaj Skriboj. La Spiritoj ne venas do renversi la religion, kiel kelkaj pensas; ili, kontraŭe, ĝnfirmas, ĝin sankcias per nerefuteblaj pruvoj; sed, ĝar venis la tempo ne plu uzi figuran parolon, tial ili esprimas sin sen iaj alegorioj kaj havigas al la aferoj tiel klaran kaj precizan signifon, ke ĝi tiu ne riskas falsan interpreton.
+multaj aferoj, kiuj estas nerimarkitaj kaj kiuj estos post nelonge komprenataj laŭ ĝi tiu senco; oni baldaŭ konfesos, ke Spiritismo elstaras, sur ĝiu paŝo, el la teksto mem de la Sanktaj Skriboj. La Spiritoj ne venas do renversi la religion, kiel kelkaj pensas; ili, kontraŭe, ĝnfirmas, ĝin sankcias per nerefuteblaj pruvoj; sed, ĝar venis la tempo ne plu uzi figuran parolon, tial ili esprimas sin sen iaj alegorioj kaj havigas al la aferoj tiel klaran kaj precizan signifon, ke ĝi tiu ne riskas falsan interpreton.
 
 Jen, kial estos baldaŭ pli da religiaj kaj kredantaj
 
@@ -12412,12 +12408,12 @@ personoj, ol hodiaŭ.”
 
 *Sankta Ludoviko. *
 
-La scienco pruvas, efektive, la neeblon de la reviviĝo de la karno laŭ la vulgara ideo. Se la resta¼oj de la homa korpo restus homogenaj, kvankam disaj kaj pulvoriĝintaj, oni konceptus ilian rekuniĝon post difinita tempo; sed tiel ne okazas. La korpo konsistas el pluraj elementoj, nome oksigeno, hidrogeno, nitrogeno, karbono k.a.; ĝe la putrado de la korpo, tiuj elementoj disiĝas kaj estas utiligataj por la formado de novaj korpoj; tiel, unu sama molekulo de karbono, ekzemple, estos parto de multaj miloj da malsamaj korpoj (ni parolas nur pri la homaj korpoj, ne enkalkulante ĝiujn bestajn); iu individuo eble havas en sia korpo molekul-ojn, apartenintajn al pratempaj homoj; tiuj samaj organaj molekuloj, kiujn vi sorbas en via nutrado, eble venas el la korpo de iu individuo, kiun vi konis, kaj tiel plu. Æar la materio ekzistas en limigita kvanto, kar ĝar ties transformiĝoj estas nelimigitaj, kiel do ĝiu el tiuj korpoj povus re-ESTONTAJ SUFEROJ KAJ ØUOJ
+La scienco pruvas, efektive, la neeblon de la reviviĝo de la karno laŭ la vulgara ideo. Se la restaĵoj de la homa korpo restus homogenaj, kvankam disaj kaj pulvoriĝintaj, oni konceptus ilian rekuniĝon post difinita tempo; sed tiel ne okazas. La korpo konsistas el pluraj elementoj, nome oksigeno, hidrogeno, nitrogeno, karbono k.a.; ĝe la putrado de la korpo, tiuj elementoj disiĝas kaj estas utiligataj por la formado de novaj korpoj; tiel, unu sama molekulo de karbono, ekzemple, estos parto de multaj miloj da malsamaj korpoj (ni parolas nur pri la homaj korpoj, ne enkalkulante ĝiujn bestajn); iu individuo eble havas en sia korpo molekul-ojn, apartenintajn al pratempaj homoj; tiuj samaj organaj molekuloj, kiujn vi sorbas en via nutrado, eble venas el la korpo de iu individuo, kiun vi konis, kaj tiel plu. Æar la materio ekzistas en limigita kvanto, kar ĝar ties transformiĝoj estas nelimigitaj, kiel do ĝiu el tiuj korpoj povus re-ESTONTAJ SUFEROJ KAJ ĜUOJ
 
 
 fariĝi per samaj elementoj? Tio estas materie neebla. Oni ne povas do laŭracie akcepti la reviviĝon de la karno alie, ol kiel figuron, kiu simbolas la reenkarniĝon; se estas tiel, ĝi havas nenion, kio ofendus la racion aŭ kontraŭus la asertojn de la scienco.
 
-Estas vero, ke, laŭ la dogmo, tiu reviviĝo okazos nur ĝe la fino de l’ tempoj, kaj, laŭ la spiritisma doktrino, ĝi okazas ĝiutage; sed, ĝu sur tiu bildo de l’ lasta juĝo ne estas ankaŭ granda, bela figuro, kuþanta, sub la alegorio-vualo, unu el tiuj senþanĝaj vera¼oj, nome tiun, laŭ kiu ne plu ekzistos skeptikuloj, kiam ĝi ricevos sian ĝustan signifon?
+Estas vero, ke, laŭ la dogmo, tiu reviviĝo okazos nur ĝe la fino de l’ tempoj, kaj, laŭ la spiritisma doktrino, ĝi okazas ĝiutage; sed, ĝu sur tiu bildo de l’ lasta juĝo ne estas ankaŭ granda, bela figuro, kuŝanta, sub la alegorio-vualo, unu el tiuj senŝanĝaj veraĵoj, nome tiun, laŭ kiu ne plu ekzistos skeptikuloj, kiam ĝi ricevos sian ĝustan signifon?
 
 Oni bonvolu mediti pri la spiritisma teorio, rilata al la estonteco de la animoj kaj al ties sorto post la provoj, kiujn ili spertas: oni konstatos, ke, escepte de la samtempeco, la juĝo, ilndamnanta aŭ senkulpiganta, ne estas ia fikcio, kiel pensas la nekredemuloj. Ni ankoraŭ rimarkigu, ke ĝi estas la konsekvenco de l’ plureco de la loĝataj mondoj, aserto hodiaŭ sendiskute akceptata, dum, laŭ la doktrino pri la mondfina juĝo, la Tero estas supozata la sola loĝata mondo.
 
@@ -12460,14 +12456,14 @@ la personoj ilin demandantaj; kiam tiuj personoj estas tute poseditaj de iaj ide
 
 “Kiam ili estas malsuperaj kaj ne tute liberaj de la
 
-materio, ili konservas parton de siaj ideoj kunportitaj el la Tero kaj esprimas siajn impresojn per vortoj al ili familiaraj. Ili troviĝas en medio, kiu apenaŭ ebligas al ili sondi la estontecon; jen, kial la vagantaj aŭ la antaŭ ESTONTAJ SUFEROJ KAJ ØUOJ
+materio, ili konservas parton de siaj ideoj kunportitaj el la Tero kaj esprimas siajn impresojn per vortoj al ili familiaraj. Ili troviĝas en medio, kiu apenaŭ ebligas al ili sondi la estontecon; jen, kial la vagantaj aŭ la antaŭ ESTONTAJ SUFEROJ KAJ ĜUOJ
 
 
 nelonge elkarniĝintaj Spiritoj parolas, kiel ili probable parolis dum sia vivo. *Infero * povas esti tradukita kiel vivo plena de treege penigaj suferoj, kun *necerteco * pri alia pli bona vivo; *purgatorio*, kiel vivo ankaŭ plena de suferoj, sed kun konscio pri pli bona estonteco. Kiam vi spertas grandan doloron, ĝu vi ne diras ankaŭ, ke vi suferas tiel, kiel kondamnito al infero? Tio estas nenio krom vortoj, ĝiam uzataj en figura senco.”
 
 *1014. Kion oni komprenu kiel “turmentatan animon”? *
 
-“Øi estas erarvaganta kaj suferanta animo, necerta
+“Ĝi estas erarvaganta kaj suferanta animo, necerta
 
 pri sia estonteco, kaj al kiu vi povas havigi konsolon, kiun ĝi petas, venante al vi.” (664)
 
@@ -12492,13 +12488,13 @@ Tio sama okazas kun aliaj analogaj esprimoj, ekzemple: urbo de l’ floroj, urbo
 
 kiel figuroj, ĝu kelkafoje pro tio, ke ili nescias la realecon de la aferoj kaj eĝ la plej elementajn sciencajn konojn.
 
-Laŭ la malvasta ideo, kiun oni iam havis pri la lokoj por punoj kaj rekompencoj, kaj precipe laŭ la opinio, ke la Tero estas la centro de la universo, ke la ĝielo estas arka¼o kaj ke ekzistas iu regiono de la steloj, oni lokis *la ĝielon* *supren kaj la inferon malsupren *(33); de tiu koncepto originis la esprimoj: supreniri al la ĝielo, esti en la plej alta el la ĝieloj; esti defaligita en la inferojn, k.a. Hodiaŭ, kiam la sciento pruvis, ke la Tero estas nenio alia ol unu el la plej malgrandaj mondoj, sen ia aparta graveco, meze de milionoj da aliaj; kiam ĝi priskribis la historion de ties formado kaj difinis ties strukturon; kiam ĝi pruvis, ke la spaco estas senlima, kaj ke ekzistas nek supro nek malsupro en la universo, estis necese rezigni loki la ĝielon super la nubojn kaj la inferon en la profunda¼ojn. Rilate al la purgatorio, neniu loko estis al ĝi asignita. Estis destinita al Spiritismo la rolo doni pri ĝiuj tiuj aferoj la klarigon plej racian, plej grandiozan kaj santempe plej konsolan por la homaro. Ni povas do diri, ke ni portas en ni mem nian inferon kaj nian paradizon; nian purgatorion ni trovas en la enkarniĝado, en niaj enkorpaj aŭ fizikaj vivoj.
+Laŭ la malvasta ideo, kiun oni iam havis pri la lokoj por punoj kaj rekompencoj, kaj precipe laŭ la opinio, ke la Tero estas la centro de la universo, ke la ĝielo estas arkaĵo kaj ke ekzistas iu regiono de la steloj, oni lokis *la ĝielon* *supren kaj la inferon malsupren *(33); de tiu koncepto originis la esprimoj: supreniri al la ĝielo, esti en la plej alta el la ĝieloj; esti defaligita en la inferojn, k.a. Hodiaŭ, kiam la sciento pruvis, ke la Tero estas nenio alia ol unu el la plej malgrandaj mondoj, sen ia aparta graveco, meze de milionoj da aliaj; kiam ĝi priskribis la historion de ties formado kaj difinis ties strukturon; kiam ĝi pruvis, ke la spaco estas senlima, kaj ke ekzistas nek supro nek malsupro en la universo, estis necese rezigni loki la ĝielon super la nubojn kaj la inferon en la profundaĵojn. Rilate al la purgatorio, neniu loko estis al ĝi asignita. Estis destinita al Spiritismo la rolo doni pri ĝiuj tiuj aferoj la klarigon plej racian, plej grandiozan kaj santempe plej konsolan por la homaro. Ni povas do diri, ke ni portas en ni mem nian inferon kaj nian paradizon; nian purgatorion ni trovas en la enkarniĝado, en niaj enkorpaj aŭ fizikaj vivoj.
 
 *1017. Laŭ kiu senco ni komprenu jenajn vortojn de* *la Kristo: Mia regno ne estas el ĝi tiu mondo?(34)*
 
 “Respondante tiel, la Kristo parolis figure. Li volis diri, ke li regnas nur en la puraj, sinforgesemaj koroj.
 
-Li estas ĝie, kie superstaras amo al bono; sed la homoj avidaj al la ĝimondaj a¼oj kaj algluiĝintaj al la teraj hava¼oj ne estas kun li.”
+Li estas ĝie, kie superstaras amo al bono; sed la homoj avidaj al la ĝimondaj aĵoj kaj algluiĝintaj al la teraj havaĵoj ne estas kun li.”
 
 *1018. Æu la regno de bono povos iam ekesti sur la* *Tero? *
 
@@ -12513,13 +12509,13 @@ kaj justeco, fontoj de bono kaj feliĝo. Per la morala progreso kaj per la prakt
 
 “La aliiĝo de la homaro estas antaŭdirita, kaj vi
 
-nun alvenas al tiu momento, kiun plirapidigas ĝiuj homoj, kunhelpantaj por la progreso; tiu aliiĝo okazos per la enkarniĝado de pli bonaj Spiritoj, kiuj konsistigos sur la Tero novan generacion. Tiam, la Spiritoj de la malbonaj, kiujn la morto ĝiutage falĝadas, kaj ĝiuj, kiuj provas haltigi la iradon de la aferoj, estos de tie forpuþitaj, ĝar ili nekonvene sidus inter virtuloj, kies feliĝon ili maltran-kviligus. Tiuj iros en novajn, malpli progresintajn mondojn, plenumi *penigajn* misiojn, en kiuj ili laboros por la progreso de siaj ankoraŭ pli malaltrangaj fratoj. Æu vi ne vidas, en tiu elpelo el la aliiĝinta Tero, la mirbelan figuron de la *perdita paradizo*, kaj, en la homo, veninta sur la Teron en tiaj kondiĝoj, kunportanta la ĝermon de siaj pasioj kaj la postesignojn de sia primitiva malsupereco, la ne malpli belan figuron de la *origina peko*? La origina peko, rigardata el ĝi tiu vidpunkto, estas kaŭzita de la ankoraŭ neperfekta naturo de la homo, kiu, tiel, respondas nur por si kaj por siaj propraj eraroj, kaj ne por tiuj de siaj prapatroj.
+nun alvenas al tiu momento, kiun plirapidigas ĝiuj homoj, kunhelpantaj por la progreso; tiu aliiĝo okazos per la enkarniĝado de pli bonaj Spiritoj, kiuj konsistigos sur la Tero novan generacion. Tiam, la Spiritoj de la malbonaj, kiujn la morto ĝiutage falĝadas, kaj ĝiuj, kiuj provas haltigi la iradon de la aferoj, estos de tie forpuŝitaj, ĝar ili nekonvene sidus inter virtuloj, kies feliĝon ili maltran-kviligus. Tiuj iros en novajn, malpli progresintajn mondojn, plenumi *penigajn* misiojn, en kiuj ili laboros por la progreso de siaj ankoraŭ pli malaltrangaj fratoj. Æu vi ne vidas, en tiu elpelo el la aliiĝinta Tero, la mirbelan figuron de la *perdita paradizo*, kaj, en la homo, veninta sur la Teron en tiaj kondiĝoj, kunportanta la ĝermon de siaj pasioj kaj la postesignojn de sia primitiva malsupereco, la ne malpli belan figuron de la *origina peko*? La origina peko, rigardata el ĝi tiu vidpunkto, estas kaŭzita de la ankoraŭ neperfekta naturo de la homo, kiu, tiel, respondas nur por si kaj por siaj propraj eraroj, kaj ne por tiuj de siaj prapatroj.
 
 “Vi ĝiuj, kredantaj kaj bonvolemaj homoj, kunhelpu
 
 do fervore kaj kuraĝe, ĝe la granda klopodado por la
 
-homara rebonigo, ĝar vi centoble rikoltos el la grajno, kiun vi semos. Ve al tiuj, kiuj fermas siajn okulojn al la lumo, ĝar ili tiel preparas al si longajn jarcentojn da mallumo kaj da disreviĝoj; ve al tiuj, kiuj konsistigas ĝiujn siajn plezurojn el la ĝimondaj hava¼oj, ĝar ili spertos pli da mankoj, ol kiom da ĝuoj ili havis; precipe, ve al la egoistoj, ĝar ili trovos neniun, kiu helpos ilin porti la þarĝon de siaj mizeroj.”
+homara rebonigo, ĝar vi centoble rikoltos el la grajno, kiun vi semos. Ve al tiuj, kiuj fermas siajn okulojn al la lumo, ĝar ili tiel preparas al si longajn jarcentojn da mallumo kaj da disreviĝoj; ve al tiuj, kiuj konsistigas ĝiujn siajn plezurojn el la ĝimondaj havaĵoj, ĝar ili spertos pli da mankoj, ol kiom da ĝuoj ili havis; precipe, ve al la egoistoj, ĝar ili trovos neniun, kiu helpos ilin porti la ŝarĝon de siaj mizeroj.”
 
 *_____________ Sankta Ludoviko. *
 
@@ -12530,13 +12526,13 @@ homara rebonigo, ĝar vi centoble rikoltos el la grajno, kiun vi semos. Ve al ti
 
 La homo, kiu, pri la tera magnetismo, konus nur
 
-la movojn de l’ magnetigitaj anasetoj, manovrantaj sur la akvo de lavovazo, apenaŭ povus kompreni, ke tiu ludilo entenus la sekreton pri la mekanismo de l’ universo kaj pri la movado de la mondoj. Tio sama okazas al tiu, kiu pri Spiritismo konus nur la movadon de l’ tabloj; li vidas tie nenion alian ol amuzon, familian tempopasigilon, kaj ne komprenas, ke tiu fenomeno, tiel simplas kaj vulgara, konata de la antikvuloj kaj eĝ de l’ duonsovaĝaj popoloj, povas esti ligita kun la plej gravaj demandoj de l’ socia ordo. Por supra¼a observanto, efektive, kian rilaton
+la movojn de l’ magnetigitaj anasetoj, manovrantaj sur la akvo de lavovazo, apenaŭ povus kompreni, ke tiu ludilo entenus la sekreton pri la mekanismo de l’ universo kaj pri la movado de la mondoj. Tio sama okazas al tiu, kiu pri Spiritismo konus nur la movadon de l’ tabloj; li vidas tie nenion alian ol amuzon, familian tempopasigilon, kaj ne komprenas, ke tiu fenomeno, tiel simplas kaj vulgara, konata de la antikvuloj kaj eĝ de l’ duonsovaĝaj popoloj, povas esti ligita kun la plej gravaj demandoj de l’ socia ordo. Por supraĵa observanto, efektive, kian rilaton
 
 povas havi turniĝanta tablo kun la moralo kaj la
 
 estonteco de la homaro? Sed, kiu ajn pripensas la aferon, tiu memoras, ke el simpla bolpoto, kie akvo bolas kaj kies kovrilo leviĝas, bolpoto, kie akvo tute same bolis en ĝiuj tempoj, naskiĝis la potenca motoro, per kiu la homo hodiaŭ trakuras la spacon kaj kvazaŭ nuligas dis-tancojn. Nu! vi, kiuj kredas nenion trans la materia
 
-mondo, eksciu, ke el tiu tablo, kiu turniĝas kaj vekas viajn malþatajn ridetojn, elkreskis tuta scienco kaj aperis la solvo de problemoj, kiujn nenia filozofio iam antaŭe kapablis respondi. Pri ĝi tio mi turnas min al ĝiuj
+mondo, eksciu, ke el tiu tablo, kiu turniĝas kaj vekas viajn malŝatajn ridetojn, elkreskis tuta scienco kaj aperis la solvo de problemoj, kiujn nenia filozofio iam antaŭe kapablis respondi. Pri ĝi tio mi turnas min al ĝiuj
 
 sinceraj kontraŭuloj kaj petas ilin diri, ĝu ili donis al si la penon studi tion, kion ili kritikas; ĝar, laŭ bona logiko, kritiko valoras nur tiam, kiam la kritikanto konas la KONKLUDO
 
@@ -12547,7 +12543,7 @@ oni ne sondis per la sekcilo de skrupula observanto, ne estas kritiki, sed montr
 
 kompatindan ideon pri la juĝokapablo de l’ kritikanto.
 
-Se ni estus prezentinta ĝi tiun filozofion kiel farita¼on de iu homa cerbo, ĝi certe trovus malpli da malþato kaj ricevus la honoron esti ekzamenata de tiuj, kiuj arogas al si gvidi la publikan opinion; sed, ĝar ĝi venas de la Spiritoj, kia absurdo! ĝi apenaŭ indas ekrigardon; oni ĝin juĝas laŭ ĝia titolo, same kiel la fabla simio taksis nuksojn laŭ ties þelo. Ne konsideru, se vi volas, la originon: supozu, ke ĝi tiu *libro * estas verko de iu homo, kaj, ĝin *serioze * leginte, diru, el la fundo de via animo kaj konscienco, ĝu vi tie trovas ion mokindan.
+Se ni estus prezentinta ĝi tiun filozofion kiel faritaĵon de iu homa cerbo, ĝi certe trovus malpli da malŝato kaj ricevus la honoron esti ekzamenata de tiuj, kiuj arogas al si gvidi la publikan opinion; sed, ĝar ĝi venas de la Spiritoj, kia absurdo! ĝi apenaŭ indas ekrigardon; oni ĝin juĝas laŭ ĝia titolo, same kiel la fabla simio taksis nuksojn laŭ ties ŝelo. Ne konsideru, se vi volas, la originon: supozu, ke ĝi tiu *libro * estas verko de iu homo, kaj, ĝin *serioze * leginte, diru, el la fundo de via animo kaj konscienco, ĝu vi tie trovas ion mokindan.
 
 II
 
@@ -12557,24 +12553,24 @@ materialismo; ne estas do mirige, ke ĝi havas kiel
 
 kontraŭbatalantojn la materialistojn; sed, ĝar materialismo estas doktrino, kiun oni apenaŭ kuraĝas
 
-konfesi – pruvo, ke ĝiaj adeptoj ne havas tre firmajn konvjn kaj ke ilin superpotencas ilia konscienco –, tiel ĝi svras per la mantelo de l’ racio kaj de la scienco; kaj, stranga afero, la plej skeptikaj ja parolas en la nomo de la religio, kiun ili ne konas, nek komprenas pli bone ol Spiritismon. Ilia celpunkto estas precipe la *mireginda¼oj * kaj la *supernatura¼oj*, kiujn ili ne akceptas; nu, laŭ ilia opinio, ĝar Spiritismo baziĝas sur mireginda¼oj, tial ĝi povas esti nenio alia ol ridinda supozo. Ili ne pripensas, ke, senkondiĝe kondamnante mireginda¼ojn
+konfesi – pruvo, ke ĝiaj adeptoj ne havas tre firmajn konvjn kaj ke ilin superpotencas ilia konscienco –, tiel ĝi svras per la mantelo de l’ racio kaj de la scienco; kaj, stranga afero, la plej skeptikaj ja parolas en la nomo de la religio, kiun ili ne konas, nek komprenas pli bone ol Spiritismon. Ilia celpunkto estas precipe la *miregindaĵoj * kaj la *supernaturaĵoj*, kiujn ili ne akceptas; nu, laŭ ilia opinio, ĝar Spiritismo baziĝas sur miregindaĵoj, tial ĝi povas esti nenio alia ol ridinda supozo. Ili ne pripensas, ke, senkondiĝe kondamnante miregindaĵojn
 
-kaj supernatura¼ojn, ili do kondamnas ankaŭ la religion; efektive, la religio estas fondita sur la revelacio kaj la mirakloj; nu, kio estas revelacio krom eksterhomaj
+kaj supernaturaĵojn, ili do kondamnas ankaŭ la religion; efektive, la religio estas fondita sur la revelacio kaj la mirakloj; nu, kio estas revelacio krom eksterhomaj
 
-komunika¼oj? Æiuj aŭtoroj de sanktaj verkoj, ekde Moseo, parolis pri tiaj komunika¼oj. Kio estas mirakloj krom miregindaj kaj supernaturaj faktoj plej altgradaj, ĝar,
+komunikaĵoj? Æiuj aŭtoroj de sanktaj verkoj, ekde Moseo, parolis pri tiaj komunikaĵoj. Kio estas mirakloj krom miregindaj kaj supernaturaj faktoj plej altgradaj, ĝar,
 
 
 laŭ la liturgia senco, ili estas nuligo de la leĝoj de l’
 
-Naturo? Malakceptante mireginda¼ojn kaj supernatura¼ojn, la materialistoj malakceptas do la bazojn mem de l’ religio. Sed ne el ĝi tiu vidpunkto ni rigardu la demandon.
+Naturo? Malakceptante miregindaĵojn kaj supernaturaĵojn, la materialistoj malakceptas do la bazojn mem de l’ religio. Sed ne el ĝi tiu vidpunkto ni rigardu la demandon.
 
-Ne tuþas Spiritismon ekzameni, ĝu fariĝas aŭ ne fariĝas mirakoj, tio estas, ĝu Dio povas, en iuj okazoj, nuligi la eternajn leĝojn, laŭ kiuj la universo estas regata; ĝi tie, ĝi lasas plenan liberecon de kredo; ĝi asertas kaj pruvas, ke la fenomenoj, sur kiuj ĝi sin bazas, de
+Ne tuŝas Spiritismon ekzameni, ĝu fariĝas aŭ ne fariĝas mirakoj, tio estas, ĝu Dio povas, en iuj okazoj, nuligi la eternajn leĝojn, laŭ kiuj la universo estas regata; ĝi tie, ĝi lasas plenan liberecon de kredo; ĝi asertas kaj pruvas, ke la fenomenoj, sur kiuj ĝi sin bazas, de
 
-supernatura¼oj havas nur þajnon; ili þajnas supernaturaj, en la okuloj de iuj homoj, nur pro tio, ke ili estas surprize strangaj kaj troviĝas ekster la rondo de l’ konataj faktoj; se ili ne estas pli supernaturaj ol iu ajn el la fenomenoj, kies solvon la hodiaŭa scienco donas kaj kiuj þajnis
+supernaturaĵoj havas nur ŝajnon; ili ŝajnas supernaturaj, en la okuloj de iuj homoj, nur pro tio, ke ili estas surprize strangaj kaj troviĝas ekster la rondo de l’ konataj faktoj; se ili ne estas pli supernaturaj ol iu ajn el la fenomenoj, kies solvon la hodiaŭa scienco donas kaj kiuj ŝajnis
 
 miregigaj en aliaj epokoj. Æiuj spiritismaj fenomenoj, *senescepte*, estas rezultatoj de ĝeneralaj leĝoj; ili konigas al ni unu el la potencoj de l’ Naturo, potencon ĝis hodiaŭ nekonatan aŭ, pli bone dirite, nekomprenatan; sed la
 
-observado pruvas, ke ĝi troviĝas en la kadro de naturaj aferoj. Spiritismo staras do sur mireginda¼oj kaj supernatura¼oj malpli efektive ol la religio mem; la homoj, ĝin ĝe tiu flanko atakantaj, ĝin do ne konas, kaj eĝ, se ili estus la plej kleraj homoj en la mondo, ni ja dirus al ili: se via scienco, kiu instruis al vi tiom da aferoj, ne diris al vi, ke la regno de la Naturo estas senlima, vi estas do nur parte kleraj.
+observado pruvas, ke ĝi troviĝas en la kadro de naturaj aferoj. Spiritismo staras do sur miregindaĵoj kaj supernaturaĵoj malpli efektive ol la religio mem; la homoj, ĝin ĝe tiu flanko atakantaj, ĝin do ne konas, kaj eĝ, se ili estus la plej kleraj homoj en la mondo, ni ja dirus al ili: se via scienco, kiu instruis al vi tiom da aferoj, ne diris al vi, ke la regno de la Naturo estas senlima, vi estas do nur parte kleraj.
 
 III
 
@@ -12587,9 +12583,9 @@ nome estas pli malutila?
 
 Iuj homoj, cetere el la plej skeptikaj, arogas al si
 
-esti apostoloj de l’ frateco kaj de l’ progreso; sed frateco kuntrenas abnegacion, rezignon je la personeco; ĝe vera frateco, fiero estas anomalio. Per kia rajto vi altrudas aferon al persono, al kiu vi asertas, ke ĝio finiĝas ĝe la morto, ke, eble morgaŭ, li estos nenio alia, ol malnova elartikigita maþino, for¼etita en rubejon? Kian motivon tiu havas por altrudi al si ian sindetenon? Æu ne estas pli nature, ke, dum la kadukaj momentoj, kiujn vi
+esti apostoloj de l’ frateco kaj de l’ progreso; sed frateco kuntrenas abnegacion, rezignon je la personeco; ĝe vera frateco, fiero estas anomalio. Per kia rajto vi altrudas aferon al persono, al kiu vi asertas, ke ĝio finiĝas ĝe la morto, ke, eble morgaŭ, li estos nenio alia, ol malnova elartikigita maŝino, forĵetita en rubejon? Kian motivon tiu havas por altrudi al si ian sindetenon? Æu ne estas pli nature, ke, dum la kadukaj momentoj, kiujn vi
 
-konsentas al li, ke li penas vivi kiel eble plej bone? El tio naskiĝas la deziro multe posedi, por pli bone ĝui; el tiu deziro elkreskas envio kontraŭ tiuj, posedantaj pli ol li; kaj de tiu envio ĝis la deziro friponi la aliulajn hava¼ojn estas nur unu paþo. Kio lin retenas? Æu la leĝo?
+konsentas al li, ke li penas vivi kiel eble plej bone? El tio naskiĝas la deziro multe posedi, por pli bone ĝui; el tiu deziro elkreskas envio kontraŭ tiuj, posedantaj pli ol li; kaj de tiu envio ĝis la deziro friponi la aliulajn havaĵojn estas nur unu paŝo. Kio lin retenas? Æu la leĝo?
 
 sed la leĝo ne ampleksas ĝiajn okazojn. Æu vi diros, ke lin bridas la konscienco, la devosento? Æu tiu ĝi sento havus ian pravon de ekzisto ĝe la kredo, ke ĝio finiĝas kun la vivo? Æe ĝi tiu kredo, unu sola maksimo estas
 
@@ -12606,20 +12602,20 @@ La progreso de la homaro havas sian principon en
 
 la aplikado de l’ leĝo de justeco, amo kaj karitato; tiu leĝo baziĝas sur la certeco pri estonteco; se vi elprenas el ĝi tiun certecon, vi fortiras do ĝian fundamentan
 
-þtonon. El tiu leĝo originas ĝiuj ceteraj, ĝar ĝi entenas ĝiujn kondiĝojn de la homa feliĝo; nur ĝi kapablas ripari la difektojn de la socio, kaj la homo povas konstati, komparante tempojn kaj *popolojn*, kiel pliboniĝas lia kondiĝo, laŭgrade kiel tiu leĝo estas pli bone komprenata kaj praktikata. Se parta, nekompleta aplikado naskas
+ŝtonon. El tiu leĝo originas ĝiuj ceteraj, ĝar ĝi entenas ĝiujn kondiĝojn de la homa feliĝo; nur ĝi kapablas ripari la difektojn de la socio, kaj la homo povas konstati, komparante tempojn kaj *popolojn*, kiel pliboniĝas lia kondiĝo, laŭgrade kiel tiu leĝo estas pli bone komprenata kaj praktikata. Se parta, nekompleta aplikado naskas
 
-realan bonon, kio fariĝos tiam, kiam ĝi estos la bazo de ĝiuj sociaj normoj! Æu tio estas ebla? Jes; ĝar, se la homo faris dek paþojn, li do povas fari dudek, kaj tiel plu. Ni jam vidas iom post iom estingiĝi la interpopolan antipation; la baroj, apartigintaj la popolojn, malleviĝas antaŭ la civilizacio; la popoloj premas al si reciproke la manojn, de unu al la dua ekstremo de la mondo; pli
+realan bonon, kio fariĝos tiam, kiam ĝi estos la bazo de ĝiuj sociaj normoj! Æu tio estas ebla? Jes; ĝar, se la homo faris dek paŝojn, li do povas fari dudek, kaj tiel plu. Ni jam vidas iom post iom estingiĝi la interpopolan antipation; la baroj, apartigintaj la popolojn, malleviĝas antaŭ la civilizacio; la popoloj premas al si reciproke la manojn, de unu al la dua ekstremo de la mondo; pli
 
-granda justeco direktas la internaciajn leĝojn; militoj ĝiam plimaloftiĝas kaj ne forigas la senton de humaneco; ekstaras unuformeco inter la rilatoj; la distingoj pri rasoj kaj kastoj forviþiĝas, kaj la malsamkredaj homoj silentigas la konvenciojn pri sektoj, por komuna adorado je unu sola Dio. Ni parolas pri la popoloj, irantaj en la unua vico de l’ civilizacio (789-793). En ĝiuj tiuj rilatoj oni troviĝas ankoraŭ tre malproksime de la perfekteco; oni devas ankoraŭ eldetrui grandan nombron da kadukaj ruinoj, ĝis formalaperos la lastaj postesignoj de barbareco; sed, ĝu tiuj ruinoj povos elteni la nerezisteblan potencon de l’ progreso, tiun vivan forton, kiu estas mem leĝo de l’ Naturo? Se la nuna generacio pli evoluis ol la
+granda justeco direktas la internaciajn leĝojn; militoj ĝiam plimaloftiĝas kaj ne forigas la senton de humaneco; ekstaras unuformeco inter la rilatoj; la distingoj pri rasoj kaj kastoj forviŝiĝas, kaj la malsamkredaj homoj silentigas la konvenciojn pri sektoj, por komuna adorado je unu sola Dio. Ni parolas pri la popoloj, irantaj en la unua vico de l’ civilizacio (789-793). En ĝiuj tiuj rilatoj oni troviĝas ankoraŭ tre malproksime de la perfekteco; oni devas ankoraŭ eldetrui grandan nombron da kadukaj ruinoj, ĝis formalaperos la lastaj postesignoj de barbareco; sed, ĝu tiuj ruinoj povos elteni la nerezisteblan potencon de l’ progreso, tiun vivan forton, kiu estas mem leĝo de l’ Naturo? Se la nuna generacio pli evoluis ol la
 
-pasinta, kial do tiu, kiu nin sekvos, ne estos pli altnivela ol la nia? Øi estos ja supera, pro la potenco de la aferoj; unue, ĝar kun la generacioj ĝiutage estingiĝas kelkaj probatalantoj de malnovaj ekscesoj, kaj tiel la socio iom post iom estiĝos el novaj elementoj, jam ne havantaj la KONKLUDO
+pasinta, kial do tiu, kiu nin sekvos, ne estos pli altnivela ol la nia? Ĝi estos ja supera, pro la potenco de la aferoj; unue, ĝar kun la generacioj ĝiutage estingiĝas kelkaj probatalantoj de malnovaj ekscesoj, kaj tiel la socio iom post iom estiĝos el novaj elementoj, jam ne havantaj la KONKLUDO
 
 
-kadukajn antaŭjuĝojn; due, ĝar la homo, celante la progreson, studas la barojn kaj penas ilin faligi. Æar la progresa movado estas neneigebla, tial la estonta progreso ne povus esti duba. La homo volas esti feliĝa, tio estas natura; nu, li klopodas por la progreso, nur por pliigi la kvanton de sia feliĝo, ĝar, sen tio, la progreso havus nenian celon; kie estus progreso por li, se tiu progreso ne plibonigus lian pozicion? Sed, kiam la homo posedos la kvanton da ĝuoj, kiujn la intelekta progreso povas havigi al li, tiam li rimarkos, ke lia feliĝo ne estas kompleta; li konstatos, ke tiu feliĝo estas neebla sen la certeco de la sociaj interrilatoj, kaj ke tiun certecon li ne povas trovi aliloke, ol en la morala progreso; sekve, pro la potenco de la aferoj, li mem puþos la progreson sur tiu vojo, kaj Spiritismo proponos al li la plej povan helpilon por tiu celo.
+kadukajn antaŭjuĝojn; due, ĝar la homo, celante la progreson, studas la barojn kaj penas ilin faligi. Æar la progresa movado estas neneigebla, tial la estonta progreso ne povus esti duba. La homo volas esti feliĝa, tio estas natura; nu, li klopodas por la progreso, nur por pliigi la kvanton de sia feliĝo, ĝar, sen tio, la progreso havus nenian celon; kie estus progreso por li, se tiu progreso ne plibonigus lian pozicion? Sed, kiam la homo posedos la kvanton da ĝuoj, kiujn la intelekta progreso povas havigi al li, tiam li rimarkos, ke lia feliĝo ne estas kompleta; li konstatos, ke tiu feliĝo estas neebla sen la certeco de la sociaj interrilatoj, kaj ke tiun certecon li ne povas trovi aliloke, ol en la morala progreso; sekve, pro la potenco de la aferoj, li mem puŝos la progreson sur tiu vojo, kaj Spiritismo proponos al li la plej povan helpilon por tiu celo.
 
 V
 
-La homoj, kiuj diras, ke la spiritismaj kredoj minacas invadi la mondon, proklamas, per siaj propraj paroloj, ties potencon, ĝar la senbaza kaj nelogika ideo ne povus fariĝi universala; se Spiritismo ĝie enradikiĝas, se ĝi varbas siajn anojn precipe en la instruitaj klasoj, kiel ĝiu rekonas, ĝi do havas veron kiel fundamenton. Kontraŭ tiu tendenco ĝiaj penoj de ĝiaj kalumniantoj estos vana, kaj pruvo pri tio estas, ke la mokþlimo, kiun ili penadis sputi sur ĝin, anstataŭ haltigi ĝian progresadon, laŭþajne ĝin refreþigis. Tiu rezultato plene pravigas tion, kion diris la Spiritoj: “Ne maltrankviliĝu pro kontraŭstaro; ĝio, kion oni faros kontraŭ vi, estos nur profito por vi, kaj *viaj plej obstinaj kontraŭuloj pretervole servos al* *la afero*. La malvolonto de la homoj ne povus superforti la volon de Dio.”
+La homoj, kiuj diras, ke la spiritismaj kredoj minacas invadi la mondon, proklamas, per siaj propraj paroloj, ties potencon, ĝar la senbaza kaj nelogika ideo ne povus fariĝi universala; se Spiritismo ĝie enradikiĝas, se ĝi varbas siajn anojn precipe en la instruitaj klasoj, kiel ĝiu rekonas, ĝi do havas veron kiel fundamenton. Kontraŭ tiu tendenco ĝiaj penoj de ĝiaj kalumniantoj estos vana, kaj pruvo pri tio estas, ke la mokŝlimo, kiun ili penadis sputi sur ĝin, anstataŭ haltigi ĝian progresadon, laŭŝajne ĝin refreŝigis. Tiu rezultato plene pravigas tion, kion diris la Spiritoj: “Ne maltrankviliĝu pro kontraŭstaro; ĝio, kion oni faros kontraŭ vi, estos nur profito por vi, kaj *viaj plej obstinaj kontraŭuloj pretervole servos al* *la afero*. La malvolonto de la homoj ne povus superforti la volon de Dio.”
 
 Per Spiritismo la homaro ja komencos novan fazon,
 
@@ -12636,7 +12632,7 @@ strangeco de la okazantaj fenomenoj; la dua, tiu de l’
 
 rezonado kaj de l’ filozofio; la tria, tiu de aplikado kaj de la rezultatoj. La fazo de scivolo forpasis; scivolo estas nedaŭra: kiam ĝi estas kontentigita, oni flanken metas la objekton, por ekpreni alian; tio sama ne okazas al io, kio sin turnas al la serioza pensado kaj al la prudento.
 
-La dua fazo jam komenciĝis, kaj la tria ĝi tiun nepre sekvos. Spiritismo progresis precipe, de kiam ĝi komencis esti pli bone komprenata en sia intima esenco, de kiam oni vidis ĝian gravecon, ĝar ĝi tuþas la plej senteman punkton de la homo, nome la feliĝon, eĝ en ĝi tiu mondo; jen la kaŭzo de ĝia disvastiĝado, la sekreto de la forto, kiu kondukos ĝin al triumfo.
+La dua fazo jam komenciĝis, kaj la tria ĝi tiun nepre sekvos. Spiritismo progresis precipe, de kiam ĝi komencis esti pli bone komprenata en sia intima esenco, de kiam oni vidis ĝian gravecon, ĝar ĝi tuŝas la plej senteman punkton de la homo, nome la feliĝon, eĝ en ĝi tiu mondo; jen la kaŭzo de ĝia disvastiĝado, la sekreto de la forto, kiu kondukos ĝin al triumfo.
 
 Spiritismo faras feliĝaj tiujn, kiuj ĝmprenas,
 
@@ -12649,7 +12645,7 @@ Anstataŭigu tiun doktrinon per io pli bona; trovu PLI FILOZOFIAN solvon por ĝi
 kaj bone komprenu la tutan signifon de l’ vorto *certeco*, KONKLUDO
 
 
-ĝar la homo akceptas kiel *certecon* nur tion, kio þajnas al li *logika*; ne kontentiĝu nur dirante, ke ĝi tiu doktrino ne estas vera, ĝar tio estas tro facila; pruvu, ne per neado, sed per faktoj, ke ĝi ne estas, neniam estis kaj ne POVAS esti vera; se ĝi ne estas vera, diru do, kio devus okupi ĝian lokon; pruvu, fine ke la konsekvencoj de Spiritismo ne estas fari la homojn pli bonaj, kaj do pli feliĝaj, per la praktikado de l’ plej pura evangelia moralo, kiun oni tre laŭdas, sed kiun oni tiel malmulte praktikas. Kiam vi estos tion farinta, tiam vi rajtos ĝin ataki. Spiritismo estas forta, ĝar ĝi staras sur la bazoj mem de la religio: Dio, animo, estontaj punoj kaj
+ĝar la homo akceptas kiel *certecon* nur tion, kio ŝajnas al li *logika*; ne kontentiĝu nur dirante, ke ĝi tiu doktrino ne estas vera, ĝar tio estas tro facila; pruvu, ne per neado, sed per faktoj, ke ĝi ne estas, neniam estis kaj ne POVAS esti vera; se ĝi ne estas vera, diru do, kio devus okupi ĝian lokon; pruvu, fine ke la konsekvencoj de Spiritismo ne estas fari la homojn pli bonaj, kaj do pli feliĝaj, per la praktikado de l’ plej pura evangelia moralo, kiun oni tre laŭdas, sed kiun oni tiel malmulte praktikas. Kiam vi estos tion farinta, tiam vi rajtos ĝin ataki. Spiritismo estas forta, ĝar ĝi staras sur la bazoj mem de la religio: Dio, animo, estontaj punoj kaj
 
 rekompencoj; ĝar, precipe, ĝi montras tiujn punojn kaj rekompencojn kiel naturajn sekvojn de l’ surtera vivo, kaj ĝar nenio, sur la bildo, kiun ĝi al ni prezentas, pri la estonteco, povas esti malakceptata de l’ plej postulema prudento. Vi, kies tuta doktrino konsistas en la neado de estonteco, kian kompenson vi proponas por la ĝimondaj suferoj? Vi vin apogas sur nekredemo, Spiritismo sin bazas sur fido je Dio; dum ĝi invitas la homon al feliĝo, al espero, al vera frateco, vi proponas al li la NENION
 
@@ -12661,11 +12657,11 @@ Tiu farus al si tre falsan ideon pri Spiritismo, kiu
 
 kredus, ke ĝi ekhavas sian forton el la praktikado de la materiaj manifestiĝoj, kaj ke, se oni malhelpus tiun
 
-praktikadon, oni povus do ĝin subfosi ĝe la bazo. La forto de Spiritismo kuþas sur ĝia filozofio, sur ĝia alvoko al la racio kaj al la komuna saĝo. Dum la antikva tempo ĝi
+praktikadon, oni povus do ĝin subfosi ĝe la bazo. La forto de Spiritismo kuŝas sur ĝia filozofio, sur ĝia alvoko al la racio kaj al la komuna saĝo. Dum la antikva tempo ĝi
 
-estis temo por studoj misteraj, zorge kaþitaj al la
+estis temo por studoj misteraj, zorge kaŝitaj al la
 
-vulgarularo, sed hodiaŭ ĝi por neniu havas sekretojn; ĝi parolas klare kaj nedubasence; estas en ĝi neniaj mistika¼oj, neniaj alegorioj, kiuj timus falsajn interpretojn; ĝi volas esti komprenata de ĝiuj, ĝar venis la tempo, por ke vero estu konata de la homoj; kontraŭe de tio, ke ĝi barus la disvastiĝon de la lumo, ĝi ĝi tiun volas por ĝiuj; ĝi ne postulas blindan kredon, sed volas, ke oni sciu, kial oni kredas; apogante sin sur la racio, ĝi estos ĝiam pli forta, ol tiuj sin apogantaj sur nenio. Æu la baroj, kiujn oni provus meti kontraŭ la liberecon de la manifestiĝoj de la Spiritoj, provus ĝi tiujn sufoki? Ne, ĝar ili farus la efikon de ĝiaj persekutoj, nome eksciti la sciemon kaj la deziron koni tion, kio estus malpermesita. Aliflanke, se la manifestiĝoj de la Spiritoj estus ia privilegio de unu sola homo, per el¼eto de tiu homo oni do certe
+vulgarularo, sed hodiaŭ ĝi por neniu havas sekretojn; ĝi parolas klare kaj nedubasence; estas en ĝi neniaj mistikaĵoj, neniaj alegorioj, kiuj timus falsajn interpretojn; ĝi volas esti komprenata de ĝiuj, ĝar venis la tempo, por ke vero estu konata de la homoj; kontraŭe de tio, ke ĝi barus la disvastiĝon de la lumo, ĝi ĝi tiun volas por ĝiuj; ĝi ne postulas blindan kredon, sed volas, ke oni sciu, kial oni kredas; apogante sin sur la racio, ĝi estos ĝiam pli forta, ol tiuj sin apogantaj sur nenio. Æu la baroj, kiujn oni provus meti kontraŭ la liberecon de la manifestiĝoj de la Spiritoj, provus ĝi tiujn sufoki? Ne, ĝar ili farus la efikon de ĝiaj persekutoj, nome eksciti la sciemon kaj la deziron koni tion, kio estus malpermesita. Aliflanke, se la manifestiĝoj de la Spiritoj estus ia privilegio de unu sola homo, per elĵeto de tiu homo oni do certe
 
 metus finon al tiaj manifestiĝoj; sed, bedaŭrinde por la kontraŭuloj, ili estas je ĝies dispono, kaj iu ajn povas ilin praktiki, ĝu la plej malgranda aŭ la plej granda, ĝu en palaco aŭ en mansardo.
 
@@ -12673,20 +12669,20 @@ Oni povas malpermesi ĝian publikan praktikadon;
 
 sed oni precize scias, ke la manifestiĝoj plej bone fariĝas ne publike, sed intime; nu, ĝar iu ajn povas esti mediumo, kiu povas malhelpi, ke iu familio en sia hejmo, ke iu individuo en la silento de sia kabineto, ke iu malliberulo en sia karcero, komunikiĝu kun la Spiritoj, sen scio de liaj gardantoj kaj eĝ antaŭ ties okuloj? Se oni malpermesas tiujn manifestiĝojn en unu lando, ĝu oni tion faros en la najbaraj landoj, en la tuta mondo, se en neniu regiono de l’ du kontinentoj (35) ne ekzistas mediumoj? Por
 
-enkarcerigi ĝiujn mediumojn, estus necese enkarcerigi la duonon de la homaro; se oni sukcesus, kio ne estus facila, bruligi ĝiujn spiritismajn librojn, en la sekvanta tago ili estus reverkitaj, ĝar ilia fonto estas neatakebla, kaj ties verajn aŭtorojn, la Spiritojn, oni ne povas enþlosi nek bruligi.
+enkarcerigi ĝiujn mediumojn, estus necese enkarcerigi la duonon de la homaro; se oni sukcesus, kio ne estus facila, bruligi ĝiujn spiritismajn librojn, en la sekvanta tago ili estus reverkitaj, ĝar ilia fonto estas neatakebla, kaj ties verajn aŭtorojn, la Spiritojn, oni ne povas enŝlosi nek bruligi.
 
-Spiritismo ne estas farita¼o de iu homo; neniu povas
+Spiritismo ne estas faritaĵo de iu homo; neniu povas
 
 diri, ke li estas ĝia kreinto, ĝar ĝi estas tiel malnova kiel ( 3 5 ) Pli bone “hemisferoj”. – *La Trad. *
 
 KONKLUDO
 
 
-la mondkreado; ĝi troviĝas ĝie, en ĝiuj religioj, kaj en la katolika religio ankoraŭ pli evidente, kaj kun pli da aŭtoritato ol en ĝiuj ceteraj, ĝar en katolikismo estas trovata la principo de ĝio: ĝiugradaj Spiritoj, iliaj rilatoj, kaþitaj aŭ evidentaj, kun la homoj, gardantaj anĝeloj, reenkarniĝado, liberiĝo de la animo dum la vivo, duobla vidado, vizioj, ĝiaspecaj manifestiĝoj de Spiritoj, ĝiaspecaj, eĝ papeblaj, apera¼oj. Koncerne la demonojn, tiuj estas neniuj aliaj ol la malbonaj Spiritoj, kaj, escepte de la kredo, ke la unuaj sin eterne dediĝas al malbono, dum por la malbonaj Spiritoj la vojo de l’ progreso estas ĝiam alirebla, nura malsameco de nomo ekzistas inter unuj kaj aliaj.
+la mondkreado; ĝi troviĝas ĝie, en ĝiuj religioj, kaj en la katolika religio ankoraŭ pli evidente, kaj kun pli da aŭtoritato ol en ĝiuj ceteraj, ĝar en katolikismo estas trovata la principo de ĝio: ĝiugradaj Spiritoj, iliaj rilatoj, kaŝitaj aŭ evidentaj, kun la homoj, gardantaj anĝeloj, reenkarniĝado, liberiĝo de la animo dum la vivo, duobla vidado, vizioj, ĝiaspecaj manifestiĝoj de Spiritoj, ĝiaspecaj, eĝ papeblaj, aperaĵoj. Koncerne la demonojn, tiuj estas neniuj aliaj ol la malbonaj Spiritoj, kaj, escepte de la kredo, ke la unuaj sin eterne dediĝas al malbono, dum por la malbonaj Spiritoj la vojo de l’ progreso estas ĝiam alirebla, nura malsameco de nomo ekzistas inter unuj kaj aliaj.
 
-Kion faras la hodiaŭa spiritisma scienco? Øi kolektas en unu korpon tion, kio estis dissemita; ĝi klarigas, per ĝusta vortoj, tion, kio estis dirata nur sub alegoria formo; ĝi fortranĝas la parton kreitan de superstiĝemo kaj
+Kion faras la hodiaŭa spiritisma scienco? Ĝi kolektas en unu korpon tion, kio estis dissemita; ĝi klarigas, per ĝusta vortoj, tion, kio estis dirata nur sub alegoria formo; ĝi fortranĝas la parton kreitan de superstiĝemo kaj
 
-neklereco, por restigi la parton realan kaj pozitivan: jen ĝia rolo; sed la rolo de fondinto al ĝi ne apartenas; ĝi montras tion, kio ekzistas, ĝi kunordigas; sed ĝi kreas nenion, ĝar ĝiaj bazoj troviĝas en ĝiuj tempoj kaj en ĝiuj lokoj; kiu do kuraĝus senti sin sufiĝe forta por þanceli tiujn bazojn per sarkasmoj aŭ eĝ per persekutoj? Se oni ĝin forpelos de iu loko, ĝi aperos en aliaj, kaj eĝ en la sama loko, de kie ĝi estis forpelita, ĝar ĝi troviĝas en la Naturo; kaj ne estas donite al la homo nuligi potencon de la Naturo, nek nuligi la dekretojn de Dio.
+neklereco, por restigi la parton realan kaj pozitivan: jen ĝia rolo; sed la rolo de fondinto al ĝi ne apartenas; ĝi montras tion, kio ekzistas, ĝi kunordigas; sed ĝi kreas nenion, ĝar ĝiaj bazoj troviĝas en ĝiuj tempoj kaj en ĝiuj lokoj; kiu do kuraĝus senti sin sufiĝe forta por ŝanceli tiujn bazojn per sarkasmoj aŭ eĝ per persekutoj? Se oni ĝin forpelos de iu loko, ĝi aperos en aliaj, kaj eĝ en la sama loko, de kie ĝi estis forpelita, ĝar ĝi troviĝas en la Naturo; kaj ne estas donite al la homo nuligi potencon de la Naturo, nek nuligi la dekretojn de Dio.
 
 Cetere, kian intereson oni havus malhelpi la
 
@@ -12719,7 +12715,7 @@ kategorio apartenas ĝiuj, nenion akceptantaj eksteran al la atesto de iliaj sen
 
 malpravecon; por tiuj, Spiritismo estas ia ¶imero, ia frenezo, ia utopio; ĝi ne ekzistas: jen lasta vorto. Tiuj
 
-estas la nekredemuloj, kun antaŭe preta opinio. Flanken de tiuj oni povas loki tiujn, kiuj, por malþarĝo de
+estas la nekredemuloj, kun antaŭe preta opinio. Flanken de tiuj oni povas loki tiujn, kiuj, por malŝarĝo de
 
 konscienco, bonvolis ĝin apenaŭ ekrigardi, por ke ili povu diri: Mi volis vidi kaj vidis nenion; ili ne komprenas, ke oni bezonas pli ol duonhoron, por klarigi al si tutan sciencon. 2-a: Tiuj, kiuj, kvankam ili tre bone scias, kion KONKLUDO
 
@@ -12739,7 +12735,7 @@ doktrinoj. Jen ĝuste la rezultato de la observado de la faktoj; sed, sur homojn
 
 estas la rezignacio antaŭ la sortovicoj de la vivo. Spiritismo igas vidi la aferojn el tiel alta punkto, ke, ĝar la surtera vivo fariĝas bagatela, jam ne tiom grave
 
-tuþas la homon la ĝagrenoj ĝin akompanantaj; de tio pli da kuraĝo en afliktoj, pli da modero de deziroj; de tio ankaŭ la forigo de la penso malplidaŭrigi la vivon, ĝar la spiritisma scienco asertas, ke, per memmortigo, oni ĝiam perdas tion, kion oni sopiras. La certeco pri estonteco, kies feliĝigo dependas de ni, la eblo ekrilati kun niaj karuloj, havigas al spiritisto ekstreman konsolon; lian horizonton pliampleksigas ĝis senfino la senĝesa spektaklo de la transtomba vivo, kies misterajn profunda¼ojn li povas esplori. La tria efiko estas instigi al indulgemo por aliulaj eraroj; sed, estas ja necese diri, la egoisma principo kaj ĝio, devenanta de tiu principo, estas afero, kiu plej algluiĝas al la homo kaj, sekve, la plej malfacile sarkebla; oni volonte faras oferojn, se nur ili elpostulas nenion, kaj precipe, se nur ili nenion malhav-igas; mono ankoraŭ nerezisteble altiras la plimulton, kaj tre malmultaj komprenas la vorton “superflua”, kiam
+tuŝas la homon la ĝagrenoj ĝin akompanantaj; de tio pli da kuraĝo en afliktoj, pli da modero de deziroj; de tio ankaŭ la forigo de la penso malplidaŭrigi la vivon, ĝar la spiritisma scienco asertas, ke, per memmortigo, oni ĝiam perdas tion, kion oni sopiras. La certeco pri estonteco, kies feliĝigo dependas de ni, la eblo ekrilati kun niaj karuloj, havigas al spiritisto ekstreman konsolon; lian horizonton pliampleksigas ĝis senfino la senĝesa spektaklo de la transtomba vivo, kies misterajn profundaĵojn li povas esplori. La tria efiko estas instigi al indulgemo por aliulaj eraroj; sed, estas ja necese diri, la egoisma principo kaj ĝio, devenanta de tiu principo, estas afero, kiu plej algluiĝas al la homo kaj, sekve, la plej malfacile sarkebla; oni volonte faras oferojn, se nur ili elpostulas nenion, kaj precipe, se nur ili nenion malhav-igas; mono ankoraŭ nerezisteble altiras la plimulton, kaj tre malmultaj komprenas la vorton “superflua”, kiam
 
 temas pri iliaj personoj; tial la abnegacio pri la personeco estas signo de plej alta progreso.
 
@@ -12760,30 +12756,30 @@ senutila? Ni plie demandas al tiuj, malakceptantaj la utilecon de la spiritisma 
 
 ĝefan el liaj leĝoj, nome la *universalan karitaton*? La Spiritoj ne nur ĝnfirmas, sed ankaŭ montras al ni ĝian praktikan utilecon; ili faras kompreneblaj kaj
 
-evidentaj la vera¼ojn, iam instruitajn nur alegorie; kaj, flanke de la moralo, ili difinas la plej abstraktajn
+evidentaj la veraĵojn, iam instruitajn nur alegorie; kaj, flanke de la moralo, ili difinas la plej abstraktajn
 
 problemojn de psikologio.
 
 Jesuo venis montri al la homoj la vojon de l’ vera
 
-bono; kial Dio, kiu venigis Jesuon por rememorigi Lian forgesitan leĝon, ne venigus hodiaŭ la Spiritojn, por ĝin ankoraŭ kaj pli ekzakte rememorigi, nun, kiam la homoj ĝin forgesas kaj ĝion oferas al fiero kaj ambicio? Kiu kuraĝus limigi la povon de Dio kaj difini al Li la vojojn, kiujn Li iru? Kiu dirus, ke, kiel la Spiritoj asertas, la antaŭdirita horo ne sonis, kaj ke ni ne atingis la tempon, kiam miskomprenataj aŭ misinterpretataj vera¼oj devas esti malkaþitaj al la homaro, por plirapidigi ties progreson? Æu ion providencan ne havas tiuj manifestiĝoj, samtempe okazantaj en ĝiuj terglobaj lokoj? Ne unu sola homo, iu profeto, venas averti nin, sed ĝie la lumo
+bono; kial Dio, kiu venigis Jesuon por rememorigi Lian forgesitan leĝon, ne venigus hodiaŭ la Spiritojn, por ĝin ankoraŭ kaj pli ekzakte rememorigi, nun, kiam la homoj ĝin forgesas kaj ĝion oferas al fiero kaj ambicio? Kiu kuraĝus limigi la povon de Dio kaj difini al Li la vojojn, kiujn Li iru? Kiu dirus, ke, kiel la Spiritoj asertas, la antaŭdirita horo ne sonis, kaj ke ni ne atingis la tempon, kiam miskomprenataj aŭ misinterpretataj veraĵoj devas esti malkaŝitaj al la homaro, por plirapidigi ties progreson? Æu ion providencan ne havas tiuj manifestiĝoj, samtempe okazantaj en ĝiuj terglobaj lokoj? Ne unu sola homo, iu profeto, venas averti nin, sed ĝie la lumo
 
-elþprucas; ĝi estas tuta nova mondo, etendiĝanta antaŭ niaj okuloj. Same kiel la elpenso de l’ mikroskopo
+elŝprucas; ĝi estas tuta nova mondo, etendiĝanta antaŭ niaj okuloj. Same kiel la elpenso de l’ mikroskopo
 
-malkaþis al ni la mondon de l’ malgrandega¼oj, kiujn ni tute ne suspektis; same kiel la teleskopo ebligis al ni vidi milojn da mondoj, pri kiuj ni tute ne pensis, tiel same la komunika¼oj de la Spiritoj senvualigas al ni la nevideblan mondon, kiu nin ĝirkaŭas, kiu nin senĝese tuþas kaj kiu, sen nia konscio, partoprenas en ĝio, kion ni faras.
+malkaŝis al ni la mondon de l’ malgrandegaĵoj, kiujn ni tute ne suspektis; same kiel la teleskopo ebligis al ni vidi milojn da mondoj, pri kiuj ni tute ne pensis, tiel same la komunikaĵoj de la Spiritoj senvualigas al ni la nevideblan mondon, kiu nin ĝirkaŭas, kiu nin senĝese tuŝas kaj kiu, sen nia konscio, partoprenas en ĝio, kion ni faras.
 
 Oni paciencu ankoraŭ iom da tempo, kaj la ekzisto de
 
-tiu mondo, nin atendanta, estos tiel nepridiskutebla kiel tiu de l’ mikroskopa mondo kaj tiu de l’ mondoj disþutitaj en la spaco. Æu neniom valoras la fakto, ke Spiritismo
+tiu mondo, nin atendanta, estos tiel nepridiskutebla kiel tiu de l’ mikroskopa mondo kaj tiu de l’ mondoj disŝutitaj en la spaco. Æu neniom valoras la fakto, ke Spiritismo
 
 
 konigis al ni tutan mondon, ke ĝi inicis nin pri misteroj de l’ transtomba vivo? Tiuj eltrovoj, se oni povas ilin tiel nomi, fakte iom kontraŭas kelkajn ricevitajn ideojn; sed, ĝu ĝiaj grandaj sciencaj eltrovoj ankaŭ ne modifis, eĝ eldetruis, la plej firme akceptitajn ideojn? kaj, ĝu nia memamo ne estis devigita kliniĝi antaŭ la evidenteco de l’ faktoj? Tio sama ja okazos al Spiritismo, kiu baldaŭ ricevos la lokon, kiun ĝi rajtas, inter la homaj konoj.
 
 La komunikoj kun la transtombaj estuloj havis kiel
 
-celon igi nmpreni la estontan vivon, igi nin vidi ĝi tiun, inici nin pri la suferoj kaj ĝuoj, nin tiam atendantaj, laŭ niaj meritoj, kaj, ĝuste pro tio, alkonduki al *spiritualismo * homojn, kiuj vidas en ni nur materion, ian vivan maþinon; tial ni pravis, dirante, ke Spiritismo nuligis materialismon per faktoj. Eĝ se nur tiun rezultaton ĝi alportus, la socia ordo þuldus al ĝi dankon pro tio; sed ĝi faras pli ol tion: ĝi montras la neeviteblajn efikojn de malbono kaj do la neceson de bono. La nombro da
+celon igi nmpreni la estontan vivon, igi nin vidi ĝi tiun, inici nin pri la suferoj kaj ĝuoj, nin tiam atendantaj, laŭ niaj meritoj, kaj, ĝuste pro tio, alkonduki al *spiritualismo * homojn, kiuj vidas en ni nur materion, ian vivan maŝinon; tial ni pravis, dirante, ke Spiritismo nuligis materialismon per faktoj. Eĝ se nur tiun rezultaton ĝi alportus, la socia ordo ŝuldus al ĝi dankon pro tio; sed ĝi faras pli ol tion: ĝi montras la neeviteblajn efikojn de malbono kaj do la neceson de bono. La nombro da
 
-homoj, kiujn Spiritismo kondukis al pli bonaj sentoj, kies malnoblajn inklinoj ĝi forigis kaj kiujn ĝi deturnis de malbono, estas pli granda, ol kiel oni pensas, kaj kreskas ĝiutage; tio okazas, ĝar por tiuj estonteco jam ne estas io nepreciza, ia nura espero, sed vera¼o, kiun oni
+homoj, kiujn Spiritismo kondukis al pli bonaj sentoj, kies malnoblajn inklinoj ĝi forigis kaj kiujn ĝi deturnis de malbono, estas pli granda, ol kiel oni pensas, kaj kreskas ĝiutage; tio okazas, ĝar por tiuj estonteco jam ne estas io nepreciza, ia nura espero, sed veraĵo, kiun oni
 
 komprenas, kiun oni klarigas, kiam oni *vidas * kaj *aŭdas* la personojn, kiuj nin lasis, bedaŭri aŭ ĝoji pro tio, kion ili faris sur la Tero. Kiu ajn tion atestas, tiu ekmeditas pri ĝi kaj sentas la bezonon sin mem koni, juĝi kaj
 
@@ -12793,11 +12789,11 @@ IX
 
 La kontraŭuloj de Spiritismo ne preterlasis kiel
 
-armilon kontraŭ ĝi la fakton, ke ekzistas kelkaj malakordoj de opinioj pri iuj punktoj de la doktrino. Ne estas mirige, ke, en la komenco de iu scienco, tiam, kiam la observoj estas ankoraŭ nekompletaj kaj ĝiu ĝin rigardas el sia propra vidpunkto, povis elkoviĝi reciproke kontraŭaj sistemoj; sed, jam hodiaŭ, tri kvaronoj de tiuj sistemoj estas renversitaj ĝe pli profunda studado, komencante de tiu, kiu atribuis ĝiajn komunika¼ojn al la Spirito de malbono, kvazaŭ estus neeble al Dio venigi al la homoj bonajn Spiritojn: absurda doktrino, ĝar ĝi estas malkon-firmita de la faktoj, malpia, ĝar ĝi estas la neado de l’ potenco kaj boneco de la Kreinto. La Spiritoj ĝiam diradis al ni, ke ni ne maltrankviliĝu pro tiuj malakordoj kaj unueco iam nepre ekstaros: nu, unueco jam fariĝis pri la plimulto de l’ dubaj punktoj, kaj la malakordoj emas kun ĝiu tago forviþigi.
+armilon kontraŭ ĝi la fakton, ke ekzistas kelkaj malakordoj de opinioj pri iuj punktoj de la doktrino. Ne estas mirige, ke, en la komenco de iu scienco, tiam, kiam la observoj estas ankoraŭ nekompletaj kaj ĝiu ĝin rigardas el sia propra vidpunkto, povis elkoviĝi reciproke kontraŭaj sistemoj; sed, jam hodiaŭ, tri kvaronoj de tiuj sistemoj estas renversitaj ĝe pli profunda studado, komencante de tiu, kiu atribuis ĝiajn komunikaĵojn al la Spirito de malbono, kvazaŭ estus neeble al Dio venigi al la homoj bonajn Spiritojn: absurda doktrino, ĝar ĝi estas malkon-firmita de la faktoj, malpia, ĝar ĝi estas la neado de l’ potenco kaj boneco de la Kreinto. La Spiritoj ĝiam diradis al ni, ke ni ne maltrankviliĝu pro tiuj malakordoj kaj unueco iam nepre ekstaros: nu, unueco jam fariĝis pri la plimulto de l’ dubaj punktoj, kaj la malakordoj emas kun ĝiu tago forviŝigi.
 
-Al la jena demando: Øis la unueco fariĝos, sur kio
+Al la jena demando: Ĝis la unueco fariĝos, sur kio
 
-la homo senpartia kaj sen kaþita intereso povas sin bazi, por ellabori al si juĝon pri tiu afero? jen la respondo de la Spiritoj:
+la homo senpartia kaj sen kaŝita intereso povas sin bazi, por ellabori al si juĝon pri tiu afero? jen la respondo de la Spiritoj:
 
 “La plej pura lumo estas vualita de nenia nubo, la
 
@@ -12824,13 +12820,13 @@ opinias pri iuj punktoj de la teorio, ĝiuj tamen akordas pri la fundamentaj pun
 
 ankoraŭ ne akceptas la partoprenon de Spiritoj en la
 
-manifestiĝoj kaj kiuj atribuas ĝi tiujn aŭ al pure fizikaj kaŭzoj, kio kontraŭas la aksiomon: “Æia inteligenta efiko devas havi inteligentan kaŭzon”; aŭ al la reefiko de nia propra penso, kio estas malkonfirmata de la faktoj. La ceteraj punktoj estas akcesoraj kaj tute ne þancelas la fundamentojn de la doktrino. Povas do ekzisti skoloj, penantaj instruiĝi pri la ankoraŭ diskutataj partoj de la scienco, sed ne devas ekzisti interbatalantaj sektoj; antagonismo ekzistus nur inter homoj, dezirantaj bonon, kaj homoj, kiuj farus aŭ volus malbonon: nu, neniu
+manifestiĝoj kaj kiuj atribuas ĝi tiujn aŭ al pure fizikaj kaŭzoj, kio kontraŭas la aksiomon: “Æia inteligenta efiko devas havi inteligentan kaŭzon”; aŭ al la reefiko de nia propra penso, kio estas malkonfirmata de la faktoj. La ceteraj punktoj estas akcesoraj kaj tute ne ŝancelas la fundamentojn de la doktrino. Povas do ekzisti skoloj, penantaj instruiĝi pri la ankoraŭ diskutataj partoj de la scienco, sed ne devas ekzisti interbatalantaj sektoj; antagonismo ekzistus nur inter homoj, dezirantaj bonon, kaj homoj, kiuj farus aŭ volus malbonon: nu, neniu
 
-spiritisto sincera kaj profunde konvinkinta pri la grandaj moralaj maksimoj, instruataj de la Spiritoj, povas deziri malbonon al sia proksimulo: pri tio ĝiuj akordas. Se iu opinio estas erara, pli aŭ malpli frue lumo ĝin superverþos, kiam ĝi, sincere kaj sen antaŭjuĝo, serĝos lumon: dume, ĝiuj opinioj havas komunan ligilon, kiu devas ĝiujn tenadi en unu sola penso; ili ĝiuj celas la saman punkton, ne gravas la vojo, kiun ili paþas, se nur tiu vojo ilndukos al tiu celo; neniu opinio sin trudu per materia aŭ morala perforto, kaj erarus nur tiu, kiu anatemus
+spiritisto sincera kaj profunde konvinkinta pri la grandaj moralaj maksimoj, instruataj de la Spiritoj, povas deziri malbonon al sia proksimulo: pri tio ĝiuj akordas. Se iu opinio estas erara, pli aŭ malpli frue lumo ĝin superverŝos, kiam ĝi, sincere kaj sen antaŭjuĝo, serĝos lumon: dume, ĝiuj opinioj havas komunan ligilon, kiu devas ĝiujn tenadi en unu sola penso; ili ĝiuj celas la saman punkton, ne gravas la vojo, kiun ili paŝas, se nur tiu vojo ilndukos al tiu celo; neniu opinio sin trudu per materia aŭ morala perforto, kaj erarus nur tiu, kiu anatemus
 
 alian, ĝar ĝi ja agus sub la influo de malbonaj Spiritoj.
 
-La racio devas esti la ekstrema argumento, kaj la modero certigos la venkon pli bone ol la senbridaj kritikoj, venenitaj de envio kaj ¼aluzo. La bonaj Spiritoj predikas nur unuiĝon kaj amon al la proksimulo, kaj neniam iu
+La racio devas esti la ekstrema argumento, kaj la modero certigos la venkon pli bone ol la senbridaj kritikoj, venenitaj de envio kaj ĵaluzo. La bonaj Spiritoj predikas nur unuiĝon kaj amon al la proksimulo, kaj neniam iu
 
 penso malica aŭ kontraŭa al la karitato povas flui el pura fonto. Ni aŭdu, pri ĝi tio, kaj por fini, la konsilojn de la Spirito Sankta Aŭgusteno:
 
@@ -12839,7 +12835,7 @@ penso malica aŭ kontraŭa al la karitato povas flui el pura fonto. Ni aŭdu, pr
 
 kaj sin reciproke anatemadis en la nomo de iu paca kaj kompatema Dio, kaj Dio estas ofendita de tia sakrilegio.
 
-Spiritismo estas la ligilo, kiu ilin iam kunigos, ĝar ĝi montros al ili, kie estas la vero kaj kie la eraro; sed ankoraŭ dum konga tempo ekzistos skribistoj kaj fariseoj, kiuj ĝin neos, same kiel ili forneis la Kriston. Æu vi volas do ekscii, kiaj Spiritoj havas influon sur la plurajn sektojn, kiuj dividas inter si la mondon? Juĝu ilin laŭ iliaj faroj kaj principoj. La bonaj Spiritoj neniam instigis al malbono; ili neniam konsilis aŭ pravigis murdon aŭ perforton; ili iam ajn ekscitis nek la reciprokan malam-ojn de partioj, nek la soifon al riĝeco kaj honoroj, nek la avidecon je la teraj hava¼oj; nur la homoj bonaj,
+Spiritismo estas la ligilo, kiu ilin iam kunigos, ĝar ĝi montros al ili, kie estas la vero kaj kie la eraro; sed ankoraŭ dum konga tempo ekzistos skribistoj kaj fariseoj, kiuj ĝin neos, same kiel ili forneis la Kriston. Æu vi volas do ekscii, kiaj Spiritoj havas influon sur la plurajn sektojn, kiuj dividas inter si la mondon? Juĝu ilin laŭ iliaj faroj kaj principoj. La bonaj Spiritoj neniam instigis al malbono; ili neniam konsilis aŭ pravigis murdon aŭ perforton; ili iam ajn ekscitis nek la reciprokan malam-ojn de partioj, nek la soifon al riĝeco kaj honoroj, nek la avidecon je la teraj havaĵoj; nur la homoj bonaj,
 
 humanaj kaj bonvolaj por ĝiuj estas iliaj preferatoj, kaj ankaŭ la preferatoj de Jesuo, ĝar tiuj iras la vojon, kiun li montris, por veni al li.”
 

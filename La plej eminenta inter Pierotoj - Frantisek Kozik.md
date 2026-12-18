@@ -2,7 +2,7 @@
 
 *e* LIBRO
 
-*Frantiôek Koòík*
+*Frantiŝek Koòík*
 
 La plej
 
@@ -19,13 +19,13 @@ LA PLEJ EMINENTA INTER PIEROTOJ
 
 *e* LIBRO
 
-*Frantiôek Koòík*
+*Frantiŝek Koòík*
 
 **LA PLEJ EMINENTA INTER PIEROTOJ**
 
 *Romano en 40 ĉapitroj kaj du partoj*
 
-*Esperantigis: * Jiĝí Karen * kaj * Josef Vondrouôek *Redaktis: * Jiĝí Patera
+*Esperantigis: * Jiĝí Karen * kaj * Josef Vondrouŝek *Redaktis: * Jiĝí Patera
 
 *Recenzis: *Éva Tófalvi * kaj * Oldĝich Kníchal * (Hungario)* *e* LIBRO
 
@@ -56,7 +56,7 @@ la rimarkigo, kiu kaptis mian intereson: ”Deburau wurde lín in Böhmen gebore
 
 Bohemio).
 
-Ekde tiu tempo mi ofte pensis pri tiu ĉi ĉe˛devena mimo.
+Ekde tiu tempo mi ofte pensis pri tiu ĉi ĉeĥdevena mimo.
 
 Iom poste mi prizorgis al mi lian unuan biografion fare de
 
@@ -114,7 +114,7 @@ ekstreme ĝojigas, ĉar mi dediĉis al Esperanto, kiel ano de Radio-Stacio en Br
 
 influas la publikon. Ni elsendadis en Esperanto dramverkojn
 
-de Karel Âapek, operetojn, literaturajn horetojn pri spartakiado kaj ĝenerale pri nia patrio; la e˛o estis impona, la poŝto
+de Karel Âapek, operetojn, literaturajn horetojn pri spartakiado kaj ĝenerale pri nia patrio; la eĥo estis impona, la poŝto
 
 liveris al ni post ĉiu elsendado 2000 leterojn el la tuta mondo. Tial estis Radio-Stacio en Brno honore titolita VERDA
 
@@ -122,7 +122,7 @@ STACIO.
 
 Ofte mi rememoris miajn amikojn, kiujn varbis por nia patrio, precipe en eŭropaj nacioj, nia radio-elsendado. Nun migros mia libro al iliaj infanoj kaj nepoj. Ege mi ĝojus, se la
 
-romano trovus ĉe la legantoj same ardan akcepton. Kaj evidentas, ke volonte mi sciiĝos pri la e˛o, kiun ĝi vekis. Volonte ni akceptos ankaŭ viajn kritikajn rimarkigojn al la teksto kaj
+romano trovus ĉe la legantoj same ardan akcepton. Kaj evidentas, ke volonte mi sciiĝos pri la eĥo, kiun ĝi vekis. Volonte ni akceptos ankaŭ viajn kritikajn rimarkigojn al la teksto kaj
 
 la traduknivelo. La libro iĝu instigo provokanta la plej intensan dialogon de la aŭtoro kun la legantoj. Ni ambaŭ — la aŭtoro kaj la tradukintoj — dankemos al ĉiuj pri ilia intereso.
 
@@ -136,7 +136,7 @@ Jen la mesaĝo, kiun mi kuraĝas almeti al transdono de mia
 
 romano en viajn manojn — kaj al viaj koroj.
 
-***Frantiôek Koòík***
+***Frantiŝek Koòík***
 
 **5**
 
@@ -182,7 +182,7 @@ JEAN-BAPTISTE GASPAR DEBURAU
 
 *la plej granda pantomim-aktoro. *
 
-*Laŭdevene post la patrino ĉe˛o, *
+*Laŭdevene post la patrino ĉeĥo, *
 
 *li naskiĝis en Kolín — Bohemio*
 
@@ -215,11 +215,9 @@ Waldstein, trovis post multjara, longa migrado, ekde la silezia montaro ĝis la 
 
 La hetmano de Peters ricevis kantonmenton en la domo
 
-”U tĝí korun” — ”ĉe tri kronoj” — ĉe viandista majstro Chudoba (˘udoba); la simpla soldato Filipo Deburau (Debiro’),
+”U tĝí korun” — ”ĉe tri kronoj” — ĉe viandista majstro Chudoba (Ĥudoba); la simpla soldato Filipo Deburau (Debiro’),
 
-kiu zorgis pri la ĉevalo de la hetmano, loĝis en malriĉa soldatĉambro apud la ĉevalejo enkorte. Li devenis el Amiens, el komedianta familio, sed juna li edziĝis, juna vidviĝis, perdis la patrolandon kaj la familion, kaj tial li lasis sin foje rekruti en Majenco, persvadita de hazardaj kompanuloj. En la germa-naj kaj aŭstriaj regimentoj estis pli da francoj, kaj krome sufiĉe da eksterlandanoj batalis en taĉmentoj de armeoj revo-
-
-luciaj kaj napoleonaj. Filipo Hermano Deburau estis bruska,
+kiu zorgis pri la ĉevalo de la hetmano, loĝis en malriĉa soldatĉambro apud la ĉevalejo enkorte. Li devenis el Amiens, el komedianta familio, sed juna li edziĝis, juna vidviĝis, perdis la patrolandon kaj la familion, kaj tial li lasis sin foje rekruti en Majenco, persvadita de hazardaj kompanuloj. En la germa-naj kaj aŭstriaj regimentoj estis pli da francoj, kaj krome sufiĉe da eksterlandanoj batalis en taĉmentoj de armeoj revoluciaj kaj napoleonaj. Filipo Hermano Deburau estis bruska,
 
 sed gaja, rezoluta, sed bonkora; ĉar li majstris kvin profesiojn kaj krome aron da mirindaĵoj, liaj amikoj lin ŝatis inter si; kaj ĉar la blanka bluzo kun rozruĝa distingilo kaj la triangula
 
@@ -242,7 +240,7 @@ konsolis. Li opiniis sin pli forta kaj pli kuraĝa apud ŝia time-ma animeto. ĉ
 
 Kaj iun majan tagon en la jaro 1794 oni aranĝis endome
 
-”ĉe tri kronoj” la edziĝfeston. Filipo estis tiam tridektrijara kaj lia fianĉino dudekjara; kiel edziĝatestantoj funkciis riĉaj najbaroj, vaksisto Jesenovskë kaj urbano Eckel. La novgeed-zoj transloĝiĝis al familio Kmoch (Kmo˛), numero 62, kie naskiĝis al ili la unua filino; analoge al la nomo de sia baptopatrino ŝi ricevis nomon Jozefa Marta. Eĉ kiam oni militis en
+”ĉe tri kronoj” la edziĝfeston. Filipo estis tiam tridektrijara kaj lia fianĉino dudekjara; kiel edziĝatestantoj funkciis riĉaj najbaroj, vaksisto Jesenovskë kaj urbano Eckel. La novgeed-zoj transloĝiĝis al familio Kmoch (Kmoĥ), numero 62, kie naskiĝis al ili la unua filino; analoge al la nomo de sia baptopatrino ŝi ricevis nomon Jozefa Marta. Eĉ kiam oni militis en
 
 Bavario, Pollando kaj Italio, Filipo Deburau restis jam garnizone, kaj lante li hejmiĝis en Kolín; oni konfuzis lian nekutiman nomon kaj tial vokis lin ”Debrio”, ”Debro” kaj iam nur
 
@@ -283,7 +281,7 @@ malforta pro doloroj.
 
 La saman tagon, la 31-an de , baptis la pola soldat-kapitano, Francisko Gerzanowski, la filon de Deburau,
 
-kaj tiu ricevis la nomon Jan Kĝtitel Kaôpar (Johano Baptisto
+kaj tiu ricevis la nomon Jan Kĝtitel Kaŝpar (Johano Baptisto
 
 Gasparo). La lastan kaj ĉefan nomon li ricevis de bakisto Steiner, lia baptopatro. La ceremonio finiĝis rapide; en la ruinojn de la preĝejo pluvis, kaj anstataŭ la volbo arkis super ĝi la
 
@@ -315,18 +313,11 @@ ankaŭ li sciis skarifiki, se necesis. Liaj trukoj kaj manipulado kun boteloj a�
 
 longajn vesperojn. Cetere kien ankaŭ forpeli la povrulon kun
 
-la edzino kaj kvar infanoj? Krome ankaŭ duonvoĉe oni diradis, ke la vigla knabo de servistino Maria Nêmeâková (Nje-
-
+la edzino kaj kvar infanoj? Krome ankaŭ duonvoĉe oni diradis, ke la vigla knabo de servistino Maria Nêmeâková (Njemeĉkova), el la domo apud la kazerno, registrita kiel nelegitima, onidire ankaŭ alparolas Filipon ”paĉjo”. Katarina ofte
 **10**
-
-
 *e* LIBRO
 
-meĉkova), el la domo apud la kazerno, registrita kiel nelegitima, onidire ankaŭ alparolas Filipon ”paĉjo”. Katarina ofte
-
-pro tiuj onidiroj ploris. Por ke la kalumnioj, koleroj kaj ĉagrenoj ĉesu, Deburau igis sin disponi al milita trupo, transportanta armilojn en Pollandon, kaj por sia konsolo li kunprenis la etan Gasparon; kiam post kelkaj monatoj li revenis, Ka-
-
-tarina bonvenigis lin paciĝinta, laca pro nostalgio.
+pro tiuj onidiroj ploris. Por ke la kalumnioj, koleroj kaj ĉagrenoj ĉesu, Deburau igis sin disponi al milita trupo, transportanta armilojn en Pollandon, kaj por sia konsolo li kunprenis la etan Gasparon; kiam post kelkaj monatoj li revenis, Katarina bonvenigis lin paciĝinta, laca pro nostalgio.
 
 Somere en la jaro 1799 Kolín bonvenigis eksterordinaran
 
@@ -336,7 +327,7 @@ post ili la armeo de la francaj elmigrintoj, kiuj celis batali kontraŭ Napoleon
 
 al la stabo; li servis kompleze ankaŭ en lazareto, sed li profitis de tio kaj rapide petis ateston pri bonkonduto. Baldaŭ li prezentis peton pri pasporto por povi vojaĝi tra la aŭstria
 
-teritorio kaj praktiki la ”meąnikan arton”. Tio estis la maniero, kiel eskapi for de la mizera vegetado en la paŭperigita
+teritorio kaj praktiki la ”meĥnikan arton”. Tio estis la maniero, kiel eskapi for de la mizera vegetado en la paŭperigita
 
 urbo; li resumadis en sia memoro ĉiujn artaĵojn, kiujn li iam
 
@@ -462,14 +453,9 @@ kaj montradis direkte al la limoj, li rememoris la heredaĵon.
 
 En kompatinde ravaj imagoj de la gepatroj kaj infanoj jen la
 
-dometo en Amiens reaperis kiel vilao, kie la senkonsila ser-
-
+dometo en Amiens reaperis kiel vilao, kie la senkonsila servistaro esperplene elrigardas, kiam kaj kiu ekmastros la forlasitan bienegon.
 **15**
-
-
 *e* LIBRO
-
-vistaro esperplene elrigardas, kiam kaj kiu ekmastros la forlasitan bienegon.
 
 La ekzercado de la infanoj bruske severiĝis. La olda Giacomo iĝis familiano kaj kolektadis ĉiujn utilajn spertojn. Post
 
@@ -606,7 +592,7 @@ La povra Gasparo ŝanceliradis en saktolo post siaj bravegaj fratoj, stumblis je
 
 surŝnure, li devis tamen supren kaj post momentoj de rigida
 
-penado falegi suben. Gasparo akiris valoran sperton: pli facilas lasi sin elfajfi, homojn malĝojigi, plorigi kaj entute fari kun ili kion ajn — ol ilin ridigi. Kiam ili ridadis pri liaj seninten-caj faloj, nenio ŝajnis al li pli facila; sed nun la samo iĝis diabla tasko. Li falegis teren kiel plej bone li kapablis, sed ree˛is eĉ ne voĉeto. Timeme li ekrigardis la patron. Komandema
+penado falegi suben. Gasparo akiris valoran sperton: pli facilas lasi sin elfajfi, homojn malĝojigi, plorigi kaj entute fari kun ili kion ajn — ol ilin ridigi. Kiam ili ridadis pri liaj seninten-caj faloj, nenio ŝajnis al li pli facila; sed nun la samo iĝis diabla tasko. Li falegis teren kiel plej bone li kapablis, sed reeĥis eĉ ne voĉeto. Timeme li ekrigardis la patron. Komandema
 
 rigardo ordonis al li: ”Ankoraŭ foje!” Li salte levis sin kaj ripetis la falon ĝis en lia kapo ekfajreris. Hura, kelkaj voĉoj ekridaĉis. Li disspecigus sin, por ke ili iom ridu; tio ja signifas manĝon kaj iom da ripozo. Li havis nenion plu por ĝoji; pecon da pano kun graso, kaj momentojn, kiam la tuta mondo
 
@@ -731,9 +717,7 @@ kiuj sakris, defrotadis la pluvon de siaj vangoj kaj montris al la komediantoj, 
 
 la veturilon, li imagis ĝiajn stratojn, palacojn kaj ĝian Napoleonon.
 
-Spite la fakton, ke la nokta tempo iam senfine treniĝis, Gasparo ŝatis ripozon en arbaroj pli ol la malvarmon en veturkoridoroj kaj en staloj. Nur dum pluvado ili restadis en gastejoj aŭ ĉe komplezaj kampistoj; ili devis enpremiĝi en ia su-
-
-foka kamero, kie oni malfacile spiris kaj ankaŭ esti dankemaj,
+Spite la fakton, ke la nokta tempo iam senfine treniĝis, Gasparo ŝatis ripozon en arbaroj pli ol la malvarmon en veturkoridoroj kaj en staloj. Nur dum pluvado ili restadis en gastejoj aŭ ĉe komplezaj kampistoj; ili devis enpremiĝi en ia sufoka kamero, kie oni malfacile spiris kaj ankaŭ esti dankemaj,
 
 ke ili povis tie dormeti sur la malmola planko. Sed kiam sude
 
@@ -813,7 +797,7 @@ de la nomo, forprenanta de homoj la dormon. Ili iĝis nomadoj kaj iris tien, kie
 
 kaj serĉis solenojn, foirojn, festojn. Ilia nomada vagado daŭris jam jarojn. Ili gajnis kelkajn groŝojn kaj denove ilin elspezis.
 
-Pasinta vivo en la ĉeą Kolín ŝajnis al ili revo preskaŭ nekredebla. La vivo tie, jen ilia vera sorto. La infanoj kreskis kaj maturiĝis. Ili iĝis spertaj komediantoj, kies nomoj havis jam
+Pasinta vivo en la ĉeĥ Kolín ŝajnis al ili revo preskaŭ nekredebla. La vivo tie, jen ilia vera sorto. La infanoj kreskis kaj maturiĝis. Ili iĝis spertaj komediantoj, kies nomoj havis jam
 
 renomon. La pastro ĉesis prezentadi sin, sed la prezentado de
 
@@ -889,14 +873,9 @@ plafono longa kaj diafana blanka kurteno.
 
 La komedianta grupo atendis, ĝis la kurteno disfaldiĝos kaj
 
-ili ekvidos sian majestan publikon. Sed la kurteno eĉ ne iome-
-
+ili ekvidos sian majestan publikon. Sed la kurteno eĉ ne iomete moviĝis. Servisto ordonis, ke ili komencu. Poste ili interkonsentis, rememorante, ke ĝi estis ilia plej bona prezentado.
 **28**
-
-
 *e* LIBRO
-
-te moviĝis. Servisto ordonis, ke ili komencu. Poste ili interkonsentis, rememorante, ke ĝi estis ilia plej bona prezentado.
 
 Sen publiko! Kia absurdaĵo! La knabinoj paŝis surŝnure kaj
 
@@ -940,14 +919,9 @@ nek alifoje li diris al siaj fratoj pri la fabela spektaklo. Tio restis lia bela
 
 Kun rememoroj pri Turkio la komediantoj denove revenis
 
-tra pli malriĉaj regionoj. Ili migris ree tra Germanio kaj Gas-
-
+tra pli malriĉaj regionoj. Ili migris ree tra Germanio kaj Gasparo ofte manĝis nenion alian krom pano — nun pli seka ol
 **29**
-
-
 *e* LIBRO
-
-paro ofte manĝis nenion alian krom pano — nun pli seka ol
 
 antaŭe —, ĉar li dekutimiĝis plori. Li aĝis jam dekkvin jarojn, kiam post okjara nomada vivo denove ili ekstaris sur la franca
 
@@ -972,7 +946,7 @@ Parizo!Do, jen ci, monstro, kiun mi rememoris sude kaj malproksime en oriento! M
 
 mallevitaj. ĉu ci ne volas montri cin al mi?
 
-Vi diras Parizo kaj reeąs nomojn de ĝiaj reĝoj kaj revoluciuloj, nomojn de gloraj pentristoj, kiuj certe superas la naturon en sia arto, nomojn de aŭtoroj, kaj precipe nomojn de
+Vi diras Parizo kaj reeĥs nomojn de ĝiaj reĝoj kaj revoluciuloj, nomojn de gloraj pentristoj, kiuj certe superas la naturon en sia arto, nomojn de aŭtoroj, kaj precipe nomojn de
 
 kantistoj, kantistinoj, aktoroj.
 
@@ -980,7 +954,7 @@ Parizo palpebrumetis super la eta alilandano per verdaj
 
 okuloj de siaj fenestretoj, levetis siajn grizajn ŝton-ŝultrojn, sed samtempe logis: Venu! ĝi flustris el somera tenebro. ĉiu
 
-nova panoramo, per kiu la urbo vidigis sin al li, estis amkonfeso. Gasparo premis enpoŝe la senpovajn pugnojn. A˛, povi
+nova panoramo, per kiu la urbo vidigis sin al li, estis amkonfeso. Gasparo premis enpoŝe la senpovajn pugnojn. Aĥ, povi
 
 cnkeri. Signifi tiom, ke minimume unusola cia angulo
 
@@ -1021,14 +995,9 @@ La komedianta familio fartis denove pli bone. i komencis revi pri la pli grandaj
 
 unuajn frankojn ili aĉetis klarneton. La patro ordonis al Gasparo, ke li ellernu ĝin ludi. ĉar pro tio oni lin liberigis de la plej malbonaj faloj desur supro de la ”egipta piramido”, li ne
 
-hezitis. Neniu instruis lin ludi; vendisto klarigis al li kiel ma-nipuli la instrumenton, kaj tio sufiĉis. Gasparo ludis dum pre-
-
+hezitis. Neniu instruis lin ludi; vendisto klarigis al li kiel ma-nipuli la instrumenton, kaj tio sufiĉis. Gasparo ludis dum prezentado; li ludis laŭ sia kapablo kaj propraj imagoj pri melodio. Homoj plejparte lin ne aŭskultis kaj ridis, nur kiam li
 **32**
-
-
 *e* LIBRO
-
-zentado; li ludis laŭ sia kapablo kaj propraj imagoj pri melodio. Homoj plejparte lin ne aŭskultis kaj ridis, nur kiam li
 
 fajfis tro false.
 
@@ -1151,9 +1120,7 @@ Ne facilis por alilandano orienti sin en vortoj kaj ideoj de
 
 la hejmanoj. Nur lante Gasparo komprenis, ke Napoleono
 
-signifis por ĉiu ion alian, kvazaŭ li ekzistus en pluraj personoj. Nobeloj lin malamis, ĉar li estis popoldevena kaj avancigis lin la revolucio. La urbanoj lin taksis laŭ agoj al ili pro-fitdonaj kaj ilin limigantaj. La plej malriĉaj ligis al lia persono multajn esperojn kaj longe ilin pacience vivtenis. Lia nevenkeblo sur batalkampo ilin unue fascinis; sed ankaŭ la mi-
-
-lit-gloro ne povas satigi. Fine li senrevigis ilin. Malmulto da esperoj realiĝis; avantaĝojn havis nur soldatoj, cenzuro premis la vivon; kanon-pafoj, sub kiuj falis respublikanoj sur pla-taĵo de Grenell, estis malfruiĝinta pruvo, ke la imperiestra
+signifis por ĉiu ion alian, kvazaŭ li ekzistus en pluraj personoj. Nobeloj lin malamis, ĉar li estis popoldevena kaj avancigis lin la revolucio. La urbanoj lin taksis laŭ agoj al ili pro-fitdonaj kaj ilin limigantaj. La plej malriĉaj ligis al lia persono multajn esperojn kaj longe ilin pacience vivtenis. Lia nevenkeblo sur batalkampo ilin unue fascinis; sed ankaŭ la milit-gloro ne povas satigi. Fine li senrevigis ilin. Malmulto da esperoj realiĝis; avantaĝojn havis nur soldatoj, cenzuro premis la vivon; kanon-pafoj, sub kiuj falis respublikanoj sur pla-taĵo de Grenell, estis malfruiĝinta pruvo, ke la imperiestra
 
 reĝimo estis krima insido kontraŭ la libereco de la nacio.
 
@@ -1173,12 +1140,8 @@ Eble ne. Kaj tamen jam li estis venkita, ĉar li perdis la propran landon.
 
 En la teatro sidis belaj virinoj. Li elektis unu el ili kaj longe paŝis post ŝin; li preteratentis, ke ŝi iras kun du viroj, li vidis nur ŝian ombron kaj sekvis ĝin. Sur unu stratangulo li restis
 
-sola. Li estis revenanta kaj ĉiuj stratoj montradis al li velurajn kaj nigrajn angulojn, atendantaj amantojn, fenestroj sekreti-36
-
-
+sola. Li estis revenanta kaj ĉiuj stratoj montradis al li velurajn kaj nigrajn angulojn, atendantaj amantojn, fenestroj sekretigis la amo-misterojn. Sed kiam ia virino lin alparolis, li ektimis.
 *e* LIBRO
-
-gis la amo-misterojn. Sed kiam ia virino lin alparolis, li ektimis.
 
 ”Kiom aĝa vi estas?” ŝi ekridis.
 
@@ -1304,9 +1267,7 @@ fajrojn, ĉirkaŭ kiuj svarmis kozakoj en altaj ĉapoj. Estis tie
 
 ankaŭ germanoj. ĉi-loke super Parizo ili kunvenis por ĝin
 
-dispartigi al si. Kaj Gasparo kuris denove returnen. Tiuvespere entute neniu iris trankvile. ĉiuj rapidis por novaĵoj kaj profito. La prezentado en strato St. Maur ne okazis. Deburauanoj timegis venontajn tagojn, ĉar unu senenspeza tago signifis mizeron. Sed estis pli bone ol oni imagis. Rusoj kaj ger-
-
-manoj enmarŝis en Parizon, kvazaŭ liberigante ĝin de la kruela jugo. La metropolo ilin gloris.
+dispartigi al si. Kaj Gasparo kuris denove returnen. Tiuvespere entute neniu iris trankvile. ĉiuj rapidis por novaĵoj kaj profito. La prezentado en strato St. Maur ne okazis. Deburauanoj timegis venontajn tagojn, ĉar unu senenspeza tago signifis mizeron. Sed estis pli bone ol oni imagis. Rusoj kaj germanoj enmarŝis en Parizon, kvazaŭ liberigante ĝin de la kruela jugo. La metropolo ilin gloris.
 
 ”Vivu caro Aleksandro,” vokis la publiko je la rusaj oficiroj.
 
@@ -1367,12 +1328,8 @@ unua momento falas kelkaj sangante teren. La germana oficiro komandas kaj unu es
 
 trotuaron. Gasparo saltis furioze kontraŭ oficir-ĉevalon, sed
 
-ricevis sabro-baton kaj terenfalis. Kiam li leviĝis, la eskorto jam alproksimiĝis. Policistoj faras ordonon: arestas atakin-42
-
-
+ricevis sabro-baton kaj terenfalis. Kiam li leviĝis, la eskorto jam alproksimiĝis. Policistoj faras ordonon: arestas atakintojn. Ankaŭ lin iu ektuŝis, sed li elŝiriĝis kaj malaperis en la homamaso. Kaj la parizanoj, la parizanoj el lumigitaj butikoj,
 *e* LIBRO
-
-tojn. Ankaŭ lin iu ektuŝis, sed li elŝiriĝis kaj malaperis en la homamaso. Kaj la parizanoj, la parizanoj el lumigitaj butikoj,
 
 survoje al teatro kaj restoracioj aplaŭdas al la germana taĉmento. Ili aplaŭdas kvazaŭ ĵus ili vidus sukcesan farson.
 
@@ -1437,9 +1394,9 @@ Kiam la lango de la soldato eklozis, sufiĉe multon li rememoris. Li parolis mol
 
 rulus surpalate. Kompare al la kantemo de la franca lingvo la
 
-ĉeą estis pli obtuza muzike, komponita el profundaj tonoj.
+ĉeĥ estis pli obtuza muzike, komponita el profundaj tonoj.
 
-”Ekzistas ĉe ni ebenaĵoj kaj montetoj,” diris la ĉeą soldato.
+”Ekzistas ĉe ni ebenaĵoj kaj montetoj,” diris la ĉeĥ soldato.
 
 ”Ankaŭ rivero estas kaj kiam ĝi elbordiĝas, ve al kampoj ĉirkaŭaj. Ne, surborde mi ne sidadis. Sur kampo laboro abundis, de mateno ĝis vespero. Mi volis iĝi kamparano, sed la
 
@@ -1464,9 +1421,9 @@ min ŝi forgesis.”
 
 La soldato ne venkis la triston kaj pridrinkis ĝin por la lasta mono, kiu restis al li.
 
-Kiam Gasparo akompanis lin post noktomezo hejmen, vanis jam demandoj. Tiel nur por si mem li ripetis la ĉeąjn
+Kiam Gasparo akompanis lin post noktomezo hejmen, vanis jam demandoj. Tiel nur por si mem li ripetis la ĉeĥjn
 
-vortojn; rybník, rákosí, pôenice, fiŝlago, kanaro, tritiko. Al li ŝajnis, kvazaŭ li trovus multekostajn memoraĵojn de la iama
+vortojn; rybník, rákosí, pŝenice, fiŝlago, kanaro, tritiko. Al li ŝajnis, kvazaŭ li trovus multekostajn memoraĵojn de la iama
 
 amo. Li elvokadis al si la junaĝon. Gasparo kondukis la soldaton al la magazeno, kie situis la kazerno; ili adiaŭis kaj neniam plu renkontiĝis. Sed longe sonis al Gasparo la kanteto,
 
@@ -1517,14 +1474,9 @@ antaŭ kelkaj jaroj certe: ”Vivu la respubliko!” Sed ankaŭ estis, kiuj ne a
 
 rememorigis ankaŭ esperojn, kiujn li ne plenumis. Oni pensis pri la tempo de liaj komencoj kaj gloro, ne pri la jaroj de aŭtokratio kaj malvenkoj. ĉio ŝajnis pli bona ol restaŭro de la reĝa potenco, kiu primokis ne nur la tempon de la konsule-co kaj imperio, sed antaŭ ĉio la rememoron pri la vanaj oferoj por la revolucio, ĉiujn dolorojn, tra kiuj la lando trapuŝiĝis al libereco el sub la jugo de Burbonoj.
 
-Komenciĝis novaj konspiroj. Bildoj de Bonaparto, dum-
-
+Komenciĝis novaj konspiroj. Bildoj de Bonaparto, dumnokte de multaj forĵetitaj, estis vendataj aliloke kaj altpreze.
 **46**
-
-
 *e* LIBRO
-
-nokte de multaj forĵetitaj, estis vendataj aliloke kaj altpreze.
 
 Ankaŭ ĉe Deburau-anoj oni posedis broĉon kun portreto de
 
@@ -1575,9 +1527,7 @@ perdis ambicion konkeri la urbajn bulvardojn. Li sopiris oferi
 
 sin al periferiaj kvartaloj. Li volis esti ilia — simile kiel Béranger. Sed kiel fari tion kun kaprioloj kaj piedbatoj?
 
-Venis vintro; en la komedianta grupo okazis pli kaj pli oftaj konfliktoj. La geedzoj Godot trinkis tiom, ke la prezentado estis hazarda ludo. Patro Deburau ankaŭ kiel komedianto restis iom soldato kaj li postulis severan disciplinon. An-
-
-kaŭ li ne povis senkompate rigardi, kiel Gasparo lezas siajn
+Venis vintro; en la komedianta grupo okazis pli kaj pli oftaj konfliktoj. La geedzoj Godot trinkis tiom, ke la prezentado estis hazarda ludo. Patro Deburau ankaŭ kiel komedianto restis iom soldato kaj li postulis severan disciplinon. Ankaŭ li ne povis senkompate rigardi, kiel Gasparo lezas siajn
 
 kapon kaj korpon pro senĉesaj faloj, kiujn kaŭzis la ebriuloj.
 
@@ -1655,7 +1605,7 @@ mankis al li, tiun li ĝis nun ne ekkonis aŭtente. Sed nun ĝi
 
 absorbis, konsumis lin. Havi Godoton enmane, tiun venĝeman diablon, tiun fikarakteran denuncanton! Kaj refreno de
 
-unu el la Béranger-kanzonoj e˛is en liaj oreloj:
+unu el la Béranger-kanzonoj eĥis en liaj oreloj:
 
 *”… flustre nur, flustre nur, *
 
@@ -1751,12 +1701,8 @@ ankaŭ iom kiel venkinto; li formanĝis ĉion troveblan kaj poste
 
 eksidis kun gitaro sub streĉita ŝnurego kaj liaj infanoj prezentis al li belan programon por bonvenigi lin. La tuta Parizo
 
-ŝajne dronis en ĝojo. Sed la urbanoj venkis la imperiestron pli frue inter si ol la malamikoj apud Vaterlo. Ili sopiris vivi bon-52
-
-
+ŝajne dronis en ĝojo. Sed la urbanoj venkis la imperiestron pli frue inter si ol la malamikoj apud Vaterlo. Ili sopiris vivi bonstate kaj ne riski novan aventuron. Cent tagoj pasis en alterna jubilado kaj indigno, en konfido kaj timoj. Napoleono
 *e* LIBRO
-
-state kaj ne riski novan aventuron. Cent tagoj pasis en alterna jubilado kaj indigno, en konfido kaj timoj. Napoleono
 
 konstatis, ke la popolo ne bonvenigas la imperiestron, sed esperon pri la pli bona vivo. Li volis do lastmomente fari ĝin sia apogo, akiri ĝin per liberala konstitucio. Sed jam tardis. La aliancanoj militiris tra Belgio kaj postdorse de Napoleono la
 
@@ -1782,7 +1728,7 @@ vespermanĝi kun ŝi ĉe Véry. Ludsalonoj floris, juvelistoj disvendis siajn va
 
 da rubloj, sed tio ne estis komparebla kun marŝalo Blücher
 
-(blięr), kiu disipis tri milionojn. De orelo al orelo flugis tiuj informoj tra Parizo; ke tiujn milionojn devis enpoŝigi al la
+(bliĥr), kiu disipis tri milionojn. De orelo al orelo flugis tiuj informoj tra Parizo; ke tiujn milionojn devis enpoŝigi al la
 
 venkintoj la mizerigita Francio, tion oni forgesis.
 
@@ -1997,12 +1943,8 @@ polico ŝajnigitajn masakrojn, kiucele oni dungis la korupteblan kanajlaron kaj 
 
 viktimoj. Kelkaj povruloj el ĉirkaŭo de Gasparo estis ankaŭ
 
-trafitaj. Sed jam li ne lasis sin delogi. Li volis ĝisatendi reve-58
-
-
+trafitaj. Sed jam li ne lasis sin delogi. Li volis ĝisatendi revenon de la patro. Montriĝis, kiel utilan instrukciadon donadis
 *e* LIBRO
-
-non de la patro. Montriĝis, kiel utilan instrukciadon donadis
 
 al li dum kelkaj jaroj la pariza strato.
 
@@ -2076,12 +2018,8 @@ dum la regado de lia tron-sekvinto ekregis la gajan bulvardon
 
 la publiko de laboristoj, metiistoj, studentoj. i amis siajn
 
-komediantojn, ĉar ili donacis al ĝi tion, por kio oni devis ali-61
-
-
+komediantojn, ĉar ili donacis al ĝi tion, por kio oni devis aliloke tro multekoste pagi kaj kio estis distraĵo por elito. Tra
 *e* LIBRO
-
-loke tro multekoste pagi kaj kio estis distraĵo por elito. Tra
 
 kelkiu tegmento pluvis sur aktorojn, sed la publiko permesis,
 
@@ -2277,9 +2215,7 @@ la privata vivo de Klemento. ”Misaj familiaj rilatoj,” li asertis aŭ eksile
 
 Gasparo do ĉesis demandi.
 
-Klemento havis en la poŝo de sia redingoto ĉiufoje alian libron. Vergilio, Katulo, sed ankaŭ Kornelio, Racino, ne ekskludante Beaumarchais-on kaj Rabelezon. Gasparo popaŝe penetradis en la novan mondon. Malgraŭ la fakto, ke li ne me-
-
-moris la nomojn, li lernis vidi la mondon pli riĉa kaj profunda ol ĝis nun. Li ĉesis dividi la homojn strikte je bonaj kaj
+Klemento havis en la poŝo de sia redingoto ĉiufoje alian libron. Vergilio, Katulo, sed ankaŭ Kornelio, Racino, ne ekskludante Beaumarchais-on kaj Rabelezon. Gasparo popaŝe penetradis en la novan mondon. Malgraŭ la fakto, ke li ne memoris la nomojn, li lernis vidi la mondon pli riĉa kaj profunda ol ĝis nun. Li ĉesis dividi la homojn strikte je bonaj kaj
 
 mavaj. ĉiu homo iĝis inspiro al tio, por ke li klinu sin mediteme super supraĵon de lia aspekto kaj serĉu, kio enas en profundo. Li eklernis estimi la homojn.
 
@@ -2328,7 +2264,7 @@ al ĉiuj tio plaĉis.”
 
 ”Kiam tio okazis?”
 
-”A˛, antaŭ tre longe. Du jarcentojn kaj duonon antaŭ Kristo.”
+”Aĥ, antaŭ tre longe. Du jarcentojn kaj duonon antaŭ Kristo.”
 
 ”Kiel tiam ili aktoris?” volis scii Gasparo.
 
@@ -2482,17 +2418,13 @@ homoj?”
 
 Surmane al scenejo
 
-Proksimume tiutempe, kiam familio Deburau venis al Parizo, komencis sian teatran agadon sur bulvardo du Temple du direktoroj: Bertrand kaj Fabien. Unu el ili en sia junaĝo liveradis el kamparo buteron, la dua vendadis lignon kaj poste pluvombrelojn; sed ambaŭ estis pasiaj adorantoj de teatro. Ili petakiris de polica prefekto licencon por prezentadoj de fortuloj kaj akrobatoj en konstruaĵo, kiun ili nomis ”Funambules” (Akrobatoj, ŝnurdancistoj). Tie ankaŭ foje vidis Gaspa-
-
-ro teatraĵon kun dresitaj hundoj, tie nelonge antaŭ la fino de
+Proksimume tiutempe, kiam familio Deburau venis al Parizo, komencis sian teatran agadon sur bulvardo du Temple du direktoroj: Bertrand kaj Fabien. Unu el ili en sia junaĝo liveradis el kamparo buteron, la dua vendadis lignon kaj poste pluvombrelojn; sed ambaŭ estis pasiaj adorantoj de teatro. Ili petakiris de polica prefekto licencon por prezentadoj de fortuloj kaj akrobatoj en konstruaĵo, kiun ili nomis ”Funambules” (Akrobatoj, ŝnurdancistoj). Tie ankaŭ foje vidis Gasparo teatraĵon kun dresitaj hundoj, tie nelonge antaŭ la fino de
 
 Napoleono, oni komencis ludi mini-arlekenaĵojn sen vortoj.
 
 Ekde ĝia estiĝo konkurencis al Funambules la najbara malgranda teatro, kiun estris glora akrobatino madam’ Saqui.
 
-Mavaj langoj asertis, ke malamego inter la du direktoroj devenas de tempo, kiam sinjorino Saqui iutage riproĉis sur bulvardo Bertrandon, ke li estas ĉantaĝisto, kiu priŝteladis homojn per miskvalita butero; pro venĝsopiro Bertrand onidi-
-
-re aĉetis la najbaran konstruaĵon, igis ĝin rekonstrui je teatro kaj per ĝia sukceso volis sin venĝi al sinjorino Saqui. Sed
+Mavaj langoj asertis, ke malamego inter la du direktoroj devenas de tempo, kiam sinjorino Saqui iutage riproĉis sur bulvardo Bertrandon, ke li estas ĉantaĝisto, kiu priŝteladis homojn per miskvalita butero; pro venĝsopiro Bertrand onidire aĉetis la najbaran konstruaĵon, igis ĝin rekonstrui je teatro kaj per ĝia sukceso volis sin venĝi al sinjorino Saqui. Sed
 
 tiaspecaj onidiroj cirkulas en la komedianta mondo pli ol
 
@@ -2502,14 +2434,9 @@ sian kafejeton je Akrobata Teatro. Sed ankaŭ estas vero, ke
 
 inter la du najbaroj bolis malama rivaleco.
 
-Bertrand kaj Fabien ofte devis serĉi helpfortojn por sia en-
-
+Bertrand kaj Fabien ofte devis serĉi helpfortojn por sia ensemblo. Ilia belgusto ne malbonis. En Varieteo aktoris dudeksesjara Prosper, sed ne multis okazoj por eminentiĝi, ĉar
 **71**
-
-
 *e* LIBRO
-
-semblo. Ilia belgusto ne malbonis. En Varieteo aktoris dudeksesjara Prosper, sed ne multis okazoj por eminentiĝi, ĉar
 
 li nur blekegis en rolo de leono en la teatraĵo ”Piramo kaj Tis-ba”. Aspirante pli noblajn laŭrojn, li prezentis sin en Funambules. Li estis belkreska, de karaktera vizaĝo, subtilmova. Bertrand lin dungis po dekkvin frankoj semajne, kondiĉe, ke li
 
@@ -2590,14 +2517,9 @@ Patro Deburau atentiĝis. ”Kiom ĝi sumas potage?”
 
 ”Kial do? Tamen ĝi estas pli ol vi gajnas ĉi tie.”
 
-”Sed ĉi tie ni estas propraj mastroj. Ni estas liberaj. Ne opi-
-
+”Sed ĉi tie ni estas propraj mastroj. Ni estas liberaj. Ne opiniu, ke la tutan vivon ni pasigis en tiu ĉi korto! Miaj infanoj povus rakonti al vi, kion ili vidis. Ni estis en Istanbulo. Ni
 **73**
-
-
 *e* LIBRO
-
-niu, ke la tutan vivon ni pasigis en tiu ĉi korto! Miaj infanoj povus rakonti al vi, kion ili vidis. Ni estis en Istanbulo. Ni
 
 artistis antaŭ la plej supera turko, en haremo. Jesu tion, Gasparo. Kiu el viaj artistoj povas fanfaroni per tio?”
 
@@ -2637,14 +2559,9 @@ ili eltrinkis dum la vigla dialogo du botelojn. La trian mendis la patro Deburau
 
 montrante fingre Gasparon.
 
-La patro klinis sin al Gasparo kaj metis kompate la man-
-
+La patro klinis sin al Gasparo kaj metis kompate la manplaton sur lian ŝultron. ”Vi pravas, li estas mallertulo. Sed mi atentigas vin, ke kiel klaŭno li ne malbonas.”
 **74**
-
-
 *e* LIBRO
-
-platon sur lian ŝultron. ”Vi pravas, li estas mallertulo. Sed mi atentigas vin, ke kiel klaŭno li ne malbonas.”
 
 ”Bone,” mansvingis Bertrand kun ĝemo. ”Mi prenos lin
 
@@ -2784,9 +2701,7 @@ mandorso la jupon de Kolombina; tio estis granda aventuro,
 
 *e* LIBRO
 
-ĉar Arlekeno, sinjoro Charigni, gardis ŝin kiel buldogo. Aktoranta, li ĝojis, kiam li ekvidis inter la publiko virinojn. Ofte li promenis vespere tra stratoj kaj vetur-koridoroj post ina staturo, trairante la aeron, kiun ŝi trairis kaj svatante sian ombron kun la ŝia, se la luno tion permesis. Eĉ se liaj sopiroj estis la plej sovaĝaj, ĉiam, eĉ en sonĝo, li konservis estimon al virinoj. Li bedaŭris, ke li ne vivis je kelkaj jardekoj pli frue. Kiel plaĉigus lin klini sin antaŭ svelta staturo de elektita sinjorino kaj doni al ŝi bluan rozon! Kiel volonte li batalus en danĝeraj dueloj, por ke poste per sia kiso sur la vangon ŝi kava-
-
-lirigu lin! Reflekto de ĉi tiu estimo rilatis ankaŭ al damoj de liaj konatoj. Neniam li konatiĝis kun ili, ĉar liaj amikoj neniam ekhavis ideon enkonduki lin en la virinan mondon. Li
+ĉar Arlekeno, sinjoro Charigni, gardis ŝin kiel buldogo. Aktoranta, li ĝojis, kiam li ekvidis inter la publiko virinojn. Ofte li promenis vespere tra stratoj kaj vetur-koridoroj post ina staturo, trairante la aeron, kiun ŝi trairis kaj svatante sian ombron kun la ŝia, se la luno tion permesis. Eĉ se liaj sopiroj estis la plej sovaĝaj, ĉiam, eĉ en sonĝo, li konservis estimon al virinoj. Li bedaŭris, ke li ne vivis je kelkaj jardekoj pli frue. Kiel plaĉigus lin klini sin antaŭ svelta staturo de elektita sinjorino kaj doni al ŝi bluan rozon! Kiel volonte li batalus en danĝeraj dueloj, por ke poste per sia kiso sur la vangon ŝi kavalirigu lin! Reflekto de ĉi tiu estimo rilatis ankaŭ al damoj de liaj konatoj. Neniam li konatiĝis kun ili, ĉar liaj amikoj neniam ekhavis ideon enkonduki lin en la virinan mondon. Li
 
 pensis pri ili kun pli granda galanteco ol iliaj adorantoj, kaj sentis kiel maljustaĵon, se iu el ili parolis pri virinoj laŭ humiliga maniero. Iutage surprizis lin Eŭgeno per kurioza ideo:
 
@@ -2982,12 +2897,8 @@ La publiko estis misinformita pri la konflikto. Zorgis pri tio
 
 Blanchard mem; rapide li trairis ĉiujn drinkejojn ĉirkaŭe kaj
 
-klarigis al siaj komplicoj el malseka kvartalo, ke Bertrand lin maljuste elĵetis. Tial, kiam sur la scenejo ne aperis Pieroto-83
-
-
+klarigis al siaj komplicoj el malseka kvartalo, ke Bertrand lin maljuste elĵetis. Tial, kiam sur la scenejo ne aperis PierotoKornico, kvankam lia rolo estis negrava — aŭdiĝis ekscitita
 *e* LIBRO
-
-Kornico, kvankam lia rolo estis negrava — aŭdiĝis ekscitita
 
 kriado.
 
@@ -3031,7 +2942,7 @@ Silenta murmuro atestis, ke la publiko ŝanĝas sian opinion. Fabien rapide tion
 
 konfidon kaj volus malvirgigi ŝin,” li ripetis ploreme.
 
-Denove e˛is simpatioj. ”Mi certas, ke mia kompaniulo agis
+Denove eĥis simpatioj. ”Mi certas, ke mia kompaniulo agis
 
 kiel honesta viro. Certe li povus transdoni la fiulon al polico.
 
@@ -3119,7 +3030,7 @@ piedbatoj. Senkulpa vizaĝo frontas kontraŭ la kolerega rigardo de Kasandro. La
 
 ”Li freneziĝis,” koleregas Lange, kiam li revenis el la scenejo. ”Tiel neniam oni ludis tion. Kiaj stultaj klaŭnaĵoj!”
 
-La tuta familio de Charigni tion ripetas ˛ore. Sed la patro
+La tuta familio de Charigni tion ripetas ĥore. Sed la patro
 
 **86**
 
@@ -3160,14 +3071,9 @@ avancis el la lastaj roloj al la antaŭlastaj.
 
 En mallarĝaj vestejoj de la miniteatro okazis ofte disputoj
 
-inter ambaŭ klanoj; minacoj kaj malicaj maljustaĵoj ne man-
-
+inter ambaŭ klanoj; minacoj kaj malicaj maljustaĵoj ne mankis. Joigny foje en rolo de Leandro tiel vangofrapis Pieroton,
 **87**
-
-
 *e* LIBRO
-
-kis. Joigny foje en rolo de Leandro tiel vangofrapis Pieroton,
 
 ke al Gasparo mallumiĝis en la kapo; li forŝanceliĝis post kulisojn kaj sur lia blanka mentono fluis sango.
 
@@ -3189,9 +3095,7 @@ unu teatro. Bertrand kaj Fabien estis solvantaj la malfacilan
 
 kalkultaskon, kiun el tiuj duoble kvin ili povas malhavi kaj
 
-sen kiu provizore ili ne povas esti. Fabien prezentis la kondiĉon: restu la eta Marion Charigni. Sed se ili preferus la tutan familion Charigni, forirus kun patro Deburau ankaŭ Gasparo, nomata Baptisto, kiu mankus en la pantomimo. Pan-
-
-tomimaj scenoj suferis ĉe la publiko nepran superregon kompare al dancoj de la ĵonglistoj. Tial la direktoroj salomone dekretis, kion ankaŭ la ĉefoj de la familioj agnoskis justa. La teatro adiaŭis ĉiujn, krom Marion kaj Gasparo.
+sen kiu provizore ili ne povas esti. Fabien prezentis la kondiĉon: restu la eta Marion Charigni. Sed se ili preferus la tutan familion Charigni, forirus kun patro Deburau ankaŭ Gasparo, nomata Baptisto, kiu mankus en la pantomimo. Pantomimaj scenoj suferis ĉe la publiko nepran superregon kompare al dancoj de la ĵonglistoj. Tial la direktoroj salomone dekretis, kion ankaŭ la ĉefoj de la familioj agnoskis justa. La teatro adiaŭis ĉiujn, krom Marion kaj Gasparo.
 
 Tiel Gasparo disiĝis de la familio, kiu lin perdis sen bedaŭro, ĉar dum la prezentadoj li ne mankis al ĝi. Gasparo akiris sian propran vivkarieron.
 
@@ -3210,7 +3114,7 @@ Patro Deburau paciĝis kun la fakto, ke ĉiuj liaj infanoj ekiros serĉi sukceso
 
 La vivo en Parizo ŝin ege ŝanĝis. Perdiĝis ŝiaj ridetoj, pri kiuj iam ŝi abundis, ŝi perdis ankaŭ la kvietan, silentan ploron.
 
-Sen larmoj dolore ŝi nostalgiis pri la ĉeą hejmo. ŝi ne volis
+Sen larmoj dolore ŝi nostalgiis pri la ĉeĥ hejmo. ŝi ne volis
 
 plu migri tra fremda regiono kaj dormi ĉiunokte aliloke. ŝi
 
@@ -3222,7 +3126,7 @@ La koloro de la domstuko estis tiel nedifinebla, ke pravis,
 
 kiu vidis en ĝi la ruĝon, kaj tiu, kiu divenis la bluon. Rustiĝanta pordego kondukis al malluma koridoro, kies muroj
 
-estis senĉese rositaj de nigraj ŝvitgutoj. La ŝtuparo e˛is ĉe ĉiu paŝo, kvazaŭ ĝi volus ruiniĝi.
+estis senĉese rositaj de nigraj ŝvitgutoj. La ŝtuparo eĥis ĉe ĉiu paŝo, kvazaŭ ĝi volus ruiniĝi.
 
 ĉu vi volas enen? Vi devas atenti. Nome oni ne eniras en
 
@@ -3425,12 +3329,8 @@ anonci al mi, kia fakte estas mia profesio, tio estis por ili peza momento.”
 
 ”Komencis la avo, poste la patro. La tuta historio iris tra
 
-iliaj manoj. Ni havas diplomojn, rajtojn, privilegiojn. Alimaniere ĝi ne eblis, estis mia vico. Kaj mi volis ekkonadi la mon-94
-
-
+iliaj manoj. Ni havas diplomojn, rajtojn, privilegiojn. Alimaniere ĝi ne eblis, estis mia vico. Kaj mi volis ekkonadi la mondon, vivi. Tial mi ŝanĝis mian nomon. Mi volis verki. Sed ekde
 *e* LIBRO
-
-don, vivi. Tial mi ŝanĝis mian nomon. Mi volis verki. Sed ekde
 
 tiu momento, kiam la patro enkondukis min en la kameron
 
@@ -3544,14 +3444,9 @@ Servisto ĉiam oni ridas. ĉu vi forgesis, kiel mi alternis sinjoron Blanchard?�
 
 lin mildigi.
 
-”Tio jam delonge pasis, la teatro pluiras,” diris fake direk-
-
+”Tio jam delonge pasis, la teatro pluiras,” diris fake direktoro Bertrand. Gasparo turnis sin al Frederiko, sed tiu dronis
 **97**
-
-
 *e* LIBRO
-
-toro Bertrand. Gasparo turnis sin al Frederiko, sed tiu dronis
 
 en zorgoj, kiel konservi ekvilibron. Felikso, la dua heroo de la miniteatro, ne ŝatis Gasparon.
 
@@ -3561,7 +3456,7 @@ Kial, diable, li ne kapablis eksakri kaj respondi per kruda
 
 vorto? Vidu, Gasparo, vi amas vian publikon kaj nenion vi
 
-ellernis de ĝi. Kaj kiam iu alkriegas vin, via koro ektremas kaj vi estas kiel kordo, kiam ĝin ektuŝas kruda fingro kaj ĝi ekvi-bras kaj ne povas ĉesi vibri. Jen, povrulo, efiko de viaj elbaj golfetoj kaj la ĉeą kanaro. Vi ne trinkis ekde la naskiĝo vinon, kiel ĉi tieaj infanoj.
+ellernis de ĝi. Kaj kiam iu alkriegas vin, via koro ektremas kaj vi estas kiel kordo, kiam ĝin ektuŝas kruda fingro kaj ĝi ekvi-bras kaj ne povas ĉesi vibri. Jen, povrulo, efiko de viaj elbaj golfetoj kaj la ĉeĥ kanaro. Vi ne trinkis ekde la naskiĝo vinon, kiel ĉi tieaj infanoj.
 
 Kvazaŭ senheredigita de ĉiu ĝojo, Gasparo observis, kiel
 
@@ -3770,14 +3665,9 @@ Ili venis al la dometo de Sanson en strato des Marchands
 
 kaj eniris.
 
-”Vi estas en la domo de la ekzekutisto,” bonvenigis lin Kle-
-
+”Vi estas en la domo de la ekzekutisto,” bonvenigis lin Klemento. ”Laŭ dekreto, konfirmita de la reĝo, respubliko kaj
 **103**
-
-
 *e* LIBRO
-
-mento. ”Laŭ dekreto, konfirmita de la reĝo, respubliko kaj
 
 imperiestro, neniu darfas la realiganton de juĝ-verdiktoj nomi ekzekutisto. Sed ĉiu nomas tiun metion tiel kaj neniu
 
@@ -3817,12 +3707,8 @@ la kapo…”
 
 Gasparo aŭskultis enpense. Kiel intime ligiĝas la historio de
 
-Francio kun tiu ĉi modesta ĉambreto! ĉe ĉi tiu tablo sidis tiuj, kiuj realigis la kruelajn verdiktojn de la regantoj kaj poste po-poljuĝojn super la eksaj regantoj. ĉi tien ili venadis lacaj, la-104
-
-
+Francio kun tiu ĉi modesta ĉambreto! ĉe ĉi tiu tablo sidis tiuj, kiuj realigis la kruelajn verdiktojn de la regantoj kaj poste po-poljuĝojn super la eksaj regantoj. ĉi tien ili venadis lacaj, lavis sin, metis la lacigitajn brakojn surtablen kaj iliaj edzinoj alportis al ili vespermanĝon.
 *e* LIBRO
-
-vis sin, metis la lacigitajn brakojn surtablen kaj iliaj edzinoj alportis al ili vespermanĝon.
 
 Klemento komprenis la pensojn de sia kamarado.
 
@@ -3972,9 +3858,7 @@ serĉis la kondamniton. De temp’ al tempo li ekvidis vizaĝon,
 
 kiu ŝajnis esti konata al li, kiu kvazaŭ ekbrilus pro surprizo kaj alvokis rapide aliajn vizaĝojn: Jen, tio estas Klemento Longval!”
 
-Li provis pensi pri aliaj aferoj. Sed areto da homoj, kiu aliĝis al ili kaj akompanis ilin, apenaŭ tion permesis al li. Hufobatoj, rulbrulado de lignaj radoj sur pavimo, muĝa konversacio — ĉion ĉi li perceptis kiel en duondormo. Dankeme li apogis sin je la kubuto de Gasparo. La blanka suno senbrile dia-
-
-fanis tra nebuloj en la malvarma aero. La tegmentoj nigris kaj
+Li provis pensi pri aliaj aferoj. Sed areto da homoj, kiu aliĝis al ili kaj akompanis ilin, apenaŭ tion permesis al li. Hufobatoj, rulbrulado de lignaj radoj sur pavimo, muĝa konversacio — ĉion ĉi li perceptis kiel en duondormo. Dankeme li apogis sin je la kubuto de Gasparo. La blanka suno senbrile diafanis tra nebuloj en la malvarma aero. La tegmentoj nigris kaj
 
 malsekis.
 
@@ -3990,12 +3874,8 @@ Gasparo lin kuraĝigis. Foulard kapjesis kaj respondis per timigitaj okuloj. Gas
 
 Foulard legis klare el la grimacoj de Deburau. Li levis la kapon kaj firme, nur iom spasmopaŝe ascendis la ŝtupetojn. Tie
 
-lin prenis la helpantoj. Ili igis lin ekgenui, katenis liajn ma-108
-
-
+lin prenis la helpantoj. Ili igis lin ekgenui, katenis liajn manojn kaj lian kapon enmetis en randrondon. Foulard kuŝis
 *e* LIBRO
-
-nojn kaj lian kapon enmetis en randrondon. Foulard kuŝis
 
 senpove, sed ankaŭ li turnis la okulojn al tiu, kiu laste refortigis lin. Sian tutan povon, kiun Deburau kapablis, li metis en sian vidon: aliel ĝi ne eblas! Akceptu la punon, repaciĝu, nur
 
@@ -4035,14 +3915,9 @@ Magdalena.
 
 ”Se vi volus, patrono, ni prizorgos tion jam mem,” kompreneme diris unu el la helpantoj.
 
-Klemento elpoŝigis la manon kaj metis ĝin sur la elstreĉitajn manplatojn. La ĉaro enveturis en la pordegon kaj Kle-
-
+Klemento elpoŝigis la manon kaj metis ĝin sur la elstreĉitajn manplatojn. La ĉaro enveturis en la pordegon kaj Klemento kun Gasparo turnis sin por foriri. Tiumomente elkuris el la pordego junulo, rapide pririgardis ambaŭ virojn kaj
 **109**
-
-
 *e* LIBRO
-
-mento kun Gasparo turnis sin por foriri. Tiumomente elkuris el la pordego junulo, rapide pririgardis ambaŭ virojn kaj
 
 poste aliris al ili. ”ĉu vi permesos?” li diris kaj almetis sian manplaton al la maniko de Klemento.
 
@@ -4071,9 +3946,7 @@ Margot
 
 Miniteatro Funambules balanciĝis kvazaŭ sur ondoj;
 
-kiam ĝin la ministro duonsufokis, la publiko estis disiĝanta por pli bona spektaklo; kiam la repertuaro vigliĝis, ankaŭ la kaso riĉiĝis. Enkonduko de miniteatraĵoj signifis variigon de la programo, grandan alfluon da spektantoj. La direk-
-
-toroj el Funambules engaĝis la komediantajn familiojn de
+kiam ĝin la ministro duonsufokis, la publiko estis disiĝanta por pli bona spektaklo; kiam la repertuaro vigliĝis, ankaŭ la kaso riĉiĝis. Enkonduko de miniteatraĵoj signifis variigon de la programo, grandan alfluon da spektantoj. La direktoroj el Funambules engaĝis la komediantajn familiojn de
 
 Blondin kaj Loyal. Elektante teatraĵojn, ili havis feliĉan manon. Iliaj artistoj kapablis alproksimiĝi al sia publiko. Dume
 
@@ -4145,9 +4018,7 @@ la nomo — erare presita — Desbureau, sed nur tial, por ke
 
 Bertrand diferencigu lin de alia Baptisto en alia teatro.
 
-Semajnon post vizito de sinjoro Saqui, kiam estis kontraktitaj detaloj kaj engaĝitaj novaj komediantoj, aperis tia afiŝtabuleto ankaŭ sur la pordo de la ”Teatro de Akrobatoj”. Bertrand kaj Fabien figuris tie kiel kompaniuloj kaj asociitaj direktoroj; la ensemblo estis riĉigita je la fratoj Laurent, junaj angloj, danckolektivo kaj bonaj akrobatoj, inter kiujn revenis ge-
-
-fratoj Charigni. Bertrand kaj Fabien per tio malkaŝis siajn intencojn; ili pretis utili al la najbara teatro helpe de siaj apertoj, sed destinis ĝian aktivadon ekskluzive akrobata, dum por
+Semajnon post vizito de sinjoro Saqui, kiam estis kontraktitaj detaloj kaj engaĝitaj novaj komediantoj, aperis tia afiŝtabuleto ankaŭ sur la pordo de la ”Teatro de Akrobatoj”. Bertrand kaj Fabien figuris tie kiel kompaniuloj kaj asociitaj direktoroj; la ensemblo estis riĉigita je la fratoj Laurent, junaj angloj, danckolektivo kaj bonaj akrobatoj, inter kiujn revenis gefratoj Charigni. Bertrand kaj Fabien per tio malkaŝis siajn intencojn; ili pretis utili al la najbara teatro helpe de siaj apertoj, sed destinis ĝian aktivadon ekskluzive akrobata, dum por
 
 si mem ili volis rezervi preferojn de pantomimo.
 
@@ -4167,14 +4038,9 @@ Sed lia obstaklo estis netransirebla; ĝi estis Felikso en la rolo de Arlekeno, 
 
 en Funambules. Deburau estimis Felikson kaj malamis Arlekenon. Kaj la dua malhelpo, same daŭra, estis la intenco de
 
-la reĝaj oficoj, ne permesi al miniteatroj en periferio la prosperadon. La polico konstatis neanoncitan kaj oficiale neper-
-
+la reĝaj oficoj, ne permesi al miniteatroj en periferio la prosperadon. La polico konstatis neanoncitan kaj oficiale nepermesitan fuzion de la du teatroj kaj provizore fermis la Teatron de la Akrobatoj. La situacio de aliaj entreprenoj ne estis
 **113**
-
-
 *e* LIBRO
-
-mesitan fuzion de la du teatroj kaj provizore fermis la Teatron de la Akrobatoj. La situacio de aliaj entreprenoj ne estis
 
 pli bona. Apenaŭ ili fortiĝis, jam denove venis nova malpermeso, ke ankaŭ en pantomimo ne darfas prezenti sin sur la
 
@@ -4944,9 +4810,7 @@ regas daŭre. Gasparo tion scias kaj kapablas sian publikon
 
 kompreni. Liaj etaj roloj entenas malmulte da okazoj, sed li
 
-estas inventema. En la teatraĵo ”Arlekeno en tombejo” li prezentas oldulon, kiu ne povas ekdormi kaj kiu surprizas la geamantojn rendevuantajn apud la tombeja muro en noktoĉemizo. Gasparo surkapigis ankoraŭ la nokto-ĉapon; la vor-
-
-toj jam superfluas, ne ekzistas la ulo en la kvartalo, kiu ne
+estas inventema. En la teatraĵo ”Arlekeno en tombejo” li prezentas oldulon, kiu ne povas ekdormi kaj kiu surprizas la geamantojn rendevuantajn apud la tombeja muro en noktoĉemizo. Gasparo surkapigis ankoraŭ la nokto-ĉapon; la vortoj jam superfluas, ne ekzistas la ulo en la kvartalo, kiu ne
 
 dirus, vidante la ĉapeton: Jen, Ludoviko!
 
@@ -5024,9 +4888,7 @@ Funebra etoso vastis tra la stratoj. ĉar la homoj timis paroli, ĉiu paŝis, kv
 
 niaj koroj.”
 
-Malgraŭ la fakto, ke Napoleono neniam helpis ilin, lia nomo fariĝis en metamorfozoj de la historio la nomo de espero. ĉie sur la stratoj eksonis denove la kantoj el la napoleona periodo kaj gardistojn oni ne vidis. Kaj nur la respublika-
-
-noj pli firme kaj pli decide laŭtis, kiam ili diradis al la mal-kredemaj: ”La sekvanto? Nova espero? Jen ni mem estas.”
+Malgraŭ la fakto, ke Napoleono neniam helpis ilin, lia nomo fariĝis en metamorfozoj de la historio la nomo de espero. ĉie sur la stratoj eksonis denove la kantoj el la napoleona periodo kaj gardistojn oni ne vidis. Kaj nur la respublikanoj pli firme kaj pli decide laŭtis, kiam ili diradis al la mal-kredemaj: ”La sekvanto? Nova espero? Jen ni mem estas.”
 
 Preskaŭ ĉiuj homoj, kiujn Gasparo renkontadis, triste rigardis; rare li konstatis en ies vizaĝo malican kontentiĝon. La
 
@@ -5038,14 +4900,9 @@ la hospitalo ekscitiĝis. Kvankam estis jam malfrue, li eniris
 
 trankvile la pordegon kaj ascendis la ŝtuparon al longa kaj
 
-malvarma koridoro, kiu similis al koridoroj en la mallibere-
-
+malvarma koridoro, kiu similis al koridoroj en la malliberejo. Maljuna flegistino ĵus eliris el la salonego. Ankaŭ ŝia rigardo plenis de tristo.
 **132**
-
-
 *e* LIBRO
-
-jo. Maljuna flegistino ĵus eliris el la salonego. Ankaŭ ŝia rigardo plenis de tristo.
 
 ”Kiun vi serĉas?” ŝi demandis.
 
@@ -5204,14 +5061,9 @@ de Sansono staras veturilo ŝarĝita per meblaro, kiun Gasparo rekonas. La pordo
 
 La juĝa oficisto kun la bildo subbrake eliras. Ekzekuciisto!
 
-”ĉu ankaŭ vi estas kreditoro?” li demandas, ekvidinte Gas-
-
+”ĉu ankaŭ vi estas kreditoro?” li demandas, ekvidinte Gasparon. Tiu kapneas. Li aŭdas, kiel bruegas radoj de la veturilo.
 **136**
-
-
 *e* LIBRO
-
-paron. Tiu kapneas. Li aŭdas, kiel bruegas radoj de la veturilo.
 
 Poste li aŭdacas pluen.
 
@@ -5343,14 +5195,9 @@ Marcel, kie la vizitoj estas malpermesataj. Al kelkaj linioj de la sciigo almeti
 
 Watteau al portreto de aktoro el la itala komedio, kiun posedas la pentristo David.”
 
-La vizitkarton kaj bildon oni transdonis al Gasparo en vestejo antaŭ la prezentado. Enpense li rigardis la propran viza-
-
+La vizitkarton kaj bildon oni transdonis al Gasparo en vestejo antaŭ la prezentado. Enpense li rigardis la propran vizaĝon, respegulanta sin en la spegulero surtable, sed li vidis nek siajn okulojn, nek la perukon super la frunto. Li pensis pri la bela kaj gaja Eŭgeno, kiu tiel mallonge restadis en lia vivo.
 **139**
-
-
 *e* LIBRO
-
-ĝon, respegulanta sin en la spegulero surtable, sed li vidis nek siajn okulojn, nek la perukon super la frunto. Li pensis pri la bela kaj gaja Eŭgeno, kiu tiel mallonge restadis en lia vivo.
 
 Neniam plu li ŝercos kun kelnerinoj, ne gustumos la burgundan vinon ĉe sinjorino panjo Cadet; en malvarman ĉelon li
 
@@ -5425,14 +5272,9 @@ Baptisto.”
 
 Sed la direktoro opiniis tion manko de aktora arto. Pieroto havis nenian ŝancon pligrandigi sian repertuaron. Denove
 
-li ekmeditis super la bildo fare de Watteau. Kio ankoraŭ man-
-
+li ekmeditis super la bildo fare de Watteau. Kio ankoraŭ mankas al mi por konvinki la ceterajn? En kio mi malmulte elokventas? En kio mi eraras? Li serĉadis antaŭ spegulo la plej
 **141**
-
-
 *e* LIBRO
-
-kas al mi por konvinki la ceterajn? En kio mi malmulte elokventas? En kio mi eraras? Li serĉadis antaŭ spegulo la plej
 
 konvenan mienon.
 
@@ -5466,14 +5308,9 @@ Iutage disfamiĝis informo, ke oni senkapigos kvar serĝentojn el la fortikaĵo 
 
 malstreĉo.
 
-”Brave, ke vi venis, Gasparo,” li bonvenigis tiun. ”Vi ŝpa-
-
+”Brave, ke vi venis, Gasparo,” li bonvenigis tiun. ”Vi ŝparos al mi vojon.” Li montris grandan dokumenton, kuŝantan
 **142**
-
-
 *e* LIBRO
-
-ros al mi vojon.” Li montris grandan dokumenton, kuŝantan
 
 en fenestra niĉo.
 
@@ -5661,7 +5498,7 @@ Filibert.
 
 ”Deburau, rapidu al Felikso, li volas ankoraŭ paroli kun vi.”
 
-”A˛, kia doloro,” kaŭriĝas Felikso. ”ĉu vi jam pretas?”
+”Aĥ, kia doloro,” kaŭriĝas Felikso. ”ĉu vi jam pretas?”
 
 ”Nur mi ŝms min!”
 
@@ -5687,9 +5524,9 @@ pruvi, ke sen mi Bertrand ne povas ludi. Sed por mi gravas la
 
 teatro. Tial mi elektis vin.”
 
-”A˛,” konfuziĝis Deburau.
+”Aĥ,” konfuziĝis Deburau.
 
-”Aąŭ o˛, ne gravas. Kiam vi venos surscenejen, diru al vi:
+”Aĥŭ oĥ, ne gravas. Kiam vi venos surscenejen, diru al vi:
 
 La olda Felikso scias, kiel danĝeras montri, ke aliulo kapablas fari la samon. Sed li kredas mian talenton kaj scias, ke mi meritas tion. Diru laŭtvoĉe: ’Felikso kredas mian talenton!’ Ripe-tu tion, kiam vi venos antaŭ la publikon!”
 
@@ -5832,14 +5669,9 @@ momenton mi atendis, hometo, dudek jarojn. Mi devus al vi
 
 rakonti kaj vi apertus la okulojn. Al vi ĉiuj mi devus rakonti, kiaj estis tiuj dudek jaroj, pensas Gasparo en la vestgardejo.
 
-Neniu diras ion al li, ĉiuj rapidas kiel ĉiam kaj parolas an-
-
+Neniu diras ion al li, ĉiuj rapidas kiel ĉiam kaj parolas ankoraŭ malpli ol iam. Bone, diras al Gasparo lia sperto. Apartenis al vi la gloro, ĉar jam aperis ĉi tie ĝia fidela akompanan-to, envio.
 **150**
-
-
 *e* LIBRO
-
-koraŭ malpli ol iam. Bone, diras al Gasparo lia sperto. Apartenis al vi la gloro, ĉar jam aperis ĉi tie ĝia fidela akompanan-to, envio.
 
 Alvenas direktoro Bertrand. ”Jen vi havas peceton da sapo,” li diras al li, kaj metas ĝin surranden de lavabo. La koro de Gasparo eksaltetas. Tion la direktoro neniam al iu faris.
 
@@ -6376,14 +6208,9 @@ rememoro ekbriletis. La ponto. Lumo super la balustrado!
 
 Kverelo! Homoj!
 
-Li ekrigardas ankoraŭ unufoje. La virino ekridetas. Kaj Ga-
-
+Li ekrigardas ankoraŭ unufoje. La virino ekridetas. Kaj Gasparo pie okulfiksas ŝin. Kiam ŝi ekridetis, en la okuloj aperis tiom da boneco kaj afableco, ke ŝi aspektis kiel madono.
 **163**
-
-
 *e* LIBRO
-
-sparo pie okulfiksas ŝin. Kiam ŝi ekridetis, en la okuloj aperis tiom da boneco kaj afableco, ke ŝi aspektis kiel madono.
 
 ”ĉu li jam rekonsciiĝis?” aŭdiĝis voĉo malantaŭe.
 
@@ -6432,7 +6259,7 @@ Gasparo ankoraŭ ne havas klaran kapon. Intermite eksonas ene bruego, fajfado. H
 
 manojn de l’ rivero; sed ĉe tiu rememoro li tremetas, kvazaŭ
 
-ĝis nun ili tuŝus lin. La pasinteco estasąosa.
+ĝis nun ili tuŝus lin. La pasinteco estasĥosa.
 
 ”Kie mi nun estas?”
 
@@ -6677,14 +6504,9 @@ potenco eklezia kreskis. Procesio alternis procesion.
 
 La popolo havis unusolan armilon: B ranger’on. El liaj amikoj formiĝis jam potenco, kiun necesis respekti. Kiam la kortego postulis monon por ekspedicio al Hispanio, respondis
 
-senatano Manuel, proksima al B ranger: Ni permesos neni-
-
+senatano Manuel, proksima al B ranger: Ni permesos nenion. Viaj elspezoj superas dum unu jaro tiujn de la imperiestro dum dudek kvin jarojn.
 **170**
-
-
 *e* LIBRO
-
-on. Viaj elspezoj superas dum unu jaro tiujn de la imperiestro dum dudek kvin jarojn.
 
 ”Kion diros je tio la reĝo?” demandis la ministroj.
 
@@ -6855,14 +6677,9 @@ Kion mi havas tie? pensas Kristoforo. Gasparo alpaŝas kaj
 
 senpolvigas lian ŝultron. Li mienas tiel servute, ke ankaŭ Kristoforo ekridetas. ŝanĝo en la ludo. Gasparo turnas sin al li
 
-kaj ekridas kune, ekbatas lian ŝultron. Adolfo volas tion repa-
-
+kaj ekridas kune, ekbatas lian ŝultron. Adolfo volas tion repagi, sed jen, li sentas ies manon enpoŝe. Li ekpalpas, sed jam
 **174**
-
-
 *e* LIBRO
-
-gi, sed jen, li sentas ies manon enpoŝe. Li ekpalpas, sed jam
 
 estas tarde. Lian tranĉilon havas Deburau. Adolfo morniĝas.
 
@@ -6906,14 +6723,9 @@ Ambaŭ lin surprizite ekrigardis.
 
 ”Gasparo — kaj lerni seruristan metion?” frapis Adolfo siajn femurojn. ”Ja, li estas aktoro.”
 
-Gasparo estis kortuŝita. ”Sciu, Kristoforo,” li diris. ”Mi sci-
-
+Gasparo estis kortuŝita. ”Sciu, Kristoforo,” li diris. ”Mi scias, kion ni faros. Ankoraŭ unufoje mi provos tion. Se ĝi fiaskus, tiam vi kondukos min al via kuzo. Oni povas esti utila al
 **175**
-
-
 *e* LIBRO
-
-as, kion ni faros. Ankoraŭ unufoje mi provos tion. Se ĝi fiaskus, tiam vi kondukos min al via kuzo. Oni povas esti utila al
 
 la homaro ankaŭ farante serurojn, por ke ŝtelistoj ne povu ilin malŝlosi.”
 
@@ -7156,12 +6968,8 @@ La aktoroj mienas sendecide. Al tiuj, kiuj lin vidis, li plaĉis; sed la komedia
 
 dumpaŭze al direktorejo. Ankaŭ Felikso estas tie, sen peruko, kun vizaĝo ŝminkita duonfrunte. Ankoraŭ elprofunde li
 
-spiras post la finala danco. Gasparo staras, silentas kaj rigar-181
-
-
+spiras post la finala danco. Gasparo staras, silentas kaj rigardas vizaĝen al siaj labordonantoj. Ili decidos pri Pieroto, sed samtempe ankaŭ pri Gasparo Deburau.
 *e* LIBRO
-
-das vizaĝen al siaj labordonantoj. Ili decidos pri Pieroto, sed samtempe ankaŭ pri Gasparo Deburau.
 
 ”Nu?” demandas sendecide Fabien.
 
@@ -7177,9 +6985,7 @@ La koro de Gasparo haltis.
 
 Lambert, kiu verkas por ni novan pantomimon, ke li alskribu tien ege gravan rolon por Pieroto! Rolos en ĝi Deburau.”
 
-Gasparo preskaŭ estis eklarmonta. Silentigu vin, frenezulo! Ankaŭ liaj manoj, sciantaj mediti kaj pensi, vagas nuną-
-
-ose sur brusto, kaptas faldon de kitelo, la polmoj kunpremiĝas. La kaduka tolo ne eltenis tiom vervan manifestiĝon kaj
+Gasparo preskaŭ estis eklarmonta. Silentigu vin, frenezulo! Ankaŭ liaj manoj, sciantaj mediti kaj pensi, vagas nunĥose sur brusto, kaptas faldon de kitelo, la polmoj kunpremiĝas. La kaduka tolo ne eltenis tiom vervan manifestiĝon kaj
 
 disŝiriĝis.
 
@@ -7210,7 +7016,7 @@ etaj knaboj.
 
 *e* LIBRO
 
-En tio eąs tiom da amaraj rememoroj, ke kiam Gasparo
+En tio eĥs tiom da amaraj rememoroj, ke kiam Gasparo
 
 foriras el la vestejo, neniu ion malican diras. Kaj dum li iras tra la koridoro eksteren, ŝajnas al li, ke iu lin observas.
 
@@ -7500,14 +7306,9 @@ Felikso.”
 
 Kaj Deburau fine eksciis, pro kio la model-reĝo honoris lin
 
-per sia vizito. ”Mi staris nun kiel modelo por civitano Bou-
-
+per sia vizito. ”Mi staris nun kiel modelo por civitano Bouquet kaj tiu komisiis min elserĉi modelon de Arlekeno. Mi vizitis jam tri kabaredojn — sed nur ĉi tie mi trovis sinjoron —
 **189**
-
-
 *e* LIBRO
-
-quet kaj tiu komisiis min elserĉi modelon de Arlekeno. Mi vizitis jam tri kabaredojn — sed nur ĉi tie mi trovis sinjoron —
 
 sinjoron Deburau. Li ne komprenis bildojn, sed surbilde li
 
@@ -7572,7 +7373,7 @@ eliris eksteren.
 
 ankoraŭ li ne akiris la gloron, je kiu mi kutimas. Sed mi ne
 
-kunlaboras kun li longe. A˛, civitano Deburau, ĉu vi atente rimarkis la trian statuon ĉe la rando de la dekstra flanko de la
+kunlaboras kun li longe. Aĥ, civitano Deburau, ĉu vi atente rimarkis la trian statuon ĉe la rando de la dekstra flanko de la
 
 aleo en Tuilerioj?”
 
@@ -7580,9 +7381,9 @@ Gasparo konfesis sian nescion.
 
 ”Kia linio! Kiaj muskoloj sur la suroj! Kia rektokliniĝo! La
 
-efektiva A˛ilo!”
+efektiva Aĥilo!”
 
-”A˛ilo?”
+”Aĥilo?”
 
 ”Jes. Jen mi. Min faris Gross. Grandioza sento, se ni scias,
 
@@ -7727,7 +7528,7 @@ Cadamour eniris kaj ekmienis ĉagrene, ekvidinte Gerardon.
 
 ”Estu falsa profeto, civitano Gerardo!”
 
-”ĉu vi jam vidis, Bouquet, la novan Delacroix-on? Masakrojn sur ˘ios. Ne? Do kuregu tien. Lasu ĉion kaj kuru, kuregu! Tio estas la vivo de la koloroj kaj formoj. Kiaj konkeroj!”
+”ĉu vi jam vidis, Bouquet, la novan Delacroix-on? Masakrojn sur Ĥios. Ne? Do kuregu tien. Lasu ĉion kaj kuru, kuregu! Tio estas la vivo de la koloroj kaj formoj. Kiaj konkeroj!”
 
 ”ĉu iri tuj kun vi?”
 
@@ -7751,7 +7552,7 @@ peniko enmane. Cadamour indigne forturniĝis; male Deburau, kiu aŭskultis la vo
 
 ”ĉu vi opinias?” ĝoje demandis Gasparo.
 
-”Bedaŭrinde,” e˛is Cadamour.
+”Bedaŭrinde,” eĥis Cadamour.
 
 **194**
 
@@ -7797,9 +7598,9 @@ Ekkapti ĝian intereson, gvidi ĝin — haltigi, lasi streĉita kaj
 
 tion per sekvinta movo transformi je miro aŭ rido. Li sentis,
 
-kvazaŭ li ludus kun e˛o. En momento li eksentis, kiam la e˛o
+kvazaŭ li ludus kun eĥo. En momento li eksentis, kiam la eĥo
 
-ne respondis al lia intenco kaj kiam perdiĝis la reciproka rilato, la e˛o, kiun li bezonis por emfazi esprimon aŭ geston
+ne respondis al lia intenco kaj kiam perdiĝis la reciproka rilato, la eĥo, kiun li bezonis por emfazi esprimon aŭ geston
 
 ĝuste malan, ol ĉiuj atendis.
 
@@ -7826,7 +7627,7 @@ Sed li ne atendis la fraŭlinon el bufedo. Tial ankaŭ li ne vidis **196**
 
 *e* LIBRO
 
-ŝin, eĉ ne, kiam ŝi elkuris el sia vendejo trotuaren kaj malfeliĉa aŭskultis la ree˛on de liaj paŝoj.
+ŝin, eĉ ne, kiam ŝi elkuris el sia vendejo trotuaren kaj malfeliĉa aŭskultis la reeĥon de liaj paŝoj.
 
 Bertrand baldaŭ konstatis, ke sola li ne kapablas legi manuskriptojn, kvereli kun aktoroj, registri monpunojn kaj direkti la tutan teatran agadon. Li informiĝis inter ekspertoj kaj akceptis kiel novan kunulon sinjoron Cot’ d’Ordan, kiun li
 
@@ -7852,14 +7653,9 @@ la ensemblo, por ke ĝi konformu al liaj planoj. Multon li atendis de la anglaj 
 
 Felikso anoncis, ke prefere li foriros al sinjorino Sagui, ĉar li ne intencas ludi sekundaran rolon. Nova danĝero por Deburau.
 
-”Ni maldungu prefere pli junajn aktorojn. ĉu Deburau-
-
+”Ni maldungu prefere pli junajn aktorojn. ĉu Deburauon?” Sed Bertrand sciis el sia sperto, kiel preta kaj kapabla
 **197**
-
-
 *e* LIBRO
-
-on?” Sed Bertrand sciis el sia sperto, kiel preta kaj kapabla
 
 estas Gasparo. ”Ni ne tro hastu, por ne bedaŭri,” li persvadis
 
@@ -7893,7 +7689,7 @@ validos post du jaroj. Brilege, ĉu? Vi akceptas, ĉu? Pri tio ni devas interkon
 
 ”Sed dume?”
 
-”A˛, vi trabatiĝos. Preskaŭ ĉiuj niaj aktoroj havas flankokupojn. Unu estas ladaĵisto, alia vitras fenestrojn, la tria komercas kun vino. Ankaŭ niaj primadonoj kudras kaj faras ĉapelojn. Kaj vi tamen majstras naŭ metiojn.”
+”Aĥ, vi trabatiĝos. Preskaŭ ĉiuj niaj aktoroj havas flankokupojn. Unu estas ladaĵisto, alia vitras fenestrojn, la tria komercas kun vino. Ankaŭ niaj primadonoj kudras kaj faras ĉapelojn. Kaj vi tamen majstras naŭ metiojn.”
 
 ”Mi opiniis, ke teatron oni faru konstante, dum sia tuta
 
@@ -8099,7 +7895,7 @@ kaj rigardis la publikon, Picard serĉis enpoŝe monerojn. Li rimarkis, ke la bi
 
 ”Kio okazis?” li demandis, donante monon al ŝi. ”Kio malgaja okazis al vi en tiu ĉi ĝoja teatro?”
 
-”A˛, pardonu,” ekskuze petis la knabino kaj viŝis siajn okulojn per poŝtuko.
+”Aĥ, pardonu,” ekskuze petis la knabino kaj viŝis siajn okulojn per poŝtuko.
 
 ”Nu diru tion al mi,” klinis sin Picard al ŝi kaj ankaŭ la ceteraj turnis sin scivoleme al ŝi.
 
@@ -8176,14 +7972,9 @@ kun ardo. Dume ŝajnis, ke ĉio karuselas ĉirkaŭ li kaj li restas meze sola, k
 
 esprimon, plena de bonkoreco, radianta per interna ĝojo. Inter tiuj du polusoj variis sur lia vizaĝo tuta skalo de la sentoj kaj humoroj. Sed liaj lipoj eĉ ne unufoje rikanis, eĉ ne unufoje ekridis plene. ĉiam tio manifestis nur la internan streĉon kaj travivaĵon.
 
-Pieroto faris apenaŭ kvaronon de iliaj paŝoj. Apenaŭ deko-
-
+Pieroto faris apenaŭ kvaronon de iliaj paŝoj. Apenaŭ dekonon de iliaj gestoj. Sed dume li estis el ĉiuj plej komprenebla kaj gaja.
 **204**
-
-
 *e* LIBRO
-
-non de iliaj gestoj. Sed dume li estis el ĉiuj plej komprenebla kaj gaja.
 
 Pieroto estis aktoro, konanta ĉion. Li certis pri la amo same
 
@@ -8309,14 +8100,9 @@ post fino de prezentado. La homoj eliradis, diskutis, eksonis
 
 ankaŭ rido. La etaj vendejoj, profitantaj apud la miniteatro,
 
-fermiĝis. Nelonge poste ĉeporde aperis la geaktoroj. Ili ĉir-
-
+fermiĝis. Nelonge poste ĉeporde aperis la geaktoroj. Ili ĉirkaŭrigardis, enspiris freŝan aeron kaj poste lante aŭ rapidpaŝe foriradis. Je Mariana kaj Flora atendis fiakroj kun frako interne. Ili estis forveturantaj, fiere desupre rigardante la kolegojn, fuĝantajn antaŭ la nokta pluvo.
 **207**
-
-
 *e* LIBRO
-
-kaŭrigardis, enspiris freŝan aeron kaj poste lante aŭ rapidpaŝe foriradis. Je Mariana kaj Flora atendis fiakroj kun frako interne. Ili estis forveturantaj, fiere desupre rigardante la kolegojn, fuĝantajn antaŭ la nokta pluvo.
 
 La firmamento larmis dum la hodiaŭa sepulto. Subite aŭdiĝis rapida klakado de ŝuoj. La kvar viroj, kiuj la unuaj forlasis la teatron, estis revenantaj. Preskaŭ ili devancis unu la
 
@@ -8499,12 +8285,8 @@ La nokto floris per belo, kiam Gasparo estis foriranta hejmen. Kian ludon la viv
 
 de Arlekeno kaj li estis almozulo, senigita eĉ de ĉifonoj de
 
-espero. Kaj ĝi svingis denove kaj li estis riĉulo, ricevinta la plej valoran donacon: kredon pri la homa komprenemo. Kaj an-211
-
-
+espero. Kaj ĝi svingis denove kaj li estis riĉulo, ricevinta la plej valoran donacon: kredon pri la homa komprenemo. Kaj ankoraŭ multe pli: kredon pri si mem. La homoj el kvartalo
 *e* LIBRO
-
-koraŭ multe pli: kredon pri si mem. La homoj el kvartalo
 
 aplaŭdis, ĉar ili distris sin, ĉar li ĝojigis ilin kaj ridigadis. ĉu ne estis ĉi tiuj la unuaj, kiuj aplaŭdis al li kiel al artisto?”
 
@@ -8696,12 +8478,8 @@ vizaĝon kaj belan ruĝan buŝeton.
 
 ”ĉu iri por iom da tempo al Luksemburgia ĝardeno?” li
 
-proponis. Tra stratoj blovetis malseka malvarmeto kaj la venanta aŭtuno rekolorigadis suprojn de aleoj per sia kruda spiro. Gasparo aŭskultis, feliĉa, kiel apud li klaketas sur la rufo-216
-
-
+proponis. Tra stratoj blovetis malseka malvarmeto kaj la venanta aŭtuno rekolorigadis suprojn de aleoj per sia kruda spiro. Gasparo aŭskultis, feliĉa, kiel apud li klaketas sur la rufokolora vojeto la paŝoj de la knabino. ”ĉu mi povas demandi,
 *e* LIBRO
-
-kolora vojeto la paŝoj de la knabino. ”ĉu mi povas demandi,
 
 fraŭlino Désirée, kiu kaj kio vi estas?”
 
@@ -8721,9 +8499,7 @@ moki vin. Famo pri ĉapelistinoj diris, ke ili estas etaj tiraninoj.
 
 ”ĉu via onklino havas grandan atelieron?”
 
-”Tri grandajn salonojn. Al ĉiuj dukinoj el kvartalo Saint-
-
-Germain ŝi liveras.” Désirée gaje ekridis kaj Gasparo trovis en la rido signon de fierego.
+”Tri grandajn salonojn. Al ĉiuj dukinoj el kvartalo SaintGermain ŝi liveras.” Désirée gaje ekridis kaj Gasparo trovis en la rido signon de fierego.
 
 ”Kial vi loĝas do en tiu ĉi strateto?”
 
@@ -8758,7 +8534,7 @@ knabino arde. ŝi ŝatas lukson, ekpensis Gasparo, mi estas perdita. Sed tamen l
 
 akiros ŝian inklinon pro mia malparolemo.
 
-”Mi vidis superban meblaron utre˛tan ĉe dukino de Artois.”
+”Mi vidis superban meblaron utreĥtan ĉe dukino de Artois.”
 
 ”ĉu vi estis ĉe la dukino de Artois?” konsterniĝis Pieroto.
 
@@ -8788,12 +8564,8 @@ estis preskaŭ ĉiam aliloke. Mi ne povas ĉion memori.”
 
 Gasparo observis la knabinon kun sekreta suspekto. Sed ŝi
 
-mienis serioze kaj ŝiaj okuloj brilis. ŝia sopiro pri lukso lin embarasis. Sed plaĉis al li ŝia entuziasmo kaj la infana gaje-218
-
-
+mienis serioze kaj ŝiaj okuloj brilis. ŝia sopiro pri lukso lin embarasis. Sed plaĉis al li ŝia entuziasmo kaj la infana gajemo, kiu influis ankaŭ lin. Nature, se li kredos al ŝi, tio samtempe signifas perdon de esperoj.
 *e* LIBRO
-
-mo, kiu influis ankaŭ lin. Nature, se li kredos al ŝi, tio samtempe signifas perdon de esperoj.
 
 ”Kial tamen vi venis al mi?” li miris sincere. La knabino
 
@@ -8842,7 +8614,7 @@ kolero ŝi estis tre ĉarma. Sed Gasparo komprenis tiumomente
 
 havis ilin ĝis nun en la buŝo. Ili iris senvorte. Kiam ili venis al la domo, Gasparo volis ebligi al ŝi honoran retiriĝon.
 
-”La utre˛ta meblaro, loĝio en operejo, veluro, tio estis ŝercoj, ĉu?” li diris kore. ”ĉu ni nun diros al ni la veron?”
+”La utreĥta meblaro, loĝio en operejo, veluro, tio estis ŝercoj, ĉu?” li diris kore. ”ĉu ni nun diros al ni la veron?”
 
 Ironia nuanco de lia rideto, kiu senvole aperis sur liaj lipoj, kaŭzis tion, kio okazis. ”ŝercoj?” ŝi respondis dolore. ”Tio
 
@@ -8946,14 +8718,9 @@ Fine ŝi mem ne scias solvon.”
 
 ”Tiom katastrofe ne statas la afero,” volis Gasparo konsoli la knabinon kuŝantan apude.
 
-”La afero pli mizeras, ol vi opinias. Se vi kuraĝus kaj deme-
-
+”La afero pli mizeras, ol vi opinias. Se vi kuraĝus kaj demetus ĉifonojn desur ŝi, vi trovus ŝin vestita kiel Eva en la paradizo.” Gasparo embarasite flankensidiĝis.
 **222**
-
-
 *e* LIBRO
-
-tus ĉifonojn desur ŝi, vi trovus ŝin vestita kiel Eva en la paradizo.” Gasparo embarasite flankensidiĝis.
 
 ”Kaj se vi bone vidas, vi ekvidus sur mi la jupon, en kiu ŝi
 
@@ -9052,14 +8819,9 @@ pli karaktera, pli bela, pli sprita.”
 
 ”Eĉ se mi mensogis?”
 
-”Ankaŭ mi mem mensogas al homoj desur la scenejo,” ek-
-
+”Ankaŭ mi mem mensogas al homoj desur la scenejo,” ekridetis Gasparo. ”Via mensogo, tio estis revado pri feliĉo.”
 **224**
-
-
 *e* LIBRO
-
-ridetis Gasparo. ”Via mensogo, tio estis revado pri feliĉo.”
 
 Post momento li aldiris: ”Sed ni ne nur revos. Ni devas ankaŭ
 
@@ -9116,7 +8878,7 @@ konstatis: ju pli da homoj estas en la salonego, des pli grandas la resono de la
 
 tri aliaj, kvazaŭ se vi vokas en montaro kaj deklivoj redonas
 
-e˛on el kelkaj flankoj. Sed se en la publiko estis pli da virinoj, oni ridis malpli. Eble tial, eksplikis Gasparo al si, ke la inoj pli emociiĝas. Li mem ankaŭ ne ridis, kiam li ekscitiĝis, indignis
+eĥon el kelkaj flankoj. Sed se en la publiko estis pli da virinoj, oni ridis malpli. Eble tial, eksplikis Gasparo al si, ke la inoj pli emociiĝas. Li mem ankaŭ ne ridis, kiam li ekscitiĝis, indignis
 
 aŭ timis. Sed knaboj ridas en gastejoj, sidante ĉe boteloj da
 
@@ -9142,14 +8904,9 @@ certe li furiozus. Se tio okazus al mi, li ridas, opinias tion bona ŝerco! i es
 
 kompato.
 
-ĉu vi rememoras, Gasparo, kiel tragedioj ŝajnis al vi elok-
-
+ĉu vi rememoras, Gasparo, kiel tragedioj ŝajnis al vi elokventaj? Pantomimo havas tiun avantaĝon, ke ĝi senigas dialogon de superfluaj detaloj kaj ebligas prezenti nur la ĉefan
 **226**
-
-
 *e* LIBRO
-
-ventaj? Pantomimo havas tiun avantaĝon, ke ĝi senigas dialogon de superfluaj detaloj kaj ebligas prezenti nur la ĉefan
 
 ideon. Sed vorto ne darfas manki al spektanto. Pantomimo
 
@@ -9303,14 +9060,9 @@ sed dume li ĉirkaŭrigardas; kiam li kutimiĝis al la transkulisa duonlumo kaj 
 
 bona konsilo.”
 
-”Sciu,” turnis sin la gasto al Bertrand. ”Dum mi vivas, an-
-
+”Sciu,” turnis sin la gasto al Bertrand. ”Dum mi vivas, ankoraŭ neniam mi abonis lokon en teatro. Mi faros escepton.
 **231**
-
-
 *e* LIBRO
-
-koraŭ neniam mi abonis lokon en teatro. Mi faros escepton.
 
 Mi abonos por ĉiu sabato loĝion. Mi alkondukos ĉi tien mian
 
@@ -9646,14 +9398,9 @@ li verkas teatraĵojn, surscenejigas ilin, pentras dekoraĵojn kaj ĉefrolas. Em
 
 Deburau havas la same bonan famon kiel lia amiko, kvankam li estas nek aŭtoro, nek pentras, nek estas mekanikisto;
 
-li estas nur Gilles; jam el tio videblas la supereco de lia uni-ka talento. Mi estas ravita de li kaj mi donus kvin viajn komi-
-
+li estas nur Gilles; jam el tio videblas la supereco de lia uni-ka talento. Mi estas ravita de li kaj mi donus kvin viajn komikulojn, ettalentajn aŭtorojn kun grandaj pretendoj por tiu ĉi
 **238**
-
-
 *e* LIBRO
-
-kulojn, ettalentajn aŭtorojn kun grandaj pretendoj por tiu ĉi
 
 unu simpla, modesta kaj tiel perfekta en sia malfacila fako.
 
@@ -9696,9 +9443,7 @@ minimuma prezo vi ekvidos ĉe ni eminentajn artistojn. Nur
 
 lian pli junan fraton en la rolo de Leandro! Ni prezentas la
 
-pantomimon ”Ora sonĝo”! Sinjoro Placido prezentas Kasandron! ĉe ni vi povas rigardi Morfeon, dion de sonĝoj! Die ĉarma fraŭlino Mariana prezentas Kolombinan! Ni ludas hodiaŭ la plej belan el ĉiuj pantomimoj, kiuj iam aperis surscene-
-
-je. Vi demandas, kiu ĝin verkis? Tion solan mi ne povas diri
+pantomimon ”Ora sonĝo”! Sinjoro Placido prezentas Kasandron! ĉe ni vi povas rigardi Morfeon, dion de sonĝoj! Die ĉarma fraŭlino Mariana prezentas Kolombinan! Ni ludas hodiaŭ la plej belan el ĉiuj pantomimoj, kiuj iam aperis sursceneje. Vi demandas, kiu ĝin verkis? Tion solan mi ne povas diri
 
 al vi. Sed vi povas kredi al mi, ke li estas fama aŭtoro, kiu ne darfas esti nomata. Rapidu, sinjoroj! Nia teatro havas sepcent
 
@@ -9786,7 +9531,7 @@ la loĝioj de Funambules vizitantoj, pri kiuj miregis la scenejo kaj la partero.
 
 Sed en la gazetoj aperis eĉ ne unu linio. La raporteto en
 
-Pandora sene˛is kaj neniu opiniis konvena, ke indus skribi pri
+Pandora seneĥis kaj neniu opiniis konvena, ke indus skribi pri
 
 la spektaklo sur bulvardo du Temple.
 
@@ -9941,14 +9686,9 @@ forŝiris sin de ŝi, foriris. La knabino lin postrigardis kaj pos-te retiris la
 
 ”Aneta!”
 
-La lumo ektremis, ekŝancelis, kvazaŭ infan-ŝipeton ekfra-
-
+La lumo ektremis, ekŝancelis, kvazaŭ infan-ŝipeton ekfrapus marondo. ŝi estis Désirée. Rebrilo de la flameto tremetis
 **245**
-
-
 *e* LIBRO
-
-pus marondo. ŝi estis Désirée. Rebrilo de la flameto tremetis
 
 sur ŝia vizaĝo. ĉu vi kalkulis kun tiu ĉi sceno? Kie estas, Pieroto, via ĉion pardonanta rideto?
 
@@ -9958,7 +9698,7 @@ ekflagris denove klare. ”ĉu vi solas hejme?” ŝi kapjesis.
 
 ”Ni iru do supren.”
 
-Li prenis ŝin delikate subbrake. La ŝtuparo e˛is de ĝemo.
+Li prenis ŝin delikate subbrake. La ŝtuparo eĥis de ĝemo.
 
 Kaj Gasparo dumvoje meditis. Ideoj venadis spontane. ĉu
 
@@ -10146,9 +9886,7 @@ Sed Gasparo ne perdis la kapon. Li turnis sin, kvazaŭ esplorante, de kie la faj
 
 *e* LIBRO
 
-Li frapetis sian frunton. La poto sur kameno! La vaporo foriras! Kaj fakte: eksonis nova fajfo, sed tiumomente, kiam Gasparo demetis kovrilon desur la poto, la fajfado ĉesis. Gasparo mem ekfajfis. Sed la ekscesulo malantaŭe ne lasis sin reba-
-
-ti. Li komencis denove, kaj ankoraŭ pli laŭte ol antaŭe. La
+Li frapetis sian frunton. La poto sur kameno! La vaporo foriras! Kaj fakte: eksonis nova fajfo, sed tiumomente, kiam Gasparo demetis kovrilon desur la poto, la fajfado ĉesis. Gasparo mem ekfajfis. Sed la ekscesulo malantaŭe ne lasis sin rebati. Li komencis denove, kaj ankoraŭ pli laŭte ol antaŭe. La
 
 publiko ne konsentis kun la provokanto; sed kiam klaris, ke
 
@@ -10180,12 +9918,8 @@ eksvingis kaj ĵetis la fajfileton en la salonegon. La publiko
 
 decidis, ke Deburau estas venkinto en la duelo, kaj kiam la
 
-brutulo enfone ne komprenis tion kaj volis daŭrigi la fajfadon, ĝi opiniis tion ofendo. Kelkaj junuloj ekkuris serĉi la pro-250
-
-
+brutulo enfone ne komprenis tion kaj volis daŭrigi la fajfadon, ĝi opiniis tion ofendo. Kelkaj junuloj ekkuris serĉi la provokanton. El ”pulbalkono” du metilernantoj kliniĝis, mire ke
 *e* LIBRO
-
-vokanton. El ”pulbalkono” du metilernantoj kliniĝis, mire ke
 
 ili ne elfalis transbalustraden, kaj montris: Tiu estis, tiu! Li volis forkuri, sed oni kaptis lin kaj prilumis. Gasparo ne eraris. Godot estis tiu, kiu volis venĝi.
 
@@ -10252,12 +9986,8 @@ surkotorne, hodiaŭ ĝi portas lignoŝuojn por koto. Pli frue la
 
 teatra arto havis siajn noktajn solenojn, reĝon ĉe la kruroj, sa-lonegojn en Palais Royal. Nuntempe la teatra arto manĝas
 
-terpomojn sur bulvardo du Temple, riparas siajn ŝiritajn ŝtrumpojn ĉe la pordego de sia teatro kaj ebriigas sin per mal-252
-
-
+terpomojn sur bulvardo du Temple, riparas siajn ŝiritajn ŝtrumpojn ĉe la pordego de sia teatro kaj ebriigas sin per malklara vino. Pli frue ĝi portis nomon Molé aŭ Talma. Hodiaŭ
 *e* LIBRO
-
-klara vino. Pli frue ĝi portis nomon Molé aŭ Talma. Hodiaŭ
 
 ĝi nomiĝas Deburau.
 
@@ -10338,7 +10068,7 @@ brava homo. Diri al Parizo senskrupule, ke ĉiuj ĝiaj teatroj
 
 valoras neniom, kaj ke li trovis la arton en malpura periferio, en la plej mizera miniteatro, en pantomimo — kaj en Deburau…
 
-Li akordiĝis kun Désirée pri la geedziĝo, kuris al paroęjo;
+Li akordiĝis kun Désirée pri la geedziĝo, kuris al paroĥjo;
 
 posttagmeze li jam okupis sian lokon en la teatro.
 
@@ -10420,14 +10150,9 @@ estis tre bela en la nova robo, sed la pastro geedziganta ilin, tro rapidis kaj 
 
 kun la tuta majesto, konvenanta al tiu momento.
 
-Kiam ili estis elirantaj el la kirko, atendis ilin tie homama-
-
+Kiam ili estis elirantaj el la kirko, atendis ilin tie homamaso, veninta rigardi la edziĝfeston de Pieroto kaj komencis
 **256**
-
-
 *e* LIBRO
-
-so, veninta rigardi la edziĝfeston de Pieroto kaj komencis
 
 skandi la konatan ”Ho-ho-ho! De-bu-rau!”
 
@@ -10486,7 +10211,7 @@ diri la veron al la homoj. Sinjoro Payat volas ja diri la veron, sed oni konside
 
 ripeti, ke en teatro Funambules ludas aktoro Deburau, kiu
 
-majstras sian fakon, ĉar, kiel mi vidis, li scias per sia farunumita vizaĝo esprimi la tutan skalon de homaj doloroj kaj ĝojoj, sen eldiri eĉ unu vorton, kaj li bezonas por tio nek Molieron, nek Shakespearon. Laŭ la e˛o, kiun mia artikolo vekis,
+majstras sian fakon, ĉar, kiel mi vidis, li scias per sia farunumita vizaĝo esprimi la tutan skalon de homaj doloroj kaj ĝojoj, sen eldiri eĉ unu vorton, kaj li bezonas por tio nek Molieron, nek Shakespearon. Laŭ la eĥo, kiun mia artikolo vekis,
 
 ŝajnas, ke tiun aktoron mi malkovris. Mi akceptas tion kiel
 
@@ -10506,16 +10231,9 @@ elĉerpiĝis, li venas kun entute nova speco. La malnova monstra kitelo de Gille
 
 ĉiam bonhumora, eĉ sen vorto, sen pasio, preskaŭ sen la vizaĝo. Sed kontraste al tio, lia vizaĝo esprimas ĉion. Li estas
 
-postsekvanto de Roscius Gallus, kiu en sia muta lingvo scipovis tradukadi Ciceronon laŭvorte. La postsekvanto de Pilado, Ezopo kaj de Bathylles, pri kiu petis la poncia reĝo Neronon, ke li donu lin al li kiel ambasadoron por nacioj de ne-
-
-konata lingvo. Lia vizaĝo sulkigita nur de muta kaj venka sarkasmo, diras ĉion. Deburau paŝas, rigardas, malfermas la bu-
-
+postsekvanto de Roscius Gallus, kiu en sia muta lingvo scipovis tradukadi Ciceronon laŭvorte. La postsekvanto de Pilado, Ezopo kaj de Bathylles, pri kiu petis la poncia reĝo Neronon, ke li donu lin al li kiel ambasadoron por nacioj de nekonata lingvo. Lia vizaĝo sulkigita nur de muta kaj venka sarkasmo, diras ĉion. Deburau paŝas, rigardas, malfermas la buŝon, fermas la okulojn, ridigas vin, li ĉarmas. En Funambules
 **258**
-
-
 *e* LIBRO
-
-ŝon, fermas la okulojn, ridigas vin, li ĉarmas. En Funambules
 
 vi ripozos post spektado de la figuroj de nia tragedio. ĉar Deburau estas ĉio. Deburau estas la popolo. Li estas mil aktoroj
 
@@ -10584,12 +10302,8 @@ Kaj tiel man-en-mane kun Désirée, li vizitis salonon kun vaks-figuroj, ili dan
 
 Rigardado je la vespera amuzo de Parizo utilis al Gasparo.
 
-Denove li instruiĝis, kio plaĉas al homoj, kiaj ili estas. Ofte lin Désirée admonis, ke li rigardu la scenejon. ŝi pensis, ke li ko-260
-
-
+Denove li instruiĝis, kio plaĉas al homoj, kiaj ili estas. Ofte lin Désirée admonis, ke li rigardu la scenejon. ŝi pensis, ke li koketas kun ia virino. Sed Gasparo tiel kompletigadis siajn studojn, kio la homojn streĉas, kio ilin ridigas.
 *e* LIBRO
-
-ketas kun ia virino. Sed Gasparo tiel kompletigadis siajn studojn, kio la homojn streĉas, kio ilin ridigas.
 
 Dimanĉe oni komencis ludi.
 
@@ -10816,16 +10530,11 @@ Gasparo dividis sian amikecon inter ĉiujn. Kun infaneca
 
 pomkernaĵoj estas elokventa esprimo de malkontento. Li feliĉis pro la fakto, ke li kompreniĝas kun la plej proksimaj al li.
 
-Kiam Gautier kun amikoj eksidis en la loĝio sur antaŭscenejo, simila al aperta tirkesto de ŝranko, nenia solenaĵo sursceneje pasis sen e˛o ĉe ili.
+Kiam Gautier kun amikoj eksidis en la loĝio sur antaŭscenejo, simila al aperta tirkesto de ŝranko, nenia solenaĵo sursceneje pasis sen eĥo ĉe ili.
 
-Plurfoje aperis en loĝio la konata vizaĝo de Janin kaj Gas-
-
+Plurfoje aperis en loĝio la konata vizaĝo de Janin kaj Gasparo, riverencante, metis sian manon koren kaj la partero
 **266**
-
-
 *e* LIBRO
-
-paro, riverencante, metis sian manon koren kaj la partero
 
 salutis la aktoron kaj la kritikiston.
 
@@ -10870,7 +10579,7 @@ la personojn, li same alternis du tonojn, basan kaj altan. Gasparo komprenis, ke
 
 Carlos atendas ĉe la tombo de Karolo la Granda. Gasparon
 
-ekinteresis la mencio pri la ĉeą reĝo; sed kiam montriĝis, ke
+ekinteresis la mencio pri la ĉeĥ reĝo; sed kiam montriĝis, ke
 
 li aperas sur la scenejo nur por esti skoldata, lia atentemo
 
@@ -11089,14 +10798,9 @@ denove al Gasparo. ”Kie vi serĉas vian veron?”
 
 Kelkajn tagojn post la sovaĝa premiero de ”Hernani” Karolo
 
-la Deka nomumis dukon de Polignac prezidanto de la regis-
-
+la Deka nomumis dukon de Polignac prezidanto de la registaro. La parlamento proklamis al li sian malkonfidon. La reĝo
 **273**
-
-
 *e* LIBRO
-
-taro. La parlamento proklamis al li sian malkonfidon. La reĝo
 
 decidiĝis preferi oferi la parlamenton.
 
@@ -11130,14 +10834,9 @@ amason de furiozantaj redaktoroj. Ili portas la manifeston, kiu vespere inundos 
 
 devo obei.”
 
-La sciigo vastiĝis kaj bruvekis inertulojn, homoj revenan-
-
+La sciigo vastiĝis kaj bruvekis inertulojn, homoj revenantaj el kamparo trovis la stratojn plenajn de homamasoj. Ankaŭ ili renkontadis patrolojn de la reĝa gardistaro, kiuj sigelis presejojn. Sed en la periferio oni jam presis permane la
 **274**
-
-
 *e* LIBRO
-
-taj el kamparo trovis la stratojn plenajn de homamasoj. Ankaŭ ili renkontadis patrolojn de la reĝa gardistaro, kiuj sigelis presejojn. Sed en la periferio oni jam presis permane la
 
 morgaŭajn ĵurnalojn.
 
@@ -11213,9 +10912,7 @@ brakoj ekkaptas ilin.
 
 ”Kaj ni?” aŭdiĝis krio.
 
-Komanda gesto. La tuta salonego leviĝas. Oni iras pli proksimen. Oni transrampas benkojn. Oni amase kuras al la scenejo. Oni grimpas al la scenejo. Deburau forŝovas la malantaŭan dekoraĵon. Li malfermas pordon al magazeno. Li dist-
-
-ribuas armilojn: malnovajn musketojn, sabrojn, lancojn, halebardojn, pistolojn.
+Komanda gesto. La tuta salonego leviĝas. Oni iras pli proksimen. Oni transrampas benkojn. Oni amase kuras al la scenejo. Oni grimpas al la scenejo. Deburau forŝovas la malantaŭan dekoraĵon. Li malfermas pordon al magazeno. Li distribuas armilojn: malnovajn musketojn, sabrojn, lancojn, halebardojn, pistolojn.
 
 ”Redonu,” li nur ekflustras.
 
@@ -11395,14 +11092,9 @@ parlamentanino.
 
 ”Ne pafu!” Ili petegas la soldatojn.
 
-Nur post kiam la boteloj malplenas, la komandanto surĉevale forpelas la virinojn kaj minacas. Sed tio estis bona leci-
-
+Nur post kiam la boteloj malplenas, la komandanto surĉevale forpelas la virinojn kaj minacas. Sed tio estis bona leciono. La soldatoj meditas. Diable, kial ni pafas kontraŭ ilin? ĉu fakte ni ne apartenas al ili?
 **280**
-
-
 *e* LIBRO
-
-ono. La soldatoj meditas. Diable, kial ni pafas kontraŭ ilin? ĉu fakte ni ne apartenas al ili?
 
 La batalo terurigas ilin. La ribeluloj kaŝis sin en fenestroj,
 
@@ -11440,12 +11132,8 @@ Deka fuĝis en Anglion.
 
 La placojn kaj bulvardojn inundis jubilantaj homamasoj.
 
-Sinjoroj burĝoj manpremis kun laboristoj, fratiĝis kun ili, bra-281
-
-
+Sinjoroj burĝoj manpremis kun laboristoj, fratiĝis kun ili, brakumadis ilin. Antaŭ vespero oni enterigis la falintojn rekte ĉe la barikadoj. ”Al la francoj, falintaj por la libereco” indikis la surskriboj.
 *e* LIBRO
-
-kumadis ilin. Antaŭ vespero oni enterigis la falintojn rekte ĉe la barikadoj. ”Al la francoj, falintaj por la libereco” indikis la surskriboj.
 
 Dum unu tago la teatroj estis fermitaj. Sed post la funebra
 
@@ -11524,14 +11212,9 @@ homoj. La nova reĝimo donis voĉdonrajton nur al tiuj, kiuj
 
 kapablis pagi impostojn. El dudek tri milionoj da francoj rajtis iri al voĉdona akto nur duonmiliono.
 
-Kien vi malaperis, gloraj herooj, marŝantaj en la unuaj vi-
-
+Kien vi malaperis, gloraj herooj, marŝantaj en la unuaj vicoj? Kiel rekompencis vin bankieroj, al kiuj vi gajnis la regadon kaj kiuj enkasigis tridek milionan ŝtatan prunton?
 **283**
-
-
 *e* LIBRO
-
-coj? Kiel rekompencis vin bankieroj, al kiuj vi gajnis la regadon kaj kiuj enkasigis tridek milionan ŝtatan prunton?
 
 Vivu la libereco!
 
@@ -11822,7 +11505,7 @@ La lasta teatraĵo en Funambules estis ”Dudek ses akcidentoj de Pieroto.” Pr
 
 *e* LIBRO
 
-iama skribisto ĉe ekzekuciisto konsiderata tre klera. Al la publiko li tiel dankemis pro la e˛o, ke kiam aŭdiĝis aplaŭdo, li
+iama skribisto ĉe ekzekuciisto konsiderata tre klera. Al la publiko li tiel dankemis pro la eĥo, ke kiam aŭdiĝis aplaŭdo, li
 
 demetis ĉapeton kaj riverencis al la salonego, negrave ĉu li
 
@@ -11870,14 +11553,9 @@ butono. La reston mi havas en la ŝuoj kiel ŝtrumpojn. Ni fartas tre malbone. P
 
 Gasparo. ”Mi volus vin helpi.”
 
-Kiam ili haltis antaŭ la komuna restadejo, rigardis Gaspa-
-
+Kiam ili haltis antaŭ la komuna restadejo, rigardis Gasparo en la brilajn okulojn de Aloizio Bertrand. ”Mi posedas iom
 **291**
-
-
 *e* LIBRO
-
-ro en la brilajn okulojn de Aloizio Bertrand. ”Mi posedas iom
 
 da mono,” li diris. ”Sed mi ripetas mian peton. Mi promesas,
 
@@ -11951,7 +11629,7 @@ pri la malfeliĉa sorto de la plej granda kantistino en Opero,
 
 kiu vundis sin pro falo desur ĉevalo. Ankaŭ pri la nova espero
 
-de la franca teatro, juna aktorino Raęl. ”Mi scias certe,” diris Dumas, ”ke ankoraŭ pasintjare ŝi kantis surstrate en Liono. Sed ŝi malvarmumis kaj perdis la voĉon. ŝi intencas do teatri?”
+de la franca teatro, juna aktorino Raĥl. ”Mi scias certe,” diris Dumas, ”ke ankoraŭ pasintjare ŝi kantis surstrate en Liono. Sed ŝi malvarmumis kaj perdis la voĉon. ŝi intencas do teatri?”
 
 ”Sed ŝi ankaŭ tion kapablas. Vi vidos, ke post kelkaj jaroj
 
@@ -12034,14 +11712,9 @@ Gasparo volas foriĝi, sed Georgo atendis ĉi tiun momenton. ”Mi havas por vi 
 
 ŝi alportas vitran kloŝon, sub kiu kuŝas enpakita libro.
 
-”La kreinto petis min transdoni al vi ĉi tiun unuan ekzem-
-
+”La kreinto petis min transdoni al vi ĉi tiun unuan ekzempleron. Eble mi ĝojigos vin per tio pro via gastrolo en mia privata teatro.”
 **295**
-
-
 *e* LIBRO
-
-pleron. Eble mi ĝojigos vin per tio pro via gastrolo en mia privata teatro.”
 
 La polmoj de Gasparo dispakas la libron. Sur la titolpaĝo
 
@@ -12092,7 +11765,7 @@ estas ja cigano. Bohemio ne estas tia, kiel li skribas.”
 
 ”Mi vivis en la patrolando nur kiel infano, sed mi parolis
 
-kun ĉe˛oj, kiuj venis en Francion, kun soldatoj, muzikantoj.
+kun ĉeĥoj, kiuj venis en Francion, kun soldatoj, muzikantoj.
 
 Mia lando ne ridas, kiam la tuta mondo ploras. Mi opinias, ke
 
@@ -12100,7 +11773,7 @@ Mia lando ne ridas, kiam la tuta mondo ploras. Mi opinias, ke
 
 ”Kial?”
 
-”Pro la perdita krono. Pro la perdita kredo. ĉiuj ĉe˛oj, kiujn mi renkontis, diris tion.”
+”Pro la perdita krono. Pro la perdita kredo. ĉiuj ĉeĥoj, kiujn mi renkontis, diris tion.”
 
 ”Ili do ne estas nomadoj?”
 
@@ -12108,7 +11781,7 @@ Mia lando ne ridas, kiam la tuta mondo ploras. Mi opinias, ke
 
 ili, ”estas kiel poloj. i ne havas liberecon. Sed la liberecon ĝi priploras. i estas en Aŭstrio, sed la loĝantaro en provinco
 
-parolas ĉeę, ne germane. ĉe˛oj estas slavoj.”
+parolas ĉeĥ, ne germane. ĉeĥoj estas slavoj.”
 
 
 Balzac absorbiĝis de la legado kaj postmomente denove li
@@ -12125,9 +11798,7 @@ gloroj kaj posedantoj de la reputacioj, kaj kiel malgrandaj vi
 
 fariĝos. Li neniigos vin per unusola sia ekrideto, per kiu opinius sin venkita eĉ Beaumarchais mem kun ĉiu sia spriteco.
 
-En li enestas, mi ripetas, mil aktoroj, mil vizaĝoj, mil grimacoj, subita ĝojo kaj subita doloro, sento, kiu komenciĝas, vi ne scias kiel, finiĝas, vi ne scias kiam, kaj ĉio ĉi entute havas neniun alian nomon, nur unusolan — kaj tiu sonas — DEBU-
-
-RAU!”
+En li enestas, mi ripetas, mil aktoroj, mil vizaĝoj, mil grimacoj, subita ĝojo kaj subita doloro, sento, kiu komenciĝas, vi ne scias kiel, finiĝas, vi ne scias kiam, kaj ĉio ĉi entute havas neniun alian nomon, nur unusolan — kaj tiu sonas — DEBURAU!”
 
 **297**
 
@@ -12176,14 +11847,9 @@ fiakro apud la juna poeto.
 
 El la koro de Gasparo perdiĝis lastatempe trankvilo kaj tenero. Li riproĉis al si, sed ne sciis ekregi sin. Ankaŭ super la kapoj de la infanoj ekfuriozis inter li kaj Désirée konflikto,
 
-plena de malafablo, ofte pro plej bagatelaj kaŭzoj. La patrineco ne kontentigas Désiréen. Incitita pro la fakto, ke Gaspa-
-
+plena de malafablo, ofte pro plej bagatelaj kaŭzoj. La patrineco ne kontentigas Désiréen. Incitita pro la fakto, ke Gasparo ne apartenas tute al ŝi, ŝi inklinis al malfeliĉaj sentoj kaj estadis pro tio kverelema kaj maljusta.
 **298**
-
-
 *e* LIBRO
-
-ro ne apartenas tute al ŝi, ŝi inklinis al malfeliĉaj sentoj kaj estadis pro tio kverelema kaj maljusta.
 
 ”Havunte edzinon, ŝi estu kia ajn,” diras Aloizio, ”mi ne
 
@@ -12264,14 +11930,9 @@ atestanton de la periferio. ”ĉu tio ne estas danĝera?” li turnis sin al fr
 
 Désirée estis kortuŝa, kuŝante senpove sur kuseno. ŝiaj
 
-bukloj platiĝis, lacis, sed al Gasparo tio rememorigis momen-
-
+bukloj platiĝis, lacis, sed al Gasparo tio rememorigis momentojn, kiam li sekrete kaŝiradis en la ĉambron super la bonodoranta parko.
 **300**
-
-
 *e* LIBRO
-
-tojn, kiam li sekrete kaŝiradis en la ĉambron super la bonodoranta parko.
 
 ŝi ekĝemis pro doloro.
 
@@ -12416,17 +12077,15 @@ al si por konvinki sin pri maldankemo.
 
 **Rimarko de la redaktoro:**
 
-ĉe˛io konsistas el tri historiaj landoj: Bohemio (okcidente), Moravio (su-doriente) kaj la suda Silezio (nordoriente; la norda Silezio estas en Pollando). La nomo Bohemio devenas de antikva kelta tribo ”booj”, kiuj vivis en la lando antaŭ slavoj: Bo-hejmo, hejmo de booj. En la 5-a jc. post Kristo alvenis slavaj triboj, kunfandiĝis kun la indiĝenoj kaj estis inter-nacie nomataj ”bohemoj”, dum ili sin mem nomis ”ĉe˛oj” laŭ la ĉefa tribo, kiu superregis la ceterajn kaj el kiu devenis la unua princa kaj poste reĝa dinastio de Pĝemislidoj. Kiam Eŭropon invadis ciganoj, parto de ili celis al Francio tra Bohemio, kaj tial ili estis erare opiniataj bohemoj, nomadoj de Bohemio. is nun la franca ”bohémien” signifas: 1. bohemo 2.
+ĉeĥio konsistas el tri historiaj landoj: Bohemio (okcidente), Moravio (su-doriente) kaj la suda Silezio (nordoriente; la norda Silezio estas en Pollando). La nomo Bohemio devenas de antikva kelta tribo ”booj”, kiuj vivis en la lando antaŭ slavoj: Bo-hejmo, hejmo de booj. En la 5-a jc. post Kristo alvenis slavaj triboj, kunfandiĝis kun la indiĝenoj kaj estis inter-nacie nomataj ”bohemoj”, dum ili sin mem nomis ”ĉeĥoj” laŭ la ĉefa tribo, kiu superregis la ceterajn kaj el kiu devenis la unua princa kaj poste reĝa dinastio de Pĝemislidoj. Kiam Eŭropon invadis ciganoj, parto de ili celis al Francio tra Bohemio, kaj tial ili estis erare opiniataj bohemoj, nomadoj de Bohemio. is nun la franca ”bohémien” signifas: 1. bohemo 2.
 
 cigano 3. trampo, vagabondo. En la 19-a jc. artistoj vivantaj ”sovaĝe” kaj malŝatante sociajn konvenciojn kaj moralajn regulojn, ricevis alnomon
 
 ”le bohâme” kaj ilia vivmaniero ”la bohâme”. La esprimoj estas esperan-tigataj kiel ”bohemiano-bohemio” aŭ ”boemo-boemio”.
 
-(La ĉe˛oj mem ne uzas la internacian nomon Bohemio, sed nomas la landon ”Âechy” kaj por la tri landoj komune estis proponita ”Âesko”, sed
+(La ĉeĥoj mem ne uzas la internacian nomon Bohemio, sed nomas la landon ”Âechy” kaj por la tri landoj komune estis proponita ”Âesko”, sed
 
-ĝi al multaj personoj ne plaĉas kaj ili preferas ”ĉeąj Landoj” aŭ ”ĉeą Respubliko”, ĉar la duopo ”Âechy-Âesko” similas al la esperanta ”ĉe˛-
-
-ujo-ĉe˛io”. )
+ĝi al multaj personoj ne plaĉas kaj ili preferas ”ĉeĥj Landoj” aŭ ”ĉeĥ Respubliko”, ĉar la duopo ”Âechy-Âesko” similas al la esperanta ”ĉeĥujo-ĉeĥio”. )
 
 **304**
 
@@ -12435,9 +12094,7 @@ ujo-ĉe˛io”. )
 
 Du invitoj
 
-Gasparo estis revenanta el la hospitalo. Estis sankta Vendredo. Homamasoj torentis al arbaretoj ĉe rando de Parizo. El ĝardenoj bonodoris siringoj. Inter la homoj serpentumis pezaj omnibusoj kaj elegantaj kaleŝoj. Fine Gasparo ve-
-
-nis en flankstraton. De ie sonis orgenmuziko.
+Gasparo estis revenanta el la hospitalo. Estis sankta Vendredo. Homamasoj torentis al arbaretoj ĉe rando de Parizo. El ĝardenoj bonodoris siringoj. Inter la homoj serpentumis pezaj omnibusoj kaj elegantaj kaleŝoj. Fine Gasparo venis en flankstraton. De ie sonis orgenmuziko.
 
 ”La sanstato multe pliboniĝis,” oni diris al li en la hospitalo. Li vidis mem, ke Désirée estas pli gaja. Samtempe malpliiĝis sur ŝiaj vangoj tenero kaj amo. En amikeco kun la infanoj li trovadis ĉiam pli da konsolo kaj forto. Karolo nun
 
@@ -12598,7 +12255,7 @@ estas instalataj unue en kvartaloj de la riĉuloj. En la malriĉaj ne.”
 
 ”Eble tial,” konkludis la reĝo, ”ĉar tie loĝas malpli da homoj.”
 
-Deburau kapneis. ”Nur se ili estus formortintaj pro ˛olero.”
+Deburau kapneis. ”Nur se ili estus formortintaj pro ĥolero.”
 
 ”La popolo ne kondutis dum la epidemio dece,” diris la
 
@@ -12649,12 +12306,8 @@ Gasparo rapide deŝminkis kaj alivestis sin. Li ne volis tie ĉi
 
 resti, sed lia akompananto igis lin eksidi inter la maldensiĝintajn vicojn de infanoj kaj vespermanĝi. La reĝo alikaze
 
-kolerus. La infanoj, kiuj ne tro naŭzis, spitis kuraĝe la sekvin-309
-
-
+kolerus. La infanoj, kiuj ne tro naŭzis, spitis kuraĝe la sekvintan programon. Duopo estis finanta dueton, kiam subite ekŝanceliĝis voĉoj de la kantistoj. Tra la apertitaj fenestroj penetris internen refreno de la kontraŭfilipa kanzono:
 *e* LIBRO
-
-tan programon. Duopo estis finanta dueton, kiam subite ekŝanceliĝis voĉoj de la kantistoj. Tra la apertitaj fenestroj penetris internen refreno de la kontraŭfilipa kanzono:
 
 *Jen la reĝo po-po*
 
@@ -13210,14 +12863,9 @@ Denove ŝi silentas. ŝia mano leviĝas kaj karesas lian hararon, sed la lipoj s
 
 Kiel belas dum tiuj tagoj Parizo. La arboj sur itala placo
 
-pompas per verdaĵo, la blua firmamento gaje sin volbas super la placo de Bastilo, en ĉiuj fenestroj brilas la suno. Gas-
-
+pompas per verdaĵo, la blua firmamento gaje sin volbas super la placo de Bastilo, en ĉiuj fenestroj brilas la suno. Gasparo enteatre estas plena de energio. Post la tagoj de ofendiĝemo venas momentoj, kiuj plenas de kamaradeco kaj
 **322**
-
-
 *e* LIBRO
-
-paro enteatre estas plena de energio. Post la tagoj de ofendiĝemo venas momentoj, kiuj plenas de kamaradeco kaj
 
 komprenemo. Por ĉiu li havas kuraĝigan vorton. Li volas vidi
 
@@ -13548,7 +13196,7 @@ tempoj de Francio. Por la reĝo tio estas pli sekura vojo ol batalo kontraŭ res
 
 Kaj se tion farus la filo de la reĝo mem?
 
-Ankaŭ en Funambules sonas el kantoj la ree˛oj de iamaj
+Ankaŭ en Funambules sonas el kantoj la reeĥoj de iamaj
 
 bataloj apud Abukir, apud Piramidoj, apud Vaterlo.
 
@@ -13663,7 +13311,7 @@ Arlekeninon.”
 
 ŝanĝis direkton de la vojo.
 
-Ili eskapis for de la krioj, kiuj e˛is post ili elfore.
+Ili eskapis for de la krioj, kiuj eĥis post ili elfore.
 
 ”Ni revenu hejmen,” insistis Margot.
 
@@ -13693,14 +13341,9 @@ mallaŭte: ”Kion vi volas de mi? ĉu iel mi damaĝis vin?”
 
 ”Ekspedu cin for,” rebatis la junulo. ”Mi fajfas pri ci kaj pri cia putino ankaŭ!”
 
-Multaj homoj tion aŭdis. Kelkaj el ili ekridis. Gasparo es-
-
+Multaj homoj tion aŭdis. Kelkaj el ili ekridis. Gasparo estis dolore vundita kaj senkonsila. Minace li levis bastonon,
 **335**
-
-
 *e* LIBRO
-
-tis dolore vundita kaj senkonsila. Minace li levis bastonon,
 
 kiun li tenis meze. ŝajnis, ke la junulo ektimos kaj foriros. Sed la majstro, same ebria, instigis lin. La junulaĉo ĵetiĝis do perpugne kontraŭ Gasparo. Gasparo eksvingis la bastonon, sed
 
@@ -13771,16 +13414,11 @@ lasus min ekbati. Mi bastonsvingis hazarde kaj trafis lin.”
 
 ”Li havis neniun kaj jam kelkfoje li estis punita pro ŝtelado.”
 
-”A˛, tio ne gravas. Nur konsolas min, ke li solis kaj ke mia
+”Aĥ, tio ne gravas. Nur konsolas min, ke li solis kaj ke mia
 
-kulpo ne estas pli granda pro la fremda aflikto. Tamen, sinjo-
-
+kulpo ne estas pli granda pro la fremda aflikto. Tamen, sinjoro juĝisto, sur mia mano restas sango — kaj por tiu, kiu la
 **337**
-
-
 *e* LIBRO
-
-ro juĝisto, sur mia mano restas sango — kaj por tiu, kiu la
 
 homojn vere amas, tio estas terura sento.”
 
@@ -13831,7 +13469,7 @@ la eleganta partero. Sed tio ne etas la mondo, kiun serĉas Deburau. Tien foren 
 
 ĉi publiko kaj ĝia pajaco. Konstatu, kiel ĝojo, kiu subite elradias el la makulitaj kaj tamen heliĝantaj vizaĝoj, respegulas
 
-sin sur la pala kaj trista vizaĝo de la malfeliĉa ĉe˛o.
+sin sur la pala kaj trista vizaĝo de la malfeliĉa ĉeĥo.
 
 La publiko konas Pieroton el Funambules, sed ne konas
 
@@ -13974,7 +13612,7 @@ En la gazeto ”Teatra mondo”, kiun fondis Gérard de Nerval kaj ĉirkaŭ kiu 
 
 La sekvan merkredon poste teatro Funambules iluminis sian
 
-fasadon por soleni la revenon de la amata pajaco, intima amiko de silento, amiko de piedbatoj, A˛ilo de streĉita ŝnurego,
+fasadon por soleni la revenon de la amata pajaco, intima amiko de silento, amiko de piedbatoj, Aĥilo de streĉita ŝnurego,
 
 kies Homero kaj Anakreonto fariĝis Janin. Neniam, de kiam
 
@@ -13986,14 +13624,9 @@ homo, personigita pajaco, tiu Deburau havis humidajn okulojn kaj ni, kiujn invad
 
 forpelis post kulisojn, ni vidis lian kortuŝiĝon deproksime kaj ni komprenis, ke tiu ĉi aktoro, kiu ludis kaj vivis enombre, en-tenebre kaj en silento, povis travivi egale ĝuste tiom da ĝojo, ekstazo kaj raviĝo, kiom alportadas festotagoj, triumfoj kaj
 
-sukcesoj en la plej grandaj teatroj. Kaj Deburau havis mo-
-
+sukcesoj en la plej grandaj teatroj. Kaj Deburau havis motivon por plori. ĉar povis okazi al li, ke li alkroĉus la kostumon sur la saman najlon kaj prenus la blankaĵon sur sian ĉifonon, sed ne plu renkontiĝus kun la sama rido kaj kun entuziasmo kiel antaŭe. ĉar li, kiu kutime punas per rido, mem
 **342**
-
-
 *e* LIBRO
-
-tivon por plori. ĉar povis okazi al li, ke li alkroĉus la kostumon sur la saman najlon kaj prenus la blankaĵon sur sian ĉifonon, sed ne plu renkontiĝus kun la sama rido kaj kun entuziasmo kiel antaŭe. ĉar li, kiu kutime punas per rido, mem
 
 ekploris ankaŭ unuafoje pro tristo. Sed feliĉe ĉio jam estis sur sia loko. Multsignifaj artistoj kaj gloraj verkistoj partoprenis ĉi tiun revenon kaj alrapidis kun tia avido, kvazaŭ ili irus denove rigardi Molieron.”
 
@@ -14024,12 +13657,8 @@ ridetis; ŝi estis ŝajne pli forta rilate lin ol ŝin mem.
 
 ”Kial vi ne ridas, sinjoro Pieroto?”
 
-”Mi ŝparas gajon por la vespero,” respondadis Gasparo serioze. En sentimentaleco pro la forpaso de la lasta infano denove revenadis la vortoj diritaj ĉe la proceso, la vortoj de la juĝistoj, atestantoj, spektantoj. Subite li ekhaltis surstrate, ĉar ŝajnis al li, ke li renkontis homon, similantan al Viélin. Abrupte li vekiĝis el la sonĝo, ĉar li ekaŭdis sonorileton de la tribu-344
-
-
+”Mi ŝparas gajon por la vespero,” respondadis Gasparo serioze. En sentimentaleco pro la forpaso de la lasta infano denove revenadis la vortoj diritaj ĉe la proceso, la vortoj de la juĝistoj, atestantoj, spektantoj. Subite li ekhaltis surstrate, ĉar ŝajnis al li, ke li renkontis homon, similantan al Viélin. Abrupte li vekiĝis el la sonĝo, ĉar li ekaŭdis sonorileton de la tribunala prezidanto. Timigite li aŭskultis en tenebro kaj li trankviliĝis, nur kiam li ekaŭdis la voĉon de sia edzino? ”ĉio malbona foras de vi?”
 *e* LIBRO
-
-nala prezidanto. Timigite li aŭskultis en tenebro kaj li trankviliĝis, nur kiam li ekaŭdis la voĉon de sia edzino? ”ĉio malbona foras de vi?”
 
 ”Kial do mi perdis kuraĝon?” li konfesadis en mallumo.
 
@@ -14080,7 +13709,7 @@ pro tio, ke ili bezonas vin, vi devas ludi, kiom plej bone vi
 
 scias. Vi havas do devon forgesi ankaŭ viajn malĝojajn pensojn. ĉu vi ne sentas, ke jam ilia amo vin purigas?”
 
-Miregante, kiel ĉiam ŝi scias trovi la ĝustan ideon por forpeli lian deprimon, li premis ŝian manon kaj jesis: ”Jes. Kaj ilia amo taskas al mi devojn. A˛, kiom multe ankoraŭ mi kapablas. Nur se mi havos sufiĉe da forto!”
+Miregante, kiel ĉiam ŝi scias trovi la ĝustan ideon por forpeli lian deprimon, li premis ŝian manon kaj jesis: ”Jes. Kaj ilia amo taskas al mi devojn. Aĥ, kiom multe ankoraŭ mi kapablas. Nur se mi havos sufiĉe da forto!”
 
 Li ekdormis, premita al ŝia brako. Matene, kiam la suno
 
@@ -14387,7 +14016,7 @@ mallumo. Tri batoj. Partero eksilentas.
 
 Orkestro, konsistanta el du violonoj, kelkaj klarionoj, kontrabaso, tubo kaj piano komencas per Mozarto. Kurteno.
 
-La juvelisto Kasandro akceptas el la mano de bela ar˛idukino juvelon por ripari ĝin. Lia helpanto kaj servisto Pieroto
+La juvelisto Kasandro akceptas el la mano de bela arĥidukino juvelon por ripari ĝin. Lia helpanto kaj servisto Pieroto
 
 amindumas ŝin. Sed moko estas rekompenco. Li, mizerulo,
 
@@ -14413,12 +14042,8 @@ kiu jam longe ne aperis ĉi tie. Li pretermalfruis la unuan akton, sed kun tiom 
 
 La scenejo prezentas straton, lokon ie ekstere, kiel kutimas
 
-en la komedioj de Moliero. Pieroto promenas, la manoj surdorse, la kapo klinita, li iras popaŝete. Li tristas. Sekreta me-353
-
-
+en la komedioj de Moliero. Pieroto promenas, la manoj surdorse, la kapo klinita, li iras popaŝete. Li tristas. Sekreta melankolio ruinigas lian animon. Lia koro malplenas, kaj la burso similas al la koro; Kasandro, lia mastro, respondas je petoj pri mono per ega piedbato, kiaj tiom oftas en la pantomim-dialogoj.
 *e* LIBRO
-
-lankolio ruinigas lian animon. Lia koro malplenas, kaj la burso similas al la koro; Kasandro, lia mastro, respondas je petoj pri mono per ega piedbato, kiaj tiom oftas en la pantomim-dialogoj.
 
 Povra Pieroto! Kiel tristas la situacio! Senĉese batoj, salajro nenia, manĝo malmultas kaj raras, ne mirinde, ke pro tio
 
@@ -14440,14 +14065,9 @@ Pieroto estas tute obsedita de siaj amaraj pensoj kaj kulpigas diojn, la Fortuno
 
 kozakan pantalonon! diras al si Pieroto, enokule avid-brilon,
 
-la fingroj tremantaj pro nesuperebla deziro; li etendas la brakojn kaj denove ilin mallevas al la korpo. La brokantisto versimile ĵus aĉetis malnovan vestaron de nacia gardisto kaj por-
-
+la fingroj tremantaj pro nesuperebla deziro; li etendas la brakojn kaj denove ilin mallevas al la korpo. La brokantisto versimile ĵus aĉetis malnovan vestaron de nacia gardisto kaj portas subbrake ankaŭ sabron, en nebatalema pozo, kiel pluvombrelon, sabrotenilon malantaŭe. Sufiĉas tutsimple etendi
 **354**
-
-
 *e* LIBRO
-
-tas subbrake ankaŭ sabron, en nebatalema pozo, kiel pluvombrelon, sabrotenilon malantaŭe. Sufiĉas tutsimple etendi
 
 la manon kaj vi havas la kupran tenilon enmane. Pieroto tion
 
@@ -14479,14 +14099,9 @@ Por sekurigi sin, li rulamasigas sur la fermaĵon amason da ligno. Kaj poste ald
 
 fantasta, ke mem Shakespeare ne bezonus honti pri ĝi?
 
-La scenejo alternas. Pieroto revenas hejmen kaj kun res-
-
+La scenejo alternas. Pieroto revenas hejmen kaj kun respekta mieno survestas larĝan pantalonon kaj sukplene verdan frakon; li butonas kolumon, alfiksas nigrajn lipharojn por
 **355**
-
-
 *e* LIBRO
-
-pekta mieno survestas larĝan pantalonon kaj sukplene verdan frakon; li butonas kolumon, alfiksas nigrajn lipharojn por
 
 kaŝvuali la kriman palon de sia vizaĝo, li lokas en sian farunblankon du ruĝetajn nubetojn. Pieroto eniras al la Dukino; li
 
@@ -14557,14 +14172,9 @@ krimo ne kuraĝas alvoki la brokantiston, por ne allogi la teruran viziton. Sed 
 
 Pieroto kuraĝe ekpaŝas renkonte al la fantomo, kaj kun la
 
-kuraĝo, kiu superas tiun de Don Juano, proponas al la fanto-
-
+kuraĝo, kiu superas tiun de Don Juano, proponas al la fantomo, ke li aĉetu de li la frakon, jakon, pantalonon kaj ĉapelon.
 **357**
-
-
 *e* LIBRO
-
-mo, ke li aĉetu de li la frakon, jakon, pantalonon kaj ĉapelon.
 
 La fantomo montras, ke ĉio estas eluzita kaj proponas tridek
 
@@ -14586,7 +14196,7 @@ iun aĵon!”
 
 do ci povas paroli ne havante la langon?”
 
-”A˛, sinjoro, mi posedas ĝin nur tiom, por povi peti honestajn homojn pri kompato.”
+”Aĥ, sinjoro, mi posedas ĝin nur tiom, por povi peti honestajn homojn pri kompato.”
 
 Kasandro emociita de la respondo, donas al Pieroto kelkajn
 
@@ -14680,9 +14290,7 @@ kurteno falas, la publiko aplaŭdas.
 
 El la libro-suĵeto de la aŭtoro, eĉ se ĝi konserviĝus, ni eksci-us eĉ ne la dekonon de tio, kion kapablis vidi kaj noti la spiritplena Teofilo Gautier. Ni ne volas malriĉigi nin je konkludoj, kiujn li deduktis al la verko:
 
-”ĉu tiu dramo ne estas mirinda? En ĝi alternas rido kun teruro. Pieroto promenanta tra strato en blanka kitelo, en blanka pantalono, kun la vizaĝo farunumita, malkvieta pro nedifinitaj sopiroj — ĉu tio ne prezentas al ni simbolon de la ho-
-
-ma animo, ĝis nun senkulpa, blanka, baraktanta pro senfinaj
+”ĉu tiu dramo ne estas mirinda? En ĝi alternas rido kun teruro. Pieroto promenanta tra strato en blanka kitelo, en blanka pantalono, kun la vizaĝo farunumita, malkvieta pro nedifinitaj sopiroj — ĉu tio ne prezentas al ni simbolon de la homa animo, ĝis nun senkulpa, blanka, baraktanta pro senfinaj
 
 instinktoj?
 
@@ -14692,12 +14300,8 @@ Pieroto kaj allogas lin per sia perfida brilo, ne estas konvinka simbolo kaj sig
 
 ŝanceliĝantaj, dronantaj en tentoj? La impeto, kun kiu eniĝas
 
-la klingo en la korpon de la viktimo, atestas, kiel facilas fari krimon kaj kiel unu simpla movo povas nin poreterne dam-360
-
-
+la klingo en la korpon de la viktimo, atestas, kiel facilas fari krimon kaj kiel unu simpla movo povas nin poreterne damni. Pieroto ekkaptis la sabron, ankoraŭ ne havante alian ideon, ol petoli. Sed el ŝerco naskiĝis krimo. La fantomo eliranta el profundo de la kelo, montras, ke krimon oni ne povas
 *e* LIBRO
-
-ni. Pieroto ekkaptis la sabron, ankoraŭ ne havante alian ideon, ol petoli. Sed el ŝerco naskiĝis krimo. La fantomo eliranta el profundo de la kelo, montras, ke krimon oni ne povas
 
 forigi. ĉia klopodo de Pieroto forpeli la plendantan ombron
 
@@ -14778,12 +14382,8 @@ envio makulis Pieroton per koto. Li ne trovis tiutempe multe da voĉoj, kiuj pro
 
 por rerigardi. Aliaj haltis nur leĝere. Aliaj entute evitis renkontiĝon. Gérard de Nerval ĝis la lasta tempo skribis pri li,
 
-kiel pri neanstataŭigebla mim-artisto, sed kiam ili renkontiĝis persone, Gasparo jam ne kapablis sekvi lian perpleksan spi-362
-
-
+kiel pri neanstataŭigebla mim-artisto, sed kiam ili renkontiĝis persone, Gasparo jam ne kapablis sekvi lian perpleksan spiriton; li revis pri vojo al Luno kaj post nelonge ĉio tenebriĝis.
 *e* LIBRO
-
-riton; li revis pri vojo al Luno kaj post nelonge ĉio tenebriĝis.
 
 La romantikuloj lin proklamis perfidulo. Alfréd de Musset
 
@@ -14825,14 +14425,9 @@ li signis al kapelestro, por ke tiu ripetu la muzikon la duan
 
 fojon kaj surprizadis la aktorojn kaj spektantojn, ĝis kia alto kaj profundo li scias evolui la motivon.
 
-Sur la flankseĝo ĉeporde sidis nun ofte juna viro kun skiz-
-
+Sur la flankseĝo ĉeporde sidis nun ofte juna viro kun skizbloko surgenue. Li strebis kapti la esprimon de ĉiuj metamorfozoj de Pieroto. Sed ofte li ankaŭ turnis sin de la scenejo kaj krokizis el epizodoj sur la galerio. Ankoraŭ antaŭ nelonge li
 **363**
-
-
 *e* LIBRO
-
-bloko surgenue. Li strebis kapti la esprimon de ĉiuj metamorfozoj de Pieroto. Sed ofte li ankaŭ turnis sin de la scenejo kaj krokizis el epizodoj sur la galerio. Ankoraŭ antaŭ nelonge li
 
 estis ĉe advokato. Lia talento lndukis al litografio, li komencis publikigadi desegnaĵojn, kritikantaj la burĝaron, defendis la revolucion, laŭdis la sovaĝan publikon el Funambules. Li estis Charles Daumier. Por la profunda populareco de
 
@@ -14928,12 +14523,8 @@ Pieroto do ricevis la novan Kolombinan, ŝi belis pli ol ĉiuj
 
 antaŭaj, nigroharulino kun nigraj okuloj; sed ŝia voluptema
 
-buŝo, kiun kisi aspiris ĉiuj junuloj el la partero, estis menso-366
-
-
+buŝo, kiun kisi aspiris ĉiuj junuloj el la partero, estis mensoga promeso. Paŭla amis nur sian edzon, serĝenton Lefevr.
 *e* LIBRO
-
-ga promeso. Paŭla amis nur sian edzon, serĝenton Lefevr.
 
 Dum libera tempo ŝi kudris diligente, por plaĉi al li.
 
@@ -15024,12 +14615,8 @@ Poste li revenis.
 
 Karolo aĝas jam dek sep jarojn. Kiam Margot kun Rosina
 
-eksidas al siaj eternaj floretoj, la patro demetas la metiistajn instrumentojn, per kiuj nun ŝate li okupiĝas, kaj invitas la fi-368
-
-
+eksidas al siaj eternaj floretoj, la patro demetas la metiistajn instrumentojn, per kiuj nun ŝate li okupiĝas, kaj invitas la filon ludi domenon. Domeno estas trista ludo. Vi elektas kaj
 *e* LIBRO
-
-lon ludi domenon. Domeno estas trista ludo. Vi elektas kaj
 
 starigas al si malgrandajn ĉerketojn en neŝanĝebla ordo laŭ
 
@@ -15069,14 +14656,9 @@ si terenon. ”Por esti al vi proksime!”
 
 ”Ludu,” invitas lin la patro. ”Vi forgesas almetadi ŝtonojn.”
 
-”Paĉjo,” diras Karolo tremante, sed decide: ”Fremdaj ho-
-
+”Paĉjo,” diras Karolo tremante, sed decide: ”Fremdaj homoj povas esti proksime al vi, kaj mi ne. ĉu vi permesus, ke
 **369**
-
-
 *e* LIBRO
-
-moj povas esti proksime al vi, kaj mi ne. ĉu vi permesus, ke
 
 ankaŭ mi iru al teatro?”
 
@@ -15196,12 +14778,8 @@ Kaj nokte neniu el ili povas ekdormi pro ĝoja malpacienco.
 
 kiel heroo.
 
-Li rolis kaj fakte la publiko ne povis plendi, ke li ion ŝuldus al ĝi. En la vestgardejo lin atendadis la filo. Karolo heredis de la patro lian persistemon, firman volon kaj ankaŭ iom da Pierota sagaco. Li sciis, ke li afliktus la patron per troigata mem-372
-
-
+Li rolis kaj fakte la publiko ne povis plendi, ke li ion ŝuldus al ĝi. En la vestgardejo lin atendadis la filo. Karolo heredis de la patro lian persistemon, firman volon kaj ankaŭ iom da Pierota sagaco. Li sciis, ke li afliktus la patron per troigata memfido. Li volis trapenetri ĉiujn sekretojn de lia arto. Konscie li ŝajnigis, ke li ne komprenis, kaj la patro denove klarigis al li apartajn gestojn. Karolo ilnscie ripetadis mallerte, por ke li igu la patron al fundamenteco.
 *e* LIBRO
-
-fido. Li volis trapenetri ĉiujn sekretojn de lia arto. Konscie li ŝajnigis, ke li ne komprenis, kaj la patro denove klarigis al li apartajn gestojn. Karolo ilnscie ripetadis mallerte, por ke li igu la patron al fundamenteco.
 
 ”Malbone!” korektis lin Gasparo. ”La brako devas iri samtempe kun la kruro. Vi nur grimacas. Tamen survizaĝe ne
 
@@ -15237,14 +14815,9 @@ unu la alian.
 
 Sed Deburau trostreĉis siajn fortojn. Okaze de iu prezentado februare 1846 li suferis lezon. Kiam li devis je la fino de la pantomimo malaperi en trafalejo, la maŝino, kiu funkciis
 
-neregule, haltis kaj poste tabulo enplanke impete sinkis. Pie-
-
+neregule, haltis kaj poste tabulo enplanke impete sinkis. Pieroto, kiu jam lacis, renversiĝis malantaŭen kaj kapfrapis kontraŭ la rando. Dum oni anoncis la akcidenton al reĝisoro, oni
 **373**
-
-
 *e* LIBRO
-
-roto, kiu jam lacis, renversiĝis malantaŭen kaj kapfrapis kontraŭ la rando. Dum oni anoncis la akcidenton al reĝisoro, oni
 
 paŭzis. Sed Deburau baldaŭ rekonsciiĝis kaj aperis sursceneje. Li volis daŭrigi sian rolon.
 
@@ -15384,9 +14957,7 @@ Malproksima vojo
 
 Bulvardo du Temple lumegas en la krepuskiĝanta vespe
 
-ro. La gas-steloj invitas kaj logas la publikon, promenantan sub florantaj kaŝtanoj. Enaere flugetas polvo kaj parfumoj. El la Turka ardeno aŭdiĝas orkestro de Julien. Gaja rumoro ŝvebas super la tabletoj kaj la am-rigardoj flugetas pa-
-
-piliosimile preter la vendistinoj de limonado.
+ro. La gas-steloj invitas kaj logas la publikon, promenantan sub florantaj kaŝtanoj. Enaere flugetas polvo kaj parfumoj. El la Turka ardeno aŭdiĝas orkestro de Julien. Gaja rumoro ŝvebas super la tabletoj kaj la am-rigardoj flugetas papiliosimile preter la vendistinoj de limonado.
 
 Sed nenio logas la maljunan magran viron kun la mallevitaj ŝultroj, kiu tien enrigardas tra arbustaro. Neniun li serĉas, malgraŭ tio, ke tiom malsate li rigardas la nubojn, kiuj plenas de ridetoj. Li pluiras. La lum-reklamo kondukas lin preter
 
@@ -15900,14 +15471,9 @@ La teatron denove savis Karolo Deburau, kiu kvazaŭ vokite
 
 revenis ornamita de admiro kaj gloro, el turneo al Kairo. Kaj
 
-tial iun martan vesperon en la jaro 1862 la malnova salone-
-
+tial iun martan vesperon en la jaro 1862 la malnova salonego denove pleniĝis. Entekste de la tria sceno estis simpla rimarkigo: Ludos Pieroto. Sed kia inaŭguro ĝi estis! En pluvo
 **390**
-
-
 *e* LIBRO
-
-go denove pleniĝis. Entekste de la tria sceno estis simpla rimarkigo: Ludos Pieroto. Sed kia inaŭguro ĝi estis! En pluvo
 
 da bukedoj kaj florkronoj, en alfluo de krioj kaj entuziasma
 
@@ -15921,7 +15487,7 @@ Pieroto”. Deburau dudek-kvar-foje alivestis sin kaj rolis ĉiujn figurojn, en 
 
 masoniston, koĉeron, markizon, sukeraĵiston, bakiston, galerulon, rabiston kaj nature la blankan Pieroton.
 
-La premiero okazis en majo. ian e˛on frostigis la informo, ke la registaro dekretis malkonstruon de bulvardo du
+La premiero okazis en majo. ian eĥon frostigis la informo, ke la registaro dekretis malkonstruon de bulvardo du
 
 Temple. Vane ribelis la popoleto de la artistoj kaj aktoroj kontraŭ tiu ĉi verdikto. La 14-an de julio estis fiksita la lasta tago de la prezentadoj.
 
@@ -15939,14 +15505,9 @@ eblus forbalai desur la tera supraĵo la teatretojn, kiuj ekzistis ĉi tie kun i
 
 mondo, la mondo de ilia bulvardo.
 
-La 14-an de julio jam lastfoje leviĝis la kurteno en Funam-
-
+La 14-an de julio jam lastfoje leviĝis la kurteno en Funambules. Sursceneje amasiĝis ĉiuj reprezentantoj de la teatro,
 **391**
-
-
 *e* LIBRO
-
-bules. Sursceneje amasiĝis ĉiuj reprezentantoj de la teatro,
 
 aktoroj, lumigistoj, perukistoj, laboristoj, tajloroj, vestgardistinoj, biletistinoj. Meze de ili — super modelo de la teatro en ruinoj — Pieroto tute nekutima, en la funebra vesto, unuafoje
 
@@ -16011,7 +15572,7 @@ dankema adiaŭo:
 
 *Li, ofte rigardanta nin ĝismorte, *
 
-*pro morto sia plorigis nin ˛ore. *
+*pro morto sia plorigis nin ĥore. *
 
 *Ne scias mi, ĉu histori’ lin gloros, *
 
@@ -16085,9 +15646,9 @@ ruĝaj sangobuloj
 
 Pri la aŭtoro
 
-D-ro Frantiôek Koòík (nask. 16. 5. 1909), estas klasikulo de
+D-ro Frantiŝek Koòík (nask. 16. 5. 1909), estas klasikulo de
 
-la moderna ĉeą literaturo, samregionano de Komenio
+la moderna ĉeĥ literaturo, samregionano de Komenio
 
 (ambaŭ devenas el la sudmoravia urbo Uherskë Brod) kaj favoranto de Esperanto, honora membro de ĈEA. Aktive li partoprenis la Esperanto-programojn de Verda Stacio en Brno
 
@@ -16109,30 +15670,30 @@ Liaj ĉefaj verkoj:
 
 *La nigra suno* (Markizo de Sade, franca verkisto)
 
-*Lumo en tenebroj, Anĝelo de paco* (Komenio, ĉeą pedagogo kaj filozofo en la 17-a jc. )
+*Lumo en tenebroj, Anĝelo de paco* (Komenio, ĉeĥ pedagogo kaj filozofo en la 17-a jc. )
 
-*Sur la herbokovrita irvojeto* (Leoô Janáâek, ĉeą komponisto) *Kroniko pri la regado de Karlo IV, reĝo bohema kaj imperiestro* *romia* (14-a jc. )
+*Sur la herbokovrita irvojeto* (Leoŝ Janáâek, ĉeĥ komponisto) *Kroniko pri la regado de Karlo IV, reĝo bohema kaj imperiestro* *romia* (14-a jc. )
 
-*Mánes* (Josef Mánes, ĉeą pentristo)
+*Mánes* (Josef Mánes, ĉeĥ pentristo)
 
-*Katenoj de la fideleco* (Jaroslav Âermák, ĉeą pentristo) *Sur alo de ventmuelejo, Maltrankvila sankt-martena somero*
+*Katenoj de la fideleco* (Jaroslav Âermák, ĉeĥ pentristo) *Sur alo de ventmuelejo, Maltrankvila sankt-martena somero*
 
-(Zdenka Braunerová, ĉeą pentristino)
+(Zdenka Braunerová, ĉeĥ pentristino)
 
 **395**
 
 
 *e* LIBRO
 
-*Fanfaroj por la reĝo* (Eduard Vojan, ĉeą aktoro)
+*Fanfaroj por la reĝo* (Eduard Vojan, ĉeĥ aktoro)
 
-*Amato de la nacio* (J. K. Tyl, ĉeą dramverkisto)
+*Amato de la nacio* (J. K. Tyl, ĉeĥ dramverkisto)
 
-*Kryôtof Harant* (ĉeą komponisto, ekzekutita komence de la tridekjara milito)
+*Kryŝtof Harant* (ĉeĥ komponisto, ekzekutita komence de la tridekjara milito)
 
-*Mi similas Kristarbon* (Rudolf Têsnohlídek, ĉeą verkisto) *Frenezulojn nutras* Dio (historia romano pri mezepokaj aktoroj en Flandrio)
+*Mi similas Kristarbon* (Rudolf Têsnohlídek, ĉeĥ verkisto) *Frenezulojn nutras* Dio (historia romano pri mezepokaj aktoroj en Flandrio)
 
-*Super valoj mateniĝas* (Ôarovec, fikcia hetmano en la 17-a jarcento)
+*Super valoj mateniĝas* (Ŝarovec, fikcia hetmano en la 17-a jarcento)
 
 *La urbo de feliĉaj amoj* (Telâ, sudmoravia historia urbo) *Rentgenbildo de la koro: normala* (moderna novelo)
 

@@ -23,31 +23,31 @@ La evangelio laŭ sankta Mateo
 
 Jakob naskiĝis Jehuda kaj liaj fratoj, 3 kaj al Jehuda naskiĝis Perec
 
-kaj Zeraęl Tamar, kaj al Perec naskiĝis ˘ecron, kaj al ˘ecron naskiĝis Ram, 4 kaj al Ram naskiĝis Aminadab, kaj al Aminadab naskiĝis Na˛ŝon, kaj al Na˛ŝon naskiĝis Salma, 5 kaj al Salma naskiĝis
+kaj Zeraĥl Tamar, kaj al Perec naskiĝis Ĥecron, kaj al Ĥecron naskiĝis Ram, 4 kaj al Ram naskiĝis Aminadab, kaj al Aminadab naskiĝis Naĥŝon, kaj al Naĥŝon naskiĝis Salma, 5 kaj al Salma naskiĝis
 
-Boaz el Raąb, kaj al Boaz naskiĝis Obed el Rut, kaj al Obed naskiĝis Jiŝaj, 6 kaj al Jiŝaj naskiĝis David, la reĝo.
+Boaz el Raĥb, kaj al Boaz naskiĝis Obed el Rut, kaj al Obed naskiĝis Jiŝaj, 6 kaj al Jiŝaj naskiĝis David, la reĝo.
 
-Kaj al David naskiĝis Salomono el la edzino de Urija, 7 kaj al Salomono naskiĝis Reąbeam, kaj al Reąbeam naskiĝis Abija, kaj al
+Kaj al David naskiĝis Salomono el la edzino de Urija, 7 kaj al Salomono naskiĝis Reĥbeam, kaj al Reĥbeam naskiĝis Abija, kaj al
 
 Abija naskiĝis Asa, 8 kaj al Asa naskiĝis Jehoŝafat, kaj al Jehoŝafat
 
 naskiĝis Joram, kaj al Joram naskiĝis Uzija, 9 kaj al Uzija naskiĝis
 
-Jotam, kaj al Jotam naskiĝis Aąz, kaj al Aąz naskiĝis ˘izkija, 10 kaj
+Jotam, kaj al Jotam naskiĝis Aĥz, kaj al Aĥz naskiĝis Ĥizkija, 10 kaj
 
-al ˘izkija naskiĝis Manase, kaj al Manase naskiĝis Amon, kaj al
+al Ĥizkija naskiĝis Manase, kaj al Manase naskiĝis Amon, kaj al
 
-Amon naskiĝis Joŝija, 11 kaj al Joŝija naskiĝis Je˛onja kaj liaj fratoj,
+Amon naskiĝis Joŝija, 11 kaj al Joŝija naskiĝis Jeĥonja kaj liaj fratoj,
 
 je la tempo de la transloĝiĝo en Babelon.
 
-12 Kaj post la transloĝiĝo en Babelon, al Je˛onja naskiĝis ŝealtiel, kaj al ŝealtiel naskiĝis Zerubabel, 13 kaj al Zerubabel naskiĝis
+12 Kaj post la transloĝiĝo en Babelon, al Jeĥonja naskiĝis ŝealtiel, kaj al ŝealtiel naskiĝis Zerubabel, 13 kaj al Zerubabel naskiĝis
 
 Abiud, kaj al Abiud naskiĝis Eljakim, kaj al Eljakim naskiĝis Azor,
 
-14 kaj al Azor naskiĝis Cadok, kaj al Cadok naskiĝis A˛im, kaj al
+14 kaj al Azor naskiĝis Cadok, kaj al Cadok naskiĝis Aĥim, kaj al
 
-A˛im naskiĝis Eliud, 15 kaj al Eliud naskiĝis Eleazar, kaj al Eleazar
+Aĥim naskiĝis Eliud, 15 kaj al Eliud naskiĝis Eleazar, kaj al Eleazar
 
 naskiĝis Mattan, kaj al Mattan naskiĝis Jakob, 16 kaj al Jakob naskiĝis Jozef, edzo de Maria, el kiu estis naskita Jesuo, kiu estas nomata
 
@@ -81,7 +81,7 @@ naskis filon; kaj li donis al li la nomon JESUO.
 
 ĉapitro
 
-1 Kaj kiam Jesuo estis naskita en Bet-Leęm de Judujo en la tempo
+1 Kaj kiam Jesuo estis naskita en Bet-Leĥm de Judujo en la tempo
 
 de la reĝo Herodo, jen saĝuloj el la oriento venis al Jerusalem, dirante: 2 Kie estas tiu, kiu estas naskita Reĝo de la Judoj? ĉar ni vidis
 
@@ -89,9 +89,9 @@ lian stelon en la oriento, kaj venis, por adorkliniĝi al li. 3 Kaj kiam
 
 la reĝo Herodo tion aŭdis, li maltrankviliĝis, kaj la tuta Jerusalem
 
-kun li. 4 Kaj kunveniginte ĉiujn ĉefpastrojn kaj skribistojn de la popolo, li demandis al ili, kie la Kristo devas naskiĝi. 5 Kaj ili diris al li: En Bet-Leęm de Judujo, ĉar per la profeto estas skribite jene:
+kun li. 4 Kaj kunveniginte ĉiujn ĉefpastrojn kaj skribistojn de la popolo, li demandis al ili, kie la Kristo devas naskiĝi. 5 Kaj ili diris al li: En Bet-Leĥm de Judujo, ĉar per la profeto estas skribite jene:
 
-6 Kaj vi, ho Bet-Leęm, lando de Judujo,
+6 Kaj vi, ho Bet-Leĥm, lando de Judujo,
 
 Neniel estas plej malgranda inter la regantoj de Judujo;
 
@@ -101,7 +101,7 @@ Kiu paŝtos Mian popolon Izrael.
 
 7 Tiam Herodo sekrete venigis la saĝulojn, kaj precize sciiĝis de
 
-ili pri la tempo, kiam aperis la stelo. 8 Kaj li sendis ilin al Bet-Leęm,
+ili pri la tempo, kiam aperis la stelo. 8 Kaj li sendis ilin al Bet-Leĥm,
 
 dirante: Iru kaj elserĉu zorge pri la knabeto; kaj kiam vi lin trovos,
 
@@ -133,7 +133,7 @@ tie ĝis la morto de Herodo; por ke plenumiĝu tio, kion la Eternulo
 
 parolis per la profeto, dirante: El Egiptujo Mi vokis Mian filon.
 
-Tiam Herodo, ekvidinte, ke li estas trompita de la saĝuloj, tre koleris; kaj sendinte, li mortigis ĉiujn knabojn en Bet-Leęm kaj en ĉiuj
+Tiam Herodo, ekvidinte, ke li estas trompita de la saĝuloj, tre koleris; kaj sendinte, li mortigis ĉiujn knabojn en Bet-Leĥm kaj en ĉiuj
 
 ĝiaj ĉirkaŭaĵoj, havantajn du jarojn aŭ malpli, laŭ la tempo, pri kiu
 
@@ -142,7 +142,7 @@ li precize sciiĝis de la saĝuloj. 17 Tiam plenumiĝis tio, kio estis dirita pe
 
 emado kaj maldolĉa plorado,
 
-Raęl priploras siajn infanojn,
+Raĥl priploras siajn infanojn,
 
 Kaj ŝi ne volas konsoliĝi, ĉar ili forestas.
 
@@ -152,7 +152,7 @@ sonĝo al Jozef en Egiptujo, dirante: 20 Leviĝu, kaj prenu la knabeton kaj lian
 
 kiuj atencis la vivon de la knabeto. 21 Kaj li leviĝis, kaj prenis la knabeton kaj lian patrinon, kaj venis en la landon de Izrael. 22 Sed kiam
 
-li aŭdis, ke Aręlao reĝas en Judujo anstataŭ sia patro Herodo, li timis iri tien; kaj avertite de Dio en sonĝo, li fortiris sin en la regionojn de Galileo, 23 kaj venis al kaj loĝis en urbo nomata Nazaret, por
+li aŭdis, ke Arĥlao reĝas en Judujo anstataŭ sia patro Herodo, li timis iri tien; kaj avertite de Dio en sonĝo, li fortiris sin en la regionojn de Galileo, 23 kaj venis al kaj loĝis en urbo nomata Nazaret, por
 
 ke plenumiĝu tio, kio estis dirita per la profetoj, ke li estos nomata Nazaretano.
 
@@ -677,9 +677,7 @@ akvoj. 33 Kaj la paŝtistoj forkuris kaj iris en la urbon, kaj rakontis
 
 ĉapitro
 
-1 Kaj enirinte en ŝipeton, li transiris, kaj venis en sian propran urbon. 2 Kaj jen oni alportis al li paralizulon, kuŝantan sur lito; kaj Jesuo, vidinte ilian fidon, diris al la paralizulo: Kuraĝu, filo, viaj pekoj estas pardonitaj. 3 Kaj jen iuj el la skribistoj diris en si: ĉi tiu blasfemas. 4 Kaj Jesuo, eksciante iliajn pensojn, diris: Kial vi pensas mal-
-
-bonon en viaj koroj? 5 ĉar kio estas pli facila, diri: Viaj pekoj estas
+1 Kaj enirinte en ŝipeton, li transiris, kaj venis en sian propran urbon. 2 Kaj jen oni alportis al li paralizulon, kuŝantan sur lito; kaj Jesuo, vidinte ilian fidon, diris al la paralizulo: Kuraĝu, filo, viaj pekoj estas pardonitaj. 3 Kaj jen iuj el la skribistoj diris en si: ĉi tiu blasfemas. 4 Kaj Jesuo, eksciante iliajn pensojn, diris: Kial vi pensas malbonon en viaj koroj? 5 ĉar kio estas pli facila, diri: Viaj pekoj estas
 
 pardonitaj; aŭ diri: Leviĝu kaj piediru? 6 Sed por ke vi sciu, ke la Filo
 
@@ -782,9 +780,7 @@ kaj ĉian malfortaĵon.
 2 Kaj la nomoj de la dek du apostoloj estas jenaj: la unua, Simon,
 
 
-kiu estis nomata Petro, kaj lia frato Andreo, Jakobo, filo de Zebedeo, kaj lia frato Johano, 3 Filipo kaj Bartolomeo, Tomaso, kaj Mateo, impostisto, Jakobo, filo de Alfeo, kaj Tadeo, 4 Simon, la Fervorulo, kaj Judas Iskariota, kiu ankaŭ perfidis lin. 5 ĉi tiujn dek du Je-
-
-suo forsendis, kaj ordonis al ili, dirante:
+kiu estis nomata Petro, kaj lia frato Andreo, Jakobo, filo de Zebedeo, kaj lia frato Johano, 3 Filipo kaj Bartolomeo, Tomaso, kaj Mateo, impostisto, Jakobo, filo de Alfeo, kaj Tadeo, 4 Simon, la Fervorulo, kaj Judas Iskariota, kiu ankaŭ perfidis lin. 5 ĉi tiujn dek du Jesuo forsendis, kaj ordonis al ili, dirante:
 
 Ne iru vojon de nacianoj, kaj ne eniru en urbon de Samarianoj;
 
@@ -922,7 +918,7 @@ venis, manĝante kaj trinkante, kaj ili diras: Jen manĝegulo kaj vindrinkulo, a
 
 20 Tiam li komenci riproĉi la urbojn, en kiuj estis faritaj la plej
 
-multaj el liaj potencaj faroj; ĉar ili ne pentis. 21 Ve al vi, ˘orazin! Ve
+multaj el liaj potencaj faroj; ĉar ili ne pentis. 21 Ve al vi, Ĥorazin! Ve
 
 al vi, Betsaida! ĉar se en Tiro kaj Cidon estus faritaj tiuj potencaĵoj,
 
@@ -1006,9 +1002,7 @@ kaj li sanigis lin, tiel ke la mutulo parolis kaj vidis. 23 Kaj miris ĉiuj
 
 homamasoj, kaj diris: ĉu ĉi tiu estas la filo de David? 24 Sed la Fariseoj, aŭdinte, diris: ĉi tiu ne elpelas demonojn krom per Baal-Zebub, estro de la demonoj. 25 Kaj sciante iliajn pensojn, li diris al ili:
 
-ĉiu regno dividita kontraŭ si dezertiĝas, kaj ĉiu urbo aŭ domo dividita kontraŭ si ne starados; 26 kaj se Satano elpelas Satanon, li estas dividita kontraŭ si; kiel do staros lia regno? 27 Kaj se mi per Baal-
-
-Zebub elpelas demonojn, per kiu viaj filoj elpelas ilin? tial ili estos
+ĉiu regno dividita kontraŭ si dezertiĝas, kaj ĉiu urbo aŭ domo dividita kontraŭ si ne starados; 26 kaj se Satano elpelas Satanon, li estas dividita kontraŭ si; kiel do staros lia regno? 27 Kaj se mi per BaalZebub elpelas demonojn, per kiu viaj filoj elpelas ilin? tial ili estos
 
 viaj juĝantoj. 28 Sed se mi per la Spirito de Dio elpelas demonojn,
 
@@ -1250,7 +1244,7 @@ honoro, krom en sia patrujo kaj en sia domo. 58 Kaj pro ilia nekredemo li faris 
 
 ĉapitro
 
-1 En tiu tempo la tetrar˛o Herodo aŭdis la famon pri Jesuo, 2 kaj
+1 En tiu tempo la tetrarĥo Herodo aŭdis la famon pri Jesuo, 2 kaj
 
 diris al siaj servantoj: Tiu estas Johano, la Baptisto; li leviĝis el la
 
@@ -1359,9 +1353,7 @@ komprenu: 11 Ne tio, kio eniras en la buŝon, profanas la homon; sed
 
 kio eliras el la buŝo, tio profanas la homon. 12 Tiam veninte, la disĉiploj diris al li: ĉu vi scias, ke la Fariseoj ofendiĝis, kiam ili aŭdis
 
-tiun diron? 13 Sed li responde diris: ĉiu kreskaĵo, kiun mia ĉiela Patro ne plantis, estos elradikigita. 14 Lasu ilin; ili estas blindaj kondukantoj de blinduloj. Kaj se blindulo kondukas blindulon, ambaŭ falos en fosaĵon. 15 Kaj Petro responde diris al li: Klarigu al ni tiun pa-
-
-rabolon. 16 Kaj li diris: ĉu vi ankaŭ estas eĉ ankoraŭ sen kompreno?
+tiun diron? 13 Sed li responde diris: ĉiu kreskaĵo, kiun mia ĉiela Patro ne plantis, estos elradikigita. 14 Lasu ilin; ili estas blindaj kondukantoj de blinduloj. Kaj se blindulo kondukas blindulon, ambaŭ falos en fosaĵon. 15 Kaj Petro responde diris al li: Klarigu al ni tiun parabolon. 16 Kaj li diris: ĉu vi ankaŭ estas eĉ ankoraŭ sen kompreno?
 
 17 ĉu vi ne konscias, ke ĉio, eniranta en la buŝon, pasas en la ventron kaj estas elĵetata en apartan lokon? 18 Sed tio, kio eliras el la
 
@@ -1543,7 +1535,7 @@ lin, kaj la trian tagon li leviĝos. Kaj ili tre malĝojis.
 
 24 Kaj kiam ili venis en Kapernaumon, venis al Petro la ricevistoj
 
-de la du dra˛moj, kaj diris: ĉu via majstro pagas la du dra˛mojn?
+de la du draĥmoj, kaj diris: ĉu via majstro pagas la du draĥmojn?
 
 25 Li respondis: Jes. Kaj kiam li venis en la domon, Jesuo unue parolis al li, dirante: Kiel ŝajnas al vi, Simon? de kiuj prenas la reĝoj
 
@@ -1792,7 +1784,7 @@ tiu estu via servanto; 27 kaj kiu volas esti la unua inter vi, tiu estu via serv
 
 por servi, kaj por doni sian vivon kiel elaĉeton por multaj.
 
-29 Kaj kiam ili eliris el Jeri˛o, granda homamaso lin sekvis. 30 Kaj
+29 Kaj kiam ili eliris el Jeriĥo, granda homamaso lin sekvis. 30 Kaj
 
 jen du blinduloj, sidantaj apud la vojo, aŭdinte, ke Jesuo preterpasas, ekkriis, dirante: Sinjoro, kompatu nin, ho filo de David. 31 Kaj
 
@@ -1892,9 +1884,7 @@ vi ne kredis al li; sed la impostistoj kaj malĉastistinoj kredis al li. Kaj vi,
 
 33 Aŭskultu alian parabolon: Estis viro dommastro, kiu plantis
 
-vinberĝardenon, kaj ĉirkaŭmetis plektobarilon, kaj fosis en ĝi vinpremejon, kaj konstruis turon, kaj luigis ĝin al kultivistoj, kaj forvojaĝis. 34 Kaj kiam alproksimiĝis la sezono de fruktoj, li sendis siajn sklavojn al la kultivistoj, por ricevi siajn fruktojn. 35 Kaj la kul-
-
-tivistoj, kaptinte liajn sklavojn, skurĝis unu, kaj mortigis alian, kaj
+vinberĝardenon, kaj ĉirkaŭmetis plektobarilon, kaj fosis en ĝi vinpremejon, kaj konstruis turon, kaj luigis ĝin al kultivistoj, kaj forvojaĝis. 34 Kaj kiam alproksimiĝis la sezono de fruktoj, li sendis siajn sklavojn al la kultivistoj, por ricevi siajn fruktojn. 35 Kaj la kultivistoj, kaptinte liajn sklavojn, skurĝis unu, kaj mortigis alian, kaj
 
 
 ŝtonbatis alian. 36 Li sendis ankoraŭ aliajn sklavojn, pli multajn ol la
@@ -2107,7 +2097,7 @@ skurĝos en viaj sinagogoj kaj persekutos de urbo al urbo; 35 por ke
 venu sur vin la tuta justa sango elverŝita sur la teron, de la sango de
 
 
-la justulo Habel ĝis la sango de Zeąrja, filo de Bere˛ja, kiun vi
+la justulo Habel ĝis la sango de Zeĥrja, filo de Bereĥja, kiun vi
 
 mortigis inter la sanktejo kaj la altaro. 36 Vere mi diras al vi: ĉio tio
 
@@ -2599,7 +2589,7 @@ ankaŭ la ĉefpastroj, mokante kun la skribistoj kaj la pliaĝuloj, diris:
 
 la naŭa horo. 46 Kaj ĉirkaŭ la naŭa horo Jesuo ekkriis per laŭta voĉo,
 
-dirante: Eli, Eli, lama saba˛tani? tio estas: Mia Dio, mia Dio, kial Vi
+dirante: Eli, Eli, lama sabaĥtani? tio estas: Mia Dio, mia Dio, kial Vi
 
 forlasis min? 47 Kaj iuj el la apudstarantoj, aŭdinte tion, diris: ĉi tiu
 
@@ -3014,11 +3004,7 @@ vidinte Jesuon el malproksime, li kuris kaj adorkliniĝis al li; 7 kaj
 kriante per laŭta voĉo, li diris: Kio estas inter mi kaj vi, ho Jesuo, Filo de Dio Plejalta? Mi vin ĵurpetas per Dio, ke vi ne turmentu min.
 
 
-ĉar li diris al li: Eliru, ho malpura spirito, el la viro. 9 Kaj li demandis lin: Kia estas via nomo? Kaj li respondis, dirante: Mia nomo estas Legio, ĉar mi estas multaj. 10 Kaj li multe petegis, ke li ne forsendu ilin el la lando. 11 Kaj estis tie sur la monto granda grego da por-
-
-koj paŝtiĝantaj. 12 Kaj ili petegis lin, dirante: Sendu nin en la porkojn, por ke ni eniru en ilin. 13 Kaj li permesis tion al ili. Kaj elirinte, la malpuraj spiritoj eniris en la porkojn; kaj la grego kuris rapide malsupren de la krutaĵo en la maron, ĉirkaŭ du miloj, kaj sufok-
-
-iĝis en la maro. 14 Kaj iliaj paŝtistoj forkuris, kaj rakontis la aferon
+ĉar li diris al li: Eliru, ho malpura spirito, el la viro. 9 Kaj li demandis lin: Kia estas via nomo? Kaj li respondis, dirante: Mia nomo estas Legio, ĉar mi estas multaj. 10 Kaj li multe petegis, ke li ne forsendu ilin el la lando. 11 Kaj estis tie sur la monto granda grego da porkoj paŝtiĝantaj. 12 Kaj ili petegis lin, dirante: Sendu nin en la porkojn, por ke ni eniru en ilin. 13 Kaj li permesis tion al ili. Kaj elirinte, la malpuraj spiritoj eniris en la porkojn; kaj la grego kuris rapide malsupren de la krutaĵo en la maron, ĉirkaŭ du miloj, kaj sufokiĝis en la maro. 14 Kaj iliaj paŝtistoj forkuris, kaj rakontis la aferon
 
 en la urbo kaj en la kamparo. Kaj oni venis, por vidi, kio okazis.
 
@@ -3071,9 +3057,7 @@ malsano.
 
 Petro kaj Jakobo, kaj Johano, frato de Jakobo. 38 Kaj ili venis al la
 
-domo de la sinagogestro, kaj li vidis tumulton, kaj homojn plorantajn kaj funebre ĝemantajn. 39 Kaj enirinte, li diris al ili: Kial vi tumultas kaj ploras? la infanino ne mortis, sed dormas. 40 Kaj ili mokridis lin. Tamen, foriginte ĉiujn li kondukis la patron de la infani-
-
-no kaj la patrinon, kaj tiujn, kiuj estis kun li, kaj eniris tien, kie estis la infanino. 41 Kaj preninte la manon de la infanino, li diris al ŝi:
+domo de la sinagogestro, kaj li vidis tumulton, kaj homojn plorantajn kaj funebre ĝemantajn. 39 Kaj enirinte, li diris al ili: Kial vi tumultas kaj ploras? la infanino ne mortis, sed dormas. 40 Kaj ili mokridis lin. Tamen, foriginte ĉiujn li kondukis la patron de la infanino kaj la patrinon, kaj tiujn, kiuj estis kun li, kaj eniris tien, kie estis la infanino. 41 Kaj preninte la manon de la infanino, li diris al ŝi:
 
 Talita kumi; tio estas: Knabineto, mi diras al vi: Leviĝu. 42 Kaj tuj
 
@@ -3241,9 +3225,7 @@ el homo, tio profanas la homon. 16 Kiu havas orelojn por aŭdi, tiu
 aŭdu. 17 Kaj kiam li eniris en domon for de la homamaso, liaj disĉiploj demandis lin pri la parabolo. 18 Kaj li diris al ili: ĉu vi ankaŭ
 
 
-estas tiel sen kompreno? ĉu vi ne konscias, ke ĉio, eniranta de ekstere en homon, ne povas profani lin; 19 ĉar ĝi eniras ne en lian koron, sed en la ventron, kaj eliras en apartan lokon? Tion li diris, indigante ĉiajn manĝaĵojn. 20 Kaj li diris: Kio elvenas el homo, tio prof-
-
-anas la homon. 21 ĉar de interne, el la koro de homoj, eliras malvirtaj pensoj, malĉastaĵoj, 22 ŝteloj, mortigoj, adultoj, avideco, malindaĵoj, ruzeco, voluptoj, malica okulo, blasfemo, aroganteco, malsaĝeco; 23 ĉiuj tiuj malbonoj elvenas de interne kaj profanas la homon.
+estas tiel sen kompreno? ĉu vi ne konscias, ke ĉio, eniranta de ekstere en homon, ne povas profani lin; 19 ĉar ĝi eniras ne en lian koron, sed en la ventron, kaj eliras en apartan lokon? Tion li diris, indigante ĉiajn manĝaĵojn. 20 Kaj li diris: Kio elvenas el homo, tio profanas la homon. 21 ĉar de interne, el la koro de homoj, eliras malvirtaj pensoj, malĉastaĵoj, 22 ŝteloj, mortigoj, adultoj, avideco, malindaĵoj, ruzeco, voluptoj, malica okulo, blasfemo, aroganteco, malsaĝeco; 23 ĉiuj tiuj malbonoj elvenas de interne kaj profanas la homon.
 
 24 Kaj irinte de tie, li venis en la limojn de Tiro kaj Cidon. Kaj
 
@@ -3418,9 +3400,7 @@ ofte ĝi ĵetis lin en fajron kaj en akvon, por pereigi lin; sed se vi povas far
 
 se vi povas! ĉio estas ebla por kredanto. 24 Tuj ekkriante, la patro de
 
-la infano diris: Mi kredas; helpu mian nekredemon. 25 Kaj kiam Jesuo vidis, ke homamaso alkuras, li severe admonis la malpuran spiriton, dirante al ĝi: Vi muta kaj surda spirito, mi ordonas al vi: Eliru el li, kaj ne plu eniru en lin. 26 Kaj ekkriinte, kaj multe konvulsi-
-
-iginte lin, ĝi eliris; kaj li fariĝis kvazaŭ mortinto, tiel ke la plimulto
+la infano diris: Mi kredas; helpu mian nekredemon. 25 Kaj kiam Jesuo vidis, ke homamaso alkuras, li severe admonis la malpuran spiriton, dirante al ĝi: Vi muta kaj surda spirito, mi ordonas al vi: Eliru el li, kaj ne plu eniru en lin. 26 Kaj ekkriinte, kaj multe konvulsiiginte lin, ĝi eliris; kaj li fariĝis kvazaŭ mortinto, tiel ke la plimulto
 
 diris: Li mortis. 27 Sed Jesuo, preninte lin je la mano, levis lin; kaj li
 
@@ -3575,7 +3555,7 @@ de ĉiuj. 45 ĉar la Filo de homo venis, ne por esti servata, sed por
 
 servi, kaj por doni sian vivon kiel elaĉeton por multaj.
 
-46 Kaj ili venis al Jeri˛o; kaj kiam li foriris el Jeri˛o kun siaj disĉiploj kaj granda homamaso, la filo de Timeo, Bartimeo, blinda almozulo,
+46 Kaj ili venis al Jeriĥo; kaj kiam li foriris el Jeriĥo kun siaj disĉiploj kaj granda homamaso, la filo de Timeo, Bartimeo, blinda almozulo,
 
 sidis apud la vojo. 47 Kaj aŭdinte, ke ĉeestas Jesuo, la Nazaretano, li
 
@@ -4106,7 +4086,7 @@ lin.
 
 ĝis la naŭa horo. 34 Kaj je la naŭa horo Jesuo kriis per laŭta voĉo:
 
-Eloi, Eloi, lama saba˛tani; tio estas: Mia Dio, mia Dio, kial Vi forlasis min? 35 Kaj iuj el la apudstarantoj, aŭdinte, diris: Jen li vokas
+Eloi, Eloi, lama sabaĥtani; tio estas: Mia Dio, mia Dio, kial Vi forlasis min? 35 Kaj iuj el la apudstarantoj, aŭdinte, diris: Jen li vokas
 
 Elijan. 36 Kaj unu kuris, kaj plenigis spongon per vinagro, kaj metinte ĝin sur kanon, donis al li trinki, dirante: Lasu; ni vidu, ĉu venos
 
@@ -4187,7 +4167,7 @@ al vi, plej eminenta Teofilo, 4 por ke vi povu scii la certecon pri la
 
 aferoj, pri kiuj vi estas instruita.
 
-5 En la tagoj de Herodo, reĝo de Judujo, estis pastro nomata Zeąrja, el la deĵora grupo de Abija; kaj li havis edzinon el la filinoj de
+5 En la tagoj de Herodo, reĝo de Judujo, estis pastro nomata Zeĥrja, el la deĵora grupo de Abija; kaj li havis edzinon el la filinoj de
 
 Aaron, kaj ŝia nomo estis Elizabeto. 6 Kaj ambaŭ estis justaj antaŭ
 
@@ -4201,9 +4181,9 @@ grupo, 9 laŭ la kutimo de la pastra ofico estis loto eniri en la sanktejon de l
 
 anĝelo de la Eternulo, staranta dekstre de la altaro de incensado.
 
-Kaj Zeąrja maltrankviliĝis, kiam li vidis lin, kaj sur lin falis timo.
+Kaj Zeĥrja maltrankviliĝis, kiam li vidis lin, kaj sur lin falis timo.
 
-13 Sed la anĝelo diris al li: Ne timu, Zeąrja; ĉar via preĝo estas aŭdita, kaj via edzino Elizabeto naskos al vi filon, kaj vi donos al li la
+13 Sed la anĝelo diris al li: Ne timu, Zeĥrja; ĉar via preĝo estas aŭdita, kaj via edzino Elizabeto naskos al vi filon, kaj vi donos al li la
 
 nomon Johano. 14 Kaj vi havos ĝojon kaj feliĉon, kaj multaj ĝojos pro
 
@@ -4218,13 +4198,13 @@ al la Eternulo, ilia Dio. 17 Kaj li iros antaŭ Lia vizaĝo en la spirito kaj po
 
 malobeemajn al la saĝeco de la justuloj, por pretigi por la Sinjoro
 
-popolon preparitan. 18 Kaj Zeąrja diris al la anĝelo: Per kio mi scios
+popolon preparitan. 18 Kaj Zeĥrja diris al la anĝelo: Per kio mi scios
 
 tion? ĉar mi estas maljunulo, kaj mia edzino havas profundan aĝon.
 
 19 Kaj la anĝelo responde diris al li: Mi estas Gabriel, kiu staras antaŭ Dio; kaj mi estas sendita, por paroli al vi kaj fari al vi tiun bonan sciigon. 20 Kaj jen vi silentos kaj estos ne kapabla paroli, ĝis la
 
-tago, kiam tio okazos, ĉar vi ne kredis miajn vortojn, kiuj plenumiĝos siatempe. 21 Kaj la popolo atendis Zeąrjan, kaj miris pro lia
+tago, kiam tio okazos, ĉar vi ne kredis miajn vortojn, kiuj plenumiĝos siatempe. 21 Kaj la popolo atendis Zeĥrjan, kaj miris pro lia
 
 restado en la sanktejo. 22 Kaj kiam li elvenis, li ne povis paroli al ili;
 
@@ -4271,7 +4251,7 @@ de ŝi.
 
 montan regionon, en urbon de Judujo; 40 kaj enirinte en la domon
 
-de Zeąrja, ŝi salutis Elizabeton. 41 Kaj kiam Elizabeto aŭdis la saluton de Maria, la infaneto eksaltis en ŝia ventro; kaj Elizabeto pleniĝis de la Sankta Spirito, 42 kaj ŝi levis sian voĉon per laŭta krio, kaj
+de Zeĥrja, ŝi salutis Elizabeton. 41 Kaj kiam Elizabeto aŭdis la saluton de Maria, la infaneto eksaltis en ŝia ventro; kaj Elizabeto pleniĝis de la Sankta Spirito, 42 kaj ŝi levis sian voĉon per laŭta krio, kaj
 
 diris: Benata vi estas inter virinoj, kaj benata estas la frukto de via
 
@@ -4330,7 +4310,7 @@ naskis filon. 58 Kaj ŝiaj najbaroj kaj ŝiaj parencoj aŭdis, ke la Eternulo
 
 pligrandigis Sian bonecon al ŝi; kaj ili ĝojis kun ŝi. 59 Kaj en la oka
 
-tago oni venis, por cirkumcidi la infaneton; kaj ili eknomis lin Zeąrja, laŭ la nomo de lia patro. 60 Kaj lia patrino responde diris: Tute
+tago oni venis, por cirkumcidi la infaneton; kaj ili eknomis lin Zeĥrja, laŭ la nomo de lia patro. 60 Kaj lia patrino responde diris: Tute
 
 ne; sed li estos nomata Johano. 61 Kaj ili diris al ŝi: El via parencaro
 
@@ -4344,7 +4324,7 @@ monta regiono de Judujo disvastiĝis rakonto pri ĉio tio. 66 Kaj ĉiuj
 
 aŭdantoj konservis tion en sia koro, dirante: Kia do estos ĉi tiu knabeto? ĉar la mano de la Eternulo estis kun li.
 
-67 Kaj lia patro Zeąrja pleniĝis de la Sankta Spirito, kaj profetis, dirante:
+67 Kaj lia patro Zeĥrja pleniĝis de la Sankta Spirito, kaj profetis, dirante:
 
 68 Benata estu la Eternulo, la Dio de Izrael,
 
@@ -4399,7 +4379,7 @@ Por gvidi niajn piedojn en la vojojn de paco.
 
 1 Kaj en tiuj tagoj eliris dekreto de Cezaro Aŭgusto, ke la tuta mondo estu registrita. 2 ĉi tiu estis la unua registrado, farita, kiam Kirenio estis reganto de Sirio. 3 Kaj ĉiuj iris, por esti registritaj, ĉiu al sia urbo. 4 Kaj Jozef ankaŭ supreniris el Galileo, el la urbo Nazaret, en
 
-Judujon, al la urbo de David, kiu estas nomata Bet-Leęm, ĉar li
+Judujon, al la urbo de David, kiu estas nomata Bet-Leĥm, ĉar li
 
 estis el la domo kaj familio de David, 5 por esti registrita kun sia
 
@@ -4427,7 +4407,7 @@ Kaj sur la tero paco, inter homoj Difavoro.
 
 15 Kaj kiam la anĝeloj foriris de ili en la ĉielon, la paŝtistoj diris
 
-unu al alia: Ni jam iru ĝis Bet-Leęm, kaj vidu ĉi tiun okazintaĵon,
+unu al alia: Ni jam iru ĝis Bet-Leĥm, kaj vidu ĉi tiun okazintaĵon,
 
 kiun la Eternulo sciigis al ni. 16 Kaj rapidante, ili iris, kaj trovis Marian kaj Jozefon, kaj la infaneton kuŝantan en la staltrogo. 17 Kaj tion
 
@@ -4530,13 +4510,11 @@ kaj homoj.
 
 1 En la dek-kvina jaro de la regado de Tiberio Cezaro, kiam Pontio
 
-Pilato estis provincestro de Judujo, kaj Herodo estis tetrar˛o de
+Pilato estis provincestro de Judujo, kaj Herodo estis tetrarĥo de
 
-Galileo, kaj lia frato Filipo tetrar˛o de la regiono Iturea kaj Tra-
+Galileo, kaj lia frato Filipo tetrarĥo de la regiono Iturea kaj Traĥonitis, kaj Lisanio tetrarĥo de Abilene, 2 dum la ĉefpastreco de
 
-˛onitis, kaj Lisanio tetrar˛o de Abilene, 2 dum la ĉefpastreco de
-
-Anas kaj Kajafas, venis la vorto de Dio al Johano, filo de Zeąrja, en
+Anas kaj Kajafas, venis la vorto de Dio al Johano, filo de Zeĥrja, en
 
 la dezerto. 3 Kaj li venis en la tutan regionon ĉirkaŭ Jordan, predikante la bapton de pento por la pardonado de pekoj, 4 kiel estas
 
@@ -4565,9 +4543,7 @@ fruktojn taŭgajn por pento. Kaj ne komencu diri en vi: Ni havas
 
 Abrahamon kiel patron; ĉar mi diras al vi, ke Dio povas el ĉi tiuj
 
-ŝtonoj starigi idojn al Abraham. 9 Kaj la hakilo jam kuŝas ĉe la radiko de la arboj; tial ĉiu arbo, kiu ne donas bonan frukton, estas dehakata, kaj ĵetata en fajron. 10 Kaj la homamasoj lin demandis, dirante: Kion do ni faru? 11 Kaj responde li diris al ili: Kiu havas du tu-
-
-nikojn, tiu donu al la nehavanto; kaj kiu havas manĝaĵon, tiu faru
+ŝtonoj starigi idojn al Abraham. 9 Kaj la hakilo jam kuŝas ĉe la radiko de la arboj; tial ĉiu arbo, kiu ne donas bonan frukton, estas dehakata, kaj ĵetata en fajron. 10 Kaj la homamasoj lin demandis, dirante: Kion do ni faru? 11 Kaj responde li diris al ili: Kiu havas du tunikojn, tiu donu al la nehavanto; kaj kiu havas manĝaĵon, tiu faru
 
 tiel same. 12 Venis ankaŭ impostistoj, por esti baptitaj, kaj ili diris al
 
@@ -4593,7 +4569,7 @@ sed la grenventumaĵon li bruligos per fajro neestingebla.
 
 18 Kaj per multaj aliaj konsiloj li evangeliis al la popolo. 19 Sed
 
-Herodo, la tetrar˛o, riproĉite de li pri Herodias, la edzino de lia frato, kaj pri ĉiuj malbonaĵoj, kiujn Herodo faris, 20 aldonis al ĉio ankaŭ ĉi tion, ke li enŝlosis Johanon en malliberejo.
+Herodo, la tetrarĥo, riproĉite de li pri Herodias, la edzino de lia frato, kaj pri ĉiuj malbonaĵoj, kiujn Herodo faris, 20 aldonis al ĉio ankaŭ ĉi tion, ke li enŝlosis Johanon en malliberejo.
 
 21 Kaj kiam la tuta popolo estis baptata, Jesuo ankaŭ estis baptita, kaj dum li preĝis, la ĉielo malfermiĝis, 22 kaj la Sankta Spirito
 
@@ -4604,13 +4580,13 @@ el la ĉielo: Vi estas Mia Filo, la amata; en vi Mi havas plezuron.
 
 23 Kaj Jesuo mem, komencante, havis ĉirkaŭ tridek jarojn, estante
 
-filo (kiel oni supozis) de Jozef, de Eli, 24 de Mattat, de Levi, de Mel˛i,
+filo (kiel oni supozis) de Jozef, de Eli, 24 de Mattat, de Levi, de Melĥi,
 
-de Janaj, de Jozef, 25 de Matatias, de Amos, de Na˛um, de Esli, de
+de Janaj, de Jozef, 25 de Matatias, de Amos, de Naĥum, de Esli, de
 
 Nagaj, 26 de Maat, de Matatias, de Semein, de Jozef, de Joda, 27 de
 
-Joąnan, de Resa, de Zerubabel, de ŝealtiel, de Neri, 28 de Mel˛i, de
+Joĥnan, de Resa, de Zerubabel, de ŝealtiel, de Neri, 28 de Melĥi, de
 
 Adi, de Kosam, de Elmodam, de Er, 29 de Jesu, de Eliezer, de Jorim,
 
@@ -4618,13 +4594,13 @@ de Mattat, de Levi, 30 de Simeon, de Jehuda, de Jozef, de Jonam, de
 
 Eljakim, 31 de Melea, de Mena, de Matata, de Natan, de David,
 
-de Jiŝaj, de Obed, de Boaz, de Salma, de Na˛ŝon, 33 de Aminadab,
+de Jiŝaj, de Obed, de Boaz, de Salma, de Naĥŝon, 33 de Aminadab,
 
-de Ram, de ˘ecron, de Perec, de Jehuda, 34 de Jakob, de Isaak, de
+de Ram, de Ĥecron, de Perec, de Jehuda, 34 de Jakob, de Isaak, de
 
-Abraham, de Tera˛, de Na˛or, 35 de Serug, de Reu, de Peleg, de
+Abraham, de Teraĥ, de Naĥor, 35 de Serug, de Reu, de Peleg, de
 
-Eber, de ŝela˛, 36 de Kenan, de Arpa˛ŝad, de ŝem, de Noa, de Leme˛, 37 de Metuŝela˛, de ˘ano˛, de Jared, de Mahalalel, de Kenan,
+Eber, de ŝelaĥ, 36 de Kenan, de Arpaĥŝad, de ŝem, de Noa, de Lemeĥ, 37 de Metuŝelaĥ, de Ĥanoĥ, de Jared, de Mahalalel, de Kenan,
 
 38 de Enoŝ, de Set, de Adam, de Dio.
 
@@ -4753,9 +4729,7 @@ Dio, li staris apud la lago Genesaret; 2 kaj li vidis du ŝipetojn starantajn ap
 
 3 Kaj li eniris en unu el la ŝipetoj, kiu apartenis al Simon, kaj petis,
 
-ke li forŝovu iom for de la bordo. Kaj li sidiĝis, kaj instruis la homamason el la ŝipeto. 4 Kaj kiam li ĉesis paroli, li diris al Simon: Forŝovu ĝis la profundo, kaj mallevu la retojn por akirado. 5 Kaj responde Simon diris: Estro, ni jam laboris la tutan nokton kaj kaptis ne-
-
-nion; tamen laŭ via diro mi mallevos la retojn. 6 Kaj tion farinte, ili
+ke li forŝovu iom for de la bordo. Kaj li sidiĝis, kaj instruis la homamason el la ŝipeto. 4 Kaj kiam li ĉesis paroli, li diris al Simon: Forŝovu ĝis la profundo, kaj mallevu la retojn por akirado. 5 Kaj responde Simon diris: Estro, ni jam laboris la tutan nokton kaj kaptis nenion; tamen laŭ via diro mi mallevos la retojn. 6 Kaj tion farinte, ili
 
 enfermis grandan amason da fiŝoj, kaj iliaj retoj ekrompiĝis; 7 kaj ili
 
@@ -4817,9 +4791,7 @@ kaj leviĝis, kaj sekvis lin. 29 Kaj Levi faris grandan festenon por li en
 
 sia domo, kaj estis granda amaso da impostistoj kaj aliaj, kiuj sidis
 
-ĉe manĝo kun ili. 30 Kaj la Fariseoj kaj iliaj skribistoj murmuris kontraŭ liaj disĉiploj, dirante: Kial vi manĝas kaj trinkas kun impostistoj kaj pekuloj? 31 Kaj Jesuo responde diris al ili: Ne la sanuloj bezonas kuraciston, sed la malsanuloj. 32 Mi venis, por alvoki ne justu-
-
-lojn, sed pekulojn al pento. 33 Kaj ili diris al li: La disĉiploj de Johano ofte fastas kaj faras preĝojn, kaj tiel same ankaŭ la disĉiploj de
+ĉe manĝo kun ili. 30 Kaj la Fariseoj kaj iliaj skribistoj murmuris kontraŭ liaj disĉiploj, dirante: Kial vi manĝas kaj trinkas kun impostistoj kaj pekuloj? 31 Kaj Jesuo responde diris al ili: Ne la sanuloj bezonas kuraciston, sed la malsanuloj. 32 Mi venis, por alvoki ne justulojn, sed pekulojn al pento. 33 Kaj ili diris al li: La disĉiploj de Johano ofte fastas kaj faras preĝojn, kaj tiel same ankaŭ la disĉiploj de
 
 la Fariseoj; sed la viaj manĝas kaj trinkas. 34 Kaj Jesuo diris al ili: ĉu
 
@@ -4868,9 +4840,7 @@ faris, kaj lia mano resaniĝis. 11 Sed ili pleniĝis de frenezo, kaj interparola
 
 12 Kaj en tiuj tagoj li foriris sur la monton, por preĝi; kaj li pasigis la tutan nokton en preĝado al Dio. 13 Kaj kiam tagiĝis, li alvokis
 
-siajn disĉiplojn, kaj elektis el ili dek du, kiujn li ankaŭ nomis apostoloj: 14 Simonon, kiun li ankaŭ nomis Petro, kaj Andreon, lian fraton, kaj Jakobon kaj Johanon kaj Filipon kaj Bartolomeon 15 kaj Mateon kaj Tomason, kaj Jakobon, filon de Alfeo, kaj Simonon, noma-
-
-tan Fervorulo, 16 kaj Judason de Jakobo, kaj Judason Iskariotan, kiu
+siajn disĉiplojn, kaj elektis el ili dek du, kiujn li ankaŭ nomis apostoloj: 14 Simonon, kiun li ankaŭ nomis Petro, kaj Andreon, lian fraton, kaj Jakobon kaj Johanon kaj Filipon kaj Bartolomeon 15 kaj Mateon kaj Tomason, kaj Jakobon, filon de Alfeo, kaj Simonon, nomatan Fervorulo, 16 kaj Judason de Jakobo, kaj Judason Iskariotan, kiu
 
 fariĝis perfidulo. 17 Kaj li malsupreniris kun ili, kaj staris sur ebena
 
@@ -4944,9 +4914,7 @@ diri al via frato: Frato, lasu min eltiri la lignereton, kiu estas en via
 
 okulo; dum vi ne pripensas la trabon en via propra okulo? Hipokritulo! eltiru unue la trabon el via okulo, kaj tiam vi klare vidos, por
 
-eltiri la lignereton, kiu estas en la okulo de via frato. 43 ĉar ne ekzistas bona arbo, kiu donas putran frukton; nek putra arbo, kiu donas bonan frukton. 44 ĉar ĉiu arbo estas konata per sia propra frukto. ĉar el dornarbetoj oni ne kolektas figojn, nek el rubusujo oni ri-
-
-koltas vinberojn. 45 Bona homo el la bona trezorejo de sia koro liveras bonon, kaj malbona homo el la malbona trezorejo liveras
+eltiri la lignereton, kiu estas en la okulo de via frato. 43 ĉar ne ekzistas bona arbo, kiu donas putran frukton; nek putra arbo, kiu donas bonan frukton. 44 ĉar ĉiu arbo estas konata per sia propra frukto. ĉar el dornarbetoj oni ne kolektas figojn, nek el rubusujo oni rikoltas vinberojn. 45 Bona homo el la bona trezorejo de sia koro liveras bonon, kaj malbona homo el la malbona trezorejo liveras
 
 malbonon; ĉar el la abundo de la koro parolas lia buŝo.
 
@@ -5101,7 +5069,7 @@ kaj iuj virinoj, kiuj estis resanigitaj je malbonaj spiritoj kaj malsanoj:
 
 Maria, kiu estis nomata Magdalena, el kiu eliris sep demonoj, 3 kaj
 
-Joana, edzino de ˘uzas, la ĉambelano de Herodo, kaj Susana, kaj
+Joana, edzino de Ĥuzas, la ĉambelano de Herodo, kaj Susana, kaj
 
 multaj aliaj, kiuj faris al ili helpan servadon per sia havo. 4 Kaj kiam
 
@@ -5259,7 +5227,7 @@ domon vi eniros, tie loĝu, kaj el tie ekvojaĝu. 5 Kaj se ie oni vin ne
 
 akceptos, tiam, forirante el tiu urbo, deskuu la polvon de viaj piedoj, por atesto kontraŭ ili. 6 Kaj ili, foririnte, trairis la vilaĝojn, ĉie predikante la evangelion kaj sanigante.
 
-7 Kaj la tetrar˛o Herodo aŭdis pri ĉio, kio fariĝis; kaj li embarasiĝis, ĉar iuj diris, ke Johano leviĝis el la mortintoj; 8 kaj aliaj, ke Elija aperis; kaj aliaj, ke unu el la antikvaj profetoj releviĝis. 9 Kaj Herodo diris: Johanon mi senkapigis, sed kiu estas ĉi tiu, pri kiu mi aŭdas tiajn aferojn? Kaj li deziris vidi lin.
+7 Kaj la tetrarĥo Herodo aŭdis pri ĉio, kio fariĝis; kaj li embarasiĝis, ĉar iuj diris, ke Johano leviĝis el la mortintoj; 8 kaj aliaj, ke Elija aperis; kaj aliaj, ke unu el la antikvaj profetoj releviĝis. 9 Kaj Herodo diris: Johanon mi senkapigis, sed kiu estas ĉi tiu, pri kiu mi aŭdas tiajn aferojn? Kaj li deziris vidi lin.
 
 10 Kaj la apostoloj, reveninte, rakontis al li ĉion, kion ili faris. Kaj
 
@@ -5431,7 +5399,7 @@ vin; tamen sciu, ke la regno de Dio alproksimiĝis al vi. 12 Mi diras
 
 al vi: Estos pli elporteble en tiu tago por Sodom, ol por tiu urbo.
 
-Ve al vi, ˘orazin! ve al vi, Betsaida! ĉar se en Tiro kaj Cidon estus
+Ve al vi, Ĥorazin! ve al vi, Betsaida! ĉar se en Tiro kaj Cidon estus
 
 faritaj tiuj potencaj faroj, kiuj fariĝis en vi, ili jam antaŭ longe pentus, sidante en sakaĵo kaj cindro. 14 Tamen estos pli elporteble por
 
@@ -5473,7 +5441,7 @@ tuta forto kaj per via tuta menso, kaj vian proksimulon kiel vin
 
 mem. 28 Kaj li diris al li: Vi prave respondis; tion faru, kaj vi vivos.
 
-29 Sed li, dezirante pravigi sin, diris al Jesuo: Kaj kiu estas mia proksimulo? 30 Jesuo respondis kaj diris: Unu homo malsupreniris de Jerusalem al Jeri˛o; kaj li falis en la manojn de rabistoj, kiuj lin senvestigis kaj batis, kaj foriris, lasante lin duone senviva. 31 Kaj laŭ
+29 Sed li, dezirante pravigi sin, diris al Jesuo: Kaj kiu estas mia proksimulo? 30 Jesuo respondis kaj diris: Unu homo malsupreniris de Jerusalem al Jeriĥo; kaj li falis en la manojn de rabistoj, kiuj lin senvestigis kaj batis, kaj foriris, lasante lin duone senviva. 31 Kaj laŭ
 
 okazo unu pastro malsupreniris la saman vojon; kaj lin vidinte, li
 
@@ -5651,7 +5619,7 @@ persekutos; 50 por ke la sango de ĉiuj profetoj, kiu estas elverŝita de
 
 post la komenco de la mondo, estu postulita el ĉi tiu generacio,
 
-de la sango de Habel ĝis la sango de Zeąrja, kiu pereis inter la altaro kaj la sankta domo; jes, mi diras al vi: i estos postulita el ĉi tiu
+de la sango de Habel ĝis la sango de Zeĥrja, kiu pereis inter la altaro kaj la sankta domo; jes, mi diras al vi: i estos postulita el ĉi tiu
 
 generacio. 52 Ve al vi, leĝistoj! ĉar vi forprenis la ŝlosilon de la scio;
 
@@ -5832,7 +5800,7 @@ Galileanoj, pro tio, ke ili tion suferis? 3 Mi diras al vi: Neniel; sed se
 
 vi ne pentos, vi ĉiuj tiel same pereos. 4 Aŭ pri tiuj dek ok, sur kiujn
 
-falis la turo en ŝiloa˛ kaj ilin mortigis, ĉu vi pensas, ke ili estis pekuloj pli ol ĉiuj homoj, kiuj loĝis en Jerusalem? 5 Neniel, mi diras al
+falis la turo en ŝiloaĥ kaj ilin mortigis, ĉu vi pensas, ke ili estis pekuloj pli ol ĉiuj homoj, kiuj loĝis en Jerusalem? 5 Neniel, mi diras al
 
 vi; sed se vi ne pentos, vi ĉiuj ankaŭ pereos.
 
@@ -5882,9 +5850,7 @@ savataj? Kaj li diris al ili: 24 Strebu eniri tra la mallarĝa pordo; ĉar
 
 multaj, mi diras al vi, deziros eniri kaj ne povos. 25 Kiam la domomastro leviĝos kaj ŝlosos la pordon, kaj vi komencos stari ekstere
 
-kaj frapi sur la pordon, dirante: Sinjoro, malfermu al ni; kaj li respondos kaj diros al vi: Mi ne scias, de kie vi estas; 26 tiam vi ekparolos: Ni manĝis kaj trinkis antaŭ vi, kaj sur niaj stratoj vi instruadis; 27 kaj li parolos, kaj diros al vi: Mi ne scias, de kie vi estas; fo-
-
-riru de mi, ĉiuj farantoj de maljusteco. 28 Tie estos la plorado kaj la
+kaj frapi sur la pordon, dirante: Sinjoro, malfermu al ni; kaj li respondos kaj diros al vi: Mi ne scias, de kie vi estas; 26 tiam vi ekparolos: Ni manĝis kaj trinkis antaŭ vi, kaj sur niaj stratoj vi instruadis; 27 kaj li parolos, kaj diros al vi: Mi ne scias, de kie vi estas; foriru de mi, ĉiuj farantoj de maljusteco. 28 Tie estos la plorado kaj la
 
 grincado de dentoj, kiam vi vidos Abrahamon kaj Isaakon kaj Jakobon kaj ĉiujn profetojn en la regno de Dio, kaj vin mem forpelitaj
 
@@ -6018,14 +5984,14 @@ ke tiel same estos ĝojo en la ĉielo pro unu pekulo, kiu pentas, pli ol
 
 pro naŭdek naŭ justuloj, kiuj ne bezonas penton.
 
-8 Kiu virino, havante dek dra˛mojn, se ŝi perdis unu dra˛mon,
+8 Kiu virino, havante dek draĥmojn, se ŝi perdis unu draĥmon,
 
 
 ne ekbruligas lampon kaj balaas la domon kaj serĉas diligente, ĝis
 
 ŝi ĝin trovos? 9 Kaj trovinte, ŝi kunvokas siajn amikinojn kaj siajn
 
-najbarinojn, dirante: oju kun mi, ĉar mi trovis la dra˛mon, kiun
+najbarinojn, dirante: oju kun mi, ĉar mi trovis la draĥmon, kiun
 
 mi perdis. 10 Tiel same, mi diras al vi, estas ĝojo antaŭ la anĝeloj de
 
@@ -6138,9 +6104,7 @@ edziĝas kun tiu, forsendita de sia edzo, tiu adultas.
 
 festis lukse ĉiutage; 20 kaj apud lia pordego estis kuŝigita almozulo, nomata Lazaro, kiu havis ulcerojn, 21 kaj deziris esti nutrata per
 
-la panpecetoj, kiuj falis de la tablo de la riĉulo; kaj eĉ venis la hundoj kaj lekis liajn ulcerojn. 22 Kaj la almozulo mortis, kaj li estis forportita de la anĝeloj sur la sinon de Abraham; la riĉulo ankaŭ mortis, kaj estis enterigita. 23 Kaj en Hades li levis siajn okulojn, estan-
-
-te en turmentoj, kaj vidis Abrahamon malproksime kaj Lazaron sur
+la panpecetoj, kiuj falis de la tablo de la riĉulo; kaj eĉ venis la hundoj kaj lekis liajn ulcerojn. 22 Kaj la almozulo mortis, kaj li estis forportita de la anĝeloj sur la sinon de Abraham; la riĉulo ankaŭ mortis, kaj estis enterigita. 23 Kaj en Hades li levis siajn okulojn, estante en turmentoj, kaj vidis Abrahamon malproksime kaj Lazaron sur
 
 lia sino. 24 Kaj li ekkriis, kaj diris: Patro Abraham, kompatu min, kaj
 
@@ -6324,7 +6288,7 @@ perfortita kaj surkraĉita; 33 kaj ili skurĝos kaj mortigos lin; kaj la trian t
 
 parolo estis kaŝita for de ili, kaj ili ne sciis la dirojn.
 
-35 Kaj kiam li alproksimiĝis al Jeri˛o, unu blindulo sidis apud la
+35 Kaj kiam li alproksimiĝis al Jeriĥo, unu blindulo sidis apud la
 
 vojo, petante almozojn; 36 kaj aŭdinte homamason preterirantan, li
 
@@ -6344,15 +6308,15 @@ vidinte tion, donis laŭdon al Dio.
 
 ĉapitro
 
-1 Kaj li eniris en Jeri˛on kaj ĝin trapasis. 2 Kaj jen viro, nomata Zakęo; kaj li estis ĉefimpostisto, kaj li estis riĉa. 3 Kaj li penis vidi Jesuon, kia homo li estas; kaj li ne povis pro la homamaso, ĉar li estis malgranda je staturo. 4 Kaj antaŭkurinte antaŭen, li supreniris
+1 Kaj li eniris en Jeriĥon kaj ĝin trapasis. 2 Kaj jen viro, nomata Zakĥo; kaj li estis ĉefimpostisto, kaj li estis riĉa. 3 Kaj li penis vidi Jesuon, kia homo li estas; kaj li ne povis pro la homamaso, ĉar li estis malgranda je staturo. 4 Kaj antaŭkurinte antaŭen, li supreniris
 
 sur sikomorarbon, por lin vidi; ĉar li estis preterpasonta tie. 5 Kaj
 
-kiam Jesuo venis al la loko, li suprenrigardis, kaj diris al li: Zakęo,
+kiam Jesuo venis al la loko, li suprenrigardis, kaj diris al li: Zakĥo,
 
 rapide malsupreniru, ĉar hodiaŭ mi devas loĝi en via domo. 6 Kaj li
 
-rapide malsupreniris, kaj akceptis lin ĝoje. 7 Kaj vidinte, ĉiuj murmuris, dirante: ĉe pekulo li eniris, por gasti. 8 Kaj Zakęo, starante, diris al la Sinjoro: Jen duonon de miaj posedaĵoj, Sinjoro, mi
+rapide malsupreniris, kaj akceptis lin ĝoje. 7 Kaj vidinte, ĉiuj murmuris, dirante: ĉe pekulo li eniris, por gasti. 8 Kaj Zakĥo, starante, diris al la Sinjoro: Jen duonon de miaj posedaĵoj, Sinjoro, mi
 
 donacas al la malriĉuloj; kaj se el iu mi maljuste eldevigis ion, mi
 
@@ -7206,9 +7170,7 @@ estas la instruisto de Izrael, kaj ĉu vi ne scias tion? 11 Vere, vere, mi
 
 diras al vi: Kion ni scias, tion ni parolas, kaj kion ni vidis, tion ni
 
-atestas; kaj vi homoj ne akceptas nian ateston. 12 Se mi aferojn surterajn diris al vi, kaj vi ne kredas, kiel vi kredos, se mi diros enĉielajn? 13 Kaj neniu supreniris en la ĉielon, krom tiu, kiu malsupreniris de la ĉielo, la Filo de homo, kiu estas en la ĉielo. 14 Kaj kiel Mo-
-
-seo levis la serpenton en la dezerto, tiel devas la Filo de homo esti
+atestas; kaj vi homoj ne akceptas nian ateston. 12 Se mi aferojn surterajn diris al vi, kaj vi ne kredas, kiel vi kredos, se mi diros enĉielajn? 13 Kaj neniu supreniris en la ĉielon, krom tiu, kiu malsupreniris de la ĉielo, la Filo de homo, kiu estas en la ĉielo. 14 Kaj kiel Moseo levis la serpenton en la dezerto, tiel devas la Filo de homo esti
 
 levita; 15 por ke ĉiu, fidanta al li, havu eternan vivon.
 
@@ -7237,9 +7199,7 @@ estis baptitaj. 24 ĉar Johano ankoraŭ ne estis ĵetita en malliberejon.
 
 25 Fariĝis do diskutado inter la disĉiploj de Johano kaj iu Judo pri la
 
-puriĝo. 26 Kaj ili venis al Johano, kaj diris al li: Rabeno, tiu, kiu estis kun vi transe de Jordan, kaj pri kiu vi atestis, jen tiu sama baptas, kaj ĉiuj venas al li. 27 Johano respondis kaj diris: Homo ne povas ion ricevi, se ĝi ne estas donita al li el la ĉielo. 28 Vi mem ates-
-
-tas pri mi, ke mi diris: Mi ne estas la Kristo, sed mi estas sendita
+puriĝo. 26 Kaj ili venis al Johano, kaj diris al li: Rabeno, tiu, kiu estis kun vi transe de Jordan, kaj pri kiu vi atestis, jen tiu sama baptas, kaj ĉiuj venas al li. 27 Johano respondis kaj diris: Homo ne povas ion ricevi, se ĝi ne estas donita al li el la ĉielo. 28 Vi mem atestas pri mi, ke mi diris: Mi ne estas la Kristo, sed mi estas sendita
 
 antaŭ li. 29 Kiu havas la fianĉinon, tiu estas la fianĉo; sed la amiko
 
@@ -7270,7 +7230,7 @@ baptas pli multe da disĉiploj, ol Johano 2 (kvankam baptadis ne Jesuo mem, sed 
 
 4 Kaj li devis trairi tra Samario. 5 Li alvenis do al unu urbo Samaria,
 
-nomata Siąr, apud la terpeco, kiun Jakob donis al sia filo Jozef;
+nomata Siĥr, apud la terpeco, kiun Jakob donis al sia filo Jozef;
 
 kaj la fonto de Jakob estis tie. Jesuo do, lacigita de sia vojirado, sidiĝis tiamaniere apud la fonto. Estis ĉirkaŭ la sesa horo. 7 Venis virino Samaria, por ĉerpi akvon; Jesuo diris al ŝi: Donu al mi trinki.
 
@@ -7730,7 +7690,7 @@ glorita. 40 Iuj do el la homamaso, aŭdinte tiujn vortojn, diris: Vere
 
 ĉi tiu estas la Profeto. 41 Aliaj diris: ĉi tiu estas la Kristo. Sed kelkaj diris: Tamen ĉu el Galileo la Kristo venas? 42 ĉu la Skribo ne diris,
 
-ke la Kristo venas el la idaro de David kaj el la vilaĝo Bet-Leęm, kie
+ke la Kristo venas el la idaro de David kaj el la vilaĝo Bet-Leĥm, kie
 
 David estis? 43 Tiel fariĝis pro li malkonsento inter la homamaso.
 
@@ -7897,7 +7857,7 @@ pekis, nek liaj gepatroj; sed por ke la faroj de Dio aperu en li. 4 Dum
 
 estas tago, mi devas prilabori la farojn de Tiu, kiu min sendis; venas la nokto, kiam neniu povas labori. 5 Dum mi estas en la mondo, mi estas la lumo de la mondo. 6 Dirinte tion, li kraĉis sur la teron, kaj faris el la kraĉaĵo koton, kaj ŝmiris per la koto la okulojn de
 
-la blindulo, 7 kaj diris al li: Iru, lavu vin en la lageto de ŝiloa˛ (tio
+la blindulo, 7 kaj diris al li: Iru, lavu vin en la lageto de ŝiloaĥ (tio
 
 estas, Sendito). Li do foriris, kaj sin lavis, kaj revenis vidanta. 8 La
 
@@ -7906,7 +7866,7 @@ najbaroj do, kaj tiuj, kiuj antaŭe vidis lin, ke li estas almozulo, diris: ĉu 
 Li estas; aliaj diris: Ne, sed li estas simila al tiu. Li diris: Tiu mi estas. 10 Ili do diris al li: Kiamaniere viaj okuloj malfermiĝis? 11 Li respondis kaj diris: La homo, nomata Jesuo, faris koton kaj ŝmiris
 
 
-miajn okulojn, kaj diris al mi: Iru al ŝiloa˛, kaj vin lavu; kaj mi iris,
+miajn okulojn, kaj diris al mi: Iru al ŝiloaĥ, kaj vin lavu; kaj mi iris,
 
 kaj lavis min, kaj mi ricevis vidpovon. 12 Tiam ili diris al li: Kie li
 
@@ -7914,17 +7874,13 @@ estas? Li diris: Mi ne scias. 13 Ili kondukis al la Fariseoj la iam blindan viro
 
 malfermis liajn okulojn. 15 La Fariseoj do denove demandis lin, kiamaniere li ricevis vidpovon. Kaj li diris al ili: Li metis koton sur
 
-miajn okulojn, kaj mi lavis min, kaj mi vidas. 16 Unuj do el la Fariseoj diris: ĉi tiu homo ne estas de Dio, ĉar li ne observas la sabaton. Aliaj diris: Kiel povas homo pekulo fari tiajn signojn? Kaj malkonsento estis inter ili. 17 Denove ili diris al la blindulo: Kion vi di-
-
-ras pri li rilate tion, ke li malfermis viajn okulojn? Li diris: Li estas
+miajn okulojn, kaj mi lavis min, kaj mi vidas. 16 Unuj do el la Fariseoj diris: ĉi tiu homo ne estas de Dio, ĉar li ne observas la sabaton. Aliaj diris: Kiel povas homo pekulo fari tiajn signojn? Kaj malkonsento estis inter ili. 17 Denove ili diris al la blindulo: Kion vi diras pri li rilate tion, ke li malfermis viajn okulojn? Li diris: Li estas
 
 profeto. 18 La Judoj ne kredis pri li, ke li estis antaŭe blinda, kaj ke
 
 li ricevis vidpovon, ĝis ili alvokis la gepatrojn de tiu, kiu ricevis vidpovon, 19 kaj demandis ilin, dirante: ĉu ĉi tiu estas via filo, kiu, vi
 
-diras, naskiĝis blinda? kiel do li nun vidas? 20 Liaj gepatroj respondis kaj diris: Ni scias, ke ĉi tiu estas nia filo, kaj ke li naskiĝis blinda; 21 sed kial li nun vidas, ni ne scias; kaj kiu malfermis liajn okulojn, ni ne scias; demandu lin, li havas plenaĝon; li pri si mem paro-
-
-los. 22 Tion diris la gepatroj, ĉar ili timis la Judojn; ĉar la Judoj jam
+diras, naskiĝis blinda? kiel do li nun vidas? 20 Liaj gepatroj respondis kaj diris: Ni scias, ke ĉi tiu estas nia filo, kaj ke li naskiĝis blinda; 21 sed kial li nun vidas, ni ne scias; kaj kiu malfermis liajn okulojn, ni ne scias; demandu lin, li havas plenaĝon; li pri si mem parolos. 22 Tion diris la gepatroj, ĉar ili timis la Judojn; ĉar la Judoj jam
 
 interkonsentis, ke si iu konfesos, ke li estas la Kristo, tiu estu forigita el la sinagogo. 23 Tial la gepatroj diris: Li havas plenaĝon, demandu lin. 24 Ili do denove alvokis la viron, kiu estis blinda, kaj diris al li: Donu gloron al Dio; ni certe scias, ke tiu homo estas pekulo.
 
@@ -8677,9 +8633,7 @@ estu en ili, kaj mi en ili.
 
 ĉapitro
 
-1 Parolinte tiujn vortojn, Jesuo foriris kun siaj disĉiploj trans la torenton Kidron, kie estis ĝardeno, en kiun li eniris kune kun siaj disĉiploj. 2 Kaj Judas, lia perfidanto, konis la lokon; ĉar Jesuo ofte venis tien kun siaj disĉiploj. 3 Judas do, ricevinte la kohorton kaj ofi-
-
-cistojn, senditajn de la ĉefpastroj kaj Fariseoj, venis tien kun lanternoj kaj torĉoj kaj bataliloj. 4 Jesuo do, sciante ĉion, kio venos al li,
+1 Parolinte tiujn vortojn, Jesuo foriris kun siaj disĉiploj trans la torenton Kidron, kie estis ĝardeno, en kiun li eniris kune kun siaj disĉiploj. 2 Kaj Judas, lia perfidanto, konis la lokon; ĉar Jesuo ofte venis tien kun siaj disĉiploj. 3 Judas do, ricevinte la kohorton kaj oficistojn, senditajn de la ĉefpastroj kaj Fariseoj, venis tien kun lanternoj kaj torĉoj kaj bataliloj. 4 Jesuo do, sciante ĉion, kio venos al li,
 
 paŝis antaŭen, kaj diris al ili: Kiun vi serĉas? 5 Ili respondis al li: Jesuon Nazaretan. Jesuo respondis: Mi estas tiu. Kaj Judas, lia perfidanto, staris kun ili. 6 Kiam do li diris al ili: Mi estas tiu, ili malantaŭen ekpaŝis kaj falis sur la teron. 7 Tiam denove li demandis ilin:
 
@@ -8693,7 +8647,7 @@ mi perdis neniun. 10 Simon Petro do, havante glavon, eltiris ĝin, kaj
 
 frapis sklavon de la ĉefpastro kaj detranĉis lian dekstran orelon. La
 
-nomo de la sklavo estis Mal˛o. 11 Jesuo do diris al Petro: Metu la
+nomo de la sklavo estis Malĥo. 11 Jesuo do diris al Petro: Metu la
 
 glavon en ĝian ingon; la kalikon, kiun la Patro donis al mi, ĉu mi ne
 
@@ -8874,9 +8828,7 @@ la krucoj dum la sabato (ĉar la tago de tiu sabato estis granda tago),
 
 petis Pilaton, ke oni rompu iliajn krurojn, kaj forportu ilin. 32 Tiam
 
-la soldatoj venis, kaj rompis la krurojn de la unua kaj de la alia krucumita kun li; 33 sed kiam ili venis al Jesuo, kaj vidis, ke li jam mortis, ili ne rompis liajn krurojn; 34 tamen unu el la soldatoj per lanco pikis lian flankon, kaj tuj elvenis sango kaj akvo. 35 Kaj la vidin-
-
-to atestis, kaj vera estas lia atesto; kaj li scias, ke li diras la veron, ke vi ankaŭ kredu. 36 ĉar tio okazis, por ke plenumiĝu la Skribo: Osto
+la soldatoj venis, kaj rompis la krurojn de la unua kaj de la alia krucumita kun li; 33 sed kiam ili venis al Jesuo, kaj vidis, ke li jam mortis, ili ne rompis liajn krurojn; 34 tamen unu el la soldatoj per lanco pikis lian flankon, kaj tuj elvenis sango kaj akvo. 35 Kaj la vidinto atestis, kaj vera estas lia atesto; kaj li scias, ke li diras la veron, ke vi ankaŭ kredu. 36 ĉar tio okazis, por ke plenumiĝu la Skribo: Osto
 
 en li ne estos rompita. 37 Kaj ankoraŭ alia Skribo diras: Ili rigardos
 
@@ -9198,7 +9150,7 @@ David diris pri li:
 
 Eĉ mia karno ripozas en espero;
 
-27 ĉar Vi ne lasos mian animon al ˘eol,
+27 ĉar Vi ne lasos mian animon al Ĥeol,
 
 Vi ne permesos, ke Via sanktulo forputru.
 
@@ -9212,7 +9164,7 @@ mortis kaj estis enterigita, kaj lia tombo estas ĉe ni ĝis la nuna tago.
 
 30 Estante do profeto, kaj sciante, ke Dio ĵuris al li per ĵuro, sidigi sur lia trono iun el la frukto de liaj lumboj, 31 li, antaŭvidante, parolis
 
-pri la relevo de la Kristo, ke li ne estos lasita al ˘eol, kaj lia karno
+pri la relevo de la Kristo, ke li ne estos lasita al Ĥeol, kaj lia karno
 
 ne forputros. 32 ĉi tiun Jesuon relevis Dio, pri kio ni ĉiuj estas atestantoj. 33 Levite do ĝis dekstre de Dio, kaj ricevinte de la Patro la
 
@@ -9536,9 +9488,9 @@ la servado de la Vorto. 5 Kaj tiu diro plaĉis al la tuta amaso; kaj ili
 
 elektis Stefanon, viron plenan de fido kaj de la Sankta Spirito, kaj
 
-Filipon kaj Pro˛oron kaj Nikanoron kaj Timonon kaj Parmenason,
+Filipon kaj Proĥoron kaj Nikanoron kaj Timonon kaj Parmenason,
 
-kaj Nikolaon, prozeliton el Antio˛ia; 6 tiujn ili starigis antaŭ la apostoloj; kaj ĉi tiuj, preĝinte, metis sur ilin la manojn.
+kaj Nikolaon, prozeliton el Antioĥia; 6 tiujn ili starigis antaŭ la apostoloj; kaj ĉi tiuj, preĝinte, metis sur ilin la manojn.
 
 7 Kaj la vorto de Dio kreskis, kaj la nombro de la disĉiploj multiĝis treege en Jerusalem, kaj granda aro el la pastroj obeis al la fido.
 
@@ -9567,19 +9519,17 @@ fikse rigardante lin, vidis lian vizaĝon kvazaŭ vizaĝon de anĝelo.
 
 Fratoj kaj patroj, aŭskultu. La Dio de gloro aperis al nia patro
 
-Abraham, kiam li estis en Mezopotamio, antaŭ ol li loĝis en ˘aran,
+Abraham, kiam li estis en Mezopotamio, antaŭ ol li loĝis en Ĥaran,
 
 3 kaj diris al li: Iru el via lando kaj de via parencaro, kaj venu en tiun
 
-landon, kiun Mi montros al vi. 4 Tiam li iris el la lando de la ˘aldeoj,
+landon, kiun Mi montros al vi. 4 Tiam li iris el la lando de la Ĥaldeoj,
 
-kaj loĝis en ˘aran; kaj el tie, post la morto de lia patro, Li transloĝigis lin en ĉi tiun landon, kie vi nun loĝas; 5 kaj Li donis al li nenian heredaĵon en ĝi, eĉ ne piedspacon, sed Li promesis doni ĝin al
+kaj loĝis en Ĥaran; kaj el tie, post la morto de lia patro, Li transloĝigis lin en ĉi tiun landon, kie vi nun loĝas; 5 kaj Li donis al li nenian heredaĵon en ĝi, eĉ ne piedspacon, sed Li promesis doni ĝin al
 
 li por posedaĵo kaj al lia idaro post li, kiam li ankoraŭ ne havis infanon. 6 Kaj Dio parolis jene: ke lia idaro loĝos en fremda lando, kaj
 
-ke oni sklavigos kaj turmentos ilin dum kvarcent jaroj. 7 Kaj la popolon, ĉe kiu ili estos sklavoj, Mi juĝos, diris Dio; kaj poste ili eliros kaj faros servon al Mi sur ĉi tiu loko. 8 Kaj Li donis al li la interligon de cirkumcido; kaj tiel Abraham naskigis Isaakon kaj cirkum-
-
-cidis lin en la oka tago, kaj Isaak naskigis Jakobon, kaj Jakob la dek
+ke oni sklavigos kaj turmentos ilin dum kvarcent jaroj. 7 Kaj la popolon, ĉe kiu ili estos sklavoj, Mi juĝos, diris Dio; kaj poste ili eliros kaj faros servon al Mi sur ĉi tiu loko. 8 Kaj Li donis al li la interligon de cirkumcido; kaj tiel Abraham naskigis Isaakon kaj cirkumcidis lin en la oka tago, kaj Isaak naskigis Jakobon, kaj Jakob la dek
 
 du patriarkojn. 9 Kaj la patriarkoj, enviante Jozefon, lin vendis en
 
@@ -9604,9 +9554,9 @@ Jakob, kaj la tutan parencaron, sepdek kvin animojn. 15 Kaj Jakob
 
 venis en Egiptujon, kaj mortis li mem kaj niaj patroj; 16 kaj ili estis
 
-transportitaj al ˘eęm kaj metitaj en la tombon, kiun Abraham
+transportitaj al Ĥeĥm kaj metitaj en la tombon, kiun Abraham
 
-aĉetis por prezo arĝenta de la filoj de ˘amor en ˘eęm. 17 Sed kiam
+aĉetis por prezo arĝenta de la filoj de Ĥamor en Ĥeĥm. 17 Sed kiam
 
 alproksimiĝis la tempo de la promeso, kiun Dio ĵuris al Abraham,
 
@@ -9674,7 +9624,7 @@ Tiam Dio turniĝis, kaj lasis ilin servi al la armeo de la ĉielo, kiel estas sk
 
 Dum kvardek jaroj en la dezerto, ho domo de Izrael?
 
-43 Kaj vi portis la tabernaklon de Mole˛
+43 Kaj vi portis la tabernaklon de Moleĥ
 
 Kaj la stelon de la dio Refan,
 
@@ -9926,7 +9876,7 @@ al la sanktuloj loĝantaj en Lida. 33 Kaj tie li trovis unu viron, nomatan Eneas
 
 34 Kaj Petro diris al li: Eneas, Jesuo Kristo vin sanigas; leviĝu, kaj ordigu vian liton. Kaj li tuj leviĝis. 35 Kaj ĉiuj loĝantoj en Lida kaj en
 
-˘aron lin vidis, kaj turniĝis al la Sinjoro.
+Ĥaron lin vidis, kaj turniĝis al la Sinjoro.
 
 36 Kaj estis en Jafo unu disĉiplino, nomata Tabita, kiu laŭ traduko
 
@@ -10111,9 +10061,9 @@ por vivo.
 
 19 Tiuj do, kiuj dispeliĝis pro la suferado, kiu okazis pro Stefano,
 
-vojaĝis ĝis Fenikio kaj Kipro kaj Antio˛ia, priparolante la vorton al
+vojaĝis ĝis Fenikio kaj Kipro kaj Antioĥia, priparolante la vorton al
 
-neniu krom nur Judoj. 20 Sed iuj el ili, viroj el Kipro kaj Kireno, veninte en Antio˛ian, parolis al la Grekoj ankaŭ, predikante la Sinjoron
+neniu krom nur Judoj. 20 Sed iuj el ili, viroj el Kipro kaj Kireno, veninte en Antioĥian, parolis al la Grekoj ankaŭ, predikante la Sinjoron
 
 Jesuo. 21 Kaj la mano de la Sinjoro estis kun ili; kaj granda nombro
 
@@ -10121,17 +10071,17 @@ kredis kaj turniĝis al la Sinjoro. 22 Kaj la raporto pri tio estis aŭdita
 
 de la eklezio, kiu estis en Jerusalem; kaj ili forsendis Barnabason ĝis
 
-Antio˛ia; 23 li, veninte, kaj vidante la gracon de Dio, ĝojis; kaj li admonis ilin ĉiujn, ke kun korfirmeco ili restu fidelaj al la Sinjoro;
+Antioĥia; 23 li, veninte, kaj vidante la gracon de Dio, ĝojis; kaj li admonis ilin ĉiujn, ke kun korfirmeco ili restu fidelaj al la Sinjoro;
 
 ĉar li estis bona viro, kaj plena de la Sankta Spirito kaj de fido; kaj
 
 multo da homoj aldoniĝis al la Sinjoro. 25 Kaj li iris al Tarso, por
 
-serĉi Saŭlon; 26 kaj trovinte, li kondukis lin al Antio˛ia. Kaj dum tuta
+serĉi Saŭlon; 26 kaj trovinte, li kondukis lin al Antioĥia. Kaj dum tuta
 
-jaro ili kunvenadis kun la eklezio, kaj instruis grandan aron da homoj; kaj en Antio˛ia la disĉiploj unue nomiĝis Kristanoj.
+jaro ili kunvenadis kun la eklezio, kaj instruis grandan aron da homoj; kaj en Antioĥia la disĉiploj unue nomiĝis Kristanoj.
 
-27 Kaj en tiuj tagoj profetoj el Jerusalem vojaĝis al Antio˛ia. 28 Kaj
+27 Kaj en tiuj tagoj profetoj el Jerusalem vojaĝis al Antioĥia. 28 Kaj
 
 stariĝis unu el ili, nomata Agabo, kaj deklaris per la Spirito, ke estos granda malsato tra la tuta mondo; kaj tio okazis en la tagoj de
 
@@ -10145,9 +10095,7 @@ helpon al la fratoj, kiuj loĝis en Judujo; 30 tion ankaŭ ili faris, sendante a
 
 premi iujn el la eklezianoj. 2 Kaj li mortigis per glavo Jakobon, la
 
-fraton de Johano. 3 Kaj vidinte, ke tio plaĉas al la Judoj, li plue aldonis la areston de Petro. Kaj tiam estis la tagoj de macoj. 4 Kaj kaptinte lin, li metis lin en malliberejon, transdonante lin al kvar kvaroj da soldatoj, por gardi lin, intencante elkonduki lin post la Pas-
-
-ko al la popolo. 5 Tial Petro estis gardata en la malliberejo; sed preĝo
+fraton de Johano. 3 Kaj vidinte, ke tio plaĉas al la Judoj, li plue aldonis la areston de Petro. Kaj tiam estis la tagoj de macoj. 4 Kaj kaptinte lin, li metis lin en malliberejon, transdonante lin al kvar kvaroj da soldatoj, por gardi lin, intencante elkonduki lin post la Pasko al la popolo. 5 Tial Petro estis gardata en la malliberejo; sed preĝo
 
 
 por li estis fervore farata de la eklezio al Dio. 6 Kaj kiam Herodo intencis elkonduki lin, en tiu sama nokto Petro dormis inter du soldatoj, ligite per du katenoj; kaj gardistoj antaŭ la pordoj gardis la
@@ -10162,9 +10110,7 @@ anĝelo diris al li: Zonu vin, kaj alligu viajn sandalojn. Kaj li faris tion.
 
 Kaj li diris al li: ĵetu ĉirkaŭ vin vian mantelon kaj sekvu min. 9 Kaj
 
-li eliris, kaj sekvis; kaj li ne sciis, ke reala estas tio, kion faris la anĝelo, sed li pensis, ke li vidas vizion. 10 Kaj trapasinte la unuan postenon kaj la duan, ili venis al la fera pordego, kiu kondukas en la urbon; kaj ĝi malfermiĝis al ili propramove; kaj ili eliris, kaj pasis laŭ-
-
-longe de unu strato; kaj la anĝelo tuj foriris de li. 11 Kaj Petro, rekonsciiĝinte, diris: Nun mi certe scias, ke la Eternulo elsendis Sian
+li eliris, kaj sekvis; kaj li ne sciis, ke reala estas tio, kion faris la anĝelo, sed li pensis, ke li vidas vizion. 10 Kaj trapasinte la unuan postenon kaj la duan, ili venis al la fera pordego, kiu kondukas en la urbon; kaj ĝi malfermiĝis al ili propramove; kaj ili eliris, kaj pasis laŭlonge de unu strato; kaj la anĝelo tuj foriris de li. 11 Kaj Petro, rekonsciiĝinte, diris: Nun mi certe scias, ke la Eternulo elsendis Sian
 
 anĝelon kaj liberigis min el la mano de Herodo kaj el la tuta atendado de la popolo Juda. 12 Kaj pripensinte, li venis al la domo de
 
@@ -10213,11 +10159,11 @@ servadon, kondukante kun si Johanon, kiu estis alnomata Marko.
 
 ĉapitro
 
-1 Kaj en Antio˛ia, en la tiea eklezio, estis profetoj kaj instruistoj,
+1 Kaj en Antioĥia, en la tiea eklezio, estis profetoj kaj instruistoj,
 
 Barnabas, kaj Simeon, nomata Niger, kaj Lucio, la Kirenano, kaj
 
-Manaen, kunvartito de la tetrar˛o Herodo, kaj Saŭlo. 2 Kaj dum ili
+Manaen, kunvartito de la tetrarĥo Herodo, kaj Saŭlo. 2 Kaj dum ili
 
 faris servon al la Sinjoro kaj fastis, la Sankta Spirito diris: Apartigu
 
@@ -10233,9 +10179,7 @@ proklamis la vorton de Dio en la sinagogoj de la Judoj; kaj ili havis
 
 Johanon kiel helpanton. 6 Kaj trairinte la tutan insulon ĝis Pafos, ili
 
-trovis unu magiiston, Judan falsan profeton, kies nomo estis Bar-
-
-Jesuo, 7 kiu estis kun la prokonsulo Sergio Paŭlo, prudenta viro. ĉi
+trovis unu magiiston, Judan falsan profeton, kies nomo estis BarJesuo, 7 kiu estis kun la prokonsulo Sergio Paŭlo, prudenta viro. ĉi
 
 tiu venigis al si Barnabason kaj Saŭlon, kaj deziris aŭdi la vorton de
 
@@ -10256,7 +10200,7 @@ mirigite de la instruado de la Sinjoro.
 
 Perga en Pamfilio; kaj Johano forlasis ilin kaj reiris al Jerusalem.
 
-Sed ili, trapasante de Perga venis al Antio˛ia en Pisidio; kaj en la
+Sed ili, trapasante de Perga venis al Antioĥia en Pisidio; kaj en la
 
 sabato ili eniris en la sinagogon, kaj sidiĝis. 15 Kaj post la legado de
 
@@ -10422,11 +10366,11 @@ korojn per nutraĵo kaj feliĉo. 18 Kaj tiel dirante, ili apenaŭ retenis la
 
 amasojn de oferado al ili.
 
-19 Sed alvenis Judoj el Antio˛ia kaj Ikonio, kaj, instiginte la amasojn, ili priĵetis Paŭlon per ŝtonoj, kaj trenis lin ekster la urbon,
+19 Sed alvenis Judoj el Antioĥia kaj Ikonio, kaj, instiginte la amasojn, ili priĵetis Paŭlon per ŝtonoj, kaj trenis lin ekster la urbon,
 
 pensante, ke li mortis. 20 Sed kiam la disĉiploj staris ĉirkaŭ li, li leviĝis, kaj eniris en la urbon; kaj en la sekvanta tago li eliris kun Barnabas al Derbe. 21 Kaj proklaminte la evangelion al tiu urbo, kaj
 
-varbinte multajn disĉiplojn, ili revenis al Listra kaj Ikonio kaj Antio˛ia, 22 firmigante la animojn de la disĉiploj, kaj admonante, ke ili
+varbinte multajn disĉiplojn, ili revenis al Listra kaj Ikonio kaj Antioĥia, 22 firmigante la animojn de la disĉiploj, kaj admonante, ke ili
 
 restu en la fido, kaj ke tra multaj suferoj ni devas eniri en la regnon
 
@@ -10436,7 +10380,7 @@ de Dio. 23 Kaj elektinte presbiterojn por ili en ĉiu eklezio, kaj preĝinte kun
 
 vorton en Perga, ili malsupreniris al Atalia; 26 kaj de tie ili ŝipiris al
 
-Antio˛ia, de kie ili estis konfiditaj al la graco de Dio por la laboro,
+Antioĥia, de kie ili estis konfiditaj al la graco de Dio por la laboro,
 
 kiun ili plenumis. 27 Kaj kiam ili alvenis, ili kunvenigis la eklezion,
 
@@ -10508,13 +10452,13 @@ antikvaj generacioj Moseo havas en ĉiuj urboj tiujn, kiuj lin predikas, legate 
 
 22 Tiam al la apostoloj kaj presbiteroj kun la tuta eklezio ŝajnis
 
-bone elekti virojn el inter si kaj sendi ilin al Antio˛ia kun Paŭlo kaj
+bone elekti virojn el inter si kaj sendi ilin al Antioĥia kun Paŭlo kaj
 
 Barnabas: nome Judas, alnomata Barsabas, kaj Silas, viroj konataj
 
 inter la fratoj; 23 kaj ili sendis per ili la jenan leteron: La apostoloj
 
-kaj presbiteroj, al la fratoj, kiuj estas el la nacianoj en Antio˛ia kaj
+kaj presbiteroj, al la fratoj, kiuj estas el la nacianoj en Antioĥia kaj
 
 
 Sirio kaj Kilikio, kun saluto: 24 ĉar ni aŭdis, ke iuj el ni ĝenis vin per
@@ -10537,7 +10481,7 @@ sango kaj de sufokitaĵoj kaj de malĉasteco; se vi vin gardos kontraŭ
 
 tio, vi bone agos. Adiaŭ!
 
-30 Ili do, forsendite, iris al Antio˛ia; kaj kunveniginte la amason,
+30 Ili do, forsendite, iris al Antioĥia; kaj kunveniginte la amason,
 
 ili transdonis la leteron. 31 Kaj leginte ĝin, ili ĝojis pro la konsolo.
 
@@ -10545,7 +10489,7 @@ Kaj Judas kaj Silas, kiuj estis ankaŭ mem profetoj, konsolis la fratojn per mul
 
 tempon, ili kun paco foriris de la fratoj al siaj forsendintoj. (34 Tamen plaĉis al Silas tie restadi.) 35 Sed Paŭlo kaj Barnabas restis en
 
-Antio˛ia, instruante kaj predikante, kun multaj aliaj, la vorton de
+Antioĥia, instruante kaj predikante, kun multaj aliaj, la vorton de
 
 la Sinjoro.
 
@@ -10598,7 +10542,7 @@ Paŭlo. 15 Kaj kiam ŝi estis baptita, kun sia familio, ŝi nin petegis, dirante
 
 knabino, kiu havis orakolan spiriton kaj kiu per aŭgurado alportis
 
-al siaj mastroj multan gajnon. 17 ˘i sekvis Paŭlon kaj nin, kaj kriadis, dirante: Tiuj homoj estas servistoj de Dio la Plejalta, kiuj proklamas al vi vojon de savo. 18 Kaj tion ŝi faris dum multe da tagoj.
+al siaj mastroj multan gajnon. 17 Ĥi sekvis Paŭlon kaj nin, kaj kriadis, dirante: Tiuj homoj estas servistoj de Dio la Plejalta, kiuj proklamas al vi vojon de savo. 18 Kaj tion ŝi faris dum multe da tagoj.
 
 Sed Paŭlo, ĉagrenite, turnis sin, kaj diris al la spirito: Mi ordonas al
 
@@ -10772,7 +10716,7 @@ urbo. 11 Kaj li loĝis tie jaron kaj ses monatojn, instruante inter ili la
 
 vorton de Dio.
 
-12 Sed kiam Galiono estis prokonsulo de la Aąja lando, la Judoj
+12 Sed kiam Galiono estis prokonsulo de la Aĥja lando, la Judoj
 
 leviĝis unuanime kontraŭ Paŭlo, kaj kondukis lin al la tribunala
 
@@ -10804,7 +10748,7 @@ revenos al vi, se plaĉos al Dio—li ekŝipiris el Efeso. 22 Kaj elŝipiĝinte
 
 en Cezarea, li supreniris kaj salutis la eklezion, kaj poste vojaĝis al
 
-Antio˛ia. 23 Kaj pasiginte iom da tempo tie, li foriris, kaj trapasis
+Antioĥia. 23 Kaj pasiginte iom da tempo tie, li foriris, kaj trapasis
 
 
 laŭvice la Galatujan kaj Frigian regionon, fortikigante ĉiujn disĉiplojn.
@@ -10815,7 +10759,7 @@ klera, venis al Efeso; kaj li estis potenca en la Skriboj. 25 ĉi tiu jam
 
 estis instruita pri la vojo de la Sinjoro; kaj estante fervora en spirito, li paroladis kaj instruadis precize pri Jesuo, konante nur la bapton de Johano; 26 kaj li komencis paroli sentime en la sinagogo. Sed
 
-Akvila kaj Priskila, aŭdinte lin, alprenis lin al si, kaj klarigis al li pli precize la vojon de Dio. 27 Kaj kiam li volis transiri en la Aąjan landon, la fratoj kuraĝigis lin, kaj skribis al la disĉiploj, ke ili akceptu
+Akvila kaj Priskila, aŭdinte lin, alprenis lin al si, kaj klarigis al li pli precize la vojon de Dio. 27 Kaj kiam li volis transiri en la Aĥjan landon, la fratoj kuraĝigis lin, kaj skribis al la disĉiploj, ke ili akceptu
 
 lin; kaj alveninte, li multe helpis tiujn, kiuj kredis per graco; 28 ĉar
 
@@ -10876,7 +10820,7 @@ trovis ĝin kvindek miloj da moneroj arĝentaj. 20 Tiel forte kreskis la
 
 vorto de la Sinjoro kaj sukcesis.
 
-21 Kaj kiam tio finiĝis, Paŭlo intencis en la spirito, trapasinte Makedonujon kaj la Aąjan landon, vojaĝi al Jerusalem, kaj li diris: Post
+21 Kaj kiam tio finiĝis, Paŭlo intencis en la spirito, trapasinte Makedonujon kaj la Aĥjan landon, vojaĝi al Jerusalem, kaj li diris: Post
 
 kiam mi iros tien, mi devos ankaŭ vidi Romon. 22 Kaj sendinte en
 
@@ -10905,7 +10849,7 @@ je sia majesto tiu, kiun la tuta Azio kaj la tuta mondo adoras.
 
 Aŭdinte tion, ili pleniĝis de kolero, kaj ekkriis, dirante: Granda estas Artemis de la Efesanoj. 29 Kaj la urbo pleniĝis de tumulto; kaj oni
 
-kure kolektiĝis unuanime en la teatron, ekkaptinte Gajon kaj Aristar˛on, Makedonojn, kunvojaĝantojn de Paŭlo. 30 Kaj kiam Paŭlo
+kure kolektiĝis unuanime en la teatron, ekkaptinte Gajon kaj Aristarĥon, Makedonojn, kunvojaĝantojn de Paŭlo. 30 Kaj kiam Paŭlo
 
 volis eniri antaŭ la popolon, la disĉiploj tion ne permesis al li. 31 Kaj
 
@@ -10948,7 +10892,7 @@ la disĉiplojn, adiaŭis ilin, kaj foriris, por iri en Makedonujon. 2 Kaj
 
 trairinte tiujn regionojn, kaj per multaj paroloj kuraĝiginte la tieulojn, li venis en Grekujon. 3 Kaj pasiginte tie tri monatojn, post konspiro farita de la Judoj kontraŭ li, kiam li volis ŝipiri al Sirio, li decidis reveni tra Makedonujo. 4 Kaj ĝis Azio akompanis lin Sopater el
 
-Berea, la filo de Pirho; kaj el la Tesalonikanoj, Aristar˛o kaj Sekundo; kaj Gajo el Derbe, kaj Timoteo; kaj Ti˛iko kaj Trofimo, Azianoj.
+Berea, la filo de Pirho; kaj el la Tesalonikanoj, Aristarĥo kaj Sekundo; kaj Gajo el Derbe, kaj Timoteo; kaj Tiĥiko kaj Trofimo, Azianoj.
 
 5 Sed ĉi tiuj, antaŭirinte, atendis nin en Troas. 6 Kaj ni ŝipiris de Filipi post la tagoj de macoj, kaj alvenis al ili en Troas post kvin tagoj,
 
@@ -10956,7 +10900,7 @@ kaj tie ni restis sep tagojn.
 
 7 Kaj en la unua tago de la semajno, kiam ni kunvenis, por dispecigi panon, Paŭlo paroladis al ili, intencante foriri en la sekvanta tago; kaj li daŭrigis sian paroladon ĝis noktomezo. 8 Kaj estis
 
-multaj lumiloj en la supra ĉambro, kie ni kunvenis. 9 Kaj sur la fenestro sidis junulo, nomata Eŭti˛o, premegata de profunda dormo;
+multaj lumiloj en la supra ĉambro, kie ni kunvenis. 9 Kaj sur la fenestro sidis junulo, nomata Eŭtiĥo, premegata de profunda dormo;
 
 kaj dum Paŭlo ankoraŭ longe paroladis, tiu, venkite de la dormo,
 
@@ -10971,7 +10915,7 @@ konsoliĝis.
 
 li renkontis nin en Asos, ni enŝipigis lin, kaj venis al Mitilene. 15 Kaj
 
-de tie ŝipirinte, ni alvenis la sekvantan tagon kontraŭ ˘ios; kaj la
+de tie ŝipirinte, ni alvenis la sekvantan tagon kontraŭ Ĥios; kaj la
 
 duan tagon ni atingis Samoson; kaj la trian tagon ni alvenis en Mileton. 16 ĉar Paŭlo decidis preterveturi Efeson, por ne perdi tempon
 
@@ -10983,9 +10927,7 @@ Pentekosta tago.
 
 de la eklezio. 18 Kaj kiam ili alvenis, li diris al ili: Vi mem scias de
 
-post la tago, kiam mi unue enpaŝis en Azion, kiamaniere mi kondutis inter vi dum la tuta tempo, 19 servante la Sinjoron kun ĉia humileco, kaj ĉe larmoj kaj ĉe tentoj, kiuj okazis al mi per la konspiroj de la Judoj; 20 kaj ke mi ne hezitis deklari al vi ĉion utilan, instru-
-
-ante vin publike, kaj de domo al domo, 21 ateston farante al Judoj
+post la tago, kiam mi unue enpaŝis en Azion, kiamaniere mi kondutis inter vi dum la tuta tempo, 19 servante la Sinjoron kun ĉia humileco, kaj ĉe larmoj kaj ĉe tentoj, kiuj okazis al mi per la konspiroj de la Judoj; 20 kaj ke mi ne hezitis deklari al vi ĉion utilan, instruante vin publike, kaj de domo al domo, 21 ateston farante al Judoj
 
 kaj Grekoj pri pento antaŭ Dio kaj pri fido al nia Sinjoro Jesuo Kristo. 22 Kaj nun jen, enkatenite en spirito, mi iras al Jerusalem, ne
 
@@ -11110,9 +11052,7 @@ purigado, ĝis la oferaĵo estos alportita por ĉiu el ili.
 
 27 Kaj kiam la sep tagoj preskaŭ finiĝis, la Judoj el Azio, vidinte
 
-lin en la templo, incitis la tutan homamason, kaj lin kaptis, 28 ekkriante: Izraelidoj, helpu: Jen estas la viro, kiu ĉie instruadas ĉiujn kontraŭ la popolo kaj la leĝo kaj ĉi tiu loko, kaj ankaŭ li kondukis Grekojn en la templon kaj profanis ĉi tiun sanktan lokon. 29 ĉar ili an-
-
-taŭe vidis kun li en la urbo la Efesanon Trofimo; kaj ili supozis, ke
+lin en la templo, incitis la tutan homamason, kaj lin kaptis, 28 ekkriante: Izraelidoj, helpu: Jen estas la viro, kiu ĉie instruadas ĉiujn kontraŭ la popolo kaj la leĝo kaj ĉi tiu loko, kaj ankaŭ li kondukis Grekojn en la templon kaj profanis ĉi tiun sanktan lokon. 29 ĉar ili antaŭe vidis kun li en la urbo la Efesanon Trofimo; kaj ili supozis, ke
 
 Paŭlo kondukis lin en la templon. 30 Kaj la tuta urbo ekscitiĝis, kaj
 
@@ -11557,7 +11497,7 @@ Tiu viro povus esti tuj liberigita, se li ne apelacius al Cezaro.
 
 Aŭgusta kohorto. 2 Kaj enirinte en ŝipon el Adramitio, veturontan
 
-al la lokoj ĉe la marbordo de Azio, ni ekveturis sur la maron, havante kun ni Aristar˛on, Makedonon el Tesaloniko. 3 Kaj la sekvantan tagon ni vizitis Cidonon; kaj Julio kondutis afable rilate Paŭlon,
+al la lokoj ĉe la marbordo de Azio, ni ekveturis sur la maron, havante kun ni Aristarĥon, Makedonon el Tesaloniko. 3 Kaj la sekvantan tagon ni vizitis Cidonon; kaj Julio kondutis afable rilate Paŭlon,
 
 kaj permesis al li iri al siaj amikoj kaj refreŝiĝi. 4 Kaj irinte de tie sur la maron, ni preterveturis sub la ŝirmo de Kipro, ĉar la ventoj estis
 
@@ -11912,9 +11852,7 @@ fieras pri Dio, 18 kaj konas Lian volon, kaj aprobas la aprobindaĵojn,
 
 kaj estas instruita el la leĝo, 19 kaj estas konvinkita, ke vi mem estas gvidanto por la blinduloj, lumo por tiuj, kiuj estas en mallumo,
 
-20 edukanto por la senprudentuloj, instruanto por infanoj, havante en la leĝo la formon de la scio kaj la vero; 21 vi, kiu instruas alian, ĉu vi ne instruas vin mem? vi, kiu predikas: Ne ŝtelu; ĉu vi ŝtelas? 22 vi, kiu diras: Ne adultu; ĉu vi adultas? vi, kiu abomenas ido-
-
-lojn, ĉu vi prirabas templojn? 23 vi, kiu fieras pri la leĝo, ĉu vi malhonoras Dion per via transpaŝo de la leĝo? 24 ĉar pro vi, la nomo
+20 edukanto por la senprudentuloj, instruanto por infanoj, havante en la leĝo la formon de la scio kaj la vero; 21 vi, kiu instruas alian, ĉu vi ne instruas vin mem? vi, kiu predikas: Ne ŝtelu; ĉu vi ŝtelas? 22 vi, kiu diras: Ne adultu; ĉu vi adultas? vi, kiu abomenas idolojn, ĉu vi prirabas templojn? 23 vi, kiu fieras pri la leĝo, ĉu vi malhonoras Dion per via transpaŝo de la leĝo? 24 ĉar pro vi, la nomo
 
 de Dio estas blasfemata inter la nacianoj, kiel estas skribite. 25 ĉar
 
@@ -12031,9 +11969,7 @@ Kies pekoj estas kovritaj.
 
 8 Feliĉa estas la homo, al kiu la Eternulo ne kalkulas lian kulpon.
 
-9 ĉu do ĉi tiu feliĉo apartenas al la cirkumcidularo, aŭ al la necirkumcidularo ankaŭ? ĉar ni diras, ke al Abraham la fido estis kalkulita kiel virto. 10 Kiel do ĝi estis kalkulita? kiam li estis en cirkumcido, aŭ en necirkumcido? Ne en cirkumcido, sed en necirkumci-
-
-do; 11 kaj li ricevis la signon de cirkumcido, kiel sigelon de la virto
+9 ĉu do ĉi tiu feliĉo apartenas al la cirkumcidularo, aŭ al la necirkumcidularo ankaŭ? ĉar ni diras, ke al Abraham la fido estis kalkulita kiel virto. 10 Kiel do ĝi estis kalkulita? kiam li estis en cirkumcido, aŭ en necirkumcido? Ne en cirkumcido, sed en necirkumcido; 11 kaj li ricevis la signon de cirkumcido, kiel sigelon de la virto
 
 
 de la fido, kiu ekzistis en lia necirkumcido; por ke li estu la patro de
@@ -12519,10 +12455,7 @@ Mi montris Min al tiuj, kiuj pri Mi ne demandis.
 
 mi estas Izraelido, el la idoj de Abraham, el la tribo de Benjamen.
 
-2 Dio ne forpuŝis Sian popolon, kiun Li antaŭkonis. Aŭ ĉu vi ne scias, kion la Skribo diras pri Elija? kiel li pledis ĉe Dio kontraŭ Izrael: 3 Ho Eternulo, oni mortigis Viajn profetojn, detruis Viajn altarojn; kaj mi sola restis, kaj oni serĉas mian animon. 4 Sed kion di-
-
-
-ras al li la orakolo de Dio? Mi restigis por Mi sep mil virojn, kies genuoj ne fleksiĝis antaŭ Baal. 5 Tiel same do estas ankaŭ nuntempe
+2 Dio ne forpuŝis Sian popolon, kiun Li antaŭkonis. Aŭ ĉu vi ne scias, kion la Skribo diras pri Elija? kiel li pledis ĉe Dio kontraŭ Izrael: 3 Ho Eternulo, oni mortigis Viajn profetojn, detruis Viajn altarojn; kaj mi sola restis, kaj oni serĉas mian animon. 4 Sed kion diras al li la orakolo de Dio? Mi restigis por Mi sep mil virojn, kies genuoj ne fleksiĝis antaŭ Baal. 5 Tiel same do estas ankaŭ nuntempe
 
 restaĵo laŭ la elektado de graco. 6 Sed se per graco, ne plu el faroj;
 
@@ -12827,9 +12760,7 @@ havante lokon en ĉi tiuj regionoj, kaj dum multe da jaroj sopirante veni al vi,
 
 esperas vin viziti travojaĝante, kaj esti helpata de vi sur la vojo, se
 
-antaŭe mi estos sufiĉe gastinta ĉe vi); 25 sed nun mi veturas al Jerusalem, farante servon al la sanktuloj. 26 ĉar Makedonujo kaj la Aą-
-
-ja lando volonte decidis fari monoferon por la neriĉaj sanktuloj en
+antaŭe mi estos sufiĉe gastinta ĉe vi); 25 sed nun mi veturas al Jerusalem, farante servon al la sanktuloj. 26 ĉar Makedonujo kaj la Aĥja lando volonte decidis fari monoferon por la neriĉaj sanktuloj en
 
 Jerusalem. 27 Volonte ili decidis, estante iliaj ŝuldantoj. ĉar se la
 
@@ -12867,7 +12798,7 @@ por Kristo. 6 Salutu Marian, kiu multe laboris por vi. 7 Salutu Andronikon kaj J
 
 estas konataj inter la apostoloj, kaj ankaŭ estis en Kristo antaŭ ol
 
-mi. 8 Salutu Ampliason, mian amaton en la Sinjoro. 9 Salutu Urbanon, nian kunlaboranton por Kristo, kaj mian amatan Sta˛ison.
+mi. 8 Salutu Ampliason, mian amaton en la Sinjoro. 9 Salutu Urbanon, nian kunlaboranton por Kristo, kaj mian amatan Staĥison.
 
 Salutu Apeleson, la aprobitan en Kristo. Salutu tiujn, kiuj estas ĉe
 
@@ -12948,7 +12879,7 @@ sed ke vi estu perfekte kunigitaj en la sama spirito kaj en la sama
 
 juĝo. 11 ĉar pri vi, miaj fratoj, estas sciigite al mi de la domanoj de
 
-˘loe, ke ekzistas inter vi malpacoj. 12 Kaj la jenon mi volas diri, ke
+Ĥloe, ke ekzistas inter vi malpacoj. 12 Kaj la jenon mi volas diri, ke
 
 ĉiu el vi diras: Mi estas de Paŭlo; kaj mi de Apolos; kaj mi de Kefas;
 
@@ -13176,9 +13107,7 @@ Kristo; 8 tial ni festu, ne per malnova fermentaĵo, nek per fermentaĵo de mali
 
 malĉastuloj; 10 ne tute kun la malĉastuloj de ĉi tiu mondo, aŭ kun
 
-la aviduloj kaj rabemuloj, aŭ kun idolanoj; ĉar tiuokaze estus necese, ke vi eliru el la mondo; 11 sed nun mi skribas al vi, ke vi ne intermiksu vin, se iu, nomata frato, eble estas malĉastulo, aŭ avidulo, aŭ idolano, aŭ insultanto, aŭ drinkulo, aŭ rabemulo; kun tia ho-
-
-mo eĉ ne kunmanĝu. 12 ĉar kiel koncernas min juĝi la eksterulojn?
+la aviduloj kaj rabemuloj, aŭ kun idolanoj; ĉar tiuokaze estus necese, ke vi eliru el la mondo; 11 sed nun mi skribas al vi, ke vi ne intermiksu vin, se iu, nomata frato, eble estas malĉastulo, aŭ avidulo, aŭ idolano, aŭ insultanto, aŭ drinkulo, aŭ rabemulo; kun tia homo eĉ ne kunmanĝu. 12 ĉar kiel koncernas min juĝi la eksterulojn?
 
 ĉu vi ne juĝas la internulojn, 13 dum la eksterulojn juĝas Dio? Forigu el inter vi la malvirtulon.
 
@@ -13505,9 +13434,7 @@ ne povas trinki la kalikon de la Sinjoro kaj la kalikon de demonoj;
 
 vi ne povas partopreni ĉe la tablo de la Sinjoro kaj ĉe la tablo de demonoj. 22 Aŭ ĉu ni ĵaluzigas la Sinjoron? ĉu ni estas pli fortaj ol li?
 
-23 ĉio estas permesata; sed ne ĉio estas oportuna. ĉio estas permesata; sed ne ĉio edifas. 24 Neniu celu sian bonon, sed ĉiu la bonon de sia proksimulo. 25 Kion oni vendas en la buĉejo, ĉion manĝu, demandante nenion pro konscienco; 26 ĉar al la Eternulo apart-
-
-enas la tero, kaj ĉio, kio ĝin plenigas. 27 Se iu el la nekredantoj invitas vin al festeno, kaj vi volas iri, kion oni metas antaŭ vi, ĉion
+23 ĉio estas permesata; sed ne ĉio estas oportuna. ĉio estas permesata; sed ne ĉio edifas. 24 Neniu celu sian bonon, sed ĉiu la bonon de sia proksimulo. 25 Kion oni vendas en la buĉejo, ĉion manĝu, demandante nenion pro konscienco; 26 ĉar al la Eternulo apartenas la tero, kaj ĉio, kio ĝin plenigas. 27 Se iu el la nekredantoj invitas vin al festeno, kaj vi volas iri, kion oni metas antaŭ vi, ĉion
 
 manĝu, demandante nenion pro konscienco. 28 Sed se iu diras al vi:
 
@@ -13956,11 +13883,11 @@ kiam li havos oportunan tempon.
 
 15 Mi petegas vin, fratoj (vi konas la domon de Stefanas, ke ĝi
 
-estas la unuaaĵo de la Aąja lando, kaj ke ili sin dediĉis al la servo
+estas la unuaaĵo de la Aĥja lando, kaj ke ili sin dediĉis al la servo
 
 de la sanktuloj), 16 ke vi ankaŭ submetiĝu al tiaj, kaj al ĉiu kunhelpanto kaj kunlaboranto. 17 Kaj mi ĝojas pro la alveno de Stefanas kaj
 
-Fortunato kaj Aąiko, tial, ke vian mankaĵon ili plenigis. 18 ĉar ili
+Fortunato kaj Aĥiko, tial, ke vian mankaĵon ili plenigis. 18 ĉar ili
 
 refreŝigis mian spiriton kaj vian; rekonu do tiajn.
 
@@ -13988,7 +13915,7 @@ Paŭlo al la Korintanoj
 
 1 Paŭlo, apostolo de Kristo Jesuo per la volo de Dio, kaj la frato Timoteo, al la eklezio de Dio, kiu estas en Korinto, kune kun ĉiuj
 
-sanktuloj, kiuj estas en la tuta Aąja lando: 2 Graco al vi kaj paco de
+sanktuloj, kiuj estas en la tuta Aĥja lando: 2 Graco al vi kaj paco de
 
 Dio, nia Patro, kaj de la Sinjoro Jesuo Kristo.
 
@@ -14383,9 +14310,7 @@ tre fervora, li ekiris al vi memvole. 18 Kaj ni sendis kune kun li la fraton, ki
 
 krom tio, li ankaŭ estis elektita de la eklezioj, por vojaĝadi kune kun
 
-ni rilate al ĉi tiu graco, kiun ni administradas al la gloro de la Sinjoro, kaj por elmontri nian volontecon, 20 evitante tion, ke iu riproĉus nin rilate al ĉi tiu monhelpo, kiun ni administras; 21 ĉar ni celas aferojn konvenajn ne nur antaŭ la Sinjoro, sed ankaŭ antaŭ ho-
-
-moj. 22 Kaj ni sendis kune kun ili nian fraton, kiun ni ofte pruvis
+ni rilate al ĉi tiu graco, kiun ni administradas al la gloro de la Sinjoro, kaj por elmontri nian volontecon, 20 evitante tion, ke iu riproĉus nin rilate al ĉi tiu monhelpo, kiun ni administras; 21 ĉar ni celas aferojn konvenajn ne nur antaŭ la Sinjoro, sed ankaŭ antaŭ homoj. 22 Kaj ni sendis kune kun ili nian fraton, kiun ni ofte pruvis
 
 fervora en multaj aferoj, sed nun multe pli fervora pro la granda
 
@@ -14400,7 +14325,7 @@ la eklezioj la pruvon de via amo kaj de nia fanfaronado pro vi.
 
 vi; 2 ĉar mi scias vian volontecon, pri kiu mi fanfaronas pro vi al la
 
-Makedonoj, ke la Aąja lando jam antaŭ unu jaro pretiĝis; kaj via
+Makedonoj, ke la Aĥja lando jam antaŭ unu jaro pretiĝis; kaj via
 
 fervoro instigis la plimulton el ili. 3 Sed mi sendis la fratojn, por ke
 
@@ -14524,7 +14449,7 @@ kiam mi ĉeestis ĉe vi kaj havis mankon, mi ne estis ŝarĝo sur iu; ĉar
 
 la fratoj, veninte el Makedonujo, plenigis la mezuron de mia bezono; kaj en ĉio mi tenis min ne ŝarĝa rilate vin, kaj ankoraŭ tenos.
 
-Jen estas la vero de Kristo en mi, ke ĉi tiu fanfarono ne estos barita kontraŭ mi en la regionoj Aąjaj. 11 Kial? ĉu tial, ke mi vin ne
+Jen estas la vero de Kristo en mi, ke ĉi tiu fanfarono ne estos barita kontraŭ mi en la regionoj Aĥjaj. 11 Kial? ĉu tial, ke mi vin ne
 
 amas? Dio scias. 12 Sed kiel mi faras, tiel mi ankaŭ faros, por forigi
 
@@ -14786,7 +14711,7 @@ apostoleco de la cirkumcido, ankaŭ energiis en mi por la nacianoj),
 
 gracon donitan al mi, donis al mi kaj al Barnabas la dekstrajn manojn de kunuleco, por ke ni iru al la nacianoj, kaj ili al la cirkumcidularo; 10 kondiĉe nur, ke ni memoru la malriĉulojn, kion ja mi klopodis jam fari.
 
-11 Sed kiam venis Kefas al Antio˛ia, mi lin rezistis vizaĝon kontraŭ vizaĝo, ĉar li estis mallaŭdinda. 12 ĉar antaŭ ol iuj alvenis de
+11 Sed kiam venis Kefas al Antioĥia, mi lin rezistis vizaĝon kontraŭ vizaĝo, ĉar li estis mallaŭdinda. 12 ĉar antaŭ ol iuj alvenis de
 
 Jakobo, li kunmanĝis kun la nacianoj; sed kiam ili alvenis, li sin fortiris kaj apartigis, timante tiujn, kiuj estis el la cirkumcido. 13 Kaj la
 
@@ -14951,9 +14876,7 @@ laŭ la karno, sed ĉi tiu el la liberulino naskiĝis per promeso. 24 ĉi tio
 
 enhavas alegorion; ĉar la du virinoj estas du interligoj, unu el la
 
-monto Sinaj, por sklaveco naskante, kiu estas Hagar. 25 ĉar tiu Hagar estas la monto Sinaj en Arabujo, kaj prezentas la nunan Jerusalemon, ĉar ŝi estas sklavigita kune kun siaj infanoj. 26 Sed la supera Jerusalem estas libera, kiu estas patrino nia. 27 Estas ja skribi-
-
-te:
+monto Sinaj, por sklaveco naskante, kiu estas Hagar. 25 ĉar tiu Hagar estas la monto Sinaj en Arabujo, kaj prezentas la nunan Jerusalemon, ĉar ŝi estas sklavigita kune kun siaj infanoj. 26 Sed la supera Jerusalem estas libera, kiu estas patrino nia. 27 Estas ja skribite:
 
 oju, ho senfruktulino, kiu ne naskis,
 
@@ -15306,7 +15229,7 @@ novan homon, kreitan laŭ Dio en justeco kaj vera sankteco.
 
 suno ne subiru sur via kolero; 27 ankaŭ ne donu lokon al la diablo.
 
-28 ˘telinto ne plu ŝtelu, sed prefere li laboru, farante bonon per siaj
+28 Ĥtelinto ne plu ŝtelu, sed prefere li laboru, farante bonon per siaj
 
 manoj, por ke li havu ion por doni al bezonanto. 29 El via buŝo eliru neniu putra vorto, sed nur tio, kio estas bona, por konvena edifado, por ke ĝi donu gracon al la aŭdantoj. 30 Kaj ne ĉagrenu la
 
@@ -15326,9 +15249,7 @@ kiel Kristo nin amis kaj sin donis pro ni, donaĵon kaj oferaĵon al Dio
 
 por agrabla odoraĵo. 3 Sed malĉasteco kaj ĉia malpureco kaj avideco
 
-ne eĉ estu nomataj inter vi, kiel decas por sanktuloj; 4 nek ia hontindaĵo, nek sensenca parolado, nek tro libera babilado, kiuj ne konvenas; sed prefere dankesprimo. 5 ĉar vi ja scias, ke ĉiu malĉastulo kaj malpurulo kaj avidulo, kiu estas idolano, havas nenian here-
-
-don en la regno de Kristo kaj Dio. 6 Neniu vin trompu per vantaj
+ne eĉ estu nomataj inter vi, kiel decas por sanktuloj; 4 nek ia hontindaĵo, nek sensenca parolado, nek tro libera babilado, kiuj ne konvenas; sed prefere dankesprimo. 5 ĉar vi ja scias, ke ĉiu malĉastulo kaj malpurulo kaj avidulo, kiu estas idolano, havas nenian heredon en la regno de Kristo kaj Dio. 6 Neniu vin trompu per vantaj
 
 vortoj; ĉar pro tiuj aferoj venas sur la infanojn de malobeo la kolero de Dio. 7 Ne estu do partoprenantoj kun ili; 8 ĉar iam vi estis mallumo, sed jam vi estas lumo en la Sinjoro; iru kiel infanoj de lumo
 
@@ -15441,7 +15362,7 @@ ambasadoro en kateno, por ke mi parolu kuraĝe en ĝi, kiel mi devus paroli.
 
 21 Plue, por ke vi sciiĝu pri miaj aferoj, kiel mi statas, raportos
 
-ĉion al vi Ti˛iko, la amata frato kaj fidela diakono en la Sinjoro,
+ĉion al vi Tiĥiko, la amata frato kaj fidela diakono en la Sinjoro,
 
 kiun mi sendis al vi ĝuste por tio, ke vi sciiĝu pri nia stato kaj por
 
@@ -15658,7 +15579,7 @@ per kiu li eĉ povas ĉion al si submeti.
 
 staru fortike en la Sinjoro, miaj amataj.
 
-2 Mi admonas Eŭodian, kaj mi admonas Sintięn, ke ili estu unuanimaj en la Sinjoro. 3 Kaj mi petegas vin ankaŭ, sincera kunjugulo,
+2 Mi admonas Eŭodian, kaj mi admonas Sintiĥn, ke ili estu unuanimaj en la Sinjoro. 3 Kaj mi petegas vin ankaŭ, sincera kunjugulo,
 
 helpu tiujn virinojn, ĉar ili kunlaboris kun mi en la evangelio, kune
 
@@ -15691,9 +15612,7 @@ kaj malsati, havi abundon kaj havi mankon. 13 Mi ĉion povas fari en
 
 tiu, kiu min fortikigas. 14 Tamen vi bone agis, partoprenante kun mi
 
-en mia suferado. 15 Kaj vi mem, Filipianoj, ankaŭ scias, ke en la komenco de la evangelio, kiam mi foriris el Makedonujo, neniu eklezio komunikiĝis kun mi rilate donadon kaj ricevadon, krom vi solaj; 16 ĉar eĉ en Tesaloniko vi pli ol unufoje sendis ion por mia be-
-
-zono. 17 Mi ne deziras la donacon; sed mi deziras la frukton, kiu
+en mia suferado. 15 Kaj vi mem, Filipianoj, ankaŭ scias, ke en la komenco de la evangelio, kiam mi foriris el Makedonujo, neniu eklezio komunikiĝis kun mi rilate donadon kaj ricevadon, krom vi solaj; 16 ĉar eĉ en Tesaloniko vi pli ol unufoje sendis ion por mia bezono. 17 Mi ne deziras la donacon; sed mi deziras la frukton, kiu
 
 plimultiĝos por via profito. 18 Sed mi havas ĉion, kaj estas en abundeco; mi jam pleniĝis, ricevinte per Epafrodito vian senditaĵon,
 
@@ -15922,7 +15841,7 @@ kun graco, spicita per salo, por ke vi sciu, kiel vi devus respondi al
 
 ĉiu.
 
-7 Pri ĉiuj miaj aferoj sciigos vin Ti˛iko, la amata frato kaj fidela
+7 Pri ĉiuj miaj aferoj sciigos vin Tiĥiko, la amata frato kaj fidela
 
 diakono kaj kunservanto en la Sinjoro, 8 kiun mi sendis al vi ĝuste
 
@@ -15931,7 +15850,7 @@ por tio, ke vi sciiĝu pri nia farto, kaj ke li konsolu viajn korojn,
 
 kune kun Onesimo, la fidela kaj amata frato, kiu estas el vi. Ili sciigos vin pri ĉiuj ĉi tieaj aferoj.
 
-10 Salutas vin Aristar˛o, mia kunmalliberulo, kaj Marko, kuzo de
+10 Salutas vin Aristarĥo, mia kunmalliberulo, kaj Marko, kuzo de
 
 Barnabas (pri kiu vi ricevis ordonojn: se li venos al vi, akceptu lin),
 
@@ -15949,7 +15868,7 @@ Hierapolis. 14 Salutas vin Luko, la amata kuracisto, kaj Demas.
 
 Salutu la fratojn en Laodikea, kaj Nimfason, kaj la eklezion en ilia
 
-domo. 16 Kaj kiam la epistolo estos legita ĉe vi, faru, ke ĝi estu legata ankaŭ en la eklezio en Laodikea; kaj ke vi ankaŭ legu la epistolon el Laodikea. 17 Kaj diru al Ar˛ipo: Zorgu pri la diakoneco, kiun
+domo. 16 Kaj kiam la epistolo estos legita ĉe vi, faru, ke ĝi estu legata ankaŭ en la eklezio en Laodikea; kaj ke vi ankaŭ legu la epistolon el Laodikea. 17 Kaj diru al Arĥipo: Zorgu pri la diakoneco, kiun
 
 vi ricevis en la Sinjoro, por ke vi plenumu ĝin.
 
@@ -15980,9 +15899,9 @@ la Sankta Spirito kaj plena certigo; vi scias, kiaj homoj ni ĉe vi montriĝis p
 
 ke vi fariĝis modelo por ĉiuj kredantoj en Makedonujo kaj en la
 
-Aąja lando. 8 ĉar de vi la vorto de la Sinjoro estas dise˛ita ne nur
+Aĥja lando. 8 ĉar de vi la vorto de la Sinjoro estas diseĥita ne nur
 
-en Makedonujo kaj la Aąja lando, sed en ĉiu loko via fido al Dio
+en Makedonujo kaj la Aĥja lando, sed en ĉiu loko via fido al Dio
 
 disvastiĝis, tiel, ke ni ne bezonas diri ion. 9 ĉar ili mem pri ni rakontas, kian alvenon ni havis ĉe vi; kaj kiel vi vin turnis al Dio for de
 
@@ -16549,9 +16468,7 @@ evidentaj, kaj la alispecaj ne povas esti kaŝitaj.
 
 tiuj, kiuj havas kredantajn estrojn, ne malestimu ilin tial, ke ili estas fratoj, sed servu al ili tiom pli, ĉar tiuj, kiuj partoprenas en la Didonaco, estas fidelaj kaj amataj. Tion instruu kaj konsilu.
 
-3 Se iu instruas malsame kaj ne konsentas al sanaj vortoj, la vortoj de nia Sinjoro Jesuo Kristo, kaj al la laŭpieca doktrino, 4 tiu estas fanfaronema, nenion sciante, sed malsana je demandoj kaj privortaj diskutoj, de kiuj naskiĝas envio, malpaco, mallaŭdoj, malbo-
-
-naj suspektoj, 5 disputadoj de homoj mense perversigitaj kaj senigitaj je la vero, supozantaj, ke la pieco estas gajnilo. 6 Sed la pieco
+3 Se iu instruas malsame kaj ne konsentas al sanaj vortoj, la vortoj de nia Sinjoro Jesuo Kristo, kaj al la laŭpieca doktrino, 4 tiu estas fanfaronema, nenion sciante, sed malsana je demandoj kaj privortaj diskutoj, de kiuj naskiĝas envio, malpaco, mallaŭdoj, malbonaj suspektoj, 5 disputadoj de homoj mense perversigitaj kaj senigitaj je la vero, supozantaj, ke la pieco estas gajnilo. 6 Sed la pieco
 
 
 kun kontenteco estas granda gajnilo; 7 ĉar ni nenion enportis en la
@@ -16627,9 +16544,7 @@ sankta voko, ne laŭ niaj faroj, sed laŭ Sia propra antaŭintenco kaj
 
 laŭ la graco donita al ni en Kristo Jesuo antaŭ tempoj eternaj, 10 sed
 
-nun malkaŝita per la apero de nia Savanto Jesuo Kristo, kiu neniigis la morton kaj enlumigis la vivon kaj la senmortecon per la evangelio, 11 al kiu mi estas nomita predikisto kaj apostolo kaj instruisto. 12 Pro tio mi ankaŭ suferas tiel; tamen mi ne hontas; ĉar mi ko-
-
-nas tiun, al kiu mi kredis, kaj mi konvinkiĝis, ke li havas la povon
+nun malkaŝita per la apero de nia Savanto Jesuo Kristo, kiu neniigis la morton kaj enlumigis la vivon kaj la senmortecon per la evangelio, 11 al kiu mi estas nomita predikisto kaj apostolo kaj instruisto. 12 Pro tio mi ankaŭ suferas tiel; tamen mi ne hontas; ĉar mi konas tiun, al kiu mi kredis, kaj mi konvinkiĝis, ke li havas la povon
 
 gardi mian konfiditaĵon ĝis tiu tago. 13 Konservu la modelon de sanaj vortoj, kiujn vi aŭdis de mi, en fido kaj amo, kiuj estas en Kristo Jesuo. 14 La bonan konfiditaĵon gardu per la Sankta Spirito, kiu
 
@@ -16670,9 +16585,7 @@ aŭdantoj. 15 Klopodu prezenti vin ĉe Dio kiel aprobita, laboranto
 
 senriproĉa, ĝuste pritaksante la vorton de la vero. 16 Sed evitu profanajn babiladojn; ĉar ili iros antaŭen al pli multe da malpieco, 17 kaj
 
-ilia parolo dismordos kiel gangreno; el kiuj estas Himeneo kaj Fileto, 18 kiuj pri la vero eraris, dirante, ke la releviĝo estas jam pasinta; kaj ili renversas la fidon de kelkaj. 19 Tamen la firma fundamento de Dio staras, havante la jenan sigelon: La Sinjoro konas ti-
-
-ujn, kiuj estas liaj, kaj: Foriru de maljusteco ĉiu, kiu nomas la nomon de la Sinjoro. 20 Sed en granda domo estas vazoj ne nur oraj
+ilia parolo dismordos kiel gangreno; el kiuj estas Himeneo kaj Fileto, 18 kiuj pri la vero eraris, dirante, ke la releviĝo estas jam pasinta; kaj ili renversas la fidon de kelkaj. 19 Tamen la firma fundamento de Dio staras, havante la jenan sigelon: La Sinjoro konas tiujn, kiuj estas liaj, kaj: Foriru de maljusteco ĉiu, kiu nomas la nomon de la Sinjoro. 20 Sed en granda domo estas vazoj ne nur oraj
 
 kaj arĝentaj, sed ankaŭ lignaj kaj argilaj, kaj unuj por honoro kaj
 
@@ -16719,7 +16632,7 @@ malnobligita spirito, por la fido senvaloraj. 9 Sed ili ne plu iros antaŭen; ĉ
 
 tiuj. 10 Sed vi sekvis mian instruon, konduton, celon, fidon, toleremecon, amon, paciencon, 11 persekutojn, suferojn, kiaj okazis al mi
 
-en Antio˛ia, en Ikonio, en Listra; kiajn persekutojn mi suferis; kaj
+en Antioĥia, en Ikonio, en Listra; kiajn persekutojn mi suferis; kaj
 
 el ĉio tio la Sinjoro min savis. 12 Jes, kaj ĉiuj, kiuj volas vivi pie en
 
@@ -16757,11 +16670,9 @@ tiu tago; kaj ne nur al mi, sed ankaŭ al ĉiuj, kiuj amis lian aperon.
 
 la nunan mondon, kaj iris al Tesaloniko; Kreskens al Galatujo, Tito
 
-al Dalmatujo. 11 Nur Luko estas kun mi. Prenu Markon kaj alkonduku lin kun vi, ĉar li utilas al mi por la servado. 12 Sed Ti˛ikon mi
+al Dalmatujo. 11 Nur Luko estas kun mi. Prenu Markon kaj alkonduku lin kun vi, ĉar li utilas al mi por la servado. 12 Sed Tiĥikon mi
 
-sendis al Efeso. 13 La mantelon, kiun mi lasis en Troas ĉe Karpo, alportu, kiam vi venos, kaj la librojn, precipe la pergamenojn. 14 Aleksandro, la kupristo, faris al mi multe da malbono; la Sinjoro redonos al li laŭ liaj faroj; 15 kontraŭ li vi ankaŭ vin gardu, ĉar li multe-
-
-ge kontraŭstaris al niaj vortoj. 16 ĉe mia unua pledo, neniu staris
+sendis al Efeso. 13 La mantelon, kiun mi lasis en Troas ĉe Karpo, alportu, kiam vi venos, kaj la librojn, precipe la pergamenojn. 14 Aleksandro, la kupristo, faris al mi multe da malbono; la Sinjoro redonos al li laŭ liaj faroj; 15 kontraŭ li vi ankaŭ vin gardu, ĉar li multege kontraŭstaris al niaj vortoj. 16 ĉe mia unua pledo, neniu staris
 
 kun mi, sed ĉiuj min forlasis; tio ne estu kalkulita kontraŭ ili. 17 Sed
 
@@ -16888,7 +16799,7 @@ bonaj faroj. Tiuj aferoj estas bonaj kaj utilaj al la homoj; 9 sed evitu malsaĝ
 
 tia homo perversiĝis kaj pekas, estante memkondamnita.
 
-12 Kiam mi sendos al vi Artemason aŭ Ti˛ikon, rapidu veni al mi
+12 Kiam mi sendos al vi Artemason aŭ Tiĥikon, rapidu veni al mi
 
 al Nikopolis; ĉar mi decidis travintri tie. 13 Antaŭen irigu Zenason,
 
@@ -16911,7 +16822,7 @@ al Filemon
 
 1 Paŭlo, malliberulo por Kristo Jesuo, kaj Timoteo, la frato, al Filemon, nia amato kaj kunlaboranto, 2 kaj al Apfia, la fratino, kaj al
 
-Ar˛ipo, nia kunbatalanto, kaj al la eklezio en via domo: 3 Graco al
+Arĥipo, nia kunbatalanto, kaj al la eklezio en via domo: 3 Graco al
 
 vi kaj paco de Dio, nia Patro, kaj de la Sinjoro Jesuo Kristo.
 
@@ -16958,7 +16869,7 @@ viaj preĝoj, estos donita al vi.
 
 23 Salutas vin Epafras, mia kunmalliberulo en Kristo Jesuo,
 
-Marko, Aristar˛o, Demas, Luko, miaj kunlaborantoj.
+Marko, Aristarĥo, Demas, Luko, miaj kunlaborantoj.
 
 25 La graco de nia Sinjoro Jesuo Kristo estu kun via spirito. Amen.
 
@@ -17076,9 +16987,7 @@ Mi predikos Vian nomon al miaj fratoj,
 
 En la mezo de popola kunveno mi Vin gloros.
 
-13 Kaj ankaŭ: Mi fidos Lin. Kaj ankaŭ: Jen mi kaj la infanoj, kiujn Dio donis al mi. 14 ĉar do la infanoj partoprenas en sango kaj karno, li ankaŭ mem egale partoprenis en ili, por ke per morto li neniigu tiun, kiu havis la potencon de morto, tio estas la diablo, 15 kaj li-
-
-berigu tiujn, kiuj per timo de morto dum la tuta vivo estis subigitaj al sklaveco. 16 ĉar vere li ektenas ne anĝelojn, sed la idaron de
+13 Kaj ankaŭ: Mi fidos Lin. Kaj ankaŭ: Jen mi kaj la infanoj, kiujn Dio donis al mi. 14 ĉar do la infanoj partoprenas en sango kaj karno, li ankaŭ mem egale partoprenis en ili, por ke per morto li neniigu tiun, kiu havis la potencon de morto, tio estas la diablo, 15 kaj liberigu tiujn, kiuj per timo de morto dum la tuta vivo estis subigitaj al sklaveco. 16 ĉar vere li ektenas ne anĝelojn, sed la idaron de
 
 Abraham li ektenas. 17 Tial li devis en ĉio similiĝi al siaj fratoj, por
 
@@ -17448,9 +17357,7 @@ kadukiĝas kaj malnoviĝas estas proksima al malapero.
 
 1 Sed eĉ la unua interligo havis ordonojn pri Diservado, kaj sanktejon mondan. 2 ĉar tabernaklo estis pretigita: la unua, en kiu estis la kandelabro kaj la tablo kaj la panoj de propono; ĝi estas nomata la Sanktejo; 3 kaj post la dua kurteno, la tabernaklo nomata la
 
-Plejsanktejo, 4 havanta la oran incensilon, kaj la keston de interligo, tegitan entute per oro, en kiu estis vazo ora (enhavanta la manaon) kaj la ekflorinta bastono de Aaron kaj la tabeloj de la interligo, 5 kaj super tio kerubojn de gloro superombrantajn la fermo-
-
-platon, pri kiuj ni nun ne povas detale paroli. 6 Kiam do ĉi tio estis
+Plejsanktejo, 4 havanta la oran incensilon, kaj la keston de interligo, tegitan entute per oro, en kiu estis vazo ora (enhavanta la manaon) kaj la ekflorinta bastono de Aaron kaj la tabeloj de la interligo, 5 kaj super tio kerubojn de gloro superombrantajn la fermoplaton, pri kiuj ni nun ne povas detale paroli. 6 Kiam do ĉi tio estis
 
 tiel aranĝita, en la unuan tabernaklon eniras ĉiam la pastroj, farante
 
@@ -17635,7 +17542,7 @@ oferis al Dio pli bonan oferon ol Kain, per kio li ricevis ateston, ke
 
 li estas justa, ĉar Dio atestis pri liaj donacoj; kaj per ĝi li, mortinte,
 
-ankoraŭ parolas. 5 Per la fido ˘anoęstis transportita, por ne vidi
+ankoraŭ parolas. 5 Per la fido Ĥanoĥstis transportita, por ne vidi
 
 morton; kaj li ne estis trovata, ĉar Dio lin transportis; ĉar antaŭ lia
 
@@ -17651,7 +17558,7 @@ fremda, loĝante en tendoj kun Isaak kaj Jakob, kunheredantoj de la
 
 sama promeso; 10 ĉar li serĉis la urbon havantan la fundamentojn,
 
-kies ar˛itekturisto kaj konstruanto estas Dio. 11 Per la fido ankaŭ
+kies arĥitekturisto kaj konstruanto estas Dio. 11 Per la fido ankaŭ
 
 Sara mem ricevis kapablon gravediĝi, eĉ post la ordinara aĝo, ĉar
 
@@ -17702,17 +17609,15 @@ por ke la ekstermanto de la unuenaskitoj ne tuŝu ilin. 29 Per la fido
 
 li trapasis la Ruĝan Maron kvazaŭ sekteron, kion fari penante, la
 
-Egiptoj dronis. 30 Per la fido la muroj de Jeri˛o falis, ĉirkaŭirite sep
+Egiptoj dronis. 30 Per la fido la muroj de Jeriĥo falis, ĉirkaŭirite sep
 
-tagojn. 31 Per la fido la malĉastistino Raąb ne pereis kun la nekredantoj, akceptinte la spionojn kun paco. 32 Kaj kion mi diru plu? ĉar
+tagojn. 31 Per la fido la malĉastistino Raĥb ne pereis kun la nekredantoj, akceptinte la spionojn kun paco. 32 Kaj kion mi diru plu? ĉar
 
-mankus al mi tempo por rakonti pri Gideon kaj Barak kaj ˘imŝon
+mankus al mi tempo por rakonti pri Gideon kaj Barak kaj Ĥimŝon
 
-kaj Jifta˛ kaj David kaj Samuel kaj la profetoj; 33 kiuj pere de fido
+kaj Jiftaĥ kaj David kaj Samuel kaj la profetoj; 33 kiuj pere de fido
 
-venkis regnojn, plenumis justecon, atingis promesojn, fermis la buŝojn de leonoj, 34 estingis la forton de fajro, forsaviĝis de la tranĉrando de glavo, el malforteco refortiĝis, fariĝis potencaj en militado, forkurigis armeojn de fremduloj. 35 Virinoj ricevis siajn mortin-
-
-tojn per revivigo; kaj aliaj suferis turmentadon, ne akceptante liberigon, por atingi pli bonan releviĝon; 36 kaj aliaj elproviĝis per mokado kaj skurĝado kaj ankaŭ de katenoj kaj malliberiĝo; 37 ili estis
+venkis regnojn, plenumis justecon, atingis promesojn, fermis la buŝojn de leonoj, 34 estingis la forton de fajro, forsaviĝis de la tranĉrando de glavo, el malforteco refortiĝis, fariĝis potencaj en militado, forkurigis armeojn de fremduloj. 35 Virinoj ricevis siajn mortintojn per revivigo; kaj aliaj suferis turmentadon, ne akceptante liberigon, por atingi pli bonan releviĝon; 36 kaj aliaj elproviĝis per mokado kaj skurĝado kaj ankaŭ de katenoj kaj malliberiĝo; 37 ili estis
 
 ŝtonmortigataj, dissegataj, tentataj; per glavo ili estis mortigitaj; ili
 
@@ -18002,7 +17907,7 @@ fido perfektiĝis; 23 kaj plenumiĝis la Skribo, kiu diras: Kaj Abraham
 
 kredis al Dio, kaj tio estis kalkulita al li kiel virto; kaj li estis nomita: amiko de Dio. 24 Vi vidas, ke homo praviĝas per faroj, kaj ne sole
 
-per fido. 25 Tiel same, ĉu ankaŭ la malĉastistino Raąb ne praviĝis
+per fido. 25 Tiel same, ĉu ankaŭ la malĉastistino Raĥb ne praviĝis
 
 per faroj, kiam ŝi akceptis la senditojn kaj forsendis ilin per alia
 
@@ -18023,9 +17928,7 @@ la ŝipoj, kiuj, kvankam ili estas tiel grandaj kaj estas kurepelataj de
 
 fortaj ventoj, tamen per tre malgranda direktilo turniĝadas, kien ajn
 
-la volo de la direktilisto decidas. 5 Tiel ankaŭ la lango estas malgranda membro, kaj fanfaronas grandaĵojn. Jen, kiel grandan arbaron ekbruligas fajrero! 6 Kaj la lango estas fajro; mondo da maljusteco inter niaj membroj estas la lango, kiu malpurigas la tutan kor-
-
-pon kaj ekbruligas la radon de la naturo kaj estas ekbruligita de
+la volo de la direktilisto decidas. 5 Tiel ankaŭ la lango estas malgranda membro, kaj fanfaronas grandaĵojn. Jen, kiel grandan arbaron ekbruligas fajrero! 6 Kaj la lango estas fajro; mondo da maljusteco inter niaj membroj estas la lango, kiu malpurigas la tutan korpon kaj ekbruligas la radon de la naturo kaj estas ekbruligita de
 
 Gehena. 7 ĉar ĉiun specon de bestoj kaj birdoj, de rampaĵoj kaj enmaraĵoj la homa raso al si subigas kaj subigis; 8 sed la langon neniu
 
@@ -18067,9 +17970,7 @@ volas esti amiko de la mondo, fariĝas malamiko de Dio. 5 Aŭ ĉu vi
 
 opinias, ke la Skribo vane parolas? ĉu la spirito, kiun Li loĝigis en
 
-ni, deziregas envieme? 6 Sed Li donas pli grandan gracon. Tial estas dirite: Dio kontraŭstaras al la fieruloj, sed al la humiluloj Li donas gracon. 7 Submetiĝu do al Dio; sed rezistu la diablon, kaj li forkuros de vi. 8 Alproksimiĝu al Dio, kaj Li alproksimiĝos al vi. Puri-
-
-gu la manojn, vi pekuloj, kaj ĉastigu la korojn, vi duoblanimuloj.
+ni, deziregas envieme? 6 Sed Li donas pli grandan gracon. Tial estas dirite: Dio kontraŭstaras al la fieruloj, sed al la humiluloj Li donas gracon. 7 Submetiĝu do al Dio; sed rezistu la diablon, kaj li forkuros de vi. 8 Alproksimiĝu al Dio, kaj Li alproksimiĝos al vi. Purigu la manojn, vi pekuloj, kaj ĉastigu la korojn, vi duoblanimuloj.
 
 Mizeru kaj malĝoju kaj ploru; via ridado turniĝu en ploron, kaj via
 
@@ -18260,13 +18161,13 @@ Kaj kiu lin fidas, tiu ne estos hontigita.
 
 7 Por vi do, la fidantoj, estas la valoregeco; sed por nefidantoj:
 
-˘tono, kiun malŝatis la konstruantoj,
+Ĥtono, kiun malŝatis la konstruantoj,
 
 Fariĝis ŝtono bazangula;
 
 8 kaj:
 
-˘tono de falpuŝiĝo kaj roko de alfrapiĝo;
+Ĥtono de falpuŝiĝo kaj roko de alfrapiĝo;
 
 ili falpuŝiĝas pro la vorto, malobeante, por kio ankaŭ ili estas difinitaj. 9 Sed vi estas raso elektita, pastraro reĝa, nacio sankta, popolo
 
@@ -19026,7 +18927,7 @@ suferante la punon de eterna fajro. 8 Tamen tiel same ankaŭ ĉi tiuj
 
 en siaj sonĝadoj malpurigas la karnon, malestimas aŭtoritaton, kaj
 
-insultas honorojn. 9 Sed Miąel, la ĉefanĝelo, kiam en kontraŭstaro al la diablo li disputis pri la korpo de Moseo, ne kuraĝis lin akuzi
+insultas honorojn. 9 Sed Miĥel, la ĉefanĝelo, kiam en kontraŭstaro al la diablo li disputis pri la korpo de Moseo, ne kuraĝis lin akuzi
 
 insulte, sed diris: La Sinjoro vin riproĉu. 10 Sed tiuj insultas ja ĉion,
 
@@ -19035,11 +18936,9 @@ kion ili ne scias; sed kion ili per naturo komprenas, kiel la bestoj
 senprudentaj, en tio ili malvirtiĝas. 11 Ve al ili! ĉar ili iris sur la vojo de Kain, kaj forĵetis sin en la eraron de Bileam por dungopago, kaj
 
 
-pereis en la kontraŭdirado de Kora˛. 12 Ili estas la subakvaj rokoj en
+pereis en la kontraŭdirado de Koraĥ. 12 Ili estas la subakvaj rokoj en
 
-viaj agapoj, kun vi kunfestenante, sentime sin paŝtante; nuboj senakvaj, per vento disportataj; aŭtunaj arboj senfruktaj, dufoje mortintaj, elradikigitaj; 13 sovaĝaj marondoj, elŝaŭmantaj siajn hontindaĵojn; steloj vagantaj, por kiuj la nigreco de mallumo por eter-
-
-ne estas rezervata. 14 Kaj al ili ankaŭ ˘ano˛, la sepa post Adam,
+viaj agapoj, kun vi kunfestenante, sentime sin paŝtante; nuboj senakvaj, per vento disportataj; aŭtunaj arboj senfruktaj, dufoje mortintaj, elradikigitaj; 13 sovaĝaj marondoj, elŝaŭmantaj siajn hontindaĵojn; steloj vagantaj, por kiuj la nigreco de mallumo por eterne estas rezervata. 14 Kaj al ili ankaŭ Ĥanoĥ, la sepa post Adam,
 
 profetis, dirante: Jen la Sinjoro venis kun Siaj sanktaj miriadoj,
 
@@ -19245,9 +19144,7 @@ eklezioj.
 
 1 Kaj al la anĝelo de la eklezio en Sardes skribu:
 
-Tiele diras tiu, kiu havas la sep Spiritojn de Dio, kaj la sep stelojn: Mi scias viajn farojn, ke vi estas nomata viva, kaj estas malviva. 2 Fariĝu vigla, kaj firmigu la restaĵojn, kiuj estis preskaŭ mortantaj; ĉar mi ne trovis viajn farojn plenumitaj antaŭ mia Dio. 3 Memo-
-
-ru do, kiel vi ricevis kaj aŭdis; kaj observu, kaj pentu. Se do vi ne
+Tiele diras tiu, kiu havas la sep Spiritojn de Dio, kaj la sep stelojn: Mi scias viajn farojn, ke vi estas nomata viva, kaj estas malviva. 2 Fariĝu vigla, kaj firmigu la restaĵojn, kiuj estis preskaŭ mortantaj; ĉar mi ne trovis viajn farojn plenumitaj antaŭ mia Dio. 3 Memoru do, kiel vi ricevis kaj aŭdis; kaj observu, kaj pentu. Se do vi ne
 
 viglos, mi venos, kvazaŭ ŝtelisto, kaj vi ne scios, je kiu horo mi venos al vi. 4 Sed vi havas en Sardes kelkajn nomojn, kiuj ne makulis
 
@@ -19363,7 +19260,7 @@ nek sur la tero, nek sub la tero, povis malfermi la libron, aŭ rigardi ĝin. 4 
 
 por malfermi la libron kaj ĝiajn sep sigelojn. 6 Kaj mi vidis meze
 
-inter la trono kaj la kvar kreitaĵoj, kaj meze de la presbiteroj, ˘afidon starantan, kvazaŭ oferbuĉitan, havantan sep kornojn kaj sep
+inter la trono kaj la kvar kreitaĵoj, kaj meze de la presbiteroj, Ĥafidon starantan, kvazaŭ oferbuĉitan, havantan sep kornojn kaj sep
 
 okulojn, kiuj estas la sep Spiritoj de Dio, senditaj sur la tutan teron.
 
@@ -19371,7 +19268,7 @@ okulojn, kiuj estas la sep Spiritoj de Dio, senditaj sur la tutan teron.
 
 trono. 8 Kaj kiam li prenis la libron, la kvar kreitaĵoj kaj la dudek
 
-kvar presbiteroj falis antaŭ la ˘afido, havantaj ĉiu harpon, kaj orajn
+kvar presbiteroj falis antaŭ la Ĥafido, havantaj ĉiu harpon, kaj orajn
 
 pelvojn plenajn de incenso, kiuj estas la preĝoj de la sanktuloj. 9 Kaj
 
@@ -19388,13 +19285,13 @@ Kaj mi rigardis, kaj mi aŭdis voĉon de multaj anĝeloj, ronde ĉirkaŭ
 
 la trono kaj la kreitaĵoj kaj la presbiteroj; kaj ilia nombro estis miriadoj da miriadoj kaj miloj da miloj; 12 dirantaj per granda voĉo:
 
-Inda estas la ˘afido, la mortigita, ricevi la potencon kaj riĉon kaj
+Inda estas la Ĥafido, la mortigita, ricevi la potencon kaj riĉon kaj
 
 saĝecon kaj forton kaj honoron kaj gloron kaj laŭdon. 13 Kaj ĉiun
 
 kreitaĵon, kiu estis en la ĉielo kaj sur la tero kaj sub la tero kaj sur
 
-la maro, kaj ĉion en ili, mi aŭdis dirantajn: Al la Sidanto sur la trono, kaj al la ˘afido, estu la laŭdo kaj la honoro kaj la gloro kaj la
+la maro, kaj ĉion en ili, mi aŭdis dirantajn: Al la Sidanto sur la trono, kaj al la Ĥafido, estu la laŭdo kaj la honoro kaj la gloro kaj la
 
 potenco por ĉiam kaj eterne. 14 Kaj la kvar kreitaĵoj diris: Amen. Kaj
 
@@ -19402,7 +19299,7 @@ la presbiteroj falis kaj adorkliniĝis.
 
 ĉapitro
 
-1 Kaj mi rigardis, kiam la ˘afido malfermis unu el la sep sigeloj, kaj
+1 Kaj mi rigardis, kiam la Ĥafido malfermis unu el la sep sigeloj, kaj
 
 mi aŭdis unu el la kvar kreitaĵoj dirantan kvazaŭ per voĉo de tondro: Venu. 2 Kaj mi rigardis, kaj jen blanka ĉevalo, kaj la sidanta sur
 
@@ -19457,7 +19354,7 @@ sklavo kaj ĉiu liberulo sin kaŝis en la kavernoj kaj inter la rokoj de
 
 la montoj; 16 kaj ili diris al la montoj kaj al la rokoj: Falu sur nin, kaj nin kaŝu for de la vizaĝo de la Sidanto sur la trono, kaj for de la
 
-kolero de la ˘afido; 17 ĉar venis la granda tago de ilia kolero; kaj kiu
+kolero de la Ĥafido; 17 ĉar venis la granda tago de ilia kolero; kaj kiu
 
 povas stari?
 
@@ -19499,7 +19396,7 @@ El la tribo de Simeon, dek du miloj;
 
 El la tribo de Levi, dek du miloj;
 
-El la tribo de Isaąr, dek du miloj;
+El la tribo de Isaĥr, dek du miloj;
 
 
 El la tribo de Zebulun, dek du miloj;
@@ -19508,9 +19405,9 @@ El la tribo de Jozef, dek du miloj;
 
 El la tribo de Benjamen estis sigelitaj dek du miloj.
 
-9 Post tio mi rigardis, kaj jen granda homamaso, kiun neniu povis kalkuli, el ĉiu nacio, kaj el ĉiuj triboj kaj popoloj kaj lingvoj, starantaj antaŭ la trono kaj antaŭ la ˘afido, vestitaj per blankaj roboj,
+9 Post tio mi rigardis, kaj jen granda homamaso, kiun neniu povis kalkuli, el ĉiu nacio, kaj el ĉiuj triboj kaj popoloj kaj lingvoj, starantaj antaŭ la trono kaj antaŭ la Ĥafido, vestitaj per blankaj roboj,
 
-kaj kun palmoj en iliaj manoj; 10 kaj ili kriis per granda voĉo, dirante: Savo al nia Dio, la sidanta sur la trono, kaj al la ˘afido. 11 Kaj ĉiuj anĝeloj staris ĉirkaŭ la trono kaj la presbiteroj kaj la kvar kreitaĵoj;
+kaj kun palmoj en iliaj manoj; 10 kaj ili kriis per granda voĉo, dirante: Savo al nia Dio, la sidanta sur la trono, kaj al la Ĥafido. 11 Kaj ĉiuj anĝeloj staris ĉirkaŭ la trono kaj la presbiteroj kaj la kvar kreitaĵoj;
 
 kaj ili falis sur sian vizaĝon antaŭ la trono, kaj adorkliniĝis al Dio,
 
@@ -19522,14 +19419,14 @@ eterne. Amen. 13 Kaj respondis unu el la presbiteroj, dirante al mi:
 
 Kiuj estas ĉi tiuj per blankaj roboj vestitaj, kaj de kie ili venis? 14 Kaj mi diris al li: Mia sinjoro, vi scias. Kaj li diris al mi: ĉi tiuj estas la venantoj el la granda afliktado, kaj ili lavis siajn robojn, kaj blankigis
 
-ilin en la sango de la ˘afido. 15 Tial ili estas antaŭ la trono de Dio;
+ilin en la sango de la Ĥafido. 15 Tial ili estas antaŭ la trono de Dio;
 
 
 kaj ili servas al Li tage kaj nokte en Lia templo; kaj la Sidanto sur la
 
 trono etendos super ili Sian tabernaklon. 16 Ili ne plu malsatos, nek
 
-plu soifos; ne frapos ilin la suno nek ia varmego; 17 ĉar la ˘afido, kiu
+plu soifos; ne frapos ilin la suno nek ia varmego; 17 ĉar la Ĥafido, kiu
 
 estas meze de la trono, paŝtos ilin kaj kondukos ilin al akvofontoj
 
@@ -19777,7 +19674,7 @@ estis forkaptita supren al Dio kaj al Lia trono. 6 Kaj la virino forkuris en la 
 
 nutru ŝin mil ducent sesdek tagojn.
 
-7 Kaj fariĝis milito en la ĉielo: Miąel kaj liaj anĝeloj ekmilitis
+7 Kaj fariĝis milito en la ĉielo: Miĥel kaj liaj anĝeloj ekmilitis
 
 kontraŭ la drako; kaj militis la drako kaj ĝiaj anĝeloj; 8 kaj ne prosperis al ili, kaj ne plu troviĝis ilia loko en la ĉielo. 9 Kaj ĵetiĝis malsupren la granda drako, la antikva serpento, nomata Diablo kaj
 
@@ -19790,7 +19687,7 @@ Dio, kaj la aŭtoritato de Lia Kristo; ĉar ĵetiĝis malsupren la akuzanto
 
 de niaj fratoj, kiu tage kaj nokte akuzas ilin antaŭ nia Dio. 11 Kaj ili
 
-venkis ĝin pro la sango de la ˘afido, kaj pro la vorto de sia atesto;
+venkis ĝin pro la sango de la Ĥafido, kaj pro la vorto de sia atesto;
 
 kaj ili ne amis sian vivon ĝis morto mem. 12 Pro tio ĝoju, ho ĉieloj,
 
@@ -19840,7 +19737,7 @@ fari militon kontraŭ la sanktuloj, kaj venki ilin; kaj estis donita al ĝi
 
 aŭtoritato sur ĉiu tribo kaj popolo kaj lingvo kaj nacio. 8 Kaj adorkliniĝos al ĝi ĉiuj loĝantoj de la tero, kies nomo ne estas skribita en
 
-la libro de vivo, libro de la ˘afido oferita jam de la fondo de la mondo. 9 Se iu havas orelon, tiu aŭskultu. 10 Se iu malliberigas, en malliberecon li iras; se iu per la glavo mortigos, li devas per la glavo esti
+la libro de vivo, libro de la Ĥafido oferita jam de la fondo de la mondo. 9 Se iu havas orelon, tiu aŭskultu. 10 Se iu malliberigas, en malliberecon li iras; se iu per la glavo mortigos, li devas per la glavo esti
 
 mortigita. ĉi tie estas la pacienco kaj la fido de la sanktuloj.
 
@@ -19868,7 +19765,7 @@ numero de homo; kaj ĝia numero estas sescent sesdek ses.
 
 ĉapitro
 
-1 Kaj mi rigardis, kaj jen la ˘afido staranta sur la monto Cion, kaj
+1 Kaj mi rigardis, kaj jen la Ĥafido staranta sur la monto Cion, kaj
 
 kun li cent kvardek kvar miloj, havantaj lian nomon, kaj la nomon
 
@@ -19878,7 +19775,7 @@ voĉo, kiun mi aŭdis, estis kiel de harpistoj, harpantaj per siaj harpoj; 3 kaj
 
 la kvar kreitaĵoj kaj la presbiteroj; kaj neniu povis lerni la kanton
 
-krom la cent kvardek kvar miloj, la elaĉetitoj el la tero. 4 Ili estas tiuj, kiuj ne malpuriĝis kun virinoj; ĉar ili estas virguloj. Ili estas la sekvantoj de la ˘afido, kien ajn li iras. Ili estas elaĉetitaj el inter la homoj, la unuaaĵo al Dio kaj al la ˘afido. 5 Kaj en ilia buŝo ne troviĝis
+krom la cent kvardek kvar miloj, la elaĉetitoj el la tero. 4 Ili estas tiuj, kiuj ne malpuriĝis kun virinoj; ĉar ili estas virguloj. Ili estas la sekvantoj de la Ĥafido, kien ajn li iras. Ili estas elaĉetitaj el inter la homoj, la unuaaĵo al Dio kaj al la Ĥafido. 5 Kaj en ilia buŝo ne troviĝis
 
 mensogo; ili estas senkulpaj.
 
@@ -19904,7 +19801,7 @@ frunto aŭ sur sia mano, 10 tiu ankaŭ trs el la vino de la kolero
 
 de Dio, kiu estas pretigita nemiksite en la pokalo de Lia kolero, kaj
 
-li turmentiĝos en fajro kaj sulfuro antaŭ la sanktaj anĝeloj kaj antaŭ la ˘afido; 11 kaj la fumo de ilia turmento leviĝas por ĉiam kaj
+li turmentiĝos en fajro kaj sulfuro antaŭ la sanktaj anĝeloj kaj antaŭ la Ĥafido; 11 kaj la fumo de ilia turmento leviĝas por ĉiam kaj
 
 eterne; kaj ne havas paŭzon tage kaj nokte tiuj, kiuj adorkliniĝas al
 
@@ -19957,7 +19854,7 @@ anĝelojn havantajn sep plagojn, la finajn, ĉar en ili finiĝis la kolero de Di
 
 kantis la kanton de Moseo, la servanto de Dio, kaj la kanton de la
 
-˘afido, dirante: Grandaj kaj mirindaj estas Viaj faroj, ho Dio, la
+Ĥafido, dirante: Grandaj kaj mirindaj estas Viaj faroj, ho Dio, la
 
 Sinjoro, la Plejpotenca; justaj kaj veraj estas Viaj vojoj, ho Reĝo de
 
@@ -20054,9 +19951,7 @@ vestita per purpuro kaj skarlato, kaj ornamita per oro kaj altvaloraj ŝtonoj ka
 
 abomenindaĵoj kaj la malpuraĵoj de ŝia malĉasteco, 5 kaj sur sia
 
-frunto nomon skribitan: MISTERO, BABEL LA GRANDA, LA PA-
-
-TRINO DE LA MALĈASTISTINOJ KAJ DE LA ABOMENINDAĴOJ
+frunto nomon skribitan: MISTERO, BABEL LA GRANDA, LA PATRINO DE LA MALĈASTISTINOJ KAJ DE LA ABOMENINDAĴOJ
 
 DE LA TERO. 6 Kaj mi vidis la virinon ebria de la sango de la sanktuloj, kaj de la sango de la martiroj de Jesuo. Kaj vidinte ŝin, mi
 
@@ -20084,7 +19979,7 @@ kaj estas el la sep; kaj ĝi iras en pereon. 12 Kaj la dek kornoj, kiujn
 
 vi vidis, estas dek reĝoj, kiuj ankoraŭ ne ricevis regnon; sed ili ricevas aŭtoritaton kiel reĝoj, kun la besto, por unu horo. 13 Tiuj havas
 
-unu intencon, kaj ili donas sian potencon kaj aŭtoritaton al la besto. 14 Tiuj militos kontraŭ la ˘afido, kaj la ˘afido venkos ilin, ĉar
+unu intencon, kaj ili donas sian potencon kaj aŭtoritaton al la besto. 14 Tiuj militos kontraŭ la Ĥafido, kaj la Ĥafido venkos ilin, ĉar
 
 li estas Sinjoro de sinjoroj, kaj Reĝo de reĝoj; kaj venkos tiuj, kiuj
 
@@ -20221,13 +20116,13 @@ voĉon de fortaj tondroj, dirantajn: Haleluja! ĉar la Sinjoro, nia Dio,
 la Plejpotenca, reĝas. 7 Ni ĝoju kaj triumfu, kaj donu al Li la gloron;
 
 
-ĉar venis la edziĝo de la ˘afido, kaj lia edzino sin pretigis. 8 Kaj estis
+ĉar venis la edziĝo de la Ĥafido, kaj lia edzino sin pretigis. 8 Kaj estis
 
 donite al ŝi, ke ŝi sin vestu per bisino luma kaj pura; ĉar la bisino
 
 estas la justaĵoj de la sanktuloj. 9 Kaj li diris al mi: Skribu: Feliĉaj
 
-estas la invititaj al la edziĝa festeno de la ˘afido. Kaj li diris al mi:
+estas la invititaj al la edziĝa festeno de la Ĥafido. Kaj li diris al mi:
 
 Tio estas la veraj vortoj de Dio. 10 Kaj mi falis antaŭ liaj piedoj, por
 
@@ -20352,7 +20247,7 @@ la timemaj kaj nekredemaj kaj abomenindaj kaj mortigistoj kaj malĉastuloj kaj s
 
 de la sep finaj plagoj; kaj li parolis kun mi, dirante: Venu ĉi tien, mi
 
-montros al vi la fianĉinon, la edzinon de la ˘afido. 10 Kaj li forportis min en la Spirito sur monton, grandan kaj altan, kaj li montris
+montros al vi la fianĉinon, la edzinon de la Ĥafido. 10 Kaj li forportis min en la Spirito sur monton, grandan kaj altan, kaj li montris
 
 al mi la sanktan urbon Jerusalem, malsuprenirantan el la ĉielo for
 
@@ -20366,7 +20261,7 @@ tri pordegoj, kaj okcidente tri pordegoj. 14 Kaj la muro de la urbo
 
 havis dek du fundamentojn, kaj sur ili dek du nomojn de la dek du
 
-apostoloj de la ˘afido. 15 Kaj mia kunparolanto havis mezurilon,
+apostoloj de la Ĥafido. 15 Kaj mia kunparolanto havis mezurilon,
 
 oran vergon, por mezuri la urbon kaj ĝiajn pordegojn kaj ĝian muron. 16 Kaj la urbo staras kvadrate, kaj ĝia longo estas tiom, kiom la
 
@@ -20389,9 +20284,9 @@ perloj, ĉiu el la pordegoj estis el unu perlo; kaj la strato de la urbo
 
 estis pura oro, kvazaŭ travidebla vitro. 22 Kaj templon en ĝi mi ne
 
-vidis; ĉar Dio, la Sinjoro, la Plejpotenca, kaj la ˘afido estas ĝia templo. 23 Kaj la urbo ne bezonas la sunon, nek la lunon, por brili al ĝi;
+vidis; ĉar Dio, la Sinjoro, la Plejpotenca, kaj la Ĥafido estas ĝia templo. 23 Kaj la urbo ne bezonas la sunon, nek la lunon, por brili al ĝi;
 
-ĉar la gloro de Dio lumis al ĝi, kaj ĝia lampo estas la ˘afido. 24 Kaj
+ĉar la gloro de Dio lumis al ĝi, kaj ĝia lampo estas la Ĥafido. 24 Kaj
 
 la nacioj promenos per ĝia lumo; kaj la reĝoj de la tero alportas en
 
@@ -20399,13 +20294,13 @@ la nacioj promenos per ĝia lumo; kaj la reĝoj de la tero alportas en
 
 nokto ne ekzistos tie); 26 kaj ili alportos en ĝin la gloron kaj la honoron de la nacioj; 27 kaj tute ne eniros en ĝin io malpura, nek faranto de abomenindaĵo kaj mensogo; sed nur la skribitaj en la libro de
 
-vivo de la ˘afido.
+vivo de la Ĥafido.
 
 ĉapitro
 
 1 Kaj li montris al mi riveron de akvo de vivo, helan kiel kristalo,
 
-elirantan el la trono de Dio kaj de la ˘afido, 2 meze de ĝia strato.
+elirantan el la trono de Dio kaj de la Ĥafido, 2 meze de ĝia strato.
 
 Kaj ĉe ĉiu flanko de la rivero estis arbo de vivo, portanta dek du
 
@@ -20413,7 +20308,7 @@ fruktojn, liveranta sian frukton ĉiumonate; kaj la folioj de la arbo
 
 estis por la resanigo de la nacioj. 3 Kaj ne plu ekzistos malbeno; kaj
 
-en ĝi estos la trono de Dio kaj de la ˘afido; kaj Liaj servistoj Lin
+en ĝi estos la trono de Dio kaj de la Ĥafido; kaj Liaj servistoj Lin
 
 adoros; 4 kaj ili vidos Lian vizaĝon; kaj Lia nomo estos sur ilia frunto. 5 Kaj nokto ne plu ekzistos; kaj ili ne bezonas lumon de lampo,
 

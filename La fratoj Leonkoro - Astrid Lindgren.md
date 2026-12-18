@@ -1139,7 +1139,7 @@ la suno ankoraŭ ne trapenetris la dikajn murojn de nia domo.
 
 Estis al mi malvarme, kiam mi enlitiĝis sur mian dormobenkon, sed mi baldaŭ endormiĝis. Kaj mi sonĝis pri Jonatano. La sonĝo estis tiel teruriga, ke ĝi vekis min.
 
-”Jes, Jonatano,” mi kriis. ”Mi venos,” mi kriis kaj eksaltis de la lito. En la malhelo ĉirkaŭanta min ŝajnis e˛iĝi sovaĝaj krioj, la krioj de Jonatano! Li vokis min en la sonĝo, li bezonis helpon! Tion mi sciis. Mi ankoraŭ aŭdis lin, kaj mi volis elkuri en la malhelan nokton por atingi lin, kie ajn li estus. Sed mi konstatis, kiel neebla tio estas. Kion mi kapablis fari? Neniu estis tiel senpova kiel mi! Mi nur povis eniri mian liton denove, kaj tie mi kuŝis tremante kaj sentis mnfuzita kaj eta kaj timema kaj sola — la plej sola en la mondo.
+”Jes, Jonatano,” mi kriis. ”Mi venos,” mi kriis kaj eksaltis de la lito. En la malhelo ĉirkaŭanta min ŝajnis eĥiĝi sovaĝaj krioj, la krioj de Jonatano! Li vokis min en la sonĝo, li bezonis helpon! Tion mi sciis. Mi ankoraŭ aŭdis lin, kaj mi volis elkuri en la malhelan nokton por atingi lin, kie ajn li estus. Sed mi konstatis, kiel neebla tio estas. Kion mi kapablis fari? Neniu estis tiel senpova kiel mi! Mi nur povis eniri mian liton denove, kaj tie mi kuŝis tremante kaj sentis mnfuzita kaj eta kaj timema kaj sola — la plej sola en la mondo.
 
 Kaj ne tre multe helpis, ke la mateno venis kaj hela, klara tago. Kompreneble nun estis pIi malfacile memori precize,
 
@@ -3262,7 +3262,7 @@ Mi rampis kiel eble plej proksimen apud Jonatano. Ni sidis tie apogante nntraŭ 
 
 Jonatano diris, ke ni devus dormi. Sed mi sciis, ke mi ne povos dormi. Mi apenaŭ povis paroli pro tiu maltrankvilo. Ne pro la malhelo, sed pro io alia, kion mi ne komprenis, kvankam mi havis Jonatanon apud mi.
 
-Subite ekfulmis, kaj krakego de tondro ree˛iĝis inter la
+Subite ekfulmis, kaj krakego de tondro reeĥiĝis inter la
 
 montoj. Tuj super ni ekfuriozis ŝtormo, tondroŝtormo neimagebla. Krakegoj tondradis super la montoj kaj supersonis eĉ la bruegon de la Karma-falo. Akraj fulmoj ĉasis unuj la aliajn sur la ĉielo. Lumoj ekflagregis, kaj tuj poste la mallumo eĉ pli profundiĝis. Estis, kvazaŭ nokto el praaj tempoj englutis nin.
 
@@ -3341,7 +3341,7 @@ Tie ŝi preskaŭ ĉiam staras kaj fiksrigardas malsupren en la Karma-falon.”
 
 ”Kiu estas Karmo?” mi demandis.
 
-”A˛, nur estas babilado de Elfrida,” diris Jonatano. ”Neniu iam vidis Karmon. Li ne ekzistas. Sed Elfrida asertas, ke li loĝis en la Karma-falo iam en la praaj tempoj, kaj ke Katla malamis lin tiam, kaj ke ŝi neniam povas forgesi tion. Pro tio ŝi staras tie kaj minace rigardaĉas malsupren.”
+”Aĥ, nur estas babilado de Elfrida,” diris Jonatano. ”Neniu iam vidis Karmon. Li ne ekzistas. Sed Elfrida asertas, ke li loĝis en la Karma-falo iam en la praaj tempoj, kaj ke Katla malamis lin tiam, kaj ke ŝi neniam povas forgesi tion. Pro tio ŝi staras tie kaj minace rigardaĉas malsupren.”
 
 ”Kiu estis li? Kiel li povis loĝi en tia infera akvofalo?” mi demandis.
 
@@ -3566,7 +3566,7 @@ Timige estis vidi, kiel la torĉlumo flagretis sur la muroj de la kaverno. i kap
 ”Migrado,” diris Jonatano, sed ni ne multe migris. Ni rampis kaj ŝovis nin surventre antaŭen kaj grimpis kaj naĝis kaj saltis kaj kroĉiĝis al rokoj kaj luktis kaj laboris kaj suferis, tion
 
 
-ni faris. Kia migrado! Kaj kiaj kavernoj! Kelkfoje ni venis al kaverno-salonegoj tiel vastaj, ke ni ne vidis la finon de ili, nur la e˛o sciigis nin, kiaj vastaj ĉambregoj ili estis. Kelkfoje ni devis trapasi lokojn, kie oni eĉ ne povis stari, sed devis rampi surventre kiel drako. Kelkfoje la vojo estis barita per sub-teraj riveroj, trans kiujn ni devis naĝi. Kaj pli terure — kelkfoje malfermiĝis ĉe niaj piedoj faŭkoj de abismoj. En unu mi preskaŭ enfalis. Mi portis la torĉon, kaj mi stumblis. Jonatano kaptis min ĵus antaŭ ol mi estus falinta en la profundon, sed mi perdis la torĉon. Ni vidis ĝin fali, kiel strion de fajro pli kaj pli profunden, ĝis ĝi finfine malaperis. Kaj tiam ni restis en la mallumo. La plej densa kaj plej terura el ĉiuj mallumoj de la mondo. Mi ne kuraĝis moviĝi aŭ paroli aŭ eĉ pensi, mi provis forgesi, ke mi ekzistas, kaj ke mi staras tie en la nigra malhelo ĉe la rando de abismo. Sed mi aŭdis la voĉon de Jonatano apud mi. Li sukcesis fine lumigi la alian torĉon, kiun ni kunportis. Kaj dumtempe li parolis kun mi, parolis kaj parolis tute trankvile, por ke mi ne freneziĝu pro timo, mi supozas.
+ni faris. Kia migrado! Kaj kiaj kavernoj! Kelkfoje ni venis al kaverno-salonegoj tiel vastaj, ke ni ne vidis la finon de ili, nur la eĥo sciigis nin, kiaj vastaj ĉambregoj ili estis. Kelkfoje ni devis trapasi lokojn, kie oni eĉ ne povis stari, sed devis rampi surventre kiel drako. Kelkfoje la vojo estis barita per sub-teraj riveroj, trans kiujn ni devis naĝi. Kaj pli terure — kelkfoje malfermiĝis ĉe niaj piedoj faŭkoj de abismoj. En unu mi preskaŭ enfalis. Mi portis la torĉon, kaj mi stumblis. Jonatano kaptis min ĵus antaŭ ol mi estus falinta en la profundon, sed mi perdis la torĉon. Ni vidis ĝin fali, kiel strion de fajro pli kaj pli profunden, ĝis ĝi finfine malaperis. Kaj tiam ni restis en la mallumo. La plej densa kaj plej terura el ĉiuj mallumoj de la mondo. Mi ne kuraĝis moviĝi aŭ paroli aŭ eĉ pensi, mi provis forgesi, ke mi ekzistas, kaj ke mi staras tie en la nigra malhelo ĉe la rando de abismo. Sed mi aŭdis la voĉon de Jonatano apud mi. Li sukcesis fine lumigi la alian torĉon, kiun ni kunportis. Kaj dumtempe li parolis kun mi, parolis kaj parolis tute trankvile, por ke mi ne freneziĝu pro timo, mi supozas.
 
 Kaj tiel ni pene antaŭen iris, kiom longe mi ne scias, ĉar en la profundo de la Katla-kaverno ne ekzistis tempo. Ni havis la senton, kvazaŭ ni ĉirkaŭvagadis en la labirinto por eterne, kaj mi ektimis, ke ni ne atingos la celon antaŭ ol estos tro malfrue. Eble jam estis vespero, eble ekstere jam estis nokto.
 
@@ -3582,9 +3582,9 @@ neniam volis finiĝi: sed iĝis nur pli kaj pli mallarĝa. i mallarĝiĝis kaj m
 
 Sed tuj post la truo ni subite troviĝis en granda kaverno.
 
-Kiom granda ni ne povis koncepti, ĉar la lumo de la torĉo ne penetris tra longa distanco. Sed Jonatano kontrolis la e˛on.
+Kiom granda ni ne povis koncepti, ĉar la lumo de la torĉo ne penetris tra longa distanco. Sed Jonatano kontrolis la eĥon.
 
-”Hohohoho,” li vokis, kaj ni aŭdis la e˛on respondi ”hohohoho’ plurfoje kaj el pluraj direktoj.
+”Hohohoho,” li vokis, kaj ni aŭdis la eĥon respondi ”hohohoho’ plurfoje kaj el pluraj direktoj.
 
 Sed poste ni aŭdis ion alian. Alian voĉon, malproksime en
 

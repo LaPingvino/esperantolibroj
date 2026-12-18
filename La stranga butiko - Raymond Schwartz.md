@@ -505,7 +505,7 @@ Ne jam estas ”industrioj”!
 
 Al mizantropoj
 
-Kelkaj kun ˛imeroj sidas
+Kelkaj kun ĥimeroj sidas
 
 Hejme apud sia forn’
 
@@ -907,7 +907,7 @@ Somera sufero
 
 Tra mizer’ de l’vivomarĉ’, limak’, Vade vagas vagabond’ al cel’;
 
-Grince eąs vipo de l’atak’, —
+Grince eĥs vipo de l’atak’, —
 
 Estas Viv’ nur Sisifus-sitel’!
 
@@ -2498,7 +2498,7 @@ Vi venis je la deka hor’,
 
 Dum la kolegoj pli ol brue
 
-Akceptis vin per moka ˛or’;
+Akceptis vin per moka ĥor’;
 
 La ĉefo ankaŭ ne gratulis
 
@@ -3185,7 +3185,7 @@ Ke ni ne tiel laŭte kriu,
 
 Kaj tion mi ne plu komprenas… ”
 
-” Ho, kara nia, ” tuj ni ˛oris,
+” Ho, kara nia, ” tuj ni ĥoris,
 
 ” Vi kadukiĝis efektive:
 
@@ -3239,7 +3239,7 @@ Kaj jam lamas farandolo
 
 De l’alia idolar’.
 
-Mona ˛ino estas mito
+Mona ĥino estas mito
 
 El pratempo al ni kara;
 
@@ -3335,7 +3335,7 @@ Eskapi el obscena strat’,
 
 Tra virga spac’ de l’stratosfer Fordrivi fluse kun beat’!
 
-A˛, a˛ ! — Anstataŭ pimpe
+Aĥ, aĥ ! — Anstataŭ pimpe
 
 Alaŭdjubili al la lum’
 

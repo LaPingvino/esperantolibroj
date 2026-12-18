@@ -197,13 +197,9 @@ Simpla virino ŝi estis, kaj tial lin edukis, ke ĉiuj homoj estas fratoj kaj eg
 
 Saĝa patro lin revokis al la realo for de la revoj. La knabo ja vidis la faktojn ĉirkaŭ si en stratoj Bjalistokoaj:
 
-Preter la fenestroj de la ligna domo Zamenhofa, sur la strato Verda, pasis aro da Hebreoj kun la tipaj longaj barboj … Al la vizaĝoj jen celtrafas neĝaj kugloj en pafado. Frapo sub oku-14
-
+Preter la fenestroj de la ligna domo Zamenhofa, sur la strato Verda, pasis aro da Hebreoj kun la tipaj longaj barboj … Al la vizaĝoj jen celtrafas neĝaj kugloj en pafado. Frapo sub okulo. Sangas vango. Plendas maljunulo … ”Ne bleku, judaĉoj!
 
 Sinjorino Rozalja Zamenhof, patrino de L. L. Zamenhof
-
-
-lo. Sangas vango. Plendas maljunulo … ”Ne bleku, judaĉoj!
 
 hundoj!” krias la knaboj el kristana gento, kaj forkuras, mo-kante la nekonatan judan lingvon: ”Hra, hre, hri, hro, hru.”
 
@@ -241,15 +237,11 @@ homoj kun hakiloj kaj feraj stangoj sin ĵetis kiel plej krudaj bestoj kontraŭ 
 
 ”Oni scias nun tute klare, ke kulpa estas aro da abomenindaj krimuloj, kiuj per diversaj plej ruzaj kaj plej malnoblaj rimedoj, per amase dissemataj mensogoj kaj kalumnioj, arte kreas teruran malamon inter unuj gentoj kaj aliaj. Sed ĉu la plej grandaj mensogoj kaj kalumnioj povus doni tiajn terurajn fruktojn, se la gentoj sin reciproke bone konus, se inter ili ne starus altaj kaj dikaj muroj, kiuj malpermesas al ili libere komunikiĝadi inter si kaj vidi, ke la membroj de aliaj gentoj estas tute tiaj samaj homoj kiel la membroj de nia gento, ke ilia literaturo ne predikas iajn terurajn krimojn, sed havas tiun saman etikon kaj tiujn samajn idealojn kiel nia? Rompu, rompu la murojn inter la popoloj! …”
 
-Tiel parolis Zamenhof en 1906 dum la kongreso en enevo. Preskaŭ la samon li jam pensis, estante bonkora knabeto en Bjalistoko. Doloris lin la fremdeco inter loĝantoj de la sa-18
+Tiel parolis Zamenhof en 1906 dum la kongreso en enevo. Preskaŭ la samon li jam pensis, estante bonkora knabeto en Bjalistoko. Doloris lin la fremdeco inter loĝantoj de la sama lando. Doloris lin la malamoj en la tuta mondo. En lia pensema kapeto formiĝis jam plano kaj volo, ke ”pli malfrue”, kiam li estos ”grandaĝulo”, li nepre forigos tiun ĉi malbonon.
 
-
-L. L. Zamenhof kiel juna gimnazianoj, 1873
+L. L. Zamenhof kiel juna gimnaziano, 1873
 
 (staras maldekstre, apogita al la florvazo)
-
-
-ma lando. Doloris lin la malamoj en la tuta mondo. En lia pensema kapeto formiĝis jam plano kaj volo, ke ”pli malfrue”, kiam li estos ”grandaĝulo”, li nepre forigos tiun ĉi malbonon.
 
 Diversajn revojn utopiajn li forĵetis unu post la alia, sed unu ĉefa restis por li ĉiam pripensinda: tio estis la ideo pri unu homa lingvo. ”Se nur la homoj povus kompreniĝi!” li
 
@@ -341,15 +333,12 @@ La tuta homaro en familio
 
 Unuigi sin devas. )
 
-En finiĝis la gimnazia kurso kaj ĉiuj kolegoj dis-iris. La persono de ilia ĉefamiko lasis ĉe ili tiel fortan impreson, ke ili eĉ komencis propagandi liajn ideojn kaj paroli pri la nova lingvo. Sed, kiel Zamenhof malgaje konstatis pli malfrue, ”renkontinte la mokojn de la homoj maturaj, ili tuj rapidis malkonfesi la lingvon, kaj mi restis tute sola”. Tiel okazas preskaŭ senescepte al la grandaj inspiritoj tra tuta homara historio. Ankaŭ hejme li devis suferi baton pli kruelan. is tiu tempo la patro laŭŝajne ne malaprobis lian laboron, ĉar la knabo tamen brile sukcesis ĉiujn ekzamenojn. Sed kiam ve-26
-
-
-Markus Zamenhof, patro de L. L. Zamenhof
+En finiĝis la gimnazia kurso kaj ĉiuj kolegoj dis-iris. La persono de ilia ĉefamiko lasis ĉe ili tiel fortan impreson, ke ili eĉ komencis propagandi liajn ideojn kaj paroli pri la nova lingvo. Sed, kiel Zamenhof malgaje konstatis pli malfrue, ”renkontinte la mokojn de la homoj maturaj, ili tuj rapidis malkonfesi la lingvon, kaj mi restis tute sola”. Tiel okazas preskaŭ senescepte al la grandaj inspiritoj tra tuta homara historio. Ankaŭ hejme li devis suferi baton pli kruelan. is tiu tempo la patro laŭŝajne ne malaprobis lian laboron, ĉar la knabo tamen brile sukcesis ĉiujn ekzamenojn. Sed kiam veMarkus Zamenhof, patro de L. L. Zamenhof
 
 
 nis la momento forlasi la gimnazion kaj elekti profesion, tiam blovis kriza vento.
 
-Jam ofte konatuloj aŭ kolegoj profesoraj de Markus Zamenhof admonis lin pri lia filo. ”Ideo tiel fiksa en kapo junula minacas ja frenezon. Domaĝe estus lasi tian talentulon perdiĝi en ˛imeroj. Baldaŭ li malsaniĝos, se li daŭras plu!” Tiel babilis bonintencaj konsilantoj.
+Jam ofte konatuloj aŭ kolegoj profesoraj de Markus Zamenhof admonis lin pri lia filo. ”Ideo tiel fiksa en kapo junula minacas ja frenezon. Domaĝe estus lasi tian talentulon perdiĝi en ĥimeroj. Baldaŭ li malsaniĝos, se li daŭras plu!” Tiel babilis bonintencaj konsilantoj.
 
 Pri la estonteco de la knabo ĉefe zorgis lia patro. Kion li faros en la vivo, se ĉiuj lin rigardos kiel viron neseriozan, nur
 
@@ -366,7 +355,7 @@ Post longa kiso de la patrino la studento forveturis Moskvon. Urbego vasta. Univ
 
 Malriĉe loĝis la junulo. Per lecionoj li gajnetis iom. Sed malfacile juna hebreo trovas eĉ okazojn por instrui. Li ankaŭ verketis iom por gazeto, Moskovskie Viedomoŝti. Hejme la gepatroj time zorgis. ”Nur dek naŭ rublojn mi elspezas en monato”, li skribis por ilin trankviligi. Sed kiel li sin nutris!
 
-Konscience li studadis medicinon. Ankaŭ li kliniĝis siavi-ce super korpoj de mortintoj en la dissekca ĉambrego. Simpatie li malkovris la internan meąnismon de la homa formo.
+Konscience li studadis medicinon. Ankaŭ li kliniĝis siavi-ce super korpoj de mortintoj en la dissekca ĉambrego. Simpatie li malkovris la internan meĥnismon de la homa formo.
 
 Eĉ tie lin sekvis lia revo. ĉu ne similaj estas ĉiuj homoj, kun samaj organoj, samaj bezonoj, samaj timoj kaj deziroj dum la vivo? ĉu lingvaj aŭ koloraj diferencoj ŝanĝas tion? Malkono inter gentoj devus ĉesi.
 
@@ -495,10 +484,7 @@ obstina pri la celo. i simbolis revon de multaj koroj nekonataj. Tial ĝi influi
 
 Nacia literaturo komenciĝas ĝenerale per milita poemaro.
 
-ian stilon kaj spiriton signas fama kantisto pri bataloj. Oka-35
-
-
-Paĝo el kajero Zamenhofa kun rusa traduko, 1881
+ian stilon kaj spiriton signas fama kantisto pri bataloj. OkaPaĝo el kajero Zamenhofa kun rusa traduko, 1881
 
 
 zis male por lingvo Zamenhofa. En pacaj kantoj ĝi eliris al publiko. Pri homa refratiĝo ankaŭ skribis la sekvantoj de la Majstro.
@@ -650,7 +636,7 @@ Samtempe la maldolĉo de la eksteraj cirkonstancoj returmentis la doktoron. Klie
 
 La edzino reveturis Kovnon en loĝejon de la gepatroj. Dume la juna okulisto denove serĉis praktikadon en alia loko. En
 
-˘erson, apud Nigra Maro, li klopodis sensukcese. En ambaŭ retroviĝis en la ĉefurbo pola.
+Ĥerson, apud Nigra Maro, li klopodis sensukcese. En ambaŭ retroviĝis en la ĉefurbo pola.
 
 
 tisto, laŭ deziro de la samideanoj. Preskaŭ ĉiuj estis malriĉuloj, kaj nur cento pagis la abonprezon. Post kelka tempo li forspezis ĉiujn fortojn kaj rimedojn siajn. Kun edzino kaj infanoj li troviĝis en premanta malfacilo. uste tiam tre malsanis la patrino, kiun li amis el la tuta koro. ĉagreno lin sufokis. ĉio ŝajnis nigre malespera. La sorto minacis senigi lin je
@@ -782,7 +768,7 @@ la paroloj. De lipoj al oreloj. De Svedoj al Italoj. Falis, falis muroj inter la
 
 Benite jam venis vespero. Sur la stratoj ekmallumis. En la kongresejon ĉiu nun eniris por la malferma kunsido. Rapidis alkurantoj. El hoteloj. El haveno. El stacidomo rekte kun va-lizoj en la mano. La teatro de la urbeto jam pleniĝis. Tro malgranda la ĉambrego. Milo da samideanoj premiĝis tie. De
 
-partero al balkono zumadis Esperanto. Preskaŭ neniu vidis jam Zamenhof. Plej multaj konis lin nur per la genia verko, per mallonga letereto; ame konservata en ar˛ivoj de la grupo, aŭ per portreto pendigita ĉe lamuro de la sidejo. ĉiu sciis ja parkere liajn versojn kuraĝigajn:
+partero al balkono zumadis Esperanto. Preskaŭ neniu vidis jam Zamenhof. Plej multaj konis lin nur per la genia verko, per mallonga letereto; ame konservata en arĥivoj de la grupo, aŭ per portreto pendigita ĉe lamuro de la sidejo. ĉiu sciis ja parkere liajn versojn kuraĝigajn:
 
 Tra densa mallumo briletas la celo
 
@@ -1217,7 +1203,7 @@ Jam antaŭ li, en 1888, Amerika Filozofa Societo studis la 1 Vidu L’Espéranti
 
 (prezidanto L. de Beaufront), kaj nur al tiu ĉi komitato, oni nepre devas sin turni pri ĉio, kio koncernas propagandon. Al ĝi, kaj nur al ĝi sole, apartenas la devo kaj la rajto gvidi nian propagandon.”
 
-(Substrekis kaj subskribis L. de Beaufront, prezidanto. ) 2 Tiun kontrakton mi legis mem en ar˛ivoj de familio Zamenhof.
+(Substrekis kaj subskribis L. de Beaufront, prezidanto. ) 2 Tiun kontrakton mi legis mem en arĥivoj de familio Zamenhof.
 
 3 Aldono alla Dua Libro, 1888. Pri tiu ĉi temo kaj pri malsamaj tendencoj inter Zamenhof kaj de Beaufront, vidu pli detalajn studojn en Historio de la lingvo Esperanto (Edm. P. ), Unua parto, enevo 1912.
 
@@ -1250,7 +1236,7 @@ Ne! tio estus nek saĝa, nek necesa. Sufiĉus, ke la Lingva Komitato rekomendu l
 
 VERKISTO
 
-Tiu sama gusto je vivo kaj flekseblo retroviĝas ankaŭ en la stilo Zamenhofa. Li ne estis ęmiisto, astronomo, matematikisto, aŭ eĉ nur lingvisto, teorie diskutanta ĉe komitato.
+Tiu sama gusto je vivo kaj flekseblo retroviĝas ankaŭ en la stilo Zamenhofa. Li ne estis ĥmiisto, astronomo, matematikisto, aŭ eĉ nur lingvisto, teorie diskutanta ĉe komitato.
 
 Li estis verkisto. De la frua infaneco li montriĝis jam poeta.
 
@@ -1612,7 +1598,7 @@ Popolo popolon atakas kruele,
 
 Frat’ fraton atakas ŝakale.
 
-Tiuj versoj eądis en la memoro Zamenhofa dum oktaga
+Tiuj versoj eĥdis en la memoro Zamenhofa dum oktaga
 
 reveturado al Varsovio, senpaka, senseĝa, senmanĝa,
 
@@ -1683,7 +1669,7 @@ Vespere, la 1-an de , la ĉielo ruĝe fajris ĉirkaŭ Varsovio. Forirante, la Ru
 
 Mizero, malsato, malvarmo regis en la stratoj. Miloj da infanoj mortis. Longaj sekvantaroj da virinoj atendis sur trotuaro antaŭ supa disdonejo. Mankis pano.
 
-Al Zamenhof aero mankis eĉ pli. Por lin savi, la edzino lin devigis transloki la loĝejon apud ardeno Saksa. ĉe Krolev-ska 41, lastfoje mi lin vidis en . Li parolis mallaŭte. Li spiris pene. Lia filo Adamo anstataŭis lin kiel okulisto ĉe la strato Dzika. Sed li bedaŭris, ke li forlasis la tieajn malriĉulojn. Li sin sentis hejme nur inter ili. Lia frato Aleksand-ro ĵus mortis malproksime. Lia filino Sofio forestis en ˘arkov, kiel kuracistino. Leteroj jam ne venis pro milito. ĉagreno lin premis. Patre li suferis pro la morto de multegaj Esperantistoj.
+Al Zamenhof aero mankis eĉ pli. Por lin savi, la edzino lin devigis transloki la loĝejon apud ardeno Saksa. ĉe Krolev-ska 41, lastfoje mi lin vidis en . Li parolis mallaŭte. Li spiris pene. Lia filo Adamo anstataŭis lin kiel okulisto ĉe la strato Dzika. Sed li bedaŭris, ke li forlasis la tieajn malriĉulojn. Li sin sentis hejme nur inter ili. Lia frato Aleksand-ro ĵus mortis malproksime. Lia filino Sofio forestis en Ĥarkov, kiel kuracistino. Leteroj jam ne venis pro milito. ĉagreno lin premis. Patre li suferis pro la morto de multegaj Esperantistoj.
 
 ”Kial ili, kaj ne mi?” — li demandis. Pri juna kaj fervora Bo-lingbroke Mudie li aludis ofte, vespere ĉe la kameno. Sur la muroj estis ĉie memoraĵoj de la kongresoj, Bulonjo, Kembriĝo, ĝojaj tagoj. Ankaŭ tie staris portreto de la amiko, maljuna kaj fidela, Moscheles.
 

@@ -76,14 +76,14 @@ La pastro havis la profundajn okulojn de poeto kaj la firman, rondan mentonon de
 
 La homoj en la preĝejo sentis strangan subiĝemon, kiam ili vidis lin tia. Pli ofte ili vidis lin ŝanceliĝe veni el la drinkejo en akompano de gajaj kamaradoj, tiaj kiel Beerencreutz, la kolonelo kun la densaj, blankaj lipharoj, kaj la forta kapitano Kristian Bergh.
 
-Li drinkis tiel terure, ke li dum pluraj semajnoj ne povis plenumi sian oficon, kaj la paro˛o devis plendi pri li, unue ĉe lia ĉerfparoęstro1 kaj poste ĉe la episkopo kaj la konsistorio.
+Li drinkis tiel terure, ke li dum pluraj semajnoj ne povis plenumi sian oficon, kaj la paroĥo devis plendi pri li, unue ĉe lia ĉerfparoĥstro1 kaj poste ĉe la episkopo kaj la konsistorio.
 
-Nun la episkopo venis al la paro˛o por esplori kaj inspekti. Li 1 ĉefparoęstro — paroęstro, kiu havas certan superecon super la pastroj en kelkaj paro˛oj.
+Nun la episkopo venis al la paroĥo por esplori kaj inspekti. Li 1 ĉefparoĥstro — paroĥstro, kiu havas certan superecon super la pastroj en kelkaj paroĥoj.
 
 
 sidis en la absido kun ora kruco sur la brusto, lernejaj pastroj2
 
-el Karlstad3 kaj pastroj el la najbaraj paro˛oj sidis ĉirkaŭ li.
+el Karlstad3 kaj pastroj el la najbaraj paroĥoj sidis ĉirkaŭ li.
 
 Tute sendube la pastro en sia konduto transiris la perme-seblajn limojn. Tiam, en la tria jardeko de la deknaŭa jarcento, oni estis tolerema rilate al drinkado, sed tiu viro preterlasis sian oficon pro drinkado, kaj nun li perdos ĝin.
 
@@ -121,9 +121,7 @@ ebria en la domon de ilia Dio. Ho, tiuj homoj, ĉu ili havis, ĉu ili kredis hav
 
 Li finlegis la enkondukon kaj ekgenuis por preĝi Patronian.
 
-Estis senspire silente en la preĝejo dum la preĝo. Sed subite la pastro per ambaŭ manoj firmprene kaptis la rubandojn, per kiuj la pastra mantelo estis surfiksita. ŝajnis al li, ke la tuta aŭskultantaro kun la episkopo kiel la unua ŝteliras sur la ka-tedran ŝtuparon por ŝiri la mantelon de li. Li staris surgenue kaj ne turnis la kapon, sed li sentis, kiel ili ŝiras, kaj li vidis ilin tute klare, la episkopon kaj la lernejajn pastrojn, la ĉefparo˛-
-
-estrojn, la preĝejprizorgantojn kaj la tutan aŭskultantaron en longa vico, ŝiri kaj tiri por malfiksi lian mantelon. Kaj li plenvive imagis, kiel ĉiuj fervoraj ŝirantoj falos unu sur la alian kaj malsupren sur la ŝtuparo, kiam malfiksiĝos la mantelo. Kaj falos ankaŭ ĉiuj en la vico tie malsupre, kiuj ne trovis lokon por tiri la mantelon sed nur la baskojn de la antaŭstarantoj.
+Estis senspire silente en la preĝejo dum la preĝo. Sed subite la pastro per ambaŭ manoj firmprene kaptis la rubandojn, per kiuj la pastra mantelo estis surfiksita. ŝajnis al li, ke la tuta aŭskultantaro kun la episkopo kiel la unua ŝteliras sur la ka-tedran ŝtuparon por ŝiri la mantelon de li. Li staris surgenue kaj ne turnis la kapon, sed li sentis, kiel ili ŝiras, kaj li vidis ilin tute klare, la episkopon kaj la lernejajn pastrojn, la ĉefparoĥestrojn, la preĝejprizorgantojn kaj la tutan aŭskultantaron en longa vico, ŝiri kaj tiri por malfiksi lian mantelon. Kaj li plenvive imagis, kiel ĉiuj fervoraj ŝirantoj falos unu sur la alian kaj malsupren sur la ŝtuparo, kiam malfiksiĝos la mantelo. Kaj falos ankaŭ ĉiuj en la vico tie malsupre, kiuj ne trovis lokon por tiri la mantelon sed nur la baskojn de la antaŭstarantoj.
 
 Genuante tie li vidis tion tiel klare, ke li devis rideti, sed samtempe malvarma ŝvito venis sur lian frunton. Tio ĉi tamen estis tro terura.
 
@@ -146,11 +144,11 @@ Li estis homo de la inspiro. Li forlasis la skribitan, la pensoj venis al li kie
 
 Dum la fajrolango de la inspiro flamis super li, li parolis, sed kiam ĝi estingiĝis kaj la tegmento malleviĝis sur la preĝejon kaj la planko ree venis supren el tre, tre granda profundo, tiam li klinis sin kaj ploris, ĉar li pensis, ke la vivo donis al li sian plej bonan horon, kaj nun ĝi jam pasis.
 
-Post la diservo okazis inspektado kaj kunveno de la ekle-zia konsilantaro. La episkopo demandis la paroąnojn, ĉu ili havas plendojn kontraŭ sia pastro.
+Post la diservo okazis inspektado kaj kunveno de la ekle-zia konsilantaro. La episkopo demandis la paroĥnojn, ĉu ili havas plendojn kontraŭ sia pastro.
 
 La pastro ne estis plu kolera kaj spitema kiel antaŭ la prediko. Nun li hontis kaj klinis la kapon. Ho, ĉiuj aĉaj historioj pri brando, kiuj nun venos!
 
-Sed ne venis. Estis tute silente ĉirkaŭ la granda tablo en la paroą kunvenejo.
+Sed ne venis. Estis tute silente ĉirkaŭ la granda tablo en la paroĥ kunvenejo.
 
 La pastro levis la rigardon: unue al la sakristiano, ne, li silentis, poste al la aplombaj bienuloj kaj uzinestroj. ĉiuj silentis. Ili forte kunpremis la lipojn kaj iom ĝenite rigardis sur la tablon.
 
@@ -175,7 +173,7 @@ Ne ekzistis akuzantoj, ne povis ekzisti juĝanto.
 
 La pastro sentis, kiel la koro plivastiĝas, kiel facile la sango fluas tra la vejnoj. Li ne iras plu inter malamikoj, li gajnis ilin, kiam li tute ne pensis pri tio, li estos pastro ankaŭ estonte!
 
-Post la inspektado la episkopo, la lernejaj pastroj, la ĉefparoęstroj kaj la plej eminentaj paroąnoj tagmanĝis en la pastrodomo.
+Post la inspektado la episkopo, la lernejaj pastroj, la ĉefparoĥstroj kaj la plej eminentaj paroĥnoj tagmanĝis en la pastrodomo.
 
 Unu el la najbaraj sinjorinoj transprenis la festaranĝojn, ĉar la pastro estis fraŭlo. ŝi aranĝis ĉion en la plej bona maniero, kaj jen li ekvidis, ke la pastrodomo ne estas tiel terura.
 
@@ -240,7 +238,7 @@ Li, super kiu flamis la fajrolango de inspiro, li, kiu parolis pri la gloro de D
 
 En la mateno la pastro estis for de la pastrodomo. ŝajnis al li sensence resti por defendi sin. Dio mokis lin. Dio ne volis helpi lin. Li sciis, ke oni eksigos lin. Dio volis. Estis same bone tuj foriri.
 
-Tio okazis en malproksima paro˛o de okcidenta Vermlando en la komenco de la tria jardeko de la deknaŭa jarcento.
+Tio okazis en malproksima paroĥo de okcidenta Vermlando en la komenco de la tria jardeko de la deknaŭa jarcento.
 
 Tio estis la unua malfeliĉo, kiu okazis al Gösta Berling; sed ne estis la lasta.
 
@@ -251,7 +249,7 @@ II. La almozulo
 
 En malvarma decembrotago almozulo supreniris sur la deklivoj de Broby. Li estis vestita per plej aĉaj ĉifonoj, kaj la ŝuoj estis tiel eluzitaj, ke la malvarma neĝo malsekigis liajn piedojn.
 
-Löven estas longa, mallarĝa lago en Vermlando, kiu kelklo-ke estas kunpremita en longajn, mallarĝajn akvokolojn. Norde de ĝi etendas sin al la finnaj5 arbaroj, sude ĝis la proksimo de Venern. Pluraj paro˛oj kuŝas sur ĝiaj bordoj, sed Bro estas la plej granda kaj riĉa. i okupas grandan parton de la bordoj kaj sur la orienta flanko kaj sur la okcidenta, sed okcidente kuŝas la plej grandaj bienoj, tiaj kiel Ekeby kaj Björne, vaste famaj pro riĉo kaj beleco, kaj la granda vilaĝo Broby kun gastejo, juĝejo, prokurora loĝejo, pastrodomo kaj foirejo.
+Löven estas longa, mallarĝa lago en Vermlando, kiu kelklo-ke estas kunpremita en longajn, mallarĝajn akvokolojn. Norde de ĝi etendas sin al la finnaj5 arbaroj, sude ĝis la proksimo de Venern. Pluraj paroĥoj kuŝas sur ĝiaj bordoj, sed Bro estas la plej granda kaj riĉa. i okupas grandan parton de la bordoj kaj sur la orienta flanko kaj sur la okcidenta, sed okcidente kuŝas la plej grandaj bienoj, tiaj kiel Ekeby kaj Björne, vaste famaj pro riĉo kaj beleco, kaj la granda vilaĝo Broby kun gastejo, juĝejo, prokurora loĝejo, pastrodomo kaj foirejo.
 
 Broby kuŝas sur kruta deklivo. La almozulo jam preteriris la gastejon, kiu kuŝas ĉe la piedo de la deklivo, kaj penadis supren al la pastrodomo, kiu kuŝas plej supre.
 
@@ -722,7 +720,7 @@ Multaj el ili estis pretaj forkuri en teruro, sed baldaŭ ili komprenis, ke la k
 
 Ho, kavaliroj, kavaliroj, kiu el vi nun memoras, ke estas kristnaska nokto? Nun anĝeloj kantas por la paŝtistoj sur la kampoj. Nun la kuŝantaj infanoj maltrankvilas pro tio, ke ili eble ne vekiĝos ĝis la belega frumatena solenaĵo en la preĝejo.
 
-Baldaŭ estos tempo bruligi la kandelojn en la preĝejo de Bro, kaj malproksime en arbara hejmo la junulo vespere pretigis rezinplenan torĉon, per kiu li lumos por sia knabino sur la vojo al la preĝejo. En ĉiuj hejmoj la mastrino metis branĉkandelojn en la fenestrojn, ili estas pretaj por bruligo, kiam la preĝejvizitantoj preteriros. En la dormo la sakristiano ekkantas la kristnaskajn psalmojn, kaj la maljuna ĉefparoęstro en sia lito esploras, ĉu lia voĉo ankoraŭ sufiĉas por kanti: ”Gloro al Dio en la supera alto, sur la tero paco, inter homoj Di-favoro!”
+Baldaŭ estos tempo bruligi la kandelojn en la preĝejo de Bro, kaj malproksime en arbara hejmo la junulo vespere pretigis rezinplenan torĉon, per kiu li lumos por sia knabino sur la vojo al la preĝejo. En ĉiuj hejmoj la mastrino metis branĉkandelojn en la fenestrojn, ili estas pretaj por bruligo, kiam la preĝejvizitantoj preteriros. En la dormo la sakristiano ekkantas la kristnaskajn psalmojn, kaj la maljuna ĉefparoĥstro en sia lito esploras, ĉu lia voĉo ankoraŭ sufiĉas por kanti: ”Gloro al Dio en la supera alto, sur la tero paco, inter homoj Di-favoro!”
 
 Ho, kavaliroj, pli bone estus por vi en tiu ĉi nokto ripozi en viaj litoj ol interrilati kun la princo de malbono!
 
@@ -766,7 +764,7 @@ La kavaliroj demandas, kien li intencas iri, kaj li respondas, ke la nobla major
 
 Tiam la kavaliroj tre ekmiras.
 
-Severa kaj taŭga sinjorino ŝi estas, la majorino en Ekeby. ŝi portas unu kaj duonan hektolitron da sekalo sur siaj larĝaj ŝultroj. ŝi akompanas la ferŝtonan transporton de la mineja regiono sur la longa vojo al Ekeby. Kiel transportisto ŝi dormas sur fojneja planko kun sako sub la kapo. En la vintro ŝi povas gardi karbigstakon, en la somero akompani flostrunka-ron suden sur Löven. Aplomba sinjorino ŝi estas. ŝi blasfemas kiel stratknabo kaj kiel reĝo regas siajn sep uzinojn kaj la bienojn de la najbaroj, regas sian propran paro˛on kaj la najba-rajn, jes, la tutan belan Vermlandon. Sed por senhejmaj kavaliroj ŝi estis kiel patrino, kaj tial ili fermis siajn orelojn, kiam la kalumnio flustris al ili, ke ŝi kontraktis kun la diablo.
+Severa kaj taŭga sinjorino ŝi estas, la majorino en Ekeby. ŝi portas unu kaj duonan hektolitron da sekalo sur siaj larĝaj ŝultroj. ŝi akompanas la ferŝtonan transporton de la mineja regiono sur la longa vojo al Ekeby. Kiel transportisto ŝi dormas sur fojneja planko kun sako sub la kapo. En la vintro ŝi povas gardi karbigstakon, en la somero akompani flostrunka-ron suden sur Löven. Aplomba sinjorino ŝi estas. ŝi blasfemas kiel stratknabo kaj kiel reĝo regas siajn sep uzinojn kaj la bienojn de la najbaroj, regas sian propran paroĥon kaj la najba-rajn, jes, la tutan belan Vermlandon. Sed por senhejmaj kavaliroj ŝi estis kiel patrino, kaj tial ili fermis siajn orelojn, kiam la kalumnio flustris al ili, ke ŝi kontraktis kun la diablo.
 
 Do ili demandas kun granda miro, kian kontrakton ŝi faris kun li.
 
@@ -900,7 +898,7 @@ En alia loko ol Ekeby ili ne povas vivi.
 
 Sed ĉe la kavaliroj estas malgaje. ĉu ne estus dece, ke tiuj, kiuj pro la majorino iros en la inferon, rajtus sidi ĉe la sama tablo kiel ŝiaj aliaj gastoj? Kia abomena aranĝo meti tiun tablon en la fornangulon! ĉu kavaliroj ne indas kunesti kun altranguloj!
 
-La majorino fieras pro tio, ke ŝi sidas inter la grafo en Borg kaj la ĉefparoęstro en Bro. La kavaliroj profunde klinas siajn kapojn kiel forpelitaj infanoj. Dume revekiĝas ĉe ili la pensoj de la nokto.
+La majorino fieras pro tio, ke ŝi sidas inter la grafo en Borg kaj la ĉefparoĥstro en Bro. La kavaliroj profunde klinas siajn kapojn kiel forpelitaj infanoj. Dume revekiĝas ĉe ili la pensoj de la nokto.
 
 Kiel timemaj gastoj venas la gajaj spritaĵoj kaj la ridigaj mensogoj al la tablo en la fornangulo. Tie la kolero kaj la promesoj de la pasinta nokto ekvivas en la cerboj. Sinjoro Julius ja povas kredigi al la forta kapitano, Kristian Bergh, ke la rostitaj tetraoj, kiujn oni nun donas ĉe la granda tablo, ne sufiĉos al ĉiuj gastoj, sed tio ne vekas ĝojon.
 
@@ -1036,7 +1034,7 @@ Sento de malforto ekregas la majorinon. ŝi retiras sin ĝis la pordo, kaj li se
 
 ”Oni malakceptu vin, kiel vi malakceptis min, la vojo estu via hejmo, fojnstako via lito! Do tamen tio okazos. Okazos!”
 
-Estis la bona, maljuna ĉefparoęstro en Bro kaj la leĝisto en Munkerud, ili nun iris al majoro Samzelius kaj provis trankviligi lin. Ili diris al li, ke estus plej bone por li ne atenti pri tiuj malnovaj historioj, lasi ĉion esti tia, kia ĝi estas, forgesi kaj pardoni.
+Estis la bona, maljuna ĉefparoĥstro en Bro kaj la leĝisto en Munkerud, ili nun iris al majoro Samzelius kaj provis trankviligi lin. Ili diris al li, ke estus plej bone por li ne atenti pri tiuj malnovaj historioj, lasi ĉion esti tia, kia ĝi estas, forgesi kaj pardoni.
 
 Li forskuas la mildajn manojn de sia ŝultro. Estis terure proksimiĝi al li same kiel ĵus al Kristian Bergh.
 
@@ -1156,7 +1154,7 @@ En tiu tempo, kaj tio okazis antaŭ preskaŭ sesdek jaroj, loĝis en Borg juna g
 
 Invito venis ankaŭ al Ekeby, sed troviĝis, ke Gösta Berling, kiun ili nomis ”la poeto”, la sola el ĉiuj, kiuj tiujare festis kristnaskon tie, havis emon veturi al la balo.
 
-Borg kaj Ekeby ambaŭ kuŝas ĉe la longa lago Löven sed sur kontraŭaj bordoj. Borg kuŝis en la paro˛o Svartsjö, Ekeby en Bro. Kiam oni ne povas veturi sur la lago, estas kelkmejla veturo de Ekeby al Borg.
+Borg kaj Ekeby ambaŭ kuŝas ĉe la longa lago Löven sed sur kontraŭaj bordoj. Borg kuŝis en la paroĥo Svartsjö, Ekeby en Bro. Kiam oni ne povas veturi sur la lago, estas kelkmejla veturo de Ekeby al Borg.
 
 Por tiu festo la maljunaj sinjoroj ekipis la malriĉan Göstan Berling, kvazaŭ li estus filo de reĝo kaj devus reprezenti la gloron de reĝa regno.
 
@@ -1571,7 +1569,7 @@ Batalĉevalo, batalĉevalo!
 
 Diru, ke vi amas la trumpetan sonon, kiu logas vin al galopo, eĉ se la fera ligĉeno vundas vian piedon ĝissange!
 
-24 Gitanas — hispana vorto, elp. ˛itanas. Ciganinoj.
+24 Gitanas — hispana vorto, elp. ĥitanas. Ciganinoj.
 
 
 SESA ĈAPITRO
@@ -1627,7 +1625,7 @@ Silentu, tio ne estis ŝia kulpo, neniel ŝi intencis! Kulpis la balkono, la lun
 
 ĉio tio, kio alportis tiom da malfeliĉo, tamen estis farita en granda bonintenco. Sinjoro Julius, kiu komprenis ĉion, aranĝis scenbildon speciale por ke Marianne brilu en plena gloro.
 
-En la teatro, aranĝita en la granda salono de Ekeby, sidis la cent gastoj kaj vidis sur la scenejo la flavan lunon de Hispanujo moviĝi sur malhela nokta ĉielo. Iu Don Juan venis ŝtelire sur strato en Sevilla kaj haltis sub hederokovrita balkono. Li estis vestita kiel mona˛o, tamen oni vidis broditan manumon iom elstari sub la maniko kaj brilan spadpinton sub la rando de la kapoto.
+En la teatro, aranĝita en la granda salono de Ekeby, sidis la cent gastoj kaj vidis sur la scenejo la flavan lunon de Hispanujo moviĝi sur malhela nokta ĉielo. Iu Don Juan venis ŝtelire sur strato en Sevilla kaj haltis sub hederokovrita balkono. Li estis vestita kiel monaĥo, tamen oni vidis broditan manumon iom elstari sub la maniko kaj brilan spadpinton sub la rando de la kapoto.
 
 La maskito ekkantis:
 
@@ -1678,7 +1676,7 @@ perfidas vin tintanta spron’
 
 kaj via longa glav’.”
 
-Je tiuj vortoj la mona˛o ĵetis sian maskaĵon, kaj Gösta Berling staris sub la balkono en kavalirkostumo el silko kaj oro.
+Je tiuj vortoj la monaĥo ĵetis sian maskaĵon, kaj Gösta Berling staris sub la balkono en kavalirkostumo el silko kaj oro.
 
 Li ne atentis pri la averto de la belulino, tute male grimpis supren laŭ unu el la balkonaj kolonoj, svingis sin trans la balustradon kaj laŭ la programo de sinjoro Julius, ekgenuis an-taŭ la piedoj de la bela Marianne.
 
@@ -2495,9 +2493,7 @@ La malgranda Faber volas kuri al la prokuroro Scharling por akuzi la sakristiano
 
 Tiam la malgranda Faber trankviliĝas kaj invitas la majoron al sia hejmo por manĝi porkaĵkolbason kaj trinki mu-mon29.
 
-La majoro akompanas lin, ĉar li pensas, ke la orgenisto certe havas preĝejan ŝlosilon hejme, kaj ili iras supren sur la al-taĵo, kie staras la preĝejo de Bro kun la domoj de ĉefparo˛-
-
-estro, sakristiano kaj orgenisto ĉirkaŭ si.
+La majoro akompanas lin, ĉar li pensas, ke la orgenisto certe havas preĝejan ŝlosilon hejme, kaj ili iras supren sur la al-taĵo, kie staras la preĝejo de Bro kun la domoj de ĉefparoĥestro, sakristiano kaj orgenisto ĉirkaŭ si.
 
 ”Pardonu, pardonu!” diras la malgranda Faber, kiam li kaj la majoro enpaŝas en lian hejmon. ”Ne estas tute en ordo tie ĉi hodiaŭ. Ni laboris, mia fratino kaj mi. Ni buĉis kokon.”
 
@@ -2583,7 +2579,7 @@ La sakristiano celas, Dio helpu, celas kvazaŭ li intencus faligi la grandan urs
 
 Sed kiel ajn li celis, la urso falas. Estas tiel, kiam oni pafas per arĝenta kuglo. Oni trafas la koron de la urso, eĉ se oni celas al la Karla veturilo.
 
-Tuj poste homoj elkuras el ĉiuj najbaraj domoj kaj demandas, kio okazis, ĉar neniam pafo tondris pli forte ol tiu kaj vekis pli multe da dormantaj e˛oj, kaj oni tre laŭdas la sakristianon, ĉar la urso estis vera plago.
+Tuj poste homoj elkuras el ĉiuj najbaraj domoj kaj demandas, kio okazis, ĉar neniam pafo tondris pli forte ol tiu kaj vekis pli multe da dormantaj eĥoj, kaj oni tre laŭdas la sakristianon, ĉar la urso estis vera plago.
 
 La malgranda Faber ankaŭ elvenas, sed nun majoro Fuehs kruele elreviĝas. Jen staras la sakristiano kovrita de honoro, kaj krome li savis la bovinojn de Faber, sed la malgranda orgenisto estas nek kortuŝita nek danka. Li ne etendas siajn brakojn al li kaj ne salutas lin kiel bofraton kaj heroon.
 
@@ -3006,7 +3002,7 @@ La lakeo elvenis.
 
 ”ĉiuj. Kiu ne partoprenas pro la urso, verŝajne kuniras pro la kunportita manĝaĵo.”
 
-La uzinposedanto ridis tiel, ke e˛is sur la silenta korto. Li donis al la lakeo taleron pro la respondo.
+La uzinposedanto ridis tiel, ke eĥis sur la silenta korto. Li donis al la lakeo taleron pro la respondo.
 
 ”Diru al mia filino, ke mi venis por veturigi ŝin hejmen. ŝi ne bezonas timi malvarmon. Mi havas kovrilsledon kaj lupopelton por volvi ĉirkaŭ ŝin.”
 
@@ -3342,7 +3338,7 @@ La patro de la juna grafino estas sveda nobelo, kiu loĝis en Italujo dum sia tu
 31 Tamburbrodaĵo — speco de brodaĵo farita sur ŝtofo streĉita per kadro (de la franca vorto tambour, brodkadro).
 
 
-Plej multe ŝatis la junan grafinon la maljunaj sinjoroj. Estis mirinde, kian sukceson ŝi trovis ĉe maljunaj sinjoroj. Kiam ili vidis ŝin en balo, oni povis esti certa, ke ĉiuj, kaj la leĝisto en Munkerud kaj la ĉefparoęstro en Bro kaj Melchior Sinclaire kaj la kapitano en Berga, en plej profunda konfidenco klarigos al siaj edzinoj, ke se ili estus renkontintaj la junan grafinon antaŭ kvardek aŭ tridek jaroj
+Plej multe ŝatis la junan grafinon la maljunaj sinjoroj. Estis mirinde, kian sukceson ŝi trovis ĉe maljunaj sinjoroj. Kiam ili vidis ŝin en balo, oni povis esti certa, ke ĉiuj, kaj la leĝisto en Munkerud kaj la ĉefparoĥstro en Bro kaj Melchior Sinclaire kaj la kapitano en Berga, en plej profunda konfidenco klarigos al siaj edzinoj, ke se ili estus renkontintaj la junan grafinon antaŭ kvardek aŭ tridek jaroj
 
 ”Nu, tiam ŝi ja ankoraŭ ne naskiĝis,” diras la maljunaj sinjorinoj.
 
@@ -3398,17 +3394,17 @@ La leĝisto fine iris al li kaj diris: ”Eble estus pli bone rajdi flanke de la
 
 La kvinan fojon li sukcesis preterpasi la branĉon.
 
-Sed tamen estas tiel, ke la juna grafino amas lin malgraŭ lia maljunula kapo. ŝi ja ne sciis, kiam ŝi vidis lin en Romo, ke li en sia propra lando portas tian martirkronon de stulteco. Tie li posedis iun brilon de juneco, kaj ili kuniĝis dum ekstreme romantikaj cirkonstancoj. Oni nur aŭdu la grafinon rakonti, kiel grafo Henrik devis forkonduki ŝin. Mona˛oj kaj kardinaloj ekkoleris pro tio, ke ŝi volas forlasi la religion de sia patrino, al kiu ŝi antaŭe apartenis, kaj fariĝi protestanto. La tuta popolaĉo estis ribelanta. La palaco de ŝia patro estis sieĝata.
+Sed tamen estas tiel, ke la juna grafino amas lin malgraŭ lia maljunula kapo. ŝi ja ne sciis, kiam ŝi vidis lin en Romo, ke li en sia propra lando portas tian martirkronon de stulteco. Tie li posedis iun brilon de juneco, kaj ili kuniĝis dum ekstreme romantikaj cirkonstancoj. Oni nur aŭdu la grafinon rakonti, kiel grafo Henrik devis forkonduki ŝin. Monaĥoj kaj kardinaloj ekkoleris pro tio, ke ŝi volas forlasi la religion de sia patrino, al kiu ŝi antaŭe apartenis, kaj fariĝi protestanto. La tuta popolaĉo estis ribelanta. La palaco de ŝia patro estis sieĝata.
 
 
-Banditoj persekutis Henrikon. La patrino kaj la fratino petis ŝin rezigni pri la edziniĝo. Sed ŝia patro ekfuriozis pro tio, ke la itala aĉularo volas malpermesi al li doni sian filinon al kiu li volas. Li ordonis al grafo Henrik forkonduki ŝin. Kaj ĉar ne estis eble por ili esti geedzigitaj hejme, sen ke oni ekscios tion, ŝi kaj Henrik ŝteliris sur apudaj stratoj kaj diversaj mallumaj vojoj al la sveda konsulejo. Kaj kiam ŝi tie cedis sian katolikan kredon kaj fariĝis protestanto, oni tuj geedzigis ilin kaj sendis ilin norden en rapide kondukata veturilo. ”Ne estis tempo por anonci la geedziĝon, vi komprenas. Tute ne estis tempo,” la juna grafino kutimas diri. ”Kaj estis ja malgaje edziniĝi en konsulejo kaj ne en unu el la belaj preĝejoj, sed alie Henrik devus rezigni pri mi. Tie sude ĉiuj estas tiel koleremaj, kaj patro kaj patrino kaj kardinaloj kaj mona˛oj, ĉiuj estas koleremaj. Pro tio ĉio devis okazi tiel sekrete, kaj se la homoj estus vidintaj nin ŝteliri de la hejmo, ili certe estus mortbatintaj nin ambaŭ nur por savi mian animon. Henrik kompreneble jam estis sub la kondamno.”
+Banditoj persekutis Henrikon. La patrino kaj la fratino petis ŝin rezigni pri la edziniĝo. Sed ŝia patro ekfuriozis pro tio, ke la itala aĉularo volas malpermesi al li doni sian filinon al kiu li volas. Li ordonis al grafo Henrik forkonduki ŝin. Kaj ĉar ne estis eble por ili esti geedzigitaj hejme, sen ke oni ekscios tion, ŝi kaj Henrik ŝteliris sur apudaj stratoj kaj diversaj mallumaj vojoj al la sveda konsulejo. Kaj kiam ŝi tie cedis sian katolikan kredon kaj fariĝis protestanto, oni tuj geedzigis ilin kaj sendis ilin norden en rapide kondukata veturilo. ”Ne estis tempo por anonci la geedziĝon, vi komprenas. Tute ne estis tempo,” la juna grafino kutimas diri. ”Kaj estis ja malgaje edziniĝi en konsulejo kaj ne en unu el la belaj preĝejoj, sed alie Henrik devus rezigni pri mi. Tie sude ĉiuj estas tiel koleremaj, kaj patro kaj patrino kaj kardinaloj kaj monaĥoj, ĉiuj estas koleremaj. Pro tio ĉio devis okazi tiel sekrete, kaj se la homoj estus vidintaj nin ŝteliri de la hejmo, ili certe estus mortbatintaj nin ambaŭ nur por savi mian animon. Henrik kompreneble jam estis sub la kondamno.”
 
 Sed la juna grafino ŝatas sian edzon ankaŭ post kiam ili venis al Borg kaj vivas pli trankvilan vivon. ŝi amas ĉe li la brilon de la malnova nomo kaj de grandfaraj prapatroj. ŝi ŝatas vidi, kiel ŝia ĉeesto moligas lian rigidecon, kaj aŭdi, kiel lia voĉo moliĝas, kiam ŝi parolas kun li. Kaj krome li ŝatas ŝin kaj dorlotas ŝin, kaj fine ŝi ja estas lia edzino. La juna grafino ne povas imagi, ke edziniĝinta virino ne ŝatu sian edzon.
 
 En certa maniero li ankaŭ respondas al ŝia idealo pri vire-co. Li estas justa kaj verama. Li neniam rompis promeson. ŝi rigardas lin kiel veran nobelon.
 
 
-La okan de marto prokuroro Scharling festas sian naskiĝotagon, kaj tiam multe da homoj veturas supren sur la deklivoj de Broby. Homoj el oriento kaj okcidento, konataj kaj nekonataj, invititaj kaj neinvititaj tiam venas al la prokurora domo. ĉiuj estas bonvenaj. Por ĉiuj estas sufiĉe da manĝaĵo kaj trinkaĵo, kaj en la balsalono estas surfiĉe da loko por dan-cemuloj el sep paro˛oj.
+La okan de marto prokuroro Scharling festas sian naskiĝotagon, kaj tiam multe da homoj veturas supren sur la deklivoj de Broby. Homoj el oriento kaj okcidento, konataj kaj nekonataj, invititaj kaj neinvititaj tiam venas al la prokurora domo. ĉiuj estas bonvenaj. Por ĉiuj estas sufiĉe da manĝaĵo kaj trinkaĵo, kaj en la balsalono estas surfiĉe da loko por dan-cemuloj el sep paroĥoj.
 
 Ankaŭ la juna grafino alvenas, kiel ŝi venas ĉien, kie oni povas atendi dancon kaj gajecon.
 
@@ -4297,7 +4293,7 @@ Li perdis la pastroveston pro drinkado. Li estis ebria en la preĝejo. Li fordri
 
 ”Eksigitan pastron!”
 
-”Ho, li estis juna, forta viro, kun bonaj scioj. Estis bona homo, se li nur lasus la drinkadon. Grafino Märta ne estis pedanta. Amuzis ŝin inciti la ĉefparoęstron kaj la helppast-ron. Tamen ŝi ordonis, ke neniu menciu al ŝiaj infanoj, pri lia pasinta vivo. Tiam ŝia filo estus perdinta la respekton al li, kaj ŝia filino ne estus tolerinta lin, ĉar ŝi estis sanktulino.
+”Ho, li estis juna, forta viro, kun bonaj scioj. Estis bona homo, se li nur lasus la drinkadon. Grafino Märta ne estis pedanta. Amuzis ŝin inciti la ĉefparoĥstron kaj la helppast-ron. Tamen ŝi ordonis, ke neniu menciu al ŝiaj infanoj, pri lia pasinta vivo. Tiam ŝia filo estus perdinta la respekton al li, kaj ŝia filino ne estus tolerinta lin, ĉar ŝi estis sanktulino.
 
 Jen li venis tien ĉi al Borg. Li haltis tuj interne de la pordo, eksidis sur la rando de la seĝo, silentis ĉe la tablo kaj fuĝis en la parkon, kiam venis vizitantoj.
 
@@ -4386,7 +4382,7 @@ Ebba Dohna ne kuraĝis mencii tion por iu, sed post tiu vespero ŝi vivis nur po
 
 Kiam la vesperruĝo malfermis la pordon de la okcidento, tiam ŝi demandis sin, ĉu li ne elpaŝos el ĝi, radianta de milda brilvibro, sekvata de milionoj da anĝeloj, kaj preterpaŝos ŝin kaj permesos al ŝi tuŝi la randon de lia mantelo.
 
-ŝi ankaŭ ŝatis pensi pri la piaj sinjorinoj, kiuj metis vualon sur sian kapon kaj neniam levis la rigardojn de la tero sed enfermis sin en la trankvilo de la grizaj mona˛inejoj en la mallumo de la ĉeletoj por povi ĉiam vidi la radiajn viziojn, kiuj aperas en la nokto de la animo.
+ŝi ankaŭ ŝatis pensi pri la piaj sinjorinoj, kiuj metis vualon sur sian kapon kaj neniam levis la rigardojn de la tero sed enfermis sin en la trankvilo de la grizaj monaĥinejoj en la mallumo de la ĉeletoj por povi ĉiam vidi la radiajn viziojn, kiuj aperas en la nokto de la animo.
 
 
 Tia ŝi kreskis, tia ŝi estis, kiam ŝi kaj la nova guvernisto renkontiĝis sur la solecaj vojetoj de la parko.
@@ -4727,7 +4723,7 @@ La folioj pendis polvokovritaj. Araneoj ludis inter la branĉetoj, kaj la burgon
 
 Kaj malofte ŝi metis sian piedon en la rozkvartalon de sinjorino Moreus, kie papilioj flirtis kaj birdoj kantis, kie odorantaj floroj sendis amsciigojn al ŝvebantaj abeloj, kie ĉio parolis pri la abomenulo.
 
-Jen venis tempo, kiam la paro˛o Svartsjö metis novan orgenon en sian preĝejon. Estis en la somero antaŭ tiu jaro, kiam la kavaliroj regis. Juna orgenkonstruisto venis tien. An-kaŭ li fariĝis luanto ĉe sinjorino Moreus, kaj ankaŭ li ricevis aloĉambreton en la subtegmentejo.
+Jen venis tempo, kiam la paroĥo Svartsjö metis novan orgenon en sian preĝejon. Estis en la somero antaŭ tiu jaro, kiam la kavaliroj regis. Juna orgenkonstruisto venis tien. An-kaŭ li fariĝis luanto ĉe sinjorino Moreus, kaj ankaŭ li ricevis aloĉambreton en la subtegmentejo.
 
 Jen li do konstruis tiun orgenon, kiu havas tiel strangajn tonojn, kies terura trombonvoĉo tiam kaj tiam eksonas meze en paca psalmo — neniu scias kial aŭ kiel — kaj plorigas la infanojn en la preĝejo dum la kristnaska frumatena diservo.
 
@@ -4841,7 +4837,7 @@ La grafino senĉese venigis ŝin al Borg. ŝi ludis komedion por ŝi kaj rakonti
 
 Jen la grafino sidis kaj rigardis kiel la seka, maldika figuro kaj la malbela kapeto de la maljuna fraŭlino konturiĝis kontraŭ la ruĝa vesperlumo kaj ŝi diris, ke la kompatinda fraŭlino similas al sentimentala kastelfraŭlino. Sed en ĉiu kanto estis parolo pri amemaj paŝtistoj kaj kruelaj paŝtistinoj, kaj la voĉo de fraŭlino Marie estis la plej sensona el ĉiuj, kaj oni povas facile kompreni, ke la grafino trovis plezuron en tia komedio.
 
-Jen fariĝis festo en Borg, kompreneble, ĉar la patrino de la grafo venis hejmen. Kaj kiel ordinare estis gaje. Tamen la societo ne estis granda. Nur paroąnoj estis invititaj.
+Jen fariĝis festo en Borg, kompreneble, ĉar la patrino de la grafo venis hejmen. Kaj kiel ordinare estis gaje. Tamen la societo ne estis granda. Nur paroĥnoj estis invititaj.
 
 La manĝosalono estis en la malsupra etaĝo, kaj post la ves-permanĝo okazis, ke la gastoj ne reiris supren sed eksidis en la ĉambroj de grafino Märta, kiuj kuŝis malantaŭ la manĝosalono. Jen la grafino kaptis la gitaron de fraŭlino Marie kaj komencis kanti por la societo. ŝi estis petola sinjorino, grafino Märta, kaj ŝi povis imiti ĉiujn homojn. Jen ŝi ekhavis la ideon
 
@@ -5967,11 +5963,11 @@ Sed neniu kuraĝis elpeli Sintramon. Li ĝenis la piecon de la homoj, sed oni tr
 
 Vane la maljuna pastro parolis pri la hela festo de la somero. Neniu aŭskultis lin. La homoj pensis nur pri la malbono kaj la malvarmo kaj pri la mistera malfeliĉo, kiun la malica uzinposedanto antaŭsignis al ili.
 
-Kiam ĉio finigis, oni vidis la maliculon elpaŝi sur la krutaĵon de la altaĵo, kie kuŝas la preĝejo de Bro. Li rigardis malsupren sur la akvokolon de Broby kaj sekvis ĝin per la okuloj ĝis Löven, preter la ĉefparoęstra domo kaj la tri terlangoj de la okcidenta bordo. Oni vidis kiel li pugnis la manon kaj skuis ĝin al la akvokolo kaj ĝiaj verdantaj bordoj. Poste liaj rigardoj glitis suden al malsupra Löven ĝis la bluaj terlangoj, kiuj ŝajnas bari la lagon. Kaj norden ili flugis mejlovaste preter Gurlita al Björnidet, kie la lago finiĝas. Li rigardis okcidenten kaj orienten, kie la longaj montoj borderas la valon, kaj ree li pugnis la manon. Kaj ĉiu sentis, ke se li havus faskon da fulmoj en sia dekstra mano, li en sovaĝa ĝojo disĵetus ilin sur la kvietan landon kaj disvastigus ĝemon kaj morton tiel malproksimen, kiel li povus. ĉar tiel li kutimigis sian koron al malbono, ke li trovis plezuron nur en malfeliĉo. Iom post iom li instruis al si ami ĉion malbelan kaj aĉan. Li estis pli freneza ol la plej furioza frenezulo, sed tion neniu komprenis.
+Kiam ĉio finigis, oni vidis la maliculon elpaŝi sur la krutaĵon de la altaĵo, kie kuŝas la preĝejo de Bro. Li rigardis malsupren sur la akvokolon de Broby kaj sekvis ĝin per la okuloj ĝis Löven, preter la ĉefparoĥstra domo kaj la tri terlangoj de la okcidenta bordo. Oni vidis kiel li pugnis la manon kaj skuis ĝin al la akvokolo kaj ĝiaj verdantaj bordoj. Poste liaj rigardoj glitis suden al malsupra Löven ĝis la bluaj terlangoj, kiuj ŝajnas bari la lagon. Kaj norden ili flugis mejlovaste preter Gurlita al Björnidet, kie la lago finiĝas. Li rigardis okcidenten kaj orienten, kie la longaj montoj borderas la valon, kaj ree li pugnis la manon. Kaj ĉiu sentis, ke se li havus faskon da fulmoj en sia dekstra mano, li en sovaĝa ĝojo disĵetus ilin sur la kvietan landon kaj disvastigus ĝemon kaj morton tiel malproksimen, kiel li povus. ĉar tiel li kutimigis sian koron al malbono, ke li trovis plezuron nur en malfeliĉo. Iom post iom li instruis al si ami ĉion malbelan kaj aĉan. Li estis pli freneza ol la plej furioza frenezulo, sed tion neniu komprenis.
 
-Poste strangaj diroj iris tra la lando. Oni diris, ke kiam la pedelo venis por fermi la preĝejon, rompiĝis la alo de la ŝlosilo, ĉar en la seruro estis enmetita forte kunfaldita papero. Li donis ĝin al la ĉefparoęstro. Kiel oni povas kompreni, tio estis skribaĵo intencita por estaĵo en la alia mondo.
+Poste strangaj diroj iris tra la lando. Oni diris, ke kiam la pedelo venis por fermi la preĝejon, rompiĝis la alo de la ŝlosilo, ĉar en la seruro estis enmetita forte kunfaldita papero. Li donis ĝin al la ĉefparoĥstro. Kiel oni povas kompreni, tio estis skribaĵo intencita por estaĵo en la alia mondo.
 
-Oni flustris pri tio, kio estis skribita tie. La ĉefparoęstro bruligis la paperon, sed la pedelo rigardis, kiam la diablaĵo brulis. La literoj brilis klare ruĝaj sur nigra fono. Li ne povis ne legi. Li legis, oni diris, ke la maliculo volas dezertigi la landon tiel vaste, kiel la preĝejturo de Bro estas videbla. Li volas vidi, ke la arbaro kaŝos la preĝejon. Li volas vidi, ke urso kaj vulpo loĝos en la homaj loĝejoj. La kampoj kuŝos nekul-turitaj, kaj nek hundo nek koko estos aŭdeblaj en tiuj regionoj. La maliculo volis servi sian sinjoron kaŭzante malbonon al ĉiu homo. Tio estis lia promeso.
+Oni flustris pri tio, kio estis skribita tie. La ĉefparoĥstro bruligis la paperon, sed la pedelo rigardis, kiam la diablaĵo brulis. La literoj brilis klare ruĝaj sur nigra fono. Li ne povis ne legi. Li legis, oni diris, ke la maliculo volas dezertigi la landon tiel vaste, kiel la preĝejturo de Bro estas videbla. Li volas vidi, ke la arbaro kaŝos la preĝejon. Li volas vidi, ke urso kaj vulpo loĝos en la homaj loĝejoj. La kampoj kuŝos nekul-turitaj, kaj nek hundo nek koko estos aŭdeblaj en tiuj regionoj. La maliculo volis servi sian sinjoron kaŭzante malbonon al ĉiu homo. Tio estis lia promeso.
 
 Kaj la homoj atendis la estontecon dum silenta malespero, ĉar ili sciis, ke la potenco de la maliculo estas granda, ke li malamas ĉion vivan, ke li volas vidi la sovaĝejon invadi la valon, ke li volonte prenus peston, malsaton aŭ militon en sian servon por forpeli ĉiun, kiu amas la bonan, ĝojodonan laboron.
 
@@ -6151,7 +6147,7 @@ La almozulo rigardas ŝin, vidas ŝin antaŭ siaj okuloj transformiĝi de dudek 
 
 En la posta momento la peza kaleŝo kun la velkinta sinjorineto ruliĝas malsupren sur la deklivoj al la gastejo, sed la almozulo staras tremanta kaj postrigardas ŝin. ŝajnas al li, ke li volus ekgenui por kisi la radsulkojn.
 
-Belvestita, novrazita kaj polurita, en ŝuoj kun brilaj bukoj, kun silkaj ŝtrumpoj, kun krispkolumo kaj manumoj la pastro en Broby tagmeze en la sama tago staras antaŭ la edzino de la ĉefparoęstro en Bro.
+Belvestita, novrazita kaj polurita, en ŝuoj kun brilaj bukoj, kun silkaj ŝtrumpoj, kun krispkolumo kaj manumoj la pastro en Broby tagmeze en la sama tago staras antaŭ la edzino de la ĉefparoĥstro en Bro.
 
 
 ”ŝi estas nobla fraŭlino,” li diras, ”filino de grafo, via sinjorina moŝto. ĉu vi kredas, ke mi, malriĉa homo, povas peti ŝin eniri al mi? Miaj plankoj estas nigraj, mia salono sen mebloj, la manĝoĉambra plafono estas verda de ŝimo kaj mucido.
@@ -6172,7 +6168,7 @@ Helpu min, por ke mi povu akcepti ŝin! Jen estas mono, se mono povos helpi, sed
 
 Ho, Eroso! La virinoj amas vin. Prefere ili iras cent paŝojn por vi ol unu por aliaj dioj.
 
-En la ĉefparoęstra domo de Bro oni malplenigas la ĉambrojn, malplenigas la kuirejon, malplenigas la provizejon. ĉe la ĉefparoęstra domo en Bro oni plenŝarĝas la laborveturi-lojn kaj veturigas ilin al la subpastra domo. Kiam la ĉefparoęstro revenos de la instruado al la konfirmotoj, li iros en malplenaj ĉambroj, malfermetos la kuirejan pordon por demandi pri sia tagmanĝo sed trovos neniun tie. Nek tagmanĝon, nek sinjorinon, nek servistinon! Kiu estas kulpa? Eroso tiel volis, Eroso, la ĉionreganto.
+En la ĉefparoĥstra domo de Bro oni malplenigas la ĉambrojn, malplenigas la kuirejon, malplenigas la provizejon. ĉe la ĉefparoĥstra domo en Bro oni plenŝarĝas la laborveturi-lojn kaj veturigas ilin al la subpastra domo. Kiam la ĉefparoĥstro revenos de la instruado al la konfirmotoj, li iros en malplenaj ĉambroj, malfermetos la kuirejan pordon por demandi pri sia tagmanĝo sed trovos neniun tie. Nek tagmanĝon, nek sinjorinon, nek servistinon! Kiu estas kulpa? Eroso tiel volis, Eroso, la ĉionreganto.
 
 
 Jen en la posttagmezo la peza kaleŝo radbruas veturante supren sur la deklivoj de Broby. Kaj la malgranda fraŭlino demandis sin, ĉu ne okazos nova malfacilaĵo, ĉu efektive estas vero, ke ŝi nun iras por renkonti la solan ĝojon de sia vivo.
@@ -6187,7 +6183,7 @@ Kaptas ŝin ŝtormo de sentoj pli varmaj ol iam antaŭe. ŝi memoras, ke li iam 
 
 ŝi ne vidas la nigrajn plankojn, la mucide verdajn plafonojn, ŝi vidas nur liajn radiajn okulojn. En tiu momento la pastro de Broby estas pompa viro, bela sinjoro. Li beliĝas de la nura rigardo al ŝi.
 
-ŝi aŭdas lian voĉon, lian klaran, fortan voĉon, karese ĝi sonas. Tiel li parolas nur al ŝi. Por kio li bezonis meblojn el la ĉefparoęstra hejmo por siaj malplenaj ĉambroj, por kio manĝaĵon, por kio servistojn? La maljuna fraŭlino certe ne
+ŝi aŭdas lian voĉon, lian klaran, fortan voĉon, karese ĝi sonas. Tiel li parolas nur al ŝi. Por kio li bezonis meblojn el la ĉefparoĥstra hejmo por siaj malplenaj ĉambroj, por kio manĝaĵon, por kio servistojn? La maljuna fraŭlino certe ne
 
 
 sentus la mankon de tio. ŝi aŭdas lian voĉon kaj vidas liajn okulojn.
@@ -6379,7 +6375,7 @@ Multajn dimanĉojn mi sidis en la preĝejo de Svartsjö kaj ĉagreniĝis pro tio
 
 ne tre atentus, se mankus al ili nazo aŭ piedoj, se la oritaĵo estus paliĝinta kaj la farbo defalinta. Mi vidus ilin ĉirkaŭradiitaj de la brilvibro de la legendoj.
 
-Laŭdire la afero ĉiam estis, ke tiuj sanktuloj perdis siajn sceptrojn, orelojn aŭ manojn, kaj oni devis ripari kaj bonigi ilin. Tio tedis la paroąnojn kaj ili sopiris liberiĝi de ili. Sed la kamparanoj certe ne estus farintaj ian domaĝon al la sanktuloj, se grafo Dohna ne estus. Estis li, kiu forprenigis ilin.
+Laŭdire la afero ĉiam estis, ke tiuj sanktuloj perdis siajn sceptrojn, orelojn aŭ manojn, kaj oni devis ripari kaj bonigi ilin. Tio tedis la paroĥnojn kaj ili sopiris liberiĝi de ili. Sed la kamparanoj certe ne estus farintaj ian domaĝon al la sanktuloj, se grafo Dohna ne estus. Estis li, kiu forprenigis ilin.
 
 Mi malamis lin pro tio, kiel nur infano povas malami. Mi malamis lin, kiel la malsata almozulo malamas la avaran mastrinon, kiu rifuzas al li panon. Mi malamis lin, kiel malriĉa fiŝisto malamas difekteman bubon, kiu detruis liajn retojn kaj hakis truon en lia boato. ĉu mi ne malsatis kaj soifis dum tiuj longaj diservoj? Kaj li forprenis panon, per kiu mia animo povus vivi. ĉu mi ne sopiris al la senfineco, al la ĉielo? Kaj li detruis mian veturilon kaj disŝiris la reton, per kiu mi povus kapti sanktajn viziojn.
 
@@ -6444,7 +6440,7 @@ Sed oni ne enportis lin. La laŭdparolado de la pastro ne okazis. La homoj eliri
 
 Ili memorigis al si la helan, junan grafinon, kiu estis tiel kruele turmentata en Borg. Ili rememorigis al si tiun, kiu estis tiel bona al malriĉaj homoj, kiu estis tiel dolĉa por la okuloj, ke estis konsolo por ili rigardi ŝin.
 
-Estis peko veni al la preĝejo kun sovaĝaj petolaĵoj, sed kaj la pastro kaj la paroąnoj sentis, ke ili mem estis pretaj fari pli grandan mokaĵon al la ĉionscianto. Kaj ili hontis antaŭ la sovaĝaj maljunaj frenezuloj.
+Estis peko veni al la preĝejo kun sovaĝaj petolaĵoj, sed kaj la pastro kaj la paroĥnoj sentis, ke ili mem estis pretaj fari pli grandan mokaĵon al la ĉionscianto. Kaj ili hontis antaŭ la sovaĝaj maljunaj frenezuloj.
 
 ”Kiam homoj silentas, ŝtonoj devas paroli,” ili diris.
 
@@ -6722,7 +6718,7 @@ Estis bela vespero en aŭgusto. Löven kuŝis spegulkvieta, sun-nebulo54 kovris 
 
 Tiam venis Beerencreutz, la kolonelo kun la blankaj lipharoj, malalta, batalule forta kaj kun la kamfikartoj en la dorspoŝo, iris al la lagbordo kaj prenis lokon en platboato. Lin akompanis majoro Anders Fuchs, lia malnova armilkamara-do, kaj la malgranda Ruster, la flutludisto, kiu estis tamburisto ĉe Vermlanda fusilista regimento kaj dum multaj jaroj akompanis la kolonelon kiel lia amiko kaj servisto.
 
-Sur la alia flanko de la lago kuŝas la tombejo, la neprizorgita tombejo de la paro˛o Svartsjö, sur kiu maldense staras oblikvaj, tintantaj ferkrucoj, tufeca kiel neniam plugita herbejo, surkreskita de karekso kaj stria homherbo, kiun oni semis tie por memorigi pri tio, ke nenies vivo similas al tiu de alia sed diferencas kiel la folioj de la herbo. Tie ne ekzistas gruzitaj irejoj, ne estas ombrantaj arboj krom la granda tilio sur la forgesita tombo de maljuna helppastro. La ŝtonbarilo, kruta kaj alta, enkadras la mizeran kampon. Mizera kaj mal-gajiga estas la tombejo, malbela kiel la vizaĝo de avarulo, velkinta pro la vekrioj de tiuj, kies feliĉon li ŝtelis. Kaj tamen ili estas feliĉaj, kiuj ripozas tie interne, tiuj, kiujn oni metis en 54 Sunnebulo — nebulsimila, nedensa polvaĵo en la aero post periodo de seko kaj varmego. Pro la varmego estiĝas fortaj alsupraj aerfluoj, kiuj kunportas la polverojn.
+Sur la alia flanko de la lago kuŝas la tombejo, la neprizorgita tombejo de la paroĥo Svartsjö, sur kiu maldense staras oblikvaj, tintantaj ferkrucoj, tufeca kiel neniam plugita herbejo, surkreskita de karekso kaj stria homherbo, kiun oni semis tie por memorigi pri tio, ke nenies vivo similas al tiu de alia sed diferencas kiel la folioj de la herbo. Tie ne ekzistas gruzitaj irejoj, ne estas ombrantaj arboj krom la granda tilio sur la forgesita tombo de maljuna helppastro. La ŝtonbarilo, kruta kaj alta, enkadras la mizeran kampon. Mizera kaj mal-gajiga estas la tombejo, malbela kiel la vizaĝo de avarulo, velkinta pro la vekrioj de tiuj, kies feliĉon li ŝtelis. Kaj tamen ili estas feliĉaj, kiuj ripozas tie interne, tiuj, kiujn oni metis en 54 Sunnebulo — nebulsimila, nedensa polvaĵo en la aero post periodo de seko kaj varmego. Pro la varmego estiĝas fortaj alsupraj aerfluoj, kiuj kunportas la polverojn.
 
 
 sanktigitan teron dum psalmosonoj kaj preĝoj. Acquilon, la hazardludanton, kiu pasintjare mortis en Ekeby, lin oni devis enterigi ekster la muro. Tiu viro, kiu iam estis tiel fiera kaj kavalira, la brava militisto, la kuraĝa ĉasanto, la ludanto, kiu tenis la bonŝancon kaptita, li finis per tio, ke li detruis la heredaĵon de siaj infanoj, ĉion, kion li mem akiris, ĉion, kion lia edzino prizorgis. Antaŭ multaj jaroj li forlasis edzinon kaj infanojn por vivi la vivon de kavaliro en Ekeby. Iun vesperon en la pasinta somero li forludis la bienon, kiu donis al ili ilian vivtenon. Prefere ol pagi sian ŝuldon li pafis sin. Sed la kadavron de la memmortiginto oni enterigis ekster la muskokovrita muro de la mizera tombejo.
@@ -7041,7 +7037,7 @@ Neniam oni tiel honoris mian palan amikon kiel dum la enterigo de Ferdinand Uggl
 Ho, tio estis stranga funebra procesio! Suno kaj helaj nu-betoj gajigis la tagon, longaj vicoj da palisoj kun sekalgarboj
 
 
-ornamis la kampojn, la astrakanoj en la paroęstra ĝardeno brilis diafanaj kaj klaraj, kaj en la rozkvartalo de la sakristiana domo brilis dalioj kaj studentdiantoj.
+ornamis la kampojn, la astrakanoj en la paroĥstra ĝardeno brilis diafanaj kaj klaraj, kaj en la rozkvartalo de la sakristiana domo brilis dalioj kaj studentdiantoj.
 
 Estis stranga funebra procesio, kiu iris inter la tilioj. Antaŭ la florornamita ĉerko iris belaj infanoj kaj ŝutis florojn. Neniuj funebraj vestoj estis videblaj, neniu krepo, neniuj blankaj funebrokolumoj kun larĝaj randoj, ĉar la kapitanedzino volis, ke li, kiu mortis en ĝojo, ne estu kondukata al la bona rifuĝejo de malgaja funebra procesio, sed de brila edziĝofesta procesio.
 
@@ -7270,9 +7266,9 @@ Tiam Gösta Berling eksidas apud li.
 
 ”Tamen estas elteneble tie ĉi, kie troviĝas homoj,” la pastro respondas. ”Estas pli malfacile tie norde.”
 
-Gösta ja komprenas, kion li aludas. Li konas tiujn paro˛ojn en norda Vermlando, kie kelkfoje ne ekzistas eĉ loĝejo por la pastro, la grandajn arbarparo˛ojn, kie la finnoj loĝas en
+Gösta ja komprenas, kion li aludas. Li konas tiujn paroĥojn en norda Vermlando, kie kelkfoje ne ekzistas eĉ loĝejo por la pastro, la grandajn arbarparoĥojn, kie la finnoj loĝas en
 
-”fumkabanoj”55, la malriĉajn regionojn kun kelkaj homoj sur ĉiu mejlo, kie la pastro estas la sola sinjoro de la paro˛o. La pastro de Broby estis en tia paro˛o dum pli ol dudek jaroj.
+”fumkabanoj”55, la malriĉajn regionojn kun kelkaj homoj sur ĉiu mejlo, kie la pastro estas la sola sinjoro de la paroĥo. La pastro de Broby estis en tia paroĥo dum pli ol dudek jaroj.
 
 ”Tien oni sendas nin, kiam ni estas junaj,” Gösta diras. ”Ne estas eble elteni la vivon tie. Kaj jen oni detruiĝas por la tuta estonteco. Estas multaj, kiuj pereis tie norde.”
 
@@ -7400,7 +7396,7 @@ Se ekzistas kompato ĉe vi, Dio de kompato, lasu pluvon fali!
 
 Forprenu de mi la malhonoron! Lasu pluvon fali pro mia preĝo. Lasu pluvon fali sur la kampon de la malriĉulo! Donu panon al via popolo!”
 
-La tago estis varmega, regis neeltenebla sufokaĵo. La pa-roąnoj sidis kvazaŭ en duonkonscio, sed je tiuj balbutaj sonoj, je tiu raŭka malespero ĉiu vekiĝis.
+La tago estis varmega, regis neeltenebla sufokaĵo. La pa-roĥnoj sidis kvazaŭ en duonkonscio, sed je tiuj balbutaj sonoj, je tiu raŭka malespero ĉiu vekiĝis.
 
 ”Se ankoraŭ troviĝas por mi vojo al releviĝo, donu pluvon …”
 
@@ -7553,9 +7549,9 @@ Li, kiu aŭskultis ŝin, spertis la saman senton, kiel en tiu printempa tago, ki
 
 ”Mi faros ĉion, kion vi volas,” li diris.
 
-La postan tagon li parolis kun la ĉefparoęstro en Bro, ĉar Bro estas ĉefparo˛o de Svartsjö, kaj tie oni devas sciigi pri edziĝo.
+La postan tagon li parolis kun la ĉefparoĥstro en Bro, ĉar Bro estas ĉefparoĥo de Svartsjö, kaj tie oni devas sciigi pri edziĝo.
 
-Lia rakonto tuŝis la bonan, maljunan ĉefparoęstron, kaj li promesis zorgi pri fianĉindonanto57 kaj similaj aferoj.
+Lia rakonto tuŝis la bonan, maljunan ĉefparoĥstron, kaj li promesis zorgi pri fianĉindonanto57 kaj similaj aferoj.
 
 ”Jen,” li diris, ”vi devas helpi ŝin, Gösta, tion vi devas. Alie ŝi povus freneziĝi. ŝi kredas, ke ŝi domaĝis al la infano per tio, ke ŝi forprenis ĝian pozicion en la vivo. Tiu virino havas treege senteman konsciencon.”
 
@@ -7563,18 +7559,18 @@ Lia rakonto tuŝis la bonan, maljunan ĉefparoęstron, kaj li promesis zorgi pri
 
 ”Tion vi tute ne rajtas fari, Gösta. Nun vi devas fariĝi racia viro, kiam vi devos zorgi pri edzino kaj infano.”
 
-ĉiuokaze la paroęstro volas iri al Svartsjö por paroli kun 57 Fianĉindonanto — laŭ malnova juro reprezentanto de la familio de la fianĉino, kun kiu oni interkonsentis pri geedziĝo.
+ĉiuokaze la paroĥstro volas iri al Svartsjö por paroli kun 57 Fianĉindonanto — laŭ malnova juro reprezentanto de la familio de la fianĉino, kun kiu oni interkonsentis pri geedziĝo.
 
 
 la helppastro kaj la leĝisto. ĉio finiĝis tiel, ke la postan dimanĉon, la unuan de septembro, estis anoncata en Svartsjö geedziĝo de Gösta Berling kaj Elisabet von Thurn.
 
 Poste oni plej singarde kondukis la patrinon de la infano al Ekeby, kaj tie oni baptis la infanon.
 
-La ĉefparoęstro tiam parolis kun ŝi kaj diris, ke ŝi ankoraŭ povas nuligi sian decidon edziniĝi kun tia viro, kia Gösta Berling. ŝi ja unue devus skribi al sia patro.
+La ĉefparoĥstro tiam parolis kun ŝi kaj diris, ke ŝi ankoraŭ povas nuligi sian decidon edziniĝi kun tia viro, kia Gösta Berling. ŝi ja unue devus skribi al sia patro.
 
 ”Mi ne povas penti,” ŝi diris. ”Imagu, se mia infano mortus antaŭ ol ricevi patron!”
 
-Kiam la tria anoncotago venis, la patrino de la infano jam plurajn tagojn estis sana kaj surpiede. Posttagmeze la ĉefparoęstro venis al Ekeby kaj edzinigis ŝin al Gösta Berling.
+Kiam la tria anoncotago venis, la patrino de la infano jam plurajn tagojn estis sana kaj surpiede. Posttagmeze la ĉefparoĥstro venis al Ekeby kaj edzinigis ŝin al Gösta Berling.
 
 Sed neniu pensis pri tio, ke tio estas edziĝofesto. Gastoj ne estis invititaj. Oni nur havigis patron al la infano, nenion pli.
 
@@ -8244,7 +8240,7 @@ Budoj estas starigitaj, kie la komercistoj de la urboj elmetis siajn varojn, dum
 
 tas blankaj ŝtoftegmentoj. Da ŝnurdancistoj, gurdoj kaj blin-daj violonistoj ekzistas tie sufiĉe, same da antaŭdiristoj, bom-bonvendantoj kaj brandodrinkejoj. Post la budoj staras vice lignaj kaj argilaj vazoj. Cepo kaj kreno, pomoj kaj piroj estas vendataj de la ĝardenistoj de la grandaj bienoj. Vastaj kvadratoj de la tero estas okupitaj de ruĝbrunaj kupraj ujoj kun brila stano.
 
-Tamen oni bone rimarkas en la foira vivo, ke mizero regas en Svartsjö, Bro, Lövvik kaj la aliaj paro˛oj de la distrikto Löv-sjö: la komerco iras malbone ĉe budoj kaj tabuloj. Plej granda viglo regas sur la brutloko, ĉar multaj devas vendi kaj ĉevalon kaj bovinon por povi travivi la vintron. Tie okazas an-kaŭ la sovaĝa, interesostreĉa ĉevalinterŝanĝo.
+Tamen oni bone rimarkas en la foira vivo, ke mizero regas en Svartsjö, Bro, Lövvik kaj la aliaj paroĥoj de la distrikto Löv-sjö: la komerco iras malbone ĉe budoj kaj tabuloj. Plej granda viglo regas sur la brutloko, ĉar multaj devas vendi kaj ĉevalon kaj bovinon por povi travivi la vintron. Tie okazas an-kaŭ la sovaĝa, interesostreĉa ĉevalinterŝanĝo.
 
 Estas gaje en la foiro de Broby. Se oni havas monon almenaŭ por kelkaj glutoj da brando, oni povas konservi la kuraĝon. Kaj ne estas nur la brando, kiu kaŭzas la ĝojon: kiam la homoj el la solecaj arbaraj hejmoj venas al la foirkampo kun
 
@@ -8686,14 +8682,14 @@ Sed ni ĉiuj malĝojas pro Gösta. Ni fidas al li kaj preĝas al Dio por li — 
 
 Aŭ ĉu vi estas abomena al Dio? Kial vi ne restis kaj vidis la enterigon de kapitano Lennart?
 
-ĉar li mortis en foirtago, la famo pri li estis vaste disportata. Post la diservo miloj da homoj venis al la preĝejo. La tombejo kaj la muro kaj la kampoj ĉirkaŭe estis kovritaj de homoj. La funebra procesio ordigis sin antaŭ la komunuma kunvenejo. Oni atendis nur la maljunan ĉefparoęstron. Li estis malsana kaj ne predikis. Sed li promesis veni al la enterigo de kapitano Lennart. Kaj jen li venis, kun klinita kapo kaj revante siajn proprajn revojn, kiel li kutimas nun en sia maljunaĝo, kaj prenis lokon en la komenco de la funebra procesio. Nenion neordinaran li rimarkis. Li iris en multaj funebraj procesioj, la maljunulo. Li iris antaŭen sur la konata vojo kaj ne levis la rigardon. Li diris la preĝojn kaj ĵetis teron sur la
+ĉar li mortis en foirtago, la famo pri li estis vaste disportata. Post la diservo miloj da homoj venis al la preĝejo. La tombejo kaj la muro kaj la kampoj ĉirkaŭe estis kovritaj de homoj. La funebra procesio ordigis sin antaŭ la komunuma kunvenejo. Oni atendis nur la maljunan ĉefparoĥstron. Li estis malsana kaj ne predikis. Sed li promesis veni al la enterigo de kapitano Lennart. Kaj jen li venis, kun klinita kapo kaj revante siajn proprajn revojn, kiel li kutimas nun en sia maljunaĝo, kaj prenis lokon en la komenco de la funebra procesio. Nenion neordinaran li rimarkis. Li iris en multaj funebraj procesioj, la maljunulo. Li iris antaŭen sur la konata vojo kaj ne levis la rigardon. Li diris la preĝojn kaj ĵetis teron sur la
 
 
 ĉerkon kaj ankoraŭ ne rimarkis ion. Sed jen la sakristiano ekkantis psalmon. Mi ne kuraĝis atendi, ke la kruda voĉo, kiu ĉiam ordinare kantis sola, povos veki la ĉefparonestron el liaj revoj.
 
-Sed oni ne lasis la sakristianon kanti sola. Centoj kaj centoj da voĉoj komencis kunkanti. Viroj, virinoj kaj infanoj kantis. Tiam la ĉefparoęstro vekiĝis el siaj revoj. Li glitmovis la manon super la okuloj kaj pasis sur la apudtomban terama-seton por vidi. Neniam li vidis tian amason da funebrantoj. La viroj portis la malnovajn multuzitajn funebroĉapelojn. La virinoj havis la blankajn antaŭtukojn kun la larĝaj randoj. ĉiuj kantis, ĉiuj havis larmojn en la okuloj — ĉiuj funebris.
+Sed oni ne lasis la sakristianon kanti sola. Centoj kaj centoj da voĉoj komencis kunkanti. Viroj, virinoj kaj infanoj kantis. Tiam la ĉefparoĥstro vekiĝis el siaj revoj. Li glitmovis la manon super la okuloj kaj pasis sur la apudtomban terama-seton por vidi. Neniam li vidis tian amason da funebrantoj. La viroj portis la malnovajn multuzitajn funebroĉapelojn. La virinoj havis la blankajn antaŭtukojn kun la larĝaj randoj. ĉiuj kantis, ĉiuj havis larmojn en la okuloj — ĉiuj funebris.
 
-Tiam la maljuna ĉefparoęstro komencis tremi kaj angori. Kion li diru al tiuj homoj, kiuj funebras? Estis necese, ke li diru al ili konsolan vorton.
+Tiam la maljuna ĉefparoĥstro komencis tremi kaj angori. Kion li diru al tiuj homoj, kiuj funebras? Estis necese, ke li diru al ili konsolan vorton.
 
 Kiam la kanto silentiĝis, li etendis la brakojn super la homoj.
 
@@ -8716,9 +8712,7 @@ Poste li vokis helpanton por la popolo. ’Iu venos,’ li diris.
 
 ’Ne estas la volo de Dio, ke vi nun pereu. Dio elektos iun, kiu satigos la malsatantojn kaj gvidos vin sur liajn vojojn.’
 
-Tiam ni ĉiuj pensis pri vi, Gösta. Ni sciis, ke la ĉefparo˛-
-
-estro parolas pri vi. La homoj, kiuj aŭdis vian sciigon, iris hejmen parolante pri vi. Kaj vi iris tie ĉi en la arbaro kaj volis morti! La popolo atendas vin, Gösta. ĉie ili nun sidas en la kabanoj kaj diras, ke ĉio fariĝos bona, kiam la freneza pastro en Ekeby nun volas helpi ilin. Vi estas ilia heroo, Gösta. La heroo de ĉiuj vi estas.
+Tiam ni ĉiuj pensis pri vi, Gösta. Ni sciis, ke la ĉefparoĥestro parolas pri vi. La homoj, kiuj aŭdis vian sciigon, iris hejmen parolante pri vi. Kaj vi iris tie ĉi en la arbaro kaj volis morti! La popolo atendas vin, Gösta. ĉie ili nun sidas en la kabanoj kaj diras, ke ĉio fariĝos bona, kiam la freneza pastro en Ekeby nun volas helpi ilin. Vi estas ilia heroo, Gösta. La heroo de ĉiuj vi estas.
 
 Jes, Gösta, estas certe, ke la maljunulo parolis pri vi, kaj eble tio povas instigi vin pluvivi. Sed mi, kiu estas via edzino, mi diras al vi, ke vi tute simple faru vian devon. Vi ne revu, ke vi estas sendita de Dio. Verŝajne ĉiu estas, vi komprenas.
 
@@ -8765,7 +8759,7 @@ La filino de la pastro en Broby, kiu de oktobro estis ĉe ŝi ĉe la uzino en la
 
 ”Bona tempo venis,” diras iu alia. ”Sintram estas for. La kavaliroj de Ekeby laboras. La mono de la pastro en Broby estas trovita en la preĝeja turo de Bro. Estas tiom, ke oni povas restarigi la gloron kaj potencon de Ekeby per ĝi. i sufiĉas ankaŭ por havigi panon al la malsatantoj.”
 
-”Nia maljuna ĉefparoęstro vekiĝis al nova vivo kaj nova forto,” diras la tria. ”ĉiun dimanĉon li parolas kun ni pri la alveno de la Dia regno. Kiu povas peki plu? La regado de la bono venas.”
+”Nia maljuna ĉefparoĥstro vekiĝis al nova vivo kaj nova forto,” diras la tria. ”ĉiun dimanĉon li parolas kun ni pri la alveno de la Dia regno. Kiu povas peki plu? La regado de la bono venas.”
 
 Kaj la majorino malrapide pluveturis, demandante ĉiun,
 

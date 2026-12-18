@@ -47,7 +47,7 @@ Tio estas la tuta Instruo.
 
 Nun iru kaj studu ĝin.
 
-Hilel (Talmudo, ˘abat 31) Oni ne povas forpeli la mallumon per bastonegoj kaj armiloj.
+Hilel (Talmudo, Ĥabat 31) Oni ne povas forpeli la mallumon per bastonegoj kaj armiloj.
 
 La sola maniero estas ekbruligi kandelon, kaj la mallumo meme foriĝas.
 
@@ -121,7 +121,7 @@ Kiel mano antaŭ la okuloj povas kaŝi montegon,
 
 la tervivo malebligas al ni vidi la veran lumradiadon del’ universo.
 
-Na˛man el Braclav
+Naĥman el Braclav
 
 Preĝante,
 
@@ -137,7 +137,7 @@ La universo estas ĉiam nefinita &
 
 ĝi postulas nian ĉiaman laboron kaj nian senĉesan inventemon ĉar ni estas la kunkreantaoj de la kreinto.
 
-Simą Bunim
+Simĥ Bunim
 
 
 Ne sufiĉas admoni homon pliboniĝi.
@@ -160,7 +160,7 @@ Laŭ Sohar
 
 — krom la pieco.
 
-Talmudo, Bera˛ot 32b
+Talmudo, Beraĥot 32b
 
 
 Se homo havas du bovinojn, fortan kaj malfortan,
@@ -179,7 +179,7 @@ sed
 
 ĉu vi traktis vian kunulon juste?
 
-Laŭ Talmudo, ˘abat 3a
+Laŭ Talmudo, Ĥabat 3a
 
 Dio kreis ĉion — krom falsecon.
 
@@ -189,7 +189,7 @@ Estas Dia dono.
 
 Tial la homo konsideru sin renaskita ĉiun tagon.
 
-Bal ˘em Tov
+Bal Ĥem Tov
 
 
 SAO KAJ MALSAO
@@ -227,7 +227,7 @@ konkeru la veron kaj
 
 estimu la sinserecon.
 
-Bra˛ja Hanakdan
+Braĥja Hanakdan
 
 La kunestado kun saĝuloj estas pli signifa ol la nura lernado.
 
@@ -269,7 +269,7 @@ Kelkaj studintoj estas kiel azenoj: Ili nur portas
 
 amason da libroj.
 
-Ba˛ja ibn Paduda
+Baĥja ibn Paduda
 
 
 La plej bona instruisto estas la homa koro.
@@ -290,7 +290,7 @@ Talmudo, Avoda Zara 19b Mallonga vivo kun saĝo estas pli bona
 
 ol longa sen ĝi.
 
-Moses ibn Esra, ˘irat Israel
+Moses ibn Esra, Ĥirat Israel
 
 
 ĉe serĉado de scio
@@ -341,13 +341,13 @@ La plej granda amago estas ebligi al la malriĉaj
 
 gajni siajn vivrimedojn.
 
-Talmudo, ˘abat 63a
+Talmudo, Ĥabat 63a
 
 Vortoj el la koro
 
 iras al la koro.
 
-Moses ibn Esra, ˘irat Israel
+Moses ibn Esra, Ĥirat Israel
 
 
 Amo igas nin blindaj
@@ -358,7 +358,7 @@ sed malamo
 
 pri la virto.
 
-Moses ibn Esra, ˘irat Israel La amo prenas neniajn konsilojn, kaj amantoj
+Moses ibn Esra, Ĥirat Israel La amo prenas neniajn konsilojn, kaj amantoj
 
 ne volas iajn.
 
@@ -444,12 +444,12 @@ Avot Rabi Nathan
 
 Elektu al vi instruiston, havigu al vi amikon kaj ĉion plej bone interpretu je ĉiu prijuĝo de homo.
 
-Josua ben Para˛ja, La prapatraj sentencoj 1:6
+Josua ben Paraĥja, La prapatraj sentencoj 1:6
 
 
 Parolu malmulte, faru multe kaj renkontu ĉiun homon per amika mieno.
 
-˘amaj, La prapatraj sentencoj Esprimplena silento ofte pli bonas ol plej granda elokvento.
+Ĥamaj, La prapatraj sentencoj Esprimplena silento ofte pli bonas ol plej granda elokvento.
 
 Vortoj sen penso
 
@@ -472,7 +472,7 @@ Sohar
 
 La lango estas la kuriero de l’ animo.
 
-Ba˛ja ibn Pakuda
+Baĥja ibn Pakuda
 
 Nian volon obeas
 
@@ -521,7 +521,7 @@ Maimonides, Gvidlibro por hezitemuloj
 
 La estado mem de la mondo dependas de la infanaj spiroj en la lernejo.
 
-Talmudo, ˘abat 119b
+Talmudo, Ĥabat 119b
 
 Ne minacu infanon!
 
@@ -535,7 +535,7 @@ Oni ne havas permeson interrompi la edukon de infanoj,
 
 eĉ ne por rekonstrui la templon.
 
-Talmudo, ˘abat 119b
+Talmudo, Ĥabat 119b
 
 Kvinjara via filo estas via majstro, dekjara via sklavo,
 
@@ -584,18 +584,18 @@ En via hejmurbo — via nomo.
 
 Ekster ĝi — via vestaro.
 
-Talmudo, ˘abat 14b
+Talmudo, Ĥabat 14b
 
 Se vi perdas la respekton pri vi mem, vi perdas ankaŭ la respekton de aliaj.
 
-Simą Bunim
+Simĥ Bunim
 
 
 Du oreloj kaj unu lango estas donitaj al la homo
 
 por ke li pli multe aŭskultu ol parolu.
 
-ŝasdaj, Ben Hemele˛ Ve-ha-nasir La mizero provas la amikon, la milito la heroon,
+ŝasdaj, Ben Hemeleĥ Ve-ha-nasir La mizero provas la amikon, la milito la heroon,
 
 la kolero la humilulon.
 
@@ -671,13 +671,13 @@ Proverbo sen saĝo
 
 estas kiel korpo sen piedo.
 
-Moses ibn Esra, ˘irat Israel Proverbo havas tri rekonilojn: malmultajn vortojn,
+Moses ibn Esra, Ĥirat Israel Proverbo havas tri rekonilojn: malmultajn vortojn,
 
 trafan parabolon,
 
 veran sencon.
 
-Moses ibn Esra, ˘irat Israel
+Moses ibn Esra, Ĥirat Israel
 
 
 Se vi volas ekkoni la kreinton, studu proverbojn.
@@ -699,7 +699,7 @@ Eĉ ne tiuj kun grandaj okuloj vidas siajn proprajn mankojn.
 
 Komence la malbono estas dolĉa, sed fine amara.
 
-Talmudo J, ˘abat 14:3
+Talmudo J, Ĥabat 14:3
 
 Edziniĝinta filino
 
@@ -729,7 +729,7 @@ La tempo donas vundojn kaj sanigas vundojn.
 
 Legi tradukitan poezion estas kiel kisi virinon tra vualo.
 
-ŝaim Na˛man Bialik
+ŝaim Naĥman Bialik
 
 Vorto similas al la korpo, la signifo al la animo.
 
@@ -756,7 +756,7 @@ emeto povas
 
 krevigi homon.
 
-Talmudo, Bra˛ot 58b
+Talmudo, Braĥot 58b
 
 Nur per tio, kio estas malkovrita homo povas kompreni tion, kio estas kovrita.
 
@@ -779,7 +779,7 @@ estas pli bone.
 
 Ju pli blindulo vivas, des pli multe li vidas.
 
-˘olem Alejęm
+Ĥolem Alejĥm
 
 Estu fleksebla kiel kano kaj malmola kiel la cedro.
 
@@ -871,7 +871,7 @@ Isak Samuel Reggio
 
 al la homaro?
 
-Na˛man el Braclav
+Naĥman el Braclav
 
 
 Ankaŭ nenia respondo

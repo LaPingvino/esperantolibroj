@@ -668,7 +668,7 @@ Kaj tiam neatendite, pro ia aŭ alia kaŭzo, Arlekeno ĉesis reciti, kaj turnis 
 
 —Estas li mem! — ŝrikas sinjorino Rozaŭra, kaj eligas la kapon en la fondo de la scenejo.
 
-—Pinokjo, estas Pinokjo! — ˛oras per laŭta e˛o ĉiuj marionetoj, kaj elsaltadas unu post alia el post la kulisoj.
+—Pinokjo, estas Pinokjo! — ĥoras per laŭta eĥo ĉiuj marionetoj, kaj elsaltadas unu post alia el post la kulisoj.
 
 — Tio estas Pinokjo! Nia frato Pinokjo! Vivu Pinokjo!
 
@@ -736,7 +736,7 @@ Terninte, la marionetisto daŭrigis montri sin severa, kriis al Pinokjo:
 
 —Paĉjo jes, panjon mi neniam konis.
 
-—Kiu scias, kiel malplaĉus al via maljuna patro, se mi ĵetigus vin sur tiujn ardantajn karbojn! Malfeliĉa maljunulo! Mi kompatas lin! … E˛-ĉi, e˛-ĉi, e˛-ĉi, — kaj li faris tri aliajn ternojn.
+—Kiu scias, kiel malplaĉus al via maljuna patro, se mi ĵetigus vin sur tiujn ardantajn karbojn! Malfeliĉa maljunulo! Mi kompatas lin! … Eĥ-ĉi, eĥ-ĉi, eĥ-ĉi, — kaj li faris tri aliajn ternojn.
 
 —Restu sana! — bondeziris Pinokjo.
 
@@ -994,7 +994,7 @@ Poste li demandis:
 
 Pinokjo pagis unu zekinon por sia vespermanĝo kaj tiuj de siaj kamaradoj, kaj ekiris.
 
-Sed oni povas diri, ke li iris palpe, ĉar ekster la gastejo estis tiel mallume, ke oni ne vidis de paŝo al paŝo. En la kamparo ĉirkaŭe ne aŭdiĝis eĉ susurado de folioj. Nur kelkaj noktaj birdaĉoj — traflugante la vojon de unu ar-bedo al la alia — tuŝis per la flugiloj la nazon de Pinokjo, kiu retrocedis pro timo, kaj kriadis: Kiu estas tie? — kaj la e˛o de la ĉirkaŭaj montetoj ripetis malproksime: ”Kiu estas tie? kiu estas tie? kiu estas tie?” Intertempe, dum la marŝado li ekvidis sur arbotrunko besteton, eligantan palan kaj nefortan lumon, simile al noktolampeto kun diafana porcelana ujo.
+Sed oni povas diri, ke li iris palpe, ĉar ekster la gastejo estis tiel mallume, ke oni ne vidis de paŝo al paŝo. En la kamparo ĉirkaŭe ne aŭdiĝis eĉ susurado de folioj. Nur kelkaj noktaj birdaĉoj — traflugante la vojon de unu ar-bedo al la alia — tuŝis per la flugiloj la nazon de Pinokjo, kiu retrocedis pro timo, kaj kriadis: Kiu estas tie? — kaj la eĥo de la ĉirkaŭaj montetoj ripetis malproksime: ”Kiu estas tie? kiu estas tie? kiu estas tie?” Intertempe, dum la marŝado li ekvidis sur arbotrunko besteton, eligantan palan kaj nefortan lumon, simile al noktolampeto kun diafana porcelana ujo.
 
 —Kiu vi estas? — demandis Pinokjo.
 
@@ -1831,7 +1831,7 @@ KIU MORTIS PRO DOLORO
 
 LA FRATETO PINOKJO.
 
-Mi lasas al vi imagi, kion sentis la marioneto, kiam li pene elsilabumis tiujn vortojn. Li falis kun vizaĝo sur la teron kaj kovris tiun funebran marmoron per mil kisoj, erupciante en singultan ploron. Li ploris la tutan nokton, la sekvan matenon, la tutan tagon, ĉiam plu kaj plu li ploris, kvankam el la okuloj jam forfluis ĉiuj larmoj: liaj krioj kaj lamentoj estis tiel korŝiraj kaj doloraj, ke la ĉir-kaŭaj montetoj respondis al li per e˛o.
+Mi lasas al vi imagi, kion sentis la marioneto, kiam li pene elsilabumis tiujn vortojn. Li falis kun vizaĝo sur la teron kaj kovris tiun funebran marmoron per mil kisoj, erupciante en singultan ploron. Li ploris la tutan nokton, la sekvan matenon, la tutan tagon, ĉiam plu kaj plu li ploris, kvankam el la okuloj jam forfluis ĉiuj larmoj: liaj krioj kaj lamentoj estis tiel korŝiraj kaj doloraj, ke la ĉir-kaŭaj montetoj respondis al li per eĥo.
 
 Kaj plorante li ripetadis:
 
@@ -1840,7 +1840,7 @@ Kaj plorante li ripetadis:
 
 neniam forlasi lin! Ho, Feino mia, diru, ne estas vero, ke vi mortis! … Se vi vere amas min … se vi amas vian fra-teton, reviviĝu … revenu viva, kiel antaŭe! … ĉu ne estas malbone al vi, vidi min sola kaj forlasita de ĉiuj? … Se alvenos la murdistoj, ili denove pendigos min sur branĉo de arbo … kaj tiam mi mortos por ĉiam. Kion vi volas, ke mi faru, sola en ĉi tiu mondo? Nun, kiam mi perdis vin kaj mian paĉjon, kiu donos manĝon al mi ? Kie mi dormos nokte? Kiu pretigos al mi la novan jaketon? Ho, estus pli bone, centoble pli bone, se ankaŭ mi mortus!
 
-Jes, mi volas morti! … ĉi˛! ĉi˛! ĉi˛!
+Jes, mi volas morti! … ĉiĥ! ĉiĥ! ĉiĥ!
 
 Kaj dum li tiel senesperadis, li volis ŝiri la harojn: sed li ne povis enigi la fingrojn, ĉar liaj haroj estis faritaj el ligno.
 
@@ -2298,7 +2298,7 @@ El tiuj konfuzaj respondoj kaj aĉaj ridoj Pinokjo komprenis, ke liaj kamaradoj 
 
 —Kian sencon havis diri al mi la rakonteton pri la ŝar-ko?
 
-—Sencon certe tio havis! … — respondis ˛ore tiuj aĉaj buboj.
+—Sencon certe tio havis! … — respondis ĥore tiuj aĉaj buboj.
 
 —Kaj tio estas?
 
@@ -2577,7 +2577,7 @@ Mi estas vera marioneto!
 
 en pato kune kun la aliaj fiŝoj, kaj vi estos kontenta. Fritiĝo en societo estas ĉiam ĝojo.
 
-Je tiu konsolo la malfeliĉa Pinokjo komencis plori, krii, petegi, kaj inter larmoj li diris: — Kiel pli bone estus iri en la lernejon! … Mi volis sekvi miajn kamaradojn, kaj nun mi devas pagi pro tio! … ĉi˛! … ĉi˛! … ĉi˛!
+Je tiu konsolo la malfeliĉa Pinokjo komencis plori, krii, petegi, kaj inter larmoj li diris: — Kiel pli bone estus iri en la lernejon! … Mi volis sekvi miajn kamaradojn, kaj nun mi devas pagi pro tio! … ĉiĥ! … ĉiĥ! … ĉiĥ!
 
 Kaj ĉar li baraktis kiel angilo, kaj faris nekredeblajn fortostreĉojn por elturniĝi el la ungoj de la verda fiŝisto, ĉi tiu prenis junkotigon, ligis lin ĉe la manoj kaj piedoj kiel salamon, kaj ĵetis lin sur la fundon de la kuvo al la aliaj fiŝoj.
 
@@ -3333,7 +3333,7 @@ Kaj dum ili diris tion, ili ambaŭ fleksiĝis kvarpiede sur la teron, kaj marŝa
 
 Sed ĉu vi scias, kiu estis la plej malbela momento por tiuj malfeliĉuloj? La plej malbela kaj plej humiliga momento estis, kiam ili sentis kreski voston el-sube. Ilin frapis honto kaj doloro, ili volis plori kaj lamenti pri sia sorto.
 
-Se ili nur ne estus tion farintaj! Anstataŭ emoj kaj lamentoj, ili eligis azenajn blekojn, kaj en ˛oro ili voĉis so-nore: ĉi-a, ĉi-a, ĉi-a!
+Se ili nur ne estus tion farintaj! Anstataŭ emoj kaj lamentoj, ili eligis azenajn blekojn, kaj en ĥoro ili voĉis so-nore: ĉi-a, ĉi-a, ĉi-a!
 
 En tiu momento oni frapis ĉe la pordo, kaj voĉo de ekstere vokis:
 

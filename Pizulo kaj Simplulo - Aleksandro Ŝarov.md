@@ -13,7 +13,7 @@ PIZULO KAJ SIMPLULO
 Aleksandro ŝarov
 
 
-Tradukis el la rusa: Andreo ˘iĵnjak
+Tradukis el la rusa: Andreo Ĥiĵnjak
 
 
 Enhavo
@@ -64,10 +64,10 @@ En la mistera urbo
 Mi rekonas la sorĉiston Turroputo
 
 
-Mi konatiĝas kun A˛umdus A˛um
+Mi konatiĝas kun Aĥumdus Aĥum
 
 
-A˛umdus klerigas la racion
+Aĥumdus klerigas la racion
 
 
 La Princino renkontiĝas kun La ŝtona Junulo
@@ -112,7 +112,7 @@ Fidela kavaliro de infaneco1
 
 Aleksandro ŝarov forpasis du monatojn antaŭ sia 75-jariĝo. Kaj li komencis publikiĝi jam fine de la du-dekaj jaroj, kiam li studis en la Moskva universitato. Tio signifas, ke lia laboro en literaturo daŭris pli ol duonjar-centon. Nun, kiam finiĝis la viva kaj literatura vojo de la verkisto, oni povas fari la unuajn resumojn de tiu ĉi granda, tre bela kaj nobla vivo.
 
-Aleksandro ŝarov naskiĝis la 25-an de en Kievo en familio de profesiaj revoluciistoj. En la infanaĝo li vivis malfacile kaj feliĉe. Malfacile, ĉar li multajn malfacilaĵojn spertis en la jaroj de la civita milito, de malsato kaj detruo; feliĉe, ĉar li sukcesis lerni en rimar-kebla lernejo-internulejo, fondita de olda bolŝeviko, amiko de V. I. Lenin — Pantelejmon Nikolaeviĉ Lepeŝin-skij. En tiu lernejo laboris miraklaj pedagogoj, kiuj por la tuta vivo sugestis al la estonta verkisto grandegan res-pekton al instruista laboro, amon kaj atenton al tiu granda afero. En sia biografio Aleksandro ŝarov diris, ke tiuj 1 Estis skribita por la libro: A. ŝarov. Volŝebniki pri˛odjat k ljud-jam. Moskva. ”Detskaja literatura”, 1985.
+Aleksandro ŝarov naskiĝis la 25-an de en Kievo en familio de profesiaj revoluciistoj. En la infanaĝo li vivis malfacile kaj feliĉe. Malfacile, ĉar li multajn malfacilaĵojn spertis en la jaroj de la civita milito, de malsato kaj detruo; feliĉe, ĉar li sukcesis lerni en rimar-kebla lernejo-internulejo, fondita de olda bolŝeviko, amiko de V. I. Lenin — Pantelejmon Nikolaeviĉ Lepeŝin-skij. En tiu lernejo laboris miraklaj pedagogoj, kiuj por la tuta vivo sugestis al la estonta verkisto grandegan res-pekton al instruista laboro, amon kaj atenton al tiu granda afero. En sia biografio Aleksandro ŝarov diris, ke tiuj 1 Estis skribita por la libro: A. ŝarov. Volŝebniki priĥodjat k ljud-jam. Moskva. ”Detskaja literatura”, 1985.
 
 
 jaroj estis por li la ĉefaj, difinintaj lian tutan estontan vivon. Sed tion ni scias kaj sen la konfeso de la verkisto, sufiĉe trarigardi ĉion verkitan de li por kompreni: en la infanaj jaroj de ŝarov ekzistas preskaŭ ĉio, kio poste speguliĝis en la libroj, kiujn li verkis.
@@ -135,7 +135,7 @@ neniu komprenebla, glitinta en animon de homo, en
 
 ĝustan fundamenton de ĝi por kuŝi tie, en la animo, ĝis tempolimo, kaj poste ĝermi neniu scias per kio: verso, amo, scienca eltrovo aŭ simple bona fama ago. ermi per estonteco.”
 
-Aleksandro ŝarov kune kun tiaj grandaj pedagogoj de la nuntempo, kiaj estis Vasilij Aleksandroviĉ Su˛omlin-skij, kaj en Pollando Janus Korczak, juĝis kiel profunde nepravan la opinion pri tio, ke infanoj nenion produk-tas, ke ili dume estas — nur manĝuloj. Li skribis: ”Infanoj ankaŭ kreadas tion, sen kio ne estas pensebla la mondo, — sin mem, civitanojn de estonteco, mem tiu ĉi estonteco.”
+Aleksandro ŝarov kune kun tiaj grandaj pedagogoj de la nuntempo, kiaj estis Vasilij Aleksandroviĉ Suĥomlin-skij, kaj en Pollando Janus Korczak, juĝis kiel profunde nepravan la opinion pri tio, ke infanoj nenion produk-tas, ke ili dume estas — nur manĝuloj. Li skribis: ”Infanoj ankaŭ kreadas tion, sen kio ne estas pensebla la mondo, — sin mem, civitanojn de estonteco, mem tiu ĉi estonteco.”
 
 La mondo estas aranĝita tiel, ke en ĝi ekzistas malbono kaj bono, belego kaj hido. Estas bezonate, ke vivan-te en tiu ĉi mondo la infano ne estus sola, ke ĝi estus an-taŭ ĉio ĉirkaŭata de bono, belo, feliĉo. ŝarov bone sciis tion laŭ sia infaneco. Do kiom da timindaĵoj vidis la verkisto dum la unuaj jaroj de sia infaneco: militon, mal-saton, morton de la proksimaj, malicon de la fortaj, hu-miligon de la feblaj. Kaj kiom do li vidis dum tiuj jaroj da belego: bonkoron, kompaton, memoferon.
 
@@ -182,7 +182,7 @@ Kaj fabelistojn por la libro ŝarov elektis tute diferen-cajn: kaj tiajn giganto
 Tamen fabelo ne fariĝas pli malforta pro tio, ke sorĉistoj-fabelistoj en la mondo ne tiel multas. ĉiu fabelo posedas tian forton de vero kaj amo, ke kun ĝi nenion povas fari tiuj, kiuj mortigis la fabeliston. En la libro de ŝarov sekvas unu la alian grandaj miraklofarintoj, kiuj por ĉiam restis en la koroj de la homoj. Estis mortigita la genia Puŝkin; en la aera batalo kun faŝistoj heroe pereis Antoine de Saint-Exupéry; la faŝistoj pafmortigis
 
 
-la ĉeąn fabeliston Vladislav Vanĉura; rifuzis lasi la infanojn kaj iris kun ili en la gasumejon Janus Korczak.
+la ĉeĥn fabeliston Vladislav Vanĉura; rifuzis lasi la infanojn kaj iris kun ili en la gasumejon Janus Korczak.
 
 Sed tio kreita de ili estas pli forta ol la morto. Neniu memoras kaj konas la nomojn de la murdistoj de la fabelistoj, ili ĉiuj similas unu al la alia. Sed neniu fabelisto similas la alian. Kaj pri tio ankaŭ skribas ŝarov: ”Oni ne povas pensi alie, ke se fabelistoj en la mondo tiel bele-ge diversas, jen ’ne fabelistoj’ — kaj tio devas esti aparta homa speco — terure egalas.”
 
@@ -262,7 +262,7 @@ li estis arestita, troviĝis en malliberejo ĝis 1955; post reveno al Moskvo li 
 
 en literatura laboro; aŭtoro de multaj verkoj por infanoj kaj ju-nularo, de libroj de dokumenta prozo, ”La neelpensita” kaj
 
-”Antaŭhieraŭ kaj hieraŭ”; estis membro de la Komisiono por indulgo ĉe la Prezidanto de Ruslanda Federacio; estis membro de PEN-klubo; laŭreato de premio de la nomo A. D. Saąrov
+”Antaŭhieraŭ kaj hieraŭ”; estis membro de la Komisiono por indulgo ĉe la Prezidanto de Ruslanda Federacio; estis membro de PEN-klubo; laŭreato de premio de la nomo A. D. Saĥrov
 
 ”Pro civitana vireco de verkisto”; forpasis la 8-an de septem-bro 1999.
 
@@ -419,7 +419,7 @@ Mi bone memorfiksis ĉi tiujn vortojn, ĉar en la sama sekundo preter la tajlore
 —ĉu vi vidis la Kolombon? — mi demandis Tajloran Majstron. — ĉu vi vidis la Princinon?
 
 
-—˘a-ą! Mi ja diris, ke vi nur kornikojn kalkulu, —
+—Ĥa-ĥ! Mi ja diris, ke vi nur kornikojn kalkulu, —
 
 kriis la Majstro. — Foriĝu! Sed la kunligaĵon mi prenos pro tio, ke vi damaĝis la laboron.
 
@@ -488,7 +488,7 @@ Venis la nokto, leviĝis la luno. Mi faris, kion postulis la Princino, sed ne ek
 
 De malproksime alportiĝis la moka voĉo.
 
-—Kun fermitaj okuloj oni ne kaptos feliĉon, mia knabo! A˛, mi ordonis?! Do vi ĉiam faros nur tion, kion oni ordonas? Adiaŭ, kaj ne serĉu min.
+—Kun fermitaj okuloj oni ne kaptos feliĉon, mia knabo! Aĥ, mi ordonis?! Do vi ĉiam faros nur tion, kion oni ordonas? Adiaŭ, kaj ne serĉu min.
 
 Tra larmoj mi vidis: tra la arĝenta fosto de la luna lumo flugis la Kolombo. De ĝia dorso saltis panergranda gnomo en ruĝa kalpako.
 
@@ -619,7 +619,7 @@ Mi iris tiuflanken, de kie el duonobskuro alportiĝis la malforta voĉo de la In
 
 —Sidiĝu pli proksime, — invitis metr Ganzelius.
 
-Li estis en vatitaąlato el ruĝa atlaso kaj noktaj pan-tofloj, kiuj brilegis per verdaj fajretoj, kaj staris, apogan-te sntraŭ dorso de apogseĝo. Sur tableto brulis kandelo; ĝi verŝis tre brilan lumon, kvankam estis malpli dika ol lanugero de leontodo. Lito el glanduono estis kuspita: el sub deĵetita litkovrilo montriĝis kuseno en neĝoblanka koverto.
+Li estis en vatitaĥlato el ruĝa atlaso kaj noktaj pan-tofloj, kiuj brilegis per verdaj fajretoj, kaj staris, apogan-te sntraŭ dorso de apogseĝo. Sur tableto brulis kandelo; ĝi verŝis tre brilan lumon, kvankam estis malpli dika ol lanugero de leontodo. Lito el glanduono estis kuspita: el sub deĵetita litkovrilo montriĝis kuseno en neĝoblanka koverto.
 
 —Antaŭe oni nomis min ”Ganzelius-Monto”, poste —
 
@@ -634,7 +634,7 @@ La kandelo-lanugero lumis mirinde forte: eble, kaj tra la trabaj muroj, kaj eĉ 
 
 —Kaj nenion plian? — La voĉo de metr Ganzelius esprimis miron kaj ion plian: verŝajne kompaton?
 
-Mi silentis. La okuloj de metr Ganzelius ekbrilegis. Li saltis sur la seĝon, deĵetis laąlaton kaj restis en arĝent-aspekta triko.
+Mi silentis. La okuloj de metr Ganzelius ekbrilegis. Li saltis sur la seĝon, deĵetis laĥlaton kaj restis en arĝent-aspekta triko.
 
 —O-la-la! — li kriis, svinginte la manojn, kvazaŭ flugilojn, kaj komencis malgrandiĝi.
 
@@ -1004,7 +1004,7 @@ Mi tuj sentis, ke tio estas sciplena, eĉ la plej sciplena homo — Magistro ebl
 
 ”La Magistro, Tondilo kaj Luno”, — mi ekpensis kaj, verŝajne, eldiris tion voĉe. Almenaŭ en la sama momento la figuroj sur la muro kunverŝiĝis en senformajn makulojn, malfermiĝis pordo, kiun mi ĝis nun ne rimarkis, kaj sur la sojlo aperis la Magistro — ne pentrita, sed tute vera.
 
-—La Magistro, Tondilo kaj Luno! — eldiris li per akra voĉo, kiu, tamen, ne timigis eĉ iomete. — Kaj kio sekvas el tio? ĉu signifas, ke estas permesite maltrankviligi la okupatajn homojn nokte?! Precipe tute fremdajn kaj ne havantajn la honoron esti konataj kun via Moŝto kaj ne strebantaj al tiu honoro! A˛, vi bezonas tuj ĉirkaŭrigardi la urbon?! A˛, vi ne povas atendi eĉ dum unu minuto, ĉar, ne donu Dio, okazos eventoj, kiuj . . . Do kiel min tuŝas la eventoj, kiuj . . . ne donu Dio, okazos?
+—La Magistro, Tondilo kaj Luno! — eldiris li per akra voĉo, kiu, tamen, ne timigis eĉ iomete. — Kaj kio sekvas el tio? ĉu signifas, ke estas permesite maltrankviligi la okupatajn homojn nokte?! Precipe tute fremdajn kaj ne havantajn la honoron esti konataj kun via Moŝto kaj ne strebantaj al tiu honoro! Aĥ, vi bezonas tuj ĉirkaŭrigardi la urbon?! Aĥ, vi ne povas atendi eĉ dum unu minuto, ĉar, ne donu Dio, okazos eventoj, kiuj . . . Do kiel min tuŝas la eventoj, kiuj . . . ne donu Dio, okazos?
 
 La Magistro diris rapide, kvazaŭ grumblante respondante ies demandojn; sed mi demandis pri nenio. Li svingis la libron, kaj el ĝi glitis la Granda Ursino.
 
@@ -1023,7 +1023,7 @@ Apud li flugis la Luno; ĝi frosteme vindis sin per nubo, kiel per lanuga tuko.
 
 Kure la Magistro diris sub sia nazo:
 
-—La maljunulo Ganzelius ne kvietiĝis. Certe, se oni nomas la filon Silvero — arĝenta — kaj pensas, ke lia sorto ankaŭ estos arĝenta, sed li fariĝos ŝtona, tio oni tre malfacile toleras, o˛, malfacile! Sed Turroputo! Tempas kompreni, Ganzelius, ke kun Turroputo vi ne sukcesos.
+—La maljunulo Ganzelius ne kvietiĝis. Certe, se oni nomas la filon Silvero — arĝenta — kaj pensas, ke lia sorto ankaŭ estos arĝenta, sed li fariĝos ŝtona, tio oni tre malfacile toleras, oĥ, malfacile! Sed Turroputo! Tempas kompreni, Ganzelius, ke kun Turroputo vi ne sukcesos.
 
 Longe tempas, maljunulo!
 
@@ -1169,7 +1169,7 @@ Se vi revas, la rev’ plenumiĝos, Se ne timas, la rev’ plenumiĝos, Kaj nigr
 Donn-donn-donn.
 
 
-MI KONATIAS KUN A˘UMDUS A˘UM
+MI KONATIAS KUN AĤUMDUS AĤUM
 
 Mi sukcesis ne perdi la vojon en stretaj defilejoj de la Malnova urbo, sed, iufoje rigardante al la ventoflago, eliris ĝuste al la Apoteko. Maljunulo-provizoro, bonulo, tuj donis al mi la tablojdon de malpliigo.
 
@@ -1188,11 +1188,11 @@ Kio okazus kun mi, se ne estus la provizoro! Certe, la Instruisto estas Pizulo. 
 
 En Oficejo por varbado de kurmuŝoj mi antaŭpagis di-finitan pagon por diurno kaj ricevis metalan skatolon, simila al dometo. Sur la pordeto estis albatita la tabelo:
 
-”A˛umdus A˛um. Sen afero ne tedu.”
+”Aĥumdus Aĥum. Sen afero ne tedu.”
 
 Mi ridetis al la severa averto kaj kaporompe rapidis al la gastejo.
 
-Malforta, sed tre komprenebla kaj altrudiĝema zumado haltigis min. La Instruisto instruis al mi dialektojn de majaj skaraboj kaj burdoj, tial mi de la unuaj minutoj bone komprenis A˛umdus A˛um, ankaŭ rilatantan al la
+Malforta, sed tre komprenebla kaj altrudiĝema zumado haltigis min. La Instruisto instruis al mi dialektojn de majaj skaraboj kaj burdoj, tial mi de la unuaj minutoj bone komprenis Aĥumdus Aĥum, ankaŭ rilatantan al la
 
 ”zumantoj”.
 
@@ -1200,20 +1200,20 @@ Malforta, sed tre komprenebla kaj altrudiĝema zumado haltigis min. La Instruist
 
 Mi ĝuste enfostiĝis. Estu mi homo ne fiera, kaj pro kio mi povas fieri, sed kiam ordinara muŝo nomas vin pulo kaj kamelo, tio al multaj ne plaĉos.
 
-Oni bezonis, oni tuj bezonis starigi A˛umdus A˛um sur ĝian placon, sed mi ne elpensis kiel, ĉar mi pensas malrapide.
+Oni bezonis, oni tuj bezonis starigi Aĥumdus Aĥum sur ĝian placon, sed mi ne elpensis kiel, ĉar mi pensas malrapide.
 
-En la gasteja ĉambro mi kuŝigis sur la tablon la dometon kun A˛umdus, la bluajn tablojdon de la malpliigilo kaj tiu de la pliigilo.
+En la gasteja ĉambro mi kuŝigis sur la tablon la dometon kun Aĥumdus, la bluajn tablojdon de la malpliigilo kaj tiu de la pliigilo.
 
 ”Jen nun mi fariĝos kiel fazeolero,” — mi pensis, ek-tremante kvazaŭ de malvarmo.
 
 
 Bildo de la Instruisto, emerĝinta en la memoro, helpis min venki la heziton.
 
-”Estu, kio estos,” — mi diris al mi mem kaj jam portis bluan tablojdon al la buŝo, kiam denove aŭdiĝis la unusona zumado de A˛umdus; ĝi lerte malfermis la pordeton de sia dometo kaj staris sur la sojlo:
+”Estu, kio estos,” — mi diris al mi mem kaj jam portis bluan tablojdon al la buŝo, kiam denove aŭdiĝis la unusona zumado de Aĥumdus; ĝi lerte malfermis la pordeton de sia dometo kaj staris sur la sojlo:
 
 —Atendu, amiĉjo! Antaŭ ĉio, laŭ la kondiĉoj de la var-bo, vi devas nutri min.
 
-Mi prenis el la poŝo pinĉaĵon da paneroj, sekaj pro longa kuŝado kaj ĵetis ĝin al A˛umdus, sed tiu malesti-me balancetis per la kapo:
+Mi prenis el la poŝo pinĉaĵon da paneroj, sekaj pro longa kuŝado kaj ĵetis ĝin al Aĥumdus, sed tiu malesti-me balancetis per la kapo:
 
 —Ne, karulo! Forigu tion, mi ne toleras malpuron . . .
 
@@ -1221,9 +1221,9 @@ Jen tiel . . . Kaj nun akiru guton da sukera siropo, mal-densigita, certe, en va
 
 Mi havas cedeman karakteron, sed nun en mi ĉio bolis. Mi devis kuri malsupren, en restoracion, por akiri varmegan akvon kaj pisti sukeron.
 
-A˛umdus vespermanĝis netolereble malrapide; post ĉiu gluto aŭdeblis ĝia unusona zumado:
+Aĥumdus vespermanĝis netolereble malrapide; post ĉiu gluto aŭdeblis ĝia unusona zumado:
 
-—Verkistoj laŭdegas la birdojn kaj nigrigas nin, escepte de la inspirita bildo de Muą-Cokotuą3. Sed fakte, —
+—Verkistoj laŭdegas la birdojn kaj nigrigas nin, escepte de la inspirita bildo de Muĥ-Cokotuĥ3. Sed fakte, —
 
 kaj vi pri tio baldaŭ konsentos, — ne ekzistas io pli raba kaj danĝera ol birdo. En la mondo ĉio relativas, amiĉjo.
 
@@ -1232,13 +1232,13 @@ kaj vi pri tio baldaŭ konsentos, — ne ekzistas io pli raba kaj danĝera ol bi
 
 Mi duonsidis sur la tablorando, tenante en la dekstra mano la malpliigilon, kaj en la maldekstra glason da akvo por posttrinki la tablojdon.
 
-—Bone, — zumis A˛umdus, lavante la piedojn. Mi pretas kaj atendas. Antaŭ ol vi glutos la malpliigilon, penu adopti la jenan . . .
+—Bone, — zumis Aĥumdus, lavante la piedojn. Mi pretas kaj atendas. Antaŭ ol vi glutos la malpliigilon, penu adopti la jenan . . .
 
 —Gardu ĉe vi la muŝan saĝaĉon, — interrompis mi.
 
 Mi ne povis plu toleri kaj eksplodis, al kio kontribuis la angoraj pensoj pri antaŭstarantaj malfacilaĵoj.
 
-—Kiel vi volas, kiel vi volas, — respondis A˛umdus, premante la flugiletojn kaj turnante sin al mi per la dorso.
+—Kiel vi volas, kiel vi volas, — respondis Aĥumdus, premante la flugiletojn kaj turnante sin al mi per la dorso.
 
 Mi glutis la tablojdon, sentis netolereblan kapturnon kaj por kelkaj sekundoj perdis konscion. Kiam mi rekonsciiĝis, sub mi ampleksis profundegaĵo sen fundo.
 
@@ -1253,18 +1253,18 @@ Mi kuris al la ruĝa tablojdo, kun grandega peno, ŝvi-tante, turnigis ĝin sur 
 
 Larmoj senesperaj, ne moligantaj la malĝojon, fluis el la okuloj.
 
-—Kvietiĝu, — zumis en tiu malĝojega sekundo A˛umdus. — Certe, se vi antaŭvideme dispistus la tablojdon de la pliigilo, — tion do mi volis konsili, kiam vi tiel krude min silentigis . . . Sed, je via feliĉo, A˛umdus ankoraŭ ekzistas; deĵetu la pereigantan neobeon . . . kaj mi do elpensos ion.
+—Kvietiĝu, — zumis en tiu malĝojega sekundo Aĥumdus. — Certe, se vi antaŭvideme dispistus la tablojdon de la pliigilo, — tion do mi volis konsili, kiam vi tiel krude min silentigis . . . Sed, je via feliĉo, Aĥumdus ankoraŭ ekzistas; deĵetu la pereigantan neobeon . . . kaj mi do elpensos ion.
 
-Mi komencis varmege aserti al A˛umdus, ke mi tute fidas ĝian saĝecon.
+Mi komencis varmege aserti al Aĥumdus, ke mi tute fidas ĝian saĝecon.
 
 —Bone, bone! — grumblante interrompis ĝi. — Do sidiĝu sur min, kaj ni flugos. Vi ne estas en infanĝardeno, tempas labori . . .
 
 Mi surseliĝis, per ambaŭ manoj kaptinte la selkapon.
 
-A˛umdus krute startis supren, kaj tra malfermita vazistaso ni elflugis en la urbon.
+Aĥumdus krute startis supren, kaj tra malfermita vazistaso ni elflugis en la urbon.
 
 
-A˘UMDUS KLERIGAS LA RACION
+AĤUMDUS KLERIGAS LA RACION
 
 Dum la unuaj minutoj de la flugo min naŭzis, kaj mi povis pensi pri nenio, nur penis ne rigardi malsupren, kie brulis fajroj de la nokta urbo kaj kvazaŭ grizaj arboj sen branĉoj leviĝis turoj al la ĉielo.
 
@@ -1272,7 +1272,7 @@ Poste mi ĉirkaŭrigardis.
 
 Ni flugis ne al la placo, sed al tute alia flanko. Mi nekuraĝe demandis, kial ĝi estas elektinta tiun ĉirkaŭvojon.
 
-A˛umdus respondis per severa edifo.
+Aĥumdus respondis per severa edifo.
 
 —Vi scias, amiĉjo, muŝoj simile al homoj ne naskiĝas tiaj kleraj, kia mi estis dum nia renkontiĝo. Verŝajne, en la juneco mi estis ne pli saĝa ol vi. Sed mi uzas ĉiun oka-zon, por per vojaĝoj kaj rigardado de la ĉirkaŭaĵo klerigi la racion.
 
@@ -1280,7 +1280,7 @@ Post longa flugado ni flugis en fenestron de kuirejo, kie malgraŭ la malfrua ho
 
 —La bonulino Katrin ne pardonus, se mi rifuzus gustumi ŝian kuiraĵon. Oni devas ĝojigi la proksimajn, —
 
-zumis A˛umdus.
+zumis Aĥumdus.
 
 
 Katrin, malgranda, dika maljunulino, iom bizare de-monstris la ĝojon. ŝi kaptis longan viŝilon kaj, turnante
@@ -1289,17 +1289,17 @@ Katrin, malgranda, dika maljunulino, iom bizare de-monstris la ĝojon. ŝi kapti
 
 —Kŝ, malbenita, eĉ nokte ne ekzistas ripozo.
 
-Ni kun A˛umdus feliĉe eskapis la danĝeron. Aranĝinte sin sur la plafono kaj rigardante al la folioj de bru-na glua papero ”morto al la muŝoj”, kuŝigitajn sur tablo kaj fenestrobreto, A˛umdus diris:
+Ni kun Aĥumdus feliĉe eskapis la danĝeron. Aranĝinte sin sur la plafono kaj rigardante al la folioj de bru-na glua papero ”morto al la muŝoj”, kuŝigitajn sur tablo kaj fenestrobreto, Aĥumdus diris:
 
 —Diabla inventaĵo. Mi pensas, ke se sur la tero laŭ justo reĝus la muŝoj kaj mi estus la ĉefa Muŝo, mi neniam permesus fari tiajn kaptilojn por homoj. Kvankam, kiu scias, — pensoplene zumis ĝi post minuto, — la malkreskuloj ploras, kiam ilin ofendas la kreskuloj, sed estiĝante kreskuloj, mem ofendas la malkreskulojn. ĉio relativas; vi, simplulo, tion ne komprenos.
 
-A˛umdus akiris antipatian manieron nomi min simplulo kaj eĉ — stultuleto. Sed kion oni faros, se mia estonteco dependis de ĝi? Kaj ekzistas alinomoj pli malbonaj.
+Aĥumdus akiris antipatian manieron nomi min simplulo kaj eĉ — stultuleto. Sed kion oni faros, se mia estonteco dependis de ĝi? Kaj ekzistas alinomoj pli malbonaj.
 
 Tuj mi ne povas rememori, sed certe multaj alinomoj estas multe pli ofendaj.
 
 Do ne gustuminte ĉerizan konfitaĵon, ni flugis el la kuirejo.
 
-Kiam ni estis super la placo, A˛umdus decidis viziti la urbodomon.
+Kiam ni estis super la placo, Aĥumdus decidis viziti la urbodomon.
 
 —Vi konatiĝos kun artaĵoj, atentindaj kaj ne por tiu simplulo!
 
@@ -1333,7 +1333,7 @@ kulpe respondis la Magistro.
 
 —Sed mi ankoraŭ havas vin, bela Tondilo, do vi ne kostas ĉiujn riĉaĵojn de la mondo?! — diris la Magistro.
 
-—Enamiĝintaj muŝoj almenaŭ ne blindiĝas kaj ĉiam diferencigos muŝfungon de ĵaro da konfitaĵo, — juste rimarkis A˛umdus. i aranĝis sin sur la plafono, kaj mi pendis kapmalsupren: kun tiaj neoportunaĵoj oni devas humili, se oni uzas muŝon kiel kurbeston.
+—Enamiĝintaj muŝoj almenaŭ ne blindiĝas kaj ĉiam diferencigos muŝfungon de ĵaro da konfitaĵo, — juste rimarkis Aĥumdus. i aranĝis sin sur la plafono, kaj mi pendis kapmalsupren: kun tiaj neoportunaĵoj oni devas humili, se oni uzas muŝon kiel kurbeston.
 
 —Absurde! — klakis la Tondilo. — is vi ne akumulos milon da oraj, ne arogu eĉ rigardi miaflanken. O, mi ne-feliĉa. Aliaj, veraj majstroj, faras verajn aĵojn el vera metalo — franciskojn, hakilojn, lancojn. Kaj vendas por
 
@@ -1362,13 +1362,13 @@ Torenton de l’ viv’ haltiganta, Estas ĝi.
 
 Dume Turroputo eliris el la fendo, kie li kaŝiĝis, etendis la mantelon, kiel pavo etendas la voston, leviĝis sur la piedpintoj, kaj kiam la Tondilo eksilentis, tuj hojlis, kvazaŭ ŝakalo al la luno.
 
-—O plej bela, saĝa kaj mirakla! Donacu minuton da atento al fremdlandano, kiu survoje al vi venkis miloj da ŝtormoj kaj batalis kontraŭ legioj da monstroj. Mi ĉirkaŭveturis la tutan mondon, kaj ĉie, en landoj, multe-loĝigitaj kaj senhomaj, popoloj, donacitaj de la genio de versarto kaj senvoĉaj pro sia sovaĝeco, loĝantoj de duoninsuloj, insuloj kaj ar˛ipelagoj kantis himnojn honore al vi, o Tondilo!
+—O plej bela, saĝa kaj mirakla! Donacu minuton da atento al fremdlandano, kiu survoje al vi venkis miloj da ŝtormoj kaj batalis kontraŭ legioj da monstroj. Mi ĉirkaŭveturis la tutan mondon, kaj ĉie, en landoj, multe-loĝigitaj kaj senhomaj, popoloj, donacitaj de la genio de versarto kaj senvoĉaj pro sia sovaĝeco, loĝantoj de duoninsuloj, insuloj kaj arĥipelagoj kantis himnojn honore al vi, o Tondilo!
 
 Kia senhontema absurdaĵo! Sed se vi nur vidus, kio fariĝis kun la Tondilo dum Turroputo hojlis. La brusto de ĝi pasie leviĝadis, sur la vangoj ruĝkolore elpaŝis freŝa rusto, la pikantaj okuletoj briladis.
 
-—A˛, kion vi diras, — afekte ĝi klakis. — Certe mi scias, kiel iuj ŝatas min. Min do ne tuŝas la Magistro, almoza oldulaĉo, eĉ tiu Junulo — la ŝtona kaj, mi arogas diri, el bona familio, ne kondukas de mi la rigardon . . .
+—Aĥ, kion vi diras, — afekte ĝi klakis. — Certe mi scias, kiel iuj ŝatas min. Min do ne tuŝas la Magistro, almoza oldulaĉo, eĉ tiu Junulo — la ŝtona kaj, mi arogas diri, el bona familio, ne kondukas de mi la rigardon . . .
 
-Sed tamen, kvankam mi estas dorlotita pro atento, tio, kion vi diras pri la insuloj, duoninsuloj kaj ar˛ipelagoj,
+Sed tamen, kvankam mi estas dorlotita pro atento, tio, kion vi diras pri la insuloj, duoninsuloj kaj arĥipelagoj,
 
 — se tio estas vera, mi do ne toleras flaton . . .
 
@@ -1383,7 +1383,7 @@ Nun tranĉu.
 
 Kelkaj dekoj da paperaj figuretoj glitis el la manoj de la Tondilo kaj, falinte sur la plankon, viviĝis.
 
-—La egalaj hometoj! — softe a˛is A˛umdus. i tute tremis. La unuan fojon mi vidis A˛umdus timigita. Verŝajne ĝi jam puŝiĝis kun la egalaj hometoj. Mi ankaŭ sentis angoron, mi ja memoris la rakonton de la Instruisto pri la Regno de Buf’ la Naŭa, kaj la vortoj de li: ”Ti-mu la egalajn hometojn!”
+—La egalaj hometoj! — softe aĥis Aĥumdus. i tute tremis. La unuan fojon mi vidis Aĥumdus timigita. Verŝajne ĝi jam puŝiĝis kun la egalaj hometoj. Mi ankaŭ sentis angoron, mi ja memoris la rakonton de la Instruisto pri la Regno de Buf’ la Naŭa, kaj la vortoj de li: ”Ti-mu la egalajn hometojn!”
 
 La Tondilo ŝatis la laboron; la figuretoj deke kaj cen-te faladis sur la plankon. Viviĝinte, ili viciĝadis kolumne kaj komencadis marŝi.
 
@@ -1391,7 +1391,7 @@ La Tondilo ŝatis la laboron; la figuretoj deke kaj cen-te faladis sur la planko
 
 De ie ĉe la hometoj aperis pikoj kaj tamburoj.
 
-—Mi ne povas, — diris A˛umdus, flugante en magis-tran kameron.
+—Mi ne povas, — diris Aĥumdus, flugante en magis-tran kameron.
 
 La Magistro, kiel li estis vestita, dormis sur la streta fera lito.
 
@@ -1400,13 +1400,13 @@ Apud li sur tabureto kuŝis la monujo. Laŭ la muroj rampis oniskoj, striete flu
 Sed ĉi tie ne ekzistis la egalaj hometoj kaj malica Tondilo, kaj ĉi tie oni spiris pli facile . . .
 
 
-—Ni ripozu, — zumis A˛umdus, aranĝante sin sur la plafono kaj fermante la okulojn.
+—Ni ripozu, — zumis Aĥumdus, aranĝante sin sur la plafono kaj fermante la okulojn.
 
 Tra la pordon enkuris Turroputo. ŝtele ĉirkaŭrigardinte, li klinis sin super la Magistro, tuj rektiĝis kaj malaperis.
 
 Mi pensis, ke Turroputo ŝtelis ĉe la Magistro liaj veaj groŝoj, sed la monujo kiel antaŭe kuŝis sur la tabureto, kaj mi kvietiĝis.
 
-—Ne, ne, — angore zumis A˛umdus. — Ion fian li faris.
+—Ne, ne, — angore zumis Aĥumdus. — Ion fian li faris.
 
 La Magistro en dormo spiris egalmezure kaj kviete. Ni denove flugis en la unuan ĉambron. Turroputo staris sur la fenestrobreto. Svinginte la mantelon, li diris:
 
@@ -1418,7 +1418,7 @@ Jen, signife, kiel malproksime iris la afero! Kaj kia
 
 ”Glacia Mondo”?! Turroputo komencis rapide malsupre-niri, elklariĝis, ke sub la hedero en muro de la turo ekzistas fera ŝtuparo.
 
-—Ni flugu, — en afekcio zumis A˛umdus.
+—Ni flugu, — en afekcio zumis Aĥumdus.
 
 En la pordo aperis la Magistro. Li iris, duonferminte la okulojn kaj etendinte antaŭen la manojn, kvazaŭ en sonĝo. Lia vizaĝo estis tre pala.
 
@@ -1439,7 +1439,7 @@ Kaj nigra malĝoj’ forgesiĝos.
 
 La Magistro kondukis per la manoj laŭ la luna radio, kvazaŭ ion modlis el ĝi. En la radio aperis — mi ne scias, kiel diri alimaniere — la Princino. Neniam ŝi estis tiel bela, kiel en tiu momento.
 
-A˛umdus softete a˛is, kaj ĉe mi la okuloj pleniĝis de larmoj.
+Aĥumdus softete aĥis, kaj ĉe mi la okuloj pleniĝis de larmoj.
 
 —Bonan tagon, patro! — diris la Princino.
 
@@ -1473,9 +1473,9 @@ Aŭdeblis malica klako de la Tondilo, pri kiu mi preskaŭ tute forgesis:
 Tiam regnus mi, Tondilo, kaj la malsaĝaj Princinoj havus nenion por fari en la mondo . . . Negrave, min amas la riĉa kaj nobla fremdlandano. Kaj se . . . Finfine taŭgos la oldulaĉo Magistro . . .
 
 
-La Tondilo parolis softe, preskaŭ flustre. Tamen por ni kun A˛umdus ĉio do estis aŭdebla! Kial do la kompatinda Magistro nenion aŭdis?
+La Tondilo parolis softe, preskaŭ flustre. Tamen por ni kun Aĥumdus ĉio do estis aŭdebla! Kial do la kompatinda Magistro nenion aŭdis?
 
-—La enamiĝintaj muŝoj almenaŭ ne surdas, — enpen-sante zumis A˛umdus.
+—La enamiĝintaj muŝoj almenaŭ ne surdas, — enpen-sante zumis Aĥumdus.
 
 —ŝajnas al mi, ke tio estos timinda, sed, verŝajne, la plej feliĉa nokto, — diris la Magistro.
 
@@ -1484,13 +1484,13 @@ LA HORLOO IRAS INVERSE
 
 Ni flugis el la turo.
 
-—Je Turroputo! — entuziasme zumis A˛umdus.
+—Je Turroputo! — entuziasme zumis Aĥumdus.
 
 Ni atingu la Sorĉiston kaj forigu lin, alie li ekzistigos tian . . .
 
 —Kiel ni lin forigos? — malkuraĝe demandis mi.
 
-—Mi jam elpensos, Simplulo! Kredu al A˛umdus!
+—Mi jam elpensos, Simplulo! Kredu al Aĥumdus!
 
 En la hela nokto blovetis malvarmego. Nigra ombro kuŝiĝis sur la placon. ”Don”, — la lastan fojon sonoris la horloĝo, kaj aŭdiĝis tute aliaj sonoj, kvazaŭ iu per tranĉi-lo skrapus laŭ vitro. ”Tĵarĉ-tĵarĉ-tĵarĉ”, — raŭkis la horloĝo.
 
@@ -1509,11 +1509,11 @@ Tĵarĉ . . . Tĵarĉ . . . Tĵarĉ . . .
 
 La horloĝo ripetadis kaj ripetadis la timindajn liniojn.
 
-—Kion tio signifas? — timigite demandis A˛umdus.
+—Kion tio signifas? — timigite demandis Aĥumdus.
 
 —Mi ne scias . . . Eble al la horloĝo ŝajnas, kvazaŭ revenas la mezepoko?! — respondis mi.
 
-—La mez-epoko?! Hm! — zumis A˛umdus en sia kutima instrua tono. — Ne plu tiel malbone. La ”meza”, certe, estas malpli bona ol la ”bona”, sed pli bona ol la
+—La mez-epoko?! Hm! — zumis Aĥumdus en sia kutima instrua tono. — Ne plu tiel malbone. La ”meza”, certe, estas malpli bona ol la ”bona”, sed pli bona ol la
 
 ”malbona”. Oni ne bezonas esti muŝo por elpensi tion.
 
@@ -1521,7 +1521,7 @@ La horloĝo ripetadis kaj ripetadis la timindajn liniojn.
 
 Tiam estis tiaj ekzekutistoj — inkvizistoj. Ili bruligadis sciencistojn, ĉar ili rigardis al la steloj. Ili bruligadis kna-binojn, ĉar ili estis belaj kaj ĝojaj, pli amis danci ol aŭskulti homiliojn. Kaj ili bruligadis bonajn homojn, kiuj skribis librojn, mokantajn kaj damnantajn la ekzeku-tistojn.
 
-—Strangaj estaĵoj estas homoj, — zumis A˛umdus. —
+—Strangaj estaĵoj estas homoj, — zumis Aĥumdus. —
 
 Ne, muŝoj ne bruligas muŝojn . . .
 
@@ -1529,7 +1529,7 @@ En la fenestro aperis la Magistro.
 
 —Katastrofo! — li ekkriiis. La ŝlosilo estas ŝtelita! La horloĝo ekiris inverse. ĉu denove Turroputo?!
 
-Aŭdinte la vortojn de la Magistro, A˛umdus krute
+Aŭdinte la vortojn de la Magistro, Aĥumdus krute
 
 ĝiris, kaj ni denove flugis al la turo.
 
@@ -1538,7 +1538,7 @@ Aŭdinte la vortojn de la Magistro, A˛umdus krute
 
 —Neniu, Magistroĉjo! — per klakanta mensoga voĉo respondis la Tondilo. — Mi ne foriris de vi eĉ unu paŝon, ĉiam depelis tedantajn kaj malsaĝajn muŝojn.
 
-—La kovarda Tondilo! — indigninte zumis A˛umdus.
+—La kovarda Tondilo! — indigninte zumis Aĥumdus.
 
 — Sed mi ankoraŭ kvitos kun vi.
 
@@ -1546,7 +1546,7 @@ Post paŭzo la Magistro laŭte diris:
 
 —Mi kredas al vi. Oni ne povas perfidi homon, se li tiom vin amas . . .
 
-Kompatinda Magistro, mi ankaŭ kredas al homoj. Sed kio mi estas? ”Simplulo”, — kiel esprimas sin A˛umdus.
+Kompatinda Magistro, mi ankaŭ kredas al homoj. Sed kio mi estas? ”Simplulo”, — kiel esprimas sin Aĥumdus.
 
 Sed la plej sciplena homo devus scii, al kiu kredi kaj al kiu ne. Alie por kio taŭgas tuta lia dokteco?
 
@@ -1559,7 +1559,7 @@ GLACIA PRIZONO
 
 Ni flugis super la placo, de la turo al la urbodomo.
 
-Sub la flugilo de A˛umdus montriĝis stranga urbo. Kiel ĝi aperis en la dezerta ŝtona placo, tie, kie ĵus ne estis eĉ unu konstruaĵo? En griza malvarma lumo etendiĝis rektaj stratoj. Laŭ ili, inter kvadrataj domoj, marŝis, ne fleksante la genuojn, la egalaj hometoj en grizaj uniformoj, kun tamburoj kaj lancoj.
+Sub la flugilo de Aĥumdus montriĝis stranga urbo. Kiel ĝi aperis en la dezerta ŝtona placo, tie, kie ĵus ne estis eĉ unu konstruaĵo? En griza malvarma lumo etendiĝis rektaj stratoj. Laŭ ili, inter kvadrataj domoj, marŝis, ne fleksante la genuojn, la egalaj hometoj en grizaj uniformoj, kun tamburoj kaj lancoj.
 
 Tra bruego de la tamburoj aŭdiĝis ŝakala hojlado: Al pensoj plataj estu ema,
 
@@ -1567,11 +1567,11 @@ Pens’ plata estas praktikema!
 
 Jen kie li, nia malamiko Turroputo!
 
-A˛umdus komencis krute malsupreniĝi, preta surter-iĝi, sed ne tuŝis la teron, kaj vibrigante la flugilojn, senmove pendis en la aero.
+Aĥumdus komencis krute malsupreniĝi, preta surter-iĝi, sed ne tuŝis la teron, kaj vibrigante la flugilojn, senmove pendis en la aero.
 
 —Kio okazis al vi? — demandis mi.
 
-—Mi ne povas! — per tremanta voĉo devokiĝis A˛umdus. — Tie estas ”Morto al la muŝoj”!
+—Mi ne povas! — per tremanta voĉo devokiĝis Aĥumdus. — Tie estas ”Morto al la muŝoj”!
 
 Al ĝi ŝajnis, ke la stratoj estas pavimitaj de la glua papero.
 
@@ -1646,9 +1646,9 @@ kiel decas — al la pasintaj gloraj, glaciaj, sangaj tempoj.
 
 Ili viciĝis kolumne kaj kun levitaj lancoj kuris al mi.
 
-”La fino . . . Nur A˛umdus povus savi min”, — sen ia espero pensis mi kaj levis la kapon, por rigardi en la ste-lan ĉielon la lastan fojon.
+”La fino . . . Nur Aĥumdus povus savi min”, — sen ia espero pensis mi kaj levis la kapon, por rigardi en la ste-lan ĉielon la lastan fojon.
 
-Kaj vidis A˛umdus!
+Kaj vidis Aĥumdus!
 
 En la hela luna lumo ĝi glitis laŭ kruta ĝiro, kaj poste, kuniginte la flugilojn, sentime ekplonĝis. Kaj ankoraŭ
 
@@ -1670,7 +1670,7 @@ Per frostitaj fingroj mi eligis la panjan karbeton kaj ĉirkaŭrigardis. Super l
 
 ”En glacion estas transformanta! Transformanta!!
 
-Transformanta!!!” Do glaciiĝis kaj mia kara Instruisto, kaj la Magistro, sed kiu pensis pli ol ili? Glaciiĝis la Princino, kaj glaciiĝis la ĵus revivinta Silvero, tiel timinde pa-gante pro la eterna amo? Do la tuta mondo transformiĝis en glacion? Aŭ aliflanke de la malbenita glacia kloŝo la homoj vivas laŭmalnove? Kaj tie atendas min, ne per-dante esperon, A˛umdus kaj la Magistro?!
+Transformanta!!!” Do glaciiĝis kaj mia kara Instruisto, kaj la Magistro, sed kiu pensis pli ol ili? Glaciiĝis la Princino, kaj glaciiĝis la ĵus revivinta Silvero, tiel timinde pa-gante pro la eterna amo? Do la tuta mondo transformiĝis en glacion? Aŭ aliflanke de la malbenita glacia kloŝo la homoj vivas laŭmalnove? Kaj tie atendas min, ne per-dante esperon, Aĥumdus kaj la Magistro?!
 
 
 Mi staris, premita de la vento al ŝtona muro de domo.
@@ -1717,7 +1717,7 @@ LA MAGIA ŜLOSILETO
 
 ĉio estis ankoraŭ pli malfacila, ol mi estis supozan-ta. La ŝlosilo de la horloĝo estis fiksita al ŝtala ĉeneto per ringo, fermita de seruro. Mi ekploris pro senfor-to.
 
-Estis aŭdeblaj la oftaj batoj de rompiloj kontraŭ la glacion. Iomete plu, kaj la hometoj liberigos Turroputon el la glacia kapto. Tiam la eskapo estos neebla. Premin-te la orelojn per la polmoj, mi diris al mi: ”Pensu dum ne estas malfrue! Kion farus anstataŭ vi A˛umdus kaj la Magistro? Kiel agus metr Ganzelius?”
+Estis aŭdeblaj la oftaj batoj de rompiloj kontraŭ la glacion. Iomete plu, kaj la hometoj liberigos Turroputon el la glacia kapto. Tiam la eskapo estos neebla. Premin-te la orelojn per la polmoj, mi diris al mi: ”Pensu dum ne estas malfrue! Kion farus anstataŭ vi Aĥumdus kaj la Magistro? Kiel agus metr Ganzelius?”
 
 Subite mi ne memoris, sed kvazaŭ aŭdis la voĉon de la Instruisto:
 
@@ -1741,11 +1741,11 @@ Ekbrilis strieto de la nigra nokta ĉielo kaj sur ĝi — hel-hela steleto. Anda
 
 akresona, ke Turroputo silentis duonvorte. En la alto malfermiĝis cirklo de stelplena ĉielo, kaj samtempe mi sentis timindan baton, pro kiu misvenis.
 
-Mi rekonsciiĝis de leĝera venteto, ĉirkaŭblovinta la vizaĝon. La kapo min tre doloris. Mi pene malfermis la okulojn kaj vidis A˛umdus. i svingis la flugiletojn, kiel ventumilo.
+Mi rekonsciiĝis de leĝera venteto, ĉirkaŭblovinta la vizaĝon. La kapo min tre doloris. Mi pene malfermis la okulojn kaj vidis Aĥumdus. i svingis la flugiletojn, kiel ventumilo.
 
 —Kie ni estas? — mi demandis.
 
-—Finfine! — A˛umdus ekridetis kaj faris profundan elspiron. — Kvietiĝu. Vi estas en libero. Mi rimarkis la karbeton, ni kun la Magistro kaptis la laĉeton kaj ektre-nis — komence aperis vi, kaj post vi la ŝlosilo.
+—Finfine! — Aĥumdus ekridetis kaj faris profundan elspiron. — Kvietiĝu. Vi estas en libero. Mi rimarkis la karbeton, ni kun la Magistro kaptis la laĉeton kaj ektre-nis — komence aperis vi, kaj post vi la ŝlosilo.
 
 Mi kuŝis sur la malserene ekbrilanta glacio. Estis ho-rore pro tio, ke tiel proksima estis la urbo de la Egalaj Hometoj, kiu preskaŭ fariĝis por mi eterna prizono.
 
@@ -1753,15 +1753,15 @@ Dekstre nigris cirkla breĉo; tra ĝi oni eltiris min eksteren.
 
 ĉirkaŭrigardinte, mi ekvidis la turon, la aleon de maljunaj kaŝtanarboj kaj la urbodomon. Kaj vidis la Magistron: alte eksaltante, li hastis al la horloĝo.
 
-—Kiel ni emociis dum vi estis tie, — zumis A˛umdus.
+—Kiel ni emociis dum vi estis tie, — zumis Aĥumdus.
 
 — Kiom da fojoj mi diris, ke vi ne povas resti sola, ĉar vi estas tiel juna kaj ankoraŭ ne klerigis vian racion. Sed kio estas por ni konsiloj de amiko, se la naturo gratifikis nin per la spitema kaj malhumila karaktero . . .
 
-ŝajne, A˛umdus tute forgesis, kial mi restis sola. Estu tiel. ”Forgesita ofendo — sako, ĵetita de la ŝultroj, ofendo, kiun vi ne pardonas al la amiko, — ĝibo,” — kutimis ripeti la Instruisto.
+ŝajne, Aĥumdus tute forgesis, kial mi restis sola. Estu tiel. ”Forgesita ofendo — sako, ĵetita de la ŝultroj, ofendo, kiun vi ne pardonas al la amiko, — ĝibo,” — kutimis ripeti la Instruisto.
 
 —Sed kie estas Turroputo?! — demandis mi.
 
-—ĉu vi sopiras pri li? — subridis A˛umdus. Feliĉe, la glaciero vin nur tuŝis, sed lin tiel batis kontraŭ la kapo, ke li ne baldaŭ rekonsciiĝos . . . La Magistro petis nin plej baldaŭ trovi Silveron kaj la Princinon, — post minuto zumis A˛umdus. — Li tre maltrankviliĝas pro ilia sorto.
+—ĉu vi sopiras pri li? — subridis Aĥumdus. Feliĉe, la glaciero vin nur tuŝis, sed lin tiel batis kontraŭ la kapo, ke li ne baldaŭ rekonsciiĝos . . . La Magistro petis nin plej baldaŭ trovi Silveron kaj la Princinon, — post minuto zumis Aĥumdus. — Li tre maltrankviliĝas pro ilia sorto.
 
 Ni leviĝis aeren. Mi turniĝis. Ne estis glacia kupolo, nek Urbo de la Egalaj Hometoj. Ili malaperis same strange kaj subite, kiel ili aperis. ĉu eble ili iĝis nevideblaj nur por ni, ordinaraj homoj?!
 
@@ -1772,17 +1772,17 @@ la rev’ plenumiĝos!
 
 SUB LA KAŜTANARBOJ
 
-ĉe la maljunaj kaŝtanarboj ni ekvidis la Princinon kaj Junulon. A˛umdus sinkis sur folion de arbo, ĝuste super ili.
+ĉe la maljunaj kaŝtanarboj ni ekvidis la Princinon kaj Junulon. Aĥumdus sinkis sur folion de arbo, ĝuste super ili.
 
 Ne, ili ne parolis pri amo kaj ĉio tia, sed disputis, preskaŭ kverelis.
 
 Sur la kaŝtanarbojn falis nigra ombro; eble tial la Princino kaj Junulo ne estis inklinaj al amkonfesoj. Tre proksime, en distanco de kelkaj paŝoj la teron iluminis la tenera lumo de la luno. Sed la ombro andante surruliĝis la iluminitan spacon.
 
-—Baldaŭ tiu ĉi malbenita ombro de la horloĝo, iranta pasintecen, inundos la tutan mondon, se nur la Magistro . . . — angore zumis A˛umdus.
+—Baldaŭ tiu ĉi malbenita ombro de la horloĝo, iranta pasintecen, inundos la tutan mondon, se nur la Magistro . . . — angore zumis Aĥumdus.
 
 —Malvarme kaj tenebre, — triste diris la Princino.
 
-—Jes, malvarme kaj tenebre, ni do ree estas en la mezepoko, — e˛is la Junulo.
+—Jes, malvarme kaj tenebre, ni do ree estas en la mezepoko, — eĥis la Junulo.
 
 —ĉu morgaŭ oni ree kondukos vin al la Inkvizitoro?
 
@@ -1818,7 +1818,7 @@ Kaj la Junulo staris ĉe la benko sub kaŝtanarbo, kvazaŭ denove ŝtoniĝis. Li
 
 —Du mil libroj estas skribitaj pri maljuna doktoro Faŭsto, kiu vendis la animon al la diablo por ĉion scii kaj ĉion vidi. Kial do ekzistas tiel malmultaj libroj pri milionoj da homoj, kiuj vendas la animon al la diablo por nenion scii kaj nenion vidi?
 
-La Princino foriris ĉiam malproksimen, A˛umdus timiĝis.
+La Princino foriris ĉiam malproksimen, Aĥumdus timiĝis.
 
 —Do kio, ĉu oni atendu ankoraŭ okcent jaroj ĝis kiam ili denove renkontiĝos kaj denove kverelos? Do ne! — i kolere ekrigardis min. — Je kiu diablo vi rigardaĉas ĉiuflanken anstataŭ flugi al la Princino kaj ordoni al ŝi reveni.
 
@@ -1826,26 +1826,26 @@ Mi jam ĉesis atenti ŝian krudecon kaj eble pli trankvile respondis:
 
 —Unue, mi ne estas tute senpartia persono kaj mi pene pacigus la Princinon kun la Junulo, kvankam, certe, mi deziras al ili feliĉon. Kaj vi mem dum la tuta tempo zumas, ke mi estas simplulo; kiu aŭskultas simplu-lon?!
 
-—Absurdo! — preskaŭ ĝemkriis A˛umdus, eĉ ne finaŭskultinte min. — Mi la lastan fojon demandas vin: ĉu vi vere ne diros al la ĉarma pareto, ke ili pli rapide mo-viĝu el la ombro de la diabla horloĝo? Do tute proksime estas serena luna lumo! Mi konas vin, fabelistojn! Vi ĉiam trovos kaŭzon por resti flanke de interbatiĝo kun la plej nobla aspekto.
+—Absurdo! — preskaŭ ĝemkriis Aĥumdus, eĉ ne finaŭskultinte min. — Mi la lastan fojon demandas vin: ĉu vi vere ne diros al la ĉarma pareto, ke ili pli rapide mo-viĝu el la ombro de la diabla horloĝo? Do tute proksime estas serena luna lumo! Mi konas vin, fabelistojn! Vi ĉiam trovos kaŭzon por resti flanke de interbatiĝo kun la plej nobla aspekto.
 
 Mi terure ofendiĝis.
 
 —Kiel vi povas, do ĵus . . .
 
-—Nu, ne koleru, — ridetante, kvazaŭ nenio okazus, zumis A˛umdus. — Oni do diras al vi, ripozu, mi mem sukcesos.
+—Nu, ne koleru, — ridetante, kvazaŭ nenio okazus, zumis Aĥumdus. — Oni do diras al vi, ripozu, mi mem sukcesos.
 
-Kun tiuj vortoj A˛umdus startis aeren. Oni do ne tre agrable ”ripozas” sur la folio de kaŝtanarbo. Hazarda ventopuŝo deblovos vin. ĉiu pigra promenantulo-pasero post tempesta nokto povas senintence kolizii kun vi, kiel dirite, — ”venena vermeto.”
+Kun tiuj vortoj Aĥumdus startis aeren. Oni do ne tre agrable ”ripozas” sur la folio de kaŝtanarbo. Hazarda ventopuŝo deblovos vin. ĉiu pigra promenantulo-pasero post tempesta nokto povas senintence kolizii kun vi, kiel dirite, — ”venena vermeto.”
 
 ”Ne, ne pri tiu forpaso li revis”, — pensis mi pri si, kiel oni skribas en libroj. Sed, en vero, mi ne revis pri ia forpaso.
 
-Feliĉe, A˛umdus baldaŭ revenis. ĉu vi pensas, ke ĝi petis pardonon pro sia konduto? Nenio simila. i estis preskaŭ krevanta pro memkontenteco:
+Feliĉe, Aĥumdus baldaŭ revenis. ĉu vi pensas, ke ĝi petis pardonon pro sia konduto? Nenio simila. i estis preskaŭ krevanta pro memkontenteco:
 
 
 —Sur la selon, kaj ni flugu.
 
 Voje ĝi tuttempe babiladis.
 
-—Mi ne komprenas, kion farus homoj sen mi. Strangaj estaĵoj vi estas. ĉe ni, muŝoj, tio nomiĝas vantozu-mado. ĉu do gravas, kio giras ĉirkaŭ kio — ĉu la Tero ĉirkaŭ la Suno aŭ la Suno ĉirkaŭ la Tero. Muŝo ĉirkaŭ lampeto aŭ lampeto ĉirkaŭ muŝo . . . La Suno! Se tio estus kupra kuvo kun konfitaĵo. Ne, ili trovis, pri kio disputi, viaj laŭdataj Princino kaj Junulo. Sed mi do finĉagrenis ilin. Mi sidiĝis sur la nazojn, mordis ĝis kiam ili persekutis min. ĵus la unua radio de luna lumo falis sur ilin, la Princino diris: ”A˛, kiel bonas,” kaj li tute nekon-vene respondis: ”Je Dio, kiel vi belas.” Poste ŝi diris: ”Mi sonĝis koŝmaron.” Kaj li respondis: ”Mi ankaŭ sonĝis koŝmaron.” Kaj ili proksimiĝis unu al la alia . . . Kial do mi babilas — ni flugu, vi mem vidos.
+—Mi ne komprenas, kion farus homoj sen mi. Strangaj estaĵoj vi estas. ĉe ni, muŝoj, tio nomiĝas vantozu-mado. ĉu do gravas, kio giras ĉirkaŭ kio — ĉu la Tero ĉirkaŭ la Suno aŭ la Suno ĉirkaŭ la Tero. Muŝo ĉirkaŭ lampeto aŭ lampeto ĉirkaŭ muŝo . . . La Suno! Se tio estus kupra kuvo kun konfitaĵo. Ne, ili trovis, pri kio disputi, viaj laŭdataj Princino kaj Junulo. Sed mi do finĉagrenis ilin. Mi sidiĝis sur la nazojn, mordis ĝis kiam ili persekutis min. ĵus la unua radio de luna lumo falis sur ilin, la Princino diris: ”Aĥ, kiel bonas,” kaj li tute nekon-vene respondis: ”Je Dio, kiel vi belas.” Poste ŝi diris: ”Mi sonĝis koŝmaron.” Kaj li respondis: ”Mi ankaŭ sonĝis koŝmaron.” Kaj ili proksimiĝis unu al la alia . . . Kial do mi babilas — ni flugu, vi mem vidos.
 
 
 LA FINO DE LA RAKONTO PRI LA PRINCINO
@@ -1864,7 +1864,7 @@ Larmoj ekfluis el la okuloj de la Junulo. Ne, lia vizaĝo tute ne estis timinda.
 
 ”Kiel la Princino kruelas,” — mi pensis, forgesinte, ke ŝia koro estas envultita.
 
-—ĉio vanas, — triste zumis A˛umdus. — Tie ĉi eĉ mi ne povas helpi.
+—ĉio vanas, — triste zumis Aĥumdus. — Tie ĉi eĉ mi ne povas helpi.
 
 En tiu sekundo, nekonate de kie, aperis la Korvo. Li flugis al la Princino kaj diris homvoĉe:
 
@@ -1888,7 +1888,7 @@ LA LASTA BATALO KONTRAŭ TURROPUTO
 
 ŝajnas al mi, ke ĉi tie oni bonege sukcesos sen ni, —
 
-zumis A˛umdus. — Al la horloĝo . . . i ial grincas kaj grincas . . .
+zumis Aĥumdus. — Al la horloĝo . . . i ial grincas kaj grincas . . .
 
 Ni sukcesis ĝustatempe. La Magistro kun la ŝlosilo en la mano grimpis laŭ la glacia ŝtuparo. Kaj Turroputo estis tie. Feliĉe, li ne tute rekonsciiĝis de la glacierbato kaj agis ne tro certe. Adaptiĝinte, li kaptis la Magistron je la piedo.
 
@@ -1950,7 +1950,7 @@ Sed se la kanteto ne plenumiĝas? Okazas do kaj tiel?!
 
 Tagiĝis. Varma matena venteto turnadis centojn da ventoflagoj.
 
-—Ni flugu por adiaŭo en la urbodomon, — diris A˛umdus.
+—Ni flugu por adiaŭo en la urbodomon, — diris Aĥumdus.
 
 Stranga, blua kaj roza lumo plenigis la volban halon.
 
@@ -1961,7 +1961,7 @@ i estis depaŝanta kune kun la malhelo, kaj kun Buf’ la Naŭa, kaj kun ĉiuj l
 
 —Adiaŭ! Mi neniam plu vidos vin, — flustris mi, penante teni la larmojn. — Vi ne scios, kiel mi vin amas. Sed vi por ĉiam restos en mia koro tia — brilanta kaj varmig-anta per sia brilo la mondon.
 
-—Tempas, knabo, — mallaŭtete memorigis A˛umdus.
+—Tempas, knabo, — mallaŭtete memorigis Aĥumdus.
 
 Ni flugis el la urbodomo. Montriĝis la streta defilejo kaj la konata domo sub la tegola tegmento. Denove tio, kio aspektis de malproksime makuloj de humideco aŭ ombroj, kunverŝiĝis en homan figuron. Mi ekvidis la Magistron, ĉu pentritan, ĉu apogintan kontraŭ la muro.
 
@@ -1969,7 +1969,7 @@ Li estis zonita de antaŭtuko, surkudrita de diverskoloraj steloj. La dormeme ri
 
 Sed la Tondilo ne estis.
 
-Mi ekĝojis pri tio kaj ĵus sukcesis ekpensi: ”Kien do ĝi malaperis?”, kiam sub la flugilo de A˛umdus montriĝis malgranda domo, ĉirkaŭata de ĝardeno. Griza maljunuleto staris inter rozoj kaj per la rusta Tondilo tondis ni-gran kapron. Subite la Tondilo kun malplaĉa grinco glitis el la manoj kaj atakis la plej proksiman rozan arbe-don. i fortranĉus ĉiujn florojn ĝis la lasta kaj eĉ la flor-burĝonojn, sed la maljunuleto ĝustatempe kaptis ĝin.
+Mi ekĝojis pri tio kaj ĵus sukcesis ekpensi: ”Kien do ĝi malaperis?”, kiam sub la flugilo de Aĥumdus montriĝis malgranda domo, ĉirkaŭata de ĝardeno. Griza maljunuleto staris inter rozoj kaj per la rusta Tondilo tondis ni-gran kapron. Subite la Tondilo kun malplaĉa grinco glitis el la manoj kaj atakis la plej proksiman rozan arbe-don. i fortranĉus ĉiujn florojn ĝis la lasta kaj eĉ la flor-burĝonojn, sed la maljunuleto ĝustatempe kaptis ĝin.
 
 —Tenu la Tondilon! — kriis mi al la maljunuleto. —
 
@@ -1984,11 +1984,11 @@ Ni malleviĝis pli malalte kaj mi plenforte kriis:
 
 Turroputo eksaltis, turbis, kaj milo de ventoj hojlis, giris, kiel malsataj lupoj.
 
-Sed A˛umdus bonorde foriris alten.
+Sed Aĥumdus bonorde foriris alten.
 
 La tuta urbo estis kovrita de profunda neĝo. Vendisto pendigis en la vitrino de la magazeno plakaton: ”Pro ne-atendita alveno de vintro malmultekosta disvendo de aŭtunaj kaj someraj artikloj.” Knabinoj modlis neĝulojn kun karotaj nazoj. Knaboj ludis neĝbatalon.
 
-Ni kun A˛umdus flugis tra la vazistaso en la ĉambron de la gastejo, de kie tiunokte ni komencis la vojaĝon.
+Ni kun Aĥumdus flugis tra la vazistaso en la ĉambron de la gastejo, de kie tiunokte ni komencis la vojaĝon.
 
 
 ĉapitro sesa: La reveno al
@@ -1997,13 +1997,13 @@ la Instruisto kaj la adiaŭo
 
 LA PLIIGILO
 
-Al la afero! — zumis A˛umdus.
+Al la afero! — zumis Aĥumdus.
 
 Kune kun ĝi ni streĉigis — unu . . . du . . . samtempe, unu . . . du, — starigis la tablojdon de la pliigilo sur la eĝon kaj rulis al la rando de la tablo.
 
 La tablojdo falis kaj disrompiĝis multfragmente.
 
-A˛umdus portis min sur la plankon, kaj mem forflugis en sian dometon.
+Aĥumdus portis min sur la plankon, kaj mem forflugis en sian dometon.
 
 Mi komencis nemaĉante gluti pecetojn da la pliigilo, kuŝantajn ĉirkaŭe.
 
@@ -2016,7 +2016,7 @@ Mi ne afliktiĝis pro tio, ke mi fariĝis malpli alta, ĉar mi donis al mi la vo
 
 Kaj se vi estas sola — kia diferenco, ĉu vi estas altkreska aŭ ne. Neniun tio tuŝas.
 
-—Tempas, — zumis A˛umdus, sed mi ne povis tiel facile adiaŭi kun ĝi, tiom da fojoj savinta mian vivon. Mi petis ĝin atendi dum minuto kaj malsuprenkuris laŭ la ŝtuparo en la bufedon. Post la verŝotablo dormis dika bufedisto. Pene mi puŝvekis lin. Sed li nur grumblis:
+—Tempas, — zumis Aĥumdus, sed mi ne povis tiel facile adiaŭi kun ĝi, tiom da fojoj savinta mian vivon. Mi petis ĝin atendi dum minuto kaj malsuprenkuris laŭ la ŝtuparo en la bufedon. Post la verŝotablo dormis dika bufedisto. Pene mi puŝvekis lin. Sed li nur grumblis:
 
 ”Atendu ĝis la mateno,” kaj denove ekronkis. Tiam mi ekruzis; la simplulo do povas ankaŭ ion ellerni.
 
@@ -2030,16 +2030,16 @@ Li ĝuste senspiriĝis pro indigno.
 
 Post minuto antaŭ mi aperis pleto, kie staris teleretoj kun ĉiuj specoj da konfitaĵo, kiuj ekzistas en la mondo.
 
-A˛umdus grumblis: ”Kial tio ĉi?” sed mi bonege vidis, kiel ĝi ekĝojis.
+Aĥumdus grumblis: ”Kial tio ĉi?” sed mi bonege vidis, kiel ĝi ekĝojis.
 
 Kia festeno ĉe ni okazis!
 
-Poste mi portis A˛umdus en Oficejon por varbado de kurmuŝoj.
+Poste mi portis Aĥumdus en Oficejon por varbado de kurmuŝoj.
 
 
-—ĉu vi havas plendojn? — demandis la oficejestro. Mi respondis, kiel mi pensis, ke A˛umdus estas la plej bela, brava kaj saĝa muŝo en la mondo.
+—ĉu vi havas plendojn? — demandis la oficejestro. Mi respondis, kiel mi pensis, ke Aĥumdus estas la plej bela, brava kaj saĝa muŝo en la mondo.
 
-—Adiaŭ, mia knabo, — zumis A˛umdus.
+—Adiaŭ, mia knabo, — zumis Aĥumdus.
 
 —Adiaŭ, fratinjo! — respondis mi.
 
@@ -2056,16 +2056,16 @@ La biletisto-Kolombo donis al mi bileton, iris el sia ejo kaj kondukis min al la
 
 En malplena kupeo mi kuŝiĝis kaj tuj ekdormis. Post la pasinta nokto mi dormis tiel firme, ke la kondukanto pene puŝvekis min. Sur perono min atendis la Korvo.
 
-ĉifoje li ne devis porti min en la beko: mi iomete ellernis rajd- kaj flugarton, kiam mi flugadis kun A˛umdus.
+ĉifoje li ne devis porti min en la beko: mi iomete ellernis rajd- kaj flugarton, kiam mi flugadis kun Aĥumdus.
 
 Meze de la kampo kun bluaj kampanuloj montriĝis nia kara, malnova traba domo, surkreskita de griza mu-sko. La Instruisto staris sur la sojlo; li ekridetis kaj
 
 
-svingadis la manon, kaj mi saltis de la Korvo kaj rapide-ge ĵetis min al li. A˛, kiom mi sopiris pri la kara metr Ganzelius, kvankam mi ja ne vidis lin nur dum unu tag-nokto.
+svingadis la manon, kaj mi saltis de la Korvo kaj rapide-ge ĵetis min al li. Aĥ, kiom mi sopiris pri la kara metr Ganzelius, kvankam mi ja ne vidis lin nur dum unu tag-nokto.
 
 Mi komencis rakonti al la Instruisto pri ĉio, kio okazis, penante nenion preterlasi, sed baldaŭ komprenis, ke li jam ĉion scias.
 
-Kiam mi parolis pri A˛umdus, la Instruisto ridetis:
+Kiam mi parolis pri Aĥumdus, la Instruisto ridetis:
 
 —ĉu ĝi moknomis vin simplulo, mia knabo?! ĉu vi ne estis ofendita de ĝi?
 

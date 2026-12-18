@@ -173,7 +173,7 @@ Rejnhardo vokis tra la kaverna mano:
 
 —Ili respondas! — diris Elizabeto kaj aplaŭdis per siaj manoj.
 
-—Ne, estis nenio, estis nur la e˛o.
+—Ne, estis nenio, estis nur la eĥo.
 
 Elizabeto ekkaptis la manon de Rejnhardo.
 
@@ -336,9 +336,9 @@ Kiam li venis al sia loĝejo, preskaŭ tute mallumiĝis; li faletan-te supreniri
 
 ”La belaj sukerliteroj certe povas al vi rakonti, kiu kunhelpis fari la kukojn; la sama persono brodis por vi la gantojn. ĉe ni la Kristnaska vespero estos nun tre silenta; ĉiam mia patrino metas jam je duono de la deka horo la ŝpinradon en la angulon; estas tre silente tiun ĉi vintron, tial ke vi ne ĉeestas.
 
-Nun ankaŭ mortis la pasintan dimanĉon la kanabeno, kiun vi donacis al mi; mi tre ploris, ĉar mi lin vartis ĉiam bonege. Tiu ĉi kantis regule posttagmeze, kiam la suno lumigis lian kaĝon; vi scias, la patrino ofte superpendigis tukon por lin silentigi, kiam li kantis tro fortege. Tiel estas nun ankoraŭ pli silente en la ĉambro; nur via malnova amiko Eri˛o nin vizitas kelkafoje. Iutage vi diris al ni: ’li similas al sia bruna palto’. Pri tio mi nun devas ĉiufoje pensi, kiam li venas tra nia dompordo; sed ne diru ĝin al la patrino, ĉar ŝi facile tediĝas. — Divenu, kion mi donacos por Kristnasko al via patrino! ĉu vi ne divenas?
+Nun ankaŭ mortis la pasintan dimanĉon la kanabeno, kiun vi donacis al mi; mi tre ploris, ĉar mi lin vartis ĉiam bonege. Tiu ĉi kantis regule posttagmeze, kiam la suno lumigis lian kaĝon; vi scias, la patrino ofte superpendigis tukon por lin silentigi, kiam li kantis tro fortege. Tiel estas nun ankoraŭ pli silente en la ĉambro; nur via malnova amiko Eriĥo nin vizitas kelkafoje. Iutage vi diris al ni: ’li similas al sia bruna palto’. Pri tio mi nun devas ĉiufoje pensi, kiam li venas tra nia dompordo; sed ne diru ĝin al la patrino, ĉar ŝi facile tediĝas. — Divenu, kion mi donacos por Kristnasko al via patrino! ĉu vi ne divenas?
 
-Min mem! Eri˛o desegnas min per karba krajono; mi devis jam sidadi antaŭ li trifoje, ĉiufoje unu tutan horon. Estis tute kontraŭ mia volo, ke fremda homo tiel lernu parkere mian vizaĝon. Mi ankaŭ ne volis, sed la patrino vigligis min; ŝi diris, ke estus tre granda plezuro por la bona sinjorino Werner.”
+Min mem! Eriĥo desegnas min per karba krajono; mi devis jam sidadi antaŭ li trifoje, ĉiufoje unu tutan horon. Estis tute kontraŭ mia volo, ke fremda homo tiel lernu parkere mian vizaĝon. Mi ankaŭ ne volis, sed la patrino vigligis min; ŝi diris, ke estus tre granda plezuro por la bona sinjorino Werner.”
 
 ”Sed vi rompas la vorton, Rejnhardo; vi ja sendis neniajn fabelojn. Mi ofte vin kulpigis ĉe via patrino; ŝi diris ĉiam, ke vi havas nun aliajn devojn ol tiajn infana√ojn. Sed mi ne kredas ŝin; certe estas alia kaŭzo.”
 
@@ -391,7 +391,7 @@ fingron de Elizabeto. Iam la birdo de Rejnhardo pendis de tiu loko.
 
 —ĉu mia malfeliĉa kanabeno ŝanĝiĝis post sia morto en oran kanarion? — li demandis gaje.
 
-—La kanabenoj ne havas tian kutimon, — diris la patrino, kiu ŝpinante sidis en la apogseĝo. — Via amiko Eri˛o sendis
+—La kanabenoj ne havas tian kutimon, — diris la patrino, kiu ŝpinante sidis en la apogseĝo. — Via amiko Eriĥo sendis
 
 ĝin hodiaŭ matene de sia bieno por Elizabeto.
 
@@ -399,7 +399,7 @@ fingron de Elizabeto. Iam la birdo de Rejnhardo pendis de tiu loko.
 
 —ĉu tion vi ne scias? Kion do?
 
-—Ke Eri˛o de unu monato ekokupas la duan bienon de sia patro ĉe la Imenlago?
+—Ke Eriĥo de unu monato ekokupas la duan bienon de sia patro ĉe la Imenlago?
 
 —Sed vi diris al mi nenion pri tio.
 
@@ -507,7 +507,7 @@ Rejnhardo ne skribis, ekde sia vizito en la hejmo, al Elizabeto kaj ankaŭ ne pl
 
 ”En via aĝo, mia kara infano, ĉiu jaro havas preskaŭ sian propran vizaĝon: ĉar la juneco ne lasas sin plimalriĉigi. Tie ĉi ankaŭ multo aliiĝas, kio unue certe doloros vin, se mi ĉiam
 
-ĝuste komprenis vin. Eri˛o ricevis fine hieraŭ de Elizabeto la jesvorton, post kiam li petis, dum la pasinta kvaronjaro, du-foje sensukcese ŝian manon. ŝi tute ne povis decidiĝi pri tio; nun fine ŝi tamen faris ĝin; ŝi estas ankoraŭ tro juna. Oni diras, ke la edziĝo baldaŭ okazos, kaj la patrino tiam foriros kun ili.”
+ĝuste komprenis vin. Eriĥo ricevis fine hieraŭ de Elizabeto la jesvorton, post kiam li petis, dum la pasinta kvaronjaro, du-foje sensukcese ŝian manon. ŝi tute ne povis decidiĝi pri tio; nun fine ŝi tamen faris ĝin; ŝi estas ankoraŭ tro juna. Oni diras, ke la edziĝo baldaŭ okazos, kaj la patrino tiam foriros kun ili.”
 
 
 Imenlago
@@ -534,15 +534,15 @@ La vojo kondukis preskaŭ krute malsupren de la monteto, tiel ke la sube starant
 
 bieno Imenlago!
 
-—Dio gardu vin, Eri˛o, kaj dankon pro via bonveno! — la alia kontraŭvokis al li.
+—Dio gardu vin, Eriĥo, kaj dankon pro via bonveno! — la alia kontraŭvokis al li.
 
 Tiam ili kunvenis kaj premis al si reciproke la manojn.
 
-—ĉu ankaŭ vi estas efektive tie ĉi? — diris Eri˛o, kiam li vidis de tiel proksime la seriozan vizaĝon de sia iama kunler-nanto.
+—ĉu ankaŭ vi estas efektive tie ĉi? — diris Eriĥo, kiam li vidis de tiel proksime la seriozan vizaĝon de sia iama kunler-nanto.
 
-—Certe mi estas tie ĉi, Eri˛o, kaj vi ankaŭ; sed vi havas eĉ pli gajan mienon, ol vi iam havis.
+—Certe mi estas tie ĉi, Eriĥo, kaj vi ankaŭ; sed vi havas eĉ pli gajan mienon, ol vi iam havis.
 
-oja rideto ĉe tiuj vortoj ankoraŭ pli gajigis la trajtojn de Eri˛o.
+oja rideto ĉe tiuj vortoj ankoraŭ pli gajigis la trajtojn de Eriĥo.
 
 
 —Jes, frato Rejnhardo, — li diris, ankoraŭfoje premante al tiu ĉi la manon, — ĉar de tiu tempo mi ankaŭ gajnis la grandan loton; vi ja scias ĝin.
@@ -561,16 +561,16 @@ Tiam li frotis la manojn, kaj vokis plezure:
 
 Rejnhardo ekestis meditema; lia spiro videble malfaciliĝis, ju pli ili proksimiĝis al la bieno. Maldekstre de la vojo nun ankaŭ ĉesis la vinberejoj, ilin anstataŭis longa legomĝardeno, kiu atingis preskaŭ ĝis la lago. Dume la cikonio sin mallevis kaj promenadis nun grave inter la legomobedoj.
 
-—He! — vokis Eri˛o, plaŭdante per la manoj, — jen la alt-krura egiptano ŝtelas jam denove miajn mallongajn pizostan-gojn!
+—He! — vokis Eriĥo, plaŭdante per la manoj, — jen la alt-krura egiptano ŝtelas jam denove miajn mallongajn pizostan-gojn!
 
 La birdego malrapide sin levis kaj flugis sur la tegmenton de proksima konstruaĵo, kiu kuŝis ĉe la fino de la legoma ĝardeno, kaj kies murojn kovris spaliro de suprenligitaj persiko-kaj abrikotarboj.
 
-—Jen estas la brandfarejo, — diris Eri˛o, — mi konstruigis
+—Jen estas la brandfarejo, — diris Eriĥo, — mi konstruigis
 
 ĝin antaŭ du jaroj. Mia karmemora patro siaparte almetigis la ekonomiajn domojn; la loĝdomo estas konstruita jam de mia avo. Tiamaniere oni iom post iom pligrandigas sian bienon.
 
 
-Tiel parolante ili venis al vasta, libera loko, kiu ĉe la flankoj estis limigita de la kamparaj ekonomidomoj, funde per la estrodomo, ambaŭflanke kunigita kun alta ĝardenmuro; malantaŭ tiu ĉi oni vidis taksusojn. Viroj kun sun- kaj laborvar-maj vizaĝoj trairis la lokon kaj salutis la amikojn, dum Eri˛o al unu kaj al alia vokis ordonon aŭ demandon pri la taglabo-ro. — Poste ili atingis la domon; alta, malvarmeta vestiblo akceptis ilin, ĉe kies fino ili maldekstre eniris en iom malhelan apudkoridoron. Tie ĉi Eri˛o malfermis pordon, kaj ili iris al vasta ĝardenhalo, kiun pro la foliaro kovranta la kontraŭajn fenestrojn, jen plenigis sur ambaŭ flankoj verda duonlumo; tie du altaj, vaste malfermitaj flankpordoj lasis enfali la tutan brilon de la printempa suno kaj ebligis vidi la perspektivon de
+Tiel parolante ili venis al vasta, libera loko, kiu ĉe la flankoj estis limigita de la kamparaj ekonomidomoj, funde per la estrodomo, ambaŭflanke kunigita kun alta ĝardenmuro; malantaŭ tiu ĉi oni vidis taksusojn. Viroj kun sun- kaj laborvar-maj vizaĝoj trairis la lokon kaj salutis la amikojn, dum Eriĥo al unu kaj al alia vokis ordonon aŭ demandon pri la taglabo-ro. — Poste ili atingis la domon; alta, malvarmeta vestiblo akceptis ilin, ĉe kies fino ili maldekstre eniris en iom malhelan apudkoridoron. Tie ĉi Eriĥo malfermis pordon, kaj ili iris al vasta ĝardenhalo, kiun pro la foliaro kovranta la kontraŭajn fenestrojn, jen plenigis sur ambaŭ flankoj verda duonlumo; tie du altaj, vaste malfermitaj flankpordoj lasis enfali la tutan brilon de la printempa suno kaj ebligis vidi la perspektivon de
 
 ĝardeno kun rondigitaj bedoj plenaj je floroj kaj altaj krutaj foliarmuroj apartigitaj de rekta larĝa irejo, kiu donis vidon sur la lagon kaj pli malproksimen al la kontraŭaj montoj. Kiam la amikoj eniris, la aerfluo alportis al ili torenton da bonodoro.
 
@@ -580,14 +580,14 @@ Sur teraso antaŭ la ĝardenpordo sidis blanka knabina vi-rinfiguro. ŝi levis s
 
 —Longe ne, — li diris kaj povis nenion diri plu; ĉar aŭdante ŝian voĉon, li sentis en la koro delikatan korpan doloron, kaj, kiam li rigardis ŝin, ŝi staris antaŭ li, la sama gracia, karesa, figuro, al kiu li antaŭ jaroj diris adiaŭ en sia patra urbo.
 
-Eri˛o postrestis ĉe la pordo kun ĝoja vizaĝo.
+Eriĥo postrestis ĉe la pordo kun ĝoja vizaĝo.
 
 —Nun, Elizabeto! — li diris, — he! tiun ĉi vi ne atendis, tiun ĉi ne en tuta eterno!
 
 
 Elizabeto rigardis lin per fratinaj okuloj.
 
-—Vi estas tiel bona, Eri˛o! — ŝi diris.
+—Vi estas tiel bona, Eriĥo! — ŝi diris.
 
 Li prenis karesante ŝian mallarĝan manon en siajn.
 
@@ -601,12 +601,12 @@ En tiu momento venis la patrino tra la pordo kun ŝlosilkor-beto ĉebrake.
 
 —Sinjoro Werner! — ŝi diris, rigardinte Rejnhardon, — jen, tiel kara, kiel ne atendita gasto.
 
-Kaj nun la interparolado iris de demandoj al respondoj sian ebenan vojon. La virinoj sidiĝis al siaj laboroj, kaj, dum Rejnhardo ĝuis la manĝaĵojn por li preparitajn, Eri˛o ekbruligis sian marŝaŭman pipon kaj sidis fumante kaj diskutante apud Rejnhardo.
+Kaj nun la interparolado iris de demandoj al respondoj sian ebenan vojon. La virinoj sidiĝis al siaj laboroj, kaj, dum Rejnhardo ĝuis la manĝaĵojn por li preparitajn, Eriĥo ekbruligis sian marŝaŭman pipon kaj sidis fumante kaj diskutante apud Rejnhardo.
 
-Alian tagon Rejnhardo devis iri kun Eri˛o sur la kamparon, en la lupoloĝardenon, al la brandfarejo. ĉio estis bonstata; la homoj, kiuj laboris sur la kampoj kaj apud la kaldronoj, havis ĉiuj sanajn kaj kontentajn mienojn. Tagmeze la familio kunvenis en la ĝardenhalo, kaj la tagon oni travivis pli aŭ malpli kune, laŭ la libertempo de la mastroj. Nur la horojn antaŭ la vespermanĝo, kiel ankaŭ la unuajn de la mateno, Rejnhardo restis laborante en sia ĉambro. De jaroj li kolektis, kie li povis ekhavi tiajn, la rimojn kaj kantojn ankoraŭ vivan-tajn en la popolo, kaj nun li komencis ordigi sian trezoron kaj se eble plimultigi per novaj notoj el la ĉirkaŭaĵo. Elizabeto
+Alian tagon Rejnhardo devis iri kun Eriĥo sur la kamparon, en la lupoloĝardenon, al la brandfarejo. ĉio estis bonstata; la homoj, kiuj laboris sur la kampoj kaj apud la kaldronoj, havis ĉiuj sanajn kaj kontentajn mienojn. Tagmeze la familio kunvenis en la ĝardenhalo, kaj la tagon oni travivis pli aŭ malpli kune, laŭ la libertempo de la mastroj. Nur la horojn antaŭ la vespermanĝo, kiel ankaŭ la unuajn de la mateno, Rejnhardo restis laborante en sia ĉambro. De jaroj li kolektis, kie li povis ekhavi tiajn, la rimojn kaj kantojn ankoraŭ vivan-tajn en la popolo, kaj nun li komencis ordigi sian trezoron kaj se eble plimultigi per novaj notoj el la ĉirkaŭaĵo. Elizabeto
 
 
-estis ĉiam dolĉega kaj afabla; la ĉiam konstantan atenton de Eri˛o ŝi åkceptis kun preskaŭ humila danko, kaj kelkafoje Rejnhardo pensis, ke la iama gaja infano tute ne promesis tiel silentan edzinon.
+estis ĉiam dolĉega kaj afabla; la ĉiam konstantan atenton de Eriĥo ŝi åkceptis kun preskaŭ humila danko, kaj kelkafoje Rejnhardo pensis, ke la iama gaja infano tute ne promesis tiel silentan edzinon.
 
 Ekde la dua tago de sia ĉeestado li kutimis fari vespere promenadon laŭlonge de la lago. La vojo preterkondukis sub la
 
@@ -633,7 +633,7 @@ Kaj tiu legis nun komence kelkajn tirolajn kantojn, lasante iafoje eksoni la gaj
 
 —Kiu komponis la belajn kantojn? — demandis Elizabeto.
 
-—He, — diris Eri˛o, — tion oni jam sentas el la provaĵoj, tajloroj kaj kombistoj kaj tia gaja kanajlaro.
+—He, — diris Eriĥo, — tion oni jam sentas el la provaĵoj, tajloroj kaj kombistoj kaj tia gaja kanajlaro.
 
 Rejnhardo diris:
 
@@ -650,7 +650,7 @@ Li prenis alian folion:
 
 Kaj nun ili kantis tiun melodion, kiu estas tiel enigma, ke oni ne povas kredi, ke ĝi estas elpensita de homoj; Elizabeto helpis per sia iom basa aldvoĉo al la tenoro.
 
-Dume la patrino sidis diligente ĉe sia kudrado, Eri˛o kun-metis la manojn kaj aŭskultis piege. Kiam la kanto estis fini-ta, Rejnhardo silente metis flanken la folion. — De la bordo de la lago la sonorado de brutarsonoriloj suprenvenis tra la vespera silento; ĉiuj aŭskultis atente, jen ili subite aŭdis kla-ran voĉon de knabo, kiu kantis:
+Dume la patrino sidis diligente ĉe sia kudrado, Eriĥo kun-metis la manojn kaj aŭskultis piege. Kiam la kanto estis fini-ta, Rejnhardo silente metis flanken la folion. — De la bordo de la lago la sonorado de brutarsonoriloj suprenvenis tra la vespera silento; ĉiuj aŭskultis atente, jen ili subite aŭdis kla-ran voĉon de knabo, kiu kantis:
 
 Sur altaj montoj mi staris
 
@@ -662,7 +662,7 @@ Rejnhardo ridetis:
 
 —Oni kantas ĝin ofte en tiu ĉi regiono, — diris Elizabeto.
 
-—Jes, — diris Eri˛o, — estas Kaspero, mia gardisto; li pelas hejmen la brutaron.
+—Jes, — diris Eriĥo, — estas Kaspero, mia gardisto; li pelas hejmen la brutaron.
 
 Ili aŭskultis ankoraŭ kelkan tempon, ĝis la sonorado estingiĝis supre post la farmdomoj .
 
@@ -707,9 +707,9 @@ Ke mi petmigri povu
 
 Tra bruna erikej’ de l’ter!
 
-Legante Rejnhardo palpesentis nerimarkeblan tremadon de la papero; kiam li finis, Elizabeto senbrue reŝovis sian seĝon kaj malsupreniris silente en la ĝardenon. Rigardo de la patrino sekvis ŝin. Eri˛o volis postiri, sed la patrino diris:
+Legante Rejnhardo palpesentis nerimarkeblan tremadon de la papero; kiam li finis, Elizabeto senbrue reŝovis sian seĝon kaj malsupreniris silente en la ĝardenon. Rigardo de la patrino sekvis ŝin. Eriĥo volis postiri, sed la patrino diris:
 
-—Elizabeto havas ion por fari ekstere. — Tial Eri˛o ne iris.
+—Elizabeto havas ion por fari ekstere. — Tial Eriĥo ne iris.
 
 Sed ekstere la vespero sin kuŝigis pli kaj pli super ĝardeno kaj lago, la noktpapilioj zumantaj rapide preterflugis ĉe la malfermitaj pordoj, tra kiuj la bonodoro de la floroj kaj arbetaĵoj penetris ĉiam pli forte; de la akvo suprenvenis la kvaka-do de la ranoj, najtingalo kantis sub la fenestroj, alia pli profunde en la ĝardeno. La luno vidiĝis super la arboj. Rejnhardo rigardis ankoraŭ kelkatempe la lokon, kie la gracia figuro de Elizabeto malaperis inter la foliarvojoj; poste li kunrulis sian manuskripton, salutis la ĉeestantojn kaj iris tra la domo malsupren al la akvo.
 
@@ -720,20 +720,20 @@ Tiu ĉi estis ebena; akvaj kreskaĵoj kaj ŝtonoj vundis liajn piedojn, kaj li a
 Jen subite mankis sub li la tero, la akvoj kunkirlis super li, kaj daŭris kelke da tempo, ĝis kiam li revenis al la supraĵo. Nun li movis manojn kaj piedojn kaj ĉirkaŭnaĝis ronde, ĝis li certe sciis, de kie li eniris. Baldaŭ li ankaŭ denove vidis la lilion; ĝi kuŝis sola inter grandaj blankaj folioj. Li alnaĝis malrapide kaj levis kelkafoje la brakojn el la akvo, tiel ke la malsuprenflu-etantaj gutoj brilis en la lunlumo; sed ŝajnis, kvazaŭ la interspaco inter li kaj la floro restus la sama; nur la bordo kuŝis, se li rigardis malantaŭen, en ĉiam malpli perceptebla bonodoro post li. Dume li ne forlasis sian entreprenojn, sed naĝis fortike en la sama direkto. Fine li estis tiel proksime de la floro, ke li povis klare diferencigi la arĝentajn foliojn en la lunlumo; sed samtempe li sentis sin implikita en reto, glataj trun-ketoj atingis lin el la fundo kaj volviĝis ĉirkaŭ liaj nudaj mem-broj. La nekonata akvo kuŝis nigre ĉirkaŭ li; malantaŭ si li aŭdis la saltadon de fiŝo; subite fariĝis al li tiel malplaĉe en la
 
 
-fremdå elemento, ke li perforte disŝiris la konfuzaĵon de la kreskaĵoj kaj per senspira rapido renaĝis al la bordo. Kiam li rerigardis de tie sur la lagon, la lilio kuŝis kiel antaŭe malproksime kaj sola super la malluma profundo. — Li vestis sin kaj reiris malrapide domen. Kiam li iris el la ĝardeno en la halon, li trovis Eri˛on kaj la patrinon, kiuj preparis por la sekvanta tago malgrandan negocvojaĝon.
+fremdå elemento, ke li perforte disŝiris la konfuzaĵon de la kreskaĵoj kaj per senspira rapido renaĝis al la bordo. Kiam li rerigardis de tie sur la lagon, la lilio kuŝis kiel antaŭe malproksime kaj sola super la malluma profundo. — Li vestis sin kaj reiris malrapide domen. Kiam li iris el la ĝardeno en la halon, li trovis Eriĥon kaj la patrinon, kiuj preparis por la sekvanta tago malgrandan negocvojaĝon.
 
 —Kie vi estis ankoraŭ tiel malfrue en la nokto? — kontraŭvokis al li la patrino.
 
 —ĉu mi? — li rediris, — mi volis viziti la akvolilion; sed tio ne prosperis al mi.
 
-—Vere neniu homo komprenos tion! — diris Eri˛o. — He, kion vi havis kun la akvolilio?
+—Vere neniu homo komprenos tion! — diris Eriĥo. — He, kion vi havis kun la akvolilio?
 
 —Mi konis ĝin iam, — diris Rejnhardo, — sed estas jam antaŭlonge.
 
 
 Elizabeto
 
-La sekvintan posttagmezon Rejnhardo kaj Elizabeto migris trans la lago jen tra la arbaro, jen sur la alta antaŭeniĝanta bordorando. Elizabeto ricevis de Eri˛o la komision, dum lia kaj de la patrino forestado konigi al Rejnhardo la plej belajn perspektivojn de la ĉirkaŭaĵo, precipe ekde la alia flanko, de la bordo sur la bienon mem. Nun ili iris kune de unu loko al alia. Fine Elizabeto laciĝis kaj eksidis en la ombron de superpendantaj branĉoj, Rejnhardo staris kontraŭ ŝi apogiĝante al arbotrunko. Jen li aŭdis pli profunde en la arbaro la kukolon vokantan, kaj subite li ekpensis, ke tio estis iam tiel same. Strange ridetante li rigardis ŝin.
+La sekvintan posttagmezon Rejnhardo kaj Elizabeto migris trans la lago jen tra la arbaro, jen sur la alta antaŭeniĝanta bordorando. Elizabeto ricevis de Eriĥo la komision, dum lia kaj de la patrino forestado konigi al Rejnhardo la plej belajn perspektivojn de la ĉirkaŭaĵo, precipe ekde la alia flanko, de la bordo sur la bienon mem. Nun ili iris kune de unu loko al alia. Fine Elizabeto laciĝis kaj eksidis en la ombron de superpendantaj branĉoj, Rejnhardo staris kontraŭ ŝi apogiĝante al arbotrunko. Jen li aŭdis pli profunde en la arbaro la kukolon vokantan, kaj subite li ekpensis, ke tio estis iam tiel same. Strange ridetante li rigardis ŝin.
 
 —ĉu ni volas serĉi fragojn? — li demandis.
 
@@ -787,7 +787,7 @@ Mi, devas sen vi!
 
 Malnova kanto zumis al li en orelon, lia spiro haltis kelkatempe; tiam li sin deturnis kaj iris en sian ĉambron.
 
-Li sidiĝis por labori, sed pensoj ne venis. Poste li penadis unu horon sensukcese, fine li malsupreniris en la familioĉambron. Neniu ĉeestis, sole malvarmeta, verda krepusko; sur la kudrotablo de Elizabeto kuŝis ruĝa rubando, kiun ŝi portis posttagmeze ĉirkaŭ la kolo. Li prenis ĝin en la manon, sed ĝi doloris lin, do li remetis ĝin sur la tablon. Li havis nenian ri-pozon, li malsupreniris al la lago kaj deligis la boaton; li transremis kaj iris ankoraŭ unufoje ĉiujn vojojn, kiujn li estis irinta kun Elizabeto. Kiam li revenis hejmen, mallumiĝis; sur la kor-to renkontis lin la veturigisto, kiu kondukis la ĉevalojn sur la herbejon, ĉar la vojaĝantoj ĵus revenis. Enirinte la vestiblon, li aŭdis Eri˛on irantan tien kaj reen en la ĝardenhalo. Li ne eniris; li haltis momenton, kaj poste supreniris mallaŭte la ŝtuparon al sia ĉambro. Tie ĉi li metis la apogseĝon apud la fenestron; li faris, kvazaŭ li volus aŭskulti la najtingalon, kiu kantis malsupre en la taksusmuroj, sed li aŭdis nur la bata-don de sia koro. Sub li en la domo ĉiuj iris ripozi; la nokto preterfluis; li ne sentis ĝin. Tiel li sidis multe da horoj. Fine li ekstaris kaj sin ŝovis en la malfermitan fenestron. La nokta roso fluetis inter la folioj, la najtingalo jam ĉesis kanti. Iom post iom la profunda bluo de la malluma ĉielo ankaŭ venkiĝis ekde oriento per palflava lumeto; freŝa vento sin levis kaj tuŝetis la varmegan frunton de Rejnhardo. La unua alaŭdo ĝoje-gante suprenflugis en la aeron. Subite Rejnhardo sin turnis kaj iris al la tablo, li palpserĉis krajonon, kaj, kiam li trovis ĝin, li sidiĝis por skribi kelkajn liniojn sur blanka paperfolio. Tion fininte, li prenis ĉapelon kaj bastonon, kaj postlasante la pa-peron, li malfermis singardeme la pordon kaj malsupreniris en la vestiblon. — La matena krepusko plenigis ankoraŭ ĉiujn angulojn; la granda domkato, sterniĝinta sur pajlmato, ĝibi-gis la dorson al lia mano, kiun li senpense kontraŭtenis. Sed ekstere en la ĝardeno jam fajfis la paseroj surbranĉe, kaj diris al ĉiuj, ke la nokto forpasis. Jen li aŭdis, ke pordo moviĝas supre en la domo, iu malsupreniris la ŝtuparon, kaj, kiam li ekvidis, Elizabeto staris antaŭ li. ŝi metis la manon sur lian brakon, ŝi movis la lipojn, sed li aŭdis nenian vorton.
+Li sidiĝis por labori, sed pensoj ne venis. Poste li penadis unu horon sensukcese, fine li malsupreniris en la familioĉambron. Neniu ĉeestis, sole malvarmeta, verda krepusko; sur la kudrotablo de Elizabeto kuŝis ruĝa rubando, kiun ŝi portis posttagmeze ĉirkaŭ la kolo. Li prenis ĝin en la manon, sed ĝi doloris lin, do li remetis ĝin sur la tablon. Li havis nenian ri-pozon, li malsupreniris al la lago kaj deligis la boaton; li transremis kaj iris ankoraŭ unufoje ĉiujn vojojn, kiujn li estis irinta kun Elizabeto. Kiam li revenis hejmen, mallumiĝis; sur la kor-to renkontis lin la veturigisto, kiu kondukis la ĉevalojn sur la herbejon, ĉar la vojaĝantoj ĵus revenis. Enirinte la vestiblon, li aŭdis Eriĥon irantan tien kaj reen en la ĝardenhalo. Li ne eniris; li haltis momenton, kaj poste supreniris mallaŭte la ŝtuparon al sia ĉambro. Tie ĉi li metis la apogseĝon apud la fenestron; li faris, kvazaŭ li volus aŭskulti la najtingalon, kiu kantis malsupre en la taksusmuroj, sed li aŭdis nur la bata-don de sia koro. Sub li en la domo ĉiuj iris ripozi; la nokto preterfluis; li ne sentis ĝin. Tiel li sidis multe da horoj. Fine li ekstaris kaj sin ŝovis en la malfermitan fenestron. La nokta roso fluetis inter la folioj, la najtingalo jam ĉesis kanti. Iom post iom la profunda bluo de la malluma ĉielo ankaŭ venkiĝis ekde oriento per palflava lumeto; freŝa vento sin levis kaj tuŝetis la varmegan frunton de Rejnhardo. La unua alaŭdo ĝoje-gante suprenflugis en la aeron. Subite Rejnhardo sin turnis kaj iris al la tablo, li palpserĉis krajonon, kaj, kiam li trovis ĝin, li sidiĝis por skribi kelkajn liniojn sur blanka paperfolio. Tion fininte, li prenis ĉapelon kaj bastonon, kaj postlasante la pa-peron, li malfermis singardeme la pordon kaj malsupreniris en la vestiblon. — La matena krepusko plenigis ankoraŭ ĉiujn angulojn; la granda domkato, sterniĝinta sur pajlmato, ĝibi-gis la dorson al lia mano, kiun li senpense kontraŭtenis. Sed ekstere en la ĝardeno jam fajfis la paseroj surbranĉe, kaj diris al ĉiuj, ke la nokto forpasis. Jen li aŭdis, ke pordo moviĝas supre en la domo, iu malsupreniris la ŝtuparon, kaj, kiam li ekvidis, Elizabeto staris antaŭ li. ŝi metis la manon sur lian brakon, ŝi movis la lipojn, sed li aŭdis nenian vorton.
 
 
 —Vi ne revenos, — fine ŝi diris, — mi scias ĝin, ne menso-gu; vi neniam revenos.

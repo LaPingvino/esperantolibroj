@@ -64,7 +64,7 @@ oportuneco de la skribado.
 
 La Esperantisto, 1889, p. 15.
 
-Multaj plendas, ke la skribado per ĉ, ĝ, ˛, ĵ, ŝ, kaj ŭ estas por ili neoportuna kaj malhelpas ilin ankaŭ en la presado de ver-ketoj en iliaj lokoj, kie la presejoj ne havas la literojn kun signetoj. Ni ripetas tial tion, kio estis jam dirita en la «Aldono al
+Multaj plendas, ke la skribado per ĉ, ĝ, ĥ, ĵ, ŝ, kaj ŭ estas por ili neoportuna kaj malhelpas ilin ankaŭ en la presado de ver-ketoj en iliaj lokoj, kie la presejoj ne havas la literojn kun signetoj. Ni ripetas tial tion, kio estis jam dirita en la «Aldono al
 
 
 la Dua Libro»: anstataŭ la signeto superlitera oni povas kuraĝe uzadi la literon h kaj anstataŭ ŭ — simplan u.
@@ -85,7 +85,7 @@ anstataŭ signeto superlitera). La fina leĝo por nia ortografio estos: «por un
 
 tute ne logika kaj neniam povus esti aprobata; sed ni ĝin uzas nur kiel necesan unuatempan rimedon por doni al ĉiuj presejoj kaj al la telegrafo la eblon labori jam nun en nia lingvo.
 
-Sed kiam iom post iom la plej granda parto de la presejoj kaj telegrafejoj proviziĝos je nia alfabeto, tiam la uzado de superflua h estos absolute ĉesigita. Ne la ĉ estas transira ŝtupo al ch, sed en la ch ni proponis transiran ŝtupon al ĉ, kiam ni vidis, ke la absoluta enkonduko de ĉ estas ankoraŭ te˛nike ne oportuna. Tute vere vi diras, ke la presejoj kaj telegrafoj devas snformigi al la lingvo, kiun ili uzas, kaj ne la lingvo al ili; sed nia lingvo estas ankoraŭ juna kaj nepotenca kaj devas sin
+Sed kiam iom post iom la plej granda parto de la presejoj kaj telegrafejoj proviziĝos je nia alfabeto, tiam la uzado de superflua h estos absolute ĉesigita. Ne la ĉ estas transira ŝtupo al ch, sed en la ch ni proponis transiran ŝtupon al ĉ, kiam ni vidis, ke la absoluta enkonduko de ĉ estas ankoraŭ teĥnike ne oportuna. Tute vere vi diras, ke la presejoj kaj telegrafoj devas snformigi al la lingvo, kiun ili uzas, kaj ne la lingvo al ili; sed nia lingvo estas ankoraŭ juna kaj nepotenca kaj devas sin
 
 fleksi, se ĝi ne volas perei. Ne estas ankoraŭ tempo diri fiere al ĉiuj presistoj: «Se vi ne volas vnformigi al ni, ni vin ne bezonas»! La unuatempa permeso presi per h estas necesa
 
@@ -95,7 +95,7 @@ La Esperantisto, 1891, p; 15.
 
 La literojn de nia alfabeto mi proponas nomi en la sekvanta
 
-maniero: a, bo, co, ĉo, do, e, fo, go, ĝo, ho, ˛o, i, jo, ĵo, ko, lo, mo, no, o, po, ro, so, ŝo, to, u, ŭo, vo, zo.
+maniero: a, bo, co, ĉo, do, e, fo, go, ĝo, ho, ĥo, i, jo, ĵo, ko, lo, mo, no, o, po, ro, so, ŝo, to, u, ŭo, vo, zo.
 
 Esperantisto, 1893, p. 32.
 
@@ -114,11 +114,11 @@ supersignoj. Tio ĉi sekve estas ne demando de permeso aŭ
 
 malpermeso, sed simple demando de gusto. Sed, se vi deziras
 
-anstataŭigi la supersignon en «ĉ» kaj «ŝ», vi nepre devas anstataŭigi ĝin ankaŭ en «ĵ», «˛» kaj «ĝ», ĉar ĉiu el la ambaŭ skribmanieroj aparte estas permesita en nia lingvo, sed uzado de ia skribmaniero miksita estus jam arbitraĵo kaj kondukus aląoso. — Se vi volas skribi per «h» anstataŭ supersignoj, vi povas tion fari, ne bezonante demandi ies permeson;
+anstataŭigi la supersignon en «ĉ» kaj «ŝ», vi nepre devas anstataŭigi ĝin ankaŭ en «ĵ», «ĥ» kaj «ĝ», ĉar ĉiu el la ambaŭ skribmanieroj aparte estas permesita en nia lingvo, sed uzado de ia skribmaniero miksita estus jam arbitraĵo kaj kondukus alĥoso. — Se vi volas skribi per «h» anstataŭ supersignoj, vi povas tion fari, ne bezonante demandi ies permeson;
 
 sed se vi volas uzi skribmanieron miksitan, aŭ — tiom pli —
 
-se vi volas uzi sisteme la tute novajn literojn «y» kaj «w», anstataŭ «j» kaj «ŭ» (mi ne parolas pri specialaj teknikaj okazoj, kiam tio eble estas necesa) vi devas — se vi deziras esti loja-la Esperantisto kaj ne enkonduki anar˛ion en nian aferon —
+se vi volas uzi sisteme la tute novajn literojn «y» kaj «w», anstataŭ «j» kaj «ŭ» (mi ne parolas pri specialaj teknikaj okazoj, kiam tio eble estas necesa) vi devas — se vi deziras esti loja-la Esperantisto kaj ne enkonduki anarĥion en nian aferon —
 
 akiri por tio la permeson de la «Lingva Komitato». Formulu
 
@@ -230,9 +230,7 @@ kalkuliĝi kun ĝi? Se ni povus tion fari sen ia malutilo, jes, kial do ne kalku
 
 memori apartan akcenton por ĉiu aparta vorto), — kion ni
 
-tiam devas preferi? Ni forte dubas, ĉu troviĝos iu, kiu konsilus solvi la demandon alie ol ni ĝin solvis! Por ne devigi la lernantojn memori apartajn akcentojn por ĉiu vorto, oni eble konsilos al ni transformi grandan parton da vortoj en nia lingvo tiel, ke ili konsentigu en si la regulon pri la akcento konstanta kun la akcento kutima (ekzemple. «titlo» anstataŭ «titolo», «amo» aŭ «ano» anstataŭ «animo», «proksa» aŭ «proma» aŭ «propa» anstataŭ «proksima» k. c.); sed ne parolante jam pri la malbonsoneco, malklaraĵoj, k.t.p., kiuj tiam naskiĝus, kaj supozante, ke eĉ la lingvo mem nenion de tio suferus, ni forte dubas, ĉu iu serioze konsilus enkonduki tian grandan rompadon en nian aferon … sen ia eĉ la plej malgranda kaŭzo! Sen ia eĉ la plej malgranda kaŭzo: ĉar ni ser-
-
-ĉis kaj serĉis kaj ne povis trovi en la konstanta antaŭlasta akcento ian eĉ la plej malgrandan maloportunecon por la memoro, nek por la buŝo, nek por la orelo. Kontraŭ nia regulo
+tiam devas preferi? Ni forte dubas, ĉu troviĝos iu, kiu konsilus solvi la demandon alie ol ni ĝin solvis! Por ne devigi la lernantojn memori apartajn akcentojn por ĉiu vorto, oni eble konsilos al ni transformi grandan parton da vortoj en nia lingvo tiel, ke ili konsentigu en si la regulon pri la akcento konstanta kun la akcento kutima (ekzemple. «titlo» anstataŭ «titolo», «amo» aŭ «ano» anstataŭ «animo», «proksa» aŭ «proma» aŭ «propa» anstataŭ «proksima» k. c.); sed ne parolante jam pri la malbonsoneco, malklaraĵoj, k.t.p., kiuj tiam naskiĝus, kaj supozante, ke eĉ la lingvo mem nenion de tio suferus, ni forte dubas, ĉu iu serioze konsilus enkonduki tian grandan rompadon en nian aferon … sen ia eĉ la plej malgranda kaŭzo! Sen ia eĉ la plej malgranda kaŭzo: ĉar ni serĉis kaj serĉis kaj ne povis trovi en la konstanta antaŭlasta akcento ian eĉ la plej malgrandan maloportunecon por la memoro, nek por la buŝo, nek por la orelo. Kontraŭ nia regulo
 
 ekzistas absolute nenio, ekster la tute sensignifa motivo, ke la lingvo X aŭ la lingvo Y tion ĉi ne havas.
 
@@ -360,7 +358,7 @@ pseŭdosufiksoj «cio», «toro» k. t. p (ekzemple: «civilizacio»,
 
 «redaktoro» k.t.p.); ili diras, ke de tiaj vortoj ni devas preni nur la radikan formon (ekzemple: «civiliz», «redakt») kaj ĉiujn devenajn formojn uzi nur kun sufikso aŭ finiĝo pure Esperanta (ekzemple: «civilizo», «redaktejo», «redaktisto» anstataŭ «civilizacio», «redakcio», «redaktoro»). Kompreneble, se tia vorto kiel ekzemple «redaktejo», estus tute identa kun la vorto «redakcio» kaj povus ĝin perfekte anstataŭi, certe
 
-neniu el ni plendus, se la vorto «redakcio» baldaŭ malaperus el nia lingvo; sed se iu diras, ke la formoj pseŭdosufiksaj estas kontraŭ-Esperantaj, aŭ ke ili prezentas malaprobindan en-kondukon de novaj vortoj, mi opinias, ke li eraras. Tiaj formoj, kiel ekzemple «redakcio», «civilizacio» estas nek kontraŭ-Esperantaj, nek novaj, ĉar laŭ la §15 de nia gramatiko ili plene apartenas al nia lingvo jam de la unua momento de ĝia naskiĝo. Ni povas esperi, ke pli aŭ malpli frue la pseŭdosufiksaj vortoj «fremdaj» fariĝos arąismoj kaj cedos sian lokon al
+neniu el ni plendus, se la vorto «redakcio» baldaŭ malaperus el nia lingvo; sed se iu diras, ke la formoj pseŭdosufiksaj estas kontraŭ-Esperantaj, aŭ ke ili prezentas malaprobindan en-kondukon de novaj vortoj, mi opinias, ke li eraras. Tiaj formoj, kiel ekzemple «redakcio», «civilizacio» estas nek kontraŭ-Esperantaj, nek novaj, ĉar laŭ la §15 de nia gramatiko ili plene apartenas al nia lingvo jam de la unua momento de ĝia naskiĝo. Ni povas esperi, ke pli aŭ malpli frue la pseŭdosufiksaj vortoj «fremdaj» fariĝos arĥismoj kaj cedos sian lokon al
 
 vortoj «pure esperantaj»; ni povas eĉ konsili tion; sed postuli tion ni ne povas, ĉar la diritaj vortoj ne sole havas en nia lingvo (laŭ la §15) plenan rajton de ekzistado, sed ankoraŭ dum longa tempo multaj el tiuj pseŭdosufiksaj vortoj estos pli
 
@@ -507,9 +505,7 @@ malklaraĵon; sed en tiuj okazoj, kie malkompreniĝo povas
 
 aperi, ni devas ĝin eviti ne per senbezona katenado de la sen-co de «ig» (kio estus tiel same neoportuna, kiel la katenado de «aĵ», pri kiu mi parolis en la respondo 11, sed per precizigo de nia frazo mem. Ekzemple, ni ne povas diri «sciigi amikon novaĵon», sed ni povas diri «sciigi amikon pri novaĵo» aŭ
 
-«sciigi novaĵon al amiko»; ambaŭ frazoj estas tute regulaj kaj ambaŭ estas tute klaraj, — kial do ni devas demandi nin, kiu el la diritaj frazoj estas la sole bona? En frazo, en kiu la verbo kun «ig» havas du komplementojn, la akuzativo kaj prepozicio montras tute klare la rilaton inter la ambaŭ komplementoj; frazo, kiu havas nur unu komplementon, estas ordinare ankaŭ tute klara, ĉar la forestado de le dua komplemen-
-
-to per si mem jam montras la sencon de la frazo (ekzemple,
+«sciigi novaĵon al amiko»; ambaŭ frazoj estas tute regulaj kaj ambaŭ estas tute klaraj, — kial do ni devas demandi nin, kiu el la diritaj frazoj estas la sole bona? En frazo, en kiu la verbo kun «ig» havas du komplementojn, la akuzativo kaj prepozicio montras tute klare la rilaton inter la ambaŭ komplementoj; frazo, kiu havas nur unu komplementon, estas ordinare ankaŭ tute klara, ĉar la forestado de le dua komplemento per si mem jam montras la sencon de la frazo (ekzemple,
 
 se mi, sen plua precizigo per «al», diros «mi manĝigas mian
 
@@ -661,19 +657,17 @@ La vorto «forkaperis», kiun vi trovis en «La Rabistoj», ne estas preseraro. 
 
 Respondo 31, La Revuo, 1908, Februaro
 
-Pri la vorto «kate˛izi».
+Pri la vorto «kateĥizi».
 
-La vorton «kate˛izi», uzitan en la vortaro de O’Connor, mi
+La vorton «kateĥizi», uzitan en la vortaro de O’Connor, mi
 
-trovas tute bona, ĉar ĝi estas internacia; el tiu vorto ni povas tute bone devenigi la vortojn «kate˛izo», «kate˛izisto», «ka-te˛izato»; el tio ĉi tamen tute ne sekvas, ke la vortoj «kate-
+trovas tute bona, ĉar ĝi estas internacia; el tiu vorto ni povas tute bone devenigi la vortojn «kateĥizo», «kateĥizisto», «ka-teĥizato»; el tio ĉi tamen tute ne sekvas, ke la vortoj «kateĥismo» kaj «katehisto» estas malbonaj. «Kateĥismo» estas io
 
-˛ismo» kaj «katehisto» estas malbonaj. «Kate˛ismo» estas io
-
-alia ol «kate˛izo»; sed se eĉ ni dirus, ke ambaŭ vortoj estas identaj kaj ni povas uzi «kate˛izo» anstataŭ «kate˛ismo», ni eĉ en tiu okazo tute ne bezonus elĵeti el nia lingvo la tute internacian kaj bonan vorton «kate˛ismo», sed ni povas tute
+alia ol «kateĥizo»; sed se eĉ ni dirus, ke ambaŭ vortoj estas identaj kaj ni povas uzi «kateĥizo» anstataŭ «kateĥismo», ni eĉ en tiu okazo tute ne bezonus elĵeti el nia lingvo la tute internacian kaj bonan vorton «kateĥismo», sed ni povas tute
 
 sen ia maloportuneco lasi la vivon al ambaŭ vortoj kaj trankvile atendi, ke la komuna uzado iom post iom donos pli
 
-grandan forton al unu vorto kaj faros el la dua vorto ne plu uzatan arąismon.
+grandan forton al unu vorto kaj faros el la dua vorto ne plu uzatan arĥismon.
 
 Respondo 39, La Revuo, 1908, Majo
 
@@ -1579,7 +1573,7 @@ lingvo en ĝia nuna formo, kiu estas tiel «malsveda», havas
 
 multajn amikojn inter la svedoj kaj estas al ili multe pli oportuna kaj pli hejma, ol la svedigita, kiu mortis, antaŭ ol ĝi akceptis ian difinitan formon. — Unu el niaj slavaj amikoj trovis, ke la lingvo internacia devas havi tiom same la slavaj vortoj, kiel da romana-germanaj. Li ankaŭ volis krei novan lingvon, kiu enhavus en si multajn vortojn slavajn; sed baldaŭ li konvinkiĝis, ke ne sole al aliaj popoloj, sed al la slavoj mem multe pli oportunaj kaj agrablaj estas niaj vortoj romana-germanaj, ol la vortoj slavaj, kiuj, enmetite en sistemon romana-germanan, tranĉas la orelon kaj fariĝas al la slavoj mem multe malpli kompreneblaj, ol la vortoj ne slavaj. (Se ni bone memoras, la vorto «internacia» tie estis tradukata «meĵufoka»; sed ni petas, ke iu slavo diru al ni, kion li pli bone komprenas kaj memoros, la vorton «internacia» aŭ «meĵufoka»? li estos
 
-preta serĉi la vorton en ia ˛ina vortaro, kaj al li eĉ ne venos en la kapon, ke la vorto estas kunmetita el lia propra slava
+preta serĉi la vorton en ia ĥina vortaro, kaj al li eĉ ne venos en la kapon, ke la vorto estas kunmetita el lia propra slava
 
 «meĵdu» kaj la germana «Volk», perdinte la «d» kaj la «l», ĉar ankaŭ 2 konsonantoj ne devas stari kune!). Se la amiko, egale al la aliaj, farus sian proponon nur teorie, li eble eĉ nun restus ĉe sia opinio kaj eble kolerus nin, ke ni estas tiel obstinaj kaj ne volas enkonduki tiun ĉi «necesan» ŝanĝon; sed feliĉe li
 
@@ -1788,7 +1782,7 @@ Sur la terurajn grandegulajn vortarojn falis radio de lumo, kaj ili komencis rap
 
 ideon pri sufiksoj kaj komencis multe labori en tiu ĉi direk-to. Mi komprenis, kian grandan signifon povas havi por la
 
-lingvo konscie kreata la plena uzado de tiu forto, kiu en lingvoj naturaj efikis nur parte, blinde, neregule kaj neplene. Mi komencis kompari vortojn, serĉi inter ili konstantajn, difinitajn rilatojn kaj ĉiutage mi forĵetadis el la vortaro novan grandegan serion da vortoj, anstataŭigante tiun ĉi grandegon per unu sufikso, kiu signifis certan rilaton. Mi rimarkis tiam, ke tre granda amaso da vortoj pure radikaj (ekz. ”patrino”, ”mal-larĝa”, ”tranĉilo” k.t.p.) povas esti facile transformitaj en vortojn formitajn kaj malaperi el la vortaro. La meąniko de la
+lingvo konscie kreata la plena uzado de tiu forto, kiu en lingvoj naturaj efikis nur parte, blinde, neregule kaj neplene. Mi komencis kompari vortojn, serĉi inter ili konstantajn, difinitajn rilatojn kaj ĉiutage mi forĵetadis el la vortaro novan grandegan serion da vortoj, anstataŭigante tiun ĉi grandegon per unu sufikso, kiu signifis certan rilaton. Mi rimarkis tiam, ke tre granda amaso da vortoj pure radikaj (ekz. ”patrino”, ”mal-larĝa”, ”tranĉilo” k.t.p.) povas esti facile transformitaj en vortojn formitajn kaj malaperi el la vortaro. La meĥniko de la
 
 lingvo estis antaŭ mi kvazaŭ sur la manplato, kaj mi nun komencis jam labori regule, kun amo kaj espero. Baldaŭ post tio mi jam havis skribitan la tutan gramatikon kaj malgrandan
 

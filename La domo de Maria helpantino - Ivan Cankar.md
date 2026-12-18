@@ -18,9 +18,9 @@ LA DOMO DE MARIA HELPANTINO
 
 *el proletaria Vieno en la jaro 1905*
 
-** V Oôlak
+** V Oŝlak
 
-*Origina titolo:* Ivan Cankar, *Hiôa Marije pomoânice*
+*Origina titolo:* Ivan Cankar, *Hiŝa Marije pomoânice*
 
 Eldonis L. Schwentner, Ljubljana 1904
 
@@ -52,7 +52,7 @@ sian kapon kaj rigardis per grandaj kvietaj okuloj. Manjo ektremis en la patrina
 
 El malantaŭ la vitra pordo elpaŝis pordistino, juna, lama
 
-virino. ŝi ekridis, kiel oni ridas en mona˛inejoj, kun frida,
+virino. ŝi ekridis, kiel oni ridas en monaĥinejoj, kun frida,
 
 malĝoja rido.
 
@@ -64,7 +64,7 @@ sankta Agnesa.”
 
 Ili kontinuis la iradon; Manjo ĉirkaŭprenis sian patrinon
 
-ĉirkaŭkole kaj apogiĝis per sia korpo sur ŝia brusto. La koridoroj estis malplenaj, malhelaj, la paŝoj e˛is en granda distanco ĉirkaŭ si, kvazaŭ venus kaj forirus nevideblaj homoj. La
+ĉirkaŭkole kaj apogiĝis per sia korpo sur ŝia brusto. La koridoroj estis malplenaj, malhelaj, la paŝoj eĥis en granda distanco ĉirkaŭ si, kvazaŭ venus kaj forirus nevideblaj homoj. La
 
 altaj fenestroj estis malhele kolorigitaj, se ili haltis, ili aŭdis malantaŭe voĉojn, ĝemajn, muĝajn, kvazaŭ rozaria preĝado
 
@@ -1080,7 +1080,7 @@ teksitaj pantofloj, provizitaj per pelto, en manoj ili tenis rozarion kun granda
 
 rozario de Brigita atingis preskaŭ ŝiajn piedojn.
 
-Strange e˛is en la galerio — bruo de la seĝoj, pena spirado, obtuzaj paŝoj. Estis duonkrepusko; nur de fore, tie fine de
+Strange eĥis en la galerio — bruo de la seĝoj, pena spirado, obtuzaj paŝoj. Estis duonkrepusko; nur de fore, tie fine de
 
 la koridoro, brilis lumo. De vandoj, el la mallumo streĉrigardis la sanktulaj vizaĝoj, nigris sango sur blankaj, nudaj korpoj, ili rigardis la malican vizaĝon de la torturisto …
 
@@ -1095,7 +1095,7 @@ longa; Aloiza laŭte spiris kaj ŝiaj vangoj brulis.
 
 Vitra pordo ekbrilis, la procesio haltis. Fratulino Cecilia
 
-malfermis la pordon kaj ili venis en longan malhelan ˛orejon;
+malfermis la pordon kaj ili venis en longan malhelan ĥorejon;
 
 survande troviĝis neniu lumo, la motivoj sur la vandoj apenaŭ distingiĝis. Antaŭ la apoga muro troviĝis malaltaj benkoj
 
@@ -1117,7 +1117,7 @@ tolaĵon; la kandelaj flamoj flirtis, dormeme tremetis, estis
 
 mallumo, sur la plafono, sur ĉiuj anguloj de la kapelo, ĉe la
 
-flankaltaroj, sur la vandoj de la ˛orejo mem grimpis ombroj,
+flankaltaroj, sur la vandoj de la ĥorejo mem grimpis ombroj,
 
 ili tremetadis kaj timiĝis, se la kandela flamo subite kreskis
 
@@ -1140,13 +1140,13 @@ nigraj kolumoj, kun kunpremitaj manoj, la kapoj profunde
 
 klinitaj. Ili haltis meze de la kapelo antaŭ la alta podesto, ili kantis tiritajn, malĝoje sonantajn, nekompreneblajn kantojn;
 
-kvazaŭ ĝemado, morbida suspirado e˛is de la muroj.
+kvazaŭ ĝemado, morbida suspirado eĥis de la muroj.
 
 Manjo tremis de stranga terursento. Tio estis mondo plena de teruraj, sanktaj misteroj; ŝiaj okuloj estis mirinde klaraj, kvazaŭ senkorpaj, kaj ili vidis tion, kio estis senkorpa kaj vivis ĉie ĉirkaŭe sian nekonatan vivon; ŝi aŭdis sonojn, al-venintajn el nekonataj pejzaĝoj, plendantajn kaj suspirantajn …
 
 ŝi tremis, ŝi sentis doloron en sia kapo, ŝi kliniĝis kaj la
 
-frunto tuŝis fridan muron. Fratulino Cecilia paŝis al ŝi, ŝi karesis per sia varma mano ŝiajn malvarmajn vangojn kaj Manjo vekiĝis. Fariĝis jam pli hele en la ˛orejo kaj sube en la kape-lo, la sinjoroj revenis de la nigra katafalko kaj komencis kanti
+frunto tuŝis fridan muron. Fratulino Cecilia paŝis al ŝi, ŝi karesis per sia varma mano ŝiajn malvarmajn vangojn kaj Manjo vekiĝis. Fariĝis jam pli hele en la ĥorejo kaj sube en la kape-lo, la sinjoroj revenis de la nigra katafalko kaj komencis kanti
 
 altajn, ĝojajn kaj solenajn kantojn antaŭ la ĉefaltaro.
 
@@ -1862,9 +1862,7 @@ volus sin defendi, sed ŝi povis levi sian malsanan manon nur
 
 rigardas, ĉu vi tion ne trovas en ordo?”
 
-Katinjo rigardis, kvazaŭ la patro volus ŝin frapi per sia pugno kaj ŝi daŭre tenis la manon antaŭ la vizaĝo. Fratulino Cecilia venis, ŝi staris apud la pordo, kun vizaĝo ruĝa pro maltrankvilo; ili ambaŭ rigardis same, timeme kaj scivole, la fra-
-
-tulino kaj la kanario.
+Katinjo rigardis, kvazaŭ la patro volus ŝin frapi per sia pugno kaj ŝi daŭre tenis la manon antaŭ la vizaĝo. Fratulino Cecilia venis, ŝi staris apud la pordo, kun vizaĝo ruĝa pro maltrankvilo; ili ambaŭ rigardis same, timeme kaj scivole, la fratulino kaj la kanario.
 
 ”Jam mi bone vidas, Katinjo, jam mi tute bone vidas! Kiajn
 
@@ -2852,9 +2850,7 @@ pordo post la sinjoro, post la damo, ŝiaj ruĝaj lipoj malestime
 
 ŝveliĝis, ŝiaj brovoj kunpremiĝis.
 
-ŝi vidis hejmon, kiu estis bela, vere pli bela ol tiu ĉi granda ĉambro kun nudaj vandoj kaj dekkvar litoj. Tie sur la vandoj troviĝis buntaj tapetoj, bildoj en oraj kadroj pendis ĉirkaŭe. Sur la planko kuŝis tapiŝoj kaj oni sidis sur larĝaj, rem-
-
-buritaj seĝoj, oni kuŝis sur molaj sofoj kaj kvieta dormiga
+ŝi vidis hejmon, kiu estis bela, vere pli bela ol tiu ĉi granda ĉambro kun nudaj vandoj kaj dekkvar litoj. Tie sur la vandoj troviĝis buntaj tapetoj, bildoj en oraj kadroj pendis ĉirkaŭe. Sur la planko kuŝis tapiŝoj kaj oni sidis sur larĝaj, remburitaj seĝoj, oni kuŝis sur molaj sofoj kaj kvieta dormiga
 
 lumo silente venis tra alta fenestro, de malantaŭ pezaj kurtenoj, kiuj etendiĝis ĝisplanken. En la angulo staris eta tablo kaj sur la tableto troviĝis floroj, peza, agrable laciga, dormiga
 
@@ -3669,10 +3665,7 @@ kaj venis al mi …” La patro gapis, liaj genuoj tremetis kiel
 
 vergeto kaj li surgenuis apud ŝia lito …
 
-Senĉese ili venadis, longa procesio ili estis. Ili venis al Paŭla, la juda knabino, estante vestitaj feste, envolvitaj en varmajn peltojn. Sur iliaj vizaĝoj, en iliaj vortoj, mem en la spiro de iliaj brustoj, en freŝa aero, spiranta el iliaj vestoj, ili kun-89
-
-
-portis la spiron de vivo, la vivon, kiu ekzistas tie ekstere kaj
+Senĉese ili venadis, longa procesio ili estis. Ili venis al Paŭla, la juda knabino, estante vestitaj feste, envolvitaj en varmajn peltojn. Sur iliaj vizaĝoj, en iliaj vortoj, mem en la spiro de iliaj brustoj, en freŝa aero, spiranta el iliaj vestoj, ili kunportis la spiron de vivo, la vivon, kiu ekzistas tie ekstere kaj
 
 en ili mem, tedan kaj malican, kiun ili nun maskis en karnevalan surtuton de etaj kaj malpuraj gajaĵoj, de eta kaj subnivela feliĉo, por ne devi rigardi ĝian abomenan kaj teruran
 
@@ -3820,9 +3813,7 @@ afabla, glata kaj mola, speciale, kiam li parolis kun virinoj.
 
 Tiam li ankaŭ ridis, per eta hi-hi-eca ridado, kiun Antonia
 
-timis, sen scii, kial. ”Sinjoro konsulisto” oni titolis la patron kaj tiu ”konsulisto” sonis ĉiam tiel timeme kaj peteme, la longa ”iii” tremetis kaj meandris, jes, verdire surgenuis kaj klinis sian humilan dorson … La patro vere estis eminenta sinjoro, havanta la rajton disdoni gracojn kaj afablojn. Nur malmultaj gastoj estis, antaŭ kiuj kliniĝus li mem — kaj tiam tre-
-
-metis kaj meandris ankaŭ lia voĉo mem, same humile kaj
+timis, sen scii, kial. ”Sinjoro konsulisto” oni titolis la patron kaj tiu ”konsulisto” sonis ĉiam tiel timeme kaj peteme, la longa ”iii” tremetis kaj meandris, jes, verdire surgenuis kaj klinis sian humilan dorson … La patro vere estis eminenta sinjoro, havanta la rajton disdoni gracojn kaj afablojn. Nur malmultaj gastoj estis, antaŭ kiuj kliniĝus li mem — kaj tiam tremetis kaj meandris ankaŭ lia voĉo mem, same humile kaj
 
 timeme, kiel tiu longigita ”iii”. Nur iam Antonia aŭdis, kiel la
 
@@ -4000,9 +3991,7 @@ voĉo kaj ŝi kompatis pri Maria. Sed Lucia estis senkonsidera.
 
 emas fari plu!” ŝi parolis pli kaj pli laŭte, same kiel ŝia patro, kiam li kriis: ”Vi finis vian aferon! Marŝ’! Marŝ’!” —”Nur vian
 
-manon al mi donu, Lucia, kisu min ankoraŭ unufoje!” —”Neniam plu!” — Antonia teruriĝis, de tiu momento ŝi timis antaŭ Lucia kaj ne plu ŝi agrable fartis en ŝia ĉirkaŭpreno. Maria malrapide paŝis kontraŭ la pordo kaj Antonia sentis, kva-
-
-zaŭ ŝi vidus, kiel ŝi turnas sin sojle kaj ankoraŭfoje alrigardas per sia longdaŭra peta rigardo. ”Eble ŝi nur ŝercis; ŝi ekridos
+manon al mi donu, Lucia, kisu min ankoraŭ unufoje!” —”Neniam plu!” — Antonia teruriĝis, de tiu momento ŝi timis antaŭ Lucia kaj ne plu ŝi agrable fartis en ŝia ĉirkaŭpreno. Maria malrapide paŝis kontraŭ la pordo kaj Antonia sentis, kvazaŭ ŝi vidus, kiel ŝi turnas sin sojle kaj ankoraŭfoje alrigardas per sia longdaŭra peta rigardo. ”Eble ŝi nur ŝercis; ŝi ekridos
 
 kaj kuros al mi!” Tiel ŝi pensis. Sed Lucia staris ĉefenestre kaj rigardis sur la straton; la pordo malrapide fermiĝis …
 
@@ -4368,9 +4357,7 @@ domoj, tra polvoplena urbo. Adiaŭ, polvoplena urbo, adiaŭ
 
 sinjorino grafino! Estu laŭdata Jesuo Kristo! … Jen ek en fervojvagonojn; jam hurlas la trajno, jam ekkrakis, skuiĝis la
 
-vagono … Adiaŭ, urbo, adiaŭ valo, adiaŭ vivo! La trajno skandas, egalritme, obtuze, estas frapado kiel tiktakado de nevidebla giganta horloĝo. Ek al fenestro, infanoj! Jen ekstraordinare granda urbo tie sube, kun sennombre multaj sveltaj al-
-
-taj fabrikkamentuboj — la urbo estis kaj jam pasis, ĝi sinkis.
+vagono … Adiaŭ, urbo, adiaŭ valo, adiaŭ vivo! La trajno skandas, egalritme, obtuze, estas frapado kiel tiktakado de nevidebla giganta horloĝo. Ek al fenestro, infanoj! Jen ekstraordinare granda urbo tie sube, kun sennombre multaj sveltaj altaj fabrikkamentuboj — la urbo estis kaj jam pasis, ĝi sinkis.
 
 Kaj nun jen, kampoj kaj herbejoj kaj altaĵoj, alia mondo, nova
 
@@ -4542,7 +4529,7 @@ efektive pli poeziis ol prozis, pli metaforis kaj ritmis ol eposis kaj rakontis?
 
 liaj prozaj verkoj, estis kolekto de poeziaĵoj, talentitaj poeziaĵoj, tamen por postuloj de la aŭtoro ne sufiĉe talentitaj, ja li aspiris geniecon aŭ li volis retiriĝi — kaj li retiriĝis poete, vid-inte, ke li ne povos konkurenci kun sia samtempulo kaj literatura samskolano (moderno) Oton Òupanâiâ (1878-1949).
 
-Estiĝis iaspeca neformulita interkonsento: Òupanâiâ, kiu neniam eksperimentis proze, fariĝis laŭ la prijuĝo de la literaturhistorio la dua plej granda slovena poeto post Preôeren
+Estiĝis iaspeca neformulita interkonsento: Òupanâiâ, kiu neniam eksperimentis proze, fariĝis laŭ la prijuĝo de la literaturhistorio la dua plej granda slovena poeto post Preŝeren
 
 (1800-1849), dum Cankar, kiu eksperimentis poezie, fariĝis
 
@@ -4581,7 +4568,7 @@ Ivan Cankar naskiĝis la 10-an de en la vilaĝo
 
 Vrhnika sude de Labako (Ljubljana) al malriĉa tajloro kaj
 
-dommastrino. La sufiĉe pedagogie interesiĝinta paroęstro
+dommastrino. La sufiĉe pedagogie interesiĝinta paroĥstro
 
 per proprapoŝa stipendio ebligis al Ivan Cankar frekventadon
 
@@ -4597,7 +4584,7 @@ senco li en la jaro 1907 eĉ kandidatis ĉe la tutregnaj balotoj
 
 por la viena parlamento sur la listo de jugoslaviaj socialdemokratoj. En la medio de Ottakring estiĝis la plej konataj kaj
 
-oftaj motivoj de lia prozo. En liaj mallongaj noveloj ofte aperas ĉeąj nomoj, ja ĉe˛oj tiutempe amase alloĝiĝis en Vieno
+oftaj motivoj de lia prozo. En liaj mallongaj noveloj ofte aperas ĉeĥj nomoj, ja ĉeĥoj tiutempe amase alloĝiĝis en Vieno
 
 kiel proletarioj. Pri lia multjara restado en Vieno memorigas
 
@@ -4785,7 +4772,7 @@ rekte esperantigus la urbnomon el nuna slovena formo, oni
 
 do farus historian maljuston kontraŭ la germana nomo. Do,
 
-mi decidis, ke nek estu ”Ljubljano” nek ”Lajba˛o”, sed neŭtrale, latindevene, Labako.
+mi decidis, ke nek estu ”Ljubljano” nek ”Lajbaĥo”, sed neŭtrale, latindevene, Labako.
 
 
 Bibliografio de Ivan Cankar
@@ -4814,7 +4801,7 @@ Ljubljana 1902
 
 *Gospa Judit* (Sinjorino Judit, rakonto) — Ljubljana 1904
 
-*Hiôa Marije Pomoânice* (La domo de Maria Helpantino,
+*Hiŝa Marije Pomoânice* (La domo de Maria Helpantino,
 
 romano) — Ljubljana 1904
 
@@ -4835,7 +4822,7 @@ Mateo, rakonto) — Ljubljana 1905
 
 N., rakonto) — Ljubljana 1906
 
-*Aleô iz Razora* (Alekso el Razor, rakonto) — Ljubljana 1907
+*Aleŝ iz Razora* (Alekso el Razor, rakonto) — Ljubljana 1907
 
 *Hlapec Jernej in njegova pravica* (Servisto Bartolomeo kaj lia rajto, rakonto) — Ljubljana 1907
 
@@ -4844,7 +4831,7 @@ N., rakonto) — Ljubljana 1906
 
 *Novo òivljenje* (La nova vivo, romano) — Ljubljana 1908
 
-*Pohujŝanje v dolini ôentflorjanski* (Skandaliĝo en la valo de St. Floriano, dramo) — Ljubljana 1908
+*Pohujŝanje v dolini ŝentflorjanski* (Skandaliĝo en la valo de St. Floriano, dramo) — Ljubljana 1908
 
 *Kurent *(Karnevalarlekeno, rakonto) — Ljubljana 1909
 
@@ -4874,9 +4861,9 @@ N., rakonto) — Ljubljana 1906
 
 *Moje òivljenje* (Mia vivo, noveletoj) Ljubljana 1920
 
-*Greônik Lenart* (Pekulo Leonardo, rakonto) Ljubljana 1921
+*Greŝnik Lenart* (Pekulo Leonardo, rakonto) Ljubljana 1921
 
-*Romantiâne duôe* (Romantikaj animoj, dramo) — Ljubljana
+*Romantiâne duŝe* (Romantikaj animoj, dramo) — Ljubljana
 
 
 *Kolektitaj verkoj* (Zbrani spisi I — XXI), Ljubljana 1925-1954
@@ -4911,9 +4898,7 @@ Celovec 1998
 
 *Das Haus der Barmherzigkeit* (La domo de Maria
 
-Helpantino, romano), tradukis Erwin Köstler, Drava-
-
-Verlag, Klagenfurt/Celovec 1998
+Helpantino, romano), tradukis Erwin Köstler, Drava-Verlag, Klagenfurt/Celovec 1998
 
 *Pavliâeks Krone *(La monpeco de Pavliâek, noveletoj el
 
@@ -4928,15 +4913,13 @@ Klagenfurt/Celovec 1998
 
 Ivan Cankar estis tradukita ankaŭ en aliajn lingvojn, precipe
 
-en ĉeąn, rusan, italan, anglan, pere de Esperanto en la ĉinan
+en ĉeĥn, rusan, italan, anglan, pere de Esperanto en la ĉinan
 
 ktp.
 
 Kvankam li literature kaj intelekte formiĝis en Vieno, kvankam la ĉefa parto de liaj literaturaj motivoj kaj medioj same
 
-troviĝas en Vieno, la historio de la aŭstra literaturo ne konscias pri tio, ke Ivan Cankar ne estis nur la ĉefa slovena proza klasikulo, sed li efektive apartenas ankaŭ al la aŭstra literaturhistorio. Eĉ la fakto, ke li ne verkis germane, sed slove-
-
-ne, tion ne neas, ja la slovena lingvo same estas unu el la
+troviĝas en Vieno, la historio de la aŭstra literaturo ne konscias pri tio, ke Ivan Cankar ne estis nur la ĉefa slovena proza klasikulo, sed li efektive apartenas ankaŭ al la aŭstra literaturhistorio. Eĉ la fakto, ke li ne verkis germane, sed slovene, tion ne neas, ja la slovena lingvo same estas unu el la
 
 aŭstraj lingvoj kiel la germana.
 

@@ -217,9 +217,9 @@ Oni povas doni de la plimulto de la familioj puran bildon kontraŭ la fono de il
 Estis proksimume la tempo, kiam Fanny Brandeis ekkonsciis, ke ŝi estas malsama kompare kun aliaj. Nu, jes, la patrinoj de aliaj knabinoj en Winnebago kompreneble ne laboris en butiko kiel viro. Kaj ŝi kaj Bella Weinberg estis tiuj du el la klaso, kiuj ne iris al la lernejo en
 
 
-la Granda Sabato, la Novjartagoj kaj en la malpli gravaj judaj festotagoj. ŝi ja iris al preĝejo en vendredvesperoj kaj sabatomatenoj, dum aliaj knabinoj, kiujn ŝi konis, iris dimanĉe al la preĝejo. Pro ĉio tio ŝi stariĝis iom aparta en la malgranda mezokcidenta urbo, sed ankaŭ estis alia diferenco. ŝi ludis, dormis kaj manĝis, lernis siajn lecionojn kiel tiuj aliaj samaĝaj ulinoj. La efektiva diferenco troviĝis ĉu en la temperamento, ĉu en la sentimento aŭ en la drameca sentemo aŭ en la historiamo, eble en ĉiuj kvar ecoj. Ekzemple, la infanoj estis ludantaj en unu el la varmetaj, ombroplenaj valetoj, kiuj estis la belaj lokoj ĉirkaŭ la urbeto. Tiuj valetoj kuŝis kiel nestoj, ŝir-mataj de la montoj kaj la urbana libervolo ankoraŭ ne kovris ilin per malplenaj skatoloj, ladaj legomujoj, cindro, malpuraĵo kaj forĵetindaĵoj, por poste vendi ilin kiel konstruterenon. La indianoj siatempe kampis kaj ĉasis tie. Precipe la valeto sub la Courtstrat-ponto apud la katolikaj preĝejo kaj pastrejo estis preferata ludejo. i kuŝis tie dormanta kaj gracia ĉe la piedo de la varmega urbeto, tute verda, sukplene freŝa; rivereto serpentume-tis tra ĝi. La dikaj kapucenaj fratoj en siaj krudaj, brunaj roboj, tenataj ĉe la talio per ŝnuro, sur sandaloj, venis promeni aŭ sin dorloti en la sunbrilo sur ŝtona benko, ne tre malproksime de la monaęjo sur la montdeklivo.
+la Granda Sabato, la Novjartagoj kaj en la malpli gravaj judaj festotagoj. ŝi ja iris al preĝejo en vendredvesperoj kaj sabatomatenoj, dum aliaj knabinoj, kiujn ŝi konis, iris dimanĉe al la preĝejo. Pro ĉio tio ŝi stariĝis iom aparta en la malgranda mezokcidenta urbo, sed ankaŭ estis alia diferenco. ŝi ludis, dormis kaj manĝis, lernis siajn lecionojn kiel tiuj aliaj samaĝaj ulinoj. La efektiva diferenco troviĝis ĉu en la temperamento, ĉu en la sentimento aŭ en la drameca sentemo aŭ en la historiamo, eble en ĉiuj kvar ecoj. Ekzemple, la infanoj estis ludantaj en unu el la varmetaj, ombroplenaj valetoj, kiuj estis la belaj lokoj ĉirkaŭ la urbeto. Tiuj valetoj kuŝis kiel nestoj, ŝir-mataj de la montoj kaj la urbana libervolo ankoraŭ ne kovris ilin per malplenaj skatoloj, ladaj legomujoj, cindro, malpuraĵo kaj forĵetindaĵoj, por poste vendi ilin kiel konstruterenon. La indianoj siatempe kampis kaj ĉasis tie. Precipe la valeto sub la Courtstrat-ponto apud la katolikaj preĝejo kaj pastrejo estis preferata ludejo. i kuŝis tie dormanta kaj gracia ĉe la piedo de la varmega urbeto, tute verda, sukplene freŝa; rivereto serpentume-tis tra ĝi. La dikaj kapucenaj fratoj en siaj krudaj, brunaj roboj, tenataj ĉe la talio per ŝnuro, sur sandaloj, venis promeni aŭ sin dorloti en la sunbrilo sur ŝtona benko, ne tre malproksime de la monaĥjo sur la montdeklivo.
 
-Kaj tiam okazis foje, ke Fanny meze de kurludado haltis, trafita de bildo, kiun la nuntempo donis pri la pasinteca. Kun sia orienta karaktero ŝi povis kombini la sekan tekston de sia historilibro kun la verdaĵo de la arboj, la grizaĵo de la preĝejo kaj la brunaĵo de la monaąj roboj, ŝi kreis el tiu kombinaĵo vivantan bildon. La kurludo kaj ŝiaj bruantaj kamaradoj malaperis kaj ŝi vidis en la bildo de sia imago singarde ŝtelirantajn indianojn, kiuj ardis pro kuraĝego kaj batalemo. Ili estis tute malsimilaj al la ĉifonaj, aĉaj oneidoj kun ilia haladzo, kiuj venis some-re frumatene al la malantaŭaj pordoj en ŝiritaj katunaj kiteloj kun korbetoj da virteloj; ili estis kadukiĝintaj estaĵoj de subpremata kaj venkita popolo. ŝi vidis sovaĝajn, liberajn, majestajn indianojn kaj inter ili ne estis grasaĵaj oneidoj. Ili estis siuks-idoj kaj potavaton-idoj (tio sonas vere indiane), winnebag-idoj, menomon-idoj, utagam-idoj. Ili estis silentemaj indianoj kun brilaj okuloj kaj elastaj korpoj kaj rapidaj piedoj kaj kun ĉiaj eblaj ecoj, kiujn oni povus indiki per adjektivoj, elpenseblaj per sia fantazio kaj helpe de la historilibro.
+Kaj tiam okazis foje, ke Fanny meze de kurludado haltis, trafita de bildo, kiun la nuntempo donis pri la pasinteca. Kun sia orienta karaktero ŝi povis kombini la sekan tekston de sia historilibro kun la verdaĵo de la arboj, la grizaĵo de la preĝejo kaj la brunaĵo de la monaĥj roboj, ŝi kreis el tiu kombinaĵo vivantan bildon. La kurludo kaj ŝiaj bruantaj kamaradoj malaperis kaj ŝi vidis en la bildo de sia imago singarde ŝtelirantajn indianojn, kiuj ardis pro kuraĝego kaj batalemo. Ili estis tute malsimilaj al la ĉifonaj, aĉaj oneidoj kun ilia haladzo, kiuj venis some-re frumatene al la malantaŭaj pordoj en ŝiritaj katunaj kiteloj kun korbetoj da virteloj; ili estis kadukiĝintaj estaĵoj de subpremata kaj venkita popolo. ŝi vidis sovaĝajn, liberajn, majestajn indianojn kaj inter ili ne estis grasaĵaj oneidoj. Ili estis siuks-idoj kaj potavaton-idoj (tio sonas vere indiane), winnebag-idoj, menomon-idoj, utagam-idoj. Ili estis silentemaj indianoj kun brilaj okuloj kaj elastaj korpoj kaj rapidaj piedoj kaj kun ĉiaj eblaj ecoj, kiujn oni povus indiki per adjektivoj, elpenseblaj per sia fantazio kaj helpe de la historilibro.
 
 La dikaj, pacamaj kapucenoj sur la montodeklivo fariĝis jezuitoj, timtremigaj, misteraj, potencaj, subtena-taj de Francujo kaj la Roma eklezio. De malantaŭ tiu dika kverko en ĉiu momento povus aperi Nicolet, la ku-raĝa, kiu estis la unua, kiu esploris Wisconsinon kaj la lasta, por kiu temis pri merito pro aŭdacplena vivo, Jean Nicolet! ŝi amis la sonon de tiu nomo. Kun li estis La Salle, rektestara, svelta kaj gracia, kiu kompreneble portis faldmanumojn kaj plumojn sur la ĉapelo, belan gla-von, eĉ kiam li veturvagis en kanoto. Kaj jen estis Tonty, lia indiana amiko kaj kunvagulo, Tonty, la viro en atlaso kaj veluro, eleganta, taktplena, sambrava — cetere iom mistera figuro — kun sia minaca, fera mano, tiam timata de la malkleraj sovaĝuloj, ĉiam kovrata per ganto. Kompreneble estis parfumita ganto . . .
 
@@ -332,7 +332,7 @@ Estis, kvazaŭ Molly Brandeis sentis, kio okazis. — ”Vi ja ne faris ĝin, ĉ
 
 Rabeno Thallmann sidis en sia granda skulptita seĝo.
 
-Liaj okuloj estis fermitaj. La lace spiranta, malgranda orgeno en la ˛orejo en la malantaŭo de la preĝejo ekĝemis la unuajn tonojn de ”Traümerei” de Schumann.
+Liaj okuloj estis fermitaj. La lace spiranta, malgranda orgeno en la ĥorejo en la malantaŭo de la preĝejo ekĝemis la unuajn tonojn de ”Traümerei” de Schumann.
 
 Kaj tiam, super la raŭketa sono de la orgeno sonis kortuŝa plendludo de violono. Teodoro Brandeis komencis ludi. Vi sendube konas ludadon de ordinara, dekkvinjara knabo, tiun nervigan, sensentan skrapadon. Sed nenio tia estis en la sonoj, kiujn ĉi tiu knabo scipovis kantigi per arĉo el la ligna skatolo kun streĉitaj tripkordoj. Kio ajn ĝi estu — ĉu la longeco de maldikaj, sentemaj fingroj, la movado de la manartiko, la elasta rapideco de la sub-brako aŭ io stranga en la cerbo — aŭ eble ĉio kune, Teodoro Brandeis nepre posedis ion, kio antaŭdestinas al la artisteco. Pri tio ĉiu konsciis, kiu vidis lin kliniĝi kun kaj super sia violono, por eligi el ĝi la malaltajn sonojn, kvazaŭ violonĉelajn. Dum lia ludado ĉi tiun tagon ĉiu sidis tre trankvile kaj meditis pri tio, kion li deziris kaj neniam atingis, pri perdita amo, pri neplenumita devo, pri seniluziiĝo, pri malbono neniam rebonigita, pri perdo de iu, kies memorigo vekis penton. La ĉeestantoj sidis trankvile kaj pli ol unu sentis ion sur siaj lipoj, kio havis salan guston, levis la manon por kaŝe viŝpurigi sian vangon kaj vidis, ke tiu, kiu sidas antaŭ li, faras same. Tio okazis, kiam ĉi tiu dekkvinjara knabo metis sian arĉon sur sian violonon. Kaj tiu, kiu kapablas okazigi ĉion tion, certe posedas tion nedifineblan, magian, grandiozan, kion oni nomas genio.
 
@@ -349,7 +349,7 @@ Oni atingis la juvelon de sindono, la malnovan kaj ĉiam solenan pregon ”Kaddi
 
 nigre vestitaj urbanoj ekstaris kaj restis starantaj, kun la kapo klinita super la preĝolibro. Ili estis la homoj, de kiuj la morto postulis siajn oferaĵojn. Fanny stariĝis samtempe kun sia patrino kaj Teodoro, kiu revenis al ili el la
 
-˛orejo. La malgranda orgeno ludis tre mallaŭte. La nigre vestitaj figuroj klinis sin. Tie kaj alie oni aŭdis momen-tan singulton, tuj poste retenatan. Fanny sentis brulan vualon, kiu malklarigis la vidon. ŝi frotis permane la okulojn, sed la nebulo restis. ŝiaj ŝultroj singulte skuiĝis.
+ĥorejo. La malgranda orgeno ludis tre mallaŭte. La nigre vestitaj figuroj klinis sin. Tie kaj alie oni aŭdis momen-tan singulton, tuj poste retenatan. Fanny sentis brulan vualon, kiu malklarigis la vidon. ŝi frotis permane la okulojn, sed la nebulo restis. ŝiaj ŝultroj singulte skuiĝis.
 
 ŝi sentis la manon de sia patrino sur sia, per kiu ŝi tenis la libron. La preĝo — preĝo ne de funebro, sed honoriga, finiĝis per finkrescendo de la orgeno. La silentaj nigraj figuroj residiĝis.
 
@@ -360,7 +360,7 @@ Super la laciĝinta piularo venis atmosfero de grandioza liberiĝo. ĉi tiuj jud
 
 knabino tuj malantaŭ ili ĉesigis la turniĝadon kaj pied-frapadon kaj dormis, apogante sin al sia patrino. Rabeno Thallmann tie sur la podio ŝajnis esti tre malproksima kaj foriĝanta. La odoro de kariofila oleo kaj salamo-niako plenigis la aeron. La aero kvazaŭ strange tremetis kaj briletis. La blanka atlaso antaŭ la ”Kesto” radiis kaj moviĝetis.
 
-La longdaŭra servo preskaŭ finiĝis. Subite ˛oro kaj orgeno samtempe eksplodis en honoriga kanto. La malgranda doktoro Thallmann levis la manojn kaj la preĝantoj ekstaris, kvazaŭ superŝute amasiĝis ĉe liaj piedoj.
+La longdaŭra servo preskaŭ finiĝis. Subite ĥoro kaj orgeno samtempe eksplodis en honoriga kanto. La malgranda doktoro Thallmann levis la manojn kaj la preĝantoj ekstaris, kvazaŭ superŝute amasiĝis ĉe liaj piedoj.
 
 Fanny ankaŭ stariĝis, ŝia vizaĝo estis tre pala en sia bukla kadro, ŝiaj okuloj brilis. ŝi levis sian vizaĝon al la vortoj de la praa benpreĝo, kiuj eliĝis en siaj simpleco kaj grandiozeco de la lipoj de la rabeno: ”La beno de la Sinjoro venu super vin ĉiuj, la Sinjoro benu kaj gardu vin.
 
@@ -431,7 +431,7 @@ knabeto vi retrovos la heroon de ĉi tiu rakonto. Li pene ekstaris, ĝuste kiam 
 
 Fanny sentis malagrablan ekpikon en sia stomako kaj en sia gorĝo.
 
-”Li rakontos al panjo!” brukriis la knabetoj ˛ore.
+”Li rakontos al panjo!” brukriis la knabetoj ĥore.
 
 ”Ho, panjo!” kaj refoje ili kripligis la malfeliĉan nomon.
 
@@ -798,7 +798,7 @@ porcion da frititaj terpomoj kun saŭco, ŝi ne plu povis reteni sin.
 
 Tio residigis Fanjon kaj ŝntentigis. ŝia patrino almenaŭ akordiĝis kun ŝi. Je duono post la sepa Teodoro, zorge brosita kaj glathara, iris por renkonti Emilon Bauer. Sinjorino Brandeis estis ekzameninta lin kaj dir-inte: ”Viaj ungoj!” ŝi resendis lin al la banĉambro. ŝi apenaŭ povis rezigni doni kison al li, sed li tute ne ŝatis tian ”afektecon”.
 
-”Mi malŝategas esti karesata,” li diris ĉiam. Kiam li estis foririnta, sinjorino Brandeis iris al Fanny en la manĝoĉambro. Mattie rearanĝis la tablon kaj Fanny klinis sin super libro. Estis aritmetiklibro. ŝi ne estis supera en tiu fako kaj estis unu el la maloftaj okazoj, ke ŝi kunportis libron el la lernejo hejmen. La problemvicoj estis teruraĵo por ŝi: en unu A. fosas puton, profundan 20 futojn kaj larĝan 9 futojn ktp aŭ A. kaj B. preparas du ĉambrojn, tegas ilin per tapeto. A. bezonas 91/2 tagojn, la ĉambro estas longa tiom da futoj, larĝa, alta tiom kaj tiom. Kiom da tempo bezonas B, se li laboras ktp. Fanny malamegis tiujn nevenkeblajn A kaj B kaj ankoraŭ pli sinjoron C, kiu plikomplikigis la aferon. Kelkfoje sinjorino Brandeis savis sian filinon el laąoso de tapetmik-saĵo aŭ el la profundo de la puto, kiam evidentiĝis, ke ŝi restos tie eterne, se ke ŝi ne estos liberigita. Kutime ŝi insistis, ke Fanny kraku siajn proprajn matematikajn nuksojn. Tio estis bona mensa ekzercado, kaj certe ne malpli morale eduka. Sed ĉi tiun vesperon ŝi baldaŭ helpis sian filinon per sia klara komprenpovo solvi la problemojn, kiuj konsternis ŝin kaj klarigis ilin en malmulta tempo. Kaj post kiam ŝi estis faldinta la solvojn en la libron kaj apogis sin malantaŭen kun ĝemo pro liberiĝo, Molly Brandeis klinis sin al Fanny en la lamplumo kaj komencis tre severe paroli. Fanny, ruĝvanga kaj grandokula pro la ĵusaj streĉado kaj mensa batalo, aŭskultis interesite, poste scivole kaj fine absorbiĝinte. Kelkfoje ŝi interrompis senintence per: ”Sed, panjo, kiel . . .”
+”Mi malŝategas esti karesata,” li diris ĉiam. Kiam li estis foririnta, sinjorino Brandeis iris al Fanny en la manĝoĉambro. Mattie rearanĝis la tablon kaj Fanny klinis sin super libro. Estis aritmetiklibro. ŝi ne estis supera en tiu fako kaj estis unu el la maloftaj okazoj, ke ŝi kunportis libron el la lernejo hejmen. La problemvicoj estis teruraĵo por ŝi: en unu A. fosas puton, profundan 20 futojn kaj larĝan 9 futojn ktp aŭ A. kaj B. preparas du ĉambrojn, tegas ilin per tapeto. A. bezonas 91/2 tagojn, la ĉambro estas longa tiom da futoj, larĝa, alta tiom kaj tiom. Kiom da tempo bezonas B, se li laboras ktp. Fanny malamegis tiujn nevenkeblajn A kaj B kaj ankoraŭ pli sinjoron C, kiu plikomplikigis la aferon. Kelkfoje sinjorino Brandeis savis sian filinon el laĥoso de tapetmik-saĵo aŭ el la profundo de la puto, kiam evidentiĝis, ke ŝi restos tie eterne, se ke ŝi ne estos liberigita. Kutime ŝi insistis, ke Fanny kraku siajn proprajn matematikajn nuksojn. Tio estis bona mensa ekzercado, kaj certe ne malpli morale eduka. Sed ĉi tiun vesperon ŝi baldaŭ helpis sian filinon per sia klara komprenpovo solvi la problemojn, kiuj konsternis ŝin kaj klarigis ilin en malmulta tempo. Kaj post kiam ŝi estis faldinta la solvojn en la libron kaj apogis sin malantaŭen kun ĝemo pro liberiĝo, Molly Brandeis klinis sin al Fanny en la lamplumo kaj komencis tre severe paroli. Fanny, ruĝvanga kaj grandokula pro la ĵusaj streĉado kaj mensa batalo, aŭskultis interesite, poste scivole kaj fine absorbiĝinte. Kelkfoje ŝi interrompis senintence per: ”Sed, panjo, kiel . . .”
 
 sed tiam sinjorino Brandeis skuis la kapon kaj daŭrigis.
 
@@ -967,9 +967,9 @@ Sinjoro Henning ne povis reteni krion pro ektimo, kiun li feliĉe sukcesis ŝan�
 
 Li mem portis ĝin al la redaktejo de la gazeto kaj interkonsentis, ke li revenos post kelkaj horoj, kiam Lem Davis estos finleginta ĝin. Lem Davis legis ĝin kaj bruspiris, blovis kaj piedpuŝis ĝin sur la amason da papero sub sia skribtablo kaj faris ĉion, kion li kutimis fari, kiam li ege koleris.
 
-”ĉu mi legis?” li e˛is post la demando de sinjoro Henning. ”ĉu mi legis? Jes, mi faris kaj vi povas kredi al mi,
+”ĉu mi legis?” li eĥis post la demando de sinjoro Henning. ”ĉu mi legis? Jes, mi faris kaj vi povas kredi al mi,
 
-ĝi prezentas la plej timindan socialismon. Anar˛ismo tio estas. Kia knabino tio estas? La filino de sinjorino Brandeis! El la bazaro? Nu, mi ŝatus iri al ŝi, por laŭdi ŝian bonan metodon de edukado — se ŝi ne reklamus en nia gazeto . . . ’Peco da papero’. Tondre!” kaj por montri sian malestimon li prenis amason da kurznotaĵoj, kiuj kuŝis dise sur lia skribtablo, ĉifis ilin kaj faris el ili bulon,
+ĝi prezentas la plej timindan socialismon. Anarĥismo tio estas. Kia knabino tio estas? La filino de sinjorino Brandeis! El la bazaro? Nu, mi ŝatus iri al ŝi, por laŭdi ŝian bonan metodon de edukado — se ŝi ne reklamus en nia gazeto . . . ’Peco da papero’. Tondre!” kaj por montri sian malestimon li prenis amason da kurznotaĵoj, kiuj kuŝis dise sur lia skribtablo, ĉifis ilin kaj faris el ili bulon,
 
 
 kiun li kolere ĵetegis sur la plankon kaj sekvigis ĝin per plenbuŝo da tabakkraĉaĵo.
@@ -1113,13 +1113,13 @@ Emma McChesney ridis kaj Molly ankaŭ. Fanny kun-ridis, kvankam ŝi mem ektimis 
 ”El la biblio. ĉu vi ne memoras, hm, kiu ajn estu la nomo de ŝia edzo, kiam ĉi tiu mortis, ĉu ŝi reiris al la
 
 
-urbo, kie ŝi antaŭe loĝis? Ne, ŝi ne faris tion. ŝi sciis ja ĉion pri tiu urbo. Kaj ŝi diris al sia bopatrino Naomi: tien, kien vi iros, mi akompanos vin. Kaj kiam ili alvenis en Betleęmon, Rut atente rigardis, prudente, kiam ŝi ekvidis Boazon, la nobelon de la urbo. ŝi komencis post-kolekti spikojn sur liaj kampoj, prenis mienon, tiel anĝelan, kvazaŭ ŝi estus kerubino, nenion scianta, sed intertempe ŝi ŝtele observis Boazon. Kiam Boaz kontrolis la laboron, li preteriris ankaŭ ŝin, vidis ŝin kaj demandis:
+urbo, kie ŝi antaŭe loĝis? Ne, ŝi ne faris tion. ŝi sciis ja ĉion pri tiu urbo. Kaj ŝi diris al sia bopatrino Naomi: tien, kien vi iros, mi akompanos vin. Kaj kiam ili alvenis en Betleĥmon, Rut atente rigardis, prudente, kiam ŝi ekvidis Boazon, la nobelon de la urbo. ŝi komencis post-kolekti spikojn sur liaj kampoj, prenis mienon, tiel anĝelan, kvazaŭ ŝi estus kerubino, nenion scianta, sed intertempe ŝi ŝtele observis Boazon. Kiam Boaz kontrolis la laboron, li preteriris ankaŭ ŝin, vidis ŝin kaj demandis:
 
 ’Kiu estas tiu fraŭlino, ŝi estas amindulino!’ ”
 
 ”Fanny Brandeis, hontu!”
 
-”Sed panjo, tiel ja estas priskribite en la biblio, laŭvorte! ’Kies estas ĉi tiu junulino?’ Li sciiĝis, ke estas Rut, la ploranta vidvino kaj de tiu tempo la knabinoj de Betleęmo plu ne interesis lin, estis, kvazaŭ ili plu ne ekzistas. Li edziĝis al Rut, kiu fariĝis ’sinjorina moŝto’. Nu, se oni aranĝas la aferojn nur prudente jen la sekreto de sukceso!”
+”Sed panjo, tiel ja estas priskribite en la biblio, laŭvorte! ’Kies estas ĉi tiu junulino?’ Li sciiĝis, ke estas Rut, la ploranta vidvino kaj de tiu tempo la knabinoj de Betleĥmo plu ne interesis lin, estis, kvazaŭ ili plu ne ekzistas. Li edziĝis al Rut, kiu fariĝis ’sinjorina moŝto’. Nu, se oni aranĝas la aferojn nur prudente jen la sekreto de sukceso!”
 
 ”Vi videble legis multe, Fanny,” diris Emma McChesney. ŝi ridetis, sed ŝiaj okuloj aspektis seriozaj, ”aŭskultu do bone, injo. La unuan fojon, kiam refoje iu vojaĝisto, kiu ajn, en bruna kostumo kaj kun ruĝa kravato, invitas vin al festeno ĉe Haley, eĉ kiam estas por unu el tiuj modestaj urbfamaj dimanĉaj festenoj, vi akceptu.”
 
@@ -1172,7 +1172,7 @@ Estis neĝoriĉa, pitoreska kaj malvarmega Kristnasko, blovis la forta, seka, pe
 En la butiko frostis ĉe la pordo kaj estis sufokvarme apud la forno, sed ĉiufoje, kiam la pordo malfermiĝis, malvarmega fluo eniĝis. Pro la multego da klientoj estis preskaŭ neeble movi sin sen faligi iun frakaseblan objekton. Sed la altaj turoj el fajencaĵoj kaj pladoj iom post iom forfandiĝis, same kiel la pupoprovizo. Sinjorino Brandeis mem importis fajencon kaj pupojn kaj neniu magazeno en Winnebago, eĉ ne la ĉiovendejo de Gerretson povis fieri pri tia kolekto. La du virinoj apenaŭ prenis tempon por manĝi en la tagoj de la feria klientfluo.
 
 
-Ofte Annie, la anstataŭantino de Mattie alportis ilian tagmanĝon en la butikon, varmegan, kaj rapide ili englutis ĝin en la mallarĝa koridoro, kie staris glitveturiloj, pupveturiloj kaj ladskatoloj. Nokte (ĉar la butiko restis malfermita ĝis la deka aŭ dekunua dum la kristnaska ferio) ili stumblis hejmen tra la neĝo, tiel lacegaj, ke ili apenaŭ perceptis la frostegon. La glacia vento tranĉis la vizaĝojn kaj dolorigis la tempiojn, la neĝo krakis sub la piedoj. Malferminte la antaŭpordon, preskaŭ falŝanceliĝante ili eniris; la domo ŝajnis tiel kvieta kaj paca post la ąosa kurado en la butiko.
+Ofte Annie, la anstataŭantino de Mattie alportis ilian tagmanĝon en la butikon, varmegan, kaj rapide ili englutis ĝin en la mallarĝa koridoro, kie staris glitveturiloj, pupveturiloj kaj ladskatoloj. Nokte (ĉar la butiko restis malfermita ĝis la deka aŭ dekunua dum la kristnaska ferio) ili stumblis hejmen tra la neĝo, tiel lacegaj, ke ili apenaŭ perceptis la frostegon. La glacia vento tranĉis la vizaĝojn kaj dolorigis la tempiojn, la neĝo krakis sub la piedoj. Malferminte la antaŭpordon, preskaŭ falŝanceliĝante ili eniris; la domo ŝajnis tiel kvieta kaj paca post la ĥosa kurado en la butiko.
 
 ”ĉu vi ŝatas sandviĉon, panjo, kun glaso da biero?”
 
@@ -1404,7 +1404,7 @@ Fanny Brandeis en januaro ne iris al ĉikago. ŝi inventaris zorge kaj akurate l
 
 ”Ne, mi ne volos fari tion, almenaŭ se mi ne konkludos, ke tio estas plej bone farebla. Mi superas sentimen-talecon kaj neprofitamon. Kion ili portis al ŝi? Nenion.”
 
-Sinsekve la semajnoj pasis, Fanny laboregis en la butiko, malmulte aĉetis. Februaro venis, printempo sekvis kaj tiam la monatlongaj pripensoj komencis porti fruktojn. ŝi faris la gravan decidon. ŝi mem metos sin sur elstaran lokon. ĉiujn talentojn, kiujn ŝi posedas, ĉiun grenon da scio, ŝi servigos por atingi la celon: ŝi volas fari sin supera. Tio estis monduma, memprofitiga decido, naskita el amara ĉagreniĝo, ambicio kaj sentimento. ŝi decidis, ke neniu malhelpaĵo venkos sin. Rason, religion, ekzercadon, personajn inklinojn, ĉiujn ŝi flanken-puŝos, se ili baros al ŝi la vojon tien. ŝi foriros el Winnebago. Se ŝi restus tie, ŝi neniam fariĝus pli ol estrino de plej floranta provincurba entrepreno. ŝi ne volis esti grava persono, sed neniu! ŝi forigis la malgrandan knabinon, kiu fastis la tutan Grandan Sabaton; ŝi neniigis la pli maturan knabinon, kiu verkis ion pri la paperfabri-ka ĉifonelsarkejo; ŝi nuligis la junan virinon, kiu penis en la Elmstrata vendejo. Anstataŭ tio ŝi gisis firmdecidan, se necese malmildan virinon kun akra rigardo, kies religio estos: sukcesi, kaj kies sukceso signifos: konvena loko en la vivo. ŝia kapo ne taŭgis por matematikaĵoj, sed el la konsternaąoso de matematikaj kaj geometriaj problemoj, ŝi memoris klare unu neŝanceligeblan veron:
+Sinsekve la semajnoj pasis, Fanny laboregis en la butiko, malmulte aĉetis. Februaro venis, printempo sekvis kaj tiam la monatlongaj pripensoj komencis porti fruktojn. ŝi faris la gravan decidon. ŝi mem metos sin sur elstaran lokon. ĉiujn talentojn, kiujn ŝi posedas, ĉiun grenon da scio, ŝi servigos por atingi la celon: ŝi volas fari sin supera. Tio estis monduma, memprofitiga decido, naskita el amara ĉagreniĝo, ambicio kaj sentimento. ŝi decidis, ke neniu malhelpaĵo venkos sin. Rason, religion, ekzercadon, personajn inklinojn, ĉiujn ŝi flanken-puŝos, se ili baros al ŝi la vojon tien. ŝi foriros el Winnebago. Se ŝi restus tie, ŝi neniam fariĝus pli ol estrino de plej floranta provincurba entrepreno. ŝi ne volis esti grava persono, sed neniu! ŝi forigis la malgrandan knabinon, kiu fastis la tutan Grandan Sabaton; ŝi neniigis la pli maturan knabinon, kiu verkis ion pri la paperfabri-ka ĉifonelsarkejo; ŝi nuligis la junan virinon, kiu penis en la Elmstrata vendejo. Anstataŭ tio ŝi gisis firmdecidan, se necese malmildan virinon kun akra rigardo, kies religio estos: sukcesi, kaj kies sukceso signifos: konvena loko en la vivo. ŝia kapo ne taŭgis por matematikaĵoj, sed el la konsternaĥoso de matematikaj kaj geometriaj problemoj, ŝi memoris klare unu neŝanceligeblan veron:
 
 
 ke la rekta linio estas la plej mallonga vojo inter du punktoj.
@@ -1526,7 +1526,7 @@ dommastrinoj de Winnebago. Fanny sentis emon paroli pri tiu valeto, ŝia koro ab
 ”Kiu estas tie?” vokis endoma voĉo, ”kiun vi forordonas tie, Casey?”
 
 
-”Virino, ŝi ne estas paroąnino,” la pordo nun estis preskaŭ fermita.
+”Virino, ŝi ne estas paroĥnino,” la pordo nun estis preskaŭ fermita.
 
 Piedpaŝoj aŭdiĝis en la koridoro. — ”Bone, enirigu ŝin!”
 
@@ -1724,7 +1724,7 @@ La distanco al la sinagogo ne estis tiel granda, nur
 2 ”baldaŭan resaniĝon.”
 
 
-anoj. Iam la tago venos en kiu ili diros: ’For, tiu maljunulo!’ Anstataŭos min iu junulo kun nazumo anstataŭ okulvitroj. La rakontado pri profetoj tedas ilin. La bibliaj tekstoj estas tro malmodernaj. Vi opinias, ke mi ne vidas mokridi ilin. Ili grimacas, tiuj gejunuloj. Ke mi ne aŭdas la flustradon en la ˛oro, kaj la bruan malaprobon, kiam mi ekstaras post la dua kanto. ĉu li komencos predikon?
+anoj. Iam la tago venos en kiu ili diros: ’For, tiu maljunulo!’ Anstataŭos min iu junulo kun nazumo anstataŭ okulvitroj. La rakontado pri profetoj tedas ilin. La bibliaj tekstoj estas tro malmodernaj. Vi opinias, ke mi ne vidas mokridi ilin. Ili grimacas, tiuj gejunuloj. Ke mi ne aŭdas la flustradon en la ĥoro, kaj la bruan malaprobon, kiam mi ekstaras post la dua kanto. ĉu li komencos predikon?
 
 Kompreneble li estas predikonta. Nu, mia anstataŭon-to donos al ili, kion ili deziras. Priseksajn predikojn. Politikajn prelegojn. uste, prelegojn, tion ili deziras.”
 
@@ -1741,7 +1741,7 @@ Unuope, duope, la homoj eniris por la vendredvespe-ra diservo, tiuj kvietaj, bon
 ” ’Kara maljunulo’, ’Priseksaj predikoj’, ’Jen la vico de la gejunuloj’, kiel prava li estas. Nu, mi ne diru, ke mi estas tro malfrua, tiokoncerne.”
 
 
-La ˛oro ĝuste ekkantis la unuan himnon, kiam malantaŭe en la navo alvenis fremdulo. Tio kaŭzis iom da sensacio en la piularo, fremduloj estis maloftaj. Li estis malhelaspekta kaj svelta, svelta kiel ŝtaldrato. Malcerte, hezitete li trairis la navon. Iu vojaĝisto, hazarde eniĝanta, kiel kelkfoje plu okazis, por diri: ”kadiŝ” por patro aŭ patrino. Tiam ŝia penso ŝanĝiĝis. ŝiaj rapidaj okuloj konstatis ion strangan, ŝi atentis lian iradon, kiu estis elasta. Nur iu, kiu ne alkutimiĝis al la glata pavimo, povis marŝi tiel. Indianoj laŭdire posedas tian facilan, mus-kolecan pason. Li mallerte sidigis sin sur malplena loko, en la flankmezo de la preĝejo. Fanny trovis lin troige malbela, eĉ por viro. Subite li ekrigardis, kapsalutis kaj ridetis al Lee Kohn, kiu sidis ĉe la kontraŭa flanko. Liaj dentoj estis tre blankaj kaj lia rideto estis milda. La penso de Fanny denove ŝanĝiĝis. Poste konsiderite, li ja ne estis tiel malbela. Nur malsama al la viroj tieaj. Kaj tiam
+La ĥoro ĝuste ekkantis la unuan himnon, kiam malantaŭe en la navo alvenis fremdulo. Tio kaŭzis iom da sensacio en la piularo, fremduloj estis maloftaj. Li estis malhelaspekta kaj svelta, svelta kiel ŝtaldrato. Malcerte, hezitete li trairis la navon. Iu vojaĝisto, hazarde eniĝanta, kiel kelkfoje plu okazis, por diri: ”kadiŝ” por patro aŭ patrino. Tiam ŝia penso ŝanĝiĝis. ŝiaj rapidaj okuloj konstatis ion strangan, ŝi atentis lian iradon, kiu estis elasta. Nur iu, kiu ne alkutimiĝis al la glata pavimo, povis marŝi tiel. Indianoj laŭdire posedas tian facilan, mus-kolecan pason. Li mallerte sidigis sin sur malplena loko, en la flankmezo de la preĝejo. Fanny trovis lin troige malbela, eĉ por viro. Subite li ekrigardis, kapsalutis kaj ridetis al Lee Kohn, kiu sidis ĉe la kontraŭa flanko. Liaj dentoj estis tre blankaj kaj lia rideto estis milda. La penso de Fanny denove ŝanĝiĝis. Poste konsiderite, li ja ne estis tiel malbela. Nur malsama al la viroj tieaj. Kaj tiam
 
 . . . he, kompreneble, li estis Clarence Heyl. La malgranda Heyl revenis el la okcidento. Li estis Clarence Heyl, la malkuraĝulo. ŝiaj pensoj reiris al la tiama strat-batalo. ŝi ridetis. En tiu momento Clarence Heyl, kiu movis sin maldece sur sia seĝo, kvazaŭ li serĉus iun, turnis sin kaj respondis ŝian rideton, al neniu direktitan, per unu sia ĝojradia plenrido, klarvideble destinita al ŝi.
 
@@ -1792,7 +1792,7 @@ Daŭris longe antaŭ ol sinjoro Fenger, la ĝenerala funkciestro tiucele povis l
 Fanny sciis pri li longan tempon antaŭ ol ŝi iris al Haynes-Cooper. Li estis la ardilo de la inkandeska lampo. Tra la giganta konstruaĵo (ŝi jam renkontis sekci-estrojn, aĉetistojn, varestrojn) oni aŭdis lian nomon kaj sentis la stampon de lia spirito. ”Pri tio vi parolu kun sinjoro Fenger,” aŭ celante novan transportilon okaze ŝi aŭdis, ”tio ĵus instaligis, estas ideo de sinjoro Fenger. La efiko de nia ekspedado duobliĝis per ĝi. Antaŭe ni uzis korbojn, levatajn per ŝnuro.”
 
 
-Efiko, efiko, efikego. Tio estis la ĉefa devizo de sinjoro Fenger ĉe la entrepreno Haynes-Cooper, longan tempon antaŭ ol ĉi tiu vorto trovigis en nia vortaro. Michael Fenger mem estis sistemo. Li kapablis fari eląoso da mendoj, el sovaĝejo de nesubskribitaj kontraktoj kaj el bando da nekompetentaj laboristoj, glatfunkciantan kaj efikan unuon. Disvolvado de implikaĵoj estis lia amata ĉevalo. Regulo kaj ordo estis liaj idoloj. Lia batalkrio estis: ”Rezultoj!”
+Efiko, efiko, efikego. Tio estis la ĉefa devizo de sinjoro Fenger ĉe la entrepreno Haynes-Cooper, longan tempon antaŭ ol ĉi tiu vorto trovigis en nia vortaro. Michael Fenger mem estis sistemo. Li kapablis fari elĥoso da mendoj, el sovaĝejo de nesubskribitaj kontraktoj kaj el bando da nekompetentaj laboristoj, glatfunkciantan kaj efikan unuon. Disvolvado de implikaĵoj estis lia amata ĉevalo. Regulo kaj ordo estis liaj idoloj. Lia batalkrio estis: ”Rezultoj!”
 
 Je la dekunua Fanny sin prezentis en lia kontoro. La tuta atmosfero abundis de lia personeco. ŝvebis en la atendejo aero de retenata atendo. La tuta ĉambro estis ŝarĝita de la altvolta kurento de la homo en la privata ĉambro. Lia sekretariino estis virino tre maldika, mezaĝa, en grizbruna vesto; ŝi portis okulvitrojn. Lia steno-grafiisto estis blonda junulo, ankaŭ okulvitre provizita kaj avidmiena. Lia kontorbubo estis seriozmiena, portis mallongan pantalonon kaj neniel similis la ruĝharan, kaŭĉukmaĉantan bubon el la amuzaj revuoj.
 
@@ -1860,7 +1860,7 @@ Ekestis senspira momento.
 
 Michael Fenger unuafoje ridetis. Fanny estus doninta ĉion, kion ŝi iam esperis posedi en la mondo, se ŝi estus povinta repreni, neniigi ĉi tiun unusilaban vorton.
 
-ŝi estis terurita de sia faro. Tamen tiu ununura silabo estis la rezulto de multmonata interna batalo, ŝi diris meąnike tiun vorton.
+ŝi estis terurita de sia faro. Tamen tiu ununura silabo estis la rezulto de multmonata interna batalo, ŝi diris meĥnike tiun vorton.
 
 ”Nun mi komencas kompreni vin,” daŭrigis Fenger.
 
@@ -2129,7 +2129,7 @@ Siatempe venis la invito de sinjorino Fenger por la teo. Maldika, kverelpreta vo
 Fenger loĝis en unu el la domegoj apud la lago, en domo tiel pompa, kiel oni nur trovas en ĉikago. i donis vidon rekte sur la lagon, posedis ĉambrojn trovastajn kun sennombraj fenestroj, tutvitran verandon kun gajaj kurtenoj kaj kanaj mebloj, nekredeblan nombron da banĉambroj. Krom la familio Feniger loĝis tie junaj geedzoj, kiuj interesiĝis nur pri lupagoj, tapetoj kaj kurtenoj kaj pri tio, ĉu la Firenza stilo estas preferinda al la
 
 
-”Jakoba” por manĝoĉambraj meblaroj. Ankaŭ ŝi estis prezentita al iom malzorge vestita, sed ĉarma sinjoro tridekdu- aŭ -trijara kun okulvitroj, kiu estis meąnika inĝeniero. Fanny ne atentis sufiĉe lian nomon, sed poste ŝi eksciis ĝin. En si ŝi nomis lin pro oportuneco ”Rimarkindaj Faktoj” kaj tio restis tia ĝis nun. Lia konversacio regule komencigis per: ”Hodiaŭ ja okazis io tiel rimarkinda en la fabriko . . .” La resto similis rakonton, kiun oni ĉiutage trovas kiel piednoto sur kalendarfolio.
+”Jakoba” por manĝoĉambraj meblaroj. Ankaŭ ŝi estis prezentita al iom malzorge vestita, sed ĉarma sinjoro tridekdu- aŭ -trijara kun okulvitroj, kiu estis meĥnika inĝeniero. Fanny ne atentis sufiĉe lian nomon, sed poste ŝi eksciis ĝin. En si ŝi nomis lin pro oportuneco ”Rimarkindaj Faktoj” kaj tio restis tia ĝis nun. Lia konversacio regule komencigis per: ”Hodiaŭ ja okazis io tiel rimarkinda en la fabriko . . .” La resto similis rakonton, kiun oni ĉiutage trovas kiel piednoto sur kalendarfolio.
 
 ĉe la teo oni paradis per abundo da arĝento kaj punto, sed Fanny opiniis, ke la birdaĵo estas nur mezbone preparita, mankis en ĝi papriko kaj ”karaktero.” Sinjorino Penger daŭre interparolis aparte en incita maniero kun unu el la du elegante vestitaj servistinoj. Post la teo Michael Fenger montris al Fanny siajn bildojn, ne fanfarone, sed kiel iu, kiu ŝatas ilin kaj tial malkovras siajn trezorojn antaŭ bona amiko. Li ankaŭ kondukis ŝin al sia biblioteko, kiu aspektis kiel tiu de legamanto. Ili estis tute absorbitaj en librodiskuto kiam ”Rimarkindaj Faktoj” eniris kun acida mieno kaj trudante ilian konversacion per sia konduto de iu, kiu ne legas kaj ne hontas pri tio.
 
@@ -2663,7 +2663,7 @@ Tion mi plej volonte faras.”
 La fino estis, ke li proponis al mi oficon. Nu, vi sciu, ke
 
 
-mi neniam vidis ˛oristinon aŭ la Woolworthkonstru-aĵon, nek kabaredon aŭ kuiritan omaron, nek la subte-ran fervojon. Sed mi interesiĝis kaj estis tre scivola pri tiuj ’novaĵoj’. Lasker diris, ke li opinias, ke tiu, kiu povas malkovri ion homan en roko, arbo kaj eĉ en urso, certe kapablos ŝajnigi ĉi tiujn novaĵojn homaj. Mi posedis, liaopinie, la freŝan vidpunkton. Multnombraj personoj cir-kulas en Novjorko kun ekrana vualo antaŭ la okuloj, sed multaj el tiuj iris al Novjorko el Winnebago kaj samspe-caj urbetoj, vi surpriziĝus, se vi nombrus kiom da ili ankoraŭ ĉiam legas la hejmurbajn gazetojn. Vere, iun tagon, kiam mi venis en la kontoron de Lee Kohl, kie estis gravaj personoj, ĉefoj kaj multaj homoj ekster la pordo, kiuj deziris paroli kun li, li sidis kun la piedoj sur sia skribtablo kaj legis la ”Gazeton” el Sheffield, Illinois.
+mi neniam vidis ĥoristinon aŭ la Woolworthkonstru-aĵon, nek kabaredon aŭ kuiritan omaron, nek la subte-ran fervojon. Sed mi interesiĝis kaj estis tre scivola pri tiuj ’novaĵoj’. Lasker diris, ke li opinias, ke tiu, kiu povas malkovri ion homan en roko, arbo kaj eĉ en urso, certe kapablos ŝajnigi ĉi tiujn novaĵojn homaj. Mi posedis, liaopinie, la freŝan vidpunkton. Multnombraj personoj cir-kulas en Novjorko kun ekrana vualo antaŭ la okuloj, sed multaj el tiuj iris al Novjorko el Winnebago kaj samspe-caj urbetoj, vi surpriziĝus, se vi nombrus kiom da ili ankoraŭ ĉiam legas la hejmurbajn gazetojn. Vere, iun tagon, kiam mi venis en la kontoron de Lee Kohl, kie estis gravaj personoj, ĉefoj kaj multaj homoj ekster la pordo, kiuj deziris paroli kun li, li sidis kun la piedoj sur sia skribtablo kaj legis la ”Gazeton” el Sheffield, Illinois.
 
 Kaj nun Lasker kredas, ke mi povos prezenti al tiuj homoj bildon de Novjorko tian, kian ili kutimis vidi, antaŭ ol ili fariĝis kolorblindaj. Po unu kolono ĉiutage mi verku pri kiu ajn temo, kiu frapas min. Kia vi trovas tiun oficon por naturesploristo?
 
@@ -3328,7 +3328,7 @@ Fanny klinis sin super la knabino — estis en tiu angulo bruegado — kaj faris
 
 ”tio ne koncernas vin.”
 
-ŝi resupreniris al la elektristejo kaj tie konkludis, ke la aranĝo de la nova sistemo estas tia, kvazaŭ ĝi ekzistus jam dum multaj jaroj. La lifto ŝin portis al la plej supra etaĝo, kie ŝi konatiĝis kun la plej nova sekciestro: teksaĵa ęmiisto. Li montriĝis ĉarmeta junulo kun grandaj ce-ratintenilaj okulvitroj, kiu honoris ŝin en sia laboratorio, kiel decas al gastiganto ĵus veninta de Haward.
+ŝi resupreniris al la elektristejo kaj tie konkludis, ke la aranĝo de la nova sistemo estas tia, kvazaŭ ĝi ekzistus jam dum multaj jaroj. La lifto ŝin portis al la plej supra etaĝo, kie ŝi konatiĝis kun la plej nova sekciestro: teksaĵa ĥmiisto. Li montriĝis ĉarmeta junulo kun grandaj ce-ratintenilaj okulvitroj, kiu honoris ŝin en sia laboratorio, kiel decas al gastiganto ĵus veninta de Haward.
 
 ”Jen estas la fandejo por silko. Tio estas la sekigforno.
 
@@ -3870,7 +3870,7 @@ Estis jam post la oka, kiam ŝi atingis la kontoron de la
 
 kutimas esti traktata distinginde. ŝi estis juna, bela, ĉar-ma. ŝi portis ĉapelon kaj mantelon el Parizo kaj sekretario ja nur estas homo.
 
-La privata kontoro de Lasker estis senornama, granda ejo, troprovizita de gazetoj, kontoro de viro, kiu ne nur estas gazetposedanto, sed ankaŭ kreskis kiel gaze-tisto. Kario Lasker jam kiel dekjara knabo disvendis gazetojn. Li dormis sur la papersakoj en la kelo de gazetejo. Krom sango ankaŭ trafluis liajn vejnojn. Li povis manipuli rotacipresilon, manipuli linotipmaŝinon (tiun meąnikmiraklon, kiu ŝajnas esti homa skribmaŝi-no). Li povis redakti sola gazeton kaj ofte faris tion. Li estis spertulo kaj kompetentulo pri gazetaferoj, li konis la metion de la kompostejo ĝis la stratdisportado, sur sia tereno li estis grandiozulo. Sekve li estis kiel ĉiuj siaspece grandaj homoj facile atingebla kaj tre facile traktebla dum interparolado. Li estis diketa homo, sufiĉe bela, frape juna, bonvestita, zorge razita.
+La privata kontoro de Lasker estis senornama, granda ejo, troprovizita de gazetoj, kontoro de viro, kiu ne nur estas gazetposedanto, sed ankaŭ kreskis kiel gaze-tisto. Kario Lasker jam kiel dekjara knabo disvendis gazetojn. Li dormis sur la papersakoj en la kelo de gazetejo. Krom sango ankaŭ trafluis liajn vejnojn. Li povis manipuli rotacipresilon, manipuli linotipmaŝinon (tiun meĥnikmiraklon, kiu ŝajnas esti homa skribmaŝi-no). Li povis redakti sola gazeton kaj ofte faris tion. Li estis spertulo kaj kompetentulo pri gazetaferoj, li konis la metion de la kompostejo ĝis la stratdisportado, sur sia tereno li estis grandiozulo. Sekve li estis kiel ĉiuj siaspece grandaj homoj facile atingebla kaj tre facile traktebla dum interparolado. Li estis diketa homo, sufiĉe bela, frape juna, bonvestita, zorge razita.
 
 Fanny eniris. Lasker formetis ŝian karteton.
 
@@ -3887,7 +3887,7 @@ Fanny respondis koncize.
 
 ŝi metis la desegnaĵon sur la skribtablon antaŭ Lasker.
 
-Li prenis ĝin kaj tenis ĝin etendita inter la manoj kaj esploris ĝin. ĉiuj dramoj de la mondo renkontiĝas ĉiutage en la redakcio de gazeto kaj tial oni aŭdas malmulte da kompataj elkrioj en tia ejo. Viroj tiaj, kia Lasker ne montras plu emociiĝon aŭ kortusiĝon. Ili fariĝis tro meąnikaj kaj posedas tro multe da sntrolo. Sekve Lasker nur diris: ”Jes, ankaŭ mi opinias ĝin bona.”
+Li prenis ĝin kaj tenis ĝin etendita inter la manoj kaj esploris ĝin. ĉiuj dramoj de la mondo renkontiĝas ĉiutage en la redakcio de gazeto kaj tial oni aŭdas malmulte da kompataj elkrioj en tia ejo. Viroj tiaj, kia Lasker ne montras plu emociiĝon aŭ kortusiĝon. Ili fariĝis tro meĥnikaj kaj posedas tro multe da sntrolo. Sekve Lasker nur diris: ”Jes, ankaŭ mi opinias ĝin bona.”
 
 Li subite laŭte kriis: ”Knabo,” kaj donis al li poste kelkajn komisiojn. Turninte sin al Fanny:
 
@@ -3938,7 +3938,7 @@ Dum multaj jaroj poste eliris nur militŝipoj, ĉar unu tagon post la forveturo 
 
 Fanny estis unu el tiuj milionoj da usonanoj, kiuj rifuzis akcepti la ideon pri milito. ŝi rigardis ĝin persona ofendo. Tio estis neciviliza, antikva kaj malkonvena. Precipe malkonvena. ŝi ĵus estis reveninta de Eŭropo, kie ŝi intertraktis pri milionkvantaj mendoj. Milito povus signifi, ke ŝi ne ricevos la menditajn varojn. Sekve por ŝi milito ne estis dezirinda.
 
-Teodoro alvenis en la unua semajno de aŭgusto. Fanny liberigis sin du tagojn el la vendejaąoso por akcepti lin en Novjorko. Sed nun ŝiaj okuloj, ŝiaj pensoj, longe subpremitaj sopiroj, emocio, ĉio koncentriĝis al la vasta, minace proksimiĝanta ŝipkorpo. La homamaso, kiu atendis la vaporŝipon estis nenormale granda. La emocio sur la kajo de Hoboken ĉife estis ankoraŭ pli frapa ol iam ajn, la amaso troviĝis en streĉa atendo, kiu inklinis al angoro, histerio. La matengazetoj ricevis sendratan
+Teodoro alvenis en la unua semajno de aŭgusto. Fanny liberigis sin du tagojn el la vendejaĥoso por akcepti lin en Novjorko. Sed nun ŝiaj okuloj, ŝiaj pensoj, longe subpremitaj sopiroj, emocio, ĉio koncentriĝis al la vasta, minace proksimiĝanta ŝipkorpo. La homamaso, kiu atendis la vaporŝipon estis nenormale granda. La emocio sur la kajo de Hoboken ĉife estis ankoraŭ pli frapa ol iam ajn, la amaso troviĝis en streĉa atendo, kiu inklinis al angoro, histerio. La matengazetoj ricevis sendratan
 
 
 sciigon, ke la vaporŝipo estis persekutata de franca ra-pidvaporŝipo kaj nur la interveno de la germana krozoŝipo ”Dresden” ebligis al ĝi eskapi. Tio kompletigis la streĉiĝon. La plimulto de la atendantoj staris kun larm-plenaj okuloj, rigardante al la homplenaj ferdekoj. La sa-lutvokoj estis pli kortuyaj ol kutime.
@@ -4004,7 +4004,7 @@ Tion ne nur la vestoj kaŭzas, ankaŭ via vizaĝo estas germana. Kio koncernas l
 
 Teodoro ridis pli grimace ol gaje.
 
-”ŝi nomiĝas Mizzi laŭ amikino de Olga. Komprenu bone, en Vieno preskaŭ ĉiu ˛oristino — vi ja nomas ilin tiel — nomiĝas Mizzi. Komparu tion kun ĉiuj knabinoj: Gladys, Flossie. Nu kaj la amikino de Olga, Mizzi . . .”
+”ŝi nomiĝas Mizzi laŭ amikino de Olga. Komprenu bone, en Vieno preskaŭ ĉiu ĥoristino — vi ja nomas ilin tiel — nomiĝas Mizzi. Komparu tion kun ĉiuj knabinoj: Gladys, Flossie. Nu kaj la amikino de Olga, Mizzi . . .”
 
 ”Jes, mi komprenas jam. Nu, ĉiu nomo estas pli bona ol Fanny. Tio pensigas min ĉiam pri maljuna blanka ĉevalo.”
 
@@ -4167,7 +4167,7 @@ Teodoro ekstaris, rektigis sin, grandigis sin.
 
 ”Ne, ne diru tion.”
 
-Li bruspiris inter la dentoj. Lia vizaĝo prenis refoje tiun hipo˛ondrian, senesperiĝan esprimon. Fanny, vigle rapide, kiel ĉiam, tuj konsciis, ke ŝi nun persistu, por ĉion ekscii.
+Li bruspiris inter la dentoj. Lia vizaĝo prenis refoje tiun hipoĥondrian, senesperiĝan esprimon. Fanny, vigle rapide, kiel ĉiam, tuj konsciis, ke ŝi nun persistu, por ĉion ekscii.
 
 ”Kial Olga ne akompanis vin? Kial ŝi ne estas kune kun siaj edzo kaj idino?”
 
@@ -4646,7 +4646,7 @@ Mi konas la faktojn, la praktikon. Mi posedas du kaj duonan milionojn por komenc
 
 Vi scias kiel laboras mia menso, kiel ŝtalmalmola ĉizilo.
 
-Mi vidas la tutan landon, eĉ inkluzive Eŭropon, post la milito, kuŝantajn antaŭ ni. Dio, kial ne! Kvazaŭ operacioto antaŭ la ˛irurgoj. Vi atentu la koron, mi observos la muskolojn kaj ligamenton. Mi kondukos vin al loko, kiun antaŭe neniu virino okupis. Mi havas centojn da novaj planoj, pretaj, tuj. Kaj vi same. Estas nur afero pri konstruaĵoj. Pri brikoj, traboj, maŝinoj kaj homoj por funkciigi tiujn maŝinojn. Tuj kiam ni posedos ilin — tio ja nur daŭros kelkajn monatojn — ni povos ekentrepreni kaj plenumi aferojn, ĝisnunajn imagaĵojn, nerealigeblajn halucinojn!”
+Mi vidas la tutan landon, eĉ inkluzive Eŭropon, post la milito, kuŝantajn antaŭ ni. Dio, kial ne! Kvazaŭ operacioto antaŭ la ĥirurgoj. Vi atentu la koron, mi observos la muskolojn kaj ligamenton. Mi kondukos vin al loko, kiun antaŭe neniu virino okupis. Mi havas centojn da novaj planoj, pretaj, tuj. Kaj vi same. Estas nur afero pri konstruaĵoj. Pri brikoj, traboj, maŝinoj kaj homoj por funkciigi tiujn maŝinojn. Tuj kiam ni posedos ilin — tio ja nur daŭros kelkajn monatojn — ni povos ekentrepreni kaj plenumi aferojn, ĝisnunajn imagaĵojn, nerealigeblajn halucinojn!”
 
 Fanny sidis kviete en sia seĝo, la okulojn fikse turni-taj al la vizaĝo de la viro, kiu estis tiel nevenkeble decidema, tiel nedevigeble forta. Kiam li finis paroli kaj ekstaris, ankaŭ ŝi eksaltis, daŭre rigardante lin. ŝi preme interplektis la fingrojn, konvulsie.
 
@@ -4657,7 +4657,7 @@ ne, atendu momenton . . . mi nur havas la lertecon senti, kion aliaj homoj pensa
 ”He, ĉu tio ne estas komerco? Tio estas la esenco de komerco. Estas tio, kion la eminentuloj nomas komerca psikologio kaj tio estas nepre necesa, hodiaŭ, nuntempe, kiel kapitalo hieraŭ. Sen kapitalo oni tamen povas agadi, oni ne nepre bezonas ĝin, oni povas ĝin havigi al ŝi, sed tiu alia estas nur kunnaskita.”
 
 
-”Jes, sed . . . en la lasta tempo, nur logis min la homa flanko. Mi ne scias la kialon. Evidente la interesiĝo pri la meąnika flanko foriĝis.”
+”Jes, sed . . . en la lasta tempo, nur logis min la homa flanko. Mi ne scias la kialon. Evidente la interesiĝo pri la meĥnika flanko foriĝis.”
 
 Fenger staris, rigardante ŝin kun klinita kapo. Ruĝa strio, kiun ŝi neniam antaŭe vidis sur lia frunto, aperis kiel ruĝa zono. Li alproksimiĝis al ŝi. ŝi levis la manon intuicie. ŝi faris paŝon malantaŭen kaj tuŝetis la seĝon, de kiu ŝi ĵus ekstaris, falsidiĝis en ĝin. ŝi restis sidanta, senpove rigardante lin. Lia mano, kiun li metis sur la apogilon de la seĝo, tremis, lia voĉo ankaŭ tremis.
 
@@ -4739,7 +4739,7 @@ Ne pli ol kvardek vortoj! Lia germana maniero.
 
 Tiu krio forvibris kaj nova eksonis, kiu siavice foriĝis, refoje sonis unu kaj refoje, refoje . . . fariĝis plorveado, la telegramo tremetis en ŝiaj manoj. ŝi relegis ĝin, akompanante la vortojn per lipmovado, kiel maljunuloj ofte legas. Post tio ŝi komencis ploregi, kun la pugnoj antaŭ la vizaĝo, la tuta korpo skuiĝis. ŝia tuta kuraĝo foriĝis, la sinregado malaperis, ŝia forta volo rompiĝis.
 
-ŝi tamen ne estis virino, kiu ofte ploris. Krome ŝi jam multe ploris en la vagonaro. Tial la veado sonis des pli terure, ĉar ŝi ploris senlarme. ŝi komencis marŝi en la ĉambro, ĉiufoje forigante la flirtantajn harojn for de la frunto malantaŭen. Kelkfoje ŝi refaldis la flavan ĉifitan telegramon kaj relegis ĝin. ŝia spirito ŝajnis estiąosa miksaĵo de pensoj kaj intencoj. Proksimume jene: ”Sed liaj koncertoj? — Tiel ankaŭ Bauer fuŝis sian karieron —
+ŝi tamen ne estis virino, kiu ofte ploris. Krome ŝi jam multe ploris en la vagonaro. Tial la veado sonis des pli terure, ĉar ŝi ploris senlarme. ŝi komencis marŝi en la ĉambro, ĉiufoje forigante la flirtantajn harojn for de la frunto malantaŭen. Kelkfoje ŝi refaldis la flavan ĉifitan telegramon kaj relegis ĝin. ŝia spirito ŝajnis estiĥosa miksaĵo de pensoj kaj intencoj. Proksimume jene: ”Sed liaj koncertoj? — Tiel ankaŭ Bauer fuŝis sian karieron —
 
 Kian stultan mienon li prenis, kiam ŝia pugno trafis lian makzelon — Malvarme, kial ne funkcias la hejtado? Me-ze de oktobro — Teddy, kiel vi povis fari tion? — ĉu li ankoraŭ kuŝas senpova sur la planko? Kompreneble la humila japano trovis lin — Se nur estus iu, kun kiu ŝi povus paroli . . . jes, ŝi bezonas iun, kun kiu ŝi povas paroli . . .”
 
@@ -4901,7 +4901,7 @@ Je tagmezo de la sekvinta tago, ŝi forlasis la kabanon de Albert Edward (li sta
 
 ŝi grimpis facile kaj konstante, de tempo al tempo ŝi haltis por ripozi. Antaŭ kelkaj tagoj ŝi veturigis sin malsupren al la vilaĝo por aĉeti montarkostumon kaj forti-kajn krurŝirmilojn. ŝi ridis pri la timo de Albert Edward.
 
-Je la unua ŝi atingis la ŝtonegkampon. La rokoj estis kovritaj de tavolo da glacio. Iom super la ’ŝlosiltruo’, la malgranda pordo en la rokmuro, la blua ĉielo subite ŝanĝiĝis en neĝanoncajn grizajn nubojn. ŝi sciis, ke ŝi ne estas sufiĉe sperta por trairi sendanĝere la ŝtonsovaĝejon, sed ŝi tamen volis provi. ŝi saltis de unu ŝtono sur la alian, proksimume duonhoron, tiam ŝi decidis reiri. Fari tiun decidon, rapidigis ŝin la tumulto, kaŭzita de tondroba-to, kiu subite eksplodis kaj e˛iĝis per la rokmuroj. ŝi rigardis ĉirkaŭ sin. ĉie montopintoj, purpuraj, nigraj, flavaj amasoj, fantaziaj pro giganteco. Kavernoj, kolonoj, 1 ĝemelfratinoj.
+Je la unua ŝi atingis la ŝtonegkampon. La rokoj estis kovritaj de tavolo da glacio. Iom super la ’ŝlosiltruo’, la malgranda pordo en la rokmuro, la blua ĉielo subite ŝanĝiĝis en neĝanoncajn grizajn nubojn. ŝi sciis, ke ŝi ne estas sufiĉe sperta por trairi sendanĝere la ŝtonsovaĝejon, sed ŝi tamen volis provi. ŝi saltis de unu ŝtono sur la alian, proksimume duonhoron, tiam ŝi decidis reiri. Fari tiun decidon, rapidigis ŝin la tumulto, kaŭzita de tondroba-to, kiu subite eksplodis kaj eĥiĝis per la rokmuroj. ŝi rigardis ĉirkaŭ sin. ĉie montopintoj, purpuraj, nigraj, flavaj amasoj, fantaziaj pro giganteco. Kavernoj, kolonoj, 1 ĝemelfratinoj.
 
 
 piramidoj kaj minaretoj. ĉio tuj apud ŝi, tiel malmild-aspekta. Tiel fantome soleca, minaca. Subite ŝin kaptis la montarteruro, malsano okazanta al personoj, kiuj ne kutimas restadi en la montaro, kiun kaŭzas la senfineco kaj la kvieteco, la senbruo de la montoj. La granda ama-saro timigis ŝin. Angoro kaptis ŝin. Estis kolose, frakase, konsterne . . .

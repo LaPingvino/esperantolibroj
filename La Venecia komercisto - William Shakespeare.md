@@ -317,7 +317,7 @@ de Bruto. Ankaŭ en la vasta mondo ne estas nekonata ŝia indo;
 
 ĉar ventoj kvar el ĉiuj bordoj blovas petantojn pri edziĝo eminentajn.
 
-Tempiojn ŝiajn ornamadas bukloj sunaj, simile al ŝafvesto ora, kaj faras el loĝejo ŝia, Belmont, veran Kol˛osan bordon, kie ŝin Jasonoj serĉas multaj. Ho, Antonio, amiko, se mi havus nur rimedojn konkuri inter ili, antaŭsento
+Tempiojn ŝiajn ornamadas bukloj sunaj, simile al ŝafvesto ora, kaj faras el loĝejo ŝia, Belmont, veran Kolĥosan bordon, kie ŝin Jasonoj serĉas multaj. Ho, Antonio, amiko, se mi havus nur rimedojn konkuri inter ili, antaŭsento
 
 spiriton mian tenas, ke sendube sukceson trafus mi.
 
@@ -786,7 +786,7 @@ Mi petas, do, konduku al la kestoj por provi mian sorton. Pro glavego la jena, k
 
 kaj persan princon kaj en tri bataloj venkis sultanon Soliman’, volonte, por vin akiri, sinjorin’, okulojn venkrigardegus mi la plej kruelajn; elspitus plej bravegan en la mondo la koron; al ursino mi forŝirus suĉantajn la idetojn; eĉ leonon mi mokus, kiam ĝi malsate blekas.
 
-Sed vante ĉio! Se la kubojn ĵetas kun Liąs Herkuleso, por decidi, kiu el ili estas la bravulo,
+Sed vante ĉio! Se la kubojn ĵetas kun Liĥs Herkuleso, por decidi, kiu el ili estas la bravulo,
 
 
 la malpli forta mano, per fortuno, tre eble elpoentos la pli fortan; kaj la paĝio venkos Herkuleson.
@@ -2628,7 +2628,7 @@ en manojn viajn komisias mi
 ĝis mia edz’ revenos. Miaflanke, sekretan ĵuron spiris mi ĉielen, ke mi en preĝa meditado vivos, akompanate nur de tiu ĉi
 
 
-Nerissa, ĝis reveno de Bassanio kaj Gratiano. En mona˛inejo
+Nerissa, ĝis reveno de Bassanio kaj Gratiano. En monaĥinejo
 
 staranta en du-mejla interspaco ni loĝos. Ne rifuzu, mi petegas, ĉi tiun taskon, kiun al vi trudas nun mia amo kaj bezono ia.
 
@@ -3897,7 +3897,7 @@ Rigardu, kiel la ĉiela planko
 
 per oraj diskoj dense priŝutiĝis.
 
-El tiuj briletantaj globoj ĉiu, eĉ plej malgranda, en orbito sia anĝele kantas en ĉiela ˛oro
+El tiuj briletantaj globoj ĉiu, eĉ plej malgranda, en orbito sia anĝele kantas en ĉiela ĥoro
 
 kun la keruboj junokulaj; tiel animoj la senmortaj harmonias.
 

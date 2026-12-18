@@ -1637,9 +1637,7 @@ Iun tagon Tomi kaj Anjo trovis leteron en sia leterkesto.
 
 malfermis ĝin, ili trovis karton, kaj sur ĝi ili povis legi:
 
-”TOMJ K ANJO VENU AL PJPJ POR NASKJFESTO MOR-
-
-GA POSTAGM. VESTO LAV PLACE.”
+”TOMJ K ANJO VENU AL PJPJ POR NASKJFESTO MORGA POSTAGM. VESTO LAV PLACE.”
 
 Tomi kaj Anjo tiel ekĝojis, ke ili komencis salti kaj danci. Ili tre bone komprenis, kio estis skribita sur la karto, kvankam estis iom strange literumite. Pipi havis teruran penon skri-bante ĝin. ŝi ne volis rekoni la literon ”e” tiun fojon en la lernejo, sed ŝi fakte povis skribi iomete. Kiam ŝi veliris sur la maro, unu el la maristoj sur la ŝipo de ŝia patro kutimis sidi kun ŝi sur la malantaŭa ferdeko kelkfoje dum la vesperoj kaj provis instrui al ŝi skribi. Bedaŭrinde Pipi ne estis persista lernantino. Subite ŝi povis diri:
 
@@ -2078,7 +2076,7 @@ rajtis fingromontri, kion ili laŭ propra opinio plej bezonas.
 
 Anjo decidis pri mirinda pupo kun hela bukla hararo kaj rozkolora robo. i povis diri ”mama”, kiam ŝi premis ĝian ventron. Tomi volis havi aerpafilon kaj vapormaŝinon. Kaj li ricevis. ĉiuj aliaj infanoj ankaŭ montris, kion ili volas havi, kaj kiam Pipi finbutikumis, ne restis multaj objektoj en la butiko. Restis nur kelkaj paĝosigniloj kaj kelkaj ludkuboj. Pipi aĉetis nenion ajn por si mem, sed Sinjoro Nilson ricevis spe-gulon.
 
-¬us antaŭ ol ili foriris, Pipi aĉetis por ĉiu infano argilan ku-kolon, kaj kiam la infanoj venis sur la straton, ili ludis per siaj kukoloj, kaj Pipi signis la takton. Estis tia bruo sur la ĉefstrato, ke la policisto fine venis por vidi, kio okazas.
+ĵus antaŭ ol ili foriris, Pipi aĉetis por ĉiu infano argilan ku-kolon, kaj kiam la infanoj venis sur la straton, ili ludis per siaj kukoloj, kaj Pipi signis la takton. Estis tia bruo sur la ĉefstrato, ke la policisto fine venis por vidi, kio okazas.
 
 —Kio estas ĉi tiu bruaĉo, li kriis.
 
@@ -2458,7 +2456,7 @@ Kiam Tomi kaj Anjo vekiĝis, Pipi estis malaperinta. Ili rapide rampis el la ten
 
 —Korajn gratulojn kaj ĝojan paskon, ŝi diris, kiam ŝi ekvidis Tomin kaj Anjon.
 
-—E˛, ne estas pasko nun, Tomi diris.
+—Eĥ, ne estas pasko nun, Tomi diris.
 
 —Ho, Pipi diris. Do ŝparu ĝin ĝis venonta jaro!
 
@@ -2539,7 +2537,7 @@ fume varmaj. Ne ekzistis teleroj nek forkoj nek tranĉiloj ĉe-mane, kaj Anjo de
 
 malnova arto manĝi per la buŝo.
 
-—E˛, vi ja komprenas, kion mi volas diri, Anjo diris. ŝi prenis krespon per sia maneto kaj ĝue metis ĝin en la buŝon.
+—Eĥ, vi ja komprenas, kion mi volas diri, Anjo diris. ŝi prenis krespon per sia maneto kaj ĝue metis ĝin en la buŝon.
 
 
 Kaj denove fariĝis vespero. La fajro estis estingita. Dense premitaj unu al la alia kaj grase ŝmiritaj per larda krespo sur la tuta vizaĝo la infanoj kuŝis en siaj lankovriloj. Tra fendo en la tendotolo brilis granda stelo. La ondegoj de la oceano dor-mige lulis ilin.
@@ -2787,7 +2785,7 @@ altajn saltojn, tiel ke Tomi kaj Anjo konfuziĝis en la kapo pro la rigardado. S
 
 Iom post iom la danco transiris al luktado inter Pipi kaj ŝia patro. Kapitano ŝtrumpolonga ĵetis sian filinon, tiel ke ŝi venis sur la ĉapelobreton. Sed tie ŝi ne estis sidanta longe. Blek-ante ŝi faris saltegon trans la kuirejo rekte sur paĉjon Efraimon, kaj la sekundon poste ŝi estis ĵetinta lin, tiel ke li flugis kiel meteoro kun la kapo antaŭe rekte en la lignujon. Li ne povis leviĝi mem, parte ĉar li estis tro dika kaj parte ĉar li ri-degis. Tondris kiel fulmotondro en la lignujo. Pipi ekprenis liajn piedojn por eltiri lin, sed tiam li tiel ridis, ke li preskaŭ sufokiĝis. Li estis nome tre tikliĝema.
 
-—Ne ti-ti-ti-tiklu min, li ĝemis. ¬etu min en la lagon aŭ tra la fenestro, sed ne ti-ti-tiklu min sub la piedoj.
+—Ne ti-ti-ti-tiklu min, li ĝemis. ĵetu min en la lagon aŭ tra la fenestro, sed ne ti-ti-tiklu min sub la piedoj.
 
 Li tiel ridis, ke Tomi kaj Anjo kredis, ke la lignujo krevos.
 

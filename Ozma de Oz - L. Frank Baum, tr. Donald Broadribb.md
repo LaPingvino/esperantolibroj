@@ -2229,12 +2229,9 @@ urbeto Evna nun?”
 
 “Am-baŭ for-la-sis ni-n,” respondis la maŝino. “Sinjo-ro Smith es-tis ar-tis-to, ki-el an-kaŭ in-ven-tis-to,
 
-kaj li pen-tris bil-do-n de ri-ve-ro ki-u es-tis ti-om na-
-
-
 Doroteo Malfermas la Manĝoskatolon
 
-tu-ra ke, dum li e-ten-dis si-n por pen-tri kel-kaj-n floroj-n sur la a-li-a-n bor-do-n, li fa-lis en la ak-vo-n kaj
+kaj li pen-tris bil-do-n de ri-ve-ro ki-u es-tis ti-om natu-ra ke, dum li e-ten-dis si-n por pen-tri kel-kaj-n floroj-n sur la a-li-a-n bor-do-n, li fa-lis en la ak-vo-n kaj
 
 dro-nis.”
 
@@ -2592,14 +2589,9 @@ komencante marŝi direkte al la pado tra la arbaro, kaj
 
 ankoraŭ firme tenante sian kaptiton, kiu malrapide
 
-ruliĝis apud li. “Vi kaj vi-a po-po-lo es-tas pe-to-lo-
-
-
 SURVOJE AL LA REĜA PALACO DE EV
 
-Ozma de Oz
-
-ple-naj, kaj vi am-as ĝe-ni vi-aj-n ti-man-toj-n. Kaj
+ruliĝis apud li. “Vi kaj vi-a po-po-lo es-tas pe-to-lople-naj, kaj vi am-as ĝe-ni vi-aj-n ti-man-toj-n. Kaj
 
 vi es-tas an-kaŭ of-te mal-ĝen-ti-laj kaj ma-la-grablaj. Sed se vi stre-bos ku-ra-ci ti-uj-n mis-oj-n mi infor-mos al ne-ni-u pri vi-a sen-po-vo.”
 
@@ -3796,12 +3788,7 @@ Birdotimigilo.
 
 “Sed jes, mi ha-vas,” protestis Tiktoko. “O-ni metis en mi-n la Pli-bo-ni-gi-ta-n Kom-bi-ni-ta-n Ŝtala-n Cerbo-n in-ven-ti-ta-n de Smith & Tin-ker. Ĝi
 
-ka-pa-bli-gas mi-n pen-si. Ki-a-n cer-bo-n o-ni me-
-
-
-Ozma de Oz Venas Liberigi
-
-tis en vi-n?”
+ka-pa-bli-gas mi-n pen-si. Ki-a-n cer-bo-n o-ni metis en vi-n?”
 
 “Mi ne scias,” konfesis la Birdotimigilo. “Ĝin donis al
 
@@ -5016,9 +5003,7 @@ kaj farus el mi pordotapiŝeton.”
 
 “Ti-u fe-ra gi-gan-to es-tas ve-ra bo-nu-lo,” diris
 
-Tiktoko, “li la-bo-ras fi-de-le ki-el hor-lo-ĝo. Li-n faris por la Re-ĝo de la Kno-moj Smith & Tin-ker, kiuj fa-ris mi-n, kaj li-a tas-ko es-tas ma-leb-li-gi ke oni tro-vu la sub-te-ra-n pa-la-co-n. Ve-re be-la ar-ta-
-
-ĵo, ĉu ne?”
+Tiktoko, “li la-bo-ras fi-de-le ki-el hor-lo-ĝo. Li-n faris por la Re-ĝo de la Kno-moj Smith & Tin-ker, kiuj fa-ris mi-n, kaj li-a tas-ko es-tas ma-leb-li-gi ke oni tro-vu la sub-te-ra-n pa-la-co-n. Ve-re be-la ar-taĵo, ĉu ne?”
 
 “Ĉu li povas pensi, kaj paroli, kiel vi?” demandis
 
@@ -5556,12 +5541,9 @@ la kompatindan Reĝinon de Ev kaj ŝiajn dek infanojn,
 
 kaj ni devos iom riske agi por efektivigi tion.”
 
-“La Re-ĝo de la Kno-moj es-tas ho-nes-ta kaj bon-
-
-
 La Reĝo de la Knomoj
 
-hu-mo-ra,” diris Tiktoko. “Vi po-vas fidi ke li juste
+“La Re-ĝo de la Kno-moj es-tas ho-nes-ta kaj bonhu-mo-ra,” diris Tiktoko. “Vi po-vas fidi ke li juste
 
 agos.”
 
@@ -9336,12 +9318,7 @@ la reĝinan Ozman tre respektoplene.
 
 ke vi estu Ĉefgeneralo de ĉiuj armeoj en mia regno,
 
-kaj precipe por esti Komandanto de mia Korpo-
-
-
-Ozma de Oz
-
-gardistaro en la reĝa palaco.”
+kaj precipe por esti Komandanto de mia Korpogardistaro en la reĝa palaco.”
 
 “Multekostas havi tiom da oficoj,” diris la soldato,
 
@@ -9645,7 +9622,7 @@ nepineton al sia brusto.
 
 # Document Outline
 
-+ 1. La Knabino en la Kokinkaßo
++ 1. La Knabino en la Kokinkaŝo
 + 2. La Flava Kokino
 + 3. La Literoj sur la Sablo
 + 4. Tiktoko la Mashinulo

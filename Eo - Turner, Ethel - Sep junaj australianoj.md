@@ -1275,11 +1275,7 @@ veis, paŝante malantaŭen en la direkton de la pordo.
 
 kulpas—estas Pip kaj Judi—ho-o-hu-u! la spektaklo! bu-hu!
 
-ha-ah—vi mortigas min! hu-bu mi nur f-faris—ho-hu-u-ha! f-
-
-- 23 -
-
-faris por p-plaĉi—bu-u-u! por p-plaĉi al vi!”
+ha-ah—vi mortigas min! hu-bu mi nur f-faris—ho-hu-u-ha! ffaris por p-plaĉi—bu-u-u! por p-plaĉi al vi!”
 
 La patro paŭzis kun levita rimeno. “Do tio klarigas kial
 
@@ -2043,11 +2039,7 @@ tempon antaŭe ŝia impulsema, infana koro diradis al ŝi ke ŝia
 
 patro vere ne povus esti tiel kruela, kaj ke li vere ne intencas forsendi ŝin inter fremdulojn, malproksime de kara, malorda
 
-Misrego kaj ĉiuj ŝiaj gefratoj; ke li nur diras tion por timigi ŝin, tiel ŝi diradas al si, kaj ŝi montros al li ke ŝi ne estas malfort-
-
-- 38 -
-
-anima bebo.
+Misrego kaj ĉiuj ŝiaj gefratoj; ke li nur diras tion por timigi ŝin, tiel ŝi diradas al si, kaj ŝi montros al li ke ŝi ne estas malfortanima bebo.
 
 Sed dimanĉon vespere, kiam ŝi vidis portata malsupren ĝis
 
@@ -6432,11 +6424,7 @@ maljunulino diris. “Neniel mi uzus aĉetitajn kandelojn, nek
 
 aĉetitan sapon.”
 
-Ŝi montris al ili la longajn flavajn sapbrikarojn, pur-
-
-- 125 -
-
-odorajn, kun aliaj pli rafinitaj kaj palkoloraj por tualeta uzado.
+Ŝi montris al ili la longajn flavajn sapbrikarojn, purodorajn, kun aliaj pli rafinitaj kaj palkoloraj por tualeta uzado.
 
 Ŝj kaj lardigitaj flankoj de porkoj dense pendis de la
 
@@ -6996,11 +6984,7 @@ Judi kaptis la duban rigardon.
 
 tion, Fino Judi?”
 
-“Mi klare aŭdas ĝin,’ si diris. “Viaj okuloj diras ĝin, kaj via maldekstra orelo, por ne mencii la ekstremaĵojn de viaj lip-
-
-- 137 -
-
-haroj.”
+“Mi klare aŭdas ĝin,’ si diris. “Viaj okuloj diras ĝin, kaj via maldekstra orelo, por ne mencii la ekstremaĵojn de viaj lipharoj.”
 
 “Judi!’’ riproĉis Meg, kiun io estis farinta strange kvieta.
 
@@ -7648,9 +7632,7 @@ Kaj ŝi ekploris brue, kun kovrita vizaĝo kaj tremegantaj
 
 ŝultroj en la postulata pentema maniero. Je tio li metis siajn
 
-karajn brakojn ĉirkaŭ ŝian kolon kaj premis ŝin kaj diris “Ju-
-
-Ju’ per sufokata voĉeto kaj ame frapetis ŝiajn vangojn, kaj
+karajn brakojn ĉirkaŭ ŝian kolon kaj premis ŝin kaj diris “JuJu’ per sufokata voĉeto kaj ame frapetis ŝiajn vangojn, kaj
 
 donis al ŝi centon da entuziasmaj malfermbuŝaj, malsekaj kisoj
 

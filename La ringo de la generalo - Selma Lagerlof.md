@@ -24,7 +24,7 @@ Estis granda kaj kruda kamparana vizaĝo, kiu leviĝis super la jakokolumo. La v
 
 plugilon dum sia tuta vivo. Sed malgraŭ la granda malbeleco li aspektis kiel prudenta, fidinda kaj bona viro. Se li estus naskita en nia tempo, li estus almenaŭ skabeno kaj prezidan-to de komunuma estraro, eble li apartenus eĉ al la parlamen-to. Sed ĉar li vivis en la tempo de la granda heroreĝo, li iris en militon kiel malriĉa soldato, revenis kiel la fama generalo Lö-
 
-wensköld kaj ricevis de la ŝtato rekompence por siaj meritoj la bienon Hedeby en la paro˛o Bro.
+wensköld kaj ricevis de la ŝtato rekompence por siaj meritoj la bienon Hedeby en la paroĥo Bro.
 
 Cetere, ju pli oni rigardis la portreton, des pli oni toleris la aspekton. Oni kredis kompreni, ke tiaj estis la militistoj, kiuj staris sub la komando de reĝo Karlo kaj plugis por li sulkon tra Polujo kaj Rusujo. Estis ne nur aventuruloj kaj kortegaj kavaliroj, kiuj sekvis lin, sed estis ĝuste tiuj simplaj kaj seriozaj viroj kiel tiu sur la portreto, kiuj ŝatis lin kaj trovis, ke li estas reĝo, por kiu oni povas vivi kaj morti.
 
@@ -71,7 +71,7 @@ La terkulturisto ekmoviĝis, levis la okulojn kaj trovis, ke li kaj la edzino es
 
 Li volonte estus dirinta al la edzino, pri kio li pensis, sed li sciis, ke ŝi estas multe pli saĝa ol li. ŝi nur opinius, ke li faras al si nenecesajn zorgojn. ŝi dirus, ke la fermo aŭ nefermo de la tombo estas afero, kiu koncernas kapitanon LöwensköId sed neniun alian.
 
-Ili komencis iri hejmen, kaj kiam Bård Bårdsson estis turninta la dorson al la tombejo, la penso pri la tombo estus devinta forlasi lin, sed tiel ne okazis. La edzino parolis pri la entombigo: pri ĉerko kaj portantoj, pri procesio kaj funebra parolado, kaj tiam kaj tiam, li aldonis vorton, por ke ßi ne ri-marku, ke li nenion scias kaj nenion aŭdis, sed baldaŭ la voĉo de la edzino sonis kvazaŭ el fora malproksimo. La cerbo komencis mueli la antaŭajn pensojn. ”Jen, estas dimanĉo hodiaŭ, li pensis, ”kaj la masonisto eble ne volas fermi la volbon en la ripoztago. Sed tiukaze la kapitano ja povus doni al tomb-fosisto taleron, por ke li gardu ĉe la tombo ĉinokte. Se nur estus tiel bone, ke li trovus tiun penson!”
+Ili komencis iri hejmen, kaj kiam Bård Bårdsson estis turninta la dorson al la tombejo, la penso pri la tombo estus devinta forlasi lin, sed tiel ne okazis. La edzino parolis pri la entombigo: pri ĉerko kaj portantoj, pri procesio kaj funebra parolado, kaj tiam kaj tiam, li aldonis vorton, por ke ŝi ne ri-marku, ke li nenion scias kaj nenion aŭdis, sed baldaŭ la voĉo de la edzino sonis kvazaŭ el fora malproksimo. La cerbo komencis mueli la antaŭajn pensojn. ”Jen, estas dimanĉo hodiaŭ, li pensis, ”kaj la masonisto eble ne volas fermi la volbon en la ripoztago. Sed tiukaze la kapitano ja povus doni al tomb-fosisto taleron, por ke li gardu ĉe la tombo ĉinokte. Se nur estus tiel bone, ke li trovus tiun penson!”
 
 Subite li komencis paroli laŭte al si. ”Mi tamen estus devinta iri al la kapitano. Mi estus devinta ne atenti pri tio, ke homoj ridus pri mi”’
 
@@ -106,7 +106,7 @@ Kiam Bård aŭdis la edzinon diri tion, li pensis, ke li povos dormi, se li obeo
 
 ”Mi nur pensas pri tio, ĉu oni fermis la tombon de la generalo,” li diris, ”aŭ ĉu ĝi restos nefermita la tutan nokton.”
 
-La edzino ridis. ’”Pri tio pensis ankaŭ mi,” ßi diris, ”kaj mi kredas, ke same faris ĉiuj homoj, kiuj estis en la preĝejo hodiaŭ. Sed tia afero ja ne devas forpreni de vi la dormon.”
+La edzino ridis. ’”Pri tio pensis ankaŭ mi,” ŝi diris, ”kaj mi kredas, ke same faris ĉiuj homoj, kiuj estis en la preĝejo hodiaŭ. Sed tia afero ja ne devas forpreni de vi la dormon.”
 
 Bård ekĝojis, kiam li aŭdis, ke la edzino tiel facile traktas la aferon. Li sentis sin pli trankvila kaj kredis, ke nun li povos dormi.
 
@@ -150,7 +150,7 @@ La edzo haltis. Mirigis lin, ke la voĉo de la edzino sonas tiel gaje. Tamen ne 
 
 ”Certe ne,” diris la edzino. ”Certe ni devas iel transiri la muron, se ni volas viziti la generalon kaj esplori, kiel statas por li.”
 
-La edzo denove ekmiris. Li aŭdis nelaŭtan sonon de falantaj ŝtonetoj kaj vidis tuj poste la figuron de la edzino siluetiĝi kontraŭ la hela strio en okcidento. ŝi estis jam supre sur la muro, kaj tio ja ne estis malfacila afero, ĉar ĝi estis nur du futojn alta, sed estis strange, ke ßi estas tiel fervora, ke ßi supreniris jam antaŭ li. ”Jen! Prenu mian manon, kaj mi helpos vin supreniri,” ŝi diris.
+La edzo denove ekmiris. Li aŭdis nelaŭtan sonon de falantaj ŝtonetoj kaj vidis tuj poste la figuron de la edzino siluetiĝi kontraŭ la hela strio en okcidento. ŝi estis jam supre sur la muro, kaj tio ja ne estis malfacila afero, ĉar ĝi estis nur du futojn alta, sed estis strange, ke ŝi estas tiel fervora, ke ŝi supreniris jam antaŭ li. ”Jen! Prenu mian manon, kaj mi helpos vin supreniri,” ŝi diris.
 
 Tuj poste ili havis la muron malantaŭ si kaj iris nun silente kaj singarde inter la malgrandaj tombaltaĵetoj.
 
@@ -282,7 +282,7 @@ Kiel dirite … mi provas pense vivigi tion al mi por kompreni, ke la amo al re�
 
 homo, ke ĝi povis tiel fiksiĝi en malpetola kaj severa maljuna koro, ke ĉiuj homoj atendis, ke ĝi restos ankaŭ post la morto.
 
-Vere, post la trovo, ke la ringo de la generalo estas ŝtelita, oni en la paro˛o Bro plej miris pro tio, ke iu kuraĝis fari tiun agon. Oni opiniis, ke amintajn virinojn, enterigitajn kun la fianĉiĝa ringo sur la fingro, la ŝtelistoj estus povintaj prirabi sen danĝero. Aŭ se patrino kuŝus en la mortodormo kun har-buklo de sia infano inter siaj manoj, oni povus sen timo tiri
+Vere, post la trovo, ke la ringo de la generalo estas ŝtelita, oni en la paroĥo Bro plej miris pro tio, ke iu kuraĝis fari tiun agon. Oni opiniis, ke amintajn virinojn, enterigitajn kun la fianĉiĝa ringo sur la fingro, la ŝtelistoj estus povintaj prirabi sen danĝero. Aŭ se patrino kuŝus en la mortodormo kun har-buklo de sia infano inter siaj manoj, oni povus sen timo tiri
 
 ĝin de ŝi, aŭ se patro estus metita en ĉerkon kun biblio kiel kapkuseno, oni povus verŝajne rabi ĝin de li sen puno por la krimulo. Sed estis nekomprenebla afero, ke homo, estu kiu ajn, kuraĝis rabi de la fingro de la mortinta generalo el Hedeby la ringon de Karlo la dekdua.
 
@@ -299,7 +299,7 @@ Kiam la ringo de la generalo restis malaperinta jam dum pluraj jaroj, okazis iun
 
 Kiam la preposto aŭdis tion, li komencis serĉi inter siaj memoroj. Bård Bårdsson estis ĉiam afabla homo. Verdire li estis iom naiva, sed pro tio li ja ne bezonis senti timon sur sia mortlito. La preposto eĉ volus diri, ke li, laŭ homa rigardma-niero, apartenas al tiuj, kiuj havas malŝuldon ĉe Nia Sinjoro.
 
-Dum la lastaj sep jaroj lin persekutis ĉiuj imageblaj suferoj kaj malfeliĉoj. La domo brulis, la brutojn mortigis malsano aŭ sovaĝaj bestoj, frosto ruinigis la kampojn, kaj li fariĝis malriĉa kiel Ijob. Fine la edzino tiel senesperiĝis pro la malfeliĉoj, ke ŝi iris en la lagon, kaj Bård mem transloĝiĝis al arbara somerpaŝtejo, kiu estis lia sola restanta posedaĵo. Post tiu tempo nek li nek liaj infanoj vizitis la preĝejon. Oni multfoje parolis pri ili en la preposta domo kaj demandis sin, ĉu ili ankoraŭ restas en la paro˛o.
+Dum la lastaj sep jaroj lin persekutis ĉiuj imageblaj suferoj kaj malfeliĉoj. La domo brulis, la brutojn mortigis malsano aŭ sovaĝaj bestoj, frosto ruinigis la kampojn, kaj li fariĝis malriĉa kiel Ijob. Fine la edzino tiel senesperiĝis pro la malfeliĉoj, ke ŝi iris en la lagon, kaj Bård mem transloĝiĝis al arbara somerpaŝtejo, kiu estis lia sola restanta posedaĵo. Post tiu tempo nek li nek liaj infanoj vizitis la preĝejon. Oni multfoje parolis pri ili en la preposta domo kaj demandis sin, ĉu ili ankoraŭ restas en la paroĥo.
 
 ”Se mi bone konas vian patron, li ne faris pli grandajn kri-mojn, ol ke li povas konfesi ilin al la subpastro,” diris la preposto kaj rigardis la filinon de Bård kun afabla rideto.
 
@@ -340,7 +340,7 @@ Sed en la sama momento li levis sin el sia seĝo kaj elprenis la ritlibron kaj m
 
 Dum la tuta rajdo al la loko la pastro diris apenaŭ unu vorton. Li nur sidis kaj pensis pri la strangaĵo, kiun rakontis la infano. Li renkontis nur unu viron, kiun homoj kutime nomis Forta Bengt. Sed estus ja eble, ke la infano parolis ne pri li sed pri tute alia persono.
 
-Kiam li enrajdis en la somerpaŝtejon, venis renkonte al li juna viro. Estis la filo de Bård Bårdsson, Ingilbert. Li estis kelkajn jarojn pli aĝa ol la fratino, altkreska kiel ßi kaj kun similaj vizaĝotrajtoj, sed li havis pli profundkuŝajn okulojn kaj ne aspektis tiel sincera kaj bonanima kiel ŝi.
+Kiam li enrajdis en la somerpaŝtejon, venis renkonte al li juna viro. Estis la filo de Bård Bårdsson, Ingilbert. Li estis kelkajn jarojn pli aĝa ol la fratino, altkreska kiel ŝi kaj kun similaj vizaĝotrajtoj, sed li havis pli profundkuŝajn okulojn kaj ne aspektis tiel sincera kaj bonanima kiel ŝi.
 
 
 ”Tio ĉi estis longa vojaĝo por via moŝto,” li diris, dum li helpis lin deiri de la ĉevalo.
@@ -411,17 +411,17 @@ Märta Bårdsdotter tute kunpremiĝis.
 ŝi rigardis al ĉiuj direktoj. La paŝtejo estis ĉe la bordo de arbara lageto, kaj ĉirkaŭ tiu leviĝis malhelaj, arbarkovritaj mon-todorsoj. Estis videbla neniu homa loĝejo, ekzistis neniu, al kiu ŝi povus rifuĝi. Tie ĉi regis la granda, senhelpa soleco.
 
 
-Kaj ŝajnis al ßi, ke en la malhelo sub la arboj embuskas la mortinto por sendi al ili malfeliĉojn.
+Kaj ŝajnis al ŝi, ke en la malhelo sub la arboj embuskas la mortinto por sendi al ili malfeliĉojn.
 
 ŝi estis tia infano, ke ŝi ne povis bone kompreni la honton kaj la malhonoron, kiujn la gepatroj havigis al si, sed ŝi komprenis tion, ke reaperanto, nepacigebla, ĉiopova estaĵo el la lando de la mortintoj persekutas ilin ĉiujn. ŝi atendis, ke ŝi en kiu ajn momento ekvidos lin, kaj ŝi tiel ektimis, ke ŝiaj dentoj klakis.
 
-ŝi pensis, ke la patro nun dum sep jaroj iris kun la sama timego en la animo. ŝi estas nun dekkvarjara, kaj ßi estis nur sepjara, kiam brulis Mellomstuga. La patro sciis la tutan tempon, ke la mortinto persekutas lin. Estas bone por li, ke li mortos.
+ŝi pensis, ke la patro nun dum sep jaroj iris kun la sama timego en la animo. ŝi estas nun dekkvarjara, kaj ŝi estis nur sepjara, kiam brulis Mellomstuga. La patro sciis la tutan tempon, ke la mortinto persekutas lin. Estas bone por li, ke li mortos.
 
-Ingilbert denove estis for por aŭskulti kaj nun revenis al ßi.
+Ingilbert denove estis for por aŭskulti kaj nun revenis al ŝi.
 
 ”Tion vi tamen ne kredas, Ingilbert?” ŝi diris kiel lasta provo fuĝi de la timego.
 
-Sed tiam ßi vidis, ke la manoj de Ingilbert tremas, kaj ke la okuloj fiksrigardas pro teruro. Li estis same timregata kiel ßi.
+Sed tiam ŝi vidis, ke la manoj de Ingilbert tremas, kaj ke la okuloj fiksrigardas pro teruro. Li estis same timregata kiel ŝi.
 
 ”Kion mi kredu?” flustris Ingilbert. ”Patro diras, ke li plurfoje provis vojaĝi al Norvegujo por vendi la ringon, sed li neniam sukcesis foriri. Unu fojon li malsaniĝis, alian fojon la ĉevalo rompis kruron, ĝuste kiam li volis forveturi de la hejmo.”
 
@@ -545,9 +545,7 @@ ke tiu Gathenhielm estis vera filo de la milita tempo, kaj demandis, ĉu ili dez
 
 Sed antaŭ ol miaj filoj trovis tempon respondi al tio, ilia guvernisto ekparolis kaj petis min permesi al li rakonti historion pri Gathenhielm. Kaj ĉar li diris, ke tiu aventuro nur kon-firmas tion, kion mi antaŭe diris pri la teruraj sovaĝeco kaj furiozo de Gathenhielm, mi donis mian konsenton.
 
-Li tiam komencis dirante, ke kiam Gathenhielm estis mortinta, ankoraŭ juna, kaj lia korpo metita en la preĝejon de Onsala en marmoran sarkofagon, kiun li rabis de la dana reĝo, komenciĝis en la preĝejo tia fantomagado, ke la paroą-
-
-noj de Onsala ne povis tion elteni. Ili ne trovis alian rimedon ol levi la korpon el la ĉerko kaj enterigi ĝin sur dezerta insuleto malproksime de la marbordo. Post tio fariĝis paco en la preĝejo, sed rakontis fiŝistoj, kiuj dum siaj vojaĝoj proksimiĝis al la nova ripozejo de Gathenhielm, ke de tie oni ĉiam aŭdas tumulton kaj bruon, kaj ke ŝaŭmo ĉiumomente ŝpru-cas alten super la kompatindan insuleton. La fiŝistoj kredis kompreni, ke estas ĉiuj maristoj kaj komercistoj, kiujn Gathenhielm lasis ĵeti en la maron de prenitaj ŝipoj, kiuj eliris el sia malseka tombo por lin tiel turmenti kaj malbontrakti, kaj ili zorge evitis veturi en tiu direkto. Sed en iu malluma nokto unu el ili tamen okaze venis tro proksimen al la danĝera loko. Li sentis, ke li estas entirata en akvokirlon, ŝaŭmo vipis lian vizaĝon, kaj tondra voĉo kriis al li: ’Iru al Gata en Onsala kaj diru al mia edzino, ke ŝi sendu al mi sep faskojn da ave-laj vergoj kaj du juniperbastonojn.’ ”
+Li tiam komencis dirante, ke kiam Gathenhielm estis mortinta, ankoraŭ juna, kaj lia korpo metita en la preĝejon de Onsala en marmoran sarkofagon, kiun li rabis de la dana reĝo, komenciĝis en la preĝejo tia fantomagado, ke la paroĥnoj de Onsala ne povis tion elteni. Ili ne trovis alian rimedon ol levi la korpon el la ĉerko kaj enterigi ĝin sur dezerta insuleto malproksime de la marbordo. Post tio fariĝis paco en la preĝejo, sed rakontis fiŝistoj, kiuj dum siaj vojaĝoj proksimiĝis al la nova ripozejo de Gathenhielm, ke de tie oni ĉiam aŭdas tumulton kaj bruon, kaj ke ŝaŭmo ĉiumomente ŝpru-cas alten super la kompatindan insuleton. La fiŝistoj kredis kompreni, ke estas ĉiuj maristoj kaj komercistoj, kiujn Gathenhielm lasis ĵeti en la maron de prenitaj ŝipoj, kiuj eliris el sia malseka tombo por lin tiel turmenti kaj malbontrakti, kaj ili zorge evitis veturi en tiu direkto. Sed en iu malluma nokto unu el ili tamen okaze venis tro proksimen al la danĝera loko. Li sentis, ke li estas entirata en akvokirlon, ŝaŭmo vipis lian vizaĝon, kaj tondra voĉo kriis al li: ’Iru al Gata en Onsala kaj diru al mia edzino, ke ŝi sendu al mi sep faskojn da ave-laj vergoj kaj du juniperbastonojn.’ ”
 
 La preposto ĝis nun restis trankvila kaj pacience aŭskultis la rakonton, sed kiam li nun rimarkis, ke lia najbaro rakontas nur ordinaran fantomrakonton, li apenaŭ povis haltigi movon de malpacienco. La kapitano tamen ne atentis pri tio.
 
@@ -865,7 +863,7 @@ Kaj oni demandis, kial filino de ŝtelisto havu la plej bonan lokon.
 
 Miris tiuj, kiuj havis sian hejmon malproksime en la arba-roj, ke ŝi havas kuraĝon resti, sed tiam oni komencis rakonti. Tiu knabino ne estas timema, ŝi ĉeestis ĉiun juĝokunsidon, kaj neniam ŝi ploris sed estis trankvila. ŝi kapklinis kaj ridetis al la akuzitoj, kvazaŭ ŝi estus certa, ke la venontan tagon oni liberigos ilin. Kaj la akuzitoj ricevis novan kuraĝon, kiam ili vidis ŝin. Ili pensis, ke almenaŭ ekzistas unu, kiu estas konvinkita pri ilia senkulpeco. Unu ekzistas, kiu ne povas kredi, ke aĉa ororingo povas tenti ilin fari krimon.
 
-Bela, milda kaj pacienca ŝi sidis en la juĝejo. ŝi neniam incitis iun, ne, ßi faris al si amikojn el la juĝisto, la skabenoj kaj ankaŭ la prokuroro. Tion ili ja ne volis mem konsenti, sed oni asertis, ke la distrikta tribunalo, ne estus malkondamninta la akuzitojn, se ŝi ne estus ĉeestinta en la juĝokunsido. Tiel neeble estis kredi, ke tiu, kiun Marit Eriksdotter ŝatas, faris krimon.
+Bela, milda kaj pacienca ŝi sidis en la juĝejo. ŝi neniam incitis iun, ne, ŝi faris al si amikojn el la juĝisto, la skabenoj kaj ankaŭ la prokuroro. Tion ili ja ne volis mem konsenti, sed oni asertis, ke la distrikta tribunalo, ne estus malkondamninta la akuzitojn, se ŝi ne estus ĉeestinta en la juĝokunsido. Tiel neeble estis kredi, ke tiu, kiun Marit Eriksdotter ŝatas, faris krimon.
 
 Kaj nun ŝi ĉeestis ankaŭ tie ĉi, por ke la arestitoj vidu ŝin.
 
@@ -886,7 +884,7 @@ Ne nur pro la fino de la longa atendo sed ankaŭ pro Marit Eriksdotter oni ĝoji
 
 La prokuroro kaj la kaptitoj stariĝis, sin laŭ la maldekstra flanko de la juĝejo, la juĝisto kaj la skabenoj iris dekstren, la sinjoroj restis en la mezo. La skribisto prenis lokon ĉe la tablo kun siaj paperruloj. La granda tamburo ankoraŭ staris sola meze sur la loko. Nenio kaŝis ĝin.
 
-Kiam la procesio montriĝis, fariĝis tuj interpremo kaj ku-rado en la popolamaso. Pluraj grandaj kaj fortaj viroj provis fari vojon por si al la unua vico. Antaŭ ĉio ili provis forpeli Marit Eriksdotter. Sed en sia timo ke ßi venos al kaŝita loko ŝi klinis sin, kaj, malgranda kaj maldika kiel ŝi estis, rampis inter la kruroj de du soldatoj kaj internen de la gardovico.
+Kiam la procesio montriĝis, fariĝis tuj interpremo kaj ku-rado en la popolamaso. Pluraj grandaj kaj fortaj viroj provis fari vojon por si al la unua vico. Antaŭ ĉio ili provis forpeli Marit Eriksdotter. Sed en sia timo ke ŝi venos al kaŝita loko ŝi klinis sin, kaj, malgranda kaj maldika kiel ŝi estis, rampis inter la kruroj de du soldatoj kaj internen de la gardovico.
 
 Tio estis tute kontraŭ bona ordo, kaj la prokuroro mansignis al la juĝoservisto, ke li forigu ŝin.
 
@@ -1040,9 +1038,9 @@ Kiam Marit nun turnis kaj tordis la ĉapon por eltrovi la teknikon, ŝi rimarkis
 
 La ĉapo havis grandan, rutan kvaston en multaj koloroj, kaj en tiu la tineoj ŝajne sentis sin plej hejme, ĉar kiam Marit skuis la ĉapon, la fadenoj flugis al ĉiuj direktoj. Eĉ la kvasto mem malfiksiĝis kaj falis sur ŝiajn genuojn. ŝi prenis ĝin por esplori, ĉu ĝi estas tiom detruita, ke oni ne povas refiksi ĝin, kaj tiam ŝajnis al ŝi, ke io brilas inter la fadenoj. ŝi vigle disigis ilin kaj trovis tiam, ke en la kvasto estas kudrofiksita per dika lanfadeno granda sigelringo el oro kun ruĝa ŝtono.
 
-La kvasto kaj la ĉapo falis el ŝiaj manoj. ŝi neniam antaŭe vidis la ringon, sed ßi ne bezonis rigardi la reĝan monogram-on sur la ŝtono aŭ legi la enskribon sur la interna flanko de la ringo por scii, kiu ringo ĝi estas, kaj al kiu ĝi apartenas. ŝi apogis sntraŭ la ŝtuparbarilon, fermis la okulojn kaj sidis senmova kaj pala kiel mortanto. ŝajnis al ŝi, ke la koro volas rompiĝi.
+La kvasto kaj la ĉapo falis el ŝiaj manoj. ŝi neniam antaŭe vidis la ringon, sed ŝi ne bezonis rigardi la reĝan monogram-on sur la ŝtono aŭ legi la enskribon sur la interna flanko de la ringo por scii, kiu ringo ĝi estas, kaj al kiu ĝi apartenas. ŝi apogis sntraŭ la ŝtuparbarilon, fermis la okulojn kaj sidis senmova kaj pala kiel mortanto. ŝajnis al ŝi, ke la koro volas rompiĝi.
 
-Pro tiu ringo ŝia patro, Erik Ivarsson, ŝia onklo, Ivar Ivarsson, kaj ŝia fianĉo, Paul Eliasson, perdis la vivon, kaj jen ßi trovas ĝin kudrofiksita en la kvasto sur la ĉapo de Paul!
+Pro tiu ringo ŝia patro, Erik Ivarsson, ŝia onklo, Ivar Ivarsson, kaj ŝia fianĉo, Paul Eliasson, perdis la vivon, kaj jen ŝi trovas ĝin kudrofiksita en la kvasto sur la ĉapo de Paul!
 
 Kiel ĝi venis tien? Kiam ĝi venis tien? ĉu Paul sciis, ke ĝi estas tie?
 
@@ -1050,19 +1048,19 @@ Ne! ŝi tuj diris al si, ke ne estas eble, ke li tion sciis.
 
 ŝi memoris, kiel li svingis tiun ĉapon kaj ĵetis ĝin alten, kiam li kredis, ke kaj li kaj la fratoj Ivarsson estas malkon-damnitaj.
 
-ŝi vidis tion, kvazaŭ ĝi estus okazinta hieraŭ. La grandan homamason, kiu komence estis malama kaj malamika kontraŭ ßi kaj ŝiaj proksimuloj sed fine komencis kredi, ke ili estas senkulpaj. ŝi memoris la belegan, profunde bluan aŭtunĉielon, la migrobirdojn, kiuj erarintaj vagflugis super la juĝeja loko. Paul vidis ilin, kaj en la momento, kiam ßi klinis sin al li, li flustris al ßi, ke baldaŭ lia animo vagflugos en la alto kiel erarinta birdeto. Kaj li demandis ŝin, ĉu li povos veni kaj loĝi sub la tegmentoranda defluilo en Olsgården.
+ŝi vidis tion, kvazaŭ ĝi estus okazinta hieraŭ. La grandan homamason, kiu komence estis malama kaj malamika kontraŭ ŝi kaj ŝiaj proksimuloj sed fine komencis kredi, ke ili estas senkulpaj. ŝi memoris la belegan, profunde bluan aŭtunĉielon, la migrobirdojn, kiuj erarintaj vagflugis super la juĝeja loko. Paul vidis ilin, kaj en la momento, kiam ŝi klinis sin al li, li flustris al ŝi, ke baldaŭ lia animo vagflugos en la alto kiel erarinta birdeto. Kaj li demandis ŝin, ĉu li povos veni kaj loĝi sub la tegmentoranda defluilo en Olsgården.
 
 Ne, Paul ne povis scii, ke ŝtelaĵo estas kaŝita en la ĉapo, kiun li ĵetis supren kontraŭ la belegan aŭtunĉielon.
 
-Estis alia tago. ŝia koro kunpremiĝis ĉiufoje, kiam ŝi pensis pri ĝi, sed nun ßi tamen devis tion fari. Venis decido el Stokholmo, ke la dioverdikto estu tiel interpretata, ke ĉiuj tri akuzitoj estas same kulpaj kaj estu mortigataj per pendigo.
+Estis alia tago. ŝia koro kunpremiĝis ĉiufoje, kiam ŝi pensis pri ĝi, sed nun ŝi tamen devis tion fari. Venis decido el Stokholmo, ke la dioverdikto estu tiel interpretata, ke ĉiuj tri akuzitoj estas same kulpaj kaj estu mortigataj per pendigo.
 
-ŝi ĉeestis, kiam oni plenumis la kondamnon, por ke sciu la viroj, kiujn ŝi amas, ke troviĝas iu homo, kiu kredas al ili kaj malĝojas pro ili. Sed ßi apenaŭ estus bezoninta iri al la pendigloko pro tio. ŝanĝiĝis la pensmaniero de ĉiuj homoj. ĉiuj, kiuj staris ĉirkaŭ ŝi ekster la gardovico, estis bonaj al ŝi. La homoj estis pripensintaj kaj ekzamenintaj kaj venis al la konkludo, ke oni estus devinta interpreti la dioverdikton tiel, ke ĉiuj tri akuzitoj estas senkulpaj. La maljuna generalo lasis ĉiujn tri fari la plej altan ĵeton. Tio ne povis signifi ion alian.
+ŝi ĉeestis, kiam oni plenumis la kondamnon, por ke sciu la viroj, kiujn ŝi amas, ke troviĝas iu homo, kiu kredas al ili kaj malĝojas pro ili. Sed ŝi apenaŭ estus bezoninta iri al la pendigloko pro tio. ŝanĝiĝis la pensmaniero de ĉiuj homoj. ĉiuj, kiuj staris ĉirkaŭ ŝi ekster la gardovico, estis bonaj al ŝi. La homoj estis pripensintaj kaj ekzamenintaj kaj venis al la konkludo, ke oni estus devinta interpreti la dioverdikton tiel, ke ĉiuj tri akuzitoj estas senkulpaj. La maljuna generalo lasis ĉiujn tri fari la plej altan ĵeton. Tio ne povis signifi ion alian.
 
 Neniu el ili estis preninta la ringon.
 
 Fariĝis ĝenerala ĝemado, kiam oni elkondukis la tri virojn.
 
-Virinoj ploris, la viroj staris kun pugnitaj manoj kaj kunmorditaj dentoj. Oni diris, ke la paro˛o Bro estos dezertigita kiel Jerusalem, ĉar oni tie ĉi prenas la vivon de senkulpaj viroj.
+Virinoj ploris, la viroj staris kun pugnitaj manoj kaj kunmorditaj dentoj. Oni diris, ke la paroĥo Bro estos dezertigita kiel Jerusalem, ĉar oni tie ĉi prenas la vivon de senkulpaj viroj.
 
 Homoj kriis konsolvortojn al la kondamnitoj kaj insultis la ekzekutistojn. Kaj multaj malbenoj estis dirataj pri kapitano Löwensköld. Oni diris, ke li estas vizitinta Stokholmon, kaj ke estas lia kulpo, ke la dioverdikto estas interpretita malfavo-re al la akuzitoj.
 
@@ -1075,9 +1073,9 @@ pri io. Poste Marit vidis, ke la pastro prenas la ĉapon de lia kapo. Kiam ĉio 
 
 ĉu ŝi iam povus kredi, ke Paul estus sendinta al ŝi la ĉapon, se li estus sciinta, ke la ŝtelaĵo estas kaŝita en ĝi? Ne, se io estas certa en la mondo, estas tio, ke li ne sciis, ke en la ĉapo estas kaŝita la ringo, kiu sidis sur fingro de mortinto.
 
-Marit Eriksdotter rapide klinis sin antaŭen, tenis la ĉapon antaŭ siaj okuloj kaj ekzamenis ĝin. ”De kie Paul povis ricevi tiun ĉapon?” ßi pensis. ”Nek mi nek iu alia en la domo trikis ĝin por li ? Eble li aĉetis ĝin en la foiro aŭ interŝanĝe ricevis ĝin de iu alia.”
+Marit Eriksdotter rapide klinis sin antaŭen, tenis la ĉapon antaŭ siaj okuloj kaj ekzamenis ĝin. ”De kie Paul povis ricevi tiun ĉapon?” ŝi pensis. ”Nek mi nek iu alia en la domo trikis ĝin por li ? Eble li aĉetis ĝin en la foiro aŭ interŝanĝe ricevis ĝin de iu alia.”
 
-ŝi ankoraŭfoje turnis la ĉapon ĉirkaŭen kaj rigardis la desegnaĵon. ”Tiu ĉi ĉapo certe estis iam bela kaj brila,” ßi pensis. ”Paul ŝatis kolorojn. Li neniam estis kontenta, kiam ni teksis por li grizajn vestojn. Li volis havi koloron sur la dra-po. Li preferis ruĝajn trikĉapojn kun grandaj kvastoj. Tiun ĉi li certe ŝatis.”
+ŝi ankoraŭfoje turnis la ĉapon ĉirkaŭen kaj rigardis la desegnaĵon. ”Tiu ĉi ĉapo certe estis iam bela kaj brila,” ŝi pensis. ”Paul ŝatis kolorojn. Li neniam estis kontenta, kiam ni teksis por li grizajn vestojn. Li volis havi koloron sur la dra-po. Li preferis ruĝajn trikĉapojn kun grandaj kvastoj. Tiun ĉi li certe ŝatis.”
 
 ŝi formetis la ĉapon kaj denove klinis sin malantaŭen kontraŭ la barilon por rigardi en la pasintecon.
 
@@ -1092,11 +1090,11 @@ Sed Ingilbert estis enkudrinta la ringon en la ĉapo antaŭ sia foriro. Eble li 
 
 Tiel ĉio okazis! ŝi estus povinta ĵuri pri tio, sed oni neniam povas esti tute certa.
 
-ŝi metis la ringon en sian keston, kaj kun la ĉapo en la ma-no ßi iris al la bovinstalo por paroli kun la servistino.
+ŝi metis la ringon en sian keston, kaj kun la ĉapo en la ma-no ŝi iris al la bovinstalo por paroli kun la servistino.
 
-”Venu eksteren, Märta,” ßi kriis al la interno de la malluma stalo, ”kaj helpu min pri desegnaĵo, kiun mi ne komprenas!”
+”Venu eksteren, Märta,” ŝi kriis al la interno de la malluma stalo, ”kaj helpu min pri desegnaĵo, kiun mi ne komprenas!”
 
-Kiam montris sin la servistino, ßi donis al ßi la ĉapon. ”Mi scias, ke vi estas lerta en trikado, Märta,” ßi diris. Mi volas kopii tiujn fonojn, sed mi ne eltrovas la teknikon. Jen rigardu ilin! Tiun ĉi arton vi konas pli bone ol mi.”
+Kiam montris sin la servistino, ŝi donis al ŝi la ĉapon. ”Mi scias, ke vi estas lerta en trikado, Märta,” ŝi diris. Mi volas kopii tiujn fonojn, sed mi ne eltrovas la teknikon. Jen rigardu ilin! Tiun ĉi arton vi konas pli bone ol mi.”
 
 La servistino prenis la ĉapon kaj ĵetis sur ĝin rigardon. ŝi ŝajnis surprizita. ŝi iris el la ombro apud la muro kaj denove rigardis ĝin.
 
@@ -1125,7 +1123,7 @@ tio, ke ŝi povis veni inter homojn.
 
 Marit reiris al la ŝtuparo antaŭ la fostodometo, prenis la trikaĵon, tamen ne havis trankvilon labori sed klinis la kapon kontraŭ la barilon kiel antaŭe kaj provis elpensi, kion nun fari.
 
-Se iu en Olsbygården estus scianta, kiel aspektas tiaj virinoj, kiuj lasis la vivon malantaŭ si por loĝi en mona˛inejo, li estus dirinta, ke Marit similas al tia. La vizaĝo estis flaveblan-ka kaj tute sen sulkoj. Por fremdulo estus preskaŭ ne eble diri, ĉu ŝi estas juna aŭ maljuna. Estis io paca kaj kvieta ĉe ßi, kiel ĉe iu, kiu rezignis deziri ion por si mem. Oni neniam vidis ŝin tre ĝoja sed ankaŭ ne tre malĝoja.
+Se iu en Olsbygården estus scianta, kiel aspektas tiaj virinoj, kiuj lasis la vivon malantaŭ si por loĝi en monaĥinejo, li estus dirinta, ke Marit similas al tia. La vizaĝo estis flaveblan-ka kaj tute sen sulkoj. Por fremdulo estus preskaŭ ne eble diri, ĉu ŝi estas juna aŭ maljuna. Estis io paca kaj kvieta ĉe ŝi, kiel ĉe iu, kiu rezignis deziri ion por si mem. Oni neniam vidis ŝin tre ĝoja sed ankaŭ ne tre malĝoja.
 
 Post la malfacila frapo Marit bone sentis, ke la vivo estas por ŝi finita. ŝi heredis Storgården de sia patro, sed ŝi komprenis, ke por konservi ĝin, ŝi devos edziniĝi, por ke la bieno havu mastron. Por eviti tion ŝi lasis la tutan bienon al unu el siaj nevoj sen alia pago, ol ke ŝi havu loĝejon kaj vivtenon en la bieno dum sia tuta vivo.
 
@@ -1134,7 +1132,7 @@ Post la malfacila frapo Marit bone sentis, ke la vivo estas por ŝi finita. ŝi 
 
 Kiam Marit nun sidis tie kaj pripensis, kion ŝi faru kun la ringo, estiĝis en ŝi granda kolero. ŝi pripensis, kiel facile oni estus povinta trovi ĝin. Kial la generalo ne aranĝis tiel, ke oni trovis ĝin? Li sciis la tutan tempon, kie ĝi estas, tion ŝi povis nun kompreni. Kial li ne tiel aranĝis, ke oni esploris la ĉapon de Ingilbert? Anstataŭe li lasis tri senkulpajn suferi morton pro la ringo. Por tio li havis potencon, sed ne por aperigi la ringon.
 
-Marit unuamomente pensis, ke ŝi iru al la preposto kun sia historio kaj donu al li la ringon, sed ne, ßi ne volis.
+Marit unuamomente pensis, ke ŝi iru al la preposto kun sia historio kaj donu al li la ringon, sed ne, ŝi ne volis.
 
 Estis tiel, ke oni kondutis kun granda estimo al Marit, kie ajn ŝi montris sin, en la preĝejo aŭ festeno. Tiu malestimo, kiu ordinare sekvas filinon de krimulo, ne premis ŝin. La homoj estis certe konvinkitaj, ke maljusto estas farita, kaj ili volis rebonigi. Ankaŭ el la sinjorfamilioj oni kutimis iri al Marit, kiam oni vidis ŝin sur la loko antaŭ la preĝejo, kaj interŝanĝi kelkajn vortojn kun ŝi. Eĉ la familio en Hedeby — vere ne la kapitano sed lia edzino kaj lia bofilino — faris kelkajn pro-vojn proksimiĝi al Marit. Sed kontraŭ ili ŝi ĉiam restis rifuza.
 
@@ -1201,13 +1199,13 @@ La fraŭlino verdire estis nur malriĉa mastrumistino, sed ĉar ŝi devenis de h
 Pasis neniu tago, sen ke iu demandis ŝin, ĉu ŝi ankoraŭ ne
 
 
-renkontis la reaperanton, kaj kiam ßi ankoraŭ devis nei, ŝi rimarkis, ke tio kaŭzis al ŝi certan malestimon. Estis kvazaŭ ŝi estus estinta malpli bona ol la guvernistino kaj la administranto, kiuj ambaŭ vidis la Generalon senfine da fojoj.
+renkontis la reaperanton, kaj kiam ŝi ankoraŭ devis nei, ŝi rimarkis, ke tio kaŭzis al ŝi certan malestimon. Estis kvazaŭ ŝi estus estinta malpli bona ol la guvernistino kaj la administranto, kiuj ambaŭ vidis la Generalon senfine da fojoj.
 
-Fakte fraŭlino Spaak neniam antaŭe renkontis tian senĝenan kondutmanieron rilate al fantomo, kaj ßi subsentis de la unua momento, ke finiĝos per teruro. ŝi diris al si, ke se vere estas estaĵo el la alia mondo, kiu montras sin, ĝi certe estas iu malfeliĉulo, kiu bezonas helpon de la vivantoj por trovi ripozon en sia tombo. ŝi apartenis al la decidemaj homoj, kaj se ßi estus povinta decidi, oni estus farinta seriozajn esplorojn por klarigi la aferon anstataŭ uzi ĝin kiel parolte-mon ĉe la manĝotablo.
+Fakte fraŭlino Spaak neniam antaŭe renkontis tian senĝenan kondutmanieron rilate al fantomo, kaj ŝi subsentis de la unua momento, ke finiĝos per teruro. ŝi diris al si, ke se vere estas estaĵo el la alia mondo, kiu montras sin, ĝi certe estas iu malfeliĉulo, kiu bezonas helpon de la vivantoj por trovi ripozon en sia tombo. ŝi apartenis al la decidemaj homoj, kaj se ŝi estus povinta decidi, oni estus farinta seriozajn esplorojn por klarigi la aferon anstataŭ uzi ĝin kiel parolte-mon ĉe la manĝotablo.
 
-Sed la fraŭlino komprenis, kion postulas ŝia pozicio, kaj neniam transiris ŝiajn lipojn eĉ unu vorto de mallaŭdo pri la konduto de la gesinjoroj. Siaparte ßi evitis partopreni la ŝercadon pri la reaperanto kaj konservis por si siajn malbonajn antaŭsentojn.
+Sed la fraŭlino komprenis, kion postulas ŝia pozicio, kaj neniam transiris ŝiajn lipojn eĉ unu vorto de mallaŭdo pri la konduto de la gesinjoroj. Siaparte ŝi evitis partopreni la ŝercadon pri la reaperanto kaj konservis por si siajn malbonajn antaŭsentojn.
 
-Fraŭlino Spaak estis tutan monaton en Hedeby, antaŭ ol ßi vidis la fantomon. Sed iun antaŭtagmezon, kiam ßi venis el la subtegmentejo, kie ßi kalkulis vestojn por lavado, ßi neatendite renkontis sur la ŝtuparo viron, kiu rapide paŝis flanken por lasi ŝin preterpasi. Estis plena taglumo, kaj ßi tute ne pensis pri fantomapero. ŝi nur demandis sin, kion fremda sinjoro havas por prizorgi en la subtegmentejo, kaj ŝi turnis sin por demandi, kion li deziras. Sed sur la tuta ŝtuparo estis videbla neniu homo. La fraŭlino rapide rekuris supren, rigardis en la subtegmentejo, esploris malhelajn angulojn kaj ĉambretojn, tute preta kapti ŝteliston. Sed kiam neniu homa estaĵo fariĝis videbla, ßi subite komprenis la aferon.
+Fraŭlino Spaak estis tutan monaton en Hedeby, antaŭ ol ŝi vidis la fantomon. Sed iun antaŭtagmezon, kiam ŝi venis el la subtegmentejo, kie ŝi kalkulis vestojn por lavado, ŝi neatendite renkontis sur la ŝtuparo viron, kiu rapide paŝis flanken por lasi ŝin preterpasi. Estis plena taglumo, kaj ŝi tute ne pensis pri fantomapero. ŝi nur demandis sin, kion fremda sinjoro havas por prizorgi en la subtegmentejo, kaj ŝi turnis sin por demandi, kion li deziras. Sed sur la tuta ŝtuparo estis videbla neniu homo. La fraŭlino rapide rekuris supren, rigardis en la subtegmentejo, esploris malhelajn angulojn kaj ĉambretojn, tute preta kapti ŝteliston. Sed kiam neniu homa estaĵo fariĝis videbla, ŝi subite komprenis la aferon.
 
 
 ”Kia stultulino mi estas!” ŝi eksplodis. ”Kompreneble tiu estis la Generalo.”
@@ -1239,7 +1237,7 @@ Fraŭlino Spaak iom demandis sin, ĉu povas troviĝi en la do-mo io, kion li ser
 
 Malgraŭ la asertoj de la baronino fraŭlino Spaak rimarkis, ke ĉiuj junaj en Hedeby estas plene konvinkitaj, ke estas la maljuna generalo Löwensköld, kiu reaperas. ”Li ne sentas sin hejme en sia tombo,” diris la junaj fraŭlinoj, ”kaj interesas lin rigardi, kion ni faras tie ĉi en Hedeby. Oni ne povas rifuzi al li tiun malgrandan plezuron.”
 
-Fraŭlino Spaak, kiu devis iri en la provizejon por kaŝite de la moko de la servistinoj tremi kaj dentoklaki, ĉiufoje kiam ŝi vidis la Generalon, estus preferinta, ke li ne tiom interesiĝus pri Hedeby. Sed ßi komprenis, ke la ceteraj familianoj eĉ malĝojus pri tio.
+Fraŭlino Spaak, kiu devis iri en la provizejon por kaŝite de la moko de la servistinoj tremi kaj dentoklaki, ĉiufoje kiam ŝi vidis la Generalon, estus preferinta, ke li ne tiom interesiĝus pri Hedeby. Sed ŝi komprenis, ke la ceteraj familianoj eĉ malĝojus pri tio.
 
 Oni sidis ekzemple en longa vespero kun sia manlaboro.
 
@@ -1256,9 +1254,9 @@ Inter la apartaĵoj de la Generalo estis ankaŭ tiu, ke li volis trovi la salono
 
 Fraŭlino Spaak, kiu kuŝis en ĉambreto apud la salono, ve-kiĝis en iu nokto pro tio, ke iu objekto kun forta bruo frapiĝis kontraŭ la muron, kie staris ŝia lito, kaj poste ruliĝis al la me-zo de la planko. Apenaŭ ŝi iom trankviliĝis, kiam sekvis nova bruo kaj nova ruliĝo, kaj tio ripetiĝis ankoraŭ du fojojn.
 
-”Homiadio, kion li nun entreprenas en la salono?” ŝi ĝem-spiris, ĉar ßi ja komprenis, kiu kaŭzis la bruon. Vere ne estis agrabla najbaraĵo. ŝi kuŝis kaj malvarmiviĝis la tutan nokton, timante ke la Generalo envenos por fantompremi ŝin.
+”Homiadio, kion li nun entreprenas en la salono?” ŝi ĝem-spiris, ĉar ŝi ja komprenis, kiu kaŭzis la bruon. Vere ne estis agrabla najbaraĵo. ŝi kuŝis kaj malvarmiviĝis la tutan nokton, timante ke la Generalo envenos por fantompremi ŝin.
 
-ŝi kunprenis kaj la kuiristinon kaj la tabloservistinon, kiam ßi matene iris en la salonon por rigardi, kio okazis. Sed nenio estis detruita, malordon oni ne vidis krom tio, ke kvar pomoj kuŝis meze sur la planko. Ho, ho, oni sidis ja ĉe la fajro la
+ŝi kunprenis kaj la kuiristinon kaj la tabloservistinon, kiam ŝi matene iris en la salonon por rigardi, kio okazis. Sed nenio estis detruita, malordon oni ne vidis krom tio, ke kvar pomoj kuŝis meze sur la planko. Ho, ho, oni sidis ja ĉe la fajro la
 
 
 pasintan vesperon kaj mankis pomojn, kaj kvar pomoj estis forgesitaj sur la fornorando. Sed tio ne plaĉis al la Generalo.
@@ -1278,7 +1276,7 @@ Sed poste venis la terura bato. Kiam fraŭlino Spaak transdonis la arĝenton al 
 Fariĝis granda ekscito. Tiutempe ne povis okazi en domo io pli terura ol tio, ke mankas iu el la arĝentaj objektoj. Estiĝis en Hedeby febra maltrankvilo. Oni faris nenion krom serĉi.
 
 
-Oni memoris, ke iu friponino vizitis la kuirejon en la festena tago, kaj oni estis preta veturi malproksimen al la finnaj re-gionoj en la nordo por trovi ŝin. Oni fariĝis suspektema kaj maljustema. La mastrino suspektis la mastrumistinon, la mastrumistino la servistinojn, la servistinoj unu la alian kaj ĉiujn. Jen tiu jen alia montris sin kun plororuĝaj okuloj, ĉar ßi kredis, ke la aliaj kredas, ke ßi proprigis al si la du kulerojn.
+Oni memoris, ke iu friponino vizitis la kuirejon en la festena tago, kaj oni estis preta veturi malproksimen al la finnaj re-gionoj en la nordo por trovi ŝin. Oni fariĝis suspektema kaj maljustema. La mastrino suspektis la mastrumistinon, la mastrumistino la servistinojn, la servistinoj unu la alian kaj ĉiujn. Jen tiu jen alia montris sin kun plororuĝaj okuloj, ĉar ŝi kredis, ke la aliaj kredas, ke ŝi proprigis al si la du kulerojn.
 
 Tiel statis dum du tagoj, nenion oni trovis, kaj fraŭlino Spaak estis proksima al malespero. ŝi estis en la porkejo kaj esploris la trogon de la porkoj por rigardi, ĉu la kuleroj venis tien. ŝi ŝtele iris en la subtegmentan vestoĉambron de la servistinoj kaj sekrete traserĉis iliajn malgrandajn kestojn. ĉio estis vana, kaj nun ŝi ne komprenis, kie ŝi plue serĉu. ŝi rimarkis, ke la baronino kaj ĉiuj aliaj suspektas ŝin, kiu estas fremda. Oni maldungos ŝin, tion ŝi sentis, se ŝi mem ne petos pri maldungo.
 
@@ -1314,7 +1312,7 @@ portis la kapon iom klinita antaŭen, li havis esprimon de pen-sado, multaj eĉ 
 
 Iun someran dimanĉon fraŭlino Spaak estis vizitinta la
 
-preĝejon kaj iris hejmen sur malgranda mallongvojo, kiu iris tra la kampoj de la preposta bieno. Kelkaj el la preĝejvizitintoj prenis la saman vojon, kaj la fraŭlino, kiu devis rapidi, preterpasis virinon, kiu iris malpli rapide ol ßi. Tuj poste la fraŭli-no venis al barilŝtupetaro, kiu estis sufiĉe malfacila, kaj servema kiel ĉiam ŝi pensis pri la irantino kaj haltis por helpi ŝin transgrimpi la stangobarilon. ŝi etendis al ŝi la manon kaj tiam rimarkis, ke la virino ne estas tiel maljuna, kiel ßi unue kredis. ŝi havas neordinare glatan kaj blankan vizaĝohaŭton, kaj la fraŭlino pensis, ke tre povas esti, ke ßi ne havas pli ol kvindek jarojn. Kvankam ŝi evidente estas nur ordinara kamparanino, ŝi havas ĉe si apartan dignon, kvazaŭ ŝi estus ion travivinta, kio altigis ŝin super ŝian klason.
+preĝejon kaj iris hejmen sur malgranda mallongvojo, kiu iris tra la kampoj de la preposta bieno. Kelkaj el la preĝejvizitintoj prenis la saman vojon, kaj la fraŭlino, kiu devis rapidi, preterpasis virinon, kiu iris malpli rapide ol ŝi. Tuj poste la fraŭli-no venis al barilŝtupetaro, kiu estis sufiĉe malfacila, kaj servema kiel ĉiam ŝi pensis pri la irantino kaj haltis por helpi ŝin transgrimpi la stangobarilon. ŝi etendis al ŝi la manon kaj tiam rimarkis, ke la virino ne estas tiel maljuna, kiel ŝi unue kredis. ŝi havas neordinare glatan kaj blankan vizaĝohaŭton, kaj la fraŭlino pensis, ke tre povas esti, ke ŝi ne havas pli ol kvindek jarojn. Kvankam ŝi evidente estas nur ordinara kamparanino, ŝi havas ĉe si apartan dignon, kvazaŭ ŝi estus ion travivinta, kio altigis ŝin super ŝian klason.
 
 Kiam la virino estis helpita transgrimpi, la fraŭlino kaj ŝi iris unu apud la alia sur la mallarĝa vojeto.
 
@@ -1339,7 +1337,7 @@ Estis silente dum iom da tempo. Estis rimarkeble, ke tiu virino ion scias, kaj f
 
 Estis la virino, kiu rekomencis la interparolon.
 
-”ŝajnas, al mi, ke vi aspektas bona,” ßi diris, ”kaj tial mi volas doni al vi bonan konsilon. Ne restu tro longe en Hedeby, ĉar estas ne facile kontraŭstari tiun, kiu iras tie. Li persis-tos, ĝis li ricevos kion li volas havi.”
+”ŝajnas, al mi, ke vi aspektas bona,” ŝi diris, ”kaj tial mi volas doni al vi bonan konsilon. Ne restu tro longe en Hedeby, ĉar estas ne facile kontraŭstari tiun, kiu iras tie. Li persis-tos, ĝis li ricevos kion li volas havi.”
 
 Fraŭlino Spaak intencis unue iom superule danki pro la
 
@@ -1349,13 +1347,13 @@ averto, sed la lastaj vortoj vekis ŝian scivolon.
 
 ”ĉu tion vi ne scias?” diris la kamparanino. ”Nu, tiukaze mi nenion plu diru. Eble estas por vi plej bone nenion scii.”
 
-Post tio ßi etendis la manon al fraŭlino Spaak, foriris sur alia vojeto kaj baldaŭ malaperis.
+Post tio ŝi etendis la manon al fraŭlino Spaak, foriris sur alia vojeto kaj baldaŭ malaperis.
 
-Fraŭlino Spaak bone evitis rakonti pri tiu interparolo por la tuta familio ĉe la manĝotablo, sed en la vespero, kiam barono Adrian vizitis ŝin en la laktoĉambro, ßi komunigis al li, kion diris al ŝi la fremda virino. Li vere tre surpriziĝis.
+Fraŭlino Spaak bone evitis rakonti pri tiu interparolo por la tuta familio ĉe la manĝotablo, sed en la vespero, kiam barono Adrian vizitis ŝin en la laktoĉambro, ŝi komunigis al li, kion diris al ŝi la fremda virino. Li vere tre surpriziĝis.
 
-”Certe estis Marit Eriksdotter el Olsbyn,” li diris. ”ĉu vi scias, ke tio estas la unua fojo dum tridek jaroj, kiam ßi diras afablan vorton al iu el Hedeby. Al mi ßi iam riparis ĉapon, kiun knabo el Olsby disŝiris, sed ŝi aspektis, kvazaŭ ŝi volus eltiri miajn okulojn.”
+”Certe estis Marit Eriksdotter el Olsbyn,” li diris. ”ĉu vi scias, ke tio estas la unua fojo dum tridek jaroj, kiam ŝi diras afablan vorton al iu el Hedeby. Al mi ŝi iam riparis ĉapon, kiun knabo el Olsby disŝiris, sed ŝi aspektis, kvazaŭ ŝi volus eltiri miajn okulojn.”
 
-”Sed ĉu ßi scias, kion serĉas la Generalo?”
+”Sed ĉu ŝi scias, kion serĉas la Generalo?”
 
 ”ŝi scias tion pli bone ol iu alia, fraŭlino Spaak. Kaj ankaŭ mi scias tion. Mia patro rakontis la historion por mi. Sed la gepatroj ne volis, ke oni rakontu ĝin al la fratinoj. Ili ektimus
 
@@ -1457,7 +1455,7 @@ xi
 
 La juna barono Adrian kuŝis en la granda lito de la gepatroj, pala kaj senmova. Metante la fingron sur la manrad-ikon, oni sentis, ke la sango ankoraŭ fluas sed preskaŭ neri-markeble. Li ne rericevis la konscion post la profunda sveno, sed la vivo ne estingiĝis.
 
-Kuracisto ne troviĝis en la paro˛o Bro, sed ĉirkaŭ la kvara horo matene servisto rajdis al Karlstad por provi venigi iun.
+Kuracisto ne troviĝis en la paroĥo Bro, sed ĉirkaŭ la kvara horo matene servisto rajdis al Karlstad por provi venigi iun.
 
 Estis sesmejla vojaĝo, kaj se la kuracisto estus hejme kaj volus forveturi de la urbo, oni povus atendi lin plej frue post dekdu horoj. Sed oni devis esti preparita por tio, ke povus daŭri ankaŭ unu aŭ du tagojn.
 
@@ -1498,16 +1496,16 @@ Fraŭlino Spaak tiun tagon faris escepton de sia bela regulo neniam aŭskulti al
 
 ”ĉu vi ne scias, ke la Generalo iras tie ĉi kaj serĉas sian si-gelringon?” diris la kuireja servistino, kiu ekĝojis pro la demando.
 
-ŝi kaj la tabloservistino rapidis rakonti al fraŭlino Spaak la historion pri la ŝtelo en la tombo kaj pri la dioverdikto, kaj kiam la fraŭlino estis tion eksciinta, ßi ne por momento dubis, ke la ringo lamaniere venis al Hedeby kaj troviĝas kaŝi-ta tie.
+ŝi kaj la tabloservistino rapidis rakonti al fraŭlino Spaak la historion pri la ŝtelo en la tombo kaj pri la dioverdikto, kaj kiam la fraŭlino estis tion eksciinta, ŝi ne por momento dubis, ke la ringo lamaniere venis al Hedeby kaj troviĝas kaŝi-ta tie.
 
-Fraŭlino Spaak komencis tremi, proksimume tiel, kiel ŝi tremis, kiam ŝi unuafoje renkontis la Generalon sur la subtegmenteja ŝtuparo. Estis ĝuste tio, kion ßi dum la tuta tempo
+Fraŭlino Spaak komencis tremi, proksimume tiel, kiel ŝi tremis, kiam ŝi unuafoje renkontis la Generalon sur la subtegmenteja ŝtuparo. Estis ĝuste tio, kion ŝi dum la tuta tempo
 
 
-timis. ŝi sciis nun, kiel kruela kaj senkompata tiu reaperanto povas esti. Estis tute klare al ßi, ke barono Adrian mortos, se li ne rericevos sian ringon.
+timis. ŝi sciis nun, kiel kruela kaj senkompata tiu reaperanto povas esti. Estis tute klare al ŝi, ke barono Adrian mortos, se li ne rericevos sian ringon.
 
-Sed la fraŭlino apenaŭ venis al tiu konkludo, antaŭ ol ßi, kiu estis decidema homo, komprenis, kion oni devas fari. Se la terura ringo troviĝas en Hedeby, estas ja eble serĉi kaj retrovi ĝin.
+Sed la fraŭlino apenaŭ venis al tiu konkludo, antaŭ ol ŝi, kiu estis decidema homo, komprenis, kion oni devas fari. Se la terura ringo troviĝas en Hedeby, estas ja eble serĉi kaj retrovi ĝin.
 
-ŝi iris en la grandan loĝodomon, rigardis en la malsanulĉambron, kie ĉio estis kiel antaŭe, suprenkuris la subtegmen-tejan ŝtuparon kaj ordigis la Iiton en la ĉambro de Adrian, por ke ĝi estu preta, se li fariĝus pli bonfarta kaj oni povus porti lin tien. Poste ßi eniris al la fraŭlinoj kaj la guvernistino, kiuj sidis tute timigitaj kaj ne havis forton ion ajn entrepreni. El tio, kion ŝi eksciis, ŝi rakontis al ili tiom, ke ili komprenu pri kio temas, kaj demandis, ĉu ili ne volas helpi al ŝi serĉi la ringon.
+ŝi iris en la grandan loĝodomon, rigardis en la malsanulĉambron, kie ĉio estis kiel antaŭe, suprenkuris la subtegmen-tejan ŝtuparon kaj ordigis la Iiton en la ĉambro de Adrian, por ke ĝi estu preta, se li fariĝus pli bonfarta kaj oni povus porti lin tien. Poste ŝi eniris al la fraŭlinoj kaj la guvernistino, kiuj sidis tute timigitaj kaj ne havis forton ion ajn entrepreni. El tio, kion ŝi eksciis, ŝi rakontis al ili tiom, ke ili komprenu pri kio temas, kaj demandis, ĉu ili ne volas helpi al ŝi serĉi la ringon.
 
 Jes, al tio ili tuj konsentis. La fraŭlinoj kaj la guvernistino prenis sur sin serĉadon en la domo, en ĉambroj kaj subteg-mentejaj vestejoj. Fraŭlino Spaak mem iris al la kuireja flankdomo kaj igis ĉiujn servistinojn de la domo ekmoviĝi.
 
@@ -1519,30 +1517,30 @@ Dume ŝi ne forgesis tiam kaj tiam kuri tra la korto kaj rigardi en la dormoĉam
 
 Fraŭlino Spaak klinis sin antaŭen, prenis la senfortan manon de Adrian en la sian kaj palpis la pulson. ”Tute ne, baronino,” ŝi diris, ”ne malpli bone, prefere iom pli bone.”
 
-ŝi sukcesis trankviligi la mastrinon, sed mem ŝi sentis grandan malesperon. Jen, se la juna barono ne vivos, ĝis ßi trovos la ringon!
+ŝi sukcesis trankviligi la mastrinon, sed mem ŝi sentis grandan malesperon. Jen, se la juna barono ne vivos, ĝis ŝi trovos la ringon!
 
-En sia angoro ŝi momente forgesis atenti pri si. Kiam ŝi remetis la manon de Adrian, ßi donis al ĝi malgrandan kare-son. ŝi estis apenaŭ konscia pri tio, sed la baronino rimarkis la okazon.
+En sia angoro ŝi momente forgesis atenti pri si. Kiam ŝi remetis la manon de Adrian, ŝi donis al ĝi malgrandan kare-son. ŝi estis apenaŭ konscia pri tio, sed la baronino rimarkis la okazon.
 
-”Mon dieu,” ßi pensis, ”kompatinda infano, ĉu estas tiel?
+”Mon dieu,” ŝi pensis, ”kompatinda infano, ĉu estas tiel?
 
 Eble mi devus diri al ŝi … Sed ne gravas, ĉar li ne restos en la vivo. La Generalo koleras al li, kaj devas morti tiu, al kiu la Generalo koleras.”
 
-Kiam la fraŭlino revenis en la kuirejon, ßi demandis la servistinojn, ĉu ne ekzistas en la regiono iu homo, kiun oni kutimas venigi ĉe tiaj akcidentoj. ĉu oni nepre devas atendi, ĝis venos la kuracisto?
+Kiam la fraŭlino revenis en la kuirejon, ŝi demandis la servistinojn, ĉu ne ekzistas en la regiono iu homo, kiun oni kutimas venigi ĉe tiaj akcidentoj. ĉu oni nepre devas atendi, ĝis venos la kuracisto?
 
-Nu, en aliaj domoj oni venigas Marit Eriksdotter el Olsbyn, kiam iu difektis sin. ŝi povas haltigi sangofluon kaj ĝustigi elartikiĝojn, kaj ßi certe povus veki baronon Adrian el la mortodormo, sed tien ĉi al Hedeby ßi verŝajne ne volus veni.
+Nu, en aliaj domoj oni venigas Marit Eriksdotter el Olsbyn, kiam iu difektis sin. ŝi povas haltigi sangofluon kaj ĝustigi elartikiĝojn, kaj ŝi certe povus veki baronon Adrian el la mortodormo, sed tien ĉi al Hedeby ŝi verŝajne ne volus veni.
 
 Dum interparolis la tabloservistino kaj fraŭlino Spaak, la kuireja servistino staris plej supre sur la portebla ŝtupetaro kaj rigardis sur la altan breton, kie oni iam retrovis la perditajn arĝentokulerojn.
 
-”Ho,” ßi elkriis, ”jen mi trovas ion, kion mi longe serĉis. Tie ĉi kuŝas ja la malnova pintoĉapo de barono Adrian.”
+”Ho,” ŝi elkriis, ”jen mi trovas ion, kion mi longe serĉis. Tie ĉi kuŝas ja la malnova pintoĉapo de barono Adrian.”
 
 
-Fraŭlino Spaak indigniĝis. Kia ordo do estis en Hedeby, antaŭ ol ßi alvenis! Kiel venis tien ĉi la ĉapo de barono Adrian?
+Fraŭlino Spaak indigniĝis. Kia ordo do estis en Hedeby, antaŭ ol ŝi alvenis! Kiel venis tien ĉi la ĉapo de barono Adrian?
 
 ”Tio ne estas mirinda,” diris la kuireja servistino. ”Li el-kreskis ĝin, kaj li donis ĝin al mi, por ke mi faru el ĝi du po-totuketojn. Vere bone, ke mi retrovis ĝin.”
 
-La fraŭlino prenis la ĉapon de ßi. ”Estus domaĝe distondi
+La fraŭlino prenis la ĉapon de ŝi. ”Estus domaĝe distondi
 
-ĝin,” ßi diris. ”Oni povas doni ĝin al iu malriĉa.”
+ĝin,” ŝi diris. ”Oni povas doni ĝin al iu malriĉa.”
 
 Tuj poste ŝi iris kun la ĉapo sur la korton kaj komencis viŝi el ĝi la polvon. Dum ŝi estis faranta tion, la barono venis el la granda domo.
 
@@ -1556,7 +1554,7 @@ La barono rigidiĝis.
 
 La fraŭlino ne kuraĝis kontraŭdiri post tiu sciigo. ŝi daŭrigis la serĉadon tra la tuta kuireja domo, zorgis por la tagmanĝo kaj igis ankaŭ la baroninon manĝi kelkajn pecojn. La ringo ne estis trovita, kaj fojon post fojo ripetis al si fraŭlino Spaak: ”Ni devas trovi la ringon. La Generalo lasos Adrian morti, se ni ne retrovos al li la ringon.”
 
-Posttagmeze fraŭlino Spaak iris al Olsbyn. ŝi iris laŭ propra decido. La pulsobatoj sentiĝis pli malfortaj kaj venis kun pli kaj pli longaj intertempoj por ĉiu nova fojo, kiam ßi estis ĉe la malsanulo. ŝi ne havis trankvilon. por atendi la kuraciston el Karlstad. Estis pli ol kredeble, ke Marit rifuzos, sed la fraŭlino ne volis lasi iun ajn eblecon neprovita.
+Posttagmeze fraŭlino Spaak iris al Olsbyn. ŝi iris laŭ propra decido. La pulsobatoj sentiĝis pli malfortaj kaj venis kun pli kaj pli longaj intertempoj por ĉiu nova fojo, kiam ŝi estis ĉe la malsanulo. ŝi ne havis trankvilon. por atendi la kuraciston el Karlstad. Estis pli ol kredeble, ke Marit rifuzos, sed la fraŭlino ne volis lasi iun ajn eblecon neprovita.
 
 Marit Eriksdotter sidis en la kutima loko sur la ŝtuparo ekster la fostodomo, kiam fraŭlino Spaak venis. ŝi ne havis laboron inter la manoj, sed sidis klinita malantaŭen kun fermitaj okuloj. Sed ŝi ne dormis, ŝi malfermis la okulojn, kiam venis la fraŭlino, kaj ŝi tuj rekonis ŝin.
 
@@ -1570,41 +1568,41 @@ La fraŭlino ne respondis per eĉ unu vorto. Peza malespe-ro komencis premi ŝin
 
 is nun la fraŭlino sukcesis konservi sian kuraĝon. ŝi ne kriis aŭ lamentis, kiam ŝi vidis Adrian kuŝanta sur la planko.
 
-∑i havis nur la penson helpi lin kaj la aliajn. Sed la rezisto de Marit rompis ŝian forton. ŝi komencis plori, forte kaj senĉe-se. ŝi ŝanceliĝis al griza domomuro, klinis la frunton kontraŭ
+Ŝi havis nur la penson helpi lin kaj la aliajn. Sed la rezisto de Marit rompis ŝian forton. ŝi komencis plori, forte kaj senĉe-se. ŝi ŝanceliĝis al griza domomuro, klinis la frunton kontraŭ
 
 ĝin kaj larmis kaj plorĝemetis.
 
-Marit klinis sin iom antaŭen. Dum sufiĉe longa tempo ßi ne forprenis la rigardojn de la kompatinda knabino. ”Aha, ĉu estas tiel,” ŝi pensis.
+Marit klinis sin iom antaŭen. Dum sufiĉe longa tempo ŝi ne forprenis la rigardojn de la kompatinda knabino. ”Aha, ĉu estas tiel,” ŝi pensis.
 
 Sed samtempe, kiam Marit sidis kaj rigardis la fraŭlinon, kiu ploris la larmojn de amo pro amato, okazis io ankaŭ en ŝia propra animo.
 
 ŝi eksciis antaŭ kelkaj horoj, ke la Generalo montris sin al Adrian kaj preskaŭ timomortigis lin, kaj ŝi diris al si, ke fine
 
 
-estas veninta la horo de venko. Tion ßi atendis dum multaj jaroj, sed ĉiam vane. La kapitano iris en sian tombon, kaj puno ne estis lin trafinta. Vere la Generalo iradis en Hedeby, de kiam ßi sendis tien la ringon, sed ŝajnis, ke li ne volas persekuti siajn proprajn per la ordinara kruelo.
+estas veninta la horo de venko. Tion ŝi atendis dum multaj jaroj, sed ĉiam vane. La kapitano iris en sian tombon, kaj puno ne estis lin trafinta. Vere la Generalo iradis en Hedeby, de kiam ŝi sendis tien la ringon, sed ŝajnis, ke li ne volas persekuti siajn proprajn per la ordinara kruelo.
 
 Sed nun la malfeliĉo atingis ilin, kaj tuj ili venas al ŝi por peti pri helpo! Kial ili ne iras same bone al la mortintoj en la pendigloko?
 
-Estis ĝuo por ßi diri: ”Mi ne iros.” Estis ŝia maniero venĝi.
+Estis ĝuo por ŝi diri: ”Mi ne iros.” Estis ŝia maniero venĝi.
 
-Sed kiam Marit vidis la junulinon plori, kun la kapo kontraŭ la muro, vekiĝis en ßi memoro. ”Tiel ankaŭ mi staris kaj ploris, kun la kapo kontraŭ la malmola muro. Mi havis neniun homon, kontraŭ kiu apogi min.”
+Sed kiam Marit vidis la junulinon plori, kun la kapo kontraŭ la muro, vekiĝis en ŝi memoro. ”Tiel ankaŭ mi staris kaj ploris, kun la kapo kontraŭ la malmola muro. Mi havis neniun homon, kontraŭ kiu apogi min.”
 
 Kaj en la sama momento la fonto de la junaĝa amo reviviĝis en Marit kaj plenigis ŝin per sia varma fluo. ŝi sidis surprizita kaj diris al si: ”Tiel mi sentis en tiu tempo. Tiel estis iun ami. Tiel dolĉe kaj forte sentiĝis.” ŝi vidis antaŭ si la junan, gajan, fortan, belan Paul Eliasson. ŝi memoris lian rigardon, lian voĉon, ĉiun geston de li. ŝia tuta koro pleniĝis de li.
 
-Marit kredis, ke ßi amis lin la tutan tempon, kaj tion ŝi certe faris. Sed kiel malvarmiĝis la sentoj dum la longaj jaroj! Nur en tiu ĉi momento ŝia animo denove brulis kun plena flamo.
+Marit kredis, ke ŝi amis lin la tutan tempon, kaj tion ŝi certe faris. Sed kiel malvarmiĝis la sentoj dum la longaj jaroj! Nur en tiu ĉi momento ŝia animo denove brulis kun plena flamo.
 
-Sed en la sama momento, kiam vekiĝis en ßi la amo, ŝi
+Sed en la sama momento, kiam vekiĝis en ŝi la amo, ŝi
 
 ankaŭ memoris la teruran doloron, kiun sentas homo perdante la amaton.
 
-Marit rigardis al fraŭlino Spaak, kiu ankoraŭ staris ploran-te. Nun Marit sciis, kiel ŝi sentas. Antaŭ kelkaj momentoj ŝvris la malvarmeco de la multaj jaroj. Tiam ßi estis forges-inta, kiel sentiĝas la fajro, nun ßi memoris tion. ŝi ne volis
+Marit rigardis al fraŭlino Spaak, kiu ankoraŭ staris ploran-te. Nun Marit sciis, kiel ŝi sentas. Antaŭ kelkaj momentoj ŝvris la malvarmeco de la multaj jaroj. Tiam ŝi estis forges-inta, kiel sentiĝas la fajro, nun ŝi memoris tion. ŝi ne volis
 
 
-kaŭzi, ke ŝi suferos, kion ßi mem suferis, kaj ßi levis sin kaj iris al la fraŭlino.
+kaŭzi, ke ŝi suferos, kion ŝi mem suferis, kaj ŝi levis sin kaj iris al la fraŭlino.
 
-”Venu! Mi iros kun vi,” ßi diris abrupte.
+”Venu! Mi iros kun vi,” ŝi diris abrupte.
 
-Fraŭlino Spaak do revenis al Hedeby kune kun Marit Eriksdotter. Dum la tuta vojo Marit ne diris eĉ unu vorton. La fraŭlino poste komprenis, ke ßi pripensis, kiamaniere ŝi trovu la ringon.
+Fraŭlino Spaak do revenis al Hedeby kune kun Marit Eriksdotter. Dum la tuta vojo Marit ne diris eĉ unu vorton. La fraŭlino poste komprenis, ke ŝi pripensis, kiamaniere ŝi trovu la ringon.
 
 La fraŭlino iris kun Marit rekte al la granda pordo kaj kondukis ŝin en la dormoĉambron. Tie ĉio estis kiel antaŭe. Adrian kuŝis bela kaj pala, sed senmova kiel mortinto, kaj la baronino, sidis kaj gardis lin sen movi sin. Nur kiam Marit Eriksdotter aperis ĉe la lito, ŝi levis la okulojn.
 
@@ -1625,9 +1623,9 @@ Marit staris senmova. ŝi fermis la okulojn kaj ŝajnis med-iti. Fraŭlino Spaak
 
 ”Sed nun vi tamen estas tie ĉi.”
 
-”Mi venis pro la fraŭlino, ĉar ßi petis min.”
+”Mi venis pro la fraŭlino, ĉar ŝi petis min.”
 
-Post tio Marit iris al la alia flanko de la larĝa lito. ŝi metis sian manon sur la bruston de la malsanulo kaj murmuris kelkajn vortojn. Samtempe ßi sulkigis la frunton, turnis la okulojn kaj kunpremis la buŝon. ŝajnis al fraŭlino Spaak, ke ŝi kondutas, kiel faras saĝaj virinoj.
+Post tio Marit iris al la alia flanko de la larĝa lito. ŝi metis sian manon sur la bruston de la malsanulo kaj murmuris kelkajn vortojn. Samtempe ŝi sulkigis la frunton, turnis la okulojn kaj kunpremis la buŝon. ŝajnis al fraŭlino Spaak, ke ŝi kondutas, kiel faras saĝaj virinoj.
 
 ”Li certe vivos,” diris Marit, ”sed memoru, baronino, ke estas nur pro la fraŭlino, ke mi helpas lin.”
 
@@ -1648,15 +1646,15 @@ En tiu tago oni faris nenion krom serĉi en Hedeby. Kvankam fraŭlino Spaak ĝem
 
 sufiĉe bone sciis, kiujn vestojn Adrian uzis, helpis ŝin, kaj baldaŭ ŝi venis al Marit kun granda vestovolvaĵo.
 
-Marit sternis la vestojn sur la kuireja tablo kaj zorge ekzamenis ĉiun pecon. Paron da malnovaj ŝuoj ŝi metis flanken, same paron da malgrandaj gantoj kaj ĉemizon. Dume ßi murmuris unutone kaj senĉese: ”Unu paro por la piedoj, unu paro por la manoj, unu por la korpo kaj unu por la kapo.”
+Marit sternis la vestojn sur la kuireja tablo kaj zorge ekzamenis ĉiun pecon. Paron da malnovaj ŝuoj ŝi metis flanken, same paron da malgrandaj gantoj kaj ĉemizon. Dume ŝi murmuris unutone kaj senĉese: ”Unu paro por la piedoj, unu paro por la manoj, unu por la korpo kaj unu por la kapo.”
 
-”Ni devas havi ion por la kapo,” ßi subite diris per sia ordinara voĉo, ”mi devas havi ion, kio estas varma kaj mola.”
+”Ni devas havi ion por la kapo,” ŝi subite diris per sia ordinara voĉo, ”mi devas havi ion, kio estas varma kaj mola.”
 
-La fraŭlino montris al ßi la ĉapelojn kaj la kaskedojn, kiujn ßi trovis.
+La fraŭlino montris al ŝi la ĉapelojn kaj la kaskedojn, kiujn ŝi trovis.
 
 ”Ne, devas esti io varma kaj mola,” diris Marit. ”ĉu barono Adrian ne havis pintan trikĉapon kiel aliaj knaboj ?”
 
-La fraŭlino estis preta diri, ke ßi ne vidis tian, sed la kuireja servistino antaŭvenis ŝin.
+La fraŭlino estis preta diri, ke ŝi ne vidis tian, sed la kuireja servistino antaŭvenis ŝin.
 
 ”Ni ja trovis lian malnovan trikĉapon antaŭtagmeze tie sur la breto, sed la fraŭlino prenis ĝin de ni.”
 
@@ -1685,17 +1683,17 @@ Post tio ŝi foriris.
 
 Fraŭlino Spaak iris en la tombejon iom post la deka vespere. ŝi kunprenis la volvaĵon de Marit, sed cetere estis nur sen-cela vago. Kiel ŝi enigu la objektojn en la tombon de la generalo, tion ŝi tute ne sciis.
 
-Barono Löwensköld revenis kune kun la kuracisto tuj post la foriro de Marit, kaj la fraŭlino esperis, ke la kuracisto povos reveki Adrian sen plua agado de ßi por la afero. Sed la kuracisto tuj deklaris, ke li povas nenion fari. Li diris, ke al la juna viro restas nur kelkaj horoj por vivi.
+Barono Löwensköld revenis kune kun la kuracisto tuj post la foriro de Marit, kaj la fraŭlino esperis, ke la kuracisto povos reveki Adrian sen plua agado de ŝi por la afero. Sed la kuracisto tuj deklaris, ke li povas nenion fari. Li diris, ke al la juna viro restas nur kelkaj horoj por vivi.
 
 Tiam fraŭlino Spaak prenis la volvaĵon sub la brakon kaj foriris. ŝi sciis, ke estas absolute neeble persvadi baronon Lö-
 
 wensköld levigi la tomboplaton kaj malfermigi la masonfer-mitan tombon nur por enmeti kelkajn malnovajn vestopecojn de Adrian.
 
-Se ßi estus dirinta al li, kio vere troviĝas en la volvaĵo, li tuj estus reportinta ĝin al la vera posedanto, pri tio ßi estis certa, sed per tio ßi estus farinta perfidon kontraŭ Marit Eriksdotter.
+Se ŝi estus dirinta al li, kio vere troviĝas en la volvaĵo, li tuj estus reportinta ĝin al la vera posedanto, pri tio ŝi estis certa, sed per tio ŝi estus farinta perfidon kontraŭ Marit Eriksdotter.
 
 ŝi ne dubis, ke estis Marit, kiu iam venigis la ringon al Hedeby. Barono Adrian iam rakontis pri tio, ke Marit riparis lian ĉapon. Ne, la fraŭlino ne kuraĝis sciigi al la barono la faktan interrilaton de la afero.
 
-Poste ŝajnis strange eĉ al fraŭlino Spaak mem, ke ßi ne sentis timon en tiu vespero. Sed ŝi transgrimpis la malaltan tom-bejan muron kaj iris al la tombo de la familio Löwensköld pensante nur pri tio, kiamaniere ßi enigu la ringon.
+Poste ŝajnis strange eĉ al fraŭlino Spaak mem, ke ŝi ne sentis timon en tiu vespero. Sed ŝi transgrimpis la malaltan tom-bejan muron kaj iris al la tombo de la familio Löwensköld pensante nur pri tio, kiamaniere ŝi enigu la ringon.
 
 ŝi sidiĝis sur la tomboplaton kaj interplektis la fingrojn por preĝi. ”Se Dio ne helpos min nun,” ŝi pensis, la tombo estos malfermata ne por la ringo sed por iu, kiun mi eterne priplo-ros.”
 
@@ -1712,9 +1710,9 @@ orda kaj klara kiel nun. ŝi komprenis ke la musoj faris al si vojon en la tombo
 
 ŝi kuŝigis sin sur la teron, forŝiris pecon da herbaĵo, fori-gis iom de la mola tero kaj enmetis la brakon. ŝi povis sen malhelpo enigi ĝin profunden sed ne ĝis la muro. La brako ne sufiĉis.
 
-Nun ŝi rapide malligis la volvaĵon kaj elprenis la ĉapon. ŝi metis ĝin sur la ekstremon de la vergo kaj provis malrapide puŝi ĝin en la truon. Baldaŭ ĝi malaperis. Same malrapide kaj singarde ßi kondukis la vergon pli kaj pli profunden. Kiam preskaŭ la tuta vergo malaperis en la tero, ŝi subite eksentis, ke rapida ektiro forigas ĝin el ŝia mano. i profundiĝis en la truon kaj malaperis.
+Nun ŝi rapide malligis la volvaĵon kaj elprenis la ĉapon. ŝi metis ĝin sur la ekstremon de la vergo kaj provis malrapide puŝi ĝin en la truon. Baldaŭ ĝi malaperis. Same malrapide kaj singarde ŝi kondukis la vergon pli kaj pli profunden. Kiam preskaŭ la tuta vergo malaperis en la tero, ŝi subite eksentis, ke rapida ektiro forigas ĝin el ŝia mano. i profundiĝis en la truon kaj malaperis.
 
-Povus ja esti, ke ĝi falis nur pro sia propra pezo, sed ßi estis tute certa, ke ĝi estis tirata for de ŝi.
+Povus ja esti, ke ĝi falis nur pro sia propra pezo, sed ŝi estis tute certa, ke ĝi estis tirata for de ŝi.
 
 Kaj nun ŝi fine ektimis. ŝi prenis ĉion alian, kio estis en la volvaĵo, kaj metis ĝin en la truon, remetis teron kaj herbaĵon kiel eble plej bone kaj forkuris. ŝi ne iris eĉ unu paŝon sed kuris la tutan vojon al Hedeby.
 
@@ -1726,7 +1724,7 @@ Kiam ŝi venis en la korton, kaj la barono kaj la baronino staris sur la perono.
 
 ”Ne, li ne mortis,” diris la barono, ”sed diru unue, fraŭlino Spaak, kie vi estis?”
 
-La fraŭlino apenaŭ povis paroli pro spirmanko, sed ßi rakontis pri la komisio, kiun Marit donis al ŝi, kaj diris, ke ŝi
+La fraŭlino apenaŭ povis paroli pro spirmanko, sed ŝi rakontis pri la komisio, kiun Marit donis al ŝi, kaj diris, ke ŝi
 
 
 sukcesis konduki tra la mustruo almenaŭ unu el la objektoj en la tombovolbon.
@@ -1749,11 +1747,11 @@ La ekstazo, per kiu la junulo salutis ŝin, eble kaŭzis, ke la kompatinda fraŭ
 
 ”Estas ne nur mi, kiu dankas vin, estas ankaŭ iu alia.”
 
-Li montris al ßi medalionon, kiun li portis ĉe la kolo. Fraŭlino Spaak neklare distingis portreton de junulino.
+Li montris al ŝi medalionon, kiun li portis ĉe la kolo. Fraŭlino Spaak neklare distingis portreton de junulino.
 
-”Vi estas la unua krom la gepatroj, kiu ekscias tion,” li diris. ”Kiam ßi post kelkaj semajnoj venos al Hedeby, ßi dankos vin ankoraŭ pli bone, ol mi povas.”
+”Vi estas la unua krom la gepatroj, kiu ekscias tion,” li diris. ”Kiam ŝi post kelkaj semajnoj venos al Hedeby, ŝi dankos vin ankoraŭ pli bone, ol mi povas.”
 
-Kaj fraŭlino Spaak genufleksis antaŭ la juna barono, por esprimi sian dankon pro la konfido. ŝi deziris diri al li, ke ßi ne intencas resti en Hedeby por akcepti lian fianĉinon. Sed ŝi
+Kaj fraŭlino Spaak genufleksis antaŭ la juna barono, por esprimi sian dankon pro la konfido. ŝi deziris diri al li, ke ŝi ne intencas resti en Hedeby por akcepti lian fianĉinon. Sed ŝi
 
 
 sukcesis bridi sin. Malriĉa knabino ne povas facilanime forlasi bonan oficon.

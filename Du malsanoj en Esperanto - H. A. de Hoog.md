@@ -244,10 +244,7 @@ Oni aŭdis muzikon en tia maniero kiel ĝi plej plaĉis al la
 
 plenumantoj. (Fab. de And. III 50.)
 
-La manieron kiel konduti en bona societo, li neniam eller-
-
-
-Tio estas bona ekzemplo kiel oni devas agi por havi sukceson.
+La manieron kiel konduti en bona societo, li neniam ellernis. Tio estas bona ekzemplo kiel oni devas agi por havi sukceson.
 
 Li donis al mi klarigon kiel li venkis la malfacilaĵojn.
 
@@ -388,12 +385,8 @@ nuancoj havas formon tute difinitan kaj precizan” (Let. de Z.
 
 Mi scias ke la ”Londona Biblio” ne havas precize la originalan Zamenhofan tekston, sed komparante grandajn partojn de tiu biblio kun la originala teksto, mi trovis ke la ŝanĝoj de la Londona komitato nenie koncernis la t.n. tabelvortojn.
 
-Ankaŭ la teksto de ”Fabeloj” estas, post la morto de Za-
-
+Ankaŭ la teksto de ”Fabeloj” estas, post la morto de Zamenhof, korektita, sed ankaŭ rilate tiun libron mi kuraĝas
 * Poste mi plivastigis mian esploron je ĉiuj verkoj de Zamenhof kaj venis al la samaj konkludoj. kuraĝas akcepti ke oni lasis la ”korelativojn” netuŝita.
-
-
-menhof, korektita, sed ankaŭ rilate tiun libron mi kuraĝas
 
 akcepti ke oni lasis la ”korelativojn” netuŝitaj!
 
@@ -2028,9 +2021,7 @@ ia ŝanceliĝado inter adverbo kaj adjektivo. Kelkaj gramatikistoj provis klarig
 
 Tiu ”neŭtra adjektivo” povas ankaŭ roli kiel adverbo (Plena Gr. §196). Nu, mi neniam kontestos ke Zamenhof estis elmetita al fortaj influoj de sia patrina lingvo, tamen mi kredas ke en ĉi tiu kazo la radikoj iras pli profunden. Nome: la predikativo havas logike kaj psikologi(k)e mezan pozicion inter la epitetoj kaj la adjektoj, alivorte ĝi estas duonadjektiva, duon-adverba.
 
-La ruslingva ”neŭtra adjektivo” estas nur la ekstera manifestiĝo de tiu lingvistika ”leĝo”. Anstataŭ imputi la Zamenhofan ”ŝanceliĝadon” al la rusa lingvo, estas multe pli bone rekoni ke Zamenhof lasis sin influi de tiu sama lingvistika leĝo kiu en la rusa lingvo trovis sian eksteran stampon en la ”neŭ-
-
-tra adjektivo”. Ni ja vidas similajn fenomenojn en ne-slavaj
+La ruslingva ”neŭtra adjektivo” estas nur la ekstera manifestiĝo de tiu lingvistika ”leĝo”. Anstataŭ imputi la Zamenhofan ”ŝanceliĝadon” al la rusa lingvo, estas multe pli bone rekoni ke Zamenhof lasis sin influi de tiu sama lingvistika leĝo kiu en la rusa lingvo trovis sian eksteran stampon en la ”neŭtra adjektivo”. Ni ja vidas similajn fenomenojn en ne-slavaj
 
 lingvoj.
 
@@ -3447,7 +3438,7 @@ trovas novan argumenton: ”Zamenhof verŝajne lasis sin influi de sia propra li
 
 Oni tamen estu singarda kaj ne saltu al tro baldaŭaj konkludoj! Se iu lingva fenomeno estas tiel ĝenerala, tiel disvastiĝinta, ke ni trovas ĝin en lingvoj de tre malproksima parenceco, ni povas esti preskaŭ certaj ke iu ĝenerala ”lingvistika leĝo” troviĝas ĉe la radiko, el kiu tiu fenomeno kreskas.
 
-La lingvoj naturaj ja ne estas tieląosaj kuiraĵoj, kiel oni
+La lingvoj naturaj ja ne estas tielĥosaj kuiraĵoj, kiel oni
 
 kelkfoje volas kredigi al ni.
 
@@ -3459,13 +3450,13 @@ La vorto devenas de la latina vorto gradus, kies signifo
 
 estas paŝo, kaj pli speciale paŝo sur ŝtuparo, do ŝtupo.
 
-Kun tiu originala signifo ĝi troviĝas tre verŝajne en 2 Reĝoj 20: 9, en la rakonto pri la malsaneco de la reĝo ˘izkija.
+Kun tiu originala signifo ĝi troviĝas tre verŝajne en 2 Reĝoj 20: 9, en la rakonto pri la malsaneco de la reĝo Ĥizkija.
 
 Atentu speciale la vorton malsupriĝis en 2 Reĝ. 20: 11 kaj en
 
 Jesaja 38: 8.
 
-La sunhorloĝo de Aąz havis plej verŝajne ŝtuparan formon, kaj sur la ŝtupoj la ombro iris malsupren.
+La sunhorloĝo de Aĥz havis plej verŝajne ŝtuparan formon, kaj sur la ŝtupoj la ombro iris malsupren.
 
 Duan fojon ni trovas ĝin en la surskribo super la Psalmoj
 
@@ -3477,7 +3468,7 @@ Duan fojon ni trovas ĝin en la surskribo super la Psalmoj
 
 Unu el la plej akcepteblaj ekzegezoj klarigas tiun surskribon jene: Tiuj psalmoj estis kantataj de levidaj kaj pastraj
 
-˛oroj, en la templo de Jerusalem okaze de la grandaj festoj,
+ĥoroj, en la templo de Jerusalem okaze de la grandaj festoj,
 
 kaj dum la kantado oni supreniris la ŝtuparon al la templo,
 
@@ -4213,9 +4204,7 @@ ekzemplon ni trovas en Let. de Zam. II 202, eĉ kun parafrazo de Zamenhof mem:
 
 §97
 
-La vorto kiom en sia limiga funkcio ĉiam troviĝas ĉe la komeneo de limigaj subpropozicioj. (Inter krampoj: Kial tiuj propozicioj ne estas menciitaj en Plena Gramatiko?) Tiuj kiomoj do ĉiam havas konjunkcian funkcion. Ekzistas nur unu ka-
-
-zo en kiu tiu kiom ne estas sekvata de kompleta frazo, nome
+La vorto kiom en sia limiga funkcio ĉiam troviĝas ĉe la komeneo de limigaj subpropozicioj. (Inter krampoj: Kial tiuj propozicioj ne estas menciitaj en Plena Gramatiko?) Tiuj kiomoj do ĉiam havas konjunkcian funkcion. Ekzistas nur unu kazo en kiu tiu kiom ne estas sekvata de kompleta frazo, nome
 
 en la esprimo: kiom eble.
 
@@ -4530,7 +4519,7 @@ la tridekses sinjoroj urbaj delegitoj. (Fab. II, 117)
 
 (O. V. 40)
 
-3. La rusa soldato, mortigante ˛inan soldaton, scias tre bone
+3. La rusa soldato, mortigante ĥinan soldaton, scias tre bone
 
 ke tiu ĉi lasta neniam farus al li tiom da malbono kiom lia
 
@@ -4657,7 +4646,7 @@ vidas precipe du motivojn:
 
 kiuj signifas ion mezureblan. Ekz.: Oni povas demandi ”Kiom
 
-pli alta estas la katedrala turo de Strasburgo ol tiu de Utre˛t?”
+pli alta estas la katedrala turo de Strasburgo ol tiu de Utreĥt?”
 
 kaj ricevos la respondoll: ”i estas 32 metrojn pli alta”.
 
@@ -4969,7 +4958,7 @@ apartan gradespriman korelativo-serion. Tio estu kaŭzo por
 
 granda ĝojo, ĉar — se ĝi ekzistus — neniu scius ĝin uzi korekte, kaj la malfeliĉuloj, kiuj turmentus sin por tamen fari tion, sentus sin katenitaj kaj kaptitaj kvazaŭ en la metala strikt-vesto por mensmalsanuloj.
 
-Ne estasąosa senreguleco en la Zamenhofa uzado de iel
+Ne estasĥosa senreguleco en la Zamenhofa uzado de iel
 
 kaj iom-vortoj. Kiu asertas tion, tiu ne donis al si la penon esplori la aferojn.
 

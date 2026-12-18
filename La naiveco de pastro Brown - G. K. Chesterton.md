@@ -288,7 +288,7 @@ La krimkolosulo kliniĝis super la kampara pastreto kun ia subita intereso.
 ”Nu, estis tiel ĉi,” diris la malgranda pastro, parolante same simple. ”Mi reiris al tiu sukeraĵbutiko kaj demandis ĉu mi postlasis pakaĵon kaj donis al ili adreson okaze ke ĝi troviĝos. Nu, mi sciis, ke tion mi ne faris, sed kiam mi denove foriris mi efektive postlasis ĝin. Do, anstataŭ kursekvi min kun tiu granvalora pakaĵo ili sendis ĝin rekte al amiko mia en Westminster.” Tiam li aldonis iomete malgaje, ”tion mi ankaŭ lernis de kompatindulo en Hartlepool.
 
 
-Li tiel faris pri la mansaketoj, kiujn li ŝtelis ĉe stacidomoj, sed li estas en monaęjo nuntempe. Ho, oni lernas, kompreneble,” li aldonis, denove frotante la kapon kun tia sama energia bedaŭresprimo. ”Ni ne povas eviti esti pastroj. Homoj venas kaj diras al ni ĉi tiajn aferojn.”
+Li tiel faris pri la mansaketoj, kiujn li ŝtelis ĉe stacidomoj, sed li estas en monaĥjo nuntempe. Ho, oni lernas, kompreneble,” li aldonis, denove frotante la kapon kun tia sama energia bedaŭresprimo. ”Ni ne povas eviti esti pastroj. Homoj venas kaj diras al ni ĉi tiajn aferojn.”
 
 Flambeau elŝiris brunpaperan pakaĵon el sia interna poŝo kaj disŝiris ĝin. i enhavis nenion krom papero kaj plumbaj stangetoj.
 
@@ -388,7 +388,7 @@ La kuracisto kliniĝis ĝis la kadavro. ”Li ne tute malvarmiĝis, tamen li ja 
 
 Ili zorge levis lin iomete el la herbo, kaj ĉia dubo pri lia senviveco tuj malaperis en terura maniero. La kapo defalis. i estis tute detranĉita de la korpo; kiu ajn tranĉis la gorĝon tratranĉis ankaŭ la kolon. Eĉ Valentin estis iomete ŝokigata. ”Li nepre estis forta kiel gorilo,” li murmuris.
 
-Kvankam li kutimis vidi tiajn anatomiajn teruraĵojn, ne estis sen ektremo, ke D-ro Simon levis la kapon. i estis iomete hakita ĉir-kaŭ la kolo kaj makzelo, sed la vizaĝo estis preskaŭ sendifekta. Estis peza, flava vizaĝo, samtempe enfalinta kaj ŝvelinta, kun alcipitra nazo kaj dikaj palpebroj, la vizaĝo de malbona roma imperiestro, eble ankaŭ de ˛ina imperiestro. ĉiu ŝajne rigardis ĝin tra la sensentaj okuloj de nesciado. Nenio plu estis rimarkebla, krom, ke dum ili levis la korpon ili vidis sube la blankan briladon de vespera ĉemizo kaj la ruĝan brilon de sango. Kiel D-ro Simon asertis, la viro ja ne estis unu el la invititoj. Tamen li estis kredeble peninta aliĝi, ĉar li alvenis taŭge vestita.
+Kvankam li kutimis vidi tiajn anatomiajn teruraĵojn, ne estis sen ektremo, ke D-ro Simon levis la kapon. i estis iomete hakita ĉir-kaŭ la kolo kaj makzelo, sed la vizaĝo estis preskaŭ sendifekta. Estis peza, flava vizaĝo, samtempe enfalinta kaj ŝvelinta, kun alcipitra nazo kaj dikaj palpebroj, la vizaĝo de malbona roma imperiestro, eble ankaŭ de ĥina imperiestro. ĉiu ŝajne rigardis ĝin tra la sensentaj okuloj de nesciado. Nenio plu estis rimarkebla, krom, ke dum ili levis la korpon ili vidis sube la blankan briladon de vespera ĉemizo kaj la ruĝan brilon de sango. Kiel D-ro Simon asertis, la viro ja ne estis unu el la invititoj. Tamen li estis kredeble peninta aliĝi, ĉar li alvenis taŭge vestita.
 
 Valentin surgenuiĝis, kaj kun la manoj surtere ekzamenis kun sia plena metodeca atento la ĉirkaŭan herbon kaj teron; tion farante li estis helpata malpli lerte de la kuracisto kaj de la angla lordo je maniero tute fuŝa. Nenio rezultis de ilia rampado, krom kelkaj branĉetoj tre mallonge rompitaj aŭ tranĉitaj, kiujn Valentin ekzamenis kaj tuj forĵetis.
 
@@ -710,7 +710,7 @@ La senpacienca Simon malleviĝis en apud-pordan seĝon kaj diris sen troaj vorto
 
 ĝuste tiun simplan malveraĵon kiun vi ja supozis. Tio estis farita por ke vi supozu, kiel memevidente, ke la kapo apartenas al la korpo.”
 
-La limo de la intelekto, kie kreiĝis ĉiuj monstroj, ekvivis terure en la gaela O’Brien. Li sentis laąosan ĉeeston de ĉiuj ĉeval-viroj kaj fiŝ-virinoj, kiujn naskis la nenatura imago de homoj. Voĉo, pli antikva ol liaj praavoj, ŝajne ne diradis en lian orelon; ”Ne eniru en la monstran ĝardenon kie kreskas la arbo kun duobla frukto. Gardu vntraŭ la malbenita ĝardeno kie mortis la viro kun du kapoj.” Tamen, dum ĉi tiuj hontindaj simbolaj formoj transpasis la antikvan spegulon de lia irlanda animo, lia francigita intelekto estis tute vigla kaj li observis la strangan pastron tiel atente kaj nek-redeme kiel la aliaj.
+La limo de la intelekto, kie kreiĝis ĉiuj monstroj, ekvivis terure en la gaela O’Brien. Li sentis laĥosan ĉeeston de ĉiuj ĉeval-viroj kaj fiŝ-virinoj, kiujn naskis la nenatura imago de homoj. Voĉo, pli antikva ol liaj praavoj, ŝajne ne diradis en lian orelon; ”Ne eniru en la monstran ĝardenon kie kreskas la arbo kun duobla frukto. Gardu vntraŭ la malbenita ĝardeno kie mortis la viro kun du kapoj.” Tamen, dum ĉi tiuj hontindaj simbolaj formoj transpasis la antikvan spegulon de lia irlanda animo, lia francigita intelekto estis tute vigla kaj li observis la strangan pastron tiel atente kaj nek-redeme kiel la aliaj.
 
 
 Pastro Brown estis sin fine ĉirkaŭenturninta kaj staris ĉe la fenestro, la viazaĝo en mallumaj ombroj, sed eĉ en tiu ombro ili povis vidi, ke ĝi estas pala kiel cindroj. Tamen li parolis tute prudente, kvazaŭ ne ekzistas subĉiele iaj gaelaj animoj.
@@ -775,7 +775,7 @@ Ekstere la piedfrapoj, je ia ajn aparta momento estis tiaj, kiajn oni atendus a�
 
 havi pli malgrandan kaŭzon por suspekti ion nekutiman. Tamen ĉi tiuj piedfrapoj estis tiel strangaj, ke oni ne povis certiĝi pri ili, ĉu ili estas kutimaj aŭ nekutimaj. Pastro Brown imitis ilin per fingro sur la tabla rando, kiel homo kiu provas lerni arion sur la fortepiano.
 
-Unue ekaŭdiĝis longa fluo da rapidaj frapetoj, kiajn farus malpeza viro gajnanta marŝkonkurson. ĉe iu loko ili ĉesis kaj fariĝis ia malrapida svinganta batado, enhavanta malpli ol kvarono de la paŝoj sed daŭranta proksimume tiom da tempo kiom antaŭe. Tuj kiam la fina eąnta bato mallaŭtiĝis for, denove ekaŭdiĝis la kurado aŭ ondetado de malpezaj kurantaj piedoj kaj tiam denove la falbruo de la pli peza marŝado. Estis sendube la samaj du botoj, parte pro tio (kiel ĵus dirita), ke krome estis neniaj sonoj en la domo, kaj parte pro tio, ke ili havis malgrandan tamen karakterizan knareton. Pastro Brown havis tian kapon, kia ne povas ne fari demandojn; kaj pro ĉi tiu ŝajne malgranda demando lia kapo preskaŭ disfendiĝis. Li estis vidinta homojn kurantaj por eksalti. Li estis vidinta homojn kurantaj por gliti. Sed pro kia subĉiela kialo kurus homo por marŝi?
+Unue ekaŭdiĝis longa fluo da rapidaj frapetoj, kiajn farus malpeza viro gajnanta marŝkonkurson. ĉe iu loko ili ĉesis kaj fariĝis ia malrapida svinganta batado, enhavanta malpli ol kvarono de la paŝoj sed daŭranta proksimume tiom da tempo kiom antaŭe. Tuj kiam la fina eĥnta bato mallaŭtiĝis for, denove ekaŭdiĝis la kurado aŭ ondetado de malpezaj kurantaj piedoj kaj tiam denove la falbruo de la pli peza marŝado. Estis sendube la samaj du botoj, parte pro tio (kiel ĵus dirita), ke krome estis neniaj sonoj en la domo, kaj parte pro tio, ke ili havis malgrandan tamen karakterizan knareton. Pastro Brown havis tian kapon, kia ne povas ne fari demandojn; kaj pro ĉi tiu ŝajne malgranda demando lia kapo preskaŭ disfendiĝis. Li estis vidinta homojn kurantaj por eksalti. Li estis vidinta homojn kurantaj por gliti. Sed pro kia subĉiela kialo kurus homo por marŝi?
 
 Aŭ alie, kial li marŝus por kuri? Tamen nenia alia priskribo sufiĉus por la groteskaj movoj de ĉi tiu paro da nevideblaj kruroj. La viro aŭ marŝis tre rapide tra la unua duono de la koridoro por marŝi tre malrapide tra la dua duono; aŭ li marŝis tre malrapide tra unu parto por ĝui la ravon de rapida marŝado en la alia parto. Nek unu sol-vo nek la alia ŝajnis esti tro sagaca. Lia cerbo pli kaj pli mallumiĝis kiel ankaŭ lia ĉambro.
 
@@ -1000,7 +1000,7 @@ plenumo estu malsimpla. Tiel ekzemple en Hamleto, la groteskeco de la tombfosist
 
 ”Tamen,” diris la kolonelo leviĝante kaj sulkigante la brovojn dum li rigardis siajn botojn, ”Mi ne estas certa, ke mi komprenas.”
 
-”Kolonelo,” diris Pastro Brown, ”mi asertas, ke ĉi tiu aręanĝelo de aplombo, kiu ŝtelis viajn forkojn, tramarŝis ĉi tiun koridoron dudek fojojn en la lumego de ĉiuj lampoj, sub la rigardo de ĉies okuloj. Li ne sin kaŝis en mallumaj anguloj, kie suspektemo eble elserĉus lin. Li konstante movadis en la lumplenaj koridoroj, kaj kien ajn li iris, ŝajnis, ke li estas tie de rajto. Ne demandu kiel li aspektis; vi mem vidis lin ses aŭ sep fojojn hodiaŭ vespere. Vi atendis kun ĉiuj aliaj grandaj sinjoroj en la ripozejo tie, ĉe la alia fino de la koridoro, kaj pli malproksime estis la teraso. Kiam ajn li iris inter vin sinjorojn, li eniris kun la rapidega stilo de kelnero, la kapo
+”Kolonelo,” diris Pastro Brown, ”mi asertas, ke ĉi tiu arĥanĝelo de aplombo, kiu ŝtelis viajn forkojn, tramarŝis ĉi tiun koridoron dudek fojojn en la lumego de ĉiuj lampoj, sub la rigardo de ĉies okuloj. Li ne sin kaŝis en mallumaj anguloj, kie suspektemo eble elserĉus lin. Li konstante movadis en la lumplenaj koridoroj, kaj kien ajn li iris, ŝajnis, ke li estas tie de rajto. Ne demandu kiel li aspektis; vi mem vidis lin ses aŭ sep fojojn hodiaŭ vespere. Vi atendis kun ĉiuj aliaj grandaj sinjoroj en la ripozejo tie, ĉe la alia fino de la koridoro, kaj pli malproksime estis la teraso. Kiam ajn li iris inter vin sinjorojn, li eniris kun la rapidega stilo de kelnero, la kapo
 
 
 klinita, tuko kiel flago kaj piedoj kurantaj. Li kuregis sur la terason, faris ion pri la tablotuko kaj reen kuregis al la kabineto kaj la ser-vistejoj. Sed kiam la vesteja komizo kaj la kelneroj vidis lin, li estis fariĝinta alia viro, en ĉiu colo de sia talio, en ĉiu instinkta gesto. Li paŝis inter la servistoj kun tia malatentema aplombo kian ili ĉiuj estis vidintaj ĉe siaj patronoj. Al ili estis nenia nova okazaĵo, ke granda sinjoro, unu el la manĝontoj, trapasis ĉiujn partojn de la domo kiel besto en la bestarejo; ili sciis nenion, kio estas pli karakteriza de mondumanaj ol la kutimo iri kien ajn ili volas. Kiam li estis grandioze enuigita de la trapaŝado tra tiu koridoro, li sin turnis kaj reen iris preter la kabineto; en la ombroj de la arkaĵo iom pli malproksime li estis ŝanĝita kvazaŭ de sorĉa frapo, kaj rapidis antaŭen ankoraŭ unufoje inter la Dek Du Fiŝkaptistojn, komplezega servisto. Kial la sinjoroj rimarku novan kelneron? Kial la kelneroj suspek-tu unuagradan sinjoron? Foje li faris la plej aplombajn ruzojn. En la privata ĉambro de la posedanto li verve petis sifonon da sodakvo, dirante, ke li havas soifon. Li bonhumore diris, ke li mem portos ĝin, kaj li tion faris; li portis ĝin rapide kaj senerare inter vin ĉiujn, kelnero kun memevidenta tasko. Kompreneble tio ne povis longe daŭri, sed necesis nur daŭrigi ĝin ĝis la fiŝservico.
@@ -1180,7 +1180,7 @@ Pastron Brown. kiu ĝin portis pacience kaj eĉ eltrovis iun privatan manieron p
 
 ”Mi deziras, ke vi povu esti la arlekeno,” ŝi diris, kaj lasis svingiĝantaj la kolbasojn.
 
-Pastro Brown, kvankam li jam sciis ĉiujn detalojn faritajn malantaŭ la scenejo kaj eĉ estis elvokinta aplaŭdon pro sia transformigo de kapkuseno al pantomima bebo, antaŭeneris kaj sidiĝis inter la aŭskultantaro tute kun la serioza atendemeco de infano ĉe ĝia unua teatraĵprezento. La aŭskultantoj estis malmultnombraj geparencoj, unu aŭ du lokaj amikoj kaj la servistoj; Sir Leopold sidis en la plej antaŭa seĝo, lia larĝa kaj ankoraŭ peltkolumita figuro grandmezure barante la vidadon de la malgranda klerikulo malantaŭ li; estas tamen neniam decidite de artaj kleruloj ĉu la klerikulo multe perdis pro tio. La pantomimo estis tute ˛oasa, kvankam ne malestiminda; trakuris tra ĝi furiozo improvizada, kiu devenis precipe de Crook la klaŭno. Kutime li estis klera viro kaj tiun vesperon inspiris lin tumultema ĉioscio malsaĝeco pli saĝa ol la mondo, kia venas al junulo kiu estas ekvidinta dum momento iun vizaĝ-esprimon ĉe iu vizaĝo.
+Pastro Brown, kvankam li jam sciis ĉiujn detalojn faritajn malantaŭ la scenejo kaj eĉ estis elvokinta aplaŭdon pro sia transformigo de kapkuseno al pantomima bebo, antaŭeneris kaj sidiĝis inter la aŭskultantaro tute kun la serioza atendemeco de infano ĉe ĝia unua teatraĵprezento. La aŭskultantoj estis malmultnombraj geparencoj, unu aŭ du lokaj amikoj kaj la servistoj; Sir Leopold sidis en la plej antaŭa seĝo, lia larĝa kaj ankoraŭ peltkolumita figuro grandmezure barante la vidadon de la malgranda klerikulo malantaŭ li; estas tamen neniam decidite de artaj kleruloj ĉu la klerikulo multe perdis pro tio. La pantomimo estis tute ĥoasa, kvankam ne malestiminda; trakuris tra ĝi furiozo improvizada, kiu devenis precipe de Crook la klaŭno. Kutime li estis klera viro kaj tiun vesperon inspiris lin tumultema ĉioscio malsaĝeco pli saĝa ol la mondo, kia venas al junulo kiu estas ekvidinta dum momento iun vizaĝ-esprimon ĉe iu vizaĝo.
 
 Li estis supozeble la klaŭno sed ŝajne li vere estis preskaŭ ĉio krome, la verkisto (se verkisto estis), la sufloro, la scenpentristo, la scenmovisto, kaj antaŭ ĉio ajn la orkestro. De tempo al tempo dum tiu monstra prezentado li sin ĵetis kontraŭ la fortepianon kaj elfrapis iun popularan arion egale sensencan kaj taŭgan.
 
@@ -1704,20 +1704,20 @@ Li prenis unu el la kandeloj, ekbruligis ĝin zorge; revenis, kaj enŝovis ĝin 
 
 ”Dua ero. Multege da senuja flartabako, ne konservata en korno aŭ eĉ en saketo, sed kuŝanta po amasetoj sur la kamentabuloj, sur la bufedo, sur la piano, ĉie. ŝajnas, ke la maljuna sinjoro ne volis sin ĝeni por levi kovrilon aŭ serĉi en skatoleto.
 
-”Tria ero. Jen kaj jen en la domo strangaj amasetoj da malgran-degaj pecoj el metalo, kelkaj kiel ŝtalaj risortoj kaj kelkaj kiel mikroskopaj radoj. Tute kvazaŭ iu estus dismetinta ian meąnikan lu-dilon.
+”Tria ero. Jen kaj jen en la domo strangaj amasetoj da malgran-degaj pecoj el metalo, kelkaj kiel ŝtalaj risortoj kaj kelkaj kiel mikroskopaj radoj. Tute kvazaŭ iu estus dismetinta ian meĥnikan lu-dilon.
 
 ”Kvara ero. La vakskandeloj, kiuj estas fiksitaj en la botelojn ĉar nenio alia troviĝis por teni ilin. Nu, mi deziras, ke vi rimarku kiom pli stranga ĉio tio ĉi estas, ol io ajn kion ni atendis. Por la centra
 
 
-enigmo ni estis pretaj; ni ĉiuj konstatis de la unua ekrigardo, ke ne ĉio ĝuste fartis ĉe la lasta lordo. Ni venis tien ĉi por eltrovi ĉu li vere loĝis tie ĉi, ĉu li vere mortis tie ĉi, ĉu tiu ruĝhara timigulo, kiu intermiksiĝis kun ties enterigo intermiksiĝis ankaŭ kun ties morto. Sed supozu pri tio ĉi la plej malbonan, la plej aĉan aŭ melodraman sol-von, laŭ via deziro. Hipotezu, ke la servisto efektive mortigis la mastron, aŭ hipotezu, ke la mastro efektive ne estas mortinta, aŭ hipotezu, ke la mastro estas alivestita kiel la servanto, aŭ hipotezu, ke la servisto estas enterigita anstataŭ la mastro; elpensu kian ajn Wilkie Collins-tragedion kiel plaĉas al vi, kaj ankoraŭ vi ne estus klariginta kandelon sen kandelingo, aŭ kial maljuneta sinjoro el bona familio kutimiĝis disŝuti flartabakon sur la pianon. La koraĵon de la afero ni povis bone imagi; nur la franĝoj estas misteraj. Per nenia granda streĉo de la imago povas kunligi la homa menso flartabakon kaj diamantojn kaj vakson kaj dismetitajn meąnikaĵojn.”
+enigmo ni estis pretaj; ni ĉiuj konstatis de la unua ekrigardo, ke ne ĉio ĝuste fartis ĉe la lasta lordo. Ni venis tien ĉi por eltrovi ĉu li vere loĝis tie ĉi, ĉu li vere mortis tie ĉi, ĉu tiu ruĝhara timigulo, kiu intermiksiĝis kun ties enterigo intermiksiĝis ankaŭ kun ties morto. Sed supozu pri tio ĉi la plej malbonan, la plej aĉan aŭ melodraman sol-von, laŭ via deziro. Hipotezu, ke la servisto efektive mortigis la mastron, aŭ hipotezu, ke la mastro efektive ne estas mortinta, aŭ hipotezu, ke la mastro estas alivestita kiel la servanto, aŭ hipotezu, ke la servisto estas enterigita anstataŭ la mastro; elpensu kian ajn Wilkie Collins-tragedion kiel plaĉas al vi, kaj ankoraŭ vi ne estus klariginta kandelon sen kandelingo, aŭ kial maljuneta sinjoro el bona familio kutimiĝis disŝuti flartabakon sur la pianon. La koraĵon de la afero ni povis bone imagi; nur la franĝoj estas misteraj. Per nenia granda streĉo de la imago povas kunligi la homa menso flartabakon kaj diamantojn kaj vakson kaj dismetitajn meĥnikaĵojn.”
 
 ”Mi kredas, ke mi vidas la interligon,” diris la pastro. ”Tiu ĉi Glengyle malamis eĉ freneze la Francan Revolucion. Li estis entu-ziasmulo pri l’ancien régime kaj li estis penanta plene travivi denove la familian vivon de la lastaj Bourbon’oj. Li havis flartabakon ĉar
 
-ĝi estis dekokjarcenta luksaĵo; vakskandelojn, ĉar ili estis dekokjar-centaj lumigiloj; la meąnismaj pecoj da fero prezentas la seruristan kromokupon de Louis XVI; la diamantoj la diamantan kolĉenon de Marie Antoinette.”
+ĝi estis dekokjarcenta luksaĵo; vakskandelojn, ĉar ili estis dekokjar-centaj lumigiloj; la meĥnismaj pecoj da fero prezentas la seruristan kromokupon de Louis XVI; la diamantoj la diamantan kolĉenon de Marie Antoinette.”
 
 Ambaŭ aliaj viroj rigardegis lin per rondaj okuloj. ”Kia tute kromordinara ideo!” kriis Flambeau. ”ĉu vere vi kredas, ke tio estas la vero?”
 
-”Mi estas certa, ke ne,” respondis Pastro Brown, ”sed vi diris, ke neniu povas kunligi flartabakon kun diamantoj kaj meąnikaĵoj kaj kandeloj. Mi tuj klarigas tiun kunligon. La efektiva vero, mi estas certa, troviĝas multe pli profunde.”
+”Mi estas certa, ke ne,” respondis Pastro Brown, ”sed vi diris, ke neniu povas kunligi flartabakon kun diamantoj kaj meĥnikaĵoj kaj kandeloj. Mi tuj klarigas tiun kunligon. La efektiva vero, mi estas certa, troviĝas multe pli profunde.”
 
 
 Li paŭzis momenton kaj aŭskultis la ĝemadon de la vento ĉirkaŭ la turetoj. Tiam li diris, ”La mortinta Lordo Glengyle estis ŝtelisto.
@@ -1740,7 +1740,7 @@ Branĉo de rompita pinarbo vipiĝis forte pro la ventego kontraŭ la fenestro ma
 
 Dum la vento formortis en la plej malproksimaj pinarbaroj kvazaŭ mokade kun longedaŭra ululo, daŭrigis Pastro Brown, lia vizaĝo tute senemocia:
 
-”Mi nur proponis tion ĉar vi diris, ke oni ne povas kredinde kunligi flartabakon kun meąnikaĵoj aŭ kandelojn kun briloŝtonoj. Dek falsaj filozofoj taŭgas por klarigi la universon; dek falsaj teorioj taŭgas por klarigi la Kastelon Glengyle. Sed ni postulas la veran klari-gon pri la kastelo kaj la universo. ĉu tamen ne estas aliaj montraĵoj?”
+”Mi nur proponis tion ĉar vi diris, ke oni ne povas kredinde kunligi flartabakon kun meĥnikaĵoj aŭ kandelojn kun briloŝtonoj. Dek falsaj filozofoj taŭgas por klarigi la universon; dek falsaj teorioj taŭgas por klarigi la Kastelon Glengyle. Sed ni postulas la veran klari-gon pri la kastelo kaj la universo. ĉu tamen ne estas aliaj montraĵoj?”
 
 Craven ridis kaj Flambeau leviĝis ridetante kaj iris laŭlonge la flankon de la longa tablo.
 
@@ -1868,7 +1868,7 @@ Tiam post momenta meditado, li ekprenis la fosilon de Flambeau kaj dirante ”Ni
 
 ”Mia cerbo kaj tiu ĉi mondo ne agordiĝas; jen ĉio. Flartabako, difektitaj preĝlibroj kaj la internaĵoj de muzikoskatoloj—kio—.”
 
-Brown ekklinis malantaŭen la kapon, montrante sian perpleksi-tan brovon kaj frapis la tenilon de la fosilo kun netoleremo tute fremda al li. ”Ho, ne, ne, ne,” li kriis. ”ĉio tio estas videbla kiel lan-costango. Mi komprenis la flartabakon, la me˛ianikaĵojn, k.t.p., kiam mi unue malfermis la okulojn hodiaŭ matene. Kaj intertempe mi estas ĉion eldiskutinta kun maljuna Gow, la ĝardenisto, kiu estas nek tiel surda nek tiel stulta, kiel li ŝajnigas. ĉio pri la dismetitaj aĵoj estas en bona ordo. Mi eraris pri la ŝirita meslibro, ankaŭ; ne estas io malbona pri tio. Sed temas pri tiu ĉi lasta afero. Profani tombojn kaj forŝteli kapojn de mortintoj… nepre estas tio malbona. ĉu ne nepre temas pri nigra sorĉado rilate al tio? Tio ne akordiĝas kun la tute simpla historio pri la flartabako kaj la kandeloj.”
+Brown ekklinis malantaŭen la kapon, montrante sian perpleksi-tan brovon kaj frapis la tenilon de la fosilo kun netoleremo tute fremda al li. ”Ho, ne, ne, ne,” li kriis. ”ĉio tio estas videbla kiel lan-costango. Mi komprenis la flartabakon, la meĥianikaĵojn, k.t.p., kiam mi unue malfermis la okulojn hodiaŭ matene. Kaj intertempe mi estas ĉion eldiskutinta kun maljuna Gow, la ĝardenisto, kiu estas nek tiel surda nek tiel stulta, kiel li ŝajnigas. ĉio pri la dismetitaj aĵoj estas en bona ordo. Mi eraris pri la ŝirita meslibro, ankaŭ; ne estas io malbona pri tio. Sed temas pri tiu ĉi lasta afero. Profani tombojn kaj forŝteli kapojn de mortintoj… nepre estas tio malbona. ĉu ne nepre temas pri nigra sorĉado rilate al tio? Tio ne akordiĝas kun la tute simpla historio pri la flartabako kaj la kandeloj.”
 
 Kaj denove paŝante tien kaj reen li fumadis malserene.
 
@@ -1932,7 +1932,7 @@ La tuta domo estis konstruita en la formo de litero T sed temis pri T kun tre lo
 Leonard Quinton, la poeto, mem estis tre zorge aranĝinta tiun ĉi efekton; kaj estas dube ĉu li tiel bone esprimis sian personecon per iu ajn el siaj poemoj. Li estis viro, kiu trinkis kaj sin banis en
 
 
-koloroj kiu satigis sian avidon al koloro neglektante formon. . . eĉ konvenajn formalaĵojn. Estis tio, kio tiel plene turnis lian geniecon al orienta arto kaj figurado; al tiuj konfuzigaj tapiŝoj aŭ blindigaj brodaĵoj, en kiuj ŝajne ĉiuj koloroj estas kunfalintaj en feliĉanąoson, havantaj nenion por simboligi aŭ instrui. Li estis provinta, eble ne kun plene arta sukceso sed kun agnoskita imago kaj elpenso-povo, verki eposojn kaj amrakontojn respegulantajn la tumulton de perfortema kaj eĉ kruela koloro; rakontoj pri tropikaj ĉieloj el flamanta oro aŭ el sangoruĝa kupro; pri orientaj herooj, kiuj rajdis kun dek-du-tavolaj turbanoj sur elefantoj pentritaj purpure aŭ pavover-de; pri gigantaj gemoj, kiujn porti ne povis cent nigruloj, sed kiuj briladis per antikvaj kaj strangkoloraj fajroj.
+koloroj kiu satigis sian avidon al koloro neglektante formon. . . eĉ konvenajn formalaĵojn. Estis tio, kio tiel plene turnis lian geniecon al orienta arto kaj figurado; al tiuj konfuzigaj tapiŝoj aŭ blindigaj brodaĵoj, en kiuj ŝajne ĉiuj koloroj estas kunfalintaj en feliĉanĥoson, havantaj nenion por simboligi aŭ instrui. Li estis provinta, eble ne kun plene arta sukceso sed kun agnoskita imago kaj elpenso-povo, verki eposojn kaj amrakontojn respegulantajn la tumulton de perfortema kaj eĉ kruela koloro; rakontoj pri tropikaj ĉieloj el flamanta oro aŭ el sangoruĝa kupro; pri orientaj herooj, kiuj rajdis kun dek-du-tavolaj turbanoj sur elefantoj pentritaj purpure aŭ pavover-de; pri gigantaj gemoj, kiujn porti ne povis cent nigruloj, sed kiuj briladis per antikvaj kaj strangkoloraj fajroj.
 
 Mallonge (por esprimi la aferon de pli ordinara vidpunkto), li multe pritraktis orientajn paradizojn, iomete pli malbonajn ol la plimulto da okcidentaj inferoj; orientajn monarkojn, kiujn eble ni nomus maniuloj; kaj orientajn gemojn, kiujn eble Bond Strata ju-velisto, (okaze ke cent ŝanceliĝantaj nigruloj ilin portus en lian butikon) ne taksus kiel veraj. Quinton estis ja geniulo, eĉ se mense malsana geniulo; kaj eĉ lia malsaneco montriĝis plimulte en lia vivo ol en liaj verkoj. Temperamente li estis malforta kaj vespeca kaj lia korpsaneco multe suferis pro orientaj eksperimentoj kun opio. Lia edzino… belega, laborema kaj efektive tro-laboranta virino… malaprobis la opion sed malaprobis multe pli multe vivantan hindan ermiton en blankaj kaj flavaj roboj, kiun gastigi dum tutaj monataj insistis ŝia edzo, Vergilon por gvidi tra la paradizoj kaj inferoj de la Oriento lian spiriton.
 
@@ -2627,11 +2627,11 @@ La pli aĝa komplezeme levis la brovojn, ”Timi al homoj?” li diris.
 ”La forĝisto estas la plej granda kaj forta viro en la limo de sesdek kilometroj de tie ĉi,” diris la pastro severe, ”efektive mi scias, ke vi estas nenia timemulo aŭ malfortulo, sed li povus ĵeti vin trans la muron.” Tio, estante vera, tuj frapis lin kaj lia vizaĝo malheliĝis kaj fariĝis minaca. Dum unu momento li staris peze, rikanante. Sed tre baldaŭ Kolonelo Bohun akiris denove sian propran kruelan bonhu-morecon kaj ekridis, montrante sub la flavaj lipharoj du kvazaŭ hundajn dentojn, ”Tiuokaze, mia kara Wilfred,” li diris tute senzorge, ”estas saĝoplena ideo, ke la lasta Bohunano estu parte vestita en
 
 
-armaĵo.” Kaj li demetis la strangan rondan verdkovritan ĉapelon, montrante, ke ĝi enhavas ŝtalan internaĵon. Wilfred efektive tuj rekonis ĝin kiel malpeza japana aŭ ˛ina kasko, deprenita de trofeo en la malnova familia salonego ”i estis la unua ĉapelo kiu venis al miaj manoj,” facile diris la frato kiel klarigo, ”ĉiam la plej proksima ĉapelo… kaj la plej proksima virino.”
+armaĵo.” Kaj li demetis la strangan rondan verdkovritan ĉapelon, montrante, ke ĝi enhavas ŝtalan internaĵon. Wilfred efektive tuj rekonis ĝin kiel malpeza japana aŭ ĥina kasko, deprenita de trofeo en la malnova familia salonego ”i estis la unua ĉapelo kiu venis al miaj manoj,” facile diris la frato kiel klarigo, ”ĉiam la plej proksima ĉapelo… kaj la plej proksima virino.”
 
 ”La forĝisto forestas en Greenford,” diris Wilfred trankvile, ”je kioma horo li revenos estas dube.”
 
-Tion dirinte li sin turnis, la kapo klinita, kaj eniris en la preĝejon, sin krucsignante kvazaŭ li volis forpeli de si malbonan spiriton. Li deziris forgesi tiun maldelikatecon en la malvarma duonlumo de siaj gotaj peristiloj; tamen tiun matenon estis destinite, ke liaj piaj praktikoj estu ĉiam interrompataj per malgrandaj surprizoj. Kiam li eniris la preĝejon, kutime malplena je tia horo, genuiĝanta figuro rapide leviĝis kaj venis al la hela taglumo de la pordego. Kiam la paroęstro ekvidis ĝin li haltis pro surprizo. ĉar la frumatena preĝanto estis neniu krom la vilaĝa idioto, nevo de l’forĝisto, kiu nek povis nek volis zorgi pri la preĝejo aŭ pri io ajn. Oni ĉiam nomis lin
+Tion dirinte li sin turnis, la kapo klinita, kaj eniris en la preĝejon, sin krucsignante kvazaŭ li volis forpeli de si malbonan spiriton. Li deziris forgesi tiun maldelikatecon en la malvarma duonlumo de siaj gotaj peristiloj; tamen tiun matenon estis destinite, ke liaj piaj praktikoj estu ĉiam interrompataj per malgrandaj surprizoj. Kiam li eniris la preĝejon, kutime malplena je tia horo, genuiĝanta figuro rapide leviĝis kaj venis al la hela taglumo de la pordego. Kiam la paroĥstro ekvidis ĝin li haltis pro surprizo. ĉar la frumatena preĝanto estis neniu krom la vilaĝa idioto, nevo de l’forĝisto, kiu nek povis nek volis zorgi pri la preĝejo aŭ pri io ajn. Oni ĉiam nomis lin
 
 ”Freneza Joĉjo”, ŝajne li havis nenian alian nomon; li estis nigreta, forta, malrekte sintenanta knabo, kun peza blanka vizaĝo, nigra hararo kaj la buŝo ĉiam malfermita. Kiam li preterpasis la pastron lia idiota vizaĝo montris neniun signon pri tio, kion li pripensas aŭ estas farinta. Antaŭe oni neniam rimarkis, ke li preĝas. Kiajn preĝojn li nun preĝis? Eksterordinarajn preĝojn sendube.
 
@@ -2780,7 +2780,7 @@ elparolis estis tiuj ĉi, ‘Neniu, krom idioto, elektus la malpezan martelon.�
 
 ”Jes,” diris la kuracisto. ”Nu, kion?”
 
-”Nu,” diris la paroęstro, ”efektive neniu krom idioto faris tion.”
+”Nu,” diris la paroĥstro, ”efektive neniu krom idioto faris tion.”
 
 La aliaj fikse rigardis lin, la okuloj tute kaptitaj kaj altenitaj. Li daŭrigis kun febra kaj kvazaŭ virina malkvieto.
 
@@ -2828,7 +2828,7 @@ Tiam vidinte ĉies timoplenajn okulojn turniĝi al lia edzino sur la benko, li m
 
 ”ĉu vi volas diri, Barnes,” eksonis la akra voĉo de la ŝuisto, ”ke la martelo per si mem suprensaltis kaj bategis lin?”
 
-”Ho, vi sinjoroj povas rigardadi kaj mokrideti,” kriis Simeon; ”vi pastroj kiuj diras dimanĉe al ni per kia silento la Sinjoro frapis Sanąribon. Mi kredas, ke Tiu, Kiu nevideble trapasas ĉiun domon defendis hodiaŭ la honoron de la mia, kaj mortfrapis la malpurigan-ton ĉe ĝia pordo. Mi kredas, ke la forto de tiu frapo estis la forto per kiu tertremoj okazas, kaj nenia malpli granda forto.”
+”Ho, vi sinjoroj povas rigardadi kaj mokrideti,” kriis Simeon; ”vi pastroj kiuj diras dimanĉe al ni per kia silento la Sinjoro frapis Sanĥribon. Mi kredas, ke Tiu, Kiu nevideble trapasas ĉiun domon defendis hodiaŭ la honoron de la mia, kaj mortfrapis la malpurigan-ton ĉe ĝia pordo. Mi kredas, ke la forto de tiu frapo estis la forto per kiu tertremoj okazas, kaj nenia malpli granda forto.”
 
 Wilfred diris per voĉo tute ne priskribebla; ”Mi mem konsilis al Norman, ke li sin gardu kontraŭ la fulmofajro.”
 
@@ -2910,7 +2910,7 @@ Bohun ŝanceliĝis reen ĝis la muro kaj rigardegis lin per terurplenaj okuloj.
 ”Kiel vi tiom scias?” li kriis, ”ĉu vi estas diablo?”
 
 
-”Mi estas homo,” serioze respondis Pastro Brown, ”kaj tial mi havas ĉiajn diablojn en la koro. Aŭskultu min,” li diris post mallonga paŭzo. ”Mi scias kion vi faris almenaŭ mi povas diveni la plej gravan parton. Kiam vi foriris de via frato, ektenis vin nemaljusta kolerego, tiel, ke vi eĉ prenis malgrandan martelon, duonintencante mortigi lin kun la malpureco sur liaj lipoj. Naŭzite, vi anstataŭe kaŝis ĝin sub via butonumita surtuto kaj rapidis en la preĝejon. Furioze vi preĝis en multaj lokoj, sub la anĝelfenestro sur la supra balkono, kaj sur balkono eĉ pli alta de kie vi povis vidi la ˛inan ĉapelon de la kolonelo, kiel la dorso de verda rampanta skarabo.
+”Mi estas homo,” serioze respondis Pastro Brown, ”kaj tial mi havas ĉiajn diablojn en la koro. Aŭskultu min,” li diris post mallonga paŭzo. ”Mi scias kion vi faris almenaŭ mi povas diveni la plej gravan parton. Kiam vi foriris de via frato, ektenis vin nemaljusta kolerego, tiel, ke vi eĉ prenis malgrandan martelon, duonintencante mortigi lin kun la malpureco sur liaj lipoj. Naŭzite, vi anstataŭe kaŝis ĝin sub via butonumita surtuto kaj rapidis en la preĝejon. Furioze vi preĝis en multaj lokoj, sub la anĝelfenestro sur la supra balkono, kaj sur balkono eĉ pli alta de kie vi povis vidi la ĥinan ĉapelon de la kolonelo, kiel la dorso de verda rampanta skarabo.
 
 Tiam io en via animo rompiĝis kaj vi faligis la fulmofajron de Dio.”
 
@@ -2961,7 +2961,7 @@ havis avidan kaj hokforman vizaĝon simile al la precize difinita rando de ia ba
 
 Estas miloj da tiaj laboremaj virinoj en la Londonaj oficejoj, sed ĉi tiuj estis interesaj pro ilia vera, pli ol ilia ŝajna stato.
 
-ĉar Pauline Stacey, la pliaĝa, estis fakte heredontino de blazono kaj duono de graflando, ankaŭ de granda riĉeco; antaŭ ol ia malvarma furiozeco (kian nur la moderna virino havas) aligis ŝin al tio, kio ŝiaopinie estas pli malmola kaj pli nobela vivmaniero, ŝi pasigis sian junecon en kasteloj kaj ĝardenoj. Efektive ŝi ne cedis sian monon; en tio estus romaneca aŭ monaą malzorgeco tute fremda al ŝia superrega utilismo. ŝi diris ĉiam, ke ŝi tenas siajn riĉaĵojn por almeti ilin al praktikaj sociaj aferoj. Per parto de ĝi ŝi starigis modelan skribmaŝinejon, iom ŝi disdonis al diversaj asocioj kaj movadoj por la antaŭenigo de socia laborado inter virinoj. Kiom Joan, ŝia fratino kaj kunlaboranto, partoprenis en ĉi tiu iomete proza idealismo neniu povis certiĝi. Tamen ŝi sekvis sian estrinon kun hundfidela amo, kiu iel estis pli alloga, kun ĝia eta tragediemo, ol la malcedema kaj viveca energio de ŝia pli aĝa fratino. Pauline Stacey havis neniun emon al tragedio; oni diris ke ŝi neas ĝian ekziston.
+ĉar Pauline Stacey, la pliaĝa, estis fakte heredontino de blazono kaj duono de graflando, ankaŭ de granda riĉeco; antaŭ ol ia malvarma furiozeco (kian nur la moderna virino havas) aligis ŝin al tio, kio ŝiaopinie estas pli malmola kaj pli nobela vivmaniero, ŝi pasigis sian junecon en kasteloj kaj ĝardenoj. Efektive ŝi ne cedis sian monon; en tio estus romaneca aŭ monaĥ malzorgeco tute fremda al ŝia superrega utilismo. ŝi diris ĉiam, ke ŝi tenas siajn riĉaĵojn por almeti ilin al praktikaj sociaj aferoj. Per parto de ĝi ŝi starigis modelan skribmaŝinejon, iom ŝi disdonis al diversaj asocioj kaj movadoj por la antaŭenigo de socia laborado inter virinoj. Kiom Joan, ŝia fratino kaj kunlaboranto, partoprenis en ĉi tiu iomete proza idealismo neniu povis certiĝi. Tamen ŝi sekvis sian estrinon kun hundfidela amo, kiu iel estis pli alloga, kun ĝia eta tragediemo, ol la malcedema kaj viveca energio de ŝia pli aĝa fratino. Pauline Stacey havis neniun emon al tragedio; oni diris ke ŝi neas ĝian ekziston.
 
 ŝia nefleksebla rapideco kaj malvarma malpacienco tre amuzis al Flambeau kiam por la unua fojo li eniris la ĉambraron. Li estis atendanta ekster la lifto en la enirejo la knabon, kiu kutime kondukis fremdulojn al la diversaj etaĝoj. Sed tiu ĉi brilokula falkino tute rifuzis toleri oficialan malrapidecon. Akre ŝi diris, ke ŝi ĉion scias pri la lifto kaj, ke ŝi ne dependas de knaboj… nek de viroj. Kvankam ŝiaj
 
@@ -2995,7 +2995,7 @@ malbona novaĵo, kiu estis des pli malbona ĉar neniu sciis kio estas.
 
 Du homoj restis senmove post la tumulta ekbruo; la bela apolona sacerdoto sur la balkono tie supre, kaj sub li la malbela sacerdoto de Kristo.
 
-Fine aperis en la pordo la altkreska figuro kaj titana energio de Flambeau, kaj superregis la amason. Kiel sireno laŭtege parolante li ordonis al iu venigi ˛irurgon, kaj dum li reiris en la malhelan kaj hompleniĝantan enirejon lia amiko Pastro Brown maltrude sekvis lin. Eĉ dum li trapuŝis sin tra la amaso li povis ankoraŭ aŭdi la belegan melodion kaj unutonecon de la sunsacerdoto ankoraŭ alvo-kanta la feliĉan dion, kiu estas la amiko de fontanoj kaj floroj.
+Fine aperis en la pordo la altkreska figuro kaj titana energio de Flambeau, kaj superregis la amason. Kiel sireno laŭtege parolante li ordonis al iu venigi ĥirurgon, kaj dum li reiris en la malhelan kaj hompleniĝantan enirejon lia amiko Pastro Brown maltrude sekvis lin. Eĉ dum li trapuŝis sin tra la amaso li povis ankoraŭ aŭdi la belegan melodion kaj unutonecon de la sunsacerdoto ankoraŭ alvo-kanta la feliĉan dion, kiu estas la amiko de fontanoj kaj floroj.
 
 Pastro Brown ektrovis Flambeau kaj seskelkajn aliajn ĉirkaŭstarantaj la enfermitan spacon en kiu kutime la lifto malsuprenvenis. Sed la lifto ne estis veninta. Io alia estis veninta; io kiu devus esti veninta per lifto. Dum la pasintaj kvar minutoj Flambeau estis rigardinta ĝin sternita tere; li vidis la elcerbitan kaj elsangadantan
 
@@ -3263,7 +3263,7 @@ Li estis trovita tie pendolante kun sia disrompita glavo ĉirkaŭ la kolo, post 
 
 Ili estis jam pasintaj multajn centojn da grizaj kaj fantomaj arbaj antaŭ ol la malalta pastro respondis. Tiam li mordetadis pripense la fingrojn kaj diris: ”La mistero do estas psikologia mistero, aŭ pli ĝuste ĝi estas la mistero de du psikologiaj. En tiu brazila afero du el la plej eminentaj viroj el moderna historio agis tute kontraŭe al siaj karakteroj. Ne forgesu, ke Olivier kaj St. Clare estis herooj—
 
-la malnova speco sendube; estis kiel la batalo inter Hektoro kaj A˛ilo. Kiel do vi opinius pri afero en kiu A˛ilo estas timema kaj Hektoro perfidema?”
+la malnova speco sendube; estis kiel la batalo inter Hektoro kaj Aĥilo. Kiel do vi opinius pri afero en kiu Aĥilo estas timema kaj Hektoro perfidema?”
 
 ”Daŭrigu,” diris la altulo senpacience dum la alia ankoraŭ unufoje mordetis la fingrojn.
 
@@ -3321,7 +3321,7 @@ Flambeau ekrigardis senespere al la luno ĵus alvokita; kaj de kie li staris unu
 
 ”Patro—patro,” kriis Flambeau kun franca gesto kaj eĉ pli rapide antaŭen paŝante, ”ĉu vi volas diri, ke ĝi estis pli malbona ol tio?”
 
-”Pli malbona ol tio,” diris la pastro kiel malgaja e˛o, kaj ili iris denove en la nigrajn klostrojn de la arbejo, kiu kuris tiam preter ili, kvazaŭ malluma teksaĵo el trunkoj en la malhelaj koridoroj de stranga sonĝo.
+”Pli malbona ol tio,” diris la pastro kiel malgaja eĥo, kaj ili iris denove en la nigrajn klostrojn de la arbejo, kiu kuris tiam preter ili, kvazaŭ malluma teksaĵo el trunkoj en la malhelaj koridoroj de stranga sonĝo.
 
 Ili estis baldaŭ en la plej kaŝitaj intestoj de la arbaro kaj palpadis apude kaj ĉirkaŭ si la kreskaĵojn, kiujn ili ne povis vidi. Tiam la pastro denove diris.
 
@@ -3445,7 +3445,7 @@ de glacio kiu brilis en la lunlumo. ”ĉu vi memoras, kiun Danto metis en la la
 
 ”La perfidintojn,” diris Flambeau kaj ektremis. Dum li ĉirkaŭen rigardis al la nehoma pejzaĝo el arboj, kun mokantaj kaj preskaŭ malĉastaj konturoj, li povis preskaŭ imagi al si ke li estas Danto, kaj la pastro kun la voĉo kiel rivereto estas ja iu Virgilo lndukanta tra lando de eternaj pekoj.
 
-La voĉo daŭrigis: ”Olivier, kiel vi scias, estis ki˛ota kaj ne permesis spionadon aŭ spionojn. Tio tamen estis farata, kiel ankaŭ multaj aliaj aferoj, sen lia scio. Prosperis al mia malnova amiko Espado tion fari; li estis la gaje vestita dando, kies hokforma nazo gajnis por li la nomon La Vulturo. Pozante kiel iu filantropo ĉe la fron-to, li palpeiris tra la angla militistaro, kaj fine li havis la fingrojn sur
+La voĉo daŭrigis: ”Olivier, kiel vi scias, estis kiĥota kaj ne permesis spionadon aŭ spionojn. Tio tamen estis farata, kiel ankaŭ multaj aliaj aferoj, sen lia scio. Prosperis al mia malnova amiko Espado tion fari; li estis la gaje vestita dando, kies hokforma nazo gajnis por li la nomon La Vulturo. Pozante kiel iu filantropo ĉe la fron-to, li palpeiris tra la angla militistaro, kaj fine li havis la fingrojn sur
 
 
 La vintra vojo kurbiĝis super eĝo kun kruelaj nigraj formoj ar-bustaj kaj densaĵoj en fenda frosto; sed Flambeau imagis, ke li vidas preter tio malklare la randon de aŭreolo, kiu estas nek stela nek luna lumo, sed tia fajro kian homoj faras. Li observadis ĝin dum la rakonto finiĝis.
@@ -3521,7 +3521,7 @@ La fama rakonto pri lia konvertiĝo estis konata sur la pli purita-naj podioj ka
 
 Li loĝis en la kampara limo de Hampstead en belega domo, alta sed ne larĝa, turo moderna kaj proza. La plej mallarĝa el ĝiaj mallarĝaj flankoj superstaris la krutan verdan deklivon de fervojo, kaj estis tremigata de preterpasantaj vagonaroj. Sir Aaron Armstrong, kiel li mem tumultvoĉe klarigis, havis neniujn nervojn. Sed se ofte la vagonaro konsternis la domon, en tiu mateno la afero estis ren-versata, kaj estis la domo kiu konsternis la vagonaron.
 
-La lokomotivo malrapidiĝis kaj haltis ĝuste preter tiu loko kie angulo de la domo elstaris sur la abrupta herbkovrita deklivo. La halto de la plejmultaj meąnikaj aferoj devas esti malrapida; sed la vivanta kaŭzo de tiu ĉi, estis tre rapida. Viro tute nigre vestita, eĉ (oni memoras) ĝis la terura detalo de nigraj gantoj, aperis sur la eĝo super la lokomotivo, kaj svingis la nigrajn manojn kiel ia nigra vent-muelilo. Tio ĉi per si mem apenaŭ haltigus eĉ malrapideman vagonaron. Sed eliĝis el li krio, kiun oni poste priparolis kiel ion tute nenaturan kaj novan. Estis unu el tiaj krioj, kiaj estas terurige klaraj eĉ kiam oni ne povas aŭdi la apartajn vortojn. ĉiokaze la vorto estis, ”Murdo!”
+La lokomotivo malrapidiĝis kaj haltis ĝuste preter tiu loko kie angulo de la domo elstaris sur la abrupta herbkovrita deklivo. La halto de la plejmultaj meĥnikaj aferoj devas esti malrapida; sed la vivanta kaŭzo de tiu ĉi, estis tre rapida. Viro tute nigre vestita, eĉ (oni memoras) ĝis la terura detalo de nigraj gantoj, aperis sur la eĝo super la lokomotivo, kaj svingis la nigrajn manojn kiel ia nigra vent-muelilo. Tio ĉi per si mem apenaŭ haltigus eĉ malrapideman vagonaron. Sed eliĝis el li krio, kiun oni poste priparolis kiel ion tute nenaturan kaj novan. Estis unu el tiaj krioj, kiaj estas terurige klaraj eĉ kiam oni ne povas aŭdi la apartajn vortojn. ĉiokaze la vorto estis, ”Murdo!”
 
 Sed ĵuras la veturigisto, ke tiel same li estus haltinta eĉ se li aŭdus nur la teruran kaj definitivan akcenton kaj ne la vorton.
 
@@ -3532,7 +3532,7 @@ La vagonaro tuj haltis, kaj ekrigardo plej rapide povus senpere kompreni multajn
 Tuj kiam unu aŭ du scivolemuloj transiris la fervojon kaj la fum-nigrigitan heĝon, ili ekvidis, ruliĝinta preskaŭ ĝis la fundo de la deklivo, la korpon de maljunulo en flava tualetrobo kun brilege
 
 
-skarlata subŝtofo. Mallonga peco da ŝnurego sajne estis implikiĝinta kun la kruroj, kredeble dum baraktado. Vidiĝis ankaŭ unu aŭ du sangoŝmiroj, kvankam tre malgrandaj; sed la korpo estis fleksita aŭ rompita al pozo tute neebla ĉe iu vivanta. i estis Sir Aaron Armstrong. Post unu aŭ du konfuzaj momentoj elvenis granda palhara viro, kiun saluti kiel la sekretarion de la mortinto povis kelkaj vojaĝantoj; tiu estis Patrick Royce, iam bone konata en la bohema kaj artista mondo. En maniero pli malpreciza sed eĉ pli konvinkita, li e˛is la angoron de la servisto. Kiam la tria persono de la domo, Alice Armstrong, filino de la mortinto, elvenis en la ĝardenon ŝanceliĝante kaj tremante, la veturigisto jam ĉesigis sian halton. La fajfilo jam ekfajfis, kaj la vagonaro spiregis antaŭen por venigi helpon de la plej proksima stacidomo.
+skarlata subŝtofo. Mallonga peco da ŝnurego sajne estis implikiĝinta kun la kruroj, kredeble dum baraktado. Vidiĝis ankaŭ unu aŭ du sangoŝmiroj, kvankam tre malgrandaj; sed la korpo estis fleksita aŭ rompita al pozo tute neebla ĉe iu vivanta. i estis Sir Aaron Armstrong. Post unu aŭ du konfuzaj momentoj elvenis granda palhara viro, kiun saluti kiel la sekretarion de la mortinto povis kelkaj vojaĝantoj; tiu estis Patrick Royce, iam bone konata en la bohema kaj artista mondo. En maniero pli malpreciza sed eĉ pli konvinkita, li eĥis la angoron de la servisto. Kiam la tria persono de la domo, Alice Armstrong, filino de la mortinto, elvenis en la ĝardenon ŝanceliĝante kaj tremante, la veturigisto jam ĉesigis sian halton. La fajfilo jam ekfajfis, kaj la vagonaro spiregis antaŭen por venigi helpon de la plej proksima stacidomo.
 
 Tiel Pastro Brown estis urĝe alvokita laŭpete de Patrick Royce, la granda eksbohema sekretario. Royce estis irlandano laŭ nacio, kaj katoliko de tiu senzorga speco, kiu neniam memoras pri sia religio
 
@@ -3643,7 +3643,7 @@ Kaj li faris rapidan geston per la manoj ambaŭ nigre gantitaj.
 
 ”Kion vi volas diri?” demandis la alia akre. ”ĉu vi ankoraŭ ne arestis lin?”
 
-Larĝigis la fendosimilan buŝon ioma malestimego, kaj la ekfaj-fo de proksimiĝanta trajno ŝajnis strange e˛i la mokadon.
+Larĝigis la fendosimilan buŝon ioma malestimego, kaj la ekfaj-fo de proksimiĝanta trajno ŝajnis strange eĥi la mokadon.
 
 ”Ni arestis lin,” respondis la serĝento serioze, ”ĝuste kiam li estis eliranta el la policejo ĉe Highgate, kie li deponis la tuton de la mono de sia mastro al la prizorgo de Inspektoro Robinson.”
 

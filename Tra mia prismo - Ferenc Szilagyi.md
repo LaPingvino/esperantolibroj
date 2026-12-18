@@ -1286,7 +1286,7 @@ Por du etaj skrib-paperoj
 
 - kredu al mi – ok krejceroj.”
 
-”A˛, la poŝton vi ne konas, ĉie oni tiom donas.
+”Aĥ, la poŝton vi ne konas, ĉie oni tiom donas.
 
 Kiel tion vi imagas?
 
@@ -1394,7 +1394,7 @@ al la orient’;
 
 norden ĵetas sian ombron varma, suda kur’...
 
-A˛, la homo vivas ombre de la Dio nur.
+Aĥ, la homo vivas ombre de la Dio nur.
 
 origine hungara
 
@@ -1980,7 +1980,7 @@ Mi neniam estus bona noktstelo.
 
 Mi ne restus por la nokt’ sur ĉielo.
 
-Ne amuzus min anĝela kant˛oro.
+Ne amuzus min anĝela kantĥoro.
 
 Je vespero
 

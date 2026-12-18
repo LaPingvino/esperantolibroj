@@ -866,15 +866,15 @@ Post kvin minutoj sinjorino Baniko kliniĝas al la najbaro kaj flustras kun invi
 
 Eĉ inter piuloj ne mankas pekuloj
 
-Juna orfino estas edukata de sia onklo, paroęstro de malgranda montara vilaĝo. Malgraŭ la pia medio, en kiu ŝi vivas, ŝin altiras amo al pluraj junuloj el la ĉirkaŭo, kaj post kelkaj kaŝaj renkontiĝoj ŝi gravediĝas. Neniu volas esti la patro.
+Juna orfino estas edukata de sia onklo, paroĥstro de malgranda montara vilaĝo. Malgraŭ la pia medio, en kiu ŝi vivas, ŝin altiras amo al pluraj junuloj el la ĉirkaŭo, kaj post kelkaj kaŝaj renkontiĝoj ŝi gravediĝas. Neniu volas esti la patro.
 
 ŝi konfidas sian zorgon al la vilaĝa kuracisto. Tiu spertople-na, bonkora homo kompatas ŝin kaj promesas, ke li ĉiel helpos.
 
-La paroęstro jam ne estas tre juna, kaj pro siaj malfortaj okuloj li ne rimarkas la rondiĝon de la ventro de sia nevino.
+La paroĥstro jam ne estas tre juna, kaj pro siaj malfortaj okuloj li ne rimarkas la rondiĝon de la ventro de sia nevino.
 
 Kelkajn tagojn antaŭ la akuŝo la kuracisto vizitas la pastron:
 
-—Sinjoro paroęstro, vi ne aspektas tre sana. ĉu mi rajtas ekzameni vin?
+—Sinjoro paroĥstro, vi ne aspektas tre sana. ĉu mi rajtas ekzameni vin?
 
 —Volonte.
 
@@ -882,15 +882,15 @@ Li kuracisto diligente esploras la virtan korpon de la verto
 
 ĝis la piedfingroj. ĉe la diketa ventro lia frunto sulkiĝas super la stetoskopo.
 
-—Sinjoro paroęstro, apenaŭ tio estas kredebla, sed vi estas graveda.
+—Sinjoro paroĥstro, apenaŭ tio estas kredebla, sed vi estas graveda.
 
 —Kion vi fantazias, sinjoro doktoro?
 
 —Jes, tio estas raregaĵo. La obstetriko mencias nur sep aŭ ok tiajn kazojn de vira gravedeco. Sed ne timu. Post anestezo mi facile akuŝigos vin, kaj vi povos edukigi la idon en malproksima regiono.
 
-La sensperta paroęstro lasas snvinki. Tri tagojn poste la nevino naskas belan knabon en la domo de la kuracisto, kiu tuj rapidas al la paroęstro. La gravedan pastron li klorofor-mas, kaj poste venigas la novenaskiton.
+La sensperta paroĥstro lasas snvinki. Tri tagojn poste la nevino naskas belan knabon en la domo de la kuracisto, kiu tuj rapidas al la paroĥstro. La gravedan pastron li klorofor-mas, kaj poste venigas la novenaskiton.
 
-Kiam la paroęstro rekonsciiĝas kaj vidas la infanon, li ekkrias:
+Kiam la paroĥstro rekonsciiĝas kaj vidas la infanon, li ekkrias:
 
 
 —Tio estas frukto de mia peko. Sed mi ne pekis sola. La
@@ -1278,13 +1278,13 @@ Sinjorino Baniko modeste diras:
 
 El la Biblio
 
-—Sinjoro paroęstro, diras pedelo, post kiam mi pasigis la hieraŭan vesperon kun amikoj, mi konstatis, ke iu ŝtelis mian oran poŝhorloĝon.
+—Sinjoro paroĥstro, diras pedelo, post kiam mi pasigis la hieraŭan vesperon kun amikoj, mi konstatis, ke iu ŝtelis mian oran poŝhorloĝon.
 
 Post pripenso la pastro konsilas:
 
 —Invitu viajn amikojn kaj legu al ili la 20an ĉapitron de la Eliro. Kiam vi citos la okan ordonon de Dio: ”Ne ŝtelu”, certe akuzos sin vole nevole la ŝtelinto.
 
-Post du tagoj la pedelo ĝoje diras al la paroęstro:
+Post du tagoj la pedelo ĝoje diras al la paroĥstro:
 
 —Fine mi retrovis mian horloĝon.
 
@@ -1508,7 +1508,7 @@ La ĉiesulino sakras pri lia avareco kaj foriras. Post kvin minutoj ĉe la brako
 —Nu, ĉu vi vidas, kion vi trovis por tricent steloj?
 
 
-Verdaj Donki˛otoj
+Verdaj Donkiĥotoj
 
 De drogisto juna sinjorino petas klorofilan sapon. La vendisto bedaŭras:
 
@@ -1715,7 +1715,7 @@ malgaja. Amiko demandas lin:
 
 Mia sekretariino prenis miajn florojn kaj diris: ”Sidiĝu por momento en mia saloneto kaj trinku glason da brando. Mi
 
-nun iras en mian ĉambron, kaj nur kiam mi vokos vin, vi raj-tos eniri”. Mi atendis malpacience, kaj, kiam ŝi vokis min, mi kuregis en ŝian ĉambron. Tie kunvenis la 18 geoficistoj de mia fabriko, kiuj ˛ore ekkantis: ”Feliĉan naskiĝtagon al vi”.
+nun iras en mian ĉambron, kaj nur kiam mi vokos vin, vi raj-tos eniri”. Mi atendis malpacience, kaj, kiam ŝi vokis min, mi kuregis en ŝian ĉambron. Tie kunvenis la 18 geoficistoj de mia fabriko, kiuj ĥore ekkantis: ”Feliĉan naskiĝtagon al vi”.
 
 —Mi trovas tiun ideon ja vere ĉarma.
 
@@ -1766,18 +1766,18 @@ al mi: ”Sinjorino, donu do al mi ion ajn, kion via edzo jam ne uzas”.
 
 Trankviliĝu de l’batado
 
-Episkopo vizitas simplan vilaĝan paroęstron. Vesperas. Plu-vegas. Estas neeble reveturi al la urbo.
+Episkopo vizitas simplan vilaĝan paroĥstron. Vesperas. Plu-vegas. Estas neeble reveturi al la urbo.
 
-—Sinjoro paroęstro, mi devas noktumi en via domo.
+—Sinjoro paroĥstro, mi devas noktumi en via domo.
 
-—Volonte, episkopa moŝto, sed mia paroęstrejo estas vere
+—Volonte, episkopa moŝto, sed mia paroĥstrejo estas vere
 
 senluksa. Mi posedas nur unu liton.
 
 —Ankaŭ Jesuo ne havis, kie kuŝigi sian kapon. Ni do dividu la liton.
 
 
-En la sekva mateno ambaŭ ekleziuloj laŭte ronkas, kiam oni sonorigas ĉe la pordo. La paroęstro, pensante, ke apud li kuŝas lia servistino, forte frapas la postaĵon de la episkopo:
+En la sekva mateno ambaŭ ekleziuloj laŭte ronkas, kiam oni sonorigas ĉe la pordo. La paroĥstro, pensante, ke apud li kuŝas lia servistino, forte frapas la postaĵon de la episkopo:
 
 —Ekstaru, jen la laktisto.
 
@@ -2019,9 +2019,9 @@ Baniko invitas Krukon:
 
 Eĉ bagatelo povas servi al celo
 
-Mona˛ino alpaŝas putinon deĵorantan sur trotuaro de malbonfama kvartalo kaj timeme demandas ŝin, kiom ŝi enspezas pokliente. Aŭdinte mirigan sumon, ŝi rekuras al sia mo-nakejo, kie atendas la abatino.
+Monaĥino alpaŝas putinon deĵorantan sur trotuaro de malbonfama kvartalo kaj timeme demandas ŝin, kiom ŝi enspezas pokliente. Aŭdinte mirigan sumon, ŝi rekuras al sia mo-nakejo, kie atendas la abatino.
 
-—Ha! patrina moŝto, ni estis vere stultaj! De nun ni ne kontentiĝu per po unu tabuleto da ĉokolado de la mona˛ineja
+—Ha! patrina moŝto, ni estis vere stultaj! De nun ni ne kontentiĝu per po unu tabuleto da ĉokolado de la monaĥineja
 
 pastro.
 
@@ -2312,7 +2312,7 @@ Quo vadis?
 
 En la katolika edukejo Nia Sinjorino de Bervalo estas festo por la grandaj lernantinoj de la lasta klaso.
 
-Ili ĵus finis la studadon, kaj la mona˛ino-direktorino demandas ilin, kion ĉiu faros post laso de la edukejo.
+Ili ĵus finis la studadon, kaj la monaĥino-direktorino demandas ilin, kion ĉiu faros post laso de la edukejo.
 
 —Mi,— diras Volta.— estos misiistino, por konverti la kompatindajn sovaĝulojn.
 
@@ -2809,7 +2809,7 @@ En tribunalo staras bela prostituitino akuzita pri ŝtelado al siaj klientoj. ŝ
 
 Patro nia
 
-Nova paroęstro venas unuafoje en Bervalon. Apud la stacidomo lin salutas knabo:
+Nova paroĥstro venas unuafoje en Bervalon. Apud la stacidomo lin salutas knabo:
 
 —Bonan tagon, sinjoro.
 
@@ -3281,11 +3281,11 @@ La knabeto turnas sin al sia fratino:
 
 Jen kiaj ni estas!
 
-Mona˛ino petveturas. ŝi nun sidas de duonhoro en kamiono, kiam la ŝoforo proponas:
+Monaĥino petveturas. ŝi nun sidas de duonhoro en kamiono, kiam la ŝoforo proponas:
 
 —Ni haltu, fratina moŝto. Venis tempo por manĝeto kaj ripozeto.
 
-Ili eliras el la aŭto, kaj la mona˛ino akceptas panon, kolba-son kaj ruĝan vinon de la kamionisto. Poste la viro sterniĝas en ombro, sur freŝa musko.
+Ili eliras el la aŭto, kaj la monaĥino akceptas panon, kolba-son kaj ruĝan vinon de la kamionisto. Poste la viro sterniĝas en ombro, sur freŝa musko.
 
 —Fratina moŝto, ĉu vi ne ŝatus iom siesti apud mi?
 
@@ -3313,7 +3313,7 @@ Poste ili babilas, ripozante:
 
 el la bervala malliberejo kaj ŝtelis tiun kamionon.
 
-Tiam ridklukas la mona˛ino:
+Tiam ridklukas la monaĥino:
 
 —Ankaŭ mi konfesu, ke mi estas nur kelnero ĉe la bervala
 
@@ -3558,7 +3558,7 @@ Krukon mirigas la brila aspekto de Baniko.
 
 Post ses monatoj Kruko siavice venas en luksa aŭto al la
 
-bervala haveno, kie milde luliĝas lia ĵus akirita ja˛to. Hazarde sur la kajo promenas Baniko.
+bervala haveno, kie milde luliĝas lia ĵus akirita jaĥto. Hazarde sur la kajo promenas Baniko.
 
 —Nu, Kruko, ĉu vi gajnis en la bervala loterio?
 
@@ -3824,17 +3824,17 @@ kiam vi pikas en la
 poton.
 
 
-La sepjara Jelino pelas bovinon sur strato. La paroęstro, pre-terpasante, demandas ŝin:
+La sepjara Jelino pelas bovinon sur strato. La paroĥstro, pre-terpasante, demandas ŝin:
 
 —Kien do vi iras, etulino?
 
-—Mi kondukas nian bovinon al virbovo, sinjoro paroęstro.
+—Mi kondukas nian bovinon al virbovo, sinjoro paroĥstro.
 
 La pastro indignas, ke junan animon povos endanĝerigi tia spektaklo.
 
 —ĉu do via patro ne povus okupiĝi pri tio?
 
-—Ne, sinjoro paroęstro. Tion devas fari virbovo.
+—Ne, sinjoro paroĥstro. Tion devas fari virbovo.
 
 La nepoj vin benos
 
@@ -3872,14 +3872,14 @@ kisadon.
 
 Du malsanoj
 
-La paroęstro de Bervalo devas vojaĝi al episkopa urbo. Vespere, promenante en mallarĝaj stratoj malantaŭ la katedralo, li estas tentata de publikulino. Lia karno iĝas malforta, kaj li pekas.
+La paroĥstro de Bervalo devas vojaĝi al episkopa urbo. Vespere, promenante en mallarĝaj stratoj malantaŭ la katedralo, li estas tentata de publikulino. Lia karno iĝas malforta, kaj li pekas.
 
 
 Post dek tagoj li rimarkas, ke tiu kulpo ne restis sen sekvo.
 
 Li decidas konsulti maljunan, kompreneman kuraciston.
 
-—Sinjoro paroęstro, vi havas belegan blenoragion. Mi tuj
+—Sinjoro paroĥstro, vi havas belegan blenoragion. Mi tuj
 
 preskribos al vi efikan kuracilon.
 
@@ -3889,13 +3889,13 @@ preskribos al vi efikan kuracilon.
 
 La apotekisto tuj komprenas, pri kio temas. Kun ruza mieno li demandas:
 
-—Nu, sinjoro paroęstro, kiel do vin atakis tiu karbunklo?
+—Nu, sinjoro paroĥstro, kiel do vin atakis tiu karbunklo?
 
 —Tute okaze mi renkontis amikon. Tiu amiko invitis min al manĝo. Okaze en la menuo estis kuniklaĵo. La kuniklo verŝaj-ne havis karbunklon.
 
 La apotekisto donas la preskribitan kuracilon kaj aldonas skatoleton da kondomoj, dirante:
 
-—Sinjoro paroęstro, se okaze vi denove renkontos amikon, kiu okaze invitos vin al manĝo, dum kiu estos okaze sur-tabligita kuniklaĵo, kiu povus okaze havi karbunklon, surmetu do antaŭe tion sur la pinton de via … forko.
+—Sinjoro paroĥstro, se okaze vi denove renkontos amikon, kiu okaze invitos vin al manĝo, dum kiu estos okaze sur-tabligita kuniklaĵo, kiu povus okaze havi karbunklon, surmetu do antaŭe tion sur la pinton de via … forko.
 
 
 Por la bervala hospitalo estas serĉataj novaj flegistinoj. Profesoro pridemandas kandidatinojn:
@@ -4736,9 +4736,7 @@ La mistero de l’ sango
 
 Knabo eniras apotekon:
 
-—ĉu vi povas vendi al mi pakaĵon da menstruaj tukoj SE-
-
-KURO?
+—ĉu vi povas vendi al mi pakaĵon da menstruaj tukoj SEKURO?
 
 —Jes, etulo. Estas afable de vi, ke vi faras aĉetojn por via panjo.
 
@@ -5184,13 +5182,13 @@ Virbovo, trovinte ganton sur herbejo, galante demandas belan bovinon:
 
 Maljuna fraŭlino adoptis miksrasan hundon nomitan Vilpugulo. ĉar ŝi estas tre pia, ŝi kutimiĝis konduki la hundon ĉiudimanĉe en la preĝejon. Tio kompreneble ne plaĉas al la
 
-aliaj paroąnoj, kaj delegacio da bigotinoj intervenas ĉe la pastro.
+aliaj paroĥnoj, kaj delegacio da bigotinoj intervenas ĉe la pastro.
 
-—Sinjoro paroęstro, ne decas, ke hundo eniru preĝejon.
+—Sinjoro paroĥstro, ne decas, ke hundo eniru preĝejon.
 
 Estas des pli sakrilegie, ke tiu hundaĉo nomiĝas (ni apenaŭ kuraĝas prononci la nomon) Vilpugulo.
 
-La paroęstro petas la mastrinon de Vilpugulo de nun lasi
+La paroĥstro petas la mastrinon de Vilpugulo de nun lasi
 
 la hundon hejme. La maljuna fraŭlino malvolonte akceptas.
 
@@ -5209,7 +5207,7 @@ La ĉeestantoj obeeme ekstaras kaj direktiĝas al la elirejo. La pastro tute ne 
 
 ŝi balbutas per kapreska voĉo:
 
-—Sinjoro paroęstro, hodiaŭ matene defalis la lasta haro de mia pugo.
+—Sinjoro paroĥstro, hodiaŭ matene defalis la lasta haro de mia pugo.
 
 
 Fluidaĵo sen difino…
@@ -5263,7 +5261,7 @@ Tusetante, por klarigi la voĉon, Kruko komencas:
 
 —Poste mi kaptis mian ponardon, kaj, kiam la tigro estis
 
-tute proksime, mi eligis teruran krion: ˘˛˛ąaa!
+tute proksime, mi eligis teruran krion: Ĥĥĥĥaa!
 
 —Kaj poste?
 
@@ -5275,7 +5273,7 @@ La ĉeestantaron konsternas tia triviala esprimmaniero, nekutima en la mondumo. 
 
 Kruko interrompas ŝin:
 
-—Ne antaŭ la tigro mi fekaĉis en la pantalonon, sed ĝuste nun, kiam blekis: ˘˛˛ąaa!
+—Ne antaŭ la tigro mi fekaĉis en la pantalonon, sed ĝuste nun, kiam blekis: Ĥĥĥĥaa!
 
 
 (por piulino)
@@ -5296,7 +5294,7 @@ Pastro miras, ke multaj piuloj iafoje ridas dum lia predikado.
 
 Li informiĝas, kaj la pedelo diras al li:
 
-—Sinjoro paroęstro, sub la katedro estas mustruo, kaj
+—Sinjoro paroĥstro, sub la katedro estas mustruo, kaj
 
 dum vi parolas, ofte eliras muso, kaj kaprioletas antaŭ viaj piedoj.
 
@@ -5380,13 +5378,13 @@ Per voĉo plena
 
 En apudaj ĉeloj de necesejo Kruko kaj Baniko, iom ebriaj, provas liberigi sin de obstina konstipeco. Ili reciproke kuraĝigas unu alian per ĝemoj kaj gruntoj:
 
-—˘˛ą!
+—Ĥĥĥ!
 
-—˘˛˛o!
+—Ĥĥĥo!
 
-—Nu, plue! amiko. ˘˛ą!
+—Nu, plue! amiko. Ĥĥĥ!
 
-—Antaŭen, Kruko! ˘˛˛o!
+—Antaŭen, Kruko! Ĥĥĥo!
 
 Subite aŭdiĝas neta plonĝobruo en ĉelo: plaŭ!
 
@@ -5711,7 +5709,7 @@ la kapon, dirante:
 
 Por unu — festeno, por alia — ĉagreno
 
-Kruko erare elektis la telefonnumeron de la paroęstro. Pensante, ke li telefonas al malĉastejo, li demandas:
+Kruko erare elektis la telefonnumeron de la paroĥstro. Pensante, ke li telefonas al malĉastejo, li demandas:
 
 
 —Tie ĉi parolas Kruko. ĉu Marina estas nun libera?
@@ -5720,7 +5718,7 @@ Li ege miras, kiam aŭdas jenan respondon:
 
 —Sinjoro Kruko, mi estas ne parigisto sed via pastro.
 
-—Ho, sinjoro paroęstro, kion do vi faras en bordelo?
+—Ho, sinjoro paroĥstro, kion do vi faras en bordelo?
 
 Maljuna avarulino renkontas kuraciston en monduma kunveno. Por ŝpari la prezon de konsulto, ŝi tedas lin en la plenplena salono per detala priskribo de siaj doloroj.
 

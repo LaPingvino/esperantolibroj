@@ -1,7 +1,7 @@
-ĈE˘A KAJ SLOVAKA ANTOLOGIO
+ĈEĤA KAJ SLOVAKA ANTOLOGIO
 
 
-ĉeą kaj
+ĉeĥ kaj
 
 slovaka
 
@@ -10,19 +10,19 @@ antologio
 Unua parto
 
 
-**ĈE˘A KAJ SLOVAKA ANTOLOGIO**
+**ĈEĤA KAJ SLOVAKA ANTOLOGIO**
 
 Redaktis: *O. Ginz kaj Stan. Kamaryt*
 
 Kunlaboris: *V. Âech, J. V. Dolinskë, V. Echtner, J. Fousek, R. *
 
-*Fridrich, M. Ginzová, R. Hromada, J. Hladkë, J. Jeòek, V. Jukl, J. *
+*Fridrich, M. Ginzová, R. Hromada, J. Hladkë, J. Ježek, V. Jukl, J. *
 
-*Koòenë, M. Lukáô, V. Kowatiková, Moraviaj Esperanto-pioni-*
+*Koženë, M. Lukáŝ, V. Kowatiková, Moraviaj Esperanto-pioni-*
 
-*roj, O. Sklenâka, B. Sklenâková, T. Pumpr, J. Rosa, P. Rosa, Fr. *
+*roj, O. Sklenčka, B. Sklenčková, T. Pumpr, J. Rosa, P. Rosa, Fr. *
 
-*Stanêk, O. Ôtech, B. Vlâková, E. Wanitsek, A. Weiner*
+*Staněk, O. Ŝtech, B. Vlčková, E. Wanitsek, A. Weiner*
 
 Eldonis *Literatura Mondo, Budapest 1935*
 
@@ -39,11 +39,11 @@ Eldonis *Literatura Mondo, Budapest 1935*
 
 ANTAŬPAROLO
 
-ĉe˛oslovaka literaturo estas relative tre ampleksa. En jaro
+ĉeĥoslovaka literaturo estas relative tre ampleksa. En jaro
 
-1932 aperis sume 8189 libroj en ĉe˛oslovaka lingvo. Originalaj (netradukitaj) beletristikaĵoj inter ili estis 1154. ĉe˛oslovaka literaturo estas ankaŭ respektinde antikva, kiel vi legos en la enkonduka eseo pri la ĉ. lingvo.
+1932 aperis sume 8189 libroj en ĉeĥoslovaka lingvo. Originalaj (netradukitaj) beletristikaĵoj inter ili estis 1154. ĉeĥoslovaka literaturo estas ankaŭ respektinde antikva, kiel vi legos en la enkonduka eseo pri la ĉ. lingvo.
 
-Tamen la ĉe˛oslovakaj literaturaj verkoj preskaŭ neniam
+Tamen la ĉeĥoslovakaj literaturaj verkoj preskaŭ neniam
 
 estas tradukataj en kvanto respondanta al iliaj kvalito kaj graveco. El la samtempaj aŭtoroj estas sisteme tradukata preskaŭ unusola Karel Âapek (en la anglan kaj germanan; en
 
@@ -59,9 +59,9 @@ fremda literaturo. La resono de tiaj eldonaĵoj estas minimuma. Sistemaj provoj 
 
 okazis du. Antaŭ la milito en j. ĉ. 1905 komencis eldonisto en Praha J. Otto eldonadi germanlingvan ”Slavische Romanbib-liothek” (Slava romanbiblioteko), kies ĉiu dua numero estis
 
-ĉeą. En j. 1930 komencis eldonejo Aventinum en Praha kun
+ĉeĥ. En j. 1930 komencis eldonejo Aventinum en Praha kun
 
-franca eldonejo Grasset en Paris eldoni vicon de francaj tradukoj el ĉe˛oslovaka literaturo. Kvankam ambaŭ entreprenoj
+franca eldonejo Grasset en Paris eldoni vicon de francaj tradukoj el ĉeĥoslovaka literaturo. Kvankam ambaŭ entreprenoj
 
 estis tre bone redaktataj kaj la elekto de la verkoj tre taŭga,
 
@@ -72,13 +72,13 @@ de aĉetantoj.
 
 Tian aserton oni komprenu sen troigo. Estas komprenebla
 
-la fakto ke la restarigo de la ĉe˛oslovaka ŝtato turnis atenton de eŭropa publika opinio ankaŭ al nia literaturo. Efektive preskaŭ ĉiuj niaj sukcesaj modernaj verkistoj prozaj kaj teatraj
+la fakto ke la restarigo de la ĉeĥoslovaka ŝtato turnis atenton de eŭropa publika opinio ankaŭ al nia literaturo. Efektive preskaŭ ĉiuj niaj sukcesaj modernaj verkistoj prozaj kaj teatraj
 
 estis tradukitaj en diversajn lingvojn. Sed krom malmultaj
 
 esceptoj oni ne povas paroli pri internacia resono proporcia
 
-al la reala valoro de tiuj verkoj kaj aŭtoroj. Ankaŭ tre intere-sa fakto estas, ke post la tre spontanea internacia sukoeso de la ”Brava soldato ŝvejk” de Haôek niaj literaturaj kritikistoj preskaŭ sen escepto konstatis, ke temas pri verko, kiu havas
+al la reala valoro de tiuj verkoj kaj aŭtoroj. Ankaŭ tre intere-sa fakto estas, ke post la tre spontanea internacia sukoeso de la ”Brava soldato ŝvejk” de Haŝek niaj literaturaj kritikistoj preskaŭ sen escepto konstatis, ke temas pri verko, kiu havas
 
 tre malmulte komunan kun la interna etoso de nia literaturo.
 
@@ -86,13 +86,13 @@ Plurfoje oni diskutis ĉe ni pri kialoj, pro kiuj la intereso de fremdlando pri 
 
 kvankam ĝia nivelo ne estas malalta kaj la temoj ofte ĝenerale interesaj. Estis esprimitaj diversaj hipotezoj pri tio. Certe kialo la plej komprenebln estas, ke la grandaj nacioj ĝenerale
 
-ne havas intereson pri literaturaj eprimoj de la nacioj malgrandaj kaj mezaj. Sed krom tiu ĉi ĝenerala kialo estas supozata ekzisto de kelkaj specialaj kaŭzoj enestantaj en la karaktero de ĉe˛oslovaka literaturo mem. Estu tie ĉi diritaj la ĉefaj, pri kiuj oni iam parolis.
+ne havas intereson pri literaturaj eprimoj de la nacioj malgrandaj kaj mezaj. Sed krom tiu ĉi ĝenerala kialo estas supozata ekzisto de kelkaj specialaj kaŭzoj enestantaj en la karaktero de ĉeĥoslovaka literaturo mem. Estu tie ĉi diritaj la ĉefaj, pri kiuj oni iam parolis.
 
-La ĉe˛oslovaka literaturo atingis sian plej altan nivelon en
+La ĉeĥoslovaka literaturo atingis sian plej altan nivelon en
 
 la liriko, kies ĉefverkoj tuŝas la plej altajn suprojn de la poezia esprimebleco de la sentoj. Sed ĝuste lirikaĵoj estas tre malfacile adekvate tradukeblaj, ofte eĉ ne estas eble redoni ilin kun sama efiko.
 
-La ĉe˛oslovaka literaturo havas tre bonan meznivelon, oni
+La ĉeĥoslovaka literaturo havas tre bonan meznivelon, oni
 
 povas paroli pri speco de solideco, kiu ĝin karakterizas, sed
 
@@ -101,13 +101,13 @@ mankas al ĝi sufiĉe granda komponanto de demonismo, de
 
 aŭdaca esprimo de ideoj aŭ sentoj revoluciaj, renversaj.
 
-La ĉe˛oslovaka literaturo pli ol aliaj servis por konservo de
+La ĉeĥoslovaka literaturo pli ol aliaj servis por konservo de
 
 la nacia konscio, ideo nacia kaj nacionala tro enestas en ĝi,
 
 por povi veki resonon sufiĉe grandan inter la alinacianoj.
 
-Malbona organizo de lihro-komerco en ĉe˛oslovaka teritorio, malgranda entreprenemo de la eldonistoj, el kiuj rezultas nesufiĉa propagando de la valoraj verkoj.
+Malbona organizo de lihro-komerco en ĉeĥoslovaka teritorio, malgranda entreprenemo de la eldonistoj, el kiuj rezultas nesufiĉa propagando de la valoraj verkoj.
 
 ĉiun el tiuj argumentoj oni povas refuti: Eĉ la plej subtilajn aŭ sublimajn lirikaĵojn oni sukcesis traduki, la bona meznivelo devus ĝuste pro sia mezeco allogi vastan rondon legantan, ĉiuj literaturoj estas apogiloj en la nacia batalo por ekzisto, bona varo per si mem kreas bonan vendanton. Sed estu
 
@@ -125,7 +125,7 @@ escepton ni faris per enmeto de unu poemo el la 14-a jarcento
 
 esperante, ke ĝi trovos la intereson de la legonto pro siaj anti-kveco kaj originaleco kaj lian plaĉon pro sia humureco. ĉiuj
 
-ceteraj tekstoj estas el la dua duono de la 19-a jarcento kaj el la 20-a. Relative multaj tekstoj estas el aŭtoroj samtempaj. Tio certe donas bildon pri samtempa ĉe˛oslovaka spirita vivo.
+ceteraj tekstoj estas el la dua duono de la 19-a jarcento kaj el la 20-a. Relative multaj tekstoj estas el aŭtoroj samtempaj. Tio certe donas bildon pri samtempa ĉeĥoslovaka spirita vivo.
 
 Sed ĝi certe malfaciligis nian taskon, ĉar ne estas eble fiksi
 
@@ -140,7 +140,7 @@ de grava plimulto. Ankaŭ la unua el ni, verkante la informajn
 
 notojn pri la opaj verkistoj, klopodis redoni opinion kaj taksadon ĝenerale rekonatajn aŭ instruatajn en lernejoj. Tial li
 
-laŭ ebleco citis karakterizojn donitajn de la plej gravaj fakuloj estetikaj F. X. Ôalda, profesoro de universitato en Praha, kaj Arne Novák, profesoro ĉe universitato en Brno. Estas
+laŭ ebleco citis karakterizojn donitajn de la plej gravaj fakuloj estetikaj F. X. Ŝalda, profesoro de universitato en Praha, kaj Arne Novák, profesoro ĉe universitato en Brno. Estas
 
 kompreneble, ke la listo de verkistoj ne estas kompleta kaj ke mankas pluraj nomoj same aŭ pli gravaj ol la enestantaj. La
 
@@ -167,7 +167,7 @@ tekstojn de ni elektitajn tradukadis areto de laborantoj spertaj
 
 kaj bonvolaj. Preskaŭ ĉiuj tradukaĵoj estas tie ĉi presitaj unu-an fojon. Represitaj estas tre malmultaj, plejparte el ”La Progreso”. La tradukaĵojn ni redaktis, ĉar ni klopodis veni al unu-formeco de la traduka lingvaĵo.
 
-Kiel bildan ornamon de la libro ni ne uzis fotojn de verkistoj, sed reproduktaĵojn de ĉe˛oslovakaj pentristaj kaj skulptistaj verkoj. Sur finon de la libro ni metis informan artikolon pri ili.
+Kiel bildan ornamon de la libro ni ne uzis fotojn de verkistoj, sed reproduktaĵojn de ĉeĥoslovakaj pentristaj kaj skulptistaj verkoj. Sur finon de la libro ni metis informan artikolon pri ili.
 
 Al eldonisto de AELA ni esprimas nian sinceran dankon
 
@@ -182,11 +182,11 @@ laboro tradukista kaj redakta.
 **Otto Ginz**
 
 
-POR LEGI LA ĈE˘OSLOVAKAJN NOMOJN
+POR LEGI LA ĈEĤOSLOVAKAJN NOMOJN
 
-ĉe˛oslovaka lingvo havas ortografion laŭprincipe foneti
+ĉeĥoslovaka lingvo havas ortografion laŭprincipe foneti
 
-kan, tio signifas, ke ĉiu litero signas ĉiam la saman sonon. Tion ebligas longa vico de supersignitaj literoj. Ni donas liston de âe˛oslovakaj literoj diferencantaj en prononco de la esperantaj.
+kan, tio signifas, ke ĉiu litero signas ĉiam la saman sonon. Tion ebligas longa vico de supersignitaj literoj. Ni donas liston de čeĥoslovakaj literoj diferencantaj en prononco de la esperantaj.
 
 **Vokaloj :**
 
@@ -216,32 +216,32 @@ y = i
 
 ä = e (tre malfermita)
 
-ê = je
+ě = je
 
 
 Konsonantoj :
 
 Hoketo super konsonanto signifas ĝian ”moliĝon”.
 
-â = ĉ
+č = ĉ
 
 d’ = dj
 
-ch = ˛
+ch = ĥ
 
 l’ = l, sed apogante la langon sur antaŭan palaton.
 
 ñ = nj
 
-ĝ= rô
+ĝ= rŝ
 
-ô = ŝ
+ŝ = ŝ
 
 t’ = tj
 
 x = ks
 
-ò = ĵ
+ž = ĵ
 
 La akcento estas ĉiam sur la unua silabo de la vorto.
 
@@ -249,40 +249,36 @@ Virina nomo finiĝas per á, ofte ĝi estas derivata de la vira
 
 per sufikso —ová. Ekz. edzino aŭ filino de sinjoro Novák estas nomata Nováková.
 
-ĉar ni pensas, ke rigardo sur tiujn ĉi listojn ebligas facilan prononcon de la ĉe˛oslovakaj nomoj, ni ne donas en la tekstoj la elparolon, kiu iam povus aspekti ĝena.
+ĉar ni pensas, ke rigardo sur tiujn ĉi listojn ebligas facilan prononcon de la ĉeĥoslovakaj nomoj, ni ne donas en la tekstoj la elparolon, kiu iam povus aspekti ĝena.
 
 
-**Václav Váònë**
+**Václav Vážnë**
 
-*docento pri ĉe˛oslovaka lingvo ĉe Komenskë-universitato en Bratislava:*
+*docento pri ĉeĥoslovaka lingvo ĉe Komenskë-universitato en Bratislava:*
 
-ĈE˘OSLOVAKA LINGVO
+ĈEĤOSLOVAKA LINGVO
 
 KAJ IAJ DIALEKTOJ.
 
 *Verkita originale por la Antologio. *
 
-La lingvo ĉe˛oslovaka apartenas, same kiel la pola kaj la
+La lingvo ĉeĥoslovaka apartenas, same kiel la pola kaj la
 
 lusaci-serba, al la okcidenta grupo de slavaj lingvoj. i
 
-havas escepte grandan signifon inter la oeteraj lingvoj slavaj, ĉar ĝia literatura formo ĉeą. komenciĝante de la 9-a jarcento, ekzistas kontinue dum tempospaco pli ol miljara kaj tiel
+havas escepte grandan signifon inter la oeteraj lingvoj slavaj, ĉar ĝia literatura formo ĉeĥ. komenciĝante de la 9-a jarcento, ekzistas kontinue dum tempospaco pli ol miljara kaj tiel
 
-konservis al ni la vojon de sia evoluo ekde la unuaj skribitaj dokumentoj de la ĉeą vorto ĝis nia epoko.
+konservis al ni la vojon de sia evoluo ekde la unuaj skribitaj dokumentoj de la ĉeĥ vorto ĝis nia epoko.
 
-Lingvo ĉe˛oslovaka ni nomas aron da dialektoj, per kiuj
+Lingvo ĉeĥoslovaka ni nomas aron da dialektoj, per kiuj
 
-parolas ĉe˛oj kaj slovakoj en sia teritorio en ĉe˛oslovaka respubliko t. e. en Bohemio, Moravi-Silezio, Slovakujo, de montaroj Ôumava (Böhmerwald), bohemia Stĝedohoĝí kaj Krkonoŝe (Riesengebirge) al sudoriento, ĝis trans la karpatajn Beskidojn al Vihorlat, kie ĝi najbaras kun la lingvaj teritorioj rusa kaj hungara. Krom tiu ĉi kontinua teritorio ekzistas lingvaj insuloj en fremdlando. La kontinua teritorio de la ĉe˛o-
-
-slovaka lingvo estis iam pli ampleksa, ĉar ĝi najbaris norde
+parolas ĉeĥoj kaj slovakoj en sia teritorio en ĉeĥoslovaka respubliko t. e. en Bohemio, Moravi-Silezio, Slovakujo, de montaroj Ŝumava (Böhmerwald), bohemia Stĝedohoĝí kaj Krkonoŝe (Riesengebirge) al sudoriento, ĝis trans la karpatajn Beskidojn al Vihorlat, kie ĝi najbaras kun la lingvaj teritorioj rusa kaj hungara. Krom tiu ĉi kontinua teritorio ekzistas lingvaj insuloj en fremdlando. La kontinua teritorio de la ĉeĥoslovaka lingvo estis iam pli ampleksa, ĉar ĝi najbaris norde
 
 senpere kun la luzaci- serba kaj sude kun la slovena lingvoj.
 
-Tiu ĉi kunligo estis interrompita per germana disvastiĝo orienten, kiu havis kiel sekvon la germanigon de slavoj en Alporegiono jam en la 8-a jarcento, kaj parte ankaŭ per la ekposedo de hungariaj ebenaĵoj fare de la hungaroj kaj per la hun-
+Tiu ĉi kunligo estis interrompita per germana disvastiĝo orienten, kiu havis kiel sekvon la germanigon de slavoj en Alporegiono jam en la 8-a jarcento, kaj parte ankaŭ per la ekposedo de hungariaj ebenaĵoj fare de la hungaroj kaj per la hungarigo de la suda parto del’ slovakoj. ĉeĥoslovakaj kolonioj
 
-garigo de la suda parto del’ slovakoj. ĉe˛oslovakaj kolonioj
-
-ekster limoj de ĉe˛oslovaka respubliko en Eŭropo estas en
+ekster limoj de ĉeĥoslovaka respubliko en Eŭropo estas en
 
 Hungarujo, Aŭstrujo (precipe en Wien) en Germanujo,
 
@@ -290,41 +286,41 @@ grandnombre ankaŭ en la slavaj ŝtatoj Jugoslavujo, Sovetio,
 
 Polujo, Bulgarujo; sed precipe estas ili en Ameriko (pli ol
 
-8oo.ooo). Laŭ la lasta popolsumigo en ĉe˛oslovakujo (I. XII.
+8oo.ooo). Laŭ la lasta popolsumigo en ĉeĥoslovakujo (I. XII.
 
-1930) oni kalkulis el la tuta nombro: 14.479.000 ĉe˛oslovakujaj ŝtatanoj 9.688.000 ĉe˛oslovakojn (t. e. 66,9%); se ni al-kalkulas al tio la proksimuman nombron de ĉehoj kaj slovakoj ekster limoj de nia patrujo (ĉirkaŭ 1,500.000), ni povas
+1930) oni kalkulis el la tuta nombro: 14.479.000 ĉeĥoslovakujaj ŝtatanoj 9.688.000 ĉeĥoslovakojn (t. e. 66,9%); se ni al-kalkulas al tio la proksimuman nombron de ĉehoj kaj slovakoj ekster limoj de nia patrujo (ĉirkaŭ 1,500.000), ni povas
 
 hodiaŭ taksi la nombron de slavoj parolantaj per la lingvo
 
-ĉe˛oslovaka je pli ol 11 milionoj.
+ĉeĥoslovaka je pli ol 11 milionoj.
 
 Kiel la dialektoj de aliaj lingvaj tutoj, ankaŭ la dialektoj
 
-ĉe˛oslovakaj ne estas komplete identaj. Alimaniere parolas
+ĉeĥoslovakaj ne estas komplete identaj. Alimaniere parolas
 
-simpla Prahaano, alimaniere ĉe˛o el ˘odujo (ĉe sudokcidenta limo de Bohemio) aŭ el la regiono sub la montaro Krkonoŝe, alimaniere Moraviano el la centra tipa regiono Haná,
+simpla Prahaano, alimaniere ĉeĥo el Ĥodujo (ĉe sudokcidenta limo de Bohemio) aŭ el la regiono sub la montaro Krkonoŝe, alimaniere Moraviano el la centra tipa regiono Haná,
 
-alimaniere slovako el la apud-morava aŭ apud-danuba ebenaĵo en la ĉirkaŭaĵo de Bratislava, alimaniere indiĝeno el meza Slovakujo en la ĉirkaŭaĵo de Turĉiansky Sv. Martin, alimaniere orienta slovako el la ĉirkaŭaĵo de Koŝice aŭ Preŝov. Sed, kvankam dialektoj ĉe˛oslovakaj havas reciproke pli malpli
+alimaniere slovako el la apud-morava aŭ apud-danuba ebenaĵo en la ĉirkaŭaĵo de Bratislava, alimaniere indiĝeno el meza Slovakujo en la ĉirkaŭaĵo de Turĉiansky Sv. Martin, alimaniere orienta slovako el la ĉirkaŭaĵo de Koŝice aŭ Preŝov. Sed, kvankam dialektoj ĉeĥoslovakaj havas reciproke pli malpli
 
 grandajn diferencojn, laŭ kiuj estas eble dividi ilin en pli malpli grandajn grupojn, tiuj dialektoj havas vicon de komunaj
 
-signoj en fonetiko, morfologio, sintakso kaj vortaro, per kiuj ili distingas sin de la dialektoj de la aliaj slavaj lingvoj: la polaj, rusaj, sudslavaj k. s., kaj per kiuj ili unuiĝas en pli alian lingvan tuton: la ĉe˛oslovakan.
+signoj en fonetiko, morfologio, sintakso kaj vortaro, per kiuj ili distingas sin de la dialektoj de la aliaj slavaj lingvoj: la polaj, rusaj, sudslavaj k. s., kaj per kiuj ili unuiĝas en pli alian lingvan tuton: la ĉeĥoslovakan.
 
-Dialektojn ĉe˛oslovakajn oni povas plej bone dividi je la
+Dialektojn ĉeĥoslovakajn oni povas plej bone dividi je la
 
-ĉeąj en Bohemio kaj okcidenta kaj oentra Moravio kaj en
+ĉeĥj en Bohemio kaj okcidenta kaj oentra Moravio kaj en
 
-Silezio, kaj je la slovakaj en orienta Moravio kaj en Slovakujo. El tiuj dialektoj la plej signifaj estas: la dialekto centrobohemia, per kiu oni parolas en centra Bohemio en granda cirklo ĉirkaŭ Praha kaj kiu fariĝis bazo de la literatura ĉeą ling-vo; la dialekto centro-slovaka (ekz. dialekto de kultura centro slovaka en Turĉiansky Sv. Martin), kiu fariĝis bazo de la slovaka literatura lingvo.
+Silezio, kaj je la slovakaj en orienta Moravio kaj en Slovakujo. El tiuj dialektoj la plej signifaj estas: la dialekto centrobohemia, per kiu oni parolas en centra Bohemio en granda cirklo ĉirkaŭ Praha kaj kiu fariĝis bazo de la literatura ĉeĥ ling-vo; la dialekto centro-slovaka (ekz. dialekto de kultura centro slovaka en Turĉiansky Sv. Martin), kiu fariĝis bazo de la slovaka literatura lingvo.
 
 La unueco kaj kontinueco de la dialektoj slovakaj kun la
 
-dialektoj ĉeąj kaj moravianaj, kiel unu ĉe˛oslovaka tuto en
+dialektoj ĉeĥj kaj moravianaj, kiel unu ĉeĥoslovaka tuto en
 
-grupo de la okcident-slavaj lingvoj, estas, en la mondo sciencula, ĝenerale rekonata. Sufiĉas atentigi pri la opinioj de la patriarko de l’ slava kaj ĉe˛oslovaka filologio, Josef Dobrovskë (1753-1829); de la du fondintoj de l’ slava etnografio: slovako P. J. Ôafaĝik (1795-1861) kaj lia ĉeą sekvinto L. Niederle (*1865-) eĉ de komparaj filologoj slavaj Fran. Miklosich (1818-1891) kaj Václav Vondrák (1859-1925).
+grupo de la okcident-slavaj lingvoj, estas, en la mondo sciencula, ĝenerale rekonata. Sufiĉas atentigi pri la opinioj de la patriarko de l’ slava kaj ĉeĥoslovaka filologio, Josef Dobrovskë (1753-1829); de la du fondintoj de l’ slava etnografio: slovako P. J. Ŝafaĝik (1795-1861) kaj lia ĉeĥ sekvinto L. Niederle (*1865-) eĉ de komparaj filologoj slavaj Fran. Miklosich (1818-1891) kaj Václav Vondrák (1859-1925).
 
-Sed tamen provis kelkaj sciencistoj doni al la slovaka memstaran lokon en familio de la slavaj lingvoj rilate la ĉeąn.
+Sed tamen provis kelkaj sciencistoj doni al la slovaka memstaran lokon en familio de la slavaj lingvoj rilate la ĉeĥn.
 
-Tiel, la ruso F. Florinskij (1854-1919), kvankam li deklaris, ke la slovaka staras al la ĉeą pli proksime ol al iu ajn lingvo slava, tamen klopodis pruvi, ke la slovaka havas rajton pri aparta loko en la familio de la slavaj lingvoj, same kiel la ĉeą, pola, aŭ alia slava lingvo. Simile, lia slovaka daŭriganto Samuel
+Tiel, la ruso F. Florinskij (1854-1919), kvankam li deklaris, ke la slovaka staras al la ĉeĥ pli proksime ol al iu ajn lingvo slava, tamen klopodis pruvi, ke la slovaka havas rajton pri aparta loko en la familio de la slavaj lingvoj, same kiel la ĉeĥ, pola, aŭ alia slava lingvo. Simile, lia slovaka daŭriganto Samuel
 
 Czambel (1856-1910) en akrevidaj sed ankaŭ unuflankaj kaj
 
@@ -333,52 +329,52 @@ malklarigitaj de antaŭjuĝoj verkoj slovak- kaj hungar-lingvaj
 provis pruvi, ke la slovaka havas karakteron sudslavan kaj ke
 
 
-ĝi estas sendependa de la ĉeą. Alia filologo, la bulgaro Benii Conev (*1863) klopodas klarigi la evoluon de la slovaka el la lingva kontinueco sudslava, precipe bulgara. La nepruvitaj
+ĝi estas sendependa de la ĉeĥ. Alia filologo, la bulgaro Benii Conev (*1863) klopodas klarigi la evoluon de la slovaka el la lingva kontinueco sudslava, precipe bulgara. La nepruvitaj
 
 hipotezoj de tiuj ĉi esplorantoj estis komplete refutitaj de
 
-ĉe˛oslovakaj filologoj kaj etnografoj precipe de Jiĝi Polívka
+ĉeĥoslovakaj filologoj kaj etnografoj precipe de Jiĝi Polívka
 
-(1858-), Frant. Pastrnek (I853-), Jozef Ôkultety (1853-), V. Vondrák k. a. Tiel, neniu sukcesis malfortigi la opinion pri la kontinueco kaj unueco de la lingva komplekso de l’ dialektoj
+(1858-), Frant. Pastrnek (I853-), Jozef Ŝkultety (1853-), V. Vondrák k. a. Tiel, neniu sukcesis malfortigi la opinion pri la kontinueco kaj unueco de la lingva komplekso de l’ dialektoj
 
-ĉeąj, moravianaj, slovakaj en pasinteco, nomataj nuntempe
+ĉeĥj, moravianaj, slovakaj en pasinteco, nomataj nuntempe
 
-ĉe˛oslovaka lingvo.
+ĉeĥoslovaka lingvo.
 
-La lingvo ĉe˛oslovaka, tiamaniere komprenata, estas, preciz-esprime, nur lingvo abstrakta; ĝiaj konkretaj reprezentantoj estas du literaturaj lingvoj, kiuj evoluis sur la teritorio de la ĉe˛oslovaka nacio: literatura lingvo ĉeha kaj literatura lingvo slovaka.
+La lingvo ĉeĥoslovaka, tiamaniere komprenata, estas, preciz-esprime, nur lingvo abstrakta; ĝiaj konkretaj reprezentantoj estas du literaturaj lingvoj, kiuj evoluis sur la teritorio de la ĉeĥoslovaka nacio: literatura lingvo ĉeha kaj literatura lingvo slovaka.
 
 
-LITERATURA ĈE˘A LINGVO
+LITERATURA ĈEĤA LINGVO
 
 i estas lingvo tre antikva. ia historia epoko komenciĝas
 
-en la 9-a jarcento, kiam la unuan fojon aperas dokumentoj pri la ekzisto de la ĉeą lingvo kiel ĉe˛ismoj (”bohemismoj”) en tekstoj eklezi-slavaj (en fragmentoj de Kijev
+en la 9-a jarcento, kiam la unuan fojon aperas dokumentoj pri la ekzisto de la ĉeĥ lingvo kiel ĉeĥismoj (”bohemismoj”) en tekstoj eklezi-slavaj (en fragmentoj de Kijev
 
 kaj de Praha kaj en la legendo pri sankta Venceslao) kaj kiel
 
-unuopaj ĉeąj vortoj en tekstoj eklezi-slavaj kaj latinaj. Ili
+unuopaj ĉeĥj vortoj en tekstoj eklezi-slavaj kaj latinaj. Ili
 
 estas la unuaj kaj plej antikvaj memoraĵoj de nia lingvo. De
 
-tiu tempo ekzistas dokumentoj pri la ĉeą lingvo seninterrompe. De la 9-a ĝis la 13-a jarcento ni havas tiajn atestaĵojn nur en formo de unuopaj vortoj aŭ frazoj en alilingva teksto.
+tiu tempo ekzistas dokumentoj pri la ĉeĥ lingvo seninterrompe. De la 9-a ĝis la 13-a jarcento ni havas tiajn atestaĵojn nur en formo de unuopaj vortoj aŭ frazoj en alilingva teksto.
 
-Pli poste aperas kontinuaj tekstoj, ĉiam pli longaj kaj pli oftaj, kiuj jam donas eblon, ekkoni la ĉeąn lingvon kaj ĝian
+Pli poste aperas kontinuaj tekstoj, ĉiam pli longaj kaj pli oftaj, kiuj jam donas eblon, ekkoni la ĉeĥn lingvon kaj ĝian
 
 strukturon en ĉiuj ĝiaj komponantoj, ĝian evoluon kaj kreemon.
 
-De la epoko de l’ plej antikvaj skribaj dokumentoj ĉeąj ĝis
+De la epoko de l’ plej antikvaj skribaj dokumentoj ĉeĥj ĝis
 
 hodiaŭ, oni povas distingi proksimume tri ĉefajn periodojn
 
-de evoluo de la ĉeą lingvo: 1. Epoko de la unua florado en la
+de evoluo de la ĉeĥ lingvo: 1. Epoko de la unua florado en la
 
 dua duono de la I4-a jarcento precipe dum reĝoj Karolo IV
 
 kaj Venceslao IV; — 2. Epoko de fiksado de l’ literatura formo en la I5-a jarcento pro la influo de Majstro Jan Hus kaj de la religie reforma literaturo. Tiu lingvo ĝojige floradis en la i6-a jareento ĝis malfeliĉa katastrofo komenciĝinta per la perdita batalo sur ”Blanka Montoc” (Bíla hora) en I620. Post la
 
-tridekjara milito la lingvo degeneris en la 17-a kaj 18-a jarcentoj. — 3. Novĉeą renesanco de la lingvo en la epoko de Jozefo II-a kaj de la kleruleco, en la fino de la 18-a jarcento kaj en la epoko de l’ romantismo, en unua duono de la 19-a jarcento.
+tridekjara milito la lingvo degeneris en la 17-a kaj 18-a jarcentoj. — 3. Novĉeĥ renesanco de la lingvo en la epoko de Jozefo II-a kaj de la kleruleco, en la fino de la 18-a jarcento kaj en la epoko de l’ romantismo, en unua duono de la 19-a jarcento.
 
-Per la kristanismo finiĝis la antaŭhistoria epoko de la ĉeą
+Per la kristanismo finiĝis la antaŭhistoria epoko de la ĉeĥ
 
 lingvo, kaj komenciĝas ĝia antikva epoko daŭrinta proksimume ĝis la fino de la I4-a aŭ la komenco de la 15-a jarcento. La unua parto de la antikva epoko, pli ampleksa laŭ la tempospaco sed malpli fruktoplena, povas esti nomata epoko prepara; ĝi finiĝas per la 13-a jarcento, dum la regado de la lastaj Premislidoj. La lingvo venas sub la influon de du pli progresintaj kulturoj eŭropaj, la latina kaj la germana, jam de
 
@@ -386,9 +382,9 @@ komenco de la 9-a jarcento, sed precipe post la malsukceso
 
 de la tendencoj de Cirilo kaj Metodio; kaj post la falo de la
 
-regno Grandmoravia, komence de la 10-a jarcento. — La politika situacio efikas eĉ en la formiĝado de la unua literatura lingvo ĉe˛oslovaka, la malnova ĉeą. Pro tio, ke la politika
+regno Grandmoravia, komence de la 10-a jarcento. — La politika situacio efikas eĉ en la formiĝado de la unua literatura lingvo ĉeĥoslovaka, la malnova ĉeĥ. Pro tio, ke la politika
 
-gvidado en la ĉe˛oslovaka teritorio translokiĝas daŭre el Moravio kaj Slovakujo en Bohemion, fariĝas Praha la fokuso de
+gvidado en la ĉeĥoslovaka teritorio translokiĝas daŭre el Moravio kaj Slovakujo en Bohemion, fariĝas Praha la fokuso de
 
 la eklezia kaj kultura vivoj; kaj per tio ankaŭ la kerno de la lingva evoluo, respektata de la literatura lingvo, transiĝis ok-cidenten.
 
@@ -396,26 +392,26 @@ Dum kornence ekzistis eblo, ke la literatura lingvo fariĝos
 
 iu dialekto moravia aŭ moravi-slovaka (en la ĉirkaŭaĵo de
 
-grava kastelo Velehrad), do iu centre lokita dialekto ĉe˛oslovaka, de post la 10-a jaroento la ĉefan rolon en la kreado
+grava kastelo Velehrad), do iu centre lokita dialekto ĉeĥoslovaka, de post la 10-a jaroento la ĉefan rolon en la kreado
 
 kaj evoluado de la literatura lingvo ricevis la dialekto de centra Bohemio (ĉirkaŭ Praha). i estis helpata de la centralizo de l’ landa potenco en Praha, de post la fino de la 10-a jarcento.
 
 
 Estas nature, ke la eklezie kultura influo de la latina kaj
 
-gerrnana vidigadis sin precipe en la nomoj de la novaj religiaj kaj kulturaj ideoj, por kiuj la ĉe˛oj ne havis ĝis tiam vortojn.
+gerrnana vidigadis sin precipe en la nomoj de la novaj religiaj kaj kulturaj ideoj, por kiuj la ĉeĥoj ne havis ĝis tiam vortojn.
 
-Tien ĉi apartenas vortoj kiel: kĝíò (kruco), môa (meso), ĝím
+Tien ĉi apartenas vortoj kiel: kĝíž (kruco), mŝa (meso), ĝím
 
 (Roma, la urbo), pogan (pagano), kostel (latine : castellum,
 
-preĝejo), oltár (latine: altare, altaro) vánoce (germane: Weih-nachten, kristnaska festo) k. s.; aŭ vortoj ĉeąj estiĝintaj per traduko aŭ imito de vortoj latinaj: svátost (l.: sacramentum,
+preĝejo), oltár (latine: altare, altaro) vánoce (germane: Weih-nachten, kristnaska festo) k. s.; aŭ vortoj ĉeĥj estiĝintaj per traduko aŭ imito de vortoj latinaj: svátost (l.: sacramentum,
 
-sakramento), trojice (l.: trinitas, triunuo), prozĝetelnost (l.: providentia, providenco), vôemohouci (l.: omnipotens, ĉiopova) k. s. Kiom tiuj vortoj taŭgis al lingvaj bezonoj, videblas el tio ke ili aperas preskaŭ sen ŝanĝo eĉ hodiaŭ en la literaturaj ĉeą kaj slovaka lingvoj.
+sakramento), trojice (l.: trinitas, triunuo), prozĝetelnost (l.: providentia, providenco), vŝemohouci (l.: omnipotens, ĉiopova) k. s. Kiom tiuj vortoj taŭgis al lingvaj bezonoj, videblas el tio ke ili aperas preskaŭ sen ŝanĝo eĉ hodiaŭ en la literaturaj ĉeĥ kaj slovaka lingvoj.
 
 Por la unuaj lingvaj memoraĵoj de tiu ĉi prepara epoko
 
-estas rimarkinda ilia aspekto ortografia: ilia ortografio noma-ta simpla, estas nura imito de la ortografio latina, malatentante la signadon de tiuj ĉeąj specialaj sonoj, por kiuj ne ekzistis modeloj en la latina skribo. Tiel oni ekz. skribis: cas (por elparoli âas, tempo), dete (por djetje, infanoj) k. s. El tiu ĉi lingva epoko, precipe memorindaj kaj ĝis nun vivantaj estas
+estas rimarkinda ilia aspekto ortografia: ilia ortografio noma-ta simpla, estas nura imito de la ortografio latina, malatentante la signadon de tiuj ĉeĥj specialaj sonoj, por kiuj ne ekzistis modeloj en la latina skribo. Tiel oni ekz. skribis: cas (por elparoli čas, tempo), dete (por djetje, infanoj) k. s. El tiu ĉi lingva epoko, precipe memorindaj kaj ĝis nun vivantaj estas
 
 du majestaj patriotaj kantoj religiaj: ”Eternulo, kompatu nin”
 
@@ -425,7 +421,7 @@ morto de reĝo Pĝemysl Otakar II., dum politika malordo, rabe
 
 estris en la lando invadintaj brandenburganoj el Germanujo.
 
-La plej grava epoko de la lingvo kaj literaturo malnovĉeą
+La plej grava epoko de la lingvo kaj literaturo malnovĉeĥ
 
 estas la jarcento 14-a, tempo de Luksemburganoj Johano kaj
 
@@ -435,21 +431,21 @@ Karolo IV. kaj parte ankaŭ Venceslao IV. La lingvo tiam kreskas batalante kontr
 
 sankta Katerina, el la epoko de Karolo IV, la plej bona poemo
 
-malnovĉeą), en studenta liriko erotika kaj parodia (la plej
+malnovĉeĥ), en studenta liriko erotika kaj parodia (la plej
 
-bona, ”Stalisto kaj studento”, estas presita en la Antologio), en religiaj romanoj kaj rakontoj, en amuzaj rakontajoj kaj kronikoj, en vojaĝpriskriboj, en prozo jurista eĉ en kernaj religiaj verkoj de la klasikulo de malnovĉeą prozo; Toma Ôtítnë
+bona, ”Stalisto kaj studento”, estas presita en la Antologio), en religiaj romanoj kaj rakontoj, en amuzaj rakontajoj kaj kronikoj, en vojaĝpriskriboj, en prozo jurista eĉ en kernaj religiaj verkoj de la klasikulo de malnovĉeĥ prozo; Toma Ŝtítnë
 
 (1381 — 1401) k. a.
 
 En la 14. jarcento okazis multaj enaj ŝanĝoj lingvaj precipe fonologiaj. Jam en la 12. jarcento kaj en komeco de la 13.
 
-jc. okazis vokalmodifo a e, e; a ie, i, en kazoj kiel duôa, malnovĉeą duôe, pli poste dativo plurala duôám malnovĉeą
+jc. okazis vokalmodifo a e, e; a ie, i, en kazoj kiel duŝa, malnovĉeĥ duŝe, pli poste dativo plurala duŝám malnovĉeĥ
 
-duôiem, pli poste duôím k. s.; en la 14. jarcento simile ansta-taŭigas vokalojn u ˙ en molaj silaboj iu, iu kaj poste i, í; ekz.
+duŝiem, pli poste duŝím k. s.; en la 14. jarcento simile ansta-taŭigas vokalojn u ú en molaj silaboj iu, iu kaj poste i, í; ekz.
 
-akuzativo singulara: duôu, duôiu, duôi (animon); boò˙, boòiu,
+akuzativo singulara: duŝu, duŝiu, duŝi (animon); božú, božiu,
 
-boòí (dian); ie estas anstataŭigata per í: miera — míra (mezuro); anstataŭ ŭ — uo: bŭh — Buoh (Dio) k. s.; anstataŭ ˙ — au: s˙d saud (juĝo) k. s.; En tiu tempo evoluis ankaŭ la tipa ĉeą
+boží (dian); ie estas anstataŭigata per í: miera — míra (mezuro); anstataŭ ŭ — uo: bŭh — Buoh (Dio) k. s.; anstataŭ ú — au: súd saud (juĝo) k. s.; En tiu tempo evoluis ankaŭ la tipa ĉeĥ
 
 konsonanto ĝel la pli malnova mola r en kazoj kiel moĝe el
 
@@ -459,75 +455,75 @@ unusola simpla oscila konsonanto, ĉe kies artikado estiĝas
 
 samtempe susuro sibla).
 
-Tiuj ĉi kaj aliaj ŝanĝoj de la ĉeą lingvo ne okazis sur la tuta teritorio de la lingvo ĉe˛oslovaka, sed plejparte sole sur ĝia okcidenta duono, dum la dialektoj orientaj, pli disigitaj de la politika, kultura kaj lingva centro, ne estis atingitaj de tiuj ŝanĝoj kaj konservis plejparte sian staton maljunan.
+Tiuj ĉi kaj aliaj ŝanĝoj de la ĉeĥ lingvo ne okazis sur la tuta teritorio de la lingvo ĉeĥoslovaka, sed plejparte sole sur ĝia okcidenta duono, dum la dialektoj orientaj, pli disigitaj de la politika, kultura kaj lingva centro, ne estis atingitaj de tiuj ŝanĝoj kaj konservis plejparte sian staton maljunan.
 
 Ankaŭ laŭ la vidmaniero ortografia ŝanĝiĝas, en la XII. jc.,
 
-la stato de la malnova ĉeą lingvo. Anstataŭ la primitiva ortografio simpla, venas ortografio zeŭgma, klopodanta esprirni la specialajn ĉeąjn sonojn per liter-grupo, simile kiel ĝi
+la stato de la malnova ĉeĥ lingvo. Anstataŭ la primitiva ortografio simpla, venas ortografio zeŭgma, klopodanta esprirni la specialajn ĉeĥjn sonojn per liter-grupo, simile kiel ĝi
 
-estas ĝis nun en la pola aŭ hungara. Ekz. anstataŭ ĉ oni akribas cz, chz, anstataŭ ŝ sz k. s. Ekz. czas, chzas, âas (tempo).
+estas ĝis nun en la pola aŭ hungara. Ekz. anstataŭ ĉ oni akribas cz, chz, anstataŭ ŝ sz k. s. Ekz. czas, chzas, čas (tempo).
 
 Kompreneble tiu ortografio havis diferencojn, ofte eĉ en la
 
-diversaj manuskriptoj de la sama verko. Kaj, kvankam la malnovĉeąj verkistoj verkis per lingvo ĝenerale unueca, tamen
+diversaj manuskriptoj de la sama verko. Kaj, kvankam la malnovĉeĥj verkistoj verkis per lingvo ĝenerale unueca, tamen
 
-diversloke aperas apartecoj de aŭtoroj aŭ de kopiintoj de tekstoj. La lingvo nepre bezonis organizanton, kaj tiun ĝi ricevis en persono de unua ĉeą filologo Majstro Jan Hus (1370-1415).
+diversloke aperas apartecoj de aŭtoroj aŭ de kopiintoj de tekstoj. La lingvo nepre bezonis organizanton, kaj tiun ĝi ricevis en persono de unua ĉeĥ filologo Majstro Jan Hus (1370-1415).
 
-Per la apero de Hus komenciĝas nova epoko de la ĉeą
+Per la apero de Hus komenciĝas nova epoko de la ĉeĥ
 
 lingvo, epoko meza etendiĝanta de la komenco de l’ 15. jarcento, tra florado en la 16. jc. kaj epoko dekadenca en la 17.
 
 kaj 18. jarcentoj, ĝis la komencoj de la nacia lingva renesanco, en la lasta triono de la 18. jarcento.
 
-Hus alportis al la ĉeą literatura lingvo refreŝiĝon el vivaj
+Hus alportis al la ĉeĥ literatura lingvo refreŝiĝon el vivaj
 
-fontoj popolaj, donis per siaj verkoj modelon por la ĉeą prozo, konvene igis la lingvon konstanta sur la bazo de la dialek-ta centrobohemia kaj sprite korektis ĝian ortografion. Anstataŭ la malnova ortografio zeŭgma li enkondukis ortografion
+fontoj popolaj, donis per siaj verkoj modelon por la ĉeĥ prozo, konvene igis la lingvon konstanta sur la bazo de la dialek-ta centrobohemia kaj sprite korektis ĝian ortografion. Anstataŭ la malnova ortografio zeŭgma li enkondukis ortografion
 
 diakritikan, t. e. li anstataŭigis la zeŭgmojn per literoj supersignitaj, per linietoj kaj punktoj. Ekz. chzazz, czass = cas, rec, pis, delo (= tempo; lingvo, skribu, verko).
 
-La husana movado, el kiu maturiĝis ankaŭ la granda pensulo Petr Chelâickë (1390-146o), kaj la nacia konscio, fortiĝinta tiom mirige pro la husanismo, helpadis al la disvastiĝo
+La husana movado, el kiu maturiĝis ankaŭ la granda pensulo Petr Chelčickë (1390-146o), kaj la nacia konscio, fortiĝinta tiom mirige pro la husanismo, helpadis al la disvastiĝo
 
-de la ĉeą lingve kaj al la pligrandigo de ĝia respekto en la
+de la ĉeĥ lingve kaj al la pligrandigo de ĝia respekto en la
 
-lando, eĉ ekster ĝi. Bedaŭrinde, la ĉeą reformema movado
+lando, eĉ ekster ĝi. Bedaŭrinde, la ĉeĥ reformema movado
 
 enhavis pro sia asketismo ne unu danĝeron por la evoluo de
 
 
-la ĉeą lingvo. Estis bezone nutri la evoluon de la lingvo ankoraŭ per ia alia regenera principo. Tia fariĝis — precipe de
+la ĉeĥ lingvo. Estis bezone nutri la evoluon de la lingvo ankoraŭ per ia alia regenera principo. Tia fariĝis — precipe de
 
-post la dua duono de la 15. jarcento, post la fino de la husanaj tempestoj — la humanismo. Tiel vivis la ĉeą lingvo en la
+post la dua duono de la 15. jarcento, post la fino de la husanaj tempestoj — la humanismo. Tiel vivis la ĉeĥ lingvo en la
 
-15-a kaj 16-a jarcentoj per tuteca kaj diversfaka vivo, precipe kiam el la kombino de la plej belaj floroj de l’ ĉeą kristanismo en Bohemio kaj Moravio, la idealo de ĉeąj Fratoj kun
+15-a kaj 16-a jarcentoj per tuteca kaj diversfaka vivo, precipe kiam el la kombino de la plej belaj floroj de l’ ĉeĥ kristanismo en Bohemio kaj Moravio, la idealo de ĉeĥj Fratoj kun
 
 la eŭropa humanismo kreskas, inter la anoj de la llnuiĝo de
 
-Fratoj, brila generacio verkista, kiu donacis al sia nacio la plej gravajn verkojn de sia epoko. La normojn, kiujn la Fratoj sekvis, enhavas unu el la plej memorindaj libroj ĉeąj Gramatiko ĉeą (Gramatika âeská) el la j. 1571, verko, de ĉiuflanke
+Fratoj, brila generacio verkista, kiu donacis al sia nacio la plej gravajn verkojn de sia epoko. La normojn, kiujn la Fratoj sekvis, enhavas unu el la plej memorindaj libroj ĉeĥj Gramatiko ĉeĥ (Gramatika česká) el la j. 1571, verko, de ĉiuflanke
 
 klera episkopo de la Unuiĝo Jan Blahoslav (1523-1571). La
 
-plej ŝatata verko de la Unuiĝo estis la fama ses-voluma Biblio de Kralice (1579-1593); ĝia brila lingvo, el kiu spiras la efektiva spirito de la ĉeą lingvo, kulminigas la unuecon de
+plej ŝatata verko de la Unuiĝo estis la fama ses-voluma Biblio de Kralice (1579-1593); ĝia brila lingvo, el kiu spiras la efektiva spirito de la ĉeĥ lingvo, kulminigas la unuecon de
 
-la literatura lingvo sur la teritorio ĉeą kaj slovaka kaj ĝi fariĝas, ankoraŭ en fino de la 18-a kaj komenco de la 19-a jarcentoj, bazo por la novĉeą lingvo literatura. Per la Biblio de Kralice estis fiksita ankaŭ la tiel nomita ortografio de Fratoj, nomata ankaŭ laŭ la Biblio ortografio de Kralice. i estas la iom ŝanĝita ortografio de Hus, parte malbonigita, parte malmulte transformita. Laŭ ĝi ekz. la silaboj ñe, Ð/e, Ðee — laŭ
+la literatura lingvo sur la teritorio ĉeĥ kaj slovaka kaj ĝi fariĝas, ankoraŭ en fino de la 18-a kaj komenco de la 19-a jarcentoj, bazo por la novĉeĥ lingvo literatura. Per la Biblio de Kralice estis fiksita ankaŭ la tiel nomita ortografio de Fratoj, nomata ankaŭ laŭ la Biblio ortografio de Kralice. i estas la iom ŝanĝita ortografio de Hus, parte malbonigita, parte malmulte transformita. Laŭ ĝi ekz. la silaboj ñe, Ð/e, Ðee — laŭ
 
 ortografio Husa ne, de, te — estas signataj kiel en la nuna
 
-ĉeą: ne, de, te.
+ĉeĥ: ne, de, te.
 
 Baldaŭ poste, post la epoko de pasiaj bataloj pro religiaj en
 
-la ĉeą teritorio, venas la plej granda katastrofo por la ĉeąj
+la ĉeĥ teritorio, venas la plej granda katastrofo por la ĉeĥj
 
-nacio kaj lingvo. Tuj en la komenco de la tridekjara milito, en la j. 1620, en batalo sur ”Blanka Monto” (Bílá hora) apud Praha, estis tute venkita la armeo de la ĉe˛oj ribelintaj kontraŭ
+nacio kaj lingvo. Tuj en la komenco de la tridekjara milito, en la j. 1620, en batalo sur ”Blanka Monto” (Bílá hora) apud Praha, estis tute venkita la armeo de la ĉeĥoj ribelintaj kontraŭ
 
 
-la habsburga imperiestro Ferdinando. De tiu malvenko komenciĝas la dekadenco kaj persekutado de la ĉeą lingvo kunigita kun la persekutado de la riĉa kaj valorega nekatolika
+la habsburga imperiestro Ferdinando. De tiu malvenko komenciĝas la dekadenco kaj persekutado de la ĉeĥ lingvo kunigita kun la persekutado de la riĉa kaj valorega nekatolika
 
-literaturo ĉeą. Tiu persekutado pliintensiĝis en la 18-a jarcento. La lingvo ĉeą cedas iom post iom el la delegitaroj kaj
+literaturo ĉeĥ. Tiu persekutado pliintensiĝis en la 18-a jarcento. La lingvo ĉeĥ cedas iom post iom el la delegitaroj kaj
 
 tribunaloj, el la urbodomoj kaj preĝejoj kaj estas anstataŭiga-ta per la germana. La enlanda literatura verkado, plejparte
 
-kun tendenco kontraŭ-reformacia, kaj eĉ la verkoj pri ĉeą
+kun tendenco kontraŭ-reformacia, kaj eĉ la verkoj pri ĉeĥ
 
 gramatiko konvinke atestas pri la granda dekadenco lingva,
 
@@ -535,46 +531,46 @@ kies plej profunda grado estis atingita en la dua duono de la
 
 18-a jarcento.
 
-Kaj intertempe, ekster la limoj de la patrujo, mortas la lastaj ĉeąj generacioj de ne-katolikaj ekzilitoj verkantaj en fremdlando eminentajn verkojn ĉeąjn; inter ili plej supren
+Kaj intertempe, ekster la limoj de la patrujo, mortas la lastaj ĉeĥj generacioj de ne-katolikaj ekzilitoj verkantaj en fremdlando eminentajn verkojn ĉeĥjn; inter ili plej supren
 
 levas sin la figuro de Jan Amos Komenskë (Johannes Amos
 
 Comenius, 1592-1670), unu el la plej eminentaj spiritoj de la
 
-samtempa homaro. Komenskë verkis ankaŭ ampleksan verkon Trezoro de la lingvo ĉeą (Poklad jazyka âeského) vidiganta la gramatikan, vortaran kaj frazeologian riĉecon de la
+samtempa homaro. Komenskë verkis ankaŭ ampleksan verkon Trezoro de la lingvo ĉeĥ (Poklad jazyka českého) vidiganta la gramatikan, vortaran kaj frazeologian riĉecon de la
 
-ĉeą lingvo; sed tiu verko forbrulis kiel manuskripto, dum
+ĉeĥ lingvo; sed tiu verko forbrulis kiel manuskripto, dum
 
 tragika vaga pilgrimado de la maljuniĝinta scienculo, en la
 
 pola urbo Leszno (j. 1656). Komenskë perdis tie per tiu brulo sian tutan havaĵon, grandan bibliotekon kaj areton da manuskriptoj, sed pleje li bedaŭris la perdon neripareblan de la
 
-”Trezoro de la lingvo ĉeą”.
+”Trezoro de la lingvo ĉeĥ”.
 
-Nur la klerula epoko, en la fino de la 18-a jarcento, alportis al la ĉeąj landoj liherigon de la premoj kulturaj, eklezia kaj parte ankaŭ nacia, forigis de la popolo la socian subpremon kaj preparis grundon por la ĉeą nacia kaj lingva renesanco. Tiam komenciĝas en Bohemio denove serioza esplorado scienca, kio videblas ankaŭ en la ĉeą lingvistiko. Estas
+Nur la klerula epoko, en la fino de la 18-a jarcento, alportis al la ĉeĥj landoj liherigon de la premoj kulturaj, eklezia kaj parte ankaŭ nacia, forigis de la popolo la socian subpremon kaj preparis grundon por la ĉeĥ nacia kaj lingva renesanco. Tiam komenciĝas en Bohemio denove serioza esplorado scienca, kio videblas ankaŭ en la ĉeĥ lingvistiko. Estas
 
-nature, ke la unua klopodado de la ĉeąj patriotoj estis dediĉita al la lingvo; aperas ”defendoj” de la ĉeą lingvo, estas eldonataj malnovaj ĉeąj libroj, estas fondataj gazetoj, estas
+nature, ke la unua klopodado de la ĉeĥj patriotoj estis dediĉita al la lingvo; aperas ”defendoj” de la ĉeĥ lingvo, estas eldonataj malnovaj ĉeĥj libroj, estas fondataj gazetoj, estas
 
-fondata ĉeą teatro; oni komencas studi la lingvon de la pli
+fondata ĉeĥ teatro; oni komencas studi la lingvon de la pli
 
-feliĉaj tempoj, la lingvon ĉeąn kaj la lingvon de florado en
+feliĉaj tempoj, la lingvon ĉeĥn kaj la lingvon de florado en
 
 la meza epoko; oni turnas la atenton al la lingvo kaj literaturo popolaj, precipe al la popol-kantoj.
 
-Estis feliĉo por la ĉeą nacio, ke ĝi havis tuj sur la sojlo de sia renesanco tian eminentan kaj diversflankan filologon, kia
+Estis feliĉo por la ĉeĥ nacio, ke ĝi havis tuj sur la sojlo de sia renesanco tian eminentan kaj diversflankan filologon, kia
 
-estis Josef Dobrovskë (1753-1829). Tiu ĉi patriarko de la slava kaj ĉeą filologioj penetris profunden en la strukturon de
+estis Josef Dobrovskë (1753-1829). Tiu ĉi patriarko de la slava kaj ĉeĥ filologioj penetris profunden en la strukturon de
 
-la ĉeą lingvo kaj en ĝian evoluon kaj akravide li montris la
+la ĉeĥ lingvo kaj en ĝian evoluon kaj akravide li montris la
 
-lingvon de la Fratoj kaj nedifektitan parolon popolan kiel ĉefajn fontojn de renaskiĝanta lingvo novĉeą. La ĉeą denove iom post iom eniras en la lernejojn kaj estas kreataj societoj por ĝia kulturado. Per tradukoj el fremdaj literaturoj kaj fervora kulturado de sciencoj estas multigataj frazeologio kaj vortaro. Jam tuj ĉe komenco de studoj pri la ĉeą lingvo aperas verko tre eminenta en sia tempo : ”Vortaro de la lingvo
+lingvon de la Fratoj kaj nedifektitan parolon popolan kiel ĉefajn fontojn de renaskiĝanta lingvo novĉeĥ. La ĉeĥ denove iom post iom eniras en la lernejojn kaj estas kreataj societoj por ĝia kulturado. Per tradukoj el fremdaj literaturoj kaj fervora kulturado de sciencoj estas multigataj frazeologio kaj vortaro. Jam tuj ĉe komenco de studoj pri la ĉeĥ lingvo aperas verko tre eminenta en sia tempo : ”Vortaro de la lingvo
 
-ĉeą” (Slovník jazyka âeského) de la senlaca patrioto Josef
+ĉeĥ” (Slovník jazyka českého) de la senlaca patrioto Josef
 
 Jungmann, en kvin gigantaj volumoj, en la j. 1835-1839. Sur
 
 
-va vortar-materialo la ampleksa ”ĉeą-germana vortaro precipe gramatike frazeologi.” (Âesko-némeckë slovník zvláôté
+va vortar-materialo la ampleksa ”ĉeĥ-germana vortaro precipe gramatike frazeologi.” (Âesko-némeckë slovník zvláŝté
 
 gramaticko-fraseologickë) en Praha (1878-1893) de Frant. S.
 
@@ -587,42 +583,42 @@ lingve, en la lastan etapon de sia luktado por kultura kaj arta
 
 memstariĝo kaj politika kaj nacia liberiĝo. La dua duono de
 
-la 19-a kaj unuaj jaroj de la 20-a jarcentoj estas tre signifa periodo en la nacia vivo. Tiam la ĉiuflanka florado de literaturoj beletristika kaj scienca, kunigita kun tendencaro al nacia ĉeą kulturo kaj arto, nutras spirite ankaŭ la nacian movadon politikan kaj preparas tiamaniere la grundon por nacia revolucio kaj memstareco. Tiu ĉi signifoplena epoko estas
+la 19-a kaj unuaj jaroj de la 20-a jarcentoj estas tre signifa periodo en la nacia vivo. Tiam la ĉiuflanka florado de literaturoj beletristika kaj scienca, kunigita kun tendencaro al nacia ĉeĥ kulturo kaj arto, nutras spirite ankaŭ la nacian movadon politikan kaj preparas tiamaniere la grundon por nacia revolucio kaj memstareco. Tiu ĉi signifoplena epoko estas
 
 karakterizata ne sole per intensa kaj ampleksa disvastiĝo de
 
-la lingvo ĉeą, sed ankaŭ per kulmino en ĝia scienca esploro. Malmultaj lingvoj eŭropaj estis tiom detale kaj perfekte
+la lingvo ĉeĥ, sed ankaŭ per kulmino en ĝia scienca esploro. Malmultaj lingvoj eŭropaj estis tiom detale kaj perfekte
 
-priskribitaj kaj analizitaj fonologie, morfologie, kaj sintakse, kiom la ĉeą en la monumenta verko ”Historia gramatiko de
+priskribitaj kaj analizitaj fonologie, morfologie, kaj sintakse, kiom la ĉeĥ en la monumenta verko ”Historia gramatiko de
 
-1a lingvo ĉeą” (Historická mluvnioe jazyka âeského) de Jan
+1a lingvo ĉeĥ” (Historická mluvnioe jazyka českého) de Jan
 
 Gebauer (I-a volumo en 1894, III/1. en 1896, III/2 en 1898 kaj 1909; IV. post la morto de l’ aŭtoro en 1929).
 
 
 LITERATURA SLOVAKA LINGVO
 
-La literatura slovaka lingvo estas la pli juna el la du literaturaj lingvoj evoluiĝintaj sur la teritorio de la ĉe˛oslovaka
+La literatura slovaka lingvo estas la pli juna el la du literaturaj lingvoj evoluiĝintaj sur la teritorio de la ĉeĥoslovaka
 
-lingvo. Literatura lingvo kaj aparta literaturo slovakaj ekzistas nur iom pli ol cent jarojn. Pli frue, precipe de la 15-a ĝis la 19-a jarcento, vivis ankaŭ en Slovakujo, kiel lingvo literatura, la ĉeą: komuna kulturlingvo de de ĉe˛oj kaj slovakoj,
+lingvo. Literatura lingvo kaj aparta literaturo slovakaj ekzistas nur iom pli ol cent jarojn. Pli frue, precipe de la 15-a ĝis la 19-a jarcento, vivis ankaŭ en Slovakujo, kiel lingvo literatura, la ĉeĥ: komuna kulturlingvo de de ĉeĥoj kaj slovakoj,
 
 gente kaj lingve tre proksimaj.
 
 Nur en fino de la 18-a jaroento Anton Bernolák (1762-
 
-1813) kaj en mezo de la 19-a jarcento Ludovit Ôt˙r (1815-1856), M. M. Hodòa (1811-1870) kaj J. L. M. Hurban (1817-1888) donis bazon por memstara literatura lingvo slovaka. Jam antaŭ
+1813) kaj en mezo de la 19-a jarcento Ludovit Ŝtúr (1815-1856), M. M. Hodža (1811-1870) kaj J. L. M. Hurban (1817-1888) donis bazon por memstara literatura lingvo slovaka. Jam antaŭ
 
-Bernolák oni trovas en ĉeąj literaturaĵoj en Slovakujo nekonsciajn koncedojn fonologiajn, morfologiajn kaj vortarajn
+Bernolák oni trovas en ĉeĥj literaturaĵoj en Slovakujo nekonsciajn koncedojn fonologiajn, morfologiajn kaj vortarajn
 
 al la popola lingvo slovaka. Konscian provon enkonduki la
 
-slovakan kiel lingvon literaturan faris Anton Bernolák. Li fariĝis fondinto kaj leĝdoninto de la literatura slovaka lingvo per latine verkitaj traktaĵoj filologiaj kaj gramatikaj kaj per ampleksa ”Vortaro slovaka-ĉeą-latina-germana-hungara” (Slowar Slowenskí Âesko-Latinsko-Ñemecko-Uherskí) en Buda
+slovakan kiel lingvon literaturan faris Anton Bernolák. Li fariĝis fondinto kaj leĝdoninto de la literatura slovaka lingvo per latine verkitaj traktaĵoj filologiaj kaj gramatikaj kaj per ampleksa ”Vortaro slovaka-ĉeĥ-latina-germana-hungara” (Slowar Slowenskí Âesko-Latinsko-Ñemecko-Uherskí) en Buda
 
 (Budapest) en j. 1825-1827. La slovaka lingvo de Bernolák baziĝis sur dialekto okcident-slovaka kaj ne transvivis unu generacion.
 
-Male, la provo de L. Ôt˙r kaj liaj amikoj, en la mezo de la 19-a jarcento, sukcesis. Ili uzis kiel bazon de la literatura slovaka lingvo la dialekton centro-slovakan. La lingvo de Ôt˙r naskiĝis en j. 1844, kvankam decidite pri ĝi estis jam pli frue,
+Male, la provo de L. Ŝtúr kaj liaj amikoj, en la mezo de la 19-a jarcento, sukcesis. Ili uzis kiel bazon de la literatura slovaka lingvo la dialekton centro-slovakan. La lingvo de Ŝtúr naskiĝis en j. 1844, kvankam decidite pri ĝi estis jam pli frue,
 
-precipe en la konata kunveno de Ôt˙r, Hodòa kaj Hurban en
+precipe en la konata kunveno de Ŝtúr, Hodža kaj Hurban en
 
 Hlboké (1843). La unua slovaka libro en la nova literatura
 
@@ -632,29 +628,29 @@ Hurban ”Nitra” (nomo de la urbo) el j. 1844. Du jarojn poste komencis Hurban
 
 sciencojn, artojn, literaturon” (Slovenskej pohlady na vedy,
 
-umenie, a literat˙ru) kaj la saman jaron (1846) aperigis Ôt˙r du verkojn por argumenti por la literatura slovaka lingvo: ”Dialekto slovaka aŭ bezono verki en tiu ĉi di.alekto” (Náreĉia
+umenie, a literatúru) kaj la saman jaron (1846) aperigis Ŝtúr du verkojn por argumenti por la literatura slovaka lingvo: ”Dialekto slovaka aŭ bezono verki en tiu ĉi di.alekto” (Náreĉia
 
-slovenskuo alebo potreba písania v tomto náreâí), kiu ĝin defendas; ”Instruo de la lingvo slovaka” (Nauka reĉi slovenskej), kiu enhavas gramatikon de la lingvo. La ideo de Ôt˙r akiris
+slovenskuo alebo potreba písania v tomto nárečí), kiu ĝin defendas; ”Instruo de la lingvo slovaka” (Nauka reĉi slovenskej), kiu enhavas gramatikon de la lingvo. La ideo de Ŝtúr akiris
 
 baldaŭ entuziasmajn adeptojn inter la slovaka junularo eĉ
 
 inter pli aĝaj verkistoj, kiaj estis K. Kuzmány (1806-1866), D.
 
-Lichard (1812-1882) k. a. Baldaŭ ricevas la slovaka de Ôt˙r an-kaŭ poezian konsekron per eminentaj poemoj Marina kaj
+Lichard (1812-1882) k. a. Baldaŭ ricevas la slovaka de Ŝtúr an-kaŭ poezian konsekron per eminentaj poemoj Marina kaj
 
-Detvan de Andrej Sládkoviâ (1820-1872).
+Detvan de Andrej Sládkovič (1820-1872).
 
-Depost tempo de Ôt˙r ĝis la tagoj hodiaŭaj, la literatura slovaka lingvo transiris ankoraŭ diversajn ŝanĝojn. La lingvo de
+Depost tempo de Ŝtúr ĝis la tagoj hodiaŭaj, la literatura slovaka lingvo transiris ankoraŭ diversajn ŝanĝojn. La lingvo de
 
-Ôt˙r estis ja tuj ĉe la komenco akceptita principe preskaŭ ĝenerale, sed ortografia unueco ne ekzistis. Baldaŭ aŭdiĝis voĉoj kontraŭ la fonetika ortografio de ŝt˙r kaj kontraŭ kelkaj dia-lektaj formoj de lia lingvo. Precipe M. M. Hodòa akre kritikis la Ôt˙ran ortografion kaj esprimis novajn normojn, kiuj poste unuecigis kaj kontentigis ĉiujn slovakojn. Tiel jam en la j.
+Ŝtúr estis ja tuj ĉe la komenco akceptita principe preskaŭ ĝenerale, sed ortografia unueco ne ekzistis. Baldaŭ aŭdiĝis voĉoj kontraŭ la fonetika ortografio de ŝtúr kaj kontraŭ kelkaj dia-lektaj formoj de lia lingvo. Precipe M. M. Hodža akre kritikis la Ŝtúran ortografion kaj esprimis novajn normojn, kiuj poste unuecigis kaj kontentigis ĉiujn slovakojn. Tiel jam en la j.
 
-1851 en Bratislava interkonsentis la slovakaj verkistoj katolikaj kaj protestantaj pri adaptiĝo al la literatura slovaka ling-vo kaj al ĝia ortografio laŭ la normoj de Hodòa. Laŭ la principoj de tiu interkonsento verkis M. Hattala ”Mallongan gramatikon slovakan” (en Bratislava 1852), alproksimigante la
+1851 en Bratislava interkonsentis la slovakaj verkistoj katolikaj kaj protestantaj pri adaptiĝo al la literatura slovaka ling-vo kaj al ĝia ortografio laŭ la normoj de Hodža. Laŭ la principoj de tiu interkonsento verkis M. Hattala ”Mallongan gramatikon slovakan” (en Bratislava 1852), alproksimigante la
 
-slovakan al la ĉeą. Tiu ĉi gramatiko, aprobita de la societo
+slovakan al la ĉeĥ. Tiu ĉi gramatiko, aprobita de la societo
 
 ”Patrino slovaka” (Matica slovenská), fariĝis efektiva bazo de la nuna slovaka literatura lingvo. Inter la kulturantoj de la
 
-slovaka gramatiko poste precipe eminentiĝis Samuel Czambel (1856-1910) kaj Jozef Ôkultéty (*1853). Precipe la ”Gvidlibro de literatura lingvo slovaka” (RukoväÐe spisovnej reĉi
+slovaka gramatiko poste precipe eminentiĝis Samuel Czambel (1856-1910) kaj Jozef Ŝkultéty (*1853). Precipe la ”Gvidlibro de literatura lingvo slovaka” (RukoväÐe spisovnej reĉi
 
 
 En la plej lasta tempo oni laboras en Slovakujo tre diligente
@@ -663,39 +659,39 @@ pri ĉiuj fakoj de slovaka filologio. Sed daŭre restas, kiel la plej gravaj tas
 
 slovaka lingvo.
 
-La restarigo de la nacia memstareco de ĉe˛oj kaj slovakoj
+La restarigo de la nacia memstareco de ĉeĥoj kaj slovakoj
 
-inter la limoj de la ĉe˛oslovaka respubliko malfermis por la
+inter la limoj de la ĉeĥoslovaka respubliko malfermis por la
 
-literaturoj ĉeą kaj slovaka, kaj por la kulturado de ambaŭ
+literaturoj ĉeĥ kaj slovaka, kaj por la kulturado de ambaŭ
 
-literaturaj formoj de la nacia lingvo, novajn eblojn kaj horizontojn neatentatajn antaŭ la renverso. Tri ĉe˛oslovakaj universitatoj (en Praha, Brno, Bratislava), vico de sciencistaj so-cietoj en Praha, Brno, Bratislava, Turĉiansky Sv. Martin organizis, ofte laŭ la sama plano, esploradon de la ĉe˛oslovaka
+literaturaj formoj de la nacia lingvo, novajn eblojn kaj horizontojn neatentatajn antaŭ la renverso. Tri ĉeĥoslovakaj universitatoj (en Praha, Brno, Bratislava), vico de sciencistaj so-cietoj en Praha, Brno, Bratislava, Turĉiansky Sv. Martin organizis, ofte laŭ la sama plano, esploradon de la ĉeĥoslovaka
 
-lingvo kaj de ambaŭ ĝiaj literaturaj formoj. Kiel por la ĉe˛o,
+lingvo kaj de ambaŭ ĝiaj literaturaj formoj. Kiel por la ĉeĥo,
 
 
-krom lia literatura ĉeą, ankaŭ la slovaka estas lia literatura lingvo, same, al la slovako, krom lia slovaka, ankaŭ la ĉeą
+krom lia literatura ĉeĥ, ankaŭ la slovaka estas lia literatura lingvo, same, al la slovako, krom lia slovaka, ankaŭ la ĉeĥ
 
 estas lia necesa lingvo literatura, precipe en literaturo scienea.
 
-En la ĉe˛oslovaka respubliko neniam iros la evoluo de la
+En la ĉeĥoslovaka respubliko neniam iros la evoluo de la
 
 du literaturaj lingvoj kontraŭ si, sed iliaj vojoj estos paralelaj, apud si. La samaj pro siaj komunaj bazo kaj evoluo, siaspe-caj ĉiu el ili ambaŭ per koloro kaj karaktereco de sia aparta
 
-genteco, la literaturaj lingvoj ĉeą kaj slovaka estos instrumentoj de la komuna nacia kulturo ĉe˛o-slovaka kaj ĝiaj reprezentantoj inter kaj ekster la limoj de sia teritorio.
+genteco, la literaturaj lingvoj ĉeĥ kaj slovaka estos instrumentoj de la komuna nacia kulturo ĉeĥo-slovaka kaj ĝiaj reprezentantoj inter kaj ekster la limoj de sia teritorio.
 
 Stan. Kamarët.
 
 
-**Tomáô Gaĝigue Masaryk**
+**Tomáŝ Gaĝigue Masaryk**
 
 (1850 —)
 
-*La unua prezidanto de la ĉe˛oslovaka Respubliko, elektebla ĝisvive. *
+*La unua prezidanto de la ĉeĥoslovaka Respubliko, elektebla ĝisvive. *
 
-*Antaŭ la mondmilito profesoro de sociologio kaj filozofio ĉe la ĉeą* *universitato en Praha (de 1882). Tuj de la komenco li aktive partoprenis la publikan vivon, ofte starante en la centro de disputo, defendante vidmanierojn nepopularajn aŭ nekutimajn, kiuj poste tre ofte pruviĝis pravaj, utilaj aŭ veraj. En j. 1891 kaj 1907 li estis elektita deputi-to en la Aŭstria parlamento en Wien. Liaj ĉefaj verkoj: Elementoj de* *konkreta logiko, ĉeą problemo, Sociala problemo, Ruslando kaj* *Eŭropo. Lia teorio, ke la senco de la ĉeą historio estas la efektivigo* *de la humaneca idealo, kies bazo estas la religieco, trovis vastan resonon, kvankam ne ĝeneralan akcepton. La suba traktaĵo redonas ĝin* *per propraj vortoj de la aŭtoro el lia verko ”Jan Hus”. (aperinta unuan* *fojon en j. 1896.)*
+*Antaŭ la mondmilito profesoro de sociologio kaj filozofio ĉe la ĉeĥ* *universitato en Praha (de 1882). Tuj de la komenco li aktive partoprenis la publikan vivon, ofte starante en la centro de disputo, defendante vidmanierojn nepopularajn aŭ nekutimajn, kiuj poste tre ofte pruviĝis pravaj, utilaj aŭ veraj. En j. 1891 kaj 1907 li estis elektita deputi-to en la Aŭstria parlamento en Wien. Liaj ĉefaj verkoj: Elementoj de* *konkreta logiko, ĉeĥ problemo, Sociala problemo, Ruslando kaj* *Eŭropo. Lia teorio, ke la senco de la ĉeĥ historio estas la efektivigo* *de la humaneca idealo, kies bazo estas la religieco, trovis vastan resonon, kvankam ne ĝeneralan akcepton. La suba traktaĵo redonas ĝin* *per propraj vortoj de la aŭtoro el lia verko ”Jan Hus”. (aperinta unuan* *fojon en j. 1896.)*
 
-LA SENCO DE LA ĈE˘OSLOVAKA NACIO
+LA SENCO DE LA ĈEĤOSLOVAKA NACIO
 
 Nia nacia renaskiĝo, pri kiu ni klopodas jam de cent jaroj iom konscie, estis tuj en sia komenco spirita batalo
 
@@ -726,7 +722,7 @@ dua.
 
 Ke nia renaskiĝo estas provo daŭrigi la verkon de Hus, tion
 
-ni vidas ĉe niaj ĉefaj vekantoj kaj ĉe ilia celado: Dobrovskë, Kollár, ŝafaĝík, Palackë, Havlíâek. Aug. Smetana iras plu sur
+ni vidas ĉe niaj ĉefaj vekantoj kaj ĉe ilia celado: Dobrovskë, Kollár, ŝafaĝík, Palackë, Havlíček. Aug. Smetana iras plu sur
 
 vojo surpaŝita de Hus.
 
@@ -738,20 +734,20 @@ kontraŭreformacia, laboras por la nacio pastro katolika kaj
 
 evangelia. Inter la unuaj vekantoj estas longa vico de pastroj
 
-— ĉiuj klopodas por spirita progreso kaj libereco kontraŭ premo kontraŭreformacia. Mi klarigis jam en ”La ĉeą problemo”, kial ĝuste la pastroj estis la unuaj vekantoj.
+— ĉiuj klopodas por spirita progreso kaj libereco kontraŭ premo kontraŭreformacia. Mi klarigis jam en ”La ĉeĥ problemo”, kial ĝuste la pastroj estis la unuaj vekantoj.
 
-Posteuloj de Fratoj (sekvantoj de Hus ankaŭ laŭ la konfesio Kollár, Ôafaĝík, Palackë) verkis al ni la unuan nacian programon renaskiĝan. Precipe Palackë, patro de la nacio, la
+Posteuloj de Fratoj (sekvantoj de Hus ankaŭ laŭ la konfesio Kollár, Ŝafaĝík, Palackë) verkis al ni la unuan nacian programon renaskiĝan. Precipe Palackë, patro de la nacio, la
 
 unua klarigis al ni la sencon de nia historio kaj reformacio,
 
 
-antaŭmetis al ni la kulminon de la tutmonda kaj la bazan ideon de la ĉeą historioj: la religian idealon de la Fratoj — tiun idealon li deklaris, samtempe idealo de si mem kaj de la ĉeą
+antaŭmetis al ni la kulminon de la tutmonda kaj la bazan ideon de la ĉeĥ historioj: la religian idealon de la Fratoj — tiun idealon li deklaris, samtempe idealo de si mem kaj de la ĉeĥ
 
 klopodado nacia, klopodado renaskiĝa.
 
-Havlíâek skribis al tiu ĉi, se mi povas diri, evangelio renaskiĝa epistolojn (de Kutná Hora), Smetana tuŝas jam la
+Havlíček skribis al tiu ĉi, se mi povas diri, evangelio renaskiĝa epistolojn (de Kutná Hora), Smetana tuŝas jam la
 
-estontan evoluon postreformacian — de Dobrovskë ĝis Palackë, Havlíâek kaj Smetana daŭre estas seninterrompa konscia celado por esti ligita al la spirita heredaĵo de la pastroj-reformatoroj kaj por daŭrigi ilian spiriton.
+estontan evoluon postreformacian — de Dobrovskë ĝis Palackë, Havlíček kaj Smetana daŭre estas seninterrompa konscia celado por esti ligita al la spirita heredaĵo de la pastroj-reformatoroj kaj por daŭrigi ilian spiriton.
 
 Ne la personoj de la vekantoj, nek ilia profesio kaj konfesio aperigas ilin kiel daŭrigantojn de la reformatoroj, sed ĉefe ilia doktrinaro ligas ilin kaj nin al tiuj ĉi niaj antaŭuloj: la idealo humaneca, la ideo fundamenta kaj baza, estranta ĉiun
 
@@ -768,23 +764,23 @@ En nia nacia klopodado estas granda manko de interna
 
 vivo, de vivo spirita; la konscio pri tio, ke nia renaskiĝa programo devas esti daŭrigo de tradicioj reformaciaj, estas malforta. Certe estas simptomoj mirigaj, ke en nia prihistoria
 
-scienco oni ne progresis super la klarigon de la ĉeą reformacio donita de Palackë; ke ni ne havas ankoraŭ skribitan historion de nia evoluo laŭ eklezioj, nek historion de kontraŭrejo, ke fremdlando prilaboras multe la verkon de la vivo de
+scienco oni ne progresis super la klarigon de la ĉeĥ reformacio donita de Palackë; ke ni ne havas ankoraŭ skribitan historion de nia evoluo laŭ eklezioj, nek historion de kontraŭrejo, ke fremdlando prilaboras multe la verkon de la vivo de
 
 Hus; ke la traktado pri la monumento de Hus ankaŭ iraĉas —
 
 ĉio ĉi ĵetas sur nacion de Hus lumon mirigan.
 
-Ambaŭ niaj ĝisnunaj iom grandaj partioj, la partio malnovĉeą kaj la novĉeą, tute videble kaj senkaŭze deklinis sin
+Ambaŭ niaj ĝisnunaj iom grandaj partioj, la partio malnovĉeĥ kaj la novĉeĥ, tute videble kaj senkaŭze deklinis sin
 
-de la kultura programo de Palackë kaj de la programo kultura, renaska kaj reforma. La partion malnovĉeąn jam senpere
+de la kultura programo de Palackë kaj de la programo kultura, renaska kaj reforma. La partion malnovĉeĥn jam senpere
 
-gvidas kontraŭrenaskiĝa klerikalismo kaj en la partio novĉeą
+gvidas kontraŭrenaskiĝa klerikalismo kaj en la partio novĉeĥ
 
-Sladkovskë mem rezignis pri tiu ĉi ĉeą programo, transirinte
+Sladkovskë mem rezignis pri tiu ĉi ĉeĥ programo, transirinte
 
 al la ortodoksa eklezio pro motivoj politikaj, kiuj predikas
 
-ideon nomitan cirilo-metodia, tiuj daŭrigas iri sur tiu ĉi vojo kontraŭrenaskiga, neĉeą.
+ideon nomitan cirilo-metodia, tiuj daŭrigas iri sur tiu ĉi vojo kontraŭrenaskiga, neĉeĥ.
 
 Sur unu flanko agado kaj efektiva programo tute aliaj, sur
 
@@ -809,7 +805,7 @@ politike, la renaskiĝo de spirito kontraŭreforma.
 
 Kiu almenaŭ el malproksimo sekvas nian literaturan kaj
 
-spiritan vivon ĝenerale, tiu devis tion ekkoni; sed li devis samtempe ekkoni, ke tiun ĉi kontraŭreforman kaj kontraŭrenaskiĝan tendencaron precipe la novĉe˛ismo, principe liberalisxna, kontraŭstaras nur malvigle: kion tio signifas?
+spiritan vivon ĝenerale, tiu devis tion ekkoni; sed li devis samtempe ekkoni, ke tiun ĉi kontraŭreforman kaj kontraŭrenaskiĝan tendencaron precipe la novĉeĥismo, principe liberalisxna, kontraŭstaras nur malvigle: kion tio signifas?
 
 Tio estas grava problemo nuntempa, tio estas grava problemo nacia. Pri ĝi mi volus hodiaŭ paroli.* Mi ne serĉos la
 
@@ -858,13 +854,13 @@ La plimulto da homoj eble ne atentos tiujn ĉi delikatajn
 
 diferencojn; sed tio ĉi ne estas nur diferencoj laŭnociaj, ili estas samtempe diferencoj laŭ vivaranĝo kaj laŭ nacieco. Nia
 
-nacia, ĉeą idealo humaneca ne estas identa kun la humanismo revolucia;* el nescio pri tiu ĉi diferenco sekvas nia nekapableco ĝuste ligi nin al nia propra estinteco kaj daŭrigi ĝin en spirito efektive ĉeą.
+nacia, ĉeĥ idealo humaneca ne estas identa kun la humanismo revolucia;* el nescio pri tiu ĉi diferenco sekvas nia nekapableco ĝuste ligi nin al nia propra estinteco kaj daŭrigi ĝin en spirito efektive ĉeĥ.
 
-La humaneca idealo ĉeą havas sian historian kaj objektan fundamenton en nia reformacio, ne en la franca revolucio;
+La humaneca idealo ĉeĥ havas sian historian kaj objektan fundamenton en nia reformacio, ne en la franca revolucio;
 
 la humanismo liberalisma ne estas identa kun la humaneco
 
-de nia reformacio. Kiu volas pensi kaj senti ĉeę, devas konscii tiun rilaton.
+de nia reformacio. Kiu volas pensi kaj senti ĉeĥ, devas konscii tiun rilaton.
 
 Kiel mi montris en ”La ĉeha problemo” kaj kiel mi tuj resumos tie ĉi, en nian programon renaskigan penetris tiu ĉi
 
@@ -896,16 +892,16 @@ ankaŭ malutilis nin interne: estante kontenta pri filozofia neado kaj etika kaj
 
 ** Mankas sufiĉo da signifaj vortoj por tiuj ĉi diversaj nocioj: humaneco, humanismo, humanitarianismo, filantropismo k. t. s. *
 
-*estas terminoj, kiujn oni uzadis jam en la XVIII-a jarcento; Kollár* *uzadis la vorton humaneco aŭ ĝian tradukon (homeco), do al ni* *restas nenio krom uzi ĝin ankaŭ. Sed por ni tiu vorto havas espri-mite sencon objektan kaj historian kaj ni do konsekvence parolos* *pri humaneco kaj humaneca ideo aŭ humanitismo lasante la vorton humanismo por kuranta signifo. (Rimarko de la aŭtoro.)* *Rimarko de l’ tradukinto : ”Fratoj”, nomataj ofte en la supera* *teksto, estis eklezia sekto bazanta sur doktrinoj de samtempulo de* *Hus, Petr Chelâickë (1390-1460). Pleje ĝi floris en la 16-a jarcento,* *kiam ĝi posedis kelkajn centojn da komunumoj. La Fratoj dekla-radis, ke la plej grava parto de kristanismo estas ĝia etika enhavo kaj ili klopodis apliki ĝiajn etikajn principojn senkompromise* *en la praktika vivo. Sed tia aplikado ne signifis por ili asketisman* *sintenadon al la vivo. Kontraŭe, ili klopodis, ofte kun tre rimarkinda sukceso, ke ankaŭ la aferoj de la ekstera, korpa mondo estu* *aranĝitaj laŭ volo Dia, t. e. laŭ la postuloj de la plej bone edukita kaj instruita intelekto. El tio sekvis iliaj eminentaj rezultoj en* *administrado de vilaĝoj kaj urbetoj kaj ilia granda kaj sukcesa* *peno, kiun ili dediĉis al konstruado kaj administrado de lernejoj. *
+*estas terminoj, kiujn oni uzadis jam en la XVIII-a jarcento; Kollár* *uzadis la vorton humaneco aŭ ĝian tradukon (homeco), do al ni* *restas nenio krom uzi ĝin ankaŭ. Sed por ni tiu vorto havas espri-mite sencon objektan kaj historian kaj ni do konsekvence parolos* *pri humaneco kaj humaneca ideo aŭ humanitismo lasante la vorton humanismo por kuranta signifo. (Rimarko de la aŭtoro.)* *Rimarko de l’ tradukinto : ”Fratoj”, nomataj ofte en la supera* *teksto, estis eklezia sekto bazanta sur doktrinoj de samtempulo de* *Hus, Petr Chelčickë (1390-1460). Pleje ĝi floris en la 16-a jarcento,* *kiam ĝi posedis kelkajn centojn da komunumoj. La Fratoj dekla-radis, ke la plej grava parto de kristanismo estas ĝia etika enhavo kaj ili klopodis apliki ĝiajn etikajn principojn senkompromise* *en la praktika vivo. Sed tia aplikado ne signifis por ili asketisman* *sintenadon al la vivo. Kontraŭe, ili klopodis, ofte kun tre rimarkinda sukceso, ke ankaŭ la aferoj de la ekstera, korpa mondo estu* *aranĝitaj laŭ volo Dia, t. e. laŭ la postuloj de la plej bone edukita kaj instruita intelekto. El tio sekvis iliaj eminentaj rezultoj en* *administrado de vilaĝoj kaj urbetoj kaj ilia granda kaj sukcesa* *peno, kiun ili dediĉis al konstruado kaj administrado de lernejoj. *
 
 *Multaj eminentaj literaturistoj kaj publikaj agantoj estis iliaj* *anoj; inter aliaj ankaŭ J. Amos Comenius. *
 
 
 **Anonimulo el la 14-a jarcento**
 
-*La suba satira poemo estas unu el studenta mezepoka poezio. i estas* *originala, nedependa de latina modelo. Tia originaleco en tiu epoko* *estas tre rimarkinda. La poemo estas tre populara. Kelkaj ĝiaj versoj* *restis en memoro de multaj ĉe˛oslovakoj el ilia studado de malnov-*
+*La suba satira poemo estas unu el studenta mezepoka poezio. i estas* *originala, nedependa de latina modelo. Tia originaleco en tiu epoko* *estas tre rimarkinda. La poemo estas tre populara. Kelkaj ĝiaj versoj* *restis en memoro de multaj ĉeĥoslovakoj el ilia studado de malnov-*
 
-*ĉeą lingvo en la kvina klaso de duagradaj lernejoj. *
+*ĉeĥ lingvo en la kvina klaso de duagradaj lernejoj. *
 
 STALISTO KAJ STUDENTO
 
@@ -1430,7 +1426,7 @@ Kampulinoj, por min vidi,
 
 tuj kutimas alrapidi.
 
-Surgenue ili ˛ore
+Surgenue ili ĥore
 
 min salutas tre fervore,
 
@@ -1906,14 +1902,14 @@ hejme igi sin informi,
 kaj prefere nokte dormi.
 
 
-*(M. Lukáô)*
+*(M. Lukáŝ)*
 
 * Sendi en Klakburgon = vangofrapi (klak’!)
 
 * Aludo pri la Flan-strato, (celetná ulice) en Prago, kie troviĝis universitata tribunalo (juĝanta inter universitatanoj kaj laikoj).
 
 
-**Karel Havlíâek Borovskë**
+**Karel Havlíček Borovskë**
 
 (1821-1856)
 
@@ -1923,7 +1919,7 @@ kaj prefere nokte dormi.
 
 *Li estis necedema ano de liberalismo, la fundamenton de la ŝtato li* *vidis en liberigita kaj klerigita popolo de meza socia klaso. Li fariĝis* *heroldo de la konvj de sia nacio. En decembro de 1851 li estis in-ternigita de la aŭstria registaro en malgranda urbeto Brixen (en tia-rna suda Tirolo, nun en norda Italujo). Tie li verkis du poemojn, en* *kiuj li per tre akra satiro ridindigas la samtempan aŭstrian polican* *kaj administran absolutisrnon de la registaro (precipe en ”Tirolaj ele-gioj”) kaj la misuzon de la religio por politikaj celoj (precipe en ”Bapto de sankta Vladimiro”). *
 
-*Ni publikigas tie ĉi la ”Duan kanton” de la dua poemo. La poemo* *temas pri la rusa grand-princo Vladimir en Kiev (980-1115). Li estis* *eminenta militisto kaj ŝtatisto. En j. 988 li enkondukis la kristanis-mon en sian princolandon, akceptinte la bapton de misiistoj el Kon-stantinoplo. Tial li fariĝis la unua kristana caro kaj estas heroo de* *multaj popolaj eposoj. La poemo de Havlíâek rakontas, ke caro Vladimir ordonis al la ĉefa pagana slava dio Perun, ke li solenu lian nomo-tagon per tondrado. Sed la dio malĝentile rifuzas. Tiam la caro kon-damnigas la dion per soldata tribunalo al morto kaj anoncas en ĵurnaloj konkurson por plenigi la vakantan postenon de l’ dio. La poemo* *havas dek kantojn, kaj ne estas finita. i estas tre populara ĉe ni. *
+*Ni publikigas tie ĉi la ”Duan kanton” de la dua poemo. La poemo* *temas pri la rusa grand-princo Vladimir en Kiev (980-1115). Li estis* *eminenta militisto kaj ŝtatisto. En j. 988 li enkondukis la kristanis-mon en sian princolandon, akceptinte la bapton de misiistoj el Kon-stantinoplo. Tial li fariĝis la unua kristana caro kaj estas heroo de* *multaj popolaj eposoj. La poemo de Havlíček rakontas, ke caro Vladimir ordonis al la ĉefa pagana slava dio Perun, ke li solenu lian nomo-tagon per tondrado. Sed la dio malĝentile rifuzas. Tiam la caro kon-damnigas la dion per soldata tribunalo al morto kaj anoncas en ĵurnaloj konkurson por plenigi la vakantan postenon de l’ dio. La poemo* *havas dek kantojn, kaj ne estas finita. i estas tre populara ĉe ni. *
 
 *Ofte ĝi estis konfiskata. La suba kanto temas pri malbona humoro de* *dio Perun, kiam li estas rifuzinta la ordonon de la caro. *
 
@@ -2201,9 +2197,9 @@ vin atendas io.
 
 (1811-1870)
 
-*Ar˛ivisto de la urbo Paha. Multe helpis al ekkono de diverseco, beleco* *kaj riĉeco de ĉe˛oslovaka popola poezio. Liaj ”Popolaj kantoj kaj sen-tencoj” estas ĝisnun la plej kompleta kolekto de ĉ. popolaj kantoj. En* *liaj kolektoj de fabeloj (precipe ”Cent popolaj fabeloj kaj mitoj slavaj”) estas belege konservita rakonta ĉarmo de la popolaj fabelistoj. *
+*Arĥivisto de la urbo Paha. Multe helpis al ekkono de diverseco, beleco* *kaj riĉeco de ĉeĥoslovaka popola poezio. Liaj ”Popolaj kantoj kaj sen-tencoj” estas ĝisnun la plej kompleta kolekto de ĉ. popolaj kantoj. En* *liaj kolektoj de fabeloj (precipe ”Cent popolaj fabeloj kaj mitoj slavaj”) estas belege konservita rakonta ĉarmo de la popolaj fabelistoj. *
 
-*Li eldonis multajn verkaĵojn de malnovĉeą literaturo. Tiu scienca laboro influis lian neoftan talenton poetan kaj li verkis ”Bukedon el mitoj naciaj”, kolekton de escepte ĉarmaj baladoj. Ili diferencas de baladoj de la nordaj nacioj; noblaj principoj etikaj respondantaj al mora-laj plaĉoj de la slava animo kombiniĝas kun ekstreme konvena ritmo* *kaj esprimpovo; senco de tiuj perfektaj poemoj estas nek brili nek mi-rigi, sed nobligi la homon, purigi kaj levi lin sur pli altan horizonton. *
+*Li eldonis multajn verkaĵojn de malnovĉeĥ literaturo. Tiu scienca laboro influis lian neoftan talenton poetan kaj li verkis ”Bukedon el mitoj naciaj”, kolekton de escepte ĉarmaj baladoj. Ili diferencas de baladoj de la nordaj nacioj; noblaj principoj etikaj respondantaj al mora-laj plaĉoj de la slava animo kombiniĝas kun ekstreme konvena ritmo* *kaj esprimpovo; senco de tiuj perfektaj poemoj estas nek brili nek mi-rigi, sed nobligi la homon, purigi kaj levi lin sur pli altan horizonton. *
 
 *La temoj de la poemoj estas prenitaj el naivaj popolaj fabeloj, sed la* *poeto sciis krei el ili majstroverkojn de sia speco. *
 
@@ -2529,7 +2525,7 @@ Kvazaŭ kun ĉerko al tombej’,
 
 Kaj en laget’ laŭ sia mor’
 
-Funebre blekas rana ˛or’. —
+Funebre blekas rana ĥor’. —
 
 Kaj li antaŭe — salt’ kaj salt’!
 
@@ -2830,16 +2826,16 @@ Kaj via blanka korp’ pro pun’
 Kun la ĉemizoj samus nun.
 
 
-*(Miloŝ Lukáô)*
+*(Miloŝ Lukáŝ)*
 
 
-**Boòena Némcová**
+**Božena Némcová**
 
 (1820-1862)
 
-*is nun nia plej granda prozistino. ŝia verkaro signifas grandan* *suprenpaŝon de la ĉeą prozo. ”El romantisma studado kaj adorado* *de vilaĝa popolo kaj vilaĝa naturo ŝi kreis imagon de pli alta realo ol* *tiu, kian povas atingi priskribanta folkloristo aŭ analizanta realisto. *
+*is nun nia plej granda prozistino. ŝia verkaro signifas grandan* *suprenpaŝon de la ĉeĥ prozo. ”El romantisma studado kaj adorado* *de vilaĝa popolo kaj vilaĝa naturo ŝi kreis imagon de pli alta realo ol* *tiu, kian povas atingi priskribanta folkloristo aŭ analizanta realisto. *
 
-*En epoko, ĉe kies komenco la ĉeąj socialaj politikistoj starigis en* *centron de sia revolucia programo celon liberigi la terkulturistaron,* *ankaŭ niaj verkistoj entreprenadis por la laboranta kaj amanta, era-ranta kaj sin oferanta vilaĝano laboron liberigan. Boòena Némcová* *helpadis kiel poetino.” (Arne Novák). ŝi estas genia rakontantino de* *popolaj slovakaj kaj ĉeąj fabeloj; kaj majstras la lingvaĵon kaj stilon* *en ili same bone kiom en noveloj kaj rakontoj el vivo vilaĝana kaj en* *folkloraj bildoj. La plej granda ŝia verko estas idilia romano ”Avino”. *
+*En epoko, ĉe kies komenco la ĉeĥj socialaj politikistoj starigis en* *centron de sia revolucia programo celon liberigi la terkulturistaron,* *ankaŭ niaj verkistoj entreprenadis por la laboranta kaj amanta, era-ranta kaj sin oferanta vilaĝano laboron liberigan. Božena Némcová* *helpadis kiel poetino.” (Arne Novák). ŝi estas genia rakontantino de* *popolaj slovakaj kaj ĉeĥj fabeloj; kaj majstras la lingvaĵon kaj stilon* *en ili same bone kiom en noveloj kaj rakontoj el vivo vilaĝana kaj en* *folkloraj bildoj. La plej granda ŝia verko estas idilia romano ”Avino”. *
 
 *ŝia vivo estis plena de iluzioj kaj trompiĝoj kaj finis en granda malriĉeco. ŝi, trompita en sia juneco per spertoj de la edzeca vivo, havis* *kuraĝon, en tiama tempo tre aŭdacan, provi erotikan vivon memstaran kaj resti samtempe zorgema kaj amanta patrino de siaj infanoj. *
 
@@ -2933,7 +2929,7 @@ Kaj unu bildo: Kristo kaj Samaritanino — tiu tre plaĉis al mi
 
 — mi okulojn eĉ ne forturnis dumpreĝe, kaj mi tiel longe rigardis al ĝi, ĝis tio ne plu estis nura bildo! — Antaŭ miaj okuloj li staris en korpo, al li mi preĝis, lin mi petis pri ĉio, kion mi iam bezonis. La patro laŭdis min, ke mi estas pia, li metis min kiel modelon al la aliaj, kiuj dum preĝo vespere kutimis
 
-dormi kaj tage oscedis kaj interpuŝadis sin. Ili ne vidis antaŭ si vivantan portreton de Kristo. — Tiam mi legis plej ŝate Historion pri Genova, tiam mi multe revis pri sorĉumitaj princinoj, pri faroj nekredeblaj, kaj mia plej preferata fantaziaĵo estis — foriri en mona˛inejon, kaj nur pro tio, ke mi aŭdadis, ke la mona˛inoj multon lernas samkiel studentoj, kaj tio estus por mi plej granda ĝojo.
+dormi kaj tage oscedis kaj interpuŝadis sin. Ili ne vidis antaŭ si vivantan portreton de Kristo. — Tiam mi legis plej ŝate Historion pri Genova, tiam mi multe revis pri sorĉumitaj princinoj, pri faroj nekredeblaj, kaj mia plej preferata fantaziaĵo estis — foriri en monaĥinejon, kaj nur pro tio, ke mi aŭdadis, ke la monaĥinoj multon lernas samkiel studentoj, kaj tio estus por mi plej granda ĝojo.
 
 Tiutempe — mi ne havis ankoraŭ aĝon de dektri jaroj, mi
 
@@ -3004,11 +3000,11 @@ Antaŭ 1854.
 *(T. Pumpr)*
 
 
-**Alois Vojtéch Ômilovskë**
+**Alois Vojtéch Ŝmilovskë**
 
 (1837-1887)
 
-*Novelisto kaj romanisto kun temoj malgrandurbaj kaj vilaĝaj, klasi-kuo de prozo pro estetikaj volo kaj planado. Liaj rakontoj enhavas* *majstre karakterizajn figurojn, kaj pentras jen idiliajn jen dramajn situaciojn, ofte kun bonhumora vidmaniero, el la epoko de la florado* *kaj maturiĝado de l’ ĉeą klerigita burĝaro. *
+*Novelisto kaj romanisto kun temoj malgrandurbaj kaj vilaĝaj, klasi-kuo de prozo pro estetikaj volo kaj planado. Liaj rakontoj enhavas* *majstre karakterizajn figurojn, kaj pentras jen idiliajn jen dramajn situaciojn, ofte kun bonhumora vidmaniero, el la epoko de la florado* *kaj maturiĝado de l’ ĉeĥ klerigita burĝaro. *
 
 KUDRILO
 
@@ -3087,7 +3083,7 @@ Dion, kaj iliaj infanoj estis pli bonedukitaj ol la infanoj de la plej riĉaj fa
 
 Sinjorino Kubásek malsekigis ĉiam la monon per larmoj kaj
 
-sinjoro Kubásek fanfaronis, kien ajn li venis, kiel bravajn infanojn donis al li Dio. Ke ili estas bravaj liamerite, tion li neniam mencietis, sed li ne povis kudrefermi la buŝon de prudentaj homoj, kaj tiuj ofte prezentis al li sur plado tiun ĉi bongustan rostaĵon; ekzemple la maljuna preĝeja ˛orestro Putynka. Putynka estis famkonata kiel severa grumblulo, kiu laŭdis
+sinjoro Kubásek fanfaronis, kien ajn li venis, kiel bravajn infanojn donis al li Dio. Ke ili estas bravaj liamerite, tion li neniam mencietis, sed li ne povis kudrefermi la buŝon de prudentaj homoj, kaj tiuj ofte prezentis al li sur plado tiun ĉi bongustan rostaĵon; ekzemple la maljuna preĝeja ĥorestro Putynka. Putynka estis famkonata kiel severa grumblulo, kiu laŭdis
 
 nur por unu groŝo, se oni jam meritis laŭdon por tuta guldeno. ĉe li estis Kubásek registrita en ora libro, precipe pro tio, ke li frapis la tamburojn tiel bone, kiel neniu en la urbo.
 
@@ -3107,7 +3103,7 @@ Sinjorino Kubásek estis ja brava, laborema kaj pacienca
 
 virino, sed Dio donis al ŝi la doton de elokventeco kiel al ĉiu slavino. Ankaŭ krom la tamburado en la preĝejhoro havis ŝia
 
-edzo aliajn kapricojn, pri kiuj ŝi ne silentis. Kiel ĉiu tajloro, li emis kudri dimanĉe kaj festi bluan lundon . Tiutage li volonte legis kronikojn, kiujn pruntis al li instruisto Òivna. Se Kubá-
+edzo aliajn kapricojn, pri kiuj ŝi ne silentis. Kiel ĉiu tajloro, li emis kudri dimanĉe kaj festi bluan lundon . Tiutage li volonte legis kronikojn, kiujn pruntis al li instruisto Živna. Se Kubá-
 
 sek sidis ĉe kroniko, li ne forlasis la libron, eĉ se la benko sub li bruletus. Kaj multfoje eĉ tagmanĝo mankis; kie do sinjorino Kubásek estus preninta la anĝelan paciencon?
 
@@ -3159,7 +3155,7 @@ proksimume dek tagojn tre diligenti. Li ricevis tiom da laboro, ke li ne sciis, 
 
 tiuj ĉi pli ĝojatendas la novan veston prenotan dum festotagoj, ol ĉiu alia. Kubásek kiel prudenta homo sciis tion kaj kudris, ĝis li sentis rigidiĝon en la manoj kaj en la tuta korpo. Li daŭrigis la laboron ankaŭ dum noktoj, por ke li povu plenumi la promesvorton, kaj dum la antaŭa blua lundo li legis nur
 
-unu ĉapitron el la nova libro de instruisto Òivna, kaj eĉ pro
+unu ĉapitron el la nova libro de instruisto Živna, kaj eĉ pro
 
 ĉi tio li devis suferi riproĉvortojn de sia edzino. Edzino Kubá-
 
@@ -3169,7 +3165,7 @@ Antaŭ sabatvespero preskaŭ ĉiu laboro estis preta, ĉiuj pecoj
 
 forportitaj kaj liveritaj. Restis nur unusola afero, la ĉefa, kaj tiun ĉi lasis la majstro kiel lastan, ĉar li intencis montri per ĝi sian arton.
 
-Lia favoranto kaj amiko, la instruisto Òivna, havis krom
+Lia favoranto kaj amiko, la instruisto Živna, havis krom
 
 nuraj knabinoj unusolan fileton, Venĉjon, kiu estis jam preskaŭ kvarjara, Venĉjo estis karesinfano, kiun la paĉjo adoris
 
@@ -3177,7 +3173,7 @@ preskaŭ kiel dion, kaj li estis ricevonta je la pentekosta dimanĉo la unuan pa
 
 viran vesteton. La saĝa Kubásek bone sciis, kion signifas por
 
-infano: ricevi la unuan pantalonon, kaj Òivna ne devis al li
+infano: ricevi la unuan pantalonon, kaj Živna ne devis al li
 
 ordoni aŭ lin eĉ je animo priĵuri, ke li ĝismorte estus kolerigita, se Venĉjo ne havus je la pentekosta dimanĉo la veston
 
@@ -3188,7 +3184,7 @@ sek por demandi, ĉu la pantalono estas jam kudrita. Kubásek
 
 lnsolis per plej sanktaj promesoj, ke li alportos ĝin pre-ta plej malfrue je la sepa horo matena je pentekosta dimanĉo;
 
-ĉe tio li aludis, ke la vesteto estos belbela kaj ke certe ĉiu knabo sur la strato postrigardos lin. Ankoraŭ sabate, kiam sinjorino Kubásek estis sur la foirplaco, kaptis ŝin sinjorino Òivna kaj minacis, se la majstro ne plenumos sian promesvorton, ke
+ĉe tio li aludis, ke la vesteto estos belbela kaj ke certe ĉiu knabo sur la strato postrigardos lin. Ankoraŭ sabate, kiam sinjorino Kubásek estis sur la foirplaco, kaptis ŝin sinjorino Živna kaj minacis, se la majstro ne plenumos sian promesvorton, ke
 
 li rajtos nek al ŝi nek al ŝia edzo aperi antaŭ la okuloj. Tiuj ĉi urĝadoj ne tuŝis la majstron. Kubásek estis jam tondinta la
 
@@ -3353,12 +3349,12 @@ dimanĉo!”
 
 ”Prave, pentekosta dimanĉo! Kaj mi hodiaŭ ne taŭgas plu
 
-al laboro kaj mi ne elkudros la vesteton por la knabo de Òivna, kvankam mi sankte promesis, ke tio estos. Mi estas malinda viro, ke mi ne plenumis la promesvorton, kaj eĉ al Òivna, kiu jam tiom da bono faris al mi: kaj Venĉjo ĝojatendas la novan vesteton kiel dian kompaton. Ho, pri tio mia kapo neniam forgesos.”
+al laboro kaj mi ne elkudros la vesteton por la knabo de Živna, kvankam mi sankte promesis, ke tio estos. Mi estas malinda viro, ke mi ne plenumis la promesvorton, kaj eĉ al Živna, kiu jam tiom da bono faris al mi: kaj Venĉjo ĝojatendas la novan vesteton kiel dian kompaton. Ho, pri tio mia kapo neniam forgesos.”
 
 ”Lasu do tiajn ideojn! Neeblo estas neeblo. Mi jam ĉion
 
 
-pravigos ĉe Òivna. Venu, maljuna, hodiaŭ vi ne povas plu labori; tiom da noktoj vi ne dormis, vi ripozos. Venu, kaj morgaŭ vi estos ree vigla kiel lojta fiŝeto. Venĉjo havos vesteton por alia festotago.”
+pravigos ĉe Živna. Venu, maljuna, hodiaŭ vi ne povas plu labori; tiom da noktoj vi ne dormis, vi ripozos. Venu, kaj morgaŭ vi estos ree vigla kiel lojta fiŝeto. Venĉjo havos vesteton por alia festotago.”
 
 Kubásek lasis sin forkonduki. Hejme li eltrinkis la bieron
 
@@ -3372,7 +3368,7 @@ Edzino Kubásek estis jam preskaŭ kuirinta la matenmanĝon. ŝi turnis sin al l
 
 paĉjo, dormu, vi nenion malfruis. Apenaŭ mi matenmanĝos,
 
-mi kuros al Òivna por likvidi tiun vian aferon. Ne zorgumu,
+mi kuros al Živna por likvidi tiun vian aferon. Ne zorgumu,
 
 ĉio reboniĝos. Post kiam mi revenos, vi bele matenmanĝos
 
@@ -3420,11 +3416,11 @@ vango havis li supre malgrandan, sed sub ĝi grandan tranĉon.
 
 Li daŭre sangis, la sango neniel haltis. La majstroedzino ŝirpecigis tindrospongon kaj gluis liajn tranĉvundojn. Fine ŝia
 
-operacio estis preta. Kubásek rigardis en la spegulon. A˛, ve
+operacio estis preta. Kubásek rigardis en la spegulon. Aĥ, ve
 
-al mi, ve! li plorĝemis malgaje. Hodiaŭ mi ne povas iri sur la preĝej˛orejon. Kiu frapos la tamburojn? Ho mia reputacio!
+al mi, ve! li plorĝemis malgaje. Hodiaŭ mi ne povas iri sur la preĝejĥorejon. Kiu frapos la tamburojn? Ho mia reputacio!
 
-ĉe Òivna mi perdis ĝin, ĉe Putynka mi perdos ĝin ankaŭ. ĉio
+ĉe Živna mi perdis ĝin, ĉe Putynka mi perdos ĝin ankaŭ. ĉio
 
 turnas sntraŭ mi! Prefere mi estus saltinta en la puton.
 
@@ -3460,18 +3456,18 @@ Kubásek saltleviĝis kaj liaj okuloj ekfajreris. La edzino alportis al li lian 
 
 falis tien, kiam li estis traiganta la trian fadenon. Kubásek
 
-revigliĝis kieląmeleono, se oni ĝin akvumas post longa
+revigliĝis kielĥmeleono, se oni ĝin akvumas post longa
 
 transporto al Egiptujo. Li sendis por kruĉo da biero, sidiĝis ĉe la tablo kaj rekomencis kudri la vesteton de Venĉjo. Vespere
 
 
-ĝi estis preta, la majstroedzino forportis ĝin al Òivna kaj petis tie ankoraŭfoje pardonon por sia edzo.
+ĝi estis preta, la majstroedzino forportis ĝin al Živna kaj petis tie ankoraŭfoje pardonon por sia edzo.
 
-Kubásek preskaŭ timis eniri en la urbon kaj de malproksime li evitadis Òivnan kaj Putynkan. Tamen li foje neatendite
+Kubásek preskaŭ timis eniri en la urbon kaj de malproksime li evitadis Živnan kaj Putynkan. Tamen li foje neatendite
 
-renkontis Òivnan. La sinjoro instruisto recitis al li litanion de riproĉoj kaj Kubásek ne protestis. Nur unu larmo gutis el lia
+renkontis Živnan. La sinjoro instruisto recitis al li litanion de riproĉoj kaj Kubásek ne protestis. Nur unu larmo gutis el lia
 
-okulo. Tiu larmo moligis Òivnan. Li premis manon al la majstro kaj diris al li, ke li venu por pruntepreni libron. Samtage vokis lin Putynka, la ˛orestro. Tiu ĉi estis pli timinda patrono, kaj li tiamaniere vortatakis Kubásek, ke ne restis sur li eĉ unu fibro seka. Kubásek akceptis senvorte la merititajn riproĉojn, kaj kiam Putynka volis nepre scii, kial je la pentekos-ta dimanĉo li forlasis siajn tamburojn, li rakontis al li ĉion, kio okazis. Putynka aŭskultis lin, prenis gravmiene naztabakon
+okulo. Tiu larmo moligis Živnan. Li premis manon al la majstro kaj diris al li, ke li venu por pruntepreni libron. Samtage vokis lin Putynka, la ĥorestro. Tiu ĉi estis pli timinda patrono, kaj li tiamaniere vortatakis Kubásek, ke ne restis sur li eĉ unu fibro seka. Kubásek akceptis senvorte la merititajn riproĉojn, kaj kiam Putynka volis nepre scii, kial je la pentekos-ta dimanĉo li forlasis siajn tamburojn, li rakontis al li ĉion, kio okazis. Putynka aŭskultis lin, prenis gravmiene naztabakon
 
 inter la fingrojn, pesis ĝin en la dekstra mano kaj enflaris laŭ sia laŭta maniero. Post eta paŭzo li respondis kortuŝite: ”Postmorgaŭ ni havas pagatan funebran meson je la naŭa. Venu,
 
@@ -3522,11 +3518,11 @@ groŝoj.”
 
 (1834-1891)
 
-*Unu el la plej grandaj poetoj ĉeąj. Redaktoro de liberala ĵurnalo*
+*Unu el la plej grandaj poetoj ĉeĥj. Redaktoro de liberala ĵurnalo*
 
 *”Národní listy”. Fraŭlo ĝis sia morto. Multon li verkadis, precipe felietonojn por sia ĵurnalo, mallongajn rakontojn kaj felietonojn pri siaj* *tiam grandaj vojaĝoj. Sed lia ĉefa signifo estas en poezio. ”Lia forto* *estis, ke li sciis kunigi en si la hejman tradicion de la popolkantoj kun* *la kulturo de la eŭropa okcidento. En la pli junaj versoj estas sufiĉe da* *kruda naturalismo, sed maljuniĝante li mirinde puriĝas kaj sublimi-*
 
-*ĝas: en la aĝo, kiam la oeteraj mallaŭtiĝas, trovas Neruda sin mem* *kiel poeto. ĉe la fino de lia viraĝo naskiĝas lia poeziplena, kerna liriko de unika valoro. En liaj ”Simplaj motivoj” parolas pri si maljunulo* *sobre kaj honteme, serĉante kaj trovante por la subjektiva sento esprimon ĝeneralan kaj necesan. Li vidas kaj trovas sin laŭ la vidmaniero* *de la homaro, t. e. kiel tipo. Bazaj kaj tipaj eatas la sentoj kaj sinte-noj, kiujn li donas el si mem kaj ofte ankaŭ tipe esprirnas ilin, iam* *pere de neforgeseblaj analogioj el la naturo.” (F. X. Ôalda). Ankaŭ pa-triotajn sentojn li sukcesis esprimi iam per versoj, kiuj longe konservos sian vivan efikon. *
+*ĝas: en la aĝo, kiam la oeteraj mallaŭtiĝas, trovas Neruda sin mem* *kiel poeto. ĉe la fino de lia viraĝo naskiĝas lia poeziplena, kerna liriko de unika valoro. En liaj ”Simplaj motivoj” parolas pri si maljunulo* *sobre kaj honteme, serĉante kaj trovante por la subjektiva sento esprimon ĝeneralan kaj necesan. Li vidas kaj trovas sin laŭ la vidmaniero* *de la homaro, t. e. kiel tipo. Bazaj kaj tipaj eatas la sentoj kaj sinte-noj, kiujn li donas el si mem kaj ofte ankaŭ tipe esprirnas ilin, iam* *pere de neforgeseblaj analogioj el la naturo.” (F. X. Ŝalda). Ankaŭ pa-triotajn sentojn li sukcesis esprimi iam per versoj, kiuj longe konservos sian vivan efikon. *
 
 AL LA PATRINETO
 
@@ -3556,7 +3552,7 @@ kiam ploras mia koro,
 ke vi en angul’ eksidas?
 
 
-*(M. Lukáô)*
+*(M. Lukáŝ)*
 
 NIA HORLOO
 
@@ -3589,7 +3585,7 @@ kaj post ĉiu ĝemo mia
 klakas ankaŭ ĝi singulte.
 
 
-*(M. Lukáô)*
+*(M. Lukáŝ)*
 
 
 MONTARA BALADO
@@ -3647,7 +3643,7 @@ blanka Lia korp’ similas al lilia floro.
 
 1883.
 
-*(M. Lukáô)*
+*(M. Lukáŝ)*
 
 PREO
 
@@ -3673,7 +3669,7 @@ kaj, ĉar mi preĝis tiel bon-intence,
 
 al mi la sumon donu rekompence.
 
-*(M. Lukáô)*
+*(M. Lukáŝ)*
 
 
 KONSOLO
@@ -3691,7 +3687,7 @@ ke Dio diris: ”Estu lum’”.
 kaj lum’ — ĝis nun ne estas!
 
 
-*(M. Lukáô). *
+*(M. Lukáŝ). *
 
 KONSENTO
 
@@ -3705,22 +3701,22 @@ kun ekmiro, ke la kornikoj estas tre malhelaj.
 
 1870.
 
-*(M. Lukáô.)*
+*(M. Lukáŝ.)*
 
 
 LI ESTlS FRIPONO!
 
-Horáâek jam mortis. Lian morton neniu bedaŭras, ĉar oni
+Horáček jam mortis. Lian morton neniu bedaŭras, ĉar oni
 
 konis lin tra la tuta Praha-kvartalo Malá Strana. En Malá Strana ĝenerale unu najbaro tre bone konas la alian, eble
 
-tial, ĉar entute li ne konas pluajn homojn; kaj kiam Horáâek
+tial, ĉar entute li ne konas pluajn homojn; kaj kiam Horáček
 
-mortis, oni rakontis inter si, ke bone okazis tiel, ĉar tiamaniere faciliĝos la sorto de lia bona patrino kaj plue, ke ”li estis fripono.” En la dudekkvina jaro de sia aĝo li mortis subite, kiel anoncis la listo de la mortintoj; en listo ne estis notita lia karaktero, ĉar, kiel sprite diris la proviziestro en la apoteko, fripono tute ne havas karakteron. Ho jes, estus alia afero, se la sinjoro provizestro estus mortinta! Kontraŭ li kaj pri li neniu sciis ion riproĉindan! La kadavro de Horáâek estis transpor-tata kune kun aliaj kadavroj el la komunuma kapelo — ”kia
+mortis, oni rakontis inter si, ke bone okazis tiel, ĉar tiamaniere faciliĝos la sorto de lia bona patrino kaj plue, ke ”li estis fripono.” En la dudekkvina jaro de sia aĝo li mortis subite, kiel anoncis la listo de la mortintoj; en listo ne estis notita lia karaktero, ĉar, kiel sprite diris la proviziestro en la apoteko, fripono tute ne havas karakteron. Ho jes, estus alia afero, se la sinjoro provizestro estus mortinta! Kontraŭ li kaj pri li neniu sciis ion riproĉindan! La kadavro de Horáček estis transpor-tata kune kun aliaj kadavroj el la komunuma kapelo — ”kia
 
 viro, tia fino” — diris sinjoro provizestro en la apoteko — kaj malantaŭ la veturilo marŝis malgranda homamaso, konsist-anta plejparte el almozuloj iom festotage vestitaj kaj sekve de tio des pli facile distingeblaj. Nur du homoj el la amaseto
 
-apartenis al la akompanantaro de Horáâek: grandaĝa patrino kaj tre elegante vestita juna sinjoro, kiu kondukis ŝin. Li estis tute paliĝinta, lia paŝado iel ŝancela kaj neoerta, ja ŝajnis eĉ, kvazaŭ li ĉiumomente febre ektremus. La geburĝoj de
+apartenis al la akompanantaro de Horáček: grandaĝa patrino kaj tre elegante vestita juna sinjoro, kiu kondukis ŝin. Li estis tute paliĝinta, lia paŝado iel ŝancela kaj neoerta, ja ŝajnis eĉ, kvazaŭ li ĉiumomente febre ektremus. La geburĝoj de
 
 Malá Strana preskaŭ tute ne atentis la plorantan patrinon,
 
@@ -3728,18 +3724,18 @@ faciliĝis ja ŝia sorto; kaj se ŝi ploris, do ŝi faris tion laŭ maniero de �
 
 ”Kompatindulo, li mem bezonus subtenon. Li certe kuniras
 
-nur por fari komplezon al sinjorino Horáâek! — Kiel? ĉu lia
+nur por fari komplezon al sinjorino Horáček! — Kiel? ĉu lia
 
 
 amiko? — Cetere, kiu montrus pri si, ke li konis tiun publike
 
-malhonoritan! kaj krom tio Horáâek ne havis amikojn de post
+malhonoritan! kaj krom tio Horáček ne havis amikojn de post
 
 sia infanaĝo, ĉiam li estis fripono! — Kompatinda patrino. —
 
-Kaj la patrino dumvoje ploregis, sur la vangoj de la juna sinjoro fIuis abundaj larmoj malgraŭ tio, ke Horáâek estis fripono jam de sia infanaĝo.
+Kaj la patrino dumvoje ploregis, sur la vangoj de la juna sinjoro fIuis abundaj larmoj malgraŭ tio, ke Horáček estis fripono jam de sia infanaĝo.
 
-La gepatroj de Horáâek posedis malgrandan negocejon. Ili
+La gepatroj de Horáček posedis malgrandan negocejon. Ili
 
 fartis sufiĉe bone, kiel ĝenerale fartas ĉiuj komercistoj posedantaj propran butikon, ĉirkaŭ kiu loĝas multaj rnalriĉuloj.
 
@@ -3747,7 +3743,7 @@ Memkompreneble, po krejceroj kaj groŝoj por ligno, butero
 
 kaj graso la mono malrapide kolektiĝas, precipe se oni devas
 
-ĉiam aldonadi iom da salo kaj kumino; sed rekompence alfluas kontantaj groŝoj kaj dugroŝajn ŝuldojn oni laŭorde partopagas. Sinjorino Horáâek havis ja favorantinojn ankaŭ inter
+ĉiam aldonadi iom da salo kaj kumino; sed rekompence alfluas kontantaj groŝoj kaj dugroŝajn ŝuldojn oni laŭorde partopagas. Sinjorino Horáček havis ja favorantinojn ankaŭ inter
 
 oficist-edzinoj kaj ili laŭdis ŝian bongustan buteron. Ili aĉetadis da ĝi multe, ĉar ili pagadis nur je la unua tago de ĉiu monato.
 
@@ -3784,7 +3780,7 @@ la sinjoro instruisto diris al lia patrino, ke necesas eduki lin pli severe, ĉa
 
 Kaj Francisko efektive estis konsiderinda fripono! En la
 
-paroą lernejo li sidis apud la filo de la sinjoro inspektoro,
+paroĥ lernejo li sidis apud la filo de la sinjoro inspektoro,
 
 kun kiu li revenadis hejmen mano en mano. Ili ludadis en la
 
@@ -3830,30 +3826,30 @@ Koncerne ilin li havis specialan malfeliĉon, kvankam li ne
 
 misfaradis pli ol iliaj infanoj, eble ankoraŭ malpli. Kiam ajn en la strato li ludis per pilko, lia pilko tute certe flugis en iun malfermitan fremdan fenestron, kaj kiam li ludis kun siaj kamaradoj en koridoro per ŝtipeto, li tute certe frakasis lampeton sub la kruco, kvankam li procedis kiel eble plej atente.
 
-Francisko, kiun oni jam nomis Horáâek, tamen studis la
+Francisko, kiun oni jam nomis Horáček, tamen studis la
 
-gimnazion. Oni ne povas diri, ke li ligiĝis kun troa diligente-co al la lernejaferoj, ili ja sufiĉe abomeniĝis al li jam en la germana lernejo, kaj liaj ĝeneralaj progresoj estis ĝuste tiaj, ke jaron post jaro li sinsekve finis la unopajn klasojn sen pli grandaj malfacilaĵoj: sed Horáâek des pli fervore lernis la aferojn, kiuj ne apartenis rekte en la lernejon. Li legis plej diligente ĉion, kio venis en liajn manojn, kaj li konatiĝis tre frue sufiĉe funde kun fremdlingvaj literaturoj. Lia germanlingva
+gimnazion. Oni ne povas diri, ke li ligiĝis kun troa diligente-co al la lernejaferoj, ili ja sufiĉe abomeniĝis al li jam en la germana lernejo, kaj liaj ĝeneralaj progresoj estis ĝuste tiaj, ke jaron post jaro li sinsekve finis la unopajn klasojn sen pli grandaj malfacilaĵoj: sed Horáček des pli fervore lernis la aferojn, kiuj ne apartenis rekte en la lernejon. Li legis plej diligente ĉion, kio venis en liajn manojn, kaj li konatiĝis tre frue sufiĉe funde kun fremdlingvaj literaturoj. Lia germanlingva
 
 stilo estis baldaŭ polurita — unusola klasifiko eminenta, ne
 
 forlasanta lin dum la tutaj gimmaziaj studoj — en siaj stillecionoj li havis ideojn kaj belajn parolturnojn. Lia instruis-to foje asertis, ke li havas stilon tiel florriĉan, ke ĝi preskaŭ similas la stilon de Herder. Oni konsideris tion kaj se li en
 
-ceteraj fakoj ne sciis multon, ili diradis, ke li havas grandajn talentojn, sed ke li estas fripono. Tamen ili ne kuraĝis pereigi la talentulon kaj Horáâek traglitis ankaŭ ĉe la lasta decida ekzameno.
+ceteraj fakoj ne sciis multon, ili diradis, ke li havas grandajn talentojn, sed ke li estas fripono. Tamen ili ne kuraĝis pereigi la talentulon kaj Horáček traglitis ankaŭ ĉe la lasta decida ekzameno.
 
 Li fariĝis juristo laŭ la modo kaj ankaŭ pro tio, ke la patro
 
-deziris, ke li estu oficisto. Nun Horáâek havis ankoraŭ pli
+deziris, ke li estu oficisto. Nun Horáček havis ankoraŭ pli
 
 multe da tempo por legi kaj ĉar en la sama tempo li feliĉe
 
 enamiĝis, li mem komencis eĉ verki. Liajn unuajn provaĵojn
 
 
-presis la gazetoj kaj la tuta Malá Strana treege indigniĝis, ke li fariĝis literaturisto kaj ke li verkas por ĵurnaloj, ja eĉ por la ĉeąj. Ili profetis, ke nun li rapide malmoraliĝos kaj kiam post nelonga tempo mortis lia patro, ili sciis kun certeco, ke li
+presis la gazetoj kaj la tuta Malá Strana treege indigniĝis, ke li fariĝis literaturisto kaj ke li verkas por ĵurnaloj, ja eĉ por la ĉeĥj. Ili profetis, ke nun li rapide malmoraliĝos kaj kiam post nelonga tempo mortis lia patro, ili sciis kun certeco, ke li
 
 mortis pro la fripona filo.
 
-La patrino ĉesigis la negocadon. Ili fartis post nelonga tempo mizere kaj Horáâek devis zorgi, ke li ion enspezu. Doni
+La patrino ĉesigis la negocadon. Ili fartis post nelonga tempo mizere kaj Horáček devis zorgi, ke li ion enspezu. Doni
 
 instruhorojn li ne kapablis kaj ankaŭ neniu lin volis kiel hej-minstruiston. Volonte li ĉirkaŭrigardus pri ia posteneto, sed
 
@@ -3863,11 +3859,11 @@ La ĉefa ĝeno estis lia amo. Knabino bela kaj vere aminda
 
 ekflamis per pura amo al li kaj ŝiaj gepatroj ne trudis al ŝi iun alian, kvankam sufiĉe multaj fianĉoj sin anoncis. La knabino
 
-volis atendi, ĝis Horáâek estos fininta la studojn kaj akiros
+volis atendi, ĝis Horáček estos fininta la studojn kaj akiros
 
-konvenan postenon. La posteneto, kiun oni al Horáâek proponis, garantiis tujan salajron, sed neniajn esperojn por la
+konvenan postenon. La posteneto, kiun oni al Horáček proponis, garantiis tujan salajron, sed neniajn esperojn por la
 
-estonteco. Horáâek tre bone komprenis, ke lia knabino ne
+estonteco. Horáček tre bone komprenis, ke lia knabino ne
 
 ĝisvivus kun li ian bonfarton eĉ ne en estonteco; al mizero li ne volis ŝin oferi. Li pensis, ke li estas enamiĝinta al ŝi multe malpli, ol efektive li estis, kaj tial li decidiĝis rezigni je ŝi. Sed li ne havis la kuraĝon repreni rekte la promeson al ŝi donitan,
 
@@ -3878,13 +3874,13 @@ li volis esti forpuŝita, pied-forŝovita: tio estis nekonscia sopiro
 
 mem plej hontindajn aferojn kaj sendis ĝin al la gepatroj de
 
-sia knabino. Ilia filineto ne kredis la denuncanton, sed la patro estis pli antaŭzorgema, li informiĝis ĉe la najbaroj de Ho-ráâek kaj tiam li aŭdis, ke jam de sia infanaĝo li estas fripo-no. Kiam post kelke da tagoj Horáâek venis viziti ilin, la ploranta knabino forkuris en apudan ĉambron kaj li mem estis
+sia knabino. Ilia filineto ne kredis la denuncanton, sed la patro estis pli antaŭzorgema, li informiĝis ĉe la najbaroj de Ho-ráček kaj tiam li aŭdis, ke jam de sia infanaĝo li estas fripo-no. Kiam post kelke da tagoj Horáček venis viziti ilin, la ploranta knabino forkuris en apudan ĉambron kaj li mem estis
 
 ĝentile elpelita el la domo. La knabineto post nelonga tempo
 
-edziniĝis kaj tra la tuta Malá Strana flugis la famo, ke Horáâek pro friponeco estis elpelita el la domo.
+edziniĝis kaj tra la tuta Malá Strana flugis la famo, ke Horáček pro friponeco estis elpelita el la domo.
 
-Nur nun estis krevanta la koro de Horáâek; li ja perdis la
+Nur nun estis krevanta la koro de Horáček; li ja perdis la
 
 unusolan personon, ĉe kiu li trovis la amon, kaj li ne povis nei la propran kulpon. Li perdis sian kuraĝon, lia nova okupo
 
@@ -3898,7 +3894,7 @@ sia antipatio li laboris diligente kaj lia ĉefo baldaŭ tute fidis al li; li ko
 
 Prezentis sian ankaŭ okazo, ke li igu dankema al si filon de la ĉefo. Foje tiu ĉi atendis lin, kiam li estis eliranta.
 
-”Sinjoro Horáâek, se vi ne helpos min, mi devos min dronigi kaj fari malhonoron al la patro por eviti propran malhonoron. Mi havas ŝuldon, kiun mi nepre devas repagi hodiaŭ.
+”Sinjoro Horáček, se vi ne helpos min, mi devos min dronigi kaj fari malhonoron al la patro por eviti propran malhonoron. Mi havas ŝuldon, kiun mi nepre devas repagi hodiaŭ.
 
 Mian monon mi ricevos nur postmorgaŭ kaj nun mi estas
 
@@ -3911,11 +3907,11 @@ ne demandos ĉe la patro pri la mono.”
 
 La onklo tamen demandis kaj la sekvantan tagon anoncis
 
-la ĵurnaloj: ”Mi avertas ĉiujn miajn komerc-amikojn, ke ili ne konfidu monon al F. Horáâek. Mi elpelis lin pro malhoneste-co!”
+la ĵurnaloj: ”Mi avertas ĉiujn miajn komerc-amikojn, ke ili ne konfidu monon al F. Horáček. Mi elpelis lin pro malhoneste-co!”
 
 Eĉ la sciigo, ke brulas ie en iu alia kvartalo, ne estis interesinta la kvartalon Malá Strana tiom, kiom ĉi tiu.
 
-Horáâek ne perfidis la filon de la ĉefo: li revenis hejmen kaj kuŝiĝis pretekstante kapdoloron.
+Horáček ne perfidis la filon de la ĉefo: li revenis hejmen kaj kuŝiĝis pretekstante kapdoloron.
 
 La distrikta doktoro de malriĉuloj venis la sekvantan tagon
 
@@ -3923,7 +3919,7 @@ je la kutima horo en la apotekon iel enpense.
 
 ”Do la fripono estas jam mortinta?” demandis la provizestro ridete.
 
-”ĉu Horáâek? — nu jes.”
+”ĉu Horáček? — nu jes.”
 
 ”Kaj de kio li mortis?”
 
@@ -3994,7 +3990,7 @@ montri naturajn sekvojn.
 
 La iom post iom veninta melankolio ŝanĝiĝis nerimarkeble
 
-en hipo˛ondrion.
+en hipoĥondrion.
 
 Indiferenteco, eĉ malfortiĝo de sentemo alternis ĉiam pli
 
@@ -4045,7 +4041,7 @@ Sed — kio jam longe ne okazis, tio okazis la nunan fojon:
 
 la palpebroj de miaj okuloj senvole fermiĝis kaj mi ekdormis…
 
-Mia sonĝo estisąosa miksaĵo de efektivaj impresoj de l’
+Mia sonĝo estisĥosa miksaĵo de efektivaj impresoj de l’
 
 ĵus pasintaj tagoj kaj de hazardaj fantasmagorioj.
 
@@ -4166,7 +4162,7 @@ kaj komencas konvinkiĝi, ke mi marŝas en la katedralon de
 
 sankta Vito al meznokta meso.
 
-Sed subite mi staras en la katedralo mem antaŭ la maŭzoleo de ĉeąj reĝoj.
+Sed subite mi staras en la katedralo mem antaŭ la maŭzoleo de ĉeĥj reĝoj.
 
 Sennombraj lumoj kaj tamen mistera duonlumo — modera tumulto kaj murmuro — majestaj sonoj de orgeno — ĉio
 
@@ -4381,7 +4377,7 @@ estus senhelpe pereinta.
 *(V. ĉech)*
 
 
-**Matej Anastáz Ôimáâek**
+**Matej Anastáz Ŝimáček**
 
 (1860-1913)
 
@@ -4463,7 +4459,7 @@ nur kune kun la fin’ de mia sorto
 
 pereos mia hund’ — la pens’ pri morto.
 
-*(Miloô Lukáô)*
+*(Miloŝ Lukáŝ)*
 
 ONKLINO ROZI
 
@@ -4703,7 +4699,7 @@ malkuraĝe kaj rigardis la onklinon. ŝi ekridetis al mi kaj diris afable: ”Ne
 
 ĝojas, ke ĝi bongustas al vi” Iom sentimigita mi rigardis poste ankaŭ la onklon kaj ekkuraĝiĝis. Mi ekpensis, kion kolego
 
-Hráâek, kun kiu mi loĝis ĉe la onklino en Hradec, diradis pri
+Hráček, kun kiu mi loĝis ĉe la onklino en Hradec, diradis pri
 
 ŝiaj supoj. Eble tio ekplaĉos al la onklo. ”Tie ni havadis supojn, en kiuj nur tie kaj tie ĉi naĝadis grasrondaĵoj. Kiam ni serĉadis ilin sur la telero, ni diradis ĉiam: ”Rari nantes in gur-gite vasto.” Mi ekridis kaj observis la onklon. ŝajnis al mi, ke li ne sukcesos resti serioza ĉe la uzo de tiu ĉi citaĵo el Vergi-lo.
 
@@ -4771,14 +4767,14 @@ biero, por si glason da akvo kaj min ŝi demandis, kion mi trin-kadas tagmeze.
 
 1892. (Fragmento)
 
-*(B. Vlâková)*
+*(B. Vlčková)*
 
 
 **Alois Jirásek**
 
 (1851-1930)
 
-*La plej granda kaj la plej fekunda verkisto de historiaj romanoj kaj* *rakontoj. Liaj verkoj temas pri ĉiuj epokoj de ĉe˛oslovaka historio sed* *tamen kun plej granda atentemo li dediĉas sin al temoj el la epokoj* *plej gloraj. Tio estas al epoko de husanoj kaj epoko de nacia renesanco. La ampleksaj romanoj estas iam ligitaj eĉ en pli grandajn grupojn. *
+*La plej granda kaj la plej fekunda verkisto de historiaj romanoj kaj* *rakontoj. Liaj verkoj temas pri ĉiuj epokoj de ĉeĥoslovaka historio sed* *tamen kun plej granda atentemo li dediĉas sin al temoj el la epokoj* *plej gloraj. Tio estas al epoko de husanoj kaj epoko de nacia renesanco. La ampleksaj romanoj estas iam ligitaj eĉ en pli grandajn grupojn. *
 
 *Ekz. ”Frataro” pri husanoj, ”F. L. Vek” pri epoko de la nacia renaski-*
 
@@ -4804,9 +4800,9 @@ aŭ dikti, kiel tion la profesoroj plej ofte estis farantaj, sed ar-minte sian d
 
 Poste li ekparolis germane. Li parolis malrapide kaj estis
 
-evidente, ke parolante li pripensas, ke li ne estas kutimiĝinta uzi tiun lingvon, nek ke li estras ĝin flue kaj senerare. Latine, kiel li prelegis ĝis antaŭ nelonge, tio estus estinta pli facila, same kiel ĉeę. Sed nun li ne havis permeson paroli latine,
+evidente, ke parolante li pripensas, ke li ne estas kutimiĝinta uzi tiun lingvon, nek ke li estras ĝin flue kaj senerare. Latine, kiel li prelegis ĝis antaŭ nelonge, tio estus estinta pli facila, same kiel ĉeĥ. Sed nun li ne havis permeson paroli latine,
 
-des malpli ĉeę. Li klarigis la matematikon malrapide, kun
+des malpli ĉeĥ. Li klarigis la matematikon malrapide, kun
 
 aplombo, klare, kompreneble. Sed longe li ne eltenis ĉe la
 
@@ -4827,7 +4823,7 @@ Sed poste la genio de la germana lingvo ekspiris pli libere,
 
 kiam la profesoro flamanta pro entuziasmo salte ekuzadis la
 
-latinan lingvon, kiun li majstris, kiam li meze de ĝi elkriis ĉiumomente ion ĉeę, kaj ĝi ekspiris, kiam eksonis la profesora:
+latinan lingvon, kiun li majstris, kiam li meze de ĝi elkriis ĉiumomente ion ĉeĥ, kaj ĝi ekspiris, kiam eksonis la profesora:
 
 ”Quod erat demonstrandum.”
 
@@ -4885,16 +4881,16 @@ akraokule la laboron de l’ studento. Nur per la kapo li kontente jesis, ”ben
 
 ”Gaudium meum, dimidium animae, kiel bele vi kalkulis!
 
-ojo, vere, ĝojo!” tion li diris germane kaj ĉeę li aldonis: ”De kie vi estas, solkarulo?”
+ojo, vere, ĝojo!” tion li diris germane kaj ĉeĥ li aldonis: ”De kie vi estas, solkarulo?”
 
 
-”El Òebrák —”
+”El Žebrák —”
 
 ”ĉu? Domaĝe, ke ne el Hradec, sciu, el Hradec Králové, la
 
 fama urbo. Excellenter! Mi estas ĝojigita!” li diris ree al la studento, kiu tutfeliĉa foriris al la benko. riverencinte.
 
-Vydra turninte sin poste al la studentaro, diris ĉeę: ĵus mi
+Vydra turninte sin poste al la studentaro, diris ĉeĥ: ĵus mi
 
 rememoras. ĉu vi scias, miaj karuloj, la kioma estas hodiaŭ?”
 
@@ -4914,16 +4910,16 @@ La okuloj de Vydra larĝiĝis pro miro. Kaj tuj li ankaŭ ridetis iel nefideme.
 
 ”La dekunuan de la monato A.D. mortis je
 
-pestsufero Jan Òiòka de Trocnov, alie de Kalich, kiam li sieĝis la urbon Pĝibyslav,” respondis Vek. La okuloj de ĉiuj estis tur-nitaj sur lin. La surprizo, ja mirego kaŭzis en la halo profundan silenton, ĝis subite interrompis ĝin la voĉo de l’ profesoro.
+pestsufero Jan Žižka de Trocnov, alie de Kalich, kiam li sieĝis la urbon Pĝibyslav,” respondis Vek. La okuloj de ĉiuj estis tur-nitaj sur lin. La surprizo, ja mirego kaŭzis en la halo profundan silenton, ĝis subite interrompis ĝin la voĉo de l’ profesoro.
 
-”Excellenter!” li elkriis. ”Jes, jes. Jan Òiòka de Trocnov, alie Kalich, nevenkita hetmano ĉeą, venkita apud Pĝibyslav de
+”Excellenter!” li elkriis. ”Jes, jes. Jan Žižka de Trocnov, alie Kalich, nevenkita hetmano ĉeĥ, venkita apud Pĝibyslav de
 
-absceso. Tiel estas, kaj hodiaŭ estas ĝuste la datreveno tricent-sesdek-tria. Jes, li vere estis nevenkita hetmano, tiu Jan Òiòka de Trocnov, kaj mi ne scias, karaj sinjoroj, ĉu vi trovus
+absceso. Tiel estas, kaj hodiaŭ estas ĝuste la datreveno tricent-sesdek-tria. Jes, li vere estis nevenkita hetmano, tiu Jan Žižka de Trocnov, kaj mi ne scias, karaj sinjoroj, ĉu vi trovus
 
 
 en la historio egalan al li. Kvankam Hanibalo estis granda
 
-armeestro et non est infitiandum, Hannibalem tanto praestitisse ceteros imperatores prudentia, quanto populus Romanus antecedat fortitudine cunctas nationes, kiel skribas Cornelius Nepos, sed vere pli granda ol Hanibalo estis Òiòka, kiu estante blinda je ambaŭ okuloj, estis neniam, eĉ unu fojon ne, venkita, dum Hanibalo, ankaŭ blinda, sed nur je unu okulo,
+armeestro et non est infitiandum, Hannibalem tanto praestitisse ceteros imperatores prudentia, quanto populus Romanus antecedat fortitudine cunctas nationes, kiel skribas Cornelius Nepos, sed vere pli granda ol Hanibalo estis Žižka, kiu estante blinda je ambaŭ okuloj, estis neniam, eĉ unu fojon ne, venkita, dum Hanibalo, ankaŭ blinda, sed nur je unu okulo,
 
 certe akiris multajn venkojn, sed estis ankaŭ plene venkita,
 
@@ -4931,21 +4927,21 @@ kiel el la historio estas konate al vi.”
 
 Por momento li silentiĝis, poste li daŭrigis:
 
-”Estas vero. tiu Jan Òiòka estis herezulo kaj terura Husano
+”Estas vero. tiu Jan Žižka estis herezulo kaj terura Husano
 
 kaj bone diras la Allegoria de la instruita Florian Hammerschmied:
 
 *Qualis psota fuit, qualis trampota clero! *
 
-*dum ferus ad ĉastam chodívával Òiòka procházkam, *
+*dum ferus ad ĉastam chodívával Žižka procházkam, *
 
-*Chasaque per cappas vytahábat z kláôtera mnichos, *
+*Chasaque per cappas vytahábat z kláŝtera mnichos, *
 
 *atque cepis zbitos crudeliter ense necabat. —*
 
 Jes, tio estas vero. Sed tio estis antaŭ tricent jaroj. Kaj kio okazas hodiaŭ, kiam estas nur filozofio, Aufklärung! Tamen, ne,
 
-tio ne estas aufgeklärtes Jahrhundert, tio estas schmachvolles!” kriis Vxdra subite laŭte kaj poste li parolis ju pli longe, des pli laŭte, ja pasie: ”Hodiaŭ malkonstruas filozofoj, ja eĉ filozofoj sur trono la monaęjojn kaj katedralojn de 1’ Sinjoro, samkiel la anaro de Òiòka. Sed tiu almenaŭ ne vendadis
+tio ne estas aufgeklärtes Jahrhundert, tio estas schmachvolles!” kriis Vxdra subite laŭte kaj poste li parolis ju pli longe, des pli laŭte, ja pasie: ”Hodiaŭ malkonstruas filozofoj, ja eĉ filozofoj sur trono la monaĥjojn kaj katedralojn de 1’ Sinjoro, samkiel la anaro de Žižka. Sed tiu almenaŭ ne vendadis
 
 multkostajn bildojn, statuojn kaj valorajn librojn al judoj”
 
@@ -4960,19 +4956,19 @@ oni povis vidi, kun kia antipatio li elparolis tiun nomon.
 
 ”Tiu permesis ĝin kaj alia, ankaŭ potenca sinjoro, sed ne en
 
-tiaro, sed kun imperiestra krono, tiu daŭrigas tion, tiun nuligadon de monaęjoj. Kaj havas da helpantoj…!”
+tiaro, sed kun imperiestra krono, tiu daŭrigas tion, tiun nuligadon de monaĥjoj. Kaj havas da helpantoj…!”
 
 Multaj el la studentoj jam tremis pro la kuraĝego de sia
 
 profesoro. Tiu, silntiĝinte nur por momento, daŭrigis per voĉo pli malhela kaj iom pli malrapide:
 
-”Jes, jes, tiel estas hodiaŭ, kiel antaŭ tricent jaroj. Sed hodiaŭ estas pli malhone je tio, ke oni prenas de ni nian lingvon Sankt-Venceslaan, ke oni elpelis ĝin el la oficejoj kaj lernejoj, dum oni tiam defendis ĝin. Jes, karaj sinjoroj, Òiòka estis bona ĉe˛o, vera cordatus Bohemus, kiu la germanojn neniom timis.”
+”Jes, jes, tiel estas hodiaŭ, kiel antaŭ tricent jaroj. Sed hodiaŭ estas pli malhone je tio, ke oni prenas de ni nian lingvon Sankt-Venceslaan, ke oni elpelis ĝin el la oficejoj kaj lernejoj, dum oni tiam defendis ĝin. Jes, karaj sinjoroj, Žižka estis bona ĉeĥo, vera cordatus Bohemus, kiu la germanojn neniom timis.”
 
 Kvazaŭ li estus subite rememorinta, turnis sin Vydra al Vek
 
 kaj diris denove en sia milda maniero:
 
-”Nu, kaj ĉu vi scias, karulo,” (Vek jam estis karulo), ”kie Jan Òiòka estis entombigita?”
+”Nu, kaj ĉu vi scias, karulo,” (Vek jam estis karulo), ”kie Jan Žižka estis entombigita?”
 
 ”Unue en Hradec Králové,” — kun aplomho respondis la
 
@@ -4986,7 +4982,7 @@ filozofiano ekstarinte.
 
 ĉar en nia tempo, kaj tio estas tre malgajiga, ni tiel malleviĝis, ke ni malmulte aŭ nenion scias pri niaj antaŭuloj. Kaj se ni
 
-scius tion, ni ne citlus kun rido la versojn el Proteo, sed malgaje kaj amare estus al ni, kiam ni legas: ”Ho malnovĉeą
+scius tion, ni ne citlus kun rido la versojn el Proteo, sed malgaje kaj amare estus al ni, kiam ni legas: ”Ho malnovĉeĥ
 
 lando! Fueramus Pergama quondam!” Sed ni ree estos!” li
 
@@ -4997,7 +4993,7 @@ ni estos! ĉar la maljusteco, kiu okazas al nia lingvo, devas iam ĉesi kaj ĉes
 
 kaj kerna kaj riĉa kiel ĉiu alia, kaj pli fleksebla ol multa lingvo laŭdata kaj trudata al ni. Jes, karaj amikoj, kio ajn estas direbla latine aŭ greke, pri l’ germana lingvo mi ne parolas,
 
-tio estas direbla ankaŭ ĉeę same bele kaj orname kaj facile!
+tio estas direbla ankaŭ ĉeĥ same bele kaj orname kaj facile!
 
 Se estus permesite al mi, mi unue montrus ĝin je mia arto
 
@@ -5007,7 +5003,7 @@ kolegio, tie ĉi ne estas permesite al mi, sed alimaniere. Mi
 
 intencas verki kun helpo de Dio matematikan lernolibron en
 
-la ĉeą lingvo, por ke la tuta mondo vidu kaj konvinkiĝu, ke
+la ĉeĥ lingvo, por ke la tuta mondo vidu kaj konvinkiĝu, ke
 
 nia lingvo de Sankta Venceslao taŭgas eĉ por superaj aferoj!
 
@@ -5015,7 +5011,7 @@ Estos pli bona tempo, jes, estos, kondiĉe ke ni laboros. Tial
 
 laboru, plejkaraj amikoj! Lernu unue mem private la gepatran
 
-lingvon, kiam oni ĝin elpelis el viaj lernejoj, legu malnovĉeąjn, bonajn verkojn, legu ĉehan kronikon kaj ĉiu el vi estu
+lingvon, kiam oni ĝin elpelis el viaj lernejoj, legu malnovĉeĥjn, bonajn verkojn, legu ĉehan kronikon kaj ĉiu el vi estu
 
 cordatus Bohemus, kiu ne timas, kiu la veron diras rekte kaj
 
@@ -5025,7 +5021,7 @@ via laboro ne estos vana! Pli bonan tempon vi ĝisvivos, ĉar
 
 pro nia laboro ni havos kaj havas potencajn propetantojn en
 
-la ĉielo, la Heredintoj de tiu ĉi ĉeą lando. Sankta Venceslao
+la ĉielo, la Heredintoj de tiu ĉi ĉeĥ lando. Sankta Venceslao
 
 kaj ĉiujn ĝiajn patronojn kaj tiuj, kiel nia dilectissimus Hra-decano Balbinus preĝis, ne lasos perei nin nek la estontajn!”
 
@@ -5051,13 +5047,13 @@ El romano F. L. Vek, I888.
 *(Vuk Echtner)*
 
 
-**Elena Ôoltésová**
+**Elena Ŝoltésová**
 
 (1855-)
 
 *Tre ŝatata prozistino slovaka. Edzino de negranda komercisto en Tur-*
 
-*âianskë Sv. Martin. En ŝia romano ”Kontraŭ la fluo”, temanta pri politikaj situacioj en jaroj ĉ. 1880, rolas virino ”staranta konscie en batalo nacia, virino konscia apud viro malpli konscia; revivigantino de* *spirito, aristokratino de la spirito”. (St. Krâméry). ŝia taglibro pri ŝiaj* *du idoj ”Miaj infanoj” estas malofta dokumentaro de faktoj pri patrina amo samtempc realaj kaj kortuŝaj. *
+*čianskë Sv. Martin. En ŝia romano ”Kontraŭ la fluo”, temanta pri politikaj situacioj en jaroj ĉ. 1880, rolas virino ”staranta konscie en batalo nacia, virino konscia apud viro malpli konscia; revivigantino de* *spirito, aristokratino de la spirito”. (St. Krčméry). ŝia taglibro pri ŝiaj* *du idoj ”Miaj infanoj” estas malofta dokumentaro de faktoj pri patrina amo samtempc realaj kaj kortuŝaj. *
 
 MIAJ INFANOJ
 
@@ -5206,7 +5202,7 @@ rimarkis, ke li disrompis belan fungon, mi admonis lin:
 
 Mi denove senpripense jessignis, ne atentante la enhavon
 
-de lia demando. Kaj jen, ôŝ … elflugas tra la fenestro sur la
+de lia demando. Kaj jen, ŝŝ … elflugas tra la fenestro sur la
 
 korton la fungo, kiun li antaŭ momento disrompis.
 
@@ -5279,18 +5275,18 @@ senkulpecon de la infana animo, nur tiam oni komprenas Kriston, kiu diris:
 
 (1841-1903)
 
-*Granda poeto romantisma. Filo de riĉa komercista familio en Praha,* *edukita per la fabeloj de maljuna vartistino kaj per vagado tra la antikvaj kvartaloj de Praha. Multe li vojaĝis en fremdlando, fine, post la* *nesukceso trovi profesion respondantan al lia vivkoncepto li loksidiĝis* *en la negranda urbo Vodñany en suda Bohemio, kaj dediĉis smplete al verkado. Sukcese li provis ĉiujn fakojn de poezio, sed lia plej* *propra fako estis la historia eposo, en kiu per tre riĉa lingvaĵo li rera-kontas legendojn el la plej antikvaj epokoj de sia kaj de fremdaj nacioj. Li estis konvinkita katoliko kaj en la katolikisma mistiko li serĉis la* *lastan respondon al la demandoj pri la senco de la vivo kaj la trankvilon por sia sentema animo. En kelkaj prozaj verkoj, precipe en la* *romano ”Jan Maria Plojhar” li sukcesis per nemultaj frazoj esprimi la* *fidon kaj timon de la ĉeą patrioteco en formo nefacile superebla. Liaj* *dramaj verkoj siatempe estis ofte ludataj; ili distingiĝas per plaĉas* *versoformo, konflikto de noblaj ideoj, fido al la supernatura justeco,* *mankas al ili la efektiva drameco. *
+*Granda poeto romantisma. Filo de riĉa komercista familio en Praha,* *edukita per la fabeloj de maljuna vartistino kaj per vagado tra la antikvaj kvartaloj de Praha. Multe li vojaĝis en fremdlando, fine, post la* *nesukceso trovi profesion respondantan al lia vivkoncepto li loksidiĝis* *en la negranda urbo Vodñany en suda Bohemio, kaj dediĉis smplete al verkado. Sukcese li provis ĉiujn fakojn de poezio, sed lia plej* *propra fako estis la historia eposo, en kiu per tre riĉa lingvaĵo li rera-kontas legendojn el la plej antikvaj epokoj de sia kaj de fremdaj nacioj. Li estis konvinkita katoliko kaj en la katolikisma mistiko li serĉis la* *lastan respondon al la demandoj pri la senco de la vivo kaj la trankvilon por sia sentema animo. En kelkaj prozaj verkoj, precipe en la* *romano ”Jan Maria Plojhar” li sukcesis per nemultaj frazoj esprimi la* *fidon kaj timon de la ĉeĥ patrioteco en formo nefacile superebla. Liaj* *dramaj verkoj siatempe estis ofte ludataj; ili distingiĝas per plaĉas* *versoformo, konflikto de noblaj ideoj, fido al la supernatura justeco,* *mankas al ili la efektiva drameco. *
 
 **KOMENTARO AL LA POEMO NEKLAN**
 
-*La verkisto prenis la temon el la prahistoria, mita tempo de la* *ĉe˛oslovakaj gentoj. Prapatro ĉe˛ venigis sian genton en la nunan* *Bohemion. ĉiujn tieajn slavojn kunigis en unu imperion la granda* *princo Samo. Liaj posteuloj estis: Krok, lia filino Libuŝa, kiu edziĝinte* *al kampisto Pĝemysl, fondis la dinastion de la Pĝemyslidoj. Inter la* *anoj de la dinastio okazis ofte kruelaj bataloj pri potenco kaj rego-povo. La tragedio okazas dum la regado de princo Neklan, kiu laŭ la* *legendo, militis kontraŭ alia slava gento: la Luĉanoj. Neklan estas* *pacama princo sed estas atakita de la luĉa princo Vlastislav. Unu el*
+*La verkisto prenis la temon el la prahistoria, mita tempo de la* *ĉeĥoslovakaj gentoj. Prapatro ĉeĥ venigis sian genton en la nunan* *Bohemion. ĉiujn tieajn slavojn kunigis en unu imperion la granda* *princo Samo. Liaj posteuloj estis: Krok, lia filino Libuŝa, kiu edziĝinte* *al kampisto Pĝemysl, fondis la dinastion de la Pĝemyslidoj. Inter la* *anoj de la dinastio okazis ofte kruelaj bataloj pri potenco kaj rego-povo. La tragedio okazas dum la regado de princo Neklan, kiu laŭ la* *legendo, militis kontraŭ alia slava gento: la Luĉanoj. Neklan estas* *pacama princo sed estas atakita de la luĉa princo Vlastislav. Unu el*
 
 
-*la ĉeąj vladikoj (t. e. tribestroj), nomata Tyr, estis parenco al Vlastislav, sed subulo de Neklan. El tio fontas lia tragedia konflikto. *
+*la ĉeĥj vladikoj (t. e. tribestroj), nomata Tyr, estis parenco al Vlastislav, sed subulo de Neklan. El tio fontas lia tragedia konflikto. *
 
 *Tyr estas jam kristano, kvankam la cetera popolo estas ankoraŭ* *pagana. Li edziĝas al Klimba el la gento de Luĉanoj, sed post la* *edziĝfesto li ekscias, ke Klimba estas jam delogita. Li ne forpelas ŝin;* *tamen li ne konas la deloginton kaj ne scias, ke tio estas Vlastislav* *mem, lia plej intima amiko, kiun Klimba amas plu eĉ post la edziniĝo* *al Tyr. La tria akto priskribas la intertraktadon de la senditoj de Neklan kaj de Vlatislav kun Tyr, ĉar ambaŭ partioj penis akiri lian aliancon en la venonta milito. *
 
-*Praha estas la ĉefa komunumo de la ĉeą gento. Vyôehrad estas* *fortikaĵo kaj rezidejo de Neklan. Chynov estas fortikaĵo de Tyr. Straba*
+*Praha estas la ĉefa komunumo de la ĉeĥ gento. Vyŝehrad estas* *fortikaĵo kaj rezidejo de Neklan. Chynov estas fortikaĵo de Tyr. Straba*
 
 *— praavino de Tyr, vidvino post princo Vojen. *
 
@@ -5579,7 +5575,7 @@ kiun subile faris vi sen li.
 
 Do, kiam venos vi, vladika moŝt’,
 
-kun soldatar’ al sankta Vyôehrad?
+kun soldatar’ al sankta Vyŝehrad?
 
 La plej heroa estas vi vladik,
 
@@ -5875,7 +5871,7 @@ kaj tiujn vortojn vi ne kredas mem.
 
 Ne sola Chënov estas la patruj’.
 
-i estas tuta bena land’ de ĉe˛,
+i estas tuta bena land’ de ĉeĥ,
 
 tuta de Samo granda heredaĵ’.
 
@@ -6581,7 +6577,7 @@ en Chënov tie ĉi. La amikec’
 
 en tombo kuŝas… do mi venos mem
 
-al Vyôehrad kaj al la militir’.
+al Vyŝehrad kaj al la militir’.
 
 Jam iru, Vlastislav. Kaj en batal’
 
@@ -6856,7 +6852,7 @@ almenaŭ la scion, ke silento estas ofte la unua virto en la
 
 vivo.”
 
-*Fragmento el novelo rolanta en ˘inujo. *
+*Fragmento el novelo rolanta en Ĥinujo. *
 
 
 *(Vuk Echtner)*
@@ -6866,7 +6862,7 @@ vivo.”
 
 (1846-1908)
 
-*Eminenta poeto, klasikulo de historia eposo, lasta poezia bardo de la* *nacia renaskiĝo, tipa poeto de burĝa patriotismo en la plej bona senco de la vorto. Filo de randbiena oficisto kun kamparana sango fermis en sia koro la idilion de sia junaĝo. Studinta juristo, li dediĉis sin* *komplete al verkado kaj redaktado. Poeto ĝenerale ŝatata, li vivis modeste ekster la urba bruo, ne-edziĝinte. Krom liriko patriotisma kaj* *medita (”Kantoj de sklavo”, ”Frumatenaj kantoj”) li verkis vicon da* *eposoj kaj fariĝis pro ili tre amata en rondoj de la legantaro. La eposoj estas ofte tre kortuŝaj patosaj vizioj historiaj (”Dagmar”, dana* *reĝino el ĉeha reĝa dinastio; ”òiòka”, pri genia militisto husana, ”Ada-manoj” pri la hereza fanatika sekto dum la husanaj militoj, k. a.) aŭ* *vizioj utopiaj (”Eŭropo”, ”Slavio”). Tre sukcesaj estaj liaj diversaj eposoj idiliaj, satiraj, bonhumoraj. El liaj prozaĵoj plej bonaj estas la komikaĵoj kaj bonhumoraĵoj. *
+*Eminenta poeto, klasikulo de historia eposo, lasta poezia bardo de la* *nacia renaskiĝo, tipa poeto de burĝa patriotismo en la plej bona senco de la vorto. Filo de randbiena oficisto kun kamparana sango fermis en sia koro la idilion de sia junaĝo. Studinta juristo, li dediĉis sin* *komplete al verkado kaj redaktado. Poeto ĝenerale ŝatata, li vivis modeste ekster la urba bruo, ne-edziĝinte. Krom liriko patriotisma kaj* *medita (”Kantoj de sklavo”, ”Frumatenaj kantoj”) li verkis vicon da* *eposoj kaj fariĝis pro ili tre amata en rondoj de la legantaro. La eposoj estas ofte tre kortuŝaj patosaj vizioj historiaj (”Dagmar”, dana* *reĝino el ĉeha reĝa dinastio; ”žižka”, pri genia militisto husana, ”Ada-manoj” pri la hereza fanatika sekto dum la husanaj militoj, k. a.) aŭ* *vizioj utopiaj (”Eŭropo”, ”Slavio”). Tre sukcesaj estaj liaj diversaj eposoj idiliaj, satiraj, bonhumoraj. El liaj prozaĵoj plej bonaj estas la komikaĵoj kaj bonhumoraĵoj. *
 
 EL ”KANTOJ DE LA SKLAVO”.
 
@@ -6909,7 +6905,7 @@ Venkoĝoje revenante kun la sangrikolt’
 
 al sinjoro ili metas kapojn antaŭ pord’.
 
-”Venko! Gloro!” sklavoj stultaj krias en kant˛or’,
+”Venko! Gloro!” sklavoj stultaj krias en kantĥor’,
 
 ”Bone, sklavoj!” malrespekte diras la sinjor’.
 
@@ -6929,7 +6925,7 @@ kiu sin buĉigas pie pro bon’ de tiran’,
 
 sed hezitas morti pro si eĉ kun glav’ en man’!”
 
-*(Jindĝich Jeòek)*
+*(Jindĝich Ježek)*
 
 
 La sinjoro skurĝon levas,
@@ -7014,7 +7010,7 @@ mia pugno ĝin ja svingos,
 via dorso sentos ĝin!”
 
 
-*(Jindĝich Jeòek)*
+*(Jindĝich Ježek)*
 
 **VIII. **
 
@@ -7055,7 +7051,7 @@ al orelo via venas:
 
 de l’ katenoj tinta son’.
 
-A˛! por via brako glata
+Aĥ! por via brako glata
 
 ankaŭ estas jam forĝata
 
@@ -7134,20 +7130,20 @@ ne vekiĝu eĉ prefere,
 
 dormu mia fil’!”
 
-*(M. Lukáô). *
+*(M. Lukáŝ). *
 
 
-ÒIÒKA
+ŽIŽKA
 
 (Fragmento)
 
-Òiòka levas sin: akriĝas plie
+Žižka levas sin: akriĝas plie
 
 Frat-Pragana kverelado krie…
 
 Jen staturo pastra staras meze
 
-de l’ąoso — bela, eleganta —
+de l’ĥoso — bela, eleganta —
 
 ĉirkaŭondas ĝin sutan’ malpeze
 
@@ -7196,7 +7192,7 @@ ol, post fratbatalo, el la sino
 Prago: Koro, kiu deĉiame
 
 
-batas en la brusto de ĉe˛io;
+batas en la brusto de ĉeĥio;
 
 kies pulso korespondas ame
 
@@ -7208,7 +7204,7 @@ por mens-nutro la popol’ aparte;
 
 Trezorkesto, kie enkaŝitas
 
-ĉiuj ĉeąj majstroverkoj arte.
+ĉiuj ĉeĥj majstroverkoj arte.
 
 La nacio historion noble
 
@@ -7218,7 +7214,7 @@ skulptis en ŝton-maron tiun ĉarme;
 
 jen triumfe batis, jen alarme.
 
-Eble vi, ho Òiòka, ne forgesis,
+Eble vi, ho Žižka, ne forgesis,
 
 kiom da praava ŝvit’ necesis,
 
@@ -7265,7 +7261,7 @@ plorus niaj bluaj montoj ĉie,
 
 kaj ŝumavaj altaj nigraj pinoj,
 
-koroj en fidelaj ĉeąj sinoj!
+koroj en fidelaj ĉeĥj sinoj!
 
 Rememoru nur, ke plej unue
 
@@ -7330,7 +7326,7 @@ Antaŭ vi jen teren mi min ĵetas,
 
 ĝis nun genuanta Di-adore:
 
-Estu Òiòka, kian ni amemas:
+Estu Žižka, kian ni amemas:
 
 Di-hero’, pro kiu en terur’
 
@@ -7378,11 +7374,11 @@ do infanoj, — ek al Moravio.”
 *(T. Pumpr)*
 
 
-*La tempo estas prenita el la epoko de husanaj militoj. Post la brul-mortigo de Jan Hus, kiu ribelis kontraŭ la dekadenco de la katolika* *eklezio, eksplodis religia revolucio en la tuta ĉeą nacio: Ili rekonis* *nek reĝon Zigmundon nek la papon, kaj sub la gvido de Òiòka la* *husanoj fariĝis nevenkebla armeo, kvankam ili estis nur kampuloj* *kun primitivaj armiloj. *
+*La tempo estas prenita el la epoko de husanaj militoj. Post la brul-mortigo de Jan Hus, kiu ribelis kontraŭ la dekadenco de la katolika* *eklezio, eksplodis religia revolucio en la tuta ĉeĥ nacio: Ili rekonis* *nek reĝon Zigmundon nek la papon, kaj sub la gvido de Žižka la* *husanoj fariĝis nevenkebla armeo, kvankam ili estis nur kampuloj* *kun primitivaj armiloj. *
 
-*Sed baldaŭ ili fariĝis malkonkordaj kaj la ĉefurbo Praha komencis* *intertrakti kun Zigmundo por fari kun li aliancon. Tiam Òizka venigis* *sian armeon sub la murojn de Praha kaj decidis detrui la urbon. La* *praganoj elsendis deputitaron al li kun peto pri indulgo. Tie ĉi* *komenciĝas la fragmento de la poemo: La senditaro ekkverelas kun la* *husanaj soldatestroj de Òiòka kaj jam ŝajnas, ke ilia interveno estos* *senrezulta. Tiam aperas glorfama oratoro, elokventa juna Pastro Rokycana, kiu sukcesas decidigi Òiòkan indulgi Prahan kaj gvidi la kuni-gitajn soldatarojn kontraŭ la komuna malamiko, helpe al Moravio. *
+*Sed baldaŭ ili fariĝis malkonkordaj kaj la ĉefurbo Praha komencis* *intertrakti kun Zigmundo por fari kun li aliancon. Tiam Žizka venigis* *sian armeon sub la murojn de Praha kaj decidis detrui la urbon. La* *praganoj elsendis deputitaron al li kun peto pri indulgo. Tie ĉi* *komenciĝas la fragmento de la poemo: La senditaro ekkverelas kun la* *husanaj soldatestroj de Žižka kaj jam ŝajnas, ke ilia interveno estos* *senrezulta. Tiam aperas glorfama oratoro, elokventa juna Pastro Rokycana, kiu sukcesas decidigi Žižkan indulgi Prahan kaj gvidi la kuni-gitajn soldatarojn kontraŭ la komuna malamiko, helpe al Moravio. *
 
-*Al opaj versoj de la poemo: ”akverelo Frat-Pragana”, ”Fratoj” estis* *radikalaj husanoj de Òiòka. ”Ho heroo blinda…: ”Òiòka blindiĝis en la* *bataloj, sed tamen sukcesis genie plenumi la postenon de militestro. *
+*Al opaj versoj de la poemo: ”akverelo Frat-Pragana”, ”Fratoj” estis* *radikalaj husanoj de Žižka. ”Ho heroo blinda…: ”Žižka blindiĝis en la* *bataloj, sed tamen sukcesis genie plenumi la postenon de militestro. *
 
 *”Plej unue brilis dia ver’ en Betlehem”: Majstro Jan Hus komencis* *prediki kontraŭ la malmoraliĝo de la eklezio en la praga preĝejeto* *Betlehem. *
 
@@ -7393,7 +7389,7 @@ do infanoj, — ek al Moravio.”
 
 *Krom Hviezdoslav la plej granda poeto slovaka. Kreinto de slovaka* *socia romano. Senlaca kaj kuraĝa ĵurnalisto kaj politika gvidanto de* *slovakoj. Liaj versoj estas forme perfektaj, oratore streĉaj, patriotaj* *poemoj. ”Tatro kaj maro”, ”El sub la jugo”, ”Versoj”, ”Libro de versoj”. *
 
-*Por siaj romanoj kaj rakontoj li prenas kun granda sperto temojn el la* *medio de la samtempa burĝa socio slovaka. Ofte li montras sin majstro en la pentrado de la humoroj en la naturo. Gigantan laboron li* *faris kiel redaktoro de la slovaka ĵurnalo Národnie noviny (Nacia* *ĵurnalo) en Turâansky Sv. Martin por konkaj firmigi la nacian konscion de la slovakoj. Li estis en sia ĵurnalo atenta kronikanto pri ĉiuj* *kulturaj manifestiĝoj inter ĉe˛oj. *
+*Por siaj romanoj kaj rakontoj li prenas kun granda sperto temojn el la* *medio de la samtempa burĝa socio slovaka. Ofte li montras sin majstro en la pentrado de la humoroj en la naturo. Gigantan laboron li* *faris kiel redaktoro de la slovaka ĵurnalo Národnie noviny (Nacia* *ĵurnalo) en Turčansky Sv. Martin por konkaj firmigi la nacian konscion de la slovakoj. Li estis en sia ĵurnalo atenta kronikanto pri ĉiuj* *kulturaj manifestiĝoj inter ĉeĥoj. *
 
 AL SLOVAKOJ!
 
@@ -7605,7 +7601,7 @@ Fragmento el romano.
 
 (1853-1912)
 
-*La plej granda kaj la plej fekunda ĉeą poeto, spirito tre vasta, kun* *genia facileco penetranta en ĉies ideosferon. La poezian lingvon* *ĉeąn li alkondukis sur la plej altan nivelon kompletigante kaj finante*
+*La plej granda kaj la plej fekunda ĉeĥ poeto, spirito tre vasta, kun* *genia facileco penetranta en ĉies ideosferon. La poezian lingvon* *ĉeĥn li alkondukis sur la plej altan nivelon kompletigante kaj finante*
 
 *ĝian novepokan renaskiĝon. Transportis en nian poezion ĉiujn, eĉ la* *maloftajn kaj malfacilajn, poemajn formojn el ĉiuj gravaj lingvoj. *
 
@@ -7672,7 +7668,7 @@ vir’ galopus sur ĉevalo.
 
 Tuj mallaŭte ĝi nur flustras
 
-a˛! rampado de vipuro! —
+aĥ! rampado de vipuro! —
 
 tuj ĝi blekas, kvazaŭ lupoj
 
@@ -7764,7 +7760,7 @@ La cigan’ rigardon fiksis
 
 al la servistar’ ebria:
 
-kiel violona e˛o
+kiel violona eĥo
 
 sonis mola voĉo lia:
 
@@ -7851,7 +7847,7 @@ antaŭ ol li vekis ilin,
 ha! jam brulas la kastelo …
 
 
-*(Miloô Lukáô)*
+*(Miloŝ Lukáŝ)*
 
 DANCISTINOJ
 
@@ -7938,7 +7934,7 @@ Mem estas danc’, por kies akompano
 La Kosmo melodion nur komponas.
 
 
-*(Miloô Lukáô)*
+*(Miloŝ Lukáŝ)*
 
 JASMENO
 
@@ -7974,7 +7970,7 @@ kaj en ŝia or-hararo
 la jasmen’ …
 
 
-*(Miloô Lukáô)*
+*(Miloŝ Lukáŝ)*
 
 AKVOFLOROJ
 
@@ -8021,7 +8017,7 @@ sub suna bril’ lasitaj sur deklivo.
 
 1880.
 
-*(Miloô Lukáô)*
+*(Miloŝ Lukáŝ)*
 
 BALADO PRI MONTO BLANÍK
 
@@ -8131,7 +8127,7 @@ Antaŭ ol ĝin Jíra en surpriz’ komprenis,
 
 brufermiĝis roko, ĉar la tempo venis,
 
-ete ĝi nur eąs en rokar’ fantoma,
+ete ĝi nur eĥs en rokar’ fantoma,
 
 velkis son’ Pasia en arbar’ senhoma,
 
@@ -8361,7 +8357,7 @@ en kur’ freneza, ride, klaĉe, kante.
 
 La akvoj, ĉu vi aŭdas,
 
-de l’ rokoj eę plaŭdas.
+de l’ rokoj eĥ plaŭdas.
 
 
 Ho ŝajnas, ke starante
@@ -8420,11 +8416,11 @@ malsupren oni ĉerkon trenas.
 *(K. Kalocsay)*
 
 
-**Pavel Országh Hvêzdoslav**
+**Pavel Országh Hvězdoslav**
 
 (1849-1921)
 
-*La plej granda slovaka poeto. Spirito ampleksa kaj profunda. Lia liriko estas plej ofte meditema, lia epiko prenas jen temojn el samtempa* *socio kampista kaj bienula, jen temojn bibliajn. (”Edzino de arbargar-disto”, ”Eŭgeno Vlkolinskë”, ”Agar”, ”Raęl”, ”Kain”, ”Sonĝo de Salo-mono”). En lia drama verkado kulminas la versa tragedio ”Herodes* *kaj Herodias”. Liaj eposoj estas plenaj de majstraj priskriboj kaj profundaj meditoj. Lia lingvo estas eksterordinare riĉa, abundeco de vortoj kaj parolturnoj, mirigaj mataforoj kaj sinekdokoj, nekutimaj es-primmanieroj kaŭzas, ke la poemoj vekas impreson de riverego majes-te fluanta, sed katenita en siaj bordoj spite la amason de ondoj bru-antaj kaj zumantaj. Spite sian burĝonemon kaj floremon, la lingvo de* *Hviezdoslav per sia ordemo kaj logiko respegulas la ordon de la anima strukturo de tiu ĉi eksterordinara homo. Li ankaŭ tradukis multajn poemojn el diversaj lingvoj. *
+*La plej granda slovaka poeto. Spirito ampleksa kaj profunda. Lia liriko estas plej ofte meditema, lia epiko prenas jen temojn el samtempa* *socio kampista kaj bienula, jen temojn bibliajn. (”Edzino de arbargar-disto”, ”Eŭgeno Vlkolinskë”, ”Agar”, ”Raĥl”, ”Kain”, ”Sonĝo de Salo-mono”). En lia drama verkado kulminas la versa tragedio ”Herodes* *kaj Herodias”. Liaj eposoj estas plenaj de majstraj priskriboj kaj profundaj meditoj. Lia lingvo estas eksterordinare riĉa, abundeco de vortoj kaj parolturnoj, mirigaj mataforoj kaj sinekdokoj, nekutimaj es-primmanieroj kaŭzas, ke la poemoj vekas impreson de riverego majes-te fluanta, sed katenita en siaj bordoj spite la amason de ondoj bru-antaj kaj zumantaj. Spite sian burĝonemon kaj floremon, la lingvo de* *Hviezdoslav per sia ordemo kaj logiko respegulas la ordon de la anima strukturo de tiu ĉi eksterordinara homo. Li ankaŭ tradukis multajn poemojn el diversaj lingvoj. *
 
 LA FINA PARTO EL LA DRAMA EPOSO
 
@@ -8919,7 +8915,7 @@ kaprice la pokalon ĵeti
 
 sed reŝaŭmigi ĝin laŭvole —;
 
-kaj meze deąos’ kaj bru’,
+kaj meze deĥos’ kaj bru’,
 
 delogoj, kisoj, siren-voĉoj
 
@@ -9035,7 +9031,7 @@ per dolĉa kant’ ĝi ilin benas.
 
 1886.
 
-*(M. Lukáô). *
+*(M. Lukáŝ). *
 
 ALAŬDKANTO
 
@@ -9067,7 +9063,7 @@ floros flor’ por man’.
 
 *Gvidanta spirito inter la generacio de dekadenculoj, florinta ĉ. 1900. *
 
-*Verkis multon en versoj kaj en prozo. ”Liaj romanoj iam amasigas* *historiajn strangaĵojn priskribante ilin kun sciencula fakeco kaj klasi-go; ofte aperigas naturalismon venantan kontraŭ la aŭtora volo. Sed* *en kelkaj siaj versoj, precipe en sia viraĝo, li scias redoni solulajn sta-tojn de deprimeco, laceco, sveneco, naŭzeco kun tiom pasia esprimmaniero ke ĝi transformiĝas kaj liaj vortoj iĝas nutro por fajro de* *belo kaj forto, kaj senvole multigas la vivon, kiun ili volus eviti kaj el* *kiu li volus fuĝi. (F. X. Ôalda)*
+*Verkis multon en versoj kaj en prozo. ”Liaj romanoj iam amasigas* *historiajn strangaĵojn priskribante ilin kun sciencula fakeco kaj klasi-go; ofte aperigas naturalismon venantan kontraŭ la aŭtora volo. Sed* *en kelkaj siaj versoj, precipe en sia viraĝo, li scias redoni solulajn sta-tojn de deprimeco, laceco, sveneco, naŭzeco kun tiom pasia esprimmaniero ke ĝi transformiĝas kaj liaj vortoj iĝas nutro por fajro de* *belo kaj forto, kaj senvole multigas la vivon, kiun ili volus eviti kaj el* *kiu li volus fuĝi. (F. X. Ŝalda)*
 
 SODOMO
 
@@ -9103,7 +9099,7 @@ Celon ni perdis jam. Naŭzas vivo, enuas mort’.
 *(Stan. Kamarët)*
 
 
-**Emanuel Leôehrad**
+**Emanuel Leŝehrad**
 
 (1877-)
 
@@ -9215,7 +9211,7 @@ kaj ĝi, la nigra Hundo de Malĝoj’,
 repelos ilin al la hejma voj’ …
 
 
-*(M. Lukáô)*
+*(M. Lukáŝ)*
 
 JUNA AMO
 
@@ -9355,7 +9351,7 @@ Kaj uraganis forte ribelventoj…
 
 (1874-)
 
-*Slovaka poeto kaj prozisto staranta inter la klasikuloj (Hviezdoslav* *kaj Vajanskë) kaj modernuloj. Liaj poemoj de juneco estis simbolis-maj. Liaj rakontoj estas realismaj, el la medio de malgranda urbo,* *ofte kun bona ironio. Militkaptito dum la mondmilito, li aktive partoprenis la organizon de la ĉe˛oslovakaj legioj en Siberio kaj publikigis vicon da naciismaj poemoj tre bonaj. Ankaŭ en la respubliko li* *daŭre publikigas poemojn kaj prozaĵojn. Alta administra oficisto (vic-prezidanto de la Lando slovaka). *
+*Slovaka poeto kaj prozisto staranta inter la klasikuloj (Hviezdoslav* *kaj Vajanskë) kaj modernuloj. Liaj poemoj de juneco estis simbolis-maj. Liaj rakontoj estas realismaj, el la medio de malgranda urbo,* *ofte kun bona ironio. Militkaptito dum la mondmilito, li aktive partoprenis la organizon de la ĉeĥoslovakaj legioj en Siberio kaj publikigis vicon da naciismaj poemoj tre bonaj. Ankaŭ en la respubliko li* *daŭre publikigas poemojn kaj prozaĵojn. Alta administra oficisto (vic-prezidanto de la Lando slovaka). *
 
 SUR LA STRATO
 
@@ -9815,7 +9811,7 @@ MIA KUNKLASANO TUREÂEK
 
 Nemultaj el miaj antaŭaj kunklasanoj restis tiel en mia
 
-memoro kiel tiu eta, mallarĝa, kurbeta Tureâek, kun
+memoro kiel tiu eta, mallarĝa, kurbeta Tureček, kun
 
 kapo iel konusa, kun miopaj, palpebrumantaj okuloj. De la
 
@@ -9825,7 +9821,7 @@ antaŭ miajn okulojn, kaj tiel mi lin vidas antaŭ mi ĉiam kiel
 
 knabeton, kiel infanon.
 
-Sed, vere, ŝajnas al mi, ke Tureâek eĉ neniam estis infana
+Sed, vere, ŝajnas al mi, ke Tureček eĉ neniam estis infana
 
 kaj tiel li ŝajnis al ni ĉiuj liaj kunklasanoj, jam tiam, antaŭ preskaŭ kvardek jaroj. Li ja estis el ni ĉiuj eble la plej malgranda, sed iel kuntiriĝinta, sekiĝinta kiel seka pomo, kaj lia vizaĝo havis jam tiutempe kvazaŭ sulketojn. Li ne partoprenis
 
@@ -9834,64 +9830,64 @@ niajn ludojn kaj peladojn, li havis korpon malfortetan kaj
 
 malsanetan. Sole du vojojn li konis: el la hejmo al la lernejo kaj el la lernejo hejmen. Nur kelkfoje li deflankiĝis irante de la lernejo, por stari dum momenta antaŭ la montraj fenestroj
 
-de la librovendejo Pospíôil aŭ Hejcman kaj tie li, kun okuloj
+de la librovendejo Pospíŝil aŭ Hejcman kaj tie li, kun okuloj
 
-elirantaj el la orbitoj, kvazaŭ englutis la titolojn de la libretoj ekspoziciitaj post la vitro. Ho, kiom da ili estis tie, kiujn li tiom ŝatus posedi! ĉar Tureâek estis pasia leganto. Kaj tiam
+elirantaj el la orbitoj, kvazaŭ englutis la titolojn de la libretoj ekspoziciitaj post la vitro. Ho, kiom da ili estis tie, kiujn li tiom ŝatus posedi! ĉar Tureček estis pasia leganto. Kaj tiam
 
 en la lernejo ankoraŭ ne estis aranĝita libropruntejo. Atingi
 
 novan, ankoraŭ ne konatan libreton — kia maloftaĵo!
 
-Sed ĉefe la parolmaniero de Tureâek ne estis knaba, infana. ŝajnis, ke en tiu konusforma kapo estas jam saĝo tute vira, serioza prudento. Li neniun incitis, inciton li respondis per
+Sed ĉefe la parolmaniero de Tureček ne estis knaba, infana. ŝajnis, ke en tiu konusforma kapo estas jam saĝo tute vira, serioza prudento. Li neniun incitis, inciton li respondis per
 
 neafabla grimaco kaj iris laŭ sia vojo senvorte. Li ne serĉadis avide pafkapsulojn kaj pulvon, li ne preparis vulkanojn, li ne ludis per ludŝtipeto, neniam li flugigis paperdrakojn. Nenio
 
 lin logis al tio, je kio ĝojis ĉiuj ceteraj tremante pro senpacienco. Li apatie aŭskultis rakonti pri ĉiuj bubaj heroaĵoj, kun frunto sulkigita, kaj ne eksopiris la ekspediciojn sub la solda-tan bakejon, sur la remparon, en la fosaĵojn remparajn. Estas
 
-ja vere, ke la kompatinda Tureâek ne estus forkurinta eĉ antaŭ unu ”rempara kaporalo” kiel ni ceteraj. Kaj oni rakontis
+ja vere, ke la kompatinda Tureček ne estus forkurinta eĉ antaŭ unu ”rempara kaporalo” kiel ni ceteraj. Kaj oni rakontis
 
 terurajn aferojn pri la nigra kelaro, kien laŭdire provoso Masslinger — maljuna, ruĝhara serĝento servinta proksimume kvardek jarojn — arestis ĉiun, kiun oni kaptis en la fosaĵo, kvankam neniu povis paroli laŭ propra sperto.
 
-Sed tamen estis momentoj, kiam viviĝis la morta, griza vizaĝo de Tureâek. Okazis tiel, kiam iu el ni rakontis pri libro, kiun li ricevis kaj tralegis. Tiam aŭskultis Tureâek plej atente, en lia vizaĝo kvazaŭ lumiĝus, liaj okuloj rapide palpebrumis, lipoj ektremis, ĉiu vejneto ludis en lia vizaĝo. Kaj kiam estis elĉerpita la ĝenerala atento kaj la nekonstantaj pensoj
+Sed tamen estis momentoj, kiam viviĝis la morta, griza vizaĝo de Tureček. Okazis tiel, kiam iu el ni rakontis pri libro, kiun li ricevis kaj tralegis. Tiam aŭskultis Tureček plej atente, en lia vizaĝo kvazaŭ lumiĝus, liaj okuloj rapide palpebrumis, lipoj ektremis, ĉiu vejneto ludis en lia vizaĝo. Kaj kiam estis elĉerpita la ĝenerala atento kaj la nekonstantaj pensoj
 
-knabaj turnis sin al alia direkto, tenis sin sola Tureâek ĉe la rakontanto kaj avide eligis el si:
+knabaj turnis sin al alia direkto, tenis sin sola Tureček ĉe la rakontanto kaj avide eligis el si:
 
 ”ĉ-ĉ-ĉ-e-ĉu vi pruntedonus al mi la libron?”
 
-ĉar Tureâek balbutetis.
+ĉar Tureček balbutetis.
 
-Tureâek ne havis patron, eĉ en la naskolibro li ne havis lin,
+Tureček ne havis patron, eĉ en la naskolibro li ne havis lin,
 
 kaj tio eble, krom lia parta degenereco, klarigis lian tro maturan kaj pasivan karakteron. Nu, certe, se li estus fortika kiel fago, li kelkiun estus bone batinta, kiu pro knaba petolaĵemo
 
 eligis el la buŝo ofendon, montrantan lian neleĝan devenon.
 
-Sed tiel, la bedaŭrinda Tureâek sole grincis per la dentoj aŭ
+Sed tiel, la bedaŭrinda Tureček sole grincis per la dentoj aŭ
 
 nubiĝis groteske, perfortante sin mem por ne ekplori. ĉar eĉ
 
 plori li ne sciis laŭ infana maniero. La bubaĉo ĝehák, la plej granda sentaŭgulo en mia klaso, elkriis iam:
 
-”Kiel Tureâek, tiel ploras pavianoj!”
+”Kiel Tureček, tiel ploras pavianoj!”
 
 ĉu li vidis iam plori pavianon, ne estas konstatite. Pavianon vidi li povis, ĉar en la Malgranda Placo ofte starigis menaĝerio sian tendon, kiam ajn ĝi oniris en la remparon de nia
 
-citadelo. ĝehák estis aĉega bubo, sed iom da vero estis en tiu komparo. Al ni ĉiuj ceteraj ĝehák iel malfermis la okulojn, ni poste estus ŝatintaj vidi ploron de Tureâek, sed Tureâek des
+citadelo. ĝehák estis aĉega bubo, sed iom da vero estis en tiu komparo. Al ni ĉiuj ceteraj ĝehák iel malfermis la okulojn, ni poste estus ŝatintaj vidi ploron de Tureček, sed Tureček des
 
 pli forte sin gardis.
 
-Sed iam tamen Tureâek denove ekploris. Esti, posttagmeza instruado, jam alproksimiĝis la kvara horo, kiam ektumultis io en la pli malantaŭaj benkoj, kie sidis Tureâek.
+Sed iam tamen Tureček denove ekploris. Esti, posttagmeza instruado, jam alproksimiĝis la kvara horo, kiam ektumultis io en la pli malantaŭaj benkoj, kie sidis Tureček.
 
 ”Kion vi tie faraĉas?” ekkriis la sinjoro instruisto.
 
-”Tureâek ploras,” anoncis kompleze iu najbaro.
+”Tureček ploras,” anoncis kompleze iu najbaro.
 
 ”Kial vi ploras?” kriis la sinjoro instruisto la duan fojon.
 
 ”Stariĝu!”
 
 
-Tureâek leviĝis, muta, silgultanta. Li ne respondis.
+Tureček leviĝis, muta, silgultanta. Li ne respondis.
 
 ”Kio mankas al vi?”
 
@@ -9905,7 +9901,7 @@ nun kunklasano ĝehák, ”kaj ne manĝas kaj nun li malsatas.”
 
 ”Li aĉetis al si libreton anstataŭ tagmanĝo,” rakontis la denuncanto.
 
-Tureâek viŝis per maniko siajn okulojn, cetere jam sekajn,
+Tureček viŝis per maniko siajn okulojn, cetere jam sekajn,
 
 lia konusa kapto ŝovis sin dekstren, maldekstren kaj lia rigar-do ektuŝis kun plej amara plendo ĉiujn denuncantojn, kiuj
 
@@ -9913,17 +9909,17 @@ lian sekreton elportis en la lumon.
 
 ”Venu ĉi tien, montru ĝin!” ordonis la sinjoro instruisto.
 
-Kiel malfacila estis tiu iro por Tureâek! Faletante li ŝovis sin el la benko kiel lama, kunpremante per fingroj de la maldekstra mano la libreton. Li ne manĝis por akiri ĝin kaj nun li
+Kiel malfacila estis tiu iro por Tureček! Faletante li ŝovis sin el la benko kiel lama, kunpremante per fingroj de la maldekstra mano la libreton. Li ne manĝis por akiri ĝin kaj nun li
 
 perdos ĝin. ĉar ĉio, kio estis alportita de iu en la lernejon
 
 krom la instruaj helpiloj, estis konfiskita, se ĝi estis kaptita.
 
-Tureâek sciis tion kaj lia maldika vizaĝo nun denove tute ekploris, ne plu pro malsato, sed pro tiu senpova infana malespero antaŭ la ĉiopovo de la instruisto. Li ne manĝis — kaj li estos senigita de trezoro, kiun li certe longe sopiris.
+Tureček sciis tion kaj lia maldika vizaĝo nun denove tute ekploris, ne plu pro malsato, sed pro tiu senpova infana malespero antaŭ la ĉiopovo de la instruisto. Li ne manĝis — kaj li estos senigita de trezoro, kiun li certe longe sopiris.
 
 Ni nun vere vidis, ke li plora, kiel paviano, sed neniu el ni
 
-ridis. Ni kompatis lin. Tureâek neniam faris al iu el ni ion malbonan.
+ridis. Ni kompatis lin. Tureček neniam faris al iu el ni ion malbonan.
 
 Per tiraj paŝoj li trairis ambaŭ benkovicojn kiel ligita, por
 
@@ -9932,7 +9928,7 @@ ke li laŭeble plej longe ne bezonu adiaŭi la libron, sed la vojo estis tamen n
 estaĵo sin defendis kontraŭ tiu maljustaĵo, li etendis la manon
 
 
-kaj transdonis al la instruisto la libron. Kaj la mano falis al la flanko. Nun Tureâek ŝajnis al ni ankoraŭ pli malgranda kaj pli kuntiriĝinta ol li efektive estis.
+kaj transdonis al la instruisto la libron. Kaj la mano falis al la flanko. Nun Tureček ŝajnis al ni ankoraŭ pli malgranda kaj pli kuntiriĝinta ol li efektive estis.
 
 i estis dika volumo, kiun li donis al la instruisto, en niaj
 
@@ -9942,13 +9938,13 @@ okuloj vera biblio. Kaj la sinjoro instruisto legis desur la kovrilo:
 
 ”Kie vi ĝin aĉetis?” li demandis la knabon.
 
-Tureâek certe en tiu momento ne vidis antaŭ si la figuron
+Tureček certe en tiu momento ne vidis antaŭ si la figuron
 
 de la instruisto, sed ian nemezureblan, teruran materion, ĉar
 
-liaj okuloj estis superfluitaj de larmoj, kiujn Tureâek tiel ŝparadis. Kaj kun tremantaj makzeloj li respondis:
+liaj okuloj estis superfluitaj de larmoj, kiujn Tureček tiel ŝparadis. Kaj kun tremantaj makzeloj li respondis:
 
-”ĉe Pospíôil.”
+”ĉe Pospíŝil.”
 
 La instruisto ekrigardis lin. Certe li kompatis la knabon en
 
@@ -9958,16 +9954,16 @@ Li tiel dum momento rigardis la infanon, li foliumis la libron, fermis ĝin, met
 
 ”Iru sidiĝi, post la instruado vi ĝin rericevos.”
 
-Al Tureâek deglitis la lastaj larmoj el la okuloj. Per senmezura ĝoja miro li preskaŭ ŝanceliĝis kaj rapide sin movis en
+Al Tureček deglitis la lastaj larmoj el la okuloj. Per senmezura ĝoja miro li preskaŭ ŝanceliĝis kaj rapide sin movis en
 
 sian benkon. i estis la unuan fojon, kiam la sinjoro instruisto redonis konfiskitan objekton.
 
-Post la instruado rapidis Tureâek al la katedro.
+Post la instruado rapidis Tureček al la katedro.
 
 ”Atendu!” ordonis la instruisto.
 
 
-Tureâek komprenis. Kiam la ceteraj foriros. Kaj kiam la lernejo malpleniĝis, demandis la instruisto:
+Tureček komprenis. Kiam la ceteraj foriros. Kaj kiam la lernejo malpleniĝis, demandis la instruisto:
 
 ”ĉu vi ne manĝis?”
 
@@ -9981,9 +9977,9 @@ kion dematene li estis forpreninta de la nekvietuloj. Ian rond-bulkon, pomojn ka
 
 ”Metu tion en viajn poŝojn, formanĝu … ”
 
-Eble Tureâek ankoraŭ malsatis, sed eble eĉ ne plu. Li enŝtopis la nutraĵojn en siajn poŝojn, sed pleje li brilis pro ĝojo, ke li havas denove sian Kolumbon. Atendis lin tiam antaŭ la
+Eble Tureček ankoraŭ malsatis, sed eble eĉ ne plu. Li enŝtopis la nutraĵojn en siajn poŝojn, sed pleje li brilis pro ĝojo, ke li havas denove sian Kolumbon. Atendis lin tiam antaŭ la
 
-lernejo kelkaj el ni kaj kiam Tureâek post momento eliris el
+lernejo kelkaj el ni kaj kiam Tureček post momento eliris el
 
 la lernejo, li aspektis vere kiel feliĉa infano.
 
@@ -9995,7 +9991,7 @@ la lernejo, li aspektis vere kiel feliĉa infano.
 
 (1877-1931)
 
-** El la generacio impresionisma li trovis al si vojon plej memstaran* *same en versoj, kiel en prozo. ”Li havis siaj kunuloj la komunan kapa-blon intense travivi, ĝis la plej delikataj nuancoj analizi kaj subtile* *noti oscilojn de humoroj kaj konceptoj, pensoj kaj ideoj, sensaj emoci-oj kaj sentaj deprimecoj. Sed, ĉar li, en sia esenco estis pli ironiulo ol* *impresionulo, li neniam subigis sin pasive al tiuj impulsoj, sed klopodis stari kritike kontraŭ ili. Lia atentemo koncentris sin al la homo;* *sed ne al homo, kiel animalo instinkta kaj sensa sed precipe kiel* *estaĵo etika kaj sociala. Preskaŭ paradokse dediĉis sin tiu ermitulo kaj* *deklarita individualisto al pasia pripenso de rilato inter individuo kaj* *komunumo, nacio, socio. — Dyk estis konsekvenca kaj severa etikulo,* *kvankam li estis elirinta el literaturista grupo etike indiferenta kaj* *kvankam en sia juneco li mem kruele persekutadis la moralan fana-tismon de la ĉeąj realistoj” (Arne Novák). La plej altan gradon de* *perfekteco atingis lia liriko dum la mond-milito, kiam li sciis en versoj nekompareble sugestiaj esprimi sekretajn esperojn de la ĉe˛oj vivantaj sub aŭstria polica premo kaj la krititan sintenon kontraŭ la* *tiamaj oficialaj ĉeąj rondoj. La nun presita ciklo estas el ili. *
+** El la generacio impresionisma li trovis al si vojon plej memstaran* *same en versoj, kiel en prozo. ”Li havis siaj kunuloj la komunan kapa-blon intense travivi, ĝis la plej delikataj nuancoj analizi kaj subtile* *noti oscilojn de humoroj kaj konceptoj, pensoj kaj ideoj, sensaj emoci-oj kaj sentaj deprimecoj. Sed, ĉar li, en sia esenco estis pli ironiulo ol* *impresionulo, li neniam subigis sin pasive al tiuj impulsoj, sed klopodis stari kritike kontraŭ ili. Lia atentemo koncentris sin al la homo;* *sed ne al homo, kiel animalo instinkta kaj sensa sed precipe kiel* *estaĵo etika kaj sociala. Preskaŭ paradokse dediĉis sin tiu ermitulo kaj* *deklarita individualisto al pasia pripenso de rilato inter individuo kaj* *komunumo, nacio, socio. — Dyk estis konsekvenca kaj severa etikulo,* *kvankam li estis elirinta el literaturista grupo etike indiferenta kaj* *kvankam en sia juneco li mem kruele persekutadis la moralan fana-tismon de la ĉeĥj realistoj” (Arne Novák). La plej altan gradon de* *perfekteco atingis lia liriko dum la mond-milito, kiam li sciis en versoj nekompareble sugestiaj esprimi sekretajn esperojn de la ĉeĥoj vivantaj sub aŭstria polica premo kaj la krititan sintenon kontraŭ la* *tiamaj oficialaj ĉeĥj rondoj. La nun presita ciklo estas el ili. *
 
 PROMENADO DE DIOGENO
 
@@ -10305,9 +10301,9 @@ Venena lin ja ne penetros tedo,
 
 ripozon noktan ĝuos li sincere.
 
-Li diras ne estante Ar˛imedo
+Li diras ne estante Arĥimedo
 
-la ar˛imedan: Noli tangere.
+la arĥimedan: Noli tangere.
 
 **IX. **
 
@@ -10602,7 +10598,7 @@ min dia ĝarden’ rekreskigos je l’ fin’.
 
 PRINTEMPO VENOS
 
-Printempo venos ree ĉeąn landon
+Printempo venos ree ĉeĥn landon
 
 rideme, klare, kun naskiga forto,
 
@@ -10610,7 +10606,7 @@ kaj super tomboj, kie paŝis morto,
 
 ornamos floroj verdan festgirlandon.
 
-Plugiloj ĉeąj teron reekplugos,
+Plugiloj ĉeĥj teron reekplugos,
 
 el brunaj kampoj ŝvite trempigitaj
 
@@ -10641,7 +10637,7 @@ estintaj — sed neniam revenontaj.
 
 *Poeto kaj prozisto, kiu en la jaroj ĉ. 1900 tre influis la publikan opinion kiel akra kaj malkaŝa kritikanto de tiamaj opinioj kaj konvj. *
 
-*Li komencis per intimaj versoj prezentante sin kiel ”nihilisto, kiu kredas nek sciencon, nek progreson kaj angoras antaŭ la pedagogia* *jugo,per kiu la moderna civitano-filistro volas subigi la poezion. Liaj* *versoj ŝajne ne tro frizitaj kaj prilaboritaj, sobraj kaj banalaj, estas* *senfine pli sugestaj ol la korektaj kaj prizorgitaj oficialaj poeziaĵoj* *nuntempaj”. (F. X. Ôalda) Poste li transiris al problemoj naciaj kaj socialaj kaj poste en granda ciklo de poem-libroj prezentas gravajn historiajn personojn kaj historiajn anekdotojn, vidigante, kiamaniene la* *aŭdaca spirito luktas kontraŭ la konservativeco de medio. Li montras* *ofte ankaŭ kiel la grek-romana idealo de sana homo estas difektata* *de idealoj kristanaj. *
+*Li komencis per intimaj versoj prezentante sin kiel ”nihilisto, kiu kredas nek sciencon, nek progreson kaj angoras antaŭ la pedagogia* *jugo,per kiu la moderna civitano-filistro volas subigi la poezion. Liaj* *versoj ŝajne ne tro frizitaj kaj prilaboritaj, sobraj kaj banalaj, estas* *senfine pli sugestaj ol la korektaj kaj prizorgitaj oficialaj poeziaĵoj* *nuntempaj”. (F. X. Ŝalda) Poste li transiris al problemoj naciaj kaj socialaj kaj poste en granda ciklo de poem-libroj prezentas gravajn historiajn personojn kaj historiajn anekdotojn, vidigante, kiamaniene la* *aŭdaca spirito luktas kontraŭ la konservativeco de medio. Li montras* *ofte ankaŭ kiel la grek-romana idealo de sana homo estas difektata* *de idealoj kristanaj. *
 
 POST LA MORTO
 
@@ -10761,7 +10757,7 @@ Torente falis fajra larmoflu’.
 
 1894.
 
-*(M. Lukáô.)*
+*(M. Lukáŝ.)*
 
 
 SUR GOLGOTO
@@ -11012,7 +11008,7 @@ la revo pri eterna regno Dia
 
 kaj pri ĉiela gloro flugependos;
 
-˛imera nur kompenso por mortintoj,
+ĥimera nur kompenso por mortintoj,
 
 logilo al la morto por vivantoj!
 
@@ -11055,7 +11051,7 @@ Jesuo ekrigardis, vokis grandavoĉe:
 Kaj li elspiris la animon…
 
 
-*(M. Lukáô)*
+*(M. Lukáŝ)*
 
 
 SUR ISTMO
@@ -11346,7 +11342,7 @@ jen sonus nur mallaŭta plor…
 
 1925.
 
-*(M. Lukáô)*
+*(M. Lukáŝ)*
 
 LETERETO
 
@@ -11401,7 +11397,7 @@ Hundeto ŝia lernis jam!
 
 1886.
 
-*(M. Lukáô)*
+*(M. Lukáŝ)*
 
 
 HANNIBAL ANTE PORTAS
@@ -11531,7 +11527,7 @@ ne povis fali Romo. Romo estis
 el fero. Kaj Kartago nur el ŝtono.
 
 
-*(M. Lukáô)*
+*(M. Lukáŝ)*
 
 LA HUNDO
 
@@ -11610,7 +11606,7 @@ en la okul’ de via hund’ …
 
 1886.
 
-*(M. Lukáô)*
+*(M. Lukáŝ)*
 
 
 PERDITA PARADIZ’
@@ -11641,7 +11637,7 @@ kaj ke ni ĝin atingos firma la esper’,
 
 kaj por ĝi nur batal’ kaj ĉiu tersufer —
 
-A˛, estas ĝi terura, tiu vojo. .
+Aĥ, estas ĝi terura, tiu vojo. .
 
 fabelo tiu savos nin. .
 
@@ -11663,7 +11659,7 @@ En la preĝej’ malluma genuis amatin’
 
 kaj super preĝolibro ŝi plore klinis sin.
 
-Muzik’ orgena ludis, malgaje kantis ˛or’,
+Muzik’ orgena ludis, malgaje kantis ĥor’,
 
 ĝi estis rekviemo kaj ploris ŝia kur’.
 
@@ -11679,7 +11675,7 @@ Aŭ ĵus vi ekmemoris, kaj tial via trem’,
 
 pri mia morta viv’ sen via sindonem’?
 
-Hieraŭ vi ĉi tie, a˛, brilis kiel sun’
+Hieraŭ vi ĉi tie, aĥ, brilis kiel sun’
 
 dum via edziniĝo, do kial ploro nun?
 
@@ -11882,7 +11878,7 @@ kiu estis destinita por la grupiĝo de la kompanio, resonigis la salvon tri- aŭ
 
 ”Fajron!” komandis denove la filozofo.
 
-Kaj la dua pafo eksonis terure kaj estis ripetata per la e˛oj.
+Kaj la dua pafo eksonis terure kaj estis ripetata per la eĥoj.
 
 ”Atentu! Pafadu malrapide unu post la alia!”
 
@@ -11925,7 +11921,7 @@ Machan prezentis sin.
 
 Machan sendis la trumpetiston al Kriehuber. (La trumpetisto vojeraris kaj revenis nur vespere al Pĝíbram.)
 
-La batalo prospere disvolviĝadis. La e˛o laboris kvazaŭ
+La batalo prospere disvolviĝadis. La eĥo laboris kvazaŭ
 
 freneze. La arbaro bruegis kaj tio estis agrabla emocio en ĝia malvarmeto. La malamiko vidalvide estis kreskinta ĝis teruraj amasegoj, sed ne marŝis antaŭen.
 
@@ -11970,11 +11966,11 @@ kaj dekfoje li rakontis sian historion kaj dekfoje li ĝemsopiregis efektivan mi
 *(M.E.P.)*
 
 
-**K. Matêj Âapek-Chod**
+**K. Matěj Âapek-Chod**
 
 (1860-1937)
 
-*Aŭtoro de mallongaj noveloj kaj ampleksaj romanoj pri ĉeą kaj* *ĉe˛oslovaka burĝaro, ofte pri ĝia partopreno en kreado de industriaj* *entreprenoj, komercado, estigado de valoroj sciencaj kaj artaj. Uzante* *sian admirindan scion pri detaloj el tre diversaj homaj agadoj kaj* *profesioj, li demonstras, per stilo ofte tre baroka, la determinitecon de* *la homa sorto. Sed tiu determiniteco aspektas tia, kvazaŭ sub ĝi moke* *grimacus diablo, kies ironiemo determinas la sortojn por ke rezultu* *groteskoj dum tragedioj. Tamen li preferas fiksi sian vidon al karakteroj fortaj aŭ almenaŭ forto-ŝajnigaj kaj scias bone komprenigi, kiamaniere la meznivelo tendencas ilin tenti por kliniĝo aŭ almenaŭ por* *kompromiso. La terura angoro pro la neeblo plibonigi la homon kondukas lin kelkfoje al nihilisma timego pro la vaneco de l’ homa komedio. Lia teknika naturalisma priskribo en sia kompleteco, kaj lia samtempe ekspresionisma mallongigo en la signifeco de la signoj estas* *malfacile atingeblaj. *
+*Aŭtoro de mallongaj noveloj kaj ampleksaj romanoj pri ĉeĥ kaj* *ĉeĥoslovaka burĝaro, ofte pri ĝia partopreno en kreado de industriaj* *entreprenoj, komercado, estigado de valoroj sciencaj kaj artaj. Uzante* *sian admirindan scion pri detaloj el tre diversaj homaj agadoj kaj* *profesioj, li demonstras, per stilo ofte tre baroka, la determinitecon de* *la homa sorto. Sed tiu determiniteco aspektas tia, kvazaŭ sub ĝi moke* *grimacus diablo, kies ironiemo determinas la sortojn por ke rezultu* *groteskoj dum tragedioj. Tamen li preferas fiksi sian vidon al karakteroj fortaj aŭ almenaŭ forto-ŝajnigaj kaj scias bone komprenigi, kiamaniere la meznivelo tendencas ilin tenti por kliniĝo aŭ almenaŭ por* *kompromiso. La terura angoro pro la neeblo plibonigi la homon kondukas lin kelkfoje al nihilisma timego pro la vaneco de l’ homa komedio. Lia teknika naturalisma priskribo en sia kompleteco, kaj lia samtempe ekspresionisma mallongigo en la signifeco de la signoj estas* *malfacile atingeblaj. *
 
 ĈEFSERENTO LEMANINSKË
 
@@ -12097,9 +12093,7 @@ brakoj estis bone videblaj. En la korto staris en grupoj oficiroj parolante duon
 
 bataliono, ĉe kiu servis la deliktulo, sed ĉiuj plejeble malproksimiĝis de la angulo ĉirkaŭata de la ligna tabultegaĵo. Ekblovetis freŝa venteto, la leviĝanta suno ekridetis per eta rebri-lo sur la flavetverda rempara herbo kaj malantaŭ la remparo longsone ekkantis suprenfluganta alaŭdo. El la lunforma
 
-fortikaĵeto ĉirkaŭanta la remparon ekaŭdiĝis en la sama momento tamburo, frapoj de soldataj paŝoj kaj samtempe eksonis funebra sonorileto. La pordego malfermiĝis kaj en la korton enmarŝis la kompanio de Lemaninskë, en kies frunto raj-
-
-dis oficiro: La oficiroj salutis, eksonis du komandoj kaj la
+fortikaĵeto ĉirkaŭanta la remparon ekaŭdiĝis en la sama momento tamburo, frapoj de soldataj paŝoj kaj samtempe eksonis funebra sonorileto. La pordego malfermiĝis kaj en la korton enmarŝis la kompanio de Lemaninskë, en kies frunto rajdis oficiro: La oficiroj salutis, eksonis du komandoj kaj la
 
 kompanio formis kvadraton malfermitan en la direkto de la
 
@@ -12625,7 +12619,7 @@ sonas ĝi en Janovice,
 
 sed la plumo de la pastro
 
-ne plu rajtas ĉeę skribi …
+ne plu rajtas ĉeĥ skribi …
 
 ĉu vi scias, kiu estras
 
@@ -12709,23 +12703,23 @@ la antikvan Ondra-fablon…
 
 JE LA FOIRO EN DETVA
 
-Mastro Mojòík manĝigis bovojn, kvazaŭ li pretigus ilin
+Mastro Mojžík manĝigis bovojn, kvazaŭ li pretigus ilin
 
-al viandisto. Trifolion, vicion kaj kian ajn bonan furaĝon li trovis, ĉion li portis al ili en la manĝujon, dume la alia brutaro triste rigardis al la miksaĵo. La bovoj grasiĝis; la karno tremis sur iliaj tibioj kvazaŭ oni estus ŝmirinta koton sur ilin. Ilia hararo brilas kvazaŭ tiu de Mojòík, kiam dimanĉe li ŝmiras ĝin per grasaĵo. ĉiutage kun ĝojo kaj kun plezuro li
+al viandisto. Trifolion, vicion kaj kian ajn bonan furaĝon li trovis, ĉion li portis al ili en la manĝujon, dume la alia brutaro triste rigardis al la miksaĵo. La bovoj grasiĝis; la karno tremis sur iliaj tibioj kvazaŭ oni estus ŝmirinta koton sur ilin. Ilia hararo brilas kvazaŭ tiu de Mojžík, kiam dimanĉe li ŝmiras ĝin per grasaĵo. ĉiutage kun ĝojo kaj kun plezuro li
 
 rigardis ilin en la stalo kaj rakontis al ili: por kiu prezo li vendos aŭ ne vendos ilin.
 
 La foirtago en Detva tuj matene montriĝis bona. Estis foira vetero; venos multe da aĉetontoj — la bovoj bone estos
 
-venditaj. Jam antaŭe Mojòík frotas ĝojplena la manojn. Li iras kun la filo. La virinojn, kvankam ili ambaŭ sin proponis, li
+venditaj. Jam antaŭe Mojžík frotas ĝojplena la manojn. Li iras kun la filo. La virinojn, kvankam ili ambaŭ sin proponis, li
 
-lasis hejme. I.a virino ja nur malhelpas kaj estas nur por tento, ŝi krias multe kaj ĉiam rapidas. Kaj Mojòík antaŭ ĉio kaj en
+lasis hejme. I.a virino ja nur malhelpas kaj estas nur por tento, ŝi krias multe kaj ĉiam rapidas. Kaj Mojžík antaŭ ĉio kaj en
 
 ĉio tre ŝatis liberon. Je la oka kaj duono antaŭtagmeze ili jam staris kun la grasaj bovoj en la foirejo, en la mezo, sur la plej bona loko. Najbare staris malgrasa bovino kun bovido de iu
 
-Plieŝovcano, aliflanke malgrasaj bovoj. Mojòík vidis, ke liaj
+Plieŝovcano, aliflanke malgrasaj bovoj. Mojžík vidis, ke liaj
 
-bovoj inter ili aspektas kiel du cignoj, blankaj, grasaj kaj belegaj. Lia koro kreskis pro ĝojo kaj la vizaĝo estis majesta. Sed li rimarkis, ke la aĉetontoj, promenantaj inter la brutaro kaj ankoraŭ nur observantaj, ĉiuj haltas okule ĉe ili. Ili diras ankoraŭ nenion, sed Mojòík jam scias, ke ili serioze pensas pri
+bovoj inter ili aspektas kiel du cignoj, blankaj, grasaj kaj belegaj. Lia koro kreskis pro ĝojo kaj la vizaĝo estis majesta. Sed li rimarkis, ke la aĉetontoj, promenantaj inter la brutaro kaj ankoraŭ nur observantaj, ĉiuj haltas okule ĉe ili. Ili diras ankoraŭ nenion, sed Mojžík jam scias, ke ili serioze pensas pri
 
 la bovoj. Subite ĉe la bovoj haltis belstatura montarano kun
 
@@ -12733,7 +12727,7 @@ la bovoj. Subite ĉe la bovoj haltis belstatura montarano kun
 
 ”Kiom kostas la bovoj?”
 
-Mojòík malrapide rompas peceton da pano el la blanka
+Mojžík malrapide rompas peceton da pano el la blanka
 
 panbuleto, kiun la mastrino bakis por ili por la vojaĝo, kaj
 
@@ -12743,20 +12737,20 @@ alpaŝas malrapide al la demandanto.
 
 Kiom kostas la bovoj, bofrato? Nur 95o kronojn, nenion pli.”
 
-”Nur?”, moke diras la aĉetanto. I.i malsuprentiras la ĉapelon ĝis la okuloj, sed lia rigardo ŝateme, akre fiksiĝas al la koloj de la bovoj. ”ĉu ne mil kronojn? Tio estas pli ronda su-mo”, li diras sarkasme, sed la akran, trapenetran rigardon li ne forprenas de la bovoj. Kaj Mojòík, ekrimarkante tiun rigardon, ekpensas ruze: ”Vi ja estas la mia!”
+”Nur?”, moke diras la aĉetanto. I.i malsuprentiras la ĉapelon ĝis la okuloj, sed lia rigardo ŝateme, akre fiksiĝas al la koloj de la bovoj. ”ĉu ne mil kronojn? Tio estas pli ronda su-mo”, li diras sarkasme, sed la akran, trapenetran rigardon li ne forprenas de la bovoj. Kaj Mojžík, ekrimarkante tiun rigardon, ekpensas ruze: ”Vi ja estas la mia!”
 
-La aĉetanto rigardas la kapojn, pripalpadas la dorsojn, rigardas la dentojn, krurojn kaj ĉion, kio rigardeblas. Li mallaŭdas ilin, kiel li nur scias — dum Mojòík laŭdas, kiel li scias —
+La aĉetanto rigardas la kapojn, pripalpadas la dorsojn, rigardas la dentojn, krurojn kaj ĉion, kio rigardeblas. Li mallaŭdas ilin, kiel li nur scias — dum Mojžík laŭdas, kiel li scias —
 
-kaj fiere malantaŭĵetante la kapon li foriras. Mojòík ekridetas kaj iras al la filo, sidanta sur la fasko antaŭ la bovoj kaj amu-zanta sin tie, ŝercante kun la konatuloj.
+kaj fiere malantaŭĵetante la kapon li foriras. Mojžík ekridetas kaj iras al la filo, sidanta sur la fasko antaŭ la bovoj kaj amu-zanta sin tie, ŝercante kun la konatuloj.
 
 
 Ankaŭ li iras matenmanĝi. Li detranĉas peceton da lardo,
 
 salas kaj paprikas ĝin kaj kviete, malrapide, ne manĝegante,
 
-kvankam li estas malsata, li metas en la buŝon. Eĉ unu peceton li ne manĝis tute, kiam alpaŝis ree aĉetantoj. Mojòík lasas la matenmanĝon kaj iras marĉandi, laŭdi. Lia buŝo estas
+kvankam li estas malsata, li metas en la buŝon. Eĉ unu peceton li ne manĝis tute, kiam alpaŝis ree aĉetantoj. Mojžík lasas la matenmanĝon kaj iras marĉandi, laŭdi. Lia buŝo estas
 
-plena de flataj vortoj, kaj la etaj, ridetantaj okuloj de temp’ al tempo flankenrigardas, kie staras la altstatura unua aĉetanto, kvazaŭ li alien rigardus, sed li observas kaj aŭskultas la marĉandon de Mojòík. ”Vi ja vidas, ke ili estas junaj, belaj kaj fortaj. Irigu ilin, por vidi kiel bele ili iras, kiel rekte ili metas la krurojn. Eĉ ne unu falĉas per ili, nek la maleoloj kunfra-piĝas al ili. Kaj fortaj ili estas! Kiom mi eluzadis ilin en la pasinta somero, ho, ho! Vi eĉ ne imagus, kion ĉion mi laboris kun ili! Kaj junetaj ili estas kiel kokidoj; ili kreskos kiel elefantoj…
+plena de flataj vortoj, kaj la etaj, ridetantaj okuloj de temp’ al tempo flankenrigardas, kie staras la altstatura unua aĉetanto, kvazaŭ li alien rigardus, sed li observas kaj aŭskultas la marĉandon de Mojžík. ”Vi ja vidas, ke ili estas junaj, belaj kaj fortaj. Irigu ilin, por vidi kiel bele ili iras, kiel rekte ili metas la krurojn. Eĉ ne unu falĉas per ili, nek la maleoloj kunfra-piĝas al ili. Kaj fortaj ili estas! Kiom mi eluzadis ilin en la pasinta somero, ho, ho! Vi eĉ ne imagus, kion ĉion mi laboris kun ili! Kaj junetaj ili estas kiel kokidoj; ili kreskos kiel elefantoj…
 
 Iliaj kornoj staras belege! Sed kion mi ja diru al vi, mia kara, vi ja vidas mem!”
 
@@ -12764,32 +12758,32 @@ Iliaj kornoj staras belege! Sed kion mi ja diru al vi, mia kara, vi ja vidas mem
 
 bovojn. ”La unuan kaj lastan mi diris, ĉar mi ne ŝatas marĉandi.” La aĉetantoj flankengetis, ekblasfemis, kiel ĝi decas ĉe
 
-marĉandado, kaj iris plu. Mojòík, ĉirkaŭrigardinte, ankaŭ al
+marĉandado, kaj iris plu. Mojžík, ĉirkaŭrigardinte, ankaŭ al
 
 1a altstatura montarano, kiu senokupe flankestaras, revenas
 
-al la filo kaj lardo. Sed la aĉetantoj ne lasas lin manĝi. Mojòík estas devigata lasi la matenmanĝon kaj iri al ili. Li marĉandas kiel judo. Alvenis eĉ la belstatura unua aĉetanto kaj ankaŭ li pridemandas la lastan prezon.
+al la filo kaj lardo. Sed la aĉetantoj ne lasas lin manĝi. Mojžík estas devigata lasi la matenmanĝon kaj iri al ili. Li marĉandas kiel judo. Alvenis eĉ la belstatura unua aĉetanto kaj ankaŭ li pridemandas la lastan prezon.
 
 ”Mi jam diris: naŭcent-kvindek!”
 
 ”ĉu ne pli malmulte?”, li koleras kaj ankaŭ blasfemas.
 
-”Ne, mi ne povas, mia kara”, preskaŭ triste diras Mojòík
+”Ne, mi ne povas, mia kara”, preskaŭ triste diras Mojžík
 
 kvazaŭ al li mem estus tio bedaŭrinda. ”Sed kiel vi nomiĝas
 
 kaj de kie vi devenas?”, li demandas dume per flata voĉo…La
 
 
-fiera aĉetanto tra la dentoj diras, ke lia nomo estas ŝebo kaj de kie li devenas. Li foriras, sed denove revenas. Li ekluktis kun Mojòík marĉandante nun tute serioze. Alpaŝas ankaŭ
+fiera aĉetanto tra la dentoj diras, ke lia nomo estas ŝebo kaj de kie li devenas. Li foriras, sed denove revenas. Li ekluktis kun Mojžík marĉandante nun tute serioze. Alpaŝas ankaŭ
 
-aliaj aĉetantoj. La montarano ruĝiĝas pro kolero, Mojòík pro
+aliaj aĉetantoj. La montarano ruĝiĝas pro kolero, Mojžík pro
 
 fervoro. Iliaj manplatoj ekdoloras pro kunfrapado. Post longa
 
 tempo kaj granda lukto ili tamen faras kompromison je
 
-kronoj. La vizaĝo de Mojòík floras pro la ĝojo, kiam li metas
+kronoj. La vizaĝo de Mojžík floras pro la ĝojo, kiam li metas
 
 la 440 florenojn en saketon alligitan per ŝnuro al la kolo.
 
@@ -12849,7 +12843,7 @@ tiu tempo mi lin evitadis pro instinkto kiel besto, al kiu oni misfaris. Kaj li 
 pro furiozo, ke mi ne karesas lin, ke mi ne ridetas al li. i impresis al mi, kvazaŭ li venĝus pro la silentado de niaj ĉambroj:
 
 
-kvazaŭ li volus aŭdi en ili ploron kaj petojn, kiam rido maldevis tie jubili. Sed mi, hardita pro kutimo, lasis lin furiozi sen eta sono kaj sen ekkrio: tiam resonis en la ĉambro sole la e˛o de batoj falantaj sur mian korpon.
+kvazaŭ li volus aŭdi en ili ploron kaj petojn, kiam rido maldevis tie jubili. Sed mi, hardita pro kutimo, lasis lin furiozi sen eta sono kaj sen ekkrio: tiam resonis en la ĉambro sole la eĥo de batoj falantaj sur mian korpon.
 
 Se li trafis la patrinon hejme, mia martirigado estis des pli
 
@@ -12898,7 +12892,7 @@ korpardono, regule kiel horloĝo, kvazaŭ du Voloj ĵetadus inter si mian kranio
 
 Kiam ili donis min en gimnazion, tio estis por mi ankoraŭ
 
-pli malbona. La patro fariĝis pli obstina, la pastro pli minace. Mi ne sukcesadis. La patron, kiu volis havi min granda kaj blonda, incitis nun ĉio sur mi: mia delikata blonda estaĵo, la mallaŭta e˛o de miaj vortoj, eĉ ia nostalgia revo de miaj okuloj. Laŭkutime li komencis jam matene: li fortiris min en la
+pli malbona. La patro fariĝis pli obstina, la pastro pli minace. Mi ne sukcesadis. La patron, kiu volis havi min granda kaj blonda, incitis nun ĉio sur mi: mia delikata blonda estaĵo, la mallaŭta eĥo de miaj vortoj, eĉ ia nostalgia revo de miaj okuloj. Laŭkutime li komencis jam matene: li fortiris min en la
 
 banĉambron, trudis al mi, ke mi submergu min en la glacian
 
@@ -13037,9 +13031,7 @@ forfloradis siringoj. Eĉ ne ekpensinte pri parkogardisto, mi tuj avide ekatakis
 
 Unue ili ne volis preni, ĉar mi estis kadukvestita, tamen poste ili lasis sin alidecidigi kaj prenis de mi unu post la alia, alfla-rante al ĝi kiel grandaj fraŭlinoj. Nur uni el ili forkuris de mi kaj eligis kontraŭ mi la langon. Sed tiun mi kuratingis, kaj kiel satisfakcion ŝi donis al mi beletan ruĝon sur siaj vangoj. An-kaŭ mi ruĝiĝis kaj sento de varmo, rememoro pri infanaĝo,
 
-ekbrulis en mi sub la blanka firmamento. Mi ekemis stratbube petoli. En la strato Jeâná mi haltis ĉe domangulo kaj mortigis muŝon, kiu eksidis sur afiŝo de ia Artekspozicio. La afiŝo prezentis nudan virinon kaj la muŝon mi alplaŭdis ĝuste me-ze de la mamoj. Iu alrigardis mian stratbubaĵon kaj mi rediris al li: ”Sinjoro, mi murdas nur pro galantaj motivoj. Mi ne toleras, ke sinjorinoj estu ĝenataj de muŝoj.” Kaj en tiu ĉi stato, kiu igis ĉion forgesi, mi eniris por tagmanĝi en restoraci-on en Vinohrady, strato de Havlíâek, ne rememorinte, ke hej-
-
-me en la tirkesto mi lasis la guldenon.
+ekbrulis en mi sub la blanka firmamento. Mi ekemis stratbube petoli. En la strato Ječná mi haltis ĉe domangulo kaj mortigis muŝon, kiu eksidis sur afiŝo de ia Artekspozicio. La afiŝo prezentis nudan virinon kaj la muŝon mi alplaŭdis ĝuste me-ze de la mamoj. Iu alrigardis mian stratbubaĵon kaj mi rediris al li: ”Sinjoro, mi murdas nur pro galantaj motivoj. Mi ne toleras, ke sinjorinoj estu ĝenataj de muŝoj.” Kaj en tiu ĉi stato, kiu igis ĉion forgesi, mi eniris por tagmanĝi en restoraci-on en Vinohrady, strato de Havlíček, ne rememorinte, ke hejme en la tirkesto mi lasis la guldenon.
 
 Nur fine de la tagmanĝo mi rimarkis mian akcidenton kaj
 
@@ -13190,7 +13182,7 @@ Kion mi farus morgaŭ sen tiuj kvindek krejceroj?” mi aldiris
 
 kun ironio, sed en ŝercema amikeco. ŝi redonis al mi la supermonon kaj intencis foriri.
 
-”Kaj la ĉapelon?” ŝi flustris en la pordo embarase. ”A˛, la
+”Kaj la ĉapelon?” ŝi flustris en la pordo embarase. ”Aĥ, la
 
 ĉapelon …” mi ekridetis kaj ne sciis, kion mi respondu.
 
@@ -13215,7 +13207,7 @@ Malliberejo. Oni malliberigis ŝin, ŝi morde vundis la restoraciestron. Mi forv
 
 **Vojtech Rakous**
 
-*Realisma rakontisto pri vivo de ĉeąj judoj en urbetoj en meza Bohemio precipe en Brázdim, kie li naskiĝis. Liaj noveloj, plej ofte bonhumoraj kaj humuraj, iam iom sentimentalaj, estas tre konvinkaj dokumentoj sociologiaj pri unu maldika klaso de judoj en koncerna ĉeą* *medio. Kelkaj el liaj figuroj iĝis popularaj. *
+*Realisma rakontisto pri vivo de ĉeĥj judoj en urbetoj en meza Bohemio precipe en Brázdim, kie li naskiĝis. Liaj noveloj, plej ofte bonhumoraj kaj humuraj, iam iom sentimentalaj, estas tre konvinkaj dokumentoj sociologiaj pri unu maldika klaso de judoj en koncerna ĉeĥ* *medio. Kelkaj el liaj figuroj iĝis popularaj. *
 
 PRI LA HOMO NESCIANTA,
 
@@ -13305,11 +13297,11 @@ mi forgesis”. La plej grandaj malfacilaĵoj por la patro estis, kiam li enskri
 
 patriarkaj rilatoj, ke la patro povis elekti. Li povis enskribigi la infanojn aŭ en la judan matrikulon en Brandës aŭ en katolikan en Sluhy. La patro preferis la katolikan matrikulon,
 
-ĉar li kun la sinjoroj en Brandës ne vivis en bona interkonsen-to — ĉiam tiuj elpensadis novajn depagojn — sed kun la paroęstro en Sluhy li ĉiam havis bonan iriterrilaton. Kaj ĉefe:
+ĉar li kun la sinjoroj en Brandës ne vivis en bona interkonsen-to — ĉiam tiuj elpensadis novajn depagojn — sed kun la paroĥstro en Sluhy li ĉiam havis bonan iriterrilaton. Kaj ĉefe:
 
 en Brandës li estus devinta kuri kun ĉiu unuopa infano aparte, — ĉar la sinjoroj en Brandës prenis tion terure severe —
 
-kontraŭe, la sinjoro paroęstro en Sluhy estis kompleza sinjoro. Li sciis, ke malriĉa homo ne havas ĉiam tempon kuri kun
+kontraŭe, la sinjoro paroĥstro en Sluhy estis kompleza sinjoro. Li sciis, ke malriĉa homo ne havas ĉiam tempon kuri kun
 
 
 ĉiu unuopa infano en matrikulejon kaj li fermetis ambaŭ okulojn, kiam la patro enskribigis du aŭ tri infanojn samtempe.
@@ -13324,7 +13316,7 @@ Pri la nomoj de la infanoj havis la patro entute grandajn malfacilaĵojn. Ordina
 
 aĝaj, jam de longe enskribitaj en la matrikulo, kaj tiel okazis, ke en la matrikulo en Sluhy, koncerne nian familion, regas
 
-teruraąoso.
+teruraĥoso.
 
 Kelkaj infanoj tie entute ne estas enskribitaj kaj aliaj estas tie enskribitaj du- eĉ tri oble. Unufoje okazis, ke la patrino sendis patron iri por enskribigi en la matrikulon la novan familian alkreskaĵon. La patro: ke li ne iros, ke tiu infano estas jam enskribita lastjare. ”Sed la bubo naskiĝis ja nur nunjare”.
 
@@ -13351,21 +13343,21 @@ ne estas. Cetere al mi ĉiam sufiĉis la konscio, ke mi naskiĝis; kiam tio esti
 
 la amikoj tiel insiste metadis tiun demandon, komencis ankaŭ min interesi la tago kaj jaro de mia naskiĝo, ĉar mi opiniis, ke la amikoj intencas donaci al mi ion kaj ke estus faci-lanime senigi sin de tiu donaceto. Kaj ĉar ne estas malbona
 
-ago primensogi la edzinon, sed estas abomene trompi amikojn, mi decidis radikalan agon. Mi skribis al la sinjoro paroęstro en Sluhy kaj petis lin respektplene, alsendi eltiron el la matrikulo, kiutage kaj kiujare mi naskiĝis; mi scias nek la tagon nek jaron, sed tio devas esti inter 1860 kaj 1870 de la
+ago primensogi la edzinon, sed estas abomene trompi amikojn, mi decidis radikalan agon. Mi skribis al la sinjoro paroĥstro en Sluhy kaj petis lin respektplene, alsendi eltiron el la matrikulo, kiutage kaj kiujare mi naskiĝis; mi scias nek la tagon nek jaron, sed tio devas esti inter 1860 kaj 1870 de la
 
 pasinta jarcento. Kun batanta koro mi atendis la respondon
 
-kaj tiu alvenis tuj la trian tagon. Estas egaj malfacilaĵoj — skribis la sinjoro paroęstro — en la matrikulaj enskriboj koncernantaj nian familion povas orientiĝi nek dio nek sanktulo,
+kaj tiu alvenis tuj la trian tagon. Estas egaj malfacilaĵoj — skribis la sinjoro paroĥstro — en la matrikulaj enskriboj koncernantaj nian familion povas orientiĝi nek dio nek sanktulo,
 
-tiom malpli ordinara paroęstro. Inter jaroj 1840 kaj 1870
+tiom malpli ordinara paroĥstro. Inter jaroj 1840 kaj 1870
 
-estas enskribitaj en la matrikulo el nia familio entute 19 infanoj (mi scias precize, ke estis nur 17), kaj inter ili en la tempospaco de mi indikita (1860 ĝis 1870) tri Adalbertoj (tiun tri substrekis la sinjoro paroęstro) kaj nome: la unua Adalberto
+estas enskribitaj en la matrikulo el nia familio entute 19 infanoj (mi scias precize, ke estis nur 17), kaj inter ili en la tempospaco de mi indikita (1860 ĝis 1870) tri Adalbertoj (tiun tri substrekis la sinjoro paroĥstro) kaj nome: la unua Adalberto
 
 naskiĝis la 21. de , la dua Adalberto la 14. de ma-jo 1863 kaj tiu tria kaj lasta Adalberto la 7. de .
 
 Mi elektu do el tiuj Adalbertoj iun Adalberton kaj mi sciigu
 
-la sinjoron pacoęstron, kiu Adalberto mi efektive estas.
+la sinjoron pacoĥstron, kiu Adalberto mi efektive estas.
 
 Mi ne dormis dum du noktoj kaj la trian nokton mi decidis, ke el tiuj Adalbertoj neniun mi elektos, ĉar estus peko
 
@@ -13376,7 +13368,7 @@ sen la scio de la jaro de mia naskiĝo, mi eltenos tion ankaŭ
 
 por la restanta tempo de mia vivo. Mi sciigis mian decidon al
 
-la sinjoro paroęstro en Sluhy kaj miajn amikojn mi insiste
+la sinjoro paroĥstro en Sluhy kaj miajn amikojn mi insiste
 
 petas ne demandi min plu, kiam mi naskiĝis. Mi tion ne scias …
 
@@ -13387,7 +13379,7 @@ petas ne demandi min plu, kiam mi naskiĝis. Mi tion ne scias …
 
 (1846 — 1929)
 
-*Protestanta paroęstro. Glora fariĝis lia porinfana libro pri ”Lampiroj” la inskarabetoj antaŭ organon, kiu produktas lumon. La libro* *priskribas tre detale feliĉan familian vivon de unu familio de lampiroj* *kaj iliaj amikoj, uzante la diversajn okazaĵojn por argumenti, ke la* *plej granda virto en la mondo estas obei la leĝon de Dio, kvankam* *ties kaŭzoj kaj celoj ne estas konataj al kreitaĵaro. *
+*Protestanta paroĥstro. Glora fariĝis lia porinfana libro pri ”Lampiroj” la inskarabetoj antaŭ organon, kiu produktas lumon. La libro* *priskribas tre detale feliĉan familian vivon de unu familio de lampiroj* *kaj iliaj amikoj, uzante la diversajn okazaĵojn por argumenti, ke la* *plej granda virto en la mondo estas obei la leĝon de Dio, kvankam* *ties kaŭzoj kaj celoj ne estas konataj al kreitaĵaro. *
 
 LAMPIROJ
 
@@ -13562,7 +13554,7 @@ sufiĉe. Kaj nun frostu! Ekstere jam bruegis!
 Manpreno kaj kiso, ”Dio estu kun ni kaj diabloj for de ni”, kaj ili kuŝiĝis kaj dormis kaj dormis.
 
 
-*(Josef Koòenë)*
+*(Josef Koženë)*
 
 
 www.omnibus.se/
@@ -13571,25 +13563,25 @@ www.omnibus.se/
 # Document Outline
 
 + Enhavo
-+ Václav Váònë
-+ Tomáô Gaĝigue Masaryk
++ Václav Vážnë
++ Tomáŝ Gaĝigue Masaryk
 + Anonimulo el la 14-a jarcento
-+ Karel Havlíâek Borovskë
++ Karel Havlíček Borovskë
 + Karel Jaromír Erben
-+ Boòena Némcová
-+ Alois Vojtéch Ômilovskë
++ Božena Némcová
++ Alois Vojtéch Ŝmilovskë
 + Jan Neruda
 + Jakub Arbes
-+ Matej Anastáz Ôimáâek
++ Matej Anastáz Ŝimáček
 + Alois Jirásek
-+ Elena Ôoltésová
++ Elena Ŝoltésová
 + Julius Zeyer
 + Svatopluk Âech
 + Svetozár Hurban Vajanskë
 + Jaroslav Vrchlickë
-+ Pavel Országh Hvêzdoslav
++ Pavel Országh Hvězdoslav
 + Jiĝí Karásek Ze Lvovic
-+ Emanuel Leôehrad
++ Emanuel Leŝehrad
 + Antonín Sova
 + Janko Jesenskë
 + Vladimir Roy
@@ -13597,7 +13589,7 @@ www.omnibus.se/
 + Viktor Dyk
 + Josef Václav Sládek
 + Josef Svatopluk Machar
-+ K. Matêj Âapek-Chod
++ K. Matěj Âapek-Chod
 + Petr Bezruĉ
 + Timrava
 + Otakah Theer

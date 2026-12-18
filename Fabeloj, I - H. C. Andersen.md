@@ -1245,7 +1245,7 @@ En la tuta urbo estis tute silente. Jen la horloĝo sonis tri kvaronojn de la de
 
 grandecon de sunfloroj, ruĝaj kaj bluaj, brilis ĉe la muroj, sed neniu povis deŝiri la florojn, ĉar iliaj trunketoj estis abome-nindaj, venenaj serpentoj, kaj la floroj mem estis fajro, kiu flamis el iliaj faŭkoj. ĉe la plafono brilis lampiroj kaj ĉielbluaj vespertoj, kiuj frapadis per la maldikaj flugiloj. ĉio aspektis tre strange. En la mezo sur la tero staris trono, kiun portis sur si kvar ĉevalskeletoj, havantaj jungilaron el ruĝaj fajraraneoj.
 
-La trono mem estis el laktoblanka vitro, kaj la kuseno sur ĝi konsistis el malgrandaj nigraj musoj, kiuj reciproke mordadis al si la vostojn. Super la trono estis baldakeno el rozokoloraj araneaĵoj, inkrustitaj per plej ĉarmaj malgrandaj verdaj muŝoj, kiuj brilis kiel multekostaj ŝtonoj. Sur la trono sidis maljuna sorĉisto kun krono sur la abomeninda kapo kaj kun sceptro en la mano. Li kisis la reĝidinon sur la frunto, sidigis ŝin flanke de si sur la multekosta trono, kaj nun komenciĝis la muziko. Grandaj nigraj akridoj ludis sur busąrmoniko kaj
+La trono mem estis el laktoblanka vitro, kaj la kuseno sur ĝi konsistis el malgrandaj nigraj musoj, kiuj reciproke mordadis al si la vostojn. Super la trono estis baldakeno el rozokoloraj araneaĵoj, inkrustitaj per plej ĉarmaj malgrandaj verdaj muŝoj, kiuj brilis kiel multekostaj ŝtonoj. Sur la trono sidis maljuna sorĉisto kun krono sur la abomeninda kapo kaj kun sceptro en la mano. Li kisis la reĝidinon sur la frunto, sidigis ŝin flanke de si sur la multekosta trono, kaj nun komenciĝis la muziko. Grandaj nigraj akridoj ludis sur busĥrmoniko kaj
 
 strigo frapadis sin sur la ventron, ĉar ĝi ne havis tamburon.
 
@@ -1299,7 +1299,7 @@ Estis mallumega nokto; estis tia ventego, ke la tegoloj deflugis de la tegmentoj
 
 ŝi rakontis al li, ke Johano ankaŭ la duan fojon ĝuste divenis; ke se tiel estos ankaŭ morgaŭ, tiam li gajnos, kaj tiam ŝi neniam plu povos veni al li en la monton kaj neniam plu povos fari tiajn sorĉaĵojn, kiel antaŭe; ke pro tio ŝi estas tre afliktita.
 
-”Li tion ne divenos!” diris la sorĉisto; ”jam venos al mi en la kapon io, pri kio li neniam pensis! aŭ li estas ankoraŭ pli granda sorĉisto ol mi. Sed nun ni estu gajaj!” Kaj li prenis la reĝidinon je ambaŭ manoj, kaj ili dancis kun ĉiuj malgrandaj koboldoj kun vaglumoj, kiuj estis en la ĉambro; la ruĝaj araneoj ankaŭ saltadis sur la muroj gaje tien kaj reen, kaj ili aspektis kiel fajraj floroj. La strigoj tamburadis, la griloj ĉirpa-dis, kaj la nigraj akridoj blovadis en la busąrmonikon. Estis gaja balo.
+”Li tion ne divenos!” diris la sorĉisto; ”jam venos al mi en la kapon io, pri kio li neniam pensis! aŭ li estas ankoraŭ pli granda sorĉisto ol mi. Sed nun ni estu gajaj!” Kaj li prenis la reĝidinon je ambaŭ manoj, kaj ili dancis kun ĉiuj malgrandaj koboldoj kun vaglumoj, kiuj estis en la ĉambro; la ruĝaj araneoj ankaŭ saltadis sur la muroj gaje tien kaj reen, kaj ili aspektis kiel fajraj floroj. La strigoj tamburadis, la griloj ĉirpa-dis, kaj la nigraj akridoj blovadis en la busĥrmonikon. Estis gaja balo.
 
 Kiam ili estis jam dancintaj sufiĉe longe, la reĝidino devis pensi pri la reiro hejmen, ĉar alie oni povus rimarki en la palaco, ke ŝi forestas; la sorĉisto diris, ke li ŝin akompanos, por ke ili estu kune kiel eble plej longe.
 
@@ -2004,7 +2004,7 @@ tagon, kiam la reĝo Johano legis en la romano pri la reĝo Arturo, li diris ŝe
 ĝis nun ĉio iris bone. Nun unu el la burĝoj komencis paroli
 
 
-pri la terura pesto, kiu furiozis antaŭ kelke da jaroj, kaj li pensis per tio pri la pesto de la jaro 1484. La jura konsilisto supozis, ke la parolo estas pri la ˛olero, kaj tiamaniere la interparolado iris tute bone. La milito kontraŭ la maraj rabistoj estis en tia proksima rilato al la priparolata afero, ke oni ne povis ne tuŝi ĝin. La anglaj maraj rabistoj, oni diris, forprenis ŝipojn de la ankrejo. La jura konsilisto, kiu havis tre bone en la memoro la okazintaĵojn de la jaro 1801, bonege subtenis la insultadon kontraŭ la angloj. Sed la plua interparolado iris ne tiel bone, ĉiuminute oni penis korekti unu la alian; la bonkora bakalaŭro estis tro neklera, kaj la plej simplaj opiniesprimoj de la jura konsilisto siaflanke ŝajnis al li tro maltimaj kaj tro malpiaj. Ili reciproke rigardadis sin kun miro kaj tute ne povis interkompreniĝi; la bakalaŭro komencis paroli latine, por esti pli bone komprenata, tio tamen neniom helpis.
+pri la terura pesto, kiu furiozis antaŭ kelke da jaroj, kaj li pensis per tio pri la pesto de la jaro 1484. La jura konsilisto supozis, ke la parolo estas pri la ĥolero, kaj tiamaniere la interparolado iris tute bone. La milito kontraŭ la maraj rabistoj estis en tia proksima rilato al la priparolata afero, ke oni ne povis ne tuŝi ĝin. La anglaj maraj rabistoj, oni diris, forprenis ŝipojn de la ankrejo. La jura konsilisto, kiu havis tre bone en la memoro la okazintaĵojn de la jaro 1801, bonege subtenis la insultadon kontraŭ la angloj. Sed la plua interparolado iris ne tiel bone, ĉiuminute oni penis korekti unu la alian; la bonkora bakalaŭro estis tro neklera, kaj la plej simplaj opiniesprimoj de la jura konsilisto siaflanke ŝajnis al li tro maltimaj kaj tro malpiaj. Ili reciproke rigardadis sin kun miro kaj tute ne povis interkompreniĝi; la bakalaŭro komencis paroli latine, por esti pli bone komprenata, tio tamen neniom helpis.
 
 ”Kiel vi vin sentas?” demandis la mastrino kaj ektuŝis la
 
@@ -3718,7 +3718,7 @@ Tio estis la tombo de Galilei; ĝi estas simpla monumento, sed la ruĝa ŝtupeta
 
 En la koridoro maldekstre ĉiu statuo sur la riĉaj sarkofagoj ŝajnis kvazaŭ ricevinta vivon. Tie staris Miĉel Angelo, tie staris Dante kun la laŭra krono ĉirkaŭ la frunto. Alfieri, Maĉia-velli, — flanko ĉe flanko tie ripozas tiuj herooj de la spirito, la fiero de Italujo. (ĝuste kontraŭ la tombo de Galilei troviĝas la tombo de Miĉel-Angelo; sur la monumento troviĝas lia busto
 
-kaj ankaŭ tri figuroj: la Skulpturo, la Pentrarto kaj la Ar˛itek-turo. Tute apude estas la tombo de Dante (la kadavro mem
+kaj ankaŭ tri figuroj: la Skulpturo, la Pentrarto kaj la Arĥitek-turo. Tute apude estas la tombo de Dante (la kadavro mem
 
 troviĝas en Ravenna); sur la monumento oni vidas Italujon,
 

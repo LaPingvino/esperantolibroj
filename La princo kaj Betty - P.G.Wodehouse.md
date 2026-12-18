@@ -468,7 +468,7 @@ antaŭe aŭdis pri ludestroj en maskobalaj vestoj. Tio ne estas en ordo. Mi esta
 
 malsanecaj fremduloj en brokantitaj frakoj. Ni donas al ili
 
-diversecon. Kulpas ne la Kazino, sed la insulo. Por kio servas respubliko en loko kia estas ĉi tiu? En tia malgranda sensignifa loketo oni bezonas ion pitoreskan, ion kio incitos la sci-volemon de la homoj, kaj paroligos ilin. Rigardu ĉi tiun princon de Monako. Li ĉirkaŭvagas per sia ja˛to, kaj kaptas teleskopokulajn fiŝojn, kaj la homoj parolas pri tio. ’Ankoraŭ fiŝo,
+diversecon. Kulpas ne la Kazino, sed la insulo. Por kio servas respubliko en loko kia estas ĉi tiu? En tia malgranda sensignifa loketo oni bezonas ion pitoreskan, ion kio incitos la sci-volemon de la homoj, kaj paroligos ilin. Rigardu ĉi tiun princon de Monako. Li ĉirkaŭvagas per sia jaĥto, kaj kaptas teleskopokulajn fiŝojn, kaj la homoj parolas pri tio. ’Ankoraŭ fiŝo,
 
 ’ ili diras. ’Jen la dekdua kaptita de li en la nuna jaro.’ Tiel estas ankaŭ ĉe la sapreklamado. Tio efikas per sugestio. La
 
@@ -578,9 +578,7 @@ interrilatiĝis. Johano, efektive, estis ĝenerale populara inter siaj kunlabora
 
 ”Jen, kie vi estis?” diris Della. ”La maljunulo terure furiozas de kiam li trovis, ke vi foriris senpermese. Li ĵus demandis pri vi. Kien vi pafis vin?”
 
-”Della,” diris Johano,”pro via malfeliĉa edukado, vi ne fervoras pri la kriketludo; sed se vi tamen fervorus, kaj se vi leviĝus iun tagon kaj trovus, ke la mateno estas belega, kaj memorus, ke hodiaŭ komenciĝas konkurso inter Anglujo kaj Aŭ-
-
-stralio, kaj rigardus al viaj letero, kaj vidus, ke iu proponis al vi sidlokon en la paviliono, kion tiam vi farus? Estis al mi tiel neeble malakcepti, kiel… Nu do, mi supozas, ke estos pli bone lukti kun la onklo senprokraste. Tio ne estas evitebla.”
+”Della,” diris Johano,”pro via malfeliĉa edukado, vi ne fervoras pri la kriketludo; sed se vi tamen fervorus, kaj se vi leviĝus iun tagon kaj trovus, ke la mateno estas belega, kaj memorus, ke hodiaŭ komenciĝas konkurso inter Anglujo kaj Aŭstralio, kaj rigardus al viaj letero, kaj vidus, ke iu proponis al vi sidlokon en la paviliono, kion tiam vi farus? Estis al mi tiel neeble malakcepti, kiel… Nu do, mi supozas, ke estos pli bone lukti kun la onklo senprokraste. Tio ne estas evitebla.”
 
 Tian taskon ne multaj homoj atendus kun ĝojo. El tiuj, kiuj
 
@@ -738,9 +736,7 @@ ke nenio povas lin timigi, estas vera nur inter certaj limoj. La plej kuraĝa vi
 
 kaj antaŭ la neceseco perlabori tie la vivrimedojn, verŝajne
 
-ŝanceliĝos momenton. Gladiatoro, atendante meze de la areno dum la Koloseaj oficistoj manipulis la riglilojn de la pordo malantaŭ kiu paŝas la muĝanta tigro kun kiu li baldaŭ interrilatiĝos, sendube havis kelkajn el la emocioj, kiujn spertis Johano en siaj unuaj horoj kiel senmastra viro en la met-
-
-ropolo.
+ŝanceliĝos momenton. Gladiatoro, atendante meze de la areno dum la Koloseaj oficistoj manipulis la riglilojn de la pordo malantaŭ kiu paŝas la muĝanta tigro kun kiu li baldaŭ interrilatiĝos, sendube havis kelkajn el la emocioj, kiujn spertis Johano en siaj unuaj horoj kiel senmastra viro en la metropolo.
 
 Aŭtobuso portis lin el la Strand. Post kvaronhora veturado Belvoir Hotel videbliĝis maldekstre. i aspektis sufiĉe bo-na hotelo, kaj li malsupreniris.
 
@@ -1066,7 +1062,7 @@ La akcepto ĉe la kajo, kiam la malgranda vaporŝipo, kiu
 
 veturadas inter Marseille kaj la insula princlando, alportis
 
-sian valoran ŝarĝon, ne estis tiel impona kiel estus la akcep-to al la monar˛o de pli potenca regno; Johano tamen ne ĉagreniĝis. Dum la vojaĝo sinjoro Crump sciigis al li kelkajn
+sian valoran ŝarĝon, ne estis tiel impona kiel estus la akcep-to al la monarĥo de pli potenca regno; Johano tamen ne ĉagreniĝis. Dum la vojaĝo sinjoro Crump sciigis al li kelkajn
 
 faktojn pri Mervo; unu fakto estis, ke la nombro de plenkreskuloj estas jam malpli ol dektri mil, kio lin preparis por iaj mankoj en la demonstracioj de la popolo.
 
@@ -1233,7 +1229,7 @@ cigaro inter siajn lipojn, kaj iris al la afero.
 
 ”vi havos nenion por fari. La loko administras sin mem. Antaŭ mil jaroj iu donis puŝon al ĝi, kaj de tiam ĝi ruliĝas an-taŭen. Mi deziras, ke vi ludu pitoreskan rolon. Havigu al vi
 
-ja˛ton kaj kaptu maloftajn fiŝojn, kiel faras tiu monaka ulo.
+jaĥton kaj kaptu maloftajn fiŝojn, kiel faras tiu monaka ulo.
 
 Gastigu gravulojn, kiam ili venas ĉi tien. Starigu kortegon, vi komprenas, kiel en Anglujo. ĉirkaŭvagu per aeroplanoj, kaj
 
@@ -1709,9 +1705,9 @@ En ĉi tiu afero pri la reĝa interligiĝo, li intencis tuj ataki kaj fari finon
 
 Ke sian sciigon Betty ne akceptis kun ĝojo, tio lin ne malfeliĉigis. Li ne havis bonan opinion pri la virina menso. Junulinoj plenigas la kapon per sensencaĵo el romanoj kaj teatraĵoj. Prenu ekzemple Betty. Jen ŝi kontraŭstaras al homoj pli saĝaj ol ŝi, kiuj ŝin provizas per tute bona princo kiel edzo.
 
-Pro ia malsaĝa ideo pri romantiko, kompreneble. Li ne koleras. Li ne kulpigas ŝin, same kiel ˛irurgo ne kulpigas pacienton pri la posedo de netaŭga apendico. Li ne ofendiĝas. ŝia
+Pro ia malsaĝa ideo pri romantiko, kompreneble. Li ne koleras. Li ne kulpigas ŝin, same kiel ĥirurgo ne kulpigas pacienton pri la posedo de netaŭga apendico. Li ne ofendiĝas. ŝia
 
-menso malsanas pro malsaĝaj ideoj, kaj li estas la ˛irurgo kies tasko estas operacii pri ĝi. Jen ĉio. Oni ne devas miri pri malsaĝeco ĉe virinoj. Jen ilia naturo. Necesas nur ligi ilin per ŝnu-ro, kaj lasi ilin kuri libere ĝis ili laciĝos, kaj tiam entiri ilin.
+menso malsanas pro malsaĝaj ideoj, kaj li estas la ĥirurgo kies tasko estas operacii pri ĝi. Jen ĉio. Oni ne devas miri pri malsaĝeco ĉe virinoj. Jen ilia naturo. Necesas nur ligi ilin per ŝnu-ro, kaj lasi ilin kuri libere ĝis ili laciĝos, kaj tiam entiri ilin.
 
 Regi Betty ne estos ja malfacila afero.
 
@@ -1874,7 +1870,7 @@ Estis nun nenia troigo kaj nenia nekompreneblo ĉe la poetoj. Ili jam ne loĝis 
 
 viron kiun vi malamas; dolore sopiri al la vido de viro, eĉ dum vi forkuras de li.
 
-Kaj forkuri ŝi devas. Tiu decido elstaris klare kaj definitive el laąoso de ŝiaj pensoj. ŝi tremis, prezentante al si kio okazus se ŝi estus restinta. Vidi lin, vidi la viron, kiun ŝi amas, profundiĝi en honton antaŭ ŝiaj okuloj, tio estus ja doloro
+Kaj forkuri ŝi devas. Tiu decido elstaris klare kaj definitive el laĥoso de ŝiaj pensoj. ŝi tremis, prezentante al si kio okazus se ŝi estus restinta. Vidi lin, vidi la viron, kiun ŝi amas, profundiĝi en honton antaŭ ŝiaj okuloj, tio estus ja doloro
 
 neeltenebla. Iri ŝi devas. Kien? Ien, se ŝi nur povas forkuri, por sin kaŝi.
 
@@ -2016,7 +2012,7 @@ haltigis.
 
 ”Ne, mi estas sola. Se vi ja kredas, ke mi povos helpi al vi…”
 
-”Helpi?” e˛is la tri ekstaze.
+”Helpi?” eĥis la tri ekstaze.
 
 ”Do, mi aliĝos,” diris Betty. ”Sed efektive mi havos nenion
 
@@ -2047,7 +2043,7 @@ Parizo — kaj nun mi opinias, ke mi ja estis freneza.”
 
 ”Plaĉis! Jen, mi estis tie ok tagojn, kaj mi perdiĝis kvardek fojojn. Kvinfoje ĉiutage mi devis reiri al la hotelo per taksio kaj ekiri denove de la komenco. Mi ne sciis kiel demandi pri
 
-la vojo, kaj mi ne estus kompreninta, se oni ja dirus. Mi simp-le iris rekte antaŭen ĝis mi perdiĝis, kaj tiam mi vokis taksi-on kaj diris ’Hôtel Maurice.’ Jen mia tuta scio pri la franca lingvo. Estis terure. Estos pli bone en Londono, mi kredas. Tie oni ja parolas ian specon de la angla lingvo.”
+la vojo, kaj mi ne estus kompreninta, se oni ja dirus. Mi simp-le iris rekte antaŭen ĝis mi perdiĝis, kaj tiam mi vokis taksi-on kaj diris ’Hŝtel Maurice.’ Jen mia tuta scio pri la franca lingvo. Estis terure. Estos pli bone en Londono, mi kredas. Tie oni ja parolas ian specon de la angla lingvo.”
 
 ”ĉu vi restos en Londono?”
 
@@ -2218,7 +2214,7 @@ Gesinjoroj Morrison, ricevinte la novaĵon, gratule aprobis ĝin.
 
 La memoro pri la sceno ĉe Gare du Nord, kiam Betty kreis
 
-ordon aląoso kaj parolis la misteran lingvon de Francujo
+ordon alĥoso kaj parolis la misteran lingvon de Francujo
 
 kun la senĝeneco de englandano, restis ankoraŭ kun forta
 
@@ -2742,7 +2738,7 @@ devas reiri. Jen, Betty estas bela knabino, ĉu ne? Mi deziras, ke vi du estu ge
 
 stranga pri ŝi. Oni povas vidi, ke ŝi estas unu el la kvar cent, sed ni trovis ŝin vaganta sola en Parizo kaj preskaŭ senmona, kaj ŝi akceptis oficon kiel mian kunulinon. Tio tamen estas
 
-tute egala al mi. ŝi estas pli sinjorineca ol mi iam estos, eĉ se mi vivos milionon da jaroj. Ho, jen la malferma ˛oraĵo. Mi
+tute egala al mi. ŝi estas pli sinjorineca ol mi iam estos, eĉ se mi vivos milionon da jaroj. Ho, jen la malferma ĥoraĵo. Mi
 
 devas reiri. Venu al la hotelo morgaŭ. Kaj ne eltiru vin el tiu promeso pri la kastelo.”
 
@@ -3048,9 +3044,7 @@ returne,” diris sinjoro Morrison. ”La sonorilo por la vestiĝo ankoraŭ ne s
 
 ”Mi vidis fraŭlinon Brown eniri la domon antaŭ momento,” diris sinjoro Morrison. ”ŝi ja rapidis. Kia bela vespero!”
 
-La luno jam leviĝis super la arboj trans la lago, kaj la ĝardeno malsupre pli kaj pli distingiĝis. La supro de la lago fariĝis senbrile arĝenta. Por tiu sceno konvenis silento kaj medito, kaj Johano ekmalamis la amikiĝeman vireton, kiu alkro-
-
-ĉiĝis al li kaj babilis. Li volis pensi. Li volis alĝustigi sian menso al tiu nova vidpunkto pri si, kiun donis al li la vortoj de Betty.
+La luno jam leviĝis super la arboj trans la lago, kaj la ĝardeno malsupre pli kaj pli distingiĝis. La supro de la lago fariĝis senbrile arĝenta. Por tiu sceno konvenis silento kaj medito, kaj Johano ekmalamis la amikiĝeman vireton, kiu alkroĉiĝis al li kaj babilis. Li volis pensi. Li volis alĝustigi sian menso al tiu nova vidpunkto pri si, kiun donis al li la vortoj de Betty.
 
 Baldaŭ liaj pensoj sin malligis. Sinjoro Morrison daŭre parolis, sed Johano ne aŭskultis. Li jam komencis pensi kun
 
@@ -3624,7 +3618,7 @@ Lavango de franclingvo eksplodis de la grupo ekster la pordo.
 
 ”Crump!” kriis Johano. ”Venu al mi, Crump! Vigliĝu! Jen
 
-bona okazo por via talento. Ne atentu la ˛oron sur la koridoro. Koncentrigu viajn klopodojn sur la maljunan generalon.
+bona okazo por via talento. Ne atentu la ĥoron sur la koridoro. Koncentrigu viajn klopodojn sur la maljunan generalon.
 
 Pri kio li parolas? Mi vere kredas, ke li venis sciigi min, ke la popolo finfine vekiĝis. Proponu al li trn. Kio estas viskio franclingve? Venu, Crump.”
 

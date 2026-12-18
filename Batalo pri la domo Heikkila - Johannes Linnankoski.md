@@ -575,7 +575,7 @@ Kiel li regalis per karuselo ĉiujn, kiuj okaze estis proksime.
 
 Kiel li invitis tutan placangulaĵon da popolo en restoracion, precipe ĉiujn hejmregionanojn, trinkigis kaj manĝigis ilin laŭ ties plaĉo. Kaj certe ŝi ankaŭ aŭdis tion, kiel li mem envetu-regis tra la ĉefpordo de Societejo kun ĉevalo kaj ĉaro, tiel ke radreloj frapis fajrerojn sur la ŝtonaj ŝtupoj — veturis rekte en la festsalonon kaj pagis centmarkojn por tiu distraĵo. Kion ŝi pensis pri tio?
 
-Kaj ĉu la virino aŭdis ke Ii ne drinkis eĉ guteton? Certe ŝi tion aŭdis! Kion ŝi pensis pri tio? Senbrida foirulo kaj tamen ne drinkas, kvankam eĉ ĉiaspecaj sekigitaj fißoj de senakva kon-tinento drinkas — ĉu tio kaŭzis al ŝi iajn meditojn …?
+Kaj ĉu la virino aŭdis ke Ii ne drinkis eĉ guteton? Certe ŝi tion aŭdis! Kion ŝi pensis pri tio? Senbrida foirulo kaj tamen ne drinkas, kvankam eĉ ĉiaspecaj sekigitaj fiŝoj de senakva kon-tinento drinkas — ĉu tio kaŭzis al ŝi iajn meditojn …?
 
 Kaj ĉu ŝi aŭdis la frapadon de la kartoj? Pri ĉevaloj, horloĝoj, jakoj kaj ĉapoj — eĉ kun almozulo en la landvoja drenaĵo.
 

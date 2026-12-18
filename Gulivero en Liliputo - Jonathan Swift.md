@@ -104,12 +104,12 @@ Baldaŭ mi sentis amason da laborantoj ĉe la maldekstra flanko. Ili malligis la
 
 Ili ŝmiris miajn vizaĝon kaj manojn, kaj baldaŭ mi sentis malpli la doloron kaŭzitan de la sagaj vundoj. Re-freŝigita, mi ekdormis denove kaj dormis longe.
 
-Iliaj meąnikistoj faras bone ĉian maŝinon por porti pezajn objektojn. La militajn kaj komercajn ŝipojn, kiuj havas la grandecon de manĝotablo, ili konstruas en la arbaroj, kie troviĝas la arboj por la tratoj, kaj de tie oni veturigas ilin al la marbordo. Nun ili komencis pretigi
+Iliaj meĥnikistoj faras bone ĉian maŝinon por porti pezajn objektojn. La militajn kaj komercajn ŝipojn, kiuj havas la grandecon de manĝotablo, ili konstruas en la arbaroj, kie troviĝas la arboj por la tratoj, kaj de tie oni veturigas ilin al la marbordo. Nun ili komencis pretigi
 
 
 sian plej grandan veturilon. i estis ligna trabaĵo, porta-ta proksimume ok centimetroj super la tero, kaj iom simila al niaj litoj.
 
-Kvincent ĉarpentistoj kaj meąnikistoj pretigis tiun veturilon por porti min al la urbo. Oni ekkriis, kiam ili venigis ĝin flanke al mi. Mi aŭdis pri tiu faro nur poste, ĉar en la trinkaĵo, kiun oni donis al mi, oni verŝis dormi-gilon, tial mi dormis kaj ne sciis, ke oni movas min.
+Kvincent ĉarpentistoj kaj meĥnikistoj pretigis tiun veturilon por porti min al la urbo. Oni ekkriis, kiam ili venigis ĝin flanke al mi. Mi aŭdis pri tiu faro nur poste, ĉar en la trinkaĵo, kiun oni donis al mi, oni verŝis dormi-gilon, tial mi dormis kaj ne sciis, ke oni movas min.
 
 ĉu estis eble levi min sur la veturilon? Ili fiksis okdek stangojn en la teron. ĉiu stango havis la altecon de tridek centimetroj. Poste ili vindis mian kolon, manojn, korpon kaj krurojn. Per hokoj, ili fiksis ŝnuretojn al la vindiloj.
 
@@ -340,7 +340,7 @@ Jen ili estas:
 
 ”Golbasto Momaren Evlamo Gurdilo ŝefin Muli Uli Gue, potenca Imperiestro de Liliputo, ĝojo kaj teruro de la mondo, kies aŭtoritado etendiĝas kvin mil blustrugojn
 
-[ĉirkaŭ dudek kilometrojn] al la randoj de la mondo, monar˛o, pli alta ol la filoj de homoj. Kies piedoj prenas malsupren ĝis la centro, kaj kies kapo tuŝas la sunon.
+[ĉirkaŭ dudek kilometrojn] al la randoj de la mondo, monarĥo, pli alta ol la filoj de homoj. Kies piedoj prenas malsupren ĝis la centro, kaj kies kapo tuŝas la sunon.
 
 Kiam li faras kapsignon la princoj tremas. Li estas agrabla kiel printempo, komforta kiel somero, fruktodona kiel aŭtuno, terura kiel vintro. Lia Imperiestra Moŝto proponas al la Homo Monto la sekvantajn regulojn. Li ĵuru plenumi ilin.
 
@@ -420,7 +420,7 @@ La Trameksanuloj estas plej multaj, sed la potenco estas tute nia. Ni timas, ke 
 
 tiel grandajn kiel vi, niaj saĝuloj multe dubas, pli volonte kredante, ke vi falis el la luno aŭ steloj, ĉar niaj histori-aj skribaĵoj de ses mil monatoj ne nomas ian landon krom Liliputo kaj Blefusku. Tiuj du potencaj regnoj senĉese interbatalis en la daŭro de tridek ses monatoj.
 
-”Mi nun rakontos al vi kiel la milito komenciĝis. ĉiuj konfesas, ke la malnova maniero manĝi ovojn estis rompi ilin ĉe la larĝa fino. Tamen iam okazis, ke la avo de la nuna imperiestro, estante knabo, rompis ovon por manĝi ĝin laŭ la tiama kutimo ĉe la larĝa fino kaj tranĉis sian fingron. Tial la imperiestra patro dissendis ordonon ke, sub minaco de granda puno, ĉiuj regnanoj rompu la mallarĝajn finojn de siaj ovoj. La homoj tiel ofendiĝis pri tio, ke ses ribeloj okazis, per kiuj unu imperiestro perdis la vivon, alia la kronon. Tiuj ĉi malfeliĉoj estis ĉiam in-citataj de la monar˛oj de Blefusku, kaj ĉe ilia kvietigo la ekzilitoj rifuĝis al tiu insulo.
+”Mi nun rakontos al vi kiel la milito komenciĝis. ĉiuj konfesas, ke la malnova maniero manĝi ovojn estis rompi ilin ĉe la larĝa fino. Tamen iam okazis, ke la avo de la nuna imperiestro, estante knabo, rompis ovon por manĝi ĝin laŭ la tiama kutimo ĉe la larĝa fino kaj tranĉis sian fingron. Tial la imperiestra patro dissendis ordonon ke, sub minaco de granda puno, ĉiuj regnanoj rompu la mallarĝajn finojn de siaj ovoj. La homoj tiel ofendiĝis pri tio, ke ses ribeloj okazis, per kiuj unu imperiestro perdis la vivon, alia la kronon. Tiuj ĉi malfeliĉoj estis ĉiam in-citataj de la monarĥoj de Blefusku, kaj ĉe ilia kvietigo la ekzilitoj rifuĝis al tiu insulo.
 
 
 finuloj kaj ili ne povas labori por la ŝtato. Sed ili estas favorataj ĉe la kortego de la imperiestro de Blefusku. Ili ankaŭ ricevas helpon de siaj samideanoj en Liliputo kaj sanga milito okazas dum tridek monatoj.
@@ -467,7 +467,7 @@ Lia imperiestra Moŝto kaj la tuta kortego staris sur la marbordo, atendante la 
 Lia Moŝto kredis, ke mi dronis kaj ke la ŝipoj de la malamikoj alvenas batale. Sed li baldaŭ rekuraĝiĝis, ĉar la akvo fariĝis malpli profunda je ĉiu paŝo, kiun mi faris. Baldaŭ ili povis vidi min kaj mi levis supren la ligotuberon de la ŝnuroj, kiuj kunligis la ŝipojn. Mi kriis laŭte: ”Vivu la potenca imperiestro de Liliputo!” Tiu ĉi granda potenculo gracie renkontis min, kaj kun multe da laŭdo li faris min ”Nardako”, kio estas la plej alta ran-go en lia lando.
 
 
-Lia Moŝto deziris, ke mi provu tiri la aliajn ŝipojn de la malamikoj al liaj havenoj. Tiel senlima estas la ambi-cio de princoj, ke li ŝajne eĉ pripensis la venkon de la tuta regno Blefusku por igi ĝin provinco regata de vic-reĝo. Li intencis mortigi la ekzilitojn kaj devigi ĉiujn homojn rompi la mallarĝajn finojn de siaj ovoj, kaj tiel fariĝi la sola monar˛o de la tuta mondo. Mi penis ŝanĝi lian intencon per multe da argumentoj egale de la saĝeco kaj de la justeco. Mi malkaŝe diris, ke mi neniam helpos ne-niigi la liberecon de bravaj homoj.
+Lia Moŝto deziris, ke mi provu tiri la aliajn ŝipojn de la malamikoj al liaj havenoj. Tiel senlima estas la ambi-cio de princoj, ke li ŝajne eĉ pripensis la venkon de la tuta regno Blefusku por igi ĝin provinco regata de vic-reĝo. Li intencis mortigi la ekzilitojn kaj devigi ĉiujn homojn rompi la mallarĝajn finojn de siaj ovoj, kaj tiel fariĝi la sola monarĥo de la tuta mondo. Mi penis ŝanĝi lian intencon per multe da argumentoj egale de la saĝeco kaj de la justeco. Mi malkaŝe diris, ke mi neniam helpos ne-niigi la liberecon de bravaj homoj.
 
 La plej saĝaj ministroj de la konsilantaro konsentis kun mi pri tio. Mia malkaŝa, memkonfida deklaracio tiel kontraŭis la projektojn de la imperiestro, ke li neniam pardonis al mi. Li parolis ruze pri mia opinio ĉe la konsilantaro. Mi eksciis poste, ke iuj, per silento, ŝajnis konsenti kun mi, sed aliaj, kiuj estis miaj malamikoj, ellasis parolojn, kiuj nerekte malutilis min.
 

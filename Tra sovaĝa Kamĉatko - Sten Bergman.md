@@ -68,14 +68,14 @@ Unu tago pasis post la alia, dum ni veturis laŭlonge de la neĝokovrita vulkani
 
 al tempo naĝis tute apud la ŝipo.
 
-Kiam ni atingis unu el la lastaj Kurilinsuloj, la estraro de la ŝipo faris decidon fatalan. La ŝipo, anstataŭ iri rekte al Petropavlovsk, flankeniru en la O˛otskan maron kaj sekvu la okcidentan marbordon de Kamĉatko kelkan distancon por rigardi, ĉu iuj eksterlandaj
+Kiam ni atingis unu el la lastaj Kurilinsuloj, la estraro de la ŝipo faris decidon fatalan. La ŝipo, anstataŭ iri rekte al Petropavlovsk, flankeniru en la Oĥotskan maron kaj sekvu la okcidentan marbordon de Kamĉatko kelkan distancon por rigardi, ĉu iuj eksterlandaj
 
 
 ŝipoj sin trovas najbare de Kabo Lopatka, kie aliro estis malpermesita.
 
 Oni pretigis la kanonojn, kaj ”Kommandor Bering” plenvapore
 
-eniris en la glacikelon de la O˛otska maro. La lanternoj estis estin-gitaj, kaj sur la ŝipo regis militema sento. La rusoj frotis la manojn pro ekstazo, ke ili en la matenkrepusko eble povos kapti iun skunon. Malvarma kaj kruda nebulo envolvis ĉion. Falis la mallumo, kaj ni ekkuŝis por dormi. Sed estis malvarme kaj malmole en la ne-tegita savboato, kie mia edzino kaj mi havis nian kajuton.
+eniris en la glacikelon de la Oĥotska maro. La lanternoj estis estin-gitaj, kaj sur la ŝipo regis militema sento. La rusoj frotis la manojn pro ekstazo, ke ili en la matenkrepusko eble povos kapti iun skunon. Malvarma kaj kruda nebulo envolvis ĉion. Falis la mallumo, kaj ni ekkuŝis por dormi. Sed estis malvarme kaj malmole en la ne-tegita savboato, kie mia edzino kaj mi havis nian kajuton.
 
 La postan matenon je la 6-a h. kaj duono nin vekis terura brukra-ko. Mi eksaltis pro la puŝego kaj en la unua momento mi kredis, ke la kanonoj estis en aktiveco. Du novaj puŝegoj, unu tuj post la alia, tamen tuj konvinkis min pri la seriozeco de la momento.
 
@@ -92,7 +92,7 @@ atingis ĝis la akvo, kvankam estis la 14. junio. Ligna kruco sur la tundro ates
 
 La savboatoj nun faris novan veturon al la ŝipo kaj alportis la reston da pasaĝeroj. La ŝipestro kaj kelkaj ŝipanoj daŭre restis, kaj la savboatoj faris trian veturon tien. Tre feliĉe unu el ili estis provizita per motoro, kaj ĝi posttrenis la aliajn. Alie certe estus tre malfacile ree atingi la ŝipon, ĉar la vento estis rekte kontraŭa. Kiam la motorboato je la tria fojo atingis la bordon, la ŝipestro ordonis al ni alveni al la ŝipo, por elekti nian plej valoran ŝarĝon.
 
-”Kommandor Bering” post la akcidento en la O˛otska maro
+”Kommandor Bering” post la akcidento en la Oĥotska maro
 
 Kiam ni alvenis al ”Kommandor Bering” la akvo jam leviĝis alte en la maŝinejo kaj en la malmultaj kajutoj, kaj la ŝipo komencis kuŝiĝi flanken. La elekto de la plej valoraj kaj plej gravaj kestegoj estis tre malfacila, ĉar nia tuta ŝarĝo en la ŝipo ja estis elekto el la
 
@@ -128,7 +128,7 @@ Ni nun entreprenis promenadon Iaŭ la bordo kaj efektive trovis kvin kestegojn k
 
 Oni ankoraŭ povis klare legi la stampitan adreson: ”Swedish Scien-tific Kamtchatka Expedition” (Sveda Scienca Kamĉatka Ekspedicio).
 
-Ili lokiĝis kun nur kelkmetra interspaco sur la sablobordo. Ili prezentis vere strangan vidaĵon, kie ili kuŝis, kaj pakante ilin en Stockholm ni apenaŭ pensis, ke la ondoj de la O˛otska maro prizorgos ilian albordiĝon al Kamĉatko. Je pli detala prikalkulo montriĝis, ke
+Ili lokiĝis kun nur kelkmetra interspaco sur la sablobordo. Ili prezentis vere strangan vidaĵon, kie ili kuŝis, kaj pakante ilin en Stockholm ni apenaŭ pensis, ke la ondoj de la Oĥotska maro prizorgos ilian albordiĝon al Kamĉatko. Je pli detala prikalkulo montriĝis, ke
 
 
 15 kestegoj estis tute perditaj. Nun ni komencis studi la listojn pri la enhavo. Unu momenton oni aŭdis ekkrion pro ĝojo, ke tiu aŭ tiu objekto estas savita, alian momenton pro malĝojo pri iu nekompen-sebla aĵo, kiu perdiĝis.
@@ -154,12 +154,8 @@ Kun bona apetito ni manĝis viandon el foko, kormorano* kaj
 
 marmoto kaj disporciigis zorge keksojn kaj malmolan panon, kiuj dank’al la bonega lutfermado de la kestegoj estis sendifektaj kaj ĉiutage estis laŭdataj. Efektive ni suferis nenian mizeron, kvankam ni devis rezigni ĉiun pretendon pri sekaj vestoj kaj ŝuoj. Iom pli bone estis, kiam ni per la kestegoj konstruis dometon, kiun ni kal-fatris per musko.
 
-La malgranda rusa-sveda kolonio aspektis sufiĉe stranga je dis-
-
+La malgranda rusa-sveda kolonio aspektis sufiĉe stranga je distanco. La tendaro konsistis el deko da tendoj, kaj super la tendo de la bolŝevika komisaro Volovnikoff flirtis la ruĝa sovetflago, sur kiu oni povis legi: ”Vivu la demokrata respubliko!” La tendeja vivo cetere estis tre interesa. Ni kune dividis dolĉon kaj maldolĉon. Ni pruntis manĝaĵon unu de la alia, faris ekskursojn kune, vizitis nin reciproke en la tendoj kaj faris ĉion tiel agrabla, kiel permesis la cirkonstancoj. La ŝiphundo, kiu estis sur la ŝipo de kiam oni surak-vigis ĝin antaŭ 15 jaroj, kaj tri porketoj, kiuj, metitaj en sakon, estis ĵetitaj en la savboaton, kaj nun rajtis iri tute liberaj, kontribuis por gajigi la humoron. ĉiu tendo havis sian propran fajron, kaj tie oni kuiris la manĝaĵon kaj varmigis sin, kiam estis malvarme, ĉar kvankam estis somermezo, la neĝo tamen ankoraŭ kuŝis kelkajn
 * Vidu la vortklarigojn fine de la libro!
-
-
-tanco. La tendaro konsistis el deko da tendoj, kaj super la tendo de la bolŝevika komisaro Volovnikoff flirtis la ruĝa sovetflago, sur kiu oni povis legi: ”Vivu la demokrata respubliko!” La tendeja vivo cetere estis tre interesa. Ni kune dividis dolĉon kaj maldolĉon. Ni pruntis manĝaĵon unu de la alia, faris ekskursojn kune, vizitis nin reciproke en la tendoj kaj faris ĉion tiel agrabla, kiel permesis la cirkonstancoj. La ŝiphundo, kiu estis sur la ŝipo de kiam oni surak-vigis ĝin antaŭ 15 jaroj, kaj tri porketoj, kiuj, metitaj en sakon, estis ĵetitaj en la savboaton, kaj nun rajtis iri tute liberaj, kontribuis por gajigi la humoron. ĉiu tendo havis sian propran fajron, kaj tie oni kuiris la manĝaĵon kaj varmigis sin, kiam estis malvarme, ĉar kvankam estis somermezo, la neĝo tamen ankoraŭ kuŝis kelkajn
 
 metrojn de la tendejo.
 
@@ -170,7 +166,7 @@ Inter la ŝipanoj ja ekzistis malbonaj elementoj, sed neniu iel ofendis nin, se 
 Post ok tagoj ekvidiĝis fumo ĉe la horizonto. Do estis vaporŝipo, kaj nun estis necese akiri interkomunikon. Ni ekbruligis grandajn signalfajrojn el drivligno kaj musko, sed sur la ŝipo, kiu estis tre malproksima, oni nenion rimarkis. Tiam mi decidis, ke la motorboato elveturu sur la maron kun alarmflago ĉe la pruo en espero, ke ĝi estos ekvidata. Kun treege streĉa atento ĝin sekvis multaj okuloj kaj granda estis la ĝojo, kiam la granda vaporŝipo subite ŝanĝis direkton kaj aliris la malgrandan boaton. La du ŝipoj renkontiĝis tie ekstere. Japana komerca ŝipo estis. La japanoj estis ĝentilaj kaj afablaj, sed ne povis kunporti la ŝiprompiĝulojn al Petropavlovsk. Anstataŭe ili promesis provi nin savi en alia maniero.
 
 
-Ni forlasas Kabon Lopatka sur la japanaj torpedŝipoj. (Fotis la aŭtoro) La ŝipo havis senfadenan telegrafon kaj la japanoj kredis, ke okaze sin trovus kelkaj japanaj militŝipoj en la O˛otska maro. Se tiel estus, ili povus garantii, ke tiuj militŝipoj tuj venus por nin savi. Ili promesis provi interkomunikiĝi kun la militŝipoj.
+Ni forlasas Kabon Lopatka sur la japanaj torpedŝipoj. (Fotis la aŭtoro) La ŝipo havis senfadenan telegrafon kaj la japanoj kredis, ke okaze sin trovus kelkaj japanaj militŝipoj en la Oĥotska maro. Se tiel estus, ili povus garantii, ke tiuj militŝipoj tuj venus por nin savi. Ili promesis provi interkomunikiĝi kun la militŝipoj.
 
 Do ni returneniris kaj daŭrigis nian vivadon sur la dezerta bor-do esperante, ke iu militŝipo venos por nin savi.
 
@@ -204,7 +200,7 @@ Tiel ni daŭrigis rigardante la urbon, kaj baldaŭ ni jam vidis la plejmulton. F
 
 Petropavlovsk vidata de sur unu el la ĉirkaŭaj montoj. (Fotis René Malaise) Kelkajn horojn pli poste ni sidis ĉe la ĉina komercisto Sun-in-tun kaj traktis pri luado de iu domo. Ni sukcesis lui la solan liberan domon de la urbo, tute eŭropan konstruaĵon kun kvin ĉambroj kaj kuirejo, kuŝantan ĉe la tria strato kun belega vido al Avaĉa Golfo.
 
-Por kvindekmil rubloj (laŭ tiama kurzo kvindek kronoj) la blankbarba maljunulo Saąroff veturtransportis niajn kestegojn, kaj post kiam ni aranĝis lotumadon pri la ĉambroj, ĉiu komencis laŭpove ordigi por si.
+Por kvindekmil rubloj (laŭ tiama kurzo kvindek kronoj) la blankbarba maljunulo Saĥroff veturtransportis niajn kestegojn, kaj post kiam ni aranĝis lotumadon pri la ĉambroj, ĉiu komencis laŭpove ordigi por si.
 
 La plej grandan ĉambron ni aranĝis je laboratorio kun laborejoj
 
@@ -219,7 +215,7 @@ La plej grava trovito en tiu rilato estis la pastro de la urbo, bon-vestita sinj
 
 Li estis helpema kaj afabla kaj volonte kunportis faskon da fiŝoj aŭ ion alian manĝeblan al nia mastrumado kaj reiris de ni kun paketo da malmola pano, skatoleto kun anĉovoj aŭ io alia.
 
-Li donis al ni multajn utilajn informojn pri la urbo kaj la homoj kies animoj estis pli nigraj ol tiuj de la plej nigraj negroj. Baldaŭ ni sciis, ke la viro, kiu vivis en tiu domo kutimis fanfaroni, ke li mur-dis tiom kaj tiom da homoj, ke lia najbaro forkuris el Saąlin, ke tiu kaj tiu gajnis multe da mono je malhonestaj komercoj, ke lia bofrato
+Li donis al ni multajn utilajn informojn pri la urbo kaj la homoj kies animoj estis pli nigraj ol tiuj de la plej nigraj negroj. Baldaŭ ni sciis, ke la viro, kiu vivis en tiu domo kutimis fanfaroni, ke li mur-dis tiom kaj tiom da homoj, ke lia najbaro forkuris el Saĥlin, ke tiu kaj tiu gajnis multe da mono je malhonestaj komercoj, ke lia bofrato
 
 * Fama sveda esplorvojaĝanto.
 
@@ -265,10 +261,10 @@ Kontraste al la orserĉista urbo en Alasko, kie energio kaj senri-poza laborado 
 
 tio estas la danĝero por eŭropano. Malrapide sed neeviteble li mal-vigliĝas pli kaj pli je ĉiu jaro. Mi kredas, ke homo loĝinta en Kamĉatko dum dek jaroj estas perdita por la civilizacio kaj maltaŭga por laŭorda laboro.
 
-La rusa loĝantaro en Petropavlovsk estas el tre miksita speco. La karakterizo de la pastro pri ili akordigas al granda parto. Mi tre baldaŭ rimarkis, ke oni prefere ne demandu ilin, pri kio ili sin okupis, antaŭ ol ili venis al Kamĉatko. ĉar oni povas esti absolute certa pri tio, ke ili ne estas naskitaj en la lando. Anstataŭe ili venis el ĉiuj imageblaj anguletoj de la rusa regno. Oni trovis homojn el Krimeo kaj Astraąno, el Arąngelsk kaj Jakutsk, el Leningrado kaj Mosk-vo kaj el ĉiuj urboj kaj vilaĝoj de Siberio. Sed de kie ajn ili venis, la saman stampon ili portis. La saman optimistan rigardon al la morgaŭa laborkapablo kaj samajn ”niĉevó”-principojn en ĉio, pri kio ili sin okupis. Se oni analizus tiun multspecan popolmaterialon kaj provus apartigi la ŝafojn for de la kaproj, mi timas, ke la plejmulto apartenus al la lastaj. ĉar certe estas plejparte malbonaj elementoj,
+La rusa loĝantaro en Petropavlovsk estas el tre miksita speco. La karakterizo de la pastro pri ili akordigas al granda parto. Mi tre baldaŭ rimarkis, ke oni prefere ne demandu ilin, pri kio ili sin okupis, antaŭ ol ili venis al Kamĉatko. ĉar oni povas esti absolute certa pri tio, ke ili ne estas naskitaj en la lando. Anstataŭe ili venis el ĉiuj imageblaj anguletoj de la rusa regno. Oni trovis homojn el Krimeo kaj Astraĥno, el Arĥngelsk kaj Jakutsk, el Leningrado kaj Mosk-vo kaj el ĉiuj urboj kaj vilaĝoj de Siberio. Sed de kie ajn ili venis, la saman stampon ili portis. La saman optimistan rigardon al la morgaŭa laborkapablo kaj samajn ”niĉevó”-principojn en ĉio, pri kio ili sin okupis. Se oni analizus tiun multspecan popolmaterialon kaj provus apartigi la ŝafojn for de la kaproj, mi timas, ke la plejmulto apartenus al la lastaj. ĉar certe estas plejparte malbonaj elementoj,
 
 
-kiuj serĉis sian vojon ĉi tien, inter ili multaj krimuloj forkurintaj el Saąlin kaj Siberio.
+kiuj serĉis sian vojon ĉi tien, inter ili multaj krimuloj forkurintaj el Saĥlin kaj Siberio.
 
 Petropavlovsk, kiu estas la ĉefurbo de Kamĉatko, kiel tia ankaŭ estas la sidejo de la landa registaro. En la bona malnova tempo, t.e.
 
@@ -290,7 +286,7 @@ en diversaj direktoj tra la regionoj ĉirkaŭ Petropavlovsk, stu-dadis la bestar
 Mia edzino kun kelkaj kamĉatkaj floroj. (Fotis la aŭtoro)
 
 
-Niaj kamaradoj Eric kaj Elsie Hultén kaj René Malaise ĵus antaŭe startis per motorboato suden al A˛omten golfo por respektive bo-tanikaj kaj zoologiaj esploroj.
+Niaj kamaradoj Eric kaj Elsie Hultén kaj René Malaise ĵus antaŭe startis per motorboato suden al Aĥomten golfo por respektive bo-tanikaj kaj zoologiaj esploroj.
 
 Unue ni estis veturontaj per la rusa militŝipo ”Magnét”, kiu dum kelka tempo estis kuŝanta en la haveno de Petropavlovsk kaj ironta rekte al Ust-Kamĉatsk. Sed la tagon antaŭ la ekiro de la ŝipo, maristo venis kun sciigo de la ŝipestro, ke li ricevis aliajn ordonojn, kiel oni ŝajnigis, kaj ke la ŝipo nun iros al la Komandorinsuloj kaj poste rekte al Vladivostok. Laŭ onidiro la kaŭzo estis tute alia. Granda parto de la ŝipanaro forkuris en Petropavlovsk kaj multaj el la restantoj minacis fari same, se la ŝipestro ne promesis al ili iri tien, kien ili volis, nome al la Komandorinsuloj kaj poste returne al Vladivostok. Li estis devigita cedi al ilia postulo por ne seniĝi je homoj.
 
@@ -399,7 +395,7 @@ de la vespero pri siaj sortoj kaj spertoj. Li travivis multon kaj i.a.
 
 servis kiel maŝinisto dum tri jaroj sur rusaj ŝipoj. Sed li ĉesigis tion.
 
-ŝajnis al li, ke la rusoj estas tro malbonaj maristoj kaj tro ofte ”an-kras per la kilo”. Li trovis, ke la devizo de la rusoj tie ĉi en Kamĉat-ko estas: ”Skóro ni náda” (estas nenia urĝo) kaj ”Niĉevó, patôm …”
+ŝajnis al li, ke la rusoj estas tro malbonaj maristoj kaj tro ofte ”an-kras per la kilo”. Li trovis, ke la devizo de la rusoj tie ĉi en Kamĉat-ko estas: ”Skóro ni náda” (estas nenia urĝo) kaj ”Niĉevó, patŝm …”
 
 (ne gravas, poste ... ). Bedaŭrinde tiuj esprimoj perdas sian amuzan pinton en la traduko, sed tiuj inter la legantoj, kiuj komprenas la rusan lingvon, certe ŝatos ilin. Pli poste ni povis ĉiel konstati ilian
 
@@ -478,7 +474,7 @@ Je la unua fojo mi tie renkontis la blankan akcipitron de Kamĉat-ko. Estas impo
 
 i daŭrigis rekte al mi, ricevis kontraŭpafon kaj rulfalis teren. Poste mi plurfoje vidis la blankan akcipitron ĉasantan lagopojn en la tundra regiono, sed ĝi estis malofte vidata.
 
-lom poste renkontis min stranga ĉasaventuro tute apud la akcipitra loko. Malfrua vespero estis kaj tiel mallume, kiel povas esti, kiam la tero estas neĝokovrita. Mi estis survoje hejmen post longa irado kaj tre laca. En la arbustaro okazis. Mi iris enpense kun la pafilo surdorse. Subite mi preskaŭ falpuŝiĝis je granda besto, kiu kurleviĝis kun muĝa sono kaj preskaŭ morttimigis min, tiel nepreparita mi estis. Mi saltis kelkajn paßojn malantaŭen, alŝultrigis la pafilon kaj malŝarĝis ĉiom, kiom estis en ĝi, nome du kugletaĵojn, kontraŭ la monstro, ne sciante kio ĝi estas. La fajro ŝprucis el la tuboj en la mallumo, kaj la besto silentiĝis. Kun du novaj kartoĉoj en la pafilo mi nun singarde alproksimiĝis. Granda nigra objekto estis vidata sur la neĝo, sed ĝi ne moviĝis. Veninte ĝis kelkmetra distanco
+lom poste renkontis min stranga ĉasaventuro tute apud la akcipitra loko. Malfrua vespero estis kaj tiel mallume, kiel povas esti, kiam la tero estas neĝokovrita. Mi estis survoje hejmen post longa irado kaj tre laca. En la arbustaro okazis. Mi iris enpense kun la pafilo surdorse. Subite mi preskaŭ falpuŝiĝis je granda besto, kiu kurleviĝis kun muĝa sono kaj preskaŭ morttimigis min, tiel nepreparita mi estis. Mi saltis kelkajn paŝojn malantaŭen, alŝultrigis la pafilon kaj malŝarĝis ĉiom, kiom estis en ĝi, nome du kugletaĵojn, kontraŭ la monstro, ne sciante kio ĝi estas. La fajro ŝprucis el la tuboj en la mallumo, kaj la besto silentiĝis. Kun du novaj kartoĉoj en la pafilo mi nun singarde alproksimiĝis. Granda nigra objekto estis vidata sur la neĝo, sed ĝi ne moviĝis. Veninte ĝis kelkmetra distanco
 
 
 de ĝi, mi frotbruligis alumeton por pririgardi, kio ĝi estas. Imagu mian surprizon, kiam montrigis granda foko.
@@ -498,7 +494,7 @@ Kelkaj korvoj kutimis ĉiutage flugadi laŭlonge de la mara kaj riveraj bordoj, 
 
 La tutan monaton de oktobro kaj parton de novembro ni ankoraŭ loĝis en nia somera domo. Sed poste fariĝis tro malfacile.
 
-Kiam ni vekiĝis matene, ni devis komenci elŝovelante la neĝon el la ĉambro kaj dishakante la glacion en la akvositelo. Fine sukcesis al ni trovi loĝejon iom pli indan al homoj en la japana radiostacio, kie du ĉambroj estis neloĝataj. Tie kiel najbarojn ni havis kvar japanajn radiotelegrafistojn kun iliaj servantoj. Inter la unuaj Masahiko Koike fariĝis nia speciala amiko. Krome en la sama domo loĝis la ruso Arkadi Miąjloviĉ kun edzino, ĉiurilate tipa ruso kun aparte varia estinteco (policano, orserĉinto, felkomercisto, barbiro-˛irurgo).
+Kiam ni vekiĝis matene, ni devis komenci elŝovelante la neĝon el la ĉambro kaj dishakante la glacion en la akvositelo. Fine sukcesis al ni trovi loĝejon iom pli indan al homoj en la japana radiostacio, kie du ĉambroj estis neloĝataj. Tie kiel najbarojn ni havis kvar japanajn radiotelegrafistojn kun iliaj servantoj. Inter la unuaj Masahiko Koike fariĝis nia speciala amiko. Krome en la sama domo loĝis la ruso Arkadi Miĥjloviĉ kun edzino, ĉiurilate tipa ruso kun aparte varia estinteco (policano, orserĉinto, felkomercisto, barbiro-ĥirurgo).
 
 En la rusa vilaĝo transe de la rivero niaj specialaj konatoj estis la norvego Hansen kaj lia juna rusa edzino kaj la ruso N. P. Sokolni-koff, eksguberniestro super la ĉukĉo-duoninsulo kaj la Anadyr-regiono kaj pli poste super la Komandor-insuloj. Nune la bolŝevikoj eksigis lin de lia ofico. Tiu lasta estis la plej klera kaj simpatia ruso,
 
@@ -639,7 +635,7 @@ Dum la unua tago ni ne kalkulis pri pli longa vojaĝo ol ĝis la rusa vilaĝo �
 
 La du tipoj de hundjungiloj troviĝantaj en Kamĉatko.
 
-(Laŭ Joęlson.)
+(Laŭ Joĥlson.)
 
 La sledo estis iom tro peza kaj la hundoj ankoraŭ ne kunekzercitaj, tiel ke la veturo ne iris tre brile la unuan tagon. Sed en la mallumiĝo ni tamen alvenis al la vilaĝeto, kie loĝas ekskluzive ”starov-jeri”, t. e. malnovkredantoj. Tio estas rusoj, kiuj apartenas al sekto havanta, krom siaj religiaj opinioj diferencaj al tiuj de la ortodok-suloj, ankaŭ multajn strangajn kutimojn. La malnovkredantoj ekz.
 
@@ -1090,7 +1086,7 @@ kapti per maŝo proksime de la bivakejo. La lastaj estas ordinare treege multnom
 La gulo kaj la lupo estas pli maloftaj ĉasaĵoj. La unua estas ĝisek-streme malamata de la kamĉatkanoj. Se oni postlasas ie pli grandan
 
 
-ĉasaĵon por iri preni ĝin en la posta tago, oni povas esti preskaŭ certa, ke la gulo dum la nokto alestis kaj plene elrabis la lokon. Ki-am la kamĉatkanoj ekvidas ĝian larĝan spuron en la neĝo, ofte venas spontanee: ”Proklátaja rosomáą!” (Malbenita gulo!) La felo de gulo en la merkato nur iomete superas tiun de ordinara ruĝa vulpo. i ne eliras al la monda merkato, sed la komercistoj volonte ĝin aĉetas kaj poste siavice interŝanĝas ĝin por pli bonaj feloj inter korjakoj, lamutoj kaj ĉukĉoj. Tiuj popoloj uzas ĝin por garni siajn felvestojn.
+ĉasaĵon por iri preni ĝin en la posta tago, oni povas esti preskaŭ certa, ke la gulo dum la nokto alestis kaj plene elrabis la lokon. Ki-am la kamĉatkanoj ekvidas ĝian larĝan spuron en la neĝo, ofte venas spontanee: ”Proklátaja rosomáĥ!” (Malbenita gulo!) La felo de gulo en la merkato nur iomete superas tiun de ordinara ruĝa vulpo. i ne eliras al la monda merkato, sed la komercistoj volonte ĝin aĉetas kaj poste siavice interŝanĝas ĝin por pli bonaj feloj inter korjakoj, lamutoj kaj ĉukĉoj. Tiuj popoloj uzas ĝin por garni siajn felvestojn.
 
 Se montŝafoj kaj sovaĝaj boacoj sin trovas en tiu regiono, kie okazas la zibelĉasado aŭ ne tro malproksime de tie, la kamĉatkanoj volonte ĉasas tiajn por ricevi viandon kiel variaĵon kun la jukolo kaj kiel nutraĵon al la sledhundojn. Tiujn oni uzas tre malmulte dum la zibelĉasado, kaj ili devas plejparte stari ligite ĉe siaj arboj. Ili tiam bezonas nur minimumon da manĝaĵo. La ordinara porcio, kiam ili ne laboras, estas duona fiŝo ĉiutage, sed ofte ili ricevas eĉ malpli.
 
@@ -1153,7 +1149,7 @@ barbohaŭton. Plue ĉiam rideton sur la lipoj. Se iu minacus mortbati min, mi ta
 
 interparolis kelke da tempo, li malkaŝis sin jene: ”Maja ni russki.
 
-Maja japonski.” (Mi ne ruso. Mi japano.) Estas do kurioza japano, mi pensis kaj plu parolis kun li. Subite li diris: ”Maja ni japonski, maja ainski.” (Mi ne japano, mi aino.) Jen, li estas aino, do apartenas al tiu stranga formortanta popolo en norda Japanio kaj sur Saąlin.
+Maja japonski.” (Mi ne ruso. Mi japano.) Estas do kurioza japano, mi pensis kaj plu parolis kun li. Subite li diris: ”Maja ni japonski, maja ainski.” (Mi ne japano, mi aino.) Jen, li estas aino, do apartenas al tiu stranga formortanta popolo en norda Japanio kaj sur Saĥlin.
 
 Sed ili kutimis ĉiam porti longan barbon. Tiun li forrazis. Li ĉiam estis nomata ”málenki Sávanoh” (malgranda Sávanoh) diference al lia pli maljuna frato, kiu havis la nomon ”balŝój Sávanoh” (granda Sávanoh). Tiuj du fratoj estis la solaj ainoj en Kamĉatko.
 
@@ -1195,7 +1191,7 @@ li malbukis kelkajn rimenojn kaj defaldis la tukon, kiu kovris la varojn. Kaj ti
 
 Sed jen li malpaciĝis kun sia kompaniano kaj saltis sur rusan ŝilpon en la haveno. Nur hazarde post kelkaj semajnoj li elŝipiĝis en Petropavlovsk, kaj nun li kiel komercvojaĝisto sidis sur sia hundsledo, vestita per felo, kaj mem direktis siajn hundojn. Verdire li nur sciis kelke da komercistaj kaj hundaj terminoj en rusa lingvo, kaj plue
 
-”ąraŝó” kaj ”niĉevó”, sed per tio oni bone helpas sin. Kiam elĉerpiĝas la vortoj, oni ekuzas la gestan lingvon.
+”ĥraŝó” kaj ”niĉevó”, sed per tio oni bone helpas sin. Kiam elĉerpiĝas la vortoj, oni ekuzas la gestan lingvon.
 
 Je tagmezo ni atingis multaĝan maljunulon, kiu sola sin trenis antaŭen. Li iris apud sledeto, kiun tiris tri hundoj. La sledo estis ŝarĝita per jukolo, unu tendo, unu dormsako, unu hakilo, ”ĉajnik”
 
@@ -1282,7 +1278,7 @@ la interno de la duoninsulo. Estis pagofilo (Pagophila eburnea), absolute neĝeb
 
 La hundsledoj estas kondukotaj trans la senglacian riveron.
 
-Inter la vilaĝoj Ver˛ne Kamĉatsk kaj ŝaromsk ni trafis la nefros-tigintan Kamĉatkan riveron, kiu tie fluas neĝovrite dum la tuta jaro.
+Inter la vilaĝoj Verĥne Kamĉatsk kaj ŝaromsk ni trafis la nefros-tigintan Kamĉatkan riveron, kiu tie fluas neĝovrite dum la tuta jaro.
 
 Estis necese transpasi kun tri hundsledoj kaj 28 hundoj. Po unu kanoto estis lokita ambaŭflanke de la rivero. La kamĉatkanoj en nia akompano respondumis, ke ni povos transpasi ne bezonante naĝi.
 
@@ -1347,7 +1343,7 @@ Mi havis la intencon kun helpo de mia edzino dediĉi tiun vintron al studoj pri 
 
 El la du supre menciitaj nomadpopoloj precipe la lamutoj estas tre malmulte konataj. Ili estas tungusa gento, kaj pri la lamutoj en Kamĉatko ne troviĝas multaj informoj en la literaturo. La kaŭzo estas antaŭ ĉio, ke estas ekstreme malfacile trairi al iliaj loĝejoj. Ili loĝas en la montegaj regionoj de meza kaj norda Kamĉatko. Se oni provas penetri al tiuj montegaj regionoj en la somero, oni renkontas rapidfluajn riverojn, marĉojn kaj densejojn. Dum la vintro marĉoj kaj riveroj estas frostigintaj, sed tiam la neĝoŝtormoj kune kun la montega tereno estas la plej malfacilaj baroj. Tamen estas pli facile atingi ilin dum tiu tempo ol dum la somero. Kiel nomadoj la lamutoj ja krom tio ne havas konstantan vivlokon sed transloĝiĝas ĉiame.
 
-La korjakoj de Kamĉatko ankaŭ ne estas multe pritraktitaj en la literaturo, sed ili ŝajnas ne diferenci konsiderinde de tiuj korjakoj, kiuj loĝas norde de la duoninsulo kaj kiuj estas ĝisfunde studitaj kaj konataj per la valoraj verkoj de la rusa esploristo Joęlson.
+La korjakoj de Kamĉatko ankaŭ ne estas multe pritraktitaj en la literaturo, sed ili ŝajnas ne diferenci konsiderinde de tiuj korjakoj, kiuj loĝas norde de la duoninsulo kaj kiuj estas ĝisfunde studitaj kaj konataj per la valoraj verkoj de la rusa esploristo Joĥlson.
 
 
 Mi tiam konsideris plej grave dediĉi la plejmulton de la tempo al la lamutoj, kies boacbredadon profesoro K. B. Wiklund petis min speciale studi.
@@ -1493,7 +1489,7 @@ La alian tagon niaj Zeiss-lornoj rikoltis veran triumfon en la vilaĝo. Ganala e
 
 montŝafojn (Ovis nivicola), kiuj akre desegnis sin sur la blanka neĝo sur montega pinto. Nur per la okuloj oni povis nenion vidi. La kamĉatkanoj alkuris por rigardi. Niaj lornoj cirkulis inter la flavuloj, kiuj rekte de la dompordo povis vidi la ”baranojn”. ”Tia lorno estus ha-vinda”, estis la ĝenerala esprimo, kaj ne nur la komercistoj sed an-kaŭ la kamĉatkanoj volis aĉeti ilin. Se ni mem ne bezonus ilin, estus la psikologia momento por ilin vendi.
 
-Post Kristnasko ĉio pli kaj pli bone progresis al ni. Mi jam havis sufiĉe da tempo por vere amikiĝi kun miaj hundoj, kiuj dekurinte de si la grasecon de la somero nun ankaŭ ekhavis en bona ordo siajn muskolojn. Ni feliĉe transversis la vastan Ganalskan tundron, vizitis malnovajn konatojn en la diversaj vilaĝoj, transiris la nefrostiĝintan riveron apud Ver˛ne Kamĉatsk kun sledo kaj hundoj sur du kunligitaj kanotoj kaj morde malvarman tagon enveturis en la grandan vilaĝon Milkova, akceptataj de la bojego de ĉ. mil tirhundoj.
+Post Kristnasko ĉio pli kaj pli bone progresis al ni. Mi jam havis sufiĉe da tempo por vere amikiĝi kun miaj hundoj, kiuj dekurinte de si la grasecon de la somero nun ankaŭ ekhavis en bona ordo siajn muskolojn. Ni feliĉe transversis la vastan Ganalskan tundron, vizitis malnovajn konatojn en la diversaj vilaĝoj, transiris la nefrostiĝintan riveron apud Verĥne Kamĉatsk kun sledo kaj hundoj sur du kunligitaj kanotoj kaj morde malvarman tagon enveturis en la grandan vilaĝon Milkova, akceptataj de la bojego de ĉ. mil tirhundoj.
 
 Liginte la hundojn ni eniris en la domon de la kamĉatkana komercisto Korgunoff, kie ni havis nian restadejon en la pasinta vintro kaj nun estis bonvensalutataj kiel malnovaj amikoj kaj konatoj.
 
@@ -2136,7 +2132,7 @@ sen barilo ĉe la flankoj kiel sur fojnveturigiloj. Plue kovritaj sledoj por la 
 
 La korjako Akej kun kaptŝnuro, neĝoŝuoj kaj filoj. (Fotis la aŭtoro) Granda nombro de la sledoj estas ĉiam ŝarĝitaj kaj enhavas vestojn kaj ilaron, kiujn oni ne uzas ĉiutage. Kiam oni bezonas ilin, oni nur eliras kaj prenas ilin el la sledo, kaj tiamanlere ne bezonas okupi lokon per ili en la jurto. Ekstere en la sledoj ankaŭ kuŝas la morto-vestoj.
 
-La nombro da translokiĝoj ĉefe dependas de la provizo je paßtaĵo por la boaca grego. Kiel konate la boacoj vintre vivas per likenoj,
+La nombro da translokiĝoj ĉefe dependas de la provizo je paŝtaĵo por la boaca grego. Kiel konate la boacoj vintre vivas per likenoj,
 
 
 kiujn ili per la piedoj elskrapas el sub la neĝo. Dum la vintro oni ordinare lokigas la jurtojn en ĉi valo aŭ sur iu tundro. La boacoj evitas la plej altajn montegojn, kie la vento kaj la malvarmo estas plej fortaj. Somere la kuloj estas terure multnombraj sur la tundroj kaj en la valoj kaj donas al la boacoj neniun trankvilon. Tiam oni sin tiras kun la grego supren al la pli altaj montegoj. Sed somere oni devas pli ofte translokigi, kaj tiam oni kompreneble ne povas kunporti la tutan trajnon, kiam oni ne povas uzi la sledojn. Tial ĉiuj pliaĝuloj kaj infanoj restas ĉe iu rivero tra la somero kaj tiam ĉef-parte vivas per fiŝkaptado. Nur kelkaj junaj viroj kaj virinoj akompanas la gregon. Sammaniere faras la lamutoj. Kiel mi antaŭe menciis, ili ne,uzas hundojn ĉe la zorgado pri la grego.
@@ -2327,7 +2323,7 @@ rompas iu monteca tereno. Malaltaj montaĵoj kaj valoj alternas. Laŭ la riveroj
 
 La homoj, kiuj loĝas en tiu regiono de Dio forgesita verŝajne
 
-apartenas al la plej kompatindaj sur nia tero, kaj vojaĝo tra tiuj mortantaj regionoj laŭ la O˛otska maro estas korprema. Tie loĝas la lastaj restoj de nacio, kiu baldaŭ estos ekstermita de sur la tero.
+apartenas al la plej kompatindaj sur nia tero, kaj vojaĝo tra tiuj mortantaj regionoj laŭ la Oĥotska maro estas korprema. Tie loĝas la lastaj restoj de nacio, kiu baldaŭ estos ekstermita de sur la tero.
 
 En aliaj partoj de Kamĉatko la kamĉatkanoj estas tiom miksitaj kun la rusoj, ke ili perdis sian idiomon kaj sian proprecon. Sed en deko da vilaĝoj, kiel mi jam menciis, en ekstreme malalta grado ili sin miksis kun la rusoj kaj ankoraŭ parolas sian propran idiomon. Sed la rusa civilizacio tamen metis sian postsignon ankaŭ sur tiu malgranda popola restaĵo. ĉiu kamĉatkano, viro, virino kaj infano, suferas de hereda sifiliso, enkondukita de la rusoj antaŭ longe. Tiu malsano jam furiozis terure en tiuj dezertaj regionoj, kie mankas ĉiu helpo de kuracistoj. Krom tio japanoj kaj rusoj konkuras por dronigi la kadukajn kaj mizerajn vilaĝojn en alkoholo, kiun la malsanaj kamĉatkanoj ŝatas pli alte ol ĉion alian.
 
@@ -2335,7 +2331,7 @@ La sekvo de ĉio ĉi estas, ke la okcidenta marbordo de Kamĉatko en la nuna tem
 
 Tipa kamĉatkana dometo ĉe la okcidenta marbordo. (Fotis la aŭtoro).
 
-Tra tiu regiono ni estis vojaĝontaj. Mi konfesas, ke ne estis alloga tasko, tiom pli ĉar ni estis absolute dependaj de tiuj vilaĝoj por la proviantado. Ni decidis, ke atinginte la vilaĝon ˘airusovo, situantan 200 verstojn sude de Tigil, ni forlasos la kamĉatkanojn por kelka
+Tra tiu regiono ni estis vojaĝontaj. Mi konfesas, ke ne estis alloga tasko, tiom pli ĉar ni estis absolute dependaj de tiuj vilaĝoj por la proviantado. Ni decidis, ke atinginte la vilaĝon Ĥairusovo, situantan 200 verstojn sude de Tigil, ni forlasos la kamĉatkanojn por kelka
 
 
 tempo kaj supreniros al la montegoj por daŭrigi niajn studojn pri lamutoj kaj korjakoj.
@@ -2365,7 +2361,7 @@ Fakto estas, ke la traputraj kamĉatkanoj de la okcidenta marbor-do mortus pro m
 
 Kiel la supre menciita vilaĝo aspektis ankaŭ la aliaj. Sama ne-priskribebla mizero, sama terura mallaboremo. La plej abomena
 
-restadejo, kiun ni trafis, estis en la vilaĝo Ut˛olok. Tie ni unuafoje estis regalataj per putra salmo, komplezo, kiun ni ĝentile sed decideme malakceptis. Naŭzis nin bezoni tie restadi. Se la vetero ne
+restadejo, kiun ni trafis, estis en la vilaĝo Utĥolok. Tie ni unuafoje estis regalataj per putra salmo, komplezo, kiun ni ĝentile sed decideme malakceptis. Naŭzis nin bezoni tie restadi. Se la vetero ne
 
 
 estus malbona kaj la malsato ne estus pelinta nin al la vilaĝo, ni neniam povus resti.
@@ -2375,7 +2371,7 @@ Kelkajn el tiuj sifilisaj vilaĝoj estis tiel abomene viziti, ke ni foje ne kapa
 
 Returne al la sovaĝuloj
 
-En ˘airusovo, unu el la plej grandaj vilaĝoj de la okcidenta marbordo, ni deflankiĝis de nia alsuda vojstreko kaj direktis la
+En Ĥairusovo, unu el la plej grandaj vilaĝoj de la okcidenta marbordo, ni deflankiĝis de nia alsuda vojstreko kaj direktis la
 
 hundojn orienten al la montegoj por fari la lastan viziton ĉe la korjakoj kaj la lamutoj. Mi akiris kamĉatkanan gvidanton al la montegoj kompense ke mi fotografis lin kaj lian familion. Ili neniam an-taŭe estis fotografitaj kaj rigardis tion kiel treege ekskluzivan sorĉaĵon. Koncerne fotografadon ĝenerale en Kamĉatko la korjakoj
 
@@ -2383,7 +2379,7 @@ estas ekstreme malinklinaj lasi sin fotografi kaj ordinare rifuzas, la lamutoj �
 
 Do ni forlasis la vilaĝon kaj estis survoje. La kamĉatkano, kiu veturigis malplenan sledon, ricevis mian edzinon kiel pasaĝeron.
 
-Mian sledon mi ŝarĝis per interŝanĝaĵoj, kiujn mi havigis al mi en la magazeno de la Hudson-Baykompanio en ˘airusovo. La plej valora, kion mi havis de tiu speco, estis sufiĉe granda provizo da tabako. Sur preskaŭ la tuta okcidenta marbordo la tabako nome elĉerpiĝis, kaj ĝuste tabako estis la unua, pri kio ĉiuj demandis.
+Mian sledon mi ŝarĝis per interŝanĝaĵoj, kiujn mi havigis al mi en la magazeno de la Hudson-Baykompanio en Ĥairusovo. La plej valora, kion mi havis de tiu speco, estis sufiĉe granda provizo da tabako. Sur preskaŭ la tuta okcidenta marbordo la tabako nome elĉerpiĝis, kaj ĝuste tabako estis la unua, pri kio ĉiuj demandis.
 
 La unua, kiun ni atingis, estis la korjako Jutta. Lia jurto kuŝas
 
@@ -2399,7 +2395,7 @@ la hundoj, kaj ke ni deziras resti ĉe li, kelkajn tagojn, se li permesas.
 
 ”Jes, mi neniam forpelas fremdulon. Pri viando al la hundoj vi ne bezonas zorgi. Vi vidas mian gregon tie, sed vi devas sekure ligi viajn hundojn, ĉar morgaŭ ni alpelos la boacojn al la jurto. Eniru kaj trinku teon, estas malvarme eksterdome hodiaŭ.” Tiu parolo sonis al mi plaĉa, kaj ni enrampis tra la felkurteno en la jurton kaj konatiĝis kun la ceteraj familianoj. ĉiuj estis vestitaj per feloj kaj aspektis tre sovaĝaj en la lumo de la fajro, kiu brulis en la mezo de la jurto.
 
-Kiam ni trapasis la ordinaran programon, tetrinkadon kaj viandmanĝadon, jam estis vespero. ĉiu familio eniris en sian tendon kaj eklumigis sian ursgrasan lampon. Ni restis ĉe la maljunulo kaj interparolis kun li. Li rakontis al ni pri la vivo kaj la konceptoj de la korjakoj. Speciale interesis nin je tiu okazo aŭdi, kiel ili faras, kiam unu el ilia tribo mortas kaj pri ilia kredo pri la morto kaj la viva estonta. La rusa esploristo Joęlson havas la honoron esti la unua, kiu esploris tiujn aferojn.
+Kiam ni trapasis la ordinaran programon, tetrinkadon kaj viandmanĝadon, jam estis vespero. ĉiu familio eniris en sian tendon kaj eklumigis sian ursgrasan lampon. Ni restis ĉe la maljunulo kaj interparolis kun li. Li rakontis al ni pri la vivo kaj la konceptoj de la korjakoj. Speciale interesis nin je tiu okazo aŭdi, kiel ili faras, kiam unu el ilia tribo mortas kaj pri ilia kredo pri la morto kaj la viva estonta. La rusa esploristo Joĥlson havas la honoron esti la unua, kiu esploris tiujn aferojn.
 
 Kiam korjako mortis, li estas vestata per speciala mortvesto, ornamita per riĉaj perlaj kaj felaj brodaĵoj. ĉar ofte tuta vintro povas esti necesa por kudri tiujn vestojn kun ĉiuj iliaj ornamaĵoj, ili devas esti pretigataj anticipe, ĉar oni alie ne havus tempon pretigi ilin. Sed ili devas ne esti tute pretaj. Tio estas rigardata kiel peko kaj plifru-igus la morton de tiu, por kiu ili estas faritaj. Tial oni lasas kelkajn etaĵojn nefinitaj. La mortvestoj estas sekrete kudrataj de la virinoj,
 
@@ -2511,7 +2507,7 @@ interŝanĝe havigis rajdselojn, pakselojn kaj ŝarĝosakojn por boacoj.
 
 Ni ankaŭ sukcesis akiri tutajn lamutajn porvirinajn vestojn kun perloj kaj brodaĵoj, kaj somerajn kaj vintrajn vestojn, plue unu por-viran veston, somerajn kaj vintrajn botojn por ambaŭ seksoj, di-versspecajn ilojn kaj multe da aliaj aĵoj. En alia jurto mi sukcesis aĉeti treege elegantan boacsledon kun jungiloj kaj kondukrimenoj.
 
-Sekvonttage ni adiaŭsalutis la du jurtojn kaj iliajn gastamajn loĝantojn kaj plu vojaĝis. Ni vizitis du aliajn lamutajn jurtojn, antaŭ ol ni revojaĝis al ˘airusovo, kaj poste ni ne plu vidis lamutojn dum nia vintra vojaĝo.
+Sekvonttage ni adiaŭsalutis la du jurtojn kaj iliajn gastamajn loĝantojn kaj plu vojaĝis. Ni vizitis du aliajn lamutajn jurtojn, antaŭ ol ni revojaĝis al Ĥairusovo, kaj poste ni ne plu vidis lamutojn dum nia vintra vojaĝo.
 
 
 Laŭ la okcidenta marbordo al Karlsson
@@ -2531,11 +2527,11 @@ nun, kaj ke la salmo malmultiĝis altagrade. Sed la kamĉatkanoj vivas pli bone 
 
 Ni nun estis difinitive pretaj ekiri sur la vojo hejmen al Petropavlovsk, kiu estis 800 km. malproksima. La unua parto de tiu distanco iris tra malsanaj vilaĝoj, sed iom pli sude ni povis atendi treege agrablan interrompon: la vizito de Karlsson. En la vilaĝo Monomal-lova, nome de multaj jaroj loĝadis la svedo Karlsson. Tie ni ankaŭ esperis trovi Jansson, kun kiu ni en la fruvintro renkontiĝis en Milkova. Sed inter ni kaj Karlsson kuŝis 400 verstoj kaj 8 kamĉatkanaj vilaĝoj.
 
-Kun ripozintaj hundoj ni do startis de ˘airusovo direkte al Karlsson. Ni pasis preter Bjelogolovaja, la plej malgranda vilaĝo, kiun ni trafis en Kamĉatko, konsistanta el kvar domoj kaj situanta meze sur la tundro sen iu arbo kiel ŝirmo. La sekva vilaĝo nomigis Morogets-naja. Mi kredas, ke ĝi estis la plej originala kamĉatka vilaĝo, kiun mi vidis. Preskaŭ ĉiu domo havis fiŝhaŭtajn aŭ ursintestajn fenestrojn, kaj kiel lumigaĵo apenaŭ estis uzata io alia ol ursa aŭ foka graso.
+Kun ripozintaj hundoj ni do startis de Ĥairusovo direkte al Karlsson. Ni pasis preter Bjelogolovaja, la plej malgranda vilaĝo, kiun ni trafis en Kamĉatko, konsistanta el kvar domoj kaj situanta meze sur la tundro sen iu arbo kiel ŝirmo. La sekva vilaĝo nomigis Morogets-naja. Mi kredas, ke ĝi estis la plej originala kamĉatka vilaĝo, kiun mi vidis. Preskaŭ ĉiu domo havis fiŝhaŭtajn aŭ ursintestajn fenestrojn, kaj kiel lumigaĵo apenaŭ estis uzata io alia ol ursa aŭ foka graso.
 
 ĉiuj parolis kamĉatkane. La mastro de nia restadejo petis pardonon, ke li nur havas kamĉatkanan panon, t. e. sekigita salmo, kiel regalaĵon al la teo. Krom jukolo kaj teo oni regalis nin per frostigitaj beroj de empetroj. Preskaŭ la tuta vilaĝo kolektiĝis en nia bivakejo por rigardi nin. Ili pririgardis nin tiel scivole, kvazaŭ ni estus kuriozaj bestoj en menaĝerio.
 
-En la vilaĝo Sopo˛naja je la unua fojo ni trovis alian tipon de la balaganoj ol la ordinaran ĉe la okcidenta marbordo. Estis la plej originala tipo, kiun oni trovas menciita en la plej malnovaj priskri-boj pri la lando. La provizejo sur la surfosta konstruaĵo havis piramidan formon kaj okupis la tutan supran areon. La vilaĝo Mik sude de Soporinaja estis la lasta vilaĝo, kie oni parolis la kamĉatkanan idiomon ĉiutage.
+En la vilaĝo Sopoĥnaja je la unua fojo ni trovis alian tipon de la balaganoj ol la ordinaran ĉe la okcidenta marbordo. Estis la plej originala tipo, kiun oni trovas menciita en la plej malnovaj priskri-boj pri la lando. La provizejo sur la surfosta konstruaĵo havis piramidan formon kaj okupis la tutan supran areon. La vilaĝo Mik sude de Soporinaja estis la lasta vilaĝo, kie oni parolis la kamĉatkanan idiomon ĉiutage.
 
 La originala tipo de balagano. (Fotis la aŭtoro)
 
@@ -2550,7 +2546,7 @@ En korjaka jurto, kiu kuŝis preskaŭ en nia vojo, ni faris viziton.
 
 Estis unu el la plej grandaj jurtoj, kiujn ni vizitis, kaj ni renkontis amason da korjakoj. Mi demandis al la mastro de la jurto, ĉu li konas Karlsson. Jes, certe li ja konas. Karlsson estis lia speciala prijatel, kaj kun fiero li rakontis, ke tiu ĉiam prenas de li sian provizon da boaca viando. Kiam la korjako siavice ion bezonas, li ĉiam aĉetas tion ĉe Karlsson, kiu neniam trompas lin, kiel kutimas fari aliaj komercistoj. Karlsson estas honestulo, deklaris la korjako. Li ankaŭ rakontis, ke Karlsson diris, ke li ricevos viziton de kelkaj samlandanoj dum la printempo. Sed nun li certe estas forvojaĝinta, li aldiris.
 
-Kie loĝis la korjako, kiu estis bona amiko de Karlsson. (Fotis la aŭtoro) De kiam ni forlasis ˘airusovo estis varme kaj sune dum la tagoj.
+Kie loĝis la korjako, kiu estis bona amiko de Karlsson. (Fotis la aŭtoro) De kiam ni forlasis Ĥairusovo estis varme kaj sune dum la tagoj.
 
 Meze de la tago la temperaturo ofte altiĝis eĉ super la frostpunkton. El tio sekvis, ke la neĝo fariĝis algluema kaj la sledo tute ne volis gliti. Je tiu tempo ĉiu hundsledistoj metas ŝtalon aŭ balen-ostojn sub la glitilojn de la sledo, t. e. oni alŝraŭbas du maldikajn glitilojn el la supremenciita materialo sub la lignajn glitilojn. ŝtalo kaj balenosto konkuras esti pli bona. La ŝtalo glitas pli bone sur neĝo, sed la balenosto iras pli facile sur senneĝa tero, kaj printempe oni ofte devas transveturi tian. Tial estas tre ŝatata kverela kaj diskuta temo dum la printempo, kio estas pli bona, ĉu ŝtalo aŭ baleno. Kelkaj insistas pri la unua, aliaj pri la alia. Dum la tuta vojaĝo mi havis du ŝtalglitilojn ŝraŭbfiksitaj sub la sledfundo kaj nun mal-fiksis ilin kaj metis ilin sur ĝustan lokon je granda faciligo por la hundoj. La sledo glitis duoble facile.
 
@@ -2602,7 +2598,7 @@ Ni restis du tagojn en la domo de Karlsson. Sed kiam ni nenion aŭdis de li, ni 
 Kiam ni veturis ĉ. 20 verstojn, ni alvenis al tia dometo de gardisto, kie hundjungitaro estis ligita. Kiam ni alveturis al ĝi kaj la hundoj komencis boji, la pordo malfermiĝis kaj granda viro eliris. Ni rekonis unu la alian samtempe kaj kuris renkonte kun eksplodema entuziasmo. Estis Jansson. ”Kie estas Karlson?” mi unue demandis, post kiam ni salutis. ”Karlsson postrestis en la lasta vilaĝo, kie li devis fari kelkajn zibelajn komercojn, kaj do mi veturis antaŭe. Mi
 
 
-ekaŭdis, ke vi estas en Monoma˛ova, kaj volis provi vin atingi tie.
+ekaŭdis, ke vi estas en Monomaĥova, kaj volis provi vin atingi tie.
 
 Nun ni eniru kaj trinku teon dume, kaj jen Karlsson certe venos”, diris la Gnesta-ano.
 
@@ -2705,7 +2701,7 @@ histrioniko naĝbirdo, specco de la Anseridoj (Histrionicus histrionicus pacific
 
 hulo åvelondado mara.
 
-ąraŝó rusa vorto signifanta proksimume ”bone”.
+ĥraŝó rusa vorto signifanta proksimume ”bone”.
 
 jukolo ”júkkola” estas sunsekigita salmo.
 
@@ -2801,7 +2797,7 @@ sito kantbirdo, speco de la Citidoj (Sitta europĝa albifrons).
 
 sledo glitveturilo. Vidu la bildojn en paĝoj 61 kaj 169.
 
-spuro paßosignoj de bestoj.
+spuro paŝosignoj de bestoj.
 
 stilzbirdoj ordo de birdoj karakterizitaj de longaj kruroj senplu-maj kiuj similas stilzojn. /Verax/
 

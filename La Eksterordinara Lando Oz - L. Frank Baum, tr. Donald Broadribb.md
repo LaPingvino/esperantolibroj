@@ -314,9 +314,7 @@ manĝu ilin dum la vintro. Sed unu tagon, kiam la
 
 maizo estis fintranĉita kaj stakigita, kaj Tip portadis
 
-la kukurbojn al la bovinejo, li ekpensis fari “Fantom-
-
-Lanternon” per kiu li povus
+la kukurbojn al la bovinejo, li ekpensis fari “FantomLanternon” per kiu li povus
 
 provi timigi la maljunulinon.
 
@@ -1723,13 +1721,9 @@ figuron de Joĉjo Kukurbokapo.
 
 kaj serĉinte en sia poŝo li elprenis volvaĵon de forta
 
-ŝnuro. Malvolvinte ĝin, li proksimiĝis al la Seg-
+ŝnuro. Malvolvinte ĝin, li proksimiĝis al la SegĈevalo kaj ligis la ŝnuron ĉirkaŭ ĝian kolon, kaj
 
-Ĉevalo kaj ligis la ŝnuron ĉirkaŭ ĝian kolon, kaj
-
-poste ligis la alian finon al granda arbo. La Seg-
-
-Ĉevalo, kiu ne komprenis la agon, retrenpaŝis kaj
+poste ligis la alian finon al granda arbo. La SegĈevalo, kiu ne komprenis la agon, retrenpaŝis kaj
 
 facile rompis la ŝnuron; sed ĝi tute ne provis
 
@@ -1811,9 +1805,7 @@ kaj enmetis la orelojn.
 
 La Vekiĝo de la Seg-Ĉevalo
 
-Sed tiuj vortoj, parolitaj proksime al la Seg-
-
-Ĉevalo, la unuaj sonoj kiujn ĝi aŭdis dum sia tuta
+Sed tiuj vortoj, parolitaj proksime al la SegĈevalo, la unuaj sonoj kiujn ĝi aŭdis dum sia tuta
 
 vivo, tiom alarmis la beston ke li antaŭenkuris kaj
 
@@ -1841,9 +1833,7 @@ Tip kuris al ĝi.
 
 kiam mi kriis ‘halt’?”
 
-“Ĉu ‘halt’ signifas ne plu kuri?” demandis la Seg-
-
-Ĉevalo, surprizite, dum ĝi movis siajn okulojn supren
+“Ĉu ‘halt’ signifas ne plu kuri?” demandis la SegĈevalo, surprizite, dum ĝi movis siajn okulojn supren
 
 por rigardi la knabon.
 
@@ -2150,9 +2140,7 @@ gravos.”
 
 al la malagrabla pramisto; “certe mi flosos bele.”
 
-Tip opiniis la eksperimenton farinda, kaj la Seg-
-
-Ĉevalo, kiu tute ne komprenis la signifon de danĝero,
+Tip opiniis la eksperimenton farinda, kaj la SegĈevalo, kiu tute ne komprenis la signifon de danĝero,
 
 ne kontraŭis. Do la knabo kondukis ĝin en la akvon
 
@@ -2279,9 +2267,7 @@ finiĝas ĉe la pordoj de la Smeralda Urbo, kaj ili ne
 
 povos pli foren iri.”
 
-Dume, Joĉjo firme tenis la stangon kaj la Seg-
-
-Ĉevalo rapidegis laŭ la vojo kvazaŭ konkurĉevalo.
+Dume, Joĉjo firme tenis la stangon kaj la SegĈevalo rapidegis laŭ la vojo kvazaŭ konkurĉevalo.
 
 Neniu el ili sciis ke Tip postrestis, ĉar la
 
@@ -3821,9 +3807,7 @@ Birdotimigilo. “Mia pajlo tute subskuiĝas en miajn
 
 krurojn.”
 
-Sed Tip ne povis sufiĉe spiri por paroli, do la Seg-
-
-Ĉevalo daŭrigis sian sovaĝan kuradon senhalte kaj
+Sed Tip ne povis sufiĉe spiri por paroli, do la SegĈevalo daŭrigis sian sovaĝan kuradon senhalte kaj
 
 samrapide.
 
@@ -4216,9 +4200,7 @@ respondis la knabo, ridante. “Do vi ne bezonas timi
 
 min, amiko Joĉjo.”
 
-“Kia malkuraĝulo, tiu Kukurbokapo!” diris la Seg-
-
-Ĉevalo, malestime.
+“Kia malkuraĝulo, tiu Kukurbokapo!” diris la SegĈevalo, malestime.
 
 “Ankaŭ vi eble estus malkuraĝa, se vi scius ke vi
 
@@ -4937,9 +4919,7 @@ la suno. Ĉar neniom da sorĉado povus ŝanĝi la
 
 pozicion de la suno, do ĝi estis fidinda gvidilo.
 
-Tamen aliaj problemoj kuŝis antaŭ ili. La Seg-
-
-Ĉevalo paŝis en kuniklotruon kaj falis surteren. La
+Tamen aliaj problemoj kuŝis antaŭ ili. La SegĈevalo paŝis en kuniklotruon kaj falis surteren. La
 
 Kukurbokapo ĵetiĝis enaeren, kaj lia historio verŝajne
 
@@ -5358,9 +5338,7 @@ rampadis trans la kamenon, kaj antaŭ ol mi povis
 
 eskapi, li kaptis min per siaj dik- kaj antaŭ-fingroj.
 
-“ ‘Karaj infanoj,’ diris li, ‘mi kaptis Ŝancel-
-
-Insekton—tre maloftan, interesan specimenon. Ĉu iu
+“ ‘Karaj infanoj,’ diris li, ‘mi kaptis ŜancelInsekton—tre maloftan, interesan specimenon. Ĉu iu
 
 el vi scias kio estas Ŝancel-Insekto?’
 
@@ -5607,9 +5585,7 @@ hontaĵo por respektinda Seg-Ĉevalo.
 
 akre. “Bonvolu memori ke mian kruron vi kondamnas.”
 
-“Mi ne povas forgesi,” kolere respondis la Seg-
-
-Ĉevalo, “ĉar ĝi estas egale misfarita kiel ĉiu alia parto
+“Mi ne povas forgesi,” kolere respondis la SegĈevalo, “ĉar ĝi estas egale misfarita kiel ĉiu alia parto
 
 via.”
 
@@ -5732,9 +5708,7 @@ besto sed ankaŭ maristo, li estus kaj ĉe-valo kaj
 
 Aŭdinte tion la Birdotimigilo ĝemegis kaj la Stana
 
-Lignohakisto ekhaltis kaj riproĉrigardis la Ŝancel-
-
-Insekton. Samtempe la Seg-Ĉevalo laŭte ronkis
+Lignohakisto ekhaltis kaj riproĉrigardis la ŜancelInsekton. Samtempe la Seg-Ĉevalo laŭte ronkis
 
 
 LA KAMPOMUSOJ KAŜIS SIN EN LA PAJLO DE LIA BRUSTO.
@@ -6346,9 +6320,7 @@ maljuna Mombi kaj estas redonenda al ŝi. La aliaj ne
 
 La Eksterordinara Lando Oz
 
-estas homoj, do ne estos fie detrui vin. La Seg-
-
-Ĉevalon kaj la korpon de la Kukurbokapo mi
+estas homoj, do ne estos fie detrui vin. La SegĈevalon kaj la korpon de la Kukurbokapo mi
 
 dishakigos por fajrobruligado; kaj la kukurbo mem
 
@@ -6445,9 +6417,7 @@ Do, dum malpli longa tempo ol mi bezonas por
 
 priskribi la agon, la tronĉambro malpleniĝis kaj restis
 
-nur la Birdotimigilo kaj liaj amikoj, kaj la Ŝancel-
-
-Insekto profunde ĝemis pro rekuraĝiĝo dum li diris:
+nur la Birdotimigilo kaj liaj amikoj, kaj la ŜancelInsekto profunde ĝemis pro rekuraĝiĝo dum li diris:
 
 “Dank’ al la dioj, ni saviĝis!”
 
@@ -6556,12 +6526,9 @@ por ke mi konserviĝu senfine?”
 
 vin.” Li pludiris, penseme, “ĉio finiĝos, iam.”
 
-“Sed mi petas memori,” interrompis la Ŝancel-
-
-
 La Birdotimigilo Flankeniras por Pensi
 
-Insekto, kies elstaraj, rondaj okuloj malĝoje mienis,
+“Sed mi petas memori,” interrompis la Ŝancelinsekto, kies elstaraj, rondaj okuloj malĝoje mienis,
 
 “ke tiu terura Reĝino Zingibra proponis fari gulaŝon
 
@@ -6852,9 +6819,7 @@ ordinaraj homoj estas kiaj la folioj de arbo, ili vivas
 
 kaj mortas nerimarkate.”
 
-“Estas kvazaŭ filozofo parolis!” kriis la Ŝancel-
-
-Insekto, helpante la Stanan Lignohakiston surpiedigi
+“Estas kvazaŭ filozofo parolis!” kriis la ŜancelInsekto, helpante la Stanan Lignohakiston surpiedigi
 
 Joĉjon.
 
@@ -7116,9 +7081,7 @@ la tuton. Sed mi ŝutos ĝin kiel eble plej zorge.”
 
 “ĉar ili devos esti kiel eble plej fortaj.”
 
-“Kaj ne forgesu la kapon!” kriis la Ŝancel-
-
-Insekto.
+“Kaj ne forgesu la kapon!” kriis la ŜancelInsekto.
 
 “Kaj la voston!” diris Joĉjo Kukurbokapo.
 
@@ -7507,9 +7470,7 @@ via kapo ne plu estos ku-kurbo, ĝi estos ku-plato.”
 
 “Ĉu mi ne petis vin ne plu fari tiajn stultajn
 
-ŝercojn?” diris Tip, severe rigardante la Ŝancel-
-
-Insekto.
+ŝercojn?” diris Tip, severe rigardante la ŜancelInsekto.
 
 “Jes, kaj tre multajn mi ne faris,” respondis la
 
@@ -7935,9 +7896,7 @@ Monedoj ŝtelis senvaloraĵojn kiel ankaŭ valoraĵojn—
 
 frapis per sia piedo belan diamantan kolĉenon. Ĝin
 
-tiom admiris la Stana Lignohakisto ke la Ŝancel-
-
-Insekto donacis ĝin al li, farante gracian prelegeton,
+tiom admiris la Stana Lignohakisto ke la ŜancelInsekto donacis ĝin al li, farante gracian prelegeton,
 
 kaj la Stana Lignohakisto ĉirkaŭkoligis ĝin tre fiere,
 
@@ -8404,9 +8363,7 @@ sia ĵusa kriado.
 
 skatolo!” diris la Birdotimigilo.
 
-“Kompreneble,” deklaris la Ŝancel-
-
-Insekto. “Tip deziregis ne glutinti
+“Kompreneble,” deklaris la ŜancelInsekto. “Tip deziregis ne glutinti
 
 pilolon. Nu, lia deziro plenumiĝis kaj
 
@@ -8418,12 +8375,7 @@ piloloj estas en la skatolo.”
 
 doloregis,” diris la knabo.
 
-“Ne eble!” deklaris la Ŝancel-
-
-
-La Eksterordinara Lando Oz
-
-Insekto. “Ĉar vi tute ne glutis ĝin, la pilolo ne povas
+“Ne eble!” deklaris la Ŝancelinsekto. “Ĉar vi tute ne glutis ĝin, la pilolo ne povas
 
 dolorinti vin. Kaj ĉar la plenumiĝo de via deziro
 
@@ -8472,9 +8424,7 @@ stomakojn ol knaboj—la arĝentaĵo tute ne doloris ĝin.
 
 La Famaj Dezirpiloloj de D-ro Nikidiko
 
-estu riparitaj kaj bonaj kvazaŭ novaj!” diris la Ŝancel-
-
-Insekto, per malrapida, impona voĉo.
+estu riparitaj kaj bonaj kvazaŭ novaj!” diris la ŜancelInsekto, per malrapida, impona voĉo.
 
 Ĉiu turnis sin por rigardi la Aĵon, kaj mire trovis
 
@@ -8556,9 +8506,7 @@ la kolo de la Seg-Ĉevalo.
 
 lorneton aprobe; “por kio ĝi utilas?”
 
-Tamen neniu el ili povis respondi tion, do la Seg-
-
-Ĉevalo decidis ke ĝi estas ia tre malofta ornamaĵo kaj
+Tamen neniu el ili povis respondi tion, do la SegĈevalo decidis ke ĝi estas ia tre malofta ornamaĵo kaj
 
 multe ekŝatis ĝin.
 
@@ -8573,9 +8521,7 @@ la kornoj de la Gumpo, kvankam tiu strangulo ŝajne
 
 tute ne dankemis pro la atento.
 
-Mallumo baldaŭ trafis ilin, kaj Tip kaj la Ŝancel-
-
-Insekto ekdormis dum la aliaj sidis pacience por
+Mallumo baldaŭ trafis ilin, kaj Tip kaj la ŜancelInsekto ekdormis dum la aliaj sidis pacience por
 
 atendi la tagiĝon.
 
@@ -10116,9 +10062,7 @@ Urbo.”
 
 preta plori. “Mi volas resti knabo, kaj veturi kun la
 
-Birdotimigilo kaj la Stana Lignohakisto, kaj la Ŝancel-
-
-Insekto, kaj Joĉjo—jes! kaj kun mia amiko la Seg-
+Birdotimigilo kaj la Stana Lignohakisto, kaj la ŜancelInsekto, kaj Joĉjo—jes! kaj kun mia amiko la Seg-
 
 Ĉevalo—kaj la Gumpo! Mi ne volas esti knabino!”
 
@@ -10134,9 +10078,7 @@ restos viaj fidelaj amikoj. Kaj, senkaŝe parolante, mi
 
 frapetante la kapon de Tip.
 
-“Kaj egale bonaj studentoj,” proklamis la Ŝancel-
-
-Insekto. “Mi volonte fariĝos via instruisto, kiam vi
+“Kaj egale bonaj studentoj,” proklamis la ŜancelInsekto. “Mi volonte fariĝos via instruisto, kiam vi
 
 refariĝos knabino.”
 

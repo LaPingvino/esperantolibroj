@@ -113,7 +113,7 @@ Jean
 
 Jes, tion mi faris. — Ili estis en la ĉevaleja korto iun
 
-vesperon kaj la fraŭlino sportekzercis lin, kiel ŝi nomis tion — ĉu vi scias, kio tio estis? Jes, ßi igis lin
+vesperon kaj la fraŭlino sportekzercis lin, kiel ŝi nomis tion — ĉu vi scias, kio tio estis? Jes, ŝi igis lin
 
 transkuri la rajdvipon simile al hundo, kiun oni instruas salti. Li kuris du fojojn kaj ricevis unu vipobaton ĉiufoje; sed la trian fojon li prenis el ŝia mano la
 
@@ -237,7 +237,7 @@ La fraŭlino certe estas aroganta en kelkaj rilatoj kaj
 
 tro malmulte fiera en aliaj, same kiel la grafino dum
 
-ŝi vivis. ŝi fartis plej bone en la kuirejo kaj la brutejo, sed ŝi neniam volis veturi per nur unu ĉevalo; ßi portis malpurajn manumojn, sed sur la butonoj devis esti
+ŝi vivis. ŝi fartis plej bone en la kuirejo kaj la brutejo, sed ŝi neniam volis veturi per nur unu ĉevalo; ŝi portis malpurajn manumojn, sed sur la butonoj devis esti
 
 la grafa krono. — La fraŭlino, se ni parolu nun pri ŝi,
 
@@ -259,7 +259,7 @@ Klara, kiu ŝin vestis.
 
 Jean
 
-E˛, Klara! Vi estas ĉiam ĵaluzaj unu al la alia! Mi, kiu
+Eĥ, Klara! Vi estas ĉiam ĵaluzaj unu al la alia! Mi, kiu
 
 rajdis kun ŝi … Kaj ankaŭ kiel ŝi dancas!
 
@@ -1273,7 +1273,7 @@ aŭdas erare — la homoj venas ĉi tien por serĉi min!
 
 Kaj se oni trovas vin ĉi tie, vi estas perdita!
 
-La ˛oro alproksimiĝas kantante:
+La ĥoro alproksimiĝas kantante:
 
 Du venis virinoj el arboj
 
@@ -1981,9 +1981,7 @@ el la ensorĉo, li ribelis, tiel ke ĉio estis ŝangita laŭ lia deziro. Mia pat
 
 mi ne scias — sed ŝi ofte havis konvulsiojn, kaŝis sin
 
-en la subtegmentejo kaj en la ĝardeno, kaj ŝi restis eksterdome la tutan nokton. Poste okazis la granda brulo, pri kiu vi aŭdis. La domo, la ĉevalejo kaj la bovinejo forbrulis, kaj tio en cirkonstancoj, kiuj vekis sus-
-
-pektojn pri vola bruligo, ĉar la malfeIiĉo venis en la
+en la subtegmentejo kaj en la ĝardeno, kaj ŝi restis eksterdome la tutan nokton. Poste okazis la granda brulo, pri kiu vi aŭdis. La domo, la ĉevalejo kaj la bovinejo forbrulis, kaj tio en cirkonstancoj, kiuj vekis suspektojn pri vola bruligo, ĉar la malfeIiĉo venis en la
 
 tago post la finiĝo de la asekura kvaronjaro kaj la premioj, kiujn estis ensendinta mia patro, malfruiĝis per
 
@@ -2914,9 +2912,7 @@ foriros por vidi la mondon. Vi tute ne povas supozi,
 
 kiel plezure estas vojaĝi per vagonaro — senĉese novaj homoj — novaj landoj — kaj jen ni alvenos al
 
-Hamburgo kaj vidos la zoologian ĝardenon preterpasante — tion plaĉos al vi — kaj poste ni iros en teatron por aŭdi operon — kaj kiam ni venos al Munkeno estos tie la muzeoj, kaj tie estas Rubens kaj Raf-
-
-faelo, la grandaj pentristoj. Vi ja aŭdis pri Munkeno,
+Hamburgo kaj vidos la zoologian ĝardenon preterpasante — tion plaĉos al vi — kaj poste ni iros en teatron por aŭdi operon — kaj kiam ni venos al Munkeno estos tie la muzeoj, kaj tie estas Rubens kaj Raffaelo, la grandaj pentristoj. Vi ja aŭdis pri Munkeno,
 
 kie la reĝo Ludoviko loĝis — la reĝo, vi scias, kiu freneziĝis — kaj jen ni vidos lian palacon — li havas ankoraŭ palacojn, kiuj estas faritaj kiel en la fabeloj —
 

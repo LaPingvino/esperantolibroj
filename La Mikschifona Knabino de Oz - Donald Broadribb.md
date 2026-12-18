@@ -5229,9 +5229,7 @@ de Oĵo.
 
 “Tio,” anoncis la Vilulo, “estas plena manĝo, en
 
-kondensita formo. Inventaĵo de la granda Profesoro Ŝancel-
-
-Insekto, de la Reĝa Kolegio de Atletiko. Ĝi enhavas supon,
+kondensita formo. Inventaĵo de la granda Profesoro ŜancelInsekto, de la Reĝa Kolegio de Atletiko. Ĝi enhavas supon,
 
 fiŝojn, rostitan viandon, salaton, pomajn pastobuletojn,
 

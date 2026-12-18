@@ -100,7 +100,7 @@ b) laŭ prononco.
 
 3. Internacieco laŭ senco
 
-Internaciaj vortoj ofte alprenas diferencajn sencojn en la diversaj lingvoj, kvankam la formo restas la sama. En esperan-to, kie la signifo de fremdvorto nature estas influata de la di-versnacieco de ĝiaj uzantoj, tio povas kaŭzi iom da miskompreno. E. Privat skribas pri kelkaj tipaj kazoj: ”… oni ne to-leru, ke akademio signifu por francoj korporacion de sciencu-loj, por ĉe˛oslovakoj muzikvesperon kaj por usonanoj privatan mezlernejon … Kontroli ne devas signifi por angloj su-perregi kaj por francoj superekzameni. Eventuale ne rajtas egali por francoj eble kaj por angloj okaze …” kaj frapantan ekzemplon li donas: ”Idistoj povas ĝojegi je la mirinda ”internacieco kaj tujkomprenebleco” de la jena frazo: La ministroj kontrolis la tutan Bostonan konvencion, sed mi preferas aŭdi, ke
+Internaciaj vortoj ofte alprenas diferencajn sencojn en la diversaj lingvoj, kvankam la formo restas la sama. En esperan-to, kie la signifo de fremdvorto nature estas influata de la di-versnacieco de ĝiaj uzantoj, tio povas kaŭzi iom da miskompreno. E. Privat skribas pri kelkaj tipaj kazoj: ”… oni ne to-leru, ke akademio signifu por francoj korporacion de sciencu-loj, por ĉeĥoslovakoj muzikvesperon kaj por usonanoj privatan mezlernejon … Kontroli ne devas signifi por angloj su-perregi kaj por francoj superekzameni. Eventuale ne rajtas egali por francoj eble kaj por angloj okaze …” kaj frapantan ekzemplon li donas: ”Idistoj povas ĝojegi je la mirinda ”internacieco kaj tujkomprenebleco” de la jena frazo: La ministroj kontrolis la tutan Bostonan konvencion, sed mi preferas aŭdi, ke
 
 ”la evangeliaj pastroj regis la tutan kongresejon en Boston per
 
@@ -109,9 +109,7 @@ sia influo” aŭ ke ”la registaranoj atente tralegis la tutan tek-ston de la 
 
 La signifon de fremdvorto en esperanto decidigas kiel en
 
-ĉiu alia lingvo — la ĝenerala uzado. Raporto de Grosjean-
-
-Maupin precizigas, ke oficialigo de internaciaj vortoj servas por ”fiksi kaj internaciigi ilian signifon.”
+ĉiu alia lingvo — la ĝenerala uzado. Raporto de GrosjeanMaupin precizigas, ke oficialigo de internaciaj vortoj servas por ”fiksi kaj internaciigi ilian signifon.”
 
 4. Internacieco laŭ formo
 
@@ -187,7 +185,7 @@ povas devenigi pli ol unu vorton el la sama fontvorto. Forigo de homonimoj estas
 
 4) Oni aldonas aŭ ellasas silabon. Ekz. koro kaj koruso (=
 
-˛oro, propono de Verax), tablo kaj tabulo, ordo kaj ordeno.
+ĥoro, propono de Verax), tablo kaj tabulo, ordo kaj ordeno.
 
 2) La nuancigeblo per
 
@@ -416,7 +414,7 @@ sekretario, notario oni atendus la analogan formon komisario.
 
 (parola klaro)
 
-La esperantigita vorto devas esti ne nur belsona — tio estas demando pri gusto — sed ĝi devas esti facile kaj klare elparolebla kaj per tio klare komprenebla. Ankaŭ en sonkombinado oni devas obei la principon de internacieco: eviti tiujn sonojn, kiuj por la plimulto estas malfacile prononcataj. Oni ekz. devas eviti en novaj vortoj ˛ kaj malfacilajn sonkombi-naĵojn kiel sc, kc, nkc, ksc, k.t.p. enerale du sinsekvaj kon-sonantoj estas malfacile elparoleblaj, kiam unu el ili estas
+La esperantigita vorto devas esti ne nur belsona — tio estas demando pri gusto — sed ĝi devas esti facile kaj klare elparolebla kaj per tio klare komprenebla. Ankaŭ en sonkombinado oni devas obei la principon de internacieco: eviti tiujn sonojn, kiuj por la plimulto estas malfacile prononcataj. Oni ekz. devas eviti en novaj vortoj ĥ kaj malfacilajn sonkombi-naĵojn kiel sc, kc, nkc, ksc, k.t.p. enerale du sinsekvaj kon-sonantoj estas malfacile elparoleblaj, kiam unu el ili estas
 
 ”kunmetita” konsonanto (c, ĉ, ĝ, ĵ, ŝ), ekz. la oficiala budĝeto estas malfacila, pli bona estus buĝeto.
 
@@ -450,12 +448,8 @@ Kiam oni havas la taskon elekti la plej bonan vortformon por esprimota ideo, oni
 
 Ni deziras esprimi en esperanto internacian vorton ”Funktionalisme”. Proponeblaj formoj: funkcionalismo, funkciismo.
 
-[3]* Funkcionalismo estas la plej internacia formo — senpe-re komprenata de la plimulto: ĝi estas konforma al la principo de internacieco. Funkciismo konformas al la principo de koncizo kaj — ĉar kunmetita el oficialaj vortradikoj — al la principo de vortara ekonomio. Tamen oni vidas tre ofte la unu-
-
+[3]* Funkcionalismo estas la plej internacia formo — senpe-re komprenata de la plimulto: ĝi estas konforma al la principo de internacieco. Funkciismo konformas al la principo de koncizo kaj — ĉar kunmetita el oficialaj vortradikoj — al la principo de vortara ekonomio. Tamen oni vidas tre ofte la unuan formon kaj similajn formojn, ekz. racionalismo anstataŭ raciismo, naturalismo anstataŭ naturismo, pacifismo anstataŭ pacismo k.t.p., ĉar ili estas pli internaciaj — pli multe laŭ la kutimo, sed espereble tiaj pezaj formoj malaperos.
 * La enparentezigitaj ciferoj markas la ekzemplojn montrante al grafikaĵo sur pĝ. 52.
-
-
-an formon kaj similajn formojn, ekz. racionalismo anstataŭ raciismo, naturalismo anstataŭ naturismo, pacifismo anstataŭ pacismo k.t.p., ĉar ili estas pli internaciaj — pli multe laŭ la kutimo, sed espereble tiaj pezaj formoj malaperos.
 
 Ni deziras esperantigi la internacian esprimon sexual education (angla). Proponeblaj formoj: seksuala edukacio, seksa eduko.
 
@@ -488,7 +482,7 @@ La francida esperanta vorto aŭtobuso estas kunmetita stumpvorto (kontaminacio) 
 
 (mobil) + (omni)bus = autobus. En tiu rilato estas interesa la dana omnibil kunmetita el elementoj el la samaj du vortoj laŭ analoga proceso: omni(bus) + (automo)bil = omnibil. Tiu vorto havas la saman signifon kiel la esperanta aŭtobuso.
 
-Oni precipe post la milito artefaris amason da tiaj kontaminacioj, per kiuj oni precipe en revoluciaj rondoj raciigas la lingvon: Komintern (Kommunistische Internationale), Agit-prop (Agitation & Propaganda), Inprekor (Internationaler Presse Korrespondent), Kol˛oz (rusa: kollektivnoje hosjajstvo, kolektiva mastrumo) k.t.p. k.t.p.
+Oni precipe post la milito artefaris amason da tiaj kontaminacioj, per kiuj oni precipe en revoluciaj rondoj raciigas la lingvon: Komintern (Kommunistische Internationale), Agit-prop (Agitation & Propaganda), Inprekor (Internationaler Presse Korrespondent), Kolĥoz (rusa: kollektivnoje hosjajstvo, kolektiva mastrumo) k.t.p. k.t.p.
 
 En esperanto oni certe devas prudente sekvi tiun emon al
 
@@ -519,9 +513,9 @@ la litervortoj, ekz. U.S.A., U.S.S.R., S.A.T., U.E.A., T.E.K.A., L.E.A., P.K., K
 
 atento pri la principo de internacieco venkis super tiu pri la principo de bonsoneco.
 
-Cetere oni emas konforme al tiu lasta principo forigi el la vortoj la malfacile elparoleblan ˛. Verax proponas kiom eble plej grandan uzadon de k anstataŭ ˛: kemio (ęmio), koruso
+Cetere oni emas konforme al tiu lasta principo forigi el la vortoj la malfacile elparoleblan ĥ. Verax proponas kiom eble plej grandan uzadon de k anstataŭ ĥ: kemio (ĥmio), koruso
 
-(˛oro) k.t.p. La evoluo anstataŭigis ar˛itekto, te˛niko, psi˛ologio, ˛ino kaj multajn aliajn formojn uzatajn antaŭ 20 jaroj per simplaj arkitekto, tekniko, psikologio, ĉino k.t.p.
+(ĥoro) k.t.p. La evoluo anstataŭigis arĥitekto, teĥniko, psiĥologio, ĥino kaj multajn aliajn formojn uzatajn antaŭ 20 jaroj per simplaj arkitekto, tekniko, psikologio, ĉino k.t.p.
 
 Interesaj el kritike analiza vidpunkto estas tiuj vortoj, pri kiuj oni hezitas uzante du formojn el diversaj lingvofontoj havantajn la saman sencon. Ili bone ilustras la malfacilojn en la elekto de la plej taŭga formo por nova vorto. Jen kelkaj ekzemploj: oni uzas tempesto apud ŝtormo, kaki apud feki, prelego apud lekcio, aceto apud vinagro, skorio apud ŝlako, trabanto apud satelito, strando apud plaĝo, apologo apud fablo, diareo apud lakso, skuno* apud goeleto.
 
@@ -751,16 +745,12 @@ Dum la lastaj jaroj disvastiĝis la uzado de la internacia fi-naĵo — io por l
 
 Koncerne al la landnoma problemo meritas ripeton tiu
 
-propono, kiun faris P. Christaller jam en 1914 pri apostrofa-
-
+propono, kiun faris P. Christaller jam en 1914 pri apostrofado de landaj nomoj: Germanujo > German’jo, Belgujo > Belg’jo, per kio oni forigante u havus akcenton laŭ la naciaj kutimoj (konformiĝante al la principo de internacieco), kaj per kio oni samtempe en multaj landnomoj povus eviti la akcentadon de
 * Tiun formon mi lastfoje vidis en »Argentina Esperantisto« Julio-Aŭg. 1932. Verŝajne ĝi aperis en esperanto ĉefe pro influo de la franca vorto necrologie.
-
-
-do de landaj nomoj: Germanujo > German’jo, Belgujo > Belg’jo, per kio oni forigante u havus akcenton laŭ la naciaj kutimoj (konformiĝante al la principo de internacieco), kaj per kio oni samtempe en multaj landnomoj povus eviti la akcentadon de
 
 i, kiu por multaj estas malagrabla.
 
-Analoga kun iisto ni trovas la finaĵon ikisto en kelkaj oficialaj vortoj, pri kiuj plendas P. Stojan (1925):”gimnastikisto, beletristikisto, meąnikisto, botanikisto, numismatikisto, … anstataŭ raciaj gimnasto, beletristo, meąnisto, botanisto, numis-matisto (fakoj). Ja ni havas jam parojn simetriajn — simbolo simboliko, lingvisto lingvistiko, retoro retoriko, poeto poetiko, skolasto skolastiko, stilisto stilistiko, k.a.”.
+Analoga kun iisto ni trovas la finaĵon ikisto en kelkaj oficialaj vortoj, pri kiuj plendas P. Stojan (1925):”gimnastikisto, beletristikisto, meĥnikisto, botanikisto, numismatikisto, … anstataŭ raciaj gimnasto, beletristo, meĥnisto, botanisto, numis-matisto (fakoj). Ja ni havas jam parojn simetriajn — simbolo simboliko, lingvisto lingvistiko, retoro retoriko, poeto poetiko, skolasto skolastiko, stilisto stilistiko, k.a.”.
 
 En multaj kazoj ni povas fari eĉ pli simplajn formojn ol la supre menciitajn: beletr(istik)isto > beletro, estet(ik)isto > este-to, gramat(ik)isto > gramato, matemat(ik)isto > matemato, numismat(ik)isto > numismato respondajn al oficialaj retoro, akrobato, kaj proponitaj gimnasto, skolasto.
 
@@ -781,7 +771,7 @@ Konsiderante -ik’ kaj -i’ kiel esperantajn sufiksojn ni povas distingi du ka
 
 a) ik’: gimnasto, matemato, botano, oratoro.
 
-b) i’: alęmo, terapo (kuracisto), stratego, diplomato,
+b) i’: alĥmo, terapo (kuracisto), stratego, diplomato,
 
 monarko, kirurgo, filozofo, stenografo, astronomo,
 
@@ -793,9 +783,9 @@ fako esprimata per:
 
 a) ik’: lingvo, ĵurnalo per kiuj oni havus lingviko kaj
 
-lingvisto, ĵurnaliko kaj ĵurnalisto. (Pri vortoj kiel fiziko, meąniko, optiko, tekniko oni povas dubi ĉu aparte-nigi ilin al tiu ĉi kategorio, kio pravigus la simplajn
+lingvisto, ĵurnaliko kaj ĵurnalisto. (Pri vortoj kiel fiziko, meĥniko, optiko, tekniko oni povas dubi ĉu aparte-nigi ilin al tiu ĉi kategorio, kio pravigus la simplajn
 
-fizisto, meąnisto, optisto, teknisto, aŭ ĉu severe
+fizisto, meĥnisto, optisto, teknisto, aŭ ĉu severe
 
 konsideri ilin kiel nerompeblajn radikojn).
 

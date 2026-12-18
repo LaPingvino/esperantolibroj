@@ -108,7 +108,7 @@ scivolis, kion alian mi havas; min turnis al epilepsio — trovis, kiel mi atend
 
 kazo, decidis ĝin esplori ĝisfunde kaj reiris al la komenco de la alfabeto, — legis pri astmo, kaj sciis, ke mi jam suferas la unuajn atakojn de la malsano, kaj ke la akuta stadio komenciĝos post ĉirkaŭ du semajnoj. Kun pli trankvila koro, mi trovis, ke mi havas albuminurion nur en modifita formo kaj ke,
 
-rilate al tio, ankoraŭ jarojn mi povos vivi. ˘oleron mi havas, kun akutaj komplikaĵoj; ŝajnis, ke kun difterio mi naskiĝis.
+rilate al tio, ankoraŭ jarojn mi povos vivi. Ĥoleron mi havas, kun akutaj komplikaĵoj; ŝajnis, ke kun difterio mi naskiĝis.
 
 ĉion skribitan sub la dudek ses literoj de nia alfabeto mi pene kaj konscience tralegis, kaj la sola malsano, pri kiu mi povis konkludi, ke mi ĝin ne havas, estis tropika febro.
 
@@ -127,9 +127,7 @@ Mi sidis kaj meditis. Kia interesa kazo mi estas, mi pensis,
 
 el medicina vidpunkto, kia valora akiraĵo mi estus por la studentoj! Ne necesus al la studentoj trairi la malsanulejojn, se ili havus min. Ili bezonus nur iri ĉirkaŭ mi kaj post tio ili povus akiri la diplomon.
 
-Poste mi scivolis pri tio, kiom longe mi povos vivi. Mi provis esplori min mem. Mi palpis la pulson. Unue neniun pulson mi povis palpi. Poste, tute subite, ĝi ŝajnis ekiri. Mi eltiris mian poŝhorloĝon kaj kontrolis la pulsobatadon. Mi kalkulis, ke ĝi batas cent kvardek sep fojojn ĉiuminute. Mi pro-
-
-vis palpi la koron. Mi ne povis palpi la koron. i ĉesis bati. Mi estis certa, ke ĝi ekzistis en mi la tutan tempon, kaj ke ĝi devas ankaŭ bati, tamen mi ne povis klarigi la aferon. Mi frapetis mian tutan antaŭaĵon, de tio, kion mi nomas mia talio, ĝis la kapo kaj eĉ iomete ĉirkaŭ ambaŭ flankoj kaj iom supren
+Poste mi scivolis pri tio, kiom longe mi povos vivi. Mi provis esplori min mem. Mi palpis la pulson. Unue neniun pulson mi povis palpi. Poste, tute subite, ĝi ŝajnis ekiri. Mi eltiris mian poŝhorloĝon kaj kontrolis la pulsobatadon. Mi kalkulis, ke ĝi batas cent kvardek sep fojojn ĉiuminute. Mi provis palpi la koron. Mi ne povis palpi la koron. i ĉesis bati. Mi estis certa, ke ĝi ekzistis en mi la tutan tempon, kaj ke ĝi devas ankaŭ bati, tamen mi ne povis klarigi la aferon. Mi frapetis mian tutan antaŭaĵon, de tio, kion mi nomas mia talio, ĝis la kapo kaj eĉ iomete ĉirkaŭ ambaŭ flankoj kaj iom supren
 
 sur mia dorso. Sed nenion mi povis palpi nek aŭdi. Mi provis rigardi la langon. Mi elpuŝis ĝin, kiom ĝi estis eligebla, kaj mi fermis unu okulon kaj provis ĝin esplori per la alia. Nur la pinton mi povis vidi, kaj la sola profito, kiun mi havis de tio estis, ke mi sentis pli certe ol antaŭe, ke mi havas skarlatinon.
 
@@ -987,7 +985,7 @@ kolektas kaj metas plej supre, oni akrigas la rokojn kaj kovras la pintojn per i
 
 tra ses coloj da akvo. Kiam fine mi atingas la maron, ĝi ondegas kaj eĉ insultas.
 
-Ondego min kaptas kaj ĵetas kiel eble plej forte sidiĝi rekte sur rokon metitan tien por mi. Antaŭ ol mi dirus ”˘o! U˛!”
+Ondego min kaptas kaj ĵetas kiel eble plej forte sidiĝi rekte sur rokon metitan tien por mi. Antaŭ ol mi dirus ”Ĥo! Uĥ!”
 
 kaj ektrovus, kio okazis, la ondego revenas kaj min portas al
 
@@ -1255,7 +1253,7 @@ La hotela kalkulo sumiĝis je dek kvin gvineoj kaj mia amiko, ĉion enkalkulinte
 
 ŝilingojn kaj ses pencojn por funto. Li diris, ke pecon da fro-maĝo li tre ŝatas, sed ke liaj rimedoj ne permesas je tioma
 
-kosto; tial li decidis forigi ilin. Li ĵetis ilin en la kanalon; sed li devis fiŝkapti ilin, ĉar plendis la boatistoj. Ili diris, ke la odoro preskaŭ svenigis ilin. Post tio li kunportis ilin en malluma nokto kaj lasis ilin en la paroą kadavrejo. Sed la mortenketisto ilin malkovris kaj faris grandan bruon.
+kosto; tial li decidis forigi ilin. Li ĵetis ilin en la kanalon; sed li devis fiŝkapti ilin, ĉar plendis la boatistoj. Ili diris, ke la odoro preskaŭ svenigis ilin. Post tio li kunportis ilin en malluma nokto kaj lasis ilin en la paroĥ kadavrejo. Sed la mortenketisto ilin malkovris kaj faris grandan bruon.
 
 Li diris, ke oni komplotas senigi lin de la vivrimedoj vekante la kadavrojn.
 
@@ -1981,7 +1979,7 @@ lun jaron oni anestezis la kompatindan knabon kaj eltiris
 
 pro dentodoloro, kiu tamen poste fariĝis neŭralgio kaj oreldoloro. Li neniam estis sen malvarmumo, krom unufoje dum
 
-naŭ semajnoj, kiam li havis skarlatinon; li ĉiam havis frostabscesojn. Dum la granda ˛olera paniko de 1871, nia najbararo estis rimarkinde ŝirmita kontraŭ la malsano. Estis konata nur unu kazo en la tuta paro˛o: tiu kazo estis la juna Stivvings.
+naŭ semajnoj, kiam li havis skarlatinon; li ĉiam havis frostabscesojn. Dum la granda ĥolera paniko de 1871, nia najbararo estis rimarkinde ŝirmita kontraŭ la malsano. Estis konata nur unu kazo en la tuta paroĥo: tiu kazo estis la juna Stivvings.
 
 Kiam li estis malsana, li devis resti en la lito kaj manĝi kokidaĵon kaj laktovaĵojn kaj varmejajn vinberojn; kuŝante tie,
 
@@ -2101,7 +2099,7 @@ Sed mi supozas, ke ĝi ne vere plaĉus al mi, se mi fakte loĝus tie. i estus tr
 
 kiam via lampo ĵetus nenaturajn ombrojn sur la panelitajn
 
-murojn, kaj la e˛o de malproksimaj piedoj sonus tra la malnovaj ŝtonaj koridoroj, jen ili alproksimiĝus, jen formortus,
+murojn, kaj la eĥo de malproksimaj piedoj sonus tra la malnovaj ŝtonaj koridoroj, jen ili alproksimiĝus, jen formortus,
 
 kaj ĉie estus mortsimila silento, krom la batado de la propra
 
@@ -2760,7 +2758,7 @@ Kaj nun mi estas estro de l’ŝiparo de l’reĝin’.”
 Nu, nun la rekantaĵon — ĝi estas la du lastaj versoj ripetataj, vi scias.
 
 
-Komuna ˛oro:
+Komuna ĥoro:
 
 ”Kaj diddlediddlediddlediddlediddlediddledin,
 
@@ -3036,9 +3034,7 @@ en la mezo, ĝin faldis kaj zorge demetis en la fundon de la
 
 boato. Harris ĝin levis science kaj enmetis en la manon de
 
-Georgo. Georgo ĝin prenis firme, tenis ĝin for de si kaj komencis ĝin malvolvi kvazaŭ li demetus vindaĵon de nove naskita infano; antaŭ ol li malvolvis dek metrojn, ĝi jam pli similis malbone faritan pordtapiŝeton ol ion alian. Tiel ĉiam es-
-
-tas kaj la samo ĉiam okazas kun ĝi. La viro sur la bordo, kiu
+Georgo. Georgo ĝin prenis firme, tenis ĝin for de si kaj komencis ĝin malvolvi kvazaŭ li demetus vindaĵon de nove naskita infano; antaŭ ol li malvolvis dek metrojn, ĝi jam pli similis malbone faritan pordtapiŝeton ol ion alian. Tiel ĉiam estas kaj la samo ĉiam okazas kun ĝi. La viro sur la bordo, kiu
 
 penas ĝin malimpliki, pensas, ke la tuta kulpo apartenas al la viro, kiu ĝin volvis; kiam riverulo pensas ion, li eldiras tion.
 
@@ -3138,9 +3134,7 @@ La junulino kiel unua revenis el sia surpriziĝo, kaj reveninte, ŝi interplekti
 
 Georgo respondis, ke li ne scias.
 
-Alian ekzemplon de danĝera manko de simpatio inter trenanto kaj trenato vidis Georgo kaj mi foje apud Walton. Okazis tie, kie la bordvojeto grade deklivas malsupren ĝis la akvo, dum ni tendumis sur la kontraŭa bordo kaj observis la mondon ĝenerale, ke baldaŭ aperis malgranda boato trenata rapidege tra la akvo de forta boatĉevalo, sur kiu sidis tre mal-
-
-granda knabo. En la boato kvin viroj kuŝis dise en revemaj kaj ripozemaj pozoj; precipe la direktanto havis trankvilan aspekton.
+Alian ekzemplon de danĝera manko de simpatio inter trenanto kaj trenato vidis Georgo kaj mi foje apud Walton. Okazis tie, kie la bordvojeto grade deklivas malsupren ĝis la akvo, dum ni tendumis sur la kontraŭa bordo kaj observis la mondon ĝenerale, ke baldaŭ aperis malgranda boato trenata rapidege tra la akvo de forta boatĉevalo, sur kiu sidis tre malgranda knabo. En la boato kvin viroj kuŝis dise en revemaj kaj ripozemaj pozoj; precipe la direktanto havis trankvilan aspekton.
 
 —Mi ŝatus vidi lin tiri la malĝustan ŝnuron, — murmuretis Georgo, dum ili preterpasis. uste en tiu momento li tion
 
@@ -3359,7 +3353,7 @@ beni ilin; sed la rivereto fluis tro forte por permesi tion, mi do devis kontent
 
 Mil fojojn mi dankis ilin kaj diris, ke estas belega nokto, ni deziris al ili bonan vojaĝon kaj mi kredas, ke mi invitis ilin ĉiujn veni pasigi semajnon kun mi, kaj mia kuzino diris, ke ŝia
 
-patrino tre ĝojos vidi ilin. Ni kantis la ”˘oron de la soldatoj”
+patrino tre ĝojos vidi ilin. Ni kantis la ”Ĥoron de la soldatoj”
 
 el Faŭsto kaj malgraŭ ĉio alvenis hejmen ĝustatempe por la
 
@@ -3675,7 +3669,7 @@ kvietan teron sola kun la steloj. ŝajnis, ke en la silento kaj trankvilo, dum n
 Ili estigas en ni solenan respektegon, ĉi tiuj strangaj steloj, tiel malvarmaj, tiel klaraj. Ni estas kiel infanoj, kies malgrandaj piedoj erarvagis en malhele lumigatan templon de la dio,
 
 
-kiun adori oni instruis al ili, sed kiun ili ne konas; starante tie, kie la eąnta kupolo etendiĝas trans la longa perspektivo de
+kiun adori oni instruis al ili, sed kiun ili ne konas; starante tie, kie la eĥnta kupolo etendiĝas trans la longa perspektivo de
 
 la ombra lumo, ni rigardas supren, duone esperante, duone
 
@@ -3866,10 +3860,7 @@ Ni sidis ĉirkaŭvolvitaj per niaj lankovriloj, dum Georgo rakontis al mi ĉi ti
 
 de la alkroĉilo, kie li estas, kaj li subite rektiĝis kaj ĵetis tra la boato Montmorency, kiu dormis la dormon de la justulo me-ze sur lia brusto.
 
-Tiam ni levis la kanvason, kaj ĉiuj kvar ŝovis la kapon super la boatrandon, rigardis la akvon kaj frostotremis. Nia intenco en la antaŭa nokto estis, ke ni leviĝos frue en la mateno, forĵetos niajn lankovrilojn kaj ŝalojn kaj, forŝovinte la kanvason, nin ĵetos kun ĝojokrio en la akvon kaj plezuros en Ion-
-
-
-ga dolĉega naĝo. Nun, kiam la mateno jam venis, la ideo iel
+Tiam ni levis la kanvason, kaj ĉiuj kvar ŝovis la kapon super la boatrandon, rigardis la akvon kaj frostotremis. Nia intenco en la antaŭa nokto estis, ke ni leviĝos frue en la mateno, forĵetos niajn lankovrilojn kaj ŝalojn kaj, forŝovinte la kanvason, nin ĵetos kun ĝojokrio en la akvon kaj plezuros en Ionga dolĉega naĝo. Nun, kiam la mateno jam venis, la ideo iel
 
 ŝajnis malpli alloga. La akvo aspektis malseka kaj frosta: la
 
@@ -3949,7 +3940,7 @@ povis. Georgo kelkfoje malrapidege komprenas ŝercon.
 Harris proponis, ke ni havu kirle kuiritajn ovojn por matenmanĝo. Li diris, ke li kuiros ilin. ŝajnis, laŭ lia rakonto, ke li estas tre sperta pri preparado de kirle kuiritaj ovoj. Li ofte
 
 
-faras ilin ĉe piknikoj kaj kiam li estas sur la maro en ja˛toj. Li eĉ fariĝis fama pro ili. Homoj unufoje gustintaj liajn kirle kuiritajn ovojn, tiel ni komprenis el liaj vortoj, poste neniam deziras alian manĝon, sed malfortikiĝas kaj mortas, se ili ne povas ricevi ilin.
+faras ilin ĉe piknikoj kaj kiam li estas sur la maro en jaĥtoj. Li eĉ fariĝis fama pro ili. Homoj unufoje gustintaj liajn kirle kuiritajn ovojn, tiel ni komprenis el liaj vortoj, poste neniam deziras alian manĝon, sed malfortikiĝas kaj mortas, se ili ne povas ricevi ilin.
 
 Dum ni auskultis lin tiel parolanta pri ili, dolĉe ŝmiriĝis niaj lipoj kaj ni portis al li la forneton kaj la paton kaj ĉiujn ovojn, kiuj ne frakasiĝis kaj invadis ĉion en la korbego, kaj petis lmenci.
 
@@ -4000,7 +3991,7 @@ kiu estis ĝin profunde studinta.
 
 Estas bela somera mateno, — sunplena, milda, kaj kvieta.
 
-Tamen tra la aero kuras la vibrado de alprokisimiĝantaj taskoj. Reĝo Johano dormis en Duncroft House, kaj la tutan antaŭan tagon en la urbeto Staines e˛is la tintego de armitaj viroj kaj klakado de grandaj ĉevaloj sur ĝiaj malglataj ŝtonoj, la krioj de kapitanoj, la minacaj blasfemoj, malafablaj ŝercoj de barbhavaj pafarkistoj, halebardistoj, pikarmilistoj kaj fremdaj lancistoj parolantaj stranglingve.
+Tamen tra la aero kuras la vibrado de alprokisimiĝantaj taskoj. Reĝo Johano dormis en Duncroft House, kaj la tutan antaŭan tagon en la urbeto Staines eĥis la tintego de armitaj viroj kaj klakado de grandaj ĉevaloj sur ĝiaj malglataj ŝtonoj, la krioj de kapitanoj, la minacaj blasfemoj, malafablaj ŝercoj de barbhavaj pafarkistoj, halebardistoj, pikarmilistoj kaj fremdaj lancistoj parolantaj stranglingve.
 
 Jam rajde eniris gaje vestitaj rotoj de kavaliroj kaj eskviroj, tute malpuraj de la vojaĝo kaj polvokovritaj. La tutan vesperon la pordoj de la timemaj urbanoj devis esti rapide malfermataj por enlasi arojn de krudaj soldatoj, por kiuj oni devis
 
@@ -4124,9 +4115,7 @@ Ni iris al la Magna Carta-insulo kaj rigardis la ŝtonon, kiu
 
 staras tie en la dometo kaj sur kiu laŭdire la granda ĉarto estis subskribita; tamen pri tio, ĉu ĝi vere estis subsikribita tie, aŭ, kiel aliaj diras, sur la alia bordo ĉe Runningmede, mi ne volas diri ion definitivan. Koncerne mian propran opinion, tamen, mi emas taksi alte la popularan insulo-teorion. Certe, se mi estus unu el la tiamaj baronoj, mi insiste konsilus al miaj kunuloj, ke tian elturniĝeman individuon, kia estis reĝo Johano, ili irigu sur la insulon, kie estis malpli da ebleco por sur-prizatakoj kaj ruzaĵoj.
 
-Ruino de malnova abatejo troviĝas sur la bieno de Ankerwyke House, kiu estas proksima al Piknika Pinto, kaj oni diras, ke en la proksimeco de la bieno de ĉi tiu malnova abatejo Henriko VIII atendis kaj renkontis Anne BoIeyn. Li ŝin ren-kontadis ankaŭ ĉe Hever Castle en la graflando Kent kaj ankaŭ ie apud St. Albans. Por la popolo de Anglujo en tiu tem-
-
-po sendube estis malfacile trovi lokon, kie ĉi tiuj senpripensaj gejunuloj ne amindumis.
+Ruino de malnova abatejo troviĝas sur la bieno de Ankerwyke House, kiu estas proksima al Piknika Pinto, kaj oni diras, ke en la proksimeco de la bieno de ĉi tiu malnova abatejo Henriko VIII atendis kaj renkontis Anne BoIeyn. Li ŝin ren-kontadis ankaŭ ĉe Hever Castle en la graflando Kent kaj ankaŭ ie apud St. Albans. Por la popolo de Anglujo en tiu tempo sendube estis malfacile trovi lokon, kie ĉi tiuj senpripensaj gejunuloj ne amindumis.
 
 ĉu vi iam loĝis en domo, kie troviĝas amindumantaj geamantoj? Tio estas ĝenega. Vi deziras sidi en la salono kaj tien vi iras. Malfermante la pordon, vi aŭdas bruon, kiel se iu memoras ion, kaj tiam vi eniras, Emily staras ĉe la fenestro, ab-sorbe atentanta la kontraŭan flankon de la strato, kaj ĉe la
 
@@ -4557,9 +4546,7 @@ kun tiu prameto, kie fiŝkaptis tiuj tri maljunuloj. Unue ni ne sciis, kio okazi
 ni venis en la proksimecon de homaj estaĵoj, kaj ke ĉi tiuj estas koleraj kaj malkontentaj.
 
 
-Harris mallevis la velon kaj tiam ni vidis, kio okazis. Tiuj tri maljunajn sinjorojn ni estis faligintaj de iliaj seĝoj en ĝeneralan amason sur la fundo de la prameto, kaj nun ili malrapide kaj pene sin apartigis unu de la alla kaj deprenis de si fiŝojn; dum ili laboris, ili malbenis nin — ne per ordinara supraĵa malbenado, sed per longaj, zorge elpensitaj, ĉionam-
-
-pleksaj malbenoj, kiuj havis rilaton al nia tuta vivo kaj foriris en la malproksiman estontecon, entenis ĉiujn niajn parencojn
+Harris mallevis la velon kaj tiam ni vidis, kio okazis. Tiuj tri maljunajn sinjorojn ni estis faligintaj de iliaj seĝoj en ĝeneralan amason sur la fundo de la prameto, kaj nun ili malrapide kaj pene sin apartigis unu de la alla kaj deprenis de si fiŝojn; dum ili laboris, ili malbenis nin — ne per ordinara supraĵa malbenado, sed per longaj, zorge elpensitaj, ĉionampleksaj malbenoj, kiuj havis rilaton al nia tuta vivo kaj foriris en la malproksiman estontecon, entenis ĉiujn niajn parencojn
 
 kaj ampleksis ĉion rilatantan al ni — bonaj, solidaj malbenoj.
 
@@ -4580,7 +4567,7 @@ en ”Krono”.
 
 ĉapitro XIII
 
-Marlow — La Bisham-abatejo — La mona˛oj de Medmenham
+Marlow — La Bisham-abatejo — La monaĥoj de Medmenham
 
 — Montmorency pensas, ke li murdos maljunan virkaton — Sed
 
@@ -4615,7 +4602,7 @@ estas viaj ombraj vidaĵoj! Kiel ĉarme falas de viaj susurantaj folioj la voĉo
 
 De Marlow ĝis Sonning estas ankoraŭ pli bele. La grandan
 
-malnovan Bisham-abatejon, inter kies ŝtonaj muroj iam e˛is
+malnovan Bisham-abatejon, inter kies ŝtonaj muroj iam eĥis
 
 la krioj de la kavaliroj-templanoj, kaj kiu mallonge estis la
 
@@ -4657,13 +4644,13 @@ estas Dan-kampo, kie la invadantaj danoj iam starigis tendaron, dum sia marŝo a
 
 nestanta en ĉarma angulo de la rivereto, troviĝas la restaĵo de la abatejo de Medmenham.
 
-La konataj mona˛oj de Medmenham, aŭ la ”Inferfajra klubo”, kiel oni kutimis nomi ilin, kaj inter kiuj la famaĉa Wilkes estis ano, estis fratularo, kies devizo estis ”Faru laŭplaĉe” kaj tiu invito ankoraŭ staras super la ruiniĝinta portalo de la abatejo. Multajn jarojn antaŭ la fondo de tiu falsa abatejo, kun
+La konataj monaĥoj de Medmenham, aŭ la ”Inferfajra klubo”, kiel oni kutimis nomi ilin, kaj inter kiuj la famaĉa Wilkes estis ano, estis fratularo, kies devizo estis ”Faru laŭplaĉe” kaj tiu invito ankoraŭ staras super la ruiniĝinta portalo de la abatejo. Multajn jarojn antaŭ la fondo de tiu falsa abatejo, kun
 
-ĝia kongregiacio de senrespektaj ŝercistoj, staris sur tiu sama loko monaęjo de pli severa speco, kies mona˛oj estis tipo
+ĝia kongregiacio de senrespektaj ŝercistoj, staris sur tiu sama loko monaĥjo de pli severa speco, kies monaĥoj estis tipo
 
 iom malsimila al la festantoj, kiuj sekvis ilin kvincent jarojn poste.
 
-La cistercianaj mona˛oj, kies monaęjo staris tie en la dektria jarcento, ne portis aliajn vestojn ol krudajn tunikojn kaj kapuĉojn, kaj nek manĝis viandon nek fiŝon nek ovojn. Ili
+La cistercianaj monaĥoj, kies monaĥjo staris tie en la dektria jarcento, ne portis aliajn vestojn ol krudajn tunikojn kaj kapuĉojn, kaj nek manĝis viandon nek fiŝon nek ovojn. Ili
 
 kuŝis sur pajlo kaj leviĝis je noktomezo por la meso. La tagon ili pasigis laborante, legante kaj preĝante; super ilia tuta vivo regis silento kvazaŭ morta, ĉar neniu parolis.
 
@@ -4703,9 +4690,7 @@ rimarkeblan plibonigon en la tumultemo de la vulphunda
 
 naturo.,
 
-Mi memoras, ke mi iun tagon estis en la vestiblo de la Haymarket-magazeno, kaj tute ĉirkaŭ mi estis hundoj, atendantaj la revenon de siaj posedantoj, kiuj butikumis interne. Estis tie dogo, unu-du ŝafhundoj kaj hundo sanktbernarda, kel-
-
-kaj reporthundoj kaj novlandaj hundoj, aprohundo, franca
+Mi memoras, ke mi iun tagon estis en la vestiblo de la Haymarket-magazeno, kaj tute ĉirkaŭ mi estis hundoj, atendantaj la revenon de siaj posedantoj, kiuj butikumis interne. Estis tie dogo, unu-du ŝafhundoj kaj hundo sanktbernarda, kelkaj reporthundoj kaj novlandaj hundoj, aprohundo, franca
 
 pudelo kun multe da haroj ĉirkaŭ la kapo, sed fava ĉirkaŭ la
 
@@ -4746,7 +4731,7 @@ La tuta vestiblo fariĝis perfekta pandemonio kaj la bruego
 
 estis terura. La homoj kolektiĝis ekstere en Haymarket kaj
 
-demandis, ĉu estas paroą kunsido; aŭ se ne, kiu estas murdata kaj kial? Alvenis viroj kun stangoj kaj ŝnuroj kaj penis
+demandis, ĉu estas paroĥ kunsido; aŭ se ne, kiu estas murdata kaj kial? Alvenis viroj kun stangoj kaj ŝnuroj kaj penis
 
 apartigi la hundojn, kaj oni venigis policanojn.
 
@@ -4958,7 +4943,7 @@ Maljunaj sinjorinoj, ne alkutimiĝintaj al la rivero, ĉiam timetas la vaporŝal
 
 Staines al Windsor — etendaĵo de akvo, kie eksterordinare
 
-abundas ĉi tiuj meąnikaj monstraĵoj — kun grupo enhavanta tri sinjorinojn de tiu speco. Estis tre ekscite. ĉe la unua vido de ĉiu vaporŝalupo, kiu videbliĝis, ili nepre albordiĝis kaj sidiĝis sur la bordo, ĝis ĝi denove malaperis el la vido. Ili diris, ke ili tre bedaŭras, tamen al la propra familio ili havas la devon ne meti sin en danĝeron.
+abundas ĉi tiuj meĥnikaj monstraĵoj — kun grupo enhavanta tri sinjorinojn de tiu speco. Estis tre ekscite. ĉe la unua vido de ĉiu vaporŝalupo, kiu videbliĝis, ili nepre albordiĝis kaj sidiĝis sur la bordo, ĝis ĝi denove malaperis el la vido. Ili diris, ke ili tre bedaŭras, tamen al la propra familio ili havas la devon ne meti sin en danĝeron.
 
 ĉe la Hamilton-kluzo ni trovis, ke mankas al ni akvo; ni do
 
@@ -5249,9 +5234,7 @@ ke li montros al ni, kio estas farebla, kiam temas pri kuirado ĉe la rivero, ka
 
 stufaĵon.
 
-Tio ŝajnis rava ideo. Georgo kolektis lignon kaj bruligis fajron, dum Harris kaj mi komencis senŝeligi terpomojn. Mi neniam estus kredinta, ke senŝeligado de terpomoj estas tia entrepreno. La laboro montriĝis la plej granda afero en sia spe-
-
-co, en kiun mi iam enmiksiĝis. Ni komencis gaje, mi povus
+Tio ŝajnis rava ideo. Georgo kolektis lignon kaj bruligis fajron, dum Harris kaj mi komencis senŝeligi terpomojn. Mi neniam estus kredinta, ke senŝeligado de terpomoj estas tia entrepreno. La laboro montriĝis la plej granda afero en sia speco, en kiun mi iam enmiksiĝis. Ni komencis gaje, mi povus
 
 diri frivole, sed nia korfacileco jam estis for antaŭ ol ni estis pretaj kun la unua terpomo. Ju pli ni senŝeligis, des pli da ŝelo ŝajne restis; kiam ni estis forigintaj la tutan ŝelon kaj eligin-taj ĉiujn okulojn, restis neniom da terpomo — almenaŭ nenio menciinda. Georgo alvenis kaj ĝin rigardis — ĝi havis
 

@@ -16,9 +16,9 @@ MILITO KONTRAŭ SALAMANDROJ
 
 **SALAMANDROJ**
 
-*El la ĉeą esperantigis*
+*El la ĉeĥ esperantigis*
 
-*Josef Vondrouôek*
+*Josef Vondrouŝek*
 
 
 *kun Miroslav Malovec*
@@ -35,7 +35,7 @@ MILITO KONTRAŭ SALAMANDROJ
 
 **6**
 
-1. La strangemo de kapitano van To˛
+1. La strangemo de kapitano van Toĥ
 
 
 2. Sinjoro Golombek kaj sinjoro Valenta
@@ -44,10 +44,10 @@ MILITO KONTRAŭ SALAMANDROJ
 3. G. H. Bondy kaj lia samlandano
 
 
-4. La komerca entrepreno de kapitano van To˛
+4. La komerca entrepreno de kapitano van Toĥ
 
 
-5. Kapitano J. van To˛ kaj liaj dresitaj saŭroj
+5. Kapitano J. van Toĥ kaj liaj dresitaj saŭroj
 
 
 6. Jakto en la laguno
@@ -62,7 +62,7 @@ MILITO KONTRAŭ SALAMANDROJ
 9. Andrew Scheuchzer
 
 
-10. Kermeso en Nové Straôecí
+10. Kermeso en Nové Straŝecí
 
 
 11. Pri homlacertoj
@@ -131,25 +131,25 @@ Libro unua
 *Andrias Scheuchzeri*
 
 
-***1. La strangemo de kapitano van To˛***
+***1. La strangemo de kapitano van Toĥ***
 
-Se vi serĉus la insuleton Tana Masa sur mapo, vi trovus ĝin ĝuste sur la ekvatoro, iom okcidente de Sumatro; sed se vi demandus la kapitanon J. van To˛ sur la ferdeko de la ŝipo Kandong Bandoeng, kio estas ĉi tiu Tana Masa, antaŭ kiu ĵus li ekankris, li sakrus tempeton kaj poste dirus al vi, ke ĝi estas la plej malpura truo en la tuta Sunda Insularo, ankoraŭ pli aĉa ol Tana Bala kaj minimume same damna kiel Pini aŭ Banjako; ke la sola, pardonu, homo tie vivanta — se ni ne inkluzivas la pe-dikulajn batakojn* — estas ebria komerca agento, hibrido duone kubuo kaj duone portugalo kaj ankoraŭ pli granda ŝtelisto, pagano kaj porkulo ol la tuta kubuo* kaj tuta blankulo sume; kaj se en la mondo estas io damna, tio estas do la damna vivo sur ĉi tiu damna Tana Masa, sinjoro. Post kio versimile vi demandus lin, kial do li mallevis ĉi tie la damnajn ankrojn, kvazaŭ li volus resti ĉi tie damnajn tri tagojn; kaj li incitite eksnufus kaj mur-murus ion en tiu senco, ke Kandong Bandoeng ne ŝipus ĉi tien nur pro la damna kopro aŭ palmoleo, ja mem-Batako — loĝanto de nordokcidenta Sumatro Kubuo — indiĝenaj kaj duonindiĝenaj gentgrupoj en Sumatro
+Se vi serĉus la insuleton Tana Masa sur mapo, vi trovus ĝin ĝuste sur la ekvatoro, iom okcidente de Sumatro; sed se vi demandus la kapitanon J. van Toĥ sur la ferdeko de la ŝipo Kandong Bandoeng, kio estas ĉi tiu Tana Masa, antaŭ kiu ĵus li ekankris, li sakrus tempeton kaj poste dirus al vi, ke ĝi estas la plej malpura truo en la tuta Sunda Insularo, ankoraŭ pli aĉa ol Tana Bala kaj minimume same damna kiel Pini aŭ Banjako; ke la sola, pardonu, homo tie vivanta — se ni ne inkluzivas la pe-dikulajn batakojn* — estas ebria komerca agento, hibrido duone kubuo kaj duone portugalo kaj ankoraŭ pli granda ŝtelisto, pagano kaj porkulo ol la tuta kubuo* kaj tuta blankulo sume; kaj se en la mondo estas io damna, tio estas do la damna vivo sur ĉi tiu damna Tana Masa, sinjoro. Post kio versimile vi demandus lin, kial do li mallevis ĉi tie la damnajn ankrojn, kvazaŭ li volus resti ĉi tie damnajn tri tagojn; kaj li incitite eksnufus kaj mur-murus ion en tiu senco, ke Kandong Bandoeng ne ŝipus ĉi tien nur pro la damna kopro aŭ palmoleo, ja mem-Batako — loĝanto de nordokcidenta Sumatro Kubuo — indiĝenaj kaj duonindiĝenaj gentgrupoj en Sumatro
 
 
 kompreneble, kaj cetere tio tute ne rilatas vin, sinjoro, mi havas miajn damnajn ordonojn, sinjoro, kaj estu tiel afabla, sinjoro, kaj vi atentu la vian. Kaj li sakrus tiel am-plekse kaj abunde, kiel decas al nejuna, sed tamen malgraŭ sia aĝo ankoraŭ vigla ŝipkapitano.
 
-Sed se anstataŭ maldiskretaj demandoj vi lasus kapitanon J. van To˛, ke li murmuretu kaj malbenu por si mem, vi povus ekscii multe pli. ĉu ne videblas je li, ke li bezonas senŝarĝiĝi? Nur lasu lin, lia ĉagreno mem trovos al si la vojon. ”Do rigardu, sinjoro,” ekvortigas la kapitano, ”tiuj uloj ĉe ni en Amsterdamo, la damnaj judoj, tie nepre venas al ideo, nu, pri perloj, homo, serĉu iajn perlojn. Onidire la homoj furoras nun pri perloj kaj tiel.” La kapitano indigne forkraĉas. ”Nu jes, investi la tintaĵon en perlojn! Jen sekvo de tio, ke vi homoj senĉese volas iajn militojn aŭ kion ajn. Timo pri mono, jen ĉio.
+Sed se anstataŭ maldiskretaj demandoj vi lasus kapitanon J. van Toĥ, ke li murmuretu kaj malbenu por si mem, vi povus ekscii multe pli. ĉu ne videblas je li, ke li bezonas senŝarĝiĝi? Nur lasu lin, lia ĉagreno mem trovos al si la vojon. ”Do rigardu, sinjoro,” ekvortigas la kapitano, ”tiuj uloj ĉe ni en Amsterdamo, la damnaj judoj, tie nepre venas al ideo, nu, pri perloj, homo, serĉu iajn perlojn. Onidire la homoj furoras nun pri perloj kaj tiel.” La kapitano indigne forkraĉas. ”Nu jes, investi la tintaĵon en perlojn! Jen sekvo de tio, ke vi homoj senĉese volas iajn militojn aŭ kion ajn. Timo pri mono, jen ĉio.
 
-Kaj tion oni nomas krizo, sinjoro.” Kapitano J. van To˛
+Kaj tion oni nomas krizo, sinjoro.” Kapitano J. van Toĥ
 
-iomete hezitas, ĉu priparoli kun vi naci-ekonomiajn problemojn; nun nome oni parolas pri nenio alia. Sed ĉi tie antaŭ Tana Masa estas por tio tro varme kaj pigre; kaj kapitano van To˛ mangestas kaj murmuretas: ”Facile dirite, perlojn! Sinjoro, en Cejlono oni elrabis ilin por kvin jaroj, en Formozo oni malpermesis la perloĉasadon.
+iomete hezitas, ĉu priparoli kun vi naci-ekonomiajn problemojn; nun nome oni parolas pri nenio alia. Sed ĉi tie antaŭ Tana Masa estas por tio tro varme kaj pigre; kaj kapitano van Toĥ mangestas kaj murmuretas: ”Facile dirite, perlojn! Sinjoro, en Cejlono oni elrabis ilin por kvin jaroj, en Formozo oni malpermesis la perloĉasadon.
 
-— Do, klopodu, kapitano van To˛, trovi novajn ĉasejojn.
+— Do, klopodu, kapitano van Toĥ, trovi novajn ĉasejojn.
 
-Navigu al la damnaj insuletoj, eble oni trovos ĉe ili tutajn arojn da konkoj —” La kapitano malestime trumpetas en la lazure bluan poŝtukon. ”Tiuj ratuloj en Eŭro-po imagas, ke ĉi tie ankoraŭ io troveblas, pri kio neniu scias! Jesuomaria, kiaj bovuloj! Bone, se ili ankaŭ ne volas, ke mi rigardu ĉi tie en la muzelojn de la batakoj, ĉu ili mungas perlojn. Novajn ĉasejojn! En Padango estas nova bordelo, tio jes, sed novaj ĉasejoj? Sinjoro, ĉi tie mi konas ĉiujn ĉi insulojn kiel mian pantalonon … de Cejlono ĝis la damna Cliperton Island… Se iu opinias trovi ĉi tie ankoraŭ ion, je kio oni povus profiti, do feliĉan vojaĝon, sinjoro! Tridek jarojn mi navigas ĉi tie, kaj nun tiuj imbeciloj volas de mi, ke ĉi tie mi ion malkov-ru!” Kapitano van To˛ preskaŭ sufokiĝas pro la ofenda postulo. ”Ili sendu ĉi tien iun flavbekulon, tiu malkovros al ili tiom, ke ili okulegos; sed postuli tion de iu, kiu konas tion ĉi tie kiel kapitano J. van To˛… volu rekoni tion, sinjoro. Tie en Eŭropo oni povus ankoraŭ ion malkovri; sed ĉi tie — ĉi tien ja venas homoj nur por priflari, kio estas forvorebla, kaj eĉ ne tion: kio estas aĉetebla kaj vendebla. Sinjoro, se entute en la tutaj damnaj tropik-landoj ankoraŭ estus io, kio valorus dubbeltje’n*, tiam staros ĉe tio tri agentoj kaj svingos per mungita poŝtu-ko je ŝipoj de sep ŝtatoj, por ke ili haltu. Tiel estas, sinjoro. Mi konas ĉion ĉi pli bone, ol la Ofico por Kolonioj de ŝia Reĝina Majesto, bonvolu pardoni.” Kapitano van To˛ pene venkas sian justan koleron, kion post iom lon-Dubbeltje — nederlanda monero
+Navigu al la damnaj insuletoj, eble oni trovos ĉe ili tutajn arojn da konkoj —” La kapitano malestime trumpetas en la lazure bluan poŝtukon. ”Tiuj ratuloj en Eŭro-po imagas, ke ĉi tie ankoraŭ io troveblas, pri kio neniu scias! Jesuomaria, kiaj bovuloj! Bone, se ili ankaŭ ne volas, ke mi rigardu ĉi tie en la muzelojn de la batakoj, ĉu ili mungas perlojn. Novajn ĉasejojn! En Padango estas nova bordelo, tio jes, sed novaj ĉasejoj? Sinjoro, ĉi tie mi konas ĉiujn ĉi insulojn kiel mian pantalonon … de Cejlono ĝis la damna Cliperton Island… Se iu opinias trovi ĉi tie ankoraŭ ion, je kio oni povus profiti, do feliĉan vojaĝon, sinjoro! Tridek jarojn mi navigas ĉi tie, kaj nun tiuj imbeciloj volas de mi, ke ĉi tie mi ion malkov-ru!” Kapitano van Toĥ preskaŭ sufokiĝas pro la ofenda postulo. ”Ili sendu ĉi tien iun flavbekulon, tiu malkovros al ili tiom, ke ili okulegos; sed postuli tion de iu, kiu konas tion ĉi tie kiel kapitano J. van Toĥ… volu rekoni tion, sinjoro. Tie en Eŭropo oni povus ankoraŭ ion malkovri; sed ĉi tie — ĉi tien ja venas homoj nur por priflari, kio estas forvorebla, kaj eĉ ne tion: kio estas aĉetebla kaj vendebla. Sinjoro, se entute en la tutaj damnaj tropik-landoj ankoraŭ estus io, kio valorus dubbeltje’n*, tiam staros ĉe tio tri agentoj kaj svingos per mungita poŝtu-ko je ŝipoj de sep ŝtatoj, por ke ili haltu. Tiel estas, sinjoro. Mi konas ĉion ĉi pli bone, ol la Ofico por Kolonioj de ŝia Reĝina Majesto, bonvolu pardoni.” Kapitano van Toĥ pene venkas sian justan koleron, kion post iom lon-Dubbeltje — nederlanda monero
 
 
-ga bruado li sukcesas. ”ĉu vi vidas tie la du friponajn pigrulojn? Ili estas perloĉasantoj el Cejlono, dio ne punu min, sinhalanoj, kiel la Eternulo ilin kreis; sed kial li faris tion, tion mi ne scias. ĉi tion nun mi veturigas kun mi, sinjoro, kaj se ie mi trovos parton da marbordo, sur kiu ne estas skribite Agency aŭ Bat’a* aŭ Doganejo, mi enlasas tion en la akvon, por ke tio serĉu konkojn. Tiu pli eta kanajlo subakviĝas eĉ okdek metrojn profunden; antaŭ nelonge apud la Princinsuloj li elakvigis el la profundo de naŭdek metroj krankon de kinematografo, sinjoro, sed perlojn, pa! Kia ideo! Sentaŭga aĉularo, tiuj sinhalanoj. Tian damnan laboron mi havas, sinjoro: fari, kvazaŭ mi aĉetas palmoleon, kaj dume serĉi novajn trovejojn de perlokonkoj. Eble ili ankaŭ volos, ke mi mal-kovru ian virgan teron, ĉu? Tio ja ne estas laboro por honesta komerca kapitano, sinjoro. J. van Toęstas neniu malbenita aventurulo, sinjoro. Ne, sinjoro.” Kaj tiel plu; la maro estas granda kaj la temp-oceano estas senlima; kraĉu en la maron, homo, kaj ĝi ne ŝaŭmiĝos, in-sultu vian sorton, kaj vi ne movos ĝin; kaj tiel post multaj preparoj kaj formalaĵoj fine okazas, ke la kapitano de la nederlanda ŝipo Kandong Bandoeng, J. van To˛, ĝemante kaj sakrante descendas en boaton, por elboatiĝi en ankaŭ kampongo* sur Tana Masa kaj trakti kun la Bat’a — la plej granda (iama) ĉeą ŝukonzerno, havanta filiojn preskaŭ en la tuta mondo
+ga bruado li sukcesas. ”ĉu vi vidas tie la du friponajn pigrulojn? Ili estas perloĉasantoj el Cejlono, dio ne punu min, sinhalanoj, kiel la Eternulo ilin kreis; sed kial li faris tion, tion mi ne scias. ĉi tion nun mi veturigas kun mi, sinjoro, kaj se ie mi trovos parton da marbordo, sur kiu ne estas skribite Agency aŭ Bat’a* aŭ Doganejo, mi enlasas tion en la akvon, por ke tio serĉu konkojn. Tiu pli eta kanajlo subakviĝas eĉ okdek metrojn profunden; antaŭ nelonge apud la Princinsuloj li elakvigis el la profundo de naŭdek metroj krankon de kinematografo, sinjoro, sed perlojn, pa! Kia ideo! Sentaŭga aĉularo, tiuj sinhalanoj. Tian damnan laboron mi havas, sinjoro: fari, kvazaŭ mi aĉetas palmoleon, kaj dume serĉi novajn trovejojn de perlokonkoj. Eble ili ankaŭ volos, ke mi mal-kovru ian virgan teron, ĉu? Tio ja ne estas laboro por honesta komerca kapitano, sinjoro. J. van Toĥstas neniu malbenita aventurulo, sinjoro. Ne, sinjoro.” Kaj tiel plu; la maro estas granda kaj la temp-oceano estas senlima; kraĉu en la maron, homo, kaj ĝi ne ŝaŭmiĝos, in-sultu vian sorton, kaj vi ne movos ĝin; kaj tiel post multaj preparoj kaj formalaĵoj fine okazas, ke la kapitano de la nederlanda ŝipo Kandong Bandoeng, J. van Toĥ, ĝemante kaj sakrante descendas en boaton, por elboatiĝi en ankaŭ kampongo* sur Tana Masa kaj trakti kun la Bat’a — la plej granda (iama) ĉeĥ ŝukonzerno, havanta filiojn preskaŭ en la tuta mondo
 
 Kampong — *(malaje)* malaja vilaĝo kun foiro
 
@@ -203,11 +203,11 @@ Mi estis revenanta boate de Kabo Harlemo … kaj subite antaŭ mi ĝi malmergis 
 
 Tio estas tapa.”
 
-Kapitano J. van To˛ turnis per la dikaj fingroj glason kun palmvino. ”Kaj ĉu vi ne estis ebria, nu? ĉu ne ebriaĉa?”
+Kapitano J. van Toĥ turnis per la dikaj fingroj glason kun palmvino. ”Kaj ĉu vi ne estis ebria, nu? ĉu ne ebriaĉa?”
 
 ”Jes, sinjoro. Alie mi ne remus tra tie. La batakoj ne ŝatas, se iu iam la … diablojn ĝenas.”
 
-Kapitano van To˛ kapskuis. ”Homo, diabloj ne ekzistas. Kaj se ili ekzistus, ili devus aspekti kiel eŭropanoj.
+Kapitano van Toĥ kapskuis. ”Homo, diabloj ne ekzistas. Kaj se ili ekzistus, ili devus aspekti kiel eŭropanoj.
 
 Eble ĝi estis ia fiŝo aŭ io.”
 
@@ -219,7 +219,7 @@ Eble ĝi estis ia fiŝo aŭ io.”
 
 ”Estas, sinjoro,” asertis la hibrido frekventinta lernejon en Badjoeng. ”Sed neniu prudenta homo serĉu ion en Devil Bay.”
 
-Kapitano J. van Toękruĝis. ”Kion,” li brue ekkriis. ”Ci malpura kubuo, ĉu ci opinias, ke mi timos ciajn diablojn? Jen ni vidos,” li diris, leviĝante en plenpotenco de siaj solidaj ducent funtoj. ”Mi ne emas perdi kun ci mian tempon, devante zorgi pri business. Sed tion memoru: en nederlandaj kolonioj diabloj ne ekzistas; se iaj ekzistas, do en la francaj. Tie ili povus esti. Kaj nun venigu al mi la estron de ĉi tiu damna kampongo.”
+Kapitano J. van Toĥkruĝis. ”Kion,” li brue ekkriis. ”Ci malpura kubuo, ĉu ci opinias, ke mi timos ciajn diablojn? Jen ni vidos,” li diris, leviĝante en plenpotenco de siaj solidaj ducent funtoj. ”Mi ne emas perdi kun ci mian tempon, devante zorgi pri business. Sed tion memoru: en nederlandaj kolonioj diabloj ne ekzistas; se iaj ekzistas, do en la francaj. Tie ili povus esti. Kaj nun venigu al mi la estron de ĉi tiu damna kampongo.”
 
 La nomitan rangulon ne necesis longe serĉi; li sidis kaŭre apud la butiko de la hibrido kaj maĉis sukerkanon.
 
@@ -228,7 +228,7 @@ Li estis nuda nejuna sinjoro, sed multe pli magra, ol estas vilaĝestroj en Eŭr
 
 decan distancon, kaŭre sidis la tuta vilaĝo ankaŭ kun virinoj kaj infanoj, videble atendante, ke oni filmos ilin.
 
-”Aŭskultu do, knabo,” alparolis lin kapitano van To˛
+”Aŭskultu do, knabo,” alparolis lin kapitano van Toĥ
 
 malaje (li povis same alparoli lin nederlande aŭ angle, ĉar la estimata maljuna batako sciis eĉ ne unu malajan vorton kaj la tutan parolon de la kapitano devis interpreti en la batakan lingvon la hibrido inter kubuo kaj portugalo; sed ial la kapitano opiniis la malajan lingvon pli konvena). ”Aŭdu do, knabo, mi bezonus kelkajn grandajn, fortajn, kuraĝajn ulojn, por ke ili iru ĉasi kun mi. Komprenu, ĉasi.”
 
@@ -253,7 +253,7 @@ La kapitano komencis iĝi viola. ”Diru do al ili, se ili ne iros … ke mi elb
 
 La hibrido honeste tion tradukis, post kio denove sekvis pli longa vigla konsiliĝo. Fine la hibrido turnis sin al la kapitano. ”Ili diras, ke ili iros plendi en Padangon al la polico, ke tuan minacis al ili. Por tio laŭdire estas paragrafoj. La vilaĝestro diras, ke tion li ne toleros.”
 
-Kapitano J. van To˛ komencis bluiĝi. ”Diru do al li,”
+Kapitano J. van Toĥ komencis bluiĝi. ”Diru do al li,”
 
 li ekkriegis, ”ke li estas …” Kaj li parolis senpaŭze dek unu minutojn.
 
@@ -264,12 +264,12 @@ La koloro de la kapitano komencis ŝanĝiĝi je brunaj makuloj. Unue li proponis
 
 fine persistis en tio, ke la kapitano donu al la vilaĝestro
 
-— kiel punpagon — benzinan fajrilon. (”Donu tion al ili, sinjoro,” pledis la hibrido inter kubuo kaj portugalo, ”mi havas stoke tri fajrilojn, sed sen meĉo.”) Tiel estis reno-vigita la paco sur Tana Masa; sed kapitano J. van To˛
+— kiel punpagon — benzinan fajrilon. (”Donu tion al ili, sinjoro,” pledis la hibrido inter kubuo kaj portugalo, ”mi havas stoke tri fajrilojn, sed sen meĉo.”) Tiel estis reno-vigita la paco sur Tana Masa; sed kapitano J. van Toĥ
 
 sciis, ke nun estas riskata prestiĝo de la blanka raso.
 
 
-Posttagmeze apartiĝis de la nederlanda ŝipo Kandong Bandoeng boato, en kiu ĉeestis nome: kapitano J. van To˛, svedo Jensen, islandano Gudmundson, finno Gille-mainen kaj du sinhalanoj-perloĉasistoj. La boato celis rekte al golfo Devil Bay.
+Posttagmeze apartiĝis de la nederlanda ŝipo Kandong Bandoeng boato, en kiu ĉeestis nome: kapitano J. van Toĥ, svedo Jensen, islandano Gudmundson, finno Gille-mainen kaj du sinhalanoj-perloĉasistoj. La boato celis rekte al golfo Devil Bay.
 
 Je la tria, kiam estis kulminanta la malfluso, la kapitano staris sur la bordo, la boato krozis proksimume cent metrojn de la marbordo por atenti ŝarkojn, kaj ambaŭ sinhalanaj subakvistoj atendis kun tranĉiloj enmane la signon por salti en la akvon.
 
@@ -300,7 +300,7 @@ La sinhalano eligis ankoraŭ tri konkojn el la saketo, kiu estis pendigita sur l
 
 ”Sahibo, ĉi tie ne!”
 
-La kapitano malfermis la konkojn; du estis malplenaj kaj en la tria estis perlo kiel pizo, ronda kiel guto da hid-rargo. Kapitano van To˛ rigardis alterne la perlon kaj la sinhalanon, kolapsintan sur la tero.
+La kapitano malfermis la konkojn; du estis malplenaj kaj en la tria estis perlo kiel pizo, ronda kiel guto da hid-rargo. Kapitano van Toĥ rigardis alterne la perlon kaj la sinhalanon, kolapsintan sur la tero.
 
 ”Ci,” li diris heziteme, ”ĉu ci volus salti tien ankoraŭ foje?”
 
@@ -309,13 +309,13 @@ ino — spirito el la arabaj superstiĉoj, kapabla aperadi en homa aŭ besta for
 
 La sinhalano senvorte kapneis.
 
-Kapitano J. van Toęksentis sur la lango fortan emon insultkrii; sed mem mirante li trovis, ke li parolas mallaŭte kaj preskaŭ mole: ”Ne timu, knabo. Kaj kiel aspektas tiuj … diabloj?”
+Kapitano J. van Toĥksentis sur la lango fortan emon insultkrii; sed mem mirante li trovis, ke li parolas mallaŭte kaj preskaŭ mole: ”Ne timu, knabo. Kaj kiel aspektas tiuj … diabloj?”
 
 ”Kiel malgrandaj infanoj,” elspiris la sinhalano. ”Ili havas voston, sinjoro, kaj estas tiel altaj,” li montris proksimume metron dudek de la tero. ”Ili staris ĉirkaŭ mi kaj rigardis, kion mi faras tie … ili formis ian rondon…”
 
 La sinhalano skuiĝis. ”Sahibo, sahibo, ĉi tie ne!”
 
-Kapitano van To˛ meditis. ”Kaj ĉu ili palpebrumas per la malsupraj palpebroj aŭ kio?”
+Kapitano van Toĥ meditis. ”Kaj ĉu ili palpebrumas per la malsupraj palpebroj aŭ kio?”
 
 ”Mi ne scias, sinjoro,” raŭkis la sinhalano. ”Da ili estas tie … dek mil!”
 
@@ -348,9 +348,9 @@ Nur sur la ŝipos la eta sinhalano rekonsciiĝi; li sidis, ge-nuojn submentone, 
 ”inojn, sahibo,” flustris la eta sinhalano; nun komenciĝis tremi ankaŭ liaj palpebroj kaj sur la tuta korpo erupciis grajneca haŭto.
 
 
-Kapitano van Toękspektoris. ”Kaj … kiel ili aspektas?”
+Kapitano van Toĥkspektoris. ”Kaj … kiel ili aspektas?”
 
-”Kiel … kiel …” En la okuloj de la sinhalano denove montriĝis strio de okulblanko. Kapitano J. van To˛ kun neatendita rapido vangofrapis per la manplato kaj man-dorso ambaŭ liajn vangojn, por rekonsciigi lin.
+”Kiel … kiel …” En la okuloj de la sinhalano denove montriĝis strio de okulblanko. Kapitano J. van Toĥ kun neatendita rapido vangofrapis per la manplato kaj man-dorso ambaŭ liajn vangojn, por rekonsciigi lin.
 
 ”Thanks, sahibo,” elspiris la eta sinhalano, kaj en lia okulblanko denove montriĝis pupiloj.
 
@@ -362,12 +362,12 @@ Kapitano van Toękspektoris. ”Kaj … kiel ili aspektas?”
 
 ”Jes, sahibo.”
 
-Kapitano J. van To˛ daŭrigis la kruc-enketadon kun ne malgranda pacienco kaj fundemo. Jes, estas tie diabloj. Kiom? Miloj kaj miloj. Ili estas grandaj proksimume kiel dekjara infano, sinjoro, kaj preskaŭ nigraj. Ili naĝas en la akvo kaj sur la fundo ili marŝas per ambaŭ kruroj. Per ambaŭ, sahibo, kiel vi aŭ mi, sed dume ili balancas per la korpo, tiel tiel, senĉese tiel tiel … Jes, sinjoro, ili havas ankaŭ manojn, kiel la homoj; ne, ili ne havas ungegojn, plivere tio estas kiel infanmanoj. Ne, sahibo, ili havas nek kornojn nek haregojn. Jes, voston ili havas preskaŭ kiel fiŝo, sed sen la vostnaĝilo. Kaj grandan kapon, rondan kiel la batakoj. Ne, ili diris nenion, sinjoro, sed nur ŝajnis, kvazaŭ ili ŝmacus. Kiam la sinhalano estis fortranĉanta la konkojn en profundo de
+Kapitano J. van Toĥ daŭrigis la kruc-enketadon kun ne malgranda pacienco kaj fundemo. Jes, estas tie diabloj. Kiom? Miloj kaj miloj. Ili estas grandaj proksimume kiel dekjara infano, sinjoro, kaj preskaŭ nigraj. Ili naĝas en la akvo kaj sur la fundo ili marŝas per ambaŭ kruroj. Per ambaŭ, sahibo, kiel vi aŭ mi, sed dume ili balancas per la korpo, tiel tiel, senĉese tiel tiel … Jes, sinjoro, ili havas ankaŭ manojn, kiel la homoj; ne, ili ne havas ungegojn, plivere tio estas kiel infanmanoj. Ne, sahibo, ili havas nek kornojn nek haregojn. Jes, voston ili havas preskaŭ kiel fiŝo, sed sen la vostnaĝilo. Kaj grandan kapon, rondan kiel la batakoj. Ne, ili diris nenion, sinjoro, sed nur ŝajnis, kvazaŭ ili ŝmacus. Kiam la sinhalano estis fortranĉanta la konkojn en profundo de
 
 
 ĉirkaŭ dek ses metroj, li eksentis surdorse tuŝon de etaj malvarmaj fingroj. Li rigardis, kaj ĉirkaŭe estis da ili centoj kaj centoj. Centoj kaj centoj, sinjoro, naĝantaj kaj starantaj sur ŝtonoj, kaj ĉiuj rigardis, kion la sinhalano tie faras. Li lasis fali la tranĉilon kaj konkon kaj klopodis naĝi supren. Dum tio li karambolis kun kelkaj diabloj naĝantaj super li, kaj kio estis poste, tion li ne scias, sinjoro.
 
-Kapitano J. van To˛ rigardis enpense la tremantan etan subakviston. Tiu knabo neniam plu taŭgos por io, li diris al si, mi sendos lin el Padango hejmen al Cejlono.
+Kapitano J. van Toĥ rigardis enpense la tremantan etan subakviston. Tiu knabo neniam plu taŭgos por io, li diris al si, mi sendos lin el Padango hejmen al Cejlono.
 
 Grumblante kaj anhelante li iris en sian kajuton. Tie li elŝutis el papersaketo sur la tablon du perlojn. Unu estis eta kiel sablero kaj la alia kiel pizo, brilanta arĝente kaj ruĝete. Kaj la kapitano de la nederlanda ŝipo eksnufis kaj eligis el ŝranketo sian irlandan viskion.
 
@@ -383,14 +383,14 @@ La kapitano pikis perfingre la aeron. ”Tamen mi ŝatus vidi,” li diris, ”�
 
 ”Jen,” montris la hibrido. ”Kien vi iras, sinjoro?”
 
-”En la inferon,” ekgruntis kapitano J. van To˛. ”Rigardi al Devil Bay.”
+”En la inferon,” ekgruntis kapitano J. van Toĥ. ”Rigardi al Devil Bay.”
 
 
-Ekde tiu vespero komenciĝis la strangemo de kapitano J. van To˛. En la kampongon li revenis nur ĉe mateniĝo; eĉ ne vorton li diris kaj igis sin transporti sur la ŝipon, kie li ŝlosis sin en sia kajuto ĝis vespero. Tio ankoraŭ ŝajnis al neniu okulfrapa, ĉar Kandong Bandoeng estis ŝarĝota el benrikolto de insulo Tana Masa (kopro, pipro, kamforo, gutaperko, palmoleo, tabako kaj laborfortoj); sed kiam vespere li ricevis raporton, ke ĉiu varo estas stokita, nur li eksnufis kaj diris: ”Boaton. En la kampongon.” Kaj denove li revenis nur ĉe mateniĝo. La svedo Jensen, kiu helpis al li sur la ferdekon, nur pro ĝentile-co demandis lin: ”Do, hodiaŭ oni plu veturos, ĉu, kapitano?” La kapitano turniĝis, kvazaŭ oni pikus lin en la postaĵon. ”Tio ne rilatas vin,” li abruptis. ”Atentu viajn damnajn aferojn!” La tutan tagon Kandong Bandoeng ankris en distanco de unu nodo disde la marbordo de Tana Masa kaj faris nenion. Antaŭ la vespero la kapitano el-ruliĝis el sia kajuto kaj ordonis: ”Boaton. En la kampongon.” Malgranda greko Zapatis rigardis post lin per unu blinda okulo kaj la alia straba. ”Junuloj,” li kokerikis, ”aŭ nia maljuna havas tie bubinon aŭ li tute freneziĝis.” La svedo Jensen morniĝis. ”ĉu tio vin rilatas?” li abruptis je Zapatis. ”Atentu viajn damnajn aferojn!” Poste kun la islandano Gudmundson li prenis malgrandan boaton kaj remis rekte al Devil Bay. Ili restis kun la boato malantaŭ ŝtonblokoj kaj atendis, kio plu okazos. En la golfo la kapitano estis iranta tien kaj reen kaj ŝajnis, ke li atendas iun; de temp’al tempo li haltis kaj vokis ion kiel ts, ts, ts. ”Rigardu,” diris Gudmundson kaj montris al la maro, nun brilblindige ruĝan kaj oran de la sunsubiro.
+Ekde tiu vespero komenciĝis la strangemo de kapitano J. van Toĥ. En la kampongon li revenis nur ĉe mateniĝo; eĉ ne vorton li diris kaj igis sin transporti sur la ŝipon, kie li ŝlosis sin en sia kajuto ĝis vespero. Tio ankoraŭ ŝajnis al neniu okulfrapa, ĉar Kandong Bandoeng estis ŝarĝota el benrikolto de insulo Tana Masa (kopro, pipro, kamforo, gutaperko, palmoleo, tabako kaj laborfortoj); sed kiam vespere li ricevis raporton, ke ĉiu varo estas stokita, nur li eksnufis kaj diris: ”Boaton. En la kampongon.” Kaj denove li revenis nur ĉe mateniĝo. La svedo Jensen, kiu helpis al li sur la ferdekon, nur pro ĝentile-co demandis lin: ”Do, hodiaŭ oni plu veturos, ĉu, kapitano?” La kapitano turniĝis, kvazaŭ oni pikus lin en la postaĵon. ”Tio ne rilatas vin,” li abruptis. ”Atentu viajn damnajn aferojn!” La tutan tagon Kandong Bandoeng ankris en distanco de unu nodo disde la marbordo de Tana Masa kaj faris nenion. Antaŭ la vespero la kapitano el-ruliĝis el sia kajuto kaj ordonis: ”Boaton. En la kampongon.” Malgranda greko Zapatis rigardis post lin per unu blinda okulo kaj la alia straba. ”Junuloj,” li kokerikis, ”aŭ nia maljuna havas tie bubinon aŭ li tute freneziĝis.” La svedo Jensen morniĝis. ”ĉu tio vin rilatas?” li abruptis je Zapatis. ”Atentu viajn damnajn aferojn!” Poste kun la islandano Gudmundson li prenis malgrandan boaton kaj remis rekte al Devil Bay. Ili restis kun la boato malantaŭ ŝtonblokoj kaj atendis, kio plu okazos. En la golfo la kapitano estis iranta tien kaj reen kaj ŝajnis, ke li atendas iun; de temp’al tempo li haltis kaj vokis ion kiel ts, ts, ts. ”Rigardu,” diris Gudmundson kaj montris al la maro, nun brilblindige ruĝan kaj oran de la sunsubiro.
 
 Jensen kalkulis du, tri, kvar, ses naĝilojn falĉile akrajn, direktiĝantaj al Devil Bay. ”Sakre”, murmuris Jensen,
 
-”kiom da ŝarkoj estas ĉi tie!” ĉiumomente iu falĉilo mergiĝis, super la akvo svingbatis la vosto kaj en la akvo impete ekkirliĝis. Tiam kapitano J. van To˛ komencis sur la bordo furioze salteti, sputis blasfemojn kaj pugne minacis al la ŝarkoj. Poste estiĝis mallonga tropika krepusko kaj super la insulo ascendis la luno; Jensen ekremis kaj proksimiĝis kun la boato al la bordo ĝis distanco de unu furlongo*. La kapitano nun sidis sur ŝtonbloko kaj faris ts, ts, ts. Io moviĝis ĉirkaŭ li, sed kio, tio ne estis bone ekkonebla. i aspektas kiel fokoj, opiniis Jensen, sed la foko rampas alie. i elmergiĝadis el la akvo inter la ŝtonblokoj kaj paŝetis sur la bordo balance kiel ping-venoj. Jensen silente ekremis kaj haltis duonfurlongon de la kapitano. Jes, la kapitano ion diris, sed diablo komprenu, kion; plej versimile ĝi estas malaje aŭ tamule. Li dismetas la manojn, kvazaŭ li ĵetas ion al la fokoj (sed tio ne estas fokoj, certigis sin Jensen), kaj dume li kvakas ĉine aŭ malaje. Tiumomente elglitis el la mano de Jensen la levita remilo kaj plaŭdis en la akvon. La kapitano levis la kapon, ekstaris kaj iris proksimume tridek paŝojn al la akvo; subite komencis fulmi kaj knali; la kapitano pafis el braŭningo direkte al la boato. Preskaŭ samtempe en la golfo ekmuĝis, ekkirliĝis, ekplaŭdis, kvazaŭ mil fokoj saltus en la akvon; sed tiam jam Jensen kaj Gudmundson plenforte remis kaj pelis sian boaton post la plej proksiman angulon, ke nur ĝi siblis. Reveninte sur la ŝipon, ili diris eĉ ne unu vorton al iu. Tiuj nordanoj Furlongo — angla mezurunuo, 201 m
+”kiom da ŝarkoj estas ĉi tie!” ĉiumomente iu falĉilo mergiĝis, super la akvo svingbatis la vosto kaj en la akvo impete ekkirliĝis. Tiam kapitano J. van Toĥ komencis sur la bordo furioze salteti, sputis blasfemojn kaj pugne minacis al la ŝarkoj. Poste estiĝis mallonga tropika krepusko kaj super la insulo ascendis la luno; Jensen ekremis kaj proksimiĝis kun la boato al la bordo ĝis distanco de unu furlongo*. La kapitano nun sidis sur ŝtonbloko kaj faris ts, ts, ts. Io moviĝis ĉirkaŭ li, sed kio, tio ne estis bone ekkonebla. i aspektas kiel fokoj, opiniis Jensen, sed la foko rampas alie. i elmergiĝadis el la akvo inter la ŝtonblokoj kaj paŝetis sur la bordo balance kiel ping-venoj. Jensen silente ekremis kaj haltis duonfurlongon de la kapitano. Jes, la kapitano ion diris, sed diablo komprenu, kion; plej versimile ĝi estas malaje aŭ tamule. Li dismetas la manojn, kvazaŭ li ĵetas ion al la fokoj (sed tio ne estas fokoj, certigis sin Jensen), kaj dume li kvakas ĉine aŭ malaje. Tiumomente elglitis el la mano de Jensen la levita remilo kaj plaŭdis en la akvon. La kapitano levis la kapon, ekstaris kaj iris proksimume tridek paŝojn al la akvo; subite komencis fulmi kaj knali; la kapitano pafis el braŭningo direkte al la boato. Preskaŭ samtempe en la golfo ekmuĝis, ekkirliĝis, ekplaŭdis, kvazaŭ mil fokoj saltus en la akvon; sed tiam jam Jensen kaj Gudmundson plenforte remis kaj pelis sian boaton post la plej proksiman angulon, ke nur ĝi siblis. Reveninte sur la ŝipon, ili diris eĉ ne unu vorton al iu. Tiuj nordanoj Furlongo — angla mezurunuo, 201 m
 
 
 tamen nur scias silenti. Antaŭ la mateniĝo revenis la kapitano; li estis morna kaj kolerega, sed diris eĉ ne unu vorton. Nur kiam Jensen helpis al li suriri la ferdekon, du bluaj okulparoj renkontiĝis en malvarma kaj esplo-rema rigardo.
@@ -407,12 +407,12 @@ tamen nur scias silenti. Antaŭ la mateniĝo revenis la kapitano; li estis morna
 
 ”Jes, sinjoro.”
 
-Kaj sufiĉe. Tiutage Kandong Bandoeng forŝipis al Padango. El Padango kapitano J. van To˛ sendis al sia firmo en Amsterdamo paketon asekuritan je mil ducent pundoj. Kaj samtempe telegrafan peton pri unujara libertempo. Urĝa sanstato kaj tiel plu. Poste li vagis tra Padango, ĝis li trovis la serĉatan personon. Li estis so-vaĝulo el Borneo, dajako*, kiun de temp’al tempo dungis anglaj pasaĝeroj kiel ŝarkoĉasiston, por spektaklo; ĉar la dajako laboris ankoraŭ laŭ la malnova maniero, armita sole per longa tranĉilo. Versimile li estis kanibalo, sed havis sian firman tarifon: kvin pundojn por ŝarko, inkluzive manĝaĵon. Cetere estis terure lin rigardi, ĉar sur am-baŭ manoj, sur la brusto kaj sur la femuroj li havis fo-Dajako — komuna nomo por pluraj gentgrupoj interne de Borneo
+Kaj sufiĉe. Tiutage Kandong Bandoeng forŝipis al Padango. El Padango kapitano J. van Toĥ sendis al sia firmo en Amsterdamo paketon asekuritan je mil ducent pundoj. Kaj samtempe telegrafan peton pri unujara libertempo. Urĝa sanstato kaj tiel plu. Poste li vagis tra Padango, ĝis li trovis la serĉatan personon. Li estis so-vaĝulo el Borneo, dajako*, kiun de temp’al tempo dungis anglaj pasaĝeroj kiel ŝarkoĉasiston, por spektaklo; ĉar la dajako laboris ankoraŭ laŭ la malnova maniero, armita sole per longa tranĉilo. Versimile li estis kanibalo, sed havis sian firman tarifon: kvin pundojn por ŝarko, inkluzive manĝaĵon. Cetere estis terure lin rigardi, ĉar sur am-baŭ manoj, sur la brusto kaj sur la femuroj li havis fo-Dajako — komuna nomo por pluraj gentgrupoj interne de Borneo
 
 
 skrapitan haŭton de ŝagrino kaj la nazon kaj la orelojn ornamitajn per ŝarkodentoj. Oni nomis lin Shark.
 
-Kun ĉi tiu dajako kapitano J. van To˛ transloĝiĝis al insulo Tana Masa.
+Kun ĉi tiu dajako kapitano J. van Toĥ transloĝiĝis al insulo Tana Masa.
 
 
 ***2. Sinjoro Golombek kaj sinjoro Valenta****
@@ -452,18 +452,18 @@ Ses forlasitaj sinjoroj levas la okulojn al la plafono, kvazaŭ tie eblus malkov
 
 En la redakcio ekregis senespera silento.
 
-Eskimo Welzl — ĉeą polusa ĉasisto kaj orserĉanto. Lia rakontado vekis siatempe sensacion. La √urnalistoj Golombek kaj Valenta eldonis, kun la verkisto R. Têsnohlídek, libron pri liaj vojaĝoj. La libro estis esperantigita sub la titolo *Tridek* *jarojn en la ora nordo*, fare de Moraviaj Esperanto-Pioniroj
+Eskimo Welzl — ĉeĥ polusa ĉasisto kaj orserĉanto. Lia rakontado vekis siatempe sensacion. La √urnalistoj Golombek kaj Valenta eldonis, kun la verkisto R. Têsnohlídek, libron pri liaj vojaĝoj. La libro estis esperantigita sub la titolo *Tridek* *jarojn en la ora nordo*, fare de Moraviaj Esperanto-Pioniroj
 
 
 ”Dimanĉe mi estis en Jevíâko …” aŭdiĝis hezite sinjoro kompostisto.
 
 ”Nu kaj?”
 
-”Onidire ferias tie iu kapitano Vanto˛. Laŭdire li naskiĝis tie, en Jevíâko.”
+”Onidire ferias tie iu kapitano Vantoĥ. Laŭdire li naskiĝis tie, en Jevíâko.”
 
-”Kia Vanto˛?”
+”Kia Vantoĥ?”
 
-”Tia dika. Laŭdire li estas ŝipkapitano, tiu Vanto˛. Oni diris, ke ie tie li perloĉasis.”
+”Tia dika. Laŭdire li estas ŝipkapitano, tiu Vantoĥ. Oni diris, ke ie tie li perloĉasis.”
 
 Sinjoro Golombek ekrigardis sinjoron Valenta.
 
@@ -491,7 +491,7 @@ La korpulenta sinjoro levis la okulojn. ”What? Kion?”
 
 ”Kaj mi redaktoro Golombek.”
 
-La dika sinjoro digne leviĝis. ”Captain van To˛. Very glad. Sidiĝu, junuloj.”
+La dika sinjoro digne leviĝis. ”Captain van Toĥ. Very glad. Sidiĝu, junuloj.”
 
 Ambaŭ sinjoroj volonte alsidiĝis kaj metis antaŭ sin notblokojn.
 
@@ -501,7 +501,7 @@ Ambaŭ sinjoroj volonte alsidiĝis kaj metis antaŭ sin notblokojn.
 
 ”Frambakvon?” ripetis la kapitano nekredeme. ”Kaj kial? Gastejestro, alportu bieron al ili. — Do kion fakte vi volas,” li diris kaj ekkubutis je la tablo.
 
-”ĉu estas vere, sinjoro Vanto˛, ke ĉi tie vi naskiĝis?”
+”ĉu estas vere, sinjoro Vantoĥ, ke ĉi tie vi naskiĝis?”
 
 ”Jes. Naskiĝis.”
 
@@ -528,7 +528,7 @@ Sinjoro Golombek emis rigardi, kiel aspektas kapitan-dokumentoj, sed subpremis t
 
 ”Ne, sinjoro kapitano, ni estas de ĵurnalo.”
 
-”Ha, tiel, de ĵurnalo. Reporters, ĉu? Skribu do: Captain J. van To˛, kapitano de la ŝipo Kandoeng Bandoeng — ”
+”Ha, tiel, de ĵurnalo. Reporters, ĉu? Skribu do: Captain J. van Toĥ, kapitano de la ŝipo Kandoeng Bandoeng — ”
 
 ”Kiel?”
 
@@ -538,7 +538,7 @@ Sinjoro Golombek emis rigardi, kiel aspektas kapitan-dokumentoj, sed subpremis t
 
 ”Jes, sakre, libertempo. Donu tion do en la ĵurnalon, kiu albordiĝis. Kaj nun kaŝu la notblokon, junuloj. Your health*.”
 
-”Sinjoro Vanto˛, ni venis al vi, por ke vi rakontu al ni ion el via vivo.”
+”Sinjoro Vantoĥ, ni venis al vi, por ke vi rakontu al ni ion el via vivo.”
 
 ”Kial?”
 
@@ -547,7 +547,7 @@ Damned Clipperton Island. A lot of damned islands — *(angle)* damna Clipperton
 Your health — *(angle)* je via sano
 
 
-”Ni skribos tion por ĵurnalo. La homojn ege interesas legi pri foraj insuloj, kaj kion tie vidis kaj travivis ilia samlandano, ĉe˛o, naskita en Jevíâko …”
+”Ni skribos tion por ĵurnalo. La homojn ege interesas legi pri foraj insuloj, kaj kion tie vidis kaj travivis ilia samlandano, ĉeĥo, naskita en Jevíâko …”
 
 La kapitano kapjesis. ”Jen vero. Junulo, mi estas sola Captain el tuta Jevíâko. Do jes. Onidire estas de ĉi tie ankaŭ iu kapitano de … de … de karuselo, sed mi opinias,” li aldiris konfide, ”ke li ne estas vera Captain. Tion oni mezuras laŭ tonelaro.”
 
@@ -573,7 +573,7 @@ Ambaŭ sinjoroj ekrigardis sin iom necerte. ”Ni havas, sed malmulte. ĉu eble 
 
 ”Ne, nur en kronoj.”
 
-Kapitano van To˛ kapskuis. ”Tion do ne. Tiom mi mem havas, junulo.” Li elpoŝigis dikan faskon da bankbiletoj. ”See!” Poste li ekkubutis je la tablo kaj kliniĝis al
+Kapitano van Toĥ kapskuis. ”Tion do ne. Tiom mi mem havas, junulo.” Li elpoŝigis dikan faskon da bankbiletoj. ”See!” Poste li ekkubutis je la tablo kaj kliniĝis al
 
 
 ambaŭ sinjoroj. ”Sinjoroj, mi havus por vi big business.
@@ -594,18 +594,18 @@ Li fiŝis per siaj dikaj fingroj en la veŝtpoŝeto, ion eltiris kaj metis sur l
 
 ”Well, lots of money*, junulo. Sed tion mi kunportas nur … por montro, kiel specimenon. Do, ĉu vi partopre-nus?” li demandis aletendante trans la tablon sian larĝan manplaton.
 
-Sinjoro Golombek suspiris. ”Sinjoro Vanto˛, tiom da mono — ”
+Sinjoro Golombek suspiris. ”Sinjoro Vantoĥ, tiom da mono — ”
 
-”Halt,” interrompis lin la kapitano. ”Mi scias, ci ne konas min; sed demandu pri Captain van Toęn Subaraja, en Batavia, en Padang, aŭ kie ci volas. Iru kaj demandu, kaj ĉiu diros al ci, jes, Captain van To˛, he is as good as his word*.”
+”Halt,” interrompis lin la kapitano. ”Mi scias, ci ne konas min; sed demandu pri Captain van Toĥn Subaraja, en Batavia, en Padang, aŭ kie ci volas. Iru kaj demandu, kaj ĉiu diros al ci, jes, Captain van Toĥ, he is as good as his word*.”
 
 Well, lots of money — *(angle)* bone, multe da mono He is as good as his word — *(angle)* li tenas sian vorton
 
 
-”Sinjoro Vanto˛, ni kredas al vi,” protestis sinjoro Golombek. ”Sed — ”
+”Sinjoro Vantoĥ, ni kredas al vi,” protestis sinjoro Golombek. ”Sed — ”
 
 ”Halt,” ordonis la kapitano. ”Mi scias, ci ne volas doni cian belan monon nur tiel; brave, junulo. Sed ci investos ilin en ŝipon, see? Ci aĉetos la ŝipon, ci estos tiu ship-owner* kaj povas kunŝipi; jes, ci povas, por vidi, kiel mi mastrumas per cia mono. Sed la mono, kiun ni gajnos tie, estos fifty-fifty. Tio estas honesta business, ĉu?”
 
-”Sed sinjoro Vanto˛,” elvortigis fine sinjoro Golombek iom deprimite, ”ja ni ne havas tiom da mono!”
+”Sed sinjoro Vantoĥ,” elvortigis fine sinjoro Golombek iom deprimite, ”ja ni ne havas tiom da mono!”
 
 ”Ha, tio estas io alia,” diris la kapitano. ”Sorry. Mi ne scias do, sinjoroj, kial vi venis al mi.”
 
@@ -619,7 +619,7 @@ Well, lots of money — *(angle)* bone, multe da mono He is as good as his word 
 
 ”Kaj kion la indiĝenoj? ĉu vi konatiĝis tie kun indiĝenoj?”
 
-Kapitano van To˛ kapskuis. ”Nenio por kleraj homoj.
+Kapitano van Toĥ kapskuis. ”Nenio por kleraj homoj.
 
 Tion mi ne rakontos.”
 
@@ -638,7 +638,7 @@ Junuloj,” li diris subite, ”mi scius pri unu ŝipo. Ege taŭga ŝipo kaj por
 
 Venu rigardi ĝin. Rotterdam estas tuj apude,” li montris per la polekso trans la ŝultrojn. ”Nun la ŝipoj estas ridin-de malkaraj, knaboj. Kiel ferrubo. i aĝas nur ses jarojn kaj kun dizel-motoro. ĉu vi volas rigardi ĝin?”
 
-”Ni ne povas, sinjoro Vanto˛.”
+”Ni ne povas, sinjoro Vantoĥ.”
 
 ”Nu vi estas strangaj homoj,” ekĝemis la kapitano kaj brue mungis en la lazure bluan poŝtukon. ”Kaj ĉu vi scias tie pri iu, kiu volus aĉeti ian ŝipon?”
 
@@ -653,13 +653,13 @@ Venu rigardi ĝin. Rotterdam estas tuj apude,” li montris per la polekso trans
 
 dajn homojn, tiujn bankers kaj ship-owners, kiel oni diras tion, ŝipmastroj, ĉu?”
 
-”ŝip-posedantoj. Tiujn ni ne konas, sinjoro Vanto˛.”
+”ŝip-posedantoj. Tiujn ni ne konas, sinjoro Vantoĥ.”
 
 ”Domaĝe,” morniĝis la kapitano.
 
 Sinjoro Golombek ion rememoris. ”ĉu eble vi konas sinjoron Bondy?”
 
-”Bondy? Bondy?” pripensis kapitano van To˛. ”Momenton, tiun nomon kvazaŭ mi konus. Bondy. Jes, en London estas ia Bond-Street, kaj tie vivas tre riĉaj homoj. ĉu li havas ian komercejon en tiu Bond-Street, tiu via Bondy?”
+”Bondy? Bondy?” pripensis kapitano van Toĥ. ”Momenton, tiun nomon kvazaŭ mi konus. Bondy. Jes, en London estas ia Bond-Street, kaj tie vivas tre riĉaj homoj. ĉu li havas ian komercejon en tiu Bond-Street, tiu via Bondy?”
 
 ”Ne, li vivas en Prago, sed naskiĝis, mi opinias, ĉi tie en Jevíâko.”
 
@@ -673,22 +673,22 @@ kiel nur li nomiĝis? Maks. Maks Bondy. Do nun li havas komercejon en Prago?”
 
 Eble li povus esti Gustl Bondy — sed li estis neniu prezidanto. Gustl estis tia lentuga judeto. Do li ne povas esti tiu.”
 
-”Li estas tiu, sinjoro Vanto˛. Ja, longajn jarojn vi ne vidis lin.”
+”Li estas tiu, sinjoro Vantoĥ. Ja, longajn jarojn vi ne vidis lin.”
 
 
 ”Jes, ci pravas. Tiom da jaroj,” konsentis la kapitano.
 
 ”Kvardek jaroj, knabo. Povas esti, ke tiu Gustl estas jam granda. Kaj kio li estas?”
 
-”Li estas prezidanto de la administraro de MEAS, sciu, tiu granda fabriko je kaldronoj kaj similaj aĵoj, nu, kaj prezidanto de almenaŭ dudek kompanioj kaj karteloj. — Ege granda sinjoro, sinjoro Vanto˛. Oni nomas lin kapitano de nia industrio.”
+”Li estas prezidanto de la administraro de MEAS, sciu, tiu granda fabriko je kaldronoj kaj similaj aĵoj, nu, kaj prezidanto de almenaŭ dudek kompanioj kaj karteloj. — Ege granda sinjoro, sinjoro Vantoĥ. Oni nomas lin kapitano de nia industrio.”
 
-”Kapitano?” miris Captain van To˛. ”Mi ne estas do sola kapitano el Jevíâko! Sakre, tiu Gustl estas ankaŭ Captain. Mi bezonus kunveni kun li. Kaj ĉu li havas monon?”
+”Kapitano?” miris Captain van Toĥ. ”Mi ne estas do sola kapitano el Jevíâko! Sakre, tiu Gustl estas ankaŭ Captain. Mi bezonus kunveni kun li. Kaj ĉu li havas monon?”
 
-”Kara ĉielo! Da mono kiom da fojno, sinjoro Vanto˛.
+”Kara ĉielo! Da mono kiom da fojno, sinjoro Vantoĥ.
 
 Tiu sendube havas siajn kelkcent milionojn. La plej riĉa homo en la lando.”
 
-Kapitano van To˛ profunde serioziĝis. ”Kaj ankaŭ Captain. Do, mi dankas al ci, knabo. Mi ŝipos do al li, al tiu Bondy. Jes, Gustl Bondy, I know*. Tia judeto li estis.
+Kapitano van Toĥ profunde serioziĝis. ”Kaj ankaŭ Captain. Do, mi dankas al ci, knabo. Mi ŝipos do al li, al tiu Bondy. Jes, Gustl Bondy, I know*. Tia judeto li estis.
 
 Kaj nun li estas Captain G. H. Bondy. Jes, jes, kiel la tempo pasas,” li suspiris melankolie.
 
@@ -701,7 +701,7 @@ a good friend of mine — *(angle)* mia bona amiko
 
 alveturis, sinjoroj. Mi konas en Surabaja iun redaktoron, brava knabo li estas, jes, a good friend of mine*. Terura drinkulo, junuloj. Se vi volus, mi havigus al vi ĵurnalis-tan postenon en Subaraja. Ne? Nu, kiel vi volas.”
 
-Kaj kiam la trajno jam ekveturis, svingis kapitano van To˛ malrapide kaj solene per grandega blua poŝtuko.
+Kaj kiam la trajno jam ekveturis, svingis kapitano van Toĥ malrapide kaj solene per grandega blua poŝtuko.
 
 Dume unu lia granda neregula perlo elfalis en sablon.
 
@@ -725,7 +725,7 @@ En la pordo aperis pordisto Povondra, okulmezuris la dikan sinjoron de la ŝuoj 
 
 ”Vi deziras?” demandis glacitone sinjoro Povondra.
 
-”Diru al li, ke volus paroli kun li Captain van Toęl Surabaja. Jes,” li rememoris, ”jen karteto.” Kaj li trans-donis al sinjoro Povondra vizitkarton, sur kiu estis matricita ankro kaj presita nomo:
+”Diru al li, ke volus paroli kun li Captain van Toĥl Surabaja. Jes,” li rememoris, ”jen karteto.” Kaj li trans-donis al sinjoro Povondra vizitkarton, sur kiu estis matricita ankro kaj presita nomo:
 
 Captain J. van ToĘ.I. & P.L. Co. S. Kandong Bandoeng Surabaya Naval Club
 
@@ -734,15 +734,15 @@ Sinjoro Povondra klinis la kapon kaj hezitis. ĉu diri al li, ke sinjoro Bondy n
 
 sed sinjoro Bondy ĝuste havas gravan konferencon?
 
-Estas vizitoj, kiujn necesas anonci, kaj aliaj, kiujn korekta pordisto solvas mem. Sinjoro Povondra sentis ĝenan paneon de sia instinkto, kiun li en tiaj kazoj sekvis; tiu dika sinjoro neniel konvenis en la kutimajn kategoriojn de la neanoncitaj vizitoj, li ŝajnis esti nek agento, nek funkciulo de bonfara societo. Dume kapitano van Toąnhelas kaj viŝas per poŝtuko sian kalvon; kaj krome tiel senruze li palpebrumas per siaj helbluaj okuloj — Sinjoro Povondra subite decidiĝis surpreni la tutan respon-son. ”Bonvolu eniri,” li diris, ”mi anoncos vin al sinjoro konsiliano.”
+Estas vizitoj, kiujn necesas anonci, kaj aliaj, kiujn korekta pordisto solvas mem. Sinjoro Povondra sentis ĝenan paneon de sia instinkto, kiun li en tiaj kazoj sekvis; tiu dika sinjoro neniel konvenis en la kutimajn kategoriojn de la neanoncitaj vizitoj, li ŝajnis esti nek agento, nek funkciulo de bonfara societo. Dume kapitano van Toĥnhelas kaj viŝas per poŝtuko sian kalvon; kaj krome tiel senruze li palpebrumas per siaj helbluaj okuloj — Sinjoro Povondra subite decidiĝis surpreni la tutan respon-son. ”Bonvolu eniri,” li diris, ”mi anoncos vin al sinjoro konsiliano.”
 
-Captain J. van To˛ viŝas per blua poŝtuko sian frunton kaj rigardas la vestiblon. Tondre, tiu Gustl estas instalita; ja ĝi estas kiel saloon sur ships, navigantaj el Rotterdam al Batavia. Egan sumon ĝi devis kosti. Kaj tia lentuga judeto li estis, miras la kapitano.
+Captain J. van Toĥ viŝas per blua poŝtuko sian frunton kaj rigardas la vestiblon. Tondre, tiu Gustl estas instalita; ja ĝi estas kiel saloon sur ships, navigantaj el Rotterdam al Batavia. Egan sumon ĝi devis kosti. Kaj tia lentuga judeto li estis, miras la kapitano.
 
 Dume G. H. Bondy enpense observas en sia laborĉambro la vizitkarton de la kapitano. ”Kion li volas?” li demandas suspekte.
 
 ”Mi ne scias, pardonu,” murmuretas respekte sinjoro Povondra.
 
-Sinjoro Bondy ankoraŭ tenas en la mano la vizitkarton. La matricita ŝipankro. Captain J. van To˛, Surabaya
+Sinjoro Bondy ankoraŭ tenas en la mano la vizitkarton. La matricita ŝipankro. Captain J. van Toĥ, Surabaya
 
 — kie fakte situas Surabajo? ĉu ie en Javo? Malproksi-mo ekblovis sinjoron Bondy. Kandong Bandoeng, ĝi sonas kiel gongbatoj. Surabajo. Kaj ĝuste hodiaŭ estas tia tropika tago. Surabajo. ”Do, venigu lin,” ordonas sinjoro Bondy.
 
@@ -750,17 +750,17 @@ En la pordo staras fortega viro en kapitanĉapo kaj sol-datsalutas. G. H. Bondy 
 
 ”Nazdar, nazdárek, sinjoro Bondy,” vokas ĝoje la Captain.
 
-”Vi estas ĉe˛o?” miras sinjoro Bondy.
+”Vi estas ĉeĥo?” miras sinjoro Bondy.
 
-”Jes, ĉe˛o. Ja ni konas nin, sinjoro Bondy. El Jevíâko.
+”Jes, ĉeĥo. Ja ni konas nin, sinjoro Bondy. El Jevíâko.
 
-Farunvendisto Vanto˛, do you remember*?”
+Farunvendisto Vantoĥ, do you remember*?”
 
-”uste, ĝuste,” laŭte ĝojas sinjoro G. H. Bondy, sed samtempe sentas leĝeran senreviĝon. (Do li ne estas nederlandano!) ”Farunvendisto sur foirplaco, ĉu? Ankaŭ vi tute ne ŝanĝiĝis, sinjoro Vanto˛. Senĉese tiu sama. Do, kiel prosperas la farunvendado?”
+”uste, ĝuste,” laŭte ĝojas sinjoro G. H. Bondy, sed samtempe sentas leĝeran senreviĝon. (Do li ne estas nederlandano!) ”Farunvendisto sur foirplaco, ĉu? Ankaŭ vi tute ne ŝanĝiĝis, sinjoro Vantoĥ. Senĉese tiu sama. Do, kiel prosperas la farunvendado?”
 
 ”Thanks,” diris la kapitano ĝentile. ”La patro jam delonge forpasis, kiel oni diras — ”
 
-”Mortis? Aj, aj! Ve re, vi devas esti lia filo …” La okuloj de sinjoro Bondy vigliĝis pro subita rememoro. ”Ho-mo kara, ĉu vi estas tiu Vanto˛, kiu batiĝis kun mi en Jevíâko, kiam ni estis buboj?”
+”Mortis? Aj, aj! Ve re, vi devas esti lia filo …” La okuloj de sinjoro Bondy vigliĝis pro subita rememoro. ”Ho-mo kara, ĉu vi estas tiu Vantoĥ, kiu batiĝis kun mi en Jevíâko, kiam ni estis buboj?”
 
 Very glad to meet you, Captain. Please come in — *(angle)* ĝojigas min, ke mi vidas vin, kapitano. Mi petas, eniru.
 
@@ -779,7 +779,7 @@ Do you remember? — *(angle)* ĉu vi memoras?
 
 Kial tiel subite vi aperis ĉi tie?”
 
-Kapitano van To˛ digne sidiĝis en leda fotelo kaj plan-ken metis la ĉapon. ”Mi prenas ĉi tie miajn aferojn, sinjoro Bondy. Nu, jes. That’s so.*”
+Kapitano van Toĥ digne sidiĝis en leda fotelo kaj plan-ken metis la ĉapon. ”Mi prenas ĉi tie miajn aferojn, sinjoro Bondy. Nu, jes. That’s so.*”
 
 ”ĉu vi rememoras,” dronis en rememoroj sinjoro Bondy, ”kiel vi postkriis min: judo, judo, prenos vin Baal-Zebubo?”
 
@@ -794,7 +794,7 @@ That’s so — *(angle)* tiel ĝi estas Captain of long distances — *(angle)*
 
 ”Bela okupo,” suspiris sinjoro Bondy. ”Tuj mi ŝanĝus kun vi, kapitano. Vi devas rakonti al mi pri vi.”
 
-”Ho jes, volonte,” vigliĝis la kapitano. ”Mi volus rakonti ion al vi, sinjoro Bondy. Ege interesa afero, junulo.” Kapitano van To˛ malkviete ĉirkaŭrigardis.
+”Ho jes, volonte,” vigliĝis la kapitano. ”Mi volus rakonti ion al vi, sinjoro Bondy. Ege interesa afero, junulo.” Kapitano van Toĥ malkviete ĉirkaŭrigardis.
 
 ”ĉu vi serĉas ion, kapitano?”
 
@@ -840,13 +840,13 @@ A gallon — *(angle)* galjono (4,54 l) Bezoaroj — kalkulusaj konkrementoj en 
 
 ”Kie?”
 
-”Sur iu tia insulo. Mi ne povas ĝin nomi, knabo. i estas ege granda secret, worth of millions*.” Kapitano van To˛ viŝis sian frunton per poŝtuko. ”Diable, kie estas la biero?”
+”Sur iu tia insulo. Mi ne povas ĝin nomi, knabo. i estas ege granda secret, worth of millions*.” Kapitano van Toĥ viŝis sian frunton per poŝtuko. ”Diable, kie estas la biero?”
 
 ”Tuj ĝi estos ĉi tie, kapitano.”
 
 ”Jes. Do bone. Sciu, sinjoro Bondy, ili estas tre amindaj kaj bravaj bestoj, tiuj lacertoj. Mi konas ilin, knabo.”
 
-La kapitano potence frapis la tablon. ”Kaj ke ili estus diabloj, tio estas mensogo. A damned lie, sir. Pli vere vi estas diablo kaj mi estas diablo, mi Captain van To˛, sinjoro. Tion vi povas kredi al mi.”
+La kapitano potence frapis la tablon. ”Kaj ke ili estus diabloj, tio estas mensogo. A damned lie, sir. Pli vere vi estas diablo kaj mi estas diablo, mi Captain van Toĥ, sinjoro. Tion vi povas kredi al mi.”
 
 G. H. Bondy ektimis. Delirio, li diris al si. Kie restas tiu damna Povondra?
 
@@ -894,7 +894,7 @@ La kapitano leviĝis kaj anhelis. ”Do tiaj bestetoj ili estas, sinjoro Bondy. 
 
 ”Jes. Tiajn konkojn, kiuj teniĝas sur ŝtonoj firme kiel la juda kredo kaj oni devas ilin fortranĉi per tranĉilo.
 
-Dume la lacertoj rigardis la sinhalanojn kaj la sinhalanoj opiniis, ke tio estas mardiabloj. Ege malklera popolo, tiuj singhales kaj bataks. Ke tie estas diabloj. Jes.” La kapitano potence ektrumpetis en sian poŝtukon. ”Sciu, knabo, tio onin ne lasas trankvila. Mi ne scias, ĉu ni ĉe˛oj estas tia scivolema nacio, sed kie mi renkontis nian sam-landanon, do ĉie en ĉion li devis ŝovi sian nazon, ĉar ni ĉe˛oj volas nenion kredi. Do en mia maljuna stulta kapo fiksiĝis ideo, ke tiujn diablojn mi devas rigardi de pli
+Dume la lacertoj rigardis la sinhalanojn kaj la sinhalanoj opiniis, ke tio estas mardiabloj. Ege malklera popolo, tiuj singhales kaj bataks. Ke tie estas diabloj. Jes.” La kapitano potence ektrumpetis en sian poŝtukon. ”Sciu, knabo, tio onin ne lasas trankvila. Mi ne scias, ĉu ni ĉeĥoj estas tia scivolema nacio, sed kie mi renkontis nian sam-landanon, do ĉie en ĉion li devis ŝovi sian nazon, ĉar ni ĉeĥoj volas nenion kredi. Do en mia maljuna stulta kapo fiksiĝis ideo, ke tiujn diablojn mi devas rigardi de pli
 
 
 proksime. Ankaŭ mi estis ebria, sed tial, ĉar daŭre mi havis en la kapo la stultajn diablojn. Tie sube sur equa-tor pluraj aferoj eblas, mia kara. Vespere do mi iris rigardi tiun Devil Bay —”
@@ -903,7 +903,7 @@ Sinjoro Bondy provis imagi tropikan golfon, borderi-tan de rokoj kaj arbarego. �
 
 ”Mi sidas do tie kaj faras ts — ts — ts, por ke la diabloj venu. Kaj, knabo, post tempeto elrampis el la maro ia tia lacerto, stariĝis sur la postaj piedoj kaj per la tuta korpo tordiĝis. Kaj faras je mi ts — ts — ts. Se mi ne estus ebria, eble mi pafus kontraŭ tio; sed, amiko, mi estis plenverŝita kiel anglo, kaj tial mi diras, venu, ci, venu, tapaboy, mi ne volas malutili cin.”
 
-”Vi parolis kun ĝi ĉeę?”
+”Vi parolis kun ĝi ĉeĥ?”
 
 ”Ne, malaje. Tie oni plejparte parolas la malajan, knabo. i nenion, nur tiel popaŝetas kaj tordiĝas, kvazaŭ hontus infano. Kaj ĉirkaŭe en la akvo estis kelkcent lacertoj kaj el la akvo elŝovadis siajn faŭketojn kaj rigardis min. Kaj mi, nu jes, mi estis vere ebriega, do mi kaŭriĝis kaj komencis tordiĝi kiel tiu lacerto, por ke ili ne timu min. Kaj poste el la akvo elrampis dua lacerto, proksimume granda kiel dekjara bubo, kaj komencis ankaŭ same paŝeti. Kaj en la antaŭa piedeto ĝi tenis ian perlokonkon.” La kapitano ektrinkis. ”Je la sano, sinjoro Bondy. Vere, mi estis brandizita kaj diras al ĝi, ci sagaculo, ci nome volas, ke mi malfermu cian konkon, ĉu? Do
 
@@ -916,9 +916,9 @@ i devas esti por tiuj lacertoj ega tit-bit, kiel oni diras tion?”
 
 ”Delikataĵo.”
 
-”Jes, delikataĵo. Sed la etaj povruloj ne povas penetri en la durajn konkojn per siaj fingretoj. Peza vivo, jes.” La kapitano ektrinkis. ”Poste ĉion mi analizis en mia kapo, junulo. Kiam la lacertoj vidis, kiel la sinhalanoj tranĉas la konkojn, versimile ili diris al si, ha, tion ili voras, kaj volis rigardi, kiel la sinhalanoj ilin malfermos. Tia sinhalano aspektas en la akvo sufiĉe simile al lacerto, sed tia lacerto estas pli saĝa ol singhales aŭ batak, ĉar ĝi volas ion ellerni. Kaj batak neniam ion ellernas, nur la ŝtela-don,” aldiris indigne kapitano J. van To˛. ”Kaj kiam sur la bordo mi faris ts-ts-ts kaj tordiĝis kiel lacerto, ili opiniis, ke eble mi estas ia granda salamander. Tial ili ne tro timis kaj venis al mi, ke mi malfermu al ili la konkon.
+”Jes, delikataĵo. Sed la etaj povruloj ne povas penetri en la durajn konkojn per siaj fingretoj. Peza vivo, jes.” La kapitano ektrinkis. ”Poste ĉion mi analizis en mia kapo, junulo. Kiam la lacertoj vidis, kiel la sinhalanoj tranĉas la konkojn, versimile ili diris al si, ha, tion ili voras, kaj volis rigardi, kiel la sinhalanoj ilin malfermos. Tia sinhalano aspektas en la akvo sufiĉe simile al lacerto, sed tia lacerto estas pli saĝa ol singhales aŭ batak, ĉar ĝi volas ion ellerni. Kaj batak neniam ion ellernas, nur la ŝtela-don,” aldiris indigne kapitano J. van Toĥ. ”Kaj kiam sur la bordo mi faris ts-ts-ts kaj tordiĝis kiel lacerto, ili opiniis, ke eble mi estas ia granda salamander. Tial ili ne tro timis kaj venis al mi, ke mi malfermu al ili la konkon.
 
-Tiaj saĝaj kaj konfidemaj bestoj ili estas.” Kapitano van To˛ ruĝiĝis. ”Kiam mi konatiĝis kun ili pli bone, sinjoro Bondy, mi senvestigadis min por esti al ili pli simila, por esti kalva, tamen ĉiam ili miris, ke mi havas tian vilan bruston kaj tiajn aĵojn. Jes.” La kapitano frotetis per la poŝtuko sian puncan nukon. ”Sed mi ne scias, ĉu tio ne estas por ci tro longa, sinjoro Bondy.”
+Tiaj saĝaj kaj konfidemaj bestoj ili estas.” Kapitano van Toĥ ruĝiĝis. ”Kiam mi konatiĝis kun ili pli bone, sinjoro Bondy, mi senvestigadis min por esti al ili pli simila, por esti kalva, tamen ĉiam ili miris, ke mi havas tian vilan bruston kaj tiajn aĵojn. Jes.” La kapitano frotetis per la poŝtuko sian puncan nukon. ”Sed mi ne scias, ĉu tio ne estas por ci tro longa, sinjoro Bondy.”
 
 G. H. Bondy estis ravita. ”Ne, ne. Nur rakontu plu, kapitano.”
 
@@ -929,9 +929,9 @@ fermi konkon pere de ia karapaco tie kuŝanta. Do tio mirigis min, knabo. Neniu 
 
 Nu jes, en Buitenzorg* mi vidis simion sciantan malfermi per tranĉilo ian tin, ian konservujon; sed simio ne plu estas ĝusta besto, sinjoro. Tamen, stranga ĝi estis por mi.” La kapitano ektrinkis. ”Dum tiu nokto, sinjoro Bondy, mi trovis en la shells entute dek ok perlojn. Estis tie etaj kaj pli grandaj kaj tri kiel ĉerizkerno, sinjoro Bondy.
 
-Kiel ĉerizkerno.” Kapitano van To˛ serioze kapbalancis.
+Kiel ĉerizkerno.” Kapitano van Toĥ serioze kapbalancis.
 
-”Kiam matene mi estis revenanta al mia ŝipo, mi diris al mi, Captain van To˛, nur vi sonĝis, sir, vi estis ebriega, sinjoro, kaj simile; sed — en ĉi tiu poŝeto mi havis la dek ok perlojn. Jes.”
+”Kiam matene mi estis revenanta al mia ŝipo, mi diris al mi, Captain van Toĥ, nur vi sonĝis, sir, vi estis ebriega, sinjoro, kaj simile; sed — en ĉi tiu poŝeto mi havis la dek ok perlojn. Jes.”
 
 ”Jen la plej bela historieto,” suspiris sinjoro Bondy,
 
@@ -954,7 +954,7 @@ La kapitano enpensiĝis. ”Nome, ege mi ŝatas bestojn,
 
 Sinjoro Bondy kapjesis signante konsenton.
 
-”Nu, estas do bone,” ĝojiĝis kapitano van To˛. ”Ili estas ege bravaj kaj saĝaj, tiuj tapa-boys; kiam oni rakontas ion al ili, ili atentas same kiel hundo atentas sian mastron. Sed iliaj infanmanetoj — sciu, knabo, mi estas olda ulo kaj havas neniun familion… Jes, maljuna homo estas ege soleca,” murmuris la kapitano regante sian emocion. ”Ege ĉarmaj estas tiuj lacertoj, jes, jes. Nur se la ŝarkoj tiom ne vorus ilin! Kiam mi ĵetis sur ilin, nome sur la ŝarkojn, ŝtonojn, do *ankaŭ ili komencis ĵeti ŝtonojn*, tiuj tapa-boys. Tion vi ne kredos, sinjoro Bondy. Fakto estas, ke ne malproksimen, ĉar ili havas manetojn ege kurtajn. Sed mirige estas. Se vi estas tiel lertaj, knaboj,
+”Nu, estas do bone,” ĝojiĝis kapitano van Toĥ. ”Ili estas ege bravaj kaj saĝaj, tiuj tapa-boys; kiam oni rakontas ion al ili, ili atentas same kiel hundo atentas sian mastron. Sed iliaj infanmanetoj — sciu, knabo, mi estas olda ulo kaj havas neniun familion… Jes, maljuna homo estas ege soleca,” murmuris la kapitano regante sian emocion. ”Ege ĉarmaj estas tiuj lacertoj, jes, jes. Nur se la ŝarkoj tiom ne vorus ilin! Kiam mi ĵetis sur ilin, nome sur la ŝarkojn, ŝtonojn, do *ankaŭ ili komencis ĵeti ŝtonojn*, tiuj tapa-boys. Tion vi ne kredos, sinjoro Bondy. Fakto estas, ke ne malproksimen, ĉar ili havas manetojn ege kurtajn. Sed mirige estas. Se vi estas tiel lertaj, knaboj,
 
 
 mi diras, provu malfermi per mia tranĉilo iun konkon.
@@ -969,16 +969,16 @@ mi estis — nu, tute thunderstruck.”
 
 ”Jes, richtik*. Kvazaŭ en vizio. Sed super tio mi tiom cerbumis, ke mi restis tie kun mia ŝipo ankoraŭ unu tagon. Kaj vespere denove al Devil Bay kaj denove mi vidis, kiel tiuj sharks voras miajn lacertojn. Tiunokte mi ĵuris, knabo, ke tio devas ŝanĝiĝi. Ankaŭ mi donis *al ili* mian honorvorton, sinjoro Bondy. *Tapa boys, Captain J. *
 
-*van To˛ promesas al vi ĉi tie sub la teruraj steloj, ke li helpos al vi.” *
+*van Toĥ promesas al vi ĉi tie sub la teruraj steloj, ke li helpos al vi.” *
 
 richtik — richtig *(germane)* ĝuste, korekte
 
 
 ***4. La komerca entrepreno***
 
-***de kapitano van To˛***
+***de kapitano van Toĥ***
 
-Kiam kapitano van To˛ ĉi tion rakontis, hirtiĝis lia nukhararo pro emocio kaj ekscito.
+Kiam kapitano van Toĥ ĉi tion rakontis, hirtiĝis lia nukhararo pro emocio kaj ekscito.
 
 ”Jes, sinjoro, tion mi ĵuris. Ekde tiu tempo, knabo, eĉ ne momenton mi estis trankvila. Sur la Batana insulo mi prenis miajn feriojn kaj sendis al la judoj en Amsterdamo cent kvindek sep perlojn, ĉion kion la bestetoj alportis al mi. Poste mi trovis ian ulon, li estis dajako kaj shark-killer*, mortiganta ŝarkojn per tranĉilo en la akvo.
 
@@ -1019,7 +1019,7 @@ Sed li naŭzis post ĝi. Dek kvin gutojn da opio. Li promesis neniam plu fari ti
 ”Jes, ĝi povas esti. La dekan de julio: Sergeant mortigis per tiu tranĉilo grandan jelly-fish* — ĝi estas ia bestaĉo kiel gelateno, kaj brulvundas kiel urtiko. Malbelega besto Jelly-fish — *(angle)* meduzo
 
 
-ĝi estas. Kaj nun atenton, sinjoro Bondy. *La dektrian de julio*: i estas ĉi tie substrekita. *Sergeant mortigis per tiu* *tranĉilo malgrandan ŝarkon*. Pezo sepdek funtojn. — Jen ĝi estas, sinjoro Bondy,” deklaris kapitano J. van To˛ solene.
+ĝi estas. Kaj nun atenton, sinjoro Bondy. *La dektrian de julio*: i estas ĉi tie substrekita. *Sergeant mortigis per tiu* *tranĉilo malgrandan ŝarkon*. Pezo sepdek funtojn. — Jen ĝi estas, sinjoro Bondy,” deklaris kapitano J. van Toĥ solene.
 
 ”Jen nigre sur la blanka. i estas la granda tago, knabo.
 
@@ -1042,7 +1042,7 @@ kaŭ al la bestoj. Ankaŭ iom da ligno mi donis al ili. Kaj du ferajn wheelbarow
 
 ”Jes, tiajn ĉarumojn. Por ke ili povu veturigi ŝtonojn por la digo. Ili, povruloj, devis ĉion treni en siaj antaŭaj piedetoj. Nu, amasegon da objektoj ili ricevis. Mi ne volus ilin trompi, nepre ne. Atendu, knabo, ion mi montros al vi.”
 
-Kapitano van To˛ levetis per unu mano la ventron kaj per la dua eltiris el la pantalonpoŝo tolsaketon. ”Ha, jen mi havas tion,” li diris kaj elŝutis ĝian enhavon sur la tablon. Tio estis proksimume mil perloj en ĉiuj grande-coj: etaj kiel kanabsemo, pli grandaj, pizograndaj, kelkaj grandaj kiel ĉerizo; perfektaj gutformaj perloj, bosaj barokperloj, perloj arĝentbrilaj, bluaj, perlamotaj, flave-taj, nigre nuancitaj kaj rozkoloraj. G. H. Bondy kvazaŭ havus vizion; li ne povis alie, li devis en ili manrasti, ruli ilin inter fingropintoj, kovri per ambaŭ polmoj —
+Kapitano van Toĥ levetis per unu mano la ventron kaj per la dua eltiris el la pantalonpoŝo tolsaketon. ”Ha, jen mi havas tion,” li diris kaj elŝutis ĝian enhavon sur la tablon. Tio estis proksimume mil perloj en ĉiuj grande-coj: etaj kiel kanabsemo, pli grandaj, pizograndaj, kelkaj grandaj kiel ĉerizo; perfektaj gutformaj perloj, bosaj barokperloj, perloj arĝentbrilaj, bluaj, perlamotaj, flave-taj, nigre nuancitaj kaj rozkoloraj. G. H. Bondy kvazaŭ havus vizion; li ne povis alie, li devis en ili manrasti, ruli ilin inter fingropintoj, kovri per ambaŭ polmoj —
 
 ”Kia beleco,” li suspiris kun mirego, ”kapitano, tio estas kiel sonĝo!”
 
@@ -1065,7 +1065,7 @@ G. H. Bondy opiniis esti en ia fabelo. ”Aĉetadi perlojn de ili?”
 
 ”Jes. Sed en Devil Bay ne plu estas perloj kaj sur aliaj insuloj estas neniuj tapa-boys. Do tiel statas, junulo.”
 
-Kapitano J. van To˛ triumfe plenblovis siajn vangojn.
+Kapitano J. van Toĥ triumfe plenblovis siajn vangojn.
 
 ”Jen ĝuste la granda negoco, kiun mi elpensis en mia kapo. Knabo,” li diris pikante la aeron per siaj dikaj fingroj,” ekde tiu tempo, kiam mi ekprotektis ilin, la lacertoj ja ege plimultiĝis! ĉar nun ili povas sin defendi, you
 
@@ -1089,7 +1089,7 @@ G. H. Bondy hezitis. ”Terure mi bedaŭras, kapitano,”
 
 li komencis nedecide, ”sed — vere mi ne scias —”
 
-La lazuraj okuloj de kapitano J. van To˛ pleniĝis de larmoj. ”Nu, tio estas malbona, knabo. Mi lasus al vi ĉiujn ĉi perlojn kiel … kiel guarantee* por la ŝipo, sed mi mem ne povas ĝin aĉeti. Mi scius pri ege taŭga ŝipo en Rotterdam … ĝi havas dizelon —”
+La lazuraj okuloj de kapitano J. van Toĥ pleniĝis de larmoj. ”Nu, tio estas malbona, knabo. Mi lasus al vi ĉiujn ĉi perlojn kiel … kiel guarantee* por la ŝipo, sed mi mem ne povas ĝin aĉeti. Mi scius pri ege taŭga ŝipo en Rotterdam … ĝi havas dizelon —”
 
 ”Kial vi ne proponis ĉi tiun negocon al iu en Nederlando?”
 
@@ -1108,11 +1108,11 @@ goods — *(angle)* varoj
 
 La kapitano vigliĝis. ”Mi laŭdas vin, sinjoro Bondy, sir.
 
-La ŝipoj estas nun treege malkaraj, vi povas aĉeti da ili plenan havenon —” Kapitano van To˛ komencis teknikan eksplikon, kie kaj por kio estas vendeblaj iaj vessels kaj boats kaj tank-steamers*; G. H. Bondy lin ne aŭskultis kaj nur observis lin; G. H. Bondy estis sperta pri homoj. Eĉ ne momenton li opiniis serioze la lacertojn de kapitano van To˛; sed la kapitano valoris la konsideron.
+La ŝipoj estas nun treege malkaraj, vi povas aĉeti da ili plenan havenon —” Kapitano van Toĥ komencis teknikan eksplikon, kie kaj por kio estas vendeblaj iaj vessels kaj boats kaj tank-steamers*; G. H. Bondy lin ne aŭskultis kaj nur observis lin; G. H. Bondy estis sperta pri homoj. Eĉ ne momenton li opiniis serioze la lacertojn de kapitano van Toĥ; sed la kapitano valoris la konsideron.
 
-Honesta, jes. Kaj li scias la staton tie malsupre. Frenezulo, fakte. Sed damne simpatia. En la koro de G. H. Bondy eksonis ia romantika kordo. ŝipoj kun perloj kaj kafo, ŝipoj kun spicoj kaj ĉiuj aromoj de Arabio. G. H. Bondy-n ekregis sento de distriĝo, kiu kutime aperis ĉe li antaŭ ĉiu granda kaj sukcesa decidiĝo; sento, esprimebla per vortoj: mi ne scias ja kial, sed versimile mi entreprenos tion. Dume Captain van To˛ skizis en la aero per la potencaj manegoj ŝipojn kun awning-decks* aŭ quarter-decks*, fabelajn ŝipojn, knabo —
+Honesta, jes. Kaj li scias la staton tie malsupre. Frenezulo, fakte. Sed damne simpatia. En la koro de G. H. Bondy eksonis ia romantika kordo. ŝipoj kun perloj kaj kafo, ŝipoj kun spicoj kaj ĉiuj aromoj de Arabio. G. H. Bondy-n ekregis sento de distriĝo, kiu kutime aperis ĉe li antaŭ ĉiu granda kaj sukcesa decidiĝo; sento, esprimebla per vortoj: mi ne scias ja kial, sed versimile mi entreprenos tion. Dume Captain van Toĥ skizis en la aero per la potencaj manegoj ŝipojn kun awning-decks* aŭ quarter-decks*, fabelajn ŝipojn, knabo —
 
-”Sciu do, kapitano Vanto˛,” subite diris G. H. Bondy,
+”Sciu do, kapitano Vantoĥ,” subite diris G. H. Bondy,
 
 ”venu ĉi tien post dek kvar tagoj. Ni parolos denove pri la ŝipo.”
 
@@ -1121,7 +1121,7 @@ vessels and boats and tanksteamers — *(angle)* ŝipoj kaj boatoj kaj cisternŝ
 awning-decks — *(angle)* tegitaj ferdekoj quaterdecks — *(angle)* luksa parto super ferdeko sur ŝip-pruo
 
 
-Captain van To˛ komprenis, kiom signifas tia vorto. Li ekruĝis pro ĝojo kaj elvortigis: ”Kaj la lacertojn, — ĉu mi povas ankaŭ ilin kunpreni sur la ŝipon?”
+Captain van Toĥ komprenis, kiom signifas tia vorto. Li ekruĝis pro ĝojo kaj elvortigis: ”Kaj la lacertojn, — ĉu mi povas ankaŭ ilin kunpreni sur la ŝipon?”
 
 ”Jes ja. Nur, mi petas vin, antaŭ neniu menciu ilin. La homoj opinius, ke vi freneziĝis — kaj ankaŭ mi.”
 
@@ -1137,10 +1137,10 @@ Captain van To˛ komprenis, kiom signifas tia vorto. Li ekruĝis pro ĝojo kaj e
 
 ”Kio?”
 
-”Diable, kiel nur ili nomiĝis.” Kapitano van Toęnpense palpebrumis per la lazuraj okuloj. ”Mi havas tian malsaĝan kapon, homo. Mi ne plu scias, kiel tiuj du boys fakte nomiĝis.”
+”Diable, kiel nur ili nomiĝis.” Kapitano van Toĥnpense palpebrumis per la lazuraj okuloj. ”Mi havas tian malsaĝan kapon, homo. Mi ne plu scias, kiel tiuj du boys fakte nomiĝis.”
 
 
-***5. Kapitano J. van To˛***
+***5. Kapitano J. van Toĥ***
 
 ***kaj liaj dresitaj saŭroj***
 
@@ -1171,13 +1171,13 @@ Dingle ĝojigite ekgrimacis. ”ĉu ĉi tie estas YMCA?”
 
 ”Kapitano?”
 
-”Ia van To˛, nederlandano aŭ io.”
+”Ia van Toĥ, nederlandano aŭ io.”
 
-La svedo Jensen enpensiĝis. ”Kapitano van To˛. Kun tiu ankaŭ mi veturadis antaŭ jaroj, frato. ŝipo: Kandong Bandoeng. Linio: de satano al diablo. Dika, kalva kaj li insultas ankaŭ malaje, por ke da ĝi estu pli multe. Mi konas lin bone.”
+La svedo Jensen enpensiĝis. ”Kapitano van Toĥ. Kun tiu ankaŭ mi veturadis antaŭ jaroj, frato. ŝipo: Kandong Bandoeng. Linio: de satano al diablo. Dika, kalva kaj li insultas ankaŭ malaje, por ke da ĝi estu pli multe. Mi konas lin bone.”
 
 ”ĉu li estis jam tiam tia frenezulo?”
 
-La svedo kapneis. ”La maljuna van Toęstas all right, homo.”
+La svedo kapneis. ”La maljuna van Toĥstas all right, homo.”
 
 ”ĉu jam tiam li kunveturigadis siajn lacertojn?”
 
@@ -1215,7 +1215,7 @@ La svedo nur jesis.
 
 ”Jam li havas sufiĉe, sinjoro, diris la maato, kaj verŝis sur mian kapon tinon da akvo. Kaj en Kakopo mi estis surlandigita.” Sinjoro Dingle forkraĉis malproksimen kaj plat-arke. ”Por la oldulo pli gravis la bestaĉoj ol la homoj. ĉu vi scias, ke li instruis ilin paroli? Per mia animo, li fermadis sin kun ili kaj dum horoj instruis ilin paroli.
 
-Mi opinias, ke li dresas ilin por cirko. Sed la plej stranga estas, ke li enlasas ilin en la akvon. Li haltas ĉe ia idiota insuleto, boatveturas apud la bordo kaj mezuras la profundojn; poste li ŝlosas sin ĉe la cisternoj, malfermas hatch* en la ŝipflanko kaj enlasas la bestaĉojn en la akvon. Homo, ili saltas tra la luko unu post la alia, kiel dresitaj fokoj, ĉiam dek aŭ dek du — Kaj poste nokte la maljuna van To˛ navigas al la bordo kun iaj kestetoj. Kio estas interne, neniu darfas scii. Poste oni plu navigas. Do tiel statas kun la olda To˛, Jensen. Strange. Ege strange.”
+Mi opinias, ke li dresas ilin por cirko. Sed la plej stranga estas, ke li enlasas ilin en la akvon. Li haltas ĉe ia idiota insuleto, boatveturas apud la bordo kaj mezuras la profundojn; poste li ŝlosas sin ĉe la cisternoj, malfermas hatch* en la ŝipflanko kaj enlasas la bestaĉojn en la akvon. Homo, ili saltas tra la luko unu post la alia, kiel dresitaj fokoj, ĉiam dek aŭ dek du — Kaj poste nokte la maljuna van Toĥ navigas al la bordo kun iaj kestetoj. Kio estas interne, neniu darfas scii. Poste oni plu navigas. Do tiel statas kun la olda Toĥ, Jensen. Strange. Ege strange.”
 
 La okuloj de sinjoro Dingle rigidiĝis. ”Dio ĉiopova, Jen-Hatch — *(angle)* luko (aperturo)
 
@@ -1224,7 +1224,7 @@ sen, kiel mi angoris pro tio. Mi drinkis, homo, mi drinkis freneze; kaj kiam ĝi
 
 Jensen nur ŝultrolevetis.
 
-”Kaj la germano Peters diris, ke sur Manihiki Islands, kiam li veturigis la kapitanon al la bordo, li kaŝis sin post ŝtonbloko kaj rigardis, kion tie la maljuna To˛ faras kun la kestetoj. Homo, la saŭroj, li diris, malfermis ilin mem, kiam la oldulo donis al ili ĉizilon. Kaj ĉu vi scias, kio estis en la kestetoj? Li diris, tranĉiloj, kamarado. Tiel longaj tranĉiloj kaj harpunoj kaj iaj aĵoj. Homo, tamen mi ne kredas al Peters, ĉar li havas okulvitron surnaze, sed miriga ĝi estas. Kion vi opinias?”
+”Kaj la germano Peters diris, ke sur Manihiki Islands, kiam li veturigis la kapitanon al la bordo, li kaŝis sin post ŝtonbloko kaj rigardis, kion tie la maljuna Toĥ faras kun la kestetoj. Homo, la saŭroj, li diris, malfermis ilin mem, kiam la oldulo donis al ili ĉizilon. Kaj ĉu vi scias, kio estis en la kestetoj? Li diris, tranĉiloj, kamarado. Tiel longaj tranĉiloj kaj harpunoj kaj iaj aĵoj. Homo, tamen mi ne kredas al Peters, ĉar li havas okulvitron surnaze, sed miriga ĝi estas. Kion vi opinias?”
 
 Al Jens Jensen ŝvelis la fruntvejnoj. ”Mi diras do al vi,”
 
@@ -1233,20 +1233,20 @@ li murmuris, ”tiu via germano ŝovas la nazon en aferojn, sailor-hospital — 
 
 kiuj ne rilatas lin, komprenite? Kaj mi diras al vi, ke mi ne konsilas tion al li.”
 
-”Do skribu tion al li,” mokis la irlandano. ”La plej certa adreso estas la infero, tie li tion versimile ricevos. Sed ĉu vi scias, kio mirigas min? Ke la olda To˛ iradas de temp’ al tempo viziti siajn saŭrojn en tiuj lokoj, kie li elmetis ilin. Per mia animo, Jensen. Nokte li igas sin elŝipigi sur la bordo kaj revenas nur matene. Do diru al mi, Jensen, kiun li havas tie. Kaj diru al mi, kio estas en la paketoj, kiujn li sendas en Eŭropon. Rigardu, tiel eta paketo, kaj li asekuras ĝin je mil pundoj.”
+”Do skribu tion al li,” mokis la irlandano. ”La plej certa adreso estas la infero, tie li tion versimile ricevos. Sed ĉu vi scias, kio mirigas min? Ke la olda Toĥ iradas de temp’ al tempo viziti siajn saŭrojn en tiuj lokoj, kie li elmetis ilin. Per mia animo, Jensen. Nokte li igas sin elŝipigi sur la bordo kaj revenas nur matene. Do diru al mi, Jensen, kiun li havas tie. Kaj diru al mi, kio estas en la paketoj, kiujn li sendas en Eŭropon. Rigardu, tiel eta paketo, kaj li asekuras ĝin je mil pundoj.”
 
 ”De kie vi scias tion?” morniĝis la svedo ankoraŭ pli sombre.
 
-”Kion oni scias, tion oni scias,” diris sinjoro Dingle eviteme. ”Kaj ĉu vi scias, de kie la maljuna To˛ veturigas la saŭrojn? El Devil Bay. El la Diabla Golfo, Jensen.
+”Kion oni scias, tion oni scias,” diris sinjoro Dingle eviteme. ”Kaj ĉu vi scias, de kie la maljuna Toĥ veturigas la saŭrojn? El Devil Bay. El la Diabla Golfo, Jensen.
 
 Tie mi havas iun konaton, li estas agento kaj klera homo, kaj tiu diris al mi, homo, tio tute ne estas dresitaj saŭroj.
 
-Nepre ne! Tion oni rakontu al etaj infanoj, ke temas nur pri bestoj. Kredigu nenion al vi, Jensen.” Sinjoro Dingle signifoplene palpebrumis. ”Jen ĝi statas, Jensen, sciu tion. Kaj al mi vi rakontas, ke Captain van Toęstas all right.”
+Nepre ne! Tion oni rakontu al etaj infanoj, ke temas nur pri bestoj. Kredigu nenion al vi, Jensen.” Sinjoro Dingle signifoplene palpebrumis. ”Jen ĝi statas, Jensen, sciu tion. Kaj al mi vi rakontas, ke Captain van Toĥstas all right.”
 
 ”Diru tion ankoraŭ foje,” raŭkis la granda svedo mi-nace.
 
 
-”Se la olda Toęstus all right, do li ne transportus la diablojn tra la mondo … kaj ne elmetadus ilin ĉie sur insulojn, kiel pedikojn en peltmantelon. Jensen, en tempo, dum kiu mi estis kun li, li distribuis plurajn milojn da ili. La maljuna To˛ vendis sian animon, homo. Kaj mi scias, kion donas la diabloj al li por tio. Rubenojn, perlojn kaj similajn aĵojn. Ja vi povas pensi, senpage li ne farus tion.”
+”Se la olda Toĥstus all right, do li ne transportus la diablojn tra la mondo … kaj ne elmetadus ilin ĉie sur insulojn, kiel pedikojn en peltmantelon. Jensen, en tempo, dum kiu mi estis kun li, li distribuis plurajn milojn da ili. La maljuna Toĥ vendis sian animon, homo. Kaj mi scias, kion donas la diabloj al li por tio. Rubenojn, perlojn kaj similajn aĵojn. Ja vi povas pensi, senpage li ne farus tion.”
 
 Jens Jensen punciĝis. ”Kaj ĉu tio vin rilatas?” li ekkriegis kaj pugnofrapis la tablon. ”Zorgu pri viaj damnaj aferoj!”
 
@@ -1254,14 +1254,14 @@ La malgranda Dingle pro ektimo eksaltetis. ”Mi petas vin,” li ekbalbutis kon
 
 ”Estis, Pat,” diris morne la svedo. ”Mi vidis ilin.”
 
-”Ne, Jensen,” Dingle estis konvinkanta lin. ”vi havis nur deliron. La maljuna Toęstas all right, sed li ne bezonus kolporti la diablojn tra la mondo. Sciu, kiam mi estos hejme, mi igos celebri meson por lia animo. Oni pendumu min, Jensen, se mi ne faros tion.”
+”Ne, Jensen,” Dingle estis konvinkanta lin. ”vi havis nur deliron. La maljuna Toĥstas all right, sed li ne bezonus kolporti la diablojn tra la mondo. Sciu, kiam mi estos hejme, mi igos celebri meson por lia animo. Oni pendumu min, Jensen, se mi ne faros tion.”
 
 
 ”En nia konfesio,” muĝis Jensen melankolie, ”oni ne faras tion. Kion vi opinias, Pat, ĉu helpos, se oni igas celebri meson por iu?”
 
 ”Homo, treege,” vortimpetis la irlandano. ”Mi aŭdis kazojn ĉe ni, kiam ĝi helpis … nu, ankaŭ en la plej pezaj kazoj. enerale kontraŭ diabloj kaj entute, sciu.”
 
-”Ankaŭ mi igos celebri katolikan meson,” decidiĝis Jensen. ”por Captain van To˛. Sed mi igos ĝin celebri ĉi tie, en Marsejlo. Mi opinias, ke ĉi tie en tiu granda preĝejo oni faras tion pli malkare, nome kvazaŭ por la fa-brikprezo.”
+”Ankaŭ mi igos celebri katolikan meson,” decidiĝis Jensen. ”por Captain van Toĥ. Sed mi igos ĝin celebri ĉi tie, en Marsejlo. Mi opinias, ke ĉi tie en tiu granda preĝejo oni faras tion pli malkare, nome kvazaŭ por la fa-brikprezo.”
 
 ”Povas esti; sed la irlanda meso estas pli bona. ĉe ni, homo, estas diablaj uloj, kiuj scias tute sorĉi. Tute kiel fakiroj aŭ paganoj.”
 
@@ -1278,7 +1278,7 @@ Jens Jensen rigardis trans lian ŝultron. ”Do skribu supre, ke ĝi estas via k
 
 Kaj sinjoro Dingle elŝovante la langon pro la penego kaj saliv-humidigante la krajonon lante skribis: *Kvitanco*
 
-*mi konfirmas perĉi tio kede Jen Jensen* *mi akceptis pormeso por Animo de Captn* *To˛ du dekdu frankojn*
+*mi konfirmas perĉi tio kede Jen Jensen* *mi akceptis pormeso por Animo de Captn* *Toĥ du dekdu frankojn*
 
 *Pat Dingle*
 
@@ -1307,7 +1307,7 @@ Bona Dio, kiel bele, kiel bele estas ĉi tie! Domaĝe, ke *Li * ne vidas tion. M
 Koreto *Li * estas nome artistino. Filmartistino. Ankoraŭ ŝi ne ludis, sed firme ŝi decidiĝis esti la plej granda filmaktorino de ĉiuj jarcentoj; kaj kion *Li * ekintencas, tion ŝi faros. Jen ĝuste tio, kion la patrino Loeb ne komprenas; artistino estas simple — artistino, kaj ne povas esti kiel aliaj knabinoj. Kaj cetere la aliaj knabinoj estas neniel pli bonaj, decidis Mr. Abe; ekzemple tiu Judy sur la jakto, tia riĉa knabino — mi scias ja, ke Fred iradas en ŝian kabinon. *ĉiun * nokton, mi petas, dume mi kaj *Li *… Simple *Li * ne estas *tia. * Mi deziras tion al Baseball* Fred, diris al si Abe grandanime, li estas amiko el universitato; sed ĉiun nokton — tion *tiel * riĉa knabino ne bezonus fari. Mi opinias, knabino el tia familio kiel Judy. Kaj Judy estas nenia artistino. (Pri kio la knabinoj iam flustras, reme-Baseball — *(angle)* basbalo, bazopilko
 
 
-moris Abe; kiel iliaj okuloj ĉe tio brilas kaj ili ˛i˛i˛ias —
+moris Abe; kiel iliaj okuloj ĉe tio brilas kaj ili ĥiĥiĥias —
 
 Pri *tiaj * aferoj neniam *mi * parolas kun Fred.) ( *Li * ne bezonus trinki tiom da kokteloj, poste ŝi ne scias, kion ŝi parolas.) (Ekzemple hodiaŭ posttagmeze, tio estis superflua —) (Mi opinias, kiel ŝi kaj Judy ekdisputis, kiu el ili havas pli belajn krurojn. Memkomprene, ke *Li*. Tion mi scias.) (Kaj Fred ne bezonus havi tian idiotan ideon aranĝi konkurson pri la plej belaj kruroj. Tion oni povas fari ie en Palm Beach, sed ne en la privata societo. Kaj la knabinoj ne bezonus *tiel alten * refaldi la jupojn. Tio ja ne estis *nur * la kruroj. Almenaŭ ne *Li*. Kaj ĝuste antaŭ Fred!
 
@@ -1845,9 +1845,7 @@ DE INDUSTRIISTO EL MILVOKIO FILMAS FOSILIAJN SAŬROJN.”
 
 proponis Abe poezie.
 
-”JAKTO GLORIA PICKFORD MALKOVRAS NEKO-
-
-NATAJN ESTAĴOJN,” konsilis la kapitano. ”Aŭ MISTERO DE LA INSULO TAHUARA.”
+”JAKTO GLORIA PICKFORD MALKOVRAS NEKONATAJN ESTAĴOJN,” konsilis la kapitano. ”Aŭ MISTERO DE LA INSULO TAHUARA.”
 
 ”Tio povus esti nur subtitolo,” diris Fred. ”La titolo devas diri multe pli.”
 
@@ -1858,9 +1856,7 @@ MONSTROJ,” aŭdiĝis Judy. ”Fred estis fabela atakante ilin. Nur bone ĝi ri
 La kapitano tusetis. ”Nome, mi ekkuris pli frue, fraŭlino Judy; sed ne pri tio ni parolu. Mi opinias, ke la titolo
 
 
-sonu science, sinjoro. Sobre kaj … nu, science. ANTAŭ-
-
-LU-VA FAŬNO SUR PACIFIKA INSULO.”
+sonu science, sinjoro. Sobre kaj … nu, science. ANTAŭLU-VA FAŬNO SUR PACIFIKA INSULO.”
 
 ”Antaŭliduva,” korektis Fred. ”Ne, antaŭviduala. Diable, kiel ĝi estas. Antiluvia. Anteduvia. Ne, ne eblas. Ni devas doni al tio ian pli simplan titolon, por ke ĉiu povu
 
@@ -1881,9 +1877,7 @@ Fred kapneis. ”Tro longa, Judy. Pli longa ol la bestaĉoj kune kun la vosto. L
 *PRASAŬROJ! KURAA KAPITANO ATAKAS LA* *ANTAŬDILUVAJN MONSTROJN! * Homo, ĝi devas tinti, tiu titolo!
 
 
-DERNA VIRINO VENKAS LA PRATEMPAJN SAŭ-
-
-ROJN! FOSILIAJ REPTILIOJ PREFERAS BLONDULI-NOJN!”
+DERNA VIRINO VENKAS LA PRATEMPAJN SAŭROJN! FOSILIAJ REPTILIOJ PREFERAS BLONDULI-NOJN!”
 
 ”Abe,” aŭdiĝis karulino *Li*. ”Vi, mi havas ideon —”
 
@@ -1932,7 +1926,7 @@ Sieboldia maxima, Tritomegas Sieboldii aŭ Megalobatrachus Sieboldi), sed malpre
 
 ***8. Andrias Scheuchzeri****
 
-Senfina estas la homa scivolemo. La homoj ne kontentiĝas kun tio, ke profesoro J. W. Hopkins (Yale Un.), tiutempe la plej granda aŭtoritatulo en la fako de reptilioj, deklaris ĉi tiujn misterajn estaĵojn nescienca blufo kaj nura fantazio; en la fakpreso kaj en ĵurnaloj komencis multiĝi informoj pri apero de la ĝis nun nekonataj bestoj, similaj al grandegaj salamandroj, en la plej diversaj lokoj de Pacifiko. Relative fidindaj indikoj citis la trovejojn sur Salomon-Insuloj, sur Insulo Schouten, sur Kapingamarangi, Butaritari kaj Tapeteuea, plue sur aro da insuletoj: Nukufetau, Funafuti, Nukonono kaj Fukaofu, poste ĝis sur Hiau, Uahuka, Uapu kaj Pukapu-ka. Estis citataj famoj pri la diabloj de kapitano van To˛
+Senfina estas la homa scivolemo. La homoj ne kontentiĝas kun tio, ke profesoro J. W. Hopkins (Yale Un.), tiutempe la plej granda aŭtoritatulo en la fako de reptilioj, deklaris ĉi tiujn misterajn estaĵojn nescienca blufo kaj nura fantazio; en la fakpreso kaj en ĵurnaloj komencis multiĝi informoj pri apero de la ĝis nun nekonataj bestoj, similaj al grandegaj salamandroj, en la plej diversaj lokoj de Pacifiko. Relative fidindaj indikoj citis la trovejojn sur Salomon-Insuloj, sur Insulo Schouten, sur Kapingamarangi, Butaritari kaj Tapeteuea, plue sur aro da insuletoj: Nukufetau, Funafuti, Nukonono kaj Fukaofu, poste ĝis sur Hiau, Uahuka, Uapu kaj Pukapu-ka. Estis citataj famoj pri la diabloj de kapitano van Toĥ
 
 (ĉefe en regiono de Melanezio) kaj pri tritonoj de fraŭlino Lily (pli multe en Polinezio); do la ĵurnaloj konklu-Andrias Scheuchzeri — giganta salamandro; nomita laŭ la svisa natursciencisto d-ro Johann Scheuchzer (1672-1733), kiu en la jaro 1726 en rokrompejo de oeninga kalkŝtono malkovris ĝiajn fosiliajn spurojn. En sia traktaĵo ”Homo diluvii testis” (Homo kiel atestanto de diluvo) li skribis, ke la fosiliiĝinta salamandro egalas al la homa skeleto kaj tial temas pri antaŭdiluvia homo.
 
@@ -2107,9 +2101,7 @@ El la interno aŭdeblis grincado de balailo kaj monotona voĉo ion silabumanta.
 
 ”Ion alian, Andy,” respondis la alia voĉo.
 
-”ĈU VENKOS EN LA NUNJARA DERBIO PELHAM-
-
-BEAUTY Aŭ GOBERNADOR?”
+”ĈU VENKOS EN LA NUNJARA DERBIO PELHAMBEAUTY Aŭ GOBERNADOR?”
 
 ”Pelham-Beauty,” diris la alia voĉo. ”Sed legu.”
 
@@ -2310,15 +2302,15 @@ se eblas pri ia paroli — konsistas ĝuste el imagoj kaj opinioj tiutempe kuran
 Malgraŭ ĉi tiu sobra ekspertizo de la fakuloj la Parolanta salamandro iĝis sensacio de la londona zoo. Karulo Andy estis sieĝata de homoj, volantaj konversacii kun ĝi pri ĉio ebla, komencante de la vetero kaj finante ĉe la ekonomia krizo kaj politika situacio. Dume li ricevadis de siaj vizitantoj tiom da ĉokolado kaj bombonoj, ke ĝi peze malsaniĝis je stomaka kaj intesta kataroj. La fako salamandroj devis esti fine fermita, sed estis jam malfrue; Andrias Scheuchzeri, nomata Andy, pereis je sekvoj de sia populareco. Kiel oni vidas, gloro demoralizas ankaŭ salamandrojn.
 
 
-***10. Kermeso en Nové Straôecí***
+***10. Kermeso en Nové Straŝecí***
 
-Sinjoro Povondra, pordisto en la domo de Bondy, pasigis siajn feriojn ĉifoje en sia naskiĝurbo. Postmorgaŭ estis okazonta kermeso; kaj kiam sinjoro Povondra eliris el la domo, kondukante sian okjaran Franciskon je la mano, tuta Nové Straôecí bonodoris de kukoj kaj trans la straton hastis virinoj kaj knabinoj, portantaj neba-kitajn kukojn al la bakisto. Sur la placo jam konstruis siajn standojn du sukeraĵistoj, unu foirulo kun vitro kaj porcelano kaj iu bruanta sinjorino, vendanta ĉiaspecan merceron. Kaj poste estis tie tolbudo de ĉiuj flankoj kovrita per tukegoj. Eta viro, staranta sur eskalo, ĝuste estis firmiganta surskribon supre.
+Sinjoro Povondra, pordisto en la domo de Bondy, pasigis siajn feriojn ĉifoje en sia naskiĝurbo. Postmorgaŭ estis okazonta kermeso; kaj kiam sinjoro Povondra eliris el la domo, kondukante sian okjaran Franciskon je la mano, tuta Nové Straŝecí bonodoris de kukoj kaj trans la straton hastis virinoj kaj knabinoj, portantaj neba-kitajn kukojn al la bakisto. Sur la placo jam konstruis siajn standojn du sukeraĵistoj, unu foirulo kun vitro kaj porcelano kaj iu bruanta sinjorino, vendanta ĉiaspecan merceron. Kaj poste estis tie tolbudo de ĉiuj flankoj kovrita per tukegoj. Eta viro, staranta sur eskalo, ĝuste estis firmiganta surskribon supre.
 
 Sinjoro Povondra haltis por vidi, kio ĝi estos.
 
 La seka vireto descendis desur la eskaleto kaj kontente rigardis la pendigitan surskribon. Kaj sinjoro Povondra legis surprizite:
 
-K a p i t a n o J. v a n T O ˘
+K a p i t a n o J. v a n T O Ĥ
 
 kaj
 
@@ -2339,18 +2331,18 @@ Enirpago Kâs 2,— Infanoj en akompano
 
 de gepatroj nur duonon!
 
-Sinjoro Povondra ekhezitis. Du kronojn kaj unu kronon por la bubo, tio estas sufiĉe multe. Sed Francisko bone lernas, kaj koni ekzotajn bestojn apartenas al la klereco. Sinjoro Povondra estis preta ion oferi por la klereco kaj tial li alpaŝis al la seka eta hometo. ”Amiko,” li diris, ”mi volus paroli kun kapitano van To˛.”
+Sinjoro Povondra ekhezitis. Du kronojn kaj unu kronon por la bubo, tio estas sufiĉe multe. Sed Francisko bone lernas, kaj koni ekzotajn bestojn apartenas al la klereco. Sinjoro Povondra estis preta ion oferi por la klereco kaj tial li alpaŝis al la seka eta hometo. ”Amiko,” li diris, ”mi volus paroli kun kapitano van Toĥ.”
 
 La vireto streĉis la bruston en la striita trikoto. ”Tiu estas mi, sinjoro.”
 
-”ĉu vi estas kapitano van To˛?” ekmiris sinjoro Povondra.
+”ĉu vi estas kapitano van Toĥ?” ekmiris sinjoro Povondra.
 
 ”Jes, sinjoro,” diris la vireto kaj montris sur sia pojno tatuitan ankron.
 
 
-Sinjoro Povondra enpense palpebrumis. ĉu eblus, ke tiu kapitano tiom ŝrumpus? Tio ja ne eblas. ”Nome, mi konas kapitanon van To˛ persone,” li diris. ”Mi estas Povondra.”
+Sinjoro Povondra enpense palpebrumis. ĉu eblus, ke tiu kapitano tiom ŝrumpus? Tio ja ne eblas. ”Nome, mi konas kapitanon van Toĥ persone,” li diris. ”Mi estas Povondra.”
 
-”Jen io alia,” diris la vireto. ”Sed la salamandroj estas fakte de kapitano van To˛, sinjoro. Garantiite aŭtentikaj aŭstraliaj saŭroj, sinjoro. Bonvolu eniri. uste komenciĝas granda prezentado,” li grakis, levante la tukegon ĉe la enirejo.
+”Jen io alia,” diris la vireto. ”Sed la salamandroj estas fakte de kapitano van Toĥ, sinjoro. Garantiite aŭtentikaj aŭstraliaj saŭroj, sinjoro. Bonvolu eniri. uste komenciĝas granda prezentado,” li grakis, levante la tukegon ĉe la enirejo.
 
 ”Venu, Francisko,” diris la patro Povondra kaj eniris internen. Al la tableto rapide sidiĝis neordinare dika kaj granda sinjorino. Kia stranga paro, ekmiris sinjoro Povondra, pagante siajn tri kronojn. Interne de la budo estis nenio, nur iom malagrabla fetoro kaj lada bankuvo.
 
@@ -2476,16 +2468,16 @@ ekzistadon? ĉu eble iel ŝanĝiĝis la vivkondiĉoj por ĉi tiu fosilia salaman
 
 **Moŝta sinjoro, **
 
-pasintjare mi aĉetis domon sur la placo en Âáslav. Dum trarigardo de la domo mi trovis en la subtegmento keston kun ĉefe malnovaj raraj, plejparte sciencaj verkoj, kiel ekzemple du jarkolektojn de la Hëbl*-gazeto *Hyllos* el la jaroj 1821-22, de Jan Svatopluk Presl* La Mamula-ro, de Adalberto Sedláâek* Bazoj de la naturscienco aŭ de fiziko, dek naŭ jarkolektojn de la publika verko enciklopedia *Krok* * kaj dek tri jarkolektojn de la *Revuo de la* Hëbl — Jan Hëbl ĉeą verkisto (1786-1834), eldoninto de la popularscienca gazeto ”Hyllos”
+pasintjare mi aĉetis domon sur la placo en Âáslav. Dum trarigardo de la domo mi trovis en la subtegmento keston kun ĉefe malnovaj raraj, plejparte sciencaj verkoj, kiel ekzemple du jarkolektojn de la Hëbl*-gazeto *Hyllos* el la jaroj 1821-22, de Jan Svatopluk Presl* La Mamula-ro, de Adalberto Sedláâek* Bazoj de la naturscienco aŭ de fiziko, dek naŭ jarkolektojn de la publika verko enciklopedia *Krok* * kaj dek tri jarkolektojn de la *Revuo de la* Hëbl — Jan Hëbl ĉeĥ verkisto (1786-1834), eldoninto de la popularscienca gazeto ”Hyllos”
 
-Presl — Jan Svatopluk Presl (1791-1849) eminenta ĉeą natursciencisto
+Presl — Jan Svatopluk Presl (1791-1849) eminenta ĉeĥ natursciencisto
 
-Sedláâek — Vojtŭch Sedláâek (1785-1836) ĉeą verkisto kaj sciencisto
+Sedláâek — Vojtŭch Sedláâek (1785-1836) ĉeĥ verkisto kaj sciencisto
 
-*Krok* — la unua ĉeą scienca gazeto en la jaroj 1821-1840
+*Krok* — la unua ĉeĥ scienca gazeto en la jaroj 1821-1840
 
 
-*ĉeą Muzeo**. En la traduko de Presl Dialogo pri la ren-versoj de la terkrusto de Cuvier (el la jaro 1834) mi trovis kiel legosignon eltranĉaĵon el iu malnova gazeto, en kiu estis presita raporto pri iaj strangaj saŭroj.
+*ĉeĥ Muzeo**. En la traduko de Presl Dialogo pri la ren-versoj de la terkrusto de Cuvier (el la jaro 1834) mi trovis kiel legosignon eltranĉaĵon el iu malnova gazeto, en kiu estis presita raporto pri iaj strangaj saŭroj.
 
 Kiam mi legis Vian rimarkindan artikolon pri la misteraj salamandroj, mi rememoris tiun legosignon kaj elserĉis ĝin. Mi opinias, ke ĝi povus Vin interesi, kaj tial kiel entuziasma amiko de la naturo kaj Via fervora leganto mi sendas ĝin al Vi.
 
@@ -2497,7 +2489,7 @@ Sur la almetita gazet-deŝiraĵo estis citita nek titolo nek jaro; sed laŭ pres
 
 **PRI HOMLACERTOJ. **
 
-En iu fremdlanda gazeto ni legosciighas, ke certa kapitano (komandanto) de angla militshipo, reveninta el *Âasopis âeského muzea — Gazeto de la ĉeą Muzeo*, aperanta en la jaroj 1827-1831
+En iu fremdlanda gazeto ni legosciighas, ke certa kapitano (komandanto) de angla militshipo, reveninta el *Âasopis âeského muzea — Gazeto de la ĉeĥ Muzeo*, aperanta en la jaroj 1827-1831
 
 
 foraj landoj, donis raporton pri strangaj rampuloj, kiujn li trovis sur iu malgranda insulo en la maro Aŭstralia.
@@ -2535,11 +2527,11 @@ Prezidanto G. H. Bondy sonorigis kaj leviĝis.
 
 ”Estimataj sinjoroj!” li komencis, ”mi havas la honoron inaŭguri ĉi tiun eksterordinaran ĝeneralan kunvenon de Pacifika Eksport-Kompanio. Mi bonvenigas ĉiujn ĉeestantojn kaj dankas ilin pro ilia multnombra partopreno.”
 
-”Sinjoroj,” li daŭrigis per emocia voĉo, ”mi havas fu-nebran devon anonci al vi afliktan informon. Kapitano Jan van To˛ ne plu ekzistas. Mortis nia, por tiel diri, fondinto, patro de la feliĉa ideo ligi komercajn rilatojn kun miloj da insuloj en la ekstrema Pacifiko, nia unua kapitano kaj la plej fervora kunlaboranto. Li mortis komence de ĉi tiu jaro sur la ferdeko de nia ŝipo Ôárka proksime al la Faning-Insulo, trafita de apopleksio, en deĵo-ra funkcio. (Versimile li muĝegis, povrulo, preterpase ekpensis sinjoro Bondy.) Mi petas vin, honori helan memoron pri li per ekstaro.”
+”Sinjoroj,” li daŭrigis per emocia voĉo, ”mi havas fu-nebran devon anonci al vi afliktan informon. Kapitano Jan van Toĥ ne plu ekzistas. Mortis nia, por tiel diri, fondinto, patro de la feliĉa ideo ligi komercajn rilatojn kun miloj da insuloj en la ekstrema Pacifiko, nia unua kapitano kaj la plej fervora kunlaboranto. Li mortis komence de ĉi tiu jaro sur la ferdeko de nia ŝipo Ŝárka proksime al la Faning-Insulo, trafita de apopleksio, en deĵo-ra funkcio. (Versimile li muĝegis, povrulo, preterpase ekpensis sinjoro Bondy.) Mi petas vin, honori helan memoron pri li per ekstaro.”
 
-La sinjoroj leviĝis, bruetante per seĝoj, kaj staris en solena silento, regataj de la komuna penso, ĉu la ĝenerala kunveno ne daŭros tro longe. (Povra amiko Vanto˛, pensis kun sincera emocio G. H. Bondy. Kiel nun li aspektas! Versimile oni ĵetis lin desur lignotabulo en la maron — kiel ĝi ekplaŭdegis! Jes ja, li estis brava homo, kaj havis tiel bluajn okulojn —)
+La sinjoroj leviĝis, bruetante per seĝoj, kaj staris en solena silento, regataj de la komuna penso, ĉu la ĝenerala kunveno ne daŭros tro longe. (Povra amiko Vantoĥ, pensis kun sincera emocio G. H. Bondy. Kiel nun li aspektas! Versimile oni ĵetis lin desur lignotabulo en la maron — kiel ĝi ekplaŭdegis! Jes ja, li estis brava homo, kaj havis tiel bluajn okulojn —)
 
-”Mi dankas al vi, sinjoroj,” li aldiris mallonge, ”ke vi rememoris kun tia pietato kapitanon van To˛, mian personan amikon. Mi petas direktoron sinjoron Volavka, ke li konigu al vi ekonomiajn rezultojn, kun kiuj P.E.K. povas ĉijare kalkuli. La ciferoj ankoraŭ ne estas definitivaj, sed mi petas, ne atendu, ke ili povus esence ŝanĝiĝi an-taŭ la fino de la jaro. Mi petas do.”
+”Mi dankas al vi, sinjoroj,” li aldiris mallonge, ”ke vi rememoris kun tia pietato kapitanon van Toĥ, mian personan amikon. Mi petas direktoron sinjoron Volavka, ke li konigu al vi ekonomiajn rezultojn, kun kiuj P.E.K. povas ĉijare kalkuli. La ciferoj ankoraŭ ne estas definitivaj, sed mi petas, ne atendu, ke ili povus esence ŝanĝiĝi an-taŭ la fino de la jaro. Mi petas do.”
 
 ”Tre estimataj sinjoroj,” komencis lirli sinjoro direktoro Volavka, kaj nun li estis en sia elemento. ”Stato sur perlo-merkato tre nekontentiga. Post la pasinta jaro, kiam la perlo-produktado kompare al la favora jaro 1925
 
@@ -2551,7 +2543,7 @@ estis preskaŭ dudekobligita, la perloj komencis katastro-fe sinki en prezo ĝis
 
 Memkompreneble estas ekskludite, ke P.E.K. pagus je fino de la jaro ian ajn dividendon por siaj akcioj; tial la administra konsilantaro jam anticipe anoncas, ke ĝi *ĉifoje * rezignas je kia ajn tantiemoj kaj rekompencoj…”
 
-Estiĝis iom longa silento. (Kiel aspektas tiu Faning-Insulo, meditis G. H. Bondy. Li mortis kiel ĝusta maristo, la bonulo Vanto˛. Domaĝe pri li, li estis brava viro. Kaj ankoraŭ li ne estis tiel aĝa … apenaŭ pli aĝa ol mi …) Al la parolo anonciĝis d-ro Hubka; ni citu plu la protokolon de la eksterordinara ĝenerala kunveno de Pacifika Eksporta Kompanio:
+Estiĝis iom longa silento. (Kiel aspektas tiu Faning-Insulo, meditis G. H. Bondy. Li mortis kiel ĝusta maristo, la bonulo Vantoĥ. Domaĝe pri li, li estis brava viro. Kaj ankoraŭ li ne estis tiel aĝa … apenaŭ pli aĝa ol mi …) Al la parolo anonciĝis d-ro Hubka; ni citu plu la protokolon de la eksterordinara ĝenerala kunveno de Pacifika Eksporta Kompanio:
 
 D-ro HUBKA demandas, ĉu eble oni konsideru likvi-don de P.E.K.
 
@@ -2568,13 +2560,13 @@ G. H. BONDY konstatas, ke unuafoje ĉi tie publike aperas mencio pri la salamand
 
 M. H. BRINKELAER prezentas demandon, ĉu eble *ne* *estas allaseble * paroli ĉi tie pri aferoj, koncernantaj la interesojn de la Kompanio kaj krome jam delonge konataj en la plej vasta publiko.
 
-G. H. BONDY respondas, ke ĝi ne estas neallasebla, sed nova. Li bonvenigas, ke de nun ni povas paroli pli sincere. Je la unua demando de sinjoro Brinkelaer li povas komuniki, ke laŭ lia scio, ne necesas dubi pri la absoluta honesteco kaj laborkapacito de la salamandroj okupataj ĉe perloĉasado kaj koraloj. Sed ni devas kalkuli kun tio, ke la ĝisnunaj perlo-trovejoj estas aŭ estos en ne malproksima tempo esence elĉerpitaj. Kio koncernas la novajn trovejojn, mortis nia neforgesebla kunlaboranto kapitano van To˛, ĝuste dum navigado al insuloj ĝis nun ne ekspluatitaj. Dumtempe ni ne povas anstataŭi lin per viro kun samaj spertoj kaj de la same neskuebla honesteco kaj amo al la afero.
+G. H. BONDY respondas, ke ĝi ne estas neallasebla, sed nova. Li bonvenigas, ke de nun ni povas paroli pli sincere. Je la unua demando de sinjoro Brinkelaer li povas komuniki, ke laŭ lia scio, ne necesas dubi pri la absoluta honesteco kaj laborkapacito de la salamandroj okupataj ĉe perloĉasado kaj koraloj. Sed ni devas kalkuli kun tio, ke la ĝisnunaj perlo-trovejoj estas aŭ estos en ne malproksima tempo esence elĉerpitaj. Kio koncernas la novajn trovejojn, mortis nia neforgesebla kunlaboranto kapitano van Toĥ, ĝuste dum navigado al insuloj ĝis nun ne ekspluatitaj. Dumtempe ni ne povas anstataŭi lin per viro kun samaj spertoj kaj de la same neskuebla honesteco kaj amo al la afero.
 
-COL. D.W. BRIGHT plene rekonas la meritojn de la mortinta kapitano van To˛. Sed li atentigas, ke la kapitano, kies foriron ni ĉiuj bedaŭras, la menciitajn salamandrojn tro dorlotis. (Konsento.) Ja ne necesis liveri al la salamandroj tranĉilojn kaj alian ilaron en la unuaranga kvalito, kiel faris tion la mortinta van To˛. Ne necesis nutri ilin tiel multekoste. Estis eble konsiderinde malaltigi la kostojn ligitajn kun la vivtenado de la salamandroj kaj tiel altigi la profiton de niaj entreprenoj.
+COL. D.W. BRIGHT plene rekonas la meritojn de la mortinta kapitano van Toĥ. Sed li atentigas, ke la kapitano, kies foriron ni ĉiuj bedaŭras, la menciitajn salamandrojn tro dorlotis. (Konsento.) Ja ne necesis liveri al la salamandroj tranĉilojn kaj alian ilaron en la unuaranga kvalito, kiel faris tion la mortinta van Toĥ. Ne necesis nutri ilin tiel multekoste. Estis eble konsiderinde malaltigi la kostojn ligitajn kun la vivtenado de la salamandroj kaj tiel altigi la profiton de niaj entreprenoj.
 
 (Vigla aplaŭdo.)
 
-Vicprezidanto J. GILBERT konsentas kun kolonelo Bright, sed rimarkigas, ke dum la vivo de kapitano van To˛ ĝi ne estis farebla. Cptn. van Toąsertis, ke li havas al la salamandroj siajn personajn devoligojn. Pro diversaj kaŭzoj nek eblis nek estis konsilinde neglekti tiudirekte la dezirojn de la maljuna viro.
+Vicprezidanto J. GILBERT konsentas kun kolonelo Bright, sed rimarkigas, ke dum la vivo de kapitano van Toĥ ĝi ne estis farebla. Cptn. van Toĥsertis, ke li havas al la salamandroj siajn personajn devoligojn. Pro diversaj kaŭzoj nek eblis nek estis konsilinde neglekti tiudirekte la dezirojn de la maljuna viro.
 
 CURT VON FRISCH demandas, ĉu eblas la salamandrojn alimaniere okupi kaj eventuale pli profitdone ol per la perloĉasado. Oni konsideru ilian naturan, tiel dirante kastoran talenton konstrui digojn kaj aliajn konstruaĵojn sub la akvo. Eble oni povus uzi ilin por profun-digo de havenoj, konstruado de moleoj kaj aliaj teknikaj taskoj sub la akvo.
 
@@ -2595,9 +2587,9 @@ G. H. BONDY (leviĝas). ”Estimataj sinjoroj, ni kunvo-kis ĉi tiun eksterordin
 
 ”Mi dirus, ke eble ĝi estas avizo de la sorto, ke ĝustatempe forpasis de ni nia eminenta kapitano kaj amiko J.
 
-van To˛. Kun lia persono estis ligita tiu romantika, bela kaj — sincere dirite — iom naiva negoceto kun perloj. Mi opinias tion finita ĉapitro de nia entrepreno; ĝi havis, por tiel diri, sian ekzotan ĉarmon, sed ne konvenis en la moderna tempo. Estimataj sinjoroj, perloj neniam povas esti objekto grandskala, horizontale kaj vertikale dismembrigita entreprenado. Por mi persone la afero kun perloj estis nur eta divertissement-” (Maltrankvilo.) ”Jes, sinjoroj, divertissement, kiu al vi kaj al mi enspezigis nemalmulte da mono. Krome, komence de nia entrepreno la salamandroj havis ian, mi dirus, ĉarmon de no-veco. Tricent milionoj da salamandroj jam ne havos tiun ĉarmon.” (Rido.)
+van Toĥ. Kun lia persono estis ligita tiu romantika, bela kaj — sincere dirite — iom naiva negoceto kun perloj. Mi opinias tion finita ĉapitro de nia entrepreno; ĝi havis, por tiel diri, sian ekzotan ĉarmon, sed ne konvenis en la moderna tempo. Estimataj sinjoroj, perloj neniam povas esti objekto grandskala, horizontale kaj vertikale dismembrigita entreprenado. Por mi persone la afero kun perloj estis nur eta divertissement-” (Maltrankvilo.) ”Jes, sinjoroj, divertissement, kiu al vi kaj al mi enspezigis nemalmulte da mono. Krome, komence de nia entrepreno la salamandroj havis ian, mi dirus, ĉarmon de no-veco. Tricent milionoj da salamandroj jam ne havos tiun ĉarmon.” (Rido.)
 
-”Mi diris, novajn vojojn. Dum vivis mia bona amiko kapitano van To˛, estis ekskludite, doni al nia entrepreno alian karakteron, ol tiun, kiun mi nomus *stilo de kapitano van To˛.” *(Kial?) ”ĉar mi havas tro da belgusto, sinjoro, por miksi diversajn stilojn. Stilo de kapitano van Toęstis, mi dirus, stilo de aventuraj romanoj. Tio estis stilo de Jack London, Joseph Conrad kaj de la aliaj. Malnova, ekzota, kolonia, preskaŭ heroa stilo. Mi ne neas, ke ĝi min siamaniere ĉarmis. Sed post la morto de kapitano van To˛ ni ne rajtas daŭrigi en la aventura kaj juneca epiko. Tio, kio estas antaŭ ni, ne estas nova ĉapitro, sed nova koncepto, sinjoroj, tasko por nova kaj esence alia imagipovo.” (Vi parolas pri tio kiel pri romano!) ”Jes, sinjoro, vi pravas. Min interesas la komerco kiel artiston. Sen ia arto-talento, sinjoro, vi elpensos neniam ion novan. Ni devas esti poetoj, se ni volas konservi la funkciadon de la mondo.” (Aplaŭdo.) G. H. BONDY riverencis. ”Sinjoroj, kun bedaŭro mi fermas la ĉapitron, mi povas diri, van Toęcan; en ĝi ni
+”Mi diris, novajn vojojn. Dum vivis mia bona amiko kapitano van Toĥ, estis ekskludite, doni al nia entrepreno alian karakteron, ol tiun, kiun mi nomus *stilo de kapitano van Toĥ.” *(Kial?) ”ĉar mi havas tro da belgusto, sinjoro, por miksi diversajn stilojn. Stilo de kapitano van Toĥstis, mi dirus, stilo de aventuraj romanoj. Tio estis stilo de Jack London, Joseph Conrad kaj de la aliaj. Malnova, ekzota, kolonia, preskaŭ heroa stilo. Mi ne neas, ke ĝi min siamaniere ĉarmis. Sed post la morto de kapitano van Toĥ ni ne rajtas daŭrigi en la aventura kaj juneca epiko. Tio, kio estas antaŭ ni, ne estas nova ĉapitro, sed nova koncepto, sinjoroj, tasko por nova kaj esence alia imagipovo.” (Vi parolas pri tio kiel pri romano!) ”Jes, sinjoro, vi pravas. Min interesas la komerco kiel artiston. Sen ia arto-talento, sinjoro, vi elpensos neniam ion novan. Ni devas esti poetoj, se ni volas konservi la funkciadon de la mondo.” (Aplaŭdo.) G. H. BONDY riverencis. ”Sinjoroj, kun bedaŭro mi fermas la ĉapitron, mi povas diri, van Toĥcan; en ĝi ni
 
 
 trapasis ĉion, kio en ni mem estis infaneca kaj aventura. Estas jam tempo finigi la fabelon pri la perloj kaj koraloj. Sindibado estas morta, sinjoroj. La demando estas, kion nun.” (uste pri tio ni demandas vin!) ”Do, bone, sinjoro: bonvolu preni krajonon kaj skribu. Ses milionoj.
@@ -2659,7 +2651,7 @@ Plue kemia kaj nutraĵ-industria karteloj, kiuj produktos malkaran patentitan fu
 
 ”Sed ne nur tion. La Salamandro-Sindikato liveros ĉian konstru-materialon por subakvaj laboroj, kiujn la salamandroj faros; tial post ni staras la peza industrio, cemento, konstru-ligno kaj ŝtono —” (Ankoraŭ vi ne scias, kiel la salamandroj laboros!) ”Sinjoroj, en ĉi tiu momento laboras dek du mil salamandroj en la sajgona haveno super novaj dokoj, basenoj kaj moleoj.” (Tion vi ne diris al ni!) ”Ne. Tio estas la unua pogranda eksperimento. ĉi tiu eksperimento, sinjoroj, sukcesis maksimume kontentige. Nuntempe la estonteco de la salamandroj estas ekster ĉia dubo.” (Entuziasma aplaŭdo.)
 
-”Sed ne nur tio, sinjoroj. Per tio la taskoj de la Salamandro-Sindikato eĉ ne proksimume estas elĉerpitaj. La Salamandro-Sindikato serĉados en la tuta mondo laboron por milionoj da salamandroj. i liveros planojn kaj ideojn por superregado de la maroj. i propagandos utopiojn kaj gigantajn revojn. i liverados projektojn por novaj bordoj kaj kanaloj, por digoj ligantaj kontinentojn; por tutaj ĉenoj da artinsuloj cele de transoce-anaj flugoj, por novaj kontinentoj konstruitaj meze de oceanoj. Tie kuŝas la estonteco de la homaro. Sinjoroj, kvar kvinonoj de la tersurfaco estas kovritaj de la maro; nekontesteble estas iom multe; la surfaco de nia mondo, la mapo de la maroj kaj landoj estas korektenda. Ni donos al la mondo mar-laboristojn, sinjoroj. Tio ne plu estos la stilo de kapitano van To˛; la aventuran rakon-ton pri perloj ni anstataŭos per himna laborkanto. Aŭ ni bazaristos aŭ ni estos kreantoj; sed se ni ne pensos en kontinentoj kaj oceanoj, ni ne kapablis por niaj ebloj. ĉi tie, mi petas, oni parolis, por kia prezo oni vendu salamandro-paron. Mi ŝatus, ke vi pensu en tutaj miliardoj da salamandroj, en milionoj kaj milionoj da laborfortoj, en transŝovoj de la terkrusto, en novaj genezoj kaj novaj geologiaj periodoj. Jam nun ni povas paroli pri estontaj Atlantidoj, pri malnovaj kontinentoj, kiuj etendiĝos plu kaj plu en la mondan maron, pri Novaj Mondoj, kiujn la homaro mem konstruos al si. — Pardonu, sinjoroj, eble ĝi ŝajnas al vi utopia. Jes, ni eniras fakte en la Utopion. Jam ni estas en ĝi, amikoj. Nur ni devas finpen-si la estontecon de la salamandroj laŭ teknika flanko —
+”Sed ne nur tio, sinjoroj. Per tio la taskoj de la Salamandro-Sindikato eĉ ne proksimume estas elĉerpitaj. La Salamandro-Sindikato serĉados en la tuta mondo laboron por milionoj da salamandroj. i liveros planojn kaj ideojn por superregado de la maroj. i propagandos utopiojn kaj gigantajn revojn. i liverados projektojn por novaj bordoj kaj kanaloj, por digoj ligantaj kontinentojn; por tutaj ĉenoj da artinsuloj cele de transoce-anaj flugoj, por novaj kontinentoj konstruitaj meze de oceanoj. Tie kuŝas la estonteco de la homaro. Sinjoroj, kvar kvinonoj de la tersurfaco estas kovritaj de la maro; nekontesteble estas iom multe; la surfaco de nia mondo, la mapo de la maroj kaj landoj estas korektenda. Ni donos al la mondo mar-laboristojn, sinjoroj. Tio ne plu estos la stilo de kapitano van Toĥ; la aventuran rakon-ton pri perloj ni anstataŭos per himna laborkanto. Aŭ ni bazaristos aŭ ni estos kreantoj; sed se ni ne pensos en kontinentoj kaj oceanoj, ni ne kapablis por niaj ebloj. ĉi tie, mi petas, oni parolis, por kia prezo oni vendu salamandro-paron. Mi ŝatus, ke vi pensu en tutaj miliardoj da salamandroj, en milionoj kaj milionoj da laborfortoj, en transŝovoj de la terkrusto, en novaj genezoj kaj novaj geologiaj periodoj. Jam nun ni povas paroli pri estontaj Atlantidoj, pri malnovaj kontinentoj, kiuj etendiĝos plu kaj plu en la mondan maron, pri Novaj Mondoj, kiujn la homaro mem konstruos al si. — Pardonu, sinjoroj, eble ĝi ŝajnas al vi utopia. Jes, ni eniras fakte en la Utopion. Jam ni estas en ĝi, amikoj. Nur ni devas finpen-si la estontecon de la salamandroj laŭ teknika flanko —
 
 ” (Kaj ekonomia!)
 
@@ -2670,7 +2662,7 @@ Tamen antaŭ la baloto pri la Salamandro-Sindikato necesis promesi, ke je la akc
 
 ”Ege bele vi diris tion, sinjoro Bondy,” laŭdis la maljuna Sigi Weissberger. ”Tre bele. Sed diru al mi, sinjoro Bondy, kiel vi venis al la ideo?”
 
-”Kiel?” diris G. H. Bondy distre. ”Fakte, por diri al vi la veron, sinjoro Weissberger, tio estis pro la maljuna van To˛. Li tiel favoris siajn salamandrojn… — Kion li dirus je tio, povrulo, se ni lasus tiujn liajn Tapa-boys mortaĉi aŭ ekstermi!”
+”Kiel?” diris G. H. Bondy distre. ”Fakte, por diri al vi la veron, sinjoro Weissberger, tio estis pro la maljuna van Toĥ. Li tiel favoris siajn salamandrojn… — Kion li dirus je tio, povrulo, se ni lasus tiujn liajn Tapa-boys mortaĉi aŭ ekstermi!”
 
 ”Kiajn Tapa-boys?”
 
@@ -2782,7 +2774,7 @@ En la piptubo de sinjoro Povondra malestime ekras-lis. ”Vi tion komprenas! Tia
 Bondy. Karulin’, tiu vidas pli foren, ol kiu ajn alia. La aliaj
 
 
-vidus en tio eble nur stultaĵon aŭ trompon; sed nepre ne sinjoro Bondy! Li havas ja nazon, mia kara!” Sinjoro Povondra enpensiĝis. ”Tiu kapitano nome, kiel nur li no-miĝis, Vanto˛, tute ne aspektis laŭ tio. Tia dika provin-ca onklo. Alia pordisto dirus al li, kien, kien, la sinjoro ne estas hejme, kaj entute; sed mi havis ian antaŭsenton, aŭ kion. Mi anoncos lin, mi diris al mi; sinjoro Bondy eble insultos min, sed tion mi surprenos kaj lin anoncos.
+vidus en tio eble nur stultaĵon aŭ trompon; sed nepre ne sinjoro Bondy! Li havas ja nazon, mia kara!” Sinjoro Povondra enpensiĝis. ”Tiu kapitano nome, kiel nur li no-miĝis, Vantoĥ, tute ne aspektis laŭ tio. Tia dika provin-ca onklo. Alia pordisto dirus al li, kien, kien, la sinjoro ne estas hejme, kaj entute; sed mi havis ian antaŭsenton, aŭ kion. Mi anoncos lin, mi diris al mi; sinjoro Bondy eble insultos min, sed tion mi surprenos kaj lin anoncos.
 
 ĉiam mi diras, pordisto devas havi flarsenton por homoj. Iam sonorigas homo aspektanta kiel barono, kaj dume li estas agento kun fridujoj. Kaj alifoje venas ia dika patreto kaj jen, kio enestas en li. Oni devas esti sperta pri homoj,” meditis patro Povondra. ”El tio vi vidas, Francisko, kion oni povas fari ankaŭ en subalterna posteno. Sekvu la ekzemplon kaj penu ĉiam plenumi vian devon, kiel mi mem tion faris.” Sinjoro Povondra solene kaj emocie kapskuis. ”Mi povis forrifuzi la kapitanon kaj ŝpari al mi la ŝtuparon. Alia pordisto pufiĝus kaj brufermus la pordon antaŭ lia nazo. Kaj tiel li vanigus tian fabelan progreson en la mondo. Memoru, Francisko, se ĉiu homo plenumus sian devon, estus hej en la mondo. Kaj aŭskultu atente, kiam mi diras ion al vi.”
 
@@ -2833,7 +2825,7 @@ la mondo estis bonvenigata plejparte kun vigla intereso, jes, ankaŭ kun entuzia
 
 La komerco kun salamandroj estis plejparte en la manoj de la Salamandro-Sindikato, kiu ĝin realigadis per siaj propraj, por tiu celo speciale konstruitaj cisternŝipoj; la centro de la komerco kaj ia Salamandro-borso estis Salamander-Building* en Singapuro**9**.
 
-Pro la kreskanta spezo en eksporto de la salamandroj estiĝis memkomprene ankaŭ nigra komerco; La Salamandro-Sindikato ne povis kontroli kaj administri ĉiu-jn salamandrajn kovejojn, kiujn la mortinto kapitano van To˛ dissemis ĉefe ĉe etaj kaj foraj insuloj de Mikro-nezio, Melanezio kaj Polinezio, tial multaj salamandro-golfoj estis lasitaj al si mem. Sekve de tio krom la racia bredado de la salamandroj kreiĝis en konsiderindaj di-mensioj ankaŭ ĉasado de sovaĝaj salamandroj, rememo-riganta multrilate iaman foko-kaptadon; ĝi estis ĉasado iom neleĝa, sed ĉar ne ekzistis leĝoj por la protekto de salamandroj, ĝi estis persekutata maksimume kiel ne-rajtigita enpaŝo sur teritorion de tiu aŭ alia ŝtata suvereneco; ĉar la salamandroj sur tiuj insuloj ege multiĝis kaj ie-tie kaŭzis al la indiĝenoj damaĝojn sur kampoj kaj fruktokulturoj, estis ĉi tiuj sovaĝaj ĉasoj silente opiniataj natura reguligo de la salamandra populacio. **10**
+Pro la kreskanta spezo en eksporto de la salamandroj estiĝis memkomprene ankaŭ nigra komerco; La Salamandro-Sindikato ne povis kontroli kaj administri ĉiu-jn salamandrajn kovejojn, kiujn la mortinto kapitano van Toĥ dissemis ĉefe ĉe etaj kaj foraj insuloj de Mikro-nezio, Melanezio kaj Polinezio, tial multaj salamandro-golfoj estis lasitaj al si mem. Sekve de tio krom la racia bredado de la salamandroj kreiĝis en konsiderindaj di-mensioj ankaŭ ĉasado de sovaĝaj salamandroj, rememo-riganta multrilate iaman foko-kaptadon; ĝi estis ĉasado iom neleĝa, sed ĉar ne ekzistis leĝoj por la protekto de salamandroj, ĝi estis persekutata maksimume kiel ne-rajtigita enpaŝo sur teritorion de tiu aŭ alia ŝtata suvereneco; ĉar la salamandroj sur tiuj insuloj ege multiĝis kaj ie-tie kaŭzis al la indiĝenoj damaĝojn sur kampoj kaj fruktokulturoj, estis ĉi tiuj sovaĝaj ĉasoj silente opiniataj natura reguligo de la salamandra populacio. **10**
 
 Salamander-Building — *(angle)* Salamandro konstruaĵo
 
@@ -2878,14 +2870,14 @@ formoj. Estas atentinde, ke iliajn neologismojn, ilian prononcadon kaj gramatika
 
 Ankaŭ ĉe la homoj grandparte malaperis la gramatikaj genroj, forfalis la finaĵoj, pereis la deklinacio; ”la ora junularo” subpremis r kaj komencis lispi; apenaŭ iu el la kleraj homoj kapablus diri, kion signifas indeterminismo aŭ transcendo, simple tial, ĉar la vortoj fariĝis ankaŭ por la homoj tro longaj kaj neprononceblaj.
 
-Mallonge, ĉu bone, ĉu malbone, la salamandroj sciis paroli preskaŭ ĉiujn lingvojn de la mondo, laŭ tio, sur kiu marbordo ili vivis. Tiam aperis ĉe ni (mi opinias, ke en *Národní Listy**) artikolo, kiu (certe prave) amare demandis, kial la salamandroj ne lernas ankaŭ ĉeę, se jam en la mondo ekzistas salamandroj parolantaj portugale, nederlande kaj aliajn lingvojn de la malgrandaj nacioj.
+Mallonge, ĉu bone, ĉu malbone, la salamandroj sciis paroli preskaŭ ĉiujn lingvojn de la mondo, laŭ tio, sur kiu marbordo ili vivis. Tiam aperis ĉe ni (mi opinias, ke en *Národní Listy**) artikolo, kiu (certe prave) amare demandis, kial la salamandroj ne lernas ankaŭ ĉeĥ, se jam en la mondo ekzistas salamandroj parolantaj portugale, nederlande kaj aliajn lingvojn de la malgrandaj nacioj.
 
 Nia nacio bedaŭrinde ne havas sian marbordon, konce-dis la artikolo, kaj tial ĉe ni ankaŭ ne estas maraj salamandroj; sed eĉ se ni ne havas nian maron, tio ne signifas, ke ni ne havas en la monda kulturo la saman, jes multrilate eĉ pli gravan partoprenon ol multaj nacioj, kies lingvon lernas miloj da salamandroj. Estus nur jus-
 
-”Národní listy” — (”Naciaj Folioj”) gvida ĉeą ĵurnalo ĝis la jaro 1941
+”Národní listy” — (”Naciaj Folioj”) gvida ĉeĥ ĵurnalo ĝis la jaro 1941
 
 
-te, ke la salamandroj ekkonu ankaŭ nian spiritan vivon; sed kiel ili povas informiĝi pri ĝi, se inter ili estas neniu, kiu posedus nian lingvon? Ni ne atendu, ke iu en la mondo rekonos ĉi tiun kulturan ŝuldon kaj instalos ka-tedron de la ĉeą lingvo kaj de la ĉe˛oslovaka literaturo en iu ajn salamandra instituto. Kiel diras poeto, ”kredu neniun en la mond’ vasta, havas ni neniun amikon tie”.
+te, ke la salamandroj ekkonu ankaŭ nian spiritan vivon; sed kiel ili povas informiĝi pri ĝi, se inter ili estas neniu, kiu posedus nian lingvon? Ni ne atendu, ke iu en la mondo rekonos ĉi tiun kulturan ŝuldon kaj instalos ka-tedron de la ĉeĥ lingvo kaj de la ĉeĥoslovaka literaturo en iu ajn salamandra instituto. Kiel diras poeto, ”kredu neniun en la mond’ vasta, havas ni neniun amikon tie”.
 
 
 La demando pri edukado kaj lingvo estis kompreneble nur unu flanko de la granda salamandra problemo, kiu, tiel dirante, elkreskis en grandan dimension. Tiel
@@ -2920,7 +2912,7 @@ Kiel el la antaŭaj alineoj evidentas, la Salamandra Demando komence kaj dum lon
 Moloko — semida dio, al kiu estis oferataj infanoj Armstrong — unu el la fondintoj de la brita arsenalo
 
 
-Dum pluraj jaroj eĉ ne ideeto venis al iu, ke la Salamandra Demando povas havi vastan signifon internacian, kaj eble ke necesos trakti la salamandrojn ne nur kiel inteligentajn estaĵojn, sed ankaŭ kiel la salamandran kolektivon aŭ la salamandran nacion. Verdire, la unuan paŝon al ĉi tiu koncepto de la Salamandra Problemo faris tiuj iom ekscentraj kristanaj sektoj, provantaj bapti la salamandrojn, invokante la vortojn de la Sankta Skribo: Iru kaj disĉipligu ĉiujn naciojn. Per tio unuafoje estis dirite, ke la salamandroj estas io kiel nacio**24**. Sed la unuan vere internacian kaj principan agnoskon de salamandroj kiel nacio, alportis nur la fama deklaro de la Komunista Internacio, subskribita de kamarado Molo-kov kaj adresita al ”ĉiuj subpremataj kaj revoluciaj salamandroj de la tuta mondo.” **25** Eĉ se tiu proklamo, kiel ŝajnas, rekte ne influis la salamandrojn, tamen ĝi elvokis konsiderindan e˛on en la mondgazetaro kaj estis multe sekvata almenaŭ en tiu direkto, ke sur la salamandrojn komencis pluvi flamaj alvokoj de la plej diversaj partioj, ke ili, kiel granda salamandra tuto aliĝu al tiu aŭ alia ideologia aŭ sociala programo de la homa socio**26**.
+Dum pluraj jaroj eĉ ne ideeto venis al iu, ke la Salamandra Demando povas havi vastan signifon internacian, kaj eble ke necesos trakti la salamandrojn ne nur kiel inteligentajn estaĵojn, sed ankaŭ kiel la salamandran kolektivon aŭ la salamandran nacion. Verdire, la unuan paŝon al ĉi tiu koncepto de la Salamandra Problemo faris tiuj iom ekscentraj kristanaj sektoj, provantaj bapti la salamandrojn, invokante la vortojn de la Sankta Skribo: Iru kaj disĉipligu ĉiujn naciojn. Per tio unuafoje estis dirite, ke la salamandroj estas io kiel nacio**24**. Sed la unuan vere internacian kaj principan agnoskon de salamandroj kiel nacio, alportis nur la fama deklaro de la Komunista Internacio, subskribita de kamarado Molo-kov kaj adresita al ”ĉiuj subpremataj kaj revoluciaj salamandroj de la tuta mondo.” **25** Eĉ se tiu proklamo, kiel ŝajnas, rekte ne influis la salamandrojn, tamen ĝi elvokis konsiderindan eĥon en la mondgazetaro kaj estis multe sekvata almenaŭ en tiu direkto, ke sur la salamandrojn komencis pluvi flamaj alvokoj de la plej diversaj partioj, ke ili, kiel granda salamandra tuto aliĝu al tiu aŭ alia ideologia aŭ sociala programo de la homa socio**26**.
 
 Nun komencis okupiĝi pri la Salamandra Problemo ankaŭ Internacia Laboroficejo en enevo. Tie koliziis du konceptoj: unu agnoskis la salamandrojn kiel nova laboranta klaso kaj pretendis, ke al ili estu pliampleksigi-ta ĉia socia leĝaro, koncernanta la labortempon, pagatajn feriojn, invalidan kaj maljunaĝ-asekurojn kaj tiel plu; kontraŭe la dua koncepto proklamis, ke en la salamandroj kreskas danĝera konkurenco al la homaj laborfortoj, ke la salamandran laboron kiel kontraŭsocialan oni devas simple malpermesi. Kontraŭ ĉi tiu propono protestis ne nur la reprezentantoj de la labordonantoj, sed ankaŭ delegitoj de la laboristaro, rimarkigante, ke la salamandroj ne estas nur la nova labor-armeo, sed an-kaŭ granda kaj ĉiam pli grava kliento. Kiel ili citis, lastatempe plialtiĝis en mezuro ĝis nun neniam okazinta la okupiteco en la fakoj metalindustria (labor-ilaro, maŝinoj kaj metalaj idoloj por la salamandroj), armil-industria, kemia industrio (submaraj eksplodaĵoj), paperpro-duktado (lernolibroj por la salamandroj), cemento, ligno, art-nutraĵoj (Salamander-Food*) kaj multaj aliaj fakoj; la ŝiptonelaro altiĝis kompare al la antaŭsalamandraj tempoj je 27%, la karbominado je 18,6%. Nerekte pro altiĝo de la okupiteco kaj bonstato ĉe homoj, grandiĝas spezo en la aliaj industriaj branĉoj. Fine, lastatempe la salamandroj mendas diversajn maŝin-partojn laŭ siaj propraj desegnaĵoj; laŭ tio ili mem muntas sub la akvo pneŭmatikajn borilojn, martelojn, submarajn mo-torojn, presmaŝinojn, akvo-disaŭdigilojn kaj aliajn apa-ratojn de propra konstrukcio. ĉi tiujn konsistaĵojn ili pagas per la plialtigita laborrezulto; nuntempe jam unu Salamander Food — salamandra nutraĵo
 
@@ -2952,7 +2944,7 @@ de la Aferoj; ili apenaŭ kapablos okupiĝi pri ilia nombro kaj amasproduktado. 
 Vere nenio; ĉar nun Komerco kun la salamandroj estos kronita ankaŭ per la ŝtatista antaŭvidemo anticipe zorganta, ke foje ĝi ne knaru en la radoaro de la Nova Epoko. En Londono kunvenas konferenco de la ĉemaraj ŝtatoj, en kiu estas ellaborita kaj aprobita Internacia Konvencio pri Salamandroj. Altaj kontraktpartneroj devoligas sin reciproke, ke ili ne sendados siajn salamandrojn en suverenajn akvojn de la aliaj ŝtatoj; ili ne toleros, ke iliaj salamandroj iamaniere atencu la teritorian integrecon aŭ agnoskitan interes-sferon de kiu ajn alia
 
 
-ŝtato; nenimaniere ili intervenos en la salamandraj aferoj de alia marpotenco; en kazo de kolizio inter siaj kaj fremdaj salamandroj ili subiĝos al la Haga Arbitracia Tribunalo; siajn salamandrojn ili armos per neniaj armiloj, kies kalibro superus la kutimajn subakvajn pistolojn kontraŭ ŝarkoj (tiel nomataj Ôafránek-gun aŭ shark-gun); ili ne allasos, ke iliaj salamandroj ligu iajn ajn pli proksimajn rilatojn kun la salamandroj, surbordigitaj al alia ŝtata suvereneco; ili ne konstruos helpe de salamandroj novajn kontinentojn aŭ pligrandigos siajn teritoriojn sen anticipa aprobo de la Konstanta Mar-Komisiono en enevo kaj tiel plu. (Entute tridek sep paragrafoj.) Kontraŭe estis rifuzita la brita propono, ke la mar-potencoj devontigu sin ne subigadi siajn salamandrojn al la deviga soldata instrukciado; la franca propono, ke la salamandroj estu internaciigitaj kaj subigitaj al Internacia Salamandra Ofico por Reguligo de la Mond-Akvoj; la germana propono, ke al ĉiu salamandro estu brulmar-kita signo de ŝtato, kies subulo ĝi estas; plua germana propono, ke al ĉiu marpotenco estu permesita nur certa nombro da salamandroj en la difinita nombro-rilato; la itala propono, ke al ŝtatoj kun superfluo da salamandroj estu donitaj novaj koloniigotaj bordoj aŭ par-celoj sur marfundo; la japana propono, ke super la salamandroj (de la naturo nigraj) efektivigadu internacian mandaton la japana nacio, kiel reprezentanto de la koloraj rasoj**31**. Plejparto de la proponoj estis forŝovita al venonta konferenco de la marpotencoj, sed tiu pro diversaj kaŭzoj ne plu okazis.
+ŝtato; nenimaniere ili intervenos en la salamandraj aferoj de alia marpotenco; en kazo de kolizio inter siaj kaj fremdaj salamandroj ili subiĝos al la Haga Arbitracia Tribunalo; siajn salamandrojn ili armos per neniaj armiloj, kies kalibro superus la kutimajn subakvajn pistolojn kontraŭ ŝarkoj (tiel nomataj Ŝafránek-gun aŭ shark-gun); ili ne allasos, ke iliaj salamandroj ligu iajn ajn pli proksimajn rilatojn kun la salamandroj, surbordigitaj al alia ŝtata suvereneco; ili ne konstruos helpe de salamandroj novajn kontinentojn aŭ pligrandigos siajn teritoriojn sen anticipa aprobo de la Konstanta Mar-Komisiono en enevo kaj tiel plu. (Entute tridek sep paragrafoj.) Kontraŭe estis rifuzita la brita propono, ke la mar-potencoj devontigu sin ne subigadi siajn salamandrojn al la deviga soldata instrukciado; la franca propono, ke la salamandroj estu internaciigitaj kaj subigitaj al Internacia Salamandra Ofico por Reguligo de la Mond-Akvoj; la germana propono, ke al ĉiu salamandro estu brulmar-kita signo de ŝtato, kies subulo ĝi estas; plua germana propono, ke al ĉiu marpotenco estu permesita nur certa nombro da salamandroj en la difinita nombro-rilato; la itala propono, ke al ŝtatoj kun superfluo da salamandroj estu donitaj novaj koloniigotaj bordoj aŭ par-celoj sur marfundo; la japana propono, ke super la salamandroj (de la naturo nigraj) efektivigadu internacian mandaton la japana nacio, kiel reprezentanto de la koloraj rasoj**31**. Plejparto de la proponoj estis forŝovita al venonta konferenco de la marpotencoj, sed tiu pro diversaj kaŭzoj ne plu okazis.
 
 ”Per ĉi tiu internacia akto,” skribis en * Le Temps* M.
 
@@ -3009,7 +3001,7 @@ Ekregis digna familia trankvilo, tiel kara al patro Povondra; nur la ĵurnalo su
 
 Dume malaperis Cejlono sub la diligenta mano de sinjorino Povondrová kaj reduktiĝis al dimensio de la insulo Rodoso.
 
-”Kaj Anglio,” rezonis patro Povondra, ”ankaŭ tiu havos siajn malfacilaĵojn. En la ĉambro de Deputitoj estis paroloj, ke Granda Britio versimile postrestas la ceterajn ŝtatojn koncerne la akvokonstruaĵojn. La aliaj koloniaj potencoj vetkonstruas novajn bordojn kaj firmajn te-rojn, dume la brita registaro pro konservativa malkonfido al la salamandroj. — Jen vero, panjo. La angloj estas ege konservativaj. Mi konis iun lakeon el la brita amba-sadorejo, kaj tiu por nenio en la mondo volis enbuŝigi nian ĉeąn premkolbason. ĉe ili oni tion ne manĝas, kaj tial ankaŭ li tion ne manĝos. Ne mirigas min, ke poste
+”Kaj Anglio,” rezonis patro Povondra, ”ankaŭ tiu havos siajn malfacilaĵojn. En la ĉambro de Deputitoj estis paroloj, ke Granda Britio versimile postrestas la ceterajn ŝtatojn koncerne la akvokonstruaĵojn. La aliaj koloniaj potencoj vetkonstruas novajn bordojn kaj firmajn te-rojn, dume la brita registaro pro konservativa malkonfido al la salamandroj. — Jen vero, panjo. La angloj estas ege konservativaj. Mi konis iun lakeon el la brita amba-sadorejo, kaj tiu por nenio en la mondo volis enbuŝigi nian ĉeĥn premkolbason. ĉe ili oni tion ne manĝas, kaj tial ankaŭ li tion ne manĝos. Ne mirigas min, ke poste
 
 
 la aliaj ŝtatoj ilin devancas.” Sinjoro Povondra serioze kapskuis. ”Kaj Francio larĝigas siajn bordojn apud Kalezo. Nun la ĵurnaloj en Anglio rumoras, ke Francio pafos trans la Manikan Kanalon kontraŭ Anglion, se la Kanalo mallarĝiĝos. Jen la sekvo. Ili mem povus plivastigi siajn bordojn apud Dovero kaj pafi kontraŭ Francion.”
@@ -3084,7 +3076,7 @@ Je demando de parlamentano, Mr.B. Russel, anoncis Siro Samuel, ke ĉi tiu vidpun
 
 enerale oni uzis por tio pistolojn, kiujn inventis inĝ.
 
-Mirko Ôafránek kaj kiujn fabrikis la arsenalo Zbrojovka en Brno.
+Mirko Ŝafránek kaj kiujn fabrikis la arsenalo Zbrojovka en Brno.
 
 
 Komp. kun ĉi tiu ĵurnala raporto:
@@ -3374,32 +3366,32 @@ inter la salamandroj Basic-English, kiu pli poste fariĝis la oficiala lingvo de
 
 Farante kun mia edzino, la poetino Henrika Seidlová-
 
-Chrudimská*, vojaĝon ĉirkaŭ la mondo, per la sorĉo de tiom da novaj kaj potencaj impresoj almenaŭ parte transvivis la doloran perdon de nia kara onjo, la verkistino Bohumila Jandová-Stĝeôovická*, ni venis ĝis la solecaj, de multaj sagaoj ĉirkaŭteksitaj Galapagoj. Ni havis nur du horojn por la restado, ni utiligis ilin por promeno sur la bordo de ĉi tiu dezerta insularo.
+Chrudimská*, vojaĝon ĉirkaŭ la mondo, per la sorĉo de tiom da novaj kaj potencaj impresoj almenaŭ parte transvivis la doloran perdon de nia kara onjo, la verkistino Bohumila Jandová-Stĝeŝovická*, ni venis ĝis la solecaj, de multaj sagaoj ĉirkaŭteksitaj Galapagoj. Ni havis nur du horojn por la restado, ni utiligis ilin por promeno sur la bordo de ĉi tiu dezerta insularo.
 
 ”Vidu, kiel belege hodiaŭ la suno subiras,” mi diris al mia edzino. ”ĉu ĝi ne aspektas, kvazaŭ la tuta firmamento dronus en inundo da oro kaj sango?”
 
-”ĉu la sinjorino bonvolas esti ĉeą?” aŭdiĝis neatendi-te post ni en ĝusta kaj neta ĉeą lingvo.
+”ĉu la sinjorino bonvolas esti ĉeĥ?” aŭdiĝis neatendi-te post ni en ĝusta kaj neta ĉeĥ lingvo.
 
 Ni rigardis surprizite en direkto, de kie aŭdiĝis la vortoj. Neniu tie estis, nur granda, nigra salamandro sidis sur ŝtonblokoj tenante en la mano ion, kio aspektis kiel libro.
 
-Dum nia vojaĝo ĉirkaŭ la mondo ni vidis jam plurajn salamandrojn, sed ĝis nun ni ne havis okazon ekparoli kun ili. Tial la afabla leganto komprenos nian miron, kiam sur Jaromír Seidl Novomêstskë, Henrieta Seidlová-Novomêstská, Bohumila Jandová-Stĝeôovická — Âapek mokas la ĉeąjn verkistojn el la fino de la pasinta jarcento, kiuj aldonadis al siaj nomoj pseŭdonomojn de geografia deveno
+Dum nia vojaĝo ĉirkaŭ la mondo ni vidis jam plurajn salamandrojn, sed ĝis nun ni ne havis okazon ekparoli kun ili. Tial la afabla leganto komprenos nian miron, kiam sur Jaromír Seidl Novomêstskë, Henrieta Seidlová-Novomêstská, Bohumila Jandová-Stĝeŝovická — Âapek mokas la ĉeĥjn verkistojn el la fino de la pasinta jarcento, kiuj aldonadis al siaj nomoj pseŭdonomojn de geografia deveno
 
 
 la bordo tiel forlasita ni renkontiĝis kun salamandro kaj krome ekaŭdis demandon en nia gepatra lingvo.
 
-”Kiu parolas ĉi tie?” mi vokis ĉeę.
+”Kiu parolas ĉi tie?” mi vokis ĉeĥ.
 
-”Mi tiel aŭdacis, sinjoro,” diris la salamandro respekte leviĝante. ”Mi ne povis rezisti, aŭdante unuafoje en la vivo ĉeąn interparolon.”
+”Mi tiel aŭdacis, sinjoro,” diris la salamandro respekte leviĝante. ”Mi ne povis rezisti, aŭdante unuafoje en la vivo ĉeĥn interparolon.”
 
-”Kio,” mi miregis, ”ĉu vi scias la ĉeąn?”
+”Kio,” mi miregis, ”ĉu vi scias la ĉeĥn?”
 
 ”ĵus mi amuziĝis konjugaciante la neregulan verbon esti,” diris la salamandro. ”ĉi tiu verbo nome estas neregula en ĉiuj lingvoj.”
 
-”Kiel, kie kaj kial,” mi insistis, ”vi lernis la ĉeąn lingvon?”
+”Kiel, kie kaj kial,” mi insistis, ”vi lernis la ĉeĥn lingvon?”
 
-”Hazardo alportis al mi ĉi tiun libron,” rediris la salamandro kaj prezentis al mi libreton, kiun ĝi tenis en la mano; estis La ĉeą por salamandroj, kaj ĝiaj folioj vidigis spurojn de ofta kaj diligenta uzado. ”i aperis ĉi tie kun sendaĵo de libroj kun enhavo instrua. Mi povis elekti inter Geometrio por la superaj mezlernejaj klasoj, Historio de milit-taktiko, Gvidlibro tra Dolomitoj aŭ Principoj de bimetalismo. Mi elektis tamen ĉi tiun libreton, kiu iĝis mia kunulo plej kara. Mi konas ĝin jam tute parkere, sed mi trovas en ĝi senĉese novajn fontojn de amuzo kaj instruo.”
+”Hazardo alportis al mi ĉi tiun libron,” rediris la salamandro kaj prezentis al mi libreton, kiun ĝi tenis en la mano; estis La ĉeĥ por salamandroj, kaj ĝiaj folioj vidigis spurojn de ofta kaj diligenta uzado. ”i aperis ĉi tie kun sendaĵo de libroj kun enhavo instrua. Mi povis elekti inter Geometrio por la superaj mezlernejaj klasoj, Historio de milit-taktiko, Gvidlibro tra Dolomitoj aŭ Principoj de bimetalismo. Mi elektis tamen ĉi tiun libreton, kiu iĝis mia kunulo plej kara. Mi konas ĝin jam tute parkere, sed mi trovas en ĝi senĉese novajn fontojn de amuzo kaj instruo.”
 
-Mia edzino kaj mi montris nian ne afektatan ĝojon kaj miron super ĝia ĝusta, preskaŭ komprenebla prononcado. ”Bedaŭrinde, neniu estas ĉi tie, kun kiu mi parolus ĉeę,” diris nia nova amiko modeste, ”kaj tute mi ne certas, ĉu la instrumentalo de vorto ĉevalo estas kun ĉevaloj aŭ per ĉevaloj.”
+Mia edzino kaj mi montris nian ne afektatan ĝojon kaj miron super ĝia ĝusta, preskaŭ komprenebla prononcado. ”Bedaŭrinde, neniu estas ĉi tie, kun kiu mi parolus ĉeĥ,” diris nia nova amiko modeste, ”kaj tute mi ne certas, ĉu la instrumentalo de vorto ĉevalo estas kun ĉevaloj aŭ per ĉevaloj.”
 
 ”Per ĉevaloj,” mi diris.
 
@@ -3412,17 +3404,17 @@ Mia edzino kaj mi montris nian ne afektatan ĝojon kaj miron super ĝia ĝusta, 
 
 ĝia intereso kaj en kelkaj vortoj mi skizis al li floradon de nia ora metropolo.
 
-”Kiel ĝojigaj estas la sciigaĵoj”, diris la salamandro kun nekaŝata kontentiĝo. ”ĉu ankoraŭ pendas la dehakitaj kapoj de la ekzekutitaj ĉeąj nobeloj sur Mostecká vêò*?”
+”Kiel ĝojigaj estas la sciigaĵoj”, diris la salamandro kun nekaŝata kontentiĝo. ”ĉu ankoraŭ pendas la dehakitaj kapoj de la ekzekutitaj ĉeĥj nobeloj sur Mostecká vêò*?”
 
 ”Jam delonge ne,” mi diris al li, iom (mi konfesas) surprizita pro lia demando.
 
-”Vere domaĝe,” opiniis la simapatia salamandro. ”i estis rara historia memoraĵo. Estu al dio plendate, ke tiom da valoraj memorindaĵoj detruiĝis dum la tridekjara milito! Se mi ne eraras, tiam la ĉeą lando estis ŝanĝita je de-zertejo, dronante en sango kaj larmoj. Feliĉe, ke tiam ne formortis la genitivo de la negativo. En ĉi tiu libreto tekstas, ke onidire ĝi estas formortonta. Tion mi tre bedaŭrus, sinjoro.”
+”Vere domaĝe,” opiniis la simapatia salamandro. ”i estis rara historia memoraĵo. Estu al dio plendate, ke tiom da valoraj memorindaĵoj detruiĝis dum la tridekjara milito! Se mi ne eraras, tiam la ĉeĥ lando estis ŝanĝita je de-zertejo, dronante en sango kaj larmoj. Feliĉe, ke tiam ne formortis la genitivo de la negativo. En ĉi tiu libreto tekstas, ke onidire ĝi estas formortonta. Tion mi tre bedaŭrus, sinjoro.”
 
 ”Vin do interesas ankaŭ nia historio,” mi vokis ĝoje.
 
-”Certe, sinjoro,” rediris la salamandro. ”Nome la Blank-monta katastrofo kaj la tricentjara servuto. Pri tio mi le-dehakitaj kapoj de la ekzekutitaj ĉeąj nobeloj sur Mostecká vêò
+”Certe, sinjoro,” rediris la salamandro. ”Nome la Blank-monta katastrofo kaj la tricentjara servuto. Pri tio mi le-dehakitaj kapoj de la ekzekutitaj ĉeĥj nobeloj sur Mostecká vêò
 
-— (sur Pontoturo); estas opiniata la ribelo de la ĉeąj protestantaj nobeloj kontraŭ Habsburgoj (1618), kiu gvidis al la tridekjara milito. La ribelo estis venkita en la jaro 1620 sur Blanka Monto (monteto apud Prago) kaj dudek sep gvidintoj estis senkapigitaj sur la Malnovurba Placo en Prago kaj iliaj kapoj pendigitaj sur la Pontoturo de Karol-Ponto
+— (sur Pontoturo); estas opiniata la ribelo de la ĉeĥj protestantaj nobeloj kontraŭ Habsburgoj (1618), kiu gvidis al la tridekjara milito. La ribelo estis venkita en la jaro 1620 sur Blanka Monto (monteto apud Prago) kaj dudek sep gvidintoj estis senkapigitaj sur la Malnovurba Placo en Prago kaj iliaj kapoj pendigitaj sur la Pontoturo de Karol-Ponto
 
 
 gis tre multe en ĉi tiu libro. Certe vi tre fieras pri via tricentjara servuto. Tio estis granda tempo, sinjoro.”
@@ -3435,7 +3427,7 @@ gis tre multe en ĉi tiu libro. Certe vi tre fieras pri via tricentjara servuto.
 
 ”Mi ĝojas,” respiris la salamandro. ”En mia libro tio
 
-ĝuste tiel tekstas. Mi estas tre ĝojigita, ke ĝi estas vero. Tio estas bonega libro, sinjoro, pli bona ol Geometrio por superaj mezlernejaj klasoj. Foje ŝate mi stariĝus sur la memorinda loko, kie estis ekzekutitaj la ĉeąj nobeloj, kaj ankaŭ sur la aliaj gloraj lokoj de la kruela senrajteco.”
+ĝuste tiel tekstas. Mi estas tre ĝojigita, ke ĝi estas vero. Tio estas bonega libro, sinjoro, pli bona ol Geometrio por superaj mezlernejaj klasoj. Foje ŝate mi stariĝus sur la memorinda loko, kie estis ekzekutitaj la ĉeĥj nobeloj, kaj ankaŭ sur la aliaj gloraj lokoj de la kruela senrajteco.”
 
 ”Vi soltus viziti nin,” mi proponis kore al li.
 
@@ -3447,7 +3439,7 @@ gis tre multe en ĉi tiu libro. Certe vi tre fieras pri via tricentjara servuto.
 
 Nome ni suferas en river-akvo pro malagrabla disente-rio.” Post kio li iom enpensiĝis kaj aldiris: ”Ankaŭ nur tre peze mi forlasus mian amatan ĝardeneton.”
 
-”A˛,” ekkriis mia edzino, ”ankaŭ mi estas entuziasma
+”Aĥ,” ekkriis mia edzino, ”ankaŭ mi estas entuziasma
 
 ĝardenistino! Kiel dankema mi estus al vi, se vi montrus al ni la infanojn de ĉi tiu flaŭro!”
 
@@ -3474,7 +3466,7 @@ La salamandro pripensis iom. ”Diru al viaj samlandanoj,” li diris fine kun p
 
 Ni malproksimiĝis per boato de la bordo, enpense kaj emociitaj. Nia amiko staris sur la rifo kaj mangestis al ni; ŝajnis, ke ion li vokas.
 
-Boleslav Jablonskë — pseŭdonomo de la ĉeą sentimentala poeto Eŭgeno Tupë
+Boleslav Jablonskë — pseŭdonomo de la ĉeĥ sentimentala poeto Eŭgeno Tupë
 
 Lipany — batalo apud Lipany en la jaro 1434, kiu signifis la finon de la Husanaj militoj
 
@@ -3611,7 +3603,7 @@ Ekstre grava (se ni povas juĝi laŭ tio, ke sinjoro Povondra
 
 Nico, la 6-an de majo
 
-En bela, hela konstruaĵo de la Instituto por Mediteraneaj Studoj sur Promenade des Anglais estas hodiaŭ vigle; du agens de police prizorgas liberan vojon sur trotuaro por la invititaj personecoj, paŝantaj sur la ruĝa tapiŝo en bonvenigan, agrable malvarman amfiteatron. Ni vidas la ridetantan sinjoron urbestron de Nico, sinjoron prefek-ton kun cilindro, generalon en lazurkolora uniformo, sinjorojn kun ruĝa butono de Honorlegio, damojn de necerta aĝo (ĉijare regas la moda terakotkoloro), vicadmiralojn, ĵurnalistojn, profesorojn kaj respektindajn oldulojn de ĉiuj nacioj, da kiuj sur Côte d’ Azur estas ĉiam abunde.
+En bela, hela konstruaĵo de la Instituto por Mediteraneaj Studoj sur Promenade des Anglais estas hodiaŭ vigle; du agens de police prizorgas liberan vojon sur trotuaro por la invititaj personecoj, paŝantaj sur la ruĝa tapiŝo en bonvenigan, agrable malvarman amfiteatron. Ni vidas la ridetantan sinjoron urbestron de Nico, sinjoron prefek-ton kun cilindro, generalon en lazurkolora uniformo, sinjorojn kun ruĝa butono de Honorlegio, damojn de necerta aĝo (ĉijare regas la moda terakotkoloro), vicadmiralojn, ĵurnalistojn, profesorojn kaj respektindajn oldulojn de ĉiuj nacioj, da kiuj sur Cŝte d’ Azur estas ĉiam abunde.
 
 Subite eta incidento: inter ĉia ĉi honorularo timide kaj nerimarkate penas tragliti kurioza kreaĵeto; ĝi estas vualita de la kapo ĝis la tero en longan nigran pelerinon aŭ domenon, sur la okuloj ĝi havas grandegajn nigrajn okulvitrojn kaj haste, malcerte ĝi plandas al la troplenigita vestiblo. ”Hé, vous,” ekkriis iu policisto, ”qu’ est-ce que vous cherchez ici?*” Sed jam al la timigita alvenanto al-paŝas la universitataj altranguloj kaj ”cher docteur, ĉi tien, cher docteur tien”. Do ĉi tiu estas d-ro Charles Mercier, la He’, vous, qu’est-ce que vous cherchez ici? — *(france)* Hej, kion vi serĉas ĉi tie?
 
@@ -3634,7 +3626,7 @@ Poste ekparolas Paul Mallory; tio, kion li eldiras, ne estas parolo, sed himna p
 
 28 En la paperoj de sinjoro Povondra konserviĝis iom neklara ĵurnalfoto, sur kiu ambaŭ salamandraj delegitoj ascen-das la ŝtupetojn el la eneva Lago sur Quai du Mont Blanc, por iri en kunsidon de la Komisiono. ŝajnas do, ke oficiale ili estis loĝigitaj rekte en Lemano.
 
-Kio koncernas la enevan Komisionon por Studo de la Salamandra Demando, ĝi plenumis grandan kaj meritple-nan laboron ĉefe per tio, ke ĝi zorgeme evitis ĉiujn bru-lajn politikajn kaj ekonomiajn problemojn. i kunsidis permanente dum multaj jaroj kaj havis pli ol mil tricent kunvenojn, dum kiuj oni diligente traktis pri la internacia unuigo de terminologio por la salamandroj. Tiurilate nome regis senesperaąoso; apud la sciencaj terminoj salamandro, Molche, Batrako kaj similaj (kiujn oni komencis senti kiel iom malĝentilajn), estis proponata aro da aliaj nomoj; la salamandroj estu nomataj Tritonoj, Nep-tunidoj, Tetisidoj, Nereidoj, Atlantidoj, Oceanidoj, Pozi-donidoj, Lemuroj, Pelagoj, Litoraluloj, Pontikoj, Bathidoj, Abisoj, Hidrionoj, Gentdemaroj (Gens de Mer), Submari-doj kaj tiel plu.
+Kio koncernas la enevan Komisionon por Studo de la Salamandra Demando, ĝi plenumis grandan kaj meritple-nan laboron ĉefe per tio, ke ĝi zorgeme evitis ĉiujn bru-lajn politikajn kaj ekonomiajn problemojn. i kunsidis permanente dum multaj jaroj kaj havis pli ol mil tricent kunvenojn, dum kiuj oni diligente traktis pri la internacia unuigo de terminologio por la salamandroj. Tiurilate nome regis senesperaĥoso; apud la sciencaj terminoj salamandro, Molche, Batrako kaj similaj (kiujn oni komencis senti kiel iom malĝentilajn), estis proponata aro da aliaj nomoj; la salamandroj estu nomataj Tritonoj, Nep-tunidoj, Tetisidoj, Nereidoj, Atlantidoj, Oceanidoj, Pozi-donidoj, Lemuroj, Pelagoj, Litoraluloj, Pontikoj, Bathidoj, Abisoj, Hidrionoj, Gentdemaroj (Gens de Mer), Submari-doj kaj tiel plu.
 
 La Komisiono por Studo de la Salamandra Demando estis elektonta el ĉiuj ĉi terminoj la nomon plej konvenan kaj okupiĝis pri tio fervore kaj konscience ĝis finiĝo de la
 
@@ -3661,7 +3653,7 @@ La nomita sinjoro (iu sinjoro Pĝíhoda, komisiulo) ne atentis tion kaj naĝis p
 
 31 ĉi tiu propono evidente koneksis kun la grandskala politika propagando, kies altgrade gravan dokumenton ni havas en la manoj, dank’ al kolekta aktiveco de sinjoro Povondra. La dokumento sonas laŭvorte:
 
-*Národní politika* — iama ĉeą ĵurnalo
+*Národní politika* — iama ĉeĥ ĵurnalo
 
 
 Libro tria
@@ -3671,7 +3663,7 @@ Libro tria
 
 En unu afero sinjoro Povondra eraris: la interpafado apud la urbo Kankesanturai ne estis la unua kolizio inter homoj kaj salamandroj. La unua historie konata konflikto okazis kelkajn jarojn antaŭe sur la Kokosa Insularo, ankoraŭ dum la ora epoko de la pirataj ekspedicioj je salamandroj; sed eĉ tio ne estis la plej malnova incidento tiuspeca, kaj en la pacifikaj havenoj oni sufiĉe rakontis pri iaj bedaŭrindaj kazoj, kiam salamandroj iel tiel aktive rezistis eĉ al la normala S-Trade; kompreneble tiajn malgravaĵojn la historio ne notas.
 
-Sur la Kokosaj aŭ Keeling-Insuloj tio okazis jene: la kaperŝipo Montrose de la konata Harriman-Kompanio Pacific Trade sub kapitano James Lindley albordiĝis por la kutima ĉasado de salamandroj de tipo nomata Mac-caroni. Sur la Kokosaj Insuloj estis konata kaj riĉa salamandra golfo, koloniigita ankoraŭ de kapitano van To˛, sed pro sia izoliteco lasita, kiel oni diras, al sia sorto. Al kapitano Lindley eblas riproĉi nenian malatentemon, ankaŭ tion ne, ke la ŝipanaro suriris la bordon nearmi-ta. (Nome tiam la piratkomerco kun la salamandroj havis jam siajn regulajn formojn; sed estas vero, ke antaŭe
+Sur la Kokosaj aŭ Keeling-Insuloj tio okazis jene: la kaperŝipo Montrose de la konata Harriman-Kompanio Pacific Trade sub kapitano James Lindley albordiĝis por la kutima ĉasado de salamandroj de tipo nomata Mac-caroni. Sur la Kokosaj Insuloj estis konata kaj riĉa salamandra golfo, koloniigita ankoraŭ de kapitano van Toĥ, sed pro sia izoliteco lasita, kiel oni diras, al sia sorto. Al kapitano Lindley eblas riproĉi nenian malatentemon, ankaŭ tion ne, ke la ŝipanaro suriris la bordon nearmi-ta. (Nome tiam la piratkomerco kun la salamandroj havis jam siajn regulajn formojn; sed estas vero, ke antaŭe
 
 
 estis piratŝipoj armitaj per mitraloj, jes eĉ per leĝeraj kanonoj, tamen ne kontraŭ la salamandroj, sed kontraŭ nelojala konkurenco de la aliaj piratoj. Sur la insulo Karakelong foje ekbatalis la ŝipanaro de la Harriman-vaporŝipo kontraŭ la ŝipanaro de dana ŝipo, kies kapitano opiniis Karakelong sia ĉasejo; tiam ambaŭ ŝipanaroj kvi-tigis siajn malnovajn kalkulojn, ĉefe prestiĝajn kaj komercajn konfliktojn tiel, ke ili flanklasis la salamandroĉasadon kaj komencis pafi kontraŭ si el fusiloj kaj hotch-kissoj; la danoj tamen sur la firma tero venkis per bajonet-atako, sed la Harriman-ŝipo poste sukcese kanonis la danan ŝipon kaj dronigis ĝin nepre kun ĉio, ankaŭ kun kapitano Nielsen — la tiel nomata Karakelong-incidento. Tiam devis interveni en la afero ankaŭ oficoj kaj registaroj de la koncernaj ŝtatoj; al la banditaj ŝipoj estis malpermesite plu uzadi kanonojn, mitralojn kaj grenadojn; krome filibustraj kompanioj dividis inter si tiel nomatajn liberajn ĉasejojn tiel, ke ĉiu salamandrejo estis vizitata nur de difinita rabŝipo; ĉi tiu gentlemen’s agreement de grandaj piratoj estis vere plenumata kaj respektata ankaŭ de malgrandaj pirataj entreprenantoj.) Sed ni revenu al kapitano Lindley, li agis tute laŭ la spirito de la tiamaj komercaj kaj maraj uzancoj, kiam li sur la Kokosa Insularo sendis siajn homojn armitajn nur per klaboj kaj remiloj por la ĉaso de salamandroj, kaj la posta oficiala enketado donis al la mortinta kapitano plenan satisfakcion.
@@ -3866,7 +3858,7 @@ La demando estas: ĉu estas kaj ĉu entute iam kapablis la homo esti feliĉa? Ho
 
 La nacioj, kastoj, klasoj ne povas daŭre vivi sen recipro-ka ĝenado kaj malhelpado ĝis stato de neelteneblo; ili povas aŭ vivi eterne apartigite de si — kio eblus nur tiel longe, dum la mondo estus por ili sufiĉe granda — aŭ kontraŭ si, en batalo por la vivo kaj morto. Por la biolo-giaj homaj tutoj, kiel raso, nacio aŭ klaso, la sola natura vojo al homogena kaj neĝenata feliĉego estas: fari lokon nur por si kaj ekstermi la aliajn. Kaj jen ĝuste tio, kion la homa gento neglektis ĝustatempe fari. Nuntempe jam malfruas. Ni kreis al ni eĉ tro multajn doktrinojn kaj devoligojn, per kiuj ni protektas ”la aliajn” anstataŭ likvidi ilin; ni elpensis moralan kodon, homajn rajtojn, kontraktojn, leĝojn, egalecon, humanismon kaj ĉion ajn; ni kreis fikcion pri la homaro, kiu inkluzivas nin kaj an-kaŭ ”la aliajn” en ia abstrakta supera unueco. Kia fatala eraro! Ni starigis moralan kodon super la biologian leĝon. Ni difektis grandan naturan premison de ĉia komuneco: ke nur homogena socio povas esti socio feliĉa.
 
-Kaj ĉi tiun atingeblan feliĉon ni oferis al granda, sed ne-ebla revo: krei u n u homaron kaj u n u mondordon el ĉiuj homoj, nacioj, klasoj kaj niveloj. i estis grandanima stultaĵo. Siamaniere ĝi estis la sola respektinda provo de homo superi sin mem. Kaj por ĉi tiu sia plej supera idealismo la homa gento pagas per sia neretene-blaąoso.
+Kaj ĉi tiun atingeblan feliĉon ni oferis al granda, sed ne-ebla revo: krei u n u homaron kaj u n u mondordon el ĉiuj homoj, nacioj, klasoj kaj niveloj. i estis grandanima stultaĵo. Siamaniere ĝi estis la sola respektinda provo de homo superi sin mem. Kaj por ĉi tiu sia plej supera idealismo la homa gento pagas per sia neretene-blaĥoso.
 
 La procedo, per kiu la homo provas iel organiziĝi je homaro, estas samaĝa kun la civilizacio mem, kun la unuaj leĝoj kaj la unuaj komunumoj; se fine oni venis post tiom da jarmiloj nur al tio, ke la abismoj inter rasoj, nacioj, klasoj kaj mondkonceptoj profundiĝis tiel akre kaj senfunde, kiel nuntempe ni vidas tion, ni ne plu fermos la okulojn antaŭ tio, ke la malfeliĉa historia eksperimento krei el ĉiuj homoj ian tian homaron definitive
 
@@ -3925,7 +3917,7 @@ Oni parolis iam pri la flava, nigra aŭ ruĝa danĝeroj; sed almenaŭ tio estis 
 La homoj kontraŭ la salamandroj! Estas jam tempo, ke tiel estu formulite. Ja, sincere dirite, normala homo instinkte malamas la salamandrojn, naŭzas ilin — kaj timas ilin. Sur la tutan homaron falas io, kiel frosta ombro de hororo. Kio alia estas la freneza ĝuavidemo, la nemildigebla soifo pri amuzo kaj volupto, tiu orgia deĉeniĝo, kiu ekregis la nuntempajn homojn? Simila mal-bonmoriĝo ne estis ekde tempoj, kiam sur la romian
 
 
-regnon jamjam ŝoviĝis invado de barbaroj. Tio ne estas nur fruktoj de la eksterordinara materia bonfarto, sed malespere superbruata angoro proąoso kaj pereo. Al ni kun la lasta vinpokalo, antaŭ ol estos nia fino! Kia honto, kia deliro! ŝajnas, ke Dio pro la senfina mizeri-kordo lasas kadukiĝi naciojn kaj klasojn, falegantajn en pereon. ĉu vi volas legi la fajran Menetekel, skribitan super festenado de la homaro? Rigardu la lumrekla-mojn, lumantajn dum la tutaj noktoj sur la muroj de la diboĉaj kaj malvirtaj urboj! Tiurilate ni homoj proksimiĝas al la salamandroj: ni vivas pli en la nokto ol en la tago.
+regnon jamjam ŝoviĝis invado de barbaroj. Tio ne estas nur fruktoj de la eksterordinara materia bonfarto, sed malespere superbruata angoro proĥoso kaj pereo. Al ni kun la lasta vinpokalo, antaŭ ol estos nia fino! Kia honto, kia deliro! ŝajnas, ke Dio pro la senfina mizeri-kordo lasas kadukiĝi naciojn kaj klasojn, falegantajn en pereon. ĉu vi volas legi la fajran Menetekel, skribitan super festenado de la homaro? Rigardu la lumrekla-mojn, lumantajn dum la tutaj noktoj sur la muroj de la diboĉaj kaj malvirtaj urboj! Tiurilate ni homoj proksimiĝas al la salamandroj: ni vivas pli en la nokto ol en la tago.
 
 Se almenaŭ la salamandroj ne estus tiel terure mezkvalitaj, ekvortis X iel deprimite. Jes, ili estas iel-tiel kleraj; sed tial ili estas ankoraŭ pli spiritmankaj, ĉar ili alproprigis al si el la homa civilizacio nur tion, kio en ĝi estas mezvalora kaj uzvalora, mekanika kaj ripetebla. Ili staras ĉe la flanko de la homaro kiel famulus Wagner ĉe flanko de Faŭsto; ili lernas el la samaj libroj kiel la homa Faŭsto, nur kun tiu diferenco, ke tio sufiĉas al ili, ke en ili ronĝas neniu dubo. Plej terure estas, ke ili multigis tiun lerneman, malsaĝulan kaj memplaĉan tipon de civilizita mezeco pogrande, en milionoj kaj miliardoj sam-specaj; aŭ ne, mi eraras: plej terure estas, ke ili havas tian sukceson. Ili lernis manipuli maŝinojn kaj ciferojn, kaj montriĝis, ke tio sufiĉas, por ke ili iĝu mastroj de la
 
@@ -3943,7 +3935,7 @@ Nu, X avertas vin, daŭrigis la nekonata verkisto. Ankoraŭ eblas forskui tiun m
 La tuta homaro estu preta defendi sian ekzistadon per armilo en la mano; laŭ impulso de la Ligo de Nacioj, de la sveda reĝo aŭ de la roma papo kunvenu tutmonda konferenco de ĉiuj civilizitaj ŝtatoj, por fondi Mond-Union aŭ almenaŭ ligon de ĉiuj kristanaj nacioj kontraŭ la salamandroj! Hodiaŭ estas la fatala momento, kiam sub la terura premo de la salalamandra danĝero kaj de la homa respondeco povas sukcesi, kion la tutmonda milito kun ĉiuj siaj senmezuraj viktimoj ne atingis: konstituon de la Unuiĝintaj ŝtatoj de la Mondo. Dio donu tion! Se ĉi tio sukcesus, tiam la salamandroj ne venis vane kaj ili estus instrumento de Dio.
 
 
-ĉi tiu patosa pamfleto elvokis viglan e˛on en la plej larĝa publiko. Nejunaj sinjorinoj konsentis precipe en tio, ke estiĝis eksterordinara dekadenco de moroj. Male, la ekonomiaj rubrikoj en ĵurnaloj rajte rimarkigadis, ke ne eblas limigi la liverojn al la salamandroj, ĉar tio kaŭzus grandan malkreskon de la produktado kaj pezan krizon en multaj branĉoj de la homa industrio. Ankaŭ la agrokulturo nuntempe senkondiĉe kalkulas kun grandega debito de maizo, terpomoj kaj aliaj kampfruktoj por la salamandra nutraĵo; se estus reduktita la nombro de salamandroj, estiĝus grava prezfalo sur la merkato de viv-bezonaĵoj, per kiu la terkulturistoj troviĝus ĉe rando de pereo. Laboristaj sindikatoj suspektis sinjoron X pri re-akciismo kaj deklaris, ke ili ne allasos la bremsadon de iu ajn varo por la salamandroj; apenaŭ la laboranta popolo akiris plenokupon kaj taskopremiojn, volas sinjoro X faligi panon el ĝia mano; la laboristaro sentas kun la salamandroj kaj rifuzas ĉiujn provojn malaltigi ilian vivnivelon kaj eldoni ilin mizerigitajn kaj sendefendajn en la manojn de la kapitalismo. Kio koncernas la Ligon de Nacioj kontraŭ Salamandroj, ĉiuj seriozaj politikaj instancoj oponis, ĝi estus ja superflua; ni havas unuflanke la Ligon de Nacioj, aliflanke la Londonan Konvencion, per kiu la apudmaraj ŝtatoj devoligis sin, neniam armigi siajn salamandrojn per peza armilaro. Entute ne estas facile postuli tian senarmigon de ŝtato, kiu ne havas la certecon, ĉu alia marpotenco ne armigas sekrete siajn salamandrojn kaj per tio altigas sian militan potencon por malutilo de siaj najbaroj. Same neniu ŝtato aŭ kontinento povas devigi siajn salamandrojn, ke ili translokiĝu alilanden, simple tial, ĉar per tio altiĝus en ne-dezirinda maniero unuflanke la industria kaj agrokul-tura debitoj, aliflanke la armita forto de la aliaj ŝtatoj aŭ kontinentoj. Kaj da tiaj obĵetoj, kiujn ĉiu prudenta homo devis rekoni, estis cititaj multaj.
+ĉi tiu patosa pamfleto elvokis viglan eĥon en la plej larĝa publiko. Nejunaj sinjorinoj konsentis precipe en tio, ke estiĝis eksterordinara dekadenco de moroj. Male, la ekonomiaj rubrikoj en ĵurnaloj rajte rimarkigadis, ke ne eblas limigi la liverojn al la salamandroj, ĉar tio kaŭzus grandan malkreskon de la produktado kaj pezan krizon en multaj branĉoj de la homa industrio. Ankaŭ la agrokulturo nuntempe senkondiĉe kalkulas kun grandega debito de maizo, terpomoj kaj aliaj kampfruktoj por la salamandra nutraĵo; se estus reduktita la nombro de salamandroj, estiĝus grava prezfalo sur la merkato de viv-bezonaĵoj, per kiu la terkulturistoj troviĝus ĉe rando de pereo. Laboristaj sindikatoj suspektis sinjoron X pri re-akciismo kaj deklaris, ke ili ne allasos la bremsadon de iu ajn varo por la salamandroj; apenaŭ la laboranta popolo akiris plenokupon kaj taskopremiojn, volas sinjoro X faligi panon el ĝia mano; la laboristaro sentas kun la salamandroj kaj rifuzas ĉiujn provojn malaltigi ilian vivnivelon kaj eldoni ilin mizerigitajn kaj sendefendajn en la manojn de la kapitalismo. Kio koncernas la Ligon de Nacioj kontraŭ Salamandroj, ĉiuj seriozaj politikaj instancoj oponis, ĝi estus ja superflua; ni havas unuflanke la Ligon de Nacioj, aliflanke la Londonan Konvencion, per kiu la apudmaraj ŝtatoj devoligis sin, neniam armigi siajn salamandrojn per peza armilaro. Entute ne estas facile postuli tian senarmigon de ŝtato, kiu ne havas la certecon, ĉu alia marpotenco ne armigas sekrete siajn salamandrojn kaj per tio altigas sian militan potencon por malutilo de siaj najbaroj. Same neniu ŝtato aŭ kontinento povas devigi siajn salamandrojn, ke ili translokiĝu alilanden, simple tial, ĉar per tio altiĝus en ne-dezirinda maniero unuflanke la industria kaj agrokul-tura debitoj, aliflanke la armita forto de la aliaj ŝtatoj aŭ kontinentoj. Kaj da tiaj obĵetoj, kiujn ĉiu prudenta homo devis rekoni, estis cititaj multaj.
 
 Tamen la pamfleto *X avertas * ne restis sen profunda efiko. Preskaŭ en ĉiuj landoj vastiĝis popola Kontraŭsalamandra movado kaj estis fondataj Societoj por Pere-igado de Salamandroj, kluboj de Antisalamandranoj, Komitatoj por Protekto de la Homaro kaj multaj tiaspe-caj organizoj. La salamandraj delegitoj en enevo estis insultataj, kiam ili estis irantaj al la mil ducent dektria kunsido de la Komisiono por Studado de la Salamandra Demando. La lignotabulaj bariloj sur la marbordo estis pripentritaj per minacaj surskriboj, kiel Morto al la salamandroj, For la salamandrojn kaj simile. Multaj salamandroj estis ŝtonumitaj; neniu salamandro kuraĝis dumtage eligi la kapon el la akvo. Malgraŭ tio de *ilia*
 
@@ -4212,7 +4204,7 @@ Vere, multe, multege da akvo forfluis. Ja nek Francisko plu estas lernanto studa
 
 al Dio, li estas suboficisto en poŝto — tamen ja ĝi estis por io bona, ke li lernis geografion tiel konscience. An-kaŭ li komencas havi prudenton, opinias sinjoro Povondra kaj direktas sian ŝipeton iom laŭ la fluo sub la pon-ton de Legioj. Hodiaŭ li venos al mi, estas dimanĉo kaj li ne deĵoras. Mi prenos lin en la boaton kaj ni navigos supren al la pinto de Pafinsulo; tie la fiŝoj pli bone kaptiĝas; kaj Francisko diros al mi, kio estas en la ĵurnaloj.
 
-Kaj poste ni iros hejmen, al Vyôehrad, kaj la bofilino alkondukos al ni ambaŭ infanojn … Sinjoro Povondra tempeton fordonis sin al trankvila feliĉo de avo. Jes, post unu jaro Marinja frekventos lernejon, li ĝojas; kaj la eta Francisko, nome nepo, pezas jam tridek kilogramojn —
+Kaj poste ni iros hejmen, al Vyŝehrad, kaj la bofilino alkondukos al ni ambaŭ infanojn … Sinjoro Povondra tempeton fordonis sin al trankvila feliĉo de avo. Jes, post unu jaro Marinja frekventos lernejon, li ĝojas; kaj la eta Francisko, nome nepo, pezas jam tridek kilogramojn —
 
 Sinjoro Povondra havas fortan, profundan senton, ke ĉio tamen nur estas en granda kaj bona ordo.
 
@@ -4338,7 +4330,7 @@ La juna Povondra esplore ekrigardis lin kaj ekprenis la remilojn. ”Mi kondukos
 
 La maljuna sinjoro tremis kiel folio. ”Mi scias, peco da ligno. Al mi vi ion rakontos! Mi scias plej bone, kio estas la salamandroj. Lasu!”
 
-Povondra la pli juna faris, kion ankoraŭ neniam li faris en sia vivo: li mangestis al taksio. ”Al Vyôehrad,” li diris kaj puŝis la paĉjon en la veturilon. ”Mi veturigos vin hejmen, paĉjo. Estas jam malfrue.”
+Povondra la pli juna faris, kion ankoraŭ neniam li faris en sia vivo: li mangestis al taksio. ”Al Vyŝehrad,” li diris kaj puŝis la paĉjon en la veturilon. ”Mi veturigos vin hejmen, paĉjo. Estas jam malfrue.”
 
 
 ”Jes, jes, estas jam malfrue,” dentklakis patro Povondra. ”Ege malfrue. Estas jam la fino, Francisko. Tio ne estis lignopeco. Tio estas ili.”
@@ -4417,13 +4409,13 @@ Jes, se vi volas tion nomi tiel. Simple ili laboros en fabrikoj kiel nun. Ili ha
 
 Diomia, lasu min! Kion mi faru? La homoj ja volis tion; ĉiuj volis havi salamandrojn, volis ilin la komerco, industrio, tekniko, volis ilin la ŝtatviroj kaj la sinjoroj de la milito. — Ankaŭ la juna Povondra diradis: ni ĉiuj kulpas pri tio. Mi petas vin, kial mi ne bedaŭrus la homaron! Kaj pleje mi bedaŭris ĝin, vidante kiel mem ĉiel ĝi ĵetiĝas en la pereon. Oni krius, rigardante tion. Oni krie-gus kaj levus ambaŭ manojn kvazaŭ oni vidus trajnon surveturantan falsan relon. Nun oni ne povas tion hel-tigi. La salamandroj plu multiĝos kaj plu splitigos la malnovajn kontinentojn. — Nur rememoru, kiel Wolf Meynert tion pruvis: ke la homoj devas fari spacon por la salamandroj; kaj nur la salamandroj kreos feliĉan, unue-can kaj homogenan mondon —
 
-”A˛, Wolf Meynert! Wolf Meynert estas intelektulo.
+”Aĥ, Wolf Meynert! Wolf Meynert estas intelektulo.
 
 ĉu vi trovis jam ion tiel teruran kaj murdigan kaj absurdan, per kio iu intelektulo ne volus renovigi la mondon?
 
 Nu, lasu tion! ĉu vi scias, kion nun faras Marinja?”
 
-Marinja? Mi opinias, tiu ludas sur Vyôehrad. Vi devas silenti, ili diris al ŝi, la avo dormas. Kaj nun ŝi ne scias, kion fari kaj ege enuas —
+Marinja? Mi opinias, tiu ludas sur Vyŝehrad. Vi devas silenti, ili diris al ŝi, la avo dormas. Kaj nun ŝi ne scias, kion fari kaj ege enuas —
 
 ”Kaj kion ŝi faras?”
 
@@ -4495,7 +4487,7 @@ uste. Kaj jen vi havas — Pacifikon kaj Hindan Oceanon. Malnova, mistera Orient
 ” — la insuleto Tana Masa. La lulilo de salamandroj.”
 
 
-”Jes. Tie regas King Salamander, la spirita kapo de la salamandroj. ĉi tie ankoraŭ vivas la tapa-boys de kapitano van To˛, la originaj pacifikaj, duonsovaĝaj salamandroj. Simple *ilia * Oriento, ĉu? La tuta teritorio no-miĝas nun Lemurio, dum la alia sfero, civilizita, eŭropi-gita kaj amerikanigita, moderne kaj teknike progresinta, estas Atlantido. Tie do estas la diktatoro Chief Salamander, granda konkeranto, teknikisto kaj soldato, ingis-˘ano de la salamandroj, kaj detruanto de kontinentoj. Grandioza personeco, homo.
+”Jes. Tie regas King Salamander, la spirita kapo de la salamandroj. ĉi tie ankoraŭ vivas la tapa-boys de kapitano van Toĥ, la originaj pacifikaj, duonsovaĝaj salamandroj. Simple *ilia * Oriento, ĉu? La tuta teritorio no-miĝas nun Lemurio, dum la alia sfero, civilizita, eŭropi-gita kaj amerikanigita, moderne kaj teknike progresinta, estas Atlantido. Tie do estas la diktatoro Chief Salamander, granda konkeranto, teknikisto kaj soldato, ingis-Ĥano de la salamandroj, kaj detruanto de kontinentoj. Grandioza personeco, homo.
 
 (”… Aŭskultu, ĉu *vere * li estas salamandro?”) (… Ne. Chief Salamander estas homo. Fakte li nomiĝas Andreas Schultze kaj estis dum la mondmilito ie ĉefserĝento.)
 

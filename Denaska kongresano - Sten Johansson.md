@@ -144,7 +144,7 @@ Do restas kvin, ni kvin eŭropanoj. ĉiujn pasaĝerojn kun ekstereŭropa pasport
 
 Ni estas vere bela aro, indaj reprezentantoj de la civilizo, aŭ de la blankuloj, aŭ de la imperiismo, aŭ kian merdon niaj gardantoj kredas sntraŭbatali. Du nederlandaj pastroj, misiistoj laŭ propra aserto. Al mi ili pli similas studentojn aŭ instruistojn — sufiĉe junaj, sen aparte religia aspekto. Nu, ili estas ja protestantoj. Ili nomiĝas Wim kaj Jan. En Gabono ili deĵoris, sed survoje hejmen ili partoprenis en misia konferenco. Inter si ili parolas multe. Wim krome klopodas instigi al
 
-ĝenerala babilado, pli-malpli vane. Preskaŭ senĉese mi aŭdas ilian ˛o˛oadon kaj la klukan ridon de Jan, kiel botelo malple-nigata. Pri kio li ridas mi ne imagas.
+ĝenerala babilado, pli-malpli vane. Preskaŭ senĉese mi aŭdas ilian ĥoĥoadon kaj la klukan ridon de Jan, kiel botelo malple-nigata. Pri kio li ridas mi ne imagas.
 
 Plue estas la sola virino, finna evoluhelpa ekspertizisto. ŝi laboris en lernejo de silvikulturo aŭ io simila, en Kenjo. ŝia antaŭnomo estas Sirkka, la familian nomon mi ne kaptis, sed
 
@@ -296,7 +296,7 @@ NILS LAPONO
 
 al la Reĝo de la Regno Lia Moŝto Gustavo
 
-Kiu kuraĝas sur paperon skribi ĉi tiujn liniojn al nia Plej Supera Sinjora Moŝto, estas simpla lapona viro en la pa-ro˛o Ramsele en la arbara lando. La tuta popolo, kiu vivas ĉi tie kaj fidele obeas sian Plej Altan Sinjoron la Reĝon de la Regno, estas en severa premo. Ni suferas grandan turmenton pro la rabo kaj trompo de la malpiaj komercistoj, same pro la bienuloj. Tiuj persistas buĉi niajn boacojn, rompi niajn kap-tilojn kaj ŝiri niajn retojn. Senpune ili ankaŭ sange batas nin.
+Kiu kuraĝas sur paperon skribi ĉi tiujn liniojn al nia Plej Supera Sinjora Moŝto, estas simpla lapona viro en la pa-roĥo Ramsele en la arbara lando. La tuta popolo, kiu vivas ĉi tie kaj fidele obeas sian Plej Altan Sinjoron la Reĝon de la Regno, estas en severa premo. Ni suferas grandan turmenton pro la rabo kaj trompo de la malpiaj komercistoj, same pro la bienuloj. Tiuj persistas buĉi niajn boacojn, rompi niajn kap-tilojn kaj ŝiri niajn retojn. Senpune ili ankaŭ sange batas nin.
 
 ĉion ni tamen volas pretervidi kaj forgesi, nur ne la plej se-veran plagon, tio estas la Lapona Kontrolisto. Pro la Kontrolisto ne plu restas al ni la propra haŭto, nek sur dorso, nek en manoj. La kontrolisto mian filon morte batis, kaj mian filinon li uzis tiele, ke ŝi iris en la riveron. Ni ĉiuj kredas kiel certaĵon, se nia plej Alta Moŝto konus tiujn turmentojn, ni baldaŭ estus savitaj.
 
@@ -359,7 +359,7 @@ Noticoj el Härnösand 11 Novembris
 
 La fuĝinta murdisto, lapono Nils Isakson, ŝajnas ankoraŭ re-stadi en la arbara regiono inter Junsele kaj Bergvattnet. Multnombraj perfortaĵoj atestas la daŭre teruran sangavidon de la sovaĝulo. uste antaŭ la aŭtuna buĉado unu bienulo en Mårdsjö perdis sian servistinon, kiu verŝajne estas prenita de la lapono. Knabeto malaperis en la setla vilaĝo de Björksele, kaj multaj terposedantoj povas rakontadi pri rabitaj provizoj kaj distranĉitaj fiŝretoj. ĉar nun fine falis neĝo, la popolanoj tamen esperas baldaŭ neniigi la perfortulon.
 
-Pastro Scherwinius en Ramsele dediĉis sian predikadon okaze de la tago de ĉiuj Sanktuloj, kiam ĉeesto estas deviga ankaŭ por laponoj plej malproksime loĝantaj, al la terura fi-ago de la sovaĝulo. La prediko estis severa averto pri ĉia ri-belo kaj malobeemo kontraŭ la superuloj, kiujn Dio metis por gvidi kaj gardi la popolon. La sama milda mano, kiu donas al ni la panon ĉiutagan, ankaŭ senindulge ekstermos ĉiun, kiu servas al Antikristo, diris pastro Scherwinius. Nia raportan-to konstatis, ke liaj vortoj skuis kaj timigis la laponojn kaj kuraĝigis la lojalajn paroąnojn de Ramsele.
+Pastro Scherwinius en Ramsele dediĉis sian predikadon okaze de la tago de ĉiuj Sanktuloj, kiam ĉeesto estas deviga ankaŭ por laponoj plej malproksime loĝantaj, al la terura fi-ago de la sovaĝulo. La prediko estis severa averto pri ĉia ri-belo kaj malobeemo kontraŭ la superuloj, kiujn Dio metis por gvidi kaj gardi la popolon. La sama milda mano, kiu donas al ni la panon ĉiutagan, ankaŭ senindulge ekstermos ĉiun, kiu servas al Antikristo, diris pastro Scherwinius. Nia raportan-to konstatis, ke liaj vortoj skuis kaj timigis la laponojn kaj kuraĝigis la lojalajn paroĥnojn de Ramsele.
 
 
 — Nu jes, bone, mia kara, vi demandas pri patrino mia, ĉu?
@@ -367,7 +367,7 @@ Pastro Scherwinius en Ramsele dediĉis sian predikadon okaze de la tago de ĉiuj
 
 Jes ja, patrino mia, sciu, ŝi vere povis rakonti multajn aferojn, jes vere. Pri la supernatura, pri tiaj estuloj kies nomojn oni prefere ne elparolu, nu, la malgrandaj, ĉu ne, kaj tiuj en la akvo, kiuj tiras, tiras... Jes ja, kaj antaŭsentoj, kaj ĉiaj aferoj.
 
-Kaj sciu, ŝi rakontis pri tiu, nu, tiu Nils Lapono, kiu vivis... oni diras, ke li vivis en nia arbaro antaŭ multaj benitaj jaroj. Jes, sciu, mia kara, en tiu tempo vivis ja laponoj ĉe ni, en nia pa-ro˛o, nu bone, ili nun jam longe estas for, sed la avino de patrino mia, ŝi bone memoris ilin. Jes, vere. Kaj oni diras, ke
+Kaj sciu, ŝi rakontis pri tiu, nu, tiu Nils Lapono, kiu vivis... oni diras, ke li vivis en nia arbaro antaŭ multaj benitaj jaroj. Jes, sciu, mia kara, en tiu tempo vivis ja laponoj ĉe ni, en nia pa-roĥo, nu bone, ili nun jam longe estas for, sed la avino de patrino mia, ŝi bone memoris ilin. Jes, vere. Kaj oni diras, ke
 
 
 tiam vivis unu, kiu nomiĝis Nils Lapono. Nu, tiuj laponoj, ili ja estas nigraharaj kaj malaltaj, sed Nils Lapono estis giganto, pli ol sep futojn alta, diris patrino, jes, tion ŝi aŭdis de sia avino. Kaj grandan barbon li havis, ĝis la genuoj. Nu, sciu, li mortigis ursojn per siaj nudaj manoj, kaj li mem loĝis en ur-sejo. Sed, li estis plej severa al la homoj, jes ja, li estis vere granda murdisto, kaj neniam la homoj iris solaj en la arbaron.

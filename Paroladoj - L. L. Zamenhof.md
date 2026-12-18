@@ -26,7 +26,7 @@ Preskaŭ ĉio estas la frukto de laborado de la klubo Londo-na, kiu povas esti f
 
 Al la noblaj kaj energiaj kondukantoj kaj laborantoj de la Londona Klubo Esperanta nia afero ŝuldas koran dankon.
 
-Parolante pri la sukcesoj de la klubo Londona, mi ne devas forgesi pri tiu malgranda rondeto esperantista en Keighley, kiu metis la komencon por nia afero en Anglujo. Nian koran saluton al la esperantistaj Ki˛lianoj! La laboradon de la Londona Klubo Esperanta la tuta mondo esperantista observas
+Parolante pri la sukcesoj de la klubo Londona, mi ne devas forgesi pri tiu malgranda rondeto esperantista en Keighley, kiu metis la komencon por nia afero en Anglujo. Nian koran saluton al la esperantistaj Kiĥlianoj! La laboradon de la Londona Klubo Esperanta la tuta mondo esperantista observas
 
 kun granda intereso. Ni ĉiuj esperas kaj antaŭsentas, ke pli aŭ malpli frue Londono fariĝos unu el la plej gravaj centroj de
 
@@ -275,9 +275,7 @@ dankas al s-ro Michaux, la senlaca organizanto de la kongreso. Laboron li prenis
 
 festo. Tial antaŭ ĉio mi levas mian glason al la sano de s-ro Michaux kaj de ĉiuj liaj helpantoj.
 
-Poste mi devas antaŭ ĉio memori pri la urbo Bulonjo-sur-
-
-Maro, en kiu ni trovis tiel bonvolan gastamon. Mian glason mi levas pro la bona stato, la gloro kaj la honoro de la urbo Bulonjo, la sano de la urbestraro, kaj de la reprezentanto de la komerca ĉambro. Mi levas mian glason por la bona stato de la granda kaj glora lando Francujo.
+Poste mi devas antaŭ ĉio memori pri la urbo Bulonjo-surMaro, en kiu ni trovis tiel bonvolan gastamon. Mian glason mi levas pro la bona stato, la gloro kaj la honoro de la urbo Bulonjo, la sano de la urbestraro, kaj de la reprezentanto de la komerca ĉambro. Mi levas mian glason por la bona stato de la granda kaj glora lando Francujo.
 
 Tiu ĉi lando havas la simpation de la mondo, de ĉiuj popoloj. Por ni esperantistoj ĝi devas esti ankoraŭ pli kara. Ni povas diri, Francujo estas la lando, kiu multe faris por nia afero. Francujo estas ĉiam la unua lando en ĉio, kio promesas iun bonon al la homaro. Nun mi volas ankaŭ trinki por la
 
@@ -607,7 +605,7 @@ La longa kaj malfacila batalado nin hardis, kaj ne sole la voĉoj de apartaj per
 
 Kiu estis tiu ŝajne grandega forto, kiu por momento enportis tian neatenditan konfuzon en nian mezon? Nun, kiam ĉio jam klariĝis, ni povas konfesi, ke ĝi ne estis ia eksterordinare granda potenco, ĝi estis simple kelkaj malmultaj personoj; sed la danĝereco de ilia atako konsistis en tio, ke tiu atako ne venis malkaŝe el ekstere, sed ĝi estis kaŝite preparita kaj tute neatendite aranĝita interne de nia tendaro.
 
-i estas historio, pri kiu mi ne volas paroli. Nun mi volas nur diri jenon: ni ĉiuj estas reprezentantoj de la ideo de lingvo internacia, ni faru kun ĝi, kion ni volas, sed ni agu honeste kaj ni memoru, ke pri niaj agoj la estonteco severe nin juĝos. Memoru, ke Esperanto estas nenies propraĵo, ke la esperantistoj havas plenan rajton fari kun ĝi ĉion, kion ili volas, se ili nur faros ĝin singarde, lojale kaj interkonsente. Nur por gardi nian lingvon kontraŭ anar˛io de la flanko de apartaj personoj, nia lingvo havas sian plej senpartie elektitan kaj el plej kompetentaj personoj konsistantan kaj konsistontan Lingvan Komitaton, kiu, dependante de neniu mastro, havas plenan
+i estas historio, pri kiu mi ne volas paroli. Nun mi volas nur diri jenon: ni ĉiuj estas reprezentantoj de la ideo de lingvo internacia, ni faru kun ĝi, kion ni volas, sed ni agu honeste kaj ni memoru, ke pri niaj agoj la estonteco severe nin juĝos. Memoru, ke Esperanto estas nenies propraĵo, ke la esperantistoj havas plenan rajton fari kun ĝi ĉion, kion ili volas, se ili nur faros ĝin singarde, lojale kaj interkonsente. Nur por gardi nian lingvon kontraŭ anarĥio de la flanko de apartaj personoj, nia lingvo havas sian plej senpartie elektitan kaj el plej kompetentaj personoj konsistantan kaj konsistontan Lingvan Komitaton, kiu, dependante de neniu mastro, havas plenan
 
 rajton kaj plenan povon esplori kaj prezenti al la sankcio de la esperantistaro ĉion, kion ĝi volos. La Bulonja Deklaracio malpermesas nur, ke apartaj personoj rompu la lingvon arbi-tre, ĝi estas kreita nur por gardi la ekstreme necesan kontinuecon en nia lingvo. Se iu el vi trovas, ke ni devas fari tion aŭ alian, prezentu vian deziron al la Lingva Komitato. Se tiu
 
@@ -709,7 +707,7 @@ Lando de libereco, lando de estonteco, mi vin salutas! Lan-do, pri kiu revis kaj
 
 Saluton al vi, Usono, plej potenca reprezentanto de la nova mondo. Ni, filoj de la malnova kaj maljuna kontinento, venis al vi kiel gastoj; sed ne vidama turismo enŝipigis nin, ne la espero de ia komerca akiro pelis nin al via bordo; ni venis al vi, por alporti al vi novan senton kaj novan ideon, ni venis, por alporti novan kuraĝon al tiuj niaj samideanoj kaj samide-alanoj, kiuj ĝis nun laboris inter vi kaj kies vortoj pri ia nova popolo eble ŝajnis al vi tro fabelaj. Peco de tiu miksdevena kaj tamen lingve kaj kore unuigita popolo nun staras antaŭ vi reale kaj vivante. Rigardu nin, aŭskultu nin, kaj konvinkiĝu, ke ni ne estas fabelo. Ni estas diversgentanoj, kaj tamen ni sentas nin kiel samgentanoj, ĉar ni komprenas nin kiel samgentanoj, havante nenian bezonon humiligi aŭ fremdlingve
 
-balbutigi unu la alian. Ni esperas, ke dank’al nia laborado pli aŭ malpli frue la tuta mondo similiĝos al ni kaj fariĝos unu granda homa gento, konsistanta el diversaj familioj, interne apartlingvaj kaj apartmoraj, sed ekstere samlingvaj kaj sammoraj. Al tiu nia laborado, kiu celas krei iom post iom unui-gitan, sekve fortigitan kaj spirite altigitan homaron, ni nun invitas vin, filoj de Usono. Kaj ni esperas, ke nia voko ne restos vana, sed ĝi baldaŭ eę resonos en ĉiuj anguloj de via lando kaj tra tuta via kontinento.
+balbutigi unu la alian. Ni esperas, ke dank’al nia laborado pli aŭ malpli frue la tuta mondo similiĝos al ni kaj fariĝos unu granda homa gento, konsistanta el diversaj familioj, interne apartlingvaj kaj apartmoraj, sed ekstere samlingvaj kaj sammoraj. Al tiu nia laborado, kiu celas krei iom post iom unui-gitan, sekve fortigitan kaj spirite altigitan homaron, ni nun invitas vin, filoj de Usono. Kaj ni esperas, ke nia voko ne restos vana, sed ĝi baldaŭ eĥ resonos en ĉiuj anguloj de via lando kaj tra tuta via kontinento.
 
 Nur tre malmultaj el ni povis veni en vian landon, ĉar ni, esperantistoj, ne estas homoj riĉaj; de nia nuna kongreso ni sekve ne povas atendi gravajn decidojn, kiuj havus signifon por la tuta esperantistaro. Ni venis al vi, Usonanoj, precipe por pasigi en via mezo kaj antaŭ viaj okuloj unu semajnon de nia esperantista vivo, por montri al vi almenaŭ malgrandan pecon de tiu vivo, por alporti al vi semon; kaj ni esperas, ke post nia foriro tiu semo potence ĝermos kaj kreskos, kaj en via lando nia afero baldaŭ havos siajn plej fervorajn kaj plej gravajn apostolojn.
 
@@ -775,7 +773,7 @@ Se vi prenos ian artikolon esperantan, prezentitan de niaj kontraŭuloj por senk
 
 ”j”; tiu malfeliĉa ”j”, kiun neniu tamen kuraĝas kritiki en la bela greka lingvo, estas la kvintesenco de ĉiuj teruraĵoj, kiujn niaj kontraŭuloj montras en Esperanto!
 
-Unuvorte, ĉiu el vi povas facile konvinkiĝi, ke se iam registare starigota komitato decidos fari ŝanĝojn en Esperanto kaj se tiu komitato traktos sian taskon serioze, ĝi povos ŝanĝi en Esperanto nur tre, tre malmulte; la postkomitata Esperanto restos tute la sama lingvo, kiel la Esperanto antaŭkomitata, nur eble kelkaj nunaj formoj fariĝos arąismoj kaj cedos sian lokon al pli oportunaj formoj, neniel rompante la kontinuecon de la lingvo kaj neniel ruinigante la valoron de tio, kion ni ĝis nun akiris. Tio estas ne nia pia deziro, sed tion plene certigas al ni simpla logiko kaj prudento, kontraŭ kiu certe nenia serioza komitato volos peki, se ĝi ne volos, ke ĝiaj laboroj restu absolute sen ia praktika rezultato.
+Unuvorte, ĉiu el vi povas facile konvinkiĝi, ke se iam registare starigota komitato decidos fari ŝanĝojn en Esperanto kaj se tiu komitato traktos sian taskon serioze, ĝi povos ŝanĝi en Esperanto nur tre, tre malmulte; la postkomitata Esperanto restos tute la sama lingvo, kiel la Esperanto antaŭkomitata, nur eble kelkaj nunaj formoj fariĝos arĥismoj kaj cedos sian lokon al pli oportunaj formoj, neniel rompante la kontinuecon de la lingvo kaj neniel ruinigante la valoron de tio, kion ni ĝis nun akiris. Tio estas ne nia pia deziro, sed tion plene certigas al ni simpla logiko kaj prudento, kontraŭ kiu certe nenia serioza komitato volos peki, se ĝi ne volos, ke ĝiaj laboroj restu absolute sen ia praktika rezultato.
 
 Nun mi resumos ĉion, kion mi diris. Logika esploro de la
 
@@ -783,7 +781,7 @@ afero montras al ni, ke:
 
 1. Lingvo internacia ne povas esti alia ol Esperanto.
 
-2. La evoluado de la lingvo fariĝos plej kredeble nur per tiu sama natura vojo, per kiu ĝi fariĝis en ĉiu alia lingvo, t.e. per la senrompa vojo de neologismoj kaj arąismoj.
+2. La evoluado de la lingvo fariĝos plej kredeble nur per tiu sama natura vojo, per kiu ĝi fariĝis en ĉiu alia lingvo, t.e. per la senrompa vojo de neologismoj kaj arĥismoj.
 
 3. Se iam aperos la neceso fari en Esperanto ian ŝanĝon,
 
@@ -849,7 +847,7 @@ Tio estas la ĉefaj motivoj, pro kiuj ni en ĉiuj niaj kongresoj, ne sole en la 
 
 Sed se en ĉiu nacia kongreso esperantista la esperanta
 
-parolado estas tre dezirinda, ĝi estas ankoraŭ pli dezirinda speciale en nia regno, en la vasta Ruslando. Nia grandega regno, kiu etendiĝas de la Karpatoj ĝis la Paca Oceano kaj de la “malvarmaj Finnaj rokoj ĝis la flama Kol˛ido”, nia regno
+parolado estas tre dezirinda, ĝi estas ankoraŭ pli dezirinda speciale en nia regno, en la vasta Ruslando. Nia grandega regno, kiu etendiĝas de la Karpatoj ĝis la Paca Oceano kaj de la “malvarmaj Finnaj rokoj ĝis la flama Kolĥido”, nia regno
 
 
 estas tiel mikskonsista, ke ĉiu tutruslanda kongreso estas iom simila al kongreso internacia. Miksita estas la loĝantaro ankaŭ en aliaj regnoj, sed tie la karaktero de la reciprokaj rilatoj inter la popoloj estas alia ol ĉe ni.

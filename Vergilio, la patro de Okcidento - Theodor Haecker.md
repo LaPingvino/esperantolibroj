@@ -246,7 +246,7 @@ Tamen ne tial, ke sinjoro Rudolf Alexander Schröder ĝin
 
 peru per ridinde perfortitaj germanaj vortoj kaj sen mielo de voĉdolĉeco:
 
-*Unauskündbaren Schmerz, o Königin, heißt du verneuen. *
+*Unauskündbaren Schmerz, o Königin, heiŝt du verneuen. *
 
 Temas pri unu el plej tipaj ekzemploj de la neinteligenta
 
@@ -378,7 +378,7 @@ Kaj denove:
 
 *Juppiter et laeto descendet plurimus imbri. *
 
-*Seka estas la agro, en arda pestoaero kadukas kreskaĵoj,* *Bak˛o rifuzas al la montetoj ricevi la ombron de propra* *vitfoliaro:*
+*Seka estas la agro, en arda pestoaero kadukas kreskaĵoj,* *Bakĥo rifuzas al la montetoj ricevi la ombron de propra* *vitfoliaro:*
 
 *venu miaj Phylliis, jubilas en verdo ĉiuj arbaroj kaj*
 
@@ -398,7 +398,7 @@ Kaj denove:
 
 *Surkaleŝiĝu, lumoportanto, heroldo de la benanta sundisko,* *vi stelo de la mateno, dum mi plendadas, ke mia amsento* *estis de Nysa sen la fidel’ pritrompita kaj atestantoj ĉielaj*
 
-*– a˛, ili min tute ne helpis — kaj mi ŝin eĉ lastahore alvokas. *
+*– aĥ, ili min tute ne helpis — kaj mi ŝin eĉ lastahore alvokas. *
 
 Kaj denove:
 
@@ -585,7 +585,7 @@ poste staros tiel la agristo, kiel ankaŭ la estroj. Amor vincit omnia estas la 
 
 diferencas de la nuntempa slogano: la maŝino kiel la homo.
 
-Sed ne tiel ĉe Lukrecio kaj Vergilio; ili superis la mekanikon en la psi˛iko de Eroso, kaj la kreaĵaro, la aĵoj aperas kiel tiam, kiam la tempo ankoraŭ estis juna, kiam la aferoj unuafoje
+Sed ne tiel ĉe Lukrecio kaj Vergilio; ili superis la mekanikon en la psiĥiko de Eroso, kaj la kreaĵaro, la aĵoj aperas kiel tiam, kiam la tempo ankoraŭ estis juna, kiam la aferoj unuafoje
 
 aperis, do tiel, kiel nur la grandaj poetoj ilin vidas. ĉu la eterno, se temas pri la unua fojo, ne estas pli proksime? Ja eĉ se tiu ne estas komparebla kun ajna tempo, ĝi povas tamen pli bone kombiniĝi kun la ’unua’ fojo, kiam ili, la aĵoj, estas la unuan fojon, sed kompreneble ankaŭ, kiam ili estis spektitaj la unuan fojon — ol kun la senfina daŭro de la aĵoj aŭ eĉ kun la senspirita alkutimiĝo, vidi ilin sen ilia mistero aŭ ilin eĉ pretervidi. La komenco de ĉiu granda poeto en la momento,
 
@@ -881,7 +881,7 @@ Tiel paradoksa, tiel dialektika estas la interna vivo de Eneo!
 
 samtiel sian anime, korpe kaj sensuale alkutimigitan patrujon devis forlasi por surpreni la penon kaj la penigan doloron pri miraklaj rememoroj, respondante al la kredo unuflanke kaj
 
-aliflanke al la obeo al la neesplorebla decido — la fato, kio por la tere kaj astre ligitaj homoj signifas ŝanĝon de patrujo. Tiel statas la afero por Eneo. Estas la grandeco kaj la ne plu rea-kirebla, por ĉiam perdita poeta unueco de Homeraj kantoj, ke iliaj homoj povas diri rekte kaj ke ili diras, kion ili malhavas kaj kion ili havas (unueco: al la homo, kiu ion havas, io mankas); kaj tie, kie ili ne diras tion aŭ diras alimaniere, troviĝas simpla dolus, kiu jam estas analogie anticipita ĉe la besto, besta ruzeco. Ili povas sian veron kaj sian mensogon simple diri, kaj ambaŭ estas naturaj manifestiĝoj; Eneo tion ne povas, li devas, kiel ĉiu silentema homo, unue diri sian veron per malhelaj vortoj, li prezentas ankaŭ, kiel ĉiuj nepre aŭ propravole fermitaj homoj, dum longa tempo neniel tiel bonan figu-ron kiel A˛ilo aŭ Ulikso, li povas esti rapide miskomprenita, kion Ulikso, la ruza, kiel ankaŭ A˛ilo, kuŝanta surmane, ne povas facile esti. Probable ĵetiĝas ĉi tie vergilieca lumo returnen al la malfacile komprenebla Aŭgusto, ke li nome estis
+aliflanke al la obeo al la neesplorebla decido — la fato, kio por la tere kaj astre ligitaj homoj signifas ŝanĝon de patrujo. Tiel statas la afero por Eneo. Estas la grandeco kaj la ne plu rea-kirebla, por ĉiam perdita poeta unueco de Homeraj kantoj, ke iliaj homoj povas diri rekte kaj ke ili diras, kion ili malhavas kaj kion ili havas (unueco: al la homo, kiu ion havas, io mankas); kaj tie, kie ili ne diras tion aŭ diras alimaniere, troviĝas simpla dolus, kiu jam estas analogie anticipita ĉe la besto, besta ruzeco. Ili povas sian veron kaj sian mensogon simple diri, kaj ambaŭ estas naturaj manifestiĝoj; Eneo tion ne povas, li devas, kiel ĉiu silentema homo, unue diri sian veron per malhelaj vortoj, li prezentas ankaŭ, kiel ĉiuj nepre aŭ propravole fermitaj homoj, dum longa tempo neniel tiel bonan figu-ron kiel Aĥilo aŭ Ulikso, li povas esti rapide miskomprenita, kion Ulikso, la ruza, kiel ankaŭ Aĥilo, kuŝanta surmane, ne povas facile esti. Probable ĵetiĝas ĉi tie vergilieca lumo returnen al la malfacile komprenebla Aŭgusto, ke li nome estis
 
 fermita, tio ne nepre signifas silentema homo kaj tio li devis esti. Tiel per unu penso ŝargita estas Eneo peza, gravis — ja multaj pensoj faras homon prefere pli facila kaj ŝvebanta; peza faras lin nur kelkaj, sed zorgoplenaj, plej peza unu sola
 
@@ -898,9 +898,9 @@ Sen envio oni agnoskis al Grekoj pli grandan talenton en figu-ra arto kaj en fil
 
 Katilino, la vera politika krimulo, la comptor divum, la primokanto de dioj, ne nur, sed ankaŭ Sullo kaj Antonio, brutecaj generaloj sen magnanimitas de vera politikisto, trovas ĉe li malamon kaj troviĝas en infero same kiel la politikaj krimu-loj ĉe Danto. Eĉ la granda Cezaro ricevas makulriproĉon, ĉar li ne laŭ la maniero de la patroj, more patrio, regis. Tiu ĉi misio ne bazas sian esencon sur la bruta perforto, sed ĝi estas forto interne de grandaj simplaj virtoj, inter kiuj la plej granda estas pietas, la devoplenumanta amo, el kiuj la plej politika, en ĝi jam decidita, estas la justeco. Tial la paradokso, ke Romo ne estis fondita de venkinto, sed de la venkito.
 
-Bonvolu la reĝo Pyrrhus aŭ iu alia eĉ tiel etsignifa tirano fan-faroni, ke lia praulo estis A˛ilo mem, la ĉiam nevenkita venkinto — Romo estis por Hektoro, kaj la praulo de la granda Cezaro kaj de la imperiestro Aŭgusto estis la fuĝinto Eneo, kiu post malvenko konstruis novan urbon. Kun Grekoj kaj
+Bonvolu la reĝo Pyrrhus aŭ iu alia eĉ tiel etsignifa tirano fan-faroni, ke lia praulo estis Aĥilo mem, la ĉiam nevenkita venkinto — Romo estis por Hektoro, kaj la praulo de la granda Cezaro kaj de la imperiestro Aŭgusto estis la fuĝinto Eneo, kiu post malvenko konstruis novan urbon. Kun Grekoj kaj
 
-tiuj, kiuj al ili estas tre parencaj, oni ne povas konstrui ŝtaton, tiu staras, eĉ malpli la imperion, kiu daŭras; nek per A˛ilo, kiu rekte stormas al sia venko kaj samtempe jam el ĝi en sian senfruktan morton, nek per Ulikso, kiu tro multe scias, estas facilanima, tro multe da humuro posedas, kio povas esti mal-helpo por sukcesa politiko. La prauloj de Romo devas esti
+tiuj, kiuj al ili estas tre parencaj, oni ne povas konstrui ŝtaton, tiu staras, eĉ malpli la imperion, kiu daŭras; nek per Aĥilo, kiu rekte stormas al sia venko kaj samtempe jam el ĝi en sian senfruktan morton, nek per Ulikso, kiu tro multe scias, estas facilanima, tro multe da humuro posedas, kio povas esti mal-helpo por sukcesa politiko. La prauloj de Romo devas esti
 
 urbkonstruantoj kaj urbrekonstruantoj, ne nur urbdetruantoj. Bone, Grekoj efektive ankaŭ konstruis urbojn, ili donis, kiel al ĉio, kion ni nun havas, nomojn kaj komprenon, ili klarigis la esencon de polis, de politeia, de politiko, kiu estas la justeco, kiu al ĉiu donas lian, do ne al ĉiu nur la saman, sed ankaŭ diversan, ja ĉiu ne nur estas egala, sed ankaŭ diferenca al la alia — ili, mi pensas pri filozofoj, ne pri grekaj politikistoj, tiun esencon rekonis kaj donis al ĝi nomon, sed ili ne povis krei realan ŝtaton, kiu daŭrus. Jes, ili konstruis ankaŭ
 
@@ -1309,7 +1309,7 @@ christiana, tiel kapabla, spontane, unuarigarde veki amon kaj
 
 ĝntinue teni en kresko kaj protekto, kiel tiu de Vergilio, kaj ĉiu anima Vergiliana, kiu en la daŭro de longaj tempoj ĉiam denove aperas, posedas tiun ekscelentan, home plej
 
-noblan kvaliton, oni ĝin ĝuste laŭ ĝi antaŭ ĉio ekkonas. Oni devas nome ami, sen povi ĉesi, la animon de Angelico, la animon de Mozart, de Racine, de Newman, de ĉiuj vergiliaj animoj. Pri Homero ni scias nenion, Ajs˛ilo staras en arkaike fuĝanta grandeco. Sofoklo estas tempe kaj etne tro ligita, Eŭripido aperas al ni cetere pli komprenebla, tamen ankaŭ pli disŝirita. Lukreco, kiu skribis la verson:
+noblan kvaliton, oni ĝin ĝuste laŭ ĝi antaŭ ĉio ekkonas. Oni devas nome ami, sen povi ĉesi, la animon de Angelico, la animon de Mozart, de Racine, de Newman, de ĉiuj vergiliaj animoj. Pri Homero ni scias nenion, Ajsĥilo staras en arkaike fuĝanta grandeco. Sofoklo estas tempe kaj etne tro ligita, Eŭripido aperas al ni cetere pli komprenebla, tamen ankaŭ pli disŝirita. Lukreco, kiu skribis la verson:
 
 *aeternumque*
 
@@ -1319,7 +1319,7 @@ noblan kvaliton, oni ĝin ĝuste laŭ ĝi antaŭ ĉio ekkonas. Oni devas nome am
 
 *venos, kiu prenus de niaj koroj la eternan triston, *
 
-kiu ree˛u en pli finstra krepusko kaj dormkaptiĝo ĉe Hölderlin:
+kiu reeĥu en pli finstra krepusko kaj dormkaptiĝo ĉe Hölderlin:
 
 *Und niemand*
 
@@ -1390,7 +1390,7 @@ Anima Vergiliana de nia epoko
 
 *traduki ĝin en Esperanton*
 
-*V Oôlak*
+*V Oŝlak*
 
 *Tio estas Okcidento, tio jen estas ĝia pinto, tio ĝia*
 
@@ -1529,7 +1529,7 @@ Newman. En: Der Brenner 7, kaj. 1, 1922
 *Notizen* en Der Brenner 7, kaj. 2, 1922
 
 
-Sören Kierkegaard: *Am Fuße des Altars. Christliche*
+Sören Kierkegaard: *Am Fuŝe des Altars. Christliche*
 
 *Reden. * Traduko kaj akompana teksto. Aperis ĉe: C.
 
@@ -1546,7 +1546,7 @@ P. Vergilius Maro: *Bucolica. Hirtengedichte*. Traduko.
 
 Aperis ĉe: Euphorion Verlag, Berlin 1923
 
-*Christentum und Kultur. Aus Anlaß eines Buches*.
+*Christentum und Kultur. Aus Anlaŝ eines Buches*.
 
 Aperis en: Hochland 21, kaj. 1,
 
@@ -1731,9 +1731,7 @@ Richard Seewald. Aperis ĉe: Thomas Verlag, Zürich
 
 *Tag- und Nachtbücher* 1939-1945. Akompana teksto
 
-kaj edito de Werner Becker. Aperis ĉe: Hegner-
-
-Bücherei bei Josef Kösel, München 1947
+kaj edito de Werner Becker. Aperis ĉe: HegnerBücherei bei Josef Kösel, München 1947
 
 
 John Henry Newman: *Historische Skizzen*. Traduko.
@@ -1752,7 +1750,7 @@ im Kösel-Verlag, München 1951
 1958-1957 Theodor Haecker: *Werke*. 5 volumoj. Kösel-Verlag, München.
 
 
-Theodor Haecker: *Vergil, oâe Zahoda* (traduko en la slovenan — de V. Oôlak)
+Theodor Haecker: *Vergil, oâe Zahoda* (traduko en la slovenan — de V. Oŝlak)
 
 
 Sed, kial tiun ĉi libron traduki en Esperanton? En la lingvon, en kiu furoras facilanimaj bruŝuroj, propra propagando, multaj strangaĵoj religiaj, kvazaŭfilozofiaj?
@@ -1830,7 +1828,7 @@ legantoj.
 
 Pri la tradukisto
 
-*V Oôlak*
+*V Oŝlak*
 
 Naskiĝis 23. 6. 1947 en la urbo Slovenj Gradec en Slovenio. Post studado de politikaj sciencoj en Labako (Ljubljana) li praktikis diversajn profesiojn, kiel: instruisto, ĵurna-listo, kultura organizanto, preseja kompostisto, ministo, tradukisto, preseja korektisto, eldoneja redaktoro ksm. Ek de la jaro 1982 li vivas en Klaŭdiforumo (Klagenfurt/Celovec) en Aŭstrio — ek de 1994 aŭstra civitano — kaj laboras kiel an-dragogo kaj tradukisto ĉe Katolika agado de la karintia dio-cezo.
 
@@ -1838,7 +1836,7 @@ Naskiĝis 23. 6. 1947 en la urbo Slovenj Gradec en Slovenio. Post studado de pol
 
 bakalaŭriĝis per la tezo pri Novalis kaj magistriĝis per la tezo pri identa kaj lingva problemaro. Kiel asista docento li regule prelegas dum studadsesioj de AIS pri filozofiaj temoj.
 
-Dum 16 jaroj li estis sekretario kaj en lastaj jaroj ĉefredaktoro de la literatura revuo Celovôki Zvon, kiu en Klaŭdiforumo aperis en slovena lingvo. Li verkas en slovena, germa-na kaj internacia lingvoj. Aperis romanoj, taglibroj, poezia kolekto, filozofiaj libroj kaj sennombre da kontribuoj en slo-venaj, aŭstraj kaj esperantaj publikaĵoj. Tradukas el la angla, germana kaj Esperanto en slovenan kaj inverse el la slovena kaj germana en Esperanton. Aŭtoroj, de li tradukitaj: Tagore, Privat, Ôtimec, de Zilah, Herder, Watzlawick, Cankar, Capu-der, Rebula, Haecker, Novalis, Kant, Goll ka. Antaŭ nelonge
+Dum 16 jaroj li estis sekretario kaj en lastaj jaroj ĉefredaktoro de la literatura revuo Celovŝki Zvon, kiu en Klaŭdiforumo aperis en slovena lingvo. Li verkas en slovena, germa-na kaj internacia lingvoj. Aperis romanoj, taglibroj, poezia kolekto, filozofiaj libroj kaj sennombre da kontribuoj en slo-venaj, aŭstraj kaj esperantaj publikaĵoj. Tradukas el la angla, germana kaj Esperanto en slovenan kaj inverse el la slovena kaj germana en Esperanton. Aŭtoroj, de li tradukitaj: Tagore, Privat, Ŝtimec, de Zilah, Herder, Watzlawick, Cankar, Capu-der, Rebula, Haecker, Novalis, Kant, Goll ka. Antaŭ nelonge
 
 
 li eldonis en slovena lingvo libron pri Esperanto *Pojasnilo pri-jateljem o esperantu* (Klarigo al amikoj pri Esperanto).

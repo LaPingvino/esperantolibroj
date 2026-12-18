@@ -33,7 +33,7 @@ penso venis unue en la kapon de la juna homo, kaj ke ĝi multe plaĉis al la rom
 
 Venis la vintro kaj ĉesigis iliajn revidojn, sed la korespondado fariĝis tiom pli viva. Vladimiro Nikolajeviĉ en ĉiu letero ŝin petegis ke ŝi transdonu sin al li, edziĝu je li sekrete, kaŝu sin kelkan tempon kun li, kaj poste ili ĵetus sin al la piedoj de la gepatroj, kiuj nature estus fine tuŝitaj per la heroa konstanteco kaj la malfeliĉo de la amantoj kaj dirus al ili certe: ”infanoj, venu al niaj koroj!”
 
-Mario Gavrilovna longe ŝanceliĝadis; multaj projektoj de la forkuro estis forĵetitaj. Fine ŝi konsentis: en certigita tago ŝi devis ne vespermanĝi, sed foriĝi en sian ĉambron el la ŝajn-kaŭzo de la doloro je la kapo. ŝia servanta knabino estis en la komploto; ili du devis eliri en la ĝardenon trans la posta balk-ona ŝtuparo, trovi pretigitan glitveturilon, sidigi sin en ĝi kaj veturi ĉirkaŭ kvin verstojn de Nenaradovo, en la vilaĝon ¬adrino, rekte antaŭ la preĝejon, kie Vladimiro jam devis ilin atendi.
+Mario Gavrilovna longe ŝanceliĝadis; multaj projektoj de la forkuro estis forĵetitaj. Fine ŝi konsentis: en certigita tago ŝi devis ne vespermanĝi, sed foriĝi en sian ĉambron el la ŝajn-kaŭzo de la doloro je la kapo. ŝia servanta knabino estis en la komploto; ili du devis eliri en la ĝardenon trans la posta balk-ona ŝtuparo, trovi pretigitan glitveturilon, sidigi sin en ĝi kaj veturi ĉirkaŭ kvin verstojn de Nenaradovo, en la vilaĝon ĵadrino, rekte antaŭ la preĝejon, kie Vladimiro jam devis ilin atendi.
 
 Antaŭ la decidanta tago Mario Gavrilovna ne dormis tutan
 
@@ -44,37 +44,37 @@ sama minuto, kiam ŝi sidiĝis en la glitveturilon por veturi al la edziĝo, la 
 
 Baldaŭ en la domo ĉio trankviliĝis kaj ekdormis. Manjo ĉir-kaŭkovris sin per ŝalo, metis sur sin varman superveston, prenis en la manon sian kesteton kaj eliris sur la postan verandon. La servantino portis post ŝi du kuneligaĵojn. Ili eliris en la ĝardenon. La neĝa blovado ne trankviliĝis, la vento blovis kontraŭen, kiel penante haltigi la junan krimulinon. Fine ili alvenis al la fino de la ĝardeno. Sur la vojo glitveturilo ilin atendis. La ĉevaloj, trafrostitaj, ne volis stari trankvile sur la loko, la veturigisto de Vladimiro promenadis antaŭ la glitve-turila turnilo moderigante ilian fajrecon. Li helpis la sinjori-non kaj ŝian servistinon sidiĝi kaj kuŝigi la kuneligaĵojn kaj la kesteton, prenis la kondukilojn en la manojn kaj la ĉevaloj fluge ekkuris. Transdonante la fraŭlinon al la zorgado de la sorto kaj al la arto de Tereŝka, la veturigisto, ni turniĝos al nia juna amanto.
 
-La tutan tagon Vladimiro estis en veturado. Matene li estis ĉe la ¬adrina pastro; kun malfacilo ili venis al konsento.
+La tutan tagon Vladimiro estis en veturado. Matene li estis ĉe la ĵadrina pastro; kun malfacilo ili venis al konsento.
 
 Poste li veturis serĉi atestantojn por la edziĝo inter la najba-raj vilaĝestroj. La unua, al kiu li venis, la eksa kvardekjara standardestro Dravin, konsentis kun plezuro. Tiu ĉi afero, li diris, rememorigis al li la pasintajn tempojn kaj la husarajn ŝercetojn. Li invitis Vladimiron resti ĉe li por tagmanĝi kaj certigis lin, ke trovi la du aliajn atestantojn, ne estos malfacile. Efektive tuj post la tagmanĝo venis la geometriisto ŝmidt kun lipharoj kaj pikradetoj ĉe la botoj, kaj la filo de kapitano de la ĵandarmaro, knabeto deksesjara, kiu antaŭ kelka tempo aliĝis al la ulanoj. Ili ne sole alprenis la proponon de Vladimiro, sed ankaŭ ĵuris la pretecon oferi al li la vivon. Vladimiro ĉirkaŭprenis ilin kun neesprimebla ĝojo kaj forveturis la domon por sin prepari.
 
 Jam longe mallumiĝadis. Li elsendis sian fidelan Tereŝkan en Nenaradovon kun sia trio da ĉevaloj kaj kun detala, vas-ta ordono; por si li ordonis prepari malgrandan glitveturilon
 
 
-unuĉevalan, kaj tute sola, sen veturigisto, li forveturis ¬adri-non, kien post du horoj devis ankaŭ alveni Mario Gavrilov-na. La vojon li konis, kaj la tuta veturo devis daŭri nur dudek minutojn.
+unuĉevalan, kaj tute sola, sen veturigisto, li forveturis ĵadri-non, kien post du horoj devis ankaŭ alveni Mario Gavrilov-na. La vojon li konis, kaj la tuta veturo devis daŭri nur dudek minutojn.
 
-Sed apenaŭ Vladimiro estis elveturinta en la kampon, eklevis sin vento kaj fariĝis tia neĝa blovado, ke li nenion vidis. En unu minuto la vojo estis kovrita de neĝo, la ĉirkaŭaĵo perdiĝis en la nebulo malklara kaj flaveta, tra kiu flugadis blankaj flo-koj de la neĝo; la ĉielo kuniĝis kun la tero; Vladimiro ekvidis sin sur la kampo kaj vane li volis denove eltrovi la vojon; la ĉevalo paŝis rekte antaŭen kaj ĉiuminute jen ĝi veturadis sur neĝan amason, jen faladis en kavon; la glitveturilo ĉiuminute sin renversadis. Vladimiro nur penis ne perdi la veran di-rekton. Sed ŝajnis al li, ke jam pasis pli ol duonhoro kaj li ankoraŭ ne alveturis al la ¬adrina arbetaro. Pasis ankoraŭ ĉirkaŭ dek minutoj, la arbetaro ĉiam ankoraŭ ne estis videbla. Vladimiro estis veturanta tra kampo tranĉita per profundaj kavoj. La neĝa blovado ne trankviliĝadis, la ĉielo ne ellumiĝadis.
+Sed apenaŭ Vladimiro estis elveturinta en la kampon, eklevis sin vento kaj fariĝis tia neĝa blovado, ke li nenion vidis. En unu minuto la vojo estis kovrita de neĝo, la ĉirkaŭaĵo perdiĝis en la nebulo malklara kaj flaveta, tra kiu flugadis blankaj flo-koj de la neĝo; la ĉielo kuniĝis kun la tero; Vladimiro ekvidis sin sur la kampo kaj vane li volis denove eltrovi la vojon; la ĉevalo paŝis rekte antaŭen kaj ĉiuminute jen ĝi veturadis sur neĝan amason, jen faladis en kavon; la glitveturilo ĉiuminute sin renversadis. Vladimiro nur penis ne perdi la veran di-rekton. Sed ŝajnis al li, ke jam pasis pli ol duonhoro kaj li ankoraŭ ne alveturis al la ĵadrina arbetaro. Pasis ankoraŭ ĉirkaŭ dek minutoj, la arbetaro ĉiam ankoraŭ ne estis videbla. Vladimiro estis veturanta tra kampo tranĉita per profundaj kavoj. La neĝa blovado ne trankviliĝadis, la ĉielo ne ellumiĝadis.
 
 La ĉevalo komencis laciĝi kaj de li la ŝvito faladis kiel hajle-roj, malgraŭ ke li ĉiuminute estis ĝis la duono en la neĝo.
 
 Fine li ekvidis, ke li veturis en malvera direkto. Vladimiro haltis; li komencis pripensadi, prezentadi al si kaj certiĝis, ke li devis preni la vojon dekstren. Li ekveturis dekstren. Lia ĉevalo apenaŭ paŝadis. Jam pli ol unu horon li estis en vojo.
 
-¬adrino devis esti proksima. Sed li veturis, veturis, kaj la kampo ne havis finon. ĉie neĝaj amasoj kaj kavoj; ĉiuminute la glitveturilo sin renversadis, ĉiuminute li ĝin levadis. La tempo pasadis, Vladimiro komencis forte maltrankviliĝi. Fine en flanko sin montris io nigra. Vladimiro tien sin turnis. Proksimiĝante li ekvidis arbetaron. Glor’ al Dio, li ekpensis, nun
+ĵadrino devis esti proksima. Sed li veturis, veturis, kaj la kampo ne havis finon. ĉie neĝaj amasoj kaj kavoj; ĉiuminute la glitveturilo sin renversadis, ĉiuminute li ĝin levadis. La tempo pasadis, Vladimiro komencis forte maltrankviliĝi. Fine en flanko sin montris io nigra. Vladimiro tien sin turnis. Proksimiĝante li ekvidis arbetaron. Glor’ al Dio, li ekpensis, nun
 
 
-ĝi estas proksima. Li veturis al la arbetaro, esperante baldaŭ trovi la konatan vojon aŭ ĉirkaŭveturi la arbetaron: ¬adrino estis tuj post ĝi. Baldaŭ li trovis la vojon kaj enveturis en la mallumon de la arboj, nudigitaj de la vintro. La vento ne povis tie koleregi; la vojo estis glata; la ĉevalo reprenis la kuraĝon kaj Vladimiro trankviliĝis.
+ĝi estas proksima. Li veturis al la arbetaro, esperante baldaŭ trovi la konatan vojon aŭ ĉirkaŭveturi la arbetaron: ĵadrino estis tuj post ĝi. Baldaŭ li trovis la vojon kaj enveturis en la mallumon de la arboj, nudigitaj de la vintro. La vento ne povis tie koleregi; la vojo estis glata; la ĉevalo reprenis la kuraĝon kaj Vladimiro trankviliĝis.
 
-Sed li veturis kaj ¬adrino ne estis videbla; la arbetaro ne havis finon. Vladimiro kun teruro ekvidis, ke li estis envetur-inta en nekonatan arbaron. Malespero lin prenis. Li ekbatis la ĉevalon; la bedaŭrinda besto ekiris kure, sed baldaŭ ĝi komencis iri paŝe, malgraŭ ĉiuj penoj de la malfeliĉa Vladimiro.
+Sed li veturis kaj ĵadrino ne estis videbla; la arbetaro ne havis finon. Vladimiro kun teruro ekvidis, ke li estis envetur-inta en nekonatan arbaron. Malespero lin prenis. Li ekbatis la ĉevalon; la bedaŭrinda besto ekiris kure, sed baldaŭ ĝi komencis iri paŝe, malgraŭ ĉiuj penoj de la malfeliĉa Vladimiro.
 
-Baldaŭ la arboj komencis maldensiĝi kaj Vladimiro elveturis el la arbaro. ¬adrino ne estis videbla. Estis ĉirkaŭ la nok-tomezo. La larmoj ekfluis el liaj okuloj; nun li veturis rekte antaŭen. La vetero trankviliĝis; la nuboj disiradis; antaŭ li kuŝis ebenaĵo, kovrita de blanka ondforma tapiŝo. La nokto estis sufiĉe luma. Li ekvidis nemalproksime vilaĝeton, kun-metitan el kvar aŭ kvrtoj. Vladimiro veturis tien. ĉe la unua dometo li elsaltis el la glitveturilo, alkuris al la fenestro kaj komencis frapadi. Post kelkaj minutoj la ligna fenestra kovrilo sin levis kaj ia maljunulo elmetis sian grizan barbon.
+Baldaŭ la arboj komencis maldensiĝi kaj Vladimiro elveturis el la arbaro. ĵadrino ne estis videbla. Estis ĉirkaŭ la nok-tomezo. La larmoj ekfluis el liaj okuloj; nun li veturis rekte antaŭen. La vetero trankviliĝis; la nuboj disiradis; antaŭ li kuŝis ebenaĵo, kovrita de blanka ondforma tapiŝo. La nokto estis sufiĉe luma. Li ekvidis nemalproksime vilaĝeton, kun-metitan el kvar aŭ kvrtoj. Vladimiro veturis tien. ĉe la unua dometo li elsaltis el la glitveturilo, alkuris al la fenestro kaj komencis frapadi. Post kelkaj minutoj la ligna fenestra kovrilo sin levis kaj ia maljunulo elmetis sian grizan barbon.
 
-”Kion vi bezonas?” — ”¬adrino estas malproksima?” — ”ĉu
+”Kion vi bezonas?” — ”ĵadrino estas malproksima?” — ”ĉu
 
-¬adrino estas malproksima?” — Jes, jes! ĉu ĝi estas malproksima?” — ”Proksimeta, estos ĉirkaŭ deko da verstoj”. ĉe tiu ĉi respondo Vladimiro ekkaptis la kapon kaj restis senmova kiel homo, juĝita al la morto.
+ĵadrino estas malproksima?” — Jes, jes! ĉu ĝi estas malproksima?” — ”Proksimeta, estos ĉirkaŭ deko da verstoj”. ĉe tiu ĉi respondo Vladimiro ekkaptis la kapon kaj restis senmova kiel homo, juĝita al la morto.
 
 ”El kie vi estas?” — daŭrigis la maljunulo. Vladimiro ne
 
-havis la kuraĝon respondi je demandoj. ”ĉu vi povas, maljunulo, — li diris, — preni por mi ĉevalojn ĝis ¬adrino?” — ”Ni
+havis la kuraĝon respondi je demandoj. ”ĉu vi povas, maljunulo, — li diris, — preni por mi ĉevalojn ĝis ĵadrino?” — ”Ni
 
 
 ne havas ĉevalojn”, — respondis la vilaĝano. ”ĉu mi ne povas ricevi almenaŭ kondukanton? Mi pagos kiom al li plaĉos”. —
@@ -87,7 +87,7 @@ La pordego akre eksonis, la knabego eliris kun bastonego
 
 kaj iris antaŭen, jen montrante, jen elserĉante la vojon, kov-ritan de neĝaj amasoj. ”Kioma horo?” — demandis lin Vladimiro. ”Jam baldaŭ lumiĝos”, — diris la juna vilaĝano. Vladimiro ne parolis jam pli eĉ unu vorton.
 
-La kokoj kantis kaj estis jam luma tago, kiam ili alvenis ¬ad-rinon. La preĝejo estis fermita. Vladimiro pagis la kondukanton kaj enveturis en la korton, al la pastro. Lia trio da ĉevaloj jam tie ne estis. Kia sciigo lin atendis!
+La kokoj kantis kaj estis jam luma tago, kiam ili alvenis ĵad-rinon. La preĝejo estis fermita. Vladimiro pagis la kondukanton kaj enveturis en la korton, al la pastro. Lia trio da ĉevaloj jam tie ne estis. Kia sciigo lin atendis!
 
 Sed ni returniĝos al la bonaj Nenaradovaj vilaĝestroj kaj ni rigardos, kio ĉe ili fariĝas.
 
@@ -130,7 +130,7 @@ La najbaroj, sciiĝinte pri ĉio, miris ŝian konstantecon kaj kun
 
 sciemo atendis la heroon venkontan fine la fidelecon de tiu ĉi fraŭlino Artemizo.
 
-Dume la milito estis finita kun gloro. Niaj regimentoj rev-enadis el la alilando. La popolo iris al ili kontraŭen. La muziko ludis muzikajn kantojn: ”Vive Henri Quatre”, tirolajn valsojn kaj ariojn el ”¬okondo”. La oficiroj, kiuj eliris en la militon preskaŭ infanoj, revenis, viriĝintaj de milita aero kaj ĉirkaŭpenditaj per krucoj. La soldatoj ĝoje paroladis inter si, enmi-ksante ĉiuminute en la lingvon germanajn kaj francajn vortojn. Tempo ne forgesebla! Tempo de la gloro kaj de la ĝojo!
+Dume la milito estis finita kun gloro. Niaj regimentoj rev-enadis el la alilando. La popolo iris al ili kontraŭen. La muziko ludis muzikajn kantojn: ”Vive Henri Quatre”, tirolajn valsojn kaj ariojn el ”ĵokondo”. La oficiroj, kiuj eliris en la militon preskaŭ infanoj, revenis, viriĝintaj de milita aero kaj ĉirkaŭpenditaj per krucoj. La soldatoj ĝoje paroladis inter si, enmi-ksante ĉiuminute en la lingvon germanajn kaj francajn vortojn. Tempo ne forgesebla! Tempo de la gloro kaj de la ĝojo!
 
 Kiel forte frapis la rusa koro ĉe la vorto ”patrujo”! Kiel dolĉaj estis la larmoj de la revido! Kun kia unuanimeco ni unuigis la sentojn de la popola fiereco kaj de la amo je la regnestro! Kaj por li, kia estis tiu ĉi minuto!
 

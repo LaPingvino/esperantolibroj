@@ -3919,7 +3919,7 @@ Fine la favorato de la fortuno revenis hejmen al la edzino, kiu kore ĝojis vida
 
 ”Tiom, kiom vi volos,” li respondis, ”tie estas pramisto, li transveturigu vin, kaj vi povos plenigi la sakojn.”
 
-La avida monar˛o rapide forveturis kaj, veninte al la rivero, faris signon al la pramisto. ĉi tiu proksimiĝis kaj invitis lin enŝipiĝi. Kiam ili atingis la alian bordon, li donis al la reĝo la stangon en la manon kaj forkuris. La reĝo fariĝis pramisto: tiel estis punitaj liaj pekoj.
+La avida monarĥo rapide forveturis kaj, veninte al la rivero, faris signon al la pramisto. ĉi tiu proksimiĝis kaj invitis lin enŝipiĝi. Kiam ili atingis la alian bordon, li donis al la reĝo la stangon en la manon kaj forkuris. La reĝo fariĝis pramisto: tiel estis punitaj liaj pekoj.
 
 ĉu li estas pramisto ankoraŭ nun? Sendube, ĉar neniu prenis de li la stangon.
 
@@ -4006,7 +4006,7 @@ Feliĉe li renkontis malplenan limakan domon.
 
 ”Benata estu Dio,” li diris, ”ĉi tie mi povas trankvile pasigi la nokton,” kaj eniris. Baldaŭ, kiam li estis ekdormonta, li aŭdis interparoladon de du pasantoj. Unu diris:
 
-”Kion ni faros por ŝteli la monon kaj arĝenton de la riĉa paroęstro?”
+”Kion ni faros por ŝteli la monon kaj arĝenton de la riĉa paroĥstro?”
 
 ”Mi povas diri tion al vi,” ekkriis Fingreto.
 
@@ -4023,11 +4023,11 @@ Ili haltis kaj aŭskultis. Fingreto daŭrigis:
 
 ”Vi malgranda pupo, vi nin helpos?” diris ili.
 
-”Aŭskultu, mi eniros tra la krado en la kameron de la pa-roęstro kaj donos al vi, kion vi deziros.”
+”Aŭskultu, mi eniros tra la krado en la kameron de la pa-roĥstro kaj donos al vi, kion vi deziros.”
 
 ”Bone,” ili diris, ”ni vidos vian kapablon.”
 
-Kiam ili venis en la paroąn domon, Fingreto enrampis en la kameron kaj tuj komencis krii kiel freneza:
+Kiam ili venis en la paroĥn domon, Fingreto enrampis en la kameron kaj tuj komencis krii kiel freneza:
 
 ”ĉu vi volas havi ĉion, kio estas ĉi tie?”
 
@@ -4066,11 +4066,11 @@ Rapide, rapide ŝi kuris al sia sinjoro kaj kriis:
 
 ”Ah, Dio! sinjoro pastro, la bovino parolas!”
 
-”Vi freneziĝis,” diris la paroęstro, kaj li mem iris en la stalon por vidi, kio okazas tie. Apenaŭ li metis tie la piedon, Fingreto ree ekkriis:
+”Vi freneziĝis,” diris la paroĥstro, kaj li mem iris en la stalon por vidi, kio okazas tie. Apenaŭ li metis tie la piedon, Fingreto ree ekkriis:
 
 ”ĉesu doni fojnon, ĉesu doni fojnon!”
 
-Tiam la paroęstro mem ektimis, pensis, ke diablo ekloĝis
+Tiam la paroĥstro mem ektimis, pensis, ke diablo ekloĝis
 
 
 en la bovino kaj ordonis buĉi ŝin. Oni buĉis ŝin kaj la stomakon, kie sidis Fingreto, oni ĵetis sur la sterkon. Malfacila afero estis sin liberigi, tamen Fingreto jam sukcesis eligi la kapon, kiam nova malfeliĉo okazis. Malsata lupo alkuris kaj englutis per unu fojo la tutan stomakon. Fingreto ne perdis la kuraĝon.
@@ -4237,7 +4237,7 @@ La reĝo konsentis, kaj la soldato daŭrigis:
 
 Li kunvokis ĉiujn tajlorojn de la tuta regno kaj ordonis al ili kudri grandegan sakon dum du semajnoj. Kiam ĝi estis preta, la fortegulo, kiu povis elŝiri arbojn, metis ĝin sur la ŝultron kaj iris al la reĝo.
 
-La monar˛o diris:
+La monarĥo diris:
 
 ”Kiu estas la giganto, kiu portas sur la ŝultro pakon da tolo granda kiel domo?”
 

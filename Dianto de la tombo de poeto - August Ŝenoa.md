@@ -1,4 +1,4 @@
-*August Ôenoa*
+*August Ŝenoa*
 
 Dianto
 
@@ -10,7 +10,7 @@ de poeto
 DIANTO DE LA TOMBO DE POETO
 
 
-*August Ôenoa*
+*August Ŝenoa*
 
 **DIANTO DE LA TOMBO DE POETO**
 
@@ -27,16 +27,11 @@ DIANTO DE LA TOMBO DE POETO
 
 Ekstere estas malvarme. La norda vento tranĉas malagrable, kirlante egajn neĝerojn sur la stratoj, la neĝo ĝis genuoj, de la tegmento pendas glaciaj kandeloj.
 
-Kolera kaj kruela, ĝusta kaj sana estas la vintro. Mi sidas en mia ĉambro sola ĉe flamanta stovo, mi sidas sola kaj foliumas malgrandan flaviĝintan libreton. i estas malgranda, sed plenplena kaj al mia koro kara. i fulmas, ĝi brilas, ĝi flamas, preskaŭ ŝajnas, ke flamo el la flaviĝinta papero lekas. Dekfoje mi tralegis ĉi tiujn vicetojn kaj ripete mi legas ilin. ĉi tie oni posedas animon, oni havas koron. Sed ĉu vi scias, kiu verkis ĝin, tiun ĉi malgrandan afereton? La malfeliĉa ”langa kuracisto”, la kranjanoj kutimas diri al advokato, la malfeliĉa Fraĉjo Preôeren**1**.
+Kolera kaj kruela, ĝusta kaj sana estas la vintro. Mi sidas en mia ĉambro sola ĉe flamanta stovo, mi sidas sola kaj foliumas malgrandan flaviĝintan libreton. i estas malgranda, sed plenplena kaj al mia koro kara. i fulmas, ĝi brilas, ĝi flamas, preskaŭ ŝajnas, ke flamo el la flaviĝinta papero lekas. Dekfoje mi tralegis ĉi tiujn vicetojn kaj ripete mi legas ilin. ĉi tie oni posedas animon, oni havas koron. Sed ĉu vi scias, kiu verkis ĝin, tiun ĉi malgrandan afereton? La malfeliĉa ”langa kuracisto”, la kranjanoj kutimas diri al advokato, la malfeliĉa Fraĉjo Preŝeren**1**.
 
-Kaj ĉu vi scias kies ĝi estis? De Preôeren. Nu, ĉu estas strange, se ĝi estas kara al mi? Jen, inter la flavaj folioj ankaŭ floreto! Dianto ĝi estas, mi opinias, aŭ ĝi almenaŭ estis. Mizera floreto! Kiel ĝi estas premita, kiel ĝi estas flava! Kaj ne estas eĉ ŝerco. Dudek jarojn ĝi dormetas en ĉi tiu papera tombo. Iam jes, iam ĝi brilis kaj floris. Agra-1
+Kaj ĉu vi scias kies ĝi estis? De Preŝeren. Nu, ĉu estas strange, se ĝi estas kara al mi? Jen, inter la flavaj folioj ankaŭ floreto! Dianto ĝi estas, mi opinias, aŭ ĝi almenaŭ estis. Mizera floreto! Kiel ĝi estas premita, kiel ĝi estas flava! Kaj ne estas eĉ ŝerco. Dudek jarojn ĝi dormetas en ĉi tiu papera tombo. Iam jes, iam ĝi brilis kaj floris. Agrable estis ĝin rigardi. Ankaŭ mi vidis ĝin. Kiel ruĝa, kiel plena, kiel ĝi agrable balanciĝis en venteto. Kiel sur ĝi tremetis la roso. Tia ĝi estis — pasis la pasintan aŭtunon jam la dudeka jaro — ĝi floris en Kranj**2** sur la tombo de Preŝeren. Dio mia! Kiel ŝanĝiĝis en la mondo! Jes, ankaŭ ni estas kiel la floroj: burĝono, floro, ŝrumpaĵo — knabino, virino, maljunulino, pardonu al mi. Mi rigardas ĝin kaj rigardas.
 
-Fraĉjo (France) Preôeren — la plej granda slovena poeto (1800–
-
-1849).
-
-
-ble estis ĝin rigardi. Ankaŭ mi vidis ĝin. Kiel ruĝa, kiel plena, kiel ĝi agrable balanciĝis en venteto. Kiel sur ĝi tremetis la roso. Tia ĝi estis — pasis la pasintan aŭtunon jam la dudeka jaro — ĝi floris en Kranj**2** sur la tombo de Preôeren. Dio mia! Kiel ŝanĝiĝis en la mondo! Jes, ankaŭ ni estas kiel la floroj: burĝono, floro, ŝrumpaĵo — knabino, virino, maljunulino, pardonu al mi. Mi rigardas ĝin kaj rigardas.
+Fraĉjo (France) Preŝeren — la plej granda slovena poeto (1800–1849).
 
 Vintra estas la nokto; ĉirkaŭ mi trankvilo, la fajro kra-ketas, etaj flametoj saltetas sur la faga ŝtipo, la lumigilo tremas surtable antaŭ mi, el mia memoro elpensiĝas estingitaj palaj bildoj, kaj fariĝas pli viglaj kaj ili kreskas.
 
@@ -44,9 +39,7 @@ Ankaŭ mia dianto kvazaŭ ruĝiĝas, kvazaŭ florante ĝi levas sian kapeton, kv
 
 Mi estis lernanto, gaja diablovigla sango. Eĉ furiozaĵon mi ne timis — nur la inojn mi timegis terure, kvankam al mi sub la nazo jam kreskis la unuaj lipharetoj.
 
-Ofte mi venis en kompanion. Nia ”jeunesse dorée” **3** le-2
-
-Kranj — urbo en la valo de Kokra kaj Sava. Preôeren estis tie advokato.
+Ofte mi venis en kompanion. Nia ”jeunesse dorée” **3** leKranj — urbo en la valo de Kokra kaj Sava. Preŝeren estis tie advokato.
 
 
 jeunesse dorée (fr.) moke: ora junularo
@@ -99,7 +92,7 @@ Alberto envere estis de slava origino. Ne kroato, sed burokrata infano. Vi kompr
 
 Nu, tia estis la tempo. Min iam la kurbnaza direktoro tutan insultis, trovinte ĉe mi ”Lazaricon” **16** presitan per kirila skribo. ”Kial vi, li diris, malsanigas la okulojn per tiuj ĉinaj hieroglifoj, kiuj nur disvastigas rusan propa-gandon?” Jes, ankaŭ la kantaron de Kaâiĝ forĵetis iu ti-rolano, estro de entrepreno, en stovon, ĉar ĝi estis kiril-litere presita. Kvankam Kaâiĝ ne troviĝas sur la inkvizi-cia listo. Nu, ili volis elradike ĉagreni nin, por ke ni an-kaŭ estu moralaj servutuloj. Eĉ tion ĉe ni kroatoj. Sed, mi petas vin, kion des pli Alberto, filo de burokrato! Ke li estas sloveno, tion indikis la naskiĝfolio kaj ankaŭ, kiel mi diris, la konversacio kun la kuiristino. Ne estas do strange, ke Alberto laŭ la instruo de sia patro, la vorton aŭstro vere tenis kiel naciecan nocion kaj laŭ ĝi li adaptis sian patriotecon. Li ne malŝatis slavismon, li estis nobla junulo, sed la spirito de la tiama tempo kreis el li mik-saĵon. Liaj ideoj ne sopiris al la nordo, al la oriento, al la sudo, trans la nigroflavaj limkolonoj**17**, ĉar estis perme-15 panslavismo — ideo por unuigi ĉiujn slavojn 16 ”Lazarica” — libro de popolkantoj pri la batalo kontrau turkoj sur Kosovo
 
-17 nigroflavaj limkolonoj — la limaj kolonoj de austrohungara monar˛io
+17 nigroflavaj limkolonoj — la limaj kolonoj de austrohungara monarĥio
 
 
 site enporti fremdan spiritan varon nur de la okcidento
@@ -151,7 +144,7 @@ Poste ni eksciis, ke iuj opiniis, ke ni estas garibaldi-anoj, aliaj, ke ni estas
 ”Bezirkvorstand**34**” per stulta okulo kaj levis sian nazon, kvazaŭ nia ĉeesto infektus la aeron. La konversacio de la burokratoj ĉesis dum momento, dum ni indiferente enlokiĝis depreninte niajn tornistrojn, kiam ni ektrinkis la plej bonan vinon kaj komencis manĝi frititajn kokidojn, la burokratoj premigis la kapojn kaj ili kaŝe rigar-33 profanum vulgus — vulgara popolo 34 Bezirkvorstand (germ.) — distriktestro
 
 
-dis nin oblikve kaj flustrante, sed kiam en nian kroatan konversacion ni enmiksis frazojn kiel ”konôtitucija”,
+dis nin oblikve kaj flustrante, sed kiam en nian kroatan konversacion ni enmiksis frazojn kiel ”konŝtitucija”,
 
 ”Garibaldi”, ”Napoleon”, la ”Bezirkvorstand” ruĝiĝis kvazaŭ meleagro, komencis malfacile spiri kvazaŭ va-pormaŝino, pagis sian glason da biero kaj forpromenis kolere, kaj post li la tuta roto. Tiamaniere ni forincensis la aristokracion de Breòice, mia Alberto fortrinkis je gloro de ĉi tiu venko glason da lutemberga**35** vino, kaj mi
 
@@ -162,12 +155,12 @@ Mi ne tedos vin priskribante nian pluan vojaĝon. De-ce penigitaj ni atingis la 
 
 drakoj. Sed vespere, kiam sinkas la ruĝeco sur la mon-tajn pintojn, kiam oni povas malproksimen aŭdi la fra-petadon de la arĝentsonaj sonoriloj! Neniam mi forgesos unu scenon — vesperon. Jam krepuskiĝis, sub la obs-kuraj volbaĵoj de la gotika kirko tremis kandelflamoj, la orgeno bruis strange kvazaŭ tondro, en la vasta preĝejo genuis la vilaĝaninoj. Sub la blankaj kaptukoj ruĝiĝis iliaj plenaj noblaj vangoj, ĉe la lumo de kandeloj speguliĝis iliaj nigraj grandaj okuloj, kaj el la gorĝo sonis malnova slovena kanto. Tian harmonion, tiel gracian, simplan sed noblan harmonion mi aŭdis neniam en mia vivo. Premiĝinta en angulon, mi rigardis tiun popolon, mi aŭskultis tiun kantadon, kaj mia animo ektremis profunde. Kiam mi poste komencis legi Schiller-on, li ŝajnis al mi alia. Mi meditis kaj meditis, ĝis kiam mi demandis min: ĉu Schiller taŭgas por tiu klimato de Supra Karniolo? Mi ne kapablis ĝuste respondi tiun demandon, sed mi baldaŭ trovis la respondon.
 
-La domo de la parencoj de Alberto nomiĝis ”Stara poôta” (Malnova poŝtejo), sed envere ĝi estis gastejo. La mastro atendis nin afable, la mastrino, lia edzino, loki-gis nin kiel proprajn filojn. Mi ege surpriziĝis. En la domo de Alberto en Zagrebo oni nenion aŭdis krom germanaĵo, ĉe la onklo en ”Stara poôta” eĉ ne unu germanan vorteton — ĉion slovenlingve, tiel ankaŭ ni devis, mi kaj mia Alberto.
+La domo de la parencoj de Alberto nomiĝis ”Stara poŝta” (Malnova poŝtejo), sed envere ĝi estis gastejo. La mastro atendis nin afable, la mastrino, lia edzino, loki-gis nin kiel proprajn filojn. Mi ege surpriziĝis. En la domo de Alberto en Zagrebo oni nenion aŭdis krom germanaĵo, ĉe la onklo en ”Stara poŝta” eĉ ne unu germanan vorteton — ĉion slovenlingve, tiel ankaŭ ni devis, mi kaj mia Alberto.
 
 
 La onklo ne estis maljuna, forta, sed iu malsano mor-tigadis lian vivon. Nu, li neniam malkaŝis siajn turmen-tojn, li ĉiam ŝercis, ĉiam ĝojis. Lia edzino mallaŭte parolis dumtage kun ni kaj kun la gesinjoroj, laborante heroe en la mastrumejo, tiel ke estis ĝuo rigardi ŝin, kiel ŝi kun la kuspitaj manikoj regas en la korto. ĉi tiuj homoj, riĉetaj homoj, ne havis proprajn gefilojn. Ili prenis en la hejmon foran edzinan parencinon, duone vilaĝaninon, de ie ĉe la karintia limo. Mi ne scias ĝuste, kiel mi pri-skribu ŝin. ĉu vi vidis rozon sur folio, birdon en heĝo, ruĝan pomon sur maldika branĉeto — tia estis Neòa. ŝi ne estis urba infano, tion mi jam diris, sed kiel ŝi ete paŝadis, kiel ŝi gracie kondutis, svingis la manetojn, kaj la malgranda buŝo premiĝadis en formon de rideto. ŝi estis tiel gracia, tiel fajna, tiel sentimentala, ke oni sen propra volo devis suspekti: ĉu ĉi tiu knabino fuĝis el iu salono, ĉu ŝi transvestis sin en vilaĝaninan kostumon, nur pro ŝerco, kvazaŭ ”Marta”? Kaj ripete, eĉ ne unu ombreto da koketeco — ĝusta, sana, ĉasta, netuŝita naturo, floreto, kiun meze de la kampo plantis Dio, sen homa artifiko.
 
-Nigraharulino, gracila, eta, plena, sed rutina kiel sciuro ŝi estis, pikema kvazaŭ dorno, gracia kvazaŭ freŝigom-bro, kaj kiam ŝi elkore ridis, kvazaŭ el la montaro ĉiuj arĝentaj sonoriletoj e˛us. Plurfoje mi kutimis rigardi ĉi tiun ĉarman vizaĝon. i estis longforma, slovena, pura sen makuletoj, ruĝeta kaj blanka, rozeto sur neĝo, plena kvazaŭ du kusenetoj sur la Dia altaro. La brovetoj nigraj, maldikaj, rektaj, ĉe la fino iom kurbitaj, la buŝo —
+Nigraharulino, gracila, eta, plena, sed rutina kiel sciuro ŝi estis, pikema kvazaŭ dorno, gracia kvazaŭ freŝigom-bro, kaj kiam ŝi elkore ridis, kvazaŭ el la montaro ĉiuj arĝentaj sonoriletoj eĥus. Plurfoje mi kutimis rigardi ĉi tiun ĉarman vizaĝon. i estis longforma, slovena, pura sen makuletoj, ruĝeta kaj blanka, rozeto sur neĝo, plena kvazaŭ du kusenetoj sur la Dia altaro. La brovetoj nigraj, maldikaj, rektaj, ĉe la fino iom kurbitaj, la buŝo —
 
 plena frambo, polekson larĝa, kaj nigraj okuloj, la okuloj similaj al tiuj de birdo, de eta, de kara kantistino. La junulino parolis rapide, haste — kiel la kranjaninoj kutimas, ŝi ne sciis eĉ tri vortojn de la germana lingvo, kaj kiam oni parolis en tiu fremda lingvo, ŝi rigardis teren, glatigante per la mano la silkan antaŭtukon. Oni diras ke la homa okulo havas la plej ravantan potencon — mi diras, ke havas ĝin ankaŭ la homa gorĝo, almenaŭ ŝia havis; kiam ŝi kantis, mi kunpremis la okulojn, la koro fendiĝu, la kapo freneziĝu! Nu, kial mi enmergiĝas en delongan fantaziadon, enuigante vin? Mi saltadis laŭ la heĝaro kaj ŝtonregionoj, sed mia Alberto rememoris ripete, ke li en Zagrebo perdis la idealon, kaj li surfadeni-gis rozarion da germanaj larmoelegioj. Kiam li elpremis tian lamentaĵon el la inkujo, li kutimis inviti min en la
 
@@ -199,7 +192,7 @@ vi ne manĝas, ne trinkas, kaj fumegas, kiel se vi kolerus,
 
 per la brakoj, spiregas kaj parolas ian ŝvaban litanion.
 
-Mi kunpremis la spiron, sed vane, mi ekridegis kaj diris al Alberto, ke li estus bona paroęstro en Koĉevje. ĉu estas tiel, sinjoro kroato? — la junulino turniĝis kun flama vizaĝo al mi.
+Mi kunpremis la spiron, sed vane, mi ekridegis kaj diris al Alberto, ke li estus bona paroĥstro en Koĉevje. ĉu estas tiel, sinjoro kroato? — la junulino turniĝis kun flama vizaĝo al mi.
 
 —Jes! — mi respondis.
 
@@ -218,7 +211,7 @@ Diru vi, ĉu mi konas poezion.
 
 Mi prenis la libron, legis al Alberto la titolon laŭte: —
 
-Poezije doktora Franceta Preôerna. V Ljubljani. Pri A.
+Poezije doktora Franceta Preŝerna. V Ljubljani. Pri A.
 
 Giotiniju 1847.
 
@@ -226,7 +219,7 @@ Ni eksilentis, Alberto kaj mi. Li honte kapklinis, kaj mi mirigante rigardis la 
 
 —Tion, — diras la knabino metante la manon al la koro, — tion ĉi mi komprenas, tion ĉi mi sentas; pri viaj germanaj litanioj mi ne interesiĝas.
 
-—Nu, Neòa, — ekridetis la mastrino, — se vi tion parkere scias, ekkantu unu de Preôeren.
+—Nu, Neòa, — ekridetis la mastrino, — se vi tion parkere scias, ekkantu unu de Preŝeren.
 
 —Kial ne, — respondis Neòa naive, — malgraŭ tio ke Alberto eble koleros! — kaj kun klara, kara, kun harmonia voĉo eksonis el la malgrandaj lipoj kanteto: La luno brilas,
 
@@ -244,7 +237,7 @@ La okuloj de la knabino brilis mirakle, ŝia brusto leviĝadis ege, mi rigardis,
 
 —Frato mia, la klimato ne taŭgas por Schiller.
 
-Depost tiu tago mia Alberto gapis malkutime teren, la fumo de lia cigaro lante tiriĝis super la tero, kiel nebulo en neklara aŭtuna regiono. Mia animo ektremis, ĉar ripete en liaj tristaj trajtoj mi rimarkis la melankolion de la Lenaŭa Faŭsto. Mi ne sciis, kio kuiriĝas en la fundo de lia sentimentala animo, sed ĉiuokaze prepariĝis ia dramatika ŝanĝiĝo pro la serenado de Preôeren pri la lunlumo, kiu flirtis el la virgulina buŝo kun ĝis tiam neaŭdita ĉarmo. Kvankam ĉi tiu psikologia enigmo estas tre interesa kaj eble estis sufiĉe perceptiganta, mi tamen ne havis tempon solvi ĝin, ĉar en mia koro svarmis sentoj, kiel ”infuzorioj” en guteto da akvo. En miajn okulojn senĉese trudis sin la neesperata ”clair-obscur” **37** de la pasinta nokto en la ĝardeno. Eĉ mi sonĝis pri tio. Mi vidis la fajnajn liniojn de la virga korpo kvazaŭ nigrajn siluetojn, kaj malantaŭ ĝi la klaran lunlumon, kiel ĝi arĝentkolora tremetas sur la vinberujaj folioj — kaj tiam la virgulino turniĝis kun la kapo — nun mi vidas la fajnan profilon, la fajrerojn de la nokta lumo en ŝia okulo — kaj ripete mi aŭskultas la kanton de Preôeren: — mi sentis, ke la koro batas en la brusto, kvazaŭ la svingilo en la turo de la antikva kirko anoncus noktomezon — kaj en tiu ĉi sekreta rava tempo la knabino fulmis per mirakla lumo kvazaŭ feino, kaj ĉiuj najtingaloj en la rozarbustoj, en la verdaj arbetoj sternis la flugiletojn meze de kvieta luma nokto, ĉiuj najtingaloj ekkantis kun la knabino per dolĉa, narkotiga voĉo: ”La luno brilas, la svingilo so-37 ”clair-obscur” (franc., legu: kler-obskir) — luma-tenebra
+Depost tiu tago mia Alberto gapis malkutime teren, la fumo de lia cigaro lante tiriĝis super la tero, kiel nebulo en neklara aŭtuna regiono. Mia animo ektremis, ĉar ripete en liaj tristaj trajtoj mi rimarkis la melankolion de la Lenaŭa Faŭsto. Mi ne sciis, kio kuiriĝas en la fundo de lia sentimentala animo, sed ĉiuokaze prepariĝis ia dramatika ŝanĝiĝo pro la serenado de Preŝeren pri la lunlumo, kiu flirtis el la virgulina buŝo kun ĝis tiam neaŭdita ĉarmo. Kvankam ĉi tiu psikologia enigmo estas tre interesa kaj eble estis sufiĉe perceptiganta, mi tamen ne havis tempon solvi ĝin, ĉar en mia koro svarmis sentoj, kiel ”infuzorioj” en guteto da akvo. En miajn okulojn senĉese trudis sin la neesperata ”clair-obscur” **37** de la pasinta nokto en la ĝardeno. Eĉ mi sonĝis pri tio. Mi vidis la fajnajn liniojn de la virga korpo kvazaŭ nigrajn siluetojn, kaj malantaŭ ĝi la klaran lunlumon, kiel ĝi arĝentkolora tremetas sur la vinberujaj folioj — kaj tiam la virgulino turniĝis kun la kapo — nun mi vidas la fajnan profilon, la fajrerojn de la nokta lumo en ŝia okulo — kaj ripete mi aŭskultas la kanton de Preŝeren: — mi sentis, ke la koro batas en la brusto, kvazaŭ la svingilo en la turo de la antikva kirko anoncus noktomezon — kaj en tiu ĉi sekreta rava tempo la knabino fulmis per mirakla lumo kvazaŭ feino, kaj ĉiuj najtingaloj en la rozarbustoj, en la verdaj arbetoj sternis la flugiletojn meze de kvieta luma nokto, ĉiuj najtingaloj ekkantis kun la knabino per dolĉa, narkotiga voĉo: ”La luno brilas, la svingilo so-37 ”clair-obscur” (franc., legu: kler-obskir) — luma-tenebra
 
 
 norigas”. Ankaŭ la koro estis trista, kaj al la koro estis malfacile, ankaŭ al la koro estis kare, ankaŭ al la koro estis plaĉe, la koro fandiĝis kiel neĝbulo en printempa sunbrilo. En la lernejo mi eksciis, ke la praslavoj havis feinojn. Depost tiu nokto mi kredis, ke ili estas ankaŭ en nia tempo, kvankam ili ne estas orharaj, plektharaj. Nu, al Alberto mi ne flustris, kiel mi kredas al feinoj, kiel mi aŭdis, ke la najtingaloj ankaŭ pri la noktomezo kantas, kaj mi ne demandis lin, kial la fumo de lia cigaro melan-kolie rampas surplanke.
@@ -262,18 +255,18 @@ kvazaŭ en ĝi vespo restigus pikkapablan pikilon, al kio ŝi kutimis afektserio
 
 —Alberto, Alberto! Via vizaĝo estas iom acideca. Mi scias kio estas, pardonu! Mi metis tro malmulte da suke-ro en la kafon, ĉu ne?
 
-Ruĝiĝinta, mia kunfrato leviĝis, forflugkuris en la ĝardenon, kie li inter la arbustoj de ribo, kun dorsen metitaj brakoj kaj kun levita kapo promenis dudekfoje tien kaj reen, kun paŝo heroa, nobla, kvazaŭ heroo de Schillera dramo sur lignaj bretoj de teatro. Se li ne estis Etna**39**, Hekla**40** certe mia amiko deziris fariĝi tio. Mi eĉ ne iom sekvis Alberton. Mi retiris min en angulon, sub malnovan tilion kaj sidante sur musko, mi lernis pie la kantojn de Preôeren, same kiel knabino, kiam ŝi kaŝe legas la unuan amleteron, kiel infano glutanta el libro ravajn fabletojn. Dio mem scias, kio estis tio, en mia animo komenciĝis miksiĝo. Iom post iom sinkis en mian koron per leĝeraj flugiloj de la melodieca slovena lingvo tiu stranga melankolio, kiu ektremigas la versojn de Preôeren; kvankam nematura junulo, mi komprenis en mi ĉiun tiun profundan ĉagrenon de la koro de Preôeren, ĉiujn tristajn voĉojn de lia perdita malfeliĉa vivo. Mi sentis kvazaŭ ĉi tie ĉiuj birdoj kantus laŭ la melodio de Preôeren, kvazaŭ el la tremanta foliaro resonus lia mal-39 Etna — vulkano sur Sicilio
+Ruĝiĝinta, mia kunfrato leviĝis, forflugkuris en la ĝardenon, kie li inter la arbustoj de ribo, kun dorsen metitaj brakoj kaj kun levita kapo promenis dudekfoje tien kaj reen, kun paŝo heroa, nobla, kvazaŭ heroo de Schillera dramo sur lignaj bretoj de teatro. Se li ne estis Etna**39**, Hekla**40** certe mia amiko deziris fariĝi tio. Mi eĉ ne iom sekvis Alberton. Mi retiris min en angulon, sub malnovan tilion kaj sidante sur musko, mi lernis pie la kantojn de Preŝeren, same kiel knabino, kiam ŝi kaŝe legas la unuan amleteron, kiel infano glutanta el libro ravajn fabletojn. Dio mem scias, kio estis tio, en mia animo komenciĝis miksiĝo. Iom post iom sinkis en mian koron per leĝeraj flugiloj de la melodieca slovena lingvo tiu stranga melankolio, kiu ektremigas la versojn de Preŝeren; kvankam nematura junulo, mi komprenis en mi ĉiun tiun profundan ĉagrenon de la koro de Preŝeren, ĉiujn tristajn voĉojn de lia perdita malfeliĉa vivo. Mi sentis kvazaŭ ĉi tie ĉiuj birdoj kantus laŭ la melodio de Preŝeren, kvazaŭ el la tremanta foliaro resonus lia mal-39 Etna — vulkano sur Sicilio
 
 40 Hekla — vulkano sur Islando
 
 
-vasteco, kvazaŭ ĉiuj montaraj sonoriloj tintus laŭ lia noto, kvazaŭ en la verdaj montoj pendus cento da har-poj de Eolo**41**, kaj ĉe iliaj kordoj bruetas ĉarmaj sonoj de lia ”Adiaŭo al junaĝo”. Ofte mia menso haltis ĉe iu penso, ĉe iu poeta bildo, kiel papilio sur brila, odora floro, kaj mi edifiĝis en novaj pensoj kaj mi observis tiun ĉarman, verdan monton, tiun serenan kaj klaran ĉielon. Mi ne scias, kio okazis kun mi. El la libro de Preôeren ĝermis strangaj malĝojigaj sentoj, sed ardaj kiel la suno sur la ĉielo, profundaj kiel la montaj fontoj. Subite la mastrino ekstaris antaŭ mi. Ridetante, ŝi demandis:
+vasteco, kvazaŭ ĉiuj montaraj sonoriloj tintus laŭ lia noto, kvazaŭ en la verdaj montoj pendus cento da har-poj de Eolo**41**, kaj ĉe iliaj kordoj bruetas ĉarmaj sonoj de lia ”Adiaŭo al junaĝo”. Ofte mia menso haltis ĉe iu penso, ĉe iu poeta bildo, kiel papilio sur brila, odora floro, kaj mi edifiĝis en novaj pensoj kaj mi observis tiun ĉarman, verdan monton, tiun serenan kaj klaran ĉielon. Mi ne scias, kio okazis kun mi. El la libro de Preŝeren ĝermis strangaj malĝojigaj sentoj, sed ardaj kiel la suno sur la ĉielo, profundaj kiel la montaj fontoj. Subite la mastrino ekstaris antaŭ mi. Ridetante, ŝi demandis:
 
 —Kion vi ja laboras ĉi tie, sinjoro kroato? Se estus nokto, mi dirus, ke vi nombras la stelojn.
 
-—Mi legas Preôeren, sinjorino.
+—Mi legas Preŝeren, sinjorino.
 
-—Ha, Preôeren! ĉu Nenjo donis ĝin al vi?
+—Ha, Preŝeren! ĉu Nenjo donis ĝin al vi?
 
 —Jes!
 
@@ -298,31 +291,31 @@ vasteco, kvazaŭ ĉiuj montaraj sonoriloj tintus laŭ lia noto, kvazaŭ en la ve
 
 —Volonte, kun granda plezuro, — diris la bona sinjorino sidiĝante apud mi, — sed multon vi ne ekscios, eble
 
-ĝuste plej malmulte tion, kion vi deziras, ĉar mi estas virino triviala, kaj mi diros nur tion, kion mi vidis. Jes, nia Franĉjo, neniu povus diri, ke li tiel belajn versojn skribas — almenaŭ belaj por ni, ĉar ni ilmprenas, kaj ili restas ĉe la koroj. Preôeren ne multe zorgis pri sia vestaĵo. Li iris ĉiel. Ne unufoje mi dece riproĉis lin pro tio, sed li flegme movis la ŝultrojn. Li ne zorgis multe, kion oni klaĉas pri li. Humilklinante la kapon, gapante antaŭ sin li kun glaso da vino kutimis sidi dum tutaj horoj. Foje li prenis el la poŝo de sia longa jako fliketon de papero kaj skribaĉis ion, eble ian verson. Kaj bona li estis, eĉ tro bona, kiel infano, sed stranga kiel lunatiko; tiuj liaj grandaj okuloj rigardis timide en la mondon, nenie, nenie li sciis trovi ĝustan angulon, neniam li sciis kien meti sin. Kelkfoje li kutimis legi iun poemon, sed li malmulte parolis pri ili. Se iu laŭdus lin, li ekridetus. Li estis pensegema kiel ĉiuj homoj, kiuj havas la kapojn plenajn; malofte li montris sian vizaĝon gaja. Sed kial li estis tia? Lin doloris vundo, malnova kaj profunda vundo. Pri tio kulpis virino. Homo, kiu vivas laŭ la steloj, vidas ĉie sur la tero stelojn, kaj sciplena kapo plej unue
+ĝuste plej malmulte tion, kion vi deziras, ĉar mi estas virino triviala, kaj mi diros nur tion, kion mi vidis. Jes, nia Franĉjo, neniu povus diri, ke li tiel belajn versojn skribas — almenaŭ belaj por ni, ĉar ni ilmprenas, kaj ili restas ĉe la koroj. Preŝeren ne multe zorgis pri sia vestaĵo. Li iris ĉiel. Ne unufoje mi dece riproĉis lin pro tio, sed li flegme movis la ŝultrojn. Li ne zorgis multe, kion oni klaĉas pri li. Humilklinante la kapon, gapante antaŭ sin li kun glaso da vino kutimis sidi dum tutaj horoj. Foje li prenis el la poŝo de sia longa jako fliketon de papero kaj skribaĉis ion, eble ian verson. Kaj bona li estis, eĉ tro bona, kiel infano, sed stranga kiel lunatiko; tiuj liaj grandaj okuloj rigardis timide en la mondon, nenie, nenie li sciis trovi ĝustan angulon, neniam li sciis kien meti sin. Kelkfoje li kutimis legi iun poemon, sed li malmulte parolis pri ili. Se iu laŭdus lin, li ekridetus. Li estis pensegema kiel ĉiuj homoj, kiuj havas la kapojn plenajn; malofte li montris sian vizaĝon gaja. Sed kial li estis tia? Lin doloris vundo, malnova kaj profunda vundo. Pri tio kulpis virino. Homo, kiu vivas laŭ la steloj, vidas ĉie sur la tero stelojn, kaj sciplena kapo plej unue
 
 
-freneziĝos. Ankaŭ Preôeren estiĝis tia pro virino, ŝi estas kulpa, ke de li ni ne vidis gajan vizaĝon. ŝi nomiĝis Julia P . . . **42**, nu, probable vi legis ŝian nomon ĉe la kom-enco de liaj malgrandaj poemoj. Beleco, vi pensas? Neniom. Tute simpla persono, sed al Preôeren ŝi bruligis la cerbon. He, ĉiu homo havas siajn okulojn kaj vidas or-moneron, kie ne kreskas alio ol brila groŝeto. Preôeren droniĝis superkape en ŝiajn okulojn, sed ŝi edziniĝis kun iu sinjoro el oficejo. Nun, ŝajnas al mi, ke ili vivas en Novo mesto. Kaj alie ne povis esti. ŝi fraŭlino, fajna ge-sinjora filino, bebo. ŝi alion ne ŝatis ol germalingve babili, kontraŭe Preôeren estis kranjano, dura kranjano.
+freneziĝos. Ankaŭ Preŝeren estiĝis tia pro virino, ŝi estas kulpa, ke de li ni ne vidis gajan vizaĝon. ŝi nomiĝis Julia P . . . **42**, nu, probable vi legis ŝian nomon ĉe la kom-enco de liaj malgrandaj poemoj. Beleco, vi pensas? Neniom. Tute simpla persono, sed al Preŝeren ŝi bruligis la cerbon. He, ĉiu homo havas siajn okulojn kaj vidas or-moneron, kie ne kreskas alio ol brila groŝeto. Preŝeren droniĝis superkape en ŝiajn okulojn, sed ŝi edziniĝis kun iu sinjoro el oficejo. Nun, ŝajnas al mi, ke ili vivas en Novo mesto. Kaj alie ne povis esti. ŝi fraŭlino, fajna ge-sinjora filino, bebo. ŝi alion ne ŝatis ol germalingve babili, kontraŭe Preŝeren estis kranjano, dura kranjano.
 
-Kranjaj poemoj de kranja doktoro, tio estas por nia sinjoraro kompleta hontaĵo, almenaŭ priridindaĵo. ŝi do edziniĝis ne konsiderante la vartadon de Franĉjo. Tio mordis lian koron, pro tiu vundo li ne povis resaniĝi dum sia tuta vivo. Li ankaŭ al mi parolis pri ŝi, mi kon-solis lin, sed vane. Li parolis precipe post kiam la vino lin plivarmigus. Li nomis min ”patrino”, kvankam li ne povus esti mia filo; li obeis min kelkfoje kiel kvieta ŝafido, sed kelkfoje li sovaĝis, kaj malserenis. Unufoje preskaŭ okazis akcidento. Li sidis trankvile, tute trankvile kaj trinkis. Mi eliris laboronte en la korton, sed mi subite aŭdis krion kaj ĉirpon el la kuirejo. Mi urĝis, por vidi, kio 42 Julia P . . . — Primicova Julija, knabino, kiun Preôeren amis kaj al kiu li dediĉis sian ”Sonetan girlandon”
+Kranjaj poemoj de kranja doktoro, tio estas por nia sinjoraro kompleta hontaĵo, almenaŭ priridindaĵo. ŝi do edziniĝis ne konsiderante la vartadon de Franĉjo. Tio mordis lian koron, pro tiu vundo li ne povis resaniĝi dum sia tuta vivo. Li ankaŭ al mi parolis pri ŝi, mi kon-solis lin, sed vane. Li parolis precipe post kiam la vino lin plivarmigus. Li nomis min ”patrino”, kvankam li ne povus esti mia filo; li obeis min kelkfoje kiel kvieta ŝafido, sed kelkfoje li sovaĝis, kaj malserenis. Unufoje preskaŭ okazis akcidento. Li sidis trankvile, tute trankvile kaj trinkis. Mi eliris laboronte en la korton, sed mi subite aŭdis krion kaj ĉirpon el la kuirejo. Mi urĝis, por vidi, kio 42 Julia P . . . — Primicova Julija, knabino, kiun Preŝeren amis kaj al kiu li dediĉis sian ”Sonetan girlandon”
 
 
 okazis. La knabinoj palaj kvazaŭ ĉifonoj, frapsvingadis per la manoj. Mia ”langa kuracisto” pendumis sin ĉe tiu granda fera hoko, kiu estas enbatita en la kuirejo super la fornopordeto. Kial, Dio scias. Sed mi ne cerbumis multe, mi kiel plej rapide detranĉis la ŝnuron. Tiel mi savis lin. Neniam mi demandis lin pri tio, nek li pri tio parolis. Li ne kompaniis multe, nur kun malgranda nigra ŝuisto, kiu ankaŭ nun venas trinki kelkfoje ĉe ni.
 
-Eble vi vidis lin. Estis, kvazaŭ sur lian kapon etendiĝus malĝojo, kiel nigra mortvualo. Mallonge antaŭ la morto li prenis, sidante ĉe mia tablo, el la poŝo libron — tiun saman libron, kiun vi tenas en la manoj — siajn poemojn. Li donis ilin al mi dirante, ke alion pli valoran li ne havas, kaj, ke mi gardu tion kiel rememoraĵon. Kaj li mortis. Poste Neòa venis en mian hejmon, kaj serĉante en miaj aĵoj, ŝi trovis la rememoraĵon de Preôeren. Kaj ŝi ne lasis ĝin el la manoj. Ankaŭ ŝi estas kapo kun facile ekbrulebla sango, bolanta sango, kaj ŝi scias bele kaj harmonie kanti. Jes, provu diri ion kontraŭ la ”kuracisto”, ŝi ekkolerus. ĉi-natura ŝi estas. Ho kiel ŝi koleriĝis, kiam mi rakontis, ke Julia ne amis tiun ĉi homon. ”Ja kie ŝi havis la animon”, ŝi ekkriis kolera, ”ĉu ŝi ne amis tiun viron, kiu scipovas verki tiajn belajn poemetojn, kiuj tuj tuŝas la koron? Se Preôeren nun vivus, malgraŭ maljuna, mi longe ne hezitus, senprokraste mi edziniĝus kun li, se li tion volus. Li estis kranjano! Dio mia!”, ŝi kutimas
+Eble vi vidis lin. Estis, kvazaŭ sur lian kapon etendiĝus malĝojo, kiel nigra mortvualo. Mallonge antaŭ la morto li prenis, sidante ĉe mia tablo, el la poŝo libron — tiun saman libron, kiun vi tenas en la manoj — siajn poemojn. Li donis ilin al mi dirante, ke alion pli valoran li ne havas, kaj, ke mi gardu tion kiel rememoraĵon. Kaj li mortis. Poste Neòa venis en mian hejmon, kaj serĉante en miaj aĵoj, ŝi trovis la rememoraĵon de Preŝeren. Kaj ŝi ne lasis ĝin el la manoj. Ankaŭ ŝi estas kapo kun facile ekbrulebla sango, bolanta sango, kaj ŝi scias bele kaj harmonie kanti. Jes, provu diri ion kontraŭ la ”kuracisto”, ŝi ekkolerus. ĉi-natura ŝi estas. Ho kiel ŝi koleriĝis, kiam mi rakontis, ke Julia ne amis tiun ĉi homon. ”Ja kie ŝi havis la animon”, ŝi ekkriis kolera, ”ĉu ŝi ne amis tiun viron, kiu scipovas verki tiajn belajn poemetojn, kiuj tuj tuŝas la koron? Se Preŝeren nun vivus, malgraŭ maljuna, mi longe ne hezitus, senprokraste mi edziniĝus kun li, se li tion volus. Li estis kranjano! Dio mia!”, ŝi kutimas
 
 
-diri, ”ja ankaŭ la kranjanoj estas homoj, kaj ĉiu arĉas, laŭ tio, kiel sinjoro Dio kreis guzlon. Tio estas nenio hont-inda. Sed, mi petas vin, kara onklino, kiom taŭgas tiuj ljubljanaj fraŭlinetoj? Kiam ili komencas germanlingve kveri kaj kanti, tuj montriĝas ke tiaj francaĵoj ne kutimiĝis al la lango. Mi aŭdis ilin, kvankam mi ne konas la germanan lingvon, sed tio tamen strange klakis. Ne — ili estu, onklino, akvo ilin forportu, mi ne aliĝos en ilian kompanion, kaj neniam mi estos ljubljana fraŭlineto, kaj se la bona Dio donos al mi edzon, li ne venigos min al altaro, krom sub la granda ora ĉapo, kiun mi heredis de mia mortinta avino”. Tiel Neòa koleriĝis je la ljubljanaj fraŭlinoj pro doktoro Preôeren, al kiu ŝi ankoraŭ nun ornamas per belaj floroj la tombon. Diru al ŝi, ke ŝi montru lian tombon: vi certe aŭdos klarigan litanion.
+diri, ”ja ankaŭ la kranjanoj estas homoj, kaj ĉiu arĉas, laŭ tio, kiel sinjoro Dio kreis guzlon. Tio estas nenio hont-inda. Sed, mi petas vin, kara onklino, kiom taŭgas tiuj ljubljanaj fraŭlinetoj? Kiam ili komencas germanlingve kveri kaj kanti, tuj montriĝas ke tiaj francaĵoj ne kutimiĝis al la lango. Mi aŭdis ilin, kvankam mi ne konas la germanan lingvon, sed tio tamen strange klakis. Ne — ili estu, onklino, akvo ilin forportu, mi ne aliĝos en ilian kompanion, kaj neniam mi estos ljubljana fraŭlineto, kaj se la bona Dio donos al mi edzon, li ne venigos min al altaro, krom sub la granda ora ĉapo, kiun mi heredis de mia mortinta avino”. Tiel Neòa koleriĝis je la ljubljanaj fraŭlinoj pro doktoro Preŝeren, al kiu ŝi ankoraŭ nun ornamas per belaj floroj la tombon. Diru al ŝi, ke ŝi montru lian tombon: vi certe aŭdos klarigan litanion.
 
 Alberto jam estis atakata du-tri foje per ŝiaj vipantaj okuloj.
 
-La simpla rakonto de la mastrino pri la mortinta poeto tuŝis min eksterordinare. Nun mi komprenis tiujn ĉi ardajn kaj tristajn elverŝojn de lia malĝojigita animo, tiun ombron, kiu falis al la kolonoj de liaj brilantaj versoj. Tio estis neniu nebulplena ”monda doloro”, kiu la tutan mondon prezentas nur de la nigra flanko, neniu lamentado; en tiujn poemojn Preôeren ordigis ĉiujn siajn sentojn per frivola literaro, sed tamen ĉarme. Tio estas absinto elĝermiĝinta sur la fundo de Supra Karniolo, kaj
+La simpla rakonto de la mastrino pri la mortinta poeto tuŝis min eksterordinare. Nun mi komprenis tiujn ĉi ardajn kaj tristajn elverŝojn de lia malĝojigita animo, tiun ombron, kiu falis al la kolonoj de liaj brilantaj versoj. Tio estis neniu nebulplena ”monda doloro”, kiu la tutan mondon prezentas nur de la nigra flanko, neniu lamentado; en tiujn poemojn Preŝeren ordigis ĉiujn siajn sentojn per frivola literaro, sed tamen ĉarme. Tio estas absinto elĝermiĝinta sur la fundo de Supra Karniolo, kaj
 
 
-tiuj sinjoraj komentiuloj, kiuj komparas Preôeren kun Schiller, trompegas sin. Ili estas tute malsamaj homoj, kaj se Franĉjo edifiĝas per la viva mezurilo de Petrarca**43**, se li siajn brilajn mensojn eĉ katenigas per katenoj de arabaj gazeloj**44** — li tamen estas obstina kranjano —
+tiuj sinjoraj komentiuloj, kiuj komparas Preŝeren kun Schiller, trompegas sin. Ili estas tute malsamaj homoj, kaj se Franĉjo edifiĝas per la viva mezurilo de Petrarca**43**, se li siajn brilajn mensojn eĉ katenigas per katenoj de arabaj gazeloj**44** — li tamen estas obstina kranjano —
 
 Slavo de la kapo ĝis la kalkano. La komentado de kelnerino el Supra Karniolo al mi centfoje pli plaĉis ol ia ajn sofisma ekzameno de la doktaj kritikantoj. Tiu ĉi libro estis lia, ĝuste lia. Tenante ĝin en la manoj, mi eksentis kvazaŭ fulmecajn torentojn fluegantajn en la vejnoj, kvazaŭ mi tenus iajn sanktajn potencojn.
 
-Mi rapidis al Alberto, kaj diris la tutan rakonton, kvankam ia enigma malplezuro kaptis lin, li komencis aŭskulti pli kaj pli atente. ĉar mi sukcesis pli vigle ornami la malfeliĉan romantikan amon ol la afabla mastrino, Alberto tuj ekflamis kaj kun sia tuta animo li dediĉis sin al Preôeren. Mi jam menciis, ke Alberto posedas tre noblan animon. La tristeco de la deprimita malfeliĉa poeto eniris ankaŭ lian koron. Eble parte pro tio, ĉar la junulo mem spertis tion, kiam lin hontigante perfidis lia zagreba idealo. Sed lin ne kortuŝis nur tiu imagita analo-gio. Kial Preôeren estis malfeliĉa ĝistombe, kial la junulino rifuzis lin tiel malkare? ĉar li estis kranjano, ĉar li estis sloveno, filo de subpremata nacio, kiun la fremdaj 43 Petrarca — itala poeto (l304-1374) 44 gazelo (arab.) — poezia formo el 8-13 versoj
+Mi rapidis al Alberto, kaj diris la tutan rakonton, kvankam ia enigma malplezuro kaptis lin, li komencis aŭskulti pli kaj pli atente. ĉar mi sukcesis pli vigle ornami la malfeliĉan romantikan amon ol la afabla mastrino, Alberto tuj ekflamis kaj kun sia tuta animo li dediĉis sin al Preŝeren. Mi jam menciis, ke Alberto posedas tre noblan animon. La tristeco de la deprimita malfeliĉa poeto eniris ankaŭ lian koron. Eble parte pro tio, ĉar la junulo mem spertis tion, kiam lin hontigante perfidis lia zagreba idealo. Sed lin ne kortuŝis nur tiu imagita analo-gio. Kial Preŝeren estis malfeliĉa ĝistombe, kial la junulino rifuzis lin tiel malkare? ĉar li estis kranjano, ĉar li estis sloveno, filo de subpremata nacio, kiun la fremdaj 43 Petrarca — itala poeto (l304-1374) 44 gazelo (arab.) — poezia formo el 8-13 versoj
 
 
 magnatoj malestimis, kiun la propraj renegatoj primo-kis, ĉar li ne volis forvagi de la patrina lakto, ĉar li vestis siajn ĉarmajn pensojn en vortojn de la obstinaj pra-nepoj de Samo**45**. ĉu ne estas tio peka kaj ridinda? Kanti laŭ kranja maniero! ĉu ne estas frivole kaj stulte? Plurfoje mi diris al Alberto, ke li ne estas germano, ke ankaŭ mi ne estas, ke ripete ne estu nia plej grava zorgo, devi glorigi fremdan, kvankam grandan nacion, ke ankaŭ la malpli grandaj nacioj emancipiĝu en la monda rondo.
@@ -336,7 +329,7 @@ Sed probable Alberto ekridegus, probable redirus: Jes, noble estas tio, sed kion
 
 loj estas sovaĝaj bestoj, kiuj intermordadas sin? Kial oni povas esti glorigataj kondiĉe se oni abnegacias sian sangon, sian patrinan lakton, sian naturon, sian nomon? —
 
-Post mallonga medito li denove ekflamis: — Jes, kunfrato, prave vi parolis, honoron kaj gloron al ĉiu granda ideo, al ĉiu brava nacio, sed tiu grandeco kaj honoro ne rajtas postuli, ke mi estu perfidulo, ke mi peku kontraŭ la naturo, neniam! Oni malestimas la kranjanojn: ankaŭ mi estas kranjano . . . slovena sango, kaj spite, ĉar la kranjanojn oni malestimas, mi klopodos esti obstina kaj nura kranjano, kiel Preôeren estis. Vi kroatoj estas pli feliĉaj. Al vi oni ne forbruligis la kronikojn en la estinteco kiel al ni, vi ne estas ligitaj nur kun ŝpato kaj plugi-lo. Sed ankaŭ vi estas malestimataj, barbaraj antaŭ la mondo. Ni servutuloj de la fremduloj, vi iliaj ĝendarmoj.
+Post mallonga medito li denove ekflamis: — Jes, kunfrato, prave vi parolis, honoron kaj gloron al ĉiu granda ideo, al ĉiu brava nacio, sed tiu grandeco kaj honoro ne rajtas postuli, ke mi estu perfidulo, ke mi peku kontraŭ la naturo, neniam! Oni malestimas la kranjanojn: ankaŭ mi estas kranjano . . . slovena sango, kaj spite, ĉar la kranjanojn oni malestimas, mi klopodos esti obstina kaj nura kranjano, kiel Preŝeren estis. Vi kroatoj estas pli feliĉaj. Al vi oni ne forbruligis la kronikojn en la estinteco kiel al ni, vi ne estas ligitaj nur kun ŝpato kaj plugi-lo. Sed ankaŭ vi estas malestimataj, barbaraj antaŭ la mondo. Ni servutuloj de la fremduloj, vi iliaj ĝendarmoj.
 
 ni kaj vi slava sango.
 
@@ -349,11 +342,11 @@ Mi estis bubo, ĝusta bubo, kaj mi ne meritus nomiĝi
 
 viro, se mi estus perfidinta mian originradikon, ĉar tio estus timemo kaj malkuraĝo.
 
-Ni ĉirkaŭbrakis nin, kaj nia kunfratiĝo ekestis pli vigla, pli forta, ol ĝis nun. De tiu tago ni atente legis la poeziaĵojn de Preôeren. Mi ne scias, ĉu tiaj rakontetoj de sentoj de lernantoj estas karaj al vi, sed kredu, ke ili estas veraj, ke precipa, sankta, nepriskribebla sento ardigas mian animon, kiam ajn mi rememoras tiujn momentojn en la kranja montaro. Mi neniam forgesos, ke la poezio ligis min al la vero, revenigis min al naturo. Ravigitaj ni vagis en la romantika ĉirkaŭaĵo, komponante kantojn, forĝante versojn, kaj ĉiam kunportantaj Preôeren-on.
+Ni ĉirkaŭbrakis nin, kaj nia kunfratiĝo ekestis pli vigla, pli forta, ol ĝis nun. De tiu tago ni atente legis la poeziaĵojn de Preŝeren. Mi ne scias, ĉu tiaj rakontetoj de sentoj de lernantoj estas karaj al vi, sed kredu, ke ili estas veraj, ke precipa, sankta, nepriskribebla sento ardigas mian animon, kiam ajn mi rememoras tiujn momentojn en la kranja montaro. Mi neniam forgesos, ke la poezio ligis min al la vero, revenigis min al naturo. Ravigitaj ni vagis en la romantika ĉirkaŭaĵo, komponante kantojn, forĝante versojn, kaj ĉiam kunportantaj Preŝeren-on.
 
 Iun tagon, revenintaj al la ”Malnova poŝtejo” de tia feina ekspedicio, rektigante nin sur la doma sojlo al la mastrino, ŝi montris tuj per la fingro homon sidantan post la pordo kaj diris:
 
-—Sinjoro kroato! ĉu vi ŝatus konatiĝi kun kamarado de Preôeren, kun la ŝuisto? Jen li!
+—Sinjoro kroato! ĉu vi ŝatus konatiĝi kun kamarado de Preŝeren, kun la ŝuisto? Jen li!
 
 Mi turnis la kapon. ĉe la tablo sidis tre malgranda ho-meto apogante perbrake la vangon, rigardante en bote-leton da ordinara vino, kiu staris antaŭ li. Laŭvide li estis nuptano tre stranga. Sur la malgranda kapo elstaris alten nigra hararo, kvazaŭ pikiloj, etendiĝante al malalta larĝa frunto. La vango estis ruĝa, mallonga, premita, razita, la nazo, malgranda kaj pikilforma, montris ek-sterordinaran ekscitiĝemon, kaj super la mallonga pikeca mentono estis premitaj larĝaj, maldikaj, sed petolaj lipoj. ĉe la maldekstra orelo de la malgranda ŝuisto pendis arĝenta rando, en kiu troviĝis figuro de nigrula kapo.
 
@@ -363,7 +356,7 @@ Mi sidiĝante apud li, dum li, okulmezurante de la kapo
 
 Fine li komencis ”por ne ofendi min”. Mi aludis la konversacion al la ”langa kuracisto”. Tuj degelis la glacio. La malgrandulo verŝadis glason post glaso en sin, li komencis pafi per la okuloj kiel kato, kaj frapadi la tablon per la polmo.
 
-—ĉu mi konis Preôeren? Ho kaj kiel! Tiel ni sidis kaj trinkis. ĉe mia animo . . . dokta sinjoro, plena kapo kvazaŭ plena sako. Li lertis kvazaŭ el maniko. Dio konsolu lin! Li estis malfeliĉa, eĉ li pendumus sin. Sed bona, Dio mia bona. Mi kudris liajn botojn. Li ne fieris kiel la cetera sinjoraro, sed pli saĝa ol la alia sinjoraro . . . mal-plenaj papavkapoj, kun permeso. Li ne hontis paroli kun metiisto aŭ vilaĝano, li ne hontis kranjalingve paroli. Li faris versojn, kranjajn versojn, por ke almenaŭ nia animo komprenu ilin. Kaj kiel oni kantus ilin, oni kantus kiel ĉe vespro, pie kaj dolĉe. Oni diras, ke li dum la mor-tonta lito multon forbruligis. Domaĝo! Oni diras, ke ili estis diablaj rakontoj. Mi ne kredas. Kial tia bona animo
+—ĉu mi konis Preŝeren? Ho kaj kiel! Tiel ni sidis kaj trinkis. ĉe mia animo . . . dokta sinjoro, plena kapo kvazaŭ plena sako. Li lertis kvazaŭ el maniko. Dio konsolu lin! Li estis malfeliĉa, eĉ li pendumus sin. Sed bona, Dio mia bona. Mi kudris liajn botojn. Li ne fieris kiel la cetera sinjoraro, sed pli saĝa ol la alia sinjoraro . . . mal-plenaj papavkapoj, kun permeso. Li ne hontis paroli kun metiisto aŭ vilaĝano, li ne hontis kranjalingve paroli. Li faris versojn, kranjajn versojn, por ke almenaŭ nia animo komprenu ilin. Kaj kiel oni kantus ilin, oni kantus kiel ĉe vespro, pie kaj dolĉe. Oni diras, ke li dum la mor-tonta lito multon forbruligis. Domaĝo! Oni diras, ke ili estis diablaj rakontoj. Mi ne kredas. Kial tia bona animo
 
 — la ŝuisto silentiĝis, trinkis el la glaso, levis la pikilplenan kapon, ruĝiĝis pli forte, eligis la okulojn kaj komencis, frapante per la mano kaj svingante per la kapo, kanti kun malklara, raŭka voĉo:
 
@@ -377,7 +370,7 @@ Tio kaŭzis mian rememoriĝon pri la poeta tombo, pri kiu la mastrino rakontis.
 
 —Nenjo, — mi diris iam dum tagmanĝo al la knabino
 
-— via sinjorino onklino direktis min al vi. Gvidu min kaj Alberton al la tombo de Preôeren. ĉu vi volus?
+— via sinjorino onklino direktis min al vi. Gvidu min kaj Alberton al la tombo de Preŝeren. ĉu vi volus?
 
 —Kun tre granda volo, — rediris la junulino, — kiam ajn vi deziras.
 
@@ -387,9 +380,9 @@ Tio kaŭzis mian rememoriĝon pri la poeta tombo, pri kiu la mastrino rakontis.
 
 —Bone. Hodiaŭ.
 
-Estis posttagmezo. Pli belan, pli klaran tagon oni ne vidis. La altaj montoj superstaris krestforme sub blueta klara ĉielo. La suno mistere ludis ĉe la malhelverda abi-aro. La monto brilis kvazaŭ ĝin elfinoj interplektis per retoj de oraj pensoj. La helaj paŝtejoj sur la montetoj sterniĝadis kiel silkaj tapiŝoj, kaj la lignaj dometoj sur la altejoj rigardis monden kun kontentaj vizaĝoj. Mistere vibris la lumo en la grizaj ŝtonoj apud la rivereto kaj ĉe la muskoplenaj muroj de la malnova turo. ĉio estis tiel trankvila, tiel kara, ke al la animo estis tute plezure promeni en tiu serena brilanta regiono. Ni ekiris al la tombejo. Mi ne kapablus detale priskribi ĝin. Jam multaj jaroj pasis, kaj tio ĉi facile forviŝiĝis eĉ el plej fidela menso. Neniu strangaĵo. Kiom da diversaj vidbildoj kaj regionoj eniris miajn okulojn de tiam. Ja tombejo kiel tombejo, precipe ĉe vilaĝo. Meze la krucumita Filo de Dio, kaj ĉirkaŭ ĝi tombmontetoj kaj krucetoj. Plena libro da travivitaj ĝojoj kaj malĝojoj, da bagateloj de la monda historio, sed libro fermita per sepobla sigelo, kaj sur la libro estas enskribitaj per neforviŝebla literaro de Preôeren la sentenco: Dolgost òivljenja naôega je kratka. (La daŭro de nia vivo estas mallonga). Nur unu punkton de la tombejo mi enmensigis ege — la tombon de Preôeren.
+Estis posttagmezo. Pli belan, pli klaran tagon oni ne vidis. La altaj montoj superstaris krestforme sub blueta klara ĉielo. La suno mistere ludis ĉe la malhelverda abi-aro. La monto brilis kvazaŭ ĝin elfinoj interplektis per retoj de oraj pensoj. La helaj paŝtejoj sur la montetoj sterniĝadis kiel silkaj tapiŝoj, kaj la lignaj dometoj sur la altejoj rigardis monden kun kontentaj vizaĝoj. Mistere vibris la lumo en la grizaj ŝtonoj apud la rivereto kaj ĉe la muskoplenaj muroj de la malnova turo. ĉio estis tiel trankvila, tiel kara, ke al la animo estis tute plezure promeni en tiu serena brilanta regiono. Ni ekiris al la tombejo. Mi ne kapablus detale priskribi ĝin. Jam multaj jaroj pasis, kaj tio ĉi facile forviŝiĝis eĉ el plej fidela menso. Neniu strangaĵo. Kiom da diversaj vidbildoj kaj regionoj eniris miajn okulojn de tiam. Ja tombejo kiel tombejo, precipe ĉe vilaĝo. Meze la krucumita Filo de Dio, kaj ĉirkaŭ ĝi tombmontetoj kaj krucetoj. Plena libro da travivitaj ĝojoj kaj malĝojoj, da bagateloj de la monda historio, sed libro fermita per sepobla sigelo, kaj sur la libro estas enskribitaj per neforviŝebla literaro de Preŝeren la sentenco: Dolgost òivljenja naŝega je kratka. (La daŭro de nia vivo estas mallonga). Nur unu punkton de la tombejo mi enmensigis ege — la tombon de Preŝeren.
 
-—Sinjoroj miaj! — ekkriis Neòa per sia voĉeto mal-fermante la pordon de nia ĉambro, — se al via sinjora moŝto plaĉas, ni faru viziton al Preôeren.
+—Sinjoroj miaj! — ekkriis Neòa per sia voĉeto mal-fermante la pordon de nia ĉambro, — se al via sinjora moŝto plaĉas, ni faru viziton al Preŝeren.
 
 Post kelka tempo ni ekiris. Antaŭ ni paŝis la knabino.
 
@@ -401,12 +394,12 @@ Ni alvenis en tombejon. Tiom mi memoras, ke ĝi ne kuŝas malproksime de la loko
 
 —ĉi tie ĝi estas! — diris la knabino haltante kaj montrante per fingreto ŝtonon, ĉirkaŭ kiu troviĝis verdaj arbustoj plenaj de bunta floraro.
 
-Jes, tio estis la tombo de Preôeren. Tion atestis la ora epitafo sur la ŝtono. Mi kaj Alberto sidiĝis sur proksiman tombmonteton observante la ĉarman, frivolan bildon, kiu prezentiĝis al niaj okuloj. Domaĝo, ke ne ĉeestis pentristo. Mi kaj mia kunfrato kapablis desegni provizo-re per krajono sur papero, sed kion valoras tiuj malvivaj nigraj strekoj sen la lazura ĉielo, sen la verdaĵo, sen la ruĝeco, sen la fulmantaj okuloj, sen kompleta vivo?
+Jes, tio estis la tombo de Preŝeren. Tion atestis la ora epitafo sur la ŝtono. Mi kaj Alberto sidiĝis sur proksiman tombmonteton observante la ĉarman, frivolan bildon, kiu prezentiĝis al niaj okuloj. Domaĝo, ke ne ĉeestis pentristo. Mi kaj mia kunfrato kapablis desegni provizo-re per krajono sur papero, sed kion valoras tiuj malvivaj nigraj strekoj sen la lazura ĉielo, sen la verdaĵo, sen la ruĝeco, sen la fulmantaj okuloj, sen kompleta vivo?
 
 
 Estis trankvilo. Eĉ folio ne movis sin, eĉ en nubeto estis sur la kristala ĉielo, nur en la okcidenta flanko super la muta montaro disverŝiĝis la lazuro en palan ruĝecon.
 
-Miozoto, rozo, kampa papavo, kreskis sur la malaltaj tomboj, inter la lignaj krucetoj. Sola, senmova superstaris la kolono de Preôeren, kvazaŭ giganto kaŝrigardante en la ĉarman regionon. La suno rebrilis el la glata granito, el la oraj literoj, kvazaŭ ĝi benus ĉi tiun lastan stampon de la glora geniulo, tiun ŝtonon, kiu estas pli malpeza al la malfeliĉa poeto ol la pezaĵo de la dezerta vivo. ĉirkaŭ la ŝtono floris rozoj klinante la korolojn al la tombo, floris dianto levante siajn puncajn, ruĝajn ste-letojn al la ĉielo, ĝi floris modesta, pruda mizerulo, bela kiel sinjora pluŝo. Foje sidiĝis sur rozon papilio kun flavaj flugiloj, foje siblis trans la arbustaro kokcinelo. An-kaŭ birdeto venis, alflugis sur la ŝtonon, oblikvigis la kapeton, rigardis la junulinon, ekpepis kaj forsvingetis trans la tombejo sub la ĉielon. Kaj Neòa? ŝi genuis trankvile antaŭ la tombo de Preôeren. Tiel kare disverŝiĝis la sunaj radioj sur la subtilaj ovalaj konturoj de Neòa, sur la riverencanta kapeto, sur tiu fajna vango, sur tiuj silkecaj longaj okulharoj, de sub kiuj la du nigraj okuloj rigardis la poetan tombon, dum la manoj preĝkunmetitaj ripozis ĉe la sino de la junulino. Observante ĉi tiun bildon mi ĉion forgesis. En momento la knabino levis la kapon, eksaltis surpieden. ŝi venis al la tombo alkliniĝis la svelta kaj elspiris al la rozo, ŝi ekiris tien, ekiris reen, tie ŝi levis burĝonon, tie forŝiris velkintan folion forĵetante ĝin. Tiuokaze ŝi diris al mi:
+Miozoto, rozo, kampa papavo, kreskis sur la malaltaj tomboj, inter la lignaj krucetoj. Sola, senmova superstaris la kolono de Preŝeren, kvazaŭ giganto kaŝrigardante en la ĉarman regionon. La suno rebrilis el la glata granito, el la oraj literoj, kvazaŭ ĝi benus ĉi tiun lastan stampon de la glora geniulo, tiun ŝtonon, kiu estas pli malpeza al la malfeliĉa poeto ol la pezaĵo de la dezerta vivo. ĉirkaŭ la ŝtono floris rozoj klinante la korolojn al la tombo, floris dianto levante siajn puncajn, ruĝajn ste-letojn al la ĉielo, ĝi floris modesta, pruda mizerulo, bela kiel sinjora pluŝo. Foje sidiĝis sur rozon papilio kun flavaj flugiloj, foje siblis trans la arbustaro kokcinelo. An-kaŭ birdeto venis, alflugis sur la ŝtonon, oblikvigis la kapeton, rigardis la junulinon, ekpepis kaj forsvingetis trans la tombejo sub la ĉielon. Kaj Neòa? ŝi genuis trankvile antaŭ la tombo de Preŝeren. Tiel kare disverŝiĝis la sunaj radioj sur la subtilaj ovalaj konturoj de Neòa, sur la riverencanta kapeto, sur tiu fajna vango, sur tiuj silkecaj longaj okulharoj, de sub kiuj la du nigraj okuloj rigardis la poetan tombon, dum la manoj preĝkunmetitaj ripozis ĉe la sino de la junulino. Observante ĉi tiun bildon mi ĉion forgesis. En momento la knabino levis la kapon, eksaltis surpieden. ŝi venis al la tombo alkliniĝis la svelta kaj elspiris al la rozo, ŝi ekiris tien, ekiris reen, tie ŝi levis burĝonon, tie forŝiris velkintan folion forĵetante ĝin. Tiuokaze ŝi diris al mi:
 
 —Dank’ al Dio, la floraro bele prosperas. in mi plantis. Ne ridu. ĉu ne estas juste? Tiu ĉi homo, kiu ĉi tie dormas, ne havas personon en la mondo, eĉ personon por ornami lian tombon. ŝtonon oni starigis, jes, mal-molan ŝtonon, kiel la homaj koroj. ĉu tio sufiĉas? La floraro estas pli bela, ĝi spiras, ĝi odoras, ĝi vivas. Pri la dianto mi tre timis, ĝi malbone fartis, sed ĝi resaniĝis.
 
@@ -419,7 +412,7 @@ Rigardu kiel ĝi estas plena, kiel ruĝa. Agrablega.
 
 tiujn poeziaĵojn kaptis mia koro. Iel malĝoja mi fartis kaj bone samtempe. Kompreneble, mi ne komprenas ĉion.
 
-Ankaŭ latinaĵoj tie troviĝas kaj ie-ie iom tro alte skribita estas. Kompreneble. Preôeren estis sciplena sinjoro, kaj mi malsaĝa junulino. Sed mi komprenas, ke ŝajne li estis bona, ke li estis malfeliĉa — pro iu fraŭlino. Mi ne scias, kiel oni sentas, kiam unu amas alian, kaj tiu alia lin ne amas — nu, malbone ĉiel estas. Mi tial kompatis Preôeren-on. Vidu, mi kutimis diri, tiu ĉi mizerulo tiom da ĉarmaj poemoj verkis. Por kiu? Por ĉiuj homoj. ĉu ne veras? Agrablas al ĉiu koro, kiam oni liajn poemojn kantas aŭ legas, al ĉiu animo estas plezure. Mi ne scias kiel, kial, tamen jes. Sed kion li havas de tio? Jen, ĉi tiun ŝtonon, ĉi tiun duran ŝtonon. i estas ĉio. Kiam li vivis, neniu zorgis pri li. Tial mi plantis la florojn. Kompreneble, neniu utilo al li. Sed se li ekrigardus de la ĉielo sian tombon, li ĝojus pro tio, ke sur lia tombo vivas rozoj kaj dianto. Eĉ tio. Oni diras, ke dum trankvila nokto, dum la tuta mondo dormas, la floroj kliniĝas al tombo kaj flustras al mortinto, kion dumtage ili belan vidis, kion la birdoj parolis, dum la mortinto sonĝas pri tio. Eble tiu ĉi rozo parolis, kiel mi gardas lian tombon kaj ornamas.
+Ankaŭ latinaĵoj tie troviĝas kaj ie-ie iom tro alte skribita estas. Kompreneble. Preŝeren estis sciplena sinjoro, kaj mi malsaĝa junulino. Sed mi komprenas, ke ŝajne li estis bona, ke li estis malfeliĉa — pro iu fraŭlino. Mi ne scias, kiel oni sentas, kiam unu amas alian, kaj tiu alia lin ne amas — nu, malbone ĉiel estas. Mi tial kompatis Preŝeren-on. Vidu, mi kutimis diri, tiu ĉi mizerulo tiom da ĉarmaj poemoj verkis. Por kiu? Por ĉiuj homoj. ĉu ne veras? Agrablas al ĉiu koro, kiam oni liajn poemojn kantas aŭ legas, al ĉiu animo estas plezure. Mi ne scias kiel, kial, tamen jes. Sed kion li havas de tio? Jen, ĉi tiun ŝtonon, ĉi tiun duran ŝtonon. i estas ĉio. Kiam li vivis, neniu zorgis pri li. Tial mi plantis la florojn. Kompreneble, neniu utilo al li. Sed se li ekrigardus de la ĉielo sian tombon, li ĝojus pro tio, ke sur lia tombo vivas rozoj kaj dianto. Eĉ tio. Oni diras, ke dum trankvila nokto, dum la tuta mondo dormas, la floroj kliniĝas al tombo kaj flustras al mortinto, kion dumtage ili belan vidis, kion la birdoj parolis, dum la mortinto sonĝas pri tio. Eble tiu ĉi rozo parolis, kiel mi gardas lian tombon kaj ornamas.
 
 Mi scias, ke li plezure sciiĝus pri tio, ke liajn restaĵojn gardas almenaŭ unu viva animo.
 
@@ -445,7 +438,7 @@ La junulino alpaŝis al la tombo, forklinigis permane la arbedojn kaj plukis fin
 ĝi estu via. Gardu ĝin, vi rememoros post multaj jaroj pri
 
 
-la tombo de Preôeren. Ne timu. Oni diras, ke ne estas bone pluki florojn de la tomboj. Mi tute opinias, ke la radiko de ĉiu floro atingas ĝis la koro de la mortinto, ke tiu ĉi koro ankaŭ post la morto vivas. Kaj kian malbonon povas tiu ĉi modesta, odora floreto doni, kiu ĝermas el bona, nobla koro? Mi tial ne kredas tiun ĉi malsaĝan fabelon.
+la tombo de Preŝeren. Ne timu. Oni diras, ke ne estas bone pluki florojn de la tomboj. Mi tute opinias, ke la radiko de ĉiu floro atingas ĝis la koro de la mortinto, ke tiu ĉi koro ankaŭ post la morto vivas. Kaj kian malbonon povas tiu ĉi modesta, odora floreto doni, kiu ĝermas el bona, nobla koro? Mi tial ne kredas tiun ĉi malsaĝan fabelon.
 
 —Dankon, Nenjo, — mi respondis, — mi gardos ĝin dum la tuta vivo.
 
@@ -474,9 +467,9 @@ manon, — sur ĉi tiu sankta loko, ĉe tiu ĉi glora tombo ni ĵuru, vi kroato,
 
 Alberto kaj mi interkisis, kaj la knabino ride ĝojis:
 
-—He, kiam vi estas tiaj honestuloj, kiam mia koro tiel gaje saltetas, mi sigelos ankaŭ ĉi tiun ateston. is Dio alta ĝi estu, ĝistombe profunda, ĉi tie neniu ekzistas krom mi. Mi ne kulpas, kaj ne estas mia peko, tion plej bone scios la bona Dio kaj Fraĉjo Preôeren.
+—He, kiam vi estas tiaj honestuloj, kiam mia koro tiel gaje saltetas, mi sigelos ankaŭ ĉi tiun ateston. is Dio alta ĝi estu, ĝistombe profunda, ĉi tie neniu ekzistas krom mi. Mi ne kulpas, kaj ne estas mia peko, tion plej bone scios la bona Dio kaj Fraĉjo Preŝeren.
 
-Post tio ŝi klinis la kapeton kaj, kisinte Alberton, kaj poste min, vive ruĝiĝis ĝiskape kaj ne dirante vorton ŝi ekiris impete trans la tombejo al la hejmo, kaj ni sekvis ŝin. Dumvoje mi ordigis mian dianton en la libron inter la kantojn de Preôeren.
+Post tio ŝi klinis la kapeton kaj, kisinte Alberton, kaj poste min, vive ruĝiĝis ĝiskape kaj ne dirante vorton ŝi ekiris impete trans la tombejo al la hejmo, kaj ni sekvis ŝin. Dumvoje mi ordigis mian dianton en la libron inter la kantojn de Preŝeren.
 
 
 Kiam ni revenis al la ”Malnova poŝtejo”, la mastrino nin salutis ŝercante:
@@ -498,7 +491,7 @@ devus ne paroli al vi. En mia kapo antaŭe riveliĝis la malnova turo apud la lo
 
 En mia kapo fariĝis terura romantika poemo pri kavaliroj, sorĉistinoj, ĉiel pri malfeliĉa amo. Nun estis alie. La romantiko tranokte forsolviĝis — de tiam mi observis nur la puran, klaran naturon, la ĉarman regionon, tiun junecan popolon, kaj mia animo estis plenplena. Mi kaj Alberto vivis en ia deliro, kiu kaŭzis, ke la mastrino mokis nin, ke ŝi home riproĉis nin, kaj anoncis, ke Neòa trompiĝas, se ŝi opinias, ke ni estas kuracitaj, kvankam la antaŭa malsano ĉesis, sed nun ekaperis nova, pli danĝera.
 
-Prave parolis la bona mastrino. La virino estis sperta, kaj posedis en la kapo du sanajn okulojn. Nu, kial sekre-ti, se vi mem jam divenis. Ambaŭ, tio estas mi kaj Alberto, enamiĝis samtempe Neòan. Ja kion oni povas? Tion kaŭzis la malfeliĉa ĵuro ĉe la tombo de Preôeren, tiu mil-deco, tiu senafekta natura ravigo, al kiu ne povas rezisti eĉ prudenta viro, des malpli mentonkalvaj junuloj, kiuj krom tio ankaŭ verkas versojn. ĉi tiu tre implikita afero, kiam du kunfratoj ekamas la saman knabinon, ne estas nova, kaj estis tute natura ĉe ni, ĉar vere mi ne rememoras, ke en tiu tempo vivis en Kranj ankoraŭ iu alia belulino, kiu rajtus ravigi la estaĵon de Albert, la estaĵon
+Prave parolis la bona mastrino. La virino estis sperta, kaj posedis en la kapo du sanajn okulojn. Nu, kial sekre-ti, se vi mem jam divenis. Ambaŭ, tio estas mi kaj Alberto, enamiĝis samtempe Neòan. Ja kion oni povas? Tion kaŭzis la malfeliĉa ĵuro ĉe la tombo de Preŝeren, tiu mil-deco, tiu senafekta natura ravigo, al kiu ne povas rezisti eĉ prudenta viro, des malpli mentonkalvaj junuloj, kiuj krom tio ankaŭ verkas versojn. ĉi tiu tre implikita afero, kiam du kunfratoj ekamas la saman knabinon, ne estas nova, kaj estis tute natura ĉe ni, ĉar vere mi ne rememoras, ke en tiu tempo vivis en Kranj ankoraŭ iu alia belulino, kiu rajtus ravigi la estaĵon de Albert, la estaĵon
 
 
 de mi kaj forturni nin de Nenjo. Mi vere ne sciis, kiama-niere ĉi tiu dramatika konflikto solviĝos, ĉar se la knabino eble komprenis, ke ŝia vizaĝo en niaj kapoj kirliĝas, tamen ŝi estis tiel saĝa, ke ŝi ĉiujn donacojn, ĉiun flataĵon akceptis kun amikeco, kaj kun la sama delikateco redonis afable, tiel ke neniu el ni du junaj verduloj povis fanfaroni pri ia prestiĝo. Certe ŝi estis pli saĝa ol ni, inter kiuj de tiu tempo estiĝis ia sekreta sed pasia konkuro. Ni verkadis odojn, ditirambojn, sonetojn, imitis popolkantojn, sed ĉion — al popolo, al patrujo, al slaveco, kaj la fruktojn de tiu malfeliĉa fantazio ni legis unu al la alia, kiel kunfrato al kunfrato. Krome ni verkadis ampoemojn por Neòa kaj nur Neòa. Sed ĉi tiun varon ni unu al la alia ne anoncis. ĉiel nia konkuro estis infane-ca. Kiam estis bezonate volvi lanon, ni kverelis reciproke, kiu tenos la lanon al ŝi: kiam falis tuko teren, ni am-baŭ rapidis repreni la tukon, kaj aliaj infanaĵoj. ŝi nur ridetis, kvazaŭ stelo al homo noktomeze. ĉiel ŝi ĉi tiaĵojn
@@ -574,7 +567,7 @@ Ni idealistaj homoj ne konis la tiaman paragrafon pri ofendo de la publika gardo
 
 ĉiel ni venkis. La noktulo ne plu kokerikis sub nia fenestro. Tiel ni povis libere deklami ĝisaŭrore la fabrikaĵojn de nia koro. Buboj! ĉu ankaŭ ni ne kokerikis? Kaj Neòa?
 
-Kion povas diri juna knabino, kies animo estas pura kiel monta fonto, se el du animoj, tra du buŝoj sammo-mente ŝi aŭdas pri amo? ĉar ni jam fine plenvoĉe parolis, laŭ la kutimo de malprudenta junularo. ŝi povra miris, ruĝiĝis, la povra ne sciis, kion fari. Finfine ni komencis anonci niajn amkanzonojn, kaj pri ili sciis ankaŭ la cetera amaso en la urbeto, ĉar la homoj de la bela kaj la malbela sekso ege interpuŝiĝis en la ripojn, montrante perfingre nin, junajn ventsvingigulojn. Iu emerita oficis-to, tre bona konanto de la urbaj malnovaĵoj, kiu kun matematika precizeco kapablis indiki la komencvojon de la venecianoj tra Supra Karniolo, gladante per broseto la farbitajn lipharojn — kun matematika precizeco, de kiu tamen la diablo ne forpelis, kutimis en sian aręologian
+Kion povas diri juna knabino, kies animo estas pura kiel monta fonto, se el du animoj, tra du buŝoj sammo-mente ŝi aŭdas pri amo? ĉar ni jam fine plenvoĉe parolis, laŭ la kutimo de malprudenta junularo. ŝi povra miris, ruĝiĝis, la povra ne sciis, kion fari. Finfine ni komencis anonci niajn amkanzonojn, kaj pri ili sciis ankaŭ la cetera amaso en la urbeto, ĉar la homoj de la bela kaj la malbela sekso ege interpuŝiĝis en la ripojn, montrante perfingre nin, junajn ventsvingigulojn. Iu emerita oficis-to, tre bona konanto de la urbaj malnovaĵoj, kiu kun matematika precizeco kapablis indiki la komencvojon de la venecianoj tra Supra Karniolo, gladante per broseto la farbitajn lipharojn — kun matematika precizeco, de kiu tamen la diablo ne forpelis, kutimis en sian arĥologian
 
 
 prelegon enplekti kelkajn ironiajn ektusojn, ŝuti de la dikaj okulvitroj tre pikecajn rigardojn kaj ĉe glaso da vino eligi diversajn rimarkojn pri Neòa, tiel ke la povra knabino staris kiel kuirita kankro, kaj mi kaj Alberto kiel kuiritaj betoj. La junulino silentis kaj ŝi eĉ devis silenti.
@@ -652,7 +645,7 @@ La mastro foriris en domon kaj invitis kun si Alberton, por ke li transdonu lete
 
 —Jes, — diris Neòa ekridetante. — Je tagiĝo vi do foriros.
 
-—Jes, sed vere, mi devas redoni al vi la Poeziaĵojn de Preôeren.
+—Jes, sed vere, mi devas redoni al vi la Poeziaĵojn de Preŝeren.
 
 —Vi certe revenos.
 
@@ -687,7 +680,7 @@ Mi eksentis ardan spiron. Senintence miaj lipoj tuŝiĝis kun ŝiaj. La knabino 
 
 Kiam la sekvantan tagon la brila roso vibris en la matena suno, ni jam rimarkite foriĝis de Kranj laŭvoje al la montaj kolosoj, kie vivas nedifektiĝebla kerno de la slovena popolo, kie en la pasinteco estis la lasta ŝirmejo de la slovena libereco. Kvankam la blovetoj de la matena venteto pli vigle vervigis nian junan sangon kaj flugili-gis niajn krurojn, tamen mi ne sentis en la koro ĝojon.
 
-Oni malfacile disiĝas de ĉi tiu loko, kie estas pasigitaj kelkaj agrablaj tagoj, precipe mi, kiu ”ŝrumpis kaj flamis” pro Neòa. Observante en diversaj landoj de la mondo la belecon de la naturo en ĝiaj diversaj ecoj, ni senkonscie submetas nin al iu infana sopiro, ni senkonscie deziras, ke, kiel Dio, ĉie en ĉiu momento ĉeestantaj ni estu, kaj la konvinkiĝo, ke tia deziro estas frenezeca, neplenumebla, vekas interne de ni doloran, malĝojan senton. ŝia kiso ankoraŭ flagris sur miaj lipoj, Kiam ajn mi envokis en mian menson la flamiĝon de ŝia nigra okulo en la lunlumo, mia koro tremis, kaj la vortoj ”ĝis revido” e˛is ĉiam en mia animo. Tiel mi paŝis pensante apud Alberto. Foje mi ektrotis iom pli rapide imagante, ke ju pli rapide mi iros al nia celo, des pli rapide mi revenos al Neòa. Pri la junulino ni ekparolis eĉ ne vorton, ĉar ni tre multe pensis pri ŝi. Ni venis al la lago de Bled. Pejzaĝisto mi ne estas, ke mi per viva kolorilo pripentru ĉi tiun romantikan regionon. En girlando de malluma abi-plena montaro staras pura longeca lago; ĉirkaŭ la lago oni vidas vicon da blankaj vilaoj kaj vilaĝetoj, tie surbor-de staras ankaŭ kirko, kompreneble sub ruĝa tegmento.
+Oni malfacile disiĝas de ĉi tiu loko, kie estas pasigitaj kelkaj agrablaj tagoj, precipe mi, kiu ”ŝrumpis kaj flamis” pro Neòa. Observante en diversaj landoj de la mondo la belecon de la naturo en ĝiaj diversaj ecoj, ni senkonscie submetas nin al iu infana sopiro, ni senkonscie deziras, ke, kiel Dio, ĉie en ĉiu momento ĉeestantaj ni estu, kaj la konvinkiĝo, ke tia deziro estas frenezeca, neplenumebla, vekas interne de ni doloran, malĝojan senton. ŝia kiso ankoraŭ flagris sur miaj lipoj, Kiam ajn mi envokis en mian menson la flamiĝon de ŝia nigra okulo en la lunlumo, mia koro tremis, kaj la vortoj ”ĝis revido” eĥis ĉiam en mia animo. Tiel mi paŝis pensante apud Alberto. Foje mi ektrotis iom pli rapide imagante, ke ju pli rapide mi iros al nia celo, des pli rapide mi revenos al Neòa. Pri la junulino ni ekparolis eĉ ne vorton, ĉar ni tre multe pensis pri ŝi. Ni venis al la lago de Bled. Pejzaĝisto mi ne estas, ke mi per viva kolorilo pripentru ĉi tiun romantikan regionon. En girlando de malluma abi-plena montaro staras pura longeca lago; ĉirkaŭ la lago oni vidas vicon da blankaj vilaoj kaj vilaĝetoj, tie surbor-de staras ankaŭ kirko, kompreneble sub ruĝa tegmento.
 
 Plue tuj apud la lago elkreskis vertikala alta klifo, kaj sur
 
@@ -710,7 +703,7 @@ Hororo paralizas. Kiel ne! Ja la floroj kaj arboj ĉirkaŭ la akvofalo timtremas
 
 Milionoj da diamantoj ekbrilis aere, kvazaŭ stelo trem-brilus la milionoj da gutetoj ĉe la floroj kaj arboj. Oni
 
-ĝojkrius, sed oni ŝtoniĝas. Tiu ĉarmo estas ankaŭ ango-ra. Tio ĉi estas Savica, la juna Sava. Arĝenta, bruanta, bolanta ĝi stumblas inter la praarbaro trans la frakasita ŝtonaro, furioze envadas en la lagon de Bohinj, kaj el la lago ĝi fluas suden — suden. Tie ĉi mi legis ”Krst pri Savici” (La bapto ĉe Savica) de Preôeren, ĉi tie mi sentumis
+ĝojkrius, sed oni ŝtoniĝas. Tiu ĉarmo estas ankaŭ ango-ra. Tio ĉi estas Savica, la juna Sava. Arĝenta, bruanta, bolanta ĝi stumblas inter la praarbaro trans la frakasita ŝtonaro, furioze envadas en la lagon de Bohinj, kaj el la lago ĝi fluas suden — suden. Tie ĉi mi legis ”Krst pri Savici” (La bapto ĉe Savica) de Preŝeren, ĉi tie mi sentumis
 
 ĝin ĝis la fundo de la koro, ĝis la plej profunda fundo de mia spirito. Sankta timo tremigis mian korpon. En la majesta angulo de la naturo liberaj slovenoj luktis sian lastan senesperan batalon kontraŭ la fremda terorfuri-ozo, sub ĉi tiu sankta oferejo elfluis la lasta oferaĵo de la libero, la sango el iliaj koroj, en tondrado de la akvofalo miksiĝis la lasta senespera plendkrio: ”Na tleh leòe slovenstva stabli stari!” (Surfunde kuŝas la malnovaj pi-lieroj de la slaveco!). Ankaŭ la monto tremis pro la ho-roro. Apud mi kaj Alberto staris la fisiŝto, kun longeca,
 
@@ -756,7 +749,7 @@ Al ni jam sufiĉis ĉi tiu aristokrata turmento kaj ekzer-co laŭ la gramatiko d
 —Sans doute, mademoiselle! Vous étes Slovène, et nous sommes — pour vous servir — Croates et étudi-ants. (Sendube, fraŭlino! Vi estas slovenoj, kaj ni — por via servo — kroatoj kaj studentoj).
 
 
-La tuta kompanio ruĝiĝis pro mia franclingva respondo, precipe la unua etburokrato, al kiu mi iom malse-rene rektigis miajn okulojn. Sed ili trankviliĝis kaj komencis germanlingve babili, ĉar la francaĵo ĉiel ne uti-lis. Tial ni pli vigle kroatlingve ekparolis, spite tre nekompreneblajn vortojn: ”divaniti” (konversacii), ”furu-na” (forno), ”ĉuprija” (ponto), ”peôkir” (viŝtuko), ”kurôum” (kuglo) kaj tutan litanion da turkaj vortoj enplektis en la konversacion, kiujn, kompreneble, la germaniĝinta slovenino ne povis kompreni!
+La tuta kompanio ruĝiĝis pro mia franclingva respondo, precipe la unua etburokrato, al kiu mi iom malse-rene rektigis miajn okulojn. Sed ili trankviliĝis kaj komencis germanlingve babili, ĉar la francaĵo ĉiel ne uti-lis. Tial ni pli vigle kroatlingve ekparolis, spite tre nekompreneblajn vortojn: ”divaniti” (konversacii), ”furu-na” (forno), ”ĉuprija” (ponto), ”peŝkir” (viŝtuko), ”kurŝum” (kuglo) kaj tutan litanion da turkaj vortoj enplektis en la konversacion, kiujn, kompreneble, la germaniĝinta slovenino ne povis kompreni!
 
 La lutemberga vino ardigis niajn korojn kaj kapojn. La burokratoj ŝoviĝis pli proksime al ni. Ni aludis unue di-plomatece, kaj poste ankaŭ pli viglan intertraktadon. La inoj ekis demandadi pri Kroatujo, kaj kiam la ĝojo kulminiĝis, mi kaj Alberto ekkantis: ”Kvietiĝu, kvietiĝu, koro mia!” dum la pli juna burokratino ekflamis subite kaj komencis, nnsternante, kun tre harmonia voĉo:
 
@@ -769,7 +762,7 @@ Post tio ne estas strange, ke adiaŭante kun niaj plej novaj konatuloj, ni kun t
 
 belega aŭtuna vespero. Jes, ni vive ĝojis pro nia heroe-co, ĉar ni kvar animojn ”in partibus infidelium” konvertis al la slava gento. Tio ĉio ĉial estis ioma iluzio, ĉar fri-de dirite, ni la fortikaĵon konkeris nur post kvaronhoro.
 
-Jam etendiĝis la luno super la montoj, kaj la steloj bri-letis kiel briliantoj surĉiele, dum ni alproksimiĝis al Kranj. Kiam mi rimarkis la konturojn de la malnova kampanilo siluetiĝanta en la vespera ĉielo, io spasmis en mia koro. Nun devus destiniĝi, al kiu flanko falos la ku-bo, kiun Neòa amas. Kredu min, io strangolis min sub la gorĝo. El la mallumo ekbrilis lumigitaj fenestroj. La monto nigris ĉirkaŭ ni. Malsupre brilis la rivereto rebriliĝante en la lunlumo. Ni haltis, ĉirkaŭprenis nin, rigardante en la plenan oran lunon, turnante fare de vervo la okulojn ni ekkantis: ”Luna sije, klad’vo bije”. Ni venis en la urbon. Ni venis gajaj ĝis la ”Malnova poŝtejo”. La enirejo sub la doma pordo estis lumigita. Sub la enirejo sur-genuis plorante la tuta familio. Kio estas tio? Ni konsterniĝis, ankaŭ ni genuiĝis. De la ŝtuparo malsupreniris la paroęstro en blanka ĉemizeto portanta sanktan eŭkaristion, kaj apud li knabo kun lanterno. Teruro min atakis. Mi demandis la servantinon genuanta apud mi:
+Jam etendiĝis la luno super la montoj, kaj la steloj bri-letis kiel briliantoj surĉiele, dum ni alproksimiĝis al Kranj. Kiam mi rimarkis la konturojn de la malnova kampanilo siluetiĝanta en la vespera ĉielo, io spasmis en mia koro. Nun devus destiniĝi, al kiu flanko falos la ku-bo, kiun Neòa amas. Kredu min, io strangolis min sub la gorĝo. El la mallumo ekbrilis lumigitaj fenestroj. La monto nigris ĉirkaŭ ni. Malsupre brilis la rivereto rebriliĝante en la lunlumo. Ni haltis, ĉirkaŭprenis nin, rigardante en la plenan oran lunon, turnante fare de vervo la okulojn ni ekkantis: ”Luna sije, klad’vo bije”. Ni venis en la urbon. Ni venis gajaj ĝis la ”Malnova poŝtejo”. La enirejo sub la doma pordo estis lumigita. Sub la enirejo sur-genuis plorante la tuta familio. Kio estas tio? Ni konsterniĝis, ankaŭ ni genuiĝis. De la ŝtuparo malsupreniris la paroĥstro en blanka ĉemizeto portanta sanktan eŭkaristion, kaj apud li knabo kun lanterno. Teruro min atakis. Mi demandis la servantinon genuanta apud mi:
 
 —Kio estas? Kiu estas?
 
@@ -790,59 +783,59 @@ Jes, mortinta. Inter ses kandeloj kuŝis sur katafalko sub blanka girlando Neòa
 
 —Alberto, — mi diris, — nun estas destinita la sorto; nek mi, nek vi, la kubo falis en tombon.
 
-Ankoraŭ unufoje mi observis ĉi tiun karan vizaĝon, tiujn ĉi ardajn lipojn, kiuj kisis min, antaŭ ol estis fermita la ĉerko. Dio mia, kia rabobesto estas ĉi tiu naturo. La milda sonorilo eksonoris. Ni akompanis ŝin en la tombejon, laŭ tiu vojo, laŭ kiu ŝi gaje gvidis nin al la tombo de Preôeren.
+Ankoraŭ unufoje mi observis ĉi tiun karan vizaĝon, tiujn ĉi ardajn lipojn, kiuj kisis min, antaŭ ol estis fermita la ĉerko. Dio mia, kia rabobesto estas ĉi tiu naturo. La milda sonorilo eksonoris. Ni akompanis ŝin en la tombejon, laŭ tiu vojo, laŭ kiu ŝi gaje gvidis nin al la tombo de Preŝeren.
 
 
-Ne malproksime de la poeto ŝi estis entombigita. ŝajnis, kvazaŭ la rozoj de Preôeren klinus siajn kapetojn, kvazaŭ la dianto velkus, kvazaŭ la povra greseto plorus, estis, kvazaŭ la lazura ĉielo renversiĝus sur nin. La sekvan tagon ni forlasis Kranj. ĉe la foriro la mastrino premis mian manon kaj diris:
+Ne malproksime de la poeto ŝi estis entombigita. ŝajnis, kvazaŭ la rozoj de Preŝeren klinus siajn kapetojn, kvazaŭ la dianto velkus, kvazaŭ la povra greseto plorus, estis, kvazaŭ la lazura ĉielo renversiĝus sur nin. La sekvan tagon ni forlasis Kranj. ĉe la foriro la mastrino premis mian manon kaj diris:
 
-—La Poeziaĵojn de Preôeren vi kunportu, Neòa diris al mi, ke mi donu ilin al vi. Gardu ilin. Adiaŭ, estu feliĉaj.
+—La Poeziaĵojn de Preŝeren vi kunportu, Neòa diris al mi, ke mi donu ilin al vi. Gardu ilin. Adiaŭ, estu feliĉaj.
 
 Ni vizitis la novan tombon. Almenaŭ se tie florus ia floreto, sed nenio, nur tero, dura tero!
 
-Ni foriris. Mi forgesis Schilleron kaj kunportis la poemojn de Preôeren, kaj en ili, ĉi tiun tristan dianton.
+Ni foriris. Mi forgesis Schilleron kaj kunportis la poemojn de Preŝeren, kaj en ili, ĉi tiun tristan dianton.
 
 
-Forpasis jaroj kaj jaroj. Dio mia, kiel la mondo ŝanĝiĝis de tiam! Kiom da ĉagrenoj traflugis mian koron! Kiu fin-nombrus ilin? Sed ankoraŭ mi gardas la poemojn de Preôeren kaj la ŝrumpitan floreton de lia tombo. ĉio ŝanĝiĝis. Sed ni ne ŝanĝiĝis — mi kroato, Alberto sloveno, unu kaj la alia restis fidelaj al la slavismo. Mi destiniĝis al poezistoj, li defendas la nacion per prozo. Longe, longe estas de tiam, kaj ni ne vidis nin, sed la koroj batas egale, kiel tiam en la lunlumo sub la ombro, kiel tiam ĉe la poeta tombo, kiel tiam apud la akvofalo de Savica.
+Forpasis jaroj kaj jaroj. Dio mia, kiel la mondo ŝanĝiĝis de tiam! Kiom da ĉagrenoj traflugis mian koron! Kiu fin-nombrus ilin? Sed ankoraŭ mi gardas la poemojn de Preŝeren kaj la ŝrumpitan floreton de lia tombo. ĉio ŝanĝiĝis. Sed ni ne ŝanĝiĝis — mi kroato, Alberto sloveno, unu kaj la alia restis fidelaj al la slavismo. Mi destiniĝis al poezistoj, li defendas la nacion per prozo. Longe, longe estas de tiam, kaj ni ne vidis nin, sed la koroj batas egale, kiel tiam en la lunlumo sub la ombro, kiel tiam ĉe la poeta tombo, kiel tiam apud la akvofalo de Savica.
 
 Kaj vi rozoj, tie en Supra Karniolo, se vi floras sur la tombo de Neòa, alklinu la kapon en silenta nokta tempo,
 
 
-flustru al la junulino, kiu sub vi dormetas: ankoraŭ vivas tiu kroato, kiun vi kisis, ankoraŭ benas vian memorigon, ĉar vi konvertis lin al slavismo, ankoraŭ li gardas, kiel la Sanktan Skribon, la poemojn de Preôeren, kaj inter ili dormetas longe, longe, la dianto de la poeta tombo.
+flustru al la junulino, kiu sub vi dormetas: ankoraŭ vivas tiu kroato, kiun vi kisis, ankoraŭ benas vian memorigon, ĉar vi konvertis lin al slavismo, ankoraŭ li gardas, kiel la Sanktan Skribon, la poemojn de Preŝeren, kaj inter ili dormetas longe, longe, la dianto de la poeta tombo.
 
 *(Vijenac/Girlando/, 1878)*
 
 
 Pri la aŭtoro
 
-August Ôenoa (1838-1881) estas la centra persono de la kroatia literaturo en la 19-a jarcento, fondinto de kroatia romano, reforminto de teatro, poeto de Zagrebo kaj Kroatio, en plej bela etika senco. La patro de Ôenoa, Alois Schönoa, germanigita ĉe˛o, en 1830 venis kiel
+August Ŝenoa (1838-1881) estas la centra persono de la kroatia literaturo en la 19-a jarcento, fondinto de kroatia romano, reforminto de teatro, poeto de Zagrebo kaj Kroatio, en plej bela etika senco. La patro de Ŝenoa, Alois Schönoa, germanigita ĉeĥo, en 1830 venis kiel
 
 ”episkopa dolĉaĵisto” el Peŝto al Zagrebo, travivis tie pli ol duonan vivon kaj mortis (1878), neniel ellerninte la kroatan lingvon.
 
-Post la popollernejo, la patro sendas Ôenoan en 1849
+Post la popollernejo, la patro sendas Ŝenoan en 1849
 
 al Pécs, kie li finas nur la unuan klason de gimnazio.
 
-Konstatinte, ke la germanigo en Zagrebo profunde en-radikiĝis, la patro enskribis lin al la reĝima Supraurba gimnazio en Zagrebo. Tio okazis en la tempo de la absolutismo de Bach, la tempo de ĉesigo de la Kroatia par-lamento, ĉesigo de la memstareco de paro˛oj, la tempo dum kiu Kroatio rilate la juran sistemon estis tute ega-ligita kun la aŭstriaj landoj. En 1852 estis malpermesi-ta uzado de la kroata flago kaj la germana lingvo estis enkondukita en la oficejojn kaj lernejojn kiel oficiala. En 1854 August Ôenoa estis lernanto de la sesa klaso de gimnazio. La gimnazia direktoro estis germanemulo
+Konstatinte, ke la germanigo en Zagrebo profunde en-radikiĝis, la patro enskribis lin al la reĝima Supraurba gimnazio en Zagrebo. Tio okazis en la tempo de la absolutismo de Bach, la tempo de ĉesigo de la Kroatia par-lamento, ĉesigo de la memstareco de paroĥoj, la tempo dum kiu Kroatio rilate la juran sistemon estis tute ega-ligita kun la aŭstriaj landoj. En 1852 estis malpermesi-ta uzado de la kroata flago kaj la germana lingvo estis enkondukita en la oficejojn kaj lernejojn kiel oficiala. En 1854 August Ŝenoa estis lernanto de la sesa klaso de gimnazio. La gimnazia direktoro estis germanemulo
 
 
-Premrù, kiu per harfendado en la greka gramatiko restis daŭra nokta premsonĝo de Ôenoa. Kiam la germana fariĝis lerneja lingvo, Ôenoa dum longa tempo, estante plej dura kroato, rezistis respondadi germane (kvankam jam dum la infanaĝo li lernis ĝin pli bone ol la kroatan), sed kiam li devis cedi, proteste li komencis skribi sian familian nomon Schönoa kiel Ôenoa. Estis merito de liaj profesoroj de la ”iliria”, poste kroata lingvo, Adolf Veber Tkalâeviĝ, Antun Mihanoviĝ kaj Vjekoslav Babukiĝ, kaj de historio — Matija Mesiĝ. Krome, Ôenoa kiel gimnazi-ano iradis vizite al Ljudevit Gaj, dezirante legi kiel eble pli da kroataj verkistoj. La unua libro kiun Gaj al li montris, estis poemkolekto de Hanibal Luciĝ. Ili ĉiuj kune prezentis al li tion, kion la edukado en la familia aŭstri-igiteco de etburĝa tipo kaj germaniga gimnazio de Premrù rifuzis.
+Premrù, kiu per harfendado en la greka gramatiko restis daŭra nokta premsonĝo de Ŝenoa. Kiam la germana fariĝis lerneja lingvo, Ŝenoa dum longa tempo, estante plej dura kroato, rezistis respondadi germane (kvankam jam dum la infanaĝo li lernis ĝin pli bone ol la kroatan), sed kiam li devis cedi, proteste li komencis skribi sian familian nomon Schönoa kiel Ŝenoa. Estis merito de liaj profesoroj de la ”iliria”, poste kroata lingvo, Adolf Veber Tkalâeviĝ, Antun Mihanoviĝ kaj Vjekoslav Babukiĝ, kaj de historio — Matija Mesiĝ. Krome, Ŝenoa kiel gimnazi-ano iradis vizite al Ljudevit Gaj, dezirante legi kiel eble pli da kroataj verkistoj. La unua libro kiun Gaj al li montris, estis poemkolekto de Hanibal Luciĝ. Ili ĉiuj kune prezentis al li tion, kion la edukado en la familia aŭstri-igiteco de etburĝa tipo kaj germaniga gimnazio de Premrù rifuzis.
 
-”Regalis tiuj homoj nin per greka kaj latina gramati-koj, kiel fratino vulpino en la monto regalis onklon lu-pon, sed — tamen ni lernis estimi Leonidan, Epimini-nondan, Fabion, Demostenon, malestimi Efialt-on, Eshin-on; la registaro de Bach, tiu ŝparema apostolino de klasikeco, montris al ni konstitucion roman, liber-pensecon grekan, absolutismon persan. i instruis al ni ŝiri la orajn pomojn de la arbo de libereco.” (Portretoj: A. Ôenoa. pĝ. 50/51).
+”Regalis tiuj homoj nin per greka kaj latina gramati-koj, kiel fratino vulpino en la monto regalis onklon lu-pon, sed — tamen ni lernis estimi Leonidan, Epimini-nondan, Fabion, Demostenon, malestimi Efialt-on, Eshin-on; la registaro de Bach, tiu ŝparema apostolino de klasikeco, montris al ni konstitucion roman, liber-pensecon grekan, absolutismon persan. i instruis al ni ŝiri la orajn pomojn de la arbo de libereco.” (Portretoj: A. Ŝenoa. pĝ. 50/51).
 
 
 Per malproksimiĝo de la nuntempo al la fora estinteco ili allogis la atentemon ĝuste al ĉiuj malplenaĵoj kaj ne-regulaĵoj en ĝi. En atmosfero de perfortema reĝimo, la-tergio okupis kaj la kulturan kaj la politikan vivojn. Nenion oni verkis, pri politiko oni ne parolis en la socio plena da spionoj, kiam oni ”atentas pri ĉiu palpebrumo, pri ĉiu homspiro”. Kiam en 1860 per la ”oktobra diplo-mo” estis ĉesigita la absolutismo kaj al Kroatio redoni-ta la konstitucio, la politika vivo vekiĝis, post dek jaroj da rezistemo. Strossmayer, per siaspeca entuziasmo, fondis la ”Nacian partion” kaj la batalema Starâeviĝ
 
-”Partion de justeco”, dum Ôenoa per sia literatura akti-veco fariĝis siaspeca politikisto. Kiel teoriisto de literaturo li porbatalis la nacian kaj socian tendencojn en la literaturo, kaj kiel literaturisto, romanverkisto, rakonti-sto, poeto kaj felietonverkisto per rememorigo pri la kroatia pasinteco kaj per artisma pritrakto de la mo-derntempaj okazajoj li konstruis la bildon de Kroatio, kia ĝi estis kaj kian li deziris. Li rigardis ĝin en estonteco kiel spirite renovigitan kaj space unuigitan, sende-pendan, ekonomie evoluintan, klerigitan, progreseman Kroation.
+”Partion de justeco”, dum Ŝenoa per sia literatura akti-veco fariĝis siaspeca politikisto. Kiel teoriisto de literaturo li porbatalis la nacian kaj socian tendencojn en la literaturo, kaj kiel literaturisto, romanverkisto, rakonti-sto, poeto kaj felietonverkisto per rememorigo pri la kroatia pasinteco kaj per artisma pritrakto de la mo-derntempaj okazajoj li konstruis la bildon de Kroatio, kia ĝi estis kaj kian li deziris. Li rigardis ĝin en estonteco kiel spirite renovigitan kaj space unuigitan, sende-pendan, ekonomie evoluintan, klerigitan, progreseman Kroation.
 
-Ôenoa, pli ol iu ajn verkisto antaŭ kaj post li, estis kon-scia, ke kroatia verkisto, kiel interpretisto de eta kaj dum jarcentoj humiligita popolo, ne rajtas strebi nur la estetikan idealon, sed sian talenton devas subordigi al la politika kaj spirita bataloj de sia popolo.
+Ŝenoa, pli ol iu ajn verkisto antaŭ kaj post li, estis kon-scia, ke kroatia verkisto, kiel interpretisto de eta kaj dum jarcentoj humiligita popolo, ne rajtas strebi nur la estetikan idealon, sed sian talenton devas subordigi al la politika kaj spirita bataloj de sia popolo.
 
-Unu el la plej belaj rakontoj, kiu montras ĉiujn mal-fortecojn (kiuj ili ja ne estis, se ni konsideras la kompre-non de la literatura laboro far Ôenoa) kaj virtojn de Ôenoa, literaturisto, teoriulo kaj homo de sia tempo, estas la rakonto ”Dianto de la tombo de poeto”. Publikigita en
+Unu el la plej belaj rakontoj, kiu montras ĉiujn mal-fortecojn (kiuj ili ja ne estis, se ni konsideras la kompre-non de la literatura laboro far Ŝenoa) kaj virtojn de Ŝenoa, literaturisto, teoriulo kaj homo de sia tempo, estas la rakonto ”Dianto de la tombo de poeto”. Publikigita en
 
 ”Vijenac” (Girlando) en 1878, ĝi estas realigita kiel rememoro pri la lernejaj tagoj travivitaj en la tempo de la absolutismo de Bach.
 
-Post trapasita abiturienta ekzameno en 1857, Ôenoa, kredeble inspirita de la ” ’Poeziaĵoj’ de Preôeren kaj lia
+Post trapasita abiturienta ekzameno en 1857, Ŝenoa, kredeble inspirita de la ” ’Poeziaĵoj’ de Preŝeren kaj lia
 
-’Bapto ĉe Savica’ ” (M. Ôenoa: Mia patro) ekiris al Slovenio kun sia amiko Alfons Moôeta. La vojaĝo tra Slovenio, la restado en Breòice, Ljubljana kaj Kranj, amo al la slovena popolo kaj la konscio pri unueco, naskis la ideon por tiu rakonto, kaj la belaĵoj de Bled kaj Bohinj por la poemo ”Bohinja lago” (Folioj de nia monto, 1863).
+’Bapto ĉe Savica’ ” (M. Ŝenoa: Mia patro) ekiris al Slovenio kun sia amiko Alfons Moŝeta. La vojaĝo tra Slovenio, la restado en Breòice, Ljubljana kaj Kranj, amo al la slovena popolo kaj la konscio pri unueco, naskis la ideon por tiu rakonto, kaj la belaĵoj de Bled kaj Bohinj por la poemo ”Bohinja lago” (Folioj de nia monto, 1863).
 
 i estas ”rakonteto” pri lernantaj momentoj en la domo sub la ”dukapa nigra birdo” sur la Katerina placo, en atmosfero kiun estigas la kurbnaza direktoro, poeziaĵoj de Goethe, Schiller, Heine kaj la unua, malfeliĉa amo de la ”zagrebaj ŝvabetoj”. Tio estas momentoj de renkonto de la verkisto kun alia literaturo, nia, renkonto kun Gunduliĝ:
 
@@ -851,7 +844,7 @@ i estas ”rakonteto” pri lernantaj momentoj en la domo sub la ”dukapa nigra
 
 — duone savita, ĉar preskaŭ ĉiuj homoj ĉe ni pensis, ke ni definitive pereis.” (Kolektitaj verkoj, Rakontoj IV, Bi-noza, Zagrebo, 1932).
 
-En la ĉisupraj linioj ni rekonas kaj Veber Tkalâeviĝ kaj Premrù, kaj la veran okazintaĵon kiu al Ôenoa malfermis la okulojn:
+En la ĉisupraj linioj ni rekonas kaj Veber Tkalâeviĝ kaj Premrù, kaj la veran okazintaĵon kiu al Ŝenoa malfermis la okulojn:
 
 ”En la infanaĝo mi nenion sciis pri la kroata libro. Veninte el pure hungara lernejo en la zagreban gimnazion, mi miris nemalmulte, kiam al mi la kunlernantoj komencis rakonti pri malnovaj kroataj poetoj. Mi sidis tiam apud Vukiĝ . . . Tiu montris al mi iumatene dikan libron antaŭ kiu staris la bildo de bela homo kun longa peruko. Li estas nia poeto Gunduliĝ, kaj tio estas lia poemo ”Osman”. Kion mi sciis pri Gunduliĝ, kion pri ”Osman”! Mi ekis legi la unuajn versojn: ”Ho, al kio vi dan-kis, vanta homa orgojlo”. Tre malmulte mi komprenis.
 
@@ -859,13 +852,13 @@ Kredu, en la animo mi hontis pro mia nescio. is tiam mi konis nur Schiller-on, B
 
 43-46).
 
-La vojaĝo kun Albert al Slovenio, al liaj parencoj, devis esti medikamento al la vundita koro de Albert, sed ĝi fariĝis nacia renesanco. Albert, kamarado de la rakonti-sto el gimnazio, ”burokrata infano”, bildo de la stato de nacia spirito en la tempo de Ôenoa, sennaciigita sloveno en kies domo oni nur ”kun la servistino gepatralin-gve”, ”cetere en la oficiala” lingvo parolis. La ”matoŝeca”
+La vojaĝo kun Albert al Slovenio, al liaj parencoj, devis esti medikamento al la vundita koro de Albert, sed ĝi fariĝis nacia renesanco. Albert, kamarado de la rakonti-sto el gimnazio, ”burokrata infano”, bildo de la stato de nacia spirito en la tempo de Ŝenoa, sennaciigita sloveno en kies domo oni nur ”kun la servistino gepatralin-gve”, ”cetere en la oficiala” lingvo parolis. La ”matoŝeca”
 
-promeno tra Slovenio, renkonto kun la germanaj burokrataj societoj, la beleco de Slovenio kaj la belaĵoj kaj senkulpeco, sincereco kaj nemalboneco de la juna slovenino Neòa, la poeziaĵoj de France Preôeren kaj lia tombo, estas la ligo inter la pasinteco kaj estonteco, la nacia radiko kaj sennaciigita unuopulo, ili fortiĝas kaj la juna Alberto ĝisvivis sian originon. La tragika vivo de Preôeren saturita per malĝojo kaj malkontenteco pro la sennaciigo de la slovena popolo, fortigas la denove naskitan konscion de Alberto, ke li estas kranjano, sloveno, kaj ke li restos fidela al sia gento.
+promeno tra Slovenio, renkonto kun la germanaj burokrataj societoj, la beleco de Slovenio kaj la belaĵoj kaj senkulpeco, sincereco kaj nemalboneco de la juna slovenino Neòa, la poeziaĵoj de France Preŝeren kaj lia tombo, estas la ligo inter la pasinteco kaj estonteco, la nacia radiko kaj sennaciigita unuopulo, ili fortiĝas kaj la juna Alberto ĝisvivis sian originon. La tragika vivo de Preŝeren saturita per malĝojo kaj malkontenteco pro la sennaciigo de la slovena popolo, fortigas la denove naskitan konscion de Alberto, ke li estas kranjano, sloveno, kaj ke li restos fidela al sia gento.
 
-ĉi tiu romantika patriote-ama rakonto, kortuŝa rakonto pri amo al la popolo, nacia lingvo kaj tradicio, prezentas Ôenoan kiel poeton de sia popolo por la popolo mem.
+ĉi tiu romantika patriote-ama rakonto, kortuŝa rakonto pri amo al la popolo, nacia lingvo kaj tradicio, prezentas Ŝenoan kiel poeton de sia popolo por la popolo mem.
 
-*prof. Marija Jurôe*
+*prof. Marija Jurŝe*
 
 *Tradukis: Josip Pleadin*
 

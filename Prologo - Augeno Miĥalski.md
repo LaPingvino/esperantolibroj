@@ -1,4 +1,4 @@
-Eŭgeno Miąlski
+Eŭgeno Miĥlski
 
 Prologo
 
@@ -8,7 +8,7 @@ Originalaj poemoj
 PROLOGO
 
 
-Eŭgeno Miąlski
+Eŭgeno Miĥlski
 
 
 Originalaj poemoj 1918–1928
@@ -20,7 +20,7 @@ Al Vi, nekaptebla ”os”,
 
 neniam kaj ĉiam as’anta,
 
-mi sendas poemojn de pensoj-ąos’
+mi sendas poemojn de pensoj-ĥos’
 
 el mia menso serĉanta.
 
@@ -28,7 +28,7 @@ el mia menso serĉanta.
 
 tri elementoj de Tuto —
 
-finito, vivato,ąos’ —
+finito, vivato,ĥos’ —
 
 problemo de Absoluto.
 
@@ -84,7 +84,7 @@ sur la vojo al plena libero.
 
 tri elementoj de l’Tuto,
 
-finito, vivato,ąos’, —
+finito, vivato,ĥos’, —
 
 problemo de Absoluto.
 
@@ -250,7 +250,7 @@ amo, naturo, socio,
 
 eĉ bruto.
 
-Krei en sonoj —ąmeleonoj,
+Krei en sonoj —ĥmeleonoj,
 
 sunoradioj — varioj.
 
@@ -383,7 +383,7 @@ Amo de l’universeca koro
 
 en kristalo de l’penetra penso
 
-brilnuancas en bukedo-˛oro,
+brilnuancas en bukedo-ĥoro,
 
 sonparfumas en versaĵ-incenso,
 
@@ -505,7 +505,7 @@ El kaĝo de l’tagvica trivialo
 
 mi celas al mistera transo,
 
-mi — Don Ki˛ot naivkristala —,
+mi — Don Kiĥot naivkristala —,
 
 por esti for de Sanĉo-Panso.
 
@@ -951,7 +951,7 @@ aeron … Premite mi spiras …
 
 Mi ribela Liberon deziras.
 
-˘arkov,
+Ĥarkov,
 
 
 V
@@ -1011,7 +1011,7 @@ kie miozotas memor’,
 
 jen eksonis uverturo
 
-de l’rekviema ˛or’.
+de l’rekviema ĥor’.
 
 Kaj la gastoj toastis Eternon,
 
@@ -1034,7 +1034,7 @@ de violon’,
 
 sed la arĉo krevis en kreo,
 
-eę mortis lasta son’ —
+eĥ mortis lasta son’ —
 
 Pereo.
 
@@ -1211,9 +1211,9 @@ Tra vi mi vidas nigron de abismo, Tra vi mi vidas blankon de ĉiel.”
 
 N. NEKRASOV.
 
-La vivo estas varia. i kieląmeleono jen tiel kolorbri-las, jen tute alian brilon disradias.
+La vivo estas varia. i kielĥmeleono jen tiel kolorbri-las, jen tute alian brilon disradias.
 
-Kaj, ĉar la kor’ de poeto estas de l’vivo spegulo, evi-dentas, ke ĝi ankaŭąmeleonas, varias en multefacetaj kristaloj de l’verso, trile nuancas, najtingalon simile; ravas la muzikeman aŭdivon per torente-rapida tonaro, son-imitas la naturon, sian patrinon, aspiras al ĝi kaj nure el ĝi ĉerpas forton por plua batado …
+Kaj, ĉar la kor’ de poeto estas de l’vivo spegulo, evi-dentas, ke ĝi ankaŭĥmeleonas, varias en multefacetaj kristaloj de l’verso, trile nuancas, najtingalon simile; ravas la muzikeman aŭdivon per torente-rapida tonaro, son-imitas la naturon, sian patrinon, aspiras al ĝi kaj nure el ĝi ĉerpas forton por plua batado …
 
 Sed iufoje, kelkiam, venas tro pezaj minutoj. ĉielo de l’vivo tegiĝas je nigraj teruraj nubegoj; tondras kaj fulmas; fulmeroj rapidaj, kiel korbatoj timigitaj, subite por ioma tempero ekbrilas kaj montras inversan bildon de l’vivo; ili montras profundajn abismojn de l’subkonscio, kie vane-vane baraktas la menso, celante ilin forlasi…
 
@@ -1223,7 +1223,7 @@ Ankaŭ al tiu mallumo kun fulmeroj kaj tondroj donas lokon en si la timigite ang
 
 Kaj tiuj diversespecaj fenomenoj, ofte tute nerimarke-blaj al la simpla koro, rapide alternas en kor’ de poeto, stampolasante en ĝi la postesonojn …
 
-La poeta kor’, malgraŭ sia amplekso, povas tamen ne ĉiujn sonsignojn enhavi; kaj ĝi unue pro sia komunikiĝemo, due pro simpla bezono partumi ĉion inter ĉiuj, ĉion donitan, fokusitan de l’naturo en unu koro — ha-vigi al ĉiuj, al vasta rondo, la kor’ de poeto eldiras tiujn postesignojn-impresojn, eldiras en gamoj de sonoj-vor-toj, proksimum-ĝuste esprimantaj esprimendon de l’ko-ro; ilin eldiras tiel, kiel ili venas en la koron, t.e. varie, ąmeleone, fragmente, abrupte aŭ konsekvence.
+La poeta kor’, malgraŭ sia amplekso, povas tamen ne ĉiujn sonsignojn enhavi; kaj ĝi unue pro sia komunikiĝemo, due pro simpla bezono partumi ĉion inter ĉiuj, ĉion donitan, fokusitan de l’naturo en unu koro — ha-vigi al ĉiuj, al vasta rondo, la kor’ de poeto eldiras tiujn postesignojn-impresojn, eldiras en gamoj de sonoj-vor-toj, proksimum-ĝuste esprimantaj esprimendon de l’ko-ro; ilin eldiras tiel, kiel ili venas en la koron, t.e. varie, ĥmeleone, fragmente, abrupte aŭ konsekvence.
 
 Tial ankaŭ en poemoj ”Ajno”, ”Papilio” kaj ”Printempaĵoj”1 vi vidos tre akrajn ŝanĝojn de l’ritmo, ĉar same akre abruptas, nuancas la pensoj, ĵetataj nervece de l’ideo, sub kiu zigzage-tremas la grundo, ĝin produktanta.
 
@@ -1736,7 +1736,7 @@ Lasis mi komforton litan, ŝin rigardis, la amitan:
 
 ”Estas nur prostituino — de la vivo ĵetfilino!
 
-ŝajno estas de la vero, nekapteblo kaj ˛imero!”
+ŝajno estas de la vero, nekapteblo kaj ĥimero!”
 
 Kie estas land’ — lazuro?
 
@@ -2038,7 +2038,7 @@ eterna poezi’,
 
 eterna junlibero!”
 
-˘arkov, 10 .
+Ĥarkov, 10 .
 
 
 Printempaĵoj
@@ -2152,7 +2152,7 @@ kaj al ĝi ŝajnas jam plendi: ”miaŭ’, miaŭ’ ….”
 
 Pasos amtempo simile al mára ond’, venos kruela kun am’ adiaŭ’…
 
-Koro tremetas, kaj eąs amár-respond’:
+Koro tremetas, kaj eĥs amár-respond’:
 
 ”Miaŭ’, miaŭ’, miaŭ’…”
 
@@ -2273,7 +2273,7 @@ kun varma, kun freŝa la kor’;
 
 fluos ni fortaj kaj kunaj,
 
-la sunon kantante en ˛or’.
+la sunon kantante en ĥor’.
 
 ”Suno hela, suno varma,
 

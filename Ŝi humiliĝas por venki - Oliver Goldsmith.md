@@ -338,7 +338,7 @@ Taŭgas ne la latina vortaro —
 
 Vi, naivega domkolombaro!
 
-˘ORO
+ĤORO
 
 Tolderol — derol,
 
@@ -353,7 +353,7 @@ Sed al li se vi alportos pencojn Por ke tiel sobriĝu la homaro, Dio klarigu via
 
 Ho naivega, domkolombaro?
 
-˘ORO
+ĤORO
 
 Tolderol — derol,
 
@@ -372,7 +372,7 @@ Tamen, el ĉiu la birdamaso,
 
 ĉiam ”La Tri Kolomboj” prosperu,
 
-˘ORO
+ĤORO
 
 Tolderol — derol,
 
@@ -848,7 +848,7 @@ Neniel. Antaŭe, mi ĉagreniĝis pri la eraroj de la registaro kiel la aliaj, se
 Tial, per manĝado supre kaj trinkado malsupre, dum vi ricevas viajn amikojn interne kaj ilin amuzas ekstere, vi bone, plezu-re kaj ageme vivas.
 
 
-Certe, mi multe klopodas ĉirkaŭe. La duonan parton de la paroąj disputoj mi pa-cigas en tiu ĉi saloneto.
+Certe, mi multe klopodas ĉirkaŭe. La duonan parton de la paroĥj disputoj mi pa-cigas en tiu ĉi saloneto.
 
 
 (post tr) Kaj vi posedas argumenton en tio pokalo, maljuna sinjoro, pli bonan ol ian ajn en juĝejo.
@@ -1611,7 +1611,7 @@ Malaperu! ŝi venas, kaj jam eltrovis, ke la nest oja ne estas tie. (foriras fra
 
 (venas sinjorino Hardcastle)
 
-S-INO HARDCASTLE ˘aoso! ŝtelistoj! Rabado! Ni estas rabegi-taj, ruinigitaj, domperdintaj! Senigitaj!
+S-INO HARDCASTLE Ĥaoso! ŝtelistoj! Rabado! Ni estas rabegi-taj, ruinigitaj, domperdintaj! Senigitaj!
 
 
 Kio okazis? Kio estas, patrinjo? Mi fidas, ke neniu malbonaĵo okazis por iu el la bona familio!
@@ -2798,7 +2798,7 @@ S-INO HARDCASTLE Jes, vere, mi memoros la trinkejon tiel longe kiel mi vivos. Mi
 (al Tony) Al vi do mi ŝuldas ĉiujn tiujn mi-zerojn, malgracia maltaŭgulo! Mi instruos al vi tiel trouzi la indulgon de via patrino.
 
 
-Je Dio, patrino, ĉiuj paroąnoj diras, ke vi min malbonigis, de mia knabeco; nun vi rikoltas la fruktojn de via agado kun mi.
+Je Dio, patrino, ĉiuj paroĥnoj diras, ke vi min malbonigis, de mia knabeco; nun vi rikoltas la fruktojn de via agado kun mi.
 
 S-INO HARDCASTLE Mi tuj remalbonigos vin, mi certigas.
 
@@ -3032,7 +3032,7 @@ Mi scias, ke vi lin ŝatas, kaj certigas, ke li vin amas, kaj nepre vi devas hav
 
 (kunigante iliajn manojn) Kaj mi ankaŭ je-sas tion. Kaj, sinjoro Marlow, se ŝi fariĝos same bona kiel edzino kiel ŝi ĉiam estis kiel filino, mi ne kredas, ke vi iam pentos pri la kontrakto. Nun! al la noktomanĝo!
 
-Morgaŭ ni kolektos ĉiujn la malriĉajn pa-roąnojn, kaj kronos la erarojn de la nokto per gaja matenfesto. Prenu ŝin, karulo, kaj, ĉar vi eraris pri la amatino, mi tre kore deziras, ke vi neniam eraru pri la edzino.
+Morgaŭ ni kolektos ĉiujn la malriĉajn pa-roĥnojn, kaj kronos la erarojn de la nokto per gaja matenfesto. Prenu ŝin, karulo, kaj, ĉar vi eraris pri la amatino, mi tre kore deziras, ke vi neniam eraru pri la edzino.
 
 
 www.omnibus.se/

@@ -28,9 +28,7 @@ Tamen, klarvidantaj personoj eĉ en tiu periodo tuj post la Dua
 
 Mondmilito jam komencis pripensadi, ke la sociaj tendencoj en Usono
 
-moviĝas, nerapide sed certe, en la direkto de la socia sistemo de Sovet-
-
-Unio. Sekvante tiun premison, en 1984 ni trovas la tutan mondon
+moviĝas, nerapide sed certe, en la direkto de la socia sistemo de SovetUnio. Sekvante tiun premison, en 1984 ni trovas la tutan mondon
 
 dividita en tri supernaciojn, konstante militantajn inter si; la sociaj
 
@@ -4195,9 +4193,7 @@ Winston demandetis al si, al kiu jarcento apartenis la preĝejo. Ĉiam
 
 estis malfacile taksi la aĝon de konstruaĵo en Londono. Ĉion gravan kaj
 
-imponan, se relative novaspektan, oni aŭtomate pretendis kiel post-
-
-Revolucian konstruaĵon; kaj ĉio evidente malpli nova estis atribuita al iu neklara periodo nomita la Mezepoko. La jarcentoj da kapitalismo, laŭ
+imponan, se relative novaspektan, oni aŭtomate pretendis kiel postRevolucian konstruaĵon; kaj ĉio evidente malpli nova estis atribuita al iu neklara periodo nomita la Mezepoko. La jarcentoj da kapitalismo, laŭ
 
 onia pretendo, produktis nenion valoran. Oni ne povus lerni pli da
 

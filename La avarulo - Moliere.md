@@ -1416,7 +1416,7 @@ vi: ŝi havas teruran antipation por ĉiuj junuloj kaj amas nur maljunulojn.
 ĉu ŝi?
 
 
-Jes, ßi! Mi volus, ke vi estu aŭdinta ŝin paroli pri tio. ŝi tute ne povas elporti la vidon de junulo, ŝi diras, ke ŝi neniam estas pli kontenta, ol kiam ŝi povas vidi belan malju-nulon kun majesta barbo. La plej maljunaj estas la plej ĉarmaj por ŝi, kaj mi vin avertas, ke vi ne ŝajnigu vin pli juna ol vi estas.
+Jes, ŝi! Mi volus, ke vi estu aŭdinta ŝin paroli pri tio. ŝi tute ne povas elporti la vidon de junulo, ŝi diras, ke ŝi neniam estas pli kontenta, ol kiam ŝi povas vidi belan malju-nulon kun majesta barbo. La plej maljunaj estas la plej ĉarmaj por ŝi, kaj mi vin avertas, ke vi ne ŝajnigu vin pli juna ol vi estas.
 
 ŝi volas, ke oni estu almenaŭ sesdekjara, kaj antaŭ malpli ol kvar monatoj, kiam ŝi estis tuj edziniĝonta, ŝi subite rompis la edziĝon, ĉar montriĝis, ke ŝia amanto estas nur kvindeksesjara, kaj ne prenis okulvitrojn por subskribi la kontrakton.
 
@@ -2017,7 +2017,7 @@ Estas vere, fraŭlino, ke mia patro ne povus fari pli belan elekton, kaj ke esta
 duonpatrino. La gratuldiro, mi konfesas, estas iom tro malfacila por mi, kaj tio ĉi estas titolo, kiun mi ne deziras al vi. Mian paroladon kelkaj personoj eble trovos malĝentila, sed mi estas certa, ke vi ĝm-prenos, kiel estas konvene; ĉar tio ĉi estas edziĝo, al kiu vi pensas ja, ke mi estas malinklina, kaj, sciante, kiu mi estas, vi ankaŭ scias, kiel forte ĝi malhelpas miajn projek-tojn kaj vi fine permesos al mi diri, kun la permeso de mia patro, ke se tio ĉi depen-dus de mi, ne efektiviĝus tiu edziĝo.
 
 
-Jen estas tre aroganta komplimento! Bela konfeso por fari al ßi!
+Jen estas tre aroganta komplimento! Bela konfeso por fari al ŝi!
 
 
 Kiel respondo, mi devas diri al vi, ke niaj si-tuacioj estas tre similaj. Se vi sentas vin malinklina ricevi min kiel vian duonpatri-non, mi sendube ne pli inklinas havi vin kiel duonfilon. Ne pensu, mi petas, ke mi mem penas fari al vi tiun malĝojon. Mi tre bedaŭrus kaŭzi al vi malplezuron; kaj mi ĵuras, ke mi ne konsentos je tiu ĉi edziniĝo, kiu vin ĉagrenas, se al ĝi ne devigus min nekontraŭstarebla potenco.

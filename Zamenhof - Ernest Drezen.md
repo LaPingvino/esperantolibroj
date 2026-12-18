@@ -52,7 +52,7 @@ Mortis Marko Zamenhof 70 jaraĝa en la 1907, havante titolon ”ŝtatkonsilisto�
 
 Detalajn informojn pri Zamenhofa junaĝo oni povas ricevi
 
-el la citita verko de E. Privat ”Vivo de Zamenhof”, kies aŭtoro estis allasita al la familiaj ar˛ivoj de Zamenhof.
+el la citita verko de E. Privat ”Vivo de Zamenhof”, kies aŭtoro estis allasita al la familiaj arĥivoj de Zamenhof.
 
 Patro de Zamenhof estis laŭ ĉiuj atestoj — severa homo,
 
@@ -415,14 +415,9 @@ Tolstoj faris energian alvokon por reveno al la natura vivo, por detruo de la nu
 
 Tolstoj venis ĝis la finaj logikaj konkludoj. Li skribis: ”la homoj ne havas rajton profiti ne nur la fervojojn, vaporon, elektron, telefonon, fotografion, la senfadenan telegrafon, sed eĉ la simplan preparadon de la fero kaj de la ŝtalo, ĉar ĉiuj ĉi perfektigoj kaj inventoj estas uzataj nur por starigo de la pasi-oj, por ĝuoj, diboĉado kaj ekstermado de homoj”.2
 
-Tolstoj esprimis esence reakcian ideologion de la socio-
-
+Tolstoj esprimis esence reakcian ideologion de la socioklasoj terkulturistaj, kiujn la rapida evoluo de nuntempaj produktad-rimedoj ĵetas en seneliran, ĉiam pli progresantan mi-zeron kaj malesperon.
 1 E. Privat, «Vivo de Zamenhof», London, 1920, p. 88.
-
 2 EI la verko «Kredu vin mem». en Esp.: L. N. Tolstoj «Pri la perforto, milito kaj revolucio». Sofio 1928 p. 12.
-
-
-klasoj terkulturistaj, kiujn la rapida evoluo de nuntempaj produktad-rimedoj ĵetas en seneliran, ĉiam pli progresantan mi-zeron kaj malesperon.
 
 Zamenhof restis ĉe mezaj pozicioj. Al finaj konkludoj logikaj li ne venis kaj ne povis veni. Plena akcepto de tolstojanismo ja farus tute ne necesa, tute senutila tutan bataladon de Zamenhof por la lingvo komuna. La mezaj pozicioj de Zamenhof restis tiuj de la urba etburĝaro, ne vidanta revenon al mastrummetodoj de antaŭindustria epoko, sed samtempe
 
@@ -620,7 +615,7 @@ Li ekkomprenis certegradan klasan karakteron de la estonta lingvo internacia kaj
 
 Komence li volis krei mallongajn elparoleblajn literkuniĝojn: ab, aba, aca, ada…. al kiuj li volis doni rolon de la vortoj en nova lingvo. Antaŭ unu jarcento la samajn ideojn esprimis unu el la pioniroj de la mondlingvo J. P. de Ria3.
 
-Rusaj vortoj ”ŝvejcarskaja” kaj ”parikmaęrskaja” kaŭzis,
+Rusaj vortoj ”ŝvejcarskaja” kaj ”parikmaĥrskaja” kaŭzis,
 
 ke Zamenhof ekkomprenis la rolon simpligan de prefiksoj kaj sufiksoj, kiuj malampleksigas la fundamentan vortaron de la lingvo.
 
@@ -732,16 +727,10 @@ Zamenhof interalie sukcesis tre praktike solvi la problemon pri facileco kaj tuj
 
 Ekster la facila kaj simpla gramatiko — Zamenhof enkondukis ankoraŭ unu pluan novaĵon. En la unua lernolibro li skribis: ”Mi enkondukis plenan dismembrigon de la elemen-taj konceptoj (ideoj), kiuj estas esprimataj per memstaraj vortoj. La tuta lingvo konsistas ne el gramatike ŝanĝataj formoj de diversaj vortoj, sed el vortoj neŝanĝeblaj”.3
 
-Per tiu dismembrigo de la lingvoelementoj Zamenhof do-
-
+Per tiu dismembrigo de la lingvoelementoj Zamenhof donis al nova lingvo karakteron aglutinan. Tamen li nenie uzis tiun terminon kaj, ne estante filologo, eble eĉ ne ĝuste prezentis al si la aglutinan karakteron de la tatar-turkaj lingvoj.
 1 ”Aldono al la dua libro de la Lingvo lnternacia”, Varsovio 1888, p. 3.
-
 2 ”Fundamenta Krestomatio”, p. 286.
-
 3 Zamenhofan iom arkaikan tradukon de tiu frazo vidu en ”Fundamenta Krestomatio”, p. 248.
-
-
-nis al nova lingvo karakteron aglutinan. Tamen li nenie uzis tiun terminon kaj, ne estante filologo, eble eĉ ne ĝuste prezentis al si la aglutinan karakteron de la tatar-turkaj lingvoj.
 
 Tiu speciala karaktero de esperanto, faciliganta ĝian studon kaj uzon, estis multe pli malfrue konstatita de la akade-miano N. J. Marr — aŭtoro de tiel nomata jafetida lingvoteorio.
 
@@ -1058,10 +1047,7 @@ Kiel ĉefan sian taskon praktikan li konsideris — venki indiferentecon de la m
 
 Sed en tiu sia provo Zamenhof malsukcesis.
 
-Jam post unu jaro Zamenhof fakte lasis la esperon f-
-
-
-Li mem montris modelon por tia senpere praktika agado
+Jam post unu jaro Zamenhof fakte lasis la esperon fLi mem montris modelon por tia senpere praktika agado
 
 kaj propagando. Lingvo-projekto de Zamenhof estis unua,
 
@@ -1073,12 +1059,8 @@ kaj kresko de la esperantistaro
 
 Tiel agante — Zamenhof sukcesis praktike rapidigi la ĉiam pli kreskantan publikan uzadon de la lingvo. Li bone komprenis gravecon de tiu punkto. uste tial duoble pravis liaj vortoj suprecititaj pri la entrepreno de Amerika filozofia societo, kiel tiu de ”teoriistoj”. Li komprenis, ke la sukceso de lia lingvo estis speciale ŝuldata al tiu adeptaro, kiu partoprenis en la komenca uzado kaj pliriĉigado de la lingvo.
 
-Tiurilate la tiel nomata interna ideo de esperantismo faris al la lingvo grandan kaj gravan servon. i grupigis ĉirkaŭ Zamenhof aron da personoj — samideaj. Kun tiuj personoj Za-
-
+Tiurilate la tiel nomata interna ideo de esperantismo faris al la lingvo grandan kaj gravan servon. i grupigis ĉirkaŭ Zamenhof aron da personoj — samideaj. Kun tiuj personoj Zamenhof havis ne nur komunan lingvon, sed ankaŭ la samajn
 1 D-ro Esperanto, ”Dua libro de l’Lingvo Internacia”, Varsovio 1888, p. 14.
-
-
-menhof havis ne nur komunan lingvon, sed ankaŭ la samajn
 
 aspirojn. La unuaj verkoj literaturaj en esperanto, la unuaj esperantaj poemoj entuziastaj pri paco kaj amo inter nacioj
 

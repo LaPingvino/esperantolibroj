@@ -78,11 +78,11 @@ Alta maljunulo, ege maldika kun malviglaj ursaj movoj, sulka vizaĝo kaj grizaj 
 Kiam la maljunulo finis paroli, mateniĝis. Tio, kion ili diris, troviĝas en ĉi tiu libro.
 
 
-Nun du rimarkoj. ĉi tiu rakonto ŝajnos al la leganto akre kontrasta al la pitoreska bildo pri Suditalio, kia la literaturo ĝin ofte prezentas. Estas konate, ke en libroj Suditalio estas benita kaj belega tero, kie la kamparanoj iras al la laboro kantante en ˛oro pro ĝojo, al kio ˛ore respondas la vilaĝaninoj vestitaj de belegaj tradiciaj vestoj, dum en apuda arbaro trilas najtingaloj.
+Nun du rimarkoj. ĉi tiu rakonto ŝajnos al la leganto akre kontrasta al la pitoreska bildo pri Suditalio, kia la literaturo ĝin ofte prezentas. Estas konate, ke en libroj Suditalio estas benita kaj belega tero, kie la kamparanoj iras al la laboro kantante en ĥoro pro ĝojo, al kio ĥore respondas la vilaĝaninoj vestitaj de belegaj tradiciaj vestoj, dum en apuda arbaro trilas najtingaloj.
 
 Sed, ho ve! . . . en Fontamara ĉi tio neniam okazis.
 
-Kiu serĉos en la rakonto ian folkloron, estos seniluziigita. Li ne trovos eĉ unu vorton pri la vestmaniero de la fontamaranoj, nek unu solan vorton en dialekto. En Fontamara ne ekzistas arbaro! La montoj estas sekaj kaj nefekundaj, kiel la plej granda parto de Apeninoj*. Bir-doj estas malmultaj. Ne estas najtingalo; en la dialekto eĉ ne ekzistas vorto por ĝi. La kamparanoj ne kantas, nek ˛ore, nek solaj, ankaŭ ne, kiam ili estas ebriaj, do, des malpli, kiam ili iras al la laboro. Anstataŭ kanti, ili blasfemas. Por esprimi grandan emocion, ĝojegon aŭ malpacon, ili blasfemas. Sed ankaŭ en la blasfemado ili ne havas fantazion, fantazion ekzemple de la florenca-noj; la fontamaranoj elektas ĉiam inter du aŭ tri sanktuloj, konataj de ili, kaj ĉi tiujn misuzas ĉiam per la samaj vortoj.
+Kiu serĉos en la rakonto ian folkloron, estos seniluziigita. Li ne trovos eĉ unu vorton pri la vestmaniero de la fontamaranoj, nek unu solan vorton en dialekto. En Fontamara ne ekzistas arbaro! La montoj estas sekaj kaj nefekundaj, kiel la plej granda parto de Apeninoj*. Bir-doj estas malmultaj. Ne estas najtingalo; en la dialekto eĉ ne ekzistas vorto por ĝi. La kamparanoj ne kantas, nek ĥore, nek solaj, ankaŭ ne, kiam ili estas ebriaj, do, des malpli, kiam ili iras al la laboro. Anstataŭ kanti, ili blasfemas. Por esprimi grandan emocion, ĝojegon aŭ malpacon, ili blasfemas. Sed ankaŭ en la blasfemado ili ne havas fantazion, fantazion ekzemple de la florenca-noj; la fontamaranoj elektas ĉiam inter du aŭ tri sanktuloj, konataj de ili, kaj ĉi tiujn misuzas ĉiam per la samaj vortoj.
 
 La nura persono, kiu kantis en Fontamara dum mia junaĝo, estis iu ŝuisto. Li kantis nur unu kanzonon, kiu
 
@@ -368,7 +368,7 @@ Zompa pacience respondis por trankviligi lin.
 
 Ne eblas. ĉiutage okazaĵoj ŝanĝiĝas. Kiu ordonas, estas ĉiam la sama. La aŭtoritatuloj estas ĉiam la samaj. Kelkfoje nomo ŝanĝiĝas, sed ĉio restas sama. . ..”
 
-”Kaj la hierar˛io?” demandis la urbano, kiu evidente estis ĝia adepto. Sed tiam mi ankoraŭ ne sciis, kion signifas tiu vorto. La urbano devis ripeti ĝin plurfoje per aliaj vortoj. Kaj Michele respondis al li:
+”Kaj la hierarĥio?” demandis la urbano, kiu evidente estis ĝia adepto. Sed tiam mi ankoraŭ ne sciis, kion signifas tiu vorto. La urbano devis ripeti ĝin plurfoje per aliaj vortoj. Kaj Michele respondis al li:
 
 ”Antaŭ ĉio estas Dio, estro de la ĉielo.
 
@@ -1499,7 +1499,7 @@ Aro da sekaj eksplodoj, sekvataj de tintado, kiun kaŭzis falanta vitro de la pr
 
 ”Estas milito,” ripetis General, ”milito! Nur Dio scias, kial estas milito . . .”
 
-”Se estas milito, ni diru la litanion de la milito,” proponis Teofilo la sakristiano kaj ekkantis: Regina Pacis, ora pro nobis, sed dua salvo truis la preĝejan fasadon kaj kovris nin per kalko. ĉio, kio okazis, estis tute sensenca. ĉu milito? Sed kial milito? Giuditta Scarpone ekhavis atakon de ˛oreo. Ni staris ĉirkaŭ ŝi kiel freneziĝintaj kaproj.
+”Se estas milito, ni diru la litanion de la milito,” proponis Teofilo la sakristiano kaj ekkantis: Regina Pacis, ora pro nobis, sed dua salvo truis la preĝejan fasadon kaj kovris nin per kalko. ĉio, kio okazis, estis tute sensenca. ĉu milito? Sed kial milito? Giuditta Scarpone ekhavis atakon de ĥoreo. Ni staris ĉirkaŭ ŝi kiel freneziĝintaj kaproj.
 
 ĉiuj kriis sensencaĵojn. Nur General Baldissera senemo-cie ripetis:
 
@@ -1531,11 +1531,11 @@ Granda nombro da homoj, armitaj per pafiloj, mal-supreniris de la veturiloj. Gru
 
 Malsupre la loĝantoj jam finis la litaniojn de la milito kaj komencis tiujn de la ekzercado: Propitius esto, parce nobis, Domino, Propitius esto, exaudi nos, Domine.
 
-Teofilo la sakristiano diris la alvokon kaj la aliaj ˛ore respondis: Libera nos, Domine. Ankaŭ Elvira kaj mi ekgenuis en la sonorilejo, flustre respondante: Libera nos, Domine. Neniu sciis, kio estas okazonta. Teofilo diris ĉiujn ajn malbonojn kaj post ĉiu ni aldonis: Libera nos, Domine.
+Teofilo la sakristiano diris la alvokon kaj la aliaj ĥore respondis: Libera nos, Domine. Ankaŭ Elvira kaj mi ekgenuis en la sonorilejo, flustre respondante: Libera nos, Domine. Neniu sciis, kio estas okazonta. Teofilo diris ĉiujn ajn malbonojn kaj post ĉiu ni aldonis: Libera nos, Domine.
 
 Ab ogni malo, libera nos, Domine, Ab ogni peccato, libera nos, Domine, Ab ira tua, libera nos, Domine, A subitanea et improvisa morte, libera nos, Domine, A spiritu fornicationis, libera nos, Domine.
 
-Teofilo jam diris la preĝojn kontraŭ ˛olero, malsato kaj milito, kiam la kolono disiĝis sur la placeto, hurlan-te kaj svingante la pafilojn en la aero. Ilia granda nombro timigis nin. Instinkte Elvira kaj mi kaŝis nin en an-gulon de la sonorilejo tiel, ke ni povis vidi, ne vidate.
+Teofilo jam diris la preĝojn kontraŭ ĥolero, malsato kaj milito, kiam la kolono disiĝis sur la placeto, hurlan-te kaj svingante la pafilojn en la aero. Ilia granda nombro timigis nin. Instinkte Elvira kaj mi kaŝis nin en an-gulon de la sonorilejo tiel, ke ni povis vidi, ne vidate.
 
 Ni taksis la nombron de la armitoj je proksimume ducent. La pli granda parto havis ponardon en la zono. ĉiuj surhavis nigran ĉemizon. Ni rekonis nur la kamparan gvardianon kaj la ĉefterlaboriston Filippo il Bello, sed
 
@@ -1993,12 +1993,8 @@ Do antaŭ tridek kvin jaroj, Peppino Goriano foriris al Romo por serĉi fortunon
 
 Ni konfirmis la diron de Marietta kaj la profeto silentis konfuzita kaj embarasita. Post longa paŭzo li plu profetis la vivon de Peppino Goriano.
 
-”Li kalkulis ekhavi fortunon post kelke da jaroj. En Romo li tuj trovis okupon kiel kuireja servisto ĉe la fondaĵo ”Fate-bene-fratelli,” sed ne riĉiĝis tie. Li laboris ĉiutage dum dek kvar horoj kaj ricevis manĝon kaj dorme-jon, sed ne trn. La pastroj de la fondaĵo opiniis, ke vino humiligas la homon kaj ili ne volis, ke iliaj subuloj humiliĝu. La solaj, kiuj rajtis humiligi sin tie, estis la superuloj. Sed la vino de la superuloj estis en la kelo kaj en la kelo laboris Peppino Goriano, kiun post dujara fidela servado, oni metis ekster la pordon pro konstanta ebrio . . . Dum kelka tempo li ne havis okupon. Kelkfoje li laborenspezis kelkajn soldojn per malgrandaj servoj, sed tio apenaŭ sufiĉis por kvietigi la soifon kaj por forigi la malsaton kaj tiom malpli por dormi . . . Laŭ la sezono li dormis en la botanika ĝardeno, en Koloseo*, aŭ sub la pordego de Esdra, belaj vidindaĵoj dumtage, sed maloportunaj por dormi . . . Iun nokton Peppino Goriano vidis en sonĝo sanktan Roccon, kiu klarigis al li kiel eniri proksiman salambutikon. Peppino tuj kuris al la indikita loko, sed ĉe la freŝa faro li estis surprizita de gardisto, arestita kaj poste kondamnita je okmonata mallibero. Dum la proceso li klopodis tiri la atenton al sankta Rocco, sed la juĝistoj ne kredis lin. enerale, la juĝistoj ne kredas malriĉulojn . . . En la karcero li ekhavis feliĉon: liaj okuloj malsaniĝis. Antaŭe fluis el ili blanka fluidaĵo, poste ili ŝvelis kaj ruĝiĝis kvazaŭ tomatoj kaj li vere estis kompatinda. Pro tiu stato liberigita el karcero, Peppino Goriano unuafoje en sia vivo sukcesis kapti la fortunon ĉe la haroj: de iu konato li dungis knabi-neton kaj dediĉis sin al almozado. Kutime li iris ĉiumatene preter la preĝejoj, kie oni celebris la meson por la animoj en la purgatorio, ĉiutagmeze li manĝis supon ĉe du aŭ tri monaęjoj kaj en la posttagmezo li lokigis sin ĉe tombejoj kaj ĉe la enirejoj de teatroj. Kvankam la kna-bineto kostis al li po du liroj por tago, Peppino Goriano gajnis ankoraŭ sufiĉe por pagi loĝejon kaj ŝpari kelkajn soldojn. Li ne bezonis timi pri manĝado, ĉar ĉe la monaęjoj li ricevis tro multe kaj li estis devigata vendi par-
-
+”Li kalkulis ekhavi fortunon post kelke da jaroj. En Romo li tuj trovis okupon kiel kuireja servisto ĉe la fondaĵo ”Fate-bene-fratelli,” sed ne riĉiĝis tie. Li laboris ĉiutage dum dek kvar horoj kaj ricevis manĝon kaj dorme-jon, sed ne trn. La pastroj de la fondaĵo opiniis, ke vino humiligas la homon kaj ili ne volis, ke iliaj subuloj humiliĝu. La solaj, kiuj rajtis humiligi sin tie, estis la superuloj. Sed la vino de la superuloj estis en la kelo kaj en la kelo laboris Peppino Goriano, kiun post dujara fidela servado, oni metis ekster la pordon pro konstanta ebrio . . . Dum kelka tempo li ne havis okupon. Kelkfoje li laborenspezis kelkajn soldojn per malgrandaj servoj, sed tio apenaŭ sufiĉis por kvietigi la soifon kaj por forigi la malsaton kaj tiom malpli por dormi . . . Laŭ la sezono li dormis en la botanika ĝardeno, en Koloseo*, aŭ sub la pordego de Esdra, belaj vidindaĵoj dumtage, sed maloportunaj por dormi . . . Iun nokton Peppino Goriano vidis en sonĝo sanktan Roccon, kiu klarigis al li kiel eniri proksiman salambutikon. Peppino tuj kuris al la indikita loko, sed ĉe la freŝa faro li estis surprizita de gardisto, arestita kaj poste kondamnita je okmonata mallibero. Dum la proceso li klopodis tiri la atenton al sankta Rocco, sed la juĝistoj ne kredis lin. enerale, la juĝistoj ne kredas malriĉulojn . . . En la karcero li ekhavis feliĉon: liaj okuloj malsaniĝis. Antaŭe fluis el ili blanka fluidaĵo, poste ili ŝvelis kaj ruĝiĝis kvazaŭ tomatoj kaj li vere estis kompatinda. Pro tiu stato liberigita el karcero, Peppino Goriano unuafoje en sia vivo sukcesis kapti la fortunon ĉe la haroj: de iu konato li dungis knabi-neton kaj dediĉis sin al almozado. Kutime li iris ĉiumatene preter la preĝejoj, kie oni celebris la meson por la animoj en la purgatorio, ĉiutagmeze li manĝis supon ĉe du aŭ tri monaĥjoj kaj en la posttagmezo li lokigis sin ĉe tombejoj kaj ĉe la enirejoj de teatroj. Kvankam la kna-bineto kostis al li po du liroj por tago, Peppino Goriano gajnis ankoraŭ sufiĉe por pagi loĝejon kaj ŝpari kelkajn soldojn. Li ne bezonis timi pri manĝado, ĉar ĉe la monaĥjoj li ricevis tro multe kaj li estis devigata vendi parton en gastejo ĉe la pordego sankta Giovanni, kontraŭ vino. Dum kelkaj jaroj li okupis sin per almozado por ŝpari sumeton kaj veni al Fontamara kaj edziĝi kun Sorcettonero . . .”
 * grandega, famkonata amfiteatro en Romo
-
-
-ton en gastejo ĉe la pordego sankta Giovanni, kontraŭ vino. Dum kelkaj jaroj li okupis sin per almozado por ŝpari sumeton kaj veni al Fontamara kaj edziĝi kun Sorcettonero . . .”
 
 ”Kial li ne plenumis tion?” ĝemante demandis Marietta.
 
@@ -2015,7 +2011,7 @@ Post multaj malsukcesoj Peppino Goriano perdis la kuraĝon. Fine ankaŭ li preti
 
 En tiu periodo Peppino koniĝis kun sankta homo, monsignor Calogero, nudpieda karmelito*, kiu enoficigis lin kiel provizestron. Lia moŝto estis pli voluptema ol laŭ lia aĝo konvenis kaj por kontentigi sin li preferis kampa-raninojn el Abruzzo. Peppino ricevis loĝlokon kaj manĝon, krom tio premie po dek liroj por ĉiu kamparanino, kiun li sukcesis konduki en la liton de la sanktulo. La unuajn monatojn Peppino konscience plenumis sian
 
-* monaą ordenano, nomita laŭ la monto ”Karmelo” en Nord-Palestino
+* monaĥ ordenano, nomita laŭ la monto ”Karmelo” en Nord-Palestino
 
 
 laboron kaj li konstante kuris laŭ aleoj kaj publikaj par-koj por inklinigi servistinojn konfesi ĉe monsignor Calogero. La rezultoj iĝis ĉiam pli malbonaj. Krome la sanktulo ne akceptis la saman knabinon pli ol du aŭ trifoje kaj Peppino devis ĉiam serĉi novajn. Por ne perdi sian profesion li estis devigita iri al la virinoj en Via Panico, kiuj profesie amoris; li igis ilin manĝi ajlon kaj cepojn, por ke monsignor havu la iluzion, ke ili estas kamparaninoj, ĵus venintaj el Abruzzo . . . La sanktulo rimarkis la trompon, sed ne antaŭ ol li ekhavis malican malsanon.
@@ -2048,12 +2044,8 @@ En tiu tempo okazis ankaŭ, ke, se iu homo surstrate estis murdita, lia murdinto
 
 ”Ne interrompu min,” li respondis, ”vi komprenas nenion pri ’politiko’ . . . Tiun vesperon Peppino Goriano trovis sur Piazza Venezia grandan homamason, inter kiu grupon da kamaradoj de Regina Coeli* kaj li ekkriis;
 
-’Vivu Nitti! For Fiume!’ Li vidis kuri al li grupon da ofi-
-
+’Vivu Nitti! For Fiume!’ Li vidis kuri al li grupon da oficiroj kaj soldatoj, dum liaj kamaradoj de Regina Coeli tuj fuĝis ĉiudirekte. Sed li estis ĉe la komenciĝo de sia karie-ro ’politika’ kaj volis plenumi sian devon; tial li plu kriis, kion ordonis al li la polico, kvankam li ne sciis, kion tio signifas. La oficistoj kaj soldatoj ĉirkaŭis lin kaj kio okazis, tion li neniam povis rakonti, ĉar li svenis kaj rekonsciiĝis en la malsanulejo sankta Giacomo . . .”
 * malliberejo en Romo
-
-
-ciroj kaj soldatoj, dum liaj kamaradoj de Regina Coeli tuj fuĝis ĉiudirekte. Sed li estis ĉe la komenciĝo de sia karie-ro ’politika’ kaj volis plenumi sian devon; tial li plu kriis, kion ordonis al li la polico, kvankam li ne sciis, kion tio signifas. La oficistoj kaj soldatoj ĉirkaŭis lin kaj kio okazis, tion li neniam povis rakonti, ĉar li svenis kaj rekonsciiĝis en la malsanulejo sankta Giacomo . . .”
 
 ”Sekve, la oficiroj estis kontraŭ la polico? . . . Kiel tio eblas?” demandis General Baldissera, kiu havis altan koncepton pri militista disciplino.
 
@@ -2121,12 +2113,8 @@ Dum jarcentoj la papoj regis per kvin leĝoj, la kvin leĝoj de la eklezio. Post
 
 Ju pli oni multigas la leĝojn, des pli grandiĝas la mizero. Ju pli da mizero, des pli da leĝoj. Romo fariĝis vere neloĝebla. La aero malbonodoras. La aero de Romo odoraĉas. Oni faris multajn klopodojn forigi tiun odoraĉon, sed vane. Iu diris: la malbonodoro eble venas de musoj.
 
-La komunumo deklaris militon kontraŭ musoj, distribuis venenon por detrui ilin kaj miloj kaj miloj da ili mortis. Sed la fetoro restis. Alia diris: la malbonodoro venas de muŝoj. La komunumo do ekmilitis kontraŭ muŝoj. i distribuis al ĉiuj romanoj fluidaĵojn kaj pulvo-rojn por detrui ilin kaj mi ne plu memoras, kiom da mi-
-
+La komunumo deklaris militon kontraŭ musoj, distribuis venenon por detrui ilin kaj miloj kaj miloj da ili mortis. Sed la fetoro restis. Alia diris: la malbonodoro venas de muŝoj. La komunumo do ekmilitis kontraŭ muŝoj. i distribuis al ĉiuj romanoj fluidaĵojn kaj pulvo-rojn por detrui ilin kaj mi ne plu memoras, kiom da milionoj da ili mortis . . . Sed la haladzo restis. Dum iuj horoj de la tago ĝi estis tiel forta, ke ĝi inklinigas al vo-mado.”
 * itala popola ludo
-
-
-lionoj da ili mortis . . . Sed la haladzo restis. Dum iuj horoj de la tago ĝi estis tiel forta, ke ĝi inklinigas al vo-mado.”
 
 ”Kio estas la kaŭzo? ĉu malpuraĵo? . . .” demandis Michele.
 
@@ -2158,7 +2146,7 @@ faŝistoj. Ankaŭ ili scias kaj diras, ke tiel ne povos daŭri kaj ili timas. Ki
 ”Kaj kion faras la Papo?” demandis Marietta.
 
 
-”La Papo timas . . . Li akceptis du miliardojn de la registaro. Li aĉetis aŭtomobilon, konstruigis radiosendsta-cion kaj kvankam neniam vojaĝante, li konstruigis fer-vojan stacion kaj permesas al si luksojn kaj ĉio ĉi timigas lin. La preĝejoj kaj monaęjoj en Romo ricevis leteron de la Papo, ke ili disdonadu pli multe da supo al malriĉuloj. i estas supo pro timo. ĉe la fondaĵo ”Fate-bene-fratelli” ĉiuĵaŭde oni aldonis en la supo pecon da porkhaŭto. i estas porkhaŭto pro timo. Sed multaj su-poj kaj porkhaŭtoj estas bezonataj por forgesigi du miliardojn . . .”
+”La Papo timas . . . Li akceptis du miliardojn de la registaro. Li aĉetis aŭtomobilon, konstruigis radiosendsta-cion kaj kvankam neniam vojaĝante, li konstruigis fer-vojan stacion kaj permesas al si luksojn kaj ĉio ĉi timigas lin. La preĝejoj kaj monaĥjoj en Romo ricevis leteron de la Papo, ke ili disdonadu pli multe da supo al malriĉuloj. i estas supo pro timo. ĉe la fondaĵo ”Fate-bene-fratelli” ĉiuĵaŭde oni aldonis en la supo pecon da porkhaŭto. i estas porkhaŭto pro timo. Sed multaj su-poj kaj porkhaŭtoj estas bezonataj por forgesigi du miliardojn . . .”
 
 ”Kiel vivas la provincanoj en Romo?” mi demandis.
 
@@ -2886,7 +2874,7 @@ Proksimume noktomeze mi revenis en mian hejmon.
 ”Okazu, kio okazos,” mi diris al mia filo, ”sed klopodu dormi, ĉar morgaŭ antaŭ aŭroro vi devos forvojaĝi.”
 
 
-Ni ĉiuj klopodis dormi aŭ ŝajnigis tion, sed ni ne sukcesis. ĉiuj tri estis ankoraŭ vekaj, kiam, proksimume je la dua, subite eksonis la sonorilo de la preĝejo. La unua kaj dua batoj sonis sufiĉe forte kaj klare, la aliaj kiel e˛o de la antaŭaj.
+Ni ĉiuj klopodis dormi aŭ ŝajnigis tion, sed ni ne sukcesis. ĉiuj tri estis ankoraŭ vekaj, kiam, proksimume je la dua, subite eksonis la sonorilo de la preĝejo. La unua kaj dua batoj sonis sufiĉe forte kaj klare, la aliaj kiel eĥo de la antaŭaj.
 
 ”ĉu vi aŭdis?” alarme demandis mia ektimigita edzino.
 
